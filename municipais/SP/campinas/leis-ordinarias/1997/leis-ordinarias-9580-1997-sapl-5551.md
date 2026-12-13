@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA}:PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5551"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1997/5551/5551_texto_integral.pdf"
 sha256_fonte: "f07bcfe73989721b160abbd4897d959a55f5ca6c2e28c3f359cfd87b304f287c"
-sha256_texto: "aa6d370612f8aba1876006c2e092515a7a7a504b6f349083dca563c77ea74609"
+sha256_texto: "eacec2a936ff0d2e13191d9ffa561b1da93f870eb76d60834813a13172198c2e"
 baixado_em: "2026-10-30"
 ---
 
@@ -47,7 +47,7 @@ V - produtos comercializados como bens de consumo, tais como fornos de microonda
 
 **§ 1º** - O intimado poderá recorrer, no prazo de 30 (trinta) dias, caso entenda que o excesso não se deve a sua instalação, apontando aquela à qual atribui a responsabilidade pelo descumprimento desta lei.
 
-**§ 2º** - No caso de impetração de recurso, o Poder Público Municipal determinará a realização de medições, com interrupção alternada das emissões dos envolvidos, a fim de decidir qual instalação deverá interromper as transmissões, para adequar- se aos limites permitidos.
+**§ 2º** - No caso de impetração de recurso, o Poder Público Municipal determinará a realização de medições, com interrupção alternada das emissões dos envolvidos, a fim de decidir qual instalação deverá interromper as transmissões, para adequar-se aos limites permitidos.
 
 **§ 3º** - Se necessária a interrupção das transmissões, por uma ou mais instalações, deverá adequar-se primeiro a que aumentou sua radiação ou a que entrou em funcionamento em data mais recente.
 

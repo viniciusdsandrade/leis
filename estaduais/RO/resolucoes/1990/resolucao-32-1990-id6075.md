@@ -263,7 +263,7 @@ Capítulo único - DOS SERVIÇOS DA ADMINISTRAÇÃO 257 a 259
 
 ### Título XII - DAS DISPOSIÇÕES DIVERSAS .
 
-#### Capítulo I - DA POSSE DO GOVERNADOR E DO VICE- GOVERNADOR 265 a 267
+#### Capítulo I - DA POSSE DO GOVERNADOR E DO VICE-GOVERNADOR 265 a 267
 
 Capítulo 11 - DO PROCESSO NOS CRIMES DE RESPON SABILIDADE DO GOVERNADOR, DO VI CE-GOVERNADOR E DE SECRETÁRIOS DE ESTADO. ...... ............ ...... .. 268
 
@@ -409,7 +409,7 @@ XVIII - deliberar conclusivamente, em grau de recurso, sobre decisões relativas
 
 XIX - prestar, anualmente, as contas do Po der Legislativo, nos termos da legislação.
 
-**Art. 12** - Os membros da Mesa Diretora reunir- se-ão, obrigatoriamente uma vez por mês, e sempre que necessa rio, com a presença da maioria de seus membros e suas delibe rações serão tomadas por maioria de votos, cabendo recursos para o plenário. Parágrafo Gnico - Todas as propostas relativas aos serviços da Assembléia, ou sobre seu pessoal, só serão submetidas à deliberação do Plenário, com parecer da Mesa Di retora, que terá, para tal fim, o prazo improrrogável de 10 (dez) dias.
+**Art. 12** - Os membros da Mesa Diretora reunir-se-ão, obrigatoriamente uma vez por mês, e sempre que necessa rio, com a presença da maioria de seus membros e suas delibe rações serão tomadas por maioria de votos, cabendo recursos para o plenário. Parágrafo Gnico - Todas as propostas relativas aos serviços da Assembléia, ou sobre seu pessoal, só serão submetidas à deliberação do Plenário, com parecer da Mesa Di retora, que terá, para tal fim, o prazo improrrogável de 10 (dez) dias.
 
 -
 
@@ -509,7 +509,7 @@ a) não permitir a publicação de pro nunciamento ou expressões atentatórias 
 
 b) determinar a reprodução de informa ções e documentos não oficiais constantes do expediente; -
 
-c) determinar que as informações ofi ciais sejam publicadas por extenso ou em resumo, ou somente referidas na Ata;
+c) determinar que as informações oficiais sejam publicadas por extenso ou em resumo, ou somente referidas na Ata;
 
 d) ordenar a publicação das matérias que devam ser divulgadas. § lº - Compete, ainda, ao Presidente da Assem bléia:
 
@@ -619,7 +619,7 @@ ASSEMBLÉ:IA LEGISLATIV A
 
 **Art. 24** - As Comissões da Assembléia poderão contar com serviço de assistência técnica, constituído de elementos contratados nos termos da legislação vigente ou re quisitados de órgãos do Estado.
 
-**Art. 25** - As Comissões Permanentes organizar- se-ao dividindo-se o número de membros da Assembléia pelo nu mero de membros de cada Comissão e número de Deputados de ca da Partido pelo quociente assim obtido. O quociente final r~ presentará o número de lugares a que tem direito cada Parti do.
+**Art. 25** - As Comissões Permanentes organizar-se-ao dividindo-se o número de membros da Assembléia pelo nu mero de membros de cada Comissão e número de Deputados de ca da Partido pelo quociente assim obtido. O quociente final r~ presentará o número de lugares a que tem direito cada Parti do.
 
 **Art. 26** - O Suplente de Deputado não poderá ser eleito para a Presidência ou Vice-presidência de Comissão.
 
@@ -1029,7 +1029,7 @@ ASSEMBLÉIA LEG ISLATIV A
 
 ##### Seção V Da Vacância
 
-**Art. 82** - As vagas, na Assembléia, verificar- se-ao em virtude de:
+**Art. 82** - As vagas, na Assembléia, verificar-se-ao em virtude de:
 
 I - falecimento; 11 - renúncia; 111 - perda de mandato.
 
@@ -1075,9 +1075,9 @@ I - usar, em discurso ou proposição, de expressoes atentatórias do Decoro par
 
 Art. 9D - Considera-se incurso na sanção de pe~ da temporária do exercício do mandato, por falta de Decoro Parlamentar, o Deputado que:
 
-I - reincidir nas hipóteses previstas nos parágrafos do artigo antecedente; 11 - praticar transgressão grave ou reite rada aos preceitos do Regimento Interno e do Código de Ética e Decoro Parlamentar; 111 - revelar conteúdo de debates ou delibe rações que a Assembléia ou Comissão haja resolvido e devam fi car secretos;
+I - reincidir nas hipóteses previstas nos parágrafos do artigo antecedente; 11 - praticar transgressão grave ou reite rada aos preceitos do Regimento Interno e do Código de Ética e Decoro Parlamentar; 111 - revelar conteúdo de debates ou delibe rações que a Assembléia ou Comissão haja resolvido e devam ficar secretos;
 
-IV - revelar informações e documentos ofi ciais de caráter reservado, de que tenha tido conhecimento na forma regimental;
+IV - revelar informações e documentos oficiais de caráter reservado, de que tenha tido conhecimento na forma regimental;
 
 V - faltar, sem motivo justificado, a 10 (dez) sessões ordinárias consecutivas ou a 45 (quarenta e cin co) intercaladas, dentro da sessão legislativa ordinária ou extraordinária. § lQ - Nos casosdos incisos I a IV, a penal ida de será aplicada pelo Plenário, em escrutínio secreto e por maioria simples, assegurada ao infrator a oportunidade de am pIa defesa.
 
@@ -1103,7 +1103,7 @@ b) facultar ao réu ou seu defensor o oferecimento de alegações orais ou escri
 
 c) oferecer parecer prévio, em 24(vin te e quatro) horas, sobre a manutenção ou não da prisão, pro pondo o projeto de resolução respectivo, que será submetido até a sessão seguinte à deliberação do Plenário, pelo voto se creto da maioria de seus membros;
 
-d) em qualquer hipótese, prosseguir- se-a na forma dos incisos subseqnentes para a autorização, ou nao, da formação de culpa; 11 - na Comissão de Constituição e Justiça sera fornecida cópia do pedido de licença ao Deputado, que terá o prazo de 15 (quinze) sessões para apresentar defesa es crita e indicar provas; 111 - se a defesa não for apresentada, o Presidente da Comissão nomeará defensor dativo para oferecê- la no mesmo prazo;
+d) em qualquer hipótese, prosseguir-se-a na forma dos incisos subseqnentes para a autorização, ou nao, da formação de culpa; 11 - na Comissão de Constituição e Justiça sera fornecida cópia do pedido de licença ao Deputado, que terá o prazo de 15 (quinze) sessões para apresentar defesa es crita e indicar provas; 111 - se a defesa não for apresentada, o Presidente da Comissão nomeará defensor dativo para oferecê-la no mesmo prazo;
 
 IV - apresentada a defesa, a Comissão pro cederá às diligências e à instrução probatória que entender necessárias, findas as quais proferirá parecer no prazo de 10 (dez) sessões, concluindo pelo deferimento ou indeferimento do pedido de licença ou pela autorização, ou não, da formação de culpa, no caso de flagrante;
 
@@ -1121,7 +1121,7 @@ VII - a decisão será comunicada pelo Presi dente ao Tribunal de Justiça dentr
 
 Capítulo 11 DOS LíDERES
 
-**Art. 95** - Os Deputados são agrupados por repre sentações partidárias ou de Blocos Parlamentares, cabendo- lhes escolher o Líder quando a representação for igualou su perior a 1/8 (um oitavo) da composição da Assembléia.
+**Art. 95** - Os Deputados são agrupados por repre sentações partidárias ou de Blocos Parlamentares, cabendo-lhes escolher o Líder quando a representação for igualou su perior a 1/8 (um oitavo) da composição da Assembléia.
 
 **§ 1º** - Cada Líder poderá indicar um Vice-Líder, na proporção de um por três Deputados, ou fração, que consti tuam sua representação.
 
@@ -1891,7 +1891,7 @@ Capitulo 111 DOS REQUERIMENTOS
 
 Art. 17~ - Requerimento é a proposição pela qual o Deputado ou Comissão, solicita informações ou providên cias da Assembléia, de outros Poderes, ou de órgãos públicos~ bem como, manifestação de caráter público do Legislativo.
 
-Art. 17J - Os requerimentos assim se classifi cam:
+Art. 17J - Os requerimentos assim se classificam:
 
 I - quanto a competência:
 
@@ -2145,7 +2145,7 @@ VII - para advertí-lo no cumprimento deste Regimento.
 
 Art. 19ry - Os projetos de lei, de emendas à Constituição, e de leis complementares à Constituição, terão, necessariamente, duas (2) discussões e votações, as demais proposições, apenas uma (1) única discussão e votação. § 1Q - Cada turno e constituído de discussão e votação.
 
-§ 2Q - Aprovado em primeiro turno, o projeto fi cará sobre a mesa, a fim de ser incluído na Ordem do Dia para o segundo turno, após o interstício regimental.
+§ 2Q - Aprovado em primeiro turno, o projeto ficará sobre a mesa, a fim de ser incluído na Ordem do Dia para o segundo turno, após o interstício regimental.
 
 **Art. 198** - O projeto de lei que receber, quanto ao mérito, parecer contrário de todas as Comissões que for submetido, será tido como rejeitado.
 
@@ -2185,7 +2185,7 @@ Subseção 11 Do Uso da Palavra
 
 **§ 1º** - Na discussão prévia, só poderão falar o Autor e o Relator do projeto, e mais dois Deputados, um a fa vor e outro contra.
 
-**§ 2º** - Quando a discussão da proposição se fi zer por partes, o Deputado poderá falar, na discussão de cada uma, pela metade do prazo previsto para o projeto.
+**§ 2º** - Quando a discussão da proposição se fizer por partes, o Deputado poderá falar, na discussão de cada uma, pela metade do prazo previsto para o projeto.
 
 **§ 3º** - Qualquer prazo, para uso da palavra, sal vo expressa proibição regimental poderá ser prorrogado pelo Presidente, por igual período, se não se tratar de proposição em regime de urgência, ou em segundo turno.
 
@@ -2265,7 +2265,7 @@ ASSEMBLÉIA LEGISLATIV A
 
 **Art. 214** - Só se interromperá a votação de uma proposição, por falta de "quorum".
 
-§ 1Q - Quando esgotado o período da sessão, fi cará esta, automaticamente, prorrogada pelo tempo necessário à conclusão da votação das matérias constante da Ordem do Dia.
+§ 1Q - Quando esgotado o período da sessão, ficará esta, automaticamente, prorrogada pelo tempo necessário à conclusão da votação das matérias constante da Ordem do Dia.
 
 § 2Q - Durante a votação, ocorrendo a falta de numero para deliberar, será esta interrompida, e o Presidente anunciara a matéria para ser discutida, retomando a votação, quando houver "quorum", e, se porventura algum Deputado este ja usando da palavra, cessará seu pronunciamento, que poderá dar continuidade, após a apreciação das matérias.
 
@@ -2419,13 +2419,13 @@ Art. 22B - A redação final sera elaborada de acordo com os seguintes prazos: I
 
 ASSEMBLÉIA LEGISLATIV A
 
-**§ 3º** - Quando, após a aprovação da redação fi nal, e até a expedição do Autógrafo, verificar-se inexatidão do texto, a Mesa Diretora procederá à respectiva correção, da qual dará conhecimento ao Plenário. Não havendo impugnação, considerar-se-á aceita a redação, e, em caso contrário, cabe rá decisão do Plenário.
+**§ 3º** - Quando, após a aprovação da redação final, e até a expedição do Autógrafo, verificar-se inexatidão do texto, a Mesa Diretora procederá à respectiva correção, da qual dará conhecimento ao Plenário. Não havendo impugnação, considerar-se-á aceita a redação, e, em caso contrário, cabe rá decisão do Plenário.
 
 **§ 4º** - A redação final, emendada, será sujeita a discussão, depois de redigido o parecer da Comissão de Cons tituição e Justiça e de Redação, ou da Comissão de matéria se for o caso.
 
 **§ 5º** - Somente poderão tomar parte do debate, uma vez e por cinco (5) minutos cada um, o Autor de emenda, um Deputado contra, e o Relator. § 6º - A votação da redação final terá início pelas emendas.
 
-Art. 23~ - A proposição aprovada em definitivo pela Assembléia, será encaminhada em autógrafos, à sançao, ou à promulgação, conforme o caso. § lº - Os autógrafos reproduzirão a redação fi nal aprovada pelo Plenário, ou pela Comissão de Constituição e Justiça.
+Art. 23~ - A proposição aprovada em definitivo pela Assembléia, será encaminhada em autógrafos, à sançao, ou à promulgação, conforme o caso. § lº - Os autógrafos reproduzirão a redação final aprovada pelo Plenário, ou pela Comissão de Constituição e Justiça.
 
 **§ 2º** - As resoluções da Assembléia serão promul gadas pelo Presidente, no prazo de duas (2) sessões, após o recebimento dos autógrafos; não o fazendo, caberá aos Vice- Presidentes, segundo a sua numeração ordinal, exercer essa atribuição.
 
@@ -2745,7 +2745,7 @@ ASSEMBLÉIA LEGISLATIV A
 
 § 2Q - Serão observados, no inqu~rito, o código de processo penal e os regulamentos policiais em vigor, no que forem aplicáveis.
 
-§ 3Q - Em caso de flagrante delito, realizar- se-á a prisão do agente da infração, que será entregue com o respectivo auto à autoridade judiciária competente, observado o disposto no § lQ do Art. 32 da Constituição Estadual.
+§ 3Q - Em caso de flagrante delito, realizar-se-á a prisão do agente da infração, que será entregue com o respectivo auto à autoridade judiciária competente, observado o disposto no § lQ do Art. 32 da Constituição Estadual.
 
 § 4Q - A atribuição do policiamento da Assem bl~ia será definido no regulamento especial dos serviços da direção geral da Casa.
 

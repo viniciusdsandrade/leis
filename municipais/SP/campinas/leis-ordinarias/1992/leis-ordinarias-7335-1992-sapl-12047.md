@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12047"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12047/12047_texto_integral.pdf"
 sha256_fonte: "cbcecdba0f41685aa446a8bdee45a2987d394c9854eb43e7706a7032cd608818"
-sha256_texto: "2b9815e17bec6b42228fd40b5437fb4e925a2acb7a92acad1fa2c1c022ce92ea"
+sha256_texto: "12ee9106532422ef49d428a317ccb48f3dfa35b88c35888b5b6c2ddf08f82098"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A FUNDAÇÃO ALBERT SABIN.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal a Fundação Albert Sabin.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal a Fundação Albert Sabin.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

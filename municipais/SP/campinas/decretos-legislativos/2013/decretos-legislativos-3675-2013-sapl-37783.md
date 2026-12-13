@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANGEL
 fonte: "https://sapl.campinas.sp.leg.br/norma/37783"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37783/37783_texto_integral.pdf"
 sha256_fonte: "cbb6b034b2b87f8ee660c11908eed87d6c5d313ed4492aae0489daf1060888a8"
-sha256_texto: "42152d156201d87ea231f9c68c35d7fd90cf747a348efcb8c388191baec01613"
+sha256_texto: "6cac2dafc513495c8fc86a86b520e52abc72476a1d9dc1828ca3c7633278a977"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Marcos Aparecido Rodrigues Alves, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro- brasileira.
+**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Marcos Aparecido Rodrigues Alves, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro-brasileira.
 
 **Art. 2º** - Ao homenageado será entregue diploma em conformidade com o disposto no artigo 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

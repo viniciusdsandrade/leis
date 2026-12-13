@@ -438,19 +438,19 @@ SUPORTES PARA TRANSDUTORES DE PRESSAO
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1500781258
 
-Cateter Epidural MINIPACK com conector NRFit Com dispositivo de Fixação
+Cateter Epidural MINIPACK com conector NRFit™ Com dispositivo de Fixação
 
 25351.030678/2021-09 / 80228990189
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1403110255
 
-Cateter Epidural MINIPACK com conector NRFit Sem dispositivo de Fixação com Seringa LOR
+Cateter Epidural MINIPACK com conector NRFit™ Sem dispositivo de Fixação com Seringa LOR
 
 25351.773247/2021-22 / 80228990191
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1432399250
 
-Cateter Epidural MINIPACK com conector NRFit Sem dispositivo de Fixação sem Seringa LOR
+Cateter Epidural MINIPACK com conector NRFit™ Sem dispositivo de Fixação sem Seringa LOR
 
 25351.773248/2021-77 / 80228990190
 
@@ -468,7 +468,7 @@ AGULHA ESPINHAL PONTA DE LÁPIS
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1403371253
 
-Agulha Espinhal Ponta em Lanceta MINIPACK Espinhal/Epidural com Conector NRFit
+Agulha Espinhal Ponta em Lanceta MINIPACK Espinhal/Epidural com Conector NRFit™
 
 25351.568975/2021-14 / 80228990188
 
@@ -508,7 +508,7 @@ Meibomian Gland Evaluator
 
 JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA / 54.516.661/0001-01
 
-Gerador nGEN
+Gerador nGEN™
 
 25351.225670/2021-11 / 80145901926
 
@@ -518,13 +518,13 @@ Gerador nGEN
 
 K.C.I. BRASIL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS PARA A SAÚDE LTDA / 10.918.419/0001-80
 
-Sistema de Controle de incisões PREVENA PLUS
+Sistema de Controle de incisões PREVENA PLUS™
 
 25351.605259/2021-25 / 80624969002
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 1590727258
 
-SISTEMA DE CONTROLE DE INCISÕES PREVENA
+SISTEMA DE CONTROLE DE INCISÕES PREVENA™
 
 25351.271081/2013-72 / 80624960010
 
@@ -662,7 +662,7 @@ Tubifast com 2 - Way Stretch
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1489858253
 
-Molnlycke Tortoise - Sistema de Posicionamento
+Molnlycke Tortoise™ - Sistema de Posicionamento
 
 25351.323927/2017-97 / 80733280002
 

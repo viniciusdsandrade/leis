@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003442
 
-Divulga procedimentos a serem obser- vados para a operação de partici- pante em regime de contingência no Sistema de Transferência de Reservas (STR).
+Divulga procedimentos a serem observados para a operação de participante em regime de contingência no Sistema de Transferência de Reservas (STR).
 
-Tendo em conta o disposto no art. 4º da Circular nº 3.100, de 28 de março de 2002, e no Regulamento do STR, esclarecemos os pro- cedimentos a serem adotados pelo participante que estiver impossibi- litado de movimentar sua conta no Banco Central do Brasil, para ope- ração em regime de contingência.
+Tendo em conta o disposto no art. 4º da Circular nº 3.100, de 28 de março de 2002, e no Regulamento do STR, esclarecemos os procedimentos a serem adotados pelo participante que estiver impossibilitado de movimentar sua conta no Banco Central do Brasil, para operação em regime de contingência.
 
 Da Contingência Internet
 
@@ -34,25 +34,25 @@ Da Contingência Telefônica
 
 5. As solicitações de entrada e de saída nesse regime de contingência deverão ser feitas por intermédio de contato telefônico originado de responsável, previamente cadastrado, com o componente da Gerência de Monitoramento do Deban ao qual o solicitante estiver vinculado, observado que nas solicitações de entrada será exigida a confirmação por segundo responsável pela solicitação para operar em regime de contingência.
 
-6. Nesse regime de contingência, o participante poderá solici- tar a inserção das seguintes mensagens, constantes do Catálogo de Mensagens e de Arquivos da RSFN, fornecendo, sob sua inteira respon- sabilidade, os dados necessários:
+6. Nesse regime de contingência, o participante poderá solicitar a inserção das seguintes mensagens, constantes do Catálogo de Mensagens e de Arquivos da RSFN, fornecendo, sob sua inteira responsabilidade, os dados necessários:
 
-a) LDL0004 - IF requisita Transferência do resultado líqui- do de negociações;
+a) LDL0004 - IF requisita Transferência do resultado líquido de negociações;
 
 b) LDL0005 - Câmara requisita Transferência do resultado líquido de negociações LDL;
 
-c) LDL0006 - IF ou Câmara requisita Transferência por devo- lução de créditos;
+c) LDL0006 - IF ou Câmara requisita Transferência por devolução de créditos;
 
 d) LDL0011 - IF requisita Transferência da conta corrente câmara para conta liquidação;
 
 e) LDL0020 - Câmara requisita Transferência do resultado líquido;
 
-f) LDL0022 - IF requisita Transferência para depósito ope- racional;
+f) LDL0022 - IF requisita Transferência para depósito operacional;
 
-g) LTR0006 - IF ou Câmara requisita transferência por devo- lução de recursos;
+g) LTR0006 - IF ou Câmara requisita transferência por devolução de recursos;
 
-h) RCO0010 - IF requisita Transferência recursos de compul- sórios para conta Reservas Bancárias;
+h) RCO0010 - IF requisita Transferência recursos de compulsórios para conta Reservas Bancárias;
 
-i) RCO0011 - IF requisita Transferência de Reservas Bancá- rias para compulsórios;
+i) RCO0011 - IF requisita Transferência de Reservas Bancárias para compulsórios;
 
 j) RDC0002 - IF requisita Redesconto intradia;
 
@@ -78,9 +78,9 @@ Disposições Gerais
 
 8. Durante o período de operação em regime de contingência:
 
-I - as mensagens recebidas pelo Banco Central do Brasil, anteriormente à entrada em contingência, serão processadas normal- mente, observada a regulamentação em vigor;
+I - as mensagens recebidas pelo Banco Central do Brasil, anteriormente à entrada em contingência, serão processadas normalmente, observada a regulamentação em vigor;
 
-II - o principal meio de acesso ao STR utilizado pelo par- ticipante será bloqueado;
+II - o principal meio de acesso ao STR utilizado pelo participante será bloqueado;
 
 III - o participante contará com o suporte da Gerência de Monitoramento do Deban a qual estiver vinculado.
 

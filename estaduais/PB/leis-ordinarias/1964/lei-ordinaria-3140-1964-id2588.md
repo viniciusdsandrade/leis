@@ -21,7 +21,7 @@ LEI N. 3.140 , de 10 de janeiro de 1964 Retifica limites entre mu nicípios e d�
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica estabelecido entre os municípios de Jacarau e Mamanguape, na região oeste os seguintes limites: partindo do marco n? 3, situ- ado à margem do rio Camaratuba, na fazenda Imbiribeira, segue por uma linha reta até atingir a propriedade Lagoa Sêca, residência de Pedro Alves, que fica pa ra Jacaraú, daí prossegue em linha reta até alcançar o lugar Pôço da Nascença, limites com o Rio Grande do Norte.
+**Art. 1º** - Fica estabelecido entre os municípios de Jacarau e Mamanguape, na região oeste os seguintes limites: partindo do marco n? 3, situado à margem do rio Camaratuba, na fazenda Imbiribeira, segue por uma linha reta até atingir a propriedade Lagoa Sêca, residência de Pedro Alves, que fica pa ra Jacaraú, daí prossegue em linha reta até alcançar o lugar Pôço da Nascença, limites com o Rio Grande do Norte.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 10 de Janeiro de 1964; 769 da Proclamação da Republica.
 

@@ -151,7 +151,7 @@ III - Praticar todos os demais atos atribuídos pelas leis processuais civis a j
 
 I - Processar e julgar as ações penais e seus inciden tes, por crimes e contravenções;
 
-II - Processar e julgar as questões relativas a "Ha- beas-Corpus", prisão em flagrante, prisão preventiva e liberdade provisória;
+II - Processar e julgar as questões relativas a "Habeas-Corpus", prisão em flagrante, prisão preventiva e liberdade provisória;
 
 III - Praticar todos os demais atos atribuídos pelas leis processuais penais a juiz de primeira instância.
 

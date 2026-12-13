@@ -27,6 +27,22 @@
       }
     },
     {
+      "path": "municipais/SP/campinas/decretos/2012/decretos-17589-2012-sapl-36512.md",
+      "sha256_md": "f09df781f14e6072b9ebf40807bd13f95d0eeb0b5e5d4054cdd65c9046e20a4c",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "Os formulários dos modelos I, VI e VII, do anexo, saíram como imagem na edição do Diário Oficial; o arquivo traz os títulos deles, sem o conteúdo.",
+      "evidencia": {
+        "fonte": "https://portal-adm.campinas.sp.gov.br/sites/default/files/publicacoes-dom/dom/518475058.pdf",
+        "ficha_sapl": "https://sapl.campinas.sp.leg.br/norma/36512",
+        "paginas": [
+          6,
+          7
+        ],
+        "regra": "leitura da edição, páginas 6 e 7, três imagens",
+        "detectado_por": "scripts/baixar_dom_campinas.py, trava do anexo depois das assinaturas, 2026-12-12"
+      }
+    },
+    {
       "path": "municipais/SP/sao-paulo/decretos/2026/decreto-65022-2026.md",
       "sha256_md": "6abe0ec742ee207fe09e1982571871971aec792f0ef96ce2fe39aa6142e90d1f",
       "estado": "anexo_em_arquivo_sem_transcricao",
@@ -303,7 +319,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18583-2026.md",
-      "sha256_md": "4bab89efd68de650b5e47ee78c92e71fe5ec69794e55e9e67473df8e35600675",
+      "sha256_md": "fa81ce0eaa843b1f59b99345be2cd2ae4fa3c5c33269a175902b9416036e7c16",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -378,7 +394,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/decretos/2025/decreto-64018-2025.md",
-      "sha256_md": "2285d7af9110485bcae2ba0e5a55b1d7e23239ed687788d14f309200c3ce3b97",
+      "sha256_md": "88cff3313a587463529891fa0b2ddf0b3c46e2dd60331bcd1c33bc924dbc4e17",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -719,7 +735,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2025/lei-18298-2025.md",
-      "sha256_md": "5506541e8ee56efc18f30a7b7b9b72730665be0ddeeda0a56a3ed0e0d8e4312f",
+      "sha256_md": "576f097443c858d985f18ab6c7486b2b76f28b768d1cbccede1d0ef824210196",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -1412,7 +1428,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2024/lei-18222-2024.md",
-      "sha256_md": "47acfa041aa951ebf9613df6b03f2188ef891586e7e4797763d95cd351093436",
+      "sha256_md": "72e79ed624597ff8b7323f8dced0d76f36b3bbf35f9af6e62a51115656d4376e",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -1483,7 +1499,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/decretos/2023/decreto-63076-2023.md",
-      "sha256_md": "3cc9f336971c3f42a2200193dada691888e692ae4f959f164ff4c824b1483df1",
+      "sha256_md": "4dd6ad58dc7e8086843777f6e642fa2999e75de63a20c8a39ad65935b6d4bbde",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2295,7 +2311,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17844-2022.md",
-      "sha256_md": "3819016653ffd8ad072303c9e08dbbc3b48dbd588537ec119ff50430b25fb908",
+      "sha256_md": "a2e8fb4840e5ba765a74e4254eb84e859034530bc4388f67d12d36909cd4f982",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {

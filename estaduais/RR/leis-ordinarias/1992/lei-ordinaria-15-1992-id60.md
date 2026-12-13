@@ -151,7 +151,7 @@ DA ESTRUTURA E FUNCIONAMENTO
 
 **§ 12** - As eleições para Presidente e Vice-Presidente DO CEE SERÃO REALIZADAS CONFORME DISPUSER O REGIMENTO DO MESMO.
 
-**§ 22** - Sempre que estiver presente às reuni Oes, o Go- vernador ou o secretário estadual de educação, cultura e des PORTOS, AS
+**§ 22** - Sempre que estiver presente às reuni Oes, o Governador ou o secretário estadual de educação, cultura e des PORTOS, AS
 
 sumirá a Presidência de honra.
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003177
 
-Divulga recomendação referente a ope- rações ou propostas envolvendo países não cooperantes quanto à prevenção e lavagem de dinheiro.
+Divulga recomendação referente a operações ou propostas envolvendo países não cooperantes quanto à prevenção e lavagem de dinheiro.
 
 O Conselho de Controle de Atividades Financeiras - Coaf, em cumprimento à recomendação nº 21 do Grupo de Ação Financeira contra a Lavagem de Dinheiro - GAFI/FATF, organismo intergovernamental no âmbito da OCDE (Organização para a Cooperação e Desenvolvimento Econômico), do qual o Brasil é membro efetivo, emitiu a Carta-Circular Coaf nº 012/05, de 22.2.2005, alterando a lista de países e territórios considerados não cooperantes quanto à prevenção e repressão à lavagem de dinheiro, excluindo Filipinas, Ilhas Cook e Indonésia. A referida Carta-Circular também retirou as contramedidas adicionais aplicadas à Myanmar e Nauru que, no entanto, permanecem na lista dos países não-cooperantes.
 

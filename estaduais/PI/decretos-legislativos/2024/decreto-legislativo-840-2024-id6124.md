@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 30 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 840 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", ao Excelentíssimo Desembargador Carlos Augusto Pires Brandão​.
+DECRETO LEGISLATIVO Nº 840 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", ao Excelentíssimo Desembargador Carlos Augusto Pires Brandão.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
 
@@ -51,7 +51,7 @@ Senhor Carlos Augusto Pires Brandão,
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo que, acolhendo proposição do Deputado Dr. Gil Carlos , o Plenário da Assembleia Legislativa do Estado do Piauí decidiu conceder ao nobre Desembargador Federal a Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", materializada através do Decreto Legislativo nº 840, de 23 de abril de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

@@ -159,11 +159,11 @@ EMENDA CONSTITUCIONAL Nº 69 DE 28 DE MAIO DE 2025 Altera os arts. 37, 38 e 40 e
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-**Art. 1º** Ficam alterados os arts. 37, 38 e 40 dos Atos das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Art 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios ﬁnanceiros, com revisão após os cinco primeiros, nos termos do art. 38 a 41 deste ato das disposições Constitucionais Transitórias." (NR) "Art. 38. Ficam estabelecidos para os exercícios de 2017 a 2025, limites individualizados para as despesas primárias corrente, deduzidas das despesas com inativos e pensionistas: ................................................................................................................................................................" (NR) “Art. 40. No caso de descumprimento de limite individualizado, aplicam-se, até o ﬁnal do exercício de retorno das despesas aos respectivos limites, ao Poder ou ao órgão elencado nos incisos I a VI do caput dos arts. 38 e 38-A, deste Atos das Disposições Constitucionais Transitórias, que o descumpriu, sem prejuízo de outras medidas, as seguintes vedações: ................................................................................................................................................................"
+**Art. 1º** Ficam alterados os arts. 37, 38 e 40 dos Atos das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Art 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios financeiros, com revisão após os cinco primeiros, nos termos do art. 38 a 41 deste ato das disposições Constitucionais Transitórias." (NR) "Art. 38. Ficam estabelecidos para os exercícios de 2017 a 2025, limites individualizados para as despesas primárias corrente, deduzidas das despesas com inativos e pensionistas: ................................................................................................................................................................" (NR) “Art. 40. No caso de descumprimento de limite individualizado, aplicam-se, até o final do exercício de retorno das despesas aos respectivos limites, ao Poder ou ao órgão elencado nos incisos I a VI do caput dos arts. 38 e 38-A, deste Atos das Disposições Constitucionais Transitórias, que o descumpriu, sem prejuízo de outras medidas, as seguintes vedações: ................................................................................................................................................................"
 
 IV - admissão ou contratação de pessoal, a qualquer título, ressalvadas:
 
-a) as reposições em cargos de cheﬁa e de direção que não acarretem aumento de despesa;
+a) as reposições em cargos de chefia e de direção que não acarretem aumento de despesa;
 
 b) as reposições decorrentes de vacância de cargos efetivos ou vitalícios, ocorridas nos dois anos anteriores ao descumprimento da meta estabelecida no caput;
 
@@ -179,7 +179,7 @@ SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 
 
 determinação legal anterior ao início da aplicação das medidas previstas neste artigo; ................................................................................................................................................................"
 
-IX - criação ou expansão de programas e linhas de ﬁnanciamento, bem como remissão, renegociação ou reﬁnanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
+IX - criação ou expansão de programas e linhas de financiamento, bem como remissão, renegociação ou refinanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
 
 X - concessão ou ampliação de incentivo ou benefício de natureza tributária.” (NR)
 
@@ -207,7 +207,7 @@ II - nos exercícios posteriores a 2026, ao valor do limite referente ao exercí
 
 **§ 2º** Os limites individualizados de que trata o caput serão corrigidos, a cada exercício, adotando-se o menor resultado entre os seguintes critérios:
 
-I - a variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geograﬁa e Estatística (IBGE), ou de outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, posteriormente acrescido de uma variação real de 2.5% (dois inteiros e cinco décimos por cento ao ano) do limite individualizado; ou
+I - a variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, posteriormente acrescido de uma variação real de 2.5% (dois inteiros e cinco décimos por cento ao ano) do limite individualizado; ou
 
 II - 70% (setenta por cento) da variação nominal da Receita Corrente Líquida - RCL, apurada no período de 12 (doze) meses encerrados em junho do exercício anterior ao que se refere a Lei Orçamentária Anual.
 
@@ -225,11 +225,11 @@ SEGOV\_Proposição SEGOV-PI/GAB/PROTO-ALEPI 018388234 SEI 00115.000282/2025-14 
 
 V - as despesas relativas à manutenção e ao desenvolvimento do ensino; e
 
-VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao ﬁnanciamento de suas atividades ﬁnalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 desta Constituição e 168 da Constituição Federal.
+VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao financiamento de suas atividades finalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 desta Constituição e 168 da Constituição Federal.
 
 **§ 4º** A mensagem que encaminhar o projeto de lei orçamentária demonstrará a compatibilidade da programação com os limites individualizados calculados na forma prevista no § 1º deste artigo.
 
-**§ 5º** As despesas primárias correntes autorizadas na lei orçamentária anual e os respectivos créditos suplementares e especiais, inclusive reabertos, sujeitos aos limites de que trata este artigo, não poderão exceder aos valores máximos demonstrados nos termos do § 8º deste artigo.” (NR) “Art. 39-A. O Governador do Estado poderá propor, por meio de projeto de Lei Complementar, regras ﬁscais adicionais ao art. 38-A deste Atos das Disposições Constitucionais Transitórias, bem como novos instrumentos de apoio à gestão fiscal do estado.” (NR)
+**§ 5º** As despesas primárias correntes autorizadas na lei orçamentária anual e os respectivos créditos suplementares e especiais, inclusive reabertos, sujeitos aos limites de que trata este artigo, não poderão exceder aos valores máximos demonstrados nos termos do § 8º deste artigo.” (NR) “Art. 39-A. O Governador do Estado poderá propor, por meio de projeto de Lei Complementar, regras fiscais adicionais ao art. 38-A deste Atos das Disposições Constitucionais Transitórias, bem como novos instrumentos de apoio à gestão fiscal do estado.” (NR)
 
 **Art. 4º** Esta Emenda Constitucional entra em vigor na data de sua publicação. MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA, em Teresina. (PI), 28 de maio de 2025. Dep. SEVERO EULÁLIO Presidente Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000-0, Presidente da ALEPI, em 06/06/2025, às 09:54, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 
@@ -255,11 +255,11 @@ EMENDA CONSTITUCIONAL Nº 69 DE 28 DE MAIO DE 2025 Altera os arts. 37, 38 e 40 e
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-**Art. 1º** Ficam alterados os arts. 37, 38 e 40 dos Atos das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Art 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios ﬁnanceiros, com revisão após os cinco primeiros, nos termos do art. 38 a 41 deste ato das disposições Constitucionais Transitórias." (NR) "Art. 38. Ficam estabelecidos para os exercícios de 2017 a 2025, limites individualizados para as despesas primárias corrente, deduzidas das despesas com inativos e pensionistas: ................................................................................................................................................................" (NR) “Art. 40. No caso de descumprimento de limite individualizado, aplicam-se, até o ﬁnal do exercício de retorno das despesas aos respectivos limites, ao Poder ou ao órgão elencado nos incisos I a VI do caput dos arts. 38 e 38-A, deste Atos das Disposições Constitucionais Transitórias, que o descumpriu, sem prejuízo de outras medidas, as seguintes vedações: ................................................................................................................................................................"
+**Art. 1º** Ficam alterados os arts. 37, 38 e 40 dos Atos das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Art 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios financeiros, com revisão após os cinco primeiros, nos termos do art. 38 a 41 deste ato das disposições Constitucionais Transitórias." (NR) "Art. 38. Ficam estabelecidos para os exercícios de 2017 a 2025, limites individualizados para as despesas primárias corrente, deduzidas das despesas com inativos e pensionistas: ................................................................................................................................................................" (NR) “Art. 40. No caso de descumprimento de limite individualizado, aplicam-se, até o final do exercício de retorno das despesas aos respectivos limites, ao Poder ou ao órgão elencado nos incisos I a VI do caput dos arts. 38 e 38-A, deste Atos das Disposições Constitucionais Transitórias, que o descumpriu, sem prejuízo de outras medidas, as seguintes vedações: ................................................................................................................................................................"
 
 IV - admissão ou contratação de pessoal, a qualquer título, ressalvadas:
 
-a) as reposições em cargos de cheﬁa e de direção que não acarretem aumento de despesa;
+a) as reposições em cargos de chefia e de direção que não acarretem aumento de despesa;
 
 b) as reposições decorrentes de vacância de cargos efetivos ou vitalícios, ocorridas nos dois anos anteriores ao descumprimento da meta estabelecida no caput;
 
@@ -281,7 +281,7 @@ ANO XVII - N° 103 - Teresina(PI), 06 de junho de 2025.
 
 determinação legal anterior ao início da aplicação das medidas previstas neste artigo; ................................................................................................................................................................"
 
-IX - criação ou expansão de programas e linhas de ﬁnanciamento, bem como remissão, renegociação ou reﬁnanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
+IX - criação ou expansão de programas e linhas de financiamento, bem como remissão, renegociação ou refinanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
 
 X - concessão ou ampliação de incentivo ou benefício de natureza tributária.” (NR)
 
@@ -309,7 +309,7 @@ II - nos exercícios posteriores a 2026, ao valor do limite referente ao exercí
 
 **§ 2º** Os limites individualizados de que trata o caput serão corrigidos, a cada exercício, adotando-se o menor resultado entre os seguintes critérios:
 
-I - a variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geograﬁa e Estatística (IBGE), ou de outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, posteriormente acrescido de uma variação real de 2.5% (dois inteiros e cinco décimos por cento ao ano) do limite individualizado; ou
+I - a variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, posteriormente acrescido de uma variação real de 2.5% (dois inteiros e cinco décimos por cento ao ano) do limite individualizado; ou
 
 II - 70% (setenta por cento) da variação nominal da Receita Corrente Líquida - RCL, apurada no período de 12 (doze) meses encerrados em junho do exercício anterior ao que se refere a Lei Orçamentária Anual.
 
@@ -331,11 +331,11 @@ ANO XVII - N° 103 - Teresina(PI), 06 de junho de 2025. Diário da Assembleia 5
 
 V - as despesas relativas à manutenção e ao desenvolvimento do ensino; e
 
-VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao ﬁnanciamento de suas atividades ﬁnalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 desta Constituição e 168 da Constituição Federal.
+VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao financiamento de suas atividades finalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 desta Constituição e 168 da Constituição Federal.
 
 **§ 4º** A mensagem que encaminhar o projeto de lei orçamentária demonstrará a compatibilidade da programação com os limites individualizados calculados na forma prevista no § 1º deste artigo.
 
-**§ 5º** As despesas primárias correntes autorizadas na lei orçamentária anual e os respectivos créditos suplementares e especiais, inclusive reabertos, sujeitos aos limites de que trata este artigo, não poderão exceder aos valores máximos demonstrados nos termos do § 8º deste artigo.” (NR) “Art. 39-A. O Governador do Estado poderá propor, por meio de projeto de Lei Complementar, regras ﬁscais adicionais ao art. 38-A deste Atos das Disposições Constitucionais Transitórias, bem como novos instrumentos de apoio à gestão fiscal do estado.” (NR)
+**§ 5º** As despesas primárias correntes autorizadas na lei orçamentária anual e os respectivos créditos suplementares e especiais, inclusive reabertos, sujeitos aos limites de que trata este artigo, não poderão exceder aos valores máximos demonstrados nos termos do § 8º deste artigo.” (NR) “Art. 39-A. O Governador do Estado poderá propor, por meio de projeto de Lei Complementar, regras fiscais adicionais ao art. 38-A deste Atos das Disposições Constitucionais Transitórias, bem como novos instrumentos de apoio à gestão fiscal do estado.” (NR)
 
 **Art. 4º** Esta Emenda Constitucional entra em vigor na data de sua publicação. MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA, em Teresina. (PI), 28 de maio de 2025. Dep. SEVERO EULÁLIO Presidente Documento assinado eletronicamente por SEVERO MARIA EULALIO NETO - Matr.0000000-0, Presidente da ALEPI, em 06/06/2025, às 09:54, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do
 

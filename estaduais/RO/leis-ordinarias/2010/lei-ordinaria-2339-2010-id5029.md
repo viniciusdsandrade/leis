@@ -63,7 +63,7 @@ III - formular diretrizes e políticas públicas para o desenvolvimento sustent�
 
 IV - promover a gestão de áreas protegidas de uso direto e indireto para a defesa e uso sus tentável dos recursos naturais;
 
-V - realizar ações na área de infra-estrutura física que visem a minorar os desequilíbrios e- xistentes entre as regiões de desenvolvimento;
+V - realizar ações na área de infra-estrutura física que visem a minorar os desequilíbrios existentes entre as regiões de desenvolvimento;
 
 VI - implantar políticas que visem ao desenvolvimento científico e tecnológico do Estado;
 

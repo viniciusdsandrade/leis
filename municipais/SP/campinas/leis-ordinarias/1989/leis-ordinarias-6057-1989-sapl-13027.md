@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13027"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13027/13027_texto_integral.pdf"
 sha256_fonte: "66e691b23a1ef24a0cfef8e55de0d261b8288133d4618b75a2760e0c162c5cdd"
-sha256_texto: "db28ace371565a694325ea7cc4244f7485a93bc225e56df2fc6cae644adb98b3"
+sha256_texto: "c870f5e1c46732e2db0402c4d0dbb8b94346763196ab5cabb7225f9719c336f7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ REVOGA A LEI Nº 5.641, DE 13 DE DEZEMBRO DE 1985, QUE ALTERA A DENOMINAÇÃO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica revogada a Lei nº 5.641, de 13 de dezembro de 1985, que altera a denominação de vias públicas do Município de Campinas.
+**Artigo 1º** - Fica revogada a Lei nº 5.641, de 13 de dezembro de 1985, que altera a denominação de vias públicas do Município de Campinas.
 
-**Artigo 2º** ­ Fica denominada “Rua Professor Doutor Max Kaufmann” parte da Rua 1 do loteamento Jardim Colonial, com início na Rua Adelino Martins e término na Rua 1.
+**Artigo 2º** - Fica denominada “Rua Professor Doutor Max Kaufmann” parte da Rua 1 do loteamento Jardim Colonial, com início na Rua Adelino Martins e término na Rua 1.
 
-**Artigo 3º** ­ Fica denominada “Rua Alberto Belintani” a Rua 2 e parte da Rua 1 do loteamento Jardim Colonial, com início na Rua Adelino Martins e término no balão de retorno.
+**Artigo 3º** - Fica denominada “Rua Alberto Belintani” a Rua 2 e parte da Rua 1 do loteamento Jardim Colonial, com início na Rua Adelino Martins e término no balão de retorno.
 
-**Artigo 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de maio de 1989 JACÓ BITTAR Prefeito Municipal
 

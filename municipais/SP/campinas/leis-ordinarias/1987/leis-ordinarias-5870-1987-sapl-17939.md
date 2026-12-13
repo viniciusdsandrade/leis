@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17939"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17939/17939_texto_integral.pdf"
 sha256_fonte: "c3f3815c91149131928ef351923de77e92d41559742dfbcb842d07a5694ea1f9"
-sha256_texto: "1c069f198c630247bd38225ea5e282340f419457a1bc9e89a0da35381428480f"
+sha256_texto: "3ebf03086e83e16b0ca8356f3e2203763fc1ab6cb7b94337a2a6aed19d0d26d9"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,13 +29,11 @@ I – Remanescente 1, localizado na quadra A, quarteirão 2374 do Cadastro Munic
 
 II - Remanescente 2, localizado na quadra B, quarteirão 2375 do Cadastro Municipal, loteamento Vila Orozimbo Maia, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Dr. Laerte de Moraes; 8,00m em curva de concordância entre os alinhamentos da Rua Dr. Laerte de Moraes e a Avenida Praia Grande;13,00m lateralmente à direita, onde confronta com a Avenida Praia Grande; 12,10m aos fundos, onde confronta com o loteamento Jardim São Fernando e 18,58m lateralmente à esquerda, onde confronta com lote 1 da mesma quadra;
 
-III - Remanescente 3, localizado na quadra B, quarteirão 2375 do Cadastro
+III - Remanescente 3, localizado na quadra B, quarteirão 2375 do Cadastro Municipal, loteamento Vila Orozimbo Maia, com área de 5,50m2 e as seguintes
 
 medidas: 5,00m de frente pelo alinhamento da Rua Dr. Laerte de Moraes; 5,00m lateralmente à direita, onde confronta com o remanescente 2 da mesma quadra e 7,85m em curva aos fundos, onde confronta com o lote 1 da mesma quadra;
 
-IV - Remanescente 4, localizado na quadra A, quarteirão 2374 do Cadastro
-
-medidas: 5,00m de frente pelo alinhamento da Rua Dr. Laerte de Moraes; 7,85m em curva aos fundos onde confronta com a Avenida Praia Grande.
+IV - Remanescente 4, localizado na quadra A, quarteirão 2374 do Cadastro Municipal, loteamento Vila Orozimbo Maia, com área de 5,50m2 e as seguintes medidas: 5,00m de frente pelo alinhamento da Rua Dr. Laerte de Moraes; 7,85m em curva aos fundos onde confronta com a Avenida Praia Grande.
 
 **Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada a vender as áreas descritas no artigo anterior da seguinte forma:
 

@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11444.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11444/2022"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76855d3af60185723820bf0070"
 sha256_fonte: "1ffb00f696850260f0ad36350383cb872e7b52a3cd96bc47543723f2206462f7"
-sha256_texto: "f207c321ab974c0bac758159e7ccd74cc55465dfc6205a1479622a05bd164973"
+sha256_texto: "b92feeb46a64cafbc4c195ccf9abbd0584a169b9b9e2dfb592bd131cfe74e352"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o modelo do cordão de identificação"
 revogada: null
 ---
 
@@ -67,3 +68,4 @@ ANEXO ÚNICO
 
 Modelo do cordão de girassol:
 
+[imagem não transcrita]

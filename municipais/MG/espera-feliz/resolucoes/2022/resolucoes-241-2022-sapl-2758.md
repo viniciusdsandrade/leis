@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.esperafeliz.mg.leg.br/norma/2758"
 fonte_texto: "https://sapl.esperafeliz.mg.leg.br/ta/49/text"
 sha256_fonte: "24c71c3a2bc99d39a60baa9c14fc93abf47ac6344ea4b5984603952c89b73ce4"
-sha256_texto: "bdc64265ec16db5c154396400f932575f7c910f0b12a8d926dc260d39dcc71ba"
+sha256_texto: "e446139894d0db8c6eb0c4894f5be789c2ffa2525a32685487b5a8089568da06"
 capturado_em_fonte: "2026-10-28T10:28:19.792158-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -143,7 +143,7 @@ desenvolver ações de preparo e programas de aposentadoria dos servidores;
 
 XVII –
 
-promover a valorização humana dos servidores, proporcionando bem- estar e qualidade de vida, por meio de ações e atividades.
+promover a valorização humana dos servidores, proporcionando bem-estar e qualidade de vida, por meio de ações e atividades.
 
 
 Art. 4º.

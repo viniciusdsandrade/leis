@@ -465,7 +465,7 @@ IV - Requerimento objetivo de providências.
 
 **Art. 51** A Comissão Regional Eleitoral elaborará um relatório circunstanciado dos fatos e da instrução, manifestando-se ao final sobre seu convencimento, decidindo o mérito sobre a procedência ou improcedência da representação ou denúncia.
 
-**Art. 52** Proferida a decisão pela Comissão Regional Eleitoral, será dada ciência às partes, abrindo- se o prazo de 3 (três) dias úteis para interposição de recurso à Comissão Nacional Eleitoral.
+**Art. 52** Proferida a decisão pela Comissão Regional Eleitoral, será dada ciência às partes, abrindo-se o prazo de 3 (três) dias úteis para interposição de recurso à Comissão Nacional Eleitoral.
 
 **Art. 53** O recurso deverá ser protocolado no CRESS por escrito, devidamente fundamentado e instruído, para que seja remetido à Comissão Nacional Eleitoral.
 

@@ -21,7 +21,7 @@ CONSIDERA de Utilidade Pública a Associação Comunitária do Alvorada I.
 
 **Art. 1º** - Fica considerado de utilidade pública a ASSOCIAÇÃO COMUNITÁRIA DO ALVORADA I.
 
-Parágrafo Único - Incumbe a Secretaria de Estado de Jus-tiça, o exame da documentação a que se refere a Lei nº 86, de 04.12.63 , alterada pela Lei nº 15, de 01.08.86.
+Parágrafo Único - Incumbe a Secretaria de Estado de Justiça, o exame da documentação a que se refere a Lei nº 86, de 04.12.63 , alterada pela Lei nº 15, de 01.08.86.
 
 **Art. 2º** - Revogam-se as disposições em contrário. MLMF:.
 

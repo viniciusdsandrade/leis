@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 
 Autor Lep. homizinho Joebe D.O. N° 096 de 27 / 06 12014 Assembléia Legislativa do Estado de Rondônia
 
-DECRETO LEGISLATIVO N° 550, DE 25 DE JUNHO DE 2014. Concede o Título Honorífico de Cida- dão do Estado de Rondônia ao Senhor Joaquim Nonato da Silva.
+DECRETO LEGISLATIVO N° 550, DE 25 DE JUNHO DE 2014. Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Joaquim Nonato da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor JOAQUIM NONATO DA SILVA, pelos relevantes serviços prestados ao Esta- do de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor JOAQUIM NONATO DA SILVA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 25 de junho de 2014. Deputado HERMINIO COELHO Presidente - ALF/RO Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76801-911 - Fones: (69) 3216-2800 / 3216-2824 - site: www.ale.ro.gov.br

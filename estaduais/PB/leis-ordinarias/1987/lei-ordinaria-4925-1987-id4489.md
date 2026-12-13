@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica denominado de "PREFEITO MANOELDE FARIAS GURJÃO", o Posto de Saúde do Município de Gurjão, deste Estado.
 
-**Art. 28** - Esta Lei entrará em vigor na data da sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 16 de junho de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 28** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de junho de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLIC DO NO D. OFICIAL DESTA DATA Im 171 06 / 1982 SEORELARIA DO GOVERNO

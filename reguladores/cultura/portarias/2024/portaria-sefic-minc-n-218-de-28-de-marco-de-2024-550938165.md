@@ -6649,7 +6649,7 @@ Cidade: Monte Alto - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222918 - Requalificacao do Forum Landi em BelÃ©m-PA
+222918 - Requalificacao do Forum Landi em Belém-PA
 
 Instituto Pedra
 
@@ -9193,7 +9193,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 235809 - Plataforma de Realidade Aumentada no Museu Shunji Nishimura: A História da Agricultura Moderna no Brasil
 
-FundaÃ§Ã£o Shunji Nishimura de Tecnologia
+Fundação Shunji Nishimura de Tecnologia
 
 CNPJ/CPF: 51.497.477/0001-65
 

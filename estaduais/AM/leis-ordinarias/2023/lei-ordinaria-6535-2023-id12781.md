@@ -43,7 +43,7 @@ e) a hormonioterapia individualizada, inclusive com a distribuição gratuita de
 
 f) a avaliação anual individualizada da relação risco/benefício da terapêutica empregada;
 
-g) o acesso a alternativas que combatam os desequilíbrios do climatério e pós- climatério, seus efeitos colaterais e riscos da reposição hormonal clássica;
+g) o acesso a alternativas que combatam os desequilíbrios do climatério e pós-climatério, seus efeitos colaterais e riscos da reposição hormonal clássica;
 
 II – promover campanhas publicitárias institucionais, seminários, palestras e cursos teóricos e práticos sobre as indicações e contraindicações da Terapia de Reposição Hormonal (TRH).
 

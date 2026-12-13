@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002737
 
-Estabelece novo formulario para prestacao de informa- coes relativas a tarifas bancarias.
+Estabelece novo formulario para prestacao de informacoes relativas a tarifas bancarias.
 
 Para a prestacao das informacoes requeridas pelo art. 3. da Resolucao n. 2.303, de 25.07.96, com a redacao que lhe foi dada pelo art. 1. da Resolucao n. 2.343, de 19.12.96, estabelecemos modelo padrao de formulario relacionando produtos e servicos cuja alteracao no valor tarifado deve ser informada ao Banco Central no prazo determinado pelas citadas normas.
 
-2. O formulario ora instituido substitui e unifica aqueles divulgados pelas Cartas-Circulares ns. 2.714, de 14.01.97 e 2.727, de 26.03.97, e estara disponivel nas Delegacias Regionais des- te Banco a partir de 26.05.97.
+2. O formulario ora instituido substitui e unifica aqueles divulgados pelas Cartas-Circulares ns. 2.714, de 14.01.97 e 2.727, de 26.03.97, e estara disponivel nas Delegacias Regionais deste Banco a partir de 26.05.97.
 
 3. No preenchimento desse formulario, cumpre observar que:
 
-a) os codigos dos produtos ou servicos nele impres- sos nao podem ser alterados, nem a ele serao acrescidos codigos cria- dos pelas proprias instituicoes informantes;
+a) os codigos dos produtos ou servicos nele impressos nao podem ser alterados, nem a ele serao acrescidos codigos criados pelas proprias instituicoes informantes;
 
 b) as informacoes nao tem carater periodico e so serao prestadas novamente se houver alteracao de valor;
 

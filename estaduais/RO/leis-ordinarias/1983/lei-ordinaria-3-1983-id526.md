@@ -107,7 +107,7 @@ Artigo 39-0 servidor designado para ocupar função de Secretaria, Assistência 
 
 GOVERNADORIA 05
 
-Artigo 49 - As despesas decorrentes da aplicação desta Lei, serão atendidas com recursos pró prios do orçamento da Assembléia Legislativa de Rondônia, fi cando autorizada a suplementação, se for necessária.
+Artigo 49 - As despesas decorrentes da aplicação desta Lei, serão atendidas com recursos pró prios do orçamento da Assembléia Legislativa de Rondônia, ficando autorizada a suplementação, se for necessária.
 
 Artigo 59 - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contra rio.
 

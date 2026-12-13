@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "78eaa4c4692e8756ecec3f27a4b3b067d451b8c3684f389e5650f220bfba6d87"
-sha256_texto: "2ac62af713baf42a07b0683344bba6ff20242c8b0486260c9b58ec3452a7065d"
+sha256_texto: "1827bc41bfbf7d96447c285a1d40368f96a287a2838255be5f9943b2dd9b2afc"
 publicacao: "DOM nº 9331 de 18/08/2026"
 data_publicacao: 2026-08-18
 codigo_identificador: "DOM-9331-LO-10027"
@@ -40,7 +40,7 @@ art. 5º, inciso XXIV, da Constituição Federal.
 
 **§1°** O desapropriado deverá apresentar para registro no Cartório de imóveis competente, no prazo de até 30 (trinta) dias de lavratura, a escritura pública de desapropriação, sob pena de suspensão da utilização do crédito até a comprovação do registro da escritura.
 
-**§ 2º** O crédito constituído poderá ser transferido a terceiros, por cessão civil e registro em sistema eletrônico próprio, hipótese em que o terceiro adquirente poderá ­ utilizá-lo nas mesmas condições previstas nesta Lei, vedada a transferência para entes de direito público.
+**§ 2º** O crédito constituído poderá ser transferido a terceiros, por cessão civil e registro em sistema eletrônico próprio, hipótese em que o terceiro adquirente poderá - utilizá-lo nas mesmas condições previstas nesta Lei, vedada a transferência para entes de direito público.
 
 **§ 3º** A transferência a terceiros deverá ser comunicada ao órgão municipal competente para averbação e controle.
 

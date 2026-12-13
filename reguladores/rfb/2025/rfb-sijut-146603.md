@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146603
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146603/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146603"
-sha256_texto: "30a6d9c0e8a03b4aa46bd1f1bb808e0cf45a74b99824fe545484502b767cb3eb"
+sha256_texto: "295f50346a8f4d4eac6bd7a112bee09c45388182c46bacd88d5978549affae7c"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98258, de 10 de setembro de 2025
@@ -34,7 +34,7 @@ INTERESSADO CLICAR PARA INSERIR O NOME
 
 CNPJ/CPF 00.000.000/0000-00
 
-Assunto: Classificação de Mercadorias Código NCM: 2918.11.00 Mercadoria: Lactato de hexadecila (CAS 35274-05-6), contendo álcool cetílico como impureza (menos de 10 %, em massa), na forma de matéria- prima não convertida, apresentado sob a forma de cera, utilizado na
+Assunto: Classificação de Mercadorias Código NCM: 2918.11.00 Mercadoria: Lactato de hexadecila (CAS 35274-05-6), contendo álcool cetílico como impureza (menos de 10 %, em massa), na forma de matéria-prima não convertida, apresentado sob a forma de cera, utilizado na
 
 fabricação de cosméticos como emoliente e dispersante de pigmentos, acondicionado em tambores com capacidade de 13 kg, comercialmente denominado “lactato de cetila”. Dispositivos Legais: RGI/SH 1 (Notas 1 a) e 5 A) do Capítulo 29) e RGI/SH 6 da NCM, constante da TEC, aprovada pela Resolução Gecex nº 272, de 2021, e da Tipi, aprovada pelo Decreto nº 11.158, de 2022, e subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 1992 e atualizadas pela Instrução Normativa RFB nº 2.169, de 2023.
 

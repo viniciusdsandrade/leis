@@ -243,7 +243,7 @@ IV - aprovação em curso de formação ministrado pela Academia do Professor, n
 
 V - outros requisitos legais que a investidura no cargo exigir.
 
-**Art. 20.** O concurso público para provimento na carreira de Profissional da Educação Básica reger- se-á pela legislação vigente e pelo edital a ser expedido pelo órgão competente, sendo que o respectivo edital deverá atender às demandas por Município e/ou localidade, além de formar cadastro de reserva.
+**Art. 20.** O concurso público para provimento na carreira de Profissional da Educação Básica reger-se-á pela legislação vigente e pelo edital a ser expedido pelo órgão competente, sendo que o respectivo edital deverá atender às demandas por Município e/ou localidade, além de formar cadastro de reserva.
 
 **Art. 21.** As provas do concurso público para provimento na carreira de Profissional da Educação Básica deverão abranger os aspectos de formação geral e de formação específica, em consonância com a habilitação exigida para o cargo, podendo o concurso ser constituído de provas objetiva, subjetiva e de prática docente.
 
@@ -565,7 +565,7 @@ III - ter liberdade de escolha e utilização de materiais e procedimentos didá
 
 IV - não sofrer qualquer tipo de discriminação moral ou material decorrente de sua opção profissional, ficando o infrator sujeito às penalidades previstas na legislação vigente;
 
-V - ter acesso às condições necessárias para a publicação de trabalhos e livros didáticos ou técnico- científicos que atendam à Política Educacional do Estado de Rondônia; e
+V - ter acesso às condições necessárias para a publicação de trabalhos e livros didáticos ou técnico-científicos que atendam à Política Educacional do Estado de Rondônia; e
 
 VI - reunir-se para tratar de assuntos de interesse da categoria e da educação em geral, sem prejuízo das atividades escolares.
 

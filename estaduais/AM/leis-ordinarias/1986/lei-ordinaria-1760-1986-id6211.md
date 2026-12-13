@@ -23,7 +23,7 @@ Lei nº 1.666 de 9 de novembro de 1984 e dá outras providências.
 
 **Art. 1º** - Aplicam-se aos servidores do Instituto de Tecnologia da Amazônia - UTAM os artigos 8º, 9º e 10 da Lei nº 1666, de 09 de novembro de 1984.
 
-**Art. 2º** - O prazo a que se refere o "caput" do artigo 8º da Lei nº 1666, de 04 de novembro de 1984, será contado a par-tir da data da publicação desta Lei.
+**Art. 2º** - O prazo a que se refere o "caput" do artigo 8º da Lei nº 1666, de 04 de novembro de 1984, será contado a partir da data da publicação desta Lei.
 
 **Art. 3º** - O Chefe do Poder Executivo, após a aplica-ção dós dispositivos referidos no artigo 1º, organizará os Quadros de Pessoal do Instituto, observando a Tabela de Salários vigente para as Secretarias e Autarquias estaduais.
 

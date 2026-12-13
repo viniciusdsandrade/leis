@@ -21,11 +21,11 @@ Dispõe sobre o licenciamento ambiental de obras de saneamento.
 
 CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso III do artigo 7o e artigo 48 do Decreto nº 88.351, de 1º de junho de 1983175 e, Considerando que as obras de saneamento podem causar modificações ambientais; Considerando que essas modificações podem ser avaliadas por critérios técnico-cien- tíficos; Considerando que obras de saneamento também estão sujeitas a licenciamento; Considerando que as obras de saneamento estão diretamente ligadas a problemas de medicina preventiva e de saúde pública, resolve:
 
-**Art. 1o** Ficam sujeitas a licenciamento as obras de saneamento para as quais seja pos- sível identificar modificações ambientais significativas.
+**Art. 1o** Ficam sujeitas a licenciamento as obras de saneamento para as quais seja possível identificar modificações ambientais significativas.
 
 **Parágrafo único.** Para os efeitos desta Resolução, são consideradas significativas e, portanto, objeto de licenciamento, as obras que por seu porte, natureza e peculiaridade sejam assim consideradas pelo órgão licenciador e necessariamente as atividades e obras relacionadas no artigo 3o desta Resolução.
 
-**Art. 2o** Na elaboração do projeto o empreendedor deverá atender aos critérios e parâ- metros estabelecidos previamente pelo órgão ambiental competente.
+**Art. 2o** Na elaboração do projeto o empreendedor deverá atender aos critérios e parâmetros estabelecidos previamente pelo órgão ambiental competente.
 
 **Art. 3o** Ficam sujeitas a licenciamento as obras de sistemas de abastecimento de água sistemas de esgotos sanitários, sistemas de drenagem e sistemas de limpeza urbana a seguir especificadas:
 
@@ -65,7 +65,7 @@ b) atividades e obras de coleta, transporte, tratamento e disposição final de 
 
 **Art. 6o** O licenciamento previsto nesta Resolução só se tornará exigível após a fixação de critérios e padrões pelo órgão ambiental competente, que para isso terá o prazo máximo de 180 (cento e oitenta) dias.
 
-**Art. 7o** Esta Resolução entrará em vigor na data de sua publicação, revogadas dispo- sições em contrário.
+**Art. 7o** Esta Resolução entrará em vigor na data de sua publicação, revogadas disposições em contrário.
 
 JOÃO ALVES FILHO - Presidente de Conselho
 

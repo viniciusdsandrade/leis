@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 91/63 PROCESSO 1345
 fonte: "https://sapl.campinas.sp.leg.br/norma/12890"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12890/12890_texto_integral.pdf"
 sha256_fonte: "ce3b906a42f1c540f167968b088658ed5bf68bec5d8877349774433eda2454a1"
-sha256_texto: "983bab770a172e3e2a122d24b8a177081ae3985007c1d8265ffc5bb388485052"
+sha256_texto: "f0330f0529096313f65531ba0fca05e7c4fdf4e266c4ab3a3e2c74573a448dbd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE LOURENÇO JOSÉ ALVES A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Lourenço José Alves a Rua 1 do Jardim Nova Sousas, do Distrito de Sousas, e que tem início na Rua 5 do mesmo loteamento das Paineiras, que tem início na Rua 1 do mesmo loteamento.
+**Artigo 1°** - Fica denominada Lourenço José Alves a Rua 1 do Jardim Nova Sousas, do Distrito de Sousas, e que tem início na Rua 5 do mesmo loteamento das Paineiras, que tem início na Rua 1 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 18 de setembro de 1963.
 

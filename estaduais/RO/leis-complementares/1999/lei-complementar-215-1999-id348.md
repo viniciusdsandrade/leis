@@ -231,7 +231,7 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA ERRATA A Lei Complementar n° 215
 
 III - promover a integração das ações nas áreas de defesa agrosilvopastoril nos níveis Federal, Estadual e Municipal;
 
-VII - apresentar à Secretaria de Estado da Agricultura e Re- forma Agrária ou à Instituição que a suceder, as propostas de planejamento e progra- mas anuais e plurianuais de defesa agrosilvopastoril, com a ordenação prioritária dos projetos que os integrem e a identificação dos ógãos executores;
+VII - apresentar à Secretaria de Estado da Agricultura e Reforma Agrária ou à Instituição que a suceder, as propostas de planejamento e programas anuais e plurianuais de defesa agrosilvopastoril, com a ordenação prioritária dos projetos que os integrem e a identificação dos ógãos executores;
 
 **Art. 8°** - 11 -
 
@@ -241,7 +241,7 @@ h) representante das Associações de Criadores do Estado de Rondônia;
 
 **Parágrafo único** - No Estatuto a que se refere este artigo, constará além dos objetivos, do patrimônio, dos recursos financeiros, na forma desta
 
-Lei Complementar, o detalhamento da estrutura organizacional, a composição, com- petência e responsabilidades inerentes aos Órgãos Deliberativos, Executores e demais órgãos, as respectivas atribuições, as competências de seus diregentes e outras condi- ções legais e pertinentes, no que esta Lei Complementar for omissa.
+Lei Complementar, o detalhamento da estrutura organizacional, a composição, competência e responsabilidades inerentes aos Órgãos Deliberativos, Executores e demais órgãos, as respectivas atribuições, as competências de seus diregentes e outras condições legais e pertinentes, no que esta Lei Complementar for omissa.
 
 **Art. 24** - Esta Lei Complementar entrará em vigor na data de sua publicação.
 
@@ -249,9 +249,9 @@ ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA LEIA-SE:
 
 **Art. 3°** -
 
-III - promover a integração das ações nas áreas de defesa sani- tária e agrosilvopastoril nos níveis Federal, Estadual e Municipal;
+III - promover a integração das ações nas áreas de defesa sanitária e agrosilvopastoril nos níveis Federal, Estadual e Municipal;
 
-VII - apresentar à Secretaria de Estado da Agricultura e Re- forma Agrária ou à Instituição que a suceder, as propostas de planejamento e progra- mas anuais e plurianuais de defesa sanitária e agrosilvopastoril, com a ordenação prioritária dos projetos que os integrem e a identificação dos ógãos executores;
+VII - apresentar à Secretaria de Estado da Agricultura e Reforma Agrária ou à Instituição que a suceder, as propostas de planejamento e programas anuais e plurianuais de defesa sanitária e agrosilvopastoril, com a ordenação prioritária dos projetos que os integrem e a identificação dos ógãos executores;
 
 **Art. 8°** -
 
@@ -263,20 +263,20 @@ h) representante das Associações de Criadores do Estado de Rondônia - ACER;
 
 **Parágrafo único** - No Estatuto a que se refere este artigo, constará além dos objetivos, do patrimônio, dos recursos financeiros, na forma desta
 
-Lei Complementar, o detalhamento da estrutura organizacional, a composição, com- petência e responsabilidades inerentes aos Orgãos Deliberativos, Executivos e demais órgãos, as respectivas atribuições, as competências de seus diregentes e outras condi- ções legais e pertinentes, no que esta Lei Complementar for omissa
+Lei Complementar, o detalhamento da estrutura organizacional, a composição, competência e responsabilidades inerentes aos Orgãos Deliberativos, Executivos e demais órgãos, as respectivas atribuições, as competências de seus diregentes e outras condições legais e pertinentes, no que esta Lei Complementar for omissa
 
 **Art. 24** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
 180 N73520:/9 110 /09ł ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI COMPLEMENTAR N° 215, 19 DE JULHO DE 1999. Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei Complementar n° 215, de 19 de julho de 1999, que "Cria a Agência de Defesa Sanitária Agrosilvopastoril do Esta- do de Rondônia - IDARONại A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo as seguintes partes da Lei Complementar n° 215, de 19 de julho de 1999.
+LEI COMPLEMENTAR N° 215, 19 DE JULHO DE 1999. Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei Complementar n° 215, de 19 de julho de 1999, que "Cria a Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARONại A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo as seguintes partes da Lei Complementar n° 215, de 19 de julho de 1999.
 
 Art. 16- .
 
-**Parágrafo único** - A realização de concurso público somente pode- rá ocorrer após serem aproveitados todos os servidores públicos estaduais disponíveis, em função dos órgãos extintos no art. 22 desta Lei Complementar.
+**Parágrafo único** - A realização de concurso público somente poderá ocorrer após serem aproveitados todos os servidores públicos estaduais disponíveis, em função dos órgãos extintos no art. 22 desta Lei Complementar.
 
 **Art. 17** - .
 
 **Parágrafo único** - O servidor citado no "caput" deste artigo e no
 
-art. 18, receberá complementação salarial, caso a sua remuneração seja inferior à remu- neração referente ao mesmo cargo do quadro de pessoal próprio da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON. ASSEMBLÉIA LEGISLATIVA, 05 de outubro de 1999.
+art. 18, receberá complementação salarial, caso a sua remuneração seja inferior à remuneração referente ao mesmo cargo do quadro de pessoal próprio da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON. ASSEMBLÉIA LEGISLATIVA, 05 de outubro de 1999.

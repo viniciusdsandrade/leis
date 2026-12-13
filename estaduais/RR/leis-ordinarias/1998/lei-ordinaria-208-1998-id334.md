@@ -55,4 +55,4 @@ Palácio Senador Hélio Campos - RR, 03 de julho de 1998.
 
 NEUDOMEJBQCAMPOS Uovernador^o Estado de Roraima
 
-Praça do Centro Ch-ico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
+Praça do Centro Chico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970

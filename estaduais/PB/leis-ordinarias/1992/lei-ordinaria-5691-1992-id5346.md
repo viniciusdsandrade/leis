@@ -19,7 +19,7 @@ LI!! N.0 !io.6~~ do 22 ele 1i ~2 "" n!i~Õe eobro o limite ~R nbert ura U-. êi'
 
 O GOVF.RNAOüll DO ES'l'A!>O OA l'A'P.l\hll\: l·•~U "1l'lt'r ~11~ n Pod«r L<l1:M1tívu Ji:.:l'fl& e ci.1 io,l1lcln1ln ~ 'lcguintc 1."i;
 
-**Art. 19** - rio• o Pocltlll' 1:1<ecut1vo aut1>r hoa•> a Ml evnr mentu co autol'~~·­ d., 25~ 11"~"' 40• o Urnitto ac: abertu ra dA o>.'idi to• auple ele 26 de dez•m lno de do no u·ti;o 79, "' HU" ino:l.l o», dn r.ei n9 5.530 , 1991.
+**Art. 19** - rio• o Pocltlll' 1:1<ecut1vo aut1>r hoa•> a Ml evnr mentu co autol'~~·- d., 25~ 11"~"' 40• o Urnitto ac: abertu ra dA o>.'idi to• auple ele 26 de dez•m lno de do no u·ti;o 79, "' HU" ino:l.l o», dn r.ei n9 5.530 , 1991.
 
 i'l\Ll\CT O
 

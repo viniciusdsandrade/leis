@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8445"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8445/8445_texto_integral.pdf"
 sha256_fonte: "0e90e8f83d8d8d6f54eea79e3b6f5c451826670f65fa8f4960986bcfb12ec98b"
-sha256_texto: "4b71efb206073a6554f98f3de344dfe813bc1815f3ffbaf61d06733005faf934"
+sha256_texto: "6fc27985fa091473d7c7b2244645d72b4b86fd25ad526b9630d3dc0ec4690e36"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.338 DE 19 DE AGOSTO DE 2005 DENOMINA PRAÇA MARIA SOARES LEMOS UMA P
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada PRAÇA MARIA SOARES LEMOS, a Praça 06 do Arruamento e Loteamento Jd. Nova Europa continuação, perimetrada pelas Av. Baden Powell, Av. Estados Unidos, término da Av. Ralpho Leite de Barros e Av. Pirangi.
+**Art. 1º** - Fica denominada PRAÇA MARIA SOARES LEMOS, a Praça 06 do Arruamento e Loteamento Jd. Nova Europa continuação, perimetrada pelas Av. Baden Powell, Av. Estados Unidos, término da Av. Ralpho Leite de Barros e Av. Pirangi.
 
-**Art. 2º** ­ Esta lei entra em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de agosto de 2005. DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 95/027.862
+**Art. 2º** - Esta lei entra em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de agosto de 2005. DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 95/027.862

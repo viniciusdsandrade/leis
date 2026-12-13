@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 606 de 13 de de 19 51. novembro Reestrutura o Quadro Efetivo dę Oficiais do Estado Faior da Po- lícia 'ilitar do Estado.
+LEI N. 606 de 13 de de 19 51. novembro Reestrutura o Quadro Efetivo dę Oficiais do Estado Faior da Polícia 'ilitar do Estado.
 
 O Governador do Estado da Paraíba, Taro saber que o Poder Legislativo decreta e eu sanciono a peruinte Lei: Art. lº - O luadro de Oficiais do Estado iaior da Polícia 'ilitar do Estado tera o efetivo de seis (6) oficiais, distribuidos os seus componentes de acôrdo com a relação anera à presente Lei.
 

@@ -21,8 +21,8 @@ LEI N. 3.635, , de 23 de novembro Reconhece de utilidade públi de Datilogra- ca
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Es- cola Noderna de Datilografia Luther King, com séde È rua 13 de Maio 1123, ne cidade de João Perco:,
+**Art. 10** - Fica reconhecida de utilidade pública a Escola Noderna de Datilografia Luther King, com séde È rua 13 de Maio 1123, ne cidade de João Perco:,
 
-**Art. 20** - Esta Lei entrará en vigor no data de sua publicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíbo, em João Pes- soa, 23 de novenbro de 1970; 820 da Proclanação da Repúblico.
+**Art. 20** - Esta Lei entrará en vigor no data de sua publicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíbo, em João Pessoa, 23 de novenbro de 1970; 820 da Proclanação da Repúblico.
 
 GOVERNADOR O CA S PUBLICADO NO 11. OFICIAL DEST / 19/0

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/42"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2025/42/resolucao_11.pdf"
 sha256_fonte: "c55c30e0c8043ca576ad110769158f6c9e789a8b6b478774d64f820deab43a35"
-sha256_texto: "5cddec3fa7b9fef4b8158f6d736bb74b6e49964e36c6e35237091fd333b850de"
+sha256_texto: "7b13f4853b52346d28f5a873a124f3a899d881a847bc18c2d388e8214fd56e50"
 baixado_em: "2026-10-20"
 ---
 
@@ -67,7 +67,7 @@ manifestamente incompetente.
 
 **§ 3º** - Quando a remessa referida no parágrafo anterior não for possível, o interessado deverá ser comunicado imediatamente do fato para adoção das providências necessárias.
 
-**Art. 5º** - As exigências necessárias para o requerimento serão feitas desde logo e de uma só vez ao interessado, justificando- se exigência posterior apenas em caso de dúvida superveniente.
+**Art. 5º** - As exigências necessárias para o requerimento serão feitas desde logo e de uma só vez ao interessado, justificando-se exigência posterior apenas em caso de dúvida superveniente.
 
 **Art. 6º** - Não será exigida prova de fato já comprovado pela apresentação de documento ou informação válida.
 

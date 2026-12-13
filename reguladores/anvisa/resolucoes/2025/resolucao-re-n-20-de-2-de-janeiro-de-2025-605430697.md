@@ -106,7 +106,7 @@ CATÉTER DE DUPLO LÚMEN MAHURKAR
 
 8032 - MATERIAL - Revalidação de Registro de Família / 1301940241
 
-Sistema de cirurgia assistida por robô Hugo
+Sistema de cirurgia assistida por robô Hugo™
 
 25351.063585/2022-33 / 10349001280
 
@@ -244,7 +244,7 @@ Sistema de Sling para Pacientes do Sexo Masculino Virtue
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 DERMILON PELÍCULA PROTETORA - LENÇO UMEDECIDO
 
@@ -382,7 +382,7 @@ Sistema Cirúrgico Robótico da Vinci - Intuitive Surgical / Endoscopic Instrume
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-ELITA Femtosecond Laser System
+ELITA™ Femtosecond Laser System
 
 25351.641271/2023-65 / 80147060192
 
@@ -532,7 +532,7 @@ EQUIPAMENTO LASER PARA ESTÉTICA
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 

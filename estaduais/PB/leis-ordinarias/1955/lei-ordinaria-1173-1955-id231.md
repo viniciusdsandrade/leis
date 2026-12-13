@@ -21,9 +21,9 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legiglativo decreta 
 
 **Art. 1°** - Ficam criados no Quadro Permanente do Estado, incluidos na tabela de isolados, quatro (4) cargos de professor, Padrão Gi, de provimento efetivo, com a lotação de seus ocupantes fixada na Escola Profissional "Presidente Jo a o Pessoa"•
 
-**Art. 20** - Os cargos referidos no artigo ante- rior só poderão ser providos por professoras diplomadas, de pre ferência as que tiverem concluido o curso pedagógico.
+**Art. 20** - Os cargos referidos no artigo anterior só poderão ser providos por professoras diplomadas, de pre ferência as que tiverem concluido o curso pedagógico.
 
-Art. 3ª - Fica o Poder Executivo autorizado a abrir o crédito especial destinado a atender à despesa com a e- xecução da presente Lei.
+Art. 3ª - Fica o Poder Executivo autorizado a abrir o crédito especial destinado a atender à despesa com a execução da presente Lei.
 
 Art. 4ª - Esta le1 entrará em vigor na datade sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 28 de março de 1955, 679 da Proclamação da Repú - blica.
 

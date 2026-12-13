@@ -43,7 +43,7 @@ II - Ao Sul: com o Município de Cabuti nas proximida - des de Campos Novos.
 
 III - A Leste: com o Municipil de Barra de Santa Rosa.
 
-IV - A Oeste: com os Municipios de Pedra Lavrada e Pi- cui.
+IV - A Oeste: com os Municipios de Pedra Lavrada e Picui.
 
 \_\_ \_ \_\_ \_.\_\_\_ . . . .\_.... \_\_\_.. \_..,,,, .... ~
 

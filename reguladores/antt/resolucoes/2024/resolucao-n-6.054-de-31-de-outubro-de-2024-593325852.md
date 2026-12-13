@@ -33,7 +33,7 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **§ 1º** A implementação do PPD atenderá às formas e requisitos estabelecidos em resolução específica.
 
-**§ 2º** Os contratos vigentes celebrados sem previsão de PPD serão aditados, com previsão do montante devido em razão da recomposição do equilíbrio econômico- financeiro do contrato, cujos efeitos incidirão em revisão extraordinária ou quinquenal.
+**§ 2º** Os contratos vigentes celebrados sem previsão de PPD serão aditados, com previsão do montante devido em razão da recomposição do equilíbrio econômico-financeiro do contrato, cujos efeitos incidirão em revisão extraordinária ou quinquenal.
 
 **Art. 3º** Para cumprimento do descanso exigido no art. 67-C, da Lei nº 9.503, de 1997 (Código de Trânsito Brasileiro), caberá à concessionária da rodovia federal elaborar estudo locacional específico da rodovia concedida que, no mínimo, deverá indicar:
 

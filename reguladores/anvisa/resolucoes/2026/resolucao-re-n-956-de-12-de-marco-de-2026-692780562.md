@@ -482,31 +482,31 @@ Accutron HP-D
 
 MICROPORT SCIENTIFIC VASCULAR BRASIL LTDA / 29.182.018/0001-33
 
-Cateter de Ablação com Irrigação 3D FireMagic
+Cateter de Ablação com Irrigação 3D FireMagic™
 
 25351.692608/2018-35 / 81667100000
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 1532744251
 
-Cateter de Ablação Cardíaca por Radiofrequência FireMagic
+Cateter de Ablação Cardíaca por Radiofrequência FireMagic™
 
 25351.694968/2018-71 / 81667100013
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 1532776250
 
-Cateter Diagnóstico de Curva Dirigível EasyFinder
+Cateter Diagnóstico de Curva Dirigível EasyFinder™
 
 25351.694926/2018-31 / 81667100004
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 1533019258
 
-Cateter de Mapeamento Circular Easyloop
+Cateter de Mapeamento Circular Easyloop™
 
 25351.694962/2018-02 / 81667100009
 
 8058 - EQUIPAMENTO - Revalidação de Registro de Sistema/Família de Equipamentos deMédio e Pequeno Porte / 1537177257
 
-Cateter Diagnóstico de Curva Fixa Easyfinder
+Cateter Diagnóstico de Curva Fixa Easyfinder™
 
 25351.694942/2018-23 / 81667100008
 
@@ -622,7 +622,7 @@ PINÇA MONOPOLAR HEMOSTÁTICA PARA BISTURI
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Quartet MRI
+Quartet™ MRI
 
 25351.400180/2016-07 / 10332340401
 

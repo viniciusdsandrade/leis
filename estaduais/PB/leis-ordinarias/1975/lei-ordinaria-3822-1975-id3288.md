@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA dezembro de 19 75 , de 09 de
 
-LEI N.°3.822 Autoriza o Poder Exe- cutivo a permutar terreno, o da outras providencias.
+LEI N.°3.822 Autoriza o Poder Executivo a permutar terreno, o da outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a permutar a quadra nº 33 (trinta e três), con 9.570 m2 (nove mil quinhentos e setenta metros quadrados), lote 17, localizado no lo teamento Acauã, do bairro de Catolé, antigo Prado, da cidade de Campina Grande, pela quadra de nº 31 (trinta e um), com 9.940 m2 (nove mil novecentos e quarenta metros quadrados), no mesmo lote e igual localização, pertencente à Prefeitura ¡unicipal de Campi- na Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a permutar a quadra nº 33 (trinta e três), con 9.570 m2 (nove mil quinhentos e setenta metros quadrados), lote 17, localizado no lo teamento Acauã, do bairro de Catolé, antigo Prado, da cidade de Campina Grande, pela quadra de nº 31 (trinta e um), com 9.940 m2 (nove mil novecentos e quarenta metros quadrados), no mesmo lote e igual localização, pertencente à Prefeitura ¡unicipal de Campina Grande.
 
-**Parágrafo único** - O terreno a ser adquirido, na forma do presente artigo, destinar-se-á à construção do Colé- gio Integrado de 28 Grau, para cumprimento do II Acordo iNC-BIRD. ' Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Fessoa, 09 de dezembro de 1975; 87º da Proclanação da Repú- blica.
+**Parágrafo único** - O terreno a ser adquirido, na forma do presente artigo, destinar-se-á à construção do Colégio Integrado de 28 Grau, para cumprimento do II Acordo iNC-BIRD. ' Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Fessoa, 09 de dezembro de 1975; 87º da Proclanação da República.

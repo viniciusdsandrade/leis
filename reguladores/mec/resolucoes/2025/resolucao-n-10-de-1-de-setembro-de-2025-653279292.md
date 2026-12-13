@@ -45,7 +45,7 @@ Modificar os artigos abaixo da Resolução CONSU nº 004/2020, de 15 de junho de
 
 **Art. 3º** A Extensão é um dos compromissos da UFSJ para com outros setores da sociedade e um Processo Acadêmico desenvolvido por meio de programas, projetos, cursos, oficinas, eventos e prestação de serviços, que proporcionam o relacionamento entre a Universidade e a comunidade externa, desenvolvido, prioritariamente, em comunidades locais e/ou regionais no âmbito da abrangência da UFSJ, de modo a promover uma ecologia de saberes, visando à superação das desigualdades sociais e condições de precariedade da condição humana.
 
-**Parágrafo único.** Os projetos e/ou programas de Extensão previstos nos Projetos Pedagógicos dos Cursos de Graduação e nos regulamentos dos Programas de Pós- graduação são desenvolvidos como a unidade curricular "Formação em Extensão".
+**Parágrafo único.** Os projetos e/ou programas de Extensão previstos nos Projetos Pedagógicos dos Cursos de Graduação e nos regulamentos dos Programas de Pós-graduação são desenvolvidos como a unidade curricular "Formação em Extensão".
 
 #### CAPÍTULO II — DAS DIRETRIZES, PRINCÍPIOS E AÇÕES DE EXTENSÃO
 

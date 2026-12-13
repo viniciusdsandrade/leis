@@ -963,7 +963,7 @@ II - prescindem da Diretoria Administrativo-Financeira.”
 
 **§ 2º** Para compor essa estrutura e promover o funcionamento e o desenvolvimento regulares da administração estadual e do seu Modelo de Gestão, os Secretários Coordenadores de Células de Gestão poderão, se necessário, realocar técnicos e servidores de outros órgãos ou entidades integrantes da Célula sob sua coordenação ou, através do Governador, de outros órgãos ou entidades integrantes de outras Células de Gestão.
 
-**§ 3º** As Secretarias, órgãos e entidades da administração indireta e fundacional, com representações ou divisões regionais no interior, deverão adequar-se à nova estrutura geo- espacial, devendo manter unidades operacionais em cada uma das 5 (cinco) regiões correspondentes à área de atuação de cada uma das Secretarias Especializadas Regionais. (Redação dada pela Lei n° 6.422, de 17.12.2003).
+**§ 3º** As Secretarias, órgãos e entidades da administração indireta e fundacional, com representações ou divisões regionais no interior, deverão adequar-se à nova estrutura geoespacial, devendo manter unidades operacionais em cada uma das 5 (cinco) regiões correspondentes à área de atuação de cada uma das Secretarias Especializadas Regionais. (Redação dada pela Lei n° 6.422, de 17.12.2003).
 
 “§ 3º As Secretarias, órgãos e entidades da administração indireta e fundacional, com representações ou divisões regionais no interior, deverão adequar-se à nova estrutura geo-espacial, devendo manter unidades operacionais em cada uma das 5 (cinco) regiões correspondentes à área de atuação de cada uma das Secretarias Extraordinárias Regionais.”
 
@@ -1347,7 +1347,7 @@ III - Secretaria Executiva de Proteção e Defesa das Minorias.”
 
 **§ 4º** Demais órgãos e unidades que não se constituam unidades orçamentárias ou não estejam mencionados neste artigo, seus incisos ou parágrafos, terão seus créditos orçamentários movimentados e suas despesas ordenadas pela Secretaria Coordenadora ou Executiva a que estiverem ligados.
 
-**§ 5º** Observado o disposto no caput e nos parágrafos anteriores, o Chefe do Poder Executivo Estadual expedirá Decreto regulamentando a utilização e o funcionamento das estruturas, cargos, recursos humanos e meios operacionais relacionados à movimentação de créditos orçamentários e ordenação de despesas dos órgãos da administração estadual, de modo a flexibilizar e agilizar a gestão administrativo-financeira e, ao mesmo tempo, garantir- lhe o adequado e suficiente controle.
+**§ 5º** Observado o disposto no caput e nos parágrafos anteriores, o Chefe do Poder Executivo Estadual expedirá Decreto regulamentando a utilização e o funcionamento das estruturas, cargos, recursos humanos e meios operacionais relacionados à movimentação de créditos orçamentários e ordenação de despesas dos órgãos da administração estadual, de modo a flexibilizar e agilizar a gestão administrativo-financeira e, ao mesmo tempo, garantir-lhe o adequado e suficiente controle.
 
 **Art. 39.** Em decorrência das alterações organizacionais e transformações estruturais estabelecidas nesta lei, nos termos do art. 167, V e VI da Constituição Federal e leis complementares, bem como dos arts. 176, § 8º e 178, V e VI da Constituição Estadual, o Governador do Estado promoverá por decreto a adequação da vigente Lei Orçamentária à nova estrutura organizacional, naquilo que não dependa de lei específica.
 
@@ -1369,7 +1369,7 @@ REDAÇÃO DADA PELA LEI 6.422, DE 17.12.2003: “Art. 42. São finalidades, comp
 
 “Art. 43. São finalidades, competências e funções específicas da Secretaria Coordenadora de Articulação Governamental:”
 
-I – articular a promoção institucional do Estado de Alagoas nos demais Estados da federação e no exterior e promover articulações interinstitucionais junto a Poderes, órgãos ou entidades, públicas e privadas, agências de desenvolvimento ou organizações não- governamentais com sede, escritório e âmbito de atuação no Brasil e no exterior; (Redação dada pela Lei 6.422, de 17.12.2003).
+I – articular a promoção institucional do Estado de Alagoas nos demais Estados da federação e no exterior e promover articulações interinstitucionais junto a Poderes, órgãos ou entidades, públicas e privadas, agências de desenvolvimento ou organizações não-governamentais com sede, escritório e âmbito de atuação no Brasil e no exterior; (Redação dada pela Lei 6.422, de 17.12.2003).
 
 “I - formulação, promoção e realização das políticas transversais para os segmentos que mais precisam da intervenção do Governo e que se constituem prioridade e objeto preferencial das preocupações governamentais:
 

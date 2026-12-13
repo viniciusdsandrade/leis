@@ -21,10 +21,10 @@ LEI N. 3.628 , de 16 julho de de 1970 Autoriza abertura de crédito especial par
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - É o Poder Executivo autorizado a abrir à Se- cretaria dos Transportes, Comunicações e Obras crédito especial até a importân- cia de Cr$ 550.000,00 (quinhentos e cinquenta mil cruzeiros).
+**Art. 1º** - É o Poder Executivo autorizado a abrir à Secretaria dos Transportes, Comunicações e Obras crédito especial até a importância de Cr$ 550.000,00 (quinhentos e cinquenta mil cruzeiros).
 
 **Art. 2º** - O crédito especial aludido no artigo prece - dente se destina a ocorrer às despesas de desapropriação dos imóveis de que tra tam os decretos nos 4.979, de 27.02.70, 4.981, de 04.03.70 e 5.002, de 27.04.70, respectivamente.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - julho de 1970; 829 da Proclamação da República. soa, 16 de
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - julho de 1970; 829 da Proclamação da República. soa, 16 de
 
 PUBLICADO NO DO CESTA DATA Em

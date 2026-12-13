@@ -257,7 +257,7 @@ III - de contribuição à organização e melhorias dos serviços, aprimorament
 
 **Art. 25** - A antiguidade, para efeito de promoção e/ou progressão será apurada pelo tempo de efetivo exercício no nível e/ou padrão, respectivamente.
 
-**§ 19** - O empate na classificação por antiguidade resolver- se--á favoravelmente ao candidato que, observada a seguinte ordem, tive
+**§ 19** - O empate na classificação por antiguidade resolver-se--á favoravelmente ao candidato que, observada a seguinte ordem, tive
 
 a) maior tempo de serviço no cargo;
 
@@ -399,7 +399,7 @@ Parágrafo Único - A GEP será ainda devida na forma de, 13Q (decimo terceiro) 
 
 **§ 29** - No caso do servidor alcançar, no mês, mais de 1.000 (mil) pontos, os pontos excedentes serão computados no cálculo da gratificação a que tizer jus o servidor nos meses subseqüente.
 
-§ 3Q - Ao final de cada semestre, ocorrendo a existência de saldo credor da GEP- deverá ser ele pago em julho do exercício em curso, e janeiro do exercício seguinte, respectivamente, tomando- se por base o valor do ponto vigente no mês anterior ao do pagamento.
+§ 3Q - Ao final de cada semestre, ocorrendo a existência de saldo credor da GEP- deverá ser ele pago em julho do exercício em curso, e janeiro do exercício seguinte, respectivamente, tomando-se por base o valor do ponto vigente no mês anterior ao do pagamento.
 
 § 4Q - A expressão monetária inicial de cada ponto a que se refere este artigo corresponderá a 2.45% (dois inteiros e quarenta e cinco centésimos por ento) da Unidade Fiscal do Estado de Roraima -UFERR, ou de o a unidade oficial que em seu lugar venha ser adotada, sendo suas majorações posteriores corresponderão aos mesmos índic de aumentos de vencimentos concebidos pelo Estado, cabendo Chefe do Poder Executivo Estadual compensá-los positiva or egatdvamente, em percentuais correspondentes ao superávit o déficit real da receita tributaria naquele período.
 
@@ -509,7 +509,7 @@ DA LICENÇA A GESTANTE
 
 DA LICENÇA-PATERNIDADE
 
-**Art. 46** - O ocupante de cargo do Grupo Tributação, Arrecadação e Fiscalização - TAF terá direito à licença- paternidade, na forma da Lei.
+**Art. 46** - O ocupante de cargo do Grupo Tributação, Arrecadação e Fiscalização - TAF terá direito à licença-paternidade, na forma da Lei.
 
 ###### SUBSEÇÃO v
 
@@ -589,7 +589,7 @@ c) na inatividade, for acometido de qualquer das drrenç as previstas no item an
 
 II - proporcionais ao tempo de serviço nos demais casos. § I9 - Para os efeitos desta Lei, entende-se por acidente no trabalho o evento que cause dano ireversivel, fisi o ou mental, ao ocupante. de cargo do Grupo Tributação, Ar recordação e Fiscalização - TAF - e que seja relacionado com o exercício de suas funções.
 
-**§ 29** - Constitui acidente no trabalho o ocorrido no deslocamento entre a residência e o local de trabalho e vice- versa.
+**§ 29** - Constitui acidente no trabalho o ocorrido no deslocamento entre a residência e o local de trabalho e vice-versa.
 
 **§ 39** - Por doença profissional, para os efeitos desta Lei, entende-se aquela peculiar ou inerente ao trabalho exercido, comprovada, em qualquer das hipóteses, a relação de causa e efeito.
 
@@ -601,7 +601,7 @@ DAS PENSÕES
 
 **Art. 53** - A pensão por morte devida aos dependentes do ocupante de cargo do Grupo Tributação. Arrecadação e Fiscalização - TAF ativo e inativo será estabelecida, na forma da Lei, sobre os valores da remuneração percebida no mês da ocorráncia do óbito e será revista na mesma proporção e na mesma data sempre que for alterada a remuneração do ocupante de cargo do Grupo - TAF em atividade.
 
-**§ 14** - A pensão a que se refere o caput deste artigo aplica- se o disposto no art. 32 desta Lei.
+**§ 14** - A pensão a que se refere o caput deste artigo aplica-se o disposto no art. 32 desta Lei.
 
 **§ 29** - As parcelas correspondentes ao vencimento e a Gratificação de Estímulo à Produtivi a e - GEP- sofrerão os aumentos e alteração na mesma data e for a que forem concedidos: ao ocupante de cargo do Grupo Tributação, Arrecadação e: Fiscalização - TAF em atividade.
 

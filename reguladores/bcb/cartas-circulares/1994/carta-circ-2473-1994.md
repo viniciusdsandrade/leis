@@ -20,11 +20,11 @@ CARTA-CIRCULAR N. 002473
 
 Divulga os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1994/1995.
 
-Comunicamos que foram fixados os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1994/1995, para os Esta- dos do Acre, Amazonas, Maranhao, Mato Grosso, Para e Rondonia.
+Comunicamos que foram fixados os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1994/1995, para os Estados do Acre, Amazonas, Maranhao, Mato Grosso, Para e Rondonia.
 
 2. Em consequencia, encontra-se anexa a folha necessaria a atualizacao do Documento n. 3 do Manual de Credito Rural (MCR).
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 05 de julho de 1994
 
@@ -32,4 +32,4 @@ DEPARTAMENTO DE NORMAS DO SISTEMA FINANCEIRO
 
 Sergio Darcy da Silva Alves Chefe
 
-OBS.: O Documento n. 3 do MCR, acima citado, sera remetido aos assi- nantes do MCR e esta disponivel nas Delegacias Regionais deste Banco Central.
+OBS.: O Documento n. 3 do MCR, acima citado, sera remetido aos assinantes do MCR e esta disponivel nas Delegacias Regionais deste Banco Central.

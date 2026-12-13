@@ -21,7 +21,7 @@ A sei 4.171- Dr. Jose Sarmento (está certa) 9 Decreto 8.700 lambeir (esti certo
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.171 , de 12 de setembro de 19 80 Denomina de DR. JOSE SARMENTO JUNIOR o Núcleo de Prevenção à marginali- zação do Menor da Cidade de Sousa.
+LEI N.° 4.171 , de 12 de setembro de 19 80 Denomina de DR. JOSE SARMENTO JUNIOR o Núcleo de Prevenção à marginalização do Menor da Cidade de Sousa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

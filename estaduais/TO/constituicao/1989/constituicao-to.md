@@ -335,7 +335,7 @@ IV - promover a regionalização das ações administrativas para que haja o equ
 
 V - erradicar a pobreza e a marginalização, estimulando o trabalho e criando condições para a melhor repartição das riquezas;
 
-VI - garantir a educação, a saúde e a assistência aos que dela necessitam, sem meios de provê- las. \*VII - promover o desenvolvimento mediante a adoção de políticas que estimulem a livre iniciativa e a justiça social. \*(Inciso VII acrescentado pela Emenda Constitucional nº 07, de 15/12/1998.)
+VI - garantir a educação, a saúde e a assistência aos que dela necessitam, sem meios de provê-las. \*VII - promover o desenvolvimento mediante a adoção de políticas que estimulem a livre iniciativa e a justiça social. \*(Inciso VII acrescentado pela Emenda Constitucional nº 07, de 15/12/1998.)
 
 **Parágrafo único.** (Revogado pela Emenda Constitucional nº 07, de 15/12/1998.)
 
@@ -577,7 +577,7 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 
 **§5º** As regras para cálculo de proventos de aposentadoria e pensão por morte serão disciplinadas por lei complementar. (§5 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
 
-**§6º** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis previstos na Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta do RPPS-TO, aplicando- se, no que couber, outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no RGPS. (§6 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
+**§6º** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis previstos na Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta do RPPS-TO, aplicando-se, no que couber, outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no RGPS. (§6 acrescentado pela Emenda Constitucional n° 52 de 12/12/2023).
 
 **§7º** Quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos de lei complementar, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o §2º, do art. 13-B desta Constituição, em decorrência de agressão sofrida no exercício ou em razão da função, observado o disposto nos §§4º-B e 7º do art. 40, e no
 
@@ -973,7 +973,7 @@ f) criação, estruturação e atribuições das Secretarias de Estado e órgão
 
 **§8º** Não editado o decreto legislativo a que se refere o §3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas. (§8º acrescentado pela Emenda Constitucional n.º 36, de 31/05/2017.)
 
-**§9º** Aprovado projeto de lei de conversão alterando o texto da medida provisória, esta manter- se-á integralmente em vigor até que seja sancionado ou vetado o projeto. (§9º acrescentado pela Emenda Constitucional n.º 36, de 31/05/2017.)
+**§9º** Aprovado projeto de lei de conversão alterando o texto da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto. (§9º acrescentado pela Emenda Constitucional n.º 36, de 31/05/2017.)
 
 **Art. 28.** O Governador do Estado poderá solicitar urgência para apreciação de projeto de sua iniciativa.
 
@@ -1625,7 +1625,7 @@ b) sobre o valor total da operação, quando mercadorias forem fornecidas em con
 
 IX -não incidirá:
 
-a) sobre operações que destinem ao exterior produtos industrializados, excluídos os semi- elaborados definidos em lei complementar à Constituição Federal;
+a) sobre operações que destinem ao exterior produtos industrializados, excluídos os semi-elaborados definidos em lei complementar à Constituição Federal;
 
 b) sobre operações que destinem a outros Estados, petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
 
@@ -2317,7 +2317,7 @@ IV - as obras, objetos, documentos, edificações e demais espaços destinados �
 
 V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, científico, ecológico, espeleológico, arqueológico e paleontológico.
 
-**§2º** Os danos ao patrimônio cultural serão punidos na forma da lei. \*§3º As tradições, os usos e costumes dos grupos indígenas e dos descendentes Afro- brasileiros do Estado integram o patrimônio cultural e ambiental e como tal serão protegidos. \*(§3º com redação determinada pela Emenda Constitucional nº 12, de 06/11/2001.)
+**§2º** Os danos ao patrimônio cultural serão punidos na forma da lei. \*§3º As tradições, os usos e costumes dos grupos indígenas e dos descendentes Afro-brasileiros do Estado integram o patrimônio cultural e ambiental e como tal serão protegidos. \*(§3º com redação determinada pela Emenda Constitucional nº 12, de 06/11/2001.)
 
 **Art. 139.** Fica obrigada a rede estadual de ensino a incluir no seu currículo o estudo dos vultos históricos do Estado.
 
@@ -3045,7 +3045,7 @@ lei estabelecer requisitos diferenciados de admissão, quando a natureza do carg
 
 **§8º** A remuneração dos servidores públicos organizados em carreira poderá ser fixada nos termos do §4º deste artigo.”
 
-**Art. 9º** O art. 12 da Constituição do Estado passa a vigorar com a seguinte redação, revogando- se os seus incisos I a IX e os §§ 6º, 7º e 8º:
+**Art. 9º** O art. 12 da Constituição do Estado passa a vigorar com a seguinte redação, revogando-se os seus incisos I a IX e os §§ 6º, 7º e 8º:
 
 “Art. 12. São estáveis, após três anos de efetivo exercício, os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.
 
@@ -3727,7 +3727,7 @@ Deputada JOSI NUNES Deputada LEIDE PEREIRA 3ª Secretária 4ª Secretária
 
 EMENDA CONSTITUCIONAL Nº 12, DE 06 DE NOVEMBRO DE 2001.
 
-Propõe Emenda à redação do § 3° do art. 138 da Constituição Estadual, acrescentando-lhe as palavras “descendentes Afro- brasileiros”.
+Propõe Emenda à redação do § 3° do art. 138 da Constituição Estadual, acrescentando-lhe as palavras “descendentes Afro-brasileiros”.
 
 A Mesa da Assembleia Legislativa do Estado do Tocantins, nos termos do art. 26 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 
@@ -3737,7 +3737,7 @@ A Mesa da Assembleia Legislativa do Estado do Tocantins, nos termos do art. 26 d
 
 .......................................................................................................................................................
 
-**§3°** As tradições os usos e costumes dos Grupos Indígenas e dos descendentes Afro- brasileiros do Estado integram o patrimônio cultural e ambiental e como tal serão protegidos.”
+**§3°** As tradições os usos e costumes dos Grupos Indígenas e dos descendentes Afro-brasileiros do Estado integram o patrimônio cultural e ambiental e como tal serão protegidos.”
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
@@ -4511,7 +4511,7 @@ A Assembleia Legislativa do Estado do Tocantins aprovou e a Mesa Diretora, nos t
 
 **§4º** As medidas provisórias perderão eficácia, desde a edição, se não forem convertidas em lei, no prazo de sessenta dias, prorrogável por igual período, devendo a Assembleia Legislativa disciplinar as relações jurídicas delas decorrentes.
 
-**§5º** O prazo a que se refere o §3º contar-se-á da publicação da medida provisória, suspendendo- se durante os períodos de recesso da Assembleia Legislativa.
+**§5º** O prazo a que se refere o §3º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso da Assembleia Legislativa.
 
 **§6º** É vedada a reedição, na mesma sessão legislativa, de medida provisória que tenha sido rejeitada ou que tenha perdido sua eficácia por decurso de prazo.
 
@@ -4519,7 +4519,7 @@ A Assembleia Legislativa do Estado do Tocantins aprovou e a Mesa Diretora, nos t
 
 **§8º** Não editado o decreto legislativo a que se refere o §3º até sessenta dias após a rejeição ou perda de eficácia de medida provisória, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas.
 
-**§9º** Aprovado projeto de lei de conversão alterando o texto da medida provisória, esta manter- se-á integralmente em vigor até que seja sancionado ou vetado o projeto.”
+**§9º** Aprovado projeto de lei de conversão alterando o texto da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto.”
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação. Palácio Deputado João D’Abreu, em Palmas, aos 31 dias do mês de maio de 2017; 196º da Independência, 129º da República e 29º do Estado.
 

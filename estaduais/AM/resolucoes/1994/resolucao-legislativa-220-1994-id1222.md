@@ -25,9 +25,9 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atr
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - Os valores dos Vencimentos, Proven-tos, dos Cargos Comissionados, das Funções Gratifi-cadas, Gratificação de Representação do Gabinete Militar, do Motorista da Presidência deste Poder, fi-cam convertidos em URV, a partir de 01.03.94, de acordo com o inciso I, do artigo 21, da Medida Pro-visória, 434, de 28 de fevereiro de 1994.
+**Art. 1º** - Os valores dos Vencimentos, Proventos, dos Cargos Comissionados, das Funções Gratificadas, Gratificação de Representação do Gabinete Militar, do Motorista da Presidência deste Poder, ficam convertidos em URV, a partir de 01.03.94, de acordo com o inciso I, do artigo 21, da Medida Pro-visória, 434, de 28 de fevereiro de 1994.
 
-**§ 1°** - O resultado da operação contida no in-ciso II, do artigo 21, da Medida Provisória, acima, fica acrescido da vantagem prevista no artigo 1º, da. Medida Provisória nº 433, de 26.02.94, conforme tabela I, II, III, IV e VI, anexas a presente Reso-lução Legislativa.
+**§ 1°** - O resultado da operação contida no inciso II, do artigo 21, da Medida Provisória, acima, fica acrescido da vantagem prevista no artigo 1º, da. Medida Provisória nº 433, de 26.02.94, conforme tabela I, II, III, IV e VI, anexas a presente Resolução Legislativa.
 
 **§ 2º** - Observado o disposto no parágrafo anterior, o Departamento de Pessoal, devera providenciar a preparação dos demonstrativos de pagamento expressos em URV, convertidas para cruzeiros reais no último dia do mês.
 
@@ -35,7 +35,7 @@ RESOLUÇÃO LEGISLATIVA:
 
 **Art. 3°** - As despesas decorrentes da execução desta Resolução Legislativa, correrão a. conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
 
-**Art. 4º** - Revogadas as disposições em contrá-rio, esta. Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 01.03.94.
+**Art. 4º** - Revogadas as disposições em contrário, esta. Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 01.03.94.
 
 TABELA I
 

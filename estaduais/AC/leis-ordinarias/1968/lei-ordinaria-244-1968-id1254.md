@@ -206,5 +206,3 @@ baixado_em: 2026-10-13
 **Governador do Estado do Acre**
 
 **JORGE KALUME**
-
-SEITE \\\*Arabisch 7

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jardimalegre.pr.leg.br/norma/391"
 fonte_texto: "https://sapl.jardimalegre.pr.leg.br/media/sapl/public/normajuridica/2002/391/lei_organica_atualizada.pdf"
 sha256_fonte: "8d755163e728256627276d6238dcdc5f2e3c0ec040ec95d958a4e1a2f73d1a0b"
-sha256_texto: "dabf273cf4a69091c190a9ff21d04b90fb2105705f4362a22d46e081ceb5e08b"
+sha256_texto: "3ad5fb65eb339cc59623d0ed302b008056fb078412edf9cc446e11bb1969a873"
 baixado_em: "2026-10-15"
 ---
 
@@ -723,7 +723,7 @@ Parágrafo Único - As modificações desta Lei Orgânica só poderão ser aprov
 
 **Art. 59.** - O foro para o julgamento do Prefeito será o Tribunal de Justiça.
 
-**Art. 60.** - Em caso de licença ou impedimento, o prefeito será substituindo pelo vice- prefeito e, na falta deste, pelo Presidente da Câmara Municipal.
+**Art. 60.** - Em caso de licença ou impedimento, o prefeito será substituindo pelo vice-prefeito e, na falta deste, pelo Presidente da Câmara Municipal.
 
 **§ 1º** - Ocorrendo a vacância, assumirá o cargo o vice-prefeito, que será empossado na mesma forma e com o mesmo rito do titular, para completar o mandato;
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 10** - Ficam elevadas de C 5,00 para 215 00, as gratificações concedidas aos radiotelegrafistas da Polícia Mi litar do Estado pela Lei n° 770, de 22 de agosto de 1952.
 
-**Art. 20** - Para ocorrer às despesas criadas no artigo anterior, fica o Govêrno do Estado autorizado a abrir pe- la Secretaria do Interior e Segurança Pública, o crédito especial de C$ 39.600,00 (trinta e nove mil e seiscentos cruzeiros).
+**Art. 20** - Para ocorrer às despesas criadas no artigo anterior, fica o Govêrno do Estado autorizado a abrir pela Secretaria do Interior e Segurança Pública, o crédito especial de C$ 39.600,00 (trinta e nove mil e seiscentos cruzeiros).
 
 **Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em 5 de outubro de 1956, 688 da Proclamação da República. El casio Matar 1144
 

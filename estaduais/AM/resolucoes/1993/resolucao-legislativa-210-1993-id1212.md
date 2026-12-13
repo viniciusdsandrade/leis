@@ -31,9 +31,9 @@ RESOLUÇÃO LEGISLATIVA
 
 **Art. 3º** - O vencimento e a Representação dos cargos comissionados de Sub-Chefe e do Redator do Gabinete da Presidência, são fixados em trinta por cento (30%) menos que os do Chefe de Gabinete da Presidência.
 
-**Art. 4º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Es-tado do Amazonas.
+**Art. 4º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
 
-**Art. 5º** - Revogadas as disposições em contrário, esta Resolução Legislativa, en-trará em vigor na data de sua publicação, com efeitos financeiros retroativos a 1º de setembro de 1993.
+**Art. 5º** - Revogadas as disposições em contrário, esta Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros retroativos a 1º de setembro de 1993.
 
 TABELA I
 

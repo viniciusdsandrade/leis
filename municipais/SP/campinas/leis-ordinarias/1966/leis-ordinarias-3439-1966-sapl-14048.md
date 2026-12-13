@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 20836 - PLO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/14048"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1966/14048/14048_texto_integral.pdf"
 sha256_fonte: "bd1a095f34b36ca7ee71b391db52e97e7ed80745291e329291a44a8019e2deec"
-sha256_texto: "f1f07f96726876b7fb26e7da60e0f79dd887c2d87f8b9361272e04d9b1bc649f"
+sha256_texto: "3c8a81c3ee9fbf48d21ffe4c17a6718930be971da7d60bf539364bdb4a5f6272"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ c) O lote nº 3 da subdivisão efetuada pela Prefeitura Municipal, em terreno de
 
 d) O lote nº 4 da subdivisão efetuada pela Prefeitura Municipal em terreno de sua propriedade, sito no Quarteirão 710 do Cadastro Municipal, com 344,35m² de área medindo 10,00m de frente para a continuação da Av. Dr. Moraes Sales (Rodovia Dr, Heitor Penteado), 28,00m lateralmente à direita, onde divisa com o lote nº2, ambos desta mesma subdivisão, 33.20m lateralmente à esquerda onde divisa com o Jardim Paraíso; valor deste lote Cr$ 5.165.250.
 
-**Art. 2º** – Para a venda de que trata esta lei, será publicado edital regulamentar, tomando- se por base, preço não inferior ao da avaliação
+**Art. 2º** – Para a venda de que trata esta lei, será publicado edital regulamentar, tomando-se por base, preço não inferior ao da avaliação
 
 Parágrafo Único – O pagamento relativo à venda dos imóveis poderá ser feito à vista ou no prazo máximo de doze meses, sendo nesta última hipótese, com juros de doze por cento ao ano.
 

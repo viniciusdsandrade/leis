@@ -39,4 +39,4 @@ PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de outubro de 199
 
 J
 
-Publicado ()iàrio Oficial Dl-SL'. D.\TA Fm ... \_J\_ . '. \_\_ j\_1\_;\_~­ \.JA!:i:1 ~:- l · L1\' ~ 1~ '"v:.> ;JQVE.RNAOO!l' ' 1 ,
+Publicado ()iàrio Oficial Dl-SL'. D.\TA Fm ... \_J\_ . '. \_\_ j\_1\_;\_~- \.JA!:i:1 ~:- l · L1\' ~ 1~ '"v:.> ;JQVE.RNAOO!l' ' 1 ,

@@ -21,6 +21,6 @@ LEI N. 1.066, de 18 de setembro Restabelece a igualdade de padrão de vencirento
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo docreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica restabelecida a igualdade de pa drão de vencimentos, fixada pelo Decreto-Lei nº 490, de 10 de no- vembro de 1943, combinado com o Decreto-Lei nº 960, de 26 de feve reiro de 1949, dos cargos isolados diretamente subordinados ao Secretário das Finanças, de Assistente Técnico, Contador e Dire - tor Geral do Departamento da Fazenda, com a elevação do cargo de Assistente Técnico para o pedrão Q.
+**Art. 1º** - Fica restabelecida a igualdade de pa drão de vencimentos, fixada pelo Decreto-Lei nº 490, de 10 de novembro de 1943, combinado com o Decreto-Lei nº 960, de 26 de feve reiro de 1949, dos cargos isolados diretamente subordinados ao Secretário das Finanças, de Assistente Técnico, Contador e Dire - tor Geral do Departamento da Fazenda, com a elevação do cargo de Assistente Técnico para o pedrão Q.
 
-**Art. 20** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de setembro de 1954; 660 da Proclamação da Repú- blica. Difama Dos roed
+**Art. 20** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de setembro de 1954; 660 da Proclamação da República. Difama Dos roed

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/57364"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57364/decreto_legislativo_no_6.144-2025.pdf"
 sha256_fonte: "5f2021ec44a02c95b3e0328aeaaa83b241c26bbcf148440b433e49674f66da74"
-sha256_texto: "3b6a61750064557456e851438effcb06efc977a3a9bbe3a59d73a6ac39ec3c32"
+sha256_texto: "ac94c5019812890e17ef8a7f4a4df98ae672597c7ead9816a92aff185416ba4d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Wallan Rodrigues Marcelino.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Wallan Rodrigues Marcelino por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Wallan Rodrigues Marcelino por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 44 da Resolução nº 1.017, de 28 de agosto de 2024.
 

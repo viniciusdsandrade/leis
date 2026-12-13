@@ -85,7 +85,7 @@ At. T - Os programas de trabalho estabelecidos pelo Conselho Dire tor e, também
 
 **Art. 10** - O Poder Executivo regulamentará a presente Lei Comple mentar no prazo máximo de 60 (sessenta) dias, contados da data de sua vigência.
 
-**Art. 11** - Esta Lei Complementar entra em vigor na data de sua publi- cação.
+**Art. 11** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
 **Art. 12** - Revogam-se as disposições em contrário.
 

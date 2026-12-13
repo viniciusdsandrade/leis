@@ -17,15 +17,15 @@ Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 LEI Nº 1.923, DE 18 DE JANEIRO DE 2024.
 
-Assegura às gestantes o direito à ultrassonograﬁa morfológica, na forma que especiﬁca, e dá outras
+Assegura às gestantes o direito à ultrassonografia morfológica, na forma que especifica, e dá outras
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica assegurada às gestantes a realização da ultrassonograﬁa morfológica na rede pública de saúde de Roraima e/ou por meio de entidades conveniadas, na capital e no interior, assegurando-se obrigatoriamente a realização do exame nos momentos indicados no art. 2º desta Lei.
+**Art. 1º** Fica assegurada às gestantes a realização da ultrassonografia morfológica na rede pública de saúde de Roraima e/ou por meio de entidades conveniadas, na capital e no interior, assegurando-se obrigatoriamente a realização do exame nos momentos indicados no art. 2º desta Lei.
 
-**Parágrafo único.** Considera-se ultrassonograﬁa morfológica o exame de imagem que avalia a formação e desenvolvimento dos órgãos internos e externos do nascituro e indica a presença de malformações e síndromes fetais.
+**Parágrafo único.** Considera-se ultrassonografia morfológica o exame de imagem que avalia a formação e desenvolvimento dos órgãos internos e externos do nascituro e indica a presença de malformações e síndromes fetais.
 
-**Art. 2º** A ultrassonograﬁa morfológica deverá ser realizada em dois momentos durante a gestação:
+**Art. 2º** A ultrassonografia morfológica deverá ser realizada em dois momentos durante a gestação:
 
 I - no primeiro trimestre, entre a 11ª e a 14ª semana de gestação, com a medida de translucência nucal;
 

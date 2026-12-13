@@ -21,9 +21,9 @@ Decreto-Lei n. 206 de 6 novembro de 19 41. de suplementa dotações orçamen tá
 
 **Art. 1º** - Ficam suplementadas as seguintes dotações orçamentá rias: 3 - Secretaria do Interior e Segurança Pública
 
-I - GABINETE DO SECHETARIO - 8044 - Despesas Diversas 5 - ajuda de custo, alarias, substituições e gratifi- cação adicional........ 34:000.000
+I - GABINETE DO SECHETARIO - 8044 - Despesas Diversas 5 - ajuda de custo, alarias, substituições e gratificação adicional........ 34:000.000
 
-VIII - DIRETORIA GERAL DE SAÚDE PÚBLICA 8403 - Material de consumo 1 - Material técnico, medica- mentos e outros........ 92:424:300 6 - Encargos Diversos
+VIII - DIRETORIA GERAL DE SAÚDE PÚBLICA 8403 - Material de consumo 1 - Material técnico, medicamentos e outros........ 92:424:300 6 - Encargos Diversos
 
 XIV - Eventuais Secretaria do Interior e Segurança Pública ...... 7:000$00łŚš 133:4249300
 

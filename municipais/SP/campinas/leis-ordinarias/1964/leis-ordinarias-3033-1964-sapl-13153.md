@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 21/64 PROCESSO 1773
 fonte: "https://sapl.campinas.sp.leg.br/norma/13153"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13153/13153_texto_integral.pdf"
 sha256_fonte: "eff0dbb31a31eda02ec1fa135bac9b2eb3d685af22cbd0a26552a4087e184096"
-sha256_texto: "05b97d10278905d7bf3f637d2b6885a90cea25b91ce478b3a298cc485d3f146d"
+sha256_texto: "9133ae4d182cfa0c5b2273619ca03d5caadac786df8ad890e15e0d47576e8124"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE JORGE CURADO A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominado Jorge Curado, a Rua 23 da Vila Nogueira, que tem o seu início na Rua 22 do mesmo loteamento.
+**Artigo 1°** - Fica denominado Jorge Curado, a Rua 23 da Vila Nogueira, que tem o seu início na Rua 22 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 30 de abril de 1964.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7793"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7793/7793_texto_integral.pdf"
 sha256_fonte: "26fe33519c46d172b93bbe8b192eefa448d521c5b2a642a3eace1ca381545b23"
-sha256_texto: "18765d2cf415db3b3d82d87be7a167e8214f23a3782783ec35175228d2d74955"
+sha256_texto: "726f5bdaa31a7a78e0f1ba9eda103c747840af00b81341cf79279ff94705cb28"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,17 +25,17 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A CELEBRAR CONVÊNIO COM A SECRETÁR
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas autorizada a celebrar convênio com a Secretária de Segurança Pública do Estado de São Paulo através da policia Militar do Estado de São Paulo.
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas autorizada a celebrar convênio com a Secretária de Segurança Pública do Estado de São Paulo através da policia Militar do Estado de São Paulo.
 
-**Artigo 2º** ­ O convênio autorizado por esta lei terá por objetivo o estabelecimento de patrulhamento suplementar á vigilância exercida por servidores municipais no patrimônio imobiliário do Município de Campinas.
+**Artigo 2º** - O convênio autorizado por esta lei terá por objetivo o estabelecimento de patrulhamento suplementar á vigilância exercida por servidores municipais no patrimônio imobiliário do Município de Campinas.
 
-Artigo 3º­ O referido serviço constante do aludido convênio será executado pela Policia Militar do Estado de São Paulo, sem prejuízo das atividades atualmente desenvolvidas pela mencionada instituição no Município de Campinas.
+Artigo 3º- O referido serviço constante do aludido convênio será executado pela Policia Militar do Estado de São Paulo, sem prejuízo das atividades atualmente desenvolvidas pela mencionada instituição no Município de Campinas.
 
-**Artigo 4º** ­ As despesas provenientes do referido convênio será apontada pela policia Militar do Estado de São Paulo, através de relatório mensal e devidamente repassadas á mencionada instituição pela Prefeitura Municipal de Campinas.
+**Artigo 4º** - As despesas provenientes do referido convênio será apontada pela policia Militar do Estado de São Paulo, através de relatório mensal e devidamente repassadas á mencionada instituição pela Prefeitura Municipal de Campinas.
 
-**Artigo 5º** ­ O convênio celebrado entre as instituições: Prefeitura Municipal de Campinas e secretária de Segurança pública do Estado de São Paulo, através da Policia Militar do Estado de São Paulo definirá as normas que regulamentarão os locais, as atividades dos conveniados, bem como as diretrizes contratuais provenientes do convênio.
+**Artigo 5º** - O convênio celebrado entre as instituições: Prefeitura Municipal de Campinas e secretária de Segurança pública do Estado de São Paulo, através da Policia Militar do Estado de São Paulo definirá as normas que regulamentarão os locais, as atividades dos conveniados, bem como as diretrizes contratuais provenientes do convênio.
 
-**Artigo 6º** ­ Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
+**Artigo 6º** - Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
 
 PAÇO MUNICIPAL, 29 de Novembro de 1993.
 

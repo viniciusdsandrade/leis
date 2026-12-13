@@ -21,9 +21,9 @@ Autoriza abrir Crédito Especial à Secretaria das Finanças destinado às despe
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir Crédito Especial, ao Orçamento da Secretaria das Finanças, no va- lor de Cr$ 700.000.000,00(set ecentos milhões de cruzeiros reais), destinados à cobertura das despesas previstas na Lei n9 5.841, de 28 de dezembro de 1993.
+**Art. 19** - Fica o Poder Executivo autorizado a abrir Crédito Especial, ao Orçamento da Secretaria das Finanças, no valor de Cr$ 700.000.000,00(set ecentos milhões de cruzeiros reais), destinados à cobertura das despesas previstas na Lei n9 5.841, de 28 de dezembro de 1993.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147394
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147394"
-sha256_texto: "d1fe8b60ee7039b0cf57ad98f28ddcde5031d565ec6ff4943952358a65c1df40"
+sha256_texto: "18695a81d99287d88c197979da82fee23c4abceb4e345d1454b37bf61fbcd99a"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Interna Cosit nº 3, de 22 de outubro de 2025
@@ -226,7 +226,7 @@ art. 93, IX, da Constituição da República (MS 23.882/PR, Rel. Min. Maurício 
 
 [...]
 
-Com efeito, os Deputados Federais e os Senadores da República, no exercício de função eminentemente política – sujeita, portanto, a paixões e ideologias político- partidárias –, não se submetem à necessidade de equidistância, imparcialidade e apoio na técnica jurídica stricto sensu. Assim, as deliberações das CPIs – órgãos do Poder Legislativo – não se amparam em razões estritamente jurídicas, a cingir, o controle jurisdicional sobre os atos por elas praticados, às hipóteses de manifesto abuso de poder ou ilegalidade.
+Com efeito, os Deputados Federais e os Senadores da República, no exercício de função eminentemente política – sujeita, portanto, a paixões e ideologias político-partidárias –, não se submetem à necessidade de equidistância, imparcialidade e apoio na técnica jurídica stricto sensu. Assim, as deliberações das CPIs – órgãos do Poder Legislativo – não se amparam em razões estritamente jurídicas, a cingir, o controle jurisdicional sobre os atos por elas praticados, às hipóteses de manifesto abuso de poder ou ilegalidade.
 
 [...]
 

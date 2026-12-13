@@ -19,9 +19,9 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. ISI N° 141I, DE 2
 
 O Presidente da Assembléia fas saber que o Poder La- gislativo do Estado decreta • promulga a seguinte Leii
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a coneg der ao Instituto Educacional e Obras Sociais Banto Antônio", sedia do na cidade de João Pessoa, capital do Estado da Paraíba, uma sub- venção mensal de @ 2.000,00 (doia mil cruzeiros).
+**Art. 18** - Fica o Govêrno do Estado autorizado a coneg der ao Instituto Educacional e Obras Sociais Banto Antônio", sedia do na cidade de João Pessoa, capital do Estado da Paraíba, uma subvenção mensal de @ 2.000,00 (doia mil cruzeiros).
 
-**Art. 28** - A referida subvenção será paga ao Presiden- te do Instituto ou à pessoa legalmente autorizada.
+**Art. 28** - A referida subvenção será paga ao Presidente do Instituto ou à pessoa legalmente autorizada.
 
 **Art. 38** - Para ocorrer às despesas decorrentes denta Lei, no corrente exercício, fica aberto à Tesouraria da Secretaria das Finanças, o crédito especial de & 8.000,00 (oito mil craseiron)
 

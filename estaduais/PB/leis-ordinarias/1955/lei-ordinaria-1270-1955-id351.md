@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 1.270, de 15 de setembro de 19 55 Reconhece de utilidade publica a Caixa Escolar do Comercio.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - É considerada de utilidade pública a Caixa Escolar do Comerciário, fundada nesta Capital.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12589"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12589/12589_texto_integral.pdf"
 sha256_fonte: "68946d1b78edae41bd3f6d873f5d275ee69f39ca948e7951057bee9fdb0c5340"
-sha256_texto: "4f71072a004683d7afba21db6fbdb72ebd884a205731d0dc0461b97fefb31e82"
+sha256_texto: "42600390d6aad6882c9cac7cb1b66c822078884aa94996e29750e22c89f500a9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PERMUTA DE ÁREAS DE TERRENO DE PROPRIEDADE DA PREFEITURA MUNICIAPAL 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais as áreas abaixo descritas, de propriedade da Prefeitura Municipal de Campinas:
+**Artigo 1º** - Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais as áreas abaixo descritas, de propriedade da Prefeitura Municipal de Campinas:
 
 I – Caminho 3, localizado no loteamento Chácaras Belvedere, de propriedade da Municipalidade, com comprimento de 50,15m pelo eixo médio onde confronta com os lotes 116 do quarteirão 625 e 138 do quarteirão 626 do mesmo loteamento e 8,00m de largura onde confronta com o caminho 8 e 0 remanescente do caminho, perfazendo uma área de 401,20mts²;
 
@@ -37,7 +37,7 @@ IV – Caminho 9, localizado no loteamento Chácaras Belvedere, de propriedade d
 
 V – Caminho 10, localizado no loteamento Chácaras Belvedere, de propriedade da Municipalidade, com comprimento de 51,96m pelo eixo médio onde confronta com os lotes 134 e 135 do quarteirão 626 e o lote 133 do quarteirão 625; 8,00m de largura onde confronta área pertencente a Chácaras Santa Luiza e com o caminho 7 do mesmo loteamento, perfazendo uma área de 415,70mts;
 
-**Artigo 2º** ­ A Prefeitura Municipal de Campinas fica autorizada a permutar as áreas descritas no artigo anterior com áreas de propriedade da Metalúrgica Sintermet Ltda. ou sucessores a seguir descritas:
+**Artigo 2º** - A Prefeitura Municipal de Campinas fica autorizada a permutar as áreas descritas no artigo anterior com áreas de propriedade da Metalúrgica Sintermet Ltda. ou sucessores a seguir descritas:
 
 I – Parte do lote 128, localizado no quarteirão 625 do cadastro Municipal, distrito de Barão Geraldo, loteamento Chácaras Belvedere, de propriedade de Erich Kurt Ilg, com área de 188,50m² e as seguintes medidas: 5,24m em curva mais 25,13mts em curva onde confronta com o remanescente do lote 128,00m; 20,00m onde confronta com o lote 127 do mesmo quarteirão; 8,50m onde confronta com área pertencente a Chácaras Sta Margarida;
 
@@ -111,19 +111,19 @@ XXX – Parte do lote 134, localizado no qt. 626 do Cadastro Municipal, distrito
 
 sta. Luiza; 25,00m onde confronta com o Ribeirão Anhumas; 17,00m onde confronta com o lote 135 do mesmo quarteirão;
 
-**Artigo 3º** ­ Não haverá reposição em dinheiro ou bem a nenhuma das partes.
+**Artigo 3º** - Não haverá reposição em dinheiro ou bem a nenhuma das partes.
 
-**Artigo 4º** ­ Os encargos referentes à execução de melhoramentos públicos nas vias públicas a serem abertas correrão por conta da Metalúrgica Sintermet Ltda. ou sucessores.
+**Artigo 4º** - Os encargos referentes à execução de melhoramentos públicos nas vias públicas a serem abertas correrão por conta da Metalúrgica Sintermet Ltda. ou sucessores.
 
-Parágrafo Único – O prazo para execução da infra­estrutura necessária deverá ser de, no máximo 02 (dois) anos.
+Parágrafo Único – O prazo para execução da infra-estrutura necessária deverá ser de, no máximo 02 (dois) anos.
 
-**Artigo 5º** ­ A escritura será lavrada no prazo de 60 (sessenta) dias contados da data da publicação desta lei.
+**Artigo 5º** - A escritura será lavrada no prazo de 60 (sessenta) dias contados da data da publicação desta lei.
 
-**Artigo 6º** ­ as despesas decorrentes da permuta autorizada por esta lei serão divididas proporcionalmente entre as partes, sendo que o pagamento do imposto sobre a transmissão de bens imóveis e de direitos a eles relativos ficarão a cargo da Metalúrgica Sintermet Ltda., ou sucessores.
+**Artigo 6º** - as despesas decorrentes da permuta autorizada por esta lei serão divididas proporcionalmente entre as partes, sendo que o pagamento do imposto sobre a transmissão de bens imóveis e de direitos a eles relativos ficarão a cargo da Metalúrgica Sintermet Ltda., ou sucessores.
 
-**Artigo 7º** ­ As despesas de responsabilidade da Prefeitura Municipal de Campinas correrão por conta de dotação própria do orçamento, suplementada, se necessário.
+**Artigo 7º** - As despesas de responsabilidade da Prefeitura Municipal de Campinas correrão por conta de dotação própria do orçamento, suplementada, se necessário.
 
-**Artigo 8º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 8º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 28 de Abril de 1992
 

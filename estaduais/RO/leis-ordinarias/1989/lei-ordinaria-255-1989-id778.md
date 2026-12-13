@@ -33,7 +33,7 @@ Art. 2Q - 0 valor fixado no artigo anterior se rá reajustado quadrimestralmente
 
 **Parágrafo único** - A data base para o primejl ro reajuste quadrimestral dar-se-á no mês de março de 1990. •—'
 
-Art. 3Q - Sempre que a variação do IPC, verifi cada no mês anterior, for superior a 7% (sete por cento), o va lor de referência de que trata o Art. 1Q, desta Lei, será rea justado, a cada mês, a título de antecipação, pelo percentual correspondente a este excedente.
+Art. 3Q - Sempre que a variação do IPC, verificada no mês anterior, for superior a 7% (sete por cento), o va lor de referência de que trata o Art. 1Q, desta Lei, será rea justado, a cada mês, a título de antecipação, pelo percentual correspondente a este excedente.
 
 Art. AQ - As despesas resultantes da execução desta Lei correrão ã conta das dotações orçamentárias destinadas ao Ministério Público, suplementadas se necessário for.
 

@@ -52,7 +52,7 @@ Expediente: 0880186/26-0
 
 Assunto: 6003 - Renovação de Registro de Produto Fumígeno - Dados Cadastrais
 
-CRISTINA DANGELO - COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA
+CRISTINA D’ANGELO - COMÉRCIO, IMPORTAÇÃO E EXPORTAÇÃO LTDA
 
 CNPJ: 40.585.474/0001-67
 

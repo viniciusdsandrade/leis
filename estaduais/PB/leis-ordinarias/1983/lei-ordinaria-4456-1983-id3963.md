@@ -23,23 +23,23 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criada na estrutura da Administração Direta do Poder Executivo a Secretaria de Recursos Hidricos;
 
-**Art. 2°** - A Secretaria de Recursos Hidricos se cons titui em órgão do primeiro nível hierárquico na Administração Dirc- ta do Poder Executivo, de natureza substantiva, para planejar, coor denar, supervisionar e executar as ações governamentais no que se relacionam com a identificação, aproveitamento e utilização de re- cursos hidricos, visando ao fortalecimento da economia do Estado e à melhoria de vida de sua população, notadamente de regiões do Se- mi-árido, sob a égide de uma política integrada de recursos hidri- cos de superfície e de sub-solo;
+**Art. 2°** - A Secretaria de Recursos Hidricos se cons titui em órgão do primeiro nível hierárquico na Administração Dirc- ta do Poder Executivo, de natureza substantiva, para planejar, coor denar, supervisionar e executar as ações governamentais no que se relacionam com a identificação, aproveitamento e utilização de recursos hidricos, visando ao fortalecimento da economia do Estado e à melhoria de vida de sua população, notadamente de regiões do Semi-árido, sob a égide de uma política integrada de recursos hidricos de superfície e de sub-solo;
 
 **Art. 3º** - Constitui em área de competência da Secre taria criada pela presente Lei as atividades que digam respeito a:
 
-I - Coordenação da Politica, da execução de progra- mas e de ações de aproveitamento dos recursos hidricos de superfície e de sub-solo;
+I - Coordenação da Politica, da execução de programas e de ações de aproveitamento dos recursos hidricos de superfície e de sub-solo;
 
-II - Coordenação, articuladamente com outros órgãos das administrações federal, estadual e munici- pais, de programas especiais, com ações volta-
+II - Coordenação, articuladamente com outros órgãos das administrações federal, estadual e municipais, de programas especiais, com ações volta-
 
 ESTADO DA PARAIBA das ao semi-arido paraibano, de modo espe cial, daqueles de apoio ao desenvolvimento rural;
 
-III - Coordenação, a nível estadual,da execução do Plano Nacional de Irrigação e do Progra ma de Aproveitamento de Recursos Hidricos do Nordeste, em articulação com órgãos fe- derais competentes;
+III - Coordenação, a nível estadual,da execução do Plano Nacional de Irrigação e do Progra ma de Aproveitamento de Recursos Hidricos do Nordeste, em articulação com órgãos federais competentes;
 
-IV - Assessoramento ao Governador do Estado, nas proposições ao Conselho de Desenvolvi- mento do Estado, relativamente a questões de politica de recursos hidricos e de seus usos multiplos;
+IV - Assessoramento ao Governador do Estado, nas proposições ao Conselho de Desenvolvimento do Estado, relativamente a questões de politica de recursos hidricos e de seus usos multiplos;
 
-V - Articulação com órgãos dos poderes públi- cos municipal, estadual e federal, visando à integração das políticas de irrigação e de uso múltiplo da água;
+V - Articulação com órgãos dos poderes públicos municipal, estadual e federal, visando à integração das políticas de irrigação e de uso múltiplo da água;
 
-VI - Execução de amplo programa de irrigação e aproveitamento integrado dos recursos de solo e de água das bacias fluviais da re- gião semi-árida do Estado, visando ao de - senvolvimento rural, na forma a ser definida em legislação específica;
+VI - Execução de amplo programa de irrigação e aproveitamento integrado dos recursos de solo e de água das bacias fluviais da região semi-árida do Estado, visando ao de - senvolvimento rural, na forma a ser definida em legislação específica;
 
 VII - Gerência de fundos financeiros pertinen - tes aos seus objetivos, mediante atribui - ções que lhe venham a ser cometida;
 
@@ -51,15 +51,15 @@ VIII - Promoção de pesquisas hídricas e de solo, no campo científico e tecno
 
 **Art. 5°** - Para a fixação de metas e racionaliza ção da politica de recursos hidricos fica criada na estrutura da Secretaria de Recursos Hídricos o Conselho de Recursos Hídri cos - CRH.
 
-**Art. 6°** - 0 Conselho de Recursos Hidricos será constituído de )9 (nove) membros, não remunerados, nomeados pelo Governador do Estado por indicação das entidades que se enume - ram : 1. Secretário de Recursos Hídricos, na qualida- de de Presidente; 2. Representante do DNOCS; 3. Representante do DNOS; 4. Representante da SUDENE; 5. Representante do Ministério da Agricultura; 6. Representante do DNAE; 7. Representante da Secretaria da Agricultura e Abastecimento; 8. Representante da Secretaria de Habitação e Saneamento; 9. Representante da Secretaria de Minas, Ener- gia e Meio Ambiente;
+**Art. 6°** - 0 Conselho de Recursos Hidricos será constituído de )9 (nove) membros, não remunerados, nomeados pelo Governador do Estado por indicação das entidades que se enume - ram : 1. Secretário de Recursos Hídricos, na qualidade de Presidente; 2. Representante do DNOCS; 3. Representante do DNOS; 4. Representante da SUDENE; 5. Representante do Ministério da Agricultura; 6. Representante do DNAE; 7. Representante da Secretaria da Agricultura e Abastecimento; 8. Representante da Secretaria de Habitação e Saneamento; 9. Representante da Secretaria de Minas, Energia e Meio Ambiente;
 
-**Art. 7°** - O Conselho exercerá suas atribuições tendo em vista especialmente compatibilizar a programação dos orgãos e entidades responsáveis pela política de uso dos re- cursos hidricos, de modo a assegurar a execução integrada dos serviços públicos na respectiva área de atuação, em harmonia com a política geral e setorial definida pelo Governo.
+**Art. 7°** - O Conselho exercerá suas atribuições tendo em vista especialmente compatibilizar a programação dos orgãos e entidades responsáveis pela política de uso dos recursos hidricos, de modo a assegurar a execução integrada dos serviços públicos na respectiva área de atuação, em harmonia com a política geral e setorial definida pelo Governo.
 
 **Art. 8°** - O Conselho terá regulamento próprio, definido no prazo de (60) sessenta dias, contados da data da publicação desta lei, por Decreto do Poder Executivo.
 
 4• ESTADO DA PARAIBA
 
-**Art. 9°** - A fim de atender às necessidades da Secretaria de Recursos Hidricos ficam criados os cargos constan tes do Anexo Unico. Parágrafo Unico - Todo pessoal indispensavel ao exercício da Secretaria ora criada sera requisitado da adinis- tração direta, direta descentralizada, indireta e de órgãos pú- blicos federais ou municipais.
+**Art. 9°** - A fim de atender às necessidades da Secretaria de Recursos Hidricos ficam criados os cargos constan tes do Anexo Unico. Parágrafo Unico - Todo pessoal indispensavel ao exercício da Secretaria ora criada sera requisitado da adinis- tração direta, direta descentralizada, indireta e de órgãos públicos federais ou municipais.
 
 **Art. 10** - A Estrutura organizacional básica e o regulamento da Secretaria de Recursos Hidricos serão definidos pelo Chefe do Poder Executivo, observada a prescrição da Lei n° 3.936/77.
 

@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.399 de 19 82 , de 02 de junho Denomina de Francisco Cabral de Ollveira, o conjunto residencial re- cém construido pela CEHAP na cidade de Junco do Seridó e dá outras providências.
+LEI N.° 4.399 de 19 82 , de 02 de junho Denomina de Francisco Cabral de Ollveira, o conjunto residencial recém construido pela CEHAP na cidade de Junco do Seridó e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica denominado de Francisco Cabral de Oli- veira, o conjunto residencial recém-construído pela CEHAP na cidade de Junco do Seridó, neste Estado.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica denominado de Francisco Cabral de Oliveira, o conjunto residencial recém-construído pela CEHAP na cidade de Junco do Seridó, neste Estado.
 
-**Art. 2º** - Revogam-se as disposições em contrário. Es- ta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR ( GERALDO AMORIM NAVARRO ) Secretário de Fabifação o Saneamento
+**Art. 2º** - Revogam-se as disposições em contrário. Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR ( GERALDO AMORIM NAVARRO ) Secretário de Fabifação o Saneamento
 
 PUBLICADO NO D. OFICIAL DESTA DATA -m 1a junho: 128.-

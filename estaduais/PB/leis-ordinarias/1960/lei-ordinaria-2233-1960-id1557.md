@@ -21,9 +21,9 @@ LEI N. 2.233 de 11 Autoriza o Govêrno do Estado a abrir crédito especial para 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial a- té a importância de Cr$ 600.000,00 (seiscentos mil cruzeiros) des- tinada à construção de um prédio para a instalação de um Posto Mé dico, na vila de Imaculada, município de Teixeira, neste Estado .
+**Art. 19** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial a- té a importância de Cr$ 600.000,00 (seiscentos mil cruzeiros) destinada à construção de um prédio para a instalação de um Posto Mé dico, na vila de Imaculada, município de Teixeira, neste Estado .
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 11 de Abril de 1960; 72º da Proclamação da República.
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Abril de 1960; 72º da Proclamação da República.
 
 PUBLICADO NO DO
 

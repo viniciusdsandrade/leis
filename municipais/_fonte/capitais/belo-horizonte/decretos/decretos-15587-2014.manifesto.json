@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15587",
+  "data": "2014-06-09",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.587, de 9 de junho de 2014",
+  "slug": "decretos-15587-2014",
+  "arquivo_sil": "dec15587-atual.doc",
+  "ementa_sil": "Institui a Zona Cultural Praça da Estação",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15587/2014",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76568e93280156ff33af180276",
+  "sil_id_doc_da_norma": "2c907f76568e93280156ff33af180276",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2014/decretos-15587-2014.md",
+  "sha256": "d4922aeb48589613431e3da074e7de1d71370693366e3b584feaa419af1fdd5c",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15587-2014.doc",
+  "sha256_fonte": "347d31dedcc458c63eaa146ca176ea8f2ca27731cc117146a02150dc7c7b4254",
+  "sha256_corpo": "0f62e71e3aced1f31a8074f2c3222f0c07bf75f2b4de5a473c9094c51add20f6",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T00:03:12.537882",
+  "anexos": [
+    {
+      "nome": "dec15587-anexo-atual.pdf",
+      "sil_id_doc_da_norma": "2c907f76568e93280156ff338b200274",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76568e93280156ff338b200274",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec15587-anexo-atual.pdf",
+      "sha256_fonte": "16aef7eda56717a443e744de0f8618ec01cc0369cfbde8659ceef4c618ca4922",
+      "bytes": 189811
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

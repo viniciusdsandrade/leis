@@ -21,9 +21,9 @@ Lei n. 30 de 12 de agôsto de 19 69 Altera a redação do art. 22 da Lei Delegad
 
 **Art. 12** - O art. 22 da Lei Delegada n° 09, de 06.02.69, passa a ter a seguinte redação: "Art. 22 - Fica vinculado è Coordenação do Desenvolvimento do Es tado, o Fomento Industrial do Piauí (FOMINPI)".
 
-**Art. 20** - Ficam extintos os cargos em Comissão e as funções gratifica- das criados em Leis e Decretos anteriores na Coordenação do Desenvolvimento do Estado.
+**Art. 20** - Ficam extintos os cargos em Comissão e as funções gratificadas criados em Leis e Decretos anteriores na Coordenação do Desenvolvimento do Estado.
 
-**Art. 30** - Ficam criados os cargos em Comissão da Coordenação do Desen- volvimento do Estado, constantes do Anexo é presente Lei, com os valôres símbolos nele especificados.
+**Art. 30** - Ficam criados os cargos em Comissão da Coordenação do Desenvolvimento do Estado, constantes do Anexo é presente Lei, com os valôres símbolos nele especificados.
 
 **Art. 40** - Revogadas as disposições em contrário, a presente Lei-Delega da entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 12 de agôsto de 1969. THEA Alindo da Cora fura alice digne pela truce cretaria da covara a, sacionada e pode da pronte de De podano se e sessenta e nove. AURINO NUNES FILHQ Secretário de Governo Estado sei
 

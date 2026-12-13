@@ -74,5 +74,3 @@ a terceiros............................................. 1.500.000.....2.000.000
 3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.10 - Seleção e aperfeiçoamento de pessoal.... 1.000.000 ... 6.000.000
-
-SEITE \\\*Arabisch 2

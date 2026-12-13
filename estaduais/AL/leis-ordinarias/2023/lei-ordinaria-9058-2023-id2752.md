@@ -53,9 +53,9 @@ I – conferir isonomia no tratamento à população imigrante das diferentes co
 
 II – priorizar os direitos da criança e do adolescente imigrante, nos termos da Lei Federal nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente – ECA;
 
-III – respeitar especifi cidades de gênero, etnia, orientação sexual, idade, cultura religiosa, domínio linguístico e defi ciência;
+III – respeitar especificidades de gênero, etnia, orientação sexual, idade, cultura religiosa, domínio linguístico e deficiência;
 
-IV – garantir acesso aos serviços públicos, facilitando a identifi cação de imigrantes por meio de documentos de que forem portadores;
+IV – garantir acesso aos serviços públicos, facilitando a identificação de imigrantes por meio de documentos de que forem portadores;
 
 V – divulgar informações sobre os serviços públicos estaduais direcionados à população imigrante, com distribuição de materiais acessíveis em diversas línguas;
 

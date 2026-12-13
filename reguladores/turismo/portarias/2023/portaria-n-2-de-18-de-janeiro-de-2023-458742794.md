@@ -75,7 +75,7 @@ Prazo de Captação: 19/01/2023 à 31/12/2023
 
 Resumo do Projeto: O projeto consiste na nova temporada do espetáculo musical teatral "Vou Daqui, Vou Pra Lá, Cada Coisa em Seu Lugar", com direção de Kleber de Lázzare.
 
-230464 - X FESTIVAL REGIONAL NOSSA - ARTE 4Âº CONSELHO DAS APAES do RS
+230464 - X FESTIVAL REGIONAL NOSSA - ARTE 4º CONSELHO DAS APAES do RS
 
 ASSOCIACAO DE PAIS E AMIGOS DOS EXCEPCIONAIS
 
@@ -6149,7 +6149,7 @@ Prazo de Captação: 19/01/2023 à 31/12/2023
 
 Resumo do Projeto: Publicação cujo conteúdo retratará a região do Litoral do Paraná e seu entorno que abriga um dos mais espetaculares acervos do bioma Mata Atlântica e tem em sua área 7 municípios nos quais encontram-se Unidades de Conservação, Áreas Protegidas, acervo arquitetônico/cultural, histórico e hábitos tradicionais relativos às populações locais, pescadores e pessoas de várias origens que ocuparam esta emblemática região paranaense. Apresentações complementares presenciais ocorrerão em salas de aula em duas Entidades de Ensino (Escolas Publicas e Universidades Estaduais)dos municípios contemplados as quais proporcionarão ao público a descoberta de aspectos emblemáticos do Litoral Paranaense e da sua pujante cultura.
 
-230161 - Livro A Saga de Kzhur - EpisÃ³dio II
+230161 - Livro A Saga de Kzhur - Episódio II
 
 CLEBER JULIANO DA SILVEIRA
 

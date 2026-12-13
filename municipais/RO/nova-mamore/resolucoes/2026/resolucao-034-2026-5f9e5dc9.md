@@ -606,7 +606,7 @@ Descrição da Meta                        Lin ha- Ba se                        
 meta                        ida                        Bas e                        2029)                        Meta                        estre                        da PAS
 1. Implementar monitoramento e avaliação das ações de combate ao racismo e à redução
 Nº de ações de educação permanente realizadas       Núm ero                202 4                     0                        1                        Nº                        s/apuraç ão                        00
-das desigualdades étnico- raciais na saúde;
+das desigualdades étnico-raciais na saúde;
 Ação Nº 3 - Sensibilizar profissionais e população quanto ao preenchimento do quesito Raça/cor
 Ação Nº 1 - Educação Permanente em saúde e produção do conhecimento em saúde da população negra
 Ação Nº 2 - Monitoramento e avaliação das ações de saúde para a população negra.

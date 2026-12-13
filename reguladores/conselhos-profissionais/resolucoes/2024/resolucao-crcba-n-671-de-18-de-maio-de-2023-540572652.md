@@ -757,7 +757,7 @@ g) apresentar os resultados dos trabalhos da comissão técnica ou grupo de trab
 
 **§4º** Antes de cada reunião, o Vice-presidente tomará conhecimento da relação dos processos com prazos esgotados para apreciação da Câmara e adotará as providências necessárias.
 
-**§ 5º** Havendo acúmulo de processos para serem julgados, os Vice- presidentes das Câmaras poderão:
+**§ 5º** Havendo acúmulo de processos para serem julgados, os Vice-presidentes das Câmaras poderão:
 
 a) solicitar ao Presidente a convocação, em caráter excepcional, dos integrantes da Câmara sob sua coordenação para participarem dessas reuniões;
 

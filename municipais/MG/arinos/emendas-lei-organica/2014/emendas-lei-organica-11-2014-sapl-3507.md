@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arinos.mg.leg.br/norma/3507"
 fonte_texto: "https://sapl.arinos.mg.leg.br/media/sapl/public/normajuridica/2014/3507/3507_texto_integral.pdf"
 sha256_fonte: "e7acfbf06a49a22fd1a9f3d6116be0f936ffdfaf43f6cf3a57f1433af3042a65"
-sha256_texto: "02f4013ebec932e03ac74b1dec5a636bda78582c8e6859144271cae2a6b779eb"
+sha256_texto: "60e73ea3b1f0ada6a644d69f8ab42d9af856ad804d98fb291cbca4df0834c7d0"
 baixado_em: "2026-10-16"
 ---
 
@@ -33,13 +33,13 @@ A MESA DA CÂMARA MUNICIPAL DE ARINOS, Estado de Minas Gerais, nos termos do § 
 
 “ Art. 51............................................................................................................
 
-**§ 2º** Nos casos dos incisos I, II, III, V e VII a perda de mandato será deci- dida pela Câmara, por voto nominal e maioria absoluta de seus membros, por provocação da Mesa ou de partido político representado na Câmara Municipal, assegurada ampla defesa.” (NR).
+**§ 2º** Nos casos dos incisos I, II, III, V e VII a perda de mandato será decidida pela Câmara, por voto nominal e maioria absoluta de seus membros, por provocação da Mesa ou de partido político representado na Câmara Municipal, assegurada ampla defesa.” (NR).
 
 “Art. 64............................................................................................................
 
 **§ 5º** O veto somente será rejeitado pelo voto da maioria absoluta dos Vereadores, em votação nominal.” (NR)
 
-**Art. 2º.** Esta Emenda à Lei Orgânica entra em vigor na data de sua publica- ção.
+**Art. 2º.** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 
 Arinos, 2 de dezembro de 2014
 

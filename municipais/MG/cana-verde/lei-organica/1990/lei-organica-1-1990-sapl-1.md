@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canaverde.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.canaverde.mg.leg.br/media/sapl/public/normajuridica/1990/1/5_leiorganica.pdf"
 sha256_fonte: "b838f30bfe5aa40b6f7f620d9320eeeae98701d88a241613ce2162ed89b4c6e1"
-sha256_texto: "a7593977e2e245e918a9732805e01b9f34489e973d56a12de062ac5439cc6073"
+sha256_texto: "f7bee4e935eb006869a2914021fbd685ee8e3a86a4911c1bf45b3ba58e46c0d7"
 baixado_em: "2026-10-15"
 ---
 
@@ -475,11 +475,11 @@ I – recusar fé aos documentos públicos;
 
 II – criar distinções entre brasileiros ou preferências entre si;
 
-III – estabelecer cultos religiosos ou igrejas subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+III – estabelecer cultos religiosos ou igrejas subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
 
 IV – estabelecer qualquer distinção ou preferência na escolha das denominações religiosas para o caso de colaboração de interesse público;
 
-V – subvencionar ou auxiliar, de qualquer modo, recursos pertencentes aos cofres públicos, que pela imprensa, rádio, televisão, serviço de alto- falante ou qualquer outro meio de comunicação, propaganda político- partidária ou de fins estranhos à administração.
+V – subvencionar ou auxiliar, de qualquer modo, recursos pertencentes aos cofres públicos, que pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou de fins estranhos à administração.
 
 ### TÍTULO IV
 
@@ -993,7 +993,7 @@ DOS DECRETOS LEGISLATIVOS E DAS RESOLUÇÕES
 
 **Parágrafo único** – O decreto legislativo, aprovado pelo Plenário em um só turno de votação, será promulgado pelo Presidente da Câmara.
 
-**Art. 63** – O projeto de resolução é destinado a regular matéria político- administrativa da Câmara, de sua competência exclusiva, não dependendo de sanção do Prefeito.
+**Art. 63** – O projeto de resolução é destinado a regular matéria político-administrativa da Câmara, de sua competência exclusiva, não dependendo de sanção do Prefeito.
 
 **Parágrafo único** – A resolução, aprovada pelo Plenário em um só turno de votação, será promulgada pelo Presidente da Câmara.
 
@@ -1243,7 +1243,7 @@ d) De posse da denúncia, o Presidente da Câmara, na primeira reunião subseqü
 
 e) A comissão, no prazo de dez dias, emitirá parecer que será submetido ao Plenário, opinando pelo prosseguimento ou arquivamento da denúncia, podendo proceder às diligências que julgar necessária;
 
-f) Aprovado o parecer favorável ao prosseguimento do processo, o Presidente determinará desde logo, a abertura da instrução, citando o denunciado, com a remessa de cópia da denúncia, dos documentos que a instruem e do parecer da comissão, informando- lhe o prazo de vinte dias para o oferecimento da contestação e indicação dos meios de prova com que pretenda demonstrar a verdade do alegado;
+f) Aprovado o parecer favorável ao prosseguimento do processo, o Presidente determinará desde logo, a abertura da instrução, citando o denunciado, com a remessa de cópia da denúncia, dos documentos que a instruem e do parecer da comissão, informando-lhe o prazo de vinte dias para o oferecimento da contestação e indicação dos meios de prova com que pretenda demonstrar a verdade do alegado;
 
 g) Findo o prazo estipulado no parágrafo anterior, com ou sem contestação, a comissão processante determinará as diligências, requeridas, ou que julgar convenientes e realizará as audiências necessárias para a tomada o depoimento das testemunhas de ambas as partes, podendo ouvir o denunciante e o denunciado que poderá assistir pessoalmente, ou por seu procurador, a todas as reuniões e diligências da comissão, interrogando e contraditando as testemunhas e requerendo a reinquirição ou acareação das mesmas;
 
@@ -2051,7 +2051,7 @@ VII – atendimento ao educando, no ensino fundamental, através de programas su
 
 **Art. 174** – O Município, o Estado e a União organizarão, em regime de colaboração, seus sistemas de ensino.
 
-**§ 1º** - O Município atuará prioritariamente no ensino fundamental e pré- escolar.
+**§ 1º** - O Município atuará prioritariamente no ensino fundamental e pré-escolar.
 
 **§ 2º** - O Município receberá assistência técnica e financeira da União e do Estado para o desenvolvimento de seus sistemas de ensino e o atendimento prioritário à escolaridade obrigatória.
 
@@ -2339,7 +2339,7 @@ II – Se ultrapassadas as faixas etárias estabelecidas no art. 40 da constitui
 
 a) o fornecimento de serviços hospitalares e dispensários;
 
-b) prevenção e combate efetivo às moléstias contagiosas e infecto- contagiosas, como a hanseníase e a tuberculose.
+b) prevenção e combate efetivo às moléstias contagiosas e infecto-contagiosas, como a hanseníase e a tuberculose.
 
 **Art. 23** – Fica vedado qualquer tipo de construção nas praças de cidade, que deverão ser invioláveis em todas as suas características.
 

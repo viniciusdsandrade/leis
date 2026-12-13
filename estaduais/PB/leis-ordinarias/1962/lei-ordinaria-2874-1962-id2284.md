@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2.874 , de 20 de julho de 19 62 Autoriza a aquisição de imóvel para ser doado ao Conselho da Ordem dos Advo- gados da Paraíba e dá outras providências,
+LEI N.° 2.874 , de 20 de julho de 19 62 Autoriza a aquisição de imóvel para ser doado ao Conselho da Ordem dos Advogados da Paraíba e dá outras providências,
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 

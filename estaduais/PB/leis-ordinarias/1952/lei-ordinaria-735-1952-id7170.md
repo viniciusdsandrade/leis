@@ -31,14 +31,14 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 - 36 -
 
-**Art. 1º** - Fica o Govêrno do Estado autoriza- do a disperder O$ 1.000.000,00 (um milhão de cruzeiros) com a aquisi ção de sementes de algodão, feijão e milho e a distribuí-las, gratui tamente, com agricultores reconhecidamente pobres, no início do in - verro de 1952, para o que poderá abrir o respectivo crédito.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a disperder O$ 1.000.000,00 (um milhão de cruzeiros) com a aquisi ção de sementes de algodão, feijão e milho e a distribuí-las, gratui tamente, com agricultores reconhecidamente pobres, no início do in - verro de 1952, para o que poderá abrir o respectivo crédito.
 
-**Art. 2º** - A Secretaria da Agricultura provi- denciará os exames necessários do poder germinativo das sementes e a melhor maneira de sua distribuição.
+**Art. 2º** - A Secretaria da Agricultura providenciará os exames necessários do poder germinativo das sementes e a melhor maneira de sua distribuição.
 
 **Art. 3º** - Revogam-se as disposiçoes em con - trário. Palácio do Govêrro do Estado da Paraíba, em João Pessos, 4 de janeiro de 1952; 64ª da Proclamação de República.
 
 José Fernandes de Lima
 
-" 1 " " " " " 1 1 8 8 1 " " IEI N° 736, de 4 de janeiro de 1952 Institue a contribuiçao de melho ria para imoveis situados ao longo das entradas de rodagem pavimentadas, cons- truidas ou reconstruidas pelo Estado.
+" 1 " " " " " 1 1 8 8 1 " " IEI N° 736, de 4 de janeiro de 1952 Institue a contribuiçao de melho ria para imoveis situados ao longo das entradas de rodagem pavimentadas, construidas ou reconstruidas pelo Estado.
 
 O GOVERNADOR DO LOTADO DA PARAIBA: faço saber que o Poder Legislativo decreta e

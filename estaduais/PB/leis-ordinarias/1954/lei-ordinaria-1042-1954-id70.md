@@ -21,11 +21,11 @@ LEI N 1.042 de 3 de abril de 1954 Altera tabelas do Quadro Per manente do Estado
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É transferido para a Tabela E, Car- gos Isolados de Provimento Efetivo, o cargo de Procurador Fiscal, Padrão S, do Quadro Permanente do Estado.
+**Art. 19** - É transferido para a Tabela E, Cargos Isolados de Provimento Efetivo, o cargo de Procurador Fiscal, Padrão S, do Quadro Permanente do Estado.
 
 **Art. 28** - VETADO.
 
-**Art. 30** - Revogam-se as disposições em contra- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de abril de 1954; 660 da Proclamação da República. Your temend de ling Autarie lut → Oliveia
+**Art. 30** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de abril de 1954; 660 da Proclamação da República. Your temend de ling Autarie lut → Oliveia
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 7-abr11-1954 — SECRETARIO DO GOVERNO
 

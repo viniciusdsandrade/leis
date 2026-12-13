@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7668"
 data: 2014-12-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O INSTITUTO DE DESENVOLVIMENTO DA ERGONOMIA E DA ACESSIBILIDADE &#8211; IDEA"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O INSTITUTO DE DESENVOLVIMENTO DA ERGONOMIA E DA ACESSIBILIDADE – IDEA"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/420"

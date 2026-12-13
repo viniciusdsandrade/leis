@@ -212,7 +212,7 @@ OPTIFLEX TRIO PLUS
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Cateter-balão reforçado para PTA com revestimento de paclitaxel Ranger Over-the-wire
+Cateter-balão reforçado para PTA com revestimento de paclitaxel Ranger™ Over-the-wire
 
 25351.509843/2020-70 / 10341350987
 
@@ -700,7 +700,7 @@ Prótese Fonatória Traqueoesofágica Substituível pelo Paciente Blom-Singer®
 
 8037 - MATERIAL - Cancelamento de registro ou notificação - ANVISA / 1606210258
 
-Prótese Fonatória Traqueoesofágica Implantável Blom Singer® Classic
+Prótese Fonatória Traqueoesofágica Implantável Blom Singer® Classic™
 
 25351.867414/2020-14 / 81591120028
 

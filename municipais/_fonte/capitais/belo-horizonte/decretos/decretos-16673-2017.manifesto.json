@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16673",
+  "data": "2017-08-24",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.673, de 24 de agosto de 2017",
+  "slug": "decretos-16673-2017",
+  "arquivo_sil": "dec16673-atual.doc",
+  "ementa_sil": "Altera o Anexo Único do Decreto nº 16.637, de 23 de junho de 2017, que dispõe sobre a transferência, a utilização e a prestação de contas de recursos financeiros destinados às Caixas Escolares da Rede Municipal de Educação.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16673/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e2e80f6015e37bbaec90014",
+  "sil_id_doc_da_norma": "2c907f765e2e80f6015e37bbaec90014",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2017/decretos-16673-2017.md",
+  "sha256": "27feccaca8e0a238dff90f2a5b1f5098e3faad7fe5febe4a0d98f71115b9bb50",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16673-2017.doc",
+  "sha256_fonte": "d77e2966a6362a6ca81a8f273d704b836e326b73c787bf3e38529413c45e1b36",
+  "sha256_corpo": "17700576987b34fec4e3229e2c3e8b03b23bf80df49b9e5a08675feae9e52471",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T20:58:17.699840",
+  "anexos": [
+    {
+      "nome": "dec16673-anexo-atual.doc",
+      "sil_id_doc_da_norma": "2c907f765e2e80f6015e37c211240016",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e2e80f6015e37c211240016",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16673-anexo-atual.doc",
+      "sha256_fonte": "0e203d089bf8a7498b940a06a19d02880b2336f7e5c31e95552ad4aade4d72ee",
+      "bytes": 786432
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

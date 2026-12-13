@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DERORAIMA: Faço saber que a Assembleia Legislativa aprov
 
 CAPnULO l DISPOSIÇÃO GERAL
 
-Art. IQ Esta lei institui a Política Estadual de Mudan-ças Climáticas PEMC,contendo seus princípios, objetivos e instrumentos de aplicação.
+Art. IQ Esta lei institui a Política Estadual de Mudanças Climáticas PEMC,contendo seus princípios, objetivos e instrumentos de aplicação.
 
 CAPRULO ll DA POLnlCA ESTADUAL DE MUDANÇAS CLIMÁTICAS E SEUS PRllNCÍplOS
 
@@ -79,7 +79,7 @@ Xlll - ecossistema: comunidade de seres vivos e arrlbiente onde se encontra, amb
 
 XIV - efeito estufa: propriedade fbica de gases (vapor d'água, dióxido de carbono e metano, entre outros) de absorver e reemitir radiação infravermelha de que resulte aquecimento da superfície da baixa atmosfera, 'processo natural fundamental para manter a vida na Terra;
 
-XV - efekos negativos da mudança do clima: alterações no meio ambiente fbico ou na brota, resultantes de mudanças climáticas que causem efeitos deletérios sobre a composição, resiliência ou produtividade de ecossistemas naturais. afetem sistemas produtivos de índole socioeconómica e declinem a :;aúde e o bem- estar humanos;
+XV - efekos negativos da mudança do clima: alterações no meio ambiente fbico ou na brota, resultantes de mudanças climáticas que causem efeitos deletérios sobre a composição, resiliência ou produtividade de ecossistemas naturais. afetem sistemas produtivos de índole socioeconómica e declinem a :;aúde e o bem-estar humanos;
 
 XVI - emissões: liberação de substâncias gasosas na atmosfera. considerando-se uma área especFica e um periódo determinado; ' '- -- -' - eventos extremos: fenómenos de naturezê3 climática. de ocorrência rara, considerando-se o padrão de distribuição estatbtica de referência,
 
@@ -201,7 +201,7 @@ IV - extração mineral, minimizando o consumo de combustíveis fósseis na ativ
 
 V - construção civil, promovendo nos projeto!; próprios ou incentivando em projetos de terceiros a habitação sustentável e 'de 'eficiência energética, redução de perdas, normas técnicas que assegurclm qualidade e desempenho dos produtos, uso de materiais reciclados e de fontcls akemaüvas e renováveis de energia;
 
-VI - agricultura e atividades extrativas, adaptando a pr-odução a novos padrões de clima e disponibilidadehídrica, reduzindo emissões de gases de efeito estufa por meio da racionalização do uso do solo rural e dos recursos naturais. ''--;- ---' favorecendo a bioenergia sustentável, diversificando a produção, utilizando as áreas degradadas sem comprometer os cerrados e outros ecossistemas naturais. controlando queimadas e incêndios, prevenindo a formação de erose$es,protegendo nascentes e fragmentos florestais, recompondo corredores de biodiv-ersidade '.,..:.. ... Vll - pecuária, reduzindo a emissão de metano pclla fermentação entérica em animais e a pressão dessas atividades sobre florestas e outros
+VI - agricultura e atividades extrativas, adaptando a produção a novos padrões de clima e disponibilidadehídrica, reduzindo emissões de gases de efeito estufa por meio da racionalização do uso do solo rural e dos recursos naturais. ''--;- ---' favorecendo a bioenergia sustentável, diversificando a produção, utilizando as áreas degradadas sem comprometer os cerrados e outros ecossistemas naturais. controlando queimadas e incêndios, prevenindo a formação de erose$es,protegendo nascentes e fragmentos florestais, recompondo corredores de biodiversidade '.,..:.. ... Vll - pecuária, reduzindo a emissão de metano pclla fermentação entérica em animais e a pressão dessas atividades sobre florestas e outros
 
 ecossistemas naturais
 
@@ -331,7 +331,7 @@ XI - macrodrenagem e múltiplos usos da água, assegurando a proteção de recur
 
 Xll - redução do desmatamento e queimadas, bem como recuperação de florestas e outros ecossistemas naturais que retenham o carbono da atmosfera. de forma direta dentro dos limites do estado e de forma indireta em outras regiões, inclusive mediante controle e restrição do uso de madeira, carvão x/egetal e outros ínsumos de origem flo restal;
 
-Xlll - indústria,por meio do estímuloao des-envolvimento e implementaçãode tecnologias menos intensivas no consumo de energia e menos poluentes, de processos produtivos que minimizemo consumo de materiais. e da responsabilidade no destino dos resíduos gerados pelo consumo.
+Xlll - indústria,por meio do estímuloao desenvolvimento e implementaçãode tecnologias menos intensivas no consumo de energia e menos poluentes, de processos produtivos que minimizemo consumo de materiais. e da responsabilidade no destino dos resíduos gerados pelo consumo.
 
 CAPnULO XI DO LICENCnMENTO, PREVENÇÃO E CONTROLE DE IMPACTOS AMBIENTAIS
 

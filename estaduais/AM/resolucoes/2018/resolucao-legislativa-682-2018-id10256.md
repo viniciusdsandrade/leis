@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "682"
 data: 2018-12-11
-ementa: "MODIFICA A REDAÇÃO DO INCISO II DO ARTIGO 27 DA RESOLUÇÃO LEGISLATIVA N. 469, DE 16 DE MARÇO DE 2010 &#8211; REGIMENTO INTERNO (COMISSÃO DE FINANÇAS PÚBLICAS)."
+ementa: "MODIFICA A REDAÇÃO DO INCISO II DO ARTIGO 27 DA RESOLUÇÃO LEGISLATIVA N. 469, DE 16 DE MARÇO DE 2010 – REGIMENTO INTERNO (COMISSÃO DE FINANÇAS PÚBLICAS)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM, N. 1.230"
 fonte: "https://sapl.al.am.leg.br/norma/10256"

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.1°** - Fica reconhecido de utilidade pú blica, o Centro Cultural de Natuba, sociedade civil, sem fins lucrativos, com sede e foro na cidade de Natuba, des te Estado.
 
-**Art.2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contraria. Palacio do Governo do Estado da Paraí- ba, em J. Fessoa, 09 de janeiro de 1980; 920 da Proclamação da República. Me L Ananias Pordeus Gadelha
+**Art.2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contraria. Palacio do Governo do Estado da Paraíba, em J. Fessoa, 09 de janeiro de 1980; 920 da Proclamação da República. Me L Ananias Pordeus Gadelha
 
 E.P. GABINETE CIVIL DO GOVERNADOR
 

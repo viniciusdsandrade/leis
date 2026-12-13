@@ -41,7 +41,7 @@ IV - A Oest e : com o Mun icípi o de Barr a de são Migu el e o Dist rito de Ri
 
 **Art. 2º** - O Muni cÍpio de fica integ rado à Coma r- ca de Boqu eirão .
 
-**Art. 3º** - A insta laçã o do Mun icípi o dar- se-á em 1º de Jane iro, com a posse do Pref eito, Vice -Pre feito e Vere adore s, eleit os em pleit o diret o e simu ltâne o com os dema is muni cÍpio s do País .
+**Art. 3º** - A insta laçã o do Mun icípi o dar-se-á em 1º de Jane iro, com a posse do Pref eito, Vice -Pre feito e Vere adore s, eleit os em pleit o diret o e simu ltâne o com os dema is muni cÍpio s do País .
 
 **Art. 4º** - Esta Lei entra em vigo r na data de sua publ icaçã o.
 

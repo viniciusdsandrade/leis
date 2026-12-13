@@ -15,19 +15,19 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 318, DE 01 DE JULHO DE 2025
 
-Transforma os cargos de Escrivão de Polícia e Agente de Polícia no cargo de Oﬁcial Investigador de Polícia, no âmbito da Polícia Civil do Estado do Piauí, renomeia os cargos de Perito Médico-legista, Perito Odontolegista e Perito Criminal em Perito Oﬁcial Criminal, altera dispositivos da Lei Complementar n.º 37 de 09 de março de 2004 (Estatuto da Polícia Civil do Estado do Piauí), nos termos da Lei n.º 14.735 de 23/11/2023, que institui a Lei Orgânica Nacional das Policias Civis, e dá outras providências​.
+Transforma os cargos de Escrivão de Polícia e Agente de Polícia no cargo de Oficial Investigador de Polícia, no âmbito da Polícia Civil do Estado do Piauí, renomeia os cargos de Perito Médico-legista, Perito Odontolegista e Perito Criminal em Perito Oficial Criminal, altera dispositivos da Lei Complementar n.º 37 de 09 de março de 2004 (Estatuto da Polícia Civil do Estado do Piauí), nos termos da Lei n.º 14.735 de 23/11/2023, que institui a Lei Orgânica Nacional das Policias Civis, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Os cargos efetivos de Escrivão de Polícia e Agente de Polícia ﬁcam transformados em Oﬁcial Investigador de Polícia, no âmbito da Polícia Civil do Estado do Piauí, observadas as respectivas classes e respeitadas a similitude e a equivalência de atribuições nas suas atividades funcionais.
+**Art. 1º** Os cargos efetivos de Escrivão de Polícia e Agente de Polícia ficam transformados em Oficial Investigador de Polícia, no âmbito da Polícia Civil do Estado do Piauí, observadas as respectivas classes e respeitadas a similitude e a equivalência de atribuições nas suas atividades funcionais.
 
-**§ 1º** Os ocupantes dos cargos de Escrivão de Polícia e Agente de Polícia, ora transformados, passarão, com a publicação desta Lei, a fazer parte, automaticamente, do cargo de Oﬁcial Investigador de Polícia, sem prejuízo das promoções já realizadas nas respectivas classes e do tempo de contribuição previdenciária.
+**§ 1º** Os ocupantes dos cargos de Escrivão de Polícia e Agente de Polícia, ora transformados, passarão, com a publicação desta Lei, a fazer parte, automaticamente, do cargo de Oficial Investigador de Polícia, sem prejuízo das promoções já realizadas nas respectivas classes e do tempo de contribuição previdenciária.
 
-**§ 2º** Os escrivães de polícia e os agentes de polícia aposentados terão seus cargos renomeados, redesignados e enquadrados no cargo de oﬁcial investigador, preservados seus direitos previdenciários e os dos seus respectivos pensionistas.
+**§ 2º** Os escrivães de polícia e os agentes de polícia aposentados terão seus cargos renomeados, redesignados e enquadrados no cargo de oficial investigador, preservados seus direitos previdenciários e os dos seus respectivos pensionistas.
 
 **Art. 2º** Fica excluída a nomenclatura de Escrivão de Polícia e Agente de Polícia.
 
-**Art. 3º** Os cargos de Perito Médico-Legista, Perito Odontolegista e Perito Criminal constituem espécie do gênero Perito Oﬁcial Criminal, nos termos da Lei Federal nº 12.030, de 17 de setembro de 2009.
+**Art. 3º** Os cargos de Perito Médico-Legista, Perito Odontolegista e Perito Criminal constituem espécie do gênero Perito Oficial Criminal, nos termos da Lei Federal nº 12.030, de 17 de setembro de 2009.
 
 **Art. 4º** O artigo 6º, da Lei Complementar n.º 37, de 09 de março de 2004, passa a vigorar com a seguinte redação:
 
@@ -61,7 +61,7 @@ II - oficial investigador de polícia.” ( NR)
 
 “Art. 11. ......................................................................
 
-**Parágrafo único.** A polícia cientíﬁca é composta pelo cargo de perito oﬁcial criminal, com formação superior especíﬁca detalhada em regulamento, de acordo com a necessidade de cada órgão e por área de atuação profissional, do qual são espécies:
+**Parágrafo único.** A polícia científica é composta pelo cargo de perito oficial criminal, com formação superior específica detalhada em regulamento, de acordo com a necessidade de cada órgão e por área de atuação profissional, do qual são espécies:
 
 I - perito médico-legista;
 
@@ -73,9 +73,9 @@ III - perito criminal.” ( NR)
 
 **Art. 8º** O art. 15 da Lei Complementar n.º 37, de 09 de março de 2004, passa a ter a seguinte redação:
 
-“Art. 15. O oﬁcial investigador de polícia, além do que dispõem as normas constitucionais e legais, exerce atribuições apuratórias, cartorárias, procedimentais, de obtenção de dados, de operações de inteligência e de execução de ações investigativas, sob determinação ou coordenação do delegado de polícia, assegurada atuação técnica e científica nos limites de suas atribuições.
+“Art. 15. O oficial investigador de polícia, além do que dispõem as normas constitucionais e legais, exerce atribuições apuratórias, cartorárias, procedimentais, de obtenção de dados, de operações de inteligência e de execução de ações investigativas, sob determinação ou coordenação do delegado de polícia, assegurada atuação técnica e científica nos limites de suas atribuições.
 
-**Parágrafo único.** O oﬁcial investigador de polícia, nos limites de suas atribuições, devem produzir, com objetividade, técnica e cientiﬁcidade, o laudo investigativo e as demais peças procedimentais, os quais devem ser encaminhados ao delegado de polícia para apreciação.” (NR)
+**Parágrafo único.** O oficial investigador de polícia, nos limites de suas atribuições, devem produzir, com objetividade, técnica e cientificidade, o laudo investigativo e as demais peças procedimentais, os quais devem ser encaminhados ao delegado de polícia para apreciação.” (NR)
 
 **Art. 9º** O art. 16 da Lei Complementar n.º 37, de 09 de março de 2004, passa a ter a seguinte redação:
 
@@ -95,15 +95,15 @@ VI - assessorar estudos para a execução de projetos de organização e reorgan
 
 VII - realizar diligências para o esclarecimento de infrações penais, objetivando a apuração da autoria e da materialidade, emitindo laudo investigativo, relatórios circunstanciados ou outro documento técnico-investigativo dos atos realizados;
 
-VIII - produzir com objetividade, técnica e cientiﬁcidade, o laudo investigativo e as demais peças procedimentais, os quais devem ser encaminhados ao delegado de polícia para apreciação;
+VIII - produzir com objetividade, técnica e cientificidade, o laudo investigativo e as demais peças procedimentais, os quais devem ser encaminhados ao delegado de polícia para apreciação;
 
-IX - isolar locais de ocorrência de infrações penais, a ﬁm de reunir elementos de prova da autoria e materialidade do delito;
+IX - isolar locais de ocorrência de infrações penais, a fim de reunir elementos de prova da autoria e materialidade do delito;
 
 X - realizar os trabalhos cartorários nas unidades policiais, mantendo o cartório organizado;
 
 XI- ter sob sua guarda e responsabilidade os livros cartorários, bens apreendidos, procedimentos policiais e demais documentos, que por força do ofício requer;
 
-XII - classiﬁcar em ordem os procedimentos policiais, mandados, cartas precatórias, bens apreendidos e demais atos policiais;
+XII - classificar em ordem os procedimentos policiais, mandados, cartas precatórias, bens apreendidos e demais atos policiais;
 
 LEI COMPLEMENTAR 318 (0018949787) SEI 00019.005069/2025-97 / pg. 2
 
@@ -117,7 +117,7 @@ XVI - reduzir oitivas a termos;
 
 XVII - cumprir as formalidades processuais, lavrar termos, autos e mandados, com observância dos prazos necessários ao preparo, ultimação e remessa de procedimentos policiais de investigação;
 
-XVIII - conduzir viaturas policiais, embarcações ﬂuviais, marítimas e pilotar aeronaves em razão de missões policiais de natureza de polícia judiciária, observada a devida habilitação para tal;
+XVIII - conduzir viaturas policiais, embarcações fluviais, marítimas e pilotar aeronaves em razão de missões policiais de natureza de polícia judiciária, observada a devida habilitação para tal;
 
 XIX - executar a segurança de autoridades e proteção a vítimas quando determinada pelo delegado de polícia;
 
@@ -129,11 +129,11 @@ XXII - lavrar o Termo Circunstanciado de Ocorrência (TCO), sob supervisão e ch
 
 **Art. 10.** O artigo 17 da Lei Complementar n.º 37, de 09 de março de 2004,passa a ter a seguinte redação:
 
-“Art. 17. São atribuições do perito oﬁcial criminal, respeitada as respectivas áreas de atuação:
+“Art. 17. São atribuições do perito oficial criminal, respeitada as respectivas áreas de atuação:
 
-I - praticar os atos necessários à realização das Perícias Oﬁciais Criminais de forma privativa, expedindo-se os respectivos laudos periciais, quando determinado ou requisitado pela autoridade policial, pelo Ministério Público ou pelo Judiciário;
+I - praticar os atos necessários à realização das Perícias Oficiais Criminais de forma privativa, expedindo-se os respectivos laudos periciais, quando determinado ou requisitado pela autoridade policial, pelo Ministério Público ou pelo Judiciário;
 
-II - executar as atividades de identiﬁcação humana em corpos vítimas de morte violenta ou suspeita, relevantes para os procedimentos pré-processuais e judiciários, quando requisitados ou determinados por autoridade competente;
+II - executar as atividades de identificação humana em corpos vítimas de morte violenta ou suspeita, relevantes para os procedimentos pré-processuais e judiciários, quando requisitados ou determinados por autoridade competente;
 
 III - outras atribuições previstas em leis, regulamentos e normas aplicáveis à espécie.” (NR)
 
@@ -155,13 +155,13 @@ VI - investigação social;
 
 VII - curso de formação na Escola Superior de Polícia Civil.
 
-**§ 1º** Os candidatos a serem nomeados para os cargos de delegado de polícia, de oﬁcial investigador de polícia e de perito oﬁcial criminal farão curso de formação proﬁssional, de caráter eliminatório, em que a aprovação é condição indispensável para ingresso na carreira.
+**§ 1º** Os candidatos a serem nomeados para os cargos de delegado de polícia, de oficial investigador de polícia e de perito oficial criminal farão curso de formação profissional, de caráter eliminatório, em que a aprovação é condição indispensável para ingresso na carreira.
 
-**§ 2º** Os exames de conhecimentos serão classiﬁcatórios e eliminatórios, o exame de
+**§ 2º** Os exames de conhecimentos serão classificatórios e eliminatórios, o exame de
 
-título será apenas classiﬁcatório e as demais exames do concurso público terão caráter apenas eliminatório.
+título será apenas classificatório e as demais exames do concurso público terão caráter apenas eliminatório.
 
-**§ 3º** Todos os exames constantes no caput do presente artigo serão aplicados para o provimento dos cargos de delegado de polícia, de oﬁcial investigador de polícia e de perito oficial criminal. ......................................................................
+**§ 3º** Todos os exames constantes no caput do presente artigo serão aplicados para o provimento dos cargos de delegado de polícia, de oficial investigador de polícia e de perito oficial criminal. ......................................................................
 
 **§ 5º** A Pontuação prevista para a etapa do exame de títulos deve corresponder a, no
 
@@ -197,7 +197,7 @@ mínimo, 10% (dez por cento) do total do certame. ..............................
 
 **§ 1º** Excepcionalmente, por interesse público, o curso de formação poderá ser realizado por outra escola superior de formação policial civil estadual ou entidade de formação policial federal, com duração mínima de 300 (trezentas) horas-aula.
 
-**§ 2º** Durante o curso de formação proﬁssional, de caráter eliminatório, deverá ser concedida ajuda de custo não inferior a 50% (cinquenta por cento) do valor da remuneração prevista em lei para a classe inicial do respectivo cargo, assegurado o direito de opção entre a remuneração do cargo ocupado e a ajuda de custo para aqueles que forem policiais militares ou servidores públicos do Estado do Piauí.
+**§ 2º** Durante o curso de formação profissional, de caráter eliminatório, deverá ser concedida ajuda de custo não inferior a 50% (cinquenta por cento) do valor da remuneração prevista em lei para a classe inicial do respectivo cargo, assegurado o direito de opção entre a remuneração do cargo ocupado e a ajuda de custo para aqueles que forem policiais militares ou servidores públicos do Estado do Piauí.
 
 **§ 3º** A aprovação no curso de formação para ingresso atenderá ao disposto no regulamento da Escola Superior da Polícia Civil. ......................................................................
 
@@ -211,25 +211,25 @@ seguinte redação:
 
 “Art. 25. Além dos requisitos previstos no Estatuto dos Servidores Públicos Civis do Estado, para o provimento dos cargos da polícia civil é exigido:
 
-I - para o cargo de delegado de polícia, curso de bacharelado em Direito reconhecido pelo órgão competente e 3 (três) anos de atividade jurídica ou policial, cabendo ao Conselho Superior de Polícia Civil deﬁnir os requisitos para classiﬁcação como atividade jurídica.
+I - para o cargo de delegado de polícia, curso de bacharelado em Direito reconhecido pelo órgão competente e 3 (três) anos de atividade jurídica ou policial, cabendo ao Conselho Superior de Polícia Civil definir os requisitos para classificação como atividade jurídica.
 
-II - para o cargo de oﬁcial investigador de polícia, diploma de ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo Ministério da Educação;
+II - para o cargo de oficial investigador de polícia, diploma de ensino superior completo, em nível de graduação, em qualquer área, reconhecido pelo Ministério da Educação;
 
-III - para o cargo de perito oﬁcial criminal, diploma de nível superior completo, em nível de graduação, reconhecido pelo Ministério da Educação, por área de conhecimento e exigida habilitação legal específica em:
+III - para o cargo de perito oficial criminal, diploma de nível superior completo, em nível de graduação, reconhecido pelo Ministério da Educação, por área de conhecimento e exigida habilitação legal específica em:
 
 a) medicina, para perito médico-legista;
 
 b) odontologia, para perito odontolegista;
 
-c) biologia, contabilidade, economia, computação, análise de sistemas, engenharia civil, engenharia de agrimensura, engenharia elétrica, engenharia mecânica, engenharia mecatrônica, engenharia eletrônica, engenharia química, engenharia ﬂorestal, engenharia ambiental, agronomia, medicina veterinária, física, farmácia, bioquímica, biomedicina, geologia, matemática, química, para o cargo de perito oﬁcial criminal geral." (NR)
+c) biologia, contabilidade, economia, computação, análise de sistemas, engenharia civil, engenharia de agrimensura, engenharia elétrica, engenharia mecânica, engenharia mecatrônica, engenharia eletrônica, engenharia química, engenharia florestal, engenharia ambiental, agronomia, medicina veterinária, física, farmácia, bioquímica, biomedicina, geologia, matemática, química, para o cargo de perito oficial criminal geral." (NR)
 
 **Art. 16.** O artigo 26 da Lei Complementar n.º 37, de 09 de março de 2004,passa a ter a seguinte redação:
 
-“Art. 26 Para investidura nos cargos de delegado de polícia, oﬁcial investigador de polícia e perito oﬁcial criminal, além de outros requisitos previstos em lei, serão exigidos os seguintes:
+“Art. 26 Para investidura nos cargos de delegado de polícia, oficial investigador de polícia e perito oficial criminal, além de outros requisitos previstos em lei, serão exigidos os seguintes:
 
 I - permissão para dirigir ou Carteira Nacional de Habilitação na categoria discriminada no edital do concurso;
 
-II - aprovação no curso de formação proﬁssional, de caráter eliminatório, para ingresso." (NR)
+II - aprovação no curso de formação profissional, de caráter eliminatório, para ingresso." (NR)
 
 **Art. 17.** Revoga-se o parágrafo único do art. 28 da Lei Complementar nº 37, de 09 de março de 2004.
 
@@ -245,7 +245,7 @@ IV - de três anos, da Primeira Classe para a Classe Especial. .................
 
 **Art. 19.** O art. 54 da Lei Complementar n.º 37, de 09 de março de 2004, passa a ter a seguinte redação:
 
-“Art. 54 Os delegados, oﬁciais investigadores de polícia e peritos oﬁciais criminais terão direito a cautela de uma arma de fogo de propriedade do Estado, ﬁcando responsáveis por qualquer dano, desvio ou extravio para o qual concorram culposamente." (NR)
+“Art. 54 Os delegados, oficiais investigadores de polícia e peritos oficiais criminais terão direito a cautela de uma arma de fogo de propriedade do Estado, ficando responsáveis por qualquer dano, desvio ou extravio para o qual concorram culposamente." (NR)
 
 **Art. 20.** O disposto nesta lei não implicará ascensão funcional ou vinculação salarial de qualquer natureza.
 

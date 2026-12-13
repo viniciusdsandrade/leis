@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - A criação, a incorporação, a fusão e o desmembra - mento de Municípios serão precedidos de comprovação dos requisitos es tabel ecidos nesta Lei de consulta prévia, mediante plebiscito, às populações da área interessada.
 
-**§ 19** - O Processo de criação, incorporação, fusão e desmem - bramento, terá início mediante representação dirigida à Assembléia le gislativa Estadual, assinada, no minimo, por 100 (cem) eleitores re- sidentes e domiciliados há mais de um ano na área que se deseja des- membrar, incorporar ou fundir, com as respectivas firmas reconheci - das em Cartório Público.
+**§ 19** - O Processo de criação, incorporação, fusão e desmem - bramento, terá início mediante representação dirigida à Assembléia le gislativa Estadual, assinada, no minimo, por 100 (cem) eleitores residentes e domiciliados há mais de um ano na área que se deseja desmembrar, incorporar ou fundir, com as respectivas firmas reconheci - das em Cartório Público.
 
 **§ 29** - Ficam isentos dessa exigência as áreas desmembradas ' pela Constituição Estadual de 1 989 nas suas disposições transitó - rias.
 
@@ -31,9 +31,9 @@ O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo decreta e
 
 I - População estimada igual ou superior a 7.000 (sete mil ) habitantes;
 
-II - Eleitorado não inferior a 20% (vinte por cento) da popu- lação;
+II - Eleitorado não inferior a 20% (vinte por cento) da população;
 
-III - Centro Urbano já constituído com número de prédios supe- rior a 200 (duzentos);
+III - Centro Urbano já constituído com número de prédios superior a 200 (duzentos);
 
 IV - Arrecadação em pelo menos 01 (um) dos 05 (cinco) últimos exercícios, de 03 (três) milésimos da Receita Estadual de Impostos.
 
@@ -53,9 +53,9 @@ II - Cédula Oficial que conterá as palavras "SIM' e "NÃO in dicando, respecti
 
 III - Será quando o resultado do plebiscito for, em votos superior a 50% (cinquenta por cento) dos Votantes.
 
-**§ 29** - Nos Municípios onde já foi realizado plebiscito a- pós a promulgação da Constituição Estadual, não haverá necessidade de repetição.
+**§ 29** - Nos Municípios onde já foi realizado plebiscito após a promulgação da Constituição Estadual, não haverá necessidade de repetição.
 
-**Art. 4º** - Para a criação de Município que resulte de fusão de área territorial integral de dois ou mais Municípios, com a ex- tinção destes, é dispensada a verificação dos requisitos do Art.29.
+**Art. 4º** - Para a criação de Município que resulte de fusão de área territorial integral de dois ou mais Municípios, com a extinção destes, é dispensada a verificação dos requisitos do Art.29.
 
 Parágrafo Único - Nestes casos, o plebiscito consistirá na consulta às populações interessadas com a fusão e a sede do Município dentre as sedes dos Municípios englobados.
 
@@ -63,9 +63,9 @@ Parágrafo Único - Nestes casos, o plebiscito consistirá na consulta às popul
 
 **§ 19** - Quando a criação do Município se der no último ano de mandato do Poder Municipal, o Município será instalado 150 (cen to e cinquenta) dias após a promulgação da Lei que o criou, sendo, durante esse período, escolhido um Administrador Municipal, pela f
 
-Assembleia Legislativa Estadual e nomeado pelo Governador do Esta- do .
+Assembleia Legislativa Estadual e nomeado pelo Governador do Estado .
 
-**§ 29** - O Administrador Municipal poderá ser destituído pe- la maioria de 2/3 (dois terços) da Assembléia Legislativa Estadual, resguardados os seguintes preceitos:
+**§ 29** - O Administrador Municipal poderá ser destituído pela maioria de 2/3 (dois terços) da Assembléia Legislativa Estadual, resguardados os seguintes preceitos:
 
 I - Por solicitação do Governador do Estado;
 
@@ -75,14 +75,14 @@ III - Por representação popular, assinada por 100 (cem) elei tores domiciliado
 
 **Art. 6º** -A Assembléia Legislativa Estadual, por maioria de 2/3 (dois terços), e mediante proposta da 8ª Comissão de Adminis - tração Pública, Segurança, Relação do Trabalho e Assuntos Munici - pais, definirá limites circunstanciais do Município a ser criado , incorporado ou fundido, obedecendo, preferencialmente, acidentes ' topográficos facilmente identificáveis ou linhas geodésicas, elimi nando-se o uso de limites sem definição expressa ou caracterizados apenas pela coincidência de divisas já existentes, evitando-se, des ta forma, a ocorrência de superposições ou vazios de área.
 
-**Art. 7º** - Visando eliminar a repetição de topônimos de Ci- dades, Vilas ou Distritos incorporados, ficam estabelecidas as se- guintes regras:
+**Art. 7º** - Visando eliminar a repetição de topônimos de Cidades, Vilas ou Distritos incorporados, ficam estabelecidas as seguintes regras:
 
-I - Quando 02 (duas) ou mais localidades tiverem a mesma ' denominação, promover-se-á a alteração do topônimo, fi cando a denominação original com a de mais elevada ca- tegoria Administrativa ou Judiciária, na seguinte or - dem de precedência: Capital, Sede de Comarca, Sede de Município e Sede de Distrito;
+I - Quando 02 (duas) ou mais localidades tiverem a mesma ' denominação, promover-se-á a alteração do topônimo, ficando a denominação original com a de mais elevada categoria Administrativa ou Judiciária, na seguinte or - dem de precedência: Capital, Sede de Comarca, Sede de Município e Sede de Distrito;
 
-II - Após a aplicação do disposto no inciso I, ainda houver mais de uma localidade com o mesmo nome, este prevale- cerá para a que o possuir há mais tempo. que
+II - Após a aplicação do disposto no inciso I, ainda houver mais de uma localidade com o mesmo nome, este prevalecerá para a que o possuir há mais tempo. que
 
 **Art. 8º** - Os encargos com os servidores municipais prestam seus serviços na área do novo Município, passarão a ser de responsabilidade do mesmo, passando para o Município criado todas' as obrigações Sociais e Trabalhistas, ficando o Município de ori - gem desobrigado de quaisquer indenizações.
 
-**Art. 9º** - Os prédios públicos do Município sede que se si- tuarem no novo Município passarão a este pertencerem.
+**Art. 9º** - Os prédios públicos do Município sede que se situarem no novo Município passarão a este pertencerem.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publica ção, revogando-se as disposições em contrário. PALÁCIO MARECHAL FLORIANO, em Maceió, 97 de MARÇO de 1990, 1029 da República. DE ANDRADE utineide / Rca

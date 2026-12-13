@@ -208,5 +208,3 @@ Soldado Recruta ................................................................
 | V. TRANSPORTES | Concessão de passagem devida ao servidor que se deslocar da sede em objeto de serviço ou que for requisitado para prestar serviços ao Estado. | Fixada em regulamentação geral. |
 | VI. GRATIFICAÇÕES DE PRODUTIVIDADE | Devida ao servidor incluído na Categoria Funcional de Fiscal de Tributos Estaduais e Conferente de Arrecadação. | Correspondente a até quarenta por cento do vencimento percebido pelo funcionário, cessado o pagamento com a aposentadoria, e concedida na forma fixada em regulamento. |
 | VII. GRATIFICAÇÕES DE FUNÇÕES ESPECIALIZADAS | Devida ao servidor da Categoria Funcional de Médico que não possua outra atividade remunerada pelos cofres públicos federais, inclusive instituições previdenciárias, com dedicação exclusiva ao Estado e exercício em unidade de assistência médico hospitalar | Até cem por cento do vencimento base, na forma da Regulamentação específica. |
-
-SEITE \\\*Arabisch 14

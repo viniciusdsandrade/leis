@@ -760,7 +760,7 @@ DISPOSIÇÕES PRELIMINARES
 
 **II -** convênio ou outro instrumento congênere, caso em que deverá ser observado o conjunto das disposições legais aplicáveis à transferência de recursos para o setor privado.
 
-**Art. 87** - A celebração de parcerias em regime de mútua cooperação entre a Administração Pública Estadual e as Organizações da Sociedade Civil, que envolvam transferência de recursos financeiros para consecução de finalidades de interesse público e recíproco, deverá observar as regras estabelecidas na Lei Federal nº 13.019, de 31 de julho de 2014, e no Decreto nº 17.091, de 05 de outubro de 2016, e suas alterações posteriores, aplicando- se esta Lei no que couber.
+**Art. 87** - A celebração de parcerias em regime de mútua cooperação entre a Administração Pública Estadual e as Organizações da Sociedade Civil, que envolvam transferência de recursos financeiros para consecução de finalidades de interesse público e recíproco, deverá observar as regras estabelecidas na Lei Federal nº 13.019, de 31 de julho de 2014, e no Decreto nº 17.091, de 05 de outubro de 2016, e suas alterações posteriores, aplicando-se esta Lei no que couber.
 
 **Art. 88** - As contrapartidas a serem oferecidas pelas entidades beneficiárias ou parceiras serão definidas de acordo com os percentuais previstos no art. 70 desta Lei, considerando-se para esse fim aqueles relativos aos Municípios onde as ações serão executadas.
 

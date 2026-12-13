@@ -19,7 +19,7 @@ LEI N°
 
 • DE 26 DE NOVEMBRO DE 1987. Autoriza o Poder Executivo a ins tituir a Fundação de Assistência Judiciária de Rondônia - FUNAJUR, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autoriza- do a instituir, vinculada à Procuradoria Geral do Estado, com duração indeterminada, a Fundação de Assistência Judiciária de Rondônia-FUNAJUR, com sede em Porto Velho-RO, com a finalidade de promover a defesa dos direitos e interesses de pessoas carentes perante o Poder Judiciário, em qualquer instância ou Tribunal, em todo o Território do Estado.
+O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a instituir, vinculada à Procuradoria Geral do Estado, com duração indeterminada, a Fundação de Assistência Judiciária de Rondônia-FUNAJUR, com sede em Porto Velho-RO, com a finalidade de promover a defesa dos direitos e interesses de pessoas carentes perante o Poder Judiciário, em qualquer instância ou Tribunal, em todo o Território do Estado.
 
 **§ 1º** - A estrutura e o funcionamento da FUNAJUR reger-se-ão por estatuto, aprovado por Decreto do Governador do Estado, publicado e registrado no Cartório de Registro Civil de Pessoas Jurídicas de Porto Velho-RO.
 
@@ -45,7 +45,7 @@ I - dotações, auxílios e subvenções que lhe forem destinadas pelo Governo d
 
 II - doações, legados e contribuições de pessoas físicas ou de pessoas jurídicas;
 
-III - rendas de qualquer espécie e resultan- tes de seus próprios serviços, tais como: honorários de sucumbência , bens ou atividades;
+III - rendas de qualquer espécie e resultantes de seus próprios serviços, tais como: honorários de sucumbência , bens ou atividades;
 
 IV - bens móveis e imóveis de seu domínio;e,
 

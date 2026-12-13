@@ -140,7 +140,7 @@ Kit Cânula de Discectomia Percutânea de Disco Lombar AST
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Neuroestimulador Implantável Recarregável Percept RC com Tecnologia BrainSense
+Neuroestimulador Implantável Recarregável Percept™ RC com Tecnologia BrainSense™
 
 25351.325838/2024-30 / 10349001320
 
@@ -324,7 +324,7 @@ Eletrodo neonatal de tecido Kendall KittyCat
 
 CONVATEC BRASIL LTDA / 09.603.161/0001-44
 
-Curativo FOAM Lite
+Curativo FOAM Lite™
 
 25351.341125/2016-80 / 80523020053
 
@@ -592,7 +592,7 @@ PLACA RETA PARA MINI E MICRO FRAGMENTOS - IOL
 
 Intermedic Technology Importação e Exportação Ltda / 01.390.500/0001-40
 
-FAMILIA DE DISCOS PARA FIXAÇÃO CRANIANA - RAPIDFLAP
+FAMILIA DE DISCOS PARA FIXAÇÃO CRANIANA - RAPIDFLAP™
 
 25351.894818/2016-72 / 80094170099
 

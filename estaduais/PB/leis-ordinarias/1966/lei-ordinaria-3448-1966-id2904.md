@@ -21,23 +21,23 @@ LEI N.° 3.448 , de 13 de Concede abono provisório aos servidores do Poder Exec
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Aos servidores civis e militares do Poder Executivo, ativos ou inativos, que percebem menos de Cr$300.000 (tre- zentos mil cruzeiros) mensais, de salário, vencimento ou remuneração, é con cedido um abono provisório, proporcional ao atual nível de vencimento ou sa lário, calculado de acôrdo com a tabela seguinte: Vencimento ou salário até Cr$ 30.000 ............ 50% Pelo que exceder de Cr$ 30.000 até Cr$ 50.000 ... 30% Pelo que exceder de Cr$ 50.000 até Cr$100.000 ... 15% Pelo que exceder de Cr$100.000 até Cr$280.000 ... 5%
+**Art. 19** - Aos servidores civis e militares do Poder Executivo, ativos ou inativos, que percebem menos de Cr$300.000 (trezentos mil cruzeiros) mensais, de salário, vencimento ou remuneração, é con cedido um abono provisório, proporcional ao atual nível de vencimento ou sa lário, calculado de acôrdo com a tabela seguinte: Vencimento ou salário até Cr$ 30.000 ............ 50% Pelo que exceder de Cr$ 30.000 até Cr$ 50.000 ... 30% Pelo que exceder de Cr$ 50.000 até Cr$100.000 ... 15% Pelo que exceder de Cr$100.000 até Cr$280.000 ... 5%
 
-**Parágrafo único** - o vencimento, salario ou remu- neração, dos que percebem menos de Cr$ 300.000 (trezentos mil cruzeiros) so mado ao abono, não poderá ultrapassar essa importância.
+**Parágrafo único** - o vencimento, salario ou remuneração, dos que percebem menos de Cr$ 300.000 (trezentos mil cruzeiros) so mado ao abono, não poderá ultrapassar essa importância.
 
-**Art. 20** - O abono de que trata esta Lei será pa- go a partir de 19 de janeiro de 1967 e até que a situação econômico-finan -
+**Art. 20** - O abono de que trata esta Lei será pago a partir de 19 de janeiro de 1967 e até que a situação econômico-finan -
 
 • OFIGIAL PUBLICADO N DESTA DATA J 19-64
 
 2 - ceira do Estado permita uma revisão geral nos atuais níveis de retribuição do funcionalismo.
 
-**Art. 39** - Será computado no abono concedido nes ta Lei o valor dos aumentos ou reajustes de salários ou vencimentos que tenham sido atribuidos ao servidor após a Lei no 3.218, de 24 de novembro de 1964, salvo quando o servidor não tiver participado dos benefícios da- quela lei.
+**Art. 39** - Será computado no abono concedido nes ta Lei o valor dos aumentos ou reajustes de salários ou vencimentos que tenham sido atribuidos ao servidor após a Lei no 3.218, de 24 de novembro de 1964, salvo quando o servidor não tiver participado dos benefícios daquela lei.
 
 **Parágrafo único** - Se o valor dos aumentos ou reajustes referidos neste artigo for superior ao do abono ora concedido, ne nhuma redução será feita no salário ou vencimento do servidor.
 
 **Art. 40** - O disposto nesta lei não se aplica aos servidores beneficiados pela lei n° 3.403, de 18 de janeiro de 1966.
 
-**Art. 50** - O abono de que trata esta Lei não se- rá, para qualquer efeito, incorporado ao vencimento, remuneração, salário ou provento. «
+**Art. 50** - O abono de que trata esta Lei não será, para qualquer efeito, incorporado ao vencimento, remuneração, salário ou provento. «
 
 **Art. 69** - As despesas decorrentes desta Lei cor rerão pelas verbas próprias do Orçamento do Estado e por conta de crédito especial que o Poder Executivo fica autorizado a abrir, até a importância de Cr$ 2.500.000.000 (dois bilhões e quinhentos milhões de cruzeiros).
 

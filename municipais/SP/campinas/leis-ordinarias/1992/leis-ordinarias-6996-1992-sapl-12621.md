@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12621"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12621/12621_texto_integral.pdf"
 sha256_fonte: "4126244658100088c57923e914e19c70c22a2b1395c3eea4249d21533ca0ad8c"
-sha256_texto: "9eccac31c3f097d24a1b20d858d0193499d5fc4377648ad0449bc79a2808f82b"
+sha256_texto: "4081c50ade7470163ae45a94cffa8bde2278adeb8f4a07fbc3be4d011e9eab53"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ ACRESCENTA INCISOS AO ARTIGO 19, DÁ NOVA REDAÇÃO AOS ARTIGOS 20 E 37, DA LEI 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ os dispositivos adiante enumerados da Lei nº 6574, de 19 de julho de 1991, passarão a vigorar com as seguintes redações:
+**Artigo 1º** - os dispositivos adiante enumerados da Lei nº 6574, de 19 de julho de 1991, passarão a vigorar com as seguintes redações:
 
 I – O artigo 19 passa a ter os incisos: . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . .. . . .. . . . . .. . . . . .. . .. . .. “V – comprovar experiência profissional em atividade na área da criança e do adolescente ou de defesa dos direitos da cidadania, mediante apresentação de “currículo”;
 
@@ -43,7 +43,7 @@ III – O Artigo 37 passa a ter a seguinte redação: . . . . . . . . . . . . . 
 
 **Artigo 37** – O conselho funcionará ininterruptamente em local a ser futuramente nomeado.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 15 de Maio de 1992
 

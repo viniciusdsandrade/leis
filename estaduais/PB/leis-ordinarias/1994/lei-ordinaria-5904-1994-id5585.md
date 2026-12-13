@@ -65,7 +65,7 @@ Art. 5Q Revogam-se as Disposiçges - em contra-
 
 rio.
 
-PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em - JO?O Pessoa, em 29 de abril de 1994; 1062 da Proclamaç?o da - , Republi- ca.
+PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em - JO?O Pessoa, em 29 de abril de 1994; 1062 da Proclamaç?o da - , Republica.
 
 ~ J' -C ...
 

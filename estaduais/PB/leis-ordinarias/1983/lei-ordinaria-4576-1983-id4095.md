@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 13 de dezembro de 19 83
 
-LEI N.° 4.576 Denomina o Teatro de Caja- zeiras de Teatróloga Iracles Brocos Pires Ferreira, e dã outras provi - dências.
+LEI N.° 4.576 Denomina o Teatro de Cajazeiras de Teatróloga Iracles Brocos Pires Ferreira, e dã outras provi - dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

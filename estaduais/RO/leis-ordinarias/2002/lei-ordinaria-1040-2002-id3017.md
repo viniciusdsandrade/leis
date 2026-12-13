@@ -53,7 +53,7 @@ V - disposição de que deverá ser financeiramente não dependente do Estado, n
 
 VI - disposição de que não poderá em hipótese alguma, distribuir lucros, vantagens ou bonificações a dirigentes e associados.
 
-Art. T O ingresso de novos sócios na Organização Social Civil e de Interesse Público - OSCIP dar- se-á, somente, com o voto favorável de três quartos dos integrantes do Conselho Consultivo, o qual será o órgão competente para análise do pedido de ingresso.
+Art. T O ingresso de novos sócios na Organização Social Civil e de Interesse Público - OSCIP dar-se-á, somente, com o voto favorável de três quartos dos integrantes do Conselho Consultivo, o qual será o órgão competente para análise do pedido de ingresso.
 
 **Art. 8o** O Poder Executivo poderá também, conveniar com entidades bancárias oficiais para a execução de microcrédito.
 

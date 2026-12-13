@@ -35,7 +35,7 @@ LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 1
 
 .........................................................................................................................
 
-**§ 1º** A competência deﬁnida no caput prevalecerá sobre a das demais unidades judiciárias previstas nesta Lei de Organização Judiciária, ressalvada a competência para os crimes previstos na Lei nº 11.343/2006 (Delitos de Tráﬁco de Drogas) e os de competência constitucionalmente atribuída ao Juízo da Infância e Juventude e ao Tribunal do Júri. ......................................................................................................................... .........................................................................................................................
+**§ 1º** A competência definida no caput prevalecerá sobre a das demais unidades judiciárias previstas nesta Lei de Organização Judiciária, ressalvada a competência para os crimes previstos na Lei nº 11.343/2006 (Delitos de Tráfico de Drogas) e os de competência constitucionalmente atribuída ao Juízo da Infância e Juventude e ao Tribunal do Júri. ......................................................................................................................... .........................................................................................................................
 
 **§ 3º** A Vara de Delitos de Organização Criminosa poderá contar com auxílio de mais Juízes de Direito para constituição de Vara Coletiva, decidindo e assinando, em conjunto, atos judiciais de competência da unidade, sem qualquer referência a voto divergente de qualquer membro." (NR)
 
@@ -63,7 +63,7 @@ VI - os agravos internos contra decisões monocráticas do relator." (NR)
 
 LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 2
 
-seguinte redação: "Art. 79. A Turma de Uniformização de Jurisprudência do Sistema Estadual dos Juizados Especiais, com competência para processar e decidir sobre os pedidos de uniformização de interpretação de lei, quando houver divergência entre decisões proferidas por Turmas Recursais em questões de direito material e demais competências ﬁxadas em Resolução do Tribunal, é integrada por todos os membros titulares das Turmas Recursais em funcionamento, sob a Presidência do Desembargador Supervisor dos Juizados Especiais, competindo a direção dos trabalhos, o exercício do juízo de admissibilidade e a distribuição dos autos, proferindo voto em caso de empate.
+seguinte redação: "Art. 79. A Turma de Uniformização de Jurisprudência do Sistema Estadual dos Juizados Especiais, com competência para processar e decidir sobre os pedidos de uniformização de interpretação de lei, quando houver divergência entre decisões proferidas por Turmas Recursais em questões de direito material e demais competências fixadas em Resolução do Tribunal, é integrada por todos os membros titulares das Turmas Recursais em funcionamento, sob a Presidência do Desembargador Supervisor dos Juizados Especiais, competindo a direção dos trabalhos, o exercício do juízo de admissibilidade e a distribuição dos autos, proferindo voto em caso de empate.
 
 **Parágrafo único.** A Turma de Uniformização de Jurisprudência poderá, na forma prevista no seu Regimento Interno, responder consultas formuladas pelos magistrados integrantes do Sistema Estadual dos Juizados Especiais sobre direito processual, bem como processar e julgar divergências em questões de direito material e processual, sem efeito vinculante, editando-se a respectiva súmula." (NR)
 
@@ -79,15 +79,15 @@ Parágrafo único: Resolução do Tribunal poderá dispor acerca da distribuiç�
 
 **§ 1º** A alteração prevista no caput somente terá vigência após a vacância dos atuais Juízes titulares dos Juizados Especiais Cível, Criminal e da Fazenda Pública das referidas Comarcas.
 
-**§ 2º** As unidades de origem, existentes antes da vigência desta lei, terão a denominação de 2ª Vara, sem alteração de sua composição e com a competência deﬁnida pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
+**§ 2º** As unidades de origem, existentes antes da vigência desta lei, terão a denominação de 2ª Vara, sem alteração de sua composição e com a competência definida pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
 
 **Art. 11.** Transformar os cargos de Juízo Auxiliar das Comarcas de Altos, São João do Piauí,
 
 LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 3
 
-Simplício Mendes, Uruçuí e União, existentes antes da vigência desta lei, em 1ªs Varas, sem alteração de suas composições e com as competências deﬁnidas pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
+Simplício Mendes, Uruçuí e União, existentes antes da vigência desta lei, em 1ªs Varas, sem alteração de suas composições e com as competências definidas pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
 
-Parágrafo único: As Varas Únicas, existentes antes da vigência desta lei, serão renomeadas para 2ªs Varas, sem alteração de suas composições e com as competências deﬁnidas pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
+Parágrafo único: As Varas Únicas, existentes antes da vigência desta lei, serão renomeadas para 2ªs Varas, sem alteração de suas composições e com as competências definidas pelo artigo 57 da Lei Complementar nº 266, de 20 de setembro de 2022.
 
 **Art. 12.** Agregar os Juizados Especiais Cível, Criminal e da Fazenda Pública das Comarcas de São João do Piauí, Uruçuí e União às Varas Criminais.
 
@@ -119,11 +119,11 @@ LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 4
 
 **Art. 17.** A 5ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara de Crimes contra a Dignidade Sexual e Vulneráveis, sem alteração de sua composição e com competência definida por esta Lei.
 
-**Art. 18.** A 6ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara de Delitos de Tráﬁco de Drogas, sem alteração de sua composição e competência.
+**Art. 18.** A 6ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara de Delitos de Tráfico de Drogas, sem alteração de sua composição e competência.
 
-**Art. 19.** A 7ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se 2ª Vara Criminal, sem alteração de sua composição e com competência deﬁnida por esta Lei.
+**Art. 19.** A 7ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se 2ª Vara Criminal, sem alteração de sua composição e com competência definida por esta Lei.
 
-**Art. 20.** A 8ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara Militar, sem alteração de sua composição e com competência deﬁnida por esta Lei.
+**Art. 20.** A 8ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara Militar, sem alteração de sua composição e com competência definida por esta Lei.
 
 **Art. 21.** A 9ª Vara Criminal da Comarca de Teresina, existente antes da vigência desta lei, passa a denominar-se Vara de Crimes contra a Ordem Tributária, Econômica e contra as Relações de Consumo, sem alteração de sua composição e com competência definida por esta Lei.
 
@@ -131,9 +131,9 @@ LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 4
 
 b) 2ª Vara Criminal de competência genérica, por distribuição; ..........................................................................................................................
 
-e) Vara de Crimes contra a Dignidade Sexual e Vulneráveis, privativa dos crimes contra a dignidade sexual, dos crimes sexuais contra criança e adolescente, dos crimes sexuais contra idosos e pessoas com deﬁciência, dos crimes deﬁnidos na Lei nº 10.741, de 1º de outubro de 2003, dos crimes definidos na Lei nº 8.069, de 13 de julho de 1990;
+e) Vara de Crimes contra a Dignidade Sexual e Vulneráveis, privativa dos crimes contra a dignidade sexual, dos crimes sexuais contra criança e adolescente, dos crimes sexuais contra idosos e pessoas com deficiência, dos crimes definidos na Lei nº 10.741, de 1º de outubro de 2003, dos crimes definidos na Lei nº 8.069, de 13 de julho de 1990;
 
-f) Vara de Delitos de Tráﬁco de Drogas, com competência exclusiva para processar e julgar os delitos sobre tráfico ilícito de drogas;
+f) Vara de Delitos de Tráfico de Drogas, com competência exclusiva para processar e julgar os delitos sobre tráfico ilícito de drogas;
 
 g) Vara de Execuções Penais, de competência exclusiva para as execuções penais, corregedoria de presídios e o processo e julgamento de ações populares e ações civis
 
@@ -141,7 +141,7 @@ LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 5
 
 públicas relativas ao sistema prisional, ressalvada a competência do 2º Juizado de Violência Doméstica e Familiar contra a Mulher;
 
-h) Vara Militar, com competência para o julgamento dos crimes militares deﬁnidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, bem como para os inquéritos militares e cumprimento de cartas precatórias, rogatórias e de ordem relativas à matéria desta competência específica;
+h) Vara Militar, com competência para o julgamento dos crimes militares definidos em lei e as ações judiciais contra atos disciplinares militares, ressalvada a competência do júri quando a vítima for civil, bem como para os inquéritos militares e cumprimento de cartas precatórias, rogatórias e de ordem relativas à matéria desta competência específica;
 
 i) Vara de Crimes contra a Ordem Tributária, Econômica e contra as Relações de Consumo, com competência para processar e julgar os crimes contra a ordem tributária, econômica e contra as relações de consumo de todo o Estado do Piauí, bem como para processar e julgar os crimes de trânsito e dar cumprimento às cartas precatórias, rogatórias e de ordem, todos da Comarca de Teresina, excetuadas as de competência dos Juizados de Violência Doméstica e Familiar contra a Mulher e da Vara Militar;
 
@@ -153,11 +153,11 @@ j) Vara de Delitos de Organização Criminosa, com competência exclusiva para p
 
 **§ 4º** (REVOGADO)" (NR)
 
-**Art. 24.** Alterar o caput do artigo 96, renumerar o parágrafo único e acrescer os §§2º e 3º, na Lei Complementar nº 266, de 20 de setembro de 2022, que passam a vigorar com a seguinte redação: "Art. 96. Em todo o Estado, ﬁca autorizado o funcionamento uniﬁcado das secretarias de unidades de competência similares, a ser regulamentado por meio de Resolução.
+**Art. 24.** Alterar o caput do artigo 96, renumerar o parágrafo único e acrescer os §§2º e 3º, na Lei Complementar nº 266, de 20 de setembro de 2022, que passam a vigorar com a seguinte redação: "Art. 96. Em todo o Estado, fica autorizado o funcionamento unificado das secretarias de unidades de competência similares, a ser regulamentado por meio de Resolução.
 
-**§ 1º** Os juízos auxiliares poderão ser designados para atuação junto às Varas que compõem uma secretaria uniﬁcada, quando terão competência por distribuição entre as unidades abrangidas.
+**§ 1º** Os juízos auxiliares poderão ser designados para atuação junto às Varas que compõem uma secretaria unificada, quando terão competência por distribuição entre as unidades abrangidas.
 
-**§ 2º** Os juízos auxiliares em atuação junto às Varas com secretaria uniﬁcada, terão a denominação do gabinete correspondente aos números ordinais seguintes às unidades que a integram.
+**§ 2º** Os juízos auxiliares em atuação junto às Varas com secretaria unificada, terão a denominação do gabinete correspondente aos números ordinais seguintes às unidades que a integram.
 
 **§ 3º** Resolução do Tribunal poderá dispor acerca da distribuição e/ou redistribuição dos feitos para constituição do acervo dos gabinetes mencionados no parágrafo anterior." (NR)
 
@@ -179,11 +179,11 @@ III - 1ª e 2ª Varas Criminais, de competência, por distribuição, para todos
 
 **Art. 30.** Acrescer o §7º ao artigo 121 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação: “Art. 121 .......................................................................................................... ..........................................................................................................................
 
-**§7º** A gratiﬁcação prevista no inciso IV será devida aos Magistrados com exercício nas Comarcas definidas em Resolução do Tribunal de Justiça." (NR)
+**§7º** A gratificação prevista no inciso IV será devida aos Magistrados com exercício nas Comarcas definidas em Resolução do Tribunal de Justiça." (NR)
 
 **Art. 31.** Alterar o §3º do artigo 122 da Lei Complementar nº 266, de 20 de setembro de 2022, que passa a vigorar com a seguinte redação: “Art. 122 .......................................................................................................... ..........................................................................................................................
 
-**§ 3º** Fica permitida a conversão em pecúnia das licenças-prêmios, já concedidas e não gozadas pelo magistrado em atividade, com efeitos ﬁnanceiros retroativos à data da
+**§ 3º** Fica permitida a conversão em pecúnia das licenças-prêmios, já concedidas e não gozadas pelo magistrado em atividade, com efeitos financeiros retroativos à data da
 
 LEI COMPLEMENTAR 305 (014333793) SEI 00010.007292/2024-78 / pg. 7
 
@@ -193,7 +193,7 @@ edição da Lei Complementar nº 12, de 18 de dezembro de 1993, respeitada a dis
 
 **Art. 33.** Renumerar o parágrafo único e acrescer o §2º ao artigo 143 da Lei Complementar nº 266, de 20 de setembro de 2022, que passam a vigorar com a seguinte redação: "Art. 143 .......................................................................................................... ..........................................................................................................................
 
-**§1º** A deﬁnição das unidades judiciárias transformadas por modiﬁcação da competência será realizada por Resolução deste Tribunal, que também deﬁnirá os procedimentos para a redistribuição dos processos.
+**§1º** A definição das unidades judiciárias transformadas por modificação da competência será realizada por Resolução deste Tribunal, que também definirá os procedimentos para a redistribuição dos processos.
 
 **§2º** No caso dos Juizados Especiais da Fazenda Pública, a redistribuição dos feitos observará a legislação aplicável, em especial o artigo 24 da Lei Federal nº 12.153/2009." (NR)
 

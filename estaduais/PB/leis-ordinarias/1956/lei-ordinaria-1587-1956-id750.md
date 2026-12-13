@@ -21,8 +21,8 @@ LEI N. 1.587 de 7 de novembro de 19 56. Reconhece como de utilldade publica o "C
 
 O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - É reconhecido como de ut111dade pú- blica o "Círculo Operárior de Sousa, fundado a 20 de Novembro de 1949, com séde naquela cidade.
+**Art. 1°** - É reconhecido como de ut111dade pública o "Círculo Operárior de Sousa, fundado a 20 de Novembro de 1949, com séde naquela cidade.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Pataiba, em João Pessoa, 7 de novembro de 1956, 688 da Proclamação da Repú- blica. Emistituis
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Pataiba, em João Pessoa, 7 de novembro de 1956, 688 da Proclamação da República. Emistituis
 
 PUBLICADA NO DIARIO OFICIAL DE 10-NOVEMBRO-1956. GAB INFIE CIVIL, 10-NOVEMBRO-1956. (Joacii de Brito Pereira) SECRETÁRIO DO GOVERNO

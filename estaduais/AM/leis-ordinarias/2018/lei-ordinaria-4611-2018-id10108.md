@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4611"
 data: 2018-06-08
-ementa: "ALTERA A LEI N. 3.787, DE 25 DE JULHO DE 2012 QUE &#8220;CONSIDERA COMO DE UTILIDADE PÚBLICA, A FUNDAÇÃO LAR DO AMOR DE MARIA BETÂNIA&#8221;."
+ementa: "ALTERA A LEI N. 3.787, DE 25 DE JULHO DE 2012 QUE “CONSIDERA COMO DE UTILIDADE PÚBLICA, A FUNDAÇÃO LAR DO AMOR DE MARIA BETÂNIA”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.778"
 fonte: "https://sapl.al.am.leg.br/norma/10108"

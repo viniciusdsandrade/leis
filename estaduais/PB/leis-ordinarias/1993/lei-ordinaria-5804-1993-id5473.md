@@ -17,7 +17,7 @@ il GOVERN O DA PAl"\AlBA
 
 LEIN. 0 5.804 , de 18 de outubro de 19 93
 
-Reconhe ce de Utilidad e Pública a Asso- ciação Comunit ária dos Morador es de As sunção - PIO Salvado r de Maria.
+Reconhe ce de Utilidad e Pública a Associação Comunit ária dos Morador es de As sunção - PIO Salvado r de Maria.
 
 O GOVEl~NADOR DO ESTADO DA PARAÍB A: Fa<,~o saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

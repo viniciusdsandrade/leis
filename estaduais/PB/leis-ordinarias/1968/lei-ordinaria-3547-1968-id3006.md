@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - A garantia de que trata o artigo anterior será dada ao Banco do Brasil S/A., ao qual o Chefe do Poder Execy tivo outorgará poderes irrevogáveis e irretratáveis para que rece ba e aplique, no pagamento das obrigações decorrentes do financia mento, as parcelas das quotas do Estado no Fundo de Participação dos Estados e do Distrito Federal de que trata o artigo 26, da Constituição do Brasil.
 
-**Art. 30** - 0 Chefe do Poder Executivo poderá desig- nar representante para assinatura do contrato de que trata a pre- sente Lei.
+**Art. 30** - 0 Chefe do Poder Executivo poderá designar representante para assinatura do contrato de que trata a presente Lei.
 
 30, 1:68
 

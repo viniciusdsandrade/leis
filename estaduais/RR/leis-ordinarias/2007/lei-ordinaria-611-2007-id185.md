@@ -23,7 +23,7 @@ Art. Io Fica criado o Centro Estadual de Formação dos Profissionais da Educaç
 
 § Io As atividades de formação continuada serão desenvolvidas através de programas e ações governamentais, especialmente aquelas onde exijam a interiorização dos processos formativos, garantindo o acesso dos profissionais que atuam em escolas distantes dos centros urbanos.
 
-§ 2o A política de formação continuada será integrada às políticas de desenvolvimento educacional estadual e executada em estreita articulação com as demais instituições e setores de ensino- aprendizagem, podendo ser realizada, em parceria ou em regime de colaboração, com instituições especializadas ou em outros ambientes de trabalho.
+§ 2o A política de formação continuada será integrada às políticas de desenvolvimento educacional estadual e executada em estreita articulação com as demais instituições e setores de ensino-aprendizagem, podendo ser realizada, em parceria ou em regime de colaboração, com instituições especializadas ou em outros ambientes de trabalho.
 
 **Art. 2o** O CEFORR tem por objetivos:
 

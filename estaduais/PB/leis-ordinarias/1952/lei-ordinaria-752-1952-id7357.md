@@ -23,7 +23,7 @@ Faço saber que o Poder Legi-lativo decreta e eu sanciono e seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a construir admiristretivamente ou em cooperação com o Ministério de Educação e Saúde, três (3) Grupos Escolares, de quatro salões cada , com capacidade para 320 aluros, ros bairros de Vitizeiro, Mandacará e Tôrre, na capital do Estado.
 
-**Art. 2º** - É o Govêrno do Estado eutcrizado a a- brir um crédito especial até cr$ 1.500.000,00 (um milhao e quinhen - tos mil cruzeiros), pera ocorrer às despesas com a construção dos urunos Escolares de que trata o art. 1º desta Lei, com vigencia em doiz exercícios.
+**Art. 2º** - É o Govêrno do Estado eutcrizado a abrir um crédito especial até cr$ 1.500.000,00 (um milhao e quinhen - tos mil cruzeiros), pera ocorrer às despesas com a construção dos urunos Escolares de que trata o art. 1º desta Lei, com vigencia em doiz exercícios.
 
 **Art. 3º** - Esta Lei entrará em rigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrro do Estado de Paraíba, em Jo- no Pessoa, 4 de agônto de 1952; 64ª da Proclamação da República. JOSÉ AMÉRICO José Medeiros Joso Jurema
 
@@ -31,4 +31,4 @@ Faço saber que o Poder Legi-lativo decreta e eu sanciono e seguinte Lei:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Pica considerada de utilidade pública a Sociedade "União dos Barbeiros de Poraíba", de caráter beneficien- te, ceriada nesto Capital. Art. ? - Revogam-se as disposições em contrá - rio. Palácio do Govêrro do Datado da Paraíba, em Jo- Ão Pessoa, 4 de agônto de 1052; 619 da Proclamação de República. JOSE AMÉRICO Caio: Nacre Gomes (Publicado no "Diário Oficial" de 7.9.52). NEI Nº 754 de 4 de agônto de 1052 Autoriza a abertura do crédi - to expecial de GF 1.660.000,00 (um
+**Art. 1º** - Pica considerada de utilidade pública a Sociedade "União dos Barbeiros de Poraíba", de caráter beneficiente, ceriada nesto Capital. Art. ? - Revogam-se as disposições em contrá - rio. Palácio do Govêrro do Datado da Paraíba, em Jo- Ão Pessoa, 4 de agônto de 1052; 619 da Proclamação de República. JOSE AMÉRICO Caio: Nacre Gomes (Publicado no "Diário Oficial" de 7.9.52). NEI Nº 754 de 4 de agônto de 1052 Autoriza a abertura do crédi - to expecial de GF 1.660.000,00 (um

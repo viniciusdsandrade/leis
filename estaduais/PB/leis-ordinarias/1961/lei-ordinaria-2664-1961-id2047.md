@@ -25,11 +25,11 @@ Faço saber que o Poder Legi s lativo decreta e eu sanciono a segu i nt e Lei:
 
 do por aé d e a atual Vila do mesmo n ome, elevada à c ategoria de
 
-cidade. Parágrafo ún i co - O município de Lucena compreen- de o território do s distri "os de Lucena ( ••• VETADO) conforme li mites constantes da Lei n 2 1.198, de 2 de abril de 19 55.
+cidade. Parágrafo ún i co - O município de Lucena compreende o território do s distri "os de Lucena ( ••• VETADO) conforme li mites constantes da Lei n 2 1.198, de 2 de abril de 19 55.
 
 Ar t . 22 - As eleiçoes para Prefeito, Vice-Pr efei-
 
-to e Ver eadore s realizar- se- ao em data designa da pelo Tribunal ReB; ional Elei to ral , ob s ervado o di s p osto no Ar t . 17. letra "d", do Código El eitora l vigente.
+to e Ver eadore s realizar-se- ao em data designa da pelo Tribunal ReB; ional Elei to ral , ob s ervado o di s p osto no Ar t . 17. letra "d", do Código El eitora l vigente.
 
 **Parágrafo único** - Será de sete (7) o número d e Vjf
 

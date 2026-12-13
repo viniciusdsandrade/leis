@@ -15,13 +15,13 @@ baixado_em: 2026-10-15
 
 RESOLUçAo Nº 39
 
-Institui o estímulo a exoneração e rescisão voluntária de pessoal do Poder Legislativo do Estado de Rondônia, e dá outras provi- dências.
+Institui o estímulo a exoneração e rescisão voluntária de pessoal do Poder Legislativo do Estado de Rondônia, e dá outras providências.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDONIA, aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 1º** - Fica instituído o estímulo à exonera- çao e rescisão voluntária do servidor, no âmbito do Poder Le- gislativo do Estado de Rondônia.
+**Art. 1º** - Fica instituído o estímulo à exonera- çao e rescisão voluntária do servidor, no âmbito do Poder Legislativo do Estado de Rondônia.
 
-**Art. 2º** - Para fins de operacionalização dos objetos preconizados nesta Resolução, no que tange aos servi- dores regidos pela C.L.T. (Consolidação das Leis de Traba- lho), adotar-se-á, a forma abaixo discriminada:
+**Art. 2º** - Para fins de operacionalização dos objetos preconizados nesta Resolução, no que tange aos servidores regidos pela C.L.T. (Consolidação das Leis de Trabalho), adotar-se-á, a forma abaixo discriminada:
 
 I - Pagamento de bonificação em dinheiro correspondente a 02(dois) salários percebidos pelo servidor, nos termos da tabela em vigor, independentemente do tempo de serviço.
 
@@ -31,15 +31,15 @@ gozadas, na forma da lei;
 
 c) pagamento de férias proporcionais;
 
-d) pagamento do l3Q salário propor- cional;
+d) pagamento do l3Q salário proporcional;
 
 , ,
 
 e) dispensa de aviso prévio de 30 (trinta) dias.
 
-**Art. 3º** - Para fins de operacionalização dos objetivos preconizados nesta Resolução, no que tange aos Es- tatutários, adotar-se-á a forma abaixo discriminada:
+**Art. 3º** - Para fins de operacionalização dos objetivos preconizados nesta Resolução, no que tange aos Estatutários, adotar-se-á a forma abaixo discriminada:
 
-I - pagamento de bonificação em dinheiro, correspondente a 3 salários percebidos pelo funcionário, nos termos da tabela em vigor, independentemente do tempo de ser- viço.
+I - pagamento de bonificação em dinheiro, correspondente a 3 salários percebidos pelo funcionário, nos termos da tabela em vigor, independentemente do tempo de serviço.
 
 dos itens abaixo discriminados:
 
@@ -51,7 +51,7 @@ d) pagamento de férias proporcionais;
 
 **Art. 4º** - A formalização do pedido de exonera- çao ou rescisão, far-se-á através de requerimento dirigido ao Diretor Geral deste Poder, mediante protocolo, devendo ser entregue na Diretoria Geral.
 
-**Art. 5º** - O Departamento de Recursos Humanos deve- ra instruir todos os processos com certidão de tempo de ser- viço, bem como informar que o servidor não esteja respondendo à sindicância, processo administrativo disciplinar, ou que não exista justa causa para rescisão contratual, para que o mesmo possa ser beneficiado por esta Resolução.
+**Art. 5º** - O Departamento de Recursos Humanos devera instruir todos os processos com certidão de tempo de serviço, bem como informar que o servidor não esteja respondendo à sindicância, processo administrativo disciplinar, ou que não exista justa causa para rescisão contratual, para que o mesmo possa ser beneficiado por esta Resolução.
 
 **Art. 6º** - Caberá a Mesa Diretora, aceitar ou nao os pedidos de exoneração ou rescisão espontânea, preconizados nesta Resolução, cabendo ao Departamento de Recursos Humanos,
 
@@ -61,7 +61,7 @@ ASSEMBLÉIA LEGISLA TIVA
 
 as providências que se fizerem necessárias.
 
-Art~ 7Q - O servidor que se submeter as disposi- çoes desta Resolução, não será readmitido neste Poder Legis- lativo, no prazo de 04(quatro) anos, contados da data do efe- tivo desligamento, ressalvadas as hipóteses da aprovaçao em • concurso público.
+Art~ 7Q - O servidor que se submeter as disposiçoes desta Resolução, não será readmitido neste Poder Legislativo, no prazo de 04(quatro) anos, contados da data do efetivo desligamento, ressalvadas as hipóteses da aprovaçao em • concurso público.
 
 Art. 8Q - Fica vedado o pedido de exoneraçao ou demissão voluntária, por procuração.
 

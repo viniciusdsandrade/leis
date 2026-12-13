@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.170 de 15 de Outubro de 19 59 Altera os limites do mu nicípio de Alhandra e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O município de Alhandra, criado pela Lei nº 2.063, de 24 de abril de 1959, passa a ter os seguintes limites: AO NORTE - pelo Rio Boágua, seguindo-se em linha reta até o quilômetro 16 da estrada tronco João Pessoa-Recife, prosseguindo-se até o limi- te do município de Santa Rita. pelo município de Pedralde Fogo. AO SUI - Rio pelo Rio Abiaí, até atingir a foz do A LESTE - Acáis, prosseguindo pelo Riacho dos Farias alcançando novamente o Rio Boágua. A OESTE - pelo Rio Taperubú.
+**Art. 19** - O município de Alhandra, criado pela Lei nº 2.063, de 24 de abril de 1959, passa a ter os seguintes limites: AO NORTE - pelo Rio Boágua, seguindo-se em linha reta até o quilômetro 16 da estrada tronco João Pessoa-Recife, prosseguindo-se até o limite do município de Santa Rita. pelo município de Pedralde Fogo. AO SUI - Rio pelo Rio Abiaí, até atingir a foz do A LESTE - Acáis, prosseguindo pelo Riacho dos Farias alcançando novamente o Rio Boágua. A OESTE - pelo Rio Taperubú.
 
 **Art. 22** - Revogadas as disposições en contrário, esta
 

@@ -23,11 +23,11 @@ Lei n° 4.125, de 27 de dezembro de 1979, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os dispositivos da Lei nº 4.125, de 27 de dezembro de 1979, abaixo enumerados, passam a vigorar com as altera- ções que ora lhes são introduzidas, na forma seguinte: "Art. 10 - ..........
+**Art. 18** - Os dispositivos da Lei nº 4.125, de 27 de dezembro de 1979, abaixo enumerados, passam a vigorar com as alterações que ora lhes são introduzidas, na forma seguinte: "Art. 10 - ..........
 
-**§ 11** - Quando for atribuída a condição de responsá- vel ao industrial, ao comerciante atacadista ou ao produtor, relativa mente ao imposto devido nas operações sujeitas ao regime de substitui ção tributária, a base de cálculo será:
+**§ 11** - Quando for atribuída a condição de responsável ao industrial, ao comerciante atacadista ou ao produtor, relativa mente ao imposto devido nas operações sujeitas ao regime de substitui ção tributária, a base de cálculo será:
 
-a) o valor da operação de que decorrer a saída da mercadoria, acrescido da parcela do Impos to sobre Produtos Industrializados, se hou - ver, e a margem estimada de valor acrescido, obtida mediante aplicação do percentual res- pectivo fixado pelo Poder Executivo. ............à
+a) o valor da operação de que decorrer a saída da mercadoria, acrescido da parcela do Impos to sobre Produtos Industrializados, se hou - ver, e a margem estimada de valor acrescido, obtida mediante aplicação do percentual respectivo fixado pelo Poder Executivo. ............à
 
 PUBLICADO NO D. OFICIAL DESTA DATA [: / / 19 SECPETARIA DO GOVERNO
 
@@ -35,11 +35,11 @@ ESTADO DA PARAÍBA
 
 **Art. 24** -
 
-VII - o industrial, comerciante ou outra ca- tegoria de contribuinte, quanto ao imposto devido na operação ou ope- rações anteriores, promovida com a mercadoria ou seus insumos, nos casos de suspensão, diferimento e outros previstos no Regulamento;
+VII - o industrial, comerciante ou outra categoria de contribuinte, quanto ao imposto devido na operação ou operações anteriores, promovida com a mercadoria ou seus insumos, nos casos de suspensão, diferimento e outros previstos no Regulamento;
 
-VIII - o industrial, distribuidos, comercian- te atacadista, ou produtor, quanto ao imposto devido nas operações sujeitas ao regime de substituição tributária, observadas as normas regulamentares.
+VIII - o industrial, distribuidos, comerciante atacadista, ou produtor, quanto ao imposto devido nas operações sujeitas ao regime de substituição tributária, observadas as normas regulamentares.
 
-**§ 19** - 0 Poder Executivo fica autorizado a disciplinar, dentro de 60 (sessenta) dias desta Lei, a substituição tributaria nas saidas promovidas por industriais, comerciantes ou distribuidores, destinadas a comerciantes varejistas, podendo, com o objetivo de melhor racionalizar o sistema, excluir determinados ra- mos do comércio varejista ou estabelecimentos.
+**§ 19** - 0 Poder Executivo fica autorizado a disciplinar, dentro de 60 (sessenta) dias desta Lei, a substituição tributaria nas saidas promovidas por industriais, comerciantes ou distribuidores, destinadas a comerciantes varejistas, podendo, com o objetivo de melhor racionalizar o sistema, excluir determinados ramos do comércio varejista ou estabelecimentos.
 
 **§ 29** - Quando da substituição tributária nas saidas para o comércio varejista, a margem estimada de lucro a que se refere a alínea "a", do § 11, do art. 10, terá como limite mínimo: - açúcar, cereais e cimento 15% (quinze por cento) 20% - charque, peixe seco (vinte por cento) - tijolo, telhas e outros produtos cerâmicos 25% (vinte e cinco por cento) - demais produtos .. 40% (quarenta por cento)
 
@@ -47,7 +47,7 @@ VIII - o industrial, distribuidos, comercian- te atacadista, ou produtor, quanto
 
 3. ESTADO DA PARAÍBA
 
-**§ 49** - Continuam em vigor os regimes de sus pensão, diferimento e antecipação do imposto constante do Regula- mento.
+**§ 49** - Continuam em vigor os regimes de sus pensão, diferimento e antecipação do imposto constante do Regulamento.
 
 **§ 59** - 0 contribuinte substituto subroga-se em todos os direitos e obrigações do contribuinte originário.
 

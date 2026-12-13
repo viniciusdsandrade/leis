@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 54
 
-LEI N. 1.116, de 27 de dezembro Reconhece de utilida- de pública a Escola Profig sional "Padre José de An - chieta" deste Capital.
+LEI N. 1.116, de 27 de dezembro Reconhece de utilidade pública a Escola Profig sional "Padre José de An - chieta" deste Capital.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Iogislativo decreta e eu sanciono a seguinte Lei:
 

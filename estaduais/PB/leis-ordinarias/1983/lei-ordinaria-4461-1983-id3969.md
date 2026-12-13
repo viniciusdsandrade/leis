@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 20 de junho
 
-LEI N.° 4.461 de 19 83 Reconhece de Utilidade Pú blica a ASSOCIAÇÃO FOICIÓRICA PARAI- BANA com sede na cidade de João Pes- soa-PB.
+LEI N.° 4.461 de 19 83 Reconhece de Utilidade Pú blica a ASSOCIAÇÃO FOICIÓRICA PARAIBANA com sede na cidade de João Pessoa-PB.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

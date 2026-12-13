@@ -18,7 +18,7 @@ baixado_em: 2026-10-13
 
 Autor Ds. KOis Morous de28 109/2018 D.O. n° 180
 
-LEI N° 4.378, DE 24 DE SETEMBRO DE 2018. Torna obrigatório aos hospitais da rede públi- ca e privada, contratados ou conveniados com o Sistema Único de Saúde (SUS), a disponibi- lização de meios que permitam a presença de acompanhantes para parturientes quando in- ternadas, e dá outra providências.
+LEI N° 4.378, DE 24 DE SETEMBRO DE 2018. Torna obrigatório aos hospitais da rede pública e privada, contratados ou conveniados com o Sistema Único de Saúde (SUS), a disponibilização de meios que permitam a presença de acompanhantes para parturientes quando internadas, e dá outra providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

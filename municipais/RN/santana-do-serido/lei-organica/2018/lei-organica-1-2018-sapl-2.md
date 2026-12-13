@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santanadoserido.rn.leg.br/norma/2"
 fonte_texto: "https://sapl.santanadoserido.rn.leg.br/media/sapl/public/normajuridica/2018/2/lei_organica.pdf"
 sha256_fonte: "536843e780d777c8bdb8dd4bd3859be9f63fb70f3640c8733e939af8e8b28cde"
-sha256_texto: "6bb230df15b2b5b0ef676081e01c12ac82403613b268ba276dee65320e2abb8d"
+sha256_texto: "14dfbbf9742b9c84b11ef5497788c830e78a725510d47e90d67114784d6ba30f"
 baixado_em: "2026-10-15"
 ---
 
@@ -285,7 +285,7 @@ Parágrafo Único – Suprimido. § 1º - suprimido. convênios;
 
 **§ 5º** - À Câmara Municipal é vedado julgar as contas mensais ou anuais que ainda não tenham recebido Parecer Prévio do Art. 63 – No ato de posse e ao término do mandato, o Prefeito e Art. 65 – É proibido ao Prefeito e ao Vice-Prefeito, desde a Tribunal de Contas do Estado. o Vice-Prefeito apresentarão à Câmara Municipal declarações posse e sob pena de perda do mandato, aceitar ou exercer de seus bens, as quais serão arquivadas. cargo, função ou emprego remunerado, inclusive os de que seja
 
-**Art. 54** – O Poder Executivo manterá sistema de controle interno demissível na administração pública direta ou indireta, próprio, concomitante ao controle externo, objetivando: Parágrafo Único – Suprimido. ressalvado a posse em virtude de concurso público, aplicando- se, nesta hipótese, o disposto no artigo 38 da Constituição
+**Art. 54** – O Poder Executivo manterá sistema de controle interno demissível na administração pública direta ou indireta, próprio, concomitante ao controle externo, objetivando: Parágrafo Único – Suprimido. ressalvado a posse em virtude de concurso público, aplicando-se, nesta hipótese, o disposto no artigo 38 da Constituição
 
 I - A avaliação do cumprimento das metas previstas no Plano Art. 64 – Compete ao Prefeito, dentre outras, as seguintes Federal; Plurianual e a execução dos Programas do Governo Municipal; atribuições:
 

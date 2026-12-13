@@ -28,7 +28,7 @@ D E C R E T A
 
 **Art. 4º** - Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 27 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 27 de março de 1996.
 
 PAULO SOUTO
 

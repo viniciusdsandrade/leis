@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 20 de
 
-LEI N.° 4.579 de 1983 dezembro Autoriza o Poder Executivo a con tratar empréstimo com a Caixa Econômica Federal, e dá outras providências corre- latas.
+LEI N.° 4.579 de 1983 dezembro Autoriza o Poder Executivo a con tratar empréstimo com a Caixa Econômica Federal, e dá outras providências correlatas.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado em nome do Estado da Paraíba, a contratar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 563.000 Obrigações Reajustáveis do Tesouro Nacional - ORTN, destinado ao Projeto de Implantação, Recuperação e Manutenção de Poços, cujo valor con- tratado em ORTN será ajustado para cruzeiros na data das liberações dos re- cursos financeiros.
+**Art. 1º** - Fica o Poder Executivo autorizado em nome do Estado da Paraíba, a contratar empréstimo com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no montante de 563.000 Obrigações Reajustáveis do Tesouro Nacional - ORTN, destinado ao Projeto de Implantação, Recuperação e Manutenção de Poços, cujo valor contratado em ORTN será ajustado para cruzeiros na data das liberações dos recursos financeiros.
 
-**Art. 2º** - As condições de financiamento, no que con - cerne ao desembolso, prazos do contrato para financiamento, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Gover- nador do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
+**Art. 2º** - As condições de financiamento, no que con - cerne ao desembolso, prazos do contrato para financiamento, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Governador do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
 
-**Art. 3º** - Para garantia do principal e acessórios, fi ca o Poder Executivo autorizado a vincular cotas-parte do Imposto Sobre Cir culação de Mercadorias e/ou do Fundo de Participação dos Estados - FPE, o- brigando-se a consignar anualmente, em seu orçamento, durante a vigência do contrato, parcelas das referidas cotas-parte suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.
+**Art. 3º** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a vincular cotas-parte do Imposto Sobre Cir culação de Mercadorias e/ou do Fundo de Participação dos Estados - FPE, obrigando-se a consignar anualmente, em seu orçamento, durante a vigência do contrato, parcelas das referidas cotas-parte suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.
 
 PUBLICADO NO D. OFICIAL STA DATA 251+ — / 79 8 З Em Inleide
 

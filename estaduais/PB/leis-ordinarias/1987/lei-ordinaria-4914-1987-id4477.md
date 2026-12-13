@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.914 , de 18 de de 1987 maio Reajusta vencimentos, salários, gratificações, soldos, proventos e pen- sões; define critérios para a politica salarial dos servidores do Estado, e dá providências correlatas.
+LEI N.° 4.914 , de 18 de de 1987 maio Reajusta vencimentos, salários, gratificações, soldos, proventos e pensões; define critérios para a politica salarial dos servidores do Estado, e dá providências correlatas.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo 19 - Os níveis de vencimento, referências e gra tificações dos servidores estaduais são reajustados para os valores mensais constantes dos ANEXOS I a XXV, a esta Lei.
 
-**Parágrafo único** - Os níveis de vencimento das catego - rias funcionais do Grupo Magistério (MAG-400), inclusive os Regentes de En- sino e Assistentes em Educação, obedecerão aos valores constantes dos ANE - XOS XXIV, Tabelas1 e 2, e ANEXOS XXV, Tabelas 1 e 2. Artigo 29 - É fixado em CZ$ 1.642,00 (hum mil seiscen- tos e quarenta e dois cruzados), o piso salarial mínimo dos servidores esta duais. Artigo 39 - Obedecido o piso salarial mínimo fixado no artigo anterior, os valores dos salários dos servidores estaduais vincula - dos à Lei Complementar n° 25/81 e os regidos pela Consolidação das Leis do Trabalho (CLT) serão calculados de acordo com os seguintes critérios:
+**Parágrafo único** - Os níveis de vencimento das catego - rias funcionais do Grupo Magistério (MAG-400), inclusive os Regentes de Ensino e Assistentes em Educação, obedecerão aos valores constantes dos ANE - XOS XXIV, Tabelas1 e 2, e ANEXOS XXV, Tabelas 1 e 2. Artigo 29 - É fixado em CZ$ 1.642,00 (hum mil seiscentos e quarenta e dois cruzados), o piso salarial mínimo dos servidores esta duais. Artigo 39 - Obedecido o piso salarial mínimo fixado no artigo anterior, os valores dos salários dos servidores estaduais vincula - dos à Lei Complementar n° 25/81 e os regidos pela Consolidação das Leis do Trabalho (CLT) serão calculados de acordo com os seguintes critérios:
 
 I - para quem percebe até CZ$ 2.500,00 (dois mil e qui nhentos cruzados), com um acréscimo de 72,8% (se - tenta e dois inteiros e oito décimos por cento);
 
@@ -31,7 +31,7 @@ Publicido no D. Ottotal danter dartes - 19 05 1687 Shunida
 
 - 2 de :
 
-a) 72,8% (setenta e dois inteiros e oito de cimos por cento) sobre a parcela corres- pondente a CZ$ 2.500,00 (dois mil e qui- nhentos cruzados);
+a) 72,8% (setenta e dois inteiros e oito de cimos por cento) sobre a parcela correspondente a CZ$ 2.500,00 (dois mil e quinhentos cruzados);
 
 b) 60,0% (sessenta por cento) sobre a parce la excedente a CZ$ 2.500,00 (dois mil e quinhentos cruzados). Artigo 49 - Os critérios de reajustamento pro - gressivo definidos no artigo precedente aplicam-se ao cálculo dos va lores das pensões pagas à conta do Tesouro do Estado. Artigo 59 - Os soldos dos Policiais-Militares a tivos e inativos - ficam reajustados para os valores constantes do
 
@@ -47,21 +47,21 @@ Lei n° 3.364/65; observado o disposto no ar tigo 89, da Lei n° 4.908, de 23 de
 
 **Parágrafo único** - Os valores dos proventos dos serventuários da justiça são os constantes do ANEXO XXII, a esta Lei. Artigo 10 - O reajustamento salarial dos servi dores das autarquias estaduais será procedido mediante Decreto do Chefe do Poder Executivo. Artigo 11 - A partir da vigência desta Lei, as gratificações de Assessoria Especial terão como parâmetro retributi vo os valores da Gratificação de Exercicio fixados por lei para os simbolos DAS-2 a DAS-6, do Grupo Direção e Assessoramento Superio - res-DAS-100.
 
-**Parágrafo único** - Decreto do Chefe do Poder Exe cutivo regulamentará a concessão e o pagamento da Gratificação de Assessoria Especial, observado o disposto no "caput" deste artigo. Artigo 12 - Não será admitida na legislação de pessoal do Estado a vinculação do Salário Mínimo federal a qual - quer forma de retribuição dos seus servidores. Artigo 13 - Os efeitos financeiros desta Lei não são devidos aos servidores dos Poderes Executivo, Legislativo e Judiciário, bem como aos membros da Magistratura, do Ministério Pú- blico, e Conselheiros do Tribunal de Contas do Estado que percebam, atualmente, retribuição total superior a 50 (cinquenta) vezes o pi- so salarial mínimo, CZ$ 82,100,00 (oitenta e dois mil e cem cruza - dos), fixados no artigo 28.
+**Parágrafo único** - Decreto do Chefe do Poder Exe cutivo regulamentará a concessão e o pagamento da Gratificação de Assessoria Especial, observado o disposto no "caput" deste artigo. Artigo 12 - Não será admitida na legislação de pessoal do Estado a vinculação do Salário Mínimo federal a qual - quer forma de retribuição dos seus servidores. Artigo 13 - Os efeitos financeiros desta Lei não são devidos aos servidores dos Poderes Executivo, Legislativo e Judiciário, bem como aos membros da Magistratura, do Ministério Público, e Conselheiros do Tribunal de Contas do Estado que percebam, atualmente, retribuição total superior a 50 (cinquenta) vezes o piso salarial mínimo, CZ$ 82,100,00 (oitenta e dois mil e cem cruza - dos), fixados no artigo 28.
 
 **§ 18** - Aplica-se o disposto no "caput" deste artigo aos que, em decorrência dos beneficios concedidos nesta Lei, venham a ultrapassar o teto por ele fixado.
 
-**§ 29** - Para os efeitos desta Lei, entende-se como retribuição total o valor bruto lançado na folha de pagamento mensal em favor de cada integrante do universo funcional a que alu- de o "caput" deste artigo.
+**§ 29** - Para os efeitos desta Lei, entende-se como retribuição total o valor bruto lançado na folha de pagamento mensal em favor de cada integrante do universo funcional a que alude o "caput" deste artigo.
 
 - 4 Artigo 14 - A aplicação do disposto no artigo precedente observará, relativamente a cada situação funcional, o se guinte:
 
 I - para os que percebem atualmente retribui - ção total superior ao limite nele fixado: a parcela que exceder à retribuição total ora percebida será descontada a título de Devolução;
 
-II - para os que vierem a perceber retribuição total superior ao teto nele fixado: a parcela que exceder a CZ$ 82.100,00 (oi- tenta e dois mil e cem cruzados) será des- contada a título de Devolução.
+II - para os que vierem a perceber retribuição total superior ao teto nele fixado: a parcela que exceder a CZ$ 82.100,00 (oitenta e dois mil e cem cruzados) será descontada a título de Devolução.
 
-**Parágrafo único** - O processamento relativo à Devolução não ensejará, em nenhuma hipótese, a formação de base-de- calculo para a incidência de qualquer gravame, inclusive contribui- ção previdenciaria. Artigo 15 - Nos níveis salariais fixados em de corrência de execução desta Lei estão incorporados, integralmente, o reajustamento automático concedido pelo Decreto n° 11.858, de 27 de fevereiro de 1987, e a majoração salarial efetivada através do
+**Parágrafo único** - O processamento relativo à Devolução não ensejará, em nenhuma hipótese, a formação de base-de- calculo para a incidência de qualquer gravame, inclusive contribuição previdenciaria. Artigo 15 - Nos níveis salariais fixados em de corrência de execução desta Lei estão incorporados, integralmente, o reajustamento automático concedido pelo Decreto n° 11.858, de 27 de fevereiro de 1987, e a majoração salarial efetivada através do
 
-Decreto n° 11.859, de 06 de março de 1987, sendo, em consequência, con- siderados insubsistentes tais atos normativos. Artigo 16 - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, no corrente exercício finan- ceiro, Crédito Suplementar de até CZ$ 3.000.000.000,00 (três bilhões de cruzados), destinados a reforçar as dotações orçamentárias afeta das pelos encargos da execução desta Lei. Artigo 17 - Ficam revogados os dispositivos que colidam com apresente Lei, e, especialmente, o artigo 49, da Lei n° 4.713, de 19 de junho de 1985; os artigos 69 e seu parágrafo único, e o 79 e seus parágrafos, da Lei n° 4.830, de 14 de junho de 1986; a Lei n° 4.881, de 07 de novembro de 1986 e respectivos atos norma-
+Decreto n° 11.859, de 06 de março de 1987, sendo, em consequência, considerados insubsistentes tais atos normativos. Artigo 16 - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, no corrente exercício financeiro, Crédito Suplementar de até CZ$ 3.000.000.000,00 (três bilhões de cruzados), destinados a reforçar as dotações orçamentárias afeta das pelos encargos da execução desta Lei. Artigo 17 - Ficam revogados os dispositivos que colidam com apresente Lei, e, especialmente, o artigo 49, da Lei n° 4.713, de 19 de junho de 1985; os artigos 69 e seu parágrafo único, e o 79 e seus parágrafos, da Lei n° 4.830, de 14 de junho de 1986; a Lei n° 4.881, de 07 de novembro de 1986 e respectivos atos norma-
 
 - 5 tivos de regulamentação e o artigo 82, e seus parágrafos, da Lei n° 4.907, de 23 de dezembro de 1986.
 

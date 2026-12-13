@@ -21,9 +21,9 @@ Dá denominação a Escola de lQ Grau e toma outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Passa a denominar-se "HENRIQUE FERNANDES DE FARIAS", a Escola de lQ Grau Estadual da Vila de Curral de Cima, do Mu- nicípio de Mamanguape.
+Art. lQ - Passa a denominar-se "HENRIQUE FERNANDES DE FARIAS", a Escola de lQ Grau Estadual da Vila de Curral de Cima, do Município de Mamanguape.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação revogadas as disposições em contrário.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; 101Q da Proclamação da República.
 

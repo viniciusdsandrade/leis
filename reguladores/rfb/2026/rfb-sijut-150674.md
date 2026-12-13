@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150674
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150674/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150674"
-sha256_texto: "f51764d27b1357aa58df1a2de07b34ee3b51f30bb01dec0c6219a88f49d7f964"
+sha256_texto: "82db60f9aa8e14a5811bc5c10ead404f0eefd8ff3316fbd1ddf16888e1c335b8"
 baixado_em: "2026-10-15"
 ---
 # Portaria RFB nº 674, de 17 de abril de 2026
@@ -92,7 +92,7 @@ II - PROJETOS VINCULADOS AO PROGRAMA PARA IMPLEMENTAÇÃO DOS SISTEMAS OPERACION
 | [RTC - COTEC] 17 Registro de Operação de Consumo - ROC | Sergio Gomes Nunes | Carlos Galberto Silva Ribeiro |  |
 | [RTC - COTEC] 18 Sistema de Integração da RTC - Módulo Interno (Sistema Legados) | Fabio Ricardo Goncalves Bernardo | Sergio Gomes Nunes |  |
 | [RTC - COTEC] 28 Testes Integrados da Plataforma RTC | Claudia Marcia Vasconcelos e Mello Dias | Sara Bezerra Silva |  |
-| [RTC - COTEC] 30 Sistema de Integração da RTC  Módulo Externo para Criação de Interfaces de Programação de Aplicativo (APIs) | Roberto Kappel Castilho | Isabel Luisa Carneiro Baptista |  |
+| [RTC - COTEC] 30 Sistema de Integração da RTC – Módulo Externo para Criação de Interfaces de Programação de Aplicativo (APIs) | Roberto Kappel Castilho | Isabel Luisa Carneiro Baptista |  |
 | [RTC - COTEC] 41 Qualificadores e Indicadores - Dados Mestres | Leni Veiga | Flavia Arruda Ramalho de Aguiar |  |
 | [RTC - COTEC] 43 Apuração de tributos Cumulativos - Módulo Comum | Rosangela Moreira Rodrigues | Marcos Augusto Albiero Sakimoto |  |
 | [RTC - COTEC] 47 Reporte de Dados de Operações (ReOps) | Alexandre Galardinovic Ribeiro | Carlos Galberto Silva Ribeiro |  |

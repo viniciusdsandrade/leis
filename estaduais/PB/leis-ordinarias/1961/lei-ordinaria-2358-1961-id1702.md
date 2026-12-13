@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA de 19 61 LEl N. 2.358 de 23 de Setembro Autoriza o Poder Executi vo a conceder pensão a De Neu sa das Neves Lira e seus fi- lhos menores.
+GOVERNO DA PARAÍBA de 19 61 LEl N. 2.358 de 23 de Setembro Autoriza o Poder Executi vo a conceder pensão a De Neu sa das Neves Lira e seus filhos menores.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a conce- der uma lensao mensal de t 3.000,00 (três mil cruzeiros) a De Neusa das Neves bira, viúva de João Pereira de Lira, Sub-Tenen te reformado da Polícia Militar do Estado e seus filhos menores, Jacira, Josemi, Josemar, Josué, Maria da Penha, Josemildo e Jo- sinaldo, enquanto perdurar, respectivamente, a viuvez e a meno- ridade das nartes ora beneficiadas.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a conceder uma lensao mensal de t 3.000,00 (três mil cruzeiros) a De Neusa das Neves bira, viúva de João Pereira de Lira, Sub-Tenen te reformado da Polícia Militar do Estado e seus filhos menores, Jacira, Josemi, Josemar, Josué, Maria da Penha, Josemildo e Jo- sinaldo, enquanto perdurar, respectivamente, a viuvez e a menoridade das nartes ora beneficiadas.
 
 **Art. 29** - A pensão de que trata o art. 1º será dividi da em três (3) parcelas, cabendo uma à viúva e as duas restan - tes aos seus filhos menores.
 
-**Art. 3º** - Fica, igualmente, o Poder Ixecutivo autori- zado a abrir o crédito especial necessário até () 27.000,00 (vin te e sete mil cruzeiros), no corrente exercício, para o cumpri- mento da presente Lei.
+**Art. 3º** - Fica, igualmente, o Poder Ixecutivo autorizado a abrir o crédito especial necessário até () 27.000,00 (vin te e sete mil cruzeiros), no corrente exercício, para o cumprimento da presente Lei.
 
 **Art. 42** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Voao Pes soa, 23 de Setembro de 1961; 72º da ProcLamação da Refública.
 

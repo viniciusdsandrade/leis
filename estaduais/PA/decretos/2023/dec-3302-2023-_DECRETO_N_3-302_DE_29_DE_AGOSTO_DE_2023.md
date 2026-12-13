@@ -604,7 +604,7 @@ II - atribuição do encargo, preferencialmente, a servidor público efetivo ou 
 
 I - ensejar as ações para que a execução física e financeira do ajuste ocorra conforme previsto no plano de trabalho;
 
-II - acompanhar a execução do convênio ou instrumento congênere, responsabilizando- se pela avaliação de sua eficácia;
+II - acompanhar a execução do convênio ou instrumento congênere, responsabilizando-se pela avaliação de sua eficácia;
 
 III - verificar a adequação da aquisição de bens e a execução dos serviços, observando o estabelecido no ajuste e a compatibilidade da qualidade e quantidade apresentada pelo convenente com o efetivamente entregue ou executado;
 

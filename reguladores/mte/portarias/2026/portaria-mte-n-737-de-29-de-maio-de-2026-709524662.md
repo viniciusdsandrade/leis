@@ -1304,89 +1304,89 @@ EPI
 
 Vestimenta com resistência ao arco elétrico (ATPV ou EBT) - mínimo de 4 cal/cm² ( a )
 
- Camisa e calça de mangas compridas com resistência ao arco elétrico, ou macacão com resistência ao arco elétrico;
+• Camisa e calça de mangas compridas com resistência ao arco elétrico, ou macacão com resistência ao arco elétrico;
 
- Protetor facial com resistência ao arco elétrico ( b ) ou capuz com resistência ao arco elétrico;
+• Protetor facial com resistência ao arco elétrico ( b ) ou capuz com resistência ao arco elétrico;
 
- Jaqueta, parca, vestimenta de alta visibilidade, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico (CN f )
+• Jaqueta, parca, vestimenta de alta visibilidade, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico (CN f )
 
 Equipamentos de Proteção Adicional:
 
- Capacete de segurança;
+• Capacete de segurança;
 
- Óculos de proteção ou óculos de ampla visão (SO g );
+• Óculos de proteção ou óculos de ampla visão (SO g );
 
- Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
+• Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
 
- Luvas de couro espessas, luvas com resistência ao arco elétrico ou luvas isolantes de borracha com luva de cobertura ( d ) (SO g )
+• Luvas de couro espessas, luvas com resistência ao arco elétrico ou luvas isolantes de borracha com luva de cobertura ( d ) (SO g )
 
- Calçado de couro ( e ) (CN f )
+• Calçado de couro ( e ) (CN f )
 
 2
 
 Vestimenta com resistência ao arco elétrico (ATPV ou EBT) - mínimo de 8 cal/cm² ( a )
 
- Camisa e calça de mangas compridas com resistência ao arco elétrico ou macacão com resistência ao arco elétrico;
+• Camisa e calça de mangas compridas com resistência ao arco elétrico ou macacão com resistência ao arco elétrico;
 
- Capuz completo com resistência ao arco elétrico ou protetor facial com resistência ao arco elétrico ( b ) combinado com balaclava com resistência ao arco elétrico;
+• Capuz completo com resistência ao arco elétrico ou protetor facial com resistência ao arco elétrico ( b ) combinado com balaclava com resistência ao arco elétrico;
 
- Jaqueta, parca, roupa de alta visibilidade, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico (CN f )
+• Jaqueta, parca, roupa de alta visibilidade, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico (CN f )
 
 Equipamentos de Proteção Adicional:
 
- Capacete de segurança;
+• Capacete de segurança;
 
- Óculos de proteção ou óculos de ampla visão (SO g );
+• Óculos de proteção ou óculos de ampla visão (SO g );
 
- Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
+• Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
 
- Luvas de couro espessas, luvas com resistência ao arco elétrico ou luvas isolantes de borracha com luva de cobertura ( d ) (SO g )
+• Luvas de couro espessas, luvas com resistência ao arco elétrico ou luvas isolantes de borracha com luva de cobertura ( d ) (SO g )
 
- Calçado de couro ( e )
+• Calçado de couro ( e )
 
 3
 
 Vestimenta com resistência ao arco elétrico (ATPV ou EBT) - mínimo de 25 cal/cm² ( a )
 
- Traje completo com resistência ao arco elétrico (macacão ou conjunto de duas peças);
+• Traje completo com resistência ao arco elétrico (macacão ou conjunto de duas peças);
 
- Capuz carrasco completo com resistência ao arco elétrico;
+• Capuz carrasco completo com resistência ao arco elétrico;
 
- Jaqueta, parca, roupa de alta visibilidade, forro de capacete com resistência ao arco elétrico (CN f ).
+• Jaqueta, parca, roupa de alta visibilidade, forro de capacete com resistência ao arco elétrico (CN f ).
 
 Equipamentos de Proteção Adicional:
 
- Capacete de segurança
+• Capacete de segurança
 
- Óculos de proteção ou óculos de ampla visão (SO g )
+• Óculos de proteção ou óculos de ampla visão (SO g )
 
- Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
+• Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
 
- Luvas de couro espessas, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico ( d ) (SO g );
+• Luvas de couro espessas, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico ( d ) (SO g );
 
- Calçado de couro ( e )
+• Calçado de couro ( e )
 
 4
 
 Vestimenta com resistência ao arco elétrico (ATPV ou EBT) - mínimo de 40 cal/cm² ( a )
 
- Traje completo com resistência ao arco elétrico (macacão ou conjunto de duas peças);
+• Traje completo com resistência ao arco elétrico (macacão ou conjunto de duas peças);
 
- Capuz carrasco completo com resistência ao arco elétrico;
+• Capuz carrasco completo com resistência ao arco elétrico;
 
- Jaqueta, parca, roupa de alta visibilidade, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico (CN f ).
+• Jaqueta, parca, roupa de alta visibilidade, impermeáveis ou forro de capacete com resistência ao arco elétrico ou outras sobreposições com resistência ao arco elétrico (CN f ).
 
 Equipamentos de Proteção Adicional:
 
- Capacete de segurança
+• Capacete de segurança
 
- Óculos de proteção ou óculos de ampla visão (SO g )
+• Óculos de proteção ou óculos de ampla visão (SO g )
 
- Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
+• Protetor auricular ( c ) (desde que protegido por um capuz com resistência ao arco elétrico);
 
- Luvas de couro espessas, luvas com resistência ao arco elétrico ou luvas isolantes de borracha com luvas protetoras ( d ) (SO g )
+• Luvas de couro espessas, luvas com resistência ao arco elétrico ou luvas isolantes de borracha com luvas protetoras ( d ) (SO g )
 
- Calçado de couro ( e )
+• Calçado de couro ( e )
 
 a Valores mínimos de energia incidente segundo ASTM F1506 ou ASTM F1959 ou normas atualizadas de acordo com processo de Certificado de Aprovação (CA) nos termos da NR-6.
 

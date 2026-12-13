@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003135
 
-Esclarece acerca da abertura, movimentação e encerramento de contas de depósitos à vista espe- cíficas para a campanha eleitoral de 2004.
+Esclarece acerca da abertura, movimentação e encerramento de contas de depósitos à vista específicas para a campanha eleitoral de 2004.
 
 Tendo em vista o disposto na Lei 9.504, de 30 de setembro de 1997, na Resolução TSE 21.609, de 5 de fevereiro de 2004, do Tribunal Superior Eleitoral, e na Instrução Normativa SRF/TSE 416, de 15 de abril de 2004, da Secretaria da Receita Federal e daquele Tribunal, esclarecemos que devem ser observados os seguintes procedimentos por parte dos bancos comerciais, dos bancos múltiplos com carteira comercial e da Caixa Econômica Federal, especificamente para fins da abertura, movimentação e encerramento de contas de depósitos à vista para movimentação de recursos financeiros destinados ao financiamento da campanha eleitoral de 2004:
 

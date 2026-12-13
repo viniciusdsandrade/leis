@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 **Art. 1º.** Fica instituído o Dia Estadual de Combate ao Feminicídio, a ser realizado. anualmente, no dia 9 de março.
 
-**Parágrafo único.** A data escolhida para o Dia Estadual de Combate ao Feminicídio refere- se ao dia em que foi sancionada a Lei Federal n° 13.104/2015.
+**Parágrafo único.** A data escolhida para o Dia Estadual de Combate ao Feminicídio refere-se ao dia em que foi sancionada a Lei Federal n° 13.104/2015.
 
 **Art. 2º.** Na data a que se refere o capur deste artigo, serão realizados debates, campanhas. seminários, palestras e outras atividades, visando conscientizar a população sobre a importância do combate ao feminicídio e as demais formas de violência contra a mulher.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18601"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1981/18601/18601_texto_integral.pdf"
 sha256_fonte: "ee345fd587f4bf15ec166a77aa47a50e0517961347b1be0de0eef7b86dcfe873"
-sha256_texto: "17305d1b9642bd10cc58dfc75b16875fc9db04bb6d659193ce02338c1671992e"
+sha256_texto: "73be824a41c22e596edcca70987975f5e2ffb995c16bcca9a431f736ac1c7401"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,13 +31,13 @@ II - “Parte da passagem para pedestres, localizada na quadra E do Jardim Pauli
 
 **Artigo 2º** - Fica a Prefeitura Municipal autorizada a vender a faixa descrita no inciso II do artigo anterior, independentemente de concorrência, a Sra.Shirley Garcia ou sucessores, única e legítima interessada, como proprietária dos dois imóveis ao trecho da passagem de pedestres.
 
-pedestres deverá ser atualizado antes de lavrada a escritura e pago à vista,
+Parágrafo Único – O preço mínimo para a venda do trecho da passagem para pedestres deverá ser atualizado antes de lavrada a escritura e pago à vista,
 
 dentro de até 60 (sessenta) dias, contados da data da publicação desta lei, outorgando-se a escritura no mesmo prazo.
 
 **Artigo 3º** - Fica a Prefeitura Municipal autorizada a vender a faixa no item nº I do artigo 1º desta lei, mediante concorrência limitada aos proprietários lindeiros.
 
-pedestres deverá ser atualizado até o dia anterior ao da publicação do Edital de concorrência e pago à vista, dentro de até 60 (sessenta) dias contados da data da homologação da concorrência, outorgando-se a escritura no mesmo prazo.
+Parágrafo Único – O preço mínimo para a venda do trecho da passagem para pedestres deverá ser atualizado até o dia anterior ao da publicação do Edital de concorrência e pago à vista, dentro de até 60 (sessenta) dias contados da data da homologação da concorrência, outorgando-se a escritura no mesmo prazo.
 
 **Artigo 4º** - Não sendo recolhidos os preços devidos nos prazos estabelecidos nesta lei, as faixas serão reavaliadas para efeito de atualização dos respectivos preços.
 

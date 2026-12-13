@@ -24,9 +24,9 @@ Face a existencia de empresas atuando na captacao de poupanca popular destinada 
 
 I - a captacao antecipada de poupanca popular para formacao de fundo comum destinado a aquisicao de linhas telefonicas, em mercado secundario, mediante condicoes previstas em contrato de adesao e considerada consorcio, ainda que dissimulado sob denominacao ou clausulas contratuais especiais;
 
-II - nao esta autorizada a constituicao de consorcios, fundos mutuos e assemelhados destinados a aquisicao de linhas telefo- nicas;
+II - nao esta autorizada a constituicao de consorcios, fundos mutuos e assemelhados destinados a aquisicao de linhas telefonicas;
 
-III - as empresas que estiverem praticando essas ati- vidades devem sustar imediatamente a conduta, sem prejuizo de sujei- cao as medidas que cada caso porventura exigir.
+III - as empresas que estiverem praticando essas atividades devem sustar imediatamente a conduta, sem prejuizo de sujei- cao as medidas que cada caso porventura exigir.
 
 Brasilia, 24 de junho de 1996.
 

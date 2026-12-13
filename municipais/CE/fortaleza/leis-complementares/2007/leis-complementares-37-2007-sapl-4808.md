@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/4808"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/ta/3151/text"
 sha256_fonte: "23c97471b8597976d7bcf36d0b0e989af8522229f7440db07d61859e65fdee07"
-sha256_texto: "459c3a75e87cb16b73b6ccc5a5990b1b16f9f54c93b2deeafe50fa6a7fe2dd7b"
+sha256_texto: "74886695ef248ee4a54ee242037506c211aa542c99d874890b66c66991856910"
 capturado_em_fonte: "2026-10-21T04:13:21.131167-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -1870,7 +1870,7 @@ Far-se-á a citação por correspondência quando o servidor não estiver em exe
 
 Art. 61.
 
-Estando o servidor em local incerto e não sabido, ou não sendo encontrado, por 2 (duas) vezes, no endereço residencial constante do cadastro de sua lotação, promover- se-á sua citação por editais, com prazo de 15 (quinze) dias, publicados no Diário Oficial do Município de Fortaleza durante 3 (três) edições consecutivas.
+Estando o servidor em local incerto e não sabido, ou não sendo encontrado, por 2 (duas) vezes, no endereço residencial constante do cadastro de sua lotação, promover-se-á sua citação por editais, com prazo de 15 (quinze) dias, publicados no Diário Oficial do Município de Fortaleza durante 3 (três) edições consecutivas.
 
 
 Art. 62.
@@ -3296,7 +3296,7 @@ Na hipótese do caput deste artigo, todo o prazo começa a correr novamente por 
 
 Art. 165.
 
-Se, após instaurado o procedimento disciplinar houver necessidade de se aguardar o julgamento na esfera criminal, o feito poderá ser sobrestado e suspenso o curso da prescrição até o trânsito em julgado da sentença penal, a critério do diretor- geral da Guarda Municipal e Defesa Civil de Fortaleza.
+Se, após instaurado o procedimento disciplinar houver necessidade de se aguardar o julgamento na esfera criminal, o feito poderá ser sobrestado e suspenso o curso da prescrição até o trânsito em julgado da sentença penal, a critério do diretor-geral da Guarda Municipal e Defesa Civil de Fortaleza.
 
 
 ### TÍTULO XI — DAS DISPOSIÇÕES FINAIS

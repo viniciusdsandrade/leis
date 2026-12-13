@@ -33,7 +33,7 @@ Considerando as disposições da 352ª Reunião do Plenário do CREFITO-5, reali
 
 "Art. 3° Para fins da prestação de contas prevista no art. 21 da Resolução COFFITO n.° 592, de 2024, na hipótese de não haver a expedição de comprovação específica do evento para o qual foi convocado, o beneficiário deverá utilizar de outras provas para demonstrar o comparecimento ao ato."
 
-"Art. 9°-A O CREFITO-5 arcará com os custos do deslocamento interestadual e/ou intermunicipal, fora da região metropolitana devidamente instituída para o Município de Porto Alegre, podendo ser aéreo, terrestre, ﬂuvial, marítimo ou com carro da própria autarquia."
+"Art. 9°-A O CREFITO-5 arcará com os custos do deslocamento interestadual e/ou intermunicipal, fora da região metropolitana devidamente instituída para o Município de Porto Alegre, podendo ser aéreo, terrestre, fluvial, marítimo ou com carro da própria autarquia."
 
 "§ 3° O deslocamento por forma diversa daquelas estabelecidas no caput e a responsabilidade pelos respectivos custos observarão normas expedidas pelo COFFITO e serão fixados pela Diretoria do CREFITO-5."
 

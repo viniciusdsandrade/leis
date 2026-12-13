@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/21678"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21678/21678_texto_integral.pdf"
 sha256_fonte: "3de0ed8d7a2f57916afe4a62c6bdde23941a6ad6e750e970d7a43d9962eb7b78"
-sha256_texto: "07c86305eff79f27342caeb3af0c492458356c4d61bee516b98d94db3fc79af0"
+sha256_texto: "f24757ef9636fbfbc80f7890c9f128aebfb0792fd83bf869deb61e9ee58acc49"
 baixado_em: "2026-10-22"
 ---
 
@@ -43,7 +43,7 @@ VII- fiscalizar os serviços próprios da Secretaria Municipal de Saúde e os pr
 
 VIII- garantir, através da sociedade civil organizada, a participação e controle populares nas instâncias colegiadas gestoras do Sistema Municipal de Saúde;
 
-IX- acompanhar o processo de desenvolvimento e incorporação científica e tecnológica na área de saúde, visando a observância de patrões éticos compatíveis com o desenvolvimento sócio- cultural do município;
+IX- acompanhar o processo de desenvolvimento e incorporação científica e tecnológica na área de saúde, visando a observância de patrões éticos compatíveis com o desenvolvimento sócio-cultural do município;
 
 X- examinar propostas e denúncias, responder consultas sobre assuntos pertinentes a ações e serviços de saúde, bem como apreciar recursos a respeito de deliberações do próprio Conselho Municipal de Saúde; e
 
@@ -129,7 +129,7 @@ III- entidades de prestadores de serviços da saúde, aqueles hospitais, estabel
 
 **Art. 10.** A organização e o funcionamento do Conselho Municipal de Saúde serão disciplinados em regimento interno, aprovado pelo plenário do Conselho, homologado pelo Secretário Municipal de Saúde e publicado no Diário Oficial do Município.
 
-**Art. 11.** O Conselho Municipal de Saúde terá uma Secretaria Executiva como órgão técnico- operacional de suporte administrativo às atividades do Conselho, acompanhamento, execução e implementação de suas deliberações, bem como uma Mesa Diretora para coordenar as reuniões.
+**Art. 11.** O Conselho Municipal de Saúde terá uma Secretaria Executiva como órgão técnico-operacional de suporte administrativo às atividades do Conselho, acompanhamento, execução e implementação de suas deliberações, bem como uma Mesa Diretora para coordenar as reuniões.
 
 **§ 1º** A Secretaria Executiva terá um Coordenador bem como composição paritária, sendo:
 

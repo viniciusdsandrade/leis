@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36803"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36803/36803_texto_integral.pdf"
 sha256_fonte: "f4a8990b295d50081ed3fe894e08e0843baaf3d191cbaca164642480cc4ea3d2"
-sha256_texto: "b572071d1862ad7cb8966058f36d9c2eb1dc09efabce54af270d201edaab6085"
+sha256_texto: "5bc50d09efc333eea1e1950385316caa60d30214400530ffd8a019e44a3471c0"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.381 DE 12 DE SETEMBRO DE 2012 TORNA OBRIGATÓRIA NO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município a Lei 14.381, de 12 de setembro de 2012:
 
-**Art. 1º** É obrigatória a utilização de madeira proveniente de reﬂorestamento pelas empresas que fabricam artefatos de madeira das linhas Hospitalar, Sorveteria e Eventos no Município.
+**Art. 1º** É obrigatória a utilização de madeira proveniente de reflorestamento pelas empresas que fabricam artefatos de madeira das linhas Hospitalar, Sorveteria e Eventos no Município.
 
-**Parágrafo único** Entende-se por artefatos de madeira das categorias mencionadas no caput deste artigo, para os ﬁns desta lei, na linha hospitalar (abaixadores de língua, espátulas de Ayre); na linha sorveteria (palitos de picolé, pazinhas de sorvete) e na linha eventos (palitos dentais, espetinhos de churrasco, garﬁ nhos, palitos roliços e congêneres).
+**Parágrafo único** Entende-se por artefatos de madeira das categorias mencionadas no caput deste artigo, para os fins desta lei, na linha hospitalar (abaixadores de língua, espátulas de Ayre); na linha sorveteria (palitos de picolé, pazinhas de sorvete) e na linha eventos (palitos dentais, espetinhos de churrasco, garfi nhos, palitos roliços e congêneres).
 
-**Art. 2º** O Executivo Municipal ﬁscalizará através de seu órgão competente as empresas fabricantes em funcionamento no Município.
+**Art. 2º** O Executivo Municipal fiscalizará através de seu órgão competente as empresas fabricantes em funcionamento no Município.
 
 **Art. 3º** Aos infratores no disposto nesta Lei serão aplicadas as penalidades constantes no artigo 56 da Lei nº 8.078, de 11 de setembro de 1990 (Código de Defesa do Consumidor).
 

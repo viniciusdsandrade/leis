@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR AUREL
 fonte: "https://sapl.campinas.sp.leg.br/norma/25417"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25417/25417_texto_integral.pdf"
 sha256_fonte: "d06e0709964b449a43da144af778f08b50d27942f9ac4dbd84a28151502ffe95"
-sha256_texto: "3b0b8a415cf823d4b601c4ea0a22dbd6ac1586d6e7f913b777d671c876cf1769"
+sha256_texto: "48ced713fe010957732a2813a4b7b68704eca96760b17ad0972061bcb6f74aa4"
 baixado_em: "2026-10-22"
 ---
 
@@ -57,13 +57,15 @@ XVI - RUA MALI, a Rua 19, com início na Rua 4 e término na Rua 5 do mesmo lote
 
 XVII - RUA MARROCOS, a Rua 20, com início na Rua 1 e término na Rua 7 do mesmo loteamento;
 
-XVIII - RUA MAURITÂNIA, a Rua 21, com início na Rua 1 e término na Rua 7 do mesmo
+XVIII - RUA MAURITÂNIA, a Rua 21, com início na Rua 1 e término na Rua 7 do mesmo loteamento;
 
-XIX - RUA MOÇAMBIQUE, a Rua 22, com início na Rua 1 e término na Rua 7 do mesmo
+XIX - RUA MOÇAMBIQUE, a Rua 22, com início na Rua 1 e término na Rua 7 do mesmo loteamento;
 
-XX - RUA NAMÍBIA, a Rua 23, com início na Rua 4 e término na Rua 7 do mesmo XXI - RUA NIGÉRIA, a Rua 24, com início na Rua 4 e término na Rua 7 do mesmo
+XX - RUA NAMÍBIA, a Rua 23, com início na Rua 4 e término na Rua 7 do mesmo loteamento;
 
-XXII - RUA QUÊNIA, a Rua 25, com início na Rua 5 e término na Rua 7 do mesmo
+XXI - RUA NIGÉRIA, a Rua 24, com início na Rua 4 e término na Rua 7 do mesmo loteamento;
+
+XXII - RUA QUÊNIA, a Rua 25, com início na Rua 5 e término na Rua 7 do mesmo loteamento;
 
 XXIII - RUA RUANDA, a Rua 26, com início na Rua 5 e término na Rua 7 do mesmo loteamento;
 

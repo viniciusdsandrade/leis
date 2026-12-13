@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4567"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4608/text"
 sha256_fonte: "70fbf42e34b903ffbcb2d87546178ab40578c49dd347f6739dcf0071b97eeca2"
-sha256_texto: "8baf3949a55601c297637d041dc444e395223465eef0953292f8cd86bdf59a43"
+sha256_texto: "149ab0992360b8cc3f9bc748a746025eeb8bf4be652d0c1c6a30f49fd3877849"
 capturado_em_fonte: "2026-10-27T22:00:54.934883-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 DÁ O NOME DE RUA FRANCISCO DA COSTA ALBUQUERQUE, À RUA 91, LOCALIZADA NA VILA DA COHAB, NESTA CIDADE.
 
 
-O PREFEITO DO MUNICÍPIO DO CABO, ESTADO DE PERNAM­BUCO, SR. ELIAS GOMES DA SILVA, no uso de suas atribuições LEGAIS, Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+O PREFEITO DO MUNICÍPIO DO CABO, ESTADO DE PERNAMBUCO, SR. ELIAS GOMES DA SILVA, no uso de suas atribuições LEGAIS, Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.

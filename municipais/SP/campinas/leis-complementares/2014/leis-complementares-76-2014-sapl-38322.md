@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/38322"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38322/38322_texto_integral.pdf"
 sha256_fonte: "2ce51d42fac35455bb242456378e0dd3b5a9de788e06f01e59c09f5d5c70483d"
-sha256_texto: "fcde651f7ca08054e2c0ae65e058e3f64c7c35395ac932786157586b60378f85"
+sha256_texto: "459eb0eec1579f598c61cd6a90d6928ba9748ff114f5d04402f1072c64bd5721"
 baixado_em: "2026-10-21"
 ---
 
@@ -157,7 +157,7 @@ c) desenvolver estudos para incentivar a preservação e recuperação das APPs 
 
 VII - Inserir o conceito de Vias Verdes nas diretrizes viárias propostas, inclusive a Av. Comendador Aladino Selmi.
 
-VIII - exigir, quando da execução de novas obras, a implantação de passagens para a fauna silvestre nos locais indicados na planta constante do Anexo IV da presente Lei Complementar, sob rodovias, ferrovias e vias urbanas, a fi m de minimizar o efeito barreira e o eventual atropelamento de animais.
+VIII - exigir, quando da execução de novas obras, a implantação de passagens para a fauna silvestre nos locais indicados na planta constante do Anexo IV da presente Lei Complementar, sob rodovias, ferrovias e vias urbanas, a fim de minimizar o efeito barreira e o eventual atropelamento de animais.
 
 IX - programar sistema de fiscalização de lançamento de efluentes inapropriados no sistema atendido pela ETE Santa Mônica (Vó Pureza);
 
@@ -313,7 +313,7 @@ II - os usos e ocupações deverão ser definidos por estudos específicos a ser
 
 ##### Seção IV Das Diretrizes Específicas de Ocupação Para os Quarteirões do Parque Santa Bárbara
 
-**Art. 14.** Visando fomentar a atividade comercial na região, fi ca permitido para os quarteirões de código cartográfico nºs 5115, 5143, 4256, 4265 e 4293 da PRC 3322, no caso de construção com tipo de ocupação CSE e uso do tipo centro de comércio e serviços, o acréscimo de 20% (vinte por cento) do total de área máxima de construção, respeitados os demais parâmetros da legislação edilícia.
+**Art. 14.** Visando fomentar a atividade comercial na região, fica permitido para os quarteirões de código cartográfico nºs 5115, 5143, 4256, 4265 e 4293 da PRC 3322, no caso de construção com tipo de ocupação CSE e uso do tipo centro de comércio e serviços, o acréscimo de 20% (vinte por cento) do total de área máxima de construção, respeitados os demais parâmetros da legislação edilícia.
 
 **Parágrafo único.** O disposto no caput deste artigo se aplica aos projetos apresentados em até 5 (cinco) anos, contados da publicação desta Lei Complementar.
 
@@ -425,7 +425,7 @@ XL - implantar via marginal ao leito férreo com 15,00m de largura ligando a via
 
 XLI - implantar ligação das vias marginais à Rodovia Francisco Aguirre Proença (SP-101) até as Ruas Canário e Cormorão (Vila Pe. Manoel de Nóbrega), com 24,00m de largura, a qual deverá ser detalhada no Plano Local de Gestão da Macrozona 4.
 
-**§ 1** º As diretrizes previstas neste artigo constituem o sistema viário estruturador, que poderão ser complementadas quando da análise de parcelamentos de áreas e empreendimentos, a fi m de compor o sistema viário arterial.
+**§ 1** º As diretrizes previstas neste artigo constituem o sistema viário estruturador, que poderão ser complementadas quando da análise de parcelamentos de áreas e empreendimentos, a fim de compor o sistema viário arterial.
 
 **§ 2** º Ficam estabelecidos os seguintes padrões geométricos para as diretrizes viárias:
 
@@ -467,7 +467,7 @@ IV - promover a melhoria das construções em situação precária, com o objeti
 
 V - remover e reassentar as famílias que ocupam áreas de risco, inadequadas para habitação e diretrizes viárias;
 
-VI - firmar parcerias com União e Estado a fi m de encontrar solução para as famílias que deverão ser removidas das áreas impróprias, em especial, dos leitos férreos.
+VI - firmar parcerias com União e Estado a fim de encontrar solução para as famílias que deverão ser removidas das áreas impróprias, em especial, dos leitos férreos.
 
 ##### Seção VII Das Diretrizes Específicas da Segurança Pública
 

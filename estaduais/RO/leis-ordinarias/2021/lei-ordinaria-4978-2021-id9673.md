@@ -37,9 +37,9 @@ Palácio do Governo do Estado de Rondônia, em 15 de abril de 2021, 133° da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017377291 e o código CRC D0B7E49C.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017377291 e o código CRC D0B7E49C.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19388225&in… 1/2
 

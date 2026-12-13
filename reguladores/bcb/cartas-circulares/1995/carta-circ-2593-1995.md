@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002593
 
-Torna facultativa a conducao de paga- mentos sob o Ajuste Interbancario Bra- sil/Hungria.
+Torna facultativa a conducao de pagamentos sob o Ajuste Interbancario Bra- sil/Hungria.
 
-Levamos ao conhecimento dos interessados que torna-se facultativo o transito dos pagamentos de operacoes diretas, de qual- quer natureza, sob o Ajuste Interbancario Brasil/Hungria, de que tra- ta o Comunicado DECAM n. 830, de 30.05.85.
+Levamos ao conhecimento dos interessados que torna-se facultativo o transito dos pagamentos de operacoes diretas, de qualquer natureza, sob o Ajuste Interbancario Brasil/Hungria, de que trata o Comunicado DECAM n. 830, de 30.05.85.
 
-2. Esta Carta-Circular entra em vigor na data da sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data da sua publicacao.
 
 3. Fica revogado o paragrafo 5. do Comunicado DECAM n. 830, de 30.05.85.
 

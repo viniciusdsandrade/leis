@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI N 120 Ansoriai a Camura Municipal de Pombal a dispers imputos municipars á Fahrea Oitisa S;A e a ant Ci- de seus ' fresa .... A Aspembléa Legiaativa do Istado decrea e en saneciono a lei seguinte :
 
-Art. 1i - Fica a Camara Municipal de Pombal autorizada a dispen- sar os impostos de porta aberta. desta urbana e a0r: de Incatria e Prolis- sto, a que tem direito o Daniciplo, à Fabrica de oleos "Brasil Oiticica S'A e so Cinema daquella cidade.
+Art. 1i - Fica a Camara Municipal de Pombal autorizada a dispensar os impostos de porta aberta. desta urbana e a0r: de Incatria e Prolis- sto, a que tem direito o Daniciplo, à Fabrica de oleos "Brasil Oiticica S'A e so Cinema daquella cidade.
 
 **Art. 2°** - Revoga-se as disposições em contrario. PALACIO DA REDIMPÇÃO, em João Pessia, 28 de dezembro de 1936, 48ịẠại da Proclamaçno da Republica. ARGEMIRO DE FIGUEIREDO Idro Gomes da Silva

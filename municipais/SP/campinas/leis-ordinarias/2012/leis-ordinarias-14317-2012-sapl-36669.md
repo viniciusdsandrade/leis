@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: RAFAEL FERNAND
 fonte: "https://sapl.campinas.sp.leg.br/norma/36669"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36669/36669_texto_integral.pdf"
 sha256_fonte: "503e278b606dd3f76c9e47a6146352ac07a0e01a14bc4f6882d59f798f27e932"
-sha256_texto: "5a8bd81a4843d2d197d93963e56717aaad0275d20a2193dba8d1451d35adb24b"
+sha256_texto: "e568b4a49f0e55162d449e8cddabb573af62873deb858ca368877de28cdf63ba"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,9 +29,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2º** Os componentes da banda musical da Guarda Municipal de Campinas não receberão valores pelas atividades inerentes à banda ou suas apresentações.
 
-**Art. 2º** A ﬁnalidade precípua da banda musical da GM de Campinas será a de participar de eventos cívicos, solenidades oﬁciais e outras quando devidamente requisitadas ao comando da GMC.
+**Art. 2º** A finalidade precípua da banda musical da GM de Campinas será a de participar de eventos cívicos, solenidades oficiais e outras quando devidamente requisitadas ao comando da GMC.
 
-**Art. 3º** Poderá a GMC receber doações de pessoas físicas e/ou jurídicas, na forma de instrumentos musicais ou outros, vedado recebimento de doações ﬁnanceiras.
+**Art. 3º** Poderá a GMC receber doações de pessoas físicas e/ou jurídicas, na forma de instrumentos musicais ou outros, vedado recebimento de doações financeiras.
 
 **Parágrafo único** Todos os instrumentos da banda musical da GMC farão parte integrante do patrimônio da Municipalidade.
 
@@ -39,7 +39,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 5º** As despesas decorrentes desta Lei serão suportadas por verba orçamentária da Secretaria de Cooperação nos Assuntos da Segurança Pública, ou da Secretaria de Cultura, ou da Secretaria de Esporte e Lazer ou do Gabinete do Prefeito.
 
-**Art. 6º** Após veriﬁcação da necessidade de dotação orçamentária anual, poderá ser adicionada no orçamento anual verba destinada à manutenção da banda musical da Guarda Municipal de Campinas.
+**Art. 6º** Após verificação da necessidade de dotação orçamentária anual, poderá ser adicionada no orçamento anual verba destinada à manutenção da banda musical da Guarda Municipal de Campinas.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 

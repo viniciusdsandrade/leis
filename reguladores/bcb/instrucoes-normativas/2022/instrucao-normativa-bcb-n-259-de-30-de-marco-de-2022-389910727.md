@@ -63,13 +63,13 @@ As informações a seguir devem compor relatório a ser fornecido pelas institui
 
 II - IDENTIFICAÇÃO DA INSTITUIÇÃO
 
- Nome da instituição ou conglomerado.
+• Nome da instituição ou conglomerado.
 
- Nome, telefone e e-mail do diretor para gerenciamento de riscos (CRO), conforme estabelecido no artigo 44 da Resolução nº 4.557, de 23 de fevereiro de 2017.
+• Nome, telefone e e-mail do diretor para gerenciamento de riscos (CRO), conforme estabelecido no artigo 44 da Resolução nº 4.557, de 23 de fevereiro de 2017.
 
- Nome, cargo, telefone e e-mail da pessoa de contato para questões relacionadas a este pleito.
+• Nome, cargo, telefone e e-mail da pessoa de contato para questões relacionadas a este pleito.
 
- Data-base das informações prestadas. Deve ser uma data-base recente (máximo de seis meses anteriores ao momento da candidatura).
+• Data-base das informações prestadas. Deve ser uma data-base recente (máximo de seis meses anteriores ao momento da candidatura).
 
 III - INFORMAÇÕES
 

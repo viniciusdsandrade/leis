@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150753
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150753/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150753"
-sha256_texto: "777a5c23c5bcc1a8a3462f1524fb6cfa2801348ba1a7e2ffdf0a0d2d5d722c25"
+sha256_texto: "5f15bfcda921f1e9b36e4057f559fe3fac21da517a68ef45978b43cf35c67b11"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 69, de 23 de abril de 2026
@@ -74,7 +74,7 @@ Decreto nº 5.992, de 19 de dezembro de 2006
 
 **§ 2º** É vedada a concessão de diárias para o exterior a pessoas sem vínculo com a administração pública federal, ressalvadas aquelas designadas ou nomeadas pelo Presidente da República.
 
-**§ 3º** Exceto se houver disposição em contrário em lei ou regulamento, considera- se colaborador eventual a pessoa física, nacional ou estrangeira, sem remuneração e sem qualquer vínculo estatutário, empregatício ou temporário com a administração pública federal direta, autárquica e fundacional, que recebe a incumbência de executar determinada atividade específica de forma eventual e temporária, em colaboração com o órgão ou a entidade pública demandante, sob supervisão permanente da autoridade competente. [...]
+**§ 3º** Exceto se houver disposição em contrário em lei ou regulamento, considera-se colaborador eventual a pessoa física, nacional ou estrangeira, sem remuneração e sem qualquer vínculo estatutário, empregatício ou temporário com a administração pública federal direta, autárquica e fundacional, que recebe a incumbência de executar determinada atividade específica de forma eventual e temporária, em colaboração com o órgão ou a entidade pública demandante, sob supervisão permanente da autoridade competente. [...]
 
 **Art. 12-A.** O Sistema de Concessão de Diárias e Passagens - SCDP do Ministério da Gestão e da Inovação em Serviços Públicos é de utilização obrigatória pelos órgãos da administração pública federal direta, autárquica e fundacional.
 

@@ -21,7 +21,7 @@ LEI N.° 3.186 , de 17 de Agôsto de 1964 Autoriza o Govêrno do Estado a abrir 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir . pela Secretaria do Interior e Justiça, a fim de atender a despesas de assistên - cia técnica e investimentos com os municípios paraibanos - neste último caso, através de Convênios -, créditos especiaía até a quantia de Cr$ 47.392. 800, 00 (quarenta e sete milhões, trezentos e noventa e dois mil e oitocentos cruzeiros) valor correspondente à diferença entre a quota de Assistência Técnica aos Mu- nicípios (Cr$ 72. 000. 000, 00) e a despesa fixada para o DATM (Cr$24.601,900,0), ambas constantes do Orçamento vigente (Lei n° 3.117, de 6 de dezembro d e 1963).
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir . pela Secretaria do Interior e Justiça, a fim de atender a despesas de assistên - cia técnica e investimentos com os municípios paraibanos - neste último caso, através de Convênios -, créditos especiaía até a quantia de Cr$ 47.392. 800, 00 (quarenta e sete milhões, trezentos e noventa e dois mil e oitocentos cruzeiros) valor correspondente à diferença entre a quota de Assistência Técnica aos Municípios (Cr$ 72. 000. 000, 00) e a despesa fixada para o DATM (Cr$24.601,900,0), ambas constantes do Orçamento vigente (Lei n° 3.117, de 6 de dezembro d e 1963).
 
 **Art. 2º** - Revogadas as disposições em contrário, a presente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João PoR- de Agôsto de 1864: 769 de Prediamação
 

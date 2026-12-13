@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4044"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4044/4044_texto_integral.pdf"
 sha256_fonte: "99069c5c65aba9a76711d237c854aa093b1901639cbfcdad47677260e791b7b4"
-sha256_texto: "5053e08df8b33c7b314ecb62caa63b9ebd2ee8280feedc5288653c9dbc5ec5f3"
+sha256_texto: "b48b3bff3335613a5c1ef8c81799db19d6e378d9e19f026aa66b14eb5a85b556"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.918 DE 29 DE MARÇO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MU
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal a “Mano a Mano: Associação para a Promoção da Educação e da Arte junto a Crianças e Adolescentes em Situação de Rua”.
+**Art. 1º** - Fica declarado Órgão de Utilidade Pública Municipal a “Mano a Mano: Associação para a Promoção da Educação e da Arte junto a Crianças e Adolescentes em Situação de Rua”.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1143 Autoria: Vereador Paulo Bufalo
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1143 Autoria: Vereador Paulo Bufalo

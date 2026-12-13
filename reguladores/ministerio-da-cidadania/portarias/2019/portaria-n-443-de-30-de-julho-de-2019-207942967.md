@@ -527,7 +527,7 @@ Valor Aprovado: R$ 899.494,20
 
 Prazo de Captação: 31/07/2019 à 31/12/2019
 
-Resumo do Projeto: O projeto consiste na realização de bailes carnavalescos tradicionais em praça pública, durante os sábados que antecedem o carnaval 04,11,18 e 25 de janeiro e os dias 01,08 e 15 de Fevereiro, dando continuidade durante os dias de carnaval 21,22,23,24 e 25 de fevereiro de 2020. Onde estaremos com bandas tocando na praça, fazendo um grande baile carnavalesco . Além disso, será realizado o Desﬁle Carnavalesco, ao som das antigas marchinhas de carnaval.Também será realizada, durante dois dias do carnaval, um bloco para as crianças com marchinhas carnavalescas tradicionais e apresentações circenses,exaltando assim a maior festa popular do nosso país. Levando também oficinas relacionadas a essa festa popular.
+Resumo do Projeto: O projeto consiste na realização de bailes carnavalescos tradicionais em praça pública, durante os sábados que antecedem o carnaval 04,11,18 e 25 de janeiro e os dias 01,08 e 15 de Fevereiro, dando continuidade durante os dias de carnaval 21,22,23,24 e 25 de fevereiro de 2020. Onde estaremos com bandas tocando na praça, fazendo um grande baile carnavalesco . Além disso, será realizado o Desfile Carnavalesco, ao som das antigas marchinhas de carnaval.Também será realizada, durante dois dias do carnaval, um bloco para as crianças com marchinhas carnavalescas tradicionais e apresentações circenses,exaltando assim a maior festa popular do nosso país. Levando também oficinas relacionadas a essa festa popular.
 
 191443 - BIANCA BASTOS SEM FRONTEIRAS
 
@@ -543,7 +543,7 @@ Valor Aprovado: R$ 199.999,80
 
 Prazo de Captação: 31/07/2019 à 31/12/2019
 
-Resumo do Projeto: \* Realizar 02 (dois) shows musicais com a inclusão de deficientes físicos, como surdo-mudo e cegos.  Inclusão de deficientes nos shows como cadeirantes, interprete de libras, em todas as regiões brasileiras, no período de um ano, em espaços culturais a serem definidos posteriormente. Em contra partidasocial será realizada uma palestra com deficientes físicos.
+Resumo do Projeto: \* Realizar 02 (dois) shows musicais com a inclusão de deficientes físicos, como surdo-mudo e cegos. • Inclusão de deficientes nos shows como cadeirantes, interprete de libras, em todas as regiões brasileiras, no período de um ano, em espaços culturais a serem definidos posteriormente. Em contra partidasocial será realizada uma palestra com deficientes físicos.
 
 191449 - NATAL ALEGRIA, PAZ E AMOR - Saldanha Marinho/RS
 

@@ -206,7 +206,7 @@ Kit Cânula de Bloqueio Ecogênica com Estimulação - NBlock
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-CATETER DE ABLAÇÃO ENDOVENOSA POR RADIOFREQUÊNCIA CLOSUREFAST COVIDIEN
+CATETER DE ABLAÇÃO ENDOVENOSA POR RADIOFREQUÊNCIA CLOSUREFAST™ COVIDIEN
 
 25351.006280/2013-63 / 10349000418
 
@@ -218,7 +218,7 @@ FIO GUIA ATTAIN HYBRID
 
 80259 - MATERIAL - Alteração de registro - Implementação imediata - Exclusão de modelos, apresentações comerciais, componentes, acessórios; exclusão de indicação de uso; exclusão de método de esterilização / 0461105268
 
-Eletrodos InterStim SureScan MRI
+Eletrodos InterStim™ SureScan™ MRI
 
 25351.000140/2021-61 / 10349000999
 
@@ -822,7 +822,7 @@ Família Colinesterase
 
 JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA / 54.516.661/0001-01
 
-Gerador nGEN
+Gerador nGEN™
 
 25351.225670/2021-11 / 80145901926
 

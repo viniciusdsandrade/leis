@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 (PUBLICADO NO DIÁRIO DA ASS ABICIA DE 959) DE ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. DE 19 59.
 
-LEI N.° 2.203 DE 18 de NOVEMBRO Autoriza o Govêrno do estado a concedar uma pen- são a DA Maria do Carmo PoD ce Lacerda e sua 11lha nor•
+LEI N.° 2.203 DE 18 de NOVEMBRO Autoriza o Govêrno do estado a concedar uma pensão a DA Maria do Carmo PoD ce Lacerda e sua 11lha nor•
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Art, 18 - Fica o Poder Executivo autorizado a conceder uma poneno mensal de ) 5.000,00 (cinco mil cruseiros a os Maria do Corco Ponce Lacerda, viuva do ex-Deputado Louri - val Lacerda Lina e à sua filha menor Lúcia de Fátima Ponos Lacerda enquanto subsistir a menoridade destas
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Art, 18 - Fica o Poder Executivo autorizado a conceder uma poneno mensal de ) 5.000,00 (cinco mil cruseiros a os Maria do Corco Ponce Lacerda, viuva do ex-Deputado Louri - val Lacerda Lina e à sua filha menor Lúcia de Fátima Ponos Lacerda enquanto subsistir a menoridade destas
 
-**Art. 20** - Para ocorrer às despesas cou a exe- cução da presente Lei, no exercício en curso, fica o Governa - dor do Estado autorizado a abrir o crédito especial até a lapor tancia de (3 60.000,00 (sessenta ni1 cruzeiros).
+**Art. 20** - Para ocorrer às despesas cou a execução da presente Lei, no exercício en curso, fica o Governa - dor do Estado autorizado a abrir o crédito especial até a lapor tancia de (3 60.000,00 (sessenta ni1 cruzeiros).
 
 **Art. 38** - Esta Lei entrará en vigor na data de sua publicação, revogades as disposições em contrário. Paço da Assembleia Legialativa do Estado da Paraíba, 18 de Hovembro de 1959. PRESIDEN Luaciofrédeitn • SECRETARI 28 SECRETÁRIO

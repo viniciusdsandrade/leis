@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1300 , DE 29 DE DEZEMBRO DE 2003. Declara de utilidade pública a Associação das Mulhe- res de Alvorada D'Oeste.
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1300 , DE 29 DE DEZEMBRO DE 2003. Declara de utilidade pública a Associação das Mulheres de Alvorada D'Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

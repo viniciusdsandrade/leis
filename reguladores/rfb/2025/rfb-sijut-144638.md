@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144638
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144638/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144638"
-sha256_texto: "a2f9cf55331368e89f9cfe98537e6f6b6bb4ef1eedeabb8ad80d2e6c478a68d3"
+sha256_texto: "797e94c2fe402c78ba12e14dcd01a42be8582663a2d3fbcd89b06bba7be3d4f6"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98138, de 29 de maio de 2025
@@ -55,7 +55,7 @@ Capítulo trata de excluir do seu alcance os produtos de confeitaria que contenh
 
 A posição 18.06 compreende os produtos de confeitaria que contenham cacau, bem como, ressalvadas as disposições da Nota 1 do presente Capítulo, as outras preparações alimentícias que contenham cacau. (grifou-se) 8. Nesse ponto, por oportuno, reproduz-se trecho das Nesh da referida posição, que esclarece a abrangência da posição 18.06 da NCM+SH, ipsis literis:
 
-O chocolate é um produto alimentício composto essencialmente de pasta de cacau, a maior parte das vezes aromatizada, e de açúcar ou de outros edulcorantes; a pasta de cacau é por vezes substituída por uma mistura de cacau em pó com óleos vegetais. Junta- se ao chocolate geralmente manteiga de cacau e, às vezes, leite, café, avelãs, amêndoas, casca de laranja, etc. O chocolate e seus artigos apresentam-se em blocos, plaquetas, tabletes, barras, paus, pastilhas, grânulos, pó ou, ainda, recheados de creme, fruta, licores, etc. Esta posição compreende ainda os produtos de confeitaria que contenham cacau em
+O chocolate é um produto alimentício composto essencialmente de pasta de cacau, a maior parte das vezes aromatizada, e de açúcar ou de outros edulcorantes; a pasta de cacau é por vezes substituída por uma mistura de cacau em pó com óleos vegetais. Junta-se ao chocolate geralmente manteiga de cacau e, às vezes, leite, café, avelãs, amêndoas, casca de laranja, etc. O chocolate e seus artigos apresentam-se em blocos, plaquetas, tabletes, barras, paus, pastilhas, grânulos, pó ou, ainda, recheados de creme, fruta, licores, etc. Esta posição compreende ainda os produtos de confeitaria que contenham cacau em
 
 qualquer proporção, o nogado de chocolate, o cacau em pó adicionado de açúcar ou de outros edulcorantes, os chocolates em pó adicionados de leite em pó, os produtos pastosos à base de cacau ou de chocolate e de leite concentrado e, de um modo geral, todas as preparações alimentícias que contenham cacau, exceto as excluídas nas Considerações Gerais do presente Capítulo. (...)
 

@@ -18,35 +18,35 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002620
 
-Estabelece criterios aplicaveis as ope- racoes de captacao de recursos externos com estabelecimento de vinculo a expor- tacoes.
+Estabelece criterios aplicaveis as operacoes de captacao de recursos externos com estabelecimento de vinculo a expor- tacoes.
 
-Tendo em vista as disposicoes da Resolucao n. 1.834, de 26.06.91, e da Circular n. 1.979, de 27.06.91, alterada pela Cir- cular n. 2.538, de 24.01.95, levamos ao conhecimento dos interessados que:
+Tendo em vista as disposicoes da Resolucao n. 1.834, de 26.06.91, e da Circular n. 1.979, de 27.06.91, alterada pela Circular n. 2.538, de 24.01.95, levamos ao conhecimento dos interessados que:
 
-I - a captacao de recursos externos, mediante a contratacao de operacoes de medio e longo prazos vinculadas a expor- tacoes, depende de autorizacao da Divisao ou Nucleo com atribuicao na area do Departamento de Capitais Estrangeiros (FIRCE), na Delegacia Regional do Banco Central do Brasil, de acordo com o zoneamento geo- grafico em vigor;
+I - a captacao de recursos externos, mediante a contratacao de operacoes de medio e longo prazos vinculadas a expor- tacoes, depende de autorizacao da Divisao ou Nucleo com atribuicao na area do Departamento de Capitais Estrangeiros (FIRCE), na Delegacia Regional do Banco Central do Brasil, de acordo com o zoneamento geografico em vigor;
 
 II - as operacoes de captacao de que se trata sao qualificadas, para fins de autorizacao e registro, como de emprestimo externo ou de financiamento de importacao, conforme o caso;
 
-III - na hipotese da ocorrencia de outras modalidades de operacao que nao possam ser qualificadas consoante previsto no in- ciso anterior, o respectivo exame e qualificacao sera efetuado caso a caso, observadas, em linhas gerais, as disposicoes desta Carta-Circu- lar;
+III - na hipotese da ocorrencia de outras modalidades de operacao que nao possam ser qualificadas consoante previsto no inciso anterior, o respectivo exame e qualificacao sera efetuado caso a caso, observadas, em linhas gerais, as disposicoes desta Carta-Circu- lar;
 
-IV - os pedidos de autorizacao devem ser apresentados ao componente mencionado no inciso I, na forma do modelo que consti- tui o Anexo desta Carta-Circular, acompanhados de:
+IV - os pedidos de autorizacao devem ser apresentados ao componente mencionado no inciso I, na forma do modelo que constitui o Anexo desta Carta-Circular, acompanhados de:
 
-a) manifestacao formal do(s) agente(s)/cre- dor(es), confirmando a estrutura e as condicoes financeiras e de pra- zo da operacao, bem como comprometendo-se a:
+a) manifestacao formal do(s) agente(s)/cre- dor(es), confirmando a estrutura e as condicoes financeiras e de prazo da operacao, bem como comprometendo-se a:
 
-1. fornecer ao componente da Delegacia Regional que concedeu a autorizacao, por ocasiao do pedido de que trata o inciso VII desta Carta-Circular, caso esta informacao ainda nao esteja dis- ponivel, o nome da instituicao financeira de primeira linha junto a qual sera aberta a conta-deposito remunerada referida no Artigo 4. da Circular n. 1.979, bem como o numero/codigo e o titular da conta;
+1. fornecer ao componente da Delegacia Regional que concedeu a autorizacao, por ocasiao do pedido de que trata o inciso VII desta Carta-Circular, caso esta informacao ainda nao esteja disponivel, o nome da instituicao financeira de primeira linha junto a qual sera aberta a conta-deposito remunerada referida no Artigo 4. da Circular n. 1.979, bem como o numero/codigo e o titular da conta;
 
-2. enviar ao componente da Delegacia Regional que concedeu a autorizacao, semestralmente, extratos analiticos da conta- deposito remunerada a que alude a alinea anterior, bem como, anual- mente, relatorio de auditoria elaborado por empresa especializada acerca da movimentacao e situacao dessa conta;
+2. enviar ao componente da Delegacia Regional que concedeu a autorizacao, semestralmente, extratos analiticos da conta- deposito remunerada a que alude a alinea anterior, bem como, anualmente, relatorio de auditoria elaborado por empresa especializada acerca da movimentacao e situacao dessa conta;
 
-b) declaracao, firmada pelo(s) agente(s), de nao in- cidencia de quaisquer outros encargos, em moeda nacional ou estran- geira, na forma prevista na Carta-Circular n. 1.443, de 16.07.86;
+b) declaracao, firmada pelo(s) agente(s), de nao incidencia de quaisquer outros encargos, em moeda nacional ou estrangeira, na forma prevista na Carta-Circular n. 1.443, de 16.07.86;
 
 c) termo de compromisso firmado pela tomadora dos recursos no sentido de que:
 
-1. a conta-deposito referida no Artigo 4. da Cir- cular n. 1.979 sera movimentada exclusivamente para deposito e apli- cacao dos valores das exportacoes vinculadas, bem como para libera- coes destinadas ao cumprimento das obrigacoes relativas a operacao de captacao e ingressos de saldos no Pais, dentro dos limites autoriza- dos;
+1. a conta-deposito referida no Artigo 4. da Circular n. 1.979 sera movimentada exclusivamente para deposito e aplicacao dos valores das exportacoes vinculadas, bem como para libera- coes destinadas ao cumprimento das obrigacoes relativas a operacao de captacao e ingressos de saldos no Pais, dentro dos limites autorizados;
 
 2. a totalidade dos rendimentos obtidos na conta-de- posito sera objeto de ingresso no Pais imediatamente apos o pagamento das obrigacoes da operacao de captacao, a cada periodo de referencia desta;
 
 3. providenciara, na hipotese de perdas decorrentes de ma aplicacao ou ma utilizacao dos recursos da conta-deposito, a devida compensacao cambial junto ao Banco Central do Brasil, na forma que vier a ser por este definida;
 
-d) adicionalmente, caso o exportador nao seja a pro- pria tomadora dos recursos:
+d) adicionalmente, caso o exportador nao seja a propria tomadora dos recursos:
 
 1. manifestacao de concordancia do exportador com a vinculacao de suas exportacoes a operacao de captacao, indicando os produtos cujas exportacoes serao vinculadas e o valor medio mensal das mesmas nos ultimos 12 (doze) meses;
 
@@ -54,11 +54,11 @@ d) adicionalmente, caso o exportador nao seja a pro- pria tomadora dos recursos:
 
 V - na descricao das operacoes devem ser indicadas as condicoes aplicaveis na hipotese de inadimplemento (item I.14 do Anexo), relativamente aos compromissos da tomadora, do exportador e do importador estrangeiro;
 
-VI - entende-se por ma aplicacao dos recursos, para os efeitos do contido no inciso IV-c-3, a aplicacao feita em desacor- do com a respectiva informacao fornecida ao componente regional com atribuicao na area do FIRCE (item I.12 do Anexo), observado que o pa- rametro para apuracao de valores destinados a compensacao cambial junto ao Banco Central do Brasil sera, em qualquer hipotese, a taxa de juros aprovada para a correspondente operacao de captacao ou aque- la gerada pela conta-deposito no mesmo periodo, a que for maior;
+VI - entende-se por ma aplicacao dos recursos, para os efeitos do contido no inciso IV-c-3, a aplicacao feita em desacordo com a respectiva informacao fornecida ao componente regional com atribuicao na area do FIRCE (item I.12 do Anexo), observado que o pa- rametro para apuracao de valores destinados a compensacao cambial junto ao Banco Central do Brasil sera, em qualquer hipotese, a taxa de juros aprovada para a correspondente operacao de captacao ou aquela gerada pela conta-deposito no mesmo periodo, a que for maior;
 
-VII - apos a autorizacao a que se refere o inciso I, a tomadora dos recursos deve providenciar, no componente que a conce- deu, no prazo de 90 (noventa) dias:
+VII - apos a autorizacao a que se refere o inciso I, a tomadora dos recursos deve providenciar, no componente que a concedeu, no prazo de 90 (noventa) dias:
 
-a) pedido de autorizacao previa, nos termos do Comu- nicado FIRCE n. 10, de 12.09.69, para o ingresso das divisas, nos ca- sos de captacao sob a modalidade de emprestimo externo; ou
+a) pedido de autorizacao previa, nos termos do Comunicado FIRCE n. 10, de 12.09.69, para o ingresso das divisas, nos casos de captacao sob a modalidade de emprestimo externo; ou
 
 b) pedido de emissao de Certificado de Autorizacao ou de Registro, nos casos de captacao sob a modalidade de financiamento de importacao, com base no disposto no Comunicado FIRCE n. 25, de 02.12.75, e na Carta-Circular n. 2.173, de 31.05.91;
 
@@ -68,17 +68,17 @@ a) nos casos de emprestimo externo: apos o ingresso das respectivas divisas;
 
 b) nos casos de financiamento de importacao:
 
-1. apos o desembolso ou o embarque dos bens no exte- rior, conforme os termos do respectivo Certificado de Autorizacao (financiamento de prazo superior a 720 dias);
+1. apos o desembolso ou o embarque dos bens no exterior, conforme os termos do respectivo Certificado de Autorizacao (financiamento de prazo superior a 720 dias);
 
 2. apos a emissao do correspondente Certificado de Registro pela Divisao ou Nucleo Regional com atribucao na area doFIR- CE (financiamento com prazo entre 360 e 720 dias);
 
-IX - o saldo do principal da conta-deposito no exte- rior nao devera exceder em mais de 50% (cinquenta por cento) o mon- tante dos compromissos financeiros da operacao de captacao em cada periodo de referencia desta;
+IX - o saldo do principal da conta-deposito no exterior nao devera exceder em mais de 50% (cinquenta por cento) o montante dos compromissos financeiros da operacao de captacao em cada periodo de referencia desta;
 
-X - em situacoes especificas de descumprimento de compromissos por parte da tomadora e/ou do exportador, ou em funcao de caracteristicas peculiares de cada operacao, podem ser admitidos, a criterio do FIRCE, excedentes de depositos em nivel superior ao in- dicado no inciso anterior;
+X - em situacoes especificas de descumprimento de compromissos por parte da tomadora e/ou do exportador, ou em funcao de caracteristicas peculiares de cada operacao, podem ser admitidos, a criterio do FIRCE, excedentes de depositos em nivel superior ao indicado no inciso anterior;
 
-XI - as operacoes de captacao de que se trata somente podem ser realizadas com a utilizacao de recursos novos ("fresh funds"), nao vinculados, direta ou indiretamente, ao Plano Brasileiro de Financiamento ou ao Clube de Paris, nao se enquadrando, portanto, em futuros acordos para renegociacao ou reestruturacao da divida ex- terna brasileira, conforme disposto na Circular n. 1.901, de 26.02.91.
+XI - as operacoes de captacao de que se trata somente podem ser realizadas com a utilizacao de recursos novos ("fresh funds"), nao vinculados, direta ou indiretamente, ao Plano Brasileiro de Financiamento ou ao Clube de Paris, nao se enquadrando, portanto, em futuros acordos para renegociacao ou reestruturacao da divida externa brasileira, conforme disposto na Circular n. 1.901, de 26.02.91.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 3. Fica revogada a Carta-Circular n. 2.185, de 15.07.91.
 
@@ -92,7 +92,7 @@ ANEXO A CARTA-CIRCULAR N. 2.620, de 14.02.96
 
 Ao BANCO CENTRAL DO BRASIL Delegacia Regional em
 
-Para os fins previstos no inciso IV da Carta-Circular n. 2.620, de 14.02.96, informamos a seguir as caracteristicas da ope- racao de captacao externa, com estabelecimento de vinculo a exporta- coes, que pretendemos contratar:
+Para os fins previstos no inciso IV da Carta-Circular n. 2.620, de 14.02.96, informamos a seguir as caracteristicas da operacao de captacao externa, com estabelecimento de vinculo a exporta- coes, que pretendemos contratar:
 
 I - DAS CONDICOES GERAIS:
 
@@ -120,7 +120,7 @@ b) dos juros:
 
 c) dos outros encargos:
 
-10 - PRODUTOS E FLUXOS DAS EXPORTACOES A SEREM VINCULADAS A OPERA- CAO DE CAPTACAO:
+10 - PRODUTOS E FLUXOS DAS EXPORTACOES A SEREM VINCULADAS A OPERACAO DE CAPTACAO:
 
 a) produtos:
 
@@ -154,10 +154,10 @@ c) pelo importador externo:
 
 II - DA ESTRUTURA E FUNCIONAMENTO DA OPERACAO: (descrever os passos da operacao, incluindo diagramas esquematico e de fluxo)
 
-2. Finalmente, declaramos, para os fins previstos na Car- ta-Circular n. 1.443, de 16.07.86, que na operacao em tela nao havera a incidencia de quaisquer outros encargos, em moeda nacional ou es- trangeira, alem daqueles aqui indicados.
+2. Finalmente, declaramos, para os fins previstos na Carta-Circular n. 1.443, de 16.07.86, que na operacao em tela nao havera a incidencia de quaisquer outros encargos, em moeda nacional ou estrangeira, alem daqueles aqui indicados.
 
 (local e data)
 
 (nome e cargo/funcao na empresa)
 
-Observacao: O pedido devera ser apresentado em papel timbrado da to- madora dos recursos.
+Observacao: O pedido devera ser apresentado em papel timbrado da tomadora dos recursos.

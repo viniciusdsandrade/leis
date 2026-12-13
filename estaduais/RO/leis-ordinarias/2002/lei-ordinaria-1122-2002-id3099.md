@@ -113,7 +113,7 @@ VI - exercer as demais atribuições constantes desta Lei, ou dela decorrentes.
 
 #### CAPÍTULO II DA RETENÇÃO DE VALORES SOBRE A COMERCIALIZAÇÃO DE GASOLINA E ÓLEO DIESEL NO ESTADO
 
-**Art. 8o** As empresas que atuam como contribuintes substitutos na retenção e no pagamento do Im posto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Trans porte Interestadual e Intermunicipal e de Comunicação - ICMS devido ao Estado, relativamente aos pro dutos combustíveis derivados de petróleo, devem recolher um centavo de real para cada litro de óleo die- sel e dois centavos de real para cada litro de gasolina comercializados no Estado.
+**Art. 8o** As empresas que atuam como contribuintes substitutos na retenção e no pagamento do Im posto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Trans porte Interestadual e Intermunicipal e de Comunicação - ICMS devido ao Estado, relativamente aos pro dutos combustíveis derivados de petróleo, devem recolher um centavo de real para cada litro de óleo diesel e dois centavos de real para cada litro de gasolina comercializados no Estado.
 
 **Parágrafo único.** Os valores recolhidos devem ser depositados diretamente na conta corrente do FUNDESRO.
 

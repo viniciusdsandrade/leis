@@ -47,7 +47,7 @@ c) os diretores das escolas para garantirem que a filtragem adequada da internet
 
 V – a promoção da Cidadania Digital entre os estudantes, incentivando os pais a ensinar seus filhos a usar a internet com segurança;
 
-VI – o uso responsável da internet relacionados a temas cotidianos do universo on- line, como bate-papo, jogos, superexposição nas redes, golpes na internet e o vazamento de informações;
+VI – o uso responsável da internet relacionados a temas cotidianos do universo online, como bate-papo, jogos, superexposição nas redes, golpes na internet e o vazamento de informações;
 
 VII – a discussão de temas como os crimes de internet, informações falsas, privacidade e o risco de postar fotos íntimas;
 

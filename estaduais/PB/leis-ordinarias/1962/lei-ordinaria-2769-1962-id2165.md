@@ -21,9 +21,9 @@ LEI N.° 2,769 janeiro , de 17 de de 19 62 Eleva a pensão de D¡Mer cês Saldan
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a elevar para ( 5.000,00 (cinco mil cruzeiros) a pensão anteri- ormente concedida a D. Mercês Saldanha de Araújo, viúva do ex- Juiz de Direito, José Saldanha de Araújo.
+**Art. 19** - Fica o Govêrno do Estado autorizado a elevar para ( 5.000,00 (cinco mil cruzeiros) a pensão anteriormente concedida a D. Mercês Saldanha de Araújo, viúva do ex- Juiz de Direito, José Saldanha de Araújo.
 
-**Art. 22** - Fica também, o Poder Executivo, autori zado a abrir através da Secretaria das Finanças, o crédito es- pecial necessário a atender às despesas decorrentes da presen- te Lei.
+**Art. 22** - Fica também, o Poder Executivo, autori zado a abrir através da Secretaria das Finanças, o crédito especial necessário a atender às despesas decorrentes da presente Lei.
 
 **Art. 3º** - Esta lei, entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa 17 de Janeiro de 1962; 73ª da Proclamação da República
 

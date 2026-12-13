@@ -17,7 +17,7 @@ a'\* GOVÊRNO DA PARAÍBA
 
 LEI N.0 5. 521 , de 26 de dezembro de 1991
 
-Reconhece de Utilidade Pública a Asso- ciação de Assistência aos Fissurados da Paraíba - AFIF - e dá outras provi- dências.
+Reconhece de Utilidade Pública a Associação de Assistência aos Fissurados da Paraíba - AFIF - e dá outras providências.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei :
 
@@ -25,7 +25,7 @@ Art. lQ - Fica reconhecida de Utilidade Pública a Associação de Assistência 
 
 Art. 2Q - Revogam-se as disposições em contrário.
 
-Art. JQ - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. JQ - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes soa, 26 de dezembro de 1991; 103Q da Proclamação da República.
 

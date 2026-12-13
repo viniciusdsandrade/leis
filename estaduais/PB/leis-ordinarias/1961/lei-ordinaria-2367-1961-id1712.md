@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1961. de Setembro
 
-LEI N° 2.367 de 23 Autoriza o Govêrno do Estado a conceder uma pensão mensal de c# ... 2.500,00 aos filhos menores do ex-fun cionário publico Manoel de Sousa Ga- ma.
+LEI N° 2.367 de 23 Autoriza o Govêrno do Estado a conceder uma pensão mensal de c# ... 2.500,00 aos filhos menores do ex-fun cionário publico Manoel de Sousa Gama.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 

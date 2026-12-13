@@ -29,8 +29,8 @@ II - de @$ 6.000,00, destinadas ao "Colégio I- maculada Conceição" e à "Esco
 
 **Art. 29** - Ficam elevadas as atuais subvenções conferidas ao "Orfanato S. José", da cidade de Princeza I- sabel; "Ginásio da Escola Normal Regional Nossa Senhora do Rosário", da cidade de Alagoa Frande; "Escola Normal Ru - ral S. José", da cidade de Sousa; "'Instituto S. Jose" e
 
-Publicado no dia 11 de agosto de 1948, no DIÁRIO OFI- CIAL DO ESTADO secretaria de coreno, p ASOStO 0819 40 SECKETARIO
+Publicado no dia 11 de agosto de 1948, no DIÁRIO OFICIAL DO ESTADO secretaria de coreno, p ASOStO 0819 40 SECKETARIO
 
 "Asilo de Mendicidade Carneiro da Cunha", da cidade de João Pessoa, e Ginásio da Escola Normal Sagrado Cora - ção de Jesus", da cidade de Bananeiras, para ₩ 16.000,00, @$ 18.000,00, 0$ 12.000,00, @$ 36.000,00 , @$ 40.000,00 e @ 18.000,00, respectivamente.
 
-Art. 3ª - Esta lei entrará em vigor a par- tir de 1ª de Janeiro de 1948, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraí ba en João Pessoa, 7 de Agôsto de 1948; 60º da Proclama - ção da República. -CCT-
+Art. 3ª - Esta lei entrará em vigor a partir de 1ª de Janeiro de 1948, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraí ba en João Pessoa, 7 de Agôsto de 1948; 60º da Proclama - ção da República. -CCT-

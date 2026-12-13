@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/7442"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7442/7442_texto_integral.pdf"
 sha256_fonte: "8b1a2a670831eb31bf199ecd944b9465c5d855fe583739a7ead0da7a885a8447"
-sha256_texto: "cb64b8a17abe5f80f20c176a2af23fa936cca46e7315ce7b04718478718f4def"
+sha256_texto: "b971387345b71ad7cc4e8f00a28af4e5cfb39dea2f6a13ff7e69474c247840e6"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Carlos Francisco Signorelli, seu Presidente, p
 
 **Art. 1º** - Fica a Mesa Diretora autorizada a contratar advogado ou escritório de advocacia de notória especialização para defesa de presidente da Câmara Municipal de Campinas em processos judiciais ou extra-judiciais, de supostas infrações político-administrativas ou outras cometidas em função de atos e ações praticados em decorrência do exercício e atribuições do cargo.
 
-**Parágrafo único** – A autorização para contratação estende-se, também, para defesa de ex- presidente da Câmara Municipal.
+**Parágrafo único** – A autorização para contratação estende-se, também, para defesa de ex-presidente da Câmara Municipal.
 
 **Art. 2º** - Os contratos serão celebrados em observância às disposições relativas à lei de licitação pública.
 

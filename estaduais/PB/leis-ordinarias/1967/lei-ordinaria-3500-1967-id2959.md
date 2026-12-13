@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e
 
 **Art. 1o** - f e polor Iecutivo autorizado a conceder pensão a viúva de escovarador e ex-deputado que tenha falecico ou venha a falecer no exercício do pandato.
 
-parágrafo único - a pensão sorente será concedida a viúva, que comprove não ter mios con me prover sua subsistência, e não excederá valor corresponiente à metado dos subsídios fixos. ut. 20 - fe despesas decorrentes do artigo anterior cor- rerão por conta das cotações orcamentárias nomais. Irt. 30 - A presente tei será reculamentada por decreto do Crofe do rocutivo no prazo de trinta (30) dias.
+parágrafo único - a pensão sorente será concedida a viúva, que comprove não ter mios con me prover sua subsistência, e não excederá valor corresponiente à metado dos subsídios fixos. ut. 20 - fe despesas decorrentes do artigo anterior correrão por conta das cotações orcamentárias nomais. Irt. 30 - A presente tei será reculamentada por decreto do Crofe do rocutivo no prazo de trinta (30) dias.
 
 **Art. 40** - Esta Tei citrará ei viçor na data de sua pili- cação, revogadas as disposições en contrario. palácio do covêrno do istaro dalbaraía, em João Passa, de noveiro de 1967; 700 da Proclavação da Ippílica.
 

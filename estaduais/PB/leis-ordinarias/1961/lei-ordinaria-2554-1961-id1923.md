@@ -35,7 +35,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 62** - O resultado do concurso, bem como, a entrega dos prêmios deverá ser proclamado no dia 10 de setembro, como parte integrante das comemorações do dia do jornalista.
 
-**Art. 7º** - Ao jornalista premiado com o melhor trabalho será conferido um distintivo com os seguintes dizeres: "HONRA AO MERITO - PREMIO JORNALISTICO ASSIS CHATEAUBRIANDẠỊ Parágrafo Unico - O distintivo de que trata ês- te artigo, deverá conter a efigie do homenageado, ficando o Go- vêrno Estadual de determinar na regulamentação desta lei, sua forma e dimensões.
+**Art. 7º** - Ao jornalista premiado com o melhor trabalho será conferido um distintivo com os seguintes dizeres: "HONRA AO MERITO - PREMIO JORNALISTICO ASSIS CHATEAUBRIANDẠỊ Parágrafo Unico - O distintivo de que trata êste artigo, deverá conter a efigie do homenageado, ficando o Govêrno Estadual de determinar na regulamentação desta lei, sua forma e dimensões.
 
 **Art. 8º** - Dos orçamentos do Estado, a partir de 1961, deverá constar a verba necessária para o atendimento do disposto nesta Lei.
 

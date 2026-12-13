@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.urupa.ro.leg.br/norma/41"
 fonte_texto: "https://sapl.urupa.ro.leg.br/media/sapl/public/normajuridica/1993/41/lei_organica_municipio_urupa.pdf"
 sha256_fonte: "8eefc4b3799464420001fd98e4710f301484050f54b2f3b7bc1d22fa3139a87f"
-sha256_texto: "b7127bcd7221f70e8913d1af2de80311c1fe2fb79996239c379e0eeee5b94b06"
+sha256_texto: "1ae3350d51e9ea5230622fdddd59c1f3fb922cbe21ec04259f8e6fcfd35aaa21"
 baixado_em: "2026-10-16"
 ---
 
@@ -29,9 +29,9 @@ Lei Orgânica do Município de Urupá
 
 ### TÍTULO III – DO GOVERNO MUNICIPAL
 
- CAPÍTULO I – DOS PODERES MUNICIPAIS ................................................. 03
+• CAPÍTULO I – DOS PODERES MUNICIPAIS ................................................. 03
 
- CAPÍTULO II – DO PODER LEGISLATIVO
+• CAPÍTULO II – DO PODER LEGISLATIVO
 
 ##### SEÇÃO I – DA CÂMARA MUNICIPAL ............................................................ 04
 
@@ -61,7 +61,7 @@ Lei Orgânica do Município de Urupá
 
 ##### SEÇÃO IX – DAS LEIS ....................................................................................... 16
 
- CAPÍTULO III – DO PODER EXECUTIVO
+• CAPÍTULO III – DO PODER EXECUTIVO
 
 ##### SEÇÃO I – DO PREFEITO E VICE – PREFEITO ............................................. 19
 
@@ -73,15 +73,15 @@ Lei Orgânica do Município de Urupá
 
 ### TÍTULO IV – DA ADMINISTRAÇÃO MUNICIPAL
 
- CAPÍTULO I – DISPOSIÇÕES GERAIS ........................................................... 24
+• CAPÍTULO I – DISPOSIÇÕES GERAIS ........................................................... 24
 
- CAPÍTULO II – DOS ATOS MUNICIPAIS ...................................................... 26
+• CAPÍTULO II – DOS ATOS MUNICIPAIS ...................................................... 26
 
- CAPÍTULO III – DOS ATRIBUTOS MUNICIPAIS ......................................... 28
+• CAPÍTULO III – DOS ATRIBUTOS MUNICIPAIS ......................................... 28
 
- CAPÍTULO IV – DOS PREÇOS PÚBLICOS .................................................... 29
+• CAPÍTULO IV – DOS PREÇOS PÚBLICOS .................................................... 29
 
- CAPÍTULO V – DOS ORÇAMENTOS
+• CAPÍTULO V – DOS ORÇAMENTOS
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 29
 
@@ -101,19 +101,19 @@ Lei Orgânica do Município de Urupá
 
 ##### SEÇÃO VIII – DO CONTROLE INTERNO INTEGRADO .............................. 36
 
- CAPÍTULO VI – DA ADMINISTRAÇÃO DOS BENS PATRIMONIAIS ....... 37
+• CAPÍTULO VI – DA ADMINISTRAÇÃO DOS BENS PATRIMONIAIS ....... 37
 
- CAPÍTULO VII – DOS DISTRITOS
+• CAPÍTULO VII – DOS DISTRITOS
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 39
 
- CAPÍTULO VIII – DO PLANEJAMENTO MUNICIPAL
+• CAPÍTULO VIII – DO PLANEJAMENTO MUNICIPAL
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 39
 
 ##### SEÇÃO II – DA COOPERAÇÃO DAS ASSOCIAÇÕES NO PLANEJAMENTO MUNICIPAL ......................................................................... 41
 
- CAPÍTULO IX – DAS POLÍTICAS MUNICIPAIS
+• CAPÍTULO IX – DAS POLÍTICAS MUNICIPAIS
 
 ##### SEÇÃO I – DA POLÍTICA DA SAÚDE ............................................................................ 41
 
@@ -129,7 +129,7 @@ Lei Orgânica do Município de Urupá
 
 ##### SEÇÃO VII – DA POLÍTICA DE DESENVOLVIMENTO AGROPECUÁRIO ............. 53
 
- CAPÍTULO X – DOS CONSELHOS
+• CAPÍTULO X – DOS CONSELHOS
 
 ##### SEÇÃO I – DISPOSIÇÕES GERAIS .................................................................. 55
 
@@ -551,7 +551,7 @@ Lei Orgânica do Município de Urupá 15 – 60
 
 **§ 2º** - Ocorrendo vaga e não havendo suplente, o Presidente da Câmara comunicará em quarenta e oito horas ao Tribunal de Regional Eleitoral.
 
-**§ 3º** - Enquanto não for preenchida a vaga, calcular- se-á o QUORUM em função dos vereadores remanescentes.
+**§ 3º** - Enquanto não for preenchida a vaga, calcular-se-á o QUORUM em função dos vereadores remanescentes.
 
 ##### SEÇÃO VIII DO PROCESSO LEGISLATIVO
 
@@ -665,7 +665,7 @@ Lei Orgânica do Município de Urupá 19 – 60
 
 PARÁGRAFO ÚNICO – As medidas provisórias perderão seu efeito desde sua edição, se não forem convertidas em lei no prazo de trinta dias, a contar de sua publicação, devendo a Câmara Municipal disciplinar às relações delas decorrentes.
 
-**Art. 43º** - As resoluções e decretos legislativos far- se-ão na forma do Regime Interno.
+**Art. 43º** - As resoluções e decretos legislativos far-se-ão na forma do Regime Interno.
 
 #### CAPÍTULO III DO PODER EXECUTIVO
 
@@ -683,7 +683,7 @@ PARÁGRAFO ÚNICO – As medidas provisórias perderão seu efeito desde sua edi
 
 Lei Orgânica do Município de Urupá 20 – 60
 
-**§ 4º** - Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal do candidato, convocar- se-á dentre dos remanescentes, o de maior votação.
+**§ 4º** - Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal do candidato, convocar-se-á dentre dos remanescentes, o de maior votação.
 
 **§ 5º** - Se, na hipótese dos parágrafos anteriores, permanecer, em segundo lugar, mais de um candidato com a mesma votação, qualificar-se-á o mais idoso.
 
@@ -1581,7 +1581,7 @@ far-se-á, na forma da lei, dentro de condições que assegurem a preservação 
 
 ##### SEÇÃO VII DA POLÍTICA DE DESENVOLVIMENTO AGROPECUÁRIO
 
-**Art. 153º** - A política de desenvolvimento agropecuário será planejada e executada seguindo o zoneamento sócio- econômico e ecológico do Estado, com a participação direta do setor produtivo.
+**Art. 153º** - A política de desenvolvimento agropecuário será planejada e executada seguindo o zoneamento sócio-econômico e ecológico do Estado, com a participação direta do setor produtivo.
 
 PARÁGRAFO ÚNICO – Considera-se setor produtivo, para os fins deste artigo, os parceiros, empresários e empregados rurais e instituições públicas e particulares ligadas às questões técnicas, sociais e econômicas do setor primário, bem como entidades associativas do meio rural.
 
@@ -1593,7 +1593,7 @@ I. fortalecimento econômico e social;
 
 II. estabilidade econômica e social;
 
-III. extinção gradual das diferenças sócio- econômicas entre as populações urbanas e rural.
+III. extinção gradual das diferenças sócio-econômicas entre as populações urbanas e rural.
 
 **Art. 155º** - Serão elaborados os planos anuais e plurianuais sobre o desenvolvimento agropecuário considerando:
 

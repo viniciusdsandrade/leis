@@ -18,11 +18,11 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 8, de 31 de agosto de 1993 Publicada no DOU no 250, de 31 de dezembro de 1993, Seção 1, páginas 21536-21541
 
-Correlações: · Complementa a Resolução CONAMA nº 18/86 estabelecendo limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacio- nais e importados. · Altera a Resolução CONAMA no 1/93 (altera o art. 1o e tabela 1) · Alterada pela Resolução CONAMA no 27/94 (alterados os artigos 8o § 1o e art. 17) · Alterada pela Resolução CONAMA no 15/95 para os limites de emissão de poluentes para veículos leves de passageiros e leves comerciais novos, com motor de ciclo Diesel, nacionais e importados · Complementada pela Resolução CONAMA nº 16/95, estabelecendo a homologação e certificação dos motores novos do ciclo Diesel para aplicações em veículos leves ou pesados, quanto ao índice de fumaça (opacidade) em aceleração livre. · Ratificado o art. 20 pela Resolução CONAMA no 17/95, excetuada a exigência esta- belecida para a data de 1º de janeiro de 1996. · Complementada pela Resolução CONAMA no 226/97 estabelecendo limites máximos para emissão de fuligem à plena carga e alterada para veículos ou motores, nacionais e importados, produzidos para atender a fase IV (EURO II) · Alterada pela Resolução CONAMA n° 241/98, passando os prazos para o cumpri- mento das exigências relativas ao PROCONVE a serem os mesmos para veículos importados e nacionais
+Correlações: · Complementa a Resolução CONAMA nº 18/86 estabelecendo limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados. · Altera a Resolução CONAMA no 1/93 (altera o art. 1o e tabela 1) · Alterada pela Resolução CONAMA no 27/94 (alterados os artigos 8o § 1o e art. 17) · Alterada pela Resolução CONAMA no 15/95 para os limites de emissão de poluentes para veículos leves de passageiros e leves comerciais novos, com motor de ciclo Diesel, nacionais e importados · Complementada pela Resolução CONAMA nº 16/95, estabelecendo a homologação e certificação dos motores novos do ciclo Diesel para aplicações em veículos leves ou pesados, quanto ao índice de fumaça (opacidade) em aceleração livre. · Ratificado o art. 20 pela Resolução CONAMA no 17/95, excetuada a exigência estabelecida para a data de 1º de janeiro de 1996. · Complementada pela Resolução CONAMA no 226/97 estabelecendo limites máximos para emissão de fuligem à plena carga e alterada para veículos ou motores, nacionais e importados, produzidos para atender a fase IV (EURO II) · Alterada pela Resolução CONAMA n° 241/98, passando os prazos para o cumprimento das exigências relativas ao PROCONVE a serem os mesmos para veículos importados e nacionais
 
 Controle da Poluição Sonora e do Ar · Revoga as Resoluções CONAMA nos 4/88 e 10/89
 
-Complementa a Resolução no 18/86, que institui, em caráter nacional, o Programa de Controle da Poluição do Ar por Veículos Automotores - PROCONVE, estabele- cendo limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados.
+Complementa a Resolução no 18/86, que institui, em caráter nacional, o Programa de Controle da Poluição do Ar por Veículos Automotores - PROCONVE, estabelecendo limites máximos de emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE -CONAMA, no uso das atribuições previstas na Lei n° 6.938, de 31 de agosto de 1981, alterada pelas Leis n° 7.804, de 18 de julho de 1989, e n° 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto n° 99.274, de 6 de junho de 1990, Considerando o disposto na Lei n° 8.490, de 19 de novembro de 199293, alterada pela Medida Provisória n° 350, de 14 de setembro de 1993, e no Regimento Interno aprovado pela Resolução CONAMA n° 25, de 3 de dezembro de 198694, Considerando que a emissão de monóxido de carbono, hidrocarbonetos, óxidos de nitrogênio, fumaça e material particulado, por veículos, contribuem para a contínua degradação da qualidade do ar; Considerando que já existem soluções técnicas, de uso comprovado, que permitem a melhoria do controle de emissão para veículos pesados; Considerando a necessidade de prazo para que a adequação tecnológica de motores novos às exigências de controle seja economicamente viável; Considerando que as características do combustível têm influência no nível de emissão e na durabilidade dos motores Diesel; Considerando a necessidade de prazo para a melhoria de qualidade do óleo Diesel; Considerando a necessidade de adequar a matriz de transportes e evitar que o uso disseminado de veículos leves do ciclo Diesel comprometa as metas do PROCONVE;
 
@@ -30,9 +30,9 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE -CONAMA, no uso das atribuições previstas
 
 Considerando a liberação das importações de motores e veículos automotores e a tendência brasileira para a harmonização tecnológica internacional; Considerando a necessidade de compatibilização dos cronograrnas de implantação dos limites de emissão dos gases de escapamento com os de ruído dos veículos pesados do ciclo Diesel, estabelecidos na Resolução CONAMA n° 1, de 11 de fevereiro de 1993; Considerando as disposições do Código de Proteção e Defesa do Consumidor Lei n° 8.078, de 11 de setembro de 1990, resolve:
 
-**Art. 1o** Em complemento à Resolução CONAMA n° 18, de 6 de maio de 1986, estabele- cer os Limites Máximos de Emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados, conforme Tabela 1.
+**Art. 1o** Em complemento à Resolução CONAMA n° 18, de 6 de maio de 1986, estabelecer os Limites Máximos de Emissão de poluentes para os motores destinados a veículos pesados novos, nacionais e importados, conforme Tabela 1.
 
-§ 1o Os motores e veículos para aplicações especiais que não possam ser utilizados para o transporte urbano e/ou rodoviário, bem como os movidos por combustíveis alternati- vos ao Diesel, à gasolina e ao álcool poderão ser dispensados parcial ou totalmente das exigências desta Resolução, a critério exclusivo do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis -IBAMA, de maneira a incentivar o desenvolvimento de opções de baixo potencial poluidor.
+§ 1o Os motores e veículos para aplicações especiais que não possam ser utilizados para o transporte urbano e/ou rodoviário, bem como os movidos por combustíveis alternativos ao Diesel, à gasolina e ao álcool poderão ser dispensados parcial ou totalmente das exigências desta Resolução, a critério exclusivo do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis -IBAMA, de maneira a incentivar o desenvolvimento de opções de baixo potencial poluidor.
 
 § 2o Não são abrangidos por esta Resolução os motores marítimos e industriais, bem como aqueles destinados a máquinas de terraplenagem e agrícolas definidas conforme as normas NBR-6142 e TB-66, respectivamente.
 
@@ -42,15 +42,15 @@ CO HC NOx Fumaça Partículas (g/kWh) (g/kWh) (g/kWh) (k) (1) (g/kWh) (1) Fase I
 
 (1) Aplicável somente para motores de ciclo Diesel (2) 0,7 g/kWh, para motores até 85 kW e 0,4 g/kWh para motores com mais de 85 kW.
 
-**Art. 2o** Os motores destinados a veículos pesados, fabricados e comercializados no Brasil, devem atender aos limites máximos de emissão definidos na Tabela 1, de acordo com os percentuais mínimos de produção e datas estabelecidos neste artigo, indepen- dentemente do tipo de combustível que utilizarem.
+**Art. 2o** Os motores destinados a veículos pesados, fabricados e comercializados no Brasil, devem atender aos limites máximos de emissão definidos na Tabela 1, de acordo com os percentuais mínimos de produção e datas estabelecidos neste artigo, independentemente do tipo de combustível que utilizarem.
 
-§ 1o A partir de 1º de março de 1994, a totalidade dos motores Diesel produzidos, referentes aos modelos escolhidos pelo seu fabricante como responsáveis por, pelo me- nos, 80% da sua produção, devem atender aos limites da Fase II, devendo os modelos remanescentes atender aos limites da Fase I, conforme Tabela 1.
+§ 1o A partir de 1º de março de 1994, a totalidade dos motores Diesel produzidos, referentes aos modelos escolhidos pelo seu fabricante como responsáveis por, pelo menos, 80% da sua produção, devem atender aos limites da Fase II, devendo os modelos remanescentes atender aos limites da Fase I, conforme Tabela 1.
 
 § 2o A partir de 1º de janeiro de 1996, a totalidade dos motores produzidos destinados a veículos pesados, referentes aos modelos escolhidos pelo seu fabricante como responsáveis por, pelo menos, 80% da sua produção, devem atender aos limites da Fase III, devendo os modelos remanescentes atender aos limites da Fase II, conforme Tabela 1.
 
 § 3o Os limites para a Fase IV, bem como as datas da sua implantação são prescritos nesta Resolução como metas e devem ser discutidos e confirmados pelo CONAMA até 31/12/1994.
 
-§ 4o A partir de 1º de janeiro de 2000, a totalidade dos motores produzidos desti- nados a veículos pesados, referentes aos modelos escolhidos pelo seu fabricante como responsáveis por, pelo menos, 80% da sua produção, devem atender aos limites da Fase IV, devendo os modelos remanescentes atender aos limites da Fase III, conforme Tabela I, respeitado o § 3o deste artigo.
+§ 4o A partir de 1º de janeiro de 2000, a totalidade dos motores produzidos destinados a veículos pesados, referentes aos modelos escolhidos pelo seu fabricante como responsáveis por, pelo menos, 80% da sua produção, devem atender aos limites da Fase IV, devendo os modelos remanescentes atender aos limites da Fase III, conforme Tabela I, respeitado o § 3o deste artigo.
 
 § 5o A partir de 1º de janeiro de 2002, todos os motores destinados a veículos pesa-
 
@@ -58,7 +58,7 @@ dos devem atender aos limites da Fase IV, conforme Tabela 1, respeitado o § 6o 
 
 § 6o Para os ônibus urbanos, as datas estabelecidas nos §§ 2o e 4o são antecipadas para 01/03/1994 e 01/01/1998, respectivamente, não se aplicando, entretanto, os limites estabelecidos para a emissão de partículas, prescritos para a Fase III, que entram em vigor em 01/01/1996.
 
-§ 7o As configurações de veículo/motor que atenderem antecipadamente a qualquer fase do programa, terão direito ao atestado do IBAMA para o pleito de tratamento pre- ferencial com relação a benefícios fiscais e linhas de crédito.
+§ 7o As configurações de veículo/motor que atenderem antecipadamente a qualquer fase do programa, terão direito ao atestado do IBAMA para o pleito de tratamento preferencial com relação a benefícios fiscais e linhas de crédito.
 
 § 8o Novos limites de emissão complementares aos estabelecidos na Tabela 1 devem ser discutidos e definidos com antecedência mínima de quatro anos à sua entrada em vigor.
 
@@ -66,7 +66,7 @@ dos devem atender aos limites da Fase IV, conforme Tabela 1, respeitado o § 6o 
 
 **Art. 3o** Todos os motores e veículos pesados, importados e destinados ao mercado brasileiro, devem atender aos limites de emissão definidos na Tabela 1, de acordo com o cronograma estabelecido neste artigo.
 
-§ 1o A partir de 1° de janeiro de 1994, a totalidade dos veículos deve atender aos li- mites da Fase III95.
+§ 1o A partir de 1° de janeiro de 1994, a totalidade dos veículos deve atender aos limites da Fase III95.
 
 § 2o A partir de 1º de janeiro de 1998, a totalidade dos veículos deve atender aos limites da Fase IV96, respeitado o § 3o do art. 2o desta Resolução.
 
@@ -82,21 +82,21 @@ Controle da Poluição Sonora e do Ar regime de operação do motor e garantida 
 
 § 2o Até o IBAMA adotar norma(s) brasileira(s) complementar(es) à NB- 1192 e específica(s) para a definição e especificação dos equipamentos de análise e método de ensaio para a medição da emissão de material particulado (MP), são aceitos ensaios de acordo com o anexo V, item 2, da Diretriz do Conselho das Comunidades Econômicas Européias, n° 91/542/CEE de 01/10/1991, que servirá de base para as referidas normas.
 
-**Art. 6o** O limite máximo do índice de fumaça (K) para qualquer veículo equipado com motor do ciclo Diesel refere-se à expressão K c. G 18 , onde G = V.n/t definida na Norma NBR-5478 -Método de Medição do Teor de Fuligem de Gás de Escapamento Emitido por Motor Diesel -Correlação de Unidades e Fórmula para Construção de Cur- va Limite, ressalvadas as situações em que o fluxo nominal de gás de escapamento “G” for menor ou igual a 42 litros por segundo ou “G” for maior ou igual a 200 l/s, quando a concentração “c” máxima admissível de fuligem deve ser calculada para os valores de “G” iguais a 42 l/s ou 200 l/s, respectivamente.
+**Art. 6o** O limite máximo do índice de fumaça (K) para qualquer veículo equipado com motor do ciclo Diesel refere-se à expressão K c. G 18 , onde G = V.n/t definida na Norma NBR-5478 -Método de Medição do Teor de Fuligem de Gás de Escapamento Emitido por Motor Diesel -Correlação de Unidades e Fórmula para Construção de Curva Limite, ressalvadas as situações em que o fluxo nominal de gás de escapamento “G” for menor ou igual a 42 litros por segundo ou “G” for maior ou igual a 200 l/s, quando a concentração “c” máxima admissível de fuligem deve ser calculada para os valores de “G” iguais a 42 l/s ou 200 l/s, respectivamente.
 
 95 Ver Resolução no 15, de 13 de dezembro de 1995 96 Ver Resoluções no 15, de 13 de dezembro de 1995 e nº 226, de 20 de agosto de 1997
 
-§ 1o As determinações da emissão do teor de fuligem devem ser realizadas em regime constante, através de Opacímetro ou Amostrador por Elemento Filtrante, conforme prescrito nas Normas Técnicas NBR-5484 - Motores Alternativos de Combustão Inter- na de Ignição por Compressão (Diesel) ou Ignição por Centelha (Otto) de Velocidade Angular Variável - Método de Ensaio; NBR-7027 -Gás de Escapamento Emitido por Motores Diesel - Determinação do Teor de Fuligem em Regime Constante - Método de Ensaio; NBR-7026 - Gás de Escapamento Emitido por Motor Diesel -Medição do Teor de Fuligem com Amostrador por Elemento Filtrante; e Projeto de Norma 05:017.02- 002, de mar/92 -Emprego do Opacímetro para Medição do Teor de Fuligem de Motor Diesel -Método de Absorção de Luz.
+§ 1o As determinações da emissão do teor de fuligem devem ser realizadas em regime constante, através de Opacímetro ou Amostrador por Elemento Filtrante, conforme prescrito nas Normas Técnicas NBR-5484 - Motores Alternativos de Combustão Interna de Ignição por Compressão (Diesel) ou Ignição por Centelha (Otto) de Velocidade Angular Variável - Método de Ensaio; NBR-7027 -Gás de Escapamento Emitido por Motores Diesel - Determinação do Teor de Fuligem em Regime Constante - Método de Ensaio; NBR-7026 - Gás de Escapamento Emitido por Motor Diesel -Medição do Teor de Fuligem com Amostrador por Elemento Filtrante; e Projeto de Norma 05:017.02- 002, de mar/92 -Emprego do Opacímetro para Medição do Teor de Fuligem de Motor Diesel -Método de Absorção de Luz.
 
 § 2o Nas medições de fumaça em altitudes acima de 350 m do nível do mar, os valores observados em Unidade Bosch devem ser diminuídos de 0,5 Unidade Bosch.
 
-§ 3o Os limites máximos de fumaça, calculados de acordo com este artigo, são apre- sentados nos anexos I e II para altitudes inferiores a 350 m, bem como para altitudes superiores, onde já está incluída a correção mencionada no § 2o.
+§ 3o Os limites máximos de fumaça, calculados de acordo com este artigo, são apresentados nos anexos I e II para altitudes inferiores a 350 m, bem como para altitudes superiores, onde já está incluída a correção mencionada no § 2o.
 
-**Art. 7o** O fabricante ou o(s) importador(es) de veículos equipados com motor do ciclo Diesel deve(m) apresentar ao IBAMA e ao órgão técnico credenciado, até 31/12/1993, os Relatórios de Valores Típicos de Fumaça em Aceleração Livre - RVTF, relacionando os va- lores obtidos com as respectivas altitudes de ensaio, de todas as configurações de motores produzidos em 1993 para comercialização em território nacional, conforme prescrito nos projetos de norma 05:017.02-002 (março/92) -Emprego do Opacímetro para Medição do Teor de Fuligem de Motor Diesel -Método de Absorção de Luz e Projeto de Norma 05:017.02-005 (julho/92) -Gás de Escapamento Emitido por Motor Diesel em Aceleração Livre -Determinação da Opacidade.
+**Art. 7o** O fabricante ou o(s) importador(es) de veículos equipados com motor do ciclo Diesel deve(m) apresentar ao IBAMA e ao órgão técnico credenciado, até 31/12/1993, os Relatórios de Valores Típicos de Fumaça em Aceleração Livre - RVTF, relacionando os valores obtidos com as respectivas altitudes de ensaio, de todas as configurações de motores produzidos em 1993 para comercialização em território nacional, conforme prescrito nos projetos de norma 05:017.02-002 (março/92) -Emprego do Opacímetro para Medição do Teor de Fuligem de Motor Diesel -Método de Absorção de Luz e Projeto de Norma 05:017.02-005 (julho/92) -Gás de Escapamento Emitido por Motor Diesel em Aceleração Livre -Determinação da Opacidade.
 
-**Art. 8o** A partir de 1° de março de 1994, todos os processos de homologação e certifi- cação dos motores do ciclo Diesel, para aplicações em veículos leves ou pesados, devem incluir o índice de fumaça em aceleração livre, medido com a metodologia especificada no art. 7o, como especificação do fabricante, para assegurar a correta regulagem do motor ao longo de seu uso.
+**Art. 8o** A partir de 1° de março de 1994, todos os processos de homologação e certificação dos motores do ciclo Diesel, para aplicações em veículos leves ou pesados, devem incluir o índice de fumaça em aceleração livre, medido com a metodologia especificada no art. 7o, como especificação do fabricante, para assegurar a correta regulagem do motor ao longo de seu uso.
 
-§ 1o O IBAMA deverá propor ao CONAMA, até junho/94, a regulamentação dos prazos, limites e fatores de correção de altitude para o índice de fumaça em aceleração livre para os motores novos. Os novos limites serão baseados nos valores típicos de 1993 e homolo- gações de 1994 e terão as metas de 0,83 m-1 (30 HSU) e 1,19 m-1 (40 HSU) para os motores naturalmente aspirados e turboalimentados, respectivamente. (prazo prorrogado até a 3ª Reunião Ordinária do CONAMA no ano de 1995, pela Resolução n° 27/94)
+§ 1o O IBAMA deverá propor ao CONAMA, até junho/94, a regulamentação dos prazos, limites e fatores de correção de altitude para o índice de fumaça em aceleração livre para os motores novos. Os novos limites serão baseados nos valores típicos de 1993 e homologações de 1994 e terão as metas de 0,83 m-1 (30 HSU) e 1,19 m-1 (40 HSU) para os motores naturalmente aspirados e turboalimentados, respectivamente. (prazo prorrogado até a 3ª Reunião Ordinária do CONAMA no ano de 1995, pela Resolução n° 27/94)
 
 § 2o A partir de 1° de março de 1994, a certificação de conformidade da produção tem, como limite do índice de fumaça em aceleração livre, o valor declarado no processo de homologação de protótipo para cada configuração de motor.
 
@@ -104,7 +104,7 @@ Controle da Poluição Sonora e do Ar regime de operação do motor e garantida 
 
 **Art. 10.** Os limites máximos de emissão estabelecidos devem ser garantidos, por escrito, pelo fabricante ou importador por 80.000 km para veículos leves e 160.000 km para veículos pesados, ou por cinco anos de uso, demonstrado através de ensaios que produzam resultados equivalentes em durabilidade, conforme procedimentos propostos pelo fabricante e aprovados previamente pelo IBAMA.
 
-§ 1o Até o estabelecimento oficial dos procedimentos de ensaio previstos neste arti- go, as garantias do fabricante poderão ser substituídas pela redução de 10% nos limites máximos de emissão estabelecidos, exceto para a emissão de monóxido de carbono em marcha lenta dos veículos equipados com motor do ciclo Otto.
+§ 1o Até o estabelecimento oficial dos procedimentos de ensaio previstos neste artigo, as garantias do fabricante poderão ser substituídas pela redução de 10% nos limites máximos de emissão estabelecidos, exceto para a emissão de monóxido de carbono em marcha lenta dos veículos equipados com motor do ciclo Otto.
 
 § 2o Para os efeitos deste artigo, os limites máximos de fumaça calculados com o fator de deterioração de 10% são apresentados no anexo II.
 
@@ -120,9 +120,9 @@ Controle da Poluição Sonora e do Ar regime de operação do motor e garantida 
 
 § 2o O IBAMA ou o órgão técnico por ele credenciado definirá as ações e coordenará um Grupo de Trabalho, envolvendo os fabricantes de motores, o DNC, a PETROBRÁS e
 
-Controle da Poluição Sonora e do Ar a CETESB para analisar, até 31/12/1994, a influência das novas especificações do óleo Diesel comercial sobre as emissões de poluentes dos motores, quando comparadas aos resultados obtidos com o combustível de referência, de forma a possibilitar a caracteri- zação da emissão real da frota de veículos.
+Controle da Poluição Sonora e do Ar a CETESB para analisar, até 31/12/1994, a influência das novas especificações do óleo Diesel comercial sobre as emissões de poluentes dos motores, quando comparadas aos resultados obtidos com o combustível de referência, de forma a possibilitar a caracterização da emissão real da frota de veículos.
 
-**Art. 13.** O IBAMA deverá definir, dentro de 15 dias contados a partir da publicação desta Resolução, com base na necessidade ambiental da cada região e respeitada a viabilidade prática de produção e distribuição, as regiões que receberão o Diesel me- tropolitano (tipos B e C).
+**Art. 13.** O IBAMA deverá definir, dentro de 15 dias contados a partir da publicação desta Resolução, com base na necessidade ambiental da cada região e respeitada a viabilidade prática de produção e distribuição, as regiões que receberão o Diesel metropolitano (tipos B e C).
 
 **Art. 14.** Os órgãos e entidades responsáveis pela especificação, produção e distribuição de combustíveis deverão analisar a viabilidade de produzir um óleo Diesel com 0,05% de enxofre máximo em peso, 10% máximo de aromáticos e número de cetano 48 min., para distribuição a todos os veículos que atenderem aos limites da Fase IV desta Resolução, cabendo ao IBAMA, em comum acordo com estes órgãos, propor ao DNC as especificações e as datas de implantação, até 31/12/1994.
 
@@ -132,17 +132,17 @@ Controle da Poluição Sonora e do Ar a CETESB para analisar, até 31/12/1994, a
 
 título 40, parte 86, de julho de 1992, que servirá de base para o IBAMA referendar norma complementar específica.
 
-§ 2o Os veículos leves do ciclo Diesel de uso misto ou de carga, com peso bruto total superior a 2000 kg, podem atender às exigências estabelecidas para veículos pesados, alternativamente aos procedimentos estabelecidos neste artigo, desde que as caracterís- ticas do motor permitam o ensaio.
+§ 2o Os veículos leves do ciclo Diesel de uso misto ou de carga, com peso bruto total superior a 2000 kg, podem atender às exigências estabelecidas para veículos pesados, alternativamente aos procedimentos estabelecidos neste artigo, desde que as características do motor permitam o ensaio.
 
-**Art. 16.** A partir de 1° de julho de 1994, o fabricante e o(s) importador(es) de veículos com motores do ciclo Diesel devem fornecer ao consumidor e à rede de serviços auto- rizados, através dos manuais do proprietário do veículo e de manutenção e serviços, os valores máximos do teor de fuligem nas faixas de velocidade angular de utilização de cada motor, expressos simultaneamente em Unidade Bosch (UB) e em coeficiente de absorção de luz (m-1), bem como o índice de fumaça em aceleração livre expresso em “m-1”, aplicáveis aos motores fabricados a partir de 1° de março de 1994.
+**Art. 16.** A partir de 1° de julho de 1994, o fabricante e o(s) importador(es) de veículos com motores do ciclo Diesel devem fornecer ao consumidor e à rede de serviços autorizados, através dos manuais do proprietário do veículo e de manutenção e serviços, os valores máximos do teor de fuligem nas faixas de velocidade angular de utilização de cada motor, expressos simultaneamente em Unidade Bosch (UB) e em coeficiente de absorção de luz (m-1), bem como o índice de fumaça em aceleração livre expresso em “m-1”, aplicáveis aos motores fabricados a partir de 1° de março de 1994.
 
 **Art. 17.** A partir de 1° de julho de 1994, todos os veículos com motor do ciclo Diesel devem ter afixados no compartimento do motor, em local protegido e de fácil visualização, um adesivo com as indicações do índice de fumaça em aceleração livre e as velocidades angulares de marcha lenta e máxima livre, recomendadas pelo fabricante para assegurar a correta regulagem do motor. (prazo prorrogado até 1º de janeiro de 1996 pela Resolução nº 27/94)
 
-**Art. 18.** A partir das datas de implantação das exigências desta Resolução, os fabri- cantes e importadores de veículos/motores devem apresentar ao IBAMA, até o último dia de cada semestre civil, os Relatórios de Controle de Qualidade de Emissão (RCQE) de todas as configurações de veículos/motores em produção ou importados, explicando os critérios utilizados para obtenção e conclusão dos resultados. Os relatórios dos ensaios realizados devem ficar à disposição do IBAMA, para consulta por três anos.
+**Art. 18.** A partir das datas de implantação das exigências desta Resolução, os fabricantes e importadores de veículos/motores devem apresentar ao IBAMA, até o último dia de cada semestre civil, os Relatórios de Controle de Qualidade de Emissão (RCQE) de todas as configurações de veículos/motores em produção ou importados, explicando os critérios utilizados para obtenção e conclusão dos resultados. Os relatórios dos ensaios realizados devem ficar à disposição do IBAMA, para consulta por três anos.
 
-**Art. 19.** Até 31 de dezembro de 1994, o IBAMA deverá revisar os procedimentos de Certificação de Conformidade da Produção, exigidos através do item 3.6 do Cap. VIII da Resolução CONAMA n° 18/86, tendo por meta elevar o intervalo de confiança da amos- tragem para 95%.
+**Art. 19.** Até 31 de dezembro de 1994, o IBAMA deverá revisar os procedimentos de Certificação de Conformidade da Produção, exigidos através do item 3.6 do Cap. VIII da Resolução CONAMA n° 18/86, tendo por meta elevar o intervalo de confiança da amostragem para 95%.
 
-**Art. 20.** O art. 1o da Resolução CONAMA n° 1, de 11 de fevereiro de 1993, passa a ter a seguinte redação: “Art. 1o. Estabelecer, para os veículos automotores nacionais e importados, exceto mo- tocicletas, motonetas, ciclomotores, bicicletas com motor auxiliar e veículos assemelhados, limites máximos de ruído com o veículo em aceleração e na condição parado.
+**Art. 20.** O art. 1o da Resolução CONAMA n° 1, de 11 de fevereiro de 1993, passa a ter a seguinte redação: “Art. 1o. Estabelecer, para os veículos automotores nacionais e importados, exceto motocicletas, motonetas, ciclomotores, bicicletas com motor auxiliar e veículos assemelhados, limites máximos de ruído com o veículo em aceleração e na condição parado.
 
 § 1o. Para os veículos nacionais produzidos para o mercado interno, entram em vigor os limites máximos de ruído com o veículo em aceleração, definidos na Tabela 1A desta Resolução, conforme o cronograma abaixo, por marca de fabricante:
 
@@ -150,7 +150,7 @@ a) Veículos automotores do ciclo Otto, exceto os das categorias <<c>> e <<d>>: 
 
 b) Todos os veículos automotores do ciclo Diesel e os veículos automotores do ciclo Otto das categorias <<c>> e <<d>>: b.1) no mínimo 40% dos veículos produzidos a partir de 1° de janeiro de 1996; b.2) 100% dos veículos do ciclo Otto produzidos a partir de 1° de janeiro de 1997; b.3) 100% dos veículos produzidos a partir de 1° de janeiro de 1998.
 
-Tabela 1 A - Limites máximos de ruído emitido por veículos em aceleração, confor- me NBR-8433 Nível de Ruído Categoria (dB(A)) Diesel Descrição Otto Injeção Injeção Direta Indireta Veículos de passageiros até nove lugares e veículo de uso misto A 77 78 77 derivado de automóvel Veículo de passageiros com mais de PTB até 2.000 kg 78 79 78 nove lugares, veículo de carga ou de tra- B ção, veículo de uso misto não derivado PTB acima de 2000 kg 79 80 79 de automóvel e até 3.000 kg
+Tabela 1 A - Limites máximos de ruído emitido por veículos em aceleração, conforme NBR-8433 Nível de Ruído Categoria (dB(A)) Diesel Descrição Otto Injeção Injeção Direta Indireta Veículos de passageiros até nove lugares e veículo de uso misto A 77 78 77 derivado de automóvel Veículo de passageiros com mais de PTB até 2.000 kg 78 79 78 nove lugares, veículo de carga ou de tra- B ção, veículo de uso misto não derivado PTB acima de 2000 kg 79 80 79 de automóvel e até 3.000 kg
 
 Potência máxima abaixo de 150 kW 80 80 80 (204 CV) Veículo de passageiro ou até de uso mis- C Potência máxima to com PTB maior que 3.500 kg igual ou superior a 83 83 83 150 kW (204 CV)
 
@@ -168,17 +168,17 @@ Observações: 1) Designações de veículos conforme NBR-6067 2) PBT: Peso Brut
 
 § 4o Eventuais impossibilidades do atendimento aos percentuais estabelecidos no cronograma serão avaliados pelo IBAMA.
 
-§ 5o O nível de ruído do veículo, na condição parado, é o valor de referência do veí- culo novo no processo de verificação. Este valor, acrescido de 3 (três) dB(A), será o limite máximo de ruído para fiscalização do veículo em circulação.
+§ 5o O nível de ruído do veículo, na condição parado, é o valor de referência do veículo novo no processo de verificação. Este valor, acrescido de 3 (três) dB(A), será o limite máximo de ruído para fiscalização do veículo em circulação.
 
 § 6o A partir de 1° de março de 1994, deve ser fornecido ao IBAMA, em duas vias, o nível de ruído na condição parado, medido nas proximidades do escapamento, de acordo com NBR-9714, de todos os modelos de veículos produzidos para fins de fiscalização de veículos em circulação.”
 
 **Art. 21.** Ficam revogadas as Resoluções CONAMA nos 4 e 10, de 15 de junho de 1988 e 14 de setembro de 1989, respectivamente, e disposições em contrário.
 
-**Art. 22.** As infrações ao disposto nesta Resolução serão aplicadas as penalidades pre- vistas na Lei n° 6.938, de 31 de agosto de 1981, com redação dada pela Lei n° 7.804, de 18 de julho de 1989, sem prejuízo das demais penalidades previstas em legislação federal, bem como das sanções de caráter penal e civil.
+**Art. 22.** As infrações ao disposto nesta Resolução serão aplicadas as penalidades previstas na Lei n° 6.938, de 31 de agosto de 1981, com redação dada pela Lei n° 7.804, de 18 de julho de 1989, sem prejuízo das demais penalidades previstas em legislação federal, bem como das sanções de caráter penal e civil.
 
 **Art. 23.** Para os efeitos desta Resolução, os resultados de emissão de escapamento devem ser apresentados através dos anexos V e VI desta Resolução.
 
-**Art. 24.** Os veículos produzidos ou montados na Argentina, Paraguai e Uruguai terão tratamento de veículo nacional, nos termos desta Resolução, no caso da Comissão de Harmonização do MERCOSUL adotar as mesmas exigências estabelecidas para os veí- culos brasileiros.
+**Art. 24.** Os veículos produzidos ou montados na Argentina, Paraguai e Uruguai terão tratamento de veículo nacional, nos termos desta Resolução, no caso da Comissão de Harmonização do MERCOSUL adotar as mesmas exigências estabelecidas para os veículos brasileiros.
 
 **Art. 25.** Esta Resolução entra em vigor na data de sua publicação.
 
@@ -214,7 +214,7 @@ Métodos Características Unidades Especificações (1) Tipo A B C Destilação:
 
 % Cinzas (máximo) 0,02 0,02 0,02 MB-47 massa Numero de Cetano - 40 (4) 40 (4) (2) D-613 (mínimo) Índice de Cetano cálculo ASTM - 45 45 (2) mínimo D-976 C.F.P.P. (máximo) ºC (2) (2) (2) EN 116 Ponto de Névoa ºC 6-19 (5) 6-19 (5) 6-19 (5) P-MB-585 Densidade a 20/4 ºC - 0,82-0,88 0,82-0,88 (6) MB-104 Corrosividade ao cobre - 2 2 2 MB-287 3h a 50ºC (máximo) Resíduo de Carbono dos % 10% finais de dest. 0,25 0,25 0,25 MB-290 massa (máximo) Água e Sedimentos %V 0,05 0,05 0,05 MB-38 (máximo) Cor ASTM (máximo) - 3 3 3 MB-351 límpido e isento de material em Aspecto - VISUAL suspensão
 
-(1) Utilizar os métodos brasileiros ou ASTM correspondentes (2) Discutir e especificar valor até 31/12/94 (3) Somente especificado para o óleo Diesel de uso em motores marítimos, cujo valor mínimo é 60°C. (4) Quando não for disponível o motor CFR, será aceitável o índice de cetano calcu- lado pelo método ASTM D-976, como aproximação. Em caso de desacordo prevalecerá o método ASTM D-613. (5) Variando por regiões e épocas do ano. (6) Discutir e especificar valor até 31/12/1994, estudando a viabilidade de limitar a faixa de variação em 0,04.
+(1) Utilizar os métodos brasileiros ou ASTM correspondentes (2) Discutir e especificar valor até 31/12/94 (3) Somente especificado para o óleo Diesel de uso em motores marítimos, cujo valor mínimo é 60°C. (4) Quando não for disponível o motor CFR, será aceitável o índice de cetano calculado pelo método ASTM D-976, como aproximação. Em caso de desacordo prevalecerá o método ASTM D-613. (5) Variando por regiões e épocas do ano. (6) Discutir e especificar valor até 31/12/1994, estudando a viabilidade de limitar a faixa de variação em 0,04.
 
 ANEXO V RELATÓRIO DE ENSAIO DE EMISSÃO DE ESCAPAMENTO DE MOTOR PARA VEÍCULO PESADO
 
@@ -294,6 +294,6 @@ Emissão de MP (g/km)
 
 Obs.: \* = Média
 
-NOTA: Retificada no DOU no 201, de 21 de outubro de 1993, pág. 15748-15749 e Re- publicada por determinação da Resolução no 16/93 (versão original ) DOU nº 188, de 1º de outubro de 1993.
+NOTA: Retificada no DOU no 201, de 21 de outubro de 1993, pág. 15748-15749 e Republicada por determinação da Resolução no 16/93 (versão original ) DOU nº 188, de 1º de outubro de 1993.
 
 Este texto não substitui o publicado no DOU, de 31 de dezembro de 1993.

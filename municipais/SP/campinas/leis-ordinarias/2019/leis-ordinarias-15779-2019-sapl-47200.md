@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADO POR CONTER 
 fonte: "https://sapl.campinas.sp.leg.br/norma/47200"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47200/47200_texto_integral.pdf"
 sha256_fonte: "c9dd04b75cc123f186e428ae7cde56517419ff56eca96e8b8216606e704bc25d"
-sha256_texto: "7f9d0774175d5a8292c3edf708fee181b46047f8fad80de103fc4b83219079ee"
+sha256_texto: "2648376138157260a254946eb43985b0b611f26eef3f2f9931a4b049b4c3b869"
 baixado_em: "2026-10-21"
 ---
 
@@ -55,7 +55,7 @@ II - alocação de médicos especializandos e residentes nas equipes de Saúde d
 
 **§ 4º** VETADO
 
-**Art. 5º** A participação do médico no Programa Mais Médicos Campineiro está con- dicionada à frequência a curso de especialização lato sensu ou residência médica em Medicina de Família e Comunidade, ambos com duração de 24 (vinte e quatro) meses, sob responsabilidade acadêmica das instituições participantes.
+**Art. 5º** A participação do médico no Programa Mais Médicos Campineiro está condicionada à frequência a curso de especialização lato sensu ou residência médica em Medicina de Família e Comunidade, ambos com duração de 24 (vinte e quatro) meses, sob responsabilidade acadêmica das instituições participantes.
 
 **Parágrafo único.** As atividades de ensino, pesquisa e extensão contarão com supervisão presencial e à distância, desenvolvida por supervisores, tutores e preceptores, de acordo com a modalidade do curso e regulamento em decreto.
 

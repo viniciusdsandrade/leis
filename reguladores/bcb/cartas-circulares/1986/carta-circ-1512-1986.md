@@ -194,7 +194,7 @@ N.B. M PRODUTOS 41.01.04.01 - Peles em bruto de caprinos, com ou sem pêlo, fres
 
 41.01.04.02 - Peles em bruto de caprinos, com ou sem pêlo, salgadas, salgadas-secas e secas; 41.01.04.03 - Peles em bruto de caprinos, com ou sem pêlo, tratadas com cal ou picladas; 41.01.08.00 - Peles em bruto de ovinos, com lã; 41.01.09.00 - Peles em bruto de ovinos, sem lã; 41.03.00.00 - Peles de ovinos, preparadas ou curtidas, com exceção das compreendidas nas posições 41.06 e 41.08; 41.04.01.01 - Peles de caprinos, simplesmente curtidas ao cromo, molhadas (“wet-blue”);
 
-j) pagamento de importações de acumuladores elétricos (baterias), compreendidos no código 85.04.01.01 da Nomenclatura Brasileira de Mercadorias - N.B.M., usados, sem solução, imprestáveis para reutilização como tais, quando destinados exclusiva-mente ao aproveitamento do chumbo neles contido, no interesse da Política de Abastecimento do Governo Federal, observada sua aplicação às importações cujas guias sejam emitidas pela CACEX de 11.12.84 a 31.12.86, inclusive;
+j) pagamento de importações de acumuladores elétricos (baterias), compreendidos no código 85.04.01.01 da Nomenclatura Brasileira de Mercadorias - N.B.M., usados, sem solução, imprestáveis para reutilização como tais, quando destinados exclusivamente ao aproveitamento do chumbo neles contido, no interesse da Política de Abastecimento do Governo Federal, observada sua aplicação às importações cujas guias sejam emitidas pela CACEX de 11.12.84 a 31.12.86, inclusive;
 
 l) pagamento de importações de peles em bruto de suínos, com ou sem pelo N.B.M. 41.01.10.00), observada sua aplicação às importações cujas guias sejam emitidas pela CACEX, a partir de 07.06.85 até 06.06.86;
 
@@ -360,7 +360,7 @@ d) nos casos das alíneas “a” e “b” do item 6, exigir que os respectivos
 
 e) no caso da alínea “e” do item 6, verificar a existência, na Guia de Importação, de declaração expressa da Superintendência da Zona Franca de Manaus (SUFRAMA) quanto ao enquadramento da operação nas condições ali previstas;
 
-f) no caso da alínea “d” do item 6, consignar no campo “Outras Especificações” dos contratos de câmbio respectivos, o número e a data do documento emitido pelo Banco Central que reconheça expressa-mente o enquadramento da operação nas condições ali previstas, cuja cópia comporá o dossiê da operação de câmbio;
+f) no caso da alínea “d” do item 6, consignar no campo “Outras Especificações” dos contratos de câmbio respectivos, o número e a data do documento emitido pelo Banco Central que reconheça expressamente o enquadramento da operação nas condições ali previstas, cuja cópia comporá o dossiê da operação de câmbio;
 
 g) nos casos das alíneas “h”, ““, “n”, “o”, “p”, “q”, “u”, “x” e “z” do item 6 e “q” do item 7, exigir a apresentação da 4a. via da Declaração de Importação, expedida pela Secretaria da Receita Federal no desembaraço do produto, atestando o internamento da mercadoria até as datas ali referidas, cuja cópia comporá o dossiê da respectiva operação de câmbio.
 
@@ -374,7 +374,7 @@ c) operações de crédito de amparo à produção para exportação, efetuadas 
 
 d) operações de crédito de estímulo às exportações de manufaturados, realizadas pelo Banco do Brasil S.A. com seus recursos normais;
 
-e) operações de crédito efetuadas com empresas nacionais comercial-exportadoras (detentoras de “Certificado de Registro Especial”, emitido conjunta-mente pela Carteira de Comércio Exterior - CACEX do Banco do Brasil S.A. e pela Secretaria da Receita Federal) ou produtoras-vendedoras (registradas no “Cadastro de Exportado as” da Carteira de Comércio Exterior - CACEX do Banco do Brasil „S.A.), mediante conhecimento de depósito/ “warrants” de produtos
+e) operações de crédito efetuadas com empresas nacionais comercial-exportadoras (detentoras de “Certificado de Registro Especial”, emitido conjuntamente pela Carteira de Comércio Exterior - CACEX do Banco do Brasil S.A. e pela Secretaria da Receita Federal) ou produtoras-vendedoras (registradas no “Cadastro de Exportado as” da Carteira de Comércio Exterior - CACEX do Banco do Brasil „S.A.), mediante conhecimento de depósito/ “warrants” de produtos
 
 relacionados na Portaria o. 130, de 14.06.73, do Ministério da Fazenda, de emissão de entrepostos expressamente autorizados, por ato do Sr. Ministro da Fazenda, a receber mercadorias em depósito, sob regime aduaneiro de exportação;
 

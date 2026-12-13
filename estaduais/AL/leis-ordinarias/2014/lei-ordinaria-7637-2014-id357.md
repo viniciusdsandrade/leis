@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7637"
 data: 2014-06-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS DEFICIENTES FÍSICOS DE RIO LARGO &#8211; ADEFRIL."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS DEFICIENTES FÍSICOS DE RIO LARGO – ADEFRIL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/357"

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 68/62, PROCESSO 162
 fonte: "https://sapl.campinas.sp.leg.br/norma/13828"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13828/13828_texto_integral.pdf"
 sha256_fonte: "e93c769214c8cad83eec21bff384087e31412d9d8483facaff34831484bdb7de"
-sha256_texto: "59b1b9ad3f6bd9681b9bc51b2b6c01eacfb3013fb42f18abb1d0397e8f9d0184"
+sha256_texto: "c1cbaf9322a4807e5ddc7b70ca8c524ecf18b56f4740a1ae555b01522f9f9dfd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ORGÃO DE UTILIDADE PUBLICA A SOCIEDADE BENEFICENTE UNIÃO DOS MOTORISTA
 
 A CAMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICIPIO DE CAMPINAS, PROMULGO Á SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica declarado órgão de utilidade Publica Municipal a Sociedade Beneficente União dos Motoristas, com sede nesta cidade.
+**Artigo 1º** - Fica declarado órgão de utilidade Publica Municipal a Sociedade Beneficente União dos Motoristas, com sede nesta cidade.
 
-Artigo 2º­ As despesas com execução desta Lei correrão por conta de verba própria do orçamento vigente.
+Artigo 2º- As despesas com execução desta Lei correrão por conta de verba própria do orçamento vigente.
 
 Paço Municipal de Campinas, aos 2 de outubro de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

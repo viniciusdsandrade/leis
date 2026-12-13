@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cunha.sp.leg.br/norma/1214"
 fonte_texto: "https://sapl.cunha.sp.leg.br/ta/156/text"
 sha256_fonte: "f3a681c63cbda9c8b2c96928a3dccca07e1fee1cf18ea8ef2b5bcdcf0232dc48"
-sha256_texto: "d51890c08b64baa683a4df5c6ddd803cb86799ac614dd1ca9ca8b6d2b76a4514"
+sha256_texto: "d38fa22824f3ab5c0cf0118d0fc2e1e86f474d1184e1b34a7ad38df9cced6fdb"
 capturado_em_fonte: "2026-10-28T09:43:25.749458-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -127,7 +127,7 @@ interdição, total ou parcial do estabelecimento quando a infração consistir 
 
 § 1º
 
-As multas previstas neste artigo serão agravadas até o grau máximo nos casos de artifício ardil, simulação, desacato, embaraço ou resistência a ação fiscal, levando-se em conta além das circunstancias atenuantes ou agravantes, a situação econômico- financeira do infrator e os meios ao seu alcance para cumprir a Lei.
+As multas previstas neste artigo serão agravadas até o grau máximo nos casos de artifício ardil, simulação, desacato, embaraço ou resistência a ação fiscal, levando-se em conta além das circunstancias atenuantes ou agravantes, a situação econômico-financeira do infrator e os meios ao seu alcance para cumprir a Lei.
 
 
 § 2º

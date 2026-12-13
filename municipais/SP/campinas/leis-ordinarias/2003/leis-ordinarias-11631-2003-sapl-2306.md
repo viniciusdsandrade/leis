@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2306"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/2306/2306_texto_integral.pdf"
 sha256_fonte: "64e8868e9ead37f557f222c42819d62a3ec370cdfee428706148cae8fcad2914"
-sha256_texto: "16a34978ad59e8544237f2afa37280b546ebd096139e3ab74dc46ac993789f0d"
+sha256_texto: "a9eb6827d3114fa2397a92b0f808f8babf359894d14e761611055fba82420fa4"
 baixado_em: "2026-10-22"
 ---
 
@@ -99,7 +99,7 @@ V - quaisquer outras ocorrências que possam comprometer o aproveitamento do im�
 
 **Art. 9º** - Concluída a avaliação administrativa, comunicar-se-á seu resultado ao devedor, que terá prazo de cinco dias para apresentação de impugnação dirigida à comissão a que se refere o artigo 6º desta lei.
 
-**§ 1º** - Se apresentado pedido de revisão da avaliação, a comissão avaliadora deverá manifestar- se ratificando ou retificando a avaliação inicial, intimando-se o interessado a manifestar sua concordância com o valor apurado.
+**§ 1º** - Se apresentado pedido de revisão da avaliação, a comissão avaliadora deverá manifestar-se ratificando ou retificando a avaliação inicial, intimando-se o interessado a manifestar sua concordância com o valor apurado.
 
 **§ 2º** - Nas hipóteses de discordância do devedor em relação ao resultado final da avaliação administrativa, o requerimento deverá ser considerado extinto, sendo encaminhado ao Secretário de Finanças para a adoção das medidas tendentes ao arquivamento do expediente.
 

@@ -152,9 +152,9 @@ II - a companheira do segurado solteiro, desquitado ou viúvo, desde que designa
 
 III - os pais carentes de recursos financeiros; os irmãos órfãos e solteiros até a maioridade civil e quando inválidos, de qualquer idade;
 
-IV - o menor que se ache sob sua tutela e não possua renda su-ficiente para o próprio sustento e educação.
+IV - o menor que se ache sob sua tutela e não possua renda suficiente para o próprio sustento e educação.
 
-**§ 1º** - A existência de dependentes de qualquer das classes enumeradas neste artigo exclui do direito às prestações os dependentes enumerados nas subsequentes ressal-vado o disposto nos parágrafos 2º e 4º deste artigo.
+**§ 1º** - A existência de dependentes de qualquer das classes enumeradas neste artigo exclui do direito às prestações os dependentes enumerados nas subsequentes ressalvado o disposto nos parágrafos 2º e 4º deste artigo.
 
 **§ 2º** - Inexistindo esposa, a companheira poderá, mediante declaração escrita do segurado, concorrer com os filhos deste.
 
@@ -166,7 +166,7 @@ IV - o menor que se ache sob sua tutela e não possua renda su-ficiente para o p
 
 **§ 6º** - Presume-se inválido o dependente maior de 70 (setenta) anos.
 
-**§ 7º** - Na falta dos dependentes enumerados neste artigo, a segurada solteira, desquitada ou viúva, poderá designar como seu beneficiário o companheiro inválido, caren-te de recursos financeiros."
+**§ 7º** - Na falta dos dependentes enumerados neste artigo, a segurada solteira, desquitada ou viúva, poderá designar como seu beneficiário o companheiro inválido, carente de recursos financeiros."
 
 **Art. 7º** - Dos dependentes inválidos e dos indicados nos incisos II e III do artigo anterior, exigir-se-á, prova de não serem beneficiários, quer direta, como segurado, quer indiretamente, como dependente de outro segurado, de qualquer sistema previdenciária oficial.
 

@@ -19,12 +19,12 @@ GOVERNO DA PARAIBA de Dezembro de 19 61.
 
 LEI N.º2.638, dz 20 Cria o distrito de Tambaú e dá outras providencias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica criado o distrito de Tambaú desmembrado do atual distrito de Joao Pessoa com os seguintes limites: ao Norte com o município de Cabedelo pelo Rio Jaguaribe, a Oeste com o distrito de Joao Pessoa, pelo Rio Jaguaribe até a fazenda Sao Rafael, ao Sul também com o distrito de João Pessoa partindo da fazenda São Rafael pela estrada Penha até Mangabeira, donde em linha reta irá alcançar as cabeceiras do Rio Paratibe, acompa nhando o curso dêste rio até o mar, e a Leste o Oceano Atlánti- co.
 
 **Art. 2º** - Fica criado o Cartório de Registro Civil de acôrdo com o artico 141, da Lei nº 2.067, de 29 de abril de 1959•
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicaçao, revogadas as disposições em contrário. Palácio do Govérno do Estado da Farafba, em Joao Pes- soa, 20 de dezembro de 1961; 722 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govérno do Estado da Farafba, em Joao Pessoa, 20 de dezembro de 1961; 722 da Proclamação da República.
 
 PEDICADO NO D.O.! 1m 221 12/1961

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/38138"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38138/38138_texto_integral.pdf"
 sha256_fonte: "a1b79a0922a12e83bcaea5aa1c2a6952b3fcf454a87386187553739823cb28b9"
-sha256_texto: "3b342646af7ff306633dc2d6dffa80fdd964d49ea20c7b36f1fce99c84b2d906"
+sha256_texto: "a0b561063c68f6fa57f3fd038debe20f1f2f0bc4429031a1ac649e4e3ba42312"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 #### CAPÍTULO I DO CONSELHO MUNICIPAL DA JUVENTUDE
 
-Art. 1º- Fica criado o Conselho Municipal da Juventude, órgão colegiado, permanente, consultivo e fiscalizador, de participação direta da comunidade na formulação e no acompanhamento das políticas públicas da Administração Municipal dirigidas à juventude, vinculado para fi ns orçamentários ao Gabinete do Prefeito.
+Art. 1º- Fica criado o Conselho Municipal da Juventude, órgão colegiado, permanente, consultivo e fiscalizador, de participação direta da comunidade na formulação e no acompanhamento das políticas públicas da Administração Municipal dirigidas à juventude, vinculado para fins orçamentários ao Gabinete do Prefeito.
 
 Art. 2º- Compete ao Conselho Municipal da Juventude:
 

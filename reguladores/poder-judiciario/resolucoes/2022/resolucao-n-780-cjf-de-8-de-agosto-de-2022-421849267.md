@@ -37,7 +37,7 @@ CONSIDERANDO o decidido no Processo SEI n. 0001351-72.2020.4.90.8000, na sessão
 
 **Art. 1º** Cabe aos magistrados com competência criminal zelar pelo correto emprego das medidas de apreensão e constrição judicial de bens, objetos e valores em procedimentos criminais, para evitar gastos públicos desnecessários oriundos da guarda de bens, bem como de sua depreciação ou deterioração, sendo a regra a sua guarda pela polícia judiciária na respectiva central de custódia.
 
-**§ 1º** Após a apreensão ou a determinação de constrição judicial, todos os bens, objetos e valores deverão ser mantidos em local seguro, devidamente identificados com número do processo e nome das partes, bem como figurar em termo nos autos, com a anotação bens apreendidos na capa e registrados em sistema informatizado capaz de controlar a movimentação e a situação jurídica atualizada de cada item, além da respectiva localização física.
+**§ 1º** Após a apreensão ou a determinação de constrição judicial, todos os bens, objetos e valores deverão ser mantidos em local seguro, devidamente identificados com número do processo e nome das partes, bem como figurar em termo nos autos, com a anotação “bens apreendidos” na capa e registrados em sistema informatizado capaz de controlar a movimentação e a situação jurídica atualizada de cada item, além da respectiva localização física.
 
 **§ 2º** Sempre que noticiada a apreensão ou a constrição judicial de bens, objetos ou valores em procedimentos criminais, o magistrado competente deverá avaliar a necessidade de manutenção da medida e, com brevidade, deliberar sobre restituição, utilização por órgãos de segurança, alienação antecipada, destinação, descarte ou destruição destes, respeitada a legislação aplicável e assegurado o contraditório.
 
@@ -81,7 +81,7 @@ a) a alienação será realizada para os fins do art. 60-A da Lei n. 11.343/2006
 
 b) quando houver impossibilidade de conversão da moeda estrangeira em moeda nacional, por inexistência de valor de mercado ou por danificação das cédulas, a moeda estrangeira será custodiada na Caixa Econômica Federal até decisão sobre o seu destino, hipótese em que as cédulas poderão ser destruídas ou doadas à representação diplomática do país de origem;
 
-X - as moedas falsas, após elaboração de laudo pericial, deverão ser encaminhadas ao Banco Central do Brasil, para serem carimbadas com os dizeres moeda falsa, e deverão permanecer custodiadas até que o juiz determine a destruição delas;
+X - as moedas falsas, após elaboração de laudo pericial, deverão ser encaminhadas ao Banco Central do Brasil, para serem carimbadas com os dizeres “moeda falsa”, e deverão permanecer custodiadas até que o juiz determine a destruição delas;
 
 XI - os cheques serão compensados por meio de depósito do valor correspondente em conta remunerada à disposição do juízo, na Caixa Econômica Federal, mantendo-se cópia nos autos;
 

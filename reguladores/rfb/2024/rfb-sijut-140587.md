@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140587
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140587/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140587"
-sha256_texto: "4c5fb7d3c0d889ab5348e8d1c910136b7edb62bce488c6d08ce20efeb5e75d0c"
+sha256_texto: "7cc62f60d4f259570e682b39d9bb3c3274196debb234a5686fffa34397490c7c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 256, de 9 de setembro de 2024
@@ -96,7 +96,7 @@ Lei 10.833/2003, que contém rol exemplificativo.
 
 3. Recurso Especial representativo da controvérsia parcialmente conhecido e, nesta extensão, parcialmente provido, para determinar o retorno dos autos à instância de origem, a fim de que se aprecie, em cotejo com o objeto social da empresa, a possibilidade de dedução dos créditos relativos a custo e despesas com: água, combustíveis e lubrificantes, materiais e exames laboratoriais, materiais de limpeza e equipamentos de proteção individual-EPI.
 
-4. Sob o rito do art. 543-C do CPC/1973 (arts. 1.036 e seguintes do CPC/2015), assentam-se as seguintes teses: (a) é ilegal a disciplina de creditamento prevista nas Instruções Normativas da SRF ns. 247/2002 e 404/2004, porquanto compromete a eficácia do sistema de não-cumulatividade da contribuição ao PIS e da COFINS, tal como definido nas Leis 10.637/2002 e 10.833/2003; e (b) o conceito de insumo deve ser aferido à luz dos critérios de essencialidade ou relevância, ou seja, considerando- se a imprescindibilidade ou a importância de determinado item -bem ou serviço - para o desenvolvimento da atividade econômica desempenhada pelo Contribuinte.
+4. Sob o rito do art. 543-C do CPC/1973 (arts. 1.036 e seguintes do CPC/2015), assentam-se as seguintes teses: (a) é ilegal a disciplina de creditamento prevista nas Instruções Normativas da SRF ns. 247/2002 e 404/2004, porquanto compromete a eficácia do sistema de não-cumulatividade da contribuição ao PIS e da COFINS, tal como definido nas Leis 10.637/2002 e 10.833/2003; e (b) o conceito de insumo deve ser aferido à luz dos critérios de essencialidade ou relevância, ou seja, considerando-se a imprescindibilidade ou a importância de determinado item -bem ou serviço - para o desenvolvimento da atividade econômica desempenhada pelo Contribuinte.
 
 19. Nessa seara, torna-se relevante transcrever o voto da Ministra Regina Helena Costa, a qual fixou a tese que foi acordada pela maioria dos Ministros ao final do julgamento: [...]
 
@@ -106,7 +106,7 @@ Demarcadas tais premissas, tem-se que o critério da essencialidade diz com o it
 
 20. Dessa forma, depreende-se dos excertos supra que a tese central firmada pelos Ministros da Primeira Seção do Superior Tribunal de Justiça acerca da matéria em comento é a que “o conceito de insumo deve ser aferido à luz dos critérios de essencialidade ou relevância, ou seja, considerando-se a imprescindibilidade ou a
 
-importância de determinado item - bem ou serviço - para o desenvolvimento da atividade econômica desempenhada pelo contribuinte”. 20.1. A referida decisão é vinculante para esta Secretaria Especial da Receita Federal do Brasil (RFB) em razão do disposto nos arts. 19 e 19-A da Lei nº 10.522, de 19 de julho de 2002, na Portaria Conjunta PGFN/RFB nº 1, de 12 de fevereiro de 2014, e nos termos da Nota SEI nº 63/2018/CRJ/PGACET/PGFN-MF, exarada pela PGFN nos termos do art. 3º da referida Portaria Conjunta. 21. Trazendo a análise para o caso concreto esposado pela consulente, registre- se que, acerca do tema e da definição dos conceitos trazidos pelo STJ, foi exarado o Parecer Normativo (PN) Cosit/RFB nº 5, de 17 de Dezembro de 2018, publicado no Diário Oficial da União (DOU) de 18 de Dezembro de 2018, disponível na íntegra no sítio eletrônico da RFB,2 que nos termos do art. 8º da IN RFB nº 1.396, de 17 de setembro de 2013, tem efeito vinculante no âmbito da RFB em relação à interpretação a ser dada à matéria. 21.1. Transcreve-se a seguir excertos do supracitado parecer de forma a embasar a análise acerca da matéria consultada:
+importância de determinado item - bem ou serviço - para o desenvolvimento da atividade econômica desempenhada pelo contribuinte”. 20.1. A referida decisão é vinculante para esta Secretaria Especial da Receita Federal do Brasil (RFB) em razão do disposto nos arts. 19 e 19-A da Lei nº 10.522, de 19 de julho de 2002, na Portaria Conjunta PGFN/RFB nº 1, de 12 de fevereiro de 2014, e nos termos da Nota SEI nº 63/2018/CRJ/PGACET/PGFN-MF, exarada pela PGFN nos termos do art. 3º da referida Portaria Conjunta. 21. Trazendo a análise para o caso concreto esposado pela consulente, registre-se que, acerca do tema e da definição dos conceitos trazidos pelo STJ, foi exarado o Parecer Normativo (PN) Cosit/RFB nº 5, de 17 de Dezembro de 2018, publicado no Diário Oficial da União (DOU) de 18 de Dezembro de 2018, disponível na íntegra no sítio eletrônico da RFB,2 que nos termos do art. 8º da IN RFB nº 1.396, de 17 de setembro de 2013, tem efeito vinculante no âmbito da RFB em relação à interpretação a ser dada à matéria. 21.1. Transcreve-se a seguir excertos do supracitado parecer de forma a embasar a análise acerca da matéria consultada:
 
 Parecer Normativo Cosit/RFB nº 05, de 2018
 
@@ -260,11 +260,11 @@ para o PIS/Pasep e da Cofins bens e serviços utilizados pela pessoa jurídica n
 
 57. Nada obstante, deve-se salientar que, por vezes, a legislação específica de alguns setores exige a adoção pelas pessoas jurídicas de medidas posteriores à finalização da produção do bem e anteriores a sua efetiva disponibilização à venda, como ocorre no caso de exigência de testes de qualidade a serem realizados por terceiros (por exemplo o Instituto Nacional de Metrologia, Qualidade e Tecnologia – Inmetro), aposição de selos, lacres, marcas, etc., pela própria pessoa jurídica ou por terceiro.
 
-58. Nesses casos, considerando o quanto comentado na seção anterior acerca da ampliação do conceito de insumos na legislação das contribuições efetuada pela Primeira Seção do Superior Tribunal de Justiça em relação aos bens e serviços exigidos da pessoa jurídica pela legislação específica de sua área de atuação, conclui- se que tais itens são considerados insumos desde que sejam exigidos para que o bem ou serviço possa ser disponibilizado à venda ou à prestação.
+58. Nesses casos, considerando o quanto comentado na seção anterior acerca da ampliação do conceito de insumos na legislação das contribuições efetuada pela Primeira Seção do Superior Tribunal de Justiça em relação aos bens e serviços exigidos da pessoa jurídica pela legislação específica de sua área de atuação, conclui-se que tais itens são considerados insumos desde que sejam exigidos para que o bem ou serviço possa ser disponibilizado à venda ou à prestação.
 
 59. Assim, conclui-se que, em regra, somente são considerados insumos bens e serviços utilizados pela pessoa jurídica durante o processo de produção de bens ou de prestação de serviços, excluindo-se de tal conceito os itens utilizados após a finalização do produto para venda ou a prestação do serviço. Todavia, no caso de
 
-bens e serviços que a legislação específica exige que a pessoa jurídica utilize em suas atividades, a permissão de creditamento pela aquisição de insumos estende- se aos itens exigidos para que o bem produzido ou o serviço prestado possa ser disponibilizado para venda, ainda que já esteja finalizada a produção ou prestação.
+bens e serviços que a legislação específica exige que a pessoa jurídica utilize em suas atividades, a permissão de creditamento pela aquisição de insumos estende-se aos itens exigidos para que o bem produzido ou o serviço prestado possa ser disponibilizado para venda, ainda que já esteja finalizada a produção ou prestação.
 
 [...]
 

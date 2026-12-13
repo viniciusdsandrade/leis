@@ -25,8 +25,8 @@ Texto:
 
 **§1º** - ................................................................. ;
 
-**§ 2º** - Para a primeira eleição de que tra-ta a presente Lei, dispensar-se-à prazo para desincompatibilização dos ocupan-tes dos Cargos de Procurador Geral de Justiça, Corregedor Geral e integrantes do Conselho Superior do Ministério Publico”. “Art. 7º - As eleições para a formação da lis-ta tríplice serão realizadas até o dia 30 de dezembro dos anos pares”.
+**§ 2º** - Para a primeira eleição de que trata a presente Lei, dispensar-se-à prazo para desincompatibilização dos ocupantes dos Cargos de Procurador Geral de Justiça, Corregedor Geral e integrantes do Conselho Superior do Ministério Publico”. “Art. 7º - As eleições para a formação da lista tríplice serão realizadas até o dia 30 de dezembro dos anos pares”.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publi-cação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

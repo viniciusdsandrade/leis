@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3,969, DE 16 DE JANEIRO DE 19 78. Cria o Distrino de Café do Vento e de outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica criado o Distrito Administrativo e Judi ciário denominado rafé de Vento, parte integrante do Município de Passagem.
 
@@ -31,7 +31,7 @@ b) Ao Norte, com o Município de São Mamede, limitando-se com o Riacho Boa Vist
 
 c) ao Leste, com o Município de Cacimba de Areia até o Riacho Boa Vista, no quilômetro 5 (KM5), no local de nominado Logredouro;
 
-d) ao Deste, com o Riacho Nazaré, seguindo todo o seu ' curso até o quilômetro 7 (KM7), seguindo até o quilô- metro 2 (KM2), nas margens do Riacho Boa Vista, limi- tes com o Municipio de São Mamede;
+d) ao Deste, com o Riacho Nazaré, seguindo todo o seu ' curso até o quilômetro 7 (KM7), seguindo até o quilômetro 2 (KM2), nas margens do Riacho Boa Vista, limites com o Municipio de São Mamede;
 
 / 19.
 

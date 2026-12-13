@@ -19,7 +19,7 @@ PORTARIA Nº 8.839, DE 30 DE MARÇO DE 2020
 
 O PROCURADOR-GERAL DA FAZENDA NACIONAL, no uso das atribuições que lhes conferem o art. 10, inciso I, do Decreto-Lei nº 147, de 3 de fevereiro de 1967, o art. 179, Anexo I, do Decreto nº 9.745, de 8 de abril de 2019, e o caput e os incisos VII, IX, XIII e XVIII do art. 82 do Regimento Interno da Procuradoria-Geral da Fazenda Nacional - PGFN, aprovado pela Portaria MF nº 36, de 24 de janeiro de 2014,
 
-Considerando a existência de uma pandemia global de corona-vírus (Covid-19), reconhecida em 09 de março do ano presente;
+Considerando a existência de uma pandemia global de coronavírus (Covid-19), reconhecida em 09 de março do ano presente;
 
 Considerando as razões expostas no sei 10951.104617/2019-26, resolve:
 

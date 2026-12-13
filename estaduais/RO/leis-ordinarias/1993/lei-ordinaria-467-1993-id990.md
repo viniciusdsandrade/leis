@@ -37,7 +37,7 @@ Art. 5Q - 0 Poder Executivo, no prazo de 90 (noventa) dias regulamentará a pres
 
 **Art. 69** - Esta Lei entra em vigor na data de sua publicação,
 
-**Art. 79** - Revogam-se as disposições em contrá- rio.
+**Art. 79** - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 12 de abril de 1993
 

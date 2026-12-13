@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA LEl N. 1.943de 10 de Janeiro de 19 59 Cria, no Município de Mamangua- pe, o Distrito de Curral de Cima, e dá outras providências.
+GOVERNO DA PARAÍBA LEl N. 1.943de 10 de Janeiro de 19 59 Cria, no Município de Mamanguape, o Distrito de Curral de Cima, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ a) AO NORTE pelo Distrito de Jacaraú, a partir do ponto em que o rio Camaratuba
 
 b) AO SUL, pelo Distrito de Itapororoca, a partir do lugar en que o rio Itapecerica ou Ipióca corta os limites com o Município de Caiçara, seguindo o curso dêsse rio até o pontilhão na estrada Campinas- Itapororoca;
 
-c) A LESTE com o Distrito séde, começam no rio Camaratuba, no lugar em que a propriedade Jardim faz limites com a propriedade Brejinho; segue os limites das referidas propriedades, rumo sul, até atingir a es- trada do taboleiro; dêste ponto, continuando em linha reta até o Engenho Larangeiras, compreendido no Distrito ora criado; dêsse ponto contin ú a em linha reta até encontrar o pontilhão do rio Ipióca, na estrada Itapo- roroca-Campinas, já referido;
+c) A LESTE com o Distrito séde, começam no rio Camaratuba, no lugar em que a propriedade Jardim faz limites com a propriedade Brejinho; segue os limites das referidas propriedades, rumo sul, até atingir a estrada do taboleiro; dêste ponto, continuando em linha reta até o Engenho Larangeiras, compreendido no Distrito ora criado; dêsse ponto contin ú a em linha reta até encontrar o pontilhão do rio Ipióca, na estrada Itapororoca-Campinas, já referido;
 
 d) A OESTE com o Município de Caiçara, começando no ponto em que o rio Camaratuba penetra no Hunicípio de Mamanguape; daí, obedece os atuais limites Mamanguape-Caiçara, rumo sul, até o ponto em que rio Itapecerica, ou Ipióca, corta os limites com Caiçara.
 
-**Art. 29** - Fica criado, no Distrito ora instituido, um Cartó- rio de Registro Civil de Pesso s Naturais, de acôrdo com a Lei.
+**Art. 29** - Fica criado, no Distrito ora instituido, um Cartório de Registro Civil de Pesso s Naturais, de acôrdo com a Lei.
 
 PUBLICADO NO D.O. TESTA DATA & Em 14/ 1 / 19.59
 

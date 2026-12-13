@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146245
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146245/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146245"
-sha256_texto: "f11223a33d329d85396898eb5e3d2c26ae74321c24d48f31214c52ac9602b1f6"
+sha256_texto: "c4bf1863d59390546ed6479a58bb7d0ab11df4538c9e48217da4f56a724a371c"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 163, de 9 de setembro de 2025
@@ -152,7 +152,7 @@ XXII - geologia;
 
 XXIII - leilão;
 
-XXIV - medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto- socorro;
+XXIV - medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
 
 XXV - nutricionismo e dietética;
 

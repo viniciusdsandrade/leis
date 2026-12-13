@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7647"
 data: 2014-06-27
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DOS DEFICIENTES FÍSICOS DE FLEXEIRAS &#8211; ADEFLEX."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DOS DEFICIENTES FÍSICOS DE FLEXEIRAS – ADEFLEX."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/406"

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 MENSAGEM N° 093/2016-ALE EXCELENTISSIMO SENHOR GOVERNADOR DO ESTADO,
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência que promulgou, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, a Lei n° 3.806, de 17 de maio de 2016, que "Declara de utilidade pública a As- sociação São Thiago do Bom Serazinho - ASTBS, com sede no Município de Porto Ve- lho" e encaminha cópia em anexo para a devida publicação no Diário Oficial do Estado.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência que promulgou, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, a Lei n° 3.806, de 17 de maio de 2016, que "Declara de utilidade pública a Associação São Thiago do Bom Serazinho - ASTBS, com sede no Município de Porto Velho" e encaminha cópia em anexo para a devida publicação no Diário Oficial do Estado.
 
 Presidente -ALE/RO RECEBIDO NA DIEL Em 19/05 /1 Horas 03 : 45 Por:
 

@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.599 ' de 05 de junho de 19 92
 
-Concede abono provisório aos servido- res do Poder Executivo, e dá outras providências.
+Concede abono provisório aos servidores do Poder Executivo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 12** - Fica concedido aos servidores do Poder Exe- cutivo, civis e militares, ativos e inativos, que percebam, a qual- quer título, remuneração igual ou inferior a Cr$ 1.400.000,00 ( hum milhão e quatrocentos mil cruzeiros), um abono provisório de Cr$ 100.000,00 (cem mil cruzeiros).
+**Art. 12** - Fica concedido aos servidores do Poder Executivo, civis e militares, ativos e inativos, que percebam, a qualquer título, remuneração igual ou inferior a Cr$ 1.400.000,00 ( hum milhão e quatrocentos mil cruzeiros), um abono provisório de Cr$ 100.000,00 (cem mil cruzeiros).
 
-**Art. 22** - Aos servidores que percebam até Cr$ 96.000,00 (noventa e seis mil cruzeiros), fica concedido abono com- plementar de modo que nenhuma remuneração fique inferior ao valor do salário mínimo nacional vigente no mês de maio de 1992.
+**Art. 22** - Aos servidores que percebam até Cr$ 96.000,00 (noventa e seis mil cruzeiros), fica concedido abono complementar de modo que nenhuma remuneração fique inferior ao valor do salário mínimo nacional vigente no mês de maio de 1992.
 
-**Art. 32** - O abono e sua complementação incidirão so- bre a remuneração do mês de maio para os que percebam até Cr$ 250.000,00 (duzentos e cinquenta mil cruzeiros) e sobre a remunera- ção do mês de junho para os que percebam acima de Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros), observado o limite do art. 12, desta Lei.
+**Art. 32** - O abono e sua complementação incidirão sobre a remuneração do mês de maio para os que percebam até Cr$ 250.000,00 (duzentos e cinquenta mil cruzeiros) e sobre a remuneração do mês de junho para os que percebam acima de Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros), observado o limite do art. 12, desta Lei.
 
-**§ 12** - Os servidores que percebam remuneração inferi- or a Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros) e superior a Cr$ 250.000.00 (duzentos e cinquenta mil cruzeiros) passarão a perceber Cr$ 350.000,00 (trerentoe e cin~crureiroe)~ maio
+**§ 12** - Os servidores que percebam remuneração inferior a Cr$ 350.000,00 (trezentos e cinquenta mil cruzeiros) e superior a Cr$ 250.000.00 (duzentos e cinquenta mil cruzeiros) passarão a perceber Cr$ 350.000,00 (trerentoe e cin~crureiroe)~ maio
 
 CAE/nvs
 

@@ -109,7 +109,7 @@ VII - Unidade de Manejo 1.1.7 - áreas indicadas para manejo florestal de baixo 
 
 7 -
 
-ASSEMBLEIA LEGISLATIVA propriedades, excluídos os projetos de assentamento, com situação fundiária em partes dessas áreas indefinida ou não georreferenciadas pelo cadastro do Instituto Nacional de Colonização e Reforma Agrária - INCRA, subdivididas nas unidades de manejo, a seguir estabelecidas: 1 - Unidade de Manejo 1.2.1 - áreas para consolidação e intensificação do uso da terra em sistemas agrícolas e pecuários, com facilidade de acesso e escoamento da produção, condições sócio- econômicas favoráveis à exploração agrícola ou pecuária ou para implantação de sistemas mais intensivos em tecnologia, recomendadas para estas condições ambientais.
+ASSEMBLEIA LEGISLATIVA propriedades, excluídos os projetos de assentamento, com situação fundiária em partes dessas áreas indefinida ou não georreferenciadas pelo cadastro do Instituto Nacional de Colonização e Reforma Agrária - INCRA, subdivididas nas unidades de manejo, a seguir estabelecidas: 1 - Unidade de Manejo 1.2.1 - áreas para consolidação e intensificação do uso da terra em sistemas agrícolas e pecuários, com facilidade de acesso e escoamento da produção, condições sócio-econômicas favoráveis à exploração agrícola ou pecuária ou para implantação de sistemas mais intensivos em tecnologia, recomendadas para estas condições ambientais.
 
 II - Unidade de Manejo 1.2.2 - áreas com condições de média vulnerabilidade dos recursos naturais, bom acesso ao longo das BRs e dificuldade relativa de acesso nas demais áreas, que deverá ser consolidado com o desenvolvimento de sistemas agropecuários intensivos nas áreas planas e de solos bem drenados e nas demais áreas recomenda-se a conversão das práticas de produção atuais em sistemas agrícolas e pecuários mais sustentáveis ou inserção de novas práticas de manejo agroflorestal, recomendadas para estas condições ambientais.
 
@@ -131,7 +131,7 @@ II - apoiar a elaboração e a implementação dos planos de manejo e outros ins
 
 III - implementar ações de efetiva demarcação, sinalização, monitoramento e fiscalização necessárias para assegurar a integridade de cada área;
 
-IV - executar ações continuas de mapeamento, análise e gestão de conflitos sócio- ambientais;
+IV - executar ações continuas de mapeamento, análise e gestão de conflitos sócio-ambientais;
 
 V - fortalecer as iniciativas de mobilização social e capacitação gerencial das comunidades e organizações representativas, com o objetivo de integrar a gestão do território, bem como as alternativas econômicas sustentáveis e melhorias nas condições de vida da comunidade;
 

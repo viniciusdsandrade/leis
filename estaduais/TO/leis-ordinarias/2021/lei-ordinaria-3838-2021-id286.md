@@ -21,7 +21,7 @@ O Vice - Governador do Estado do Tocantins, no exercício das atribuições da C
 
 **Art. 1º** Os cargos de provimento em Comissão de Natureza Especial, que têm por finalidade a prestação de serviços de direção, chefia e assessoramento, exclusivamente, à Mesa Diretora, às Lideranças, e às Comissões Permanentes, com os símbolos, quantitativos, níveis e remuneração, são os constantes do Anexos I e II, desta Lei.
 
-**Art. 2º** Os cargos de provimento em Comissão do grupo de assessoramento político- parlamentar, com os símbolos, níveis e quantitativos, são os constantes do Anexo III desta Lei.
+**Art. 2º** Os cargos de provimento em Comissão do grupo de assessoramento político-parlamentar, com os símbolos, níveis e quantitativos, são os constantes do Anexo III desta Lei.
 
 **Art. 3º** A remuneração atribuída aos cargos de provimento em comissão de que trata o
 
@@ -55,11 +55,11 @@ Símbolo Vencimento Representação Remuneração CNE-1 5.437,50 1.812,50 7.250,
 
 ANEXO III À LEI Nº 3.838, DE 21 DE DEZEMBRO DE 2021.
 
-TABELA DE CARGOS EM COMISSÃO DO GRUPO DE ASSESSORAMENTO POLÍTICO- PARLAMENTAR - GAPP
+TABELA DE CARGOS EM COMISSÃO DO GRUPO DE ASSESSORAMENTO POLÍTICO-PARLAMENTAR - GAPP
 
 GABINETE PARLAMENTAR Denominação Nível Símbolo Qtde Ajudante de Gabinete Parlamentar Pleno CNE CNE-1 24 Assistente Parlamentar de Imprensa - GAPP-6 24 Denominação Nível Símbolo Qtde/Gabinete SECRETÁRIO PARLAMENTAR SP-1 GAPP-1 15 SECRETÁRIO PARLAMENTAR SP-2 GAPP-2 18 SECRETÁRIO PARLAMENTAR SP-3 GAPP-3 21 SECRETÁRIO PARLAMENTAR SP-4 GAPP-4 23 SECRETÁRIO PARLAMENTAR SP-5 GAPP-5 26 SECRETÁRIO PARLAMENTAR SP-6 GAPP-6 29 SECRETÁRIO PARLAMENTAR SP-7 GAPP-7 32 SECRETÁRIO PARLAMENTAR SP-8 GAPP-8 37 SECRETÁRIO PARLAMENTAR SP-9 GAPP-9 40 SECRETÁRIO PARLAMENTAR SP-10 GAPP-10 43 SECRETÁRIO PARLAMENTAR SP-11 GAPP-11 47 SECRETÁRIO PARLAMENTAR SP-12 GAPP-12 52 SECRETÁRIO PARLAMENTAR SP-13 GAPP-13 60
 
-ANEXO IV À LEI Nº 3.838, DE 21 DE DEZEMBRO DE 2021. TABELA DE VALORES DOS CARGOS DO GRUPO DE ASSESSORAMENTO POLÍTICO- PARLAMENTAR - GAPP Símbolo Vencimento Representação Remuneração GAPP-1 3.825,00 1.275,00 5.100,00 GAPP-2 3.150,00 1.050,00 4.200,00 GAPP-3 2.700,00 900,00 3.600,00 GAPP-4 2.475,00 825,00 3.300,00 GAPP-5 2.250,00 750,00 3.000,00 GAPP-6 2.025,00 675,00 2.700,00 GAPP-7 2.140,00 600,00 2.400,00 GAPP-8 1.575,00 525,00 2.100,00 GAPP-9 1.462,50 487,50 1.950,00 GAPP-10 1.350,00 450,00 1.800,00 GAPP-11 1.237,50 412,50 1.650,00 GAPP-12 1.125,00 375,00 1.500,00 GAPP-13 975,00 325,00 1.300,00
+ANEXO IV À LEI Nº 3.838, DE 21 DE DEZEMBRO DE 2021. TABELA DE VALORES DOS CARGOS DO GRUPO DE ASSESSORAMENTO POLÍTICO-PARLAMENTAR - GAPP Símbolo Vencimento Representação Remuneração GAPP-1 3.825,00 1.275,00 5.100,00 GAPP-2 3.150,00 1.050,00 4.200,00 GAPP-3 2.700,00 900,00 3.600,00 GAPP-4 2.475,00 825,00 3.300,00 GAPP-5 2.250,00 750,00 3.000,00 GAPP-6 2.025,00 675,00 2.700,00 GAPP-7 2.140,00 600,00 2.400,00 GAPP-8 1.575,00 525,00 2.100,00 GAPP-9 1.462,50 487,50 1.950,00 GAPP-10 1.350,00 450,00 1.800,00 GAPP-11 1.237,50 412,50 1.650,00 GAPP-12 1.125,00 375,00 1.500,00 GAPP-13 975,00 325,00 1.300,00
 
 ANEXO V AO AUTÓGRAFO DE LEI Nº 45, de 15 de dezembro de 2021.
 

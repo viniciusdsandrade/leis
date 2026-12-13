@@ -23,7 +23,7 @@ O GOVERNO DO ESTADO DA PARAÍBA :
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - É concedida pensão especial à conta do Tesouro Estadual, a MARIA DA GLÓRIA DE QUEIROZ FERNANDES ARAÚJO, viúva do ex- servidor estadual Clidenor do Egito Araújo.
+**Art. 1°** - É concedida pensão especial à conta do Tesouro Estadual, a MARIA DA GLÓRIA DE QUEIROZ FERNANDES ARAÚJO, viúva do ex-servidor estadual Clidenor do Egito Araújo.
 
 **Art. 2º** - O valor da pensão estabelecida nesta lei corresponderá ao vencimento básico do cargo, Símbolo SE-4, do Quadro de Direção da Administração Direta do Estado.
 

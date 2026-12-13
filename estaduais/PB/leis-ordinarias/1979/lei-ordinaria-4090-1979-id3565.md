@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.10** - Fica reconhecida de utilida de pública a Sociedade de Proteção e Assistência à Ma ternidade e à Infância de Itstuba, com sede na cidade do mesmo nome e foro na Comarca de Ingá, neste Estado.
 
-**Art.28** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em con trário. Palácio do Governo do Esta- do da Paraíba, em J. Pessoa, 17 de setembro de 1979,910 da Proclamação da República. Sancio 3 TARCISTO DE MIRANDA BURITI Ahanias Pordeus Cad Tha /
+**Art.28** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em con trário. Palácio do Governo do Estado da Paraíba, em J. Pessoa, 17 de setembro de 1979,910 da Proclamação da República. Sancio 3 TARCISTO DE MIRANDA BURITI Ahanias Pordeus Cad Tha /
 
 ·9

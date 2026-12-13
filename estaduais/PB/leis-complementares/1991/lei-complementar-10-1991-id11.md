@@ -23,7 +23,7 @@ art. 62 da Lel~Complementar n2 01/90.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA,
 
-Faço saber que a Assembléia Legislativa decreta e eu, com base no § 72, do art. 65, da Constituição do Estado da Pa- raíba, promulgo a seguinte Lei Complementar:
+Faço saber que a Assembléia Legislativa decreta e eu, com base no § 72, do art. 65, da Constituição do Estado da Paraíba, promulgo a seguinte Lei Complementar:
 
 **Art. 12** - O§ 12, do ar~. 62 da Lei e omp 1 emen t a r n2 01/90, passa a ter a seguinte redação:
 
@@ -35,9 +35,9 @@ Faço saber que a Assembléia Legislativa decreta e eu, com base no § 72, do ar
 
 **Art. 32** - Revogam-se as disposições em contrário.
 
-PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARA- ÍBA, em João Pessoa, 01 de agosto de 19~1; 103º da Proclamação da RepÚb 1 1 ca.
+PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, em João Pessoa, 01 de agosto de 19~1; 103º da Proclamação da RepÚb 1 1 ca.
 
-O PRESIDENTE DA ASSEMlt.ilA LEGISLATIVA DO ESTA- DO DA PARA]BA, no.uso d•• etrl,bulçÕes qu•· lhe são conferld•a pelo ·:!lnC!•o KVl.do •rli 17 d• R9soluçêo.n• 321·, d• OS d• detfftiro cl• i1t~l.,fRe1IJMnl- .Interno), ••solv•··
+O PRESIDENTE DA ASSEMlt.ilA LEGISLATIVA DO ESTADO DA PARA]BA, no.uso d•• etrl,bulçÕes qu•· lhe são conferld•a pelo ·:!lnC!•o KVl.do •rli 17 d• R9soluçêo.n• 321·, d• OS d• detfftiro cl• i1t~l.,fRe1IJMnl- .Interno), ••solv•··
 
 nCHNar t ...J.asio Especlel plrl e1eilml.,1r a 11 lua- 'içict .·•conÔfttlcO-aocl•I do• lrabelhadores agrléotaa da r•uliio c•navl - eira do lefado; COf9910•I• dos ••g~lnla• .mt11Ttiroa1 T ITULARl!S SUPLENTES Dap,80SCO CARNEIROtPf4lBI Osp,JOSE FELIÇIANO(Pto1>81 Dep,NOMINANDO DINIZIPRNI Oap,GERV~SIO ""IA(PRNI Dail•••~o 1 ALMEIDACPc4.oal Oep,CHICO LOPES(PTI
 

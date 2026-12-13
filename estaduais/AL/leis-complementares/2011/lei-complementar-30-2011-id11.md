@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Complementar"
 numero: "30"
 data: 2011-12-15
-ementa: "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO VALE DO PARAÍBA &#8211; RMVP, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO VALE DO PARAÍBA &#8211; RMVP E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DO VALE DO PARAÍBA – RMVP, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DO VALE DO PARAÍBA – RMVP E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/11"
@@ -45,7 +45,7 @@ c) supervisão, controle e avaliação da eficácia da ação pública metropoli
 
 I – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;
 
-II – na ordenação territorial de atividades, compreendendo o planejamento físico- territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;
+II – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;
 
 III – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;
 

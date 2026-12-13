@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 6890 , PLO 168
 fonte: "https://sapl.campinas.sp.leg.br/norma/22867"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1955/22867/22867_texto_integral.pdf"
 sha256_fonte: "881d88be7f87ce090639a57294374757997f70d0438090b61680a0673db68776"
-sha256_texto: "dbfa5c3e4290400fb20b7832f3ff8f70bd83891f8f94007d654a204c820a460c"
+sha256_texto: "c2f51cd09f80b665725e70242f7a5a9be38b15fc1b69325139986f589ad08aa3"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,6 +19,6 @@ baixado_em: "2026-10-30"
 
 LEI N°. 1319, DE 30 DE AGOSTO DE 1955 AUTORIZA O EXECUTIVO A ERGUER UM MONUMENTO A GETÚLIO VARGAS, O MÁRTIR DA LIBERTAÇÃO ECONOMIA DO BRASIL
 
-A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei: Artigo 1º. - Fica o Executivo autorizado a erguer um monumento a Getúlio Vargas, na Praça do Trabalhador. § único - O monumento de que trata o presente artigo deverá ter a seguinte inscrição: "A Getúlio Vargas, o mártir da libertação econômica do Brasil, o Município de Campinas". Artigo 2º. - As despesas com a execução da presente Lei correrão por conta de crédito especial, cuja abertura deverá ser proposta a Câmara pelo Prefeito dentro do prazo máximo de 60 (sessenta) dias. Artigo 3°. - Esta Lei entrará em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei: Artigo 1º. - Fica o Executivo autorizado a erguer um monumento a Getúlio Vargas, na Praça do Trabalhador. § único - O monumento de que trata o presente artigo deverá ter a seguinte inscrição: "A Getúlio Vargas, o mártir da libertação econômica do Brasil, o Município de Campinas". Artigo 2º. - As despesas com a execução da presente Lei correrão por conta de crédito especial, cuja abertura deverá ser proposta a Câmara pelo Prefeito dentro do prazo máximo de 60 (sessenta) dias. Artigo 3°. - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 30 de agosto de 1955 A. MENDONÇA DE BARROS Prefeito Municipal. Publicada no Departamento do Expediente da Prefeitura Municipal, em 30 de agosto de 1955 Diretor ADMAR MAIA

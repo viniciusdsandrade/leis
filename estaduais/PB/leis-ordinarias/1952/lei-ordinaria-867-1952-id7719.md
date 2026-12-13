@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 LEI Nº 867, de 30 de dezembro de 1952. Considera de utilidade pública o "Instituto Alice de Azevedo".
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Iei: Art. lº - Fica considerado de utilidade pública Avenida Vasco da Gama, 982 , "Instituto Alice de Azevêdo", sediado à nesta cidade de Joño Pessoa.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei: Art. lº - Fica considerado de utilidade pública Avenida Vasco da Gama, 982 , "Instituto Alice de Azevêdo", sediado à nesta cidade de Joño Pessoa.
 
-**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João Peg son, 30 de dezembro de 1952; 64º da Proclamação da República. JOSÉ AMERICO Osías Nacre Gomes (Publicada no "Diário Oficial" de 3.1.53). 1 " 1 " " " " 1 IEI N° 868, de 30 de dezembro de 1952. Reconhece de utilidade pública Ascociação dos identadores de Cona da Paraí- ba •
+**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João Peg son, 30 de dezembro de 1952; 64º da Proclamação da República. JOSÉ AMERICO Osías Nacre Gomes (Publicada no "Diário Oficial" de 3.1.53). 1 " 1 " " " " 1 IEI N° 868, de 30 de dezembro de 1952. Reconhece de utilidade pública Ascociação dos identadores de Cona da Paraíba •

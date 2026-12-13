@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142067
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142067/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142067"
-sha256_texto: "cea90675fc16bd39801789c5cec6abe863651231b452eeab39586d7c337241dc"
+sha256_texto: "129dcdbb47467cde226fefc8cf191ea83418c3946ba7861d61d52f60ca0c02d5"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98436, de 6 de dezembro de 2024
@@ -125,7 +125,7 @@ sais; dinoseb (ISO), seus sais ou seus ésteres; dibrometo de etileno (ISO) (1,2
 
 3808.91 -- Inseticidas 3808.92 -- Fungicidas 3808.93 -- Herbicidas, inibidores de germinação e reguladores de crescimento para plantas 3808.94 -- Desinfetantes 3808.99 -- Outros
 
-24. Diante dos fatos supracitados, sobre a atuação do produto como fungicida, agente bactericida e contra vírus, será necessária a utilização da RGI/SH 3 c), em razão da impossibilidade de utilização da RGI/SH 3 a), por ter duas subposições consideradas específicas, e da RGI/SH 3 b), por não ser possível determinar a atuação que confira essencialidade a mercadoria. Logo, conclui- se que a mercadoria está enquadrada na subposição situada em último lugar na ordem numérica, 3808.94. Essa subposição desdobra-se em dois itens da seguinte forma:
+24. Diante dos fatos supracitados, sobre a atuação do produto como fungicida, agente bactericida e contra vírus, será necessária a utilização da RGI/SH 3 c), em razão da impossibilidade de utilização da RGI/SH 3 a), por ter duas subposições consideradas específicas, e da RGI/SH 3 b), por não ser possível determinar a atuação que confira essencialidade a mercadoria. Logo, conclui-se que a mercadoria está enquadrada na subposição situada em último lugar na ordem numérica, 3808.94. Essa subposição desdobra-se em dois itens da seguinte forma:
 
 3808.94.1 Apresentados em formas ou embalagens exclusivamente para uso direto em aplicações domissanitárias 3808.94.2 Apresentados de outro modo
 

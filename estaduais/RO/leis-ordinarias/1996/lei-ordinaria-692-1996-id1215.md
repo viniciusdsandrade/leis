@@ -17,7 +17,7 @@ T"
 
 LEI N° 692 , DE 27 DE DEZEMBRO DE 1996.
 
-Define os limites da Reserva Extrativista Jaci-Paraná, localizada nos municípios de Porto Velho, Campo Novo de Rondônia e Nova Ma- moré, no Estado de Rondônia, criado através do Decreto n° 7335, de 17 de janeiro de 1996, e dá outras providências.
+Define os limites da Reserva Extrativista Jaci-Paraná, localizada nos municípios de Porto Velho, Campo Novo de Rondônia e Nova Mamoré, no Estado de Rondônia, criado através do Decreto n° 7335, de 17 de janeiro de 1996, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

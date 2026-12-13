@@ -38,7 +38,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.065860/2003-91 / 216760115</p>
   <p class="dou-paragraph" >2112 - REG. COSMÉTICOS - Inclusão de apresentação / 0785823/24-7</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >REPELENTE DE INSETOS REPELMAX ULTRA</p>
   <p class="dou-paragraph" >25351.184731/2016-49 / 251160042</p>
   <p class="dou-paragraph" >2110 - REG. COSMÉTICOS - Alteração de especificação microbiológica e/ou físico-química de Produto Registrado sem alteração de fórmula / 0066521/24-6</p>

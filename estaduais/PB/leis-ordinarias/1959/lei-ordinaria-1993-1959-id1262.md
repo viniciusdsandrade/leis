@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. 1,993 DE
 
 LEI N.° 17 de PEVEREIRO DE 19 59. Eleva pensão.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica elevada de l; 200,00 (duzento $ cruzeiros) para E 1.500,00 (hum mil e quinhentos cruzeiros) sais a pensão concedida a De Joana Freire de Amcrin Caldas, viů va do ex-Juiz de Direito, José Guilherme de Sousa Caldas,
 

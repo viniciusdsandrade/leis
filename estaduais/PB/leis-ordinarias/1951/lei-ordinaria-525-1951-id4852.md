@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N. 525 de 8 de fevereiro de 19 51. Autoriza o Govêrno 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1¼ - Fica o Govêrno do Istado autori- zado a efetuar, com o Banco do Brasil S/A, outras institui - ções de crédito ou sociedades sediadas no País, um emprésti- mo a longo prazo, destinado a aplicações reprodutivas, até a importância de @ 100.000.000,00 ( cem milhões de cruzeiros).
+Art. 1¼ - Fica o Govêrno do Istado autorizado a efetuar, com o Banco do Brasil S/A, outras institui - ções de crédito ou sociedades sediadas no País, um empréstimo a longo prazo, destinado a aplicações reprodutivas, até a importância de @ 100.000.000,00 ( cem milhões de cruzeiros).
 
 **Art. 20** - O empréstimo em causa terá, obri gatoriamente, a seguinte aplicação:
 
@@ -27,7 +27,7 @@ a) - financiamento da lavoura e da pecuária;
 
 b) - aquísição de máquinas agrícolas para revenda pelo prêço de custo, a agricultures, acrescido das despesas realizadas com a compra;
 
-c) - aquisição de produtos de outros Esta- dos, estocando-os para beneficiamento, quando necessario, vi sando o barateamento do custo de vida (art. 102 da Constitui ção Estadual);
+c) - aquisição de produtos de outros Estados, estocando-os para beneficiamento, quando necessario, vi sando o barateamento do custo de vida (art. 102 da Constitui ção Estadual);
 
 d) - incentivo e amparo ao cooperativismo (art. 103 da Constituição);
 
@@ -41,4 +41,4 @@ Publicada no DIÁBIO OFICIAL desta data. SECRETABIA DO GOVERNO, 10=fevereiro-195
 
 g) - amparo e incentivo à industria da peg ca;
 
-h) - autras finalidades de caráter reprodu tivo. Art. Be - Fica o Govêrno do Estado autori- zado, ainda, a regulamentar a presente lei, que entrará em vigôr na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da Republica.
+h) - autras finalidades de caráter reprodu tivo. Art. Be - Fica o Govêrno do Estado autorizado, ainda, a regulamentar a presente lei, que entrará em vigôr na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da Republica.

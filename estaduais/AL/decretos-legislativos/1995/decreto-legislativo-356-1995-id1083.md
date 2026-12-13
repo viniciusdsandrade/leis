@@ -23,9 +23,9 @@ maio CRIA COMISSÃO PARLAMENTAR DE INQUERITO.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 1º** - Fica criada de acordo com § 3º do Art. 83 da Consti tuição do Estado de ALagoas, combinado com o Art. 128 do Regimen- to Interno da Assembléia Legislativa, uma Comissão Parlamentar de Inquérito, composta de 05 (cinco) Senhores Deputados, para no pra zo de 180 dias, apurar as irregularidades existentes na Secreta- ria da Fazenda que impedem a cobrança da dívida ativa, o incenti- vo a morosidade da apreciação dos processos pelo Conselho Tributá rio Estadual e as causas da sonegação de 50% (cinquenta por cento) da arrecadação da Receita Estadual.
+**Art. 1º** - Fica criada de acordo com § 3º do Art. 83 da Consti tuição do Estado de ALagoas, combinado com o Art. 128 do Regimento Interno da Assembléia Legislativa, uma Comissão Parlamentar de Inquérito, composta de 05 (cinco) Senhores Deputados, para no pra zo de 180 dias, apurar as irregularidades existentes na Secretaria da Fazenda que impedem a cobrança da dívida ativa, o incentivo a morosidade da apreciação dos processos pelo Conselho Tributá rio Estadual e as causas da sonegação de 50% (cinquenta por cento) da arrecadação da Receita Estadual.
 
-**Art. 22** = Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLéIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 02 de maio de 1995. PRESIDENTE 1º VICE-PRESIDENTE 29 VICE-PRESIDENTE 39 VICE-PRESIDENTE mélio 19 SECRETÁRIO
+**Art. 22** = Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLéIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 02 de maio de 1995. PRESIDENTE 1º VICE-PRESIDENTE 29 VICE-PRESIDENTE 39 VICE-PRESIDENTE mélio 19 SECRETÁRIO
 
 22 SECRETÁRIO 3º SECRETÁRIO 42 SECRETÁRIO
 

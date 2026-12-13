@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GILBE
 fonte: "https://sapl.campinas.sp.leg.br/norma/3061"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3061/3061_texto_integral.pdf"
 sha256_fonte: "49e690dc0195065b22eeeac9833d85005da1ffd2c11347cbed04d0f34a023029"
-sha256_texto: "d070c6f58d7f184387d5fe1aa66a985492b50c81499036332d65adca7d3f4570"
+sha256_texto: "6c92afde7f38d07a7344ba0c1e70f87ff592a0fd47a1bf22bdc961046d84c7ab"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.774 DE 26 DE NOVEMBRO DE 2003 DENOMINA PRAÇA SANTA JOAQUINA DE VEDR
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Santa Joaquina de Vedruna, a Praça 04 do Arruamento e Loteamento Jardim São Marcos, perimetrada pelas: Rua José Segallio Filho, Rua Antonio Exel e Rua Mercedes Passos Tozzi.
+**Art. 1º** - Fica denominada Praça Santa Joaquina de Vedruna, a Praça 04 do Arruamento e Loteamento Jardim São Marcos, perimetrada pelas: Rua José Segallio Filho, Rua Antonio Exel e Rua Mercedes Passos Tozzi.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3759 Autoria: Vereador Gilberto Rodrigues
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3759 Autoria: Vereador Gilberto Rodrigues

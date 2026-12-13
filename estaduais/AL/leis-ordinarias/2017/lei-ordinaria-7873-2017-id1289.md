@@ -23,7 +23,7 @@ ASSEGURA O DIREITO AO PARTO HUMANIZADO NOS ESTABELECIMENTOS PÚBLICOS DE SAÚDE 
 
 **Art. 2º** - Para os efeitos desta lei, ter-se-á por parto humanizado, ou assistência humanizada ao parto, o atendimento que:
 
-I - Não comprometer a segurança do processo, nem a saúde da parturiente ou do recém- nascido;
+I - Não comprometer a segurança do processo, nem a saúde da parturiente ou do recém-nascido;
 
 II - Só adotar rotinas e procedimentos cuja extensão e conteúdo tenham sido objeto de revisão e avaliação científica por parte da Organização Mundial da Saúde - OMS ou de outras instituições de excelência reconhecida;
 

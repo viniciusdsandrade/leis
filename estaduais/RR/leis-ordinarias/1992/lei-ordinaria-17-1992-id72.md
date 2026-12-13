@@ -63,7 +63,7 @@ b) 2 (dois) representantes dos secretários Municipais de Saúde do Estado de Ro
 
 O - (VETADO)
 
-D) - 4 (QUATRO) REPRESENTANTES DE PRESTADO- RES DE SERVIÇOS DE SAÚDE, SENDO 1 (UM) DELES DA FUNDAÇÃO NACIONAL DE Saúde, 1 (UM) da Fundação Nacional do Índio, 1 (um) das Forças Arma das e 1 (UM) DO INAMPS/MS i
+D) - 4 (QUATRO) REPRESENTANTES DE PRESTADORES DE SERVIÇOS DE SAÚDE, SENDO 1 (UM) DELES DA FUNDAÇÃO NACIONAL DE Saúde, 1 (UM) da Fundação Nacional do Índio, 1 (um) das Forças Arma das e 1 (UM) DO INAMPS/MS i
 
 GOVER\0 DO ESTADO DE RORAIMA
 

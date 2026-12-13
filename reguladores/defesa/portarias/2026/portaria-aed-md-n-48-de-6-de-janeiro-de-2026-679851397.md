@@ -66,7 +66,7 @@ II - edição de revista científica na área de Defesa;
 
 III - publicação de artigos em revistas científicas da área de Defesa pelos integrantes do Corpo Permanente das escolas;
 
-IV - produção de livros, periódicos, artigos de opinião, análises de conjuntura e reﬂexões sobre temas de interesse da Defesa Nacional, do Desenvolvimento Nacional e da Segurança Internacional, em proveito próprio, do Ministério da Defesa ou de outras instituições;
+IV - produção de livros, periódicos, artigos de opinião, análises de conjuntura e reflexões sobre temas de interesse da Defesa Nacional, do Desenvolvimento Nacional e da Segurança Internacional, em proveito próprio, do Ministério da Defesa ou de outras instituições;
 
 V - disseminação do conhecimento obtido nos eventos organizados com pesquisadores nacionais e internacionais sobre temas de interesse da Defesa Nacional, do Desenvolvimento Nacional e da Segurança Internacional;
 

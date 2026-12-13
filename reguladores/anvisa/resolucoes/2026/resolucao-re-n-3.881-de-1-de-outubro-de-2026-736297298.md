@@ -160,7 +160,7 @@ Família BD Phoenix
 
 8437 - IVD - Notificação de produtos em família Classe II / 0923647261
 
-BD Vacutainer® LH PST II Blood Collection Tubes
+BD Vacutainer® LH PST™ II Blood Collection Tubes
 
 25351.163222/2026-21 / 10033430922
 
@@ -1492,7 +1492,7 @@ CADEIRA DE BANHO ZIMEDICAL
 
 pro health holder inovações e equipamentos médicos ltda / 49.168.494/0001-07
 
-KIT CÂNULA FREEDOM DS
+KIT CÂNULA FREEDOM DS™
 
 25351.152458/2026-31 / 82996839001
 

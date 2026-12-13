@@ -21,7 +21,7 @@ LEI N.° 3.124 , de 12 de de 19 63 dezembro Autoriza o Governo do Esta do a abri
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica autorizado o Chefe do Poder Executi vo a abrir o crédito especial de M 60.000,00 (sessenta mil cruzei ros) destinado a atender, no corrente exercício, ao encargo cria- do pela Lei n° 3.010, de 17 de abril de 1963, que elevou a subven ção concedida à Sociedade de Amparo aos Estudantes, de Remigio , рала @ 120.000,00 (cento e vinte mil cruzeiros) anuais.
+**Art. 1°** - Fica autorizado o Chefe do Poder Executi vo a abrir o crédito especial de M 60.000,00 (sessenta mil cruzei ros) destinado a atender, no corrente exercício, ao encargo criado pela Lei n° 3.010, de 17 de abril de 1963, que elevou a subven ção concedida à Sociedade de Amparo aos Estudantes, de Remigio , рала @ 120.000,00 (cento e vinte mil cruzeiros) anuais.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,12 de dezembro de 1963; 75º da Proclamação da Répública, eatt
 

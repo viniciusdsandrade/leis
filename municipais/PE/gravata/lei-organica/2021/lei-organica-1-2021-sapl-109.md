@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.gravata.pe.leg.br/norma/109"
 fonte_texto: "https://sapl.gravata.pe.leg.br/media/sapl/public/normajuridica/2021/109/lei_organica_gravata.pdf"
 sha256_fonte: "32e27bad6388aa95cf2ae22558689c3288faa6fc15a4533a136cd665b14d9e77"
-sha256_texto: "2ac76acec67144249868b6ffbdf9e883a43d5af867252ac34788c2f1fdd535ac"
+sha256_texto: "81c04954ca7adc1c1719ffd35114e3b9dbdb7625820072b167cc0de8d524b959"
 baixado_em: "2026-10-15"
 ---
 
@@ -599,7 +599,7 @@ exame e apreciação, podendo ser questionada
 
 Diretora da Câmara Municipal; legitimidade, na forma da lei. financeiras e orçamentárias. do Estado e compreenderá: Vereadores.
 
-Parágrato Único - Sempre que o Prefeito público, a Câmara o receberá, em reunião previamente manifestar o Propósito de expor assuntos de interesse relatório, a situação em que se encontram os assuntos especial, o Prefeito do Município, que informará através de trinta de março, a Câmara elegerá uma Comissão para torná- las, com acesso e poderes para examinar a escrituração e os
+Parágrato Único - Sempre que o Prefeito público, a Câmara o receberá, em reunião previamente manifestar o Propósito de expor assuntos de interesse relatório, a situação em que se encontram os assuntos especial, o Prefeito do Município, que informará através de trinta de março, a Câmara elegerá uma Comissão para torná-las, com acesso e poderes para examinar a escrituração e os
 
 **Art. 56** - Anualmente, dentro de noventa dias do inicio do período legislativo, a Câmara receberá, em sessão
 
@@ -1003,7 +1003,7 @@ garantida a participação de mulheres representadas da tratar de questões rela
 
 **Art. 112** - Aos maiores de sessenta e cinco anos inclusive para habitação no atendimento específico à mulher.
 
-**Art. 111** - O Município concederá, na forma que a lei dispuser licença remunerada aos servidores que fizerem programas destinados aos meninos de rua, visando à sua re- inserção no processo social, garantindo-lhes educação, sob a
+**Art. 111** - O Município concederá, na forma que a lei dispuser licença remunerada aos servidores que fizerem programas destinados aos meninos de rua, visando à sua reinserção no processo social, garantindo-lhes educação, sob a
 
 **Art. 110** - O Município incentivará e desenvolverá atribuições cumprirão o princípio da política de atendimento Distritais ou de Bairros, os quais, no conjunto de suas
 

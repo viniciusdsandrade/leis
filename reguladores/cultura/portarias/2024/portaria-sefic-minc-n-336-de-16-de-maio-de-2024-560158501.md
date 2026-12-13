@@ -103,7 +103,7 @@ Valor total atual: R$ 258.445,00
 
 212846 - São Paulo Chamber Festival
 
-S.O. PRODUÃÂÃÂES LTDA
+S.O. PRODUÇÕES LTDA
 
 CNPJ/CPF: 39.695.403/0001-38
 

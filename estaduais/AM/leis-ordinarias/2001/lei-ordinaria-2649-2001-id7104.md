@@ -23,8 +23,8 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-Art. 1­º ­ Fica concedido o Titulo de Cidadão do Amazonas ao Sr. Evaristo Pereira de Melo.
+Art. 1-º - Fica concedido o Titulo de Cidadão do Amazonas ao Sr. Evaristo Pereira de Melo.
 
-**Art. 2.º** ­ Esta lei entrará em vigor na data de sua publicação.
+**Art. 2.º** - Esta lei entrará em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950, Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46 www.ale.am.gov.br

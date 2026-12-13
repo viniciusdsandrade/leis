@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA 571 de 1l de outubro de 19 51.
 
-LEI N. Concede auxílio à Casa do Estu- dante da Paraiba.
+LEI N. Concede auxílio à Casa do Estudante da Paraiba.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

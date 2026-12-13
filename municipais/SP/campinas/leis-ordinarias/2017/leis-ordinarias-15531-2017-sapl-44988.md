@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/44988"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44988/44988_texto_integral.pdf"
 sha256_fonte: "2a8d4e6ea74dc79d41d570da61720f28146995cdf2971ff819f08f80f6e3b3da"
-sha256_texto: "01b9e35bf041a3bd1d3d152a7ffedbb7eadc596734dd7a9768ad2050619d178e"
+sha256_texto: "f0bbcbf701c46987f0a5e4f6989c9b5db2c144255ccd0795f4f9b46122757f8d"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Denomina Praça Heitor Evangelista de Souza uma praça pública do município de
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica denominado Praça Heitor Evangelista de Souza o remanescente da Praça “D” (Qt. 9254, Código Cartográfi co 3434.3217.0002, com área de 17.130,79m2) pertencente ao loteamento Parque da Figueira, situada entre a Avenida Sebastião Cury (Avenida Marginal), a Avenida Estados Unidos (Avenida 01), a Avenida Joaquim Payolla (Ruas 26 e 27) e a Rua Tremenbé (Rua 02), no mesmo loteamento.
+**Art. 1º** Fica denominado Praça Heitor Evangelista de Souza o remanescente da Praça “D” (Qt. 9254, Código Cartográfico 3434.3217.0002, com área de 17.130,79m2) pertencente ao loteamento Parque da Figueira, situada entre a Avenida Sebastião Cury (Avenida Marginal), a Avenida Estados Unidos (Avenida 01), a Avenida Joaquim Payolla (Ruas 26 e 27) e a Rua Tremenbé (Rua 02), no mesmo loteamento.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

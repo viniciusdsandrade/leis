@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/7579"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7579/7579_texto_integral.pdf"
 sha256_fonte: "f045806a630e67fced5fbf561487bc8d9da62cc9e6455d09a62718b84488a83d"
-sha256_texto: "7cad25dabba6578dca71867773c54461dfe0ca8e32cae0881d32401c98ad1eb6"
+sha256_texto: "8677d1dbae55a54c0e863511c28a9aeb2453af81033cab970b9d2024031a7ae7"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,19 +23,19 @@ LEI Nº. 12.178 DE 27 DE DEZEMBRO DE 2004 DISPÕE SOBRE O REORDENAMENTO DO CONSE
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** ­ O Conselho Municipal dos Direitos da Mulher de Campinas – CMDM – criado pela Lei 7.086, de 22 de julho de 1992, e alterado pela Lei nº. 10.181, de 16 de julho de 1999, fica reordenado nos termos desta lei.
+**Art.1º** - O Conselho Municipal dos Direitos da Mulher de Campinas – CMDM – criado pela Lei 7.086, de 22 de julho de 1992, e alterado pela Lei nº. 10.181, de 16 de julho de 1999, fica reordenado nos termos desta lei.
 
-**Art. 2º** ­ O CMDM é órgão autônomo e colegiado, de caráter permanente, propositivo, deliberativo e fiscalizador, com a finalidade de acompanhar, avaliar e monitorar as políticas e ações do governo municipal dirigida às mulheres, bem como apontar e formular as diretrizes da política municipal para a promoção da igualdade de gênero, raça/etnia e orientação sexual e o combate de toda e qualquer forma de discriminação contra a mulher.
+**Art. 2º** - O CMDM é órgão autônomo e colegiado, de caráter permanente, propositivo, deliberativo e fiscalizador, com a finalidade de acompanhar, avaliar e monitorar as políticas e ações do governo municipal dirigida às mulheres, bem como apontar e formular as diretrizes da política municipal para a promoção da igualdade de gênero, raça/etnia e orientação sexual e o combate de toda e qualquer forma de discriminação contra a mulher.
 
-**§ 1º** ­ O CMDM é órgão autônomo no que se refere ao cumprimento de suas funções e atribuições legais e que se constitui como esfera pública de debate democrático e ampliação da participação popular no âmbito do Município.
+**§ 1º** - O CMDM é órgão autônomo no que se refere ao cumprimento de suas funções e atribuições legais e que se constitui como esfera pública de debate democrático e ampliação da participação popular no âmbito do Município.
 
-**§ 2º** ­ O CMDM é vinculado, para fins orçamentários, ao Gabinete da(o) Prefeita(o), devendo o valor do crédito orçamentário anual de manutenção do CMDM corresponder ao seu planejamento anual, quando da elaboração da Lei de Diretrizes Orçamentárias – LDO – e da Lei Orçamentária Anual.
+**§ 2º** - O CMDM é vinculado, para fins orçamentários, ao Gabinete da(o) Prefeita(o), devendo o valor do crédito orçamentário anual de manutenção do CMDM corresponder ao seu planejamento anual, quando da elaboração da Lei de Diretrizes Orçamentárias – LDO – e da Lei Orçamentária Anual.
 
 #### CAPÍTULO II
 
 DAS COMPETÊNCIAS DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER
 
-**Art. 3º** ­ Compete ao CMDM:
+**Art. 3º** - Compete ao CMDM:
 
 I – elaborar o regimento interno no prazo de 60 (sessenta) dias após sua posse, estabelecendo normas de funcionamento, bem como alterar o regimento em conformidade com as regras que vier a estabelecer;
 
@@ -59,7 +59,7 @@ X – acompanhar, opinar, sugerir e deliberar sobre projetos, programas, serviç
 
 XI – acompanhar, opinar, sugerir e deliberar sobre projetos de leis municipais que visem assegurar ou ampliar os direitos das mulheres;
 
-XII – denunciar, bem como receber e examinar denúncias relativas à discriminação da mulher e violação de seus direitos e encaminhá­ las aos órgãos e/ou serviços competentes para providências cabíveis, acompanhando sua ação;
+XII – denunciar, bem como receber e examinar denúncias relativas à discriminação da mulher e violação de seus direitos e encaminhá-las aos órgãos e/ou serviços competentes para providências cabíveis, acompanhando sua ação;
 
 XIII – solicitar aos órgãos públicos federais, estaduais e municipais, certidões, atestados, informações, cópias de documentos e de expedientes e processos administrativos ou qualquer outra documentação que contribua para acompanhamento e defesa e ampliação dos direitos da mulher;
 
@@ -75,7 +75,7 @@ XVI – prestar contas das ações e recursos financeiros destinados ao CMDM, an
 
 DA COMPOSIÇÃO DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER
 
-**Art. 4º** ­ O CMDM, como um mecanismo de controle social e fiscalizador, será composto por 25 (vinte e cinco) representantes do poder público e da sociedade civil, da seguinte forma:
+**Art. 4º** - O CMDM, como um mecanismo de controle social e fiscalizador, será composto por 25 (vinte e cinco) representantes do poder público e da sociedade civil, da seguinte forma:
 
 I – 5 (cinco) representantes do governo municipal indicados pela(o) Prefeita(o) respeitando as seguintes áreas:
 
@@ -97,27 +97,27 @@ b) 4 (quatro) representantes das entidades de classe/sindicatos;
 
 c) 1 (um) representante do Fórum de Mulheres que acompanhe o orçamento público municipal;
 
-d) 10 (dez) representantes das Organizações não­governamentais, grupos e entidades de defesa dos direitos da mulher;
+d) 10 (dez) representantes das Organizações não-governamentais, grupos e entidades de defesa dos direitos da mulher;
 
 e) 2(dois) representantes das trabalhadoras do setor público (municipal/estadual ou federal) que atuam na atenção e direitos da mulher.
 
-**Art. 5º** ­ O mandato da representação da sociedade civil é de 2 (dois) anos, devendo a eleição ocorrer na Conferência Municipal de Políticas para as Mulheres, que também ocorrerá a cada 2(dois) anos no mês de março, nos termos do art. 18 desta lei.
+**Art. 5º** - O mandato da representação da sociedade civil é de 2 (dois) anos, devendo a eleição ocorrer na Conferência Municipal de Políticas para as Mulheres, que também ocorrerá a cada 2(dois) anos no mês de março, nos termos do art. 18 desta lei.
 
-**§ 1º** ­ O processo eleitoral e as eleições ficarão sob a coordenação e responsabilidade do CMDM e de uma comissão eleitoral definida previamente; sendo suas atribuições, o calendário eleitoral e os procedimentos para a eleição divulgados pelo Diário Oficial do Município.
+**§ 1º** - O processo eleitoral e as eleições ficarão sob a coordenação e responsabilidade do CMDM e de uma comissão eleitoral definida previamente; sendo suas atribuições, o calendário eleitoral e os procedimentos para a eleição divulgados pelo Diário Oficial do Município.
 
-**§ 2º** ­ As conselheiras, para serem eleitas, deverão estar presentes na Conferência Municipal de Políticas para as Mulheres; sendo as mais votadas as conselheiras titulares e, na seqüência decrescente de votação, as conselheiras suplentes.
+**§ 2º** - As conselheiras, para serem eleitas, deverão estar presentes na Conferência Municipal de Políticas para as Mulheres; sendo as mais votadas as conselheiras titulares e, na seqüência decrescente de votação, as conselheiras suplentes.
 
-**§ 3º** ­ As conselheiras eleitas serão empossadas no final da Conferência Municipal de Políticas para as Mulheres em ato presidido pela(o) Prefeita(o).
+**§ 3º** - As conselheiras eleitas serão empossadas no final da Conferência Municipal de Políticas para as Mulheres em ato presidido pela(o) Prefeita(o).
 
-**§ 4º** ­ É permitida a reeleição das conselheiras titulares e suplentes.
+**§ 4º** - É permitida a reeleição das conselheiras titulares e suplentes.
 
-**Art. 6º** ­ A conselheira perderá o mandato, garantido o contraditório e a ampla defesa, na hipótese de falta, sem motivo justificado, a 3 (três) reuniões consecutivas e/ou a 5 (cinco) alternadas, no período de um ano, sendo substituída pela suplente em ordem de votação.
+**Art. 6º** - A conselheira perderá o mandato, garantido o contraditório e a ampla defesa, na hipótese de falta, sem motivo justificado, a 3 (três) reuniões consecutivas e/ou a 5 (cinco) alternadas, no período de um ano, sendo substituída pela suplente em ordem de votação.
 
 **Parágrafo único** – Os procedimentos para efetivar a perda do mandato serão especificados no Regimento Interno do Conselho.
 
-**Art. 7º** ­ O mandato das Conselheiras será prorrogado por, no máximo, até 3 (três) meses no caso da realização de nova Conferência Municipal de Políticas para as Mulheres não ocorrer no prazo estabelecido a cada 2 (dois) anos no mês de março.
+**Art. 7º** - O mandato das Conselheiras será prorrogado por, no máximo, até 3 (três) meses no caso da realização de nova Conferência Municipal de Políticas para as Mulheres não ocorrer no prazo estabelecido a cada 2 (dois) anos no mês de março.
 
-**Art. 8º** ­ Os serviços prestados pelas conselheiras não serão remunerados, sendo considerados de relevantes interesse público ao Município de Campinas.
+**Art. 8º** - Os serviços prestados pelas conselheiras não serão remunerados, sendo considerados de relevantes interesse público ao Município de Campinas.
 
 **Parágrafo único** – As trabalhadoras representantes do poder público serão liberadas de seus afazeres durante as reuniões ou atividades organizadas e promovidas pelo CMDM.
 
@@ -125,11 +125,11 @@ e) 2(dois) representantes das trabalhadoras do setor público (municipal/estadua
 
 DO FUNCIONAMENTO DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER
 
-**Art. 9º** ­ O Fórum máximo de deliberação das diretrizes e da política municipal de promoção da igualdade de gênero é a Conferência Municipal de Políticas para as Mulheres, realizada a cada 2 (dois) anos no mês de março.
+**Art. 9º** - O Fórum máximo de deliberação das diretrizes e da política municipal de promoção da igualdade de gênero é a Conferência Municipal de Políticas para as Mulheres, realizada a cada 2 (dois) anos no mês de março.
 
 **Art. 10** – O órgão de deliberação do CMDM é o Pleno do Conselho, formado por todas as representantes titulares do Conselho.
 
-**Art. 11** – O Pleno reunir­se­á, com intervalo máximo de 30 dias e extraordinariamente quando convocado por 1/3 (um terço) de suas conselheiras, pela coordenação ou mesmo pelo poder público.
+**Art. 11** – O Pleno reunir-se-á, com intervalo máximo de 30 dias e extraordinariamente quando convocado por 1/3 (um terço) de suas conselheiras, pela coordenação ou mesmo pelo poder público.
 
 **Art. 12** – As decisões e deliberações do CMDM serão tomadas com a aprovação de 1/3 (um terço) das conselheiras nas reuniões ordinárias e nas extraordinárias será necessária a aprovação de 50% mais um das conselheiras.
 
@@ -155,7 +155,7 @@ d) Educação;
 
 e) Comunicação;
 
-f) Infra­estrutura.
+f) Infra-estrutura.
 
 #### CAPÍTULO V
 
@@ -183,7 +183,7 @@ DAS DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
 **Art. 20** – Esta lei entra em vigor na data de sua publicação.
 
-**Art. 21** – Revogam­se as disposições em contrário, particularmente a Lei 7.086, de 22 de julho de 1992, e a Lei 10.181, de 16 de julho de 1999.
+**Art. 21** – Revogam-se as disposições em contrário, particularmente a Lei 7.086, de 22 de julho de 1992, e a Lei 10.181, de 16 de julho de 1999.
 
 Campinas, 27 de dezembro de 2004 IZALENE TIENE
 

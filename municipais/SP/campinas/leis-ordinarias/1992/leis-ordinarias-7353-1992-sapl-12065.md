@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12065"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12065/12065_texto_integral.pdf"
 sha256_fonte: "37ebac142e36609fe03b101cd04e14024810bd977dfd744d09b2894c6956b6f9"
-sha256_texto: "3bdb98023ebe2d1226e6333b25243b46c80cbf3543363c668d125dee75dc9f84"
+sha256_texto: "f5e1f0c202d5c05c55ee5f6b7f78a71b2a90c79608649f7588fca5ca06fbd1b0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA BALEIA MINK UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Baleia Mink a Rua 02 do Recanto dos Dourados – parte 1 , com início e término na Rua Antonio Duarte Dias.
+**Artigo 1º** - Fica denominada Rua Baleia Mink a Rua 02 do Recanto dos Dourados – parte 1 , com início e término na Rua Antonio Duarte Dias.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

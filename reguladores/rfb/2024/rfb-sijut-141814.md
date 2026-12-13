@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141814
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141814/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141814"
-sha256_texto: "e6dd3a4374d770272acd435eb96f6543b5bb39d4590828eaa35a4e2bc1eb8fcb"
+sha256_texto: "c5131e624d4d8b20a6675e14cbea660f3d522f8ca5d2166cc9fd887134d3dfde"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98398, de 14 de novembro de 2024
@@ -71,7 +71,7 @@ B) Contadores de líquidos (água fria ou quente, óleos minerais, álcool, cerv
 
 (grifou-se)
 
-10. De maneira análoga ao raciocínio exposto nos parágrafos 6 a 8 para classificação da “medição de tanques”, a função de “gestão de abastecimentos” não encontra consonância com as Nesh da posição 90.28, pelo fato de o console não possuir os órgãos de medição destinados a calcular o volume de combustível abastecido por cada dispenser. 11. O propósito da “gestão de abastecimentos” é apresentar informações gerenciais consolidadas sobre os abastecimentos realizados no posto, função que não é definida especificamente por nenhuma posição da Nomenclatura e resta enquadrada na posição 85.43 (“Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo”). 12. Já a última funcionalidade, de “monitoramento ambiental”, apresenta características típicas dos aparelhos da posição 85.31 (“Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, painéis indicadores, aparelhos de alarme para proteção contra roubo ou incêndio), exceto os das posições 85.12 ou 85.30”), na medida em que o console possui alto- falante e LED embutidos, com a finalidade de sinalizar a ocorrência de vazamentos de líquidos nos tanques. 13. A Nota 3 da Seção XVI disciplina:
+10. De maneira análoga ao raciocínio exposto nos parágrafos 6 a 8 para classificação da “medição de tanques”, a função de “gestão de abastecimentos” não encontra consonância com as Nesh da posição 90.28, pelo fato de o console não possuir os órgãos de medição destinados a calcular o volume de combustível abastecido por cada dispenser. 11. O propósito da “gestão de abastecimentos” é apresentar informações gerenciais consolidadas sobre os abastecimentos realizados no posto, função que não é definida especificamente por nenhuma posição da Nomenclatura e resta enquadrada na posição 85.43 (“Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo”). 12. Já a última funcionalidade, de “monitoramento ambiental”, apresenta características típicas dos aparelhos da posição 85.31 (“Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, painéis indicadores, aparelhos de alarme para proteção contra roubo ou incêndio), exceto os das posições 85.12 ou 85.30”), na medida em que o console possui alto-falante e LED embutidos, com a finalidade de sinalizar a ocorrência de vazamentos de líquidos nos tanques. 13. A Nota 3 da Seção XVI disciplina:
 
 3.- Salvo disposições em contrário, as combinações de máquinas de espécies diferentes, destinadas a funcionar em conjunto e constituindo um corpo único, bem como as máquinas concebidas para executar duas ou mais funções diferentes, alternativas ou complementares, classificam-se de acordo com a função principal que caracterize o conjunto.
 

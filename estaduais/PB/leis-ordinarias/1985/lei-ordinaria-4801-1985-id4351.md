@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.801 , de 14 de de 19 85 dezembro Altera Dispositivos da Lei n° 4.674, de 09 de janeiro de 1985, e da outras provi- dencias.
+LEI N.° 4.801 , de 14 de de 19 85 dezembro Altera Dispositivos da Lei n° 4.674, de 09 de janeiro de 1985, e da outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - O inciso I, do § 18, do artigo 29, da Lei n° 4.674, de 09 de janeiro de 1985, passa a vigorar com a seguinte redação: "I - transferido para a inatividade, a qualquer títu - lo, ressalvada a hipótese da inatividade por medida disciplinar".
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes - soa, 14 de dezembro de 1985; 978 da Proclamação da República. WİLSON LEITE B GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
+**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes - soa, 14 de dezembro de 1985; 978 da Proclamação da República. WİLSON LEITE B GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
 
 PUBLICADO NO D. OFICIAL DESTA DATA im/?1 13- / 19:2 SEGRE:ARIA DO GOVERNO

@@ -189,7 +189,7 @@ I - evitar interrupções por razões alheias ao atendimento;
 
 II - manter clareza de posições e decoro, com vistas a motivar respeito e confiança do público em geral;
 
-III - agir com profissionalismo em situações de conﬂito, procurando manter o controle emocional;
+III - agir com profissionalismo em situações de conflito, procurando manter o controle emocional;
 
 IV - orientar e encaminhar corretamente o cidadão quando o atendimento precisar ser realizado em outra unidade ou órgão; e
 
@@ -391,7 +391,7 @@ Unidade/Empresa de Lotação:
 
 Declaro que li e estou ciente e de acordo com normas, políticas e práticas estabelecidas no Código de Conduta do Ministério do Trabalho e Emprego e comprometo-me a respeitá-las e cumpri-las integralmente.
 
-Compreendo que o presente Código de Conduta do Ministério do Trabalho e Emprego - reﬂete o compromisso com a dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais que devem nortear o agente público, seja no exercício do cargo, função ou emprego, ou fora dele.
+Compreendo que o presente Código de Conduta do Ministério do Trabalho e Emprego - reflete o compromisso com a dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais que devem nortear o agente público, seja no exercício do cargo, função ou emprego, ou fora dele.
 
 E, ainda, que meus atos, comportamentos e atitudes devem ser direcionados para a preservação da honra e da tradição dos serviços públicos.
 

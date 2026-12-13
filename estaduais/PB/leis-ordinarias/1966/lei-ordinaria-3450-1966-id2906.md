@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.450, , de 13 de de 19 66 dezembro Autoriza doação de imóvel à Le- gião Brasileira de Assistência (LBA).
+LEI N.° 3.450, , de 13 de de 19 66 dezembro Autoriza doação de imóvel à Legião Brasileira de Assistência (LBA).
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ Art. 19- E o Poder Executivo autorizado a doar à Legião Bra sileira de Assist�
 
 **Art. 29** - O prédio doado retornará ao patrimônio do Estado, ro caso de deixar de ser utilizado nos serviços de maternidade.
 
-**Parágrafo único** - A Legião Brasileira de Assistência obrigar -se-á a realizar, sempre que necessário, os consertos e reparos de que este- ja a necessitar o referido imóvel, independentemente de indenização pelo Esta do, na hipótese prevista neste artigo.
+**Parágrafo único** - A Legião Brasileira de Assistência obrigar -se-á a realizar, sempre que necessário, os consertos e reparos de que esteja a necessitar o referido imóvel, independentemente de indenização pelo Esta do, na hipótese prevista neste artigo.
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de 1966; 789 da Proclamação da República. de dezembro
 

@@ -19,11 +19,11 @@ baixado_em: 2026-10-13
 
 Lei n. de 03 de 196ęś
 
-Organiza e fixa o efetivo da Polí- cia Militar do Piauí para o exercício de 1969 e dá outras providências.
+Organiza e fixa o efetivo da Polícia Militar do Piauí para o exercício de 1969 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: XAÇa saber que Poder Legislativa decreta e ou sanciono a promulgara seguinte. Loi: Usando das atribuições que lhe sao conferidas pela Fesoluçao nº 90, de 02 setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin\_ Lei-Delogada:
 
-**Art. 18** - A Polícia Militar do Piauí, para o exercício de 1959, será es- truturada e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela forma que se segue.
+**Art. 18** - A Polícia Militar do Piauí, para o exercício de 1959, será estruturada e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela forma que se segue.
 
 **Art. 29** - O Comando Geral é órgão de direção e será constituído de: - Comandante Geral • Chefia do #,M. hefia da Casa Militar do Governador do Estado Secçao do Pessoal (5/1) Secção de Informaçao (E/2) (E/3) Secçao de Instruçaa • Secçao de Logistica e Operaçoes (#/4) - Serviço de Radio - Secretaria
 
@@ -35,7 +35,7 @@ ESTADO DO PLAUF de 03 de 19.69
 
 Lei n...
 
-Organiza e fixa o efetivo da Polí- cia Militar do Piauí para o exercício de 1969 e dá outras providências.
+Organiza e fixa o efetivo da Polícia Militar do Piauí para o exercício de 1969 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe sao conferidas pela Fesoluçao nº 90, de 02 setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin\_ Lei-Delogada:
 
@@ -49,11 +49,11 @@ O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe sao conferida
 
 Lei n.. de 03 de 19.69 \_ de os
 
-Organiza e fixa o efetivo da Polí- cia Militar do Piauí para o exercício de 1969 e dá outras providências.
+Organiza e fixa o efetivo da Polícia Militar do Piauí para o exercício de 1969 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferidas pela Resoluçao nº 90, de 02 setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin\_ Lei-Delegada:
 
-**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1959, será es- truturada e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela forna que se segue.
+**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1959, será estruturada e organizada dentro do que preceitua o art. 62 da Lei 2850, de 03.02.68 (Estatuto da P.M.Pi) e pela forna que se segue.
 
 **Art. 20** - 0 Comando Geral é órgão de direção e será constituído de: - Comandante Geral - Chefia do E M. Chefia da Casa Militar do Governador do Estado Secggo do Pessoal (H/1) Secção de Informaçao (H/2) (E/3) Secçao de Instruçao Secçao de Logistica e Operações (H/L) - Serviço de Radio - Secretaria
 
@@ -65,7 +65,7 @@ Art. 4e - Serão Órgão de apôio: - Companhia de Comando e Serviços (COST) . 
 
 **Parágrafo único** - O centro de Instrução, ora criado, fica subordinado à ' 3ª Sec. do E.M. e terá o seguinte efetivo: 1 - Capitão Comandante 3 - 20 Tenente 204 Aprovisionador TemA Juhuter Tenente Subcomandante 1 - 19 2 - 20 Sargentos 3 - 3e Sargentos
 
-**Art. 52** - Fica criado a Funçao Gratificada de Chefe do E.M. - símbolo SF. Art. 62 - Fica criado o Contingente do Palacio da Justiça (CPJ) subordina- do ao Batalhão de Policiamento Ostensivo para efeito de comando, percepçao de far damento e vencimentos, Tera o seguinte efetivo:
+**Art. 52** - Fica criado a Funçao Gratificada de Chefe do E.M. - símbolo SF. Art. 62 - Fica criado o Contingente do Palacio da Justiça (CPJ) subordinado ao Batalhão de Policiamento Ostensivo para efeito de comando, percepçao de far damento e vencimentos, Tera o seguinte efetivo:
 
 **Art. 4º** - Serão Órgão de apôio: - Companhia de Comando e Serviços (CCSV) - Pente rações
 
@@ -73,7 +73,7 @@ Art. 4e - Serão Órgão de apôio: - Companhia de Comando e Serviços (COST) . 
 
 **Art. 52** - Fica criado a Funçao Gratificada, de Chefe do E.M. - símbolo 8F.
 
-**Art. 69** - Fica criado o Contingente do Palacio da Justiça (CPJ) subordina- do ao Batalhão de Policiamento Ostensivo para efeito de comando, percepção de far damento e vencimentos, Tera o seguinte efetivo:
+**Art. 69** - Fica criado o Contingente do Palacio da Justiça (CPJ) subordinado ao Batalhão de Policiamento Ostensivo para efeito de comando, percepção de far damento e vencimentos, Tera o seguinte efetivo:
 
 1 - 32 Sargento comandante 2 - Cabos 1Q - Policiais 07. e sera sua o datado de porta no perto para eleito de 13• de comando, percepçao de fardamento e vencinentos, com o seguinte efetivo: 1 - 22 Tenente Comandante 1 - 29 Sargento 3 - 32 Sargentos 1 - 3ª Sargento motorista 1 - Cabo motorista 2 - Policiais eletricistas 2 - Policiais motoristas 20 - Foliciais bombeiros Departamento istada de oran pelota de granito e prestara violintonto Ostensivo para efeito de comando, percepçao de fardanento e vencimentos. sera 1 - 29 Tenente Comandante 1 - 2º Sargento 3 - 3e Sargentos 5 - Cabos 2 - Policiais motoristas 30 - Policiais de transito Grupemento Misto (GM) um Serviço de Rádio Patrulha e os ontingentes da Assembleia Legislativa e do Pa-
 
@@ -115,7 +115,7 @@ Art. 8e - Fica criado yn Pelotão de Transito, que prestará. Departamento Estad
 
 **Art. 18** - Fican criadas na Secçao Mobilizadora, as funçoes de 1º e 2ª Sgt. ' Identificador Dactiloscopista. Sões, e ate pra vo tomas a de do Core Estos ator). suas Soc-
 
-**Art. 20** - A previsão para distribuição do pessoal, dos diversos Batalhões interior, sera feita pelo Comandente Geral, atendendo as necessidades de manuten- gao da orden no interior do Estado. ‚Art. 21 - Revogadas as disposições en contrário, a presente Lei-Delegada en- trara em vigor a partir de 19 de janeiro de 1969. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, en Teresina, 8 de março de 1969. Ilid (2 Selada, numerada, sancionada e pronulgada a presente Lei-Delegada na Secreta ria de Estado do Governo, aos oito dias do mes de nanco do ano de mil novecontos e sessenta e nove. міно Aurino Nunes Filho Secretário de "overno Estado do
+**Art. 20** - A previsão para distribuição do pessoal, dos diversos Batalhões interior, sera feita pelo Comandente Geral, atendendo as necessidades de manuten- gao da orden no interior do Estado. ‚Art. 21 - Revogadas as disposições en contrário, a presente Lei-Delegada entrara em vigor a partir de 19 de janeiro de 1969. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, en Teresina, 8 de março de 1969. Ilid (2 Selada, numerada, sancionada e pronulgada a presente Lei-Delegada na Secreta ria de Estado do Governo, aos oito dias do mes de nanco do ano de mil novecontos e sessenta e nove. міно Aurino Nunes Filho Secretário de "overno Estado do
 
 **Art. 14** - Fica criada a graduação de Sub-Tontente arneiro do Almoxarifado Gera Art. 15 - O Contingente do Palácio do Govêrno é diretamente subordinado ao Chefe da Casa Militar. dos em pelotoes.
 
@@ -123,4 +123,4 @@ Art. 8e - Fica criado yn Pelotão de Transito, que prestará. Departamento Estad
 
 **Art. 19** - As praças classificadas no Comando Geral. oes, fazem parte do efetivo da Companhia de Comando e Serviços (CCSv).
 
-**Art. 20** , A previsão para distribuição do pessoal, dos diversos Batalhões do sera feita pelo Comandante Geral, atendendo as necessidades de manuten- interior, çao da ordem no interior do Estado. ‚Art. 21 - Revogadas as disposições en contrário, a presente Lei-Delegada en- trará en vigor a partir de 19 de janeiro de 1969. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, en Teresina, 8 de março de 1969. presente Lei-Delegada na Secreta Selada, nunerada, sancionada e promulgada ria de Estado do Governo, aos oito dias do mês de vecontos mil enco do ano de e sessenta e nove. міно Filho ino Nunes Joverno Secretário de Estado do
+**Art. 20** , A previsão para distribuição do pessoal, dos diversos Batalhões do sera feita pelo Comandante Geral, atendendo as necessidades de manuten- interior, çao da ordem no interior do Estado. ‚Art. 21 - Revogadas as disposições en contrário, a presente Lei-Delegada entrará en vigor a partir de 19 de janeiro de 1969. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, en Teresina, 8 de março de 1969. presente Lei-Delegada na Secreta Selada, nunerada, sancionada e promulgada ria de Estado do Governo, aos oito dias do mês de vecontos mil enco do ano de e sessenta e nove. міно Filho ino Nunes Joverno Secretário de Estado do

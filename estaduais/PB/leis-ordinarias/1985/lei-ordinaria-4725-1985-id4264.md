@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica denominada de Rodovia Arlindo Ramalho, o trecho da Pb-55 Anel do Brejo, entre as cidades de Bananeiras e Solã- nea.
 
-**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 23 de julho de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Hermano Augusto de Almeida Secretário dos Transportes e Obras
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de julho de 1985; 979 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Hermano Augusto de Almeida Secretário dos Transportes e Obras
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 24/ 07 / 1985 SECRETAKIA CO GOVERNO

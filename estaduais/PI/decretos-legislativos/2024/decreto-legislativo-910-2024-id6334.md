@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 22 de agosto de 2024.
 
-DECRETO LEGISLATIVO Nº 910 DE 21 DE AGOSTO DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense à Senhora Sulane Alves Rodrigues da Silva​.
+DECRETO LEGISLATIVO Nº 910 DE 21 DE AGOSTO DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense à Senhora Sulane Alves Rodrigues da Silva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o dispositivo no
 
@@ -55,7 +55,7 @@ Senhora Sulane Alves Rodrigues da Silva,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la, que acolhendo proposição do Deputado Franzé Silva, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 910, de 21 de agosto de 2024, via original anexa, em reconhecimento aos relevantes serviços prestados à comunidade piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

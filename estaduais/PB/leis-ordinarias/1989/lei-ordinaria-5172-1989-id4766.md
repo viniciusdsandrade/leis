@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.172 , de 28 de agosto de 19-89 '
 
-Denomina de FRANCISCO MARQUES DE SOUSA, a Escola Estadual de 19 Grau de Gravites, mu- nicípio de Condado.
+Denomina de FRANCISCO MARQUES DE SOUSA, a Escola Estadual de 19 Grau de Gravites, município de Condado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
 Art. lQ - Fica denominado de FRANCISCO MARQUES DE SOUSA, a· Escola Estadual de 19 Grau de GRAVITOS, município de Condado, Paraíba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário.
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1989; 1019 da Proclamação da República.
 

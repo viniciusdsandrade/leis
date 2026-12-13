@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/2369"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/2018/text"
 sha256_fonte: "04a7900195ed25f121b2c1cd91de8a1bf3c203bf2cd0b7caead2225feba9b6c8"
-sha256_texto: "248c7421f2e631e66f252327f95af386b5b41eb8f67123a4c9457050a1afa7f3"
+sha256_texto: "a9f06502cbded16b26d1431e241b2aab81f157d0b6b101e16c24e0cbf264cf3b"
 capturado_em_fonte: "2026-10-27T19:41:10.255493-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -149,7 +149,7 @@ O relatório de execução do objeto deverá conter as descrições das atividad
 
 § 4º
 
-Quando a entidade destinatária dos recursos não comprovar o alcance das metas ou quando houver evidência de existência de ato irregular, o Poder Executivo exigirá a apresentação de relatório de execução financeira com as devidas descrições das despesas e receitas, envol-vendo a comprovação das relações entre as movimentações dos recursos e os pagamentos das despesas realizadas, assim como a demonstração da coerência entre as receitas previstas e as despesas geradas.
+Quando a entidade destinatária dos recursos não comprovar o alcance das metas ou quando houver evidência de existência de ato irregular, o Poder Executivo exigirá a apresentação de relatório de execução financeira com as devidas descrições das despesas e receitas, envolvendo a comprovação das relações entre as movimentações dos recursos e os pagamentos das despesas realizadas, assim como a demonstração da coerência entre as receitas previstas e as despesas geradas.
 
 
 § 5º
@@ -164,12 +164,12 @@ O Conselho Gestor do Fundo Municipal será composto por:
 
 I –
 
-Prefeito, podendo indicar 1 (um) representante da Secretaria de Administração e Planeja-mento, da Procuradoria Geral do Município ou de órgão congênere de assessoria jurídica à Administração pública municipal;
+Prefeito, podendo indicar 1 (um) representante da Secretaria de Administração e Planejamento, da Procuradoria Geral do Município ou de órgão congênere de assessoria jurídica à Administração pública municipal;
 
 
 II –
 
-1 (um) representante de gestão de políticas municipais relacionadas aos programas desen-volvidos com recursos do Fundo Municipal, tais como Secretaria Municipal de Assistência Social e Secretaria Municipal de Educação;
+1 (um) representante de gestão de políticas municipais relacionadas aos programas desenvolvidos com recursos do Fundo Municipal, tais como Secretaria Municipal de Assistência Social e Secretaria Municipal de Educação;
 
 
 III –
@@ -219,7 +219,7 @@ Estabelecer linhas de políticas prioritárias no Município, deliberar sobre ed
 
 II –
 
-Elaborar relatório anual de gestão, incluindo, quando houver estabelecimento prisional no município, dados sobre a quantidade de presos, com classificação por sexo, etnia, faixa etária, escolaridade, atividade de trabalho, regime e duração de prisão entre outros que forem defini-dos em regulamentos federais e estaduais vinculados a administração penitenciária, com a anonimização de dados que venham a ser de acesso público, observada a legislação de prote-ção de dados pessoais;
+Elaborar relatório anual de gestão, incluindo, quando houver estabelecimento prisional no município, dados sobre a quantidade de presos, com classificação por sexo, etnia, faixa etária, escolaridade, atividade de trabalho, regime e duração de prisão entre outros que forem definidos em regulamentos federais e estaduais vinculados a administração penitenciária, com a anonimização de dados que venham a ser de acesso público, observada a legislação de proteção de dados pessoais;
 
 
 III –

@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.284 , de 09 de julho de 19 90
 
-Fixa novos valores para os níveis ini- ciais de venciment o das Categoria s Fun- cionais do Grupo Ocupacion al Ciência, Pesquisa e Tecnologi a - CIPES - 1100, e dá outras providênc ias.
+Fixa novos valores para os níveis iniciais de venciment o das Categoria s Funcionais do Grupo Ocupacion al Ciência, Pesquisa e Tecnologi a - CIPES - 1100, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -25,11 +25,11 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 29** - V E T A D O.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua pu- blicação com efeitos financeiro s a partir de 19 de junho de 1990, ?ara o disposto no Art. 19.
+**Art. 39** - Esta Lei entra em vigor na data de sua publicação com efeitos financeiro s a partir de 19 de junho de 1990, ?ara o disposto no Art. 19.
 
 **Art. 49** - Revogam-s e as disposiçõ es em contrário .
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 09 de julho de 1990; 1 029 da Proclamaç ão da República .
+PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de julho de 1990; 1 029 da Proclamaç ão da República .
 
 - BURITY
 

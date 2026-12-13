@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4488"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4488/4488_texto_integral.pdf"
 sha256_fonte: "74808797542d5e930d46ecb9cfa29f1b42bc789abc7a100cca943782b1b3d49a"
-sha256_texto: "02d7bbc898b643ac071ea1314accc22e0a989e1bb8829a6864b20369f46e1834"
+sha256_texto: "da99c7774b8ef7415c6887dcd4fa6b6d22ebc656db8d0b19a1cab38201bf5e45"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.970 DE 13 DE MAIO DE 2004 DENOMINA PRAÇA HILDA HILST UMA PRAÇA PÚ
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Hilda Hilst, a praça situada na confluência da Avenida Dr. Arlindo Joaquim de Lemos com a Rua Almirante Barroso, no bairro Jardim São Joaquim.
+**Art. 1º** - Fica denominada Praça Hilda Hilst, a praça situada na confluência da Avenida Dr. Arlindo Joaquim de Lemos com a Rua Almirante Barroso, no bairro Jardim São Joaquim.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de maio de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/1932 Autoria: Vereador Carlos Francisco Signorelli
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 13 de maio de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/1932 Autoria: Vereador Carlos Francisco Signorelli

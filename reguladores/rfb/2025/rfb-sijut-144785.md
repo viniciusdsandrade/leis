@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144785
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144785/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144785"
-sha256_texto: "8ddf6e2c0aa247b208dda7d2265a1c01cab87d06f09507d4b67f0edbf3d10d77"
+sha256_texto: "47034144926bb4bb02ab7c69c757ea781d259aabca6e520e9396dc97b594c72f"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 99, de 24 de junho de 2025
@@ -96,7 +96,7 @@ Disponível para consulta pública: http://normas.receita.fazenda.gov.br/sijut2c
 
 CONCLUSÃO
 
-22. Do exposto, responde-se à consulente que, de forma similar ao que ocorre nos ajustes de receitas decorrentes de vendas canceladas e o reflexo na apuração da Contribuição para o PIS/Pasep e da Cofins, as deduções da base de cálculo previstas no art. 3º, § 8º, da Lei nº 9.718, de 2018, poderão ser efetuadas a partir do mês em que seja reconhecida a despesa, sem impedimento para seu uso em períodos subsequentes. 23. Se forem referentes a períodos anteriores e não tiverem sido utilizadas, as deduções da base de cálculo previstas no art. 3º, § 8º, da Lei nº 9.718, de 2018, poderão ser aproveitadas nos períodos seguintes à sua apuração, sendo vedada, porém, a repetição de indébito, restituição, ressarcimento ou compensação de tributo quitado anteriormente. 24. Salienta-se que a situação apresentada pela consulente não constitui regra de exceção ao regime da cumulatividade ou aplicação residual do regime da não cumulatividade. Trata- se de mero ajuste da base de cálculo de apuração da Contribuição para o PIS/Pasep e da Cofins e a sua aplicação ao longo do tempo.
+22. Do exposto, responde-se à consulente que, de forma similar ao que ocorre nos ajustes de receitas decorrentes de vendas canceladas e o reflexo na apuração da Contribuição para o PIS/Pasep e da Cofins, as deduções da base de cálculo previstas no art. 3º, § 8º, da Lei nº 9.718, de 2018, poderão ser efetuadas a partir do mês em que seja reconhecida a despesa, sem impedimento para seu uso em períodos subsequentes. 23. Se forem referentes a períodos anteriores e não tiverem sido utilizadas, as deduções da base de cálculo previstas no art. 3º, § 8º, da Lei nº 9.718, de 2018, poderão ser aproveitadas nos períodos seguintes à sua apuração, sendo vedada, porém, a repetição de indébito, restituição, ressarcimento ou compensação de tributo quitado anteriormente. 24. Salienta-se que a situação apresentada pela consulente não constitui regra de exceção ao regime da cumulatividade ou aplicação residual do regime da não cumulatividade. Trata-se de mero ajuste da base de cálculo de apuração da Contribuição para o PIS/Pasep e da Cofins e a sua aplicação ao longo do tempo.
 
 25. É o entendimento. Encaminhe-se para procedimento próprio.
 

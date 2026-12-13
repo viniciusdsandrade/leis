@@ -101,7 +101,7 @@ prireiro de Janeiro do ano seguinte as da eleição.
 
 **§ 19** - É obriçatório o exercício do manda to de Membro do Conselho.
 
-**§ 29** - A posse dos Membros do Conselho dar- se-á em sessão solene do Colégio de Procuradores durante última semana do mês da eleição.
+**§ 29** - A posse dos Membros do Conselho dar-se-á em sessão solene do Colégio de Procuradores durante última semana do mês da eleição.
 
 **Art. 13** - Os suplentes substituem os Mem bros do Conselho Superior em seus afastamentos por mais trinta (30) dias, sucedendo-os em caso de vaga. Parágrafo Onico - Durante as férias, é facul tado ao titular exercer suas funções no Conselho, mediante pré via comunicação ao Presidente.
 
@@ -247,7 +247,7 @@ XXII-afastar o ¡-dici:
 
 trativo, de /'.r cio :: pos provocaç:: P!i-representar, de o Conselho teress:'=, no Tribun=: de Ji Liça. es Comededoria inol de dust: As Magistrara =
 
-gão da incapacidade dos Magistrados acompanhando- o e reguerendo o que for a ben da fustiça,
+gão da incapacidade dos Magistrados acompanhando-o e reguerendo o que for a ben da fustiça,
 
 XXX- reclanar ao Conselho Nacional da Magistratura cor tra membros do Tribunal de Justiça do Estaão requerer, mediante representação fundamentada, avo cação de processos disciplinares contra Juizes de instância inferior;
 
@@ -471,7 +471,7 @@ V - intervir nas causas em que houver interesse de in capazes, fiscalizando a at
 
 / /// / // / 1 ou qualidade da parte: de vir requerer a atrecadação de bons de mertos, arsia tindo pessoalmente as diligências;
 
-VIlI-requerer a abertura da sucessão provisória ou defi nitiva do ausente e promover o respectivo proces so até final:
+VIlI-requerer a abertura da sucessão provisória ou definitiva do ausente e promover o respectivo proces so até final:
 
 IX - funcionar em todos os ternos do inventáric ou arro lamento dos bens de ausentes, de habilitação de herdeiros e justificações devidas que neles se fizerem; defen
 
@@ -543,9 +543,9 @@ XVIII-exercer as funções de Curador de Ausentes e Inca ãs pazes na Comarca ou
 
 Art. 39' - São atribuições do Promotor de Justiça como Curador da Provedoria e Resíduos: - oficiar em todos os feitos relativos a testamento e resíduos;
 
-II - funcionar nos processos de subrogação de bens i nalienáveis, nos de extinção de usufruto ou fi deicomisso, e, em geral, nos inventarios em que houver testamento; 11I - pronover a exibição e o registro dos testanentos
+II - funcionar nos processos de subrogação de bens i nalienáveis, nos de extinção de usufruto ou fideicomisso, e, em geral, nos inventarios em que houver testamento; 11I - pronover a exibição e o registro dos testanentos
 
-em juizo e a intimação do testamenteiro para dar- lhe cumprimento;
+em juizo e a intimação do testamenteiro para dar-lhe cumprimento;
 
 IV - opinar na interpretação de verba testamentária e promover as medidas necessárias à execução dos testamentos e à conservação dos bens do testador;
 
@@ -571,7 +571,7 @@ furdações e respectivas alteregers, verificando se atendem aos requisitos lega
 
 II - aprovar a prestação de cortas dos administradores ou tesoureiros das fundações, requerendo-a judi cialmente, quando não a fizerem;
 
-III - elaborar os estatutos das fundações, se não o fi zer aquele a quem o instituidor cometeu o encargo;
+III - elaborar os estatutos das fundações, se não o fizer aquele a quem o instituidor cometeu o encargo;
 
 IV - fiscalizar o funcionamento das fundações, salva guardando sua estrutura jurídica e estatutária; - fiscalizar a aplicação e utilização dos bens recursos destinados às fundações;
 
@@ -603,7 +603,7 @@ VII - fiscalizar os cartórios em que tra:item feitos de interesse de incapazes,
 
 to endo as providencias que julgar necessárias ao ceu hom andanento;
 
-VIII- provocar medidas de assistência e proteção aos me nores que se encontrem em situação izregular, vi sando, fundamentalmente à sua reintegração sócio- familiar;
+VIII- provocar medidas de assistência e proteção aos me nores que se encontrem em situação izregular, vi sando, fundamentalmente à sua reintegração sócio-familiar;
 
 IX - exercer as atribuições de Curador de Registro Pú blicos nos processos de abertura, retificação e averbação de assentamento de registro civil, assim como de óbito, que se instaure no Juizo de Meno res; - representar ao Juizo para a instauração de proces so administrativo, visando à aplicação de penali dades por infrações cometidas contra a assistên cia, proteção e vigilância a menores; - promover, oficiar e acompanhar os procedimentos de XI suspensão e destituição do pátrio poder, nomeação e remoção de tutores, relativos a menores que se encontrem em situação irregular, nos termos do Código de Menores;
 
@@ -697,23 +697,23 @@ III - o Secretário da Procuradoria Geral de Justiça; e
 
 IV - . • • (VETADO).
 
-**Art. 48** - Ocorrendo vaga no cargo inicial de carrei- ra, o Procurador-Geral de Justiça commicará o fato ao Conselho Superior do Ministério Público, que determinará a abertura de concurso, publi- cando o respectivo edital no Diário da Justiça, por três vezes consecuti vas .
+**Art. 48** - Ocorrendo vaga no cargo inicial de carreira, o Procurador-Geral de Justiça commicará o fato ao Conselho Superior do Ministério Público, que determinará a abertura de concurso, publicando o respectivo edital no Diário da Justiça, por três vezes consecuti vas .
 
-**§ 1º** - O prazo de inscrição é de sessenta dias, conta- dos da primeira publicação.
+**§ 1º** - O prazo de inscrição é de sessenta dias, contados da primeira publicação.
 
-**§ 2°** - O pedido de inscrição deve ser dirigido ao Pre sidente do Conselho Superior do Ministério Público, acompanhado de documen- tos que comprovem, quanto ao candidato:
+**§ 2°** - O pedido de inscrição deve ser dirigido ao Pre sidente do Conselho Superior do Ministério Público, acompanhado de documentos que comprovem, quanto ao candidato:
 
 I - ser brasileiro nato;
 
 II -- possuir título de Bacharel em Direito, há, pelo menos dois (02) anos, concedido por Universidade do país, oficial ou reconhecida;
 
-III - achar-se no gozo dos seus direitos políticos, quite com o serviço militar e com as obrigações eleito- rais ;
+III - achar-se no gozo dos seus direitos políticos, quite com o serviço militar e com as obrigações eleitorais ;
 
 IV - ter idade não superior a quarenta (40) anos, quarenta e cinco (45), se já tiver a condição de funcionário público;
 
 V - não registrar antecedentes criminais;
 
-VI - não estar condenado em ações executivas ou protes - tos de títulos, nos últimos cinco (05) anos ante- riores ao concurso, conforme prova constante a de certidão negativa forecida pelos cartórios
+VI - não estar condenado em ações executivas ou protes - tos de títulos, nos últimos cinco (05) anos anteriores ao concurso, conforme prova constante a de certidão negativa forecida pelos cartórios
 
 III - o Secreta 1o da Procuradoria Geral de Justiça; e INC
 
@@ -789,7 +789,7 @@ XII- Código de Organização Judiciária do Estado.
 
 **§ 10** - A prova escrita, que será eliminató formula ria, com duração de quatro (04) horas, constará de regula ção de questões sobre o programa, disciplinadas na mentação do concurso.
 
-**§ 29** - Será desde logo eliminado do concurso o candidato que, durante a prova, se comunicar de qualquer forma com pessoas estranhas à comissão examinadora, ou fi zer uso de notas e apontamentos não permitidos no regulamento do concurso. - A prova oral constará de arguição do
+**§ 29** - Será desde logo eliminado do concurso o candidato que, durante a prova, se comunicar de qualquer forma com pessoas estranhas à comissão examinadora, ou fizer uso de notas e apontamentos não permitidos no regulamento do concurso. - A prova oral constará de arguição do
 
 **§ 38** candidato, por tempo não superior a dez (10) minutos para ca da examinador, sobre ponto de cada matéria, sorteado na hora - A prova de tribuna constará de expo
 
@@ -953,7 +953,7 @@ VI - o mais idoso.
 
 **Art. 77** - O merecimento tambén será apurado na entrância ou, em se tratando de fromotor de Justiça Subs tituo, no carço, e, para sua aferição, o Conselho Superior do Ministério Público levará em consideração: - a conduta do membro do Ministério Público na vida pública e particular e o conceito de que goza na Comarca, segundo as observações feitas em correi ções, visitas de inspeção, e informações idôneas, e o mais que conste em seus assentamentos; - a pontualidade e a dedicação no cumprimento das II obrigações funcionais, a atenção às instruções da Procuradoria Geral de Justiça e da Corregedoria Geral, aquilatadas pelos relatórios de suas ati vidades, pelas observações feitas nas correições e visitas de inspeção.
 
-III - eficiência no desempenho das suas funções, verifi cada através das referências dos Procuradores de Justiça em sua inspeção permanente, dos elogios traba insertos dos tribunais, da publicação de autoria e das observações lho forenses de sua feitas em correições e visitas de inspeção;
+III - eficiência no desempenho das suas funções, verificada através das referências dos Procuradores de Justiça em sua inspeção permanente, dos elogios traba insertos dos tribunais, da publicação de autoria e das observações lho forenses de sua feitas em correições e visitas de inspeção;
 
 IV - a contribuição à organização e melhoria dos ser viços judiciários e correlatos da comarca; - o aprimoramento de sua cultura juridica, através de cursos especializados, publicação de livros, te ses, estudos e artigos e obtenção de prêmios lacionados com sua atividade funcional;
 
@@ -983,7 +983,7 @@ Art. 82% - A reversão far-se-á no mesmo car go ou, se este estiver ocupado, em
 
 **§ 29** - Na reversão ex-ofício não será obede cido o limite estabelecido no paragrafo anterior se a aposen tadoria tiver sido decretada por motivo de incapacidade físi ca ou mental e se verifique, posteriormente, o desaparecimento das causas determinantes da medida.
 
-**§ 30** - Será cassada a aposentadoria se aposentado não comparecer à inspeção de saúde, na reversão ex- ofício, ou não assumir o exercício no prazo legal.
+**§ 30** - Será cassada a aposentadoria se aposentado não comparecer à inspeção de saúde, na reversão ex-ofício, ou não assumir o exercício no prazo legal.
 
 **Art. 83.** - O aproveitamento será sempre obri gatório na primeira vaga e se efetivara em cargo de igual en trância.
 
@@ -1107,13 +1107,13 @@ ESTADO DA PARAÍBA artigos anteriores são calculados à razão de um trinta avo
 
 Parágrafo Único - As diárias serão requisitadas mediante a apresentação de Portaria de designação do Procurador-Ce ral de Justiça, da tabela de substituição automática ou da pu - blicação do decreto de promoção ou remoção.
 
-**Art. 102** -- Para as despesas de transporte pode- rã o membro do Ministério Público, quando em exercício ou diligên - cia fora de sua Comarca, sede ou circunscrição, requisitar o valor correspondente a cinco por cento (5%) das diárias levantadas.
+**Art. 102** -- Para as despesas de transporte poderã o membro do Ministério Público, quando em exercício ou diligên - cia fora de sua Comarca, sede ou circunscrição, requisitar o valor correspondente a cinco por cento (5%) das diárias levantadas.
 
 ##### SEÇÃO III DAS GRATIFICAÇÕES
 
-**Art. 103** - Ao Procurador-Geral de Justiça e ao Corregedor-Geral serão atribuidas gratificações mensais de represen taçao, fixadas em decreto, sem prejuízo das vantagens auferidas em igualdade com os demais membros do Ministério Público. Paragrafo Onico - A gratificação do Procura- dor-Geral de Justiça será idêntica a dos Secretários de Estado.
+**Art. 103** - Ao Procurador-Geral de Justiça e ao Corregedor-Geral serão atribuidas gratificações mensais de represen taçao, fixadas em decreto, sem prejuízo das vantagens auferidas em igualdade com os demais membros do Ministério Público. Paragrafo Onico - A gratificação do Procurador-Geral de Justiça será idêntica a dos Secretários de Estado.
 
-**Art. 104** - ... (VETADO) ao Secretário da Procura doria Geral de Justiça e aos Corregedores Auxiliares, será atri- buida uma gratificação fixada por decreto, pelo Govemador do Estado, não podendo a retribuição total ultrapassar ao vencimento de Procurador de Justiça.
+**Art. 104** - ... (VETADO) ao Secretário da Procura doria Geral de Justiça e aos Corregedores Auxiliares, será atribuida uma gratificação fixada por decreto, pelo Govemador do Estado, não podendo a retribuição total ultrapassar ao vencimento de Procurador de Justiça.
 
 72. CAS - Ales dos vencinentos, poderão ser outorgedas, nos ternos da lei, as seguintes vantagens: - ajuda de custo, para despesa de iransporte e mu cança; - auxílio moradia, nas Comarcas em que não haja resi dência oficial para o Promotor de Justiça; iTI - salário-família; 1V - diárias; - representação;
 
@@ -1293,9 +1293,9 @@ Art. 13m - Na aplicação das popas discipli neres, mrcideram-se a natureza e a 
 
 85. ESTADO DA PARAIBA plinares será feita mediante:
 
-I - processo administrativo sumário, quando cabíveis as penas de advertência, cen- sura, suspensão por até noventa (90) dias e remoção compulsória;
+I - processo administrativo sumário, quando cabíveis as penas de advertência, censura, suspensão por até noventa (90) dias e remoção compulsória;
 
-II - processo administrativo ordinário, quan do cabíveis as penas de demissão e de cassação da aposentadoria ou de dis- ponibilidade.
+II - processo administrativo ordinário, quan do cabíveis as penas de demissão e de cassação da aposentadoria ou de disponibilidade.
 
 **Art. 145** - O processo administrativo será precedido de sindicância, de caráter simplesmente investigatório, quando não houver elementos suficientes para se concluir pela existência de falta ou de sua autoria.
 
@@ -1309,9 +1309,9 @@ III - por solicitação do Corregedor-Geral.
 
 **Art. 147** - São competentes para ordenar a instauração de sindicância o Conselho Superior, o Procurador-Ge- ral de Justiça afastar o sindicado ou o indiciado do exercício do cargo, sem prejuízo de seus vencimentos e vantagens.
 
-**Art. 148** - Durante a sindicância ou o pro- cesso administrativo poderá o Procurador-Geral de Justiça afas - tar o sindicado ou o indiciado do exercício do cargo, sem prejui- zo de seus vencimentos e vantagens.
+**Art. 148** - Durante a sindicância ou o processo administrativo poderá o Procurador-Geral de Justiça afas - tar o sindicado ou o indiciado do exercício do cargo, sem prejuizo de seus vencimentos e vantagens.
 
-Parágrafo Único - O afastamento dar-se-á por decisão fundamentada na conveniência para apuração dos fatos ou para assegurar a tranquilidade pública e não excederá de ses- senta (60) dias.
+Parágrafo Único - O afastamento dar-se-á por decisão fundamentada na conveniência para apuração dos fatos ou para assegurar a tranquilidade pública e não excederá de sessenta (60) dias.
 
 **Art. 149** - Quando o sindicado ou indicia-
 
@@ -1367,7 +1367,7 @@ Art. 163: - Se a autoridade processante rificar que a presença do indiciado pod
 
 Parágrafo Único - Nesse caso, deverão cons tar do termo a ocorrência e os motivos que a determinaram , e as declarações ou depoimentos serão lidos ao indiciado antes de seu interrogatório.
 
-**Art. 164** - Concluída a instrução, o indicia do ou seu defensor terá quinze (15) minutos para alegações fi nais.
+**Art. 164** - Concluída a instrução, o indicia do ou seu defensor terá quinze (15) minutos para alegações finais.
 
 **Art. 165.** - Dos depoimentos e das derler ções ficará resumo por terno nos autos.
 
@@ -1553,8 +1553,8 @@ Art. 222: - A instalação do Colécio de Frocu radores far-será dez (10) dias 
 
 art. 223 - fora os efeitos festa lei, atral Picvr de Cistiga da Chiadorta do Fogivi c Pontino de pe Civel.
 
-104. Ar'. 2"¡ - Os casos oMIssos nesta Le:, na LegisLa ido federal pertinente e na legislação de pessual do Estado se- .o: solvido V.761 602 11 de ==o de 12751 ne = ae 19/c; de jurio de 1957; 15 23, de 17 de apost: ZU. GE de 1901 né 2-, de 02 de dezentro de 1981: ne 27 de 18 de de- maio disposições en contrário. 2enb?: de 19E1 e de: PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, eL JOS FessOs, De de julho de 1982; 94f de Prociazação da República. Elanticazirei Clóvis Bezerra Cavalcanti GOVERNADOR ( Ananias Fordeus Gadelha ) SECRETÁRIO DE INTERIOR E JUSTIÇA
+104. Ar'. 2"¡ - Os casos oMIssos nesta Le:, na LegisLa ido federal pertinente e na legislação de pessual do Estado se- .o: solvido V.761 602 11 de ==o de 12751 ne = ae 19/c; de jurio de 1957; 15 23, de 17 de apost: ZU. GE de 1901 né 2-, de 02 de dezentro de 1981: ne 27 de 18 de de-maio disposições en contrário. 2enb?: de 19E1 e de: PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, eL JOS FessOs, De de julho de 1982; 94f de Prociazação da República. Elanticazirei Clóvis Bezerra Cavalcanti GOVERNADOR ( Ananias Fordeus Gadelha ) SECRETÁRIO DE INTERIOR E JUSTIÇA
 
-GOVERNO DA PARAÍBA VETO DO INCISO IV IO § 3° DO ART. 47 O despositivo em referência entra em testilla com a norma do art. 213 que transforma as funções comissionadas de Assessores Téc nicos da Procuradoria Geral em cargos de Procurador de Justiça e apro veita os seus atuais ocupantes. Demais disso sua inclusão no corpo da lei não tem qualquer outra razão posto que doravante o chefe do Ministério Público Estadu- al tem competência para compor seu gabinete com membros do órgão mi- nisterial de segunda entrância, sem necessidade de comissioná-los com despesa para o erário Estadual. Estes são os motivos que me levan a vetã-lo. João Pessoa, 06 de julho de 1982 Clóvis Bezerra Cavalcanti COVERNADOR
+GOVERNO DA PARAÍBA VETO DO INCISO IV IO § 3° DO ART. 47 O despositivo em referência entra em testilla com a norma do art. 213 que transforma as funções comissionadas de Assessores Téc nicos da Procuradoria Geral em cargos de Procurador de Justiça e apro veita os seus atuais ocupantes. Demais disso sua inclusão no corpo da lei não tem qualquer outra razão posto que doravante o chefe do Ministério Público Estadual tem competência para compor seu gabinete com membros do órgão ministerial de segunda entrância, sem necessidade de comissioná-los com despesa para o erário Estadual. Estes são os motivos que me levan a vetã-lo. João Pessoa, 06 de julho de 1982 Clóvis Bezerra Cavalcanti COVERNADOR
 
-ESTADO DA PARAIBA GABINETE DO GOVERNADOR VETO PARCIAL da expressão: " Ao Coordenador da Assessoria Técni- ca, aos Assessores Técnicos " contida no art. 104 da Lei Orgâni- ca do Ministério Público. Como : corolário do veto ao inciso IV, do § 3º , do art. 47, que suprime as Assessorias como funções comissiana das impõe-se que se erradique do corpo da lei a expressão acima referenciada. João Pessoa, 06 de julho de 1982 leemiszenalat Clovis Bezerra Cavalcanti Gove mador
+ESTADO DA PARAIBA GABINETE DO GOVERNADOR VETO PARCIAL da expressão: " Ao Coordenador da Assessoria Técnica, aos Assessores Técnicos " contida no art. 104 da Lei Orgânica do Ministério Público. Como : corolário do veto ao inciso IV, do § 3º , do art. 47, que suprime as Assessorias como funções comissiana das impõe-se que se erradique do corpo da lei a expressão acima referenciada. João Pessoa, 06 de julho de 1982 leemiszenalat Clovis Bezerra Cavalcanti Gove mador

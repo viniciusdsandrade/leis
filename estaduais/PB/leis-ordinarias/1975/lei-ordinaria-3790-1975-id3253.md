@@ -19,10 +19,10 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.°9. 790 : DE DE 1975 28 DE JULHO Reconhece de Utilidade Pública e dá outras providêncles.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a Pim- dação Benefioente dos Cultos Umbandísticos e Filosóficos do Estado da Pa- ralba.
+**Art. 1º** - Fica reconhecida de utilidade pública a Pim- dação Benefioente dos Cultos Umbandísticos e Filosóficos do Estado da Paralba.
 
-**Art. 2º** - Esta Lel entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço de Assembléla Laglalativa do Estado da Paraíba, em Joéo Peasos, 28 de falho de 1875. sallesce
+**Art. 2º** - Esta Lel entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço de Assembléla Laglalativa do Estado da Paraíba, em Joéo Peasos, 28 de falho de 1875. sallesce
 
 20 15.

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LEl N. 1.196, da 2 de abr11 de 1955 Autoriza o Poder Execy tivo a abrir credito espe- cial para fim que especifi ca.
+GOVÊRNO DA PARAÍBA LEl N. 1.196, da 2 de abr11 de 1955 Autoriza o Poder Execy tivo a abrir credito especial para fim que especifica.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

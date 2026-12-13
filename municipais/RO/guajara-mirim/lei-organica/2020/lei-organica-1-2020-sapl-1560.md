@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.guajaramirim.ro.leg.br/norma/1560"
 fonte_texto: "https://sapl.guajaramirim.ro.leg.br/media/sapl/public/normajuridica/2020/1560/lei_organica_.pdf"
 sha256_fonte: "6f213612e236b95205ddcd17e5c700d8cefbf5000cb7601b16a6712a33c99a9a"
-sha256_texto: "960378f8b9752d1128b5a2063b8a6d84d01cc68d9c7309c8eec1454e46dc1892"
+sha256_texto: "03005d58f30c876754db0db1a6244ec52395e783ee91d15fa9856479677766d0"
 baixado_em: "2026-10-16"
 ---
 
@@ -61,7 +61,7 @@ IV – criar, organizar e suprimir distritos, observada a legislação estadual;
 
 V – organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluindo o de transporte coletivo, que tem caráter essencial.
 
-VI – manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré- escolar (infantil) e do ensino fundamental;
+VI – manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar (infantil) e do ensino fundamental;
 
 VII – prestar, com a cooperação técnica e financeira da união e do estado, serviços de atendimento a saúde da população.
 
@@ -985,7 +985,7 @@ IV – gratificação de trinta por cento, em virtude da natureza do serviço, a
 
 **§ 3º** A lei disporá sobre o estatuto do servidor público municipal.
 
-**§ 4º** aplica- se aos servidores ocupantes de cargo público o disposto da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+**§ 4º** aplica-se aos servidores ocupantes de cargo público o disposto da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
 **§ 5º** O membro de Poder, o detentor de mandato eletivo e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto. desta Lei Orgânica.
 

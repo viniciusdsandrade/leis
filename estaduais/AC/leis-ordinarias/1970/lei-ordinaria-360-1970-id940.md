@@ -39,13 +39,13 @@ baixado_em: 2026-10-13
 
 **1 - SECRETÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 14 - Gratificação pela Representação de Gabinete......... 2.500,00
 
@@ -53,19 +53,19 @@ baixado_em: 2026-10-13
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 13 - Gratificação para prestação de serviços extraordinários...... 2.200,00.... 2.200,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionário e serviço da administração.... 4.000,00..... 4.000,00
+3.1.3.1 - Passagens e transporte de funcionário e serviço da administração.... 4.000,00..... 4.000,00
 
 TOTAL.....................................................................................................13.700,00
 
@@ -75,58 +75,56 @@ TOTAL...........................................................................
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.5 - Artigos de impressão e encadernação.................................. 100,00
 
-\- Impressos em geral............................................................ 2.000,00
+3.1.2.6 - Impressos em geral............................................................ 2.000,00
 
 3.1.2.13 - Gêneros alimentícios........................................................... 462,50
 
-Material de limpeza, higiene e para toilette............................ 501,80
+3.1.2.16- Material de limpeza, higiene e para toilette............................ 501,80
 
-Material para acondicionamento e embalagem............ 150,00
+3.1.2.24- Material para acondicionamento e embalagem............ 150,00
 
-Diversos................................................................... 450,00 ....... 3.664,30
+3.1.2.26- Diversos................................................................... 450,00 ....... 3.664,30
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.2 - Acondicionamento de encomendas e cargas.............. 1.200,00
 
-\- Assinatura de órgãos oficiais e periódicos e recortes... 260,00
+3.1.3.4 - Assinatura de órgãos oficiais e periódicos e recortes... 260,00
 
-\- Divulgação e publicidade de atos e atividades governamentais...... 1.000,00
+3.1.3.5 - Divulgação e publicidade de atos e atividades governamentais...... 1.000,00
 
 3.1.3.8 - Alimentação e hospedagem....................................... 500,00
 
-Diversos.................................................................. 800,00 .....3.760,00
+3.1.3.15- Diversos.................................................................. 800,00 .....3.760,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Despesas miúdas de pronto pagamento..................... 500,00
+3.1.4.4 - Despesas miúdas de pronto pagamento..................... 500,00
 
-\- Congressos, conferências, feiras, festivais, festejos populares e outros certames;
+3.1.4.7 - Congressos, conferências, feiras, festivais, festejos populares e outros certames;
 
 recepções, hospedagens, prêmios, condecorações e medalhas.......... 800,00
 
-Seleção e aperfeiçoamento de pessoal ..... 975,70 ..... 2.275,70..... 9.700,00
+3.1.4.10- Seleção e aperfeiçoamento de pessoal ..... 975,70 ..... 2.275,70..... 9.700,00
 
 **4 - DEPARTAMENTO DE GEOGRAFIA E ESTATÍSTICA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista... 4.000,00...4.000,00 .. 4.000,00
 
 TOTAL............................................................................................................... 13.700,00
-
-SEITE \\\*Arabisch 3

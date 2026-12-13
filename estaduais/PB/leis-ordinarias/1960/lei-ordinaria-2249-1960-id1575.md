@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 60
 
-LEI N. 2.249 de 20 de MAIO Antoriza abertura de cré dito especial, par: fim que es- pecifica.
+LEI N. 2.249 de 20 de MAIO Antoriza abertura de cré dito especial, par: fim que especifica.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 

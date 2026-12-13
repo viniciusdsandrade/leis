@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/39015"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/39015/39015_texto_integral.pdf"
 sha256_fonte: "cda3691d6bb5c6077aa6986702919f5ea581c5022741190ff6d7f59c90acda1b"
-sha256_texto: "2d6b54ea0675e7d875f1a258eb6ee465513a871b82887a259bb5a06ae0edab4b"
+sha256_texto: "66dd6297668b4e7a150eaed582c6db69a3247c2fe5fc7f2c19c0bf5d5c632192"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,7 +39,7 @@ II - parte da passagem de pedestres entre os lotes 38 e 39 da quadra 78 do lotea
 
 **Art. 4º** - O produto da venda das áreas objeto da presente Lei Complementar será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal nº 4.851, de 15 de dezembro de 1978.
 
-**Art. 5º** - As despesas decorrentes da venda autorizada por esta Lei Complementar fi carão a cargo do(s) adquirente(s).
+**Art. 5º** - As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do(s) adquirente(s).
 
 **Art. 6º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

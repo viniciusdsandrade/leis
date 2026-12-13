@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 335, DE 17 DE JUNHO DE 1970**
 
-**“Autoriza a abertura de créditos suple-mentares e anulações no orçamento da Representação do Governo do Acre em Manaus.”**
+**“Autoriza a abertura de créditos suplementares e anulações no orçamento da Representação do Governo do Acre em Manaus.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 
@@ -37,86 +37,84 @@ baixado_em: 2026-10-13
 
 **2.8 - REPRESENTAÇÃO DO GOVERNO DO ACRE EM MANAUS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 13 - Gratificação pela prestação de serviços extraordinários .... 2.000,00
 
 20 - Substituições .................................... 1.800,00 ........... 3.800,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.9 - Combustíveis e lubrificações ...............................1.000,00
 
-\- Drogas, produtos químicos e farmacêuticos....... 7.000,00
+3.1.2.10 - Drogas, produtos químicos e farmacêuticos....... 7.000,00
 
-\- Material de limpeza, higiene para toilette .......... 300,00
+3.1.2.16 - Material de limpeza, higiene para toilette .......... 300,00
 
-\- Diversos.......................................... 500,00 ..... 8.800,00
+3.1.2.26 - Diversos.......................................... 500,00 ..... 8.800,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da administração..... 1.000,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da administração..... 1.000,00
 
-\- Luz, força motriz, telefone e gás, taxa d’água e lixo ............................ 2.000,00
+3.1.3.3 - Luz, força motriz, telefone e gás, taxa d’água e lixo ............................ 2.000,00
 
-\- Divulgações e publicidade de atos e ativ. Governamentais.................... 1.000,00
+3.1.3.5 - Divulgações e publicidade de atos e ativ. Governamentais.................... 1.000,00
 
 3.1.3.7 - Serviço clínico e de hospitalização.......................................................5.500,00
 
-\- Alimentações e hospedagens .............................................................3.000,00
+3.1.3.8 - Alimentações e hospedagens .............................................................3.000,00
 
 3.1.3.11- Reparos, adaptações e conservação de bens móveis............................1.000,00
 
-\- Serviço de assistência social.................................. 1.500,00 .... ........15.000,00
+3.1.3.14 - Serviço de assistência social.................................. 1.500,00 .... ........15.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Aluguel e arrendamento de imóveis ................................................. 1.700,00
+3.4.4.1 - Aluguel e arrendamento de imóveis ................................................. 1.700,00
 
-\- Despesas de pronto pagamento....................................................... 500,00
+3.1.4.4 - Despesas de pronto pagamento....................................................... 500,00
 
 3.1.4.7 - Congresso, férias, festivais, festejos populares e outros certames; recepções, homenagens, prêmios, condecorações e medalhas.......................................... 200,00
 
-\- Reposições e restituições............................................ 4.008,18........ 6.408,18
+3.1.4.11 - Reposições e restituições............................................ 4.008,18........ 6.408,18
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
-\- INVESTIMENTOS
+4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Aparelhos eletrodomésticos.........................................1.500,00 .......... 1.500,00
+4.1.4.1 - Aparelhos eletrodomésticos.........................................1.500,00 .......... 1.500,00
 
 TOTAL ............................................................................................. 35.508,18
 
 ## ANEXO II — ANULAÇÕES
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão .......... 2.000,00
 
 18 – Diárias................................................. 1.800,00 .............. 3.800,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.15 – Dimensões.............................................. 31.508,18 .......... 31.508,18
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.5 - Locação de serviços................................... 200,00 ............. 200,00
 
 TOTAL .................................................................................. 35.508,18
-
-SEITE \\\*Arabisch 3

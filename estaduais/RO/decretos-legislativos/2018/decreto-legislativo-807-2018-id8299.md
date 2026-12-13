@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "807"
 data: 2018-04-12
-ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO 2º SARGENTO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA &#8211; PM/RO O SENHOR ROGÉRIO FÉLIX MACENA."
+ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO 2º SARGENTO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA – PM/RO O SENHOR ROGÉRIO FÉLIX MACENA."
 publicacao: "D.O.ALE Nº 062"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8299"

@@ -63,11 +63,11 @@ IV - elaborar no prazo de 90 (noventa) dias da instalação do Fundo, o respecti
 
 Palácio do Governo do Estado de Rondônia, em 4 de dezembro de 2020, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015026827 e o código CRC 65A5A514.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015026827 e o código CRC 65A5A514.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0030.383410/2020-80 SEI nº 0015026827
 

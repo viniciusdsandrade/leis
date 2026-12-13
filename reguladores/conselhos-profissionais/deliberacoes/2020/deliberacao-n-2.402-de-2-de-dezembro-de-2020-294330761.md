@@ -65,7 +65,7 @@ II - Nível médio: R$ 271,53
 
 DO PARCELAMENTO
 
-**Art. 3º** - O parcelamento será em 6 (seis) vezes mensais, sem desconto, iniciando- se em janeiro e com vencimento até o 5º (quinto) dia útil do mês subsequente.
+**Art. 3º** - O parcelamento será em 6 (seis) vezes mensais, sem desconto, iniciando-se em janeiro e com vencimento até o 5º (quinto) dia útil do mês subsequente.
 
 **Art. 4º** - Quando houver pedido de transferência, o farmacêutico deverá quitar integralmente a anuidade no Conselho Regional do Estado do Rio de Janeiro, ficando isento do recolhimento da anuidade para aquele no qual estiver sendo transferido.
 

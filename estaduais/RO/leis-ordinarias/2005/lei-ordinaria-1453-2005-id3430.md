@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1453, DE 2 DE FEVEREIRO DE 2005. Dispõe sobre a criação da Ordem do Mérito e a cria- ção da Medalha de Bons Serviços do Ministério Pú- blico do Estado de Rondônia.
+LEI N° 1453, DE 2 DE FEVEREIRO DE 2005. Dispõe sobre a criação da Ordem do Mérito e a criação da Medalha de Bons Serviços do Ministério Público do Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º.** Fica criada a Ordem do Mérito do Ministério Público do Estado de Rondônia, com o objeti- vo de homenagear personalidades e instituições de destaque, nacionais e estrangeiras, por seus méritos e relevantes serviços prestados à cultura jurídica e ao Ministério Público do Estado de Rondônia.
+**Art. 1º.** Fica criada a Ordem do Mérito do Ministério Público do Estado de Rondônia, com o objetivo de homenagear personalidades e instituições de destaque, nacionais e estrangeiras, por seus méritos e relevantes serviços prestados à cultura jurídica e ao Ministério Público do Estado de Rondônia.
 
 **Art. 2°.** A Ordem do Mérito do Ministério Público do Estado de Rondônia é constituída de três graus, a seguir:
 
@@ -27,7 +27,7 @@ I - Grã-Cruz, para Procuradores de Justiça e outras personalidades de hierarqu
 
 II - Comendador, para Promotores de Justiça e outras personalidades de hierarquia equivalente ou superior, conforme modelo constante do anexo II desta Lei;
 
-III - Oficial, para servidores civis e militares, professores, escritores, profissionais liberais, assesso- res e chefias da Instituição e outras personalidades de hierarquia equivalente ou superior, conforme mode- lo constante do anexo III desta Lei.
+III - Oficial, para servidores civis e militares, professores, escritores, profissionais liberais, assessores e chefias da Instituição e outras personalidades de hierarquia equivalente ou superior, conforme modelo constante do anexo III desta Lei.
 
 **Parágrafo único.** As entidades civis ou militares, nacionais ou estrangeiras, poderão ser agraciadas com a Insígnia, em qualquer grau.
 
@@ -47,11 +47,11 @@ II - tiverem seus direitos políticos cassados ou suspensos;
 
 III - tiverem cometido atos contrários à dignidade, à moralidade ou à sociedade civil, devidamente apurados e confirmados em processo administrativo ou judicial;
 
-IV - tenham sido condenados pela justiça brasileira, em qualquer foro, por crime contra a integrida- de e a soberania nacionais, ou contra o erário, instituições e a sociedade.
+IV - tenham sido condenados pela justiça brasileira, em qualquer foro, por crime contra a integridade e a soberania nacionais, ou contra o erário, instituições e a sociedade.
 
-**Art. 8º.** Fica criada a medalha de Bons Serviços prestados ao Ministério Público do Estado de Ron- dônia, com o objetivo de homenagear seus Membros e Servidores que exerçam com louvor as suas ativi- dades funcionais.
+**Art. 8º.** Fica criada a medalha de Bons Serviços prestados ao Ministério Público do Estado de Rondônia, com o objetivo de homenagear seus Membros e Servidores que exerçam com louvor as suas atividades funcionais.
 
-**Art. 9°.** A concessão da Medalha se dará por ato do Procurador-Geral de Justiça para o Membro ou Servidor que obtenha destaque na execução de serviços institucionais e que esteja isento de nota desabo- nadora, observados os seguintes graus e tempos de efetivo serviço ao Ministério Público do Estado de Rondônia:
+**Art. 9°.** A concessão da Medalha se dará por ato do Procurador-Geral de Justiça para o Membro ou Servidor que obtenha destaque na execução de serviços institucionais e que esteja isento de nota desabonadora, observados os seguintes graus e tempos de efetivo serviço ao Ministério Público do Estado de Rondônia:
 
 I - medalha de bronze, completados 10 (dez) anos, conforme modelo constante do Anexo IV desta Lei;
 

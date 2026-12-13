@@ -15,10 +15,10 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 270 de 14 de maio de 1 975 APROVA PRESTAÇÃO DE CONTAS DA MESA DIRETORA, RELATIVA AO EXERCI- CIO DE 1 974.
+ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 270 de 14 de maio de 1 975 APROVA PRESTAÇÃO DE CONTAS DA MESA DIRETORA, RELATIVA AO EXERCICIO DE 1 974.
 
 O PRESIDENTE DA ASSEMBLÉ:A LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Fica aprovada a prestação de Contas da Mesa Di- retora da Assembléia Legislativa, relativa ao Exercício Financeiro' de 1 974.
+**Art. 1º** - Fica aprovada a prestação de Contas da Mesa Diretora da Assembléia Legislativa, relativa ao Exercício Financeiro' de 1 974.
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 14 de maio de 1 975. EDSON LINS Presidente em exercício. Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 14 de maio de 1 975. EDWALDO DE MEIRA BARBOSA Diretor Geral "OAJA

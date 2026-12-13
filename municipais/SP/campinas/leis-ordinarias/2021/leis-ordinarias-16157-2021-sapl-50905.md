@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50905"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50905/50905_texto_integral.pdf"
 sha256_fonte: "cddddbc0968622e5121ce0176d78e5076bd15ea3212107d6abefbf8c9641b032"
-sha256_texto: "1b839aaf081af4b0728d8146a14f6e11b73e71bc6d45361c771b9545aa51fe03"
+sha256_texto: "d2590cf0ad24be50089eaddcdc0422e006005d62defea11d2333bdb8c10b4a75"
 baixado_em: "2026-10-21"
 ---
 
@@ -109,7 +109,7 @@ VIII - 1 (um) representante da Secretaria Municipal de Assistência Social, Pess
 
 IX - representação de 2 (duas) instituições educacionais de ensino superior localizadas no município de Campinas;
 
-X - 10 (dez) representantes, preferencialmente negros e negras, de organizações não governamentais com tradição na defesa dos direitos da comunidade negra e no combate ao racismo ou voltadas às religiões de matriz africana e cultura afro- brasileira, com representação no município de Campinas e com atividades comprovadas e/ou reconhecidas pelas entidades do movimento negro cadastradas no Conselho;
+X - 10 (dez) representantes, preferencialmente negros e negras, de organizações não governamentais com tradição na defesa dos direitos da comunidade negra e no combate ao racismo ou voltadas às religiões de matriz africana e cultura afro-brasileira, com representação no município de Campinas e com atividades comprovadas e/ou reconhecidas pelas entidades do movimento negro cadastradas no Conselho;
 
 XI - 1 (um) representante de associações de moradores de bairros, com sede no município de Campinas, que tenha comprovadamente atuação na questão do combate ao racismo e na promoção da cultura negra;
 
@@ -123,7 +123,7 @@ XII - representação de 2 (dois) sindicatos de trabalhadores com sede no munic�
 
 **§ 4º** O exercício da função de conselheiro é considerado de interesse público relevante e não será remunerado. Seção V Da Instalação e Deliberação Plenária
 
-**Art. 5º** O Conselho de Desenvolvimento e Participação da Comunidade Negra reunir- se-á, ordinariamente, uma vez por mês, na forma estabelecida em seu regimento interno, e, em caráter extraordinário, sempre que convocado pelo seu presidente, por iniciativa própria ou a requerimento de, pelo menos, um quinto de seus membros titulares.
+**Art. 5º** O Conselho de Desenvolvimento e Participação da Comunidade Negra reunir-se-á, ordinariamente, uma vez por mês, na forma estabelecida em seu regimento interno, e, em caráter extraordinário, sempre que convocado pelo seu presidente, por iniciativa própria ou a requerimento de, pelo menos, um quinto de seus membros titulares.
 
 **§ 1º** As reuniões do Conselho serão realizadas com a presença da maioria absoluta de seus membros, efetivos ou suplentes, e as deliberações serão tomadas por maioria simples, cabendo ao presidente o voto de qualidade.
 

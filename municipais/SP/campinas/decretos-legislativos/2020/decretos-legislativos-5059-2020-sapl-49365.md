@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/49365"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49365/49365_texto_integral.pdf"
 sha256_fonte: "b9591ce06ab41c4bf9a406400e0bd5f4f81b0f2752edd08bd01604324dce5e54"
-sha256_texto: "eab1b3da26286d9b9a23b0dcac677062a8b08289d22aedbada702c4c9c0fb940"
+sha256_texto: "2360ff7e33ca634a3a0b65982e90a533424020bbdca8320edddfc5effa416a02"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Mario Macedo Netto.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Mario Macedo Netto por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Mario Macedo Netto por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

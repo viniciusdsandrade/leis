@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/40011"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1918/40011/40011_texto_integral.pdf"
 sha256_fonte: "1020d1b3a52005610e6a0a30750b1bde0b5269c89ab0f8deb7737f663d70d4d3"
-sha256_texto: "db302e153262181d76a8b0123040921971fdfac7e5f6667d964102cc69b803f7"
+sha256_texto: "33cf00216ead097dac730e6616909c63ef3c34b2690c3fa1c378fa622f9e7c1e"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ Art. 1.º—A despeza ordinaria da Municipalidade de Campi- Pessoal, conforme a 
 
 § 8.0 — Corpo de Bombeiros NA CIDADE Pessoal, conforme a tabela 27:4445000
 
-**Art. 20** - Por conta da verba fixada, no art. antecedente fica 31:500$000 4:056$000 Material e fardamento a Prefeitura autorisada a despender, sob requisição da Presiden- cia da Camara com os serviços a cargo desta, a quantia de § 9.º — Cemiterio 7:000$00, pela maneira seguinte: 12:000$000 Pessoal, conforme a tabella , § unico-Secretaria da Camara Com o secretario.
+**Art. 20** - Por conta da verba fixada, no art. antecedente fica 31:500$000 4:056$000 Material e fardamento a Prefeitura autorisada a despender, sob requisição da Presidencia da Camara com os serviços a cargo desta, a quantia de § 9.º — Cemiterio 7:000$00, pela maneira seguinte: 12:000$000 Pessoal, conforme a tabella , § unico-Secretaria da Camara Com o secretario.
 
 **§ 10.°** — Reguladores publicos Com o expediente, publicações, etc.. -0:000$000 600$000 Encarregado, inclusivé pequenos concertos 1:0005000 7:000$000
 
@@ -53,9 +53,9 @@ Art. 1.º—A despeza ordinaria da Municipalidade de Campi- Pessoal, conforme a 
 
 **§ 19°** — Obras Publicas
 
-§ 12.0 — Locação de predios. Aluguel dos predios para Escola Normal, Grupo a)-Para conservação das vias publi- cas da cidade Modelo e Posto policial de J. Egydio 13:500$000 15:000$000
+§ 12.0 — Locação de predios. Aluguel dos predios para Escola Normal, Grupo a)-Para conservação das vias publicas da cidade Modelo e Posto policial de J. Egydio 13:500$000 15:000$000
 
-b) —Para obras publicas em geral, in- clusivé conservação de proprios
+b) —Para obras publicas em geral, inclusivé conservação de proprios
 
 § 13,0 — Bosque dos Jequitibas municipaes 80:000$000 c)— Para conservação de es- 1:440$000 Zelador 300$000 tradas publicas, de ac- Porteiro 500$000 2:240$000 Alimentação aos animaes cordo com a lei 144 25:000$000 Para obras de arte nessas
 
@@ -99,9 +99,9 @@ a) -Inspector 4:8008000 Diarias b)-ó cadeiras na cidade . 900$000
 
 **Art. 8.º** «Eventuaes, e caso o mesmo governo o requisite, as seguintes 1—Arraial dos Souzas e Joaquim Egydio despezas: de 10:000$000, com a primeira prestação do auxilio votado 19:500$000 Imposto de industrias e profissões para a construcção de uma Leprosaria Modelo : 5:800$000 Imposto sanitario de 255000 mensaes com o aluguel de um Imposto sobre ambulantes. predio para func. 9:500$000 34:800S000 cionamento de um posto policial em Joaquim Egydio, sendo esta pela verba da respectiva Sub-Prefeitura. 2 - Villa Americana e Nova Odessa O auxilio
 
-**Art. 9.0** - destinado ao Jockey Club Campinei- ro poderá ser applicado em um só premio ou desdobrado em. Imposto de industrias e profissões 23:000$000 dois, a criterio da Prefeitura e de acordo com as conveniencias 7:300$000 Imposto sanitario . Imposto sobre ambulantes. do sport 11:500$000 41:800$000
+**Art. 9.0** - destinado ao Jockey Club Campineiro poderá ser applicado em um só premio ou desdobrado em. Imposto de industrias e profissões 23:000$000 dois, a criterio da Prefeitura e de acordo com as conveniencias 7:300$000 Imposto sanitario . Imposto sobre ambulantes. do sport 11:500$000 41:800$000
 
-Art. 10.º—Continuam em vigor os arts. 9 e 10 da lei n. 172, de 19 de Outubro de 3—Vallinhos 1912, assim como todas as disposições de caracter permanente, constantes das anteriores leis orçamenta- rias, que não tenham sido expressamente revogadas ou não se- Imposto de industrias e profissões 11:0008000 Imposto sanitario jam contrarias a esta. 3:500$000
+Art. 10.º—Continuam em vigor os arts. 9 e 10 da lei n. 172, de 19 de Outubro de 3—Vallinhos 1912, assim como todas as disposições de caracter permanente, constantes das anteriores leis orçamentarias, que não tenham sido expressamente revogadas ou não se- Imposto de industrias e profissões 11:0008000 Imposto sanitario jam contrarias a esta. 3:500$000
 
 Art. 11.o— Revogam-se as disposições em contrario. Imposto sobre ambulantes 4:000$000 18:500$000 Mando, portanto, a todas as autoridades a quem o conhe- 4—Cosmopolis cimento e execução da presente lei competir, que a cumpram e façam cumprir tão inteiramente como nella se contém. Imposto de industrias e profissões 12:000$000 Imposto sanitario 4:200$000 Campinas, 19 de Outubro de 1918. Imposto sobre ambulantes 26:500$000 10:300$000 Heitor Teixeira Penteado. 5 - Rebouças Publicada na Secretaria da Prefeitura, aos 19 de Outubro Imposto de industrias e profissões . de 1918. 9:000$000 Imposto sanitario Imposto sobre ambulantes. . 1:700$000 O Secretario, 3:800$000 14:500S000 José Augusto Quirino dos Santos Somma Rs. 130:1005000 CAPITULO III Disposições geraes O Doutor Heitor Teixeira Penteado, Prefeito Municipal de Cam-
 

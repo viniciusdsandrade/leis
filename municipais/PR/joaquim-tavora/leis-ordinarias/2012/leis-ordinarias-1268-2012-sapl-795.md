@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/795"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2012/795/lei_1.268_-_susidio_prefeito_2013.pdf"
 sha256_fonte: "36e7ed38c369f53a8406ddc19074e211864cb841705f71ba997e240467de0cb5"
-sha256_texto: "dd83315acb211d36edfa57f6708c72e8fcbc67ccecbaa145ab61af98f508033c"
+sha256_texto: "f45b6e4788b4f16563568b16455348d0c66c2de4ee77db6115b7965ca24632f1"
 baixado_em: "2026-10-20"
 ---
 
@@ -41,7 +41,7 @@ subsídio a título de gratificação natalina e trinta dias de férias remunera
 
 **Art. 4º.** Os subsídios fixados por esta lei serão atualizados com base no mesmo índice de reajuste concedido ao funcionalismo público municipal, respeitando como limite máximo a correção inflacionária dos meses anteriores à concessão da respectiva reposição, apurada segundo o indicador oficial adotado pela legislação local para efeito da proteção assegurada no art. 37, X, da Constituição Federal.
 
-**Art. 5º.** Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 1º de janeiro de 2013, considerando ainda não terem sido alterados os atuais subsídios de prefeito, vice- prefeito e dos chefes dos Departamentos que constam no artigo 3º desta lei. Joaquim Távora 20 de dezembro de 2012
+**Art. 5º.** Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 1º de janeiro de 2013, considerando ainda não terem sido alterados os atuais subsídios de prefeito, vice-prefeito e dos chefes dos Departamentos que constam no artigo 3º desta lei. Joaquim Távora 20 de dezembro de 2012
 
 CLAUDIO REVELINO PREFEITO MUNICIPAL
 

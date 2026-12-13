@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148702
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148702/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148702"
-sha256_texto: "103765351aee37dfe56954c0a065412694494f0d03810239a831163b9db6661d"
+sha256_texto: "7c80cf84b2758786ddb80cc554d74aa37a63d3dbe577718e1f25fac6ca6a7c01"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98412, de 29 de dezembro de 2025
@@ -102,7 +102,7 @@ VI.- MÁQUINAS COM FUNÇÕES MÚLTIPLAS; COMBINAÇÕES DE MÁQUINAS (Nota 3 da S
 
 Nos casos em que não é possível determinar a função principal e na ausência de disposições em contrário estipuladas no texto da Nota 3 da Seção XVI, aplica-se a Regra Geral Interpretativa 3 c); é o que ocorre, por exemplo, a máquinas com funções múltiplas suscetíveis de se incluírem indiferentemente em várias das posições 84.25 a 84.30, em várias das posições 84.58 a 84.63 ou ainda em várias das posições 84.70 a 84.72. (sublinhou-se)
 
-21. Não é possível eleger, dentre as diversas tecnologias de comunicação de dados empregadas pelo aparelho, alguma que detenha caráter principal para a caracterização do conjunto. Por isso, aplica-se aqui, mutatis mutandis, a RGI 3 c), segundo a qual a mercadoria deve classificar- se no item situado em último lugar na ordem numérica, dentre os suscetíveis de validamente se tomarem em consideração. 22. Assim, o aparelho fica enquadrado no item 8517.62.7, que inclui os subitens abaixo:
+21. Não é possível eleger, dentre as diversas tecnologias de comunicação de dados empregadas pelo aparelho, alguma que detenha caráter principal para a caracterização do conjunto. Por isso, aplica-se aqui, mutatis mutandis, a RGI 3 c), segundo a qual a mercadoria deve classificar-se no item situado em último lugar na ordem numérica, dentre os suscetíveis de validamente se tomarem em consideração. 22. Assim, o aparelho fica enquadrado no item 8517.62.7, que inclui os subitens abaixo:
 
 8517.62.7 Outros aparelhos emissores com receptor incorporado, digitais 8517.62.72 De frequência inferior a 15 GHz e de taxa de transmissão inferior ou igual a 34 Mbit/s, exceto os interfones
 

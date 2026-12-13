@@ -105,7 +105,7 @@ c) sua localizaçào territorial, se perto de mananciais "" áreas de preservaç
 
 **§ 2°** O prazo pnra recurso será de trinta (30) dias a ': "ntar da data da ciência do auto de infração.
 
-**Art. 8°** As empresas terão um prazo de 120 (cento e ""lte) dias para adequarem- se á presente Lei.
+**Art. 8°** As empresas terão um prazo de 120 (cento e ""lte) dias para adequarem-se á presente Lei.
 
 **Art. 9°** Esta lei entra em vigor na data de sua pblicação.
 

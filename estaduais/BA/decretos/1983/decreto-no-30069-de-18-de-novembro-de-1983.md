@@ -47,7 +47,7 @@ D E C R E T A
 Redação de acordo com o Decreto nº 30.208 de 15 de dezembro de 1983.  
 Redação original: "Art. 3º - Nenhuma Ordem Bancária - OB -será enviada pelas Inspetorias Setoriais de Finanças - lSF's, ao Banco do Estado da Bahia S/A- BANEB, após o dia 16 de dezembro, salvo aquelas relativas às despesas mencionadas nos incisos I a VIII do artigo anterior."
 
-**§ 1**º - As Ordens Bancárias - OB não recebidas pelo Banco do Estado da Bahia S/A BANEB, no prazo previsto neste artigo, serão consideradas in- subsistentes e os processos respectivos relacionados em Restos a Pagar.
+**§ 1**º - As Ordens Bancárias - OB não recebidas pelo Banco do Estado da Bahia S/A BANEB, no prazo previsto neste artigo, serão consideradas insubsistentes e os processos respectivos relacionados em Restos a Pagar.
 
 **§ 2**º - As Ordens Bancárias - OB, relativas às despesas previstas no artigo anterior e que sejam enviadas após o dia 21 de dezembro de 1983, deverão conter, no verso de todas as vias, declaração dos dirigentes das Inspetorias Setoriais de Finanças - ISF's, de que a despesa se enquadra em um dos incisos mencionados no artigo 2º.
 

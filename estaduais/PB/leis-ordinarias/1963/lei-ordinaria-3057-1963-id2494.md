@@ -21,7 +21,7 @@ LEI N. o 3.057. DE DE 1963
 
 0r:1a O nl. TolJ:lo. v1.4ÔlloiaB.
 
-o Pr es id on t e da Ass embléi a f a z sa ber que o Poder Legis- lativo do Estado decreta e pr omul ga a se guinte Loi:
+o Pr es id on t e da Ass embléi a f a z sa ber que o Poder Legislativo do Estado decreta e pr omul ga a se guinte Loi:
 
 Art. li - HOI!I erlado O munio!p1e da 0urra.1 V!, lho, tendo por eédo B Btua1 Ti.l& do LleI!llllO nome. el..evnda à .a~ goria de oidade. !'&.rftgra1'o únieo - O llWÜúp10 de Ourra.l Vou. oompreende o torri1lórlo e o. 1.1m1 t oe do lltus.l ctlatr:l:to 40:l8Ulil nome. N
 

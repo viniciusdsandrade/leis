@@ -18,23 +18,23 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002456
 
-Divulga inclusoes e exclusoes de codi- gos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes di- vulgado pela Circular n. 2.231, de 25.09.92.
+Divulga inclusoes e exclusoes de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes divulgado pela Circular n. 2.231, de 25.09.92.
 
-Tendo em vista o disposto no art. 4. da Circular n. 2.231, de 25.09.92, levamos ao conhecimento dos interessados as se- guintes alteracoes no Regulamento sobre Contratos de Cambio e Classi- ficacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC):
+Tendo em vista o disposto no art. 4. da Circular n. 2.231, de 25.09.92, levamos ao conhecimento dos interessados as seguintes alteracoes no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC):
 
 I - no titulo 10, inclusao de codigos de cidades;
 
-II - nos titulos 11 e 12, inclusao e exclusao de codi- gos de paises e de moedas;
+II - nos titulos 11 e 12, inclusao e exclusao de codigos de paises e de moedas;
 
 III - no titulo 14:
 
 a) inclusao do codigo para identificacao da Corporacao Interamericana de Investimento - CII, na secao IV - PAGADORES/RECEBE- DORES NO EXTERIOR;
 
-b) inclusao de codigo de natureza de operacao divulga- do pela Carta-Circular n. 2.420, de 26.11.93 - "70384 - CAPITAIS ES- TRANGEIROS A LONGO PRAZO - Investimentos Diretos no Brasil - Renda Fixa - Resolucao n. 2.028";
+b) inclusao de codigo de natureza de operacao divulgado pela Carta-Circular n. 2.420, de 26.11.93 - "70384 - CAPITAIS ESTRANGEIROS A LONGO PRAZO - Investimentos Diretos no Brasil - Renda Fixa - Resolucao n. 2.028";
 
-2. Encontram-se anexas as folhas necessarias a atualiza- cao do Regulamento sobre Contratos de Cambio e Classificacao de Ope- racoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), cujos excertos relativos as alteracoes ora efetuadas sao divulgados via SISBACEN, a seguir.
+2. Encontram-se anexas as folhas necessarias a atualiza- cao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), cujos excertos relativos as alteracoes ora efetuadas sao divulgados via SISBACEN, a seguir.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia (DF), 25 de maio de 1994
 
@@ -74,7 +74,7 @@ IV - PAGADORES/RECEBEDORES NO EXTERIOR
 
 CODIGO SIGLA NOME
 
-15 "CII" - Corporacao Interamericana de In- vestimentos
+15 "CII" - Corporacao Interamericana de Investimentos
 
 XIX - CAPITAIS ESTRANGEIROS A LONGO PRAZO
 

@@ -69,7 +69,7 @@ II - grupo ocupacional de Nível Médio.
 
 **§ 1°** Integra o grupo ocupacional de nível superior os cargos efetivos de assistente social, advogado, contador, engenheiro civil, psicólogo e pedagogo.
 
-**§ 2°** Integram o grupo ocupacional de nível médio os cargos efetivos de agente sócio- educativo e técnico administrativo e operacional.
+**§ 2°** Integram o grupo ocupacional de nível médio os cargos efetivos de agente sócio-educativo e técnico administrativo e operacional.
 
 **§ 3°** Os atuais cargos de nível médio de provimento efetivo do quadro do ISE ficam transtormados conforme as denominações constantes do Anexo Il desta lei.
 

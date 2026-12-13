@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ELCIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36790"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36790/36790_texto_integral.pdf"
 sha256_fonte: "2a7ea022d389d38bb6cfe45d86c04b9ed2c31c6dc7be79ce2d1d0c40e99fa95e"
-sha256_texto: "335aa14c6d0b7530a8681cc295d7b32135345c6c134964a196b9080f1af2dba8"
+sha256_texto: "9ce83581a4361b1a93dc29e98689617c933893fa86ec3281dadcce9a9e454908"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.378 DE 10 DE SETEMBRO DE 2012 ESTABELECE A OBRIGATORIEDADE DE SINALIZ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Estabelece no âmbito do Município de Campinas a obrigatoriedade de sinalização dos terminais telefônicos de uso público, com o objetivo de evitar acidentesenvolvendo portadores de deﬁciência visual.
+**Art. 1º** Estabelece no âmbito do Município de Campinas a obrigatoriedade de sinalização dos terminais telefônicos de uso público, com o objetivo de evitar acidentesenvolvendo portadores de deficiência visual.
 
-**Art. 2º** As prestadoras do serviço telefônico ﬁxo comutado são obrigadas a implantar sinalização tátil de alerta nos terminais telefônicos de uso público, que deverá ser feita pela mudança de textura do piso no quadrilátero.
+**Art. 2º** As prestadoras do serviço telefônico fixo comutado são obrigadas a implantar sinalização tátil de alerta nos terminais telefônicos de uso público, que deverá ser feita pela mudança de textura do piso no quadrilátero.
 
-**Parágrafo único** A sinalização a que se refere o caput deste artigo deverá atender às especiﬁcações das normas técnicas da ABNT (Associação Brasileira de Normas Técnicas).
+**Parágrafo único** A sinalização a que se refere o caput deste artigo deverá atender às especificações das normas técnicas da ABNT (Associação Brasileira de Normas Técnicas).
 
 **Art. 3º** No prazo de 12 (doze) meses contados a partir da vigência da presente Lei,todos os terminais telefônicos de uso público instalados deverão contar com a sinalização tátil de alerta.
 

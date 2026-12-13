@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Fago seber que o Poder legislativo decreto e
 
 **Art. 1º** - Fica o Govệrno do Estudo autorizado a elevar para 055.000,00 (cinco mil cruzeiros), a pensão mensal de I. Dersu- lina Delgado Sobral.
 
-**Art. 29** - Para fazer face ao cumprinento do artigo an- terior, fica o Goverador do Estedo autorizado a abrir, pela Secre tari: dus rinones o crédito especial de 2218.000,00(dezoito mil cruzeiros), no corvente exercício.
+**Art. 29** - Para fazer face ao cumprinento do artigo anterior, fica o Goverador do Estedo autorizado a abrir, pela Secre tari: dus rinones o crédito especial de 2218.000,00(dezoito mil cruzeiros), no corvente exercício.
 
-**Art. 3º** - Esta lei entrará em vizor na date de sua pu- blicação, rovogadas as disposições em contrário. Palécio do Governo do Estado da Paraíba, en João Pes - 300, 12 de outubro de 1961; 728 da Proclgnação do Hepública.
+**Art. 3º** - Esta lei entrará em vizor na date de sua publicação, rovogadas as disposições em contrário. Palécio do Governo do Estado da Paraíba, en João Pes - 300, 12 de outubro de 1961; 728 da Proclgnação do Hepública.
 
 - 15 :

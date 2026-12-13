@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 → Delegada Leiñ. 120 de jl de abril de 1974 ESTADODO PRAŁY Altera os quadros de cargos em comissão e funções gratificadas do IAPEP e dá ou tras providências. GOVERNADOR DO ESTADO DO PIAUI \*XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\*XXXXXXXXXX: No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02.04.69, e Resolução n° 122, de 22.03.74, da Assembléia Legislativa ' do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 1º** - Os quadros de cargos em comissão e funções gratificadas ' do Instituto de Assistência e Previdência do Estado do Piauí (IAPEP) passam a ter os mesmos símbolos e valores dos cargos em comissão e funções gratifi- cadas dos ôrgãos da Administração Direta do Poder Executivo, da seguinte for ma:
+**Art. 1º** - Os quadros de cargos em comissão e funções gratificadas ' do Instituto de Assistência e Previdência do Estado do Piauí (IAPEP) passam a ter os mesmos símbolos e valores dos cargos em comissão e funções gratificadas dos ôrgãos da Administração Direta do Poder Executivo, da seguinte for ma:
 
 CARGOS EM COMISSÃO Anterior Atual
 

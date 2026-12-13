@@ -21,7 +21,7 @@ Autoriza a doação de um terreno e casa do Dominio do Estado e dá outras provi
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu s~ncwno a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executiv o autoriza do a doar ao CENTRO COMUNITÃRIO DO BAIRRO DOS NOVAIS, desta Capital um terreno me- dindo 25,00mt s. de frente para a rua Zulmira de Novais, 32.50 mts. de fundos, 48,80 ao Norte e 42,00mt s. ao Sul, onde se encontra a casa no 456, e outras dependê ncias em ruinas.
+**Art. 19** - Fica o Poder Executiv o autoriza do a doar ao CENTRO COMUNITÃRIO DO BAIRRO DOS NOVAIS, desta Capital um terreno medindo 25,00mt s. de frente para a rua Zulmira de Novais, 32.50 mts. de fundos, 48,80 ao Norte e 42,00mt s. ao Sul, onde se encontra a casa no 456, e outras dependê ncias em ruinas.
 
 **Art. 29** - O terreno, casa e dependê ncias foram cedidos , em comodat o, há mais de dois anos, ao Centro Comunit ário do bairro dos Novais para sua sede social.
 

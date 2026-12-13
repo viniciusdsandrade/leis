@@ -21,7 +21,7 @@ LEI N. 1.243, de 25 de julho de 1955 Concede auxilio de $..... 100.000,00 ao Aer
 
 O Governador do Estado da Paraíba,; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica o Poder Executivo autorizado a conceder, ao Aéro Clube de Campina Grande, o auxílio de $ ....... 100.000,00 (cem mil cruzeiros), e a abrir o crédito especial cor- respondente.
+Art. 1ª - Fica o Poder Executivo autorizado a conceder, ao Aéro Clube de Campina Grande, o auxílio de $ ....... 100.000,00 (cem mil cruzeiros), e a abrir o crédito especial correspondente.
 
 **Art. 20** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Julho de 1955, 672 da Proclamação da República.
 

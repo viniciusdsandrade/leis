@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 Art. Io. Fica o Poder Executivo autorizado a abrir crédito suplementar por superávit financeiro para dar cobertura orçamentária às despesas correntes, no presente exercício até o montante de R$ 4.425.657,27 (quatro milhões, quatrocentos e vinte e cinco mil, seiscentos e cinqüenta e sete reais e vinte e sete centavos), em favor da Unidade Orçamentária : Defensoria Pública do Estado de Rondônia - DPE
 
-**Parágrafo único.** O superávit financeiro indicado no caput deste artigo é proveniente de reprogramação do saldo financeiro do exercício de 2012, apurado em cópia Balanço Patrimonial, demonstrativo das Variações Patrimoniais, demonstrativo de Restos a Pagar processados e não- processados e Extrato Bancário.
+**Parágrafo único.** O superávit financeiro indicado no caput deste artigo é proveniente de reprogramação do saldo financeiro do exercício de 2012, apurado em cópia Balanço Patrimonial, demonstrativo das Variações Patrimoniais, demonstrativo de Restos a Pagar processados e não-processados e Extrato Bancário.
 
 **Art. 3o.** Esta Lei entra em vigor na data de sua publicação.
 

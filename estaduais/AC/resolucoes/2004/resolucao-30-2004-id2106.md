@@ -21,6 +21,6 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atr
 
 **Art. 1°** ADMITIR, na forma do que preceitua a Resolução n° 48-D/2003, de 13 de março de 2003, a senhora Érica Smargiassi, para exercer o cargo em comissão de Assessor Parlamentar, SP-EG- 9, da Liderança da Bancada do Partido dos Trabalhadores - PT, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 1° de março de 2004.
+**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 1° de março de 2004.
 
 **Art. 3°** Esta Resolução entrará em vigor na data de sua publicação. Sala das Sessões "MILTON DE MATOS ROCHA", 11 de março de 2004 Deputado Sérgio Oliveira Presidente Deputado Moisés Diniz Deputado Ronald Polanco 1° Secretário 2° Secretário

@@ -38,7 +38,7 @@ III - os depósitos interfinanceiros imobiliários captados nos meses de abril e
 
 IV - os depósitos interfinanceiros imobiliários captados nos meses de abril e maio de 2005 com lastro em financiamentos imobiliários concedidos antes de 1º de abril de 2005.
 
-4. Os valores dos financiamentos para a reforma de imóveis não- residenciais com o objetivo de adequá-los ao uso residencial, contratados a partir de 1º de abril de 2005, a que se refere o art. 2º da Resolução 3.280, de 2005, e o art. 2º, inciso XXII, do Regulamento anexo à Resolução 3.005, de 30 de julho de 2002, com a redação dada pela Resolução 3.280, de 2005, devem ser informados no domínio "6106 - SFH Cédulas Hipotecárias/CCI".
+4. Os valores dos financiamentos para a reforma de imóveis não-residenciais com o objetivo de adequá-los ao uso residencial, contratados a partir de 1º de abril de 2005, a que se refere o art. 2º da Resolução 3.280, de 2005, e o art. 2º, inciso XXII, do Regulamento anexo à Resolução 3.005, de 30 de julho de 2002, com a redação dada pela Resolução 3.280, de 2005, devem ser informados no domínio "6106 - SFH Cédulas Hipotecárias/CCI".
 
 5. Os valores das cédulas hipotecárias e das cédulas de crédito imobiliário, representativas de contratos de financiamento para a aquisição de imóveis residenciais concedidos no âmbito do SFH, eventualmente adquiridas no mês de maio de 2005, devem ser lançados no domínio "6100 - SFH Fin.Aquis.Imov.Res.".
 

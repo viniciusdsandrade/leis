@@ -1431,7 +1431,7 @@ REDAÇÃO ORIGINAL:
 
 **§ 3º** O tempo de efetivo serviço de que trata o caput deste artigo e seus parágrafos, será apurado e totalizados em dias, aplicado o divisor 365 (trezentos e sessenta e cinco), para a correspondente obtenção dos anos.
 
-**§ 4º** O Policial Militar da reserva remunerada convocado para o serviço ativo, de conformidade com o art. 118 desta Lei, terá o tempo que passar nesta situação computado dia- a-dia, como serviço ativo.
+**§ 4º** O Policial Militar da reserva remunerada convocado para o serviço ativo, de conformidade com o art. 118 desta Lei, terá o tempo que passar nesta situação computado dia-a-dia, como serviço ativo.
 
 **§ 5º** Para oficiais do Quadro de Saúde o tempo de serviço será acrescido em 01 (um) ano para cada 05 (cinco) anos de efetivo serviço prestado, até que este acréscimo complete o total de anos de duração normal do curso universitário correspondente, sem superposição a qualquer tempo de serviço policial militar ou público eventualmente prestado durante a realização desse mesmo curso. (Redação acrescentada pela Lei nº 5.358, de 01.07.1992).
 

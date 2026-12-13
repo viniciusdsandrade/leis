@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7897"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/7897/7897_texto_integral.pdf"
 sha256_fonte: "e0ef7b186a2a3e0c7d8d9e601f2f074361112705ce82188b1f9c230dc870f35d"
-sha256_texto: "8024eedb905c5a78619a1749ed4f730411f16078c9d8dbcd9eceefd1b7b25a0b"
+sha256_texto: "0e660cf595ef27c1e211e9e394d9a1927c04ec255d5ac5b15bcffc323381f6ff"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.220 DE 24 DE FEVEREIRO DE 2005 DENOMINA PRAÇA CLARINDA PIVETTA DANE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Clarinda Pivetta Danetti, a Praça 07 de arruamento e Loteamento Parque Via Norte, contornada pelas Ruas: Francisco de Paula Gomide Novaes, Umberto Aveniente, Rua 22 e Engº Murillo de Souza Andrade.
+**Art. 1º** - Fica denominada Praça Clarinda Pivetta Danetti, a Praça 07 de arruamento e Loteamento Parque Via Norte, contornada pelas Ruas: Francisco de Paula Gomide Novaes, Umberto Aveniente, Rua 22 e Engº Murillo de Souza Andrade.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 24 de fevereiro de 2005. DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Carlos Francisco Signorelli Prot. 04/08/4040
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 24 de fevereiro de 2005. DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Carlos Francisco Signorelli Prot. 04/08/4040

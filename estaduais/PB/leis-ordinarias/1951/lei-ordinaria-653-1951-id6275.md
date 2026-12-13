@@ -19,15 +19,15 @@ GOVÊRNO DA PARAIBA
 
 LEI Na 653, de 5 de dezembro de 1951.
 
-Cria o distrito de Santa Terezi- nha, no municipio de Patos.
+Cria o distrito de Santa Terezinha, no municipio de Patos.
 
-o Sovernador do Estado da Páralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+o Sovernador do Estado da Páralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica criado o distrito de Santa Terezinha, no municipio de Patos, com os seguintes limites: A
 
 OESTE, com o municipio de Pianco, pela linha divisoria desse ~ nicipio com o de Patos; ao SUL, partindo do ponto de trijun - - , çao dos municipios Pianco-Patos-Teixeira e prosseguindo para o nascente no mesmo sentido dos limites municipais de Patos e
 
-Teixeira ate atingir o extremo sul dessa mesma linha; a LESTE começando do local onde tem início a c;rca que divida as ter- ras das propriedades "Boi do Brito" com "Santo Estevão", segue em direção nordeste at~ encontrar o Serrote das Melancias,-dal A inclinando-se para o nascente, pela cerca que divide as propr1 , - edades "Urtigas" e "Boi do Brito", ate encontrar terras da prQ priedade de "Machado" a, desse ponto, retomando a direção nor- deste, pelas cercas que dividem as propriedades "Urtigas" e "Machado" e, ainda, pela divisão da mesma propriedade "Urtigas"
+Teixeira ate atingir o extremo sul dessa mesma linha; a LESTE começando do local onde tem início a c;rca que divida as terras das propriedades "Boi do Brito" com "Santo Estevão", segue em direção nordeste at~ encontrar o Serrote das Melancias,-dal A inclinando-se para o nascente, pela cerca que divide as propr1 , - edades "Urtigas" e "Boi do Brito", ate encontrar terras da prQ priedade de "Machado" a, desse ponto, retomando a direção nordeste, pelas cercas que dividem as propriedades "Urtigas" e "Machado" e, ainda, pela divisão da mesma propriedade "Urtigas"
 
 com a "Fazenda Cruz" ate a propriedade "Campo Comprido". Des- , - se ponto, a lihha divisoria toma a direçao nordeste pela divi- - sao das propriedades "Urtigas de Baixo" e "Campo Comprido" ate, atingir a propriedade "Cauaç~" e daí segue pelos limites entre
 
@@ -51,7 +51,7 @@ tivo autorizado a ocorrer as despesas necessarias ao cum - primento 1a presente 
 
 **Art. 40** - Revogam-se as disposições em contrá - rio.
 
-Palacio do G ' overno do Estado da Para1ba, em Jo- ao Pessoa, 5 de dezembro de 1951; 63 0 da Proclamação da Re~1l bl1ca.
+Palacio do G ' overno do Estado da Para1ba, em Joao Pessoa, 5 de dezembro de 1951; 63 0 da Proclamação da Re~1l bl1ca.
 
 Pnblic 2.Cia no DIÁRIQ OFICIAL de r tio corremtc.
 

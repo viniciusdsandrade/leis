@@ -21,7 +21,7 @@ LEI N. 521 de 8 de fevereiro de 19 51. Eleva subvenção.
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono & seguinte Lei:
 
-**Art. 1º** - Fica elevada para $ 16.000,00 (de- zesseis mil cruzeiros) a subvenção conferida pelo Estado à Es- cola Normal "'Monte Carmelo", da cidade de Princeza Isabel.
+**Art. 1º** - Fica elevada para $ 16.000,00 (dezesseis mil cruzeiros) a subvenção conferida pelo Estado à Escola Normal "'Monte Carmelo", da cidade de Princeza Isabel.
 
 **Art. 22** - A presente Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 8 de fevereiro de 1951; 63º da Prochamação da República.
 

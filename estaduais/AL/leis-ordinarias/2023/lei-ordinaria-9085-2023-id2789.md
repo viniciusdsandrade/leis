@@ -77,7 +77,7 @@ XII - reforçar a obrigatoriedade do registro dos casos de câncer infantojuveni
 
 XIII - estender a obrigatoriedade do registro dos casos de câncer infantojuvenil às redes privada e suplementar de saúde;
 
-XIV - incluir como fonte notificadora do registro de câncer de base populacional os laboratórios de anatomia patológica, citopatológica, patologia clínica, genética/biologia molecular e citometria de fl uxo, com informações sobre as variáveis de identificação, variáveis demográficas e variáveis referentes ao tumor;
+XIV - incluir como fonte notificadora do registro de câncer de base populacional os laboratórios de anatomia patológica, citopatológica, patologia clínica, genética/biologia molecular e citometria de fluxo, com informações sobre as variáveis de identificação, variáveis demográficas e variáveis referentes ao tumor;
 
 XV - monitorar o tempo entre o diagnóstico de câncer infantojuvenil e o primeiro tratamento recebido na rede SUS; e
 

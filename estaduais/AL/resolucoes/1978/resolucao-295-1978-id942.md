@@ -25,4 +25,4 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 Parágrafo Único - Exceto a semana que preceder a elei - ção, haverá pelo menos duas (2) reuniões plenárias por semana.
 
-Art. 3ª - Esta Resolução entrará em vigor na data sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 22 de setembro de 1978. S3E BANDEIR PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Esta- dual, em Maceió, 22 de setembro de 1978. au do dele. Deu e. EDWALDO DE MEIRA BARBOSA Diretor Geral acfl/
+Art. 3ª - Esta Resolução entrará em vigor na data sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 22 de setembro de 1978. S3E BANDEIR PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 22 de setembro de 1978. au do dele. Deu e. EDWALDO DE MEIRA BARBOSA Diretor Geral acfl/

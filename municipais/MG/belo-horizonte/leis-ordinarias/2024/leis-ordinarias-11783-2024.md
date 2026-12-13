@@ -12,20 +12,23 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11783-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11783/2024"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a13595a03c00bb"
 sha256_fonte: "4630fffa4a85a7549d3bc88b5d1e3ed12adc1fad20b4db76bc204b1f72da178f"
-sha256_texto: "78ab83401cb5b6a04422d41c141c427d56db03cfbb758f8110e07dd3c87324c9"
+sha256_texto: "75bee636980b84fb2a74962914c2785fcef919c0dc5f6eebe3e107ff43eba885"
 baixado_em: "2026-10-28"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o mapa do Hipercentro e adjacências"
 revogada: null
 ---
 
 # Lei nº 11.783, de 6 de dezembro de 2024
 
-LEI Nº 11.783, DE 6 DE DEZEMBRO DE 2024 REVOGADA PELA LEI Nº 12.151, DE 9/10/2026 (ART. 35)
+**LEI Nº 11.783, DE 6 DE DEZEMBRO DE 2024**
 
-Dispõe sobre regras de licenciamento, regularização, modificação e reconversão de edificações e de projetos e institui medidas de incentivo fiscal para fomentar o fortalecimento do Hipercentro e adjacências como centralidade principal do Município.
+***REVOGADA PELA LEI Nº 12.151, DE 9/10/2026 (ART. 35)***
+
+**Dispõe sobre regras de licenciamento, regularização, modificação e reconversão de edificações e de projetos e institui medidas de incentivo fiscal para fomentar o fortalecimento do Hipercentro e adjacências como centralidade principal do Município.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DISPOSIÇÕES GERAIS
+#### CAPÍTULO I — DISPOSIÇÕES GERAIS
 
 **Art. 1º** - Esta lei estabelece regras de licenciamento, regularização, modificação e reconversão de edificações e de projetos e institui medidas de incentivo fiscal, para fomentar o fortalecimento do Hipercentro e adjacências como centralidade principal do Município.
 
@@ -53,7 +56,7 @@ VIII - identificação de imóvel não utilizado ou subutilizado e imediata apli
 
 **§ 4º** - Excetua-se do disposto no § 3º deste artigo a aplicação exclusiva do Plano Diretor e da lei de regularização, quando indicada pelo responsável técnico no protocolo do projeto, o que afasta completamente a aplicação desta lei.
 
-#### CAPÍTULO II DAS CONDIÇÕES ESPECÍFICAS
+#### CAPÍTULO II — DAS CONDIÇÕES ESPECÍFICAS
 
 **Art. 2º** - O projeto inicial, a regularização, a modificação e a reconversão de edificações e de projetos no perímetro definido no Anexo I desta lei ficam condicionados, independentemente do uso do empreendimento, alternativamente, à adoção de:
 
@@ -67,13 +70,13 @@ b) área de fruição pública;
 
 c) terraço aberto ao público destinado ao uso não residencial.
 
-**§ 1º** - O cumprimento da obrigatoriedade prevista no caput deste artigo constará em Termo de Conduta Urbanística - TCU - assinado pelo responsável técnico e pelo responsável legal pelo empreendimento e dará ensejo à aplicação dos benefícios correspondentes, conforme o Anexo XII da Lei nº 11.181/19.
+**§ 1º** - O cumprimento da obrigatoriedade prevista no *caput* deste artigo constará em Termo de Conduta Urbanística - TCU - assinado pelo responsável técnico e pelo responsável legal pelo empreendimento e dará ensejo à aplicação dos benefícios correspondentes, conforme o Anexo XII da Lei nº 11.181/19.
 
-**§ 2º** - A condição prevista no caput não se aplica a bens tombados ou indicados para tombamento nos casos em que implicarem depreciação do bem protegido.
+**§ 2º** - A condição prevista no *caput* não se aplica a bens tombados ou indicados para tombamento nos casos em que implicarem depreciação do bem protegido.
 
 **Art. 3º** - O cálculo do coeficiente de aproveitamento para requerimentos no perímetro tratado nesta lei será obtido pela divisão do coeficiente de aproveitamento bruto da edificação por 1,7 (um vírgula sete), independentemente do uso da edificação.
 
-**Parágrafo único** - O modelo de cálculo estabelecido no caput deste artigo terá como base a área bruta da edificação, contabilizando, de forma única, a área líquida construída nas unidades autônomas e o acréscimo de área não computada no potencial construtivo a ela referente.
+**Parágrafo único** - O modelo de cálculo estabelecido no *caput* deste artigo terá como base a área bruta da edificação, contabilizando, de forma única, a área líquida construída nas unidades autônomas e o acréscimo de área não computada no potencial construtivo a ela referente.
 
 **Art. 4º** - A modificação, a regularização e a reconversão de edificações existentes apenas serão realizadas caso a edificação seja ou possa ser:
 
@@ -101,7 +104,7 @@ IV - em logradouro público, excetuado o disposto no art. 7º desta lei;
 
 V - privada em área de domínio público ou em imóvel público;
 
-VI - que esteja sub judice em decorrência de litígio relacionado à execução de obras irregulares.
+VI - que esteja *sub judice* em decorrência de litígio relacionado à execução de obras irregulares.
 
 **§ 1º** - A regularização de edificação em área de Projeto Viário Prioritário - PVP - é permitida:
 
@@ -113,13 +116,13 @@ II - ou quando for possível a substituição da área marcada por PVP por área
 
 **§ 3º** - As regularizações de edificações que receberam potencial construtivo em decorrência de operações urbanas simplificadas e de operações urbanas consorciadas regulamentadas seguirão as leis específicas.
 
-##### Seção I Das Condições Edilícias Especiais
+##### Seção I — Das Condições Edilícias Especiais
 
 **Art. 6º** - É permitido o avanço de elemento estrutural ou decorativo ou fachada aerada em edificação existente até o limite de 0,25m (zero vírgula vinte e cinco metro) sobre o passeio.
 
-**§ 1º** - O avanço previsto no caput deste artigo sobre o passeio deverá respeitar a altura de 2,60m (dois vírgula sessenta metros) do nível do passeio, medido ponto a ponto.
+**§ 1º** - O avanço previsto no *caput* deste artigo sobre o passeio deverá respeitar a altura de 2,60m (dois vírgula sessenta metros) do nível do passeio, medido ponto a ponto.
 
-**§ 2º** - Para as edificações que tenham elementos existentes que avancem sobre o passeio, conforme o caput deste artigo, o avanço da projeção de elemento estrutural ou decorativo sobre o logradouro será admitido se acima de elemento construído.
+**§ 2º** - Para as edificações que tenham elementos existentes que avancem sobre o passeio, conforme o *caput* deste artigo, o avanço da projeção de elemento estrutural ou decorativo sobre o logradouro será admitido se acima de elemento construído.
 
 **§ 3º** - A situação descrita no § 2º deste artigo abrange equipamentos e esquadrias, limitada à projeção de 0,60m (zero vírgula sessenta metro) em relação à fachada e desde que haja tratamento estético da solução que permita que equipamentos não fiquem aparentes.
 
@@ -147,7 +150,7 @@ II - ou quando for possível a substituição da área marcada por PVP por área
 
 **§ 6º** - As condições definidas pelo art. 218 da Lei nº 11.181/19, quanto a vagas de carga e descarga, poderão ser aplicadas à modificação, à regularização e à reconversão que obedeçam a esta lei, independentemente do uso da edificação.
 
-##### Seção II Das Condições Especiais de Regularização e de Reconversão
+##### Seção II — Das Condições Especiais de Regularização e de Reconversão
 
 **Art. 10** - Os critérios de regularização e de reconversão de edificação contidos nesta lei se aplicam à edificação consolidada, no todo ou em parte, na data de publicação da Lei nº 11.181/19, e que, alternativamente:
 
@@ -167,7 +170,7 @@ II - não tenha sido aprovada ou não tenha certidão de baixa de construção, 
 
 **Art. 12** - A regularização e a reconversão de edificação divergente de sua certidão de baixa de construção ou do projeto aprovado dependerão do pagamento de valores a título de ônus urbanístico devidos em função da constatação da infração correspondente, calculados conforme fórmulas dispostas no Anexo II desta lei.
 
-**§ 1º** - A reversão da infração isentará o interessado de pagar os valores previstos no caput deste artigo, mas não terá efeito sobre eventuais penalidades aplicadas em fiscalização anterior à apresentação do requerimento de regularização, reconversão ou modificação.
+**§ 1º** - A reversão da infração isentará o interessado de pagar os valores previstos no *caput* deste artigo, mas não terá efeito sobre eventuais penalidades aplicadas em fiscalização anterior à apresentação do requerimento de regularização, reconversão ou modificação.
 
 **§ 2º** - O cálculo dos valores devidos pelos parâmetros urbanísticos infringidos terá como base os valores venais de imóveis considerados na apuração do Imposto sobre Transmissão de Bens Imóveis por Ato Oneroso Inter Vivos - ITBI - e a Lei nº 11.216, de 4 de fevereiro de 2020.
 
@@ -191,7 +194,7 @@ II - empreendimentos habitacionais de interesse social da Política Municipal de
 
 **Art. 13** - A regularização de imóveis não será onerosa para beneficiários da PMH e proprietários de apenas um imóvel no Município que atenderem a critérios referentes a posse por famílias de baixa renda e limitação de valor venal, conforme definido em norma municipal.
 
-**§ 1º** - Para edificações de uso misto e não residencial, além dos critérios estabelecidos no caput deste artigo, a unidade não residencial deverá obedecer a condições especiais definidas em regulamento.
+**§ 1º** - Para edificações de uso misto e não residencial, além dos critérios estabelecidos no *caput* deste artigo, a unidade não residencial deverá obedecer a condições especiais definidas em regulamento.
 
 **§ 2º** - Para a edificação ou para parte da edificação que faça jus à regularização não onerosa, não serão cobradas taxas, inclusive referente à fiscalização, ônus urbanístico, multa ou preço público relativo à regularização pretendida.
 
@@ -199,7 +202,7 @@ II - empreendimentos habitacionais de interesse social da Política Municipal de
 
 **Art. 14** - A reconversão, a reforma e a modificação de edificação sem alteração de parâmetros urbanísticos, quando internas a edifícios que não sejam tombados, mesmo que em Conjuntos Urbanos Protegidos, ficam dispensados de anuência do órgão municipal responsável pela política de proteção cultural ou do Conselho Deliberativo do Patrimônio Cultural do Município - CDPCM-BH.
 
-##### Seção III Das Condições Especiais de Licenciamento
+##### Seção III — Das Condições Especiais de Licenciamento
 
 **Art. 15** - As modalidades de regularização, modificação e reconversão poderão ser utilizadas em um mesmo projeto e, assim como o projeto inicial a ser licenciado, terão suas licenças expedidas:
 
@@ -213,11 +216,11 @@ II - em até 15 (quinze) dias nas demais hipóteses.
 
 **§ 3º** - A identificação de desconformidades nas hipóteses previstas nos §§ 1º e 2º deste artigo poderá dar ensejo à suspensão ou cassação do Alvará de Construção ou da Licença de Adequação e à não concessão de baixa de construção, nos termos do regulamento.
 
-#### CAPÍTULO III DOS INSTRUMENTOS DE POLÍTICA URBANA
+#### CAPÍTULO III — DOS INSTRUMENTOS DE POLÍTICA URBANA
 
 **Art. 16** - O benefício decorrente da produção de habitação de mercado popular - BPM - constitui potencial construtivo adicional transferível, outorgado de forma gratuita em decorrência da implantação de unidades habitacionais destinadas a famílias com renda inferior a 5 (cinco) salários mínimos, destinadas por 30 (trinta) anos a aluguel social, cujo valor será definido pelo Poder Executivo, que deverá considerar a compatibilidade com a referida renda familiar.
 
-**§ 1º** - Para cada metro de área líquida edificada ou reconvertida das unidades habitacionais descritas no caput deste artigo, será outorgado 1,5m2 (um vírgula cinco metro quadrado) de área líquida transferível passível de ser utilizada, respeitado o Estoque de Potencial Construtivo Adicional - EPCA, para a superação:
+**§ 1º** - Para cada metro de área líquida edificada ou reconvertida das unidades habitacionais descritas no *caput* deste artigo, será outorgado 1,5m2 (um vírgula cinco metro quadrado) de área líquida transferível passível de ser utilizada, respeitado o Estoque de Potencial Construtivo Adicional - EPCA, para a superação:
 
 I - do CAbas até o CAmax ou do CAcent do terreno receptor em terrenos com qualquer zoneamento;
 
@@ -227,17 +230,17 @@ II - de até 10% (dez por cento) do CAmax em terrenos situados no zoneamento de 
 
 **Art. 17** - Aplicam-se à área objeto desta lei os instrumentos de política urbana dispostos na Lei nº 11.181/19.
 
-#### CAPÍTULO IV DAS INFRAÇÕES
+#### CAPÍTULO IV — DAS INFRAÇÕES
 
 **Art. 18** - Aos processos administrativos baseados nesta lei aplicam-se as penalidades previstas nas leis nº 11.181/19 e nº 9.725/09.
 
-#### CAPÍTULO V DOS INCENTIVOS FISCAIS
+#### CAPÍTULO V — DOS INCENTIVOS FISCAIS
 
 **Art. 19** - Ficam isentos das taxas de primeiro exame os projetos iniciais e de modificação de edificação que gerem alvarás de construção e de primeiro exame de regularização e de reconversão de empreendimentos que obedeçam a esta lei.
 
 **Art. 20** - Fica isenta do ITBI a aquisição de imóvel destinado à produção de edificação de uso residencial ou misto aprovado com base nesta lei.
 
-**§ 1º** - A isenção de que trata o caput deste artigo está condicionada:
+**§ 1º** - A isenção de que trata o *caput* deste artigo está condicionada:
 
 I - à aprovação e ao licenciamento de projeto dentro do programa de regularização, modificação e reconversão de edificações e de projetos;
 
@@ -245,23 +248,23 @@ II - à obtenção de certidão de baixa de construção da conclusão da obra l
 
 **§ 2º** - Fica concedida moratória do ITBI, enquanto não cumpridas as condições exigidas no § 1º deste artigo para a obtenção da isenção, pelo mesmo prazo previsto no inciso II do § 1º deste artigo.
 
-**§ 3º** - O crédito tributário relativo ao imposto sujeito à isenção de que trata o caput deste artigo terá sua exigibilidade suspensa até a verificação do cumprimento das condições e requisitos exigidos para sua efetivação.
+**§ 3º** - O crédito tributário relativo ao imposto sujeito à isenção de que trata o *caput* deste artigo terá sua exigibilidade suspensa até a verificação do cumprimento das condições e requisitos exigidos para sua efetivação.
 
 **§ 4º** - Enquanto persistir a suspenção da exigibilidade do crédito tributário prevista no § 3º deste artigo, os serviços cartoriais competentes ficam autorizados a proceder à lavratura da respectiva escritura pública de compra e venda e ao registro correspondente à aquisição de que trata este artigo, mediante a apresentação de Certidão Positiva com Efeito de Negativa relativa ao tributo lançado.
 
 **§ 5º** - Na hipótese da alienação do imóvel durante o período da moratória, o adquirente responde pelo ITBI suspenso, sem prejuízo da incidência dos tributos devidos em razão da nova transação imobiliária.
 
-**§ 6º** - Não se aplica à transação imobiliária de que trata o caput deste artigo a antecipação de pagamento prevista no art. 9º da Lei nº 5.492, de 28 de dezembro de 1988.
+**§ 6º** - Não se aplica à transação imobiliária de que trata o *caput* deste artigo a antecipação de pagamento prevista no art. 9º da Lei nº 5.492, de 28 de dezembro de 1988.
 
 **Art. 21** - As alíquotas do Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU - previstas no item 1 da Tabela III anexa à Lei nº 5.641, de 22 de dezembro de 1989, serão isentas para o imóvel em construção aprovado com base nesta lei, nos termos de programa de regularização, modificação e reconversão de edificações e de projetos.
 
-**§ 1º** - A isenção de que trata o caput deste artigo será concedida a requerimento do contribuinte, a ser protocolizado no prazo de 30 (trinta) dias contados do primeiro dia útil do mês de janeiro do exercício ao qual se refere o lançamento, e será condicionada à existência de Alvará de Construção antes de 1º de janeiro do mesmo exercício.
+**§ 1º** - A isenção de que trata o *caput* deste artigo será concedida a requerimento do contribuinte, a ser protocolizado no prazo de 30 (trinta) dias contados do primeiro dia útil do mês de janeiro do exercício ao qual se refere o lançamento, e será condicionada à existência de Alvará de Construção antes de 1º de janeiro do mesmo exercício.
 
 **§ 2º** - A isenção das alíquotas de que trata este artigo poderá ser aplicada, no máximo, em 3 (três) exercícios.
 
 **Art. 22** - A administração tributária do Município poderá promover diligência fiscal destinada a apurar o efetivo início da construção no imóvel para o qual se pleiteia o benefício de que trata o art. 21 desta lei.
 
-#### CAPÍTULO VI DISPOSIÇÕES FINAIS
+#### CAPÍTULO VI — DISPOSIÇÕES FINAIS
 
 **Art. 23** - Regulamento disporá sobre:
 
@@ -273,25 +276,36 @@ III - procedimento de consulta a órgãos e entidades do Poder Executivo;
 
 IV - condições e regras para realização de vistorias;
 
-V - realização de ajuste de levantamento e de as built;
+V - realização de ajuste de levantamento e de *as built*;
 
 VI - demais questões relativas à aplicação desta lei.
 
-**Art. 24** - Fica revogada a Lei nº 9.326, de 24 de janeiro de 2007.
+**Art. 24** - Fica revogada a **Lei nº 9.326, de 24 de janeiro de 2007**.
 
 **Art. 25** - Esta lei entrará em vigor em 90 (noventa) dias após a data de sua publicação.
 
 Belo Horizonte, 6 de dezembro de 2024.
 
-Fuad Noman Prefeito de Belo Horizonte
+Fuad Noman
 
-(Originária do Projeto de Lei nº 551/23, de autoria do Executivo)
+Prefeito de Belo Horizonte
 
-ANEXO I (a que se refere esta Lei)
+*(Originária do Projeto de Lei nº 551/23, de autoria do Executivo)*
 
-PERÍMETRO DE APLICAÇÃO DESTA LEI [pic]
+## ANEXO I
 
-ANEXO II (a que se refere esta Lei) FÓRMULAS PARA CÁLCULOS DOS VALORES Republicado em 7/5/2025
+(a que se refere esta Lei)
 
-|Infração em relação ao projeto |Valor devido para regularização a título de | |aprovado ou com baixa de construção |ônus urbanístico | |I |Edificar no afastamento frontal|0,1 x VPITBI x A¹ x PD, sendo: | | |mínimo em vias arteriais |VPITBI - valor do metro quadrado de terreno | | | |conforme parâmetro utilizado para o cálculo do| | | |ITBI; | | | |A¹ - parte do nível que invade o afastamento | | | |frontal como prolongamento do passeio; | | | |PD - pé direito padrão, considerado 3,0m para | | | |cada pavimento. | |II |Número de vagas de carga e |0,05 x VPITBI x NV, sendo: | | |descarga |VPITBI - valor do metro quadrado de terreno | | | |conforme parâmetro utilizado para o cálculo do| | | |ITBI; | | | |NV - número de vagas aprovadas em projeto | | | |destinadas a outra utilização ou ausência do | | | |número mínimo de vagas de carga e descarga, | | | |conforme a lei vigente, para edificações que | | | |não possuem aprovação. | |III |Descumprir taxa de |0,1 x VPITBI x A², sendo: | | |permeabilidade mínima |VPITBI - valor do metro quadrado de terreno | | | |conforme parâmetro utilizado para o cálculo do| | | |ITBI; | | | |A² - área permeável aprovada em projeto | | | |destinada a outra utilização ou área permeável| | | |devida, conforme a lei vigente. | |IV |Infrações não previstas pelos |Infração leve: 0,3% do valor do metro quadrado| | |itens I a III, qualificadas |do imóvel conforme parâmetro utilizado para o | | |como leves, médias e graves, |cálculo do ITBI; | | |conforme regulamento |Infração média: 0,6% do valor do metro | | | |quadrado do imóvel conforme parâmetro | | | |utilizado para o cálculo do ITBI; | | | |Infração grave: 1,0% valor do metro quadrado | | | |do imóvel conforme parâmetro utilizado para o | | | |cálculo do ITBI. |
+PERÍMETRO DE APLICAÇÃO DESTA LEI
 
+[imagem não transcrita]
+
+## ANEXO II
+
+(a que se refere esta Lei)
+
+FÓRMULAS PARA CÁLCULOS DOS VALORES
+
+***Republicado em 7/5/2025***
+
+<table>   <tbody>     <tr>       <td>         <p>Infração em relação ao projeto <br> aprovado ou com baixa de construção</p>       </td>       <td>         <p>Valor devido para regularização a título de <br> ônus urbanístico</p>       </td>     </tr>     <tr>       <td>         <p>I</p>       </td>       <td>         <p>Edificar no afastamento frontal mínimo em vias arteriais</p>       </td>       <td>         <p>0,1 x VPITBI x A¹ x PD, sendo:</p>         <p>• VPITBI - valor do metro quadrado de terreno conforme parâmetro utilizado para o cálculo do ITBI;</p>         <p>• A¹ - parte do nível que invade o afastamento frontal como prolongamento do passeio;</p>         <p>• PD - pé direito padrão, considerado 3,0m para cada pavimento.</p>       </td>     </tr>     <tr>       <td>         <p>II</p>       </td>       <td>         <p>Número de vagas de carga e descarga</p>       </td>       <td>         <p>0,05 x VPITBI x NV, sendo: </p>         <p>• VPITBI - valor do metro quadrado de terreno conforme parâmetro utilizado para o cálculo do ITBI;</p>         <p>• NV - número de vagas aprovadas em projeto destinadas a outra utilização ou ausência do número mínimo de vagas de carga e descarga, conforme a lei vigente, para edificações que não possuem aprovação. </p>       </td>     </tr>     <tr>       <td>         <p>III</p>       </td>       <td>         <p>Descumprir taxa de permeabilidade mínima</p>       </td>       <td>         <p>0,1 x VPITBI x A², sendo:</p>         <p>• VPITBI - valor do metro quadrado de terreno conforme parâmetro utilizado para o cálculo do ITBI;</p>         <p>• A² - área permeável aprovada em projeto <br> destinada a outra utilização ou área permeável devida, conforme a lei vigente.</p>       </td>     </tr>     <tr>       <td>         <p>IV</p>       </td>       <td>         <p>Infrações não previstas pelos itens I a III, qualificadas como leves, médias e graves, conforme regulamento</p>       </td>       <td>         <p>• Infração leve: 0,3% do valor do metro quadrado do imóvel conforme parâmetro utilizado para o cálculo do ITBI;</p>         <p>• Infração média: 0,6% do valor do metro quadrado do imóvel conforme parâmetro utilizado para o cálculo do ITBI;</p>         <p>• Infração grave: 1,0% valor do metro quadrado do imóvel conforme parâmetro utilizado para o cálculo do ITBI.</p>       </td>     </tr>   </tbody> </table>

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152244
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152244/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152244"
-sha256_texto: "f4d7400a3b5f194ebc10c2a3a28eb24f3ec3ae2515d85de9aa12fbcad9365f69"
+sha256_texto: "33a612353b4fd230577a29e6efaa8b72ed845f04bc50b72fe64cd24785bd31e4"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -91,7 +91,7 @@ FUNDAMENTOS
 
 11. Desse modo, a presente Solução de Consulta se limitará a analisar a interpretação dos dispositivos citados pela consulente, em confronto com os fatos por ela narrados. 12. As questões nº 1 e 2 tratam da possibilidade de Sociedade Anônima de Futebol, submetida ao TEF, optar pela apuração com base no lucro presumido relativamente às receitas não abrangidas no Regime de Tributação Específica do Futebol (TEF). 1) Estando obrigada ao regime de recolhimento unificado da TEF, poderia a Consulente ser considerada como enquadrada nos regimes tributários comuns do Lucro Real ou Lucro Presumido em relação aos eventos e receitas tributáveis que estão fora do TEF (art. 31, § 2º, da Lei n. 14.193/2021)? 2) Caso se responda afirmativamente à dúvida acima, para enquadramento e manifestação de opção pelo Lucro Presumido, deve a Consulente considerar as condições para opção ao Lucro Presumido e de obrigatoriedade ao Lucro Real (artigos 13 e 14 da Lei n. 9.718/98) apenas em relação às receitas que estão fora do TEF ou deve considerar as receitas globais?
 
-13. A Lei nº 14.193, de 2021, instituiu a Sociedade Anônima de Futebol e dispõe sobre o regime tributário específico aplicável a essa modalidade societária, estabelecendo que neste regime há o recolhimento unificado mensal, mediante documento único de arrecadação, de diversos tributos, dentre eles o Imposto sobre a Renda da Pessoa Jurídica (IRPJ), conforme o § 1º do art. 31 da mencionada lei. 14. A citada lei estabeleceu que a base de cálculo do TEF, nos cinco primeiros anos- calendário da constituição da SAF, corresponderia à totalidade das receitas recebidas, inclusive aquelas decorrentes de prêmios e programas de sócio-torcedor, mas não incluiria, num primeiro
+13. A Lei nº 14.193, de 2021, instituiu a Sociedade Anônima de Futebol e dispõe sobre o regime tributário específico aplicável a essa modalidade societária, estabelecendo que neste regime há o recolhimento unificado mensal, mediante documento único de arrecadação, de diversos tributos, dentre eles o Imposto sobre a Renda da Pessoa Jurídica (IRPJ), conforme o § 1º do art. 31 da mencionada lei. 14. A citada lei estabeleceu que a base de cálculo do TEF, nos cinco primeiros anos-calendário da constituição da SAF, corresponderia à totalidade das receitas recebidas, inclusive aquelas decorrentes de prêmios e programas de sócio-torcedor, mas não incluiria, num primeiro
 
 momento, as receitas relativas à cessão dos direitos desportivos dos atletas, que entrariam somente a partir do sexto ano de sua constituição. No entanto, é importante salientar que o art. 542, inciso LXVII, da Lei Complementar nº 214, de 16 de janeiro de 2025, revogou, a partir de 1º de janeiro de 2027, os arts. 31 e 32 da Lei nº 14.193, de 2021. Desse modo, a presente Solução de Consulta irá se ater às normas atualmente vigentes.
 
@@ -227,7 +227,7 @@ VI - dos juros sobre o capital próprio que não tenham sido contabilizados como
 
 **Art. 214.** As pessoas jurídicas não enquadradas nas disposições contidas no art.
 
-59, cuja receita total no ano-calendário anterior tenha sido igual ou inferior a R$ 78.000.000,00 (setenta e oito milhões de reais) ou a R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses de atividade no ano- calendário anterior, quando for inferior a 12 (doze) meses, poderão optar pelo regime de tributação com base no lucro presumido.
+59, cuja receita total no ano-calendário anterior tenha sido igual ou inferior a R$ 78.000.000,00 (setenta e oito milhões de reais) ou a R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses de atividade no ano-calendário anterior, quando for inferior a 12 (doze) meses, poderão optar pelo regime de tributação com base no lucro presumido.
 
 **§ 1º** Sem prejuízo do disposto no art. 236, a opção pela tributação com base no lucro presumido será aplicada em relação a todo o período de atividade da empresa em cada ano-calendário.
 
@@ -313,7 +313,7 @@ III - em boa guarda e ordem, enquanto não decorrido o prazo decadencial e não 
 
 presumido para os ganhos não abrangidos pelo TEF, essa opção de tributação seria subsidiária, tendo em vista que coexistiria com a tributação pelo TEF, o que faz com que a pessoa jurídica, nesse caso, não possa estar enquadrada na exceção prevista no inciso V do 1º do art. 3º da Instrução Normativa RFB nº 2.100, de 2021. 27. Em relação à ECF, a Instrução Normativa RFB nº 2.004, de 18 de janeiro de 2021, dispõe acerca das regras sobre essa obrigação acessória, estabelecendo sua obrigatoriedade para todas as pessoas jurídicas, de forma centralizada pela matriz, e excetuando da obrigatoriedade apenas as optantes pelo Simples Nacional, os órgãos públicos, as autarquias e as fundações públicas e as pessoas jurídicas inativas, assim consideradas aquelas que não tenham efetuado qualquer atividade operacional, não operacional, patrimonial ou financeira, inclusive aplicação no mercado financeiro ou de capitais, durante todo o ano-calendário: Instrução Normativa RFB nº 2.004, de 18 de janeiro de 2021
 
-**Art. 1º** A Escrituração Contábil Fiscal (ECF) será apresentada, a partir do ano- calendário de 2014, por todas as pessoas jurídicas, inclusive as equiparadas, de forma centralizada pela matriz, de acordo com as regras estabelecidas nesta Instrução Normativa.
+**Art. 1º** A Escrituração Contábil Fiscal (ECF) será apresentada, a partir do ano-calendário de 2014, por todas as pessoas jurídicas, inclusive as equiparadas, de forma centralizada pela matriz, de acordo com as regras estabelecidas nesta Instrução Normativa.
 
 **§ 1º** A obrigatoriedade a que se refere o caput não se aplica:
 

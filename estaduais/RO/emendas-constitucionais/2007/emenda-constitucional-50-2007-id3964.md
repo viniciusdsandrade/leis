@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 050/2006
 
-Acrescenta o § 4° e inciso I ao artigo 104 da Cons- tituição do Estado de Rondônia
+Acrescenta o § 4° e inciso I ao artigo 104 da Constituição do Estado de Rondônia
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional: •
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N°1726 , DE 10 DE ABRIL DE 2007. Dispõe sobre a criação, estrutura básica e estabelece as competências da Corregedoria Geral da Assem- bléia Legislativa.
+LEI N°1726 , DE 10 DE ABRIL DE 2007. Dispõe sobre a criação, estrutura básica e estabelece as competências da Corregedoria Geral da Assembléia Legislativa.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -29,9 +29,9 @@ I - determinar levantamento e fazer a revisão de qualquer feito administrativo 
 
 II - abrir sindicância para apurar responsabilidades dos servidores denunciados, com vistas a coibir ações lesivas e abusivas que venham a transgredir os deveres do servidor público previsto no Regime Jurídico do Estatuto dos Servidores Públicos do Estado de Rondônia - Lei Complementar n° 68/92.
 
-III - promover todos os atos, desde sua abertura até a decisão final, na qual deverá relatar os moti- vos que os originou, as provas coligidas na instrução, concluir com um relatório e, se procedente, indicar a punição aplicável ao infrator, garantindo-se aos acusados o direito a ampla defesa e ao contraditório.
+III - promover todos os atos, desde sua abertura até a decisão final, na qual deverá relatar os motivos que os originou, as provas coligidas na instrução, concluir com um relatório e, se procedente, indicar a punição aplicável ao infrator, garantindo-se aos acusados o direito a ampla defesa e ao contraditório.
 
-IV - requisitar auditoria em qualquer tipo de feito administrativo, dentro do âmbito geral da Assem- bléia Legislativa, nominando auditores e dando prazo para conclusão; e
+IV - requisitar auditoria em qualquer tipo de feito administrativo, dentro do âmbito geral da Assembléia Legislativa, nominando auditores e dando prazo para conclusão; e
 
 V - instaurar processo administrativo e relatá-los, encaminhando-os à superior decisão.
 
@@ -53,7 +53,7 @@ VII - expedir notificações e intimações, ofícios e ordens de missão;
 
 VIII - relatar feitos;
 
-IX - efetuar encaminhamentos de processos e comunicações oficiais referentes a feitos de sua com- petência;
+IX - efetuar encaminhamentos de processos e comunicações oficiais referentes a feitos de sua competência;
 
 X - ouvir testemunhas;
 
@@ -65,7 +65,7 @@ XII - despachar com o Secretário Geral, matéria de sua área de atuação.
 
 II - presidir audiências;
 
-III - ouvir testemunhas, requisitar auditorias, requisitar quaisquer documentos ou cópias autentica- das para exame;
+III - ouvir testemunhas, requisitar auditorias, requisitar quaisquer documentos ou cópias autenticadas para exame;
 
 IV - fazer juntada nos respectivos procedimentos apuratórios;
 
@@ -79,9 +79,9 @@ VIII - fazer as comunicações oficiais referentes ao feito que presida; e
 
 IX - determinar autenticação de documentos, relatar o feito que estiver presidindo e encaminhá-lo ao Corregedor-Chefe.
 
-**§ 1º.** Compete aos Assistentes dos Corregedores juntar petições e documentos, fazer conclusão dos feitos ao Corregedor a quem estiver afeto, reduzir a termo os depoimentos, fazer pregão e apanhar assina- tura dos depoentes, inquirir depoentes e testemunhas e auxiliar o corregedor em suas atribuições.
+**§ 1º.** Compete aos Assistentes dos Corregedores juntar petições e documentos, fazer conclusão dos feitos ao Corregedor a quem estiver afeto, reduzir a termo os depoimentos, fazer pregão e apanhar assinatura dos depoentes, inquirir depoentes e testemunhas e auxiliar o corregedor em suas atribuições.
 
-**§ 2º.** As funções de Corregedor e de Assistente da Corregedoria deverão ser preenchidas obriga- toriamente por servidores efetivos do Estado ou que estejam à disposição deste.
+**§ 2º.** As funções de Corregedor e de Assistente da Corregedoria deverão ser preenchidas obrigatoriamente por servidores efetivos do Estado ou que estejam à disposição deste.
 
 **Art. 4°.** Ao Cartório da Corregedoria Geral da Assembléia Legislativa compete:
 
@@ -103,7 +103,7 @@ VIII - juntar petições e documentos; e
 
 IX - fazer conclusão ao Corregedor-Chefe.
 
-**Art. 5º.** Para imposição de pena disciplinar é competente: 1 - no caso de demissão e cassação de aposentadoria ou de disponibilidade, a autoridade compe- tente para nomear ou aposentar, após parecer da Advocacia-Geral; e
+**Art. 5º.** Para imposição de pena disciplinar é competente: 1 - no caso de demissão e cassação de aposentadoria ou de disponibilidade, a autoridade competente para nomear ou aposentar, após parecer da Advocacia-Geral; e
 
 II - no caso de suspensão e repreensão, o Secretário Geral.
 
@@ -135,7 +135,7 @@ Anexo II desta Lei.
 
 ANEXO I ESTRUTURA ORGANIZACIONAL DA CORREGEDORIA GERAL DA ASSEMBLEIA LEGISLATIVA DO ESTADO 1. CORREGEDOR-CHEFE 1.1 Corregedor-Adjunto 1.1.1 Corregedor 1.1.2 Assistente de Corregedor 1.1.3 Chefe de Cartório
 
-ANEXO II VENCIMENTO BÁSICO DOS CARGOS DE PROVIMENTO EFETIVO E DE GRATIFICA- ÇÕES DAS FUNÇÕES DE CONFIANÇA E/OU VENCIMENTO DOS CARGOS DE PROVI- MENTO EM COMISSÃO CÓDIGO CARGO QUANTIDADE Corregedor-Chefe
+ANEXO II VENCIMENTO BÁSICO DOS CARGOS DE PROVIMENTO EFETIVO E DE GRATIFICAÇÕES DAS FUNÇÕES DE CONFIANÇA E/OU VENCIMENTO DOS CARGOS DE PROVIMENTO EM COMISSÃO CÓDIGO CARGO QUANTIDADE Corregedor-Chefe
 
 ALE/DGS-2 Corregedor-Adjunto
 
@@ -145,7 +145,7 @@ Assistente de Corregedor AT-02
 
 Chefe de Cartório AT-02
 
-ANEXO III ESPECIFICAÇÕES E ATRIBUIÇÕES GERAIS DAS FUNÇÕES DE CARGOS DE PROVI- MENTO EFETIVO E DE GRATIFICAÇÕES DAS FUNÇÕES DE CONFIANÇA E/OU VENCI- MENTO DOS CARGOS DE PROVIMENTO EM COMISSÃO EXIGÊNCIA ATRIBUIÇÃO ORD QUALIFICAÇÃO CARGO Exercer todas as atividades constantes no CORREGEDORIA GERAL DA ASSEMBLÉIA LEGIS- Registro na Corregedor-
+ANEXO III ESPECIFICAÇÕES E ATRIBUIÇÕES GERAIS DAS FUNÇÕES DE CARGOS DE PROVIMENTO EFETIVO E DE GRATIFICAÇÕES DAS FUNÇÕES DE CONFIANÇA E/OU VENCIMENTO DOS CARGOS DE PROVIMENTO EM COMISSÃO EXIGÊNCIA ATRIBUIÇÃO ORD QUALIFICAÇÃO CARGO Exercer todas as atividades constantes no CORREGEDORIA GERAL DA ASSEMBLÉIA LEGIS- Registro na Corregedor-
 
 Art. 2°, desta Lei. Ordem dos Curso Superior em
 

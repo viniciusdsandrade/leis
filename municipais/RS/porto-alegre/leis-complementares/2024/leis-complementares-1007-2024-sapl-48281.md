@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 28-23"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48281"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48281/1.007_-_r1200-23_plce_28-23_previmpa_-_estrutura_do_previmpa_-_23.13.0....docx"
 sha256_fonte: "fc89b35c619a02bd5a9db8db809167513ffe819c93d666b8d2476cc0fc12b302"
-sha256_texto: "51104889b1f6ad7b717941b4699aa52adbe3bd641fe8bc87eabf433414cea4c8"
+sha256_texto: "13b1299767965ed7347ae0151c4f88e30b516cb390d11ccd95604d19b93a8f0f"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.007, de 10 de abril de 2024
 
-LEI COMPLEMENTAR Nº 1.007, DE 10 DE ABRIL DE 2024.
+**LEI COMPLEMENTAR Nº 1.007, DE 10 DE ABRIL DE 2024.**
 
-Dispõe sobre a estrutura do Departamento Municipal de Previdência dos Servidores Públicos do Município de Porto Alegre (Previmpa).
+**Dispõe sobre a estrutura do Departamento Municipal de Previdência dos Servidores Públicos do Município de Porto Alegre (Previmpa).**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-#### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+#### CAPÍTULO I — DAS DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** O Departamento Municipal de Previdência dos Servidores Públicos do Município de Porto Alegre (Previmpa), entidade autárquica, com sede e foro na Cidade de Porto Alegre, dotado de personalidade jurídica de direito público, é o ente responsável pela gestão do Regime Próprio de Previdência Social dos Servidores Públicos do Município de Porto Alegre (RPPS), e tem por objetivo assegurar a seus beneficiários meios de subsistência nos eventos de incapacidade, idade avançada, tempo de contribuição e morte daqueles de quem dependiam economicamente.
 
@@ -33,7 +35,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **Art. 4º** Os postos de confiança do Previmpa cujo provimento se dê sob forma de função gratificada serão ocupados exclusivamente por detentores de cargo de provimento efetivo do Município de Porto Alegre.
 
-#### CAPÍTULO II DA ESTRUTURA BÁSICA
+#### CAPÍTULO II — DA ESTRUTURA BÁSICA
 
 **Art. 5º** A estrutura básica do Previmpa é constituída por:
 
@@ -45,21 +47,21 @@ III – Diretoria Executiva; e
 
 IV – Comitê de Investimentos.
 
-**§ 1º** As atribuições das estruturas referidas nos incs. I ao IV do caput deste artigo serão exercidas por servidores públicos de cargo de provimento efetivo e estáveis ou inativos e deverão possuir certificação profissional, conforme exigências e prazos estabelecidos por normativa nacional da Previdência Social.
+**§ 1º** As atribuições das estruturas referidas nos incs. I ao IV do *caput* deste artigo serão exercidas por servidores públicos de cargo de provimento efetivo e estáveis ou inativos e deverão possuir certificação profissional, conforme exigências e prazos estabelecidos por normativa nacional da Previdência Social.
 
-**§ 2º** Os membros das estruturas referidas nos incs. I ao IV do caput deste artigo deverão comprovar não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inc. I do caput do art. 1º da Lei Complementar Federal nº 64, de 18 de maio de 1990, observados os critérios e prazos previstos na referida Lei Complementar Federal.
+**§ 2º** Os membros das estruturas referidas nos incs. I ao IV do *caput* deste artigo deverão comprovar não ter sofrido condenação criminal ou incidido em alguma das demais situações de inelegibilidade previstas no inc. I do *caput* do art. 1º da Lei Complementar Federal nº 64, de 18 de maio de 1990, observados os critérios e prazos previstos na referida Lei Complementar Federal.
 
-**§ 3º** Os membros dos conselhos referidos nos incs. I e II do caput deste artigo deverão possuir formação superior.
+**§ 3º** Os membros dos conselhos referidos nos incs. I e II do *caput* deste artigo deverão possuir formação superior.
 
-**§ 4º** Os membros da diretoria referida no inc. III do caput deste artigo deverão possuir formação superior ou pós-graduação em área compatível com a atribuição exercida, e experiência comprovada em área financeira, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria.
+**§ 4º** Os membros da diretoria referida no inc. III do *caput* deste artigo deverão possuir formação superior ou pós-graduação em área compatível com a atribuição exercida, e experiência comprovada em área financeira, administrativa, contábil, jurídica, de fiscalização, atuarial ou de auditoria.
 
-**§ 5º** Os membros do comitê referido no inc. IV do caput deste artigo deverão possuir formação superior nas áreas da Administração, Ciências Atuariais, Ciências Econômicas ou Ciências Contábeis, ou pós-graduação nas áreas de Investimentos.
+**§ 5º** Os membros do comitê referido no inc. IV do *caput* deste artigo deverão possuir formação superior nas áreas da Administração, Ciências Atuariais, Ciências Econômicas ou Ciências Contábeis, ou pós-graduação nas áreas de Investimentos.
 
-**§ 6º** Os membros dos conselhos referidos nos incs. I e II do caput deste artigo deverão comprovar a inexistência de pena disciplinar de suspensão nos últimos 5 (cinco) anos anteriores à data do encerramento das inscrições das respectivas chapas.
+**§ 6º** Os membros dos conselhos referidos nos incs. I e II do *caput* deste artigo deverão comprovar a inexistência de pena disciplinar de suspensão nos últimos 5 (cinco) anos anteriores à data do encerramento das inscrições das respectivas chapas.
 
-**§ 7º** Os membros das estruturas referidas nos incs. III e IV do caput deste artigo deverão comprovar a inexistência de pena disciplinar de suspensão nos últimos 5 (cinco) anos anteriores à nomeação.
+**§ 7º** Os membros das estruturas referidas nos incs. III e IV do *caput* deste artigo deverão comprovar a inexistência de pena disciplinar de suspensão nos últimos 5 (cinco) anos anteriores à nomeação.
 
-#### CAPÍTULO III do CONSELHO DELIBERATIVO
+#### CAPÍTULO III — do CONSELHO DELIBERATIVO
 
 **Art. 6º** O Conselho Deliberativo, órgão superior de deliberação colegiada da entidade, constituir-se-á de 8 (oito) membros titulares e respectivos suplentes, com a seguinte composição:
 
@@ -95,9 +97,9 @@ III – examinar e emitir parecer consultivo sobre propostas de alteração da l
 
 IV – emitir parecer relativo às propostas de atos normativos do Poder Executivo, com reflexos na gestão dos ativos e passivos previdenciários, em prazo não superior a 15 (quinze) dias, a contar do recebimento do respectivo processo administrativo;
 
-V – definir os critérios que serão observados nos relatórios de conformidade produzidos pela área de conformidade dos controles internos e riscos (Compliance), que permitam aferir a sua qualidade, relacionados à abrangência dos assuntos a serem objeto de verificação, bem como sua funcionalidade, sua repercussão e seu alcance;
+V – definir os critérios que serão observados nos relatórios de conformidade produzidos pela área de conformidade dos controles internos e riscos (*Compliance*), que permitam aferir a sua qualidade, relacionados à abrangência dos assuntos a serem objeto de verificação, bem como sua funcionalidade, sua repercussão e seu alcance;
 
-VI – avaliar periodicamente a qualidade dos resultados dos relatórios da área de conformidade dos controles internos e riscos (Compliance);
+VI – avaliar periodicamente a qualidade dos resultados dos relatórios da área de conformidade dos controles internos e riscos (*Compliance*);
 
 VII – acompanhar e avaliar a gestão operacional, econômica e financeira dos recursos do Previmpa, a legislação pertinente ao RPPS, os resultados das auditorias dos órgãos de controle e supervisão do RPPS e as providências adotadas;
 
@@ -109,9 +111,9 @@ X – elaborar e aprovar seu regimento interno; e
 
 XI – elaborar, publicar e controlar a efetivação do plano de trabalho anual do Conselho Deliberativo, estabelecendo os procedimentos, o cronograma das reuniões, o escopo trabalhado e os resultados obtidos, bem como o relatório de prestação de contas que sintetize os trabalhos realizados e apresente as considerações que subsidiaram o Conselho Deliberativo a apresentar seu relatório de prestação de contas.
 
-**Parágrafo único.** O Conselho Deliberativo contará com área de conformidade dos controles internos e riscos (Compliance), sendo o seu responsável ocupante de cargo de provimento efetivo do RPPS, que atuará como agente de conformidade das áreas de risco e emissão de relatórios que ateste todas as ações de certificação do Pró-Gestão, além de acompanhar as providências adotadas pelo RPPS para implementar as ações não atendidas.
+**Parágrafo único.** O Conselho Deliberativo contará com área de conformidade dos controles internos e riscos (*Compliance*), sendo o seu responsável ocupante de cargo de provimento efetivo do RPPS, que atuará como agente de conformidade das áreas de risco e emissão de relatórios que ateste todas as ações de certificação do Pró-Gestão, além de acompanhar as providências adotadas pelo RPPS para implementar as ações não atendidas.
 
-#### CAPÍTULO IV do CONSELHO FISCAL
+#### CAPÍTULO IV — do CONSELHO FISCAL
 
 **Art. 8º** O Conselho Fiscal, órgão fiscalizador e de acompanhamento dos atos de gestão e controle de contas do RPPS, constituir-se-á de 8 (oito) membros titulares e respectivos suplentes, com a seguinte composição:
 
@@ -159,7 +161,7 @@ IX – comunicar ao Conselho Deliberativo os fatos relevantes apurados; e
 
 X – relatar as discordâncias eventualmente apuradas, sugerindo medidas saneadoras.
 
-#### CAPÍTULO V da ELEIÇão DOs CONSELHOS
+#### CAPÍTULO V — da ELEIÇão DOs CONSELHOS
 
 **Art. 10.** Apenas será admitida a candidatura de chapas à eleição dos Conselhos Deliberativo e Fiscal que comprovem, em relação a cada um de seus integrantes, a satisfação dos requisitos previstos nos §§ 2º, 3º e 6º do art. 5º desta Lei Complementar.
 
@@ -189,15 +191,15 @@ VII – 1 (um) representante do Sindicato dos Municipários de Porto Alegre (Sim
 
 **Parágrafo único.** A posse dos conselheiros eleitos dar-se-á em até 30 (trinta) dias, a partir da publicação dos resultados do pleito, respeitando-se os prazos recursais, independentemente das indicações dos conselheiros por parte do Poder Executivo e do Poder Legislativo.
 
-**Art. 13.** As eleições de que trata o art. 12 desta Lei Complementar serão convocadas por edital, a ser publicado no Diário Oficial Eletrônico de Porto Alegre (DOPA-e), com antecedência mínima de 30 (trinta) dias da data fixada para o pleito, e com ampla divulgação aos segurados, nos termos do regulamento.
+**Art. 13.** As eleições de que trata o art. 12 desta Lei Complementar serão convocadas por edital, a ser publicado no Diário Oficial Eletrônico de Porto Alegre (DOPA-*e*), com antecedência mínima de 30 (trinta) dias da data fixada para o pleito, e com ampla divulgação aos segurados, nos termos do regulamento.
 
-**§ 1º** As eleições de que trata o caput deste artigo somente serão validadas com a participação de, no mínimo, 30% (trinta por cento) dos segurados.
+**§ 1º** As eleições de que trata o *caput* deste artigo somente serão validadas com a participação de, no mínimo, 30% (trinta por cento) dos segurados.
 
 **§ 2º** Em não sendo atingido o percentual de participação de que trata o § 1º deste artigo, será repetido o processo eleitoral em, no máximo, 30 (trinta) dias, contados da data da divulgação dos resultados, no qual será observado um percentual de participação mínimo de 20% (vinte por cento) dos segurados.
 
-**Art. 14.** A eleição para os representantes dos servidores municipais pertencentes ao Poder Legislativo, de que tratam o inc. III do art. 6º e inc. III do art. 8º desta Lei Complementar, será realizada no mesmo período da eleição dos representantes dos servidores do Poder Executivo e coordenada pela Comissão Eleitoral prevista no caput do art. 12 desta Lei Complementar.
+**Art. 14.** A eleição para os representantes dos servidores municipais pertencentes ao Poder Legislativo, de que tratam o inc. III do art. 6º e inc. III do art. 8º desta Lei Complementar, será realizada no mesmo período da eleição dos representantes dos servidores do Poder Executivo e coordenada pela Comissão Eleitoral prevista no *caput* do art. 12 desta Lei Complementar.
 
-#### CAPÍTULO VI DA DIRETORIA EXECUTIVA
+#### CAPÍTULO VI — DA DIRETORIA EXECUTIVA
 
 **Art. 15.** A Diretoria Executiva é o órgão executivo do Previmpa, responsável pela gestão do RPPS, sendo constituída de:
 
@@ -217,7 +219,7 @@ IV – Diretoria Previdenciária.
 
 **§ 4º** Por ocasião da posse, os membros da Diretoria Executiva assinarão Contrato de Gestão devendo, anualmente, dar publicidade aos resultados de seu cumprimento e prestar contas ao Conselho Deliberativo.
 
-**Art. 16.** A perda dos cargos da Diretoria Executiva, no curso do mandato, ocorrerá em decorrência de:
+**Art. 16**. A perda dos cargos da Diretoria Executiva, no curso do mandato, ocorrerá em decorrência de:
 
 I – deixar de cumprir as exigências previstas nos §§ 1º, 2º e 7º do art. 5º desta Lei Complementar;
 
@@ -281,7 +283,7 @@ III – pela compensação financeira entre regimes previdenciários; e
 
 IV – pela manutenção do cadastro de dependentes dos servidores ativos e inativos do Município.
 
-#### CAPÍTULO VII DO COMITÊ DE INVESTIMENTOS
+#### CAPÍTULO VII — DO COMITÊ DE INVESTIMENTOS
 
 **Art. 20.** O Comitê de Investimentos constituir-se-á de 5 (cinco) membros titulares e respectivos suplentes, com a seguinte composição:
 
@@ -295,7 +297,7 @@ IV – 1 (um) servidor titular e respectivo suplente, pertencentes ao regime de 
 
 V – 1 (um) servidor titular e respectivo suplente, pertencentes ao regime de capitalização, escolhidos pelo Secretário Municipal da Fazenda.
 
-**§ 1º** Os integrantes referidos nos incs. III a V do caput deste artigo perderão o mandato nos casos previstos nos §§ 1º, 2º e 7º do art. 5º desta Lei Complementar, quando será permitida a substituição por novos indicados para cumprir o restante do mandato.
+**§ 1º** Os integrantes referidos nos incs. III a V do *caput* deste artigo perderão o mandato nos casos previstos nos §§ 1º, 2º e 7º do art. 5º desta Lei Complementar, quando será permitida a substituição por novos indicados para cumprir o restante do mandato.
 
 **§ 2º** Fica vedada a participação, como membro no Comitê de Investimentos, de membros dos Conselhos Deliberativo e Fiscal e dos servidores lotados na Assessoria de Investimento e Atuária do Previmpa.
 
@@ -325,11 +327,11 @@ VII – elaborar a proposta de política de investimentos para o ano civil subse
 
 **§ 2º** As deliberações do Comitê de Investimentos ocorrerão por decisão da maioria absoluta dos seus membros.
 
-#### CAPÍTULO VIII DAS DISPOSIÇÕES FINAIS
+#### CAPÍTULO VIII — DAS DISPOSIÇÕES FINAIS
 
-**Art. 22.** Aos membros dos Conselhos Deliberativo e Fiscal e do Comitê de Investimentos será assegurado, a título de representação, o pagamento de jeton mensal, equivalente a 75 (setenta e cinco) Unidades Financeiras Municipais (UFMs) por reunião, sendo este proporcional à quantidade de reuniões participadas individualmente por cada membro.
+**Art. 22.** Aos membros dos Conselhos Deliberativo e Fiscal e do Comitê de Investimentos será assegurado, a título de representação, o pagamento de *jeton* mensal, equivalente a 75 (setenta e cinco) Unidades Financeiras Municipais (UFMs) por reunião, sendo este proporcional à quantidade de reuniões participadas individualmente por cada membro.
 
-**Parágrafo único.** Os Conselhos e o Comitê realizarão 1 (uma) reunião ordinária por mês e, ainda, 1 (uma) extraordinária, desde que justificada a necessidade, que serão remuneradas conforme definição do caput deste artigo.
+**Parágrafo único.** Os Conselhos e o Comitê realizarão 1 (uma) reunião ordinária por mês e, ainda, 1 (uma) extraordinária, desde que justificada a necessidade, que serão remuneradas conforme definição do *caput* deste artigo.
 
 **Art. 23.** A Diretoria Executiva do Previmpa e os membros dos Conselhos Deliberativo e Fiscal e do Comitê de Investimentos responderão administrativa, civil e penalmente pelos danos ou prejuízos que causarem ao RPPS, por ação ou omissão, sujeitando-se, no que couber, ao contido no art. 8º da Lei Federal nº 9.717, de 27 de novembro de 1998.
 
@@ -343,13 +345,17 @@ VII – elaborar a proposta de política de investimentos para o ano civil subse
 
 **Art. 28.** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 29.** Ficam revogados os arts. 6º, 7º, 8º, 9º, 10, 11, 12, 13, 14, 15, 15-A, 15-B, 16, 17, 18, 19, 20, 127-A, 128 e 129 da Lei Complementar nº 478, de 26 de setembro de 2002.
+**Art. 29**. Ficam revogados os arts. 6º, 7º, 8º, 9º, 10, 11, 12, 13, 14, 15, 15-A, 15-B, 16, 17, 18, 19, 20, 127-A, 128 e 129 da Lei Complementar nº 478, de 26 de setembro de 2002.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 10 de abril de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

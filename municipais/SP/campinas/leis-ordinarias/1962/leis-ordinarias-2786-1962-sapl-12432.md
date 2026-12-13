@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 162/62 PROCESSO 166
 fonte: "https://sapl.campinas.sp.leg.br/norma/12432"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/12432/12432_texto_integral.pdf"
 sha256_fonte: "61dc8fdbc879bc3336e067f2d96f945324268fc9a49c32b1a24bcb4b8fd22a53"
-sha256_texto: "11c1eff918cc0a055b6e0f04e5618d39b7ed9dbe27dd3cc7ac23c0ce6942b945"
+sha256_texto: "744713e2abd4cc487f35cba5030842ad16f30984867da89afabf50ed4a77ccdd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA A ASSOCIAÇÃO TRIÂNGULO ACEMISTA DE CAMP
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal de Associação Triângulo Acemista, desta cidade.
+**Artigo 1º** - Fica declarada Órgão de Utilidade Pública Municipal de Associação Triângulo Acemista, desta cidade.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 18 de dezembro de 1962.
 

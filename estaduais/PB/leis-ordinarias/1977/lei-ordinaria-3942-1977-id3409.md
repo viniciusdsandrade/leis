@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARÁIBAI Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica denominado "Senador Ruy Carneiro", o atual Colégio Estadual de Mamanguape.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1977; 899 da Proclamação da Repú- blica. Farivia Bum 1
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1977; 899 da Proclamação da República. Farivia Bum 1
 
 ¡A DATA / 19.

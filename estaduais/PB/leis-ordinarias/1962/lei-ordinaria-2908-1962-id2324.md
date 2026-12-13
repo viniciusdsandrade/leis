@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica auturizado o Governador do Estado a conceder, neste exercício, à Primeira Turma Concluinte da Escola Técnica de Comércio Carlos Dias Fernandes, da cidade de Maman ua pe, o auxílio de cinquenta mil cruzeiros (c$ 50.000,00).
 
-**Art. 28** - Fica, ainda, o Chefe do Executivo, auto- rizado a abrir o crédito especial competente para fazer face às despesas decorrentes da presente Lei.
+**Art. 28** - Fica, ainda, o Chefe do Executivo, autorizado a abrir o crédito especial competente para fazer face às despesas decorrentes da presente Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de agosto de 1962; 742 da Frgolamação da Repúplica. caro
 

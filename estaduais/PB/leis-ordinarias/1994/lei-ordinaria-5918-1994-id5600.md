@@ -23,11 +23,11 @@ o GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. lQ - Fica criado o Município do Sertãozinho,des- mernbrado do Município de Duas Estradas, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-**Parágrafo único** - Os limites do Município de Sertão- zinho são os seguintes:
+**Parágrafo único** - Os limites do Município de Sertãozinho são os seguintes:
 
-I - Ao Norte, com o Município de Duas Estradas, a partir do Km 271 da R.F.N em Camaratuba a partir de Sertãozinho até Antônio Sena, daí pela antiga estrada da Serra da Raiz/Alagoa de Bai- xo, seguindo até Guabiraba, propriedade de Júlio Nogueira em Sertão zinho segue ainda até encontrar a estrada de rodagem que vem de Esta- cada, onde limita com o Município de Araçagí,
+I - Ao Norte, com o Município de Duas Estradas, a partir do Km 271 da R.F.N em Camaratuba a partir de Sertãozinho até Antônio Sena, daí pela antiga estrada da Serra da Raiz/Alagoa de Baixo, seguindo até Guabiraba, propriedade de Júlio Nogueira em Sertão zinho segue ainda até encontrar a estrada de rodagem que vem de Esta- cada, onde limita com o Município de Araçagí,
 
-II - Ao Nordeste, com os Municípios de Araçagi,Gua- rabira e Pirpirituba, pela estrada de rodagem de Estacada e Sertãozi- nho;
+II - Ao Nordeste, com os Municípios de Araçagi,Guarabira e Pirpirituba, pela estrada de rodagem de Estacada e Sertãozinho;
 
 III - Ao Sul, com o Município de Belém, até a propri~ dade dos Liras;
 
@@ -47,7 +47,7 @@ estrada ferroviária até Canafistula, daí segue até a propriedade Boa Ventura
 
 Art. 2Q - O Município de Sertãozinho fica integrado a Comarca de Caiçara.
 
-Art. 3Q - A instalação do Município dar- se-á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
+Art. 3Q - A instalação do Município dar-se-á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
 

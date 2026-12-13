@@ -21,7 +21,7 @@ Cria o munic 1 pi o,e a comarca de 1roeiras, e da o~ tras providencias .
 
 o Governador do Estado da Parafba; Faço saber que o Poder Legislativo decreta e eu sanc :i.ono a segu4l te Lei:
 
-**Art. 10** - É criado o munic1pio de Aroeiras, com s~ ­ de na atual vila do mesmo nome, elevada ~ categoria de cidade . Art . 20 - O municlpio de Aroeiras , constituido pelo terrlt~rl0 do distrito do mesmo nome , tom os seguintes lim ites :
+**Art. 10** - É criado o munic1pio de Aroeiras, com s~ - de na atual vila do mesmo nome, elevada ~ categoria de cidade . Art . 20 - O municlpio de Aroeiras , constituido pelo terrlt~rl0 do distrito do mesmo nome , tom os seguintes lim ites :
 
 a) - Com o munic1pio de Ing~, Campin a Grande e Caba ceiras, os mesmos limiteR a que se refere a Le i nO 318 , de 7 de janeir o de 1949, qU8 fixa a Divisão Admini str ativa e Judici~r~a do Estado ;
 

@@ -825,7 +825,7 @@ Arqueólogo Coordenador: Júlio César da Silva Marins
 
 Arqueólogo de Campo: Júlio César da Silva Marins
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município de São José do Vale do Rio Preto, estado do Rio de Janeiro
 

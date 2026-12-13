@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.eldoradodocarajas.pa.leg.br/norma/454"
 fonte_texto: "https://sapl.eldoradodocarajas.pa.leg.br/media/sapl/public/normajuridica/2022/454/emenda_a_lei_organica_municipal_n._02_de_2022.pdf"
 sha256_fonte: "d0a33063efdd020c340d341b1805f4fe7ed7cda6d4ee0891adae9292e2439634"
-sha256_texto: "80ac5a578a34f1359e00671d5858b9881f41a20ddd0f87aa795a8be79118038f"
+sha256_texto: "3806d4f164529131f65fd7fcbe0bcd80fa96872116825ca66faaa6ca7af193dc"
 baixado_em: "2026-10-15"
 ---
 
@@ -245,7 +245,7 @@ X - a função do Conselheiro Distrital não será remunerada, constitui-se serv
 
 **§ 4º** No mesmo Ato que a Câmara declarar a vacância de quaisquer dos membros do Conselho Distrital, será marcada a data de eleição para preenchimento do mesmo;
 
-**§ 5º** Os Agentes mencionados neste caput incorrem nas mesmas infrações político- administrativas do Prefeito.
+**§ 5º** Os Agentes mencionados neste caput incorrem nas mesmas infrações político-administrativas do Prefeito.
 
 **Art. 22.** Os Conselheiros Distritais reunir-se-ão uma vez por semana, em Sessão Ordinária presidida pelo Conselheiro de idade mais elevada, sempre às quartas-feiras, com início às 17
 
@@ -1071,7 +1071,7 @@ Lei nº 201/1967, obedecido ainda os seguintes procedimentos:
 
 X - ausentar-se do Município por tempo superior a 15 (quinze) dias sem autorização da Câmara Municipal, ou ainda, ausentar-se do Município pelo período igual ou superior a 24 (vinte e quatro) horas sem a devida transmissão de cargo ao seu substituto, neste caso devendo comunicar à Câmara Municipal de imediato, conforme § 1º do artigo 62; “(NR)”
 
-**§ 3º** A Comissão Processante deverá entregar o Parecer Final da apuração da infração político- administrativa ao Presidente da Câmara Municipal em até 70 (setenta) dias, contados em dias corridos, a partir da notificação do denunciado.
+**§ 3º** A Comissão Processante deverá entregar o Parecer Final da apuração da infração político-administrativa ao Presidente da Câmara Municipal em até 70 (setenta) dias, contados em dias corridos, a partir da notificação do denunciado.
 
 **§ 4º** Se o Plenário entender procedentes as acusações contra o Prefeito pela prática de crime de responsabilidade, determinará o envio do apurado representante do Ministério Público da Comarca para as providências legais, se não, determinará o arquivamento, publicando as conclusões de ambas decisões;
 
@@ -1373,7 +1373,7 @@ III - (revogado).
 
 **Parágrafo único.** O prazo referido no caput poderá ser prorrogado por mais 10 (dez) dias corridos, mediante justificativa expressa, da qual será cientificado o requerente. “(NR)”
 
-**Art. 103-A.** Ao Servidor do Município, ocupante do cargo em comissão, declarado em lei de livre nomeação e exoneração, bem como de qualquer outro cargo de agente público, aplica- se o Regime Geral de Previdência Social.
+**Art. 103-A.** Ao Servidor do Município, ocupante do cargo em comissão, declarado em lei de livre nomeação e exoneração, bem como de qualquer outro cargo de agente público, aplica-se o Regime Geral de Previdência Social.
 
 **Art. 104.** A Guarda Municipal instituição de caráter civil, uniformizada e armadas conforme previsto em lei, tendo como função à proteção municipal preventiva, atuando ainda, como órgão auxiliar de segurança do cidadão e do trânsito, inclusive mediante parceria com os órgãos de segurança do Estado do Pará e do Governo Federal, ressalvadas as competências da União, dos Estados e do Distrito Federal, conforme disposto no artigo 144, § 8º da Constituição Federal.
 
@@ -1619,7 +1619,7 @@ IV - (revogado).
 
 **Parágrafo único.** (revogado).
 
-**Art. 138.** O Município dispensará à microempresa tratamento diferenciado, visando incentivá- la pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e
+**Art. 138.** O Município dispensará à microempresa tratamento diferenciado, visando incentivá-la pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e
 
 creditícias ou pela eliminação ou redução desta, por meio de Lei.
 
@@ -2029,7 +2029,7 @@ III - (revogado).
 
 **Art. 178.** No ato de posse, o Vereador prestará o compromisso de manter, defender e cumprir esta Lei Orgânica, conforme estabelecido no § 6º do art. 34 desta Lei.
 
-**Parágrafo único.** A quebra de compromisso assumido pelo Vereador no ato de sua posse conforme disposto no caput deste artigo, caracteriza o cometimento de infração político- administrativa, passível de penalidade, conforme definido em Lei.
+**Parágrafo único.** A quebra de compromisso assumido pelo Vereador no ato de sua posse conforme disposto no caput deste artigo, caracteriza o cometimento de infração político-administrativa, passível de penalidade, conforme definido em Lei.
 
 **Art. 180.** (revogado).
 

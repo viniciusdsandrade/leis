@@ -115,7 +115,7 @@ Art. 14-0 valordo imposto antecipado a ser recolhido, nos casos previstos no art
 
 I - sobre a base de cálculo definida no inciso I, aplicar-se-à a alíquota correspondente à diferença entre a alíquota interna e a interestadual;
 
-II - sobre as bases de cálculos definidas nos incisos II e III, aplicar- se-à a alíquota vigente para as operações internas.
+II - sobre as bases de cálculos definidas nos incisos II e III, aplicar-se-à a alíquota vigente para as operações internas.
 
 **Parágrafo único** - No caso do inciso II, o valor do ICMS a recolher será a diferença entre o imposto calculado na forma do inciso e o destacado na Nota Fiscal de origem e no documento fiscal relativo à prestação do serviço de transporte, quando este for de responsabilidade do estabelecimento adquirente.
 

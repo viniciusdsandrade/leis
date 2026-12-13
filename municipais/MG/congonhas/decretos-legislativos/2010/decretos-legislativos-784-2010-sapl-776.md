@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.congonhas.mg.leg.br/norma/776"
 fonte_texto: "https://sapl.congonhas.mg.leg.br/ta/3216/text"
 sha256_fonte: "5d51625dfdc42383749da7c2cec705dd83c4e2aa0cd2650aca80e2b037e49997"
-sha256_texto: "0f5d13e3bed7e7d8e084f2cf3e68ef66daa7d524be6cc41df55f425229abc046"
+sha256_texto: "44fec95be192a3c819ed561bfc446ad94a99047f0edab73145182e494b6c551c"
 capturado_em_fonte: "2026-10-28T07:44:34.085839-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -29,7 +29,7 @@ A Mesa da Câmara Municipal de Congonhas, no uso de suas atribuições legais, D
 
 Art. 1º.
 
-Passa a denominar-se Rua Manoel dos Santos a Rua “18”, localizada no Bairro Leopoldino Barbosa, neste Municí­pio.
+Passa a denominar-se Rua Manoel dos Santos a Rua “18”, localizada no Bairro Leopoldino Barbosa, neste Município.
 
 
 Art. 2º.

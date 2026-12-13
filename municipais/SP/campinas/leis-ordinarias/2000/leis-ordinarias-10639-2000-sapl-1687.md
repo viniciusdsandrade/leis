@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/1687"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/1687/1687_texto_integral.pdf"
 sha256_fonte: "3c80dd1b325278f00c289b64af3498df4cec63c2d7a3da244fe2e58e208a4097"
-sha256_texto: "37196c497bb62eb6c04109bb0fbe4d18e003b1fc67311a3ec7aac5b0e3aadb40"
+sha256_texto: "7eb3a70b88cc2db691e0ebc26381cb005d986964979df0b9ebce5f193541db97"
 baixado_em: "2026-10-22"
 ---
 
@@ -123,7 +123,7 @@ UTB = Unidade Territorial Básica
 
 Coeficiente Redutor - R
 
-0  5 Km 1,00 5  15 Km 0,90 15  30 Km 0,80 30  50 Km 0,70 50  100 Km 0,60
+0 — 5 Km 1,00 5 — 15 Km 0,90 15 — 30 Km 0,80 30 — 50 Km 0,70 50 — 100 Km 0,60
 
 Obs. - Tabelas baseadas na Lei Complementar nº 004 de 17 de janeiro de 1996 (Plano Diretor do Município de Campinas) e Divisão Físico - Territorial de Planejamento do Município de Campinas
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12323"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12323/12323_texto_integral.pdf"
 sha256_fonte: "5186b75344ac4a56937faf05f4d62be1471845093a1f36e3dcdee8197763894e"
-sha256_texto: "e4358521179d761f3457c0de68a7a2b2e48eb5fd29f78275ab370220a3ea8bbf"
+sha256_texto: "ba4a69be08acb4b2435a778a910b98cde6ac2c0316753098bfd37ee737bbccb9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O “GRUPO DE ASSISTÊNCIA PERMA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado órgão de utilidade pública municipal o “Grupo de Assistência Permanente aos Excepcionais em Campinas”.
+**Artigo 1º** - Fica declarado órgão de utilidade pública municipal o “Grupo de Assistência Permanente aos Excepcionais em Campinas”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Novembro de 1991
 

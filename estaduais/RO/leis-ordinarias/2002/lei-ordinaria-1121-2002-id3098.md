@@ -159,7 +159,7 @@ III - provocar o Poder Judiciário ou requerer ao Ministério Público a abertur
 
 IV - propor decreto legislativo para sustar ato irregular constatado.
 
-**Art. 12** Ao concluir a fiscalização, a Comissão de Fiscalização e Controle fará relatório circuns tanciado, se for o caso. dos responsáveis e das providências cabíveis, devendo sobre o mesmo manifestar- se o Plenário da Assembléia Legislativa.
+**Art. 12** Ao concluir a fiscalização, a Comissão de Fiscalização e Controle fará relatório circuns tanciado, se for o caso. dos responsáveis e das providências cabíveis, devendo sobre o mesmo manifestar-se o Plenário da Assembléia Legislativa.
 
 CAPITULO III
 

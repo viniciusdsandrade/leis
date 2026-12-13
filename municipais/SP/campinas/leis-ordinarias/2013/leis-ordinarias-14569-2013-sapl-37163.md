@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR RICAR
 fonte: "https://sapl.campinas.sp.leg.br/norma/37163"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37163/37163_texto_integral.pdf"
 sha256_fonte: "040d7e901a4fcb017ab00ffd2e06dc41f38eafa68061e8596e131ce22655630f"
-sha256_texto: "c26e97d87064d11334ed738a13fa4ba0e26a6ab1051f6f1fd49466e05e10ad59"
+sha256_texto: "f15cf7f49a9837ba7e1cb5ea82208dbd8cd3464bf9d05593a0a9bca5859f2fd1"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ LEI N° 14.569 DE 03 DE JANEIRO DE 2013 DISPÕE SOBRE A OBRIGATORIEDADE DO USO D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica estabelecida, no âmbito do Município de Campinas, a obrigatoriedade do uso de crachás de identiﬁ cação por vigilantes terceirizados que prestam serviços para a municipalidade, em órgãos da administração direta, autarquias, fundações, empresas públicas e sociedades de economia mista.
+**Art. 1º** Fica estabelecida, no âmbito do Município de Campinas, a obrigatoriedade do uso de crachás de identificação por vigilantes terceirizados que prestam serviços para a municipalidade, em órgãos da administração direta, autarquias, fundações, empresas públicas e sociedades de economia mista.
 
-Parágrafo Único No crachá de identiﬁcação deverá conter:
+Parágrafo Único No crachá de identificação deverá conter:
 
 I - Nome completo;
 
@@ -39,7 +39,7 @@ IV - Nome da empresa responsável pelo funcionário, se terceirizada.
 
 **Art. 3º** VETADO
 
-**Art. 4º** O Executivo Municipal regulamentará a presente lei, no que se ﬁzer necessário.
+**Art. 4º** O Executivo Municipal regulamentará a presente lei, no que se fizer necessário.
 
 **Art. 5º** Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -21,13 +21,13 @@ Concedendo o Titulo de Cidadão Paraibano ao Dr. Nelson Luiz Fernandes Proença.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a segtnntc lei:
 
-**Art. 10** - Fica concedido o Titulo de Cidadão Paraiba- no ao Dr. Nelson Luiz Fernandes Proença.
+**Art. 10** - Fica concedido o Titulo de Cidadão Paraibano ao Dr. Nelson Luiz Fernandes Proença.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 30** - Ficam revogadas as disposições em contrá- rio.
+**Art. 30** - Ficam revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 15 de junho de 1989; 1010 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de junho de 1989; 1010 da Proclamação da República.
 
 \_[~ ~ fl3----'k- TARCÍSIO DE MIRANDA BURI.f.i GOVERNADOR
 

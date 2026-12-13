@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 50•
 
-LEI N. 506, de 16 de dezembro Autoriza a abertura do cré- dito especial de $ 15.000.000,00 , destinados ao prosseguimento e cor clysao das obras de abastecimento d'agua e serviços eletricos da Ca- pital.
+LEI N. 506, de 16 de dezembro Autoriza a abertura do crédito especial de $ 15.000.000,00 , destinados ao prosseguimento e cor clysao das obras de abastecimento d'agua e serviços eletricos da Capital.
 
-O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica o Governo do Estado autori zado a abrir o crédito especial da quantia de quinze mi- lhões de cruzeiros ( ($ 15.000.000,00 ), destinados ao pros seguimento e conclusão das obras de abastecimento d'água e de restauração dos serviços elétricos da Capital.
+**Art. 10** - Fica o Governo do Estado autori zado a abrir o crédito especial da quantia de quinze milhões de cruzeiros ( ($ 15.000.000,00 ), destinados ao pros seguimento e conclusão das obras de abastecimento d'água e de restauração dos serviços elétricos da Capital.
 
 **Art. 28** - O crédito autorizado por esta
 

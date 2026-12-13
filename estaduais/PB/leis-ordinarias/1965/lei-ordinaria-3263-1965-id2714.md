@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a doar à Le gião Brasileira de Assistência (L. B,A.), destinado à construção de sua sede própria, neste Estado, um terreno com a área de dez mil metros quadrados (10.000 m'), com cem (100) metros de cada lado, situado na Avenida Profes - sor Geraldo von Shosten, em João Pessoa.
 
-**Parágrafo único** - O imóvel a ser doado reverterá automà- ticamente ao patrimônio do Estado se, no prazo de três (3) anos, não fôr inicia da a obra a que se destina, não cabendo à entidade beneficiada qualquer direito a indenização ou reclamação.
+**Parágrafo único** - O imóvel a ser doado reverterá automàticamente ao patrimônio do Estado se, no prazo de três (3) anos, não fôr inicia da a obra a que se destina, não cabendo à entidade beneficiada qualquer direito a indenização ou reclamação.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa ,
 

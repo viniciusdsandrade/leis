@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002553
 
-Divulga o Demonstrativo do Saldo Exigi- vel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94, com a alteracao introduzida pela Circular n. 2.577, de 31.05.95.
+Divulga o Demonstrativo do Saldo Exigivel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94, com a alteracao introduzida pela Circular n. 2.577, de 31.05.95.
 
 As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.462, de 10.08.94, para efeito do recolhimento com- pulsorio/encaixe obrigatorio previsto na referida Circular, deverao preencher o Demonstrativo do Saldo Exigivel - Depositos Judiciais, conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
 
@@ -28,7 +28,7 @@ Bancos Comerciais .................................. 20.1.3.085-7 Bancos Multipl
 
 2. Alternativamente, as instituicoes financeiras poderao informar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional onde jurisdicionada, na forma do demonstrativo mencionado de inicio, observado o prazo estabelecido no paragrafo 2. do art. 3. da Circular n. 2.462, de 10.08.94.
 
-3. A instituicao financeira cujo valor do recolhimento seja igual ou inferior a R! 5.000,00 (cinco mil reais) fica isenta do recolhimento compulsorio de que se trata, estando, entretanto, obri- gada a apresentar o demonstrativo acima referido.
+3. A instituicao financeira cujo valor do recolhimento seja igual ou inferior a R! 5.000,00 (cinco mil reais) fica isenta do recolhimento compulsorio de que se trata, estando, entretanto, obrigada a apresentar o demonstrativo acima referido.
 
 4. Fica revogada a Carta-Circular n. 2.485, de 10.08.94.
 

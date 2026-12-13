@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 D. O.26/03/98 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL
 
-DECRETO LEGISLATIVO N: 378 de 25 de março de 19 98 Altera o art.19 do Decreto Legis- lativo 377 de 04 de março de 1998, que cria Comissão Parlamentar de Inquérito.
+DECRETO LEGISLATIVO N: 378 de 25 de março de 19 98 Altera o art.19 do Decreto Legislativo 377 de 04 de março de 1998, que cria Comissão Parlamentar de Inquérito.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
@@ -25,6 +25,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 de março de 1998, passará a viger com a seguinte redação:
 
-**Art. 19** - Fica criada na forma do disposto nº $ 39, art. 83, da Constituição do Estado de Alagoas, combinado com o art. 128 e seus parágrafos do Regimento Interno deste Poder Legislati vo, uma Comissão Parlamentar de Inquérito, composta dos Senhores Deputados Luciano Amaral, Lucila Toledo, Celso Luiz, Heloisa He- lena e João Caldas, para,no prazo de 120 (cento e vinte dias) apu rar fatos relacionados a crimes praticados por quadrilhas arma- das envolvendo agentes das Polícias Militar e Civil, empresários, políticos e outros, comprometendo as instituições e patrimônios público e privado em Alagoas.
+**Art. 19** - Fica criada na forma do disposto nº $ 39, art. 83, da Constituição do Estado de Alagoas, combinado com o art. 128 e seus parágrafos do Regimento Interno deste Poder Legislati vo, uma Comissão Parlamentar de Inquérito, composta dos Senhores Deputados Luciano Amaral, Lucila Toledo, Celso Luiz, Heloisa Helena e João Caldas, para,no prazo de 120 (cento e vinte dias) apu rar fatos relacionados a crimes praticados por quadrilhas armadas envolvendo agentes das Polícias Militar e Civil, empresários, políticos e outros, comprometendo as instituições e patrimônios público e privado em Alagoas.
 
 **Art. 29** - Este decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 25 de março de 1998. Deputado JOÃO NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 25 de março de 11998. BEL. ÊNIO BARBOSA LIMA DIRETOR GERAL

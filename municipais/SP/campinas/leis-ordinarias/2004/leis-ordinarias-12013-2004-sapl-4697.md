@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EX-VEREADOR JO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4697"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4697/4697_texto_integral.pdf"
 sha256_fonte: "2e1fb835f39cfce0b059d9e256e73b1ad02ad85bed861082e8081b6d13ed5107"
-sha256_texto: "97070bf02dc23d5200ac6d15b818a65951c669f99be68bf05ecd4533d0dba82b"
+sha256_texto: "94bc9756ff72db58edaf2c4bffa2c09ad4ab45b72d07e8a324a104d60e835f2c"
 baixado_em: "2026-10-22"
 ---
 
@@ -57,7 +57,7 @@ c) reavaliação do atendimento já existente, adequando-o à realidade da deman
 
 III – Terciário: desenvolvimento de atendimento dirigido aos indivíduos agressores ou vítimas, visando reduzir as conseqüências adversas da violência doméstica, com a implantação de abrigos para mulheres e seus filhos, dotado de toda a infra-estrutura necessária ao bom atendimento das mesmas, com pessoal especializado.
 
-**Art. 3º** - Para implementar este Programa de Combate à Violência Doméstica, o Executivo Municipal poderá firmar convênio e/ou parcerias com entidades governamentais e não- governamentais, inclusive com repasse de recursos financeiros e/ou cessão de pessoal.
+**Art. 3º** - Para implementar este Programa de Combate à Violência Doméstica, o Executivo Municipal poderá firmar convênio e/ou parcerias com entidades governamentais e não-governamentais, inclusive com repasse de recursos financeiros e/ou cessão de pessoal.
 
 **Art. 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas 30 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/2437 Autoria: ex-Vereador Jonas Donizette
 

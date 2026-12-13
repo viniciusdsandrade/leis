@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47966"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47966/47966_texto_integral.pdf"
 sha256_fonte: "35c5168feabffdb6f28e26d2a445cd797d7cf745513e2b58b53f016637e9ec64"
-sha256_texto: "2d981f5afef1114bdf724463114c84c2ac0f1eb6869d26b41573c638ee8c34c8"
+sha256_texto: "74ea40cfa151a066ac524fd0f56392220c30e3300f617c422a6d2b89e130f68b"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ II - abrir créditos adicionais até o limite da dotação consignada como Reser
 
 **§ 1º** Não onerarão o limite previsto no inciso I deste artigo os créditos:
 
-I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, inativos e pensionistas, Pasep, auxílio-alimentação e vale- transporte dos servidores, honras de aval, débitos constantes de precatórios judiciais, serviços da dívida pública e acordos de outras dívidas, despesas de exercícios anteriores, despesas à conta de recursos vinculados e fundos municipais;
+I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, inativos e pensionistas, Pasep, auxílio-alimentação e vale-transporte dos servidores, honras de aval, débitos constantes de precatórios judiciais, serviços da dívida pública e acordos de outras dívidas, despesas de exercícios anteriores, despesas à conta de recursos vinculados e fundos municipais;
 
 II - que promoverem remanejamento dentro da mesma ação;
 
@@ -51,7 +51,7 @@ III - abertos mediante a utilização de recursos na forma prevista no inciso I 
 
 **Parágrafo único.** Não onerarão o limite previsto no caput deste artigo os créditos:
 
-I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, benefícios previdenciários, Pasep, auxílio-alimentação e vale- transporte dos servidores do Legislativo, débitos constantes de precatórios judiciais e despesas de exercícios anteriores;
+I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, benefícios previdenciários, Pasep, auxílio-alimentação e vale-transporte dos servidores do Legislativo, débitos constantes de precatórios judiciais e despesas de exercícios anteriores;
 
 II - que promoverem remanejamento dentro da mesma ação.
 

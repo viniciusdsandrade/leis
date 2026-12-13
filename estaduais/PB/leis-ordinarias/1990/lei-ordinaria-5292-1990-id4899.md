@@ -21,15 +21,15 @@ GOV:E:RNO DA PARAÍBA
 
 LEI N. 0 s. 292 , de 17 de julho de 19 90
 
-Reconhece de Utilidade Pública a Asso- ciação Beneficente de Minadouro de Ta- vares-Pb. (ABEM).
+Reconhece de Utilidade Pública a Associação Beneficente de Minadouro de Tavares-Pb. (ABEM).
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Asso- ciação Beneficente de Minadouro de Tavares-Pb. (ABEM).
+**Art. 10** - Fica reconhecida de utilidade pública a Associação Beneficente de Minadouro de Tavares-Pb. (ABEM).
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu- blicação.
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 17 de julho de 1990; 1020 da Proclamação da República.
 

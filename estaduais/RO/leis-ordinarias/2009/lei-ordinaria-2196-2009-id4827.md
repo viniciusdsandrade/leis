@@ -25,7 +25,7 @@ Art Io. Fica instituído, no âmbito do Estado de Rondônia, o Estatuto do Porta
 
 **Parágrafo único.** Para os efeitos desta Lei, compreende-se por portador de necessidades especiais o portador de deficiência de que tratam a Constituição Federal.
 
-**Art. 2o.** Os diversos graus e peculiaridades que caracterizam a condição de portador de necessidades especiais serão definidos no regulamento desta Lei, baseados em definições técnico-científicas, devendo- se considerar, sempre que possível, os padrões internacionais.
+**Art. 2o.** Os diversos graus e peculiaridades que caracterizam a condição de portador de necessidades especiais serão definidos no regulamento desta Lei, baseados em definições técnico-científicas, devendo-se considerar, sempre que possível, os padrões internacionais.
 
 **Art. 3o.** Na interpretação desta Lei levar-se-ão em conta os fins sociais a que ela se dirige, as exigências do bem comum, os direitos e deveres individuais e coletivos.
 

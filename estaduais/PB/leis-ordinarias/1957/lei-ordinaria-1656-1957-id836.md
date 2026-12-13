@@ -19,7 +19,7 @@ ESTADO DA PABAIBA ! m... ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.656,
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a conce- der a D. Adriana de Seixas laia a pensão mensal de C$ 600,00 (seiscen- tos cruzeiros).
+**Art. 18** - Fica o Governo do Estado autorizado a conceder a D. Adriana de Seixas laia a pensão mensal de C$ 600,00 (seiscentos cruzeiros).
 
 **Art. 29** - Para ocorrer à despesa con a execução da prg sente Lei no corrente exercício fica o Chefe do Executivo autoriza do a abrir pela Secretaria das Finanças o crédito especial de (........ 1.200,00 (mil e duzentos cruzeiros).
 

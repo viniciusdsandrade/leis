@@ -19,7 +19,7 @@ RESOLUÇÃO GECEX Nº 206, DE 24 DE MAIO DE 2021
 
 Altera para zero por cento as alíquotas do Imposto de Importação incidentes sobre os Bens de Informática e Telecomunicações que menciona, na condição de Ex-tarifários.
 
-O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atribuição que lhe confere o art. 7º, inciso IV, do Decreto nº 10.044, de 4 de outubro de 2019, tendo em vista o disposto nas Decisões nÂºs34/03, 40/05, 58/08, 59/08, 56/10, 57/10, 35/14 e 25/15 do Conselho do Mercado Comum do Mercosul e nos Decretos nºs 5.078, de 11 de maio de 2004, e 5.901, de 20 de setembro de 2006, e na Portaria nº 309, de 24 de junho de 2019, do Ministério da Economia, e considerando a deliberação de sua 182ª Reunião, ocorrida em 19 de maio de 2021, resolve:
+O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR, no uso da atribuição que lhe confere o art. 7º, inciso IV, do Decreto nº 10.044, de 4 de outubro de 2019, tendo em vista o disposto nas Decisões nºs34/03, 40/05, 58/08, 59/08, 56/10, 57/10, 35/14 e 25/15 do Conselho do Mercado Comum do Mercosul e nos Decretos nºs 5.078, de 11 de maio de 2004, e 5.901, de 20 de setembro de 2006, e na Portaria nº 309, de 24 de junho de 2019, do Ministério da Economia, e considerando a deliberação de sua 182ª Reunião, ocorrida em 19 de maio de 2021, resolve:
 
 **Art. 1º** Ficam incluídos no Anexo I da Resolução nº 15, de 19 de fevereiro de 2020, do Comitê Executivo de Gestão da Câmara de Comércio Exterior, os Ex-tarifários incidentes sobre os Bens de Informática e Telecomunicações listados no Anexo Único desta Resolução.
 

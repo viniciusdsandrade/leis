@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA NEUS
 fonte: "https://sapl.campinas.sp.leg.br/norma/38109"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38109/38109_texto_integral.pdf"
 sha256_fonte: "28eec0777711ae85590fe9489a9e6052fec044e5fec0495fa960fabe0c9f9df8"
-sha256_texto: "fa0cc51c772b315f57ce674840b39d26262a7f87d24372f790acb40fbcd984ed"
+sha256_texto: "2143dd8ab3921199fb2afc9b23f4d66796b9c8baa658a30077d25ff8e6b4dfcd"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedida Medalha 'Carlos Gomes' a João dos Reis Moreira Junior – "João Moreira Reis", pelos relevantes serviços prestados ao Município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue medalha, conforme especifi cação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue medalha, conforme especificação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

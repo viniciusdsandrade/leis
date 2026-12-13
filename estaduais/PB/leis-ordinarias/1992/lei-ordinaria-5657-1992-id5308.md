@@ -17,7 +17,7 @@ li GOVERN O DA PARAÍB A
 
 LEIN.º5 .657 , de 25 de setembro de 19 92
 
-Reconhe ce de Utilidad e Pública o Clu- be de Diretore s Lojistas de Campina Grande - CDL.
+Reconhe ce de Utilidad e Pública o Clube de Diretore s Lojistas de Campina Grande - CDL.
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 

@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/305/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/305/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "305"
-sha256_texto: "99bc6e441b71ce5353e2be05e54c6792827047e0dde2361aa646ca36d1ed84ea"
+sha256_texto: "a69b12b4b07085aa2ff59ffadbce6b383a08fa4cb715e5594d3c2b8f9f59987f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório DPRF nº 2, de 20 de novembro de 1990
 
-"Dispõe sobre o pedido de autorização para realização de promoção de distribuição gratui- ta de prêmios."
+"Dispõe sobre o pedido de autorização para realização de promoção de distribuição gratuita de prêmios."
 
 O COORDENADOR DE ATIVIDADES ESPECIAIS EM EXERCÍCIO DO DEPARTAMENTO DA RECEITA FEDERAL, no uso de suas atribuições e tendo em vista o disposto no art. 1º da Lei nº 5.768, de 20/12/71, nos arts. 1º e 2º do Decreto nº 70.951, de 09/08/72, na Portaria SRF nº 348, de 01/06/87, e no item 4 da Instrução Normativa SRF nº 037, de 26/06/79;
 

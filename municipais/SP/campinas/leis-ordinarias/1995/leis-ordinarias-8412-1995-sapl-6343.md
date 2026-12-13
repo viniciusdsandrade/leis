@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6343"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6343/6343_texto_integral.pdf"
 sha256_fonte: "4aea1e80ca89b5499f6866a3ec706e1d876049d187b0315c8bdbf3747daa7fb0"
-sha256_texto: "19ba7c74d05aff636f9e8d7b8677818b8b3d75b01ccf18c3ccf70d10725acd25"
+sha256_texto: "577c5d3cbeb227d19846ca9e967434f67c2ef4397b175c1a77a4dff420e32055"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 1o** – Fica Prefeitura Municipal obrigada a manter na entrada dos postos de saúde do município, um quadro funcional com a identificação e horário de trabalho dos médicos e dentistas.
 
-Parágrafo Único – O quadro funcional a que se refere este artigo deve manter­se a especialidade da área de cada profissional.
+Parágrafo Único – O quadro funcional a que se refere este artigo deve manter-se a especialidade da área de cada profissional.
 
 **Artigo 2o** – O Executivo Municipal regulamentará a presente lei no prazo de 30 (trinta) dias.
 

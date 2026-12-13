@@ -4,7 +4,7 @@ uf: "TO"
 tipo: "Lei Ordinária"
 numero: "3.683"
 data: 2020-06-24
-ementa: "​ Proíbe as concessionárias prestadoras de serviços de fornecimento de água, energia elétrica de suspenderem o serviço por um período de 90 dias devido ao COVID-19, e adota outras providências."
+ementa: " Proíbe as concessionárias prestadoras de serviços de fornecimento de água, energia elétrica de suspenderem o serviço por um período de 90 dias devido ao COVID-19, e adota outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.to.leg.br/norma/100"

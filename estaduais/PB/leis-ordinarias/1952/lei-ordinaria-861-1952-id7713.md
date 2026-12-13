@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 - 236 -
 
-**Art. 1º** - Fica concedida a D. Luzia de Mesquita Lei- te, viúva do funcionário público falecido Gustavo Justivo Leite, uma pensão no valor de Gr$ 200,00 (duzentos cruzeiros) menaais.
+**Art. 1º** - Fica concedida a D. Luzia de Mesquita Leite, viúva do funcionário público falecido Gustavo Justivo Leite, uma pensão no valor de Gr$ 200,00 (duzentos cruzeiros) menaais.
 
-**Art. 2º** - A presente Lei autoriza o Govêrno do Esta- do a abrir o crédito especial até G$ 2.000,00 (dois mil cruzeiros), pa ra ocorrer com as despesas resultantes da sua publicaçao no presente - exercício, devendo as mesmas constarem nos orçamentos subaequentes.
+**Art. 2º** - A presente Lei autoriza o Govêrno do Estado a abrir o crédito especial até G$ 2.000,00 (dois mil cruzeiros), pa ra ocorrer com as despesas resultantes da sua publicaçao no presente - exercício, devendo as mesmas constarem nos orçamentos subaequentes.
 
 **Art. 3º** - Esta Lei entraré em vigor na data de sua publicação, revogadas as dispocições em contrário. Paço de Aspembleia Legislativa do Estado de Paraíba, 26 de dezembro de 1952.
 

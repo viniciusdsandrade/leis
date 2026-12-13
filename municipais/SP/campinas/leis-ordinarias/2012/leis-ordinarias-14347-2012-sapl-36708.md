@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; TABELAS PUBLICADAS EM S
 fonte: "https://sapl.campinas.sp.leg.br/norma/36708"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36708/36708_texto_integral.pdf"
 sha256_fonte: "0d15d9ba173fc5e0700467961ea44f95e07db4b445b63d331d25a324a414d024"
-sha256_texto: "da40c686364a94bd406f2bbff59918b274bdfc085eaa0a2357109e22d23b1bdb"
+sha256_texto: "4d04a4a082ac56bab2b5dca134513481182ec8a1630d00245653ab0fa2383d07"
 baixado_em: "2026-10-21"
 ---
 
@@ -275,7 +275,7 @@ constitucionais e legais de execução, inclusive as destinadas ao pagamento do 
 
 **§ 2º** No caso de restabelecimentos da receita prevista, ainda que parcial, a recomposição das dotações, cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas.
 
-**§ 3º** Entender-se-á como receita não sufi ciente para comportar o cumprimento das metas de resultados primários ou nominal, estabelecidas no Anexo de Metas Fiscais constantes desta lei, a diferença maior ou igual a 2,0% (dois por cento), hipótese em que fica determinada a limitação de empenhos e de movimentação financeira a que se refere o caput deste artigo.
+**§ 3º** Entender-se-á como receita não suficiente para comportar o cumprimento das metas de resultados primários ou nominal, estabelecidas no Anexo de Metas Fiscais constantes desta lei, a diferença maior ou igual a 2,0% (dois por cento), hipótese em que fica determinada a limitação de empenhos e de movimentação financeira a que se refere o caput deste artigo.
 
 **§ 4º** Na hipótese da diferença entre a receita estimada e a arrecadada ser inferior a 2% (dois por cento), será ela acrescida, na mesma proporção, à meta de arrecadação estimada para o bimestre seguinte, aplicando-se a ela os critérios constantes na parte final do parágrafo anterior.
 
@@ -303,7 +303,7 @@ pela Administração, sem qualquer ônus, a ser manifestada até 8 (oito) meses 
 
 **Art. 40.** A reabertura dos créditos especiais e extraordinários conforme o disposto no §2º do artigo 167 da Constituição Federal será efetuado mediante decreto do Poder Executivo.
 
-**Art. 41.** Fica vedada a realização pelo Poder Executivo Municipal de quaisquer despesas decorrentes de convênios, subvenções, contratos de gestão e termos de parceria celebrados com entidades sem fi ns lucrativos quando:
+**Art. 41.** Fica vedada a realização pelo Poder Executivo Municipal de quaisquer despesas decorrentes de convênios, subvenções, contratos de gestão e termos de parceria celebrados com entidades sem fins lucrativos quando:
 
 I - a entidade estiver em atraso quanto ao pagamento de tributos (federais/estaduais/municipais), empréstimos e financiamentos devidos ao ente transferidor.
 

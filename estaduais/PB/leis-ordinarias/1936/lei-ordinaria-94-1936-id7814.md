@@ -17,4 +17,4 @@ baixado_em: 2026-10-13
 
 LEI N. 94 Autoriza o Covérno do Estado a mandar construir ta estrada de rodagem, ligando o povoado de Barra de Santa Rosa á cidade de Picuhy. A Assembléa Legislativa do Estado decreta e eu saneciono a lei Skunte:
 
-Art. 1ại Fica o Governador do Estado autorizado a abri o ere. cito te #. importancia cincoenta contos de réis (50:0005000) correr as despésas com a reconstrucção da estrada carroenvol existente en- tre a povorção de Barra de Santa Rosa o a cidade de Picuhy. 29 - Revogan-se as disposições em contrario. Palacio da Redempeão. em João Pessoa, 17 de dezembro de 1930. 18.° da Proclamação da Republica. Argen iro de Figueiréda Isidro Gomes da Sila
+Art. 1ại Fica o Governador do Estado autorizado a abri o ere. cito te #. importancia cincoenta contos de réis (50:0005000) correr as despésas com a reconstrucção da estrada carroenvol existente entre a povorção de Barra de Santa Rosa o a cidade de Picuhy. 29 - Revogan-se as disposições em contrario. Palacio da Redempeão. em João Pessoa, 17 de dezembro de 1930. 18.° da Proclamação da Republica. Argen iro de Figueiréda Isidro Gomes da Sila

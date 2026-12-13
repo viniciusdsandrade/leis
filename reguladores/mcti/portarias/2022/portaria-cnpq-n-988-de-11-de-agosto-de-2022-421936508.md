@@ -19,7 +19,7 @@ PORTARIA CNPq Nº 988, DE 11 DE AGOSTO DE 2022
 
 O PRESIDENTE DO CONSELHO NACIONAL DE DESENVOLVIMENTO CIENTÍFICO E TECNOLÓGICO, no uso da competência delegada pelo art. 1º, I e II, da Portaria nº 3.853, de 7 de outubro de 2020, do Ministério da Ciência, Tecnologia e Inovações, e considerando os termos do Decreto nº 98.830, de 15 de janeiro de 1990, e da Portaria MCT nº 55, de 14 de março de 1990, resolve:
 
-**Art. 1º** Autorizar as atividades de coleta e de remessa de material biológico, com a participação de pesquisadores estrangeiros, no âmbito do projeto BURROWING OWLS IN THE AMERICAS, coordenado pela Dra. Priscilla Esclarski, da instituição Universidade Estadual de Maringá, conforme Processo CNPq nº 01300.010235/2021-71.
+**Art. 1º** Autorizar as atividades de coleta e de remessa de material biológico, com a participação de pesquisadores estrangeiros, no âmbito do projeto “BURROWING OWLS IN THE AMERICAS”, coordenado pela Dra. Priscilla Esclarski, da instituição Universidade Estadual de Maringá, conforme Processo CNPq nº 01300.010235/2021-71.
 
 **Art. 2º** As atividades de coleta e de remessa de material biológico estão autorizadas para a equipe estrangeira:
 

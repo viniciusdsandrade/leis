@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148229
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148229/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148229"
-sha256_texto: "7122b13cb2ad921ac9f2199a3f8718dbb822e2679649921b47ba0fb2e8ef27ed"
+sha256_texto: "5963aa68acb8d7addd439e0b172bc54a1d3cdf3e18a766606f1009f734d5f3a4"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 252, de 8 de dezembro de 2025
@@ -82,7 +82,7 @@ b) a partir 1º de maio de 2025 (data da produção de efeitos dos arts. 537 e 5
 
 b.1) para operações com etanol não combustível (etanol sem fins carburantes), aplica-se a redução prevista no Decreto nº 12.525, de 24 de junho de 2025, a partir de 25 de junho de 2025 (data da produção de efeitos do referido Decreto); e
 
-c) a partir de 1º de maio de 2025 (data da produção de efeitos do art. 537 da Lei Complementar nº 214, de 16 de janeiro de 2025), a alíquota da Contribuição para o PIS/Pasep fica reduzida a 0% (zero por cento) sobre a receita bruta de venda de álcool, inclusive para fins carburantes, auferidas por distribuidor, no caso de venda de etanol combustível, consoante inciso IV do § 1º do art. 5º da Lei nº 9.718, de 27 de novembro de 1998, aplicando- se essa redução também ao atacadista de álcool para outros fins. APURAÇÃO DE CRÉDITOS NA AQUISIÇÃO E NAS VENDAS.
+c) a partir de 1º de maio de 2025 (data da produção de efeitos do art. 537 da Lei Complementar nº 214, de 16 de janeiro de 2025), a alíquota da Contribuição para o PIS/Pasep fica reduzida a 0% (zero por cento) sobre a receita bruta de venda de álcool, inclusive para fins carburantes, auferidas por distribuidor, no caso de venda de etanol combustível, consoante inciso IV do § 1º do art. 5º da Lei nº 9.718, de 27 de novembro de 1998, aplicando-se essa redução também ao atacadista de álcool para outros fins. APURAÇÃO DE CRÉDITOS NA AQUISIÇÃO E NAS VENDAS.
 
 a) durante o período compreendido entre 1º de outubro de 2008 e 7 de maio de 2013, os distribuidores ou atacadistas de álcool sujeitos ao regime de apuração não cumulativa da Contribuição para o PIS/Pasep que adquiriram,
 

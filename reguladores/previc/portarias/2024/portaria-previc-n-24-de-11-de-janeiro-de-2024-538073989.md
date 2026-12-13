@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria Previc Nº 24, DE 11 DE janeiro DE 2024
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea a do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.005916/2023-05, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “a” do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.005916/2023-05, resolve:
 
 **Art. 1º** Aprovar as alterações propostas ao regulamento do Plano de Benefícios Valor Previdência, CNPB nº 2018.0023-92, administrado pelo SEBRAE PREVIDENCIA - Instituto SEBRAE de Seguridade Social, CNPJ nº 06.184.184/0001-73.
 

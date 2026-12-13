@@ -21,7 +21,7 @@ Assegura às pessoas com Ifranstorno do Espectrodo Autismo (TEA) e a um acompanh
 
 Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAI MA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, pronlulgo a seguinte lei
 
-Art. I' Fica asseguradoàs pessoascom deficiência e a um acompanhante,o i:lircito à meia- entrada nas sessõesde cinema, teatro, espetáculos esportivos, shows e outros eventos culturais e esportivos realizados no estadode Roraima
+Art. I' Fica asseguradoàs pessoascom deficiência e a um acompanhante,o i:lircito à meia-entrada nas sessõesde cinema, teatro, espetáculos esportivos, shows e outros eventos culturais e esportivos realizados no estadode Roraima
 
 Art. 2' Para aplicação do caput do artigo anterior, são consideradas as seguintes definições:
 

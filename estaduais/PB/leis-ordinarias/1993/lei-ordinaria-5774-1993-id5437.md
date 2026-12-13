@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública e dá outras providênc ias.
 
 O GOVEHNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecid a de utilidade pública a Associaçã o Comunitár ia do Canteiro da PLANCOL - ASCOPLAN, com se- de e foro na cidade de João Pessoa, Estado da Paraíba.
+**Art. 10** - Fica reconhecid a de utilidade pública a Associaçã o Comunitár ia do Canteiro da PLANCOL - ASCOPLAN, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
 

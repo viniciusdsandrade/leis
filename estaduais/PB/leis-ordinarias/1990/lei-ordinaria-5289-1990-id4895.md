@@ -25,13 +25,13 @@ Reconhece de Utilidade Pública o CENTRO DE ESTUDOS POLÍTICOS "OLGA BENÃRIO PR
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
-Art. lQ - Fica reconhecido de utilidade pública o CEN- TRO DE ESTUDOS POLÍTICOS "OLGA BENÃRIO PRESTES", com sede em João Pes- soa-Pb.
+Art. lQ - Fica reconhecido de utilidade pública o CENTRO DE ESTUDOS POLÍTICOS "OLGA BENÃRIO PRESTES", com sede em João Pessoa-Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi- cação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Ficam revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 17 de julho de 1990; 102Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 102Q da Proclamação da República.
 
 ~o.,.. • - (11\_\_\_\_\_,') ~ TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

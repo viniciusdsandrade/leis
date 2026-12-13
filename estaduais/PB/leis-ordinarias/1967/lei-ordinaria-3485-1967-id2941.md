@@ -21,7 +21,7 @@ LEI N.° 3.485 • de 21 de AGÔSTO de 19 67 Reconhece de utilidade pública o "
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecido de utilidade pública o "Clu- be dos Oficiais da Polícia Militar da Paraíba".
+**Art. 1º** - Fica reconhecido de utilidade pública o "Clube dos Oficiais da Polícia Militar da Paraíba".
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do, Govêro do Estado da Paraíba, em João Pessoa, 21 de agosto de 1967; 790 da Proclamação da República.
 

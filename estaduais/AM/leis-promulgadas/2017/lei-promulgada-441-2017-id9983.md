@@ -25,7 +25,7 @@ LEI PROMULGADA:
 
 **Art. 1.º** Fica instituído, no âmbito do Estado do Amazonas, o Banco de Planilhas de Custos das Escolas Particulares.
 
-**Parágrafo único.** Para composição do Banco de Planilhas, estabelecido no caput deste artigo, as escolas particulares ficam obrigadas a encaminhar os custos a título pessoal e de custeio, mesmo quando esta variação resulte da introdução de aprimoramentos no processo didático- pedagógico (Medida Provisória n. 2.173-24, de 23 de agosto de 2001).
+**Parágrafo único.** Para composição do Banco de Planilhas, estabelecido no caput deste artigo, as escolas particulares ficam obrigadas a encaminhar os custos a título pessoal e de custeio, mesmo quando esta variação resulte da introdução de aprimoramentos no processo didático-pedagógico (Medida Provisória n. 2.173-24, de 23 de agosto de 2001).
 
 **Art. 2.º** Caberá ao PROCON/AM implantar, gerenciar e divulgar aos interessados, no seu site oficial, o banco de dados a partir da publicação desta lei, bem como criar os mecanismos necessários à sua implementação.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/953"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/301/text"
 sha256_fonte: "24b34e24939683b0e94b82d4fc82d5d91518406d971367935e298b5fe9ecf745"
-sha256_texto: "147e985e056568fd645df7bef8be374bbaf69e14db674b93de0f896a1336d04b"
+sha256_texto: "60113e343bcf73c78eef475b5146e52c1ea36673e8a9b70e09f9aea876ec609a"
 capturado_em_fonte: "2026-10-27T20:13:35.371067-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -188,7 +188,7 @@ Esta Lei entrará em vigor na data de sua publicação.
 
 Cabeceira Grande, 27 de abril de 2022; 26º da Instalação do Município.
 
-​
+
 
 **ELDSON AMORIM DUARTE**
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuiçoes legais, com fundame
 
 **Art. 12** - O Departamento Jurídico do Estado, orgão diretamente subordinado go Governador, tem por finalidade a representação judicial do Estado, bem como de seus interêsses junto aos tribunais administrativos, o assessoramento jurídico dos órgãos e entidades de sua administração e a defesa de seu patrimônio, competindo - lhe:
 
-I - representar o Estado em juízo nas causas em que êle fôr autor, réu ou terceiro interveniente, sendo-lhe defeso transigir, desistir, renunciar ou confes- sar ;
+I - representar o Estado em juízo nas causas em que êle fôr autor, réu ou terceiro interveniente, sendo-lhe defeso transigir, desistir, renunciar ou confessar ;
 
 LEI-DELEGADA de o2 de Janeiro de 19 69 teix n.
 
@@ -37,7 +37,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuiçoes legais, com fundame
 
 **Art. 12** - O Departamento Jurídico do Estado, orgão diretamente subordinado go Governador, tem por finalidade a representação judicial do Estado, bem como de seus interêsses junto aos tribunais administrativos, o assessoramento jurídico dos órgãos e entidades de sua administração e a defesa de seu patrimônio, competindo - lhe:
 
-I - representar o Estado em juízo nas causas em que êle fôr autor, réu ou terceiro interveniente, sendo-lhe defeso transigir, desistir, renunciar ou confes- sar ;
+I - representar o Estado em juízo nas causas em que êle fôr autor, réu ou terceiro interveniente, sendo-lhe defeso transigir, desistir, renunciar ou confessar ;
 
 LEI-DELEGADA kei n. de 02 de janeiro de 19 69
 
@@ -49,15 +49,15 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de auas atribuiçoes legais, com fundame
 
 **Art. 19** - O Departamento Jurídico do Estado, órgão diretamente subordinado go Governador, tem por finalidade a representação judicial do Estado, bem como de seus interêsses junto aos tribunais administrativos, o assessoramento jurídico dos órgãos e entidades de sua administração e a defesa de seu patrimônio, competindo - lhe:
 
-I - representar o Estado em juízo nas causas em que êle fôr autor, réu ou terceiro interveniente, sendo-lhe defeso transigir, desistir, renunciar ou confes- sar ;
+I - representar o Estado em juízo nas causas em que êle fôr autor, réu ou terceiro interveniente, sendo-lhe defeso transigir, desistir, renunciar ou confessar ;
 
-II - elaborar as informações que devam ser prestadas em mandado de seguran- ça impetrado, na Comarca da Capital, contra o Governador, Secretários de Estado, di rigentes de órgãos da administração direta e outros agentes do poder publico esta- dual, acompanhando o processo em tôdas as instâncias;
+II - elaborar as informações que devam ser prestadas em mandado de segurança impetrado, na Comarca da Capital, contra o Governador, Secretários de Estado, di rigentes de órgãos da administração direta e outros agentes do poder publico estadual, acompanhando o processo em tôdas as instâncias;
 
-III - promover a suspensão da eficácia de medida liminar deferida ou de sen- tença, quando para isso solicitado;
+III - promover a suspensão da eficácia de medida liminar deferida ou de sentença, quando para isso solicitado;
 
 IV - intervir, se necessário, em todos os mandados de segurança em que haja interêsse do Estado, inclusive nos previstos no inciso II, bem como, na segunda ins tância, en todos os feitos originários de Comarcas do Interior, quando seja o Esta do nêles interessado;
 
-V - superintender e promover a execução da dívida ativa e funcionar em to- dos os feitos em que haja interêsse do Estado;
+V - superintender e promover a execução da dívida ativa e funcionar em todos os feitos em que haja interêsse do Estado;
 
 VI - representar os interésses do Estado junto a Colegiados ou tribunais ad ministrativos com atribuições para decisão em matéria fiscal ou administrativa;
 
@@ -65,13 +65,13 @@ VII - opinar sobre contratos ou atos de outra natureza que envolvam mutação do
 
 VIII - promover a pesquisa e a regularização dos títulos de propriedade do Es tado ;
 
-II - elaborar as informações que devam ser prestadas em mandado de seguran- ça impetrado, na Comarca da Capital, contra o Governador, Secretarios de Estado, di rigentes de órgãos da administração direta e outros agentes do poder publico esta- dual, acompanhando o processo em tôdas as instâncias;
+II - elaborar as informações que devam ser prestadas em mandado de segurança impetrado, na Comarca da Capital, contra o Governador, Secretarios de Estado, di rigentes de órgãos da administração direta e outros agentes do poder publico estadual, acompanhando o processo em tôdas as instâncias;
 
-III - promover a suspensão da eficácia de medida liminar deferida ou de sen- tença, quando para isso solicitado;
+III - promover a suspensão da eficácia de medida liminar deferida ou de sentença, quando para isso solicitado;
 
 IV - intervir, se necessário, em todos os mandados de segurança em que haja interêsse do Estado, inclusive nos previstos no inciso II, bem como, na segunda ins tância, em todos os feitos originários de Comarcas do Interior, quando seja o Esta do nêles interessado;
 
-V - superintender e promover a execução da dívida ativa e funcionar em to- dos os feitos em que haja interêsse do Estado;
+V - superintender e promover a execução da dívida ativa e funcionar em todos os feitos em que haja interêsse do Estado;
 
 VI - representar os interêsses do Estado junto a Colegiados ou tribunais ad ministrativos com atribuições para decisão em matéria fiscal ou administrativa;
 
@@ -85,19 +85,19 @@ IX - oficiar em todos os processos de concessão de títulos de aquisição ou d
 
 X - emitir parecer sôbre questões jurídicas que sejam submetidas pelo Go vernador, Secretarios de Estado e dirigentes de orgãos ou entidades da adminis - traçao publica estadual;
 
-XI - colaborar na elaboração de projetos de lei, decretos ou regulamentos a serem propostos ou expedidos pelo Governador, inclusive das respectivas mensa- gens ou justificativas;
+XI - colaborar na elaboração de projetos de lei, decretos ou regulamentos a serem propostos ou expedidos pelo Governador, inclusive das respectivas mensagens ou justificativas;
 
 XII - minutar, quando solicitado, contratos, convênios, acôrdos, exposições de motivo, razões de veto, memoriais ou outras quaisquer peças que envolvam maté ria de natureza jurídica;
 
 XIII - promover a expropriação amigavel ou jurídica dos bens declarados de utilidade pública;
 
-XIV - zelar pela uniforme aplicação das leis e regulamentos no âmbito da administração estadual, impedindo contradições e eliminando conflitos na sua in- terpretação pelos diferentes órgãos e entidades do Estado;
+XIV - zelar pela uniforme aplicação das leis e regulamentos no âmbito da administração estadual, impedindo contradições e eliminando conflitos na sua interpretação pelos diferentes órgãos e entidades do Estado;
 
-XV - sugerir ao Governador, Secretários de Estado ou dirigentes de órgãos ou entidades da administração pública estadual, a adoção de providências de or- dem jurídica reclamadas pelo interêsse público ou para boa aplicação das normas vigentes;
+XV - sugerir ao Governador, Secretários de Estado ou dirigentes de órgãos ou entidades da administração pública estadual, a adoção de providências de ordem jurídica reclamadas pelo interêsse público ou para boa aplicação das normas vigentes;
 
 XVI - requisitar aos Secretários de Estado ou dirigentes de órgãos ou enti dades da administraçao publica estadual, certidões, copias, exames, diligências ou esclarecimentos necessários ao exercício de suas competências;
 
-XVII - exercer outras competências necessárias ao cumprimento de suas fina- lidades.
+XVII - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA E COMPETÊNCIAS DOS ÓRGÃOS E AGENTES
 
@@ -123,9 +123,9 @@ IV - exercer as atividades de administração geral relativas ao pessoal do Depa
 
 **§ 29** - Para atender aos seus serviços a Secretaria contara com o pessoal ' discriminado no Quadro Anexo.
 
-**Art. 50** - A Procuradoria será integrada pelos Procuradores do Estado, com- petindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
+**Art. 50** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
 
-**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, Jun- to a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
+**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, Junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
 
 **§ 20** - Na hipótese prevista no parágrafo anterior, a representação terá o apoio administrativo do pessoal da própria Secretaria ou órgãos interessados.
 
@@ -157,9 +157,9 @@ IV - exercer as atividades de administração geral relativas ao pessoal do Depa
 
 **§ 2º** - Para atender aos seus serviços a Secretaria contará com o pessoal ' discriminado no Quadro Anexo.
 
-**Art. 50** - A Procuradoria será integrada pelos Procuradores do Estado, com- petindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 1º desta Lei.
+**Art. 50** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 1º desta Lei.
 
-**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, jun- to a qualquer Secretaria de Estado ou órgão outro da administração pública diret ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
+**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, junto a qualquer Secretaria de Estado ou órgão outro da administração pública diret ta, uma representação do Departamento, a cargo de Procurador do Estado para ésse fim designado.
 
 **§ 20** - Na hipótese prevista no parágrafo anterior, a representação terá o apolo administrativo do pessoal da própria Secretaria ou órgãos interessados.
 
@@ -191,9 +191,9 @@ IV - exercer as atividades de administração geral relativas ao pessoal do Depa
 
 **§ 29** - Para atender aos seus serviços a Secretaria contará com o pessoal ' discriminado no Quadro Anexo.
 
-**Art. 59** - A Procuradoria será integrada pelos Procuradores do Estado, com- petindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
+**Art. 59** - A Procuradoria será integrada pelos Procuradores do Estado, competindo-lhes as atividades de natureza técnico-jurídica derivadas das competênci as enumeradas no art. 10 desta Lei.
 
-**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, jun- to a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para êsse fim designado.
+**§ 10** - Quando necessário, poderá o Advogado Geral do Estado instituir, junto a qualquer Secretaria de Estado ou órgão outro da administração pública dire\* ta, uma representação do Departamento, a cargo de Procurador do Estado para êsse fim designado.
 
 **§ 20** - Na hipótese prevista no parágrafo anterior, a representação terá o apolo administrativo do pessoal da própria Secretaria ou órgãos interessados.
 
@@ -213,9 +213,9 @@ Advogado Geral avocar as atribuições para exercê-las pessoalmente, ou atravé
 
 I - exercitar qualquer das competências enumeradas no artigo 19 desta Lei;
 
-II - exercitar as atribuições fixadas na legislação de pessoal como da competên- cia dos Secretários de Estado relativamente aos servidores sob sua jurisdição;
+II - exercitar as atribuições fixadas na legislação de pessoal como da competência dos Secretários de Estado relativamente aos servidores sob sua jurisdição;
 
-III - expedir instruções e provimentos para os integrantes da Procuradoria e pes- soal administrativo do Departamento sôbre o ęxercício das respectivas funções;
+III - expedir instruções e provimentos para os integrantes da Procuradoria e pessoal administrativo do Departamento sôbre o ęxercício das respectivas funções;
 
 IV - promover a distribuição do serviço técnico-juridico entre os Procuradores;
 
@@ -243,9 +243,9 @@ Advogado Geral avocar as atribuições para exercê-las pessoalmente, ou atravé
 
 I - exercitar qualquer das competências enumeradas no artigo 19 desta Lei;
 
-II - exercitar as atribuições fixadas na legislação de pessoal como da competên- cia dos Secretários de Estado relativamente aos servidores sob sua jurisdição;
+II - exercitar as atribuições fixadas na legislação de pessoal como da competência dos Secretários de Estado relativamente aos servidores sob sua jurisdição;
 
-III - expedir instruções e provimentos para os integrantes da Procuradoria e pes- soal administrativo do Departamento sôbre o ęxercício das respectivas funções;
+III - expedir instruções e provimentos para os integrantes da Procuradoria e pessoal administrativo do Departamento sôbre o ęxercício das respectivas funções;
 
 IV - promover a distribuição do serviço técnico-juridico entre os Procuradores;
 
@@ -273,13 +273,13 @@ Advogado Geral avocar as atribuições para exercê-las pessoalmente, ou atraves
 
 I - exercitar qualquer das competências enumeradas no artigo 1º desta Lei;
 
-II - exercitar as atribuições fixadas na legislação de pessoal como da competên- cia dos Secretários de Estado relativamente aos servidores sob sua jurisdição;
+II - exercitar as atribuições fixadas na legislação de pessoal como da competência dos Secretários de Estado relativamente aos servidores sob sua jurisdição;
 
-III - expedir instruções e provimentos para os integrantes da Procuradoria e pes- soal administrativo do Departamento sobre o exercício das respectivas funções;
+III - expedir instruções e provimentos para os integrantes da Procuradoria e pessoal administrativo do Departamento sobre o exercício das respectivas funções;
 
 IV - promover a distribuiçao do serviço tecnico-juridico entre os Procuradores;
 
-V - designar Procurador para as representações do Departamento referidas no §is do artigo 50 desta Lei, ou para os fins previstos no Parágrafo único de seu artigo bem como para exercer, por necessidade do serviço, durante certo tempo, em de- terminado feito, ato ou local, funçoes deferidas ao Departamento Juridico do Estado
+V - designar Procurador para as representações do Departamento referidas no §is do artigo 50 desta Lei, ou para os fins previstos no Parágrafo único de seu artigo bem como para exercer, por necessidade do serviço, durante certo tempo, em determinado feito, ato ou local, funçoes deferidas ao Departamento Juridico do Estado
 
 VI - supervisionar os trabalhos dos órgãos jurídicos das entidades da adminis . traçao indireta;
 

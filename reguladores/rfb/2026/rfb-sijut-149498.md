@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149498
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149498/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149498"
-sha256_texto: "ed1fe422cf19f18054078fdefc879f30637742ec7bb6e054c9499ae213d1ce3d"
+sha256_texto: "a5881a7e4af0ed840db062bb1ff286583521a737334f139767a8ab81d0137570"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98045, de 19 de fevereiro de 2026
@@ -80,7 +80,7 @@ As Regras Gerais para Interpretação do Sistema Harmonizado aplicar-se-ão, mut
 
 8517.62.62 De tecnologia celular 8517.62.64 Por satélite, digitais, operando em banda C, Ku, L ou S 8517.62.69 Outros, por satélite
 
-13. Por correspondência direta ao seu texto, reaplicando-se a RGC 1, o produto classifica- se no subitem 8517.62.62, que corresponde ao seu código NCM de classificação. 14. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46 da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
+13. Por correspondência direta ao seu texto, reaplicando-se a RGC 1, o produto classifica-se no subitem 8517.62.62, que corresponde ao seu código NCM de classificação. 14. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46 da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
 
 CONCLUSÃO
 

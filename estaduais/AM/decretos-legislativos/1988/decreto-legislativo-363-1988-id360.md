@@ -27,7 +27,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabel
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - O Governador e Vice-Governador do Estado perceberão subsídios, representações e, quando ausentes do Esta-do a serviço, diárias nos valores especificados na Tabela Ane-xa.
+**Art. 1º** - O Governador e Vice-Governador do Estado perceberão subsídios, representações e, quando ausentes do Esta-do a serviço, diárias nos valores especificados na Tabela Anexa.
 
 Parágrafo Único - Os valores fixados na Tabela Anexa, terão validade a partir de 1º de outubro de 1988.
 

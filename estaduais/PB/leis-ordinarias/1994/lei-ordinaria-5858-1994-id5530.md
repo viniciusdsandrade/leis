@@ -27,7 +27,7 @@ O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Pode r Leg islat ivo d
 
 **Art. 30** - Revo gam- se as disp osiç ões em con trár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 07 de janei ro de 1994 ; 1060 da Proc lama ção da Rep úbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de janei ro de 1994 ; 1060 da Proc lama ção da Rep úbli ca.
 
 ~;.;;;DE tJt.~-?---r~ GOVERNADOR EM
 

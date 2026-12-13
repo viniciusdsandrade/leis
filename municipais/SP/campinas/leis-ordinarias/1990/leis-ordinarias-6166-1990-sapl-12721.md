@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12721"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12721/12721_texto_integral.pdf"
 sha256_fonte: "fb79c5929462ab4c33635519ab38e206477673daf1884a364d660ce5bf6f6370"
-sha256_texto: "a68f7c0dd0af2c96fa9b1fd0dd156745cd786299628f05ae3f87b06eeff0b78d"
+sha256_texto: "f9f8723981232e793af8ff0e5d21de737b6637eddfa39e7ba62dcec6b8a2d571"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA O EXECUTIVO MUNICIPAL AUTORIZADO A ESTENDER AOS SERVIDORES MUNICIPAIS CONTR
 
 De acordo com o artigo 13, inciso IV, combinado com o artigo 30, parágrafos 2º e 5º , do decreto lei complementar Estadual nº 09, de 31 de dezembro de 1969, Lei Orgânica dos Municípios,o presidente da Casara Municipal de Campinas, Alcides Mamizuka, promulga a seguinte lei:
 
-Artigo 1º­ fica o Executivo Municipal autorizado a estender aos servidores inativos, contratados de autárquicos, o beneficio de que trata o artigo 11 da Lei Municipal nº 5.392, de 29 de dezembro de 1.983.
+Artigo 1º- fica o Executivo Municipal autorizado a estender aos servidores inativos, contratados de autárquicos, o beneficio de que trata o artigo 11 da Lei Municipal nº 5.392, de 29 de dezembro de 1.983.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação revogadas as disposições em contrario.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação revogadas as disposições em contrario.
 
 Campinas 08 de Janeiro de 1990
 

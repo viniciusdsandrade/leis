@@ -25,9 +25,9 @@ Art. lQ - Os incisos I, II e parágrafo Único do art. 48, da Lei nQ 4.125, de 2
 
 I - 10% (dez por cento) do valor do imposto, se o recolhimento do débito ocorrer até o lOQ (décimo) dia apos o seu vencimento previsto;
 
-II - 1% (um por cento), ao dia do valor do imposto pelo nao reco- lhimento do débito a partir do llQ (décimo primeiro) dia, cumulativamente com a multa a que se refere o inciso anterior;
+II - 1% (um por cento), ao dia do valor do imposto pelo nao recolhimento do débito a partir do llQ (décimo primeiro) dia, cumulativamente com a multa a que se refere o inciso anterior;
 
-Parágrafo Único - Após 30 (trinta) dias, contados do término do prazo previsto para o recolhimento tempestivo, além das penalidades previstas nos inci- sos I e II, deste artigo, o débito será acrescido dos juros de mora de 1% (um por cen- to) ao mes.
+Parágrafo Único - Após 30 (trinta) dias, contados do término do prazo previsto para o recolhimento tempestivo, além das penalidades previstas nos incisos I e II, deste artigo, o débito será acrescido dos juros de mora de 1% (um por cento) ao mes.
 
 Art. 2Q - Ficam revogados os incisos III e IV do art. 48, da Lei nQ 4.125, de 27 de dezembro de 1979, alterados pelo art. lQ, da Lei nQ 4.475, de 28 de junho de 1983.
 

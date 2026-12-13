@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA de 1959 LEl N. 2035 de 8 de Abril Autoriza a criação ę instalação de um Posto Estadual de Saude, no dis trito de Montadas, no municipio de Es- perança, e da outras providências.
+GOVERNO DA PARAIBA de 1959 LEl N. 2035 de 8 de Abril Autoriza a criação ę instalação de um Posto Estadual de Saude, no dis trito de Montadas, no municipio de Esperança, e da outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Leis
 
-**Art. 1º** - Fica autorizado o Chefe do Executivo a criar e insta lar um Posto Estadual de Saúde, no distrito de Montadas, do Município de Es- perança.
+**Art. 1º** - Fica autorizado o Chefe do Executivo a criar e insta lar um Posto Estadual de Saúde, no distrito de Montadas, do Município de Esperança.
 
 **Art. 2º** - É autorizado, ainda, o Govêrno do Estado a abrir o credito especial de ($150.000,00(cento e cinquenta mil cruzeiros), destinado a atender as despesas decorrentes da presente Lei.
 

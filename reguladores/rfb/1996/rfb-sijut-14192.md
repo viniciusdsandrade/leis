@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/14192/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14192/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "14192"
-sha256_texto: "24fdd48ce4d78963a2cd62a2eefbecc6ee190b1938920d07c4d1dcec4e991fcd"
+sha256_texto: "17e337d9549ca690a138bc98ba62e1074e28d656626d14e7691961cd9d18ca5d"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 70, de 10 de dezembro de 1996
@@ -37,7 +37,7 @@ IV - o Banco Central do Brasil - BACEN e as Instituições Financeiras autorizad
 
 **Art. 3º** A habilitação dos usuários do SISCOMEX, com exceção daqueles referidos no inciso IV do artigo anterior, será feita mediante identificação, fornecimento de senha e especificação do nível de acesso autorizado, segundo as rotinas e modelos constantes dos Anexos I a IV.
 
-**Art. 4º** O nível de acesso observará o conjunto de tran-sações inerentes aos perfis estabelecidos pelo Gestor do SISCOMEX.
+**Art. 4º** O nível de acesso observará o conjunto de transações inerentes aos perfis estabelecidos pelo Gestor do SISCOMEX.
 
 **§ 1º** Para os efeitos do disposto neste artigo entende-se por:
 

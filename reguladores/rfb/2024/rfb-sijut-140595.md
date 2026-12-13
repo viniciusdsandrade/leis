@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140595
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140595"
-sha256_texto: "c65425e9933e7e13c57131148418e5e623c60d4cc88b1e15ad0995957f33894b"
+sha256_texto: "ab1471dd2309afbe657715e93f92a8fb1e92cc123aed84c105d542c9c2451956"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 261, de 17 de setembro de 2024
@@ -31,18 +31,18 @@ Assunto: Contribuição Social sobre o Lucro Líquido - CSLL
 INCIDÊNCIA NA FONTE. SERVIÇOS DE SUBSTITUIÇÃO DE PISOS CERÂMICOS.  
 Os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, embora se considerem serviços de manutenção ou conservação, não se sujeitam à retenção na fonte da CSLL prevista no art. 30 da Lei nº 10.833, de 2003, caso tenham caráter isolado, sem presença de um contrato de execução continuada e sem que os serviços sejam prestados com regularidade ou continuidade, como no caso de um mero conserto.  
 Diferentemente, os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, sujeitam-se à retenção na fonte da CSLL prevista no art. 30 da Lei nº 10.833, de 2003, quando tais pagamentos decorrerem de um contrato de manutenção, com ou sem prazo determinado, ou quando os serviços de manutenção ou conservação de edifícios, independentemente de contrato, forem prestados de forma sistemática.  
-SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 ­ COSIT, DE 13 DE NOVEMBRO DE 2013.  
+SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 - COSIT, DE 13 DE NOVEMBRO DE 2013.  
 Dispositivos Legais: Lei nº 10.833, de 2003, art. 30; Instrução Normativa SRF nº 459, de 2004, art. 1º, § 2º, incisos I e II.  
 Assunto: Contribuição para o PIS/Pasep  
 INCIDÊNCIA NA FONTE. SERVIÇOS DE SUBSTITUIÇÃO DE PISOS CERÂMICOS.  
 Os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, embora se considerem serviços de manutenção ou conservação, não se sujeitam à retenção na fonte da Contribuição para o PIS/Pasep prevista no art. 30 da Lei nº 10.833, de 2003, caso tenham caráter isolado, sem presença de um contrato de execução continuada e sem que os serviços sejam prestados com regularidade ou continuidade, como no caso de um mero conserto.  
 Diferentemente, os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, sujeitam-se à retenção na fonte da Contribuição para o PIS/Pasep prevista no art. 30 da Lei nº 10.833, de 2003, quando tais pagamentos decorrerem de um contrato de manutenção, com ou sem prazo determinado, ou quando os serviços de manutenção ou conservação de edifícios, independentemente de contrato, forem prestados de forma sistemática.  
-SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 ­ COSIT, DE 13 DE NOVEMBRO DE 2013.  
+SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 - COSIT, DE 13 DE NOVEMBRO DE 2013.  
 Dispositivos Legais: Lei nº 10.833, de 2003, art. 30; Instrução Normativa SRF nº 459, de 2004, art. 1º, § 2º, incisos I e II.  
 Assunto: Contribuição para o Financiamento da Seguridade Social - Cofins  
 Os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, embora se considerem serviços de manutenção ou conservação, não se sujeitam à retenção na fonte da Cofins prevista no art. 30 da Lei nº 10.833, de 2003, caso tenham caráter isolado, sem presença de um contrato de execução continuada e sem que os serviços sejam prestados com regularidade ou continuidade, como no caso de um mero conserto.  
 Diferentemente, os pagamentos pela prestação de serviços de substituição de pisos cerâmicos, sem alteração da estrutura do imóvel, sujeitam-se à retenção na fonte da Cofins prevista no art. 30 da Lei nº 10.833, de 2003, quando tais pagamentos decorrerem de um contrato de manutenção, com ou sem prazo determinado, ou quando os serviços de manutenção ou conservação de edifícios, independentemente de contrato, forem prestados de forma sistemática.  
-SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 ­ COSIT, DE 13 DE NOVEMBRO DE 2013.  
+SOLUÇÃO PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA Nº 28 - COSIT, DE 13 DE NOVEMBRO DE 2013.  
 Dispositivos Legais: Lei nº 10.833, de 2003, art. 30; Instrução Normativa SRF nº 459, de 2004, art. 1º, § 2º, incisos I e II.  
 Assunto: Normas Gerais de Direito Tributário  
 CONSULTA SOBRE A INTERPRETAÇÃO DA LEGISLAÇÃO TRIBUTÁRIA FEDERAL. INEFICÁCIA PARCIAL.  
@@ -193,7 +193,7 @@ a) prestação de serviços de limpeza e conservação de bens imóveis, exceto 
 
 24. Com a finalidade de determinar a incidência do art. 716 do RIR/2018 em relação aos serviços de “troca de pisos cerâmicos”, é lícito recorrer, nesta situação em especial, ao dispositivo já aqui examinado, qual seja, o inciso II do §º 2º do art. 1º da Instrução Normativa SRF nº 459, de 2004, o qual traz a definição de serviços de manutenção e conservação, o que se justifica por se tratar de disposições interrelacionadas. Aliás, vale lembrar que, de modo recíproco, em várias situações, a legislação atinente às contribuições, especialmente a CSLL, apoia-se na legislação do imposto sobre a renda, a exemplo do art. 57 da Lei nº 8.981, de 20 de janeiro de 1995, do art. 28 da
 
-Lei nº 9.430, de 27 de dezembro de 1996, e do art. 50 da Lei nº 12.973, de 13 de maio de 2014. Pode-se ainda mencionar a respeito que as legislações da Contribuição para o PIS/Pasep e da Cofins, com a apuração não cumulativa, têm por esteio do conceito de receitas tributáveis a receita bruta tal como definida no art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, o qual versa sobre a tributação do imposto sobre a renda das pessoas jurídicas. 25. Em consequência, impõe-se a conclusão de que, para fins da tributação, considera- se a “troca de pisos cerâmicos”, sem alteração da estrutura, como serviço de manutenção ou conservação de edificações, destinado a mantê-las em condições eficientes de operação, o que legitima a incidência da retenção do IRRF prevista no art. 716 do RIR/2018, exceto se a referida manutenção for feita em caráter isolado, como um mero conserto de um bem defeituoso.
+Lei nº 9.430, de 27 de dezembro de 1996, e do art. 50 da Lei nº 12.973, de 13 de maio de 2014. Pode-se ainda mencionar a respeito que as legislações da Contribuição para o PIS/Pasep e da Cofins, com a apuração não cumulativa, têm por esteio do conceito de receitas tributáveis a receita bruta tal como definida no art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, o qual versa sobre a tributação do imposto sobre a renda das pessoas jurídicas. 25. Em consequência, impõe-se a conclusão de que, para fins da tributação, considera-se a “troca de pisos cerâmicos”, sem alteração da estrutura, como serviço de manutenção ou conservação de edificações, destinado a mantê-las em condições eficientes de operação, o que legitima a incidência da retenção do IRRF prevista no art. 716 do RIR/2018, exceto se a referida manutenção for feita em caráter isolado, como um mero conserto de um bem defeituoso.
 
 CONCLUSÃO
 

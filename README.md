@@ -22,16 +22,16 @@ cada artigo e o link para a fonte oficial. O site é refeito a cada atualizaçã
 
 ## O acervo
 
-Em 11/12/2026 eram **1.558.354 documentos**. As contagens por série, com meta, fonte e pasta,
+Em 12/12/2026 eram **1.584.454 documentos**. As contagens por série, com meta, fonte e pasta,
 são regeneradas a cada commit em **[PROGRESSO.md](PROGRESSO.md)**, a partir do escopo definido em
 [`scripts/plano.py`](scripts/plano.py).
 
 | Fase | Escopo | Documentos | Cobertura da meta |
 | --- | --- | ---: | ---: |
-| 1 | Legislação federal e leis estaduais | 529.969 | 91,8% |
-| 2 | Infralegal e jurisprudência | 892.401 | 38,0% |
-| 3 | Direito municipal | 135.984 | 1,2% |
-| | **Total** | **1.558.354** | |
+| 1 | Legislação federal e leis estaduais | 529.982 | 91,8% |
+| 2 | Infralegal e jurisprudência | 895.884 | 38,2% |
+| 3 | Direito municipal | 158.588 | 1,4% |
+| | **Total** | **1.584.454** | |
 
 [COBERTURA.md](COBERTURA.md) traz os números por esfera e tipo, com as lacunas.
 [estatisticas.html](estatisticas.html) reúne gráficos sobre o acervo num arquivo único, que abre
@@ -321,6 +321,7 @@ obtido; cada caso tem uma linha, com o motivo, no `_falhas.jsonl` da pasta.
 | **SC**: 10.924 decretos só com a ficha do catálogo | a Assembleia não publica o texto deles, só a data, a publicação no Diário Oficial e a ementa (quase todos são da década de 1990, e muitos são aprovações de convênios): registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json) (estado `somente_ficha_do_catalogo`) |
 | **SC**: 215 atos publicados com imagem no corpo sem transcrição | registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/SC.json) e listados, com o endereço ou o SHA-256 de cada imagem, em [`estaduais/SC/_anexos_pendentes.jsonl`](estaduais/SC/_anexos_pendentes.jsonl): são quadros, organogramas, medalhas, placas e manuais de identidade; em 69 a página só cita o arquivo do Word que ela não traz |
 | **MS**: 708 atos publicados com anexo ou imagem sem transcrição (350 com imagem no corpo, 222 cujo anexo transcrito traz imagem e 141 com anexo em arquivo não transcrito; um ato pode estar em mais de um grupo) | registrados em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/MS.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/MS.json) e listados, com o arquivo e o motivo de cada um, em [`estaduais/MS/_anexos_pendentes.jsonl`](estaduais/MS/_anexos_pendentes.jsonl): são mapas, organogramas, modelos de formulário e fórmulas em imagem, e anexos em PDF com imagem, documentos do Word com caixa de texto ou numeração automática e arquivos ZIP |
+| **AC e AL**: 14 leis publicadas com desenho ou imagem do Word sem transcrição (13 do Acre e 1 de Alagoas) | registradas em [`scripts/dados/pendencias-integralidade-publicadas/estaduais/AC.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/AC.json) e [`scripts/dados/pendencias-integralidade-publicadas/estaduais/AL.json`](scripts/dados/pendencias-integralidade-publicadas/estaduais/AL.json): no Acre são organogramas (12 leis) e o esquema das promotorias por bacia hidrográfica (Lei Complementar 159/2006), de que o arquivo traz as palavras das caixas, no fim, sem as ligações do desenho; em Alagoas, a tabela do crédito da Lei 9.431/2024, que na fonte é uma imagem. O campo `imagens_nao_transcritas` do arquivo diz o que ficou de fora, e elas não contam no progresso |
 | **CE e MA**: só leis | o BELT do Ceará e o GED do Maranhão não carregam decreto nem ato infralegal; precisam das Casas Civis estaduais |
 | **MG**: sem o índice anual em CSV | `dadosabertos.almg.gov.br/arquivo/legislacao-mineira/download`, o índice de `scripts/estados/mg.py`, passou a responder 204 sem conteúdo, e o `robots.txt` da fonte só libera `/api/v2/` e a documentação; a API v2 responde, e dela vieram as 2.851 normas do #98 (1947 a 2026). O acervo tem 87.690 |
 

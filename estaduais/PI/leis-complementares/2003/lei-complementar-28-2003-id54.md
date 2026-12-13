@@ -575,7 +575,7 @@ VI - coordenações.
 
 ###### Subseção XIII Da Coordenadoria de Controle das Licitações Públicas
 
-**Art. 28.** A Coordenadoria de Controle das Licitações Públicas é o órgão responsável pelo acompanhamento e controle de todas as licitações realizadas no Estado, bem como dos demais atos de contratações, respeitado o disposto no inciso II do art. 151 da Constituição Estadual, cabendo- lhe, ainda, proporcionar a permanente atualização dos servidores responsáveis pelas licitações no Estado, com estrita observância da Lei 8.666, de 21 de julho de 1993 e suas alterações posteriores.
+**Art. 28.** A Coordenadoria de Controle das Licitações Públicas é o órgão responsável pelo acompanhamento e controle de todas as licitações realizadas no Estado, bem como dos demais atos de contratações, respeitado o disposto no inciso II do art. 151 da Constituição Estadual, cabendo-lhe, ainda, proporcionar a permanente atualização dos servidores responsáveis pelas licitações no Estado, com estrita observância da Lei 8.666, de 21 de julho de 1993 e suas alterações posteriores.
 
 **Parágrafo único.** A Coordenadoria de Controle das Licitações Públicas terá a seguinte estrutura:
 

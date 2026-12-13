@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 324, DE 11 DE NOVEMBRO DE 2025
 
-Cria 01 (uma) Procuradoria de Justiça com 01 (um) cargo de Procurador de Justiça, como também 01 (uma) Promotoria de Justiça com 01 (um) cargo de Promotor de Justiça em Teresina - PI e em Picos - PI, alterando os arts. 5º, §1º, 6º, §1º, inciso I, alíneas “a” e “c”, e seu §5º, inciso I, como também altera os arts. 12, inciso XIII, e 39, inciso IX, da Lei Complementar nº 12, de 18 de dezembro de 1993​.
+Cria 01 (uma) Procuradoria de Justiça com 01 (um) cargo de Procurador de Justiça, como também 01 (uma) Promotoria de Justiça com 01 (um) cargo de Promotor de Justiça em Teresina - PI e em Picos - PI, alterando os arts. 5º, §1º, 6º, §1º, inciso I, alíneas “a” e “c”, e seu §5º, inciso I, como também altera os arts. 12, inciso XIII, e 39, inciso IX, da Lei Complementar nº 12, de 18 de dezembro de 1993.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 

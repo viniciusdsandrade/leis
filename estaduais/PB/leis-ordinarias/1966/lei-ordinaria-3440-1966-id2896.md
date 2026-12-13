@@ -37,7 +37,7 @@ PUBL CADO NO D. OFICIAL DESTA DATA
 
 - 2 - nistrativos necessários ao seu regular funcionamento.
 
-**Art. 4º** - Fica o Chefe do Poder Executivo autorizado a prover, no Quadro Permanente do Estado, com lotação na ESPEP, os se- guintes cargos isolados de provimento em comissão: 1 Diretor, símbolo CD-3; 1 Secretário, símbolo CD-1; 4 Diretor de Divisão, símbolo CD-1.
+**Art. 4º** - Fica o Chefe do Poder Executivo autorizado a prover, no Quadro Permanente do Estado, com lotação na ESPEP, os seguintes cargos isolados de provimento em comissão: 1 Diretor, símbolo CD-3; 1 Secretário, símbolo CD-1; 4 Diretor de Divisão, símbolo CD-1.
 
 **Parágrafo único** - Os professores da ESPEP serão contratados pelo regime da legislação trabalhista e não poderão adquirir, em tempo algum, a categoria de funcionários públicos.
 
@@ -45,16 +45,16 @@ PUBL CADO NO D. OFICIAL DESTA DATA
 
 **Art. 6º** - As gratificações atribuídas, por decreto exe cutivo, ao pessoal da ESPEP, não poderão ser superiores às vigentes para funções de idêntica natureza na administração estadual.
 
-**Art. 7º** - A ESPEP poderá manter cursos de aperfei- çoamento e de treinamento mediante correspondência, exclusivamente para servidores residentes no interior do Estado.
+**Art. 7º** - A ESPEP poderá manter cursos de aperfeiçoamento e de treinamento mediante correspondência, exclusivamente para servidores residentes no interior do Estado.
 
 **Art. 8º** - Para efeito de promoção por merecimento terão preferência, em igu idade de condições, os servidores que possuam di ploma de curso de treinamento ou aperfeiçoamento da ESPEP, específicamen te relacionado com as atribuições do seu cargo, e, em caso de permanecer o empate, os que, entre êstes, tiverem obtido melhor classificação.
 
 - 3 -
 
-**Art. 9º** - A organização da ESPEP será objeto de Re- gulamento aprovado pelo Chefe do Poder Executivo.
+**Art. 9º** - A organização da ESPEP será objeto de Regulamento aprovado pelo Chefe do Poder Executivo.
 
 **Art. 10** - Para melhor cumprimento de suas atribui - ções, a ESPEP, a critério do Governador do Estado, poderá celebrar convê nios com entidades públicas federais, estaduais e municipais ou com institui ções privadas.
 
-**Art. 11** - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Administração Geral, crédito especial, até Cr$........ 80. 000. 000 (oitenta milhões de cruzeiros), para atender a despesa de qual- quer natureza com a instalação e manuteção da ESPEP, no corrente exerçí cio e no de 1967.
+**Art. 11** - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Administração Geral, crédito especial, até Cr$........ 80. 000. 000 (oitenta milhões de cruzeiros), para atender a despesa de qualquer natureza com a instalação e manuteção da ESPEP, no corrente exerçí cio e no de 1967.
 
 **Art. 12** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes de 1966; 78? da Proclamação da República. soa, 25 de outubro

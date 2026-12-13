@@ -15,10 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 49 - Palácio do Governo do Estado da Paraíba, em Joño Pes- soa, 19 de março de 1º52; 64° de Proclamação da República. JOSE AMERICO Osías Nacre Gomes (Publicado no "Diário Oficia]" de 20.3.52). 01 91 91 98 88
+- 49 - Palácio do Governo do Estado da Paraíba, em Joño Pessoa, 19 de março de 1º52; 64° de Proclamação da República. JOSE AMERICO Osías Nacre Gomes (Publicado no "Diário Oficia]" de 20.3.52). 01 91 91 98 88
 
-LEI Nº 744 de 17 de junho de 1952. Autoriza a abertura do crédito especiel de Cr$ 200. 000,0, dentirado auxilior a construçao do edifício furciora o Colegio da Imeculada Concei- gao, de Itabaiana. O GOVETMADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legialntivo decreta e eu san- ciono a seguinte Lei:
+LEI Nº 744 de 17 de junho de 1952. Autoriza a abertura do crédito especiel de Cr$ 200. 000,0, dentirado auxilior a construçao do edifício furciora o Colegio da Imeculada Concei- gao, de Itabaiana. O GOVETMADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legialntivo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a a - brir o crédito especial de 0$ 200.000,00 (duzentos mil cruzeiros), destinado a puxiliar a construção do edifício onde furciora o Co- légio da Imaculada Conceição, de Itabaiana.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a a - brir o crédito especial de 0$ 200.000,00 (duzentos mil cruzeiros), destinado a puxiliar a construção do edifício onde furciora o Colégio da Imaculada Conceição, de Itabaiana.
 
 **Art. 2º** - Revogam-se e: disposições em contrário. Palácio do Govêrno do Dotado da Paraíba, em Joño Pes son, 11 de junho de 1052; 648 de Proclemação de República. JOSE AMERICO (Publicado no "Diário Oficial" de 14.6.52). 1 " 1 " " 1 " 1 " " " " "

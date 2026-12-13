@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 21765 , PLO 59
 fonte: "https://sapl.campinas.sp.leg.br/norma/13518"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13518/13518_texto_integral.pdf"
 sha256_fonte: "8555fbe9e745f75c5a70e78a9617e66218a61244721c752283c60b8b166d8369"
-sha256_texto: "0b73dcae71adefc2cfcdca32121488664d440ca598c8be0ed534602fba348c67"
+sha256_texto: "fd642134d6bd6b8d4921914cf0129db47dc1a7412fe35afbc9547dca7938ceb7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A RECEBER, EM DAÇÃO EM PAGAMENTO, 
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas autorizada a receber os imóveis abaixo descritos, de propriedade de Carlos Alberto Alves de Lima, Antonio Carlos Alves de Lima, Octaviano Alves de Lima Filho, Carmem Alves de Lima, e Sarah Alves de Lima, a saber:
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas autorizada a receber os imóveis abaixo descritos, de propriedade de Carlos Alberto Alves de Lima, Antonio Carlos Alves de Lima, Octaviano Alves de Lima Filho, Carmem Alves de Lima, e Sarah Alves de Lima, a saber:
 
 1) – “Lote numero” 1 “, da quadra” C “, do jardim Chapadão com 363,00m² medindo: 9,00m pelo alinhamento da rua Lucio Pereira Peixoto; 24,50m lateralmente à direita divisando com o lote numero 2 da mesma quadra; 13,40m divisando com o lote numero 26 da quadra em questão; 16,50m lateralmente à esquerda pelo alinhamento da rua 1 deste loteamento; 14,20m pela curva de concordância, das supra citadas ruas”.
 
@@ -143,47 +143,47 @@ divisando com o lote 12 desta mesma quadra; 26,00m lateralmente à esquerda divi
 
 54) – “Lote número “5”, da quadra “L”, do Jardim Chapadão, com 330,00m², medindo: 20,00m em curva pelo alinhamento da rua 9 deste loteamento; 20,30m pela curva de concordância das ruas 8 e 9 ambas deste loteamento; 6,00m pelo alinhamento da rua 8 supra citada; 26,50m divisando com o lote 6 desta mesma quadra; 3,70m divisando com o lote 4 da quadra supra citada”.
 
-55) ­ “Lote número “6”, da quadra “L”, do Jardim Chapadão, com 265,00m², medindo: 10,00m em curva pelo alinhamento da rua 8 deste loteamento; 26,50m lateralmente à direita divisando com o lote 7 desta quadra; 10,00m divisando com
+55) - “Lote número “6”, da quadra “L”, do Jardim Chapadão, com 265,00m², medindo: 10,00m em curva pelo alinhamento da rua 8 deste loteamento; 26,50m lateralmente à direita divisando com o lote 7 desta quadra; 10,00m divisando com
 
 o lote 4 desta mesma quadra; 26,50m lateralmente à esquerda divisando com o lote 5 da quadra supra citada”.
 
-56) ­ “Lote número “7”, da quadra “L”, do Jardim Chapadão, com 262,50m², medindo: 10,00m pelo alinhamento da rua 8 deste loteamento; 26,00m lateralmente à direita divisando com o lote 8 desta quadra; 10,00m divisando com o lote 4 desta mesma quadra; 26,50m lateralmente à esquerda divisando com o lote 6 da quadra supra citada”.
+56) - “Lote número “7”, da quadra “L”, do Jardim Chapadão, com 262,50m², medindo: 10,00m pelo alinhamento da rua 8 deste loteamento; 26,00m lateralmente à direita divisando com o lote 8 desta quadra; 10,00m divisando com o lote 4 desta mesma quadra; 26,50m lateralmente à esquerda divisando com o lote 6 da quadra supra citada”.
 
-57) ­ “Lote número “8”, da quadra “L”, do Jardim Chapadão, com 257,00m², medindo: 10,00m pelo alinhamento da rua 8 deste loteamento; 25,40m lateralmente à direita divisando com o lote 1 desta mesma quadra; 10,00m divisando com o lote número 4 desta mesma quadra; 26,00m lateralmente à esquerda divisando com o lote 7 da quadra supra citada”.
+57) - “Lote número “8”, da quadra “L”, do Jardim Chapadão, com 257,00m², medindo: 10,00m pelo alinhamento da rua 8 deste loteamento; 25,40m lateralmente à direita divisando com o lote 1 desta mesma quadra; 10,00m divisando com o lote número 4 desta mesma quadra; 26,00m lateralmente à esquerda divisando com o lote 7 da quadra supra citada”.
 
-58) ­ “Lote número “1”, da quadra “M”, do Jardim Chapadão, com 310,00m², medindo: 28,00m pelo alinhamento da rua 8 deste loteamento; 21,70m divisando com o lote 2 desta mesma quadra; 32,70m divisando com o imóvel de vários proprietários”.
+58) - “Lote número “1”, da quadra “M”, do Jardim Chapadão, com 310,00m², medindo: 28,00m pelo alinhamento da rua 8 deste loteamento; 21,70m divisando com o lote 2 desta mesma quadra; 32,70m divisando com o imóvel de vários proprietários”.
 
-59) ­ “Lote número “2”, da quadra “M”, do Jardim Chapadão, com 273,00m², medindo: 12,00m pelo alinhamento da rua 8 deste loteamento; 28,40m lateralmente à direita divisando com o lote 3 desta mesma quadra; 12,00m divisando com os imóveis de vários proprietários 21,70m lateralmente à esquerda divisando com o lote número 1 da quadra supra citada”.
+59) - “Lote número “2”, da quadra “M”, do Jardim Chapadão, com 273,00m², medindo: 12,00m pelo alinhamento da rua 8 deste loteamento; 28,40m lateralmente à direita divisando com o lote 3 desta mesma quadra; 12,00m divisando com os imóveis de vários proprietários 21,70m lateralmente à esquerda divisando com o lote número 1 da quadra supra citada”.
 
-60) ­ “Lote número “3”, da quadra “M”, do Jardim Chapadão, com 291,00m², medindo: 10,50m pelo alinhamento da rua 8 deste loteamento; 4,00m em curva na concordância das ruas 7 e 8 deste loteamento; 30,50m lateralmente à direita
+60) - “Lote número “3”, da quadra “M”, do Jardim Chapadão, com 291,00m², medindo: 10,50m pelo alinhamento da rua 8 deste loteamento; 4,00m em curva na concordância das ruas 7 e 8 deste loteamento; 30,50m lateralmente à direita
 
 divisando com o lote 4 desta mesma quadra; 4,60m divisando com o lote número 10 desta mesma quadra e com o imóvel de outro proprietário; 28,40m lateralmente à esquerda divisando com o lote numero 2 da quadra supra citada”.
 
-61) ­ “Lote nmero “4”, da quadra “M”, do Jardim Chapadão, com 275,30m², medindo: 6,50m em curva na concordância das ruas 7 e 8 ambas deste loteamento; 8,00m pelo alinhamento da rua 7 supra citada; 4,70 divisando com o lote número 9 desta quadra;30,50m lateralmente à esquerda divisando com o lote 3 da quadra supra citada”.
+61) - “Lote nmero “4”, da quadra “M”, do Jardim Chapadão, com 275,30m², medindo: 6,50m em curva na concordância das ruas 7 e 8 ambas deste loteamento; 8,00m pelo alinhamento da rua 7 supra citada; 4,70 divisando com o lote número 9 desta quadra;30,50m lateralmente à esquerda divisando com o lote 3 da quadra supra citada”.
 
-62) ­ “Lote número “5”, da quadra “M”, do Jardim Chapadão, com 300,30m², medindo: 13,50m pelo alinhamento da rua 7 deste loteamento; 16,00m lateralmente à direita divisando com o lote 6 desta mesma quadra; 18,50 divisando com os lotes 8 e 9 ambos desta quadra; 28,50m lateralmente à esquerda divisando com o lote 4 da quadra supra citada”.
+62) - “Lote número “5”, da quadra “M”, do Jardim Chapadão, com 300,30m², medindo: 13,50m pelo alinhamento da rua 7 deste loteamento; 16,00m lateralmente à direita divisando com o lote 6 desta mesma quadra; 18,50 divisando com os lotes 8 e 9 ambos desta quadra; 28,50m lateralmente à esquerda divisando com o lote 4 da quadra supra citada”.
 
-63) ­ “Lote número “6”, da quadra “M”, do Jardim Chapadão, com 273,30m², medindo: 13,50m pelo alinhamento da rua 7 deste loteamento; 24,50m lateralmente à direita divisando com o lote 7 desta mesma quadra; 16,00m divisando com o lote número 8 da quadra em questão; 16,00m lateralmente à esquerda divisando com o lote número 5 da quadra supra citada”.
+63) - “Lote número “6”, da quadra “M”, do Jardim Chapadão, com 273,30m², medindo: 13,50m pelo alinhamento da rua 7 deste loteamento; 24,50m lateralmente à direita divisando com o lote 7 desta mesma quadra; 16,00m divisando com o lote número 8 da quadra em questão; 16,00m lateralmente à esquerda divisando com o lote número 5 da quadra supra citada”.
 
-64) ­ “Lote número “7”, da quadra “M”, do Jardim Chapadão, com 376,00m², medindo: 12,00m pelo alinhamento da rua 7 deste loteamento; 15,00m pela curva de concordância das ruas 7 e 9 ambas deste loteamento; 21,50m pelo alinhamento da rua 9 também deste loteamento; 6,50m divisando com o lote 8 da quadra em questão; 24,50m divisando com o lote 6 da quadra supra citada”.
+64) - “Lote número “7”, da quadra “M”, do Jardim Chapadão, com 376,00m², medindo: 12,00m pelo alinhamento da rua 7 deste loteamento; 15,00m pela curva de concordância das ruas 7 e 9 ambas deste loteamento; 21,50m pelo alinhamento da rua 9 também deste loteamento; 6,50m divisando com o lote 8 da quadra em questão; 24,50m divisando com o lote 6 da quadra supra citada”.
 
-65) ­ “Lote número “8”, da quadra “M”, do Jardim Chapadão, com 289,20m², medindo: 12,00m pelo alinhamento da rua 9 deste loteamento; 25,70m lateralmente à direita divisando com o lote 9 desta mesma quadra; 12,50m divisando com o lote 5 da quadra em questão; 22,50m lateralmente à esquerda divisando com os lotes 6 e 7 ambos da quadra supra citada”.
+65) - “Lote número “8”, da quadra “M”, do Jardim Chapadão, com 289,20m², medindo: 12,00m pelo alinhamento da rua 9 deste loteamento; 25,70m lateralmente à direita divisando com o lote 9 desta mesma quadra; 12,50m divisando com o lote 5 da quadra em questão; 22,50m lateralmente à esquerda divisando com os lotes 6 e 7 ambos da quadra supra citada”.
 
-66) ­ “Lote número “9”, da quadra “M”, do Jardim Chapadão, com 271,80m², medindo: 10,00m pelo alinhamento da rua 9 deste loteamento; 29,70m lateralmente à direita divisando com o lote 10 desta quadra; 10,70m divisando com os lotes 4 e 5 ambos desta mesma quadra; 25,70m lateralmente à esquerda divisando com o lote 8 da quadra supra citada”.
+66) - “Lote número “9”, da quadra “M”, do Jardim Chapadão, com 271,80m², medindo: 10,00m pelo alinhamento da rua 9 deste loteamento; 29,70m lateralmente à direita divisando com o lote 10 desta quadra; 10,70m divisando com os lotes 4 e 5 ambos desta mesma quadra; 25,70m lateralmente à esquerda divisando com o lote 8 da quadra supra citada”.
 
-67) ­ “Lote número “10”, da quadra “M”, do Jardim Chapadão, com 287,70m², medindo: 10,00m pelo alinhamento da rua 9 deste loteamento; 25,00m lateralmente à direita divisando com o lote 11 desta mesma quadra; 10,00m imóvel de diversos proprietários; 3,30m divisando com o lote número 3 da quadra em questão; 29,70m lateralmente à esquerda divisando com o lote 9 da quadra supra citada”.
+67) - “Lote número “10”, da quadra “M”, do Jardim Chapadão, com 287,70m², medindo: 10,00m pelo alinhamento da rua 9 deste loteamento; 25,00m lateralmente à direita divisando com o lote 11 desta mesma quadra; 10,00m imóvel de diversos proprietários; 3,30m divisando com o lote número 3 da quadra em questão; 29,70m lateralmente à esquerda divisando com o lote 9 da quadra supra citada”.
 
-68) ­ “Lote número “11”, da quadra “M”, do Jardim Chapadão, com 290,00m², medindo: 22,50m em curva pelo alinhamento da rua 9 deste loteamento; 29,00m divisando com imóveis de diversos proprietários; 25,00m divisando com o lote 10 da quadra supra citada”.
+68) - “Lote número “11”, da quadra “M”, do Jardim Chapadão, com 290,00m², medindo: 22,50m em curva pelo alinhamento da rua 9 deste loteamento; 29,00m divisando com imóveis de diversos proprietários; 25,00m divisando com o lote 10 da quadra supra citada”.
 
-**Artigo 2º** ­ Em compensação, a Prefeitura Municipal executará, no loteamento “Jardim Chapadão” – continuação os serviços de galerias de águas pluviais, pavimentação, terraplenagem e iluminação, serviços estes orçados quinhentos e quatorze mil e seiscentos e vinte cruzeiros (514.620,00).
+**Artigo 2º** - Em compensação, a Prefeitura Municipal executará, no loteamento “Jardim Chapadão” – continuação os serviços de galerias de águas pluviais, pavimentação, terraplenagem e iluminação, serviços estes orçados quinhentos e quatorze mil e seiscentos e vinte cruzeiros (514.620,00).
 
-**Artigo 3º** ­ Não haverá torna ou reposição, em dinheiro ou bens, por nenhuma das partes, dada a equivalência de valores entre os imóveis descritos no artigo 1º e os serviços orçados no artigo anterior.
+**Artigo 3º** - Não haverá torna ou reposição, em dinheiro ou bens, por nenhuma das partes, dada a equivalência de valores entre os imóveis descritos no artigo 1º e os serviços orçados no artigo anterior.
 
-**Artigo 4º** ­ As despesas referentes à escritura e registro, relacionadas com transação ora autorizadas serão divididas igualmente entre as partes, correndo os gastos de responsabilidade da Prefeitura pela verba 05.1.4/3140/05 do orçamento vigente.
+**Artigo 4º** - As despesas referentes à escritura e registro, relacionadas com transação ora autorizadas serão divididas igualmente entre as partes, correndo os gastos de responsabilidade da Prefeitura pela verba 05.1.4/3140/05 do orçamento vigente.
 
-**Artigo 5º** ­ A Prefeitura Municipal mandará executar os serviços mencionados no artigo 2º desta lei até 26 de dezembro de 1972, correndo as despesas por conta da verba 10.6.0/4110/B III do orçamento vigente.
+**Artigo 5º** - A Prefeitura Municipal mandará executar os serviços mencionados no artigo 2º desta lei até 26 de dezembro de 1972, correndo as despesas por conta da verba 10.6.0/4110/B III do orçamento vigente.
 
-**Artigo 6º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 6º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 6 de julho de 1.971
 

@@ -57,7 +57,7 @@ IV – analisar e emitir parecer sobre propostas dos prestadores de serviço, qu
 
 V – analisar e emitir pareceres sobre propostas de legislação e normas, que digam respeito à regulação e o controle dos serviços públicos, sob sua responsabilidade;
 
-VI – acompanhar o desempenho econômico-financeiro da execução dos serviços delegados, procedendo à análise e aprovação das revisões e dos reajustes tarifários, para a manutenção do equilíbrio da prestação dos serviços, bem como avaliar o cronograma físico- financeiro e a qualidade das obras e serviços sob sua fiscalização;
+VI – acompanhar o desempenho econômico-financeiro da execução dos serviços delegados, procedendo à análise e aprovação das revisões e dos reajustes tarifários, para a manutenção do equilíbrio da prestação dos serviços, bem como avaliar o cronograma físico-financeiro e a qualidade das obras e serviços sob sua fiscalização;
 
 VII – atender às reclamações dos usuários e dos cidadãos em geral, notificando e solicitando informações e providências do prestador dos serviços, bem como acompanhando e comunicando as soluções adotadas;
 
@@ -251,9 +251,9 @@ II – realizar, direta ou indiretamente, estudos e análises das propostas de r
 
 III – acompanhar, sistematicamente, a evolução nos custos de investimento e de prestação dos serviços, visando comparar os níveis de eficiência em vários sistemas e prestadores de serviços;
 
-IV – analisar e manifestar-se, conclusivamente, sobre todas e quaisquer solicitações dos concessionários, em matéria tarifária, particularmente nos casos de pedidos de revisão, visando à manutenção do equilíbrio econômico- financeiro dos serviços;
+IV – analisar e manifestar-se, conclusivamente, sobre todas e quaisquer solicitações dos concessionários, em matéria tarifária, particularmente nos casos de pedidos de revisão, visando à manutenção do equilíbrio econômico-financeiro dos serviços;
 
-V – definir procedimentos e realizar, direta ou indiretamente, auditorias econômico- financeiras, nos prestadores dos serviços públicos, visando acompanhar o desempenho e a capacidade econômica e financeira desses prestadores, para manter a prestação futura dos serviços;
+V – definir procedimentos e realizar, direta ou indiretamente, auditorias econômico-financeiras, nos prestadores dos serviços públicos, visando acompanhar o desempenho e a capacidade econômica e financeira desses prestadores, para manter a prestação futura dos serviços;
 
 VI – promover a simulação de mercado competitivo para as atividades reguladas de prestação dos serviços públicos, mediante procedimentos de comparação por parâmetros de desempenho;
 

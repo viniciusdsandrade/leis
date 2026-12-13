@@ -44,17 +44,3 @@ Publicada no DOE do dia 18/12/2024.
 | Código Orçamentário | Especificação | Natureza da Despesa/ Fonte de Recurso | Valor R$ |
 | 12000 02.122.0004.2500 | Defensoria Pública do Estado Defensoria Pública do Estado Gestão de Pessoas 210 - Todo Estado | 319011/500 | 19.233.000,00 19.233.000,00 19.233.000,00 19.233.000,00 |
 | TOTAL GERAL |  |  | 19.233.000,00 |
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-**PALÁCIO REPÚBLICA DOS PALMARES**
-
-Rua Cincinato Pinto s/n – Centro – Maceió/AL – CEP 57020-050
-
-Tel: 0\*\* 82 3315-2004 – FAX : 0\*\* 82 3315-2002
-
-ALA E:01101.0000004794/2024

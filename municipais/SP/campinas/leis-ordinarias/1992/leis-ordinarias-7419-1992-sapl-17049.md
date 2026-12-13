@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17049"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/17049/17049_texto_integral.pdf"
 sha256_fonte: "097865ed786ed2b286be45571bdaedbe49503b7cf8faa94de653e1d3f13155be"
-sha256_texto: "6ef66b633af10e78a67712237b13664ef54cf6b4751550795eaefb3901f9ed60"
+sha256_texto: "1926f7bd52ce120190056b3d748ce1219c878b4435ce94f4da103d9131738f18"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 2º** - Compete ao órgão de Defesa da Cidadania:
 
-I – Coleta de dados sobre violência produzido por rede, de instituições governamentais e não- governamentais que detectam, denunciam, observam e diagnosticam evidências de maus tratos, negligências e abusos;
+I – Coleta de dados sobre violência produzido por rede, de instituições governamentais e não-governamentais que detectam, denunciam, observam e diagnosticam evidências de maus tratos, negligências e abusos;
 
 II - Promoção de debates, seminários, grupos de estudos com objetivos de propor política pública destinada a combater as diversas manifestações de violências;
 

@@ -1865,9 +1865,9 @@ ANEXO VIPROGRAMA DE ATIVIDADES PARA O EXAME DE ADMISSÃO AO CURSO DE FORMAÇÃO 
 |  | 70 Interposição de Recurso quanto à entrega de documentação para a Inspeção de Saúde. | CANDIDATOS | 04/08/2026 a 17/08/2026 | Na data prevista para o início da Inspeção de |
 |  |  |  |  | 1 Saúde do candidato. Caso deseje interpor recurso, |
 |  |  |  |  | 1 deverá fazê-lo diretamente ao Presidente da Comissão Fiscalizadora |
-|  | 71 Inspeção de Saúde - Realização apenas para candidatos que interpuseram Recurso quanto à entrega de documentação para a Inspeção de Saúde. | CANDIDATOS/OSA/COMISSÃO FISCALIZADORA | 04/08/2026 a 17/08/2026 | Até 2 dias úteis, a contar da data subsequen-te prevista para o |
+|  | 71 Inspeção de Saúde - Realização apenas para candidatos que interpuseram Recurso quanto à entrega de documentação para a Inspeção de Saúde. | CANDIDATOS/OSA/COMISSÃO FISCALIZADORA | 04/08/2026 a 17/08/2026 | Até 2 dias úteis, a contar da data subsequente prevista para o |
 |  |  |  |  | 1 início da Inspeção de Saúde do candidato. O candidato |
-|  |  |  |  | 1 deverá comparecer às 16h para a entrega da documenta-ção no local |
+|  |  |  |  | 1 deverá comparecer às 16h para a entrega da documentação no local |
 |  |  |  |  | 1 agendado pelo Presidente do EA na localidade |
 |  | 72 Registro eletrônico dos resultados relativos à INSPSAU no Sistema inserindo-se, nos campos disponibilizados, os pareceres APTO ou NÃO APTO. | OSA | 04/08/2026 a 18/08/2026 | Para o candidato julgado "INCAPAZ PARA MATRÍCULA |
 |  |  |  |  | 1 NO CFS 1/2027", deverá ser informado o CID-10, com a |

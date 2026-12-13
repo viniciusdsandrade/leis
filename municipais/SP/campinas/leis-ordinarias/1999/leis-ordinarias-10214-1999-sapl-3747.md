@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3747"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/3747/3747_texto_integral.pdf"
 sha256_fonte: "1f80d851382069edbfa06aff48ee6c1b0ee510ac5572c99196891cc5adf88620"
-sha256_texto: "0b3b19ecf8678ca01e659d3280692b0c648477f8a6a92ab1061dc4ec8ab82731"
+sha256_texto: "5ffadd010879b43be5498de66df6a4df21b038a3f114e77e2b608e52b46a6d68"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanci ono 
 
 **Artigo 1º** - Fica denominada Rua Ítalo Borgia, a Rua 44 do loteamento Jardim Barcelona, com início na Rua 26 e término na Rua 01.
 
-**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as dis- posições em contrario.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
 
 Paço Municipal 27 de agosto de 1999.
 

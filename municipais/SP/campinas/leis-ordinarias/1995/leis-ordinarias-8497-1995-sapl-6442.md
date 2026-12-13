@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/6442"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6442/6442_texto_integral.pdf"
 sha256_fonte: "a65bec6c62bf9036653dbe12dbdbda320169972fc550f5b7b40994344f303b56"
-sha256_texto: "891624b372dd52bdf0486db5887288c51272102e67a32fca66cc0795b82f52e6"
+sha256_texto: "8b6c4f0d964e2192a3795a00572b3103f1711e4d0a32ac3241bffecfdb50135c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA FRANCISCO GODOY FILHO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Francisco Godoy Filho a Rua 8 do Conjunto Habitacional Vida Nova, com início na Rua Plínio de Moraes e término na Rua 9.
+**Artigo 1º** - Fica denominada Rua Francisco Godoy Filho a Rua 8 do Conjunto Habitacional Vida Nova, com início na Rua Plínio de Moraes e término na Rua 9.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 16 de outubro de 1995
 

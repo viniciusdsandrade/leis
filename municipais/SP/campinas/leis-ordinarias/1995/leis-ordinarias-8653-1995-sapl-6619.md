@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/6619"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6619/6619_texto_integral.pdf"
 sha256_fonte: "8e406def95a60d2dbd8e115311b0c0726722d7ec6a0bd4dc51a21ba2b0c31920"
-sha256_texto: "511c3a850582ebc8059d51980b2c165058062b8f4c564edc5c9ba9b3b70dd288"
+sha256_texto: "52e5da9f85278e972e3810c751714aa225f39f7ee7eb3fd6c1d5e8845fecdacd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “PRAÇA SEBASTIÃO DE SOUZA FIGUEIREDO'' UMA PRAÇA PÚBLICA DO MUNIC
 
 A Câmara Municipal aprovou e eu. Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1o** ­ Fica denominada "PRAÇA SEBASTIÃO DE SOUZA FIGUEIREDO" a Praça 1 do loteamento Parque Alto do Taquaral, contornada pelas: Rua Manoel Pereira Barbosa, Rua Pastor Alzimar José Alves, Avenida Milton Christini e Rua Professora Maria Therezinha Pires Monacci.
+**Artigo 1o** - Fica denominada "PRAÇA SEBASTIÃO DE SOUZA FIGUEIREDO" a Praça 1 do loteamento Parque Alto do Taquaral, contornada pelas: Rua Manoel Pereira Barbosa, Rua Pastor Alzimar José Alves, Avenida Milton Christini e Rua Professora Maria Therezinha Pires Monacci.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 19 de dezembro de 1995
 

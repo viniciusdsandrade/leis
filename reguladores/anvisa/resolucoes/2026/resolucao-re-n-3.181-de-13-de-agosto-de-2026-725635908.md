@@ -208,7 +208,7 @@ BioMarkCell DNA Ladder 100-2000 bp
 
 BIODINA INSTRUMENTOS CIENTIFICOS LTDA / 29.375.441/0001-50
 
-SyringeABG Preset Arterial Blood Gas Sampler, REF: DABS03N
+SyringeABG™ Preset Arterial Blood Gas Sampler, REF: DABS03N
 
 25351.129248/2026-40 / 10301160274
 

@@ -87,7 +87,7 @@ Praça do Centro Cívico s/no- CEP: 69.301-380 -Boa Vista-RR Brasi E-mail.:gabin
 
 Amaz6niü: Património dos Brasileiros"
 
-1 -- 0 enquadramentoda nova referência salarial dos cargos identificadosno capa// deste artigo obedecerá ao tempo de serviço prestado como servidor do quadro efetivo, observando- se os direitos adquiridos quanto às progressões; 11-- o enquadramento de que trata o capta/deste artigo será efetivado mediante ato do titular da Secretaria de Gestão Estratégica e Administração; 111 A participação de 03(três) membros do Sindicato dos Trabalhadores Civis Efetivosdo PoderExecutivodo Estadode Roraima- SINTRAIMA/RR. $2' Homologado o enquadramento,poderá o servidor recorrer do alo administrativo em até 90 (noventa) dias
+1 -- 0 enquadramentoda nova referência salarial dos cargos identificadosno capa// deste artigo obedecerá ao tempo de serviço prestado como servidor do quadro efetivo, observando-se os direitos adquiridos quanto às progressões; 11-- o enquadramento de que trata o capta/deste artigo será efetivado mediante ato do titular da Secretaria de Gestão Estratégica e Administração; 111 A participação de 03(três) membros do Sindicato dos Trabalhadores Civis Efetivosdo PoderExecutivodo Estadode Roraima- SINTRAIMA/RR. $2' Homologado o enquadramento,poderá o servidor recorrer do alo administrativo em até 90 (noventa) dias
 
 SEÇAO lll Da organização dos cargos e da jornada de trabalho
 
@@ -283,7 +283,7 @@ SECÃO V Do adicional de qualificação
 
 l (rETH00y $3a A instituição do Adicional de Qualificação AQ dependerá de disponibilidade de recursos orçamentários, e será efetuada por meio de Decreto do Chefe do Executivo.
 
-**Art. 31.** O Adicional de Qualificação -- AQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós- graduação, /a/o sen.sz/ou .ç/r/c/o sen.sz/,observados os seguintes percentuais e limites:
+**Art. 31.** O Adicional de Qualificação -- AQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação, /a/o sen.sz/ou .ç/r/c/o sen.sz/,observados os seguintes percentuais e limites:
 
 1 5qa (cinco por cento) ao servidor que concluir curso de graduação, na modalidade tecnólogo superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educaçãoe Cultura; R\ ,,(3;P'
 
@@ -745,7 +745,7 @@ t
 
 @
 
-:Amaz6nia: Pütrimànío dos 8r08iteiüos TABELA IV CARGOS EM EXTINÇÃO CLASSE- REFERÊNCIA INICIAL E FINAL GRUPO OCUPACIONAL QUANTITATIVO DE VAGAS CLASSE REF. REF. CARGO G.O. ÚNICA INICIAL FINAL QUANT. (:CUP A l 9 l 9 APL Auxiliar Administrativo l 9 INF 428 145 a l 9 CAM E l 9 A 9 9 APL Auxiliar de Serviços Gerais 9 SBE 1 1.217 986 D l 9 INF E 9 A l 9
+:Amaz6nia: Pütrimànío dos 8r08iteiüos TABELA IV CARGOS EM EXTINÇÃO CLASSE-REFERÊNCIA INICIAL E FINAL GRUPO OCUPACIONAL QUANTITATIVO DE VAGAS CLASSE REF. REF. CARGO G.O. ÚNICA INICIAL FINAL QUANT. (:CUP A l 9 l 9 APL Auxiliar Administrativo l 9 INF 428 145 a l 9 CAM E l 9 A 9 9 APL Auxiliar de Serviços Gerais 9 SBE 1 1.217 986 D l 9 INF E 9 A l 9
 
 Cozinheiro CAM 103 88 D l E l 9 A 9
 
@@ -883,7 +883,7 @@ DO Fine/Fax:(95) 21217930/ 21217932 DennJ'son.Athan- 22/01/201(] 12:39:35
 
 ÀMaz6Rià: P ttímõüió d6$ Bfãsit6riF6s
 
-Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades- fim do órgão de lotação, para as quais sejam necessárias a elaboração c a interpretaçãode desenhos e pinturas, utilizando-se de instrumentos e software próprios, respeitando as normas técnicas e os regulamentos do Serviço
+Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e atividades-fim do órgão de lotação, para as quais sejam necessárias a elaboração c a interpretaçãode desenhos e pinturas, utilizando-se de instrumentos e software próprios, respeitando as normas técnicas e os regulamentos do Serviço
 
 CARGO PROGRAMADOR DE CLASSE /REF A] MICROCOMPUTADOR NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Técnico ou Profissionalizante em Programação ESPECIFICO ATRIBUIÇOES GENERICAS Executarou auxiliara execuçãode tarefasc trabalhosrelacionados com as atividades-meio e as atividades-fimdo órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimentode programas, digitação, identificaçãode falhas nns sistemas, de verificação das condições de operação dos computadores, respeitandoas normas técnicas e os regulamentosdo Serviço
 

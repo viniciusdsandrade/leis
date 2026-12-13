@@ -1553,8 +1553,8 @@ XV - Declaração falsa ou omissão de registro relevante sobre sua vida pregres
 
 XVI - Outras condutas que revelem a falta de idoneidade moral ou social do candidato, ainda que não consideradas ilícitas, desde que incompatíveis com a natureza da função dos cargos.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/06/2019, às 13:40, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/06/2019, às 13:40, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6234436 e o código CRC 24393972.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6234436 e o código CRC 24393972.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.237501/2019-18 SEI nº 6234436

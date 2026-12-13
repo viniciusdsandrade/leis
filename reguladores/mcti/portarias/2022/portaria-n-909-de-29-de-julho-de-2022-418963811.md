@@ -363,7 +363,7 @@ XV - opinar sobre a cessão de uso de imóveis da Agência Espacial Brasileira p
 
 XVI - opinar quanto à criação e a governança das entidades gestoras de parques tecnológicos ou de incubadoras de empresas, apoiadas pela Agência Espacial Brasileira, exigindo a adoção de mecanismos que assegurem a segregação das funções de financiamento e de execução;
 
-XVII - estimular a atração de centros de pesquisa e desenvolvimento de empresas estrangeiras, promovendo sua interação com ICTs e empresas brasileiras e oferecendo- lhes o acesso às agências e aos instrumentos de fomento, visando ao adensamento do processo de inovação no País;
+XVII - estimular a atração de centros de pesquisa e desenvolvimento de empresas estrangeiras, promovendo sua interação com ICTs e empresas brasileiras e oferecendo-lhes o acesso às agências e aos instrumentos de fomento, visando ao adensamento do processo de inovação no País;
 
 XVIII - opinar, exigindo contrapartida financeira ou não financeira, por prazo determinado, nos termos de contrato ou convênio celebrado pela Agência Espacial Brasileira, sobre:
 

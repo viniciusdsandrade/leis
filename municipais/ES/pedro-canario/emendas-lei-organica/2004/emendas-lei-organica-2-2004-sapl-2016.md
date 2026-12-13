@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pedrocanario.es.leg.br/norma/2016"
 fonte_texto: "https://sapl.pedrocanario.es.leg.br/media/sapl/public/normajuridica/2004/2016/emenda_a_lei_organica_02-2004.pdf"
 sha256_fonte: "f9f9897415eaf5b0c1d97da63a1533b0bc1be9ced0020fb07f3effb1f2d3bac2"
-sha256_texto: "0b0f77b49beda0014a794fc98953809bf4901663ad4a56fcd2476ed124248f91"
+sha256_texto: "0278f59ea1d95d48c7ed6dbf4343e624f77a5391d513b1b349240c270df30e57"
 baixado_em: "2026-10-16"
 ---
 
@@ -35,7 +35,7 @@ Art. i9 - Além das atribuições fixadas em Lei Ordinária, compete aos Secret�
 
 II - expedir instruções para execução das leis, decretos e reguiamentos relativos às suas Secretarias;
 
-IIi - apresentar semestralmente ao Prefeito Municipai relatório dos ser-viços reaiiza<ios na respectiva Secretaria;
+IIi - apresentar semestralmente ao Prefeito Municipai relatório dos serviços reaiiza<ios na respectiva Secretaria;
 
 pÇ,â" r)ffi,Est§)flNTfl c.asrg[.,ü BRÂNCo, 9s \* TEI.,: (?7] 376+-22?6 - PEDR{) cÂNÁRIo - ES- cEP; 29970-000
 
@@ -49,7 +49,7 @@ VI - propor anualmente ao Prefeito Municipal o crçamento de sua Secretaria;
 
 vil - ......
 
-**Art. 80** - Os Secretários lúunicipais e Chefe cie Gabinete do Prefeito responderão por crime de responsabilidade da mesma natxeza ou conexos com os atri-buídos ao Prefeito Municipal."
+**Art. 80** - Os Secretários lúunicipais e Chefe cie Gabinete do Prefeito responderão por crime de responsabilidade da mesma natxeza ou conexos com os atribuídos ao Prefeito Municipal."
 
 Art" 2 - Acrescentâ-se ao Título iII do Capítulo II, a seguinte Seção VI cona o seu respectivo artigo:
 

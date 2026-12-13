@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.divinopolisdotocantins.to.leg.br/norma/147"
 fonte_texto: "https://sapl.divinopolisdotocantins.to.leg.br/media/sapl/public/normajuridica/2024/147/lei_organica.pdf"
 sha256_fonte: "0a00885a9cffb7bfc98413cebc88fbffccc70f4a97a52c5c5a07ec7c5f9fe162"
-sha256_texto: "bf34c9b32ec39a7fb7543d30c00884f33d1da18b06a14c94d6308c887dc1fb91"
+sha256_texto: "0275d62b620668b83b3c7cdcd503843106a8c440c1e06171727a3aecefc31377"
 baixado_em: "2026-10-15"
 ---
 
@@ -187,7 +187,7 @@ V – a justiça social;
 
 VI – o pluralismo político.
 
-**§1º** Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo- se aos brasileiros e aos estrangeiros residentes no município todos os direitos e garantias fundamentais esculpidos no art. 5º da Constituição da República Federativa do Brasil.
+**§1º** Todos são iguais perante a lei, sem distinção de qualquer natureza, garantindo-se aos brasileiros e aos estrangeiros residentes no município todos os direitos e garantias fundamentais esculpidos no art. 5º da Constituição da República Federativa do Brasil.
 
 **§2º** Ninguém será discriminado ou prejudicado em razão de nascimento, idade, etnia, raça, cor, sexo, estado civil, trabalho rural ou urbano, religião, convicções políticas ou filosóficas, orientação sexual, deficiência física, imunológica, sensorial ou mental, por ter cumprido pena, nem por qualquer particularidade ou condição, observadas as Constituições Federal e Estadual.
 
@@ -503,7 +503,7 @@ I – estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhe
 
 II – recusar fé aos documentos públicos;
 
-III – subvencionar ou de qualquer modo auxiliar, pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político- partidária ou com fins estranhos à Administração Pública, que identifique a promoção pessoal;
+III – subvencionar ou de qualquer modo auxiliar, pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou com fins estranhos à Administração Pública, que identifique a promoção pessoal;
 
 IV – doar bens imóveis de seu patrimônio ou constituir sobre eles ônus reais, bem como conceder isenções, incentivos, benefícios fiscais ou remissões de dívidas, sem expressa autorização da Câmara Municipal, sob pena de nulidade do ato;
 
@@ -591,7 +591,7 @@ IV – dispor, mediante resolução, sobre sua organização, funcionamento e po
 
 V – suspender, no todo ou em parte, a execução de ato normativo municipal declarado incidentalmente inconstitucional por decisão judicial definitiva, quando a decisão de inconstitucionalidade for limitada ao texto da Constituição do Estado do Tocantins;
 
-VI – conhecer da renúncia do Prefeito, Vice-Prefeito e do Vereador bem como afastá- los definitivamente do exercício do cargo nos casos previstos em lei;
+VI – conhecer da renúncia do Prefeito, Vice-Prefeito e do Vereador bem como afastá-los definitivamente do exercício do cargo nos casos previstos em lei;
 
 VII – conceder licença ao Prefeito e Vice-Prefeito e aos Vereadores para afastamento do cargo;
 
@@ -727,7 +727,7 @@ mediante simples requerimento com explanação de motivos, inclusive verbal, sem
 
 **§5º** Na hipótese de não haver número suficiente para eleição da Mesa (§4º deste artigo), a Presidência da Câmara Municipal de Vereadores será exercida pelo Vereador mais votado, que convocará sessões diárias até que seja eleita a Mesa.
 
-**§6°** O Vereador que não tomar posse na reunião prevista neste artigo deverá fazê- lo no prazo máximo de 15 (quinze) dias, sob pena de perder seu mandato, salvo motivo justo aceito pela maioria absoluta da Câmara Municipal, tudo em conformidade com a legislação eleitoral.
+**§6°** O Vereador que não tomar posse na reunião prevista neste artigo deverá fazê-lo no prazo máximo de 15 (quinze) dias, sob pena de perder seu mandato, salvo motivo justo aceito pela maioria absoluta da Câmara Municipal, tudo em conformidade com a legislação eleitoral.
 
 **Art. 31.** O mandato do Vereador será remunerado, mediante subsídio fixado por resolução de iniciativa exclusiva da Mesa da Câmara Municipal, em cada legislatura para vigorar na subsequente, nos termos definidos nesta Lei Orgânica, observado os limites máximos estabelecidos no artigo 29, VI e VII da Constituição Federal, e o artigo 57, §2° e
 
@@ -1009,7 +1009,7 @@ IX – discutir e dar parecer sobre todas as matérias, na forma do Regimento In
 
 **§1º** Considera-se fato determinado o acontecimento de relevante interesse para a vida pública e a ordem constitucional, legal, econômica e social do município, que estiver devidamente caracterizado no requerimento de constituição da Comissão.
 
-**§2º** Recebido o requerimento, a Presidência fará seu exame de admissibilidade, e estando preenchidos todos os seus requisitos estabelecidos neste artigo mandá-lo-á à publicação, incluindo-o na Ordem do Dia subsequente para que seja aprovado pela maioria absoluta dos membros da Casa, caso não estejam presentes todos os requisitos, devolvê- lo-á aos Autores, cabendo desta decisão recurso ao Plenário, no prazo de 05 (cinco) sessões, ouvida a Comissão de Constituição e Justiça.
+**§2º** Recebido o requerimento, a Presidência fará seu exame de admissibilidade, e estando preenchidos todos os seus requisitos estabelecidos neste artigo mandá-lo-á à publicação, incluindo-o na Ordem do Dia subsequente para que seja aprovado pela maioria absoluta dos membros da Casa, caso não estejam presentes todos os requisitos, devolvê-lo-á aos Autores, cabendo desta decisão recurso ao Plenário, no prazo de 05 (cinco) sessões, ouvida a Comissão de Constituição e Justiça.
 
 **§3º** A Comissão, que poderá atuar também durante o recesso parlamentar, terá o prazo de 120 (cento e vinte) dias, prorrogável por até metade, ou seja, 60 (sessenta) dias, mediante prévia deliberação do Plenário, para conclusão de seus trabalhos.
 
@@ -1421,7 +1421,7 @@ c) ser titular de mais de um cargo ou mandato público eletivo.
 
 **§3º** No ano eleitoral aplica-se as vedações estipuladas na legislação eleitoral ao Poder Executivo Municipal.
 
-**Art. 85.** Será de 04 (quatro) anos o mandato do Prefeito e do Vice-Prefeito,a iniciar- se no dia 1º de janeiro do ano seguinte ao das eleições.
+**Art. 85.** Será de 04 (quatro) anos o mandato do Prefeito e do Vice-Prefeito,a iniciar-se no dia 1º de janeiro do ano seguinte ao das eleições.
 
 **Art. 86.** A reeleição para os cargos de Prefeito e Vice-Prefeito obedecerá às disposições eleitorais concernentes.
 
@@ -1439,7 +1439,7 @@ c) ser titular de mais de um cargo ou mandato público eletivo.
 
 **Parágrafo único.** O Presidente da Câmara Municipal não poderá recusar-se a assumir o cargo de Prefeito Municipal, sob pena de perda do mandato que ocupa na Mesa Diretora da Câmara Municipal.
 
-**Art. 90.** Vagando os cargos de Prefeito e Vice-Prefeito, por cassação da chapa, far- se-ão eleições nos termos da Constituição da República, da Constituição do Estado do Tocantins e demais legislação pertinente.
+**Art. 90.** Vagando os cargos de Prefeito e Vice-Prefeito, por cassação da chapa, far-se-ão eleições nos termos da Constituição da República, da Constituição do Estado do Tocantins e demais legislação pertinente.
 
 **Art. 91.** O Prefeito poderá solicitar licença do cargo à Câmara Municipal para:
 
@@ -1615,7 +1615,7 @@ V – deixar de apresentar à Câmara Municipal, no devido tempo, o projeto de L
 
 VI – descumprir o orçamento aprovado para o exercício financeiro;
 
-VII – praticar, contra expressa disposição de lei, ato de sua competência, ou omitir- se na sua prática;
+VII – praticar, contra expressa disposição de lei, ato de sua competência, ou omitir-se na sua prática;
 
 VIII – omitir ou negligenciar a defesa de bens, rendas, direitos ou interesses do município, sujeitos à Administração municipal;
 
@@ -2805,7 +2805,7 @@ VII – adoção de ação impeditiva da evasão, destruição e descaracteriza�
 
 #### CAPÍTULO VI DO DESPORTO E DO LAZER Página
 
-**Art. 210.** É dever do município fomentar atividades desportivas formais e não- formais, como direito individual, observados:
+**Art. 210.** É dever do município fomentar atividades desportivas formais e não-formais, como direito individual, observados:
 
 I – a autonomia das entidades desportivas dirigentes e associações, quanto à sua organização e funcionamento;
 
@@ -3007,7 +3007,7 @@ VII - promover medidas, judiciais e administrativas, de responsabilização dos 
 
 **Art. 228.** A família, base da sociedade, receberá proteção especial do município.
 
-**Art. 229.** É dever da família, da sociedade e do Poder Público, em todas as suas esferas, assegurar à criança, ao adolescente, ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá- los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
+**Art. 229.** É dever da família, da sociedade e do Poder Público, em todas as suas esferas, assegurar à criança, ao adolescente, ao jovem, com absoluta prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
 
 **Parágrafo único.** O Poder Público promoverá programa de assistência integral à saúde da criança, do adolescente e do jovem, admitida a participação de entidades não governamentais e obedecendo os seguintes preceitos:
 

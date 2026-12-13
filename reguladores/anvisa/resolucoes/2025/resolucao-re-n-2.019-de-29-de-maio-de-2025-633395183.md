@@ -514,7 +514,7 @@ Lâminas Ressecção Óssea Protect Dura
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Vital Signs® Circuito Respiratório com Filtro Limb-O
+Vital Signs® Circuito Respiratório com Filtro Limb-O™
 
 25351.159738/2016-69 / 80102511632
 

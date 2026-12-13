@@ -11,21 +11,23 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 015-23\r\n23.14.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47547"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47547/989_-_r0837-23_-_plce_015-23_-_autoriza_o_executivo_municipal_a_desafeta....docx"
 sha256_fonte: "56a370d46b257846ddbe9f73480d04346f1b95935fe3f1d62fdd665b0feb4203"
-sha256_texto: "dbf2ec7496d566f016c78dfc8168d9b8f1137079cae3ba69bd339a5e959168cc"
+sha256_texto: "5485b41a24f9205be046d6b612bdea40caf020c7996219793d58beb8015dc871"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 989, de 27 de outubro de 2023
 
-LEI COMPLEMENTAR Nº 989, DE 27 DE OUTUBRO DE 2023.
+**LEI COMPLEMENTAR Nº 989, DE 27 DE OUTUBRO DE 2023.**
 
-Autoriza o Executivo Municipal a desafetar e alienar imóvel que especifica e revoga o item 4 do Anexo I da Lei Complementar nº 942, de 25 de maio de 2022.
+**Autoriza o Executivo Municipal a desafetar e alienar imóvel que especifica e revoga o item 4 do Anexo I da Lei Complementar nº 942, de 25 de maio de 2022.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Executivo Municipal, por intermédio da Secretaria Municipal de Administração e Patrimônio (SMAP), autorizado a desafetar e alienar o imóvel de propriedade do Município de Porto Alegre a seguir descrito: “uma área com 4.899,67m², com formato irregular, registrado sob o nº 54.738 do Cartório de Registros de Imóveis da 5ª Zona desta Capital, onde consta um prédio de alvenaria com área construída de 9.911,00 m², localizado na Av. Borges de Medeiros, nº 2.244 com as seguintes medidas e confrontações: a Norte mede 76,78m em cinco segmentos, o primeiro segmento, partindo do vértice 1 de coordenadas 277.917,52 E e 1.674.768,38 N, mede 21,93m na direção oeste-leste; o segundo segmento mede 10,02m na direção norte-sul; o terceiro segmento mede 21,31m na direção oeste-leste; o quarto segmento mede 5,07m na direção sudoeste-nordeste e o quinto segmento mede 18,45 na direção oeste-leste; ambos os segmentos limitam-se com a Rua Edmundo Bitencourt; a Leste mede 73,92m limitando-se com próprio municipal (parte de um todo maior registrado sob o nº 58.820 do Cartório de Registros de Imóveis da 2ª zona desta Capital); a Sul mede 65,27m limitando-se com próprio municipal (parte de um todo maior registrado sob o nº 58.820 do Cartório de Registros de Imóveis da 2ª zona desta Capital); e, a Oeste mede 80,48m limitando-se com a Avenida Borges de Medeiros; Quarteirão: Avenida Borges de Medeiros, Rua Edmundo Bitencourt, Avenida Praia de Belas e Avenida Ipiranga; Bairro: Praia de Belas. Registro: PD 2198.3.12.”.
 
-**Parágrafo único.** O imóvel descrito no caput deste artigo foi avaliado em R$ 48.100.000,00 (quarenta e oito milhões e cem mil reais), conforme Laudo de Avaliação nº 7710.7465.000423229/2023.01.0, emitido em 30 de junho de 2023.
+**Parágrafo único.** O imóvel descrito no *caput* deste artigo foi avaliado em R$ 48.100.000,00 (quarenta e oito milhões e cem mil reais), conforme Laudo de Avaliação nº 7710.7465.000423229/2023.01.0, emitido em 30 de junho de 2023.
 
 **Art. 2º** A receita resultante da alienação do próprio municipal de que trata esta Lei Complementar obedecerá à seguinte destinação:
 
@@ -43,9 +45,13 @@ II – para atender projetos vinculados ao Fundo Municipal para Restauração, R
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de outubro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

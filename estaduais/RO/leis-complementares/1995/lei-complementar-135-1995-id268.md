@@ -79,7 +79,7 @@ ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
 
 LEI COMPLEMENTAR ~ 135, DE 11 DE JULHO DE 1995.
 
-Parte vetada pelo Governador do Estado e mantida ao texto pela Assem- bléia Legíslatíva, do Projeto transformado em Lei Complementar nO135, de 11 de julho de 1995, que "Institul-a Gratificação de Produtividade de Atuação em Estabelecimento de Saúde para os servidores que nomina, e dá outras providências", na parte referente ao Art. 8°:
+Parte vetada pelo Governador do Estado e mantida ao texto pela Assembléia Legíslatíva, do Projeto transformado em Lei Complementar nO135, de 11 de julho de 1995, que "Institul-a Gratificação de Produtividade de Atuação em Estabelecimento de Saúde para os servidores que nomina, e dá outras providências", na parte referente ao Art. 8°:
 
 "
 

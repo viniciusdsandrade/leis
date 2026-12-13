@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/614"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/544/text"
 sha256_fonte: "0e89f92913b3d69e1af157fa4afb4a9667ac59a39c8a9af9dc33ccec5acc56c5"
-sha256_texto: "20a71442e49c5a872314728b374ad08dc373fe32b4a9ea3e665bc876a84856db"
+sha256_texto: "00f734a2a293ae5e7d261e9c757ce807122d954a6bd36390f125d2d8bb425f78"
 capturado_em_fonte: "2026-10-27T19:43:30.318851-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -54,7 +54,7 @@ O imóvel não poderá ser alienado por qualquer título, e nem ter sua finalida
 
 Art. 5º.
 
-Esta Lei entra em vigor na data de sua publicação, revogando- se as disposições em contrário.
+Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 
 Prefeitura de Brasilândia de Minas-MG 04 de dezembro de 2019.

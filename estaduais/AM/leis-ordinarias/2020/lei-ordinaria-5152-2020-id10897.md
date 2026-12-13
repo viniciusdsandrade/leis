@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI N. 5.152, DE 2 DE ABRIL DE 2020.
 
-DISPÕE sobre a concessão de meia- entrada para doadores de sangue do Estado do Amazonas, em eventos culturais, esportivos e de lazer, em locais públicos.
+DISPÕE sobre a concessão de meia-entrada para doadores de sangue do Estado do Amazonas, em eventos culturais, esportivos e de lazer, em locais públicos.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

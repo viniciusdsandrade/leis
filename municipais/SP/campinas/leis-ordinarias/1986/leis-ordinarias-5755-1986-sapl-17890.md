@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17890"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1986/17890/17890_texto_integral.pdf"
 sha256_fonte: "8855c851816c6b4a784828dfbe991a5f7d3c64fc841639a78dc96a3f42d28c5c"
-sha256_texto: "c4dca3f4e732a23b58dffd20340ec8c82c7ac26356f0acf467501bb56b715ec2"
+sha256_texto: "8c1e9329e852343f07ae746a1cff9a1f3e4e7132ceae79623af870688f5892f6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA O PODER EXECUTIVO A FIRMAR CONVÊNIO COM O MINISTÉRIO DO DESENVOLVIMEN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - O Poder Executivo fica autorizado a firmar convênio com o Ministério de Desenvolvimento Urbano e Meio ambiente para execução de obras de infra- estrutura básica, água, esgoto, galerias, dragagem e habitações de baixo custo nas favelas D. Pedro II, Iporã, Novo Parque D. Pedro II, Parque Universitário, Jardim Flamboyant, Cafezinho, Campos Elíseos 25, Conceição – Sousas, Santa Lúcia 68, Tancredo Neves, Nova América, Santa Eudóxia e Jardim Maria Rosa.
+**Artigo 1º** - O Poder Executivo fica autorizado a firmar convênio com o Ministério de Desenvolvimento Urbano e Meio ambiente para execução de obras de infra-estrutura básica, água, esgoto, galerias, dragagem e habitações de baixo custo nas favelas D. Pedro II, Iporã, Novo Parque D. Pedro II, Parque Universitário, Jardim Flamboyant, Cafezinho, Campos Elíseos 25, Conceição – Sousas, Santa Lúcia 68, Tancredo Neves, Nova América, Santa Eudóxia e Jardim Maria Rosa.
 
 **Artigo 2º** - O Ministério de Desenvolvimento Urbano e Meio Ambiente fornecerá recursos financeiros no valor de Cz$ 6.000.000,00 (seis milhões de cruzados), para atender as finalidades previstas no artigo 1º.
 

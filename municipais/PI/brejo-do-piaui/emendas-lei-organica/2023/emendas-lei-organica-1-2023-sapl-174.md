@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.brejodopiaui.pi.leg.br/norma/174"
 fonte_texto: "https://sapl.brejodopiaui.pi.leg.br/media/sapl/public/normajuridica/2023/174/emenda_a_lom_202320230417_09132209.pdf"
 sha256_fonte: "683eee404c8cdd96d124b994784b8f7a476e133d92883c8a123568825c501d3e"
-sha256_texto: "d90951eb60b57bbae55dab6efbe8055cda15bba61cddcdda65230c9db3737464"
+sha256_texto: "39ed96e598081c46c18e9c552f1f7ae957e47d882df946510e77e82abc137d1f"
 baixado_em: "2026-10-15"
 ---
 
@@ -53,5 +53,5 @@ A CAMARA MUNICIPAL DE BREJO DO PIAUI
 
 o montonte previsto no § 1° deste artigo poderá ser reduzido em até a mesma proporção do limitação incidente sobre o conjunto das despesas discricionárias.
 
-**Art. 2°** Esta Emenda entrará em vigor na data de suapublicação, com aplicação a partir da LOA de 2024. Registre-se e publique-se. Câmara Municipal de Brejo do Piauí (PI), em 14 de abril de 2023. ALCEANO DE SOUSA LIMA Presidente da Câmara A demetro de Siles Torras MICHAEL NERI DA CRUZ ADENILTON DA SILVA TORRES Secretário da Mesa Vice- presidente
+**Art. 2°** Esta Emenda entrará em vigor na data de suapublicação, com aplicação a partir da LOA de 2024. Registre-se e publique-se. Câmara Municipal de Brejo do Piauí (PI), em 14 de abril de 2023. ALCEANO DE SOUSA LIMA Presidente da Câmara A demetro de Siles Torras MICHAEL NERI DA CRUZ ADENILTON DA SILVA TORRES Secretário da Mesa Vice-presidente
 

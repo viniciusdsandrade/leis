@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149367
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149367/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149367"
-sha256_texto: "336188c13dfaf4aca7b5cb1f052721b62b19c74f85dfcbf449533d2b42bfe73e"
+sha256_texto: "814ed3942507d0432426163f2110e4572687438bf32d330dda0bc9d8000e883f"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98024, de 3 de fevereiro de 2026
@@ -40,7 +40,7 @@ armazenamento de alimentos. Dispositivos Legais: RGI 1, RGI 6 e RGC 1 da NCM con
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 
@@ -50,7 +50,7 @@ Identificação da mercadoria: 2. A análise das informações prestadas e docum
 
 4. A RGI 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI 2 a 5). 5. A posição 39.23 compreende os “Artigos de transporte ou de embalagem, de plástico; rolhas, tampas, cápsulas e outros dispositivos para fechar recipientes, de plástico.”.
 
-6. As Notas Explicativas do Sistema Harmonizado (Nesh), que constituem elemento subsidiário de caráter fundamental para a correta interpretação do conteúdo da posição, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, trazem os seguintes esclarecimentos acerca dos produtos da posição 39.23: A presente posição abrange os artigos de plástico que sirvam correntemente para embalagem ou transporte de qualquer tipo de produtos. Entre eles, podem citar- se:
+6. As Notas Explicativas do Sistema Harmonizado (Nesh), que constituem elemento subsidiário de caráter fundamental para a correta interpretação do conteúdo da posição, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, trazem os seguintes esclarecimentos acerca dos produtos da posição 39.23: A presente posição abrange os artigos de plástico que sirvam correntemente para embalagem ou transporte de qualquer tipo de produtos. Entre eles, podem citar-se:
 
 a) Os recipientes tais como caixas, caixotes, engradados, sacos (incluindo os de pequeno porte, os cartuchos e sacos de lixo), tambores, garrafões, bidões, garrafas e frascos. A este respeito, incluem-se igualmente nesta posição: 1º) Os copos com características de recipientes utilizados para embalagem ou transporte de certos produtos alimentícios, mesmo que sejam suscetíveis de serem utilizados acessoriamente para serviço de mesa ou de toucador; 2º) Os esboços de garrafas de plástico, que são produtos intermediários de forma tubular, fechados numa extremidade e com a outra aberta e munida de uma rosca sobre a qual irá adaptar-se uma tampa roscada, devendo a parte abaixo da rosca ser transformada, posteriormente, para se obter a dimensão e forma desejadas.
 

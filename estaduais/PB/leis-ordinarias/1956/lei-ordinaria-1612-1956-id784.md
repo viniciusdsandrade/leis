@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.612, DE 29 
 
 O Presidente da Assembléia faz saber que o Poder Ia - gislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Governo do Estado autorizado a conca der uma pensão mensal de 0$ 1.500,00 (hum mil e quinhentos cruzei - ros) a D. Maria das Dôres da Nóbrega, viúva do ex-Prefeito de San- ta Luzia e Agente Fiscal do Fstado, Buclides da Nóbrega, que lhe será paga enquanto durar o se: estado de viuvez.
+**Art. 18** - Fica o Governo do Estado autorizado a conca der uma pensão mensal de 0$ 1.500,00 (hum mil e quinhentos cruzei - ros) a D. Maria das Dôres da Nóbrega, viúva do ex-Prefeito de Santa Luzia e Agente Fiscal do Fstado, Buclides da Nóbrega, que lhe será paga enquanto durar o se: estado de viuvez.
 
 **Art. 28** - É o Chefe do Exec tivo autorizado a abrir , ainda, no corrente exercicio, o crédito especial até a importância de ($ 4.500,00 (quatro m11 e quinhentos cruzeiros) para o pagamento do benefício, nos últimos mêses do ano em curso.
 

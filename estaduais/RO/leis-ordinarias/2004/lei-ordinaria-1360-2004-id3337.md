@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1360, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 50.000,00 e criar elemento de despesa em favor da Secretaria de Esta- do da Segurança, Defesa e Cidadania - SESDEC
+LEI N° 1360, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 50.000,00 e criar elemento de despesa em favor da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -37,6 +37,6 @@ ANEXO II REDUZ NATUREZA CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA T Secretaria 
 
 CRÉDITO SUPLEMENTAR SUPLEMENTA
 
-ANEXO I NATUREZA CÓDIGO ESPECIFICAÇÃO VALOR N DA DESPESA T Secretaria de Estado da Segurança, Defe- sa e Cidadania - SESDEC. 1501.061811242.1271 Construção, reforma e reaparelhamento do Sistema Penitenciário. 50.000,0ął 4490.6100
+ANEXO I NATUREZA CÓDIGO ESPECIFICAÇÃO VALOR N DA DESPESA T Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC. 1501.061811242.1271 Construção, reforma e reaparelhamento do Sistema Penitenciário. 50.000,0ął 4490.6100
 
 50.000,00 TOTAL

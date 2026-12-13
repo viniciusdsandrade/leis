@@ -15,15 +15,15 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA LEIN° 1127, DE 26 DE NOVEMBRO DE 2002 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- jeto de Lei que "Dispõe sobre a obrigatoriedade do oferecimento, pelo Estado, de cadeiras de rodas e apa- relhos auditivos ao grupo que especifica". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA LEIN° 1127, DE 26 DE NOVEMBRO DE 2002 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Dispõe sobre a obrigatoriedade do oferecimento, pelo Estado, de cadeiras de rodas e aparelhos auditivos ao grupo que especifica". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** O Estado oferecerá cadeiras de rodas e aparelhos auditivos, gratuitamente, aos portadores de deficiência física ou auditiva que sejam reconhecidamente pobres, na forma do disposto nesta Lei.
 
 **Parágrafo único.** Será considerado pobre, para os efeitos desta Lei, aquele cuja família tenha renda mensal não superior a dois salários mínimos.
 
-**Art. 2°** O estado de pobreza será comprovado por declaração do próprio interessado ou de autori- dade judicial, policial ou do Ministério Público do local onde mantenha residência.
+**Art. 2°** O estado de pobreza será comprovado por declaração do próprio interessado ou de autoridade judicial, policial ou do Ministério Público do local onde mantenha residência.
 
-**Parágrafo único.** Sendo prestado pelo próprio interessado, a declaração deverá mencionar, expres- samente, responsabilidade deste acerca de sua veracidade, sob as penas da Lei.
+**Parágrafo único.** Sendo prestado pelo próprio interessado, a declaração deverá mencionar, expressamente, responsabilidade deste acerca de sua veracidade, sob as penas da Lei.
 
 **Art. 3°** A necessidade do uso do equipamento ou do aparelho pelo portador de deficiência fisica ou auditiva será comprovada por parecer técnico emitido por profissional da área respectiva, lotado em nas Secretarias Municipal ou Estadual de Saúde.
 

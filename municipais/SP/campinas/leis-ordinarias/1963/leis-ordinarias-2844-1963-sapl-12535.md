@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 41/63 PROCESSO 1688
 fonte: "https://sapl.campinas.sp.leg.br/norma/12535"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12535/12535_texto_integral.pdf"
 sha256_fonte: "89b7c1c6c99d48ae92325964b2131b9fff6b128fffcc883167f9378e1878bcb5"
-sha256_texto: "11a92e9f1619059b05eb3318d231d7df8ab24b65a7b3d955d758b4053f7b3125"
+sha256_texto: "693faccad124757d53d137e62a30dda35fcec7150c674706a2d35cfbe8ea84f5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE DR. QUINTINO DE PAULA MAUDONNET A UMA VIA PUBLICA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominado Dr. Quintino de Paula Maudonnet a Rua 26 do Parque Taquaral, que tem início na Rua Fernão Lopes e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominado Dr. Quintino de Paula Maudonnet a Rua 26 do Parque Taquaral, que tem início na Rua Fernão Lopes e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario.
 
 Paço Municipal de Campinas, aos 16 de maio de 1.963.
 

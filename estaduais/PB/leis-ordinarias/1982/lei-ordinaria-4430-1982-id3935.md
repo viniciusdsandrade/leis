@@ -33,7 +33,7 @@ ESTADO DA PARAIBA
 
 LEI N° 4.430, de 14 de setembro de 1982.
 
-**Art. 4º** - A doação de que trata esta Lei obede cera rigorosamente ao cadastro realizado pela Secretaria de Es- tado do Planejamento e Coordenação Geral, através da sua Coorde nadoria de Desenvolvimento Local - CONEL.
+**Art. 4º** - A doação de que trata esta Lei obede cera rigorosamente ao cadastro realizado pela Secretaria de Estado do Planejamento e Coordenação Geral, através da sua Coorde nadoria de Desenvolvimento Local - CONEL.
 
 **Art. 5º** - A Procuradoria Geral do Fstado, a Secretaria de Estado do Planejamento e Coordenação Geral e a Companhia de Industrialização do Estado da Paraíba - CINEP, em ação conjunta, tomarão as medidas necessárias à execução desta Lei.
 

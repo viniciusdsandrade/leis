@@ -21,7 +21,7 @@ LEI N1.518, de 5 de setembro Abre credito especial de G. 6.000,0Q pela Secretari
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 10** - Fica aberto pela Secretaria de Saú- de e Assistência Social, o crédito especial de @$ 36.000,00, para pagamento da subvenção concedida ao Pôsto de Puericul tura da cidade de Conceição, pela Lei n° 1.429, de 1ª de Janeiro de 1956.
+**Art. 10** - Fica aberto pela Secretaria de Saúde e Assistência Social, o crédito especial de @$ 36.000,00, para pagamento da subvenção concedida ao Pôsto de Puericul tura da cidade de Conceição, pela Lei n° 1.429, de 1ª de Janeiro de 1956.
 
 **Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de setembro de 1956, 680 da Proclamação da República. Havigai
 

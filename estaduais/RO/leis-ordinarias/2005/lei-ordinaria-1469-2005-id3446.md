@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1469, DE 3 DE MAIO DE 2005. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 2.777.000,00 e criar elemento de despesa em favor do Tribunal de Justiça do Estado de Rondônia e do Fundo de Aper- feiçoamento dos Serviços Judiciários - FUJU.
+LEI N° 1469, DE 3 DE MAIO DE 2005. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 2.777.000,00 e criar elemento de despesa em favor do Tribunal de Justiça do Estado de Rondônia e do Fundo de Aperfeiçoamento dos Serviços Judiciários - FUJU.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias e de Superávit Financeiro de 2004, indicadas no Anexo 1 desta Lei e nos montantes especificados.
 
-**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente de Superá- vit Financeiro de 2004.
+**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente de Superávit Financeiro de 2004.
 
 **Art. 3°.** °. Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 3 de maio de 2005, 117° da República. IVO NARCISO CASSOL Governador
 
@@ -37,7 +37,7 @@ ANEXO IÙ CRÉDITO SUPLEMENTAR ESPECIFICAÇÃO CÓDIGO DA N DESPESA T Tribunal d
 
 00000201 TVIOL
 
-ANEXO I CRÉDITO SUPLEMENTAR NATUREZA F CÓDIGO ESPECIFICAÇÃO N VALOR DA DESPESA T Fundo de Aperfeiçoamento dos Serviços Ju- diciários 3390.3900łł Aperfeiçoamento dos serviços judiciários 190.000,00 0311.021221028.1182źŚź
+ANEXO I CRÉDITO SUPLEMENTAR NATUREZA F CÓDIGO ESPECIFICAÇÃO N VALOR DA DESPESA T Fundo de Aperfeiçoamento dos Serviços Judiciários 3390.3900łł Aperfeiçoamento dos serviços judiciários 190.000,00 0311.021221028.1182źŚź
 
 2.577.000,00 4490.5200
 

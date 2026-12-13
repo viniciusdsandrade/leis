@@ -137,19 +137,19 @@ Uso compartilhado de dados: comunicação, difusão, transferência internaciona
 
 Cabe aos servidores e demais curadores de dados pessoais aos quais a política se aplica, enumerados anteriormente, conhecer, aderir, cumprir e fazer cumprir a Política de Privacidade do Ministério das Comunicações, conforme as diretrizes gerais a seguir:
 
- Conhecer, aderir, cumprir e fazer cumprir o Programa de Governança em Privacidade do Ministério das Comunicações;
+• Conhecer, aderir, cumprir e fazer cumprir o Programa de Governança em Privacidade do Ministério das Comunicações;
 
- Compreender os riscos relacionados ao tratamento de dados pessoais e sua relação com os benefícios ao titular de dados e à sociedade resultantes dos serviços prestados. Adotar os processos de gestão de risco determinados pelo Ministério das Comunicações em sua Política de Gestão de Riscos e Controle Interno - RESOLUÇÃO CTIR Nº 1/2021/SEI-MCTIC;
+• Compreender os riscos relacionados ao tratamento de dados pessoais e sua relação com os benefícios ao titular de dados e à sociedade resultantes dos serviços prestados. Adotar os processos de gestão de risco determinados pelo Ministério das Comunicações em sua Política de Gestão de Riscos e Controle Interno - RESOLUÇÃO CTIR Nº 1/2021/SEI-MCTIC;
 
- Conhecer e seguir diretrizes gerais da PoSIC, tanto para ambientes informatizados quanto para meios convencionais de tratamento, processamento, armazenamento e comunicação da informação. Compreender e colocar em prática as orientações de gestão de ativos, uso de correio eletrônico, acesso à internet, redes sociais, computação em nuvem e controles de acesso. Adotar e adequar atividades aos processos de gestão da continuidade, auditoria e conformidade dispostos na PoSIC;
+• Conhecer e seguir diretrizes gerais da PoSIC, tanto para ambientes informatizados quanto para meios convencionais de tratamento, processamento, armazenamento e comunicação da informação. Compreender e colocar em prática as orientações de gestão de ativos, uso de correio eletrônico, acesso à internet, redes sociais, computação em nuvem e controles de acesso. Adotar e adequar atividades aos processos de gestão da continuidade, auditoria e conformidade dispostos na PoSIC;
 
- Compreender e implementar os processos de proteção da informação, mecanismos de segurança e recursos disponíveis;
+• Compreender e implementar os processos de proteção da informação, mecanismos de segurança e recursos disponíveis;
 
- Adotar processos de tratamento de incidentes dispostos no Plano de Resposta a Incidentes do PGP-MCom e na PoSIC;
+• Adotar processos de tratamento de incidentes dispostos no Plano de Resposta a Incidentes do PGP-MCom e na PoSIC;
 
- Apoiar processos de auditoria, fornecendo informação completa e adequada; e
+• Apoiar processos de auditoria, fornecendo informação completa e adequada; e
 
- Planejar processos conforme os princípios de Privacidade by Design: identificar necessidade de tratamento de dados pessoais e planejar todo o ciclo de vida dos dados priorizando a proteção dos direitos do titular, sobretudo no tratamento de dados pessoais sensíveis, dados pessoais de crianças e adolescentes e na transferência internacional de dados.
+• Planejar processos conforme os princípios de Privacidade by Design: identificar necessidade de tratamento de dados pessoais e planejar todo o ciclo de vida dos dados priorizando a proteção dos direitos do titular, sobretudo no tratamento de dados pessoais sensíveis, dados pessoais de crianças e adolescentes e na transferência internacional de dados.
 
 7\. DIRETRIZES ESPECÍFICAS
 
@@ -157,7 +157,7 @@ Cabe aos servidores e demais curadores de dados pessoais aos quais a política s
 
 Cabe a todos os agentes de tratamento e curadores de dados pessoais:
 
- Certificar-se da obtenção de consentimento livre, manifesto e inequívoco do titular para o tratamento dos dados; ou, em caso de hipótese de dispensa de consentimento, identificar a base legal que permite o tratamento de dados pessoais conforme lei específica.
+• Certificar-se da obtenção de consentimento livre, manifesto e inequívoco do titular para o tratamento dos dados; ou, em caso de hipótese de dispensa de consentimento, identificar a base legal que permite o tratamento de dados pessoais conforme lei específica.
 
 Cabe ressaltar que o tratamento de dados no Ministério das Comunicações se dá em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD), utilizando como bases legais, na maioria de seus processos:
 
@@ -171,25 +171,25 @@ III - pela administração pública, para o tratamento e uso compartilhado de da
 
 Quaisquer outros casos deverão ser analisados de forma cautelosa e criteriosa, de modo a identificar a base legal que legitima o tratamento de dados pessoais. Ainda:
 
- Os aplicativos, websites e sistemas do Ministério das Comunicações deverão obter concordância do titular para o tratamento de dados pessoais por meio da aceitação dos Termos de Uso e Aviso de Privacidade, que deverão ser mantidos atualizados à luz da legislação específica;
+• Os aplicativos, websites e sistemas do Ministério das Comunicações deverão obter concordância do titular para o tratamento de dados pessoais por meio da aceitação dos Termos de Uso e Aviso de Privacidade, que deverão ser mantidos atualizados à luz da legislação específica;
 
- Nestes Termos de Uso, os titulares deverão ser informados de forma clara e precisa sobre os dados que serão coletados, a finalidade do tratamento, a natureza obrigatória ou facultativa do fornecimento e as consequências da negativa em fornecê-los;
+• Nestes Termos de Uso, os titulares deverão ser informados de forma clara e precisa sobre os dados que serão coletados, a finalidade do tratamento, a natureza obrigatória ou facultativa do fornecimento e as consequências da negativa em fornecê-los;
 
- O Aviso de Privacidade consiste em um extrato desta Política de Privacidade e Proteção de Dados Pessoais e está em anexo;
+• O Aviso de Privacidade consiste em um extrato desta Política de Privacidade e Proteção de Dados Pessoais e está em anexo;
 
- Assegurar que estejam garantidos os direitos do titular, sobretudo no que tange a confirmação da existência e finalidade do tratamento, o acesso, correção, compartilhamentos, portabilidade, automatização de decisões, anonimização, eliminação; possibilidade e impactos da revogação do consentimento, além da própria revogação;
+• Assegurar que estejam garantidos os direitos do titular, sobretudo no que tange a confirmação da existência e finalidade do tratamento, o acesso, correção, compartilhamentos, portabilidade, automatização de decisões, anonimização, eliminação; possibilidade e impactos da revogação do consentimento, além da própria revogação;
 
- Aderir às determinações de propriedade da informação, cessão e obtenção de direitos, conforme a PoSIC, a LGPD e demais regulamentações em vigor;
+• Aderir às determinações de propriedade da informação, cessão e obtenção de direitos, conforme a PoSIC, a LGPD e demais regulamentações em vigor;
 
- Responsabilizar-se por toda informação criada, manuseada, armazenada, transportada, descartada ou custodiada pelo MCom. Neste sentido, ela deve ser classificada e protegida adequadamente quanto aos aspectos de confidencialidade, integridade, autenticidade e disponibilidade, de forma explícita ou implícita conforme o Decreto nº 7.845, de 14 de novembro de 2012, a Lei nº 13.709, de 14 de agosto de 2018 e a Política de Segurança da Informação e Comunicação - PoSIC; e
+• Responsabilizar-se por toda informação criada, manuseada, armazenada, transportada, descartada ou custodiada pelo MCom. Neste sentido, ela deve ser classificada e protegida adequadamente quanto aos aspectos de confidencialidade, integridade, autenticidade e disponibilidade, de forma explícita ou implícita conforme o Decreto nº 7.845, de 14 de novembro de 2012, a Lei nº 13.709, de 14 de agosto de 2018 e a Política de Segurança da Informação e Comunicação - PoSIC; e
 
- Resguardar o sigilo das informações pessoais acessadas, sob pena de responsabilização, sem as revelar ou divulgar mesmo após o desligamento de suas funções.
+• Resguardar o sigilo das informações pessoais acessadas, sob pena de responsabilização, sem as revelar ou divulgar mesmo após o desligamento de suas funções.
 
 7.2. Tratamento de Dados Pessoais.
 
 No tratamento de dados pessoais, cabem aos curadores de dados pessoais:
 
- Compreender o ciclo de vida dos dados pessoais a serem tratados.
+• Compreender o ciclo de vida dos dados pessoais a serem tratados.
 
 Coleta: refere-se à coleta, produção e recepção de dados pessoais, independentemente do método utilizado.
 
@@ -201,15 +201,15 @@ Compartilhamento: qualquer operação de transmissão, distribuição, comunica�
 
 Eliminação: operação que visa excluir um dado ou conjunto de dados pessoais.
 
- Planejar todo o ciclo de vida dos dados priorizando a segurança da informação, a privacidade e a proteção dos direitos do titular, conforme princípios da privacidade by design e privacidade by default de ponta-a-ponta do processo.
+• Planejar todo o ciclo de vida dos dados priorizando a segurança da informação, a privacidade e a proteção dos direitos do titular, conforme princípios da privacidade by design e privacidade by default de ponta-a-ponta do processo.
 
- Comunicar novos e atuais processos de tratamento de dados pessoais à área regimentalmente responsável pela gestão de dados pessoais (atualmente determinada à Coordenação de Gestão Estratégica de Dados - COGED), para inclusão e atualização do inventário de dados pessoais. A comunicação deverá ser feita pelo preenchimento de formulário a ser disponibilizado.
+• Comunicar novos e atuais processos de tratamento de dados pessoais à área regimentalmente responsável pela gestão de dados pessoais (atualmente determinada à Coordenação de Gestão Estratégica de Dados - COGED), para inclusão e atualização do inventário de dados pessoais. A comunicação deverá ser feita pelo preenchimento de formulário a ser disponibilizado.
 
- Limitar os processos, serviços, acesso de pessoas e compartilhamentos ao mínimo necessário para a finalidade dos tratamentos.
+• Limitar os processos, serviços, acesso de pessoas e compartilhamentos ao mínimo necessário para a finalidade dos tratamentos.
 
- Executar apenas os tratamentos relacionados à finalidade declarada.
+• Executar apenas os tratamentos relacionados à finalidade declarada.
 
- Registrar os compartilhamentos de dados pessoais, justificando a finalidade e necessidade de compartilhamento e assegurando a limitação do acesso ao mínimo necessário. Os compartilhamentos deverão ser registrados nos formulários disponíveis no sistema SEI:
+• Registrar os compartilhamentos de dados pessoais, justificando a finalidade e necessidade de compartilhamento e assegurando a limitação do acesso ao mínimo necessário. Os compartilhamentos deverão ser registrados nos formulários disponíveis no sistema SEI:
 
 Formulário: Compartilhamento Interno LGPD.
 
@@ -217,17 +217,17 @@ Formulário: Compartilhamento Externo LGPD.
 
 Cabe ressaltar que o compartilhamento de dados pessoais configura um tratamento, e deverá ser também registrado e/ou atualizado no inventário de dados pessoais pelo formulário do Mapeamento de Dados Pessoais.
 
- Respaldar todo e qualquer compartilhamento internacional de dados pessoais conforme hipóteses legais permitidas pela LGPD.
+• Respaldar todo e qualquer compartilhamento internacional de dados pessoais conforme hipóteses legais permitidas pela LGPD.
 
- Atualizar contratos, acordos, convênios e congêneres relacionados ao tratamento de dados pessoais, inclusive em caso de necessidade de acordo de processamento de dados pessoais, de modo a adequá-los à lei específica.
+• Atualizar contratos, acordos, convênios e congêneres relacionados ao tratamento de dados pessoais, inclusive em caso de necessidade de acordo de processamento de dados pessoais, de modo a adequá-los à lei específica.
 
- Respeitar mecanismos de proteção contra uso indevido, tentativas de acesso não autorizado, fraudes, sabotagens, danos e roubo de dados, assim como fazê-los cumprir por aqueles que se relacionam com o Ministério das Comunicações ou em seu nome.
+• Respeitar mecanismos de proteção contra uso indevido, tentativas de acesso não autorizado, fraudes, sabotagens, danos e roubo de dados, assim como fazê-los cumprir por aqueles que se relacionam com o Ministério das Comunicações ou em seu nome.
 
- Compreender a necessidade de restrição de processos eletrônicos quando forem tratados dados pessoais, priorizando as técnicas e tecnologias disponíveis para anonimização ou pseudoanonimização, de modo a proteger os dados pessoais e ao mesmo tempo assegurar os princípios de transparência e a observância da Lei de Acesso à Informação. Para tal, deverão ser observadas as medidas de proteção dispostas na PoSIC e a Orientação Conjunta nº 1/2021/ME/CGU, que orienta sobre a transparência no processo administrativo eletrônico e discorre sobre o equilíbrio entre a Lei de Acesso à Informação - LAI nº 12.527, de 18 de novembro de 2011 e a LGPD.
+• Compreender a necessidade de restrição de processos eletrônicos quando forem tratados dados pessoais, priorizando as técnicas e tecnologias disponíveis para anonimização ou pseudoanonimização, de modo a proteger os dados pessoais e ao mesmo tempo assegurar os princípios de transparência e a observância da Lei de Acesso à Informação. Para tal, deverão ser observadas as medidas de proteção dispostas na PoSIC e a Orientação Conjunta nº 1/2021/ME/CGU, que orienta sobre a transparência no processo administrativo eletrônico e discorre sobre o equilíbrio entre a Lei de Acesso à Informação - LAI nº 12.527, de 18 de novembro de 2011 e a LGPD.
 
- Observar, concomitantemente, as disposições constantes da Lei nº 9.507, de 12 de novembro de 1997 (Lei do Habeas Data), da Lei nº 9.784, de 29 de janeiro de 1999 (Lei Geral do Processo Administrativo), e da Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação).
+• Observar, concomitantemente, as disposições constantes da Lei nº 9.507, de 12 de novembro de 1997 (Lei do Habeas Data), da Lei nº 9.784, de 29 de janeiro de 1999 (Lei Geral do Processo Administrativo), e da Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação).
 
- Observar as hipóteses de destinação final dos dados pessoais a seguir.
+• Observar as hipóteses de destinação final dos dados pessoais a seguir.
 
 A destinação final inclui qualquer operação que envolva ações referentes ao ato de decidir quais documentos devem ser eliminados (mediante autorização, conforme legislação vigente), bem como quais documentos devem ser mantidos por razões administrativas, legais ou fiscais. Para tal, envolve as atividades de análise, seleção e fixação de prazos de guarda dos documentos.
 
@@ -241,21 +241,21 @@ b. Quando o titular dos dados solicitar exclusão cabível.
 
 Quando do descarte de informações institucionais, deverão ser observadas as políticas, as normas, os procedimentos internos, a classificação que a informação possui, bem como a temporalidade prevista na legislação.
 
- Observar as determinações e orientações da Comissão Permanente de Avaliação de Documentos Sigilosos - CPADS quanto aos procedimentos de descarte e eliminação de dados sigilosos, classificados, reclassificados e desclassificados conforme determinação da Portaria MCom nº 8.490, de 24 de fevereiro de 2023 e regulamentos da Portaria nº 462, de 12 de novembro de 2012.
+• Observar as determinações e orientações da Comissão Permanente de Avaliação de Documentos Sigilosos - CPADS quanto aos procedimentos de descarte e eliminação de dados sigilosos, classificados, reclassificados e desclassificados conforme determinação da Portaria MCom nº 8.490, de 24 de fevereiro de 2023 e regulamentos da Portaria nº 462, de 12 de novembro de 2012.
 
 7.3. Segurança da Informação.
 
 É de responsabilidade do agente público do Ministério das Comunicações:
 
- Garantir segurança dos ativos de informação sob sua responsabilidade (senha, login, usuário de rede, crachá, carimbo, assinatura digital, token, entre outros);
+• Garantir segurança dos ativos de informação sob sua responsabilidade (senha, login, usuário de rede, crachá, carimbo, assinatura digital, token, entre outros);
 
- Utilizar dos ativos de segurança dentro do propósito adequado;
+• Utilizar dos ativos de segurança dentro do propósito adequado;
 
- Adotar medidas e seguir determinações para garantir segurança física do ambiente, inclusive em relação aos controles de acesso e identificação;
+• Adotar medidas e seguir determinações para garantir segurança física do ambiente, inclusive em relação aos controles de acesso e identificação;
 
- Seguir as determinações para o adequado tratamento da informação dispostas na PoSIC, além das diretrizes específicas voltadas ao tratamento de dados pessoais supracitadas; e
+• Seguir as determinações para o adequado tratamento da informação dispostas na PoSIC, além das diretrizes específicas voltadas ao tratamento de dados pessoais supracitadas; e
 
- Conhecer e aderir às normas de classificação e reclassificação do Ministério das Comunicações, de acordo com determinações da PoSIC, da Comissão Permanente de Avaliação de Documentos - CPAD e da Comissão Permanente de Avaliação de Documentos Sigilosos - CPADS (Portaria nº 8.490, de 24 de fevereiro de 2023).
+• Conhecer e aderir às normas de classificação e reclassificação do Ministério das Comunicações, de acordo com determinações da PoSIC, da Comissão Permanente de Avaliação de Documentos - CPAD e da Comissão Permanente de Avaliação de Documentos Sigilosos - CPADS (Portaria nº 8.490, de 24 de fevereiro de 2023).
 
 A informação classificada conforme a legislação vigente que for produzida, armazenada e transportada em meios eletrônicos deverá utilizar criptografia compatível com o grau de sigilo, em especial as informações de autenticação dos usuários das aplicações e os dados pessoais.
 
@@ -263,27 +263,27 @@ A informação classificada conforme a legislação vigente que for produzida, a
 
 É de responsabilidade do agente público do Ministério das Comunicações:
 
- Notificar, imediatamente, incidentes que afetem a segurança dos dados pessoais, casos de violação de direitos do titular, infrações da LGPD ou o descumprimento da PoSIC, ao Encarregado pela Proteção de Dados Pessoais e à Equipe de Tratamento de Incidentes de Rede (ETIR), para que as providências necessárias sejam adotadas a fim de sanar as causas. Após a referida notificação, todos procedimentos, atribuições e diretrizes referentes ao Tratamento de Incidentes Cibernéticos seguirão a Norma Específica - Portaria MCom nº 3.857, de 14 de outubro de 2021;
+• Notificar, imediatamente, incidentes que afetem a segurança dos dados pessoais, casos de violação de direitos do titular, infrações da LGPD ou o descumprimento da PoSIC, ao Encarregado pela Proteção de Dados Pessoais e à Equipe de Tratamento de Incidentes de Rede (ETIR), para que as providências necessárias sejam adotadas a fim de sanar as causas. Após a referida notificação, todos procedimentos, atribuições e diretrizes referentes ao Tratamento de Incidentes Cibernéticos seguirão a Norma Específica - Portaria MCom nº 3.857, de 14 de outubro de 2021;
 
- Conhecer, compreender e seguir as orientações da Norma Complementar para Tratamento de Incidentes Cibernéticos (Plano de Resposta a Incidentes) do Ministério das Comunicações, de modo a garantir o sigilo de informações sensíveis quanto à violação, as funções e responsabilidades organizacionais, o escalonamento de possíveis problemas e relato de atividades suspeitas, as classificações de gravidade de incidentes e as orientações para comunicações externas;
+• Conhecer, compreender e seguir as orientações da Norma Complementar para Tratamento de Incidentes Cibernéticos (Plano de Resposta a Incidentes) do Ministério das Comunicações, de modo a garantir o sigilo de informações sensíveis quanto à violação, as funções e responsabilidades organizacionais, o escalonamento de possíveis problemas e relato de atividades suspeitas, as classificações de gravidade de incidentes e as orientações para comunicações externas;
 
- Conhecer e seguir o plano de resposta a incidentes em rede determinado pela PoSIC;
+• Conhecer e seguir o plano de resposta a incidentes em rede determinado pela PoSIC;
 
- Seguir as orientações e processos determinados para a gestão de riscos do Ministério das Comunicações; e
+• Seguir as orientações e processos determinados para a gestão de riscos do Ministério das Comunicações; e
 
- Entender a necessidade de elaboração de Relatório de Impacto à Proteção de Dados (RIPD), conforme checklist constante do Mapeamento de Dados Pessoais. Caso necessário, o RIPD deverá ser preenchido pelo formulário a ser disponibilizado.
+• Entender a necessidade de elaboração de Relatório de Impacto à Proteção de Dados (RIPD), conforme checklist constante do Mapeamento de Dados Pessoais. Caso necessário, o RIPD deverá ser preenchido pelo formulário a ser disponibilizado.
 
 7.5. Regime de Sanções.
 
- Sanções externas: conhecer e compreender o Regulamento de Dosimetria e Aplicação de Sanções Administrativas da Autoridade Nacional de Proteção de Dados, que regulamenta os arts. 52 e 53 da LGPD, estabelece parâmetros e critérios para aplicação de sanções administrativas pela ANPD, bem como as formas e dosimetrias para o cálculo do valor-base das sanções de multa; e
+• Sanções externas: conhecer e compreender o Regulamento de Dosimetria e Aplicação de Sanções Administrativas da Autoridade Nacional de Proteção de Dados, que regulamenta os arts. 52 e 53 da LGPD, estabelece parâmetros e critérios para aplicação de sanções administrativas pela ANPD, bem como as formas e dosimetrias para o cálculo do valor-base das sanções de multa; e
 
- Sanções internas: por ocasião de violação da LGPD e descumprimento desta política de privacidade, caberá ao Ministério das Comunicações avaliar e estabelecer o regime de sanções disciplinares conforme legislação específica.
+• Sanções internas: por ocasião de violação da LGPD e descumprimento desta política de privacidade, caberá ao Ministério das Comunicações avaliar e estabelecer o regime de sanções disciplinares conforme legislação específica.
 
 7.6. Apoio ao Programa de Governança da Privacidade - PGP-MCom.
 
- Conhecer e compreender as etapas do Programa de Governança da Privacidade - PGP-MCom, suas etapas e atividades: treinamento e conscientização; composição do Comitê de Proteção de Dados Pessoais e da Equipe de Proteção de Dados Pessoais; definição da Estratégia de Proteção de Dados Pessoais, avaliação da Realidade Organizacional, elaboração dos Documentos de Privacidade; implementação do Programa de Governança em Privacidade; monitoramento do Programa de Governança em Privacidade; e
+• Conhecer e compreender as etapas do Programa de Governança da Privacidade - PGP-MCom, suas etapas e atividades: treinamento e conscientização; composição do Comitê de Proteção de Dados Pessoais e da Equipe de Proteção de Dados Pessoais; definição da Estratégia de Proteção de Dados Pessoais, avaliação da Realidade Organizacional, elaboração dos Documentos de Privacidade; implementação do Programa de Governança em Privacidade; monitoramento do Programa de Governança em Privacidade; e
 
- Apoiar o Encarregado(a), os comitês, equipes e quaisquer eventuais servidores designados na implementação do PGP-MCom na instituição, sua estrutura de governança e mecanismos de supervisão internos e externos.
+• Apoiar o Encarregado(a), os comitês, equipes e quaisquer eventuais servidores designados na implementação do PGP-MCom na instituição, sua estrutura de governança e mecanismos de supervisão internos e externos.
 
 8\. RESPONSABILIDADES
 

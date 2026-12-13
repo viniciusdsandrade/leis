@@ -21,9 +21,9 @@ O MINISTRO DE ESTADO DE MINAS E ENERGIA, no uso das atribuições que lhe confer
 
 **Art. 1º** Divulgar, para Consulta Pública, os seguintes documentos:
 
-I - Nota Técnica nº EPE-DEE-RE-059/2022-r0, de 3 de agosto de 2022, denominada Cálculo de Montante de Garantia Física - Revisão Ordinária de Garantia Física de Energia das Usinas Hidrelétricas - UHEs, de 3 de agosto de 2022; e
+I - Nota Técnica nº EPE-DEE-RE-059/2022-r0, de 3 de agosto de 2022, denominada “Cálculo de Montante de Garantia Física - Revisão Ordinária de Garantia Física de Energia das Usinas Hidrelétricas - UHEs”, de 3 de agosto de 2022; e
 
-II - Minuta de Portaria contendo os Valores preliminares Revistos de Garantia Física de Energia das Usinas Hidrelétricas Despachadas Centralizadamente, no Sistema Interligado Nacional - SIN, obtidos com a aplicação da metodologia, das premissas, dos dados e das configurações apresentados no Relatório Revisão Ordinária de Garantia Física de Energia das Usinas Hidrelétricas - UHEs Despachadas Centralizadamente no Sistema Interligado Nacional - SIN.
+II - Minuta de Portaria contendo os Valores preliminares Revistos de Garantia Física de Energia das Usinas Hidrelétricas Despachadas Centralizadamente, no Sistema Interligado Nacional - SIN, obtidos com a aplicação da metodologia, das premissas, dos dados e das configurações apresentados no Relatório “Revisão Ordinária de Garantia Física de Energia das Usinas Hidrelétricas - UHEs Despachadas Centralizadamente no Sistema Interligado Nacional - SIN”.
 
 **Parágrafo único.** Os documentos e as informações pertinentes podem ser obtidos na página do Ministério de Minas e Energia na internet, no endereço eletrônico www.gov.br/mme, Portal de Consultas Públicas.
 

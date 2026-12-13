@@ -19,15 +19,15 @@ RESOLUCAO N. 400 DE 02 DEDEZEMBRODE 1996 DE 04 DE DEZEMBRODE 10 96 D. O
 
 de dezembro de 1996. RESOLUÇÃO N.º 100
 
-de ESTENDE AO PESSOAL DA SECRETARIA DO PODER LEGISLATIVO DO ESTADO DE ALA- GOAS O PROGRAMA DE INCENTIVO A EXO- NERAÇÃO VOLUNTARIA, DE QUE TRATA A
+de ESTENDE AO PESSOAL DA SECRETARIA DO PODER LEGISLATIVO DO ESTADO DE ALAGOAS O PROGRAMA DE INCENTIVO A EXONERAÇÃO VOLUNTARIA, DE QUE TRATA A
 
 LEI Nº 5860, DE 14.11.96.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Os funcionários do Quadro de Pessoal da Secretaria da Assembléia Legislativa Estadual poderão, no que couber, requerer exoneração, na forma do disposto do Programa de Incentivo a Exonera- ção Voluntária, de que trata a Lei Estadual nº 5860, de 14 de novem- bro de 1996, sendo-lhes atribuïdos todos os direitos e vantagens con cedidas aos servidores da Administração Direta, Autárquica e Funda- cionalPública, na forma de dispositivos do mencionado diploma legal.
+**Art. 1º** - Os funcionários do Quadro de Pessoal da Secretaria da Assembléia Legislativa Estadual poderão, no que couber, requerer exoneração, na forma do disposto do Programa de Incentivo a Exoneração Voluntária, de que trata a Lei Estadual nº 5860, de 14 de novembro de 1996, sendo-lhes atribuïdos todos os direitos e vantagens con cedidas aos servidores da Administração Direta, Autárquica e Funda- cionalPública, na forma de dispositivos do mencionado diploma legal.
 
-**Art. 2º** - Permanecem em vigor o Ato da Mesa nº 173/96, publi cado no D.O.E. em 26.10.96 e o Ato do Presidente nº 272/96, publica- do no D.O.E. em 24.10.96.
+**Art. 2º** - Permanecem em vigor o Ato da Mesa nº 173/96, publi cado no D.O.E. em 26.10.96 e o Ato do Presidente nº 272/96, publicado no D.O.E. em 24.10.96.
 
 **Art. 3º** - Aplica-se aos funcionários da Assembléia Legislati va, concomitantemente, o início e o termo dos prazos estabelecidos na ençaminhados já
 
@@ -35,7 +35,7 @@ Lei nº 5860, de 14.11.96, sem prejuízo dos pedidos na forma do disposto na Res
 
 **Art. 4º** - Fica revogada a Resolução nº 399 de 18.11.96.
 
-**Art. 5º** - Esta Resolução entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
+**Art. 5º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
 
 - (02)-
 

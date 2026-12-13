@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003435
 
-Esclarece acerca da elaboração do balanço de abertura das demonstra- ções contábeis consolidadas, de acordo com os pronunciamentos emiti- dos pelo International Accounting Standards Board (IASB).
+Esclarece acerca da elaboração do balanço de abertura das demonstrações contábeis consolidadas, de acordo com os pronunciamentos emitidos pelo International Accounting Standards Board (IASB).
 
 Com base no item 4 da Circular nº 1.540, de 6 de outubro de 1989, e tendo em vista o disposto na Resolução nº 3.786, de 24 de setembro de 2009, esclarecemos que, para fins de elaboração do balanço de abertura das demonstrações contábeis consolidadas, de acordo com os pronunciamentos emitidos pelo International Accounting Standards Board (IASB), devem ser observadas as seguintes datas de abertura:
 

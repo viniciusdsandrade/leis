@@ -7,11 +7,11 @@ data: "2010-03-09"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1047114090/2009 \r\nRepublicação: DOPA  Data: 09/04/2010  Página: 2\r\nRepublicação 2: DOPA  Data: 19/11/2010  Página: 3<a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_640_20100309_1.html\" target=\"_blank\" >Norma_640_20100309_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1047114090/2009 Republicação: DOPA Data: 09/04/2010 Página: 2 Republicação 2: DOPA Data: 19/11/2010 Página: 3Norma_640_20100309_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_640_20100309_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36647"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2010/36647/lei_complementar_no_640.docx"
 sha256_fonte: "e9dadf3e61fdf3429a9ac9f3d9b96966851cf5fcabb59567f258370443c46079"
-sha256_texto: "c06e95783355227411ab885b518cc0446af822287ba32095a95b642cff2431e1"
+sha256_texto: "94f275cd01734cda0943f77e5a67d628c5943025c470d44f549bb57b919b493d"
 baixado_em: "2026-10-28"
 ---
 
@@ -29,7 +29,7 @@ a) 5 (cinco) em órgãos afetos à execução das políticas atinentes a crianç
 
 **Art. 2º** Fica alterado o inc. II do art. 29 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 29. ................................................................................. ................................................................................................
 
-II – a cientifi cação do Prefeito Municipal.” (NR)
+II – a cientificação do Prefeito Municipal.” (NR)
 
 **Art. 3º** Ficam alterados a al. “b” do inc. IV e os incs. XIII e XIV do art. 31 da Lei Complementar nº 628, de 2009, que passam a ter a seguinte redação: “Art. 31. ................................................................................. ................................................................................................
 
@@ -43,7 +43,7 @@ XIV – realizar a prova referida no inc. XI do art. 48 desta Lei Complementar; 
 
 **Art. 4º** Fica alterado o art. 41 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 41. Ficam instituídos os Conselhos Tutelares, órgãos permanentes e autônomos, não jurisdicionais, encarregados pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente.” (NR)
 
-**Art. 5º** Na Lei Complementar nº 628, de 2009, fi cam altera dos o “caput” do art. 42 e o “caput” de seu § 2º, conforme segue: “Art. 42. O Município de Porto Alegre contará com 10 (dez) Conselhos Tutelares, cada um composto por 5 (cinco) Conselheiros Tutela res, com mandato de 3 (três) anos, permitida 1 (uma) recondução. ................................................................................................
+**Art. 5º** Na Lei Complementar nº 628, de 2009, ficam altera dos o “caput” do art. 42 e o “caput” de seu § 2º, conforme segue: “Art. 42. O Município de Porto Alegre contará com 10 (dez) Conselhos Tutelares, cada um composto por 5 (cinco) Conselheiros Tutela res, com mandato de 3 (três) anos, permitida 1 (uma) recondução. ................................................................................................
 
 **§ 2º** A alteração do número de Conselhos Tutelares dar-se-á mediante lei, que deverá ser aprovada até o dia 31 de dezembro do ano an terior ao ano da realização da respectiva eleição, e observará: ......................................................................................” (NR)
 
@@ -123,7 +123,7 @@ art. 56 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 56. Consid
 
 **Parágrafo único.** O recurso deverá indicar a questão a ser recorrida e seus fundamentos.” (NR)
 
-**Art. 20.** Fica alterado o art. 58 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 58. Decididos os recursos, a banca examinadora enca minhará à Comissão Eleitoral, para fi ns de publicação, a lista dos aprovados na prova de conhecimentos.” (NR)
+**Art. 20.** Fica alterado o art. 58 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 58. Decididos os recursos, a banca examinadora enca minhará à Comissão Eleitoral, para fins de publicação, a lista dos aprovados na prova de conhecimentos.” (NR)
 
 **Art. 21.** Fica alterado o art. 61 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 61. A eleição realizar-se-á a cada triênio, em domingo do mês de março, no horário compreendido entre 8 (oito) horas e 30 (trinta) minutos e 17 (dezessete) horas.
 
@@ -133,11 +133,11 @@ art. 56 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 56. Consid
 
 I – indicação do período de habilitação para candidatura, que durará, no mínimo, 30 (trinta) dias e será precedido de ampla divulgação;
 
-II – relação dos documentos necessários à habilitação; ......................................................................................” (NR) Art. 23. Fica incluído art. 63-A na Subseção II da Seção II do Capítulo VIII do Título II da Lei Complementar nº 628, de 2009, confor me segue: “Art. 63-A. O Poder Público promoverá ampla divulgação das eleições dos conselheiros tutelares, utilizando, para esse fi m, todos os meios de publicidade, respeitados os princípios que regem a Administração Pública.”
+II – relação dos documentos necessários à habilitação; ......................................................................................” (NR) Art. 23. Fica incluído art. 63-A na Subseção II da Seção II do Capítulo VIII do Título II da Lei Complementar nº 628, de 2009, confor me segue: “Art. 63-A. O Poder Público promoverá ampla divulgação das eleições dos conselheiros tutelares, utilizando, para esse fim, todos os meios de publicidade, respeitados os princípios que regem a Administração Pública.”
 
 **Art. 24.** Fica incluído art. 63-B na Subseção II da Seção II do Capítulo VIII do Título II da Lei Complementar nº 628, de 2009, confor me segue: “Art. 63-B. O início da divulgação da eleição dar-se-á, no mínimo, 90 (noventa) dias antes da abertura do período de registro de can didatura.”
 
-**Art. 25.** No art. 64 da Lei Complementar nº 628, de 2009, fi ca renomeado o parágrafo único para § 1º, mantendo-se sua redação atual, e fi cam incluídos §§ 2º e 3º, conforme segue: “Art. 64. ................................................................................
+**Art. 25.** No art. 64 da Lei Complementar nº 628, de 2009, fica renomeado o parágrafo único para § 1º, mantendo-se sua redação atual, e ficam incluídos §§ 2º e 3º, conforme segue: “Art. 64. ................................................................................
 
 **§ 1º** .........................................................................................
 
@@ -177,7 +177,7 @@ XI – publicar o resultado da eleição, abrindo prazo para re curso, nos termo
 
 **Art. 27.** Fica incluída Seção III-A no Capítulo VIII do Título II da Lei Complementar nº 628, de 2009, conforme segue: “Seção III-A Da Fiscalização do Ministério Público
 
-**Art. 68-A.** O Ministério Público realizará a fi scalização do processo de escolha dos Conselheiros Tutelares como dispõe o art. 139 do ECA, utilizando-se, para esse fi m, das prerrogativas que lhe são atribuídas em lei.
+**Art. 68-A.** O Ministério Público realizará a fiscalização do processo de escolha dos Conselheiros Tutelares como dispõe o art. 139 do ECA, utilizando-se, para esse fim, das prerrogativas que lhe são atribuídas em lei.
 
 **Art. 68-B.** Ao Ministério Público não se aplicam os prazos previstos para o encaminhamento de notícias de irregularidade e de recur sos.”
 
@@ -227,9 +227,9 @@ Lei Complementar, no prazo de 3 (três) dias úteis, contados da data de pu blic
 
 **Art. 32.** Fica alterado o art. 75 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 75. Apuradas as notícias de irregularidade e havendo prova de sua ocorrência, a Comissão Eleitoral deverá indeferir a inscrição do habilitante.” (NR)
 
-**Art. 33.** Fica alterado o art. 76 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 76. Ao habilitante cuja inscrição seja objeto de notícia de irregularidade, será dado prazo de 3 (três) dias úteis para defesa, a contar da data de sua notifi cação.” (NR)
+**Art. 33.** Fica alterado o art. 76 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 76. Ao habilitante cuja inscrição seja objeto de notícia de irregularidade, será dado prazo de 3 (três) dias úteis para defesa, a contar da data de sua notificação.” (NR)
 
-**Art. 34.** Fica alterado o art. 77 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 77. A Comissão Eleitoral analisará a notícia de irregu laridade, juntamente com a manifestação do habilitante, em 3 (três) dias e notifi cará ao noticiante e ao habilitante de sua decisão.” (NR)
+**Art. 34.** Fica alterado o art. 77 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 77. A Comissão Eleitoral analisará a notícia de irregu laridade, juntamente com a manifestação do habilitante, em 3 (três) dias e notificará ao noticiante e ao habilitante de sua decisão.” (NR)
 
 **Art. 35.** Fica alterado o art. 79 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 79. Concluída a análise dos pedidos de impugnação, dos recursos e das notícias de irregularidade, serão homologadas as candi daturas, e será publicada a lista dos candidatos.” (NR)
 
@@ -249,9 +249,9 @@ c) Internet.”
 
 **Art. 38.** Fica alterado o “caput” do art. 85 da Lei Comple mentar nº 628, de 2009, conforme segue: “Art. 85. A Comissão Eleitoral processará e decidirá sobre as notícias de irregularidade e os pedidos de impugnação referentes à propa ganda eleitoral, podendo, inclusive, determinar a retirada ou a suspensão da propaganda, o recolhimento do material e a cassação da candidatura. ......................................................................................” (NR)
 
-**Art. 39.** Fica alterado o art. 88 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 88. O candidato, o noticiante e o impugnante serão notifi cados da decisão da Comissão Eleitoral.” (NR)
+**Art. 39.** Fica alterado o art. 88 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 88. O candidato, o noticiante e o impugnante serão notificados da decisão da Comissão Eleitoral.” (NR)
 
-**Art. 40.** Fica alterado o “caput” do art. 90 da Lei Comple mentar nº 628, de 2009, conforme segue: “Art. 90. Para fi ns de escolha de mesários e escrutinadores, o Executivo Municipal fornecerá à Comissão Eleitoral listagem dos servi dores da Administração Centralizada. ......................................................................................” (NR)
+**Art. 40.** Fica alterado o “caput” do art. 90 da Lei Comple mentar nº 628, de 2009, conforme segue: “Art. 90. Para fins de escolha de mesários e escrutinadores, o Executivo Municipal fornecerá à Comissão Eleitoral listagem dos servi dores da Administração Centralizada. ......................................................................................” (NR)
 
 **Art. 41.** Fica alterado o art. 94 da Lei Complementar nº 628, de 2009, conforme segue: “Art. 94. Os servidores municipais que atuarem como me sários ou escrutinadores terão 1 (um) dia de dispensa do trabalho, em data a ser negociada com sua chefia imediata.” (NR)
 

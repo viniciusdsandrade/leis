@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "14254",
+  "data": "2011-01-13",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 14.254, de 13 de janeiro de 2011",
+  "slug": "decretos-14254-2011",
+  "arquivo_sil": "dec14254.doc",
+  "ementa_sil": "Atualiza os componentes das Receitas e Despesas dos orçamentos aprovados para o exercício de 2011.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/14254/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762d524303012d8508cb100123",
+  "sil_id_doc_da_norma": "2c907f762d524303012d8508cb100123",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2011/decretos-14254-2011.md",
+  "sha256": "6f9ae2a3273dbe2bdf8816f364c000dc26aa6549c0ce8e6855c2999e4bc4a8b4",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-14254-2011.doc",
+  "sha256_fonte": "cfc63877778d9f3cf7e03abb201bfbde97699705e49d872ea97e1c19cbc50a3d",
+  "sha256_corpo": "eb022a5c470d6399d1ef10e81ff954f1d3a4f1aa64a3b081221f9b54ce5aabd5",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T03:45:53.477590",
+  "anexos": [
+    {
+      "nome": "dec14254 - anexos.pdf",
+      "sil_id_doc_da_norma": "2c907f762d524303012d8508f1a70125",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762d524303012d8508f1a70125",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14254-anexos.pdf",
+      "sha256_fonte": "cb329a36003edeb615c62bdde451eff045f9688e2c03d573a79e60ced13b3a01",
+      "bytes": 1790431
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

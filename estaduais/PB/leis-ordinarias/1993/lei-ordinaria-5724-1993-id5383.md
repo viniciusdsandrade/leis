@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 724 , de 22 de abril de 1993
 
-Denomi na de "Dr. Vicent e Noguei ra Fi- lho" o Posto de Saúde da Cidade de São João do Cariri e dá outras provid ên- cias.
+Denomi na de "Dr. Vicent e Noguei ra Filho" o Posto de Saúde da Cidade de São João do Cariri e dá outras provid ências.
 
 O GOVERNADOR DO ESTAD O DA PARAÍ BA; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica oficial mente denomi nado de "Dr. Vi- cente Noguei ra Filho" , o Posto de Saúde do Estado , da cidade de São João do Cariri , deste Estado .
+Art. lQ - Fica oficial mente denomi nado de "Dr. Vicente Noguei ra Filho" , o Posto de Saúde do Estado , da cidade de São João do Cariri , deste Estado .
 
 Art. 2Q - Revoga das as dispos ições em contrá rio, esta Lei entrar á em vigor na data da sua public ação.
 

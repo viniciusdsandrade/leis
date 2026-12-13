@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de utilidade pública, Associação Universitaria de Santa Luzia-Pb.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERITO DO ESTADO DA PARAIBA, em João Pes- soa, 18 de dezembro de 1981; 93º da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERITO DO ESTADO DA PARAIBA, em João Pessoa, 18 de dezembro de 1981; 93º da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 03/ 0/ / 1982 Fredes

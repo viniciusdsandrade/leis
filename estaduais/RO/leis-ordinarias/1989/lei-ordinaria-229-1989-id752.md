@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA DE JUNHO DE 1989. , DE
 
-Acrescenta parágrafo ao Art. 9º da Lei n° 135, de 23 de outu bro de 1986 que dispõe sobre o regime de previdência e assis- tência dos servidores públicos do Estado.
+Acrescenta parágrafo ao Art. 9º da Lei n° 135, de 23 de outu bro de 1986 que dispõe sobre o regime de previdência e assistência dos servidores públicos do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: Art. lº - Fica acrescentado ao Art. da Lei nº 135, de 23 de outubro de 1986, o seguinte parágrafo: "Art. 9°
 

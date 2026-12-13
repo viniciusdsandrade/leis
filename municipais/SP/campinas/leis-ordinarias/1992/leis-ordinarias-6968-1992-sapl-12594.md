@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12594"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12594/12594_texto_integral.pdf"
 sha256_fonte: "53fdd7c5402d61687af96dd0ddab888c7837607bce26312764017b5169f2ccd0"
-sha256_texto: "d3dd65b95f6211688cf55c12632e937eab2519cefddaea90ef0c5e9103b0a20c"
+sha256_texto: "62b8553cdd013180f7d9ef8059652ee495dec01a4d13a8e086a9faae1c7a28f9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA FRANCISCO CAETANO CEZAR UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Francisco Caetano Cezar, a Rua 06 do Imperial Parque, com início na rua 08 e término na divisa norte do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Francisco Caetano Cezar, a Rua 06 do Imperial Parque, com início na rua 08 e término na divisa norte do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 29 de Abril de 1992
 

@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "60"
 data: 1971-07-26
-ementa: "CRIA O ESCRITÓRIO DE REPRESENTAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ EM BRASÍLIA &#8211; ERGOPI-BR E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA O ESCRITÓRIO DE REPRESENTAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ EM BRASÍLIA – ERGOPI-BR E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3079"
@@ -31,7 +31,7 @@ c) assinar contratos, acôrdos e convênios em que o Estado do Piauí fôr parte
 
 d) providenciar o recebimento de auxílios, subvenções e dotações con signadas no Orçamento da União destinadas ao Estado do Piauí;
 
-e) representar o Estado do Piauí junto ao Tribunal de Contas da Uni- ão e acompanhar a tramitação de quaisquer processos, nesse órgão, que forem de in terêsse do Estado;
+e) representar o Estado do Piauí junto ao Tribunal de Contas da União e acompanhar a tramitação de quaisquer processos, nesse órgão, que forem de in terêsse do Estado;
 
 Delegada ESTADO DO PLACA 60 de 26 de fillo de 1971
 
@@ -49,7 +49,7 @@ c) assinar contratos, acôrdos e convênios em que o Estado do Piauí fôr parte
 
 d) providenciar o recebimento de auxílios, subvenções e dotações con signadas no Orçamento da União destinadas ao Estado do Piauí;
 
-e) representar o Estado do Piauí junto ao Tribunal de Contas da Uni- ão e acompanhar a tramitação de quaisquer processos, nesse órgão, que forem de in terêsse do Estado;
+e) representar o Estado do Piauí junto ao Tribunal de Contas da União e acompanhar a tramitação de quaisquer processos, nesse órgão, que forem de in terêsse do Estado;
 
 De legada ESTADODO FRALD 60 de 26 de filho de 1971
 
@@ -75,7 +75,7 @@ n) promover a divulgaçao de assuntos de interesse do Estado atraves da imprensa
 
 **Art. 38** - É da competencia do Diretor do EFGOPI-Br., além das tarefas nor - mais de administração:
 
-f) prestar assistência, no Distrito Federal, aos municípios do Esta- do do Piauí, de acôrdo com os convênios que con êles celebrar;
+f) prestar assistência, no Distrito Federal, aos municípios do Estado do Piauí, de acôrdo com os convênios que con êles celebrar;
 
 g) assessorar os representantes piauienses no Congresso Nacional, pres tando-lhes a assistência que for necessaria em assuntos de interesse do Estado;
 
@@ -83,7 +83,7 @@ h) promover a divulgaçao de assuntos de interesse do Estado atraves da imprensa
 
 **Art. 39** - É da competencia do Diretor do EFGOPI-Br., além das tarefas nor - mais de adninistração:
 
-f) prestar assistência, no Distrito Federal, aos nunicípios do Esta- do do Piauí, de acôrdo com os convênios que com êles celebrar;
+f) prestar assistência, no Distrito Federal, aos nunicípios do Estado do Piauí, de acôrdo com os convênios que com êles celebrar;
 
 g) assessorar os representantes piauienses no Congresso Nacional, pres tando-lhes a assistência que fôr necessária em assuntos de interêsse do Estado;
 
@@ -93,7 +93,7 @@ i) executar, na area do Distrito Federal, os planos de divulgaçao ti cística d
 
 **Art. 30** - É da competência do Diretor do EFGOPI-Br., além das tarefas nor - mais de adninistraçao:
 
-a) receber verbas, subvenções e dotações consignadas no Orçamento da União e destinadas ao Estado do Piauí, encaminhando-as, ato contínuo, ao Go- vernador do Estado, através do Secretário de Estado do Govêrno;
+a) receber verbas, subvenções e dotações consignadas no Orçamento da União e destinadas ao Estado do Piauí, encaminhando-as, ato contínuo, ao Governador do Estado, através do Secretário de Estado do Govêrno;
 
 b) cooperar com a representação piauiense no sentido de inclusão no Organento da União de auxílios, subvenções e dotações para o Estado do Piauí; . c) abrir e movimentar conta corrente do ERGOPI-Br. em estabeleci - mentos bancários oficiais;
 
@@ -111,17 +111,17 @@ I - funcionários públicos estaduais, desienados pelo Governador do Estado ≤
 
 II - funcionários públicos federais, da adninistração direta e indi reta, requisitados pelo Governador do Estado;
 
-III - empregados contratados sob o regime da Consolidação das Leis do Trabalho (CLT), mediante expressa e prévia autorização do Governador do Esta- do .
+III - empregados contratados sob o regime da Consolidação das Leis do Trabalho (CLT), mediante expressa e prévia autorização do Governador do Estado .
 
 **§ 12** - A designação de funcionáros estaduais para o EPGOPI-Br. será feita pelo Governador do Estado, que fixará, en cada caso, a gratificação a ser paga enquanto perdurar a adição ao referido órgão.
 
-§ 20\_ Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contra- tados, para o Instituto Nacional de Previdência Social (INPS).
+§ 20\_ Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contratados, para o Instituto Nacional de Previdência Social (INPS).
 
-**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Es- tado do Piauí en Brasília (ERGOPI-Br.).
+**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Estado do Piauí en Brasília (ERGOPI-Br.).
 
 **Art. 60** - Revogadas as disposições em contrário, a presente Lei-Delegada ' entrará em vigor na data de sua publicação, retroagindo os seus efeitos a partir de 12 de junho do corrente ano. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, en Terosina, J6 do pilo de 1971. Дал
 
-a) receber verbas, subvenções e dotações consignadas no Orçamento da União e destinadas ao Estado do Piauí, encaminhando-as, ato contínuo, ao Go- vernador do Estado, através do Secretário de Estado do Govêrno;
+a) receber verbas, subvenções e dotações consignadas no Orçamento da União e destinadas ao Estado do Piauí, encaminhando-as, ato contínuo, ao Governador do Estado, através do Secretário de Estado do Govêrno;
 
 b) cooperar com a representação piauiense no sentido de inclusão no Orçamento da União de auxílios, subvenções e dotações para o Estado do Piauí;
 
@@ -143,13 +143,13 @@ II - funcionários públicos federais, da administração direta e indi reta, re
 
 **§ 12** - A designação de funcionários estaduais para o EPGOPI-Br. será feita pelo Governador do Estado, que fixará, en cada caso, a gratificação a ser paga enquanto perdurar a adição ao referido órgão.
 
-§ 20- Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contra- tados, para o Instituto Nacional de Previdencia Social (INPS).
+§ 20- Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciária a que estiverem vinculados, e os contratados, para o Instituto Nacional de Previdencia Social (INPS).
 
-**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Es- tado do Piauí en Brasília (ERGOPI-Br.).
+**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Govêrno do Estado do Piauí en Brasília (ERGOPI-Br.).
 
 **Art. 60** - Revogadas as disposições em contrário, a presente Lei-Delegada ' entrará em vigor na data de sua publicação, retroagindo os seus efeitos a partir de 12 de junho do corrente ano. PALACIO DO GOVARNO DO ESTADO DO PIAUI, en Teresina, Jo de pilo de 1971. Sau
 
-a) receber verbas, subvenções e dotações consignadas no Orçamento da União e destinadas ao Estado do Piauí, encaminhando-as, ato contínuo, ao Go- vernador do Estado, através do Secretário de Estado do Govêrno;
+a) receber verbas, subvenções e dotações consignadas no Orçamento da União e destinadas ao Estado do Piauí, encaminhando-as, ato contínuo, ao Governador do Estado, através do Secretário de Estado do Govêrno;
 
 b) cooperar com a representação piauiense no sentido de inclusão no Organento da União de auxílios, subvenções e dotações para o Estado do Piauí; , c) abrir e movimentar conta corrente do ERGOPI-Br. em estabeleci - mentos bancários oficiais;
 
@@ -167,12 +167,12 @@ I - funcionários públicos estaduais, desienados pelo Goverador do Estado {
 
 II - funcionários públicos federais, da administração direta e indi reta, requisitados pelo Governador do Istado;
 
-III - empregados contratados sob o regime da Consolidação das Leis do Trabalho (CLT), mediante expressa e prévia autorização do Governador do Esta- do •
+III - empregados contratados sob o regime da Consolidação das Leis do Trabalho (CLT), mediante expressa e prévia autorização do Governador do Estado •
 
 **§ 19** - A designação de funcionários estaduais para o EPGOPI-Br. será feita pelo Governador do Estado, que fixará, en cada caso, a gratificação a ser paga enquanto perdurar a adição ao referido órgão.
 
-§ 20- Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciaria a que estiverem vinculados, e os contra- tados, para o Instituto Nacional de Previdencia Social (INPS).
+§ 20- Os funcionários a que se refere o íten I dêste artigo contribuirão, mensalmente, para o órgão de previdência do Estado. Os servidores mencionados no ítem II, para a entidade previdenciaria a que estiverem vinculados, e os contratados, para o Instituto Nacional de Previdencia Social (INPS).
 
-**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Governo do Es- tado do Piauí en Brasília (ERGOPI-Br.).
+**Art. 58** - É fixada en Cr$2.000,00 (dois mil cruzeiros) a gratificação de representação mensal do Diretor do Escritório de Representação do Governo do Estado do Piauí en Brasília (ERGOPI-Br.).
 
 **Art. 60** - Revogadas as disposições en contrário, a presente Lei-Delegada ' entrará em vigor na data de sua publicação, retroagindo os seus efeitos a partir de 10 de junho do corrente ano. PALACIO DO GOVARNO DO ESTADO DO PIAUÍ, en Teresina, JA de pulho de 1971.

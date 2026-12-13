@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 LEI N. 5.474, DE 27 DE MAIO DE 2021.
 
-ESTABELECE diretrizes para o plano de auxílio e recuperação econômico- financeira às micro e pequenas empresas, bem como às MEI (Microempresas Individuais, Cooperativas e Empreendimentos Econômicos Solidários), domiciliadas no Estado do Amazonas em razão da crise econômica causada pela pandemia da COVID-19.
+ESTABELECE diretrizes para o plano de auxílio e recuperação econômico-financeira às micro e pequenas empresas, bem como às MEI (Microempresas Individuais, Cooperativas e Empreendimentos Econômicos Solidários), domiciliadas no Estado do Amazonas em razão da crise econômica causada pela pandemia da COVID-19.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** Esta Lei estabelece diretrizes para o plano de auxílio e recuperação econômico- financeira às micro e pequenas empresas, bem como às MEI (Microempresas Individuais, Cooperativas e Empreendimentos Econômicos Solidários), domiciliadas no Estado do Amazonas em razão da crise econômica causada pela pandemia da COVID-19.
+**Art. 1.º** Esta Lei estabelece diretrizes para o plano de auxílio e recuperação econômico-financeira às micro e pequenas empresas, bem como às MEI (Microempresas Individuais, Cooperativas e Empreendimentos Econômicos Solidários), domiciliadas no Estado do Amazonas em razão da crise econômica causada pela pandemia da COVID-19.
 
 **Art. 2.º** A legislação estadual que versar sobre o plano de auxílio e recuperação econômico-financeira a que se refere o art. 1.º deverá se pautar pelos seguintes princípios:
 

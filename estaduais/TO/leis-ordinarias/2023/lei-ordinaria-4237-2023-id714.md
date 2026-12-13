@@ -37,7 +37,7 @@ V - atuar junto aos Poderes do Estado e ao Ministério Público, acompanhando e 
 
 VI - atender as mulheres vitimadas por qualquer espécie de violência;
 
-VII - promover a melhoria do convívio da mulher no mercado de trabalho, garantindo- lhe justa remuneração e oportunidade de desenvolvimento profissional;
+VII - promover a melhoria do convívio da mulher no mercado de trabalho, garantindo-lhe justa remuneração e oportunidade de desenvolvimento profissional;
 
 VIII - organizar cursos, seminários, congressos, simpósios, pesquisas, estudos, treinamentos e atividades correlatas;
 
@@ -119,7 +119,7 @@ III - conduta incompatível com os objetivos do Conselho.
 
 **Parágrafo único.** A convite, para manifestar sobre temas concernentes a uma dada área técnica ou especialidade de atuação, incluindo-se a composição de comissões técnicas especiais, podem participar das reuniões do CEDIM/TO, representantes de outros órgãos e entidades, públicos ou privados, da sociedade civil organizada, de especialistas e técnicos.
 
-**Art. 10.** Cabe à Secretaria da Mulher fornecer o suporte de natureza técnico- administrativo necessário ao funcionamento do CEDIM/TO.
+**Art. 10.** Cabe à Secretaria da Mulher fornecer o suporte de natureza técnico-administrativo necessário ao funcionamento do CEDIM/TO.
 
 **Art. 11.** É instituído o Fundo Estadual dos Direitos da Mulher, destinado a gerir recursos e financiar atividades do CEDIM/TO.
 

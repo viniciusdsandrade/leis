@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47894"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47894/47894_texto_integral.pdf"
 sha256_fonte: "ae3434d62caaab44ec5a627b2556f971b9e77e371f993fecbd82580d18fb167e"
-sha256_texto: "cd3a8c6ac2058858091800c5cfb0c6e0c1d2a448cf5b9e5ef71360efb39fb834"
+sha256_texto: "02c65160c8244b8cd3347be37eed27a14713ffb075254cd161453a153457f6b4"
 baixado_em: "2026-10-21"
 ---
 
@@ -59,7 +59,7 @@ XII - urbanidade.
 
 **Art. 4º** A Política Pública de Justiça Restaurativa rege-se pelas seguintes diretrizes:
 
-I - universalidade, devendo proporcionar amplo acesso aos procedimentos restaurativos a todos que tenham interesse em resolver seus confl itos pela abordagem restaurativa;
+I - universalidade, devendo proporcionar amplo acesso aos procedimentos restaurativos a todos que tenham interesse em resolver seus conflitos pela abordagem restaurativa;
 
 II - caráter sistêmico, buscando estratégias que promovam, no atendimento dos casos, a integração das redes familiares e comunitárias, assim como políticas públicas relacionadas à sua causa ou solução;
 

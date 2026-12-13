@@ -21,14 +21,14 @@ LEI N. 3.272 , de 0 de dezembro Transfere poderes e auto riza o IPEP a alienar i
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Estado autorizado a transferir po deres ao Instituto da Previdência do Estado da Paraíba (IPEP), vi- sando à alienação de imóvel residencial, pertencente ao domínio pu blico, a funcionário estadual que, nessa qualidade, o habite, pelo menos ha dez anos ininterruptos e o adquira a título de casa pró- promitente pria desde que não possua outro como proprietário ou comprador.
+**Art. 1°** - Fica o Estado autorizado a transferir po deres ao Instituto da Previdência do Estado da Paraíba (IPEP), visando à alienação de imóvel residencial, pertencente ao domínio pu blico, a funcionário estadual que, nessa qualidade, o habite, pelo menos ha dez anos ininterruptos e o adquira a título de casa pró- promitente pria desde que não possua outro como proprietário ou comprador.
 
-Parágrafo Único - Não podem ser objeto da aliena- ção constante deste artigo os imóveis residenciais, situados nas Colônias "Getúlio Vargas' e "Mangabeira", fazendas agrícolas expe- funciona- rimentais e noutros setores comunitários habitados por rios.
+Parágrafo Único - Não podem ser objeto da alienação constante deste artigo os imóveis residenciais, situados nas Colônias "Getúlio Vargas' e "Mangabeira", fazendas agrícolas expe- funciona- rimentais e noutros setores comunitários habitados por rios.
 
-**Art. 2°** - Para cumprimento do disposto no artigo anterior, será adotado o sistema legal aplicado a idênticas opera- ções pelo Banco Nacional de Habitação (BNH).
+**Art. 2°** - Para cumprimento do disposto no artigo anterior, será adotado o sistema legal aplicado a idênticas operações pelo Banco Nacional de Habitação (BNH).
 
-**Art. 3º** - O imóvel de que trata esta lei não pode- rá ser objeto de qualquer tipo de transação por parte do seu adqui rente, enquanto não se operar a outorga definitiva da escritura pú blica.
+**Art. 3º** - O imóvel de que trata esta lei não poderá ser objeto de qualquer tipo de transação por parte do seu adqui rente, enquanto não se operar a outorga definitiva da escritura pú blica.
 
 2. Paragrafo Único - O descumprimento deste artigo im portará na rescisão contratual, perdendo o adquirente as presta ções pagas ao IPFP que as retera a título de pagamento pelo uso do imovel.
 
-**Art. 4º** - Esta lei entrara em vigor, na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 0 de dezembro de 1976; 88° da Proclamação da Repúbli- ca.
+**Art. 4º** - Esta lei entrara em vigor, na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 0 de dezembro de 1976; 88° da Proclamação da República.

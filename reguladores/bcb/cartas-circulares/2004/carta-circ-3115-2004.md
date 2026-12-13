@@ -22,7 +22,7 @@ Divulga procedimentos a serem observados para a abertura, no Banco Central do Br
 
 Esclarecemos que a abertura, no Banco Central do Brasil, de conta Reservas Bancárias ou de Conta de Liquidação observará os procedimentos estabelecidos nesta carta-circular, inclusive no que se refere à comprovação da capacidade tecnológica de acesso ao Sistema de Transferência de Reservas - STR, requisito estabelecido no art. 7º da Circular 3.101, de 28 de março de 2002.
 
-2. A solicitação para a abertura de conta Reservas Bancárias ou de Conta de Liquidação deve ser feita por meio de expediente encami- nhado ao Banco Central do Brasil, Departamento de Operações Bancárias e de Sistema de Pagamentos - Deban, entendido que:
+2. A solicitação para a abertura de conta Reservas Bancárias ou de Conta de Liquidação deve ser feita por meio de expediente encaminhado ao Banco Central do Brasil, Departamento de Operações Bancárias e de Sistema de Pagamentos - Deban, entendido que:
 
 I - a solicitação de abertura de Conta de Liquidação é parte integrante do processo de autorização de funcionamento formulado pela correspondente câmara ou prestador de serviços de compensação e de liquidação;
 
@@ -36,13 +36,13 @@ b) após publicação, no Diário Oficial, de Aviso do Banco Central do Brasil r
 
 3. O solicitante deverá providenciar sua conexão à Rede do Sistema Financeiro Nacional - RSFN, observando o disposto na Circular 3.104, de 28 de março de 2002, bem como a prestação das informações definidas na Carta-Circular 3.014, de 19 de abril de 2002.
 
-4. O solicitante deverá submeter à aprovação do Deban crono- grama dos testes a serem realizados, compreendendo as etapas a seguir descritas, cuja data de início será estabelecida pelo Deban:
+4. O solicitante deverá submeter à aprovação do Deban cronograma dos testes a serem realizados, compreendendo as etapas a seguir descritas, cuja data de início será estabelecida pelo Deban:
 
 I - testes de infra-estrutura - compreendem a verificação da conexão à RSFN, utilizando-se de todos os equipamentos e aplicativos instalados, da certificação digital e de mensagem criptografada;
 
-II - testes dos sistemas - compreendem os testes integra- dos, quando for o caso, e completos das mensagens previstas no Catá- logo de Mensagens do Sistema de Pagamentos Brasileiro. Com relação às mensagens a testar deverá ser observado o seguinte, conforme a natureza do participante:
+II - testes dos sistemas - compreendem os testes integrados, quando for o caso, e completos das mensagens previstas no Catálogo de Mensagens do Sistema de Pagamentos Brasileiro. Com relação às mensagens a testar deverá ser observado o seguinte, conforme a natureza do participante:
 
-a) bancos comerciais e bancos múltiplos com carteira comer- cial: todas as mensagens dos seguintes grupos de serviços:
+a) bancos comerciais e bancos múltiplos com carteira comercial: todas as mensagens dos seguintes grupos de serviços:
 
 STR - Sistema de Transferência de Reservas; RDC - Redesconto do Banco Central; RCO - Recolhimento Compulsório; SEL - Sistema Especial de Liquidação e de Custódia - Selic; CIR - Meio Circulante - Mecir; SLB - Sistema de Lançamentos do Banco Central; e GEN - Serviços Genéricos;
 
@@ -80,6 +80,6 @@ VI - testes do dia de início de atividades do solicitante: destinam-se a verifi
 
 Brasília, 9 de janeiro de 2004.
 
-Departamento de Operações Bancá- rias e de Sistema de Pagamentos
+Departamento de Operações Bancárias e de Sistema de Pagamentos
 
 José Antonio Marciano Chefe

@@ -1031,7 +1031,7 @@ Kit de Prótese de Enxerto Vascular Super HeRO
 
 80004 - MATERIAL - Alteração das condições de armazenamento e transporte do produto em registro / 0384781201
 
-PARTÍCULAS DE EMBOLIZAÇÃO BEARINGNSPVA
+PARTÍCULAS DE EMBOLIZAÇÃO BEARING™NSPVA
 
 25351.181950/2018-12 / 80740950100
 
@@ -1049,7 +1049,7 @@ Kit Cateter CentrosFLO
 
 80156 - MATERIAL - Alteração de informações do relatório técnico em registro de material de uso médico / 0366013203
 
-PARTÍCULAS DE EMBOLIZAÇÃO BEARINGNSPVA
+PARTÍCULAS DE EMBOLIZAÇÃO BEARING™NSPVA
 
 25351.181950/2018-12 / 80740950100
 
@@ -1543,13 +1543,13 @@ Kit de Cânula Golden Block
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Adaptador em T AirLife
+Adaptador em T AirLife™
 
 25351.272471/2012-28 / 80102511100
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0493251200
 
-Vital Signs® Circuito Respiratório com Filtro Limb-O
+Vital Signs® Circuito Respiratório com Filtro Limb-O™
 
 25351.159738/2016-69 / 80102511632
 
@@ -1591,7 +1591,7 @@ Vital Sign® Circuito Respiratório para Anestesia
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0542238208
 
-Dispositivo de sucção para traqueostomia AirLife
+Dispositivo de sucção para traqueostomia AirLife™
 
 25351.431934/2012-89 / 80102511453
 
@@ -1603,7 +1603,7 @@ Vital Signs® Circuito Respiratório Neonatal
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0542479208
 
-Filtro AirLife
+Filtro AirLife™
 
 25351.413551/2012-11 / 80102511139
 

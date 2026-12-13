@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ARL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36256"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36256/36256_texto_integral.pdf"
 sha256_fonte: "2a2b0e2327c6a6f1793c494494018a7724ea311ec33dcb25e4d1218cc800b842"
-sha256_texto: "e1eb02d22f0a42be6af8a478b259bbb8377d099471d794e792e2df4d6875c0a1"
+sha256_texto: "a2be7025620e9b2ec13eebff7f2a58023d675d4811f10333bad9628b2359fde7"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE A OBRIGATORIEDADE DOS ESTABELECIMENTOS QUE COMERCIALIZAM BEBIDAS E
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Os estabelecimentos que comercializam bebidas energéticas ﬁcam obrigados a aﬁxar, em local de fácil visualização, a informação de que este tipo de bebida pode causar arritmias cardíacas (taquicardia) e respiratórias.
+**Art. 1º** - Os estabelecimentos que comercializam bebidas energéticas ficam obrigados a afixar, em local de fácil visualização, a informação de que este tipo de bebida pode causar arritmias cardíacas (taquicardia) e respiratórias.
 
 **Art. 2º** - As informações tratadas no caput do art. 1º deverão ser dispostas em local de fácil visualização em adesivo ou plaquetas que conterão o seguinte aviso: “O consumo de bebidas energéticas pode causar arritmias cardíacas e respiratórias”.
 

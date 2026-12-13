@@ -21,11 +21,11 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 RECEBIDO NA DITEL Em 21 / 12 / 16 Horas 123: 37 Por: Demais
 
-LEI N° 3.950, DE 19 DE DEZEMBRO DE 2016 Fica o Poder Executivo autorizado a im- plantar o serviço de mensagens curtas (SMS) via celular, para comunicação com os serviços emergenciais 190 e 193, para atender aos portadores de deficiência audi- tiva e deficiência da fala.
+LEI N° 3.950, DE 19 DE DEZEMBRO DE 2016 Fica o Poder Executivo autorizado a implantar o serviço de mensagens curtas (SMS) via celular, para comunicação com os serviços emergenciais 190 e 193, para atender aos portadores de deficiência auditiva e deficiência da fala.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a implantar o serviço de mensagens cur- tas (SMS) via celular, para comunicação com os serviços emergenciais 190 e 193, para atender aos portadores de deficiência auditiva e deficiência da fala.
+**Art. 1°.** Fica o Poder Executivo autorizado a implantar o serviço de mensagens curtas (SMS) via celular, para comunicação com os serviços emergenciais 190 e 193, para atender aos portadores de deficiência auditiva e deficiência da fala.
 
 **Art. 2°.** Após recebida a mensagem pelos serviços públicos de emergência, deverão estes proceder imediata resposta a solicitação, informando e orientando o comunicante através de mensagens curtas (SMS) para o número que foi originado o chamado.
 

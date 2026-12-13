@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7863"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7863/7863_texto_integral.pdf"
 sha256_fonte: "41faed259ee81256cbe37cddf76ce2ef9806b4077b5d1d00deef149413dc185e"
-sha256_texto: "bc46fffd19fab37b13d5f6c8b82fe2db20879b051a0c32ac116b04f43f93ab9e"
+sha256_texto: "5b51a0100dfad32ecb0e1d170a0409df4161f67ed332ceb037506400200c8fd7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,15 +23,15 @@ ACRESCENTA AS LETRAS “N” E “O”, AO ARTIGO 1.2.01.02 DA LEI Nº 7.413, DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sancionou e promulgo a seguinte Lei:
 
-**Artigo 1º** ­ O artigo 1.2.01.02 da lei nº 7.413, de 30 de dezembro de 1992, que Dispõe sobre o código de Projetos e Execução de Obras e Edificações do Município de Campinas, fica acrescido de mais duas letras, que serão “N” e “O”, com a seguinte redação:
+**Artigo 1º** - O artigo 1.2.01.02 da lei nº 7.413, de 30 de dezembro de 1992, que Dispõe sobre o código de Projetos e Execução de Obras e Edificações do Município de Campinas, fica acrescido de mais duas letras, que serão “N” e “O”, com a seguinte redação:
 
-“Artigo 1.2.01.02 ­.......................................................................................................
+“Artigo 1.2.01.02 -.......................................................................................................
 
 N) Um (01) representante da Pontifícia Universidade Católica de Campinas (PUCCAMP);
 
 O) Um (01) representante da universidade Estadual de Campinas ( UNICAMP).
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 27 de dezembro de 1993
 

@@ -713,7 +713,7 @@ i-PRF+
 
 INTRA-LOCK IND.COM.IMP.EXP.DE PRODS.IMPLANTOLOG / 72.953.003/0001-50
 
-ZANTEX Polímero Reforçado com Fibra de Vidro
+ZANTEX™ Polímero Reforçado com Fibra de Vidro
 
 25351.223522/2019-47 / 10352710015
 
@@ -1155,7 +1155,7 @@ Kit Cateter Urinário Promédica
 
 QR Consulting, Importação e Distribuição de Produtos Médicos Ltda / 19.933.144/0001-29
 
-Cânula Bullpup M/29 Safety IV
+Cânula Bullpup™ M/29 Safety IV
 
 25351.478648/2019-57 / 81325990103
 

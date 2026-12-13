@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/509"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/509/509_texto_integral.pdf"
 sha256_fonte: "7417542d766c260d02e284921d0c874e068f2df01eb890480e96c454865bc578"
-sha256_texto: "3da73833a8d6f393a095a51486ac8a8eaa99790127183b3fda30ade50705e0a3"
+sha256_texto: "3145cd295644825428967e4b69236eda144f4e38dcabbfbd2b8d39934471bd65"
 baixado_em: "2026-10-22"
 ---
 
@@ -71,7 +71,7 @@ VIII - ser aprovado em prova de conhecimentos gerais sobre o Estatuto da Crianç
 
 **Art. 12** - A pessoa jurídica que tiver seu trabalhador eleito para compor o Conselho Tutelar e decidir liberá-lo para o exercício da função com garantia de emprego, cargo ou função, mantendo sua remuneração ou a diferença entre esta e a de conselheiro tutelar, será agraciada pelo CMDCA com diploma de relevantes serviços prestados à causa da criança e do adolescente, em cerimônia especialmente designada para este fim.
 
-**Art. 13** - O servidor municipal ou empregado permanente que for eleito para o Conselho Tutelar poderá optar entre o valor do cargo de conselheiro ou o valor total de seus vencimentos, ficando- lhe garantido:
+**Art. 13** - O servidor municipal ou empregado permanente que for eleito para o Conselho Tutelar poderá optar entre o valor do cargo de conselheiro ou o valor total de seus vencimentos, ficando-lhe garantido:
 
 I - o retorno ao cargo, emprego ou função que exercia, com o término ou a perda de seu mandato;
 

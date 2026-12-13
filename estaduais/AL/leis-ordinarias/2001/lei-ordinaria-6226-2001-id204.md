@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.226, de 15 de janeiro de 2001
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -47,20 +45,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 R$ 1,00
 
-| I – RECEITA DO TESOURO DO ESTADO | 1.999.787.876 |  |
-| --- | --- | --- |
-| 1 – RECEITAS CORRENTES |  | 1.314.180.887 |
-| Receita Tributária | 538.128.516 |  |
-| Receita de Contribuições | 153.343 |  |
-| Receita Patrimonial | 13.034.775 |  |
-| Transferências Correntes | 738.269.932 |  |
-| Outras Receitas Correntes | 24.594.321 |  |
-| 2 – RECEITAS DE CAPITAL |  | 685.606.989 |
-| Operações de Crédito | 442.177.000 |  |
-| Alienações de Bens | 1.134.550 |  |
-| Transferências de Capital | 242.295.439 |  |
-| II – RECEITAS DOS ORGÃOS DA ADM. INDIRETA ( RECEITAS PRÓPRIAS) |  | 183.432.933 |
-| **RECEITA TOTAL** |  | **2.183.220.809** |
+<table>   <tbody>     <tr>       <td>         <p>I – RECEITA DO TESOURO DO ESTADO</p>       </td>       <td>         <p>    1.999.787.876</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>     1 – RECEITAS CORRENTES</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>1.314.180.887</p>       </td>     </tr>     <tr>       <td>         <p>           Receita Tributária</p>       </td>       <td>         <p>       538.128.516</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>           Receita de Contribuições</p>       </td>       <td>         <p>              153.343</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>           Receita Patrimonial</p>       </td>       <td>         <p>         13.034.775</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>           Transferências Correntes</p>       </td>       <td>         <p>       738.269.932</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>           Outras Receitas Correntes</p>       </td>       <td>         <p>         24.594.321</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>     2 – RECEITAS DE CAPITAL</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>   685.606.989</p>       </td>     </tr>     <tr>       <td>         <p>           Operações de Crédito</p>       </td>       <td>         <p>       442.177.000</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>           Alienações de Bens</p>       </td>       <td>         <p>           1.134.550</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>           Transferências de Capital</p>       </td>       <td>         <p>       242.295.439</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>II – RECEITAS DOS ORGÃOS DA ADM. INDIRETA ( RECEITAS PRÓPRIAS)  </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>   183.432.933</p>       </td>     </tr>     <tr>       <td>         <p>             <strong>RECEITA TOTAL</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><strong>2.183.220.809</strong></p>       </td>     </tr>   </tbody> </table>
 
 #### CAPÍTULO III — DA FIXAÇÃO DA DESPESA
 
@@ -74,89 +59,9 @@ R$ 1,00
 
 R$1,00
 
-| I – DESPESA POR CATEGORIA ECÔNOMICA |  |  |
-| --- | --- | --- |
-| 1- RECURSOS DO TESOURO DO ESTADO |  | 1.999.787.876 |
-| Despesas Correntes | 1.245.435.733 |  |
-| Despesas de Capital | 754.237.969 |  |
-| Reserva de contingência | 114.174 |  |
-| 2 - RECURSOS DOS ORGÃOS DA ADM. INDIRETA (RECURSOS PRÓPRIOS) |  | 183.432.933 |
-| **DESPESA TOTAL** |  | 2.183.220.809 |
+<table>   <tbody>     <tr>       <td>         <p>         I – DESPESA POR CATEGORIA ECÔNOMICA</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              1- RECURSOS DO TESOURO DO ESTADO</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>1.999.787.876</p>       </td>     </tr>     <tr>       <td>         <p>                    Despesas Correntes</p>       </td>       <td>         <p>1.245.435.733</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>                    Despesas de Capital</p>       </td>       <td>         <p>754.237.969</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Reserva de contingência</p>       </td>       <td>         <p>114.174</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              2 - RECURSOS DOS ORGÃOS DA ADM.                  INDIRETA (RECURSOS PRÓPRIOS) </p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>183.432.933</p>       </td>     </tr>     <tr>       <td>         <p>                    <strong>DESPESA TOTAL</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>2.183.220.809</p>       </td>     </tr>   </tbody> </table>
 
-| II – DESPESA POR ÓRGÃO |  |  |  |
-| --- | --- | --- | --- |
-| **1 – ORÇAMENTO FISCAL** |  |  | **1.890.665.341** |
-| **1.1 – Poder Legislativo** |  | **84.500.000** |  |
-| Assembléia Legislativa Estadual | 58.500.000 |  |  |
-| Tribunal de Contas | 26.000.000 |  |  |
-| **1.2 – Poder Judiciário** | **82.399.517** |  |  |
-| Tribunal de Justiça e Órgãos do Poder Judiciário | 78.399.517 |  |  |
-| FUNJURIS | 4.000.000 |  |  |
-| **1.3 – Ministério Público** | **33.200.000** |  |  |
-| **1.4 – Poder Executivo** |  | **1.690.565.824** |  |
-| Secretaria do Gabinete Civil | 1.918.525 |  |  |
-| Secretaria Geral de Governo | 600.000 |  |  |
-| Gabinete Militar | 4.474.993 |  |  |
-| Auditoria Geral do Estado | 626.586 |  |  |
-| Gabinete do Vice – Governador | 617.767 |  |  |
-| Corpo de Bombeiros Militar | 7.943.662 |  |  |
-| Procuradoria Geral do Estado | 7.426.245 |  |  |
-| Procuradoria junto ao Tribunal de Contas | 386.075 |  |  |
-| Polícia Militar de Alagoas | 104.541.715 |  |  |
-| Secretaria de Estado de Agricultura, Abastecimento e Pesca | 18.641.263 |  |  |
-| EMATER | 5.802.285 |  |  |
-| EDRN | 989.342 |  |  |
-| CEPA | 1.063.454 |  |  |
-| EPEAL | 1.296.528 |  |  |
-| ITERAL | 3.104.252 |  |  |
-| COMAG | 2.001.377 |  |  |
-| Secretaria da Fazenda | 44.323.923 |  |  |
-| Secretaria de Estado da Indústria, Comércio e Serviços | 790.585 |  |  |
-| CODEAL | 756.896 |  |  |
-| FUNERC | 450.000 |  |  |
-| Secretaria de Estado de Adm., Recursos Humanos e Patrimônio | 2.610.468 |  |  |
-| Secretaria de Estado da Educação | 104.255.229 |  |  |
-| FUNESA | 2.294.367 |  |  |
-| FUNDEF | 65.938.820 |  |  |
-| ITEAL | 434.437 |  |  |
-| FAPE | 1.187.030 |  |  |
-| Secretaria de Estado de Recursos Hídricos | 26.161.905 |  |  |
-| Secretaria de Estado de Planejamento | 9.645.163 |  |  |
-| FIPLAN | 6.759.183 |  |  |
-| IMA | 3.258.642 |  |  |
-| FIDAM | 29.457 |  |  |
-| Secretaria de Estado de Defesa Social | 31.803.563 |  |  |
-| DETRAN | 21.808.000 |  |  |
-| Secretaria de Estado de Comunicação Social | 2.570.337 |  |  |
-| RÁDIO DIFUSORA | 1.208.681 |  |  |
-| Secretaria de Estado de Infra –Estrutura | 162.000.658 |  |  |
-| DER | 17.200.725 |  |  |
-| SERVEAL | 552.743 |  |  |
-| CASAL | 3.000.000 |  |  |
-| CARHP | 7.792.434 |  |  |
-| Secretaria de Estado da Cultura | 2.006.333 |  |  |
-| FUNTED | 2.134.543 |  |  |
-| Encargos Gerais do Estado | 854.090.090 |  |  |
-| Encargos Financeiros do Estado com os Municípios | 139.058.574 |  |  |
-| Secretaria de Estado de Turismo | 772.550 |  |  |
-| EMATUR | 1.079.023 |  |  |
-| Secretaria de Estado de Ciência, Tecnologia e Ensino Superior | 1.095.500 |  |  |
-| Secretaria de Estado de Justiça e Cidadania | 11.532.117 |  |  |
-| Ouvidoria Geral do Estado | 300.000 |  |  |
-| FUNDEC | 60.643 |  |  |
-| FUNDAC | 54.962 |  |  |
-| Reserva de Contingência | 114.174 |  |  |
-| **2 – ORÇAMENTO DA SEGURIDADE SOCIAL** |  |  | **292.555.468** |
-| **2.1 – Poder Executivo** |  |  |  |
-| UNCISAL | 21.095.779 |  |  |
-| Secretaria de Estado e Assistência Social | 3.505.242 |  |  |
-| FEAS | 9.020.000 |  |  |
-| Secretaria de Estado de Emprego, Renda e Relação do Trabalho | 10.471.396 |  |  |
-| IPASEAL | 107.245.067 |  |  |
-| Secretaria de Estado da Saúde | 99.202.346 |  |  |
-| FUSAL | 4.098.159 |  |  |
-| FES | 37.917.479 |  |  |
-| **DESPESA TOTAL** |  |  | **2.183.220.809** |
+<table>   <tbody>     <tr>       <td>         <p> II – DESPESA POR ÓRGÃO</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>    <strong>1 – ORÇAMENTO FISCAL</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><strong>1.890.665.341</strong></p>       </td>     </tr>     <tr>       <td>         <p>        <strong>1.1 – Poder Legislativo</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><strong>84.500.000</strong></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            Assembléia Legislativa Estadual</p>       </td>       <td>         <p>58.500.000</p>       </td>       <td>         <p><br></p>       </td>       <td rowspan="6">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            Tribunal de Contas  </p>       </td>       <td rowspan="2">         <p>26.000.000</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>       <strong>1.2 – Poder Judiciário</strong></p>       </td>       <td>         <p><strong>82.399.517</strong></p>       </td>     </tr>     <tr>       <td>         <p>            Tribunal de Justiça e Órgãos do Poder Judiciário</p>       </td>       <td>         <p><br></p>         <p>78.399.517</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            FUNJURIS</p>       </td>       <td rowspan="2">         <p>4.000.000</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>       <strong>1.3 – Ministério Público</strong></p>       </td>       <td>         <p><strong>33.200.000</strong></p>       </td>     </tr>     <tr>       <td>         <p>       <strong>1.4 – Poder Executivo</strong>       </p>       </td>       <td>         <p><br></p>       </td>       <td rowspan="2">         <p><strong>1.690.565.824</strong></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Secretaria do Gabinete Civil</p>       </td>       <td>         <p>1.918.525</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Secretaria Geral de Governo</p>       </td>       <td>         <p>600.000</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Gabinete Militar</p>       </td>       <td>         <p>4.474.993</p>       </td>       <td>         <p><br></p>       </td>       <td rowspan="11">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Auditoria Geral do Estado</p>       </td>       <td>         <p>626.586</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Gabinete do Vice – Governador</p>       </td>       <td>         <p>617.767</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Corpo de Bombeiros Militar</p>       </td>       <td>         <p>7.943.662</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Procuradoria Geral do Estado</p>       </td>       <td>         <p>7.426.245</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Procuradoria junto ao Tribunal de Contas</p>       </td>       <td>         <p>386.075</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             Polícia Militar de Alagoas</p>       </td>       <td colspan="2">         <p>104.541.715</p>       </td>     </tr>     <tr>       <td>         <p>             Secretaria de Estado de Agricultura, Abastecimento e  Pesca</p>       </td>       <td colspan="2">         <p><br></p>         <p>18.641.263</p>       </td>     </tr>     <tr>       <td>         <p>             EMATER</p>       </td>       <td colspan="2">         <p>5.802.285</p>       </td>     </tr>     <tr>       <td>         <p>             EDRN</p>       </td>       <td colspan="2">         <p>989.342</p>       </td>     </tr>     <tr>       <td>         <p>             CEPA</p>       </td>       <td colspan="2">         <p>1.063.454</p>       </td>     </tr>     <tr>       <td>         <p>             EPEAL</p>       </td>       <td colspan="3">         <p>1.296.528</p>       </td>     </tr>     <tr>       <td>         <p>             ITERAL</p>       </td>       <td colspan="3">         <p>3.104.252</p>       </td>     </tr>     <tr>       <td>         <p>             COMAG</p>       </td>       <td colspan="3">         <p>2.001.377</p>       </td>     </tr>     <tr>       <td>         <p>             Secretaria da Fazenda</p>       </td>       <td colspan="3">         <p>44.323.923</p>       </td>     </tr>     <tr>       <td>         <p>             Secretaria de Estado da Indústria, Comércio e Serviços</p>       </td>       <td>         <p><br></p>         <p>790.585</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              CODEAL</p>       </td>       <td>         <p>756.896</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FUNERC</p>       </td>       <td>         <p>450.000</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Adm., Recursos Humanos e Patrimônio</p>       </td>       <td>         <p><br></p>         <p>2.610.468</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado da Educação </p>       </td>       <td>         <p>104.255.229</p>       </td>       <td rowspan="6">         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FUNESA</p>       </td>       <td>         <p>2.294.367</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FUNDEF</p>       </td>       <td>         <p>65.938.820</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              ITEAL</p>       </td>       <td>         <p>434.437</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FAPE</p>       </td>       <td>         <p>1.187.030</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Recursos Hídricos</p>       </td>       <td>         <p><br></p>         <p>26.161.905</p>       </td>       <td rowspan="5">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Planejamento </p>       </td>       <td>         <p><br></p>         <p>9.645.163</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FIPLAN</p>       </td>       <td>         <p>6.759.183</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              IMA </p>       </td>       <td>         <p>3.258.642</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FIDAM</p>       </td>       <td>         <p>29.457</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Defesa Social </p>       </td>       <td>         <p><br></p>         <p>31.803.563</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              DETRAN</p>       </td>       <td>         <p>21.808.000</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Comunicação Social</p>       </td>       <td>         <p><br></p>         <p>2.570.337</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              RÁDIO DIFUSORA</p>       </td>       <td>         <p>1.208.681</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Infra –Estrutura</p>       </td>       <td>         <p><br></p>         <p>162.000.658</p>       </td>       <td rowspan="6">         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              DER</p>       </td>       <td>         <p>17.200.725</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              SERVEAL</p>       </td>       <td>         <p>552.743</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              CASAL</p>       </td>       <td>         <p>3.000.000</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              CARHP</p>       </td>       <td>         <p>7.792.434</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado da Cultura</p>       </td>       <td>         <p>2.006.333</p>       </td>       <td rowspan="6">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FUNTED</p>       </td>       <td>         <p>2.134.543</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Encargos Gerais do Estado</p>       </td>       <td>         <p>854.090.090</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Encargos Financeiros do Estado com os Municípios</p>       </td>       <td>         <p><br></p>         <p>139.058.574</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Turismo</p>       </td>       <td>         <p>772.550</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              EMATUR</p>       </td>       <td>         <p>1.079.023</p>       </td>       <td rowspan="2">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Ciência, Tecnologia e Ensino Superior</p>       </td>       <td>         <p><br></p>         <p>1.095.500</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Secretaria de Estado de Justiça e Cidadania</p>       </td>       <td rowspan="3" colspan="3">         <p><br></p>         <p>11.532.117</p>       </td>     </tr>     <tr>       <td>         <p>              Ouvidoria Geral do Estado</p>       </td>       <td>         <p>300.000</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FUNDEC</p>       </td>       <td>         <p>60.643</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              FUNDAC</p>       </td>       <td>         <p>54.962</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>              Reserva de Contingência</p>       </td>       <td>         <p>114.174</p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>  <strong>2 – ORÇAMENTO DA SEGURIDADE SOCIAL</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><strong>292.555.468</strong></p>       </td>     </tr>     <tr>       <td>         <p>     <strong>2.1 – Poder Executivo</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            UNCISAL</p>       </td>       <td>         <p>21.095.779</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            Secretaria de Estado e Assistência Social</p>       </td>       <td>         <p><br></p>         <p>3.505.242</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            FEAS</p>       </td>       <td>         <p>9.020.000</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            Secretaria de Estado de Emprego,  Renda e Relação do Trabalho</p>       </td>       <td>         <p><br></p>         <p>10.471.396</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>             IPASEAL</p>       </td>       <td>         <p>107.245.067</p>       </td>       <td>         <p><br></p>       </td>       <td rowspan="4">         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            Secretaria de Estado da Saúde</p>       </td>       <td>         <p>99.202.346</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            FUSAL</p>       </td>       <td>         <p>4.098.159</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>            FES</p>       </td>       <td>         <p>37.917.479</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>                              <strong>DESPESA TOTAL</strong></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><strong>2.183.220.809</strong></p>       </td>     </tr>   </tbody> </table>
 
 **§ 1º** Integram o Orçamento Fiscal as dotações à conta do Tesouro, relativas às transferências às Empresas Públicas e Sociedades de Economia Mista a Título de Subscrição de Ações e Subvenções Econômicas.
 
@@ -256,21 +161,7 @@ R$1,00
 
 **XVII -** substitua-se o Quadro de Detalhamento de Despesa da unidade orçamentária Tribunal de Contas, cujas movimentações dos montantes das dotações orçamentárias dos projetos/atividades, que totalizam R$ 7.054.693,00 serão provenientes da anulação parcial do código orçamentário 19.573.0009.1181.0000, elemento de despesa 34.11.41, fonte 00, na forma seguinte:
 
-| DETALHAMENTO POR NATUREZA | DOTAÇÕES |
-| --- | --- |
-| OPERACIONALIZAÇÃO DA FISCALIZAÇÃO POR ADMINISTRAÇÃO | **1.045.126** |
-| 34.90.30 34.90.39 45.90.52 | 350.000 345.126 350.000 |
-| DINAMIZAÇÃO DA FISCALIZAÇÃO MUNICIPAL | **1.590.567** |
-| 34.90.14 34.90.30 34.90.33 34.90.36 34.90.39 45.90.52 | 790.567 240.000 106.667 63.333 240.000 150.000 |
-| MODERNIZAÇÃO DA INFORMATIZAÇÃO DO TC - AL | **1.498.707** |
-| 34.90.30 34.90.39 45.90.52 | 600.000 200.000 698.707 |
-| MANUTENÇÃO DO TC - AL | **18.646.600** |
-| 31.90.01 31.90.05 31.90.09 31.90.10 31.90.11 31.90.12 34.90.14 34.90.30 34.90.33 34.90.36 34.90.39 34.90.92 31.90.92 45.90.52 | 3.431.000 10.000 36.000 1.500 14.201.307 194.000 33.000 168.000 31.000 8.000 493.793 1.000 1.000 37.000 |
-| MANUTENÇÃO CONSELHO DELIBERATIVO | **2.119.000** |
-| 31.90.08 34.90.14 34.90.30 34.90.33 34.90.36 34.90.39 | 30.000 500.000 488.000 400.000 270.000 431.000 |
-| CAPACITAÇÃO E TREINAMENTO DE RH | **1.100.000** |
-| 34.90.14 34.90.30 34.90.36 34.90.39 45.90.52 | 99.000 98.000 200.000 700.000 3.000 |
-| TOTAL GERAL | **26.000.000** |
+<table>   <tbody>     <tr>       <td>         <p>DETALHAMENTO POR NATUREZA</p>       </td>       <td>         <p>DOTAÇÕES</p>       </td>     </tr>     <tr>       <td>         <p>OPERACIONALIZAÇÃO DA FISCALIZAÇÃO POR ADMINISTRAÇÃO</p>       </td>       <td>         <p><strong>1.045.126</strong></p>       </td>     </tr>     <tr>       <td>         <p>34.90.30</p>         <p>34.90.39</p>         <p>45.90.52</p>       </td>       <td>         <p>350.000</p>         <p>345.126</p>         <p>350.000</p>       </td>     </tr>     <tr>       <td>         <p>DINAMIZAÇÃO DA FISCALIZAÇÃO MUNICIPAL</p>       </td>       <td>         <p><strong>1.590.567</strong></p>       </td>     </tr>     <tr>       <td>         <p>34.90.14</p>         <p>34.90.30</p>         <p>34.90.33</p>         <p>34.90.36</p>         <p>34.90.39</p>         <p>45.90.52</p>       </td>       <td>         <p>790.567</p>         <p>240.000</p>         <p>106.667</p>         <p>63.333</p>         <p>240.000</p>         <p>150.000</p>       </td>     </tr>     <tr>       <td>         <p>MODERNIZAÇÃO DA INFORMATIZAÇÃO DO TC - AL</p>       </td>       <td>         <p><strong>1.498.707</strong></p>       </td>     </tr>     <tr>       <td>         <p>34.90.30</p>         <p>34.90.39</p>         <p>45.90.52</p>       </td>       <td>         <p>600.000</p>         <p>200.000</p>         <p>698.707</p>       </td>     </tr>     <tr>       <td>         <p>MANUTENÇÃO DO TC - AL</p>       </td>       <td>         <p><strong>18.646.600</strong></p>       </td>     </tr>     <tr>       <td>         <p>31.90.01</p>         <p>31.90.05</p>         <p>31.90.09</p>         <p>31.90.10</p>         <p>31.90.11</p>         <p>31.90.12</p>         <p>34.90.14</p>         <p>34.90.30</p>         <p>34.90.33</p>         <p>34.90.36</p>         <p>34.90.39</p>         <p>34.90.92</p>         <p>31.90.92</p>         <p>45.90.52</p>       </td>       <td>         <p>3.431.000</p>         <p>10.000</p>         <p>36.000</p>         <p>1.500</p>         <p>14.201.307</p>         <p>194.000</p>         <p>33.000</p>         <p>168.000</p>         <p>31.000</p>         <p>8.000</p>         <p>493.793</p>         <p>1.000</p>         <p>1.000</p>         <p>37.000</p>       </td>     </tr>     <tr>       <td>         <p>MANUTENÇÃO CONSELHO DELIBERATIVO</p>       </td>       <td>         <p><strong>2.119.000</strong></p>       </td>     </tr>     <tr>       <td>         <p>31.90.08</p>         <p>34.90.14</p>         <p>34.90.30</p>         <p>34.90.33</p>         <p>34.90.36</p>         <p>34.90.39</p>       </td>       <td>         <p>30.000</p>         <p>500.000</p>         <p>488.000</p>         <p>400.000</p>         <p>270.000</p>         <p>431.000</p>       </td>     </tr>     <tr>       <td>         <p>CAPACITAÇÃO E TREINAMENTO DE RH</p>       </td>       <td>         <p><strong>1.100.000</strong></p>       </td>     </tr>     <tr>       <td>         <p>34.90.14</p>         <p>34.90.30</p>         <p>34.90.36</p>         <p>34.90.39</p>         <p>45.90.52</p>       </td>       <td>         <p>99.000</p>         <p>98.000</p>         <p>200.000</p>         <p>700.000</p>         <p>3.000</p>       </td>     </tr>     <tr>       <td>         <p>TOTAL GERAL</p>       </td>       <td>         <p><strong>26.000.000</strong></p>       </td>     </tr>   </tbody> </table>
 
 **Art. 11.** Os Recursos oriundos de convênios, contratos e transferências de entidades públicas ou privadas que forem consignados no decorrer do exercício de 2001 a órgãos da Administração Direta, Autarquias, Fundações, Empresas Públicas e Sociedades de Economia Mista serão incorporados aos respectivos orçamentos, mediante a abertura dos competentes créditos adicionais.
 

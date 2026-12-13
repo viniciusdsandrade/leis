@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
-LEI Nº 2.104, DE 14 DE​ JANEIRO DE 2025.
+LEI Nº 2.104, DE 14 DE JANEIRO DE 2025.
 
 Altera Lei nº 1.172, de 10 de abril de 2017, que dispõe sobre as normas gerais relativas a concursos públicos.
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **§ 1º** A prova oral será gravada em áudio e vídeo, com obrigatória entrega da respectiva prova ao candidato que a solicitar, mediante o pagamento das despesas de confecção da cópia, se exigido.
 
-**§ 2º** É assegurado ao candidato surdo-mudo ou impossibilitado permanentemente de falar o direito de realizar a prova oral por meio de comunicação com intérprete oﬁcial da instituição organizadora, utilizando a Língua Brasileira de Sinais (LIBRAS) e os demais recursos de expressão a ela associados, desde que requeira a condição especial para a prestação da prova no prazo indicado nas instruções especiais do edital de abertura do concurso público. (NR)
+**§ 2º** É assegurado ao candidato surdo-mudo ou impossibilitado permanentemente de falar o direito de realizar a prova oral por meio de comunicação com intérprete oficial da instituição organizadora, utilizando a Língua Brasileira de Sinais (LIBRAS) e os demais recursos de expressão a ela associados, desde que requeira a condição especial para a prestação da prova no prazo indicado nas instruções especiais do edital de abertura do concurso público. (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação oficial.
 

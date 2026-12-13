@@ -55,23 +55,23 @@ Programa Nossa Natureza - COMEX, a mesma foi enviada diretamente pelo Senhor Pre
 
 **Art. 2º** - O Programa Integrado de Avaliação e Controle Ambiental da Amazônia Legal será constituído de seis sub-programas, assim especificados:
 
-- Sub- programa de Mineração;
+- Subprograma de Mineração;
 
-- Sub- programa de Garimpagem;
+- Subprograma de Garimpagem;
 
-- Sub- programa de Extrativismo Vegetal;
+- Subprograma de Extrativismo Vegetal;
 
-- Sub- programa de Projetos Agropecuários;
+- Subprograma de Projetos Agropecuários;
 
-- Sub- programa de Projetos Hidrotermoelétricos;
+- Subprograma de Projetos Hidrotermoelétricos;
 
-- Sub- programa de Projetos Industriais.
+- Subprograma de Projetos Industriais.
 
 **§ 1º** - A coordenação geral do programa será do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis.
 
 **§ 2º** - A execução das atividades previstas no Programa será da responsabilidade de Co missões Técnicas formadas especialmente para este fim sendo que cada sub-programa contará com uma comissão técnica específica, assim discriminada;
 
-Sub- programa de Mineração:
+Subprograma de Mineração:
 
 -Representante do Instituto Brasileiro do Meio-Ambiente e dos Recursos Naturais Renováveis;
 
@@ -81,7 +81,7 @@ Sub- programa de Mineração:
 
 -Representante do Ministério da Agricultura
 
-Sub- programa de Garimpagem;
+Subprograma de Garimpagem;
 
 - Representante do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis;
 
@@ -101,7 +101,7 @@ Sub-Programa de Extrativismo Vegetal:
 
 -Representante dos Estados: Secretaria de Estado do Amazonas, Secretaria de Desenvolvimento Urbano e Meio Ambiente do Acre, Secretaria de Estado do Meio Ambiente de Rondônia. Secretaria de Planejamento do Amapá. Secretaria de Agricultura de Roraima. Secretaria de Planejamento do Pará, Secretaria de Estado do Meio Ambiente do Mato Grosso, Secretaria de Minas e Energia do Maranhão e do Governo do Estado do Tocantins.
 
-Sub- programa de Projetos Agropecuários
+Subprograma de Projetos Agropecuários
 
 - Representante do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis;
 
@@ -111,7 +111,7 @@ Sub- programa de Projetos Agropecuários
 
 - Representante do Ministério do Interior.
 
-Sub- programa de Projetos Hidrelétricos:
+Subprograma de Projetos Hidrelétricos:
 
 - Representante do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis;
 
@@ -121,7 +121,7 @@ Sub- programa de Projetos Hidrelétricos:
 
 - Representante do Departamento Nacional de Águas e Energia Elétrica.
 
-Sub- programa de projetos Industriais:
+Subprograma de projetos Industriais:
 
 - Representante do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis;
 
@@ -199,7 +199,7 @@ a) Avaliação da situação do Órgão:
 
 . pessoa.
 
-. infra- estrutura física, etc.
+. infra-estrutura física, etc.
 
 b) Estudo das alternativas;
 

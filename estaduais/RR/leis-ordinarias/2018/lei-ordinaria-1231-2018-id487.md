@@ -21,7 +21,7 @@ Institui o Programa Escolar de Acompanhamento Domiciliar - PEAD.
 
 A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa do Estado de Roraima aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica instituído o Programa Escolar de Acompanhamento Domiciliar - PEAD, destinado a promover a integração dos alunos com eventuais problemas de cunhos domésticos, dependência química ou inadequação psicológica, da rede estadual e seus familiares, de forma a otimizar o binômio ensino- aprendizagem.
+**Art. 1°** Fica instituído o Programa Escolar de Acompanhamento Domiciliar - PEAD, destinado a promover a integração dos alunos com eventuais problemas de cunhos domésticos, dependência química ou inadequação psicológica, da rede estadual e seus familiares, de forma a otimizar o binômio ensino-aprendizagem.
 
 **Parágrafo único.** O Programa de que trata este artigo será administrado por um Conselho Executivo formado por profissionais da educação.
 

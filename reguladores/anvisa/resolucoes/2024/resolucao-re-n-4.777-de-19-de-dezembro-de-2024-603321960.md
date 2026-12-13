@@ -61,7 +61,7 @@ HEMOPATCH
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Cateter-balão reforçado para PTA com revestimento de paclitaxel Ranger Over-the-wire
+Cateter-balão reforçado para PTA com revestimento de paclitaxel Ranger™ Over-the-wire
 
 25351.509843/2020-70 / 10341350987
 

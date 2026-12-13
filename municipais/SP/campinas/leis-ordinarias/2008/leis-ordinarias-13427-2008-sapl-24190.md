@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/24190"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/24190/24190_texto_integral.pdf"
 sha256_fonte: "3ae3f32bc622bac5fad9bd266c1b4147f6b9779f86c5edc03225755e1b3026eb"
-sha256_texto: "b754a8eb1576c2c32fd3dda171c0acbc1249d9b46a5f47edb61fa601306f23e2"
+sha256_texto: "a61633c12781ac91bcdff22c2d516b084facb42d43b3bdd69217c6ae035e2c94"
 baixado_em: "2026-10-22"
 ---
 
@@ -47,7 +47,7 @@ I - acompanhar, avaliar e fiscalizar os serviços e as ações de saúde prestad
 
 II - propor e aprovar medidas para aperfeiçoar o planejamento, a organização, a avaliação e o controle das ações e dos serviços de saúde destinados aos ostomizados;
 
-III - solicitar e ter acesso às informações de caráter técnico-administrativo, econômico- financeiro e operacional;
+III - solicitar e ter acesso às informações de caráter técnico-administrativo, econômico-financeiro e operacional;
 
 IV - examinar propostas, denúncias e queixas, encaminhadas por qualquer pessoa ou entidade, e a elas responder;
 

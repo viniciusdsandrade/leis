@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saosalvadordotocantins.to.leg.br/norma/92"
 fonte_texto: "https://sapl.saosalvadordotocantins.to.leg.br/media/sapl/public/normajuridica/2025/92/emenda_lom_no_01-2025-lei_organica.pdf"
 sha256_fonte: "4bfa3c84352c9f2c26fab6f6b531e1d9bf3d4f6eb71e33d12afb24ba1ebb6e20"
-sha256_texto: "9163b3c2999882247e61f91aef46ad2c578229f010a7b9781736dc03c4ad1d23"
+sha256_texto: "5245302e0f0093975596246a795627ee5aa07399474f1887c01f0e092e83b7c4"
 baixado_em: "2026-10-16"
 ---
 
@@ -167,13 +167,13 @@ ESTADO DO TOCANTINS PODER LEGISLATIVO CÂMARA MUNICIPAL DE SÃO SALVADOR CNPJ n�
 
 PREÂMBULO
 
-O povo de São Salvador do Tocantins, Estado do Tocantins, invocando a proteção de Deus, inspirado nos princípios constitucionais da República Federativa do Brasil e do Estado do Tocantins, e no ideal de a todos, assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem- estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, promulga, por meio de seus representantes legais, sob a proteção de Deus, a presente Lei Orgânica.
+O povo de São Salvador do Tocantins, Estado do Tocantins, invocando a proteção de Deus, inspirado nos princípios constitucionais da República Federativa do Brasil e do Estado do Tocantins, e no ideal de a todos, assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma sociedade fraterna, pluralista e sem preconceitos, promulga, por meio de seus representantes legais, sob a proteção de Deus, a presente Lei Orgânica.
 
 Endereço: Avenida Afonso Pena, s/nº, Centro, CEP: 77.368-000, São Salvador do Tocantins/TO (63) 3396-1123 - E-mail: camarasaosalvador@hotmail.com
 
 ### TÍTULO I DOS PRINCÍPIOS FUNDAMENTAIS
 
-**Art. 1º** O município de São Salvador do Tocantins – TO, pessoa jurídica de direito público interno, integra, no pleno exercício de sua autonomia política, administrativa e financeira, a República Federativa do Brasil, regendo- se por esta Lei Orgânica e demais leis que adotar, observados os princípios das Constituições da República Federativa do Brasil e do Estado do Tocantins.
+**Art. 1º** O município de São Salvador do Tocantins – TO, pessoa jurídica de direito público interno, integra, no pleno exercício de sua autonomia política, administrativa e financeira, a República Federativa do Brasil, regendo-se por esta Lei Orgânica e demais leis que adotar, observados os princípios das Constituições da República Federativa do Brasil e do Estado do Tocantins.
 
 **§1º** Todo o poder emana do povo, que o exerce diretamente ou por meio de representantes eleitos, nos termos das Constituições da República e do Estado do Tocantins, bem como desta Lei Orgânica.
 
@@ -531,7 +531,7 @@ Página 16 de 149
 
 **Art. 25.** É vedado ao Município:
 
-I – estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+I – estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
 
 II – recusar fé aos documentos públicos;
 
@@ -1289,7 +1289,7 @@ Página 48 de 149
 
 Página 49 de 149
 
-**§4º** decorrendo o prazo de validade da medida provisória fixado neste artigo ou em sendo rejeitada ou perda de sua eficácia, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar- se-ão por ela regidas.
+**§4º** decorrendo o prazo de validade da medida provisória fixado neste artigo ou em sendo rejeitada ou perda de sua eficácia, as relações jurídicas constituídas e decorrentes de atos praticados durante sua vigência conservar-se-ão por ela regidas.
 
 **§5º** Aprovado projeto de lei de conversão alterando o texto original da medida provisória, esta manter-se-á integralmente em vigor até que seja sancionado ou vetado o projeto.
 
@@ -1683,7 +1683,7 @@ XXVIII – exercer, com o auxílio dos Secretários Municipais e demais assessor
 
 XXIX – praticar os demais atos de Administração, nos limites da competência do Executivo;
 
-XXX - prestar à Câmara, dentro de 15 (quinze) dias, prorrogáveis por igual período por justo motivo aceito pelo Plenário da Câmara as informações solicitadas na forma legal, sob pena de cometer infração político- administrativa, nos termos desta Lei Orgânica e do Decreto-lei 201/67;
+XXX - prestar à Câmara, dentro de 15 (quinze) dias, prorrogáveis por igual período por justo motivo aceito pelo Plenário da Câmara as informações solicitadas na forma legal, sob pena de cometer infração político-administrativa, nos termos desta Lei Orgânica e do Decreto-lei 201/67;
 
 Página 66 de 149
 
@@ -2033,7 +2033,7 @@ IX - representar ao Prefeito, sobre reclamações dos moradores e irregularidade
 
 título eleitoral, apresentarem requerimento nesse sentido.
 
-**Art. 127.** A votação será organizada pelo Poder Executivo no prazo de até dois meses após a publicação da aprovação do requerimento, adotando- se sistema eletrônico oficial de apuração se possível.
+**Art. 127.** A votação será organizada pelo Poder Executivo no prazo de até dois meses após a publicação da aprovação do requerimento, adotando-se sistema eletrônico oficial de apuração se possível.
 
 Página 82 de 149
 
@@ -2697,7 +2697,7 @@ Página 110 de 149
 
 **Art. 177.** O município promoverá e incentivará o turismo como fator de desenvolvimento social e econômico.
 
-**Art. 178.** O município assistirá aos trabalhadores rurais em suas obrigações legais, procurando proporcionar-lhes, entre outros benefícios, meios de produção e de trabalho, crédito fácil e preço justo, saúde e bem- estar social.
+**Art. 178.** O município assistirá aos trabalhadores rurais em suas obrigações legais, procurando proporcionar-lhes, entre outros benefícios, meios de produção e de trabalho, crédito fácil e preço justo, saúde e bem-estar social.
 
 **Parágrafo único.** A isenção de impostos às cooperativas depende de lei especial.
 

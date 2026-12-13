@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 = 46 - auxiliar o Instituto Erasmo Braga.
 
-O GOVERNADOR DO ESTADO DA FARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA FARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de C$ 80.000,00 (oitenta mil cruzeiros) para auxiliar a conclusão do edifício próprio do Instituto Erasmo Bra- ga, instalado na cidade de Compina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de C$ 80.000,00 (oitenta mil cruzeiros) para auxiliar a conclusão do edifício próprio do Instituto Erasmo Braga, instalado na cidade de Compina Grande.
 
 **Art. 29** - Este auxílio será executado em duas presta ções trimestrais, de O$ 40.000,00 (quarente mil cruzeiros), cada uma, entrando esta lei en vigor na data de sua publicação.
 
@@ -31,11 +31,11 @@ Joao Jurema (Publicado ro "Diário Oficial" de 12.1.52). " " " """" " " " " " ""
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar para G$ 15.000,00 (quinzo mil cruzciros) a subvenção da " Decola Técnica de Comércio Underwood" (vetada a parte que concede uma subvençao de C$ 12.000,00 (doze mil cruzeiros) ao "Ginámio Nogaa Senhora das Graças", dente Capital,
 
-**Art. 29** - Essa subvenção será paga a razão de duodé- cimo.
+**Art. 29** - Essa subvenção será paga a razão de duodécimo.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíbo, em João Peg
 
-João Jurema VETO PARCIAL A concessão de favôres a estabelecimentos particula- res de ermino justifica-se em face da colaboração que prestam ao poder público na difusão de cultura intelectual. Não deveriam, po rém, êsses favores se destinar à manutençao dos referidos estabe- lecimentos, visto como é o ersino particular uma atividade que compensadoremente remunera aos prorrietários de ginégios e colé - Fios. Mais justificado seria o auxílio para a construçao de edifí cio próprio ou para ampliação de edifício já existente. Essa con- cessão, além de aterder a uma justo recessidade do ensino, não o- neraria o Tesouro com encargos permanentes, que cada vez mais a - gravam as deficiências com que o Istado, infelizmente, ainda man-
+João Jurema VETO PARCIAL A concessão de favôres a estabelecimentos particulares de ermino justifica-se em face da colaboração que prestam ao poder público na difusão de cultura intelectual. Não deveriam, po rém, êsses favores se destinar à manutençao dos referidos estabelecimentos, visto como é o ersino particular uma atividade que compensadoremente remunera aos prorrietários de ginégios e colé - Fios. Mais justificado seria o auxílio para a construçao de edifí cio próprio ou para ampliação de edifício já existente. Essa concessão, além de aterder a uma justo recessidade do ensino, não o- neraria o Tesouro com encargos permanentes, que cada vez mais a - gravam as deficiências com que o Istado, infelizmente, ainda man-
 
 - 48 - tém os seus próprios estabelecimentos de ensino. Ante as razoes ex postas, veto o projeto de lei n° 284/51, na parte que concede subvenção de Cr$ 12.000,00 ao "Ginásio Nossa Senhora das Graças" , desta Capital, por considerar que já não suporta o erário o ônusde novas subvenções, torrando-se assim a sua concessão contrária interesse público. Palácio do Govêrno do Estado da Paraíba, em Jogo Pes-
 
@@ -43,8 +43,8 @@ José Américo GOVERIADOR (Publicado no "Diário Oficial" de 12.1.52).
 
 LEI N° 743, de 19 de março de 1952 Altera limites no Município de Sumé.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os limites do atual Município de Sumé, ao la do oeste, sergo os seguintes: por uma lirha reta até à Fazenda Arei- al, por uma reta até o Serrote Verde, fazerdo ponto na confluên cia do Rio Sucuriú com o Riacho Carirí, seguindo pelo divisor das águas ao lugar "Cacimba de Baixo", pertercente aos Pombórios e, daí, em re ta, a tocar na "Pedra da Bicha", até o divisor de Pernambuco, na Fa- menda Pocinhos que será incluida me Município de Sumé, bem assim, a Pazenda Amporo, de propriedade de Joño Reinaldo.
+**Art. 19** - Os limites do atual Município de Sumé, ao la do oeste, sergo os seguintes: por uma lirha reta até à Fazenda Areial, por uma reta até o Serrote Verde, fazerdo ponto na confluên cia do Rio Sucuriú com o Riacho Carirí, seguindo pelo divisor das águas ao lugar "Cacimba de Baixo", pertercente aos Pombórios e, daí, em re ta, a tocar na "Pedra da Bicha", até o divisor de Pernambuco, na Fa- menda Pocinhos que será incluida me Município de Sumé, bem assim, a Pazenda Amporo, de propriedade de Joño Reinaldo.
 
 **Art. 2º** - Revogam-se as disposições em contrário.

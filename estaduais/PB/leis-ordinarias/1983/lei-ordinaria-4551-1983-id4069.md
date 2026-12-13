@@ -43,6 +43,6 @@ c) Outros recursos que lhe forem destinados.
 
 **Art. 59** - 0 Tribunal de Justiça do Estado baixara resolução dispondo sobre a forma de movimentação dos recursos do Fundo pelo Colegiado, e sua aplicação.
 
-**Art. 60** - Anualmente, até 31 de março, o Co legiado apresentara ao Tribunal de Contas do Estado a presta- ção de contas do exercicio findo, observadas as normas regula- doras da materia.
+**Art. 60** - Anualmente, até 31 de março, o Co legiado apresentara ao Tribunal de Contas do Estado a prestação de contas do exercicio findo, observadas as normas reguladoras da materia.
 
-**Art. 70** - Esta Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em de 1983; 950 da Proclamação da João Pessoa, 05 de dezembro República. WISON LEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 70** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em de 1983; 950 da Proclamação da João Pessoa, 05 de dezembro República. WISON LEITE BRAGA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça

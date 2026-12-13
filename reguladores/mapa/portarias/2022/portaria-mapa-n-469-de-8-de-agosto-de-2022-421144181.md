@@ -23,7 +23,7 @@ O MINISTRO DE ESTADO DA AGRICULTURA, PECUÁRIA E ABASTECIMENTO, no uso da atribu
 
 **Art. 1º** A Instrução Normativa MAPA nº 8, de 2 de junho de 2005, passa a vigorar com a seguinte alteração:
 
-ANEXO
+“ANEXO
 
 REGULAMENTO TÉCNICO DE IDENTIDADE E QUALIDADE DA FARINHA DE TRIGO
 
@@ -43,7 +43,7 @@ REGULAMENTO TÉCNICO DE IDENTIDADE E QUALIDADE DA FARINHA DE TRIGO
 
 ..................................................................................................................................
 
-........................................................................................................................... (NR)
+...........................................................................................................................” (NR)
 
 **Art. 2º** Esta Portaria entra em vigor em 1º de setembro de 2022.
 

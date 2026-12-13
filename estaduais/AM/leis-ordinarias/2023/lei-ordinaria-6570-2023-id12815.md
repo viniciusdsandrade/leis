@@ -33,7 +33,7 @@ I – VETADO;
 
 II – profissional ledor para auxiliar na leitura das provas, se solicitado pelo candidato;
 
-III – profissional transcritor para auxiliar na escrita e preenchimento do cartão- resposta, se solicitado pelo candidato;
+III – profissional transcritor para auxiliar na escrita e preenchimento do cartão-resposta, se solicitado pelo candidato;
 
 IV – sala diferenciada para os candidatos com TDAH ou Dislexia que solicitarem profissionais ledor ou transcritor.
 

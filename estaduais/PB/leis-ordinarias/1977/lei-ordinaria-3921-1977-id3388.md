@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.921 , de 10 de de 1977 outubro Dá denominação ao Hospi- tal Distrital de Itaporanga.
+LEI N.° 3.921 , de 10 de de 1977 outubro Dá denominação ao Hospital Distrital de Itaporanga.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

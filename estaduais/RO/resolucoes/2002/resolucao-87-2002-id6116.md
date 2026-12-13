@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 087/02
 
-Transfere, eventualmente, a sede do Poder Legislati- vo para o fim que menciona.
+Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a seguinte Resolução:
 

@@ -7,11 +7,11 @@ data: "1994-10-26"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 0964/1994 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_8_19941026_1.html\" target=\"_blank\" >Norma_8_19941026_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 0964/1994 Norma_8_19941026_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_8_19941026_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27845"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2008.pdf"
 sha256_fonte: "fce343d254b15913305de89287b45db2cfb9baaebe0fdf29949bca8710679c54"
-sha256_texto: "39c1f5b868288bdfa90f4a26ae31f3110692a84cf679824bc31ab2b3a22537d0"
+sha256_texto: "c101c335ebe7eae0a67de4cfed1dc4c9e4c59c3fa1fc241e5523aea04270113e"
 baixado_em: "2026-10-28"
 ---
 
@@ -35,7 +35,7 @@ EMENDA À LEI ORGÂNICA Nº 08
 
 **Art. 1º.** Da nova redação ao art. 150 da Lei Orgânica do Municipio de Porto Alegre, como segue:
 
-“Art. 150. Sofrerao penalidades de multa atê a cassação do alvará de instalação e funcionamento os estabelecimentos de pessoas físicas ou ju- rídicas que, no território do Município, pratiquem ato de discriminação ra- cial; de genero; por orientação sexual, étnica ou religiosa; em razão de nas Cimento; de idade; de estado civil; de trabalho rural ou urbano; de filoso- fia ou convicção politica; de deficiência fisica, imunologica, sensorial ou mental; de cumprimento de pena; cor ou em razão de qualquer particularidade ou condição.”
+“Art. 150. Sofrerao penalidades de multa atê a cassação do alvará de instalação e funcionamento os estabelecimentos de pessoas físicas ou jurídicas que, no território do Município, pratiquem ato de discriminação racial; de genero; por orientação sexual, étnica ou religiosa; em razão de nas Cimento; de idade; de estado civil; de trabalho rural ou urbano; de filosofia ou convicção politica; de deficiência fisica, imunologica, sensorial ou mental; de cumprimento de pena; cor ou em razão de qualquer particularidade ou condição.”
 
 **Art. 2º.** Esta Emenda a Lei Organica entra em vigor na data de sua publicação. ,
 

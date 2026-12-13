@@ -41,7 +41,7 @@ GOVERNO DO ESTADO DA PARAfBA Fls. 02
 
 LEI NQ 5.194 , de 08 de novembro de 1989
 
-Art. 6Q - Fica classifi cado no Símbolo DETC-1 o cargo em Comissão de Procurad or Geral do Tribuna l.
+Art. 6Q - Fica classificado no Símbolo DETC-1 o cargo em Comissão de Procurad or Geral do Tribuna l.
 
 **Art. 79** - As despesas decorre ntes da aplicaçã o desta Lei correrao à conta da dotação própria consigna da no Orç~
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEIN° 694 , DE 27 DE DEZEMBRO DE 1996. Dispõe sobre a Lei n° 349, de 18 de de- zembro de 1991, e dá outra providências.
+LEIN° 694 , DE 27 DE DEZEMBRO DE 1996. Dispõe sobre a Lei n° 349, de 18 de dezembro de 1991, e dá outra providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa de
 
 #### CAPÍTULO I Da Denominação, Sede, Foro e Finalidade
 
-**Art. 1°** - Fica criada a Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, entidade de direito público, com autonomia técnica, administrativa e financeira, vinculada à Secretaria de Estado da Educação, com fins não lucrativos, regida por esta Lei e pela legislação aplicável à Fundações, com a finalidade de formular e desen- volver a política cultural e turística do Estado.
+**Art. 1°** - Fica criada a Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, entidade de direito público, com autonomia técnica, administrativa e financeira, vinculada à Secretaria de Estado da Educação, com fins não lucrativos, regida por esta Lei e pela legislação aplicável à Fundações, com a finalidade de formular e desenvolver a política cultural e turística do Estado.
 
-**Art. 2°** - A Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, tem sede e foro na cidade de Porto Velho, Capital no Estado de Rondônia, com prazo de duração indeterminado, cuja sigla FUNCETUR, equivale à expressão Funda- ção Cultural e Turística do Estado de Rondônia, para efeitos legais, como designação da entidade.
+**Art. 2°** - A Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, tem sede e foro na cidade de Porto Velho, Capital no Estado de Rondônia, com prazo de duração indeterminado, cuja sigla FUNCETUR, equivale à expressão Fundação Cultural e Turística do Estado de Rondônia, para efeitos legais, como designação da entidade.
 
 #### CAPÍTULO II
 
@@ -39,35 +39,35 @@ III - preservar, inclusive com uso da força policial quando necessário, docume
 
 Oficia Diário Pulicado no 1º 366300 dia 27112 496
 
-para seu enriquecimento pelo acréscimo e/ou restauração de bens de valor artístico ou his- tórico;
+para seu enriquecimento pelo acréscimo e/ou restauração de bens de valor artístico ou histórico;
 
 IV - criar e coordenar um programa editorial que cuide da edição de obras, documentos, estudos e pesquisas de relevante valor cultural e/ou histórico;
 
-V - promover a museologia, por intermédio do levantamento e tom- bamento dos acervos existentes no Estado, para classificá-los e conservá-los como demons- tração dos nossos valores históricos-culturais;
+V - promover a museologia, por intermédio do levantamento e tombamento dos acervos existentes no Estado, para classificá-los e conservá-los como demonstração dos nossos valores históricos-culturais;
 
-VI - criar programa de defesa do patrimônio histórico e cultural desti- nados à conscientização e participação da sociedade social civil;
+VI - criar programa de defesa do patrimônio histórico e cultural destinados à conscientização e participação da sociedade social civil;
 
 VII - promover e divulgar seus objetivos, bem como o das políticas educacional e cultural dos Governos Estadual e Federal;
 
-VIII - formular e implantar uma política de turismo, com ênfase no ecoturismo, em parceria com órgãos Federais, entidades representativas do setor e a socie- dade em geral;
+VIII - formular e implantar uma política de turismo, com ênfase no ecoturismo, em parceria com órgãos Federais, entidades representativas do setor e a sociedade em geral;
 
-IX - promover o turismo através de estudos de insenções e incentivos, qualificação de mão-de-obra e educação da população sobre os benefícios da indústria turís- tica;
+IX - promover o turismo através de estudos de insenções e incentivos, qualificação de mão-de-obra e educação da população sobre os benefícios da indústria turística;
 
-X - fomentar os investimentos necessários ao setor turístico, inclusive em parceria com a iniciativa privada, buscando aumentar a oferta de produtos turísticos, a urbanização, o paisagismo, as estradas, enfim toda e qualquer infra-estrutura capaz de viabi- lizar os locais de interesse turístico. CAPITULO III Do Patrimônio e da Receita
+X - fomentar os investimentos necessários ao setor turístico, inclusive em parceria com a iniciativa privada, buscando aumentar a oferta de produtos turísticos, a urbanização, o paisagismo, as estradas, enfim toda e qualquer infra-estrutura capaz de viabilizar os locais de interesse turístico. CAPITULO III Do Patrimônio e da Receita
 
 **Art. 4°** - O patrimônio da Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, será constituído:
 
-I - pelo imóvel onde se encontra instalado o Museu Estadual de Ron- dônia, com todos os seus pertences, acervos, mobiliário e equipamentos;
+I - pelo imóvel onde se encontra instalado o Museu Estadual de Rondônia, com todos os seus pertences, acervos, mobiliário e equipamentos;
 
 II - pelos pertences, mobiliário, acervo e equipamentos do Museu- Laboratório de Arqueologia de Rondônia;
 
 III - pelos pertences, acervos, mobiliário e equipamentos do extinto Departamento de Cultura;
 
-IV - pelo imóvel onde se encontra instalado o Museu das Comunica- ções "Cândido Mariano da Silva Rondon", no Município de Ji-Paraná, com todos os seus pertences, acervos, mobiliário e equipamentos;
+IV - pelo imóvel onde se encontra instalado o Museu das Comunicações "Cândido Mariano da Silva Rondon", no Município de Ji-Paraná, com todos os seus pertences, acervos, mobiliário e equipamentos;
 
 V - pelo imóvel pertencente ao Governo do Estado, sito à Avenida Presidente Dutra, 3004 - Centro, em Porto Velho;
 
-VI - pelo imóvel onde se encontra instalada a Biblioteca Pública Esta- dual "Dr. José Pontes Pinto", com todos os seus pertences, mobiliário e equipamentos;
+VI - pelo imóvel onde se encontra instalada a Biblioteca Pública Estadual "Dr. José Pontes Pinto", com todos os seus pertences, mobiliário e equipamentos;
 
 VII - pelo imóvel pertencente ao Governo do Estado, onde funciona a Galeria Arte-Centro, sito à Avenida sete de setembro, 488 - Centro, em Porto Velho;
 
@@ -79,7 +79,7 @@ X - pelos pertences, mobiliários e equipamentos do Conservatório Musical do Es
 
 XI - pelos bens e direitos que venham a ser adquiridos com recursos próprios;
 
-XII - pelo imóvel pertencente ao Governo do Estado, sito à Av. Car- los Gomes, s/n - Caiari - Espaço Cultural de Artes Plásticas ora denominado Ivan Marrocos, em Porto Velho.
+XII - pelo imóvel pertencente ao Governo do Estado, sito à Av. Carlos Gomes, s/n - Caiari - Espaço Cultural de Artes Plásticas ora denominado Ivan Marrocos, em Porto Velho.
 
 **§ 1°** - Os bens e direitos da Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, serão utilizados somente para consecução dos seus objetivos.
 
@@ -89,25 +89,25 @@ XII - pelo imóvel pertencente ao Governo do Estado, sito à Av. Car- los Gomes,
 
 I - dotação consignada anualmente no orçamento do Estado;
 
-II - doações, auxílio e subvenções que lhe foram concedidas pela Uni- ão, Estados e Municípios ou qualquer entidades pública ou privada;
+II - doações, auxílio e subvenções que lhe foram concedidas pela União, Estados e Municípios ou qualquer entidades pública ou privada;
 
 III - remuneração por serviços prestados decorrentes de acordos, convênios, contratos ou assistência técnica;
 
-IV - recursos provenientes de fundos destinados à execução de pro- gramas específicos;
+IV - recursos provenientes de fundos destinados à execução de programas específicos;
 
 V - doações e contribuições de pessoas físicas ou jurídicas de direito público e de direito privado;
 
 VI - saldos financeiros apurados em balanço;
 
-VII - renda de outras origens, como as de bilheterias, assinatura de festivais, temporada artística, eventos culturais e turísticos promovidos pela Fundação Cul- tural e Turística do Estado de Rondônia - FUNCETUR;
+VII - renda de outras origens, como as de bilheterias, assinatura de festivais, temporada artística, eventos culturais e turísticos promovidos pela Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR;
 
-VIII - rendas próprias provenientes de aplicação rentável do seu pa- trimônio;
+VIII - rendas próprias provenientes de aplicação rentável do seu patrimônio;
 
-IX - resultado de operações de crédito, juros bancários, rendas even- tuais ou receitas oriunda de serviços específicos;
+IX - resultado de operações de crédito, juros bancários, rendas eventuais ou receitas oriunda de serviços específicos;
 
 X - receita proveniente de exploração e/ou aluguel de espaços;
 
-XI - receitas oriundas de concessões para realização de eventos, pro- paganda e publicidade nos órgãos ou com o aval da Fundação.
+XI - receitas oriundas de concessões para realização de eventos, propaganda e publicidade nos órgãos ou com o aval da Fundação.
 
 #### CAPÍTULO IV Da Estrutura Básica, Composição, e Competência dos Órgãos
 
@@ -129,39 +129,39 @@ VII - Diretoria de Turismo.
 
 **Parágrafo único** - O Estatuto da Fundação detalhará sua estrutura básica.
 
-**Art. 7°** - O Conselho Curador será composto de 7 (sete) membros e respectivos suplentes, com mandato de 02 (dois) anos, nomeados pelo Governador do Esta- do entre pessoas de ilibada reputação e notória competência nas finalidades da Fundação.
+**Art. 7°** - O Conselho Curador será composto de 7 (sete) membros e respectivos suplentes, com mandato de 02 (dois) anos, nomeados pelo Governador do Estado entre pessoas de ilibada reputação e notória competência nas finalidades da Fundação.
 
-**Parágrafo único** - O mandato do membros e suplentes poderá ser re- novado.
+**Parágrafo único** - O mandato do membros e suplentes poderá ser renovado.
 
 **Art. 8°** - A Comissão de contas será integrada por 03 (três) membros e respectivos suplentes nomeados pelo Governador do Estado com mandato de 02 (dois) anos, podendo haver recondução.
 
-**Art. 9°** - A Diretoria Executiva será composta de 05 (cinco) membros, compreendendo o Presidente, o Secretário-Executivo, o Diretor de Cultura, o Diretor de Turismo e o Diretor Administrativo-Financeiro, todos nomeados pelo Governador do Esta- do.
+**Art. 9°** - A Diretoria Executiva será composta de 05 (cinco) membros, compreendendo o Presidente, o Secretário-Executivo, o Diretor de Cultura, o Diretor de Turismo e o Diretor Administrativo-Financeiro, todos nomeados pelo Governador do Estado.
 
 **Art. 10** - As competências do Conselho Curador, da comissão de contas, do Presidente e da Diretoria-Executiva, serão fixadas no Estatuto da Fundação.
 
-**Art. 11** - A Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, terá quadro de pessoal e plano de carreira próprio tendo, o Governo do Esta- do o prazo máximo de 60 (sessenta) dias para apresentar projeto de lei com esta finalidade. CAPITULO V Do Orçamento e Finanças
+**Art. 11** - A Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, terá quadro de pessoal e plano de carreira próprio tendo, o Governo do Estado o prazo máximo de 60 (sessenta) dias para apresentar projeto de lei com esta finalidade. CAPITULO V Do Orçamento e Finanças
 
 **Art. 12** - O exercício financeiro da Fundação coincidirá com o ano civil.
 
-**Art. 13** - Para fazer face às despesas de implantação do Departamento de Turismo e obtenção de recursos destinados ao Ecoturismo e a preservação do patrimônio cultural, em especial da Estrada de Ferro Madeira-Mamoré, serão concedidos recursos adi- cionais para custeio e investimento.
+**Art. 13** - Para fazer face às despesas de implantação do Departamento de Turismo e obtenção de recursos destinados ao Ecoturismo e a preservação do patrimônio cultural, em especial da Estrada de Ferro Madeira-Mamoré, serão concedidos recursos adicionais para custeio e investimento.
 
 **Parágrafo único** - No caso específico de convênios para repasses de recursos da União, fica o Poder Executivo autorizado à conceder recursos complementares adicionais no limite das contrapartidas.
 
-**Art. 14** - A fiscalização financeira e orçamentária atendera as disposi- ções constitucionais e a legislação em vigor relativas às fundações.
+**Art. 14** - A fiscalização financeira e orçamentária atendera as disposições constitucionais e a legislação em vigor relativas às fundações.
 
 #### CAPÍTULO VI Das Disposições Gerais
 
 **Art. 15** - O Estatuto da Fundação Cultural e Turismo do Estado de Rondônia - FUNCETUR, regulamentará sua organização administrativa, funcionamento, criação de serviços, atribuições específicas dos dirigentes, bem como a definição de suas responsabilidades no desempenho da função.
 
-**Parágrafo único** - Poderá, com objetivo de cumprir suas finalidades, a Fundação Cultural e Turismo do Estado de Rondônia - FUNCETUR criar órgãos em qual- quer município do Estado.
+**Parágrafo único** - Poderá, com objetivo de cumprir suas finalidades, a Fundação Cultural e Turismo do Estado de Rondônia - FUNCETUR criar órgãos em qualquer município do Estado.
 
-**Art. 16** - Os servidores postos à disposição da Fundação manterão o regime jurídico de seus órgãos de origem podendo obter complementação salarial e/ou gra- tificação dentro dos critérios da legislação em vigor.
+**Art. 16** - Os servidores postos à disposição da Fundação manterão o regime jurídico de seus órgãos de origem podendo obter complementação salarial e/ou gratificação dentro dos critérios da legislação em vigor.
 
-**Art. 17** - Aplicam-se à Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, todas as prerrogativas, insenções, favores fiscais e demais vanta- gens dos serviços públicos estaduais extensivos aos seus bens e rendas.
+**Art. 17** - Aplicam-se à Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, todas as prerrogativas, insenções, favores fiscais e demais vantagens dos serviços públicos estaduais extensivos aos seus bens e rendas.
 
 **Art. 18** - Incorporam-se a Fundação Cultural e Turística do Estado de Rondônia - FUNCETUR, os direitos provenientes de diplomas legais que não contrariem a presente Lei criados em favor da Fundação Cultural ora modificada para Fundação Cultural e Turística do Estado de Rondônia.
 
-**Art. 19** - Até a aprovação de nova Lei que regule os cargos em co- missão, fica criado o cargo de Diretor de Turismo, símbolo CDS-5, e incorporados os CDS e Funções Gratificadas criadas por Lei para Fundação Cultural do Estado de Rondônia.
+**Art. 19** - Até a aprovação de nova Lei que regule os cargos em comissão, fica criado o cargo de Diretor de Turismo, símbolo CDS-5, e incorporados os CDS e Funções Gratificadas criadas por Lei para Fundação Cultural do Estado de Rondônia.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

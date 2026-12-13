@@ -17,11 +17,11 @@ aovÊRNO DA PARAi'BA
 
 LEI N. 540 de 10 de .et1tublV" · de 19 51.
 
-- Concede pensa0 a D. Joana Jai- , , me Cordeiro, viuva do ex-soldado my sico da POlicia Bilitar Jtil10 Fran- cisco Cordeiro.
+- Concede pensa0 a D. Joana Jai- , , me Cordeiro, viuva do ex-soldado my sico da POlicia Bilitar Jtil10 Francisco Cordeiro.
 
-o Governador do Estado da Paralba, Faço eaber que o Po~er Legislativo decre- ta e eu sanciono a seguinte Lei:
+o Governador do Estado da Paralba, Faço eaber que o Po~er Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. la - Fica concedida a D. Joana Jaime Cordeiro, vitiva do ex- soldado mtisico da Polic1a Hlli tar do Estado, Jtilio Francisco Cordeiro, a pensão mensal de •••• ~ 250,00 (duzentos e cinquenta cruzeiros).
+Art. la - Fica concedida a D. Joana Jaime Cordeiro, vitiva do ex-soldado mtisico da Polic1a Hlli tar do Estado, Jtilio Francisco Cordeiro, a pensão mensal de •••• ~ 250,00 (duzentos e cinquenta cruzeiros).
 
 **Art. 20** - Esta Lei entrar~ em vigôr na d~
 

@@ -19,7 +19,7 @@ GOVERNO DO ESTADO DÉ RONDÔNIA Gabinete do Governador DE DEZEMBRO DE 1994. • 
 
 LEI NO
 
-Institui o Curso de Reciclagem Periódica Obrigatória para Ofi ciais e Praças da Polícia Mili tar.
+Institui o Curso de Reciclagem Periódica Obrigatória para Oficiais e Praças da Polícia Mili tar.
 
 O GOVERNADOR DO ESTADO DE RONDONIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a se guinte Lei:
 

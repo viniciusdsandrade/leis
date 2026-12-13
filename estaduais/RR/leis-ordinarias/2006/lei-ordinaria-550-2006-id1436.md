@@ -27,7 +27,7 @@ Art. Io O Estado promoverá, por meio de sistema associativo e solidário, assen
 
 § 2o Para os fins desta Lei, considera-se sistema associativo e solidário o condomínio e a sociedade cooperativa.
 
-§ 3o A área na qual será localizado o pólo hortifrutigranjeiro deve contar com infra- estrutura de energia elétrica, recursos hídricos localizados dentro ou nas proximidades da área e ser adequado às atividades agropecuárias.
+§ 3o A área na qual será localizado o pólo hortifrutigranjeiro deve contar com infra-estrutura de energia elétrica, recursos hídricos localizados dentro ou nas proximidades da área e ser adequado às atividades agropecuárias.
 
 **Art. 3o** O núcleo urbano do pólo hortifrutigranjeiro constituir-se-á de um conjunto habitacional de pequenas casas, 01 (um) galpão destinadp^narmazenagem de produtos e equipamentos, além de um centro comunitário e uma escol
 

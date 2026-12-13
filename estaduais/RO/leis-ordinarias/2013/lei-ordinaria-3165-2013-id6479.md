@@ -79,7 +79,7 @@ VI - distribuição automática do processo à autoridade julgadora competente.
 
 **§ 3°** do artigo 132, com a seguinte redação: ẠạồArt. 87
 
-**§ 3º.** Os prazos processuais serão contínuos excluindo-se, na contagem, o dia do início e incluindo- se o dia do vencimento.
+**§ 3º.** Os prazos processuais serão contínuos excluindo-se, na contagem, o dia do início e incluindo-se o dia do vencimento.
 
 **Art. 132** ters
 

@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.789 da 7 de fevereiro de 19 62 Autoriza a abertura do crédito eg pecial de 0$100.000,00, a Associaçao dos Críticos Cinenatográficos da Parei 03 •
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$100.000,00 (cem nil cruzeiros) através de Secretaria de Educação e Cultura, para a Associaçno dos Crí ticos Cinematográficos da Paraíba, realizar o documentário ci- nematográfico "Os Romeiros da Guia".
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$100.000,00 (cem nil cruzeiros) através de Secretaria de Educação e Cultura, para a Associaçno dos Crí ticos Cinematográficos da Paraíba, realizar o documentário cinematográfico "Os Romeiros da Guia".
 
 **Art. 2º** - Esta lei entrerá en vigor na á te de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Poraíba, em João Pes soa, 7 de fevereiro de 1962; 73º da Proclamação da República.

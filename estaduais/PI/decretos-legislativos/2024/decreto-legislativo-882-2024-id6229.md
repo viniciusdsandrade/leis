@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 20 de junho de
 
-DECRETO LEGISLATIVO Nº 882 DE 18 DE JUNHO DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Sr. Tales Gabriel Carvalho Resende​.
+DECRETO LEGISLATIVO Nº 882 DE 18 DE JUNHO DE 2024 Outorga a Medalha do Mérito Legislativo do Piauí ao Sr. Tales Gabriel Carvalho Resende.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que a Assembleia Legislativa do estado do Piauí, nos termos da Resolução nº175/1991, aprovou e eu, promulgo o seguinte:
 
@@ -45,7 +45,7 @@ Senhor Tales Gabriel Carvalho Resende,
 
 Ao cumprimentá-lo, comunico a Vossa Senhoria que acolhendo proposição do Deputado Gessivaldo Isaías, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, e em consonância com o Regimento Interno desta Casa Legislativa, conceder ao nobre Engenheiro Mecânico e Escrivão de Polícia, em reconhecimento aos relevantes serviços prestados ao Estado do Piauí, a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 882, de 18 de junho de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4405"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4446/text"
 sha256_fonte: "504d15c7b74f8b349bb7ec888386983e28ab77b5417e81a944a95eae81d017ea"
-sha256_texto: "76f6cf427408b50d10357a26a9a4d64f3616aa0deb763efe3dddf2f7533c0961"
+sha256_texto: "267b59ca9df9ba14e0a9ab1739893e55ffe5e1349c6409c6b9f7eba3954f3c92"
 capturado_em_fonte: "2026-10-27T22:03:46.713611-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica denominada de Rua RENATO JOSÉ DE SENA a atual Rua 03, localizada no loteam
 
 Art. 2º.
 
-Esta Lei entrará em vigor na data de sua pu­blicação.
+Esta Lei entrará em vigor na data de sua publicação.
 
 
 Art. 3º.

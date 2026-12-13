@@ -47,7 +47,7 @@ PETIÇÃO(ÕES) / EXPEDIENTE(S)
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Microcateter Rebar
+Microcateter Rebar™
 
 25351.481319/2014-16 / 10349000460
 
@@ -77,7 +77,7 @@ LÂMINAS DE CORRIDA ÖSSUR
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-TRUETOME ESFINCTERÓTOMO PARA CANULAÇÃO
+TRUETOME™ ESFINCTERÓTOMO PARA CANULAÇÃO
 
 25351.311204/2013-31 / 10341350760
 
@@ -89,7 +89,7 @@ TRUEtome Preloaded Esfincterótomo para Canulação
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 5053065228
 
-TRUETOME ESFINCTERÓTOMO PARA CANULAÇÃO
+TRUETOME™ ESFINCTERÓTOMO PARA CANULAÇÃO
 
 25351.311204/2013-31 / 10341350760
 
@@ -299,7 +299,7 @@ ID HPA XT SOFTWARE
 
 Halma Saúde e Ótica do Brasil Importação Exportação e Distribuição Ltda / 13.640.053/0001-19
 
-Oscar 2
+Oscar 2™
 
 25351.214046/2017-45 / 80891620038
 

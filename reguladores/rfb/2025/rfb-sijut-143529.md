@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143529
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143529/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143529"
-sha256_texto: "13fc56d0056bdaed784680327a71f22e23749f9c7ec5b780441c24bb1313b49b"
+sha256_texto: "36cc388ec117717b2837383ce0b612c49acb612070b09783777372414b25f454"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 61, de 27 de março de 2025
@@ -89,7 +89,7 @@ serão atribuídas a seus titulares, em substituição às extintas, na proporç
 
 19. Por outro lado, a Instrução Normativa RFB nº 1.700, de 14 de março de 2017, que dispõe sobre a determinação e o pagamento do imposto sobre a renda e da contribuição social sobre o lucro líquido das pessoas jurídicas, ao tratar em seu art. 214 das pessoas jurídicas que poderão optar pelo regime de tributação com base no lucro presumido, no § 4º deste artigo, veda essa possibilidade de opção pelas pessoas jurídicas resultantes de evento de incorporação ou fusão enquadradas nas disposições contidas no art. 59, in verbis:
 
-**Art. 214.** As pessoas jurídicas não enquadradas nas disposições contidas no art. 59, cuja receita total no ano-calendário anterior tenha sido igual ou inferior a R$ 78.000.000,00 (setenta e oito milhões de reais) ou a R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses de atividade no ano- calendário anterior, quando for inferior a 12 (doze) meses, poderão optar pelo regime de tributação com base no lucro presumido. (...)
+**Art. 214.** As pessoas jurídicas não enquadradas nas disposições contidas no art. 59, cuja receita total no ano-calendário anterior tenha sido igual ou inferior a R$ 78.000.000,00 (setenta e oito milhões de reais) ou a R$ 6.500.000,00 (seis milhões e quinhentos mil reais) multiplicado pelo número de meses de atividade no ano-calendário anterior, quando for inferior a 12 (doze) meses, poderão optar pelo regime de tributação com base no lucro presumido. (...)
 
 **§ 4º** Não poderão optar pelo regime de tributação com base no lucro presumido as pessoas jurídicas resultantes de evento de incorporação ou fusão enquadradas nas disposições contidas no art. 59, ainda que qualquer incorporada ou fusionada
 
@@ -127,7 +127,7 @@ Lei Complementar n° 123, de 2006
 
 Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica: (...)
 
-IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos- calendário anteriores;
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
 
 24. Por fim, informa-se à consulente que o regime de apuração adotado para a apuração da base de cálculo da CSLL deverá ser o mesmo adotado para a apuração do IRPJ, nos termos do art. 57 da Lei nº 8.981, de 1995:
 

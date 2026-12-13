@@ -21,7 +21,7 @@ LEI N. 2.347 de 23 de Setembro de 19 61 Autoriza o Govêrno do Estado a abrir cr
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono seguinte Lei:
 
-**Art. 1º** - É o Govêrno do Estado autorizado a abrir, com vigência em dois exercícios, un crédito es ecial, até a im portância de 0$ 600.000,00 (seiscentos mil cruzeiros), destina- do a ocorrer às despesas con a construção de um Grupo Escolar , de quatro salas, na Vila de Imaculada, do município de Teixeira.
+**Art. 1º** - É o Govêrno do Estado autorizado a abrir, com vigência em dois exercícios, un crédito es ecial, até a im portância de 0$ 600.000,00 (seiscentos mil cruzeiros), destinado a ocorrer às despesas con a construção de um Grupo Escolar , de quatro salas, na Vila de Imaculada, do município de Teixeira.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 23 de Setembro de 1961; 729 dá Froclamação de República.
 

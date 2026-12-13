@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36876"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36876/36876_texto_integral.pdf"
 sha256_fonte: "d4df541caadf2c5c9eee62391278f9702e3f9a72cfb259a1585d1cb54d29bd9d"
-sha256_texto: "206d7b9c8684f99d7059bcadc0526d5286ed57023d443aaa34d0bf23f18383c0"
+sha256_texto: "4dfb3cdf4b0810701d620c16543a18780d0232e65108006e56dba4c2cf99bc2f"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** São consideradas atividades ou operações insalubres aquelas que, por sua natureza, condições ou métodos de trabalho, exponham o servidor a agentes nocivos à saúde, acima dos limites de tolerância fixados em razão da natureza e da intensidade do agente e do tempo de exposição aos seus efeitos.
 
-**Art. 2º** A Prefeitura Municipal tomará por base o quadro de atividades e operações insalubres definidas na Norma Regulamentadora nº 15 e especifi cadas em seus anexos 1, 2, 3, 5, 7, 8, 10, 11, 12, 13 e 14, estabelecidos pela Portaria 3214 de 08 de junho de 1978 do Ministério do Trabalho.
+**Art. 2º** A Prefeitura Municipal tomará por base o quadro de atividades e operações insalubres definidas na Norma Regulamentadora nº 15 e especificadas em seus anexos 1, 2, 3, 5, 7, 8, 10, 11, 12, 13 e 14, estabelecidos pela Portaria 3214 de 08 de junho de 1978 do Ministério do Trabalho.
 
 **Art. 3º** As condições de insalubridade serão consideradas de grau máximo, grau médio e grau mínimo conforme a intensidade de exposição ao agente insalubre, expressas na NR15.
 
@@ -89,19 +89,19 @@ II - com a utilização de equipamento de proteção individual.
 
 **Art.13** O valor pago ao servidor a título de periculosidade será eliminado quando cessado o risco à sua saúde e integridade física, nos termos da Norma Regulamentadora n° 16.
 
-**Art. 14** O exercício do trabalho em condições de periculosidade assegura ao trabalhador a percepção de adicional de 30% (trinta por cento), incidente sobre seu vencimento base, sem os acréscimos resultantes de gratifi cações, prêmios e outros adicionais que componham sua remuneração.
+**Art. 14** O exercício do trabalho em condições de periculosidade assegura ao trabalhador a percepção de adicional de 30% (trinta por cento), incidente sobre seu vencimento base, sem os acréscimos resultantes de gratificações, prêmios e outros adicionais que componham sua remuneração.
 
 **Art. 15** O servidor poderá optar por receber o adicional de insalubridade que porventura lhe seja devido no lugar do adicional de periculosidade.
 
 #### CAPÍTULO III Das Disposições Gerais
 
-**Art. 16** É responsabilidade da chefi a imediata conhecer, dentre as áreas e as atividades desenvolvidas pelos servidores que lhes são subordinados, quais as que foram reconhecidas como insalubres, perigosas ou potencialmente nocivas, segundo as especificações da área técnica responsável.
+**Art. 16** É responsabilidade da chefia imediata conhecer, dentre as áreas e as atividades desenvolvidas pelos servidores que lhes são subordinados, quais as que foram reconhecidas como insalubres, perigosas ou potencialmente nocivas, segundo as especificações da área técnica responsável.
 
-**§ 1º** É vedado à chefi a alterar atividade ou local de trabalho de servidor sempre que a mudança envolver atividades ou áreas que impliquem em percepção de adicional de insalubridade ou periculosidade sem a prévia autorização da Secretaria Municipal de Recursos Humanos.
+**§ 1º** É vedado à chefia alterar atividade ou local de trabalho de servidor sempre que a mudança envolver atividades ou áreas que impliquem em percepção de adicional de insalubridade ou periculosidade sem a prévia autorização da Secretaria Municipal de Recursos Humanos.
 
 **§ 2º** A transferência de servidor de atividade ou área de trabalho insalubre ou perigosa para outra sobre a qual não incida o adicional de insalubridade ou periculosidade deverá ser comunicada imediatamente à Secretaria Municipal de Recursos Humanos para análise e atualização do sistema.
 
-**§ 3º** A não adoção, pela chefi a do servidor, das ações previstas nos §§ 1º e 2º deste artigo acarretará a aplicação de medidas administrativas de responsabilização.
+**§ 3º** A não adoção, pela chefia do servidor, das ações previstas nos §§ 1º e 2º deste artigo acarretará a aplicação de medidas administrativas de responsabilização.
 
 **Art. 17** Cabe à área técnica em Segurança e Saúde Ocupacional da Secretaria Municipal de Recursos Humanos a elaboração e manutenção de pareceres técnicos que estipulem a aplicação das normas aos vários ambientes de trabalho da Prefeitura Municipal de Campinas.
 

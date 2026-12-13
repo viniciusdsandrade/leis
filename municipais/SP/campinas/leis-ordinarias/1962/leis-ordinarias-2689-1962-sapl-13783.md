@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13783"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13783/13783_texto_integral.pdf"
 sha256_fonte: "3d148286bd55b1a85b956eb89383284da0565be3fff29735a16598ef36b6cbba"
-sha256_texto: "0ef2af309e4d95aa0e36499c2e9dd707f60770c9b56a4eaf383b2ead89540dc2"
+sha256_texto: "0fe5408ce3b85b3b775f9f14dd26acaae0fc601ecb3f939f238c2fa757f02011"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ CONCEDE PENSÃO A DONA MARIA AMÉLIA DA SILVA
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal a conceder uma pensão mensal equivalente a metade do salário mínimo que sempre viger em CAMPINAS, de acordo com o estabelecido pela Lei Municipal nº2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia, a DONA MARIA AMÉLIA DA SILVA, viúva do ex–servidor, SR. IGNÁCIO SILVA. § Único – A beneficiaria perderá o direito se convolar novas núpcias ou der justa causa à perda do beneficio.
+**Artigo 1º** - Fica a Prefeitura Municipal a conceder uma pensão mensal equivalente a metade do salário mínimo que sempre viger em CAMPINAS, de acordo com o estabelecido pela Lei Municipal nº2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia, a DONA MARIA AMÉLIA DA SILVA, viúva do ex–servidor, SR. IGNÁCIO SILVA. § Único – A beneficiaria perderá o direito se convolar novas núpcias ou der justa causa à perda do beneficio.
 
-**Artigo 2º** ­ As despesas com a execução desta Lei, correrão pôr conta da verba própria do orçamento vigente.
+**Artigo 2º** - As despesas com a execução desta Lei, correrão pôr conta da verba própria do orçamento vigente.
 
-**Artigo 3º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 23 de maio de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 14 de setembro
 
-LEI N.º 3.665 de 19 Concede título de Cidadão Bene- mérito da Paraíba e da outras provi- dências.
+LEI N.º 3.665 de 19 Concede título de Cidadão Benemérito da Paraíba e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

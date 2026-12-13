@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151733
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151733/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151733"
-sha256_texto: "e28320857751f89b69227849d4eb6c1f6628d2e2e5dbccb0bd529d7f146724d7"
+sha256_texto: "ce52199c2595c377a665e27cd299cc0ef867a4b49d06e48fe7556cc1fd0c1edb"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -60,7 +60,7 @@ Classificação da mercadoria: 4. Preliminarmente, saliente-se que os processos 
 
 (RGC/NCM) e a Regra Geral Complementar da Tipi (RGC/Tipi), além dos pareceres de classificação do Comitê do Sistema Harmonizado da Organização Mundial das Aduanas (OMA), dos Ditames do Mercosul, e, subsidiariamente, das Notas Explicativas do Sistema Harmonizado (Nesh), que foram internadas no Brasil por meio do Decreto nº 435, de 27 de janeiro de 1992, e constituem orientações e esclarecimentos de caráter subsidiário que devem ser utilizados para nortear a classificação de mercadorias. Sua versão atual foi aprovada pela IN RFB nº 2.169, de 29 de dezembro de 2023, por força da delegação de competência outorgada pelo art. 1º da Portaria MF nº 91, de 24 de fevereiro de 1994. 6. No caso concreto em exame, está-se diante de produto fabricado em cobre e, portanto, inserido na Seção XV da NCM/SH, que cuida dos metais comuns e suas obras. 7. Na referida Seção, o cobre e suas obras são contemplados pelo Capítulo 74 cujas Nesh, em suas considerações gerais, esclarecem que sua esfera de abrangência compreende não só o cobre e suas ligas, mas também alguns artigos dessas matérias. Assim, a posição 74.12 da NCM/SH apresenta-se como possível abrigo para o produto objeto deste processo, com o texto a seguir reproduzido: 74.12 Acessórios para tubos (por exemplo, uniões, cotovelos, luvas (mangas\*)), de cobre.
 
-8. Ora, o artigo de cobre em exame, cuja função é conectar tubos de um sistema de ar- condicionado, configura um acessório para tubos semelhante aos citados como exemplo no texto
+8. Ora, o artigo de cobre em exame, cuja função é conectar tubos de um sistema de ar-condicionado, configura um acessório para tubos semelhante aos citados como exemplo no texto
 
 da posição NCM/SH 74.12. Portanto, de acordo com a RGI 11, ele deve ser classificado nessa posição, cujos desdobramentos são a seguir relacionados com os respectivos textos: 7412.10.00 De cobre refinado (afinado) 7412.20.00 De ligas de cobre
 

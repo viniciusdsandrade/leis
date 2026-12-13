@@ -40,7 +40,7 @@ Anexo a Carta-Circular nº 141, de 5.9.75
 
 CULTURAS INTERCALADAS EM CAFEZAIS GEADOS — Nome Técnica fornecidas pelo IBC/GERCA.
 
-1.Na seleção das culturas intercalares apropriadas para cada região ou área, deve- se considerar:
+1.Na seleção das culturas intercalares apropriadas para cada região ou área, deve-se considerar:
 
 a) adaptação das culturas às condições de clima e solo;
 

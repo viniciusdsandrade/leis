@@ -346,7 +346,7 @@ c) contratos de financiamento à produção devidamente firmados. (Circ. 1.278-7
 
 26 - As prestações mensais dos contratos de financiamento firmados no âmbito do Sistema Financeiro da Habitação (SFH), que estejam vinculados ao Plano de Equivalência Salarial por Categoria Profissional, são reajustadas nas seguintes bases: (Res. 1.368-1)
 
-a) pela variação acumulada do Índice de Preços ao Consumidor (IPC) que serviu de base ao aumento salarial nas respectivas datas-bases das diversas categorias profissionais, acrescida do coeficiente de ganho real de salários, deduzidos os resíduos salariais de que trata o Ç 4o. do artigo 8° do Decreto-Lei n. 2.335, de 12.06.87, ainda não pagos até a respectiva data- base; (Res. 1.368-1-a; Circ. 1.225-1-a)
+a) pela variação acumulada do Índice de Preços ao Consumidor (IPC) que serviu de base ao aumento salarial nas respectivas datas-bases das diversas categorias profissionais, acrescida do coeficiente de ganho real de salários, deduzidos os resíduos salariais de que trata o Ç 4o. do artigo 8° do Decreto-Lei n. 2.335, de 12.06.87, ainda não pagos até a respectiva data-base; (Res. 1.368-1-a; Circ. 1.225-1-a)
 
 b) pela aplicação do mesmo índice de reajuste automático de salário previsto no caput do artigo 8o. do Decreto-lei n. 2.335, de 12.06.87, para a categoria profissional do mutuário, sempre que ocorrer, no caso de contratos regidos pelas cláusulas de equivalência salarial plena; (Rés. 1.368-J-b)
 

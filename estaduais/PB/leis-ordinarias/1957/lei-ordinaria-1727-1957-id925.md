@@ -15,12 +15,12 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-..... - 57 Im 19/ GOVÊRNO DA PARAÍBA LEl N. 1.727 de 17 de de 1957. Maio Concede auxíl1o ao Giná- sio ¿ẠNossa Senhora de Lourdes" da cidade de Monteiro.
+..... - 57 Im 19/ GOVÊRNO DA PARAÍBA LEl N. 1.727 de 17 de de 1957. Maio Concede auxíl1o ao Ginásio ¿ẠNossa Senhora de Lourdes" da cidade de Monteiro.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedido ao Ginasio Nossa Se- nhora de Lourdes", da cidade de Monteiro, um auxílio de .... @$ 20.000,00 (vinte mil cruzeiros), destinado à construção da "Escola Gratuita Sagrado Coração de Jesusi, para crianças po- bres, anexa ao mencionado Educandario.
+**Art. 1°** - Fica concedido ao Ginasio Nossa Senhora de Lourdes", da cidade de Monteiro, um auxílio de .... @$ 20.000,00 (vinte mil cruzeiros), destinado à construção da "Escola Gratuita Sagrado Coração de Jesusi, para crianças pobres, anexa ao mencionado Educandario.
 
 Art. 2ª - Para ocorrer às despesas decorrente s desta Lei, fica aberto à Secretaria de Educação e Cuatura o crédito especial de @$ 20.000,00 (vinte mi1 cruzeiros), que se rá pago à Madre Diretora do Gináśio supra mencionado.
 
-**Art. 3°** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 17 de Maio de 1957, 698 da Proclamação da Repúb11- temiadidu ca -
+**Art. 3°** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 698 da Proclamação da Repúb11- temiadidu ca -

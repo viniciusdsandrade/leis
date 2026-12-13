@@ -17,9 +17,9 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 065/2009
 
-Dá nova redação ao § 4° do artigo 11 da Cons- tituição Estadual, para disciplinar o exercício de cargo em comissão ou de confiança e de função gratificada na administração pública di- reta e indireta.
+Dá nova redação ao § 4° do artigo 11 da Constituição Estadual, para disciplinar o exercício de cargo em comissão ou de confiança e de função gratificada na administração pública direta e indireta.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a se- guinte Emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional:
 
 **Art. 1°.** O § 4° do artigo 11 da Constituição Estadual passa a vigorar com a seguinte redação:
 

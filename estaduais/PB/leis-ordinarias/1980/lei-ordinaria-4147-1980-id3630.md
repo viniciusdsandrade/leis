@@ -39,4 +39,4 @@ II- Escola Estadual de 29 Grau
 
 a) a unidade que ministre, no todo ou em parte, os antigos cursos clássico, científico e pedagógico.
 
-b) a unidade que ministre as habilitações profissionais, previstas na Lei Federal 5692/71. Levando em consideração o que reza o ar- tigo acima citado e o Colégio Estadual de Alagoa Nova minis tar o Ensino de 10 e 20 Graus sugerimos que a denominação ' passe a ser: ESCOLA ESTADUAL DE 10 e 20 GRAUS "MONSENHOR JO- SE BORGES", da cidade de Alagoa Nova. A consideração superior Lisel da Manarradutra GISELDA NAVARRO DUTRA Secretária
+b) a unidade que ministre as habilitações profissionais, previstas na Lei Federal 5692/71. Levando em consideração o que reza o artigo acima citado e o Colégio Estadual de Alagoa Nova minis tar o Ensino de 10 e 20 Graus sugerimos que a denominação ' passe a ser: ESCOLA ESTADUAL DE 10 e 20 GRAUS "MONSENHOR JOSE BORGES", da cidade de Alagoa Nova. A consideração superior Lisel da Manarradutra GISELDA NAVARRO DUTRA Secretária

@@ -29,21 +29,21 @@ Av. Faquar n° 2562, Bairro: Olaria - Porto Velho/RO CEP: 76.801-189 - Fone: (69
 
 DO-e-ALE/RO ANO XI - N° 105
 
-DECRETO LEGISLATIVO N° 1.840, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor Fábio Rodri- gues Fregona.
+DECRETO LEGISLATIVO N° 1.840, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor Fábio Rodrigues Fregona.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, do Regimento Interno e do
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
 
 Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Cul- tural Professor Amizael Gomes da Silva ao Senhor FA- BIO RODRIGUES FREGONA, pela contribuição cultu- ral na divulgação e apresentação da pesca esportiva no Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor FABIO RODRIGUES FREGONA, pela contribuição cultural na divulgação e apresentação da pesca esportiva no Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-DECRETO LEGISLATIVO N° 1.841, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Le- gislativo à CB PM Isabel Cristi- na Carvalho Holanda Adorno de Oliveira.
+DECRETO LEGISLATIVO N° 1.841, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo à CB PM Isabel Cristina Carvalho Holanda Adorno de Oliveira.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, do Regimento Interno e do
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
 
-Decreto Legislativo n° 591, de 20 de maio de 2015, alte- rado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
+Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°** Fica concedida a Medalha do Mérito Legislativo à CB PM ISABEL CRISTINA CARVALHO HOLANDA ADORNO DE OLIVEIRA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
@@ -51,23 +51,23 @@ Decreto Legislativo n° 591, de 20 de maio de 2015, alte- rado pelos Decretos Le
 
 Autenticidade, integridade e interoperalidade - ICP BRASIL 14/06/2022
 
-DECRETO LEGISLATIVO N° 1.842, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legis- lativo ao CB PM Ricardo Pereira do Nascimento Braga.
+DECRETO LEGISLATIVO N° 1.842, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao CB PM Ricardo Pereira do Nascimento Braga.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, do Regimento Interno e do
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
 
-Decreto Legislativo n° 591, de 20 de maio de 2015, alte- rado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
+Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Le- gislativo ao CB PM RICARDO PEREIRA DO NASCI- MENTO BRAGA, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao CB PM RICARDO PEREIRA DO NASCIMENTO BRAGA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-DECRETO LEGISLATIVO N° 1.843, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Le- gislativo ao 3° SGT PM Ricardo Santos Barroso.
+DECRETO LEGISLATIVO N° 1.843, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao 3° SGT PM Ricardo Santos Barroso.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, do Regimento Interno e do
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
 
-Decreto Legislativo n° 591, de 20 de maio de 2015, alte- rado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
+Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Le- gislativo ao 3° SGT PM RICARDO SANTOS BARRO- SO, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao 3° SGT PM RICARDO SANTOS BARROSO, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

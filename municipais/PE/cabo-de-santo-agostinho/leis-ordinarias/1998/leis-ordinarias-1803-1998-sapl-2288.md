@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2288"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2206/text"
 sha256_fonte: "8697d147ec3f47ef2b6711d52f67420f5348cf22c6aa77563670571bfeec712a"
-sha256_texto: "0266d6c42a9b7fa2fff43738ac10c49a7d5948cb68f9ccdd0c0cce47d61603dd"
+sha256_texto: "d9b9a255c81c16c2d5ac46501ba5656c96a33f1ce6da7e2d57e5bcba0893b52e"
 capturado_em_fonte: "2026-10-27T21:53:20.763946-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.803, de 20 de janeiro de 1998
 
-INSTITUÍ NO CALENDÁRIO OFICIAI DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO A SEMANA DA CONSCIÊNCIA NE­GRA E DÁ OUTRAS PROVIDÊNCIAS.
+INSTITUÍ NO CALENDÁRIO OFICIAI DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO A SEMANA DA CONSCIÊNCIA NEGRA E DÁ OUTRAS PROVIDÊNCIAS.
 
 
 O Prefeito do Município do Cabo de Santo Agostinho faz saber que o poder legislativo aprovou e eu sanciono a seguinte lei:
@@ -109,7 +109,7 @@ relação e gênero.
 
 Parágrafo único
 
-As entidades ligadas as movimento negro do Cabo de Santo Agostinho, planejarão juntamente com o Poder Público, a semana da Consci­ência Negra.
+As entidades ligadas as movimento negro do Cabo de Santo Agostinho, planejarão juntamente com o Poder Público, a semana da Consciência Negra.
 
 
 Art. 3º.

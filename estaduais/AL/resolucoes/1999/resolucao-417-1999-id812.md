@@ -25,13 +25,13 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 168** - As emendas são supressivas, aglutina- tivas, substitutivas, aditivas e modificativas.
 
-**§ 10** - Emenda Supressiva: é a que manda er- radicar qualquer parte da outra proposição.
+**§ 10** - Emenda Supressiva: é a que manda erradicar qualquer parte da outra proposição.
 
-**§ 20** - Emenda Aglutinativa: é a que resulta da fusão de outras emendas ou destas com o tex- to, por transação tendente à aproximação dos respectivos objetos. $ 3º - Emenda Substitutiva: é a apresentada como sucedânea a parte de outra proposição, de- nominando-se "substitutivo" quando alterar, su- bstancial ou formalmente, em seu conjunto; con- sidera-se formal a alteração que vise exclusi- vamente ao aperfeiçoamento da técnica legisla- tiva.
+**§ 20** - Emenda Aglutinativa: é a que resulta da fusão de outras emendas ou destas com o texto, por transação tendente à aproximação dos respectivos objetos. $ 3º - Emenda Substitutiva: é a apresentada como sucedânea a parte de outra proposição, denominando-se "substitutivo" quando alterar, substancial ou formalmente, em seu conjunto; considera-se formal a alteração que vise exclusivamente ao aperfeiçoamento da técnica legislativa.
 
 **§ 49** - Emenda Modificativa: é a que altera a proposição sem a modificar substancialmente.
 
-**§ 50** - Emenda Aditiva: é a que se acrescen- ta a outra proposição
+**§ 50** - Emenda Aditiva: é a que se acrescenta a outra proposição
 
 - (02) -
 
@@ -47,6 +47,6 @@ V - aditivas;
 
 VI - as de Comissão, na ordem dos números anteriores, sobre as dos Deputados.
 
-Parágrafo Único - As subemendas subs- titutivas têm prefência na votação sobre as dos Deputados .
+Parágrafo Único - As subemendas substitutivas têm prefência na votação sobre as dos Deputados .
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ovembro de 1999. ALAGOAS, em Maceió, 30 de COSTA VIANT Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ES- TADO DE ALAGOAS, em Maceió, J de novembro de 1999. JOTA BUARTE Diretor-Gera PALÁCIO TAVARES BASTOS Praça D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas
+**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ovembro de 1999. ALAGOAS, em Maceió, 30 de COSTA VIANT Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, J de novembro de 1999. JOTA BUARTE Diretor-Gera PALÁCIO TAVARES BASTOS Praça D. Pedro II, s/n - Centro - Fone: (082) 221-6600 - CEP: 57.020-908 - Maceió - Alagoas

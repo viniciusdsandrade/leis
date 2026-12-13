@@ -712,7 +712,7 @@ Canulas Descartáveis
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0310801257
 
-Adaptador de Bolha Zero Residual
+Adaptador de Bolha Zero Residual™
 
 25351.033273/2025-48 / 81504799189
 
@@ -928,7 +928,7 @@ CARTUCHOS DE AGULHAS DESCARTÁVEIS PARA MICROAGULHAMENTO
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Cateter de Suporte Dredger
+Cateter de Suporte Dredger™
 
 25351.036310/2025-70 / 80102519305
 

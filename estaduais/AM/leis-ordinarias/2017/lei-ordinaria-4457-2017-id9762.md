@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4457"
 data: 2017-04-12
-ementa: "INSTITUI A POLÍTICA ESTADUAL DE RESÍDUOS SÓLIDOS DO AMAZONAS &#8211; PERS/AM, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI A POLÍTICA ESTADUAL DE RESÍDUOS SÓLIDOS DO AMAZONAS – PERS/AM, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.503"
 fonte: "https://sapl.al.am.leg.br/norma/9762"

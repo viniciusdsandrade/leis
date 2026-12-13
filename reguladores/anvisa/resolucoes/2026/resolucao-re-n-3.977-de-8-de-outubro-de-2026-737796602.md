@@ -322,19 +322,19 @@ WALLSTENT CAROTIDEO MONORAIL
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 0237772264
 
-STENT URETERAL POLARIS ULTRA COM FIO GUIA SENSOR
+STENT URETERAL POLARIS™ ULTRA COM FIO GUIA SENSOR™
 
 25351.467191/2011-41 / 10341350658
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0364015268
 
-STENT URETERAL POLARIS ULTRA COM FIO GUIA SENSOR
+STENT URETERAL POLARIS™ ULTRA COM FIO GUIA SENSOR™
 
 25351.467191/2011-41 / 10341350658
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 0364004266
 
-Vercise GEVIA  - Sistema de Estimulação Cerebral Profunda
+Vercise GEVIA ™ - Sistema de Estimulação Cerebral Profunda
 
 25351.571952/2017-19 / 10341350931
 
@@ -434,13 +434,13 @@ Instrumental Bipolar Versius
 
 CMS PRODUTOS HOSPITALARES LTDA / 03.301.390/0001-28
 
-HANAROSTENT - BENEFIT  STENT BILIAR (NNN) BNHS (APLICAÇÃO PERCUTÂNEA)
+HANAROSTENT - BENEFIT ™ STENT BILIAR (NNN) BNHS (APLICAÇÃO PERCUTÂNEA)
 
 25351.749116/2019-18 / 80065320298
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0630023263
 
-HANAROSTENT - BENEFIT  STENT BILIAR (NNN) BNHS (APLICAÇÃO PERCUTÂNEA)
+HANAROSTENT - BENEFIT ™ STENT BILIAR (NNN) BNHS (APLICAÇÃO PERCUTÂNEA)
 
 25351.749116/2019-18 / 80065320298
 
@@ -450,7 +450,7 @@ HANAROSTENT - BENEFIT  STENT BILIAR (NNN) BNHS (APLICAÇÃO PERCUTÂNEA)
 
 CONVATEC BRASIL LTDA / 09.603.161/0001-44
 
-Curativo Avelle de Terapia por Pressão Negativa (TPN)
+Curativo Avelle™ de Terapia por Pressão Negativa (TPN)
 
 25351.061844/2017-05 / 80523020056
 
@@ -486,7 +486,7 @@ FILTRO MREYE PARA VEIA CAVA TIPO TULIPA DE GUNTHER
 
 EDWARDS LIFESCIENCES COMÉRCIO DE PRODUTOS MÉDICO-CIRÚRGICOS LTDA / 05.944.604/0001-00
 
-VÁLVULA AÓRTICA INSPIRIS RESILIA
+VÁLVULA AÓRTICA INSPIRIS™ RESILIA™
 
 25351.534824/2017-86 / 80219050170
 

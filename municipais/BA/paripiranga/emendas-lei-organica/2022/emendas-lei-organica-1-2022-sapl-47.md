@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.paripiranga.ba.leg.br/norma/47"
 fonte_texto: "https://sapl.paripiranga.ba.leg.br/media/sapl/public/normajuridica/2022/47/emenda_no_01.2022.pdf"
 sha256_fonte: "0bff986c127a7e5346954afd39815c1f81d017099b28659cee3b15b98b2cd610"
-sha256_texto: "54eed12098d926f29913729a8c18ad7e1bd93ec713ee572ceb0ef013632076b4"
+sha256_texto: "166d65f01218bdbdb4436de476004844700332951bd5028009f2ef3886c67492"
 baixado_em: "2026-10-15"
 ---
 
@@ -45,7 +45,7 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE PARIPIRANGA, PROMULGA A SEGUINTE EMENDA 
 
 SEÇÃO DA ELEIÇÃO DA MESA
 
-**Art. 24** Imediatamente após a posse, os vereadores reunir-se-ão sob a presidência do vereador que mais recentemente tenha exercido cargo mais elevado na mesa, ou, na hipótese de inexistir tal situação, do mais votado entre os presentes, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da mesa, composta de um presidente, um vice-presidente, um primeiro- secretário e um segundo-secretário, que ficarão automaticamente empossados.
+**Art. 24** Imediatamente após a posse, os vereadores reunir-se-ão sob a presidência do vereador que mais recentemente tenha exercido cargo mais elevado na mesa, ou, na hipótese de inexistir tal situação, do mais votado entre os presentes, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da mesa, composta de um presidente, um vice-presidente, um primeiro-secretário e um segundo-secretário, que ficarão automaticamente empossados.
 
 **§1°** O mandato da mesa será de 2 (dois) anos, permitida a recondução para o mesmo cargo, na forma do Regimento Interno da Câmara.
 

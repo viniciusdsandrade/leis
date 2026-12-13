@@ -21,7 +21,7 @@ Reco nhec e de Util idad e Púb lica a Fun daçã o Uni vers o e Vida - UNIDA.
 
 O GOV ERN ADO R DO EST ADO DA PAR AÍB A: Faço sabe r que o Pode r Legislativo decr eta e eu sanc10no a segu inte Lei:
 
-Art. lQ - Fica reco nhe cida de Util idad e Púb lica a FUNDAÇÃO UNIVERSO E VIDA - UNIDA, com sede em João Pess oa -Pa raí- ba.
+Art. lQ - Fica reco nhe cida de Util idad e Púb lica a FUNDAÇÃO UNIVERSO E VIDA - UNIDA, com sede em João Pess oa -Pa raíba.
 
 Art. 2Q - Esta Lei entr a em vigo r na data de sua pub l ic.r- ção.
 

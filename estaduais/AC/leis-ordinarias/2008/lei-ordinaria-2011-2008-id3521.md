@@ -59,7 +59,7 @@ I - Preceptoria: a atividade de acompanhamento de residente durante o treinament
 
 II - Preceptor: profissional portador de título de especialista, mestrado ou doutorado, devidamente registrado no conselho de classe correspondente, cujo trabalho corresponderá ao acompanhamento dos residentes, tendo co-responsabilidade pelos seus atos, durante o treinamento em serviços e atividades teóricas.
 
-**Art. 10.** Os preceptores poderão exercer, cumulativamente, as funções de coordenador- geral, secretário executivo e supervisores de programa da COREMS, na forma regimental.
+**Art. 10.** Os preceptores poderão exercer, cumulativamente, as funções de coordenador-geral, secretário executivo e supervisores de programa da COREMS, na forma regimental.
 
 **Art. 11.** Fica criada a gratificação de preceptoria, no âmbito da SESACRE.
 

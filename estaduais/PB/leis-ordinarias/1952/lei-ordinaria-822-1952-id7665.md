@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu san -
 
 **Art. 2º** - A despesa decorrente da presente Lei consta rá dos futuros orçamentos do Estado, a partir do exercício de 1953.
 
-**Art. 32** - Revogan-se as disposições em contrário. Palácio do Govêrro do Estado da Paraíba, em João Pes- soa, 11 de novembro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO João Jurema
+**Art. 32** - Revogan-se as disposições em contrário. Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 11 de novembro de 1952; 64º da Proclamação da República. JOSÉ AMÉRICO João Jurema
 
 LEI Nº 822, de 11 de novembro de 1952. Concede subvençao.
 
@@ -33,7 +33,7 @@ LEI Nº 822, de 11 de novembro de 1952. Concede subvençao.
 
 **Art. 1º** - Fica concedida a subvenção anual de ....... Or$ 24.000,00 (vinte e quatro mil cruzeiros), à ạAssociação da Prote - ção e Assistência à Maternidade e à Infância de Santa Luzia", situada na cidade do mesmo nome.
 
-**Art. 2º** - A despesa decorrente da presente Lei figura rá no orçamento de 1953 e nos que lhe forem subsequentes, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 1l de novembro de 1952; 64º da Proclamaçao da República. JOSE AMÉRICO JOão Jurema
+**Art. 2º** - A despesa decorrente da presente Lei figura rá no orçamento de 1953 e nos que lhe forem subsequentes, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1l de novembro de 1952; 64º da Proclamaçao da República. JOSE AMÉRICO JOão Jurema
 
 """""""""""""
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PROFE
 fonte: "https://sapl.campinas.sp.leg.br/norma/37742"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37742/37742_texto_integral.pdf"
 sha256_fonte: "6bf1352fffe60ac35dbd61ee7fe69535334d32d1f38a5818dd440aab13a7d1c3"
-sha256_texto: "3b78f28c1d57eea3282461bad1bb6989b6ee44ebbac5d8b756c7c792091f96ba"
+sha256_texto: "d3cb21865504b08a8e5da7b37d598a251893c861af7f51f3c9736eb1b900867e"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.713 DE 30 DE OUTUBRO DE 2013 DISPÕE SOBRE A OBRIGATORIEDADE DAS INST
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Art. 1º- As instituições de ensino superior, em observância ao estabelecido pelo Ministério da Educação - MEC, fi cam obrigadas a afi xar em local visível aos alunos, placa ou cartaz com informações sobre a gratuidade na emissão de diploma e histórico escolar fi nal, com os seguintes dizeres: “A EXPEDIÇÃO DO DIPLOMA E HISTÓRICO ESCOLAR FINAL CONSIDERA-SE INCLUÍDA NOS SERVIÇOS EDUCACIONAIS PRESTADOS PELAINSTITUIÇÃO, NÃO ENSEJANDO A COBRANÇA DE QUALQUER VALOR, RESSALVADA A HIPÓTESE DE APRESENTAÇÃO DECORATIVA, COM A UTILIZAÇÃO DE PAPEL OU TRATAMENTO GRÁFICO ESPECIAIS, POR OPÇÃO DO ALUNO” (artigo 32, parágrafo 4º da Portaria Normativa n. 40, de 12 de dezembro de 2007 - Ministério da Educação).
+Art. 1º- As instituições de ensino superior, em observância ao estabelecido pelo Ministério da Educação - MEC, ficam obrigadas a afixar em local visível aos alunos, placa ou cartaz com informações sobre a gratuidade na emissão de diploma e histórico escolar final, com os seguintes dizeres: “A EXPEDIÇÃO DO DIPLOMA E HISTÓRICO ESCOLAR FINAL CONSIDERA-SE INCLUÍDA NOS SERVIÇOS EDUCACIONAIS PRESTADOS PELAINSTITUIÇÃO, NÃO ENSEJANDO A COBRANÇA DE QUALQUER VALOR, RESSALVADA A HIPÓTESE DE APRESENTAÇÃO DECORATIVA, COM A UTILIZAÇÃO DE PAPEL OU TRATAMENTO GRÁFICO ESPECIAIS, POR OPÇÃO DO ALUNO” (artigo 32, parágrafo 4º da Portaria Normativa n. 40, de 12 de dezembro de 2007 - Ministério da Educação).
 
 Art. 2º- O Poder Executivo, através de seu órgão competente, fiscalizará o cumprimento do disposto nesta Lei.
 

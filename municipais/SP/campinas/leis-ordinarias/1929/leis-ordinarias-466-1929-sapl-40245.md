@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/40245"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1929/40245/40245_texto_integral.pdf"
 sha256_fonte: "fcfc7065428a8765677e24efb2a209ffe40404b5767efe88953e1c603b5f6a6a"
-sha256_texto: "2997117324ce7f242ff204c7f9e9f24a6d3b3b1b146945e3f83f88b2972b6142"
+sha256_texto: "6a912f0a4651570769c2eaa15e51357bbca88ab6626a6cdc08d6a4eec3799426"
 baixado_em: "2026-10-30"
 ---
 
@@ -93,9 +93,9 @@ b) Engenheiro Civil . 18:000$000 Engenheiro Architecto ( Reorganizando a Reparti
 
 e) Escripturario Dactylographo . . . . 6:000$000
 
-f) Escripturario e Fiscal de Obras • 6:000$000 Artigo 1." — Fica reorganizada a Repartição de Obras e Via- ção, de accôrdo com as disposições da presente lei.
+f) Escripturario e Fiscal de Obras • 6:000$000 Artigo 1." — Fica reorganizada a Repartição de Obras e Viação, de accôrdo com as disposições da presente lei.
 
 g) Auxiliar 3:000$000
 
-i) Inspector de Estradas 6:000$000 Artigo 2.º — Ficam creados os cargos de 1.º Engenheiro Ci- vil, de 1.° Engenheiro Architecto e de Auxiliar. Campinas. 28 de Novembro de 1929. Artigo 3º — Ficam supprimidos os cargos de Engenheiro Orosimbo Maia. Ajudante e Fiscal de calçamento. Prefeito Municipal.
+i) Inspector de Estradas 6:000$000 Artigo 2.º — Ficam creados os cargos de 1.º Engenheiro Civil, de 1.° Engenheiro Architecto e de Auxiliar. Campinas. 28 de Novembro de 1929. Artigo 3º — Ficam supprimidos os cargos de Engenheiro Orosimbo Maia. Ajudante e Fiscal de calçamento. Prefeito Municipal.
 

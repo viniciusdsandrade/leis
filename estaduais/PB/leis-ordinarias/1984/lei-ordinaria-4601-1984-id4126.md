@@ -21,8 +21,8 @@ LEI N.° 4.601 , de 27 de de 19 84 junho Reconhece de utilidade pública a Funda
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a FUN- DAÇÃO HOSPITALAR DE BARRA DE SÃO MIGUEL, fundada em 10/10/83.
+**Art. 18** - Fica reconhecida de utilidade pública a FUNDAÇÃO HOSPITALAR DE BARRA DE SÃO MIGUEL, fundada em 10/10/83.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 27 de junho de 1984; 969 da Proclamação da República. PA SILVA JOSE ¡ARIOS JÜNIOR GOVERNADOR EM EXERCÍCIO Luiz Sílvio Ramalho Secretario do Interior e Justiça
+**Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 27 de junho de 1984; 969 da Proclamação da República. PA SILVA JOSE ¡ARIOS JÜNIOR GOVERNADOR EM EXERCÍCIO Luiz Sílvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 20 / junho / 7984

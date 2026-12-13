@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 K GOVÊRNO DA PARAIBA de 1966 , de 28 de
 
-LEI N.° 3.413 janeiro Corrige nível de venci- mentos de cargo isolado.
+LEI N.° 3.413 janeiro Corrige nível de vencimentos de cargo isolado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -21,7 +21,7 @@ LEI N. 221, de 20 de de 1948 NOVEMBRO Bleva para ($ 78.000,00 a subvençao conce
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : Art. lº - Fica elevada para setenta e oito mil cruzeiros (' 78.000,00) a subvenção anual concedida , pelo Estado, ao Hospital Regional "Dr. Sá Andrade" de Sapé.
 
-**Art. 2º** - A despesa decorrente da majoração o ra proposta deverá correr por conta do Capítulo 40 - Gabi- nete do Secretário, Inciso - Verba 8484 - 4 - Despesas D1- versas, Consignação 4? - Auxílios em geral - Instituiçõ es Hospitalares.
+**Art. 2º** - A despesa decorrente da majoração o ra proposta deverá correr por conta do Capítulo 40 - Gabinete do Secretário, Inciso - Verba 8484 - 4 - Despesas D1- versas, Consignação 4? - Auxílios em geral - Instituiçõ es Hospitalares.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas todas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de novembro de 1948; 60º da Proclamação da República. Паліло вмітання CCT
 

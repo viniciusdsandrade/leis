@@ -101,7 +101,7 @@ XIV - dar posse aos titulares de cargos efetivos, bem como aos ocupantes de carg
 
 XV - designar e dispensar os substitutos dos ocupantes de cargos em comissão do Grupo-Direção Assessoramento Superiores - DAS, e das Funções Comissionadas do Poder Executivo - FCPE níveis 1 a 3, nos casos em que não houver indicação no regimento interno, mediante solicitação do titular máximo ou do Chefe de Gabinete das respectivas unidades;
 
-XVI - designar e dispensar servidores das Funções Gratiﬁcadas e das Gratiﬁcações pela Representação de Gabinete;
+XVI - designar e dispensar servidores das Funções Gratificadas e das Gratificações pela Representação de Gabinete;
 
 XVII - baixar atos relativos a provimento e vacância de cargos efetivos do Quadro de Pessoal do Ministério da Justiça e Segurança Pública;
 

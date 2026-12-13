@@ -21,7 +21,7 @@ LEI N. 1.384, de 16 de dezembro de 19 55 Autoriza o Governo do Estado a abri: r�
 
 O Governador do EstadO da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a abrir um crédito especial até a importância de $ 100.000,00 (cem mil cruzeiros), destinado à aquisição da biblioteca particular do Dr. Severino Alves Aires, a qual sera doada à Faculdade de Direi- to, da Universidade da Paraíba.
+**Art. 10** - Fica o Govêrno do Estado autorizado a abrir um crédito especial até a importância de $ 100.000,00 (cem mil cruzeiros), destinado à aquisição da biblioteca particular do Dr. Severino Alves Aires, a qual sera doada à Faculdade de Direito, da Universidade da Paraíba.
 
 **Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 16 de dezembro de 1955, 670 da Proclamação da Repúbl1- ca•
 

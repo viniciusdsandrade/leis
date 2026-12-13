@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1137"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/500/text"
 sha256_fonte: "5c3a58c0036a31b679cca7cf33e07f5d66c1360799489262808be9818f4520b1"
-sha256_texto: "8178ce8259db9b0060c7d4d0ac0f3951e0558e453e4849f19f130aa3e164f1c5"
+sha256_texto: "581eedcb33c381ad4b223d47e7691f57a71986d522c874234dd89476bbc1ade4"
 capturado_em_fonte: "2026-10-27T17:25:15.841472-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,7 +42,7 @@ Art. 3º.
 Revogadas as disposições em contrário esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 13 de abril de 1970.   
+Prefeitura Municipal de Bicas, 13 de abril de 1970.
   
 Gilson Lamha  
 Prefeito Municipal

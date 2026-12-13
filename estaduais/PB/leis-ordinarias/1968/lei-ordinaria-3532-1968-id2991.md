@@ -21,7 +21,7 @@ LEI N.° 3.532 , de ; de abril de 1968 Peconhece de utilidade pública o Institu
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de utilidade pública o Insti- tuto Santa Pita com sede e fôro na Cidade de Souza, neste Estado.
+**Art. 19** - Fica reconhecido de utilidade pública o Instituto Santa Pita com sede e fôro na Cidade de Souza, neste Estado.
 
 **Art. 20** - Esta lei entrara em vigor na data de sua publi cação, revogadas as disposições en contrário. Palácio do Govêro do Estado da Parafua, em João Pessoa, de 1968; 800 da Proclamação da República. 8 de abril
 

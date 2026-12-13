@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de Dezembro de 1960
 
-LEI N. 2.285 de 5 Autoriza a concessão de auxílio à Prefeitura Municinal de On pina Grande, para construgao do Tea- tro Hunicipal, e da outras providên- cias.
+LEI N. 2.285 de 5 Autoriza a concessão de auxílio à Prefeitura Municinal de On pina Grande, para construgao do Teatro Hunicipal, e da outras providências.
 
 O Governador do Estado da Paraíba: Pago saber que o Poder Degislativo decreta e eu sanci ono a seguinte Rei: Art. lº - Pica o Poder Executivo autorizado a conce - der un auxílio de de 1.000.000,00 (hum milhão de cruzeiros) à Pre feitura Municipal de Campina Grande, para construção do Teatro Vu nicipal, devendo abrir, pela Secretaria da Educação, o crédito es pecial necessário ao cumprinento desta Tei.
 

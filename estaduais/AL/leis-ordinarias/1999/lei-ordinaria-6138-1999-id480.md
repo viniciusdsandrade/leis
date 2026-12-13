@@ -19,7 +19,7 @@ LEI N° 6.138 DE 30 DE DEZEMBRO DE 1999. INSTITUI O GUIA DOS MEDICAMEN- OUTRAS T
 
 **Art. 10** - Fica instituído, no Estado de Alagoas, O Guia Medicamentos Genéricos (GMG).
 
-**Art. 29** - O guia de que trata esta lei será elaborado 1 Secretaria de Estado da Saúde com a colaboração do Conselho Re- al de Farmácia de Alagoas, conterá obrigatoriamente:
+**Art. 29** - O guia de que trata esta lei será elaborado 1 Secretaria de Estado da Saúde com a colaboração do Conselho Real de Farmácia de Alagoas, conterá obrigatoriamente:
 
 I - relação dos principais medicamentos registrados no ;, de acordo com a classificação farmacológica da Relação Nacio- de Medicamentos Essenciais (RENAME) vigente;
 

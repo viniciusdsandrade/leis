@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e
 
 **Art. 12** - É o Govêrno do Estado autorizado a a brir, pela Secretaria da Viação e Obras Públicas, o crédito es pecial até C$ 1.500.000,00 (hum milhão e quinhentos mil cru - zeiros) para a construção e instalação de uma Cadeia Pública no município de Catolé do Rocha.
 
-**Art. 2º** - O crédito de que trata o artigo ante- rior terá vigência neste e no próximo exercício, revogadas as disposições em contrário.
+**Art. 2º** - O crédito de que trata o artigo anterior terá vigência neste e no próximo exercício, revogadas as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João de 1962; 74º da Proclamação da Repúbli Pessoa, 2 de agosto ca. 20101220
 

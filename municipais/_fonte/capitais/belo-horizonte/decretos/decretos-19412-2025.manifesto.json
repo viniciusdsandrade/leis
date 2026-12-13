@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "19412",
+  "data": "2025-12-17",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 19.412, de 17 de dezembro de 2025",
+  "slug": "decretos-19412-2025",
+  "arquivo_sil": "dec19412.doc",
+  "ementa_sil": "Altera o perímetro da Zona Especial de Interesse Social 1 – Zeis-1 – da Vila São Tomaz, no Bairro São Tomaz.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/19412/2025",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b2f7308ce0100",
+  "sil_id_doc_da_norma": "2c907f769aeb8689019b2f7308ce0100",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2025/decretos-19412-2025.md",
+  "sha256": "e27c09e315ac5ec119ef8b8b4a663a7c2b18448022358f0cb7b304789a85f081",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-19412-2025.doc",
+  "sha256_fonte": "91ca56796f12ae675843249a69ea2518bc87394491be07e5a60b16583d122764",
+  "sha256_corpo": "ef67866ccfaf01b67b2ad16adbd5122bf10bec04b4a27597e9684d9b0d13c0e2",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T13:15:39.148492",
+  "anexos": [
+    {
+      "nome": "dec19412 - anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f769aeb8689019b2f706c6200fb",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b2f706c6200fb",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec19412-anexo.pdf",
+      "sha256_fonte": "c0d21556af1d1c6d719051c8b17ca63bbffa00b166fc15a3613382218de6b932",
+      "bytes": 3548268
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/38183"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38183/38183_texto_integral.pdf"
 sha256_fonte: "ea6b28a8ad6c44ccf0f6f9d9c0177b060bfa8629b144441a4f20f3e906e652c2"
-sha256_texto: "b4e7eabcce8bf96ce259311bcd63a4c0acb5d7e937b34f6117d28c834e1deb28"
+sha256_texto: "67b0af726da8c9e504b98c7059981a12625a402ae2862cb9f1ba1e46c9c49ef3"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,11 +29,11 @@ Art. 1º- Fica alterado o art. 3º da Lei nº 13.264, de 17 de março de 2008, q
 
 I - a comprovação de conclusão do ensino fundamental;
 
-II - o certifi cado de conclusão do curso introdutório de formação;
+II - o certificado de conclusão do curso introdutório de formação;
 
 III - o comprovante de residência na área do Distrito de Saúde em que o Agente Comunitário de Saúde irá atuar.
 
-§ 1º- No caso de não preenchimento de vaga em unidades de um Distrito de Saúde, poderão ser chamados candidatos aprovados no processo seletivo de Distrito de Saúde adjacente, de acordo com a classifi cação geral no processo seletivo.
+§ 1º- No caso de não preenchimento de vaga em unidades de um Distrito de Saúde, poderão ser chamados candidatos aprovados no processo seletivo de Distrito de Saúde adjacente, de acordo com a classificação geral no processo seletivo.
 
 § 2º- O contrato será rescindido unilateralmente pela Prefeitura Municipal de Campinas na hipótese de declaração falsa de residência.
 

@@ -95,7 +95,7 @@ o) Traçar política de autonomia contra influências e pressões externas;
 
 p) Responder por eventuais danos causados por terceiros, decorrentes de culpa ou dolo na execução dos trabalhos;
 
-q) Cobrar do interessado pelo serviço prestado, mantendo registros, arquivos e controles contábeis especíﬁcos para os dispêndios relativos à execução dos trabalhos;
+q) Cobrar do interessado pelo serviço prestado, mantendo registros, arquivos e controles contábeis específicos para os dispêndios relativos à execução dos trabalhos;
 
 r) Observar os procedimentos e normativos emitidos pelo IBAMA;
 

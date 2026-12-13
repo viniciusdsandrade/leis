@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20127/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20127/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20127"
-sha256_texto: "78af06f5715a2559294d88d2126342c4b2a85862b32a86ac78021d07dc692de1"
+sha256_texto: "ce67782f7877e429049441fee84973770f7c7f5204318e7e77e8f3509e4457bc"
 baixado_em: "2026-10-21"
 ---
 # Norma de Execução Conjunta CCA / Cief nº 1, de 10 de outubro de 1991
@@ -241,7 +241,7 @@ A liberação do trânsito internacional é procedida pelas autoridades das alf�
 
 CAMPO 37 - NÚMERO DOS LACRES
 
-A alfândega de partida, após os procedimentos relativos à lacração da unidade de transporte ou dos volumes, identifica o(s) número(s) do(s) lacre(s) por ela aplicado(s) ou o(s) do transportador.
+A alfândega de partida, após os procedimentos relativos à lacração da unidade de transporte ou dos volumes, identifica o(s) número(s) do(s) lacre(s) por ela aplicado(s) ou o(s) do transportador.
 
 CAMPO 40 - N~~º~~ DTA, ROTA E PRAZO DE TRANSPORTE
 

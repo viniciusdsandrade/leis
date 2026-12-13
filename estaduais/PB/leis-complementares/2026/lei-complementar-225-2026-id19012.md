@@ -351,7 +351,7 @@ IX - exercer, por designação do Presidente do Tribunal de Justiça, funções 
 
 X - exercer outras atribuições previstas em lei, no Regimento Interno e em atos normativos do Tribunal de Justiça.
 
-**Parágrafo único.** As atribuições previstas neste artigo aplicam- se, no que couber, aos Juizes de Direito Auxiliares e aos Juizes Substitutos.
+**Parágrafo único.** As atribuições previstas neste artigo aplicam-se, no que couber, aos Juizes de Direito Auxiliares e aos Juizes Substitutos.
 
 #### CAPÍTULO II DO INGRESSO NA CARREIRA
 
@@ -391,7 +391,7 @@ I - renunciar à ordem de classificação, passando para o último lugar da list
 
 **Art. 42.** O processo de vitaliciamento dos Juizes Substitutos será instaurado pela Corregedoria-Geral de Justiça, observadas as normas editadas pelo Tribunal de Justiça, pelo Conselho Nacional de Justiça e pela Escola Nacional de Formação e Aperfeiçoamento de Magistrados.
 
-**Parágrafo único.** A contagem do prazo de vitaliciamento inicia- se com o efetivo exercício do cargo, incluindo-se o período de participação no curso de formação inicial, não se computando os afastamentos, salvo as férias regulamentares.
+**Parágrafo único.** A contagem do prazo de vitaliciamento inicia-se com o efetivo exercício do cargo, incluindo-se o período de participação no curso de formação inicial, não se computando os afastamentos, salvo as férias regulamentares.
 
 E ST A D O DA PA RA ÍBA
 
@@ -659,7 +659,7 @@ V - para tratar de interesses particulares.
 
 § 2o Para os efeitos deste artigo, considera-se pessoa da família, por vínculo natural, civil ou de afinidade, o cônjuge ou o companheiro, os parentes em linha reta, os colaterais até o segundo grau e, excepcionalmente, o colateral de terceiro grau com dependência econômica comprovada.
 
-§ 3o A licença para tratamento de saúde pode ser concedida de ofício, mediante laudo médico que ateste a incapacidade do magistrado para requerê- la.
+§ 3o A licença para tratamento de saúde pode ser concedida de ofício, mediante laudo médico que ateste a incapacidade do magistrado para requerê-la.
 
 **Art. 77.** As licenças-maternidade e paternidade são concedidas com remuneração integral, nos prazos e condições definidos pela legislação federal e pelos atos normativos do Conselho Nacional de Justiça.
 
@@ -1001,7 +1001,7 @@ IV - outras atribuições fixadas pela Presidência do Tribunal.
 
 **Art. 128.** Compete à Secretaria Judiciária a autuação e a movimentação dos processos, o cumprimento das determinações judiciais, a gestão do acervo, o atendimento ao público e a prática dos demais atos relacionados à sua atribuição.
 
-**Parágrafo único.** A Secretaria será chefiada por servidor efetivo designado pelo Presidente do Tribunal, mediante consulta ao juiz titular, incumbindo- lhe a gestão administrativa e funcional da unidade; na vacância desta, a designação será feita diretamente pelo Presidente.
+**Parágrafo único.** A Secretaria será chefiada por servidor efetivo designado pelo Presidente do Tribunal, mediante consulta ao juiz titular, incumbindo-lhe a gestão administrativa e funcional da unidade; na vacância desta, a designação será feita diretamente pelo Presidente.
 
 **Art. 129.** Cada unidade judiciária de primeiro grau contará com secretaria própria, podendo o Tribunal de Justiça, por resolução, adotar medidas de gestão, como a unificação, a vinculação a múltiplos juízos, a especialização por matéria ou complexidade e a criação de secretarias regionais, estaduais ou de processamento remoto.
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.2.224 de 16 de MARÇO de 19 60 Atribui novos valores nos padroes de vencimentos e es escalas de sal rios dos fancionários e on- tranulerários do tistado, cleva ro- 27oos do cargos e da outro provi - dências.
 
-O Governador do Estado da Paraíba: Faço sabor que o Poder negislativo decrota e eu sancio- no a seguinte Rei:
+O Governador do Estado da Paraíba: Faço sabor que o Poder negislativo decrota e eu sanciono a seguinte Rei:
 
 **Art. 1º** - Aos padrões alfabéticos correspondentes 80 S vencimentos dos funcionários civis e militares do Petado, são atriba idos os seguintes valores nensais: PADRÃO VATOR E CO Z-8 35.000,00 2-7 33.000,00 2-6 31.000,00 Z-5 29.000,00 Z-4 27.000,00 Z—3 25.000,00 Z-2 23.000,00 Z-1 21.000,00 Z 19.000,00 18.000,00 V 17.000,00
 
@@ -91,7 +91,7 @@ j) Na classe inicial da carreira de Médico, do Quadro Permanente do Estado, os 
 
 91,00
 
-**Art. 6º** - Os extranumerários contratados terão seus salários atuais (incorporado o abono de 30%) elevados de acôr- do com o seguinte critério: ACRESCIMO SITUAÇÃO ATUAL 40% Até CA 5.000,00, inclusive Entre 0 5.000,00 e 0$ 10.000,00, 35% inclusive 30% Além de CR) 10.000,00 Paragrafo único - Ficam os proventos de aposentadoria dos serventuários de Justiça, previstos na tabela anexa à Lei nº 1.893, de 9.12.1958, acrescidos também de mais quarenta por cento (40%), extensivos aos já aposentados.
+**Art. 6º** - Os extranumerários contratados terão seus salários atuais (incorporado o abono de 30%) elevados de acôrdo com o seguinte critério: ACRESCIMO SITUAÇÃO ATUAL 40% Até CA 5.000,00, inclusive Entre 0 5.000,00 e 0$ 10.000,00, 35% inclusive 30% Além de CR) 10.000,00 Paragrafo único - Ficam os proventos de aposentadoria dos serventuários de Justiça, previstos na tabela anexa à Lei nº 1.893, de 9.12.1958, acrescidos também de mais quarenta por cento (40%), extensivos aos já aposentados.
 
 **Art. 7º** - Com a vigência dos benefícios da presente Lei, cessarão os efeitos das leis nes. 1.356, de 15 de setem - bro de 1958, 2.151, de 10 de setembro de 1959, e 2.212, de 27 de janeiro de 1960.
 
@@ -99,4 +99,4 @@ j) Na classe inicial da carreira de Médico, do Quadro Permanente do Estado, os 
 
 Art. 9e - Revogadas as uisposições em contrário, esta Dei entrará em vigor no dia 19 de furço de 1960.
 
-Palácio do Govêrno do Estado da ¡Paraíba, em João Pes- soa, / 6 de Março de 1960; 72º da Proclanação da República. -ase A.BC. S.P. N. R.D. E. A. P. F.
+Palácio do Govêrno do Estado da ¡Paraíba, em João Pessoa, / 6 de Março de 1960; 72º da Proclanação da República. -ase A.BC. S.P. N. R.D. E. A. P. F.

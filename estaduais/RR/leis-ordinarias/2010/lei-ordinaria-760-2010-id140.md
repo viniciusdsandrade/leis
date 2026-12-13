@@ -345,7 +345,7 @@ LEI N"76i DE 15 DE JANEIRO DE 2010. II - Cumprir todas asnormas técnicas e os p
 
 O GOVERNADOR DO ESTADO DE RORAIMA: separação dos medicamentos. Faço saber que aAssembléia Legislativa aprovou e eusanciono a Art. 3°Os artigos de conveniênciacomercializadosem drogarias devem seguinte Lei: ser inócuos cm relação aos gêneros farmacêuticos. . Art; IoFica autorizada revisão geral anual da remuneração dos Parágrafo único. Éproibido manter emestoque, expor ecomercializar servidores ativos c inativos do Tribunal de Contas do Estado de produtos perigosos ou potencialmente nocivos à.saúde do constt midor. Roraima, nos termos doart. 37, X, da Constituição Federal, no taiscomo veneno, soda cáustica e outros que a estes se assemelhem. percentual de 5% (cinco por cento) parao Exercício de 2010. Art. 4oEstaLei entra em vigor na datade sua publicação.
 
-**Art. 2°** As despesas decorrentes da aplicação desta Leicorrerão àconta Palácio SenadorHélioCampos/RR, 15 de janeirode 2010. de dotação orçamentária do Tribunal de Contas, cujo.cronograma para JOSÉ DE ANCHIETA JÚNIOR pagamento doretroativo dependerá dedisponibilidade orçamentário- Governador do Estado de Roraima fi nanceira consignada noseuorçamento.
+**Art. 2°** As despesas decorrentes da aplicação desta Leicorrerão àconta Palácio SenadorHélioCampos/RR, 15 de janeirode 2010. de dotação orçamentária do Tribunal de Contas, cujo.cronograma para JOSÉ DE ANCHIETA JÚNIOR pagamento doretroativo dependerá dedisponibilidade orçamentário- Governador do Estado de Roraima financeira consignada noseuorçamento.
 
 Art. 3" Esta Lei entra emvigor nadata de sua publicação, com efeitos LEI N° 760 DE 15 DE JANEIRO DE 21)10. (inanceiroapartirdodia l°de marçode 2010. "Estima a Receita e fixa a Despesado Estado parao ExercícioFinanceiro Palácio Senador Hélio Campos/RR 15 dejaneiro de2010. de2010." JOSÉ DEANCHIETAJÚNIOR 0 GOVERNO DO ESTADO DE RORAIMA: (íovernador do Estado de' Roraima Faço saber queaAssembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
@@ -355,7 +355,7 @@ Art. 1°Ocomércio de artigos de conveniência era drogarias deverá 1- o Orçam
 
 II -cartões telefônicos erecarga para celular, aparelhos celulares, cd, III - o Orçamento de Investimento das Empresas em que oEstado;, direta dvd e fitas; ou indiretamente, detéma maioria do capital, com direito avoto. !!}"\*!«\*\*\* elásticas ecompressivás, artigos de cama, mesa ebanho; CAPÍTULO II ZS. ' IS(lue'ros\* carregadores, filmes fotográficos, cartão de DOSORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL memória para máquina digital, câmeras digitais, filmadora, colas rápidas E DE INVESTIMENTO DAS EMPRESAS c óculos para sol; . K SEÇÃO I;
 
-V - mel e derivados, desde que industrializados e devidamente Da estimativa da receita total registrados; Art. 2o Areceita total estimada nos Orçamentos Fiscal, da Segurida-de
+V - mel e derivados, desde que industrializados e devidamente Da estimativa da receita total registrados; Art. 2o Areceita total estimada nos Orçamentos Fiscal, da Seguridade
 
 VI -bebidas não alcoólicas, como: refrigerantes, sucos industrializados, Social ede Investimentos éde R$ 1.688.863.278,00 (um bilhão, água mineral, iogurtes, energéticos, chás, lácteos e refrigerantes orais, . seiscentos eoitenta e oitomilhões, oitocentos e sessenta etrês mil•» em suas embalagens originais; duzentos e setenta eoito reais), observando que; em separado, est^» o
 

@@ -110,7 +110,7 @@ c) operações de financiamentos à construção — Plano Empresário:
 
 I — transferir para CRÉDITOS IMOBILIÁRIOS EM LIQUIDAÇÃO, pelo valor total do crédito, as operações vencidas há mais de 180 dias:
 
-II — constituir Provisão para Créditos mobiliários em Liquidação, considerando- se como valor aprovisionar o diferencial entre o saldo da conta FINANCIAMENTOS IMOBILIÁRIOS — SFH — Plano Empresário, ou rubrica assemelhada, e o valor de avaliação do imóvel, efetuada por empresa especializada ou 3 peritos, nos termos da Lei.
+II — constituir Provisão para Créditos mobiliários em Liquidação, considerando-se como valor aprovisionar o diferencial entre o saldo da conta FINANCIAMENTOS IMOBILIÁRIOS — SFH — Plano Empresário, ou rubrica assemelhada, e o valor de avaliação do imóvel, efetuada por empresa especializada ou 3 peritos, nos termos da Lei.
 
 2 - Será permitida a apropriação em contas de renda efetiva doe encargos incidentes sobre os créditos imobiliários em liquidação.
 

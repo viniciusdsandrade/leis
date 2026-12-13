@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a aumentar de Cr$ 3.000, 00 (três mil cruzeiros) para Cr$ 6.000,00 (seis mil cruzeros) a pen - são mensal concedida a Dona Inácia Maria Pereira da Costa, viúva do ex-sargen- to Pedro Pereira da Costa.
 
-**Art. 2º** - Para cumprimento do que determina o artigo anteri- or, fica o Chefe do Executivo autorizado a abrir o crédito especial necessário, com vigência no presente exercício.
+**Art. 2º** - Para cumprimento do que determina o artigo anterior, fica o Chefe do Executivo autorizado a abrir o crédito especial necessário, com vigência no presente exercício.
 
 **Art. 3º** - Esta Lei entratá em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Julho de 1963; 75? da Proclamação da Repúbiica. 17ии

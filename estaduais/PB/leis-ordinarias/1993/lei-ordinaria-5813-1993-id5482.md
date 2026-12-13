@@ -21,7 +21,7 @@ Denomina o Açude Público de Cachoeira da Cidade de Itaporanga, e dá outras pr
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lri:
 
-**Art. 10** - Fica denominado de "Emídio Alves de Car- valho" o Açude Público de Cachoeira na cidade de Itaporanga, Esta- do da Paraíba.
+**Art. 10** - Fica denominado de "Emídio Alves de Carvalho" o Açude Público de Cachoeira na cidade de Itaporanga, Estado da Paraíba.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

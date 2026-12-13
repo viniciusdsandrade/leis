@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.alvoradadonorte.go.leg.br/norma/10"
 fonte_texto: "https://sapl.alvoradadonorte.go.leg.br/media/sapl/public/normajuridica/1990/10/lei_organica.pdf"
 sha256_fonte: "acee2802f1c8e52702c1e781631d93f4cc208db59aacb2204a111121e8720c1b"
-sha256_texto: "b356f633edcf922d728ef45fe3082733191cee2dc6a1b7abdc607557274f0ef6"
+sha256_texto: "99797a4eca9adf2f254c92b85df49dda232a0ebdb749c6fac0306cbc8d6ae8d6"
 baixado_em: "2026-10-15"
 ---
 
@@ -771,7 +771,7 @@ e) Ministro de Estado.
 
 **§ 1º** O suplente convocado deverá tomar posse no prazo de quinze dias, contados da data de convocação, salvo motivo justo aceito pela Câmara, quando se prorrogará o prazo por mais dez dias, persistindo os motivos com a prorrogação, será chamado para o exercício do mandato o suplente que o suceder, cessando os motivos que impediram o suplente nato, afasta-se o suplente em exercício, dando posse ao legítimo dono da vaga.
 
-**§ 2º** Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular- se-á o “quorum” em função dos vereadores remanescentes.
+**§ 2º** Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-á o “quorum” em função dos vereadores remanescentes.
 
 ##### Seção IV
 

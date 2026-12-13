@@ -69,9 +69,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 4490 1100 3.500.000,00
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 09:08, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 09:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3553455 e o código CRC F80E20E8.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3553455 e o código CRC F80E20E8.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.362630/2018-13 SEI nº 3553455
 

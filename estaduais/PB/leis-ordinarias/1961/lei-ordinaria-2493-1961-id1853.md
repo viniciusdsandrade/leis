@@ -21,10 +21,10 @@ LEI N. 2.493 de 23 de outubro de 19 61 Autoriza o Govêrno do Estado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu gan - ciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conce- der a Dª Naria do Carmo Cordeiro, viúva de João Amâncio Cordeiro, uma pensao mensal de Cr$ 5.000,00 (cinoo mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Dª Naria do Carmo Cordeiro, viúva de João Amâncio Cordeiro, uma pensao mensal de Cr$ 5.000,00 (cinoo mil cruzeiros).
 
 **Art. 22** - Para fazer face as despesas decorrentes d o artigo anterior, fica o Poder Executivo autorizado a abrir o cré dito especial de Cr$ 20.000,00 (vinte mil cruzeiros).
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pen- soa, 23 de outubro de 1961; 72º da Procíamação da República.
+**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pen- soa, 23 de outubro de 1961; 72º da Procíamação da República.
 
 LACO NO DO TA LATA 10 /1960 m28/

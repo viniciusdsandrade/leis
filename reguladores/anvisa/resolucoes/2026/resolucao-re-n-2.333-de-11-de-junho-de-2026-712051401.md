@@ -316,7 +316,7 @@ Cobre Plus
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-PIRANHA PINÇA PARA BIÓPSIA URETEROSCÓPICA
+PIRANHA™ PINÇA PARA BIÓPSIA URETEROSCÓPICA
 
 25351.524836/2011-59 / 10341350649
 
@@ -540,7 +540,7 @@ Tetric N-Ceram 2
 
 Intermedic Technology Importação e Exportação Ltda / 01.390.500/0001-40
 
-Instrumentais para Discectomia Lateral MD-Vue
+Instrumentais para Discectomia Lateral MD-Vue™
 
 25351.006424/2024-12 / 80094170110
 
@@ -926,7 +926,7 @@ Instrumental Tornier PerForm Reversed Augmented
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0440476267
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA MIDFOOT/FLATFOOT
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA MIDFOOT/FLATFOOT
 
 25351.802115/2021-15 / 80005430712
 

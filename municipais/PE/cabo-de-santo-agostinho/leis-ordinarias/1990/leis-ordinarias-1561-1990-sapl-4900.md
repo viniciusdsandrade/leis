@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4900"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4983/text"
 sha256_fonte: "aedad8d6ff383a430d19e1275aae9ceecf942d6326e220a4e73c1a33e8f25da8"
-sha256_texto: "30cdbac7f29114932f9a6d008ff43b335c0370cdb9ecb45e00a705e32b15f457"
+sha256_texto: "905ab47ee2e576245ff8fa973f25a65ef996475f756055828740378b0739569e"
 capturado_em_fonte: "2026-10-27T21:58:08.513916-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -124,7 +124,7 @@ Baixar instruções complementares para a realização das eleições.
 
 Art. 3º.
 
-Nos anos eleitorais para eleição de direção de esco­las, serão criadas Comissões Eleitorais Locais em cada Escola Municipal, a fim de viabilizar a organização e realização das eleições no âmbito das escolas.
+Nos anos eleitorais para eleição de direção de escolas, serão criadas Comissões Eleitorais Locais em cada Escola Municipal, a fim de viabilizar a organização e realização das eleições no âmbito das escolas.
 
 
 § 1º
@@ -204,7 +204,7 @@ Nas escolas exclusivamente do Pré-Escolar a 4ª série do 1º grau, poderão ta
 
 § 3º
 
-Os servidores que exercem função de Direção em outra rede de ensino ou que tenha outro emprego desvinculado do Magistério não poderão concorrer as eleições para Diretores e Vice-Diretores de esco­la.
+Os servidores que exercem função de Direção em outra rede de ensino ou que tenha outro emprego desvinculado do Magistério não poderão concorrer as eleições para Diretores e Vice-Diretores de escola.
 
 
 Art. 5º.

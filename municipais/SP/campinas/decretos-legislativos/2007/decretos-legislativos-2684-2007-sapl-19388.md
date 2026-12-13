@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/19388"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/19388/19388_texto_integral.pdf"
 sha256_fonte: "1fb0f1df75906880003b4afca24be6f08881c8a16b14a440268767468de50425"
-sha256_texto: "f292542560f8b1663f13deeab625fada5e435b2ec6d20e4246e324215e63e0e1"
+sha256_texto: "34101eeaf99da5d5764b511146d3ebc0e56489701f1261ef16d2db2e612f1593"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 Publicada no Diário Oficial do Município de Campinas em 21/09/2007
 
-DECRETO LEGISLATIVO Nº 2.684 DE 20 DE SETEMBRO DE 2007 CONCEDE O DIPLOMA DE MÉRITO EDUCACIONAL PROF. DARCY RIBEIRO ÀS PESSOAS QUE ESPECIFI CA
+DECRETO LEGISLATIVO Nº 2.684 DE 20 DE SETEMBRO DE 2007 CONCEDE O DIPLOMA DE MÉRITO EDUCACIONAL PROF. DARCY RIBEIRO ÀS PESSOAS QUE ESPECIFICA
 
 A Câmara Municipal aprovou e eu, Aurélio Cláudio, seu Presidente, promulgo o seguinte
 

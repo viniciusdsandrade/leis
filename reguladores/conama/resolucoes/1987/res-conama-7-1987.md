@@ -28,11 +28,11 @@ Decreto. Considerando a importância do assunto e a necessidade de iniciar-se o 
 
 **Art. 1o** Os fabricantes de produtos que contenham amianto (asbestos) devem imprimir em cada peça dos mesmos, os seguintes dizeres, em caracteres bem visíveis. CUIDADO! ESTE PRODUTO CONTÉM FIBRAS DE AMIANTO. EVITE A GERAÇÃO DE POEIRA. RESPIRAR POEIRA DE AMIANTO PODE PREJUDICAR GRAVEMENTE SUA SAÚDE. O PERIGO É MAIOR PARA OS FUMANTES.119
 
-§ 1o Quando pelas pequenas dimensões ou outras características do produto não for possível imprimir nos mesmos os dizeres acima, o fabricante deverá colocar essa adver- tência em etiqueta individual ou impressa na embalagem de cada peça ou conjunto de peças, comunicando ao órgão ambiental competente que avaliará a oportunidade de solicitar alguma mudança.
+§ 1o Quando pelas pequenas dimensões ou outras características do produto não for possível imprimir nos mesmos os dizeres acima, o fabricante deverá colocar essa advertência em etiqueta individual ou impressa na embalagem de cada peça ou conjunto de peças, comunicando ao órgão ambiental competente que avaliará a oportunidade de solicitar alguma mudança.
 
 § 2o Os produtos destinados à exportação deverão ter esta comunicação redigida na língua oficial do país, ou nos dizeres exigidos pelo país importador.
 
-**Art. 2o** Os fabricantes de produtos que contenham amianto (asbestos) em sua compo- sição, devem também comunicar aos consumidores intermediários e finais os cuidados atinentes à utilização destes produtos com segurança, através de folhetos ou cartazes em cores padronizadas: vermelho, preto e branco.
+**Art. 2o** Os fabricantes de produtos que contenham amianto (asbestos) em sua composição, devem também comunicar aos consumidores intermediários e finais os cuidados atinentes à utilização destes produtos com segurança, através de folhetos ou cartazes em cores padronizadas: vermelho, preto e branco.
 
 **Art. 3o** O não cumprimento do disposto nesta Resolução, acarretará aos infratores multa de 10 a 1.000 OTNs120, aplicável em dobro nas reincidências, na forma do artigo 14 e alíneas, da Lei no 6.938 e do Decreto no 88.351, artigo 37 e alíneas, complementado pelo Decreto no 89.532/84.
 
@@ -50,16 +50,16 @@ Decreto. Considerando a importância do assunto e a necessidade de iniciar-se o 
 
 a) Fixação de normas e procedimentos para mineração, transporte, industrialização, comercialização e manuseio do amianto (asbestos) no que se refere a proteção ambiental e ocupacional.
 
-b) Formulação de um Programa Nacional de utilização de amianto e eventuais subs- titutos.
+b) Formulação de um Programa Nacional de utilização de amianto e eventuais substitutos.
 
-**Art. 7o** Fica proibida, a partir de um ano da publicação desta Resolução, a comerciali- zação de produtos contendo amianto (asbestos) sem observância das disposições contidas nos artigos 1o e 2o.
+**Art. 7o** Fica proibida, a partir de um ano da publicação desta Resolução, a comercialização de produtos contendo amianto (asbestos) sem observância das disposições contidas nos artigos 1o e 2o.
 
 **Parágrafo único.** O não cumprimento do disposto no caput deste artigo acarretará aos infratores as penalidades previstas nesta Resolução.
 
-**Art. 8o** Esta Resolução entrará em vigor na data de sua publicação, revogada as dispo- sições em contrário.
+**Art. 8o** Esta Resolução entrará em vigor na data de sua publicação, revogada as disposições em contrário.
 
 DENI LINEU SCHWARTZ - Presidente do Conselho
 
 Este texto não substitui o publicado no DOU, de 22 de outubro de 1987.
 
-121 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recur- sos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.
+121 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.

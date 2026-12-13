@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 - 139 -
 
-LEI Nº 813, de 29 de outubro de 1952 Autoriza abertura do crédito es - pecial de C$ 3.000.000,00, para a cons- truçao de escolas e postos de higiene.
+LEI Nº 813, de 29 de outubro de 1952 Autoriza abertura do crédito es - pecial de C$ 3.000.000,00, para a construçao de escolas e postos de higiene.
 
 Artigo único - Fica o Executivo autorizado a abrir o crédito especial de C$ 3.000.000,00 (três milhoes de cruzeiros), com vigência em três exercícios, destinado a construçao de escolas, ca - deias e postos de higiene, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 29 de outubro de 1952; 64º da Proclamaçao da Republica. JOSÉ AMÉRICO José Medeiros João Jurema (Publicada no "Diário Oficial" de 1.11.52).
 
 LEI Nº 814, de 29 de outubro de 1952. Concede pensão.
 
-O Presidente de Agoomhléia faz saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente de Agoomhléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 12** - Fica concedida a Cleonice Neves de Lucena, irma solteira e maior do Dr. Solon Barbosa de Lucena, ex-Presidente
 
@@ -33,6 +33,6 @@ O Presidente de Agoomhléia faz saber que o Poder Le- gislativo do Estado decret
 
 **Art. 39** - A presente Lei entrará em vigor na data de sua publicaçao. Paço da Assembléia Legislativa do Estado da Paraíba, 29 de outubro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corréa da Costa Brito 1° SECRETÁRIO Fernando Paulo Carrilho Milanês 2° SECRETARIO (Publicada no "Diário Oficial" de 29.11.52).
 
-LEI Nº 815, de 5 de novembro de 1952. Autoriza a abertura do crédito espe cial de C$ 2.620.429,30, destinado a fa- zer face as despesas de pagamento de ju - ros de emprestimos contraidos nesta e na administraçao passada.
+LEI Nº 815, de 5 de novembro de 1952. Autoriza a abertura do crédito espe cial de C$ 2.620.429,30, destinado a fazer face as despesas de pagamento de ju - ros de emprestimos contraidos nesta e na administraçao passada.
 
 Art. 1ª Fiom o Poder Executivo autorizado a abrir è Secretaria das Finanças o crédito especial de Cr$ 2.620.429,30, deg tinado a fazer face às despesas com o pagamento de juros de emprésti nos contraídos nesta e na administração passada, bem como com o de

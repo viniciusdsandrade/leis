@@ -188,7 +188,7 @@ XXXVI - o § 2º do art. 94:
 
 XXXVII - o § 4º do art. 99:
 
-"§ 4º - A partir de 16/07/92, em substituição ao estorno integral dos créditos das matérias-primas, dos produtos intermediários, embala-gens e outros insumos utilizados na obtenção do café solúvel, poderá o contribuinte, nas operações de exportação, optar pelo estorno correspondente ao valor de 7%, até 31/12/92, e de 9%, a partir de janeiro de 1993, ambos sobre o valor FOB da exportação (Conv. ICMS 57/92)."
+"§ 4º - A partir de 16/07/92, em substituição ao estorno integral dos créditos das matérias-primas, dos produtos intermediários, embalagens e outros insumos utilizados na obtenção do café solúvel, poderá o contribuinte, nas operações de exportação, optar pelo estorno correspondente ao valor de 7%, até 31/12/92, e de 9%, a partir de janeiro de 1993, ambos sobre o valor FOB da exportação (Conv. ICMS 57/92)."
 
 XXXVIII - o inciso I do art. 101, surtindo efeitos a partir de 19/06/92:
 

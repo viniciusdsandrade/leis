@@ -27,17 +27,17 @@ a) conservar e melhorar os campos de pouso, pis tas, hangares e oficinas do Esta
 
 b) executar obras de melhoria em cannos de pou so, pistas de aterragen, oficinas, hangares e tudo mais que se refira à melhoria dos transportes aéreos no Estado da Pa- rafla;
 
-c) realizar a exploração coercial dos servi- ços, arrecadando a recelta de acôrdo con as taxas aprovadas,
+c) realizar a exploração coercial dos serviços, arrecadando a recelta de acôrdo con as taxas aprovadas,
 
 Publicada no DIÁRIO OFICIAL de 4 do Corrente.
 
 parando as despesas feitas na conformidade das disposições em vigor e praticando todos os atos necessários ao hom desem penho dos seus encargos;
 
-d) adquirir mediante concorrência, os materi- ais o aparolhamentos necessários à execução do programa tra- cado pela aministração;
+d) adquirir mediante concorrência, os materiais o aparolhamentos necessários à execução do programa tra- cado pela aministração;
 
-e) realizar concorrência, após a publicação no Diário oficial, para obras e velhoramentos autorizados, des- de que a despesa exceda de cinenta mil cruzeiros ( ..... 50 000,00 ) ;
+e) realizar concorrência, após a publicação no Diário oficial, para obras e velhoramentos autorizados, desde que a despesa exceda de cinenta mil cruzeiros ( ..... 50 000,00 ) ;
 
-f) admitir e dispensar o pessoal corresponden- te às tabelas numoricas aprovadas.
+f) admitir e dispensar o pessoal correspondente às tabelas numoricas aprovadas.
 
 **Art. 32** - O SETA, que será diricido por um ad- mintstrador nomeado, en comissão, nelo Govêrno do Istado, te rá a seguinte orranização:
 
@@ -95,14 +95,14 @@ f) as tabelas numéricas do pessoal do ar e de terra;
 
 g) as duvidas de interpretação ou consequência de omissão da presente Lei.
 
-**Art. 58** - As deliberações do Conselho Diretor serao tonadas por maioria relativa de votos dos membros pre- sentes, cabendo ao Presidente, no caso de empate, além do voto comum, o de desempate.
+**Art. 58** - As deliberações do Conselho Diretor serao tonadas por maioria relativa de votos dos membros presentes, cabendo ao Presidente, no caso de empate, além do voto comum, o de desempate.
 
 **§ 1º** - O Administrador não terá direito a voto nas deliho ações a que se refere a alínea "e" do artico ante rior.
 
-**§ 2º** - No caso de impedimento do Presidente, o conselho se reunira, convocado nelo Administrador do SUA e sob a presidência de um dos membros presentes à reunião, e- leito nelos pares por maioria relativa de votos.
+**§ 2º** - No caso de impedimento do Presidente, o conselho se reunira, convocado nelo Administrador do SUA e sob a presidência de um dos membros presentes à reunião, eleito nelos pares por maioria relativa de votos.
 
-5• Cero Aereo, pancares, oficinas e deis instala - eccesarias aos rens servicos. 1005. nade - Dos Hor de idminiet ador catará ve- sa o coverno do la do. CrSO D 12 - A Con adoria noral de Istado mantera en sin escrita me conta onde sera copistrado o novi ento fi nanceiro do : TA. pi. li - Vara efeito do artivo anterior, mira apresentará até o dia quinze (15) de cala nes, à Secre- torta das Pinanras, Visadas nelo donrelho hirator, o balance se da poccito o de desesa do nês anterior e, en janciro de cala ano, o balanco reral do eroreício opetérito. ari. 11 - As condições de almissão, os direi- tor. os devoros e penalidades relativos aos empresados DA, serão octobelecidos en regularento a ser baixado pelo Governador de tesido. Pararpofo inico - Será emelido remanento dispondo sô re an conlições de mestação de sonviços aércos. Jet. 15 - As lois emanadas do Inistério da de poníutica e da polícia, o vicâr, estonio res /0 S me The fôr ablicavel.
+5• Cero Aereo, pancares, oficinas e deis instala - eccesarias aos rens servicos. 1005. nade - Dos Hor de idminiet ador catará ve- sa o coverno do la do. CrSO D 12 - A Con adoria noral de Istado mantera en sin escrita me conta onde sera copistrado o novi ento financeiro do : TA. pi. li - Vara efeito do artivo anterior, mira apresentará até o dia quinze (15) de cala nes, à Secre- torta das Pinanras, Visadas nelo donrelho hirator, o balance se da poccito o de desesa do nês anterior e, en janciro de cala ano, o balanco reral do eroreício opetérito. ari. 11 - As condições de almissão, os direi- tor. os devoros e penalidades relativos aos empresados DA, serão octobelecidos en regularento a ser baixado pelo Governador de tesido. Pararpofo inico - Será emelido remanento dispondo sô re an conlições de mestação de sonviços aércos. Jet. 15 - As lois emanadas do Inistério da de poníutica e da polícia, o vicâr, estonio res /0 S me The fôr ablicavel.
 
 **Art. 16** - Vica o Recutivo autorizado a abrir o crédito especial de /' 1 500 000,00 (u milhão e quinhentos mil cruzeiros), on a contrair empástino stá a neena imor - tância, mara ocorres as desperas de instalarão do SITA, aqui picão de aviño n retoriaie accessórios e nanutenção durante os meineiros seis poses de funcionarento do peferido cervi - 10• Irt. 17 - Esta lei entrará es vižôr na data da
 
-sua medicação, revorados as dimosições em contrário. Palácio do Govêrno do Estado da Paraíba, en Jo ao Pessoa, 31 de outro de 1951; 632 da Proclanação da Re- publica. a mendes de linna
+sua medicação, revorados as dimosições em contrário. Palácio do Govêrno do Estado da Paraíba, en Jo ao Pessoa, 31 de outro de 1951; 632 da Proclanação da Republica. a mendes de linna

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 145 - Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+- 145 - Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a suspen der nos meses de novembro e Dezembro do corrente ano, com exceção do prêmio de seguro, os descontos em fôlhas de pagamento de vencimentos dos servidores públicos pelas Repartições Estaduais e destinadas ao Montepio do Estado da Paraíba.
 
@@ -27,11 +27,11 @@ LEI Nº 820, de 7 de novembro de 1952. Fixa o efetivo da Polícia Militar do Est
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
-- 146 - Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+- 146 - Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - A Polícia Militar do Estado terá para exercício de 1953 o efetivo de 62 oficiais e 1409 praças, distribui- dos de acôrdo com o 22 quadro anexo.
+**Art. 12** - A Polícia Militar do Estado terá para exercício de 1953 o efetivo de 62 oficiais e 1409 praças, distribuidos de acôrdo com o 22 quadro anexo.
 
-**Parágrafo único** - Nêsse efetivo inclui o da Compa - nhia de Bombeiros, que será de 5 oficiais e 136 praças, de conformi- dade com o 2º quadro anexo.
+**Parágrafo único** - Nêsse efetivo inclui o da Compa - nhia de Bombeiros, que será de 5 oficiais e 136 praças, de conformidade com o 2º quadro anexo.
 
 **Art. 2º** - Fica mantido o valor das retribuições m1l1. tares infra discriminadas:
 
@@ -41,15 +41,15 @@ b) - De (r$ 300,00 - representação aos comandantes do 2° Batalhão da Companh
 
 c) - Das diárias a que se refere o art. 3º da Lei nº 289, de 23 de Dezembro de 1948.
 
-**Art. 38** - A título de amortização do fardamento rece bido será descontada dos vencimentos das praças, no primeiro ano de alistamento, a quantia mensal de G$ 20,00 e recolhida à Tesouraria - Geral, onde se escriturará como depósito especial. Parágrafo 12 - As importância descontadas serão res- tituidas nos casos de baixa, promoção a terceiro sargento, ou eleva- ção a artífice de 3ª classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto. Parágrafo 2ª - Não se procederá ao ressarcimento às praças que desertarem ou forem expulsas, revertendo nesse caso depósito às reservas administrativas da Corporação. Parágrafo 38 - O saldo não reclamado no prazo de do- is (2) anos será incorporado às reservas administrativas, após o ade
+**Art. 38** - A título de amortização do fardamento rece bido será descontada dos vencimentos das praças, no primeiro ano de alistamento, a quantia mensal de G$ 20,00 e recolhida à Tesouraria - Geral, onde se escriturará como depósito especial. Parágrafo 12 - As importância descontadas serão restituidas nos casos de baixa, promoção a terceiro sargento, ou elevação a artífice de 3ª classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto. Parágrafo 2ª - Não se procederá ao ressarcimento às praças que desertarem ou forem expulsas, revertendo nesse caso depósito às reservas administrativas da Corporação. Parágrafo 38 - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o ade
 
 - 147 - quado processo.
 
 **Art. 4º** - Ao oficial de dia à Polícia Militar será abonada a etapa de Cr$ 18,00, bem como duas à razão de Cr$ 12,00 cada uma, aos sargentos de serviço no quartel por conta da sub-consigna - çao: "Etapa para alimentaçao", do orçamento vigente.
 
-**Art. 5º** - São fixados: em 1.000,00 o funeral de ofi ciais; C$ 800,00 de sub-tenentes e sargentos; e, Cr$ 500,00 das pra- ças, quando reformadas. - Com o funeral dos cabos e soldados do ser - viço ativo poderá ser despendida a quantia de 0r$ 500,00.
+**Art. 5º** - São fixados: em 1.000,00 o funeral de oficiais; C$ 800,00 de sub-tenentes e sargentos; e, Cr$ 500,00 das praças, quando reformadas. - Com o funeral dos cabos e soldados do ser - viço ativo poderá ser despendida a quantia de 0r$ 500,00.
 
-**Art. 62** - Fica estabelecida a etapa de G$ 12,00 pa- ra as praças, podendo o Comando Geral aumentá-la ou diminuí-la no se- gundo semestre, conforme a alta ou baixa dos gêneros alimentícios , sem, entretanto, aumentar os vencimentos.
+**Art. 62** - Fica estabelecida a etapa de G$ 12,00 para as praças, podendo o Comando Geral aumentá-la ou diminuí-la no segundo semestre, conforme a alta ou baixa dos gêneros alimentícios , sem, entretanto, aumentar os vencimentos.
 
 **Art. 7º** - Revogam-se as disposiçoes em contrário. Joao Pessoa, 7 de novembro de 1952; 64º da Proclama çao da Re pública. JOSÉ AMÉRICO Osías Nacre Gomes (Publicada no"Diário Oficial" de
 
@@ -95,7 +95,7 @@ Soldados Ferradores 13.920,00 17.280,0ął Soldados Motorista
 
 Soldados 2.097.600, 3.974.400,00
 
-ETAPAS : Para o oficial de dia 6.570,00 Para o sargento adjunto 4.380,0zł Para o sgt. ent. da guarda 4.380,00 ¡SOMA .. 1.471 7.586.160,00 . .Cr $ 6.033.090,00 OBS: - No número de oficiais estao computados vencimentos para elos postos anteriores; les. sargentos, erto (8] e e seis ( 3ag. sargentos ex- cedentes. \*\*\*\*
+ETAPAS : Para o oficial de dia 6.570,00 Para o sargento adjunto 4.380,0zł Para o sgt. ent. da guarda 4.380,00 ¡SOMA .. 1.471 7.586.160,00 . .Cr $ 6.033.090,00 OBS: - No número de oficiais estao computados vencimentos para elos postos anteriores; les. sargentos, erto (8] e e seis ( 3ag. sargentos excedentes. \*\*\*\*
 
 - 149 - POLÍCIA MILITAR DA PARAIBA Dotação orçamentária do pessoal da Companhia de Bombeiros desta Capital, para o exercício de 1953. VENCIMENTOS ETAPAS QUANTI- POSTO E GRADUAÇÃO DADE Despésa Despésa anual anual Capitão 42.000,00 1° Tenente 31.800,00ł 28s. Tenentes 81.000,00 Sub-Tenentes 36.000,00 18g. Sargentos 21.840,00 8.640,00 22s. Sargentos 34.080,00 17.280,00 3ls. Sargentos 58.560,00 34.560,00 Cabos motoristas 9.040,00ł 8.640,00 Cabos 60.480,00 18.720,00
 
@@ -103,7 +103,7 @@ Soldados Bombs. de lª classe 97.440,00 120.960,00 Soldados Bombs. de 2ª classe
 
 84.360,00 159.840,00 Soldado Artifice de 2ª classe 8.520,00 4.320,00 Soldado Artífice de 3ª classe 7.320,00 4.320,00 Soldado Artífice de 4ª classe 4.080,00 4.320,00 Soldados motoristas 20.880,00 25.920,00 Soldados tambor-corneteiros 20.880,00 25.920,00
 
-SOMA 607.320,00 475.200,00 OBSERVAÇÃO: - A diferença verificada para mais, em relação do pre - sente exercício, da importância de G$ 272.200,00 cor- responde aos vencimentos de um (1) 29 tenente e trin- ta (30) praças aumentadas para o exercício vindouro e que constituirão a Secção de Bombeiros a ser instala- da na cidade de Campina Grande. \*\*\*\*\*\*
+SOMA 607.320,00 475.200,00 OBSERVAÇÃO: - A diferença verificada para mais, em relação do pre - sente exercício, da importância de G$ 272.200,00 corresponde aos vencimentos de um (1) 29 tenente e trinta (30) praças aumentadas para o exercício vindouro e que constituirão a Secção de Bombeiros a ser instalada na cidade de Campina Grande. \*\*\*\*\*\*
 
 DISCRIMINAÇÃO QUANTIDADE ESTADO MAIOR - QUADRO EFETIVO PARA 1 ANO DE 1953 POLICIA MILITAR DA PARAÍBA Coronel, Comandante Geral Ten-Coronel, Sub-comandante Ten-Coronel, Assistente Militar Major, Secretário Geral Capitao Diretor de Instruçao 18 Ten. das Transmissões 2° Ten. Mestre de Música 22 Ten. Chefe do G.I. SOMA
 

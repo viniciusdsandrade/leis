@@ -21,11 +21,11 @@ LEI N.° 4.987 dezembro Concede abono provisório aos ser vidores do Poder Legis
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica concedido um Abono provisório aos servidores ativos e inativos da Secretaria da Assembléia Legislativa, devido apenas, no mês de dezembro de 1987, nos coeficientes e/ou valores fixados nos ANE- XOS I, II e III.
+**Art. 1º** - Fica concedido um Abono provisório aos servidores ativos e inativos da Secretaria da Assembléia Legislativa, devido apenas, no mês de dezembro de 1987, nos coeficientes e/ou valores fixados nos ANEXOS I, II e III.
 
 Parágrafo Único - Respeitados os indices ou valores constan tes dos anexos a esta Lei, o abono não poderá ser inferior, em qualquer hi pótese, ao valor do vencimento atribuído ao nível 1, do Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo.
 
-**Art. 2º** - O abono ora concedido não servirá de base de cál- culo para nenhuma vantagem percebida pelo servidor e será absorvido atuais vencimentos quando do reajuste geral dos funcionários da Secretaria da Assembleia Legislativa.
+**Art. 2º** - O abono ora concedido não servirá de base de cálculo para nenhuma vantagem percebida pelo servidor e será absorvido atuais vencimentos quando do reajuste geral dos funcionários da Secretaria da Assembleia Legislativa.
 
 **Art. 3º** - Os funcionários integrantes do Quadro Especial e Servidores regidos pela Consolidação das Leis do Trabalho (CIT), terão um abono provisório, nos termos do art. 18, correspondente a hum, ponto zero (1.0) do vencimento basico agora percebido.
 
@@ -63,4 +63,4 @@ GRUPO: SERVIÇOS JURÍDICOS CÓDIGO: PL-SJ-300 PL-SJ-301 A NE XO II
 
 SERVIÇO ASSISTENCIAL E DE SAÚDE, SERVIÇOS TÉCNICOS ADMINISTRATIVOS E SERVIÇOS AUXILIARES ESPECIAIS. (Cz$) GRUPOS: SERVIÇOS AUXILIARES, SERVIÇOS TÉCNICOS LEGISLATIVO, SERVIÇOS TECNICOS AUXILIARES, COEFICIENTE DO ABONO CÓDIGOS: PL-GSA, PL-STL, PL-STA, PL-SAS, PL-STD, PL-SA E PL-NI.
 
-PL-GSA-100 PL- LI-300 PL-SAS-800 PL- SA-100 PL-STA-900 PL-STD-600 PL-STL-700 A N E X O III
+PL-GSA-100 PL- LI-300 PL-SAS-800 PL-SA-100 PL-STA-900 PL-STD-600 PL-STL-700 A N E X O III

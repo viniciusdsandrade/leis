@@ -17,13 +17,13 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI N. 5.539, DE 22 DE JULHO DE 2021.
 
-AUTORIZA a prescrição médico- veterinária da ozonioterapia para tratamento animal no Estado do Amazonas.
+AUTORIZA a prescrição médico-veterinária da ozonioterapia para tratamento animal no Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** Esta Lei autoriza a prescrição da ozonioterapia como tratamento médico- veterinário de caráter complementar no Estado do Amazonas.
+**Art. 1.º** Esta Lei autoriza a prescrição da ozonioterapia como tratamento médico-veterinário de caráter complementar no Estado do Amazonas.
 
 **Parágrafo único.** Tal tratamento deve ser feito por veterinário especializado e pode ser indicado para os tratamentos de hérnia de disco, lombalgias, espondilose, inflamação de raiz nervosa, dermatopatias, patologias infecciosas e processos séptìcos e problemas respiratórios e infecções, a depender da indicação veterinária.
 

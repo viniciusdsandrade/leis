@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tomazina.pr.leg.br/norma/742"
 fonte_texto: "https://sapl.tomazina.pr.leg.br/media/sapl/public/normajuridica/2023/742/lei_582-2023_-_conselho_municipal_de_cultura.pdf"
 sha256_fonte: "a51556916e78b7d3bde79b7974588c7eb38497aa6166cefd6f1835b60d15ede6"
-sha256_texto: "83edf57cd0c5f8df74aff250f38b6a0cfc25be16d9624f6ca236c44cf1fa6e70"
+sha256_texto: "9c541027be8edffa8647dc0a08d9887c5e306bcbe80e200b80d6ac3276950c56"
 baixado_em: "2026-10-16"
 ---
 
@@ -27,7 +27,7 @@ Súmula: Institui o Conselho Municipal de Cultura – COMCUT e adota outras prov
 
 ### TÍTULO I Das Finalidades
 
-**Art. 1º.** O Conselho Municipal de Cultura – COMCUT, reger- se-á por esta Lei, caracterizado como órgão colegiado, de caráter consultivo, normativo, deliberativo e fiscalizador, integrante da estrutura organizacional básica da Secretaria Municipal do Esportes, Cultura, Turismo e Meio Ambiente tendo por finalidade a participação na formulação das políticas públicas de cultura do município de Tomazina.
+**Art. 1º.** O Conselho Municipal de Cultura – COMCUT, reger-se-á por esta Lei, caracterizado como órgão colegiado, de caráter consultivo, normativo, deliberativo e fiscalizador, integrante da estrutura organizacional básica da Secretaria Municipal do Esportes, Cultura, Turismo e Meio Ambiente tendo por finalidade a participação na formulação das políticas públicas de cultura do município de Tomazina.
 
 ### TÍTULO II Da Composição
 
@@ -73,7 +73,7 @@ VIII – Valorizar as manifestações culturais locais e regionais;
 
 IX – Incentivar pesquisas sobre a cultura tomazinense e paranaense;
 
-X – Definir critérios e propor a formação de comissões específicas, grupos de trabalho e con-gêneres, sempre que necessário, visando ao cumprimento das atividades relativas às suas competências;
+X – Definir critérios e propor a formação de comissões específicas, grupos de trabalho e congêneres, sempre que necessário, visando ao cumprimento das atividades relativas às suas competências;
 
 XI – Participar da elaboração e acompanhar a execução do Plano Municipal de Cultura;
 
@@ -81,7 +81,7 @@ XII – Fiscalizar a aplicação dos recursos oriundos das transferências entre
 
 XIII – Acompanhar o cumprimento das diretrizes e instrumentos de financiamento da cultura;
 
-XIV – Participar da formulação do Plano Anual de Ações e da definição e aprovação dos edi-tais do Programa Municipal de Fomento e Incentivo à Cultura de Tomazina;
+XIV – Participar da formulação do Plano Anual de Ações e da definição e aprovação dos editais do Programa Municipal de Fomento e Incentivo à Cultura de Tomazina;
 
 XV – Analisar e sancionar a prestação de contas da execução do Plano Anual de Ações;
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cambuquira.mg.leg.br/norma/106"
 fonte_texto: "https://sapl.cambuquira.mg.leg.br/media/sapl/public/normajuridica/2008/106/elo_14-2008.pdf"
 sha256_fonte: "8730f3833c3b04a74cd480aea82a7584bfc596275b5cade961ba449380439f32"
-sha256_texto: "e237e529c50eec84518257c0cf267ab7733dda43f516ad99939a0799cbbfc0e9"
+sha256_texto: "c59e33cbd2034cb2cfc098941367835cca0977c8226dd6eda2a95a9f4a2f9112"
 baixado_em: "2026-10-15"
 ---
 
@@ -86,7 +86,7 @@ XI -Modificação dos §§ 1°, § 2°, § 4°, § 5 0 e acréscimo do § 7° ao
 
 **§ 4** 0 - lnexistindo o número legal, o vereador mais idoso dentre os presentes permanecera na presidência e convocara sessões diárias, até que seja eleita a Mesa.
 
-**§ 52** - A eleição da Mesa da Camara para o segundo biênio far-se-á na última reunião ordinária do segundo ano da legislatura, considerando- se automaticamente empossados os eleitos a partir de primeiro de janeiro do ano seguinte.
+**§ 52** - A eleição da Mesa da Camara para o segundo biênio far-se-á na última reunião ordinária do segundo ano da legislatura, considerando-se automaticamente empossados os eleitos a partir de primeiro de janeiro do ano seguinte.
 
 **§ 72** - A declaração de bens deverá ser atualizada anualmente, até o dia 30 de junho, sob pena de impedimento para o exercício de qualquer outro cargo no Município e sob pena de responsabilidade. (AC)"
 
@@ -274,7 +274,7 @@ II —
 
 Camara Municipal de Cambuquira
 
-do inciso I do § 1°, seus subsídios serão pagos na forma de auxílio- doença, pelo regime previdenciário a que estiver submetido, e obedecendo as respectivas regras para concessão."(AC)
+do inciso I do § 1°, seus subsídios serão pagos na forma de auxílio-doença, pelo regime previdenciário a que estiver submetido, e obedecendo as respectivas regras para concessão."(AC)
 
 XXXIV - Modificação do caput do artigo 67: "Art 67 - No ato da posse, o Prefeito e seu Vice farão a entrega das declarações de seus bens, as quais serão registradas pela Câmara em livro próprio, sob pena de nulidade, de pleno direito, do ato de posse, devendo as mesmas serem atualizadas anualmente e ao término do mandato, sob pena de impedimento para o exercício de qualquer outro cargo no Município e sob pena de responsabilidade."
 
@@ -388,7 +388,7 @@ IV - estar em dia corn as obrigações eleitorais e militares, quando for o caso
 
 V - a inexistência de decisão judicial transitada em julgado que impeça o exercício de cargo público." (AC)
 
-XLIII - Modificação do caput do artigo 82: "Art. 82 - Os auxiliares diretos do Prefeito serão nomeados para cargos em comissão, e deverão fazer declaração de bens no ato da posse e atualizá- la anualmente e no término do exercício do cargo."
+XLIII - Modificação do caput do artigo 82: "Art. 82 - Os auxiliares diretos do Prefeito serão nomeados para cargos em comissão, e deverão fazer declaração de bens no ato da posse e atualizá-la anualmente e no término do exercício do cargo."
 
 XLIV - Modificação das alíneas "a" e "c" do inciso XV e dos incisos I, II, IV, V, IX, X, XII, XIII, XIV, XV, XVI, XVIII, §§ 2°, 30 , 4°, revogação do § 7° e modificação do caput do artigo 84: "Art. 84 - A Administração Pública direta ou indireta, de qualquer dos Poderes do Município, obedecerá aos princípios da legalidade, impessoalidade, moralidade, publicidade e eficiência, e também às seguintes disposições, além de outras previstas na Constituição Federal: 1 - os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei;
 

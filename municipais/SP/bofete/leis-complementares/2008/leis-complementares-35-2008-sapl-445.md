@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bofete.sp.leg.br/norma/445"
 fonte_texto: "https://sapl.bofete.sp.leg.br/ta/212/text"
 sha256_fonte: "c5b9bf8d0891ec0ffa8ade55b4c6592e3739a4a696544ee1b6213451abb8bec3"
-sha256_texto: "b889ba676483f4e1cbffda3df6e2d63ac701f80b6bb8343df63dfb069c25e909"
+sha256_texto: "a7aef8b0fc48b069f19f2a87f3976b592d7ee0700da16bc35f6b46d71a54a864"
 capturado_em_fonte: "2026-10-27T19:18:43.019713-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -39,7 +39,7 @@ Para gozar dos benefícios concedidos pelo artigo primeiro desta Lei, os contrib
 
 Art. 2º.
 
-As custas judiciais relativas ás execuções fiscais e os honorários advocatícios ficam a cargo dos contribuintes, que deverão quita­los diretamente em Juízo.
+As custas judiciais relativas ás execuções fiscais e os honorários advocatícios ficam a cargo dos contribuintes, que deverão quitalos diretamente em Juízo.
 
 
 Art. 3º.

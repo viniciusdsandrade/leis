@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Ficam instituídas diretrizes para criação de Centro de Assistência para Idosos no Estado do Amazonas, em atenção especial ao idoso na forma desta Lei, objetivando proporcionar- lhe acolhimento, abrigo diurno, cuidado, proteção e convivência adequadas às suas necessidades, com atendimento de segunda a sexta-feira.
+**Art. 1º** Ficam instituídas diretrizes para criação de Centro de Assistência para Idosos no Estado do Amazonas, em atenção especial ao idoso na forma desta Lei, objetivando proporcionar-lhe acolhimento, abrigo diurno, cuidado, proteção e convivência adequadas às suas necessidades, com atendimento de segunda a sexta-feira.
 
 **Parágrafo único.** A atenção especial de que trata o caput deste artigo compreenderá os seguintes requisitos:
 

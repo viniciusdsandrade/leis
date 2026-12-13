@@ -918,13 +918,13 @@ The second example, Jiangsu Work Plan for Layout Optimization in the Transformat
 
 Finally, the third example examined here is the Three-Year Action Plan for Cluster Development of Steel Industry Chain in Hebei Province ('Hebei Three-Year Action Plan') [nota de rodapé omitida], the province with the largest steel production in China. This plan was adopted for the period 2020-2022, before the start of the 14th planning cycle, but reflects the same objectives found in the central-level 14th FYPs. [...] Measures foreseen to ensure attaining these goals included:
 
- preferential tax policies (e.g. for company merger and reorganisation, for industrial surplus power generation, for comprehensive utilisation of resources, as well as pre-tax deduction of R&D costs, and export refunds),
+• preferential tax policies (e.g. for company merger and reorganisation, for industrial surplus power generation, for comprehensive utilisation of resources, as well as pre-tax deduction of R&D costs, and export refunds),
 
- active provision of credit support,
+• active provision of credit support,
 
- adjusting the land use and urban and rural planning to support the relocation, transformation and development of urban enterprises,
+• adjusting the land use and urban and rural planning to support the relocation, transformation and development of urban enterprises,
 
- improving and supervising incentive mechanisms in order to promote differentiated electricity pricing, water pricing and production outage and limitation policies to encourage enterprises to move towards green, smart, high-end production.
+• improving and supervising incentive mechanisms in order to promote differentiated electricity pricing, water pricing and production outage and limitation policies to encourage enterprises to move towards green, smart, high-end production.
 
 While the research has not revealed specific information to show to what extent the objectives spelled out in the Hebei Three-Year Action Plan have been reached by the end of 2022, what matters in the context of this Report are the interventions by the various levels of government in the economy, shaping all relevant aspects of the steel sector in the province.
 
@@ -936,9 +936,9 @@ The above clearly shows that the goals and objectives of provincial-level planni
 
 [...] the Government has consistently implemented numerous export restrictions on a broad range of raw materials, having a distortive effect on the market [nota de rodapé omitida]. These export restrictions have also affected several key raw materials in steelmaking [nota de rodapé omitida]. The restrictions have taken the form of non-automatic export licensing requirements and export duties. The following examples illustrate the export restrictions that China has imposed on steelmaking raw materials in recent years [nota de rodapé omitida]:
 
- export licensing requirements (non-automatic licensing) for coke, coking coal, manganese, chromium, molybdenum, silicon and vanadium;
+• export licensing requirements (non-automatic licensing) for coke, coking coal, manganese, chromium, molybdenum, silicon and vanadium;
 
- export taxes on export of metal waste and scrap, nickel, pig iron, tin, tungsten and zinc.
+• export taxes on export of metal waste and scrap, nickel, pig iron, tin, tungsten and zinc.
 
 These measures, which have spanned over many years, confirm the persistent government intervention with respect to raw materials for steelmaking.
 

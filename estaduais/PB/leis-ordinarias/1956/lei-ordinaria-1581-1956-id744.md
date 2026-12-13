@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.581, DE 7 DE NOVEMBRO DE 1956. Concede isenção de impostos • taxas estaduais à firma J. Leite, Nunes & Cia., estabelecida na cida- de de Monteiro.
+ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.581, DE 7 DE NOVEMBRO DE 1956. Concede isenção de impostos • taxas estaduais à firma J. Leite, Nunes & Cia., estabelecida na cidade de Monteiro.
 
 O Presidente de Assembléia Las saber que o Poder la - gislativo do Estado decreta e promulga a seguinte leis
 

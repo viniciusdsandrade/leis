@@ -23,7 +23,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** As diretrizes para implementação do Programa Estadual de Capacitação e Conscientização dos Direitos da Mulher, no âmbito do Estado do Amazonas, tem por objetivo informar e conscientizar mulheres de todas as idades sobre seus direitos, bem como de capacitá- las para o exercício desses direitos, inclusive de participação política.
+**Art. 1º** As diretrizes para implementação do Programa Estadual de Capacitação e Conscientização dos Direitos da Mulher, no âmbito do Estado do Amazonas, tem por objetivo informar e conscientizar mulheres de todas as idades sobre seus direitos, bem como de capacitá-las para o exercício desses direitos, inclusive de participação política.
 
 **Parágrafo único.** Para fins de execução desta Lei, serão ofertadas pelo poder público estadual em parceria com instituições de ensino públicas ou privadas, e centros de formação já existentes nos órgãos e poderes do Estado do Amazonas, ou ainda com organizações da sociedade civil.
 

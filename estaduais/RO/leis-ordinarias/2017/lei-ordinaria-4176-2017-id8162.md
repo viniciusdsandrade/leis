@@ -19,7 +19,7 @@ Assemb1eiaLegislativa do Estado de Rondônia
 
 LEI N° 4.176, DE 8 DE NOVEMBRODE 2017.
 
-Cria a Política de Saúde da Mulher Detenta no âmbito do Estado de Rondônia e dá ou- tras providências.
+Cria a Política de Saúde da Mulher Detenta no âmbito do Estado de Rondônia e dá outras providências.
 
 o PRESIDENTE DA ASSE~BLEIA LEGISLATIV A DO ESTADO,
 
@@ -37,7 +37,7 @@ I - aumentar a cobertura, concentração e a qualidade da assistência pré-nata
 
 II - melhorar a assistência ao parto e ao recém-nascido;
 
-III - o acesso às ações planejamento familiar, garantindo o acesso a métodos anti- concepcionais reversíveis;
+III - o acesso às ações planejamento familiar, garantindo o acesso a métodos anticoncepcionais reversíveis;
 
 IV - diminuir os índices de mortalidade materna;
 
@@ -51,7 +51,7 @@ DE TJlDO.c .5TIIDU.'S Unidos Assembleia com Legis/atilla o Povo de Rondôn;a
 
 Assembleia Legislativa do Estado de Rondônia
 
-VII - estabelecer parceria com outros setores para o controle das DST e de outras patologias, principalmente em ações dirigi das as gestantes visando a prevenção de trans- missão vertical do HIV, sífilis congênita e tétano neonatal.
+VII - estabelecer parceria com outros setores para o controle das DST e de outras patologias, principalmente em ações dirigi das as gestantes visando a prevenção de transmissão vertical do HIV, sífilis congênita e tétano neonatal.
 
 **Art. 5°.** As medidas previstas serão aplicadas nas unidades de saúde do Estado de Rondônia, em entidades conveniadas ou em parceria com os municípios onde existem casas de detenção.
 

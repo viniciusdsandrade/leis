@@ -232,7 +232,7 @@ CARTA PROPOSTA
 
 DEPARTAMENTO nº.
 
-1. AGENTE 2. 3. 4. Programa/Linha de 5.Contrato de Refinanciamento FINANCEIRO Praça UF crédito‫׀‬ PREFIXO│NÚMERO│ aDaD
+1. AGENTE 2. 3. 4. Programa/Linha de 5.Contrato de Refinanciamento FINANCEIRO Praça UF crédito׀ PREFIXO│NÚMERO│ aDaD
 
 Solicitamos o refinanciamento da (s) importância (s) abaixo, referente(s) a desembolso (s) vinculado(s) a (s) operação(ões) indicadas(s), formalizada(s) com observância das disposições do Programa/linha de crédito em referência. Declaramos terem sido satisfeitas todas as condições estabelecidas para o (s) desembolso (s), quanto à margem regulamentar de garantir reais (s) para o (s) saldo (s) devedores
 

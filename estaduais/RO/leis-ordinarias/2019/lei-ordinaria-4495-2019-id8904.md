@@ -47,8 +47,8 @@ ADQUIRIR BENS 19.014.20.609.1223.1113 4490 0640 7.077.700,00 PERMANENTES
 
 TOTAL R$ 7.547.700,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/05/2019, às 18:34, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/05/2019, às 18:34, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6126999 e o código CRC F1A8DC45.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6126999 e o código CRC F1A8DC45.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.110509/2019-81 SEI nº 6126999

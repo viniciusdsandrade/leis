@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153319
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153319/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153319"
-sha256_texto: "c33d98faf8add9fab0634115001a987d3fc5226dd065adbaaab963648d06298e"
+sha256_texto: "f4a02a7d0c6f5cd832ea87e46e58fb2941ae31cc6236c64d4545a802c01a9066"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -73,11 +73,11 @@ nas subposições de uma mesma posição é determinada, para os efeitos legais,
 
 7. A maior parte dos módulos da linha realiza a função de movimentação e transporte (robôs automáticos para chapas, correntes transportadoras motorizadas, elevadores, desviadores basculantes, plataformas giratórias, etc). Além desses, temos mais 2 tipos de módulos:
 
- Câmara de descompressão para impregnação do vácuo com sistema de vibração: utilizada para facilitar a penetração da resina, previamente depositada sobre a
+• Câmara de descompressão para impregnação do vácuo com sistema de vibração: utilizada para facilitar a penetração da resina, previamente depositada sobre a
 
 superfície da chapa, nas microfissuras e nas porosidades;
 
- Forno vertical de secagem e/ou catálise: forno vertical de andares, no qual são depositadas as chapas de material para realizar a fase de secagem ou a fase de catálise (endurecimento (cura) de resinas).
+• Forno vertical de secagem e/ou catálise: forno vertical de andares, no qual são depositadas as chapas de material para realizar a fase de secagem ou a fase de catálise (endurecimento (cura) de resinas).
 
 8. A Nota 4 da Seção XVI assim determina: 4.- Quando uma máquina ou combinação de máquinas seja constituída de elementos distintos (mesmo separados ou ligados entre si por condutos, dispositivos de transmissão, cabos elétricos ou outros dispositivos), de forma a desempenhar conjuntamente uma função bem determinada, compreendida em uma das posições do Capítulo 84 ou do Capítulo 85, o conjunto classifica-se na posição correspondente à função que desempenha. (grifou-se)
 
@@ -85,7 +85,7 @@ superfície da chapa, nas microfissuras e nas porosidades;
 
 10. A posição 84.64 compreende, segundo seu texto, as “Máquinas-ferramentas para trabalhar pedra, produtos cerâmicos, concreto (betão\*), fibrocimento ou matérias minerais semelhantes, ou para o trabalho a frio do vidro” (grifou-se).
 
-11. Desta forma, como a função do produto é realizar um trabalho de aperfeiçoamento da qualidade da pedra, por aplicação da Nota 4 da Seção XVI, a unidade funcional deve classificar- se na posição 84.64, que assim se desdobra em subposições de primeiro nível:
+11. Desta forma, como a função do produto é realizar um trabalho de aperfeiçoamento da qualidade da pedra, por aplicação da Nota 4 da Seção XVI, a unidade funcional deve classificar-se na posição 84.64, que assim se desdobra em subposições de primeiro nível:
 
 84.64 Máquinas-ferramentas para trabalhar pedra, produtos cerâmicos, concreto (betão\*), fibrocimento ou matérias minerais semelhantes, ou para o trabalho a frio do vidro 8464.10.00 - Máquinas para serrar 8464.20 - Máquinas para esmerilar ou polir 8464.90 - Outras
 

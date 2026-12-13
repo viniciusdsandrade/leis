@@ -54,7 +54,7 @@ IV - manter o sigilo sobre a análise das propostas de cursos e projetos que lhe
 
 V - participar de reuniões presenciais ou virtuais junto à CAPES, às comissões de área e às comissões específicas, se houver; e
 
-VI - declarar-se impedido ou suspeito de participar em atividades em que houver conﬂito de interesse, conforme legislação vigente.
+VI - declarar-se impedido ou suspeito de participar em atividades em que houver conflito de interesse, conforme legislação vigente.
 
 #### CAPÍTULO II — Dos Coordenadores de Áreas de Avaliação
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27346 , PLO 10
 fonte: "https://sapl.campinas.sp.leg.br/norma/13549"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13549/13549_texto_integral.pdf"
 sha256_fonte: "5013901c4831e60e2f5dbb4fbd5851daf29662a29ecdef96ca36b28ef9339733"
-sha256_texto: "48936f4aa8d47b23d2e6cf01232edc9de7a229a054ba281712209c626f66886d"
+sha256_texto: "eb11d6f3bd638f539cd6ba4ccc5252d044405d55ea2cab4944a4b78120721d8b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZO A ABERTURA DE UM CRÉDITO SUPLEMENTAR NO VALOR DE CR$ 40.000,00(QUARENT
 
 A CÂMARA MUNICIPAL APROVOU, E EU PREFEITO DE CAMPINAS SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica autorizada a abertura, na Secretaria da Fazenda, de um crédito de Cr$ 40.000,00 (quarenta mil cruzeiros) suplementar à verba do orçamento vigente codificada sob nº 09.1.3./3140/80 III.
+**Artigo 1º** - Fica autorizada a abertura, na Secretaria da Fazenda, de um crédito de Cr$ 40.000,00 (quarenta mil cruzeiros) suplementar à verba do orçamento vigente codificada sob nº 09.1.3./3140/80 III.
 
-**Artigo 2º** ­ Para atender a suplementação de que trata o artigo anterior, fica reduzida em Cr$ 40.000,00 (quarenta mil cruzeiros) no mesmo orçamento a dotação codificada sob nº 09.1.1./411/84 I.
+**Artigo 2º** - Para atender a suplementação de que trata o artigo anterior, fica reduzida em Cr$ 40.000,00 (quarenta mil cruzeiros) no mesmo orçamento a dotação codificada sob nº 09.1.1./411/84 I.
 
-**Artigo 3º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 27 de setembro de 1.971.
 

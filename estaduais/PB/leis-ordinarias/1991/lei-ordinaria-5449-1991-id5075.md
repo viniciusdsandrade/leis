@@ -17,17 +17,17 @@ GOVÊRNO Dll: PARAIBA
 
 LEI N.º 5.449 , de 06 de setembro de 19 91
 
-Denomina de Cônsul José Noujaim Ha- bib o Contorno Rodoviário de Campina Grande e dá outras providências.
+Denomina de Cônsul José Noujaim Habib o Contorno Rodoviário de Campina Grande e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:rnc1ono a seguinte Lei:
 
-Art. lQ - Fica denominado de José Noujaim Habib o Con- torno Rodoviário de Campina Grande, neste Estado.
+Art. lQ - Fica denominado de José Noujaim Habib o Contorno Rodoviário de Campina Grande, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicacão.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicacão.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 06 de setembro de 1991; 103Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1991; 103Q da Proclamação da República.
 
 e.\_-..e-- C!CERO DE Governador em
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57414"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57414/lei_complementar_no_550_-_2025.pdf"
 sha256_fonte: "c6afdb47d1e61cab95ac3d8602e8e74073ae8a8556aa987a8c93a0ac1f59a351"
-sha256_texto: "b3048313e3eb53b7526aecaf10e1d05996e4fc1f948b5941257ca480c56e7982"
+sha256_texto: "ccc65a65daac10c278344ba2e7c630ceb89dbc600d55ebaf204566f5c1daa489"
 baixado_em: "2026-10-21"
 ---
 
@@ -595,7 +595,7 @@ II - na Área Prioritária indicada no mapa do ANEXO I e descrita no ANEXO II de
 
 III - na Área de Ampliação, indicada no mapa do ANEXO I e descrita no ANEXO II desta Lei Complementar, as edificações poderão utilizar os parâmetros de uso e ocupação do solo da Lei Complementar nº 312, de 15 de outubro de 2021, devendo, porém, ser respeitado o gabarito de altura previsto no art. 40 da presente Lei Complementar.
 
-IV - os Empreendimentos Habitacionais de Interesse Social - EHIS-COHAB e Empreendimentos Habitacionais de Mercado Popular - EHMP-COHAB poderão situar- se em ZC-PIDS na Área de Ampliação do PIDS e na ZC-PIDS na Área Prioritária.
+IV - os Empreendimentos Habitacionais de Interesse Social - EHIS-COHAB e Empreendimentos Habitacionais de Mercado Popular - EHMP-COHAB poderão situar-se em ZC-PIDS na Área de Ampliação do PIDS e na ZC-PIDS na Área Prioritária.
 
 ###### Subseção II Do Desmembramento de Gleba
 

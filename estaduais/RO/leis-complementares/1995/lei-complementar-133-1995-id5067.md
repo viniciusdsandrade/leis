@@ -683,7 +683,7 @@ Art. 40- A revitalização do Serviço Pública e a melhoria dos padrões de des
 
 **Art. 42** - A administração é regionalizada com a desconcentração da tomada de decisão, através dos órgãos governamentais, localizados na capital e no interior do Estado, visando superar os problemas de natureza comunitária e social.
 
-**Art. 43** - As Delegacias Regionais são órgãos de atuação regionalizada, diretamente subordinados às Coordenadorias ou Departamentos, competindo- lhes a coordenação, supervisão, direção, execução e controle de atividades abrangidas no âmbito de suas circunscrições.
+**Art. 43** - As Delegacias Regionais são órgãos de atuação regionalizada, diretamente subordinados às Coordenadorias ou Departamentos, competindo-lhes a coordenação, supervisão, direção, execução e controle de atividades abrangidas no âmbito de suas circunscrições.
 
 Parágrafo Unico - A competência territorial de cada Delegacia Regional será definida através de ato do Chefe do Poder Executivo.
 

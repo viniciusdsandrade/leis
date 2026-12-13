@@ -17,7 +17,7 @@ Diário Oficial do Estado de Rondônia nº 237 Disponibilização: 19/12/2023 Pu
 
 GOVERNADORIA - CASA CIVIL
 
-LEI N° 5.690, DE 18 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.353.757,80, e cria ação no orçamento- programa do estado de Rondônia, para o exercício de 2023, em favor da unidade orçamentária Corpo de Bombeiros Militar - CBM.
+LEI N° 5.690, DE 18 DE DEZEMBRO DE 2023. Autoriza o Poder Executivo a abrir crédito adicional especial por anulação, até o valor de R$ 3.353.757,80, e cria ação no orçamento-programa do estado de Rondônia, para o exercício de 2023, em favor da unidade orçamentária Corpo de Bombeiros Militar - CBM.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 

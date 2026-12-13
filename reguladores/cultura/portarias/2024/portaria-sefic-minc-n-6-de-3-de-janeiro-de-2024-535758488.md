@@ -857,7 +857,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-200612 - Projeto X Â- Natimorto
+200612 - Projeto X - Natimorto
 
 HANAELLA FONSECA DA SILVA 40360831800
 
@@ -1527,7 +1527,7 @@ Cidade: Santo André - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-203507 - INSP CulturÂarte 2021
+203507 - INSP Cultur’arte 2021
 
 OBRAS SOCIAIS NOSSA SENHORA DA PENHA
 
@@ -1687,7 +1687,7 @@ Cidade: Jales - SP;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-204317 - Doador do Futuro Â semeando esperança.
+204317 - Doador do Futuro — semeando esperança.
 
 D. MARIN DA SILVA - ME
 
@@ -1777,7 +1777,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-204430 - Projeto de Montagem do Curso e Espetáculo Teatral Â"A Realidade Que Nos CercaÂ"
+204430 - Projeto de Montagem do Curso e Espetáculo Teatral "A Realidade Que Nos Cerca"
 
 ASSOCIACAO CULTURAL CIDADE VIVA
 
@@ -2137,7 +2137,7 @@ Cidade: Tubarão - SC;
 
 Prazo de Captação: 01/01/2024 à 16/03/2024
 
-210175 - AUTO DA PAIXÃO Â- ARTE & CULTURA
+210175 - AUTO DA PAIXÃO - ARTE & CULTURA
 
 CRISTIANO ALCIDES DA SILVA PAES
 
@@ -2187,7 +2187,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-210196 - Espetáculo teatral Â"O Palhágico e a BailarinaÂ".
+210196 - Espetáculo teatral "O Palhágico e a Bailarina".
 
 GALILEU HENRIQUE COSTA FONTES
 
@@ -2535,7 +2535,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 25/02/2024
 
-210918 - NOSSA DANÇA Â- 2ª EDIÇÃO
+210918 - NOSSA DANÇA - 2ª EDIÇÃO
 
 BRUNO HENRIQUE FERIAN
 
@@ -2745,7 +2745,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-211258 - Â"O Pequeno príncipe- uma aventura brasileiraÂ" Livremente inspirado na obra de Antonie de Saint-Exupéry
+211258 - "O Pequeno príncipe- uma aventura brasileira" Livremente inspirado na obra de Antonie de Saint-Exupéry
 
 THIAGO CATELANI DIAS - ME
 
@@ -2795,7 +2795,7 @@ Cidade: Taquaritinga - SP;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-211332 - BEETLEJUICE Â- Os Fantasmas Se Divertem
+211332 - BEETLEJUICE - Os Fantasmas Se Divertem
 
 J L ARTNIC ENTRETENIMENTO LTDA-ARTNIC ENTRETENIMENTO
 
@@ -2995,7 +2995,7 @@ Cidade: São Luís - MA;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-211856 - AZULIA Â- O REINO ENCANTADO (EVENTO VIRTUAL)
+211856 - AZULIA - O REINO ENCANTADO (EVENTO VIRTUAL)
 
 FUNDAÇÃO CULTURAL ACIA
 
@@ -3063,7 +3063,7 @@ Cidade: Paranavaí - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-211938 - Circulação do Espetáculo Teatral Â"Formiga ZinhaÂ"
+211938 - Circulação do Espetáculo Teatral "Formiga Zinha"
 
 DEBORA OLESCKI 03779328925
 
@@ -3123,7 +3123,7 @@ Cidade: Duque de Caxias - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-212030 - CENÁFORO Â- SINAL VERDE PARA A ALEGRIA
+212030 - CENÁFORO - SINAL VERDE PARA A ALEGRIA
 
 Clac-recreaçoes ltda
 
@@ -3553,7 +3553,7 @@ Cidade: Matias Barbosa - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-212677 - Tradição, Cultura e Integração Â- II
+212677 - Tradição, Cultura e Integração - II
 
 JANAINA APARECIDA PASSOS ROSA BENTO
 
@@ -3693,7 +3693,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 02/05/2024
 
-220101 - Festiarte Â- Festival Arte para todos
+220101 - Festiarte - Festival Arte para todos
 
 Giselle Paes Horacio
 
@@ -4053,7 +4053,7 @@ Cidade: Várzea Grande - MT;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-220584 - Casa de Brinquedos Â- Circulação -Temporada 2022/2023
+220584 - Casa de Brinquedos - Circulação -Temporada 2022/2023
 
 Script Promoções e Produções Artísticas Ltda - EPP
 
@@ -4483,7 +4483,7 @@ Cidade: Teresina - PI;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-221117 - Peça Teatral Â- Ana e a tal felicidade
+221117 - Peça Teatral - Ana e a tal felicidade
 
 NOTICIAS DE TUDO - PROJETOS DE COMUNICACAO LTDA - ME
 
@@ -4593,7 +4593,7 @@ Cidade: Mogi Guaçu - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-221162 - Matutos do Rei Â- Essa Terra
+221162 - Matutos do Rei - Essa Terra
 
 ASSOCIACAO CULTURAL MATUTOS DO REI
 
@@ -4803,7 +4803,7 @@ Cidade: Pomerode - SC;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-221393 - Almas famintas - Uma histÃ³ria sobre o holodomor
+221393 - Almas famintas - Uma história sobre o holodomor
 
 PONTE VERDE FILMES LTDA
 
@@ -5093,7 +5093,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-221728 - DIVERSÃÂO COM ABRAÃÂÃÂO
+221728 - DIVERSÃO COM ABRAÇÃO
 
 CEU VERMELHO PRODUCOES ARTISTICAS LTDA - ME
 
@@ -5455,7 +5455,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 222058 - CIRCUITO CULTURAL ITINERANTE ENERGISA
 
-ASSOCIAÇÃO DE PROMOÇÃO HUMANA E SOCIAL Â- INSTITUTO ATITUDE
+ASSOCIAÇÃO DE PROMOÇÃO HUMANA E SOCIAL - INSTITUTO ATITUDE
 
 CNPJ/CPF: 08.791.800/0001-80
 
@@ -5593,7 +5593,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222215 - AMIGOS DA TRADIÃÂÃÂO
+222215 - AMIGOS DA TRADIÇÃO
 
 CENTRO DE TRADICOES GAUCHAS TROPEIROS DO OESTE
 
@@ -5633,7 +5633,7 @@ Cidade: Nova Prata - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222229 - Palavra MÃ¡gica
+222229 - Palavra Mágica
 
 leonardo de oliveira teixeira
 
@@ -5793,7 +5793,7 @@ Cidade: Jaboatão dos Guararapes - PE;
 
 Prazo de Captação: 01/01/2024 à 28/02/2024
 
-222418 - REDENÃÂÃÂO
+222418 - REDENÇÃO
 
 MM Halfim Produções Artísticas Ltda.
 
@@ -5953,7 +5953,7 @@ Cidade: Jaraguá do Sul - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222684 - FormaÃ§Ã£o PreparatÃ³ria de Teatro (nome provisÃ³rio)
+222684 - Formação Preparatória de Teatro (nome provisório)
 
 Fany Tania Huet de Froberville
 
@@ -6063,7 +6063,7 @@ Cidade: Três Passos - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222910 - DANÃÂARTE
+222910 - DANÇARTE
 
 INSTITUTO SERVIR E QUALIFICAR CHAYA
 
@@ -6153,7 +6153,7 @@ Cidade: Jundiaí - SP;
 
 Prazo de Captação: 01/01/2024 à 25/03/2024
 
-223064 - A ARTE DA DANÃÂA E DA MUSICALIZAÃÂÃÂO, NO RITMO DA INCLUSÃÂO
+223064 - A ARTE DA DANÇA E DA MUSICALIZAÇÃO, NO RITMO DA INCLUSÃO
 
 ASSOCIACAO MEDIANEIRENSE DE ATENDIMENTO ESPECIALIZADO, REABILITACAO E ASSISTENCIA A CRIANCA E AO ADOLESCENTE
 
@@ -6163,7 +6163,7 @@ Cidade: Medianeira - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223073 - Patrulha Canina - CirculaÃ§Ã£o Brasil
+223073 - Patrulha Canina - Circulação Brasil
 
 COPO COM GELO ENTRETENIMENTO LTDA
 
@@ -6243,7 +6243,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223138 - ARTES DA TRILHA - III EDIÃÂÃÂO
+223138 - ARTES DA TRILHA - III EDIÇÃO
 
 Fundação Solidariedade
 
@@ -6275,7 +6275,7 @@ Prazo de Captação: 01/01/2024 à 30/09/2024
 
 223161 - MaturiFest 2023
 
-MLJ BCDD - BRANDING, COMUNICAÃÂÂÃÂÂO, DESENVOLVIMENTO EIRELI
+MLJ BCDD - BRANDING, COMUNICAÇÃO, DESENVOLVIMENTO EIRELI
 
 CNPJ/CPF: 19.824.579/0001-35
 
@@ -6493,7 +6493,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223314 - IntervenÃ§Ãμes da Sociedade do Riso
+223314 - Intervenções da Sociedade do Riso
 
 Grupo de Teatro Armatrux
 
@@ -6513,7 +6513,7 @@ Cidade: Uberlândia - MG;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-223319 - A Mais Bela de Todas - DanÃ§a e Representatividade
+223319 - A Mais Bela de Todas - Dança e Representatividade
 
 CNPJ/CPF: 37.267.209/0001-26
 
@@ -6551,7 +6551,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223326 - A Cigarra e a Formiga CabeÃ§uda - O Musical
+223326 - A Cigarra e a Formiga Cabeçuda - O Musical
 
 MARCOS BORGES DE LIMA
 
@@ -6591,7 +6591,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223360 - Fenomenal - A bela festa das estaÃ§Ãμes
+223360 - Fenomenal - A bela festa das estações
 
 ELAINE CRISTINA SEMICEK
 
@@ -6611,7 +6611,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-223365 - AUTO DA PAIXÃÂO DE CRISTO
+223365 - AUTO DA PAIXÃO DE CRISTO
 
 ASSOCIACAO ALEPH DE ARTE
 
@@ -6741,7 +6741,7 @@ Cidade: João Pessoa - PB;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-223530 - A escola Ã© palco
+223530 - A escola é palco
 
 MARINA ALMEIDA MONTEIRO 03808828927
 
@@ -6781,7 +6781,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223595 - Lou Reed ou ÃÂ tarde demais para sermos outras pessoas
+223595 - Lou Reed ou É tarde demais para sermos outras pessoas
 
 Moinho Produções Artísticas Ltda
 
@@ -6791,7 +6791,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223604 - NOSSO QUADRIL, NOSSA VOZ - A DanÃ§a do Ventre que habita em nÃ³s
+223604 - NOSSO QUADRIL, NOSSA VOZ - A Dança do Ventre que habita em nós
 
 EMMELINE ESCOLA DE DANCAS E ATIVIDADES FISICAS EIRELI
 
@@ -6821,7 +6821,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-223610 - MOSTRA CÃÂNICA: EM CENA COM ORÃÂGENES LESSA
+223610 - MOSTRA CÊNICA: EM CENA COM ORÍGENES LESSA
 
 GIRASSOL CAMINHOS CRIATIVOS EM CULTURA E COMUNICACAO LTDA
 
@@ -6841,7 +6841,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223616 - Achegas: oficinas de danÃ§a gaÃºcha
+223616 - Achegas: oficinas de dança gaúcha
 
 CTG TROPEL DE CAUDILHOS
 
@@ -6851,7 +6851,7 @@ Cidade: Passo Fundo - RS;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-223635 - II EDUCAÃÂÃÂO FINANCEIRA
+223635 - II EDUCAÇÃO FINANCEIRA
 
 ASA -ASSOCIAÇÃO SOU ARTE DE CAMPO MOURÃO
 
@@ -6891,7 +6891,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223663 - TurnÃª do EspetÃ¡culo Quem Prospera Sempre AlcanÃ§a
+223663 - Turnê do Espetáculo Quem Prospera Sempre Alcança
 
 KAVANTAN & ASSOCIADOS - PROJETOS E EVENTOS CULTURAIS LTDA - ME
 
@@ -6901,7 +6901,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/08/2024
 
-223667 - Vivenciando HistÃ³rias
+223667 - Vivenciando Histórias
 
 SIMONE NATALIA DE OLIVEIRA
 
@@ -6941,7 +6941,7 @@ Cidade: Serra Azul - SP;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-223718 - DanÃ§a CrianÃ§a
+223718 - Dança Criança
 
 ASSOCIACAO CULTURAL LABORATORIO DE IDEIAS - LABORATORIO DE IDEIAS
 
@@ -6961,7 +6961,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 01/04/2024
 
-223728 - EstaÃ§Ã£o de Natal
+223728 - Estação de Natal
 
 VANGUARDEIRO GESTAO CULTURAL E PROJETOS LTDA
 
@@ -7041,7 +7041,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-223761 - Cia DanÃ§urbana 20 anos de TrajetÃ³ria - CirculaÃ§Ã£o Nacional
+223761 - Cia Dançurbana 20 anos de Trajetória - Circulação Nacional
 
 ASSOCIAÇÃO CULTURAL DANÇURBANA
 
@@ -7051,7 +7051,7 @@ Cidade: Campo Grande - MS;
 
 Prazo de Captação: 01/01/2024 à 10/04/2024
 
-223772 - ResidÃªncia DanÃ§a Livre a Dois
+223772 - Residência Dança Livre a Dois
 
 RAVI GOMES ENGELHARDT BRASILEIRO
 
@@ -7091,7 +7091,7 @@ Cidade: Uberlândia - MG;
 
 Prazo de Captação: 01/01/2024 à 31/08/2024
 
-223800 - HistÃ³rias no BaÃº
+223800 - Histórias no Baú
 
 WALKMAR PRODUCOES LTDA
 
@@ -7171,7 +7171,7 @@ Cidade: Açailândia - MA;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-230029 - Circo e DanÃ§a nas Escolas
+230029 - Circo e Dança nas Escolas
 
 WELHYNGTON RIBEIRO TEODORO
 
@@ -7251,7 +7251,7 @@ Cidade: Maringá - PR;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-230105 - MÃ³rmonda e o PÃ¡ssaro das Asas de Ferro
+230105 - Mórmonda e o Pássaro das Asas de Ferro
 
 COMPANHIA DE TEATRO CAMINHARTE LTDA
 
@@ -7301,7 +7301,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-230122 - Descobrindo a DanÃ§a - 2Âª EdiÃ§Ã£o
+230122 - Descobrindo a Dança - 2ª Edição
 
 CENTRO SOCIAL BENEFICENTE DA PAROQUIA SAO CRISTOVAO
 
@@ -7419,7 +7419,7 @@ Cidade: Manaus - AM;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230214 - CirculaÃ§Ã£o Casa Caramujo
+230214 - Circulação Casa Caramujo
 
 ASSOCIAÇÃO PROJETO LIGADOS AO FUTURO DE METAS SOCIAIS - ALIF
 
@@ -7489,7 +7489,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 07/02/2024
 
-230268 - Mostra GuaporÃ© 2023
+230268 - Mostra Guaporé 2023
 
 ASSOCIAÇÃO GUAPORÉ PRÓ-EVENTOS
 
@@ -7499,7 +7499,7 @@ Cidade: Guaporé - RS;
 
 Prazo de Captação: 01/01/2024 à 30/09/2024
 
-230269 - CENTRO DE DANÃÂA ANA UNGER - 25 ANOS
+230269 - CENTRO DE DANÇA ANA UNGER - 25 ANOS
 
 Centro de Dança e Fitness Ltda
 
@@ -7529,7 +7529,7 @@ Cidade: Navegantes - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230293 - CULTIVANDO AS TRADIÃÂÃÂES
+230293 - CULTIVANDO AS TRADIÇÕES
 
 CENTRO FOLCLORICO PORTEIRA DA TRADICAO
 
@@ -7539,7 +7539,7 @@ Cidade: Nova Palma - RS;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-230303 - Teatro Escola Brincante - aÃ§Ãμes educativo-culturais 2023
+230303 - Teatro Escola Brincante - ações educativo-culturais 2023
 
 Teatro Escola Brincante
 
@@ -7589,7 +7589,7 @@ Cidade: Cristalina - GO;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230335 - Grupo FolclÃ³rico Raza Aragonesa rumo Ã Espanha
+230335 - Grupo Folclórico Raza Aragonesa rumo Ã Espanha
 
 CENTRO ESPANHOL DO PARANÁ DE BENEFICÊNCIA E CILTURA
 
@@ -7649,7 +7649,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230418 - Roda de PalhaÃ§o - Arte e SaÃºde
+230418 - Roda de Palhaço - Arte e Saúde
 
 TUTU PROJETOS ARTÍSTICOS
 
@@ -7669,7 +7669,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230421 - A MÃ¡quina
+230421 - A Máquina
 
 YURI BERRI AFONSO
 
@@ -7679,7 +7679,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230423 - Mostra Cultural 38Âª Oktoberfest de Santa Cruz Sul
+230423 - Mostra Cultural 38ª Oktoberfest de Santa Cruz Sul
 
 ASSOCIACAO DE ENTIDADES EMPRESARIAIS DE SANTA CRUZ DO SUL
 
@@ -7699,7 +7699,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/08/2024
 
-230431 - Arte Ã© SaÃºde - Esquetes Teatrais em Hospitais PÃºblicos de Belo Horizonte/MG
+230431 - Arte é Saúde - Esquetes Teatrais em Hospitais Públicos de Belo Horizonte/MG
 
 Instituto HaHaHa
 
@@ -7739,7 +7739,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-230447 - Curso Integrado de FormaÃ§Ã£o Cultural
+230447 - Curso Integrado de Formação Cultural
 
 Grupo Trampulim
 
@@ -7759,7 +7759,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230459 - As Aventuras do PlutÃ£o
+230459 - As Aventuras do Plutão
 
 REIMAR RODRIGUES ALVARENGA
 
@@ -7769,7 +7769,7 @@ Cidade: Frutal - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230461 - CIRCUITO DE DANÃÂA MS
+230461 - CIRCUITO DE DANÇA MS
 
 CNPJ/CPF: 48.528.027/0001-88
 
@@ -7777,7 +7777,7 @@ Cidade: Campo Grande - MS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230473 - A MAGIA ÃÂ REAL 2023 - O NATAL DO AGRONEGÃÂ"CIO
+230473 - A MAGIA É REAL 2023 - O NATAL DO AGRONEGÓCIO
 
 Brandt Patrima Campiom Izidoro
 
@@ -7797,7 +7797,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-230479 - Eu Quero Ã© Cantar Luiz
+230479 - Eu Quero é Cantar Luiz
 
 Silvana Leite Morais
 
@@ -7807,7 +7807,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230480 - EspetÃ¡culo Country Kids
+230480 - Espetáculo Country Kids
 
 VILMA KARLA DE OLIVEIRA
 
@@ -7867,7 +7867,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-230540 - Escola de DanÃ§as - Rancho da Saudade
+230540 - Escola de Danças - Rancho da Saudade
 
 CENTRO DE TRADIÇÕES GAUCHAS RANCHO DA SAUDADE
 
@@ -7877,7 +7877,7 @@ Cidade: Cachoeirinha - RS;
 
 Prazo de Captação: 01/01/2024 à 12/02/2024
 
-230548 - PeÃ§a Teatral Amor, uma fadinha muito especial
+230548 - Peça Teatral Amor, uma fadinha muito especial
 
 ACAO ETICA & CIDADANIA
 
@@ -7907,7 +7907,7 @@ Cidade: Passo Fundo - RS;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-230565 - Festival de Teatro e Cinema na PraÃ§a
+230565 - Festival de Teatro e Cinema na Praça
 
 WB ENTRETENIMENTO ARTE E PRODUCOES LTDA
 
@@ -7917,7 +7917,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-230567 - Fausto, o DragÃ£o que Queria ser Azul
+230567 - Fausto, o Dragão que Queria ser Azul
 
 TRES TONS VISUAIS FILMES LTDA - ME
 
@@ -7937,7 +7937,7 @@ Cidade: São José - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230573 - A Arvore da imaginaÃ§Ã£o
+230573 - A Arvore da imaginação
 
 RICHARD BARROS DE OLIVEIRA 38336394826
 
@@ -7947,7 +7947,7 @@ Cidade: Serra Azul - SP;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-230587 - Na SolidÃ£o de uma Casa Imensa
+230587 - Na Solidão de uma Casa Imensa
 
 alameda teatral ltda
 
@@ -8007,7 +8007,7 @@ Cidade: Boa Vista - RR;
 
 Prazo de Captação: 01/01/2024 à 10/03/2024
 
-230602 - Tom na Fazenda - TurnÃª Norte/ Nordeste
+230602 - Tom na Fazenda - Turnê Norte/ Nordeste
 
 ABGV PRODUÇÕES ARTÍSTICAS LTDA
 
@@ -8017,7 +8017,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/03/2024
 
-230605 - EXPO JAPÃÂO - PROGRAMAÃÂÃÂO ARTÃÂSTICA 2023
+230605 - EXPO JAPÃO - PROGRAMAÇÃO ARTÍSTICA 2023
 
 ACEL-ASSOCIAÇÃO CULTURAL E ESPORTIVA DE LONDRINA
 
@@ -8037,7 +8037,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230641 - AÃ§Ãμes de Cultura e Arte
+230641 - Ações de Cultura e Arte
 
 INSTITUTO KATIANA PENA - IKP
 
@@ -8047,7 +8047,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230642 - Oficina de DanÃ§a
+230642 - Oficina de Dança
 
 DANIELA ASSUNCAO GUIMARAES
 
@@ -8057,7 +8057,7 @@ Cidade: Divinópolis - MG;
 
 Prazo de Captação: 01/01/2024 à 15/03/2024
 
-230643 - TurnÃª Segue o Baile - 2023
+230643 - Turnê Segue o Baile - 2023
 
 THALITA PEREZ MENEGHIM
 
@@ -8117,7 +8117,7 @@ Cidade: Olinda - PE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230706 - EspetÃ¡culo de Natal do Incanto
+230706 - Espetáculo de Natal do Incanto
 
 INCANTO - INSTITUTO DE CULTURA ARTE E NOVAS TECNOLOGIAS
 
@@ -8127,7 +8127,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230709 - XI FAC - FESTIVAL DAS ARTES CÃÂNICAS - CENA CEARÃÂ
+230709 - XI FAC - FESTIVAL DAS ARTES CÊNICAS - CENA CEARÁ
 
 ATO PRODUCAO E MARKETING CULTURAL LTDA - ME
 
@@ -8197,7 +8197,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230752 - VIDA SEMPRE - X EDIÃÂÃÂO
+230752 - VIDA SEMPRE - X EDIÇÃO
 
 INSTITUTO ELISABETHA RANDON
 
@@ -8207,7 +8207,7 @@ Cidade: Caxias do Sul - RS;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-230756 - DanÃ§o, logo existo - DanÃ§a e saÃºde
+230756 - Danço, logo existo - Dança e saúde
 
 NADYA MARIA DE ALMEIDA CHAVES 03212855657
 
@@ -8227,7 +8227,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230770 - EspetÃ¡culo teatral As Cadeiras
+230770 - Espetáculo teatral As Cadeiras
 
 JANAINA FIDELIS DE SOUSA
 
@@ -8237,7 +8237,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230781 - PRINCESA DAS EMOÃÂÃÂES - O EspetÃ¡culo Musical
+230781 - PRINCESA DAS EMOÇÕES - O Espetáculo Musical
 
 MICHELE DALSGAARD DE NIEMEYER
 
@@ -8257,7 +8257,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230785 - A IndÃºstria Cuidando dos Asilos.
+230785 - A Indústria Cuidando dos Asilos.
 
 Gerson Esmerio Giusti ME
 
@@ -8287,7 +8287,7 @@ Cidade: Harmonia - RS;
 
 Prazo de Captação: 01/01/2024 à 23/02/2024
 
-230827 - A ARTE CÃÂNICA NO TEATRO DE REVISTA
+230827 - A ARTE CÊNICA NO TEATRO DE REVISTA
 
 Companhia de Danças Helena Holanda
 
@@ -8297,9 +8297,9 @@ Cidade: João Pessoa - PB;
 
 Prazo de Captação: 01/01/2024 à 03/04/2024
 
-230831 - PaxuÃ¡ e Paramim e o Novo Planeta Azulzinho
+230831 - Paxuá e Paramim e o Novo Planeta Azulzinho
 
-ANDREA MOTA PRODUÃÂÃÂES EIRELI
+ANDREA MOTA PRODUÇÕES EIRELI
 
 CNPJ/CPF: 23.039.756/0001-40
 
@@ -8337,7 +8337,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-230948 - Festival de Cultura Popular ÃÂguas do SertÃ£o
+230948 - Festival de Cultura Popular Águas do Sertão
 
 CAMBUI PRODUCOES LTDA - ME
 
@@ -8387,7 +8387,7 @@ Cidade: Mauá - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230968 - ZÃ© do Conto e suas histÃ³rias
+230968 - Zé do Conto e suas histórias
 
 JANAINA FIDELIS DE SOUSA
 
@@ -8567,7 +8567,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310119 - Volkstanzgruppe Morgenstern Â- Preservando Tradições Â- Tour 200 anos de Imigração Alemã no Brasil
+2310119 - Volkstanzgruppe Morgenstern - Preservando Tradições - Tour 200 anos de Imigração Alemã no Brasil
 
 CENTRO CULTURAL MORGENSTERN
 
@@ -8915,7 +8915,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310313 - O Pequeno Menino e a Gota Sagrada Â- Espetáculo Teatral Inédito.
+2310313 - O Pequeno Menino e a Gota Sagrada - Espetáculo Teatral Inédito.
 
 RIBEIRO NORONHA PROD. ARTIST. E CAPT. DE RECURSOS LTDA ME
 
@@ -9005,7 +9005,7 @@ Cidade: Parauapebas - PA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310353 - LILI E A CAIXA DE HISTÃÂ"RIAS
+2310353 - LILI E A CAIXA DE HISTÓRIAS
 
 JENNIFFER ISABELA LIMONI
 
@@ -9025,7 +9025,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310369 - Â"Mortos VivosÂ" de Fernando Bonassi
+2310369 - "Mortos Vivos" de Fernando Bonassi
 
 ELEVEN ENTERTAINMENT LTDA
 
@@ -9115,7 +9115,7 @@ Cidade: Petrópolis - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-231042 - FESTIVAL CULTURAL DE DANÃÂAS DO BRASIL
+231042 - FESTIVAL CULTURAL DE DANÇAS DO BRASIL
 
 CENTRO DE ATIVIDADES CELEIRO DE IDEIAS - CACI
 
@@ -9783,7 +9783,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310759 - A FLAUTA MÁGICA Â- a Ópera Curta
+2310759 - A FLAUTA MÁGICA - a Ópera Curta
 
 CLEBER PAPA - ME
 
@@ -10085,7 +10085,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 2310892 - Festival de Teatro Associativo Nacional - FETAN
 
-Taunay Kligerman Produções Artísticas LTDA- ME
+Taunay Kligerman Produções Artísticas LTDA-ME
 
 CNPJ/CPF: 13.461.910/0001-13
 
@@ -10673,7 +10673,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311192 - Segredos de Travesseiro Â- Um Olhar para a Primeira Infância
+2311192 - Segredos de Travesseiro - Um Olhar para a Primeira Infância
 
 ANGAUANA PRODUCOES ARTISTICAS S/S LTDA
 
@@ -10783,7 +10783,7 @@ Cidade: São Luís - MA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311257 - Programa de Aprendizagem Continuada em Dança Â- PACD
+2311257 - Programa de Aprendizagem Continuada em Dança - PACD
 
 INSTITUTO DE DESENVOLVIMENTO ESPERANCA BRASIL
 
@@ -10993,7 +10993,7 @@ Cidade: Guaruja - SP;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-2311441 - Because - O Espetáculo Â- Montagem e Circulação
+2311441 - Because - O Espetáculo - Montagem e Circulação
 
 ELISEU MARTINS DE BARROS
 
@@ -11073,7 +11073,7 @@ Cidade: Taquaritinga do Norte - PE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231148 - Festival de teatro infantil Era uma vez...Eram duas, eram trÃªs
+231148 - Festival de teatro infantil Era uma vez...Eram duas, eram três
 
 GUANABARA PRODUCOES E EVENTOS LTDA
 
@@ -11403,7 +11403,7 @@ Cidade: Ibirubá - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311599 - Phoenix Festival Brasileiro de DanÃ§a
+2311599 - Phoenix Festival Brasileiro de Dança
 
 ASSOCIACAO ESPORTIVA E CULTURAL INSTITUTO PHOENIX
 
@@ -12271,7 +12271,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231250 - HistÃ³rias na Biblioteca
+231250 - Histórias na Biblioteca
 
 ASSOCIACAO EUNICE WEAVER DO PARANA
 
@@ -12611,7 +12611,7 @@ Cidade: Araxá - MG;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-2312858 - Corpo Cidadão Â- Formação para jovens em artes cênicas
+2312858 - Corpo Cidadão - Formação para jovens em artes cênicas
 
 CORPO CIDADÃO
 
@@ -12621,7 +12621,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2312859 - Â"Caminho do Riso - Circulação do espetáculo Velho Circo Novo Mundo do Grupo PalhastônicosÂ"
+2312859 - "Caminho do Riso - Circulação do espetáculo Velho Circo Novo Mundo do Grupo Palhastônicos"
 
 LEONARDO DE AZEVEDO GAVIOLE 12108029702
 
@@ -12739,7 +12739,7 @@ Cidade: Blumenau - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313114 - João, Joãozinho, Joãozito Â- O Menino Encantado
+2313114 - João, Joãozinho, Joãozito - O Menino Encantado
 
 PENTA QUEROBIN PRODUÇÕES E PROMOÇOES ARTÍSTICAS LTDA
 
@@ -12899,7 +12899,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231324 - GATSBY Â- UMA EXPERIÊNCIA MUSICAL
+231324 - GATSBY - UMA EXPERIÊNCIA MUSICAL
 
 2K PRODUCOES E ENTRETENIMENTO S/S LTDA.
 
@@ -12939,7 +12939,7 @@ Cidade: Siderópolis - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313274 - O QUE VOU SER QUANDO CRESCER Â- NOSSO AMIGUINHO
+2313274 - O QUE VOU SER QUANDO CRESCER - NOSSO AMIGUINHO
 
 ROSENILDO SOUZA DA SILVA
 
@@ -13727,7 +13727,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313651 - Â"CARMEN MIRANDA: pra você gostar de mimÂ"
+2313651 - "CARMEN MIRANDA: pra você gostar de mim"
 
 HORA DE AURORA PRODUCOES ARTISTICAS LTDA - ME
 
@@ -13847,7 +13847,7 @@ Cidade: Macapá - AP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313702 - SUAD FESTIVAL Â- Mulheres Unidas para Difusão Artístico-Cultural das Danças Orientais no Estado do Rio de Janeiro.
+2313702 - SUAD FESTIVAL - Mulheres Unidas para Difusão Artístico-Cultural das Danças Orientais no Estado do Rio de Janeiro.
 
 AMANDA COIMBRA FERRAZ
 
@@ -14397,7 +14397,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2314063 - CARNAVAL EXPERIENCE Â- O MUSICAL
+2314063 - CARNAVAL EXPERIENCE - O MUSICAL
 
 JCS CARNAVAL E ART LTDA EPP
 
@@ -14457,7 +14457,7 @@ Cidade: Olinda - PE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2314083 - Festival Altamente Recomendável à Infância (FESTARI) Â- 5ª Edição
+2314083 - Festival Altamente Recomendável à Infância (FESTARI) - 5ª Edição
 
 M A CORREA HAGGE PRODUCOES
 
@@ -14627,7 +14627,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 30/12/2024
 
-231414 - GRUPO DE ARTE E CULTURA ILHA XUCRA Â- PLANO BIANUAL DE ATIVIDADES
+231414 - GRUPO DE ARTE E CULTURA ILHA XUCRA - PLANO BIANUAL DE ATIVIDADES
 
 GRUPO DE ARTE E CULTURA ILHA XUCRA
 
@@ -14897,7 +14897,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2314269 - MÃ¡gica para todos!
+2314269 - Mágica para todos!
 
 PEDRO ARAUJO KRAUSS GUARANA
 
@@ -15277,7 +15277,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2314588 - CIRCULAÇÃO DO ESPETÃÂCULO CAPIBA - SP/RJ/DF
+2314588 - CIRCULAÇÃO DO ESPETÁCULO CAPIBA - SP/RJ/DF
 
 ASSOCIAÇÃO ÁRIA SOCIAL ESPAÇO DE DANÇA E ARTE
 
@@ -15457,7 +15457,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 01/12/2024
 
-2314735 - Blitz da Alegria Â- terceira edição
+2314735 - Blitz da Alegria - terceira edição
 
 LUCIANA BRITO
 
@@ -16275,7 +16275,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2315398 - KISS ME KATE Â- ANO 2
+2315398 - KISS ME KATE - ANO 2
 
 VERNEY & RODRIGUES PRODUCOES ARTISTICAS LTDA
 
@@ -16625,7 +16625,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-2315627 - Montagem e Apresentação do espetáculo Â"MANIFESTO: do que fica, quero essênciaÂ"
+2315627 - Montagem e Apresentação do espetáculo "MANIFESTO: do que fica, quero essência"
 
 REFERENCIA EM ARTES PRODUCOES CULTURAIS LTDA
 
@@ -17133,7 +17133,7 @@ Cidade: Cabo Frio - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2315955 - Â"Desde sempre e para sempre...Â"
+2315955 - "Desde sempre e para sempre..."
 
 ESPAÇO CÊNICO PRODUÇÕES ARTÍSTICAS LTDA ME
 
@@ -17193,7 +17193,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316036 - Cia. Luna Lunera Â- Circulação de espetáculos de repertório e Manutenção | 2024
+2316036 - Cia. Luna Lunera - Circulação de espetáculos de repertório e Manutenção | 2024
 
 COMPANHIA DE TEATRO LUNA LUNERA
 
@@ -18199,7 +18199,7 @@ Cidade: Teresina - PI;
 
 Prazo de Captação: 01/01/2024 à 30/09/2024
 
-2316672 - Festival Cultural Chapéu de Palha Â- II edição
+2316672 - Festival Cultural Chapéu de Palha - II edição
 
 CIBELLE NATALIA ALVES DOS SANTOS
 
@@ -18465,7 +18465,7 @@ Cidade: Novo Hamburgo - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316961 - MOSTRA CEARÁ Â- Feira de Cultura e Turismo
+2316961 - MOSTRA CEARÁ - Feira de Cultura e Turismo
 
 ELIVANE MOREIRA DE MEDEIROS
 
@@ -18597,7 +18597,7 @@ Prazo de Captação: 01/01/2024 à 31/03/2024
 
 2317035 - Espetáculo As meninas e o Quase Bebê
 
-Castilho & Silva ProduÃ§Ãμes Artisticas LTDA
+Castilho & Silva Produções Artisticas LTDA
 
 CNPJ/CPF: 35.581.498/0001-08
 
@@ -18795,7 +18795,7 @@ Cidade: Manaus - AM;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317221 - 24° Caxias em Cena 2024 - Festival Internacional de Artes Cênicas Â"transversalidade urbana/humanaÂ"
+2317221 - 24° Caxias em Cena 2024 - Festival Internacional de Artes Cênicas "transversalidade urbana/humana"
 
 AM9 PRODUCOES LTDA - ME
 
@@ -18983,7 +18983,7 @@ Cidade: Ribeirão Preto - SP;
 
 Prazo de Captação: 01/01/2024 à 15/12/2024
 
-231734 - Meu Vizinho Cultural Â- Edição 5
+231734 - Meu Vizinho Cultural - Edição 5
 
 ARVORE DE COMUNICACAO E PRODUCOES EIRELI - ME
 
@@ -19383,7 +19383,7 @@ Cidade: Araxá - MG;
 
 Prazo de Captação: 01/01/2024 à 07/02/2024
 
-231915 - IV FIMC - Festival Internacional de MÃ¡scaras do Cariri
+231915 - IV FIMC - Festival Internacional de Máscaras do Cariri
 
 BEATOS - Base Educultural de Ação e Trabalho de Organização Social
 
@@ -19423,7 +19423,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 11/11/2024
 
-231924 - Festival DanÃ§a de GalpÃ£o
+231924 - Festival Dança de Galpão
 
 CASSIO ROGER SCHERER
 
@@ -19473,7 +19473,7 @@ Cidade: Joaçaba - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231942 - Projeto Raízes no Forró : Â"Pé no mundoÂ"
+231942 - Projeto Raízes no Forró : "Pé no mundo"
 
 WEDANCE PRODUCOES ARTISTICAS LTDA
 
@@ -19483,7 +19483,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/01/2024
 
-231944 - Fantasia - Natal em TaubatÃ© 2023
+231944 - Fantasia - Natal em Taubaté 2023
 
 AUGUSTO CESAR RIBEIRO CORREA 33579793810
 
@@ -19583,7 +19583,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231981 - CirculaÃ§Ã£o do EspetÃ¡culo Warley Santana e seus bonecos
+231981 - Circulação do Espetáculo Warley Santana e seus bonecos
 
 ANTENOR PRODUCOES LTDA
 
@@ -20425,7 +20425,7 @@ Prazo de Captação: 01/01/2024 à 31/03/2024
 
 232338 - Desfile das escolas de Samba de Porto Alegre 2024
 
-6 PRO Â- EVENTOS EMPRESARIAIS LTDA
+6 PRO - EVENTOS EMPRESARIAIS LTDA
 
 CNPJ/CPF: 05.944.183/0001-17
 
@@ -20563,7 +20563,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-232360 - AUTO DA PAIXÃO DE CRISTO - O REI DOS REISÂ"
+232360 - AUTO DA PAIXÃO DE CRISTO - O REI DOS REIS"
 
 ASSOCIACAO CULTURAL, CIRCENSE E AMBIENTAL UMA FLORESTA
 
@@ -20713,7 +20713,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 03/03/2024
 
-232393 - Em Busca de um País das Maravilhas Â- Montagem e Circulação de Espetáculo Teatral
+232393 - Em Busca de um País das Maravilhas - Montagem e Circulação de Espetáculo Teatral
 
 CAXOTE COLETIVO PRODUÇÕES LTDA ME
 
@@ -20963,7 +20963,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/09/2024
 
-232450 - 1° Festival de Stand Up Sampa Comedy Â- RINDO A TOA
+232450 - 1° Festival de Stand Up Sampa Comedy - RINDO A TOA
 
 W7 PRODUCOES LTDA
 
@@ -21073,7 +21073,7 @@ Cidade: Uberlândia - MG;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-232499 - Projeto Cria Â- Oficinas artísticas e cortejos
+232499 - Projeto Cria - Oficinas artísticas e cortejos
 
 INSTITUTO PROJETO CRIA CULTURA E EDUCACAO
 
@@ -21193,7 +21193,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/03/2024
 
-232549 - II INCENA ARTE - CapacitaÃ§Ã£o e inclusÃ£o para as artes cÃªnicas
+232549 - II INCENA ARTE - Capacitação e inclusão para as artes cênicas
 
 ASSOCIACAO INCENA BRASIL
 
@@ -21225,7 +21225,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 232565 - MÚLTIPLA DANÇA - 12a. Edição
 
-ECOOA REPRESENTAÃÂÃÂO PRODUÃÂÃÂO EDUCAÃÂÃÂO E CONSULTORIA CULTURAL
+ECOOA REPRESENTAÇÃO PRODUÇÃO EDUCAÇÃO E CONSULTORIA CULTURAL
 
 CNPJ/CPF: 22.597.338/0001-05
 
@@ -21465,7 +21465,7 @@ Cidade: Porto Seguro - BA;
 
 Prazo de Captação: 30/12/2023 à 31/12/2023
 
-191693 - SÉRIE Â"CONCERTOS POPULARES - II EDIÇÃOÂ"
+191693 - SÉRIE "CONCERTOS POPULARES - II EDIÇÃO"
 
 APMF - COLEGIO ESTADUAL MARCELINO CHAMPAGNAT
 
@@ -21515,7 +21515,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-193388 - XV ENCONTRO DAS ACADEMIAS DE LETRAS DO PARANÁ Â- PROGRAMAÇÃO ARTÍSTICA
+193388 - XV ENCONTRO DAS ACADEMIAS DE LETRAS DO PARANÁ - PROGRAMAÇÃO ARTÍSTICA
 
 ACADEMIA DE LETRAS DE TOLEDO (ALT)
 
@@ -22127,7 +22127,7 @@ Prazo de Captação: 01/01/2024 à 28/02/2024
 
 204928 - Concerto Brasil, Meu Amor - Turnê da Orquestra Filarmônica de Patos de Minas
 
-ORQUESTRA FILARMÃÂ"NICA DE PATOS DE MINAS
+ORQUESTRA FILARMÔNICA DE PATOS DE MINAS
 
 CNPJ/CPF: 33.662.851/0001-59
 
@@ -22145,7 +22145,7 @@ Cidade: Brumadinho - MG;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-205075 - Violão Â- Recitais online, entrevistas e gravação de EPs
+205075 - Violão - Recitais online, entrevistas e gravação de EPs
 
 RICARDO HIROSHI MARUI - EPP
 
@@ -22175,7 +22175,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-205095 - Projeto Coral e Orquestra EnÂCantos
+205095 - Projeto Coral e Orquestra En’Cantos
 
 GLEDISON ROGERIO OLIVEIRA MARTINS
 
@@ -22595,7 +22595,7 @@ Cidade: Carmo do Rio Claro - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-211184 - CAPPITELLA Â- FESTA DO CAPPELLETTI E DA TAGLIATELLA
+211184 - CAPPITELLA - FESTA DO CAPPELLETTI E DA TAGLIATELLA
 
 ASSOCIACAO FESTA DA CAPPITELLA - AFECAPI
 
@@ -22625,7 +22625,7 @@ Cidade: Paulínia - SP;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-211430 - Simão Wolf Â- Show na rua
+211430 - Simão Wolf - Show na rua
 
 SIMAO ELIAS WOLF - ME
 
@@ -22755,7 +22755,7 @@ Cidade: Pato Branco - PR;
 
 Prazo de Captação: 01/01/2024 à 30/05/2024
 
-211892 - Â"ON-INSTRUMENTAL Â- PALCO EXPANDIDOÂ"
+211892 - "ON-INSTRUMENTAL - PALCO EXPANDIDO"
 
 VEREDAS PRODUCOES EIRELI - EPP
 
@@ -23135,7 +23135,7 @@ Cidade: São Luís - MA;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-212721 - Alma Â- núcleo 2 Â- ano 6
+212721 - Alma - núcleo 2 - ano 6
 
 Alma - Academia Livre de Música e Artes
 
@@ -23195,7 +23195,7 @@ Cidade: Ribeirão Preto - SP;
 
 Prazo de Captação: 01/01/2024 à 15/07/2024
 
-212819 - Aquarelas Musicais Â- Recitais Infantis
+212819 - Aquarelas Musicais - Recitais Infantis
 
 RENATA SOARES CASSINI
 
@@ -23207,7 +23207,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 212846 - São Paulo Chamber Festival
 
-S.O. PRODUÃÂÃÂES LTDA
+S.O. PRODUÇÕES LTDA
 
 CNPJ/CPF: 39.695.403/0001-38
 
@@ -23465,7 +23465,7 @@ Cidade: São Sebastião do Paraíso - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-22 0344 - Â"São Paulo de todos os tons e todos os sonsÂ"
+22 0344 - "São Paulo de todos os tons e todos os sons"
 
 THAIS MOREIRA LUCAS
 
@@ -24135,7 +24135,7 @@ Cidade: Pereira Barreto - SP;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-221502 - TOM QUE TOCA Â- ANO I
+221502 - TOM QUE TOCA - ANO I
 
 VINHA DE LUZ
 
@@ -24205,7 +24205,7 @@ Cidade: Rolândia - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-221625 - Â"CHOROÂ" O papel da Música instrumental, na Formação da Musica Brasileira.
+221625 - "CHORO" O papel da Música instrumental, na Formação da Musica Brasileira.
 
 SERGIO BATISTA FURQUIM
 
@@ -24305,7 +24305,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-221801 - SONS DE ESPERANÃÂA - ENGENHEIRO COELHO
+221801 - SONS DE ESPERANÇA - ENGENHEIRO COELHO
 
 AGENCIA ADVENTISTA DE DESENVOLVIMENTO E RECURSOS ASSISTENCIAIS CENTRAL BRASILEIRA
 
@@ -24415,7 +24415,7 @@ Cidade: Vila Velha - ES;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-221970 - Tocando para o Futuro Â- Música Social
+221970 - Tocando para o Futuro - Música Social
 
 ASSOCIACAO SORRISENSE FUTEBOL AMERICANO
 
@@ -24425,7 +24425,7 @@ Cidade: Sorriso - MT;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-221977 - Coral 200 Vozes do Sudoeste do ParanÃ¡
+221977 - Coral 200 Vozes do Sudoeste do Paraná
 
 CORAL MUNICIPAL ARAUCARIA DE REALEZA
 
@@ -24575,7 +24575,7 @@ Cidade: Itabirito - MG;
 
 Prazo de Captação: 01/01/2024 à 30/09/2024
 
-222131 - Encantocando: manutenÃ§Ã£o das atividades formativas da Fanfarra de Caieiras
+222131 - Encantocando: manutenção das atividades formativas da Fanfarra de Caieiras
 
 Associação Amigos da Fanfarra de Caieiras
 
@@ -24595,7 +24595,7 @@ Cidade: São Mateus do Sul - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222183 - Do TietÃª ao Paraguai - Caminho das ÃÂguas
+222183 - Do Tietê ao Paraguai - Caminho das Águas
 
 BEHIND ASSESSORIA E CONSULTORIA LTDA
 
@@ -24843,7 +24843,7 @@ Cidade: Londrina - PR;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-222568 - Patrulha do Bem FormaÃ§Ã£o cultural
+222568 - Patrulha do Bem Formação cultural
 
 A Patrulha do Bem
 
@@ -24983,7 +24983,7 @@ Cidade: Maringá - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222756 - CORAL GIUSEPPE VERDÃÂ
+222756 - CORAL GIUSEPPE VERDÌ
 
 Associação Italiana Coral São José de Botuverá
 
@@ -24993,7 +24993,7 @@ Cidade: Botuverá - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222766 - GRAVAÃÂÃÂO DO ÃÂUDIO EM PENDRIVES ALEGRIA DE VIVER - VOL. 2
+222766 - GRAVAÇÃO DO ÁUDIO EM PENDRIVES ALEGRIA DE VIVER - VOL. 2
 
 SOL MAIOR EVENTOS LTDA - ME
 
@@ -25023,7 +25023,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222905 - 13Âª EdiÃ§Ã£o do Festival Internacional de Jazz - I Love Jazz
+222905 - 13ª Edição do Festival Internacional de Jazz - I Love Jazz
 
 LADO A PRODUCOES E EVENTOS CULTURAIS LTDA ME
 
@@ -25043,7 +25043,7 @@ Cidade: São José dos Campos - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222941 - SONS DE ESPERANÃÂA - PLANALTINA
+222941 - SONS DE ESPERANÇA - PLANALTINA
 
 AGENCIA ADVENTISTA DE DESENVOLVIMENTO E RECURSOS ASSISTENCIAIS DO CENTRO OESTE
 
@@ -25113,7 +25113,7 @@ Cidade: São Bernardo do Campo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223010 - CronÃ³logos Musicais apresenta Cavaquinho: de Braga ao Mundo
+223010 - Cronólogos Musicais apresenta Cavaquinho: de Braga ao Mundo
 
 LEANDRO GODOY DE OLIVEIRA
 
@@ -25123,7 +25123,7 @@ Cidade: Rio Claro - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223011 - SONS DE ESPERANÃÂA - SÃÂO PAULO
+223011 - SONS DE ESPERANÇA - SÃO PAULO
 
 ADRA REGIONAL SAO PAULO
 
@@ -25143,7 +25143,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 02/05/2024
 
-22 3015 - AGORA AGUENTA CORAÃÂÃÂO
+22 3015 - AGORA AGUENTA CORAÇÃO
 
 SHOW DE BOLA CENTRO DE SERVICOS LTDA - ME
 
@@ -25263,7 +25263,7 @@ Cidade: São José dos Pinhais - PR;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-22 3174 - TurnÃª Musical Bons Tempos
+22 3174 - Turnê Musical Bons Tempos
 
 JAMIR CAMARGO DE BRUM 40045242968
 
@@ -25283,7 +25283,7 @@ Cidade: Carmo do Rio Claro - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-22 3215 - SONS DE ESPERANÃÂA - ARTUR NOGUEIRA
+22 3215 - SONS DE ESPERANÇA - ARTUR NOGUEIRA
 
 Agencia Adv. de Desenvolvimento e Recursos Assistenciais Central Bras
 
@@ -25313,7 +25313,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-22 3280 - Orquestra de Sucata - MÃºsica e Reciclagem
+22 3280 - Orquestra de Sucata - Música e Reciclagem
 
 Instituto Alinhavando de Desenvolvimento humano, Cultura e Esporte
 
@@ -25333,7 +25333,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-22 3285 - Orquestra FilarmÃ´nica de BalneÃ¡rio CamboriÃº
+22 3285 - Orquestra Filarmônica de Balneário Camboriú
 
 CALEBI FERNANDES ROLAN
 
@@ -25503,7 +25503,7 @@ Cidade: Criciúma - SC;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-22 3524 - FRUTOS DO BEM - ATIVIDADES PEDAGÃÂ"GICAS - II EDIÇÃO
+22 3524 - FRUTOS DO BEM - ATIVIDADES PEDAGÓGICAS - II EDIÇÃO
 
 ASSOCIAÇÃO FRUTOS DO BEM
 
@@ -25513,7 +25513,7 @@ Cidade: Ubajara - CE;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-22 3526 - Libertarte- a mÃºsica transforma
+22 3526 - Libertarte- a música transforma
 
 INSTITUTO LIBERTARTE
 
@@ -25545,7 +25545,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 22 3549 - Temporada - Orquestra Filarmônica de Patos de Minas
 
-ORQUESTRA FILARMÃÂ"NICA DE PATOS DE MINAS
+ORQUESTRA FILARMÔNICA DE PATOS DE MINAS
 
 CNPJ/CPF: 33.662.851/0001-59
 
@@ -25563,7 +25563,7 @@ Cidade: São Bernardo do Campo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-22 3584 - ORQUESTRA BRASILEIRA DE CANTORES CEGOS: CORAL PARA A INCLUSÃÂO DE PESSOAS COM DEFICIÃÂNCIA
+22 3584 - ORQUESTRA BRASILEIRA DE CANTORES CEGOS: CORAL PARA A INCLUSÃO DE PESSOAS COM DEFICIÊNCIA
 
 ASSOCIACAO SOCIEDADE CULTURA E ARTE SOCA
 
@@ -25593,7 +25593,7 @@ Cidade: Sete Lagoas - MG;
 
 Prazo de Captação: 01/01/2024 à 20/02/2024
 
-22 3622 - FESTIVAL NIPPO FEIRA DE ASSAÍ Â- PROGRAMAÇÃO ARTÍSTICA
+22 3622 - FESTIVAL NIPPO FEIRA DE ASSAÍ - PROGRAMAÇÃO ARTÍSTICA
 
 INSTITUTO ASSAI DE PROMOCAO CIDADA E PRESERVACAO DA MEMORIA
 
@@ -25883,7 +25883,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 15/03/2024
 
-230180 - Contraturno de MÃºsica no 6Â° ColÃ©gio da PolÃcia Militar de Pato Branco - PR
+230180 - Contraturno de Música no 6° Colégio da Polícia Militar de Pato Branco - PR
 
 ASSOCIACAO DE PAIS, MESTRES E FUNCIONARIOS DO 6O COLEGIO DA POLICIA MILITAR DO ESTADO DO PARANA - APMF
 
@@ -25893,7 +25893,7 @@ Cidade: Pato Branco - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230200 - Artes em Pompeia - EdiÃ§Ã£o 8 - Plano Anual 2024
+230200 - Artes em Pompeia - Edição 8 - Plano Anual 2024
 
 ASSOCIAÇÃO OÁSIS DE POMPÉIA
 
@@ -25903,7 +25903,7 @@ Cidade: Pompéia - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230210 - TIMBRES da Latino AmÃ©rica - Orquestra Sinfonia Brasil e UFPR
+230210 - TIMBRES da Latino América - Orquestra Sinfonia Brasil e UFPR
 
 ASSOCIACAO MUSICA & CENA BRASIL
 
@@ -25913,7 +25913,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 30/12/2023 à 31/12/2023
 
-230215 - Maratona da Cultura - 2Âª ediÃ§Ã£o
+230215 - Maratona da Cultura - 2ª edição
 
 ASSOCIACAO DE APOIO E CULTURA E ESPORTE DE SANTA CATARINA - AACESC
 
@@ -25943,7 +25943,7 @@ Cidade: Barbalha - CE;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-230272 - ConservatÃ³rio de MÃºsica e Artes: Arte e Cultura na Bahia
+230272 - Conservatório de Música e Artes: Arte e Cultura na Bahia
 
 FUNDACAO CULTURAL DE MATA DE SAO JOAO
 
@@ -25993,7 +25993,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230375 - WALDIR AZEVEDO âÂ€Â" 100 ANOS DE CHORO
+230375 - WALDIR AZEVEDO â€" 100 ANOS DE CHORO
 
 CLUBE DO CHORO DE BRASILIA
 
@@ -26033,7 +26033,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230411 - Trio Callas - TurnÃª Brasileira 2023
+230411 - Trio Callas - Turnê Brasileira 2023
 
 LUCAS RYOJI MURAMOTO
 
@@ -26043,7 +26043,7 @@ Cidade: Itaporanga - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230412 - NÃºcleo de ExtensÃ£o do Ensino de MÃºsica IFCE - campus Fortaleza
+230412 - Núcleo de Extensão do Ensino de Música IFCE - campus Fortaleza
 
 :FUNDACAO DE APOIO AO ENSINO A PESQUISA E
 
@@ -26101,7 +26101,7 @@ Cidade: São Joaquim da Barra - SP;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-230475 - PARTICIPAÃÂÃÂO E INTERCAMBIO CULTURAL ARGENTINA 2023
+230475 - PARTICIPAÇÃO E INTERCAMBIO CULTURAL ARGENTINA 2023
 
 CORAL DAS ALTE ERBE LTDA
 
@@ -26111,7 +26111,7 @@ Cidade: Cianorte - PR;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-230483 - ÃÂ"pera Black
+230483 - Ópera Black
 
 QIAT SOLUCOES ARTISTICAS LTDA
 
@@ -26129,7 +26129,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/10/2024
 
-230489 - AWÃÂ
+230489 - AWÁ
 
 Leandro Augusto Dundes
 
@@ -26149,7 +26149,7 @@ Cidade: Maringá - PR;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230514 - Camerata Solare apresenta: As Quatro EstaÃ§Ãμes
+230514 - Camerata Solare apresenta: As Quatro Estações
 
 PEDRO HENRIQUE DA SILVA LEAL 10589982699
 
@@ -26169,7 +26169,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-230535 - Orquestra SinfÃ´nica e Coral MÃºsica sem Fronteiras
+230535 - Orquestra Sinfônica e Coral Música sem Fronteiras
 
 ASSOCIAÇÃO DOS MIGRANTES INDÍGENAS RORAIMO - AMIR
 
@@ -26189,7 +26189,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-230542 - SÃ©rie Aqua de Concertos SinfÃ´nicos
+230542 - Série Aqua de Concertos Sinfônicos
 
 CENTRO INTEGRADO DE ANALISE E PLANEJAMENTO S/C LTDA
 
@@ -26229,7 +26229,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230566 - O Alegre Choro do ParanÃ¡
+230566 - O Alegre Choro do Paraná
 
 William Eugênio Versori
 
@@ -26259,7 +26259,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230591 - Musicando em Dois IrmÃ£os III
+230591 - Musicando em Dois Irmãos III
 
 ASSOCIACAO DOS FUNCIONARIOS DO GRUPO HERVAL
 
@@ -26339,7 +26339,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230669 - CronÃ³logos Musicais apresenta O Bandolim Multicultural
+230669 - Cronólogos Musicais apresenta O Bandolim Multicultural
 
 LEANDRO GODOY DE OLIVEIRA
 
@@ -26349,7 +26349,7 @@ Cidade: Rio Claro - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230672 - MÃºsica para todos âÂ€Â" Oficinas
+230672 - Música para todos â€" Oficinas
 
 ASSOCIACAO PIRAJOVEM
 
@@ -26409,7 +26409,7 @@ Cidade: Uberlândia - MG;
 
 Prazo de Captação: 01/01/2024 à 26/03/2024
 
-230696 - Clave Interativa MÃºsica, EducaÃ§Ã£o e Arte
+230696 - Clave Interativa Música, Educação e Arte
 
 ASSOCIACAO HUMANA POVO PARA POVO BRASILH
 
@@ -26439,7 +26439,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-230774 - Concertos e Aprimoramento TÃ©cnico - Orquestra Educacional de TambaÃº
+230774 - Concertos e Aprimoramento Técnico - Orquestra Educacional de Tambaú
 
 ADEC &#x2013; Academia de Desenvolvimento Educacional e Cultural
 
@@ -26469,7 +26469,7 @@ Cidade: Osasco - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230835 - Escola de MÃºsica e Cidadania Sons da Terra, Unidade FT MaracanaÃº
+230835 - Escola de Música e Cidadania Sons da Terra, Unidade FT Maracanaú
 
 FUNDAÇÃO TERRA
 
@@ -26479,7 +26479,7 @@ Cidade: Maracanaú - CE;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-230839 - Orquestra SinfÃ´nica de Gramado
+230839 - Orquestra Sinfônica de Gramado
 
 Sinfonica osg produções musicais e artísticas eireli Orquestra Sinfonica de Gramado
 
@@ -26499,7 +26499,7 @@ Cidade: Arapongas - PR;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230905 - Maratona da Cultura - 3Âª EdiÃ§Ã£o
+230905 - Maratona da Cultura - 3ª Edição
 
 ASSOCIACAO DE APOIO E CULTURA E ESPORTE DE SANTA CATARINA - AACESC
 
@@ -26509,7 +26509,7 @@ Cidade: Balneário Camboriú - SC;
 
 Prazo de Captação: 01/01/2024 à 15/02/2024
 
-230935 - ORQUESTRA SINFÃÂ"NICA DE CURITIBA
+230935 - ORQUESTRA SINFÔNICA DE CURITIBA
 
 Batuta Produções Artísticas LTDA
 
@@ -26519,7 +26519,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230941 - Festival FUNARJ/PRIO de MÃºsica Instrumental
+230941 - Festival FUNARJ/PRIO de Música Instrumental
 
 5521 PRODUCAO E EVENTOS LTDA
 
@@ -26529,7 +26529,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230949 - ORQUESTRA DA MÃÂSICA ERUDITA BRASILEIRA
+230949 - ORQUESTRA DA MÚSICA ERUDITA BRASILEIRA
 
 Henrique Natal Vieira
 
@@ -26569,7 +26569,7 @@ Cidade: Chapecó - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230975 - Concerto nas MissÃμes
+230975 - Concerto nas Missões
 
 ERVINO JOSE RIEGER DUARTE 04537161051
 
@@ -26599,7 +26599,7 @@ Cidade: Bento Gonçalves - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230992 - TurnÃª Orquestras do Sul - 2Âª EdÃ§Ã£o
+230992 - Turnê Orquestras do Sul - 2ª Edção
 
 EMERSON JOAO MAICA - ME
 
@@ -26669,7 +26669,7 @@ Cidade: Valinhos - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231008 - SOM E TECNOLOGIA - VIII EDIÃÂÃÂO
+231008 - SOM E TECNOLOGIA - VIII EDIÇÃO
 
 INSTITUTO AMAFIL
 
@@ -26749,7 +26749,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231021 - CORO CÃÂNICO-MUSICAL SER PRATI - V EDIÃÂÃÂO
+231021 - CORO CÊNICO-MUSICAL SER PRATI - V EDIÇÃO
 
 SOCIEDADE ESPORTIVA E RECREATIVA PRATI DONADUZZI - SER PRATI
 
@@ -26989,7 +26989,7 @@ Cidade: João Pessoa - PB;
 
 Prazo de Captação: 01/01/2024 à 05/07/2024
 
-2310425 - Orquestra Gustavo Adolfo Univates Â- Aquisição de Instrumentos Musicais
+2310425 - Orquestra Gustavo Adolfo Univates - Aquisição de Instrumentos Musicais
 
 Nova - Produção de Eventos Artísticos e Culturais Ltda.
 
@@ -27121,7 +27121,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 2310483 - Encontro Entre Latinos
 
-INÂSCENE PRODUÇÕES ARTISTICAS LTDA
+IN’SCENE PRODUÇÕES ARTISTICAS LTDA
 
 CNPJ/CPF: 02.203.113/0001-10
 
@@ -27359,7 +27359,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231061 - ClÃ¡ssicos do Cinema - FilarmÃ´nica Orfeu
+231061 - Clássicos do Cinema - Filarmônica Orfeu
 
 SOCIEDADE CULTURAL ORFEU
 
@@ -27369,7 +27369,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310614 - Desfile Afoxé Filhos de Korin Efan Â- Carnaval 2024
+2310614 - Desfile Afoxé Filhos de Korin Efan - Carnaval 2024
 
 sociedade carnavalesca filhos do korin efan
 
@@ -27389,7 +27389,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231064 - SHOW SIDERAL ESTAÃÂÃÂES
+231064 - SHOW SIDERAL ESTAÇÕES
 
 PAULO MOREIRA DE JESUS
 
@@ -27829,7 +27829,7 @@ Cidade: Cascavel - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311121 - Festival Vermelhos 2024 Â- Música e Artes Cênicas
+2311121 - Festival Vermelhos 2024 - Música e Artes Cênicas
 
 Instituto Baía dos Vermelhos
 
@@ -27869,7 +27869,7 @@ Cidade: Mondaí - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311156 - Caldeirão Sinfônico Â- os sons da diáspora africana
+2311156 - Caldeirão Sinfônico - os sons da diáspora africana
 
 TREM MINEIRO 2006 PRODUCOES ARTISTICAS E CULTURAIS LTDA
 
@@ -28029,7 +28029,7 @@ Cidade: LONDRINA - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311301 - Turnê Kelvin 25 anos Â- Â"O Sertanejo falando de SertãoÂ"
+2311301 - Turnê Kelvin 25 anos - "O Sertanejo falando de Sertão"
 
 K 13 PRODUCOES ARTISTICAS LTDA
 
@@ -28729,7 +28729,7 @@ Cidade: Belém - PA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231220 - I FESTIVAL INTERNACIONAL DE MÃÂSICA DE NOVO HAMBURGO
+231220 - I FESTIVAL INTERNACIONAL DE MÚSICA DE NOVO HAMBURGO
 
 Instituto Arlindo Ruggeri
 
@@ -29125,7 +29125,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 20/12/2024
 
-231262 - RITMOS DA TRANSFORMAÃÂÃÂO
+231262 - RITMOS DA TRANSFORMAÇÃO
 
 Associação do Coral Chapecó
 
@@ -29305,7 +29305,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2312803 - Simão Wolf Â- PALCO
+2312803 - Simão Wolf - PALCO
 
 SIMAO ELIAS WOLF - ME
 
@@ -29545,7 +29545,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313084 - ESTAÇÃO DE APRENDIZAGEM DA ORQUESTRA SOM DO CORAÇÃO Â- ANO 1
+2313084 - ESTAÇÃO DE APRENDIZAGEM DA ORQUESTRA SOM DO CORAÇÃO - ANO 1
 
 ROBERTA JANNINI
 
@@ -29555,7 +29555,7 @@ Cidade: Uberlândia - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231309 - ORQUESTRA INSTRUMENTAL VIOLÃÂES DO FORTE DE COPACABANA
+231309 - ORQUESTRA INSTRUMENTAL VIOLÕES DO FORTE DE COPACABANA
 
 Instituto Rudá
 
@@ -30233,7 +30233,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313817 - Barreirinhas Férias Musical Â- 3ª Edição
+2313817 - Barreirinhas Férias Musical - 3ª Edição
 
 CHLERISMAR ABREU FERREIRA
 
@@ -30821,7 +30821,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2314282 - Gravação do álbum ÂEncruzilhada urbanaÂ do violonista e compositor Jorge Bonfá
+2314282 - Gravação do álbum ‘Encruzilhada urbana’ do violonista e compositor Jorge Bonfá
 
 Jorge Bonfá de Aquino
 
@@ -31541,7 +31541,7 @@ Cidade: Bento Gonçalves - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2315211 - Concurso Â"A nova geração do samba cariocaÂ" - nome provisório
+2315211 - Concurso "A nova geração do samba carioca" - nome provisório
 
 Rio 360 Comunicação Ltda
 
@@ -33759,7 +33759,7 @@ Cidade: Jaboatão dos Guararapes - PE;
 
 Prazo de Captação: 01/01/2024 à 21/10/2024
 
-2316993 - 1º Festival Triângulo do Blues Â- Edição Geoparque Uberaba.
+2316993 - 1º Festival Triângulo do Blues - Edição Geoparque Uberaba.
 
 BRUNO DE CASTRO CARVALHO
 
@@ -33779,7 +33779,7 @@ Cidade: Várzea Paulista - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317002 - Â"MUSICALIAÇÃO NA ESCOLAÂ"
+2317002 - "MUSICALIAÇÃO NA ESCOLA"
 
 APP DA ESCOLA DE ENSINO FUNDAMENTAL SEN FRANCISCO BENJAMIN GALLOTTI
 
@@ -34299,7 +34299,7 @@ Cidade: Olinda - PE;
 
 Prazo de Captação: 01/01/2024 à 01/06/2024
 
-2317276 - Turnê Â" Eu quero Tchu, eu quero tchã Â- 11 anos Â- João Lucas e Marcelo
+2317276 - Turnê " Eu quero Tchu, eu quero tchã - 11 anos - João Lucas e Marcelo
 
 IZAY DA SILVA PRODUCOES ARTISTICAS E LOCACOES - ME
 
@@ -34411,7 +34411,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 2317435 - Mário Soares & Orquestra Afrodiaspórica
 
-MÃ¡rio Soares de Britto
+Mário Soares de Britto
 
 CNPJ/CPF: 028.123.975-43
 
@@ -35119,7 +35119,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-232483 - DA CAPO Â- O INÍCIO DE UM SONHO
+232483 - DA CAPO - O INÍCIO DE UM SONHO
 
 RENAN ELER CENCI
 
@@ -35199,7 +35199,7 @@ Cidade: Itu - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-232537 - Rock de Galpão Â- Percorrendo o Rio Grande
+232537 - Rock de Galpão - Percorrendo o Rio Grande
 
 TIAGO JOSE FERRAZ DE CAMPOS LTDA
 
@@ -35861,7 +35861,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-204721 - Vicente Guató Â- Memórias e saberes de um povo
+204721 - Vicente Guató - Memórias e saberes de um povo
 
 Instituto Homem Brasileiro
 
@@ -36031,7 +36031,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-210490 - Arte & Inovação Â- Instalação Artística
+210490 - Arte & Inovação - Instalação Artística
 
 MARIA DO SOCORRO BRASIL DE MENDONCA
 
@@ -36061,7 +36061,7 @@ Cidade: Jundiaí - SP;
 
 Prazo de Captação: 01/01/2024 à 15/03/2024
 
-210615 - Espaço Caleidoscópio Â- Desenhos que se modificam
+210615 - Espaço Caleidoscópio - Desenhos que se modificam
 
 ALINE RODRIGUES BARROS
 
@@ -36311,7 +36311,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-211909 - Heróis em Ação Â- Lá Onde Eu Moro 4ª Edição
+211909 - Heróis em Ação - Lá Onde Eu Moro 4ª Edição
 
 FBF Cultural Ltda
 
@@ -36421,7 +36421,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 30/09/2024
 
-212454 - Festival Cultural Morretes Chef Â- 4ª Edição
+212454 - Festival Cultural Morretes Chef - 4ª Edição
 
 COEZO COMUNICACAO, CONSULTORIA E EVENTOS - EIRELI
 
@@ -36471,7 +36471,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-212686 - Imagens que não se conformam Â- Itinerância da exposição
+212686 - Imagens que não se conformam - Itinerância da exposição
 
 INSTITUTO ODEON
 
@@ -36581,7 +36581,7 @@ Cidade: Taboão da Serra - SP;
 
 Prazo de Captação: 01/01/2024 à 03/06/2024
 
-220138 - POVOS DOS ESPAÇOS PERIFÉRICOS Â- ARTE E CULTURA NA CIDADE DE SÃO PAULO
+220138 - POVOS DOS ESPAÇOS PERIFÉRICOS - ARTE E CULTURA NA CIDADE DE SÃO PAULO
 
 ART & DESING LOCACAO E MONTAGEM DE STAND EIRELI
 
@@ -36781,7 +36781,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-220879 - Exposição Â"A Imperial Guarda de Honra e os Dragões da IndependênciaÂ"
+220879 - Exposição "A Imperial Guarda de Honra e os Dragões da Independência"
 
 ASSOCIACAO MUSEU DE ARMAS HISTORICAS FERREIRA DA CUNHA
 
@@ -36861,7 +36861,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 02/09/2024
 
-221295 - Eluar Â- Motivar, Informar e Conscientizar
+221295 - Eluar - Motivar, Informar e Conscientizar
 
 Instituto Eluar-Apoio e Conscientização aos pacientes de Doenças Reuma
 
@@ -36941,7 +36941,7 @@ Cidade: João Pessoa - PB;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-221613 - LUZ, CÃÂMERA, COMUNIDADE EM AÃÂÃÂO
+221613 - LUZ, CÂMERA, COMUNIDADE EM AÇÃO
 
 SERVICO SOCIAL DA INDUSTRIA -SESI
 
@@ -37101,7 +37101,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-222021 - EXPOSIÃÂÃÂO DREAMWORKS - UMA JORNADA DO ESBOÃÂO ÃÂ€ TELA - PRAÃÂA SÃÂO PAULO
+222021 - EXPOSIÇÃO DREAMWORKS - UMA JORNADA DO ESBOÇO À TELA - PRAÇA SÃO PAULO
 
 COLECTA PRODUCOES E EVENTOS EIRELI - COLECTA PRODUCOES
 
@@ -37251,7 +37251,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222392 - EXPOSIÃÂÃÂO ALIMENTAÃÂÃÂO, ARTE E SAÃÂDE - TUDO A VER
+222392 - EXPOSIÇÃO ALIMENTAÇÃO, ARTE E SAÚDE - TUDO A VER
 
 MAIS FOLGUEDOS PRODUCOES ARTISTICAS E EVENTOS LTDA - EPP
 
@@ -37351,7 +37351,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 01/07/2024
 
-222686 - Programa educativo e residÃªncias artÃsticas do Instituto Inclusartiz
+222686 - Programa educativo e residências artísticas do Instituto Inclusartiz
 
 INSTITUTO INCLUSARTIZ
 
@@ -37391,7 +37391,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222787 - 7º Festival Renda- se a Cultura Brasileira- Etapa Rally dos Sertões
+222787 - 7º Festival Renda-se a Cultura Brasileira- Etapa Rally dos Sertões
 
 OLIVEIRA EMPREENDIMENTOS CULTURAIS LTDA
 
@@ -37411,7 +37411,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 30/09/2024
 
-222793 - AteliÃª Rural
+222793 - Ateliê Rural
 
 INSTITUTO QUALISER
 
@@ -37431,7 +37431,7 @@ Cidade: Amparo - SP;
 
 Prazo de Captação: 01/01/2024 à 09/01/2024
 
-222859 - Meio ambiente e cultura: a relaÃ§Ã£o entre os fatores naturais e as manifestaÃ§Ãμes culturais ao longo do Rio SÃ£o Francisco no Nordeste brasileiro
+222859 - Meio ambiente e cultura: a relação entre os fatores naturais e as manifestações culturais ao longo do Rio São Francisco no Nordeste brasileiro
 
 Taiamã Turismo e Eventos Ltda - ME
 
@@ -37451,7 +37451,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 01/11/2024
 
-222919 - ExpediÃ§Ã£o de Artes Visuais Meninas na Tecnologia e CiÃªncia/ ForÃ§a Meninas - Norte e Nordeste
+222919 - Expedição de Artes Visuais Meninas na Tecnologia e Ciência/ Força Meninas - Norte e Nordeste
 
 FORCA MENINAS LTDA
 
@@ -37521,7 +37521,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-223078 - MZ YELLOW - SENSATION - PINTURA CALIGRÃÂFICA GESTUAL
+223078 - MZ YELLOW - SENSATION - PINTURA CALIGRÁFICA GESTUAL
 
 CLEINISSON DE PAULA
 
@@ -37631,7 +37631,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223435 - ExpediÃ§Ã£o de Artes Visuais Meninas na Tecnologia e CiÃªncias/ ForÃ§a Meninas - Centro Oeste e Nordeste
+223435 - Expedição de Artes Visuais Meninas na Tecnologia e Ciências/ Força Meninas - Centro Oeste e Nordeste
 
 FORCA MENINAS LTDA
 
@@ -37721,7 +37721,7 @@ Cidade: São Paulo - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/08/2024
 
-223617 - BELLA INFÃÂNCIA: MARIONETES
+223617 - BELLA INFÂNCIA: MARIONETES
 
 CATHERINE BALLMANN DO NASCIMENTO
 
@@ -37741,7 +37741,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 28/02/2024
 
-223694 - Â"207 DESTINOSÂ"
+223694 - "207 DESTINOS"
 
 ALYNE WANSEELE DE OLIVEIRA
 
@@ -37763,7 +37763,7 @@ Prazo de Captação: 01/01/2024 à 31/07/2024
 
 223717 - ESPLENDOR
 
-INSTITUTO DE PESQUISA E PROMOCAO A ARTE E CULTURA Â- IPAC
+INSTITUTO DE PESQUISA E PROMOCAO A ARTE E CULTURA - IPAC
 
 CNPJ/CPF: 38.120.875/0001-08
 
@@ -37791,7 +37791,7 @@ Cidade: Ipatinga - MG;
 
 Prazo de Captação: 01/01/2024 à 03/07/2024
 
-223737 - Revitaliza Largo da MemÃ³ria
+223737 - Revitaliza Largo da Memória
 
 INSTITUTO CARIOCA CIDADE CRIATIVA
 
@@ -37881,7 +37881,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 01/09/2024
 
-23 0151 - ExposiÃ§Ã£o de artes visuais em formato digital
+23 0151 - Exposição de artes visuais em formato digital
 
 Pâmilla Vilas Boas Costa Ribeiro
 
@@ -37911,7 +37911,7 @@ Cidade: Florianópolis - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 0264 - Frida Kahlo âÂ€Â" A Vida de um Ã?cone - BH
+23 0264 - Frida Kahlo â€" A Vida de um Ã?cone - BH
 
 SORRIA PUBLICIDADE E EVENTOS LTDA EPP
 
@@ -37951,7 +37951,7 @@ Cidade: Porto Seguro - BA;
 
 Prazo de Captação: 30/12/2023 à 31/12/2023
 
-23 0368 - POVOS INDÃÂGENAS EM MINAS GERAIS - BOTOCUDOS - cinco sÃ©culos de resistÃªncia
+23 0368 - POVOS INDÍGENAS EM MINAS GERAIS - BOTOCUDOS - cinco séculos de resistência
 
 COR EXPOSICOES E PROJETOS LTDA
 
@@ -37991,7 +37991,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 0449 - ExposiÃ§Ã£o Natal Luz
+23 0449 - Exposição Natal Luz
 
 GERSON ELI BOMBACH - ME
 
@@ -38021,7 +38021,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 17/07/2024
 
-23 0507 - ExposiÃ§Ã£o Recortes da Mata AtlÃ¢ntica
+23 0507 - Exposição Recortes da Mata Atlântica
 
 MARIA CRISTINA CERQUEIRA PIRES FERRAO 34467246720
 
@@ -38091,7 +38091,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 10/05/2024
 
-23 0629 - 4ÂºFestival Photothings
+23 0629 - 4ºFestival Photothings
 
 M. PORTO LTDA
 
@@ -38111,7 +38111,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 15/08/2024
 
-23 0704 - IntervenÃ§Ãμes Urbanas Festival
+23 0704 - Intervenções Urbanas Festival
 
 MKT LAB PROJETOS CULTURAIS LTDA
 
@@ -38161,7 +38161,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 0902 - Escola Ciclo Humana: ProfissionalizaÃ§Ã£o na IndÃºstria Criativa Circular
+23 0902 - Escola Ciclo Humana: Profissionalização na Indústria Criativa Circular
 
 ASSOCIACAO HUMANA POVO PARA POVO BRASILH
 
@@ -38191,7 +38191,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 30/08/2024
 
-23 0967 - CIRCULAÃÂÃÂO DROPS MONET ÃÂ€ BEIRA DâÂ€Â ÃÂGUA
+23 0967 - CIRCULAÇÃO DROPS MONET À BEIRA D’ ÁGUA
 
 MIRA CRIACOES IMERSIVAS LTDA
 
@@ -38231,7 +38231,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-23 0989 - Mural da IndependÃªncia
+23 0989 - Mural da Independência
 
 JOSE CLAUDIO DE LASCIO CANATO
 
@@ -38271,7 +38271,7 @@ Cidade: Blumenau - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 10091 - MAPA Â- Mostra de Arte Pública: Sou do Mundo, Sou Minas Gerais Â- 2ª Edição
+23 10091 - MAPA - Mostra de Arte Pública: Sou do Mundo, Sou Minas Gerais - 2ª Edição
 
 PUBLICA AGENCIA DE ARTE LTDA
 
@@ -38351,7 +38351,7 @@ Cidade: Cuiabá - MT;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 10146 - Exposição Â- Os Mundos de Leonardo Da Vinci - Goiânia
+23 10146 - Exposição - Os Mundos de Leonardo Da Vinci - Goiânia
 
 VOE PUBLICIDADE E EVENTOS LTDA EPP - EPP
 
@@ -38421,7 +38421,7 @@ Cidade: Foz do Iguaçu - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 10310 - Â"Conte até cinco antes de clicar no seu Smartphone !Â" EXPOSIÇÃO
+23 10310 - "Conte até cinco antes de clicar no seu Smartphone !" EXPOSIÇÃO
 
 DANIEL ALEJANDRO RUBIO 22294235843
 
@@ -38471,7 +38471,7 @@ Cidade: Vitória - ES;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-2310379 - Exposição A Natureza das Coisas Â- Elizabeth Dorazio
+2310379 - Exposição A Natureza das Coisas - Elizabeth Dorazio
 
 PERFIL CULTURAL LTDA ME
 
@@ -39399,7 +39399,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311750 - Contemporaneamente Brasil Â- I Festival de Arte e Cultura Brasileira na Itália
+2311750 - Contemporaneamente Brasil - I Festival de Arte e Cultura Brasileira na Itália
 
 L3P SERVICOS CULTURAIS EMPRESARIAIS LTDA ME
 
@@ -39501,7 +39501,7 @@ Prazo de Captação: 01/01/2024 à 01/10/2024
 
 2312004 - Acorde para as Artes
 
-Associação ACORDE Â- Oficinas para Desenvolvimento Humano
+Associação ACORDE - Oficinas para Desenvolvimento Humano
 
 CNPJ/CPF: 04.684.567/0001-85
 
@@ -39647,7 +39647,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2312404 - Mural - Olhos do Cerrado Â- Parque Ecológico Olhos DÂÁgua - PEOA
+2312404 - Mural - Olhos do Cerrado - Parque Ecológico Olhos D’Água - PEOA
 
 ELINOR CALEFFI BARBOSA
 
@@ -39667,7 +39667,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2312438 - Residência Artística Â"Exercícios para se lembrar: performance, direitos humanos e cidadaniaÂ"
+2312438 - Residência Artística "Exercícios para se lembrar: performance, direitos humanos e cidadania"
 
 GEOVANNI LIMA DA SILVA 11803648724
 
@@ -40435,7 +40435,7 @@ Cidade: Uberlândia - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2314188 - FÉLIX BRESSAN Â- CORPO AUSENTE / CORPO PRESENTE
+2314188 - FÉLIX BRESSAN - CORPO AUSENTE / CORPO PRESENTE
 
 CYM PRODUCOES DE ARTE LTDA
 
@@ -40787,7 +40787,7 @@ Prazo de Captação: 01/01/2024 à 28/04/2024
 
 2314992 - A onda / la vague - André Severo
 
-INSTITUTO DE PESQUISA E PROMOCAO A ARTE E CULTURA Â- IPAC
+INSTITUTO DE PESQUISA E PROMOCAO A ARTE E CULTURA - IPAC
 
 CNPJ/CPF: 38.120.875/0001-08
 
@@ -41265,7 +41265,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316238 - MONALISAS BRASILEIRAS âÂ€ÂTodo Dia TambÃ©m Ã© Dia Da MulherâÂ€Â
+2316238 - MONALISAS BRASILEIRAS “Todo Dia Também é Dia Da Mulher”
 
 JOSE DILSON CAVALCANTI
 
@@ -41405,7 +41405,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316451 - Instituto Ayrton Senna Â- Um olhar para a Educação em Diferentes Brasis
+2316451 - Instituto Ayrton Senna - Um olhar para a Educação em Diferentes Brasis
 
 INSTITUTO AYRTON SENNA
 
@@ -41645,7 +41645,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-2316570 - Em Desconstrução Â- Você Me Vê Como Eu Me Vejo?
+2316570 - Em Desconstrução - Você Me Vê Como Eu Me Vejo?
 
 DESIGNORAMA DESIGN ESTRATEGICO LTDA
 
@@ -41827,7 +41827,7 @@ Prazo de Captação: 01/01/2024 à 20/12/2024
 
 2316804 - Exposição Nós e os Cães - Itinerância
 
-MUSEU DO CÃÂO LTDA.
+MUSEU DO CÃO LTDA.
 
 CNPJ/CPF: 34.017.828/0001-74
 
@@ -41905,7 +41905,7 @@ Cidade: Cachoeirinha - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316884 - Intervenção Urbana Â"Olhos nos OlhosÂ"
+2316884 - Intervenção Urbana "Olhos nos Olhos"
 
 ANDAR 43 LTDA
 
@@ -42341,7 +42341,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317226 - Sergio Britto Â- 100 anos
+2317226 - Sergio Britto - 100 anos
 
 DOIS UM PRODUCOES LTDA - ME
 
@@ -42451,7 +42451,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317324 - 25º Festival do Japão Â- Exposições de Artes Visuais
+2317324 - 25º Festival do Japão - Exposições de Artes Visuais
 
 FEDERAÇÃO DAS ASSOCIAÇÕES DE PROVINC DO JAPÃO NO BRASIL
 
@@ -42491,7 +42491,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-2317447 - Projeto Sapó Â Nutrindo Conexões
+2317447 - Projeto Sapó — Nutrindo Conexões
 
 ASSOCIACAO MARBRASIL
 
@@ -42501,7 +42501,7 @@ Cidade: Pontal do Paraná - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231748 - Celeste - EspaÃ§o Digital de Arte
+231748 - Celeste - Espaço Digital de Arte
 
 CINEMATICA EDITORA EIRELI
 
@@ -42621,7 +42621,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/03/2024
 
-231762 - Exposição Projeto Transeuntis Mundi Â- Derive 01
+231762 - Exposição Projeto Transeuntis Mundi - Derive 01
 
 casa de arte e cultura
 
@@ -42631,7 +42631,7 @@ Cidade: Niterói - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-231763 - Anatomia Skate - A HistÃ³ria do Skate no Brasil (tÃtulo provisÃ³rio)
+231763 - Anatomia Skate - A História do Skate no Brasil (título provisório)
 
 BRANDAO DETAO ARQUITETURA E DESIGN LTDA
 
@@ -43063,7 +43063,7 @@ Cidade: Manaus - AM;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-177763 - Programa Educativo Iphan + 80 na exposição Â"Iphan em Minas GeraisÂ"
+177763 - Programa Educativo Iphan + 80 na exposição "Iphan em Minas Gerais"
 
 AKALA
 
@@ -43263,7 +43263,7 @@ Cidade: Taubaté - SP;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-191739 - Patrimônio Histórico e Cultural da UFRGS Â- Auditório do Prédio da Faculdade de Ciências Econômicas (FCE)
+191739 - Patrimônio Histórico e Cultural da UFRGS - Auditório do Prédio da Faculdade de Ciências Econômicas (FCE)
 
 FUNDAÇÃO DE APOIO DA UNIVERSIDADE FEDERAL DO RS - FAURGS
 
@@ -43513,7 +43513,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-210396 - Catiti Lua Nova Â- Novo Olhar Sobre a Cidade.
+210396 - Catiti Lua Nova - Novo Olhar Sobre a Cidade.
 
 AFRANIO MARIO SIMOES FILHO
 
@@ -43543,7 +43543,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-210801 - QUEIJO ARTESANAL Â- SABERES E SABORES MINEIROS
+210801 - QUEIJO ARTESANAL - SABERES E SABORES MINEIROS
 
 Associação de Amigos do Centro de Cultura Belo Horizonte - AMICULT
 
@@ -43943,7 +43943,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-221973 - AÃ§Ãμes de revitalizaÃ§Ã£o patrimonial do Museu HistÃ³rico Nacional I
+221973 - Ações de revitalização patrimonial do Museu Histórico Nacional I
 
 Associação dos Amigos do Museu Histórico Nacional
 
@@ -43993,7 +43993,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222521 - RestauraÃ§Ã£o da Matriz de SÃ£o JosÃ© das TrÃªs Ilhas, Belmiro Braga - MG
+222521 - Restauração da Matriz de São José das Três Ilhas, Belmiro Braga - MG
 
 MITRA ARQUIDIOCESANA DE JUIZ DE FORA
 
@@ -44063,7 +44063,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222917 - Curitiba Vista a pÃ©
+222917 - Curitiba Vista a pé
 
 KARINA MAGOLBO
 
@@ -44073,7 +44073,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223018 - RenovaÃ§Ã£o do EspaÃ§o ForÃ§a e Luz
+223018 - Renovação do Espaço Força e Luz
 
 INSTITUTO HISTÓRICO E GEOGRÁFICO DO RIO GRANDE DO SUL
 
@@ -44083,7 +44083,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223024 - Restauro do Adro, relÃ³gio, cruzeiro e fonte da Igreja de SÃ£o Francisco/Convento de Santo AntÃ´nio
+223024 - Restauro do Adro, relógio, cruzeiro e fonte da Igreja de São Francisco/Convento de Santo Antônio
 
 ARQUIDIOCESE DA PARAIBA
 
@@ -44173,7 +44173,7 @@ Cidade: Belém - PA;
 
 Prazo de Captação: 01/01/2024 à 15/12/2024
 
-223536 - Restauro do GinÃ¡sio Poliesportivo do Complexo do Pacaembu- SP
+223536 - Restauro do Ginásio Poliesportivo do Complexo do Pacaembu- SP
 
 Organização de Desenvolvimento Cultural e Preservação Ambiental - AMA BRASIL
 
@@ -44203,7 +44203,7 @@ Cidade: Paracatu - MG;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-223705 - RequalificaÃ§Ã£o e RestauraÃ§Ã£o do Museu Arquidiocesano de Arte Sacra de Mariana
+223705 - Requalificação e Restauração do Museu Arquidiocesano de Arte Sacra de Mariana
 
 ASSOCIACAO PRO-CULTURA E PROMOCAO DAS ARTES
 
@@ -44213,7 +44213,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223844 - REDE DE ARTESÃÂO E ARTE-EDUCADORES DA ILHA- RENART 2Âª ETAPA
+223844 - REDE DE ARTESÃO E ARTE-EDUCADORES DA ILHA- RENART 2ª ETAPA
 
 SOCIEDADE CULTURAL RECREATIVA E FOLCLORICA DO MARACUJA - MARACANA
 
@@ -44243,7 +44243,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230009 - RestauraÃ§Ã£o da ala antiga do Hospital de Caridade Senhor Bom Jesus dos Passos Laguna/SC
+230009 - Restauração da ala antiga do Hospital de Caridade Senhor Bom Jesus dos Passos Laguna/SC
 
 HOSPITAL DE CARIDADE SENHOR BOM JESUS DOS PASSOS
 
@@ -44253,7 +44253,7 @@ Cidade: Laguna - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230072 - RevitalizaÃ§Ã£o do Palco do Theatro Municipal do Rio de Janeiro
+230072 - Revitalização do Palco do Theatro Municipal do Rio de Janeiro
 
 Engecop
 
@@ -44293,7 +44293,7 @@ Cidade: Itabirito - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230388 - Projeto Quintal SolidÃ¡rio
+230388 - Projeto Quintal Solidário
 
 GABRIELA VALERIO GABRIEL
 
@@ -44303,7 +44303,7 @@ Cidade: Duque de Caxias - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230552 - Registro e virtualizaÃ§Ã£o: bens culturais da Arquidiocese da ParaÃba
+230552 - Registro e virtualização: bens culturais da Arquidiocese da Paraíba
 
 CENTRO CULTURAL SAO FRANCISCO - CCSF
 
@@ -44333,7 +44333,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-230702 - MESTRES E BIOMAS - 2Âº Encontro de Fandango
+230702 - MESTRES E BIOMAS - 2º Encontro de Fandango
 
 ASSOCIACAO C DE CULTURA
 
@@ -44513,7 +44513,7 @@ Cidade: Uberaba - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311379 - HISTÓRIA E EVOLUÇÃO DA ARQUITETURA DE INTERIORES NO BRASIL Â- 1960/2023 ( TITULO PROVISÓRIO)
+2311379 - HISTÓRIA E EVOLUÇÃO DA ARQUITETURA DE INTERIORES NO BRASIL - 1960/2023 ( TITULO PROVISÓRIO)
 
 VERSAL EDITORES LTDA - EPP
 
@@ -44543,7 +44543,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311472 - PIZZA FEST Â- PROGRAMAÇÃO CULTURAL
+2311472 - PIZZA FEST - PROGRAMAÇÃO CULTURAL
 
 PRONTO SERVICE LTDA
 
@@ -44573,7 +44573,7 @@ Cidade: Rio Largo - AL;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311681 - Dr. Griot Â- Contando Estórias para fazer História
+2311681 - Dr. Griot - Contando Estórias para fazer História
 
 ASSOCIACAO BENEFICENTE DE APOIO AS RAIZES AFRICANAS
 
@@ -44613,7 +44613,7 @@ Cidade: Ijuí - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231234 - PatNET Expansão àÂ" PATRIMÔNIO NA INTERNET"
+231234 - PatNET Expansão à" PATRIMÔNIO NA INTERNET"
 
 INSTITUTO DE ESTUDOS ECONOMICOS E SOCIAIS - IEES
 
@@ -44759,9 +44759,9 @@ Cidade: Campo Grande - MS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313601 - Projeto de Restauracao de Bens Artisticos Integrados da Sacristia da Catedral Basilica de Salvador/BA - PARTE 02 Â- INTEGRACAO
+2313601 - Projeto de Restauracao de Bens Artisticos Integrados da Sacristia da Catedral Basilica de Salvador/BA - PARTE 02 - INTEGRACAO
 
-MEHLEN CONSTRUÃÂÃÂES LTDA
+MEHLEN CONSTRUÇÕES LTDA
 
 CNPJ/CPF: 33.829.938/0001-78
 
@@ -45047,7 +45047,7 @@ Cidade: Pelotas - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231610 - SÃ£o JoÃ£o Cultural de Caruaru
+231610 - São João Cultural de Caruaru
 
 PROA CULTURAL LTDA - ME
 
@@ -45407,7 +45407,7 @@ Cidade: Ouro Preto - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316877 - REVITALIZAÃÂÃÂO DE PRÃÂDIO HISTÃÂ"RICO DO MUSEU AEROESPACIAL
+2316877 - REVITALIZAÇÃO DE PRÉDIO HISTÓRICO DO MUSEU AEROESPACIAL
 
 Associação dos Amigos do Museu Aeroespacial
 
@@ -45447,7 +45447,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 30/12/2024
 
-2316914 - Â"A Umbanda no Território Serra da Capivara: entre Trajetórias e Histórias para Construção da TolerânciaÂ"
+2316914 - "A Umbanda no Território Serra da Capivara: entre Trajetórias e Histórias para Construção da Tolerância"
 
 ASSOCIACAO TENDA DE UMBANDA SAO JORGE GUERREIRO
 
@@ -45545,7 +45545,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-2317105 - A ARTE DA CAPUERAGEM Â- ENSAIO SOCIO ETIMOLÓGICO E ANTROPOLÓGICO
+2317105 - A ARTE DA CAPUERAGEM - ENSAIO SOCIO ETIMOLÓGICO E ANTROPOLÓGICO
 
 LEANDRO DA SILVA CORDEIRO
 
@@ -45645,7 +45645,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 06/10/2024
 
-232389 - Ciranda de trocas Â- entre laços, fitas e memória
+232389 - Ciranda de trocas - entre laços, fitas e memória
 
 Fino Trato Produção Cultural Ltda ME
 
@@ -45737,7 +45737,7 @@ Cidade: Capelinha - MG;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-186169 - Relíquias Â- Patrimônio Arquitetônico de Portugal e Brasil
+186169 - Relíquias - Patrimônio Arquitetônico de Portugal e Brasil
 
 JAIME FERNANDO CHIRIBOGA VITERI
 
@@ -45837,7 +45837,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 07/06/2024
 
-192591 - Â"MUSEU FLORESTAL OCTÁVIO VECCHIÂ"
+192591 - "MUSEU FLORESTAL OCTÁVIO VECCHI"
 
 PERFIL CULTURAL LTDA ME
 
@@ -46317,7 +46317,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-204349 - Vertentes Â- Horizontes da Arte Brasileira
+204349 - Vertentes - Horizontes da Arte Brasileira
 
 ACT ARTE LTDA
 
@@ -46517,7 +46517,7 @@ Cidade: Juiz de Fora - MG;
 
 Prazo de Captação: 01/01/2024 à 31/08/2024
 
-210145 - Febem Â- UAP1
+210145 - Febem - UAP1
 
 CARLOS ROBERTO SARTI DE FREITAS JUNIOR
 
@@ -46677,7 +46677,7 @@ Cidade: Sorocaba - SP;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-210533 - Tarsila do Amaral Â- Os melhores Anos (Título Provisório)
+210533 - Tarsila do Amaral - Os melhores Anos (Título Provisório)
 
 Tarsila do Amaral
 
@@ -46937,7 +46937,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 16/07/2024
 
-211421 - China Â- Brasil: invenções que mudaram o Mundo
+211421 - China - Brasil: invenções que mudaram o Mundo
 
 BELA VISTA CULTURAL LTDA. - ME
 
@@ -46987,7 +46987,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 30/03/2024
 
-211739 - Amazônia profunda Â- uma semente em transformação
+211739 - Amazônia profunda - uma semente em transformação
 
 ECOARTS]
 
@@ -47297,7 +47297,7 @@ Cidade: Limoeiro - PE;
 
 Prazo de Captação: 01/01/2024 à 17/07/2024
 
-212201 - EXPEDIÇÃO TAPAJÓS (TÍTULO PROVISÓRIO) Â- evento virtual
+212201 - EXPEDIÇÃO TAPAJÓS (TÍTULO PROVISÓRIO) - evento virtual
 
 GIANNELLI PRODUCOES ARTISTICAS LTDA
 
@@ -47727,7 +47727,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-220265 - Yustrich Â- A trajetória do Homão: carrasco ou paizão (Edição de Livros)
+220265 - Yustrich - A trajetória do Homão: carrasco ou paizão (Edição de Livros)
 
 LISBOA & ROCHA CONSULTORIA LTDA - ME
 
@@ -48027,7 +48027,7 @@ Cidade: Itaúna - MG;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-220728 - Brasil Surf Â- a primeira revista brasileira de surfe
+220728 - Brasil Surf - a primeira revista brasileira de surfe
 
 Flavia Aparecia Lamas Portela
 
@@ -48077,7 +48077,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-220818 - Â"BRASIL no Coração Â- ilustrações da dinamarquesa Birgitte Tümmler do País de criaçãoÂ"
+220818 - "BRASIL no Coração - ilustrações da dinamarquesa Birgitte Tümmler do País de criação"
 
 Birgitte Tümmler
 
@@ -48199,7 +48199,7 @@ Prazo de Captação: 01/01/2024 à 30/05/2024
 
 221208 - FLUP 23 - Bronx Abissal
 
-Suave ProduÃ§Ãμes Eireli
+Suave Produções Eireli
 
 CNPJ/CPF: 40.051.123/0001-76
 
@@ -48267,7 +48267,7 @@ Cidade: Embu das Artes - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-221541 - Cultura e Unidades de ConservaÃ§Ã£o do EspÃrito Santo
+221541 - Cultura e Unidades de Conservação do Espírito Santo
 
 BELA VISTA CULTURAL LTDA. - ME
 
@@ -48437,7 +48437,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222025 - ÃÂrabes no Brasil
+222025 - Árabes no Brasil
 
 BELA VISTA CULTURAL LTDA. - ME
 
@@ -48449,7 +48449,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 222052 - Conte Mais - Conte uma historia para mim
 
-FEDERAÇÃO ESPÍRITA DO RIO GRANDE DO SUL Â- FERGS
+FEDERAÇÃO ESPÍRITA DO RIO GRANDE DO SUL - FERGS
 
 CNPJ/CPF: 92.852.300/0001-17
 
@@ -48467,7 +48467,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-222088 - BOOK TRUCK Â- CULTURA PARA TODO O LADO
+222088 - BOOK TRUCK - CULTURA PARA TODO O LADO
 
 VR SERVIÇOS CULTURAIS LTDA ME
 
@@ -48567,7 +48567,7 @@ Cidade: Pontal do Paraná - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222337 - CASA DE CULTURA MARIO QUINTANA, DO SONHO ÃÂ€ REALIDADE
+222337 - CASA DE CULTURA MARIO QUINTANA, DO SONHO À REALIDADE
 
 ANGELICA MARIA SILVA DA FONSECA 71920552049
 
@@ -48677,7 +48677,7 @@ Cidade: Ferraz de Vasconcelos - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222727 - EDIÃÂÃÂO DE LIVRO: SEM PALAVRAS 2
+222727 - EDIÇÃO DE LIVRO: SEM PALAVRAS 2
 
 CATHERINE BALLMANN DO NASCIMENTO
 
@@ -48787,7 +48787,7 @@ Cidade: São Bernardo do Campo - SP;
 
 Prazo de Captação: 01/01/2024 à 30/03/2024
 
-223162 - Lançamento do Livro: Â"Congonhas: da fé de Feliciano à genialidade de AleijadinhoÂ"
+223162 - Lançamento do Livro: "Congonhas: da fé de Feliciano à genialidade de Aleijadinho"
 
 DOMINGOS TEODORO DA COSTA
 
@@ -48797,7 +48797,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 15/12/2024
 
-223213 - Curitiba âÂ€Â" TerritÃ³rio de Vida e Sonho
+223213 - Curitiba â€" Território de Vida e Sonho
 
 MARIA CELESTE FERNANDEZ CORREA
 
@@ -48837,7 +48837,7 @@ Cidade: Natal - RN;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223369 - RAÃÂZES, UMA VIAGEM PELO RIO GRANDE
+223369 - RAÍZES, UMA VIAGEM PELO RIO GRANDE
 
 ANGELICA MARIA SILVA DA FONSECA 71920552049
 
@@ -48955,7 +48955,7 @@ Cidade: Passo Fundo - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223553 - CrÃ´nicas Familiares - Maestro Letieres Leite
+223553 - Crônicas Familiares - Maestro Letieres Leite
 
 LIRIS DIANA LETIERES LIBERATO DE MATTOS
 
@@ -48965,7 +48965,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 16/03/2024
 
-223567 - Festival LiterÃ¡rio - A Taba na Escola
+223567 - Festival Literário - A Taba na Escola
 
 LEITURA EM REDE - LIVROS LTDA - ME
 
@@ -49165,7 +49165,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-223654 - AgronegÃ³cio no Brasil
+223654 - Agronegócio no Brasil
 
 PANORAMA PRODUCOES FOTOGRAFICAS LTDA - ME
 
@@ -49215,7 +49215,7 @@ Cidade: Paracatu - MG;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-223707 - ParanÃ¡: 170 anos
+223707 - Paraná: 170 anos
 
 Obra Editora e Comunicação Ltda
 
@@ -49325,7 +49325,7 @@ Cidade: Natal - RN;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230036 - O Design do sÃ©culo XXI
+230036 - O Design do século XXI
 
 Camilo de Lelis Belchior
 
@@ -49345,7 +49345,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 12/10/2024
 
-230055 - TALMUD EM PORTUGUÃÂS VII
+230055 - TALMUD EM PORTUGUÊS VII
 
 ASSOCIAÇÃO BENEFICENTE BRASILEIRA ISRAELITA YESHIVA TOMCHEI TMIMIM
 
@@ -49385,7 +49385,7 @@ Cidade: Praia Grande - SP;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-230089 - HISTÃÂ"RIAS DE MINAS CONTADA PELOS MURAIS DE YARA TUPINAMBA
+230089 - HISTÓRIAS DE MINAS CONTADA PELOS MURAIS DE YARA TUPINAMBA
 
 YARA TUPYNAMBA
 
@@ -49425,7 +49425,7 @@ Cidade: Teófilo Otoni - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230161 - Livro A Saga de Kzhur - EpisÃ³dio II
+230161 - Livro A Saga de Kzhur - Episódio II
 
 CLEBER JULIANO DA SILVEIRA
 
@@ -49495,7 +49495,7 @@ Cidade: Itajaí - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230278 - Adriano Amaral (tÃtulo provisÃ³rio)
+230278 - Adriano Amaral (título provisório)
 
 M. PORTO LTDA
 
@@ -49555,7 +49555,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 02/07/2024
 
-230391 - Figurinhas de Presidente EpitÃ¡cio
+230391 - Figurinhas de Presidente Epitácio
 
 REGINALDO APARECIDO LEME PEDROSO 27055325870
 
@@ -49595,7 +49595,7 @@ Cidade: Blumenau - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230438 - Festival LiterÃ¡rio Boi Tricotado
+230438 - Festival Literário Boi Tricotado
 
 UBIRAJARA CORDEIRO LEITE DE SOUZA FILHO
 
@@ -49605,7 +49605,7 @@ Cidade: Camaçari - BA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230439 - EspÃrito Santo âÂ€Â" Roteiros Culturais & TurÃsticos
+230439 - Espírito Santo â€" Roteiros Culturais & Turísticos
 
 ANDERSON MARTA VALFRE
 
@@ -49615,7 +49615,7 @@ Cidade: Linhares - ES;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230466 - IrmÃ£os Campana
+230466 - Irmãos Campana
 
 INSTITUTO DE PESQUISA EM DESIGN
 
@@ -49645,9 +49645,9 @@ Cidade: Umuarama - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230472 - Novos Olhares para Monalisa (tÃtulo provisÃ³rio)
+230472 - Novos Olhares para Monalisa (título provisório)
 
-Andréa DallÂOlio Hiluy
+Andréa Dall’Olio Hiluy
 
 CNPJ/CPF: 427.475.543-68
 
@@ -49695,7 +49695,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230579 - Contos de Virtude (nome provisÃ³rio)
+230579 - Contos de Virtude (nome provisório)
 
 MARCELO HENRIQUE DUARTE VERAS
 
@@ -49705,7 +49705,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230588 - COTIDIANO - ONDE MORA A ESSÃÂNCIA
+230588 - COTIDIANO - ONDE MORA A ESSÊNCIA
 
 CARLA MARIA DE OLIVEIRA
 
@@ -49725,7 +49725,7 @@ Cidade: Londrina - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230636 - Livro CanÃ§Ãμes do Mato
+230636 - Livro Canções do Mato
 
 Rafael Neckel Machado
 
@@ -49775,7 +49775,7 @@ Cidade: Belém - PA;
 
 Prazo de Captação: 01/01/2024 à 31/08/2024
 
-230727 - Paracatu: histÃ³ria e histÃ³rias
+230727 - Paracatu: história e histórias
 
 ACADEMIA DE LETRAS DO NOROESTE DE MINAS
 
@@ -49825,7 +49825,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230786 - Livro MemÃ³rias de Papel
+230786 - Livro Memórias de Papel
 
 LUIZ CARLOS VERONEZE
 
@@ -49845,7 +49845,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-230895 - OTROPORTO âÂ€Â" REDE DE ECONOMIA CRIATIVA - 2023
+230895 - OTROPORTO â€" REDE DE ECONOMIA CRIATIVA - 2023
 
 ASSOCIACAO OTROPORTO INDUSTRIA CRIATIVA
 
@@ -49875,7 +49875,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230907 - O importante Ã© como vocÃª se vÃª
+230907 - O importante é como você se vê
 
 Viviane de Oliveira Leite
 
@@ -49893,7 +49893,7 @@ Cidade: Goiás - GO;
 
 Prazo de Captação: 01/01/2024 à 24/11/2024
 
-230954 - InvenÃ§ao & ImaginaÃ§ao - Arte e Ciencia em Dialogo - 2Âª Edicao - POVOS ORIGINARIOS
+230954 - Invençao & Imaginaçao - Arte e Ciencia em Dialogo - 2ª Edicao - POVOS ORIGINARIOS
 
 Fulô Projetos de Cultura Ltda
 
@@ -49923,7 +49923,7 @@ Cidade: Jaraguá do Sul - SC;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-231003 - Livro: Cultura e Gastronomia - Portugal [tÃtulo provisÃ³rio]
+231003 - Livro: Cultura e Gastronomia - Portugal [título provisório]
 
 ERNEST BOOKS EDITORA LTDA
 
@@ -49945,7 +49945,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 2310063 - 30 aves de Itajuba para crianças
 
-Luciana AraÃºjo de Souza
+Luciana Araújo de Souza
 
 CNPJ/CPF: 343.838.908-81
 
@@ -49983,7 +49983,7 @@ Cidade: Três Passos - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310084 - Lucia Milan Â- Tropical Nouveau
+2310084 - Lucia Milan - Tropical Nouveau
 
 INSTITUTO JARDINS DA INFANCIA
 
@@ -50101,7 +50101,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310279 - ISSO É COISA DE CRIANÇA Â- MALA DE LEITURA
+2310279 - ISSO É COISA DE CRIANÇA - MALA DE LEITURA
 
 Missão Ramacrisna
 
@@ -50121,7 +50121,7 @@ Cidade: Tubarão - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310327 - Do Antes ao Amanhã Â- A História Toda.
+2310327 - Do Antes ao Amanhã - A História Toda.
 
 RIO DSC COMERCIO DE ARTIGOS PESSOAIS LTDA
 
@@ -50401,7 +50401,7 @@ Cidade: Sorocaba - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231062 - A Rede AcessÃvel
+231062 - A Rede Acessível
 
 MONICA FLORES
 
@@ -50501,7 +50501,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 30/07/2024
 
-231077 - EDIÃÂÃÂO DE LIVRO INFANTO-JUVENIL
+231077 - EDIÇÃO DE LIVRO INFANTO-JUVENIL
 
 PRISCILA MORAES MAAHS
 
@@ -50521,7 +50521,7 @@ Cidade: Balneário Camboriú - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231079 - EDIÃÂÃÂO DE LIVRO INFANTIL ENTRE CONTAS E CONTOS
+231079 - EDIÇÃO DE LIVRO INFANTIL ENTRE CONTAS E CONTOS
 
 PRISCILA MORAES MAAHS
 
@@ -50571,7 +50571,7 @@ Cidade: Concórdia - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310876 - ACISA Â- 100 Anos fomentando o desenvolvimento social e econômico de Passo Fundo
+2310876 - ACISA - 100 Anos fomentando o desenvolvimento social e econômico de Passo Fundo
 
 ASSOCIACAO COMERCIAL, INDUSTRIAL, DE SERVICOS E AGRONEGOCIO DE PASSO FUNDO - ACISA
 
@@ -50631,7 +50631,7 @@ Cidade: Sorocaba - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310929 - Luz na Terra do Sol Â- Rio Grande do Norte
+2310929 - Luz na Terra do Sol - Rio Grande do Norte
 
 JAIME FERNANDO CHIRIBOGA VITERI
 
@@ -50751,7 +50751,7 @@ Cidade: Divinópolis - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311205 - Pantanal Â- Cultura no Paraiso das Águas
+2311205 - Pantanal - Cultura no Paraiso das Águas
 
 MVB CONSULTORES ASSOCIADOS LTDA
 
@@ -51379,7 +51379,7 @@ Cidade: Itaúna - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2312356 - Montes Claros - Â"Princesa do NorteÂ"
+2312356 - Montes Claros - "Princesa do Norte"
 
 MVB CONSULTORES ASSOCIADOS LTDA
 
@@ -51469,7 +51469,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2312500 - APACÂS Â- UM OLHAR OTIMISTA PARA A VIDA
+2312500 - APAC’S - UM OLHAR OTIMISTA PARA A VIDA
 
 INTELECTA SERVICOS DE NEUROPSICOPEDAGOGIA E PSICOPEDAGOGIA LTDA
 
@@ -51621,7 +51621,7 @@ Prazo de Captação: 01/01/2024 à 06/12/2024
 
 231284 - 50 aves do Morro do Chapéu para crianças
 
-Luciana AraÃºjo de Souza
+Luciana Araújo de Souza
 
 CNPJ/CPF: 343.838.908-81
 
@@ -51729,7 +51729,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231316 - EVALDO REICHERT: memÃ³rias de um empreendedor
+231316 - EVALDO REICHERT: memórias de um empreendedor
 
 Vania Maria Franceschi Vieira
 
@@ -51919,7 +51919,7 @@ Cidade: Panambi - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313392 - Livro Â"MÔNICA MAIA - CERÂMICA, PORCELANA E PINTURAÂ"
+2313392 - Livro "MÔNICA MAIA - CERÂMICA, PORCELANA E PINTURA"
 
 EXPOSIÇÕES E ESPETÁCULOS DE TALENTOS DE PIRAPORA
 
@@ -52029,7 +52029,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313495 - VESHINANTAM LEVANECHA III Â- História e Cultura para a próxima geração
+2313495 - VESHINANTAM LEVANECHA III - História e Cultura para a próxima geração
 
 Flavio Paulo Rabinowicz
 
@@ -52259,7 +52259,7 @@ Cidade: São José de Ribamar - MA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2313795 - Costa do Descobrimento do Brasil Â- Encontro dos Povos
+2313795 - Costa do Descobrimento do Brasil - Encontro dos Povos
 
 MVB CONSULTORES ASSOCIADOS LTDA
 
@@ -52769,7 +52769,7 @@ Cidade: Assis - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 14497 - PEDRA AFIADA Â- Edu Monteiro
+23 14497 - PEDRA AFIADA - Edu Monteiro
 
 Ricardo Galeria de Artes LTDA.
 
@@ -52919,7 +52919,7 @@ Cidade: Arapongas - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 14776 - SER PARTE SER PARTE Â- Arte & Sabores 16+
+23 14776 - SER PARTE SER PARTE - Arte & Sabores 16+
 
 ASSOCIAÇÃO SER PARTE
 
@@ -53249,7 +53249,7 @@ Cidade: Paranaguá - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 15321 - GÊNERO MIRITI Â- HOMENS DE IMAGINÁRIO
+23 15321 - GÊNERO MIRITI - HOMENS DE IMAGINÁRIO
 
 ASSOCIACAO MULTICULTURAL AMAZONIA MAIS
 
@@ -53259,7 +53259,7 @@ Cidade: Belém - PA;
 
 Prazo de Captação: 01/01/2024 à 29/11/2024
 
-23 15322 - GÊNERO MIRITI Â- MULHERES DE FIBRA
+23 15322 - GÊNERO MIRITI - MULHERES DE FIBRA
 
 ASSOCIACAO MULTICULTURAL AMAZONIA MAIS
 
@@ -53349,7 +53349,7 @@ Cidade: Petrópolis - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 15579 - PROJETO FESTIVAL LITERÁRIO DE MACAPÁ Â- III FLIMAC
+23 15579 - PROJETO FESTIVAL LITERÁRIO DE MACAPÁ - III FLIMAC
 
 Associação Artística Cultural Ói Nóiz Aqui Traveiz
 
@@ -53781,7 +53781,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 23 16125 - INVENTÁRIO DE BENS CULTURAIS IMATERIAIS DO MERCADO PÚBLICO CENTRAL DE PORTO ALEGRE
 
-6 PRO Â- EVENTOS EMPRESARIAIS LTDA
+6 PRO - EVENTOS EMPRESARIAIS LTDA
 
 CNPJ/CPF: 05.944.183/0001-17
 
@@ -53809,7 +53809,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 16183 - CADERNOS DE RECEITAS Â"COMIDA QUE TRANSFORMA: DA CESTA BÁSICA AO PRATOÂ"
+23 16183 - CADERNOS DE RECEITAS "COMIDA QUE TRANSFORMA: DA CESTA BÁSICA AO PRATO"
 
 ASSOCIACAO INCUBADORA SOCIAL GASTROMOTIVA
 
@@ -53909,7 +53909,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-23 1632 - OCEANOS Â PRÊMIO DE LITERATURA EM LÍNGUA PORTUGUESA 2023
+23 1632 - OCEANOS — PRÊMIO DE LITERATURA EM LÍNGUA PORTUGUESA 2023
 
 OCEANOS CULTURA E COMUNICAÇÃO LTDA
 
@@ -53949,7 +53949,7 @@ Cidade: Luís Eduardo Magalhães - BA;
 
 Prazo de Captação: 01/01/2024 à 21/12/2024
 
-23 1634 - EdiÃ§Ã£o e PublicaÃ§Ã£o livro Detetive e Cientista Industrial
+23 1634 - Edição e Publicação livro Detetive e Cientista Industrial
 
 Cesar Eduardo da Silva
 
@@ -53969,7 +53969,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-23 16362 - FLIPO Â- FEIRA LITERÁRIA DO POETA
+23 16362 - FLIPO - FEIRA LITERÁRIA DO POETA
 
 B.T.PRODUCOES E EVENTOS LTDA - ME
 
@@ -54099,7 +54099,7 @@ Cidade: Aracaju - SE;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316461 - Livro Â"Pode PeitarÂ"
+2316461 - Livro "Pode Peitar"
 
 MARCELLE DE MEDEIROS LOPES
 
@@ -54109,7 +54109,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316475 - Livro Â"Prosa e PoesiaÂ" dos Alunos da Cidade e Lar dos Meninos 2024
+2316475 - Livro "Prosa e Poesia" dos Alunos da Cidade e Lar dos Meninos 2024
 
 ASSOCIACAO DE PROMOCAO HUMANA DIVINA PROVIDENCIA
 
@@ -54429,7 +54429,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 17/12/2024
 
-2316977 - Sousas e Joaquim Egídio Â- Uma Imersão na História
+2316977 - Sousas e Joaquim Egídio - Uma Imersão na História
 
 MAURICIO NUNES DIAS
 
@@ -54501,7 +54501,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 231703 - 30 aves de São Bento do Sapucaí para crianças volume 2
 
-Luciana AraÃºjo de Souza
+Luciana Araújo de Souza
 
 CNPJ/CPF: 343.838.908-81
 
@@ -54759,7 +54759,7 @@ Cidade: Indaiatuba - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317503 - Cinemateca Â- Escola & Vida 4
+2317503 - Cinemateca - Escola & Vida 4
 
 ODIN CULTURA ENTRETENIMENTO E PUBLICIDADE LTDA - ME
 
@@ -54849,7 +54849,7 @@ Cidade: Vitória - ES;
 
 Prazo de Captação: 01/01/2024 à 20/02/2024
 
-231958 - A Indústria no Berço da Imigração EuropeiaÂ" - Volume 2
+231958 - A Indústria no Berço da Imigração Europeia" - Volume 2
 
 José Eduardo Heflinger Júnior
 
@@ -54959,7 +54959,7 @@ Cidade: Novo Hamburgo - RS;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-232069 - Livro Â"iBelieveÂ" Tradução
+232069 - Livro "iBelieve" Tradução
 
 Associação Beneficente Cultural De Juventude Judaica Bracha Caroline
 
@@ -55211,7 +55211,7 @@ Prazo de Captação: 01/01/2024 à 04/12/2024
 
 232442 - 50 aves de Camanducaia para crianças
 
-Luciana AraÃºjo de Souza
+Luciana Araújo de Souza
 
 CNPJ/CPF: 343.838.908-81
 
@@ -55279,7 +55279,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-232489 - Microrregião de Uberaba Â- Roteiro Cultural e Turístico Â- Minas Gerais
+232489 - Microrregião de Uberaba - Roteiro Cultural e Turístico - Minas Gerais
 
 ASSOCIACAO DULCE DE OLIVEIRA DE ASSISTENCIA AOS SURDOS DE UBERABA
 
@@ -55291,7 +55291,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 ÁREA: 9 MUSEUS E MEMÓRIA (Artigo 18 , § 1º )
 
-185739 - Construção do Museu Arquidiocesano de Belo Horizonte Â- Fase 1- Estruturas, Instalações e Acabamentos.
+185739 - Construção do Museu Arquidiocesano de Belo Horizonte - Fase 1- Estruturas, Instalações e Acabamentos.
 
 Mitra Arquidiocesana de Belo Horizonte
 
@@ -55561,7 +55561,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-221305 - AMPLIAÃÂÃÂO DO MEMORIAL DO HOLOCAUSTO (ANNE FRANK HOUSE BRASIL)
+221305 - AMPLIAÇÃO DO MEMORIAL DO HOLOCAUSTO (ANNE FRANK HOUSE BRASIL)
 
 ASSOCIACAO CULTURAL BRASILEIRA KEHILAT ISRAEL
 
@@ -55631,7 +55631,7 @@ Cidade: Recife - PE;
 
 Prazo de Captação: 01/01/2024 à 31/01/2024
 
-221819 - AÃ§Ãμes de revitalizaÃ§Ã£o patrimonial do Museu HistÃ³rico Nacional II
+221819 - Ações de revitalização patrimonial do Museu Histórico Nacional II
 
 Associação dos Amigos do Museu Histórico Nacional
 
@@ -55711,7 +55711,7 @@ Cidade: Recife - PE;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-222068 - HISTÃÂ"RIA DO JUDAÃ?SMO EM SÃÂO PAULO II
+222068 - HISTÓRIA DO JUDAÃ?SMO EM SÃO PAULO II
 
 INSTITUTO EDUCACIONAL, BENEFICENTE, ISRAELITA - BRASILEIRO, RELIGIOSO - ORTODOXO BEIT YAKOV
 
@@ -55771,7 +55771,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-222755 - Tempo SerÃ¡ - brincar pelo Brasil com o Museu dos Brinquedos
+222755 - Tempo Será - brincar pelo Brasil com o Museu dos Brinquedos
 
 Instituto Cultural Luiza de Azevedo Meyer
 
@@ -55781,7 +55781,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222928 - PreservaÃ§Ã£o e DifusÃ£o do Acervo do Museu Angelo Spricigo
+222928 - Preservação e Difusão do Acervo do Museu Angelo Spricigo
 
 ASSOCIACAO CULTURAL ANGELO SPRICIGO - ACAS
 
@@ -55811,7 +55811,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-223140 - PreservaÃ§Ã£o e DifusÃ£o do Acervo do Museu Casa de Brusque
+223140 - Preservação e Difusão do Acervo do Museu Casa de Brusque
 
 SOCIEDADE AMIGOS DE BRUSQUE E DE APOIO AO MUSEU HISTORICO DO VALE DO ITAJAI-MIRIM
 
@@ -55831,7 +55831,7 @@ Cidade: Aracaju - SE;
 
 Prazo de Captação: 01/01/2024 à 31/08/2024
 
-223444 - PreservaÃ§Ã£o do acervo pessoal de Leonilson
+223444 - Preservação do acervo pessoal de Leonilson
 
 sociedade amigos do projeto leonilson
 
@@ -55861,7 +55861,7 @@ Cidade: Belo Horizonte - MG;
 
 Prazo de Captação: 01/01/2024 à 25/12/2024
 
-223566 - Projeto MuseogrÃ¡fico para o Museu Regional da Agricultura
+223566 - Projeto Museográfico para o Museu Regional da Agricultura
 
 ASSOCIAÇÃO AMIGOS DO MUSEU REGIONAL DA AGRICULTURA
 
@@ -55871,7 +55871,7 @@ Cidade: Dois Vizinhos - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223607 - Rio MemÃ³rias - Ano V
+223607 - Rio Memórias - Ano V
 
 ASSOCIAÇÃO RIO MEMORIAS
 
@@ -55891,7 +55891,7 @@ Cidade: Sorocaba - SP;
 
 Prazo de Captação: 01/01/2024 à 30/04/2024
 
-230004 - AÃÂÃÂES DE FORMAÃÂÃÂO DO MUSEU DAS CULTURAS INDÃÂGENAS
+230004 - AÇÕES DE FORMAÇÃO DO MUSEU DAS CULTURAS INDÍGENAS
 
 Associação Cultural de Apoio ao Museu Casa de Portinari
 
@@ -55901,7 +55901,7 @@ Cidade: Brodowski - SP;
 
 Prazo de Captação: 01/01/2024 à 03/06/2024
 
-230028 - Fragmentos da Historia - exposiÃ§Ã£o itinerante do MHCT Museu de histÃ³ria, Ciencia e Tecnologia - PR.
+230028 - Fragmentos da Historia - exposição itinerante do MHCT Museu de história, Ciencia e Tecnologia - PR.
 
 MHCT - MUSEU DE HISTORIA CIENCIA E TECNOLOGIA
 
@@ -55931,7 +55931,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-230639 - QualificaÃ§Ã£o do Museu BotÃ¢nico Municipal de Curitiba
+230639 - Qualificação do Museu Botânico Municipal de Curitiba
 
 FAROL DOS REIS COMERCIO E SERVICOS LTDA - ME
 
@@ -56031,7 +56031,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310259 - Construção dos Pórticos Sul e Norte Â- Â"Elemento Escultórico de Especial Relevância Artística e Cultural de Autor RenomadoÂ" Â- ETAPA 1A referente ao Museu Arquidiocesano de Belo Horizonte - Fase 1- Estruturas, Instalações e Acabamentos.
+2310259 - Construção dos Pórticos Sul e Norte - "Elemento Escultórico de Especial Relevância Artística e Cultural de Autor Renomado" - ETAPA 1A referente ao Museu Arquidiocesano de Belo Horizonte - Fase 1- Estruturas, Instalações e Acabamentos.
 
 Mitra Arquidiocesana de Belo Horizonte
 
@@ -56061,7 +56061,7 @@ Cidade: Santos - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2311235 - Jornada do Conhecimento Â- A integração da cultura e o desenvolvimento sustentável.
+2311235 - Jornada do Conhecimento - A integração da cultura e o desenvolvimento sustentável.
 
 ASSOCIACAO RAIZES DA TRADICAO
 
@@ -56191,7 +56191,7 @@ Cidade: Jundiaí - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231295 - Plano Anual de Atividades do Museu da ImigraÃ§Ã£o 2023
+231295 - Plano Anual de Atividades do Museu da Imigração 2023
 
 Instituto de Preservação e Difusão da História do Café e da Imigração
 
@@ -56241,7 +56241,7 @@ Cidade: Porto Alegre - RS;
 
 Prazo de Captação: 01/01/2024 à 01/11/2024
 
-231347 - MODERNIZAÃÂÃÂO DA EXPOSIÃÂÃÂO DE LONGA DURAÃÂÃÂO E IMPLEMENTAÃÂÃÂO DO PROGRAMA DE EDUCAÃÂÃÂO AMBIENTAL E MUSEAL DO MUSEU PLANETA ÃÂGUA
+231347 - MODERNIZAÇÃO DA EXPOSIÇÃO DE LONGA DURAÇÃO E IMPLEMENTAÇÃO DO PROGRAMA DE EDUCAÇÃO AMBIENTAL E MUSEAL DO MUSEU PLANETA ÁGUA
 
 EGEO-ASSOCIACAO BRASILEIRA DO CONHECIMENTO
 
@@ -56251,7 +56251,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-231349 - AÃ§Ãμes de PreservaÃ§Ã£o e DivulgaÃ§Ã£o doÂ HeimatÂ Museum
+231349 - Ações de Preservação e Divulgação doÂ HeimatÂ Museum
 
 Associação Comunitária dos Moradores Proprietários de Witmarsum
 
@@ -56491,7 +56491,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2316660 - SATv Cultura: Pesquisa, história e cultura nas comunidades de Itapiranga Â- etapa 01
+2316660 - SATv Cultura: Pesquisa, história e cultura nas comunidades de Itapiranga - etapa 01
 
 STUDIO A SANTA CATARINA LTDA
 
@@ -56663,7 +56663,7 @@ Cidade: Vila Velha - ES;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-204169 - DVD Â"SAMBASHOW PRA SEMPREÂ"
+204169 - DVD "SAMBASHOW PRA SEMPRE"
 
 GIOVANNI LEANDRO TARGA PRODUCOES ARTISTICAS EIRELI
 
@@ -56869,7 +56869,7 @@ Cidade: Ribeirão Preto - SP;
 
 Prazo de Captação: 01/01/2024 à 30/11/2024
 
-210476 - RGB Â- Registro Geral do Brasil
+210476 - RGB - Registro Geral do Brasil
 
 Sidnei Rodrigues dos Santos
 
@@ -57349,7 +57349,7 @@ Cidade: João Pessoa - PB;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-222974 - 30Âª EXPOTCHÃÂ
+222974 - 30ª EXPOTCHÊ
 
 ROME FEIRAS E PROMOÇÕES LTDA
 
@@ -57369,7 +57369,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 06/12/2024
 
-223014 - Deitadinho no chÃ£o
+223014 - Deitadinho no chão
 
 LUIS CARLOS DA ROCHA SIPAUBA
 
@@ -57399,7 +57399,7 @@ Cidade: Palmares Paulista - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223148 - 33Âª Festilha - Festa de TradiÃ§Ãμes da Ilha de SÃ£o Francisco do Sul
+223148 - 33ª Festilha - Festa de Tradições da Ilha de São Francisco do Sul
 
 Fundação Cultural Ilha de São Francisco do Sul - FUCISF
 
@@ -57489,7 +57489,7 @@ Cidade: João Monlevade - MG;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-223599 - Kabuu - Show de MÃºsicas Infantis
+223599 - Kabuu - Show de Músicas Infantis
 
 Bruno Luis de Souza Vieira
 
@@ -57539,7 +57539,7 @@ Cidade: Goiânia - GO;
 
 Prazo de Captação: 01/01/2024 à 20/01/2024
 
-230015 - Danger ProduÃ§Ãμes
+230015 - Danger Produções
 
 ALIOMAR ROGERIO SANTOS
 
@@ -57549,7 +57549,7 @@ Cidade: Salvador - BA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230033 - Sarau de MÃºsica & Poesia nos Caminhos da Estrada Real | IV Temporada
+230033 - Sarau de Música & Poesia nos Caminhos da Estrada Real | IV Temporada
 
 PETRONIO ALVES DE SOUZA 97162990606
 
@@ -57609,7 +57609,7 @@ Cidade: São Bernardo do Campo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-230493 - BRASÃÂLIA TRIP FESTIVAL
+230493 - BRASÍLIA TRIP FESTIVAL
 
 Ângelo Cristiano Vasconcelos dos Santos D'avila Culau
 
@@ -57619,7 +57619,7 @@ Cidade: Brasília - DF;
 
 Prazo de Captação: 01/01/2024 à 01/04/2024
 
-230554 - MadÃº MarambÃ¡ apresenta: Show Vertente
+230554 - Madú Marambá apresenta: Show Vertente
 
 AMANDA FERREIRA LUIZ
 
@@ -57709,7 +57709,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2310457 - CANTA CAUCAIA Â- festival de bandas cristãs
+2310457 - CANTA CAUCAIA - festival de bandas cristãs
 
 ASSOCIACAO ISPINHO E FULO - ASSIFLOR
 
@@ -58205,7 +58205,7 @@ Cidade: Aguaí - SP;
 
 Prazo de Captação: 01/01/2024 à 30/10/2024
 
-2312370 - Álbum Musical Carlos Sepeda Â- Pop Romântico Alternativo
+2312370 - Álbum Musical Carlos Sepeda - Pop Romântico Alternativo
 
 LUIS CARLOS SEPEDA DE BARROS
 
@@ -58563,7 +58563,7 @@ Cidade: Londrina - PR;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-2314640 - TURNÊ DO PROJETO MUSICAL AUTORAL Â"RETOCANDO A BELEZA DA BOSSA NOVAÂ" COM O MÚSICO, CANTOR E COMPOSITOR DANIEL DA COSTA
+2314640 - TURNÊ DO PROJETO MUSICAL AUTORAL "RETOCANDO A BELEZA DA BOSSA NOVA" COM O MÚSICO, CANTOR E COMPOSITOR DANIEL DA COSTA
 
 Daniel da Costa
 
@@ -58993,7 +58993,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/10/2024
 
-2317485 - Heróis sem monumento - Mãos negras e indígenas na Construção do Brasil Â"Os BaiaminasÂ"
+2317485 - Heróis sem monumento - Mãos negras e indígenas na Construção do Brasil "Os Baiaminas"
 
 MARCILIO MENEZES
 
@@ -59073,7 +59073,7 @@ Cidade: Pouso Alegre - MG;
 
 Prazo de Captação: 01/01/2024 à 01/07/2024
 
-231994 - ApresentaÃ§Ãμes Culturais - Regional
+231994 - Apresentações Culturais - Regional
 
 BRENO AUGUSTO DE CAMARGO BORO
 
@@ -59083,7 +59083,7 @@ Cidade: Salto - SP;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-231996 - Simone Â- To Voltando
+231996 - Simone - To Voltando
 
 DALAPA PRODUCOES ARTISTICAS LTDA. - ME
 
@@ -59145,7 +59145,7 @@ Prazo de Captação: 01/01/2024 à 29/03/2024
 
 232104 - Casa de Fado em São Paulo - III Festival de Fado e MPB
 
-José Antonio da Costa Fernandes Â- ME
+José Antonio da Costa Fernandes - ME
 
 CNPJ/CPF: 15.295.077/0001-03
 
@@ -59215,7 +59215,7 @@ Prazo de Captação: 01/01/2024 à 31/08/2024
 
 232364 - Revolução dos Cravos - 50 anos.
 
-José Antonio da Costa Fernandes Â- ME
+José Antonio da Costa Fernandes - ME
 
 CNPJ/CPF: 15.295.077/0001-03
 
@@ -59667,7 +59667,7 @@ Cidade: Lages - SC;
 
 Prazo de Captação: 01/01/2024 à 01/11/2024
 
-212449 - Health Crew Â- Origens - EVENTO VIRTUAL
+212449 - Health Crew - Origens - EVENTO VIRTUAL
 
 Animeduca criação, produção, distribuição de cinema, vídeo e tv ltda
 

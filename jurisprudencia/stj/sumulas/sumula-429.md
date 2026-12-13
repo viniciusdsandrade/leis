@@ -196,7 +196,7 @@ no Código de Processo Civil: O árduo caminho da modernidade', págs.
 531/536), mas visa tão somente a preservar o ato processual mais
 importante do processo, como aliás, ressaltei ao votar no REsp n.
 l.22.313-PB, nestes termos: 'O processo, como instrumento da jurisdição
-apresenta- se como uma relação jurídica, em cujo vértice se coloca o
+apresenta-se como uma relação jurídica, em cujo vértice se coloca o
 juiz-Estado e nos polos ativo e passivo se posicionam as partes.
 Imprescindível, para a sua constituição e desenvolvimento válido, que,
 em polo oposto ao autor, esteja o réu, quer através de regular

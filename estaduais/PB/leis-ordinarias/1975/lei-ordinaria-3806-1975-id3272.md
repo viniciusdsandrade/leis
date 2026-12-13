@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica o Poder Executivo autorizado a abrir à SECRETARIA DA AGRICULTURA E ABASTECIMENTO, o crédito espe cial no valor de Cr$ 150.000,00 (cento e cinqüenta mil cruzeiros), para cobertura da despesa abaixo discriminada: 11.00.04140812.100 - APOIO À POLÍTICA DE FINANCIAMENTO DA PRODUÇÃO 4.0.0.0 - DESPESAS DE CAPITAL 4.1.0.0 - INVESTIMENTOS 4.1.2.0 - SERVIÇOS EM REGIME DE PROGRAMAÇÃO Cr$ 150-000,00 ESPECIAL ........
 
-**Art. 28** - Os recursos necessários à execução desta lei correrão por conta de anulação parcial de dotação con- signada no Orçamento vigente, a saber: 11.00.04150881.032 - INSEMINAÇÃO ARTIFICIAL 4.0.0.0 - DESPESAS DE CAPITAL 4.1.0.0 - INVESTIMENTOS 4.1.2.0 - SERVIÇOS EM REGIME DE PROGRA Cr$ 150.000,00 MAÇÃO ESPECIAL
+**Art. 28** - Os recursos necessários à execução desta lei correrão por conta de anulação parcial de dotação consignada no Orçamento vigente, a saber: 11.00.04150881.032 - INSEMINAÇÃO ARTIFICIAL 4.0.0.0 - DESPESAS DE CAPITAL 4.1.0.0 - INVESTIMENTOS 4.1.2.0 - SERVIÇOS EM REGIME DE PROGRA Cr$ 150.000,00 MAÇÃO ESPECIAL
 
 PUBLICADO NO D. OFICIAL DESTA GATA \_ 19 - Em
 

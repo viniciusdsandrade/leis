@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 2.323, DE 6 DE JULHO DE 2010. Altera a denominação dos cargos de Mo- torista e Agente de Serviço Geral da Polí- cia Civil do Estado de Rondônia.
+LEI N° 2.323, DE 6 DE JULHO DE 2010. Altera a denominação dos cargos de Motorista e Agente de Serviço Geral da Polícia Civil do Estado de Rondônia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do ar- tigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica alterada a denominação do cargo de Motorista e Agente de Serviço Ge- ral da Polícia Civil para Agente de Polícia Civil do Estado de Rondônia.
+**Art. 1°.** Fica alterada a denominação do cargo de Motorista e Agente de Serviço Geral da Polícia Civil para Agente de Polícia Civil do Estado de Rondônia.
 
 **Art. 2º.** Fica revogada o § 2° do artigo 1° da Lei n° 1.044, de 29 de janeiro de 2002.
 

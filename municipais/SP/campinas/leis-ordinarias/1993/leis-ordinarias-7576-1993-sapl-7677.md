@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7677"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7677/7677_texto_integral.pdf"
 sha256_fonte: "582305164ab88a7906dcb39dcca51e9ecd0e92cb65db10a272e05319eeab019d"
-sha256_texto: "3a3521443625abde524e9865aeda7b198b2f3930984cd224f2ada161e3515577"
+sha256_texto: "9206495a3ec2ea0ffa39e30e21ae123e96c74d6e8b3b0d84265c22a31e84d66f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ALTERA REDAÇÃO DO ARTIGO 1° DA LEI N°6.687, DE 29 DE OUTUBRO DE 1.991, QUE D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 1º da Lei n°6.687, de 29 de outubro de 1.991, passa a ter a seguinte redação: “Artigo 1º ­ Fica proibida a utilização de tubos flexíveis ou qualquer outro recipiente de uso coletivo para servir catchups, mostardas, maioneses e molhos condimentados nos autos lanches, instalações removíveis de lanches, bares, lanchonetes, restaurantes e similares”.
+**Artigo 1º** - O artigo 1º da Lei n°6.687, de 29 de outubro de 1.991, passa a ter a seguinte redação: “Artigo 1º - Fica proibida a utilização de tubos flexíveis ou qualquer outro recipiente de uso coletivo para servir catchups, mostardas, maioneses e molhos condimentados nos autos lanches, instalações removíveis de lanches, bares, lanchonetes, restaurantes e similares”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de julho de 1993
 

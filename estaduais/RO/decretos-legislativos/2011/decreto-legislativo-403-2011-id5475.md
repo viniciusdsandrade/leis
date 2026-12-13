@@ -19,11 +19,11 @@ DECRETO LEGISLATIVO N° 403, DE 13 DE OUTUBRO DE 2011.
 
 Dá nova redação ao parágrafo único do artigo 2° do Decreto Legislativo n? 309, de 23 de fevereiro de 2010, fixando novo prazo para realizar a consulta plebiscitária referente à criação do Município de Tari- lândia.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do/artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo: ooo}
+o PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do/artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo: ooo}
 
 /
 
-**Art. 1°.** (9 parágrafo único do artigo 2° do Decreto Legislativo n'' 309, de 23 de feve- reiro de 2010, que "Determina a realização de consulta lebiscitária referente à criação do Município de Tarilândia", passa a vigorar com a seguinte J.;e~ação:
+**Art. 1°.** (9 parágrafo único do artigo 2° do Decreto Legislativo n'' 309, de 23 de fevereiro de 2010, que "Determina a realização de consulta lebiscitária referente à criação do Município de Tarilândia", passa a vigorar com a seguinte J.;e~ação:
 
 "Art. 2° ~ " . T ~
 

@@ -7,11 +7,11 @@ data: "2012-07-18"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1.055975.09.7\r\n<a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_701_20120718_1.html\" target=\"_blank\" >Norma_701_20120718_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1.055975.09.7 Norma_701_20120718_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_701_20120718_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38364"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2012/38364/lei_complementar_no_701.pdf"
 sha256_fonte: "afd05bf584b641a46c34b2331d0369d857684afbf2ff5243076ae32aa0011bcf"
-sha256_texto: "17a927811a0ef9ef1829e8b594f447bb718f13557ae5aaf008055082a12a20be"
+sha256_texto: "d7344f206d02e3b2da216fd669538a280896b9388be70ea72d9ca5b148a4397a"
 baixado_em: "2026-10-28"
 ---
 
@@ -225,7 +225,7 @@ IX – unificar a jurisprudênciaadministrativa, garantir a correta aplicação 
 
 X – editar enunciados de súmulaadministrativa ou instruções normativas, resultantes de jurisprudência iterativados tribunais;
 
-XI – proferir decisão nos inquéritos e nosprocessos administrativo- disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
+XI – proferir decisão nos inquéritos e nosprocessos administrativo-disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
 
 XII – homologar os concursos públicos deingresso na carreira de Procurador Municipal;
 
@@ -531,7 +531,7 @@ IV – o mais idoso.
 
 Da Distribuição e da Movimentação
 
-**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar- se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
+**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar-se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
 
 **Parágrafo único.** Para a distribuição dos ProcuradoresMunicipais estáveis, o Procurador-Geral observará, sempre que possível, oscritérios de antiguidade e especialização, preferindo os mais antigos aosmaisnovos.
 
@@ -1209,7 +1209,7 @@ art. 128 desta Lei Complementar, será computadotempo de percepção, nos cargos
 
 I – as originadas pelas Leis nº 6.172, de 11de agosto de 1988, e nº 10.791, de 15 de dezembro de 2009, para a incorporaçãoda verba de representação da PGM criada por esta Lei Complementar; e
 
-II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico- jurídica criada por esta LeiComplementar.
+II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico-jurídica criada por esta LeiComplementar.
 
 **Art. 130.** As funções gratificadase os cargos em comissãoespecíficos da PGM deverão ser criados e estruturados conforme a naturezadasatribuições na lei ordinária de que trata o art. 45 desta Lei Complementar.
 
@@ -1473,7 +1473,7 @@ IX – unificar a jurisprudênciaadministrativa, garantir a correta aplicação 
 
 X – editar enunciados de súmulaadministrativa ou instruções normativas, resultantes de jurisprudência iterativados tribunais;
 
-XI – proferir decisão nos inquéritos e nosprocessos administrativo- disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
+XI – proferir decisão nos inquéritos e nosprocessos administrativo-disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
 
 XII – homologar os concursos públicos deingresso na carreira de Procurador Municipal;
 
@@ -1777,7 +1777,7 @@ IV – o mais idoso.
 
 Da Distribuição e da Movimentação
 
-**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar- se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
+**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar-se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
 
 **Parágrafo único.** Para a distribuição dos ProcuradoresMunicipais estáveis, o Procurador-Geral observará, sempre que possível, oscritérios de antiguidade e especialização, preferindo os mais antigos aosmaisnovos.
 
@@ -2449,7 +2449,7 @@ art. 128 desta Lei Complementar, será computadotempo de percepção, nos cargos
 
 I – as originadas pelas Leis nº 6.172, de 11de agosto de 1988, e nº 10.791, de 15 de dezembro de 2009, para a incorporaçãoda verba de representação da PGM criada por esta Lei Complementar; e
 
-II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico- jurídica criada por esta LeiComplementar.
+II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico-jurídica criada por esta LeiComplementar.
 
 **Art. 130.** As funções gratificadase os cargos em comissãoespecíficos da PGM deverão ser criados e estruturados conforme a naturezadasatribuições na lei ordinária de que trata o art. 45 desta Lei Complementar.
 
@@ -2713,7 +2713,7 @@ IX – unificar a jurisprudênciaadministrativa, garantir a correta aplicação 
 
 X – editar enunciados de súmulaadministrativa ou instruções normativas, resultantes de jurisprudência iterativados tribunais;
 
-XI – proferir decisão nos inquéritos e nosprocessos administrativo- disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
+XI – proferir decisão nos inquéritos e nosprocessos administrativo-disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
 
 XII – homologar os concursos públicos deingresso na carreira de Procurador Municipal;
 
@@ -3017,7 +3017,7 @@ IV – o mais idoso.
 
 Da Distribuição e da Movimentação
 
-**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar- se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
+**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar-se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
 
 **Parágrafo único.** Para a distribuição dos ProcuradoresMunicipais estáveis, o Procurador-Geral observará, sempre que possível, oscritérios de antiguidade e especialização, preferindo os mais antigos aosmaisnovos.
 
@@ -3687,7 +3687,7 @@ art. 128 desta Lei Complementar, será computadotempo de percepção, nos cargos
 
 I – as originadas pelas Leis nº 6.172, de 11de agosto de 1988, e nº 10.791, de 15 de dezembro de 2009, para a incorporaçãoda verba de representação da PGM criada por esta Lei Complementar; e
 
-II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico- jurídica criada por esta LeiComplementar.
+II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico-jurídica criada por esta LeiComplementar.
 
 **Art. 130.** As funções gratificadase os cargos em comissãoespecíficos da PGM deverão ser criados e estruturados conforme a naturezadasatribuições na lei ordinária de que trata o art. 45 desta Lei Complementar.
 
@@ -3951,7 +3951,7 @@ IX – unificar a jurisprudênciaadministrativa, garantir a correta aplicação 
 
 X – editar enunciados de súmulaadministrativa ou instruções normativas, resultantes de jurisprudência iterativados tribunais;
 
-XI – proferir decisão nos inquéritos e nosprocessos administrativo- disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
+XI – proferir decisão nos inquéritos e nosprocessos administrativo-disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
 
 XII – homologar os concursos públicos deingresso na carreira de Procurador Municipal;
 
@@ -4257,7 +4257,7 @@ IV – o mais idoso.
 
 Da Distribuição e da Movimentação
 
-**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar- se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
+**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar-se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
 
 **Parágrafo único.** Para a distribuição dos ProcuradoresMunicipais estáveis, o Procurador-Geral observará, sempre que possível, oscritérios de antiguidade e especialização, preferindo os mais antigos aosmaisnovos.
 
@@ -4933,7 +4933,7 @@ art. 128 desta Lei Complementar, será computadotempo de percepção, nos cargos
 
 I – as originadas pelas Leis nº 6.172, de 11de agosto de 1988, e nº 10.791, de 15 de dezembro de 2009, para a incorporaçãoda verba de representação da PGM criada por esta Lei Complementar; e
 
-II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico- jurídica criada por esta LeiComplementar.
+II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico-jurídica criada por esta LeiComplementar.
 
 **Art. 130.** As funções gratificadase os cargos em comissãoespecíficos da PGM deverão ser criados e estruturados conforme a naturezadasatribuições na lei ordinária de que trata o art. 45 desta Lei Complementar.
 
@@ -5197,7 +5197,7 @@ IX – unificar a jurisprudênciaadministrativa, garantir a correta aplicação 
 
 X – editar enunciados de súmulaadministrativa ou instruções normativas, resultantes de jurisprudência iterativados tribunais;
 
-XI – proferir decisão nos inquéritos e nosprocessos administrativo- disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
+XI – proferir decisão nos inquéritos e nosprocessos administrativo-disciplinares promovidos contra ProcuradoresMunicipais, aplicando-lhes penalidades, salvo a de demissão;
 
 XII – homologar os concursos públicos deingresso na carreira de Procurador Municipal;
 
@@ -5501,7 +5501,7 @@ IV – o mais idoso.
 
 Da Distribuição e da Movimentação
 
-**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar- se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
+**Art. 39.** A distribuição dos Procuradores Municipaisnos órgãos da PGM dar-se-á por ato do Procurador-Geral do Município, de acordocom a necessidade de serviço.
 
 **Parágrafo único.** Para a distribuição dos ProcuradoresMunicipais estáveis, o Procurador-Geral observará, sempre que possível, oscritérios de antiguidade e especialização, preferindo os mais antigos aosmaisnovos.
 
@@ -6177,7 +6177,7 @@ art. 128 desta Lei Complementar, será computadotempo de percepção, nos cargos
 
 I – as originadas pelas Leis nº 6.172, de 11de agosto de 1988, e nº 10.791, de 15 de dezembro de 2009, para a incorporaçãoda verba de representação da PGM criada por esta Lei Complementar; e
 
-II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico- jurídica criada por esta LeiComplementar.
+II – as originadas pelas Leis nº7.613, de15 de maio de 1995, e nº 7.690, de 31 de outubro de 1995, para a incorporação davantagem de produtividade global técnico-jurídica criada por esta LeiComplementar.
 
 **Art. 130.** As funções gratificadase os cargos em comissãoespecíficos da PGM deverão ser criados e estruturados conforme a naturezadasatribuições na lei ordinária de que trata o art. 45 desta Lei Complementar.
 

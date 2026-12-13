@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "661"
 data: 2018-05-22
-ementa: "CONCEDE A MEDALHA DO MÉRITO &#8220;RUY ARAÚJO&#8221; A LIDIA DE ABREU CARVALHO FROTA, JUÍZA DE DIREITO DO TRIBUNAL DE JUSTIÇA DO ESTADO DO AMAZONAS."
+ementa: "CONCEDE A MEDALHA DO MÉRITO “RUY ARAÚJO” A LIDIA DE ABREU CARVALHO FROTA, JUÍZA DE DIREITO DO TRIBUNAL DE JUSTIÇA DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.125"
 fonte: "https://sapl.al.am.leg.br/norma/10092"

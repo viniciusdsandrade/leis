@@ -21,6 +21,6 @@ LEI N.º 3.887 , de 29 de Dã denominação ao Colégio Estadual de Sumé.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Denominar-se-á Colégio Estadual "Pro fessor José Gonçalves de Queiroz" o atual Colégio Estadual de Su- mé.
+**Art. 19** - Denominar-se-á Colégio Estadual "Pro fessor José Gonçalves de Queiroz" o atual Colégio Estadual de Sumé.
 
 **Art. 20** - Revogadas as disposições em contrá - rio, esta Lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraiba, em de 1976; 922 da Proclanação dezembro João Pessoa, 29 de da República.

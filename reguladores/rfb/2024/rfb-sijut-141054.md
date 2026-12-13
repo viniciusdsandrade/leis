@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141054
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141054/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141054"
-sha256_texto: "234bf0a1cdaffe8ca610f9b2234dd8e5928eb1068c23959fdf2b6fc57ec83795"
+sha256_texto: "83b2bea30497d761e319d7d1070043b1fdcb9e294a7b3968f6f28cc42ec9b43f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98341, de 30 de setembro de 2024
@@ -58,7 +58,7 @@ Sistema Harmonizado de Designação e de Codificação de Mercadorias, nas Regra
 
 6. Por meio da RGI 1, não é possível determinar um código único na NCM para a mercadoria em análise, visto que é constituída pela reunião de artigos diferentes e inexiste posição especifica que abarque tal mercadoria na sua totalidade. Tal fato, determina a utilização da RGI/SH nº 3.
 
-7. Isso posto, segue-se a análise do enquadramento na NCM com base nas diretrizes estabelecidas na RGI/SH nº 3. REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+7. Isso posto, segue-se a análise do enquadramento na NCM com base nas diretrizes estabelecidas na RGI/SH nº 3. REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 

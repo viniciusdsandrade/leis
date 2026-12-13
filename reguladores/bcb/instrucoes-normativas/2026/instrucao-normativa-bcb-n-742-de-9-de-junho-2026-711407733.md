@@ -600,13 +600,13 @@ Seção 20.1.9 "Cancelamento de devolução" renomeada para "Contestação de tr
 
 Alterações em caso de rejeição de uma notificação de infração: durante a Recuperação de Valores, após a rejeição de uma notificação de infração o DICT cancelará automaticamente todas as notificações de infração vinculadas às transações subsequentes para as quais não seja possível identificar um caminho conexo desde a transação raiz. Seções alteradas:
 
-Seção 10.1: Notificação de infração para solicitação de devolução
+•Seção 10.1: Notificação de infração para solicitação de devolução
 
-Seção 20.1.5: Análise
+•Seção 20.1.5: Análise
 
- Seção 20.1.6: Devolução: esclarecimento de que a etapa de devolução acontecerá apenas se a recuperação de valores não tiver sido concluída automaticamente após a etapa de análise.
+• Seção 20.1.6: Devolução: esclarecimento de que a etapa de devolução acontecerá apenas se a recuperação de valores não tiver sido concluída automaticamente após a etapa de análise.
 
- Seção 20.3: Fluxo de Análise: alteração no passo 9
+• Seção 20.3: Fluxo de Análise: alteração no passo 9
 
 NOTA
 

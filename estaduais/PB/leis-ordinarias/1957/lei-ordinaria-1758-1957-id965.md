@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 PUBLIADO NO L.C. ¡ ¡ 1AA GOVÊRNO DA PARAÍBA Fm 301 10~57
 
-LEI Nº 1.758, de 22 de outubro de 1957. Autoriza abertura de crédi- to especial para o fim que especifi
+LEI Nº 1.758, de 22 de outubro de 1957. Autoriza abertura de crédito especial para o fim que especifi
 
 O Governador do Estado Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le Fica o Poder Executivo autorizado a abrir, com vigência em três (3) exercícios, crédito especial até a importância de @$ 3.000.000,00 (três milhões de cruzei - ros) destinado a atender às seguintes despesas:
 

@@ -267,7 +267,7 @@ VII – editar resoluções com o fito de consolidar entendimentos nas áreas ju
 
 **Art. 14.** É da competência do Comitê de Investimentos:
 
-I – analisar a Política de Investimentos da ALAGOAS PREVIDÊNCIA e encaminhá- la ao Conselho Diretor;
+I – analisar a Política de Investimentos da ALAGOAS PREVIDÊNCIA e encaminhá-la ao Conselho Diretor;
 
 II – analisar, avaliar e emitir recomendações sobre proposições de investimentos;
 

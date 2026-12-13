@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Auror ader Executią 117 de 29/06/2088 D. O. n° Assembleia Legislativa do Estado de Rondônia
 
-LEI COMPLEMENTAR N° 983, DE 26 DE JUNHO DE 2018. Acrescenta o § 3º ao artigo 96 da Lei Comple- mentar n° 76, de 27 de abril de 1993, que "Dis- põe sobre o Estatuto da Polícia Civil do Estado de Rondônia, e dá outras providênciasạẠại
+LEI COMPLEMENTAR N° 983, DE 26 DE JUNHO DE 2018. Acrescenta o § 3º ao artigo 96 da Lei Complementar n° 76, de 27 de abril de 1993, que "Dispõe sobre o Estatuto da Polícia Civil do Estado de Rondônia, e dá outras providênciasạẠại
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar:
 

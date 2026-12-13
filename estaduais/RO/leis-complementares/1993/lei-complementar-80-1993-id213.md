@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI COMPLEMENTAR N° 080, DE 30 DE JUNHO DE 1993. redação do inciso I, Altera a do Art. 29 da Lei Complementar nº 31, de janeiroc de de 10 1990. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDO- NIA, Assembléia Legislativa do Faço saber que a
+LEI COMPLEMENTAR N° 080, DE 30 DE JUNHO DE 1993. redação do inciso I, Altera a do Art. 29 da Lei Complementar nº 31, de janeiroc de de 10 1990. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDONIA, Assembléia Legislativa do Faço saber que a
 
 o Governador do Estado de Rondônia, decretou, Estado de Rondônia sancionou, Silvernani Santos, Presidente da e eu, da
 
@@ -31,4 +31,4 @@ I - milésimos da existente no Estado." - Esta Lei Complementar entra em vi-
 
 **Art. 2°** gor na data de sua publicação.
 
-**Art. 39** - Revogam-se as disposições em con- trário. ASSEMBLÉIA LEGISLATIVA, 30 de junho de 1993.
+**Art. 39** - Revogam-se as disposições em contrário. ASSEMBLÉIA LEGISLATIVA, 30 de junho de 1993.

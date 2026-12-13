@@ -45,7 +45,7 @@ PUBLk ,Al)O DIÁRIO 0~1...:.AL
 
 IV - O gerenciamento dos Recursos Hídricos far-se-á de forma participativa e integrada, considerando os aspectos quantitativos e qualitativos desses Recursos e as diferentes fases do ciclo hidrológico.
 
-V - O aproveitamento dos Recursos Hídricos deverá ser feito racionalmente de forma a garantir o desenvolvimento e a preservação do meio- ambiente.
+V - O aproveitamento dos Recursos Hídricos deverá ser feito racionalmente de forma a garantir o desenvolvimento e a preservação do meio-ambiente.
 
 VI - O aproveitamento e o gerenciamento dos Recursos Hídricos serão utilizados como instrumento de combate aos efeitos adversos da poluição, da seca, de inundações, do desmatamento indiscriminado, de queimadas, da erosão e do assoreamento.
 
@@ -71,7 +71,7 @@ VII - Estabelecimento de prioridades no planejamento e na utilimção dos Recurs
 
 VIII - Distribuição dos custos das obras públicas de aproveitamento múltiplo, ou de interesse coletivo, através do principio do rateio entre as diversas esferas de governo e os beneficiários.
 
-IX - Fixação das tarifas, considerando os aspectos e condições sócio- econômicas das populações usuárias.
+IX - Fixação das tarifas, considerando os aspectos e condições sócio-econômicas das populações usuárias.
 
 X - Estabelecimento de áreas de proteção aos mananciais, reservatórios, cursos de água e demais Recursos Hídricos no Estado sujeitas à restrição de uso.
 

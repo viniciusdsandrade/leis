@@ -136,7 +136,7 @@ unidas e lendo-se das margens laterais para o interior da cédula, o valor 1000,
 
 — nos ângulos inferior direito e superior esquerdo encontra-se, impressa em calcografia, a marca do fabricante CASA DA MOEDA DO BRASIL;
 
-— sobre os motivos descritos, em impressão ofsete e a cores irisadas, encontram- se fundos especiais de segurança, com predominância das cores azul-claro e ocre;
+— sobre os motivos descritos, em impressão ofsete e a cores irisadas, encontram-se fundos especiais de segurança, com predominância das cores azul-claro e ocre;
 
 — nos ângulos interiores, inferior direito e superior esquerdo, paralelo e junto às tarjas no campo branco, encontra-se, na cor ocre, motivo especialmente desenhado em caracteres unidos, com a função de posicionar um campo definido, denominado registro anverso/reverso;
 
@@ -144,7 +144,7 @@ II — reverso:
 
 — no centro da cédula, como motivo principal, numa seção de corte, unida ao centro em posição inversa/oposta, destaca-se, em impressão calcográfica, na cor verde-oliva, um taqueômetro, sobreposto a uma planta topográfica esquematizada em linhas unidas impressas também em calcografia, na cor laranja, e que se mescla com a cor verde-oliva, quando se aproximem às linhas do motivo principal;
 
-— nos ângulos inferior direito e superior esquerdo, paralelo às margens, destaca- se o valor 1.000, seguido da expressão MIL CRUZEIROS, impressos em calcografia, na cor laranja, sendo que a posição normal de leitura será sempre a do texto disposto no ângulo superior esquerdo;
+— nos ângulos inferior direito e superior esquerdo, paralelo às margens, destaca-se o valor 1.000, seguido da expressão MIL CRUZEIROS, impressos em calcografia, na cor laranja, sendo que a posição normal de leitura será sempre a do texto disposto no ângulo superior esquerdo;
 
 — a composição acima descrita está emoldurada por um retângulo, onde se encontram fundos de segurança compostos de linhas paralelas, em predominância cicloidais, espirais, etc., todas impressas em ofsete irisado, predominantemente nas cores verde e castanho, nas laterais, e azul-claro, na parte central;
 
@@ -596,7 +596,7 @@ Peso: 5,21 g
 
 Espessura: 1,65 mm
 
-30 — É proibido o uso, para quaisquer fins, de cheques, vales, bilhetes, bônus, brindes ou de qualquer outra forma de impresso — seja qual for sua procedência ou origem, de natureza particular ou pública — que, de algum modo, se assemelhem às cédulas de papel- moeda ou às moedas metálicas. (Lei 4.511-art. 13)
+30 — É proibido o uso, para quaisquer fins, de cheques, vales, bilhetes, bônus, brindes ou de qualquer outra forma de impresso — seja qual for sua procedência ou origem, de natureza particular ou pública — que, de algum modo, se assemelhem às cédulas de papel-moeda ou às moedas metálicas. (Lei 4.511-art. 13)
 
 31 — Constitui contravenção penal: (Dec.-lei n. 3.688)
 

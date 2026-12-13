@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N° 654, de 5 de dezembro de 1951. Autoriza o Poder Executivo cias perito santo e da outras providon
 
-O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Poder Executivo autoriza do a construir um Grupo Escolar na cidade de Espírito Santo, no municipio do mesmo nome, no mínimo, com quatro (4) salas.
 

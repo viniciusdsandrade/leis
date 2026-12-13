@@ -19,11 +19,11 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1°** - Fica instituída Comissão Especial Pró Consti- tuinte com a finalidade de elaborar sugestões para envio à futura : Assembléia Nacional Constituinte.
+**Art. 1°** - Fica instituída Comissão Especial Pró Constituinte com a finalidade de elaborar sugestões para envio à futura : Assembléia Nacional Constituinte.
 
 **Art. 29** - A Comissão será composta por 5 (cinco) membros, terá a duração de 90 (noventa) dias, podendo ser prorrogada, poden - do se raunir dentro ou Pora das dependências desta Casa, com pode - res para:
 
-I-convidar especialistas para conferências e/ou se- minários II¿convidar associações, organizações populares, esco las, sindicatos
+I-convidar especialistas para conferências e/ou seminários II¿convidar associações, organizações populares, esco las, sindicatos
 
 III-integrar«se aos demais movimentos pró Constituin - te
 

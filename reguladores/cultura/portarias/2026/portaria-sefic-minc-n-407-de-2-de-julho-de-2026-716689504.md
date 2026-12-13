@@ -80,7 +80,7 @@ Resumo do Projeto: O projeto visa realizar o desfile carnavalesco do G.R.E.S. Un
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-264623 - DESFILE CARNAVALESCO DO G.R.E.S. BOÃMIOS DO BARRO VERMELHO Â- CULTURA, MEMÃ"RIA E TRADIÃÃO DA COMUNIDADE DO BARRO VERMELHO
+264623 - DESFILE CARNAVALESCO DO G.R.E.S. BOÊMIOS DO BARRO VERMELHO - CULTURA, MEMÓRIA E TRADIÇÃO DA COMUNIDADE DO BARRO VERMELHO
 
 GREMIO RECREATIVO ESCOLA DE SAMBA E CULTURAL BOEMIOS DO BARRO VERMELHO
 
@@ -152,7 +152,7 @@ Resumo do Projeto: "A Paixão de Cristo do Aracati - 39 anos de paixão" é um p
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-264640 - Desfile Carnavalesco da GRES Mocidade Independente do BoaÃ§u Â- Carnaval, MemÃ³ria e Cultura Popular da Comunidade do BoaÃ§u
+264640 - Desfile Carnavalesco da GRES Mocidade Independente do Boaçu - Carnaval, Memória e Cultura Popular da Comunidade do Boaçu
 
 O GREMIO RECREATIVO ESCOLA DE SAMBA MOCIDADE INDEPENDENTE DO BOACU
 
@@ -170,7 +170,7 @@ Resumo do Projeto: O projeto visa realizar o desfile carnavalesco da GRES Mocida
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-264641 - DESFILE CARNAVALESCO INCLUSIVO DA APAE DE SÃO GONÃALO Â- SAMBA, ACESSIBILIDADE E CIDADANIA
+264641 - DESFILE CARNAVALESCO INCLUSIVO DA APAE DE SÃO GONÇALO - SAMBA, ACESSIBILIDADE E CIDADANIA
 
 ASSOCIACAO DE PAIS E AMIGOS DOS EXCEP DE SAO GONCALO
 

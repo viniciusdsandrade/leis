@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/21694"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/21694/21694_texto_integral.pdf"
 sha256_fonte: "14283ee655b245a56bac3705d48da8125a2526b1b048473a64ad60a5ad21c052"
-sha256_texto: "35d31c7df5fa6c4fc55079cb65a118d9f796b741ad09916a48174918fca31bdf"
+sha256_texto: "b134c72ad819b89a550690298d07bb4f9a5cb0711344bf1be258aedeb33c91fd"
 baixado_em: "2026-10-22"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 3º** - A presente concessão será lavrada mediante “Termo de Concessão de Direito Real de Uso” e deverá ser registrada em livro próprio do respectivo Cartório de Registro de Imóveis.
 
-**Art. 4º** - A concessionária ﬁca obrigada a dar a destinação prevista no art. 2º desta Lei, no prazo máximo de 05 (cinco) anos, contados da assinatura do “Termo de Concessão de Direito Real de Uso”, sob pena de perda da concessão.
+**Art. 4º** - A concessionária fica obrigada a dar a destinação prevista no art. 2º desta Lei, no prazo máximo de 05 (cinco) anos, contados da assinatura do “Termo de Concessão de Direito Real de Uso”, sob pena de perda da concessão.
 
 **Art. 5º** - A concessionária responderá, a partir do registro do “Termo de Concessão de Direito Real de Uso”, por todos os encargos civis, administrativos e tributários que venham a incidir sobre o imóvel.
 

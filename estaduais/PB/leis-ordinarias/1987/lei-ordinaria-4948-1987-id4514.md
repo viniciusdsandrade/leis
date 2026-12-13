@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Os valores dos níveis iniciais de vencimento das Categorias Funcionais GAJ-1701 a GAJ-1707, integrantes do Grupo Ocupa cional Apoio Judiciário, Código GAJ-1700, passam a ser os constantes das Tabelas 1 a 3 do ANEXO I a esta Lei.
 
-**Art. 28** - O valor do nível inicial de vencimento das Ca- tegorias Funcionais TC-ATC-401 a TC-ATC-408, integrantes do Grupo Ocupa - cional Outras Atividades Técnico-Cientificas, Código TC-ATC-400, passa a ser o constante da Tabela Única do ANEXO II a esta Lei.
+**Art. 28** - O valor do nível inicial de vencimento das Categorias Funcionais TC-ATC-401 a TC-ATC-408, integrantes do Grupo Ocupa - cional Outras Atividades Técnico-Cientificas, Código TC-ATC-400, passa a ser o constante da Tabela Única do ANEXO II a esta Lei.
 
 **Art. 39** - Os efeitos financeiros decorrentes da aplica - ção desta Lei serão devidos a partir de 18 de agosto de 1987.
 
-**Art. 49** - Para cobertura das despesas criadas por esta Lei, fica o Poder Executivo autorizado a abrir crédito suplementar no or- çamento do corrente exercicio no valor de CZ$ 800.000.000,00 (oitocentos milhões de cruzados).
+**Art. 49** - Para cobertura das despesas criadas por esta Lei, fica o Poder Executivo autorizado a abrir crédito suplementar no orçamento do corrente exercicio no valor de CZ$ 800.000.000,00 (oitocentos milhões de cruzados).
 
 **Art. 58** - Revogadas as disposições em contrário, esta
 

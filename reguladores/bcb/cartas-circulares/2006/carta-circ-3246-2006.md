@@ -32,7 +32,7 @@ IV - pelas pessoas que tenham sido condenadas com base nos arts. 8º a 29 da Lei
 
 2. Aplicam-se às normas e serviços abrangidos por esta carta-circular as disposições do art. 3º da Carta-Circular nº 2.826, de 4 de dezembro de 1998.
 
-3. A comunicação, nos termos do art. 4º da Circular nº 2.852, de 1998, das situações previstas nesta carta-circular, deve ser realizada até o dia útil seguinte àquele em que verificadas, por meio da transação PCAF500 do Sisbacen ou mediante transmissão de arquivos pela Internet com a utilização do aplicativo PSTAW10, de que trata a Carta-Circular nº 2.847, de 13 de abril de 1999, observando- se as instruções divulgadas pela Carta-Circular nº 3.151, de 1º de dezembro de 2004.
+3. A comunicação, nos termos do art. 4º da Circular nº 2.852, de 1998, das situações previstas nesta carta-circular, deve ser realizada até o dia útil seguinte àquele em que verificadas, por meio da transação PCAF500 do Sisbacen ou mediante transmissão de arquivos pela Internet com a utilização do aplicativo PSTAW10, de que trata a Carta-Circular nº 2.847, de 13 de abril de 1999, observando-se as instruções divulgadas pela Carta-Circular nº 3.151, de 1º de dezembro de 2004.
 
 4. Esta carta-circular entra em vigor na data de sua publicação.
 

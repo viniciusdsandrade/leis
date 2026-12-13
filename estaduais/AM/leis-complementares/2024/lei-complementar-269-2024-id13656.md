@@ -31,7 +31,7 @@ II – o nome da Subseção III da Seção II (Dos Responsáveis) do Capítulo V
 
 III – o nome da Subseção IV da Seção II (Dos Responsáveis) do Capítulo VII (Dos Contribuintes Responsáveis) do Título II (Do Imposto Sobre Operações Relativas À Circulação De Mercadorias e Sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação): “Subseção IV Da Antecipação Sem Agregado e da Antecipação Com Agregado Sem Encerramento de Fase”;
 
-IV – os incisos I e II e o caput do § 1º do art. 25-B: “§ 1º Para apuração do imposto a ser recolhido por antecipação, aplicar- se-á sobre o valor total do documento fiscal, acrescido das importâncias abaixo relacionadas, o percentual correspondente à diferença da alíquota interestadual do
+IV – os incisos I e II e o caput do § 1º do art. 25-B: “§ 1º Para apuração do imposto a ser recolhido por antecipação, aplicar-se-á sobre o valor total do documento fiscal, acrescido das importâncias abaixo relacionadas, o percentual correspondente à diferença da alíquota interestadual do
 
 Estado de origem da mercadoria nas operações com destino ao Amazonas e a alíquota interna praticada neste Estado:
 
@@ -397,7 +397,7 @@ XVIII – o inciso IV ao artigo 141: “IV – o servidor da Junta Comercial pro
 
 XIX- o art. 142-B: “Art. 142-B. A Junta Comercial do Estado do Amazonas – JUCEA enviará mensalmente à Secretaria de Estado de Fazenda informações sobre todos os atos relativos à constituição, modificação e extinção de pessoas jurídicas, bem como de empresário, realizados no mês imediatamente anterior, conforme dispuser o regulamento.”;
 
-XX – o parágrafo único ao art. 150: “Parágrafo único. O disposto no inciso VII do caput deste artigo aplica- se à filial que exerça atividade exclusiva de locação sem condutor.”.
+XX – o parágrafo único ao art. 150: “Parágrafo único. O disposto no inciso VII do caput deste artigo aplica-se à filial que exerça atividade exclusiva de locação sem condutor.”.
 
 **Art. 3º** Ficam revogados os seguintes dispositivos do Código Tributário do Estado do Amazonas, instituído pela Lei Complementar nº 19, de 29 de dezembro de 1997:
 

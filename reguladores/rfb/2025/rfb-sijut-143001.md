@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143001
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143001/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143001"
-sha256_texto: "a52ec1f0e95e156ab13296440b15df5825edfd664d3887127d0f57beac5368ca"
+sha256_texto: "dd890d6305e25c347510cf38dd61e25071e1781295ad2a90f6d3965099fe061d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 4, de 10 de fevereiro de 2025
@@ -156,7 +156,7 @@ II - como valor da alienação, nos demais casos.
 
 11. Dessa forma, o produtor rural, ao adquirir um imóvel rural, pode considerar a parcela do preço relativa às benfeitorias (construções, instalações e melhoramentos), culturas permanentes e temporárias, árvores e florestas plantadas ou pastagens cultivadas ou melhoradas, existentes na propriedade e destinadas à atividade rural, como investimentos desde que esses valores estejam devidamente discriminados em separado do valor relativo à terra nua no instrumento de aquisição da propriedade rural e desde que a situação não se caracterize como mera intermediação na alienação futura dos produtos agrícolas agregados ao solo.
 
-12. Em relação à possibilidade de considerar o valor relativo à terra nua como investimento, a consulta deve ser considerada ineficaz, como segue. 13. Dentre as hipóteses que acarretam a declaração de ineficácia da consulta, destacam- se as estipuladas no art. 52, incisos V e VI, do Decreto nº 70.235, de 1972, no art. 94, incisos V e VI, do Decreto nº 7.574, de 2011, e no art. 27, incisos VII e IX, da Instrução Normativa RFB nº 2.058, de 2021 (negritou-se):
+12. Em relação à possibilidade de considerar o valor relativo à terra nua como investimento, a consulta deve ser considerada ineficaz, como segue. 13. Dentre as hipóteses que acarretam a declaração de ineficácia da consulta, destacam-se as estipuladas no art. 52, incisos V e VI, do Decreto nº 70.235, de 1972, no art. 94, incisos V e VI, do Decreto nº 7.574, de 2011, e no art. 27, incisos VII e IX, da Instrução Normativa RFB nº 2.058, de 2021 (negritou-se):
 
 Decreto nº 70.235, de 6 de março de 1972
 

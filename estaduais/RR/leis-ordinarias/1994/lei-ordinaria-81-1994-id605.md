@@ -59,7 +59,7 @@ III - 2 (dois) membros de livre indicação do Secre tário de Estado de Educaç
 
 **§ 22** - Para efeito de alternância de mandatos na composição do Conselho, o primeiro corpo de conse lheiros terá, no ato de designação, 4 (quatro) de seus membros nomeados para um mandato de apenas 2 (dois) anos".
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua pu- blicação,
+**Art. 22** - Esta Lei entrará em vigor na data de sua publicação,
 
 **Art. 32** - Revogam-se as disposições em contrário.
 

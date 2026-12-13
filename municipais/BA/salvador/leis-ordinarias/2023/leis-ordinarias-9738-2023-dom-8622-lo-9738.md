@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "e4334385411fd7a7a10b65cfdcdabe4e6de2db525b2d88aa00b6c3a6aff34ade"
-sha256_texto: "12d417a8bca7265e40e0149219e5d3c61a95cfabc8d8ecb8833705b64ec57443"
+sha256_texto: "fd18151f10bce78384e9a25300f1d03f2c206ffcd2168fc0fd8981d668c906f3"
 publicacao: "DOM nº 8622 de 19/09/2023"
 data_publicacao: 2023-09-19
 codigo_identificador: "DOM-8622-LO-9738"
@@ -128,7 +128,7 @@ IV- esporte competitivo: caracteriza-se por vivências competitivas do esporte, 
 
 I - da democratização, garantindo condições de acesso às atividades desportivas, físicas e de lazer, sem quaisquer distinções ou formas de discriminação;
 
-II - da liberdade, expresso pela livre prática do desporto, da atividade física e do lazer, de acordo com a capacidade e interesse de cada um, associando- se ou não a entidade do setor;
+II - da liberdade, expresso pela livre prática do desporto, da atividade física e do lazer, de acordo com a capacidade e interesse de cada um, associando-se ou não a entidade do setor;
 
 III - do direito social, caracterizado pelo dever do Estado em fomentar as práticas desportivas formais e não-formais;
 

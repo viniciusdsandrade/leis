@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12490"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12490/12490_texto_integral.pdf"
 sha256_fonte: "ee588217e2812a0b9e8ad6f22eb2565d457b7d70dc1fe59c7c030f0dd9ce3d23"
-sha256_texto: "9676b4afc8d3e8fd94d9b6a5e1ad554268810802eee6ab3091300caae98bb4a8"
+sha256_texto: "ecc6e84c33fdbb8d2a7dbcb5d9c306f2b0ace2aad75a208722f74f76e81ef44a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “JOÃO BARON” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua João Baron” a Rua 11 do Jardim Novo Maracanã, com início na Rua Paul Verinaud e término na Rua René Verinaud.
+**Artigo 1º** - Fica denominada “Rua João Baron” a Rua 11 do Jardim Novo Maracanã, com início na Rua Paul Verinaud e término na Rua René Verinaud.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Abril de 1.992.
 

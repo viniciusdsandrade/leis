@@ -30,7 +30,7 @@ a) CARGOS DE COMISSÃO:
 
 1\. - Diretor da Maternidade Asylla Balbino símbolo CC-6;
 
-1\. - Supervisor da Assistência Obstétrica Domiciliar sím-bolo CC-5;
+1\. - Supervisor da Assistência Obstétrica Domiciliar símbolo CC-5;
 
 b) FUNÇÕES GRATIFICADAS:
 
@@ -64,7 +64,7 @@ b) FUNÇÕES GRATIFICADAS:
 
 7\. - Chefe de Equipe do Hospital Getúlio Vargas FG-3;
 
-1\. - Chefe do Serviço de Nutrição e Dietética da Materni-dade Tsylla Balbino FG-3;
+1\. - Chefe do Serviço de Nutrição e Dietética da Maternidade Tsylla Balbino FG-3;
 
 1\. - Chefe do Serviço de Anestesia da Maternidade Tsylla Balbino. 1. - Chefe do Serviço Social da Maternidade Tsylla Balbino FG-2.
 

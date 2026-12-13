@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ELC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37368"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37368/37368_texto_integral.pdf"
 sha256_fonte: "b0586506c95a9f3c2d5116d41baa95820ba1cc5cf1240b2cf6aa2e4cd3bd7d30"
-sha256_texto: "4f5a92bfa16fd177a9ebbcc8ac963ba74861084dfde3419b1bf91b957a855995"
+sha256_texto: "7be82151a86abfc121bf4a6958c3d1fadda9338cc74e88ccafe7bb5b5c55701e"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.593 DE 22 DE ABRIL DE 2012 DISPÕE SOBRE A DISPONIBILIZAÇÃO DA CONS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Todas as bibliotecas públicas municipais disponibilizarão a Constituição Federal, impressa no Sistema Braile, para as pessoas portadoras de deﬁciência visual ou com baixa visão.
+**Art. 1º** Todas as bibliotecas públicas municipais disponibilizarão a Constituição Federal, impressa no Sistema Braile, para as pessoas portadoras de deficiência visual ou com baixa visão.
 
 **Art. 2º** A Constituição Federal em Braile deverá estar em local de fácil acesso dentro das bibliotecas e em locais adaptados para este tipo de leitura.
 
-**Art. 3º** Fica o Poder Executivo devidamente autorizado a ﬁrmar parcerias para viabilizar a implantação da presente Lei.
+**Art. 3º** Fica o Poder Executivo devidamente autorizado a firmar parcerias para viabilizar a implantação da presente Lei.
 
 **Art. 4°** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

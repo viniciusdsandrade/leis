@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57907"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57907/lei_complementar_no_578_-_2026.pdf"
 sha256_fonte: "e2075d29b3ce7794b11d1f88476d2dc35cd82a46d538b85ca792aad47981d51c"
-sha256_texto: "872d171b5c9e787183f772a044e047538dcdbcf8188923c354cd9e706f4bff14"
+sha256_texto: "59168c4e903a36f16546f933e3163f99bcb68488f74cf9b1aafac22f79c41f4d"
 baixado_em: "2026-10-21"
 ---
 
@@ -231,7 +231,7 @@ II - prever a renúncia ao direito em que se funda qualquer matéria de defesa p
 
 **Art. 26.** Cabe à Secretaria Municipal de Finanças a análise financeira e a validação dos cálculos do acordo, consistente na avaliação do impacto da medida no orçamento público e conformidade com os parâmetros arrecadatórios, nos termos das leis orçamentárias vigentes.
 
-**Art. 27.** Devidamente instruído o feito, os autos serão encaminhados ao procurador- chefe da Procuradoria Fiscal para elaboração de parecer, do qual constará:
+**Art. 27.** Devidamente instruído o feito, os autos serão encaminhados ao procurador-chefe da Procuradoria Fiscal para elaboração de parecer, do qual constará:
 
 I - o relatório de todo o processado;
 

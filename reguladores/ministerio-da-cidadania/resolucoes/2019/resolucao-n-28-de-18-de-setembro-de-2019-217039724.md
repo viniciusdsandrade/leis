@@ -59,7 +59,7 @@ VI - Desempenhar outras atividades que lhe sejam designadas pela plenária do CN
 
 **Art. 4º** A composição da Comissão Monitoramento das Deliberações da 11ª Conferência Nacional de Assistência Social será de 6 (seis) Conselheiros, dentre titulares e suplentes do CNAS:
 
-Parágrafo Único. A composição será paritária e deﬁnida por meio de resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário
+Parágrafo Único. A composição será paritária e definida por meio de resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário
 
 #### CAPÍTULO II — DO FUNCIONAMENTO
 
@@ -79,7 +79,7 @@ reuniões.
 
 **Art. 8º** A Comissão instalar-se-á e discutirá as matérias que lhes forem pertinentes, com a presença da maioria absoluta de seus membros.
 
-**§ 1º** O Conselheiro, quando convocado, deverá conﬁrmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para a referida reunião.
+**§ 1º** O Conselheiro, quando convocado, deverá confirmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para a referida reunião.
 
 **§ 2º** Não havendo o quórum estabelecido no caput deste artigo, no prazo estipulado no parágrafo anterior, a Secretaria Executiva, com a anuência do respectivo Coordenador, cancelará a reunião.
 

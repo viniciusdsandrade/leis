@@ -21,7 +21,7 @@ LEI N.° 4.700 , de 21 de de 19 85 maio Altera denominação de Se cretaria de E
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Passa a denominar-se Secretaria da Educa- ção a atual Secretaria da Educação e Cultura.
+**Art. 1º** - Passa a denominar-se Secretaria da Educação a atual Secretaria da Educação e Cultura.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 

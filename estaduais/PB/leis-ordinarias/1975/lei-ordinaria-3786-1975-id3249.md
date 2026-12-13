@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.º 3.786 , de 11 de de 19 75 Julho Reconhece de Utilidade Públi- ca a BOLSA DE MERCADORIAS DA PARAI- BA e dá outras providências.
+LEI N.º 3.786 , de 11 de de 19 75 Julho Reconhece de Utilidade Pública a BOLSA DE MERCADORIAS DA PARAIBA e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

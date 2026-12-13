@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. t• Fica criada, no Estado da Paraíba, uma unidade escolar da rede pública estadual, localizada no Bairro Cidade Verde, em João Pessoa- PB, com o Porte 5-A, a qual passará a denominar- se de Escola Estadual do Ensino Fundamental e Médio Severino Dias de Oliveira- Mestre Sivuca.
+Art. t• Fica criada, no Estado da Paraíba, uma unidade escolar da rede pública estadual, localizada no Bairro Cidade Verde, em João Pessoa- PB, com o Porte 5-A, a qual passará a denominar-se de Escola Estadual do Ensino Fundamental e Médio Severino Dias de Oliveira- Mestre Sivuca.
 
 Art. 2" Ficam criados, para o funcionamento da unidade escolar em referência, os seguintes cargos, com a remuneração constante no Anexo li da Lei n• 8.186, de 16 de março de 2007:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139072
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139072/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139072"
-sha256_texto: "23b29fecbfaabb034ef1aeb4c3dc74f44926f623d84ab316606861a8f83e0923"
+sha256_texto: "34131918d06f43cc433708a79e2807ab34d146f9c9a63428a988fdf7305ba99c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 198, de 28 de junho de 2024
@@ -298,7 +298,7 @@ concomitantemente, para a Contribuição para o PIS/Pasep incidente sobre a folh
 
 **§ 1º** As sociedades cooperativas de que trata o caput ficam isentas da CSLL relativamente aos atos cooperativos praticados a partir de 1º de janeiro de 2005.
 
-**§ 2º** É vedado às cooperativas distribuir qualquer espécie de benefício às quotas- partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não, em favor de quaisquer associados ou terceiros, excetuados os juros até o máximo de 12% (doze por cento) ao ano, que incidirão sobre a parte integralizada.
+**§ 2º** É vedado às cooperativas distribuir qualquer espécie de benefício às quotas-partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não, em favor de quaisquer associados ou terceiros, excetuados os juros até o máximo de 12% (doze por cento) ao ano, que incidirão sobre a parte integralizada.
 
 **§ 3º** Em relação às cooperativas de crédito a remuneração a que se refere o § 2º é limitada ao valor da taxa do Sistema Especial de Liquidação e Custódia (Selic) para
 
@@ -322,7 +322,7 @@ III - de participação em sociedades não cooperativas, para atendimento dos pr
 
 art. 3º e art. 4º).
 
-**§ 1º** É vedado às cooperativas distribuir qualquer espécie de benefício às quotas- partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não,
+**§ 1º** É vedado às cooperativas distribuir qualquer espécie de benefício às quotas-partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não,
 
 em favor de associados ou terceiros, excetuados os juros até o máximo de doze por cento ao ano, que incidirão sobre a parte integralizada (Lei nº 5.764, de 1971, art. 24, § 3º). (...)
 

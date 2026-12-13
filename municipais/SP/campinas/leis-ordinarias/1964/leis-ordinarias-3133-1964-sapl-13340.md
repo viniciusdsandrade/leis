@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 23/64 PROCESSO 1914
 fonte: "https://sapl.campinas.sp.leg.br/norma/13340"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13340/13340_texto_integral.pdf"
 sha256_fonte: "188152925c7927cdc424a405f4fd00b9f0cd451b8b7a0fde31befe8d53bb083e"
-sha256_texto: "11cf63cb8d73e155afe24985b85f036569af43f9ed402ccc602798535c97953a"
+sha256_texto: "2e84776469442dbfd2cbc72073f4ce95286aecf9d2c929e320f881240243531a"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,11 +25,11 @@ DISPÕE SOBRE VERBA DE REPRESENTAÇÃO MENSAL AOS SUBPREFEITOS DOS DISTRITOS.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ A verba de representação mensal atribuída aos SubPrefeitos dos Distritos, a que se refere a Lei n° 2.125 de 1959, será igual, a partir de 1° de outubro de 1964, à importância correspondente ao salário mínimo em vigor no Município de Campinas.
+Artigo 1°- A verba de representação mensal atribuída aos SubPrefeitos dos Distritos, a que se refere a Lei n° 2.125 de 1959, será igual, a partir de 1° de outubro de 1964, à importância correspondente ao salário mínimo em vigor no Município de Campinas.
 
-Artigo 2°­ As despesas com a execução desta Lei correrão por conta de verba própria do Orça mento vigente, suplementada se necessário.
+Artigo 2°- As despesas com a execução desta Lei correrão por conta de verba própria do Orça mento vigente, suplementada se necessário.
 
-Artigo 3°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 23 de novembro de 1964.
 

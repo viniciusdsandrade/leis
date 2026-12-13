@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.086 de 5 de Maio de 1959 Concede pensao e de - termina outras providências.
 
-O Governador do Estado de Paralba: Paço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado autorizado a con- ceder uma pensão mensal de 0$ 3.000,00 (três mil cruzeiros) a Ha- riêta da Cunha Lima e Joana D'Arc Lina, filhas do ex-servidor pú - blico João da Cunha Lima.
+O Governador do Estado de Paralba: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de 0$ 3.000,00 (três mil cruzeiros) a Ha- riêta da Cunha Lima e Joana D'Arc Lina, filhas do ex-servidor pú - blico João da Cunha Lima.
 
 **Art. 20** - E aberto o crédito necessário de C$ ...... 27.000,00 (vinte e sete mil cruzeiros) para fazer face às despe - sas determinadas na presente lei, no corrente ano.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136843
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136843"
-sha256_texto: "2e930836de5e96a78208fe01f51af929b11f02d57130b8bfec31b65b65d48f72"
+sha256_texto: "cd398b9ee4cdcad2a5defb07c858b40928839675e6f2266a8fbbe8e36e07aca8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 30, de 15 de março de 2024
@@ -74,7 +74,7 @@ art. 966 da Lei no 10.406, de 10 de janeiro de 2002 (Código Civil), devidamente
 
 **§ 4º** Não poderá se beneficiar do tratamento jurídico diferenciado previsto nesta Lei Complementar, incluído o regime de que trata o art. 12 desta Lei Complementar, para nenhum efeito legal, a pessoa jurídica:
 
-IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos- calendário anteriores;
+IX - resultante ou remanescente de cisão ou qualquer outra forma de desmembramento de pessoa jurídica que tenha ocorrido em um dos 5 (cinco) anos-calendário anteriores;
 
 **Art. 3º-B.** Os dispositivos desta Lei Complementar, com exceção dos dispostos no
 

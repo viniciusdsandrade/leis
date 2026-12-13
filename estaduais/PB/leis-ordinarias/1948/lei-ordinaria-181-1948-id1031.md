@@ -21,8 +21,8 @@ LEI N° 181, DE 5 DE NOVEMBRO DE 1948 Autoriza o Poder Executivo a abrir credito
 
 Lei :ẠạẠạ
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir o credito de @ 120.000,00 ( Cento e vinte m11 cru- zeiros ), para a construção de um Grupo Escolar na vila de Prata, do municipio de Monteiro.
+**Art. 18** - Fica o Poder Executivo autorizado a abrir o credito de @ 120.000,00 ( Cento e vinte m11 cruzeiros ), para a construção de um Grupo Escolar na vila de Prata, do municipio de Monteiro.
 
-**Art. 20** - Revogam-se as disposições em con- trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. PRESIDENTE ark viere Frante L SECRETARI внівдепавалваня 28 SECRETÁRIO
+**Art. 20** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. PRESIDENTE ark viere Frante L SECRETARI внівдепавалваня 28 SECRETÁRIO
 
 PUBLICADA no Diário Oficial de de novembro corrente. BRCRETARIA DI ASCRUBIIIA LEDISLATIVA, de DO vembro de 1948-

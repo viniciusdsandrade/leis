@@ -21,15 +21,15 @@ LEI N.° 3.815 Dispõe sobre a criação da Fundação Estadual do Bem Estar do 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-CAPÍTULO I DA INSTITUIÇÃO Art. l2 - Fica o Poder Executivo autorizado a insti tuir, dentro de noventa (90) dias, a FUNDAÇÃO ESTADUAL DO BEM ES- TAN DO iENOR "Alice de Almeida" (TEBEMAA), órgão vinculado à SE- CRETARIA DO TRABALHO E SERVIÇOS SOCIAIS, que se regerá por esta
+CAPÍTULO I DA INSTITUIÇÃO Art. l2 - Fica o Poder Executivo autorizado a insti tuir, dentro de noventa (90) dias, a FUNDAÇÃO ESTADUAL DO BEM ES- TAN DO iENOR "Alice de Almeida" (TEBEMAA), órgão vinculado à SECRETARIA DO TRABALHO E SERVIÇOS SOCIAIS, que se regerá por esta
 
 Lei e por istatutos aprovados por Decreto do Governador do Estado.
 
-**Art. 2º** - A Fundação Estadual do Bem Estar do Lenor "Alice de Almeida" (TEBENA), dotada de autonomia administrativa e financeira, terá sede e foro na cidade de João Pessoa, com juris- dição em todo o território do Estado da Paraíba.
+**Art. 2º** - A Fundação Estadual do Bem Estar do Lenor "Alice de Almeida" (TEBENA), dotada de autonomia administrativa e financeira, terá sede e foro na cidade de João Pessoa, com jurisdição em todo o território do Estado da Paraíba.
 
 **§ 12** - A Fundação Estadual do Bem Estar do Vienor "Alice de Almeida" (FuBEMA) terá personalidade jurídica de direi to privado, a partir da inscrição, no Cartório do Registro Civil das Pessoas Jurídicas da Capital do Estado, de su ato constitutivo, com o qual serão apresentados os Estatutos e o decreto que o apro var.
 
-**§ 22** - O Estado representar-se-á, no ato da consti- tuição, pelo Secrétário do Trabalho e Serviços Sociais.
+**§ 22** - O Estado representar-se-á, no ato da constituição, pelo Secrétário do Trabalho e Serviços Sociais.
 
 05 12 S6
 
@@ -37,13 +37,13 @@ Lei e por istatutos aprovados por Decreto do Governador do Estado.
 
 **Art. 39** - O patrimônio da FEBEMA será constituído:
 
-a) pelo acervo do Departamento do Menor (DM), com- preendendo bens móveis e imóveis pertencentes ao Estado, para cuja doação fica desde logo autorizado o Poder Executivo;
+a) pelo acervo do Departamento do Menor (DM), compreendendo bens móveis e imóveis pertencentes ao Estado, para cuja doação fica desde logo autorizado o Poder Executivo;
 
 b) pelas dotações orçamentárias, auxílios e subven ções da União, do Estado e dos Municípios;
 
-c) pelas doações de autarquias, sociedades de eco- nomia mista e de pessoas físicas e jurídicas;
+c) pelas doações de autarquias, sociedades de economia mista e de pessoas físicas e jurídicas;
 
-d) pelas rendas eventuais, inclusive as resultan- tes de prestação de serviços;
+d) pelas rendas eventuais, inclusive as resultantes de prestação de serviços;
 
 e) pela arrecadação de fundos especiais que propor cionem recursos financeiros para o funcionamento da Fundação;
 
@@ -53,7 +53,7 @@ g) por outros bens por ela adquiridos;
 
 h) pelas rendas agroindustriais provenientes das atividades desenvolvidas na Escola Profissional "Presidente João Pessoa" (PINDOBAL) e nas demais instituições pertencentes PEBEMA.
 
-**§ 19** - A FEBEMA incentivará a participação de re- cursos privados na forma e no disposto na legislação federal.
+**§ 19** - A FEBEMA incentivará a participação de recursos privados na forma e no disposto na legislação federal.
 
 **§ 28** - Os bens, rendas e serviços da FEBUMA são 1 sentos de tributos estaduais.
 
@@ -77,21 +77,21 @@ VI - Opinar nos processos de corcessão de auxílios
 
 VII - Fiscalizar o cumprimento da política oficial de assistência ao menor;
 
-VIII - Mobilizar a opinião pública para a indispen- sável participação de toda comunidade na solução do problema do menor;
+VIII - Mobilizar a opinião pública para a indispensável participação de toda comunidade na solução do problema do menor;
 
 IX - Proporcionar assistência técnica às entida - des públicas ou privadas que a solicitarem;
 
 X - Celebrar convenios e contratos com entidades, que objetivem o bem estar do menor;
 
-XI - Atribuir prioridade a programas que visem à integração social do menor, divulgando os meios habeis para al- cança-la;
+XI - Atribuir prioridade a programas que visem à integração social do menor, divulgando os meios habeis para alcança-la;
 
 XII - Articular as atividades correlatas de entida des públicas e privadas;
 
-XIII - Adotar medidas capazes de prevenir ou corri- gir as causas da desassistência, abandono, desajuste e delinquên cia do menor;
+XIII - Adotar medidas capazes de prevenir ou corrigir as causas da desassistência, abandono, desajuste e delinquên cia do menor;
 
-XIV - Incentivar as iniciativas publicas ou priva- das de assistência ao menor; AV - Seguir a linha de atuação preconizada nos princípios da Carta das Nações Unidas, relativos à Declaração dos Direitos da Criança, bem como às normas técnicas gerais da Fundação Nacional do Bem Estar do Henor (FUNABEH).
+XIV - Incentivar as iniciativas publicas ou privadas de assistência ao menor; AV - Seguir a linha de atuação preconizada nos princípios da Carta das Nações Unidas, relativos à Declaração dos Direitos da Criança, bem como às normas técnicas gerais da Fundação Nacional do Bem Estar do Henor (FUNABEH).
 
-**Art. 69** - Passam à FaBiNA as atribuições do De- partamento do Menor, órgão da Secretaria do frabalho e Serviços Sociais, que fica extinto por esta lei, con o respectivo cargo de Diretor, Símbolo C-4.
+**Art. 69** - Passam à FaBiNA as atribuições do Departamento do Menor, órgão da Secretaria do frabalho e Serviços Sociais, que fica extinto por esta lei, con o respectivo cargo de Diretor, Símbolo C-4.
 
 #### CAPÍTULO II DOS ÓRGÃOS DA FEBEMAA
 
@@ -107,13 +107,13 @@ IV - Conselho Fiscal
 
 - 4 -
 
-Parágrafo Único - Os Estatutos poderão instituir na estrutura técnico-adninistrativa da FEBELAA outros órgãos ne- cessários ao desempenho de suas atividades.
+Parágrafo Único - Os Estatutos poderão instituir na estrutura técnico-adninistrativa da FEBELAA outros órgãos necessários ao desempenho de suas atividades.
 
 #### CAPÍTULO III DO CONSELHO ESTADUAL DA FEBEMAA
 
 **Art. 8º** - 0 Conselho Estadual da FEBEMA compor- -se-á dos seguintes membros titulares:
 
-I - Um (01) representante das Secretarias do Tra balho e Serviços Sociais, do Interior e Justiça, da Educação e Cultura e da Saúde, designados pelos respectivos titulares; um (01) representante do Ministério Público, designado pelo Procura dor Geral da Justiça; um (01) representante das Prefeituras Muni cipais de João Pessoa e de Campina Grande, designados pelos res- pectivos Prefeitos.
+I - Um (01) representante das Secretarias do Tra balho e Serviços Sociais, do Interior e Justiça, da Educação e Cultura e da Saúde, designados pelos respectivos titulares; um (01) representante do Ministério Público, designado pelo Procura dor Geral da Justiça; um (01) representante das Prefeituras Muni cipais de João Pessoa e de Campina Grande, designados pelos respectivos Prefeitos.
 
 II - Um (01) representante de cada uma das seguin tes entidades:
 
@@ -131,21 +131,21 @@ f) Organização das Voluntárias.
 
 III - Três pessoas de notório saber no campo da proteção ao menor e à família, escolhidas e dosignadas pelo Go - vernador do Estado.
 
-**§ 1º** - Cada titular terá um suplente que o subs- tituirá nos impedimentos eventuais e suceder-lhe-á no caso de va ga.
+**§ 1º** - Cada titular terá um suplente que o substituirá nos impedimentos eventuais e suceder-lhe-á no caso de va ga.
 
 **§ 2º** - O representante do Governador do Listado será o Presidente do Conselho Estadual e, nessa qualidade, Presi dente da FEBOMAA.
 
-**Art. 9º** - A função de membro do Conselho Estadu- al será considerada de interesse público relevante. Parágrafo Unico - Perderá o nandato o membro do Conselho istadual, titular ou suplente, convocado, que faltar a
+**Art. 9º** - A função de membro do Conselho Estadual será considerada de interesse público relevante. Parágrafo Unico - Perderá o nandato o membro do Conselho istadual, titular ou suplente, convocado, que faltar a
 
 - 5zął três de suas reuniões ordinárias consecutivas ou seis interpola - das.
 
-**Art. 10** - Perderá o direito de representação a en tidade que, no prazo de trinta dias, depois de convidada, não de- signar representante, ou que tiver, eu um ano, três representan - tes com mandatos extintos nos termos do parágrafo único do artigo anterior.
+**Art. 10** - Perderá o direito de representação a en tidade que, no prazo de trinta dias, depois de convidada, não designar representante, ou que tiver, eu um ano, três representan - tes com mandatos extintos nos termos do parágrafo único do artigo anterior.
 
 Art. 1l - No caso de extinção, desistência ou per da do direito de representante da entidade participante do Conse- 1to, caberá ao próprio Conselho escolher, em votação secreta por maioria absoluta de seus membros, outra instituição para subs tituí-la.
 
 **Art. 12** - Não poderá fazer parte do Conselho Esta dual quem for proprietário, sócio ou dirigente de entidade com fins lucrativos, cuja atividade se relacione, de qualquer modo, com os objetivos da Fundação.
 
-**Art. 13** - Aos membros do Conselho Estadual, por sessão a que comparecerem, num máximo de quatro por mês, será a- tribuída una gratificação fixada pelo Governador do ustado, acres cida do pagamento de diárias e de indenização de despesas de trans porte, para os que residirem fora da sede.
+**Art. 13** - Aos membros do Conselho Estadual, por sessão a que comparecerem, num máximo de quatro por mês, será atribuída una gratificação fixada pelo Governador do ustado, acres cida do pagamento de diárias e de indenização de despesas de trans porte, para os que residirem fora da sede.
 
 **Art. 14** - Compete ao Conselho Estaaual:
 
@@ -159,7 +159,7 @@ a) fixar a remuneração dos membros da Diretoria , designá-los e destituí-los
 
 b) aprovar os planos anuais de trabalho elabora - dos pela viretoria e zelar pela sua execução;
 
-c) determinar o quadro de pessoal da Fundação; criar e extinguir cargos; fixar salários e dispor sobre as condi- ções gerais de admissão e dispensa de seus empregados;
+c) determinar o quadro de pessoal da Fundação; criar e extinguir cargos; fixar salários e dispor sobre as condições gerais de admissão e dispensa de seus empregados;
 
 IV - Votar, anualmente, o orgamento, decidir sobre
 
@@ -169,13 +169,13 @@ V - Autorizar a Diretoria a:
 
 a) praticar atos relativos a bens patrimoniais da Tundação, que não sejam gravades, alienação ou permuta;
 
-b) firmar acordos ou convênios com governos, agên- cias de organismos internacionais e entidades públicas ou priva - das, nacionais ou estrangeiras;
+b) firmar acordos ou convênios com governos, agências de organismos internacionais e entidades públicas ou priva - das, nacionais ou estrangeiras;
 
 Vi - Exercer, em geral, os poderes não atribuídos a outros órgãos por esta lei ou pelos Estatutos da Fundação.
 
 #### CAPÍTULO IV DA PRESIDÊNCIA
 
-**Art. 15** - • Presidência da Fundação Estadual do Bem Estar do Henor "Alice de Almeida" (FEBEMA) compor-se-a do Presidente e do Vice-Presidente nomeados pelo Governador do Esta- do •
+**Art. 15** - • Presidência da Fundação Estadual do Bem Estar do Henor "Alice de Almeida" (FEBEMA) compor-se-a do Presidente e do Vice-Presidente nomeados pelo Governador do Estado •
 
 **Art. 16** - O mandato do Presidente e do Vice-Presi dente é de três anos, permitida a recondução.
 
@@ -183,9 +183,9 @@ Vi - Exercer, em geral, os poderes não atribuídos a outros órgãos por esta l
 
 a) superintender as atividades técnicas e adminis trativas da Fundação;
 
-b) convocar as reuniõos ordinárias e extraordiná- rias do Conselho Estadual e da Diretoria e presidí-las, com direi to ao voto de qualidade.
+b) convocar as reuniõos ordinárias e extraordinárias do Conselho Estadual e da Diretoria e presidí-las, com direi to ao voto de qualidade.
 
-c) admitir, louvar, punir e dispensar os emprega- dos da Fundação;
+c) admitir, louvar, punir e dispensar os empregados da Fundação;
 
 d) representar a Fundação en juízo e fora dele, ativa e passivamente.
 
@@ -205,7 +205,7 @@ d) representar a Fundação en juízo e fora dele, ativa e passivamente.
 
 **§ 1°** - Os membros dos Conselhos Estadual e Fis - cal não poderão fazer parte da Diretoria.
 
-**§ 2º** - A Diretoria será constituída por um Dire- tor Administrativo e un Diretor Técnico.
+**§ 2º** - A Diretoria será constituída por um Diretor Administrativo e un Diretor Técnico.
 
 **Art. 23** - Compete à Diretoria:
 
@@ -229,7 +229,7 @@ III - Um contador designado pelo Conselho Estadual.
 
 Parágrafo Único - A indicação dos membros do Con selho, será acompanhada da designação dos respectivos suplentes.
 
-**Art. 25** - Compete ao Conselho Fiscal emitir pare cer sobre as contas anualmente apresentadas pela FEBEMAA, apro- var o balanço anual, além de outras atribuições que lhe se jam conferidas pelo Estatuto.
+**Art. 25** - Compete ao Conselho Fiscal emitir pare cer sobre as contas anualmente apresentadas pela FEBEMAA, aprovar o balanço anual, além de outras atribuições que lhe se jam conferidas pelo Estatuto.
 
 #### CAPÍTULO VII DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
@@ -237,9 +237,9 @@ Parágrafo Único - A indicação dos membros do Con selho, será acompanhada da
 
 **Art. 27** - A FEBEMA manterá cadastro das institu 1ções particulares existentes no Estado, que visem ao bem estar do menor.
 
-**Art. 28** - As entidades que receberem do Estado dotações compuisórias, subvenções e auxílios de qualquer nature- za para a prestação de assistência à família, à infância ou à ju ventude, serão organizadas de acordo com a orientação do Conse- lho Estadual ao qual submeterão, anualmente, seus planos de tra- balho e um relatório circunstanciado dos serviços realizados no exercício anterior. 9 1º - O inadimplemento desta obrigação importa- rá na perda da subvenção ou do auxílio.
+**Art. 28** - As entidades que receberem do Estado dotações compuisórias, subvenções e auxílios de qualquer natureza para a prestação de assistência à família, à infância ou à ju ventude, serão organizadas de acordo com a orientação do Conselho Estadual ao qual submeterão, anualmente, seus planos de trabalho e um relatório circunstanciado dos serviços realizados no exercício anterior. 9 1º - O inadimplemento desta obrigação importará na perda da subvenção ou do auxílio.
 
-**§ 2º** - à Fundação fiscalizará o emprego das sub- venções ou auxílios a que se rufere este artigo, sem prejuízo de outros controles previstos na lei.
+**§ 2º** - à Fundação fiscalizará o emprego das subvenções ou auxílios a que se rufere este artigo, sem prejuízo de outros controles previstos na lei.
 
 **Art. 29** - Na primeira reunião, após a instalação do Conselho, far-se-á, por sorteio, a fixação em um, dois e três anos, dos andatos dos Conselheiros aos quais se referem os inci sos I, II e III, do artigo 89 desta lei, de forma a assegurar, a
 
@@ -249,7 +249,7 @@ Parágrafo Único - A indicação dos membros do Con selho, será acompanhada da
 
 Art. 3l - Os servidores públicos que estiverem pres tando serviço à Fundação, fica sujeitos às suas normas gerais de trabalho e a ela subordinados, disciplinar e administrativamente.
 
-**Art. 32** - As dotações e créditos destinados à Funda ção, consignados de forma global no orçamento, e classificados em transferências correntes ou de capital, serão considerados regis- trados pelo Tribunal de Contas e automaticamente distribuídos à Secretaria das Finanças, que os depositará no Banco do Estado da Paraíoa S/A à disposição da Fundação. Parágrafo Unico - Fica criado o Fundo de Assistên - cia e Bem Estar do nenor da Paraíba, na forma do artigo 3º, letra "e", integrado de recursos, taxas e dotações estabelecidos em lei e consignados no orçamento do estado.
+**Art. 32** - As dotações e créditos destinados à Funda ção, consignados de forma global no orçamento, e classificados em transferências correntes ou de capital, serão considerados registrados pelo Tribunal de Contas e automaticamente distribuídos à Secretaria das Finanças, que os depositará no Banco do Estado da Paraíoa S/A à disposição da Fundação. Parágrafo Unico - Fica criado o Fundo de Assistên - cia e Bem Estar do nenor da Paraíba, na forma do artigo 3º, letra "e", integrado de recursos, taxas e dotações estabelecidos em lei e consignados no orçamento do estado.
 
 **Art. 33** - Fica o Poder Executivo autorizado a abrir um crédito especial de Cr# 100.000,00 (cem mil cruzeiros) destina dos à instalação o implantação da FIBOMA, com vigência em três exercícios.
 
@@ -265,4 +265,4 @@ Parágrafo Único - Dependerá de prévia e expressa au torização legislativa 
 
 - 10 -
 
-**Art. 38** - A presente lei entrará em vigor na da- ta de sua publicação. Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 25 de novembro de 1975; 872 da Proclamação da Hepública.
+**Art. 38** - A presente lei entrará em vigor na data de sua publicação. Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 25 de novembro de 1975; 872 da Proclamação da Hepública.

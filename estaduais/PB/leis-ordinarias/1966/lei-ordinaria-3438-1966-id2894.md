@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA i Faço saber que o Poder Legislativo decreta 
 
 **Art. 38** - É criado no Distrito de Sobrado, um Cartório do Registro Civil de Peggoas Naturais, de acôrdo con a Lei de Organização Judiciá - ria do Estado, atualmente em vigor.
 
-**Art. 49** - Esta Lei entrará en vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 7 de outubro de 1966; 78º da Proclanação da República
+**Art. 49** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 7 de outubro de 1966; 78º da Proclanação da República
 
 BLICADO NO D. OFICIAL DESTA DATA EmiL / 10 / 1966 Le. Soares

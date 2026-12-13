@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **§ 1º** O servidor terá a liberdade de escolher o Plano de Saúde existente no mercado que melhor se ajuste à sua necessidade e de seus dependentes.
 
-**§ 2º** Os militares do Estado, ativos e inativos, serão ressarcidos, no mesmo valor dos demais servi- dores, em virtude da sua contribuição direta para a assistência de saúde através da Associação Tiradentes da Polícia Militarạồ
+**§ 2º** Os militares do Estado, ativos e inativos, serão ressarcidos, no mesmo valor dos demais servidores, em virtude da sua contribuição direta para a assistência de saúde através da Associação Tiradentes da Polícia Militarạồ
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de fevereiro de 2002, 114° da República. JOSÉ DE ABREU BIANCO Governador
 

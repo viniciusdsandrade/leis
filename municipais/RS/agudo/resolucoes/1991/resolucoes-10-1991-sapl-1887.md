@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.agudo.rs.leg.br/norma/1887"
 fonte_texto: "https://sapl.agudo.rs.leg.br/ta/5421/text"
 sha256_fonte: "66d25c3c443048bdbf13f0b198e903d511afa79352d4aedccb1db21394991064"
-sha256_texto: "2ecc2d8b7b0517b9b8d634539f7544c455f25ab94550212e81d9ac7260137cdd"
+sha256_texto: "320f02ef97210bff21f75ca83af7239b789e5266fcb2054205cf1ed2d35a01f0"
 capturado_em_fonte: "2026-10-27T21:37:39.045021-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -31,7 +31,7 @@ RESOLUÇÃO
 
 Art. 1º.
 
-Ficam os Vereadores ALDO BERGER e HASSO BRÄUNIG autorizados a participar do IV Seminário Estadual de Vereadores, Assessores Legislativos e Servidores de Câmaras Municipais do R.S., a realizar- se em Santa Cruz do Sul - R.S., nos dias 12, 13 e 14 de setembro de 1991.
+Ficam os Vereadores ALDO BERGER e HASSO BRÄUNIG autorizados a participar do IV Seminário Estadual de Vereadores, Assessores Legislativos e Servidores de Câmaras Municipais do R.S., a realizar-se em Santa Cruz do Sul - R.S., nos dias 12, 13 e 14 de setembro de 1991.
 
 
 Art. 2º.

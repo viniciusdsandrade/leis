@@ -21,10 +21,10 @@ LEI N° 288, DE 23 DE DEZEMBRO DE 1948 Remunera a funçao de Deposita rio pubiic
 
 O Presidente da Assembléia faz saber que o PO der Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Os Depositários Públicos das Comar- cas de João Pessoa e Campina Grande terão vencimentos de .... 500,00 (quinhentos cruzeiros) mensais.
+**Art. 10** - Os Depositários Públicos das Comarcas de João Pessoa e Campina Grande terão vencimentos de .... 500,00 (quinhentos cruzeiros) mensais.
 
 **Art. 20** - Fica o Poder Executivo autorizado a abrir o crédito necessário para atender, no corrente exercicio, à despesa resultante da presente lei.
 
 **Art. 30** - Revogam-se as disposições em contra rio. Paço da Assembléia Legislativa do Estado da Paraiba, em 23 de Dezembro de 1948. tris distanty Joel Grilhane Festi blovissezare a bavanzanti MLL•
 
-Pablloada no DIÁHIO OFICIAL de 25 de dezen- bro correntes SUCRETARIA DA ASSEMBLÉIA, ZI¿DoZembro-19418 1ª Secretário
+Pablloada no DIÁHIO OFICIAL de 25 de dezenbro correntes SUCRETARIA DA ASSEMBLÉIA, ZI¿DoZembro-19418 1ª Secretário

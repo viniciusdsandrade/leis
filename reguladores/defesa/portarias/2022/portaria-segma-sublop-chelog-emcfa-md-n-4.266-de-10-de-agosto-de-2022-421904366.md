@@ -19,7 +19,7 @@ PORTARIA SEGMA/SUBLOP/CHELOG/EMCFA-MD Nº 4.266, DE 10 DE AGOSTO DE 2022
 
 O SUBCHEFE DE LOGÍSTICA OPERACIONAL DA CHEFIA DE LOGÍSTICA E MOBILIZAÇÃO DO ESTADO-MAIOR CONJUNTO DAS FORÇAS ARMADAS DO MINISTÉRIO DA DEFESA no uso da competência que lhe foi delegada pelo inciso I do art. 1º da Portaria nº 1.579/SEGMA/SUBILOG/CHELOG/EMCFA-MD, de 5 de abril de 2021, e o que consta no Processo NUP 60310.000294/2022-11, resolve:
 
-**Art. 1º** Conceder inscrição, junto ao Ministério da Defesa (MD), à empresa BRUNE ENGENHARIA AGRIMENSURA LTDA., com sede social na Rua Sete de Setembro, 371 - Centro, Tapejara/PR, CEP 87.430-000, inscrita no CNPJ sob o nº 32.752.265/0001-32, como entidade privada executante de aerolevantamento, Categoria A.
+**Art. 1º** Conceder inscrição, junto ao Ministério da Defesa (MD), à empresa BRUNE ENGENHARIA AGRIMENSURA LTDA., com sede social na Rua Sete de Setembro, 371 - Centro, Tapejara/PR, CEP 87.430-000, inscrita no CNPJ sob o nº 32.752.265/0001-32, como entidade privada executante de aerolevantamento, Categoria “A”.
 
 **Art. 2º** Considerar a inscrição válida a partir da data de sua publicação em Diário Oficial da União, até a data de 12 de agosto de 2025.
 

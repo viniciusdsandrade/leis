@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º s .738 ' de 20 de maio de 1993
 
-Reconhece de Utilidade Pública a As- sociação de Desenvolvimento Comunitá- rio de Rua Nova - ADECON -, e dá ou- tras providências.
+Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário de Rua Nova - ADECON -, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 

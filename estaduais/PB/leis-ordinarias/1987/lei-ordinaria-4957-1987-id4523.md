@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N.° 4.957 , de 02 de de 19 87 setembro Altera o artigo 39 da Lei nº 3.944 de 30 de novembro de 1977 e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo 19 - O artigo 39 da Lei Estadual n° 3.944 de 30 de novembro de 1977, que criou o Distrito Administrativo e Judiciário de Olho D'água do Serrão, do município de Mamanguape, passa a ter a seguin- te radação: "Artigo 39 - Fica o Poder Executivo, autorizado a criar no Distrito ora instituído, um Cartório de Registro Civil e Nascimentos e Obitos, e bem assim, uma Sub-Delegacia de polícia, na forma da Lei." Artigo 28 - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo 19 - O artigo 39 da Lei Estadual n° 3.944 de 30 de novembro de 1977, que criou o Distrito Administrativo e Judiciário de Olho D'água do Serrão, do município de Mamanguape, passa a ter a seguinte radação: "Artigo 39 - Fica o Poder Executivo, autorizado a criar no Distrito ora instituído, um Cartório de Registro Civil e Nascimentos e Obitos, e bem assim, uma Sub-Delegacia de polícia, na forma da Lei." Artigo 28 - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 de setembro de 1987; 998 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretario do Interior e Justiça
 

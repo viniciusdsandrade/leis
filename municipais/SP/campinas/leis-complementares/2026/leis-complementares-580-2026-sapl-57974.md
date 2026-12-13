@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57974"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57974/lei_complementar_no_580_-_2026.pdf"
 sha256_fonte: "1e91d75ac806da8a2733de3bee004fa559c7745a5b3cc52b7e41868cebf25b81"
-sha256_texto: "5a4d2abfdb9cf4abbf40411974bc6852d2a76cffcbfbf186cf543506f0a1f3e7"
+sha256_texto: "ff3a503353eb397d71e6766690c6696b7b307008bc0038f7272169b3a17aaa02"
 baixado_em: "2026-10-21"
 ---
 
@@ -227,7 +227,7 @@ IV - CRP vigente - Certificado de Regularidade Previdenciária, do Ministério d
 
 **Art. 18.** Os servidores ocupantes do cargo de procurador do Camprev, mediante opção expressa por dedicação exclusiva à autarquia, ressalvada a possibilidade de patrocínio de causa em nome próprio ou de parentes consanguíneos e afins até o quarto grau, ainda que no exercício de cargo em comissão, farão jus à Gratificação de Incentivo à Produtividade do Procurador - GIPP, no valor correspondente a 1.475 (mil quatrocentas e setenta e cinco) Unidades Fiscais de Campinas - UFICs, inclusive junto ao 13º salário.
 
-**§ 1º** A gratificação de que trata este artigo não será devida em quaisquer afastamentos acima de quinze dias, ainda que remunerados, salvo férias, licença- prêmio, licença para tratamento de saúde e licença-maternidade.
+**§ 1º** A gratificação de que trata este artigo não será devida em quaisquer afastamentos acima de quinze dias, ainda que remunerados, salvo férias, licença-prêmio, licença para tratamento de saúde e licença-maternidade.
 
 **§ 2º** O valor da gratificação prevista no caput deste artigo não se incorpora, para nenhum efeito, à remuneração do cargo do servidor.
 

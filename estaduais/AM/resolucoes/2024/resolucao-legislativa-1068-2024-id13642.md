@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 RESOLUÇÃO LEGISLATIVA Nº 1.068, DE 13 DE DEZEMBRO DE 2024.
 
-ALTERA a Resolução Legislativa nº 654, de 19 de dezembro de 2017, que “INSTITUI o Programa do Jovem Aprendiz da Assembleia Legislativa do Estado do Amazonas - PROJALE, voltado à formação técnico- profissional de jovens, mediante atividades teóricas e práticas desenvolvidas no ambiente de trabalho”.
+ALTERA a Resolução Legislativa nº 654, de 19 de dezembro de 2017, que “INSTITUI o Programa do Jovem Aprendiz da Assembleia Legislativa do Estado do Amazonas - PROJALE, voltado à formação técnico-profissional de jovens, mediante atividades teóricas e práticas desenvolvidas no ambiente de trabalho”.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do artigo 17, I, a, da Resolução Legislativa nº 469, de 19 de março de 2010, Regimento Interno, faz saber aos que o presente virem que promulga a seguinte
 

@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.622 , de 31 de de 1984 agosto • Poder Autoriza Executivo a contrair empréstimo para re- financiamento da dívida em moeda estran- geira, e determina outras providências.
+LEI N.° 4.622 , de 31 de de 1984 agosto • Poder Autoriza Executivo a contrair empréstimo para refinanciamento da dívida em moeda estrangeira, e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a contra tar operações de crédito, em moeda estrangeira, até o limite de US$.... 18.000.000 (dezoito milhões de dólares), que se destinarão ao refinan - ciamento de dívidas contraídas pelo Estado da Paraíba perante o Banco do Brasil/Grand Cayman, The Bank of Nova Scotia e Banco do Nordeste do Brasil - BNB, vencidas e vincendas no presente exercício de 1984, e ven cíveis em 1985.
 
-**Art. 2º** - Para viabilizar a celebração dos instrumen tos relativos às operações de crédito de que trata o Artigo 19, desta Lei, o Poder Executivo fica, ainda, autorizado, a promover a obtenção do aval do Tesouro Nacional e a oferecer, em garantia ou contra-garan - tia, até o limite dos compromissos a serem assumidos, cotas partes do Fun do de Participação dos Estados - FPE, do Imposto Sobre Circulação de Mercadorias - ICM, bem como de outras receitas e fiança ou aval do Ban- co do Estado da Paraíba S/A - PARAIBAN, obrigando-se, anualmente, a con- signar em seu orçamento, durante a vigência dos contratos, os recursos necessários à amortização do principal e encargos.
+**Art. 2º** - Para viabilizar a celebração dos instrumen tos relativos às operações de crédito de que trata o Artigo 19, desta Lei, o Poder Executivo fica, ainda, autorizado, a promover a obtenção do aval do Tesouro Nacional e a oferecer, em garantia ou contra-garan - tia, até o limite dos compromissos a serem assumidos, cotas partes do Fun do de Participação dos Estados - FPE, do Imposto Sobre Circulação de Mercadorias - ICM, bem como de outras receitas e fiança ou aval do Banco do Estado da Paraíba S/A - PARAIBAN, obrigando-se, anualmente, a consignar em seu orçamento, durante a vigência dos contratos, os recursos necessários à amortização do principal e encargos.
 
-**Art. 38** - Os prazos e formas de amortização e de ca- rência, taxas de juros, despesas de comissão e outros encargos relati - vos aos empréstimos previstos nesta Lei, deverão atender aos limites es tatuidos pelo Banco Central do Brasil.
+**Art. 38** - Os prazos e formas de amortização e de carência, taxas de juros, despesas de comissão e outros encargos relati - vos aos empréstimos previstos nesta Lei, deverão atender aos limites es tatuidos pelo Banco Central do Brasil.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 01/ 09 / 1984 Inteide
 

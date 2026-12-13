@@ -220,13 +220,13 @@ Agulha Transseptal NRG
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0941614263
 
-Solução de Acesso VersaCross Connect para FARADRIVE
+Solução de Acesso VersaCross Connect™ para FARADRIVE™
 
 25351.442288/2024-12 / 10341351052
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0941433269
 
-Bainha Transseptal Torflex
+Bainha Transseptal Torflex™
 
 25351.405543/2024-46 / 10341351043
 
@@ -1220,7 +1220,7 @@ CÂNULA ARTERIAL REFORÇADA STOCKERT
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0954198263
 
-Cama Hospitalar Centuris Pro
+Cama Hospitalar Centuris™ Pro
 
 25351.311338/2019-53 / 80102512279
 

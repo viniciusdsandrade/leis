@@ -64,13 +64,13 @@ Implantize DPS
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-AspirexS 10F
+Aspirex™S 10F
 
 25351.413715/2024-55 / 80689090258
 
 80088 - MATERIAL - Registro de Conjunto de Materiais de Uso Médico / 1317281241
 
-AspirexS
+Aspirex™S
 
 25351.413627/2024-53 / 80689090257
 
@@ -152,7 +152,7 @@ Single Use Optical Fiber - Quanta System
 
 EH BRASIL INDUSTRIA E COMERCIO LTDA. / 84.683.556/0001-10
 
-creos xenoprotect Membrana de Colágeno de Barreira Dentária
+creos™ xenoprotect Membrana de Colágeno de Barreira Dentária
 
 25351.069161/2025-25 / 10064010292
 
@@ -194,7 +194,7 @@ Stent Biliar
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 1433708248
 
-Pinça de Coagulação de Uso Único Ensure
+Pinça de Coagulação de Uso Único Ensure™
 
 25351.240714/2025-66 / 81245760018
 
@@ -404,7 +404,7 @@ Kit de Cateter Venoso Central Lúmen Único Descartável Safecath®
 
 80088 - MATERIAL - Registro de Conjunto de Materiais de Uso Médico / 1555019242
 
-Cateter-Guia de Extensão Expressman
+Cateter-Guia de Extensão Expressman™
 
 25351.452689/2024-81 / 80102513660
 

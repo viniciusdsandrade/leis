@@ -23,17 +23,17 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Os incisos I e II e o parágrafo único do
 
-art. 90 da Lei n9 5.122/89, passam a vigorar com a seguinte reda- çao:
+art. 90 da Lei n9 5.122/89, passam a vigorar com a seguinte redaçao:
 
 "A:;r-t. 90 - • • . . . . . . . . . . • . . • . . . . . . . . . · · •••••..... · · · · .................. .................. .................. .............
 
-I - 10% (dez por cento) do valor do imposto, se re- colhido dentro de 30 (trinta) dias, contados do término do prazo pr~ visto para o seu recolhimento;
+I - 10% (dez por cento) do valor do imposto, se recolhido dentro de 30 (trinta) dias, contados do término do prazo pr~ visto para o seu recolhimento;
 
-II - 20% (vinte por cento) do valor do imposto,se re- colhido depois de 30 (trinta) e até 60 (sessenta) dia~contados do término do prazo previsto para o seu recolhimento".
+II - 20% (vinte por cento) do valor do imposto,se recolhido depois de 30 (trinta) e até 60 (sessenta) dia~contados do término do prazo previsto para o seu recolhimento".
 
 **Art. 29** - Fica acrescentado ao art. 90 o inciso III, com a seguinte redação:
 
-"III - 30% (trinta por cento) do valor do imposto, se recolhido depois de 60 (sessenta) e até 90 (noventa) dias, conta- dos do término do prazo previsto para o seu recolhimento".
+"III - 30% (trinta por cento) do valor do imposto, se recolhido depois de 60 (sessenta) e até 90 (noventa) dias, contados do término do prazo previsto para o seu recolhimento".
 
 CAE/nvs
 

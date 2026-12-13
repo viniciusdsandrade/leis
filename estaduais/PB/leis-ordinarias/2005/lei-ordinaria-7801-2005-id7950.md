@@ -89,7 +89,7 @@ b) 01 (uma) representante do movimento de mulheres;
 
 c) 01 (um) representante do segmento étnico-racial;
 
-d) 01 (um) representante do segmento artístico- cultural·,
+d) 01 (um) representante do segmento artístico-cultural·,
 
 e) 01 (um) representante do segmento dos desportistas;
 

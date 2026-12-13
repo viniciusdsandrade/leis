@@ -17,17 +17,17 @@ GOVÊ RNO DA PARAIBA
 
 LEI N.º 5.616' de 30 de junho de 19 9l!
 
-Denom ina de "Escr itor José Lins do Re- go" a ponte sobre o rio Paraíb a, na a\_! tura da cidade de Pilar e dá outras provid ências .
+Denom ina de "Escr itor José Lins do Rego" a ponte sobre o rio Paraíb a, na a\_! tura da cidade de Pilar e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 Art. lQ - Fica denom inada ponte "Escr itor JOSt LINS DO REGO", a estrut ura de concr eto que liga as duas marge ns do rio Paraíb a, na altura da cidade de Pilar - Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaç ão.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
 
 Art. 3Q - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 30 de junho de 1992; 104Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1992; 104Q da Procla mação da Repúb lica.
 
 .··~2' Cl (/RONA LDO C NH"";: -?.k GOVERNADOR
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002460
 
-Esclarece a respeito de cobranca de ta- rifas em consultas realizadas via ter- minal eletronico.
+Esclarece a respeito de cobranca de tarifas em consultas realizadas via terminal eletronico.
 
 Tendo em vista o disposto no item I, alinea "g", da Resolucao n. 1.568, de 16.01.89, esclarecemos, relativamente a co- branca de tarifas nas consultas realizadas via terminal eletronico, que:
 

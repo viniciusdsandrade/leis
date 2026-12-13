@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8061"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8061/8061_texto_integral.pdf"
 sha256_fonte: "7fb9027b1ec90431924134b68bbeac17ecc9f65ded3b5d019f863e9a75e61849"
-sha256_texto: "1ed005f6d6192da27b29e282183c8237a91e94fdbcc93384b05632afc95d58ed"
+sha256_texto: "774ce1f8346394b869e0be6ed1f0e08040ccb37e8e6002c5f5dbb88e07e3c708"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.246 DE 27 DE ABRIL DE 2005 DENOMINA PRAÇA ARLINDO MARÇAL, UMA PRA�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Ficam denominadas PRAÇA ARLINDO MARÇAL, os remanescentes de 187,91m² da praça sem designação da Fundação da Casa Popular e de 252,00m² da praça sem designação do Arruamento e Loteamento Vila Ângela Marta, contornada pelas: Rua Porfhirio Cardoso Novaes, Rua Amazonas e via pavimentada existente entre as Ruas Piauí e João Guimarães Baía.
+**Art. 1º** - Ficam denominadas PRAÇA ARLINDO MARÇAL, os remanescentes de 187,91m² da praça sem designação da Fundação da Casa Popular e de 252,00m² da praça sem designação do Arruamento e Loteamento Vila Ângela Marta, contornada pelas: Rua Porfhirio Cardoso Novaes, Rua Amazonas e via pavimentada existente entre as Ruas Piauí e João Guimarães Baía.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 27 de abril de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 02/10/11674
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 27 de abril de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 02/10/11674

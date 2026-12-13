@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140360
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140360/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140360"
-sha256_texto: "39b63b68c20e693ad217e1f8a8231198c9dbfae306a7a438f3c83841a38fef18"
+sha256_texto: "4cc9ac554b08e871d7743de1b99b17b17721385c517e2d97e38d3676aca285d5"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98278, de 30 de agosto de 2024
@@ -70,7 +70,7 @@ Classificação da mercadoria:
 
 interpretação do conteúdo da posição, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, que trazem os seguintes esclarecimentos da posição 84.17: Com exclusão dos fornos de aquecimento elétrico, esta posição abrange todos os fornos industriais ou de laboratório, constituídos por câmaras fechadas nas quais se obtêm temperaturas relativamente elevadas, concentrando-se o calor proveniente de uma fornalha, interior ou exterior, com a finalidade de submeter a tratamento térmico (cozimento, fusão, calcinação, decomposição, etc.) diversos produtos dispostos, quer na soleira do forno, quer em cadinhos, retortas, tabuleiros, etc. ou, mais raramente, misturados ao combustível. Classificam-se igualmente aqui os fornos aquecidos a vapor. Em alguns tipos de forno (fornos de túnel), os objetos e materiais a tratar deslocam- se ao longo do forno de uma maneira contínua, por exemplo, por meio de um transportador de correia. Entre os aparelhos que se incluem na presente posição, podem citar-se: [...] 13) As instalações e aparelhos especialmente concebidos para incineração de detritos, etc. [...] [sublinhou-se]
 
-12. Portanto, por aplicação da RGI 1, juntamente com a análise das informações instrutivas do processo, conclui-se que a função precípua do equipamento como um todo encontra- se contemplada pelo texto da posição 84.17.
+12. Portanto, por aplicação da RGI 1, juntamente com a análise das informações instrutivas do processo, conclui-se que a função precípua do equipamento como um todo encontra-se contemplada pelo texto da posição 84.17.
 
 13. Por sua vez, a RGI 6 determina que: A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, bem como, mutatis mutandis, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Na acepção da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 

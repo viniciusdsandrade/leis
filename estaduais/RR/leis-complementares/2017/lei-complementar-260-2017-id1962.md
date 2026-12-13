@@ -203,7 +203,7 @@ b) Curso de Aperfeiçoamento de Sargentos: 1. Funções de: 2° Sargento, 1° Sa
 
 **§2°** O Oficial Superior nomeado fará jus ao previsto no art. 35 da Lei Complementar n° 224, de 28 de janeiro de 2014, conforme regulamentação do Comandante-Geral de Cada Instituição.
 
-**§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar- se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
+**§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar-se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
 
 **Art. 8°** Adita-se § 2° ao art. 40 da Lei Complementar n° 194, de 13 de fevereiro de 2012, com a seguinte redação:
 
@@ -673,7 +673,7 @@ III - No mínimo, 20 (vinte) anos de efetivo serviço na Polícia Militar do Est
 
 **Art. 35.** Inclui o artigo 115-B da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
-**Art. 115-B** A transferência para a reserva remunerada ex officio verificar- se-á sempre que o militar:
+**Art. 115-B** A transferência para a reserva remunerada ex officio verificar-se-á sempre que o militar:
 
 I - atingir 60 (sessenta) anos de idade para os oficiais e 58 (cinquenta e oito) para as praças;
 
@@ -1197,7 +1197,7 @@ b) Curso de Aperfeiçoamento de Sargentos: 1. Funções de: 2° Sargento, 1° Sa
 
 **§2°** O Oficial Superior nomeado fará jus ao previsto no art. 35 da Lei Complementar n° 224, de 28 de janeiro de 2014, conforme regulamentação do Comandante-Geral de Cada Instituição.
 
-**§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar- se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
+**§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar-se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
 
 **Art. 8°** Adita-se § 2° ao art. 40 da Lei Complementar n° 194, de 13 de fevereiro de 2012, com a seguinte redação:
 
@@ -1503,7 +1503,7 @@ I - será convertida em pecúnia na passagem para a inatividade, a titulo de ind
 
 **§5°** a 7° [...]
 
-**§8°** Depois de completado o primeiro quinquênio, os períodos de licença especial não gozados pelo militar estadual que for licenciado a pedido ou ex- officio, demitido, exonerado, excluído ou falecido, serão convertidos em valor equivalente a 01 (uma) remuneração do militar estadual para cada mês a que possuir direito, vigente na data do pagamento, para cada mês que possuir direito (NR)
+**§8°** Depois de completado o primeiro quinquênio, os períodos de licença especial não gozados pelo militar estadual que for licenciado a pedido ou ex-officio, demitido, exonerado, excluído ou falecido, serão convertidos em valor equivalente a 01 (uma) remuneração do militar estadual para cada mês a que possuir direito, vigente na data do pagamento, para cada mês que possuir direito (NR)
 
 **Art. 24.** O artigo 79 da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
@@ -1673,7 +1673,7 @@ III - No mínimo, 20 (vinte) anos de efetivo serviço na Polícia Militar do Est
 
 **Art. 35.** Inclui o artigo 115-B da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
-**Art. 115-B** A transferência para a reserva remunerada ex-officio verificar- se-á sempre que o militar:
+**Art. 115-B** A transferência para a reserva remunerada ex-officio verificar-se-á sempre que o militar:
 
 I - atingir 60 (sessenta) anos de idade para os oficiais e 58 (cinquenta e oito) para as praças;
 
@@ -2183,7 +2183,7 @@ b) Curso de Aperfeiçoamento de Sargentos: 1. Funções de: 2° Sargento, 1° Sa
 
 **§2°** O Oficial Superior nomeado fará jus ao previsto no art. 35 da Lei Complementar n° 224, de 28 de janeiro de 2014, conforme regulamentação do Comandante-Geral de Cada Instituição.
 
-**§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar- se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
+**§3°** No caso do Oficial Superior nomeado ter a necessidade de fixar moradia para atuar no âmbito do Congresso Nacional em Brasília - DF, fica limitado ao saque máximo de 15(quinze) diárias mensais em seu favor, sendo vedado o pagamento de ajuda de custo a este caso específico, cuja restrições aplicar-se-ão ao artigo 19 e 23 da Lei Complementar n° 224, de 28 de janeiro de 2014.
 
 **Art. 8°** Adita-se § 2º ao art. 40 da Lei Complementar n° 194, de 13 de fevereiro de 2012, com a seguinte redação:
 
@@ -2493,7 +2493,7 @@ I - será convertida em pecúnia na passagem para a inatividade, a titulo de ind
 
 **§5°** a 7° [...]
 
-**§8°** Depois de completado o primeiro quinquênio, os períodos de licença especial não gozados pelo militar estadual que for licenciado a pedido ou ex- officio, demitido, exonerado, excluído ou falecido, serão convertidos em valor equivalente a 01 (uma) remuneração do militar estadual para cada mês a que possuir direito, vigente na data do pagamento, para cada mês que possuir direito (NR)
+**§8°** Depois de completado o primeiro quinquênio, os períodos de licença especial não gozados pelo militar estadual que for licenciado a pedido ou ex-officio, demitido, exonerado, excluído ou falecido, serão convertidos em valor equivalente a 01 (uma) remuneração do militar estadual para cada mês a que possuir direito, vigente na data do pagamento, para cada mês que possuir direito (NR)
 
 Praça do Centro Cívico s/n° - CEP: 69.301-380 - Boa Vista-RR - Brasil
 
@@ -2663,7 +2663,7 @@ III - No mínimo, 20 (vinte) anos de efetivo serviço na Polícia Militar do Est
 
 **Art. 35.** Inclui o artigo 115-B da Lei Complementar n° 194, de 13 de fevereiro de 2012, que passa a vigorar com a seguinte redação:
 
-**Art. 115-B** A transferência para a reserva remunerada ex-officio verificar- se-á sempre que o militar:
+**Art. 115-B** A transferência para a reserva remunerada ex-officio verificar-se-á sempre que o militar:
 
 I - atingir 60 (sessenta) anos de idade para os oficiais e 58 (cinquenta e oito) para as praças;
 

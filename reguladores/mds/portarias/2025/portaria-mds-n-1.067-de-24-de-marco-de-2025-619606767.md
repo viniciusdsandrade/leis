@@ -310,13 +310,13 @@ I - IDENTIFICAÇÃO DO BENEFICIÁRIO FORNECEDOR DO PAA
 
 Eu, , declaro, sob as penas da lei, que:
 
- Fui informado sobre o Programa de Aquisição de Alimentos - PAA, criado pela Lei nº 14.628, de 20 de julho de 2023, regulamentado pelo Decreto nº 11.802, de 28 de novembro de 2023, e demais resoluções do Grupo Gestor do Programa de Aquisição de Alimentos - GGPAA;
+• Fui informado sobre o Programa de Aquisição de Alimentos - PAA, criado pela Lei nº 14.628, de 20 de julho de 2023, regulamentado pelo Decreto nº 11.802, de 28 de novembro de 2023, e demais resoluções do Grupo Gestor do Programa de Aquisição de Alimentos - GGPAA;
 
- Tenho conhecimento prévio da Proposta de Participação da Unidade Executora nº xxx;
+• Tenho conhecimento prévio da Proposta de Participação da Unidade Executora nº xxx;
 
- Comprometo-me a entregar os produtos acordados para serem adquiridos no âmbito do Programa; e
+• Comprometo-me a entregar os produtos acordados para serem adquiridos no âmbito do Programa; e
 
- Comprometo-me a respeitar o valor máximo do limite financeiro disponibilizado, por Programa Nacional de Fortalecimento da Agricultura Familiar, Cadastro Nacional da Agricultura Familiar - DAP/CAF, por ano civil, conforme estabelece o Art. 6º do Decreto nº 11.802, de 28 de novembro de 2023, independente da Unidade Executora com a qual estou operando as entregas (Prefeitura, Estado).
+• Comprometo-me a respeitar o valor máximo do limite financeiro disponibilizado, por Programa Nacional de Fortalecimento da Agricultura Familiar, Cadastro Nacional da Agricultura Familiar - DAP/CAF, por ano civil, conforme estabelece o Art. 6º do Decreto nº 11.802, de 28 de novembro de 2023, independente da Unidade Executora com a qual estou operando as entregas (Prefeitura, Estado).
 
 Dos Produtos e sua origem
 

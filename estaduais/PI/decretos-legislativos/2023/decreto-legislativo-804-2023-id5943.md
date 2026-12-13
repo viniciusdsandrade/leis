@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2023/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 01 de dezembro de 2023.
 
-DECRETO LEGISLATIVO Nº 804 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense à Senhora Ana Luiza Masstalerz Pires Aragão​.
+DECRETO LEGISLATIVO Nº 804 DE 28 DE NOVEMBRO DE 2023 Dispõe sobre a concessão do Título de Cidadania Piauiense à Senhora Ana Luiza Masstalerz Pires Aragão.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do art. 27, V "g" do Regimento Interno, aprovou e eu em obediência ao disposto no art. 19, VI, "j" do mesmo Regimento, promulgo o seguinte:
 
@@ -47,7 +47,7 @@ Senhora Ana Luiza Masstalerz Pires Aragão,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la de que, acolhendo proposição do Deputado Franzé Silva, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 804, de 28 de novembro de 2023, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

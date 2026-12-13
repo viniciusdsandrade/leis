@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.novamaringa.mt.leg.br/norma/178"
 fonte_texto: "https://sapl.novamaringa.mt.leg.br/media/sapl/public/normajuridica/2018/178/lei_organica.pdf"
 sha256_fonte: "1d72c0b17d8dba3222f820a45e2bfe9639fc4d0473fa6c9f59eb5e496a65f0b7"
-sha256_texto: "ca5c2a690ef1280c0a70d5673227d3c26b8f3fe4c0ba1e763b86456bdf643218"
+sha256_texto: "47a4813502572c58d61633e090c30002c5a881715f4d78baa8c72f485ac8fbe1"
 baixado_em: "2026-10-15"
 ---
 
@@ -371,7 +371,7 @@ I – dispor sobre a prevenção contra incêndios;
 
 II – coibir, no exercício do poder de polícia, as atividades que violarem as normas de saúde, sossego, higiene, segurança, funcionalidade e outros interesses da coletividade;
 
-III – prestar assistência nas emergências médico- hospitalares de pronto-socorro, por seus próprios serviços ou, quando insuficientes, por instituições especializadas;
+III – prestar assistência nas emergências médico-hospitalares de pronto-socorro, por seus próprios serviços ou, quando insuficientes, por instituições especializadas;
 
 IV – dispor sobre o registro, a vacinação e a captura de animais;
 
@@ -399,7 +399,7 @@ i) auxiliar, no que couber, o combate ao contrabando em geral.
 
 **Art. 13.** É vedado ao Município:
 
-I – estabelecer cultos religiosos ou igrejas, subvencioná- los, embaraçar-lhes o funcionamento ou manter com elas ou seus representantes, relações de dependência ou aliança, ressalvada, na forma da lei municipal, a colaboração por interesse público;
+I – estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com elas ou seus representantes, relações de dependência ou aliança, ressalvada, na forma da lei municipal, a colaboração por interesse público;
 
 II – recusar fé aos documentos públicos;
 
@@ -973,7 +973,7 @@ a) a Câmara Municipal, tomando conhecimento de qualquer ato do Prefeito que pos
 
 b) se o Plenário julgar procedentes as acusações apuradas na forma da alínea anterior promoverá a remessa do relatório à Procuradoria Geral de Justiça do Estado, para providências.
 
-II – pela Câmara Municipal, nas infrações político- administrativas abaixo elencadas, nos termos da Lei, assegurados, entre outros requisitos de validade, o contraditório, a publicidade e a ampla defesa, com os meios e recursos inerentes, e a decisão motivada, que se limitará a decretar a cassação do mandato do Prefeito:
+II – pela Câmara Municipal, nas infrações político-administrativas abaixo elencadas, nos termos da Lei, assegurados, entre outros requisitos de validade, o contraditório, a publicidade e a ampla defesa, com os meios e recursos inerentes, e a decisão motivada, que se limitará a decretar a cassação do mandato do Prefeito:
 
 a) impedir o funcionamento regular da Câmara;
 

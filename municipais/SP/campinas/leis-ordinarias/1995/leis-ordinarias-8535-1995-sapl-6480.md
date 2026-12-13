@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6480"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6480/6480_texto_integral.pdf"
 sha256_fonte: "71d12064c9c45b6711fa08049e8aa9c33001ab600c90699c175693fdc830208f"
-sha256_texto: "3190bc64aa2c4847b1e9a795cd956377c9a60b8fbdc94f556a5f6b3b6e048eae"
+sha256_texto: "23e3372c7714a7196e79ab93166df8bc56125c6c593a4e2a3db0299a99978f81"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JORGE ANTONIO GADIA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Jorge Antonio Gadia, a rua 81 do loteamento Cidade Satélite Íris, com início na Rua Dr. Dante Erbolato e término em parte da rua 63.
+**Artigo 1º** - Fica denominada Rua Jorge Antonio Gadia, a rua 81 do loteamento Cidade Satélite Íris, com início na Rua Dr. Dante Erbolato e término em parte da rua 63.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

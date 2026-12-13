@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA de 19 60 de Vaio
 
 LEI N.2.255 de 27 Concede orego a D. Ne- ria da lória panca de lavtro Pin to, viúva do ex-Servivor hanoel de Castro Pinto.
 
-O Governador do Estado da Paraíba: Paço sabor que o Poder Legislativo decreta e eu san- ciono a seguinte mei: Ant. 19 - Fica o Govêrno do Estado autorizado a conce der una pensão mensal de tal 5.000,00 (cinco mil cruzeiros) a D.Na- ria da gloria France de vastro Pinto, viúva do ex-Servidor hano e 1 de Centro Pinto.
+O Governador do Estado da Paraíba: Paço sabor que o Poder Legislativo decreta e eu sanciono a seguinte mei: Ant. 19 - Fica o Govêrno do Estado autorizado a conce der una pensão mensal de tal 5.000,00 (cinco mil cruzeiros) a D.Na- ria da gloria France de vastro Pinto, viúva do ex-Servidor hano e 1 de Centro Pinto.
 
 art. 29 - Para ocorrer a despesa decorrente desta lei no czercício Fimunceiro de 1959, fica o Covêrno do Estado igualmen te autorizado a abrin o crédito especial necessário.
 

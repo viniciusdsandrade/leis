@@ -131,7 +131,7 @@ CNPJ/CPF: 13.792.226/0001-14
 
 Processo: 01400018537202542
 
-Cidade: VitÃ³ria - ES;
+Cidade: Vitória - ES;
 
 Valor Aprovado: R$ 1.199.245,00
 
@@ -307,7 +307,7 @@ CNPJ/CPF: 13.792.226/0001-14
 
 Processo: 01400018574202551
 
-Cidade: VitÃ³ria - ES;
+Cidade: Vitória - ES;
 
 Valor Aprovado: R$ 1.197.728,00
 
@@ -499,7 +499,7 @@ CNPJ/CPF: 44.525.070/0001-39
 
 Processo: 01400018728202512
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Valor Aprovado: R$ 324.267,90
 

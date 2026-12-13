@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 LEI Nº 7.851, DE 21 DE DEZEMBRO DE 2016.
 
-RECONHECE O RODEIO, A VAQUEJADA E O LAÇO COMO EXPRESSÕES ARTÍSTICO- CULTURAIS PERTENCENTES AO PATRIMÔNIO CULTURAL ESTADUAL DE NATUREZA IMATERIAL, E DÁ OUTRAS PROVIDÊNCIAS.
+RECONHECE O RODEIO, A VAQUEJADA E O LAÇO COMO EXPRESSÕES ARTÍSTICO-CULTURAIS PERTENCENTES AO PATRIMÔNIO CULTURAL ESTADUAL DE NATUREZA IMATERIAL, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Esta Lei reconhece o rodeio, a vaquejada e o laço como expressões artístico- culturais pertencentes ao patrimônio cultural estadual de natureza imaterial, atividades intrinsecamente ligadas à vida, identidade, ação e memória de grupos formadores da sociedade alagoana.
+**Art. 1º** Esta Lei reconhece o rodeio, a vaquejada e o laço como expressões artístico-culturais pertencentes ao patrimônio cultural estadual de natureza imaterial, atividades intrinsecamente ligadas à vida, identidade, ação e memória de grupos formadores da sociedade alagoana.
 
 **Art. 2º** Definem-se como modalidades esportivas equestres e tradicionais, as a seguir nominadas:
 

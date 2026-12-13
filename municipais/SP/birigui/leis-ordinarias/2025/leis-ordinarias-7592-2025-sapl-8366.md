@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8366"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3461/text"
 sha256_fonte: "01f56ee54a1253e2ce4e380d6629ff3bb7b213b411cf951bb357a5bc2dbeb58c"
-sha256_texto: "fdabeb7d86c65f040a1bb4a7650ba2aa0b224b8135c859f5e237c661fa04ecf2"
+sha256_texto: "43dd011c1384b7893391b20939ad8a5e3b592fa61d40c09d5ca73e995386cb75"
 capturado_em_fonte: "2026-10-27T17:46:10.011193-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,7 +42,7 @@ O prazo de prorrogação do PME atual, assim como a proposição de um novo plan
 
 Art. 3º.
 
-Até a aprovação do novo Plano Municipal de Educação em conformidade com a lei resultante do Projeto de Lei Federal nº 2.614/2024, os órgãos responsáveis pela sua aplicação deverão dar continuidade ao trabalho de execução das metas e estratégias deﬁnidas no plano ainda vigente.
+Até a aprovação do novo Plano Municipal de Educação em conformidade com a lei resultante do Projeto de Lei Federal nº 2.614/2024, os órgãos responsáveis pela sua aplicação deverão dar continuidade ao trabalho de execução das metas e estratégias definidas no plano ainda vigente.
 
 
 Art. 4º.

@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 02 de maio de 2024.
 
-DECRETO LEGISLATIVO Nº 848 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Lucas Fidelis Júnior​.
+DECRETO LEGISLATIVO Nº 848 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Sr. Lucas Fidelis Júnior.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 
@@ -25,7 +25,7 @@ art. 27, inciso V, “g”, do Regimento Interno da Assembleia Legislativa do es
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** Fica atribuído o Título de Cidadão Piauiense ao Sr. Lucas Fidelis Júnior​.
+**Art. 1º** Fica atribuído o Título de Cidadão Piauiense ao Sr. Lucas Fidelis Júnior.
 
 **Art. 2º** A entrega da honraria será feita em Sessão Solene na Assembleia Legislativa do Piauí.
 
@@ -55,7 +55,7 @@ Senhor Lucas Fidelis Júnior,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Gessivaldo Isaías, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 848, de 23 de abril de 2024, via original anexa, em reconhecimento aos relevantes serviços prestados à comunidade piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

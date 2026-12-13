@@ -202,7 +202,7 @@ Parágrafo Único. Poderá o membro declarar-se suspeito por motivo de foro ínt
 
 ###### Subseção II — Do Sigilo e do Conflito de Interesses
 
-**Art. 13.** Caracteriza-se conflito de interesses quando identificado o confronto entre o interesse público e privado, capaz de comprometer a lisura do trabalho executado pela Comissão ou que possa inﬂuenciar, de maneira imprópria, o desempenho da função pelo membro, por meio de:
+**Art. 13.** Caracteriza-se conflito de interesses quando identificado o confronto entre o interesse público e privado, capaz de comprometer a lisura do trabalho executado pela Comissão ou que possa influenciar, de maneira imprópria, o desempenho da função pelo membro, por meio de:
 
 I - divulgação ou uso de informação privilegiada, em proveito próprio ou de terceiros, obtida em razão da função de membro;
 

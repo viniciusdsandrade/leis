@@ -183,7 +183,7 @@ Lei 8.078/90 (Código de Defesa do Consumidor), deverão ser atualizados com bas
 
 Decreto n° 2.181, de 20 de março de 1997, da Lei n° 8.078, de 11 de setembro de 1990, desta Lei e do Regimento Interno do PROCON-DPE/PB para a sua instauração e processamento.
 
-**Art. 23.** O Consumidor ou interessado poderá apresentar sua reclamação ao Programa de Proteção e Defesa do Consumidor da Defensoria Pública do Estado da Paraíba - PROCON-DPE/PB, pessoalmente na sede do órgão, por e- mail, carta ou ainda por qualquer outro meio de comunicação disciplinado em ato administrativo do órgão, sendo assegurado ao reclamante a ciência da decisão fundamentada de arquivamento da investigação.
+**Art. 23.** O Consumidor ou interessado poderá apresentar sua reclamação ao Programa de Proteção e Defesa do Consumidor da Defensoria Pública do Estado da Paraíba - PROCON-DPE/PB, pessoalmente na sede do órgão, por email, carta ou ainda por qualquer outro meio de comunicação disciplinado em ato administrativo do órgão, sendo assegurado ao reclamante a ciência da decisão fundamentada de arquivamento da investigação.
 
 **Parágrafo único.** A reclamação de que trata este artigo poderá ser realizada de maneira anônima, hipótese em que não haverá notificação do reclamante a respeito da decisão proferida pelo PROCON-DPE/PB.
 

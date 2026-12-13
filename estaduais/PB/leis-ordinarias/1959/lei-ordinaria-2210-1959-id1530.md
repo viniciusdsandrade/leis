@@ -20,7 +20,7 @@ baixado_em: 2026-10-13
 
 LEI N.° 2.210, DE 19 DE DEZEMBRO crie no amialpio de Itaporenga o distrite Curral Velho.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 10** - Pica ariado no municipio de Itaporeo 88, o distrito de Curral Velho, com sede no povoado do mesmo no- ma, que é elevado à catagoria de viia e cujos limitas não os ea guintess
 

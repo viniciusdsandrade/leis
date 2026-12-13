@@ -31,9 +31,9 @@ II — contar com profissionais capacitados para realizar o exame.
 
 **§1°** A maternidade e demais estabelecimentos hospitalares submeterão as crianças neles nascidas ao exame de que trata esta lei em até 5 (cinco) dias, contados da respectiva data de nascimento.
 
-**§2°** O exame será realizado, preferencialmente, antes da alta hospitalar do recém- nascido.
+**§2°** O exame será realizado, preferencialmente, antes da alta hospitalar do recém-nascido.
 
-§3" O exame será realizado independentemente da solicitação dos pais do recém- nascido, ou de outro responsável legal.
+§3" O exame será realizado independentemente da solicitação dos pais do recém-nascido, ou de outro responsável legal.
 
 **Art. 3°** Sem prejuízo do disposto no artigo 2°, os hospitais, maternidades e demais estabelecimentos de atenção à saúde, capacitados para aplicação do exame de que trata esta lei, ficam obrigados a realizá-lo em crianças de qualquer idade, neles nascidas ou não, inclusive as nascidas fora do Estado, sempre que haja:
 

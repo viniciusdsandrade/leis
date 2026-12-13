@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136464
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136464/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136464"
-sha256_texto: "af2249fdd2e2e8948c104f9315f551f6e923ef31846cadb827bef39bd3138f0c"
+sha256_texto: "a7fb63afca5e53024d5e05f933c0f569cf101a94c44417e32fcad29a73011362"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 4, de 20 de fevereiro de 2024
@@ -40,7 +40,7 @@ CNPJ/CPF 00.000-00000/0000-00
 
 Assunto: Contribuição para o PIS/Pasep
 
-ALÍQUOTA ZERO. DEFENSIVOS AGRÍCOLAS. MATÉRIAS-PRIMAS. ADJUVANTE. NÃO INCIDÊNCIA. O adjuvante agrícola - bem como as matérias-primas nele utilizadas e adquiridas por seus fabricantes - não faz jus ao benefício da redução a zero da alíquota da Contribuição Para o PIS/Pasep trazido no artigo 1º, II, da Lei nº 10.925, de 2004, por não estar enquadrado na definição de defensivo agropecuário (agrotóxico) classificado na posição 38.08 da TIPI, e por não se enquadrar como matéria-prima dos defensivos. Dispositivos Legais: Lei nº 5.172, de 1966, artigo 111, II; Lei nº 10.925, de 2004, artigo 1º, II; Lei nº 7.802, de 1989; Decreto nº 5.630, de 2005, artigo 1º, II, § 2º; Decreto nº 4.074, de 2002; Instrução Normativa RFB nº 1.788, de de 2018; Parecer nº 00871/2017/CONJUR-MAPA/CGU/ AGU. Assunto: Contribuição para o Financiamento da Seguridade Social - Cofins ALÍQUOTA ZERO. DEFENSIVOS AGRÍCOLAS. MATÉRIAS-PRIMAS. ADJUVANTE. NÃO INCIDÊNCIA. O adjuvante agrícola - bem como as matérias-primas nele utilizadas e adquiridas por seus fabricantes - não faz jus ao benefício da redução a zero da alíquota da Contribuição Para o Financiamento da Seguridade Social (Cofins) trazido no artigo 1º, II, da Lei nº 10.925, de 2004, por não estar enquadrado na definição de defensivo agropecuário (agrotóxico) classificado na posição 38.08 da TIPI, e por não se enquadrar como matéria- prima dos defensivos. Dispositivos Legais: Lei nº 5.172, de 1966, artigo 111, II; Lei nº 10.925, de 2004, artigo 1º, II; Lei nº 7.802, de 1989; Decreto nº 5.630, de 2005, artigo 1º, II, § 2º; Decreto nº 4.074, de 2002; Instrução Normativa RFB nº 1.788, de de 2018; Parecer nº 00871/2017/CONJUR-MAPA/CGU/ AGU.
+ALÍQUOTA ZERO. DEFENSIVOS AGRÍCOLAS. MATÉRIAS-PRIMAS. ADJUVANTE. NÃO INCIDÊNCIA. O adjuvante agrícola - bem como as matérias-primas nele utilizadas e adquiridas por seus fabricantes - não faz jus ao benefício da redução a zero da alíquota da Contribuição Para o PIS/Pasep trazido no artigo 1º, II, da Lei nº 10.925, de 2004, por não estar enquadrado na definição de defensivo agropecuário (agrotóxico) classificado na posição 38.08 da TIPI, e por não se enquadrar como matéria-prima dos defensivos. Dispositivos Legais: Lei nº 5.172, de 1966, artigo 111, II; Lei nº 10.925, de 2004, artigo 1º, II; Lei nº 7.802, de 1989; Decreto nº 5.630, de 2005, artigo 1º, II, § 2º; Decreto nº 4.074, de 2002; Instrução Normativa RFB nº 1.788, de de 2018; Parecer nº 00871/2017/CONJUR-MAPA/CGU/ AGU. Assunto: Contribuição para o Financiamento da Seguridade Social - Cofins ALÍQUOTA ZERO. DEFENSIVOS AGRÍCOLAS. MATÉRIAS-PRIMAS. ADJUVANTE. NÃO INCIDÊNCIA. O adjuvante agrícola - bem como as matérias-primas nele utilizadas e adquiridas por seus fabricantes - não faz jus ao benefício da redução a zero da alíquota da Contribuição Para o Financiamento da Seguridade Social (Cofins) trazido no artigo 1º, II, da Lei nº 10.925, de 2004, por não estar enquadrado na definição de defensivo agropecuário (agrotóxico) classificado na posição 38.08 da TIPI, e por não se enquadrar como matéria-prima dos defensivos. Dispositivos Legais: Lei nº 5.172, de 1966, artigo 111, II; Lei nº 10.925, de 2004, artigo 1º, II; Lei nº 7.802, de 1989; Decreto nº 5.630, de 2005, artigo 1º, II, § 2º; Decreto nº 4.074, de 2002; Instrução Normativa RFB nº 1.788, de de 2018; Parecer nº 00871/2017/CONJUR-MAPA/CGU/ AGU.
 
 RELATÓRIO
 
@@ -74,7 +74,7 @@ Lei nº 10.925, de 2004
 
 **Art. 1º** Ficam reduzidas a 0 (zero) as alíquotas da contribuição para o PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social - COFINS incidentes na importação e sobre a receita bruta de venda no mercado interno de:
 
-II - defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias- primas;
+II - defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias-primas;
 
 14. A regra desonerativa foi regulamentada por meio do Decreto nº 5.630, de 22 de dezembro de 2005:
 
@@ -82,7 +82,7 @@ Decreto nº 5.630, de 2005
 
 **Art. 1º** Ficam reduzidas a 0 (zero) as alíquotas da contribuição para o PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social - COFINS incidentes na importação e sobre a receita bruta de venda no mercado interno de:
 
-II - defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias- primas;
+II - defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias-primas;
 
 **§ 2º** A redução a zero das alíquotas da Contribuição para o PIS/PASEP e da COFINS, no caso das matérias-primas de que tratam os incisos I e II do caput, aplica-se somente nos casos em que a pessoa jurídica adquirente seja fabricante dos produtos neles relacionados. (grifei)
 

@@ -61,15 +61,15 @@ QUADRO DE PESSOAL EFETIVO DA FUNDAÇÃO CULTURAL DO PIAUÍ – FUNDAC
 
 GRUPO OCUPACIONA/CARGO/ESPECIALIDADE QUANT. HABILIDADE EXIGIDA
 
-I – GRUPO OCUPACIONAL OPERACIONAL – GOO  Cargo: Agente de Operacional de Serviços  Especialidades:
+I – GRUPO OCUPACIONAL OPERACIONAL – GOO ➢ Cargo: Agente de Operacional de Serviços ➢ Especialidades:
 
 1 – Auxiliar de Serviços de Vigilância 81 Ensino Fundamental 2 – Auxiliar de Serviços Gerais 54 Ensino Fundamental 3 – Auxiliar de Serviços Administrativo 40 Ensino Fundamental 4 – Agente de Manutenção Especializada 24 Ensino Fundamental 5 – Motorista 15 Ensino Fundamental com Carteira Nacional de Habilitação.
 
-II – GRUPO OCUPACIONAL TÉCNICO – GOT  Cargo: Agente Técnico de Serviços  Especialidades:
+II – GRUPO OCUPACIONAL TÉCNICO – GOT ➢ Cargo: Agente Técnico de Serviços ➢ Especialidades:
 
 1 – Agente de Serviços Literário 10 Ensino Médio 2 – Técnico de Apoio Administrativo 35 Ensino Médio 3 – Técnico de Comunicação e Produção Cultural 42 Ensino Médio 4 – Técnico de Manutenção e Projeto 23 Ensino Médio 5 – Técnico em Pesquisa e Estatística 05 Ensino Médio 6 – Técnico de Administração e Contabilidade 48 Ensino Médio 7 – Técnico de Tecnologia da Informação 23 Ensino Médio
 
-III – GRUPO OCUPACIONAL SUPERIOR – GOS  Cargo: Agente Superior de Serviços  Especialidades
+III – GRUPO OCUPACIONAL SUPERIOR – GOS ➢ Cargo: Agente Superior de Serviços ➢ Especialidades
 
 1 – Administrador 02 Curso Sup. em Administração 2 – Analista de Informática 02 Curso Sup. em Computação 3 – Artista Plástico 08 Curso Sup. em Artes Plásticas 4 – Bibliotecário 08 Curso Sup. em Biblioteconomia 5 – Contador 02 Curso Sup. em Ciências Contábeis 6 – Historiador 06 Curso Sup. L. Plena em História 7 – Economista 02 Curso Sup. de Economia 8 – Arquiteto 04 Curso Sup. em Arquitetura e Urbanismo 9 – Comunicador Social 05 Curso Sup. de Comunicação Social 10 – Sociólogo 05 Curso Sup. em Ciências Sociais 11 – Pedagogo 05 Curso Sup. de Pedagogia 12 – Biólogo 02 Curso Sup. de Biologia 13 – Geólogo 02 Curso Sup. em Geografia 14 – Tecnólogo 02 Curso Sup. em Informática 15 – Engenheiro 04 Curso Sup. em Engenharia 16 - Estatístico 04 Curso Sup. de Estatística
 

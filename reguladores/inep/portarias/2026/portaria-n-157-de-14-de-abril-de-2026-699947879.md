@@ -40,7 +40,7 @@ II - atento à possibilidade de integração de diversas áreas de conhecimento;
 
 III - racional na utilização dos recursos computacionais disponíveis, de acordo com o contexto, com foco na eficiência e eficácia;
 
-IV - ético e reﬂexivo em relação ao impacto da computação e suas tecnologias na sociedade e no ambiente; e
+IV - ético e reflexivo em relação ao impacto da computação e suas tecnologias na sociedade e no ambiente; e
 
 V - rigoroso científica e metodologicamente, com raciocínio lógico e capacidade de abstração no desenvolvimento de soluções computacionais.
 

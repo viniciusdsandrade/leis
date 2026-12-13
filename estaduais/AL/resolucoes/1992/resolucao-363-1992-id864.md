@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 
 DISPOE SOBRE A REMUNERAÇÃO DOS MEMBROS DA PROCURADORIA GERAL DA ASSEMBLEIA LE GISLATIVA DE ALAGOAS E ADOTA OUTRAS PROVIDENCIAS.
 
-O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - A remuneração dos membros da Procuradoria da Assem bléia Legislativa Estadual é constituída de vencimento-base e gratifica- ção de representação.
+O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - A remuneração dos membros da Procuradoria da Assem bléia Legislativa Estadual é constituída de vencimento-base e gratificação de representação.
 
 **Art. 2º** - E fixada, na forma deste artigo, o vencimento-base das diversas categorias da Procuradoria da Assembléia Legislativa Esta - dual. 1 - Procurador Geral da Assembléia Legislativa Cr$ 2.037.220,70
 
@@ -27,8 +27,8 @@ II - Procurador do Poder legislativo 1 - Procurador SJPL -D Cr$ 2.037.220,70 2 -
 
 **Art. 3º** - O valor da gratificação de representação será obti aplicação do multiplicador 7,274 sobre a expressão do vencimento do pela base da categoria a que pertença o membro da Procuradoria da Assembléia' Legislativa.
 
-**Art. 4º** - As vantagens pecuniárias de caráter pessoal, serão calculadas na conformidade do que determina a Lei. Art..5º - Os efeitos desta Resolução serão extensivos aos ' membros inativos da Procuradoria Geral da Assembléia Legislativa Estadu- al.
+**Art. 4º** - As vantagens pecuniárias de caráter pessoal, serão calculadas na conformidade do que determina a Lei. Art..5º - Os efeitos desta Resolução serão extensivos aos ' membros inativos da Procuradoria Geral da Assembléia Legislativa Estadual.
 
 **Art. 6º** - As despesas decorrentes da execução desta Resolu - ção correrão à conta de dotação própria consignada no orçamento estadual..
 
-**Art. 7º** - Esta Resolução entrará em vigor na data de sua ' publicação e seus efeitos financeiros à lº de setembro de 1992, revo - gando-se as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ' ALAGOAS, em Maceió, 22 de setembro de 1992. sa PRESIDENTE Publicado na Secretaria da Assembléia Legislativa do Esta- do de Alagoas, em Macei6,22 de setembro de 1992. ямии. GILBERTO VILLAR TORRES Diretor Geral
+**Art. 7º** - Esta Resolução entrará em vigor na data de sua ' publicação e seus efeitos financeiros à lº de setembro de 1992, revo - gando-se as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ' ALAGOAS, em Maceió, 22 de setembro de 1992. sa PRESIDENTE Publicado na Secretaria da Assembléia Legislativa do Estado de Alagoas, em Macei6,22 de setembro de 1992. ямии. GILBERTO VILLAR TORRES Diretor Geral

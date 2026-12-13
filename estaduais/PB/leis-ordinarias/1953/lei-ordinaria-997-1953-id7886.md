@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Ficam criados no Quadro Permanente e incluidos na tabela de isolados de provimento efetivo, 28 (vinte e oito) cargos de Professor Catedrático, padrão "O", do corpo de cente da Escola Politécnica da Paraíba.
 
-**Art. 2º** - Os cargos criados no artigo anteri- or, distribuidos por cadeiras, correspondentes ao curso inicial- mente ministrado nas diversas séries, serão providos por concur- sos realizados em obediência aos programas vigentes e subordina- dos às normas fixadas pelo órgão competente do Ministério de Edu cação e Saúde.
+**Art. 2º** - Os cargos criados no artigo anterior, distribuidos por cadeiras, correspondentes ao curso inicialmente ministrado nas diversas séries, serão providos por concursos realizados em obediência aos programas vigentes e subordinados às normas fixadas pelo órgão competente do Ministério de Edu cação e Saúde.
 
-**Art. 3º** - Enquanto não houver professores ha- bilitados em concurso, os cargos de professor criados por esta
+**Art. 3º** - Enquanto não houver professores habilitados em concurso, os cargos de professor criados por esta
 
 Lei poderão ser providos interinamente.
 

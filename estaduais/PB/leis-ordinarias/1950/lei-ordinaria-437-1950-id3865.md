@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 437, de 23 de fevereiro de 1950 Altera dispositivos da Lei nº 250, de 9 de dezembro de 1948.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - A tabela integrante do art. 13, da Lei n° 250, de 9 de dezembro de 1948, passa a vigorar do seguinte modo: Arrecadação mensal Percentagem
 

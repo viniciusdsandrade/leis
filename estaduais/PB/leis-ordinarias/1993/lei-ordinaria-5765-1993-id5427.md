@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 765 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública o Ins- tituto Marçal Abílio para Assistência e Educação "IMAPAE", e dá outras pro- vidências.
+Reconhece de Utilidade Pública o Instituto Marçal Abílio para Assistência e Educação "IMAPAE", e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

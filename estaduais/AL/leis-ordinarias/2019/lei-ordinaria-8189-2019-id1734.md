@@ -41,17 +41,3 @@ Governador
 | 02000 | Tribunal de Justiça |  |  |
 | 02561 | Fundo Especial da Escola Superior da Magistratura do Estado de Alagoas – FUNDESMAL | R$ 1.900.000,00 |  |
 | 02.061.0003.2279 | MANUTENÇÃO DO FUNDESMAL 1º GRAU DE JURISDIÇÃO | 3.3.90-39/0291 | R$ 1.900.000,00 |
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-**PALÁCIO REPÚBLICA DOS PALMARES**
-
-Rua Cincinato Pinto s/n – Centro – Maceió/AL – CEP 57020-050
-
-Tel: 0\*\* 82 3315-2004 – FAX : 0\*\* 82 3315-2002
-
-LTB E:1101-2592/2019

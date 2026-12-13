@@ -67,7 +67,7 @@ baixado_em: 2026-10-13
 
 | **N. DE CARGOS** | **DIREÇÃO** **SUPERIOR** | **CÓDIGO** **AL-DAS-101** | **N. DE** **CARGOS** | **ASSESSORAMENTO SUPERIOR** | **CÓDIGO** **AL-DAS-102** |
 | --- | --- | --- | --- | --- | --- |
-| 1 1 1 1 1 1 | Diretor Geral Diretor Administrativo Diretor Legislativo Contador Geral Diretor do Depto. Financeiro Coordenador do Serviço de Comuni- cação Social | AL-DAS-101.4 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.1 AL-DAS-101.1 | 5 1 | Assessor Técnico Assessor Técnico da Mesa | AL-DAS-102.3 AL-DAS-102.2 |
+| 1 1 1 1 1 1 | Diretor Geral Diretor Administrativo Diretor Legislativo Contador Geral Diretor do Depto. Financeiro Coordenador do Serviço de Comunicação Social | AL-DAS-101.4 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.1 AL-DAS-101.1 | 5 1 | Assessor Técnico Assessor Técnico da Mesa | AL-DAS-102.3 AL-DAS-102.2 |
 
 ## ANEXO II — QUADRO DE PESSOAL DA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA
 
@@ -87,5 +87,3 @@ baixado_em: 2026-10-13
 | CARGOS EXISTENTES | MENSAL | ANUAL | CARGOS CRIADOS | MENSAL | ANUAL | MENSAL | ANUAL |
 | 1-Diretor Geral 2-Assessor Jurídico 3-Assessor Jurídico 4-Assessor Financeiro 5-Assessor Administrativo 6-Assessor Legislativo 7-Diretor Administrativo 8-Diretor Legislativo 9-Assessor da Mesa 10-Diretor de Contabilidade 11-Tesoureiro 12-Chefe de Serviço de Divulgação e Cerimonial | 5.475,00 5.475,00 5.475,00 5.475,00 5.475,00 5.475,00 3.913,00 3.913,00 1.679,00 3.913,00 2.099,00 1.805,00 | 65.700,00 65.700,00 65.700,00 65.700,00 65.700,00 65.700,00 46.956,00 46.956,00 20.148,00 46.956,00 25.188,00 21.660,00 | 1-Diretor Geral 2-Ass.Técnico 3-Ass. Técnico 4-Ass.Técnico 5-Ass. Técnico 6-Ass. Técnico 7-Diretor Administrativo 8-Diretor Legislativo 9-Ass.Técnico da Mesa 10-Contador Geral 11-Dir. Dep. Financeiro 12-Coordenador do Serv. de Comun. Social | 9.000,00 8.000,00 8.000,00 8.000,00 8.000,00 8.000,00 7.500,00 7.500,00 7.500,00 7.500,00 7.000,00 7.000,00 | 108.000,00 96.000,00 96.000,00 96.000,00 96.000,00 96.000,00 90.000,00 90.000,00 90.000,00 90.000,00 84.000,00 84.000,00 | 3.525,00 2.525,00 2.525,00 2.525,00 2.525,00 2.525,00 3.587,00 3.587,00 5.821,00 3.587,00 4.901,00 5.195,00 | 42.300,00 30.300,00 30.300,00 30.300,00 30.300,00 30.300,00 43.044,00 43.044,00 69.852,00 43.044,00 58.812,00 62.340,00 |
 | TOTAIS | 50.172,00 | 602.064,00 |  | 95.000,00 | 1.116.000,00 | 42.828,00 | 513.936,00 |
-
-SEITE \\\*Arabisch 6

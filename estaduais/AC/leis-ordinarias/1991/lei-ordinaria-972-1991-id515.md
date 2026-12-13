@@ -84,5 +84,3 @@ DEPARTAMENTO DE ARQUIVO GERAL:
 **EDSON SIMÕES CADAXO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

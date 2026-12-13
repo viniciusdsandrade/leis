@@ -557,7 +557,7 @@ CNPJ/CPF: 24.458.538/0001-02
 
 Processo: 01400025543202556
 
-Cidade: NiterÃ³i - RJ;
+Cidade: Niterói - RJ;
 
 Valor Aprovado: R$ 8.672.658,00
 

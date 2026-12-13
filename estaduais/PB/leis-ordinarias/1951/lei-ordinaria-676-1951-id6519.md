@@ -21,10 +21,10 @@ LEI Nº 676, de 20 de dezembro de 1951. Autoriza a construção de açudes nos l
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Governo do Estado autori- zado a construir açudes nos lugares Itatuba, Bacamarte e Pia- bas, do municipio de Ingá, podendo estas construções serem feitas diretamente pelo Poder Executivo, ou em cooperação com o Govêrno Federal.
+**Art. 12** - Fica o Governo do Estado autorizado a construir açudes nos lugares Itatuba, Bacamarte e Piabas, do municipio de Ingá, podendo estas construções serem feitas diretamente pelo Poder Executivo, ou em cooperação com o Govêrno Federal.
 
-**Art. 20** - Fica o Poder Executivo autoriza- do a abrir o crédito necessário para a execução da presente lei.
+**Art. 20** - Fica o Poder Executivo autorizado a abrir o crédito necessário para a execução da presente lei.
 
-**Art. 39** - Esta Lei entrará em vigôr na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamação da República. You teman de de
+**Art. 39** - Esta Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamação da República. You teman de de
 
 Publicada no DIÁRIO OFICIAL desta data.

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.026 , de 23 de Abril de 19 63 Autoriza o Chefe do Poder Executivo a abrir o crédito especial de Cr$ 6.300. 000, 00, para fins que espe- cifica.
+LEI N.° 3.026 , de 23 de Abril de 19 63 Autoriza o Chefe do Poder Executivo a abrir o crédito especial de Cr$ 6.300. 000, 00, para fins que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

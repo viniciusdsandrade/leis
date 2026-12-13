@@ -35,7 +35,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 3°** Para os efeitos desta Lei, entende-se por:
 
-**CARGO:** centro unitário e indivisível de competências e atribuições, criado por lei, com denominação própria e em número certo, hierarquicamente localizado na estrutura organizacional do serviço público;
+I - **CARGO:** centro unitário e indivisível de competências e atribuições, criado por lei, com denominação própria e em número certo, hierarquicamente localizado na estrutura organizacional do serviço público;
 
 **II - CARREIRA:** conjunto de classes que definem a evolução funcional e remuneratória do servidor;
 
@@ -101,13 +101,13 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 7**° O cargo de Professor da Parte Permanente do Quadro de Pessoal do Magistério Público Estadual é estruturado segundo o nível de instrução exigido para o ingresso, como segue:
 
-para o exercício das atividades de docência é exigida habilitação específica, obtida em nível superior, em curso de licenciatura, de graduação plena;
+I - para o exercício das atividades de docência é exigida habilitação específica, obtida em nível superior, em curso de licenciatura, de graduação plena;
 
-excepcionalmente, e até o término da Década da Educação, conforme o art. 87, §4º, da Lei n.º 9.394, de 20 de dezembro de 1996, poderá ser admitida, como formação mínima para o exercício da docência, nas quatro primeiras séries do Ensino Fundamental e na Educação Especial, a obtida em nível médio com formação de magistério.
+II - excepcionalmente, e até o término da Década da Educação, conforme o art. 87, §4º, da Lei n.º 9.394, de 20 de dezembro de 1996, poderá ser admitida, como formação mínima para o exercício da docência, nas quatro primeiras séries do Ensino Fundamental e na Educação Especial, a obtida em nível médio com formação de magistério.
 
-para o exercício das atividades de suporte pedagógico de administração, planejamento, inspeção, supervisão e orientação educacional, para a educação básica, será exigida, além da experiência docente de 2 (dois) anos, graduação em Pedagogia, ou pós-graduação, garantida, nesta formação, a base comum nacional;
+III - para o exercício das atividades de suporte pedagógico de administração, planejamento, inspeção, supervisão e orientação educacional, para a educação básica, será exigida, além da experiência docente de 2 (dois) anos, graduação em Pedagogia, ou pós-graduação, garantida, nesta formação, a base comum nacional;
 
-fica garantido aos portadores da formação de Licenciatura Curta que ingressaram na rede pública estadual de ensino até o concurso público para o magistério de 07/05/2000, ou os que por meio dele ingressaram, conforme os critérios do Edital de convocação, o exercício da docência.
+IV - fica garantido aos portadores da formação de Licenciatura Curta que ingressaram na rede pública estadual de ensino até o concurso público para o magistério de 07/05/2000, ou os que por meio dele ingressaram, conforme os critérios do Edital de convocação, o exercício da docência.
 
 **Parágrafo único.** Aos portadores das titulações descritas nos incisos II e IV, a rede pública estadual de ensino oferecerá oportunidades de formação em serviço, para que obtenham a graduação em Licenciatura Plena.
 
@@ -329,39 +329,19 @@ Governador
 
 (\*) Publicada no DOE de 27/09/2000.
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
 
 **LEI N.º 6.197, DE 26 DE SETEMBRO DE 2000.**
 
-## ANEXO I — CARGOS COMPONENTES DO QUADRO DE PESSOAL DO MAGISTÉRIO
+## ANEXO I — 1.1. CARGOS COMPONENTES DO QUADRO DE PESSOAL DO MAGISTÉRIO
 
-| **Situação Atual** | **Situação Nova** |  |
-| --- | --- | --- |
-| **Denominação** | **Denominação** | **Quantidade** |
-| Professor I Nível IV Professor II Nível VI | Professor | 13.432 |
+<table>   <tbody>     <tr>       <td>         <p><strong>Situação Atual</strong> </p>       </td>       <td>         <p><strong>Situação Nova</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>Denominação</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>Denominação</strong></p>       </td>       <td>         <p><br></p>         <p><strong>Quantidade</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>• Professor I</p>         <p>Nível IV</p>         <p><br></p>         <p>• Professor II</p>         <p>Nível VI</p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><br></p>         <p><br></p>         <p>Professor</p>       </td>       <td>         <p>13.432</p>       </td>     </tr>   </tbody> </table>
 
-**CARGOS EM EXTINÇÃO**
+1.2. **CARGOS EM EXTINÇÃO**
 
-| **Denominação** | **Quantidade** |
-| --- | --- |
-| Especialista em Educação |  |
-| Planejador Educacional | - |
-| Orientador Educacional | 187 |
-| Supervisor Educacional | 181 |
-| Administrador Escolar | 56 |
-| Inspetor Escolar | 02 |
-| Professor Catedrático | 02 |
-| Professor Nível V | 234 |
-| Técnico de Esporte e Lazer | 05 |
-| Técnico em Educação | 02 |
-| Orientador de Esporte e Lazer | 01 |
-| **Total** | **670** |
-
-EMBED Word.Picture.8
+<table>   <tbody>     <tr>       <td>         <p><strong>Denominação</strong></p>       </td>       <td>         <p><strong>Quantidade</strong></p>       </td>     </tr>     <tr>       <td>         <p>• Especialista em Educação</p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Planejador Educacional</p>       </td>       <td>         <p>-</p>       </td>     </tr>     <tr>       <td>         <p>Orientador Educacional</p>       </td>       <td>         <p>187</p>       </td>     </tr>     <tr>       <td>         <p>Supervisor Educacional</p>       </td>       <td>         <p>181</p>       </td>     </tr>     <tr>       <td>         <p>Administrador Escolar</p>       </td>       <td>         <p> 56</p>       </td>     </tr>     <tr>       <td>         <p>Inspetor Escolar</p>       </td>       <td>         <p> 02</p>       </td>     </tr>     <tr>       <td>         <p>• Professor Catedrático</p>       </td>       <td>         <p> 02</p>       </td>     </tr>     <tr>       <td>         <p>• Professor Nível V</p>       </td>       <td>         <p>234</p>       </td>     </tr>     <tr>       <td>         <p>• Técnico de Esporte e Lazer</p>       </td>       <td>         <p> 05</p>       </td>     </tr>     <tr>       <td>         <p>• Técnico em Educação</p>       </td>       <td>         <p> 02</p>       </td>     </tr>     <tr>       <td>         <p>• Orientador de Esporte e Lazer</p>       </td>       <td>         <p> 01</p>       </td>     </tr>     <tr>       <td>         <p><strong>Total</strong></p>       </td>       <td>         <p><strong>670</strong></p>       </td>     </tr>   </tbody> </table>
 
 **ESTADO DE ALAGOAS**
 
@@ -373,271 +353,293 @@ EMBED Word.Picture.8
 
 **MAGISTÉRIO PÚBLICO ESTADUAL**
 
+**SECRETARIA DE ESTADO DA EDUCAÇÃO DE ALAGOAS**
+
+**CARGO: PROFESSOR QUADRO: MAGISTÉRIO**
+
 **DESCRIÇÃO SUMÁRIA**
 
-Exerce a docência no Sistema Público Estadual de Educação, transmitindo os conteúdos pertinentes de forma integrada, proporcionando ao aluno condições de exercer sua cidadania;
+• Exerce a docência no Sistema Público Estadual de Educação, transmitindo os conteúdos pertinentes de forma integrada, proporcionando ao aluno condições de exercer sua cidadania;
 
-Exerce atividades técnico-pedagógicas que dão diretamente suporte às atividades de ensino;
+• Exerce atividades técnico-pedagógicas que dão diretamente suporte às atividades de ensino;
 
-Planeja, coordena, avalia e reformula o processo ensino/aprendizagem, e propõe estratégias metodológicas compatíveis com os programas a serem operacionalizados;
+• Planeja, coordena, avalia e reformula o processo ensino/aprendizagem, e propõe estratégias metodológicas compatíveis com os programas a serem operacionalizados;
 
-Desenvolve o educando para o exercício pleno da sua cidadania, proporcionando a compreensão de co-participação e co-responsabilidade de cidadão perante sua comunidade, município, estado e país, tornando-o agente de transformação social;
+• Desenvolve o educando para o exercício pleno da sua cidadania, proporcionando a compreensão de co-participação e co-responsabilidade de cidadão perante sua comunidade, município, estado e país, tornando-o agente de transformação social;
 
-Gerencia, planeja, organiza e coordena a execução de propostas adiministrativo-pedagógicas, possibilitando o desempenho satisfatório das atividades docentes e discentes;
+• Gerencia, planeja, organiza e coordena a execução de propostas adiministrativo-pedagógicas, possibilitando o desempenho satisfatório das atividades docentes e discentes;
 
-Acompanha a rede estadual, municipal e particular de ensino, emitindo parecer técnico em processos de credenciamento, autorização e reconhecimento das escolas, e em processos de regulamentação da vida escolar do aluno.
+• Acompanha a rede estadual, municipal e particular de ensino, emitindo parecer técnico em processos de credenciamento, autorização e reconhecimento das escolas, e em processos de regulamentação da vida escolar do aluno.
 
 **DESCRIÇÃO DETALHADA**
 
 **EM ATIVIDADES DE DOCÊNCIA**
 
-Planeja e ministra aulas nos dias letivos e horas-aula estabelecidos, além de participar integralmente dos períodos dedicados ao planejamento, à avaliação e ao desenvolvimento profissional;
+1\. Planeja e ministra aulas nos dias letivos e horas-aula estabelecidos, além de participar integralmente dos períodos dedicados ao planejamento, à avaliação e ao desenvolvimento profissional;
 
-Avalia o rendimento dos alunos de acordo com o regimento escolar;
+2\. Avalia o rendimento dos alunos de acordo com o regimento escolar;
 
-Informa aos pais e responsáveis sobre a freqüência e o rendimento dos alunos, bem como sobre a execução de sua proposta pedagógica;
+3\. Informa aos pais e responsáveis sobre a freqüência e o rendimento dos alunos, bem como sobre a execução de sua proposta pedagógica;
 
-Participa de atividades cívicas, sociais, culturais e esportivas;
+4\. Participa de atividades cívicas, sociais, culturais e esportivas;
 
-Participa de reuniões pedagógicas e técnico-administrativas;
+5\. Participa de reuniões pedagógicas e técnico-administrativas;
 
-Participa do planejamento geral da escola;
+6\. Participa do planejamento geral da escola;
 
-Contribui para o melhoramento da qualidade do ensino;
+7\. Contribui para o melhoramento da qualidade do ensino;
 
-Participa da escolha do livro didático;
+8\. Participa da escolha do livro didático;
 
-Participa de palestras, seminários, congressos, encontros pedagógicos, capacitações, cursos, e outros eventos da área educacional e correlatos;
+9\. Participa de palestras, seminários, congressos, encontros pedagógicos, capacitações, cursos, e outros eventos da área educacional e correlatos;
 
-Acompanha e orienta estagiários;
+10\. Acompanha e orienta estagiários;
 
-Zela pela integridade física e moral do aluno;
+11\. Zela pela integridade física e moral do aluno;
 
-Participa da elaboração e avaliação de propostas curriculares;
+12\. Participa da elaboração e avaliação de propostas curriculares;
 
-Elabora projetos pedagógicos;
+13\. Elabora projetos pedagógicos;
 
-Participa de reuniões interdisciplinares;
+14\. Participa de reuniões interdisciplinares;
 
-Confecciona material didático;
+15\. Confecciona material didático;
 
-Realiza atividades extra-classe em bibliotecas, museus, laboratórios, e outros;
+16\. Realiza atividades extra-classe em bibliotecas, museus, laboratórios, e outros;
 
-Avalia e participa do encaminhamento dos alunos portadores de necessidades especiais, para os setores específicos de atendimento;
+17\. Avalia e participa do encaminhamento dos alunos portadores de necessidades especiais, para os setores específicos de atendimento;
 
-Seleciona, apresenta e revisa conteúdos;
+18\. Seleciona, apresenta e revisa conteúdos;
 
-Participa do processo de inclusão do aluno portador de necessidades especiais no ensino regular;
+19\. Participa do processo de inclusão do aluno portador de necessidades especiais no ensino regular;
 
-Propicia aos educandos, portadores de necessidades especiais, a sua preparação profissional, orientação e encaminhamento para o mercado de trabalho;
+20\. Propicia aos educandos, portadores de necessidades especiais, a sua preparação profissional, orientação e encaminhamento para o mercado de trabalho;
 
-Incentiva os alunos a participarem de concursos, feiras de cultura, grêmios estudantis, e similares;
+21\. Incentiva os alunos a participarem de concursos, feiras de cultura, grêmios estudantis, e similares;
 
-Realiza atividades de articulação da escola com a família do aluno e a comunidade;
+22\. Realiza atividades de articulação da escola com a família do aluno e a comunidade;
 
-Orienta e incentiva o aluno para a pesquisa;
+23\. Orienta e incentiva o aluno para a pesquisa;
 
-Participa do conselho de classe;
+24\. Participa do conselho de classe;
 
-Prepara o aluno para o exercício da cidadania;
+25\. Prepara o aluno para o exercício da cidadania;
 
-Incentiva o gosto pela leitura;
+26\. Incentiva o gosto pela leitura;
 
-Desenvolve a auto-estima do aluno;
+27\. Desenvolve a auto-estima do aluno;
 
-Participa da elaboração e aplicação do regimento da escola;
+28\. Participa da elaboração e aplicação do regimento da escola;
 
-Participa da elaboração, execução e avaliação do projeto pedagógico da escola;
+29\. Participa da elaboração, execução e avaliação do projeto pedagógico da escola;
 
-Orienta o aluno quanto à conservação da escola e dos seus equipamentos;
+30\. Orienta o aluno quanto à conservação da escola e dos seus equipamentos;
 
-Contribui para a aplicação da política pedagógica do Estado e o cumprimento da legislação de ensino;
+31\. Contribui para a aplicação da política pedagógica do Estado e o cumprimento da legislação de ensino;
 
-Propõe a aquisição de equipamentos que venham favorecer às atividades de ensino/aprendizagem;
+32\. Propõe a aquisição de equipamentos que venham favorecer às atividades de ensino/aprendizagem;
 
-Planeja e realiza atividades de recuperação para os alunos de menor rendimento;
+33\. Planeja e realiza atividades de recuperação para os alunos de menor rendimento;
 
-Analisa dados referentes à recuperação, aprovação, reprovação e evasão escolar;
+34\. Analisa dados referentes à recuperação, aprovação, reprovação e evasão escolar;
 
-Participa de estudos e pesquisas em sua área de atuação;
+35\. Participa de estudos e pesquisas em sua área de atuação;
 
-Mantém atualizados os registros de aula, de freqüência e de aproveitamento escolar do aluno;
+36\. Mantém atualizados os registros de aula, de freqüência e de aproveitamento escolar do aluno;
 
-Zela pelo cumprimento da legislação escolar e educacional;
+37\. Zela pelo cumprimento da legislação escolar e educacional;
 
-Zela pela manutenção e conservação do patrimônio escolar;
+38\. Zela pela manutenção e conservação do patrimônio escolar;
 
-Apresenta propostas que visem a melhoria da qualidade de ensino;
+39\. Apresenta propostas que visem a melhoria da qualidade de ensino;
 
-Mantém atualizados os registros de aula, de freqüência e de aproveitamento escolar do aluno;
+40\. Mantém atualizados os registros de aula, de freqüência e de aproveitamento escolar do aluno;
 
-Participa da gestão democrática da unidade escolar;
+41\. Participa da gestão democrática da unidade escolar;
 
-Executa outras atividades correlatas.
+42\. Executa outras atividades correlatas.
 
 **EM ATIVIDADES DE SUPORTE PEDAGÓGICO**
 
-Elabora e executa projetos pertinentes à sua área de atuação;
+1\. Elabora e executa projetos pertinentes à sua área de atuação;
 
-Participa de estudos e pesquisas em sua área de atuação;
+2\. Participa de estudos e pesquisas em sua área de atuação;
 
-Participa da promoção e coordenação de reuniões com o corpo docente e discente da unidade escolar;
+3\. Participa da promoção e coordenação de reuniões com o corpo docente e discente da unidade escolar;
 
-Assegura o cumprimento dos dias letivos e horas-aula estabelecidas;
+4\. Assegura o cumprimento dos dias letivos e horas-aula estabelecidas;
 
-Estimula o uso de recursos tecnológicos e o aperfeiçoamento dos recursos humanos;
+5\. Estimula o uso de recursos tecnológicos e o aperfeiçoamento dos recursos humanos;
 
-Elabora relatórios de dados educacionais;
+6\. Elabora relatórios de dados educacionais;
 
-Emite parecer técnico;
+7\. Emite parecer técnico;
 
-Participa do processo de lotação numérica;
+8\. Participa do processo de lotação numérica;
 
-Zela pela integridade física e moral do aluno;
+9\. Zela pela integridade física e moral do aluno;
 
-Participa e coordena as atividades de planejamento global da escola;
+10\. Participa e coordena as atividades de planejamento global da escola;
 
-Participa da elaboração, execução, acompanhamento e avaliação de políticas de ensino;
+11\. Participa da elaboração, execução, acompanhamento e avaliação de políticas de ensino;
 
-Participa da elaboração, execução e avaliação do projeto pedagógico da escola;
+12\. Participa da elaboração, execução e avaliação do projeto pedagógico da escola;
 
-Estabelece parcerias para desenvolvimento de projetos;
+13\. Estabelece parcerias para desenvolvimento de projetos;
 
-Articula-se com órgãos gestores de educação e outros;
+14\. Articula-se com órgãos gestores de educação e outros;
 
-Participa da elaboração do currículo e calendário escolar;
+15\. Participa da elaboração do currículo e calendário escolar;
 
-Incentiva os alunos a participarem de concursos, feiras de cultura, grêmios estudantis e outros;
+16\. Incentiva os alunos a participarem de concursos, feiras de cultura, grêmios estudantis e outros;
 
-Participa da análise do plano de organização das atividades dos professores, como: distribuição de turmas, horas/aula, horas/atividade, disciplinas e turmas sob a responsabilidade de cada professor;
+17\. Participa da análise do plano de organização das atividades dos professores, como: distribuição de turmas, horas/aula, horas/atividade, disciplinas e turmas sob a responsabilidade de cada professor;
 
-Mantém intercâmbio com outras instituições de ensino;
+18\. Mantém intercâmbio com outras instituições de ensino;
 
-Participa de reuniões pedagógicas e técnico-administrativas;
+19\. Participa de reuniões pedagógicas e técnico-administrativas;
 
-Acompanha e orienta o corpo docente e discente da unidade escolar;
+20\. Acompanha e orienta o corpo docente e discente da unidade escolar;
 
-Participa de palestras, seminários, congressos, encontros pedagógicos, capacitações, cursos, e outros eventos da área educacional e correlato;
+21\. Participa de palestras, seminários, congressos, encontros pedagógicos, capacitações, cursos, e outros eventos da área educacional e correlato;
 
-Participa da elaboração e avaliação de propostas curriculares;
+22\. Participa da elaboração e avaliação de propostas curriculares;
 
-Coordena as atividades de integração da escola com a família do aluno e a comunidade;
+23\. Coordena as atividades de integração da escola com a família do aluno e a comunidade;
 
-Coordena conselho de classe;
+24\. Coordena conselho de classe;
 
-Contribui na preparação do aluno para o exercício da cidadania;
+25\. Contribui na preparação do aluno para o exercício da cidadania;
 
-Zela pelo cumprimento da legislação escolar e educacional;
+26\. Zela pelo cumprimento da legislação escolar e educacional;
 
-Zela pela manutenção e conservação do patrimônio escolar;
+27\. Zela pela manutenção e conservação do patrimônio escolar;
 
-Contribui para aplicação da política pedagógica do Estado e o cumprimento da legislação de ensino;
+28\. Contribui para aplicação da política pedagógica do Estado e o cumprimento da legislação de ensino;
 
-Propõe a aquisição de equipamentos que assegurem o funcionamento satisfatório da unidade escolar;
+29\. Propõe a aquisição de equipamentos que assegurem o funcionamento satisfatório da unidade escolar;
 
-Planeja, executa e avalia atividades de capacitação e aperfeiçoamento de pessoal da área de educação;
+30\. Planeja, executa e avalia atividades de capacitação e aperfeiçoamento de pessoal da área de educação;
 
-Apresenta propostas que visem a melhoria da qualidade do ensino;
+31\. Apresenta propostas que visem a melhoria da qualidade do ensino;
 
-Contribui para a construção e operacionalização de uma proposta pedagógica que objetiva a democratização do ensino, através da participação efetiva da família e demais segmentos da sociedade;
+32\. Contribui para a construção e operacionalização de uma proposta pedagógica que objetiva a democratização do ensino, através da participação efetiva da família e demais segmentos da sociedade;
 
-Sistematiza os processos de coleta de dados relativos ao educando através do assessoramento aos professores, favorecendo a construção coletiva do conhecimento sobre a realidade do aluno;
+33\. Sistematiza os processos de coleta de dados relativos ao educando através do assessoramento aos professores, favorecendo a construção coletiva do conhecimento sobre a realidade do aluno;
 
-Acompanha e orienta pedagogicamente a utilização de recursos tecnológicos nas unidades escolares;
+34\. Acompanha e orienta pedagogicamente a utilização de recursos tecnológicos nas unidades escolares;
 
-Promove o intercâmbio entre professor, aluno, equipe técnica e administrativa, e conselho escolar;
+35\. Promove o intercâmbio entre professor, aluno, equipe técnica e administrativa, e conselho escolar;
 
-Trabalha o currículo, enquanto processo interdisciplinar e viabilizador da relação transmissão/produção de conhecimentos, em consonância com o contexto sócio-político-econômico;
+36\. Trabalha o currículo, enquanto processo interdisciplinar e viabilizador da relação transmissão/produção de conhecimentos, em consonância com o contexto sócio-político-econômico;
 
-Conhece os princípios norteadores de todas as disciplinas que compõem os currículos da educação básica;
+37\. Conhece os princípios norteadores de todas as disciplinas que compõem os currículos da educação básica;
 
-Desenvolve pesquisa de campo, promovendo visitas, consultas e debates, estudos e outras fontes de informação, a fim de colaborar na fase de discussão do currículo pleno da escola;
+38\. Desenvolve pesquisa de campo, promovendo visitas, consultas e debates, estudos e outras fontes de informação, a fim de colaborar na fase de discussão do currículo pleno da escola;
 
-Busca a modernização dos métodos e técnicas utilizados pelo pessoal docente, sugerindo sua participação em programas de capacitação e demais eventos;
+39\. Busca a modernização dos métodos e técnicas utilizados pelo pessoal docente, sugerindo sua participação em programas de capacitação e demais eventos;
 
-Assessora o trabalho docente na busca de soluções para os problemas de reprovação e evasão escolar;
+40\. Assessora o trabalho docente na busca de soluções para os problemas de reprovação e evasão escolar;
 
-Contribui para o aperfeiçoamento do ensino e da aprendizagem desenvolvida pelo professor em sala de aula, na elaboração e implementação do projeto educativo da escola, consubstanciado numa educação transformadora;
+41\. Contribui para o aperfeiçoamento do ensino e da aprendizagem desenvolvida pelo professor em sala de aula, na elaboração e implementação do projeto educativo da escola, consubstanciado numa educação transformadora;
 
-Coordena as atividades de elaboração do regimento escolar;
+42\. Coordena as atividades de elaboração do regimento escolar;
 
-Participa da análise e escolha do livro didático;
+43\. Participa da análise e escolha do livro didático;
 
-Acompanha e orienta estagiários;
+44\. Acompanha e orienta estagiários;
 
-Participa de reuniões interdisciplinares;
+45\. Participa de reuniões interdisciplinares;
 
-Avalia e participa do encaminhamento dos alunos portadores de necessidades especiais, para os setores específicos de atendimento;
+46\. Avalia e participa do encaminhamento dos alunos portadores de necessidades especiais, para os setores específicos de atendimento;
 
-Promove a inclusão do aluno portador de necessidade especiais no ensino regular;
+47\. Promove a inclusão do aluno portador de necessidade especiais no ensino regular;
 
-Propicia aos educandos portadores de necessidades especiais a sua preparação profissional, orientação e encaminhamento para o mercado de trabalho;
+48\. Propicia aos educandos portadores de necessidades especiais a sua preparação profissional, orientação e encaminhamento para o mercado de trabalho;
 
-Coordena a elaboração, execução e avaliação de projetos pedagógicos e administrativos da escola;
+49\. Coordena a elaboração, execução e avaliação de projetos pedagógicos e administrativos da escola;
 
-Trabalha a integração social do aluno;
+50\. Trabalha a integração social do aluno;
 
-Traça perfil do aluno, através de observação, questionários, entrevistas e outros;
+51\. Traça perfil do aluno, através de observação, questionários, entrevistas e outros;
 
-Auxilia o aluno na escolha de profissões, levando em consideração a demanda e a oferta no mercado de trabalho;
+52\. Auxilia o aluno na escolha de profissões, levando em consideração a demanda e a oferta no mercado de trabalho;
 
-Orienta os professores na identificação de comportamentos divergentes dos alunos, levantando e selecionando, em conjunto, alternativas de soluções a serem adotadas;
+53\. Orienta os professores na identificação de comportamentos divergentes dos alunos, levantando e selecionando, em conjunto, alternativas de soluções a serem adotadas;
 
-Divulga experiências e materiais relativos à educação;
+54\. Divulga experiências e materiais relativos à educação;
 
-Promove e coordena reuniões com o corpo docente, discente e equipes administrativas e pedagógicas da unidade escolar;
+55\. Promove e coordena reuniões com o corpo docente, discente e equipes administrativas e pedagógicas da unidade escolar;
 
-Programa, realiza e presta contas das despesas efetuadas com recursos diversos;
+56\. Programa, realiza e presta contas das despesas efetuadas com recursos diversos;
 
-Coordena, acompanha e avalia as atividades administrativas e técnico pedagógicas da escola;
+57\. Coordena, acompanha e avalia as atividades administrativas e técnico pedagógicas da escola;
 
-Orienta escolas na regularização e nas normas legais referentes ao currículo e à vida escolar do aluno;
+58\. Orienta escolas na regularização e nas normas legais referentes ao currículo e à vida escolar do aluno;
 
-Emite parecer sobre processo de autorização e reconhecimento de escolas das redes estadual, municipal e particular;
+59\. Emite parecer sobre processo de autorização e reconhecimento de escolas das redes estadual, municipal e particular;
 
-Notifica escolas com funcionamento irregular;
+60\. Notifica escolas com funcionamento irregular;
 
-Faz cumprir as normas legais em relação à vida escolar do aluno;
+61\. Faz cumprir as normas legais em relação à vida escolar do aluno;
 
-Analisa e emite parecer em processos de equivalência de estudos realizados no exterior;
+62\. Analisa e emite parecer em processos de equivalência de estudos realizados no exterior;
 
-Normatiza vivências curriculares e a vida escolar do aluno;
+63\. Normatiza vivências curriculares e a vida escolar do aluno;
 
-Acompanha estabelecimentos escolares, avaliando o desempenho de seus componentes e verificando o cumprimento de normas e diretrizes para garantir a eficácia do processo educativo;
+64\. Acompanha estabelecimentos escolares, avaliando o desempenho de seus componentes e verificando o cumprimento de normas e diretrizes para garantir a eficácia do processo educativo;
 
-Emite parecer técnico quanto à criação, ampliação e extinção de escolas;
+65\. Emite parecer técnico quanto à criação, ampliação e extinção de escolas;
 
-Elabora documentos referentes à vida escolar dos alunos de escolas extintas;
+66\. Elabora documentos referentes à vida escolar dos alunos de escolas extintas;
 
-Participa da avaliação do grau de produtividade atingido pela escola, e pelo sistema estadual de ensino, apresentando subsídios para tomada de decisões a partir dos resultados das avaliações;
+67\. Participa da avaliação do grau de produtividade atingido pela escola, e pelo sistema estadual de ensino, apresentando subsídios para tomada de decisões a partir dos resultados das avaliações;
 
-Participa da gestão democrática da unidade escolar;
+68\. Participa da gestão democrática da unidade escolar;
 
-Executa outras atividades correlatas.
+69\. Executa outras atividades correlatas.
 
 **REQUISITOS PROFISSIOGRÁFICOS**
 
-**INSTRUÇÃO**
+• **INSTRUÇÃO**
 
 **ATIVIDADES DE DOCÊNCIA**
 
-Graduação em Licenciatura Plena para atuação nos diferentes níveis e modalidades de ensino, e excepcionalmente até a década da Educação poderá ser admitida, como formação mínima para o exercício da docência nas quatro primeiras séries do Ensino Fundamental, a obtida em nível médio com formação de Magistério. Para atuação na Educação Especial será exigido curso de especialização na área.
+• Graduação em Licenciatura Plena para atuação nos diferentes níveis e modalidades de ensino, e excepcionalmente até a década da Educação poderá ser admitida, como formação mínima para o exercício da docência nas quatro primeiras séries do Ensino Fundamental, a obtida em nível médio com formação de Magistério. Para atuação na Educação Especial será exigido curso de especialização na área.
 
 **ATIVIDADES DE SUPORTE PEDAGÓGICO**
 
-Habilitação específica, obtida em curso de Graduação em Pedagogia ou Pós-Graduação, garantida nesta formação a base comum nacional.
+• Habilitação específica, obtida em curso de Graduação em Pedagogia ou Pós-Graduação, garantida nesta formação a base comum nacional.
 
-Licenciatura Plena para direção, assessoramento e pesquisa.
+• Licenciatura Plena para direção, assessoramento e pesquisa.
 
-**EXPERIÊNCIA**
+• **EXPERIÊNCIA**
 
-Para o exercício de Atividades de Suporte Pedagógico será exigida do Professor experiência docente de 02 (dois) anos.
+• Para o exercício de Atividades de Suporte Pedagógico será exigida do Professor experiência docente de 02 (dois) anos.
 
 **CARACTERÍSTICAS PROFISSIOGRÁFICAS ADICIONAIS**
 
 O ocupante do cargo deve ser capaz de trabalho mental freqüente para retenção, compreensão, julgamento, decisão, crítica, avaliação de dados e soluções; capacidade de expressão verbal e escrita; capacidade de persuasão; responsabilidade com pessoas, políticas-pedagógicas, materiais, equipamentos, documentos e outros valores; habilidade para contatos freqüentes com o corpo docente, discente, comunidade escolar, autoridades, técnicos e público em geral; capacidade de lidar com informações confidenciais.
 
-EMBED Word.Picture.8
+**ESTADO DE ALAGOAS**
+
+**GABINETE DO GOVERNADOR**
+
+**LEI N.º 6.197, DE 26 DE SETEMBRO DE 2000.**
+
+## ANEXO III
+
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                     JORNADA DE TRABALHO - 20 HORAS                                                         Tabela n.º 1</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: PROFESSOR</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>470,78</p> </td> <td>   <p>482,55</p> </td> <td>   <p>494,61</p> </td> <td>   <p>506,98</p> </td> <td>   <p>519,65</p> </td> <td>   <p>532,64</p> </td> <td>   <p>545,96</p> </td> <td>   <p>559,61</p> </td> <td>   <p>573,60</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>427,98</p> </td> <td>   <p>438,68</p> </td> <td>   <p>449,65</p> </td> <td>   <p>460,89</p> </td> <td>   <p>472,41</p> </td> <td>   <p>484,22</p> </td> <td>   <p>496,33</p> </td> <td>   <p>508,74</p> </td> <td>   <p>521,45</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>389,07</p> </td> <td>   <p>398,80</p> </td> <td>   <p>408,77</p> </td> <td>   <p>418,99</p> </td> <td>   <p>429,46</p> </td> <td>   <p>440,20</p> </td> <td>   <p>451,21</p> </td> <td>   <p>462,49</p> </td> <td>   <p>474,05</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>330,71</p> </td> <td>   <p>338,98</p> </td> <td>   <p>347,46</p> </td> <td>   <p>356,14</p> </td> <td>   <p>365,05</p> </td> <td>   <p>374,17</p> </td> <td>   <p>383,53</p> </td> <td>   <p>393,11</p> </td> <td>   <p>402,94</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MAGISTÉRIO</p> </td> <td>   <p>277,91</p> </td> <td>   <p>284,86</p> </td> <td>   <p>291,98</p> </td> <td>   <p>299,28</p> </td> <td>   <p>306,76</p> </td> <td>   <p>314,43</p> </td> <td>   <p>322,29</p> </td> <td>   <p>330,35</p> </td> <td>   <p>338,61</p> </td> </tr> </tbody> </table>
+
+MEMÓRIA DE CÁLCULO:
+
+1\. A diferença do Nível Especial I – Magistério para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
+
+2\. A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
+
+3\. A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
+
+4\. O intervalo entre as classes é de 2,5% (dois e meio por cento).
 
 **ESTADO DE ALAGOAS**
 
@@ -647,35 +649,17 @@ EMBED Word.Picture.8
 
 ## ANEXO III
 
-| GRADE DE SUBSÍDIO JORNADA DE TRABALHO - 20 HORAS Tabela n.º 1 |
-| --- |
-| CARGO: PROFESSOR |
-
-CLASSES
-
-NÍVEISabcdefghiIII
-
-MESTRADO OU DOUTORADO470,78482,55494,61506,98519,65532,64545,96559,61573,60II
-
-ESPECIALIZAÇÃO427,98438,68449,65460,89472,41484,22496,33508,74521,45I
-
-LICENCIATURA PLENA389,07398,80408,77418,99429,46440,20451,21462,49474,05NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO330,71338,98347,46356,14365,05374,17383,53393,11402,94NÍVEL ESPECIAL I
-
-MAGISTÉRIO277,91284,86291,98299,28306,76314,43322,29330,35338,61
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                 JORNADA DE TRABALHO - 40 HORAS                                                                   Tabela n.º 2</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: PROFESSOR</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>941,56</p> </td> <td>   <p>965,10</p> </td> <td>   <p>989,23</p> </td> <td>   <p>1.013,96</p> </td> <td>   <p>1.039,31</p> </td> <td>   <p>1.065,29</p> </td> <td>   <p>1.091,92</p> </td> <td>   <p>1.119,22</p> </td> <td>   <p>1.147,20</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>855,96</p> </td> <td>   <p>877,36</p> </td> <td>   <p>899,30</p> </td> <td>   <p>921,78</p> </td> <td>   <p>944,82</p> </td> <td>   <p>968,44</p> </td> <td>   <p>992,65</p> </td> <td>   <p>1.017,47</p> </td> <td>   <p>1.042,91</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>778,15</p> </td> <td>   <p>797,60</p> </td> <td>   <p>817,54</p> </td> <td>   <p>837,98</p> </td> <td>   <p>858,93</p> </td> <td>   <p>880,41</p> </td> <td>   <p>902,42</p> </td> <td>   <p>924,98</p> </td> <td>   <p>948,10</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>661,43</p> </td> <td>   <p>677,96</p> </td> <td>   <p>694,91</p> </td> <td>   <p>712,28</p> </td> <td>   <p>730,09</p> </td> <td>   <p>748,34</p> </td> <td>   <p>767,05</p> </td> <td>   <p>786,23</p> </td> <td>   <p>805,88</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MAGISTÉRIO</p> </td> <td>   <p>555,82</p> </td> <td>   <p>569,72</p> </td> <td>   <p>583,96</p> </td> <td>   <p>598,56</p> </td> <td>   <p>613,52</p> </td> <td>   <p>628,86</p> </td> <td>   <p>644,58</p> </td> <td>   <p>660,70</p> </td> <td>   <p>677,21</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
-A diferença do Nível Especial I – Magistério para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
+5\. A diferença do Nível Especial I – Magistério para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
 
-A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
+6\. A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
 
-A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
+7\. A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
 
-O intervalo entre as classes é de 2,5% (dois e meio por cento).
-
-EMBED Word.Picture.8
+8\. O intervalo entre as classes é de 2,5% (dois e meio por cento).
 
 **ESTADO DE ALAGOAS**
 
@@ -685,35 +669,15 @@ EMBED Word.Picture.8
 
 ## ANEXO III
 
-| GRADE DE SUBSÍDIO JORNADA DE TRABALHO - 40 HORAS Tabela n.º 2 |
-| --- |
-| CARGO: PROFESSOR |
-
-CLASSES
-
-NÍVEISabcdefghiIII
-
-MESTRADO OU DOUTORADO941,56965,10989,231.013,961.039,311.065,291.091,921.119,221.147,20II
-
-ESPECIALIZAÇÃO855,96877,36899,30921,78944,82968,44992,651.017,471.042,91I
-
-LICENCIATURA PLENA778,15797,60817,54837,98858,93880,41902,42924,98948,10NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO661,43677,96694,91712,28730,09748,34767,05786,23805,88NÍVEL ESPECIAL I
-
-MAGISTÉRIO555,82569,72583,96598,56613,52628,86644,58660,70677,21
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                     JORNADA DE TRABALHO - 20 HORAS                                                         Tabela n.º 3</p> </td> </tr> <tr> <td colspan="10">   <p>GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>470,78</p> </td> <td>   <p>482,55</p> </td> <td>   <p>494,61</p> </td> <td>   <p>506,98</p> </td> <td>   <p>519,65</p> </td> <td>   <p>532,64</p> </td> <td>   <p>545,96</p> </td> <td>   <p>559,61</p> </td> <td>   <p>573,60</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>427,98</p> </td> <td>   <p>438,68</p> </td> <td>   <p>449,65</p> </td> <td>   <p>460,89</p> </td> <td>   <p>472,41</p> </td> <td>   <p>484,22</p> </td> <td>   <p>496,33</p> </td> <td>   <p>508,74</p> </td> <td>   <p>521,45</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>389,07</p> </td> <td>   <p>398,80</p> </td> <td>   <p>408,77</p> </td> <td>   <p>418,99</p> </td> <td>   <p>429,46</p> </td> <td>   <p>440,20</p> </td> <td>   <p>451,21</p> </td> <td>   <p>462,49</p> </td> <td>   <p>474,05</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>330,71</p> </td> <td>   <p>338,98</p> </td> <td>   <p>347,46</p> </td> <td>   <p>356,14</p> </td> <td>   <p>365,05</p> </td> <td>   <p>374,17</p> </td> <td>   <p>383,53</p> </td> <td>   <p>393,11</p> </td> <td>   <p>402,94</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
-A diferença do Nível Especial I – Magistério para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
+9\. A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
 
-A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
+10\. A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
 
-A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
-
-O intervalo entre as classes é de 2,5% (dois e meio por cento).
-
-EMBED Word.Picture.8
+11\. O intervalo entre as classes é de 2,5% (dois e meio por cento).
 
 **ESTADO DE ALAGOAS**
 
@@ -723,31 +687,15 @@ EMBED Word.Picture.8
 
 ## ANEXO III
 
-| GRADE DE SUBSÍDIO JORNADA DE TRABALHO - 20 HORAS Tabela n.º 3 |
-| --- |
-| GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO |
-
-CLASSES
-
-NÍVEISabcdefghiIII
-
-MESTRADO OU DOUTORADO470,78482,55494,61506,98519,65532,64545,96559,61573,60II
-
-ESPECIALIZAÇÃO427,98438,68449,65460,89472,41484,22496,33508,74521,45I
-
-LICENCIATURA PLENA389,07398,80408,77418,99429,46440,20451,21462,49474,05NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO330,71338,98347,46356,14365,05374,17383,53393,11402,94
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                 JORNADA DE TRABALHO - 40 HORAS                                                                   Tabela n.º 4</p> </td> </tr> <tr> <td colspan="10">   <p>GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>941,56</p> </td> <td>   <p>965,10</p> </td> <td>   <p>989,23</p> </td> <td>   <p>1.013,96</p> </td> <td>   <p>1.039,31</p> </td> <td>   <p>1.065,29</p> </td> <td>   <p>1.091,92</p> </td> <td>   <p>1.119,22</p> </td> <td>   <p>1.147,20</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>855,96</p> </td> <td>   <p>877,36</p> </td> <td>   <p>899,30</p> </td> <td>   <p>921,78</p> </td> <td>   <p>944,82</p> </td> <td>   <p>968,44</p> </td> <td>   <p>992,65</p> </td> <td>   <p>1.017,47</p> </td> <td>   <p>1.042,91</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>778,15</p> </td> <td>   <p>797,60</p> </td> <td>   <p>817,54</p> </td> <td>   <p>837,98</p> </td> <td>   <p>858,93</p> </td> <td>   <p>880,41</p> </td> <td>   <p>902,42</p> </td> <td>   <p>924,98</p> </td> <td>   <p>948,10</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL II</p>   <p>LIC. DE CURTA DURAÇÃO</p> </td> <td>   <p>661,43</p> </td> <td>   <p>677,96</p> </td> <td>   <p>694,91</p> </td> <td>   <p>712,28</p> </td> <td>   <p>730,09</p> </td> <td>   <p>748,34</p> </td> <td>   <p>767,05</p> </td> <td>   <p>786,23</p> </td> <td>   <p>805,88</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
-A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
+12\. A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
 
-A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
+13\. A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
 
-O intervalo entre as classes é de 2,5% (dois e meio por cento).
-
-EMBED Word.Picture.8
+14\. O intervalo entre as classes é de 2,5% (dois e meio por cento).
 
 **ESTADO DE ALAGOAS**
 
@@ -757,31 +705,17 @@ EMBED Word.Picture.8
 
 ## ANEXO III
 
-| GRADE DE SUBSÍDIO JORNADA DE TRABALHO - 40 HORAS Tabela n.º 4 |
-| --- |
-| GRUPO DE CARGOS: ESPECIALISTA EM EDUCAÇÃO |
-
-CLASSES
-
-NÍVEISabcdefghiIII
-
-MESTRADO OU DOUTORADO941,56965,10989,231.013,961.039,311.065,291.091,921.119,221.147,20II
-
-ESPECIALIZAÇÃO855,96877,36899,30921,78944,82968,44992,651.017,471.042,91I
-
-LICENCIATURA PLENA778,15797,60817,54837,98858,93880,41902,42924,98948,10NÍVEL ESPECIAL II
-
-LIC. DE CURTA DURAÇÃO661,43677,96694,91712,28730,09748,34767,05786,23805,88
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                    JORNADA DE TRABALHO - 30 HORAS                                                                Tabela n.º 5</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER.</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>706,17</p> </td> <td>   <p>723,82</p> </td> <td>   <p>741,92</p> </td> <td>   <p>760,47</p> </td> <td>   <p>779,48</p> </td> <td>   <p>798,97</p> </td> <td>   <p>818,94</p> </td> <td>   <p>839,41</p> </td> <td>   <p>860,40</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>641,97</p> </td> <td>   <p>658,02</p> </td> <td>   <p>674,47</p> </td> <td>   <p>691,33</p> </td> <td>   <p>708,61</p> </td> <td>   <p>726,33</p> </td> <td>   <p>744,49</p> </td> <td>   <p>763,10</p> </td> <td>   <p>782,18</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>583,60</p> </td> <td>   <p>598,19</p> </td> <td>   <p>613,14</p> </td> <td>   <p>628,47</p> </td> <td>   <p>644,19</p> </td> <td>   <p>660,29</p> </td> <td>   <p>676,80</p> </td> <td>   <p>693,72</p> </td> <td>   <p>711,06</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MÉDIO</p> </td> <td>   <p>416,86</p> </td> <td>   <p>427,28</p> </td> <td>   <p>437,96</p> </td> <td>   <p>448,91</p> </td> <td>   <p>460,14</p> </td> <td>   <p>471,64</p> </td> <td>   <p>483,43</p> </td> <td>   <p>495,52</p> </td> <td>   <p>507,90</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
-A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
+15\. A diferença do Nível Especial I – Médio para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
 
-A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
+16\. A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
 
-O intervalo entre as classes é de 2,5% (dois e meio por cento).
+17\. A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
 
-EMBED Word.Picture.8
+18\. O intervalo entre as classes é de 2,5% (dois e meio por cento).
 
 **ESTADO DE ALAGOAS**
 
@@ -791,69 +725,17 @@ EMBED Word.Picture.8
 
 ## ANEXO III
 
-| GRADE DE SUBSÍDIO JORNADA DE TRABALHO - 30 HORAS Tabela n.º 5 |
-| --- |
-| CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER. |
-
-CLASSES
-
-NÍVEISabcdefghiIII
-
-MESTRADO OU DOUTORADO706,17723,82741,92760,47779,48798,97818,94839,41860,40II
-
-ESPECIALIZAÇÃO641,97658,02674,47691,33708,61726,33744,49763,10782,18I
-
-LICENCIATURA PLENA583,60598,19613,14628,47644,19660,29676,80693,72711,06NÍVEL ESPECIAL I
-
-MÉDIO416,86427,28437,96448,91460,14471,64483,43495,52507,90
+<table> <tbody> <tr> <td colspan="10">   <p>GRADE DE SUBSÍDIO                                                    JORNADA DE TRABALHO - 40 HORAS                                                                Tabela n.º 6</p> </td> </tr> <tr> <td colspan="10">   <p>CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER.</p> </td> </tr> <tr> <td>   <p>CLASSES</p>   <p>NÍVEIS</p> </td> <td>   <p>a</p> </td> <td>   <p>b</p> </td> <td>   <p>c</p> </td> <td>   <p>d</p> </td> <td>   <p>e</p> </td> <td>   <p>f</p> </td> <td>   <p>g</p> </td> <td>   <p>h</p> </td> <td>   <p>i</p> </td> </tr> <tr> <td>   <p>III</p>   <p>MESTRADO OU DOUTORADO</p> </td> <td>   <p>941,56</p> </td> <td>   <p>965,10</p> </td> <td>   <p>989,23</p> </td> <td>   <p>1.013,96</p> </td> <td>   <p>1.039,31</p> </td> <td>   <p>1.065,29</p> </td> <td>   <p>1.091,92</p> </td> <td>   <p>1.119,22</p> </td> <td>   <p>1.147,20</p> </td> </tr> <tr> <td>   <p>II</p>   <p>ESPECIALIZAÇÃO</p> </td> <td>   <p>855,96</p> </td> <td>   <p>877,36</p> </td> <td>   <p>899,30</p> </td> <td>   <p>921,78</p> </td> <td>   <p>944,82</p> </td> <td>   <p>968,44</p> </td> <td>   <p>992,65</p> </td> <td>   <p>1.017,47</p> </td> <td>   <p>1.042,91</p> </td> </tr> <tr> <td>   <p>I</p>   <p>LICENCIATURA PLENA</p> </td> <td>   <p>778,15</p> </td> <td>   <p>797,60</p> </td> <td>   <p>817,54</p> </td> <td>   <p>837,98</p> </td> <td>   <p>858,93</p> </td> <td>   <p>880,41</p> </td> <td>   <p>902,42</p> </td> <td>   <p>924,98</p> </td> <td>   <p>948,10</p> </td> </tr> <tr> <td>   <p>NÍVEL ESPECIAL I</p>   <p>MÉDIO</p> </td> <td>   <p>555,82</p> </td> <td>   <p>569,72</p> </td> <td>   <p>583,96</p> </td> <td>   <p>598,56</p> </td> <td>   <p>613,52</p> </td> <td>   <p>628,86</p> </td> <td>   <p>644,58</p> </td> <td>   <p>660,70</p> </td> <td>   <p>677,21</p> </td> </tr> </tbody> </table>
 
 MEMÓRIA DE CÁLCULO:
 
-A diferença do Nível Especial I – Médio para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
+19\. A diferença do Nível Especial I – Médio para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
 
-A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
+20\. A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
 
-A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
+21\. A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
 
-O intervalo entre as classes é de 2,5% (dois e meio por cento).
-
-EMBED Word.Picture.8
-
-**ESTADO DE ALAGOAS**
-
-**GABINETE DO GOVERNADOR**
-
-**LEI N.º 6.197, DE 26 DE SETEMBRO DE 2000.**
-
-## ANEXO III
-
-| GRADE DE SUBSÍDIO JORNADA DE TRABALHO - 40 HORAS Tabela n.º 6 |
-| --- |
-| CARGO: TÉCNICO DE ESPORTE E LAZER, TÉCNICO DE EDUCAÇÃO E ORIENTADOR DE ESPORTE E LAZER. |
-
-CLASSES
-
-NÍVEISabcdefghiIII
-
-MESTRADO OU DOUTORADO941,56965,10989,231.013,961.039,311.065,291.091,921.119,221.147,20II
-
-ESPECIALIZAÇÃO855,96877,36899,30921,78944,82968,44992,651.017,471.042,91I
-
-LICENCIATURA PLENA778,15797,60817,54837,98858,93880,41902,42924,98948,10NÍVEL ESPECIAL I
-
-MÉDIO555,82569,72583,96598,56613,52628,86644,58660,70677,21
-
-MEMÓRIA DE CÁLCULO:
-
-A diferença do Nível Especial I – Médio para o Nível I – Licenciatura Plena é de 40% (quarenta por cento).
-
-A diferença do Nível I – Licenciatura Plena para o Nível II – Especialização é de 10% (dez por cento).
-
-A diferença do Nível II – Especialização para o Nível III – Mestrado ou Doutorado é de 10% (dez por cento).
-
-O intervalo entre as classes é de 2,5% (dois e meio por cento).
-
-EMBED Word.Picture.8
+22\. O intervalo entre as classes é de 2,5% (dois e meio por cento).
 
 **ESTADO DE ALAGOAS**
 
@@ -863,11 +745,7 @@ EMBED Word.Picture.8
 
 ## ANEXO IV — TABELA DE TEMPO DE SERVIÇO PARA EFEITO DE ENQUADRAMENTO
 
-| **Classes** | **Tempo de Serviço** |
-| --- | --- |
-| **a** **b** **c** **d** **e** **f** **g** **h** **i** | **0 a 3 anos** **3 anos e 1 dia a 6 anos** **6 anos e 1 dia a 9 anos** **9 anos e 1 dia a 12anos** **12 anos e 1 dia a 15 anos** **15 anos e 1 dia a 18 anos** **18 anos e 1 dia a 21 anos** **21 anos e 1 dia a 24 anos** **a partir de 24 anos e 1 dia** |
-
-EMBED Word.Picture.8
+<table>   <tbody>     <tr>       <td>         <p><br></p>         <p><strong>Classes</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>Tempo de Serviço</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>a</strong></p>         <p><br></p>         <p><strong>b</strong></p>         <p><br></p>         <p><strong>c</strong></p>         <p><br></p>         <p><strong>d</strong></p>         <p><br></p>         <p><strong>e</strong></p>         <p><br></p>         <p><strong>f</strong></p>         <p><br></p>         <p><strong>g</strong></p>         <p><br></p>         <p><strong>h</strong></p>         <p><br></p>         <p><strong>i</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>0 a 3 anos</strong> </p>         <p><br></p>         <p><strong>3 anos e 1 dia a 6 anos</strong></p>         <p><br></p>         <p><strong>6 anos e 1 dia a 9 anos</strong></p>         <p><br></p>         <p><strong>9 anos e 1 dia a 12anos</strong></p>         <p><br></p>         <p><strong>12 anos e 1 dia a 15 anos</strong></p>         <p><br></p>         <p><strong>15 anos e 1 dia a 18 anos</strong></p>         <p><br></p>         <p><strong>18 anos e 1 dia a 21 anos</strong></p>         <p><br></p>         <p><strong>21 anos e 1 dia a 24 anos</strong></p>         <p><br></p>         <p>  <strong>a partir de 24 anos e 1 dia</strong> </p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 **ESTADO DE ALAGOAS**
 
@@ -879,18 +757,6 @@ EMBED Word.Picture.8
 
 **I**
 
-| **GRADE DE SUBSÍDIO** |  |  |
-| --- | --- | --- |
-| **Cargo Estável não Habilitado** | **Jornada de Trabalho** |  |
-| **30 horas** | **40 Horas** |  |
-| **Técnico de Esporte e Lazer** **Técnico de Educação** **Orientador de Esporte e Lazer** | **583,60** **583,60** **416,87** | **778,15** **778,15** **555,82** |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRADE DE SUBSÍDIO</strong></p>       </td>     </tr>     <tr>       <td rowspan="2">         <p><strong>Cargo Estável não Habilitado</strong></p>       </td>       <td>         <p><strong>Jornada de Trabalho</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>30 horas</strong></p>       </td>       <td>         <p><strong>40 Horas</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>Técnico de Esporte e Lazer</strong></p>         <p><br></p>         <p><strong>Técnico de Educação</strong></p>         <p><br></p>         <p><strong>Orientador de Esporte e Lazer</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>583,60</strong></p>         <p><br></p>         <p><strong>583,60</strong></p>         <p><br></p>         <p><strong>416,87</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>778,15</strong></p>         <p><br></p>         <p><strong>778,15</strong></p>         <p><br></p>         <p><strong>555,82</strong></p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 (\*) Publicada no DOE de 27/09/2000.
-
-PAGE
-
-PAGE 22
-
-**SECRETARIA DE ESTADO DA EDUCAÇÃO DE ALAGOAS**
-
-**CARGO: PROFESSOR QUADRO: MAGISTÉRIO**

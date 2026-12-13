@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Governo do Estado autorizado a doar à "ACADEMIA PARAIBANA DE POESIA", com sede nesta Capital, o prédio n° 460, sito à rua Barão do Triunfo, já ocupado em comodato pela citada sociedade cultural.
 
-**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 16 de junho de 1987; 999 da Proclamação da República. Jann Mant TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de junho de 1987; 999 da Proclamação da República. Jann Mant TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLIC:CO NO D. OFICIAL DESTA DATA Em 171\_06 / 1957 SECRETARIA DO GOVERNO

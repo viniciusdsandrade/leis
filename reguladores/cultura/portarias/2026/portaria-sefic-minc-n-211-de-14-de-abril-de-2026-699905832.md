@@ -580,7 +580,7 @@ Valor Aprovado: R$ 131.942,25
 
 Prazo de Captação: 15/04/2026 à 31/12/2026
 
-Resumo do Projeto: Publicação e implementação da obra literária Passando as Amarelinhas: uma odisseia com heróis comuns, acompanhada de 20 Manuais do Professor e 400 Cartilhas do Estudante, com distribuição gratuita em escolas públicas de Ibaiti \_ PR. O projeto atenderá 10 turmas do ensino fundamental II, cerca de 400 estudantes, promovendo mediação literária ao longo de 8 meses, com encontros presenciais da autora, formação de educadores e disponibilização de versão digital acessível.Todos os processos de pré- produção, produção e pós-produção dos materiais serão realizados em Curitiba - PR.
+Resumo do Projeto: Publicação e implementação da obra literária Passando as Amarelinhas: uma odisseia com heróis comuns, acompanhada de 20 Manuais do Professor e 400 Cartilhas do Estudante, com distribuição gratuita em escolas públicas de Ibaiti \_ PR. O projeto atenderá 10 turmas do ensino fundamental II, cerca de 400 estudantes, promovendo mediação literária ao longo de 8 meses, com encontros presenciais da autora, formação de educadores e disponibilização de versão digital acessível.Todos os processos de pré-produção, produção e pós-produção dos materiais serão realizados em Curitiba - PR.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 

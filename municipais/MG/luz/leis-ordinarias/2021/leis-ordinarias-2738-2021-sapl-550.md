@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.luz.mg.leg.br/norma/550"
 fonte_texto: "https://sapl.luz.mg.leg.br/media/sapl/public/normajuridica/2021/550/lei_2.738_2021___concede_auxilio_financeiro_para_professores.pdf"
 sha256_fonte: "572565c24c583201bbe2dc0878965be51ce7da35e44b574b87e80c3f9a6cd25a"
-sha256_texto: "faf74ef44ccb0a1f28b7ac6af467a426adf1ddd4428cf0baf4e1ca0d109c7de0"
+sha256_texto: "5b756659d5efbb5b287eb98a65f772a992d6aaf202c5d9fdb7cc6fb037fb06e0"
 baixado_em: "2026-10-16"
 ---
 
@@ -37,7 +37,7 @@ freqüência ao Curso, bem como, a apresentação do comprovante de pagamento da
 
 **§ 2º** - Para fins do disposto no parágrafo anterior os valores recebidos que eventualmente poderão ser passiveis de devolução, a atualização monetária e os juros previstos deverão ser descontados em folha de pagamento, devendo a beneficiária firmar previamente autorização para tanto.
 
-**§ 3º** - As beneficiárias desta Lei que desistirem ao longo de 2021, do curso em que se encontra matriculada, além do previsto no § 1°, ficará impedida de receber novo auxílio financeiro mensal para custeio de parte dos cursos de graduação e pós- graduação lato e stricto sensu nos três anos seguintes.
+**§ 3º** - As beneficiárias desta Lei que desistirem ao longo de 2021, do curso em que se encontra matriculada, além do previsto no § 1°, ficará impedida de receber novo auxílio financeiro mensal para custeio de parte dos cursos de graduação e pós-graduação lato e stricto sensu nos três anos seguintes.
 
 **Art. 4º.** Para cobrir as despesas decorrentes da execução desta Lei serão utilizadas as dotações da Lei Orçamentária Municipal vigente.
 

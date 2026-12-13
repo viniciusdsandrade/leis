@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.acrelandia.ac.leg.br/norma/1"
 fonte_texto: "https://sapl.acrelandia.ac.leg.br/media/sapl/public/normajuridica/1993/1/lei_organica_do_municipio_de_acrelandia_atualizada_em_04-12-2025.pdf"
 sha256_fonte: "6aa392c94a1ff456d24657d322abb9f6777a6fd4d5551a7c8835d61e1f8ff3d9"
-sha256_texto: "bc88d5d13f2869b74abdf648136f25536e368b045854ae9d3a7c279545d32d3b"
+sha256_texto: "6ea4e1d9d4c3b64b4cb80fbce536b9f9c20aae9e7318e068db301ce15fae5e27"
 baixado_em: "2026-10-15"
 ---
 
@@ -303,7 +303,7 @@ I – dá posse aos vereadores eleitos;
 
 II – eleição e posse da Mesa Diretora da Câmara será eleita para um mandato de 2 (dois) anos, permitida uma reeleição de qualquer de seus membros para o mesmo cargo, assegurando quando possível a proporcionalidade. (alterado pela Emenda Modificativa n° 02, de 02 de dezembro de 2025 – DOE n° 14.161 de 04/12/2025).
 
-**§ 4º.** – Procedida a eleição da Mesa Diretora, em seguida, na mesma sessão solene, tomarão posse e prestarão compromisso perante a Câmara Municipal, o Prefeito e o Vice- prefeito eleitos.
+**§ 4º.** – Procedida a eleição da Mesa Diretora, em seguida, na mesma sessão solene, tomarão posse e prestarão compromisso perante a Câmara Municipal, o Prefeito e o Vice-prefeito eleitos.
 
 **§ 5º.** – A convocação extraordinária da Câmara far-se-á:
 
@@ -655,7 +655,7 @@ IV – idade mínima de vinte e um anos.
 
 **Art. 52** - Fica assegurado ao Prefeito do Município, o gozo de trinta dias de férias anuais, mediante comunicação á camara, com antecedência mínima de 30 dias do inicio do período pretendido. § - 1º - O Prefeito, nos casos de vaga, impedimento e ausência do Município, será automaticamente substituído pelo Vice-Prefeito.
 
-**§ 2º** - O vice- prefeito, alem de outras atribuições que lhe foram conferidas por lei, auxiliara o prefeito, sempre que for por ele convocado para missões especiais.
+**§ 2º** - O vice-prefeito, alem de outras atribuições que lhe foram conferidas por lei, auxiliara o prefeito, sempre que for por ele convocado para missões especiais.
 
 **Art. 53** - Em caso de impedimento ou ausência do perfeito e do vice-prefeito, ou ainda, vacância dos respectivos cargos, será chamado para o exercício do poder executivo, o presidente da Camara Municipal ou seu substituto.
 
@@ -1025,7 +1025,7 @@ II – estimular e assistir, tecnicamente, projetos comunitários e associativos
 
 III – urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização.
 
-**§ 2º** - Na promoção de seus programas de habilitação popular, o Município deverá articular- se com os órgãos estaduais regionais e Federais, competentes, e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
+**§ 2º** - Na promoção de seus programas de habilitação popular, o Município deverá articular-se com os órgãos estaduais regionais e Federais, competentes, e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
 **Art. 95º** - O Município, em consonância com a sua política urbana e segundo o disposto em seu plano diretor, deverá promover programas de saneamento básico destinados a melhorar as condições sanitárias e ambientais das áreas urbanas e os níveis de saúde da população.
 
@@ -1265,9 +1265,9 @@ Capitulo VI DA CIENCIA E TECNIOLOGIA
 
 **Art. 144** – O Município promoverá incentivos fiscais as empresas que comprovadamente aplicaram recursos próprios no desenvolvimento e na difusão da ciência tecnológica regional.
 
-Parágrafo Único – O Município deverá promover igualmente, incentivo na capacitação técnico- cientifica de mão-de-obra.
+Parágrafo Único – O Município deverá promover igualmente, incentivo na capacitação técnico-cientifica de mão-de-obra.
 
-Parágrafo Único – O Município deverá promover igualmente, incentivo na capacitação técnico- cientifica de mão-de-obra.
+Parágrafo Único – O Município deverá promover igualmente, incentivo na capacitação técnico-cientifica de mão-de-obra.
 
 **Art. 145** – A Política cientifica e tecnologia municipal deverá estabelecer prioridade para a solução dos problemas sócio-econômicos locais, visando o bem está dos municípios.
 

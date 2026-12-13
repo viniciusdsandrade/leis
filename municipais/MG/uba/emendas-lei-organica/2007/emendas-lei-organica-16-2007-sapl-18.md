@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.uba.mg.leg.br/norma/18"
 fonte_texto: "https://sapl.uba.mg.leg.br/media/sapl/public/normajuridica/2007/18/18_texto_integral.pdf"
 sha256_fonte: "22880f4bf28900a3536578882ddd5e0e63ccca107d96ce6665ae882d101c411c"
-sha256_texto: "0823da9035e405914a0bb7a9c7937ad22c21fef2bd74af03bb0529ec79fcfd41"
+sha256_texto: "2c807d306d764b6cabea789dc6ad41e3d1df79568a8e8a9b650925330e475cfd"
 baixado_em: "2026-10-16"
 ---
 
@@ -67,7 +67,7 @@ d) deficiência mental: funcionamento intelectual significativamente inferior à
 
 e) deficiência múltipla – associação de duas ou mais deficiências; e
 
-II – pessoa com mobilidade reduzida, aquela que, não se enquadrando no conceito de pessoa portadora de deficiência, tenha, por qualquer motivo, dificuldade de movimentar- se, permanente ou temporariamente, gerando redução efetiva da mobilidade, flexibilidade, coordenação motora e percepção.
+II – pessoa com mobilidade reduzida, aquela que, não se enquadrando no conceito de pessoa portadora de deficiência, tenha, por qualquer motivo, dificuldade de movimentar-se, permanente ou temporariamente, gerando redução efetiva da mobilidade, flexibilidade, coordenação motora e percepção.
 
 **Art. 3º** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 

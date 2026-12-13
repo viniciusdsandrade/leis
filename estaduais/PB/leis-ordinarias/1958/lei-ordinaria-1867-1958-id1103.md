@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1958
 
-LEI N. 1.367 de 30 de Setembro Autcriza o Poder Executivo a con- ceder uma subvenção mensal a Sociedade Medica de Campina Grande e a abrir o de dito necessario.
+LEI N. 1.367 de 30 de Setembro Autcriza o Poder Executivo a conceder uma subvenção mensal a Sociedade Medica de Campina Grande e a abrir o de dito necessario.
 
 O Governador do Estado da Paraíba: Faço saber - que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

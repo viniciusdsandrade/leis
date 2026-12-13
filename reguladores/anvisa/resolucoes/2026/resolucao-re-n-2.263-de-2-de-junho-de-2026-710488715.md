@@ -256,7 +256,7 @@ Planmeca Promax
 
 ESTABLISHMENT LABS BRASIL PRODUTOS PARA SAUDE LTDA / 08.290.164/0001-02
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid™
 
 25351.590988/2016-04 / 80588390002
 
@@ -448,7 +448,7 @@ PRÓTESE DE QUADRIL NÃO CIMENTADA - PERFORMANCE
 
 Intermariner do Brasil Comercio, Importação e Exportação Ltda / 28.931.770/0001-77
 
-SpermFreeze Solution
+SpermFreeze Solution™
 
 25351.064803/2024-19 / 82592930009
 
@@ -832,19 +832,19 @@ Sistema de Joelho com Restrição Genesis II
 
 80247 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 1583644245
 
-SISTEMA DE MOBILIDADE DUPLA OR3O
+SISTEMA DE MOBILIDADE DUPLA OR3O™
 
 25351.723468/2021-50 / 80804050331
 
 80248 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 1624957251
 
-SISTEMA DE MOBILIDADE DUPLA OR3O
+SISTEMA DE MOBILIDADE DUPLA OR3O™
 
 25351.723468/2021-50 / 80804050331
 
 80254 - MATERIAL ORTOPEDIA - Alteração de registro - Aprovação requerida - Alteração/inclusão de componente/acessório em sistema / 1623600251
 
-SISTEMA DE MOBILIDADE DUPLA OR3O
+SISTEMA DE MOBILIDADE DUPLA OR3O™
 
 25351.723468/2021-50 / 80804050331
 

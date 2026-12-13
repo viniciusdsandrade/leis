@@ -353,7 +353,7 @@ b) deixar de manter placa alusiva à concessão do benefício fiscal no local do
 
 **§ 19** - No caso de reincidência de infração, no período de 12 (doze) meses, haverá um agravamento das penalidades, obedecendo às seguintes condições:
 
-a) para as infrações penalizadas com 60 (sessenta) UFERR, aplicar- se-ão 120 UFERR;
+a) para as infrações penalizadas com 60 (sessenta) UFERR, aplicar-se-ão 120 UFERR;
 
 b) para as infrações penalizadas com 100 (cem) UFERR, aplicar-se- á a suspensão dos incentivos até a regularização.
 

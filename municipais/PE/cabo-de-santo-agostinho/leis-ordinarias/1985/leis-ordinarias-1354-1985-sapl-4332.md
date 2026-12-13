@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4332"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4376/text"
 sha256_fonte: "805112e316ff46e68fc3022e7aca085e70c1d45bb102831efa705e90cbd04148"
-sha256_texto: "34f4ecc832b26f1bb1d048cc55d2eb44e5d51dfd31ce3a5db7da52392cb38641"
+sha256_texto: "6edeb92c898125dee7c9cb87002d0c41499fcdac1c0d59684ab84919252e0ef9"
 capturado_em_fonte: "2026-10-27T22:05:40.420711-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -107,7 +107,7 @@ câmbio, seguro e distribuição de títulos e valores mobiliários.
 
 Parágrafo único
 
-O disposto dos itens III e IV deste artigo, não se aplica a participação de microempresas em Centrais de Compras, Bol­sas de Subcontratação, Consórcio de Exportação e outras associações assemelhadas.
+O disposto dos itens III e IV deste artigo, não se aplica a participação de microempresas em Centrais de Compras, Bolsas de Subcontratação, Consórcio de Exportação e outras associações assemelhadas.
 
 
 #### CAPÍTULO II — DO CADASTRAMENTO ESPECIAL
@@ -130,7 +130,7 @@ Tratando-se de empresa já constituída, constarão da comunicação:
 
 I –
 
-nome e identificação da firma individual ou da pessoa ju­rídica;
+nome e identificação da firma individual ou da pessoa jurídica;
 
 
 II –
@@ -170,7 +170,7 @@ que a empresa não se enquadra nas hipóteses de exclusão previstas nesta Lei.
 
 Art. 8º.
 
-As comunicações de que tratam os artigos 6º e 7º, são indispensáveis para que as empresas se utilizem dos benefícios des­ta Lei.
+As comunicações de que tratam os artigos 6º e 7º, são indispensáveis para que as empresas se utilizem dos benefícios desta Lei.
 
 
 Art. 9º.
@@ -185,7 +185,7 @@ A perda da condição de Microempresa, em decorrência do excesso de receita bru
 
 Art. 10.
 
-O cancelamento do registro ou cadastramento pode­rá ser feito:
+O cancelamento do registro ou cadastramento poderá ser feito:
 
 
 I –
@@ -195,7 +195,7 @@ a pedido do titular de firma individual ou de sócios da pessoa jurídica;
 
 II –
 
-de ofício, em caso de descumprimento de disposição des­ta Lei.
+de ofício, em caso de descumprimento de disposição desta Lei.
 
 
 #### CAPÍTULO III — DO REGIME TRIBUTÁRIO
@@ -225,7 +225,7 @@ da condição de responsável para o recolhimento da parcela relativa ao Imposto
 
 Art. 12.
 
-A Microempresa não estará dispensada da escrituração fiscal no Livro de Registro dos Serviços Prestados, ficando obriga­da, inclusive, a manter arquivada a documentação relativa aos atos nego­ciais que praticar ou em que intervir.
+A Microempresa não estará dispensada da escrituração fiscal no Livro de Registro dos Serviços Prestados, ficando obrigada, inclusive, a manter arquivada a documentação relativa aos atos negociais que praticar ou em que intervir.
 
 
 Art. 13.
@@ -238,7 +238,7 @@ A Microempresa que deixar de preencher as condições para seu enquadramento no 
 
 Art. 14.
 
-A pessoal jurídica ou a firma individual que em inobservância dos requisitos desta LEI, enquadrar-se ou manter-se registrada como Microempresa, estará sujeita as seguintes consequências e penalida­des:  
+A pessoal jurídica ou a firma individual que em inobservância dos requisitos desta LEI, enquadrar-se ou manter-se registrada como Microempresa, estará sujeita as seguintes consequências e penalidades:  
 1-Cancelamento de ofício do seu registro como Microempresa;  
 2-Pagamento do Imposto Sobre Serviço, acrescido de juros moratórios e correção monetária, contados desde a data em que tal tributo deveria ter sido pago ate a data do seu efetivo pagamento;  
 3-Multa equivalente a:
@@ -246,12 +246,12 @@ A pessoal jurídica ou a firma individual que em inobservância dos requisitos d
 
 a)
 
-200% (duzentos por cento) do valor atualizado do tribu­to devido, em caso de delo, fraude ou simulação e, especialmente, nos casos de falsidade das declarações ou informações prestadas;
+200% (duzentos por cento) do valor atualizado do tributo devido, em caso de delo, fraude ou simulação e, especialmente, nos casos de falsidade das declarações ou informações prestadas;
 
 
 b)
 
-50% (cinquenta por cento) do valor atualizado do Impos­to devido, nos demais casos.
+50% (cinquenta por cento) do valor atualizado do Imposto devido, nos demais casos.
 
 
 Art. 15.

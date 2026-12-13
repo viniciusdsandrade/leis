@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.255 , de 25 de de 19 81 junho Reajusta os vencimentos dos servidores da Secretaria do Poder Le- gislativo do Estado.
+LEI N.° 4.255 , de 25 de de 19 81 junho Reajusta os vencimentos dos servidores da Secretaria do Poder Legislativo do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - O benefício previsto neste artigo te- rã vigência até 30 de junho do corrente ano.
 
-**Art. 2°** - Os valores dos níveis de vencimentos dos car- gos do Quadro de Pessoal da Secretaria da Assembléia Legislativa, ficam re ajustados em duas etapas sucessivas, a primeira a partir de 1° de julho e a segunda, a partir de 1º de dezembro do corrente ano, observados os crité rios estabelecidos nos Anexos: I, II, III, IV, V, VI, VIII, IX e X desta Lei.
+**Art. 2°** - Os valores dos níveis de vencimentos dos cargos do Quadro de Pessoal da Secretaria da Assembléia Legislativa, ficam re ajustados em duas etapas sucessivas, a primeira a partir de 1° de julho e a segunda, a partir de 1º de dezembro do corrente ano, observados os crité rios estabelecidos nos Anexos: I, II, III, IV, V, VI, VIII, IX e X desta Lei.
 
 **Art. 3°** - As Funções Gratificadas, designadas pelos sím bolos FG-1, FG-2 e FG-3, ficam reajustadas de acôrdo com o Anexo VIII.
 
-**Art. 4°** - Os níveis de vencimentos dos cargos declara- dos "extinto quando vagar" (Lei n° 3.802/75, Art. 17, letra "b"', ns: 5,6, 9 e 10) do Quadro Suplementar, são os fixados no Anexo VII.
+**Art. 4°** - Os níveis de vencimentos dos cargos declarados "extinto quando vagar" (Lei n° 3.802/75, Art. 17, letra "b"', ns: 5,6, 9 e 10) do Quadro Suplementar, são os fixados no Anexo VII.
 
 **Art. 5°** - Os proventos do pessoal inativo da Secretaria
 
@@ -41,19 +41,19 @@ LEI N° 4.255 DE 1981 DE 25 DE junho do Poder Legislativo, excetuados os especif
 
 Lei n° 3.935/77, serão reajustados em 40% (quarenta por cento) começar de 1º de julho e em 60% (sessenta por cento) a partir de 1° de dezembro do corrente ano.
 
-**Art. 6°** - O salário dos servidores regidos pe- la Consolidação das Leis do Trabalho, ficam reajustados, a partir de 1° de julho, em 40% (quarenta por cento) e em 60% (sessenta por cento) a partir de 1° de dezembro do corrente ano, excluido o va- lor do abono provisório.
+**Art. 6°** - O salário dos servidores regidos pela Consolidação das Leis do Trabalho, ficam reajustados, a partir de 1° de julho, em 40% (quarenta por cento) e em 60% (sessenta por cento) a partir de 1° de dezembro do corrente ano, excluido o valor do abono provisório.
 
-**Art. 7º** - O valor do Salário-Família, por de- pendente, será de CR$ 210,00 (duzentos e dez cruzeiros) a partir de 1° de julho, elevando-se para CR$ 336,00 (trezentos e trinta e seis cruzeiros) a partir de l° de dezembro.
+**Art. 7º** - O valor do Salário-Família, por dependente, será de CR$ 210,00 (duzentos e dez cruzeiros) a partir de 1° de julho, elevando-se para CR$ 336,00 (trezentos e trinta e seis cruzeiros) a partir de l° de dezembro.
 
-**Art. 8º** - Aos servidores do Grupo Serviços Au- xiliares será concedida uma gratificação de 50% ( cinquenta por cen- to) sobre os seus vencimentos, por Ato da Mesa.
+**Art. 8º** - Aos servidores do Grupo Serviços Auxiliares será concedida uma gratificação de 50% ( cinquenta por cento) sobre os seus vencimentos, por Ato da Mesa.
 
-Parágrafo Único - A vantagem deste Artigo será estendida aos funcionários que estejam à disposição da Assembleia Legislativa, no exercício de funções análogas às do Grupo Servi- ços Auxiliares.
+Parágrafo Único - A vantagem deste Artigo será estendida aos funcionários que estejam à disposição da Assembleia Legislativa, no exercício de funções análogas às do Grupo Serviços Auxiliares.
 
-**Art. 9°** - A retribuição mensal dos cargos de Secretário Geral, Secretário Administrativo e Secretario Legisla- tivo, em face das garantias que lhes foram asseguradas pelo arti- go 19, § 3º, da Lei n° 3.653, de 08/02/71, será o total fixado no
+**Art. 9°** - A retribuição mensal dos cargos de Secretário Geral, Secretário Administrativo e Secretario Legislativo, em face das garantias que lhes foram asseguradas pelo artigo 19, § 3º, da Lei n° 3.653, de 08/02/71, será o total fixado no
 
 Anexo X.
 
-Parágrafo Único - Os atuais ocupantes dos Gru- pos Direção e Assessoramento Superior - DAS e Atividades de Apoio Administrativo - GAA, de provimento em Comissão, quando vagarem, corresponderão, por força das disposições constantes no Art. 19, fixada,
+Parágrafo Único - Os atuais ocupantes dos Grupos Direção e Assessoramento Superior - DAS e Atividades de Apoio Administrativo - GAA, de provimento em Comissão, quando vagarem, corresponderão, por força das disposições constantes no Art. 19, fixada,
 
 **§ 3°** da Lei n° 3.653/71, ao total da retribuição mensal respectivamente, nos Anexos I e II.
 
@@ -65,7 +65,7 @@ LEI N° 4.255 DE 25 DE junho DE 1981
 
 **Art. 11** - São respeitados todos os direitos e vantagens asseguradas aos servidores do Poder Legislativo por Leis e Resoluções anteriores.
 
-**Art. 12** - Para atender aos encargos decorren- tes desta Lei, no exercício em curso, fica o Governador do Estado autorizado a abrir crédito suplementar de até Cr$ 22.000.000,00(vin te e dois milhões de cruzeiros).
+**Art. 12** - Para atender aos encargos decorrentes desta Lei, no exercício em curso, fica o Governador do Estado autorizado a abrir crédito suplementar de até Cr$ 22.000.000,00(vin te e dois milhões de cruzeiros).
 
 **Art. 13** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1981; 93° da Proclamação da Re- a pública. Sancinina Na ( Tarcísio de Miranda Burity ) GOVERNADOR ( Marcos Ubiratan Guedes Pereira ) SECRETARIO DAS FINANÇAS
 

@@ -62,7 +62,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.378278/2016-31 / 216760188</p>
   <p class="dou-paragraph" >289 - REG. COSMÉTICOS - Alteração de Rotulagem de Produto Registrado / 2247921/21-3</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >THINK VEGAN - YOUR SUN PROTETOR SOLAR FPS 30</p>
   <p class="dou-paragraph" >25351.584216/2021-07 / 251160067</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 2193396/21-3</p>

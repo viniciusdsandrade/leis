@@ -27,7 +27,7 @@ I - @ 300,00 (trezentos cruzeiros) mensais pa - ra o que tiver trinta (30) aluno
 
 II - ($ 400,00 (quatrocentos cruzeiros) para que tiver cinquenta (50) alunos de matrícula e uma frequência mé dia de trinta (30); I11 - $ 500,00 (quinhentos cruzeiros) mensais pa ra o que tiver uma frequência superior a sessenta (60) alunos.
 
-**Art. 2º** - O Orçamento do Estado discriminará de- talhadamente as Escolas que estiverem em gôzo da subvenção pre - vista na presente Lei.
+**Art. 2º** - O Orçamento do Estado discriminará detalhadamente as Escolas que estiverem em gôzo da subvenção pre - vista na presente Lei.
 
 **Art. 30** - (... VETADO), revogadas as disposições
 
@@ -37,4 +37,4 @@ em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 d
 
 VETO PARCIAL Usando da atribuiçao que me confere o art. 33,
 
-§ 19, de Constituição do Estado, VETO, no artigo 3; do Decreto Legislativo n° 13, de 21-III-63, a expressão: "Esta Lei entrará em vigor no dia 12 de janeiro de 1962...", já que, a esta altura, se torna inexequível. Dessa forma, nos têrmos do art. 19, do Decreto -lei n$ 4657, de 4 de setembro de 1942 (Lei de Introdução ao Có- digo Civil Brasileiro), a Lei, ora sancionada parcialmente, pas- sará a ter vigência quarenta e cinco dias depois de oficialmente publicada. Devolva-se o ato, com o presente Veto, ao Po- der Legislativo para os efeitos previsto na Carta Estadual. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Abril de 1963; 750 da Froclamação da Repú blica. (Pedro Moreno Gondim) GOVERNADOR
+§ 19, de Constituição do Estado, VETO, no artigo 3; do Decreto Legislativo n° 13, de 21-III-63, a expressão: "Esta Lei entrará em vigor no dia 12 de janeiro de 1962...", já que, a esta altura, se torna inexequível. Dessa forma, nos têrmos do art. 19, do Decreto -lei n$ 4657, de 4 de setembro de 1942 (Lei de Introdução ao Código Civil Brasileiro), a Lei, ora sancionada parcialmente, passará a ter vigência quarenta e cinco dias depois de oficialmente publicada. Devolva-se o ato, com o presente Veto, ao Poder Legislativo para os efeitos previsto na Carta Estadual. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Abril de 1963; 750 da Froclamação da Repú blica. (Pedro Moreno Gondim) GOVERNADOR

@@ -65,9 +65,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 Função: 10 - Saúde. Sub-Função: 304 - Vigilância Sanitária. Forma de implementação: Direta. Esfera: Seguridade. Descrição do Produto: Ações de Vigilância Sanitária executadas. Unidade de Medida: Porcentagem. Meta Física: Não Acumulativo.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012233147 e o código CRC D58C771F.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012233147 e o código CRC D58C771F.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.219579/2020-37 SEI nº 0012233147
 

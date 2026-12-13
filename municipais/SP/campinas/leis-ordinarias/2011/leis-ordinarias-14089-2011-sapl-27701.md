@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/27701"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27701/27701_texto_integral.pdf"
 sha256_fonte: "280be58b56c9fa2090535898f45582802f43e355cb05d21edfdfd631c4dc40f8"
-sha256_texto: "933793cf0fa092995a19a94907eed43e321016dc3c6f2b646a7c65723d062976"
+sha256_texto: "e1b6cde48b1d0cab3198031117afd1c3265a74e9fbd57b1ffda17ab89a611132"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,13 +25,13 @@ DISPÕE SOBRE A OBRIGATORIEDADE DE AFIXAÇÃO DE MENSAGEM NOS ESTABELECIMENTOS Q
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1°** - Os estabelecimentos que comercializam madeira de origem nativa ou exótica e seus subprodutos ﬁcam obrigados a aﬁxarem placa ou cartaz com mensagem, em local visível e de fácil leitura, com os seguintes dizeres: ESTE ESTABELECIMENTO SÓ UTILIZA MADEIRA DE PROCEDÊNCIA LEGAL.
+**Art. 1°** - Os estabelecimentos que comercializam madeira de origem nativa ou exótica e seus subprodutos ficam obrigados a afixarem placa ou cartaz com mensagem, em local visível e de fácil leitura, com os seguintes dizeres: ESTE ESTABELECIMENTO SÓ UTILIZA MADEIRA DE PROCEDÊNCIA LEGAL.
 
 **Art. 2°** - Considera-se para efeito da presente lei:
 
-I) madeira de origem nativa ou exótica : madeira em toras, toretes, postes, escoramentos, palanques, roliços, dormentes, mourões, achas, lascas e lenha. II) subproduto de madeira de origem nativa ou exótica: madeira nativa ou exótica serrada sob qualquer forma, laminada, aglomerada, prensada, compensada, em chapas de ﬁ bras, desfolhada, faqueada e contraplacada; III) procedência legal : produtos e subprodutos de madeira de origem nativa ou exótica, decorrentes de empreendimentos madeireiros devidamente cadastrados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama.
+I) madeira de origem nativa ou exótica : madeira em toras, toretes, postes, escoramentos, palanques, roliços, dormentes, mourões, achas, lascas e lenha. II) subproduto de madeira de origem nativa ou exótica: madeira nativa ou exótica serrada sob qualquer forma, laminada, aglomerada, prensada, compensada, em chapas de fibras, desfolhada, faqueada e contraplacada; III) procedência legal : produtos e subprodutos de madeira de origem nativa ou exótica, decorrentes de empreendimentos madeireiros devidamente cadastrados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama.
 
-**Art. 3°** - Veriﬁcada a utilização de madeira de procedência ilegal, bem como o descumprimento da presente lei, o infrator sofrerá as seguintes penalidades, sem prejuízos das legislações federal e estadual pertinentes existentes:
+**Art. 3°** - Verificada a utilização de madeira de procedência ilegal, bem como o descumprimento da presente lei, o infrator sofrerá as seguintes penalidades, sem prejuízos das legislações federal e estadual pertinentes existentes:
 
 a) advertência, na 1ª. Infração;
 

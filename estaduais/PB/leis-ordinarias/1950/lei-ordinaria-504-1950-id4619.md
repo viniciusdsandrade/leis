@@ -21,7 +21,7 @@ LEI N. Fixa o efetivo da Polícia Mil1 tar do Estado para o exercício de 1951.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A Polícia Militar do Estado da Paraíba terá, para o exercício de 1951, o efetivo de 51 0f1- cíais e 1 311 praças, distribuidos de acôrdo com o quadro-re sumo anexo, reduzindo-se o efetivo naquelas proporçoes, as- sim como as dotaçoes correspondentes, na parte da despesa or çamentária .
+**Art. 10** - A Polícia Militar do Estado da Paraíba terá, para o exercício de 1951, o efetivo de 51 0f1- cíais e 1 311 praças, distribuidos de acôrdo com o quadro-re sumo anexo, reduzindo-se o efetivo naquelas proporçoes, assim como as dotaçoes correspondentes, na parte da despesa or çamentária .
 
 **Parágrafo único** - A Companhia de Bombeiros, como parte integrante da Polícia M1litar, subordinada direta mente ao Comando Geral dessa Corporação, terá, para o mesmo exercício, o efetivo de 4 oficiais e 81 praças, de acôrdo con o quadro anexo.
 
@@ -41,13 +41,13 @@ sentação do Comando Geral, que será arbitrada pelo Chefe do Executivo, confor
 
 **Art. 60** - Para garantia do fardamento rece bido pelas praças, será descontado dos vencimentos de cada un, no primeiro ano de alistamento, a quantia de 0) 20,00 men sais, sendo recolhida à Tesouraria Geral da Polícia Militar e escriturada como depósito especial.
 
-**§1°** - As quantias descontadas serão resti- tuidas quando as praças obtiveren baixa, ou forem promovidas a 38 sargento, ou elevadas a artífice de terceira classe, de duzindo-se, porém, a importância das dívidas para com a Fa - Igual restituição se fará àquelas qua atin zenda Estadual. girem dez (10) anos de serviço ininterrupto.
+**§1°** - As quantias descontadas serão restituidas quando as praças obtiveren baixa, ou forem promovidas a 38 sargento, ou elevadas a artífice de terceira classe, de duzindo-se, porém, a importância das dívidas para com a Fa - Igual restituição se fará àquelas qua atin zenda Estadual. girem dez (10) anos de serviço ininterrupto.
 
-**§20** - Essa restituição não se fara, entre- tanto, às praças que forem: expulsas ou desertaren, reverten- do, nêsse caso, às economias administrativas da Corporação.
+**§20** - Essa restituição não se fara, entretanto, às praças que forem: expulsas ou desertaren, revertendo, nêsse caso, às economias administrativas da Corporação.
 
 **§32** - Os saldos não reclamados dentro do prazo de dois anos serão incorporados às economias adminis - trativas, depois de regular processo.
 
-Art. 7e - Ao oficial de dia à Polícia M111 tar será abonada uma etapa arranchada, no valor de () 18,00 , bem como duas, à razão de 0) 12,00 cada uma, aos sargentos de serviço no Quartel da referida Corporação, por conta da sub- consignação etapas para alimentação, do Orçanento vigente.
+Art. 7e - Ao oficial de dia à Polícia M111 tar será abonada uma etapa arranchada, no valor de () 18,00 , bem como duas, à razão de 0) 12,00 cada uma, aos sargentos de serviço no Quartel da referida Corporação, por conta da sub-consignação etapas para alimentação, do Orçanento vigente.
 
 Art. 8e - É fixada em () 800,00 o funeral para o oficial, 0) 500,00 para sub-tenente, ($ 350,00 para sar gento e () 250,00 para as praças, quando reformados.
 

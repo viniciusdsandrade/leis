@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12053"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12053/12053_texto_integral.pdf"
 sha256_fonte: "fb2ef68186ebba16f8d9ea326cbea6fdc398810dddb7a3adcb2c9bcea510149a"
-sha256_texto: "a9234d24efcc63122e976a666692783c1481cea57fd284af5e72af62a5d29ba9"
+sha256_texto: "09334bea82b04e57c19ac75e02995963c1f3defe8a633821f9ec46d2ea50c7fd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ GERALDO CEREBINO CHRISTÓFORO UMA VIA PÚBLICA DO MUNICÍPIO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua José Geraldo Cerebino Christóforo a Rua 32 (parte) do Parque Rural Fazenda Santa Cândida, com início na Rua 09 do Parque dos Jacarandás e término na Rua 48 do primeiro.
+**Artigo 1º** - Fica denominada Rua José Geraldo Cerebino Christóforo a Rua 32 (parte) do Parque Rural Fazenda Santa Cândida, com início na Rua 09 do Parque dos Jacarandás e término na Rua 48 do primeiro.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

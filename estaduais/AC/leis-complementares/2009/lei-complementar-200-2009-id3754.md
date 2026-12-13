@@ -151,7 +151,7 @@ ASSEMBLÉIA LEGISLATIVA Complementar n. 191, de 31 de dezembro de 2008, que disp
 
 ##### Seção l Do Centro de Estudos Jurídicos
 
-**Art. 19-A.** Compete ao CEJUR, órgão auxiliar, diretamente subordinado ao procurador- geral, as seguintes atribuições:
+**Art. 19-A.** Compete ao CEJUR, órgão auxiliar, diretamente subordinado ao procurador-geral, as seguintes atribuições:
 
 XVI - coordenar reuniões plenárias sobre assuntos relevantes, nos termos da regulamentação editada pelo Conselho da PGE;
 
@@ -305,7 +305,7 @@ ASSEMBLEIA LEGISLATIVA
 
 **§ 2°** O processo de avaliação interna para promoção será regulamentado pelo Conselho da PGE, mediante o estabelecimento de procedimentos objetivos para valoração dos critérios definidos no caput deste artigo, inclusive com a fixação da pontuação mínima necessária para a promoção.
 
-**§ 3º** Na hipótese de o procurador possuir previamente uma ou mais titulações de pós- graduação lato sensu ou stricto sensu, com carga horária mínima de trezentos e sessenta horas, na área de atuação da PGE, poderá optar pela dispensa dos requisitos para promoção de que trata a alínea ®ỗbỗ® dos incisos l e Il do caput, conforme o caso, desde que ainda não tenham sido utilizadas para fins de promoção, acrescentando sessenta horas ao somatório da certificação em cursos ou eventos de capacitação e aperfeiçoamento referida na alinea "c" dos incisos l e Il do caput.
+**§ 3º** Na hipótese de o procurador possuir previamente uma ou mais titulações de pós-graduação lato sensu ou stricto sensu, com carga horária mínima de trezentos e sessenta horas, na área de atuação da PGE, poderá optar pela dispensa dos requisitos para promoção de que trata a alínea ®ỗbỗ® dos incisos l e Il do caput, conforme o caso, desde que ainda não tenham sido utilizadas para fins de promoção, acrescentando sessenta horas ao somatório da certificação em cursos ou eventos de capacitação e aperfeiçoamento referida na alinea "c" dos incisos l e Il do caput.
 
 **§ 4º** Na hipótese de o procurador possuir titulações de pós-graduação lato sensu ou stricto sensu, com carga horária mínima de trezentos e sessenta horas, na área de atuação da PGE, desde que estas ainda não tenham sido utilizadas para efeito de promoção, obterá a dispensa de sessenta horas dos requisitos de que trata a alínea "b" dos incisos III e IV do caput, limitada a utilização de um curso para cada promoção.
 
@@ -395,7 +395,7 @@ b) disponibilidade remunerada, em caso de afastamento ou decorrente de punição
 
 **Art. 55.** São garantias do procurador:
 
-ASSEMBLÉIA LEGISLATIVA 1 - inamovibilidade, salvo por motivo de interesse público, mediante decisão do procurador- geral;
+ASSEMBLÉIA LEGISLATIVA 1 - inamovibilidade, salvo por motivo de interesse público, mediante decisão do procurador-geral;
 
 II - a independência funcional no desempenho de suas atribuições;
 

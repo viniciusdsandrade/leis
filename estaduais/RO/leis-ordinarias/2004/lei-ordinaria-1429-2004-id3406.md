@@ -21,13 +21,13 @@ LEI N° 1429, DE 30 DE DEZEMBRO DE 2004. Autoriza o Poder Executivo a alienar, a
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** . Fica o Poder Executivo autorizado a alienar, através de doação, em favor do Tribunal Re- gional do Trabalho da 14ª Região, o imóvel urbano localizado no Município de Porto Velho.
+**Art. 1°.** . Fica o Poder Executivo autorizado a alienar, através de doação, em favor do Tribunal Regional do Trabalho da 14ª Região, o imóvel urbano localizado no Município de Porto Velho.
 
 **§ 1º.** O imóvel de que trata a presente Lei, inscrito no cadastro municipal sob o n° 01.01.19.019.0202.001.53, localizada na rua David Canbarro, s/n°, setor 19, quadra 19, lote n° 202, bairro Costa e Silva, com área de 1.198,88 m', de acordo com seu memorial.
 
 **§ 2°.** A doação será efetuada no interesse da Administração Pública, nos termos do artigo 17, inciso I, alínea "b"', da Lei Federal n° 8666, de 21 de junho de 1993.
 
-**Art. 2°.** A doação será efetuada sob a condição de ser o referido imóvel utilizado exclusivamente pa- ra os fins a que se propõe a donatária, ficando revertido ao patrimônio do Estado em caso de desvio de sua finalidade, ou de extinção do Tribunal Regional do Trabalho da 14ª Região.
+**Art. 2°.** A doação será efetuada sob a condição de ser o referido imóvel utilizado exclusivamente para os fins a que se propõe a donatária, ficando revertido ao patrimônio do Estado em caso de desvio de sua finalidade, ou de extinção do Tribunal Regional do Trabalho da 14ª Região.
 
 **Parágrafo único.** Em nenhuma hipótese o imóvel objeto desta Lei poderá ser alienado pelo Tribunal Regional do Trabalho da 14ª Região, sob pena de reversão ao patrimônio do Estado.
 

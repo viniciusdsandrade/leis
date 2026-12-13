@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 39/64 PROCESSO 1810
 fonte: "https://sapl.campinas.sp.leg.br/norma/13143"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13143/13143_texto_integral.pdf"
 sha256_fonte: "0a566aafa4f6d24318c65a93f7d8a1067846b9861b96a1d6815e1dd1166baa25"
-sha256_texto: "dcc73adedfdff43b3697972e11d8f18c7c281cde1061ad2e4be68fd1d74385ba"
+sha256_texto: "86c9c00fc55c175cf256dd5b626042b11db023ad8d8d7a1fa704d3c531679c81"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ PRORROGA A VIGÊNCIA DA TABELA A QUE SE REFERE O 1°, DO ARTIGO 1°, DA LEI N° 
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Os vencimentos dos servidores municipais do Q.A. e do Q.E. serão pagos até 31 de dezembro de 1964, de acordo com a tabela a que se refere o § 1° do Artigo 1° da Lei n° 2936, de 13 de novembro de 1963, ainda que, no exercício de 1964, seja o Salário ­ Mínimo majorado por decreto federal.
+**Artigo 1°** - Os vencimentos dos servidores municipais do Q.A. e do Q.E. serão pagos até 31 de dezembro de 1964, de acordo com a tabela a que se refere o § 1° do Artigo 1° da Lei n° 2936, de 13 de novembro de 1963, ainda que, no exercício de 1964, seja o Salário - Mínimo majorado por decreto federal.
 
-§ Único ­ A partir de 1° de janeiro de 1965, obedecer­se­á ao critério do artigo 51 da Lei n° 2811, de 16 de janeiro de 1963.
+§ Único - A partir de 1° de janeiro de 1965, obedecer-se-á ao critério do artigo 51 da Lei n° 2811, de 16 de janeiro de 1963.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 20 de fevereiro de 1964.
 

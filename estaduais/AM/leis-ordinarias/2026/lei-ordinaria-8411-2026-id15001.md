@@ -33,7 +33,7 @@ III – capacitar profissionais de saúde e assistência social para lidar com c
 
 IV – criar grupos de apoio e espaços de escuta para idosos em situação de vulnerabilidade;
 
-V – oferecer atendimento psicológico e terapias ocupacionais para estimular o bem- estar emocional e social;
+V – oferecer atendimento psicológico e terapias ocupacionais para estimular o bem-estar emocional e social;
 
 VI – promover a reintegração social de idosos afetados pelo uso de substâncias, fortalecendo seus vínculos familiares e comunitários;
 

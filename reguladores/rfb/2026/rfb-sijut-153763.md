@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153763
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153763"
-sha256_texto: "0bc361ac226948f4dd4eaf218e87aec9ec721768af8105aff1d9de26af9bee53"
+sha256_texto: "ae5964b3903262274a95524939b1a6b2ddd231af77676ef50677963c1094a35a"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -104,7 +104,7 @@ essência, uma extensão da política fiscal, como receita na demonstração do 
 
 20. Neste contexto, à luz dos princípios que regem o direito tributário, para que o crédito presumido de ICMS deixe de compor o lucro tributável, independentemente do regime de apuração adotado (lucro real, presumido ou arbitrado), é imprescindível que exista previsão legal específica autorizando tal exclusão.
 
-21. Enquanto estava vigente o artigo 30 da Lei nº 12.973, de 2014, havia autorização para que as empresas do Lucro Real excluíssem da base de cálculo do IRPJ e CSLL as subvenções para investimento, desde que observados os requisitos legais. Todavia, com a entrada em vigor da Lei nº 14.789, de 2023, foi instituído novo regime jurídico- tributário para o tratamento das subvenções concedidas por entes federativos. Essa nova sistemática revogou integralmente o artigo 30 da Lei nº 12.973, de 2014, eliminando a possibilidade de exclusão direta de subvenções — sejam para custeio ou investimento — da base de cálculo do IRPJ e da CSLL, autorizando, em contrapartida, a concessão de um crédito fiscal, desde que atendidos os requisitos legais fixados pela Lei nº 14.789, de 2023. Assim, não subsiste qualquer fundamento
+21. Enquanto estava vigente o artigo 30 da Lei nº 12.973, de 2014, havia autorização para que as empresas do Lucro Real excluíssem da base de cálculo do IRPJ e CSLL as subvenções para investimento, desde que observados os requisitos legais. Todavia, com a entrada em vigor da Lei nº 14.789, de 2023, foi instituído novo regime jurídico-tributário para o tratamento das subvenções concedidas por entes federativos. Essa nova sistemática revogou integralmente o artigo 30 da Lei nº 12.973, de 2014, eliminando a possibilidade de exclusão direta de subvenções — sejam para custeio ou investimento — da base de cálculo do IRPJ e da CSLL, autorizando, em contrapartida, a concessão de um crédito fiscal, desde que atendidos os requisitos legais fixados pela Lei nº 14.789, de 2023. Assim, não subsiste qualquer fundamento
 
 legal que permita ao contribuinte excluir diretamente da base de cálculo dos tributos federais os valores relativos ao crédito presumido de ICMS, ainda que anteriormente enquadrados por ele como subvenção para investimento.
 

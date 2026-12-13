@@ -20,9 +20,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002894
 
-Esclarece sobre a documentacao relativa as opera- coes praticadas pelas instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil.
+Esclarece sobre a documentacao relativa as operacoes praticadas pelas instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil.
 
-Esclarecemos que as instituicoes financeiras e demais insti- tuicoes autorizadas a funcionar pelo Banco Central do Brasil devem manter a documentacao relativa as suas operacoes expressa na lingua portuguesa, inclusive os manuais de politicas e procedimentos, os dossies de credito e os relatorios de auditoria interna e externa.
+Esclarecemos que as instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil devem manter a documentacao relativa as suas operacoes expressa na lingua portuguesa, inclusive os manuais de politicas e procedimentos, os dossies de credito e os relatorios de auditoria interna e externa.
 
 Brasilia, 1. de fevereiro de 2000.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 1.909, da 17 de Dezembro de 19 58 Autoriza o Governo do Estado a conceder quxílio a "Casa Padre Ze Cou- tinho", e da outras providencias.
+LEI N. 1.909, da 17 de Dezembro de 19 58 Autoriza o Governo do Estado a conceder quxílio a "Casa Padre Ze Coutinho", e da outras providencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 

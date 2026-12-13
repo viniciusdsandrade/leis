@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.eldoradodocarajas.pa.leg.br/norma/458"
 fonte_texto: "https://sapl.eldoradodocarajas.pa.leg.br/media/sapl/public/normajuridica/1993/458/lom_-_revisada_e_atualizada_-_2022.pdf"
 sha256_fonte: "4a48fe651abca1837482e26050ef7fb80ff3467bb73715ca80dde0c78d15f9fc"
-sha256_texto: "f6399054d6389960876781d3a302f743f5a49155f9e32203c6586f0110979fa7"
+sha256_texto: "fa3ba32ea8c474f88356a0a0b60406f860884a611349624c483ce4ee08a8cf96"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ www.eldoradodocarajas.pa.leg.br | secretaria@eldoradodocarajas.pa.leg.br 0
 
 CÂMARA MUNICIPAL DE ELDORADO DO CARAJÁS 8ª Legislatura 2021/2024
 
-Lei Orgânica do Município de Eldorado do Carajás, Estado do Pará, revisada e atualizada no ano de 2022, conforme Emenda de Revisão à Lei Orgânica nº 02 de 08 de setembro de 2022, publicada no Diário Oficial dos Municípios do Estado do Pará (Pará, 09 de Setembro de 2022 • Diário Oficial dos Municípios do Estado do Pará • ANO XIII | Nº 3076), e no Diário Oficial do Estado do Pará (Belém, Terça- feira 13 de Setembro de 2022 • ANO CXXXII da IOE • 131º da República |Nº 35.113).
+Lei Orgânica do Município de Eldorado do Carajás, Estado do Pará, revisada e atualizada no ano de 2022, conforme Emenda de Revisão à Lei Orgânica nº 02 de 08 de setembro de 2022, publicada no Diário Oficial dos Municípios do Estado do Pará (Pará, 09 de Setembro de 2022 • Diário Oficial dos Municípios do Estado do Pará • ANO XIII | Nº 3076), e no Diário Oficial do Estado do Pará (Belém, Terça-feira 13 de Setembro de 2022 • ANO CXXXII da IOE • 131º da República |Nº 35.113).
 
 Mesa Diretora da Câmara Municipal – 2021/2022 Jackson Vieira dos Santos Silva – PSD Presidente
 
@@ -1809,7 +1809,7 @@ XI - proceder de modo incompatível com a dignidade e o decoro do cargo ou atent
 
 XII - atentar contra a Constituição Federal, Constituição Estadual e esta Lei Orgânica.
 
-**§ 3º** A Comissão Processante deverá entregar o Parecer Final da apuração da infração político- administrativa ao Presidente da Câmara Municipal em até 70 (setenta) dias, contados em dias corridos, a partir da notificação do denunciado. (Renumerado e redação dada pela Emenda à Lei Orgânica nº 02, de 2022)
+**§ 3º** A Comissão Processante deverá entregar o Parecer Final da apuração da infração político-administrativa ao Presidente da Câmara Municipal em até 70 (setenta) dias, contados em dias corridos, a partir da notificação do denunciado. (Renumerado e redação dada pela Emenda à Lei Orgânica nº 02, de 2022)
 
 **§ 4º** Se o Plenário entender procedentes as acusações contra o Prefeito pela prática de crime de responsabilidade, determinará o envio do apurado ao representante do Ministério Público da Comarca para às providências legais, se não, determinará o arquivamento, publicando as conclusões de ambas decisões; (Renumerado pela Emenda à Lei Orgânica nº 02, de 2022)
 
@@ -1865,7 +1865,7 @@ sempre que convocados, para prestação de esclarecimentos oficiais, importando 
 
 **§ 2º** Os Secretários e os Agentes Distritais após a nomeação, entregarão a declaração de seus bens atualizada, registrada no cartório de registro de títulos e documentos, a qual será transcrita em livro próprio, constando de ato o seu resumo, tudo sob pena de nulidade de pleno direito do ato de nomeação, devendo aos mesmos atualizarem anualmente a Declaração de Bens, até o 15º dia do mês de janeiro de cada ano, cabendo à Câmara Municipal a guarda e arquivo do referido Livro. (Redação dada pela Emenda à Lei Orgânica nº 02, de 2022)
 
-**§ 3º** Quando exonerado, deverá o Secretário Municipal ou o Agente Distrital, atualizar a declaração que trata o parágrafo anterior, sob pena de impedimento para ou exercício de qualquer cargo público no Município, além do Gestor Público a que estiver vinculado responder pela prática de infração político- administrativa. (Redação dada pela Emenda à Lei Orgânica nº 02, de 2022)
+**§ 3º** Quando exonerado, deverá o Secretário Municipal ou o Agente Distrital, atualizar a declaração que trata o parágrafo anterior, sob pena de impedimento para ou exercício de qualquer cargo público no Município, além do Gestor Público a que estiver vinculado responder pela prática de infração político-administrativa. (Redação dada pela Emenda à Lei Orgânica nº 02, de 2022)
 
 **§ 4º** No retorno das viagens quando a serviços do Município, os Secretários e os Agentes Distritais farão relatório pormenorizado de suas atividades ao Gabinete do Prefeito. (Redação dada pela Emenda à Lei Orgânica nº 02, de 2022)
 

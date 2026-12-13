@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cerrocora.rn.leg.br/norma/508"
 fonte_texto: "https://sapl.cerrocora.rn.leg.br/media/sapl/public/normajuridica/2023/508/lei_municipal_994.2023.pdf"
 sha256_fonte: "c16de8e800ecb666264adf989475db329fcfdc4b11ed2a7361009397a78001d1"
-sha256_texto: "e323ee5af693deb5ba0a5e501810ab90a49760f5493ddea1b0e1dd962e986251"
+sha256_texto: "3e453f01cb67be5d9d191d133291784ed80a7028d2a350a3754e2e6ac0c70915"
 baixado_em: "2026-10-16"
 ---
 
@@ -61,7 +61,7 @@ I – o conjunto dos alunos matriculados e com frequência regular na escola;
 
 II – o conjunto dos pais ou responsáveis pelos alunos nos termos da legislação em vigor;
 
-III – o conjunto dos professores efetivos e lotados, e em exercício na escola; o conjunto dos servidores técnico- administrativos efetivos e de serviços gerais efetivos e lotados na escola.
+III – o conjunto dos professores efetivos e lotados, e em exercício na escola; o conjunto dos servidores técnico-administrativos efetivos e de serviços gerais efetivos e lotados na escola.
 
 **Art. 3º** - As gestões democráticas e participativas das Escolas Públicas Municipais serão asseguradas através de:
 
@@ -99,11 +99,11 @@ IV – Estimular o funcionamento dos órgãos colegiados no âmbito da escola e 
 
 V – Elaborar, de forma participativa com a comunidade escolar, o Regimento da Escola, submetendo-o à aprovação da Assembleia Geral da Escola e zelar pelo seu cumprimento;
 
-VI – Elaborar, de forma participativa com a comunidade escolar, o Projeto Político–Pedagógico da Escola, submetendo- o à apreciação da Assembleia Geral da escola, e zelar pela sua implementação, avaliação e ajustes permanentes em relação às necessidades da comunidade;
+VI – Elaborar, de forma participativa com a comunidade escolar, o Projeto Político–Pedagógico da Escola, submetendo-o à apreciação da Assembleia Geral da escola, e zelar pela sua implementação, avaliação e ajustes permanentes em relação às necessidades da comunidade;
 
 VII – Zelar pelo cumprimento dos dias letivos e das horas aulas estabelecidas, assegurando a reorganização do calendário escolar em períodos atípicos, reservando tempo para as atividades de trabalho coletivo de planejamento, estudo e reflexão sobre a prática docente;
 
-VIII – Elaborar, em conjunto com as equipes técnico- pedagógicas o programa curricular da unidade escolar, com base nas diretrizes legais existentes, submetendo à Secretaria Municipal de Educação e ao Conselho Escolar, zelando pela qualidade do tempo, do espaço e das condições favoráveis à construção da aprendizagem do aluno;
+VIII – Elaborar, em conjunto com as equipes técnico-pedagógicas o programa curricular da unidade escolar, com base nas diretrizes legais existentes, submetendo à Secretaria Municipal de Educação e ao Conselho Escolar, zelando pela qualidade do tempo, do espaço e das condições favoráveis à construção da aprendizagem do aluno;
 
 IX – Empenhar-se para a realização da avaliação sistemática e permanente da unidade escolar, com a finalidade de obtenção de diagnósticos do desempenho do atendimento às necessidades educacionais da comunidade e propor medidas de intervenção;
 
@@ -119,9 +119,9 @@ XIV – Coordenar as ações administrativas em todos os turnos da escola, em es
 
 XV – Zelar pela manutenção e utilização do espaço físico, das instalações e dos equipamentos da unidade escolar, de acordo com a demanda existente;
 
-XVI – Elaborar, em conjunto com as equipes técnico- administrativas e docentes da escola o relatório anual das atividades pedagógico-administrativo-financeiras, submetê-lo à Assembleia Geral da Escola e, após aprovação, encaminhá-lo à Secretaria Municipal de Educação, Cultura e Desporto;
+XVI – Elaborar, em conjunto com as equipes técnico-administrativas e docentes da escola o relatório anual das atividades pedagógico-administrativo-financeiras, submetê-lo à Assembleia Geral da Escola e, após aprovação, encaminhá-lo à Secretaria Municipal de Educação, Cultura e Desporto;
 
-XVII – Identificar junto aos professores e equipes técnico- pedagógica, bimestralmente, os alunos faltosos para que possam ser alertados e notificados a respeito, comunicando aos pais ou responsáveis sobre as faltas repetidas dos seus filhos, esgotados os recursos da escola, comunicar ao Conselho Tutelar para devidas providências;
+XVII – Identificar junto aos professores e equipes técnico-pedagógica, bimestralmente, os alunos faltosos para que possam ser alertados e notificados a respeito, comunicando aos pais ou responsáveis sobre as faltas repetidas dos seus filhos, esgotados os recursos da escola, comunicar ao Conselho Tutelar para devidas providências;
 
 XVIII – Assinar os documentos e as correspondências da escola.
 

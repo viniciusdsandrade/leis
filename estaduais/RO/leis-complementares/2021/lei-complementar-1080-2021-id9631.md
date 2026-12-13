@@ -35,11 +35,11 @@ LEI COMPLEMENTAR N° 1.080, DE 11 DE JANEIRO DE 2021. Altera o Código de Organi
 
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da República.
 
-JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:11, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:11, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015542832 e o código CRC 8F88C543.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015542832 e o código CRC 8F88C543.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.510294/2020-95 SEI nº 0015542832
 

@@ -19,7 +19,7 @@ LEI N° 1480, DE 1° DE JUNHO DE 2005. Autoriza o Poder Executivo a alienar, atr
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a alienar, através de doação, Lote de Terra Urbano n° 428, Setor 19, Quadra 021, com área de 6.360,03 m', situado na Rua Líbero Badaró, n° 3429, entre as Ruas José Adelino e Flores da Cunha, Bairro Costa e Silva, inserida em uma área maior denominada T. D. Milagres II, esta com área de 243.1749 ha (duzentos e quarenta e três hectares, dezessete ares e qua- renta e nove centiares), conforme Memorial Descritivo constante do Anexo único a esta Lei. . A doação será efetuada sob condição de ser o referido imóvel utilizado exclusivamente pela
+**Art. 1°.** Fica o Poder Executivo autorizado a alienar, através de doação, Lote de Terra Urbano n° 428, Setor 19, Quadra 021, com área de 6.360,03 m', situado na Rua Líbero Badaró, n° 3429, entre as Ruas José Adelino e Flores da Cunha, Bairro Costa e Silva, inserida em uma área maior denominada T. D. Milagres II, esta com área de 243.1749 ha (duzentos e quarenta e três hectares, dezessete ares e quarenta e nove centiares), conforme Memorial Descritivo constante do Anexo único a esta Lei. . A doação será efetuada sob condição de ser o referido imóvel utilizado exclusivamente pela
 
 **Art. 2°.** Associação Pestalozzi de Porto Velho.
 
@@ -27,4 +27,4 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 Public 1: 28t do dia 06/06/05
 
-ANEXO ÚNICO MEMORIAL DESCRITIVO Lote de Terra Urbano n° 428, Setor 19, Quadra 021, com área de 6.360,03 m2, situado na Rua Libe- ro Badaró, n° 3429, entre as ruas José Adelino e Flores da Cunha, Bairro Costa e Silva, inserida em uma área maior denominada T.D. Milagres II, esta com área de 243,1749 ha (duzentos e quarenta e três hecta- res, dezessete ares e quarenta e nove centiares), com os limites e confrontações seguintes: ao Norte, com os Lotes n°s: 452 (quatrocentos e cinqüenta e dois) e 253 (duzentos e cinqüenta e três); ao Sul, com a Rua Libero Badaró; à Leste, com a Rua José Adelino e à Oeste, com a Rua Flores da Cunha.
+ANEXO ÚNICO MEMORIAL DESCRITIVO Lote de Terra Urbano n° 428, Setor 19, Quadra 021, com área de 6.360,03 m2, situado na Rua Libe- ro Badaró, n° 3429, entre as ruas José Adelino e Flores da Cunha, Bairro Costa e Silva, inserida em uma área maior denominada T.D. Milagres II, esta com área de 243,1749 ha (duzentos e quarenta e três hectares, dezessete ares e quarenta e nove centiares), com os limites e confrontações seguintes: ao Norte, com os Lotes n°s: 452 (quatrocentos e cinqüenta e dois) e 253 (duzentos e cinqüenta e três); ao Sul, com a Rua Libero Badaró; à Leste, com a Rua José Adelino e à Oeste, com a Rua Flores da Cunha.

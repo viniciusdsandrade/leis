@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12295"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12295/12295_texto_integral.pdf"
 sha256_fonte: "b12fd08aa458b9f3bb156bf04d4506e8c74bd0492dcdb6f1f3591ec9c4a2d8ed"
-sha256_texto: "48cc859bd0cb2fdeb73112609b10d4af22f97e0046c7d5be77c62a535682ffad"
+sha256_texto: "16e67f44019d00c2af81c69c2998e64f280e8358998371d4e143e7db03feb349"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA PACEM IN TERRIS” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA PACEM IN TERRIS” a Rua 01 do Jardim São Francisco, com início na divisa do loteamento e término na Rua 07 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA PACEM IN TERRIS” a Rua 01 do Jardim São Francisco, com início na divisa do loteamento e término na Rua 07 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Novembro de 1991
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 21 de setembro de 19 51.
 
-LEI N. 556 Dá nova subordinação ao Departamen- to Estadual de Estatiștica, reestruçura as carreiras de Estatistico e Estatísti- co-Auxiliar e da outras providencias.
+LEI N. 556 Dá nova subordinação ao Departamento Estadual de Estatiștica, reestruçura as carreiras de Estatistico e Estatístico-Auxiliar e da outras providencias.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Art. 2e - É extinto o cargo de provimento efetivo de Diretor do Departamento Estadual de Estatística.
 
-**Art. 30** - Fica criado no Quadro Único do Estado o cargo de Diretor em comissão do Departamento Esta- dual de Estatística, com o mesmo padrão de vencimentos cargo extinto pelo artigo anterior.
+**Art. 30** - Fica criado no Quadro Único do Estado o cargo de Diretor em comissão do Departamento Estadual de Estatística, com o mesmo padrão de vencimentos cargo extinto pelo artigo anterior.
 
 **Parágrafo único** - O provimento do cargo o- ra criado será feito por funcionário da carreira de Estatís tico ou por um técnico do I.B.G.E., a Juizo do Governador do Estado.
 
@@ -37,9 +37,9 @@ Estatístico-Auxiliar 2 cargos da classe G cargos da classe F cargos da classe E
 
 **Art. 5º** - Só poderá ser feita a lotação de ocupantes das carreiras de Estatístico e Estatístico-Aux111 ar no Departamento Estadual de Estatística ou em repartição que possua secção ou serviço especializado de estatística.
 
-**Parágrafo único** - Serão transferidos, ex- officio, para outras carreiras e séries funcionais os atu - ais estatísticos e estatísticos-auxiliares que estejam lota dos ou prestando serviços em outros órgãos da administração estadual em funções alheias ao mistér, de caráter puramente burocrático.
+**Parágrafo único** - Serão transferidos, ex-officio, para outras carreiras e séries funcionais os atu - ais estatísticos e estatísticos-auxiliares que estejam lota dos ou prestando serviços em outros órgãos da administração estadual em funções alheias ao mistér, de caráter puramente burocrático.
 
-**Art. 62** - O ingresso em carreiras de esta- tístico será sempre na classe inicial da de Estatístico-Au- xiliar, sòmente sendo permitido o acesso à carreira de Esta tístico aquele que houver percorrido todas as classes da de Estatí$tico-Aux1liar.
+**Art. 62** - O ingresso em carreiras de estatístico será sempre na classe inicial da de Estatístico-Au- xiliar, sòmente sendo permitido o acesso à carreira de Esta tístico aquele que houver percorrido todas as classes da de Estatí$tico-Aux1liar.
 
 **Art. 7º** - Para provimento nas diversas clas ses da carreira de Estatístico-Auxiliar ora reestruturada, poderão ser aproveitados, de acôrdo com o critério que fôr estabelecido pelo Departamento do Serviço Público, os extra numerários atualmente lotados no Departamento Estadual de Estatística, desde que comprovem a sua habilitação em provas realizadas pelo D.S.P.
 

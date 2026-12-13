@@ -1,0 +1,41 @@
+---
+titulo: "Lei nº 1.220, de 31 de dezembro de 1965"
+tipo: "Lei Ordinária"
+tipo_na_fonte: "Lei"
+numero: "1220"
+data: "1965-12-31"
+data_publicacao: "1965-01-04"
+municipio: "Belo Horizonte"
+uf: "MG"
+codigo_ibge: "3106200"
+versao_texto: "texto integral oficial do SIL da CMBH (lei1220-atual.doc); promulgação 1965-12-31 e publicação 1965-01-04; não certifica atualização posterior"
+fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/1220/1965"
+fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f767fc764da01800492179a0154"
+sha256_fonte: "bb87a420b36a224ac2088a445ff15d602085bc2d8fb8a60166b232146ee964ab"
+sha256_texto: "630b09f2a4ce3c72f54d9a341f7142c76d3558f977dbe19a3bd40cd1a3772900"
+baixado_em: "2026-12-09"
+revogada: null
+---
+
+# Lei nº 1.220, de 31 de dezembro de 1965
+
+**LEI Nº 1.220, DE 31 DE DEZEMBRO DE 1965**
+
+***REVOGADA PELA LEI Nº 11.352, DE 6/4/2022 (ART. 1º, XXXIX)***
+
+**Declara de utilidade pública a Associação Cristã de Moços de Belo Horizonte.**
+
+O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
+
+**Art. 1º** - É declarada de utilidade pública a Associação Cristã de Moços de Belo Horizonte, com sede nesta Capital.
+
+**Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+
+Mando, portanto, a quem o conhecimento e a execução da presente lei pertencer, que a cumpra e a faça cumprir tão inteiramente como nela se contém.
+
+Belo Horizonte, 31 de dezembro de 1965
+
+Oswaldo Pieruccetti
+
+Prefeito de Belo Horizonte
+

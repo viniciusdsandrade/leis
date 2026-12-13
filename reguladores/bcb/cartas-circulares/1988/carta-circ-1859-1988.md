@@ -31,7 +31,7 @@ II – para recursos de depósitos dos itens I e X da Resolução nº 1.541 (“
 
 saques até 15.09.94. NOTA: para reempréstimos contratados em moedas distintas daquelas das contas de depósito utilizadas, a paridade de câmbio a ser aplicada na conversão das moedas terá por base as cotações médias para o dia do levantamento dos recursos fornecidas ao Banco Central do Brasil/Departamento da Dívida Externa (DEDIV), pelos “bancos de referência” relacionados no anexo à presente.
 
-d) os prazos das operações, conforme definidos no item 3 das Circulares nºs 1.384 e 1.385, serão contados da data do levantamento dos recursos, devendo os pagamentos de principal e juros ser feitos com periodicidade não inferior a seis meses, exceto para o primeiro e o segundo período de juros, que poderão ter duração diferente dos demais, de forma a promover- se o ajustamento com os prazos das operações;
+d) os prazos das operações, conforme definidos no item 3 das Circulares nºs 1.384 e 1.385, serão contados da data do levantamento dos recursos, devendo os pagamentos de principal e juros ser feitos com periodicidade não inferior a seis meses, exceto para o primeiro e o segundo período de juros, que poderão ter duração diferente dos demais, de forma a promover-se o ajustamento com os prazos das operações;
 
 e) além dos juros, poderá ser admitida apenas a cobrança de despesas gerais (em moeda nacional ou estrangeira) eventualmente incorridas nas contratações, pagáveis mediante comprovação, em cruzados, exceto no que for imprescindível ao atendimento de gastos que só possam ser realizados no exterior;
 

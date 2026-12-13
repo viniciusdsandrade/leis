@@ -23,7 +23,7 @@ O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta
 
 **Art. 29** - A pensão de que tratado artigo anterior, 49 rá dividida em partes iguais entre os beneficiários e paga à sua ta nitora, sra. Enedina Maria da Conceição.
 
-**Parágrafo único** - Os beneficiários perderão o direi- to aos favores desta Lei ao atingirem a maioridade.
+**Parágrafo único** - Os beneficiários perderão o direito aos favores desta Lei ao atingirem a maioridade.
 
 **Art. 38** - Fica o Governador do Estado autorizado a A brir o crédito necessário ao cumprimento da presente lei, que entre rá en vigor na data de sua publicação.
 

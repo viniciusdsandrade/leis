@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152787
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152787/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152787"
-sha256_texto: "2d6b0015fc4bde5bc4ec75894693cadc1bbb606e00e37c496bcd1ef0be1d08ad"
+sha256_texto: "06bba6d1cc51469188719b6f3e6d307fca1978e0d97e56ce048749eeb64d604d"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -96,7 +96,7 @@ I - INTRODUÇÃO
 
 Decreto nº 70.235, de 6 de março de 1972, e nos arts. 48 a 50 da Lei nº 9.430, de 27 de dezembro de 1996. Sua regulamentação deu-se por meio do Decreto nº 7.574, de 29 de setembro de 2011. No âmbito da Secretaria Especial da Receita Federal do Brasil, o processo de consulta é disciplinado pela Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021, inclusive quanto aos requisitos de eficácia da consulta a ser solucionada.
 
-10. A solução de consulta não se presta a verificar a exatidão dos fatos expostos pela consulente, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, partindo da premissa de que há conformidade entre os eventos narrados e a realidade factual. Além disso, não convalida nem invalida informações e não gera efeitos caso se constate, a qualquer tempo, que não foram descritas, adequadamente, as situações às quais, em tese, aplica- se a solução de consulta.
+10. A solução de consulta não se presta a verificar a exatidão dos fatos expostos pela consulente, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, partindo da premissa de que há conformidade entre os eventos narrados e a realidade factual. Além disso, não convalida nem invalida informações e não gera efeitos caso se constate, a qualquer tempo, que não foram descritas, adequadamente, as situações às quais, em tese, aplica-se a solução de consulta.
 
 11. No presente caso, deve ser proferido o exame positivo de admissibilidade da consulta, visto estarem preenchidos os requisitos legais exigidos para seu conhecimento.
 

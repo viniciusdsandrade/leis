@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2810"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/2810/2810_texto_integral.pdf"
 sha256_fonte: "9d3e1762c62a1c093ca0a75487075f11518af28b7de83f3f720f525f048d857c"
-sha256_texto: "06092447c562c64d535acd693cf8994503138f1a13f0cea6490cfb69b5f7afbf"
+sha256_texto: "c8695b66056e711408fceb9eaaf2260576ef1123996b830abaa54029b9685347"
 baixado_em: "2026-10-22"
 ---
 
@@ -61,7 +61,7 @@ e) voltadas à eliminação da violência nas escolas, com vistas a garantir o p
 
 **§ 1º** - O Grupo de Trabalho de Defesa da Vida será composto por 1. professores e funcionários das escolas; 2. especialistas das áreas de educação, saúde e segurança; 3. pais de alunos, 4. alunos, 5. representantes do Conselho da Unidade e comunidade ligada a cada escola.
 
-**§ 2º** - O poder Executivo garantirá a formação dos integrantes dos Grupos de Trabalho de Defesa da Vida, preparando-os para a execução dos objetivos do Programa, dando- se especial atenção ao Estatuto da Criança e do Adolescente (ECA) e ao Programa Municipal de Direitos Humanos.
+**§ 2º** - O poder Executivo garantirá a formação dos integrantes dos Grupos de Trabalho de Defesa da Vida, preparando-os para a execução dos objetivos do Programa, dando-se especial atenção ao Estatuto da Criança e do Adolescente (ECA) e ao Programa Municipal de Direitos Humanos.
 
 **§ 3º** - Os trabalhadores no serviço público municipal que participarem dos diversos grupos o farão em caráter voluntário, sem que por isso percebam qualquer tipo de remuneração.
 

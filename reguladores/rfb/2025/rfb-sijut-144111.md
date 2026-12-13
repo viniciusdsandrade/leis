@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144111
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144111/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144111"
-sha256_texto: "cd04efff505aff421e05d69dab20e6ab6c51a8ed72ebe152e56addf63b171a42"
+sha256_texto: "939b4008f6bdb25426ddfb5046e545d2227b903d5f5e72156df98c3fcb636841"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98118, de 29 de abril de 2025
@@ -96,7 +96,7 @@ O presente Capítulo compreende as preparações comestíveis de carne, miudezas
 
 CONCLUSÃO
 
-10. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 16.05) e RGI 6 (textos da subposição de primeiro nível 1605.2 e de segundo nível 1605.29.00) da Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria classifica- se no código NCM 1605.29.00.
+10. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 16.05) e RGI 6 (textos da subposição de primeiro nível 1605.2 e de segundo nível 1605.29.00) da Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria classifica-se no código NCM 1605.29.00.
 
 ORDEM DE INTIMAÇÃO
 

@@ -20,11 +20,11 @@ CARTA-CIRCULAR N. 002555
 
 Dispoe sobre as importacoes de livros, mapas, jornais, revistas e publicacoes similares.
 
-Levamos ao conhecimento dos interessados que passam a subordinar-se as disposicoes cambiais que regem o pagamento das im- portacoes brasileiras as operacoes de cambio destinadas a pagamentos pela aquisicao de livros, mapas, jornais, revistas e publicacoes si- milares, independentemente da quantidade e do meio fisico que as con- tenham, cursadas no Mercado de Cambio de Taxas Livres, efetuadas por pessoas fisicas ou juridicas ligadas ou nao ao ramo livreiro.
+Levamos ao conhecimento dos interessados que passam a subordinar-se as disposicoes cambiais que regem o pagamento das im- portacoes brasileiras as operacoes de cambio destinadas a pagamentos pela aquisicao de livros, mapas, jornais, revistas e publicacoes similares, independentemente da quantidade e do meio fisico que as contenham, cursadas no Mercado de Cambio de Taxas Livres, efetuadas por pessoas fisicas ou juridicas ligadas ou nao ao ramo livreiro.
 
 2. As operacoes de que se trata serao classificadas sob a natureza-fato 15600.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 4. Ficam revogados os Comunicados DECAM n.s. 334, de 29.06.81 e 1.151, de 16.03.89.
 

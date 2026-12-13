@@ -21,7 +21,7 @@ DISPOE SOBRE A UTILIZAÇÃO DE CRU ZADOS NOVOS PARA PAGAMENTO DE D! BITOS RELATI
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legisla tivo decreta e eu san - ciono a seguinte Lei:
 
-Art. lQ- Os débitos relativo s ao Imposto sobre Opera- ções relativa s à Circulaç ão de Mercado rias - ICM e ao Imposto sobre Operaçõe s relativa s à Circulaç ão de Mercado rias e sobre Prestaçõ es ' de Serviços de Transpo rte Interest adual e Intermu nicipal - ICMS,co ns tituídos ou não, vencidos até 31 de dezembro de 1990, poderão ser li quidado s, total.ou parcialm ente, com cruzados novos deposita dos no Banco Central do Brasil, na forma do art. 9 da Lei n 8.024, de 12 de abril de 1990, atendida s às condiçõe s estabele cidas na Medida Provi- sória n 297, de 28 de junho de 1991.
+Art. lQ- Os débitos relativo s ao Imposto sobre Operações relativa s à Circulaç ão de Mercado rias - ICM e ao Imposto sobre Operaçõe s relativa s à Circulaç ão de Mercado rias e sobre Prestaçõ es ' de Serviços de Transpo rte Interest adual e Intermu nicipal - ICMS,co ns tituídos ou não, vencidos até 31 de dezembro de 1990, poderão ser li quidado s, total.ou parcialm ente, com cruzados novos deposita dos no Banco Central do Brasil, na forma do art. 9 da Lei n 8.024, de 12 de abril de 1990, atendida s às condiçõe s estabele cidas na Medida Provisória n 297, de 28 de junho de 1991.
 
 Art. 2Q- Os cruzados novos recebido s na forma dispo~ ta nesta Lei poderão ser utilizad os para pagamen to de eventua is débi tos de respons abilidad e do Estado da Paraíba , cujos vencime ntos te nham ocorrido até 31 de dezembro de 1990, junto:
 

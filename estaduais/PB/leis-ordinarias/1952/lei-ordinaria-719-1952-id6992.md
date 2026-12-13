@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 - 17 -
 
-O GOVERNADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legisletivo decreta e eu san- ciono a presente Lei:
+O GOVERNADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legisletivo decreta e eu sanciono a presente Lei:
 
-**Art. 1º** - Fica aberto o credito de dez mil cruzeiros (C$ 10.000,00), a vigorar no exercício de 1952, destinado a auxili- ar a representação do Tabajara Esperanto Klubo no IIII Congresso Bra sileiro de Esperanto, a realizar-se no Recife.
+**Art. 1º** - Fica aberto o credito de dez mil cruzeiros (C$ 10.000,00), a vigorar no exercício de 1952, destinado a auxiliar a representação do Tabajara Esperanto Klubo no IIII Congresso Bra sileiro de Esperanto, a realizar-se no Recife.
 
 **Art. 2º** - Revogam-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes son, 4 de janeiro de 1952; 64º da Proclamaçao da República. JOSE AMERICO João Jurema (Publicado no "Diário Oficial" de 12.1.52).
 
-LEI Nº 720, de 4 de janeiro de 1952 Transfere para esta Capital a Esco- la Profissioral Presidente "Jogo Pessoa", e dá outras providências. O GOVERIADOR DO ESTADO DA PARAIRA: Faço gaber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
+LEI Nº 720, de 4 de janeiro de 1952 Transfere para esta Capital a Escola Profissioral Presidente "Jogo Pessoa", e dá outras providências. O GOVERIADOR DO ESTADO DA PARAIRA: Faço gaber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
 **Art. 19** - A Escola Profissional "Presidente João Pes soa", instalada na Fazende Pirdobal, do município de Namenguape, pas sará a funcionar na Fazenda "Simon Lonas" de município da Capital, ou em outro imóvel do patrimôrio do Estado, considerado mais apro -

@@ -27,7 +27,7 @@ CONSIDERANDO os termos da Nota Técnica nº 14 e 34/2019/CNA/CGAA/DAV,
 
 CONSIDERANDO o constante do processo nº 23038.007882/2019-21, resolve:
 
-**Art. 1º** Esta Portaria dispõe sobre a criação do Colégio de Humanidades, deﬁne suas competências e supervisão; composição; objetivos; e duração e apresentação dos resultados.
+**Art. 1º** Esta Portaria dispõe sobre a criação do Colégio de Humanidades, define suas competências e supervisão; composição; objetivos; e duração e apresentação dos resultados.
 
 **Art. 2º** O colegiado é criado, na forma do art. 6º do Decreto nº 9.759, de 2019, e passa a reger-se pelas disposições deste ato.
 

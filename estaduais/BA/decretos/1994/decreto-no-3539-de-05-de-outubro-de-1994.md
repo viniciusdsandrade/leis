@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Decreto"
 numero: "3539"
 data: 1994-10-05
-ementa: "Abre, ao Orçamento Fiscal, nos Encargos Gerais do Estado/COCEPLAN/Programas Especiais, o crédito suplemen-tar no valor de R$200.000,00 (duzentos mil reais), na forma que indica e dá outras providências."
+ementa: "Abre, ao Orçamento Fiscal, nos Encargos Gerais do Estado/COCEPLAN/Programas Especiais, o crédito suplementar no valor de R$200.000,00 (duzentos mil reais), na forma que indica e dá outras providências."
 publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-3539-de-05-de-outubro-de-1994"
@@ -14,7 +14,7 @@ baixado_em: 2026-10-16
 
 DECRETO Nº 3.539 DE 05 DE OUTUBRO DE 1994
 
-Abre, ao Orçamento Fiscal, nos Encargos Gerais do Estado/COCEPLAN/Programas Especiais, o crédito suplemen-tar no valor de R$200.000,00 (duzentos mil reais), na forma que indica e dá outras providências.
+Abre, ao Orçamento Fiscal, nos Encargos Gerais do Estado/COCEPLAN/Programas Especiais, o crédito suplementar no valor de R$200.000,00 (duzentos mil reais), na forma que indica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, com fundamento no que dispõem os artigos 58, parágrafo 1º, inciso III e 62, inciso III, da Lei nº 2.322/66 , segundo as alterações introduzidas pela Lei nº 2.588/68 , e devidamente autorizado pelo artigo 7º, incisos I, letra a e III da Lei nº 6.528/93 ,
 

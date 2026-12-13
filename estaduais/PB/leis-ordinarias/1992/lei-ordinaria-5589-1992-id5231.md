@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.589 , de 28 de maio de 19 92
 
-Denomina de FRANCISCO DEODATO DO NASCIMENTO o Grupo Escolar Esta- dual do distrito de São Domingos, no Município de Cabaceira s.
+Denomina de FRANCISCO DEODATO DO NASCIMENTO o Grupo Escolar Estadual do distrito de São Domingos, no Município de Cabaceira s.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominad o FRANCISCO DEODATO DO NASCI- MENTO o Grupo Escolar Estadual de são Domingos, no Município de Caba- ceiras.
+**Art. 19** - Fica denominad o FRANCISCO DEODATO DO NASCIMENTO o Grupo Escolar Estadual de são Domingos, no Município de Cabaceiras.
 
 **Art. 29** - Esta Lei entra em vigor na data de sua publ! cação.
 

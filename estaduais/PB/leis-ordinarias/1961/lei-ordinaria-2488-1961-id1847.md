@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a conce - der a Dª Maria das Neves Silva, filha de José Pedro da Silva, ex-goldado da Polícia Militar do Estado, a pensão mensal à e Cr$ 1.500,00 (hum mil e quinhentos cruzeiros).
 
-**Art. 22** - Para ocorrer às despesas decorrentes da pre sente Lei, fica, igualmente, o Poder Executivo autorizado a a- brir o crédito especial necessário.
+**Art. 22** - Para ocorrer às despesas decorrentes da pre sente Lei, fica, igualmente, o Poder Executivo autorizado a abrir o crédito especial necessário.
 
 **Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno de Estado da Paraíba, em João Peg soa, 23 de outubro de 1961; 72% da Proclamação da República. canos
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA João Pessoa, P.B. IEI N° 1.434, DE 22 DE FEVEREIRO DE 1956. Autoriza a concessão de pen- são •
+ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA João Pessoa, P.B. IEI N° 1.434, DE 22 DE FEVEREIRO DE 1956. Autoriza a concessão de pensão •
 
 O Presidente da Assembléia faz saber que o Poder le - gislativo do Estado decreta e promulga a seguinte Lei:
 

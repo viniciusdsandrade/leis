@@ -39,7 +39,7 @@ PUBLIADO NO D.O. Fm 20 / 9 / 1959
 
 - 2- to de Saneamento do Estado, dentro das normas sanitárias, onde serão apli cadas as verbas destinadas ao mesmo fim.
 
-**Art. 3º** - O Departamento de Obras Sanitárias será consti- tuido de;
+**Art. 3º** - O Departamento de Obras Sanitárias será constituido de;
 
 a) Diretoria (D);
 
@@ -49,10 +49,10 @@ c) Serviço de Administração (SA).
 
 **Art. 4º** - A Diretoria será exercida por um Engenheiro Ci vil ou Sanitarista, nomeado, em comissão, pelo Chefe do Poder Executivo Estadual.
 
-**Art. 5º** - Ficam criados o cargo de Diretor, Padrão "Z-3", o cargo de Assessor Jurídico, Padrão "2-3", integrantes da Tabela de iso- lados de Provimento em comissão e as funções gratificadas de Chefe de Di- visão Técnica PG-10 e Chefe de Serviço da Administração FG-4.
+**Art. 5º** - Ficam criados o cargo de Diretor, Padrão "Z-3", o cargo de Assessor Jurídico, Padrão "2-3", integrantes da Tabela de isolados de Provimento em comissão e as funções gratificadas de Chefe de Divisão Técnica PG-10 e Chefe de Serviço da Administração FG-4.
 
-**Art. 6º** - O pessoal necessário à Constituição do Departa- mento de Obras Sanitárias, será requisitado dos demais Órgãos Estaduais , subordinados à Secretaria da Viação e Obras Públicas, cabendo ao Poder Executivo fixar sua lotação.
+**Art. 6º** - O pessoal necessário à Constituição do Departamento de Obras Sanitárias, será requisitado dos demais Órgãos Estaduais , subordinados à Secretaria da Viação e Obras Públicas, cabendo ao Poder Executivo fixar sua lotação.
 
-**Art. 7º** - Fica o Poder Executivo autorizado a abrir o cré dito especial necessário à execução da presente Lei. Art. Bº - O Departamento de Obras Sanitárias será regula- mentado pelo Poder Executivo, dentro dos moldes mais convenientes à sua finalidade.
+**Art. 7º** - Fica o Poder Executivo autorizado a abrir o cré dito especial necessário à execução da presente Lei. Art. Bº - O Departamento de Obras Sanitárias será regulamentado pelo Poder Executivo, dentro dos moldes mais convenientes à sua finalidade.
 
-**Art. 9º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 17 de Setembro de 1959; 71º da Proclamação da Republica. the deveren e fies
+**Art. 9º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 17 de Setembro de 1959; 71º da Proclamação da Republica. the deveren e fies

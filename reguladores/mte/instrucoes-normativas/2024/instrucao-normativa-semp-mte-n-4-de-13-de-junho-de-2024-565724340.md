@@ -231,7 +231,7 @@ XVIII - outras impropriedades que venham a ser apuradas na execução das açõe
 
 X - DOS INDICADORES DE DESEMPENHO
 
-**Art. 17** A avaliação das ações de qualificação social e profissional com vistas ao seu aperfeiçoamento basear- se-á na medição dos seguintes indicadores de desempenho:
+**Art. 17** A avaliação das ações de qualificação social e profissional com vistas ao seu aperfeiçoamento basear-se-á na medição dos seguintes indicadores de desempenho:
 
 I - esforço;
 

@@ -49,9 +49,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 03/10/2018, às 12:55, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 03/10/2018, às 12:55, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3185861 e o código CRC 8BE9AFBB.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3185861 e o código CRC 8BE9AFBB.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.350324/2018-83 SEI nº 3185861
 

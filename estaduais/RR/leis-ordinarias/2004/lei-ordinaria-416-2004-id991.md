@@ -57,7 +57,7 @@ VIII - a promoção de um modelo de gestão de resíduos sólidos, com uma visã
 
 IX - a integração da Política Estadual de Gestão Integrada de Resíduos Sólidos às políticas sociais dos governos federal, estadual e municipais, especialmente de valorização da coleta de resíduos sólidos recicláveis e de erradicação do trabalho infantil;
 
-X - a responsabilidade dos produtores ou importadores de matérias- primas, produtos intermediários ou acabados, transportadores, distribuidores, comerciantes, consumidores, coletores e operadores de unidades de tratamento ou disposição final de resíduos, em qualquer das fases do gerenciamento integrado dos resíduos sólidos;
+X - a responsabilidade dos produtores ou importadores de matérias-primas, produtos intermediários ou acabados, transportadores, distribuidores, comerciantes, consumidores, coletores e operadores de unidades de tratamento ou disposição final de resíduos, em qualquer das fases do gerenciamento integrado dos resíduos sólidos;
 
 XI - a responsabilidade pós-consumo; e
 
@@ -725,7 +725,7 @@ Art 91. O gerador poderá encaminhar seu resíduo às unidades receptoras, desde
 
 § 2o A Prefeitura, quando contratada nos termos deste artigo, submeter-se-á às mesmas regras aplicáveis nos demais casos.
 
-§ 3o A responsabilidade administrativa do gerador pelos incidentes ocorridos nas instalações de tratamento, recuperação ou disposição final dos resíduos somente cessará nos casos em que a transferência dos resíduos àqueles terceiros tenha sido feita obedecendo às disposições contidas no "caput" deste artigo e realizada na forma e condições pré- estabelecidas.
+§ 3o A responsabilidade administrativa do gerador pelos incidentes ocorridos nas instalações de tratamento, recuperação ou disposição final dos resíduos somente cessará nos casos em que a transferência dos resíduos àqueles terceiros tenha sido feita obedecendo às disposições contidas no "caput" deste artigo e realizada na forma e condições pré-estabelecidas.
 
 **Art. 92.** O transportador de resíduos sólidos será responsável pelo transporte em condições que garantam a segurança do pessoal envolvido, a preservação ambiental e a saúde pública, bem como pelo cumprimento da legislação pertinente.
 

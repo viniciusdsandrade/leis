@@ -19,11 +19,11 @@ LEI N 2 2 .l3 3 de 1 8 d. Mai o de 1959
 
 Cria o Município e a Coma r ca de Borborema e dá outras prõ vidªncias. -
 
-o Governador do Estado da Parafba : Faço saber que o Poder Le gisla tivo decreta e eu san- ciono a seguinte Leil
+o Governador do Estado da Parafba : Faço saber que o Poder Le gisla tivo decreta e eu sanciono a seguinte Leil
 
 **Art. 12** - E'criado o município de Borborema, com s~
 
-de na atual vila de Borborema , e elevada à categoria de cidade. Parágrafo Unico - O município de Borborema terá os seguintes l imi tes : com o mun ic í pio de Bananeiras, partindo do ponto onde o riacho Bananeiras penetra em Pirpirituba , na margem esquerda dêst e mesmo riacho e po r ela seguindo até a cachoeira do Roncador; pro ss egue daí em linha reta até o cruzame nt o da rodo- via Pirpirituba - Borborama, com a linha férrea, no lugar Samam- baia, prosseguindo por esta linha férrea até o prédio da Fecula- ria do Dr. José Amâncio, de onde segue em linha reta para a a~
+de na atual vila de Borborema , e elevada à categoria de cidade. Parágrafo Unico - O município de Borborema terá os seguintes l imi tes : com o mun ic í pio de Bananeiras, partindo do ponto onde o riacho Bananeiras penetra em Pirpirituba , na margem esquerda dêst e mesmo riacho e po r ela seguindo até a cachoeira do Roncador; pro ss egue daí em linha reta até o cruzame nt o da rodovia Pirpirituba - Borborama, com a linha férrea, no lugar Samambaia, prosseguindo por esta linha férrea até o prédio da Fecularia do Dr. José Amâncio, de onde segue em linha reta para a a~
 
 a1 estação f erroviária de Manitu, continuando desta, também em li nha reta, até encontrar a divisa com o município de Solânea passando entre as casas séd es dos engenhos Canafístula e Camará. Com os muni cí pios de Solinea, Serraria e Pirpirituba , os limiteo saO os mesmos es t abelecidos pela Lei nQ 1.198 , de 2 de abril de
 
@@ -35,7 +35,7 @@ q 'nl .lI:fl DO NO l '. l' : i . '·TA CAi r\ ." J '1 /.. ......7...... í 1p ) 
 
 vo munic :! pio será exercido por um Prefeito, nomeado pelo Gover~
 
-dor do Estado, o qual, além das atribuições previstas em le i , el~ b orará o orçamento e expedirá decretos- leis "ad-r eferendum " da
+dor do Estado, o qual, além das atribuições previstas em le i , el~ b orará o orçamento e expedirá decretos-leis "ad-r eferendum " da
 
 Câmara Municipal . Art . 3 2 - Às eleições para Prefeito, Vice - Prefeito e
 
@@ -75,7 +75,7 @@ vo, oriundo do Projeto d!l Lei nO 120/58, que diSpÕe s5bre a 0t1, a ç ão do m
 
 são vetados, do pro j eto ~e lei, 06 artigos 4 A , 5 Q ,
 
-60 e parte do 9 Q , que dispõem sô bre a criaçüo e i nstalação da comarca e dos cart6rios no novo munic í pio de Borborema. Excede as pos:iJibilidadeo atuais do Estado a onerosa providência de instalação de novas C0marcao em todo s os municí- pios que têm sido criados Ultimanente. Cabe restri ngi-lao ao s casos anele , do ponto ele vista da or ganização judiCiária e da a4. ~ i ~ i8tração da Just i ça a med i da' decorrên cia necessária e in~
+60 e parte do 9 Q , que dispõem sô bre a criaçüo e i nstalação da comarca e dos cart6rios no novo munic í pio de Borborema. Excede as pos:iJibilidadeo atuais do Estado a onerosa providência de instalação de novas C0marcao em todo s os municípios que têm sido criados Ultimanente. Cabe restri ngi-lao ao s casos anele , do ponto ele vista da or ganização judiCiária e da a4. ~ i ~ i8tração da Just i ça a med i da' decorrên cia necessária e in~
 
 perávol da criu<"ão du nova coreuna, o que n..::to ucontece no caso ~ pec ífico do :nw1ic ípio de Jorboremn.. Esta a moti vu,;ão do veto Y<l rcio.1 que ora oponho ao Projeto de Lei nO 120/58 .
 

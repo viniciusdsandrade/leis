@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13048"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13048/13048_texto_integral.pdf"
 sha256_fonte: "8b923653b085731b4e683d7d2a431c2720f52c96c0bdd73d039db90580cfdcf8"
-sha256_texto: "8f0799509d7d8dc2f2ef452c6705d86ff1e4f78affbc4ef1bd1d55a2da7d38fd"
+sha256_texto: "6d6ee5a197541b049c46999ecb3be5113ddde24926dcd212101b4aefe3bba925"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ DENOMINA VIAS E LOGRADOUROS PÚBLICOS DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ As vias e logradouros públicos abaixo descritos e caracterizados ficam denominados:
+**Artigo 1º** - As vias e logradouros públicos abaixo descritos e caracterizados ficam denominados:
 
 I – Rua “WILSON OLIVEIRA SANTOS” a Rua 115 do Jardim Chapadão (2ª Gleba), com início na Rua Hélio Alves Camargo e término na Rua Reinaldo Laubestein;
 
@@ -55,7 +55,7 @@ XIII – Rua “EUGÊNIO VALÉRIO” (prolongamento) a Rua 8 da Vila Santana II,
 
 XIV – Rua “JOÃO DOMINGUES DA CRUZ” a Rua 5 do Jardim Santa Terezinha, com início à Rua Leôncio Brasileiro e término ao norte do loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 29 de agosto de 1989 JACÓ BITTAR Prefeito Municipal
 

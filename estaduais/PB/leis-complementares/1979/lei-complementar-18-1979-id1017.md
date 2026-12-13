@@ -33,7 +33,7 @@ X - Fornecer certidões que lhe forem solicitadas, no prazo máximo de 30 (trint
 
 **§ 19** - O Prefeito nomeado prestarã se perante a Câmara Municipal, dentro de 30 (trinta) dias seguintes à no - meação.
 
-**§ 20** - Se a Câmara Municipal não estiver reunida, por qualquer motivo, o compromisso e a posse do Prefeito e do Vice-Prefeito eleitos, bem assim do Prefeito nomeado, dar-se-ão perante o Juiz Eleitoral da Zona a que per- tence o município, prevelecendo no caso de existência de mais de uma Zona a competência do magistério mais antigo no exercício do cargo.
+**§ 20** - Se a Câmara Municipal não estiver reunida, por qualquer motivo, o compromisso e a posse do Prefeito e do Vice-Prefeito eleitos, bem assim do Prefeito nomeado, dar-se-ão perante o Juiz Eleitoral da Zona a que pertence o município, prevelecendo no caso de existência de mais de uma Zona a competência do magistério mais antigo no exercício do cargo.
 
 **Art. 39** - Ao art. 49 acrescente¿se os incisos:
 
@@ -51,4 +51,4 @@ F1. 2 Casa de Epitácio Pessos João Possos - Pb.
 
 **Art. 49** - Ao art. 50, acrescente-se: Parâgrafo terceiro-O Vice-Prefeito auxiliará o Prefeito sempre que for convocado no interesse da administração do municipio.
 
-**Art. 59** - Esta lei entrará em vigor na data de sua publicação revoga- das as disposições em contrário. Paço da Assembleia Legislativa, do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1979. EVALDO GONÇALVES DE, QUEIROZ PRESIDENTE EGIDIO SILVA MA No Secretário илил MOCIO WANDERLEY SATIRO 20 Secretario
+**Art. 59** - Esta lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Paço da Assembleia Legislativa, do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1979. EVALDO GONÇALVES DE, QUEIROZ PRESIDENTE EGIDIO SILVA MA No Secretário илил MOCIO WANDERLEY SATIRO 20 Secretario

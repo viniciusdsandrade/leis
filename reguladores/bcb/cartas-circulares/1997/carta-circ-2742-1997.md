@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002742
 
-Estabelece procedimentos para o funcio- namento de camara de compensacao em dia de feriado estadual ou municipal na praca centralizadora de Sistema Inte- grado Regional de Compensacao (SIRC).
+Estabelece procedimentos para o funcionamento de camara de compensacao em dia de feriado estadual ou municipal na praca centralizadora de Sistema Integrado Regional de Compensacao (SIRC).
 
 Tendo em conta o disposto na Circular n. 772, de 08.04.83, atualmente codificado no MNI 6-2-1-34, comunicamos que os procedimentos estabelecidos pela Carta-Circular n. 2.740, de 12.06.97, deverao ser observados a partir de 01.07.97.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 18 de junho de 1997.
 

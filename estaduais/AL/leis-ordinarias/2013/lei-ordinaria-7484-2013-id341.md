@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7484"
 data: 2013-06-12
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO SALVE AS ÁGUAS &#8211; ISA &#8211; EDUCAÇÃO AMBIENTAL"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO SALVE AS ÁGUAS – ISA – EDUCAÇÃO AMBIENTAL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/341"

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36355"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36355/36355_texto_integral.pdf"
 sha256_fonte: "8040b62224b08e76fde3ccb248704ecfcda17691f19da37d0907104636575c35"
-sha256_texto: "20e7a335e6b89bf608210f7bfdb4f02373f68479c3eb65651b49380a308f6460"
+sha256_texto: "e854a875a707cd041a95f4f1fe947d9230a11ab375eaa594cb1ab7f274b96be2"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,11 +27,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica instituída, no âmbito do Município de Campinas, a Campanha Permanente de Incentivo ao Fundo Nacional do Idoso.
 
-**Art. 2º** - A Campanha ora instituída tem por ﬁnalidade promover ações, mediante instrumentos informativos e educativos, que incentivem a doação, por pessoas físicas e jurídicas, de percentual do Imposto de Renda devido nos termos da legislação federal, ao Fundo Nacional do Idoso, instituído pela Lei Federal nº 12.213, de 20 de janeiro de 2010.
+**Art. 2º** - A Campanha ora instituída tem por finalidade promover ações, mediante instrumentos informativos e educativos, que incentivem a doação, por pessoas físicas e jurídicas, de percentual do Imposto de Renda devido nos termos da legislação federal, ao Fundo Nacional do Idoso, instituído pela Lei Federal nº 12.213, de 20 de janeiro de 2010.
 
-**Art. 3º** - As ações tratadas no artigo antecedente deverão ser realizadas, preferencialmente, na primeira semana do mês de outubro, considerando que no dia 1º daquele mês se comemora, consoante o calendário oﬁcial do Município de Campinas, o Dia Municipal do Idoso.
+**Art. 3º** - As ações tratadas no artigo antecedente deverão ser realizadas, preferencialmente, na primeira semana do mês de outubro, considerando que no dia 1º daquele mês se comemora, consoante o calendário oficial do Município de Campinas, o Dia Municipal do Idoso.
 
-**Art. 4º** - Fica o Poder Executivo autorizado a ﬁrmar parcerias com instituições públicas e privadas objetivando promover a Campanha objeto da presente Lei.
+**Art. 4º** - Fica o Poder Executivo autorizado a firmar parcerias com instituições públicas e privadas objetivando promover a Campanha objeto da presente Lei.
 
 **Art. 5º** - As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.
 

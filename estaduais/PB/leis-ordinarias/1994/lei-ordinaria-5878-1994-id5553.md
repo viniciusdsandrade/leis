@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 39** - Revogam-se ao disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 22 de abril de 1994; 1069 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 22 de abril de 1994; 1069 da Proclamação da República.
 
 C!CERO GOVERNADOR
 

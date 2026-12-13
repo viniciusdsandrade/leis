@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.754 , de 25 de de 19 74 junho Autoriza a reversão à Prefeitu- ra Municipal de Guarabira, de imovel doa co ao Governo do Estado.
+LEI N. 3.754 , de 25 de de 19 74 junho Autoriza a reversão à Prefeitura Municipal de Guarabira, de imovel doa co ao Governo do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Exccutivo autorizado a reverter à Prefeitura Hunicipal de Guarabira o terreno doado ao Go- verno do estado, no ano de 1064, para nele ser construído o edifí - cio do Colégio istadual e que foi edificado em outro local.
+**Art. 1°** - Fica o Poder Exccutivo autorizado a reverter à Prefeitura Hunicipal de Guarabira o terreno doado ao Governo do estado, no ano de 1064, para nele ser construído o edifí - cio do Colégio istadual e que foi edificado em outro local.
 
 **Art. 29** - Revogan-se as disposições en contrá rio. Palácio do Governo do Estado da Paraíba, en João Pessoa, 25 de junho de 1974; 36º da Proclamação da República. виал
 

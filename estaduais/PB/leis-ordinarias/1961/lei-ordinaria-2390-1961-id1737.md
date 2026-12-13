@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 6l
 
-LEI N. 2.390 de 11 de Outubro Autoriza, o Governo do Estado a conceder subvençao a "Sociedade União Be- neficente das Senhoras", desta Capital.
+LEI N. 2.390 de 11 de Outubro Autoriza, o Governo do Estado a conceder subvençao a "Sociedade União Beneficente das Senhoras", desta Capital.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Lei Estadual n° 1.303 e registrada sob n° 11.023, uma subvenção mensal de quatro mil cruzeiros (C$4.000,00).
 
-Art. 2ª - Para ocorrer às despesas decorrentes da pre sente Lei, fica o Chefe do Executivo autorizado a abrir um crédi- to de quarenta e oito m11 cruzeiros (Q$48.000,00), ... (VETADO).
+Art. 2ª - Para ocorrer às despesas decorrentes da pre sente Lei, fica o Chefe do Executivo autorizado a abrir um crédito de quarenta e oito m11 cruzeiros (Q$48.000,00), ... (VETADO).
 
 **Art. 38** - ... (VETADO). Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 11 de outubro de 1961; 728 da Proclamação da República. /FCB - ERD
 

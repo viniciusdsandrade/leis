@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/35754"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/35754/35754_texto_integral.pdf"
 sha256_fonte: "45911815cfa9342642b08012af8caabea07a06ff85c14861dd654cba0d23f54f"
-sha256_texto: "44f342a537686fcc7d7387a9ffdfa3c3105a57ddab26d8c1d0cda40a3b03eab7"
+sha256_texto: "d340c12e749962a1ca176a76b63e68858af8dac457766911025582d12312434e"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 12.480 DE 16 DE JANEIRO DE 2006 ESTABELECE NO CALENDÁRIO OFICIAL DO MUN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica instituído no Município de Campinas o “Mês da Consciência Negra”, a realizar- se anualmente, durante o mês de novembro de cada ano.
+**Art. 1º** - Fica instituído no Município de Campinas o “Mês da Consciência Negra”, a realizar-se anualmente, durante o mês de novembro de cada ano.
 
 **Art. 2º** – As festividades passam a fazer parte do calendário de comemorações oficiais do Município de Campinas.
 

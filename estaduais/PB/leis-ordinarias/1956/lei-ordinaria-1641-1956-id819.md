@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.641, de 21 de dezembro de 19 56 Autoriza o Estado da Paraiba a garantir o emprestimo de ii .. 3.500.000,09 feito pela Prefeitu- ra de Pianco a Caixa Economioa Fg defal do Estado.
+LEI N. 1.641, de 21 de dezembro de 19 56 Autoriza o Estado da Paraiba a garantir o emprestimo de ii .. 3.500.000,09 feito pela Prefeitura de Pianco a Caixa Economioa Fg defal do Estado.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
 Art. 1ª - Fica o Estado da Paralba, por inter médio do seu Govérno, autorizado a garantir o empréstimo de 0 .. 3.500.000,00 (três milhões e quinhentos mil cruzeiros) que a Pre feitura Municipal de Pianco pretende contrair com a Caixa Econô- mioa Federal dêste Estado, ou outro estabelecimente de crédito.
 
-**Art. 20** - O empréstimo se destina, exclusiva- mente, à instalação de energia e fôrça elétricas na cidade de P1 ancó, cuuforme estudos procedidos pela A.E.G., Companhia Sul-Ame ricana de Eletricidade.
+**Art. 20** - O empréstimo se destina, exclusivamente, à instalação de energia e fôrça elétricas na cidade de P1 ancó, cuuforme estudos procedidos pela A.E.G., Companhia Sul-Ame ricana de Eletricidade.
 
 Art. 3e - Caso venha o Estado, como fiador, a pagar alguma das prestações, fioará sub-rogado no recebimento da metade das quotas do Imposto de Rendas que por lei foram atribui das à Prefeitura, até completo ressarcimento da quantia dispendi da -
 

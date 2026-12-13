@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REMISSIVAS: REPUBLICACA
 fonte: "https://sapl.campinas.sp.leg.br/norma/39013"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/39013/39013_texto_integral.pdf"
 sha256_fonte: "0778007bcc7a1606e8b1eef932045778e3af35d5f6e18c2ca2efee57e7c6ea19"
-sha256_texto: "2cdceb54559332a5bbdda5f9e56913dec578f51fa50611cbb83329e2f6979fc2"
+sha256_texto: "88f5ae963063b56431e9a8592fc814d577a17614197e8e77151a01424fc01792"
 baixado_em: "2026-10-21"
 ---
 
@@ -57,7 +57,7 @@ k) biotecnologia enquadrada no subitem 30.01;
 
 II - que realizem atividades de:
 
-a) defesa, apenas aquelas consideradas estratégicas de defesa nos termos da Lei Federal n° 12.598, de 21 de março de 2012, ou outra que venha a substituí- la;
+a) defesa, apenas aquelas consideradas estratégicas de defesa nos termos da Lei Federal n° 12.598, de 21 de março de 2012, ou outra que venha a substituí-la;
 
 b) centro de treinamento de aviação civil, que apresentarem o Certificado de CTAC, conforme Regulamento Brasileiro de Aviação Civil (RBAC) n° 142 ou que tenham seu nome publicado no sítio da Agência Nacional de Aviação Civil (ANAC);
 
@@ -229,7 +229,7 @@ k) biotecnologia enquadrada no subitem 30.01;
 
 II - que realizem atividades de:
 
-a) defesa, apenas aquelas consideradas estratégicas de defesa nos termos da Lei Federal n° 12.598, de 21 de março de 2012, ou outra que venha a substituí- la;
+a) defesa, apenas aquelas consideradas estratégicas de defesa nos termos da Lei Federal n° 12.598, de 21 de março de 2012, ou outra que venha a substituí-la;
 
 b) centro de treinamento de aviação civil, que apresentarem o Certificado de CTAC, conforme Regulamento Brasileiro de Aviação Civil (RBAC) n° 142 ou que tenham seu nome publicado no sítio da Agência Nacional de Aviação Civil (ANAC);
 

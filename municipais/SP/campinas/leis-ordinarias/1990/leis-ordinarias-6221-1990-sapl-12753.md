@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12753"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12753/12753_texto_integral.pdf"
 sha256_fonte: "d67d2d52756ccfa580a9277fceeed9a19bebce5ac3eaff71c83975baa4cf18da"
-sha256_texto: "cf427d0d0a87e19bd000d243cd9ffc29b05092566a8984a56be1a511b36c209d"
+sha256_texto: "84bda14c8179c68c85b4dcd8fdfad1ffbcd9a18c61d65e930bf6bd2d49743d75"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA DENOMINADA LUIZ GEMIN UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Luiz Gemin”, as Ruas "B" e "T” da Vila PaImeiras, com início na Rua 20 do Jardim Mansa e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Luiz Gemin”, as Ruas "B" e "T” da Vila PaImeiras, com início na Rua 20 do Jardim Mansa e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 22 de Maio de 1990
 

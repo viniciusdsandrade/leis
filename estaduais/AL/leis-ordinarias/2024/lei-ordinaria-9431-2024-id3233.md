@@ -6,6 +6,7 @@ numero: "9431"
 data: 2024-12-17
 ementa: "AUTORIZA O PODER EXECUTIVO A ABRIR, AO ORÇAMENTO VIGENTE, CRÉDITO SUPLEMENTAR EM FAVOR DO MINISTÉRIO PÚBLICO DO ESTADO DE ALAGOAS -MPE/AL, NO VALOR QUE MENCIONA, E DÁ OUTRAS PROVIDÊNCIAS''."
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "1 imagem no corpo do ato no .docx da fonte, sem transcrição neste arquivo: sha256 9ea96b6fd47316b73c938d3a2fb82055478b5d8196bdf1301f888d0b0376bc3e"
 publicacao: "DIÁRIO OFICIAL DO ESTADO"
 fonte: "https://sapl.al.al.leg.br/norma/3233"
 arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2024/3233/lei_no_9.431_de_17_de_dezembro_de_2024_-_julia_1.docx"

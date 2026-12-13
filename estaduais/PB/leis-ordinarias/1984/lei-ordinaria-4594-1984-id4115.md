@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de utilidade pública a SOCIE DADE BENEFICENTE DOS MORADORES DE TAMBIA "MENINO DE JESUS", nesta Capital.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 968 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 968 da Proclamação da República. JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL ESTA DATA Em 28/ junho / 19 84

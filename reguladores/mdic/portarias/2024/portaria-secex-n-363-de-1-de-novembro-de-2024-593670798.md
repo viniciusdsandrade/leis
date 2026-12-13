@@ -73,19 +73,19 @@ TATIANA LACERDA PRAZERES
 
 19\. Por fim, importa salientar que estão excluídos do escopo do produto sob avaliação:
 
- Laminados planos de aço ao silício semiprocessados;
+• Laminados planos de aço ao silício semiprocessados;
 
- Laminados planos de aço ao silício de grãos orientados;
+• Laminados planos de aço ao silício de grãos orientados;
 
- Bobinas de liga de metal amorfo;
+• Bobinas de liga de metal amorfo;
 
- Laminados planos de aço manganês;
+• Laminados planos de aço manganês;
 
- Cabos de soldagem;
+• Cabos de soldagem;
 
- Núcleos magnéticos de ferrite; e
+• Núcleos magnéticos de ferrite; e
 
- Laminados planos de aço ao silício com espessura inferior a 0,35mm.
+• Laminados planos de aço ao silício com espessura inferior a 0,35mm.
 
 3\. Das Regras de Origem Não Preferenciais Aplicadas ao Caso
 

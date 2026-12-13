@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002435
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas e instrucoes para utilizacao da transacao PESP550.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas e instrucoes para utilizacao da transacao PESP550.
 
-Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no paragrafo unico do artigo 2. da Carta-Circular n. 2.172, de 22.05.91, comunicamos que: I - fica alterado o valor-limite dos cheques tro- cados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 34.999,99 (trinta e quatro mil, novecentos e noventa e nove cruzeiros reais e noventa e nove centavos), que passa- ra a vigorar a partir de data a ser fixada pelo Executante; II - as instituicoes financeiras abaixo relacionadas devem informar, diariamente, ao Banco Central do Brasil, via SISBACEN - Sistema de Informacoes Banco Central, por meio da transacao PESP550, os dados estatisticos que servirao de base para o exame de futuras alteracoes no valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SC- COP):
+Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no paragrafo unico do artigo 2. da Carta-Circular n. 2.172, de 22.05.91, comunicamos que: I - fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 34.999,99 (trinta e quatro mil, novecentos e noventa e nove cruzeiros reais e noventa e nove centavos), que passa- ra a vigorar a partir de data a ser fixada pelo Executante; II - as instituicoes financeiras abaixo relacionadas devem informar, diariamente, ao Banco Central do Brasil, via SISBACEN - Sistema de Informacoes Banco Central, por meio da transacao PESP550, os dados estatisticos que servirao de base para o exame de futuras alteracoes no valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SC- COP):
 
 a) Banco America do Sul S.A.;
 
@@ -56,13 +56,13 @@ q) Caixa Economica Federal;
 
 r) Nossa Caixa - Nosso Banco S.A.; e
 
-s) Unibanco - Uniao de Bancos Brasileiros S.A.; III - o preenchimento diario dos campos do quadro dis- ponivel na mencionada transacao (Anexo I) deve seguir os seguintes criterios:
+s) Unibanco - Uniao de Bancos Brasileiros S.A.; III - o preenchimento diario dos campos do quadro disponivel na mencionada transacao (Anexo I) deve seguir os seguintes criterios:
 
 a) por data-base entende-se a data em que realizada a troca dos documentos (sessoes especifica e noturna);
 
 b) as informacoes devem ser prestadas com, no maximo, tres dias uteis de defasagem;
 
-c) na coluna "VOLUME", devem ser informadas as quan- tidades, em unidades, dos documentos correspondentes a cada faixa;
+c) na coluna "VOLUME", devem ser informadas as quantidades, em unidades, dos documentos correspondentes a cada faixa;
 
 d) na coluna "VALOR", deve ser informado o total, em milhares de cruzeiros reais, dos documentos correspondentes a cada faixa;
 
@@ -70,9 +70,9 @@ e) nas faixas de 1 a 10, devem ser considerados os cheques trocados na camara de
 
 f) a faixa 11 corresponde ao somatorio das faixas de 1 a 10;
 
-g) na faixa 12, devem ser considerados os documentos de recebimento trocados na sessao noturna (bloquetos de cobranca, do- cumentos de credito - DOC modelo "C" e outros, se for o caso) na ca- mara de compensacao n. 018 (Sao Paulo - SP);
+g) na faixa 12, devem ser considerados os documentos de recebimento trocados na sessao noturna (bloquetos de cobranca, documentos de credito - DOC modelo "C" e outros, se for o caso) na camara de compensacao n. 018 (Sao Paulo - SP);
 
-h) o "TOTAL GERAL" corresponde a soma das faixas 11 e 12; e IV - as faixas constantes do Anexo I podem ser altera- das pelo Departamento de Operacoes Bancarias - DEBAN sempre que opor- tuno; V - para fins de consulta, esta disponivel a tran- sacao PESP555, a qual permite as instituicoes relacionadas no inciso II deste item o acesso as suas proprias informacoes, bem como aos da- dos consolidados, estes ultimos acessiveis, tambem, a todas as insti- tuicoes financeiras participantes do SCCOP; VI - os dados ja informados podem ser alterados ate o decimo dia util, a contar da data da posicao sob alteracao, exclusi- vamente pelo DEBAN, mediante solicitacao formal encaminhada pela Ins- tituicao, com as devidas justificativas e assinada por, pelo menos, dois diretores; VII - as informacoes diarias de que se trata deve- rao ser prestadas a partir da data-base de 07.02.94, inclusive, admi- tida a defasagem citada na alinea "b" do inciso III deste item; e VIII - ate 09.02.94 a transacao PESP550 aceitara apenas informacoes referentes a datas anteriores a 07.02.94, devendo a en- trada de dados relativos ao movimento de 07.02.94 e subsequentes ocorrer a partir de 10.02.94, respeitado o intervalo maximo de tres dias uteis entre a data-base e a informacao. 2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao. 3. Fica revogada a Carta-Circular n. 2.423, de 13.12.93, e, a partir de 10.02.94, a Carta-Circular n. 2.172, de 22.05.91.
+h) o "TOTAL GERAL" corresponde a soma das faixas 11 e 12; e IV - as faixas constantes do Anexo I podem ser alteradas pelo Departamento de Operacoes Bancarias - DEBAN sempre que oportuno; V - para fins de consulta, esta disponivel a tran- sacao PESP555, a qual permite as instituicoes relacionadas no inciso II deste item o acesso as suas proprias informacoes, bem como aos dados consolidados, estes ultimos acessiveis, tambem, a todas as instituicoes financeiras participantes do SCCOP; VI - os dados ja informados podem ser alterados ate o decimo dia util, a contar da data da posicao sob alteracao, exclusivamente pelo DEBAN, mediante solicitacao formal encaminhada pela Ins- tituicao, com as devidas justificativas e assinada por, pelo menos, dois diretores; VII - as informacoes diarias de que se trata deverao ser prestadas a partir da data-base de 07.02.94, inclusive, admitida a defasagem citada na alinea "b" do inciso III deste item; e VIII - ate 09.02.94 a transacao PESP550 aceitara apenas informacoes referentes a datas anteriores a 07.02.94, devendo a entrada de dados relativos ao movimento de 07.02.94 e subsequentes ocorrer a partir de 10.02.94, respeitado o intervalo maximo de tres dias uteis entre a data-base e a informacao. 2. Esta Carta-Circular entra em vigor na data de sua publicacao. 3. Fica revogada a Carta-Circular n. 2.423, de 13.12.93, e, a partir de 10.02.94, a Carta-Circular n. 2.172, de 22.05.91.
 
 Brasilia, 27 de janeiro de 1994.
 

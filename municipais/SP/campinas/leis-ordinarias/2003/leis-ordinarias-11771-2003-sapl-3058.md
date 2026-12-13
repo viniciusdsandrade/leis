@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3058"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3058/3058_texto_integral.pdf"
 sha256_fonte: "2f3313312d8c5b051ac819ff61ed61d9d1e97e9b00853d7c49f2ba2c7d1de35b"
-sha256_texto: "022c74699b128e1699d5b3a0e31b736e2a18f867f2c479c5bc59f5193d244439"
+sha256_texto: "165f249727a896509c92ca04839e0b374149e233697287d7988389b54e166760"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.771 DE 26 DE NOVEMBRO DE 2003 DENOMINA RUA HISTORIADOR CELSO MARIA D
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Historiador Celso Maria de Mello Pupo, a Rua 09 do loteamento e arruamento Sul América, com início na divisa do loteamento Qt. 5759 e termino na divisa do loteamento.
+**Art. 1º** - Fica denominada Rua Historiador Celso Maria de Mello Pupo, a Rua 09 do loteamento e arruamento Sul América, com início na divisa do loteamento Qt. 5759 e termino na divisa do loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3328 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3328 Autoria: Vereador Romeu Santini

@@ -27,9 +27,9 @@ Publieada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 16-0utubro-1951
 
 cargos de Enfermeiro, padrão A 7 cargos de Fiscal, padrão B 1 cargo de Fiscal, padrão A 3 cargos de Gráfico, padrão E 1 cargo de Gráfico, padrão C 2 cargos de Gráfico, padrão B 16 cargos de Guarda, padrão A 1 cargo de Mestre de Obras, padrão F 1 cargo de l'otorista, padrão D 2 cargos de Motorista, padrão B 2 cargos de Motorista, padrão A 5 cargos de Motorneiro, padrão A 6 cargos de Servente, padrão A 1 cargo de Serviçal, padrão B 1 cargo de Serviçal, padrão A 1 cargo de Trabalhador, padrão B 2 cargos de Trabalhador, padrão A
 
-**Art. 28** - Fica alterado o Quadro Único do Estado, criado pelo decreto-lei nº 1l!0, de 30 de dezembro de 19/10 e reestruturado pelo decreto-lei nº 490, de 10 de novem- bro de 1943, para considerar incluidos na "Tabela de cargos 1 solados extintos quando vagaremạẠi os cargos criados por esta Le1.
+**Art. 28** - Fica alterado o Quadro Único do Estado, criado pelo decreto-lei nº 1l!0, de 30 de dezembro de 19/10 e reestruturado pelo decreto-lei nº 490, de 10 de novembro de 1943, para considerar incluidos na "Tabela de cargos 1 solados extintos quando vagaremạẠi os cargos criados por esta Le1.
 
-**Art. 30** - A conversão das funções dos dia- ristas beneficiados pela Lei n° 127, nos cargos e padrões des vencimentos criados, e feita de acordo com a relaçao que acom panha a presente Lei, ficando assegurado aos referidos servi- dores o direito à percepção da diferença entre a importância mensal do salario e o padrão de vencimento em que são clasat ficados.
+**Art. 30** - A conversão das funções dos diaristas beneficiados pela Lei n° 127, nos cargos e padrões des vencimentos criados, e feita de acordo com a relaçao que acom panha a presente Lei, ficando assegurado aos referidos servidores o direito à percepção da diferença entre a importância mensal do salario e o padrão de vencimento em que são clasat ficados.
 
 3 •
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.151, de 11 de maio de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GOVERNADOR DO ESTADO**

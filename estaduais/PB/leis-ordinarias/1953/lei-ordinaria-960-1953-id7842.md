@@ -19,10 +19,10 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B. IEI NO 960, DE 16 DE
 
 O Presidente de Assembléla Legialativa faz saber que o Poder Logislativo do Estado decreta • promulga a seguinte Lai:
 
-**Art. 18** - Pica elevada para 1$ 14.000,00 (cento • qua renta e quatro mil cruzeiros) anuais, a subvenção concedida ao Insti- tuto de Proteção e Assistência à Infarcia da Pareíba.
+**Art. 18** - Pica elevada para 1$ 14.000,00 (cento • qua renta e quatro mil cruzeiros) anuais, a subvenção concedida ao Instituto de Proteção e Assistência à Infarcia da Pareíba.
 
 **Art. 28** - 1 subvenção de que trata o artigo anterior será paga, no dia 30 de cada nês, em dozes prestações, ao Presidente do Instituto de Proteção o Assistênela à Infância da Paraíba, ou seu representante legal.
 
-**Art. 38** - A verba recessaria ao pagamento das despe - sas decorrentes da presente Lel, deverá constar dos orçamentos do Ea- tado, a partir do proximo exercicio financeiro de 1954.
+**Art. 38** - A verba recessaria ao pagamento das despe - sas decorrentes da presente Lel, deverá constar dos orçamentos do Eatado, a partir do proximo exercicio financeiro de 1954.
 
 **Art. 40** - Esta Lei entrará en vigor na data de sua ma blicação, revogadas as disposições em contrário. Paço da Assembléla Legialativa do Batado de Paraiba, 16 de Novembro de 1953. eutanol coisa Cartashalo PRESIDENTE 10 SECRETÁRIO suas Juntada /20 SECHETÁRIO (Publicado no DIÁRIO DA ASSEMIÉIA de 25-novembro-1953)

@@ -373,7 +373,7 @@ VIII - Vantagem Abrangente: instituída por legislação específica.
 
 **Art. 30.** Os servidores ocupantes de cargo público efetivo terão seus cargos transformados, sendo enquadrados conforme disposto no Anexo IV.
 
-**§ 1°** O servidor público a que se refere o caput será enquadrado no mesmo Nível do vencimento- base do cargo efetivo que se encontra no instante da publicação deste Plano de Carreira.
+**§ 1°** O servidor público a que se refere o caput será enquadrado no mesmo Nível do vencimento-base do cargo efetivo que se encontra no instante da publicação deste Plano de Carreira.
 
 **§ 2°** O servidor público ocupante do cargo efetivo de médico será enquadrado na Classe conforme requisitos de ingresso no serviço público e na referência correspondente ao tempo de efetivo exercício na SESAU, observado o disposto no art. 24 desta Lei.
 

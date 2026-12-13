@@ -135,5 +135,3 @@ baixado_em: 2026-10-13
 
 | 35 36 | ATOS RELATIVOS AO CORPO DE BOMBEIROS: Pelo serviço de prevenção e extinção de incêndio: Estabelecimento industrial ou comercial, inclusive depósito, agência ou equivalente,com área construída: a) Até 50 m2 b) Até 80 m2 c) Até 120 m2 d) Até 200 m2 e) Até 300 m2 f) Acima de 300 m2 Imóvel residencial, com mais de um pavimento e área construída: a) até 80 m2 b) até 120 m2 c) até 200 m2 d) até 300 m2 e) **acima** de 300 m2 |  |  |  |  | 60 80 100 120 140 160 50 70 90 110 120 |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-
-SEITE \\\*Arabisch 2

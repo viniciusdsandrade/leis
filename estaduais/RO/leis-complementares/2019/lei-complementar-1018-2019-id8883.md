@@ -63,10 +63,10 @@ Palácio do Governo do Estado de Rondônia, em 29 de abril de 2019, 131º da Rep
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 5685164 e o código CRC 998FC307.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5685164 e o código CRC 998FC307.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.175181/2019-03 SEI nº 5685164

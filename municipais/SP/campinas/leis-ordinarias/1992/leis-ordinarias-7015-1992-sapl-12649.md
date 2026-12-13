@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12649"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12649/12649_texto_integral.pdf"
 sha256_fonte: "fe86c58ba4f8f23343a7bf5a25b55552c40ee93fa54094cfe44f92afc7e31468"
-sha256_texto: "2c0e8b7b0effcacd4f6cbbe79695330677a46e0831ba9bce702d3915c03117c2"
+sha256_texto: "bc4c3f4d278ad18fe5404ed7ef6d61a43454fccdb45b9ce14dca4f4d2e75c95c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “JÁCOMO LIONE” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Jácomo Lione” a Rua 33 do Jardim Florence com início na Avenida 02 e término na Rua 15 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Jácomo Lione” a Rua 33 do Jardim Florence com início na Avenida 02 e término na Rua 15 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 05 de Junho de 1992
 

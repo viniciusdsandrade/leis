@@ -19,13 +19,13 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Possoa João Pessoa
 
 LEI N° 4.016 DE 25 DE OUTUBRO DE 1978. Reajusta os valores dos níveis de vencimentos e salários dos servidores da dã Secretaria do Poder Legislativo, e outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legislati- vo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Os valores dos níveis de vencimentos , os símbolos po e as denominações dos cargos do Quadro de Pessoal da Secretaria do der Legislativo passam a vigorar de acordo com os ANEXOS I, II, III, IV, V, VIII e IX, desta Lei.
 
 **Art. 2°** - As Funções Gratificadas, designadas pelos simbolos FG-1, FG-2 e FG-3, ficam reajustadas em 42% ( quarenta e dois por cento) de acordo com o ANEXO VII.
 
-**Art. 3º** - Os níveis de vencimentos dos cargos declarados "ex- tintos quando vagar" (Lei 3.802/75, Art.17, letra "b", n° 5, 6, 9 e 10) , do Quadro Suplementar, são os fixados ao ANEXO VI, obedecido o seguinte critério:
+**Art. 3º** - Os níveis de vencimentos dos cargos declarados "extintos quando vagar" (Lei 3.802/75, Art.17, letra "b", n° 5, 6, 9 e 10) , do Quadro Suplementar, são os fixados ao ANEXO VI, obedecido o seguinte critério:
 
 a) para a classe GSA.116-D, os que contarem mais de 10 (dez) anos de serviço público;
 
@@ -39,7 +39,7 @@ c) para a classe GSA-105-A, os que contarem mais de 25 (vinte e cinco) anos de s
 
 **Art. 5°** - Os salários dos servidores da Secretaria do Po der Legislativo, contratados pelo regime da Consolidação das Leis do Trabalho (CLT), ficam reajustados em 42% (quarenta e dois).
 
-**§ 1°** - Não farão jus ao reajustamento previsto neste Artigo os servidores admitidos ou que tiverem seus contratos de trabalho reno- vados há menos de D1 (um) ano, contado da vigência desta Lei, exceto os que perceberem salário inferior ao mínimo fixado para o Estado.
+**§ 1°** - Não farão jus ao reajustamento previsto neste Artigo os servidores admitidos ou que tiverem seus contratos de trabalho renovados há menos de D1 (um) ano, contado da vigência desta Lei, exceto os que perceberem salário inferior ao mínimo fixado para o Estado.
 
 **§ 2°** - No caso do Parágrafo anterior, a majoração será auto maticamente atribuída à proporção que o servidor venha a completar 01 (um) ano de admissão ou renovação de contrato.
 
@@ -59,15 +59,15 @@ d) para o nivel 5, os que contarem mais de 28 (vin te e oito) anos de efetivo ex
 
 **Art. 7°** - Fica igualmente criado, no Quadro de Pessoal da Semetaria da Assembléia, o GRUPO-SERVIÇOS TÉCNICOS LEGISLATIVOS , ciesignado pelo Código PL-STL-100, abrangendo os cargos já existentes' de Agente Redator de Atas e Agente Redator de Anais, privativos de gra duados da área de Ciências Humanas e Sociais, e Letras.
 
-**Art. 88** - Ficam classificados no Símbolo DAS-4, os car- gos de Assessor Legislativo e Coordenador de Operação Eletrotécnica.
+**Art. 88** - Ficam classificados no Símbolo DAS-4, os cargos de Assessor Legislativo e Coordenador de Operação Eletrotécnica.
 
-**Art. 9°** - Os atuais cargos de ASSESSOR JURÍDICO, a que alude a Lei n° 3.653/71, em número de 04 (quatro), passam a denominar- se PROCURADOR JURÍDICO, constituindo o Grupo "Serviços Jurídicos", de conformidade com o ANEXO VIII.
+**Art. 9°** - Os atuais cargos de ASSESSOR JURÍDICO, a que alude a Lei n° 3.653/71, em número de 04 (quatro), passam a denominar-se PROCURADOR JURÍDICO, constituindo o Grupo "Serviços Jurídicos", de conformidade com o ANEXO VIII.
 
-**Art. 10** - Fica também criado, no Quadro de Pessoal da Secretaria da Assembléia, o Grupo Serviços Técnicos Auxiliares, desig- nado pelo Código PL-STA-100, abrangendo os cargos já existentes de Agen te de Revisão Taquigráfica, Agente Redator Auxiliar e Agente Auxiliar ' Legislativo, com níveis de vencimentos fixados no ANEXO IX, desta Lei.
+**Art. 10** - Fica também criado, no Quadro de Pessoal da Secretaria da Assembléia, o Grupo Serviços Técnicos Auxiliares, designado pelo Código PL-STA-100, abrangendo os cargos já existentes de Agen te de Revisão Taquigráfica, Agente Redator Auxiliar e Agente Auxiliar ' Legislativo, com níveis de vencimentos fixados no ANEXO IX, desta Lei.
 
 **Art. 11** - Fica criado o Serviço Gráfico da Assembléia, in tegrado por funcionários Legislativos e por quem a ela esteja prestando serviços, há mais de cinco anos, nos trabalhos de operação dos equipamen tos já existentes.
 
-**§ 18** - Para cumprimento do disposto no "caput" deste Ar. tigo, ficam criados três cargos de Agente de Equipamento Eletrônico de Impressao, classificados no símbolo PL-GSA-105,A. $ 2° - Fica transformado em Agente de Equipamento Eletro nico de Impressão, simbolo PL-GSA-105-A, o atual cargo de Agente de Me- canografia, bem como Agente de Merceologia Código PL-GSA-103, Classe Fun cional PL-GSA-103-A, o cargo de Agente de Almoxarifado, assegurados aos seus titulares, todos os direitos e vantagens que percebem nos cargos o- ra transformados.
+**§ 18** - Para cumprimento do disposto no "caput" deste Ar. tigo, ficam criados três cargos de Agente de Equipamento Eletrônico de Impressao, classificados no símbolo PL-GSA-105,A. $ 2° - Fica transformado em Agente de Equipamento Eletro nico de Impressão, simbolo PL-GSA-105-A, o atual cargo de Agente de Mecanografia, bem como Agente de Merceologia Código PL-GSA-103, Classe Fun cional PL-GSA-103-A, o cargo de Agente de Almoxarifado, assegurados aos seus titulares, todos os direitos e vantagens que percebem nos cargos o- ra transformados.
 
 **§ 3º** - Os cargos vagos após a transformação determinada pelo $ 2º deste Artigo, serão providos por intermédio de enquadramento, na forma do que dispõe a Lei n° 3.802/75.
 
@@ -81,7 +81,7 @@ d) para o nivel 5, os que contarem mais de 28 (vin te e oito) anos de efetivo ex
 
 **Art. 15** - São respeitados todos os direitos e vantagens assegurados aos servidores do Poder Legislativo por Leis e Resoluções' anteriores.
 
-**Art. 16** - Os valores dos níveis de vencimentos e da gra- tificação de representação dos cargos de provimento em comissão, ou de provimento efetivo, do Quadro de Pessoal do Poder Legislativo, são os fixados para os servidores da mesma categoria do Poder Executivo, de conformidade com as diretrizes da Lei n° 3,900/77 ( Art. 12).
+**Art. 16** - Os valores dos níveis de vencimentos e da gratificação de representação dos cargos de provimento em comissão, ou de provimento efetivo, do Quadro de Pessoal do Poder Legislativo, são os fixados para os servidores da mesma categoria do Poder Executivo, de conformidade com as diretrizes da Lei n° 3,900/77 ( Art. 12).
 
 Parágrafo Único - A Mesa da Assembléia Legislativa cons tituirá, para a aplicação dos dispostos neste artigo, Comissão de Clas sificação que obedecerá aos critérios estabelecidos na Lei Complementar n° 10/77 ( Art. 2° §$ 2° e 38) e Lei n° 3.900/77 ( Art. 2°e 3º).
 
@@ -127,7 +127,7 @@ IX
 
 ## ANEXO
 
-GRUPO: SERVIÇOS TÉCNICOS AUXILIARES CÓDIGO: PL- STA-100 CATEGORIAS CLASSE CÓDIGO VENCIMENTO FUNCIONAIS FUNCIONAL Ag. Rev. Taquigráfico PL-STA-101 PL-STA-101-A 9.835,00 Ag. Red. Auxiliar PL-STA-102 9.835,00 PL-STA-102-A Ag. Aux. Legislativo PL-STA-103-A PL-STA-103 9.835,00
+GRUPO: SERVIÇOS TÉCNICOS AUXILIARES CÓDIGO: PL-STA-100 CATEGORIAS CLASSE CÓDIGO VENCIMENTO FUNCIONAIS FUNCIONAL Ag. Rev. Taquigráfico PL-STA-101 PL-STA-101-A 9.835,00 Ag. Red. Auxiliar PL-STA-102 9.835,00 PL-STA-102-A Ag. Aux. Legislativo PL-STA-103-A PL-STA-103 9.835,00
 
 ## ANEXO VIII
 

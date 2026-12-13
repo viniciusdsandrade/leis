@@ -495,7 +495,7 @@
     },
     {
       "path": "estaduais/MS/decretos/1981/dec-1257-1981-5f72bd0fdad3.md",
-      "sha256_md": "fae9a87b194b7f93e1e3ab1d1d734f64f4d63a26aca002580fa2db31ffb59ef9",
+      "sha256_md": "5ee7e295713262b8f9384bd5e84fe23ad1e6c9c7c2f7fa9d84819bccd8ad2692",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo sem transcrição fiel (PDF com imagem ou sem camada textual, documento com recurso que o leitor não representa ou arquivo que a fonte não entrega): o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -3699,7 +3699,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2007/dec-12312-2007-3f8b48a79ed3.md",
-      "sha256_md": "22e8e5e43a2371e6e5e3b36a353d00e73d41d6ba152fcb37e076a945ebe21dc9",
+      "sha256_md": "62e28d466db275c1b7696176c5770133559da7d397a4ca62385ad8ed7a292cd1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -7001,7 +7001,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2015/dec-14165-2015-1561505fcb31.md",
-      "sha256_md": "1cacf99d18c6b5e60567b3951ad2bb2daaa149fe938c628d97bf155f2b6ead33",
+      "sha256_md": "fd01bf67a0620a5bbf41320fed4de33b4ba744f44b7f11966c31c14daf4e0073",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -8078,7 +8078,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2017/dec-14685-2017-b35bdf16e610.md",
-      "sha256_md": "ed7ab63273360274c20f6f101f00e350d8971ad3963bb267732c77783b6d831a",
+      "sha256_md": "591948ba8150e61a81032a793663841d6f47e2c6efbce044a31847f3b6bf1f7e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -8678,7 +8678,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2018/dec-14954-2018-96bd9a676fcd.md",
-      "sha256_md": "175e82c48e793a9b1939f5852fbd6a048b61783d80bad2b747e1e1140547ad87",
+      "sha256_md": "c0b73a80bced82713af821c847cb403a890eb54a9bbe26fd51ec5db72cf35fb8",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo sem transcrição fiel (PDF com imagem ou sem camada textual, documento com recurso que o leitor não representa ou arquivo que a fonte não entrega): o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -8992,7 +8992,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2018/dec-15086-2018-896f48a8204d.md",
-      "sha256_md": "0fdb4a6ff477c012ad685603ee15df7e838e125f93e809847a719adc34dfc7ae",
+      "sha256_md": "ccfaebd521ef14116b623a5a7455e63f578d5a70b14747867ef057f6c06d6aa1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -11332,7 +11332,7 @@
     },
     {
       "path": "estaduais/MS/decretos/2023/dec-16207-2023-28064f48ead8.md",
-      "sha256_md": "bcf157c3c4336ee57c6bd2f72365b8693313a131d3bff03d1654ce33ddb57212",
+      "sha256_md": "101526bd8aec31e0e1f079ae6474d006ebd4e636a78b3bef1b86d7f8357ffba3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -13708,7 +13708,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/1997/lei-1810-1997-037448c46af3.md",
-      "sha256_md": "54397ec726aef8c2637e0af4758184ffb5537badcf9de981635abfc9f7252edc",
+      "sha256_md": "eba5149b65158151cf8aa588b8356bae4e44c474c0ecadabfe68c992c5668538",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -13731,7 +13731,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/1999/lei-2065-1999-effe9150e363.md",
-      "sha256_md": "e531f61355a6d65a1431fa97d06543be88643aaf04d434c3b60b5b201df882ac",
+      "sha256_md": "032160fe7baa1c67c194314742e9cdf2472cc0daa7629bbac3d5ca11f77e7878",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo sem transcrição fiel (PDF com imagem ou sem camada textual, documento com recurso que o leitor não representa ou arquivo que a fonte não entrega): o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -14736,7 +14736,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/2013/lei-4338-2013-cd40b22d3fde.md",
-      "sha256_md": "1cbff50af1890ac441de114ed1f97d0ac0ddd233f3b7a6d37b53599c737d33c0",
+      "sha256_md": "05d9acf2018aebe181a72e2190b3819d5dae70424e4bdccc6d82fb5509ded2df",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -14784,7 +14784,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/2013/lei-4350-2013-9f1c9856d954.md",
-      "sha256_md": "5880791796382e38e2422615b024d40fe7ee03708d4d25fe985e1f6634e7f462",
+      "sha256_md": "5043e97efec813a61afca97872a3a781ba8db6490237d539803bf5d2828996d6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -15697,7 +15697,7 @@
     },
     {
       "path": "estaduais/MS/leis-ordinarias/2023/lei-6159-2023-1b82a7f39c28.md",
-      "sha256_md": "906eb2801721c6a7cded2ee98674e76cbbe135d4e7ad9ed25099825a4d8d72d6",
+      "sha256_md": "8c6d3608ca89221db5c4a30ac50e51e866a07538aa6cbf87b08a6be8546bae98",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página ou anexo da fonte com imagem (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {

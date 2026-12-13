@@ -359,7 +359,7 @@ X - exercer outras atividades situadas na área de abrangência da respectiva Se
 
 ##### Seção III Dos Secretários Adjuntos
 
-**Art. 32.** Compete ao Secretário Adjunto o auxílio direto do Secretário de Estado, além de substituí- lo nos seus impedimentos legais, dentre outras missões, requeridas pelo Governador ou determinadas pelo respectivo Titular. CourE
+**Art. 32.** Compete ao Secretário Adjunto o auxílio direto do Secretário de Estado, além de substituí-lo nos seus impedimentos legais, dentre outras missões, requeridas pelo Governador ou determinadas pelo respectivo Titular. CourE
 
 ##### Seção IV Dos Diretores Executivos
 
@@ -1595,7 +1595,7 @@ III - acumular Abono de Permanência em Serviço, como a remuneração do exerc�
 
 **Art. 122.** Os servidores efetivos, enquanto lotados e em exercício na Diretoria Executiva do Sistema de Pagamento - DESP farão jus à Gratificação por Atividade Específica do Sistema de Pagamento - GAE, vedada a incorporação a qualquer tipo, no valor fixo de R$ 900,00 (novecentos reais).
 
-**Parágrafo único.** Caberá ao Superintendente Estadual de Gestão de Pessoas - SEGEP designar os servidores com direito à Gratificação definida no caput, deste artigo, restrita àqueles que atendam os pré- requisitos de cargo, lotação e função.
+**Parágrafo único.** Caberá ao Superintendente Estadual de Gestão de Pessoas - SEGEP designar os servidores com direito à Gratificação definida no caput, deste artigo, restrita àqueles que atendam os pré-requisitos de cargo, lotação e função.
 
 **Art. 123.** As dotações orçamentárias e financeiras repassadas pelo Poder Executivo para a Administração Indireta não executadas até o dia 31 do mês de dezembro de cada ano serão automaticamente transferidas para a conta do Tesouro Estadual - Fonte 0100.
 

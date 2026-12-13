@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.792 , de 15 de de 1975 agosto Reajusta os vencimentos do Minis tério Público, dos Conselheiros e Audi tores do Tribunal de Contas, dos Procuradores e dos da Procuradoria Ge- ral do Estado e da outras providên cias.
+LEI N.° 3.792 , de 15 de de 1975 agosto Reajusta os vencimentos do Minis tério Público, dos Conselheiros e Audi tores do Tribunal de Contas, dos Procuradores e dos da Procuradoria Geral do Estado e da outras providên cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Os beneficios desta Lei estendem-se aos inativos, nas mesmas condições estabelecidas no Código de Direi - tos e Vantagens da Magistratura.
 
-**Art. 4°** - Aos membros do Conselho Superior do Mi - nistério Público fica atribuída uma gratificação de Cr$ 200,00(du zentos cruzeiros), por sessão a que comparecerem, até o limite máximo de 04 (quatro) por mês. Parágrafo Onico - O Corregedor Geral do Ministério Público perceberá uma gratificação mensal de Cr$ 600,00 (seiscen- tos cruzeiros).
+**Art. 4°** - Aos membros do Conselho Superior do Mi - nistério Público fica atribuída uma gratificação de Cr$ 200,00(du zentos cruzeiros), por sessão a que comparecerem, até o limite máximo de 04 (quatro) por mês. Parágrafo Onico - O Corregedor Geral do Ministério Público perceberá uma gratificação mensal de Cr$ 600,00 (seiscentos cruzeiros).
 
 **Art. 5°** - O Corregedor Geral do Ministério Público terá direito à percepção de diárias, sempre que ausentar-se da se de da Corregedoria, no exercício de sua função de fiscalização e orientação. Parágrafo Unico - Essas diárias são fixadas nos mesmos valores, condições e limites das estabelecidas para os juí zes corregedores.
 
@@ -59,7 +59,7 @@ e) denúncias, contestação, defesa, razões e libe - los. Parágrafo Unico - A
 
 **Art. 9°** - As vantagens decorrentes da aplicação desta Lei, são devidas a partir de 1º de agosto de 1975.
 
-**Art. 10** - Para atender à despesa decorrente da a- plicação desta Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corrente exercício, crédito suplementar até a importân- cia de Cr$ 2.350.000,00 (dois milhões, trezentos e cinquenta mil cruzeiros).
+**Art. 10** - Para atender à despesa decorrente da aplicação desta Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corrente exercício, crédito suplementar até a importância de Cr$ 2.350.000,00 (dois milhões, trezentos e cinquenta mil cruzeiros).
 
 **Art. 11** - Revogadas as disposições em contrário, es ta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, de agosto de 1975; 87° da Proclamação da República.
 

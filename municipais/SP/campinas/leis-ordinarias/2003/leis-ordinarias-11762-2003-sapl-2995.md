@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2995"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/2995/2995_texto_integral.pdf"
 sha256_fonte: "a7524d0abf32894fa16a14582e6f73416be3ebec53faa897fd4980f3bcef0b4a"
-sha256_texto: "857069350446155752110d49c4e57edbe93e7d3f5032bbc72b9c22c5453b00f1"
+sha256_texto: "e8e503ab6259551a730e73a022912b43926b8095b2661b3e7d4b4b6aafc66482"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,10 +23,10 @@ LEI Nº. 11.762 DE 24 DE NOVEMBRO DE 2003 ALTERA DISPOSITIVO DA LEI Nº 11.321, 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** ­ O parágrafo único, do artigo 1º, da Lei 11.321/02, passa a vigorar com a seguinte redação: ‘‘Art. 1º ­....................................................................................................
+**Art.1º** - O parágrafo único, do artigo 1º, da Lei 11.321/02, passa a vigorar com a seguinte redação: ‘‘Art. 1º -....................................................................................................
 
-**Parágrafo único** ­ A parte ora desmembrada terá a área final de 1.257,94 m 2 (um mil duzentos e cinqüenta e sete metros e noventa e quatro centímetros quadrados), tendo frente para a Rua Kokira e laterais na Rua Clara Camarão e Rua Projetada’’.
+**Parágrafo único** - A parte ora desmembrada terá a área final de 1.257,94 m 2 (um mil duzentos e cinqüenta e sete metros e noventa e quatro centímetros quadrados), tendo frente para a Rua Kokira e laterais na Rua Clara Camarão e Rua Projetada’’.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
 Campinas, 24 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4732 Autoria: Vereador Carlos F. Signorelli

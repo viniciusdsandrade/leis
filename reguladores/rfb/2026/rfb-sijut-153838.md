@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153838
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153838/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153838"
-sha256_texto: "64ff6bf42b5218758220c6e05dd2bea0610c246a6a43927868ce864b9051776b"
+sha256_texto: "b32e266e255c33f627b6393a8c606648875a3ea746e0d04c0dd2e927dd97b4ea"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -122,7 +122,7 @@ FUNDAMENTOS
 
 12. Nesse sentido, não convalida nem invalida quaisquer informações, interpretações, ações ou situações jurídico-tributárias informadas pelo consulente e não gera qualquer efeito caso se constate, a qualquer tempo, que não foram descritos adequadamente os fatos aos quais, em tese, aplica-se a Solução de Consulta.
 
-13. Ademais, o instituto da consulta se situa no campo da interpretação do direito, o que implica dizer que compete ao consulente analisar os elementos fáticos e corretamente enquadrá- los à luz da legislação.
+13. Ademais, o instituto da consulta se situa no campo da interpretação do direito, o que implica dizer que compete ao consulente analisar os elementos fáticos e corretamente enquadrá-los à luz da legislação.
 
 14. Com relação aos questionamentos dirigidos a esta Secretaria Especial, é preciso destacar, preliminarmente, que a consulta formulada não cumpre integralmente os requisitos estipulados pela legislação tributária e, portanto, será considerada parcialmente eficaz.
 

@@ -17,7 +17,7 @@ Assembleia Legislativa do Estado de Rondônia
 
 LEI N° 3.856, DE 5 DE JULHO DE 2016.
 
-Declara de utilidade pública a Associação dos Produtores Rurais de Leite - ASPROL, com sede no Distrito de Tarilândia, Muni- cípio de Jaru.
+Declara de utilidade pública a Associação dos Produtores Rurais de Leite - ASPROL, com sede no Distrito de Tarilândia, Município de Jaru.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 

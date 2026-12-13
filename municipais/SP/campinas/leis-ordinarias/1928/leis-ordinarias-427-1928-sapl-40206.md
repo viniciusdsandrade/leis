@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ato recortado da págin
 fonte: "https://sapl.campinas.sp.leg.br/norma/40206"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1928/40206/40206_texto_integral.pdf"
 sha256_fonte: "0eead9fd2ba5156dab270decd4297be00dab1e2a9ed845ddc6df10231a1efb40"
-sha256_texto: "051f366509cd1f7495433852c63850b6c15bc8969fffc7beda488beca08ce098"
+sha256_texto: "a6af66c3abc049622d26614be4341f0d127c5ccf1d1163d37e1989904ac1bb02"
 baixado_em: "2026-11-01"
 ---
 
@@ -27,7 +27,7 @@ LEI N. 427 ( MANDANDO CONTAR JUROS AOS DEPOSITOS PARA GARANTIA DE EXCESSO DE CON
 
 **Art. 3.°** - Somente ficam obrigados ao deposito, para garantia de excesso de consumo de agua, os inquilinos.
 
-**Art. 4º** — No caso de execução do proprietario, para cobrança judicial de impostos e taxas em atrazo, serão incluidos os excessos de consumo de agua, de que o mesmo se achar em debito. § Unico — Não se tratando de cobrança judicial, os excessos de consumo em debito, dos proprietarios, serão cobrados no semes- tre vencido, conjuntamente com os conhecimentos das taxas, salvo se houver conveniencia na cobrança separada do excesso de consu- mo, amigavel ou judicialmente.
+**Art. 4º** — No caso de execução do proprietario, para cobrança judicial de impostos e taxas em atrazo, serão incluidos os excessos de consumo de agua, de que o mesmo se achar em debito. § Unico — Não se tratando de cobrança judicial, os excessos de consumo em debito, dos proprietarios, serão cobrados no semestre vencido, conjuntamente com os conhecimentos das taxas, salvo se houver conveniencia na cobrança separada do excesso de consumo, amigavel ou judicialmente.
 
-**Art. 5.°** — Ficam revogados o art. 31, da Lei 400, de 26 de Fe- vereiro de 1927, em parte, e mais disposições em contrario. Mando, portanto, a todas as autoridades, a quem o conhecimen- to e execução da presente lei competir, que a cumpram e façam cum- prir tão inteiramente como nella se contem. Campinas, 11 de Julho de 1928. Orosimbo Maia Publicada na Secretaria da Prefeitura em 11 de Julho de 1928. O Secretario, Amilar Alves
+**Art. 5.°** — Ficam revogados o art. 31, da Lei 400, de 26 de Fevereiro de 1927, em parte, e mais disposições em contrario. Mando, portanto, a todas as autoridades, a quem o conhecimento e execução da presente lei competir, que a cumpram e façam cumprir tão inteiramente como nella se contem. Campinas, 11 de Julho de 1928. Orosimbo Maia Publicada na Secretaria da Prefeitura em 11 de Julho de 1928. O Secretario, Amilar Alves
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7271"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7271/7271_texto_integral.pdf"
 sha256_fonte: "96f7120df6afe38ba154ce8d5cda5d647f21e36f17e196748c01f32a435157ca"
-sha256_texto: "0ce3eb6309f897f313cb6576480b9e7af8488b77319c33a1ecbe9671c33e7e64"
+sha256_texto: "be49ef4d3eb763454dbb936f97b8e3b245fab3e17bd6b0488791fd8cb230dbe4"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,14 +23,14 @@ LEI Nº. 12.129 DE 26 DE OUTUBRO DE 2004 DISPÕE SOBRE A DENOMINAÇÃO DE VIAS P
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Ficam denominadas no arruamento e loteamento nova Bandeirante Residencial, as seguintes vias públicas:
+**Art. 1º** - Ficam denominadas no arruamento e loteamento nova Bandeirante Residencial, as seguintes vias públicas:
 
 I – Rua SHOZIRO SUDO, a Rua 16;
 
-II – Rua JOANNA DOMINGAS DO NASCIMENTO OLIVEIRA, a Rua 19; III ­ Rua ALPHA DE OLIVEIRA, a Rua 20;
+II – Rua JOANNA DOMINGAS DO NASCIMENTO OLIVEIRA, a Rua 19; III - Rua ALPHA DE OLIVEIRA, a Rua 20;
 
-**Parágrafo único** – As vias descritas nos incisos I, II e III, iniciam­se na Rua 01 e terminam em parte da Rua 03.
+**Parágrafo único** – As vias descritas nos incisos I, II e III, iniciam-se na Rua 01 e terminam em parte da Rua 03.
 
-**Art. 2º** ­ Fica denominada Rua HORÁCIO PARREIRA, a Rua 21, com início na Rua 01 e término no futuro prolongamento da Rua Jair Ferreira, do arruamento e loteamento Nova Bandeirante Residencial.
+**Art. 2º** - Fica denominada Rua HORÁCIO PARREIRA, a Rua 21, com início na Rua 01 e término no futuro prolongamento da Rua Jair Ferreira, do arruamento e loteamento Nova Bandeirante Residencial.
 
-**Art. 3º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4012 Autoria: Vereador Campos Filho
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4012 Autoria: Vereador Campos Filho

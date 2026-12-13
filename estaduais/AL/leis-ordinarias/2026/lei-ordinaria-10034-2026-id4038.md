@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribui�
 
 I – utilizar os imóveis exclusivamente para as finalidades previstas nesta Lei e no respectivo Termo de Cessão;
 
-II – promover a conservação, manutenção e guarda dos imóveis, responsabilizando- se pelas despesas decorrentes de sua utilização;
+II – promover a conservação, manutenção e guarda dos imóveis, responsabilizando-se pelas despesas decorrentes de sua utilização;
 
 III –realizar, às suas expensas, as adaptações, reformas, ampliações e benfeitorias necessárias ao adequado financiamento das atividades desenvolvidas, observadas as normas legais e regulamentares aplicáveis;
 

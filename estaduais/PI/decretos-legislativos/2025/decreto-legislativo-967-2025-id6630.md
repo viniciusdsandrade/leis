@@ -45,7 +45,7 @@ Senhor José Néri de Sousa,
 
 Tenho a satisfação de comunicar que, acolhendo a proposição do Deputado Aldo Gil, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou, nos termos do art. 27, inciso V, alínea 'g', do Regimento Interno desta Casa, a concessão do Título de Cidadania Piauiense a Vossa Senhoria, em reconhecimento aos relevantes serviços prestados à comunidade piauiense, conforme materializado no Decreto Legislativo nº 967, de 14 de Maio de 2025, cuja via original segue anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa a data em que, a seu critério, poderá receber a referida homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa a data em que, a seu critério, poderá receber a referida homenagem.
 
 Atenciosamente,
 

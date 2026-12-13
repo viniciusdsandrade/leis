@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "758"
 data: 2017-10-25
-ementa: "ACRESCENTA O PARÁGRAFO ÚNICO AO ART. 4º, DO DECRETO LEGISLATIVO N° 591, DE 20 DE MAIO DE 2015, QUE &#8220;CRIA A MEDALHA DO MÉRITO LEGISLATIVO E DÁ OUTRAS PROVIDÊNCIAS&#8221;."
+ementa: "ACRESCENTA O PARÁGRAFO ÚNICO AO ART. 4º, DO DECRETO LEGISLATIVO N° 591, DE 20 DE MAIO DE 2015, QUE “CRIA A MEDALHA DO MÉRITO LEGISLATIVO E DÁ OUTRAS PROVIDÊNCIAS”."
 publicacao: "D.O.ALE Nº 178"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8122"

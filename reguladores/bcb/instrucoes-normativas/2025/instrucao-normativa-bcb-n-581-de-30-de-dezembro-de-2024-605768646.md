@@ -104,9 +104,9 @@ V - de alteração na oferta de produtos e de serviços facultativos.
 
 "Anexo I-B
 
-Formulário de intenção de oferta de produtos e de serviços a serem ofertados por instituições, autorizadas a funcionar pelo Banco Central do Brasil, que pretendem participar do Pix na modalidade provedor de conta transacional; e
+•Formulário de intenção de oferta de produtos e de serviços a serem ofertados por instituições, autorizadas a funcionar pelo Banco Central do Brasil, que pretendem participar do Pix na modalidade provedor de conta transacional; e
 
-Formulário de atualização de intenção de oferta de produtos e de serviços por instituições, autorizadas a funcionar pelo Banco Central do Brasil, já participantes do Pix na modalidade provedor de conta transacional.
+•Formulário de atualização de intenção de oferta de produtos e de serviços por instituições, autorizadas a funcionar pelo Banco Central do Brasil, já participantes do Pix na modalidade provedor de conta transacional.
 
 I
 
@@ -682,9 +682,9 @@ Jornada 4 - QR Dinâmico (Artigo 11-Q, § 1º, d)
 
 "Anexo III-B
 
-Formulário de intenção de oferta de produtos e de serviços a serem ofertados por instituições, autorizadas a funcionar pelo Banco Central do Brasil, que pretendem participar do Pix exclusivamente na modalidade iniciador; e
+•Formulário de intenção de oferta de produtos e de serviços a serem ofertados por instituições, autorizadas a funcionar pelo Banco Central do Brasil, que pretendem participar do Pix exclusivamente na modalidade iniciador; e
 
-Formulário de atualização de intenção de oferta de produtos e de serviços por instituições, autorizadas a funcionar pelo Banco Central do Brasil, já participantes do Pix na modalidade iniciador.
+•Formulário de atualização de intenção de oferta de produtos e de serviços por instituições, autorizadas a funcionar pelo Banco Central do Brasil, já participantes do Pix na modalidade iniciador.
 
 I
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18861"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1982/18861/18861_texto_integral.pdf"
 sha256_fonte: "fcac1070057342d86a0cc76a525917dd7d53b34be888f74f9a98ea974485a977"
-sha256_texto: "050d97af3d3e93648cc67adcbe4be7b46cf1733bfe5615b0676f4b030735b73f"
+sha256_texto: "a98a06d18fae1de59f367859815613429161c0c4ae0105200e5e7ece0ff5df51"
 baixado_em: "2026-10-30"
 ---
 
@@ -73,7 +73,7 @@ VII – de hansenianos, reconhecidamente pobres, internados em leprosários, med
 
 ITENS ESPECIFICAÇÃO E ALÍQUOTAS
 
-DISCRIMINAÇÃO Valor de Referência Sobre a Receita por Exercício Bruta Mensal I Itens corresponden- tes aos serviços pre- vistos no parágrafo único do artigo 43
+DISCRIMINAÇÃO Valor de Referência Sobre a Receita por Exercício Bruta Mensal I Itens correspondentes aos serviços previstos no parágrafo único do artigo 43
 
 a) itens 19 e 20 2%
 
@@ -81,9 +81,9 @@ b) itens 28: "a", "b", "c", "d", "e", "f" e "g" 10%
 
 c) demais serviços 5%
 
-II Serviços previstos no inciso I do arti- go 57 desta Lei:
+II Serviços previstos no inciso I do artigo 57 desta Lei:
 
-ITENS ESPECIFICAÇÃO E ALÍQUOTAS DISCRIMINAÇÃO Valor de Referência Sobre a Receita por Exercício Bruta Mensal II a) atividades para as quais se exige for- mação de nível supe- rior. 4
+ITENS ESPECIFICAÇÃO E ALÍQUOTAS DISCRIMINAÇÃO Valor de Referência Sobre a Receita por Exercício Bruta Mensal II a) atividades para as quais se exige formação de nível superior. 4
 
 b) demais atividades ............................. 2
 
@@ -93,7 +93,7 @@ a) profissionais de nível superior 5
 
 b) profissionais de nível médio 3
 
-IV Laboratório de aná- lises clínicas e eletri- cidade médica:
+IV Laboratório de análises clínicas e eletricidade médica:
 
 a) profissionais de nível superior 6
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR N. 003201
 
-Esclarece procedimentos para operação de participante em regime de contin- gência no Sistema de Transferência de Reservas.
+Esclarece procedimentos para operação de participante em regime de contingência no Sistema de Transferência de Reservas.
 
 Com base no disposto no art. 4º da Circular 3.100, de 28 de março de 2002, informamos os procedimentos a serem adotados por instituição financeira titular de conta Reservas Bancárias e por câmara ou por prestador de serviço de compensação e de liquidação titular de Conta de Liquidação no Banco Central do Brasil, doravante denominada câmara, para operação no regime de contingência de que trata o art. 44 do regulamento anexo à mencionada circular.
 
@@ -32,7 +32,7 @@ I - integral, hipótese em que toda e qualquer mensagem de transferência de fun
 
 II - parcial, hipótese em que o participante poderá solicitar a inserção, pelo Banco Central do Brasil, de ordem de transferência de fundos relativa às seguintes mensagens do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro:
 
-a) LDL0004 - IF requisita Transferência do resultado líqui- do de negociação;
+a) LDL0004 - IF requisita Transferência do resultado líquido de negociação;
 
 b) LDL0005 - Câmara requisita Transferência do resultado líquido de negociação LDL;
 
@@ -42,7 +42,7 @@ d) LDL0011 - IF requisita Transferência da conta corrente câmara para conta li
 
 e) LDL0020 - Câmara requisita Transferência do resultado líquido;
 
-f) LDL0022 - IF requisita Transferência para depósito ope- racional;
+f) LDL0022 - IF requisita Transferência para depósito operacional;
 
 g) LDL0025 - IF requisita Transferência por devolução de crédito;
 
@@ -72,7 +72,7 @@ o) RDC0007 - IF requisita Pagamento de redesconto.
 
 10. As tabelas RDLIST e VLOPER poderão ser substituídas, a qualquer momento, por iniciativa do Banco Central do Brasil ou a pedido da instituição ou da câmara. O participante deverá solicitar a substituição das tabelas por meio da mensagem "GEN0014 - Participante requisita Arquivo", especificando o tipo de transmissão do arquivo.
 
-11. Sempre que houver geração de novas tabelas, o Banco Central enviará a mensagem "GEN0015 - GEN avisa Arquivo disponível" e o ar- quivo será encaminhado conforme o tipo de transmissão solicitado. A partir desse momento, perdem a validade as tabelas antigas para efei- to de cálculo da chave de segurança. As instituições financeiras e as câmaras deverão, obrigatoriamente, após o recebimento dessa mensagem, obter as novas tabelas e validá-las por meio do envio da mensagem "STR0036 - IF requisita Validação das tabelas de contingência".
+11. Sempre que houver geração de novas tabelas, o Banco Central enviará a mensagem "GEN0015 - GEN avisa Arquivo disponível" e o arquivo será encaminhado conforme o tipo de transmissão solicitado. A partir desse momento, perdem a validade as tabelas antigas para efeito de cálculo da chave de segurança. As instituições financeiras e as câmaras deverão, obrigatoriamente, após o recebimento dessa mensagem, obter as novas tabelas e validá-las por meio do envio da mensagem "STR0036 - IF requisita Validação das tabelas de contingência".
 
 12. Durante o período de operação em regime de contingência:
 

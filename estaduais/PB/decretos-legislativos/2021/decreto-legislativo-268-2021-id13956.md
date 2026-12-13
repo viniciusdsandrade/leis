@@ -25,7 +25,7 @@ DECRETO LEGISLATIVO
 
 **Art. 1º** Ficam reconhecidas, exclusivamente, para os fins do art. 65 da Lei Complementar nº 101, de 4 de maio de 2000, e nos termos das decisões proferidas pelo Supremo Tribunal Federal, em sede de Medida Cautelar, nos autos da ADI 6357 e da ADI 6625, a ocorrência do estado de calamidade pública dos municípios de Areial/PB, Pedras de Fogo/PB, Tacima/PB, Santa Inês/PB e Santa Terezinha/PB.
 
-**Art. 2º** Os efeitos do reconhecimento da ocorrência do estado de calamidade pública de que trata este Decreto Legislativo perdurarão durante o período de tempo estabelecido no decreto municipal encaminhado à Assembleia Legislativa, ou até o dia 31 de dezembro de 2021 ou quando ocorrer o término do período de emergência internacional de saúde, reconhecido pela Organização Mundial de Saúde, convalidando- se os efeitos de todos os atos relacionados ao objeto dos Decretos praticados desde 01 de janeiro de 2021.
+**Art. 2º** Os efeitos do reconhecimento da ocorrência do estado de calamidade pública de que trata este Decreto Legislativo perdurarão durante o período de tempo estabelecido no decreto municipal encaminhado à Assembleia Legislativa, ou até o dia 31 de dezembro de 2021 ou quando ocorrer o término do período de emergência internacional de saúde, reconhecido pela Organização Mundial de Saúde, convalidando-se os efeitos de todos os atos relacionados ao objeto dos Decretos praticados desde 01 de janeiro de 2021.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

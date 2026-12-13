@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 LEI N° 753 de 4 de agônto de 1952 Considera de utilidade pública a Sociedade "'Uniso dos Rarbeiros da Paraí ba", de Joño Pessoa. O JOVERNADOR DO ESTADO DA PARAIBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Pica considerada de utilidade pública a Sociedade "Uniao dos Barbeirco de Poraíba", de caráter beneficien- te, reliada nesto Capital.
+**Art. 19** - Pica considerada de utilidade pública a Sociedade "Uniao dos Barbeirco de Poraíba", de caráter beneficiente, reliada nesto Capital.
 
 **Art. 2°** - Revogam-se as disposições em contrá - rio. Palácio do Govêrro do Estado da Paraíba, em Jo- Ão Pessoa, 4 de agônto de 1052; 649 da Proclamação de Repúblico. JOSE AMÉRICO Caín: Nacre Gomes (Publicado no "Diário Oficial" de 7.º.22). TEI Nº 754 de 4 de agônto de 1052 do credi. - Autoriza a abertura to expecial de C$ 1.660.000,00 (um

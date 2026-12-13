@@ -21,7 +21,7 @@ LEI N.° 2.958 , de 13 de dezembro subvenção da Autoria alerta a de Letras.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Chefe do Executivo autorizado a e- levar para U$ 250.000,00 (duzentos e cinquenta mil cruzeiros) subvenção anual da ACADEMIA PARAIBANA DE LETRAS.
+**Art. 12** - Fica o Chefe do Executivo autorizado a elevar para U$ 250.000,00 (duzentos e cinquenta mil cruzeiros) subvenção anual da ACADEMIA PARAIBANA DE LETRAS.
 
 **Art. 22** - I o Chefe do Executivo autorizado a abrir no presente exercício, o crédito especial necessário à ocorrer as despesas decorrentes da presente Lei.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3782 - PLO 76/
 fonte: "https://sapl.campinas.sp.leg.br/norma/14947"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1969/14947/14947_texto_integral.pdf"
 sha256_fonte: "82b65ea4820140605c00d527a2851e2f5fc904f40fc49b22bb06674ee5d97bc4"
-sha256_texto: "271a5e8486db96f057ba40c5882104027e1510abac8feb7c93ea6cdb5cdfc345"
+sha256_texto: "35f416907115919b1c171d158680c5dee5358772566f0447c74f02c6bd0f09dd"
 baixado_em: "2026-10-30"
 ---
 
@@ -49,7 +49,7 @@ f) Pelos exames de colsposcopia, colpomicroscopia e outros necessários, com exc
 
 **Artigo 6º** - a Maternidade de Campinas, aprticipara do convenio responsabilizando-se:
 
-a) pela cessão de área própria para a instalação do laboratório de cito- patologia, ate o final de 200 metros quadrados;
+a) pela cessão de área própria para a instalação do laboratório de citopatologia, ate o final de 200 metros quadrados;
 
 b) pela cessão de seu serviço de recepção, telefones e outras dependências ao pessoal do laboratório de citopatologia.
 

@@ -443,7 +443,7 @@ Tricoscópio Digital Firefly
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 protect beauty membrana anticongelante
 
@@ -895,7 +895,7 @@ Sistema Pediátrico de Placa Articulada
 
 80261 - MATERIAL ORTOPEDIA - Alteração de registro - Implementação imediata - Razão social de empresa estrangeira fabricante legal ou unidade fabril / 1121588255
 
-Sistema Pediátrico de Placa de Osteotomia com Bloqueio (LolliPOP)
+Sistema Pediátrico de Placa de Osteotomia com Bloqueio (LolliPOP™)
 
 25351.160945/2024-14 / 80047300880
 

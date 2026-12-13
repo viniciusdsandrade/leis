@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12704"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12704/12704_texto_integral.pdf"
 sha256_fonte: "7caaa77646d9311c1503a3312053972e3fbb8494b548bd86b87e1a97ffbded08"
-sha256_texto: "eda1f6c70aa85c0db22150db7c4b88c32c076b079df901f02b0c66c8167b2331"
+sha256_texto: "c03744ed7854f393cf3f6f81a5cf052425cfe873b63a3abbe4ca586dd4246c26"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA ALTINO SALUSTIANO PASCOAL, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Altino Salustiano Pascoal, a Rua 27, do DIC VI, com início na Rua 21 e término na Rua 35 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Altino Salustiano Pascoal, a Rua 27, do DIC VI, com início na Rua 21 e término na Rua 35 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua promulgação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua promulgação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 DE JULHO DE 1992.
 

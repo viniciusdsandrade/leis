@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º 6. 016 , de 29 de dezembro de 19 94
 
-Reconhece de Utilidade Pública a Asso- ciação dos Moradores e Produtores Ru- rais de Assunção-PS, e dá outras prov\_! dências.
+Reconhece de Utilidade Pública a Associação dos Moradores e Produtores Rurais de Assunção-PS, e dá outras prov\_! dências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

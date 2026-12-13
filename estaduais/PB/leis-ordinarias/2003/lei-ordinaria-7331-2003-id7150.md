@@ -93,7 +93,7 @@ X - deixar de observar as disposições contidas nesta Lei e no respectivo regul
 
 **§ 2º** - Na hipótese prevista no inciso li do caput deste artigo à empresa fará a protocolização do pedido de desenquadramento no prazo de 30 (trinta) dias contados da ocorrência.
 
-**§ 3º** - O desenquadramento será promovido de ofício, pelo Fisco, sem prejuízo das cominações legais cabíveis, mediante notificação ao contribuinte, dando- lhe ciência do fato e dos fundamentos do procedimento, observado o seguinte:
+**§ 3º** - O desenquadramento será promovido de ofício, pelo Fisco, sem prejuízo das cominações legais cabíveis, mediante notificação ao contribuinte, dando-lhe ciência do fato e dos fundamentos do procedimento, observado o seguinte:
 
 1 - no caso do inciso li do caput deste artigo, quando esgotado o prazo referido no parágrafo anterior, não se verificar a protocolização do pedido de desenq uad ramento.
 

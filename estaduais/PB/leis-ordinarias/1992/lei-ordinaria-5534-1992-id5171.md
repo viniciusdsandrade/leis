@@ -17,7 +17,7 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.534 , de 07 de janeiro de 19 92
 
-Vincula a companh ia de processa mento de dados da Paraíba à Secreta ria do Plane- jamento , e dá outras providê ncias.
+Vincula a companh ia de processa mento de dados da Paraíba à Secreta ria do Planejamento , e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ Art. lo - A Companh ia de Processa mento de Dados da Pa raíba - CODATA, órgão
 
 **Art. 20** - Ficam transfer idos para Supervis ão da Secre taria do Planejam ento o pessoal , patrimô nio e dotacôes orcamen tárias do órgão de que trata o artigo precede nte.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicacão .
+**Art. 30** - Esta Lei entra em vigor na data de sua publicacão .
 
 **Art. 40** - Revogam -se as disposic ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 07 de janeiro de 1992;104 0 da Proclam acão da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1992;104 0 da Proclam acão da Repúbli ca.
 
 CAE/nvs
 

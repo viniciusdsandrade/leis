@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA de 19 61 Lt.l N.2.323 da 15 de JULHO Autoriza o Govêrno do Estado a abrir um credito es pecial de R$ 500.000,00 desti - nado a construçao de prédio pa ra a Coletoria Estadual de Umbuzeiro. • Governador do Estadas ta Paraba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+GOVERNO DA PARAIBA de 19 61 Lt.l N.2.323 da 15 de JULHO Autoriza o Govêrno do Estado a abrir um credito es pecial de R$ 500.000,00 desti - nado a construçao de prédio pa ra a Coletoria Estadual de Umbuzeiro. • Governador do Estadas ta Paraba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrirun crédito especial de ($ 500.000,00 (quinhentos mil cruzeiros), des- tinado à construção de um prédio para a Coletoria Estadual de S. Sebastião do Umbuzeiro.
+**Art. 19** - Fica o Govêrno do Estado autorizado a abrirun crédito especial de ($ 500.000,00 (quinhentos mil cruzeiros), destinado à construção de um prédio para a Coletoria Estadual de S. Sebastião do Umbuzeiro.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 15 de Julho de 1961; 72º da Proclamação da República.
 

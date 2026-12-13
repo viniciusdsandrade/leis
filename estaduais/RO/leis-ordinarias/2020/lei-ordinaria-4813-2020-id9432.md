@@ -53,9 +53,9 @@ Cria Programa na Lei Orçamentária Anual - Lei n° 4.709, de 30 de dezembro de 
 
 Cria Ação na Lei Orçamentária Anual - Lei n° 4.709, de 30 de dezembro de 2019 e no Plano Plurianual do Estado de Rondônia, para o período de 2020-2023 - Lei n° 4.647, de 18 de novembro de 2019. 1 - AÇÃO 1453 - OBRAS E REFORMAS NAS INSTALAÇÕES DA JUCER Finalidade: Atender a atualização e/ou adequação do projeto arquitetônico, estrutural, projeto e prevenção de incêndio e demais ajustes presentes no Processo Administrativo n° 0018.475272/2019-99, que já se encontra em andamento. Modo de Execução: Efetuar o pagamento de Termo Aditivo referente à Reforma da Sede da JUCER. Função: 23 - Comércio e Serviços. Sub-Função: 122 - Administração Geral. Forma de implementação: Transferência Obrigatória. Esfera: Fiscal. Descrição do Produto: Conclusão da Obra. Unidade de Medida: Real. Meta Física: Não acumulativo.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/07/2020, às 17:48, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012615461 e o código CRC 3BCC484C.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012615461 e o código CRC 3BCC484C.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.225752/2020-36 SEI nº 0012615461 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14149886&in… 2/3
 

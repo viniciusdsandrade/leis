@@ -29,4 +29,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 - reger-se-á rela Lei de Crconização Judiciária en vigor•
 
-**Art. 4º** - A presente Lei entrará en vigor na da- ta de sua publicação, revogadas os disposições em contrário. Palácio do Govêrno do Lotado da Paraíba, em - de 1962; 73º da Proclamação da Jono Pearoa, 18 de Janeiro publica.
+**Art. 4º** - A presente Lei entrará en vigor na data de sua publicação, revogadas os disposições em contrário. Palácio do Govêrno do Lotado da Paraíba, em - de 1962; 73º da Proclamação da Jono Pearoa, 18 de Janeiro publica.

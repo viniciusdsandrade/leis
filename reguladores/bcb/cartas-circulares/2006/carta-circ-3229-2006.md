@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003229
 
-Esclarece procedimentos relativos à substituição de títulos públicos federais que constituam patrimônio especial das câmaras e dos presta- dores de serviços de compensação e de liquidação.
+Esclarece procedimentos relativos à substituição de títulos públicos federais que constituam patrimônio especial das câmaras e dos prestadores de serviços de compensação e de liquidação.
 
 Tendo em conta o disposto nos arts. 5º da Lei 10.214, de 27 de março de 2001, e 19 do Regulamento anexo à Circular 3.057, de 31 de agosto de 2001, esclarecemos que as câmaras e os prestadores de serviços de compensação e de liquidação devem observar os seguintes critérios e procedimentos com relação ao patrimônio especial constituído para cada um dos sistemas considerados sistemicamente importantes:
 

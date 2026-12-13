@@ -72,7 +72,7 @@ III - na hipótese de a receita bruta acumulada do ano-calendário ser superior 
 
 **§ 7º** Caso o IRPJ e a CSLL devidos, recalculados nos termos dos incisos I e II do § 5º, seja superior, respectivamente, ao IRPJ e à CSLL devidos apurados no último trimestre do ano-calendário, a parcela excedente poderá ser objeto de pedido de restituição ou de compensação, mediante solicitação do contribuinte, na forma da legislação aplicável.
 
-**§ 8º** O crédito de que trata o § 7º será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulados mensalmente, e de juros de 1% (um por cento) no mês em que a quantia for disponibilizada ao sujeito passivo ou for entregue a declaração de compensação, sendo considerado como termo inicial, para fins do cálculo de incidência dos juros, o mês subsequente ao do último trimestre do ano- calendário.
+**§ 8º** O crédito de que trata o § 7º será acrescido de juros equivalentes à taxa referencial do Sistema Especial de Liquidação e de Custódia (Selic) para títulos federais, acumulados mensalmente, e de juros de 1% (um por cento) no mês em que a quantia for disponibilizada ao sujeito passivo ou for entregue a declaração de compensação, sendo considerado como termo inicial, para fins do cálculo de incidência dos juros, o mês subsequente ao do último trimestre do ano-calendário.
 
 **§ 9º** No caso de início ou encerramento de atividades no curso do ano-calendário, o limite anual previsto no caput deverá ser calculado proporcionalmente, considerando o número de trimestres efetivamente em atividade, multiplicado pelo limite estabelecido no § 2º." (NR)
 

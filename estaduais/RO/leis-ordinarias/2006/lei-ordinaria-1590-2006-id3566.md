@@ -991,7 +991,7 @@ Com a elevação do Estado à condição de Gestão Plena na área de saúde, os
 
 Secretaria de Estado da Saúde
 
-Porto Velho, Buritis, Extrema, Ariquemes, Jarú, Ji- paraná, Cacoal, Ouro Preto d'Oeste, Rolim de Moura, Guajará-Mirim, Pimenta Bueno e Vilhena Percentual da área construida. 30%
+Porto Velho, Buritis, Extrema, Ariquemes, Jarú, Ji-paraná, Cacoal, Ouro Preto d'Oeste, Rolim de Moura, Guajará-Mirim, Pimenta Bueno e Vilhena Percentual da área construida. 30%
 
 Usuários do Sistema Único de Saúde
 

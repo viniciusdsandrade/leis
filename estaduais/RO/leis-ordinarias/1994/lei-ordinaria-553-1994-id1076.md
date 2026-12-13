@@ -19,7 +19,7 @@ Cria o^ Instituto Estadual de Previdência Social do Produtor Rural de Rondônia
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
 
-Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Ron- donia^sancionou, e eu, Silvernani Santos, Presidente da As sembléia, nos termos do § 1Q do Art. 42 da Constituição Es tadual, promulgo a seguinte Lei:
+Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondonia^sancionou, e eu, Silvernani Santos, Presidente da As sembléia, nos termos do § 1Q do Art. 42 da Constituição Es tadual, promulgo a seguinte Lei:
 
 Art. 1Q - Fica criado o Instituto de Previdên cia Social do Produtor Rural de Rondônia - PREV-RURAL, como uma autarquia estadual de previdência e assistência, com personalidade jurídica de direito público, dotada de autono mia administrativa e financeira, com sede o foro na cidade de Porto Velho.
 
@@ -67,9 +67,9 @@ Art. 7Q - Deixando o associado de exercer ati vidades sujeitas à inscrição no
 
 Art. 8Q - Para os efeitos desta Lei, são con siderados dependentes do associado:
 
-I - a esposa, o marido inválido, os filhos de qualquer condição, menores de 18 anos ou inválidos e as fi lhas solteiras, de qualquer condição, menores de 21 anos ou inválidas;
+I - a esposa, o marido inválido, os filhos de qualquer condição, menores de 18 anos ou inválidos e as filhas solteiras, de qualquer condição, menores de 21 anos ou inválidas;
 
-II - a companheira solteira, viúva ou desqui- tada, mantida maritalmente por tempo não inferior a cinco anos e ininterruptamente, até a data do falecimento do asso ciado solteiro, viúvo ou desquitado, desde que inscrita na declaração de beneficiários;
+II - a companheira solteira, viúva ou desquitada, mantida maritalmente por tempo não inferior a cinco anos e ininterruptamente, até a data do falecimento do asso ciado solteiro, viúvo ou desquitado, desde que inscrita na declaração de beneficiários;
 
 III - o menor que mediante autorização ciai viver sob a guarda e sustento do associado e dé mente inscrito como dependente;
 
@@ -77,7 +77,7 @@ IV - os declarados definitivamente incapazes cuja guarda estiverem confiados, po
 
 V - os filhos quando estudantes de curso supe rior, até a idade de 24 anos (vinte e quatro) anos;
 
-VI - pais ou avós, que não tenham rendas supe- rior^a dois salários mínimos, e que vivam sob a dependência econômica do segurado.
+VI - pais ou avós, que não tenham rendas superior^a dois salários mínimos, e que vivam sob a dependência econômica do segurado.
 
 **Parágrafo único** - Para os efeitos de dependên cia, a invalidez só ' será considerada quanto total, defini tiva e permanente, comprovada mediante laudo médico.
 
@@ -99,7 +99,7 @@ VI - para a companheira, pela comprovação de posterior casamento ou novo concu
 
 I - benefícios, representado pela prestação pecuniária exigível pelos associados e seus dependentes, conforme o estatuído no regulamento;
 
-II - serviço, consistente na prestação assis- tencial a ser proporcionada aos associados e seus ^penden tes.
+II - serviço, consistente na prestação assistencial a ser proporcionada aos associados e seus ^penden tes.
 
 **Art. 12** - São benefícios:
 
@@ -139,7 +139,7 @@ c - o terceiro, aos dependentes do associado ou a quem provar ter suportado as d
 
 §25-0 auxílio-doença será devido apôs o dé cimo sexto dia em que o trabalhador deixar de trabalhar por motivos de acidente ou doença, enquanto durar o seu impedi mento, conforme estabelecer o regulamento.
 
-§ 3Q - A aposentadoria será concedida por in- validez definitiva ou por tempo de contribuição,segundo es tabelecerá o regulamento.
+§ 3Q - A aposentadoria será concedida por invalidez definitiva ou por tempo de contribuição,segundo es tabelecerá o regulamento.
 
 **Art. 15** - A concessão de benefícios e serviços serão disciplinados no regulamento, obedecidos os princípios estabelecidos nesta Lei.
 
@@ -149,7 +149,7 @@ I - 2% (dois por cento) sobre a venda dcvAdro- dução rural recolhidos pelo pro
 
 II - 8% (oito por cento) sobre os salários de cada trabalhador rural, tanto empregados, como temporários ou tarefeiros, diaristas, e outros que trabalhem mediante remuneração em espécie ou "in natura".
 
-III - 8% (oito por cento) da remuneração rece bida pelo trabalhador rural, sob qualquer forma, e do pro- labore dos empresários rurais; \_IV - 50% (cinqüenta por cento) do imposto so bre transmissão "causa mortis" e doação, de quaisquer bens ou direitos, que trata o art. 155, I, a, da Constituição Fe deral;
+III - 8% (oito por cento) da remuneração rece bida pelo trabalhador rural, sob qualquer forma, e do pro-labore dos empresários rurais; \_IV - 50% (cinqüenta por cento) do imposto so bre transmissão "causa mortis" e doação, de quaisquer bens ou direitos, que trata o art. 155, I, a, da Constituição Fe deral;
 
 V - 10% (dez por cento) da receita dos concur sos de prognósticos realizados pela Loteria Estadual de Ron dônia - LOTORO;
 
@@ -163,7 +163,7 @@ VII - dotações orçamentárias legalmente con signadas no orçamento do Estado
 
 **Art. 19** - Dentro de 90 (noventa) dias o Poder Executivo enviará mensagem ao Poder Legislativo criando a estrutura administrativa e os cargos do Instituto Estadual de Previdência Social do Produtor Rural de Rondônia-PREV-RU- RAL.
 
-**Art. 20** - Compete ao Poder Executivo aprovar o Regimento Interno da Entidade, assegurando a participação partidária de segurados indicados por suas associações de classe, nos Conselhos e nos Órgãos Consultivos do Instituto Estadual de Previdência Social do Produtor Rural de Rondô- nia-PREV-RURAL.
+**Art. 20** - Compete ao Poder Executivo aprovar o Regimento Interno da Entidade, assegurando a participação partidária de segurados indicados por suas associações de classe, nos Conselhos e nos Órgãos Consultivos do Instituto Estadual de Previdência Social do Produtor Rural de Rondônia-PREV-RURAL.
 
 **Art. 21** - Esta Lei entrará em vigor no dia IQ de janeiro de 1994.
 

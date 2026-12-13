@@ -20,7 +20,7 @@ CARTA-CIRCULAR N° 528
 
 Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 
-PLANO DE REVIGORAMENTO DE CAFEZAIS — 1980/81 — Em aditamento à Carta-Circular n° 468, de 23.07.80, comunicamos a inclusão do “Aplicador de Inseticida Gra- nulado no Solo” entre os equipamentos de defesa fitossanitária financiáveis ao amparo do pro- grama em epígrafe.
+PLANO DE REVIGORAMENTO DE CAFEZAIS — 1980/81 — Em aditamento à Carta-Circular n° 468, de 23.07.80, comunicamos a inclusão do “Aplicador de Inseticida Granulado no Solo” entre os equipamentos de defesa fitossanitária financiáveis ao amparo do programa em epígrafe.
 
 D.O.U. 11.12.80
 

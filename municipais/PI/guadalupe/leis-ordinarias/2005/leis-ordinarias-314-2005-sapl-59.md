@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/59"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/323/text"
 sha256_fonte: "444728008e80363453fa67bb83ddf52f33d0945855829c5a586d16b3e23b6584"
-sha256_texto: "ba55023438970441d3af5a512fae776b41c93b494982857c6d9bb3b81f5ac83b"
+sha256_texto: "ecea8137881f116f2e95a00e637fd63e6585563f12690409c7514f8c08934933"
 capturado_em_fonte: "2026-10-28T12:53:57.794018-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -39,7 +39,7 @@ A Guarda Municipal atuará no perímetro urbano e rural do município de Guadalu
 
 Art. 3º.
 
-O ingresso de guardas se dará mediante concurso público, obedecendo- se as seguintes condições:
+O ingresso de guardas se dará mediante concurso público, obedecendo-se as seguintes condições:
 
 
 Parágrafo único

@@ -21,7 +21,7 @@ LEI N. 2.543 de 8 de Novembro de 19 61 Reconhece de utilidade pú olica o Jatob�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de utilidade pública o Jato- bá Clube, da cidade de são José de Piranhas.
+**Art. 12** - Fica reconhecido de utilidade pública o Jatobá Clube, da cidade de são José de Piranhas.
 
 **Art. 22** - Fica autorizado o Govêrno do Estado a conce - der ao Jatobá Clube uma subvenção anual de C$ 100.000,00 (cem m1] cruzeiros), pagáveis em prestações mensais.
 

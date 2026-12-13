@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Decreto n° 313, de ? de agosto de 1932, a subvenção anual de vin te e quatro mil cruzeiros (€ 2l.000,00).
 
-**Art. 22** - Para ocorrer às despesas decorren - tes da execução da presente Lei, fica o Poder Executivo autoriza- do a abrir no corrente exercício, um crédito especial até a impor tância de dez mil cruzeiros (> 10.000,00).
+**Art. 22** - Para ocorrer às despesas decorren - tes da execução da presente Lei, fica o Poder Executivo autorizado a abrir no corrente exercício, um crédito especial até a impor tância de dez mil cruzeiros (> 10.000,00).
 
-**Art. 3º** - Revogadas as disposições em contrá- rio, esta Lei entrara em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1954, 660 da Proclamação da Repúb11 ca• Interesta Rze
+**Art. 3º** - Revogadas as disposições em contrário, esta Lei entrara em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1954, 660 da Proclamação da Repúb11 ca• Interesta Rze
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 3.12.1954 SECRETARIO DO GOVÊRNO

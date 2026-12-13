@@ -21,7 +21,7 @@ DE 1995. DE SETEMBRO Dispõe sobre a abertura de crédito especial, cria Unidade
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa decreta e eu sanciono a guinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autori zado a abrir crédito adicional especial, no corrente exercício fi nanceiro, até a importância de R$ 6.761.625,64 (seis milhões, se tecentos e sessenta e um mil, seiscentos e vinte e cinco reais e sessenta e quatro centavos), destinado a cobertura de despesas com a criação de Unidades Orçamentárias, Projetos, Atividades e Ele mentos de Despesas, conforme anexo I desta Lei.
+**Art. 1º** - Fica o Poder Executivo autori zado a abrir crédito adicional especial, no corrente exercício financeiro, até a importância de R$ 6.761.625,64 (seis milhões, se tecentos e sessenta e um mil, seiscentos e vinte e cinco reais e sessenta e quatro centavos), destinado a cobertura de despesas com a criação de Unidades Orçamentárias, Projetos, Atividades e Ele mentos de Despesas, conforme anexo I desta Lei.
 
 **Art. 2º** - Para dar cobertura ao crédito autorizado no artigo anterior, será utilizado o excesso de arreca dação no montante de R$ 1.882.944,00 (um milhão, oitocentos e oi tenta e dois mil, novecentos e quarenta e quatro reais), e anula ção parcial de dotações orçamentárias, de conformidade com o pará grafo 19, incisos II e III, do artigo 43, da lei Federal nº 4.320/64, nos montantes especificados no anexo II desta Lei.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.908, de 17 de Dezembro de 19 58 Cria o Cyrso de Engenharia de Mi- nas na Escola Politecnica da Univérsidade da Paraiba, • da outras providencias.
+LEI N. 1.908, de 17 de Dezembro de 19 58 Cria o Cyrso de Engenharia de Minas na Escola Politecnica da Univérsidade da Paraiba, • da outras providencias.
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Logielativo decreta e ou sanciono a seguinte Lei:
 

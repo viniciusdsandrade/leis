@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Parágrafo único.** O recurso necessário à execução do disposto no caput decorrerá de anulação parcial de dotação orçamentária, indicada no Anexo I e conforme valor especificado.
 
-**Art. 2°** Fica criada, no orçamento anual do exercício de 2022, Lei n° 5.246, de 10 de janeiro de 2022, bem como Plano Plurianual do estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019, a Ação 2496 - VIGILÂNCIA E PREVENÇÃO E CONTROLE DAS IST/AIDS, HEPATITES VIRAIS E SÍFILIS​, sendo esta inserida no Programa 2023 - VIGILÂNCIA EM SAÚDE, na unidade orçamentária Agência Estadual de Vigilância em Saúde de Rondônia - AGEVISA, com detalhamento indicado no Anexo III.
+**Art. 2°** Fica criada, no orçamento anual do exercício de 2022, Lei n° 5.246, de 10 de janeiro de 2022, bem como Plano Plurianual do estado de Rondônia, para o período de 2020-2023, Lei n° 4.647, de 18 de novembro de 2019, a Ação 2496 - VIGILÂNCIA E PREVENÇÃO E CONTROLE DAS IST/AIDS, HEPATITES VIRAIS E SÍFILIS, sendo esta inserida no Programa 2023 - VIGILÂNCIA EM SAÚDE, na unidade orçamentária Agência Estadual de Vigilância em Saúde de Rondônia - AGEVISA, com detalhamento indicado no Anexo III.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

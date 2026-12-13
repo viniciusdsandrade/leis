@@ -81,7 +81,7 @@ Valor total atual: R$ 504.707,06
 
 237990 - Aquisição de Instrumentos para a Banda Souza Doca
 
-Antares promoÃ§Ãμes
+Antares promoções
 
 CNPJ/CPF: 41.760.827/0001-80
 

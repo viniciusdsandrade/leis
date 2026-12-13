@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Ficam isentos do pagamento de taxa judiciaria e do sêlo estadual os processos de ajuste, regu Lados na Lei Federal n° 209, de 2 de Janeiro de 1948.
 
-**Art. 2°** - São igualmente, isentos de sêlos to dos os demais atos processuais, certidões, traslados e ou- tras peças necessárias à instrução do processo, ou dêles extraidos para observância da referida Lei Federal.
+**Art. 2°** - São igualmente, isentos de sêlos to dos os demais atos processuais, certidões, traslados e outras peças necessárias à instrução do processo, ou dêles extraidos para observância da referida Lei Federal.
 
 art. 3° - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 3 de Agôsto de 1948; 60° da Proclamação da Re pública. Enviadal PU- CCT -
 

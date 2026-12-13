@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica o Poder Executivo autorizado a conceder um auxílio extraordinário de Cr$ 1.000.000,00 (hum milhão de cruzeiros) à Campanha de Educação Popular (CEPIAR), pa ra atendimento das despesas com a instalação dos seus diversos setores, no exercício de 1962.
 
-**Art. 2º** - É concedida também autorização ao Poder Executivo para subvencionar, anualmente, a Campanha de Edu cação Popular (CEPIAR) até o limite de Cr$ 1.000.000,00 (hum mi- lhão de cruzeiros) para ocorrer, parcialmente, às obrigações de custeio de suas atividades.
+**Art. 2º** - É concedida também autorização ao Poder Executivo para subvencionar, anualmente, a Campanha de Edu cação Popular (CEPIAR) até o limite de Cr$ 1.000.000,00 (hum milhão de cruzeiros) para ocorrer, parcialmente, às obrigações de custeio de suas atividades.
 
 **Art. 3º** - Para o cumprimento do disposto nos artigos anteriores poderá o Governador do Estado decretar a aber tura de créditos especiais até Cr$ 2.000.000,00 (dois milhões de cruzeiros) no exercício de 1962, devendo ser consignada nos or - ganentos vindouros a dotação correspondente à subvenção ordiná -
 

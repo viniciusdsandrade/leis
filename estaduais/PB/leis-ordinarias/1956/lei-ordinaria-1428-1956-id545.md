@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA LEl N. 1428 de 10 de janeiro de 1956 Autoriza a abertura �
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de €)4.000.000,00 (quatro milhoes de cruzeiros), para pagamento de Fuel 01l fornecido ao Depar- tamento dos Serviços Elétricos da Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de €)4.000.000,00 (quatro milhoes de cruzeiros), para pagamento de Fuel 01l fornecido ao Departamento dos Serviços Elétricos da Capital.
 
-**Art. 22** - Revogam-se as disposições em con- trario. Palácio do Govêrno do Estado da Para ha, em Joao Pessoa, 10 de janeiro de 1956, 68a da Proclamação da Re- pública.
+**Art. 22** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Para ha, em Joao Pessoa, 10 de janeiro de 1956, 68a da Proclamação da República.
 
 PUBLICADA NO DIARIO OFICIAL DE 13-FEVEREIRO-1956. GABINSTE CIVIL DO GOVERNADOR, 15-FEVEREIRO-1956.

@@ -22,7 +22,7 @@ Divulga criterios para apuracao de encargos de linhas de assistencia financeira 
 
 Tendo em conta a edicao das Circulares n.s 2.868, 2.869, 2.870, e 2.871, todas de 04.03.99, comunicamos que os encargos financeiros das operacoes de assistencia financeira que tenham por base a Taxa SELIC serao apurados segundo os criterios a seguir:
 
-I - o fator diario, incidente sobre o saldo devedor das operacoes para fins de apuracao dos encargos financeiros em de- terminado dia, sera calculado de acordo com a seguinte formula:
+I - o fator diario, incidente sobre o saldo devedor das operacoes para fins de apuracao dos encargos financeiros em determinado dia, sera calculado de acordo com a seguinte formula:
 
 1/252 Fd = (F ) \* (1 + j/100) , onde: Taxa SELIC
 
@@ -30,11 +30,11 @@ Fd = fator diario
 
 F = fator diario da Taxa SELIC Taxa SELIC
 
-j = acrescimo percentual, quando hou- ver, na forma de taxa efetiva anua- lizada.
+j = acrescimo percentual, quando houver, na forma de taxa efetiva anualizada.
 
 II - o fator diario de que se trata sera calculado com truncamento apos a oitava casa decimal, desprezando-se as casas subsequentes.
 
-2. Para as operacoes em ser, cujos encargos financeiros estao referenciados a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN), deverao ser aplicados os seguin- tes criterios, observadas as definicoes do item 1 desta, conforme previsto no art. 6. da Circular n. 2.868, de 04.03.99:
+2. Para as operacoes em ser, cujos encargos financeiros estao referenciados a Taxa Basica do Banco Central (TBC) e a Taxa de Assistencia do Banco Central (TBAN), deverao ser aplicados os seguintes criterios, observadas as definicoes do item 1 desta, conforme previsto no art. 6. da Circular n. 2.868, de 04.03.99:
 
 I - encargos financeiros referenciados a TBC:
 

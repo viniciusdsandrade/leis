@@ -21,6 +21,6 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atr
 
 **Art. 1°** NOMEAR, na forma do que preceitua a Resolução n° 292/92, de 18 de dezembro de 1992, os servidores a seguir relacionados nos cargos em comissão constantes do anexo XVII da supracitada Resolução: Eliete Diôgo Magalhães - Coordenador de Serviço Médico - DAS.3; COORDENADORIA DE TAQUIGRAFIA E DEBATES Maria do Carmo Neves de Carvalho - Coordenador de Taquigrafia e Debates - DAS.3; Lianna Vasconcellos de Souza - Serviço de Apanhamento Taquigráfico e Revisão de Debates - FG.04.
 
-**Art. 2º** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 6 de março de 2003.
+**Art. 2º** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 6 de março de 2003.
 
 **Art. 3°** Revogam-se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA", 20 de março de 2003 Deputado Sérgio Oliveira Presidente Deputado Moisés Diniz Deputado Ronald Polanco 2° Secretário 1° Secretário

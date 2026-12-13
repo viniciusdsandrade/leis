@@ -99,7 +99,7 @@ l) Funcionários: são pessoas físicas a ocuparem cargos efetivos, mantendo ví
 
 **§ 1º** - Será pago 50% do valor da diária quando não houver pernoite.
 
-**§ 2º** - Os funcionários e assessores somente terão direito ao pagamento de 50% do valor da diária quando não houver pernoite se as tarefas designadas forem realizadas em outro Estado da Federa-ção.
+**§ 2º** - Os funcionários e assessores somente terão direito ao pagamento de 50% do valor da diária quando não houver pernoite se as tarefas designadas forem realizadas em outro Estado da Federação.
 
 **§ 3º** - Será concedida diária no mesmo valor atribuído aos Conselheiros para funcionários, assessores e convidados, quando em viagens acompanhando os Diretores do CREMESP.
 
@@ -113,7 +113,7 @@ Parágrafo Único - A assinatura do ordenador de despesas no ato de concessão c
 
 **§ 1º.** Será pago auxílio de representação sem quilometragem para deslocamentos intermunicipais com distância inferior a 50 (cinquenta) quilômetros.
 
-**§ 2º.** Entende-se por cidade de origem o local de residência ou de trabalho, onde se encontra insta-lada a Delegacia ou Sede.
+**§ 2º.** Entende-se por cidade de origem o local de residência ou de trabalho, onde se encontra instalada a Delegacia ou Sede.
 
 **Art. 6º.** Os Conselheiros Efetivos e Suplentes, os Inspetores e os Delegados Regionais do CREMESP farão jus à percepção de diária da seguinte forma:
 
@@ -137,7 +137,7 @@ IV - No valor de US$ 650.00 (seiscentos e cinquenta dólares americanos) quando 
 
 **§ 1º.** Não se aplicam os incisos II, III e IV aos Membros das Câmaras Técnicas Interdisciplinares, das Câmaras Técnicas de Especialidades e das Câmaras de Assuntos Temáticos.
 
-**§ 2º.** A diária concedida aos Convidados em viagens nacionais e internacionais, quando acompa-nhando os Diretores do CREMESP, será no mesmo valor atribuído aos Conselheiros.
+**§ 2º.** A diária concedida aos Convidados em viagens nacionais e internacionais, quando acompanhando os Diretores do CREMESP, será no mesmo valor atribuído aos Conselheiros.
 
 **Artigo 8º.** Os Funcionários, Assessores e Consultores do CREMESP farão jus à percepção de diária da seguinte forma:
 
@@ -153,9 +153,9 @@ V - No valor de US$ 540.00 (quinhentos e quarenta dólares americanos) quando o 
 
 Parágrafo Único - Não se aplicam os incisos III, IV e V aos Consultores.
 
-**Art. 9º.** Quando a missão abranger mais de um país, adotar-se-á a diária aplicável ao país onde hou-ver a pernoite.
+**Art. 9º.** Quando a missão abranger mais de um país, adotar-se-á a diária aplicável ao país onde houver a pernoite.
 
-**Parágrafo único.** No retorno ao Brasil, prevalecerá a diária referente ao país onde o beneficiado cumpriu a última etapa da missão. Na hipótese de não haver voo no mesmo dia com destino à resi-dência do beneficiado, o deslocamento será realizado no dia seguinte, com o recebimento de diária aplicável no território nacional.
+**Parágrafo único.** No retorno ao Brasil, prevalecerá a diária referente ao país onde o beneficiado cumpriu a última etapa da missão. Na hipótese de não haver voo no mesmo dia com destino à residência do beneficiado, o deslocamento será realizado no dia seguinte, com o recebimento de diária aplicável no território nacional.
 
 **Art. 10.** As viagens internacionais serão indicadas exclusivamente pelo Presidente e serão apreciadas pela Diretoria do CREMESP.
 
@@ -181,13 +181,13 @@ IV - Para funcionários, as diárias são consideradas como "ajudas de custo", p
 
 Parágrafo Único. O auxílio de representação não poderá ser pago aos funcionários e demais pessoas que possuem vínculo empregatício com o CREMESP, os quais poderão perceber gratificação correspondente ao valor do auxílio de representação em razão do exercício de atividades extraordinárias, sendo assim consideradas aquelas não compreendidas entre as inerentes ao cargo ocupado, quando nomeados para compor Comissões Temáticas e Especiais ou convidados para participarem de Câmaras Técnicas, caso em que deverão comprovar a atividade extraordinária exercida.
 
-**Artigo 15.** No caso de atividades por videoconferência realizadas fora da Sede ou Delegacias Regio-nais do CREMESP, o valor do auxílio de representação será reduzido a 50% (cinquenta por cento).
+**Artigo 15.** No caso de atividades por videoconferência realizadas fora da Sede ou Delegacias Regionais do CREMESP, o valor do auxílio de representação será reduzido a 50% (cinquenta por cento).
 
 **Art. 16.** A quantidade de auxílios de representação limita-se em:
 
 I - 22 (vinte e dois) para os Conselheiros Efetivos e Suplentes;
 
-II - 14 (quatorze) para os Delegados da Capital e Delegados lotados em delegacias de cidades locali-zadas a menos de 50 km (cinquenta quilômetros) da Capital instruírem sindicâncias e 10 (dez) para os Delegados das cidades restantes instruírem sindicâncias.
+II - 14 (quatorze) para os Delegados da Capital e Delegados lotados em delegacias de cidades localizadas a menos de 50 km (cinquenta quilômetros) da Capital instruírem sindicâncias e 10 (dez) para os Delegados das cidades restantes instruírem sindicâncias.
 
 III - 4 (quatro) para os Delegados da Capital e Delegados lotados em delegacias de cidades localizadas a menos de 50 km (cinquenta quilômetros) da Capital participarem de reuniões de Câmara ou funções designadas pela Presidência, Diretoria ou Plenária e 8 (oito) para os Delegados das cidades restantes participarem de reuniões de Câmara ou funções designadas pela Presidência, Diretoria ou Plenária.
 
@@ -217,7 +217,7 @@ III - Noturno: intervalo compreendido entre 18h e 23h59min.
 
 **§ 1º.** O Conselheiro que participar de 1 (uma) Sessão de Câmara de Julgamento de Sindicâncias ou, participar, no mínimo, de 50% dos julgamentos de 1 (uma) Sessão de Câmara de Julgamento de Processos Éticos-Profissionais, num determinado período (manhã ou tarde, fará jus a 1 (um) jeton.
 
-**§ 2º.** Para fazer jus a 2 (dois) jetons, o Conselheiro deverá participar, no mínimo, de 75% dos julga-mentos de 2 (duas) Sessões de Câmaras de Julgamentos de PEP's, nos períodos da manhã e da tarde.
+**§ 2º.** Para fazer jus a 2 (dois) jetons, o Conselheiro deverá participar, no mínimo, de 75% dos julgamentos de 2 (duas) Sessões de Câmaras de Julgamentos de PEP's, nos períodos da manhã e da tarde.
 
 **§ 3º.** O Conselheiro fará jus também a 2 (dois) jetons se participar de 1 (uma) Sessão de Câmara de Julgamento de Sindicâncias num período e, no outro período, participar, no mínimo, de 50% dos julgamentos de 1 (uma) Sessão de Câmara de Julgamentos de Processos Éticos-Profissionais.
 
@@ -225,13 +225,13 @@ III - Noturno: intervalo compreendido entre 18h e 23h59min.
 
 **Art. 20.** Os Conselheiros Efetivos e Suplentes, Convidados, Membros das Câmaras Técnicas Interdis-ciplinares, das Câmaras Técnicas de Especialidades e das Câmaras de Assuntos Temáticos, Delegados e Inspetores a serviço do CREMESP, que se deslocarem de sua cidade de origem em veículo próprio, para o desenvolvimento de atividades de interesse do CREMESP, farão jus ao reembolso por quilometro rodado, no valor unitário de R$ 3,00 (três reais), mediante o preenchimento de Ato de Concessão e apresentação dos comprovantes de pedágios, quando houver.
 
-**§ 1º.** A autorização de pagamento do reembolso pelo ordenador de despesa caracterizará a aceita-ção da quilometragem indicada no Ato de Concessão.
+**§ 1º.** A autorização de pagamento do reembolso pelo ordenador de despesa caracterizará a aceitação da quilometragem indicada no Ato de Concessão.
 
-**§ 2º.** Entende-se por cidade de origem: local de residência ou de trabalho, onde se encontra instala-da a Delegacia ou Sede;
+**§ 2º.** Entende-se por cidade de origem: local de residência ou de trabalho, onde se encontra instalada a Delegacia ou Sede;
 
 **§ 3º.** A aceitação da quilometragem indicada no Ato de Concessão não impede a conferência pela Seção de Lançamento de Diárias e Auxílios através do site do Departamento de Estradas e Rodagens (www.der.sp.gov.br) para deslocamentos dentro do Estado de São Paulo. Para deslocamentos fora do Estado de São Paulo, a verificação deve ser realizada pelo Google Maps (mapa via internet), considerando o trajeto mais curto.
 
-**§4º.** Havendo deslocamento por ônibus intermunicipal, será realizado o reembolso no valor da pas-sagem mediante a apresentação dos comprovantes.
+**§4º.** Havendo deslocamento por ônibus intermunicipal, será realizado o reembolso no valor da passagem mediante a apresentação dos comprovantes.
 
 **§5º.** O reembolso de passagens aéreas dependerá da avaliação da justificativa pela Diretoria do CREMESP.
 
@@ -277,7 +277,7 @@ II - Comprovação de participação no evento através de relatório, ou lista 
 
 **Art. 27.** Os casos omissos e não previstos serão resolvidos pela Diretoria, ad referendum da Plenária.
 
-**Art. 28.** A presente Resolução entrará em vigor na data da publicação, retroagindo seus efeitos a 04 de Agosto de 2025, com efeitos ex tunc, revogando-se a Resolução CREMESP nº 384, de 03 de se-tembro de 2024 e a Portaria CREMESP nº 182, de 03 de setembro de 2024.
+**Art. 28.** A presente Resolução entrará em vigor na data da publicação, retroagindo seus efeitos a 04 de Agosto de 2025, com efeitos ex tunc, revogando-se a Resolução CREMESP nº 384, de 03 de setembro de 2024 e a Portaria CREMESP nº 182, de 03 de setembro de 2024.
 
 Aprovada na Reunião de Diretoria nº 181, DE 26/08/2025
 

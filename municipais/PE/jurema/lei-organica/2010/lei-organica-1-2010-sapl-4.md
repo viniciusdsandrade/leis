@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jurema.pe.leg.br/norma/4"
 fonte_texto: "https://sapl.jurema.pe.leg.br/media/sapl/public/normajuridica/2010/4/lei_organica_2010.pdf"
 sha256_fonte: "89a024ae8c5ad392ac494d81f00cace443c0a9a7d57e9287e12438ab2b293d09"
-sha256_texto: "8c78feb343830904588edec93ecfd3d1bab048ba8d43a23c2b5b32aa2f11fb8f"
+sha256_texto: "908010690928aad9b806e5a3ca715de2cebac049f4df477b732a55699df097fe"
 baixado_em: "2026-10-15"
 ---
 
@@ -272,7 +272,7 @@ Dos Recursos Hídricos 00
 
 PREÂMBULO
 
-Sob a proteção de Deus, nós representantes do povo Juremense, Reunidos em comissão Especial Constituinte, para dotar este município de sua carta Magna, dentro de um Estado Democrático, objetivando assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem- estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma comunidade fraterna e sem preconceitos, baseada na paz social, no progresso e no respeito á pessoa humana, norteados pelo o que exara o Art.XII da declaração Universal dos Direitos Humanos, de que “ninguém será sujeito a inferência na sua vida, na sua família, no seu lar ou na sua correspondência nem ataques à sua honra e reputação. todo homem tem o direito A proteção da
+Sob a proteção de Deus, nós representantes do povo Juremense, Reunidos em comissão Especial Constituinte, para dotar este município de sua carta Magna, dentro de um Estado Democrático, objetivando assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores supremos de uma comunidade fraterna e sem preconceitos, baseada na paz social, no progresso e no respeito á pessoa humana, norteados pelo o que exara o Art.XII da declaração Universal dos Direitos Humanos, de que “ninguém será sujeito a inferência na sua vida, na sua família, no seu lar ou na sua correspondência nem ataques à sua honra e reputação. todo homem tem o direito A proteção da
 
 lei contra tais interferências ou ataques”. “PROMULGAMOS” a seguinte LEI ORGÂNICA MUNICIPAL DE JUREMA, ESTADO DE PERNAMBUCO
 
@@ -362,7 +362,7 @@ Da Competência do Município
 
 ##### Seção I Da Competência Privativa
 
-**Art. 10.** Ao Município compete prover a tudo quanto diga respeito ao seu peculiar interesse e ao bem- estar de sua população, cabendo-lhe, privativamente, dentre outras, as seguintes atribuições:
+**Art. 10.** Ao Município compete prover a tudo quanto diga respeito ao seu peculiar interesse e ao bem-estar de sua população, cabendo-lhe, privativamente, dentre outras, as seguintes atribuições:
 
 I - legislar sobre assuntos de interesse local;
 
@@ -1316,7 +1316,7 @@ III - recebendo o processo, o Presidente da comissão iniciará os trabalhos den
 
 IV - o denunciado deverá ser intimado de todos os atos do processo, pessoalmente ou na pessoa do seu Procurador, com antecedência mínima de vinte e quatro horas, sendo-lhe permitido assistir as diligências e audiências, bem como formular perguntas às testemunhas e requerer o que for de interesse da defesa;
 
-V - concluída a instrução, será aberta vista do processo ao denunciado, para razões finais, no prazo de cinco dias, e, após a Comissão Processante emitirá Parecer Final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar- se verbalmente pelo tempo máximo de dez minutos cada um, e, ao final, o denunciado ou seu Procurador terá o prazo máximo de duas horas para produzir a sua defesa oral;
+V - concluída a instrução, será aberta vista do processo ao denunciado, para razões finais, no prazo de cinco dias, e, após a Comissão Processante emitirá Parecer Final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar-se verbalmente pelo tempo máximo de dez minutos cada um, e, ao final, o denunciado ou seu Procurador terá o prazo máximo de duas horas para produzir a sua defesa oral;
 
 VI - concluída a defesa proceder-se-á a tantas votações secretas quantas forem às infrações articuladas na denúncia. Considerar-se-á definitivamente afastado do cargo o denunciado que for declarado, pelo voto de dois terços, pelo menos, dos Membros da Câmara, incurso em qualquer das infrações definidas no art. 69 desta
 
@@ -1496,7 +1496,7 @@ III – as peculiaridades dos cargos.
 
 **§ 3º** A lei disporá sobre o estatuto do servidor público municipal.
 
-**§ 4º** aplica- se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+**§ 4º** aplica-se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
 **§ 5º** O membro de Poder, o detentor de mandato eletivo e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no art. 81, X e XI, desta Lei Orgânica.
 
@@ -1644,7 +1644,7 @@ Dos Bens Municipais
 
 **Art. 94.** São bens do Município da Jurema, os que atualmente lhe pertencem e os que vier a adquirir, cabendo ao Prefeito a sua administração, respeitada a competência da Câmara Municipal quanto àqueles utilizados em seus serviços
 
-**Art. 95.** Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando- se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem atribuídos.
+**Art. 95.** Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando-se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem atribuídos.
 
 **Parágrafo único** - Em toda a frota motorizada da Prefeitura deve constar, em local bem visível, os seguintes dados: O nome da Secretaria ou repartição a serviço, ou “PREFEITURA MUNICIPAL DA JUREMA PE”.
 
@@ -2052,7 +2052,7 @@ IV – atendimento à mulher vítima de violência.
 
 **Art.156.** O Município, isoladamente ou em cooperação, criará e manterá:
 
-I – casas transitórias para mãe puerpera que não tiver moradia, nem condições de cuidar de seu filho recém- nascido, nos primeiros meses de vida;
+I – casas transitórias para mãe puerpera que não tiver moradia, nem condições de cuidar de seu filho recém-nascido, nos primeiros meses de vida;
 
 II – casas especializadas para acolhimento da mulher e criança vítima de violência no âmbito da família ou fora dela.
 
@@ -2234,7 +2234,7 @@ VIII- Incentivos a produção de produtos orgânicos.
 
 IX- Distribuição de semente gratuita, para os pequenos produtores rurais em época de plantio.
 
-X- Capacitação da mão- de- obra rural e a preservação dos recursos naturais.
+X- Capacitação da mão-de- obra rural e a preservação dos recursos naturais.
 
 XI- Instrumentos que facilitem a ação fiscalizadora na proteção das lavouras, criações e meio-ambiente.
 

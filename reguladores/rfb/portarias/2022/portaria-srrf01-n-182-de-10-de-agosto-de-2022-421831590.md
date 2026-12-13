@@ -23,7 +23,7 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no uso das
 
 **Art. 1º** A Portaria SRRF01 nº 5, de 20 de janeiro de 2021, publicada no Diário Oficial da União de 22 de janeiro de 2021, que define as competências das Equipes de Atendimento Regional (Eatre) da 1ª Região Fiscal, passa a vigorar com as seguintes alterações:
 
-Art. 2º ....................................................................................................................
+“Art. 2º ....................................................................................................................
 
 ...................................................................................................................................
 
@@ -31,7 +31,7 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL DA 1ª REGIÃO FISCAL, no uso das
 
 a) Eatre 1, para os procedimentos dos incisos I, IV, V, VIII e IX;
 
-b) Eatre 2, para os procedimentos dos incisos II, III, VI e VII.  (NR)
+b) Eatre 2, para os procedimentos dos incisos II, III, VI e VII. “ (NR)
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

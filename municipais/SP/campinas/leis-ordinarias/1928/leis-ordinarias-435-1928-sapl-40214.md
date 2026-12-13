@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/40214"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1928/40214/40214_texto_integral.pdf"
 sha256_fonte: "4fa06a804874855f554d3be60bad3a81538879cc0a29933ac200400fd2694285"
-sha256_texto: "37ad63d0046a85b1b505a4bcdab486e1412d9665cc7a2b29ae80e89c93cbe4de"
+sha256_texto: "93ab24b6b661104b929bb32ccce621f06ad4e0b1c9136b756d35205edf626238"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ a) - Na cidade
 
 **§ 8º** CEMITERIO
 
-**Art. 2º** - Por conta da verba fixada no art • 1° , fica a Prefeitu- ra autorisada a despender, sob requisição do Presidente da Camara, 23:448$000 1 - Pessoal . • .• com serviços a cargo dessa, a quantia de Rs. 21:900$000, pela ma- neira seguinte :
+**Art. 2º** - Por conta da verba fixada no art • 1° , fica a Prefeitura autorisada a despender, sob requisição do Presidente da Camara, 23:448$000 1 - Pessoal . • .• com serviços a cargo dessa, a quantia de Rs. 21:900$000, pela maneira seguinte :
 
 **§ 9°** JARDINS PUBLICOS § unico - SECRETARIA DA CAMARA: 60:000$000 1 - Pessoal, conservação, etc. • 1 - Pessoal . .. • 16:800$000 2 - Expediente, etc.:::.
 

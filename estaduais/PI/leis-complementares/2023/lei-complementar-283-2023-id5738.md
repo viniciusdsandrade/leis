@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 283, DE 02 DE AGOSTO DE 2023
 
-Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de conﬁança, com as respectivas alterações nos seus Quadros e Anexos.
+Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -25,61 +25,61 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 **Art. 3º** Fica extinto, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Chefe de Seção de Compras (CC/06), dentro do quadro de pessoal da Secretaria de Administração e Gestão de Pessoas - SEAD.
 
-**Art. 4º** Ficam criados, na estrutura do Poder Judiciário Estadual, 2 (duas) funções de conﬁança de Assistente de Gestão (FC-03), dentro do quadro de pessoal da Secretaria de Administração e Gestão de Pessoas - SEAD, com as atribuições definidas nesta Lei.
+**Art. 4º** Ficam criados, na estrutura do Poder Judiciário Estadual, 2 (duas) funções de confiança de Assistente de Gestão (FC-03), dentro do quadro de pessoal da Secretaria de Administração e Gestão de Pessoas - SEAD, com as atribuições definidas nesta Lei.
 
-**Art. 5º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05) e 2 (duas) funções de conﬁança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Secretaria de Gestão Estratégica - SEGES, com as atribuições definidas nesta Lei.
+**Art. 5º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05) e 2 (duas) funções de confiança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Secretaria de Gestão Estratégica - SEGES, com as atribuições definidas nesta Lei.
 
-**Art. 6º** Ficam criados, na estrutura do Poder Judiciário Estadual, 2 (duas) funções de conﬁança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Secretaria de Tecnologia da Informação e Comunicação - STIC, com as atribuições definidas nesta Lei.
+**Art. 6º** Ficam criados, na estrutura do Poder Judiciário Estadual, 2 (duas) funções de confiança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Secretaria de Tecnologia da Informação e Comunicação - STIC, com as atribuições definidas nesta Lei.
 
-**Art. 7º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Coordenador de Compras e Serviços (CC/04) e 1 (uma) função de conﬁança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Licitações e Contratos - SLC, com as atribuições deﬁnidas nesta Lei.
+**Art. 7º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Coordenador de Compras e Serviços (CC/04) e 1 (uma) função de confiança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Licitações e Contratos - SLC, com as atribuições definidas nesta Lei.
 
-**Art. 8º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Coordenador de Contratos (CC/04), 1 (um) cargo em comissão de Coordenador de Convênios (CC/04) e 1 (uma) função de conﬁança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Gestão de Contratos e Convênios - SGC, com as atribuições definidas nesta Lei.
+**Art. 8º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Coordenador de Contratos (CC/04), 1 (um) cargo em comissão de Coordenador de Convênios (CC/04) e 1 (uma) função de confiança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Gestão de Contratos e Convênios - SGC, com as atribuições definidas nesta Lei.
 
 LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 1
 
-**Art. 9º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1(um) cargo em comissão de Chefe de Seção de Orçamentos de Construção e Reformas (CC/06) e 2 (duas) funções de conﬁança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Engenharia e Arquitetura- SENA, com as atribuições definidas nesta Lei.
+**Art. 9º** Ficam criados, na estrutura do Poder Judiciário Estadual, 1(um) cargo em comissão de Chefe de Seção de Orçamentos de Construção e Reformas (CC/06) e 2 (duas) funções de confiança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Superintendência de Engenharia e Arquitetura- SENA, com as atribuições definidas nesta Lei.
 
-**Art. 10.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 1(uma) função de conﬁança de Gerente de Núcleo (FC/02), 1 (uma) função de Assistente de Avaliação de Governança, Controles Internos e Gerenciamento de Risco (FC/03), dentro do quadro de pessoal da Superintendência de Controle Interno - SCI, com as atribuições definidas nesta Lei.
+**Art. 10.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 1(uma) função de confiança de Gerente de Núcleo (FC/02), 1 (uma) função de Assistente de Avaliação de Governança, Controles Internos e Gerenciamento de Risco (FC/03), dentro do quadro de pessoal da Superintendência de Controle Interno - SCI, com as atribuições definidas nesta Lei.
 
-**Art. 11.** Fica criada, na estrutura do Poder Judiciário Estadual, 1(uma) função de conﬁança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Unidade de Auditoria Interna - UAI, com as atribuições definidas nesta Lei.
+**Art. 11.** Fica criada, na estrutura do Poder Judiciário Estadual, 1(uma) função de confiança de Gerente de Núcleo (FC/02) dentro do quadro de pessoal da Unidade de Auditoria Interna - UAI, com as atribuições definidas nesta Lei.
 
 **Art. 12.** Ficam criados, na estrutura do Poder Judiciário Estadual, 4 (quatro) cargos em comissão de Assessor de Magistrado (CC/03) dentro do quadro de pessoal das Turmas Recursais, com as atribuições definidas nesta Lei.
 
 **Art. 13.** Ficam extintos, na estrutura do Poder Judiciário Estadual, 04 (quatro) cargos em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal das Turmas Recursais.
 
-**Art. 14.** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assessor Judiciário (CC/03), 3 (três) cargos em comissão de Auxiliar Administrativo (CC/05) e 3 (três) funções de conﬁança de Agente de Fiscalização (FC/02), dentro do quadro de pessoal do Fundo de Reaparelhamento e Modernização do Poder Judiciário do Estado do Piauí - FERMOJUPI, com as atribuições definidas nesta Lei.
+**Art. 14.** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assessor Judiciário (CC/03), 3 (três) cargos em comissão de Auxiliar Administrativo (CC/05) e 3 (três) funções de confiança de Agente de Fiscalização (FC/02), dentro do quadro de pessoal do Fundo de Reaparelhamento e Modernização do Poder Judiciário do Estado do Piauí - FERMOJUPI, com as atribuições definidas nesta Lei.
 
 **Art. 15.** Ficam extintos, na estrutura do Poder Judiciário Estadual, os cargos de Coordenador de Fiscalizações (CC/04), Chefe da Seção de Controle Processual (CC/06), Chefe da Seção de Controle de Contas (CC/06) e Chefe da
 
 Seção de Administração do Selo (CC/06), dentro do quadro de pessoal do Fundo de Reaparelhamento e Modernização do Poder Judiciário do Estado do Piauí - FERMOJUPI.
 
-**Art. 16.** Fica criada, na estrutura do Poder Judiciário Estadual, 1 (uma) função de conﬁança de Assessor Especial (FC/01-A) dentro do quadro de pessoal da Secretaria de Orçamento e Finanças - SOF, com as atribuições definidas nesta Lei.
+**Art. 16.** Fica criada, na estrutura do Poder Judiciário Estadual, 1 (uma) função de confiança de Assessor Especial (FC/01-A) dentro do quadro de pessoal da Secretaria de Orçamento e Finanças - SOF, com as atribuições definidas nesta Lei.
 
-**Art. 17.** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Chefe de Seção de Suprimento de Fundos (CC/06), 1 (uma) função de conﬁança de Assessor Especial (FC/01-A) e 1 (uma) função de conﬁança de Assistente de Gestão (FC/03), dentro do quadro de pessoal da Secretaria Geral - SECGER, com as atribuições definidas nesta Lei.
+**Art. 17.** Ficam criados, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Chefe de Seção de Suprimento de Fundos (CC/06), 1 (uma) função de confiança de Assessor Especial (FC/01-A) e 1 (uma) função de confiança de Assistente de Gestão (FC/03), dentro do quadro de pessoal da Secretaria Geral - SECGER, com as atribuições definidas nesta Lei.
 
 **Art. 18.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05), dentro do quadro de pessoal da Secretaria da Presidência - SECPRE, com as atribuições definidas nesta Lei.
 
-**Art. 19.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assistente Administrativo (CC/04), dentro do quadro de pessoal do Gabinete da Presidência - GABPRE, com as atribuições deﬁnidas nesta Lei.
+**Art. 19.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assistente Administrativo (CC/04), dentro do quadro de pessoal do Gabinete da Presidência - GABPRE, com as atribuições definidas nesta Lei.
 
 **Art. 20.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05), dentro do quadro de pessoal do Núcleo de Memória Judicial, com as atribuições definidas nesta Lei.
 
 LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 2
 
-**Art. 21.** Ficam criados, na estrutura do Poder Judiciário Estadual, 02 (duas) função de conﬁança de Gerente de Núcleo (FC-02) dentro do quadro de pessoal da Secretaria Judiciária - SEJU, com as atribuições definidas nesta Lei.
+**Art. 21.** Ficam criados, na estrutura do Poder Judiciário Estadual, 02 (duas) função de confiança de Gerente de Núcleo (FC-02) dentro do quadro de pessoal da Secretaria Judiciária - SEJU, com as atribuições definidas nesta Lei.
 
-**Art. 22.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 3 (três) funções de conﬁança de Gerente de Núcleo (FC-02), dentro do quadro de pessoal da Secretaria Jurídica da Presidência - SJP, com as atribuições definidas nesta Lei.
+**Art. 22.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 3 (três) funções de confiança de Gerente de Núcleo (FC-02), dentro do quadro de pessoal da Secretaria Jurídica da Presidência - SJP, com as atribuições definidas nesta Lei.
 
-**Art. 23.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assistente de Inteligência (CC/05), dentro do quadro de pessoal do Conselho de Segurança Institucional - CSI, com as atribuições deﬁnidas nesta Lei.
+**Art. 23.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Assistente de Inteligência (CC/05), dentro do quadro de pessoal do Conselho de Segurança Institucional - CSI, com as atribuições definidas nesta Lei.
 
-**Art. 24.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 4 (quatro) funções de conﬁança de Assessor Especial (FC/01-A), dentro do quadro de pessoal do Laboratório de Inovação - OPALALAB, com as atribuições deﬁnidas nesta Lei.
+**Art. 24.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 4 (quatro) funções de confiança de Assessor Especial (FC/01-A), dentro do quadro de pessoal do Laboratório de Inovação - OPALALAB, com as atribuições definidas nesta Lei.
 
 **Art. 25.** Ficam criados, na estrutura do Poder Judiciário Estadual, 4 (quatro) cargos em comissão de Assistente de Magistrado (CC/04), dentro da unidade judiciária denominada Programa Regularizar - PROREG, com as atribuições definidas nesta Lei.
 
-**Art. 26.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 5 (cinco) funções de conﬁança de Assistente de gestão (FC/03), dentro do quadro de pessoal da Secretaria da Corregedoria (SECCOR) com as atribuições deﬁnidas nesta Lei.
+**Art. 26.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 5 (cinco) funções de confiança de Assistente de gestão (FC/03), dentro do quadro de pessoal da Secretaria da Corregedoria (SECCOR) com as atribuições definidas nesta Lei.
 
-**Art. 27.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (uma) função de conﬁança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Núcleo de Gerenciamento de Precedentes (NUGEP) com as atribuições deﬁnidas nesta Lei.
+**Art. 27.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (uma) função de confiança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Núcleo de Gerenciamento de Precedentes (NUGEP) com as atribuições definidas nesta Lei.
 
-**Art. 28.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (uma) função de conﬁança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Núcleo de Apoio as Unidades Judiciárias de 1º e 2º Graus (NAUJ) com as atribuições definidas nesta Lei.
+**Art. 28.** Fica criado, na estrutura do Poder Judiciário Estadual, 1 (uma) função de confiança de Gerente de Núcleo (FC/02), dentro do quadro de pessoal da Núcleo de Apoio as Unidades Judiciárias de 1º e 2º Graus (NAUJ) com as atribuições definidas nesta Lei.
 
 **Art. 29.** Ficam extintos, na estrutura do Poder Judiciário Estadual, os cargos de Coordenador Judiciário do Pleno (CC/04), Coordenador Judiciário Cível (CC/04) e Coordenador Judiciário Criminal (CC/04), dentro do quadro de pessoal da Secretaria Judiciária - SEJU, com as atribuições definidas nesta Lei.
 
@@ -87,7 +87,7 @@ LEI COMPLEMENTAR 283 (8630974) SEI 00010.006666/2023-57 / pg. 2
 
 **Art. 31.** O art. 5º da Lei Complementar nº 230, de 29 de novembro de 2017, passa a vigorar acrescido do § 5º, com a seguinte redação: “Art. 5º …................................................................... ....................................................................................
 
-**§ 5º** A Presidência do Tribunal de Justiça poderá determinar, ex officio, a alteração provisória da lotação do servidor ocupante de cargo em comissão ou de função de conﬁança, a ﬁm de atender à demanda nos serviços judiciais ou administrativos ou de priorizar áreas de interesse da gestão, com vistas ao atendimento do interesse público, sem qualquer acréscimo de despesa.” (NR)
+**§ 5º** A Presidência do Tribunal de Justiça poderá determinar, ex officio, a alteração provisória da lotação do servidor ocupante de cargo em comissão ou de função de confiança, a fim de atender à demanda nos serviços judiciais ou administrativos ou de priorizar áreas de interesse da gestão, com vistas ao atendimento do interesse público, sem qualquer acréscimo de despesa.” (NR)
 
 **Art. 32.** Fica alterado o inciso VIII do art. 57, da Lei Complementar n. 230/2017, que passa a vigorar com a seguinte redação:
 
@@ -601,7 +601,7 @@ transtornos;
 
 c) gerenciar as atividades de manutenção e conservação das instalações da unidade, visando manter as condições de funcionamento e segurança;
 
-d) zelar pelo cumprimento do regulamento interno do edifício, evitando o uso indevido das instalações e levando à administração os problemas surgidos, para possibilitar a manutenção da ordem e promover o bem- estar de seus ocupantes; SECRETÁRIO e) redigir correspondências e documentos de rotina, CC/05 EXECUTIVO observando os padrões estabelecidos de forma e estilo para assegurar o funcionamento do sistema de comunicação interna e externa;
+d) zelar pelo cumprimento do regulamento interno do edifício, evitando o uso indevido das instalações e levando à administração os problemas surgidos, para possibilitar a manutenção da ordem e promover o bem-estar de seus ocupantes; SECRETÁRIO e) redigir correspondências e documentos de rotina, CC/05 EXECUTIVO observando os padrões estabelecidos de forma e estilo para assegurar o funcionamento do sistema de comunicação interna e externa;
 
 f) fazer chamadas telefônicas, requisições de material, registro e expedição de documentos e outras tarefas correlatas, seguindo os processos de rotina, para cumprir e agilizar os serviços no setor em colaboração com a chefia;
 
@@ -861,7 +861,7 @@ c) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e ori
 
 g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 i) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 

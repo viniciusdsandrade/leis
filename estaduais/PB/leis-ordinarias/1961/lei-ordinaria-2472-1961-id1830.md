@@ -19,15 +19,15 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.472, de 16 de outubro de 19 61. Reestrutura e cria cargos e dá ou tras providências.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Ficam elevados, ao Padrão "Q", o oargo de Auxiliar Técnico, Padrao "Ir, lotado na Secretaria de Educação • Cultura; ao Padrão "Z-2", o cargo isolado de provimento efetivo de Diretor da Secretaria da Ordem dos Advogados, Secção da Paraí ba; ... (VETADO) todos integrantes do Quadro Permanente do Esta- do •
+**Art. 12** - Ficam elevados, ao Padrão "Q", o oargo de Auxiliar Técnico, Padrao "Ir, lotado na Secretaria de Educação • Cultura; ao Padrão "Z-2", o cargo isolado de provimento efetivo de Diretor da Secretaria da Ordem dos Advogados, Secção da Paraí ba; ... (VETADO) todos integrantes do Quadro Permanente do Estado •
 
 **Art. 22** - Ficam criados, lotados na Secretaria de E ducação e Cultura e integrantes do Quadro Permanente do Estado, o cargo de Diretor da Divisão de Prédio • Aparelhamento Escolar, Padrão "I', e um cargo de Merceologista, Padrão rIr ...(VETADO).
 
 Art. 3ª - Dentro do prazo de 30 dias, o titular do cargo referido no art. 1s deverá apostilar seu título no Departa mento do Serviço Público.
 
-**Art. 42** - Fica o Chefe do Executivo autorizado a a- brir, pela Secretaria de Educaçao e Cultura, até à quantia de vinte e sete mil cruzeiros (0$ 27.000,00), o crédito especial pa ra atender às despêsas decorrentes desta lei, no presente exeroi cio.
+**Art. 42** - Fica o Chefe do Executivo autorizado a abrir, pela Secretaria de Educaçao e Cultura, até à quantia de vinte e sete mil cruzeiros (0$ 27.000,00), o crédito especial pa ra atender às despêsas decorrentes desta lei, no presente exeroi cio.
 
 **Art. 58** - Esta Lei entrará em vigor na data de sua
 

@@ -128,7 +128,7 @@ ASSOCIACAO CULTURAL DE MUSICA E CANTO
 
 CNPJ/CPF: 08.902.081/0001-27
 
-Cidade: ChapecÃ³ - SC;
+Cidade: Chapecó - SC;
 
 Prazo de Captação: 02/04/2025 à 31/12/2025
 

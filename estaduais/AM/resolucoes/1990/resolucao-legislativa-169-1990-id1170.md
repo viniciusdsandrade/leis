@@ -33,7 +33,7 @@ RESOLUÇÃO LEGISLTIVA
 
 **Art. 3º** - Os motoristas que servem a Presidência, aos membros da Mesa Diretora e aos líderes partidários farão jús a Gratificação de Função, correspondente ao Símbolo FG-2.
 
-**Art. 4º** - Fica criado o Serviço de Processamento de Dados do Departamento de Pessoal, composto de 01 Chefe com Gratifica-ção de Função Símbolo FG-1, e 03 Assistentes, com Gratificação de Função, Símbolo FG-2.
+**Art. 4º** - Fica criado o Serviço de Processamento de Dados do Departamento de Pessoal, composto de 01 Chefe com Gratificação de Função Símbolo FG-1, e 03 Assistentes, com Gratificação de Função, Símbolo FG-2.
 
 **Art. 5º** - Ficam criados, no Quadro Permanente de Pessoal desta Assembléia Legislativa, dois cargos de Consultor Técnico Especial, dois de Consultor Técnico de 1ª Classe, quatro de Consultor Técnico de 2ª Classe, dois de Assessor Técnico Especial, três de Consultor Especial de 1ª Classe, dois de Consultor Especial de 2ª Classe e quatro de Consultor Especial de 3ª Classe, bem como uma Função Gratificada FG-2 de Redator de Atas.
 

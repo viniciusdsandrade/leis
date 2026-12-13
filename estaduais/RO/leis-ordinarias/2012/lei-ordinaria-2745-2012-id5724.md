@@ -31,7 +31,7 @@ III - contribuir para a preservação e proteção do patrimônio cultural e his
 
 IV - favorecer projetos que atendam às necessidades da produção cultural e aos interesses da coletividade, considerados os níveis qualitativos e quantitativos de atendimentos às demandas culturais existentes, o caráter multiplicador dos projetos através de seus aspectos sócio-culturais e a priorização de projetos em áreas artísticas e culturais com menos possibilidade de desenvolvimento com recursos próprios.
 
-**Art. 3o.** O Fundo Estadual de Desenvolvimento da Cultura, constitui-se no principal mecanismo de financiamento das políticas públicas de cultura do Estado, com recursos destinados aos programas, projetos e ações culturais implementados de forma descentralizada, em regime de colaboração e co- financiamento com a União e com os Municípios do Estado de Rondônia.
+**Art. 3o.** O Fundo Estadual de Desenvolvimento da Cultura, constitui-se no principal mecanismo de financiamento das políticas públicas de cultura do Estado, com recursos destinados aos programas, projetos e ações culturais implementados de forma descentralizada, em regime de colaboração e co-financiamento com a União e com os Municípios do Estado de Rondônia.
 
 **Art. 4o.** Os recursos do Sistema Estadual de Financiamento à Cultura - SEFIC, destinados à formação de recursos humanos em áreas consideradas prioritárias para o desenvolvimento da cultura do Estado, serão transferidos ao Fundo Estadual de Desenvolvimento da Cultura.
 
@@ -101,7 +101,7 @@ III - a capacidade técnico-operacional do proponente;
 
 **Art. 15.** O Estado poderá participar, no âmbito do sistema criado por esta Lei, de empreendimentos conjuntos com a iniciativa privada e/ou com os Municípios, os demais Estados e a União.
 
-**Art. 16.** Fica o Estado autorizado a cobrar taxas previstas em lei específica, por serviços prestados por suas instituições culturais, incluindo as supervisionadas, para manutenção do patrimônio histórico- cultural de Rondônia.
+**Art. 16.** Fica o Estado autorizado a cobrar taxas previstas em lei específica, por serviços prestados por suas instituições culturais, incluindo as supervisionadas, para manutenção do patrimônio histórico-cultural de Rondônia.
 
 **Parágrafo único.** Os estudantes e professores da rede pública estadual ficam isentos do pagamento de qualquer taxa para freqüência de exposições, mostras de arte, museus, seminários, palestras ou quaisquer outras atividades similares organizadas pelo Estado.
 

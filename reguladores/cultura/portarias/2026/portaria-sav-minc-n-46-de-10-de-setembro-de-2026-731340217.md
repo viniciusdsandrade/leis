@@ -850,7 +850,7 @@ Valor Aprovado: R$ 488.238,30
 
 Prazo de Captação: 11/09/2026 à 31/12/2026
 
-Resumo do Projeto: Escola Amazuna-2ª edição é um projeto de formação técnica e especializada em audiovisual, por meio da realização de oficinas gratuitas nas áreas de Controladoria (18h), Continuidade para Cinema (15h), Operação de SET: Gaﬀer, Elétrica Maquinária (15h), Estratégia e Operação de Platô de Cinema (15h), Still (9h) e Maquiagem e Caracterização para Cinema (9h), que serão executadas presencialmente em Belém-PA. Como contrapartida, será realizada também uma oficina de Direção de Fotografia (9h), em São Félix do Xingú-PA, com uma exibição de curtas de realizadores Paraenses.
+Resumo do Projeto: Escola Amazuna-2ª edição é um projeto de formação técnica e especializada em audiovisual, por meio da realização de oficinas gratuitas nas áreas de Controladoria (18h), Continuidade para Cinema (15h), Operação de SET: Gaffer, Elétrica Maquinária (15h), Estratégia e Operação de Platô de Cinema (15h), Still (9h) e Maquiagem e Caracterização para Cinema (9h), que serão executadas presencialmente em Belém-PA. Como contrapartida, será realizada também uma oficina de Direção de Fotografia (9h), em São Félix do Xingú-PA, com uma exibição de curtas de realizadores Paraenses.
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 

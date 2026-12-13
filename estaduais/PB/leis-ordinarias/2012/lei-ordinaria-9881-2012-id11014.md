@@ -25,7 +25,7 @@ Art. 1" O art. 8° da Lei n° 6.0UO, tiL' 23 de dezembro de 1994. passa a vigora
 
 " Art. 8" ... .. ........... ....................................... ... .... .. ............ .. .. .
 
-~ 10 Para efei to do dispostu no Crlput . .; t:O ll sidcrati:t il1adilllplent e a e mpres a qll e n ~o cUlllpri r, no pra z.o de 10 (d.:7.) d ias . t'unt:ldo s da c iê ncia da No tifi cação pcla falta de reco lhime nto de IC ivIS 011 pelo dl!$Clllllprilllcnt o de obri g,tçüo rl cesséiria , clll itid,1 r.: la Secretaria de Est odo d:! Recei to .
+~ 10 Para efei to do dispostu no Crlput . .; t:O ll sidcrati:t il1adilllplent e a e mpres a qll e n ~o cUlllpri r, no pra z.o de 10 (d.:7.) d ias . t'unt:ldo s da c iê ncia da No tificação pcla falta de reco lhime nto de IC ivIS 011 pelo dl!$Clllllprilllcnt o de obri g,tçüo rl cesséiria , clll itid,1 r.: la Secretaria de Est odo d:! Recei to .
 
 **§ 2°** Ocorrendo recolh imento do IC1\'tS devido no pcrfNlo de \';r;':'llC ia ela Not ificação , o va lor scd reculilido ( onl os t: lh'ü rgos pre \,I Stos na kgislação tribut ária deste Estado.
 

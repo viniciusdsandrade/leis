@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151722
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151722/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151722"
-sha256_texto: "ef00d45623fdf5ffd0c9c8f64efd5709da927cea6406d73b5098db155ba55b4e"
+sha256_texto: "b97e50ba2b7bef6651a7a21a3c2ace23a2e456e379fa7e8917e3ee6a6ba0db92"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -87,7 +87,7 @@ CONCLUSÃO
 
 15. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 85.43), RGI 6 (texto da subposição 8543.70) e RGC 1 (texto do item 8543,70.9 e texto do subitem 8543.70.99) da Nomenclatura Comum do Mercosul (NCM/SH), constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex n.º 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto n.º 11.158, de 2022, e subsídios extraídos das Nesh aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, e alterações posteriores, o dispositivo de comando à distância objeto da consulta formulada neste processo classifica-se no código NCM/SH 8543.70.99, sem enquadramento no Ex 01 da Tipi.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 ORDEM DE INTIMAÇÃO
 

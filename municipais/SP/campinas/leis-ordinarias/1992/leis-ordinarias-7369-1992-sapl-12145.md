@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12145"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12145/12145_texto_integral.pdf"
 sha256_fonte: "2142352ea56e8ecdd2f88cba12586be27196f3394c9713659c83509431e3b96f"
-sha256_texto: "a36eac51d175d1bfb12a5c0ac0c52581bc91c35caff722b57ee5dcfd925d918f"
+sha256_texto: "72e5648b616cf9643987b0db185f6e349d3ac47073ae7d42a85fd7e292e1c5e2"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ELIANE TRABULSI VALENTE UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Eliane Trabulsi Valente, as Ruas 07 do Jardim Adhemar de Barros e 11 do Jardim São Cristóvão, com início na Avenida 01 deste último loteamento e término na divisa do Jardim Adhemar de Barros.
+**Artigo 1º** - Fica denominada Rua Eliane Trabulsi Valente, as Ruas 07 do Jardim Adhemar de Barros e 11 do Jardim São Cristóvão, com início na Avenida 01 deste último loteamento e término na divisa do Jardim Adhemar de Barros.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de dezembro de 1992
 

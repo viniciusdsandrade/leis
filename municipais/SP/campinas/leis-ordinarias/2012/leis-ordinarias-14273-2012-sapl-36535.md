@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36535"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36535/36535_texto_integral.pdf"
 sha256_fonte: "a9972c12f7dde919eb0de2ada49fa294167b28301d068be8d7dd149b73107cfc"
-sha256_texto: "590a7497423015e8c3c4ff6f5213020cf80e6bb007e82494523545ab5c921824"
+sha256_texto: "341a1b0a1eac2515712a7dfe0cd1975b069d34d34d1c6dd8cf127872487721c5"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,11 +21,11 @@ LEI Nº 14.273 DE 22 DE MAIO DE 2012 ESTABELECE NO CALENDÁRIO OFICIAL DO MUNIC�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituído no Município de Campinas o "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos" a ser comemorado no dia 15 de novembro de cada ano, fazendo parte do calendário oﬁcial do Município.
+**Art. 1º** Fica instituído no Município de Campinas o "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos" a ser comemorado no dia 15 de novembro de cada ano, fazendo parte do calendário oficial do Município.
 
-**Art. 2º** A organização das atividades do "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos" ﬁcará a cargo de uma "Comissão Organizadora" composta por grupos, entidades voltadas à temática da cultura, da arte, da religiosidade negra e de combate ao racismo, o preconceito e a discriminação racial.
+**Art. 2º** A organização das atividades do "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos" ficará a cargo de uma "Comissão Organizadora" composta por grupos, entidades voltadas à temática da cultura, da arte, da religiosidade negra e de combate ao racismo, o preconceito e a discriminação racial.
 
-**Art. 3º** O "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos" deverá contar com atividades culturais, sociais e políticas voltadas à promoção do diálogo inter- religioso, o combate a discriminação religiosa, o racismo, o preconceito e a discriminação racial.
+**Art. 3º** O "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos" deverá contar com atividades culturais, sociais e políticas voltadas à promoção do diálogo inter-religioso, o combate a discriminação religiosa, o racismo, o preconceito e a discriminação racial.
 
 **Art. 4º** No "Dia da Umbanda - A Religião dos Caboclos, Baianos e Pretos Velhos", o Poder Público Municipal, através de sua Secretaria competente, desenvolverá atividades sobre a importância do diálogo inter-religioso, da luta contra a discriminação religiosa, da defesa dos direitos humanos, da luta contra o racismo, o preconceito e a discriminação racial.
 

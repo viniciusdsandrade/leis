@@ -23,7 +23,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica reconhecid a de Utilidade Pública a AS SOCIAÇÃO DE AMIGOS E MORADORES DE BEIRA MOLHADA, com sede e foro na cidade de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-s e as disposiçõ es em contrário .
 

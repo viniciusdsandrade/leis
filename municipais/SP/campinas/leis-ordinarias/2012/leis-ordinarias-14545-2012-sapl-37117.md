@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37117"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37117/37117_texto_integral.pdf"
 sha256_fonte: "1d4bd91a7c7cd3ae37bad36412aeaa2c5f6e63ea5fcc2f9dac9e8cc3e6f193db"
-sha256_texto: "34586d9ea41aa175baa03cf4da2fd28e1cda9ea9e74dfd2865524637281bd51e"
+sha256_texto: "ed23361bf0cf10b84c41ba5e42dac74af44df46d5274a9ae4955b3e5fdfd7359"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ Parágrafo Único O pagamento do preço do bem poderá ser efetivado na forma da
 
 **Art. 4º** O produto da venda da área objeto da presente lei será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal nº 4.851, de 15 de dezembro de 1978.
 
-**Art. 5º** As despesas decorrentes da venda autorizada por esta Lei ﬁcarão a cargo do adquirente.
+**Art. 5º** As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo do adquirente.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 

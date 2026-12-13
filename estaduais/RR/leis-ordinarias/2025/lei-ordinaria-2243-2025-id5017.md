@@ -45,7 +45,7 @@ IV - incluir nos avisos obrigatórios dados pelos motoristas, antes do início d
 
 V - ajustar as platafomlas de venda de passagemde fomaa a facilitar à passageirao acesso às infomiações necessáriaspara sua compra, dentro dos critérios estabelecidosna Lei.
 
-Art. 5' O descumprimento.das obrigações estabelecidasnesta Lei sujeitará a empresa concessionáriaa sanção prevista no CAPITULO XI - DAS INFRAÇOES E ]'ENALIDADES, do Regulamento do Transporte Coletivo Rodoviário Intemlunicipal de Passageirosdo Estado de Roraima aprovado pelo Decreto n' 27.449-E, de 19 de agosto de 2019, e suas posteriores alteraçõ-es.
+Art. 5' O descumprimento.das obrigações estabelecidasnesta Lei sujeitará a empresa concessionáriaa sanção prevista no CAPITULO XI - DAS INFRAÇOES E ]'ENALIDADES, do Regulamento do Transporte Coletivo Rodoviário Intemlunicipal de Passageirosdo Estado de Roraima aprovado pelo Decreto n' 27.449-E, de 19 de agosto de 2019, e suas posteriores alterações.
 
 Art. 6' O Poder Executivo poderá regulamentar esta Lei, indicando os aspectos necessários àsua aplicação.
 

@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.207, de 2 de Dezembro de 1959 Autoriza a concessão de sub venção ao Hospital Regional de Miseri- cordia e Hospital Maternidade de Pom - bal. Ò Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+LEI N. 2.207, de 2 de Dezembro de 1959 Autoriza a concessão de sub venção ao Hospital Regional de Misericordia e Hospital Maternidade de Pom - bal. Ò Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a o Hospital Regional de Misericórdia e llospital Maternidade de Pombal a subven- ção anual até 0$ 600.000,00 (seiscentos mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a o Hospital Regional de Misericórdia e llospital Maternidade de Pombal a subvenção anual até 0$ 600.000,00 (seiscentos mil cruzeiros).
 
 **Art. 2º** - O pagamento das subvenções a que se refere o artigo anterior será efetuado em prestações trimestrais, autorizando-se o Chefe do E xecutivo a abrir o necessário crédito à execução da presente Lei.
 

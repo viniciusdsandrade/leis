@@ -115,7 +115,7 @@ I - volume global atualizado da dívida existente; e
 
 II - volume de recebimentos no período com relação aos efetivos pagamentos.
 
-**Art. 18.** Na atualização dos cálculos das dívidas constantes da presente Lei, aplica- se o princípio da retroatividade benéfica para o devedor, em razão dos valores já pagos na amortização, permitindo tratamento diferenciado entre aquele que amortizou a dívida e aquele que não realizou qualquer pagamento.
+**Art. 18.** Na atualização dos cálculos das dívidas constantes da presente Lei, aplica-se o princípio da retroatividade benéfica para o devedor, em razão dos valores já pagos na amortização, permitindo tratamento diferenciado entre aquele que amortizou a dívida e aquele que não realizou qualquer pagamento.
 
 **Art. 19.** As Empresas ou Pessoas Físicas que não repactuarem suas dívidas ou estiverem inadimplentes não poderão ser contratadas pelo Estado ou lhe fornecer bens e serviços.
 

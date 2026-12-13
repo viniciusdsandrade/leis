@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12659"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12659/12659_texto_integral.pdf"
 sha256_fonte: "31e4251200d6a2ed1bf98ee39c0c0389e1be727b93eb6e843737af374bc9d3fb"
-sha256_texto: "7eca223bf31f46c253dbe62a78ba55a6206546e0d6a35df9ab7bac5a4a8ceeca"
+sha256_texto: "ed50c55d30b3ffaa236e25917a68561f1a5d30eab355217aad85c3f85cd30dd5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE A DENOMINAÇÃO DE CENTRO DE SAÚDE NO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, seu Presidente, promulgo nos termos do artigo 50, letra B; da Lei Orgânica do Município, de 30 de março de 1990, a Lei nº7025, de 15 de junho de 1992.
 
-**Artigo 1º** ­ Fica denominada “Simões Silveira Alves” o Centro de Saúde do Jardim Santa Lúcia.
+**Artigo 1º** - Fica denominada “Simões Silveira Alves” o Centro de Saúde do Jardim Santa Lúcia.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 MARCO ABI CHEDID Presidente
 

@@ -56,5 +56,3 @@ a) Sementes selecionadas para revenda ........... 39.811,70................ 39.8
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

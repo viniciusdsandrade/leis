@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.597 , de 28 de maio de 1992
 
-Reconhece de Utilidade Pública a Socie dade Comunitária Beneficente de Caapo- rã, com sede e foro na cidade de Caa- porã, neste Estado, e dá outras provi- dências.
+Reconhece de Utilidade Pública a Socie dade Comunitária Beneficente de Caaporã, com sede e foro na cidade de Caaporã, neste Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a SO- CIEDADE COMUNITÃRIA BENEFICENTE DE CAAPORÃ, com sede e foro na cida- de de Caaporã, neste Estado.
+**Art. 10** - Fica reconhecida de Utilidade Pública a SOCIEDADE COMUNITÃRIA BENEFICENTE DE CAAPORÃ, com sede e foro na cidade de Caaporã, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data da sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 28 de maio de 1992; 1040 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de maio de 1992; 1040 da Proclamação da República.
 
 ~ Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

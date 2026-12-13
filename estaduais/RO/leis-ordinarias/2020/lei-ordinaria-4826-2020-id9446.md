@@ -77,9 +77,9 @@ EFETUAR 11.025.26.122.2106.2428 TRANSFERÊNCIAS 4490 0100 17.035.696,69 VOLUNTÁ
 
 TOTAL R$ 167.601.393,28
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012954712 e o código CRC 34C55E7D. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14518819&inf… 3/4
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012954712 e o código CRC 34C55E7D. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14518819&inf… 3/4
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.300606/2020-05 SEI nº 0012954712
 

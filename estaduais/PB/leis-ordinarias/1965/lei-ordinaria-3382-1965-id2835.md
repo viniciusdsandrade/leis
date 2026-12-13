@@ -21,7 +21,7 @@ LEI N.° 3.382 , de 22 de de 1965 Dezembro Autoriza a abertura de créditos supl
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir créditos até ao máximo de @$ 600.000.000 (seiscentos milhões de cruzeiros), suplementares as dotações constantes da Lei n° 3.230, de 3 de dezembro de 1964, que orça a re- ceita e fixa a despesa do Estado, para o corrente exercício financeiro.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir créditos até ao máximo de @$ 600.000.000 (seiscentos milhões de cruzeiros), suplementares as dotações constantes da Lei n° 3.230, de 3 de dezembro de 1964, que orça a receita e fixa a despesa do Estado, para o corrente exercício financeiro.
 
 **Art. 28** - A presente Lei entra em vigor na data de sua publice ção, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1965.
 

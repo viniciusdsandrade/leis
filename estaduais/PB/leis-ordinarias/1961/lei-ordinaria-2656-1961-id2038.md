@@ -23,7 +23,7 @@ o Governador do Estado da Pararba: Faço saber que o Poder Legislativo decreta e
 
 ÁDt. lQ - Com os limites que lhe foram eetabeleoidos pela Lei n Q 1.198, de 2 de abril de 1955, - Divisão Adminis t rs-
 
-tiva e Judiciária do Estsdo - fica elevado à categoria de muni- cípio ( ••• VETADO) o atual distrito de Jurú, oom séde na vila de igual nome, erigida em cidade.
+tiva e Judiciária do Estsdo - fica elevado à categoria de município ( ••• VETADO) o atual distrito de Jurú, oom séde na vila de igual nome, erigida em cidade.
 
 **Art. 2** Q - Ficam criados:
 
@@ -51,7 +51,7 @@ prazo de dois (2) an08.
 
 Art . 42 - Será de sete (7) o número de Vereadores à Cãmara Municipal de Jurú.
 
-**Art. 52** - As eleições para Prefeito , Vice-Prefeit o e Vereadores do novo município realizar- se - ão em data designada pelo Tribunal Regional Eleitoral, de aoôrdo com a Legislação em
+**Art. 52** - As eleições para Prefeito , Vice-Prefeit o e Vereadores do novo município realizar-se - ão em data designada pelo Tribunal Regional Eleitoral, de aoôrdo com a Legislação em
 
 vigor . Ar t. 62 - Enquanto nao se verificarem as eleições p~
 
@@ -73,7 +73,7 @@ Art . 82 - A presente Lei entrará em vigor no dia 24 de outubro do corrente ano
 
 dará no dia 24 de dezembro, ..• (VE~~DO) .
 
-Art . 9 2 - Aplicar- se-á , em tudo o qu e for omisso nes
+Art . 9 2 - Aplicar-se-á , em tudo o qu e for omisso nes
 
 ta Lei , o que d i spusar a Le i Orgância dos Municí p ios, revogada s
 

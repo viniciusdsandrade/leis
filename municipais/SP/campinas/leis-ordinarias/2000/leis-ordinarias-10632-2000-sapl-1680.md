@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/1680"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/1680/1680_texto_integral.pdf"
 sha256_fonte: "be26d390c1503a3d0c382d79f2d4bad86d1d5e1a4b65d68124b2edc89737d043"
-sha256_texto: "d916981f309c6f32c303853ad07f76488d08499a879275b8fc3c1ebf9ea1180c"
+sha256_texto: "48e4408c3de66631d4cb673dea5ee383bd55af4036980e33d62cf564560e3827"
 baixado_em: "2026-10-22"
 ---
 
@@ -35,7 +35,7 @@ h) um representante do Conselho Municipal de Educação. (AC)
 
 **Art. 2º.** – Fica alterado o artigo 4º, “caput”, da Lei nº 9.772, de 15 de junho de 1998, que passa a vigorar com a seguinte redação:
 
-“Art. 4º. – O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério reunir- se-á trimestralmente e sua convocação extraordinária far-se-á por qualquer de seus membros e pelo Prefeito Municipal, por meio de comunicação escrita. (NR)
+“Art. 4º. – O Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério reunir-se-á trimestralmente e sua convocação extraordinária far-se-á por qualquer de seus membros e pelo Prefeito Municipal, por meio de comunicação escrita. (NR)
 
 .........................................................................................................”
 

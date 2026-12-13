@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49242"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49242/49242_texto_integral.pdf"
 sha256_fonte: "1cd710666f5ab2134ef4a3ab691b95b8e90d58a232891affd6efc17544c5f07d"
-sha256_texto: "b87c21ad8e3f36a0e197edb930bdd50e06fe38ff2692eeaa7ae091d6a15e5d04"
+sha256_texto: "97870f51823d76f8d44a780b90c8d4afaf4df61022aaaed1572e02dd9bf9d31b"
 baixado_em: "2026-10-21"
 ---
 
@@ -251,7 +251,7 @@ XXII - assegurar a partilha equilibrada dos recursos públicos da área cultural
 
 XXIII - articular e implantar políticas públicas que promovam a interação da cultura com as demais áreas, considerando seu papel estratégico no processo de desenvolvimento do indivíduo e, por consequência, do município;
 
-XXIV - promover o intercâmbio com os demais entes federados e instituições municipais para a formação, capacitação e circulação de bens e serviços culturais, viabilizando a cooperação técnica e a otimização dos recursos fi nanceiros e humanos disponíveis;
+XXIV - promover o intercâmbio com os demais entes federados e instituições municipais para a formação, capacitação e circulação de bens e serviços culturais, viabilizando a cooperação técnica e a otimização dos recursos financeiros e humanos disponíveis;
 
 XXV - criar indicadores para acompanhamento e avaliação das políticas públicas de cultura desenvolvidas no âmbito do Sistema Municipal de Cultura de Campinas;
 
@@ -339,7 +339,7 @@ XVII - fomentar a pesquisa histórica bem como a preservação, proteção e val
 
 XVIII - pesquisar, registrar, classificar e difundir a documentação e os acervos artísticos, culturais e históricos de interesse do município;
 
-XIX - estruturar e realizar cursos de formação e qualifi cação profi ssional nas áreas de criação, produção e gestão culturais;
+XIX - estruturar e realizar cursos de formação e qualificação profissional nas áreas de criação, produção e gestão culturais;
 
 XX - estimular o acesso aos eventos e às atividades bem como atuar na formação de hábitos culturais;
 
@@ -413,7 +413,7 @@ DOS INSTRUMENTOS DE GESTÃO
 
 **Art. 38.** Constituem-se em instrumentos de gestão do Sistema Municipal de Cultura de Campinas aqueles previstos no inciso III do art. 30 desta Lei.
 
-**Parágrafo único.** Os instrumentos de gestão do Sistema Municipal de Cultura de Campinas caracterizam-se como ferramentas de planejamento técnico e financeiro e de qualifi cação dos recursos humanos.
+**Parágrafo único.** Os instrumentos de gestão do Sistema Municipal de Cultura de Campinas caracterizam-se como ferramentas de planejamento técnico e financeiro e de qualificação dos recursos humanos.
 
 ##### Seção I
 
@@ -519,7 +519,7 @@ III - ampla publicidade e transparência para as informações declaradas e sist
 
 **Parágrafo único.** A Secretaria Municipal de Cultura poderá promover parcerias e convênios com instituições especializadas para a constituição e o aprimoramento do Sistema Municipal de Informações e Indicadores Culturais.
 
-**Art. 49.** Compete à Secretaria Municipal de Cultura monitorar e avaliar periodicamente o alcance e a efi cácia das diretrizes, metas e ações do Plano
+**Art. 49.** Compete à Secretaria Municipal de Cultura monitorar e avaliar periodicamente o alcance e a eficácia das diretrizes, metas e ações do Plano
 
 Municipal de Cultura de Campinas, com base nos dados do Sistema Municipal de Informações e Indicadores Culturais.
 

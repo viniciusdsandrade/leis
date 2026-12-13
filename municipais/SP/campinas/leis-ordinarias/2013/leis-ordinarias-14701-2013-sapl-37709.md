@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37709"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37709/37709_texto_integral.pdf"
 sha256_fonte: "b5266260e2f801c222a6ddac3e168c83ee0f93daaad8959c6b8e730ca09f4361"
-sha256_texto: "5ae6149bd7e23287a1397f0b2bb206a1535797cd97293736e2fd2c41dd4b0bc4"
+sha256_texto: "e59694c3c07ed210a270ba93021b7aaa1cfed9cbd13cdedc5afb2abb79722103"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,9 +31,9 @@ Art. 1º- Fica instituído, no âmbito da Secretaria Municipal de Cultura, o Pro
 
 Art. 2º- Compete à Secretaria Municipal de Cultura, por meio da Coordenadoria Setorial do Patrimônio Cultural - CSPC:
 
-I - conhecer, identifi car, inventariar e registrar as manifestações e expressões culturais da cidade como Bens do Patrimônio de Natureza Imaterial;
+I - conhecer, identificar, inventariar e registrar as manifestações e expressões culturais da cidade como Bens do Patrimônio de Natureza Imaterial;
 
-II - apoiar e fomentar os Bens do Patrimônio de Natureza Imaterial registrados, criando condições para a transmissão dos conhecimentos a eles relacionados no âmbito do Município, bem como qualifi car o contexto aos bens culturais visando à promoção de desenvolvimento local;
+II - apoiar e fomentar os Bens do Patrimônio de Natureza Imaterial registrados, criando condições para a transmissão dos conhecimentos a eles relacionados no âmbito do Município, bem como qualificar o contexto aos bens culturais visando à promoção de desenvolvimento local;
 
 III - criar incentivos para a promoção de uma rede de parceiros que possam contribuir para a realização dos objetivos do Programa, incluindo a participação dos detentores;
 
@@ -43,7 +43,7 @@ V - apoiar a realização de estudos e pesquisas relacionados ao tema do Patrim�
 
 VI - desenvolver programas de educação patrimonial visando à valorização e difusão do Patrimônio de Natureza Imaterial;
 
-VII - oferecer informação qualifi cada sobre o Patrimônio cultural em formato e linguagem acessíveis a diferentes públicos, como estudantes, moradores, gestores públicos, associações comunitárias, entre outros.
+VII - oferecer informação qualificada sobre o Patrimônio cultural em formato e linguagem acessíveis a diferentes públicos, como estudantes, moradores, gestores públicos, associações comunitárias, entre outros.
 
 Art. 3º- O registro de Bens Culturais de Natureza Imaterial de Campinas far-se-á em um dos seguintes livros:
 
@@ -55,9 +55,9 @@ III - Livro de Registro das Formas de Expressão, onde serão inscritas manifest
 
 IV - Livro de Registro dos Lugares, onde serão inscritos mercados, feiras, santuários, praças e demais espaços onde se concentram e reproduzem práticas culturais coletivas.
 
-§ 1º- Outros livros de registro poderão ser abertos para a inscrição de bens culturais de natureza imaterial que constituam patrimônio cultural de Campinas e não se enquadrem nos livros defi nidos nos incisos I a IV deste artigo.
+§ 1º- Outros livros de registro poderão ser abertos para a inscrição de bens culturais de natureza imaterial que constituam patrimônio cultural de Campinas e não se enquadrem nos livros definidos nos incisos I a IV deste artigo.
 
-§ 2º- Os livros fi carão sob os cuidados da Coordenadoria Setorial de Patrimônio Cultural,não podendo ser retirados para consulta.
+§ 2º- Os livros ficarão sob os cuidados da Coordenadoria Setorial de Patrimônio Cultural,não podendo ser retirados para consulta.
 
 Art. 4º- São partes legítimas para provocar o pedido de registro:
 
@@ -77,13 +77,13 @@ Art. 5º- As propostas para registro, acompanhadas de sua documentação técnic
 
 § 3º- Ultimada a instrução, a Coordenadoria Setorial do Patrimônio Cultural emitirá parecer acerca da proposta de registro e enviará o processo ao Conselho de Defesa do Patrimônio Cultural, para deliberação.
 
-§ 4º- O resultado será publicado no Diário Ofi cial do Município, para eventuais manifestações sobre o registro, no prazo de até trinta dias, contados da data da publicação.
+§ 4º- O resultado será publicado no Diário Oficial do Município, para eventuais manifestações sobre o registro, no prazo de até trinta dias, contados da data da publicação.
 
 Art. 6º- Aos bens registrados será concedido o título de “Patrimônio Cultural de Campinas”.
 
-Art. 7º- Constatado, ao longo do processo, que há interdependência entre o patrimônio cultural imaterial e o patrimônio cultural material e natural, poderá o CONDEPACC decidir pela abertura de processo de estudo de tombamento, visando a conferir proteção a espaços, lugares, objetos, documentos e edifi cações onde se reproduzem ou que servem de suporte para as práticas culturais de que se pretende o Registro.
+Art. 7º- Constatado, ao longo do processo, que há interdependência entre o patrimônio cultural imaterial e o patrimônio cultural material e natural, poderá o CONDEPACC decidir pela abertura de processo de estudo de tombamento, visando a conferir proteção a espaços, lugares, objetos, documentos e edificações onde se reproduzem ou que servem de suporte para as práticas culturais de que se pretende o Registro.
 
-Art. 8º- No caso de arquivamento, qualquer legitimado poderá solicitar nova manifestação técnica, desde que justifi cada e acompanhada de novos elementos de informação.
+Art. 8º- No caso de arquivamento, qualquer legitimado poderá solicitar nova manifestação técnica, desde que justificada e acompanhada de novos elementos de informação.
 
 **Parágrafo único** - Requerido o desarquivamento e não se vislumbrando novos elementos, poderá a própria análise técnica decidir pela manutenção do arquivamento.
 

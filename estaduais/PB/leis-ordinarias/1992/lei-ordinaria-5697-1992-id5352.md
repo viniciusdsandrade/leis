@@ -17,17 +17,17 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s .697 , de 23 de dezembro de 1992
 
-Reconhece de Utilidade Pública o Clu- be Recreativo e Assistencialista de Cabos e Soldados da Polícia Militar da Paraíba, e dá outras providências.
+Reconhece de Utilidade Pública o Clube Recreativo e Assistencialista de Cabos e Soldados da Polícia Militar da Paraíba, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública o CLUBE RECREATIVO E ASSISTENCIALISTA DE CABOS E SOLDADOS DA POLÍ- CIA MILITAR DA PARAÍBA, com sede e foro na cidade de Piancó, Esta do da Paraíba.
+Art. lQ - Fica reconhecida de Utilidade Pública o CLUBE RECREATIVO E ASSISTENCIALISTA DE CABOS E SOLDADOS DA POLÍCIA MILITAR DA PARAÍBA, com sede e foro na cidade de Piancó, Esta do da Paraíba.
 
 Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de dezembro de 1992; 104Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de dezembro de 1992; 104Q da Proclamação da República.
 
 GOVERNADOR EM
 

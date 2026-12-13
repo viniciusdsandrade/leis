@@ -45,11 +45,11 @@ Fl.02
 
 à Comarca de Sousa.
 
-**Art. 39** - A instalação do Município dar-se-á em 19 de janeiro, com a posse do Prefeito, Vice-Prefeito e Verea- dores, eleitos em pleito direto e simultâneo com os demais municí pios do País.
+**Art. 39** - A instalação do Município dar-se-á em 19 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municí pios do País.
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-se as disposições em con- trário.
+**Art. 59** - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 04 de abril de 1994;1069 da Proclamação da República.
 

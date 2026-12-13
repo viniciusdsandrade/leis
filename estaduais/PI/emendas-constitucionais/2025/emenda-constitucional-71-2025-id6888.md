@@ -25,9 +25,9 @@ EMENDA CONSTITUCIONAL Nº 71 DE 16 DE DEZEMBRO DE 2025 Altera os arts. 37 e 38-A
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-**Art. 1º** Ficam alterados os arts. 37 e 38-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Ar t. 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios ﬁnanceiros, com revisão após os cinco primeiros, nos termos do art. 38-A deste Ato das Disposições Constitucionais Transitórias.” (NR) “Art. 38-A. ..............................................................
+**Art. 1º** Ficam alterados os arts. 37 e 38-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Ar t. 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios financeiros, com revisão após os cinco primeiros, nos termos do art. 38-A deste Ato das Disposições Constitucionais Transitórias.” (NR) “Art. 38-A. ..............................................................
 
-**§ 1º** Os limites individualizados de que trata o caput serão ﬁxados da seguinte forma:
+**§ 1º** Os limites individualizados de que trata o caput serão fixados da seguinte forma:
 
 I - para os Poderes Executivo e Legislativo:
 
@@ -49,7 +49,7 @@ ANO XVII - N° 238 - Teresina(PI), 16 de dezembro de 2025.
 
 b) nos exercícios posteriores a 2027, equivalerá ao valor do limite referente ao exercício imediatamente anterior, corrigido nos termos do § 2º deste artigo.
 
-**§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geograﬁa e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
+**§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
 
 I - o crescimento real da despesa primária corrente não poderá ser inferior a 0,6% (seis décimos por cento) nem superior a 2,5% (dois e meio por cento) ao ano;
 
@@ -171,9 +171,9 @@ EMENDA CONSTITUCIONAL Nº 71 DE 16 DE DEZEMBRO DE 2025 Altera os arts. 37 e 38-A
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-**Art. 1º** Ficam alterados os arts. 37 e 38-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Art. 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios ﬁnanceiros, com revisão após os cinco primeiros, nos termos do art. 38-A deste Ato das Disposições Constitucionais Transitórias.” (NR) “Art. 38-A. ..............................................................
+**Art. 1º** Ficam alterados os arts. 37 e 38-A do Ato das Disposições Constitucionais Transitórias da Constituição do Estado do Piauí, na forma que segue: “Art. 37. Fica instituído o Novo Regime Fiscal no âmbito dos Orçamentos Fiscal e da Seguridade Social do Estado que vigorará por dez exercícios financeiros, com revisão após os cinco primeiros, nos termos do art. 38-A deste Ato das Disposições Constitucionais Transitórias.” (NR) “Art. 38-A. ..............................................................
 
-**§ 1º** Os limites individualizados de que trata o caput serão ﬁxados da seguinte forma:
+**§ 1º** Os limites individualizados de que trata o caput serão fixados da seguinte forma:
 
 I - para os Poderes Executivo e Legislativo:
 
@@ -189,7 +189,7 @@ SEGOV\_Proposição 0021670237 SEI 00017.003580/2025-74 / pg. 1
 
 b) nos exercícios posteriores a 2027, equivalerá ao valor do limite referente ao exercício imediatamente anterior, corrigido nos termos do § 2º deste artigo.
 
-**§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geograﬁa e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
+**§ 2º** Os limites individualizados de que trata este artigo serão corrigidos, a cada exercício, pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou por outro índice que vier a substituí-lo, considerados os valores apurados no período de doze meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, acrescidos de 70% (setenta por cento) da variação real da Receita Corrente Líquida (RCL), observados os seguintes parâmetros:
 
 I - o crescimento real da despesa primária corrente não poderá ser inferior a 0,6% (seis décimos por cento) nem superior a 2,5% (dois e meio por cento) ao ano;
 

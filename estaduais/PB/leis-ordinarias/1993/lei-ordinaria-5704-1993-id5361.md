@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de janeiro de 1993 ; 1050 da Proclamaç ão da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 08 de janeiro de 1993 ; 1050 da Proclamaç ão da República.
 
 ~0. HA LrW:(
 

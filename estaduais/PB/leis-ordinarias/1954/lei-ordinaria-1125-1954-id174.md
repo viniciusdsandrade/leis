@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA dezembro de 19 54
 
-LEI N. 1.125, de 28 de Cria padrões de vencimentos, fixa os vencimentos da Magistra- tura, da Justiça Militar do Esta do e do Ministerio Publico c da outras providencias.
+LEI N. 1.125, de 28 de Cria padrões de vencimentos, fixa os vencimentos da Magistratura, da Justiça Militar do Esta do e do Ministerio Publico c da outras providencias.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e em sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ I - No padrão Z, os cargos de Desembargador do Tribunal de Justiça e Procurado
 
 II - No padrão X, o cargo de Sub-Procurador Ge ral do Estado;
 
-III - No padrão V, os cargos de Juiz de Direito de Comarca de 38 entrância, Procurador Fiscal, Secretário do Tribu- nal de Justiça e Auditor da Justiça Militar;
+III - No padrão V, os cargos de Juiz de Direito de Comarca de 38 entrância, Procurador Fiscal, Secretário do Tribunal de Justiça e Auditor da Justiça Militar;
 
 IV - No padrão U, os cargos de Juiz de Direito de Comarca de 28 entrância, Promotor Público de comarca de 3ª en - trância, Procurador do Donínio do Bstado e Promotor da Justiça Mi- liter;
 
@@ -49,4 +49,4 @@ Lei serão paços a partir de 12 de Janeiro de 1955•
 
 Art. 6e - Fica o Poder Executivo autorizado, para atender às despesas decorrentes da execução da presente Lei, a abrir os créditos que se fizerem necessários, até o 11- mito de 0) 3.788.000,00 (três milhões, setecentos e oitenta oito mil cruzeiros).
 
-**Art. 7º** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 195l, 668 da Proclamação da Re- pública. mete
+**Art. 7º** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 195l, 668 da Proclamação da República. mete

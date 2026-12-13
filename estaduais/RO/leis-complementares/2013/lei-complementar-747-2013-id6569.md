@@ -185,7 +185,7 @@ e) aprovação em processo de avaliação dos conhecimentos necessários ao dese
 
 **§ 2º.** Os titulares da SEAS estabelecerão as regras do regime de plantão para o desempenho de atividades que exijam prestação de serviços de forma ininterrupta nas unidades que funcionam continuamente, conforme suas peculiaridades.
 
-**Art. 16.** Por interesse do serviço, a SEAS poderá utilizar o instituto de Banco de Horas, respeitando- se o limite de 40 (quarenta) horas semanais e o intervalo de descanso entre as jornadas, que será regulamenta através de Decreto do Chefe do Poder Executivo Estadual.
+**Art. 16.** Por interesse do serviço, a SEAS poderá utilizar o instituto de Banco de Horas, respeitando-se o limite de 40 (quarenta) horas semanais e o intervalo de descanso entre as jornadas, que será regulamenta através de Decreto do Chefe do Poder Executivo Estadual.
 
 #### CAPÍTULO IV DA REMUNERAÇÃO
 

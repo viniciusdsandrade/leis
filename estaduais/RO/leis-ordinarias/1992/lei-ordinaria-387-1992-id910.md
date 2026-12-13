@@ -37,13 +37,13 @@ II - submeter-se ã prova de habilitação por con curso na Academia de Polícia
 
 **Parágrafo único** - Os atuais despachantes cre •
 
-denciados pelo Departamento Estadual de Trânsito - DETRAN, fi cam isentos das exigências do item II.
+denciados pelo Departamento Estadual de Trânsito - DETRAN, ficam isentos das exigências do item II.
 
 Art. 4Q - os candidatos habilitados em concur so público receberão uma autorização provisória, com validade pelo período de 02 (dois) anos, correspondente ao estágio pro batório, a ser supervisionado pelo setor competente do Departa mento Estadual de Trânsito - DETRAN.
 
 § 1Q -Os atuais despachantes credenciados pe Io Departamento Estadual de Trânsito - DETRAN, ficam obriga dos a freqüentarem o Curso de Formação de Despachantes a ser realizado na Academia de Polícia Civil, devendo ser observado a freqüência mínima de 90% (noventa por cento) da carga hora ria de aulas a serem ministradas.
 
-§ 2Q - Cumpridas as formalidades previstas no parágrafo anterior, os despachantes aptos receberão o Certifi cado de Habilitação expedido pela Academia de Polícia Civil, habilitando-o a receber a Carteira Funcional junto ao Departa mento Estadual de Trânsito - DETRAN.
+§ 2Q - Cumpridas as formalidades previstas no parágrafo anterior, os despachantes aptos receberão o Certificado de Habilitação expedido pela Academia de Polícia Civil, habilitando-o a receber a Carteira Funcional junto ao Departa mento Estadual de Trânsito - DETRAN.
 
 **Art. 59** - O regulamento, o recebimento de re querimento e demais formalidades por ocasião de Concurso Pú blico à Categoria de Despachante fica sob a responsabilidade do Departamento Estadual de Trânsito - DETRAN, enquanto que a elaboração, aplicação e correção dos testes, além da devida análise de títulos, ficam sob total responsabilidade da Aca demia de Polícia Civil.
 

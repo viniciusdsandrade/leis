@@ -23,7 +23,7 @@ Excelentíssimo Senhor RAFAEL TAJRA FONTELES Governador do Estado do Piauí Pal�
 
 Senhor Governador,
 
-Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os ﬁns pertinentes, via original do Decreto Legislativo nº 946, de 08 de abril de 2025, que "Aprova a indicação da Sra. THAÍS DE ARAGÃO OLIVEIRA ARARIPE PALMEIRA DIAS para o cargo de Diretora-Geral da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI".
+Ao cumprimentá-lo, encaminho a Vossa Excelência, anexo, para seu conhecimento e os fins pertinentes, via original do Decreto Legislativo nº 946, de 08 de abril de 2025, que "Aprova a indicação da Sra. THAÍS DE ARAGÃO OLIVEIRA ARARIPE PALMEIRA DIAS para o cargo de Diretora-Geral da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI".
 
 Aproveito o ensejo para reiterar a Vossa Excelência protestos de especial consideração e elevado apreço.
 
@@ -45,7 +45,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 08 de abril de 2025.
 
-DECRETO LEGISLATIVO Nº 946 DE 08 DE ABRIL DE 2025​ Aprova a indicação da Sra. THAÍS DE ARAGÃO OLIVEIRA ARARIPE PALMEIRA DIAS para o cargo de Diretora-Geral da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI.
+DECRETO LEGISLATIVO Nº 946 DE 08 DE ABRIL DE 2025 Aprova a indicação da Sra. THAÍS DE ARAGÃO OLIVEIRA ARARIPE PALMEIRA DIAS para o cargo de Diretora-Geral da Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do disposto na Constituição do estado do Piauí, no Regimento Interno da Assembleia Legislativa do estado do Piauí e no art. 7° da Lei nº 7.049, de 16 de outubro de 2017, que criou a Agência de Regulação dos Serviços Públicos Delegados do estado do Piauí - AGRESPI, aprovou e eu, em obediência ao Regimento Interno desta Casa Legislativa, promulgo o seguinte:
 

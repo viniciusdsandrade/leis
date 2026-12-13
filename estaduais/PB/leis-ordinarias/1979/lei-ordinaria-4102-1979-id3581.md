@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.18** - Ficam criados,na estrutura da Superinten dência de Administração do Meio-Ambiente e dos Recursos Hídri cos da Parsíba - SUDEMA-PB.,órgão de regine especial subordinado a Secretaria dos Transportes e Obras, os cargos de provinento em comissão constantes do Anexo.
 
-**Art.2º** - Para atender as despesas decorrentes da aplicação desta Lei, fica o Poder Executivo sutorizado a abrir, no corrente exercício, o credito especial de cr$ 366.300,00(tresen- tos e sessenta e seis mil e tresentos cruzeiros).
+**Art.2º** - Para atender as despesas decorrentes da aplicação desta Lei, fica o Poder Executivo sutorizado a abrir, no corrente exercício, o credito especial de cr$ 366.300,00(tresentos e sessenta e seis mil e tresentos cruzeiros).
 
 **Art.30** - Revogadas as disposições em contrário, es ta Lei entra em vigor na data de sua publicação. Palécio do Governo do Estado da Paraíba, em J.Pessos, 15 de autubro de 1979, 918 da Proclamação da Repú- blice• . BURIT TARCISIO DE MIRANDA meide П058uена) Hermano Augusto de Almeida Osvaldo Trigueiro do Vale Marcos Ubiratan Pereira Guedes
 

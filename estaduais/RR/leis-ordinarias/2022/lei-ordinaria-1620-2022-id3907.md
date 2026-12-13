@@ -17,7 +17,7 @@ Roraima Assembleia Legislativa ---- O Poder do Pa\fo
 
 LEI N' 1.620, DE 14 DE JANEIRO DE 2022
 
-Autoriza o Poder Executivo a adotar as medidas específicas,como conceder bolsa- auxílio, e dá outras providências.
+Autoriza o Poder Executivo a adotar as medidas específicas,como conceder bolsa-auxílio, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 884, de 20 de fevereiro de 1955• Reconhece de utilidade pública a "Casa\_do Calvario" da cidade de Joao Pessoa.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte lei: Art. l° - Fica reconhecida como de utilidade pública a "Casa do Calvário", instalada no antigo Mosteiro de Sao Bento, na Capital do Estado.
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei: Art. l° - Fica reconhecida como de utilidade pública a "Casa do Calvário", instalada no antigo Mosteiro de Sao Bento, na Capital do Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 20 de fevereiro de 1953; 659 da Proclamação da Repú blica. Dia Maenfr
 

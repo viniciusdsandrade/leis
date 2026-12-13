@@ -41,9 +41,9 @@ I - notificação de advertência às fornecedoras de energia elétrica e água,
 
 Palácio do Governo do Estado de Rondônia, em 3 de maio de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/05/2021, às 17:04, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/05/2021, às 17:04, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017653837 e o código CRC 87E074DD.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017653837 e o código CRC 87E074DD.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=19685773&in… 1/2
 

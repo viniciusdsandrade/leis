@@ -43,7 +43,7 @@ IV – auxiliar o Estado na realização de investimentos em infraestrutura e no
 
 V – auxiliar o Estado na atividade de conservação e manutenção de seus bens;
 
-VI – colaborar, apoiar e viabilizar os projetos de concessão, de parcerias público- privadas, de locação de ativos e de outros instrumentos similares podendo, para tanto, assumir obrigações ou prestar garantias;
+VI – colaborar, apoiar e viabilizar os projetos de concessão, de parcerias público-privadas, de locação de ativos e de outros instrumentos similares podendo, para tanto, assumir obrigações ou prestar garantias;
 
 VII – participar de outras sociedades cujo objeto social seja compatível com suas finalidades; e
 
@@ -109,7 +109,7 @@ IX – outros bens e direitos de titularidade direta ou indireta do Estado.
 
 **§ 2º** Os recursos de fundos estaduais, uma vez incorporados ao FAP, serão discriminados e, para todos os efeitos, vinculados exclusivamente aos contratos de concessão, de parcerias público-privadas, de locação de ativos e de outros instrumentos similares de mesma natureza do respectivo fundo que motivaram sua vinculação e utilização, conforme disposto em suas respectivas normas instituidoras.
 
-**Art. 14.** Para fins de adimplemento das obrigações contraídas pelo Estado de Alagoas e por entidades da sua administração indireta em contratos de concessão, de parcerias público- privadas, de locação de ativos e de outros instrumentos similares, nos termos da Lei Estadual nº 6.972, de 2008, fica o agente financeiro responsável pelo repasse dos recursos do Fundo de Participação dos Estados e do Distrito Federal – FPE, autorizado a efetuar a transferência do valor correspondente a 12% (doze por cento) dos recursos financeiros oriundos desse Fundo, destinados ao Estado de Alagoas, para o FAP.
+**Art. 14.** Para fins de adimplemento das obrigações contraídas pelo Estado de Alagoas e por entidades da sua administração indireta em contratos de concessão, de parcerias público-privadas, de locação de ativos e de outros instrumentos similares, nos termos da Lei Estadual nº 6.972, de 2008, fica o agente financeiro responsável pelo repasse dos recursos do Fundo de Participação dos Estados e do Distrito Federal – FPE, autorizado a efetuar a transferência do valor correspondente a 12% (doze por cento) dos recursos financeiros oriundos desse Fundo, destinados ao Estado de Alagoas, para o FAP.
 
 **Parágrafo único.** Desde que integralmente pagas as obrigações financeiras assumidas pelo Estado de Alagoas e por entidades da sua administração indireta em contratos de concessão, de parcerias público-privadas, de locação de ativos e de outros instrumentos similares, os responsáveis pela gestão do FAP deverão ordenar a transferência, periodicamente, do saldo remanescente no FAP para a conta única do Tesouro Estadual.
 

@@ -25,17 +25,17 @@ DA NATUREZA E DOS FINS DO INSTITUTO
 
 **Art. 1º** - Fica criado, sob a forma de autarquia estadual, o Instituto de Dermatologia Tropical e Venereologia Alfredo da Mata com a. finalidade de prestar atendimento, a nível de Centro de Referência, a doenças dermatológicas e sexual mente transmissíveis; planejar, coordenar, supervisionar e avaliar as ações do Programa Estadual de Dermatologia Sanitária, bem como, desenvolver atividades técnico-cientificas no campo de pesquisa, ensino, treinamento e extensão.
 
-**Parágrafo único** - O Instituto será vincu-lado à Secretaria de Estado da Saúde, a nível de Gabinete do Secretário.
+**Parágrafo único** - O Instituto será vinculado à Secretaria de Estado da Saúde, a nível de Gabinete do Secretário.
 
 **Art. 2º** - O Instituto tem como funções básicas:
 
-I - Prestar assistência a doentes acometidos por doenças dermatológicas e sexualmente transmis-síveis;
+I - Prestar assistência a doentes acometidos por doenças dermatológicas e sexualmente transmissíveis;
 
 II - Colaborar juntamente com órgãos afins na elaboração e execução da política de saúde na área de Dermatologia Sanitária;
 
 III - Acompanhar e ampliar a assistência a doenças dermatológicas e sexualmente transmissíveis;
 
-IV - Promover a integração dos seus serviços com os das outras instituições regionais, nacio-nais e internacionais;
+IV - Promover a integração dos seus serviços com os das outras instituições regionais, nacionais e internacionais;
 
 V - Promover a realização de encontros, seminários, congressos, reuniões e outros conclaves para o aprofundamento dos estudos e problemas relacionados a dermatologia e doenças sexualmente transmissíveis;
 
@@ -91,9 +91,9 @@ III - ausência a. 04 (quatro) sessões ordinárias consecutivas, sem motivo jus
 
 IV - exercício de mandato político-partidário
 
-V - condenação judicial que comprometa a honorabilidade do mandato por sentença transi-tada em julgado.
+V - condenação judicial que comprometa a honorabilidade do mandato por sentença transitada em julgado.
 
-**Art. 7º** - O Conselho de Administração reunir-se-á, ordinariamente, no segundo mês de cada trimestre civil e, extraor-dinariamente, quando convocado pelo seu Presidente ou pela maioria de seus membros.
+**Art. 7º** - O Conselho de Administração reunir-se-á, ordinariamente, no segundo mês de cada trimestre civil e, extraordinariamente, quando convocado pelo seu Presidente ou pela maioria de seus membros.
 
 **Art. 8º** - As decisões do Conselho de Administração serão tomadas por maioria simples, cabendo ao seu Presidente o voto de qualidade nos casos de empate,
 
@@ -125,13 +125,13 @@ III - Manter devidamente informadas as autoridades competentes sobre o desempenh
 
 IV - Indicar, mediante consulta ao corpo técnico-administrativo, os ocupantes dos cargos de confiança e substitutos do Instituto;
 
-V - Participar das reuniões do Conselho de Admi-nistração fornecendo-lhe os elementos informativos de que necessi-tar;
+V - Participar das reuniões do Conselho de Administração fornecendo-lhe os elementos informativos de que necessitar;
 
 VI - Propor os planos de trabalho do Instituto e promover a execução dos que forem aprovadas pelo Conselho de Administração;
 
-VII - Praticar atos necessários à boa administração do Instituto, tais como: organizar-lhe os serviços, expedir nor-mas, instruções, ordens para a execução de trabalhos afetos ao Instituto; admitir, promover, transferir,remover, elogiar, punir e dispensar servidores; conceder férias e licenças; movimentar, juntamente com o chefe do Departamento Administrativo-Financeiro, depósitos bancários; promover o recebimento e o pagamento de contas; autorizar a aquisição de material;
+VII - Praticar atos necessários à boa administração do Instituto, tais como: organizar-lhe os serviços, expedir normas, instruções, ordens para a execução de trabalhos afetos ao Instituto; admitir, promover, transferir,remover, elogiar, punir e dispensar servidores; conceder férias e licenças; movimentar, juntamente com o chefe do Departamento Administrativo-Financeiro, depósitos bancários; promover o recebimento e o pagamento de contas; autorizar a aquisição de material;
 
-VIII - Enviar ao Tribunal de Contas do Estado, através do Conselho de Administração, até o dia 31 de março de cada ano, a prestação de contas e o relatório anual de atividades do Institu-to, relativos ao ano anterior;
+VIII - Enviar ao Tribunal de Contas do Estado, através do Conselho de Administração, até o dia 31 de março de cada ano, a prestação de contas e o relatório anual de atividades do Instituto, relativos ao ano anterior;
 
 IX - Enviar ao Conselho de Administração, até o dia 30 de novembro de cada ano, o plano de trabalho e a proposta orçamentária do Instituto para o exercício seguinte.
 
@@ -199,7 +199,7 @@ treinamento e extensão.
 
 **Art. 18** - O Quadro de Pessoal do Instituto, regido pe-lo Estatuto dos Funcionários Públicos Civis do Estado do Amazonas, será aprovado por Lei.
 
-**Art. 19** - O Instituto expedirá, no plano de sua compe-tência, os atos necessários a execução desta Lei.
+**Art. 19** - O Instituto expedirá, no plano de sua competência, os atos necessários a execução desta Lei.
 
 **Art. 20** - Para aplicação desta Lei, o Poder Executivo efetuará a transferência dos recursos do Orçamento da Secretaria de Estado da Saúde alocados ao C.D.T.V. "Alfredo da Mata".
 

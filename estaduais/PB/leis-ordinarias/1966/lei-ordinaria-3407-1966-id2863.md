@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - E o Governo do Estado autorizado a conceder os benefícios desta Lei ao Hospital e Maternidade "Maria Júlia Maranhão", de Araruna, à Maternidade "Violante Leite", de Piancó e à Maternidade "Ana Pa raguay", de Monteiro.
 
-**Art. 3º** - Entre em vigor esta Lei a partir de 19 de janei- ro de 1966. Palácio do Governo do Estado da Parafba, em João Pesaca,
+**Art. 3º** - Entre em vigor esta Lei a partir de 19 de janeiro de 1966. Palácio do Governo do Estado da Parafba, em João Pesaca,
 
 de jand ro de 1966; 789 da Proclamação da Repúbliça. egis
 

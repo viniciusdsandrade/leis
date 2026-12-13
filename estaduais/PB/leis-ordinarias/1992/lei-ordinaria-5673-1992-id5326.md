@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s .673 , de 19 de dezembro de 19 92
 
-Concede Título de Cidadão Parai- bano ao Dr. Severino Bezerra de Carvalho.
+Concede Título de Cidadão Paraibano ao Dr. Severino Bezerra de Carvalho.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lo- Fica concedido o título de cidadão Parai- bano ao Dr. SEVERINO BEZERRA DE CARVALHO.
+Art. lo- Fica concedido o título de cidadão Paraibano ao Dr. SEVERINO BEZERRA DE CARVALHO.
 
 Art. 20- Esta Lei entrará em vigor na data da sua publicação.
 

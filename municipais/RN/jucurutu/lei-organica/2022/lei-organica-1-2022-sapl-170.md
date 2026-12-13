@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jucurutu.rn.leg.br/norma/170"
 fonte_texto: "https://sapl.jucurutu.rn.leg.br/media/sapl/public/normajuridica/2022/170/emenda_a_lei_organica_fecam.pdf"
 sha256_fonte: "be07ef97a4b2e3a3d29e4313354973f6e186530078987f1275f4272de08d190e"
-sha256_texto: "10989854067d0e6f700eef757046e1641df3ee6875301db2bb7c87ca5e76951d"
+sha256_texto: "33f7c186f6ca29985155ca0c89968a6816055199481a21911f3f4b9099e91d53"
 baixado_em: "2026-10-15"
 ---
 
@@ -347,7 +347,7 @@ VIl - atendimento ao educando, em todas as etapas da educação básica, por mei
 
 **§ 1º** A lei dispõe sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos nacionais.
 
-**§ 2º** O Município protegerá as manifestações das culturas populares, indígenas e afro- brasileiras, e das de outros grupos participantes do processo civilizatório nacional.
+**§ 2º** O Município protegerá as manifestações das culturas populares, indígenas e afro-brasileiras, e das de outros grupos participantes do processo civilizatório nacional.
 
 **§ 3°** A lei estabelecerá o Plano Municipal de Cultura, de duração plurianual, visando ao desenvolvimento cultural do Município e à integração das ações do poder público que conduzem à: 1 - defesa e valorização do patrimônio cultural municipal;
 

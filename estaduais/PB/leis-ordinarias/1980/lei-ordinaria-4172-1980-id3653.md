@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1980 , de 12 de
 
-LEI N.° 4.172 setembro Reconhece de utilidade pública a Associação dos Servidores da Delegacia Re- gional do Trabalho na Paraíba - ASDERT, com sede nesta Capital.
+LEI N.° 4.172 setembro Reconhece de utilidade pública a Associação dos Servidores da Delegacia Regional do Trabalho na Paraíba - ASDERT, com sede nesta Capital.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

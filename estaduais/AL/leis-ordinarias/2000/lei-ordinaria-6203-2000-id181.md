@@ -55,23 +55,23 @@ Física da Maternidade Escola Santa Mônica
 
 4000.00 Despesas de Capital
 
-Obras e Instalações
+4590.51 Obras e Instalações
 
 41010.123640029.1 Reforma e Construção da Área Física do La 135.000,00
 
 boratório de Patologia Clínica
 
-Despesas de Capital
+4000.0 Despesas de Capital
 
-Obras e Instalações
+4590.51 Obras e Instalações
 
 41010.123640029.1 Reforma da Área Física para Implantação do 35.000,00
 
 Serviço de Verificação de Óbitos
 
-Despesas de Capital
+4000.0 Despesas de Capital
 
-Obras e Instalações
+4590.51 Obras e Instalações
 
 41010.123640029.1 Recuperação da Estrutura Física do Prédio da 621.074,00
 
@@ -81,17 +81,17 @@ de Alagoas Governador Lamenha Filho –
 
 UNCISAL
 
-Despesa de Capital
+4000.0 Despesa de Capital
 
-Obras e Instalações
+4590.51 Obras e Instalações
 
 41010.123640029.1 Recuperação do Prédio do Centro de Desen- 58.972,00
 
 volvimento de Recursos Humanos
 
-Despesas de Capital
+4000.0 Despesas de Capital
 
-Obras e Instalações
+4590.51 Obras e Instalações
 
 **Art. 2º** Serão utilizados na cobertura das despesas previstas nesta lei os recursos provenientes da anulação parcial de dotação orçamentária de Encargos Gerais do Estado – Recursos sob Supervisão da SEFAZ no Programa de Trabalho 27010.041260009.2101.0000 – Natureza da Despesa 3490.39 no valor de R$ 1.500.000,00 fonte de recursos (00).
 

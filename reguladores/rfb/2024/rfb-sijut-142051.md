@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142051
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142051/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142051"
-sha256_texto: "b7046d7f1c997de709e2e8f93abdc29290de89bb920aefeae1ada58242506c58"
+sha256_texto: "05b7d81d047503833c0b222893130c501b369eea0415967591c87d39285552c7"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98416, de 26 de novembro de 2024
@@ -92,7 +92,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 quesito 6, cuja pergunta é se a cadeira de rodas é manobrada pela ação das mãos sobre as rodas, a resposta foi que Sim, a cadeira de rodas é manobrada totalmente de forma manual, pois rodas pequenas requerem o auxílio de terceiros para deslocamento do usuário. Sendo assim, é pertinente transcrever trecho das Nesh da posição NCM/SH 87.13 a seguir: A presente posição compreende as cadeiras de rodas e outros veículos especialmente concebidos para o transporte de pessoas com incapacidade (doentes, paralíticos, mutilados, etc.), quer possuam ou não mecanismo de propulsão. Os veículos com mecanismo de propulsão são acionados geralmente quer por um motor, quer manualmente por meio de alavancas ou manivelas. Os outros veículos (cadeiras de rodas) destinam-se a ser empurrados manualmente ou a ser manobrados diretamente pelas pessoas com incapacidade, pela ação de suas mãos sobre as rodas. (...) (grifou-se)
 

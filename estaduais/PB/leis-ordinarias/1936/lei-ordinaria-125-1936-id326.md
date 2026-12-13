@@ -15,6 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 125 Restabelece a estacão fiscal de Con- ceição. A Ascembléa Legislativo Estado decreta e eu ancciono a lei sepuine :
+LEI N° 125 Restabelece a estacão fiscal de Conceição. A Ascembléa Legislativo Estado decreta e eu ancciono a lei sepuine :
 
 **Art. 1°** -- Fica o poder executivo autorizado a restabelecs a estaçãa fiscal de Conccição, comprebendendo aua antiga ciramsdipção fireal. Para occorrer ás despesas correspondentes fies o Cover- - Revoram-se as disposições em contrario. PALACIO DA REDEMPÇÃO. em Toa Pes, 33 de drambro de nas, AS dA Proclamação da RepubiCARGEIRO DE FICUEEEDO Isiro Gomes de Sara

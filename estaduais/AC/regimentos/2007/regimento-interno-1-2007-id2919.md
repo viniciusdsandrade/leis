@@ -317,7 +317,7 @@ Assembléia Legislativa do Estado do Acre 13
 
 **§ 5º** Tendo prestado compromisso uma vez, é o suplente de Deputado dispensado de fazê-lo novamente em convocações subseqüentes.
 
-**Art. 4º** Na terceira Sessão Preparatória, no dia 3 de fevereiro, sempre que possível sob a direção da Mesa anterior, realizar- se-á a eleição do Presidente, Vice-Presidentes e Secretários. (voltando a Assembléia a reunir-se a 15 de fevereiro, se dia útil, para o início da Sessão Legislativa)2.
+**Art. 4º** Na terceira Sessão Preparatória, no dia 3 de fevereiro, sempre que possível sob a direção da Mesa anterior, realizar-se-á a eleição do Presidente, Vice-Presidentes e Secretários. (voltando a Assembléia a reunir-se a 15 de fevereiro, se dia útil, para o início da Sessão Legislativa)2.
 
 **§ 1º** Na terceira Sessão Legislativa Ordinária de cada Legislatura, a primeira Sessão Preparatória, para verificação de quorum necessário à eleição da Mesa Diretora e seus substitutos, realizar-se-á no dia 1º de fevereiro. Havendo quorum, far-se-á a eleição do Presidente, Vice-Presidentes e Secretários. (voltando a Assembléia a reunir-se para o início da Sessão Legislativa normal no dia 15 de fevereiro).\*
 
@@ -329,7 +329,7 @@ Assembléia Legislativa do Estado do Acre 13
 
 **Art. 5º** A eleição dos membros da Mesa Diretora e seus substitutos, bem como o preenchimento de qualquer vaga, será feita por maioria absoluta de votos.
 
-**Parágrafo único.** Não sendo obtida maioria absoluta por quaisquer dos candidatos, concorrerão, em segunda votação, os dois mais votados na primeira, considerando-se eleito aquele que alcançar maioria simples. Em caso de empate na segunda votação, considerar- se-á eleito o mais idoso.
+**Parágrafo único.** Não sendo obtida maioria absoluta por quaisquer dos candidatos, concorrerão, em segunda votação, os dois mais votados na primeira, considerando-se eleito aquele que alcançar maioria simples. Em caso de empate na segunda votação, considerar-se-á eleito o mais idoso.
 
 **Art. 6º** A eleição da Mesa Diretora e seus substitutos ou o preenchimento de qualquer vaga far-se-á por votação nominal, observadas as seguintes exigências e formalidades:
 
@@ -351,7 +351,7 @@ V – O Secretário da Mesa anotará os nomes dos candidatos que receberem votos
 
 I - terminada a votação, o Presidente determinará ao Secretário a contagem dos votos para o cargo de Presidente e esse fará a proclamação do resultado;
 
-II - após conhecido o Presidente, por processo idêntico far- se-á a apuração dos votos para os demais cargos, observada a mesma ordem de votação; e
+II - após conhecido o Presidente, por processo idêntico far-se-á a apuração dos votos para os demais cargos, observada a mesma ordem de votação; e
 
 III - concluídos os trabalhos, o Presidente dará posse aos eleitos.
 
@@ -583,7 +583,7 @@ I – do 1º Secretário:
 
 a) receber e elaborar a correspondência da Assembléia;
 
-b) fazer recolher em boa ordem as proposições e apresentá- la oportunamente;
+b) fazer recolher em boa ordem as proposições e apresentá-la oportunamente;
 
 c) ler súmula de matéria constante do Expediente e despachá-la;
 
@@ -697,7 +697,7 @@ IX – Comissão de Legislação Participativa\*.
 
 **§ 1º** O número de membros das Comissões Permanentes será fixado no início da cada legislatura.
 
-**§ 2º** Será obrigatório o comparecimento do Deputado- membro aos trabalhos da comissão, sob pena de perda do jeton em caso de faltar cinco reuniões consecutivas sem justificação, cabendo- lhe ampla defesa.
+**§ 2º** Será obrigatório o comparecimento do Deputado- membro aos trabalhos da comissão, sob pena de perda do jeton em caso de faltar cinco reuniões consecutivas sem justificação, cabendo-lhe ampla defesa.
 
 **§ 3º** O suplente de Deputado não poderá ser eleito para os cargos da Mesa e nem para a Presidência ou Vice-Presidência de comissão.
 
@@ -1017,7 +1017,7 @@ IV – apreciar e votar proposições, salvo as que dependem de quorum especial.
 
 **§ 1º** A Comissão de Representação Externa será integrada, sempre, por pelo menos um membro da Mesa Diretora, que exercerá a função de Presidente da mesma.
 
-**§ 2º** Quando a execução de seus objetivos implicar ônus para a Assembléia a comissão poderá ser criada se a Mesa manifestar- se favoravelmente.
+**§ 2º** Quando a execução de seus objetivos implicar ônus para a Assembléia a comissão poderá ser criada se a Mesa manifestar-se favoravelmente.
 
 ##### Seção IV Do Órgão Diretivo das Comissões
 
@@ -1527,7 +1527,7 @@ desvinculação de partido, será revista a composição das comissões, mediant
 
 **§ 8º** A agremiação integrante de um bloco parlamentar não poderá fazer parte de outro concomitantemente.
 
-**Art. 90.** Constitui maioria o partido ou bloco parlamentar integrado pela maioria absoluta dos membros da Casa, considerando- se minoria a representação imediatamente inferior, desde que, em relação ao Governo, expresse posição diversa da maioria.
+**Art. 90.** Constitui maioria o partido ou bloco parlamentar integrado pela maioria absoluta dos membros da Casa, considerando-se minoria a representação imediatamente inferior, desde que, em relação ao Governo, expresse posição diversa da maioria.
 
 **Parágrafo único.** Se nenhuma representação atingir a maioria absoluta assume as funções regimentais e constitucionais da maioria o partido ou bloco parlamentar que tiver o maior número de representantes.
 
@@ -1841,7 +1841,7 @@ III – quando presente menos de um terço de seus membros.
 
 **Art. 121.** As comemorações de qualquer espécie só poderão ser realizadas ou prestadas pela Assembléia com a aprovação, no mínimo, da maioria absoluta dos Deputados.
 
-**Parágrafo único.** Só poderão usar a palavra em tais ocasiões, no máximo, o autor do requerimento e um representante da maioria, minoria e de cada bloco parlamentar constituído, assegurando- se, neste caso, ao primeiro, o tempo de vinte minutos, e de dez minutos aos demais, vedada a inscrição ou pedido de fala “pela ordem”.
+**Parágrafo único.** Só poderão usar a palavra em tais ocasiões, no máximo, o autor do requerimento e um representante da maioria, minoria e de cada bloco parlamentar constituído, assegurando-se, neste caso, ao primeiro, o tempo de vinte minutos, e de dez minutos aos demais, vedada a inscrição ou pedido de fala “pela ordem”.
 
 **Art. 122.** Para manutenção da ordem, observar-se-ão as seguintes regras:
 
@@ -1937,7 +1937,7 @@ Assembléia Legislativa do Estado do Acre 61
 
 **§ 1º** O tempo do Grande Expediente é reservado às representações partidárias e blocos parlamentares, de acordo com a escala que será organizada no início de cada legislatura, pela Presidência, cabendo às respectivas lideranças a inscrição dos oradores.
 
-**§ 2º** Na elaboração da escala referida neste artigo, aplica- se o princípio da proporcionalidade.
+**§ 2º** Na elaboração da escala referida neste artigo, aplica-se o princípio da proporcionalidade.
 
 **§ 3º** Será permitida a inversão dos horários, desde que o partido detentor daquele tempo concorde.
 
@@ -1955,7 +1955,7 @@ Assembléia Legislativa do Estado do Acre 61
 
 62 Regimento Interno
 
-**§ 2º** Quando houver número legal para deliberar, passar- se-á, imediatamente, à votação dos itens cuja discussão tenha sido encerrada, interrompendo o orador.
+**§ 2º** Quando houver número legal para deliberar, passar-se-á, imediatamente, à votação dos itens cuja discussão tenha sido encerrada, interrompendo o orador.
 
 **§ 3º** É lícito a qualquer Deputado, ao ser declarada aberta a Ordem do Dia, solicitar verificação de quorum.
 
@@ -2481,7 +2481,7 @@ capítulo serão automaticamente deferidos pelo Presidente, desde que assinados 
 
 Assembléia Legislativa do Estado do Acre 77
 
-**Art. 185.** Admitir-se-á subemenda à emenda. A subemenda só poderá ser apresentada por comissão, no seu parecer, e classificar- se-á, por sua vez, em supressiva, substitutiva, aditiva e modificativa.
+**Art. 185.** Admitir-se-á subemenda à emenda. A subemenda só poderá ser apresentada por comissão, no seu parecer, e classificar-se-á, por sua vez, em supressiva, substitutiva, aditiva e modificativa.
 
 **Art. 186.** Não serão aceitas emendas, subemendas ou substitutivos que não tenham relação direta e imediata com a matéria da proposição principal.
 
@@ -3171,7 +3171,7 @@ III - serão reunidas, obrigatoriamente, por ordem numérica, e terão um só pa
 
 #### CAPÍTULO VI Do Pronunciamento da Assembléia Sobre Escolha de Autoridade
 
-**Art. 272.** No pronunciamento da Assembléia sobre as escolhas a que se refere o art. 44 da Constituição Estadual, observar- se-ão as seguintes normas:
+**Art. 272.** No pronunciamento da Assembléia sobre as escolhas a que se refere o art. 44 da Constituição Estadual, observar-se-ão as seguintes normas:
 
 I - no caso do art. 63, parágrafo único, inciso I da Constituição Estadual, a Mensagem Governamental deverá ser acompanhada de amplos esclarecimentos sobre o indicado e, também, do seu curriculum vitae e documentos que o comprovem;
 
@@ -3255,7 +3255,7 @@ título eleitoral;
 
 II – as listas de assinaturas serão organizadas por município, em formulário padronizado pela Assembléia Legislativa;
 
-III – será lícito à entidade da sociedade civil patrocinar a apresentação de projeto de lei de iniciativa popular, responsabilizando- se, inclusive, pela coleta das assinaturas;
+III – será lícito à entidade da sociedade civil patrocinar a apresentação de projeto de lei de iniciativa popular, responsabilizando-se, inclusive, pela coleta das assinaturas;
 
 IV – o projeto será instruído de certidão da Justiça Eleitoral quanto ao contingente de eleitores hábeis alistados em cada município, aceitando-se, para esse fim, os dados referentes ao ano anterior, se não disponíveis outros mais recentes;
 
@@ -3297,7 +3297,7 @@ Assembléia Legislativa do Estado do Acre 103
 
 **§ 2°** O convidado deverá limitar-se ao tema ou questão em debate e disporá, para tanto, de vinte minutos, prorrogáveis a juízo da comissão, não podendo ser aparteado.
 
-**§ 3°** Caso o expositor se desvie do assunto ou perturbe a ordem dos trabalhos, o Presidente da comissão poderá adverti-lo, cassar- lhe a palavra ou determinar a sua retirada do recinto.
+**§ 3°** Caso o expositor se desvie do assunto ou perturbe a ordem dos trabalhos, o Presidente da comissão poderá adverti-lo, cassar-lhe a palavra ou determinar a sua retirada do recinto.
 
 **§ 4°** A parte convidada poderá valer-se de assessores credenciados, se para tal fim tiver obtido o consentimento do Presidente da comissão.
 
@@ -3479,7 +3479,7 @@ Assembléia Legislativa do Estado do Acre 109
 
 ### TÍTULO XIII Da Convocação Extraordinária da Assembléia
 
-**Art. 308.** A convocação extraordinária da Assembléia far- se-á:
+**Art. 308.** A convocação extraordinária da Assembléia far-se-á:
 
 I – pelo Presidente da Assembléia Legislativa:
 

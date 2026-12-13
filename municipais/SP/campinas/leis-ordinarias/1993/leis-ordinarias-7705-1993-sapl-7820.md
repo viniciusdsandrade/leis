@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7820"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7820/7820_texto_integral.pdf"
 sha256_fonte: "28afbdf1147c166f0f316eed8aa7393d5a0a2386b0e1c63b063de04803c44f8d"
-sha256_texto: "66e99a008fa4e54c0ed366afe6c292a82441313786d343386501ae7a088ab196"
+sha256_texto: "604588ad68d4d0c0106fbdca2a9024a19960313d2c39cb3479a2c15e66350ecb"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA AMÉLIA PEREIRA DE MELO, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Amélia Pereira de Melo, rua 18 do Parque Residencial Vila União, com início na Rua 20 e término na Rua 13 do mesmo loteamento:
+**Artigo 1º** - Fica denominada Rua Amélia Pereira de Melo, rua 18 do Parque Residencial Vila União, com início na Rua 20 e término na Rua 13 do mesmo loteamento:
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas em disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Dezembro de 1993.
 

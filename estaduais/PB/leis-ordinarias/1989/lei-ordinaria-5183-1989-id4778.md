@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública a Associação Promocional do Ancião D. Licota 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lO - Fica reconhecida de Utilidade Pública a Associa- ção Promocional do Ancião D. Licota Carneiro da Cunha Mareja ASPA- Santa Rita-Pb.
+Art. lO - Fica reconhecida de Utilidade Pública a Associação Promocional do Ancião D. Licota Carneiro da Cunha Mareja ASPA- Santa Rita-Pb.
 
 **Art. 20** - A presente Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário.
 

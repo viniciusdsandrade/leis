@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144105
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144105/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144105"
-sha256_texto: "64c662c0fef0417b40041bbd74b1fcdef51a66f8033ec461ebebee832ef968fd"
+sha256_texto: "5754d92afd44862efabee11bc481cfccb790a354dc39d584e276d58b60b18a3d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98107, de 28 de abril de 2025
@@ -76,11 +76,11 @@ c) Os artigos das posições 83.01, 83.02, 83.08 ou 83.10, bem como as molduras 
 
 (grifou-se)
 
-11. Assim, afastada a possibilidade de classificação do produto objeto desta consulta na Seção XVII, direciona-se a investigação classificatória para a Seção XV e, neste ponto, cumpre notar que, considerando que o latão é uma liga metálica de cobre e zinco e que aço, níquel, cobre e zinco são metais comuns, conforme Nota 3 da Seção XV da NCM/SH, abaixo reproduzida, o produto em questão é constituído, majoritariamente, por metais comuns. Por conseguinte, inicia- se a investigação classificatória pela referida Seção XV, que reúne os Capítulos 72 a 83 para tratar dos metais comuns e de suas obras. Nota 3 da Seção XV da NCM/SH:
+11. Assim, afastada a possibilidade de classificação do produto objeto desta consulta na Seção XVII, direciona-se a investigação classificatória para a Seção XV e, neste ponto, cumpre notar que, considerando que o latão é uma liga metálica de cobre e zinco e que aço, níquel, cobre e zinco são metais comuns, conforme Nota 3 da Seção XV da NCM/SH, abaixo reproduzida, o produto em questão é constituído, majoritariamente, por metais comuns. Por conseguinte, inicia-se a investigação classificatória pela referida Seção XV, que reúne os Capítulos 72 a 83 para tratar dos metais comuns e de suas obras. Nota 3 da Seção XV da NCM/SH:
 
 Na Nomenclatura, consideram-se "metais comuns": ferro fundido, ferro e aço, cobre, níquel, alumínio, chumbo, zinco, estanho, tungstênio (volfrâmio), molibdênio, tântalo, magnésio, cobalto, bismuto, cádmio, titânio, zircônio, antimônio, manganês, berílio, cromo, germânio, vanádio, gálio, háfnio (céltio), índio, nióbio (colômbio), rênio e o tálio.
 
-(grifou-se) 12. Em princípio, uma vez que, no artigo em exame, há predominância do aço, poder- se-ia eleger o Capítulo 73, que cuida das obras de ferro fundido, ferro ou aço, para buscar abrigo para tal artigo na NCM/SH e, no mencionado Capítulo, apenas a posição residual NCM/SH 73.26 estaria apta a fornecer esse abrigo. 13. Ocorre, todavia, que as Nesh do Capítulo 73, em suas Considerações Gerais, preconiza que as obras abrigadas na posição NCM/SH 73.26 são aquelas não referidas nos Capítulos 82 ou 83, nem em outros Capítulos da Nomenclatura, conforme teor a seguir transcrito: O presente Capítulo abrange, nas posições 73.01 a 73.24, um certo número de obras bem determinadas e, nas posições 73.25 e 73.26, um conjunto de obras não referidas nos Capítulos 82 ou 83 nem incluídas noutros Capítulos da Nomenclatura, de ferro fundido (tal como definido na Nota 1 do presente Capítulo), ferro ou aço.
+(grifou-se) 12. Em princípio, uma vez que, no artigo em exame, há predominância do aço, poder-se-ia eleger o Capítulo 73, que cuida das obras de ferro fundido, ferro ou aço, para buscar abrigo para tal artigo na NCM/SH e, no mencionado Capítulo, apenas a posição residual NCM/SH 73.26 estaria apta a fornecer esse abrigo. 13. Ocorre, todavia, que as Nesh do Capítulo 73, em suas Considerações Gerais, preconiza que as obras abrigadas na posição NCM/SH 73.26 são aquelas não referidas nos Capítulos 82 ou 83, nem em outros Capítulos da Nomenclatura, conforme teor a seguir transcrito: O presente Capítulo abrange, nas posições 73.01 a 73.24, um certo número de obras bem determinadas e, nas posições 73.25 e 73.26, um conjunto de obras não referidas nos Capítulos 82 ou 83 nem incluídas noutros Capítulos da Nomenclatura, de ferro fundido (tal como definido na Nota 1 do presente Capítulo), ferro ou aço.
 
 (grifou-se) 14. Assim sendo, cumpre investigar os outros Capítulos que podem acenar com possível abrigo para o produto de que aqui se cuida. Nesse ponto, não obstante a natureza meramente indicativa dos títulos de Capítulo, é o Capítulo 83, que alcança obras diversas de metais comuns, que se apresenta para se iniciar essa investigação, cabendo aqui, focalizar as Nesh desse
 

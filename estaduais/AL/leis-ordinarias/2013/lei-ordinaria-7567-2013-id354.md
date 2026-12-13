@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7567"
 data: 2013-12-18
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS APOSENTADOS, PENSIONISTAS E IDOSOS DE MACEIÓ &#8211; AAPIM/AL."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS APOSENTADOS, PENSIONISTAS E IDOSOS DE MACEIÓ – AAPIM/AL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/354"

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.quixaba.pb.leg.br/norma/10"
 fonte_texto: "https://sapl.quixaba.pb.leg.br/media/sapl/public/normajuridica/1986/10/lei_organica.pdf"
 sha256_fonte: "a4e0199eaf4b5341efad64e39b299fb7e06cf57b276b7e50341408a74ebdd11d"
-sha256_texto: "9f9d0db086f05b08a605c0309c31782e6ea1b507a5492e4f7f4a5e42aa40356f"
+sha256_texto: "931cfdb607f74cec064d9c6ed04f3f6eff7c576d79bae05b6ee2d57d576ebbe3"
 baixado_em: "2026-10-15"
 ---
 
@@ -63,7 +63,7 @@ Art. 4^ - A sede do Município dá-lhe o nome e tem aca~ goria de cidade.
 
 ' SEÇÃO II Da Divisão Administrativa de Município
 
-**Art. 52** - 0 Município poderá dividir-se para fins admi nistrativos em Distritos a serem criados, organizados, suprimi- dos ou fundidos por Lei, após consulta plebiscitaria à popula ção diretamente interessada observada a legislação Estadual e c atendimento aos requisitos estabelecidos no Art. 62 desta Lei \* Orgânica. \*
+**Art. 52** - 0 Município poderá dividir-se para fins admi nistrativos em Distritos a serem criados, organizados, suprimidos ou fundidos por Lei, após consulta plebiscitaria à popula ção diretamente interessada observada a legislação Estadual e c atendimento aos requisitos estabelecidos no Art. 62 desta Lei \* Orgânica. \*
 
 **§ 12** - A criação ao Distrito poderá efetuar-se mediante» , fusão de dois ou mais Distritos que serão suprimidos, sendo di3 pensada, nessa hipótese, averificação dos requisitos do Axt.6~ desta Lei Orgânica.
 
@@ -83,7 +83,7 @@ a) Declaração fornecida pelo Instituto Bradileiro de G-eo grafia e Estatístic
 
 b) Certidão, emitida pelo Tribunal Begional Eleitoral, » certificando o número de eleitores: • •
 
-c) Certidão, emitida pelo Agente Municipal de Estatísti ca ou pela repartição fiscal do'Município, certificando o nume- ro pr' ^nT^^^oc
+c) Certidão, emitida pelo Agente Municipal de Estatísti ca ou pela repartição fiscal do'Município, certificando o numero pr' ^nT^^^oc
 
 PKEFEiTÜKA .^ MUNICIPAL DE yiMAM DIA / / JORNAL OFICIAL DO MUNICÍPIO
 
@@ -261,7 +261,7 @@ VII - preservas as florestas, a fauna e a flora:
 
 VIII - fomentar a produção agropecuária e organizar o abas tecimento alimentar;
 
-IX - promover programas de construção de moradias e.a me lhoria das condições habitacionais e de saneamento básico: 3 - combater as causas da pobreza e os fatores de margi- nalização, promovendo a integração social doe setores desfavore cidos:
+IX - promover programas de construção de moradias e.a me lhoria das condições habitacionais e de saneamento básico: 3 - combater as causas da pobreza e os fatores de marginalização, promovendo a integração social doe setores desfavore cidos:
 
 n - Pegistrar, acompanhar e fiscalizar as concessões de direitos de pesquisas e exploração de recursos hídricos e mine rais cm seu. território;
 
@@ -317,7 +317,7 @@ S 1£ -A vedação do inciso XLT, "a", e extensiva às autar quiar eàs fundaç�
 
 §, 2S - Ac vedações do inciso XEU, na", e do parágrafo ' anterior, não se aplicam ao patrimônio, à renda e aos serviços' relacionados cem exploração de atividades econômicas regidas xie Ias normas aplicáveis a empreendimentos privados, em que haja : contraprectação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador da obrigação de pagar impos tos relativamente ao bem imóvel;
 
-§ 3-2 - As vedações expressas no inciso ZIII, "b" e "c",1 compreendem somente o patrimônio, à renda e os serviços relacio nados com as finalidades essenciais das •entidades nelas mencio- nadas;
+§ 3-2 - As vedações expressas no inciso ZIII, "b" e "c",1 compreendem somente o patrimônio, à renda e os serviços relacio nados com as finalidades essenciais das •entidades nelas mencionadas;
 
 5 4- - As vedações c:raressas nos incisos ZIT e TTTT ce\_ rão rcgulamentadaa em Lei Complementar Federal.
 
@@ -605,7 +605,7 @@ III - Zelar pela observância da Lei Orgânica e dos direi-' tos e garantias ind
 
 XV - Autorizar o Prefeito a ausentar-se do Município por mais de 15 (quinze) dias;
 
-V - Convocar extraordinariamente a Câmara em caso de ur- gência ou. interesse relevant e:
+V - Convocar extraordinariamente a Câmara em caso de urgência ou. interesse relevant e:
 
 **§ 12** - A Comissão Representativa, constituída por número ímpar de Vereadores, será presidida pelo Presidente da Câmara.
 
@@ -731,9 +731,9 @@ ES1AUU 1>A f A K A J J) A r -' • ~v .v. ."....
 
 . +vr -< Wx
 
-parte inconstitucional ou contrário ao interesse público vetá- lo-á total ou parcialmente, no praso de 15 (quinze) dias úteis contados da data do recebimento, só podendo ser rejeitado pelo voto da maioria de 2/3 (dois«terços) dos vereadores, em escru tínio secreto. (J 22 - 0 Veto parcial somente abrangerá texto integral1 do artigo, de parágrafo, de inciso ou de alínea.
+parte inconstitucional ou contrário ao interesse público vetá-lo-á total ou parcialmente, no praso de 15 (quinze) dias úteis contados da data do recebimento, só podendo ser rejeitado pelo voto da maioria de 2/3 (dois«terços) dos vereadores, em escru tínio secreto. (J 22 - 0 Veto parcial somente abrangerá texto integral1 do artigo, de parágrafo, de inciso ou de alínea.
 
-§ 3- - Lecorrido o prazo do parágrafo anterior, o silen cio do Prefeito importará sanção, £ 42 - A apreciação do veto pelo Plenário da Câmara se rá dentro de 3C (trinta) dias a contar do seu recebimento, ex uma só discussão e votação con parecer ou sen ele, •consideran- do-sc rejeitado pelo voto de 2/3 (dois terços) dos Vereadores,, en escrutínio secrexo.
+§ 3- - Lecorrido o prazo do parágrafo anterior, o silen cio do Prefeito importará sanção, £ 42 - A apreciação do veto pelo Plenário da Câmara se rá dentro de 3C (trinta) dias a contar do seu recebimento, ex uma só discussão e votação con parecer ou sen ele, •considerando-sc rejeitado pelo voto de 2/3 (dois terços) dos Vereadores,, en escrutínio secrexo.
 
 **§ 52** - Rejeitado o vete, será o projeto enviado ao Pre feito para a promulgação.
 
@@ -757,7 +757,7 @@ JZ&&&4Í
 
 c-.en-xu.^ -oela ^ Câmara municipal, mediar • n ., r.^o+oT-.n- re controle interno do te controle esteao, e pelos sxstema. ae 2::ecutivc, instituídos em lei. r ao - Ocontrole externo da Csmam.- ^en. c-cro\_-u „ ,{•% -, 0 J£C "ira.-emanai- .-p . e -n-n—• ^oni>.—-» do u.u 3stado -jkjwuu ou írgão ^ estadual a que ""^-•^ <-ssa incumbência, e compreenderá a apreciação ~ -j. e« ci~ da~ <-o"-tas do Irezsito r-.~ "r>~=> \*..c•=>.-. da a\*- Câmara, ^u , o acompanhamento ~ \TM7.^\_ „...CPÍ^ c orçaxentárias do Ilunicípio, o de-' j-j. -.« « .es-.r--r.or-i— c oresmen"3ana,De\_ ,.vn r--«~ -c—oca de auditoria ii^w—^ ^-\* ^,~x— An- —•,-Jinistradorca e ccmais re.- como o julgamento aaa coi,.-- ao.- . -i ^onsáveis ncr bens e valores públicos. » 27 \_ As contas do Prefeito e da Câmara Iteicipel, prer ,Tnn„xc ^p-^c iulradas nela ia\*..- ru. a.— -j-u ^ \
 
-+ \* ci^-s senta; «\_ -\*?- ^^ oc recebimento -^-^ ao parecer prevxo ao &»- - . ~ Vpi^.,ni . r^e for atribuída essa incumoencia, Contas ou Órgão Pso^.a± - ^.e xo consideranao-se ,.o^^ -o- tensos -ulg^c..- no. «e-j-u- das conclusões desse pare- cer, se não 'houver deliberação dentro desse praso.
++ \* ci^-s senta; «\_ -\*?- ^^ oc recebimento -^-^ ao parecer prevxo ao &»- - . ~ Vpi^.,ni . r^e for atribuída essa incumoencia, Contas ou Órgão Pso^.a± - ^.e xo consideranao-se ,.o^^ -o- tensos -ulg^c..- no. «e-j-u- das conclusões desse parecer, se não 'houver deliberação dentro desse praso.
 
 K F T A MO DA P A R A I Ti A FI.f". 1»1n
 
@@ -769,11 +769,11 @@ ji^^» JvjíaNkl. Ui-iUAL üü iVlüNiÜlMU
 
 Art. 55- - C E::ecutivc manterá sistema qe controle inter no, a fim de:
 
-I - Criar zor.C.zr.ccc indispensáveir para assegurar a efi- cácia ao ccmtro-c c:rtemo c regule- ia— e .. :c—.^u-Çw-o a—:u<— -j-r-% p r~ •-» PpcT.esa.
+I - Criar zor.C.zr.ccc indispensáveir para assegurar a eficácia ao ccmtro-c c:rtemo c regule- ia— e .. :c—.^u-Çw-o a—:u<— -j-r-% p r~ •-» PpcT.esa.
 
 II - Aconpmàiar aa cnccuçõcs de programas de trabalho e ' de orç ament o;
 
-III - Avaliar os resultados' alcançados pelos administrado- res:
+III - Avaliar os resultados' alcançados pelos administradores:
 
 TV - Verificar a e::ecnção dos contratos.
 
@@ -795,7 +795,7 @@ C- "único - Lcccra-idca lC(dcs) dias da data fi:aada para a nosae, o Prefeita o
 
 Art. 60-- - Substituirá o Prefeito, no caso de impeclimen te, c succder-lhe-á, o Yice-Prefcito. Mi - C Yice-Prefeito não poderá se recusar a substi-' tuir o Prefeito, sob pena de eirtinção de mandato. •^2-^-0 Yice-Prefeito, aicr de outras atribuições que lhe foren conferidas por lei, a.u::iliará o Prefeito, sempre que ela for convocado para missões especiais.
 
-Art. 61^ - Em caso de iiapedimanuC do Prefeito e do Yic£ Prefeito, ou vacância do Cargo assumirá a administração municí\_ pai o Presidente da Câmara. 5 Único - C Presidente da Câmara rec-asando-se, por qual ruer motivo, a assumir o cargo de Frcfeito, renunciará, incon- tinente, â sua função de dirigente do Legislativo, ensejando,' assim, a eleição de outro membro para ocupar, comoi Presidente' da Câmara, a Chefia do Poder Emecutivc.
+Art. 61^ - Em caso de iiapedimanuC do Prefeito e do Yic£ Prefeito, ou vacância do Cargo assumirá a administração municí\_ pai o Presidente da Câmara. 5 Único - C Presidente da Câmara rec-asando-se, por qual ruer motivo, a assumir o cargo de Frcfeito, renunciará, incontinente, â sua função de dirigente do Legislativo, ensejando,' assim, a eleição de outro membro para ocupar, comoi Presidente' da Câmara, a Chefia do Poder Emecutivc.
 
 k ESTADO HA PARAÍBA
 
@@ -1027,7 +1027,7 @@ B B \*1'A u u i»A !' ». r. /. i ... ».
 
 e instalações, nos ter::os da lei Complementar. § n'e . i lei complementar de criação da ^noarda municipal dicpoxá sobre acesse .direitos, deveres, vantagens e redime de trabalho, com base na iierar.-:uia e disciplina.
 
-§ 2o - Ainvostidura nos carCos da guarda municipal far- se-á mediante concurso publico de provas ou dc provas e títulos. TÍIlTLC iii Da Organização Administrativa Ilunicipal CJLPÍrTDO I Da Estrutura Achainistrativa ^ jp. • .:- >.-r\*\*- , . • -,\_„.---,- -u-Lic^-cal e constituída dos ' oqp — A acaai--j.s oj-^^-iiw \*-.>—1.^—±" „ \*-"'"\_ órgão intcgraao. na ec ^.^.^ adrainistrativa da Prefeitura. — ^ ^ \_ e de . ., .\_ f,^..-.- r.c ^rscnalidadca jurídicas prcpnas. " \*""" . ~ - ^-.—:----——~^ direta cue compõem a •T iz - Os orgaca aa aa \_—-.— ^--^ - -\_\_.^r.-:^ ~ -o erranisam e se coorde\_
+§ 2o - Ainvostidura nos carCos da guarda municipal far-se-á mediante concurso publico de provas ou dc provas e títulos. TÍIlTLC iii Da Organização Administrativa Ilunicipal CJLPÍrTDO I Da Estrutura Achainistrativa ^ jp. • .:- >.-r\*\*- , . • -,\_„.---,- -u-Lic^-cal e constituída dos ' oqp — A acaai--j.s oj-^^-iiw \*-.>—1.^—±" „ \*-"'"\_ órgão intcgraao. na ec ^.^.^ adrainistrativa da Prefeitura. — ^ ^ \_ e de . ., .\_ f,^..-.- r.c ^rscnalidadca jurídicas prcpnas. " \*""" . ~ - ^-.—:----——~^ direta cue compõem a •T iz - Os orgaca aa aa \_—-.— ^--^ - -\_\_.^r.-:^ ~ -o erranisam e se coorde\_
 
 C-""Ü.rl-rt,- 0- -^n-fpios técnicos recomendáveis ao bom de-' cmv.cnho ae suas. ^n^voc- r or -^w-o optadas de personalidade jurídica \_ £p, enviu.ac.es ecuei—-- u.~ .f
 
@@ -1053,7 +1053,7 @@ ront p -]- •
 
 Da Publicidade dos Atos líunicipais
 
-Art. 91^ - A publicidade das leis e atos municipais far- se-á em órgão de imprensa local ou regional ou por afi;-:ação na sede da Prefeitura e da Câmara liunicipal conforme o caso ou no Jornal Oficial dc Jâunicípio. 5 1£ - A escolha dc órgão de imprensa para divulgação ' das leis e atos administrativos, far-se-á através de licitação, ev que se levarão em centa não só as condições de preço, como ' ac circunstâncias de freqüências, .horário, tiragem e distribui ção.
+Art. 91^ - A publicidade das leis e atos municipais far-se-á em órgão de imprensa local ou regional ou por afi;-:ação na sede da Prefeitura e da Câmara liunicipal conforme o caso ou no Jornal Oficial dc Jâunicípio. 5 1£ - A escolha dc órgão de imprensa para divulgação ' das leis e atos administrativos, far-se-á através de licitação, ev que se levarão em centa não só as condições de preço, como ' ac circunstâncias de freqüências, .horário, tiragem e distribui ção.
 
 § 2£ - Tíeniium ato produsirá efeito antes de sua publica- s
 
@@ -1119,7 +1119,7 @@ Art. 101£ - Os bens patrimoniais dc lavaicípio deverão ' ser classificados: .
 
 II - Em relação a cada serviço;
 
-§jínico - Deve-rá ser feita, anumlmcnte, a conferência da escrituração patrimonial c.pm os bens existentes, e, na presta-' ção de contas de cada e::ercício será incluído o inventário de ' todes oa bens dc Ilunicípio. cr—^ Art. 102\* - ^ alienação dos bens municipais, subordinada a existência de interesse público devidamente justificado, será sempre precedida dc avaliação e obdecerá as seguintes normas:
+§jínico - Deverá ser feita, anumlmcnte, a conferência da escrituração patrimonial c.pm os bens existentes, e, na presta-' ção de contas de cada e::ercício será incluído o inventário de ' todes oa bens dc Ilunicípio. cr—^ Art. 102\* - ^ alienação dos bens municipais, subordinada a existência de interesse público devidamente justificado, será sempre precedida dc avaliação e obdecerá as seguintes normas:
 
 I - Quanto imóveis, dependera apenas, de concorrência pú blica, dispensada esta nos casos de doação, que será per.vitida' exclusivamente para fins assistênciais ou quaridp houver interes\_ se público relevante, justificado pelo Executivo.
 
@@ -1195,7 +1195,7 @@ III- - Cinqüenta por cento do produto da arrecadação do im posto do Estado so
 
 XV - Vinte e cinco por conto Ce produto dc imposto do Es tado sobre operações relativas â ciimiulaçãc dc mqrcadcavlas c 30 are prestação ão serviços de transportes interostadv.nl e inter- mvsvicipal dc cc\_r\_\_ licação.
 
-**Art. 1222** \_ A fixação doa preços públicos, devidos- pela' •atilizasão dc bens, serviços e avivi\_.aLica municipais, scra \_.e\_.- ta T>clo Prefcitc mediante edição dc decreto. '"• "único - As tarifas doa serviços públicos, deverão co-" arir oa seus custos ssndc reajustava-is qvmndo ac tornarem defi cientes ou excedentes.
+**Art. 1222** \_ A fixação doa preços públicos, devidos- pela' •atilizasão dc bens, serviços e avivi\_.aLica municipais, scra \_.e\_.- ta T>clo Prefcitc mediante edição dc decreto. '"• "único - As tarifas doa serviços públicos, deverão co-" arir oa seus custos ssndc reajustava-is qvmndo ac tornarem deficientes ou excedentes.
 
 **Art. 1232** - Eezahur contribivinte será obrigado ao pagsmen to dc qualquer tributo lançada pela Irafcitura, ser previa neti. /^\ I. L, u-^- \_-—• .
 
@@ -1215,7 +1215,7 @@ executada sem que dela conste a indicação do recurso para aten dimento do corr
 
 Do Orçamento
 
-**Art. 1282** - A elaboração c a execução da lei orçamenta- ria anual e plurianual de invesvimcnvos obedecera as regras e£ jfppíN tabelecidas na Constituição Pcder-al, na Constituição do Estado nas normas de direito financeiro e nos preceitos cesta Dei Or- ——--í u -i r- «-> >\_-..\_\_.\_.\_\_.
+**Art. 1282** - A elaboração c a execução da lei orçamentaria anual e plurianual de invesvimcnvos obedecera as regras e£ jfppíN tabelecidas na Constituição Pcder-al, na Constituição do Estado nas normas de direito financeiro e nos preceitos cesta Dei Or- ——--í u -i r- «-> >\_-..\_\_.\_.\_\_.
 
 C Único - C Poder Executivo IlunicimrA. publicará, \*atc 30 (trinta) dias após o enccrramcntc de cada bimestre, relatório' resumido da execução orçamentaria.
 
@@ -1589,7 +1589,7 @@ tala pelo poàcr -£.\_.\_-: -vrlciprl, \_\_:\_\_-\_..:- ãirctriacr: \_-raia ' 
 
 i#>\ « oç \_ • x-roüricda-ac \_rbai\_- c\_\_r?2\_ \_\_\_ fv\_ição -ocial '' n-ca\_dc atende È\_ \_\_\_£\_\_-i\_- \_\_\_a\_\_ent\_iB de ordenação da cidade expressas no plano diretor. p- 32 - Aa desapropiações de imóveis urbanos serão feitas com prévia e jusxa indenização em dinheiro:
 
-**Art. 166** - C direito à propi^ca-de "£ inerente a natureza' do homem,, dependendo seus limites e seu uso da conveniência so- ciai.
+**Art. 166** - C direito à propi^ca-de "£ inerente a natureza' do homem,, dependendo seus limites e seu uso da conveniência sociai.
 
 §1£ - Cmunicípio poderá, mediante lei específica, pera a área incluída no plano diretor e\_\_igir, nos termos Ca lei fede ral, do propietái-io do solo urbano não edifiçado, sub-v.tilisadc nue nromova sen adec\_v.ado aproveita-ento .-. f-
 

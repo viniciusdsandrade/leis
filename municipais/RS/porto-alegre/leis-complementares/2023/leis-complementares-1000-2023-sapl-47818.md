@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 011-23 \r\n21.0.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47818"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47818/1000_-_r0472-23_-_plce_011-23_-_institui_o_sistema_unificado_de_fomento_-_21.0.000070934-1.docx"
 sha256_fonte: "33bf308920236d80a1a3468fcf00618f9762e2a2eceac0e4cdd735a9fd74e2c5"
-sha256_texto: "276f99f31df9b4ceb39222c060ccf50161e073e94d5cf5167b350393d011c49d"
+sha256_texto: "2186e398d40e83f1fda5d7d65a53543d82bac7b48c86232cf0442b3273132dbf"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.000, de 22 de dezembro de 2023
 
-LEI COMPLEMENTAR Nº 1000, DE 22 DE DEZEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 1000, DE 22 DE DEZEMBRO DE 2023.**
 
-Institui o Sistema Unificado de Fomento e Incentivo às Atividades Culturais.
+**Institui o Sistema Unificado de Fomento e Incentivo às Atividades Culturais.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-##### Seção I Das Disposições Preliminares
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+##### Seção I — Das Disposições Preliminares
 
 **Art. 1º** Fica instituído, no âmbito do Município de Porto Alegre, o Sistema Unificado de Fomento e Incentivo às Atividades Culturais, que será implementado por intermédio de incentivos a contribuintes e do repasse de recursos do Fundo Municipal de Apoio à Produção Artística e Cultural (FUMPROARTE), observando os seguintes objetivos:
 
@@ -77,7 +79,7 @@ VIII – tradicionalismo;
 
 IX – carnaval;
 
-X – hip-hop; e
+X – *hip-hop*; e
 
 XI – artes circenses.
 
@@ -85,7 +87,7 @@ XI – artes circenses.
 
 **§ 2º** Serão admitidas, na área de patrimônio, propostas que versem sobre projetos arquitetônicos.
 
-##### Seção II Das Competências da Secretaria Municipal de Cultura e Economia Criativa e da Receita Municipal
+##### Seção II — Das Competências da Secretaria Municipal de Cultura e Economia Criativa e da Receita Municipal
 
 **Art. 5º** Compete à Secretaria Municipal de Cultura e Economia Criativa (SMCEC) a definição do período de inscrição de projetos culturais, no caso de fluxo contínuo, estabelecido em instrução normativa, e a publicação no Diário Oficial Eletrônico de Porto Alegre (DOPA-e), nos demais casos, objetivando a concessão de incentivo fiscal municipal na forma definida em decreto regulamentador, devendo conter, dentre outros aspectos:
 
@@ -103,7 +105,7 @@ IV – documentos e informações a serem fornecidos.
 
 **Art. 6º** Compete à Receita Municipal a verificação preliminar quanto à análise e concessão do benefício fiscal a ser concedido aos patrocinadores.
 
-##### Seção III Da Comissão Municipal de Cultura
+##### Seção III — Da Comissão Municipal de Cultura
 
 **Art. 7º** Fica autorizada a criação da Comissão Municipal de Cultura (CMC-LIC), com a seguinte composição:
 
@@ -123,9 +125,9 @@ VII – 7 (sete) representantes da Comissão de Avaliação e Seleção (CAS), d
 
 **§ 1º** A presidência da Comissão será exercida pelo diretor do FUMPROARTE.
 
-**§ 2º** Os representantes mencionados nos incs. II, III, IV, V e VI do caput deste artigo serão indicados pelos respectivos titulares das pastas.
+**§ 2º** Os representantes mencionados nos incs. II, III, IV, V e VI do *caput* deste artigo serão indicados pelos respectivos titulares das pastas.
 
-**§ 3º** Os representantes mencionados no inc. VII do caput deste artigo serão indicados pela CAS, órgão colegiado integrante da estrutura administrativa do FUMPROARTE.
+**§ 3º** Os representantes mencionados no inc. VII do *caput* deste artigo serão indicados pela CAS, órgão colegiado integrante da estrutura administrativa do FUMPROARTE.
 
 **§ 4º** O mandato dos representantes será de 1 (um) ano, podendo ser reconduzidos por igual período.
 
@@ -133,7 +135,7 @@ VII – 7 (sete) representantes da Comissão de Avaliação e Seleção (CAS), d
 
 **§ 6º** A Comissão debaterá e aprovará regimento interno em sua primeira sessão, a ser validado pela SMCEC e pelo GP.
 
-##### Seção IV Do Incentivo Fiscal
+##### Seção IV — Do Incentivo Fiscal
 
 **Art. 8º** Ficam instituídos benefícios fiscais aos patrocinadores contribuintes do ISSQN e do IPTU para empreendimento de projetos culturais que atendam aos critérios estabelecidos nesta Lei Complementar e que sejam realizados por pessoas físicas ou jurídicas domiciliadas no Município de Porto Alegre.
 
@@ -147,7 +149,7 @@ VII – 7 (sete) representantes da Comissão de Avaliação e Seleção (CAS), d
 
 **§ 5º** O contribuinte poderá se utilizar da compensação no ISSQN desde que não importe em carga tributária menor que a decorrente da aplicação de alíquota mínima de 2% (dois por cento).
 
-**§ 6º** O benefício disposto no caput deste artigo não é aplicável aos contribuintes optantes pelo Simples Nacional.
+**§ 6º** O benefício disposto no *caput* deste artigo não é aplicável aos contribuintes optantes pelo Simples Nacional.
 
 **§ 7º** O cumprimento do disposto no art. 109 da Lei Orgânica do Município de Porto Alegre é mandatório à concessão e manutenção dos benefícios.
 
@@ -155,9 +157,9 @@ VII – 7 (sete) representantes da Comissão de Avaliação e Seleção (CAS), d
 
 **§ 9º** A compensação será posteriormente homologada pela SMF, extinguindo o crédito tributário, sob condição resolutória de ulterior homologação do procedimento.
 
-**Art. 9º** O teto da renúncia fiscal estabelecida no caput do art. 8º desta Lei Complementar fica limitado a, no máximo, 380.000 (trezentas e oitenta mil) Unidades Financeiras Municipais (UFMs) da receita anual, a ser verificado pela CMC-LIC.
+**Art. 9º** O teto da renúncia fiscal estabelecida no *caput* do art. 8º desta Lei Complementar fica limitado a, no máximo, 380.000 (trezentas e oitenta mil) Unidades Financeiras Municipais (UFMs) da receita anual, a ser verificado pela CMC-LIC.
 
-##### Seção V Das Normas Relativas aos Projetos Culturais
+##### Seção V — Das Normas Relativas aos Projetos Culturais
 
 **Art. 10.** O projeto cultural deverá conter, sem prejuízo de outras exigências a serem estabelecidas pelo Executivo Municipal por regulamento:
 
@@ -227,7 +229,7 @@ II – realizar a tomada e a análise da prestação de contas.
 
 **§ 4º** Após a aprovação do projeto pela CMC-LIC, o proponente estará apto para realizar a tramitação junto ao patrocinador para execução integral e captação de recursos do projeto.
 
-##### Seção VI Da Aplicação dos Incentivos Fiscais, da Prestação de Contas e da Destinação de Recursos não utilizados
+##### Seção VI — Da Aplicação dos Incentivos Fiscais, da Prestação de Contas e da Destinação de Recursos não utilizados
 
 **Art. 15.** Os recursos provenientes deste benefício fiscal serão depositados e movimentados em contas bancárias específicas, em nome do proponente, e a respectiva prestação de contas deverá ser feita nos termos do regulamento desta Lei Complementar.
 
@@ -247,23 +249,29 @@ II – realizar a tomada e a análise da prestação de contas.
 
 **Art. 19.** Os incentivos criados por esta Lei Complementar somente serão concedidos a projetos culturais cuja exibição, utilização e circulação dos bens culturais deles resultantes sejam abertos, sem distinção, a qualquer pessoa, se gratuitas, e a público pagante, se cobrado ingresso.
 
-##### Seção VII Das Disposições Finais
+##### Seção VII — Das Disposições Finais
 
 **Art. 20.** Sem prejuízo da responsabilidade criminal, o beneficiário que não comprovar a correta aplicação dos recursos recebidos ficará obrigado a devolvê-los.
 
 **§ 1º** No caso de ser constatada fraude praticada pelo patrocinador ou qualquer beneficiário, serão tomadas as medidas legais cabíveis, incluindo-se o lançamento retroativo do tributo porventura devido e multa correspondente a 2 (duas) vezes o valor da vantagem auferida irregularmente.
 
-**§ 2º** No caso previsto no caput deste artigo, a SMCEC deverá informar à SMF para que seja realizado o lançamento retroativo do imposto porventura devido.
+**§ 2º** No caso previsto no *caput* deste artigo, a SMCEC deverá informar à SMF para que seja realizado o lançamento retroativo do imposto porventura devido.
 
 **Art. 21.** Fica o Executivo Municipal autorizado a abrir créditos especiais na Lei Orçamentária Anual para o cumprimento desta Lei Complementar, obedecidas as prescrições contidas nos incs. I a IV do § 1º do art. 43 da Lei Federal nº 4.320, de 17 de março de 1964, e alterações posteriores, bem como proceder às alterações necessárias na Lei de Diretrizes Orçamentárias e no Plano Plurianual vigentes.
 
-**Art. 22.** As despesas decorrentes desta Lei Complementar correrão à conta de dotações orçamentárias próprias do FUMPROARTE, vinculado à SMCEC.
+**Art. 22**. As despesas decorrentes desta Lei Complementar correrão à conta de dotações orçamentárias próprias do FUMPROARTE, vinculado à SMCEC.
 
-**Art. 23.** Esta Lei Complementar entra em vigor a partir de 1º de janeiro de 2024, produzindo efeitos até 31 de dezembro de 2026. PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de dezembro de 2023.
+**Art. 23.** Esta Lei Complementar entra em vigor a partir de 1º de janeiro de 2024, produzindo efeitos até 31 de dezembro de 2026.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de dezembro de 2023.
+
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Nelson Nemo Franchini Marisco, Procurador-Geral do Município, em exercício.
+Nelson Nemo Franchini Marisco,
+
+Procurador-Geral do Município, em exercício.
 

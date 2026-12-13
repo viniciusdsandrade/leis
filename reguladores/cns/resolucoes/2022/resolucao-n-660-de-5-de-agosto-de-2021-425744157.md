@@ -85,7 +85,7 @@ III - 1ª Conferência Popular Nacional da Saúde Mental Antimanicomial.
 
 **§1º** Havendo Conferência Municipal de Saúde Mental, caberá ao respectivo Conselho Municipal de Saúde a sua coordenação.
 
-**§2º** No caso do Distrito Federal, a realização de Conferências Municipais e/ou Macrorregionais deverá obedecer à sua estrutura de organização jurídico- administrativa.
+**§2º** No caso do Distrito Federal, a realização de Conferências Municipais e/ou Macrorregionais deverá obedecer à sua estrutura de organização jurídico-administrativa.
 
 **§3º** Nas Conferências Municipais e/ou Macrorregionais serão eleitos(as), de forma paritária, os(as) delegados(as) que participarão da Conferência Estaduais/Distrital, conforme a Resolução do CNS nº 453/2012.
 

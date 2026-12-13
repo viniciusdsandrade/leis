@@ -25,6 +25,6 @@ Art. 1ª - Fica o Govêmo do Estado autorizado a conceder a Ivanildo e Iran, fil
 
 **Art. 29** - Fice autorizado o Govêrno do Estado a abrir, no presente exeroíolo, um arédito especial de 0$ 1.200,00 (hum mil e duzentos cruzeiros) para atender à despesa ora estipulada.
 
-**Art. 38** - O pagamenio desta pensao, nos exeruícios futu- ros, correrá por conta da dotação orçamentária própria.
+**Art. 38** - O pagamenio desta pensao, nos exeruícios futuros, correrá por conta da dotação orçamentária própria.
 
 **Art. 40** - Esta Lei entrará en vigor na data de sua publi cação, revogadas se disposições em contrário. do Estado da Paraíba, em João Pessoa, Palácio do Govêrnó 8 de novembro de 1961; 72ª da Proclamação da Repúbiics.

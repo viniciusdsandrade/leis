@@ -21,7 +21,7 @@ LEI N.° 3.447 , de 7 de DEZEMBRO de 1966 Autoriza abertura de crédito espe cia
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o loder Executivo autorizado a abrir, pela Se- cretaria da Agricultura, Indústria e Comércio, o crédito especial de ....... Cr$ 15.000.000 (quinze milhões de cruzeiros) para atender a despesa con a construção do Parque de Exposições de Animais de Campina Grande, pela firma Indústria de Construção Premoldadas S/A (INCOPERSA) no ano de 1965, vigoran te em dois exercícios.
+**Art. 19** - Fica o loder Executivo autorizado a abrir, pela Secretaria da Agricultura, Indústria e Comércio, o crédito especial de ....... Cr$ 15.000.000 (quinze milhões de cruzeiros) para atender a despesa con a construção do Parque de Exposições de Animais de Campina Grande, pela firma Indústria de Construção Premoldadas S/A (INCOPERSA) no ano de 1965, vigoran te em dois exercícios.
 
 **Art. 20** - Esta Lei entrara em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêro do Estado da paraíba, em João Pessoa, de 7 dezembro de 1966; 139 da Proclamação da Repúb11C\*.
 

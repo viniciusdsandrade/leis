@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Foder Legislativo decreta 
 
 **Art. 12** - Fica elevada para C$ 40.000,00 (quarenta m11 cruzeiros) mensais, a subvenção concedida ao Asilo Bom Pastor, se diado nesta Capital.
 
-**Art. 22** - Para ocorrer às despesas decorrentes da pre- sente Iei no corrente exercício fica aberto à Secretaria das Fi- nanças na rubrica - SUBVENÇÕES - o crédito especial de C$ ...... 60.000,00 (sessenta mil cruzeiros).
+**Art. 22** - Para ocorrer às despesas decorrentes da presente Iei no corrente exercício fica aberto à Secretaria das Finanças na rubrica - SUBVENÇÕES - o crédito especial de C$ ...... 60.000,00 (sessenta mil cruzeiros).
 
-**Art. 3º** - A presente Lei entrará em vigor após sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 21 de Junho de 1960, 72º da Proclamação da República. Loi ternantes vine
+**Art. 3º** - A presente Lei entrará em vigor após sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 21 de Junho de 1960, 72º da Proclamação da República. Loi ternantes vine
 
 PUDLICADO A.. TESTA DALQ- Em 23/ 6 / 1960

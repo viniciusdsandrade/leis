@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO TOCANTINS
 
 Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu sanciono a seguinte Lei
 
-**Art. 1º** O Colégio Estadual Joca Costa, do município de Dianópolis, passa a denominar- se “Colégio Militar do Estado do Tocantins - Joca Costa”.
+**Art. 1º** O Colégio Estadual Joca Costa, do município de Dianópolis, passa a denominar-se “Colégio Militar do Estado do Tocantins - Joca Costa”.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

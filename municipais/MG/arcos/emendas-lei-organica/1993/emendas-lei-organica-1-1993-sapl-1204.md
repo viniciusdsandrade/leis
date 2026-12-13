@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arcos.mg.leg.br/norma/1204"
 fonte_texto: "https://sapl.arcos.mg.leg.br/media/sapl/public/normajuridica/1993/1204/emenda_loa_no_01.pdf"
 sha256_fonte: "47a8f748184b6a997e3205211d0c0c2d920e1787cf8134eb21934a6bcd6229fb"
-sha256_texto: "2a30e2d337eba8c3ada8aa499566036a1d5bdbfcdfd43c256389047c8effa5fe"
+sha256_texto: "4685aacf5d0716a013c70aa9547c4f593acb5c8954f36039eb431f44c11f5dd8"
 baixado_em: "2026-10-15"
 ---
 
@@ -35,7 +35,7 @@ a) ..
 
 b) decorrido o prazo de noventa (90) dias, sem deliberação pela Câmara, as contas serão consideradas aprovadas ou rejeitadas, de acordo com a conclusão do parecer do Tribunal de Contas."
 
-ART. 2º - Revogam-se as disposições em contrário, en- trando esta Emenda em vigor na data de sua publicação. Câmara Municipal de Arcos, 28 de Setembro de 1993.
+ART. 2º - Revogam-se as disposições em contrário, entrando esta Emenda em vigor na data de sua publicação. Câmara Municipal de Arcos, 28 de Setembro de 1993.
 
 A Mesa Diretora. RONALDO TEIXEIRA JOSÉ GABRIEL DE MACEDO CARVALHO Vice - Presidente Presidente suto WILMAR ARANTES JUNIOR Secretário.
 

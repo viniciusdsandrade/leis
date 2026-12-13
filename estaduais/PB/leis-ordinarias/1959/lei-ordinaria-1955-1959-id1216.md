@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA de 1959• LEl Nº 1.955 de 19 de Janeiro Autoriza a elevaç
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a elevar para E 600.000,00 (seiscentos mil cruzeiros) anuais, a subvenção con- cedida à Casa do Estudante da Paraíba, a ser paga em prestações men- sais de € 50.000,00 (cinquenta mil cruzeiros).
+**Art. 1º** - Fica o Poder Executivo autorizado a elevar para E 600.000,00 (seiscentos mil cruzeiros) anuais, a subvenção concedida à Casa do Estudante da Paraíba, a ser paga em prestações mensais de € 50.000,00 (cinquenta mil cruzeiros).
 
-**Art. 2º** - A presente Lei entrara em vigor, na data de sua publicação, ficando autorizada a abertura do credito especial ne- cessário à sua execução, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peg- soa, 19 de Janeiro de 1959, 71º da Proclamação da República. Deado d F IV
+**Art. 2º** - A presente Lei entrara em vigor, na data de sua publicação, ficando autorizada a abertura do credito especial necessário à sua execução, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Peg- soa, 19 de Janeiro de 1959, 71º da Proclamação da República. Deado d F IV
 
 PUBLICADO NO D.O. TESTA LAIA & -/ 19.59 ~ 22/

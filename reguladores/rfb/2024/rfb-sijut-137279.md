@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137279
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137279/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137279"
-sha256_texto: "b4689aa6f384a56dadff1b89e7b63ba82da6155c0253dcaf660231b0cdde038e"
+sha256_texto: "74e727d860884cd9612d5cc6dbfade598af3ae8c975c4205a7666f524fa5ad2f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 82, de 9 de abril de 2024
@@ -196,7 +196,7 @@ II – álcool, biodiesel e demais biocombustíveis.
 
 [...]
 
-26. O art. 64 da Lei nº 9.430, de 1996, e o art. 34 da Lei nº 10.833, de 2003, encontram- se, atualmente regulamentados pela Instrução Normativa RFB nº 1.234, de 2012, já atualizada pela Instrução Normativa RFB nº 2.145, de 26 de junho de 2023, que promoveu alterações materializando o entendimento dessa matéria, que, abaixo, transcreve-se parcialmente: INSTRUÇÃO NORMATIVA RFB Nº 1.234, DE 11 DE JANEIRO DE 2012
+26. O art. 64 da Lei nº 9.430, de 1996, e o art. 34 da Lei nº 10.833, de 2003, encontram-se, atualmente regulamentados pela Instrução Normativa RFB nº 1.234, de 2012, já atualizada pela Instrução Normativa RFB nº 2.145, de 26 de junho de 2023, que promoveu alterações materializando o entendimento dessa matéria, que, abaixo, transcreve-se parcialmente: INSTRUÇÃO NORMATIVA RFB Nº 1.234, DE 11 DE JANEIRO DE 2012
 
 **Art. 1º** A retenção de tributos incidentes sobre pagamentos efetuados a pessoas jurídicas pelo fornecimento de bens ou prestação de serviços pelos órgãos da administração pública federal direta, autarquias, fundações, empresas públicas federais, sociedades de economia mista e demais entidades das quais a União, direta ou indiretamente, detenha a maioria do capital social sujeito a voto, e que recebam recursos do Tesouro Nacional e estejam obrigadas a registrar sua execução orçamentária e financeira no Sistema Integrado de Administração Financeira do Governo Federal (Siafi), obedecerá ao disposto nesta Instrução Normativa. (Redação dada pelo(a) Instrução Normativa RFB nº 2145, de 26 de junho de 2023)
 

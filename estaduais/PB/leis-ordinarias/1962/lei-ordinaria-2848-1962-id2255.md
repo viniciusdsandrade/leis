@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 6 de de 1962
 
-LEI N.° 2.848 Junho Autoriza o Govêrno do Estado a elevar pensao Dª Maria da Glória Ramalho e Silva e dá outras provi- dências.
+LEI N.° 2.848 Junho Autoriza o Govêrno do Estado a elevar pensao Dª Maria da Glória Ramalho e Silva e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

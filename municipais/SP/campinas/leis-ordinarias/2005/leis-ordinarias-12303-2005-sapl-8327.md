@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8327"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8327/8327_texto_integral.pdf"
 sha256_fonte: "fe4135cdf15d9a1f2cdcb8a27fc32fbc6c2065d887eec1a74b7020ec5c623377"
-sha256_texto: "05c912b651756ed8726a8906a9719f2f7ed8f28bca29a7db127e460a3d4c17c1"
+sha256_texto: "f6d57cbb29a57e9632741748048b36710a7442b0dd043ff22f1f8dc6415d0118"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.303 DE 21 DE JUNHO DE 2005 DENOMINA PRAÇA EMA BONON VIOLA UMA PRAÇ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Ema Bonon Viola, a Praça 03 do Arruamento e Loteamento Adhemar de Barros, perimetrada pelas: Rua Eliphas Maria Chinellato Vilela, Rua Rodney Ricci, Rua Pedro Bortado e Rua Anna Thereza Mologni.
+**Art. 1º** - Fica denominada Praça Ema Bonon Viola, a Praça 03 do Arruamento e Loteamento Adhemar de Barros, perimetrada pelas: Rua Eliphas Maria Chinellato Vilela, Rua Rodney Ricci, Rua Pedro Bortado e Rua Anna Thereza Mologni.
 
-**Art. 2º** ­ Esta lei entra em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de junho de 2005 GUILHERME CAMPOS JÚNIOR Prefeito Municipal em Exercício Autoria: Vereador Dário Saadi Prot. 03/08/03620
+**Art. 2º** - Esta lei entra em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de junho de 2005 GUILHERME CAMPOS JÚNIOR Prefeito Municipal em Exercício Autoria: Vereador Dário Saadi Prot. 03/08/03620

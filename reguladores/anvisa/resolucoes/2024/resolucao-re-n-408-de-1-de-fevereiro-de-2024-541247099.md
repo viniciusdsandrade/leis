@@ -157,7 +157,7 @@ MARCA-PASSO DE CÂMARA ÚNICA CONDICIONAL PARA RM COM TECNOLOGIA SURESCAN
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0009974245
 
-Neuroestimulador Implantável Percept PC com Tecnologia BrainSense
+Neuroestimulador Implantável Percept™ PC com Tecnologia BrainSense™
 
 25351.779782/2020-14 / 10349000969
 
@@ -349,7 +349,7 @@ ATROVERAN HOT
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 Gel anticongelante
 
@@ -453,7 +453,7 @@ Cadeira de Rodas Manual Freedom Start
 
 FUJIFILM DO BRASIL LTDA / 60.397.874/0001-56
 
-PYROSTAR ES-F Multi Teste Lisado com CSE Correspondente
+PYROSTAR™ ES-F Multi Teste Lisado com CSE Correspondente
 
 25351.223585/2019-01 / 80022060098
 

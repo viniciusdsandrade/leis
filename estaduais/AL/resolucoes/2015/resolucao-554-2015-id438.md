@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Resolução"
 numero: "554"
 data: 2015-07-02
-ementa: "CONCEDE COMENDA &#8220;TAVARES BASTOS&#8221; AO GILBERTO OLIVEIRA SOUZA JUNIOR."
+ementa: "CONCEDE COMENDA “TAVARES BASTOS” AO GILBERTO OLIVEIRA SOUZA JUNIOR."
 publicacao: "DOE"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.al.leg.br/norma/438"

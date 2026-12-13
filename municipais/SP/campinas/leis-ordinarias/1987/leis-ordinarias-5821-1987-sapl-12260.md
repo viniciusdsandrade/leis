@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12260"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12260/12260_texto_integral.pdf"
 sha256_fonte: "6b760845b7636bb3b49bfcd12e54c5bcbfbe870de764ee8f8aa33d8f3a85920f"
-sha256_texto: "f973be20f71365cb2e918649259c133ff0fe8d80b56c5060ff806d139a7920ea"
+sha256_texto: "7d42e56b78c1177be62c481cd76f5c2b188ecab1db488be518d9b833c0073a70"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA A AMPLIAÇÃO EM MAIS DE 100% (CEM POR CENTO) DO LIMITE FIXADO NO ARTIG
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica ampliado em mais de 100% (cem por cento) o limite fixado no artigo 4º, item II da Lei nº 5.744, de 17 de dezembro de 1.986, que estima a receita e fixa a despesa do Município de Campinas para o exercício de 1.987.
+**Artigo 1º** - Fica ampliado em mais de 100% (cem por cento) o limite fixado no artigo 4º, item II da Lei nº 5.744, de 17 de dezembro de 1.986, que estima a receita e fixa a despesa do Município de Campinas para o exercício de 1.987.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 18 de agosto de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 
-Números de Toques ­ 776
+Números de Toques - 776
 

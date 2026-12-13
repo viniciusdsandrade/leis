@@ -41,9 +41,9 @@ I - se a criança ou adolescente demonstrou algum descontentamento $om algum asp
 
 II - se tinham ciência das ocorrências constantes do relato] M, Íjàoi, |rr\otivos alegados pela própria criança ou adolescente para sua evasão ou reiteração de faltas injiksmfjcad
 
-III - se a criança ou adolescente apresenta algum distúrbio ou estado de saúde que impeça ou difi culte sua freqüência no estabelecimentode ensino; e
+III - se a criança ou adolescente apresenta algum distúrbio ou estado de saúde que impeça ou dificulte sua freqüência no estabelecimentode ensino; e
 
-IV - se a criança ou adolescente exerce alguma atividade, profissional ou não, que impeça ou difi culte sua freqüência no estabelecimento de ensino.
+IV - se a criança ou adolescente exerce alguma atividade, profissional ou não, que impeça ou dificulte sua freqüência no estabelecimento de ensino.
 
 **Parágrafo único.** Ao término da reunião com os pais ou responsáveis, o dirigente do estabelecimen to de ensino elaborará ata em que fará constar tudo o que foi tratado, devendo o referido documento ser subscrito por todos os presentes.
 

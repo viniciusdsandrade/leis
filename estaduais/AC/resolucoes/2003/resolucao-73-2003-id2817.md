@@ -29,7 +29,7 @@ RESOLVE:
 
 **Art. 1º** ADMITIR, na forma do que preceitua a Resolução nº 292/92, de 18 de dezembro de 1992, a senhora Raimunda Elogilda Martins de Lima, para exercer o cargo em comissão de Assessoria de Gabinete da Presidência, DAS.- 4, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2º** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 7 de março de 2003.
+**Art. 2º** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 7 de março de 2003.
 
 **Art. 3º** Revogam-se as disposições em contrário.
 

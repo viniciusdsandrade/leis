@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica o Poder Executivo autorizado a contrair com o Banco do Brasil S/A um empréstimo de até 0$ 250.000.000,00 (duzentos e cinquenta milhões de cruzeiros). Parágrafo unico - Da importância mencionada neste artigo, se rá feita a dedução de até Q$ 50.000.000,00 (cinquenta milhões de cruzei ros), correspondente ao pagamento da quantia de 0$ 44.252.246,70 (quaren ta e quatro milhões, duzentos e cinquenta e dois mil, duzentos e quarenta e seis cruzeiros e setenta centavos) acrescida dos juros a serem contados, referente à atual dívida do Estado da Paraíba para com a instituição cre. dora.
 
-Art. 2e - O Estado da Paraíba dará como garantia da opera- ção a que se refere o artigo anterior os meios que forem ajustados pelos contratantes.
+Art. 2e - O Estado da Paraíba dará como garantia da operação a que se refere o artigo anterior os meios que forem ajustados pelos contratantes.
 
 **Art. 39** - O rengate do empréstimo de que trata esta Lei efg tuar-se-à no prazo de dez (10) anos, obedecidas as cláusulas contratual• firmadas.
 

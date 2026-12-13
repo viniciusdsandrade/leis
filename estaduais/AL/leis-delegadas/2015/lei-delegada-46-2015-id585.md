@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "46"
 data: 2015-03-31
-ementa: "CRIA A SECRETARIA DE ESTADO DO ESPORTE, LAZER E JUVENTUDE &#8211; SELAJ, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA A SECRETARIA DE ESTADO DO ESPORTE, LAZER E JUVENTUDE – SELAJ, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DO"
 fonte: "https://sapl.al.al.leg.br/norma/585"

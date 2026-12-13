@@ -19,9 +19,9 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA DE 2000. LEIN° 929 , DE 29 DE NOVEM
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica declarada de Utilidade Pública a Con- venção Estadual dos Ministros das Assembléias de Deus no Estado de Rondônia - CEMADERON, entidade sem fins lucrativos, de caráter filantrópico, com sede na cidade de Cacoal/RO.
+**Art. 1°.** Fica declarada de Utilidade Pública a Convenção Estadual dos Ministros das Assembléias de Deus no Estado de Rondônia - CEMADERON, entidade sem fins lucrativos, de caráter filantrópico, com sede na cidade de Cacoal/RO.
 
-**Art. 2°.** Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 2°.** Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3°.** Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 29 de 2000, 112° da República. de novembro TOSÉ DE ABREU BIANCO Governador
 

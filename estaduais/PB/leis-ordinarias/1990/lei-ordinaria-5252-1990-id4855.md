@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.252 , de 11 de abril de 1990
 
-Dispõe sobre os valores iniciais dos níveis de venciment o do Grupo Ocupacion al Serviços de Saúde das Fundações mantidas pelo Esta- do, e dá outras providênc ias.
+Dispõe sobre os valores iniciais dos níveis de venciment o do Grupo Ocupacion al Serviços de Saúde das Fundações mantidas pelo Estado, e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos níveis iniciais de venciment o dos integrante s do Grupo Ocupacion al Serviços de Saúde da Fundação Es- tadual do Bem Estar do Menor "Alice de Almeida" e da Fundação de Saúde do Estado da Paraíba, passam a ser, a partir de 19 de fevereiro de 1990, os constante s dos Anexos I e II, a esta Lei.
+**Art. 19** - Os valores dos níveis iniciais de venciment o dos integrante s do Grupo Ocupacion al Serviços de Saúde da Fundação Estadual do Bem Estar do Menor "Alice de Almeida" e da Fundação de Saúde do Estado da Paraíba, passam a ser, a partir de 19 de fevereiro de 1990, os constante s dos Anexos I e II, a esta Lei.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica- çao.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicaçao.
 
 **Art. 39** - Revogam-s e as disposiçõ es em contrário .
 

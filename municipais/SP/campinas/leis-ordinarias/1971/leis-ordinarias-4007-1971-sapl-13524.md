@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27081 , PLO 53
 fonte: "https://sapl.campinas.sp.leg.br/norma/13524"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13524/13524_texto_integral.pdf"
 sha256_fonte: "28a4bdf5f1328ec3fd61324fa82ee867445b2e54fe2935c45e1565fcfed48a88"
-sha256_texto: "30973ef8454a151e22fbe27cc938fd8c42652d24b95086e62123e441d18b9faa"
+sha256_texto: "522420e10f9a340ad7eaaeb467055e105f08fb7597f97defc93da935386b9e0d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O FRATERNO AUXÍLIO CRISTÃO DA 
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Fica declarado órgão de utilidade publica municipal, o “Fraterno Auxilio cristão da paróquia de Nossa Senhora da Pompéia”, com sede nesta cidade, no bairro da vila Pompéia.
+Artigo 1º- Fica declarado órgão de utilidade publica municipal, o “Fraterno Auxilio cristão da paróquia de Nossa Senhora da Pompéia”, com sede nesta cidade, no bairro da vila Pompéia.
 
-Artigo 2º­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2º- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 09 de julho de 1.971.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
 GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
 
-Número de toques ­ 746
+Número de toques - 746
 

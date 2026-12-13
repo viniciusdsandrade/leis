@@ -139,7 +139,7 @@ BD Onclarity HPV Self Collection Diluent Tubes
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0239155238
 
-BD Onclarity HPV Cervical Brush Collection Kit
+BD Onclarity™ HPV Cervical Brush Collection Kit
 
 25351.129341/2018-44 / 10033430760
 
@@ -991,13 +991,13 @@ Pivot Guardian Sistema de Distração do Quadril
 
 SUPRI ARTIGOS MÉDICO-HOSPITALARES LTDA / 07.260.050/0001-57
 
-Conjunto de infusão IV com regulador de fluxo ajustável AccuFlo sistema fechado
+Conjunto de infusão IV com regulador de fluxo ajustável AccuFlo™ sistema fechado
 
 25351.423852/2021-55 / 80351249017
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0294109234
 
-Conjunto de infusão IV com regulador de fluxo ajustável AccuFlo sistema aberto
+Conjunto de infusão IV com regulador de fluxo ajustável AccuFlo™ sistema aberto
 
 25351.414009/2021-88 / 80351249016
 
@@ -1069,7 +1069,7 @@ Inicializador MAGLUMI 1+2
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0288073231
 
-Anyplex II HPV28 Detection
+Anyplex™ II HPV28 Detection
 
 25351.580508/2018-67 / 80102512187
 

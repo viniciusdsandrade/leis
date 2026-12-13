@@ -45,7 +45,7 @@ II - além do critério obrigatório elencado no inciso anterior, o beneficiári
 
 **Art. 3º** O artigo 5°, da Lei n. 1.386, de 23 de abril de 2020, passa a vigorar com as seguintes
 
-**Art. 5°** A inclusão das famílias no Programa Estadual de Transferência de Renda dar- se-á a partir da consulta ao Cadastro do Estado, com avaliação social das condições dos requerentes realizada pela equipe social da Secretaria do Trabalho e Bem-Estar Social - SETRABES, por meio de relatório social ou visitas domiciliares, quando necessário, bem como solicitação de comprovação documental.
+**Art. 5°** A inclusão das famílias no Programa Estadual de Transferência de Renda dar-se-á a partir da consulta ao Cadastro do Estado, com avaliação social das condições dos requerentes realizada pela equipe social da Secretaria do Trabalho e Bem-Estar Social - SETRABES, por meio de relatório social ou visitas domiciliares, quando necessário, bem como solicitação de comprovação documental.
 
 **§ 1°** Cada família receberá um único pagamento mensal. L•-J
 

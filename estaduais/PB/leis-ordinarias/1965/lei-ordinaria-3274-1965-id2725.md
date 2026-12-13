@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LEL N.° 3.274 , de 25 de de 1965 março Autoriza o Govêrno
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder às Obras Educacionais e de Assistência Social Adventista, neste Estado, a sub venção anual de Cr$ 600. 000 (seiscentos mil cruzeiros), a ser paga em parce- las mensais de Cr$ 50.000 (cinquenta mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder às Obras Educacionais e de Assistência Social Adventista, neste Estado, a sub venção anual de Cr$ 600. 000 (seiscentos mil cruzeiros), a ser paga em parcelas mensais de Cr$ 50.000 (cinquenta mil cruzeiros).
 
 **Parágrafo único** - A subvenção de que trata êste artigo des tinar-se-á, exclusivamente, ao pagamento de quatro (4) professóres do ensino primário fundamental, à base de Cr$ 12.500 (doze mil e quinhentos cruzeiros) mensais, cada uma, nas duas (2) unidades escolares ora em funcionamento,nes ta Capital, sob a responsabilidade da Igreja Adventista do Sétimo Dia.
 

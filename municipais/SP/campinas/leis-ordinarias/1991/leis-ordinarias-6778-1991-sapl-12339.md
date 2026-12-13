@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12339"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12339/12339_texto_integral.pdf"
 sha256_fonte: "098c276b334294b78da489b8fc36556c5adb7eecaf41d960d2004861acd47687"
-sha256_texto: "5d2ef42ba9ae14e342c34971cd5ab4fa679474c296739c636f905835c95e9510"
+sha256_texto: "a2c46bf329da2411552233369ba45dd2ca87ecd0b03d403a7e9b6528fb192012"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ALTERA A LEI 6.497, DE 06 DE JUNHO DE 1991, QUE CRIA A GUARDA MUNICIPAL DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 2º da Lei 6.497, de 06 de junho de 1991, passa a viger com a seguinte redação: “Artigo 2º ­ Compete à Guarda Municipal de Campinas, entre outras, as seguintes atribuições:
+**Artigo 1º** - O artigo 2º da Lei 6.497, de 06 de junho de 1991, passa a viger com a seguinte redação: “Artigo 2º - Compete à Guarda Municipal de Campinas, entre outras, as seguintes atribuições:
 
-I – exercer a vigilância interna e externa sobre os próprios municipais, parques, jardins, teatros, museus, bibliotecas, cemitérios, mercados, feiras­livres, Paço Municipal, Câmara Municipal e também aqueles tombados pelo valor histórico, cultural e arquitetônico e outros, visando:
+I – exercer a vigilância interna e externa sobre os próprios municipais, parques, jardins, teatros, museus, bibliotecas, cemitérios, mercados, feiras-livres, Paço Municipal, Câmara Municipal e também aqueles tombados pelo valor histórico, cultural e arquitetônico e outros, visando:
 
-a) protegê­los dos crimes contra o patrimônio;
+a) protegê-los dos crimes contra o patrimônio;
 
 b) orientar o público e o transito de veículos;
 
@@ -51,7 +51,7 @@ e) urbanismo;
 
 f) preservação do meio ambiente.”
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 25 de Novembro de 1.991. JACÓ BITTAR PREFEITO MUNICÍPAL
 

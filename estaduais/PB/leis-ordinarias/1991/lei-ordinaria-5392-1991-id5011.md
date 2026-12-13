@@ -23,9 +23,9 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder L e g is 1ativo de
 
 Art. lQ - Fica aprovado nos termos dos anexos a esta Lei, o Plano Plurianu al para o período de 1991 a 1995.
 
-Art. 2Q - O Plano Plurianu al será revisto a cada ano, quando serão reformu lados objetivo s, metas, program as e sub- program as, atualiza dos os seus valores monetár ios e fontes de fi- nanciam ento, em conform idade com o andamen to da execução do Orça- mento-Pr ograma anual.
+Art. 2Q - O Plano Plurianu al será revisto a cada ano, quando serão reformu lados objetivo s, metas, program as e sub- program as, atualiza dos os seus valores monetár ios e fontes de fi- nanciam ento, em conform idade com o andamen to da execução do Orçamento-Pr ograma anual.
 
-Art. JQ - Esta Lei entra em vigor na data de sua pu- blicação .
+Art. JQ - Esta Lei entra em vigor na data de sua publicação .
 
 Art. 4Q - Revogam -se as disposiç ões em contrár io.
 
@@ -99,11 +99,11 @@ IED'CmlATIVO Ili\ RECEITA !'(){ RJn'E IE RtlllS>S HBD9li IE '.lCD\S AS t~
 
 .: -~ 1 F.SP".:OTICTt;JD 1991 1!?92 19-33 l!l94 ! 1s-::s 'IOff,[.
 
-()() Ordinário não Vinculado 44.215.134 46.425.891 48.747.185 51.184.544 53.743.771 244.316.525 01 Cota-Parte do Fundo de Participação dos Estados - Ordinário não Vincula- do - FPE 28.841.199 30.283.259 31.797.422 33.387.293 35.056.658 159.365.831 13 Cota Estadual do Salário Educação 1.039.950 1.091.947 1.146.544 1.203.871 1.264.065 5.746.377 46 Operações de Credito L"1terrm-em Moedé 23.786.074 24.975.378 26.224.147 27.535.354 28.912.12; 131.433.075 48 Operações de Credito EXterrre-em Moedé 1.261.195 1.324.255 1.390.468 1.459.992 1.532.99; 6.968.902 51 Recursos de Convênios com Órgãos Fe- derais - PNE - II 107.787 113.176 118.835 124.777 131.0H 595.591 56 Recursos de Convênios com Órgãos Fe- derais - Fl'IDE 1.590.616 1.670.147 1. 753.654 1.841.337 1.933.40 8.789.158 57 Recursos de Convênios com,órgãos Fe- derais - SUS 5.232.738 5.494.375 5.769.094 6.057.549 6 .360.42E 28.914.182 58 Recursos de Convênios com Órgãos Fe-
+()() Ordinário não Vinculado 44.215.134 46.425.891 48.747.185 51.184.544 53.743.771 244.316.525 01 Cota-Parte do Fundo de Participação dos Estados - Ordinário não Vinculado - FPE 28.841.199 30.283.259 31.797.422 33.387.293 35.056.658 159.365.831 13 Cota Estadual do Salário Educação 1.039.950 1.091.947 1.146.544 1.203.871 1.264.065 5.746.377 46 Operações de Credito L"1terrm-em Moedé 23.786.074 24.975.378 26.224.147 27.535.354 28.912.12; 131.433.075 48 Operações de Credito EXterrre-em Moedé 1.261.195 1.324.255 1.390.468 1.459.992 1.532.99; 6.968.902 51 Recursos de Convênios com Órgãos Federais - PNE - II 107.787 113.176 118.835 124.777 131.0H 595.591 56 Recursos de Convênios com Órgãos Federais - Fl'IDE 1.590.616 1.670.147 1. 753.654 1.841.337 1.933.40 8.789.158 57 Recursos de Convênios com,órgãos Federais - SUS 5.232.738 5.494.375 5.769.094 6.057.549 6 .360.42E 28.914.182 58 Recursos de Convênios com Órgãos Fe-
 
 derais - Outros Recursos de Convênios com Órgãos Fe- .,3.135.516 3.292.292 3.456.907 3.629.?53 3.811.241 17.325.709
 
-derais - BIRD 816.023 856.824 899.665 944.648 991.88< 4.509.040 70 Recursos Diretamente Arrecadados 35.031.600 36. 783.1801 38.622.339 40.553.456 42.581.12' 193.571. 704 71 Operações de crédito Internas - em Moedas 18.459.630 19.382.611 20.351. 741 21.369.328 22.437. 79; 102 .001.104 75 Recursos para Aumento de Capital 3.929.174 4.125.633 4.331.915 4.548.511 4. 775. 931 21. 711.169 82 Recursos de Convênios com Órgãos não Federais 479.619 503.600 528.780 555.219 582.981 2.650.198 83 Recursos de Convênios com Órgãos Fe- derais - Outras Fontes 477.573 501.452 526.525 552.851 580.49: 2.638.894 90 Recursos IDiversos 1.952;355 2.049.9841 2.152.483 2.260.107 2.373.11: 10.788.052 93 Rendimentos de Aplicação no Mercado 1 Aberto - Administração Indireta 2.000 2.1001 2.205 2.315 2.43\_ 11.051
+derais - BIRD 816.023 856.824 899.665 944.648 991.88< 4.509.040 70 Recursos Diretamente Arrecadados 35.031.600 36. 783.1801 38.622.339 40.553.456 42.581.12' 193.571. 704 71 Operações de crédito Internas - em Moedas 18.459.630 19.382.611 20.351. 741 21.369.328 22.437. 79; 102 .001.104 75 Recursos para Aumento de Capital 3.929.174 4.125.633 4.331.915 4.548.511 4. 775. 931 21. 711.169 82 Recursos de Convênios com Órgãos não Federais 479.619 503.600 528.780 555.219 582.981 2.650.198 83 Recursos de Convênios com Órgãos Federais - Outras Fontes 477.573 501.452 526.525 552.851 580.49: 2.638.894 90 Recursos IDiversos 1.952;355 2.049.9841 2.152.483 2.260.107 2.373.11: 10.788.052 93 Rendimentos de Aplicação no Mercado 1 Aberto - Administração Indireta 2.000 2.1001 2.205 2.315 2.43\_ 11.051
 
 TOTAL GERAL 170.358.194 178.876.104 187.819.909 197.210.905 207 .071.45 941.336.562
 
@@ -399,7 +399,7 @@ r- -~; ~-- l l~:U--1·-l'..:~--1\_\_-~19-"4~ IRIE!CUll8l5 lDlE 'l!l!lmS .llS fll
 
 Ação Judiciária Defesa do Interesse PÚblico no Pro i 1.885.066 1.979.319 2.078.285 1 2.182.199 2.291.3091 10.41~ · 1 cesso Judiciário - 1.673.2151 1.756.876 1.844.720 1.936.956 2.033.804 1 9.24e ~ 015 CUstód.ia de Reintegração Social 342. 760 1 359.898 377 .893 396. 788 1 416.627 1.892. j 020 Supervisão e Coordenação Superior 1 653.4581 686.131 720.437 756.459 794.282 1 3.61(. ~ 021 Aàninistração Geral 3.711.797 3.897.387 4.092.256 4.296.869 4.511.712 i 20.51(.j 022 Docunentação e Bibliografia 550. 577 605 635 667 1 $. 1 023 Divulgação Oficial 279.36::! 1 293.331 307.997 323.397 339.5671 1.~ J \_024 Informática 159. 742 167. 729 176.115 184.920 194.166 1 88<. i 025 Edificações PÚblicas ' ' 674.850 1 708.592 744.021 781.222 820.283 j 3. 72E. 030 Aàninistração de Receitas ·2.486. 7701 2.611.108 2. 741.663 2.878. 746 3.022.683 1 13. 74( 031 Assistência Financeira 10.650 1 11.183 1 11. 742 12.329 12.9451
 
-5: i 032 Controle Interno ... 49.440 51.912 1 54.508 57.233 60.095 27.; 1 033 DÍ.vida Interna 14.712.867 15.448.510 16.220.935 17.031.982 17.883.581 ! 81.29: 034 DÍ.vida Externa 6.313.826 6.629.517 6.960.993 7 .309.043 7 .674.495 1i 34.88~ 035 Participação Societária ~.~ ~2.750 a.387 ~o.~ ~.~: 1.961 040 Planejanento e Orçanentação 4.996.124: 5.245.930 5.508.226 5.783.637 6.072.819: 27 .60E 043 Organização e Modernização Admini.ê\_ 1 1 1 . ! trativa 1.055 ! 1.108 : 1.163 1 1.221 1.282 ! e 044 Infonnações Geográficas e Estatís- ticas ! i 994
+5: i 032 Controle Interno ... 49.440 51.912 1 54.508 57.233 60.095 27.; 1 033 DÍ.vida Interna 14.712.867 15.448.510 16.220.935 17.031.982 17.883.581 ! 81.29: 034 DÍ.vida Externa 6.313.826 6.629.517 6.960.993 7 .309.043 7 .674.495 1i 34.88~ 035 Participação Societária ~.~ ~2.750 a.387 ~o.~ ~.~: 1.961 040 Planejanento e Orçanentação 4.996.124: 5.245.930 5.508.226 5.783.637 6.072.819: 27 .60E 043 Organização e Modernização Admini.ê\_ 1 1 1 . ! trativa 1.055 ! 1.108 : 1.163 1 1.221 1.282 ! e 044 Infonnações Geográficas e Estatísticas ! i 994
 
 9021 9471 1.044 1.096 1 ' 045 Estudos e Pesquisas Econânico - s~ ciais 1.256.407 ,. 1.319.227 1.385.188 1.454.447 1.527 .169 5,94; 054 Pesquisa fundamental 2.605 2.735 2.872 3.015 3.166 1• 055 Pesquisa Aplicada 80.796 84.836 89.078 93.532 98.209 44E 056 Desenvolvimento Experimental 83.498 87.673 92.056 96.659 101.492 j 461 057 Infonnação Cientifica e Tecnológica 76.777 80.616 84.847 89.089 93.543 1
 
@@ -645,7 +645,7 @@ IJ-'
 
 I - m.JEl'DOS
 
-Promover o julgam ento e a legisla ção d.as mat~rias de competênc-ia do Govern - traduzi da em Emendas Consti tucion ais, Leis comple mentare s a.. Consti tuiçao, ~ . o, Leis Orgini cas, Leis Ordin~rias, Leis Delega das, Decret os-Leis , Decreto s Legisl ativos e Resolu ções.
+Promover o julgam ento e a legisla ção d.as mat~rias de competência do Govern - traduzi da em Emendas Consti tucion ais, Leis comple mentare s a.. Consti tuiçao, ~ . o, Leis Orgini cas, Leis Ordin~rias, Leis Delega das, Decret os-Leis , Decreto s Legisl ativos e Resolu ções.
 
 II - llEDS
 
@@ -881,7 +881,7 @@ I - IJlDIRSIJ; DE 'IOll&S AS ilMIES
 
 I - CJBJEITIOS
 
-Suprir o Estado de mapa geogr áfico atuali zado numa escala compa tivel com a dimen são das áreas permit indo aos divers os ~rgãos estadu ais terem uma visão ampla dos princi pais aciden tes natura is e artifi ciais , bem como Topon ímia.
+Suprir o Estado de mapa geogr áfico atuali zado numa escala compa tivel com a dimen são das áreas permit indo aos divers os ~rgãos estadu ais terem uma visão ampla dos princi pais aciden tes natura is e artificiais , bem como Topon ímia.
 
 II - .US
 
@@ -1247,7 +1247,7 @@ ll'll Cr$ 1.000. 00
 
 I - OBJEIItOS
 
-Forn ecer o aten dime nto a clie ntel a de O a 6 anos port ador a de défi cit de apre ndiz agem e a cria nça prec oce, supe rdot ada, que nece ssita m de um tipo espe cial de orie ntaç ão.
+Forn ecer o aten dime nto a clie ntel a de O a 6 anos port ador a de déficit de apre ndiz agem e a cria nça prec oce, supe rdot ada, que nece ssita m de um tipo espe cial de orie ntaç ão.
 
 II - IEU S
 
@@ -1269,7 +1269,7 @@ Reduzi r parcial mente o défici t habitac ional de modo que as familia s de bai
 
 II - lllCl'A5
 
-" All0.5/QUAllTIDADE ESPECllICAÇÃO DÊ Hl!Dm• 1991 1992 1993 1994 1995 . Recupe rar e reform ar unidade s habi tacion ais. Unid. 1.300 1.430 t.573 1.730 1.903 . Implantar e melhorar infra-e strutu ra em conjun tos reside nciais. Unid. 26 29 31 35 38 . Construção de conjuntos habitacio- nais. Unid. 6 7 8 9 10 . Aquisição de unidades habitacionai Unid. soo 550 605 666 732
+" All0.5/QUAllTIDADE ESPECllICAÇÃO DÊ Hl!Dm• 1991 1992 1993 1994 1995 . Recupe rar e reform ar unidade s habi tacion ais. Unid. 1.300 1.430 t.573 1.730 1.903 . Implantar e melhorar infra-e strutu ra em conjun tos reside nciais. Unid. 26 29 31 35 38 . Construção de conjuntos habitacionais. Unid. 6 7 8 9 10 . Aquisição de unidades habitacionai Unid. soo 550 605 666 732
 
 I - IU!COll.sm DE 'IODAS AS fCMiiS
 
@@ -1383,7 +1383,7 @@ Dotar as comuni dades mais carente s, de meios adequad os para enfren tar os per
 
 II - llEDS
 
-UIIIDAJJJ AllOS/Q UOTIDA DE ilSPllCl l •CAçio DE Ml!Dmi 1991 1992 1993 1994 1995 . Perfuração e instalação de poços tubula res. Poços 15 17 19 21 23 . Implantação e ampliação de abas- tecime nto de água singelo . Unid. 78 86 95 105 116 • Sistern as rurais Unid. 15 17 19 21 23 . Melhoria de, sistemas de abasteci- mento de agua. Unid. 5 6 7 8 9 . Construção e ampliação de siste- mas de abastec imento d 1 água. Unid. 2 2 3 4 5
+UIIIDAJJJ AllOS/Q UOTIDA DE ilSPllCl l •CAçio DE Ml!Dmi 1991 1992 1993 1994 1995 . Perfuração e instalação de poços tubula res. Poços 15 17 19 21 23 . Implantação e ampliação de abas- tecime nto de água singelo . Unid. 78 86 95 105 116 • Sistern as rurais Unid. 15 17 19 21 23 . Melhoria de, sistemas de abastecimento de agua. Unid. 5 6 7 8 9 . Construção e ampliação de sistemas de abastec imento d 1 água. Unid. 2 2 3 4 5
 
 II - IUJDJllSQ; DE 'IODM .IS flMIES
 
@@ -1649,7 +1649,7 @@ l'URKAÇÃO PARA O SE1'm PBDIÁllIO
 
 I - muEl 'IlOS
 
-Forma r mão-d e-obra espec ialme nte em T~cnicas agrop ecuar ios atrav~s do ensin o profi ssion aliza nte a nivel de segun do grau com vista s ao desen volvim ento do setor prim~rio da econo mia.
+Forma r mão-d e-obra espec ialme nte em T~cnicas agrop ecuar ios atrav~s do ensin o profission aliza nte a nivel de segun do grau com vista s ao desen volvim ento do setor prim~rio da econo mia.
 
 II - MEUS
 
@@ -1721,7 +1721,7 @@ U1'ID.ADI AMOS/QU.AllTID.AD.ll: iJSPJiCll !CAÇÃO Dll: HEDIDj 1991 1992 1993 19
 
 1991 1.32 1.13 0 1992 1.387 .186 1993 1.456.545 1994. 1.529.372 1995 t.605 .841 7,30 0.07 4
 
-Ampliação, consolidação e fortalecimento do sistema de infra- estrutura econômica, corno meio de viabilizar a dinamização do setor produt! vo, bem corno adequar as reais necessidades da população, os serviços so ciais básicos ofertados pelo sistema.
+Ampliação, consolidação e fortalecimento do sistema de infra-estrutura econômica, corno meio de viabilizar a dinamização do setor produt! vo, bem corno adequar as reais necessidades da população, os serviços so ciais básicos ofertados pelo sistema.
 
 ObjetiYO
 
@@ -1801,7 +1801,7 @@ Assegurar as condições mínimas ~e segurança ~ proteçao nas operações do t
 
 n - llEr.AS
 
-DJIIDADI ANOS/QUAllTIDADE ESPllCllICAÇÃ«> DE Ml!llm 1Q91 1992 1993 1994 1995 . Implantar infra-est rutura em Aero- portos. 2 3 4 5 6 7
+DJIIDADI ANOS/QUAllTIDADE ESPllCllICAÇÃ«> DE Ml!llm 1Q91 1992 1993 1994 1995 . Implantar infra-est rutura em Aeroportos. 2 3 4 5 6 7
 
 1 - IEDlllSll> DE 'IODAS .AS JlMliS
 
@@ -1815,7 +1815,7 @@ Disciplinar e regularizar o fluxo de passageiros e dos meios de transporte, al~m
 
 II - llEbS
 
-ESPllCDIC&ÇÃO UJIIDo.J AllOS/QU.Alft'IDADE DE MmmA 1991 1992 1993 1994 1995 . Construção de Terminais Rodoviá rios. Unid. 3 4 5 6 7 . Restauração de Terminais Rodoviá rios. Unid. 1 2 3 4 5 . Manutenção e Conservação de Ter- minais Rodoviários. Unid. 5 6 7 8 9
+ESPllCDIC&ÇÃO UJIIDo.J AllOS/QU.Alft'IDADE DE MmmA 1991 1992 1993 1994 1995 . Construção de Terminais Rodoviá rios. Unid. 3 4 5 6 7 . Restauração de Terminais Rodoviá rios. Unid. 1 2 3 4 5 . Manutenção e Conservação de Terminais Rodoviários. Unid. 5 6 7 8 9
 
 CU - RmntS!li DE 'IODAS AS llMIES
 
@@ -2063,7 +2063,7 @@ II - IEl'AS
 
 -
 
-l!SPl!C Diçaçin OXID.mJ AllOS/QUAlft'IDADE DE MEDmi 1991 1992 1993 1994 1995 . Atendimentos de pessoas pelo Bal- cão da Econom ia. Pessoa 150. 000 165.000 181. soo 199 .650 219.615
+l!SPl!C Diçaçin OXID.mJ AllOS/QUAlft'IDADE DE MEDmi 1991 1992 1993 1994 1995 . Atendimentos de pessoas pelo Balcão da Econom ia. Pessoa 150. 000 165.000 181. soo 199 .650 219.615
 
 [I - Rf!Dlll sm DE 'l'OllAS AS fllluiS
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3129"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3129/3129_texto_integral.pdf"
 sha256_fonte: "104a051a7cdc2411d36a27f39e2a6568fdf41211f849e6a6d2b3940d5043e270"
-sha256_texto: "802ab7b1d2bfcbe271319468d0ee16b7461848037277e6eac903fd1d41597dde"
+sha256_texto: "bf1a0e8ed91951441be62d1c09823967066c07d712cf92edd9443bbd796f6700"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,12 +23,12 @@ LEI Nº. 11.791 DE 02 DE DEZEMBRO DE 2003 INSTITUI O DIA E A SEMANA DO MIGRANTE 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica instituído o dia e a Semana do Migrante, que deverá ocorrer anualmente na semana do dia 25 de junho, ora fixado como o Dia do Migrante.
+**Art. 1º** - Fica instituído o dia e a Semana do Migrante, que deverá ocorrer anualmente na semana do dia 25 de junho, ora fixado como o Dia do Migrante.
 
-**Art. 2º** ­ A Prefeitura Municipal, por intermédio de seu órgão competente, em conjunto com entidades interessadas, disciplinará as festividades alusivas à data.
+**Art. 2º** - A Prefeitura Municipal, por intermédio de seu órgão competente, em conjunto com entidades interessadas, disciplinará as festividades alusivas à data.
 
 **Parágrafo único** – Os eventos realizados na Vila Pompéia por iniciativa da comunidade local ficam incorporados oficialmente às comemorações da Semana do Migrante.
 
-**Art. 3º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação.
 
 Campinas, 02 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4979 Autoria: Vereador Paulo Bufalo

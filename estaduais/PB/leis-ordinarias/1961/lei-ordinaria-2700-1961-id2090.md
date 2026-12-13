@@ -27,11 +27,11 @@ a) o Presidente;
 
 b) um representante da Secretaria da Via - ção e Obras Públicas;
 
-c) um representante da Federação do Comér- cio da Paraíba;
+c) um representante da Federação do Comércio da Paraíba;
 
 d) um representante da Federação das Indús trias da Paraíba;
 
-e) um representante da Associação Paraiba- na de Imprensa;
+e) um representante da Associação Paraibana de Imprensa;
 
 f) um representante do Clube de Engenha -
 
@@ -49,7 +49,7 @@ h) o Diretor da própria autarquia, ou quem suas vezes fizer, na qualidade de me
 
 **§ 3º** - O Presidente e os demais componentes do Conselho, terão un mandato de dois (2) anos, podendo, a Juizo do Governador, ser reconduzido por igual período.
 
-**§ 48** - Con permissão, ou a convite do Presidente, poderão participar das reuniões, sem direito a voto, pessoas jul- gadas capazes de contribuir para a elucidação de questões da com- petência do Conselho.
+**§ 48** - Con permissão, ou a convite do Presidente, poderão participar das reuniões, sem direito a voto, pessoas julgadas capazes de contribuir para a elucidação de questões da competência do Conselho.
 
 **Art. 22** - Com exceção do Conselho Rodoviário do D.E.R., que conservará a mesma denominação, os demais passarão a denominar-se "Conselho-Diretor".
 

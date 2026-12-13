@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.° de setembro , de 24 5.798 de 1993 Autoriza o Poder Executivo a doar à Cia. de Industrialização do Estado da Paraí- ba- CINEP o imovel que menciona, e da outras providências.
+LEI N.° de setembro , de 24 5.798 de 1993 Autoriza o Poder Executivo a doar à Cia. de Industrialização do Estado da Paraíba- CINEP o imovel que menciona, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Poder Executivo autorizado a doar a Companhia de Industrialização do Estado da Paraíba-CINEP, um terreno de propriedade do Estado, com a área de 11.082,72m2, situa do à Av. Almeida Barreto, no Bairro de São José, em Campina Grande, neste Estado, com as características referidas no Dec.nº 15.061, de 29 de dezembro de 1992, que considerou de utilidade pública, para o fim de desapropriação.
 
-**Art. 20** - O terreno descrito no artigo precedente será incorporado aos Distritos Industriais da Paraíba, para imple- mentação do Programa Estadual de Assentamento e Expansão Indus- trial do Estado.
+**Art. 20** - O terreno descrito no artigo precedente será incorporado aos Distritos Industriais da Paraíba, para implementação do Programa Estadual de Assentamento e Expansão Industrial do Estado.
 
-**§ 10** - Para os fins específicos nesta Lei, o ter reno será avaliado e alienado pelo seu justo valor, na forma da legislação que rege a transferência de lotes para os empreendimen tos industriais considerados de relevante interesse para o desen- volvimento estadual.
+**§ 10** - Para os fins específicos nesta Lei, o ter reno será avaliado e alienado pelo seu justo valor, na forma da legislação que rege a transferência de lotes para os empreendimen tos industriais considerados de relevante interesse para o desenvolvimento estadual.
 
-**§ 29** - 0 produto a ser obtido com a transferên- cia do imóvel será recolhido ao Fundo de Industrialização do Es- tado da Paraíba-FUNDESP, para reaplicação no Programa de que tra CAE/vls
+**§ 29** - 0 produto a ser obtido com a transferência do imóvel será recolhido ao Fundo de Industrialização do Estado da Paraíba-FUNDESP, para reaplicação no Programa de que tra CAE/vls
 
 FURUCADO NO D. ORCIAI P DATA
 

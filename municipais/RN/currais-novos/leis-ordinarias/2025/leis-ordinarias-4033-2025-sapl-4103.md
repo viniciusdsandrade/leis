@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/4103"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/ta/30/text"
 sha256_fonte: "851138d71a2c7a50ad532fb9940453df06d463b9132018d2de4be144e2f361cf"
-sha256_texto: "560f8dbbcc7c8e4be90acc994dfad3a6ec53bfc1800d160f59560845cef88727"
+sha256_texto: "8237210198b92376596b9376154dd564fc52d16ece53a85da20e1e5a34ff4a46"
 capturado_em_fonte: "2026-10-28T09:43:00.913063-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -550,7 +550,7 @@ nos casos em que o acolhimento familiar for inferior a 01 (um) mês, a família 
 
 II –
 
-nos acolhimentos superiores a 01 (um) mês, a família acolhedora receberá bolsa- auxílio integral a cada 30 dias de acolhimento, conforme estabelecido em Decreto pelo Poder Público com recursos em dotação orçamentária específica.
+nos acolhimentos superiores a 01 (um) mês, a família acolhedora receberá bolsa-auxílio integral a cada 30 dias de acolhimento, conforme estabelecido em Decreto pelo Poder Público com recursos em dotação orçamentária específica.
 
 
 III –

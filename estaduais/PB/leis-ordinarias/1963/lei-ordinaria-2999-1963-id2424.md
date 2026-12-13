@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2.999 , de 10 de Abril de 19 63 Autoriza o Govêrno do Es- tado a abrir o crédito especial de ..... Cr$ 500. 000, 00, para a construção do prédio da Coletoria Estadual de S. José de Piranhas.
+LEI N.° 2.999 , de 10 de Abril de 19 63 Autoriza o Govêrno do Estado a abrir o crédito especial de ..... Cr$ 500. 000, 00, para a construção do prédio da Coletoria Estadual de S. José de Piranhas.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

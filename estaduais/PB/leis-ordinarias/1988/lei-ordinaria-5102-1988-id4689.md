@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PAR AÍBA: Faço sab er que o Pod er Legislativo decre
 
 Art . 19 - Fic a o Pod er Exe cut ivo aut ori zad o a con ced er pe~ são esp eci al cor res pon den te a 10 (de z) vez es o val or do ven cim do ao niv el 1, do Qua dro Per ma ent o atr ibu í- nen te do Est ado , a MARIA DE FÃT viú va do ex- Del ega do de Po lic ia IMA OLI VEI RA, Civ il Jor dão Mo reir a da Sil va, co) vez es a EDI CLE IDE PEREIRA e de 5 (ci n- DE LIMA e MARIA IN~S FERREIRA COUTINHO, viú - vas res pec t).v am ent e, dos ex- Ag ent es de Inv est iga ção Edm ilto n na e Ab iel Pog gi Cou tinh o, mo dos San tos Via rtos no cum prim ent o do dev er.
 
-Par ágr afo úni co - As pen sõe s de que tra ta est e art igo , se- rão pag as ind epe nde nte me nte das que já vin ham sen do per ceb ida s leg isla ção per tin ent e. na form a da
+Par ágr afo úni co - As pen sõe s de que tra ta est e art igo , serão pag as ind epe nde nte me nte das que já vin ham sen do per ceb ida s leg isla ção per tin ent e. na form a da
 
 Art . 29 - As des pes as dec orr ent es da exe cuç ão des ta lei cor rer ão à con ta do Tes our o do Est ado .
 

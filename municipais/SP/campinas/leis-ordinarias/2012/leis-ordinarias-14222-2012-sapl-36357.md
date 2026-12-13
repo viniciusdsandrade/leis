@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36357"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36357/36357_texto_integral.pdf"
 sha256_fonte: "c794452ba208a06f8d16e97a4cb1c7d8a66759452d607b2118e0b2c465392199"
-sha256_texto: "fe6f0d7fe8229fff9a01722926e7cda99a6c5cabd355aae8df18d515d25c5b26"
+sha256_texto: "a98ade31644706321f926b6bc2527bdc97cd30f8d789bdeadb85888cdf4a587a"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica a Administração Pública Municipal obrigada a implantar o Programa de Humanização permanente de apoio psicológico às mulheres que sofrerem aborto espontâneo ou óbito fetal no âmbito hospitalar da Rede Municipal de Saúde.
 
-**Art. 2º** - O Programa contará com proﬁssionais das áreas de psicologia e assistência social contemplados no quadro funcional da Prefeitura Municipal de Campinas.
+**Art. 2º** - O Programa contará com profissionais das áreas de psicologia e assistência social contemplados no quadro funcional da Prefeitura Municipal de Campinas.
 
 **Parágrafo único** - Constatado o aborto espontâneo ou óbito fetal no âmbito hospitalar da Rede Municipal de Saúde, caberá ao psicólogo avaliar a paciente e, se for o caso, encaminhá-la ao Centro de Saúde mais próximo de sua residência para tratamento com o psicólogo e acompanhamento da assistente social junto à respectiva família.
 

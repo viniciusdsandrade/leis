@@ -21,9 +21,9 @@ LEI N. 1.875, de 17 de Novembro Proibe a distribuiçao de carteiras qu cagerneta
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica proíbida a distribuição, a elementos estra- nhos aos quadros do Departamento da Polícia Civil do Estado, de cartei ras, cadernetas ou outros quaisquer documentos que os identifiquem co- mo auxiliares do policiamento civil.
+**Art. 1º** - Fica proíbida a distribuição, a elementos estranhos aos quadros do Departamento da Polícia Civil do Estado, de cartei ras, cadernetas ou outros quaisquer documentos que os identifiquem como auxiliares do policiamento civil.
 
-**Parágrafo único** - O Diretor do Departamento da Polícia Ci- vil providenciara, dentro de trinta (30) dias, após a publicação desta Lei, o recolhimento das carteiras ou cadernetas fornecidas que, desde já, são consideradas de nenhum efeito.
+**Parágrafo único** - O Diretor do Departamento da Polícia Civil providenciara, dentro de trinta (30) dias, após a publicação desta Lei, o recolhimento das carteiras ou cadernetas fornecidas que, desde já, são consideradas de nenhum efeito.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica ção, revogudas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Novembro de 1958, 70º da Proclamação da Republica.
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.497 de 12 de julho de 19 56. Autoriza o Govêrno do Esta- do § assumir responsabilidade so- lidaria de emprestimo.
+LEI N. 1.497 de 12 de julho de 19 56. Autoriza o Govêrno do Estado § assumir responsabilidade solidaria de emprestimo.
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a as- sumir a responsabilidade solidária do empréstimo até 0$ 500.000,00 (quinhentos mil cruzeiros) a ser contraido pela Prefeitura Munici pal de Princesa Isabel com o Banco de Desenvolvimento Economico , para aquisição de um trator com seus accessórios.
+**Art. 19** - Fica o Govêrno do Estado autorizado a assumir a responsabilidade solidária do empréstimo até 0$ 500.000,00 (quinhentos mil cruzeiros) a ser contraido pela Prefeitura Munici pal de Princesa Isabel com o Banco de Desenvolvimento Economico , para aquisição de um trator com seus accessórios.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 12 de julho de 1956, 68e da Proclamação da República. Faro desina
 

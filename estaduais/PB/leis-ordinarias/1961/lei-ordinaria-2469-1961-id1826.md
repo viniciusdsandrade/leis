@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 2.469 de 12 de Outubro de 19 61 Autoriza concessão de sub- venção anual ao Iafú lube, de San- ta luzia.
+LEI N. 2.469 de 12 de Outubro de 19 61 Autoriza concessão de subvenção anual ao Iafú lube, de Santa luzia.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 28** - O pagamento da mencionada quantia 1á-se-á - mediante prova do registro da pessoa jurídica de direito privado, beneficiada nesta Lei.
 
-**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 12 de outubro de 1961; 720 da Proolamação da República.
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 720 da Proolamação da República.
 
 PUBLI ALO I.. 1E7 14 Em /7/ 10/161

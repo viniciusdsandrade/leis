@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MIGUE
 fonte: "https://sapl.campinas.sp.leg.br/norma/26737"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2010/26737/26737_texto_integral.pdf"
 sha256_fonte: "fdcde79379a39b4af79f3e2a21246000e721b8a26c30bd35a141b929fb9c893d"
-sha256_texto: "8bdf0d1cbbc31d17165956f21b35c5f8b270f10b03377e2d5d6948ebd92bec01"
+sha256_texto: "8ef51399e04cfe0baa315064503c41eaa0ebd6174058438d6c238b60922022d7"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica instituída a “Semana Municipal de Valorização da Primeira Infância”, a ser celebrada anualmente entre os dias 12 a 18 de outubro.
 
-**Parágrafo único** - A “Semana Municipal de Valorização da Primeira Infância” tem como objetivo conscientizar a população sobre a importância dos primeiros anos de vida, idade compreendida entre zero a seis anos, para a formação de cidadãos mais aptos à convivência social, tornando- se agente de ações, em seu contexto social, que contribuam para a formação de um mundo melhor.
+**Parágrafo único** - A “Semana Municipal de Valorização da Primeira Infância” tem como objetivo conscientizar a população sobre a importância dos primeiros anos de vida, idade compreendida entre zero a seis anos, para a formação de cidadãos mais aptos à convivência social, tornando-se agente de ações, em seu contexto social, que contribuam para a formação de um mundo melhor.
 
 **Art. 2º** - Vetado.
 

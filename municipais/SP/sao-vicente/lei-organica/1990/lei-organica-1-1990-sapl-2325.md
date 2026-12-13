@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saovicente.sp.leg.br/norma/2325"
 fonte_texto: "https://sapl.saovicente.sp.leg.br/media/sapl/public/normajuridica/1990/2325/lom_-_20-2-2025.pdf"
 sha256_fonte: "c2851e936de17ee6642275414ce46b83dc43c188eb5d8ef19f56e453169fff1a"
-sha256_texto: "a4e116fa550cee438525e85265c8ca53ecacc555527be0f52749bd2ccc1c43e1"
+sha256_texto: "4c05f6f133ec609bd913c1427d3d27fe299879083258033e86bb4dfdba169e23"
 baixado_em: "2026-10-15"
 ---
 
@@ -459,7 +459,7 @@ XV - solicitar intervenção no Município, nos casos admitidos pela Constituiç
 
 I - substituir o Presidente da Câmara em suas faltas, ausências, impedimentos ou licenças; .(Emenda n.º 4)
 
-II - promulgar e fazer publicar, obrigatoriamente, as resoluções e os decretos- legislativos sempre que o Presidente, ainda que em exercício, deixar de fazê-lo no prazo estabelecido; (Emenda n.º 4)
+II - promulgar e fazer publicar, obrigatoriamente, as resoluções e os decretos-legislativos sempre que o Presidente, ainda que em exercício, deixar de fazê-lo no prazo estabelecido; (Emenda n.º 4)
 
 III - promulgar e fazer publicar as leis, obrigatoriamente, quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do cargo. (Emenda n.º 4)
 
@@ -861,7 +861,7 @@ c) veta-o total ou parcialmente.
 
 **§ 1.º** - O veto deverá ser justificado e, quando parcial, somente abrangerá texto integral de artigo, de parágrafo, de inciso, de alínea ou de ítem.
 
-**§ 2.º** - O Prefeito, sancionando e promulgando a matéria não vetada, deverá encaminhá- la para publicação dentro do prazo de 5 (cinco) dias úteis. (Emenda n.º 89)
+**§ 2.º** - O Prefeito, sancionando e promulgando a matéria não vetada, deverá encaminhá-la para publicação dentro do prazo de 5 (cinco) dias úteis. (Emenda n.º 89)
 
 **§ 3.º** - A Câmara deliberará sobre o veto, em um único turno de discussão e votação, no prazo de trinta dias de seu recebimento, considerando-se rejeitado quando obtiver o voto contrário da maioria absoluta de seus membros. (Emenda n.º 11)
 
@@ -1003,7 +1003,7 @@ qualidade, assumirá a chefia do Poder Executivo, procedendo-se assim repetidas 
 
 ###### Subseção VI Da Licença e das Férias
 
-**Art. 82** - O Prefeito e o vice-Prefeito não poderão, sem licença da Câmara Municipal, ausentar- se do Município por período superior a quinze dias, sob pena de perda do mandato.
+**Art. 82** - O Prefeito e o vice-Prefeito não poderão, sem licença da Câmara Municipal, ausentar-se do Município por período superior a quinze dias, sob pena de perda do mandato.
 
 **Art. 83** - O Prefeito poderá licenciar-se:
 
@@ -1213,7 +1213,7 @@ reconhecido saber jurídico, reputação ilibada e preferencialmente com experi�
 
 **Art. 100** - A Procuradoria-Geral do Município reger-se-á por lei própria, atendendo-se, com relação aos seus integrantes, o disposto nos arts. 37, XII e 39, § 1.º da Constituição Federal.
 
-**Parágrafo único** - O ingresso na classe inicial da carreira de Procurador Municipal far- se-á mediante concurso público de provas e títulos.
+**Parágrafo único** - O ingresso na classe inicial da carreira de Procurador Municipal far-se-á mediante concurso público de provas e títulos.
 
 ### Título IV Da Administração Pública
 
@@ -1375,7 +1375,7 @@ Página 32 de 79
 
 I - tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo, emprego ou função;
 
-II - investido no mandato de Prefeito será afastado do cargo, emprego ou função, sendo- lhe facultado optar pela sua remuneração;
+II - investido no mandato de Prefeito será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 
 III - investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
 
@@ -1935,7 +1935,7 @@ VI - a concessão ou utilização de créditos ilimitados;
 
 VII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art. 176;
 
-VIII - a instituição de fundos de qualquer natureza, sem prévia au-torização legislativa.
+VIII - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
 
 **§ 1.º** - Nenhum investimento, cuja execução ultrapasse um exercício financeiro, poderá ser iniciado sem prévia inclusão no plano plurianual ou sem lei que autorize a inclusão, sob pena de crime de responsabilidade.
 
@@ -2337,7 +2337,7 @@ IV - quanto ao aspecto administrativo deverá o plano consignar normas de organi
 
 **§ 2.º** - REVOGADO (Emenda n.º 84)
 
-**§ 3.º** - Da elaboração do plano diretor participarão entidades repre-sentativas da comunidade diretamente interessada conforme lei específica, através de consultas e debates das várias etapas do processo de análise e decisão.
+**§ 3.º** - Da elaboração do plano diretor participarão entidades representativas da comunidade diretamente interessada conforme lei específica, através de consultas e debates das várias etapas do processo de análise e decisão.
 
 **§ 4.º** - As normas municipais de parcelamento, de loteamento, de zoneamento e de edificação atenderão às peculiaridades locais e às legislações federal e estadual.
 
@@ -2413,7 +2413,7 @@ I - racionalizar o uso de recursos municipais destinados ao setor;
 
 II - dispor de meios para pleitear verbas junto aos Governos Estadual e Federal. Página 58 de 79
 
-**Art. 246** - Na promoção de seus programas de habitação popular, o Município deverá articular- se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
+**Art. 246** - Na promoção de seus programas de habitação popular, o Município deverá articular-se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
 **Art. 247** - O Poder Público priorizará a construção de casas populares destinadas aos servidores públicos municipais, que terão garantidas formas de pagamento condizentes com seus salários.
 
@@ -2437,7 +2437,7 @@ V - manter um sistema de defesa sanitária animal e vegetal;
 
 VI - criar sistema de inspeção e fiscalização de insumos agropecuários;
 
-VII - criar sistemas de inspeção, fiscalização, normatização, pa-dronização e classificação de produtos de origem animal e vegetal;
+VII - criar sistemas de inspeção, fiscalização, normatização, padronização e classificação de produtos de origem animal e vegetal;
 
 VIII - manter e incentivar a pesquisa agropecuária;
 
@@ -2633,7 +2633,7 @@ Página 63 de 79
 
 **Art. 298** - Os manguezais existentes no Município passam a ser áreas de preservação ecológica, vedada a sua ocupação ou destruição pelo Poder Público ou por particulares.
 
-**§ 1.º** - No caso de obras de comprovado alcance social, cuja im-plantação não seja possível transferir, a ocupação de manguezais não poderá exceder a 10% (dez por cento) de sua área total e deverá ser precedida de Relatório de Impacto Ambiental realizado por órgãos do Estado ou da União.
+**§ 1.º** - No caso de obras de comprovado alcance social, cuja implantação não seja possível transferir, a ocupação de manguezais não poderá exceder a 10% (dez por cento) de sua área total e deverá ser precedida de Relatório de Impacto Ambiental realizado por órgãos do Estado ou da União.
 
 **§ 2.º** - Lei definirá as formas de proteção e fiscalização e regulamentará o uso previsto no parágrafo anterior.
 
@@ -2759,7 +2759,7 @@ IV - desempenho das ações de vigilância sanitária e epidemiológica.
 
 **§ 1.º** - As ações e os serviços de preservação da saúde abrangem o ambiente natural, os locais públicos e de trabalho.
 
-**§ 2.º** - As ações e serviços de saúde serão realizados, preferen-cialmente, de forma direta, pelo Município ou através de terceiros, e pela iniciativa particular, na forma de convênios.
+**§ 2.º** - As ações e serviços de saúde serão realizados, preferencialmente, de forma direta, pelo Município ou através de terceiros, e pela iniciativa particular, na forma de convênios.
 
 **§ 3.º** - A assistência à saúde é livre à iniciativa particular.
 
@@ -2833,9 +2833,9 @@ Página 70 de 79
 
 **§ 1.º** - As creches deverão atender a crianças de zero a três anos e a pré-escolas de quatro a seis anos, em período parcial ou integral, conforme as necessidades dos usuários.
 
-**§ 2.º** - As creches e as pré-escolas deverão funcionar de forma in-tegrada, a fim de garantir um processo contínuo de educação básica.
+**§ 2.º** - As creches e as pré-escolas deverão funcionar de forma integrada, a fim de garantir um processo contínuo de educação básica.
 
-**§ 3.º** - As creches e as pré-escolas têm função educativa, de ma-nutenção e desenvolvimento da saúde, de guarda e assistência à criança, em complemento à ação da família.
+**§ 3.º** - As creches e as pré-escolas têm função educativa, de manutenção e desenvolvimento da saúde, de guarda e assistência à criança, em complemento à ação da família.
 
 **§ 4.º** - O Poder Público deverá manter em funcionamento no Município pelo menos uma creche para cada 4.500 (quatro mil e quinhentos) habitantes. [Emenda 50]
 
@@ -2965,7 +2965,7 @@ VI - proceder ao tombamento de imóveis de valor histórico, artístico, paisag�
 
 I - firmar convênio de intercâmbio e cooperação financeira com entidades públicas e privadas para prestação de orientação e assistência à criação e manutenção de biblioteca pública;
 
-II - prover, mediante incentivos especiais ou concessão de prêmios e bolsas, atividades e estudos de interesse local, de natureza histórica, científica, literária, artística e sócio- econômica.
+II - prover, mediante incentivos especiais ou concessão de prêmios e bolsas, atividades e estudos de interesse local, de natureza histórica, científica, literária, artística e sócio-econômica.
 
 **Art. 341** - O Poder Público manterá, obrigatoriamente, o Conselho de Defesa do Patrimônio Cultural de São Vicente, órgão colegiado, autônomo e deliberativo, vinculado ao órgão de Cultura do Município, composto por representantes do Poder Público, entidades preservacionistas e representantes da sociedade civil que dentre outras atribuições deverá: (Emenda n.º 89)
 

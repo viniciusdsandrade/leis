@@ -51,11 +51,11 @@ VI - deliberar com a presença da maioria absoluta dos seus integrantes, havendo
 
 **Art. 5°** A fiscalização de obras e serviços, bem como das
 
-órgãos e instituições públicas, garantido-s~r\_ Al ffntidades não- governamentais e população em geral dela Particip~V
+órgãos e instituições públicas, garantido-s~r\_ Al ffntidades não-governamentais e população em geral dela Particip~V
 
 **Art. 50** A fiscalização de obras e serviços, bem como das
 
-órgãos e instituições públicas, garantido-se as entidades não- governamentais e população em geral dela participar.
+órgãos e instituições públicas, garantido-se as entidades não-governamentais e população em geral dela participar.
 
 **Art. 60** Os recursos financeiros do Estado e/ou derivados de convênios, acordos, ajustes, financiamentos e/ou empréstimos destinados ao desenvolvimento de ações de interesse da Região Metropolitana de Barra de Santa Rosa serão aplicados através do Fundo de Desenvolvimento Estadual- FDE.
 

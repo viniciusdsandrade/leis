@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11391.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11391/2022"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76821c5e340182879c486b019b"
 sha256_fonte: "398f898987404b1b6ac3eb4b1e908257248a21b532fec11c1cc3e85c55c3188e"
-sha256_texto: "3a81a9e1c17549fcf677200c7b84bfca52c32464f25264e81f826860355a00b1"
+sha256_texto: "9c29b6b65b1365fa12021597711aa1679d5acbe7964b535cc8c15773c2a1340e"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o desenho da identificação do veículo"
 revogada: null
 ---
 
@@ -75,3 +76,4 @@ Cor: preta.
 
 Exemplo:
 
+[imagem não transcrita]

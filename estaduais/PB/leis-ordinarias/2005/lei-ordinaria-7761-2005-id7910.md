@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 2º** Fica o Governo do Estado, através da Secretaria de Estado do Desenvolvimento Econômico, responsável pela definição dos parâmetros do programa.
 
-**Parágrafo único.** Será levada em consideração a necessidade de fomentar a produção, através de iniciativas de financiamento e cap~itação dos-produtores, para o manejo cultural e pós- colheita da mamona. ·
+**Parágrafo único.** Será levada em consideração a necessidade de fomentar a produção, através de iniciativas de financiamento e cap~itação dos-produtores, para o manejo cultural e pós-colheita da mamona. ·
 
 **Art. 3º** Para fins de cumprimento desta Lei, o Poder Executivo fica autorizado a firmar convênios com instituições oficiais de crédito, como o Banco do Brasil e Banco do Nordeste, para obter linhas de crédito especificas para o financiamento da atividade produtiva incentivada nesta Leit
 

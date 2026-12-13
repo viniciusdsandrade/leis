@@ -21,7 +21,7 @@ LEI N.° 3.318 , de 31 de maio de 1965 Institui gratificação espe - cial na Ca
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Ao servidor da Casa Civil do Governador, desig nado para o plantão permanente, na sede do Poder Executivo, inclusive aos do- mingos, feriados e dias santificados, será atribuida, mensalmente, pela pres - tação de serviço noturno, uma gratificação especial não superior a dois terços (2/3) dos seus vencimentos, sem prejuizo da percepção de gratificações ou quaisquer outras vantagens a que já tenha direito, ou que venha a fazer jús, por fôrça de Lei ou regulamento.
+**Art. 1º** - Ao servidor da Casa Civil do Governador, desig nado para o plantão permanente, na sede do Poder Executivo, inclusive aos domingos, feriados e dias santificados, será atribuida, mensalmente, pela pres - tação de serviço noturno, uma gratificação especial não superior a dois terços (2/3) dos seus vencimentos, sem prejuizo da percepção de gratificações ou quaisquer outras vantagens a que já tenha direito, ou que venha a fazer jús, por fôrça de Lei ou regulamento.
 
 **Art. 2º** - Revogadas as disposições em contrário, a pre - sente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de maio de 1965; ano 77? da Proclamação da República.
 

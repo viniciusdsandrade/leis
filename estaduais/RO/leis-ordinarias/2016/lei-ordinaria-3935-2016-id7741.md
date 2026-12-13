@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI N° 3.935, DE 28 DE NOVEMBRO DE 2016.
 
-Estabelece requisitos para aprovação de Plano de Manejo Florestal em áreas de posse rural, tendo como objetivo o desen- volvimento sustentável.
+Estabelece requisitos para aprovação de Plano de Manejo Florestal em áreas de posse rural, tendo como objetivo o desenvolvimento sustentável.
 
 ,
 
@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO,
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Os Planos de Manejo Florestal em Regime Sustentado poderão ser implan- tados em áreas de posse de imóveis rurais no Estado de Rondônia, como já estabelece a Legislação Federal, desde que atendam os seguintes requisitos:
+**Art. 1°.** Os Planos de Manejo Florestal em Regime Sustentado poderão ser implantados em áreas de posse de imóveis rurais no Estado de Rondônia, como já estabelece a Legislação Federal, desde que atendam os seguintes requisitos:
 
 I - a posse de imóvel rural deverá ser exerci da pelo requerente do Plano de Manejo Florestal: e
 
@@ -53,13 +53,13 @@ VIII - contrato de concessão de uso de terras públicas;
 
 IX - contrato de transferência de aforamento;
 
-x - documento lavrado por órgão fundiário estadual ou federal que certifique a pos- se mansa e pacífica da área em questão, expedido a menos de 30 (trinta) dias da data de protocolo perante o órgão ambiental; e
+x - documento lavrado por órgão fundiário estadual ou federal que certifique a posse mansa e pacífica da área em questão, expedido a menos de 30 (trinta) dias da data de protocolo perante o órgão ambiental; e
 
 XI - decisão judicial que reconheça posse.
 
-**Parágrafo único.** Em não havendo qualquer dos documentos relacionados no caput deste artigo, será aceito como comprovação da posse, cumulativamente, os seguintes do- cumentos:
+**Parágrafo único.** Em não havendo qualquer dos documentos relacionados no caput deste artigo, será aceito como comprovação da posse, cumulativamente, os seguintes documentos:
 
-I - documento lavrado pela Agência de Defesa Sanitária, Agrosilvopastoril do Esta- do de Rondônia ou Empresa de Assistência Técnica e Extensão Rural do Estado de Ron- dônia, reconhecendo a atividade rural desenvolvida no imóvel;
+I - documento lavrado pela Agência de Defesa Sanitária, Agrosilvopastoril do Estado de Rondônia ou Empresa de Assistência Técnica e Extensão Rural do Estado de Rondônia, reconhecendo a atividade rural desenvolvida no imóvel;
 
 II - documento lavrado por órgãos oficiais de Regularização Fundiária, declarando que o posseiro ou possuidor detém processo de regularização fundiária do imóvel rural;
 
@@ -93,13 +93,13 @@ VII - título de propriedade;
 
 VIII - título de reconhecimento de domínio;
 
-IX - título defmitivo transferido com anuência do órgão fundiário estadual ou fede- ral; e
+IX - título defmitivo transferido com anuência do órgão fundiário estadual ou federal; e
 
 x - a decisão judicial que reconheça posse ou instrumento de qualquer natureza que transmita a posse entre proprietário e possuidor, ou entre possuidores.
 
-**Parágrafo único.** Em não havendo qualquer dos documentos relacionados no caput deste artigo, será aceito como comprovação da posse, cumulativamente, os seguintes do- cumentos:
+**Parágrafo único.** Em não havendo qualquer dos documentos relacionados no caput deste artigo, será aceito como comprovação da posse, cumulativamente, os seguintes documentos:
 
-I - documento lavrado pela Agência de Defesa Sanitária Agrosilvopastoril do Esta- do de Rondônia ou Empresa de Assistência Técnica e Extensão Rural do Estado de Ron- dônia, reconhecendo a atividade rural desenvolvida no imóvel;
+I - documento lavrado pela Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia ou Empresa de Assistência Técnica e Extensão Rural do Estado de Rondônia, reconhecendo a atividade rural desenvolvida no imóvel;
 
 II - certificado de georeferenciamento emitido pelo INCRA;
 
@@ -133,13 +133,13 @@ Documentação a ser apresentada pela pessoa fisica:
 
 2- Inscrição do CEPROF/SEDAM do PMFS;
 
-3- Inscrição no CTF junto aO,IBAMA(Cadastro Técnico Federal), quando o deten- tor for o explorador do PMFS, ficando dispensado de apresentação do CTF quando não for o explorador do PMFS;
+3- Inscrição no CTF junto aO,IBAMA(Cadastro Técnico Federal), quando o detentor for o explorador do PMFS, ficando dispensado de apresentação do CTF quando não for o explorador do PMFS;
 
 4- Comprovante de solicitação da posse do imóvel rural junto aos órgãos oficiais de Regularização Fundiária, quando a posse for exerci da em terra pública;
 
 5- Comprovante de inscrição no CARlSICAR da posse do imóvel rural;
 
-6- Planta Geo-referenciada da área da posse do imóvel rural, devidamente certifi- cada pelo órgão oficial;
+6- Planta Geo-referenciada da área da posse do imóvel rural, devidamente certificada pelo órgão oficial;
 
 7- Certificado de Cadastro de Imóvel Rural- CCIR;
 
@@ -153,9 +153,9 @@ Major Amarante 390 Arigolândia Porto VelholRO. Cep.: 76.801-911 69 3216.2816 ww
 
 Documentação a ser apresentada pela pessoa jurídica:
 
-1 - Contrato Social Consolidado, emitido pela Junta Comercial do Estado de Ron- dônia - JUCER-RO;
+1 - Contrato Social Consolidado, emitido pela Junta Comercial do Estado de Rondônia - JUCER-RO;
 
-2 - Cópia autenticada da Cédula de Identidade e do CPF junto a Secretaria da Re- ceita Federal do representante legal; ,
+2 - Cópia autenticada da Cédula de Identidade e do CPF junto a Secretaria da Receita Federal do representante legal; ,
 
 3 - Cadastro Nacional de Pessoa Jurídica - CNPJ;
 
@@ -163,13 +163,13 @@ Documentação a ser apresentada pela pessoa jurídica:
 
 5 - Inscrição do CEPROF/SEDAM do PMFS;
 
-6 - Inscrição no CTF junto ao IBAMA (Cadastro Técnico Federal) quando o de- tentor for o explorador do PMFS, ficando dispensado de apresentação do CTF quando não for o explorador do PMFS;
+6 - Inscrição no CTF junto ao IBAMA (Cadastro Técnico Federal) quando o detentor for o explorador do PMFS, ficando dispensado de apresentação do CTF quando não for o explorador do PMFS;
 
 7 - Comprovante de solicitação da posse do imóvel rural junto aos órgãos oficiais de Regularização Fundiária;
 
 8 - Comprovante de inscrição no CARlSICAR da posse do imóvel rural;
 
-9 - Planta Geo-referenciada da área da posse do imóvel rural, devidamente certifi- cada pelo órgão oficial;
+9 - Planta Geo-referenciada da área da posse do imóvel rural, devidamente certificada pelo órgão oficial;
 
 10 - Certificado de Cadastro de Imóvel Rural - CCIR;
 
@@ -181,7 +181,7 @@ Assem"'e'. Lel's'at'"a de Rondan'a
 
 I - Apresentar formulário onde conste a assinatura do presidente ou de todos os membros do colegiado da associação ou cooperativa, conforme estatuto e suas alterações;
 
-2 - Cópia autenticada da cédula de identidade e do CPF junto a Secretaria da Re- ceita Federal do presidente ou dos membros do colegiado da associação ou cooperativa;
+2 - Cópia autenticada da cédula de identidade e do CPF junto a Secretaria da Receita Federal do presidente ou dos membros do colegiado da associação ou cooperativa;
 
 3 - Cópia autenticada do Estatuto Social, devidamente registrado em cartório ou cópia da sua publicação em Diário Oficial;
 
@@ -193,13 +193,13 @@ I - Apresentar formulário onde conste a assinatura do presidente ou de todos os
 
 7- Inscrição do CEPROF/SEDAM do PMFS;
 
-8- Inscrição no CTF junto ao IBAMA (Cadastro Técnico Federal), quando o de- tentor for o explorador do PMFS, ficando dispensado de apresentação do CTF quando não for o explorador do PMFS;
+8- Inscrição no CTF junto ao IBAMA (Cadastro Técnico Federal), quando o detentor for o explorador do PMFS, ficando dispensado de apresentação do CTF quando não for o explorador do PMFS;
 
 9- Comprovante de solicitação da posse do imóvel rural junto aos órgãos oficiais de Regularização Fundiária;
 
 10- Comprovante de inscrição no CARlSICAR da posse do imóvel rural;
 
-11- Planta Geo-referenciada da área da posse do imóvel rural, devidamente vali- dada pelo órgão oficial;
+11- Planta Geo-referenciada da área da posse do imóvel rural, devidamente validada pelo órgão oficial;
 
 12- Certificado de Cadastro de Imóvel Rural - CCIR; e
 

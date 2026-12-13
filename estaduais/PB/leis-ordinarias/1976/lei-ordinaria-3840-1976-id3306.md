@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legisiativo decreta e
 
 **Art. 19** - Fica criado o Centro Estadual de Arte e Cultura, com a finalidade de oferecer acomodações adequadas, que possibilitem melhor assistência aos varios setores da atividade artístico-cultural do Estado. Parágrafo Onico - O CENTRO ESTADUAL DE ARTE E CULTU RA serã um órgão de natureza educativa, subordinado diretamente ao Secretário da Educação e Cultura, integrante do DEPARTAMENTO DE AS SUNTOS CULTURAIS, da estrutura da Secretaria da Educação e Cultura.
 
-**Art. 28** - O Centro Estadual de Arte e Cultura, diri- gido por um Diretor, terá sua estrutura definida em regimento in- terno, a ser aprovado por decreto do Governador do Estado.
+**Art. 28** - O Centro Estadual de Arte e Cultura, dirigido por um Diretor, terá sua estrutura definida em regimento interno, a ser aprovado por decreto do Governador do Estado.
 
 **Art. 39** - Fica criado o cargo de Diretor do Centro Estadual de Arte e Cultura, de provimento em comissão, símbolo C-3, do Serviço Civil do Poder Executivo.
 
-**Art. 48** - O Chefe do Poder Executivo, enquanto não for aprovado o quadro de pessoal, poderá colocar à disposição do órgão, ora criado, os servidores necessários a seu regular funcio- namento.
+**Art. 48** - O Chefe do Poder Executivo, enquanto não for aprovado o quadro de pessoal, poderá colocar à disposição do órgão, ora criado, os servidores necessários a seu regular funcionamento.
 
 **Art. 59** - Para atender às despesas. decorrentes da a plicação desta Lei, fica o Chefe do Poder Executivo autorizado a
 
@@ -35,4 +35,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legisiativo decreta e
 
 2. abrir, no corrente exercício, crédito especial até a importância de Cr$ 1.000.000,00 (hum milhão de cruzeiros).
 
-**Art. 69** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 28 de maio de 1976; 889 da Proclamação da Repúbli- ca. 3l S Faressio de Miranda Banz. Cintudo
+**Art. 69** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 28 de maio de 1976; 889 da Proclamação da República. 3l S Faressio de Miranda Banz. Cintudo

@@ -113,7 +113,7 @@ Valor Aprovado: R$ 195.307,20
 
 Prazo de Captação: 02/10/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto "Viva a Vida" é uma peça teatral itinerante que será apresentada em escolas públicas de Fortaleza. Com uma linguagem lúdica, criativa e educativa, o espetáculo aborda a importância do uso consciente dos aparelhos eletrônicos, incentivando as crianças a valorizarem o mundo real por meio dos cinco sentidos do corpo humano. A peça é protagonizada pelos próprios sentidos  visão, audição, olfato, tato e paladar  que, de forma divertida e interativa, mostram às crianças o valor das experiências sensoriais e da presença no aqui e agora.
+Resumo do Projeto: O projeto "Viva a Vida" é uma peça teatral itinerante que será apresentada em escolas públicas de Fortaleza. Com uma linguagem lúdica, criativa e educativa, o espetáculo aborda a importância do uso consciente dos aparelhos eletrônicos, incentivando as crianças a valorizarem o mundo real por meio dos cinco sentidos do corpo humano. A peça é protagonizada pelos próprios sentidos — visão, audição, olfato, tato e paladar — que, de forma divertida e interativa, mostram às crianças o valor das experiências sensoriais e da presença no aqui e agora.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -851,7 +851,7 @@ Valor Aprovado: R$ 149.955,30
 
 Prazo de Captação: 02/10/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto propõe a edição de dois mil e quinhentos exemplares do livro, com apresentações em sete cidades mineiras, realizadas em espaços assistenciais e culturais. O objetivo é resgatar manifestações folclóricas do mundo afrodescendente, muitas das quais foram dizimadas de forma indelével no Brasil. Além disso, busca-se despertar o gosto pela leitura como um hábito prazeroso, formando cidadãos críticos e impactando positivamente o desenvolvimento cognitivo, as relações interpessoais e a tomada de decisões. Se conseguirmos a façanha de formar leitores em uma época em que a tecnologia oferece tudo pronto  dispensando até mesmo o ato de pensar , teremos alcançado um feito significativo. Somente com o conhecimento e a sensibilidade proporcionados pela leitura é possível enfrentar a aculturação imposta à nossa sociedade pelo mundo globalizado. Soma-se a isso a promoção da acessibilidade e da inclusão de brasileiros, com deficiência ou não, que vivem nas periferias das capitais nacionais.
+Resumo do Projeto: O projeto propõe a edição de dois mil e quinhentos exemplares do livro, com apresentações em sete cidades mineiras, realizadas em espaços assistenciais e culturais. O objetivo é resgatar manifestações folclóricas do mundo afrodescendente, muitas das quais foram dizimadas de forma indelével no Brasil. Além disso, busca-se despertar o gosto pela leitura como um hábito prazeroso, formando cidadãos críticos e impactando positivamente o desenvolvimento cognitivo, as relações interpessoais e a tomada de decisões. Se conseguirmos a façanha de formar leitores em uma época em que a tecnologia oferece tudo pronto — dispensando até mesmo o ato de pensar —, teremos alcançado um feito significativo. Somente com o conhecimento e a sensibilidade proporcionados pela leitura é possível enfrentar a aculturação imposta à nossa sociedade pelo mundo globalizado. Soma-se a isso a promoção da acessibilidade e da inclusão de brasileiros, com deficiência ou não, que vivem nas periferias das capitais nacionais.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -1625,7 +1625,7 @@ Valor Aprovado: R$ 346.896,00
 
 Prazo de Captação: 02/10/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto propõe a realização de 4 dias de um baile carnavalesco no município de Pindoretama-CE, nos dias 14, 15, 16 e 17 de fevereiro. O evento será composto por apresentações musica instrumental e regional ao vivo com orquestra de frevo e bandas executando repertório típico do carnaval brasileiro  como frevos e maracatu  com o objetivo de valorizar a cultura popular, promover o acesso gratuito à música instrumental tradicional e oferecer à população local uma programação artística de qualidade durante o período carnavalesco.
+Resumo do Projeto: O projeto propõe a realização de 4 dias de um baile carnavalesco no município de Pindoretama-CE, nos dias 14, 15, 16 e 17 de fevereiro. O evento será composto por apresentações musica instrumental e regional ao vivo com orquestra de frevo e bandas executando repertório típico do carnaval brasileiro — como frevos e maracatu — com o objetivo de valorizar a cultura popular, promover o acesso gratuito à música instrumental tradicional e oferecer à população local uma programação artística de qualidade durante o período carnavalesco.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1769,7 +1769,7 @@ Valor Aprovado: R$ 311.850,00
 
 Prazo de Captação: 02/10/2025 à 31/12/2025
 
-Resumo do Projeto: Será realizado um grande evento colaborativo, com uma banda base MPBlack Groovadeira Preta (MPB, soul e pop com identidade preta), que mistura ritmos afro com música dançante. convidando grupos e artistas de diferentes vertentes musicais para construir um espetáculo único.
+Resumo do Projeto: Será realizado um grande evento colaborativo, com uma banda base —MPBlack Groovadeira Preta (MPB, soul e pop com identidade preta), que mistura ritmos afro com música dançante.— convidando grupos e artistas de diferentes vertentes musicais para construir um espetáculo único.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1931,7 +1931,7 @@ Valor Aprovado: R$ 378.460,00
 
 Prazo de Captação: 02/10/2025 à 31/12/2025
 
-Resumo do Projeto: O Projeto Palco Aberto \_ O Som das Alagoas é uma ação estadual inédita de valorização, formação e difusão da música produzida em Alagoas. A iniciativa articula artistas, produtores, gestores e público em cinco regiões do estado  Norte (sede: Porto Calvo), Metropolitana (Marechal Deodoro), Agreste (Arapiraca), Planalto da Borborema (Viçosa) e Alto Sertão (Delmiro Gouveia). A edição 2026 integra imersões formativas para os músicos, o curso Bastidores em Ação \_ Formação de Equipe para Produção Cultural, mostras de música regionais e uma Mostra Final em Maceió, alcançando 63 municípios e uma população estimada de 2.384.200 pessoas, beneficiando diretamente cerca de 150 músicos e formando 50 novos profissionais para a produção cultural em Alagoas.
+Resumo do Projeto: O Projeto Palco Aberto \_ O Som das Alagoas é uma ação estadual inédita de valorização, formação e difusão da música produzida em Alagoas. A iniciativa articula artistas, produtores, gestores e público em cinco regiões do estado — Norte (sede: Porto Calvo), Metropolitana (Marechal Deodoro), Agreste (Arapiraca), Planalto da Borborema (Viçosa) e Alto Sertão (Delmiro Gouveia). A edição 2026 integra imersões formativas para os músicos, o curso Bastidores em Ação \_ Formação de Equipe para Produção Cultural, mostras de música regionais e uma Mostra Final em Maceió, alcançando 63 municípios e uma população estimada de 2.384.200 pessoas, beneficiando diretamente cerca de 150 músicos e formando 50 novos profissionais para a produção cultural em Alagoas.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1979,7 +1979,7 @@ CNPJ/CPF: 49.639.016/0001-38
 
 Processo: 01400029962202567
 
-Cidade: ItanhaÃ©m - SP;
+Cidade: Itanhaém - SP;
 
 Valor Aprovado: R$ 1.183.248,00
 
@@ -2111,7 +2111,7 @@ Valor Aprovado: R$ 305.181,25
 
 Prazo de Captação: 02/10/2025 à 31/12/2025
 
-Resumo do Projeto: O presente projeto visa o fortalecimento e a ampliação das atividades de forma continua, da Escola de Música Maestro Luiz Fernando da Costa, mantida pela Associação Musical e Cultural Santamarense, através da contratação de professores especializados e aquisição de instrumentos musicais. Especificamente, o projeto contempla:  Contratação de 7 (sete) professores de instrumentos de sopro (madeiras e metais).  Contratação de 1 (um) professor de instrumentos de percussão.  Contratação de 1 (um) Pedagogo.  Locação de equipamentos para sonorização para as 4 apresentações da Banda Filarmônica.
+Resumo do Projeto: O presente projeto visa o fortalecimento e a ampliação das atividades de forma continua, da Escola de Música Maestro Luiz Fernando da Costa, mantida pela Associação Musical e Cultural Santamarense, através da contratação de professores especializados e aquisição de instrumentos musicais. Especificamente, o projeto contempla: • Contratação de 7 (sete) professores de instrumentos de sopro (madeiras e metais). • Contratação de 1 (um) professor de instrumentos de percussão. • Contratação de 1 (um) Pedagogo. • Locação de equipamentos para sonorização para as 4 apresentações da Banda Filarmônica.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 

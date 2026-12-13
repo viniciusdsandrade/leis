@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; transcrição integra
 fonte: "https://sapl.portovelho.ro.leg.br/norma/13488"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/media/sapl/public/normajuridica/2011/13488/emenda_a_lom_-_59-2011.pdf"
 sha256_fonte: "6dfec314e86251dadb71921b087b62dce7132a6a21a6fdc0462fc46898a371cf"
-sha256_texto: "86c18c156e6d9633c4a94644d49aa8d41e3c254e7c4eb5fc3eca2ed7a68b79ea"
+sha256_texto: "e271bda9b883c892971aa2af5938809ffe0465e44fe3341433b493486f03bcd7"
 baixado_em: "2026-10-16"
 revisado_em: "2026-10-20"
 ---
@@ -50,7 +50,7 @@ República Federativa do Brasil, com vistas à eleição municipal de 2012.
                                      Presidente
 
           Pastor Delso Moreira Junior            Manuel Nascimento Negreiros
-               1 ‫ ڎ‬Vice-Presidente                    2º Vice-Presidente
+               1  ڎVice-Presidente                    2º Vice-Presidente
 
 
           Mariana F. R. Carvalho de Moraes            Ellis Regina Batista Leal.

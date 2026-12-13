@@ -51,7 +51,7 @@ II – Progressão por Nova Habilitação/Titulação: passagem automática do s
 
 ###### Subseção II Da Avaliação de Desempenho
 
-**Art. 6º** A UNEAL realizará Avaliações de Desempenho dos seus servidores, por meio da Comissão Própria de Avaliação – CPA, conforme previsão do Regimento Interno da Universidade Estadual de Alagoas e da Lei Federal nº 10.861, de 14 de abril de 2004, as quais serão encaminhadas ao setor de gestão de recursos humanos para fins de registro, atribuindo- lhes conceito que será considerado nas concessões de Progressão Horizontal.
+**Art. 6º** A UNEAL realizará Avaliações de Desempenho dos seus servidores, por meio da Comissão Própria de Avaliação – CPA, conforme previsão do Regimento Interno da Universidade Estadual de Alagoas e da Lei Federal nº 10.861, de 14 de abril de 2004, as quais serão encaminhadas ao setor de gestão de recursos humanos para fins de registro, atribuindo-lhes conceito que será considerado nas concessões de Progressão Horizontal.
 
 **§ 1º** O ciclo de Avaliação de Desempenho é de 12 (doze) meses para todas as atividades, inclusive para aqueles servidores que estejam em exercício de cargo em comissão, no Executivo Estadual ou fora dele, devendo a apuração e a homologação dos resultados ocorrerem dentro dos 60 (sessenta) dias posteriores ao término do correspondente período avaliado.
 
@@ -245,9 +245,9 @@ b) comprovação de desenvolvimento, a cada progressão requerida de, no mínimo
 
 11. publicar artigos em revistas, periódicos, livros e/ou capítulos de livros locais, regionais, nacionais e internacionais;
 
-12. participar de bancas de Trabalho de Conclusão de Curso – TCC e/ou de pós- graduação e/ou de concurso público para professor efetivo ou substituto;
+12. participar de bancas de Trabalho de Conclusão de Curso – TCC e/ou de pós-graduação e/ou de concurso público para professor efetivo ou substituto;
 
-13. orientar Trabalho de Conclusão de Curso – TCC de graduandos e/ou pós- graduandos;
+13. orientar Trabalho de Conclusão de Curso – TCC de graduandos e/ou pós-graduandos;
 
 14. orientar dissertação e/ou tese de programas de mestrado e doutorado stricto sensu;
 

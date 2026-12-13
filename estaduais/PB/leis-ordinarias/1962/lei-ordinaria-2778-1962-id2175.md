@@ -21,12 +21,12 @@ LEI N.° 2.778 de 19 62 Janeiro. , de 18 de Cria no município de Remígio o Dis
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado no município de Remí gio o Distrito Judiciário de Algodão, com séde no povoado de igu- al denominação, que é elevado è categoria de vila.
+**Art. 19** - Fica criado no município de Remí gio o Distrito Judiciário de Algodão, com séde no povoado de igual denominação, que é elevado è categoria de vila.
 
 **Art. 22** - O Distrito de Algodão terá os se guintes limites: partindo do município de Esperança, pelo Rio Ca- beço, seguindo êste até o lugar denominado Salgado, nos limites d Solânea; os demais limites serão os mesmos do município de Remí - gio.
 
 **Art. 3º** - Fica criado igualmente o Cartó - rio do Registro Civil das Pessoas Naturais a instalar-se no Dis - trito ora criado.
 
-**Art. 42** - Esta Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. da Paraíba , Palácio do Govêrno do Estado de 1962: 73º da Proclamação da Re- em João Pessoa, 18 de janeiro pública.
+**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. da Paraíba , Palácio do Govêrno do Estado de 1962: 73º da Proclamação da Re- em João Pessoa, 18 de janeiro pública.
 
 PEL 0D0 A 1.0. .... 3111º !:: 62 @ Rep em 7-2-62

@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.º 3.680, , de 20 de de 19 71 dezembro Reconhece de utilida de pública o Educandário Josias Nó- brega da cidade de Patos.
+LEI N.º 3.680, , de 20 de de 19 71 dezembro Reconhece de utilida de pública o Educandário Josias Nóbrega da cidade de Patos.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1** - Fica reconhecido de utilidade pública o Edu candário Josías Nóbrega, sito a Rua Cel. Antonio Pessoa, na cidade de Patos.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 20 de dezembro de 1971; 830 da Proclamação da República.
+**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 830 da Proclamação da República.
 
 In 23

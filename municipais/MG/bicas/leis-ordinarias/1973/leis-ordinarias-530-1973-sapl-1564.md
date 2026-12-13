@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1564"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/558/text"
 sha256_fonte: "537e244690ac040146217a6e607b3839e6255c5cec4fd3757ac9f3eb3b38e430"
-sha256_texto: "2243617aa2aaa9c21e8025cc9f89dad8f9ba585a8a25bbbc046aedd3b1d07f2b"
+sha256_texto: "7190506a39817018e5d210c472ad45783220293bf8bdd218adf82bdd20392c4e"
 capturado_em_fonte: "2026-10-27T17:23:22.793754-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,8 +42,8 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 06 de novembro de 1973.    
+Prefeitura Municipal de Bicas, 06 de novembro de 1973.
   
- Ass: Manoel Pires Pereira  
+Ass: Manoel Pires Pereira  
 O Prefeito Municipal
 

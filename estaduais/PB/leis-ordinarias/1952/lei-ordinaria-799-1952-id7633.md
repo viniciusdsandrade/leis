@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 **Art. 3°** - Revogam-se as disposiçoes em contrário. Paço da Assembléia Legislativa do Estado da Paraí ba, 13 de outubro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 1ª SECRETÁRIO Fernando Paulo Carrilho Nilanes 2° SECRETÁRIO (Publicada no "Diário Oficial" de 22.10.52). """""""""""""
 
-LEI Nº 799, de 14 de outubro de 1952. Autoriza abertura de crédito es- pecial.
+LEI Nº 799, de 14 de outubro de 1952. Autoriza abertura de crédito especial.
 
-Art. lº - Fica o Govêrnp do Estado autorizado a abrir o crédito de Cr$ 200.000,00 (duzentos mil cruzeiros), para in denizaçao de um terreno de propriedade do "13 Futebol Clube" de Campina Grande, ocupado pelo Estado, com a construção de um Hospi- tal Regional, naquela cidade.
+Art. lº - Fica o Govêrnp do Estado autorizado a abrir o crédito de Cr$ 200.000,00 (duzentos mil cruzeiros), para in denizaçao de um terreno de propriedade do "13 Futebol Clube" de Campina Grande, ocupado pelo Estado, com a construção de um Hospital Regional, naquela cidade.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 
@@ -31,7 +31,7 @@ Pessoa, 14 de outubro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRIC
 
 LEI Nº 800 de 14 de outubro de 1952 Restaura denominaçao de município do Estado.
 
-**Art. 1º** - Volta a denominar-se São José de Pira- nhas, o municipio de Jatobá, dêste Estado.
+**Art. 1º** - Volta a denominar-se São José de Piranhas, o municipio de Jatobá, dêste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário.
 

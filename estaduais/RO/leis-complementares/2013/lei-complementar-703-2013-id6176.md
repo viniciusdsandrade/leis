@@ -111,7 +111,7 @@ IX - Gratificação de Atividade Orçamentária e Financeira, devida exclusivame
 
 **Art. 17.** É vedado conceder aos servidores efetivos da Defensoria Pública do Estado, vantagem pecuniária que tenha como origem idêntica natureza jurídica, dentre elas a incorporação de quintos prevista nos revogados artigos 100 usque 102 da Lei Complementar n° 68, de 9 de dezembro de 1992.
 
-**Art. 18.** Fica autorizada a Defensoria Pública do Estado a conceder aos Servidores do Quadro de Pessoal Administrativo: auxílio-alimentação, auxílio-creche, auxílio-funeral, auxilio pré-escola e auxílio- saúde, em valores e forma definidos em regulamento expedido pelo Defensor Público-Geral do Estado.
+**Art. 18.** Fica autorizada a Defensoria Pública do Estado a conceder aos Servidores do Quadro de Pessoal Administrativo: auxílio-alimentação, auxílio-creche, auxílio-funeral, auxilio pré-escola e auxílio-saúde, em valores e forma definidos em regulamento expedido pelo Defensor Público-Geral do Estado.
 
 **Art. 19.** Fica estabelecido o dia 1° de junho de cada ano como data-base para revisão anual da remuneração dos servidores do quadro de pessoal administrativo da Defensoria Pública do Estado, que será realizada mediante lei ordinária.
 

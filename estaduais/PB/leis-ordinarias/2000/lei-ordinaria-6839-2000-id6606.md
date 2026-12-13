@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 1°** - Fica obrigatório por parte dos órgãos competentes a imediata investigação de desaparecimentos de crianças e adolescentes após a notificação dos mesmos.
 
-Art. 2" - Os portos, os aeroportos e campos de Pouso, a Polícia Rodoviária Federal, todos os postos de operação Manzuá, todas as Delegacias Distritais da Paraíba, todas as companhias de transportes estaduais e interestaduais serão imediatamente comunicados do fato, sendo- lhes oferecidos a esses órgãos, todos os detalhes físicos que são necessários para identificar o desaparecimento.
+Art. 2" - Os portos, os aeroportos e campos de Pouso, a Polícia Rodoviária Federal, todos os postos de operação Manzuá, todas as Delegacias Distritais da Paraíba, todas as companhias de transportes estaduais e interestaduais serão imediatamente comunicados do fato, sendo-lhes oferecidos a esses órgãos, todos os detalhes físicos que são necessários para identificar o desaparecimento.
 
 **Art. 3°** - Esta Lei entra em vigor na data de sua publicação.
 

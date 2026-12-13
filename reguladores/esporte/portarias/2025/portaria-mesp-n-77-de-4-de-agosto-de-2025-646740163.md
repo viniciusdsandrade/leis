@@ -337,7 +337,7 @@ VIII - adotar as medidas necessárias ao cumprimento dos prazos legais e da qual
 
 I - pseudonimização da denúncia, nos termos do Decreto nº 10.153, de 2019;
 
-II - adoção de procedimentos de solução pacífica de conﬂitos; e
+II - adoção de procedimentos de solução pacífica de conflitos; e
 
 III - acompanhamento de encaminhamentos decorrentes da resposta conclusiva publicada, reabertura de manifestação e publicação de novas informações relevantes.
 
@@ -373,7 +373,7 @@ VI - no caso de solicitação de simplificação de serviços, informação sobr
 
 ##### Seção VII — Do Tratamento das Denúncias
 
-**Art. 23.** Fica estabelecido o ﬂuxo interno para tratamento de denúncias, com objetivo de conferir efetividade às apurações dos fatos denunciados e tornar mais eficiente o processo de detecção de indícios de ilicitude nas práticas, procedimentos e processos, e de prevenção de irregularidades.
+**Art. 23.** Fica estabelecido o fluxo interno para tratamento de denúncias, com objetivo de conferir efetividade às apurações dos fatos denunciados e tornar mais eficiente o processo de detecção de indícios de ilicitude nas práticas, procedimentos e processos, e de prevenção de irregularidades.
 
 **Art. 24.** Será dado tratamento de denúncia à comunicação de irregularidade.
 
@@ -819,7 +819,7 @@ III - enviar as atualizações à Assessoria Especial de Comunicação Social, p
 
 IV - acompanhar os prazos de vida útil das informações;
 
-V - estabelecer ﬂuxos e procedimentos para atualização contínua dos conteúdos de sua unidade disponibilizados no sítio eletrônico do MESP;
+V - estabelecer fluxos e procedimentos para atualização contínua dos conteúdos de sua unidade disponibilizados no sítio eletrônico do MESP;
 
 VI - viabilizar a publicação de novos conteúdos sugeridos pela Ouvidoria com base nos pedidos de informações recorrentes; e
 

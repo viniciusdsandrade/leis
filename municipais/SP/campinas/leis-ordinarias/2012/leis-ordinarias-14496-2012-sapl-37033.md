@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DR. E
 fonte: "https://sapl.campinas.sp.leg.br/norma/37033"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37033/37033_texto_integral.pdf"
 sha256_fonte: "df9252dbe7095312916f73b5c62bf11de49fbecd002aa71abc1ff336e95b4c06"
-sha256_texto: "479c28926aa68874ce067b586f8d0c80cc8eecced153f72bfb1a6c696244eced"
+sha256_texto: "6f673fb83b8385f72d63351f1df1993274de593843878ff33a539e81e563a17a"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Parágrafo único** É prerrogativa da empresa que receber o SELO VERDE que lhe for conferido, fazer o seu uso publicitário.
 
-**Art. 2º** O SELO VERDE será concedido pela Secretaria Municipal de Meio Ambiente às empresas referidas no artigo anterior, que comprovem junto a esta Secretaria que promoveram a destinação ﬁnal ambientalmente adequada de recipientes plásticos, nos seguintes percentuais mínimos de suas respectivas produções:
+**Art. 2º** O SELO VERDE será concedido pela Secretaria Municipal de Meio Ambiente às empresas referidas no artigo anterior, que comprovem junto a esta Secretaria que promoveram a destinação final ambientalmente adequada de recipientes plásticos, nos seguintes percentuais mínimos de suas respectivas produções:
 
 I - 35% no primeiro ano de vigência desta lei;
 
@@ -37,7 +37,7 @@ III - 75% no terceiro ano de vigência desta lei;
 
 IV - 100% a partir do quarto ano de vigência desta lei.
 
-**Art. 3º** Considera-se destinação ﬁnal ambientalmente adequada para os efeitos desta lei:
+**Art. 3º** Considera-se destinação final ambientalmente adequada para os efeitos desta lei:
 
 I - A utilização dos recipientes plásticos em processos de reciclagem, com vistas à fabricação de embalagens novas ou a outro uso econômico ou artesanal.
 

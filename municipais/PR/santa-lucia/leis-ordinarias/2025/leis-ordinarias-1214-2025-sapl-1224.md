@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1224"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2025/1224/lei_1214-2025_institui_o_programa_santa_lucia_acolhe.pdf"
 sha256_fonte: "89dbae6ca1bc6528be118f3d43246132e9634a28174c0bdea24bd0134544de87"
-sha256_texto: "33878e5cdc8065cc47337e7229f6289efbbec4b6c566ff006beca7fad190a68e"
+sha256_texto: "9f9616705559e6ac6c9573afaaf5a16c433e0e18cf3ce4440434a308ea70f8cb"
 baixado_em: "2026-10-16"
 ---
 
@@ -233,7 +233,7 @@ IV - prestar informações sobre a situação do acolhido à Equipe Técnica do 
 
 V - contribuir na preparação do acolhido para o retorno à família de origem, sempre sob orientação técnica dos profissionais do Programa de Acolhimento em Família Acolhedora para Pessoas Idosas, Adultos Acamados e Pessoas com Deficiência;
 
-VI - nos casos de não adaptação, a família procederá à desistência formal do acolhimento, responsabilizando- se pelos cuidados do acolhido até novo encaminhamento, o qual será providenciado pela Equipe Técnica do Programa de Acolhimento em Família Acolhedora para Idosos e para Adultos com Deficiência;
+VI - nos casos de não adaptação, a família procederá à desistência formal do acolhimento, responsabilizando-se pelos cuidados do acolhido até novo encaminhamento, o qual será providenciado pela Equipe Técnica do Programa de Acolhimento em Família Acolhedora para Idosos e para Adultos com Deficiência;
 
 VII - a transferência para outra família deverá ser feita de maneira gradativa e com o devido acompanhamento.
 

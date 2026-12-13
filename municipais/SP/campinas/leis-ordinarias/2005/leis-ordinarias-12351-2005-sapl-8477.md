@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES PAU
 fonte: "https://sapl.campinas.sp.leg.br/norma/8477"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8477/8477_texto_integral.pdf"
 sha256_fonte: "0c6e1825c5aa10d51556eeb2a2d4e28b9ba50a434d323639dfeb66a9a8d8b618"
-sha256_texto: "1f9d3d9b339684f9d3bbd609243e146b3667f20dc2bd00f67caa85c48c9069be"
+sha256_texto: "14cbdb920a1044618d6ef8ed2e454ac084eecd3a751dc5285881745cb1477907"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,17 +23,17 @@ LEI Nº. 12.351 DE 08 DE SETEMBRO DE 2005 TORNA OBRIGATÓRIA A DIVULGAÇÃO DE O
 
 A Câmara Municipal de Campinas aprovou, e eu Prefeito do Município sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica obrigada a Prefeitura Municipal a divulgar em Campinas as regras e orientações para acesso aos benefícios do DPVAT (Seguro Obrigatório de Danos Causados por Veículos Automotores de Vias Terrestres) para pessoas acidentadas e ou familiares.
+**Art. 1º** - Fica obrigada a Prefeitura Municipal a divulgar em Campinas as regras e orientações para acesso aos benefícios do DPVAT (Seguro Obrigatório de Danos Causados por Veículos Automotores de Vias Terrestres) para pessoas acidentadas e ou familiares.
 
-**Art. 2º** ­ A divulgação será feita através de folhetos e cartazes a serem disponibilizados à população.
+**Art. 2º** - A divulgação será feita através de folhetos e cartazes a serem disponibilizados à população.
 
-**Art. 3º** ­ No cartaz ou placa deverá constar o valor da indenização para cada evento, bem como os documentos necessários para recebimento do seguro, contendo os seguintes dizeres: “A indenização do seguro DPVAT, poderá ser requerida pela própria vítima do acidente ou por seus beneficiários. As indenizações são pagas individualmente não importando quantas vítimas o acidente tenha causado”.
+**Art. 3º** - No cartaz ou placa deverá constar o valor da indenização para cada evento, bem como os documentos necessários para recebimento do seguro, contendo os seguintes dizeres: “A indenização do seguro DPVAT, poderá ser requerida pela própria vítima do acidente ou por seus beneficiários. As indenizações são pagas individualmente não importando quantas vítimas o acidente tenha causado”.
 
-**Art. 4º** ­ Os materiais deverão estar disponíveis nos serviços públicos e privados de saúde, no serviço funerário municipal e nas administrações dos cemitérios do município.
+**Art. 4º** - Os materiais deverão estar disponíveis nos serviços públicos e privados de saúde, no serviço funerário municipal e nas administrações dos cemitérios do município.
 
-Parágrafo Único ­ Os locais disponibilizados para exposição e ou distribuição dos materiais informativos deverão ser de fácil acesso e visibilidade.
+Parágrafo Único - Os locais disponibilizados para exposição e ou distribuição dos materiais informativos deverão ser de fácil acesso e visibilidade.
 
-**Art. 5º** ­ O não cumprimento desta Lei acarretará ao infrator:
+**Art. 5º** - O não cumprimento desta Lei acarretará ao infrator:
 
 I – Advertência;
 
@@ -41,6 +41,6 @@ II – Multa de 300 (trezentas) UFICs;
 
 III – Multa de 600 (seiscentas) UFICs no caso de reincidência.
 
-**Art. 6º** ­ O Executivo Municipal regulamentará a presente lei no prazo de 90 (noventa) dias.
+**Art. 6º** - O Executivo Municipal regulamentará a presente lei no prazo de 90 (noventa) dias.
 
-**Art. 7º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 08 de setembro de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereadores Paulo Bufalo e Zé Cunhado Prot. 05/08/07990
+**Art. 7º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 08 de setembro de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereadores Paulo Bufalo e Zé Cunhado Prot. 05/08/07990

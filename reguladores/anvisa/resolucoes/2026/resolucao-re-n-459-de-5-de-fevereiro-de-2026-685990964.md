@@ -552,7 +552,7 @@ SEDA
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0076222268
 
-VICRYL Rapid
+VICRYL™ Rapid
 
 25351.613090/2022-68 / 81245800020
 
@@ -984,7 +984,7 @@ DISCOS FITAS E SOROS PARA IDENTIFICAÇÃO DE OUTRAS BACTERIAS E FUNGOS
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 1620239256
 
-Família MicroTest M4RT®
+Família MicroTest™ M4RT®
 
 25351.307328/2020-57 / 80254180357
 

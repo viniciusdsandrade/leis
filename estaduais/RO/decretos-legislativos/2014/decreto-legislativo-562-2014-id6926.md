@@ -20,7 +20,7 @@ Assembléia Legislativa do Estado de Rondônia
 
 DECRETO LEGISLATIVO N° 562, DE 5 DE NOVEMBRO DE 2014.
 
-Concede o Título Honorífico de Cidadão do Estado de Rondônia, in memorian, ao Se- nhor Francisco Chagas de Assis.
+Concede o Título Honorífico de Cidadão do Estado de Rondônia, in memorian, ao Senhor Francisco Chagas de Assis.
 
 o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 

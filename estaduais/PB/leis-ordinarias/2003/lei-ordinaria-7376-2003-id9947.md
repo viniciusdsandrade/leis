@@ -153,7 +153,7 @@ ESTADO DA PARAIBA
 
 § 2" - Quando obtida em lnstituiçõo es!rangeira, a tltulaçõo deve ser revalidada por lnstituiçõo brasileira credenciada para es!e fim.
 
-**§ 3°** - A progressõo a que se refere o caput deste artigo far- se-ó para a classe concernente õ titulação obtida, mantida a mesma referência.
+**§ 3°** - A progressõo a que se refere o caput deste artigo far-se-ó para a classe concernente õ titulação obtida, mantida a mesma referência.
 
 **§ 4º** - A progressõo vertical seró solicitada ao Secretório da Administração, mediante apresentaçõo da documentação comprobatória da titulaçõo obtida.
 
@@ -359,7 +359,7 @@ Ao~dlca:
 
 l> Atender a população nas diversos especialidades médicas, trotamento dfnico e cirúrgico e desenvolver e executar ações de saúde: ) Examinar pacientes, solicitando e interpretando exames complementares. diagnosticando, prescrevendo, orientando e acompanhando a evolução do tratamento e referenciando quando necessório, a atendimentos mais especializados a nfvel ambulatorial e/ou hospttalar(-· .-t\_.
 
-l> Orientar atividades de saneamento bósico. abastecimento d'ógua. destino dos dejetos e controle do lixo, destruição dos vetores e roedores. higiene habttacional e alimentos: > Notificar periodicamente lodos os casos de doenças infecto- contagiosas: l> Coordenar. supervisionar e orientar as atividades médicas desenvolvidas no seu campo de atuação: J> Executar outras atividades correlatas.
+l> Orientar atividades de saneamento bósico. abastecimento d'ógua. destino dos dejetos e controle do lixo, destruição dos vetores e roedores. higiene habttacional e alimentos: > Notificar periodicamente lodos os casos de doenças infecto-contagiosas: l> Coordenar. supervisionar e orientar as atividades médicas desenvolvidas no seu campo de atuação: J> Executar outras atividades correlatas.
 
 Ao Médico Veterlnórto:
 

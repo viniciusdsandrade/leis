@@ -21,8 +21,8 @@ LEI N.° 4.290 , de 13 de outubro Reconhece de utilidade pú blica a Sociedade P
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade pública, a So- ciedade Paraibana de Canto Coral - SPACC.
+**Art. 1°** - Fica reconhecida de utilidade pública, a Sociedade Paraibana de Canto Coral - SPACC.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 \* de outubro de 1981; 93º da Proclamação da República. ( Tarcisio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 \* de outubro de 1981; 93º da Proclamação da República. ( Tarcisio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA
 
 PUBLICADO NO D. OFICIAL Em 211 0І1 1981 topuedes

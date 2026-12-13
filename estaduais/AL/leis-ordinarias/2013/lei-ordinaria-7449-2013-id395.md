@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7449"
 data: 2013-02-27
-ementa: "ALTERA A LEI ESTADUAL Nº 7.291, DE 1º DE DEZEMBRO DE 2011, QUE DISPÕE SOBRE A CRIAÇÃO DO INSTITUTO DE INOVAÇÃO PARA O DESENVOLVIMENTO RURAL SUSTENTÁVEL &#8211; EMATER, E DÁ OUTRAS PROVIDÊNCIA"
+ementa: "ALTERA A LEI ESTADUAL Nº 7.291, DE 1º DE DEZEMBRO DE 2011, QUE DISPÕE SOBRE A CRIAÇÃO DO INSTITUTO DE INOVAÇÃO PARA O DESENVOLVIMENTO RURAL SUSTENTÁVEL – EMATER, E DÁ OUTRAS PROVIDÊNCIA"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/395"
@@ -153,7 +153,7 @@ X – aprovar propostas de contratação de empréstimos e outras operações qu
 
 XI – aprovar propostas de aquisição e alienação de bens imóveis;
 
-XII – apreciar e aprovar as modificações no presente Regulamento e submetê- las ao Governador do Estado;
+XII – apreciar e aprovar as modificações no presente Regulamento e submetê-las ao Governador do Estado;
 
 XIII – apreciar e aprovar o Regimento Interno da EMATER e suas modificações;
 

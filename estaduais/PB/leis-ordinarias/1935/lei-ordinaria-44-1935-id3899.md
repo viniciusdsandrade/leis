@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 44 Crea uma 2. Delegacia de Policla no municipio de Campina Grande. A Assembléa Legislativa do Estado decreta e eu sancciono a lel se- guinte:
+LEI N. 44 Crea uma 2. Delegacia de Policla no municipio de Campina Grande. A Assembléa Legislativa do Estado decreta e eu sancciono a lel seguinte:
 
 **Art. 1.°** - E' creada uma 2. Delegacia de Policia no municipo de Campina Grande, com séde na cidde do mesmo nome. — O Governo estabelecerá em regulamento os limites e a Jurisdieção de ambas as Delegacias de Policia de Campina Grande, de accór- do com as necessidades do serviço publico.
 

@@ -121,13 +121,13 @@ relativos à dimensão ambiental e suas relações entre o meio social e o natur
 
 **Art. 13.** A autoriz.ação e a supervisão do funcionamento de instituições de ensino e de seus cursos, nas redes pública e privada, observarão o cumprimento do disposto nos arts. 10,11 e 12 desta Lei.
 
-**Art. 14.** Entende-se por educação ambiental não- formal as ações e práticas educativas voltadas à sensibilização da comunidade, organiz.ação, mobilização e participação da coletividade na defesa da qualidade do meio ambiente.
+**Art. 14.** Entende-se por educação ambiental não-formal as ações e práticas educativas voltadas à sensibilização da comunidade, organiz.ação, mobilização e participação da coletividade na defesa da qualidade do meio ambiente.
 
 Parágrafo 6nico. Para o desenvolvimento da educação ambiental não-formal, o Poder Público, em níveis estadual e municipal, incentivará:
 
 I - a difusão, através dos meios de comunicação de massa, de programas e campanhas educativas e de informações acerca de temas relacionados ao meio ambiente;
 
-II - a ampla participação da escola e da universidade em programas e atividades vinculados à educação ambiental não-formal, em cooperação, inclusive com organizações não-governamentais; III a participação de organizações não- governamentais nos projetos de educação ambiental, em parceria, inclusive, com a rede estadual de ensino, universidades e a iniciativa privada;
+II - a ampla participação da escola e da universidade em programas e atividades vinculados à educação ambiental não-formal, em cooperação, inclusive com organizações não-governamentais; III a participação de organizações não-governamentais nos projetos de educação ambiental, em parceria, inclusive, com a rede estadual de ensino, universidades e a iniciativa privada;
 
 IV - a participação de empresas e órgãos públicos estaduais e municipais no desenvolvimento de programas e projetos de educação ambiental em parceria com escolas, universidades e organizações não governamentais:
 
@@ -213,7 +213,7 @@ II - a articulação e a supervisão de programas e projetos públicos e privado
 
 1 - conformidade com os objetivos, princípios e diretrizes da Política Estadual de Educação Ambiental;
 
-II - prioridade de alocação de recursos para iniciativas e ações dos órgãos integrantes do Sistema Estadual de Educação, do Sistema Estadual de Meio Ambiente e de organizações não- governamentais;
+II - prioridade de alocação de recursos para iniciativas e ações dos órgãos integrantes do Sistema Estadual de Educação, do Sistema Estadual de Meio Ambiente e de organizações não-governamentais;
 
 III - coerência do plano, programa ou projeto com as prioridades sócio-ambientais estabelecidas pela Política Estadual de Educação Ambiental.
 

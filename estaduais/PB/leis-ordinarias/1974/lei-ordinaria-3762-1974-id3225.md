@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.762 , de 08 de de 1974 outubro Autoriza a abertura de crédito es- pecial, para fins que menciona.
+LEI N.° 3.762 , de 08 de de 1974 outubro Autoriza a abertura de crédito especial, para fins que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a abrir à Secretaria das Finanças (Encargos Gerais), o Crédito Especial d Cr$ 2.575.711,00 (Dois milhões, quinhentos e setenta e cinco mil, setecentos e onze cruzeiros), para cobertura da despesa abaixo dis- criminada: 4.2.1 - SECRETARIA DAS FINANÇAS (Encargos Gerais) 4.0.0.0 - Despesas de Capital 4.1.0.0 Investimentos Participação em Constitui 4.1.5.0 çao ou Aumento de Capital de Empresas ou Entidades Industriais ou Agrícolas. 4.1.5.7 Participação no Aumento d Capital da Petróleo Brasi leiro - S/A PETROBRAS ... 2.575.711,00
+**Art. 1°** - Fica o Poder Executivo autorizado a abrir à Secretaria das Finanças (Encargos Gerais), o Crédito Especial d Cr$ 2.575.711,00 (Dois milhões, quinhentos e setenta e cinco mil, setecentos e onze cruzeiros), para cobertura da despesa abaixo discriminada: 4.2.1 - SECRETARIA DAS FINANÇAS (Encargos Gerais) 4.0.0.0 - Despesas de Capital 4.1.0.0 Investimentos Participação em Constitui 4.1.5.0 çao ou Aumento de Capital de Empresas ou Entidades Industriais ou Agrícolas. 4.1.5.7 Participação no Aumento d Capital da Petróleo Brasi leiro - S/A PETROBRAS ... 2.575.711,00
 
 **Art. 2°** - Os recursos necessários à execução desta
 

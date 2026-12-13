@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "19327",
+  "data": "2025-10-22",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 19.327, de 22 de outubro de 2025",
+  "slug": "decretos-19327-2025",
+  "arquivo_sil": "dec19327.doc",
+  "ementa_sil": "Estabelece parâmetros urbanísticos específicos para a Zona Especial de Interesse Social 1 - ZEIS-1 - compreendida pela ocupação Helena Greco, na Região da Izidora.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/19327/2025",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a03eef1019a112be7990076",
+  "sil_id_doc_da_norma": "2c907f769a03eef1019a112be7990076",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2025/decretos-19327-2025.md",
+  "sha256": "df6f224a62ae088fdd8d02d6a468f8f10574addd3aa36c16502844a7b4b6d598",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-19327-2025.doc",
+  "sha256_fonte": "233472793f834b6814d09e3e6108d708ac18cfdbdc76ab18fadda44f90bc956f",
+  "sha256_corpo": "633d47cfcce1015591c70a7b370226adf8ab37885cbdde709ced815d8d25619d",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T13:29:49.036569",
+  "anexos": [
+    {
+      "nome": "dec19327 - Anexo I.pdf",
+      "sil_id_doc_da_norma": "2c907f769a03eef1019a112c117a0079",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a03eef1019a112c117a0079",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec19327-anexo-i.pdf",
+      "sha256_fonte": "765081b6b6102ed1a4d26e53b1ef45e50171c9a7d93ef77361b262c5e5884060",
+      "bytes": 1071450
+    },
+    {
+      "nome": "dec19327 - Anexo II.pdf",
+      "sil_id_doc_da_norma": "2c907f769a03eef1019a112c35a9007c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a03eef1019a112c35a9007c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec19327-anexo-ii.pdf",
+      "sha256_fonte": "a5e29c940510b6302cd153890278a0f0aa9d34f0e14d21bf196bc3c4eb556a26",
+      "bytes": 1231846
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

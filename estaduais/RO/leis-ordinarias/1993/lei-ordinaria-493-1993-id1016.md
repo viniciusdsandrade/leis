@@ -19,12 +19,12 @@ P.tiaro IBGE
 
 MENSAGEM NO 066 /93. EXCELENTISSIMO SENHOR GOVERNADOR DO ESTADO.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ES- TADO DE RONDONIA, encaminha a Vossa Excelencia para os fins do Projeto de Lei que coeftieunivos limites ao Municipio de Presidente Médicii constitucionais, o ASSEMBLÉIA LEGISLATI / 24 de junho de 1993.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDONIA, encaminha a Vossa Excelencia para os fins do Projeto de Lei que coeftieunivos limites ao Municipio de Presidente Médicii constitucionais, o ASSEMBLÉIA LEGISLATI / 24 de junho de 1993.
 
-Define novos limites ao Muni- cípio de Presidente Médici. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, decreta: Município de Presidente Médici
+Define novos limites ao Município de Presidente Médici. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta: Município de Presidente Médici
 
-**Art. 1º** - 0 seguintes limites: Começa na foz do igarapé ter os passa a Grande no rio Machado; desce o rio Machado até o rio Muqui; sobe o rio Muqui até o córrego São José; sobe: o córrego São José até o igarapé Seco; sobe o igarapé Seco até suas nas- centes; daí pelo divisor de águas dos rio Muqui e Urupá até aș nascentes do igarapé Grotão; desce o igarapé Grotão até o rio Urupá; desce o rio Urupá até o igarapé cuja foz se dá no tado igarap Próximo a localidade de itapirema, sobe pelo ci- rio Urupa, nascentes; daí segue pelo divisor de águas dos rios Urupá/Muqui até as nascentes do igarapé Ban- deira Preta; desce por esse igarapé até o rio Machado; desce o rio Machado até encontrar o paralelo da foz do rio Capitão Cardoso no rio Roosevelt, por esse paralelo ate o igarapé Riachuelinho, sobe o igarape Riachuelinho até suas nascen- tes, daí pelo divisor de aguas dos rios Machado/Roosevelt até igarape Grande, desce o igarape Grande nascentes do as até sua foz no rio Machado, ponto de partida.
+**Art. 1º** - 0 seguintes limites: Começa na foz do igarapé ter os passa a Grande no rio Machado; desce o rio Machado até o rio Muqui; sobe o rio Muqui até o córrego São José; sobe: o córrego São José até o igarapé Seco; sobe o igarapé Seco até suas nascentes; daí pelo divisor de águas dos rio Muqui e Urupá até aș nascentes do igarapé Grotão; desce o igarapé Grotão até o rio Urupá; desce o rio Urupá até o igarapé cuja foz se dá no tado igarap Próximo a localidade de itapirema, sobe pelo ci- rio Urupa, nascentes; daí segue pelo divisor de águas dos rios Urupá/Muqui até as nascentes do igarapé Bandeira Preta; desce por esse igarapé até o rio Machado; desce o rio Machado até encontrar o paralelo da foz do rio Capitão Cardoso no rio Roosevelt, por esse paralelo ate o igarapé Riachuelinho, sobe o igarape Riachuelinho até suas nascentes, daí pelo divisor de aguas dos rios Machado/Roosevelt até igarape Grande, desce o igarape Grande nascentes do as até sua foz no rio Machado, ponto de partida.
 
 **Art. 2º** - Está Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em con- trário. ASSEMBLEIA LEGISIATIVA, 24 de junho de 1993.
+**Art. 3º** - Revogam-se as disposições em contrário. ASSEMBLEIA LEGISIATIVA, 24 de junho de 1993.

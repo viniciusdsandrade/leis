@@ -23,7 +23,7 @@ A CHEFA DA DIVISÃO DE DEFESA AGROPECUÁRIA DA SUPERINTENDÊNCA FEDERAL DE AGRIC
 
 CONSIDERANDO o constante dos autos dos processos nºs 21010.003134/2019-51 e 21010.00523/2019-25, resolve:
 
-**Art. 1º** - Converter em definitivo, por quatro anos, o credenciamento sob o número BR AM 0714 da empresa SUPERINSPECT LTDA, CNPJ 00.355.861/0012-45, localizada à Avenida Parque, n° 1248, loja B, Bairro Centro - Itacoatiara/AM, para na qualidade de empresa que realiza tratamento ﬁtossanitário com ﬁns quarentenários no trânsito internacional de vegetais, seus produtos, subprodutos e embalagem de madeira, executar os seguintes tratamentos: Fumigação em Porões de navios - FPN, conforme estipulado pela Instrução Normativa n° 66/2006.
+**Art. 1º** - Converter em definitivo, por quatro anos, o credenciamento sob o número BR AM 0714 da empresa SUPERINSPECT LTDA, CNPJ 00.355.861/0012-45, localizada à Avenida Parque, n° 1248, loja B, Bairro Centro - Itacoatiara/AM, para na qualidade de empresa que realiza tratamento fitossanitário com fins quarentenários no trânsito internacional de vegetais, seus produtos, subprodutos e embalagem de madeira, executar os seguintes tratamentos: Fumigação em Porões de navios - FPN, conforme estipulado pela Instrução Normativa n° 66/2006.
 
 **Art. 2º** - Para requerer a renovação deverá encaminhar requerimento à Superintendência Federal de Agricultura no Amazonas, em até cento e vinte (120) dias antes do vencimento, conforme estipulado pela Instrução Normativa n° 66/2006.
 

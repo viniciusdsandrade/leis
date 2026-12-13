@@ -72,7 +72,7 @@ XX - Representar o CREF20/SE em eventos, reuniões, fóruns e outros similares, 
 
 **Art. 4º** - A Câmara de Ensino será composta por, no mínimo, 02 (dois) Conselheiros.
 
-**§ 1º** - A fim de manter a organização e produtividade dos trabalhos, a composição limitar- se-á a, no máximo, 05 (cinco) integrantes efetivos, sendo desses 02(dois) conselheiros, e 02 (dois) integrantes suplentes.
+**§ 1º** - A fim de manter a organização e produtividade dos trabalhos, a composição limitar-se-á a, no máximo, 05 (cinco) integrantes efetivos, sendo desses 02(dois) conselheiros, e 02 (dois) integrantes suplentes.
 
 **§ 2º** - Poderão integrar a Câmara, na qualidade de Membros convidados, Profissionais de Educação Física com registro ativo no Sistema CONFEF/CREFs e em dia com suas obrigações estatutárias que não sejam Membros do Plenário, observando-se o limite máximo de 05 (cinco) integrantes efetivos e 02 (dois) integrantes suplentes.
 

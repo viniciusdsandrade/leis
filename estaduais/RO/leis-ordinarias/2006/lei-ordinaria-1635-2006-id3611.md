@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1635, DE 29 DE MAIO DE 2006. Acrescenta § 4° ao artigo 4° da Lei n° 1063, de 10 de abril de 2002, que dispõe sobre a remuneração dos in- tegrantes da carreira de Militares do Estado. O PRESIDENE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do
+LEI N° 1635, DE 29 DE MAIO DE 2006. Acrescenta § 4° ao artigo 4° da Lei n° 1063, de 10 de abril de 2002, que dispõe sobre a remuneração dos integrantes da carreira de Militares do Estado. O PRESIDENE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do
 
 **Art. 42** da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O artigo 4° da Lei n° 1063, de 10 de abril de 2002, passa a vigorar acrescido do § 4° a seguir. "Art. 4°.
 
-**§ 4°.** Entende-se por afastamento das suas atividades, o Militar do Estado que, encontrando-se em alguma destas condições, ficar impedido ou deixar de desempenhar a atividade laborativa, até ser autori- zado a exercê-laạẠỊ
+**§ 4°.** Entende-se por afastamento das suas atividades, o Militar do Estado que, encontrando-se em alguma destas condições, ficar impedido ou deixar de desempenhar a atividade laborativa, até ser autorizado a exercê-laạẠỊ
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 29 de naio de 2006. Deputado nas at Senta Presidante

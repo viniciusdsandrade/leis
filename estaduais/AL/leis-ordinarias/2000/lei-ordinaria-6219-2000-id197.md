@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.219, de 27 de dezembro de 2000
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**

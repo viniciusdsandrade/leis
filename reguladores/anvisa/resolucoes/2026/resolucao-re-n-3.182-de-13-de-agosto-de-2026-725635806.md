@@ -884,7 +884,7 @@ Micromotores Odontológicos Neosurg
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-HEALON ENDOCOAT PRO
+HEALON ENDOCOAT™ PRO
 
 25351.234452/2025-09 / 80147060199
 
@@ -1980,7 +1980,7 @@ TIMPANOMETRO AMPLIVOX
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Kit Introdutor Brilliant Hidrofílico
+Kit Introdutor Brilliant™ Hidrofílico
 
 25351.104840/2026-39 / 80102519427
 
@@ -1992,13 +1992,13 @@ Curativo com Prata Antimicrobiana e Reforço de Fibra de Celulose
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0804054266
 
-Kit Introdutor Brilliant Nitinol (com agulha introdutora)
+Kit Introdutor Brilliant™ Nitinol (com agulha introdutora)
 
 25351.104758/2026-12 / 80102519425
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0721630260
 
-Kit Introdutor Brilliant Nitinol
+Kit Introdutor Brilliant™ Nitinol
 
 25351.104722/2026-21 / 80102519424
 

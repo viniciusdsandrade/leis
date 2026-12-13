@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146841
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146841/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146841"
-sha256_texto: "13f55b33832ce61788f031dc2dbb5819f6b0dd34c93730bfde637cf17b80aa62"
+sha256_texto: "1c03e2ca4eb50dc02213b9d4fd5971417b6348592a11abfa371f4d73e31e7cab"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98316, de 29 de setembro de 2025
@@ -54,7 +54,7 @@ satélite – GNSS (posição 85.26). 6. Nesse contexto, aplica-se o disposto na
 
 3.- Salvo disposições em contrário, as combinações de máquinas de espécies diferentes, destinadas a funcionar em conjunto e constituindo um corpo único, bem como as máquinas concebidas para executar duas ou mais funções diferentes, alternativas ou complementares, classificam-se de acordo com a função principal que caracterize o conjunto.
 
-7. O receptor GNSS tem papel fundamental quando o aparelho é utilizado para rastreamento independente de veículos de transporte. Porém, em outras aplicações (medição de energia em áreas rurais, por exemplo), a comunicação satelital com um servidor de dados é a única função relevante para a caracterização do conjunto, o que demonstra que tal função de transmissão e recepção de dados corresponde à essência do aparelho consultado. 8. Dessa forma, em consonância com a Nota 3 da Seção XVI, o aparelho deve classificar- se na posição 85.17, que se desdobra nas seguintes subposições de primeiro nível:
+7. O receptor GNSS tem papel fundamental quando o aparelho é utilizado para rastreamento independente de veículos de transporte. Porém, em outras aplicações (medição de energia em áreas rurais, por exemplo), a comunicação satelital com um servidor de dados é a única função relevante para a caracterização do conjunto, o que demonstra que tal função de transmissão e recepção de dados corresponde à essência do aparelho consultado. 8. Dessa forma, em consonância com a Nota 3 da Seção XVI, o aparelho deve classificar-se na posição 85.17, que se desdobra nas seguintes subposições de primeiro nível:
 
 85.17 Aparelhos telefônicos, incluindo os telefones inteligentes (smartphones) e outros telefones para redes celulares ou para outras redes sem fio; outros aparelhos para a transmissão ou recepção de voz, imagens ou outros dados, incluindo os aparelhos para comunicação em redes por fio ou redes sem fio (tal como uma rede local (LAN) ou uma rede de área estendida (longa distância) (WAN)), exceto os aparelhos das posições 84.43, 85.25, 85.27 ou 85.28. 8517.1 - Aparelhos telefônicos, incluindo os telefones inteligentes (smartphones) e outros telefones para redes celulares ou para outras redes sem fio 8517.6 - Outros aparelhos para a transmissão ou recepção de voz, imagens ou outros dados, incluindo os aparelhos para comunicação em redes por fio
 

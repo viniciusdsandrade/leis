@@ -19,7 +19,7 @@ LEI N° 1.014, DE 3 DE JANEIRO DE 1954. Concede pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica concedida a d. Aquilina de Meneses Bar- bosa, viúva de Paulino Barbosa de Lina, serventuário falecido do Tribunal de Justiça do Estado, uma pensão mensal no valor de (l ... 200,00 (duzentos cruxeiros).
+**Art. 18** - Fica concedida a d. Aquilina de Meneses Barbosa, viúva de Paulino Barbosa de Lina, serventuário falecido do Tribunal de Justiça do Estado, uma pensão mensal no valor de (l ... 200,00 (duzentos cruxeiros).
 
 **Art. 20** - Para ocorrer às despesas com a execução da presente Lei, fica o Chefe do Executivo Estadual autorizado a brir o crédito especial, até a importância de d 2400,00 (dole mil • quatrocentos cruseiros).
 

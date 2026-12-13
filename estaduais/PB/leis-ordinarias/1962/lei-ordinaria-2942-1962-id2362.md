@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fico reconhecida de utilidade público e Secieda- de de Proteção sos Animais "Proncisco de Assis", desta Capital.
 
-Art. 2e - Fica o Govêrno de Estado autorizado a conceder u na subvenção anual de de 120.000,00 (cento e vinte nil elimeiros), é referi- da Seciedade.
+Art. 2e - Fica o Govêrno de Estado autorizado a conceder u na subvenção anual de de 120.000,00 (cento e vinte nil elimeiros), é referida Seciedade.
 
 **Art. 32** - Esta Lei entrará em vigor na data de sua publica ção, revendas as dispesições en contrário. Palácio de Govêrno de Estado da Paraila, en Jcão Pessoa, 29 de n: vembre de 1962; 742 do Proclamaçãó da de oblica
 

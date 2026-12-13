@@ -21,7 +21,7 @@ LEI N. 1.480, de 13 de de 1956 abril Eleva subyençao e da outras providencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica elevada para @$ 200.000,00 (du- zentos mil cruzeiros) a subvenção concedida à Escola do Serviço Social de João Pessoa.
+**Art. 10** - Fica elevada para @$ 200.000,00 (duzentos mil cruzeiros) a subvenção concedida à Escola do Serviço Social de João Pessoa.
 
 **Art. 29** - 0 Governo do Estado fica autorizado a abrir para o exercício de 1956 o crédito especial de @$ ..... 200.000,00 (duzentos mi1 cruzeiros) para ocorrer às despesas pre vistas no art. 18.
 

@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4256"
 data: 2018-04-19
-ementa: "DISPÕE SOBRE APORTE DE CAPITAL À COMPANHIA DE MINERAÇÃO DE RONDÔNIA &#8211; CMR."
+ementa: "DISPÕE SOBRE APORTE DE CAPITAL À COMPANHIA DE MINERAÇÃO DE RONDÔNIA – CMR."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 072"
 fonte: "https://sapl.al.ro.leg.br/norma/8324"

@@ -42,7 +42,7 @@ Cornélio Farias Pimentel Chefe
 
 Codificação do Catálogo de Documentos (Cadoc) Demonstrativo de Risco de Liquidez (DRL)
 
-Documento 2140 - Instituição Financeira não pertencente a Conglo- merado Financeiro:
+Documento 2140 - Instituição Financeira não pertencente a Conglomerado Financeiro:
 
 a) 20.1.3.269-7, para os Bancos Comerciais;
 

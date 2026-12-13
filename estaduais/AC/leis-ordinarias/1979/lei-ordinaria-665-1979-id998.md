@@ -391,7 +391,7 @@ baixado_em: 2026-10-13
 
 **V -** interesse e participação do aluno nas atividades;
 
-**VI -** grau de desenvolvimento de habilidades como: com-preensão, análise, síntese, comunicação, raciocínio de problemas; e
+**VI -** grau de desenvolvimento de habilidades como: compreensão, análise, síntese, comunicação, raciocínio de problemas; e
 
 **VII** condições de trabalho: persistência na execução, dependência ou indepência na realização.
 
@@ -546,5 +546,3 @@ baixado_em: 2026-10-13
 **JOAQUIM FALCÃO MACEDO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 22

@@ -49,7 +49,7 @@ E por anulação parcial e ou total das seguintes dotações
 
 Artigo 2o.- O crédito aberto na forma do artigo anterior será coberto
 com recursos provenientes de transferências voluntarias através de
-transferências especial des- tinada a aquisição de uma Van para o
+transferências especial destinada a aquisição de uma Van para o
 TFD do Município de Calumbi.
 Excesso: 304.600,00
 Fontes de Recurso

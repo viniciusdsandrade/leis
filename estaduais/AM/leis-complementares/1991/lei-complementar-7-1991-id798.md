@@ -47,7 +47,7 @@ V - Delimitação da área da nova unidade proposta, através de divisas claras,
 
 VI - Inocorrência de perda, pelo Município ou Municípios objeto do desmembramento, de qualquer dos requisitos exigidos para a criação.
 
-**§ 1º** - Poderão ser dispensados os requisitos dos itens I e II deste Artigo, para a criação de Município em área que apresenta atividades econômicas ou situações especiais, condicionada, porém, à apro-vação pela população em consulta plebiscitária.
+**§ 1º** - Poderão ser dispensados os requisitos dos itens I e II deste Artigo, para a criação de Município em área que apresenta atividades econômicas ou situações especiais, condicionada, porém, à aprovação pela população em consulta plebiscitária.
 
 **§ 2º** - O requisito do inciso II será apurado pelo Instituto Brasileiro de Geografia e Estatística, o de número V pelo Instituto do Meio Ambiente (IMA) e os demais pelo Instituto de Cooperação Técnica Inter-municipal (ICOTI).
 

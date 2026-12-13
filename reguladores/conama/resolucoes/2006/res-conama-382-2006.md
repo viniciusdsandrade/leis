@@ -528,7 +528,7 @@ ANEXO XII LIMITES DE EMISSÃO PARA POLUENTES ATMOSFÉRICOS GERADOS NA PRODUÇÃO
 
 1. Ficam aqui definidos os limites de emissão de poluentes atmosféricos gerados na produção de fertilizantes, ácido fosfórico, ácido sulfúrico e ácido nítrico. 2. Para aplicação deste Anexo devem ser consideradas as seguintes definições dos termos:
 
-a) acidulação: reação entre o concentrado fosfático e um ácido, usualmente sulfúrico ou fosfórico, que tem como objetivo solubilizar o fósforo contido no concentrado para torná- lo assimilável pelas plantas. O principal produto desta reação é o fosfato monocálcico: Ca(H2PO4)2;
+a) acidulação: reação entre o concentrado fosfático e um ácido, usualmente sulfúrico ou fosfórico, que tem como objetivo solubilizar o fósforo contido no concentrado para torná-lo assimilável pelas plantas. O principal produto desta reação é o fosfato monocálcico: Ca(H2PO4)2;
 
 b) amoniação/granulação: etapa do processo de produção dos fosfatos de amônio onde ocorre, simultaneamente, a introdução adicional de amônia e a granulação dos
 

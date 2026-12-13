@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/23586"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/23586/23586_texto_integral.pdf"
 sha256_fonte: "cda0a3af664617cc1fe5ce195ddd97821eabc871733816833d308d63986d678b"
-sha256_texto: "df82e4931d0f30331b24ef4dde20ac5f90a96cd74383f26e8cbd47e9eaed8263"
+sha256_texto: "7cb56345a387b5a1aa4c0337714b3a3409b79a4a98ddb2cffaf55629176fe0c7"
 baixado_em: "2026-10-22"
 ---
 
@@ -213,7 +213,7 @@ Art. 17- São considerados parte nos procedimentos disciplinares de exercício d
 
 #### CAPÍTULO III DAS CITAÇÕES
 
-**Art. 20** - Todo servidor que for parte em procedimento disciplinar de exercício da pretensão punitiva será citado, sob pena de nulidade do procedimento, para dele participar e defender- se.
+**Art. 20** - Todo servidor que for parte em procedimento disciplinar de exercício da pretensão punitiva será citado, sob pena de nulidade do procedimento, para dele participar e defender-se.
 
 **Parágrafo único** - O comparecimento espontâneo da parte ou qualquer outro ato que indique ciência inequívoca a respeito da instauração do procedimento administrativo suprem a falta da citação.
 

@@ -23,7 +23,7 @@ CONCEDE licença ao Deputado EDUARDO BRAGA, Líder do Governo na Assembléia Leg
 
 Texto:
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea "i" inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimen-to Interno -, faz saber aos que a presente virem que promulga o seguinte
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea "i" inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que a presente virem que promulga o seguinte
 
 DECRETO LEGISLATIVO:
 

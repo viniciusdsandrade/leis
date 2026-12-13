@@ -540,7 +540,7 @@ MONITOR LCD CONMED
 
 80035 - EQUIPAMENTO - Cancelamento de registro ou notificação a pedido da empresa / 0546790267
 
-Sistema FREND
+Sistema FREND™
 
 25351.360586/2023-12 / 80102513045
 

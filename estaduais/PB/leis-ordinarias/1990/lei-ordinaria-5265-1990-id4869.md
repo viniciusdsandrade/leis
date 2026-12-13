@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.265 , de 18 de abril de 1990
 
-Dispõe sobre o Quadro Permanente Esta- tutário de Pessoal da Superintendência de Obras do Plano de Desenvolvimento do Estado - SUPLAN, e dá outras providên- cias.
+Dispõe sobre o Quadro Permanente Estatutário de Pessoal da Superintendência de Obras do Plano de Desenvolvimento do Estado - SUPLAN, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte l"ei:
 
-Art. lo - Os quantitativos dos cargos do Quadro Perma- nente do Pessoal Estatutário da SUPLAN, passam a ser os constantes nos anexos I, II, III, IV e V a esta Lei.
+Art. lo - Os quantitativos dos cargos do Quadro Permanente do Pessoal Estatutário da SUPLAN, passam a ser os constantes nos anexos I, II, III, IV e V a esta Lei.
 
-**Art. 20** - O provimento inicial dos Cargos a que se re- fere este artiqo, dar-se-á mediante a transferência dos atuais servi- dores da SUPLAN, habilitados para o cargo.
+**Art. 20** - O provimento inicial dos Cargos a que se refere este artiqo, dar-se-á mediante a transferência dos atuais servidores da SUPLAN, habilitados para o cargo.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicação, revoqadas as disposições em contrário.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação, revoqadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de abril de 1990: 1020 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de abril de 1990: 1020 da Proclamação da República.
 
 ~-ª~·~-·-~ fli\_\_\_,~?- TARCÍSIO DE MIRANDA BURITY GOVF.RNADOR
 
@@ -95,7 +95,7 @@ QUADRO PERMANENTE ESTATUTÃRIO PLANO OPF.RACIONAL ANF.XO IV
 
 CARGOS Q UA N T I T A T I V O S
 
-ENCANADOR 01 ARTÍFICE 05 AUXILIAR DE TOPÕGRAFO, PEDREIRO 08 ELETRICISTAS E MOTORISTA 28 AUXILIAR TtCNICO 07 OPERADOR DE EQUIPAMENTO DE TERRAPLENAGEM, DESE- NHISTA E MECÃNICO DE VEÍCULOS AUTOMOTORES 19 TOPÕGRAFO 01 ASSISTENTE TtCNICO 07 TtCNICO DE N!VEL MtDIO 34
+ENCANADOR 01 ARTÍFICE 05 AUXILIAR DE TOPÕGRAFO, PEDREIRO 08 ELETRICISTAS E MOTORISTA 28 AUXILIAR TtCNICO 07 OPERADOR DE EQUIPAMENTO DE TERRAPLENAGEM, DESENHISTA E MECÃNICO DE VEÍCULOS AUTOMOTORES 19 TOPÕGRAFO 01 ASSISTENTE TtCNICO 07 TtCNICO DE N!VEL MtDIO 34
 
 GO~RNO no FSTADO DA PARAÍBA SECFE~ARIA nos TFANSPORTF.S E OB~S
 

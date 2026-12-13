@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito de até N 250.000,00 (duzentos e cinquenta mi1 cruzeiros), para auxiliar a instalação do Serviço de Telefone Urbano no Muni cípio de Gurinhém.
 
-**Art. 29** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 23 de abril de 1963; 752 da Proclamção da Répública. ecлo
+**Art. 29** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de abril de 1963; 752 da Proclamção da Répública. ecлo
 
 . 63

@@ -139,7 +139,7 @@ III – executar outras atividades correlatas.
 
 ##### SEÇÃO IV DA ASSESSORIA DE PLANEJAMENTO E ORÇAMENTO
 
-**Art. 8º** À Assessoria de Planejamento e Orçamento cabe supervisionar e coordenar as atividades de planejamento, orçamento, desenvolvimento institucional, informações, controle e avaliação das atividades da Secretaria de Estado de Assistência Social, cumprindo- lhe especificamente:
+**Art. 8º** À Assessoria de Planejamento e Orçamento cabe supervisionar e coordenar as atividades de planejamento, orçamento, desenvolvimento institucional, informações, controle e avaliação das atividades da Secretaria de Estado de Assistência Social, cumprindo-lhe especificamente:
 
 I – assessorar os departamentos nas suas atividades de coordenação, supervisão, controle e avaliação;
 
@@ -297,7 +297,7 @@ d) Divisão de Capacitação.
 
 I – assessorar o Secretário de Assistência Social;
 
-II – promover a execução de ações de proteção e apoio sócio-familiar e sócio- educativas, de qualificação profissional e resgate da cidadania com reintegração à sociedade de crianças e adolescentes assistidos nos complexos e creches que integram sua estrutura física e administrativa;
+II – promover a execução de ações de proteção e apoio sócio-familiar e sócio-educativas, de qualificação profissional e resgate da cidadania com reintegração à sociedade de crianças e adolescentes assistidos nos complexos e creches que integram sua estrutura física e administrativa;
 
 III – promover a execução de ações de enfrentamento à pobreza, em ampla articulação comunitária e social;
 

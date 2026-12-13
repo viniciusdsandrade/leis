@@ -33,7 +33,7 @@ b) do que exceder de Cr$ 0,0008źŚęš 150.000.000,0ą
 
 PUBLICADO LO TO ED29/12 Rep en 29 1 6
 
-tigo anterior serão distribuidas às diversas classes das carrei- ras de Agente Fiscal e Fiscal de Rendas bem assim as demais fun- cionários que percebem pelo sistema de remuneração, na seguinte proporção: 10 quotas Classe ạE"
+tigo anterior serão distribuidas às diversas classes das carreiras de Agente Fiscal e Fiscal de Rendas bem assim as demais funcionários que percebem pelo sistema de remuneração, na seguinte proporção: 10 quotas Classe ạE"
 
 "H"
 
@@ -41,17 +41,17 @@ tigo anterior serão distribuidas às diversas classes das carrei- ras de Agente
 
 res ------
 
-**Art. 4º** - Será atribuida aos servidores lotados na Secretaria das Finanças, em data anterior a 12 de novembro de 1961, além dos vencimentos e salários mensais, uma gratificação percentual, em quotas proporcionais, calculada sôbre a arrecada- ção das rendas tributárias efetuadas nos mês anterior pelas re - partições subordinadas à mesma Secretaria.
+**Art. 4º** - Será atribuida aos servidores lotados na Secretaria das Finanças, em data anterior a 12 de novembro de 1961, além dos vencimentos e salários mensais, uma gratificação percentual, em quotas proporcionais, calculada sôbre a arrecadação das rendas tributárias efetuadas nos mês anterior pelas re - partições subordinadas à mesma Secretaria.
 
-**Parágrafo único** - Essa gratificação não será a - tribuida aos que já percebem pelo sistema de remuneração, ou au- firam percentagens de qualquer natureza sôbre as rendas arrecada das .
+**Parágrafo único** - Essa gratificação não será a - tribuida aos que já percebem pelo sistema de remuneração, ou aufiram percentagens de qualquer natureza sôbre as rendas arrecada das .
 
-**Art. 52** - A gratificação será proporcional aos vencimentos e salários dos servidores, excluidas as gratifica - ções adicionais, e não será computada nos proventos de aposenta- doria, salvo se o servidor contar nais de dez (10) anos de servi ço ininterrúptos na Secretaria das Finanças.
+**Art. 52** - A gratificação será proporcional aos vencimentos e salários dos servidores, excluidas as gratifica - ções adicionais, e não será computada nos proventos de aposentadoria, salvo se o servidor contar nais de dez (10) anos de servi ço ininterrúptos na Secretaria das Finanças.
 
 **Parágrafo único** - A gratificação a que se refere o art. 4º desta Lei, não poderá exceder de 100% dos respectiv os vencimentos ou salários.
 
 - 3 -
 
-**Art. 62** - A gratificação compreende uma parte fi xa e uma variável em função da arrecadação líquida das rendas tributárias, fixada de acôrdo com a tabela seguinte: PARTE VARIAVEL (%) PARTE FIXA ARRECADAÇÃO MENSAL 0,0005ł Cr$ 150,00
+**Art. 62** - A gratificação compreende uma parte fixa e uma variável em função da arrecadação líquida das rendas tributárias, fixada de acôrdo com a tabela seguinte: PARTE VARIAVEL (%) PARTE FIXA ARRECADAÇÃO MENSAL 0,0005ł Cr$ 150,00
 
 a) até Cr$ 100.000.000,00 0,0004ł 300,0oł
 

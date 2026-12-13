@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.289 , de 13 de de 19 81 outubro Reconhece de utilidade pública o Instituto Dr. João Tavares, e con- tém outras providências.
+LEI N.° 4.289 , de 13 de de 19 81 outubro Reconhece de utilidade pública o Instituto Dr. João Tavares, e contém outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, fa ço saber que a Assembléia Legislativa 
 
 #### CAPÍTULO I Dos Resíduos Sólidos Provenientes de Serviços de Saúde
 
-**Art. 10** - O acondicionamento, o armaze namento, a coleta, o transporte, o tratamento e a disposição fi nal de resíduos sólidos, provenientes de serviços de saúde são dis ciplinados por esta Lei.
+**Art. 10** - O acondicionamento, o armaze namento, a coleta, o transporte, o tratamento e a disposição final de resíduos sólidos, provenientes de serviços de saúde são dis ciplinados por esta Lei.
 
 **Art. 20** - Para os efeitos desta Lei, os resíduos sólidos, gerados nos estabelecimentos prestadores de ser viços de saúde, são classificados de acordo com o Anexo Único des ta Lei.
 
@@ -57,7 +57,7 @@ b) a preservação dos recursos naturais;
 
 c) o atendimento aos padrões de qualida de ambiental e de saúde pública.
 
-**§ 1º** - Quando a alternativa de tratamen to for a incineração, as cinzas resultantes da mesma deverão ser analisadas e classificadas para que seja definida a destinação fi nal das mesmas. atmosféri $ 2º - Os padrões de emissão ca de processo de tratamento dos resíduos sólidos serão definidos na regulamentação desta Lei.
+**§ 1º** - Quando a alternativa de tratamen to for a incineração, as cinzas resultantes da mesma deverão ser analisadas e classificadas para que seja definida a destinação final das mesmas. atmosféri $ 2º - Os padrões de emissão ca de processo de tratamento dos resíduos sólidos serão definidos na regulamentação desta Lei.
 
 **§ 3º** - Os resíduos sólidos, perfurantes ou cortantes do Grupo "A" e os perfurantes e cortantes, não pode rão ser reutilizados nem encaminhados para usinas de reciclagem e compostagem.
 
@@ -135,7 +135,7 @@ II - nas infrações graves de 300.01 a 1000.00 UFIR, ou outro que a venha subst
 
 III - nas infrações gravíssimas de 1000.01 a 3000.00 UFIR, ou outro que a venha substituir.
 
-**Parágrafo único** - Aos valores das mul tas, previstas nesta Lei, quando em atraso, aplicar-se-á o coefi ciente de correção monetária vigente.
+**Parágrafo único** - Aos valores das mul tas, previstas nesta Lei, quando em atraso, aplicar-se-á o coeficiente de correção monetária vigente.
 
 **Art. 22** - São circunstâncias atenuantes:
 

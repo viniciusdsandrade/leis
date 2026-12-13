@@ -119,7 +119,7 @@ Art 11. As condicionantes operacionais - enquadramento, limites, prazos e encarg
 
 Regulamento, observado, no que couber, o que dispuserem as normas do Banco Central do Brasil e o Regimento Interno da Agência de Fomento do Estado de Roraima-AFERR.
 
-**Parágrafo único.** A Agência de Fomento do Estado de Roraima - AFERR - poderá cobrar, sobre o valor de cada operação, uma taxa de administração de até 1% (um por cento), além do percentual de 2% (dois por cento), para a formação de reserva destinada à promoção industrial ou agro- industrial.
+**Parágrafo único.** A Agência de Fomento do Estado de Roraima - AFERR - poderá cobrar, sobre o valor de cada operação, uma taxa de administração de até 1% (um por cento), além do percentual de 2% (dois por cento), para a formação de reserva destinada à promoção industrial ou agro-industrial.
 
 Art 12. Em nenhuma hipótese será permitida a liberação de recursos do Fundo de Desenvolvimento Industrial do Estado de Roraima - FDI - em favor de empresas ou cooperativas inadimplentes para com o fisco Estadual.
 

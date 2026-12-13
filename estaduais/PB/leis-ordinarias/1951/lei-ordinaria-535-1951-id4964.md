@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 535 de 4 de setembro de 19 51. Fixa a pensão concedida a Ma- nuel Deodônio de Souza Moreno.
+LEI N. 535 de 4 de setembro de 19 51. Fixa a pensão concedida a Manuel Deodônio de Souza Moreno.
 
-O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decre- ta e au sanciono a seguinte Lei:
+O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e au sanciono a seguinte Lei:
 
-**Art. 12** - É fixada em seiscentos cruzeiros ( ($ 600,00 ) a pensão concedida pela Lei n° 81, de 12 de Jy lho de 1948, ao ex-funcionário da Polícia Marítima do Esta- do - Manuel Deodônio de Souza Moreno.
+**Art. 12** - É fixada em seiscentos cruzeiros ( ($ 600,00 ) a pensão concedida pela Lei n° 81, de 12 de Jy lho de 1948, ao ex-funcionário da Polícia Marítima do Estado - Manuel Deodônio de Souza Moreno.
 
-**Art. 28** - Fica o Govêrno autorizado a abrir o necessário crédito para ocorrer a despêsa decorrente des- ta lei, no vigente exercício.
+**Art. 28** - Fica o Govêrno autorizado a abrir o necessário crédito para ocorrer a despêsa decorrente desta lei, no vigente exercício.
 
-**Art. 30** - A presente lei entrará en vigôr na data de sua publicação, revogadas as disposições en con- trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 4 de setembro de 1951; 632 da Proclamação da Republica. iA
+**Art. 30** - A presente lei entrará en vigôr na data de sua publicação, revogadas as disposições en contrario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 4 de setembro de 1951; 632 da Proclamação da Republica. iA
 
 Publica la no día 7 lo convento do Drante DICIa \_"ze

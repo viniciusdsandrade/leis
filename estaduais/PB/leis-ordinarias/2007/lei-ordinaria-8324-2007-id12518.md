@@ -33,7 +33,7 @@ Art. r A Campanha será realizada em órgãos públicos estaduais, prioritariame
 
 I - divulgação da Lei Maria da Penha;
 
-II - divulgação dos principais fatores que ensejam os crimes de violência praticados contra a mulher e das formas de minimizá- los·,
+II - divulgação dos principais fatores que ensejam os crimes de violência praticados contra a mulher e das formas de minimizá-los·,
 
 III - conscientização da população a fim de que denuncie os crimes de violência praticados contra a mulher;
 

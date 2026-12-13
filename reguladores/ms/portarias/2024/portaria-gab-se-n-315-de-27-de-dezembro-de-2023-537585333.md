@@ -29,7 +29,7 @@ CNPJ: 16.908.600/0001-92
 
 Município/UF: Araxá/MG
 
-Título do projeto: Reabilitação Integrada - Proposta Assistencial à Pessoa com Deficiência
+Título do projeto: “Reabilitação Integrada - Proposta Assistencial à Pessoa com Deficiência”
 
 Órgão responsável pela análise: Secretaria de Atenção Especializada à Saúde do Ministério da Saúde (SAES/MS)
 

@@ -25,7 +25,7 @@ Lei n. de 17 Dispõe sobre o Quadro de Pessoal da Secreta ria da Educação, fix
 
 **Art. 3º** - Ficam criados no Departamento de Ensino de de Grau, Grau, (vin te e seis) cargos de Superintendentes de Complexo Escolar.
 
-**Art. 4º** - O Diretor de Unidade Escolar de que trata o artigo 1º fi ca remunerado de acordo com a sequinte tabela: a - por 3 (tres) turnos Cr$ 3.000,00 b - por 2 (dois) turnos Cr$ 2.000,00
+**Art. 4º** - O Diretor de Unidade Escolar de que trata o artigo 1º fica remunerado de acordo com a sequinte tabela: a - por 3 (tres) turnos Cr$ 3.000,00 b - por 2 (dois) turnos Cr$ 2.000,00
 
 c - por 1 (um) turno Cr$ 1.000,00
 

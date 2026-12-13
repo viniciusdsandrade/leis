@@ -55,7 +55,7 @@ I - emitida em garantia das operações de refinanciamento da dívida mobiliári
 
 II - remunerada com base no custo médio diário de financiamento dos títulos da dívida publica nobiliária federal, divulgado pelo Banco Central do Brasil.
 
-**Art. 3º** - A parcela do serviço da dívida refinanciada nas condições desta Lei que excede os limites estabelecidos pelo Senado Federal será quitada em até 40 (quarenta) prestações trimestrais conse-cutivas, vencendo-se a primeira 3 (três) meses após o término previsto nos contratos de refinanciamento, observadas, no que couber, as condições estabelecidas nesta lei.
+**Art. 3º** - A parcela do serviço da dívida refinanciada nas condições desta Lei que excede os limites estabelecidos pelo Senado Federal será quitada em até 40 (quarenta) prestações trimestrais consecutivas, vencendo-se a primeira 3 (três) meses após o término previsto nos contratos de refinanciamento, observadas, no que couber, as condições estabelecidas nesta lei.
 
 **Art. 4º** - Ficam as empresas estaduais de saneamento básico e concessionária (s) de energia elétrica autorizadas a oferecer suas receitas próprias em garantia dos respectivos contratos de refinanciamento.
 

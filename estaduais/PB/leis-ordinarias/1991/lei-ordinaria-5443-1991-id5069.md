@@ -21,9 +21,9 @@ Reconhece de utilidade pública a Associação Comunitária Educativa Amigos Int
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Fica reconhecida de utilidade pública a Asso- ciação Comunitária Educativa Amigos Integrados das Localidades "Ria- cho do Meio e Angola (ACAIRMA), com sede fôro na cidade de São Mamede, neste Estado.
+Art. lO - Fica reconhecida de utilidade pública a Associação Comunitária Educativa Amigos Integrados das Localidades "Riacho do Meio e Angola (ACAIRMA), com sede fôro na cidade de São Mamede, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

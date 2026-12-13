@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 135/62 PROCESSO 154
 fonte: "https://sapl.campinas.sp.leg.br/norma/12511"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12511/12511_texto_integral.pdf"
 sha256_fonte: "a076cbeabc52cd09612e5cbde157826da27605490dc8b84c4001a1518c391e62"
-sha256_texto: "bf25ee37aca6517b8367cf4ae7a266d22ce6436ce84b8fcd6dc33e1c43f16860"
+sha256_texto: "1d45ed58dfffe371942e89955fb58521ce602e76323b0949543cd767b39dfb82"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE JOSÉ MARGARIDO COSTA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada José Margarido Costa a rua 5 da Vila Aurocan, que tem início na rua 1 e término na rua 3 do mesmo loteamento.
+**Artigo 1º** - Fica denominada José Margarido Costa a rua 5 da Vila Aurocan, que tem início na rua 1 e término na rua 3 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 07 de Janeiro de 1963.
 

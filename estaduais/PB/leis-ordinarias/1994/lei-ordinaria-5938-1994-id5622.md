@@ -17,15 +17,15 @@ li GOVERNO DA PARAÍBA
 
 LEI N.º 5.938 , de 15 de junho de 19 94
 
-REAJUSTA VENCIMENTOS, PROVENTOS E PENSÕES DOS SERVIDORES DOS QUADROS PERMANENTE, SUPLEMENTAR E EM COMISSÃO DA DIRETORIA EXE- CUTIVA GERAL DO TRIBUNAL DE CON TAS DO ESTADO DA PARAÍBA E DX OUTRAS PROVID~NCIAS.
+REAJUSTA VENCIMENTOS, PROVENTOS E PENSÕES DOS SERVIDORES DOS QUADROS PERMANENTE, SUPLEMENTAR E EM COMISSÃO DA DIRETORIA EXECUTIVA GERAL DO TRIBUNAL DE CON TAS DO ESTADO DA PARAÍBA E DX OUTRAS PROVID~NCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
 Art. lQ - Os vencimentos básicos dos servidores dos quadros Permanente e Suplementar da Diretoria Executiva Geral do Tribunal de Contas, vigentes em dezembro de 1993, ficam reajustados em duzentos por cento (200%).
 
-§ lQ - O reajuste a que se refere este artigo será aplicado em três parcelas mensais não cumulativas, sendo a primei- ra de oitenta por cento (80%) e as demais de sessenta por cento (60%), respectivamente nos meses de janeiro, fevereiro e marco de 1994.
+§ lQ - O reajuste a que se refere este artigo será aplicado em três parcelas mensais não cumulativas, sendo a primeira de oitenta por cento (80%) e as demais de sessenta por cento (60%), respectivamente nos meses de janeiro, fevereiro e marco de 1994.
 
-§ 2Q - A partir do mês de marco os vencimentos bá- sicos dos cargos pertencentes ao Grupo Ocupacional Controle Exter- no, são os constantes do Anexo I desta Lei, não se lhes aplicando a terceira parcela a que se refere o § lQ deste artigo.
+§ 2Q - A partir do mês de marco os vencimentos básicos dos cargos pertencentes ao Grupo Ocupacional Controle Externo, são os constantes do Anexo I desta Lei, não se lhes aplicando a terceira parcela a que se refere o § lQ deste artigo.
 
 Art. 2Q - Pa ra os fins desta Lei, incorpora-se aos vencimentos básicos iniciais vigentes em dezembro de 1993, de cada cargo do Grupo Ocupacional Controle Externo, a gratificação de ati vidade especial criada pelo artigo 3Q, da Lei 5.824/93, mantida progressão existente e a diferença entre as classes.
 
@@ -63,19 +63,19 @@ CÓDIGO VENCIMENTO CR$ TC -C OM -01 -A TC -C OM -01 -B 13 0. 28 2, 00 TC -C OM -
 
 LEI N. 0 5.939 , de 15 de junho de 19 94
 
-DISCIPLINA A CONVERSÃO EM UNIDADE REAL DE VALOR - URV - DOS VENCI- MENTOS, GRATIFICAÇÕES, PROVENTOS E PENSÕES DOS SERVIDORES DO TRI- BUNAL DE CONTAS DO ESTADO E DÃ OUTRAS PROVID~NCIAS.
+DISCIPLINA A CONVERSÃO EM UNIDADE REAL DE VALOR - URV - DOS VENCIMENTOS, GRATIFICAÇÕES, PROVENTOS E PENSÕES DOS SERVIDORES DO TRIBUNAL DE CONTAS DO ESTADO E DÃ OUTRAS PROVID~NCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Os valores dos vencimentos, dos cargos ef~
 
-tivos da Diretoria Executiva Geral do Tribunal de Contas, serão convertidos em Unidade Real de Valor - URV, observadas as disposi- ções desta Lei,~ da Lei C0111plement..r' 15,de 26 de fevereiro de 1993, na forma dos anexos I e II.
+tivos da Diretoria Executiva Geral do Tribunal de Contas, serão convertidos em Unidade Real de Valor - URV, observadas as disposições desta Lei,~ da Lei C0111plement..r' 15,de 26 de fevereiro de 1993, na forma dos anexos I e II.
 
-§ lQ - Os valores nominais vigentes nos meses de novembro e dezembro de 1993 e janeiro e fevereiro de 1994, serão divididos pelos valores em cruzeiros reais correspondentes em URV no Último dia daqueles meses, independente da data do pagamento, sendo á média aritmética do quadrimestre aqui referido, a expres- são de valor de qualquer componente da remuneração.
+§ lQ - Os valores nominais vigentes nos meses de novembro e dezembro de 1993 e janeiro e fevereiro de 1994, serão divididos pelos valores em cruzeiros reais correspondentes em URV no Último dia daqueles meses, independente da data do pagamento, sendo á média aritmética do quadrimestre aqui referido, a expressão de valor de qualquer componente da remuneração.
 
 Art. 2Q - Os vencimentos dos cargos pertencentes ao Grupo Ocupacional Controle Externo, serão convertidos pelo valor da URV vigente no dia 31 de março de 1994, na forma do anexo II.
 
-Art. 3Q - Os valores dos vencimentos dos cargos co- missionados, em cruzeiros reais, para o mês de março são os fixa- dos no anexo III, Tabela 1, e serão convertidos pelo valor da URV vigente no dia 31 de marco de 1994, na forma do anexo III, 2.
+Art. 3Q - Os valores dos vencimentos dos cargos comissionados, em cruzeiros reais, para o mês de março são os fixados no anexo III, Tabela 1, e serão convertidos pelo valor da URV vigente no dia 31 de marco de 1994, na forma do anexo III, 2.
 
 Art. 4Q - O disposto nesta lei aplica-se aos prov
 

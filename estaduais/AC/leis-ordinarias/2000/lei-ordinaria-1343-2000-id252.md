@@ -149,7 +149,7 @@ baixado_em: 2026-10-13
 
 **h)** desenvolver programas que orientem as ações em forma de mutirão a favor dos idosos; e
 
-promover estudos visando melhorar a situação previdenciária do idoso.
+i) promover estudos visando melhorar a situação previdenciária do idoso.
 
 **V – Na área da Habitação e Urbanismo;**
 

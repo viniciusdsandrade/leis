@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JEZIE
 fonte: "https://sapl.campinas.sp.leg.br/norma/42219"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2016/42219/42219_texto_integral.pdf"
 sha256_fonte: "f48a948cf3b3e4e8beb18d1bba59eec34537762b8fe2befc2839d437306350a8"
-sha256_texto: "567ed695129bb9db61921a87196b18336a24fc71bca98e757a69de0746b3a109"
+sha256_texto: "f57248231ab8d9124c2852371aed59bd74ca6b22e55c10bbd2f342bd0aeb3183"
 baixado_em: "2026-10-21"
 ---
 
@@ -49,7 +49,7 @@ III - preferência pela utilização dos métodos não invasivos e mais naturais
 
 IV - fornecimento de informação à gestante ou parturiente, assim como ao pai e à família, sempre que possível, dos métodos e procedimentos eletivos.
 
-**Art. 4º** - O Poder Público Municipal deverá informar a toda gestante atendida pelo SUS, de forma clara, precisa e objetiva, todos os procedimentos eletivos de assistência ao parto e nascimento, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante/parturiente e do recém- nascido, assegurando, também, uma consulta em um hospital de referência, onde irá ter seu bebê, para, juntamente com representantes da equipe que irá atender no momento do parto, discutir suas preferências e posteriormente elaborar seu plano de parto com a equipe responsável da Unidade Básica de Saúde.
+**Art. 4º** - O Poder Público Municipal deverá informar a toda gestante atendida pelo SUS, de forma clara, precisa e objetiva, todos os procedimentos eletivos de assistência ao parto e nascimento, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante/parturiente e do recém-nascido, assegurando, também, uma consulta em um hospital de referência, onde irá ter seu bebê, para, juntamente com representantes da equipe que irá atender no momento do parto, discutir suas preferências e posteriormente elaborar seu plano de parto com a equipe responsável da Unidade Básica de Saúde.
 
 **§ 1º** - Início precoce do acompanhamento pré-natal (até dez semanas) na equipe da Unidade Básica de Saúde de seu território de moradia, com avaliação de risco na primeira consulta e garantia da assistência em outros níveis de gestão, quando necessário.
 
@@ -123,7 +123,7 @@ V - examinar rotineiramente a placenta e as membranas;
 
 VI - cuidar para que o recém-nascido seja recepcionado de maneira humanizada, ou seja, livre de intervenções desnecessárias, invasivas ou não;
 
-VII - assegurar a recepção do recém-nascido em ambiente com temperatura adequada (desligar o ar-condicionado da sala de parto) para que o recém- nascido não seja vítima de hipotermia.
+VII - assegurar a recepção do recém-nascido em ambiente com temperatura adequada (desligar o ar-condicionado da sala de parto) para que o recém-nascido não seja vítima de hipotermia.
 
 **§ 1º** - Ressalvada prescrição médica em contrário, durante o trabalho de parto a parturiente tem o direito de:
 

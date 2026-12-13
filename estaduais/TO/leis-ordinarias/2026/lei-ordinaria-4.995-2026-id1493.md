@@ -31,7 +31,7 @@ VIII – ajuizar ação penal privada ou representar no Ministério Público, qu
 
 XXXI – requisitar, juntamente com o Procurador-Geral, sempre que necessário, auxílio e colaboração para o exercício de suas atribuições.
 
-**§1º** Equiparam-se às autoridades e servidores de que tratam os incisos VII e VIII, os ex- deputados estaduais e ex-servidores da Assembleia Legislativa. .............................................................................................................................................
+**§1º** Equiparam-se às autoridades e servidores de que tratam os incisos VII e VIII, os ex-deputados estaduais e ex-servidores da Assembleia Legislativa. .............................................................................................................................................
 
 **Art. 27.** ………………………………...........................……………………………………....... …………………………………………………………….............................…………………......
 
@@ -171,7 +171,7 @@ ANEXO IV À LEI Nº 4.995, DE 1º DE ABRIL DE 2026
 
 TABELA DE REMUNERAÇÃO DOS CARGOS DE NATUREZA ESPECIAL - CNE Símbolo Remuneração CNE 11.334,19 CNE-1 8.000,19 CNE-2 7.062,23 CNE-3 5.627,71 CNE-4 4.634,58 CNE-5 3.972,51 CNE-6 3.310,42 CNE-7 2.317,29 CNE-8 1.986,25 CNE-9 1.820,73 CNE-10 1.705,00
 
-ANEXO V À LEI Nº 4.995, DE 1º DE ABRIL DE 2026 “ANEXO VII À LEI Nº 4.209, DE 11 DE AGOSTO DE 2023” TABELA DE CARGOS EM COMISSÃO DO GRUPO DE ASSESSORAMENTO POLÍTICO- PARLAMENTAR – GAPP DE GABINETE DE DEPUTADO
+ANEXO V À LEI Nº 4.995, DE 1º DE ABRIL DE 2026 “ANEXO VII À LEI Nº 4.209, DE 11 DE AGOSTO DE 2023” TABELA DE CARGOS EM COMISSÃO DO GRUPO DE ASSESSORAMENTO POLÍTICO-PARLAMENTAR – GAPP DE GABINETE DE DEPUTADO
 
 Denominação Nível Símbolo SP GAPP SP-1 GAPP-1 SP-2 GAPP-2 SP-3 GAPP-3 SP-4 GAPP-4 SP-5 GAPP-5 SP-6 GAPP-6 Secretário Parlamentar SP-7 GAPP-7 SP-8 GAPP-8 SP-9 GAPP-9 SP-10 GAPP-10 SP-11 GAPP-11 SP-12 GAPP-12 SP-13 GAPP-13
 
@@ -181,4 +181,4 @@ ANEXO VII À LEI Nº 4.995, DE 1º DE ABRIL DE 2026
 
 “ANEXO IX À LEI Nº 4.209, DE 11 DE AGOSTO DE 2023”
 
-TABELA DE REMUNERAÇÃO DOS CARGOS DO GRUPO DE ASSESSORAMENTO POLÍTICO- PARLAMENTAR - GAPP DE GABINETE DE DEPUTADO Símbolo Remuneração GAPP 7.250,00 GAPP-1 5.100,00 GAPP-2 4.200,00 GAPP-3 3.600,00 GAPP-4 3.300,00 GAPP-5 3.000,00 GAPP-6 2.700,00 GAPP-7 2.400,00 GAPP-8 2.100,00 GAPP-9 1.950,00 GAPP-10 1.800,00 GAPP-11 1.705,00 GAPP-12 1.675,00 GAPP-13 1.630,00
+TABELA DE REMUNERAÇÃO DOS CARGOS DO GRUPO DE ASSESSORAMENTO POLÍTICO-PARLAMENTAR - GAPP DE GABINETE DE DEPUTADO Símbolo Remuneração GAPP 7.250,00 GAPP-1 5.100,00 GAPP-2 4.200,00 GAPP-3 3.600,00 GAPP-4 3.300,00 GAPP-5 3.000,00 GAPP-6 2.700,00 GAPP-7 2.400,00 GAPP-8 2.100,00 GAPP-9 1.950,00 GAPP-10 1.800,00 GAPP-11 1.705,00 GAPP-12 1.675,00 GAPP-13 1.630,00

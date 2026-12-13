@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12457"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12457/12457_texto_integral.pdf"
 sha256_fonte: "47499826fbd7ee1f95d12a9e95105137ca55cdf9fbbf17776a08a0c455dad10b"
-sha256_texto: "2d40f20d91a83e697e4920619ad27431ded0910da627b0851fd12eefc2051f70"
+sha256_texto: "67b3a333eb9165d9eedc25d86205e7407e837243844cbd9482db6405a54d8aca"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,13 +25,13 @@ DISPÕE SOBRE O PAGAMENTO POR TERCEIROS PERMISSIONÁRIOS OU CONCESSIONÁRIOS DE 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Os valores devidos pelo uso de espaços públicos adjacentes, confrontantes ou pertencentes àqueles administrados pela Secretaria Municipal da Cultura e Turismo serão revertidos em favor do Fundo de Assistência à Cultura.
+**Artigo 1º** - Os valores devidos pelo uso de espaços públicos adjacentes, confrontantes ou pertencentes àqueles administrados pela Secretaria Municipal da Cultura e Turismo serão revertidos em favor do Fundo de Assistência à Cultura.
 
-**Artigo 2º** ­ Fica a SETEC – SERVIÇOS TECNICOS GERAIS obrigada a repassar, mensalmente, ao Fundo de Assistência à Cultura, valor correspondente a 50% (cinqüenta por cento) do lucro líquido auferido pela exploração dos espaços próprios circundantes ou confrontantes do Centro de Convivência Cultural e do Teatro Municipal José de Castro Mendes, que explora através da autorização concedida pela Lei nº 6.763, de 13 de novembro de 1991.
+**Artigo 2º** - Fica a SETEC – SERVIÇOS TECNICOS GERAIS obrigada a repassar, mensalmente, ao Fundo de Assistência à Cultura, valor correspondente a 50% (cinqüenta por cento) do lucro líquido auferido pela exploração dos espaços próprios circundantes ou confrontantes do Centro de Convivência Cultural e do Teatro Municipal José de Castro Mendes, que explora através da autorização concedida pela Lei nº 6.763, de 13 de novembro de 1991.
 
-**Artigo 3º** ­ A regulamentação da presente lei deverá dispor sobre porcentagem a ser repassada em casa nova ocorrência.
+**Artigo 3º** - A regulamentação da presente lei deverá dispor sobre porcentagem a ser repassada em casa nova ocorrência.
 
-**Artigo 4º** ­ Esta lei entra em vigor na data de sua publicação, revogando­se as disposições em contrário.
+**Artigo 4º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Dezembro de 1.991.
 

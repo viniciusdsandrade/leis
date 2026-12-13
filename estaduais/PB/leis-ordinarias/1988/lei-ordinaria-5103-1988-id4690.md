@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - Fica o Poder Executiv o autoriza do a abrir Crédi to Especia l no valor de Cz$ 3.400.00 0.000,00 (três bilhões e quatroce ntos milhões de cruzado s), destinad o ao Aumento de Capital da Empresa Serviço Estadua l de Transpo rtes Urbanos S/A - SETUSA.
 
-Art. 2Q - Os recursos para abertura do Crédito de que tra- ta o artigo anterio r são os previsto s no art. 43, da Lei Federal 4.320/64 , combinad o com o art. 108, da Lei Estadua l no 3.654/71 .
+Art. 2Q - Os recursos para abertura do Crédito de que trata o artigo anterio r são os previsto s no art. 43, da Lei Federal 4.320/64 , combinad o com o art. 108, da Lei Estadua l no 3.654/71 .
 
 Art. 3Q - Esta Lei entra em vigor na data de sua publicaç ão.
 

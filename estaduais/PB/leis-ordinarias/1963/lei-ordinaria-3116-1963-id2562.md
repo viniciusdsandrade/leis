@@ -41,6 +41,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 400,00 De Cr$ 200.000,10 até .... 500.000,00 600,00 De Cr$ 500.000, 10 até
 
-De Cr$ 1.000. 000, 10 em diante 1.500,00 TABELA 'D" Por conhecimento de mercadoria importada por cabotagem: 1 % sôbre o valor comercial da mercadoria, não inferior a co - missão a Cr$ 700,00, nem superior a Cr$ 3.500,00. TABELA "El Por conhecimento de mercadoria importada por via férrea ou aérea: 1 % sóbre o valor comercial da mercadoria, não inferior a co- missão a Cr$ 250,00, nem superior a Cr$ 1.000,00.
+De Cr$ 1.000. 000, 10 em diante 1.500,00 TABELA 'D" Por conhecimento de mercadoria importada por cabotagem: 1 % sôbre o valor comercial da mercadoria, não inferior a co - missão a Cr$ 700,00, nem superior a Cr$ 3.500,00. TABELA "El Por conhecimento de mercadoria importada por via férrea ou aérea: 1 % sóbre o valor comercial da mercadoria, não inferior a comissão a Cr$ 250,00, nem superior a Cr$ 1.000,00.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembro de 1963; 75º da Proclamação da República.

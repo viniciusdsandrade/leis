@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO TOCANTINS,
 
 Faço saber que a Assembleia Legislativa do Estado do Tocantins decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Os condomínios residenciais e comerciais localizados no Estado do Tocantins, representados por seus síndicos ou administradores devidamente constituídos, ficam obrigados a comunicar às autoridades policiais a ocorrência ou indícios de casos de maus- tratos a animais em suas unidades condominiais ou nas áreas comuns.
+**Art. 1º** Os condomínios residenciais e comerciais localizados no Estado do Tocantins, representados por seus síndicos ou administradores devidamente constituídos, ficam obrigados a comunicar às autoridades policiais a ocorrência ou indícios de casos de maus-tratos a animais em suas unidades condominiais ou nas áreas comuns.
 
 **§1º** Quando a ocorrência estiver em andamento, a comunicação deve ser realizada de imediato aos órgãos de segurança pública por meio de ligação telefônica ou aplicativo móvel.
 

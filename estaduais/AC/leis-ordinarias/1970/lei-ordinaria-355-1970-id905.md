@@ -43,15 +43,15 @@ baixado_em: 2026-10-13
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.13 - Serviços de consultoria e assessoria adjudicados a terceiros............. 24.000,00
 
 Total da Consignação 3.1.3.0 ......................................................... 24.000,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Aluguel e arrendamento de imóveis................................................... 4.800,00
+3.1.4.1 - Aluguel e arrendamento de imóveis................................................... 4.800,00
 
 Total da consignação 3.1.4.0 ............................................................ 4.800,00
 
@@ -71,11 +71,11 @@ TOTAL GERAL ....................................................................
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função................................................................... 1.310,40
 
@@ -87,33 +87,33 @@ TOTAL GERAL ....................................................................
 
 Total da consignação 3.1.1.1............................................................... 8.385,40
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
-\- Artigos para dormitório....................................................................... 500,00
+3.1.2.1 - Artigos para dormitório....................................................................... 500,00
 
 3.1.2.3 - Artigos de expediente........................................................................ 1.500,00
 
-\- Combustíveis e lubrificantes................................................... 5.000,00
+3.1.2.9 - Combustíveis e lubrificantes................................................... 5.000,00
 
 3.1.2.13 - Gêneros alimentícios............................................................ 6.000,00
 
-\- Tecidos e acessórios............................................................. 500,00
+3.1.2.22 - Tecidos e acessórios............................................................. 500,00
 
-\- Peças e acessórios para viaturas de cargas e passageiros........ 3.000,00
+3.1.2.23 - Peças e acessórios para viaturas de cargas e passageiros........ 3.000,00
 
-\- Diversos............................................................................... 500,00
+3.1.2.26 - Diversos............................................................................... 500,00
 
 Total da consignação 3.1.2.0............................................... 17.000,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da Administração..... 12.000,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da Administração..... 12.000,00
 
-\- Acondicionamento de encomendas e cargas....................................... 500,00
+3.1.3.2 - Acondicionamento de encomendas e cargas....................................... 500,00
 
-\- Divulgação e publicação de atos e atividades governamentais.............12.000,00
+3.1.3.5 - Divulgação e publicação de atos e atividades governamentais.............12.000,00
 
-\- Alimentação e hospedagem........................... 5.000,00
+3.1.3.8 - Alimentação e hospedagem........................... 5.000,00
 
 3.1.3.14 - Serviços de Assistência Social...................... 2.000,00
 
@@ -121,29 +121,29 @@ Total da consignação 3.1.2.0............................................... 17
 
 Total da consignação 3.1.3.0..................... 32.000,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.3 - Locação de veículos..................................... 1.000,00
 
-\- Despesas miúdas de pronto pagamento........ 800,00
+3.1.4.4 - Despesas miúdas de pronto pagamento........ 800,00
 
-\- Serviços de caráter secreto e reservado........ 2.000,00
+3.1.4.5 - Serviços de caráter secreto e reservado........ 2.000,00
 
-\- Congressos, conferências, feiras, festivais, festejos populares e outros certames, recepções, homenagens, prêmios, condecorações e medalhas........................... ........ 5.000,00
+3.1.4.7 - Congressos, conferências, feiras, festivais, festejos populares e outros certames, recepções, homenagens, prêmios, condecorações e medalhas........................... ........ 5.000,00
 
-\- Diversos.................................................... 500,00
+3.1.4.14 - Diversos.................................................... 500,00
 
 Total da consignação 3.1.4.0...................... 9.300,00
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
 4.1.4.5 - Bandeiras, flâmulas, insígnas eoutros símbolos................ 1.000,00
 
-\- Biblioteca e discotecas .................................................. 500,00
+4.1.4.6 - Biblioteca e discotecas .................................................. 500,00
 
 4.1.4.9 - Máquinas para escritório................................................ 2.000,00
 
-\- Diversos...................................................................... 500,00
+4.1.4.21 - Diversos...................................................................... 500,00
 
 Total da consignação 4.1.4.0 ......................................... 4.000,00
 
@@ -153,19 +153,19 @@ TOTAL GERAL.............................................................. 70.685
 
 **2.4 - SECRETARIA DE ESTADO PARA ASSUNTOS DO GABINETE**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salários de contratados sob o regime de legislação trabalhista ......... 2.700,00
 
 Total da consignação 3.1.1.1................................................................ 2.700,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.17 - Material para uso em fotografias e radiografias.................................... 1.900,00
 
@@ -173,11 +173,11 @@ Total da consignação 3.1.1.1..................................................
 
 3.1.2.19 - Drogas de revelação de filmes............................................................ 700,00
 
-Papéis e acessórios para fotografias e radiografias................................ 1.500,00
+3.1.2.20- Papéis e acessórios para fotografias e radiografias................................ 1.500,00
 
 Total da consignação 3.1.2.0.............................................................. 4.900,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.4 - Assinatura de órgãos oficiais, periódicas e recortes................................ 1.000,00
 
@@ -189,11 +189,11 @@ Total Parcial ..................................................................
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salários de contratados sob o regime de legislação trabalhista ....... 57.114,51
 
@@ -201,13 +201,13 @@ Total da Consignação 3.1.1.1 .................................................
 
 **4 - DIVISÃO DO SERVIÇO INDUSTRIAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salários de contratados sob o regime de legislação trabalhista...... 21.472,00
 
@@ -215,13 +215,13 @@ Total da Consignação 3.1.1.1..................................................
 
 **5 - SERVIÇO DE TRANSPORTE FLUVIAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salários de contratados sob o regime de legislação trabalhista..... 27.240,00
 
@@ -230,5 +230,3 @@ Total da Consignação 3.1.1.1 .................................................
 TOTAL PARCIAL............................................................................ 105.826,51
 
 TOTAL GERAL............................................................................... 114.426,51
-
-SEITE \\\*Arabisch 5

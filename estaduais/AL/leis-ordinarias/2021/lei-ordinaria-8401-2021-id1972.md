@@ -121,7 +121,7 @@ V– outras receitas previstas em Lei.
 
 **§ 4º** Se a disponibilidade financeira do FUNOREG for insuficiente ao custeio dos atos gratuitos praticados no mês de referência, far-se-á o repasse proporcional à arrecadação
 
-efetivamente realizada, transportando-se o saldo residual credor para o mês seguinte, garantindo- se, em todo caso, a renda mínima aos Registradores.
+efetivamente realizada, transportando-se o saldo residual credor para o mês seguinte, garantindo-se, em todo caso, a renda mínima aos Registradores.
 
 **§ 5º** Sem prejuízo da fiscalização pelos órgãos competentes, o Conselho Diretor do FUNOREG poderá inspecionar, a qualquer tempo, os livros e arquivos das serventias extrajudiciais, a fim de averiguar a regularidade dos atos gratuitos praticados ou pendentes de registro ou averbações, conforme informações repassadas aos Fundo pelos Registradores.
 

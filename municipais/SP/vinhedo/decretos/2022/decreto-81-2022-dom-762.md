@@ -13,7 +13,7 @@ data_publicacao: "2022-03-02"
 fonte: "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/802"
 fonte_texto: "https://www.vinhedo.sp.gov.br/uploads/diario_202258251633be90c56c6ea72fa439c0ebf77abacf9b.pdf"
 sha256_fonte: "4a54736788b7e93009d6b01910168d5c33f24cae006f477c6011da6089f447c1"
-sha256_texto: "4ec982b5420e93ed53c7ed185d8ba2df1433461bdb7b9f1925ec2070bd05096c"
+sha256_texto: "44b8b04a42ed2eb0884b0029ec34d63dd65da5808998cc80b9bf94b6a31aa796"
 baixado_em: "2026-11-19"
 ---
 
@@ -37,7 +37,7 @@ D E C R E T A:
 
 **Art. 1º** Fica homologado o Processo Seletivo Simplificado de acordo com a classificação final, dos seguintes empregos:
 
- Especialista em Saúde – Nutricionista
+• Especialista em Saúde – Nutricionista
 
 **Art. 2º** Os candidatos classificados são considerados aprovados e estão habilitados para admissão dentro do prazo de 6 (seis) meses a contar da data de expedição deste Decreto, forma prevista no Edital.
 

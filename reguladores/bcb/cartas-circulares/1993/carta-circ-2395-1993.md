@@ -20,11 +20,11 @@ CARTA-CIRCULAR N. 002395
 
 Mercado de Cambio de Taxas Flutuantes - Atualizacao n. 30.
 
-Tendo em vista a inclusao do titulo 6 - Operacoes com Ouro no Regulamento do Mercado de Cambio de Taxas Flutuantes divulga- do pela Circular n. 2.350, de 04.08.93, levamos ao conhecimento dos interessados que estamos incluindo, no referido Regulamento, o Anexo n. 23, destinado a amparar a movimentacao fisica, do e para o exte- rior, do ouro - ativo financeiro ou instrumento cambial.
+Tendo em vista a inclusao do titulo 6 - Operacoes com Ouro no Regulamento do Mercado de Cambio de Taxas Flutuantes divulgado pela Circular n. 2.350, de 04.08.93, levamos ao conhecimento dos interessados que estamos incluindo, no referido Regulamento, o Anexo n. 23, destinado a amparar a movimentacao fisica, do e para o exterior, do ouro - ativo financeiro ou instrumento cambial.
 
 2. Encontra-se anexa a folha necessaria a atualizacao do Regulamento do Mercado de Cambio de Taxas Flutuantes (capitulo 2 da Consolidacao das Normas Cambiais).
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia (DF), 10 de agosto de 1993
 
@@ -42,35 +42,35 @@ Ao Setor de Controle Cambial do Banco Central do Brasil ...(PRACA)....
 
 D E C L A R A C A O
 
-Em decorrencia de operacao com ouro com a instituicao finan- ceira do exterior ...(nome, cidade e pais da instituicao)..., na for- ma do titulo 6 do Regulamento do Mercado de Cambio de Taxas Flutuan- tes (capitulo 2 da Consolidacao das Normas Cambiais), declaramos que estamos promovendo a seguinte movimentacao fisica de ouro - ativo fi- nanceiro ou instrumento cambial:
+Em decorrencia de operacao com ouro com a instituicao financeira do exterior ...(nome, cidade e pais da instituicao)..., na forma do titulo 6 do Regulamento do Mercado de Cambio de Taxas Flutuantes (capitulo 2 da Consolidacao das Normas Cambiais), declaramos que estamos promovendo a seguinte movimentacao fisica de ouro - ativo financeiro ou instrumento cambial:
 
 (PREENCHER ADEQUADAMENTE, DE ACORDO COM A OPERACAO EFETUADA)
 
-a) arbitragem de ouro contra moeda estrangeira ou venda de ouro con- tra moeda nacional:
+a) arbitragem de ouro contra moeda estrangeira ou venda de ouro contra moeda nacional:
 
-SAIDA DO PAIS: 998-OURO-AUS (indicar a quantidade em gramas, sub- dividida em centigramas); Instituicao financeira do exterior destinataria do ouro (nome, ci- dade e pais).
+SAIDA DO PAIS: 998-OURO-AUS (indicar a quantidade em gramas, subdividida em centigramas); Instituicao financeira do exterior destinataria do ouro (nome, cidade e pais).
 
 Documentos anexos (somente para o Setor de Controle Cambial. Nao acompanham a segunda via desta Declaracao):
 
-- impressao das telas de registro, no SISBACEN, da operacao de venda de ouro e, se operacao de arbitragem, da operacao de com- pra da moeda estrangeira;
+- impressao das telas de registro, no SISBACEN, da operacao de venda de ouro e, se operacao de arbitragem, da operacao de compra da moeda estrangeira;
 
 - impressao da tela do SISBACEN relativa ao registro, pela insti- tuicao, da conformidade de sua posicao de cambio, no sistema, com os saldos contabeis;
 
 - declaracao do responsavel pelo setor de contabilidade da insti- tuicao, contra-assinada por um dos diretores, atestando que o saldo da conta "1.1.4.10.00-5 APLICACOES TEMPORARIAS EM OURO" comporta o valor correspondente a quantidade declarada para sai- da do Pais;
 
-- documento emitido pela instituicao financeira do exterior con- firmando a operacao.
+- documento emitido pela instituicao financeira do exterior confirmando a operacao.
 
-b) arbitragem de moeda estrangeira contra ouro ou compra de ouro con- tra moeda nacional:
+b) arbitragem de moeda estrangeira contra ouro ou compra de ouro contra moeda nacional:
 
 ENTRADA NO PAIS: 998-OURO-AUS (indicar a quantidade em gramas, subdividida em centigramas); Instituicao financeira do exterior remetente do ouro (nome, cidade e pais).
 
 Documentos anexos (somente para o Setor de Controle Cambial. Nao acompanham a segunda via desta Declaracao):
 
-- impressao das telas de registro, no SISBACEN, da operacao de compra de ouro e, se operacao de arbitragem, da operacao de ven- da da moeda estrangeira;
+- impressao das telas de registro, no SISBACEN, da operacao de compra de ouro e, se operacao de arbitragem, da operacao de venda da moeda estrangeira;
 
 - impressao da tela do SISBACEN relativa ao registro, pela insti- tuicao, da conformidade de sua posicao de cambio, no sistema, com os saldos contabeis;
 
-- documento emitido pela instituicao financeira do exterior con- firmando a operacao.
+- documento emitido pela instituicao financeira do exterior confirmando a operacao.
 
 DECLARACAO ADICIONAL A SER FIRMADA PELA INSTITUICAO, EM QUALQUER HIPOTESE
 
@@ -80,7 +80,7 @@ Declaramos, ainda, que o processo de saida (entrada) do ouro do (no) territorio 
 
 MANIFESTACAO DO SETOR DE CONTROLE CAMBIAL DO BANCO CENTRAL
 
-Para os fins desta Declaracao e a vista dos documentos apresen- tados, manifestamos conformidade a movimentacao fisica pretendida e confirmamos que a primeira via deste documento e respectivos anexos encontram-se em poder deste Setor de Controle Cambial.
+Para os fins desta Declaracao e a vista dos documentos apresentados, manifestamos conformidade a movimentacao fisica pretendida e confirmamos que a primeira via deste documento e respectivos anexos encontram-se em poder deste Setor de Controle Cambial.
 
 (carimbo e assinaturas de funcionarios comissionados)
 

@@ -21,7 +21,7 @@ LEI N.° 2.989 Abril , de 4 de de 1963 Autoriza a aber tura de crédito especial
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédi- to especial de Cr$ 50.000,00 (cinquenta mil cruzeiros), para pagamento, n o corrente ano, dos vencimentos dos carcereiros das cadeias públicas do interior do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de Cr$ 50.000,00 (cinquenta mil cruzeiros), para pagamento, n o corrente ano, dos vencimentos dos carcereiros das cadeias públicas do interior do Estado.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de Abril de 1963; 759 da Proclamação da República.
 

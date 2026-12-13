@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2406"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2296/text"
 sha256_fonte: "39491577b034ca93754e7347b6e9078b43b37aada8f0b6a5010913ab269f93d4"
-sha256_texto: "4123cf2cd59692ad26ed06127afc2e1c0568eafbb760185b8cd4994efe1585c1"
+sha256_texto: "29c42c3a080337527d85f86209ff52675eb277b54db9b12397f78b184c791b9e"
 capturado_em_fonte: "2026-10-27T21:07:26.749483-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -89,7 +89,7 @@ Coordenação Geral Pedagógica: coordenação e supervisão didático-pedagógi
 
 II –
 
-Coordenação Geral de Pós-Graduação: elaboração e acompanhamento de projetos pedagógicos e regimentos de cursos de pós-graduação; desenvolvimento de atividades junto aos cursos de pós- graduação; fiscalização e acompanhamento das atividades de pesquisa e extensão.
+Coordenação Geral de Pós-Graduação: elaboração e acompanhamento de projetos pedagógicos e regimentos de cursos de pós-graduação; desenvolvimento de atividades junto aos cursos de pós-graduação; fiscalização e acompanhamento das atividades de pesquisa e extensão.
 
 
 III –

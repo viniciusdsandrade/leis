@@ -25,9 +25,9 @@ EMENDA CONSTITUCIONAL N° 15
 
 Acrescenta parágrafo ao art. 187, da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLA TIV A DO ESTADO DE RONDÔNIA, nos termos do § 30 do art. 38, da Constituição Esta- dual , promulga a seguinte Emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLA TIV A DO ESTADO DE RONDÔNIA, nos termos do § 30 do art. 38, da Constituição Estadual , promulga a seguinte Emenda ao texto constitucional:
 
-Art.l° - O Parágrafo único do art. 187 passa a ser § 10, acrescen- tado-se o § 2°, com a seguinte redação:
+Art.l° - O Parágrafo único do art. 187 passa a ser § 10, acrescentado-se o § 2°, com a seguinte redação:
 
 "Art. 187 - .
 

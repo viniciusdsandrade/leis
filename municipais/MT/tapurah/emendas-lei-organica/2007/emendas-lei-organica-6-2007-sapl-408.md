@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tapurah.mt.leg.br/norma/408"
 fonte_texto: "https://sapl.tapurah.mt.leg.br/media/sapl/public/normajuridica/2007/408/emenda_lei_organica_municipal_06.pdf"
 sha256_fonte: "833ad694a6a22e5e983dbdbfd39dee5a153768fb82484a5b9e90e8f7eeb04e52"
-sha256_texto: "1ac31085d4b520d7f898f847428897a1f7de24238d5a63342477880e83fc6530"
+sha256_texto: "4fe82fed0ce964d656b6802a708030ef5c21fe3c509331ceb378a2a4322c2605"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,7 +21,7 @@ CÂMARA MUNICIPAL DE TAPURAH ESTADO DE MATO GROSSO Avenida Paraná, 1.725 – CE
 
 EMENDA A LEI ORGÂNICA N.º006 DATA: 18 DE SETEMBRO DE 2.007 SÚMULA: MODIFICA O ARTIGO 13º DA LEI ORGANICA MUNICIPAL
 
-O Senhor Alcione Jose Biasi, Presidente da Câmara Muni- cipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de conformidade com a Lei, faz saber que a Câmara aprovou e ele promulga a seguinte Emenda a Lei Orgânica:
+O Senhor Alcione Jose Biasi, Presidente da Câmara Municipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de conformidade com a Lei, faz saber que a Câmara aprovou e ele promulga a seguinte Emenda a Lei Orgânica:
 
 **Art. 1º** O Artigo 13 da Lei Orgânica passa a ter a seguinte redação:
 

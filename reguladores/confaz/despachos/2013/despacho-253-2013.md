@@ -94,7 +94,7 @@ CONVÊNIO ICMS 178/13 - Altera o Convênio ICMS 110/07, que dispõe sobre o regi
 
 CONVÊNIO ICMS 179/13 - Altera o Convênio ICMS 74/94, que dispõe sobre regime de substituição tributária nas operações com tintas, vernizes e outras mercadorias da indústria química.
 
-CONVÊNIO ICMS 180/13 - Altera o Convênio ICMS 85/93, que dispõe sobre substituição tributá­ria nas operações com pneumáticos, câmaras de ar e protetores.
+CONVÊNIO ICMS 180/13 - Altera o Convênio ICMS 85/93, que dispõe sobre substituição tributária nas operações com pneumáticos, câmaras de ar e protetores.
 
 CONVÊNIO ICMS 181/13 - Altera o Convênio ICMS 24/11, que dispõe sobre a concessão de regime especial, na área do ICMS, nas operações e prestações que envolvam revistas e periódicos e dá outras providências.
 

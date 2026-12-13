@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7864"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7864/7864_texto_integral.pdf"
 sha256_fonte: "1186e7b452ce5c27af856d660d107d771cfe5002bb0e2d26c5e95389d191db0e"
-sha256_texto: "7d229cd2281607a669d9383851d9cd1bf307e4eda5c21d325c37491b9ff5c0d9"
+sha256_texto: "e24534418fc9e4653abd589a7be6b673881592c6b5b4060b6f6800d9c71efd7d"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,15 +25,15 @@ CRIA O MUSEU DE ESPORTES NO MUNICÍPIO DE ESPORTES NO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica criado o “Museu Municipal dos Esportes no Município de Campinas”.
+**Artigo 1º** - Fica criado o “Museu Municipal dos Esportes no Município de Campinas”.
 
-**Artigo 2º** ­ O Museu Municipal dos Esportes, ficará subordinado à secretaria Municipal de Cultura, Esportes e Turismo, e terá a direção do Departamento Municipal de Esportes.
+**Artigo 2º** - O Museu Municipal dos Esportes, ficará subordinado à secretaria Municipal de Cultura, Esportes e Turismo, e terá a direção do Departamento Municipal de Esportes.
 
-**Artigo 3º** ­ A presente lei será regulamentada por Decreto, 60 (sessenta ) dias após a sua publicação.
+**Artigo 3º** - A presente lei será regulamentada por Decreto, 60 (sessenta ) dias após a sua publicação.
 
-**Artigo 4º** ­ As despesas para execução da presente lei, será consignada, no orçamento vigente, suplementada se necessário.
+**Artigo 4º** - As despesas para execução da presente lei, será consignada, no orçamento vigente, suplementada se necessário.
 
-**Artigo 5º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 27 de dezembro de 1993
 

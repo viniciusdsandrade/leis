@@ -1213,7 +1213,7 @@ AllplexTM STI Essential Assay
 
 8009 - IVD - Alteração de registro - Implementação imediata - Apresentação comercial de produtos ou partes e acessórios de instrumentos / 4981879221
 
-Anyplex II HPV HR Detection
+Anyplex™ II HPV HR Detection
 
 25351.580413/2018-43 / 80102512181
 

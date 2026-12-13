@@ -45,7 +45,7 @@ III - convênio: instrumento que disciplina a transferência de recursos finance
 
 IV - gestor da parceria: agente público responsável pela gestão de parceria celebrada por meio de termo de colaboração ou termo de fomento, nomeado pela Secretaria Nacional responsável pelo respectivo instrumento, e designado por ato publicado em meio oficial de comunicação, com poderes de controle e fiscalização;
 
-V - guia para acompanhamento e monitoramento de transferências voluntárias: documento que estabelece definições, ﬂuxos e procedimentos de acompanhamento e monitoramento da execução física e financeira dos instrumentos celebrados no âmbito do Ministério da Mulher, da Família e dos Direitos Humanos;
+V - guia para acompanhamento e monitoramento de transferências voluntárias: documento que estabelece definições, fluxos e procedimentos de acompanhamento e monitoramento da execução física e financeira dos instrumentos celebrados no âmbito do Ministério da Mulher, da Família e dos Direitos Humanos;
 
 VI - monitoramento: ação sistêmica de verificação e controle do andamento da execução do objeto dos instrumentos firmados, compreendendo suas metas e etapas, que envolve um conjunto de atividades de acompanhamento, vistoria e controle visando a boa e regular execução do objeto, a correção de eventuais fragilidades ou impropriedades identificadas, o atingimento dos objetivos definidos no plano de trabalho e a avaliação dos resultados alcançados;
 
@@ -85,7 +85,7 @@ IX - Secretaria Nacional de Promoção e Defesa dos Direitos da Pessoa Idosa.
 
 #### CAPÍTULO II — DO ACOMPANHAMENTO E MONITORAMENTO DE CONVÊNIOS
 
-**Art. 5º** O acompanhamento e monitoramento de convênios será realizado pela Coordenação-Geral de Contabilidade e Transferências, por intermédio da Coordenação de Monitoramento, observados os dispositivos legais e normativos vigentes, o Regimento Interno do Ministério da Mulher, da Família e dos Direitos Humanos, bem como as definições, os ﬂuxos e procedimentos relacionados no Guia para acompanhamento e monitoramento de transferências voluntárias.
+**Art. 5º** O acompanhamento e monitoramento de convênios será realizado pela Coordenação-Geral de Contabilidade e Transferências, por intermédio da Coordenação de Monitoramento, observados os dispositivos legais e normativos vigentes, o Regimento Interno do Ministério da Mulher, da Família e dos Direitos Humanos, bem como as definições, os fluxos e procedimentos relacionados no Guia para acompanhamento e monitoramento de transferências voluntárias.
 
 **Art. 6º** Compete à Coordenação-Geral de Contabilidade e Transferências, por meio da Coordenação de Monitoramento:
 
@@ -193,7 +193,7 @@ V - avaliar e homologar os relatórios técnicos de monitoramento e avaliação.
 
 **§ 2º** A Comissão poderá solicitar à Coordenação-Geral de Contabilidade e Transferências informações relativas às atividades de auxílio no monitoramento das parcerias, quando for necessário.
 
-**Art. 15.** A Coordenação de Monitoramento, da Coordenação-Geral de Contabilidade e Transferências, auxiliará o gestor da parceria, por intermédio do acompanhamento dos registros de execução na plataforma Transferegov.br e da produção de relatórios de monitoramento, observados os dispositivos legais e normativos vigentes, o Regimento Interno do Ministério da Mulher, da Família e dos Direitos Humanos, bem como as definições, os ﬂuxos e procedimentos relacionados no Guia para acompanhamento e monitoramento de transferências voluntárias.
+**Art. 15.** A Coordenação de Monitoramento, da Coordenação-Geral de Contabilidade e Transferências, auxiliará o gestor da parceria, por intermédio do acompanhamento dos registros de execução na plataforma Transferegov.br e da produção de relatórios de monitoramento, observados os dispositivos legais e normativos vigentes, o Regimento Interno do Ministério da Mulher, da Família e dos Direitos Humanos, bem como as definições, os fluxos e procedimentos relacionados no Guia para acompanhamento e monitoramento de transferências voluntárias.
 
 **§ 1º** Para efeitos desta Portaria, compete à Coordenação de Monitoramento:
 

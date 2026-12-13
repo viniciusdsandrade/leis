@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA LEON
 fonte: "https://sapl.campinas.sp.leg.br/norma/36963"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36963/36963_texto_integral.pdf"
 sha256_fonte: "1461be8ac125ffbac72f0fa44a1794e67b6a5149ac27388e25864f962eb8a9c7"
-sha256_texto: "9b1005220da53ea96461e55aca0173bef70b0fa8e621dbad06f99cc1d95d6a80"
+sha256_texto: "ffa3760b9847cdaf829c9dcdae7c9cd52bcda62892940c8f004f74074f1e7d4e"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.473 DE 31 DE OUTUBRO DE 2012 DISPÕE SOBRE A INCLUSÃO DO KIT ALIMENT
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituída no Município de Campinas a inclusão do Kit Alimentação Escolar aos ﬁnais de semana, para os alunos devidamente matriculados na rede municipal de ensino.
+**Art. 1º** Fica instituída no Município de Campinas a inclusão do Kit Alimentação Escolar aos finais de semana, para os alunos devidamente matriculados na rede municipal de ensino.
 
 **Parágrafo único** Para efeito do disposto no caput deste artigo, entende-se por alunos devidamente matriculados na rede municipal de ensino, aqueles que obtiverem 100% (cem por cento) de frequência nas aulas da grade curricular, e ou aqueles que justificarem suas faltas junto a Diretoria da Escola.
 
@@ -37,7 +37,7 @@ Art 3º Os cardápios para o Kit Alimentação deverão atender as necessidades 
 
 **Art. 5º** A administração pública poderá ainda estabelecer convênio com entidades e pessoas de direito público e privado, nos termos da regulamentação da presente Lei.
 
-**Art. 6º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias especíﬁ cas para merenda escolar, suplementadas, se necessário.
+**Art. 6º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias específicas para merenda escolar, suplementadas, se necessário.
 
 **Art. 7º** A presente Lei será oportunamente regulamentada pelo Poder Executivo.
 

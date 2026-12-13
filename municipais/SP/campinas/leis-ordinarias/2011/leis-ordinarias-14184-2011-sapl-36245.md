@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/36245"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36245/36245_texto_integral.pdf"
 sha256_fonte: "3f4f327ef83bb57bc820fc4d9e7e35483d695cb0d0c9a251ba771619d1611f56"
-sha256_texto: "08790e9f2b8c39e9168cf629f8a7e9b7ad216f2e0f621cf84e856d34aa17927a"
+sha256_texto: "ee0b2dfbf9df7b5a3c71cc632c409388856822dd123eee2994eab986c4f12af5"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Denomina a primeira semana de julho - "Semana Municipal o Centro é Campinas de todos nós".
 
-**Art. 2º** - A "Semana Municipal o Centro é Campinas de todos Nós" integrará o calendário oﬁcial do Município de Campinas e tem por objetivo revitalizar o centro da cidade de Campinas.
+**Art. 2º** - A "Semana Municipal o Centro é Campinas de todos Nós" integrará o calendário oficial do Município de Campinas e tem por objetivo revitalizar o centro da cidade de Campinas.
 
 **Art. 3º** – VETADO
 

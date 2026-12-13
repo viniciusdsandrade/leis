@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/5704"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/5704/5704_texto_integral.pdf"
 sha256_fonte: "ce97e30e96a1ec1649969792a2366da100412831ee9e1684f90de2f56549ccef"
-sha256_texto: "878df3645415e3a11fad16818ead2a2331c6aae2a28928c283e1d45b005019d1"
+sha256_texto: "d94f7d6a1a52e245cc1e616d0596d288b2a093fc252202c1651264ae8f58410a"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.040 DE 17 DE AGOSTO DE 2004 DENOMINA RUA HERBERT VICTOR LEVY UMA VIA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Herbert Victor Levy, a Rua 13 do Arruamento e Loteamento Jd. Aires da Costa, com início na Rua Celeste e término na divisa do loteamento.
+**Art. 1º** - Fica denominada Rua Herbert Victor Levy, a Rua 13 do Arruamento e Loteamento Jd. Aires da Costa, com início na Rua Celeste e término na divisa do loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 17 de agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 10686/02 Autoria: Vereadores Romeu Santini e Sebastião dos Santos
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 17 de agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 10686/02 Autoria: Vereadores Romeu Santini e Sebastião dos Santos

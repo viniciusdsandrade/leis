@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7234"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7234/7234_texto_integral.pdf"
 sha256_fonte: "53f02ae04b458a919bfb14db32708d2cad486050e9c6f7f738f02b9cf8ae9c40"
-sha256_texto: "f19e776382e95a897a93c8fcdee0845a403bf4718bd848b31f9f5120dd85ab3d"
+sha256_texto: "6aa0b19e148cb54f97168917ee15995fb438c7b95d788b3aa49d7a10089736b2"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.123 DE 25 DE OUTUBRO DE 2004 DENOMINA RUA JOSÉ LEITE MOURA UMA VIA 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua José Leite Moura, a Rua 15 do arruamento e loteamento Nova Bandeirante Residencial, com início na Rua 01 e término na Rua 04.
+**Art. 1º** - Fica denominada Rua José Leite Moura, a Rua 15 do arruamento e loteamento Nova Bandeirante Residencial, com início na Rua 01 e término na Rua 04.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 25 de Outubro de 2004. IZALENE TIENE
 

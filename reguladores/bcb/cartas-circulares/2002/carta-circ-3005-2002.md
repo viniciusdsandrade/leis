@@ -36,7 +36,7 @@ V - a liquidação dos contratos de câmbio deve ser comandada pelos respectivos
 
 VI - a operação registrada pelo banco comprador da moeda estrangeira e não confirmada pelo banco vendedor da moeda estrangeira no prazo indicado no inciso III é bloqueada pelo sistema, ficando a reativação do registro na dependência de novo comando do banco comprador da moeda estrangeira;
 
-VII - as instruções relativas à entrega da moeda estrangei- ra são registradas em tela específica da transação PCAM385, devendo, para esse efeito, ser cadastrados até 9 (nove) banqueiros, por moeda, os quais receberão numeração sequencial de 1 a 9, sendo o acesso a essa informação restrito ao banco cadastrante.
+VII - as instruções relativas à entrega da moeda estrangeira são registradas em tela específica da transação PCAM385, devendo, para esse efeito, ser cadastrados até 9 (nove) banqueiros, por moeda, os quais receberão numeração sequencial de 1 a 9, sendo o acesso a essa informação restrito ao banco cadastrante.
 
 3. No caso de operação de câmbio realizada por intermédio de câmara ou prestador de serviços de compensação e de liquidação:
 

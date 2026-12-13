@@ -22,9 +22,9 @@ Correlações: · Altera a Resolução no 257/99 (acrescenta um inciso no art. 6
 
 Altera o artigo 6o da Resolução CONAMA no 257/99.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições e competências que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, e pelo Decreto no 99.274, de 6 de junho de 1990, e conforme o disposto em seu Regimento In- terno, e; Considerando a necessidade de tornar explícita no Art. 6o da Resolução CONAMA nº 257, de 30 de junho de 1999, a consideração do limite estabelecido no art. 5o, inciso IV, da referida Resolução, para as pilhas miniatura e botão, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições e competências que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, e pelo Decreto no 99.274, de 6 de junho de 1990, e conforme o disposto em seu Regimento Interno, e; Considerando a necessidade de tornar explícita no Art. 6o da Resolução CONAMA nº 257, de 30 de junho de 1999, a consideração do limite estabelecido no art. 5o, inciso IV, da referida Resolução, para as pilhas miniatura e botão, resolve:
 
-**Art.1o** Incluir no art. 6o da Resolução CONAMA nº 257, de 30 de junho de 1999, o inciso IV, com a seguinte redação: “IV – com até 25 mg de mercúrio por elemento, quando forem do tipo pilhas minia- tura e botão.”
+**Art.1o** Incluir no art. 6o da Resolução CONAMA nº 257, de 30 de junho de 1999, o inciso IV, com a seguinte redação: “IV – com até 25 mg de mercúrio por elemento, quando forem do tipo pilhas miniatura e botão.”
 
 **Art. 2o** Esta Resolução entra em vigor na data de sua publicação.
 

@@ -21,7 +21,7 @@ LEI N.° 3.929 , de 08 de de 19 77 novembro Autoriza ao Poder Executi vo a doar 
 
 O GOVERNADOR DO ESTADO DA PARAIBAi Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a doar a Fundação Assistencial e Hospitalar "Sancho Leite", com sede na cida de de Teixeira, duas glebas de terra denominadas "Umbuzeiro de Bai- xo" e "Sítio Tendó", ambas pertencentes ao patrimônio do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar a Fundação Assistencial e Hospitalar "Sancho Leite", com sede na cida de de Teixeira, duas glebas de terra denominadas "Umbuzeiro de Baixo" e "Sítio Tendó", ambas pertencentes ao patrimônio do Estado.
 
 Parágrafo Único - Os terrenos de que trata o caput deste artigo destinam-se à construção de uma Unidade Hospitalar, re vertendo ao patrimônio do Estado se no prazo de quatro anos não for cumprida a finalidade da doação.
 

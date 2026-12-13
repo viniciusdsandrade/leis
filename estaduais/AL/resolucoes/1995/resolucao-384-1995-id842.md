@@ -23,19 +23,19 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o P Legislativo decreta e p
 
 **Art. 1º** - Os artigos 9, 10, 16, 21, 22, 24, 25, passam a vigorar com a seguinte redação:
 
-**Art. 9º** - A Mesa Diretora, que é o órgão de direção dos trabalhos da Assembléia Legislativa, compõe-se do Presidente, 1º, 22, 32 Vice-Presidentes, 1º, 2º, 32, 42 Secretários e 12 e 22 su- plentes, competindo-lhe pela maioria absoluta de seus membros ex pedir ato administrativo que objetive, nomear, designar, promo- ver, exonerar, conceder qualquer tipo de vantagens financeiras ou gratificações a servidor do Poder Legislativo.
+**Art. 9º** - A Mesa Diretora, que é o órgão de direção dos trabalhos da Assembléia Legislativa, compõe-se do Presidente, 1º, 22, 32 Vice-Presidentes, 1º, 2º, 32, 42 Secretários e 12 e 22 suplentes, competindo-lhe pela maioria absoluta de seus membros ex pedir ato administrativo que objetive, nomear, designar, promover, exonerar, conceder qualquer tipo de vantagens financeiras ou gratificações a servidor do Poder Legislativo.
 
-**§ 1º** - Os Membros da Mesa Diretora serão substituídos, na forma estabelecida neste Regimento, em suas faltas e impedimen- tos .
+**§ 1º** - Os Membros da Mesa Diretora serão substituídos, na forma estabelecida neste Regimento, em suas faltas e impedimentos .
 
-**§ 2º** - O Presidente convidará qualquer Deputado para fa- zer as vezes de Secretário, na falta eventual dos substitutos.
+**§ 2º** - O Presidente convidará qualquer Deputado para fazer as vezes de Secretário, na falta eventual dos substitutos.
 
-**§ 3º** - Os atos praticados em desobediência ao que estabe lece o "caput" do artigo, serão nulos de pleno direito implican- do em crime de responsabilidade para os funcionários responsa- veis pelos serviços e beneficiados.
+**§ 3º** - Os atos praticados em desobediência ao que estabe lece o "caput" do artigo, serão nulos de pleno direito implicando em crime de responsabilidade para os funcionários responsaveis pelos serviços e beneficiados.
 
 **Art. 10** - O mandato dos Membros da Mesa Diretora será de dois anos, vedada a reeleição para o mesmo cargo.
 
 **Art. 16** - .. § lº - A Mesa Diretora, fará publicar ao final de cada sessão legislativa as alterações por admissão, exoneração, demissão ou aposentadoria porventura ocorridos no período.
 
-**§ 2º** - É nulo de pleno direito qualquer ato admi- nistrativo, autorização ou ordem de pagamento praticado indivi- dualmente por qualquer Membro da Mesa Diretora.
+**§ 2º** - É nulo de pleno direito qualquer ato administrativo, autorização ou ordem de pagamento praticado individualmente por qualquer Membro da Mesa Diretora.
 
 **Art. 21** - - A substituição do Presidente em suas fun PARÁGRAFO UNICO ções representativas e administrativas carece de transmissão sole ne do cargo, salvo quando ocorrer morte, doença ou renúncia.
 
@@ -57,9 +57,9 @@ I - Do 3º Secretário a - administrar os bens móveis da Assembléia Legis lati
 
 c - administrar o uso de combustíveis usados pelo Poder Legislativo. d - substituir sucessivamente os anteriores em suas faltas e impedimentos.
 
-II - Do 4º Secretário: a - administrar e organizar os serviços licitató- rios da Assembléia Legislativa. b - receber da Mesa Diretora as propostas para abrir licitações para aquisição de bens.
+II - Do 4º Secretário: a - administrar e organizar os serviços licitatórios da Assembléia Legislativa. b - receber da Mesa Diretora as propostas para abrir licitações para aquisição de bens.
 
-c - promover os meios para que a Assembléia Legis- lativa tenha atualizado o cadastro de fornecedores, atendendo que determina a legislação específica. ¿ - fazer publicar no final de cada exercício o re latório das atividades da Secretaria, relacionando os bens adquiri dos pelo Poder Legislativo, destacando o respectivo fornecedor. e - substituir, sucessivamente, os anteriores em
+c - promover os meios para que a Assembléia Legislativa tenha atualizado o cadastro de fornecedores, atendendo que determina a legislação específica. ¿ - fazer publicar no final de cada exercício o re latório das atividades da Secretaria, relacionando os bens adquiri dos pelo Poder Legislativo, destacando o respectivo fornecedor. e - substituir, sucessivamente, os anteriores em
 
 suas faltas e impedimentos.
 

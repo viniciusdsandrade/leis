@@ -1,0 +1,60 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "7165",
+  "data": "1996-08-27",
+  "data_publicacao": "1996-08-28",
+  "titulo": "Lei nº 7.165, de 27 de agosto de 1996",
+  "slug": "leis-ordinarias-7165-1996",
+  "arquivo_sil": "1 - Lei7165-atual e Anexo III.doc",
+  "ementa_sil": "Institui o Plano Diretor do Município de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7165/1996",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766f673d31017014da425b014f",
+  "sil_id_doc_da_norma": "2c907f766f673d31017014da425b014f",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1996/leis-ordinarias-7165-1996.md",
+  "sha256": "279263501d66fa9faa356309bf2409ca5f64766e5724a02477ec216b839d1129",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-7165-1996.doc",
+  "sha256_fonte": "8341c84bd14473ef4114ae1cf75c9cde0ccfdccb1b083d92c93843f830383378",
+  "sha256_corpo": "612a33829bd43e7ee4690fa2c64678dc196f487ebd482238c1079a7bca398c41",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T16:29:24.141763",
+  "anexos": [
+    {
+      "nome": "2 - Lei7165 - Anexos I e II - Mapas do Sistema Viário e Projetos Viários Prioritários - atual.pdf",
+      "sil_id_doc_da_norma": "2c907f7664c73e4c0164f5eef39e0089",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7664c73e4c0164f5eef39e0089",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/2-lei7165-anexos-i-e-ii-mapas-do-sistema-viario-e-projetos-viarios-prioritarios-atual.pdf",
+      "sha256_fonte": "c31f70622cc0f776171a8f29ebab085e3146009b26f077555b29a9aea840644f",
+      "bytes": 3874816
+    },
+    {
+      "nome": "3 - Lei7165 - Anexo IV - Áreas de Operações Urbanas Consorciadas.pdf",
+      "sil_id_doc_da_norma": "2c907f7664c73e4c0164f5eed7430087",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7664c73e4c0164f5eed7430087",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/3-lei7165-anexo-iv-areas-de-operacoes-urbanas-consorciadas.pdf",
+      "sha256_fonte": "c0d66c220b67d68fe968eff4b7fe3d26c767643fbd9c579e31400f6e1155c20d",
+      "bytes": 3790848
+    },
+    {
+      "nome": "4 - Lei7165 - Anexo IV-A - Operação Urbana Consorciada Vetor Norte.pdf",
+      "sil_id_doc_da_norma": "2c907f7664c73e4c0164f5eebe920085",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7664c73e4c0164f5eebe920085",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/4-lei7165-anexo-iv-a-operacao-urbana-consorciada-vetor-norte.pdf",
+      "sha256_fonte": "25f450797b4ecb946650059406c1026aa630cffbc9fe985e156c57806bf25657",
+      "bytes": 1388544
+    },
+    {
+      "nome": "5 - Lei7165 Anexo V - Coeficientes de Aproveitamento-atual.doc",
+      "sil_id_doc_da_norma": "2c907f766f673d31017014ddea2e015d",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766f673d31017014ddea2e015d",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/5-lei7165-anexo-v-coeficientes-de-aproveitamento-atual.doc",
+      "sha256_fonte": "cb3bba8feb31ff9547ee4cdc729af3f9b5c0e2c5185b50e571519c03b14de322",
+      "bytes": 38912
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

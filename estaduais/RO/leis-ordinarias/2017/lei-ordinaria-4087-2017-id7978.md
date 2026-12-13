@@ -267,7 +267,7 @@ I - entende-se por despesa genérica aquela em que a execução orçamentária s
 
 Il - não se considera como genérica as despesas de administração e planejamento, desde que previamente classificadas por meio de aplicação das normas de contabilidade pública. CLAUSULA 36 O prazo de vigência do contrato de rateio não será superior ao de vigência das dotações que o suportam, com exceção dos contratos que tenham por objeto exclusivamente projetos constantes em programas e ações contemplados em plano plurianual ou a gestão associada de serviços públicos custeados por tarifas ou outros preços públicos. CAPITULO III CONTRATO DE PROGRAMA CLÁUSULA 37 Deverão ser constituídas e reguladas por contrato de programa, como condição de sua validade, as obrigações contraidas entre Entes da Federação, inclusive por meio de entidades de sua administração 8 Man indireta, ou com o Consórcio.
 
-**§ 1º** Para que o Consórcio figure como contratante do contrato de pro- grama é necessário que sejam observadas as finalidades para as quais o Consórcio foi criado, sem prejuízo da fixação de outras condições por estatuto.
+**§ 1º** Para que o Consórcio figure como contratante do contrato de programa é necessário que sejam observadas as finalidades para as quais o Consórcio foi criado, sem prejuízo da fixação de outras condições por estatuto.
 
 **§ 2°** O contrato de programa será automaticamente extinto no caso de o contratado não mais integrar a administração indireta do ente da federação que autorizou a gestão associada de serviços públicos por meio de Consórcio.
 
@@ -283,7 +283,7 @@ II - o modo, forma e condições de prestação dos serviços; indicadores, fór
 
 Ill - os critérios, qualidade dos serviços; 8 um
 
-IV - o atendimento à legislação de regulação dos serviços objeto da ges- tão associada, especialmente no que se refere à fixação, revisão e reajuste das tarifas ou de outros preços públicos e, se necessário, as normas complementares a essa regulação;
+IV - o atendimento à legislação de regulação dos serviços objeto da gestão associada, especialmente no que se refere à fixação, revisão e reajuste das tarifas ou de outros preços públicos e, se necessário, as normas complementares a essa regulação;
 
 V - procedimentos que garantam transparência da gestão econômica e financeira de cada serviço em relação a cada um de seus titulares, especialmente de apuração de quanto foi arrecadado e investido nos territórios de cada um deles, em relação a cada serviço sob regime de gestão associada de serviço público;
 
@@ -319,7 +319,7 @@ III - o momento de transferência dos serviços e os deveres relativos à sua co
 
 IV - a indicação de quem arcará com o ônus e os passivos do pessoal transferido;
 
-V - a identificação dos bens que terão apenas a sua gestão e administra- ção transferidas e o preço dos que sejam efetivamente alienados ao prestador dos serviços ou ao consórcio público;
+V - a identificação dos bens que terão apenas a sua gestão e administração transferidas e o preço dos que sejam efetivamente alienados ao prestador dos serviços ou ao consórcio público;
 
 VI - o procedimento para o levantamento, cadastro e avaliação dos bens reversíveis que vierem a ser amortizados mediante receitas de tarifas ou outras emergentes da prestação dos serviços.
 
@@ -333,27 +333,27 @@ CAPÍTULO IV GESTÃO ASSOCIADA CLAUSULA 41 Os entes associados, ao ratificarem, 
 
 **§ 2º.** O Consórcio poderá conceder, permitir ou autorizar prestação dos serviços públicos objeto da gestão associada e competências delegadas. CLÁUSULA 42 O Consórcio pode celebrar contrato de gestão ou termo de parceria, com Organização Social - OS e Organização da Sociedade Civil de Interesse Público - OSCIP, qualificada pela União ou por quaisquer dos Estados membros, relacionados aos serviços por ele prestados, nos termos, limites e critérios da Lei Federal n. 9.637, de 27 de maio de 1998, e Lei Federal n. 9.790, de 23 de março de 1999, com vistas ao ganho de eficiência e à maior efetividade do serviço público, em observância às finalidades para as quais o Consórcio foi criado e de acordo com as condições estabelecidas em estatuto, após aprovação da Assembleia Geral. CLAUSULA 43 As competências e serviços cujo exercício poderá se transferir ao Consórcio incluem, dentre outras atividades: 1 - o acompanhamento e a avaliação das condições de prestação dos serviços; tire
 
-II - a constituição fundos especiais para atender aos projetos de integra- ção e estudos do Consórcio;
+II - a constituição fundos especiais para atender aos projetos de integração e estudos do Consórcio;
 
-III - a captação adicional de recursos para satisfazer a acordos de inte- resse dos entes associados;
+III - a captação adicional de recursos para satisfazer a acordos de interesse dos entes associados;
 
 IV - a criação de centro de inteligência para a realização de pesquisas com as finalidades práticas de desenvolvimento econômico regional;
 
-V - o aprimoramento da infraestrutura viária dos entes associados, visan- do a sua integração;
+V - o aprimoramento da infraestrutura viária dos entes associados, visando a sua integração;
 
 VI - a construção de programas regionais de educação com disciplinas voltadas para o desenvolvimento profissional dos estudantes, no âmbito de atuação do Consórcio;
 
-VII - a criação de plataformas virtuais de ensino, para promover capacita- ções genéricas e flexiveis, voltadas à integração e desenvolvimento regional dos entes associados;
+VII - a criação de plataformas virtuais de ensino, para promover capacitações genéricas e flexiveis, voltadas à integração e desenvolvimento regional dos entes associados;
 
 VIII - a assistência técnica rural que contribua para a organização social e para o fortalecimento do pequeno produtor rural, por meio de parcerias com a iniciativa privada;
 
-IX - o fortalecimento da inspeção sanitária, por meio de uma politica úni- ca que consolide a legislação e os procedimentos que vêm sendo adotados pelos entes associados;
+IX - o fortalecimento da inspeção sanitária, por meio de uma politica única que consolide a legislação e os procedimentos que vêm sendo adotados pelos entes associados;
 
-X - a elaboração, a avaliação, a auditoria e o monitoramento de planos de trabalho, bem como de programas e seus respectivos orçamentos e especifica- ções;
+X - a elaboração, a avaliação, a auditoria e o monitoramento de planos de trabalho, bem como de programas e seus respectivos orçamentos e especificações;
 
 XI - a elaboração de planos de investimentos para a expansão, a manutenção e a modernização dos sistemas e serviços de atuação do consórcio;
 
-XII - a elaboração de planos de redução dos custos dos serviços presta- dos pelo consórcio.
+XII - a elaboração de planos de redução dos custos dos serviços prestados pelo consórcio.
 
 **§ 1º.** Os serviços públicos acima relacionados serão prestados no âmbito da agropecuária, logistica, industrialização, educação, empreendedorismo e inovação.
 

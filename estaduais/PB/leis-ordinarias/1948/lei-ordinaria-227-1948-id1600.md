@@ -21,10 +21,10 @@ LEI N. 227, de 26 de novembro de 194 8 Concede subvenção ao "Centro de Artes P
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** Fica concedida ao "Centro de Artes Plásticas da Paraiba", a subvenção anual de seis mil cru- zeiros (€ 6.000,00).
+**Art. 12** Fica concedida ao "Centro de Artes Plásticas da Paraiba", a subvenção anual de seis mil cruzeiros (€ 6.000,00).
 
 **Art. 22** - O Govérno do Estado abrira o créd1- to necessario para ocorrer a despésa no corrente exercício.
 
-**Art. 30** - Revogam-se as disposições em con- trario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 26 de novembro de 1948; 602 da Proclamação da República. Sand liguei atlas bene IPT/ PU-
+**Art. 30** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 26 de novembro de 1948; 602 da Proclamação da República. Sand liguei atlas bene IPT/ PU-
 
 Publicado no dia 28 de novembro corrente no DI- ÁRIO OFICIAL. Secretaria do Govêrno,.. 29 de movembro....de 19.48. SECRETARIO

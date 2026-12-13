@@ -2509,7 +2509,7 @@ VI - leite reconstituído.
 
 **Art. 356.** Para os fins deste Decreto, leite fluido a granel de uso industrial é o leite higienizado, refrigerado, submetido opcionalmente à termização (pré-aquecimento), à pasteurização e à padronização da matéria gorda, transportado a granel de um estabelecimento industrial a outro para ser processado e que não seja destinado diretamente ao consumidor final.
 
-**Art. 357.** A transferência do leite fluido a granel de uso industrial e de outras matérias- primas transportadas a granel em carros-tanques entre estabelecimentos industriais deve ser realizada em veículos isotérmicos lacrados e etiquetados, acompanhados de boletim de análises, sob responsabilidade do estabelecimento de origem.
+**Art. 357.** A transferência do leite fluido a granel de uso industrial e de outras matérias-primas transportadas a granel em carros-tanques entre estabelecimentos industriais deve ser realizada em veículos isotérmicos lacrados e etiquetados, acompanhados de boletim de análises, sob responsabilidade do estabelecimento de origem.
 
 **Art. 358.** Para os fins deste Decreto, leite pasteurizado é o leite fluido submetido a um dos processos de pasteurização previstos neste Decreto.
 

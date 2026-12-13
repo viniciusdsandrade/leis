@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37337"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37337/37337_texto_integral.pdf"
 sha256_fonte: "0ad60c39bebbc7f79fca63fde710f781661f0a8448cc196807eb613224b296d4"
-sha256_texto: "408345694fd1ac22f1d72c9018f5feee0ddf13fadcfae0738dd7e08495e92f5c"
+sha256_texto: "bfcb0ef513e3623d0cddc56b9b701e7c21eb63bb2370f010fcbe78733ac02e9b"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedida 'Medalha Arautos da Paz' a Associação Brasil Soka Gakkai Internacional (BSGI), por ter se destacado de forma exemplar no trabalho em defesa da vida e da paz.
 
-**Art. 2º** À associação homenageada será entregue medalha conforme especiﬁcações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** À associação homenageada será entregue medalha conforme especificações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

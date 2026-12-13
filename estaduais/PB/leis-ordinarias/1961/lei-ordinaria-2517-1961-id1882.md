@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LEl Nº2.517, de 24 de Outubro de 1961. Autoriza o Govêrno do Estado a conceder pensao a D. Ana Moreira Soa- res e dá outras providências.
+GOVÊRNO DA PARAIBA LEl Nº2.517, de 24 de Outubro de 1961. Autoriza o Govêrno do Estado a conceder pensao a D. Ana Moreira Soares e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

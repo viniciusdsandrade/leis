@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/758414DFEE085D47032577220075C7E4?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/758414DFEE085D47032577220075C7E4?OpenDocument"
 sha256_fonte: "76aa9cced77f517667af159833f39a43585be0ea6959c7409d43b3b1b7c7ee74"
-sha256_texto: "0627ed6472e0272ed29d8eaeba775a9619a4fbee77ff459c1259fe176ac502f8"
+sha256_texto: "0617af0ba898ccfb1c58ee6fa12ae9c7d8170dfdfcaa95c50fe687d4ea5f8ae5"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -1177,7 +1177,7 @@ XXV - intensificação do processo de reconhecimento definitivo ou provisório d
 
 XXVI - implantação de central de abastecimento e comercialização de produtos hortifrutigranjeiros, preferencialmente em Campo Grande, com a ocupação dos boxes exclusivamente por produtores do Município;
 
-XXVII - prioridade para a construção de hospital público especializado em atendimento infantil, clínico e cirúrgico e de hospital-geral com serviços completos de ambulatório e de emer-gência;
+XXVII - prioridade para a construção de hospital público especializado em atendimento infantil, clínico e cirúrgico e de hospital-geral com serviços completos de ambulatório e de emergência;
 
 **§ 1º** O Poder Executivo elaborará e executará projeto espacial de valorização turística da região de Guaratiba, Sepetiba, Pedra de Guaratiba e Barra de Guaratiaba, o qual conciliará a implantação de serviços e equipamentos urbanos, notadamente saneamento básico, pavimentação de logradouros e implantação de iluminação pública, com a preservação das características rústicas da região;
 

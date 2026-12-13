@@ -29,11 +29,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 o Governador autorizado a conferir do BANCO NACIONAL DA HABITAÇÃO os poderes para levantar, junto ao Governo Federal, as parcelas do Fundo de Participação dos Esta dos, na foma do disposto na lei no 5.172, de 25 de outubro de 1966, bem como jun to aos órgãos do Govêrno Estadual e Bancos, a receita constitutiva do Imposto de Circulação de Mercadorias e saldos dos depósitos bancários, até o limite dos débi tos decorrentes dos empréstimos concedidos pelo BANCO NACIONAL DA HABITAÇÃO.
 
-**§ 20** - Os poderes previstos neste artigo só poderão ser usados pelo BANCO NACIONAL DA HABITAÇÃO na hipótese de o Banco do Estado da Paraíba S/A ou o Govêro do Estado não terem efetuado, no vencimento, o pagamento das obriga- ções assumidas nos contratos de empréstimo celebrados com o Banco Nacional da Ha- bitação.
+**§ 20** - Os poderes previstos neste artigo só poderão ser usados pelo BANCO NACIONAL DA HABITAÇÃO na hipótese de o Banco do Estado da Paraíba S/A ou o Govêro do Estado não terem efetuado, no vencimento, o pagamento das obrigações assumidas nos contratos de empréstimo celebrados com o Banco Nacional da Habitação.
 
 DO NO D. OFCIAI DE>A DATA En 051 05 / 170
 
-**Art. 2º** - Fica, ainda, o Poder Executivo autorizado a contra ir empréstimos visando a estimular a constituição do Fundo de Financiamento pa- ra Água e Esgôtos do Estado da Paraíba (FAE-Pb) bem como a garantí-los na forma estabelecida no art. 19 desta lei.
+**Art. 2º** - Fica, ainda, o Poder Executivo autorizado a contra ir empréstimos visando a estimular a constituição do Fundo de Financiamento para Água e Esgôtos do Estado da Paraíba (FAE-Pb) bem como a garantí-los na forma estabelecida no art. 19 desta lei.
 
 **Art. 30** - Esta lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêro do Estado da paraíba, em João Pessoa, 04
 

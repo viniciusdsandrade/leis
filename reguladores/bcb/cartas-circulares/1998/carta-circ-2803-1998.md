@@ -22,7 +22,7 @@ Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Op
 
 Levamos ao conhecimento dos interessados que com base no art. 4o da Circular no 2.231, de 25.09.92, estamos promovendo as seguintes alteracoes no titulo 14 do Regulamento sobre Contrato de Cambio e Classificacao de Operacoes, que constitui o capitulo 1 da Consolidacao das Normas Cambiais - CNC:
 
-I - inclusao do codigo de natureza de operacao 45584 - SERVICOS DIVERSOS - Fornecimento de servicos e despesas complemen- tares, que passa a vigorar a partir de 01.07.98.
+I - inclusao do codigo de natureza de operacao 45584 - SERVICOS DIVERSOS - Fornecimento de servicos e despesas complementares, que passa a vigorar a partir de 01.07.98.
 
 II - substituicao da denominacao dos codigos relativos ao programa FINAMEX, tendo em vista a alteracao do nome do programa para BNDES-exim;
 
@@ -30,7 +30,7 @@ III - publicacao das folhas corrigidas da secao XIX.
 
 2. Encontram-se anexas as folhas necessarias a atualizacao do referido Regulamento.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia,30 de junho de 1998.
 
@@ -128,7 +128,7 @@ OBSERVACOES 1/Privativo do Banco Central do Brasil.
 
 4/Inclui "Performance Bond" e "Bid Bond".
 
-5/Nao inclui a compra de bens imoveis, no Pais, para uso de subsi- diarias ou filiais.
+5/Nao inclui a compra de bens imoveis, no Pais, para uso de subsidiarias ou filiais.
 
 6/Inclui ganhos ou perdas de capital. Nao inclui bonificacoes e dividendos.
 
@@ -136,10 +136,10 @@ OBSERVACOES 1/Privativo do Banco Central do Brasil.
 
 8/Nao inclui investimento em carteira.
 
-9/Compreende a compra ou a venda de acoes referentes a uma car- teira de titulos, desde que com a transacao nao resulte a transferen- cia do controle acionario da empresa.
+9/Compreende a compra ou a venda de acoes referentes a uma carteira de titulos, desde que com a transacao nao resulte a transferencia do controle acionario da empresa.
 
-10/Inclui operacoes de "Floating Rate", "Fixed Rate No- tes", "Floating Rate Certificates of Deposit", "Fixed Rate Certi- ficates of Deposit" etc.
+10/Inclui operacoes de "Floating Rate", "Fixed Rate Notes", "Floating Rate Certificates of Deposit", "Fixed Rate Certi- ficates of Deposit" etc.
 
-11/Abrange as transferencias amparadas em Certificados (exclusiva- mente prefixo "-11" e "-21") emitidos pelo Banco Central (FIRCE), para pagamentos de importacoes de bens e servicos. Os ingressos em moeda destinada a gastos locais serao registrados nos codigos referentes a parte nao financiada.
+11/Abrange as transferencias amparadas em Certificados (exclusivamente prefixo "-11" e "-21") emitidos pelo Banco Central (FIRCE), para pagamentos de importacoes de bens e servicos. Os ingressos em moeda destinada a gastos locais serao registrados nos codigos referentes a parte nao financiada.
 
 12/Registra as operacoes de arrendamento com amortizacao igual ou superior a 75% do valor do bem de qualquer natureza e prazo acima de 360 dias.

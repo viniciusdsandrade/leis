@@ -51,7 +51,7 @@ III - relação da fauna identificada na área; e 1V - outros demos nesto que co
 
 II - o manejo de espécies exóticas invasoras com abordagem multidisciplinar e integrada;
 
-III - a diminuição dos impactos de espécies exóticas invasoras por meio de estratégias de conservação da biodiversidade, abordagem multidisciplinar integrada e técnicas de melhor custo- benefício; e
+III - a diminuição dos impactos de espécies exóticas invasoras por meio de estratégias de conservação da biodiversidade, abordagem multidisciplinar integrada e técnicas de melhor custo-benefício; e
 
 IV - a conservação dos ecossistemas da REBIO do Guaporé, bem como áreas do seu entorno, formadas pela Fazenda Pau D'Óleo e RESEX Pedras Negras.
 

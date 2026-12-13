@@ -21,7 +21,7 @@ LEI N.° 3.757 , de 12 de de 1974 julho Concede o Título de Cidadão beneméri 
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedido o Título de Cidadão Bene- mérito ao Honsenhor 'anoel Vieira.
+**Art. 19** - Fica concedido o Título de Cidadão Benemérito ao Honsenhor 'anoel Vieira.
 
 **Art. 2°** - ista Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de Julho de 1974; 86° da Proclamação da República. Ernand
 

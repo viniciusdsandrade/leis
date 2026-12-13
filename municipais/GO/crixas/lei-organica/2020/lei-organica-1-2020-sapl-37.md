@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.crixas.go.leg.br/norma/37"
 fonte_texto: "https://sapl.crixas.go.leg.br/media/sapl/public/normajuridica/2020/37/lei_organica_atualizada.pdf"
 sha256_fonte: "962eca2f70e9c10e8a6aded1aeb5b47e45bef2ae4b2c8cace2fcc509dd8a18da"
-sha256_texto: "517be852beff76182a4b0530f9750d656008b11dbd069b3978f33632b475828a"
+sha256_texto: "4379f08efac74dcda9fc060a7155a18db1f002467c6c2c9aed78cd045404fe75"
 baixado_em: "2026-10-15"
 ---
 
@@ -1673,7 +1673,7 @@ II - estimular e assistir, tecnicamente, projetos comunitários e associativos d
 
 III - urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização.
 
-**§ 2°** - Na promoção de seus programas de habitação popular, o Município deverá articular- se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
+**§ 2°** - Na promoção de seus programas de habitação popular, o Município deverá articular-se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
 #### CAPÍTULO V DO TRANSPORTE COLETIVO
 
@@ -1723,7 +1723,7 @@ XI - a formulação e implementação da política de recursos humanos na esfera
 
 XII - a implementação o sistema de informações em saúde, no âmbito municipal;
 
-XIII - o acompanhamento, a avaliação e a divulgação dos indicadores de morbi- mortalidade no âmbito do Município;
+XIII - o acompanhamento, a avaliação e a divulgação dos indicadores de morbimortalidade no âmbito do Município;
 
 XIV - o planejamento e execução das ações de vigilância sanitária, epidemiológica e da saúde do trabalhador, no âmbito municipal;
 
@@ -1857,7 +1857,7 @@ Parágrafo Único - São considerados patrimônio da cultura municipal as manife
 
 **Art. 7°.** As disciplinas de que tratam os artigos 161, VI e 195 §§ 1° e 2°, serão obrigatórias a partir do ano letivo de 1.993.
 
-Parágrafo Único - A Secretaria de Educação Municipal preparará o material didático- pedagógico até o prazo estabelecido para inicio da obrigatoriedade das disciplinas nas escolas municipais.
+Parágrafo Único - A Secretaria de Educação Municipal preparará o material didático-pedagógico até o prazo estabelecido para inicio da obrigatoriedade das disciplinas nas escolas municipais.
 
 **Art. 8°.** É criado o Conselho do Consumidor do Município de Crixás, a ser regulamentado por Lei Complementar e a ser instalado no prazo de 03 anos.
 

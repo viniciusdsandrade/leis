@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riopomba.mg.leg.br/norma/33"
 fonte_texto: "https://sapl.riopomba.mg.leg.br/media/sapl/public/normajuridica/2001/33/33_texto_integral.pdf"
 sha256_fonte: "bc2350055d17eaa7cf044da30a41ce4c12b62a9cde04645a397c996af36c51fa"
-sha256_texto: "328174f9c696422727fd631b3c9a4d890499c82cf86fc11faca788391a159b78"
+sha256_texto: "0483616a422355b00d9df88a0873d9b74a5e8a53afba1af5a22203ab5c79cefb"
 baixado_em: "2026-10-16"
 ---
 
@@ -29,7 +29,7 @@ A Mesa Diretora da Câmara Municipal, no uso de suas prerrogativas legais, nos t
 
 **Art. 2º** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 
-Rio Pomba, Estado de Minas Gerais, Plenário Presidente Tancredo de Al- meida Neves, em 14 de setembro de 2001; 234º da Fundação e 169º da Emancipação.
+Rio Pomba, Estado de Minas Gerais, Plenário Presidente Tancredo de Almeida Neves, em 14 de setembro de 2001; 234º da Fundação e 169º da Emancipação.
 
 VEREADOR GERARDO MAGELA ALVES MENEZES Presidente da Câmara
 

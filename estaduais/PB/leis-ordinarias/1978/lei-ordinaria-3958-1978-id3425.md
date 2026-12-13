@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Título de Cidadão Benemérito da Para Iba concedido ao Professor Afonso' Pereira da Silva pelos relevantes serviços prestados à comunidade paraibana nos setores de suas ativida des •
 
-**Art. 2º** - Revogam-se as disposições em contrário. Es- ta Lei entrara em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de janeiro de 1978; 900 da Proclamação da República. 9. Blan S -de Feite resto e me Carlus нечі
+**Art. 2º** - Revogam-se as disposições em contrário. Esta Lei entrara em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de janeiro de 1978; 900 da Proclamação da República. 9. Blan S -de Feite resto e me Carlus нечі
 
 ATA .- / 12 i......--

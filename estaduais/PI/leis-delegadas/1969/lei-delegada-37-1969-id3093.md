@@ -15,31 +15,31 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Lei DELEGADE ESTADON PRALY de dezembro de 19\_69 37 de 19 n. Disciplina a Administração de Material e do Patrimônio Móvel, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constitutção do Estado e no que dispõe a Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promul- gar a seguinte Lei Delegada: Arte 18 - A Lei Delegada nº 24, de 07 de junho de 1969 passa a vigorar con a seguinte redação:
+Lei DELEGADE ESTADON PRALY de dezembro de 19\_69 37 de 19 n. Disciplina a Administração de Material e do Patrimônio Móvel, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constitutção do Estado e no que dispõe a Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promulgar a seguinte Lei Delegada: Arte 18 - A Lei Delegada nº 24, de 07 de junho de 1969 passa a vigorar con a seguinte redação:
 
 CAPÍTULO I DISPOSIÇÕES GERAIS • Art. 10 - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada nº 5, de 02 de Janeiro de 1969, que disciplina o Sistema de Administração Geral e na presente Lei.
 
 **Art. 20** - Consideram-se incluídos nos conceitos de material e patrimônio mó vel para fins desta lei, os bens classificados nos elementos, ạẠạMaterial Permanente' e "'Equipamentos e Instalações", bem como aquêles de natureza cormespondente, adqui ridos pelo elemento "Serviços-en Regime de Programação Especial" ou recebidos por doação ou convênio.
 
-**Parágrafo único** - No conceito de naterial, incluán-se além dos elementos pre- vistos neste artigo os bens classificáveis no elemento "Material do Consumo", mui- to embora não considerado patrimônio móvel.
+**Parágrafo único** - No conceito de naterial, incluán-se além dos elementos previstos neste artigo os bens classificáveis no elemento "Material do Consumo", muito embora não considerado patrimônio móvel.
 
 #### CAPÍTULO II CADASTRO DE FORNECEDORES E CATÁLAGO DE -MATERIAL
 
-**Art. 39** - o Cadastro de Fornecedores de Material é elaborado, mantido e con- trolado pelo Departamento de Administração Geral para identificação e habilitação' de fornecedores perante a Administração Estadual, registro das ocorrências relati-
+**Art. 39** - o Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Administração Geral para identificação e habilitação' de fornecedores perante a Administração Estadual, registro das ocorrências relati-
 
-Lei DELEGADE ESTADO DO PRALY de dezembro de 19\_69 37 de 19 n. Disciplina a Administração de Material e do Patrimônio Móvel, e da outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abr1l de 1969, no artigo 21 da Constituição do Estado e no que dispõe a Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promul- gar a seguinte Lei Delegada: Arte 12 - A Lei Delegada n° 24, de 07 de junho de 1969 passa a vigorar com a seguinte redação:
+Lei DELEGADE ESTADO DO PRALY de dezembro de 19\_69 37 de 19 n. Disciplina a Administração de Material e do Patrimônio Móvel, e da outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abr1l de 1969, no artigo 21 da Constituição do Estado e no que dispõe a Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promulgar a seguinte Lei Delegada: Arte 12 - A Lei Delegada n° 24, de 07 de junho de 1969 passa a vigorar com a seguinte redação:
 
 CAPÍTULO I DISPOSIÇÕES GÉRAIS • Art. 10 - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada n° 5, de 02 de Janeiro de 1969, que disciplina o Sistema de Administração Geral e na presente Lei.
 
 **Art. 20** - Consideram-se incluídos nos conceitos de material e patrimônio nó vel para fins desta lei, os bens classificados nos elementos, "Material Permanente' e "'Equipamentos e Instalações", bem como aquêles de natureza correspondente, adqui ridos pelo elemento "Serviços em Regime de Programação Especial" ou recebidos por doação ou convênio.
 
-**Parágrafo único** - No conceito de material, inclua-se além dos elementos pre- vistos neste artigo os bens classificáveis no elemento "Material do Consumo", mui- to embora não considerado patrimônio móvel.
+**Parágrafo único** - No conceito de material, inclua-se além dos elementos previstos neste artigo os bens classificáveis no elemento "Material do Consumo", muito embora não considerado patrimônio móvel.
 
 #### CAPÍTULO II CADASTRO DE FORNECEDORES E CATÁLAGO DE MATERIAL
 
-**Art. 39** - O Cadastro de Fornecedores de Material é elaborado, mantido e con- trolado pelo Departamento de Administração Geral para identificação e habilitação' de fornecedores perante a Administração Estadual, registro das ocorrências relati-
+**Art. 39** - O Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Administração Geral para identificação e habilitação' de fornecedores perante a Administração Estadual, registro das ocorrências relati-
 
-Lei DELEGADE de dezembro de 19\_69 37 de 19 n• Disciplina a Administração de Material e do Patrimônio Móvel, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promul- gar a seguinte Lei Delegada:
+Lei DELEGADE de dezembro de 19\_69 37 de 19 n• Disciplina a Administração de Material e do Patrimônio Móvel, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promulgar a seguinte Lei Delegada:
 
 **Art. 19** - A Lei Delegada nº 24, de 07 de junho de 1969 passa a vigorar com ¿ seguinte redação:
 
@@ -163,9 +163,9 @@ Art. 4a - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão ad- quiridos pelo órgão Central de Administração Geral.
+**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 72** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde pação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor me- didas relativas à centralização ou descentralização, delegação de encargos ou atribuj ções na área de administração de material.
+**Art. 72** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde pação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribuj ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n$ 1 de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 
@@ -177,9 +177,9 @@ b) pelo Chefe da Seção de Material;
 
 c) por um servidor designado pelo Diretor do DAG.
 
-**Parágrafo único** - Quando se tratar de licitações para aquisição de material de uso específico, a comissão constituída no órgão central será acrescida de dois repre- sentantes do órgão interessado.
+**Parágrafo único** - Quando se tratar de licitações para aquisição de material de uso específico, a comissão constituída no órgão central será acrescida de dois representantes do órgão interessado.
 
-**Art. 10** - Todos os pareceres sôbre concorrência e tomada de preços para aquisi- ção de material devem ser publicadas no Diário Oficial.
+**Art. 10** - Todos os pareceres sôbre concorrência e tomada de preços para aquisição de material devem ser publicadas no Diário Oficial.
 
 #### CAPÍTULO IV ENTREGA, ACEITAÇÃO E RECEBIMENTO
 
@@ -205,13 +205,13 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins gi peciais do órgão e não utilizado regularmente pelas denais unidades administrativas.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crité- rios, a classificação orçamentária da despesa.
+**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão ad- quiridos pelo órgão Central de Administração Geral.
+**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor me- didas relativas à centralização ou descentralização, delegação de encargos ou atribui ções na área de administração de material.
+**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, en coorde nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribui ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n) 1 de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 
@@ -223,7 +223,7 @@ b) pelo Chefe da Seção de Material;
 
 c) por um servidor designado pelo Diretor do DAG.
 
-**Parágrafo único** - Quando se tratar de licitaçãos para aquisição de material de uso específico, a comissão constituída no órgão central será acrescida de dois repre- sentantes do órgão interessado.
+**Parágrafo único** - Quando se tratar de licitaçãos para aquisição de material de uso específico, a comissão constituída no órgão central será acrescida de dois representantes do órgão interessado.
 
 **Art. 10** - Todos os pareceres sôbre concorrência e tomada de preços para aquist ção de material deven ser publicadas no Diário Oficial.
 
@@ -251,13 +251,13 @@ as aos processos de aquisição de material e averiguação da idoneidade dos qu
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins g; peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crité- rios, a classificação orçamentária da despesa.
+**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão ad- quiridos pelo órgão Central de Administração Geral.
+**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, em coorde nação cpm as Secretarias ou orgaos diretamente subordinados ao Governador, propor me- didas relativas à centralização ou descentralização, delegação de encargos ou atribuj ções na área de administração de naterial.
+**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, em coorde nação cpm as Secretarias ou orgaos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribuj ções na área de administração de naterial.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n$ 1 de 01.03.69 no que tange a l1c1tação. (Lei de Licitação do Estado).
 
@@ -269,9 +269,9 @@ b) pelo Chefe da Seção de Material;
 
 c) por um servidor designado pelo Diretor do DAG.
 
-**Parágrafo único** - Quando se tratar de licitaçãos para aquisição de material de uso específico, a comissão constituída no órgão central será acrescida de dois repre- sentantes do órgão interessado.
+**Parágrafo único** - Quando se tratar de licitaçãos para aquisição de material de uso específico, a comissão constituída no órgão central será acrescida de dois representantes do órgão interessado.
 
-**Art. 10** - Todos os pareceres sôbre concorrência e tomada de preços para aquisi- ção de material devem ser publicadas no Diário Oficial.
+**Art. 10** - Todos os pareceres sôbre concorrência e tomada de preços para aquisição de material devem ser publicadas no Diário Oficial.
 
 #### CAPÍTULO IV ENTREGA, ACEITAÇÃO E RECEBIMENTO
 
@@ -423,7 +423,7 @@ c) de cada unidade administrativa, em relação aos bens so sua responsabilidade
 
 § 1ª - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos s! rão emitidos à conta de seu orçamento e a favor do fornecedor.
 
-**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administra- ção, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da; respectivas Unidades Orçamentarias e a favor do Fundo.
+**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administração, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da; respectivas Unidades Orçamentarias e a favor do Fundo.
 
 **§ 30** - O fornecimento será realizado pelo preço médio ponderado.
 
@@ -433,19 +433,19 @@ c) de cada unidade administrativa, em relação aos bens so sua responsabilidade
 
 **Art. 21** - O 'ontrôle do Patrimônio Móvel ficará a cargos
 
-a) do Departamento de Administração Geral, em caráter cen- tral;
+a) do Departamento de Administração Geral, em caráter central;
 
 b) dos Serviços de Administração Geral ou equivalentes, de cada Secretaria ou órgão diretamente subordinado ao Governador, en caráter setorial
 
 c) de cada unidade administrativa, em relação aos bens sob sua responsabilidade.
 
-**Art. 20** - Revogadâs as disposições em contrario, a presente Lei Delegada en- trará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 19 de dezembro de 1969. нино iludo da bona.
+**Art. 20** - Revogadâs as disposições em contrario, a presente Lei Delegada entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 19 de dezembro de 1969. нино iludo da bona.
 
 **Art. 19** - O Fundo Rotativo de Material teré orçamento próprio aprovado mediar te Decreto do Poder Executivo.
 
 **§ 10** - Nas aquisições de materiais feitas pelo Fundo Rotativo, os empenhos s' rão emitidos à conta de seu orçamento e a favor do fornecedor.
 
-**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administra- ção, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da: respectivas Unidades Orgamentárias e a favor do Fundo.
+**§ 20** - Nos fornecimentos feitos pelo Fundo Rotativo aos órgãos da Administração, o Órgão Central de Administração Geral emitirá empenhos contra o orçamento da: respectivas Unidades Orgamentárias e a favor do Fundo.
 
 **§ 30** - O fornecimento será realizado pelo preço médio ponderado.
 
@@ -455,13 +455,13 @@ c) de cada unidade administrativa, em relação aos bens sob sua responsabilidad
 
 **Art. 21** - O 'ontrôle do Patrinônio Móvel ficaré a cargos
 
-a) do Departamento de Administração Geral, em caráter cen- tral;
+a) do Departamento de Administração Geral, em caráter central;
 
 b) dos Serviços de Administração Geral ou equivalentes, de cada Secretaria ou órgão diretamente subordinado ao Governador, em caráter setorial
 
 c) de cada unidade administrativa, em relação aos bens sob sua responsabilidade.
 
-**Art. 20** - Revogadas as disposições en contrario, a presente Lei Delegada en- trará en vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 1q de dezembro de 1969. Anina
+**Art. 20** - Revogadas as disposições en contrario, a presente Lei Delegada entrará en vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 1q de dezembro de 1969. Anina
 
 Lei DELEGADE ESTADO NO PRAIA de dezembro de 19 69 37 de 19 Disciplina a Administração de Material e do Patrimônio Móvel, e di outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8 de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe Resolução n° 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promul gar a seguinte Lei Delegada: Arte 12 - A Lei Delegada n° 24, de 07 de junho de 1969 passa a vigorar com seguinte redação:
 
@@ -477,7 +477,7 @@ CAPÍTULO I DISPOSIÇÕES GÉRAIS •Art. 10 - A Administração do Material e d
 
 Lei DELEGADE ESTADODO PRAIA de dezembro de 19 69 de
 
-Disciplina a Administração de Material e do Patrimônio Móvel, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promul- gar a seguinte Lei Delegada: Arte 10 - A Lei Delegada n° 24, de 07 de junho de 1969 passa a vigorar com ¿ seguinte redação:
+Disciplina a Administração de Material e do Patrimônio Móvel, e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promulgar a seguinte Lei Delegada: Arte 10 - A Lei Delegada n° 24, de 07 de junho de 1969 passa a vigorar com ¿ seguinte redação:
 
 CAPÍTULO I DISPOSIÇÕES GERAIS •Art. 10 - A Administração do Material e do Patrimônio Móvel atenderá ao di, posto na Lei Delegada n° 5, de 02 de Janeiro de 1969, que disciplina o Sistema de Administração Geral e na presente Lei.
 
@@ -489,17 +489,17 @@ CAPÍTULO I DISPOSIÇÕES GERAIS •Art. 10 - A Administração do Material e do
 
 **Art. 30** - O Cadastro de Fornecedores de Material é elaborado, mantido e con trolado pelo Departamento de Administração Geral para identificação e habilitação de fornecedores perante a Administração Estadual, registro das ocorrências relati
 
-Lei DELEGADE ESTADO DO PRALY de dezembro de 19\_69 37 de 19 n. Disciplina a Administração de Material e do Patrimônio Móvel, e da outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe a Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promul- gar a seguinte Lei Delegada: Arte 18 - A Lei Delegada ne 24, de 07 de junho de 1969 passa a vigorar com a seguinte redação:
+Lei DELEGADE ESTADO DO PRALY de dezembro de 19\_69 37 de 19 n. Disciplina a Administração de Material e do Patrimônio Móvel, e da outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando de suas atribuições legais, com fundamento do Ato Institucional nº8, de 02 de abril de 1969, no artigo 21 da Constituição do Estado e no que dispõe a Resolução ne 90, de 02 de setembro de 1968, da Assembléia Legislativa, faz promulgar a seguinte Lei Delegada: Arte 18 - A Lei Delegada ne 24, de 07 de junho de 1969 passa a vigorar com a seguinte redação:
 
 CAPÍTULO I DISPOSIÇÕES GÉRAIS • Art. 10 - A Administração do Material e do Patrimônio Móvel atenderá ao dis posto na Lei Delegada n° 5, de 02 de Janeiro de 1969, que disciplina o Sistema de Administração Geral e na presente Lei.
 
 **Art. 20** - Consideram-se incluídos nos conceitos de material e patrimônio nó vel para fins desta lei, os bens classificados nos elementos, "Material Permanente' e "'Equipamentos e Instalações", bem como aquêles de natureza correspondente, adqui ridos pelo elemento "Serviços em Regime de Programação Especial" ou recebidos por doação ou convênio.
 
-**Parágrafo único** - No conceito de material, inclua-se além dos elementos pre- vistos neste artigo os bens classificáveis no elemento "Material do Consumo", mui- to embora não considerado patrimônio móvel.
+**Parágrafo único** - No conceito de material, inclua-se além dos elementos previstos neste artigo os bens classificáveis no elemento "Material do Consumo", muito embora não considerado patrimônio móvel.
 
 #### CAPÍTULO II CADASTRO DE FORNECEDORES E CATÁLAGO DE MATERIAL
 
-**Art. 39** - O Cadastro de Fornecedores de Material é elaborado, mantido e con- trolado pelo Departamento de Administração Geral para identificação e habilitação' de fornecedores perante a Administração Estadual, registro das ocorrências relati-
+**Art. 39** - O Cadastro de Fornecedores de Material é elaborado, mantido e controlado pelo Departamento de Administração Geral para identificação e habilitação' de fornecedores perante a Administração Estadual, registro das ocorrências relati-
 
 vas aos processos de aquisição de material e averiguação da idoneidade dos que tr cionam com o Estado.
 
@@ -571,17 +571,17 @@ Art. 4e - Os materiais adequados às necessidades do Serviço Público Estadual,
 
 **§ 18** - Para fins de organização e manutenção do Catálogo de Material, os Órgãos setoriais prestarão ao Departamento de Administração Geral a colaboração que fôr solj citada.
 
-**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos de- mais órgãos da Administração.
+**§ 20** - Considera-se material de uso comum o utilizado indistintamente pelos demais órgãos da Administração.
 
 **§ 30** - Considera-se material de uso específico o destinado a atender aos fins e peciais do órgão e não utilizado regularmente pelas demais unidades administrativas.
 
-**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros crité- rios, a classificação orçamentária da despesa.
+**Art. 50** - A organização do Catálogo de Material, atenderá, dentre outros critérios, a classificação orçamentária da despesa.
 
 #### CAPÍTULO III AQUISIÇÃO DE MATERIAIS
 
-**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão ad- quiridos pelo órgão Central de Administração Geral.
+**Art. 60** - Os materiais utilizados nos órgãos de Administração Direta serão adquiridos pelo órgão Central de Administração Geral.
 
-**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, en coord nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor me- didas relativas à centralização ou descentralização, delegação de encargos ou atribu; ções na área de administração de material.
+**Art. 70** - Poderá o dirigente do Órgão Central de Administração Geral, en coord nação com as Secretarias ou órgãos diretamente subordinados ao Governador, propor medidas relativas à centralização ou descentralização, delegação de encargos ou atribu; ções na área de administração de material.
 
 **Art. 80** - As aquisições de material obedecerão ao disposto na Lei Delegada n$ ] de 01.03.69 no que tange a licitação. (Lei de Licitação do Estado).
 

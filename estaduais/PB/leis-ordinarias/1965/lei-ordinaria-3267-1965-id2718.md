@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.267 , de 22 de 19 65 de fevereiro Autoriza o Govêrno do Esta- do a abrir crédito especial para o fim que menciona.
+LEI N.° 3.267 , de 22 de 19 65 de fevereiro Autoriza o Govêrno do Estado a abrir crédito especial para o fim que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

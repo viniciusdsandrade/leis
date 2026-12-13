@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.coari.am.leg.br/norma/375"
 fonte_texto: "https://sapl.coari.am.leg.br/media/sapl/public/normajuridica/2004/375/lei_municipal_no_427_de_03_de_dezembro_de_2004._reoorganizacao_administrativa_da_prefeitura_municipal_de_coari_procuradoria_geral_e_guarda_municipal..pdf"
 sha256_fonte: "b0388b420d90fa4a7c81e1026a6297fccfe09aa1cfec5946055093541beba64e"
-sha256_texto: "3a8b1c4ffc231c15e8883069d12242f8403e07469f0c95cc5bc084c73b5a3380"
+sha256_texto: "696f4c98647c1a0b06dab616ba22b225a0f19efee12d2ca69dbfe1701719db72"
 baixado_em: "2026-10-15"
 ---
 
@@ -63,7 +63,7 @@ V - Controle;
 
 VI - Racionalização;
 
-**Art. 5°** Planejamento instituído como atividade constante da administração, é um sistema integrado, visando promover o desenvolvimento sócio-econômico do Município compreendendo a coleção dos objetivos, diretrizes, programas e os procedimentos para torná- los determinados em função da regularidade legal.
+**Art. 5°** Planejamento instituído como atividade constante da administração, é um sistema integrado, visando promover o desenvolvimento sócio-econômico do Município compreendendo a coleção dos objetivos, diretrizes, programas e os procedimentos para torná-los determinados em função da regularidade legal.
 
 **Art. 6°** Os objetivos da administração municipal serão anunciados, principalmente, através dos seguintes documentos básicos;
 
@@ -189,7 +189,7 @@ IX. Expedição de licença sanitária para estabelecimentos comerciais, industr
 
 **Art. 24** Compete à Secretaria Municipal de EDUCAÇÃO 1. Formulação de políticas e diretrizes e o planejamento, organização, direção e controle da execução das atividades educacionais do Município nas áreas de educação da pré-escola e do ensino fundamental, consoante a legislação; II. Planejamento, organização, direção, controle e avaliação do sistema educacional do Município em consonância com as diretrizes estaduais e as normas estabelecidas pela
 
-Lei de Diretrizes e Bases da Educação Nacional; III. Instalação e manutenção de estabelecimentos municipais de ensino, bem como a assistência geral ao educando; IV. Promoção da merenda escolar aos alunos da rede municipal de ensino; V. Realização de pesquisa didático-pedagógica, visando a inovação de posturas teórico- práticas; VI. Acompanhamento e renovação de currículos e conteúdos escolares, buscando sua relevância social; VII. Atendimento em creches às crianças de zero a três anos de idade; VIII. Implantação e manutenção de programas de capacitação e aperfeiçoamento do pessoal docente; IX. Promoção do recenseamento da população escolar demandante nas áreas de educação infantil e ensino fundamental; X. Estabelecimento de programas específicos para os professores na área rural; XI. Execução de programas educativos; XII. Exercício de outras atribuições determinadas pelo Prefeito;
+Lei de Diretrizes e Bases da Educação Nacional; III. Instalação e manutenção de estabelecimentos municipais de ensino, bem como a assistência geral ao educando; IV. Promoção da merenda escolar aos alunos da rede municipal de ensino; V. Realização de pesquisa didático-pedagógica, visando a inovação de posturas teórico-práticas; VI. Acompanhamento e renovação de currículos e conteúdos escolares, buscando sua relevância social; VII. Atendimento em creches às crianças de zero a três anos de idade; VIII. Implantação e manutenção de programas de capacitação e aperfeiçoamento do pessoal docente; IX. Promoção do recenseamento da população escolar demandante nas áreas de educação infantil e ensino fundamental; X. Estabelecimento de programas específicos para os professores na área rural; XI. Execução de programas educativos; XII. Exercício de outras atribuições determinadas pelo Prefeito;
 
 #### CAPÍTULO VI
 

@@ -15,10 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. 1956 IBI N° 1.572 DE 5 DE NOVEMBRO DE • Governo do Estado a conceder o Colegio os sa Senhora das Neves, desta Capi- tal.
+ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. 1956 IBI N° 1.572 DE 5 DE NOVEMBRO DE • Governo do Estado a conceder o Colegio os sa Senhora das Neves, desta Capital.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica o Chefe do Executivo Bstadual au- torizado a conceder ao Colégio Nossa Senhora das Reves, desta Capital, un auxilio até (; 100,000,00 ( com mil cruzeiros ).
+**Art. 18** - Fica o Chefe do Executivo Bstadual autorizado a conceder ao Colégio Nossa Senhora das Reves, desta Capital, un auxilio até (; 100,000,00 ( com mil cruzeiros ).
 
 **Art. 28** - F1ca o Chefe do Executivo Estadual, 1- gualmente autoriaado a abrir um crédito especial até () 100.000,00 ( ceu mil cruseiros ), no presente exercício, para atender às de pesas decorfentes da presente lei, que entrará en vigor no dia de sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paral ba, 5 de novenbro de 1956. Retin Germane de Parad PRESIDENTE ввізной 10 Secretario Antonie hous 28 Secretario

@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002527
 
-Esclarece sobre as informacoes solici- tadas na Carta-Circular n. 2.517, de 15.12.94, com relacao a bens pendentes de entrega.
+Esclarece sobre as informacoes solicitadas na Carta-Circular n. 2.517, de 15.12.94, com relacao a bens pendentes de entrega.
 
-Face a existencia de entendimentos divergentes acerca da conceituacao de bens pendentes de entrega e do periodo que deve ser observado para o calculo dos referidos bens, esclarecemos que de- vem ser considerados bens pendentes de entrega os nao adquiridos a mais de 30 dias a contar da data da contemplacao.
+Face a existencia de entendimentos divergentes acerca da conceituacao de bens pendentes de entrega e do periodo que deve ser observado para o calculo dos referidos bens, esclarecemos que devem ser considerados bens pendentes de entrega os nao adquiridos a mais de 30 dias a contar da data da contemplacao.
 
 Caso as informacoes referentes a data-base dezembro/94 nao tenham sido preenchidas conforme o procedimento acima, as mesmas devem ser substituidas ate 27.01.95.
 

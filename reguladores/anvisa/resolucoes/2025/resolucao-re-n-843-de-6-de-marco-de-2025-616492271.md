@@ -116,7 +116,7 @@ MARCAPASSO IMPLANTÁVEL COM TECNOLOGIA MRI SURESCAN - CÂMARA ÚNICA
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0036642258
 
-Monitor do paciente MyCareLink
+Monitor do paciente MyCareLink™
 
 25351.813311/2021-15 / 10349001274
 
@@ -134,13 +134,13 @@ MARCAPASSO IMPLANTÁVEL COM TECNOLOGIA MRI SURESCAN - CÂMARA DUPLA
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0006090257
 
-Monitor do paciente MyCareLink
+Monitor do paciente MyCareLink™
 
 25351.813311/2021-15 / 10349001274
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0005429251
 
-Monitor do paciente MyCareLink
+Monitor do paciente MyCareLink™
 
 25351.813311/2021-15 / 10349001274
 
@@ -456,25 +456,25 @@ Cama Hospitalar Elétrica SC Medical
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0036159255
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0036157252
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0036279251
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 

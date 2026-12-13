@@ -17,17 +17,17 @@ li GOVERNO DA PARA1BA
 
 LEI N. 0 5.948 , de 23 de junho de 19 94
 
-DISPÕE SOBRE A ARBORIZAÇÃO DAS MARGENS DAS ESTRADAS DE RODA- GEM NO ESTADO DA PARAÍBA E DÃ OUTRAS PROVID!NCIAS.
+DISPÕE SOBRE A ARBORIZAÇÃO DAS MARGENS DAS ESTRADAS DE RODAGEM NO ESTADO DA PARAÍBA E DÃ OUTRAS PROVID!NCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
 Art. lO - As estradas de rodagem construídas pelo Governo do Estado da Paraíba, além da faixa de terra ocupada com revestimento da pista, e os acostamentos, obrigatoriamente, desti nará uma faixa de arborização de suas margens.
 
-Parágrafo Onico - A faixa de arborização a que se re fere o "caput" deste artigo, será de 15 (quinze)metros, com plan- tas próprias da região.
+Parágrafo Onico - A faixa de arborização a que se re fere o "caput" deste artigo, será de 15 (quinze)metros, com plantas próprias da região.
 
-**Art. 20** - As estradas de rodagem atualmente existen- tes, na medida em que forem reformadas, incluirão a faixa desti- nada a arborização de que trata o art. lo, desta Lei.
+**Art. 20** - As estradas de rodagem atualmente existentes, na medida em que forem reformadas, incluirão a faixa destinada a arborização de que trata o art. lo, desta Lei.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4o** - Revogam-se as disposições em contrário.
 

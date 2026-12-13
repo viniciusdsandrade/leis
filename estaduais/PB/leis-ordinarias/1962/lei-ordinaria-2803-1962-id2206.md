@@ -21,9 +21,9 @@ LEI N.° 2,803 , de 14 de Abre crédito para fins que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber quo o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$200.000,00(duzentos mil cruzei- ros), para construção do prédio da Cadeia Pública, da cidade de Serra da Raiz.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$200.000,00(duzentos mil cruzeiros), para construção do prédio da Cadeia Pública, da cidade de Serra da Raiz.
 
-**Art. 28** - Fica, igualmente, o Govêrno do Estado autorizado a abrir no corrente exercício o crédito correspon- dente para ocorrer às despesas da presente Lei.
+**Art. 28** - Fica, igualmente, o Govêrno do Estado autorizado a abrir no corrente exercício o crédito correspondente para ocorrer às despesas da presente Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de fevereiro de 1962; 73ª da Proclamaçao da Repúbli ca.
 

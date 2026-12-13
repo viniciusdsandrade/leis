@@ -56,7 +56,7 @@ BELLOBELLA INDUSTRIA DE COSMÉTICOS LTDA / 21.559.832/0001-12
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 URUCUM BRONZE FPS 30
 

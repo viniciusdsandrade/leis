@@ -45,7 +45,7 @@ ASSEMBLÉIA LEGISLATIVA ESTADUAL
 
 § 1°- As sugestões de iniciativa legislativa que receberem parecer favorável da Comissão Permanente de Legislação Participativa, serão transformada em proposição legislativa de sua iniciativa, que será encaminhada à Mesa para tramitação;
 
-§ 2°- As sugestões que receberem parecer contrário da Comissão Permanen- te de Legislação Participativa, serão encaminhadas ao arquivo;
+§ 2°- As sugestões que receberem parecer contrário da Comissão Permanente de Legislação Participativa, serão encaminhadas ao arquivo;
 
 § 3°- Aplicam-se à apreciação das sugestões pela Comissão Permanente de Legislação Participativa, no que couber, as disposições regimentais relativas ao tramite do projeto de lei nas comissões;
 

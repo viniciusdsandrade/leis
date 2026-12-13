@@ -25,7 +25,7 @@ Anexo III da Lei Complementar n° 731, de 30 de setembro de 2013; e dá outras p
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-#### CAPÍTULO I DA LICENÇA COMPENSATÓRIA POR ATUAÇÃO LEGISLATIVO-TÉCNICA EXCEPCIONAL E POR ACÚMULO TÉCNICO- LEGISLATIVO
+#### CAPÍTULO I DA LICENÇA COMPENSATÓRIA POR ATUAÇÃO LEGISLATIVO-TÉCNICA EXCEPCIONAL E POR ACÚMULO TÉCNICO-LEGISLATIVO
 
 **Art. 1°** Ficam instituídas, no âmbito da Assembleia Legislativa do Estado de Rondônia, a Licença Compensatória por Atuação Legislativo-Técnica Excepcional e a Licença Compensatória por Acúmulo Técnico-Legislativo, destinadas aos Consultores Legislativos em efetivo exercício.
 
@@ -67,7 +67,7 @@ IV - desempenhar atribuições extraordinárias ou especiais designadas pela Che
 
 **§ 1°** Configurada qualquer das hipóteses previstas neste artigo, considera-se que o Consultor Legislativo esteve em situação de acúmulo pelo período de 30 (trinta) dias, para fins do mês de referência.
 
-**§ 2°** É vedada a concessão de mais de 10 (dez) dias de licença compensatória por mês em razão do acúmulo técnico- legislativo.
+**§ 2°** É vedada a concessão de mais de 10 (dez) dias de licença compensatória por mês em razão do acúmulo técnico-legislativo.
 
 ##### Seção III Do Gozo, Reconhecimento e Conversão
 

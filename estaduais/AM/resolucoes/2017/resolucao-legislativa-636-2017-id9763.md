@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "636"
 data: 2017-04-17
-ementa: "ALTERA O § 1º DO ARTIGO 10, DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 &#8211; REGIMENTO INTERNO (ESCOLHA DE VICE-LÍDER PARA PARTIDO DE, NO MÍNIMO, DOIS DEPUTADOS)."
+ementa: "ALTERA O § 1º DO ARTIGO 10, DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 – REGIMENTO INTERNO (ESCOLHA DE VICE-LÍDER PARA PARTIDO DE, NO MÍNIMO, DOIS DEPUTADOS)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 919"
 fonte: "https://sapl.al.am.leg.br/norma/9763"

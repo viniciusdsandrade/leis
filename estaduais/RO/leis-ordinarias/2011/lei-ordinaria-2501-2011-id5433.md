@@ -21,15 +21,15 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 anexo para a devida publicação no Diário Oficial do Estado. ASSEMBLEIA LEGISLATIVA, 14 de /junho de 2011. za1 VALTER ARAUJO Deputado Presidente - ALE/RO Mo do Esta lo de Pondônia Coorden rt E0 10/06/201 зіний
 
-LEI N° 2.501, DE 14 DE JUNHO DE 2011. Dispõe sobre a obrigatoriedade da insta- lação, utilização e manutenção de sistema de ar condicionado nas ambulâncias utili- zadas na prestação do serviço de saúde no âmbito do Estado de Rondônia.
+LEI N° 2.501, DE 14 DE JUNHO DE 2011. Dispõe sobre a obrigatoriedade da instalação, utilização e manutenção de sistema de ar condicionado nas ambulâncias utilizadas na prestação do serviço de saúde no âmbito do Estado de Rondônia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do ar- tigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica o Governo do Estado de Rondônia, no âmbito dos serviços de saúde que envolvam o transporte, remoção, translado, resgate e atendimento a pacientes, com ou sem risco de morte, obrigado a instalar, utilizar e manter equipamentos de condicio- namento de ar nos dois habitáculos das ambulâncias que realizam essas atividades.
+**Art. 1°.** Fica o Governo do Estado de Rondônia, no âmbito dos serviços de saúde que envolvam o transporte, remoção, translado, resgate e atendimento a pacientes, com ou sem risco de morte, obrigado a instalar, utilizar e manter equipamentos de condicionamento de ar nos dois habitáculos das ambulâncias que realizam essas atividades.
 
-**Art. 2°.** A obrigatoriedade a que se refere o artigo 1° somente se aplicará aos veícu- los que forem adquiridos após a publicação da presente Lei.
+**Art. 2°.** A obrigatoriedade a que se refere o artigo 1° somente se aplicará aos veículos que forem adquiridos após a publicação da presente Lei.
 
-**Art. 3°.** O não-cumprimento desta norma implicará em responsabilidade do admi- nistrador público por veículo não adequado aos moldes da Lei.
+**Art. 3°.** O não-cumprimento desta norma implicará em responsabilidade do administrador público por veículo não adequado aos moldes da Lei.
 
 **Art. 4°.** Compete ao Poder Executivo regulamentar esta Lei, dentro de 120 (cento e vinte) dias a contar da data de sua publicação.
 

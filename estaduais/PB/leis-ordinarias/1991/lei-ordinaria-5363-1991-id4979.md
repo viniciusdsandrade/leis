@@ -21,9 +21,9 @@ Altera dispo sitivo s da Lei nQ 3.358 , de 02.08 .65, modif icada pela Lei nQ 3.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - O item III e alinea s, da Tabel a B, aprova da pela Lei nQ 3.358 , de 02.08 .65, modif icada pela Lei nQ 3.456 , de 31.12. 66 e Lei nQ 4.060, de 17.04 .79, passa a ter a seguin te reda- cão:
+Art. lQ - O item III e alinea s, da Tabel a B, aprova da pela Lei nQ 3.358 , de 02.08 .65, modif icada pela Lei nQ 3.456 , de 31.12. 66 e Lei nQ 4.060, de 17.04 .79, passa a ter a seguin te redacão:
 
-III - As custas calcul adas de acordo com os itens ante- riores , I e II, desta Tabel a, serão atribu idas, na forma e propo r- ções segui ntes:
+III - As custas calcul adas de acordo com os itens anteriores , I e II, desta Tabel a, serão atribu idas, na forma e propo r- ções segui ntes:
 
 a) Fundo Espec ial do Poder Judic iário ••.••• ••••. 75%
 
@@ -47,7 +47,7 @@ f® \_/ f ,• t}/ . / 19 \_\_ 9! NAD OR
 
 -2-
 
-Art. 3Q - As demais percentagens de que tra- tam as letras b, c, d e e, especificadas no item III, da Ta- bela B, serão recolhidas, na forma a ser disciplinada pelos Administradores dos respectivos beneficiários.
+Art. 3Q - As demais percentagens de que tratam as letras b, c, d e e, especificadas no item III, da Tabela B, serão recolhidas, na forma a ser disciplinada pelos Administradores dos respectivos beneficiários.
 
 Art. 4Q - Os valores monetários previstos no
 
@@ -57,11 +57,11 @@ Decreto nQ 13.415, de 05.12.89, ficam atualizados na forma ali disposta, e conve
 
 **Art. 30** - Constituem recursos para o Fundo:
 
-b) Quantias e percentual previsto, respecti- vamente, nas Tabelas A, inciso I a VIII, e B, inciso III, letra a, da Lei no 3.358, de 02.08.65, modificada pela Lei no 3.456, de 31.12.66 e Lei no 4.060, de 17.04.79 (REGIMENTO DE CUSTAS).
+b) Quantias e percentual previsto, respectivamente, nas Tabelas A, inciso I a VIII, e B, inciso III, letra a, da Lei no 3.358, de 02.08.65, modificada pela Lei no 3.456, de 31.12.66 e Lei no 4.060, de 17.04.79 (REGIMENTO DE CUSTAS).
 
 **Art. 60** - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 7Q - Revogam-se as disposições em con- trário.
+Art. 7Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de janeiro de 1991; 1030 da Proclamação da República.
 

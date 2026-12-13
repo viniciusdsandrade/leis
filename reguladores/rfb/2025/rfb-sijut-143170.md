@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143170
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143170/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143170"
-sha256_texto: "e6d9daf4a6fc9ff8182cc160c4c1552f909eb74e7b2895768a625f7ac75dfbd0"
+sha256_texto: "8f8be5d5e6da9ceabc66f67beea726ce8b47eccae4d31828b1689748a6548eca"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98060, de 5 de março de 2025
@@ -86,7 +86,7 @@ Decretos nº 70.235, de 1972, e nº 7.574, de 2011, conforme diretriz estabeleci
 
 17. A Nota Legal nº 6 do Capítulo 39 estabelece o conceito de forma primária:
 
-6.- Na acepção das posições 39.01 a 39.14, a expressão "formas primárias" aplica- se unicamente às seguintes formas:
+6.- Na acepção das posições 39.01 a 39.14, a expressão "formas primárias" aplica-se unicamente às seguintes formas:
 
 a) Líquidos e pastas, incluindo as dispersões (emulsões e suspensões) e as soluções;
 

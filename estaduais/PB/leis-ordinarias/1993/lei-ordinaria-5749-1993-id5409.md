@@ -17,11 +17,11 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.749 , de 09 de junho <le 19 93
 
-Cria a Prefeitura do Centro Adminis- trativo, e dá outras providências.
+Cria a Prefeitura do Centro Administrativo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica criada a Prefeitura do Centro Admi- nistrativo, integrante da estrutura organizacional básica da Secre taria da Administração.
+Art. lQ - Fica criada a Prefeitura do Centro Administrativo, integrante da estrutura organizacional básica da Secre taria da Administração.
 
 Art. 2Q - A Prefeitura do Centro Administrativo tem a seguinte estrutura organizacional básica:
 
@@ -35,7 +35,7 @@ IV - Departamento de Manutenção.
 
 Art. 3Q - Para os efeitos desta Lei, ficam criados no Serviço Civil da Administração Direta do Poder Executivo os car gos comissionados constantes do Anexo Onico a esta Lei.
 
-Art. 4Q - A Prefeitura do Centro Administrativo te- rá sua estrutura, competência dos órgãos e as atr" uições dos res- pectivos dirigentes definidas em Decreto.
+Art. 4Q - A Prefeitura do Centro Administrativo terá sua estrutura, competência dos órgãos e as atr" uições dos respectivos dirigentes definidas em Decreto.
 
 CAE/nvs
 
@@ -45,7 +45,7 @@ t'c-;.\_j{) I 0.ii\_\_J i-,1'3 & D O GOVERNADO &\a!NET:C: cI vi L
 
 -02-
 
-Art. SQ - Para ocorrer com as despesas o- riundas desta Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corrente exercício, crédito especial de até Cr$ 3.000.000.000,00 (três bilhões de cruzeiros).
+Art. SQ - Para ocorrer com as despesas oriundas desta Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corrente exercício, crédito especial de até Cr$ 3.000.000.000,00 (três bilhões de cruzeiros).
 
 Art. 6Q - Esta Lei entra em vigor na data de sua publicação.
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 1060 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 1060 da Proclamação da República.
 
 0-e-- C!CERO DE LUCENA GOVERNADOR EM EX
 

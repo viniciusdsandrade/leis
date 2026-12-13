@@ -35,7 +35,7 @@ PUBLICAD OFCIAL A DA 2 / 1265 Em 23/
 
 - 2 - ministrada em caráter extraordinario.
 
-**Art. 4º** - O corpo administrativo será integrado por um Di- retor, cargo em comissão, Nível F-15; um Secretário, interino, Nível F-12 ; um Tesoureiro, interino, Nível F-14 e de um Bibliotecário-Arquivista, Nível F-11.
+**Art. 4º** - O corpo administrativo será integrado por um Diretor, cargo em comissão, Nível F-15; um Secretário, interino, Nível F-12 ; um Tesoureiro, interino, Nível F-14 e de um Bibliotecário-Arquivista, Nível F-11.
 
 **Art. 5º** - Fica o Govêrno do Estado autorizado a celebrar convênio com a Diocese de Cajazeiras no sentido de o Colégio Estadual de Pom bal funcionar no edifício do Ginásio Diocesano de Pombal, até que seja cons - truida sua sede própria.
 

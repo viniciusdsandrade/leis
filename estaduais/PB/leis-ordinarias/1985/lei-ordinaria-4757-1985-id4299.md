@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.757 , de 29 de de 1985 novembro "Reconhece de Utilidade Pública a SOCIEDADE PARAIBANA DE DERMATOLOGIA E SIFILIGRAFIA, e dá outras providên- cias".
+LEI N.° 4.757 , de 29 de de 1985 novembro "Reconhece de Utilidade Pública a SOCIEDADE PARAIBANA DE DERMATOLOGIA E SIFILIGRAFIA, e dá outras providências".
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art.1º** - Fica reconhecida de Utilidade Pública a SOCIEDA DE PARAIBANA DE DERMATOLOGIA E SIFILIGRAFIA, com sede nesta Capital.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 979 da Proclamação da República JODE CASALHOR JONIOR GOVERMADOR EM EXERCÍCIO Severino Juáivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 979 da Proclamação da República JODE CASALHOR JONIOR GOVERMADOR EM EXERCÍCIO Severino Juáivan Cabral de Souza Secretário do Interior e Justiça
 
 JEECADO NO D. OFICIAL DESTA DATA : 031 12 ./ 1985 HAEPRA TO GIVRNO

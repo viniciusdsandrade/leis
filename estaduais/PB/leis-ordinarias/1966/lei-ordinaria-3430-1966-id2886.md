@@ -21,8 +21,8 @@ LEI N° 3.430 agosto Abre crédito especial pa ra o fim que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA, usando das a - tribuições que lhe confere o art. 33, da Constituição do Estado, combinado com o art. 59, do Ato Institucional nº 2, de 27 de outubro de 1965 e com o art 32, § 39 da Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo Estadual autorizado a a - brir, pela Secretaria da Agricultura, Indústria e Comércio, o crédito especi- al de Cr$ 15.996.000 (quinze milhões novecentos e noventa e seis mil cruzei - ros) para complementação dos recursos destinados à execução do PROGRA - MA DE NUTRIÇÃO E ALIMENTAÇÃO (PINA), segundo Convênio firmado pe - 1o Govêrno do Estado da Paraíba com o Govêrno Federal, a Organização das Nações Unidas para a Agricultura e Alimentação (FAO), a Organização Mun - dial da Saúde (OMS) e o Fundo das Nações Unidas para a Infância (FISI).
+**Art. 19** - Fica o Poder Executivo Estadual autorizado a a - brir, pela Secretaria da Agricultura, Indústria e Comércio, o crédito especial de Cr$ 15.996.000 (quinze milhões novecentos e noventa e seis mil cruzei - ros) para complementação dos recursos destinados à execução do PROGRA - MA DE NUTRIÇÃO E ALIMENTAÇÃO (PINA), segundo Convênio firmado pe - 1o Govêrno do Estado da Paraíba com o Govêrno Federal, a Organização das Nações Unidas para a Agricultura e Alimentação (FAO), a Organização Mun - dial da Saúde (OMS) e o Fundo das Nações Unidas para a Infância (FISI).
 
-**Art. 3º** - A presente Lei entrará em vigor na data de suapu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,19 de 1966; ano 789 da Proclamação da Repúblina. de agosto
+**Art. 3º** - A presente Lei entrará em vigor na data de suapublicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,19 de 1966; ano 789 da Proclamação da Repúblina. de agosto
 
 1 16ął

@@ -29,7 +29,7 @@ IV - A Oeste, com o Município de P assagem , começando na nasc e nte do Riacho
 
 : 05 0 5 9'1 : .~ ..\_\_~ .~
 
-**Art. 29** - O Mun i cípio de Areia de Baraúnas fica integrado à Comarca de Patos . Art . 39 - A instalação do Mon i.cipio dar - se - à em 19 de janeiro, com a posse do Prefeito , Vi- ce-Prefeito e Vereadores, eleitos em ~leito direto e si- multãneo com os demais municípios do País. Art . 49 - Esta Le i entra em vigor na data de sua ~ublicação.
+**Art. 29** - O Mun i cípio de Areia de Baraúnas fica integrado à Comarca de Patos . Art . 39 - A instalação do Mon i.cipio dar - se - à em 19 de janeiro, com a posse do Prefeito , Vice-Prefeito e Vereadores, eleitos em ~leito direto e si- multãneo com os demais municípios do País. Art . 49 - Esta Le i entra em vigor na data de sua ~ublicação.
 
 Art . 59 - Revogam - se as dis~osições em contrá rio.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36774"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36774/36774_texto_integral.pdf"
 sha256_fonte: "43415f2638e1c15ff89984860b727e4a06267f02fae898ee387f21db45d229d6"
-sha256_texto: "9842ed633142d2716149a5a6712a8d7ab2cfc6a1a73016e5c067c14528e7eb9c"
+sha256_texto: "12c1234a59beea221710923d02457f3e29ea589b91e35839c203a8b31a1a8436"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica instituída no âmbito do Município, a Semana de Avaliação Ortopédica da coluna vertebral para os alunos das escolas do ensino fundamental da rede municipal de ensino.
 
-**Parágrafo único** O exame de que trata o caput deste artigo será realizado na primeira semana do ano letivo e integrará o Calendário Oﬁcial de Campinas.
+**Parágrafo único** O exame de que trata o caput deste artigo será realizado na primeira semana do ano letivo e integrará o Calendário Oficial de Campinas.
 
 **Art. 2º** As despesas decorrentes da execução da presente lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento vigente da Secretaria Municipal de Saúde, suplementadas, se necessário.
 

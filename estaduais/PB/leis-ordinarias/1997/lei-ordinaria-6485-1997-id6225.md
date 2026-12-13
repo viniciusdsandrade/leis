@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 **Art. 3°** - Fica a Secretaria de Saúde do Estado da Paraíba autorizada a celebrar convênio com o Ministério da Saúde visando o cumprimento desta Lei.
 
-**Art. 4°** - A assistência do tratamento preventivo aos recém- nascidos será priorizada em todos os níveis e não está sujeita à limitação quantitativa nem a qualquer outra medida que obstacule o atendimento da criança no sistema único de saúde.
+**Art. 4°** - A assistência do tratamento preventivo aos recém-nascidos será priorizada em todos os níveis e não está sujeita à limitação quantitativa nem a qualquer outra medida que obstacule o atendimento da criança no sistema único de saúde.
 
 **Art. 5°** - Esta Lei entrará em vigor na data de sua publicação.
 

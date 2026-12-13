@@ -62,11 +62,11 @@ Foto de capa: Palácio do Congresso Nacional, Brasília/DF. Créditos da foto: A
 
 NOTA À PRESENTE EDIÇÃO
 
-Em 2020, durante a 56ª legislatura, o atual Regimento Comum do Congresso completou 50 anos de vigência. Originalmente aprovado pela Resolução do Congresso Nacional n° 1 de 1970, o texto passou por importantes reformulações no decorrer destas décadas, adaptando-se aos novos cenários jurídicos, políticos e tecnológicos do País, de modo que parte de seus dispositivos foram revogados ou alterados pela Constituição Federal de 1988 e por Resoluções subsequentes. Nesse sentido, o avançar das legislaturas tem demonstrado que o amadurecimento do regramento aplicado ao processo legislativo reflete, em certa medida, o próprio desenvolvimento do Estado de Di- reito, uma vez que dele não escapam as instituições que legitimamente exercem a função de legislar. Um operador do processo legislativo que porventura venha a examinar o primeiro Regimento Comum do Brasil, promulgado na primeira metade do século XIX, poderá testemunhar, nas similaridades que identificar com o Regimento atual, a solidez e a evolução de deter- minados institutos. Já no corpo daquele texto se encontravam dispositi- vos reservados ao regramento de comissões mistas e de tipos de votação — “symbolica” ou nominal. E, muito embora não mais vigore a previsão de que as duas Casas se reúnam em sessão solene para que o imperador preste juramento, o hodierno Congresso Nacional realiza, ainda nos termos regimentais, a sessão solene em que o Presidente da República presta seu compromisso constitucional. No início da 57ª legislatura, a Mesa do Congresso Nacional, valendo-se do disposto no art. 151 do Regimento Comum e aplicando o art. 402 do Regimento Interno do Senado Federal, fez publicar o texto atualizado do Regimento Comum do Congresso Nacional com as alte- rações advindas da Resolução do Congresso Nacional nº 1 de 2021. A consolidação incorporou correções de redação que se provaram necessá- rias, como ajustes de ortografia e paralelismo. Além disso, alinhando- se à modernização promovida no Regimento Interno do Senado Federal por meio da Resolução do Senado Federal nº 39 de 2014, foram adapta- das, no texto do Regimento Comum, todas as referências a avulsos, com
+Em 2020, durante a 56ª legislatura, o atual Regimento Comum do Congresso completou 50 anos de vigência. Originalmente aprovado pela Resolução do Congresso Nacional n° 1 de 1970, o texto passou por importantes reformulações no decorrer destas décadas, adaptando-se aos novos cenários jurídicos, políticos e tecnológicos do País, de modo que parte de seus dispositivos foram revogados ou alterados pela Constituição Federal de 1988 e por Resoluções subsequentes. Nesse sentido, o avançar das legislaturas tem demonstrado que o amadurecimento do regramento aplicado ao processo legislativo reflete, em certa medida, o próprio desenvolvimento do Estado de Direito, uma vez que dele não escapam as instituições que legitimamente exercem a função de legislar. Um operador do processo legislativo que porventura venha a examinar o primeiro Regimento Comum do Brasil, promulgado na primeira metade do século XIX, poderá testemunhar, nas similaridades que identificar com o Regimento atual, a solidez e a evolução de determinados institutos. Já no corpo daquele texto se encontravam dispositivos reservados ao regramento de comissões mistas e de tipos de votação — “symbolica” ou nominal. E, muito embora não mais vigore a previsão de que as duas Casas se reúnam em sessão solene para que o imperador preste juramento, o hodierno Congresso Nacional realiza, ainda nos termos regimentais, a sessão solene em que o Presidente da República presta seu compromisso constitucional. No início da 57ª legislatura, a Mesa do Congresso Nacional, valendo-se do disposto no art. 151 do Regimento Comum e aplicando o art. 402 do Regimento Interno do Senado Federal, fez publicar o texto atualizado do Regimento Comum do Congresso Nacional com as alterações advindas da Resolução do Congresso Nacional nº 1 de 2021. A consolidação incorporou correções de redação que se provaram necessárias, como ajustes de ortografia e paralelismo. Além disso, alinhando- se à modernização promovida no Regimento Interno do Senado Federal por meio da Resolução do Senado Federal nº 39 de 2014, foram adapta- das, no texto do Regimento Comum, todas as referências a avulsos, com
 
 Regimento Comum v
 
-o intuito de deixar claro que tais documentos serão disponibilizados sempre no formato eletrônico. Agora, no 2° biênio da 57ª legislatura, a Mesa disponibiliza esta edição atualizada do Regimento Comum, a qual incorpora as alte- rações promovidas pelas seguintes Resoluções do Congresso Nacional: n° 1 de 2024, que ajustou o período de escolha do Líder da Minoria no Congresso Nacional; nos 1 e 2 de 2025, que aprimoram o rito de apre- sentação e de indicação de emendas parlamentares às leis orçamentárias; e n° 3 de 2025, que institui a Liderança da Oposição no Congresso Na- cional. Compõem este volume, logo após o texto do Regimento Co- mum, os textos atualizados das Resoluções do Congresso Nacional que possuem autonomia temática, além de outras normas que disciplinam matérias da competência do Congresso Nacional.
+o intuito de deixar claro que tais documentos serão disponibilizados sempre no formato eletrônico. Agora, no 2° biênio da 57ª legislatura, a Mesa disponibiliza esta edição atualizada do Regimento Comum, a qual incorpora as alterações promovidas pelas seguintes Resoluções do Congresso Nacional: n° 1 de 2024, que ajustou o período de escolha do Líder da Minoria no Congresso Nacional; nos 1 e 2 de 2025, que aprimoram o rito de apresentação e de indicação de emendas parlamentares às leis orçamentárias; e n° 3 de 2025, que institui a Liderança da Oposição no Congresso Nacional. Compõem este volume, logo após o texto do Regimento Comum, os textos atualizados das Resoluções do Congresso Nacional que possuem autonomia temática, além de outras normas que disciplinam matérias da competência do Congresso Nacional.
 
 Brasília, 31 de julho de 2025.
 
@@ -154,7 +154,7 @@ COMISSÕES PREVISTAS NA CONSTITUIÇÃO FEDERAL
 
 RESOLUÇÃO Nº 3/1990 DO CONGRESSO NACIONAL – Dispõe sobre a Comissão Representativa do Congresso Nacional, a que se refere o § 4º do art. 58 da Constituição. ................................................... 32
 
-RESOLUÇÃO Nº 1/2002 DO CONGRESSO NACIONAL – Dispõe sobre a apreciação, pelo Congresso Nacional, das Medidas Provisórias a que se refere o art. 62 da Constituição Federal, e dá outras providên- cias. .............................................................................................. 35
+RESOLUÇÃO Nº 1/2002 DO CONGRESSO NACIONAL – Dispõe sobre a apreciação, pelo Congresso Nacional, das Medidas Provisórias a que se refere o art. 62 da Constituição Federal, e dá outras providências. .............................................................................................. 35
 
 RESOLUÇÃO Nº 1/2006 DO CONGRESSO NACIONAL – Dispõe sobre a Comissão Mista Permanente a que se refere o § 1º do art. 166 da Constituição, bem como a tramitação das matérias a que se refere o mesmo artigo. ............................................................................ 44
 
@@ -190,7 +190,7 @@ art. 25) .......................................................................
 
 ##### Seção III – Do Comitê de Avaliação da Receita (art. 23) ........................ 54
 
-##### Seção IV – Do Comitê de Avaliação das Informações sobre Obras e Ser- viços com Indícios de Irregularidades Graves (art. 24) ..................... 54
+##### Seção IV – Do Comitê de Avaliação das Informações sobre Obras e Serviços com Indícios de Irregularidades Graves (art. 24) ..................... 54
 
 ##### Seção V – Do Comitê de Admissibilidade de Emendas (art. 25) .............. 55
 
@@ -232,7 +232,7 @@ Regimento Comum ix
 
 ###### Subseção VII – Da Distribuição de Recursos (art. 56 a art. 57) ............... 72
 
-###### Subseção VIII – Das Disposições Gerais sobre as Competências e Atri- buições dos Relatores (art. 58 a art. 60) ...................................... 73
+###### Subseção VIII – Das Disposições Gerais sobre as Competências e Atribuições dos Relatores (art. 58 a art. 60) ...................................... 73
 
 ###### Subseção IX – Dos Relatores Setoriais (art. 61 a art. 64) ....................... 73
 
@@ -250,7 +250,7 @@ art. 78) .......................................................................
 
 ###### Subseção III – Dos Prazos (art. 82) ................................................. 78
 
-#### CAPÍTULO VI – DO PROJETO DE LEI DE DIRETRIZES ORÇA- MENTÁRIAS (art. 83 a art. 92) ................................................... 80
+#### CAPÍTULO VI – DO PROJETO DE LEI DE DIRETRIZES ORÇAMENTÁRIAS (art. 83 a art. 92) ................................................... 80
 
 ##### Seção I – Das Diretrizes Gerais (art. 83) ............................................. 80
 
@@ -290,7 +290,7 @@ art. 91) .......................................................................
 
 x Regimento Comum
 
-#### CAPÍTULO IX – DA APRECIAÇÃO DOS PROJETOS DE LEI DE PLANOS E PROGRAMAS NACIONAIS, REGIONAIS E SETO- RIAIS (art. 113 a art. 114) ........................................................... 88
+#### CAPÍTULO IX – DA APRECIAÇÃO DOS PROJETOS DE LEI DE PLANOS E PROGRAMAS NACIONAIS, REGIONAIS E SETORIAIS (art. 113 a art. 114) ........................................................... 88
 
 ##### Seção I – Das Diretrizes Gerais (art. 113) ........................................... 88
 
@@ -330,11 +330,11 @@ art. 137) ......................................................................
 
 #### CAPÍTULO XIV – DAS DISPOSIÇÕES GERAIS SOBRE EMENDAS (art. 140 a art. 147) ..................................................................... 97
 
-#### CAPÍTULO XV – DO CUMPRIMENTO DAS NORMAS ORÇA- MENTÁRIAS (art. 148) .............................................................. 98
+#### CAPÍTULO XV – DO CUMPRIMENTO DAS NORMAS ORÇAMENTÁRIAS (art. 148) .............................................................. 98
 
 #### CAPÍTULO XVI – DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS (art. 149 a art. 161) ..................................................................... 99
 
-ANEXO I – APRESENTAÇÃO DE EMENDAS DE CO- MISSÃO PERMANENTE AO PLOA ................................. 101
+ANEXO I – APRESENTAÇÃO DE EMENDAS DE COMISSÃO PERMANENTE AO PLOA ................................. 101
 
 ANEXO II – ALTERAÇÃO DE PROGRAMAÇÃO DE
 
@@ -344,15 +344,15 @@ Regimento Comum xi
 
 ANEXO III – INDICAÇÃO DE BENEFICIÁRIOS DE
 
-EMENDAS ÀS COMISSÕES PERMANENTES POR LIDE- RANÇAS PARTIDÁRIAS ................................................. 103
+EMENDAS ÀS COMISSÕES PERMANENTES POR LIDERANÇAS PARTIDÁRIAS ................................................. 103
 
 ANEXO IV – INDICAÇÃO DE BENEFICIÁRIOS DE
 
 EMENDAS DE COMISSÃO PERMANENTE .................... 104
 
-ANEXO V – ALTERAÇÃO DE INDICAÇÃO DE BENEFI- CIÁRIOS DE EMENDAS DE COMISSÃO PERMANEN- TE ................................................................................... 105
+ANEXO V – ALTERAÇÃO DE INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS DE COMISSÃO PERMANENTE ................................................................................... 105
 
-ANEXO VI – APRESENTAÇÃO DE EMENDAS DE BAN- CADA ESTADUAL AO PLOA ......................................... 106
+ANEXO VI – APRESENTAÇÃO DE EMENDAS DE BANCADA ESTADUAL AO PLOA ......................................... 106
 
 ANEXO VII – ALTERAÇÃO DE PROGRAMAÇÃO DE
 
@@ -362,7 +362,7 @@ ANEXO VIII – INDICAÇÃO DE BENEFICIÁRIOS DE
 
 EMENDAS DE BANCADA ESTADUAL .......................... 108
 
-ANEXO IX – ALTERAÇÃO DE INDICAÇÃO DE BENEFI- CIÁRIOS DE EMENDAS DE BANCADA ESTADUAL ...... 109
+ANEXO IX – ALTERAÇÃO DE INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS DE BANCADA ESTADUAL ...... 109
 
 ## PARTE III
 
@@ -370,7 +370,7 @@ OUTRAS RESOLUÇÕES
 
 RESOLUÇÃO Nº 1/1989 DO CONGRESSO NACIONAL – Dispõe sobre a apreciação, pelo Congresso Nacional, das medidas provisórias a que se refere o art. 62 da Constituição Federal. ............................ 112
 
-RESOLUÇÃO Nº 2/1999 DO CONGRESSO NACIONAL – Institui o Diploma do Mérito Educativo Darcy Ribeiro e dá outras providên- cias. ............................................................................................ 117
+RESOLUÇÃO Nº 2/1999 DO CONGRESSO NACIONAL – Institui o Diploma do Mérito Educativo Darcy Ribeiro e dá outras providências. ............................................................................................ 117
 
 RESOLUÇÃO Nº 2/2006 DO CONGRESSO NACIONAL – Ratifica o Estatuto do Fórum Parlamentar Ibero-Americano. ..................... 118
 
@@ -378,7 +378,7 @@ ANEXO – II FORO PARLAMENTAR IBEROAMERICA- NO .................................
 
 xii Regimento Comum
 
-RESOLUÇÃO Nº 2/2007 DO CONGRESSO NACIONAL – Cria a Co- missão Mista Representativa do Congresso Nacional no Fórum In- terparlamentar das Américas - FIPA. .......................................... 123
+RESOLUÇÃO Nº 2/2007 DO CONGRESSO NACIONAL – Cria a Comissão Mista Representativa do Congresso Nacional no Fórum Interparlamentar das Américas - FIPA. .......................................... 123
 
 RESOLUÇÃO Nº 4/2008 DO CONGRESSO NACIONAL – Cria, no âmbito do Congresso Nacional, Comissão Mista Permanente sobre Mudanças Climáticas - CMMC. ................................................... 124
 
@@ -402,7 +402,7 @@ art. 10) .......................................................................
 
 #### CAPÍTULO VI – DISPOSIÇÕES FINAIS (art. 13 a art. 14) .............. 128
 
-RESOLUÇÃO Nº 1/2011 DO CONGRESSO NACIONAL – Dispõe sobre a Representação Brasileira no Parlamento do Mercosul, sua compo- sição, organização e competências. .............................................. 129
+RESOLUÇÃO Nº 1/2011 DO CONGRESSO NACIONAL – Dispõe sobre a Representação Brasileira no Parlamento do Mercosul, sua composição, organização e competências. .............................................. 129
 
 #### CAPÍTULO I – DAS DISPOSIÇÕES GERAIS (art. 1º a art. 2º) ......... 129
 
@@ -414,7 +414,7 @@ RESOLUÇÃO Nº 1/2011 DO CONGRESSO NACIONAL – Dispõe sobre a Representação
 
 RESOLUÇÃO Nº 2/2013 DO CONGRESSO NACIONAL – Dispõe sobre a Comissão Mista de Controle das Atividades de Inteligência (CCAI), comissão permanente do Congresso Nacional, órgão de controle e fiscalização externos da atividade de inteligência, previsto no art. 6º da Lei nº 9.883, de 7 de dezembro de 1999. ............................... 135
 
-#### CAPÍTULO I – DO OBJETIVO E DAS COMPETÊNCIAS DA CO- MISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTE- LIGÊNCIA (art. 1º a art. 6º) ...................................................... 135
+#### CAPÍTULO I – DO OBJETIVO E DAS COMPETÊNCIAS DA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA (art. 1º a art. 6º) ...................................................... 135
 
 Regimento Comum xiii
 
@@ -428,7 +428,7 @@ CAPÍTULO II – DA COMPOSIÇÃO E DAS REGRAS SUBSIDIÁRIAS A SEREM APLICADAS AO
 
 ##### Seção II – Das Regras Subsidiárias Aplicáveis aos Trabalhos da CCAI (art. 8º) ................................................................................ 140
 
-CAPÍTULO III – DAS MATÉRIAS A SEREM APRECIADAS PELA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA E DOS PROCEDIMENTOS A SEREM ADOTA- DOS DAS MATÉRIAS A SEREM APRECIADAS PELA CCAI (art. 9º) .................................................................................... 140
+CAPÍTULO III – DAS MATÉRIAS A SEREM APRECIADAS PELA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA E DOS PROCEDIMENTOS A SEREM ADOTADOS DAS MATÉRIAS A SEREM APRECIADAS PELA CCAI (art. 9º) .................................................................................... 140
 
 #### CAPÍTULO IV – DOS RELATÓRIOS SOBRE AS ATIVIDADES DE INTELIGÊNCIA E CONTRAINTELIGÊNCIA (art. 10 a
 
@@ -438,11 +438,11 @@ art. 13) .......................................................................
 
 ##### Seção II – Dos Relatórios produzidos pela CCAI (art. 12 a art. 13) ........ 142
 
-#### CAPÍTULO V – DOS PROCEDIMENTOS ESPECÍFICOS DA CO- MISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTE- LIGÊNCIA (art. 14 a art. 29) ..................................................... 143
+#### CAPÍTULO V – DOS PROCEDIMENTOS ESPECÍFICOS DA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA (art. 14 a art. 29) ..................................................... 143
 
 ##### Seção I – Das Regras de Segurança no Manuseio e Trato das Informações Sigilosas (art. 14 a art. 15) ........................................................ 143
 
-Seção II – Das Regras Relativas aos Requerimentos de Informação Enca- minhados à CCAI por Qualquer Membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional (art. 16 a art. 20) ............................................................................... 144
+Seção II – Das Regras Relativas aos Requerimentos de Informação Encaminhados à CCAI por Qualquer Membro ou Comissão da Câmara dos Deputados, do Senado Federal ou do Congresso Nacional (art. 16 a art. 20) ............................................................................... 144
 
 ##### Seção III – Dos Procedimentos Relativos aos Fatos Ilícitos Apurados pela CCAI no Exercício de suas Competências. (art. 21) ....................... 146
 
@@ -476,7 +476,7 @@ RESOLUÇÃO Nº 2/2014 DO CONGRESSO NACIONAL – Dispõe sobre a Comissão Mista
 
 #### CAPÍTULO IV – DOS TRABALHOS (art. 9º a art. 18) .................... 154
 
-ANEXO – ESTATUTO DA ASSEMBLEIA PARLAMENTAR DA COMUNIDADE DOS PAÍSES DE LÍNGUA PORTUGUE- SA ................................................................................... 156
+ANEXO – ESTATUTO DA ASSEMBLEIA PARLAMENTAR DA COMUNIDADE DOS PAÍSES DE LÍNGUA PORTUGUESA ................................................................................... 156
 
 ## PARTE IV
 
@@ -514,9 +514,9 @@ DECRETO LEGISLATIVO Nº 408/2006 – Aprova o texto do Protocolo Constitutivo do
 
 ATO CONJUNTO DO PRESIDENTE DO SENADO FEDERAL E DO PRESIDENTE DA CÂMARA DOS DEPUTADOS Nº 2/2001 – .... 180
 
-ATO CONJUNTO DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL E DA SECRETARIA-GERAL DA CÂMARA DOS DEPU- TADOS Nº 1/2018 – Institui a identificação unificada das propo- sições legislativas sujeitas a tramitação bicameral, a partir da 56ª Legislatura. ................................................................................. 182
+ATO CONJUNTO DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL E DA SECRETARIA-GERAL DA CÂMARA DOS DEPUTADOS Nº 1/2018 – Institui a identificação unificada das proposições legislativas sujeitas a tramitação bicameral, a partir da 56ª Legislatura. ................................................................................. 182
 
-ATO CONJUNTO DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL E DA SECRETARIA-GERAL DA CÂMARA DOS DEPU- TADOS Nº 1/2025 – Dispõe sobre a utilização do LexEdit para ela- boração de requerimentos de destaque a vetos no âmbito do Con- gresso Nacional. .......................................................................... 184
+ATO CONJUNTO DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL E DA SECRETARIA-GERAL DA CÂMARA DOS DEPUTADOS Nº 1/2025 – Dispõe sobre a utilização do LexEdit para elaboração de requerimentos de destaque a vetos no âmbito do Congresso Nacional. .......................................................................... 184
 
 xvi Regimento Comum
 
@@ -530,7 +530,7 @@ art. 6º) ......................................................................
 
 #### CAPÍTULO III – COMPETÊNCIAS (art. 7º a art. 8º) ...................... 187
 
-ATO DA MESA DO SENADO FEDERAL Nº 1/2013 – Aprova o Regi- mento Interno do Conselho de Comunicação Social do Congresso Nacional. .................................................................................... 189
+ATO DA MESA DO SENADO FEDERAL Nº 1/2013 – Aprova o Regimento Interno do Conselho de Comunicação Social do Congresso Nacional. .................................................................................... 189
 
 ANEXO – Regimento Interno do Conselho de Comunicação Social do Congresso Nacional ........................................... 190
 
@@ -540,7 +540,7 @@ ANEXO – Regimento Interno do Conselho de Comunicação Social do Congresso Nac
 
 #### CAPÍTULO II – Do Período e do Local de Reuniões (art. 2º) ........... 190
 
-### TÍTULO II – DAS ATRIBUIÇÕES DO CONSELHO DE COMUNI- CAÇÃO SOCIAL (art. 3º a art. 6º) .................................................. 190
+### TÍTULO II – DAS ATRIBUIÇÕES DO CONSELHO DE COMUNICAÇÃO SOCIAL (art. 3º a art. 6º) .................................................. 190
 
 ### TÍTULO III – DOS MEMBROS DO CONSELHO DE COMUNICAÇÃO SOCIAL (art. 7º a art. 16) ............................................................... 193
 
@@ -590,11 +590,11 @@ art. 30) .......................................................................
 
 ### TÍTULO VIII – DISPOSIÇÕES FINAIS (art. 51 a art. 53) ..................... 204
 
-DECISÃO DA PRESIDÊNCIA, DE 11 DE NOVEMBRO DE 1991 – Dispõe sobre a criação e o funcionamento de Comissões Mistas Es- peciais do Congresso Nacional. ................................................... 205
+DECISÃO DA PRESIDÊNCIA, DE 11 DE NOVEMBRO DE 1991 – Dispõe sobre a criação e o funcionamento de Comissões Mistas Especiais do Congresso Nacional. ................................................... 205
 
 DECISÃO DAS MESAS DO SENADO FEDERAL E DA CÂMARA DOS DEPUTADOS, DE 31 DE AGOSTO DE 1993 – Dispõe sobre a composição da Mesa do Congresso Nacional. .............................. 206
 
-INSTRUÇÃO NORMATIVA DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL Nº 12/2019 – Dispõe sobre os procedimen- tos de cadastro e registro de tramitação de requerimentos e expedien- tes, tais como avisos, mensagens e ofícios, no Plenário, Secretarias das Comissões e dos Órgãos e Conselhos do Senado Federal e do Congresso Nacional. ................................................................... 208
+INSTRUÇÃO NORMATIVA DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL Nº 12/2019 – Dispõe sobre os procedimentos de cadastro e registro de tramitação de requerimentos e expedientes, tais como avisos, mensagens e ofícios, no Plenário, Secretarias das Comissões e dos Órgãos e Conselhos do Senado Federal e do Congresso Nacional. ................................................................... 208
 
 DECRETO Nº 70.274, DE 9 DE MARÇO DE 1972 (ARTS. 1º; 25, III; 30; 31; 37 E 38) – Aprova as normas do cerimonial público e a ordem geral de precedência. ................................................................... 211
 
@@ -606,7 +606,7 @@ xviii Regimento Comum
 
 DECRETO Nº 6.105, DE 30 DE ABRIL DE 2007 – Promulga o Protocolo Constitutivo do Parlamento do Mercosul, aprovado pela Decisão nº 23/05, do Conselho do Mercado Comum, assinado pelos Governos da República Federativa do Brasil, da República Argentina, da República do Paraguai e da República Oriental do Uruguai, em Montevidéu. ................................................................................ 213
 
-ANEXO – PROTOCOLO CONSTITUTIVO DO PARLAMEN- TO DO MERCOSUL ........................................................ 214
+ANEXO – PROTOCOLO CONSTITUTIVO DO PARLAMENTO DO MERCOSUL ........................................................ 214
 
 ## PARTE V
 
@@ -680,7 +680,7 @@ XI – elaborar ou reformar o Regimento Comum (art. 57, § 3º, II,
 
 Sessões Conjuntas Sessões Conjuntas da Constituição); e
 
-XII – atender aos demais casos previstos na Constituição e neste Regi- mento.
+XII – atender aos demais casos previstos na Constituição e neste Regimento.
 
 **§ 1º** Por proposta das Mesas da Câmara dos Deputados e do Senado Federal, poderão ser realizadas sessões destinadas a homenagear Chefes de Estados estrangeiros e comemorativas de datas nacionais. 12
 
@@ -700,7 +700,7 @@ Líderes Líderes
 
 **§ 2º** O Líder do Governo poderá indicar até 18 (dezoito) Vice-Líderes dentre os integrantes das representações partidárias que apoiem o governo.
 
-**§ 3º** Os Líderes dos partidos que elegerem as duas maiores bancadas no Se- nado Federal e na Câmara dos Deputados e que expressarem, em relação ao governo, posição diversa da maioria, indicarão Congressistas para exercer a função de Líder da Minoria no Congresso Nacional. 14
+**§ 3º** Os Líderes dos partidos que elegerem as duas maiores bancadas no Senado Federal e na Câmara dos Deputados e que expressarem, em relação ao governo, posição diversa da maioria, indicarão Congressistas para exercer a função de Líder da Minoria no Congresso Nacional. 14
 
 12 Remissão expressa em: art. 1º, § 2º. 13 O presidente na Mesa do Congresso Nacional será substituído pelo 1º Vice-Presidente da Câ-
 
@@ -714,17 +714,17 @@ Regimento Comum 3
 
 **§ 5º** O Líder da Minoria poderá indicar 18 (dezoito) Vice-Líderes dentre os integrantes das representações partidárias que integrem a Minoria no Senado Federal e na Câmara dos Deputados.
 
-**§ 6º** Para efeito desta Resolução, entende-se por Maioria e Minoria o dis- posto nos arts. 65, §§ 1º e 2º, do Regimento Interno do Senado Federal, e 13 do Regimento Interno da Câmara dos Deputados.
+**§ 6º** Para efeito desta Resolução, entende-se por Maioria e Minoria o disposto nos arts. 65, §§ 1º e 2º, do Regimento Interno do Senado Federal, e 13 do Regimento Interno da Câmara dos Deputados.
 
 **§ 7º** As representações partidárias ou os blocos parlamentares de oposição Líderes ao governo federal na Câmara dos Deputados e no Senado Federal poderão Líderes constituir Liderança da Oposição no Congresso Nacional, com as mesmas prerrogativas da Liderança do Governo.
 
 **§ 8º** O Líder da Oposição no Congresso Nacional será indicado pelo bloco
 
-Comissões Mistas Comissões Mistas parlamentar ou pela representação partidária com maior número de represen- tantes que faça oposição ao governo, de forma alternada, de 2 (dois) em 2 (dois) anos, entre Senadores e Deputados Federais.
+Comissões Mistas Comissões Mistas parlamentar ou pela representação partidária com maior número de representantes que faça oposição ao governo, de forma alternada, de 2 (dois) em 2 (dois) anos, entre Senadores e Deputados Federais.
 
 **§ 9º** A estrutura de apoio para funcionamento da liderança ficará a cargo da Casa a que pertencer o parlamentar.
 
-**Art. 5º** Aos Líderes, além de outras atribuições regimentais, compete a indi- cação dos representantes de seu Partido nas Comissões.
+**Art. 5º** Aos Líderes, além de outras atribuições regimentais, compete a indicação dos representantes de seu Partido nas Comissões.
 
 **Art. 6º** Ao Líder é lícito usar da palavra, uma única vez, em qualquer fase da sessão, pelo prazo máximo de 5 (cinco) minutos, para comunicação urgente.
 
@@ -734,7 +734,7 @@ Comissões Mistas Comissões Mistas parlamentar ou pela representação partidá
 
 ### TÍTULO III DAS COMISSÕES MISTAS
 
-**Art. 9º** Os membros das Comissões Mistas do Congresso Nacional serão de- signados pelo Presidente do Senado mediante indicação das lideranças. 15
+**Art. 9º** Os membros das Comissões Mistas do Congresso Nacional serão designados pelo Presidente do Senado mediante indicação das lideranças. 15
 
 15 De acordo com o art. 57, § 5º , da Constituição Federal de 1988, a Mesa do Congresso Nacional
 
@@ -744,25 +744,25 @@ Comissões Mistas Comissões Mistas parlamentar ou pela representação partidá
 
 **§ 1º** Se os Líderes não fizerem a indicação, a escolha caberá ao Presidente.
 
-**§ 2º** O calendário para a tramitação de matéria sujeita ao exame das Co- missões Mistas deverá constar das Ordens do Dia do Senado e da Câmara dos Deputados.
+**§ 2º** O calendário para a tramitação de matéria sujeita ao exame das Comissões Mistas deverá constar das Ordens do Dia do Senado e da Câmara dos Deputados.
 
 **§ 3º** (Revogado pela Constituição Federal de 1988).
 
 **Art. 10.** As Comissões Mistas, ressalvado o disposto no parágrafo único do
 
-art. 21 e no art. 90, compor-se-ão de 11 (onze) Senadores e 11 (onze) Deputa- dos, obedecido o critério da proporcionalidade partidária, incluindo-se sempre um representante da Minoria, se a proporcionalidade não lhe der represen- tação.
+art. 21 e no art. 90, compor-se-ão de 11 (onze) Senadores e 11 (onze) Deputados, obedecido o critério da proporcionalidade partidária, incluindo-se sempre um representante da Minoria, se a proporcionalidade não lhe der representação.
 
 **§ 1º** Os Líderes poderão indicar substitutos nas Comissões Mistas, mediante ofício ao Presidente do Senado, que fará a respectiva designação. 16
 
 **§ 2º** As Comissões Mistas reunir-se-ão dentro de 48 (quarenta e oito) horas de sua constituição, sob a presidência do mais idoso de seus componentes,
 
-Comissões Mistas Comissões Mistas para a eleição do Presidente e do Vice-Presidente, sendo, em seguida, designa- do, pelo Presidente eleito, um funcionário do Senado Federal ou da Câmara dos Deputados para secretariá-la.
+Comissões Mistas Comissões Mistas para a eleição do Presidente e do Vice-Presidente, sendo, em seguida, designado, pelo Presidente eleito, um funcionário do Senado Federal ou da Câmara dos Deputados para secretariá-la.
 
 **§ 3º** Ao Presidente da Comissão Mista compete designar o Relator da matéria sujeita ao seu exame.
 
 **Art. 10-A.** O número de membros das comissões mistas estabelecido neste Regimento, nas resoluções que o integram e no respectivo ato de criação é acrescido de mais uma vaga na composição destinada a cada uma das Casas do Congresso Nacional, que será preenchida em rodízio, exclusivamente, pelas bancadas minoritárias que não alcancem, no cálculo da proporcionalidade partidária, número suficiente para participarem das referidas comissões.
 
-**Art. 10-B.** As Comissões Mistas Especiais, criadas por determinação constitu- cional, poderão ter membros suplentes, Deputados e Senadores, por designação do Presidente do Senado Federal, em número não superior à metade de sua composição. 17
+**Art. 10-B.** As Comissões Mistas Especiais, criadas por determinação constitucional, poderão ter membros suplentes, Deputados e Senadores, por designação do Presidente do Senado Federal, em número não superior à metade de sua composição. 17
 
 16 De acordo com o art. 57, § 5º , da Constituição Federal de 1988, a Mesa do Congresso Nacional
 
@@ -772,31 +772,31 @@ pág. 4505.
 
 Regimento Comum 5
 
-**Art. 11.** Perante a Comissão, no prazo de 8 (oito) dias a partir de sua instalação, o Congressista poderá apresentar emendas que deverão, em seguida, ser des- pachadas pelo Presidente.
+**Art. 11.** Perante a Comissão, no prazo de 8 (oito) dias a partir de sua instalação, o Congressista poderá apresentar emendas que deverão, em seguida, ser despachadas pelo Presidente.
 
 **§ 1º** Não serão aceitas emendas que contrariem o disposto no art. 63 da Constituição.
 
-**§ 2º** Nas 24 (vinte e quatro) horas seguintes a partir do despacho do Presi- dente, o autor de emenda não aceita poderá, com apoiamento de 6 (seis) membros da Comissão, no mínimo, recorrer da decisão da Presidência para a Comissão.
+**§ 2º** Nas 24 (vinte e quatro) horas seguintes a partir do despacho do Presidente, o autor de emenda não aceita poderá, com apoiamento de 6 (seis) membros da Comissão, no mínimo, recorrer da decisão da Presidência para a Comissão.
 
 **§ 3º** A Comissão decidirá por maioria simples em reunião que se realizará, por convocação do Presidente, imediatamente após o decurso do prazo fixado para interposição do recurso.
 
-**Art. 12.** Os trabalhos da Comissão Mista somente serão iniciados com a pre- sença mínima do terço de sua composição.
+**Art. 12.** Os trabalhos da Comissão Mista somente serão iniciados com a presença mínima do terço de sua composição.
 
 Comissões Mistas Comissões Mistas
 
-**Art. 13.** Apresentado o parecer, qualquer membro da Comissão Mista poderá discuti-lo pelo prazo máximo de 15 (quinze) minutos, uma única vez, permi- tido ao Relator usar da palavra, em último lugar, pelo prazo de 30 (trinta) mi- nutos.
+**Art. 13.** Apresentado o parecer, qualquer membro da Comissão Mista poderá discuti-lo pelo prazo máximo de 15 (quinze) minutos, uma única vez, permitido ao Relator usar da palavra, em último lugar, pelo prazo de 30 (trinta) minutos.
 
-**Parágrafo único.** O parecer do Relator será conclusivo e conterá, obrigato- riamente, a sua fundamentação.
+**Parágrafo único.** O parecer do Relator será conclusivo e conterá, obrigatoriamente, a sua fundamentação.
 
 **Art. 14.** A Comissão Mista deliberará por maioria de votos, presente a maioria de seus membros, tendo o Presidente somente voto de desempate.
 
-**Parágrafo único.** Nas deliberações da Comissão Mista, tomar-se-ão, em separado, os votos dos membros do Senado Federal e da Câmara dos Deputa- dos, sempre que não haja paridade numérica em sua composição.
+**Parágrafo único.** Nas deliberações da Comissão Mista, tomar-se-ão, em separado, os votos dos membros do Senado Federal e da Câmara dos Deputados, sempre que não haja paridade numérica em sua composição.
 
 **Art. 15.** O parecer da Comissão, sempre que possível, consignará o voto dos seus membros, em separado, vencido, com restrições ou pelas conclusões. 18
 
 **Parágrafo único.** Serão considerados favoráveis os votos pelas conclusões e os com restrições.
 
-**Art. 16.** O parecer da Comissão poderá concluir pela aprovação total ou par- cial, ou rejeição da matéria, bem como pela apresentação de substitutivo,
+**Art. 16.** O parecer da Comissão poderá concluir pela aprovação total ou parcial, ou rejeição da matéria, bem como pela apresentação de substitutivo,
 
 emendas e subemendas.
 
@@ -806,19 +806,19 @@ emendas e subemendas.
 
 **Parágrafo único.** O parecer no sentido do arquivamento da proposição será considerado pela rejeição.
 
-**Art. 17.** A Comissão deverá sempre se pronunciar sobre o mérito da propo- sição principal e das emendas, ainda quando decidir pela inconstitucionalidade daquela.
+**Art. 17.** A Comissão deverá sempre se pronunciar sobre o mérito da proposição principal e das emendas, ainda quando decidir pela inconstitucionalidade daquela.
 
-**Art. 18.** O parecer da Comissão deverá ser publicado no Diário do Congresso Nacional e em avulsos eletrônicos destinados à distribuição aos Congressis- tas. 19
+**Art. 18.** O parecer da Comissão deverá ser publicado no Diário do Congresso Nacional e em avulsos eletrônicos destinados à distribuição aos Congressistas. 19
 
-**Art. 19.** Das reuniões das Comissões Mistas lavrar-se-ão atas, que serão sub- metidas à sua apreciação. 20
+**Art. 19.** Das reuniões das Comissões Mistas lavrar-se-ão atas, que serão submetidas à sua apreciação. 20
 
-**Art. 20.** Esgotado o prazo destinado aos trabalhos da Comissão, sem a apre- sentação do parecer, este deverá ser proferido oralmente, em plenário, por ocasião da discussão da matéria.
+**Art. 20.** Esgotado o prazo destinado aos trabalhos da Comissão, sem a apresentação do parecer, este deverá ser proferido oralmente, em plenário, por ocasião da discussão da matéria.
 
 **Art. 21.** As Comissões Parlamentares Mistas de Inquérito serão criadas em
 
 Comissões Mistas Comissões Mistas sessão conjunta, sendo automática a sua instituição se requerida por 1/3 (um terço) dos membros da Câmara dos Deputados mais 1/3 (um terço) dos membros do Senado Federal. 21
 
-**Parágrafo único.** As Comissões Parlamentares Mistas de Inquérito terão o número de membros fixado no ato da sua criação, devendo ser igual a partici- pação de Deputados e Senadores, obedecido o princípio da proporcionalidade
+**Parágrafo único.** As Comissões Parlamentares Mistas de Inquérito terão o número de membros fixado no ato da sua criação, devendo ser igual a participação de Deputados e Senadores, obedecido o princípio da proporcionalidade
 
 Ordem dos Trabalhos Ordem dos Trabalhos partidária.
 
@@ -840,7 +840,7 @@ Regimento Comum 7
 
 **Parágrafo único.** Se o término do tempo da sessão ocorrer quando iniciada uma votação, esta será ultimada independentemente de pedido de prorrogação.
 
-**Art. 23.** Ouvido o Plenário, o prazo de duração da sessão poderá ser prorro- gado:
+**Art. 23.** Ouvido o Plenário, o prazo de duração da sessão poderá ser prorrogado:
 
 I – por proposta do Presidente;
 
@@ -848,7 +848,7 @@ II – a requerimento de qualquer Congressista.
 
 **§ 1º** Se houver orador na tribuna, o Presidente o interromperá para consulta ao Plenário sobre a prorrogação.
 
-**§ 2º** A prorrogação será sempre por prazo fixo que não poderá ser restrin- gido, salvo por falta de matéria a tratar ou de número para o prosseguimento da sessão.
+**§ 2º** A prorrogação será sempre por prazo fixo que não poderá ser restringido, salvo por falta de matéria a tratar ou de número para o prosseguimento da sessão.
 
 **§ 3º** Antes de terminada uma prorrogação poderá ser requerida outra.
 
@@ -870,7 +870,7 @@ Ordem dos Trabalhos Ordem dos Trabalhos funcionários em serviço no plenário e
 
 **§ 3º** Na discussão da proposta e no encaminhamento da votação, poderão usar da palavra 4 (quatro) oradores, em grupo de 2 (dois) membros de cada Casa, preferentemente de partidos diversos, pelo prazo de 10 (dez) minutos na discussão, reduzido para 5 (cinco) minutos no encaminhamento da votação.
 
-**§ 4º** Na sessão secreta, antes de se iniciarem os trabalhos, o Presidente de- terminará a saída, do plenário, tribunas, galerias e demais dependências, de todas as pessoas estranhas, inclusive funcionários.
+**§ 4º** Na sessão secreta, antes de se iniciarem os trabalhos, o Presidente determinará a saída, do plenário, tribunas, galerias e demais dependências, de todas as pessoas estranhas, inclusive funcionários.
 
 8 Regimento Comum
 
@@ -880,17 +880,17 @@ Ordem dos Trabalhos Ordem dos Trabalhos funcionários em serviço no plenário e
 
 **Art. 29.** À hora do início da sessão, o Presidente e os demais membros da Mesa ocuparão os respectivos lugares; havendo número regimental, será anunciada a abertura dos trabalhos.
 
-**§ 1º** Não havendo número, o Presidente aguardará, pelo prazo máximo de 30 (trinta) minutos, a complementação do quorum; decorrido o prazo e per- sistindo a falta de número, a sessão não se realizará.
+**§ 1º** Não havendo número, o Presidente aguardará, pelo prazo máximo de 30 (trinta) minutos, a complementação do quorum; decorrido o prazo e persistindo a falta de número, a sessão não se realizará.
 
 **§ 2º** No curso da sessão, verificada a presença de Senadores e de Deputados em número inferior ao mínimo fixado no art. 28, o Presidente encerrará os trabalhos, ex-officio ou por provocação de qualquer Congressista. 23
 
-**Art. 30.** Uma vez aberta a sessão, o 1º Secretário procederá à leitura do expe- diente.
+**Art. 30.** Uma vez aberta a sessão, o 1º Secretário procederá à leitura do expediente.
 
 **§ 1º** A ata da sessão, salvo o disposto no § 5º do art. 27, será a constante do Diário do Congresso Nacional, na qual serão consignados, com fidelidade, pelo apanhamento taquigráfico, os debates, as deliberações tomadas e demais
 
 Ordem dos Trabalhos Ordem dos Trabalhos ocorrências. 24
 
-**§ 2º** As questões de ordem e pedidos de retificação sobre a ata serão decidi- dos pelo Presidente.
+**§ 2º** As questões de ordem e pedidos de retificação sobre a ata serão decididos pelo Presidente.
 
 **Art. 31.** A primeira meia hora da sessão será destinada aos oradores inscritos que poderão usar da palavra pelo prazo de 5 (cinco) minutos improrrogáveis.
 
@@ -904,11 +904,11 @@ Regimento Comum 9
 
 **Art. 33.** Os avulsos eletrônicos das matérias constantes da Ordem do Dia serão distribuídos aos Congressistas com a antecedência mínima de 24 (vinte e quatro) horas. 25
 
-**Art. 34.** Na organização da Ordem do Dia, as proposições em votação prece- derão as em discussão.
+**Art. 34.** Na organização da Ordem do Dia, as proposições em votação precederão as em discussão.
 
 **Parágrafo único.** A inversão da Ordem do Dia poderá ser autorizada pelo Plenário, por proposta da Presidência ou a requerimento de Líder.
 
-**Art. 35.** Na Ordem do Dia, estando o projeto em fase de votação, e não haven- do número para as deliberações, passar-se-á à matéria seguinte em discussão.
+**Art. 35.** Na Ordem do Dia, estando o projeto em fase de votação, e não havendo número para as deliberações, passar-se-á à matéria seguinte em discussão.
 
 **§ 1º** Esgotada a matéria em discussão, e persistindo a falta de quorum para as deliberações, a Presidência poderá suspender a sessão, por prazo não superior a 30 (trinta) minutos, ou conceder a palavra a Congressista que dela queira fazer uso, salvo o disposto no § 2º do art. 29.
 
@@ -924,9 +924,9 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 **Parágrafo único.** Arguida, pela Comissão Mista, a inconstitucionalidade da proposição, a discussão e votação dessa preliminar antecederão a apreciação da matéria.
 
-**Art. 38.** Na discussão, os oradores falarão na ordem de inscrição, pelo prazo máximo de 20 (vinte) minutos, concedendo-se a palavra, de preferência, alter- nadamente, a Congressistas favoráveis e contrários à matéria.
+**Art. 38.** Na discussão, os oradores falarão na ordem de inscrição, pelo prazo máximo de 20 (vinte) minutos, concedendo-se a palavra, de preferência, alternadamente, a Congressistas favoráveis e contrários à matéria.
 
-**Art. 39.** A discussão se encerrará após falar o último orador inscrito. Se, após o término do tempo da sessão, ainda houver inscrições a atender, será convo- cada outra, ao fim da qual estará a discussão automaticamente encerrada.
+**Art. 39.** A discussão se encerrará após falar o último orador inscrito. Se, após o término do tempo da sessão, ainda houver inscrições a atender, será convocada outra, ao fim da qual estará a discussão automaticamente encerrada.
 
 25 A respeito da publicação de avulsos, ver Instrução Normativa da Secretaria-Geral da Mesa nº
 
@@ -936,15 +936,15 @@ de 1988.
 
 10 Regimento Comum
 
-**§ 1º** A discussão poderá ser encerrada a requerimento escrito de Líder ou de 10 (dez) membros de cada Casa, após falarem, no mínimo, 4 (quatro) Sena- dores e 6 (seis) Deputados. 27
+**§ 1º** A discussão poderá ser encerrada a requerimento escrito de Líder ou de 10 (dez) membros de cada Casa, após falarem, no mínimo, 4 (quatro) Senadores e 6 (seis) Deputados. 27
 
 **§ 2º** Após falar o último orador inscrito, ou antes da votação do requerimento mencionado no § 1º, ao Relator é lícito usar da palavra pelo prazo máximo de 20 (vinte) minutos.
 
 **Art. 40.** Não será admitido requerimento de adiamento de discussão, podendo, entretanto, ser adiada a votação, no máximo por 48 (quarenta e oito) horas, a requerimento de Líder, desde que não seja prejudicada a apreciação da matéria no prazo constitucional.
 
-**Art. 41.** O requerimento apresentado em sessão conjunta não admitirá dis- cussão, podendo ter sua votação encaminhada por 2 (dois) membros de cada Casa, de preferência um favorável e um contrário, pelo prazo máximo de 5 (cinco) minutos cada um.
+**Art. 41.** O requerimento apresentado em sessão conjunta não admitirá discussão, podendo ter sua votação encaminhada por 2 (dois) membros de cada Casa, de preferência um favorável e um contrário, pelo prazo máximo de 5 (cinco) minutos cada um.
 
-**Parágrafo único.** O requerimento sobre proposição constante da Ordem do Dia deverá ser apresentado logo após ser anunciada a matéria a que se refe- rir.
+**Parágrafo único.** O requerimento sobre proposição constante da Ordem do Dia deverá ser apresentado logo após ser anunciada a matéria a que se referir.
 
 **Art. 42.** A retirada de qualquer proposição só poderá ser requerida por seu autor e dependerá de despacho da Presidência. Parágrafo único. Competirá ao Plenário decidir sobre a retirada de proposição com a votação iniciada.
 
@@ -972,7 +972,7 @@ Regimento Comum 11
 
 **§ 1º** Proclamado o resultado da votação de cada Casa, poderá ser feita sua verificação a requerimento de Líder, de 5 (cinco) Senadores ou de 20 (vinte) Deputados.
 
-**§ 2º** Na verificação, proceder-se-á à contagem, por bancada, dos votos fa- voráveis e contrários, anotando os Secretários o resultado de cada fila, a não ser que o requerimento consigne o pedido de imediata votação nominal.
+**§ 2º** Na verificação, proceder-se-á à contagem, por bancada, dos votos favoráveis e contrários, anotando os Secretários o resultado de cada fila, a não ser que o requerimento consigne o pedido de imediata votação nominal.
 
 **§ 3º** Procedida a verificação de votação, e havendo número legal, não será permitida nova verificação antes do decurso de 1 (uma) hora.
 
@@ -988,7 +988,7 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 **§ 1º** Conduzida a urna à Mesa, somente votarão os componentes desta.
 
-**§ 2º** A apuração será feita pela Mesa, cujo Presidente convidará, para escru- tinadores, um Senador e um Deputado, de preferência filiados a partidos políticos diversos.
+**§ 2º** A apuração será feita pela Mesa, cujo Presidente convidará, para escrutinadores, um Senador e um Deputado, de preferência filiados a partidos políticos diversos.
 
 29 Remissão expressa em: art. 106-B.
 
@@ -1004,7 +1004,7 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 **§ 1º** Votar-se-á, em primeiro lugar, o projeto, ressalvados os destaques dele requeridos e as emendas.
 
-**§ 2º** As emendas serão votadas em grupos, conforme tenham parecer favorá- vel ou contrário, ressalvados os destaques e incluídas, entre as de parecer fa- vorável, as da Comissão. Das destacadas, serão votadas inicialmente as supres- sivas, seguindo-se-lhes as substitutivas, as modificativas e as aditivas.
+**§ 2º** As emendas serão votadas em grupos, conforme tenham parecer favorável ou contrário, ressalvados os destaques e incluídas, entre as de parecer favorável, as da Comissão. Das destacadas, serão votadas inicialmente as supres- sivas, seguindo-se-lhes as substitutivas, as modificativas e as aditivas.
 
 **§ 3º** As emendas com subemendas serão votadas uma a uma, salvo delibe-
 
@@ -1024,11 +1024,11 @@ Regimento Comum 13
 
 ##### Seção VI Da Redação Final e dos Autógrafos
 
-**Art. 51.** Concluída a votação, a matéria voltará à Comissão Mista para a re- dação final, ficando interrompida a sessão pelo tempo necessário à sua lavra- tura, podendo, entretanto, ser concedido à Comissão prazo máximo de 24 (vinte e quatro) horas para sua elaboração.
+**Art. 51.** Concluída a votação, a matéria voltará à Comissão Mista para a redação final, ficando interrompida a sessão pelo tempo necessário à sua lavratura, podendo, entretanto, ser concedido à Comissão prazo máximo de 24 (vinte e quatro) horas para sua elaboração.
 
-**§ 1º** Apresentada à Mesa, a redação final será lida e imediatamente subme- tida à discussão e votação.
+**§ 1º** Apresentada à Mesa, a redação final será lida e imediatamente submetida à discussão e votação.
 
-**§ 2º** Será dispensada a redação final se o projeto for aprovado sem emendas ou em substitutivo integral, e o texto considerado em condições de ser defini- tivamente aceito.
+**§ 2º** Será dispensada a redação final se o projeto for aprovado sem emendas ou em substitutivo integral, e o texto considerado em condições de ser definitivamente aceito.
 
 **Art. 52.** Aprovado em definitivo, o texto do projeto será encaminhado, em autógrafos, ao Presidente da República para sanção.
 
@@ -1040,7 +1040,7 @@ Regimento Comum 13
 
 Ordem dos Trabalhos Ordem dos Trabalhos Normas Gerais
 
-**Art. 53.** Nas sessões solenes, integrarão a Mesa o Presidente da Câmara e, mediante convite, o Presidente do Supremo Tribunal Federal. No recinto serão reservados lugares às altas autoridades civis, militares, eclesiásticas e diplomá- ticas, especialmente convidadas.
+**Art. 53.** Nas sessões solenes, integrarão a Mesa o Presidente da Câmara e, mediante convite, o Presidente do Supremo Tribunal Federal. No recinto serão reservados lugares às altas autoridades civis, militares, eclesiásticas e diplomáticas, especialmente convidadas.
 
 **Parágrafo único.** As sessões solenes realizar-se-ão com qualquer número.
 
@@ -1056,15 +1056,15 @@ de 1988.
 
 14 Regimento Comum
 
-**Parágrafo único.** Na inauguração de sessão legislativa e na posse do Presi- dente e do Vice-Presidente da República, não haverá oradores.
+**Parágrafo único.** Na inauguração de sessão legislativa e na posse do Presidente e do Vice-Presidente da República, não haverá oradores.
 
 **Art. 56.** Nas sessões solenes, não serão admitidas questões de ordem.
 
 ##### Seção II Da Inauguração de Sessão Legislativa
 
-**Art. 57.** Uma vez composta a Mesa e declarada aberta a sessão, o Presidente proclamará inaugurados os trabalhos do Congresso Nacional e anunciará a presença, na Casa, do enviado do Presidente da República, portador da Men- sagem, determinando seja ele conduzido até a Mesa, pelos Diretores das Secre- tarias do Senado e da Câmara dos Deputados, sem atravessar o plenário.
+**Art. 57.** Uma vez composta a Mesa e declarada aberta a sessão, o Presidente proclamará inaugurados os trabalhos do Congresso Nacional e anunciará a presença, na Casa, do enviado do Presidente da República, portador da Mensagem, determinando seja ele conduzido até a Mesa, pelos Diretores das Secretarias do Senado e da Câmara dos Deputados, sem atravessar o plenário.
 
-**Parágrafo único.** Entregue a Mensagem, o enviado do Presidente da Repú- blica se retirará, devendo ser acompanhado até a porta, pelos referidos Direto- res, e, no caso de pretender assistir à sessão, conduzido a lugar previamente reservado.
+**Parágrafo único.** Entregue a Mensagem, o enviado do Presidente da República se retirará, devendo ser acompanhado até a porta, pelos referidos Diretores, e, no caso de pretender assistir à sessão, conduzido a lugar previamente reservado.
 
 **Art. 58.** De posse da Mensagem, o Presidente mandará proceder a sua leitura pelo 1º Secretário, fazendo distribuir exemplares impressos, se houver, aos Congressistas.
 
@@ -1074,25 +1074,25 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 ##### Seção III Da Posse do Presidente e do Vice-Presidente da República
 
-**Art. 60.** Aberta a sessão, o Presidente designará 5 (cinco) Senadores e 5 (cinco) Deputados para comporem a comissão incumbida de receber os empossandos à entrada principal e conduzi-los ao Salão de Honra, suspendendo-a em segui- da.
+**Art. 60.** Aberta a sessão, o Presidente designará 5 (cinco) Senadores e 5 (cinco) Deputados para comporem a comissão incumbida de receber os empossandos à entrada principal e conduzi-los ao Salão de Honra, suspendendo-a em seguida.
 
-**Art. 61.** Reaberta a sessão, o Presidente e o Vice-Presidente eleitos serão in- troduzidos no plenário, pela mesma comissão anteriormente designada, indo ocupar os lugares, respectivamente, à direita e à esquerda do Presidente da Mesa.
+**Art. 61.** Reaberta a sessão, o Presidente e o Vice-Presidente eleitos serão introduzidos no plenário, pela mesma comissão anteriormente designada, indo ocupar os lugares, respectivamente, à direita e à esquerda do Presidente da Mesa.
 
-**Parágrafo único.** Os espectadores, inclusive os membros da Mesa, conservar- se-ão de pé.
+**Parágrafo único.** Os espectadores, inclusive os membros da Mesa, conservar-se-ão de pé.
 
-**Art. 62.** O Presidente da Mesa anunciará, em seguida, que o Presidente da República eleito irá prestar o compromisso determinado no art. 78 da Consti- tuição, solicitando aos presentes que permaneçam de pé, durante o ato.
+**Art. 62.** O Presidente da Mesa anunciará, em seguida, que o Presidente da República eleito irá prestar o compromisso determinado no art. 78 da Constituição, solicitando aos presentes que permaneçam de pé, durante o ato.
 
 Regimento Comum 15
 
-**Art. 63.** Cumprido o disposto no artigo anterior, o Presidente da Mesa procla- mará empossado o Presidente da República.
+**Art. 63.** Cumprido o disposto no artigo anterior, o Presidente da Mesa proclamará empossado o Presidente da República.
 
 **Art. 64.** Observadas as mesmas formalidades dos artigos anteriores, será, em seguida, empossado o Vice-Presidente da República.
 
-**Art. 65.** Após a prestação dos compromissos, o 1º Secretário procederá à lei- tura do termo de posse, que será assinado pelos empossados e pelos membros da Mesa.
+**Art. 65.** Após a prestação dos compromissos, o 1º Secretário procederá à leitura do termo de posse, que será assinado pelos empossados e pelos membros da Mesa.
 
 **Art. 66.** Ao Presidente da República poderá ser concedida a palavra para se dirigir ao Congresso Nacional e à Nação.
 
-**Art. 67.** Finda a solenidade, a comissão de recepção conduzirá o Presidente e o Vice-Presidente da República a local previamente designado, encerrando- se a sessão.
+**Art. 67.** Finda a solenidade, a comissão de recepção conduzirá o Presidente e o Vice-Presidente da República a local previamente designado, encerrando-se a sessão.
 
 ##### Seção IV Da Recepção a Chefe de Estado Estrangeiro
 
@@ -1102,7 +1102,7 @@ Regimento Comum 15
 
 Ordem dos Trabalhos Ordem dos Trabalhos pela comissão anteriormente designada, indo ocupar na Mesa o lugar à direita do Presidente.
 
-**§ 1º** Os espectadores, inclusive os membros da Mesa, com exceção do Pre- sidente, conservar-se-ão de pé.
+**§ 1º** Os espectadores, inclusive os membros da Mesa, com exceção do Presidente, conservar-se-ão de pé.
 
 **§ 2º** Em seguida, será dada a palavra aos oradores.
 
@@ -1166,7 +1166,7 @@ Regimento Comum 17
 
 **Art. 89.** A Mensagem do Presidente da República encaminhando projeto de
 
-lei orçamentária será recebida e lida em sessão conjunta, especialmente convo- cada para esse fim, a realizar-se dentro de 48 (quarenta e oito) horas de sua entrega ao Presidente do Senado.
+lei orçamentária será recebida e lida em sessão conjunta, especialmente convocada para esse fim, a realizar-se dentro de 48 (quarenta e oito) horas de sua entrega ao Presidente do Senado.
 
 **Art. 90.** O projeto de lei orçamentária será apreciado por uma Comissão Mista que contará com a colaboração das Comissões Permanentes da Câmara dos Deputados e do Senado Federal. 34
 
@@ -1176,7 +1176,7 @@ lei orçamentária será recebida e lida em sessão conjunta, especialmente conv
 
 **§ 3º** A participação das Comissões Permanentes, no estudo da matéria orçamentária, obedecerá às seguintes normas:
 
-I – as Comissões Permanentes interessadas, uma vez constituída a Co- missão Mista, deverão solicitar ao Presidente desta lhe seja remetido o texto do projeto de lei orçamentária;
+I – as Comissões Permanentes interessadas, uma vez constituída a Comissão Mista, deverão solicitar ao Presidente desta lhe seja remetido o texto do projeto de lei orçamentária;
 
 II – a Comissão Mista, ao encaminhar o projeto à solicitante, estabelecerá prazos e normas a serem obedecidos na elaboração de seu parecer, o qual deverá
 
@@ -1186,11 +1186,11 @@ III – a Comissão Permanente emitirá parecer circunstanciado sobre o
 
 anexo que lhe for distribuído e elaborará estudo comparativo dos programas e dotações propostas com a prestação de contas do exercício anterior e, sempre que possível, com a execução da lei orçamentária em vigor;
 
-IV – o parecer da Comissão Permanente será encaminhado, pelo Presi- dente da Comissão Mista, ao Relator respectivo para que sirva como subsídio ao estudo da matéria;
+IV – o parecer da Comissão Permanente será encaminhado, pelo Presidente da Comissão Mista, ao Relator respectivo para que sirva como subsídio ao estudo da matéria;
 
-V – o parecer do Relator da Comissão Mista deverá fazer referência ex- pressa ao ponto de vista expendido pela Comissão Permanente;
+V – o parecer do Relator da Comissão Mista deverá fazer referência expressa ao ponto de vista expendido pela Comissão Permanente;
 
-VI – por deliberação da maioria de seus membros, as Comissões Perma- nentes do Senado e da Câmara dos Deputados que tiverem competência
+VI – por deliberação da maioria de seus membros, as Comissões Permanentes do Senado e da Câmara dos Deputados que tiverem competência
 
 33 Ver art. 166 da Constituição Federal de 1988 e Resolução nº 1, de 2006-CN. 34 Ver Resolução nº 1, de 2006-CN.
 
@@ -1200,7 +1200,7 @@ coincidente poderão realizar reuniões conjuntas sob a direção alternada dos 
 
 VII – os pareceres das Comissões Permanentes que concluírem pela apresentação de emendas deverão ser encaminhados à Comissão Mista dentro do prazo estabelecido na Resolução nº 1, de 2001-CN . 35
 
-**§ 4º** As deliberações da Comissão Mista iniciar-se-ão pelos representantes da Câmara dos Deputados, sendo que o voto contrário da maioria dos repre- sentantes de uma das Casas importará a rejeição da matéria. 36
+**§ 4º** As deliberações da Comissão Mista iniciar-se-ão pelos representantes da Câmara dos Deputados, sendo que o voto contrário da maioria dos representantes de uma das Casas importará a rejeição da matéria. 36
 
 **§ 5º** Na eleição do Presidente e do Vice-Presidente da Comissão, não se aplicam as disposições do § 4º.
 
@@ -1222,9 +1222,9 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 **Art. 98.** (Revogado pela Resolução nº 1, de 1991-CN).
 
-**Art. 99.** As emendas pendentes de decisão do Plenário serão discutidas e vo- tadas em grupos, conforme tenham parecer favorável ou contrário, ressalvados os destaques.
+**Art. 99.** As emendas pendentes de decisão do Plenário serão discutidas e votadas em grupos, conforme tenham parecer favorável ou contrário, ressalvados os destaques.
 
-**Art. 100.** Se a Comissão, no prazo fixado, não apresentar o seu parecer, o Presidente do Senado, feita a publicação das emendas, convocará sessão con- junta para a apreciação da matéria, quando designará Relator que proferirá parecer oral.
+**Art. 100.** Se a Comissão, no prazo fixado, não apresentar o seu parecer, o Presidente do Senado, feita a publicação das emendas, convocará sessão conjunta para a apreciação da matéria, quando designará Relator que proferirá parecer oral.
 
 **Art. 101.** (Revogado pela Resolução nº 1, de 1991-CN).
 
@@ -1234,7 +1234,7 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 Regimento Comum 19
 
-**Art. 102.** Na tramitação do projeto de lei orçamentária anual, além das dispo- sições desta Seção, serão aplicadas, no que couber, as normas estabelecidas neste Regimento para os demais projetos de lei.
+**Art. 102.** Na tramitação do projeto de lei orçamentária anual, além das disposições desta Seção, serão aplicadas, no que couber, as normas estabelecidas neste Regimento para os demais projetos de lei.
 
 **Art. 103.** À tramitação de projetos de orçamento plurianual de investimentos aplicar-se-ão, no que couber, as normas previstas nesta Seção.
 
@@ -1242,7 +1242,7 @@ Regimento Comum 19
 
 **Art. 104.** (Revogado pela Resolução nº 1, de 2015-CN).
 
-**§ 1º** (Dispositivo reordenado em razão do Ato da Mesa do Congresso Na- cional nº 1, de 2015).
+**§ 1º** (Dispositivo reordenado em razão do Ato da Mesa do Congresso Nacional nº 1, de 2015).
 
 **§ 2º** (Revogado pela Resolução nº 1, de 2015-CN).
 
@@ -1250,13 +1250,13 @@ Regimento Comum 19
 
 **Art. 105.** (Revogado pela Resolução nº 1, de 2015-CN).
 
-**Art. 106.** Distribuídos os avulsos eletrônicos com o texto do projeto, com in- dicação das partes vetadas e sancionadas, os vetos serão incluídos em Ordem do Dia. 40
+**Art. 106.** Distribuídos os avulsos eletrônicos com o texto do projeto, com indicação das partes vetadas e sancionadas, os vetos serão incluídos em Ordem do Dia. 40
 
 **§ 1º** A apreciação dos vetos ocorrerá em sessões do Congresso Nacional a
 
 Ordem dos Trabalhos Ordem dos Trabalhos serem convocadas para a terceira terça-feira de cada mês, impreterivelmente. 41
 
-**§ 2º** Se por qualquer motivo não ocorrer a sessão referida no § 1º, será con- vocada sessão conjunta para a terça-feira seguinte.
+**§ 2º** Se por qualquer motivo não ocorrer a sessão referida no § 1º, será convocada sessão conjunta para a terça-feira seguinte.
 
 **§ 3º** Após o esgotamento do prazo constitucional, fica sobrestada a pauta das sessões conjuntas do Congresso Nacional para qualquer outra deliberação, até a votação final do veto.
 
@@ -1272,15 +1272,15 @@ dação do dispositivo constava no §1º do art. 104 e tornou-se o art. 104-A. 4
 
 20 Regimento Comum
 
-**§ 1º** Na discussão, conceder-se-á a palavra, por 5 (cinco) minutos, aos ora- dores inscritos.
+**§ 1º** Na discussão, conceder-se-á a palavra, por 5 (cinco) minutos, aos oradores inscritos.
 
-**§ 2º** Após a discussão por 4 (quatro) Senadores e 6 (seis) Deputados, iniciar- se-á o processo de votação por cédula, podendo os líderes orientar suas banca- das por até 1 (um) minuto. 42
+**§ 2º** Após a discussão por 4 (quatro) Senadores e 6 (seis) Deputados, iniciar-se-á o processo de votação por cédula, podendo os líderes orientar suas banca- das por até 1 (um) minuto. 42
 
 **Art. 106-B.** A votação do veto será nominal e ocorrerá por meio de cédula com identificação do parlamentar, nos termos do art. 46, da qual constarão todos os vetos incluídos na Ordem do Dia, agrupados por projeto.
 
 **Art. 106-C.** Será considerado em obstrução em relação ao item da cédula que estiver em branco o parlamentar cujo líder nesse sentido houver se pronuncia- do, não sendo, nesse caso, sua presença computada para efeito de quorum.
 
-**Art. 106-D.** Até o início da Ordem do Dia, poderá ser apresentado destaque de dispositivos individuais ou conexos para apreciação no painel eletrônico, a requerimento de líderes, que independerá de aprovação pelo Plenário, obser- vada a seguinte proporcionalidade:
+**Art. 106-D.** Até o início da Ordem do Dia, poderá ser apresentado destaque de dispositivos individuais ou conexos para apreciação no painel eletrônico, a requerimento de líderes, que independerá de aprovação pelo Plenário, observada a seguinte proporcionalidade:
 
 I – na Câmara dos Deputados:
 
@@ -1312,7 +1312,7 @@ Regimento Comum 21
 
 **§ 2º** É inadmissível, para efeito do constante no caput, a sobreposição de lideranças, sendo admissível, contudo, a combinação.
 
-**§ 3º** Para votação no painel eletrônico de cada matéria vetada, haverá enca- minhamento, por 5 (cinco) minutos, de 2 (dois) Senadores e de 2 (dois) Depu- tados, preferencialmente de forma alternada entre favoráveis e contrários, cabível, em qualquer caso, a orientação prevista no § 2º do art. 106-A.
+**§ 3º** Para votação no painel eletrônico de cada matéria vetada, haverá encaminhamento, por 5 (cinco) minutos, de 2 (dois) Senadores e de 2 (dois) Deputados, preferencialmente de forma alternada entre favoráveis e contrários, cabível, em qualquer caso, a orientação prevista no § 2º do art. 106-A.
 
 **Art. 107.** (Revogado pela Constituição Federal de 1988).
 
@@ -1340,7 +1340,7 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 ##### Seção VII Da Delegação Legislativa 43
 
-**Art. 116.** O Congresso Nacional poderá delegar poderes para elaboração le- gislativa ao Presidente da República. 44
+**Art. 116.** O Congresso Nacional poderá delegar poderes para elaboração legislativa ao Presidente da República. 44
 
 43 Ver art. 68 da Constituição Federal de 1988. 44 A expressão “ou à Comissão Mista Especial para esse fim constituída” foi revogada pela Cons-
 
@@ -1348,7 +1348,7 @@ tituição Federal de 1988.
 
 22 Regimento Comum
 
-**Art. 117.** Não poderão ser objeto de delegação os atos da competência exclu- siva do Congresso Nacional e os da competência privativa da Câmara dos Deputados ou do Senado Federal nem a legislação sobre: 45
+**Art. 117.** Não poderão ser objeto de delegação os atos da competência exclusiva do Congresso Nacional e os da competência privativa da Câmara dos Deputados ou do Senado Federal nem a legislação sobre: 45
 
 I – organização dos juízos e tribunais e as garantias da magistratura; 46
 
@@ -1366,7 +1366,7 @@ III – o sistema monetário. 48
 
 Ordem dos Trabalhos Ordem dos Trabalhos
 
-**Art. 120.** Publicado o parecer e distribuídos os avulsos eletrônicos, será con- vocada sessão conjunta para dentro de 5 (cinco) dias, destinada à discussão da matéria. 52
+**Art. 120.** Publicado o parecer e distribuídos os avulsos eletrônicos, será convocada sessão conjunta para dentro de 5 (cinco) dias, destinada à discussão da matéria. 52
 
 **Art. 121.** Encerrada a discussão, com emendas, a matéria voltará à Comissão, que terá o prazo de 8 (oito) dias para sobre elas emitir parecer.
 
@@ -1398,7 +1398,7 @@ Ordem dos Trabalhos Ordem dos Trabalhos
 
 ##### Seção VIII Da Reforma do Regimento Comum
 
-**Art. 128.** O Regimento Comum poderá ser modificado por projeto de reso- lução de iniciativa: 54
+**Art. 128.** O Regimento Comum poderá ser modificado por projeto de resolução de iniciativa: 54
 
 I – das Mesas do Senado Federal e da Câmara dos Deputados; e
 
@@ -1412,13 +1412,13 @@ II – de, no mínimo, 100 (cem) subscritores, sendo 20 (vinte) Senadores e 80 (
 
 24 Regimento Comum
 
-**§ 2º** No caso do inciso I, distribuído o projeto em avulsos eletrônicos, será convocada sessão conjunta para dentro de 5 (cinco) dias, destinada a sua dis- cussão. 56
+**§ 2º** No caso do inciso I, distribuído o projeto em avulsos eletrônicos, será convocada sessão conjunta para dentro de 5 (cinco) dias, destinada a sua discussão. 56
 
 **§ 3º** No caso do inciso II, recebido o projeto, será encaminhado às Mesas do Senado Federal e da Câmara dos Deputados, para emitirem parecer no prazo de 15 (quinze) dias. 57
 
 **§ 4º** Esgotado o prazo previsto no § 3º, com ou sem parecer, será convocada sessão conjunta, a realizar-se dentro de 5 (cinco) dias, destinada à discussão do projeto.
 
-**Art. 129.** Encerrada a discussão, com emendas de iniciativa de qualquer Congressista, o projeto voltará às Mesas do Senado e da Câmara para sobre elas se pronunciarem no prazo de 10 (dez) dias, findo o qual, com ou sem pa- recer, será convocada sessão conjunta para votação da matéria.
+**Art. 129.** Encerrada a discussão, com emendas de iniciativa de qualquer Congressista, o projeto voltará às Mesas do Senado e da Câmara para sobre elas se pronunciarem no prazo de 10 (dez) dias, findo o qual, com ou sem parecer, será convocada sessão conjunta para votação da matéria.
 
 **Art. 130.** As Mesas do Senado Federal e da Câmara dos Deputados, se assim acordarem, poderão oferecer parecer único, tanto sobre o projeto quanto sobre as emendas.
 
@@ -1426,7 +1426,7 @@ II – de, no mínimo, 100 (cem) subscritores, sendo 20 (vinte) Senadores e 80 (
 
 **Art. 131.** Constituirá questão de ordem, suscitável em qualquer fase da sessão,
 
-Ordem dos Trabalhos Ordem dos Trabalhos pelo prazo de 5 (cinco) minutos, toda dúvida sobre a interpretação deste Regi- mento, na sua prática exclusiva ou relacionada com a Constituição.
+Ordem dos Trabalhos Ordem dos Trabalhos pelo prazo de 5 (cinco) minutos, toda dúvida sobre a interpretação deste Regimento, na sua prática exclusiva ou relacionada com a Constituição.
 
 **§ 1º** A questão de ordem deve ser objetiva, indicar o dispositivo regimental em que se baseia, referir-se a caso concreto relacionado com a matéria tratada na ocasião, não podendo versar tese de natureza doutrinária ou especulativa.
 
@@ -1436,7 +1436,7 @@ Questões de Ordem Questões de Ordem falar por prazo não excedente ao fixado n
 
 **Art. 132.** É irrecorrível a decisão da Presidência em questão de ordem, salvo se estiver relacionada com dispositivo constitucional.
 
-**§ 1º** Apresentado o recurso, que não terá efeito suspensivo, o Presidente, ex- officio ou por proposta do recorrente, deferida pelo Plenário, remeterá a
+**§ 1º** Apresentado o recurso, que não terá efeito suspensivo, o Presidente, ex-officio ou por proposta do recorrente, deferida pelo Plenário, remeterá a
 
 56 A respeito da publicação de avulsos, ver Instrução Normativa da Secretaria-Geral da Mesa nº
 
@@ -1444,7 +1444,7 @@ Questões de Ordem Questões de Ordem falar por prazo não excedente ao fixado n
 
 Regimento Comum 25
 
-matéria à Comissão de Constituição e Justiça da Casa a que pertencer o recor- rente.
+matéria à Comissão de Constituição e Justiça da Casa a que pertencer o recorrente.
 
 **§ 2º** O parecer da Comissão, aprovado pelo Plenário, fixará norma a ser observada pela Mesa nas hipóteses idênticas.
 
@@ -1460,13 +1460,13 @@ matéria à Comissão de Constituição e Justiça da Casa a que pertencer o rec
 
 **Art. 135.** A retificação de incorreções de linguagem, feita pela Câmara revisora, desde que não altere o sentido da proposição, não constitui emenda que exija sua volta à Câmara iniciadora.
 
-**Art. 136.** Emendado o projeto pela Câmara revisora, esta o devolverá à Câmara iniciadora, acompanhado das emendas, com cópia ou publicação dos docu- mentos, votos e discursos que instruíram a sua tramitação.
+**Art. 136.** Emendado o projeto pela Câmara revisora, esta o devolverá à Câmara iniciadora, acompanhado das emendas, com cópia ou publicação dos documentos, votos e discursos que instruíram a sua tramitação.
 
 **Art. 137.** Ao votar as emendas oferecidas pela Câmara revisora, só é lícito à Câmara iniciadora cindi-las quando se tratar de artigos, parágrafos e alíneas, desde que não modifique ou prejudique o sentido da emenda.
 
 Questões de Ordem Questões de Ordem
 
-**Art. 138.** A qualquer Senador ou Deputado interessado na discussão e votação de emenda na Câmara revisora é permitido participar dos trabalhos das Co- missões que sobre ela devam opinar, podendo discutir a matéria sem direito a voto.
+**Art. 138.** A qualquer Senador ou Deputado interessado na discussão e votação de emenda na Câmara revisora é permitido participar dos trabalhos das Comissões que sobre ela devam opinar, podendo discutir a matéria sem direito a voto.
 
 **Art. 139.** Os projetos aprovados definitivamente serão enviados à sanção no prazo improrrogável de 10 (dez) dias.
 
@@ -1486,9 +1486,9 @@ minhará à sanção, submetido a uma revisão para sua adequação às alteraç
 
 **§ 4º** O parecer da Comissão será apreciado em plenário no prazo de 5 (cinco) dias, com preferência sobre as demais proposições, vedadas emendas ou modificações.
 
-**§ 5º** Votado o parecer, será feita a devida comunicação à Casa em que se encontra o projeto de código, para o prosseguimento de sua tramitação regi- mental, incorporadas as alterações aprovadas.
+**§ 5º** Votado o parecer, será feita a devida comunicação à Casa em que se encontra o projeto de código, para o prosseguimento de sua tramitação regimental, incorporadas as alterações aprovadas.
 
-**Art. 140.** Quando sobre a mesma matéria houver projeto em ambas as Câma- ras, terá prioridade, para a discussão e votação, o que primeiro chegar à revisão.
+**Art. 140.** Quando sobre a mesma matéria houver projeto em ambas as Câmaras, terá prioridade, para a discussão e votação, o que primeiro chegar à revisão.
 
 #### CAPÍTULO II DAS DISPOSIÇÕES SOBRE MATÉRIAS COM TRAMITAÇÃO EM PRAZO DETERMINADO
 
@@ -1516,11 +1516,11 @@ IV – publicado o parecer sobre as emendas, será a matéria incluída em fase 
 
 V – aprovado com emendas, voltará o projeto à Comissão Mista para elaborar a redação do vencido; e
 
-VI – o projeto será incluído em Ordem do Dia, para discussão, em segun- do turno, obedecido o interstício de 48 (quarenta e oito) horas de sua apro- vação, sem emendas, em primeiro turno, ou da publicação do parecer da Co- missão Mista, com redação do vencido. 59
+VI – o projeto será incluído em Ordem do Dia, para discussão, em segundo turno, obedecido o interstício de 48 (quarenta e oito) horas de sua aprovação, sem emendas, em primeiro turno, ou da publicação do parecer da Comissão Mista, com redação do vencido. 59
 
 **§ 1º** A tramitação na Casa revisora obedecerá ao disposto nos incisos I a V deste artigo.
 
-**§ 2º** Voltando o projeto à Câmara iniciadora, com emendas, será ele instruí- do com o parecer sobre elas proferido em sua tramitação naquela Casa.
+**§ 2º** Voltando o projeto à Câmara iniciadora, com emendas, será ele instruído com o parecer sobre elas proferido em sua tramitação naquela Casa.
 
 ### TÍTULO VII DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
@@ -1528,9 +1528,9 @@ VI – o projeto será incluído em Ordem do Dia, para discussão, em segun- do 
 
 **Art. 145.** Mediante solicitação da Presidência, o Senado Federal e a Câmara dos Deputados designarão funcionários de suas Secretarias para atender às Comissões Mistas e aos serviços auxiliares da Mesa nas sessões conjuntas.
 
-**Art. 146.** Durante as sessões conjuntas, as galerias serão franqueadas ao pú- blico, não se admitindo dos espectadores qualquer manifestação de apoio ou
+**Art. 146.** Durante as sessões conjuntas, as galerias serão franqueadas ao público, não se admitindo dos espectadores qualquer manifestação de apoio ou
 
-Disposições Comuns Disposições Comuns reprovação ao que ocorrer em plenário ou a prática de atos que possam pertur- bar os trabalhos.
+Disposições Comuns Disposições Comuns reprovação ao que ocorrer em plenário ou a prática de atos que possam perturbar os trabalhos.
 
 59 Ver alterações decorrentes do art. 65 da Constituição Federal de 1988.
 
@@ -1546,7 +1546,7 @@ Disposições Comuns Disposições Comuns reprovação ao que ocorrer em plenár
 
 **Art. 150.** As despesas com o funcionamento das sessões conjuntas, bem como das Comissões Mistas, serão atendidas pela dotação própria do Senado Federal, exceto no que se refere às despesas com pessoal, que serão custeadas pela Casa respectiva.
 
-**Art. 151.** Nos casos omissos neste Regimento aplicar-se-ão as disposições do Regimento do Senado e, se este ainda for omisso, as do da Câmara dos Depu- tados.
+**Art. 151.** Nos casos omissos neste Regimento aplicar-se-ão as disposições do Regimento do Senado e, se este ainda for omisso, as do da Câmara dos Deputados.
 
 **Art. 152.** Esta Resolução entra em vigor na data de sua publicação.
 
@@ -1568,13 +1568,13 @@ Comissão Comissão
 
 **Art. 1º** Esta Resolução é parte integrante do Regimento Comum e dispõe sobre a Comissão Representativa do Congresso Nacional, a que se refere o § 4º do Representativa art. 58 da Constituição. Representativa
 
-**Art. 2º** A Comissão Representativa do Congresso Nacional será integrada por sete senadores e dezesseis deputados, e igual número de suplentes, eleitos pelas respectivas Casas na última sessão ordinária de cada período legislativo, e cujo mandato coincidirá com o período de recesso do Congresso Nacional, que se seguir à sua constituição, excluindo-se os dias destinados às sessões preparató- rias para a posse dos parlamentares eleitos e a eleição das Mesas.
+**Art. 2º** A Comissão Representativa do Congresso Nacional será integrada por sete senadores e dezesseis deputados, e igual número de suplentes, eleitos pelas respectivas Casas na última sessão ordinária de cada período legislativo, e cujo mandato coincidirá com o período de recesso do Congresso Nacional, que se seguir à sua constituição, excluindo-se os dias destinados às sessões preparatórias para a posse dos parlamentares eleitos e a eleição das Mesas.
 
-**Art. 3º** Considera-se período legislativo as divisões da sessão legislativa anual compreendidas entre 15 de fevereiro a 30 de junho e 1º de agosto a 15 de de- zembro, incluídas as prorrogações decorrentes das hipóteses previstas nos §§ 1º e 2º, do art. 57 da Constituição. 1
+**Art. 3º** Considera-se período legislativo as divisões da sessão legislativa anual compreendidas entre 15 de fevereiro a 30 de junho e 1º de agosto a 15 de dezembro, incluídas as prorrogações decorrentes das hipóteses previstas nos §§ 1º e 2º, do art. 57 da Constituição. 1
 
-**Art. 4º** O mandato da Comissão não será suspenso quando o Congresso Na- cional for convocado extraordinariamente.
+**Art. 4º** O mandato da Comissão não será suspenso quando o Congresso Nacional for convocado extraordinariamente.
 
-**Art. 5º** A eleição dos membros da Comissão será procedida em cada Casa aplicando-se, no que couber, as normas estabelecidas nos respectivos Regimen- tos Internos para a escolha dos membros de suas Mesas.
+**Art. 5º** A eleição dos membros da Comissão será procedida em cada Casa aplicando-se, no que couber, as normas estabelecidas nos respectivos Regimentos Internos para a escolha dos membros de suas Mesas.
 
 **Art. 6º** Exercerão a Presidência e a Vice-Presidência da Comissão, os membros das Mesas do Senado Federal e da Câmara dos Deputados, respectivamente.
 
@@ -1588,9 +1588,9 @@ de 1988, para definir que os períodos legislativos da sessão legislativa anual
 
 I – zelar pelas prerrogativas do Congresso Nacional, de suas Casas e de seus membros;
 
-II – zelar pela preservação da competência legislativa do Congresso Na- cional em face da atribuição normativa dos outros Poderes (Const. art. 49, inciso XI);
+II – zelar pela preservação da competência legislativa do Congresso Nacional em face da atribuição normativa dos outros Poderes (Const. art. 49, inciso XI);
 
-III – autorizar o Presidente e o Vice-Presidente da República a se ausen- tarem do País (Const. art. 49, inciso II);
+III – autorizar o Presidente e o Vice-Presidente da República a se ausentarem do País (Const. art. 49, inciso II);
 
 IV – deliberar sobre:
 
@@ -1598,9 +1598,9 @@ Comissão Comissão
 
 a) a sustação de atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa, desde que se caracterize a necessidade da medida cautelar em caráter urgente (Const. art. Representativa 49, inciso V); Representativa
 
-b) projeto de lei relativo a créditos adicionais solicitados pelo Presi- dente da República, desde que sobre ele já haja manifestação da Comissão Mista Permanente a que se refere o § 1º do art. 166 da Constituição;
+b) projeto de lei relativo a créditos adicionais solicitados pelo Presidente da República, desde que sobre ele já haja manifestação da Comissão Mista Permanente a que se refere o § 1º do art. 166 da Constituição;
 
-c) projeto de lei que tenha por fim prorrogar prazo de lei, se o tér- mino de sua vigência deva ocorrer durante o período de recesso ou nos dez dias úteis subsequentes a seu término;
+c) projeto de lei que tenha por fim prorrogar prazo de lei, se o término de sua vigência deva ocorrer durante o período de recesso ou nos dez dias úteis subsequentes a seu término;
 
 d) tratado, convênio ou acordo internacional, quando o término do prazo, no qual o Brasil deva sobre ele se manifestar, ocorrer durante o período de recesso ou nos dez dias úteis subsequentes a seu término;
 
@@ -1610,7 +1610,7 @@ a) conceder licença a Senador e Deputado;
 
 b) autorizar Senador ou Deputado a aceitar missão do Poder Executivo;
 
-VI – exercer a competência administrativa das Mesas do Senado Federal e da Câmara dos Deputados em caso de urgência quando ausentes ou impedi- dos os respectivos membros;
+VI – exercer a competência administrativa das Mesas do Senado Federal e da Câmara dos Deputados em caso de urgência quando ausentes ou impedidos os respectivos membros;
 
 VII – fiscalizar e controlar os atos do Poder Executivo, incluídos os da administração indireta;
 
@@ -1618,7 +1618,7 @@ VIII – receber petições, reclamações, representações ou queixas de qualq
 
 Regimento Comum 33
 
-IX – convocar Ministros de Estado e enviar-lhes pedidos escritos de in- formação, quando houver impedimento das Mesas de qualquer das Casas interessadas;
+IX – convocar Ministros de Estado e enviar-lhes pedidos escritos de informação, quando houver impedimento das Mesas de qualquer das Casas interessadas;
 
 X – representar, por qualquer de seus Membros, o Congresso Nacional em eventos de interesse nacional e internacional;
 
@@ -1626,11 +1626,11 @@ XI – exercer outras atribuições de caráter urgente, que não possam aguarda
 
 **Art. 8º** As reuniões da Comissão serão convocadas pelo seu Presidente para Comissão dia, hora, local e pauta determinados, mediante comunicação a seus membros Comissão com antecedência de, pelo menos, doze horas. Representativa Parágrafo único. A Comissão será secretariada por servidores da Secretaria Representativa do Senado Federal ou da Câmara dos Deputados, designados pelo seu Presidente.
 
-**Art. 9º** A Comissão se reunirá com a presença mínima do terço de sua com- posição em cada Casa do Congresso Nacional.
+**Art. 9º** A Comissão se reunirá com a presença mínima do terço de sua composição em cada Casa do Congresso Nacional.
 
 **Art. 10.** As deliberações serão tomadas por maioria simples, presente a maioria absoluta dos Senadores e Deputados que integrarem a Comissão.
 
-**§ 1º** Nas deliberações os votos dos Senadores e dos Deputados serão com- putados separadamente, iniciando-se a votação pelos Membros da Câmara dos Deputados e representando o resultado a decisão da respectiva Casa.
+**§ 1º** Nas deliberações os votos dos Senadores e dos Deputados serão computados separadamente, iniciando-se a votação pelos Membros da Câmara dos Deputados e representando o resultado a decisão da respectiva Casa.
 
 **§ 2º** Considera-se aprovada a matéria que obtiver decisão favorável de ambas as Casas.
 
@@ -1646,7 +1646,7 @@ XI – exercer outras atribuições de caráter urgente, que não possam aguarda
 
 RESOLUÇÃO Nº 1/2002 DO CONGRESSO NACIONAL
 
-Dispõe sobre a apreciação, pelo Congres- so Nacional, das Medidas Provisórias a que se refere o art. 62 da Constituição Federal, e dá outras providências.
+Dispõe sobre a apreciação, pelo Congresso Nacional, das Medidas Provisórias a que se refere o art. 62 da Constituição Federal, e dá outras providências.
 
 **Art. 1º** Esta Resolução é parte integrante do Regimento Comum e dispõe sobre a apreciação, pelo Congresso Nacional, de Medidas Provisórias adotadas pelo Presidente da República, com força de lei, nos termos do art. 62 da Constituição Federal.
 
@@ -1662,7 +1662,7 @@ posterior à EC 32/01 posterior à EC 32/01 o seu texto será enviado ao Congres
 
 **§ 3º** O número de membros da Comissão Mista estabelecido no § 2º é acrescido de mais uma vaga na composição destinada a cada uma das Casas do Congresso Nacional, que será preenchida em rodízio, exclusivamente, pelas bancadas minoritárias que não alcancem, no cálculo da proporcionalidade partidária, número suficiente para participar da Comissão (Res. Nº 2, de 2000-CN).
 
-**§ 4º** A indicação pelos Líderes deverá ser encaminhada à Presidência da Mesa do Congresso Nacional até as 12 (doze) horas do dia seguinte ao da pu- blicação da Medida Provisória no Diário Oficial da União. 5
+**§ 4º** A indicação pelos Líderes deverá ser encaminhada à Presidência da Mesa do Congresso Nacional até as 12 (doze) horas do dia seguinte ao da publicação da Medida Provisória no Diário Oficial da União. 5
 
 3 Remissão expressa em: art. 17. 4 Remissão expressa em: art. 2º, § 3º. 5 Remissão expressa em: art. 2º, § 5º.
 
@@ -1670,9 +1670,9 @@ Regimento Comum 35
 
 **§ 5º** Esgotado o prazo estabelecido no § 4º, sem a indicação, o Presidente da Mesa do Congresso Nacional fará a designação dos integrantes do respectivo partido ou bloco, recaindo essa sobre o Líder e, se for o caso, os Vice-Líderes.
 
-**§ 6º** Quando se tratar de Medida Provisória que abra crédito extraordinário à lei orçamentária anual, conforme os arts. 62 e 167, § 3º, da Constituição Fe- deral, o exame e o parecer serão realizados pela Comissão Mista prevista no art. 166, § 1º, da Constituição, observando-se os prazos e o rito estabelecidos nesta Resolução.
+**§ 6º** Quando se tratar de Medida Provisória que abra crédito extraordinário à lei orçamentária anual, conforme os arts. 62 e 167, § 3º, da Constituição Federal, o exame e o parecer serão realizados pela Comissão Mista prevista no art. 166, § 1º, da Constituição, observando-se os prazos e o rito estabelecidos nesta Resolução.
 
-**§ 7º** A constituição da Comissão Mista e a fixação do calendário de trami- tação da matéria poderão ser comunicadas em sessão do Senado Federal ou conjunta do Congresso Nacional, sendo, no primeiro caso, dado conhecimento à Câmara dos Deputados, por ofício, ao seu Presidente.
+**§ 7º** A constituição da Comissão Mista e a fixação do calendário de tramitação da matéria poderão ser comunicadas em sessão do Senado Federal ou conjunta do Congresso Nacional, sendo, no primeiro caso, dado conhecimento à Câmara dos Deputados, por ofício, ao seu Presidente.
 
 **Art. 3º** Uma vez designada, a Comissão terá o prazo de 24 (vinte e quatro) horas para sua instalação, quando serão eleitos o seu Presidente e o seu Vice-
 
@@ -1688,9 +1688,9 @@ posterior à EC 32/01 posterior à EC 32/01 em cada caso, o Relator ser designad
 
 **§ 4º** Compete ao Relator Revisor exercer as funções de relatoria na Casa diversa da do Relator da Medida Provisória.
 
-**§ 5º** O Presidente designará outro membro da Comissão Mista para exercer a relatoria na hipótese de o Relator não oferecer o relatório no prazo estabele- cido ou se ele não estiver presente à reunião programada para a discussão e votação do parecer, devendo a escolha recair sobre Parlamentar pertencente à mesma Casa do Relator e também ao mesmo Partido deste, se houver presente na reunião da Comissão outro integrante da mesma bancada partidária.
+**§ 5º** O Presidente designará outro membro da Comissão Mista para exercer a relatoria na hipótese de o Relator não oferecer o relatório no prazo estabelecido ou se ele não estiver presente à reunião programada para a discussão e votação do parecer, devendo a escolha recair sobre Parlamentar pertencente à mesma Casa do Relator e também ao mesmo Partido deste, se houver presente na reunião da Comissão outro integrante da mesma bancada partidária.
 
-**§ 6º** Quando a Medida Provisória estiver tramitando na Câmara dos Depu- tados ou no Senado Federal, a substituição de Relator ou Relator Revisor, na hipótese de ausência, ou a designação desses, no caso de a Comissão Mista 6 Remissão expressa em: art. 15.
+**§ 6º** Quando a Medida Provisória estiver tramitando na Câmara dos Deputados ou no Senado Federal, a substituição de Relator ou Relator Revisor, na hipótese de ausência, ou a designação desses, no caso de a Comissão Mista 6 Remissão expressa em: art. 15.
 
 36 Regimento Comum
 
@@ -1698,7 +1698,7 @@ não haver exercido a prerrogativa de fazê-lo, será efetuada de acordo com as 
 
 **Art. 4º** Nos 6 (seis) primeiros dias que se seguirem à publicação da Medida Provisória no Diário Oficial da União, poderão a ela ser oferecidas emendas, que deverão ser protocolizadas na Secretaria-Geral da Mesa do Senado Federal.
 
-**§ 1º** Somente poderão ser oferecidas emendas às Medidas Provisórias pe- rante a Comissão Mista, na forma deste artigo.
+**§ 1º** Somente poderão ser oferecidas emendas às Medidas Provisórias perante a Comissão Mista, na forma deste artigo.
 
 **§ 2º** No prazo de oferecimento de emendas, o autor de projeto sob exame de qualquer das Casas do Congresso Nacional poderá solicitar à Comissão que ele tramite, sob a forma de emenda, em conjunto com a Medida Provisória. 7
 
@@ -1706,9 +1706,9 @@ não haver exercido a prerrogativa de fazê-lo, será efetuada de acordo com as 
 
 Medida Provisória Medida Provisória
 
-**§ 4º** É vedada a apresentação de emendas que versem sobre matéria estranha àquela tratada na Medida Provisória, cabendo ao Presidente da Comissão o seu indeferimento liminar. posterior à EC 32/01 § 5º O autor da emenda não aceita poderá recorrer, com o apoio de 3 (três) posterior à EC 32/01 membros da Comissão, da decisão da Presidência para o Plenário desta, que decidirá, definitivamente, por maioria simples, sem discussão ou encaminha- mento de votação.
+**§ 4º** É vedada a apresentação de emendas que versem sobre matéria estranha àquela tratada na Medida Provisória, cabendo ao Presidente da Comissão o seu indeferimento liminar. posterior à EC 32/01 § 5º O autor da emenda não aceita poderá recorrer, com o apoio de 3 (três) posterior à EC 32/01 membros da Comissão, da decisão da Presidência para o Plenário desta, que decidirá, definitivamente, por maioria simples, sem discussão ou encaminhamento de votação.
 
-**§ 6º** Os trabalhos da Comissão Mista serão iniciados com a presença, no mínimo, de 1/3 (um terço) dos membros de cada uma das Casas, aferida me- diante assinatura no livro de presenças, e as deliberações serão tomadas por maioria de votos, presente a maioria absoluta dos membros de cada uma das Casas.
+**§ 6º** Os trabalhos da Comissão Mista serão iniciados com a presença, no mínimo, de 1/3 (um terço) dos membros de cada uma das Casas, aferida mediante assinatura no livro de presenças, e as deliberações serão tomadas por maioria de votos, presente a maioria absoluta dos membros de cada uma das Casas.
 
 **Art. 5º** A Comissão terá o prazo improrrogável de 14 (quatorze) dias, contado da publicação da Medida Provisória no Diário Oficial da União para emitir parecer único, manifestando-se sobre a matéria, em itens separados, quanto aos aspectos constitucional, inclusive sobre os pressupostos de relevância e
 
@@ -1716,11 +1716,11 @@ Medida Provisória Medida Provisória
 
 Regimento Comum 37
 
-urgência, de mérito, de adequação financeira e orçamentária e sobre o cumpri- mento da exigência prevista no § 1º do art. 2º. 8 9
+urgência, de mérito, de adequação financeira e orçamentária e sobre o cumprimento da exigência prevista no § 1º do art. 2º. 8 9
 
 **§ 1º** O exame de compatibilidade e adequação orçamentária e financeira das Medidas Provisórias abrange a análise da repercussão sobre a receita ou a despesa pública da União e da implicação quanto ao atendimento das normas orçamentárias e financeiras vigentes, em especial a conformidade com a Lei Complementar nº 101, de 4 de maio de 2000, a lei do plano plurianual, a lei de diretrizes orçamentárias e a lei orçamentária da União.
 
-**§ 2º** Ainda que se manifeste pelo não atendimento dos requisitos constitu- cionais ou pela inadequação financeira ou orçamentária, a Comissão deverá pronunciar-se sobre o mérito da Medida Provisória.
+**§ 2º** Ainda que se manifeste pelo não atendimento dos requisitos constitucionais ou pela inadequação financeira ou orçamentária, a Comissão deverá pronunciar-se sobre o mérito da Medida Provisória.
 
 **§ 3º** Havendo emenda saneadora da inconstitucionalidade ou injuridicidade e da inadequação ou incompatibilidade orçamentária ou financeira, a votação far-se-á primeiro sobre ela.
 
@@ -1740,7 +1740,7 @@ II – pela apresentação de projeto de decreto legislativo, disciplinando as r
 
 8 A Comissão Mista deve, obrigatoriamente, emitir parecer antes de a matéria ser submetida aos
 
-Plenários da Câmara dos Deputados e do Senado Federal (art. 62, § 9º – CF / Ação Direta de In- constitucionalidade nº 4.029 – DOU de 16-3-2012). 9 Remissão expressa em: art. 17. 10 Remissão expressa em: art. 5º, § 5º. 11 Ver art. 6º do Ato Conjunto do Secretário-Geral da Mesa do Senado Federal e do Secretário-
+Plenários da Câmara dos Deputados e do Senado Federal (art. 62, § 9º – CF / Ação Direta de Inconstitucionalidade nº 4.029 – DOU de 16-3-2012). 9 Remissão expressa em: art. 17. 10 Remissão expressa em: art. 5º, § 5º. 11 Ver art. 6º do Ato Conjunto do Secretário-Geral da Mesa do Senado Federal e do Secretário-
 
 Geral da Mesa da Câmara dos Deputados nº 1, de 2018; e Instruções Normativas da Secretaria- Geral da Mesa nºs 8, de 2017, e 10, de 2018.
 
@@ -1748,7 +1748,7 @@ Geral da Mesa da Câmara dos Deputados nº 1, de 2018; e Instruções Normativas
 
 Casa, que, para concluir os seus trabalhos, terá até o 28º (vigésimo oitavo) dia de vigência da Medida Provisória, contado da sua publicação no Diário Oficial da União.
 
-**§ 1º** Esgotado o prazo previsto no caput do art. 5º, o processo será encami- nhado à Câmara dos Deputados, que passará a examinar a Medida Provisória. 12
+**§ 1º** Esgotado o prazo previsto no caput do art. 5º, o processo será encaminhado à Câmara dos Deputados, que passará a examinar a Medida Provisória. 12
 
 **§ 2º** Na hipótese do § 1º, a Comissão Mista, se for o caso, proferirá, pelo Relator ou Relator Revisor designados, o parecer no Plenário da Câmara dos Deputados, podendo estes, se necessário, solicitar para isso prazo até a sessão ordinária seguinte. 13 14
 
@@ -1760,47 +1760,47 @@ Medida Provisória Medida Provisória Senado Federal, que, para apreciá-la, ter
 
 posterior à EC 32/01 posterior à EC 32/01
 
-**§ 1º** O texto aprovado pela Câmara dos Deputados será encaminhado ao Senado Federal em autógrafos, acompanhado do respectivo processo, que in- cluirá matéria eventualmente rejeitada naquela Casa.
+**§ 1º** O texto aprovado pela Câmara dos Deputados será encaminhado ao Senado Federal em autógrafos, acompanhado do respectivo processo, que incluirá matéria eventualmente rejeitada naquela Casa.
 
 **§ 2º** Esgotado o prazo previsto no caput do art. 6º, sem que a Câmara dos Deputados haja concluída a votação da matéria, o Senado Federal poderá iniciar a discussão dessa, devendo votá-la somente após finalizada a sua deliberação naquela Casa (CF, art. 62, § 8º).
 
-**§ 3º** Havendo modificação no Senado Federal, ainda que decorrente de restabelecimento de matéria ou emenda rejeitada na Câmara dos Deputados, ou de destaque supressivo, será esta encaminhada para exame na Casa inicia- dora, sob a forma de emenda, a ser apreciada em turno único, vedadas quais- quer novas alterações.
+**§ 3º** Havendo modificação no Senado Federal, ainda que decorrente de restabelecimento de matéria ou emenda rejeitada na Câmara dos Deputados, ou de destaque supressivo, será esta encaminhada para exame na Casa iniciadora, sob a forma de emenda, a ser apreciada em turno único, vedadas quaisquer novas alterações.
 
 12 A Comissão Mista deve, obrigatoriamente, emitir parecer antes de a matéria ser submetida aos
 
-Plenários da Câmara dos Deputados e do Senado Federal (art. 62, § 9º – CF / Ação Direta de In- constitucionalidade nº 4.029 – DOU de 16-3-2012). 13 Remissão expressa em: art. 6º, § 3º. 14 A Comissão Mista deve, obrigatoriamente, emitir parecer antes de a matéria ser submetida aos
+Plenários da Câmara dos Deputados e do Senado Federal (art. 62, § 9º – CF / Ação Direta de Inconstitucionalidade nº 4.029 – DOU de 16-3-2012). 13 Remissão expressa em: art. 6º, § 3º. 14 A Comissão Mista deve, obrigatoriamente, emitir parecer antes de a matéria ser submetida aos
 
-Plenários da Câmara dos Deputados e do Senado Federal (art. 62, § 9º – CF / Ação Direta de In- constitucionalidade nº 4.029 – DOU de 16/3/2012).
+Plenários da Câmara dos Deputados e do Senado Federal (art. 62, § 9º – CF / Ação Direta de Inconstitucionalidade nº 4.029 – DOU de 16/3/2012).
 
 Regimento Comum 39
 
 **§ 4º** O prazo para que a Câmara dos Deputados aprecie as modificações do Senado Federal é de 3 (três) dias.
 
-**§ 5º** Aprovada pelo Senado Federal Medida Provisória, em decorrência de preferência sobre projeto de lei de conversão aprovado pela Câmara dos De- putados, o processo retornará a esta Casa, que deliberará, exclusivamente, sobre a Medida Provisória ou o projeto de lei de conversão oferecido a esta pelo Se- nado Federal.
+**§ 5º** Aprovada pelo Senado Federal Medida Provisória, em decorrência de preferência sobre projeto de lei de conversão aprovado pela Câmara dos Deputados, o processo retornará a esta Casa, que deliberará, exclusivamente, sobre a Medida Provisória ou o projeto de lei de conversão oferecido a esta pelo Senado Federal.
 
-**§ 6º** Aprovado pelo Senado Federal, com emendas, projeto de lei de con- versão oferecido pela Câmara dos Deputados, o processo retornará à Câmara dos Deputados, que deliberará sobre as emendas, vedada, neste caso, a apre- sentação, pelo Senado Federal, de projeto de lei de conversão.
+**§ 6º** Aprovado pelo Senado Federal, com emendas, projeto de lei de conversão oferecido pela Câmara dos Deputados, o processo retornará à Câmara dos Deputados, que deliberará sobre as emendas, vedada, neste caso, a apresentação, pelo Senado Federal, de projeto de lei de conversão.
 
-**§ 7º** Aplicam-se, no que couber, os demais procedimentos de votação pre- vistos nos Regimentos Internos de cada Casa.
+**§ 7º** Aplicam-se, no que couber, os demais procedimentos de votação previstos nos Regimentos Internos de cada Casa.
 
 **Art. 8º** O Plenário de cada uma das Casas do Congresso Nacional decidirá,
 
-Medida Provisória Medida Provisória em apreciação preliminar, o atendimento ou não dos pressupostos constitucio- nais de relevância e urgência de Medida Provisória ou de sua inadequação fi- nanceira ou orçamentária, antes do exame de mérito, sem a necessidade de
+Medida Provisória Medida Provisória em apreciação preliminar, o atendimento ou não dos pressupostos constitucionais de relevância e urgência de Medida Provisória ou de sua inadequação financeira ou orçamentária, antes do exame de mérito, sem a necessidade de
 
 posterior à EC 32/01 posterior à EC 32/01 interposição de recurso, para, ato contínuo, se for o caso, deliberar sobre o mérito.
 
 **Parágrafo único.** Se o Plenário da Câmara dos Deputados ou do Senado Federal decidir no sentido do não atendimento dos pressupostos constitucionais ou da inadequação financeira ou orçamentária da Medida Provisória, esta será arquivada.
 
-**Art. 9º** Se a Medida Provisória não for apreciada em até 45 (quarenta e cinco) dias contados de sua publicação no Diário Oficial da União, entrará em regime de urgência, subsequentemente, em cada uma das Casas do Congresso Nacio- nal, ficando sobrestadas, até que se ultime a votação, todas as demais delibe- rações legislativas do Plenário da Casa em que estiver tramitando.
+**Art. 9º** Se a Medida Provisória não for apreciada em até 45 (quarenta e cinco) dias contados de sua publicação no Diário Oficial da União, entrará em regime de urgência, subsequentemente, em cada uma das Casas do Congresso Nacional, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações legislativas do Plenário da Casa em que estiver tramitando.
 
 **Art. 10.** Se a Medida Provisória não tiver sua votação encerrada nas 2 (duas) Casas do Congresso Nacional, no prazo de 60 (sessenta) dias de sua publicação no Diário Oficial da União, estará automaticamente prorrogada uma única vez a sua vigência por igual período.
 
-**§ 1º** A prorrogação do prazo de vigência de Medida Provisória será comu- nicada em Ato do Presidente da Mesa do Congresso Nacional publicado no Diário Oficial da União.
+**§ 1º** A prorrogação do prazo de vigência de Medida Provisória será comunicada em Ato do Presidente da Mesa do Congresso Nacional publicado no Diário Oficial da União.
 
 40 Regimento Comum
 
 **§ 2º** A prorrogação do prazo de vigência de Medida Provisória não restaura os prazos da Casa do Congresso Nacional que estiver em atraso, prevalecendo a sequência e os prazos estabelecidos nos arts. 5º, 6º e 7º.
 
-**Art. 11.** Finalizado o prazo de vigência da Medida Provisória, inclusive o seu prazo de prorrogação, sem a conclusão da votação pelas 2 (duas) Casas do Congresso Nacional, ou aprovado projeto de lei de conversão com redação diferente da proposta pela Comissão Mista em seu parecer, ou ainda se a Me- dida Provisória for rejeitada, a Comissão Mista reunir-se-á para elaborar pro- jeto de decreto legislativo que discipline as relações jurídicas decorrentes da vigência de Medida Provisória. 15
+**Art. 11.** Finalizado o prazo de vigência da Medida Provisória, inclusive o seu prazo de prorrogação, sem a conclusão da votação pelas 2 (duas) Casas do Congresso Nacional, ou aprovado projeto de lei de conversão com redação diferente da proposta pela Comissão Mista em seu parecer, ou ainda se a Medida Provisória for rejeitada, a Comissão Mista reunir-se-á para elaborar projeto de decreto legislativo que discipline as relações jurídicas decorrentes da vigência de Medida Provisória. 15
 
 **§ 1º** Caso a Comissão Mista ou o relator designado não apresente projeto de decreto legislativo regulando as relações jurídicas decorrentes de Medida Provisória não apreciada, modificada ou rejeitada no prazo de 15 (quinze) dias, contado da decisão ou perda de sua vigência, poderá qualquer Deputado
 
@@ -1812,7 +1812,7 @@ posterior à EC 32/01 posterior à EC 32/01 ou a perda de eficácia de Medida Pr
 
 **§ 3º** A Comissão Mista somente será extinta após a publicação do decreto legislativo ou o transcurso do prazo de que trata o § 2º.
 
-**Art. 12.** Aprovada Medida Provisória, sem alteração de mérito, será o seu texto promulgado pelo Presidente da Mesa do Congresso Nacional para publi- cação, como lei, no Diário Oficial da União.
+**Art. 12.** Aprovada Medida Provisória, sem alteração de mérito, será o seu texto promulgado pelo Presidente da Mesa do Congresso Nacional para publicação, como lei, no Diário Oficial da União.
 
 **Art. 13.** Aprovado projeto de lei de conversão será ele enviado, pela Casa onde houver sido concluída a votação, à sanção do Presidente da República.
 
@@ -1824,11 +1824,11 @@ rio-Geral da Mesa do Senado Federal e do Secretário- Geral da Mesa da Câmara d
 
 Regimento Comum 41
 
-**Parágrafo único.** Quando expirar o prazo integral de vigência de Medida Provisória, incluída a prorrogação de que tratam os §§ 3º e 7º do art. 62 da Constituição Federal, com a redação dada pela Emenda Constitucional nº 32, de 2001, o Presidente da Mesa do Congresso Nacional comunicará o fato ao Presidente da República, fazendo publicar no Diário Oficial da União ato de- claratório de encerramento do prazo de vigência de Medida Provisória.
+**Parágrafo único.** Quando expirar o prazo integral de vigência de Medida Provisória, incluída a prorrogação de que tratam os §§ 3º e 7º do art. 62 da Constituição Federal, com a redação dada pela Emenda Constitucional nº 32, de 2001, o Presidente da Mesa do Congresso Nacional comunicará o fato ao Presidente da República, fazendo publicar no Diário Oficial da União ato declaratório de encerramento do prazo de vigência de Medida Provisória.
 
-**Art. 15.** A alternância prevista no § 1º do art. 3º terá início, na primeira Co- missão a ser constituída, após a publicação desta Resolução, com a Presidência de Senador e Relatoria de Deputado.
+**Art. 15.** A alternância prevista no § 1º do art. 3º terá início, na primeira Comissão a ser constituída, após a publicação desta Resolução, com a Presidência de Senador e Relatoria de Deputado.
 
-**Art. 16.** A Câmara dos Deputados e o Senado Federal adaptarão os seus Regi- mentos Internos com vistas à apreciação de Medidas Provisórias pelos respec- tivos Plenários de acordo com as disposições e os prazos previstos nesta Resolução.
+**Art. 16.** A Câmara dos Deputados e o Senado Federal adaptarão os seus Regimentos Internos com vistas à apreciação de Medidas Provisórias pelos respectivos Plenários de acordo com as disposições e os prazos previstos nesta Resolução.
 
 **Art. 17.** Norma específica disporá sobre o funcionamento das Comissões
 
@@ -1838,13 +1838,13 @@ Medida Provisória Medida Provisória Mistas de que tratam os arts. 2º a 5º de
 
 posterior à EC 32/01 posterior à EC 32/01
 
-**Parágrafo único.** Se for editada Medida Provisória durante o período de recesso do Congresso Nacional, a contagem dos prazos ficará suspensa, inician- do-se no primeiro dia da sessão legislativa ordinária ou extraordinária que se seguir à publicação de Medida Provisória.
+**Parágrafo único.** Se for editada Medida Provisória durante o período de recesso do Congresso Nacional, a contagem dos prazos ficará suspensa, iniciando-se no primeiro dia da sessão legislativa ordinária ou extraordinária que se seguir à publicação de Medida Provisória.
 
-**Art. 19.** O órgão de consultoria e assessoramento orçamentário da Casa a que pertencer o Relator de Medida Provisória encaminhará aos Relatores e à Co- missão, no prazo de 5 (cinco) dias de sua publicação, nota técnica com subsídios acerca da adequação financeira e orçamentária de Medida Provisória.
+**Art. 19.** O órgão de consultoria e assessoramento orçamentário da Casa a que pertencer o Relator de Medida Provisória encaminhará aos Relatores e à Comissão, no prazo de 5 (cinco) dias de sua publicação, nota técnica com subsídios acerca da adequação financeira e orçamentária de Medida Provisória.
 
 **Art. 20.** Às Medidas Provisórias em vigor na data da publicação da Emenda Constitucional nº 32, de 2001, aplicar-se-ão os procedimentos previstos na Resolução nº 1, de 1989-CN. 18
 
-**§ 1º** São mantidas em pleno funcionamento as Comissões Mistas já consti- tuídas, preservados os seus respectivos Presidentes, Vice-Presidentes e Relato- res, e designados Relatores Revisores, resguardada aos Líderes a prerrogativa prevista no art. 5º do Regimento Comum.
+**§ 1º** São mantidas em pleno funcionamento as Comissões Mistas já constituídas, preservados os seus respectivos Presidentes, Vice-Presidentes e Relatores, e designados Relatores Revisores, resguardada aos Líderes a prerrogativa prevista no art. 5º do Regimento Comum.
 
 **§ 2º** São convalidadas todas as emendas apresentadas às edições anteriores de Medida Provisória. 18 Remissão expressa em: art. 22.
 
@@ -1868,7 +1868,7 @@ Regimento Comum 43
 
 RESOLUÇÃO Nº 1/2006 DO CONGRESSO NACIONAL
 
-Dispõe sobre a Comissão Mista Perma- nente a que se refere o § 1º do art. 166 da Constituição, bem como a trami- tação das matérias a que se refere o mesmo artigo.
+Dispõe sobre a Comissão Mista Permanente a que se refere o § 1º do art. 166 da Constituição, bem como a tramitação das matérias a que se refere o mesmo artigo.
 
 O Congresso Nacional resolve:
 
@@ -1896,13 +1896,13 @@ III – documentos pertinentes ao acompanhamento e fiscalização da execução 
 
 44 Regimento Comum
 
-a) os relatórios de gestão fiscal, previstos no art. 54 da Lei Comple- mentar nº 101, de 2000; 21
+a) os relatórios de gestão fiscal, previstos no art. 54 da Lei Complementar nº 101, de 2000; 21
 
 b) as informações encaminhadas pelo Tribunal de Contas da União relativas à fiscalização de obras e serviços em que foram identificados indícios de irregularidades graves e relacionados em anexo à lei orçamentária anual, nos termos da lei de diretrizes orçamentárias; 22
 
 c) as demais informações encaminhadas pelo Tribunal de Contas da União ou por órgãos e entidades da administração federal, por intermédio do Congresso Nacional; 23
 
-d) os relatórios referentes aos atos de limitação de empenho e mo- vimentação financeira, nos termos do art. 9º da Lei Complementar nº 101, de 2000, e demais relatórios de avaliação e de acompanhamento da execução orçamentária e financeira, nos termos da lei de diretrizes orçamentárias; e 24
+d) os relatórios referentes aos atos de limitação de empenho e movimentação financeira, nos termos do art. 9º da Lei Complementar nº 101, de 2000, e demais relatórios de avaliação e de acompanhamento da execução orçamentária e financeira, nos termos da lei de diretrizes orçamentárias; e 24
 
 e) as informações prestadas pelo Poder Executivo, ao Congresso Nacional, nos termos dos §§ 4º e 5º do art. 9º da Lei Complementar nº 101, de 2000; 25
 
@@ -1924,7 +1924,7 @@ lei e medidas provisórias em tramitação.
 
 Regimento Comum 45
 
-I – determinar ao Tribunal de Contas da União a realização de fiscali- zações, inspeções e auditorias, bem como requisitar informações sobre a fisca- lização contábil, financeira, orçamentária, operacional e patrimonial e sobre resultados de fiscalizações, auditorias e inspeções realizadas;
+I – determinar ao Tribunal de Contas da União a realização de fiscalizações, inspeções e auditorias, bem como requisitar informações sobre a fiscalização contábil, financeira, orçamentária, operacional e patrimonial e sobre resultados de fiscalizações, auditorias e inspeções realizadas;
 
 II – requerer informações e documentos aos órgãos e entidades federais;
 
@@ -1960,13 +1960,13 @@ a Mesa do Congresso Nacional fixará as representações dos partidos e blocos p
 
 **§ 3º** A proporcionalidade partidária estabelecida na forma deste artigo prevalecerá por toda a sessão legislativa.
 
-**Art. 7º** Até o quinto dia útil do mês de março, os Líderes indicarão ao Presi- dente da Mesa do Congresso Nacional os membros titulares e suplentes em número equivalente à proporcionalidade de suas bancadas na CMO.
+**Art. 7º** Até o quinto dia útil do mês de março, os Líderes indicarão ao Presidente da Mesa do Congresso Nacional os membros titulares e suplentes em número equivalente à proporcionalidade de suas bancadas na CMO.
 
-**§ 1º** É vedada a designação, para membros titulares ou suplentes, de parla- mentares membros titulares ou suplentes que integraram a Comissão ante- rior. 28
+**§ 1º** É vedada a designação, para membros titulares ou suplentes, de parlamentares membros titulares ou suplentes que integraram a Comissão anterior. 28
 
-**§ 2º** Esgotado o prazo referido no caput, e não havendo indicação pelos Lí- deres, as vagas não preenchidas por partido ou bloco parlamentar serão ocu- padas pelos parlamentares mais idosos, dentre os de maior número de legisla- turas, mediante publicação da secretaria da CMO, observado o disposto no § 1º.
+**§ 2º** Esgotado o prazo referido no caput, e não havendo indicação pelos Líderes, as vagas não preenchidas por partido ou bloco parlamentar serão ocupadas pelos parlamentares mais idosos, dentre os de maior número de legislaturas, mediante publicação da secretaria da CMO, observado o disposto no § 1º.
 
-**Art. 8º** A representação na CMO é do partido ou bloco parlamentar, compe- tindo ao respectivo Líder solicitar, por escrito, ao Presidente da Mesa do Congresso Nacional, em qualquer oportunidade, a substituição de titular ou suplente. 29
+**Art. 8º** A representação na CMO é do partido ou bloco parlamentar, competindo ao respectivo Líder solicitar, por escrito, ao Presidente da Mesa do Congresso Nacional, em qualquer oportunidade, a substituição de titular ou suplente. 29
 
 **Art. 9º** O membro titular que não comparecer, durante a sessão legislativa, a Comissão Mista de Comissão Mista de 3 (três) reuniões consecutivas ou 6 (seis) alternadas, convocadas nos termos do art. 130, será desligado da CMO, exceto no caso de afastamento por missão oficial ou justificado por atestado médico. Orçamento - CMO § 1º Para efeito do disposto no caput, o Presidente comunicará imediatamen- Orçamento - CMO te o fato ao respectivo Líder do partido ou bloco parlamentar para que seja providenciada a substituição nos termos do art. 8º.
 
@@ -1994,7 +1994,7 @@ Regimento Comum 47
 
 Orçamento - CMO Orçamento - CMO titular mais idoso da CMO, dentre os de maior número de legislaturas.
 
-**Parágrafo único.** Se vagar o cargo de Presidente ou de Vice-Presidente, realizar-se-á nova eleição para escolha do sucessor, que deverá recair em repre- sentante da mesma Casa, salvo se faltarem menos de 3 (três) meses para o término do mandato, caso em que será provido na forma indicada no caput.
+**Parágrafo único.** Se vagar o cargo de Presidente ou de Vice-Presidente, realizar-se-á nova eleição para escolha do sucessor, que deverá recair em representante da mesma Casa, salvo se faltarem menos de 3 (três) meses para o término do mandato, caso em que será provido na forma indicada no caput.
 
 ##### Seção II Da Competência da Presidência
 
@@ -2026,7 +2026,7 @@ X – desempatar as votações, quando ostensivas;
 
 XI – declarar a inadmissibilidade das emendas, ressalvadas as emendas aos projetos de que trata o art. 25; 31
 
-XII – responder pela indicação ao Presidente da Mesa do Congresso Nacional das matérias que devem, nos termos da legislação em vigor, ser au- tuadas na forma de Aviso do Tribunal de Contas da União.
+XII – responder pela indicação ao Presidente da Mesa do Congresso Nacional das matérias que devem, nos termos da legislação em vigor, ser autuadas na forma de Aviso do Tribunal de Contas da União.
 
 **Parágrafo único.** Das decisões do Presidente caberá recurso ao Plenário da CMO.
 
@@ -2036,9 +2036,9 @@ Orçamento - CMO Orçamento - CMO
 
 **Art. 16.** A indicação e a designação dos Relatores observarão as seguintes disposições:
 
-I – as lideranças partidárias indicarão o Relator-Geral e o Relator da Re- ceita do projeto de lei orçamentária anual, o Relator do projeto de lei de dire- trizes orçamentárias e o Relator do projeto de lei do plano plurianual;
+I – as lideranças partidárias indicarão o Relator-Geral e o Relator da Receita do projeto de lei orçamentária anual, o Relator do projeto de lei de diretrizes orçamentárias e o Relator do projeto de lei do plano plurianual;
 
-II – o Relator do projeto de lei do plano plurianual será designado, alter- nadamente, dentre representantes do Senado Federal e da Câmara dos Depu- tados, não podendo pertencer ao mesmo partido ou bloco parlamentar do Presidente;
+II – o Relator do projeto de lei do plano plurianual será designado, alternadamente, dentre representantes do Senado Federal e da Câmara dos Deputados, não podendo pertencer ao mesmo partido ou bloco parlamentar do Presidente;
 
 31 Remissão expressa em: art. 146.
 
@@ -2080,13 +2080,13 @@ e) Relator do projeto de lei do plano plurianual.
 
 **Art. 17.** O Relator-Geral, o Relator da Receita e os Relatores Setoriais do projeto de lei orçamentária anual, os Relatores dos projetos de lei do plano plurianual e da lei de diretrizes orçamentárias e o Relator das contas de que trata o art. 56, caput, da Lei Complementar nº 101, de 2000, serão indicados no prazo de até 5 (cinco) dias após a instalação da CMO.
 
-**§ 1º** Dentre as relatorias setoriais do projeto de lei orçamentária anual, ca- berão ao Senado Federal 6 (seis) relatorias, observando-se o seguinte: 32
+**§ 1º** Dentre as relatorias setoriais do projeto de lei orçamentária anual, caberão ao Senado Federal 6 (seis) relatorias, observando-se o seguinte: 32
 
 I – quando o Relator-Geral pertencer à Câmara dos Deputados, caberão ao Senado Federal a primeira, a quarta, a sétima, a décima, a décima-terceira e a décima-quinta escolhas, e à Câmara dos Deputados as demais;
 
 II – quando o Relator-Geral pertencer ao Senado Federal, caberão ao Senado Federal a segunda, a quinta, a oitava, a décima, a décima-segunda e a décima-quarta escolhas, e à Câmara dos Deputados as demais.
 
-**§ 2º** Não havendo indicação de relator no prazo definido no caput, o Presi- dente designará como relator o membro do partido na CMO, obedecida:
+**§ 2º** Não havendo indicação de relator no prazo definido no caput, o Presidente designará como relator o membro do partido na CMO, obedecida:
 
 I – a proporcionalidade partidária e a proporcionalidade dos membros Comissão Mista de Comissão Mista de de cada Casa na CMO;
 
@@ -2106,7 +2106,7 @@ III – a ordem numérica das áreas temáticas definidas no art. 26, observado 
 
 Regimento Comum 51
 
-I – Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentá- ria;
+I – Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária;
 
 II – Comitê de Avaliação da Receita; 33
 
@@ -2144,9 +2144,9 @@ Comissão Mista de Comissão Mista de permanentes obedecerá ao critério da pro
 
 ##### Seção II Do Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária
 
-**Art. 22.** Ao Comitê de Avaliação, Fiscalização e Controle da Execução Orça- mentária cabe:
+**Art. 22.** Ao Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária cabe:
 
-I – acompanhar, avaliar e fiscalizar a execução orçamentária e financeira, inclusive os decretos de limitação de empenho e pagamento, o cumprimento das metas fixadas na lei de diretrizes orçamentárias e o desempenho dos pro- gramas governamentais;
+I – acompanhar, avaliar e fiscalizar a execução orçamentária e financeira, inclusive os decretos de limitação de empenho e pagamento, o cumprimento das metas fixadas na lei de diretrizes orçamentárias e o desempenho dos programas governamentais;
 
 II – analisar a consistência fiscal dos projetos de lei do plano plurianual e da lei orçamentária anual; 37
 
@@ -2158,7 +2158,7 @@ Comissão Mista de Comissão Mista de nhamento decorrente do disposto no inciso 
 
 V – analisar as demais informações encaminhadas pelo Tribunal de
 
-Orçamento - CMO Orçamento - CMO Contas da União, exceto as relativas a obras e serviços com indícios de irregu- laridades e as relativas à receita.
+Orçamento - CMO Orçamento - CMO Contas da União, exceto as relativas a obras e serviços com indícios de irregularidades e as relativas à receita.
 
 **§ 1º** A análise da consistência fiscal de que trata o inciso II será feita em conjunto com o Comitê de Avaliação da Receita.
 
@@ -2166,7 +2166,7 @@ Orçamento - CMO Orçamento - CMO Contas da União, exceto as relativas a obras 
 
 **§ 3º** O Comitê realizará bimestralmente:
 
-I – reuniões de avaliação de seus relatórios com representantes dos Mi- nistérios do Planejamento, Orçamento e Gestão e da Fazenda para discutir a evolução e as projeções das metas fiscais, dos grandes itens de despesa, em es-
+I – reuniões de avaliação de seus relatórios com representantes dos Ministérios do Planejamento, Orçamento e Gestão e da Fazenda para discutir a evolução e as projeções das metas fiscais, dos grandes itens de despesa, em es-
 
 37 Remissões expressas em: art. 22, § 1º e art. 54.
 
@@ -2174,7 +2174,7 @@ Regimento Comum 53
 
 pecial as projeções das despesas obrigatórias e de funcionamento dos órgãos e entidades para o exercício corrente e os 2 (dois) seguintes, bem como outras matérias de competência do Comitê;
 
-II – encontros técnicos com representantes de outros Ministérios para discutir a avaliação dos programas de sua responsabilidade, os critérios de aplicação de recursos, os critérios e efeitos da limitação de empenho, a respec- tiva execução orçamentária, inclusive das ações que foram objeto de emendas parlamentares, as projeções de necessidades de recursos para os exercícios se- guintes, bem como outras matérias de competência do Comitê.
+II – encontros técnicos com representantes de outros Ministérios para discutir a avaliação dos programas de sua responsabilidade, os critérios de aplicação de recursos, os critérios e efeitos da limitação de empenho, a respectiva execução orçamentária, inclusive das ações que foram objeto de emendas parlamentares, as projeções de necessidades de recursos para os exercícios seguintes, bem como outras matérias de competência do Comitê.
 
 ##### Seção III Do Comitê de Avaliação da Receita
 
@@ -2210,11 +2210,11 @@ e autorizados por determinação do Congresso Nacional, assim como das razões d
 
 IV – exercer as demais atribuições de competência da CMO, no âmbito da fiscalização e controle da execução de obras e serviços;
 
-V – subsidiar os Relatores no aperfeiçoamento da sistemática de alocação de recursos, por ocasião da apreciação de projetos de lei de natureza orçamentá- ria e suas alterações.
+V – subsidiar os Relatores no aperfeiçoamento da sistemática de alocação de recursos, por ocasião da apreciação de projetos de lei de natureza orçamentária e suas alterações.
 
 ##### Seção V Do Comitê de Admissibilidade de Emendas
 
-**Art. 25.** Ao Comitê de Admissibilidade de Emendas compete propor a inad- missibilidade das emendas apresentadas, inclusive as de Relator, aos projetos de lei orçamentária anual, de diretrizes orçamentárias e do plano plurianual. 38
+**Art. 25.** Ao Comitê de Admissibilidade de Emendas compete propor a inadmissibilidade das emendas apresentadas, inclusive as de Relator, aos projetos de lei orçamentária anual, de diretrizes orçamentárias e do plano plurianual. 38
 
 **§ 1º** Os relatórios das matérias de que trata o caput não poderão ser votados pela CMO sem votação prévia do relatório do Comitê, salvo deliberação em contrário do Plenário da CMO.
 
@@ -2340,9 +2340,9 @@ d) (Revogado pela Resolução nº 3, de 2015) Comissão Mista de e) (Revogado pe
 
 ##### Seção II Orçamento - CMO Orçamento - CMO Dos Comitês de Assessoramento
 
-**Art. 27.** Poderão ser constituídos até 2 (dois) comitês para apoio ao Relator- Geral, ao seu critério, com o mínimo de 3 (três) e o máximo de 10 (dez) inte- grantes, por ele indicados. 40
+**Art. 27.** Poderão ser constituídos até 2 (dois) comitês para apoio ao Relator- Geral, ao seu critério, com o mínimo de 3 (três) e o máximo de 10 (dez) integrantes, por ele indicados. 40
 
-**Parágrafo único.** A designação dos membros e dos coordenadores dos co- mitês a que se refere o caput obedecerá ao critério da proporcionalidade par- tidária e ao da proporcionalidade dos membros de cada Casa na CMO.
+**Parágrafo único.** A designação dos membros e dos coordenadores dos comitês a que se refere o caput obedecerá ao critério da proporcionalidade partidária e ao da proporcionalidade dos membros de cada Casa na CMO.
 
 40 Remissão expressa em: art. 74.
 
@@ -2350,15 +2350,15 @@ Regimento Comum 57
 
 ##### Seção III Da Modificação do Projeto de Lei Orçamentária Anual
 
-**Art. 28.** A proposta de modificação do projeto de lei orçamentária anual en- viada pelo Presidente da República ao Congresso Nacional, nos termos do art. 166, § 5º, da Constituição, somente será apreciada se recebida até o início da votação do Relatório Preliminar na CMO.
+**Art. 28.** A proposta de modificação do projeto de lei orçamentária anual enviada pelo Presidente da República ao Congresso Nacional, nos termos do art. 166, § 5º, da Constituição, somente será apreciada se recebida até o início da votação do Relatório Preliminar na CMO.
 
-**Parágrafo único.** Os pedidos para correção da programação orçamentária constante do projeto, originários de órgãos do Poder Executivo, somente serão examinados pelos Relatores se solicitados pelo Ministro de Estado da área correspondente, com a comprovação da ocorrência de erro ou omissão de or- dem técnica ou legal, e encaminhados pelo Ministro do Planejamento, Orça- mento e Gestão ao Presidente.
+**Parágrafo único.** Os pedidos para correção da programação orçamentária constante do projeto, originários de órgãos do Poder Executivo, somente serão examinados pelos Relatores se solicitados pelo Ministro de Estado da área correspondente, com a comprovação da ocorrência de erro ou omissão de ordem técnica ou legal, e encaminhados pelo Ministro do Planejamento, Orçamento e Gestão ao Presidente.
 
 ##### Seção IV Das Audiências Públicas
 
 **Art. 29.** A CMO realizará audiências públicas para o debate e o aprimoramento do projeto, para as quais convidará Ministros ou representantes dos órgãos de Planejamento, Orçamento e Fazenda do Poder Executivo e representantes dos órgãos e entidades integrantes das áreas temáticas.
 
-**§ 1º** As audiências públicas que tiverem como objeto o debate de assuntos relacionados aos campos temáticos regimentais das Comissões Permanentes Comissão Mista de Comissão Mista de do Senado Federal e da Câmara dos Deputados serão realizadas sob a coorde- nação da CMO, na forma de reuniões conjuntas.
+**§ 1º** As audiências públicas que tiverem como objeto o debate de assuntos relacionados aos campos temáticos regimentais das Comissões Permanentes Comissão Mista de Comissão Mista de do Senado Federal e da Câmara dos Deputados serão realizadas sob a coordenação da CMO, na forma de reuniões conjuntas.
 
 Orçamento - CMO Orçamento - CMO
 
@@ -2370,11 +2370,11 @@ Orçamento - CMO Orçamento - CMO
 
 **Art. 30.** A análise da estimativa da Receita e das respectivas emendas é de competência do Relator da Receita.
 
-**§ 1º** O Relatório da Receita será votado previamente à apresentação do Re- latório Preliminar, observados os prazos estabelecidos no art. 82.
+**§ 1º** O Relatório da Receita será votado previamente à apresentação do Relatório Preliminar, observados os prazos estabelecidos no art. 82.
 
 58 Regimento Comum
 
-**§ 2º** No prazo de até 10 (dez) dias após a votação do último Relatório Seto- rial, o Relator da Receita poderá propor a atualização da receita aprovada, tendo em vista eventual revisão de parâmetros e da legislação tributária, com base em avaliação do Comitê de Avaliação da Receita. 41
+**§ 2º** No prazo de até 10 (dez) dias após a votação do último Relatório Setorial, o Relator da Receita poderá propor a atualização da receita aprovada, tendo em vista eventual revisão de parâmetros e da legislação tributária, com base em avaliação do Comitê de Avaliação da Receita. 41
 
 **§ 3º** Os recursos oriundos da reestimativa prevista no § 2º serão alocados nas emendas coletivas de apropriação proporcionalmente aos atendimentos efetuados nos relatórios setoriais.
 
@@ -2386,7 +2386,7 @@ Orçamento - CMO Orçamento - CMO
 
 **Art. 32.** Poderá ser apresentada emenda de renúncia de receita, decorrente de projeto de lei de iniciativa do Congresso Nacional, em tramitação em qualquer das suas Casas, que satisfaça as seguintes condições: 42
 
-I – tenha recebido, previamente ao exame da compatibilidade e da ade- quação orçamentária e financeira, parecer favorável de mérito, na Casa de
+I – tenha recebido, previamente ao exame da compatibilidade e da adequação orçamentária e financeira, parecer favorável de mérito, na Casa de
 
 Comissão Mista de Comissão Mista de origem, pelas Comissões Permanentes;
 
@@ -2412,13 +2412,13 @@ I – exame da conjuntura macroeconômica e do endividamento e seu impacto sobre
 
 II – análise da evolução da arrecadação das receitas e da sua estimativa no projeto, com ênfase na metodologia e nos parâmetros utilizados;
 
-III – avaliação, em separado, das receitas próprias das entidades da admi- nistração indireta, em especial as pertencentes às agências reguladoras;
+III – avaliação, em separado, das receitas próprias das entidades da administração indireta, em especial as pertencentes às agências reguladoras;
 
 IV – demonstrativo das receitas reestimadas, comparando-as com as do projeto, classificadas por natureza e fonte;
 
 V – demonstrativo das propostas de pareceres às emendas à receita e de renúncia de receitas;
 
-VI – o montante de eventuais recursos adicionais decorrentes da reesti- mativa das receitas, discriminando as variações positivas e negativas por natu- reza e fonte de recursos;
+VI – o montante de eventuais recursos adicionais decorrentes da reestimativa das receitas, discriminando as variações positivas e negativas por natureza e fonte de recursos;
 
 VII – indicação dos montantes de despesa a serem reduzidos no Parecer Preliminar, quando necessário;
 
@@ -2450,9 +2450,9 @@ I – ser elaboradas no sistema de apresentação de emendas, sempre que possív
 
 II – permanecer disponíveis no sítio eletrônico oficial do Congresso Nacional, em local claramente identificado e de fácil acesso ao público geral.
 
-**Art. 38.** Emenda de remanejamento é a que propõe acréscimo ou inclusão de dotações e, simultaneamente, como fonte exclusiva de recursos, a anulação equivalente de dotações constantes do projeto, exceto as da Reserva de Con- tingência.
+**Art. 38.** Emenda de remanejamento é a que propõe acréscimo ou inclusão de dotações e, simultaneamente, como fonte exclusiva de recursos, a anulação equivalente de dotações constantes do projeto, exceto as da Reserva de Contingência.
 
-**§ 1º** A emenda de remanejamento somente poderá ser aprovada com a anulação das dotações indicadas na própria emenda, observada a compatibili- dade das fontes de recursos.
+**§ 1º** A emenda de remanejamento somente poderá ser aprovada com a anulação das dotações indicadas na própria emenda, observada a compatibilidade das fontes de recursos.
 
 **§ 2º** (Revogado) Comissão Mista de Art. 39. Emenda de apropriação é a que propõe acréscimo ou inclusão de Comissão Mista de dotações e, simultaneamente, como fonte de recursos, a anulação equivalente
 
@@ -2488,7 +2488,7 @@ IV – não contrarie as normas desta Resolução, bem como as previamente aprov
 
 **§ 2º** Caso a emenda de acréscimo ou de inclusão seja aprovada nos termos do § 5º do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024, as programações dela decorrentes:
 
-I – deverão receber os identificadores próprios das despesas discricioná- rias do Poder Executivo, em atenção aos §§ 2º e 5º, inciso I, do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024;
+I – deverão receber os identificadores próprios das despesas discricionárias do Poder Executivo, em atenção aos §§ 2º e 5º, inciso I, do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024;
 
 Comissão Mista de Comissão Mista de
 
@@ -2496,11 +2496,11 @@ II – não se sujeitam às indicações de que tratam o art. 3º, § 2º, e o a
 
 III – serão consideradas como despesas discricionárias do Poder Execu- Orçamento - CMO Orçamento - CMO tivo, sem distinção na execução orçamentária.
 
-**Art. 42.** A emenda ao projeto não será aprovada em valor superior ao solici- tado, ressalvados os casos de remanejamento entre emendas de mesmo autor.
+**Art. 42.** A emenda ao projeto não será aprovada em valor superior ao solicitado, ressalvados os casos de remanejamento entre emendas de mesmo autor.
 
 ###### Subseção III Das Emendas de Comissão
 
-**Art. 43.** As comissões permanentes do Senado Federal e da Câmara dos De- putados e as comissões mistas permanentes do Congresso Nacional, no âmbito de suas competências regimentais, poderão apresentar emendas ao projeto.
+**Art. 43.** As comissões permanentes do Senado Federal e da Câmara dos Deputados e as comissões mistas permanentes do Congresso Nacional, no âmbito de suas competências regimentais, poderão apresentar emendas ao projeto.
 
 **Art. 44.** As emendas de Comissão deverão: 44
 
@@ -2510,11 +2510,11 @@ III – serão consideradas como despesas discricionárias do Poder Execu- Orça
 
 I – ser apresentadas juntamente com a ata da reunião que decidiu por sua apresentação, conforme modelo constante do Anexo I; 45
 
-II – ter caráter institucional e representar interesse nacional ou regional, observada a definição de ações estruturantes do § 1º do art. 2º da Lei Comple- mentar nº 210, de 2024, vedada a destinação a entidades privadas, salvo se contemplarem programação constante do projeto ou relativa a ações e serviços públicos de saúde; e
+II – ter caráter institucional e representar interesse nacional ou regional, observada a definição de ações estruturantes do § 1º do art. 2º da Lei Complementar nº 210, de 2024, vedada a destinação a entidades privadas, salvo se contemplarem programação constante do projeto ou relativa a ações e serviços públicos de saúde; e
 
-III – conter, na sua justificação, elementos que permitam aferir os benefí- cios sociais e econômicos para a população beneficiada pela respectiva política pública.
+III – conter, na sua justificação, elementos que permitam aferir os benefícios sociais e econômicos para a população beneficiada pela respectiva política pública.
 
-**§ 1º** Poderão ser apresentadas, por comissão, até 6 (seis) emendas de apro- priação e 2 (duas) de remanejamento. 46
+**§ 1º** Poderão ser apresentadas, por comissão, até 6 (seis) emendas de apropriação e 2 (duas) de remanejamento. 46
 
 I – (Revogado pela Resolução nº 3, de 2015)
 
@@ -2530,23 +2530,23 @@ Comissão Mista de Comissão Mista de
 
 **§ 5º** O relatório aprovado será encaminhado à CMO juntamente com a ata Orçamento - CMO Orçamento - CMO da reunião e disponibilizado nas páginas da comissão permanente e da CMO.
 
-**§ 6º** As solicitações de alterações nas programações orçamentárias oriundas de emendas de comissão, nos termos do § 8º do art. 165 da Constituição Fede- ral, deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo II.
+**§ 6º** As solicitações de alterações nas programações orçamentárias oriundas de emendas de comissão, nos termos do § 8º do art. 165 da Constituição Federal, deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo II.
 
-**§ 7º** A solicitação de alteração de programação decorrente de emenda so- mente será deliberada pela comissão quando proposta formalmente pelo par- lamentar solicitante da emenda aprovada.
+**§ 7º** A solicitação de alteração de programação decorrente de emenda somente será deliberada pela comissão quando proposta formalmente pelo parlamentar solicitante da emenda aprovada.
 
 45 Remissão expressa em: art. 78, III. 46 Remissão expressa em: art. 142.
 
 Regimento Comum 63
 
-**§ 8º** Os recursos alocados para complementação de transferências automá- ticas e regulares da União para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, po- derão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.
+**§ 8º** Os recursos alocados para complementação de transferências automáticas e regulares da União para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, poderão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.
 
-**Art. 45.** As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações no âmbito do mesmo órgão orçamentário, ob- servada a compatibilidade das fontes de recursos.
+**Art. 45.** As emendas de remanejamento somente poderão propor acréscimos e cancelamentos em dotações no âmbito do mesmo órgão orçamentário, observada a compatibilidade das fontes de recursos.
 
 **Art. 45-A.** As indicações das emendas de comissão:
 
 I – quando encaminhadas pelos líderes partidários para deliberação das comissões, constarão de ata da reunião da bancada partidária, aprovada pela maioria dos membros, conforme modelo constante do Anexo III;
 
-II – serão apreciadas pelas respectivas comissões temáticas, devendo as indicações aprovadas serem encaminhadas ao Poder Executivo, no prazo de 5 (cinco) dias, com a ata da reunião que as aprovou, conforme modelo cons- tante do Anexo IV.
+II – serão apreciadas pelas respectivas comissões temáticas, devendo as indicações aprovadas serem encaminhadas ao Poder Executivo, no prazo de 5 (cinco) dias, com a ata da reunião que as aprovou, conforme modelo constante do Anexo IV.
 
 **§ 1º** As atas das reuniões das comissões em que forem aprovadas as indi-
 
@@ -2566,7 +2566,7 @@ I – ter sede em funcionamento contínuo nos últimos 3 (três) anos;
 
 II – ter comprovada capacidade gerencial, técnica e operacional, com corpo técnico próprio, para atuar no Estado favorecido e na área a que se refere a programação orçamentária decorrente da emenda parlamentar;
 
-III – ter prestações de contas aprovadas dos recursos anteriormente re- cebidos, quando for o caso, nos prazos e nas condições estabelecidos na legis- lação, e inexistência de prestação de contas rejeitada; e
+III – ter prestações de contas aprovadas dos recursos anteriormente recebidos, quando for o caso, nos prazos e nas condições estabelecidos na legislação, e inexistência de prestação de contas rejeitada; e
 
 IV – comprometer-se a disponibilizar ao cidadão, em seu sítio eletrônico ou, na falta deste, em sua sede, consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamento da aplicação dos recursos.
 
@@ -2588,17 +2588,17 @@ III – considerarão, no caso de demais projetos e ações estruturantes, aquel
 
 IV – somente poderão destinar recursos para unidade da Federação não representada pela bancada quando se tratar de projetos de amplitude nacional;
 
-V – deverão, em relação às demais ações e equipamentos públicos prio- ritários para a unidade da Federação representada pela bancada, observar o seguinte:
+V – deverão, em relação às demais ações e equipamentos públicos prioritários para a unidade da Federação representada pela bancada, observar o seguinte:
 
 47 Remissões expressas em: arts. 87 e 97. 48 Remissão expressa em: art. 78, II.
 
 Regimento Comum 65
 
-a) é vedada a apresentação de emendas cuja programação possa resultar, na execução, em transferências voluntárias, convênios ou similares para mais de um ente federativo ou entidade privada, ressalvada a destinação de recursos para o fundo estadual de saúde e para um ou mais fundos munici- pais de saúde;
+a) é vedada a apresentação de emendas cuja programação possa resultar, na execução, em transferências voluntárias, convênios ou similares para mais de um ente federativo ou entidade privada, ressalvada a destinação de recursos para o fundo estadual de saúde e para um ou mais fundos municipais de saúde;
 
-b) é admitida a destinação de recursos para outra unidade da Fede- ração, desde que se trate da matriz da entidade e que ela tenha sede em Estado diverso do Estado da bancada onde será realizada a aquisição de equipamentos ou a realização dos serviços.
+b) é admitida a destinação de recursos para outra unidade da Federação, desde que se trate da matriz da entidade e que ela tenha sede em Estado diverso do Estado da bancada onde será realizada a aquisição de equipamentos ou a realização dos serviços.
 
-VI – deverão, em sua justificação, conter, no mínimo, elementos que permitam identificar a relevância social e econômica da proposta, e os benefí- cios gerados para a população afetada.
+VI – deverão, em sua justificação, conter, no mínimo, elementos que permitam identificar a relevância social e econômica da proposta, e os benefícios gerados para a população afetada.
 
 **§ 1º** Poderão ser apresentadas até 11 (onze) emendas por bancada, sendo 3 (três) destinadas, exclusivamente, à continuidade de obras já iniciadas, até sua conclusão, desde que tenham objeto certo e determinado e constem do registro de que trata o § 15 do art. 165 da Constituição Federal. 49
 
@@ -2608,7 +2608,7 @@ Comissão Mista de Comissão Mista de
 
 I – constarem do projeto de lei orçamentária;
 
-II – os recursos inscritos em restos a pagar forem suficientes para a con- clusão da obra; ou Orçamento - CMO III – houver comprovado impedimento legal à continuidade da obra. Orçamento - CMO
+II – os recursos inscritos em restos a pagar forem suficientes para a conclusão da obra; ou Orçamento - CMO III – houver comprovado impedimento legal à continuidade da obra. Orçamento - CMO
 
 IV – (Revogado)
 
@@ -2624,7 +2624,7 @@ emenda necessária à continuidade do projeto.
 
 66 Regimento Comum
 
-**§ 4º** As solicitações de alterações nas programações orçamentárias oriundas de emendas de bancada, quando realizadas nos termos do § 8º do art. 165 da Constituição Federal, deverão obedecer aos requisitos estabelecidos na respec- tiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo VII.
+**§ 4º** As solicitações de alterações nas programações orçamentárias oriundas de emendas de bancada, quando realizadas nos termos do § 8º do art. 165 da Constituição Federal, deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo VII.
 
 **§ 4º-A.** A solicitação de alteração de programação decorrente de emenda somente será deliberada pela bancada quando proposta formalmente por parlamentar solicitante da emenda aprovada.
 
@@ -2638,7 +2638,7 @@ II – a compra de equipamentos e material permanente, desde que possa ser execu
 
 III – as despesas com custeio, desde que possam ser executadas na mesma ação orçamentária.
 
-**§ 7º** No caso de aquisição de equipamentos e materiais permanentes por um único ente, o percentual referente a partes divisíveis abrange todos os Comissão Mista de Comissão Mista de equipamentos e matérias possíveis de serem adquiridos no âmbito da ação orçamentária, independentemente do seu tipo e dos destinatários da doação ou cessão dos mesmos. Orçamento - CMO § 8º Os recursos alocados para complementação de transferências automá- Orçamento - CMO ticas e regulares da União para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, po- derão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.
+**§ 7º** No caso de aquisição de equipamentos e materiais permanentes por um único ente, o percentual referente a partes divisíveis abrange todos os Comissão Mista de Comissão Mista de equipamentos e matérias possíveis de serem adquiridos no âmbito da ação orçamentária, independentemente do seu tipo e dos destinatários da doação ou cessão dos mesmos. Orçamento - CMO § 8º Os recursos alocados para complementação de transferências automá- Orçamento - CMO ticas e regulares da União para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, poderão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.
 
 **Art. 48.** (Revogado)
 
@@ -2664,7 +2664,7 @@ I – ter sede em funcionamento contínuo nos últimos 3 (três) anos;
 
 II – ter comprovada capacidade gerencial, técnica e operacional, com corpo técnico próprio, para atuar no Estado favorecido e na área a que se refere a programação orçamentária decorrente da emenda parlamentar;
 
-III – ter prestações de contas aprovadas dos recursos anteriormente re- cebidos, quando for o caso, nos prazos e nas condições estabelecidos na legis- lação, e inexistência de prestação de contas rejeitada; e
+III – ter prestações de contas aprovadas dos recursos anteriormente recebidos, quando for o caso, nos prazos e nas condições estabelecidos na legislação, e inexistência de prestação de contas rejeitada; e
 
 Comissão Mista de Comissão Mista de
 
@@ -2716,7 +2716,7 @@ Regimento Comum 69
 
 ###### Subseção VI Do Parecer Preliminar 52
 
-**Art. 51.** O Relator-Geral apresentará Relatório Preliminar que, aprovado pelo Plenário da CMO, estabelecerá os parâmetros e critérios que deverão ser obe- decidos na elaboração do relatório do projeto pelo Relator-Geral e pelos Rela- tores Setoriais.
+**Art. 51.** O Relator-Geral apresentará Relatório Preliminar que, aprovado pelo Plenário da CMO, estabelecerá os parâmetros e critérios que deverão ser obedecidos na elaboração do relatório do projeto pelo Relator-Geral e pelos Relatores Setoriais.
 
 **Art. 52.** O Relatório Preliminar será composto de duas partes:
 
@@ -2740,7 +2740,7 @@ II – Parte Especial, que conterá, no mínimo:
 
 a) as condições, restrições e limites que deverão ser obedecidos,
 
-Orçamento - CMO Orçamento - CMO pelos Relatores Setoriais e pelo Relator-Geral, no remanejamento e no cance- lamento de dotações constantes do projeto;
+Orçamento - CMO Orçamento - CMO pelos Relatores Setoriais e pelo Relator-Geral, no remanejamento e no cancelamento de dotações constantes do projeto;
 
 b) os eventuais cancelamentos prévios, efetuados nas dotações constantes do projeto, antecedentes à atuação dos Relatores Setoriais;
 
@@ -2774,15 +2774,15 @@ m) (Revogado pela Resolução nº 3, de 2015)
 
 **Art. 53.** O Parecer Preliminar poderá:
 
-I – determinar o remanejamento de dotações em nível de função, sub- função, programa, ação, órgão ou área temática;
+I – determinar o remanejamento de dotações em nível de função, sub-função, programa, ação, órgão ou área temática;
 
-II – definir outras alterações e limites que contribuam para adequar a estrutura, a composição e a distribuição de recursos às necessidades da progra- mação orçamentária;
+II – definir outras alterações e limites que contribuam para adequar a estrutura, a composição e a distribuição de recursos às necessidades da programação orçamentária;
 
 Comissão Mista de Comissão Mista de
 
 III – (Revogado pela Resolução nº 3, de 2015 )
 
-IV – autorizar o relator-geral a apresentar emendas que tenham por ob- jetivo a inclusão de programação ou o acréscimo de valores em programações
+IV – autorizar o relator-geral a apresentar emendas que tenham por objetivo a inclusão de programação ou o acréscimo de valores em programações
 
 Orçamento - CMO Orçamento - CMO constantes do projeto, devendo nesse caso especificar seu limite financeiro total, assim como o rol de políticas públicas passível de ser objeto de emendas.
 
@@ -2790,7 +2790,7 @@ Orçamento - CMO Orçamento - CMO constantes do projeto, devendo nesse caso espe
 
 **§ 2º** (Revogado)
 
-**Art. 54.** O Relatório do Comitê de Avaliação, Fiscalização e Controle da Exe- cução Orçamentária que analisar a consistência fiscal do projeto, nos termos do disposto no art. 22, II, será parte integrante do Parecer Preliminar.
+**Art. 54.** O Relatório do Comitê de Avaliação, Fiscalização e Controle da Execução Orçamentária que analisar a consistência fiscal do projeto, nos termos do disposto no art. 22, II, será parte integrante do Parecer Preliminar.
 
 **Art. 55.** Ao Relatório Preliminar poderão ser apresentadas emendas, por parlamentares e pelas Comissões Permanentes das duas Casas do Congresso Nacional.
 
@@ -2798,11 +2798,11 @@ Regimento Comum 71
 
 ###### Subseção VII Da Distribuição de Recursos
 
-**Art. 56.** A Reserva de Recursos será composta dos eventuais recursos prove- nientes da reestimativa das receitas, da Reserva de Contingência e outros defi- nidos no Parecer Preliminar, deduzidos os recursos para atendimento de
+**Art. 56.** A Reserva de Recursos será composta dos eventuais recursos provenientes da reestimativa das receitas, da Reserva de Contingência e outros definidos no Parecer Preliminar, deduzidos os recursos para atendimento de
 
 emendas individuais, de despesas obrigatórias e de outras despesas definidas naquele Parecer. 53
 
-**Parágrafo único.** Não integram a base de cálculo do caput os recursos pro- venientes de autorizações de cancelamentos seletivos contidas no Parecer Preliminar que dependam de avaliação posterior dos Relatores.
+**Parágrafo único.** Não integram a base de cálculo do caput os recursos provenientes de autorizações de cancelamentos seletivos contidas no Parecer Preliminar que dependam de avaliação posterior dos Relatores.
 
 **Art. 57.** Os recursos líquidos destinados ao atendimento de emendas coletivas de apropriação, calculados de acordo com o art. 56, caput , terão o seguinte destino, observada a vinculação de fontes: 54
 
@@ -2822,7 +2822,7 @@ I – 50% (cinqüenta por cento) com base nos critérios estabelecidos para
 
 Orçamento - CMO Orçamento - CMO o Fundo de Participação dos Estados e do Distrito Federal - FPE;
 
-II – 40% (quarenta por cento) com base na média histórica de atendimen- to das respectivas Bancadas Estaduais nos últimos 3 (três) anos;
+II – 40% (quarenta por cento) com base na média histórica de atendimento das respectivas Bancadas Estaduais nos últimos 3 (três) anos;
 
 III – 10% (dez por cento) com base na população residente estimada pelo IBGE.
 
@@ -2844,15 +2844,15 @@ de emendas de Comissão não seja inferior a 15 % (quinze por cento) do total do
 
 ###### Subseção IX Dos Relatores Setoriais
 
-**Art. 61.** Os Relatores Setoriais utilizarão, para atendimento de emendas cole- tivas de apropriação, as fontes de recursos definidas no Parecer Preliminar.
+**Art. 61.** Os Relatores Setoriais utilizarão, para atendimento de emendas coletivas de apropriação, as fontes de recursos definidas no Parecer Preliminar.
 
-**Art. 62.** Os Relatores Setoriais debaterão o projeto nas Comissões Permanentes, antes da apresentação de seus relatórios, observadas as áreas temáticas corres- pondentes, podendo ser convidados representantes da sociedade civil. Comissão Mista de Art. 63. Os membros das Comissões Permanentes do Senado Federal e da Comissão Mista de Câmara dos Deputados serão convidados para participar da discussão dos re-
+**Art. 62.** Os Relatores Setoriais debaterão o projeto nas Comissões Permanentes, antes da apresentação de seus relatórios, observadas as áreas temáticas correspondentes, podendo ser convidados representantes da sociedade civil. Comissão Mista de Art. 63. Os membros das Comissões Permanentes do Senado Federal e da Comissão Mista de Câmara dos Deputados serão convidados para participar da discussão dos re-
 
 Orçamento - CMO Orçamento - CMO latórios setoriais pertinentes.
 
 **Art. 64.** O Relator Setorial que, no prazo regimental, não apresentar o seu relatório, será destituído. 59
 
-**Parágrafo único.** Ocorrendo o previsto no caput, a programação orçamentá- ria da respectiva área temática e as emendas a ela apresentadas serão apreciadas exclusivamente pelo Relator-Geral. 60
+**Parágrafo único.** Ocorrendo o previsto no caput, a programação orçamentária da respectiva área temática e as emendas a ela apresentadas serão apreciadas exclusivamente pelo Relator-Geral. 60
 
 58 Remissão expressa em: art. 57, III. 59 Remissão expressa em: art. 69. 60 Remissão expressa em: art. 127, parágrafo único.
 
@@ -2862,11 +2862,11 @@ Regimento Comum 73
 
 **Art. 65.** A apreciação da Reserva de Contingência e do texto da lei será de responsabilidade do Relator-Geral.
 
-**Art. 66.** O Relator-Geral poderá propor, em seu relatório, acréscimos e cance- lamentos aos valores aprovados para as emendas coletivas de apropriação nos pareceres setoriais, utilizando as fontes de recursos definidas no Parecer Preli- minar.
+**Art. 66.** O Relator-Geral poderá propor, em seu relatório, acréscimos e cancelamentos aos valores aprovados para as emendas coletivas de apropriação nos pareceres setoriais, utilizando as fontes de recursos definidas no Parecer Preliminar.
 
-**Parágrafo único.** O cancelamento de que trata o caput não poderá ser supe- rior a 10 % (dez por cento) do valor aprovado para cada emenda no Parecer Setorial.
+**Parágrafo único.** O cancelamento de que trata o caput não poderá ser superior a 10 % (dez por cento) do valor aprovado para cada emenda no Parecer Setorial.
 
-**Art. 67.** É vedado ao Relator-Geral propor a aprovação de emendas com Pa- recer Setorial pela rejeição.
+**Art. 67.** É vedado ao Relator-Geral propor a aprovação de emendas com Parecer Setorial pela rejeição.
 
 **Art. 68.** O Relator-Geral poderá propor, em seu relatório, alterações no atendimento das emendas de Bancadas Estaduais, por solicitação de 2/3 (dois terços) dos Deputados e 2/3 (dois terços) dos Senadores da respectiva bancada.
 
@@ -2888,9 +2888,9 @@ c) os efeitos da aprovação dos créditos especiais e extraordinários aprovado
 
 d) os critérios utilizados nos cancelamentos e acréscimos efetuados na programação orçamentária e seus efeitos sobre a distribuição regional;
 
-e) as medidas adotadas em relação às informações enviadas pelo Tribunal de Contas da União quanto às obras e serviços com indícios de irre- gularidades graves, justificando sua inclusão ou manutenção;
+e) as medidas adotadas em relação às informações enviadas pelo Tribunal de Contas da União quanto às obras e serviços com indícios de irregularidades graves, justificando sua inclusão ou manutenção;
 
-II – indicar, para votação em separado, os subtítulos que contenham contrato, convênio, parcela, trecho ou subtrecho em que foram identificados, de acordo com informações do Tribunal de Contas da União, indícios de irre- gularidades graves;
+II – indicar, para votação em separado, os subtítulos que contenham contrato, convênio, parcela, trecho ou subtrecho em que foram identificados, de acordo com informações do Tribunal de Contas da União, indícios de irregularidades graves;
 
 III – apresentar demonstrativos:
 
@@ -2906,15 +2906,15 @@ IV – anexar os espelhos das emendas de Relator, acompanhados dos Comissão Mis
 
 Orçamento - CMO Orçamento - CMO
 
-**Art. 71.** Se o Relator concluir por substitutivo, deverá apresentar a progra- mação de trabalho na forma de autógrafo.
+**Art. 71.** Se o Relator concluir por substitutivo, deverá apresentar a programação de trabalho na forma de autógrafo.
 
 **Art. 72.** O relatório do Relator-Geral deverá apresentar demonstrativo das propostas de pareceres às emendas ao texto e de cancelamento.
 
 **Art. 73.** Os seguintes demonstrativos deverão estar disponíveis na CMO, até a apresentação dos relatórios correspondentes:
 
-I – dos acréscimos e cancelamentos das dotações por unidade orçamentá- ria e por subtítulo, com a especificação das metas correspondentes, indicando expressamente aqueles constantes das informações encaminhadas pelo Tribunal de Contas da União, nos termos do art. 2º, III, b;
+I – dos acréscimos e cancelamentos das dotações por unidade orçamentária e por subtítulo, com a especificação das metas correspondentes, indicando expressamente aqueles constantes das informações encaminhadas pelo Tribunal de Contas da União, nos termos do art. 2º, III, b;
 
-II – dos acréscimos e cancelamentos das dotações por Unidade da Fede- ração.
+II – dos acréscimos e cancelamentos das dotações por Unidade da Federação.
 
 Regimento Comum 75
 
@@ -2928,17 +2928,17 @@ Regimento Comum 75
 
 **Art. 76.** A apreciação do Relatório Geral somente terá início após a aprovação, pelo Congresso Nacional, do projeto de lei do plano plurianual ou de projeto de lei que o revise.
 
-**Art. 77.** Na apreciação do relatório do Relator-Geral serão votadas, inicialmen- te, as emendas que proponham cancelamento parcial ou total de dotações constantes do projeto e, em seguida, as emendas destinadas a alterar o texto do projeto, ressalvados os destaques.
+**Art. 77.** Na apreciação do relatório do Relator-Geral serão votadas, inicialmente, as emendas que proponham cancelamento parcial ou total de dotações constantes do projeto e, em seguida, as emendas destinadas a alterar o texto do projeto, ressalvados os destaques.
 
-**Art. 78.** O remanejamento de valores entre emendas de um mesmo autor so- mente será acatado se solicitado ao Presidente, até a apresentação do Relatório Setorial respectivo, pelo:
+**Art. 78.** O remanejamento de valores entre emendas de um mesmo autor somente será acatado se solicitado ao Presidente, até a apresentação do Relatório Setorial respectivo, pelo:
 
 I – autor da emenda, no caso de emenda individual;
 
 Comissão Mista de Comissão Mista de
 
-II – coordenador de Bancada Estadual ou membro da CMO por ele auto- rizado, observado o art. 47, I;
+II – coordenador de Bancada Estadual ou membro da CMO por ele autorizado, observado o art. 47, I;
 
-III – Presidente de Comissão Permanente da Câmara dos Deputados ou Orçamento - CMO Orçamento - CMO do Senado Federal ou membro da Comissão autorizado pelo respectivo Presi- dente, observado o art. 44, I.
+III – Presidente de Comissão Permanente da Câmara dos Deputados ou Orçamento - CMO Orçamento - CMO do Senado Federal ou membro da Comissão autorizado pelo respectivo Presidente, observado o art. 44, I.
 
 ###### Subseção II Dos Destaques
 
@@ -2948,11 +2948,11 @@ III – Presidente de Comissão Permanente da Câmara dos Deputados ou Orçament
 
 I – ao projeto:
 
-a) para recompor dotação cancelada, até o limite de 3 (três) desta- ques por membro da CMO, inadmitidos os que tenham como objetivo recom- por dotação reduzida por cancelamento linear;
+a) para recompor dotação cancelada, até o limite de 3 (três) destaques por membro da CMO, inadmitidos os que tenham como objetivo recom- por dotação reduzida por cancelamento linear;
 
 76 Regimento Comum
 
-b) para restabelecimento de dispositivo ou parte de dispositivo su- primido do texto da lei;
+b) para restabelecimento de dispositivo ou parte de dispositivo suprimido do texto da lei;
 
 II – ao substitutivo:
 
@@ -2962,7 +2962,7 @@ b) para supressão de dispositivo ou parte de dispositivo constante do texto da 
 
 III – à emenda:
 
-a) à despesa, para aumentar ou incluir dotação, por meio de apro- vação de emenda com voto do Relator pela rejeição ou aprovação parcial;
+a) à despesa, para aumentar ou incluir dotação, por meio de aprovação de emenda com voto do Relator pela rejeição ou aprovação parcial;
 
 b) à despesa, para reduzir dotação, por meio de rejeição de emenda com voto do Relator pela aprovação ou aprovação parcial; 61
 
@@ -2984,7 +2984,7 @@ i) de texto, para inclusão de dispositivo do texto da lei, por meio de aprovaç
 
 **Parágrafo único.** Solicitada a votação em separado de destaque, a sua rejeição implica a rejeição dos valores propostos pelo relator em seu voto.
 
-**Art. 81.** O destaque com a finalidade de incluir, aumentar ou recompor do- tação, ou reduzir receita, somente poderá ser aprovado pela CMO caso tenha sido:
+**Art. 81.** O destaque com a finalidade de incluir, aumentar ou recompor dotação, ou reduzir receita, somente poderá ser aprovado pela CMO caso tenha sido:
 
 61 Remissão expressa em: art. 81, I, c. 62 Remissão expressa em: art. 81, I, c.
 
@@ -2992,7 +2992,7 @@ Regimento Comum 77
 
 I – identificada a origem dos recursos necessários ao seu atendimento, admitidos somente os provenientes de:
 
-a) cancelamento de dotação proposto em emenda do autor do des- taque;
+a) cancelamento de dotação proposto em emenda do autor do destaque;
 
 b) remanejamento de dotação entre emendas do autor do destaque;
 
@@ -3014,7 +3014,7 @@ III – de 1º a 20 de outubro para apresentação de emendas à despesa e à
 
 Comissão Mista de Comissão Mista de receita, inclusive renúncia de receita; 64
 
-IV – até 3 (três) dias para publicação e distribuição de avulsos das emen- das, a partir do término do prazo definido no inciso III; Orçamento - CMO V – até 10 (dez) dias para apresentação, publicação e distribuição do Re- Orçamento - CMO latório da Receita, a partir do prazo definido no inciso III; 65
+IV – até 3 (três) dias para publicação e distribuição de avulsos das emendas, a partir do término do prazo definido no inciso III; Orçamento - CMO V – até 10 (dez) dias para apresentação, publicação e distribuição do Re- Orçamento - CMO latório da Receita, a partir do prazo definido no inciso III; 65
 
 VI – até 3 (três) dias para votação do Relatório da Receita e suas emendas, a partir do prazo definido no inciso V; 66
 
@@ -3024,11 +3024,11 @@ VII – até 2 (dois) dias para apresentação, publicação e distribuição do
 
 78 Regimento Comum
 
-VIII – até 3 (três) dias para apresentação de emendas ao Relatório Preli- minar, a partir do término do prazo definido no inciso VII; 68
+VIII – até 3 (três) dias para apresentação de emendas ao Relatório Preliminar, a partir do término do prazo definido no inciso VII; 68
 
 IX – até 3 (três) dias para votação do Relatório Preliminar e suas emendas, a partir do término do prazo definido no inciso VIII; 69
 
-X – até 10 (dez) dias para apresentação, publicação e distribuição dos re- latórios setoriais, a partir do término do prazo definido no inciso IX; 70
+X – até 10 (dez) dias para apresentação, publicação e distribuição dos relatórios setoriais, a partir do término do prazo definido no inciso IX; 70
 
 XI – até 10 (dez) dias para votação dos relatórios setoriais, a partir do término do prazo definido no inciso X; 71
 
@@ -3054,11 +3054,11 @@ Regimento Comum 79
 
 ##### Seção I Das Diretrizes Gerais
 
-**Art. 83.** A proposta de modificação do projeto de lei de diretrizes orçamentá- rias enviada pelo Presidente da República ao Congresso Nacional nos termos do art. 166, § 5º, da Constituição, somente será apreciada se recebida até o início da votação do Relatório Preliminar na CMO.
+**Art. 83.** A proposta de modificação do projeto de lei de diretrizes orçamentárias enviada pelo Presidente da República ao Congresso Nacional nos termos do art. 166, § 5º, da Constituição, somente será apreciada se recebida até o início da votação do Relatório Preliminar na CMO.
 
 ##### Seção II Das Audiências Públicas
 
-**Art. 84.** Antes da apresentação do Relatório Preliminar, será realizada audiên- cia pública com o Ministro do Planejamento, Orçamento e Gestão para dis- cussão do projeto.
+**Art. 84.** Antes da apresentação do Relatório Preliminar, será realizada audiência pública com o Ministro do Planejamento, Orçamento e Gestão para discussão do projeto.
 
 **§ 1º** O Presidente poderá solicitar ao Ministro que encaminhe à CMO, no prazo de até 5 (cinco) dias antes da audiência, textos explicativos sobre:
 
@@ -3078,7 +3078,7 @@ IV – o relatório que contém as informações necessárias à avaliação da 
 
 ##### Seção III Do Parecer Preliminar 76
 
-**Art. 85.** O Relatório Preliminar conterá a avaliação do cenário econômico- fiscal e social do projeto, dos parâmetros que foram utilizados para a sua ela- boração e das informações constantes de seus anexos.
+**Art. 85.** O Relatório Preliminar conterá a avaliação do cenário econômico-fiscal e social do projeto, dos parâmetros que foram utilizados para a sua elaboração e das informações constantes de seus anexos.
 
 **Parágrafo único.** O Relatório Preliminar conterá, quanto ao Anexo de Metas e Prioridades:
 
@@ -3108,7 +3108,7 @@ II – até 5 (cinco) emendas, para as Bancadas Estaduais do Congresso Nacional.
 
 **Art. 88.** Cada parlamentar poderá apresentar até 5 (cinco) emendas.
 
-**Art. 89.** A aprovação de emenda ao Anexo de Metas e Prioridades da LDO não dispensa a exigência de apresentação da emenda correspondente ao pro- jeto de lei orçamentária.
+**Art. 89.** A aprovação de emenda ao Anexo de Metas e Prioridades da LDO não dispensa a exigência de apresentação da emenda correspondente ao projeto de lei orçamentária.
 
 76 Ver Instruções Normativas da Secretaria-Geral da Mesa nºs 8, de 2017, e 10, de 2018.
 
@@ -3116,7 +3116,7 @@ Regimento Comum 81
 
 **Art. 90.** Serão inadmitidas as emendas que proponham a inclusão de ações não constantes da lei do plano plurianual.
 
-**Art. 91.** Aplicam-se, no que couber, às emendas do Anexo de Metas e Priori- dades, as disposições relativas às emendas à despesa do projeto de lei orçamentá- ria anual.
+**Art. 91.** Aplicam-se, no que couber, às emendas do Anexo de Metas e Prioridades, as disposições relativas às emendas à despesa do projeto de lei orçamentária anual.
 
 ##### Seção V Dos Prazos
 
@@ -3128,7 +3128,7 @@ II – até 7 (sete) dias para a realização de audiências públicas, a partir
 
 III – até 17 (dezessete) dias para apresentação, publicação e distribuição do Relatório Preliminar, a partir do término do prazo definido no inciso I; 78
 
-IV – até 3 (três) dias para a apresentação de emendas ao Relatório Preli- minar, a partir do término do prazo definido no inciso III; 79
+IV – até 3 (três) dias para a apresentação de emendas ao Relatório Preliminar, a partir do término do prazo definido no inciso III; 79
 
 V – até 6 (seis) dias para votação do Relatório Preliminar e suas emendas, a partir do término do prazo definido no inciso IV; 80
 
@@ -3140,7 +3140,7 @@ Orçamento - CMO Orçamento - CMO
 
 emendas, a partir do término do prazo definido no inciso VI;
 
-VIII – até 35 (trinta e cinco) dias para apresentação, publicação, distri- buição e votação do relatório, a partir do término do prazo definido no inciso VI; 82
+VIII – até 35 (trinta e cinco) dias para apresentação, publicação, distribuição e votação do relatório, a partir do término do prazo definido no inciso VI; 82
 
 77 Remissões expressas em: art. 92, II e III. 78 Remissão expressa em: art. 92, IV. 79 Remissão expressa em: art. 92, V. 80 Remissão expressa em: art. 92, VI. 81 Remissões expressas em: art. 92, VII e VIII. 82 Remissão expressa em: art. 92, IX.
 
@@ -3154,13 +3154,13 @@ IX – até 5 (cinco) dias para o encaminhamento do parecer da CMO à Mesa do Co
 
 **Art. 94.** O relatório do projeto será elaborado por um único Relator.
 
-**Art. 95.** A proposta de modificação do projeto de lei do plano plurianual en- viada pelo Presidente da República ao Congresso Nacional nos termos do art. 166, § 5º, da Constituição, somente será apreciada se recebida até o início da votação do Relatório Preliminar na CMO.
+**Art. 95.** A proposta de modificação do projeto de lei do plano plurianual enviada pelo Presidente da República ao Congresso Nacional nos termos do art. 166, § 5º, da Constituição, somente será apreciada se recebida até o início da votação do Relatório Preliminar na CMO.
 
 **Art. 96.** A CMO poderá realizar audiências públicas regionais, para debater o projeto, quando de interesse de Estado ou Região Geográfica.
 
 ##### Seção II Das Emendas
 
-**Art. 97.** Ao projeto de lei do plano plurianual, ou ao projeto que o revise, po- derão ser apresentadas emendas de Comissão e de Bancada Estadual, observado,
+**Art. 97.** Ao projeto de lei do plano plurianual, ou ao projeto que o revise, poderão ser apresentadas emendas de Comissão e de Bancada Estadual, observado,
 
 Comissão Mista de Comissão Mista de no que couber, o disposto nos arts. 44 e 47 e os seguintes limites:
 
@@ -3216,7 +3216,7 @@ IV – as orientações específicas referentes à estrutura e ao conteúdo do r
 
 I – análise do atendimento das normas constitucionais e legais;
 
-II – exame crítico e prospectivo da conjuntura econômica e da consistên- cia fiscal do período de aplicação do plano;
+II – exame crítico e prospectivo da conjuntura econômica e da consistência fiscal do período de aplicação do plano;
 
 III – avaliação das fontes de financiamento, com ênfase nas estimativas de receita dos Orçamentos da União;
 
@@ -3242,7 +3242,7 @@ I – até 5 (cinco) dias para a publicação e distribuição em avulsos, a par
 
 II – até 14 (quatorze) dias para a realização de audiências públicas, a partir do término do prazo definido no inciso I; Orçamento - CMO III – até 10 (dez) dias para apresentação, publicação e distribuição do Orçamento - CMO Relatório Preliminar, a partir do término do prazo definido no inciso I; 87
 
-IV – até 3 (três) dias para a apresentação de emendas ao Relatório Preli- minar, a partir do término do prazo definido no inciso III; 88
+IV – até 3 (três) dias para a apresentação de emendas ao Relatório Preliminar, a partir do término do prazo definido no inciso III; 88
 
 V – até 6 (seis) dias para votação do Relatório Preliminar e suas emendas, a partir do término do prazo definido no inciso IV;
 
@@ -3256,7 +3256,7 @@ VII – até 5 (cinco) dias para publicação e distribuição de avulsos das
 
 emendas, a partir do término do prazo definido no inciso VI;
 
-VIII – até 21 (vinte e um) dias para a apresentação, publicação, distri- buição e votação do relatório, a partir do término do prazo definido no inciso VI; 90
+VIII – até 21 (vinte e um) dias para a apresentação, publicação, distribuição e votação do relatório, a partir do término do prazo definido no inciso VI; 90
 
 IX – até 7 (sete) dias para encaminhamento do parecer da CMO à Mesa do Congresso Nacional, a partir do término do prazo definido no inciso VIII. 91
 
@@ -3276,7 +3276,7 @@ Orçamento - CMO Orçamento - CMO adicional.
 
 **Art. 109.** As emendas não serão admitidas quando:
 
-I – contemplarem programação em unidade orçamentária não beneficiá- ria do crédito;
+I – contemplarem programação em unidade orçamentária não beneficiária do crédito;
 
 II – oferecerem como fonte de cancelamento compensatório, previsto no art. 166, §3º, II, da Constituição, programação que:
 
@@ -3286,7 +3286,7 @@ Resolução. 93 Remissão expressa em: art. 107.
 
 86 Regimento Comum
 
-a) não conste do projeto de lei ou conste somente como cancelamen- to proposto; ou
+a) não conste do projeto de lei ou conste somente como cancelamento proposto; ou
 
 b) integre dotação à conta de recursos oriundos de operações de crédito internas ou externas e as respectivas contrapartidas, ressalvados os casos decorrentes de correção de erro ou de omissão de ordem técnica ou legal, devidamente comprovados;
 
@@ -3296,7 +3296,7 @@ a) em projetos de lei de crédito suplementar, programação nova;
 
 b) em projetos de lei de crédito especial, a suplementação de dotações já existentes na lei orçamentária;
 
-c) em projetos de lei de crédito adicional, a anulação de dotações orçamentárias constantes do anexo de cancelamento sem indicar, como com- pensação, a programação a ser cancelada no correspondente anexo de suple- mentação;
+c) em projetos de lei de crédito adicional, a anulação de dotações orçamentárias constantes do anexo de cancelamento sem indicar, como compensação, a programação a ser cancelada no correspondente anexo de suplementação;
 
 IV – ocasionarem aumento no valor original do projeto, ressalvado o disposto no art. 144, I.
 
@@ -3310,11 +3310,11 @@ Comissão Mista de Comissão Mista de cancelamentos e acréscimos efetuados à p
 
 Orçamento - CMO Orçamento - CMO Dos Créditos Extraordinários Abertos por Medida Provisória
 
-**Art. 110.** A CMO, no exame e emissão de parecer à medida provisória que abra crédito extraordinário, conforme arts. 62 e 167, § 3º, da Constituição, observará, no que couber, o rito estabelecido em resolução específica do Con- gresso Nacional.
+**Art. 110.** A CMO, no exame e emissão de parecer à medida provisória que abra crédito extraordinário, conforme arts. 62 e 167, § 3º, da Constituição, observará, no que couber, o rito estabelecido em resolução específica do Congresso Nacional.
 
 **Parágrafo único.** A inclusão de relatório de medida provisória na ordem do dia da CMO será automática e sua apreciação terá precedência sobre as demais matérias em tramitação.
 
-**Art. 111.** Somente serão admitidas emendas que tenham como finalidade modificar o texto da medida provisória ou suprimir dotação, total ou parcial- mente.
+**Art. 111.** Somente serão admitidas emendas que tenham como finalidade modificar o texto da medida provisória ou suprimir dotação, total ou parcialmente.
 
 Regimento Comum 87
 
@@ -3330,7 +3330,7 @@ III – até 5 (cinco) dias para a publicação e distribuição de avulsos das
 
 emendas, a partir do término do prazo previsto no inciso II; 96
 
-IV – até 15 (quinze) dias para a apresentação, publicação, distribuição e votação do relatório e encaminhamento do parecer da CMO à Mesa do Con- gresso Nacional, a partir do término do prazo definido no inciso III. 97
+IV – até 15 (quinze) dias para a apresentação, publicação, distribuição e votação do relatório e encaminhamento do parecer da CMO à Mesa do Congresso Nacional, a partir do término do prazo definido no inciso III. 97
 
 #### CAPÍTULO IX DA APRECIAÇÃO DOS PROJETOS DE LEI DE PLANOS E PROGRAMAS NACIONAIS, REGIONAIS E SETORIAIS
 
@@ -3412,7 +3412,7 @@ emendas na CMO.
 
 **Art. 120.** Na tramitação das proposições serão observados os seguintes prazos:
 
-I – até 5 (cinco) dias para a publicação e distribuição dos relatórios e in- formações previstos nas alíneas do art. 2º, III, a partir do recebimento; 110
+I – até 5 (cinco) dias para a publicação e distribuição dos relatórios e informações previstos nas alíneas do art. 2º, III, a partir do recebimento; 110
 
 II – até 15 (quinze) dias para a apresentação de relatório e, conforme o caso, projeto de decreto legislativo, a partir do término do prazo previsto no inciso I; 111
 
@@ -3420,7 +3420,7 @@ III – até 5 (cinco) dias úteis para apresentação de emendas ao projeto de
 
 decreto legislativo, a partir do término do prazo previsto no inciso II; 112
 
-IV – até 7 (sete) dias para a apresentação, publicação, distribuição e vo- tação do relatório e encaminhamento do parecer da CMO à Mesa do Congresso
+IV – até 7 (sete) dias para a apresentação, publicação, distribuição e votação do relatório e encaminhamento do parecer da CMO à Mesa do Congresso
 
 Comissão Mista de Comissão Mista de Nacional, a partir do término do prazo previsto no inciso III. 113
 
@@ -3436,17 +3436,17 @@ Orçamento - CMO Orçamento - CMO DAS OBRAS E SERVIÇOS COM INDÍCIOS DE IRREGUL
 
 Regimento Comum 91
 
-**Art. 122.** As informações encaminhadas pelo Tribunal de Contas da União, de que trata o art. 2º, III, b, que, no último dia útil do mês de novembro, esti- verem pendentes de deliberação no âmbito da CMO, bem como outras infor- mações enviadas posteriormente, serão remetidas ao Comitê de Avaliação das Informações sobre Obras e Serviços com Indícios de Irregularidades Graves que, sobre elas, se manifestará em relatório único.
+**Art. 122.** As informações encaminhadas pelo Tribunal de Contas da União, de que trata o art. 2º, III, b, que, no último dia útil do mês de novembro, estiverem pendentes de deliberação no âmbito da CMO, bem como outras informações enviadas posteriormente, serão remetidas ao Comitê de Avaliação das Informações sobre Obras e Serviços com Indícios de Irregularidades Graves que, sobre elas, se manifestará em relatório único.
 
 **Parágrafo único.** A deliberação da CMO sobre o relatório de que trata o caput precederá a do relatório do Relator-Geral do projeto de lei orçamentária anual.
 
-**Art. 123.** O parecer da CMO sobre relatório que tratar de informações enca- minhadas pelo Tribunal de Contas da União, de que trata o art. 2º, III, b, terá caráter terminativo, salvo recurso ao Plenário do Congresso Nacional. 114
+**Art. 123.** O parecer da CMO sobre relatório que tratar de informações encaminhadas pelo Tribunal de Contas da União, de que trata o art. 2º, III, b, terá caráter terminativo, salvo recurso ao Plenário do Congresso Nacional. 114
 
 **§ 1º** O relatório será votado pelo processo simbólico.
 
 **§ 2º** O relatório deverá estar disponível aos membros da CMO com pelo menos 48 (quarenta e oito) horas de antecedência, sem o que não poderá ser incluído na pauta da reunião subseqüente.
 
-**§ 3º** O recurso para apreciação da matéria pelo Plenário do Congresso Na- cional deverá ser assinado por 1/10 (um décimo) dos membros de cada Casa na CMO, e interposto no prazo de 5 (cinco) dias úteis a partir da publicação do avulso do parecer da CMO.
+**§ 3º** O recurso para apreciação da matéria pelo Plenário do Congresso Nacional deverá ser assinado por 1/10 (um décimo) dos membros de cada Casa na CMO, e interposto no prazo de 5 (cinco) dias úteis a partir da publicação do avulso do parecer da CMO.
 
 Comissão Mista de Seção II Comissão Mista de Do Relatório
 
@@ -3472,11 +3472,11 @@ IV – propor a adoção de providências complementares pelo Tribunal de Contas
 
 ##### Seção III Do Projeto de Decreto Legislativo
 
-**Art. 125.** O projeto de decreto legislativo de que trata o art. 124, I, deve con- templar os subtítulos relativos a obras e serviços com indícios de irregularidades graves, com a indicação, sempre que possível, dos contratos, convênios, parcelas ou subtrechos em que foram identificados indícios de irregularidades graves.
+**Art. 125.** O projeto de decreto legislativo de que trata o art. 124, I, deve contemplar os subtítulos relativos a obras e serviços com indícios de irregularidades graves, com a indicação, sempre que possível, dos contratos, convênios, parcelas ou subtrechos em que foram identificados indícios de irregularidades graves.
 
 **Parágrafo único.** A ausência de indicação de que trata o caput resultará na aplicação da decisão em relação ao subtítulo correspondente em sua totalidade.
 
-#### CAPÍTULO XIII DAS DIRETRIZES GERAIS DE APRECIAÇÃO DAS MATÉRIAS ORÇA- MENTÁRIAS Comissão Mista de Seção I Comissão Mista de
+#### CAPÍTULO XIII DAS DIRETRIZES GERAIS DE APRECIAÇÃO DAS MATÉRIAS ORÇAMENTÁRIAS Comissão Mista de Seção I Comissão Mista de
 
 Das Diretrizes Gerais Orçamento - CMO Orçamento - CMO
 
@@ -3486,7 +3486,7 @@ Das Diretrizes Gerais Orçamento - CMO Orçamento - CMO
 
 **Parágrafo único.** Ocorrendo o previsto no caput, o Presidente designará novo Relator, ressalvado o disposto no parágrafo único do art. 64.
 
-**Art. 128.** A apreciação dos relatórios somente poderá ocorrer 3 (três) dias úteis após a sua distribuição, nos casos do relatório do Relator-Geral do projeto de lei orçamentária anual, do relatório do projeto de lei de diretrizes orçamentá- rias e do relatório do projeto de lei do plano plurianual, e 2 (dois) dias úteis
+**Art. 128.** A apreciação dos relatórios somente poderá ocorrer 3 (três) dias úteis após a sua distribuição, nos casos do relatório do Relator-Geral do projeto de lei orçamentária anual, do relatório do projeto de lei de diretrizes orçamentárias e do relatório do projeto de lei do plano plurianual, e 2 (dois) dias úteis
 
 Regimento Comum 93
 
@@ -3498,17 +3498,17 @@ nos casos das demais proposições, salvo se a CMO dispensar esse último prazo 
 
 I – cada parlamentar inscrito somente poderá usar a palavra por 5 (cinco) minutos;
 
-II – nenhum membro da CMO poderá falar mais de 5 (cinco) minutos sobre emenda, salvo o Relator, que poderá falar por último, por 10 (dez) mi- nutos;
+II – nenhum membro da CMO poderá falar mais de 5 (cinco) minutos sobre emenda, salvo o Relator, que poderá falar por último, por 10 (dez) minutos;
 
 III – no esclarecimento à CMO, de emenda de sua autoria, o parlamentar poderá falar por, no máximo, 3 (três) minutos;
 
 IV – não será concedida vista de relatório, parecer, projeto ou emenda.
 
-**Art. 131.** As deliberações da CMO iniciar-se-ão pelos representantes da Câ- mara dos Deputados, sendo que o voto contrário da maioria dos representantes de uma das Casas importará em rejeição da matéria.
+**Art. 131.** As deliberações da CMO iniciar-se-ão pelos representantes da Câmara dos Deputados, sendo que o voto contrário da maioria dos representantes de uma das Casas importará em rejeição da matéria.
 
 **Art. 132.** O parecer da CMO sobre as emendas à receita e à despesa será conclusivo e final, salvo requerimento para que emenda seja submetida a votos,
 
-Comissão Mista de Comissão Mista de assinado por 1/10 (um décimo) dos congressistas e apresentado à Mesa do Congresso Nacional até o início da ordem do dia da sessão do Congresso Na- cional. 116
+Comissão Mista de Comissão Mista de assinado por 1/10 (um décimo) dos congressistas e apresentado à Mesa do Congresso Nacional até o início da ordem do dia da sessão do Congresso Nacional. 116
 
 Orçamento - CMO Orçamento - CMO
 
@@ -3542,13 +3542,13 @@ d) 18 (dezoito) ou mais Senadores: 4 (quatro) destaques.
 
 ##### Seção II Da Verificação de Presença e de Votação
 
-**Art. 134.** Os trabalhos da CMO somente serão iniciados com a presença mí- nima de 1/6 (um sexto) de sua composição em cada Casa.
+**Art. 134.** Os trabalhos da CMO somente serão iniciados com a presença mínima de 1/6 (um sexto) de sua composição em cada Casa.
 
 **Parágrafo único.** No curso da reunião, verificada a presença de Senadores ou Deputados em número inferior ao estabelecido no caput, o Presidente suspenderá ou encerrará a reunião, ex-officio, ou por provocação de qualquer parlamentar.
 
 **Art. 135.** Se durante sessão do Congresso Nacional que estiver apreciando matéria orçamentária, verificar-se a presença de Senadores e Deputados em
 
-Comissão Mista de Comissão Mista de número inferior ao mínimo fixado no art. 28 do Regimento Comum, o Presi- dente da Mesa encerrará os trabalhos ex-officio, ou por provocação de qualquer parlamentar, apoiado por no mínimo 1/20 (um vigésimo) dos membros da
+Comissão Mista de Comissão Mista de número inferior ao mínimo fixado no art. 28 do Regimento Comum, o Presidente da Mesa encerrará os trabalhos ex-officio, ou por provocação de qualquer parlamentar, apoiado por no mínimo 1/20 (um vigésimo) dos membros da
 
 Orçamento - CMO Orçamento - CMO respectiva Casa, ou por Líderes que os representem.
 
@@ -3562,17 +3562,17 @@ Regimento Comum 95
 
 ##### Seção III Dos Destaques
 
-**Art. 138.** No âmbito da CMO poderão ser apresentados destaques a requeri- mento de: 117
+**Art. 138.** No âmbito da CMO poderão ser apresentados destaques a requerimento de: 117
 
 I – membro da CMO;
 
-II – coordenador de Bancada Estadual ou membro da CMO por ele au- torizado; 118
+II – coordenador de Bancada Estadual ou membro da CMO por ele autorizado; 118
 
-III – presidente de Comissão Permanente da Câmara dos Deputados ou do Senado Federal ou membro de Comissão autorizado pelo respectivo presi- dente. 119
+III – presidente de Comissão Permanente da Câmara dos Deputados ou do Senado Federal ou membro de Comissão autorizado pelo respectivo presidente. 119
 
-**§ 1º** A ausência do autor, no caso dos incisos II e III, não prejudicará a vo- tação do destaque apresentado.
+**§ 1º** A ausência do autor, no caso dos incisos II e III, não prejudicará a votação do destaque apresentado.
 
-**§ 2º** Os destaques a emendas de Comissão Permanente ou de Bancada Esta- dual somente poderão ser apresentados pelos autores previstos nos incisos II e III.
+**§ 2º** Os destaques a emendas de Comissão Permanente ou de Bancada Estadual somente poderão ser apresentados pelos autores previstos nos incisos II e III.
 
 **Art. 139.** Ressalvados os casos específicos previstos nesta Resolução, somente será admitido destaque: 120
 
@@ -3594,11 +3594,11 @@ III – à emenda ao projeto de lei, para incluir dispositivo, por meio de aprov
 
 #### CAPÍTULO XIV DAS DISPOSIÇÕES GERAIS SOBRE EMENDAS
 
-**Art. 140.** As emendas aos projetos de lei orçamentária anual e seus créditos adicionais, de lei de diretrizes orçamentárias e de lei do plano plurianual e suas revisões serão apresentadas, sempre que possível, em meio magnético, e terão a assinatura do autor substituída por autenticação eletrônica, segundo as nor- mas e procedimentos fixados pela CMO.
+**Art. 140.** As emendas aos projetos de lei orçamentária anual e seus créditos adicionais, de lei de diretrizes orçamentárias e de lei do plano plurianual e suas revisões serão apresentadas, sempre que possível, em meio magnético, e terão a assinatura do autor substituída por autenticação eletrônica, segundo as normas e procedimentos fixados pela CMO.
 
 **Art. 141.** Somente serão consideradas as emendas propostas por parlamentar que estiver no exercício do mandato no dia do encerramento do prazo de apresentação de emendas.
 
-**Art. 142.** Ficam excluídas dos limites de que tratam os arts. 44, § 1º, 47, § 1º e 49, caput , as emendas exclusivamente destinadas à receita, ao texto da lei, ao cancelamento parcial ou total de dotação, à renúncia de receitas e aos relató- rios preliminares.
+**Art. 142.** Ficam excluídas dos limites de que tratam os arts. 44, § 1º, 47, § 1º e 49, caput , as emendas exclusivamente destinadas à receita, ao texto da lei, ao cancelamento parcial ou total de dotação, à renúncia de receitas e aos relatórios preliminares.
 
 **Art. 143.** As modificações introduzidas pelos Relatores aos projetos de lei em tramitação na CMO dependerão da apresentação e publicação da respectiva
 
@@ -3614,7 +3614,7 @@ Orçamento - CMO Orçamento - CMO
 
 III – atender às especificações dos Pareceres Preliminares.
 
-**Parágrafo único.** É vedada a apresentação de emendas que tenham por ob- jetivo a inclusão de programação nova, bem como o acréscimo de valores a programações constantes dos projetos, ressalvado o disposto no inciso I do caput e nos Pareceres Preliminares.
+**Parágrafo único.** É vedada a apresentação de emendas que tenham por objetivo a inclusão de programação nova, bem como o acréscimo de valores a programações constantes dos projetos, ressalvado o disposto no inciso I do caput e nos Pareceres Preliminares.
 
 **Art. 145.** As emendas de Relator serão classificadas de acordo com a finalidade, nos termos dos Pareceres Preliminares.
 
@@ -3626,15 +3626,15 @@ Regimento Comum 97
 
 **§ 1º** Ressalvadas as emendas aos projetos de que trata o art. 25, o Relator indicará em seu relatório, em demonstrativo específico, as emendas que, em seu entendimento, devem ser declaradas inadmitidas, pelo Presidente. 122
 
-**§ 2º** No caso do § 1º, O Presidente declarará a inadmissibilidade das emendas no Plenário da CMO, imediatamente antes do início da discussão do corres- pondente relatório.
+**§ 2º** No caso do § 1º, O Presidente declarará a inadmissibilidade das emendas no Plenário da CMO, imediatamente antes do início da discussão do correspondente relatório.
 
 **Art. 147.** As emendas conterão os elementos necessários à identificação das programações incluídas ou alteradas, com a devida justificação.
 
-**Parágrafo único.** No caso de emendas coletivas de remanejamento a justifi- cação conterá, também, a avaliação dos cortes propostos.
+**Parágrafo único.** No caso de emendas coletivas de remanejamento a justificação conterá, também, a avaliação dos cortes propostos.
 
 #### CAPÍTULO XV DO CUMPRIMENTO DAS NORMAS ORÇAMENTÁRIAS
 
-**Art. 148.** O membro da CMO poderá apresentar ao Presidente, com o apoiamento de 10% (dez por cento) dos membros da respectiva Casa na CMO, contestação relativa à estimativa de receita, à fixação da despesa, à admissibili- dade de emenda ou à dispositivo do texto relativo aos projetos de lei orçamentá- ria anual e seus créditos adicionais, de lei de diretrizes orçamentárias e de lei do plano plurianual e suas revisões. 123
+**Art. 148.** O membro da CMO poderá apresentar ao Presidente, com o apoiamento de 10% (dez por cento) dos membros da respectiva Casa na CMO, contestação relativa à estimativa de receita, à fixação da despesa, à admissibilidade de emenda ou à dispositivo do texto relativo aos projetos de lei orçamentária anual e seus créditos adicionais, de lei de diretrizes orçamentárias e de lei do plano plurianual e suas revisões. 123
 
 **§ 1º** A contestação deverá ser apresentada por escrito, até o final da dis-
 
@@ -3642,7 +3642,7 @@ Comissão Mista de Comissão Mista de cussão, e será apreciada preliminarmente
 
 **§ 2º** A contestação versará exclusivamente sobre o descumprimento de normas constitucionais, legais ou regimentais pertinentes à matéria questiona-
 
-Orçamento - CMO Orçamento - CMO da, devendo ser indicados os dispositivos infringidos, apresentada fundamen- tação circunstanciada e sugeridas medidas saneadoras.
+Orçamento - CMO Orçamento - CMO da, devendo ser indicados os dispositivos infringidos, apresentada fundamentação circunstanciada e sugeridas medidas saneadoras.
 
 **§ 3º** Na hipótese de a contestação implicar redução de estimativa de receita ou aumento de despesa, deverão ser indicadas as medidas de compensação necessárias para restabelecer o equilíbrio orçamentário.
 
@@ -3654,9 +3654,9 @@ Orçamento - CMO Orçamento - CMO da, devendo ser indicados os dispositivos infr
 
 #### CAPÍTULO XVI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 149.** As mensagens do Presidente da República encaminhando os projetos de lei orçamentária anual e seus créditos adicionais, de lei de diretrizes orça- mentárias, de lei do plano plurianual e suas revisões serão recebidas pelo Pre- sidente do Senado Federal e encaminhadas à CMO até 48 (quarenta e oito) horas após a comunicação de seu recebimento às Casas do Congresso Nacional.
+**Art. 149.** As mensagens do Presidente da República encaminhando os projetos de lei orçamentária anual e seus créditos adicionais, de lei de diretrizes orçamentárias, de lei do plano plurianual e suas revisões serão recebidas pelo Presidente do Senado Federal e encaminhadas à CMO até 48 (quarenta e oito) horas após a comunicação de seu recebimento às Casas do Congresso Nacional.
 
-**Art. 150.** Não serão recebidos pelo Congresso Nacional os projetos de lei previstos nesta Resolução que não estiverem acompanhados da correspondente base de dados relacional, em meio magnético, na forma acordada entre os órgãos técnicos responsáveis pelo processamento de dados dos Poderes Legis- lativo e Executivo.
+**Art. 150.** Não serão recebidos pelo Congresso Nacional os projetos de lei previstos nesta Resolução que não estiverem acompanhados da correspondente base de dados relacional, em meio magnético, na forma acordada entre os órgãos técnicos responsáveis pelo processamento de dados dos Poderes Legislativo e Executivo.
 
 **Art. 151.** À redação final aplicar-se-á o disposto no art. 51 do Regimento Comum, concedendo-se, entretanto, à CMO, o prazo de 3 (três) dias para sua elaboração.
 
@@ -3672,9 +3672,9 @@ lei de diretrizes orçamentárias.
 
 **§ 1º** O Decreto Legislativo será editado no prazo de até 60 (sessenta) dias após a data de publicação desta Resolução.
 
-**§ 2º** Enquanto o Decreto Legislativo não for publicado, deverão ser obser- vadas as normas constantes da lei de diretrizes orçamentárias.
+**§ 2º** Enquanto o Decreto Legislativo não for publicado, deverão ser observadas as normas constantes da lei de diretrizes orçamentárias.
 
-**Art. 154.** A CMO contará, para o exercício de suas atribuições, com assesso- ramento institucional permanente, prestado por órgãos técnicos especializados em matéria orçamentária da Câmara dos Deputados e do Senado Federal.
+**Art. 154.** A CMO contará, para o exercício de suas atribuições, com assessoramento institucional permanente, prestado por órgãos técnicos especializados em matéria orçamentária da Câmara dos Deputados e do Senado Federal.
 
 **§ 1º** A coordenação do trabalho de assessoramento caberá ao órgão técnico especializado em matéria orçamentária da Casa a que pertencer o relator da matéria, com a constituição de equipes mistas das duas Casas, quando se fizer necessário.
 
@@ -3684,9 +3684,9 @@ Regimento Comum 99
 
 **Art. 155.** No exercício de suas atribuições de fiscalização e acompanhamento, a CMO poderá requerer o auxílio do Tribunal de Contas da União.
 
-**Art. 156.** O desenvolvimento e o aprimoramento de sistemas informatizados destinados ao processamento magnético dos dados referentes às matérias re- guladas nesta Resolução serão de responsabilidade dos órgãos técnicos espe- cializados em processamento de dados de ambas as Casas.
+**Art. 156.** O desenvolvimento e o aprimoramento de sistemas informatizados destinados ao processamento magnético dos dados referentes às matérias reguladas nesta Resolução serão de responsabilidade dos órgãos técnicos especializados em processamento de dados de ambas as Casas.
 
-**Art. 157.** A realização de serviços extraordinários por órgãos técnicos especia- lizados e por órgãos auxiliares, será solicitada pelo Presidente aos Presidentes de ambas as Casas, sempre que necessário.
+**Art. 157.** A realização de serviços extraordinários por órgãos técnicos especializados e por órgãos auxiliares, será solicitada pelo Presidente aos Presidentes de ambas as Casas, sempre que necessário.
 
 **Art. 158.** A CMO fará, no prazo máximo de 60 (sessenta) dias, as adequações necessárias em seu regulamento interno.
 
@@ -3704,7 +3704,7 @@ Orçamento - CMO Orçamento - CMO Orçamentárias será aplicável a partir da s
 
 100 Regimento Comum
 
-ANEXO I APRESENTAÇÃO DE EMENDAS DE COMISSÃO PERMANENTE AO PLOA PROJETO DE LEI ORÇAMENTÁRIA PARA \_\_\_\_ PL nº \_\_\_\_/\_\_\_\_-CN ATA DA REUNIÃO DA COMISSÃO , REALIZADA EM \_\_\_\_DE \_\_\_\_DE \_\_\_\_ Aos dias do mês de do ano de , às \_\_ horas, reuniu-se a Comissão , sob a coordenação do Senador/Deputado , Presidente da Comissão, para escolher as emendas que, nos termos do artigo 44 da Resolução nº 01/2006- CN, serão apresentadas ao Projeto de Lei nº \_\_\_\_-CN - (PLOA para ). Registrou-se o comparecimento dos Deputados/Senadores . Em seguida, os membros se manifestaram sobre as sugestões e de- mandas recebidas e, por unanimidade/com os votos de \_\_Deputados/Senadores, a Comissão deliberou e aprovou as emendas conforme planilha anexa. Deputado/Senador Presidente da Comissão PROJETO DE LEI ORÇAMENTÁRIA PARA \_\_\_\_, PL nº \_\_\_\_/\_\_\_\_-CN
+ANEXO I APRESENTAÇÃO DE EMENDAS DE COMISSÃO PERMANENTE AO PLOA PROJETO DE LEI ORÇAMENTÁRIA PARA \_\_\_\_ PL nº \_\_\_\_/\_\_\_\_-CN ATA DA REUNIÃO DA COMISSÃO , REALIZADA EM \_\_\_\_DE \_\_\_\_DE \_\_\_\_ Aos dias do mês de do ano de , às \_\_ horas, reuniu-se a Comissão , sob a coordenação do Senador/Deputado , Presidente da Comissão, para escolher as emendas que, nos termos do artigo 44 da Resolução nº 01/2006- CN, serão apresentadas ao Projeto de Lei nº \_\_\_\_-CN - (PLOA para ). Registrou-se o comparecimento dos Deputados/Senadores . Em seguida, os membros se manifestaram sobre as sugestões e demandas recebidas e, por unanimidade/com os votos de \_\_Deputados/Senadores, a Comissão deliberou e aprovou as emendas conforme planilha anexa. Deputado/Senador Presidente da Comissão PROJETO DE LEI ORÇAMENTÁRIA PARA \_\_\_\_, PL nº \_\_\_\_/\_\_\_\_-CN
 
 ANEXO A ATA DA REUNIÃO DA COMISSÃO \_\_\_\_, REALIZADA EM \_\_\_\_, DE \_\_\_\_DE\_\_\_\_
 
@@ -3714,7 +3714,7 @@ EMENDA Cod. Parlamentar Unidade Código Ação + Valor Parlamentar Solicitante O
 
 Regimento Comum 101
 
-ANEXO II ALTERAÇÃO DE PROGRAMAÇÃO DE EMENDA DE COMISSÃO PERMA- NENTE
+ANEXO II ALTERAÇÃO DE PROGRAMAÇÃO DE EMENDA DE COMISSÃO PERMANENTE
 
 LEI ORÇAMENTÁRIA DE \_\_\_\_ ATA DA REUNIÃO DA COMISSÃO , REALIZADA EM \_\_\_\_DE DE \_\_\_\_ Aos dias do mês de \_\_\_\_ do ano de \_\_\_\_, às \_\_ horas, reuniu-se a Comissão , sob a coordenação do Senador/Deputado , Presidente da Comissão, para deliberar sobre proposta de alteração da emenda , nos termos do § 6º do artigo 44 da Resolução nº 01/2006-CN, conforme planilha anexa. Registrou-se o comparecimento dos Deputados e dos Senadores , e por unanimidade/com os votos de \_\_Depu- tados/Senadores, a Comissão deliberou e aprovou a proposta de alteração. Deputado/Senador Coordenador da Bancada
 
@@ -3736,7 +3736,7 @@ JUSTIFICATIVA:
 
 102 Regimento Comum
 
-ANEXO III INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS ÀS COMISSÕES PERMA- NENTES POR LIDERANÇAS PARTIDÁRIAS
+ANEXO III INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS ÀS COMISSÕES PERMANENTES POR LIDERANÇAS PARTIDÁRIAS
 
 LEI ORÇAMENTÁRIA DE \_\_\_\_ ATA DA REUNIÃO DO , REALIZADA EM \_\_\_\_DE \_\_\_\_DE Aos \_\_\_ dias do mês de do ano de \_\_\_\_, às \_\_ horas, reuniu-se a Bancada de Deputados/Senadores do , sob a coordenação do Senador/Deputado , líder do partido, para fazer indicações à Comissão referentes às emendas apresentadas à Lei Orçamentária de , nos termos do artigo 5º da
 
@@ -3754,7 +3754,7 @@ EMENDA Cod. Par- Cod. Cod. Cod. Favore- Beneficiário Fi- Município CNPJ UF Mun
 
 Regimento Comum 103
 
-ANEXO IV INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS DE COMISSÃO PERMA- NENTE
+ANEXO IV INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS DE COMISSÃO PERMANENTE
 
 LEI ORÇAMENTÁRIA DE \_\_\_\_ ATA DA REUNIÃO DA COMISSÃO , REALIZADA EM \_\_\_\_DE DE \_\_\_\_ Aos dias do mês de do ano de \_\_\_\_, às \_\_ horas, reuniu-se a Comissão , sob a coordenação do Senador/Deputado , Presidente da Comissão, para fazer as indicações referentes às emendas apresentadas à Lei Orçamentária de \_\_\_\_, nos termos do artigo 5º da Lei Complementar nº 210, de 2024, e do inciso II do art. 45-A da Resolução nº 01/2006-CN. Em seguida, os membros da Comissão se manifestaram sobre as sugestões recebidas e, por unanimidade/com os votos de \_\_\_\_Deputados/Senadores, a Comissão deliberou e aprovou as indicações conforme planilha anexa. Deputado/Senador
 
@@ -3766,7 +3766,7 @@ ANEXO A ATA DA REUNIÃO DA COMISSÃO , REALIZADA EM \_\_\_, DE DE INDICAÇÕES F
 
 RCN 1/2006 - RCN 1/2006 -
 
-EMENDA Cod. Parla- Cod. Cod. Cod. Favo- Beneficiá- Município CNPJ UF Mu- GND Mod Obje- Valor Parla- men- Órgão UO Ação reci- rio Final Indicação nicí- to Indica- mentar tar So- do (Execução Vinculadas pio do licitan- Direta/Co-
+EMENDA Cod. Parla- Cod. Cod. Cod. Favo- Beneficiá- Município CNPJ UF Mu- GND Mod Obje- Valor Parlamen- Órgão UO Ação reci- rio Final Indicação nicí- to Indica- mentar tar So- do (Execução Vinculadas pio do licitan- Direta/Co-
 
 Anexo IV Anexo IV te devasf)
 
@@ -3842,7 +3842,7 @@ Anexo VIII Anexo VIII
 
 ANEXO IX ALTERAÇÃO DE INDICAÇÃO DE BENEFICIÁRIOS DE EMENDAS DE BANCADA ESTADUAL
 
-LEI ORÇAMENTÁRIA DE ATA DA REUNIÃO DA BANCADA , REALIZADA EM \_\_\_\_DE \_\_\_\_DE \_\_\_\_ Aos \_\_\_\_dias do mês de do ano de \_\_\_\_, às \_\_horas, reuniu-se a Bancada de Congres- sistas do Estado \_\_\_\_, sob a coordenação do Senador/Deputado para deliberar sobre proposta de alteração de indicação da emenda , nos termos do § 3º do artigo 48 da Resolução nº 01/2006-CN, da seguinte forma: Registrou-se o comparecimento dos Deputados e dos Senadores e por unanimidade/com os votos de \_\_\_Deputados e \_\_\_Senadores, a Bancada deliberou e aprovou a proposta de alteração. Deputado/Senador Coordenador da Bancada
+LEI ORÇAMENTÁRIA DE ATA DA REUNIÃO DA BANCADA , REALIZADA EM \_\_\_\_DE \_\_\_\_DE \_\_\_\_ Aos \_\_\_\_dias do mês de do ano de \_\_\_\_, às \_\_horas, reuniu-se a Bancada de Congressistas do Estado \_\_\_\_, sob a coordenação do Senador/Deputado para deliberar sobre proposta de alteração de indicação da emenda , nos termos do § 3º do artigo 48 da Resolução nº 01/2006-CN, da seguinte forma: Registrou-se o comparecimento dos Deputados e dos Senadores e por unanimidade/com os votos de \_\_\_Deputados e \_\_\_Senadores, a Bancada deliberou e aprovou a proposta de alteração. Deputado/Senador Coordenador da Bancada
 
 LEI Nº \_\_\_\_/\_\_\_\_, LEI ORÇAMENTÁRIA PARA
 
@@ -3870,7 +3870,7 @@ OUTRAS RESOLUÇÕES
 
 RESOLUÇÃO Nº 1/1989 DO CONGRESSO NACIONAL 1
 
-Dispõe sobre a apreciação, pelo Congres- so Nacional, das medidas provisórias a que se refere o art. 62 da Constituição Federal.
+Dispõe sobre a apreciação, pelo Congresso Nacional, das medidas provisórias a que se refere o art. 62 da Constituição Federal.
 
 **Art. 1º** O exame e a votação, pelo Congresso Nacional, de Medidas Provisórias adotadas pelo Presidente da República, com força de lei, nos termos do art. 62 da Constituição Federal, será feita com a observância das normas contidas na presente Resolução.
 
@@ -3878,7 +3878,7 @@ Dispõe sobre a apreciação, pelo Congres- so Nacional, das medidas provisória
 
 **§ 1º** A Comissão Mista será integrada por seis Senadores e seis Deputados e igual número de suplentes, indicados pelos respectivos líderes, obedecida, tanto quanto possível, a proporcionalidade partidária ou de blocos parlamentares. 2
 
-**§ 2º** Ao aplicar-se o critério da proporcionalidade partidária prevista no parágrafo anterior, observar-se-á a sistemática de rodízio para as representações não contempladas, de tal forma que todos os partidos políticos ou blocos par- lamentares possam se fazer representar nas Comissões Mistas previstas nesta
+**§ 2º** Ao aplicar-se o critério da proporcionalidade partidária prevista no parágrafo anterior, observar-se-á a sistemática de rodízio para as representações não contempladas, de tal forma que todos os partidos políticos ou blocos parlamentares possam se fazer representar nas Comissões Mistas previstas nesta
 
 Medida Provisória Medida Provisória Resolução.
 
@@ -3892,19 +3892,19 @@ Medida Provisória Medida Provisória Resolução.
 
 **§ 4º** Esgotado o prazo estabelecido no parágrafo anterior, sem a indicação,
 
-o Presidente do Congresso Nacional fará a designação dos integrantes do res- pectivo partido.
+o Presidente do Congresso Nacional fará a designação dos integrantes do respectivo partido.
 
-**§ 5º** A Constituição da Comissão Mista e a fixação do calendário de trami- tação da matéria poderão ser comunicadas em sessão do Senado ou conjunta do Congresso Nacional, sendo, no primeiro caso, dado conhecimento à Câmara dos Deputados, por ofício, ao seu Presidente.
+**§ 5º** A Constituição da Comissão Mista e a fixação do calendário de tramitação da matéria poderão ser comunicadas em sessão do Senado ou conjunta do Congresso Nacional, sendo, no primeiro caso, dado conhecimento à Câmara dos Deputados, por ofício, ao seu Presidente.
 
 **§ 6º** O Congresso Nacional estará automaticamente convocado se estiver em recesso quando da edição de medida provisória, cabendo ao seu Presidente marcar sessão a realizar-se no prazo de cinco dias, contado da publicação da mesma no Diário Oficial da União.
 
-**Art. 3º** Uma vez designada, a Comissão terá o prazo de 12 horas para sua instalação, quando serão eleitos o seu Presidente e o Vice-Presidente e desig- nado relator para a matéria.
+**Art. 3º** Uma vez designada, a Comissão terá o prazo de 12 horas para sua instalação, quando serão eleitos o seu Presidente e o Vice-Presidente e designado relator para a matéria.
 
 **Art. 4º** Nos cinco dias que se seguirem à publicação da medida provisória no Diário Oficial da União, poderão a ela ser oferecidas emendas que deverão ser entregues à Secretaria da Comissão.
 
 **§ 1º** É vedada a apresentação de emendas que versem matéria estranha àquela tratada na medida provisória, cabendo ao Presidente da Comissão o seu indeferimento liminar.
 
-**§ 2º** O autor de emenda não aceita poderá recorrer, com apoio de três membros da Comissão, da decisão do Presidente para o Plenário desta, que decidirá, definitivamente, por maioria simples, sem discussão ou encaminha- mento de votação.
+**§ 2º** O autor de emenda não aceita poderá recorrer, com apoio de três membros da Comissão, da decisão do Presidente para o Plenário desta, que decidirá, definitivamente, por maioria simples, sem discussão ou encaminhamento de votação.
 
 **§ 3º** A emenda deverá ser acompanhada de texto regulando as relações jurídicas decorrentes do dispositivo da medida provisória objeto da mesma.
 
@@ -3914,9 +3914,9 @@ Medida Provisória Medida Provisória
 
 anterior à EC 32/01 anterior à EC 32/01
 
-**Art. 5º** A Comissão terá o prazo de cinco dias, contado da publicação da me- dida provisória no Diário Oficial da União, para emitir parecer que diga res- peito à sua admissibilidade total ou parcial, tendo em vista os pressupostos de urgência e relevância a que se refere o art. 62 da Constituição.
+**Art. 5º** A Comissão terá o prazo de cinco dias, contado da publicação da medida provisória no Diário Oficial da União, para emitir parecer que diga respeito à sua admissibilidade total ou parcial, tendo em vista os pressupostos de urgência e relevância a que se refere o art. 62 da Constituição.
 
-**§ 1º** O parecer, em qualquer hipótese, e sem prejuízo do normal funciona- mento da Comissão, será encaminhado à Presidência do Congresso Nacional, para as seguintes providências:
+**§ 1º** O parecer, em qualquer hipótese, e sem prejuízo do normal funcionamento da Comissão, será encaminhado à Presidência do Congresso Nacional, para as seguintes providências:
 
 Regimento Comum 113
 
@@ -3926,13 +3926,13 @@ II – no caso de o parecer da Comissão concluir pelo não atendimento daqueles
 
 **§ 2º** O recurso a que se refere o inciso I do parágrafo anterior deverá ser interposto por um décimo dos membros do Congresso Nacional, ou líderes que representem este número.
 
-**§ 3º** Havendo recurso, a Presidência convocará sessão conjunta, a realizar- se no prazo máximo de vinte e quatro horas do seu recebimento, para que o Plenário delibere sobre a admissibilidade da medida provisória.
+**§ 3º** Havendo recurso, a Presidência convocará sessão conjunta, a realizar-se no prazo máximo de vinte e quatro horas do seu recebimento, para que o Plenário delibere sobre a admissibilidade da medida provisória.
 
 **§ 4º** No caso do inciso II do § 1º, a sessão conjunta deverá ser realizada no prazo máximo de vinte e quatro horas, contado do recebimento, pelo Presidente do Congresso Nacional, do parecer da Comissão.
 
 **§ 5º** Se, em duas sessões conjuntas, realizadas em até dois dias imediatamente subseqüentes, o Plenário não decidir sobre a matéria, considerar-se-ão como atendidos pela medida provisória os pressupostos de admissibilidade do art. 62 da Constituição Federal.
 
-**Art. 6º** Verificado que a medida provisória atende aos pressupostos de urgência e relevância, a matéria seguirá a tramitação prevista nos artigos pos- teriores. Tida como rejeitada, será arquivada, baixando o Presidente do Con- gresso Nacional Ato declarando insubsistente a medida provisória, feita a de- vida comunicação ao Presidente da República.
+**Art. 6º** Verificado que a medida provisória atende aos pressupostos de urgência e relevância, a matéria seguirá a tramitação prevista nos artigos posteriores. Tida como rejeitada, será arquivada, baixando o Presidente do Congresso Nacional Ato declarando insubsistente a medida provisória, feita a devida comunicação ao Presidente da República.
 
 **Parágrafo único.** No caso deste artigo, in fine, a Comissão Mista elaborará
 
@@ -3940,7 +3940,7 @@ Medida Provisória Medida Provisória Projeto de Decreto Legislativo disciplinan
 
 anterior à EC 32/01 anterior à EC 32/01
 
-**Art. 7º** Admitida a medida provisória, o parecer da Comissão, a ser encami- nhado à Presidência do Congresso Nacional no prazo máximo de quinze dias, contado de sua publicação no Diário Oficial da União, deverá examinar a matéria quanto aos aspectos constitucional e de mérito.
+**Art. 7º** Admitida a medida provisória, o parecer da Comissão, a ser encaminhado à Presidência do Congresso Nacional no prazo máximo de quinze dias, contado de sua publicação no Diário Oficial da União, deverá examinar a matéria quanto aos aspectos constitucional e de mérito.
 
 **§ 1º** A Comissão poderá emitir parecer pela aprovação total ou parcial ou alteração da medida provisória ou pela sua rejeição; e, ainda, pela aprovação
 
@@ -3958,7 +3958,7 @@ II – pela apresentação de projeto de decreto legislativo, disciplinando as r
 
 **Art. 9º** Em plenário, a matéria será submetida a um único turno de discussão e votação.
 
-**Art. 10.** Se o parecer da Comissão concluir pela inconstitucionalidade total ou parcial da Medida Provisória ou pela apresentação de emenda saneadora do vício, haverá apreciação preliminar da constitucionalidade antes da delibe- ração sobre o mérito.
+**Art. 10.** Se o parecer da Comissão concluir pela inconstitucionalidade total ou parcial da Medida Provisória ou pela apresentação de emenda saneadora do vício, haverá apreciação preliminar da constitucionalidade antes da deliberação sobre o mérito.
 
 **Parágrafo único.** Na apreciação preliminar, quando não houver discussão, poderão encaminhar a votação quatro Congressistas, sendo dois contra e dois a favor.
 
@@ -3976,7 +3976,7 @@ anterior à EC 32/01 anterior à EC 32/01 mente, a Congressistas favoráveis e c
 
 Regimento Comum 115
 
-**§ 2º** A discussão poderá ser encarregada por deliberação do plenário a re- querimento escrito de dez membros de cada Casa ou de líderes que representem esse número, após falarem dois senadores e seis deputados.
+**§ 2º** A discussão poderá ser encarregada por deliberação do plenário a requerimento escrito de dez membros de cada Casa ou de líderes que representem esse número, após falarem dois senadores e seis deputados.
 
 **§ 3º** Não se admitirá requerimento de adiamento da discussão ou da votação da matéria.
 
@@ -3986,11 +3986,11 @@ Regimento Comum 115
 
 **Art. 16.** Faltando cinco dias para o término do prazo do parágrafo do art. 62 da Constituição Federal, a matéria será apreciada em regime de urgência, sendo a sessão prorrogada, automaticamente, até decisão final. 3
 
-**Art. 17.** Esgotado o prazo a que se refere o parágrafo único do art. 62 da Constituição Federal, sem deliberação final do Congresso Nacional, a Comissão Mista elaborará projeto de Decreto Legislativo disciplinando as relações jurí- dicas decorrentes e que terá tramitação iniciada na Câmara dos Deputados. 4
+**Art. 17.** Esgotado o prazo a que se refere o parágrafo único do art. 62 da Constituição Federal, sem deliberação final do Congresso Nacional, a Comissão Mista elaborará projeto de Decreto Legislativo disciplinando as relações jurídicas decorrentes e que terá tramitação iniciada na Câmara dos Deputados. 4
 
-**Art. 18.** Sendo a medida provisória aprovada, sem alteração de mérito, será o seu texto encaminhado em autógrafos ao Presidente da República para pu- blicação como lei.
+**Art. 18.** Sendo a medida provisória aprovada, sem alteração de mérito, será o seu texto encaminhado em autógrafos ao Presidente da República para publicação como lei.
 
-**Art. 19.** Em caso de notória e excepcional urgência, o Presidente do Congresso Nacional, não havendo objeção do plenário, poderá reduzir os prazos estabe- lecidos nesta Resolução.
+**Art. 19.** Em caso de notória e excepcional urgência, o Presidente do Congresso Nacional, não havendo objeção do plenário, poderá reduzir os prazos estabelecidos nesta Resolução.
 
 **Art. 20.** Aplicar-se-ão, ainda, subsidiariamente, na tramitação da matéria, no que couber, as normas gerais estabelecidas no Regimento Comum.
 
@@ -4004,7 +4004,7 @@ anterior à EC 32/01 anterior à EC 32/01
 
 3 O parágrafo único do art. 62 do texto original da Constituição Federal de 1988 dispunha que
 
-“As medidas provisórias perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de trinta dias, a partir de sua publicação, devendo o Congresso Nacional disciplinar as re- lações jurídicas delas decorrentes”. 4 Idem. 5 Publicada no DCN de 3-5-1989.
+“As medidas provisórias perderão eficácia, desde a edição, se não forem convertidas em lei no prazo de trinta dias, a partir de sua publicação, devendo o Congresso Nacional disciplinar as relações jurídicas delas decorrentes”. 4 Idem. 5 Publicada no DCN de 3-5-1989.
 
 116 Regimento Comum
 
@@ -4014,13 +4014,13 @@ Institui o Diploma do Mérito Educativo Darcy Ribeiro e dá outras providências
 
 O Congresso Nacional resolve:
 
-**Art. 1º** É instituído o Diploma do Mérito Educativo Darcy Ribeiro, destinado a agraciar pessoa, natural ou jurídica, que tenha oferecido contribuição rele- vante para a causa da educação brasileira.
+**Art. 1º** É instituído o Diploma do Mérito Educativo Darcy Ribeiro, destinado a agraciar pessoa, natural ou jurídica, que tenha oferecido contribuição relevante para a causa da educação brasileira.
 
-**Art. 2º** O Diploma será conferido, anualmente, em sessão do Congresso Na- cional especialmente convocado para este fim, a se realizar no primeiro dia útil após o dia 26 de outubro, data natalícia de Darcy Ribeiro.
+**Art. 2º** O Diploma será conferido, anualmente, em sessão do Congresso Nacional especialmente convocado para este fim, a se realizar no primeiro dia útil após o dia 26 de outubro, data natalícia de Darcy Ribeiro.
 
 **Art. 3º** Para proceder à apreciação e à escolha do agraciado será constituído um conselho a ser integrado por cinco membros do Congresso Nacional e pelo seu Presidente que, por sua vez, fará a indicação desses parlamentares por ocasião do início de cada sessão legislativa.
 
-**Parágrafo único.** A prerrogativa da escolha do Presidente do Conselho ca- berá aos seus próprios membros que o elegerão entre seus integrantes.
+**Parágrafo único.** A prerrogativa da escolha do Presidente do Conselho caberá aos seus próprios membros que o elegerão entre seus integrantes.
 
 **Art. 4º** Os nomes dos candidatos serão enviados à Mesa do Congresso Nacional até o último dia do mês de agosto, acompanhados de justificativa, para posterior deliberação, em conformidade com o que dispõe o artigo anterior.
 
@@ -4056,23 +4056,23 @@ ANEXO II FORO PARLAMENTAR IBEROAMERICANO9
 
 Fórum Parlamentar Fórum Parlamentar 25 Y 26 DE SETEMBRO DE 2006 ESTATUTO DE MONTEVIDÉU
 
-Ibero-Americano Ibero-Americano A Comunidade Ibero-americana de Nações constitui um espaço com uma história e herança cultural comuns, que assenta em princípios e valores partilhados pelos países ibero-americanos. O sistema ibero-americano, construído a partir das Cimeiras de Chefes de Estado e de Governo desde 1991, tem constituído um factor decisivo para a consolidação e desenvolvimento da Comunidade das Nações Ibero-Ameri- canas. O reforço da dimensão parlamentar do sistema ibero-americano, con- juntamente com o fortalecimento das instituições democráticas e do desenvol- vimento econômico e social dos nossos povos, constitui actualmente um ob- jectivo prioritário para o futuro da nossa Comunidade. De 30 de Setembro a 1º de Outubro de 2005 reuniu em Bilbau o I Fórum Parlamentar Ibero-Americano que reconheceu a necessidade de assegurar uma maior participação dos parlamentares no processo de consolidação da Comunidade Ibero-Americana das Nações, deliberando promover a institu- cionalização de urna adequada instância parlamentar ibero-americana. Os representantes dos Parlamentos Nacionais dos países que integram a Comunidade Ibero-Americana de Nações, reunidos em Montevidéu nos dias 25 e 26 de Setembro de 2006, conscientes da necessidade de reforçar o diálogo entre os Parlamentos de todo o espaço ibero-americano, decidem aprovar o seguinte Estatuto: Artigo 1º (Conceito) O Fórum Parlamentar Ibero-Americano reunido anualmente em Assem- bléia de representantes é o órgão de encontro e cooperação entre os Parlamen- tos Nacionais dos Países que integram a Comunidade Ibero-Americana de Nações. Artigo 2º (Objectivos) Constituem objetivos do Fórum:
+Ibero-Americano Ibero-Americano A Comunidade Ibero-americana de Nações constitui um espaço com uma história e herança cultural comuns, que assenta em princípios e valores partilhados pelos países ibero-americanos. O sistema ibero-americano, construído a partir das Cimeiras de Chefes de Estado e de Governo desde 1991, tem constituído um factor decisivo para a consolidação e desenvolvimento da Comunidade das Nações Ibero-Ameri- canas. O reforço da dimensão parlamentar do sistema ibero-americano, conjuntamente com o fortalecimento das instituições democráticas e do desenvolvimento econômico e social dos nossos povos, constitui actualmente um objectivo prioritário para o futuro da nossa Comunidade. De 30 de Setembro a 1º de Outubro de 2005 reuniu em Bilbau o I Fórum Parlamentar Ibero-Americano que reconheceu a necessidade de assegurar uma maior participação dos parlamentares no processo de consolidação da Comunidade Ibero-Americana das Nações, deliberando promover a institucionalização de urna adequada instância parlamentar ibero-americana. Os representantes dos Parlamentos Nacionais dos países que integram a Comunidade Ibero-Americana de Nações, reunidos em Montevidéu nos dias 25 e 26 de Setembro de 2006, conscientes da necessidade de reforçar o diálogo entre os Parlamentos de todo o espaço ibero-americano, decidem aprovar o seguinte Estatuto: Artigo 1º (Conceito) O Fórum Parlamentar Ibero-Americano reunido anualmente em Assembléia de representantes é o órgão de encontro e cooperação entre os Parlamentos Nacionais dos Países que integram a Comunidade Ibero-Americana de Nações. Artigo 2º (Objectivos) Constituem objetivos do Fórum:
 
 9 Publicado no DCN de 15 e 23-12-2006.
 
 Regimento Comum 119
 
-a) Participar activamente na consolidação e desenvolvimento da Comu- nidade Ibero-Americana de Nações em ambas as margens do Atlântico;
+a) Participar activamente na consolidação e desenvolvimento da Comunidade Ibero-Americana de Nações em ambas as margens do Atlântico;
 
 Fórum Parlamentar Fórum Parlamentar
 
-b) Promover, no plano parlamentar, as finalidades essenciais da Comuni- dade Ibero-Americana de Nações, e contribuir, desse modo, para o fortaleci- mento do Estado de Direito, da vida e das instituições democráticas, dos direitos
+b) Promover, no plano parlamentar, as finalidades essenciais da Comunidade Ibero-Americana de Nações, e contribuir, desse modo, para o fortalecimento do Estado de Direito, da vida e das instituições democráticas, dos direitos
 
 Ibero-Americano Ibero-Americano humanos e da cidadania, do desenvolvimento econômico, social e educativo do diálogo intercultural, assim como do direito internacional e da paz entre os nossos povos;
 
 c) Analisar e avaliar as actividades da Conferência Ibero-Americana que se realizem entre a Cimeira de Chefes de Estado e de Governo do ano anterior e a Cimeira seguinte, assim como debater os eixos temáticos que constem da agenda da Cimeira que terá lugar após a realização do Fórum;
 
-d) Estabelecer um marco de mútua cooperação com todas as instâncias da Comunidade, nomeadamente com a Cimeira Ibero-Americana, a Conferên- cia Ibero-Americana e as respectivas reuniões ministeriais e sectoriais, o En- contro Empresarial, o Encontro Cívico e a Secretaria Geral Ibero-Americana;
+d) Estabelecer um marco de mútua cooperação com todas as instâncias da Comunidade, nomeadamente com a Cimeira Ibero-Americana, a Conferência Ibero-Americana e as respectivas reuniões ministeriais e sectoriais, o Encontro Empresarial, o Encontro Cívico e a Secretaria Geral Ibero-Americana;
 
 e) Acompanhar os programas multilaterais de cooperação empreendidos no âmbito da Comunidade;
 
@@ -4080,13 +4080,13 @@ f) Apreciar as matérias de âmbito comum e as demais questões da vida internac
 
 g) Propor e recomentar às demais instâncias da Comunidade linhas de acção destinadas a contribuir para o reforço e projecção do espaço ibero- americano;
 
-h) Desenvolver programas de cooperação técnica interparlamentar. Artigo 3º (Composição) 1. O Fórum Parlamentar Ibero-Americano é constituído por um número máximo de três membros efectivos e três membros suplentes por Câmara Le- gislativa de todos e cada um dos Países ibero-americanos, salvo no caso dos Países com Parlamento unicameral, que estarão representados por um máximo de seis membros efectivos e seis suplentes. 2. Os representantes acima referidos serão designados segundo as regras e usos próprios das Câmaras Parlamentares de cada País, sempre com base em critérios de pluralidade que tenham em conta o equilíbrio adequado entre maiorias e minorias resultantes do sufrágio popular.
+h) Desenvolver programas de cooperação técnica interparlamentar. Artigo 3º (Composição) 1. O Fórum Parlamentar Ibero-Americano é constituído por um número máximo de três membros efectivos e três membros suplentes por Câmara Legislativa de todos e cada um dos Países ibero-americanos, salvo no caso dos Países com Parlamento unicameral, que estarão representados por um máximo de seis membros efectivos e seis suplentes. 2. Os representantes acima referidos serão designados segundo as regras e usos próprios das Câmaras Parlamentares de cada País, sempre com base em critérios de pluralidade que tenham em conta o equilíbrio adequado entre maiorias e minorias resultantes do sufrágio popular.
 
 120 Regimento Comum
 
 **Artigo 4º** (Organização)
 
-Fórum Parlamentar Fórum Parlamentar 1. O Fórum Parlamentar Ibero-Americano será anualmente presidido pelo presidente do Parlamento do país em que decorrer a Cimeira Ibero- Americana, o qual terá como vice-presidentes os presidentes dos Parlamentos Ibero-Americano Ibero-Americano dos países em que tiver decorrido a anterior e vier a decorrer a próxima Cimei- ra, podendo estes últimos delegar vice-presidentes dos respectivos Parlamentos. 2. Ao presidente do Fórum, coadjuvado pelos vice-presidentes, assegurar a realização e condução das reuniões da assembléia, interpretar o presente Estatuto e, ouvidos os presidentes das delegações nacionais, fixar com ante- cedência adequada a proposta de ordem do dia para cada reunião. 3. No início de cada assembléia do Fórum proceder-se-á à ratificação da Ordem de Trabalhos e à eleição de quatro secretários para apoio do presidente e dos vice-presidentes na condução dos trabalhos da Mesa. 4. O presidente do Fórum será assessorado no exercício das suas funções pelo serviço de apoio do respectivo Parlamento nacional e contará, para o efeito, com a cooperação da Secretaria-Geral Ibero-Americana nas áreas em que tal cooperação seja mutuamente acordada. 5. O presidente representa o Fórum durante o período do seu mandato e apresentará na Cimeira Ibero-Americana de Chefes de Estado e de Governo as posições do Fórum. 6. Em cada Parlamento, haverá, a nível técnico, um ponto de apoio loca- lizado para efeitos de ligação aos serviços de apoio ao presidente e acompanha- mento dos trabalhos do Fórum, por forma a assegurar a circulação de infor- mação, a eficiência na preparação das reuniões e o apoio às respectivas dele- gações nacionais. Artigo 5º (Funcionamento) 1. O Fórum Parlamentar Ibero-Americano reúne ordinariamente em as- sembléia uma vez por ano no país que tiver a seu cargo a Cimeira Ibero- Americana e antecedendo a sua realização em tempo razoável. 2. Extraordinariamente, por decisão convalidada por dois terços dos seus membros, poderá ter lugar uma assembléia extraordinária do Fórum.
+Fórum Parlamentar Fórum Parlamentar 1. O Fórum Parlamentar Ibero-Americano será anualmente presidido pelo presidente do Parlamento do país em que decorrer a Cimeira Ibero- Americana, o qual terá como vice-presidentes os presidentes dos Parlamentos Ibero-Americano Ibero-Americano dos países em que tiver decorrido a anterior e vier a decorrer a próxima Cimei- ra, podendo estes últimos delegar vice-presidentes dos respectivos Parlamentos. 2. Ao presidente do Fórum, coadjuvado pelos vice-presidentes, assegurar a realização e condução das reuniões da assembléia, interpretar o presente Estatuto e, ouvidos os presidentes das delegações nacionais, fixar com antecedência adequada a proposta de ordem do dia para cada reunião. 3. No início de cada assembléia do Fórum proceder-se-á à ratificação da Ordem de Trabalhos e à eleição de quatro secretários para apoio do presidente e dos vice-presidentes na condução dos trabalhos da Mesa. 4. O presidente do Fórum será assessorado no exercício das suas funções pelo serviço de apoio do respectivo Parlamento nacional e contará, para o efeito, com a cooperação da Secretaria-Geral Ibero-Americana nas áreas em que tal cooperação seja mutuamente acordada. 5. O presidente representa o Fórum durante o período do seu mandato e apresentará na Cimeira Ibero-Americana de Chefes de Estado e de Governo as posições do Fórum. 6. Em cada Parlamento, haverá, a nível técnico, um ponto de apoio localizado para efeitos de ligação aos serviços de apoio ao presidente e acompanhamento dos trabalhos do Fórum, por forma a assegurar a circulação de informação, a eficiência na preparação das reuniões e o apoio às respectivas delegações nacionais. Artigo 5º (Funcionamento) 1. O Fórum Parlamentar Ibero-Americano reúne ordinariamente em assembléia uma vez por ano no país que tiver a seu cargo a Cimeira Ibero- Americana e antecedendo a sua realização em tempo razoável. 2. Extraordinariamente, por decisão convalidada por dois terços dos seus membros, poderá ter lugar uma assembléia extraordinária do Fórum.
 
 Regimento Comum 121
 
@@ -4094,7 +4094,7 @@ Regimento Comum 121
 
 Fórum Parlamentar Fórum Parlamentar dos Parlamentos nacionais os custos de transporte e alojamento das respectivas delegações. A secretaria-geral assegurará as suas despesas sempre que participar nas atividades do Fórum.
 
-Ibero-Americano Ibero-Americano 4. Os idiomas de trabalho do Fórum Parlamentar Ibero-Americano serão indistintamente o espanhol e o português, línguas oficiais da Comunidade Ibero-Americana de Nações e toda a documentação será obrigatoriamente editada nas duas línguas. 5. O secretário-geral Ibero-Americano e outras autoridades do sistema ibero-americano poderão ser convidados a apresentar ao Fórum, nomeada- mente à assembléia anual, informações anuais sobre as atividades da sua competência. 6. O Fórum poderá criar entre os seus membros Grupos de Trabalho e respectivos relatores, incumbidos de elaborar informações e relatórios sobre assuntos específicos do âmbito dos seus objetivos estatutários, a serem discu- tidos nas reuniões ordinárias. Artigo 6º (Formas de deliberação) 1. A Assembléia Anual do Fórum delibera por consenso sempre que este- jam em causa decisões sobre o seu Estatuto e por maioria qualificada de dois terços dos presentes em tudo o que respeite à apreciação de informações e re- latórios e à emissão de votos, propostas ou recomendações. 2. Cada delegação tem, nas reuniões do Fórum, um número de votos igual ao dos membros efetivos das suas delegações. Artigo 7º (Entrada em vigor) 1. O presente Estatuto entra em vigor após aprovação pelos Parlamentos dos Estados que compõem a Comunidade Ibero-Americana de Nações, reuni- dos em Montevidéu a 25 e 26 de setembro de 2006. 2. Cada Parlamento nacional adotará as medidas necessárias para que o presente Estatuto entre em vigor na sua ordem interna. Assinado em Montevidéu, aos 26 de setembro de 2006.
+Ibero-Americano Ibero-Americano 4. Os idiomas de trabalho do Fórum Parlamentar Ibero-Americano serão indistintamente o espanhol e o português, línguas oficiais da Comunidade Ibero-Americana de Nações e toda a documentação será obrigatoriamente editada nas duas línguas. 5. O secretário-geral Ibero-Americano e outras autoridades do sistema ibero-americano poderão ser convidados a apresentar ao Fórum, nomeadamente à assembléia anual, informações anuais sobre as atividades da sua competência. 6. O Fórum poderá criar entre os seus membros Grupos de Trabalho e respectivos relatores, incumbidos de elaborar informações e relatórios sobre assuntos específicos do âmbito dos seus objetivos estatutários, a serem discutidos nas reuniões ordinárias. Artigo 6º (Formas de deliberação) 1. A Assembléia Anual do Fórum delibera por consenso sempre que estejam em causa decisões sobre o seu Estatuto e por maioria qualificada de dois terços dos presentes em tudo o que respeite à apreciação de informações e relatórios e à emissão de votos, propostas ou recomendações. 2. Cada delegação tem, nas reuniões do Fórum, um número de votos igual ao dos membros efetivos das suas delegações. Artigo 7º (Entrada em vigor) 1. O presente Estatuto entra em vigor após aprovação pelos Parlamentos dos Estados que compõem a Comunidade Ibero-Americana de Nações, reunidos em Montevidéu a 25 e 26 de setembro de 2006. 2. Cada Parlamento nacional adotará as medidas necessárias para que o presente Estatuto entre em vigor na sua ordem interna. Assinado em Montevidéu, aos 26 de setembro de 2006.
 
 122 Regimento Comum
 
@@ -4108,13 +4108,13 @@ O Congresso Nacional resolve:
 
 **Art. 2º** A Comissão Mista referida no artigo anterior será composta por 10 (dez) Deputados Federais e 10 (dez) Senadores.
 
-**Parágrafo único.** Serão indicados igual número de suplentes para os repre- sentantes da Comissão.
+**Parágrafo único.** Serão indicados igual número de suplentes para os representantes da Comissão.
 
-**Art. 3º** A Comissão Mista representará o Congresso Nacional no Fórum In- terparlamentar das Américas (FIPA), cabendo-lhe exercer os direitos e cumprir os deveres inerentes à participação nesta organização.
+**Art. 3º** A Comissão Mista representará o Congresso Nacional no Fórum Interparlamentar das Américas (FIPA), cabendo-lhe exercer os direitos e cumprir os deveres inerentes à participação nesta organização.
 
-**Parágrafo único.** A Comissão Mista terá caráter permanente e prazo inde- terminado de funcionamento.
+**Parágrafo único.** A Comissão Mista terá caráter permanente e prazo indeterminado de funcionamento.
 
-**Art. 4º** A contribuição financeira anual destinada ao Fórum Interparlamentar das Américas (FIPA) será efetuada de forma alternada pela Câmara dos Depu- tados e pelo Senado Federal.
+**Art. 4º** A contribuição financeira anual destinada ao Fórum Interparlamentar das Américas (FIPA) será efetuada de forma alternada pela Câmara dos Deputados e pelo Senado Federal.
 
 **Art. 5º** Esta Resolução entra em vigor na data de sua publicação. 10
 
@@ -4146,7 +4146,7 @@ a Mesa do Congresso Nacional fixará as representações dos partidos e blocos p
 
 **§ 2º** Aplicado o critério do § 1º, as vagas que eventualmente sobrarem serão distribuídas, preferencialmente, às bancadas ainda não representadas na CMMC, segundo a precedência no cálculo da proporcionalidade partidária.
 
-**§ 3º** Os Parlamentares serão indicados pelos partidos políticos aos quais couber a vaga, para um período de dois anos, com direito a uma única recon- dução, caso a vaga permaneça com o partido político para o próximo período de dois anos.
+**§ 3º** Os Parlamentares serão indicados pelos partidos políticos aos quais couber a vaga, para um período de dois anos, com direito a uma única recondução, caso a vaga permaneça com o partido político para o próximo período de dois anos.
 
 124 Regimento Comum
 
@@ -4156,7 +4156,7 @@ a Mesa do Congresso Nacional fixará as representações dos partidos e blocos p
 
 **§ 1º** Recebidas as indicações, o Presidente fará a designação dos membros da comissão.
 
-**§ 2º** Esgotado o prazo referido no caput e não havendo indicação pelos Lí- deres, as vagas não preenchidas por partido ou bloco parlamentar serão ocu- padas pelos Parlamentares mais idosos, dentre os de maior número de legisla- turas, mediante publicação da secretaria da CMMC.
+**§ 2º** Esgotado o prazo referido no caput e não havendo indicação pelos Líderes, as vagas não preenchidas por partido ou bloco parlamentar serão ocupadas pelos Parlamentares mais idosos, dentre os de maior número de legislaturas, mediante publicação da secretaria da CMMC.
 
 **Art. 5º** A instalação da CMMC e a eleição da respectiva Mesa ocorrerão até a última quinta-feira do mês de fevereiro de cada ano, data em que se encerra o mandato dos membros da Mesa anterior.
 
@@ -4166,7 +4166,7 @@ Mudanças Climáticas Mudanças Climáticas
 
 ##### Seção I Presidência, Vice-Presidência e Relatoria
 
-**Art. 6º** A CMMC terá um Presidente, um Vice-Presidente e um Relator, eleitos por seus pares, com mandato anual, encerrando-se na última quinta- feira do mês de fevereiro do ano seguinte, vedada a reeleição.
+**Art. 6º** A CMMC terá um Presidente, um Vice-Presidente e um Relator, eleitos por seus pares, com mandato anual, encerrando-se na última quinta-feira do mês de fevereiro do ano seguinte, vedada a reeleição.
 
 **Art. 7º** As funções de Presidente e Vice-Presidente serão exercidas, a cada ano, alternadamente, por representantes do Senado Federal e da Câmara dos Deputados.
 
@@ -4178,7 +4178,7 @@ Mudanças Climáticas Mudanças Climáticas
 
 Regimento Comum 125
 
-**Parágrafo único.** Se vagar o cargo de Presidente ou de Vice-Presidente, realizar-se-á nova eleição para escolha do sucessor, que deverá recair em repre- sentante da mesma Casa, salvo se faltarem menos de 3 (três) meses para o término do mandato, caso em que será provido na forma indicada no caput.
+**Parágrafo único.** Se vagar o cargo de Presidente ou de Vice-Presidente, realizar-se-á nova eleição para escolha do sucessor, que deverá recair em representante da mesma Casa, salvo se faltarem menos de 3 (três) meses para o término do mandato, caso em que será provido na forma indicada no caput.
 
 **Art. 9º** O Relator será escolhido entre os representantes da Casa Legislativa a que pertencer o Vice-Presidente.
 
@@ -4196,7 +4196,7 @@ Mudanças Climáticas Mudanças Climáticas subcomissões e fixar a sua composi�
 
 III – resolver as questões de ordem;
 
-IV – ser o elemento de comunicação da Comissão com a Mesa do Con- gresso Nacional, com as outras Comissões e suas respectivas Subcomissões e com os Líderes;
+IV – ser o elemento de comunicação da Comissão com a Mesa do Congresso Nacional, com as outras Comissões e suas respectivas Subcomissões e com os Líderes;
 
 V – convocar reuniões extraordinárias, de ofício ou a requerimento de qualquer de seus membros, aprovado pela comissão;
 
@@ -4236,13 +4236,13 @@ Mudanças Climáticas Mudanças Climáticas
 
 VIII – gerenciamento adequado de resíduos sólidos;
 
-IX – emissões de gases de efeito estufa por atividades industriais, agrope- cuárias e do setor de serviços;
+IX – emissões de gases de efeito estufa por atividades industriais, agropecuárias e do setor de serviços;
 
 X – políticas nacionais e regionais de desenvolvimento sustentável;
 
 XI – outros assuntos correlatos.
 
-**Parágrafo único.** No exercício de suas competências, a CMMC desempe- nhará apenas funções fiscalizatórias.
+**Parágrafo único.** No exercício de suas competências, a CMMC desempenhará apenas funções fiscalizatórias.
 
 #### CAPÍTULO V REGRAS SUBSIDIÁRIAS
 
@@ -4254,13 +4254,13 @@ XI – outros assuntos correlatos.
 
 Regimento Comum 127
 
-**§ 3º** Interposto o recurso a que se refere o § 2º, antes dele ser incluído na Pauta da Ordem do Dia do Congresso Nacional, deverá o Presidente do Con- gresso Nacional encaminhar consulta à Comissão de Constituição, Justiça e Cidadania do Senado Federal, para que esta se manifeste previamente sobre a matéria.
+**§ 3º** Interposto o recurso a que se refere o § 2º, antes dele ser incluído na Pauta da Ordem do Dia do Congresso Nacional, deverá o Presidente do Congresso Nacional encaminhar consulta à Comissão de Constituição, Justiça e Cidadania do Senado Federal, para que esta se manifeste previamente sobre a matéria.
 
 **§ 4º** Incluído na pauta, o recurso será discutido e votado em turno único.
 
 #### CAPÍTULO VI DISPOSIÇÕES FINAIS
 
-**Art. 13.** A Câmara dos Deputados e o Senado Federal adaptarão seus regimen- tos internos às disposições desta Resolução, promovendo as adequações ne- cessárias no campo temático de suas Comissões Permanentes, em função das competências atribuídas à CMMC.
+**Art. 13.** A Câmara dos Deputados e o Senado Federal adaptarão seus regimentos internos às disposições desta Resolução, promovendo as adequações necessárias no campo temático de suas Comissões Permanentes, em função das competências atribuídas à CMMC.
 
 **Art. 14.** Esta Resolução entra em vigor na data de sua publicação. 11
 
@@ -4272,7 +4272,7 @@ Mudanças Climáticas Mudanças Climáticas
 
 RESOLUÇÃO Nº 1/2011 DO CONGRESSO NACIONAL
 
-Dispõe sobre a Representação Brasileira no Parlamento do Mercosul, sua compo- sição, organização e competências.
+Dispõe sobre a Representação Brasileira no Parlamento do Mercosul, sua composição, organização e competências.
 
 O Congresso Nacional resolve:
 
@@ -4288,7 +4288,7 @@ O Congresso Nacional resolve:
 
 Mercosul Mercosul
 
-I – apreciar e emitir parecer a todas as matérias de interesse do Mercosul que venham a ser submetidas ao Congresso Nacional, inclusive as emanadas dos órgãos decisórios do Mercosul, nos termos do artigo 4, inciso 12, do Pro- tocolo Constitutivo do Parlamento do Mercosul;
+I – apreciar e emitir parecer a todas as matérias de interesse do Mercosul que venham a ser submetidas ao Congresso Nacional, inclusive as emanadas dos órgãos decisórios do Mercosul, nos termos do artigo 4, inciso 12, do Protocolo Constitutivo do Parlamento do Mercosul;
 
 II – emitir relatório circunstanciado sobre as informações encaminhadas ao Congresso Nacional pelo Poder Executivo, retratando a evolução do processo de integração do Mercosul;
 
@@ -4306,7 +4306,7 @@ V – solicitar depoimento de qualquer autoridade ou cidadão;
 
 VI – participar de projetos resultantes de acordos de cooperação com organismos internacionais celebrados pelo Parlamento do Mercosul;
 
-VII – receber e encaminhar ao Parlamento do Mercosul a correspondên- cia que lhe for dirigida;
+VII – receber e encaminhar ao Parlamento do Mercosul a correspondência que lhe for dirigida;
 
 VIII – apreciar e emitir parecer a todas as matérias sobre a organização da Representação Brasileira no Parlamento do Mercosul que sejam submetidas ao Congresso Nacional.
 
@@ -4318,9 +4318,9 @@ VIII – apreciar e emitir parecer a todas as matérias sobre a organização da
 
 **§ 3º** Caso julgue necessário, ante a complexidade e especificidade da matéria em exame, a Representação Brasileira poderá solicitar o pronunciamento de
 
-Mercosul Mercosul outras comissões da Câmara dos Deputados e do Senado Federal, que se ma- nifestarão exclusivamente sobre o objeto da consulta.
+Mercosul Mercosul outras comissões da Câmara dos Deputados e do Senado Federal, que se manifestarão exclusivamente sobre o objeto da consulta.
 
-**§ 4º** Concluída a apreciação da matéria pela Representação Brasileira, o parecer e o respectivo projeto de decreto legislativo serão devolvidos à Mesa da Câmara dos Deputados para numeração e inclusão na Ordem do Dia da- quela Casa.
+**§ 4º** Concluída a apreciação da matéria pela Representação Brasileira, o parecer e o respectivo projeto de decreto legislativo serão devolvidos à Mesa da Câmara dos Deputados para numeração e inclusão na Ordem do Dia daquela Casa.
 
 **§ 5º** A apreciação da matéria no plenário de cada uma das Casas obedecerá às respectivas disposições regimentais.
 
@@ -4334,7 +4334,7 @@ II – a Representação Brasileira devolverá a matéria à Secretaria-Geral da
 
 III – concluída sua apreciação pelas comissões permanentes, a matéria irá à Mesa, para inclusão na Ordem do Dia;
 
-IV – após a votação pela Câmara dos Deputados, o projeto será encami- nhado ao Senado Federal, para apreciação das comissões permanentes e do Plenário, nos termos do respectivo Regimento Interno.
+IV – após a votação pela Câmara dos Deputados, o projeto será encaminhado ao Senado Federal, para apreciação das comissões permanentes e do Plenário, nos termos do respectivo Regimento Interno.
 
 #### CAPÍTULO III DA COMPOSIÇÃO
 
@@ -4344,7 +4344,7 @@ IV – após a votação pela Câmara dos Deputados, o projeto será encami- nha
 
 **Parágrafo único.** A proporcionalidade partidária estabelecida na forma Mercosul Mercosul deste artigo será fixada de acordo com o resultado final das eleições proclamado pela Justiça Eleitoral.
 
-**Art. 8º** Estabelecidas as representações previstas no art. 7º desta Resolução, os líderes indicarão aos Presidentes da Câmara dos Deputados e do Senado Federal, no prazo de dez dias, os nomes que integrarão a Representação Brasi- leira para mandato na 55ª Legislatura. 14
+**Art. 8º** Estabelecidas as representações previstas no art. 7º desta Resolução, os líderes indicarão aos Presidentes da Câmara dos Deputados e do Senado Federal, no prazo de dez dias, os nomes que integrarão a Representação Brasileira para mandato na 55ª Legislatura. 14
 
 **§ 1º** A partir da 56ª Legislatura, a designação dos membros da Representação Brasileira no Parlamento do Mercosul será efetivada no prazo máximo de dez
 
@@ -4360,15 +4360,15 @@ dias após a eleição das Mesas da maioria das Comissões Temáticas das duas C
 
 **§ 2º** Esgotado o prazo referido neste artigo, não havendo eventualmente a indicação das lideranças, o Presidente da Mesa do Congresso Nacional fará as respectivas designações. 16
 
-**Art. 9º** Em caso de falecimento, renúncia, afastamento, impedimento ou tér- mino do mandato, o Deputado ou Senador, membro da Representação Brasi- leira, será substituído no Parlamento do Mercosul. 17
+**Art. 9º** Em caso de falecimento, renúncia, afastamento, impedimento ou término do mandato, o Deputado ou Senador, membro da Representação Brasileira, será substituído no Parlamento do Mercosul. 17
 
 **§ 1º** Em caso de perda de mandato no Parlamento do Mercosul, nos termos das normas regimentais do Parlamento, o Deputado ou Senador perde sua vaga na Representação Brasileira.
 
-**§ 2º** Na impossibilidade de comparecimento às reuniões do Parlamento do Mercosul, o membro da Representação Brasileira será substituído, preferen- cialmente, pelos suplentes da mesma Casa.
+**§ 2º** Na impossibilidade de comparecimento às reuniões do Parlamento do Mercosul, o membro da Representação Brasileira será substituído, preferencialmente, pelos suplentes da mesma Casa.
 
 **Art. 10.** O mandato dos membros designados para a Representação Brasileira terminará com a posse dos parlamentares eleitos diretamente, nos termos do artigo 6º do Protocolo Constitutivo do Parlamento do Mercosul. 18
 
-**Parágrafo único.** Não sendo realizadas as eleições previstas no caput, as li- deranças dos partidos indicarão, dentre os membros de suas bancadas no Congresso Nacional, os parlamentares que comporão a Representação Brasi- leira no Parlamento do Mercosul até o prazo previsto na normativa comum. 19
+**Parágrafo único.** Não sendo realizadas as eleições previstas no caput, as lideranças dos partidos indicarão, dentre os membros de suas bancadas no Congresso Nacional, os parlamentares que comporão a Representação Brasileira no Parlamento do Mercosul até o prazo previsto na normativa comum. 19
 
 Mercosul CAPÍTULO IV Mercosul DOS TRABALHOS
 
@@ -4380,7 +4380,7 @@ Mercosul CAPÍTULO IV Mercosul DOS TRABALHOS
 
 132 Regimento Comum
 
-**Art. 12.** As reuniões da Representação Brasileira serão públicas, e a discussão e votação das matérias que lhe forem submetidas serão abertas, salvo delibe- ração em contrário da maioria dos presentes, a requerimento de qualquer de seus membros.
+**Art. 12.** As reuniões da Representação Brasileira serão públicas, e a discussão e votação das matérias que lhe forem submetidas serão abertas, salvo deliberação em contrário da maioria dos presentes, a requerimento de qualquer de seus membros.
 
 **Art. 13.** Cabe à Representação Brasileira criar, no âmbito das respectivas competências, turmas permanentes ou temporárias, mediante proposta de qualquer de seus integrantes, aprovada pela maioria dos membros presentes.
 
@@ -4390,11 +4390,11 @@ Mercosul CAPÍTULO IV Mercosul DOS TRABALHOS
 
 **§ 2º** O registro da presença dos membros da Representação Brasileira nas sessões, reuniões e demais atividades no Parlamento do Mercosul terá efeito equivalente ao comparecimento às sessões deliberativas da respectiva Casa e do Congresso Nacional.
 
-**§ 3º** A Secretaria da Representação Brasileira comunicará previamente às respectivas Mesas a realização de sessão, reunião ou outra atividade do Parla- mento do Mercosul, bem como a frequência dos parlamentares, para os fins Mercosul Mercosul de registro a que se refere o § 2º.
+**§ 3º** A Secretaria da Representação Brasileira comunicará previamente às respectivas Mesas a realização de sessão, reunião ou outra atividade do Parlamento do Mercosul, bem como a frequência dos parlamentares, para os fins Mercosul Mercosul de registro a que se refere o § 2º.
 
 **§ 4º** Cada Casa do Congresso Nacional fixará as despesas com deslocamento e diárias para manutenção e hospedagem dos parlamentares que participem das sessões, reuniões e demais atividades do Parlamento do Mercosul e do corpo técnico necessário aos trabalhos do Parlamento do Mercosul.
 
-**Art. 15.** Os Presidentes da Câmara dos Deputados e do Senado Federal insti- tuirão, nos moldes dos órgãos de apoio às comissões técnicas, uma única secre- taria para prestar apoio à Representação Brasileira no Parlamento do Mercosul, fornecendo, para tanto, pessoal recrutado dentre os servidores das duas Casas e material necessário ao desenvolvimento de suas atividades.
+**Art. 15.** Os Presidentes da Câmara dos Deputados e do Senado Federal instituirão, nos moldes dos órgãos de apoio às comissões técnicas, uma única secretaria para prestar apoio à Representação Brasileira no Parlamento do Mercosul, fornecendo, para tanto, pessoal recrutado dentre os servidores das duas Casas e material necessário ao desenvolvimento de suas atividades.
 
 **Art. 16.** A instalação da Representação Brasileira no Parlamento do Mercosul ocorrerá até o décimo dia após sua designação. 20
 
@@ -4414,17 +4414,17 @@ Mercosul Mercosul
 
 RESOLUÇÃO Nº 2/2013 DO CONGRESSO NACIONAL
 
-Dispõe sobre a Comissão Mista de Controle das Atividades de Inteligência (CCAI), comissão permanente do Con- gresso Nacional, órgão de controle e fis- calização externos da atividade de inte- ligência, previsto no art. 6º da Lei nº 9.883, de 7 de dezembro de 1999.
+Dispõe sobre a Comissão Mista de Controle das Atividades de Inteligência (CCAI), comissão permanente do Congresso Nacional, órgão de controle e fiscalização externos da atividade de inteligência, previsto no art. 6º da Lei nº 9.883, de 7 de dezembro de 1999.
 
 O Congresso Nacional resolve:
 
 #### CAPÍTULO I DO OBJETIVO E DAS COMPETÊNCIAS DA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA
 
-**Art. 1º** Esta Resolução é parte integrante do Regimento Comum do Congresso Nacional e dispõe sobre a Comissão Mista de Controle das Atividades de Inte- ligência (CCAI), comissão permanente do Congresso Nacional, órgão de fis- calização e controle externos da atividade de inteligência, previsto no art. 6º da Lei nº 9.883, de 7 de dezembro de 1999.
+**Art. 1º** Esta Resolução é parte integrante do Regimento Comum do Congresso Nacional e dispõe sobre a Comissão Mista de Controle das Atividades de Inteligência (CCAI), comissão permanente do Congresso Nacional, órgão de fiscalização e controle externos da atividade de inteligência, previsto no art. 6º da Lei nº 9.883, de 7 de dezembro de 1999.
 
 ##### Seção I Do Objetivo da CCAI
 
-**Art. 2º** A atividade da CCAI tem por principal objetivo, entre outros definidos nesta Resolução, a fiscalização e o controle externos das atividades de inteligên- cia e contrainteligência e de outras a elas relacionadas, desenvolvidas no Brasil ou no exterior por órgãos e entidades da Administração Pública Federal, direta Atividades de ou indireta, especialmente pelos componentes do Sistema Brasileiro de Inte- Atividades de ligência (SISBIN), a fim de assegurar que tais atividades sejam realizadas em Inteligência Inteligência conformidade com a Constituição Federal e com as normas constantes do or- denamento jurídico nacional, em defesa dos direitos e garantias individuais e do Estado e da sociedade.
+**Art. 2º** A atividade da CCAI tem por principal objetivo, entre outros definidos nesta Resolução, a fiscalização e o controle externos das atividades de inteligência e contrainteligência e de outras a elas relacionadas, desenvolvidas no Brasil ou no exterior por órgãos e entidades da Administração Pública Federal, direta Atividades de ou indireta, especialmente pelos componentes do Sistema Brasileiro de Inte- Atividades de ligência (SISBIN), a fim de assegurar que tais atividades sejam realizadas em Inteligência Inteligência conformidade com a Constituição Federal e com as normas constantes do ordenamento jurídico nacional, em defesa dos direitos e garantias individuais e do Estado e da sociedade.
 
 **§ 1º** Entende-se por fiscalização e controle, para os fins desta Resolução, todas as ações referentes à supervisão, verificação e inspeção das atividades de pessoas, órgãos e entidades relacionados à inteligência e contrainteligência,
 
@@ -4432,27 +4432,27 @@ Regimento Comum 135
 
 bem como à salvaguarda de informações sigilosas, visando à defesa do Estado Democrático de Direito e à proteção do Estado e da sociedade.
 
-**§ 2º** O controle da atividade de inteligência realizado pelo Congresso Na- cional compreende as atividades exercidas pelos órgãos componentes do SISBIN em todo o ciclo da inteligência, entre as quais as de reunião, por coleta ou busca, análise de informações, produção de conhecimento, e difusão, bem como a função de contrainteligência e quaisquer operações a elas relacionadas.
+**§ 2º** O controle da atividade de inteligência realizado pelo Congresso Nacional compreende as atividades exercidas pelos órgãos componentes do SISBIN em todo o ciclo da inteligência, entre as quais as de reunião, por coleta ou busca, análise de informações, produção de conhecimento, e difusão, bem como a função de contrainteligência e quaisquer operações a elas relacionadas.
 
 **§ 3º** As atribuições da CCAI compreendem, de forma não excludente, a fiscalização e o controle:
 
 I – das atividades de inteligência e contrainteligência e de salvaguarda de informações sigilosas realizadas por órgãos e entidades da Administração Pública Federal no Brasil ou por agentes a serviço de componentes do SISBIN no Brasil e no exterior;
 
-II – dos procedimentos adotados e resultados obtidos pelos órgãos e en- tidades mencionados no inciso I;
+II – dos procedimentos adotados e resultados obtidos pelos órgãos e entidades mencionados no inciso I;
 
 III – das ações de inteligência e contrainteligência relacionados à proteção do cidadão e das instituições democráticas;
 
 IV – de quaisquer operações de inteligência desenvolvidas por órgãos componentes do SISBIN.
 
-**§ 4º** Para o bom cumprimento de suas funções, a CCAI terá acesso a arqui- vos, áreas e instalações dos órgãos do SISBIN, independentemente do seu grau de sigilo.
+**§ 4º** Para o bom cumprimento de suas funções, a CCAI terá acesso a arquivos, áreas e instalações dos órgãos do SISBIN, independentemente do seu grau de sigilo.
 
-**§ 5º** As incursões da CCAI em órgãos do SISBIN e o acesso a áreas e insta- lações previsto no § 4º do art. 2º desta Resolução deverão ser previamente in- formados aos respectivos órgãos e acordados os procedimentos para a preser- vação do sigilo e proteção de áreas e instalações sensíveis.
+**§ 5º** As incursões da CCAI em órgãos do SISBIN e o acesso a áreas e instalações previsto no § 4º do art. 2º desta Resolução deverão ser previamente informados aos respectivos órgãos e acordados os procedimentos para a preservação do sigilo e proteção de áreas e instalações sensíveis.
 
 Atividades de Atividades de
 
-**§ 6º** Para fins do controle e fiscalização previstos nesta Resolução, entende- se como inteligência a atividade que objetiva a obtenção e análise de dados e Inteligência Inteligência informações e de produção e difusão de conhecimentos, dentro e fora do ter- ritório nacional, relativos a fatos e situações de imediata ou potencial influência sobre o processo decisório, a ação governamental, a salvaguarda e a segurança da sociedade e do Estado.
+**§ 6º** Para fins do controle e fiscalização previstos nesta Resolução, entende-se como inteligência a atividade que objetiva a obtenção e análise de dados e Inteligência Inteligência informações e de produção e difusão de conhecimentos, dentro e fora do território nacional, relativos a fatos e situações de imediata ou potencial influência sobre o processo decisório, a ação governamental, a salvaguarda e a segurança da sociedade e do Estado.
 
-**§ 7º** Para fins do controle e da fiscalização previstos nesta Resolução, enten- de-se contrainteligência como a atividade que objetiva prevenir, detectar, obstruir e neutralizar a inteligência adversa e ações de qualquer natureza que
+**§ 7º** Para fins do controle e da fiscalização previstos nesta Resolução, entende-se contrainteligência como a atividade que objetiva prevenir, detectar, obstruir e neutralizar a inteligência adversa e ações de qualquer natureza que
 
 136 Regimento Comum
 
@@ -4462,7 +4462,7 @@ constituam ameaça à salvaguarda de dados, informações e conhecimentos de int
 
 **Art. 3º** A CCAI tem por competência:
 
-I – realizar o controle e a fiscalização externos das atividades de inteligên- cia e contrainteligência, inclusive das operações a elas relacionadas, desenvol- vidas por órgãos do SISBIN em conformidade com a Constituição Federal e demais normas do ordenamento jurídico nacional;
+I – realizar o controle e a fiscalização externos das atividades de inteligência e contrainteligência, inclusive das operações a elas relacionadas, desenvolvidas por órgãos do SISBIN em conformidade com a Constituição Federal e demais normas do ordenamento jurídico nacional;
 
 II – examinar e apresentar sugestões à Política Nacional de Inteligência a ser fixada pelo Presidente da República, na forma da Lei;
 
@@ -4476,9 +4476,9 @@ VI – apresentar recomendações ao Poder Executivo para a melhoria do funciona
 
 VII – manifestar-se sobre os ajustes específicos e convênios a que se refere o art. 2º, § 2º, da Lei nº 9.883, de 07 de dezembro de 1999;
 
-VIII – apresentar proposições legislativas sobre as atividades de inteligên- cia, contrainteligência e salvaguarda de informações sigilosas; Atividades de IX – acompanhar a elaboração e disseminação da doutrina nacional de Atividades de inteligência e o ensino nas escolas de inteligência e supervisionar os programas Inteligência Inteligência curriculares da Escola de Inteligência da Agência Brasileira de Inteligência (ESINT/ABIN) e das instituições de ensino da matéria;
+VIII – apresentar proposições legislativas sobre as atividades de inteligência, contrainteligência e salvaguarda de informações sigilosas; Atividades de IX – acompanhar a elaboração e disseminação da doutrina nacional de Atividades de inteligência e o ensino nas escolas de inteligência e supervisionar os programas Inteligência Inteligência curriculares da Escola de Inteligência da Agência Brasileira de Inteligência (ESINT/ABIN) e das instituições de ensino da matéria;
 
-X – elaborar relatórios referentes às suas atividades de controle e fiscali- zação das ações e programas relativos à atividade de inteligência;
+X – elaborar relatórios referentes às suas atividades de controle e fiscalização das ações e programas relativos à atividade de inteligência;
 
 XI – receber e apurar denúncias sobre violações a direitos e garantias fundamentais praticadas por órgãos e entidades públicos, em razão de realização
 
@@ -4486,31 +4486,31 @@ Regimento Comum 137
 
 de atividade de inteligência e contrainteligência, apresentadas por qualquer cidadão, partido político, associação ou sociedade;
 
-XII – analisar a parte da proposta orçamentária relativa aos órgãos e en- tidades da administração direta ou indireta que realizem atividades de inte- ligência e contrainteligência, bem como as propostas de créditos adicionais destinados ao custeio ou investimento em atividades e programas de inteligên- cia e contrainteligência, em especial dos órgãos civis e militares que integram o Sistema Brasileiro de Inteligência, encaminhando o resultado de sua análise à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO);
+XII – analisar a parte da proposta orçamentária relativa aos órgãos e entidades da administração direta ou indireta que realizem atividades de inteligência e contrainteligência, bem como as propostas de créditos adicionais destinados ao custeio ou investimento em atividades e programas de inteligência e contrainteligência, em especial dos órgãos civis e militares que integram o Sistema Brasileiro de Inteligência, encaminhando o resultado de sua análise à Comissão Mista de Planos, Orçamentos Públicos e Fiscalização (CMO);
 
 XIII – apresentar emendas ao parecer preliminar do Relator-Geral do projeto de lei orçamentária anual;
 
-XIV – acompanhar a execução das dotações orçamentárias dos órgãos e entidades da administração direta ou indireta que realizem atividades de in- teligência e contrainteligência.
+XIV – acompanhar a execução das dotações orçamentárias dos órgãos e entidades da administração direta ou indireta que realizem atividades de inteligência e contrainteligência.
 
-**Art. 4º** Compete à CCAI, com o objetivo de assegurar as condições necessárias ao cumprimento de suas atribuições, submeter à Mesa do Senado Federal ou da Câmara dos Deputados pedidos escritos de informações a Ministro de Es- tado ou titular de órgão diretamente subordinado à Presidência da República, referente à atuação dos órgãos vinculados às suas pastas que atuem nas áreas de inteligência, contrainteligência e na salvaguarda de assuntos sigilosos, ob- servando-se as normas relativas ao manuseio das informações classificadas e à defesa da segurança e interesses nacionais.
+**Art. 4º** Compete à CCAI, com o objetivo de assegurar as condições necessárias ao cumprimento de suas atribuições, submeter à Mesa do Senado Federal ou da Câmara dos Deputados pedidos escritos de informações a Ministro de Estado ou titular de órgão diretamente subordinado à Presidência da República, referente à atuação dos órgãos vinculados às suas pastas que atuem nas áreas de inteligência, contrainteligência e na salvaguarda de assuntos sigilosos, observando-se as normas relativas ao manuseio das informações classificadas e à defesa da segurança e interesses nacionais.
 
 **§ 1º** a recusa injustificada de prestação das informações requeridas, no prazo constitucional, pela autoridade citada no caput deste artigo, implica prática de crime de responsabilidade.
 
 **§ 2º** Não será considerada justificativa para a não prestação da informação, no prazo constitucional, a alegação de classificação sigilosa da informação ou Atividades de Atividades de de imprescindibilidade do sigilo para a segurança da sociedade e do Estado.
 
-**Art. 5º** Compete também à CCAI convocar Ministro de Estado ou titular de Inteligência órgão diretamente subordinado ao Presidente da República para prestar, pes- Inteligência soalmente, informações sobre assuntos relacionados às atividades de inteligên- cia e contrainteligência e à salvaguarda de assuntos sigilosos, importando crime de responsabilidade a ausência sem justificação adequada.
+**Art. 5º** Compete também à CCAI convocar Ministro de Estado ou titular de Inteligência órgão diretamente subordinado ao Presidente da República para prestar, pes- Inteligência soalmente, informações sobre assuntos relacionados às atividades de inteligência e contrainteligência e à salvaguarda de assuntos sigilosos, importando crime de responsabilidade a ausência sem justificação adequada.
 
-**Art. 6º** Compete, ainda, à CCAI, convidar qualquer autoridade ou cidadão para prestar esclarecimentos sobre assuntos relacionados à atividade de inte- ligência, contrainteligência ou salvaguarda de informações.
+**Art. 6º** Compete, ainda, à CCAI, convidar qualquer autoridade ou cidadão para prestar esclarecimentos sobre assuntos relacionados à atividade de inteligência, contrainteligência ou salvaguarda de informações.
 
 138 Regimento Comum
 
-#### CAPÍTULO II DA COMPOSIÇÃO E DAS REGRAS SUBSIDIÁRIAS A SEREM APLICADAS AOS TRABALHOS DA COMISSÃO MISTA DE CONTROLE DAS ATIVI- DADES DE INTELIGÊNCIA
+#### CAPÍTULO II DA COMPOSIÇÃO E DAS REGRAS SUBSIDIÁRIAS A SEREM APLICADAS AOS TRABALHOS DA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA
 
 ##### Seção I Da Composição da CCAI
 
 **Art. 7º** A CCAI será composta:
 
-I – pelos Presidentes da Comissão de Relações Exteriores e Defesa Nacio- nal da Câmara dos Deputados e do Senado Federal;
+I – pelos Presidentes da Comissão de Relações Exteriores e Defesa Nacional da Câmara dos Deputados e do Senado Federal;
 
 II – pelos Líderes da Maioria e da Minoria, na Câmara dos Deputados e no Senado Federal;
 
@@ -4530,19 +4530,19 @@ f) um Senador indicado pela Comissão de Relações Exteriores e Atividades de D
 
 **§ 1º** A Presidência da Comissão será exercida, alternadamente, pelo período Inteligência de um ano, pelo Presidente da Comissão de Relações Exteriores e Defesa Na- Inteligência cional da Câmara dos Deputados e do Senado Federal.
 
-**§ 2º** A Vice-Presidência da Comissão será exercida pelo Presidente da Co- missão de Relações Exteriores e Defesa Nacional da Casa que não ocupar a Presidência.
+**§ 2º** A Vice-Presidência da Comissão será exercida pelo Presidente da Comissão de Relações Exteriores e Defesa Nacional da Casa que não ocupar a Presidência.
 
 Regimento Comum 139
 
-**§ 3º** Os Presidentes das Comissões de Relações Exteriores e Defesa Nacional e os Líderes da Maioria e da Minoria indicados nos inciso I e II deste artigo poderão ser substituídos por seus respectivos vice-presidentes e vice-líderes, os quais se sujeitarão aos mesmos procedimentos e obrigações relativos à sal- vaguarda de informações sigilosas previstos nesta Resolução e na forma da Lei.
+**§ 3º** Os Presidentes das Comissões de Relações Exteriores e Defesa Nacional e os Líderes da Maioria e da Minoria indicados nos inciso I e II deste artigo poderão ser substituídos por seus respectivos vice-presidentes e vice-líderes, os quais se sujeitarão aos mesmos procedimentos e obrigações relativos à salvaguarda de informações sigilosas previstos nesta Resolução e na forma da Lei.
 
 **§ 4º** A CCAI contará com assessoria permanente das Consultorias do Senado Federal e da Câmara dos Deputados, que, por designação da Comissão, poderão ter acesso às informações e instalações de que trata o art. 2º desta Resolução.
 
 ##### Seção II Das Regras Subsidiárias Aplicáveis aos Trabalhos da CCAI
 
-**Art. 8º** Aplicam-se aos trabalhos da CCAI, subsidiariamente, no que couberem, as regras gerais previstas no Regimento Comum do Congresso Nacional, rela- tivas ao funcionamento das Comissões Mistas Permanentes do Congresso Nacional e, nos casos omissos deste, sucessivamente, às disposições do Regi- mento Interno do Senado Federal e as do Regimento Interno da Câmara dos Deputados.
+**Art. 8º** Aplicam-se aos trabalhos da CCAI, subsidiariamente, no que couberem, as regras gerais previstas no Regimento Comum do Congresso Nacional, relativas ao funcionamento das Comissões Mistas Permanentes do Congresso Nacional e, nos casos omissos deste, sucessivamente, às disposições do Regimento Interno do Senado Federal e as do Regimento Interno da Câmara dos Deputados.
 
-**§ 1º** No caso de ser suscitado conflito entre as regras gerais, previstas no Regimento Comum do Congresso Nacional, no Regimento Interno do Se- nado Federal ou no da Câmara dos Deputados, e norma específica da CCAI, prevista nesta Resolução, decidirá o conflito suscitado o Presidente da CCAI, dando prevalência, na decisão, à interpretação que assegure máxima efetividade à norma específica.
+**§ 1º** No caso de ser suscitado conflito entre as regras gerais, previstas no Regimento Comum do Congresso Nacional, no Regimento Interno do Senado Federal ou no da Câmara dos Deputados, e norma específica da CCAI, prevista nesta Resolução, decidirá o conflito suscitado o Presidente da CCAI, dando prevalência, na decisão, à interpretação que assegure máxima efetividade à norma específica.
 
 **§ 2º** Da decisão do Presidente caberá recurso ao Plenário da CCAI, por qualquer dos membros da Comissão, no prazo de cinco reuniões ordinárias.
 
@@ -4576,7 +4576,7 @@ III – relatórios extraordinários sobre temas de fiscalização da CCAI, que 
 
 art. 10 desta Resolução contenham, no mínimo, as seguintes informações: Inteligência I – indicação, estrutura e estratégia de ação do órgão ou entidade envol- Inteligência vido nas atividades de inteligência, contrainteligência ou de salvaguarda de assuntos sigilosos;
 
-II – histórico das atividades desenvolvidas e sua relação com a Política Nacional de Inteligência, a estratégia de ação e as diretrizes técnico- operacionais;
+II – histórico das atividades desenvolvidas e sua relação com a Política Nacional de Inteligência, a estratégia de ação e as diretrizes técnico-operacionais;
 
 Regimento Comum 141
 
@@ -4590,7 +4590,7 @@ VI – descrição pormenorizada das verbas alocadas e dos gastos efetuados na r
 
 ##### Seção II Dos Relatórios produzidos pela CCAI
 
-**Art. 12.** A CCAI produzirá relatórios periódicos sobre a fiscalização e o con- trole das atividades de inteligência e contrainteligência e salvaguarda de assun- tos sigilosos desenvolvidas por órgãos e entidades brasileiros.
+**Art. 12.** A CCAI produzirá relatórios periódicos sobre a fiscalização e o controle das atividades de inteligência e contrainteligência e salvaguarda de assuntos sigilosos desenvolvidas por órgãos e entidades brasileiros.
 
 **§ 1º** Nos relatórios a que se refere o caput deste artigo deverá constar a quantidade global de recursos alocados e utilizados na execução de atividades de inteligência e contrainteligência, bem como na salvaguarda de assuntos sigilosos.
 
@@ -4598,7 +4598,7 @@ VI – descrição pormenorizada das verbas alocadas e dos gastos efetuados na r
 
 **Art. 13.** A CCAI produzirá relatório anual, de caráter ostensivo, elaborado Atividades de com base nas informações constantes dos relatórios parcial e geral encaminha- Atividades de dos pelos órgãos do SISBIN, dele não podendo constar, sob hipótese alguma: Inteligência I – informações que ponham em risco os interesses e a segurança nacio- Inteligência nais e da sociedade e do Estado ou que violem a intimidade, a vida privada, a honra e a imagem das pessoas;
 
-II – nomes de pessoas engajadas nas atividades de inteligência, contrain- teligência ou salvaguarda de informações;
+II – nomes de pessoas engajadas nas atividades de inteligência, contrainteligência ou salvaguarda de informações;
 
 142 Regimento Comum
 
@@ -4608,15 +4608,15 @@ IV – o montante de recursos alocados e utilizados especificamente em cada ativ
 
 **§ 1º** As informações classificadas fornecidas pelos órgãos do SISBIN à CCAI deverão ser preservadas, na forma da Lei, não podendo em hipótese alguma ser desclassificados ou ter sua classificação alterada pela CCAI.
 
-**§ 2º** Caso o CCAI entenda que, por algum motivo, informação classificada por ela recebida de órgão do SISBIN deva ser de conhecimento público, deverá informar ao titular do órgão, cabendo à autoridade competente ou hierarqui- camente superior do referido órgão decidir pela desclassificação ou alteração da classificação.
+**§ 2º** Caso o CCAI entenda que, por algum motivo, informação classificada por ela recebida de órgão do SISBIN deva ser de conhecimento público, deverá informar ao titular do órgão, cabendo à autoridade competente ou hierarquicamente superior do referido órgão decidir pela desclassificação ou alteração da classificação.
 
 #### CAPÍTULO V DOS PROCEDIMENTOS ESPECÍFICOS DA COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA
 
 ##### Seção I Das Regras de Segurança no Manuseio e Trato das Informações Sigilosas
 
-**Art. 14.** Parlamentar que integre a Comissão, servidor que atue junto à CCAI, ou qualquer outra pessoa engajada por contrato, ou por qualquer outro expe- diente, para realizar serviços para a CCAI ou a pedido desta, só poderá ter acesso a qualquer informação classificada, se tiver:
+**Art. 14.** Parlamentar que integre a Comissão, servidor que atue junto à CCAI, ou qualquer outra pessoa engajada por contrato, ou por qualquer outro expediente, para realizar serviços para a CCAI ou a pedido desta, só poderá ter acesso a qualquer informação classificada, se tiver:
 
-I – concordado, por escrito, em cumprir normas legais e regimentais re- lativas ao manuseio e salvaguarda de informações sigilosas;
+I – concordado, por escrito, em cumprir normas legais e regimentais relativas ao manuseio e salvaguarda de informações sigilosas;
 
 II – recebido credencial de segurança de grau compatível com a natureza Atividades de Atividades de sigilosa das informações a que terá acesso, obedecidas, para o credenciamento, as normas legais que regem a matéria.
 
@@ -4636,7 +4636,7 @@ Regimento Comum 143
 
 **Art. 15.** A liberação de informações de posse da CCAI será condicionada à ressalva legal de salvaguarda de informações sigilosas, e obedecerá as seguintes normas:
 
-I – é vedada a previsão de liberação ao conhecimento público de infor- mações que violem a intimidade, a vida privada, a honra e a imagem das pessoas;
+I – é vedada a previsão de liberação ao conhecimento público de informações que violem a intimidade, a vida privada, a honra e a imagem das pessoas;
 
 II – é vedada a liberação de informações que, sob deliberação da maioria da Comissão, possam ser consideradas ameaça à segurança nacional, à ordem pública ou aos interesses nacionais;
 
@@ -4660,7 +4660,7 @@ III – assinar termo de compromisso relativo à obediência das normas legais r
 
 **Art. 18.** Recebido o requerimento de informações apresentado por parlamentar ou Comissão, a CCAI submeterá o pedido à discussão e votação, em turno único, dentro do prazo de trinta dias úteis, contados do recebimento.
 
-**§ 1º** Decorrido o prazo de trinta dias úteis, se o Presidente da CCAI não incluir o requerimento na Ordem do Dia da Comissão, ele será automatica- mente incluído na pauta da reunião subsequente, sobrestando-se a apreciação, pela Comissão, de toda e qualquer outra matéria.
+**§ 1º** Decorrido o prazo de trinta dias úteis, se o Presidente da CCAI não incluir o requerimento na Ordem do Dia da Comissão, ele será automaticamente incluído na pauta da reunião subsequente, sobrestando-se a apreciação, pela Comissão, de toda e qualquer outra matéria.
 
 **§ 2º** Da decisão da Comissão que negar provimento ao requerimento de informações caberá recurso ao Plenário da Casa a que pertencer o requerente, no prazo de dez dias úteis, contados da data da reunião em que foi negado provimento ao pedido.
 
@@ -4674,9 +4674,9 @@ Regimento Comum 145
 
 ##### Seção III Dos Procedimentos Relativos aos Fatos Ilícitos Apurados pela CCAI no Exercício de suas Competências.
 
-**Art. 21.** Tendo a CCAI apurado, em processo sigiloso, a prática de ilícitos civis ou penais por parte de pessoas ou órgãos responsáveis pela execução de ativi- dades de inteligência, contrainteligência ou de salvaguarda de informações si- gilosas, seja pela análise dos relatórios parcial e geral, seja pela apuração de denúncias de violação de direitos e garantias fundamentais, suas conclusões serão encaminhadas ao Ministério Público competente, conforme o caso, para que este promova a ação de responsabilidade civil ou criminal dos infratores.
+**Art. 21.** Tendo a CCAI apurado, em processo sigiloso, a prática de ilícitos civis ou penais por parte de pessoas ou órgãos responsáveis pela execução de atividades de inteligência, contrainteligência ou de salvaguarda de informações sigilosas, seja pela análise dos relatórios parcial e geral, seja pela apuração de denúncias de violação de direitos e garantias fundamentais, suas conclusões serão encaminhadas ao Ministério Público competente, conforme o caso, para que este promova a ação de responsabilidade civil ou criminal dos infratores.
 
-**Parágrafo único.** Ao proceder ao encaminhamento previsto no caput deste artigo, a Comissão solicitará que o processo corra em segredo de justiça, em virtude das questões de segurança nacional e preservação dos direitos e garan- tias individuais relacionadas ao tema.
+**Parágrafo único.** Ao proceder ao encaminhamento previsto no caput deste artigo, a Comissão solicitará que o processo corra em segredo de justiça, em virtude das questões de segurança nacional e preservação dos direitos e garantias individuais relacionadas ao tema.
 
 ##### Seção IV Das Reuniões da CCAI
 
@@ -4692,19 +4692,19 @@ Regimento Comum 145
 
 146 Regimento Comum
 
-**Art. 25.** As comunicações internas e externas da CCAI, bem como as corres- pondências e documentos produzidos, terão caráter reservado, salvo deliberação em contrário da maioria dos membros.
+**Art. 25.** As comunicações internas e externas da CCAI, bem como as correspondências e documentos produzidos, terão caráter reservado, salvo deliberação em contrário da maioria dos membros.
 
-**Art. 26.** Para o efetivo exercício das atribuições da Comissão, a Câmara dos Deputados e o Senado Federal instituirão, nos moldes dos órgãos de apoio às comissões técnicas, uma Secretaria de apoio à CCAI, a ser instalada em de- pendência dos edifícios do Congresso Nacional, fornecendo, para tanto, pessoal recrutado entre servidores efetivos das duas Casas e material necessário ao desenvolvimento de suas atividades.
+**Art. 26.** Para o efetivo exercício das atribuições da Comissão, a Câmara dos Deputados e o Senado Federal instituirão, nos moldes dos órgãos de apoio às comissões técnicas, uma Secretaria de apoio à CCAI, a ser instalada em dependência dos edifícios do Congresso Nacional, fornecendo, para tanto, pessoal recrutado entre servidores efetivos das duas Casas e material necessário ao desenvolvimento de suas atividades.
 
-**Parágrafo único.** A Comissão proporcionará treinamento específico ao pessoal nela alocado para capacitar seus quadros sobre as especificidades de suas tarefas, particularmente no que concerne ao manuseio de dados e infor- mações sigilosos.
+**Parágrafo único.** A Comissão proporcionará treinamento específico ao pessoal nela alocado para capacitar seus quadros sobre as especificidades de suas tarefas, particularmente no que concerne ao manuseio de dados e informações sigilosos.
 
 **Art. 27.** A CCAI deverá ter instalações adequadas ao caráter reservado de suas atividades e poderá estabelecer procedimentos especiais para a escolha de locais para seus trabalhos e dos servidores que venham atuar junto à Comissão.
 
 **§ 1º** Para o efetivo exercício de suas atribuições, a CCAI contará com uma sala específica para sua Secretaria no prédio do Congresso Nacional, a qual deve dispor de mecanismos e barreiras para a salvaguarda dos dados sigilosos e proteção ao conhecimento que ali se encontre.
 
-**§ 2º** A Comissão disporá, ainda, de cofre específico para a guarda dos docu- mentos classificados.
+**§ 2º** A Comissão disporá, ainda, de cofre específico para a guarda dos documentos classificados.
 
-**§ 3º** A CCAI poderá firmar entendimento com os órgãos e entidades con- trolados e fiscalizados para dispor de sala específica dentro de suas dependên- cias, de modo a preservar os documentos classificados em maior grau de sigilo, evitando-se, entre outras hipóteses, que tais documentos e arquivos sejam re- Atividades de Atividades de tirados, ainda que para fiscalização, dos locais em que estão guardados.
+**§ 3º** A CCAI poderá firmar entendimento com os órgãos e entidades controlados e fiscalizados para dispor de sala específica dentro de suas dependências, de modo a preservar os documentos classificados em maior grau de sigilo, evitando-se, entre outras hipóteses, que tais documentos e arquivos sejam re- Atividades de Atividades de tirados, ainda que para fiscalização, dos locais em que estão guardados.
 
 **Art. 28.** Caso seja submetido e aprovado pelo plenário da Comissão, este Inteligência Projeto de Resolução funcionará, no que couber, como Regimento Provisório Inteligência da CCAI até a aprovação definitiva de respectivo Regimento Interno pelo Congresso Nacional.
 
@@ -4734,7 +4734,7 @@ Combate à Violência Dispõe sobre a criação da Comissão Combate à Violênc
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 1º** Esta Resolução dispõe sobre a Comissão Permanente Mista de Com- bate à Violência contra a Mulher.
+**Art. 1º** Esta Resolução dispõe sobre a Comissão Permanente Mista de Combate à Violência contra a Mulher.
 
 **Art. 2º** Fica criada a Comissão Permanente Mista de Combate à Violência contra a Mulher.
 
@@ -4752,11 +4752,11 @@ IV – solicitar depoimento de qualquer autoridade ou cidadão;
 
 V – promover o intercâmbio com entidades internacionais com vistas ao conhecimento de legislações, políticas e ações pertinentes ao objeto da Comissão.
 
-**Art. 4º** O exame das proposições emanadas da Comissão se iniciará pela Câ- mara dos Deputados.
+**Art. 4º** O exame das proposições emanadas da Comissão se iniciará pela Câmara dos Deputados.
 
 #### CAPÍTULO III DA COMPOSIÇÃO
 
-**Art. 5º** A Comissão compõe-se de vinte e dois membros, sendo onze Deputa- dos Federais e onze Senadores, com igual número de suplentes, observado,
+**Art. 5º** A Comissão compõe-se de vinte e dois membros, sendo onze Deputados Federais e onze Senadores, com igual número de suplentes, observado,
 
 Regimento Comum 149
 
@@ -4772,13 +4772,13 @@ contra a Mulher contra a Mulher Permanente Mista de Combate à Violência contra
 
 #### CAPÍTULO IV DOS TRABALHOS
 
-**Art. 8º** Os Presidentes da Câmara dos Deputados e do Senado Federal insti- tuirão, nos moldes dos órgãos de apoio às comissões técnicas, uma única secre- taria para prestar apoio à Comissão, fornecendo, para tanto, pessoal recrutado dentre os servidores das duas Casas e material necessário ao desenvolvimento de suas atividades.
+**Art. 8º** Os Presidentes da Câmara dos Deputados e do Senado Federal instituirão, nos moldes dos órgãos de apoio às comissões técnicas, uma única secretaria para prestar apoio à Comissão, fornecendo, para tanto, pessoal recrutado dentre os servidores das duas Casas e material necessário ao desenvolvimento de suas atividades.
 
 **Art. 9º** Instalada a Comissão Permanente Mista de Combate à Violência contra a Mulher, seu funcionamento dar-se-á por três legislaturas completas seguidas (55ª, 56ª e 57ª legislaturas).
 
 **Parágrafo único.** Durante a 57ª Legislatura será avaliada a conveniência do prosseguimento dos trabalhos da Comissão.
 
-**Art. 10.** As reuniões da Comissão Permanente Mista de Combate à Violência contra a Mulher serão públicas e nos seus trabalhos aplicar-se-ão, no que couber, as disposições dos Regimentos das Casas do Congresso Nacional rela- tivas ao funcionamento das Comissões Permanentes.
+**Art. 10.** As reuniões da Comissão Permanente Mista de Combate à Violência contra a Mulher serão públicas e nos seus trabalhos aplicar-se-ão, no que couber, as disposições dos Regimentos das Casas do Congresso Nacional relativas ao funcionamento das Comissões Permanentes.
 
 #### CAPÍTULO V DISPOSIÇÕES TRANSITÓRIAS
 
@@ -4792,15 +4792,15 @@ contra a Mulher contra a Mulher Permanente Mista de Combate à Violência contra
 
 RESOLUÇÃO Nº 2/2014 DO CONGRESSO NACIONAL
 
-Dispõe sobre a Comissão Mista do Congresso Nacional de Assuntos Relacio- nados à Comunidade dos Países de Língua Portuguesa, sua composição, organização e competências.
+Dispõe sobre a Comissão Mista do Congresso Nacional de Assuntos Relacionados à Comunidade dos Países de Língua Portuguesa, sua composição, organização e competências.
 
 O Congresso Nacional resolve: CPLP CPLP
 
 #### CAPÍTULO I DISPOSIÇÕES GERAIS
 
-**Art. 1º** Esta Resolução dispõe sobre a Comissão Mista do Congresso Nacional de Assuntos Relacionados à Comunidade dos Países de Língua Portuguesa, sua composição, organização e competências, em conformidade com os Esta- tutos da Comunidade dos Países de Língua Portuguesa, e sobre a tramitação das matérias de interesse da Comunidade dos Países de Língua Portuguesa (CPLP) no Congresso Nacional.
+**Art. 1º** Esta Resolução dispõe sobre a Comissão Mista do Congresso Nacional de Assuntos Relacionados à Comunidade dos Países de Língua Portuguesa, sua composição, organização e competências, em conformidade com os Estatutos da Comunidade dos Países de Língua Portuguesa, e sobre a tramitação das matérias de interesse da Comunidade dos Países de Língua Portuguesa (CPLP) no Congresso Nacional.
 
-**Art. 2º** É criada a Comissão Mista do Congresso Nacional de Assuntos Rela- cionados à Comunidade dos Países de Língua Portuguesa, órgão de ligação entre o Congresso Nacional e a Assembléia Parlamentar da Comunidade dos Países de Língua Portuguesa (AP-CPLP).
+**Art. 2º** É criada a Comissão Mista do Congresso Nacional de Assuntos Relacionados à Comunidade dos Países de Língua Portuguesa, órgão de ligação entre o Congresso Nacional e a Assembléia Parlamentar da Comunidade dos Países de Língua Portuguesa (AP-CPLP).
 
 #### CAPÍTULO II DA COMPETÊNCIA
 
@@ -4824,7 +4824,7 @@ VII – participar de projetos resultantes de acordos de cooperação ou convên
 
 VIII – receber e encaminhar à AP-CPLP ou a outros órgãos da CPLP a correspondência que lhe for dirigida;
 
-IX – encaminhar, por meio da Mesa da Casa do Congresso Nacional a que pertence o primeiro subscritor do requerimento, pedidos escritos de infor- mação a Ministro de Estado; CPLP CPLP
+IX – encaminhar, por meio da Mesa da Casa do Congresso Nacional a que pertence o primeiro subscritor do requerimento, pedidos escritos de informação a Ministro de Estado; CPLP CPLP
 
 X – convocar Ministro de Estado para prestar, pessoalmente, informações sobre assunto previamente determinado ou conceder-lhe audiência para expor assunto de relevância de seu ministério;
 
@@ -4832,7 +4832,7 @@ XI – receber petições, reclamações ou representações de qualquer pessoa 
 
 XII – exercer a fiscalização e o controle dos atos do Poder Executivo, incluídos os da administração indireta;
 
-XIII – propor a sustação dos atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa, ela- borando o respectivo projeto de decreto legislativo;
+XIII – propor a sustação dos atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa, elaborando o respectivo projeto de decreto legislativo;
 
 XIV – estudar qualquer assunto compreendido no respectivo campo temático ou área de atividade, podendo promover, em seu âmbito, conferências, exposições, palestras ou seminários.
 
@@ -4848,9 +4848,9 @@ II – a Comissão Mista devolverá a matéria à Secretaria-Geral da Mesa da C�
 
 III – concluída sua apreciação pelas comissões permanentes, a matéria irá à Mesa da Câmara dos Deputados, para inclusão na Ordem do Dia;
 
-IV – após a votação pela Câmara dos Deputados, o projeto será encami- nhado ao Senado Federal, para apreciação das comissões permanentes e do plenário, nos termos do respectivo Regimento Interno.
+IV – após a votação pela Câmara dos Deputados, o projeto será encaminhado ao Senado Federal, para apreciação das comissões permanentes e do plenário, nos termos do respectivo Regimento Interno.
 
-**Parágrafo único.** Caso julgue necessário, ante a complexidade e a especifi- cidade da matéria em exame, a Comissão Mista poderá solicitar o pronuncia- mento de outras comissões da Câmara dos Deputados e do Senado Federal, que se manifestarão exclusivamente sobre o objeto da consulta.
+**Parágrafo único.** Caso julgue necessário, ante a complexidade e a especificidade da matéria em exame, a Comissão Mista poderá solicitar o pronunciamento de outras comissões da Câmara dos Deputados e do Senado Federal, que se manifestarão exclusivamente sobre o objeto da consulta.
 
 CPLP CPLP
 
@@ -4864,9 +4864,9 @@ CPLP CPLP
 
 **Parágrafo único.** A proporcionalidade partidária estabelecida na forma deste artigo prevalecerá por toda a legislatura.
 
-**Art. 7º** Estabelecidas as representações previstas no art. 6º, os líderes na Câ- mara dos Deputados e no Senado Federal indicarão ao Presidente do Congresso Nacional, até o décimo dia após a publicação do ato que fixar as representações dos partidos ou blocos parlamentares, os nomes que integrarão a Comissão Mista como titulares e suplentes.
+**Art. 7º** Estabelecidas as representações previstas no art. 6º, os líderes na Câmara dos Deputados e no Senado Federal indicarão ao Presidente do Congresso Nacional, até o décimo dia após a publicação do ato que fixar as representações dos partidos ou blocos parlamentares, os nomes que integrarão a Comissão Mista como titulares e suplentes.
 
-**Parágrafo único.** Esgotado o prazo referido neste artigo, não havendo a in- dicação das lideranças, os Presidentes de cada Casa farão as respectivas designações.
+**Parágrafo único.** Esgotado o prazo referido neste artigo, não havendo a indicação das lideranças, os Presidentes de cada Casa farão as respectivas designações.
 
 Regimento Comum 153
 
@@ -4880,7 +4880,7 @@ II – pelo suplente da mesma Casa.
 
 #### CAPÍTULO IV CPLP DOS TRABALHOS CPLP
 
-**Art. 9º** A Comissão Mista observará, no que couber, as disposições do Regi- mento Comum relativas ao funcionamento das comissões mistas do Congresso Nacional, inclusive no que diz respeito à eleição de seu Presidente e de seu Vice-Presidente.
+**Art. 9º** A Comissão Mista observará, no que couber, as disposições do Regimento Comum relativas ao funcionamento das comissões mistas do Congresso Nacional, inclusive no que diz respeito à eleição de seu Presidente e de seu Vice-Presidente.
 
 **Parágrafo único.** O Presidente e o Vice-Presidente serão eleitos por seus pares, com mandato até 2 de fevereiro do ano subseqüente à posse, vedada a reeleição.
 
@@ -4892,15 +4892,15 @@ II – pelo suplente da mesma Casa.
 
 **§ 1º** O registro de presença dos membros da Comissão Mista nas reuniões da AP-CPLP terá efeito equivalente ao comparecimento às sessões deliberativas da respectiva Casa e do Congresso Nacional.
 
-**§ 2º** A Secretaria da Comissão Mista comunicará previamente, às respectivas Mesas, a realização de reunião da AP-CPLP, bem como a frequência dos par- lamentares, para os fins de registro a que se refere o § 1º.
+**§ 2º** A Secretaria da Comissão Mista comunicará previamente, às respectivas Mesas, a realização de reunião da AP-CPLP, bem como a frequência dos parlamentares, para os fins de registro a que se refere o § 1º.
 
 154 Regimento Comum
 
-**§ 3º** Os membros da Comissão Mista poderão participar, também, de co- missões, grupos de trabalho e missões de observação internacional, nomeada- mente missões eleitorais, constituídos pela AP-CPLP.
+**§ 3º** Os membros da Comissão Mista poderão participar, também, de comissões, grupos de trabalho e missões de observação internacional, nomeadamente missões eleitorais, constituídos pela AP-CPLP.
 
-**Art. 13.** As despesas com deslocamento e as diárias para manutenção e hos- pedagem dos parlamentares e do corpo técnico que participem das atividades da AP-CPLP serão fixadas por cada Casa do Congresso Nacional.
+**Art. 13.** As despesas com deslocamento e as diárias para manutenção e hospedagem dos parlamentares e do corpo técnico que participem das atividades da AP-CPLP serão fixadas por cada Casa do Congresso Nacional.
 
-**Art. 14.** Os Presidentes da Câmara dos Deputados e do Senado Federal insti- tuirão, nos moldes dos órgãos de apoio às comissões técnicas, secretaria para prestar apoio à Comissão Mista, fornecendo, para tanto, pessoal recrutado entre os servidores de ambas as Casas e material necessário ao desenvolvimento CPLP de suas atividades. CPLP
+**Art. 14.** Os Presidentes da Câmara dos Deputados e do Senado Federal instituirão, nos moldes dos órgãos de apoio às comissões técnicas, secretaria para prestar apoio à Comissão Mista, fornecendo, para tanto, pessoal recrutado entre os servidores de ambas as Casas e material necessário ao desenvolvimento CPLP de suas atividades. CPLP
 
 **Art. 15.** A instalação da Comissão Mista ocorrerá até o décimo quinto dia após a publicação desta Resolução, impreterivelmente.
 
@@ -4914,9 +4914,9 @@ II – pelo suplente da mesma Casa.
 
 Regimento Comum 155
 
-ANEXO ESTATUTO DA ASSEMBLEIA PARLAMENTAR DA COMUNIDADE DOS PAÍSES DE LÍNGUA PORTUGUESA Nós, representantes democraticamente eleitos dos Parlamentos de Angola, Brasil, Cabo Verde, Guiné-Bissau, Moçambique, Portugal, São Tomé e Príncipe e Timor-Leste: Conscientes das afinidades linguísticas e culturais existentes entre os nossos povos e da sua história comum de luta pela liberdade e demo- cracia, contra todas as formas de dominação e discriminação política e racial; Desejosos de promover a sinergia resultante de tais afinidades bem como do fato de representarmos mais de duzentos milhões de pessoas distribuídos em quatro continentes, ao longo dos oceanos Atlântico, Índico e Pacífico; Cientes CPLP CPLP de que a nossa ação concertada tenderá a favorecer o progresso democrático, econômico e social dos nossos países, fortalecer as nossas vozes no concerto das nações e assegurar melhor a defesa dos nossos interesses; Pretendendo contribuir para a causa da paz e da segurança mundiais; Aprovamos o seguinte:
+ANEXO ESTATUTO DA ASSEMBLEIA PARLAMENTAR DA COMUNIDADE DOS PAÍSES DE LÍNGUA PORTUGUESA Nós, representantes democraticamente eleitos dos Parlamentos de Angola, Brasil, Cabo Verde, Guiné-Bissau, Moçambique, Portugal, São Tomé e Príncipe e Timor-Leste: Conscientes das afinidades linguísticas e culturais existentes entre os nossos povos e da sua história comum de luta pela liberdade e democracia, contra todas as formas de dominação e discriminação política e racial; Desejosos de promover a sinergia resultante de tais afinidades bem como do fato de representarmos mais de duzentos milhões de pessoas distribuídos em quatro continentes, ao longo dos oceanos Atlântico, Índico e Pacífico; Cientes CPLP CPLP de que a nossa ação concertada tenderá a favorecer o progresso democrático, econômico e social dos nossos países, fortalecer as nossas vozes no concerto das nações e assegurar melhor a defesa dos nossos interesses; Pretendendo contribuir para a causa da paz e da segurança mundiais; Aprovamos o seguinte:
 
-CAPÍTULO I (DISPOSIÇÕES GERAIS) Artigo 1º (Definição) A Assembleia Parlamentar é o órgão da CPLP que reúne representações de todos os Parlamentos da Comunidade, constituídas na base dos resultados das eleições legislativas dos respectivos países. Artigo 2º (Sede) A Assembleia Parlamentar tem a sua sede no país que presidir à Conferên- cia dos Presidentes dos Parlamentos. Artigo 3º (Objetivos) São objetivos gerais da Assembleia Parlamentar da CPLP:
+CAPÍTULO I (DISPOSIÇÕES GERAIS) Artigo 1º (Definição) A Assembleia Parlamentar é o órgão da CPLP que reúne representações de todos os Parlamentos da Comunidade, constituídas na base dos resultados das eleições legislativas dos respectivos países. Artigo 2º (Sede) A Assembleia Parlamentar tem a sua sede no país que presidir à Conferência dos Presidentes dos Parlamentos. Artigo 3º (Objetivos) São objetivos gerais da Assembleia Parlamentar da CPLP:
 
 a) Contribuir para a paz e para o fortalecimento da democracia e das suas instituições representativas;
 
@@ -4940,9 +4940,9 @@ i) Recomendar aos órgãos da Comunidade as possíveis linhas e parâmetros para
 
 j) Promover contactos e o intercâmbio de experiências entre os respectivos Parlamentos, Deputados e Funcionários;
 
-k) Promover o intercâmbio de experiências, designadamente, nos domí- nios da legislação e do controlo da ação do executivo;
+k) Promover o intercâmbio de experiências, designadamente, nos domínios da legislação e do controlo da ação do executivo;
 
-l) Organizar ações de cooperação e solidariedade entre os Parlamentos Nacionais dos Estados membros da Comunidade dos Países de Língua Portuguesa. Artigo 4º (Redes de funcionamento) A Assembleia Parlamentar da CPLP manterá em permanente funciona- mento e em regime de livre acesso redes eletrônicas de comunicação, como espaços privilegiados para a cooperação interparlamentar.
+l) Organizar ações de cooperação e solidariedade entre os Parlamentos Nacionais dos Estados membros da Comunidade dos Países de Língua Portuguesa. Artigo 4º (Redes de funcionamento) A Assembleia Parlamentar da CPLP manterá em permanente funcionamento e em regime de livre acesso redes eletrônicas de comunicação, como espaços privilegiados para a cooperação interparlamentar.
 
 #### CAPÍTULO II (DOS ÓRGÃOS) Artigo 5º (Órgãos da Assembleia Parlamentar) São órgãos da Assembleia Parlamentar da CPLP:
 
@@ -4952,7 +4952,7 @@ a) O Presidente;
 
 b) A Conferência dos Presidentes dos Parlamentos;
 
-c) O Plenário da Assembleia Parlamentar da CPLP. Artigo 6º (Presidente da Assembleia Parlamentar da CPLP) 1. O Presidente da Assembleia Parlamentar da CPLP é eleito por um período de dois anos não renovável entre os Presidentes dos Parlamentos na- cionais, com base numa rotatividade entre os países. 2. No decurso do mandato de um Presidente, a Assembleia Parlamentar CPLP reunirá um ano no país que detiver a presidência da CPLP, antes da respectiva CPLP Cimeira de Chefes de Estado e de Governo, e, no outro ano, no país a que ele pertencer. 3. O Presidente da Assembleia Parlamentar tem assento nas Conferências de Chefes de Estado e de Governo da CPLP. Artigo 7º (Competências do Presidente) Compete ao Presidente da Assembleia Parlamentar da CPLP:
+c) O Plenário da Assembleia Parlamentar da CPLP. Artigo 6º (Presidente da Assembleia Parlamentar da CPLP) 1. O Presidente da Assembleia Parlamentar da CPLP é eleito por um período de dois anos não renovável entre os Presidentes dos Parlamentos nacionais, com base numa rotatividade entre os países. 2. No decurso do mandato de um Presidente, a Assembleia Parlamentar CPLP reunirá um ano no país que detiver a presidência da CPLP, antes da respectiva CPLP Cimeira de Chefes de Estado e de Governo, e, no outro ano, no país a que ele pertencer. 3. O Presidente da Assembleia Parlamentar tem assento nas Conferências de Chefes de Estado e de Governo da CPLP. Artigo 7º (Competências do Presidente) Compete ao Presidente da Assembleia Parlamentar da CPLP:
 
 a) Representar, interna e externamente, a Assembleia Parlamentar da CPLP;
 
@@ -4962,7 +4962,7 @@ c) Estabelecer o projeto da ordem do dia da Conferência dos Presidentes dos Par
 
 d) Dar conhecimento aos Presidentes dos Parlamentos Nacionais e aos respectivos Grupos Nacionais das mensagens, explicações, convites, propostas e sugestões que lhe sejam dirigidas;
 
-e) Constituir grupos de trabalho e missões de observação internacional, nomeadamente missões eleitorais, bem como designar enviados especiais para relatar sobre assuntos específicos no âmbito da Comunidade, mediante delibe- ração da Assembleia Parlamentar da CPLP ou da Conferencia dos Presidentes.
+e) Constituir grupos de trabalho e missões de observação internacional, nomeadamente missões eleitorais, bem como designar enviados especiais para relatar sobre assuntos específicos no âmbito da Comunidade, mediante deliberação da Assembleia Parlamentar da CPLP ou da Conferencia dos Presidentes.
 
 158 Regimento Comum
 
@@ -4978,17 +4978,17 @@ c) Promover a aplicação das decisões da AP-CPLP;
 
 d) Incentivar e apoiar a criação de grupos parlamentares de amizade;
 
-e) Acompanhar e avaliar as ações de concertação e de cooperação da As- sembleia Parlamentar;
+e) Acompanhar e avaliar as ações de concertação e de cooperação da Assembleia Parlamentar;
 
 f) Acompanhar e avaliar as acções de promoção e de defesa dos direitos humanos;
 
-g) Informar os Parlamentos respectivos acerca das recomendações apro- vadas pela Assembleia Parlamentar;
+g) Informar os Parlamentos respectivos acerca das recomendações aprovadas pela Assembleia Parlamentar;
 
 h) Promover a troca de informações, a compilação de fundos documentais e a realização de estudos de interesse comum;
 
 i) Submeter à Assembleia Parlamentar o programa anual de atividades e o respectivo orçamento;
 
-j) Submeter à Assembleia Parlamentar um relatório anual sobre as ativi- dades levadas a cabo pela Assembleia Parlamentar da CPLP.
+j) Submeter à Assembleia Parlamentar um relatório anual sobre as atividades levadas a cabo pela Assembleia Parlamentar da CPLP.
 
 Regimento Comum 159
 
@@ -4998,7 +4998,7 @@ a) Apreciar todas as matérias relacionadas com a finalidade estatutária e a at
 
 b) Emitir parecer sobre as orientações, a política geral e as estratégias da CPLP;
 
-c) Reunir-se, a fim de analisar e debater as respectivas atividades e progra- mas, com o Presidente do Conselho de Ministros, o Secretário Executivo e o Diretor Executivo do Instituto Internacional da Língua Portuguesa - IILP e bem assim com os responsáveis por outros organismos equiparáveis que ve- nham a ser criados no âmbito da Organização;
+c) Reunir-se, a fim de analisar e debater as respectivas atividades e programas, com o Presidente do Conselho de Ministros, o Secretário Executivo e o Diretor Executivo do Instituto Internacional da Língua Portuguesa - IILP e bem assim com os responsáveis por outros organismos equiparáveis que venham a ser criados no âmbito da Organização;
 
 d) Adotar, no âmbito das suas competências e por deliberação que reúna a maioria expressa do conjunto das suas delegações, votos, relatórios, pareceres, propostas ou recomendações;
 
@@ -5016,23 +5016,23 @@ j) Definir as políticas e emitir as diretivas para a realização dos objetivos
 
 k) Submeter propostas de ação aos órgãos da Comunidade;
 
-l) Apreciar o relatório de atividades anual da Rede das Mulheres da As- sembleia Parlamentar-CPLP;
+l) Apreciar o relatório de atividades anual da Rede das Mulheres da Assembleia Parlamentar-CPLP;
 
 160 Regimento Comum
 
 m) Debater questões relativas à paz e ao aprofundamento da democracia e das suas instituições representativas bem como as que visem a promoção e a defesa dos direitos humanos, nos planos nacional e internacional;
 
-n) Debater questões de interesse comum que visem a harmonização legis- lativa e o aprofundamento da concertação e da cooperação AP-CPLP;
+n) Debater questões de interesse comum que visem a harmonização legislativa e o aprofundamento da concertação e da cooperação AP-CPLP;
 
-o) Aprovar recomendações dirigidas aos respectivos Parlamentos e Go- vernos sobre todas as matérias de interesse comum que se insiram no âmbito dos objetivos da AP-CPLP;
+o) Aprovar recomendações dirigidas aos respectivos Parlamentos e Governos sobre todas as matérias de interesse comum que se insiram no âmbito dos objetivos da AP-CPLP;
 
 p) Receber e obter informação e documentação dos outros Órgãos da CPLP; CPLP CPLP
 
-q) Exercer as demais competências previstas no presente Estatuto. 2. Os Estatutos e o Regimento da Assembleia Parlamentar são adotados mediante deliberação aprovada por consenso. Artigo 13 (Mesa do Plenário da Assembleia Parlamentar) 1. A Mesa do Plenário da AP-CPLP é constituída pelo Presidente da As- sembleia Parlamentar da CPLP, por dois vice-presidentes, o anterior presidente e o seguinte, e por dois secretários. 2. O Presidente da Mesa do Plenário da Assembleia Parlamentar é o Presidente da Assembleia Parlamentar da CPLP. Artigo 14 (Reuniões do Plenário da AP-CPLP) 1. A AP-CPLP reúne-se ordinariamente, uma vez por ano, no país que no momento detiver a presidência da Assembleia Parlamentar da CPLP. 2. A AP-CPLP reúne extraordinariamente no país que para tal for esco- lhido pela Conferência dos Presidentes dos Parlamentos. Artigo 15 (Deliberações) As deliberações da AP-CPLP são tomadas por consenso, salvo para questões de funcionamento e de processo que requerem uma maioria absoluta dos membros presentes, assegurada a presença da maioria absoluta dos seus membros.
+q) Exercer as demais competências previstas no presente Estatuto. 2. Os Estatutos e o Regimento da Assembleia Parlamentar são adotados mediante deliberação aprovada por consenso. Artigo 13 (Mesa do Plenário da Assembleia Parlamentar) 1. A Mesa do Plenário da AP-CPLP é constituída pelo Presidente da Assembleia Parlamentar da CPLP, por dois vice-presidentes, o anterior presidente e o seguinte, e por dois secretários. 2. O Presidente da Mesa do Plenário da Assembleia Parlamentar é o Presidente da Assembleia Parlamentar da CPLP. Artigo 14 (Reuniões do Plenário da AP-CPLP) 1. A AP-CPLP reúne-se ordinariamente, uma vez por ano, no país que no momento detiver a presidência da Assembleia Parlamentar da CPLP. 2. A AP-CPLP reúne extraordinariamente no país que para tal for escolhido pela Conferência dos Presidentes dos Parlamentos. Artigo 15 (Deliberações) As deliberações da AP-CPLP são tomadas por consenso, salvo para questões de funcionamento e de processo que requerem uma maioria absoluta dos membros presentes, assegurada a presença da maioria absoluta dos seus membros.
 
 Regimento Comum 161
 
-**Artigo 16** (Grupos Nacionais) 1. Os Grupos Nacionais são criados por decisão dos Parlamentos Nacio- nais democraticamente eleitos. 2. Os Grupos Nacionais são constituídos por seis membros, no exercício efetivo das suas funções, devendo-se respeitar o princípio de um terço da re- presentatividade de um dos gêneros. Artigo 17 (Deveres dos Grupos Nacionais) CPLP 1. Os Grupos Nacionais e os respectivos membros devem aderir aos obje- CPLP tivos da Assembleia Parlamentar da CPLP e aos princípios orientadores da Comunidade dos Países de Língua Portuguesa. 2. Os Grupos Nacionais têm o dever de promover e acompanhar todas as iniciativas e acções visando a concretização, ao nível dos respectivos parla- mentos nacionais, das recomendações aprovadas pela AP-CPLP. Artigo 18 (Rede de Mulheres Parlamentares) A Rede de Mulheres da Assembleia Parlamentar da CPLP, abreviadamente designada RM-AP-CPLP, é um organismo da Assembleia Parlamentar, espaço de concertação e cooperação da APCPLP, que vela pelas questões de igualdade e equidade do gênero. Artigo 19 (Reuniões) 1. A RM-AP-CPLP reúne-se ordinariamente, por convocatória da sua Presidente, por ocasião da realização da Assembleia Parlamentar da CPLP. 2. A RM-AP-CPLP pode, se necessário, realizar reuniões extraordinárias. Artigo 20 (Competências) Compete à Rede de Mulheres Parlamentares:
+**Artigo 16** (Grupos Nacionais) 1. Os Grupos Nacionais são criados por decisão dos Parlamentos Nacionais democraticamente eleitos. 2. Os Grupos Nacionais são constituídos por seis membros, no exercício efetivo das suas funções, devendo-se respeitar o princípio de um terço da representatividade de um dos gêneros. Artigo 17 (Deveres dos Grupos Nacionais) CPLP 1. Os Grupos Nacionais e os respectivos membros devem aderir aos obje- CPLP tivos da Assembleia Parlamentar da CPLP e aos princípios orientadores da Comunidade dos Países de Língua Portuguesa. 2. Os Grupos Nacionais têm o dever de promover e acompanhar todas as iniciativas e acções visando a concretização, ao nível dos respectivos parlamentos nacionais, das recomendações aprovadas pela AP-CPLP. Artigo 18 (Rede de Mulheres Parlamentares) A Rede de Mulheres da Assembleia Parlamentar da CPLP, abreviadamente designada RM-AP-CPLP, é um organismo da Assembleia Parlamentar, espaço de concertação e cooperação da APCPLP, que vela pelas questões de igualdade e equidade do gênero. Artigo 19 (Reuniões) 1. A RM-AP-CPLP reúne-se ordinariamente, por convocatória da sua Presidente, por ocasião da realização da Assembleia Parlamentar da CPLP. 2. A RM-AP-CPLP pode, se necessário, realizar reuniões extraordinárias. Artigo 20 (Competências) Compete à Rede de Mulheres Parlamentares:
 
 a) Organizar a Conferência da Rede de Mulheres;
 
@@ -5056,7 +5056,7 @@ CAPÍTULO IV (DOS SECRETÁRIOS-GERAIS DOS PARLAMENTOS) Artigo 23 (Secretários-G
 
 Regimento Comum 163
 
-2. As atividades do Secretariado da Assembleia Parlamentar da CPLP são dirigidas e coordenadas pelo Secretário-Geral do Parlamento que no momento detiver a presidência da Assembleia Parlamentar da CPLP. 3. As atividades de apoio, no âmbito de cada Parlamento Nacional, à As- sembleia Parlamentar da CPLP, serão desenvolvidas sob a responsabilidade do respectivo Secretário-Geral. Artigo 25 (Competência do Secretariado) Compete ao Secretariado da Assembleia Parlamentar da CPLP: CPLP a) Apoiar, em permanência, o Presidente da Assembleia Parlamentar da CPLP CPLP;
+2. As atividades do Secretariado da Assembleia Parlamentar da CPLP são dirigidas e coordenadas pelo Secretário-Geral do Parlamento que no momento detiver a presidência da Assembleia Parlamentar da CPLP. 3. As atividades de apoio, no âmbito de cada Parlamento Nacional, à Assembleia Parlamentar da CPLP, serão desenvolvidas sob a responsabilidade do respectivo Secretário-Geral. Artigo 25 (Competência do Secretariado) Compete ao Secretariado da Assembleia Parlamentar da CPLP: CPLP a) Apoiar, em permanência, o Presidente da Assembleia Parlamentar da CPLP CPLP;
 
 b) Assegurar a ligação com os Grupos Nacionais e os respectivos Núcleos de Apoio;
 
@@ -5074,7 +5074,7 @@ CAPÍTULO V (DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS) Artigo 26 (Modificação 
 
 164 Regimento Comum
 
-**Artigo 27** (Entrada em vigor) 1. O presente Estatuto, aprovado pela I Reunião da Assembleia Parlamen- tar da Comunidade dos Países de Língua Portuguesa, é confirmado pelos Parlamentos Nacionais. 2. O mesmo entra em vigor com o depósito junto do Presidente da As- sembleia Parlamentar da CPLP do quinto instrumento de confirmação. S. Tomé, 28 de Abril de 2009
+**Artigo 27** (Entrada em vigor) 1. O presente Estatuto, aprovado pela I Reunião da Assembleia Parlamentar da Comunidade dos Países de Língua Portuguesa, é confirmado pelos Parlamentos Nacionais. 2. O mesmo entra em vigor com o depósito junto do Presidente da Assembleia Parlamentar da CPLP do quinto instrumento de confirmação. S. Tomé, 28 de Abril de 2009
 
 CPLP CPLP
 
@@ -5122,11 +5122,11 @@ do Conselho do Congresso Nacional. 2 A Ordem do Congresso Nacional é disciplina
 
 quatro triângulos vazados, com os lados em arco, esmaltados em azul-celeste e orlados em ouro polido, cujos vértices tocam os braços da cruz e a coroa de ramos de café, assentando a base dos triângulos sobre a circunferência maior. No reverso, a mesma representação, sendo que no círculo central, em campo azul-celeste, esmaltado, incrusta-se, em esmalte branco, o mapa do Brasil, e sobre este, em ouro polido, a silhueta do conjunto arquitetônico principal do Congresso Nacional, e, na circunferência, em círculo esmaltado em branco, a legenda República Federativa do Brasil, em ouro polido, a última circunferência, em círculo também em branco, em esmalte, interrompido pelos braços da cruz, tudo na conformidade dos desenhos anexos.
 
-**Art. 4º** O Grande-Colar consta da insígnia pendente de um colar constituído das figuras intermitentes de ramos de café, em forma de lira, em ouro, e a insígnia, esta simplificada, sem campo estrelado, sem legenda e sem a coroa de ramos de café, apenas com duas circunferências e a base dos triângulos fa- ceando o círculo esmaltado em branco. A Grã-Cruz consta da insígnia pendente Ordem do Congresso Ordem do Congresso de uma faixa de cor verde e amarelo, passada a tiracolo, da direita para a es- querda, e de uma placa com a mesma insígnia, porém, sem a terceira circun- ferência, sem os triângulos e sem a coroa de ramos de café, sendo os braços
+**Art. 4º** O Grande-Colar consta da insígnia pendente de um colar constituído das figuras intermitentes de ramos de café, em forma de lira, em ouro, e a insígnia, esta simplificada, sem campo estrelado, sem legenda e sem a coroa de ramos de café, apenas com duas circunferências e a base dos triângulos faceando o círculo esmaltado em branco. A Grã-Cruz consta da insígnia pendente Ordem do Congresso Ordem do Congresso de uma faixa de cor verde e amarelo, passada a tiracolo, da direita para a esquerda, e de uma placa com a mesma insígnia, porém, sem a terceira circunferência, sem os triângulos e sem a coroa de ramos de café, sendo os braços
 
 Nacional Nacional da cruz intercalados com folhas de café, com grãos na borda, em alto-relevo, em ouro, a qual deve ser usada do lado esquerdo do peito. O Grande Oficialato consta da insígnia pendente de uma fita, em verde e amarelo, colocada em volta do pescoço, presa por um trançado em ouro, e da placa. A Comenda consta da insígnia pendente de uma fita, em verde e amarelo, colocada em volta do pescoço, presa por um trançado, em ouro. O Oficial e o Cavaleiro, da insígnia pendente de uma fita, em verde e amarelo, sendo a do primeiro com uma roseta, colocada ao lado esquerdo do peito.
 
-**Parágrafo único.** No traje diário, os agraciados com a Grã-Cruz, Grande Oficialato e Comenda podem usar, na lapela, uma roseta com as cores da Or- dem sobre fita de metal dourado, prateado-dourado e prateado, respectivamen- te; os agraciados com Oficial podem usar, na lapela, uma roseta e os com Ca- valeiro, uma fita estreita.
+**Parágrafo único.** No traje diário, os agraciados com a Grã-Cruz, Grande Oficialato e Comenda podem usar, na lapela, uma roseta com as cores da Ordem sobre fita de metal dourado, prateado-dourado e prateado, respectivamente; os agraciados com Oficial podem usar, na lapela, uma roseta e os com Cavaleiro, uma fita estreita.
 
 #### CAPÍTULO III Do Conselho
 
@@ -5136,13 +5136,13 @@ Regimento Comum 169
 
 e da Câmara dos Deputados, pelos Líderes da Maioria e Minoria do Senado Federal e da Câmara dos Deputados pelos Presidentes das Comissões de Constituição e Justiça e de Relações Exteriores do Senado Federal e da Câmara dos Deputados.
 
-**§ 1º** O Presidente do Senado Federal e o Presidente da Câmara dos Deputa- dos são, respectivamente, o Grão-Mestre e o Chanceler da Ordem.
+**§ 1º** O Presidente do Senado Federal e o Presidente da Câmara dos Deputados são, respectivamente, o Grão-Mestre e o Chanceler da Ordem.
 
 **§ 2º** O Secretario da Ordem será designado dentre os membros do Conselho.
 
 **§ 3º** Os integrantes do Conselho são considerados membros natos da Ordem, cabendo-lhes o grau correspondente à categoria de sua função oficial.
 
-**Art. 6º** Compete ao Conselho aprovar ou rejeitar as propostas que lhe forem encaminhadas, velar pelo prestígio da Ordem e pela fiel execução deste decreto legislativo, propor as medidas que se tornarem indispensáveis ao bom desem- penho de suas funções, redigir seu regimento interno, aprovar as alterações deste decreto legislativo, suspender ou cancelar o direito de usar a insígnia por
+**Art. 6º** Compete ao Conselho aprovar ou rejeitar as propostas que lhe forem encaminhadas, velar pelo prestígio da Ordem e pela fiel execução deste decreto legislativo, propor as medidas que se tornarem indispensáveis ao bom desempenho de suas funções, redigir seu regimento interno, aprovar as alterações deste decreto legislativo, suspender ou cancelar o direito de usar a insígnia por
 
 Ordem do Congresso Ordem do Congresso qualquer ato incompatível com a dignidade da Ordem.
 
@@ -5150,17 +5150,17 @@ Ordem do Congresso Ordem do Congresso qualquer ato incompatível com a dignidade
 
 Nacional Nacional
 
-**Art. 7º** O Conselho da Ordem, que tem sede no edifício do Congresso Nacio- nal, em Brasília, se reúne anualmente entre os dias 1º e 15 de novembro, po- dendo, em casos excepcionais, ser convocado para reuniões extraordinárias.
+**Art. 7º** O Conselho da Ordem, que tem sede no edifício do Congresso Nacional, em Brasília, se reúne anualmente entre os dias 1º e 15 de novembro, podendo, em casos excepcionais, ser convocado para reuniões extraordinárias.
 
 #### CAPÍTULO IV Da Admissão e da Promoção na Ordem
 
-**Art. 8º** A admissão e a promoção na Ordem obedecem ao seguinte critério: 3 Grande-Colar – Destinado a Soberanos, Chefes de Estado, altas personalidades estrangeiras, em circunstâncias que justifiquem esse especial agraciamento, ao Presidente do Senado Federal e ao Presidente da Câmara dos Deputados; Grã-Cruz – Chefe de Estado, Chefe de Governo, Vice-Presidente da República, Presidente do Supremo Tribunal Federal, e outras personalidades de hierarquia equivalente; Grande-Oficial – Senadores e Deputados Federais, Ministros de Estado, Minis- tros do Supremo Tribunal Federal, Governadores, Almirantes, Marechais, Marechais-do-Ar, Almirantes-de-Esquadra, Generais-de-Exército, Tenentes- Brigadeiros, Presidentes dos Tribunais Superiores da União, Embaixadores, e outras personalidades de hierarquia equivalente;
+**Art. 8º** A admissão e a promoção na Ordem obedecem ao seguinte critério: 3 Grande-Colar – Destinado a Soberanos, Chefes de Estado, altas personalidades estrangeiras, em circunstâncias que justifiquem esse especial agraciamento, ao Presidente do Senado Federal e ao Presidente da Câmara dos Deputados; Grã-Cruz – Chefe de Estado, Chefe de Governo, Vice-Presidente da República, Presidente do Supremo Tribunal Federal, e outras personalidades de hierarquia equivalente; Grande-Oficial – Senadores e Deputados Federais, Ministros de Estado, Ministros do Supremo Tribunal Federal, Governadores, Almirantes, Marechais, Marechais-do-Ar, Almirantes-de-Esquadra, Generais-de-Exército, Tenentes- Brigadeiros, Presidentes dos Tribunais Superiores da União, Embaixadores, e outras personalidades de hierarquia equivalente;
 
 3 Dispositivo alterado pelo Ato nº 2, de 1979, do Conselho da Ordem do Congresso Nacional.
 
 170 Regimento Comum
 
-Comendador – Reitores de Universidades, Membros dos Tribunais Superiores da União, Presidentes de Assembléias Legislativas, Vice-Almirantes, Generais- de-Divisão, Majores-Brigadeiros, Presidentes de Tribunais de Justiça dos Esta- dos e do Distrito Federal, Cientistas, Enviados Extraordinários e Ministros Plenipotenciários, Secretários dos Governos dos Estados e do Distrito Federal, e outras personalidades de hierarquia equivalente; Oficial – Cônsules-Gerais, Contra-Almirantes, Generais-de-Brigada, Brigadei- ros-do-Ar, Professores de Universidade, Membros dos Tribunais de Justiça e de Contas dos Estados e do Distrito Federal, Deputados Estaduais, Primeiros- Secretários de Embaixada ou Legação, e outras Personalidades de Hierarquia equivalente; Cavaleiro – Segundos e Terceiros-Secretários de Embaixada ou Legação, Ofi- ciais das Forças Armadas, Escritores, Professores, Magistrados e Membros do Ministério Público, Membros de Associações Científicas, Culturais ou Comer- ciais, Funcionários do Serviço Público, Artistas, Desportistas, Adidos Civis, e
+Comendador – Reitores de Universidades, Membros dos Tribunais Superiores da União, Presidentes de Assembléias Legislativas, Vice-Almirantes, Generais-de-Divisão, Majores-Brigadeiros, Presidentes de Tribunais de Justiça dos Estados e do Distrito Federal, Cientistas, Enviados Extraordinários e Ministros Plenipotenciários, Secretários dos Governos dos Estados e do Distrito Federal, e outras personalidades de hierarquia equivalente; Oficial – Cônsules-Gerais, Contra-Almirantes, Generais-de-Brigada, Brigadeiros-do-Ar, Professores de Universidade, Membros dos Tribunais de Justiça e de Contas dos Estados e do Distrito Federal, Deputados Estaduais, Primeiros- Secretários de Embaixada ou Legação, e outras Personalidades de Hierarquia equivalente; Cavaleiro – Segundos e Terceiros-Secretários de Embaixada ou Legação, Oficiais das Forças Armadas, Escritores, Professores, Magistrados e Membros do Ministério Público, Membros de Associações Científicas, Culturais ou Comerciais, Funcionários do Serviço Público, Artistas, Desportistas, Adidos Civis, e
 
 Ordem do Congresso Ordem do Congresso outras personalidades de hierarquia equivalente.
 
@@ -5174,7 +5174,7 @@ Ordem do Congresso Ordem do Congresso outras personalidades de hierarquia equiva
 
 **Art. 11.** Todas as propostas para admissão e promoção na Ordem devem conter o nome completo do candidato, sua nacionalidade, profissão, dados biográficos, indicação dos serviços prestados, grau proposto e relação das condecorações que possuir, além do nome do proponente.
 
-**Art. 12.** As propostas de admissão e promoção na Ordem devem dar entrada na Secretaria do Conselho até 15 de outubro, com vistas aos trabalhos prelimi- nares e ao julgamento do Conselho.
+**Art. 12.** As propostas de admissão e promoção na Ordem devem dar entrada na Secretaria do Conselho até 15 de outubro, com vistas aos trabalhos preliminares e ao julgamento do Conselho.
 
 #### CAPÍTULO VI Das Nomeações
 
@@ -5190,9 +5190,9 @@ Regimento Comum 171
 
 #### CAPÍTULO VIII Do Livro de Registro
 
-**Art. 16.** O Conselho da Ordem terá um livro de registro rubricado pelo Se- cretário, no qual são inscritos, por ordem cronológica, o nome de cada um dos membros da Ordem, a indicação do grau e os respectivos dados biográficos. Ordem do Congresso Ordem do Congresso
+**Art. 16.** O Conselho da Ordem terá um livro de registro rubricado pelo Secretário, no qual são inscritos, por ordem cronológica, o nome de cada um dos membros da Ordem, a indicação do grau e os respectivos dados biográficos. Ordem do Congresso Ordem do Congresso
 
-**Art. 17.** Este decreto legislativo entra em vigor na data de sua publicação, re- vogadas as disposições em contrário.
+**Art. 17.** Este decreto legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Nacional Nacional
 
@@ -5210,7 +5210,7 @@ Dispõe sobre a designação do número de ordem das Legislaturas.
 
 **Art. 1º** Passa a ser designada 46ª (quadragésima sexta) a legislatura iniciada em 1º de fevereiro de 1979.
 
-**Art. 2º** As legislaturas anteriores à prevista no art. 1º deste decreto legislativo, além da designação normal, passam a ser contadas conforme a ordem numé- rica estabelecida na tabela anexa
+**Art. 2º** As legislaturas anteriores à prevista no art. 1º deste decreto legislativo, além da designação normal, passam a ser contadas conforme a ordem numérica estabelecida na tabela anexa
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
@@ -5254,9 +5254,9 @@ Legislaturas Legislaturas
 
 DECRETO LEGISLATIVO Nº 408/2006
 
-Aprova o texto do Protocolo Constituti- vo do Parlamento do MERCOSUL, aprovado pela Decisão nº 23/05 do Conselho do Mercado Comum e assina- do pelos Governos da República Argen- tina, da República Federativa do Brasil, da República do Paraguai e da Repúbli- ca Oriental do Uruguai, Estados Partes do MERCOSUL, celebrado em Monte- vidéu, em 9 de dezembro de 2005.
+Aprova o texto do Protocolo Constitutivo do Parlamento do MERCOSUL, aprovado pela Decisão nº 23/05 do Conselho do Mercado Comum e assinado pelos Governos da República Argentina, da República Federativa do Brasil, da República do Paraguai e da República Oriental do Uruguai, Estados Partes do MERCOSUL, celebrado em Montevidéu, em 9 de dezembro de 2005.
 
-**Art. 1º** Fica aprovado o texto do Protocolo Constitutivo do Parlamento do MERCOSUL, aprovado pela Decisão nº 23/05 do Conselho do Mercado Co- mum e assinado pelos Governos da República Argentina, da República Fede- rativa do Brasil, da República do Paraguai e da República Oriental do Uruguai, Estados Partes do MERCOSUL, celebrado em Montevidéu, em 9 de dezembro de 2005.
+**Art. 1º** Fica aprovado o texto do Protocolo Constitutivo do Parlamento do MERCOSUL, aprovado pela Decisão nº 23/05 do Conselho do Mercado Comum e assinado pelos Governos da República Argentina, da República Federativa do Brasil, da República do Paraguai e da República Oriental do Uruguai, Estados Partes do MERCOSUL, celebrado em Montevidéu, em 9 de dezembro de 2005.
 
 **Parágrafo único.** Ficam sujeitos à aprovação do Congresso Nacional quaisquer atos que possam resultar em revisão do referido Protocolo, bem como quaisquer ajustes complementares que, nos termos do inciso I do art. 49 da Constituição Federal, acarretem encargos ou compromissos gravosos ao patrimônio nacional.
 
@@ -5272,25 +5272,25 @@ ATO CONJUNTO DO PRESIDENTE DO SENADO FEDERAL E DO PRESIDENTE DA CÂMARA DOS DEPU
 
 Os Presidentes do Senado Federal e da Câmara dos Deputados, no uso de suas atribuições regimentais e regulamentares, e visando regulamentar o disposto na Resolução nº 2, de 1999 – CN, que institui o Diploma do Mérito Educativo Darcy Ribeiro, RESOLVEM:
 
-**Art. 1º** O Diploma do Mérito Educativo Darcy Ribeiro, instituído pela Reso- lução nº 2, de 1999, destinada a agraciar pessoa, natural ou jurídica que tenha oferecido contribuição relevante para a causa da educação brasileira, será anualmente concedido pelo Congresso Nacional.
+**Art. 1º** O Diploma do Mérito Educativo Darcy Ribeiro, instituído pela Resolução nº 2, de 1999, destinada a agraciar pessoa, natural ou jurídica que tenha oferecido contribuição relevante para a causa da educação brasileira, será anualmente concedido pelo Congresso Nacional.
 
 **Art. 2º** A indicação dos concorrentes poderá ser feita por qualquer membro do Congresso Nacional ou por entidades da sociedade civil, cujas atividades do Congresso Nacional ou por entidades da sociedade civil, cujas atividades estejam diretamente vinculadas à área da educação ou desenvolvam trabalhos ou ações que mereçam especial destaque na defesa e promoção da educação no Brasil.
 
-**§ 1º** A indicação de que trata o caput deste artigo deverá ser feita até o último dia do mês de agosto, mediante inscrição efetuada junto à Comissão de Edu- cação do Senado Federal ou à Comissão de Educação, Cultura e Desporto da Câmara dos Deputados.
+**§ 1º** A indicação de que trata o caput deste artigo deverá ser feita até o último dia do mês de agosto, mediante inscrição efetuada junto à Comissão de Educação do Senado Federal ou à Comissão de Educação, Cultura e Desporto da Câmara dos Deputados.
 
 **§ 2º** A indicação será apresentada em forma de relato sintetizado da ação educativa desenvolvida, devidamente fundamentado, com dados qualificativos e informações comprobatórias de adequação do indicado à respectiva diplomação.
 
 **§ 3º** O relato poderá ser acompanhado de material iconográfico e audiovisual que possibilite uma melhor caracterização da ação educativa.
 
-**Art. 3º** Constituir Comissão de Avaliação, composta por três membros titulares da Comissão de Educação do Senado Federal, três membros titulares da Co- missão de Educação e Desporto da Câmara dos Deputados, além dos seus respectivos presidentes. Diploma Darcy § 1º Os presidentes das Comissões de Educação do Senado Federal e da Diploma Darcy Comissão de Educação, Cultura e Desporto da Câmara dos Deputados indi- Ribeiro Ribeiro
+**Art. 3º** Constituir Comissão de Avaliação, composta por três membros titulares da Comissão de Educação do Senado Federal, três membros titulares da Comissão de Educação e Desporto da Câmara dos Deputados, além dos seus respectivos presidentes. Diploma Darcy § 1º Os presidentes das Comissões de Educação do Senado Federal e da Diploma Darcy Comissão de Educação, Cultura e Desporto da Câmara dos Deputados indi- Ribeiro Ribeiro
 
 180 Regimento Comum
 
 carão os integrantes referidos no caput deste artigo até o último dia útil do mês de maio.
 
-**§ 2º** Caberá à Câmara dos Deputados, nos anos pares, e ao Senado Federal, nos anos ímpares, por intermédio de seus respectivos Primeiros-Secretários, no âmbito de suas instituições, providenciar dotação orçamentária para cobrir custos de divulgação e demais despesas decorrentes da aplicação deste ato e nomear comissão de servidores destinada a coordenar e executar os procedi- mentos administrativos necessários à realização dos trabalhos da comissão de que trata o caput deste artigo.
+**§ 2º** Caberá à Câmara dos Deputados, nos anos pares, e ao Senado Federal, nos anos ímpares, por intermédio de seus respectivos Primeiros-Secretários, no âmbito de suas instituições, providenciar dotação orçamentária para cobrir custos de divulgação e demais despesas decorrentes da aplicação deste ato e nomear comissão de servidores destinada a coordenar e executar os procedimentos administrativos necessários à realização dos trabalhos da comissão de que trata o caput deste artigo.
 
-**§ 3º** O Conselho Deliberativo do Diploma elaborará proposta de regulamen- to que definirá as regras que subsidiarão o processo de avaliação, submetendo- a à apreciação do Conselho Deliberativo.
+**§ 3º** O Conselho Deliberativo do Diploma elaborará proposta de regulamento que definirá as regras que subsidiarão o processo de avaliação, submetendo-a à apreciação do Conselho Deliberativo.
 
 **§ 4º** Da proposta de regulamento, referida no parágrafo anterior, constarão os procedimentos a serem efetuados visando a outorga do diploma do ano de 2001.
 
@@ -5304,9 +5304,9 @@ Regimento Comum 181
 
 ATO CONJUNTO DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL E DA SECRETARIA-GERAL DA CÂMARA DOS DEPUTADOS Nº 1/2018 Identificação Identificação Institui a identificação unificada das proposições legislativas Unificada sujeitas a tramitação bicameral, a partir da 56ª Legislatura. Unificada
 
-O SECRETÁRIO-GERAL DA MESA DA CÂMARA DOS DEPUTADOS e o SECRETÁRIO-GERAL DA MESA DO SENADO FEDERAL, no desempe- nho de suas atribuições regimentais e regulamentares; Considerando a proposta de numeração única formulada pelo grupo de trabalho instituído pelo Ato Conjunto nº 1, de 2017, entre o Secretário-Geral da Mesa da Câmara dos Deputados e o Secretário-Geral da Mesa do Senado Federal destinado a padronizar informações e procedimentos legislativos, identificar oportunidades de integração de procedimentos, sistemas e soluções de informações, bem como de compartilhamento de padrões e tecnologias para facilitar o intercâmbio de informações entre a Câmara dos Deputados e o Senado Federal; Considerando a necessidade de unificar a terminologia das proposições legislativas bicamerais que permitam identificação contínua em toda sua tramitação; Considerando a transparência e o pleno acesso, do cidadão, ao processo legislativo federal; Considerando a promulgação, pela Câmara dos Deputados, da Resolução nº 29, de 2018, que “Dispõe sobre a adoção de numeração comum com o Se- nado Federal das proposições que especifica, e dá outras providências”, RESOLVEM:
+O SECRETÁRIO-GERAL DA MESA DA CÂMARA DOS DEPUTADOS e o SECRETÁRIO-GERAL DA MESA DO SENADO FEDERAL, no desempenho de suas atribuições regimentais e regulamentares; Considerando a proposta de numeração única formulada pelo grupo de trabalho instituído pelo Ato Conjunto nº 1, de 2017, entre o Secretário-Geral da Mesa da Câmara dos Deputados e o Secretário-Geral da Mesa do Senado Federal destinado a padronizar informações e procedimentos legislativos, identificar oportunidades de integração de procedimentos, sistemas e soluções de informações, bem como de compartilhamento de padrões e tecnologias para facilitar o intercâmbio de informações entre a Câmara dos Deputados e o Senado Federal; Considerando a necessidade de unificar a terminologia das proposições legislativas bicamerais que permitam identificação contínua em toda sua tramitação; Considerando a transparência e o pleno acesso, do cidadão, ao processo legislativo federal; Considerando a promulgação, pela Câmara dos Deputados, da Resolução nº 29, de 2018, que “Dispõe sobre a adoção de numeração comum com o Senado Federal das proposições que especifica, e dá outras providências”, RESOLVEM:
 
-**Art. 1º** Este Ato institui a identificação unificada entre a Câmara dos Deputa- dos e o Senado Federal para as proposições legislativas bicamerais, a partir da 56ª Legislatura.
+**Art. 1º** Este Ato institui a identificação unificada entre a Câmara dos Deputados e o Senado Federal para as proposições legislativas bicamerais, a partir da 56ª Legislatura.
 
 **Art. 2º** As proposições sujeitas a tramitação bicameral apresentadas a partir de 2º de fevereiro de 2019 terão identificação única durante toda sua tramitação.
 
@@ -5330,13 +5330,13 @@ IV – Projetos de Decreto Legislativo (PDL).
 
 **Parágrafo único.** É extinta, a partir de 2019, a criação de processados de Substitutivo da Câmara dos Deputados (SCD) e de Emendas da Câmara dos Deputados (ECD).
 
-**Art. 4º** As matérias apresentadas até a 55ª Legislatura não terão sua identificação alterada, salvo em caso de remessa para outra Casa, quando receberão a identifi- cação única referida no art. 2º, com o próximo número disponibilizado pelo numerador na ocasião e com o ano do recebimento da matéria pela outra Casa.
+**Art. 4º** As matérias apresentadas até a 55ª Legislatura não terão sua identificação alterada, salvo em caso de remessa para outra Casa, quando receberão a identificação única referida no art. 2º, com o próximo número disponibilizado pelo numerador na ocasião e com o ano do recebimento da matéria pela outra Casa.
 
-**Parágrafo único.** A matéria que sofrer alteração de identificação nos termos da parte final do caput deste artigo manterá a identificação única até o encer- ramento de seu trâmite, mesmo que porventura ocorra nova remessa entre as Casas.
+**Parágrafo único.** A matéria que sofrer alteração de identificação nos termos da parte final do caput deste artigo manterá a identificação única até o encerramento de seu trâmite, mesmo que porventura ocorra nova remessa entre as Casas.
 
 **Art. 5º** As siglas das Propostas de Delegação Legislativa serão alteradas de PDL para PDG.
 
-**Art. 6º** Os projetos de decreto legislativo que disciplinam as relações jurídicas decorrentes de Medidas Provisórias, nos termos do § 3º do art. 62 da Consti- tuição Federal, serão autuados na Secretaria Legislativa do Congresso Nacional como Projeto de Decreto do Congresso Nacional (PDN) e terão numeração própria.
+**Art. 6º** Os projetos de decreto legislativo que disciplinam as relações jurídicas decorrentes de Medidas Provisórias, nos termos do § 3º do art. 62 da Constituição Federal, serão autuados na Secretaria Legislativa do Congresso Nacional como Projeto de Decreto do Congresso Nacional (PDN) e terão numeração própria.
 
 **Art. 7º** Este Ato entra em vigor na data de sua publicação. 5
 
@@ -5348,19 +5348,19 @@ ATO CONJUNTO DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL E DA SECRETARIA-GERAL
 
 Dispõe sobre a utilização do LexEdit para elaboração de requerimentos de destaque a vetos no âmbito do Congresso Nacional.
 
-O SECRETÁRIO-GERAL DA MESA DO SENADO FEDERAL, no uso da competência prevista no art. 71 do Regulamento Administrativo do Senado Federal, e o SECRETÁRIO-GERAL DA MESA DA CÂMARA DOS DEPUTA- DOS, no uso da competência prevista no art. 8º do Ato da Mesa da Câmara dos Deputados nº 126, de 13 de abril de 2020, CONSIDERANDO que, desde 2018, o uso do LexEdit é obrigatório para elaboração de requerimentos no Senado Federal; CONSIDERANDO que o Ato Conjunto nº 1, de 2022, da Secretaria-Geral da Mesa do Senado Federal e da Secretaria-Geral da Câmara dos Deputados, determina a utilização, de forma facultativa, do LexEdit para elaboração de
+O SECRETÁRIO-GERAL DA MESA DO SENADO FEDERAL, no uso da competência prevista no art. 71 do Regulamento Administrativo do Senado Federal, e o SECRETÁRIO-GERAL DA MESA DA CÂMARA DOS DEPUTADOS, no uso da competência prevista no art. 8º do Ato da Mesa da Câmara dos Deputados nº 126, de 13 de abril de 2020, CONSIDERANDO que, desde 2018, o uso do LexEdit é obrigatório para elaboração de requerimentos no Senado Federal; CONSIDERANDO que o Ato Conjunto nº 1, de 2022, da Secretaria-Geral da Mesa do Senado Federal e da Secretaria-Geral da Câmara dos Deputados, determina a utilização, de forma facultativa, do LexEdit para elaboração de
 
-emendas a Medidas Provisórias e prevê seu uso para elaboração de outras proposições, no âmbito da Câmara dos Deputados e do Senado Federal; CONSIDERANDO que a Instrução Normativa da Secretaria-Geral da Mesa do Senado Federal nº 18, de 2023, torna obrigatório o uso do LexEdit para elaboração de emendas a Medidas Provisórias, no âmbito do Senado Fe- deral e do Congresso Nacional; CONSIDERANDO que a Câmara dos Deputados e o Senado Federal continuam trabalhando em parceria na especificação, implementação, manu- tenção e desenvolvimento do LexEdit; CONSIDERANDO que a padronização e a estruturação de dados pelo uso do LexEdit na elaboração de requerimentos de destaque a vetos proporcio- nam mais transparência e maior eficiência ao processo de deliberação dessas matérias; CONSIDERANDO que o SISCON (Sistema de Apuração de Vetos) utili- zado em sessões do Congresso Nacional já se encontra adaptado para ler os requerimentos de destaque a vetos feitos por meio do LexEdit; RESOLVEM:
+emendas a Medidas Provisórias e prevê seu uso para elaboração de outras proposições, no âmbito da Câmara dos Deputados e do Senado Federal; CONSIDERANDO que a Instrução Normativa da Secretaria-Geral da Mesa do Senado Federal nº 18, de 2023, torna obrigatório o uso do LexEdit para elaboração de emendas a Medidas Provisórias, no âmbito do Senado Federal e do Congresso Nacional; CONSIDERANDO que a Câmara dos Deputados e o Senado Federal continuam trabalhando em parceria na especificação, implementação, manutenção e desenvolvimento do LexEdit; CONSIDERANDO que a padronização e a estruturação de dados pelo uso do LexEdit na elaboração de requerimentos de destaque a vetos proporcionam mais transparência e maior eficiência ao processo de deliberação dessas matérias; CONSIDERANDO que o SISCON (Sistema de Apuração de Vetos) utilizado em sessões do Congresso Nacional já se encontra adaptado para ler os requerimentos de destaque a vetos feitos por meio do LexEdit; RESOLVEM:
 
 184 Regimento Comum
 
-**Art. 1º** Os requerimentos de destaque para apreciação de veto no painel ele- trônico, com fundamento no art. 106-D do Regimento Comum do Congresso Nacional , devem ser elaborados pelo LexEdit. Identificação Art. 2º Os requerimentos de destaque a veto gerados pelo LexEdit devem ser Identificação enviados, sem modificação, à Mesa Diretora do Congresso Nacional pelos Unificada sistemas de autenticação e protocolo eletrônico de cada Casa. Unificada
+**Art. 1º** Os requerimentos de destaque para apreciação de veto no painel eletrônico, com fundamento no art. 106-D do Regimento Comum do Congresso Nacional , devem ser elaborados pelo LexEdit. Identificação Art. 2º Os requerimentos de destaque a veto gerados pelo LexEdit devem ser Identificação enviados, sem modificação, à Mesa Diretora do Congresso Nacional pelos Unificada sistemas de autenticação e protocolo eletrônico de cada Casa. Unificada
 
-**Parágrafo único.** Será inadmitido o requerimento que não tenha sido elabo- rado pelo LexEdit ou aquele cujo arquivo, embora gerado pelo LexEdit, tenha sofrido posterior modificação.
+**Parágrafo único.** Será inadmitido o requerimento que não tenha sido elaborado pelo LexEdit ou aquele cujo arquivo, embora gerado pelo LexEdit, tenha sofrido posterior modificação.
 
 **Art. 3º** Até 31 de julho de 2025, a elaboração de requerimentos de destaque a veto por meio do LexEdit será facultativa.
 
-**Parágrafo único.** Os casos excepcionais serão resolvidos pelo Secretário- Geral da Mesa do Senado Federal, da Câmara dos Deputados ou por seus res- pectivos Adjuntos.
+**Parágrafo único.** Os casos excepcionais serão resolvidos pelo Secretário- Geral da Mesa do Senado Federal, da Câmara dos Deputados ou por seus respectivos Adjuntos.
 
 **Art. 4º** Este Ato entra em vigor na data de sua publicação. 6
 
@@ -5376,11 +5376,11 @@ O PRESIDENTE DO SENADO FEDERAL e o PRESIDENTE DA CÂMA- Migrações e RA DOS DEP
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** Este Ato é parte integrante do Regimento Comum e dispõe sobre a criação, no âmbito do Congresso Nacional, a Comissão Mista Permanente sobre Migrações Internacionais e Refugiados (CMMIR), destinada a acompa- nhar, monitorar e fiscalizar, de modo contínuo, as questões afetas aos movi- mentos migratórios nas fronteiras do Brasil e aos direitos dos refugiados.
+**Art. 1º** Este Ato é parte integrante do Regimento Comum e dispõe sobre a criação, no âmbito do Congresso Nacional, a Comissão Mista Permanente sobre Migrações Internacionais e Refugiados (CMMIR), destinada a acompanhar, monitorar e fiscalizar, de modo contínuo, as questões afetas aos movimentos migratórios nas fronteiras do Brasil e aos direitos dos refugiados.
 
 #### CAPÍTULO II COMPOSIÇÃO E INSTALAÇÃO
 
-**Art. 2º** A CMMIR será composta por 11 (onze) Deputados e 11 (onze) Sena- dores e igual número de Suplentes.
+**Art. 2º** A CMMIR será composta por 11 (onze) Deputados e 11 (onze) Senadores e igual número de Suplentes.
 
 **Art. 3º** Na primeira quinzena do mês de fevereiro de cada sessão legislativa,
 
@@ -5392,15 +5392,15 @@ a Mesa do Congresso Nacional fixará as representações dos partidos e blocos p
 
 186 Regimento Comum
 
-**§ 3º** Os Parlamentares serão indicados pelos partidos políticos aos quais couber a vaga, para um período de 2 (dois) anos, com direito a uma única re- condução, caso a vaga permaneça com o partido político para o próximo período de 2 (dois) anos.
+**§ 3º** Os Parlamentares serão indicados pelos partidos políticos aos quais couber a vaga, para um período de 2 (dois) anos, com direito a uma única recondução, caso a vaga permaneça com o partido político para o próximo período de 2 (dois) anos.
 
 **§ 4º** A proporcionalidade partidária estabelecida na forma deste artigo prevalecerá por toda a sessão legislativa.
 
 **Art. 4º** Fixada a representação prevista no art. 3º, os Líderes entregarão à Mesa, nos 2 (dois) dias úteis subsequentes, as indicações dos titulares da CM- MIR e, em ordem numérica, as dos respectivos suplentes. Migrações e § 1º Recebidas as indicações, o Presidente fará a designação dos membros Migrações e da Comissão. Refugiados Refugiados
 
-**§ 2º** Esgotado o prazo referido no caput e não havendo indicação pelos Lí- deres, as vagas não preenchidas por partido ou bloco parlamentar serão ocu- padas pelos Parlamentares idosos, dentre os de maior número de legislaturas, mediante publicação da secretaria da CMMIR.
+**§ 2º** Esgotado o prazo referido no caput e não havendo indicação pelos Líderes, as vagas não preenchidas por partido ou bloco parlamentar serão ocupadas pelos Parlamentares idosos, dentre os de maior número de legislaturas, mediante publicação da secretaria da CMMIR.
 
-**Art. 5º** A CMMIR reunir-se-á até a última quinta-feira do mês de fevereiro de cada ano, sob a presidência do parlamentar mais idoso entre os seus com- ponentes, para instalação e eleição de 1 (um) Presidente e 1 (um) Vice- Presidente.
+**Art. 5º** A CMMIR reunir-se-á até a última quinta-feira do mês de fevereiro de cada ano, sob a presidência do parlamentar mais idoso entre os seus componentes, para instalação e eleição de 1 (um) Presidente e 1 (um) Vice- Presidente.
 
 **Parágrafo único.** As funções de Presidente e Vice-Presidente serão exercidas, a cada ano, alternadamente, por representantes do Senado Federal e da Câmara dos Deputados.
 
@@ -5422,7 +5422,7 @@ Regimento Comum 187
 
 IV – outros assuntos correlatos.
 
-**Parágrafo único.** No exercício de suas competências, a CMMIR desempe- nhará suas funções independentemente daquelas desempenhadas pelas Co- missões Permanentes do Senado Federal e da Câmara dos Deputados.
+**Parágrafo único.** No exercício de suas competências, a CMMIR desempenhará suas funções independentemente daquelas desempenhadas pelas Comissões Permanentes do Senado Federal e da Câmara dos Deputados.
 
 **Art. 8º** Este Ato entra em vigor na data de sua publicação. 7
 
@@ -5436,9 +5436,9 @@ Refugiados Refugiados
 
 ATO DA MESA DO SENADO FEDERAL Nº 1/2013
 
-Aprova o Regimento Interno do Conse- lho de Comunicação Social do Congres- so Nacional.
+Aprova o Regimento Interno do Conselho de Comunicação Social do Congresso Nacional.
 
-A MESA DO SENADO FEDERAL, no uso da competência que lhe con- fere o art. 3º da Lei nº 8.389, de 1991, em conformidade com o art. 224 da Constituição Federal, resolve:
+A MESA DO SENADO FEDERAL, no uso da competência que lhe confere o art. 3º da Lei nº 8.389, de 1991, em conformidade com o art. 224 da Constituição Federal, resolve:
 
 **Art. 1º** Fica aprovado o Regimento Interno do Conselho de Comunicação Social do Congresso Nacional, na forma do anexo a este ato.
 
@@ -5468,11 +5468,11 @@ Regimento Interno Regimento Interno Palácio do Congresso Nacional, em local pre
 
 do CCS do CCS
 
-**Parágrafo único.** No exercício de suas atribuições, o Conselho de Comuni- cação Social contará com apoio administrativo do Senado Federal.
+**Parágrafo único.** No exercício de suas atribuições, o Conselho de Comunicação Social contará com apoio administrativo do Senado Federal.
 
 ### TÍTULO II DAS ATRIBUIÇÕES DO CONSELHO DE COMUNICAÇÃO SOCIAL
 
-**Art. 3º** O Conselho de Comunicação Social terá como atribuição a realização de estudos, pareceres, recomendações e outras solicitações que lhe forem en- caminhadas pelo Congresso Nacional, ou por solicitação de qualquer um dos membros do Conselho, do Poder Executivo ou de entidades da sociedade civil, a respeito do Título VIII, Capítulo V (Da Comunicação Social), da Constituição Federal, em especial sobre:
+**Art. 3º** O Conselho de Comunicação Social terá como atribuição a realização de estudos, pareceres, recomendações e outras solicitações que lhe forem encaminhadas pelo Congresso Nacional, ou por solicitação de qualquer um dos membros do Conselho, do Poder Executivo ou de entidades da sociedade civil, a respeito do Título VIII, Capítulo V (Da Comunicação Social), da Constituição Federal, em especial sobre:
 
 I – liberdade de manifestação do pensamento, da criação, da expressão e da informação;
 
@@ -5486,7 +5486,7 @@ V – monopólio ou oligopólio dos meios de comunicação social;
 
 190 Regimento Comum
 
-VI – finalidades educativas, artísticas, culturais e informativas da progra- mação das emissoras de rádio e televisão;
+VI – finalidades educativas, artísticas, culturais e informativas da programação das emissoras de rádio e televisão;
 
 VII – promoção da cultura nacional e regional e estímulo à produção independente e à regionalização da produção cultural, artística e jornalística;
 
@@ -5496,7 +5496,7 @@ IX – defesa da pessoa e da família de programas ou programações de rádio e
 
 X – propriedade de empresa jornalística e de radiodifusão sonora e de sons e imagens;
 
-XI – outorga e renovação de concessão, permissão e autorização de ser- viços de radiodifusão sonora e de sons e imagens;
+XI – outorga e renovação de concessão, permissão e autorização de serviços de radiodifusão sonora e de sons e imagens;
 
 XII – matérias relacionadas à Lei nº 8.977, de 1995, e à Lei 12.485, de
 
@@ -5508,11 +5508,11 @@ XIV – legislação complementar quanto aos dispositivos constitucionais do CCS
 
 XV – todos os demais meios de comunicação social, especialmente aqueles surgidos posteriormente à Constituição Federal de 1988.
 
-**§ 1º** O Conselho de Comunicação Social poderá desempenhar outras atri- buições que lhe sejam conferidas com amparo no art. 224 da Constituição Fe- deral ou em leis que disciplinem matérias de comunicação social.
+**§ 1º** O Conselho de Comunicação Social poderá desempenhar outras atribuições que lhe sejam conferidas com amparo no art. 224 da Constituição Federal ou em leis que disciplinem matérias de comunicação social.
 
-**§ 2º** Quando em atendimento a solicitações do Poder Executivo ou de enti- dades da sociedade civil, a manifestação do Conselho terá sempre como re- ferência seu papel de órgão auxiliar do Congresso Nacional e será encaminhada pelo Presidente do Senado Federal.
+**§ 2º** Quando em atendimento a solicitações do Poder Executivo ou de entidades da sociedade civil, a manifestação do Conselho terá sempre como referência seu papel de órgão auxiliar do Congresso Nacional e será encaminhada pelo Presidente do Senado Federal.
 
-**§ 3º** Para encaminhamento de solicitação ao Conselho, a entidade da socie- dade civil terá que apresentar prova de sua situação jurídica.
+**§ 3º** Para encaminhamento de solicitação ao Conselho, a entidade da sociedade civil terá que apresentar prova de sua situação jurídica.
 
 **Art. 4º** O Conselho poderá realizar audiências públicas mediante convite às autoridades, personalidades e entidades da sociedade civil.
 
@@ -5536,7 +5536,7 @@ I – serão convidados, no máximo, 5 (cinco) expositores, garantindo-se,
 
 do CCS do CCS se houver, igual distribuição entre defensores e opositores das teses relativas à matéria pautada;
 
-II – cada expositor terá 15 (quinze) minutos para se manifestar, sendo- lhe dada a palavra logo após o pregão do assunto e a declaração da respectiva habilitação à tribuna;
+II – cada expositor terá 15 (quinze) minutos para se manifestar, sendo-lhe dada a palavra logo após o pregão do assunto e a declaração da respectiva habilitação à tribuna;
 
 III – o expositor deverá limitar-se à matéria pautada e à tese por ele defendida;
 
@@ -5544,7 +5544,7 @@ IV – as exposições serão reduzidas a termo e juntadas à ata da reunião em
 
 **§ 6º** Não sendo o caso de audiência pública, mas de pontuais e necessários esclarecimentos por parte do Conselho de Comunicação Social, poderá o Presidente, o relator ou a comissão de relatoria propor convite a autoridades do Poder Executivo e especialistas com notório saber a respeito da matéria pautada, cuja efetivação dependerá de prévia aprovação pelo Conselho de Comunicação Social.
 
-**§ 7º** O Presidente definirá, dependendo da relevância, a duração da expo- sição de autoridade e especialista convidado.
+**§ 7º** O Presidente definirá, dependendo da relevância, a duração da exposição de autoridade e especialista convidado.
 
 192 Regimento Comum
 
@@ -5584,11 +5584,11 @@ IX – 5 (cinco) membros representantes da sociedade civil.
 
 #### CAPÍTULO II Da Posse
 
-**Art. 8º** A posse, ato público pelo qual os membros do Conselho de Comuni- cação Social investem-se no mandato, realizar-se-á perante o Presidente do Congresso Nacional, no prazo de até 30 (trinta) dias após a sua eleição.
+**Art. 8º** A posse, ato público pelo qual os membros do Conselho de Comunicação Social investem-se no mandato, realizar-se-á perante o Presidente do Congresso Nacional, no prazo de até 30 (trinta) dias após a sua eleição.
 
 Regimento Comum 193
 
-**§ 1º** Quando não tenha tomado posse nos termos do caput, poderá o membro do Conselho de Comunicação Social fazê-lo, pessoalmente ou por procurador, no prazo de até 60 (sessenta) dias, contado da posse pública reali- zada segundo o caput deste artigo.
+**§ 1º** Quando não tenha tomado posse nos termos do caput, poderá o membro do Conselho de Comunicação Social fazê-lo, pessoalmente ou por procurador, no prazo de até 60 (sessenta) dias, contado da posse pública realizada segundo o caput deste artigo.
 
 **§ 2º** O termo de posse será assinado pessoalmente ou por procurador, e pelo Presidente do Congresso Nacional.
 
@@ -5632,7 +5632,7 @@ justificadamente, a mais de 6 (seis) reuniões em cada período de 12 (doze) mes
 
 **Parágrafo único.** O processo de perda de mandato será instruído pelo Conselho, assegurada ampla defesa, e encaminhado à decisão do Presidente do Congresso Nacional.
 
-**Art. 15.** Sempre que um membro do Conselho de Comunicação Social não puder comparecer às reuniões, deverá comunicar o fato diretamente ao Presi- dente do Conselho ou à Secretaria-Geral da Mesa do Senado Federal, com pelo menos 3 (três) dias úteis de antecedência, a fim de poder ser convocado, em substituição eventual, o seu respectivo suplente, sob pena de ser sua ausência computada como falta.
+**Art. 15.** Sempre que um membro do Conselho de Comunicação Social não puder comparecer às reuniões, deverá comunicar o fato diretamente ao Presidente do Conselho ou à Secretaria-Geral da Mesa do Senado Federal, com pelo menos 3 (três) dias úteis de antecedência, a fim de poder ser convocado, em substituição eventual, o seu respectivo suplente, sob pena de ser sua ausência computada como falta.
 
 **§ 1º** A convocação do suplente será feita pelo Presidente do Conselho de Comunicação Social, ou à sua ordem.
 
@@ -5640,11 +5640,11 @@ justificadamente, a mais de 6 (seis) reuniões em cada período de 12 (doze) mes
 
 Regimento Interno Regimento Interno de vaga ou substituição decorrente de impedimento temporário do respectivo titular.
 
-**§ 3º** Serão devolvidas ao Presidente do Conselho de Comunicação Social, do CCS do CCS para redistribuição, as matérias em poder do conselheiro que, por razão justi- ficada, não tiverem sido relatadas.
+**§ 3º** Serão devolvidas ao Presidente do Conselho de Comunicação Social, do CCS do CCS para redistribuição, as matérias em poder do conselheiro que, por razão justificada, não tiverem sido relatadas.
 
 **Art. 16.** O membro suplente do Conselho de Comunicação Social poderá comparecer às suas reuniões, podendo participar dos debates e apresentar sugestões.
 
-**Parágrafo único.** Em caso de presença do membro titular à reunião, não serão custeadas as despesas do seu respectivo suplente para comparecer à reunião, salvo quando, a juízo do Presidente, for imprescindível para o Conse- lho a presença do suplente.
+**Parágrafo único.** Em caso de presença do membro titular à reunião, não serão custeadas as despesas do seu respectivo suplente para comparecer à reunião, salvo quando, a juízo do Presidente, for imprescindível para o Conselho a presença do suplente.
 
 ### TÍTULO IV DA PRESIDÊNCIA DO CONSELHO
 
@@ -5652,7 +5652,7 @@ Regimento Interno Regimento Interno de vaga ou substituição decorrente de impe
 
 **Art. 17.** O Conselho de Comunicação Social terá 1 (um) Presidente e 1 (um) Vice-Presidente.
 
-**Art. 18.** Em caso de vaga dos cargos de Presidente ou de Vice-Presidente, far- se-á o preenchimento por meio de eleição realizada na primeira reunião que
+**Art. 18.** Em caso de vaga dos cargos de Presidente ou de Vice-Presidente, far-se-á o preenchimento por meio de eleição realizada na primeira reunião que
 
 Regimento Comum 195
 
@@ -5660,7 +5660,7 @@ se seguir à vacância, podendo o Conselho deixar de efetuar essa eleição caso
 
 **Parágrafo único.** Realizada a eleição, o Conselho comunicará o resultado às Mesas do Congresso Nacional e das Casas que o compõem.
 
-**Art. 19.** Na ausência do Presidente e do Vice-Presidente do Conselho de Co- municação Social, as reuniões serão dirigidas pelo membro titular mais idoso entre os representantes da sociedade civil que estiverem presentes.
+**Art. 19.** Na ausência do Presidente e do Vice-Presidente do Conselho de Comunicação Social, as reuniões serão dirigidas pelo membro titular mais idoso entre os representantes da sociedade civil que estiverem presentes.
 
 #### CAPÍTULO II Das Atribuições da Presidência
 
@@ -5676,7 +5676,7 @@ IV – fazer observar, nas reuniões, a Constituição, as leis e este Regimento
 
 do CCS do CCS
 
-V – dar conhecimento ao Conselho de toda a matéria recebida e distribuí- la à comissão pertinente, quando for o caso;
+V – dar conhecimento ao Conselho de toda a matéria recebida e distribuí-la à comissão pertinente, quando for o caso;
 
 VI – propor a designação de relatores ou comissão de relatoria para as matérias que lhe forem encaminhadas nos termos do art. 3º deste Regimento;
 
@@ -5694,7 +5694,7 @@ XII – orientar as discussões e fixar os pontos sobre que devam versar;
 
 XIII – promulgar resoluções;
 
-XIV – representar o Conselho de Comunicação Social perante o Congres- so Nacional, demais Poderes e autoridades;
+XIV – representar o Conselho de Comunicação Social perante o Congresso Nacional, demais Poderes e autoridades;
 
 196 Regimento Comum
 
@@ -5720,7 +5720,7 @@ XVII – assinar a correspondência dirigida pelo Conselho a autoridades.
 
 #### CAPÍTULO IV Da Substituição do Presidente e Vice-Presidente
 
-**Art. 25.** Poderá o Conselho de Comunicação Social, a qualquer tempo, subs- tituir seu Presidente ou seu Vice-Presidente, em reunião especialmente convo- cada para esse fim, mediante requerimento subscrito por, no mínimo, um terço da composição titular do Conselho, e endereçado à Secretaria-Geral da Mesa do Senado Federal.
+**Art. 25.** Poderá o Conselho de Comunicação Social, a qualquer tempo, substituir seu Presidente ou seu Vice-Presidente, em reunião especialmente convocada para esse fim, mediante requerimento subscrito por, no mínimo, um terço da composição titular do Conselho, e endereçado à Secretaria-Geral da Mesa do Senado Federal.
 
 Regimento Comum 197
 
@@ -5734,7 +5734,7 @@ Regimento Comum 197
 
 #### CAPÍTULO I Das Comissões Temáticas
 
-**Art. 26.** Por proposta de qualquer de seus membros, o Conselho de Comuni- cação Social poderá criar até 5 (cinco) comissões temáticas, com objeto e Regimento Interno Regimento Interno composição definidos na reunião do Conselho que as constituir.
+**Art. 26.** Por proposta de qualquer de seus membros, o Conselho de Comunicação Social poderá criar até 5 (cinco) comissões temáticas, com objeto e Regimento Interno Regimento Interno composição definidos na reunião do Conselho que as constituir.
 
 **§ 1º** A comissão temática terá prazo definido pelo Presidente do Conselho,
 
@@ -5744,13 +5744,13 @@ do CCS do CCS ouvido o Plenário, para apresentar o seu relatório.
 
 #### CAPÍTULO II Dos Estudos, Pareceres e Recomendações
 
-**Art. 27.** As matérias que, em cada reunião do Conselho de Comunicação So- cial, devam ser objeto de estudos, pareceres, recomendações e outras solicitações previstas no art. 3º deste Regimento constarão de pauta previamente organiza- da, devendo ser relatadas na ordem em que nela figurarem, salvo preferência do Plenário do Conselho.
+**Art. 27.** As matérias que, em cada reunião do Conselho de Comunicação Social, devam ser objeto de estudos, pareceres, recomendações e outras solicitações previstas no art. 3º deste Regimento constarão de pauta previamente organizada, devendo ser relatadas na ordem em que nela figurarem, salvo preferência do Plenário do Conselho.
 
 **Art. 28.** As manifestações do Conselho de Comunicação Social devem ser conclusivas em relação à matéria a que se refiram.
 
 **Art. 29.** O Conselho de Comunicação Social não se pronunciará sobre situações que estejam sob apreciação do Poder Judiciário.
 
-**Art. 30.** O prazo para exame e emissão de parecer do Conselho sobre as pro- posições que lhe sejam enviadas nos termos do art. 3º deste Regimento é de 2 (duas) reuniões ordinárias.
+**Art. 30.** O prazo para exame e emissão de parecer do Conselho sobre as proposições que lhe sejam enviadas nos termos do art. 3º deste Regimento é de 2 (duas) reuniões ordinárias.
 
 **Parágrafo único.** (REVOGADO).
 
@@ -5758,15 +5758,15 @@ do CCS do CCS ouvido o Plenário, para apresentar o seu relatório.
 
 #### CAPÍTULO III Da Relatoria
 
-**Art. 31.** Para cada matéria que lhe for distribuída nos termos do art. 3º deste Regimento, o Conselho decidirá se deve ser eleito relator ou constituída co- missão de relatoria, com 3 (três) membros titulares, sendo 1 (um) de cada segmento representado no Conselho (patronal, empregados e sociedade civil).
+**Art. 31.** Para cada matéria que lhe for distribuída nos termos do art. 3º deste Regimento, o Conselho decidirá se deve ser eleito relator ou constituída comissão de relatoria, com 3 (três) membros titulares, sendo 1 (um) de cada segmento representado no Conselho (patronal, empregados e sociedade civil).
 
 **§ 1º** O Conselho elegerá o relator individual ou os conselheiros que integram a comissão de relatoria.
 
 **§ 2º** Em casos excepcionais, poderão ser indicados 2 (dois) relatores, que, em conjunto, deverão firmar o relatório.
 
-**§ 3º** Poderá o Presidente do Conselho de Comunicação Social designar re- lator ou comissão de relatoria, respeitada decisão posterior do Plenário, para matérias em regime de urgência.
+**§ 3º** Poderá o Presidente do Conselho de Comunicação Social designar relator ou comissão de relatoria, respeitada decisão posterior do Plenário, para matérias em regime de urgência.
 
-**§ 4º** Em casos excepcionais, a critério do Conselho, a comissão de relatoria Regimento Interno Regimento Interno poderá ser constituída de até 6 (seis) membros, garantida a participação igua- litária dos segmentos representados no Conselho (patronal, empregados e so- ciedade civil). do CCS § 5º Quando for constituída comissão, será ela coordenada por um de seus do CCS integrantes, membro titular do Conselho, escolhido pelos membros da co- missão, com as seguintes atribuições:
+**§ 4º** Em casos excepcionais, a critério do Conselho, a comissão de relatoria Regimento Interno Regimento Interno poderá ser constituída de até 6 (seis) membros, garantida a participação igualitária dos segmentos representados no Conselho (patronal, empregados e sociedade civil). do CCS § 5º Quando for constituída comissão, será ela coordenada por um de seus do CCS integrantes, membro titular do Conselho, escolhido pelos membros da comissão, com as seguintes atribuições:
 
 I – organizar a agenda de trabalhos da comissão;
 
@@ -5778,13 +5778,13 @@ IV – dar cumprimento às providências definidas pela comissão;
 
 V – zelar pelo cumprimento dos prazos da comissão;
 
-VI – coordenar os trabalhos e deliberações da comissão e, ao final, enca- minhar o relatório final ao Presidente do Conselho.
+VI – coordenar os trabalhos e deliberações da comissão e, ao final, encaminhar o relatório final ao Presidente do Conselho.
 
-**§ 6º** O membro suplente do Conselho participará da comissão em substi- tuição ao titular, quando não esteja esse membro titular presente à reunião da comissão.
+**§ 6º** O membro suplente do Conselho participará da comissão em substituição ao titular, quando não esteja esse membro titular presente à reunião da comissão.
 
 **Art. 32.** O relatório final da comissão deverá ser feito por escrito e aprovado pela maioria absoluta dos membros da comissão.
 
-**Parágrafo único.** O integrante da comissão que não concordar com o relató- rio final poderá dar voto em separado por escrito.
+**Parágrafo único.** O integrante da comissão que não concordar com o relatório final poderá dar voto em separado por escrito.
 
 Regimento Comum 199
 
@@ -5792,7 +5792,7 @@ Regimento Comum 199
 
 **Parágrafo único.** O Presidente dará imediato conhecimento do relatório final e dos votos em separado aos membros do Conselho, podendo utilizar-se de qualquer meio hábil para essa comunicação, inclusive eletrônico.
 
-**Art. 34.** Serão submetidos à deliberação do Pleno do Conselho, sucessivamente, o relatório final e os votos em separado, passando a posição vitoriosa a consti- tuir parecer do Conselho.
+**Art. 34.** Serão submetidos à deliberação do Pleno do Conselho, sucessivamente, o relatório final e os votos em separado, passando a posição vitoriosa a constituir parecer do Conselho.
 
 **§ 1º** Havendo acréscimos ou alterações em pontos específicos, o Conselho designará um dos membros do Conselho, dentre os que sustentaram a posição vitoriosa, para redigir o parecer do Conselho.
 
@@ -5802,7 +5802,7 @@ Regimento Interno Regimento Interno membros do Conselho que participaram da deli
 
 do CCS do CCS
 
-**§ 3º** Independentemente dessas declarações e votos, serão encaminhados ao Presidente do Congresso Nacional todos os documentos apresentados pelos Conselheiros que tenham relação com a matéria votada, sendo esses documen- tos considerados contribuição ao debate democrático que se deverá ter no Congresso Nacional.
+**§ 3º** Independentemente dessas declarações e votos, serão encaminhados ao Presidente do Congresso Nacional todos os documentos apresentados pelos Conselheiros que tenham relação com a matéria votada, sendo esses documentos considerados contribuição ao debate democrático que se deverá ter no Congresso Nacional.
 
 **Art. 35.** Qualquer Conselheiro poderá requerer a inclusão em pauta de matéria com prazo vencido no Conselho.
 
@@ -5836,7 +5836,7 @@ b) não serão permitidos apartes: 1. a encaminhamento de votação; 2. a quest�
 
 do CCS do CCS
 
-**§ 1º** É vedado ao orador tratar de assunto estranho à finalidade do disposi- tivo em que se basear a concessão da palavra.
+**§ 1º** É vedado ao orador tratar de assunto estranho à finalidade do dispositivo em que se basear a concessão da palavra.
 
 **§ 2º** Os prazos previstos neste artigo poderão ser prorrogados ou diminuídos, excepcionalmente, pelo Presidente do Conselho.
 
@@ -5872,7 +5872,7 @@ do CCS do CCS minutos.
 
 **§ 4º** Em situações específicas, o Conselho poderá marcar reunião ordinária em datas e horários diferentes dos estabelecidos no caput.
 
-**§ 5º** As reuniões do Conselho terão, em princípio, duração de 3 (três) horas, podendo ser prorrogadas, por decisão do Presidente, inclusive mediante reque- rimento oral de qualquer de seus membros.
+**§ 5º** As reuniões do Conselho terão, em princípio, duração de 3 (três) horas, podendo ser prorrogadas, por decisão do Presidente, inclusive mediante requerimento oral de qualquer de seus membros.
 
 **§ 6º** As reuniões do Conselho serão divididas em 5 (cinco) fases, sendo elas:
 
@@ -5932,13 +5932,13 @@ Regimento Comum 203
 
 **Parágrafo único.** Qualquer modificação neste Regimento Interno somente vigorará após ser aprovada pela Mesa do Senado Federal.
 
-**Art. 50.** O Conselho poderá adotar resoluções complementares ao presente Regimento, mediante proposta de qualquer de seus membros, atendido o dis- posto no art. 49 e seu parágrafo único.
+**Art. 50.** O Conselho poderá adotar resoluções complementares ao presente Regimento, mediante proposta de qualquer de seus membros, atendido o disposto no art. 49 e seu parágrafo único.
 
 ### TÍTULO VIII DISPOSIÇÕES FINAIS
 
 **Art. 51.** A Secretaria-Geral da Mesa do Senado Federal, por intermédio de suas unidades, é o órgão de ligação do Conselho com os demais órgãos de apoio técnico e administrativo do Senado Federal.
 
-**Art. 52.** Os casos não previstos neste Regimento Interno serão decididos pelo Conselho, exceto em caso de urgência, quando o Presidente decidirá, ad refe- rendum do Conselho.
+**Art. 52.** Os casos não previstos neste Regimento Interno serão decididos pelo Conselho, exceto em caso de urgência, quando o Presidente decidirá, ad referendum do Conselho.
 
 Regimento Interno Regimento Interno
 
@@ -5950,9 +5950,9 @@ do CCS do CCS
 
 DECISÃO DA PRESIDÊNCIA, DE 11 DE NOVEMBRO DE 1991
 
-Dispõe sobre a criação e o funcionamen- to de Comissões Mistas Especiais do Congresso Nacional.
+Dispõe sobre a criação e o funcionamento de Comissões Mistas Especiais do Congresso Nacional.
 
-1. O pedido deverá ser feito através de requerimento de iniciativa de qualquer Parlamentar. 2. A matéria deverá ser votada em sessão conjunta, aplicadas as normas do Regimento Comum relativas à votação. 3. Aprovada a proposição, as Lideranças deverão indicar os integrantes do respectivo partido, respeitada a proporcionalidade partidária; não sendo feitas as indicações em quarenta e oito horas, a Presidência as fará. 4. A Comissão deverá ser instalada dentro de, no máximo, três sessões contadas a partir da designação dos membros, considerando-se extinta se não se instalar nesse prazo. 5. No requerimento deverá estar expressamente indicada a finalidade da Comissão, o número de membros e o prazo dentro do qual deverá realizar seu trabalho. 6. Qualquer membro da Comissão poderá, a qualquer tempo, ser Decisão Decisão substituído, mediante solicitação do Líder respectivo, despachada pela Presidência. 7. O prazo estabelecido no requerimento de criação da Comissão po- derá ser prorrogado uma única vez, pela metade; em qualquer hipótese o prazo não poderá ultrapassar o período de duas sessões legislativas de uma mesma legislatura. 8. O período de duração dos trabalhos da Comissão é contado a partir da designação de seus membros pela Presidência. 9. Aplicam-se, no que couber, subsidiariamente, desde que não confli- tem com estas normas, as disposições do Regimento Interno do Senado Federal.
+1. O pedido deverá ser feito através de requerimento de iniciativa de qualquer Parlamentar. 2. A matéria deverá ser votada em sessão conjunta, aplicadas as normas do Regimento Comum relativas à votação. 3. Aprovada a proposição, as Lideranças deverão indicar os integrantes do respectivo partido, respeitada a proporcionalidade partidária; não sendo feitas as indicações em quarenta e oito horas, a Presidência as fará. 4. A Comissão deverá ser instalada dentro de, no máximo, três sessões contadas a partir da designação dos membros, considerando-se extinta se não se instalar nesse prazo. 5. No requerimento deverá estar expressamente indicada a finalidade da Comissão, o número de membros e o prazo dentro do qual deverá realizar seu trabalho. 6. Qualquer membro da Comissão poderá, a qualquer tempo, ser Decisão Decisão substituído, mediante solicitação do Líder respectivo, despachada pela Presidência. 7. O prazo estabelecido no requerimento de criação da Comissão poderá ser prorrogado uma única vez, pela metade; em qualquer hipótese o prazo não poderá ultrapassar o período de duas sessões legislativas de uma mesma legislatura. 8. O período de duração dos trabalhos da Comissão é contado a partir da designação de seus membros pela Presidência. 9. Aplicam-se, no que couber, subsidiariamente, desde que não conflitem com estas normas, as disposições do Regimento Interno do Senado Federal.
 
 Regimento Comum 205
 
@@ -5972,7 +5972,7 @@ Ofício nº 813/P Brasília, 29 de agosto de 2001 MANDADO DE SEGURANÇA Nº 2404
 
 Senhor Presidente,
 
-Comunico a Vossa Excelência que o Supremo Tribunal Federal, na sessão plenária realizada em 29 de agosto de 2001, por maioria, conheceu do mandado de segurança mencionado e, no mérito, por unanimidade, o deferiu para cassar a convocação da sessão conjunta das Casas do Congresso Nacional promovida pelo 1º Vice-Presidente do Senado Federal, no exercício da Pre- sidência, aprazada para o dia de hoje, às 19 horas.
+Comunico a Vossa Excelência que o Supremo Tribunal Federal, na sessão plenária realizada em 29 de agosto de 2001, por maioria, conheceu do mandado de segurança mencionado e, no mérito, por unanimidade, o deferiu para cassar a convocação da sessão conjunta das Casas do Congresso Nacional promovida pelo 1º Vice-Presidente do Senado Federal, no exercício da Presidência, aprazada para o dia de hoje, às 19 horas.
 
 Atenciosamente,
 
@@ -5986,13 +5986,13 @@ Regimento Comum 207
 
 INSTRUÇÃO NORMATIVA DA SECRETARIA-GERAL DA MESA DO SENADO FEDERAL Nº 12/2019
 
-Dispõe sobre os procedimentos de cadas- tro e registro de tramitação de requeri- mentos e expedientes, tais como avisos, mensagens e ofícios, no Plenário, Secre- tarias das Comissões e dos Órgãos e Conselhos do Senado Federal e do Con- gresso Nacional.
+Dispõe sobre os procedimentos de cadastro e registro de tramitação de requerimentos e expedientes, tais como avisos, mensagens e ofícios, no Plenário, Secretarias das Comissões e dos Órgãos e Conselhos do Senado Federal e do Congresso Nacional.
 
-O SECRETÁRIO-GERAL DA MESA, no uso da competência prevista no art. 71, inciso XIV, do Regulamento Administrativo do Senado Federal, consolidado pela Resolução do Senado Federal nº 13, de 2018, CONSIDERANDO a competência da Secretaria-Geral da Mesa para im- plantar, coordenar, gerenciar e normalizar o Processo Legislativo Eletrônico; CONSIDERANDO que o sistema LEGIS permite o registro, numeração e o gerenciamento de documentos legislativos; CONSIDERANDO a oportunidade de melhoria do tratamento documen- tal, aperfeiçoamento de processos de trabalho e ampliação da transparência do processo legislativo, em especial no trato de documentos pelas Secretarias das Comissões e dos Órgãos e Conselhos do Senado Federal e do Congresso Nacional; CONSIDERANDO a padronização na confecção de requerimentos por meio do sistema LEXEDIT, em conformidade com a IN 11/2018;
+O SECRETÁRIO-GERAL DA MESA, no uso da competência prevista no art. 71, inciso XIV, do Regulamento Administrativo do Senado Federal, consolidado pela Resolução do Senado Federal nº 13, de 2018, CONSIDERANDO a competência da Secretaria-Geral da Mesa para implantar, coordenar, gerenciar e normalizar o Processo Legislativo Eletrônico; CONSIDERANDO que o sistema LEGIS permite o registro, numeração e o gerenciamento de documentos legislativos; CONSIDERANDO a oportunidade de melhoria do tratamento documental, aperfeiçoamento de processos de trabalho e ampliação da transparência do processo legislativo, em especial no trato de documentos pelas Secretarias das Comissões e dos Órgãos e Conselhos do Senado Federal e do Congresso Nacional; CONSIDERANDO a padronização na confecção de requerimentos por meio do sistema LEXEDIT, em conformidade com a IN 11/2018;
 
 Processamento de Processamento de CONSIDERANDO, por fim, que a adoção da numeração única entre o Senado Federal e a Câmara dos Deputados deve ser interpretada como diretriz a ser seguida no âmbito do processo legislativo do Senado Federal; RESOLVE: Requerimentos Art. 1º O processamento de requerimentos e de expedientes externos, tais Requerimentos como avisos, ofícios e mensagens, encaminhados às comissões e conselhos observará os procedimentos descritos nesta Instrução Normativa.
 
-**Parágrafo único.** Para os exclusivos fms desta Instrução Normativa, o dis- posto, genericamente, às comissões e conselhos, aplica-se às secretarias das
+**Parágrafo único.** Para os exclusivos fms desta Instrução Normativa, o disposto, genericamente, às comissões e conselhos, aplica-se às secretarias das
 
 208 Regimento Comum
 
@@ -6000,7 +6000,7 @@ comissões, subcomissões, dos conselhos e demais órgãos legislativos do Senad
 
 **Art. 2º** Todos os requerimentos apresentados perante as comissões e conselhos serão registrados e numerados no momento de seu recebimento na respectiva secretaria.
 
-**§ 1º** Os requerimentos de Comissão terão a sigla REQ e serão numerados em sequência própria de cada colegiado, tendo sua identificação final no for- mato REQ<número>/<ano>-<sigla do colegiado>.
+**§ 1º** Os requerimentos de Comissão terão a sigla REQ e serão numerados em sequência própria de cada colegiado, tendo sua identificação final no formato REQ<número>/<ano>-<sigla do colegiado>.
 
 **§ 2º** Deliberado o requerimento, a secretaria da comissão atualizará todas as informações no sistema LEGIS e encerrará a sua tramitação.
 
@@ -6008,9 +6008,9 @@ comissões, subcomissões, dos conselhos e demais órgãos legislativos do Senad
 
 I – na tramitação da proposição a que se refere, no caso de requerimento relativo a determinada proposição principal; ou
 
-II – na página da comissão ou conselho competente, na hipótese de re- querimento autônomo.
+II – na página da comissão ou conselho competente, na hipótese de requerimento autônomo.
 
-**Art. 3º** O cadastro de avisos, mensagens, ofícios ou outros documentos reme- tidos por autoridades externas ao Congresso Nacional para as comissões e conselhos do Senado Federal ou do Congresso Nacional observará o seguinte procedimento e forma:
+**Art. 3º** O cadastro de avisos, mensagens, ofícios ou outros documentos remetidos por autoridades externas ao Congresso Nacional para as comissões e conselhos do Senado Federal ou do Congresso Nacional observará o seguinte procedimento e forma:
 
 I – recebido o documento diretamente na comissão ou conselho, será registrado no sistema LEGIS pela respectiva secretaria, conforme a numeração dada pelo órgão de origem, acrescida de ementa com o resumo do objeto do documento, na qual necessariamente constará o número do processo, acórdão ou sentença a que se refere;
 
@@ -6020,17 +6020,17 @@ Requerimentos Requerimentos
 
 III – a secretaria da comissão ou conselho divulgará aos Senadores e ao público em geral o recebimento do documento, juntamente com a sua ementa, consignando o prazo de 15 dias para manifestação dos seus membros a fim de que a matéria seja analisada pelo colegiado;
 
-IV – no caso de manifestação de interesse por qualquer membro da co- missão ou conselho, o documento será encaminhado ao Plenário para autuação conforme a respectiva série;
+IV – no caso de manifestação de interesse por qualquer membro da comissão ou conselho, o documento será encaminhado ao Plenário para autuação conforme a respectiva série;
 
 Regimento Comum 209
 
-V – autuado o processo, o documento será publicado e devolvido à co- missão ou conselho para a instrução da matéria;
+V – autuado o processo, o documento será publicado e devolvido à comissão ou conselho para a instrução da matéria;
 
 VI – se não houver manifestação de membro da comissão ou conselho no prazo fixado no inciso III deste artigo, o documento será enviado ao arquivo, sem prejuízo de que qualquer senador possa propor o desarquivamento e exame da matéria a que se refere.
 
-**Parágrafo único.** Quando a autuação referida no inciso IV for solicitada por mais de uma comissão ou conselho, a Secretaria Legislativa do Senado Federal deverá certificar a existência de autuação originária, sem abertura de outra autuação, e indicar o exame sucessivo pelos colegiados solicitantes, ob- servado o critério cronológico da formalização do pedido de autuação.
+**Parágrafo único.** Quando a autuação referida no inciso IV for solicitada por mais de uma comissão ou conselho, a Secretaria Legislativa do Senado Federal deverá certificar a existência de autuação originária, sem abertura de outra autuação, e indicar o exame sucessivo pelos colegiados solicitantes, observado o critério cronológico da formalização do pedido de autuação.
 
-**Art. 4º** Aplica-se o procedimento disposto no art. 3º desta Instrução Norma- tiva aos relatórios de gestão, às comunicações de alteração de controle societário de empresas jornalísticas e de radiodifusão sonoras e de sons e imagens, pre- vistas no § 5º do art. 222 da Constituição Federal, e às petições, memoriais e outros documentos similares recebidos diretamente na Presidência ou na Se- cretaria-Geral da Mesa do Senado, os quais são despachados à comissão ou conselho competente.
+**Art. 4º** Aplica-se o procedimento disposto no art. 3º desta Instrução Normativa aos relatórios de gestão, às comunicações de alteração de controle societário de empresas jornalísticas e de radiodifusão sonoras e de sons e imagens, previstas no § 5º do art. 222 da Constituição Federal, e às petições, memoriais e outros documentos similares recebidos diretamente na Presidência ou na Secretaria-Geral da Mesa do Senado, os quais são despachados à comissão ou conselho competente.
 
 **Art. 5º** A partir de 2 de fevereiro de 2020, os requerimentos de Plenário terão a sigla REQ e serão numerados em sequência própria, tendo sua identificação final no formato REQ<número>/<ano>-PLEN, observado o disposto no caput do art. 2º desta Instrução Normativa.
 
@@ -6068,7 +6068,7 @@ I - Em todo País, quando o Presidente da República decretar luto oficial;
 
 II - Nos edifícios-sede dos poderes legislativos, federais, estaduais ou municipais, quando determinado pelos respectivos presidentes, por motivo de falecimento de um dos seus membros;
 
-III - No Supremo Tribunal Federal, nos Tribunais Superiores, nos Tribu- nais Federais de Recursos e nos Tribunais de Justiça estaduais, quando deter- minado pelos respectivos presidentes, pelo falecimento de um de seus ministros ou desembargadores;
+III - No Supremo Tribunal Federal, nos Tribunais Superiores, nos Tribunais Federais de Recursos e nos Tribunais de Justiça estaduais, quando determinado pelos respectivos presidentes, pelo falecimento de um de seus ministros ou desembargadores;
 
 Cerimonial Cerimonial 10 Publicado no DOU de 10-03-1972, republicado em 16-03-1972 e retificado em 16-03-1972.
 
@@ -6084,7 +6084,7 @@ V - Nas sedes de Missões Diplomáticas, segundo as normas e usos do país em qu
 
 **Art. 37** O Presidente da República eleito, tendo a sua esquerda o Vice-presi- dente e, na frente, o Chefe do Gabinete Militar e o Chefe do Gabinete Civil, dirigir-se-á em carro do Estado, ao Palácio do Congresso Nacional, a fim de prestar o compromisso constitucional.
 
-**Art. 38** Compete ao Congresso Nacional organizar e executar a cerimônia do compromisso constitucional. O Chefe do Cerimonial receberá do Presidente do Congresso esclarecimentos sobre a cerimônia, bem como sobre a partici- pação na mesma das Missões Especiais e do Corpo Diplomático.
+**Art. 38** Compete ao Congresso Nacional organizar e executar a cerimônia do compromisso constitucional. O Chefe do Cerimonial receberá do Presidente do Congresso esclarecimentos sobre a cerimônia, bem como sobre a participação na mesma das Missões Especiais e do Corpo Diplomático.
 
 Cerimonial Cerimonial
 
@@ -6092,13 +6092,13 @@ Cerimonial Cerimonial
 
 DECRETO Nº 6.105, DE 30 DE ABRIL DE 2007 11
 
-Promulga o Protocolo Constitutivo do Parlamento do Mercosul, aprovado pela Decisão nº 23/05, do Conselho do Mer- cado Comum, assinado pelos Governos da República Federativa do Brasil, da República Argentina, da República do Paraguai e da República Oriental do Uruguai, em Montevidéu.
+Promulga o Protocolo Constitutivo do Parlamento do Mercosul, aprovado pela Decisão nº 23/05, do Conselho do Mercado Comum, assinado pelos Governos da República Federativa do Brasil, da República Argentina, da República do Paraguai e da República Oriental do Uruguai, em Montevidéu.
 
 O PRESIDENTE DA REPÚBLICA, no uso da atribuição que lhe confere o art. 84, inciso IV, da Constituição, e Considerando que o Congresso Nacional aprovou o texto do Protocolo Constitutivo do Parlamento do Mercosul, por meio do Decreto Legislativo nº 408, de 12 de setembro de 2006; Considerando que o Governo brasileiro ratificou o citado Protocolo em 23 de novembro de 2006; Considerando que o Protocolo entrou em vigor internacional em 24 de fevereiro de 2007; DECRETA:
 
 **Art. 1º** O Protocolo Constitutivo do Parlamento do Mercosul, de 9 de dezembro de 2005, apenso por cópia ao presente Decreto, será executado e cumprido tão inteiramente como nele se contém.
 
-**Art. 2º** São sujeitos à aprovação do Congresso Nacional quaisquer atos que possam resultar em revisão do referido Protocolo ou que acarretem encargos ou compromissos gravosos ao patrimônio nacional, nos termos do art. 49, in- ciso I, da Constituição.
+**Art. 2º** São sujeitos à aprovação do Congresso Nacional quaisquer atos que possam resultar em revisão do referido Protocolo ou que acarretem encargos ou compromissos gravosos ao patrimônio nacional, nos termos do art. 49, inciso I, da Constituição.
 
 **Art. 3º** Este Decreto entra em vigor na data de sua publicação.
 
@@ -6108,7 +6108,7 @@ Regimento Comum 213
 
 ANEXO PROTOCOLO CONSTITUTIVO DO PARLAMENTO DO MERCOSUL A REPÚBLICA ARGENTINA, A REPÚBLICA FEDERATIVA DO
 
-Mercosul Mercosul BRASIL, A REPÚBLICA DO PARAGUAI E A REPÚBLICA ORIENTAL DO URUGUAI, doravante Estados Partes; TENDO EM VISTA o Tratado de Assunção, de 26 de março de 1991 e o Protocolo de Ouro Preto, de 17 de dezembro de 1994 que estabeleceram a Comissão Parlamentar Conjunta e a Decisão CMC Nº 49/04, “Parlamento do MERCOSUL”. RECORDANDO o Acordo Interinstitucional entre o Conselho do Mer- cado Comum e a Comissão Parlamentar Conjunta, assinado em 6 de outubro de 2003. CONSIDERANDO sua firme vontade política de fortalecer e de aprofun- dar o processo de integração do MERCOSUL, contemplando os interesses de todos os Estados Partes e contribuindo, dessa forma, ao desenvolvimento si- multâneo da integração do espaço sul-americano. CONVENCIDOS de que o alcance dos objetivos comuns que foram defi- nidos pelos Estados Partes, requer um âmbito institucional equilibrado e eficaz, que permita criar normas que sejam efetivas e que garantam um ambiente de segurança jurídica e de previsibilidade no desenvolvimento do processo de integração, a fim de promover a transformação produtiva, a eqüidade social, o desenvolvimento científico e tecnológico, os investimentos e a criação de emprego, em todos os Estados Partes em benefício de seus cidadãos. CONSCIENTES de que a instalação do Parlamento do MERCOSUL, com uma adequada representação dos interesses dos cidadãos dos Estados Partes, significará uma contribuição à qualidade e equilíbrio institucional do MERCO- SUL, criando um espaço comum que reflita o pluralismo e as diversidades da região, e que contribua para a democracia, a participação, a representatividade, a transparência e a legitimidade social no desenvolvimento do processo de integração e de suas normas. ATENTOS à importância de fortalecer o âmbito institucional de coope- ração inter-parlamentar, para avançar nos objetivos previstos de harmonização das legislações nacionais nas áreas pertinentes e agilizar a incorporação aos respectivos ordenamentos jurídicos internos da normativa do MERCOSUL, que requeira aprovação legislativa.
+Mercosul Mercosul BRASIL, A REPÚBLICA DO PARAGUAI E A REPÚBLICA ORIENTAL DO URUGUAI, doravante Estados Partes; TENDO EM VISTA o Tratado de Assunção, de 26 de março de 1991 e o Protocolo de Ouro Preto, de 17 de dezembro de 1994 que estabeleceram a Comissão Parlamentar Conjunta e a Decisão CMC Nº 49/04, “Parlamento do MERCOSUL”. RECORDANDO o Acordo Interinstitucional entre o Conselho do Mercado Comum e a Comissão Parlamentar Conjunta, assinado em 6 de outubro de 2003. CONSIDERANDO sua firme vontade política de fortalecer e de aprofundar o processo de integração do MERCOSUL, contemplando os interesses de todos os Estados Partes e contribuindo, dessa forma, ao desenvolvimento simultâneo da integração do espaço sul-americano. CONVENCIDOS de que o alcance dos objetivos comuns que foram definidos pelos Estados Partes, requer um âmbito institucional equilibrado e eficaz, que permita criar normas que sejam efetivas e que garantam um ambiente de segurança jurídica e de previsibilidade no desenvolvimento do processo de integração, a fim de promover a transformação produtiva, a eqüidade social, o desenvolvimento científico e tecnológico, os investimentos e a criação de emprego, em todos os Estados Partes em benefício de seus cidadãos. CONSCIENTES de que a instalação do Parlamento do MERCOSUL, com uma adequada representação dos interesses dos cidadãos dos Estados Partes, significará uma contribuição à qualidade e equilíbrio institucional do MERCOSUL, criando um espaço comum que reflita o pluralismo e as diversidades da região, e que contribua para a democracia, a participação, a representatividade, a transparência e a legitimidade social no desenvolvimento do processo de integração e de suas normas. ATENTOS à importância de fortalecer o âmbito institucional de cooperação inter-parlamentar, para avançar nos objetivos previstos de harmonização das legislações nacionais nas áreas pertinentes e agilizar a incorporação aos respectivos ordenamentos jurídicos internos da normativa do MERCOSUL, que requeira aprovação legislativa.
 
 214 Regimento Comum
 
@@ -6120,49 +6120,49 @@ Regimento Comum 215
 
 5. Estimular a formação de uma consciência coletiva de valores cidadãos e comunitários para a integração. 6. Contribuir para consolidar a integração latino-americana mediante o
 
-Mercosul Mercosul aprofundamento e ampliação do MERCOSUL. 7. Promover a solidariedade e a cooperação regional e internacional. Artigo 3 Princípios São princípios do Parlamento: 1. O pluralismo e a tolerância como garantias da diversidade de expressões políticas, sociais e culturais dos povos da região. 2. A transparência da informação e das decisões para criar confiança e facilitar a participação dos cidadãos. 3. A cooperação com os demais órgãos do MERCOSUL e com os âmbitos regionais de representação cidadã. 4. O respeito aos direitos humanos em todas as suas expressões. 5. O repúdio a todas as formas de discriminação, especialmente às relativas a gênero, cor, etnia, religião, nacionalidade, idade e condição socioeconômica. 6. A promoção do patrimônio cultural, institucional e de cooperação lati- no-americana nos processos de integração. 7. A promoção do desenvolvimento sustentável no MERCOSUL e o trato especial e diferenciado para os países de economias menores e para as regiões com menor grau de desenvolvimento. 8. A eqüidade e a justiça nos assuntos regionais e internacionais, e a so- lução pacífica das controvérsias. Artigo 4 Competências O Parlamento terá as seguintes competências: 1. Velar, no âmbito de sua competência, pela observância das normas do MERCOSUL. 2. Velar pela preservação do regime democrático nos Estados Partes, de acordo com as normas do MERCOSUL, e em particular com o Protocolo de Ushuaia sobre Compromisso Democrático no MERCOSUL, na República da Bolívia e República do Chile.
+Mercosul Mercosul aprofundamento e ampliação do MERCOSUL. 7. Promover a solidariedade e a cooperação regional e internacional. Artigo 3 Princípios São princípios do Parlamento: 1. O pluralismo e a tolerância como garantias da diversidade de expressões políticas, sociais e culturais dos povos da região. 2. A transparência da informação e das decisões para criar confiança e facilitar a participação dos cidadãos. 3. A cooperação com os demais órgãos do MERCOSUL e com os âmbitos regionais de representação cidadã. 4. O respeito aos direitos humanos em todas as suas expressões. 5. O repúdio a todas as formas de discriminação, especialmente às relativas a gênero, cor, etnia, religião, nacionalidade, idade e condição socioeconômica. 6. A promoção do patrimônio cultural, institucional e de cooperação latino-americana nos processos de integração. 7. A promoção do desenvolvimento sustentável no MERCOSUL e o trato especial e diferenciado para os países de economias menores e para as regiões com menor grau de desenvolvimento. 8. A eqüidade e a justiça nos assuntos regionais e internacionais, e a solução pacífica das controvérsias. Artigo 4 Competências O Parlamento terá as seguintes competências: 1. Velar, no âmbito de sua competência, pela observância das normas do MERCOSUL. 2. Velar pela preservação do regime democrático nos Estados Partes, de acordo com as normas do MERCOSUL, e em particular com o Protocolo de Ushuaia sobre Compromisso Democrático no MERCOSUL, na República da Bolívia e República do Chile.
 
 216 Regimento Comum
 
-3. Elaborar e publicar anualmente um relatório sobre a situação dos direi- tos humanos nos Estados Partes, levando em conta os princípios e as normas do MERCOSUL.
+3. Elaborar e publicar anualmente um relatório sobre a situação dos direitos humanos nos Estados Partes, levando em conta os princípios e as normas do MERCOSUL.
 
-Mercosul Mercosul 4. Efetuar pedidos de informações ou opiniões por escrito aos órgãos decisórios e consultivos do MERCOSUL estabelecidos no Protocolo de Ouro Preto sobre questões vinculadas ao desenvolvimento do processo de integração. Os pedidos de informações deverão ser respondidos no prazo máximo de 180 dias. 5. Convidar, por intermédio da Presidência Pro Tempore do CMC, repre- sentantes dos órgãos do MERCOSUL, para informar e/ou avaliar o desenvol- vimento do processo de integração, intercambiar opiniões e tratar aspectos relacionados com as atividades em curso ou assuntos em consideração. 6. Receber, ao final de cada semestre a Presidência Pro Tempore do MERCOSUL, para que apresente um relatório sobre as atividades realizadas durante dito período. 7. Receber, ao início de cada semestre, a Presidência Pro Tempore do MERCOSUL, para que apresente o programa de trabalho acordado, com os objetivos e prioridades previstos para o semestre. 8. Realizar reuniões semestrais com o Foro Consultivo Econômico-Social a fim de intercambiar informações e opiniões sobre o desenvolvimento do MERCOSUL. 9. Organizar reuniões públicas, sobre questões vinculadas ao desenvolvi- mento do processo de integração, com entidades da sociedade civil e os setores produtivos. 10. Receber, examinar e se for o caso encaminhar aos órgãos decisórios petições de qualquer particular, sejam pessoas físicas ou jurídicas, dos Estados Partes, relacionadas com atos ou omissões dos órgãos do MERCOSUL. 11. Emitir declarações, recomendações e relatórios sobre questões vincu- ladas ao desenvolvimento do processo de integração, por iniciativa própria ou por solicitação de outros órgãos do MERCOSUL. 12. Com o objetivo de acelerar os correspondentes procedimentos internos para a entrada em vigor das normas nos Estados Partes, o Parlamento elaborará pareceres sobre todos os projetos de normas do MERCOSUL que requeiram aprovação legislativa em um ou vários Estados Partes, em um prazo de noventa
+Mercosul Mercosul 4. Efetuar pedidos de informações ou opiniões por escrito aos órgãos decisórios e consultivos do MERCOSUL estabelecidos no Protocolo de Ouro Preto sobre questões vinculadas ao desenvolvimento do processo de integração. Os pedidos de informações deverão ser respondidos no prazo máximo de 180 dias. 5. Convidar, por intermédio da Presidência Pro Tempore do CMC, representantes dos órgãos do MERCOSUL, para informar e/ou avaliar o desenvolvimento do processo de integração, intercambiar opiniões e tratar aspectos relacionados com as atividades em curso ou assuntos em consideração. 6. Receber, ao final de cada semestre a Presidência Pro Tempore do MERCOSUL, para que apresente um relatório sobre as atividades realizadas durante dito período. 7. Receber, ao início de cada semestre, a Presidência Pro Tempore do MERCOSUL, para que apresente o programa de trabalho acordado, com os objetivos e prioridades previstos para o semestre. 8. Realizar reuniões semestrais com o Foro Consultivo Econômico-Social a fim de intercambiar informações e opiniões sobre o desenvolvimento do MERCOSUL. 9. Organizar reuniões públicas, sobre questões vinculadas ao desenvolvimento do processo de integração, com entidades da sociedade civil e os setores produtivos. 10. Receber, examinar e se for o caso encaminhar aos órgãos decisórios petições de qualquer particular, sejam pessoas físicas ou jurídicas, dos Estados Partes, relacionadas com atos ou omissões dos órgãos do MERCOSUL. 11. Emitir declarações, recomendações e relatórios sobre questões vinculadas ao desenvolvimento do processo de integração, por iniciativa própria ou por solicitação de outros órgãos do MERCOSUL. 12. Com o objetivo de acelerar os correspondentes procedimentos internos para a entrada em vigor das normas nos Estados Partes, o Parlamento elaborará pareceres sobre todos os projetos de normas do MERCOSUL que requeiram aprovação legislativa em um ou vários Estados Partes, em um prazo de noventa
 
 Regimento Comum 217
 
 dias (90) a contar da data da consulta. Tais projetos deverão ser encaminhados ao Parlamento pelo órgão decisório do MERCOSUL, antes de sua aprovação. Se o projeto de norma do MERCOSUL for aprovado pelo órgão decisório,
 
-Mercosul Mercosul de acordo com os termos do parecer do Parlamento, a norma deverá ser enviada pelo Poder Executivo nacional ao seu respectivo Parlamento, dentro do prazo de quarenta e cinco (45) dias, contados a partir da sua aprovação. Nos casos em que a norma aprovada não estiver em de acordo com o parecer do Parlamento, ou se este não tiver se manifestado no prazo mencio- nado no primeiro parágrafo do presente inciso a mesma seguirá o trâmite or- dinário de incorporação. Os Parlamentos nacionais, segundo os procedimentos internos correspon- dentes, deverão adotar as medidas necessárias para a instrumentalização ou criação de um procedimento preferencial para a consideração das normas do MERCOSUL que tenham sido adotadas de acordo com os termos do parecer do Parlamento mencionado no parágrafo anterior. O prazo máximo de duração do procedimento previsto no parágrafo precedente, não excederá cento oitenta (180) dias corridos, contados a partir do ingresso da norma no respectivo Parlamento nacional. Se dentro do prazo desse procedimento preferencial o Parlamento do Estado Parte não aprovar a norma, esta deverá ser reenviada ao Poder Execu- tivo para que a encaminhe à reconsideração do órgão correspondente do MERCOSUL. 13. Propor projetos de normas do MERCOSUL para consideração pelo Conselho do Mercado Comum, que deverá informar semestralmente sobre seu tratamento. 14. Elaborar estudos e anteprojetos de normas nacionais, orientados à harmonização das legislações nacionais dos Estados Partes, os quais serão co- municados aos Parlamentos nacionais com vistas a sua eventual consideração. 15. Desenvolver ações e trabalhos conjuntos com os Parlamentos nacio- nais, a fim de assegurar o cumprimento dos objetivos do MERCOSUL, em particular aqueles relacionados com a atividade legislativa. 16. Manter relações institucionais com os Parlamentos de terceiros Estados e outras instituições legislativas. 17. Celebrar, no âmbito de suas atribuições, com o assessoramento do órgão competente do MERCOSUL, convênios de cooperação ou de assistência
+Mercosul Mercosul de acordo com os termos do parecer do Parlamento, a norma deverá ser enviada pelo Poder Executivo nacional ao seu respectivo Parlamento, dentro do prazo de quarenta e cinco (45) dias, contados a partir da sua aprovação. Nos casos em que a norma aprovada não estiver em de acordo com o parecer do Parlamento, ou se este não tiver se manifestado no prazo mencionado no primeiro parágrafo do presente inciso a mesma seguirá o trâmite ordinário de incorporação. Os Parlamentos nacionais, segundo os procedimentos internos correspondentes, deverão adotar as medidas necessárias para a instrumentalização ou criação de um procedimento preferencial para a consideração das normas do MERCOSUL que tenham sido adotadas de acordo com os termos do parecer do Parlamento mencionado no parágrafo anterior. O prazo máximo de duração do procedimento previsto no parágrafo precedente, não excederá cento oitenta (180) dias corridos, contados a partir do ingresso da norma no respectivo Parlamento nacional. Se dentro do prazo desse procedimento preferencial o Parlamento do Estado Parte não aprovar a norma, esta deverá ser reenviada ao Poder Executivo para que a encaminhe à reconsideração do órgão correspondente do MERCOSUL. 13. Propor projetos de normas do MERCOSUL para consideração pelo Conselho do Mercado Comum, que deverá informar semestralmente sobre seu tratamento. 14. Elaborar estudos e anteprojetos de normas nacionais, orientados à harmonização das legislações nacionais dos Estados Partes, os quais serão comunicados aos Parlamentos nacionais com vistas a sua eventual consideração. 15. Desenvolver ações e trabalhos conjuntos com os Parlamentos nacionais, a fim de assegurar o cumprimento dos objetivos do MERCOSUL, em particular aqueles relacionados com a atividade legislativa. 16. Manter relações institucionais com os Parlamentos de terceiros Estados e outras instituições legislativas. 17. Celebrar, no âmbito de suas atribuições, com o assessoramento do órgão competente do MERCOSUL, convênios de cooperação ou de assistência
 
 218 Regimento Comum
 
 técnica com organismos públicos e privados, de caráter nacional ou internacional. 18. Fomentar o desenvolvimento de instrumentos de democracia repre-
 
-Mercosul Mercosul sentativa e participativa no MERCOSUL. 19. Receber dentro do primeiro semestre de cada ano um relatório sobre a execução do orçamento da Secretaria do MERCOSUL do ano anterior. 20. Elaborar e aprovar seu orçamento e informar sobre sua execução ao Conselho do Mercado Comum no primeiro semestre do ano, posterior ao exercício. 21. Aprovar e modificar seu Regimento interno. 22. Realizar todas as ações pertinentes ao exercício de suas competências. Artigo 5 Integração 1. O Parlamento integrar-se-á de acordo com o critério de representação cidadã. 2. Os integrantes do Parlamento, doravante denominados Parlamentares, terão a qualidade de Parlamentares do MERCOSUL. Artigo 6 Eleição 1. Os Parlamentares serão eleitos pelos cidadãos dos respectivos Estados Partes, por meio de sufrágio direto, universal e secreto. 2. O mecanismo de eleição dos Parlamentares e seus suplentes reger-se- á pelo previsto na legislação de cada Estado Parte, e que procurará assegurar uma adequada representação por gênero, etnias e regiões conforme as realida- des de cada Estado. 3. Os Parlamentares serão eleitos conjuntamente com seus suplentes, que os substituirão, de acordo com a legislação eleitoral do Estado Parte respectivo, nos casos de ausência definitiva ou transitória. Os suplentes serão eleitos na mesma data e forma que os Parlamentares titulares, para idênticos períodos. 4. Por proposta do Parlamento, o Conselho do Mercado Comum estabe- lecerá o “Dia do MERCOSUL Cidadão”, para a eleição dos parlamentares, de forma simultânea em todos os Estados Partes, por meio de sufrágio direto, universal e secreto dos cidadãos.
+Mercosul Mercosul sentativa e participativa no MERCOSUL. 19. Receber dentro do primeiro semestre de cada ano um relatório sobre a execução do orçamento da Secretaria do MERCOSUL do ano anterior. 20. Elaborar e aprovar seu orçamento e informar sobre sua execução ao Conselho do Mercado Comum no primeiro semestre do ano, posterior ao exercício. 21. Aprovar e modificar seu Regimento interno. 22. Realizar todas as ações pertinentes ao exercício de suas competências. Artigo 5 Integração 1. O Parlamento integrar-se-á de acordo com o critério de representação cidadã. 2. Os integrantes do Parlamento, doravante denominados Parlamentares, terão a qualidade de Parlamentares do MERCOSUL. Artigo 6 Eleição 1. Os Parlamentares serão eleitos pelos cidadãos dos respectivos Estados Partes, por meio de sufrágio direto, universal e secreto. 2. O mecanismo de eleição dos Parlamentares e seus suplentes reger-se- á pelo previsto na legislação de cada Estado Parte, e que procurará assegurar uma adequada representação por gênero, etnias e regiões conforme as realidades de cada Estado. 3. Os Parlamentares serão eleitos conjuntamente com seus suplentes, que os substituirão, de acordo com a legislação eleitoral do Estado Parte respectivo, nos casos de ausência definitiva ou transitória. Os suplentes serão eleitos na mesma data e forma que os Parlamentares titulares, para idênticos períodos. 4. Por proposta do Parlamento, o Conselho do Mercado Comum estabelecerá o “Dia do MERCOSUL Cidadão”, para a eleição dos parlamentares, de forma simultânea em todos os Estados Partes, por meio de sufrágio direto, universal e secreto dos cidadãos.
 
 Regimento Comum 219
 
 **Artigo 7** Participação dos Estados Associados O Parlamento poderá convidar os Estados Associados do MERCOSUL
 
-Mercosul Mercosul a participar de suas sessões públicas, através de membros de seus Parlamentos nacionais, os que participarão com direito a voz e sem direito a voto. Artigo 8 Incorporação de novos membros 1. O Parlamento nos termos do artigo 4, literal 12, pronunciar-se-á sobre a adesão de novos Estados Partes ao MERCOSUL. 2. O instrumento jurídico que formalize a adesão determinará as condições da incorporação dos Parlamentares do Estado aderente ao Parlamento. Artigo 9 Independência Os membros do Parlamento não estarão sujeitos a mandato imperativo e atuarão com independência no exercício de suas funções. Artigo 10 Mandato Os Parlamentares terão um mandato comum de quatro (4) anos, contados a partir da data de assunção no cargo, e poderão ser reeleitos. Artigo 11 Requisitos e incompatibilidades 1. Os candidatos a Parlamentares deverão cumprir com os requisitos exigidos para ser deputado nacional, pelo direito do respectivo Estado Parte. 2. O exercício do cargo de Parlamentar é incompatível com o desempenho de mandato ou cargo legislativo ou executivo nos Estados Partes, assim como com o desempenho de cargos nos demais órgãos do MERCOSUL. 3. Serão aplicadas, além disso, as demais incompatibilidades para ser le- gislador, estabelecidas na legislação nacional do Estado Parte correspondente. Artigo 12 Prerrogativas e imunidades 1. O regime de prerrogativas e imunidades reger-se-á pelo estabelecido no Acordo Sede mencionado no artigo 21.
+Mercosul Mercosul a participar de suas sessões públicas, através de membros de seus Parlamentos nacionais, os que participarão com direito a voz e sem direito a voto. Artigo 8 Incorporação de novos membros 1. O Parlamento nos termos do artigo 4, literal 12, pronunciar-se-á sobre a adesão de novos Estados Partes ao MERCOSUL. 2. O instrumento jurídico que formalize a adesão determinará as condições da incorporação dos Parlamentares do Estado aderente ao Parlamento. Artigo 9 Independência Os membros do Parlamento não estarão sujeitos a mandato imperativo e atuarão com independência no exercício de suas funções. Artigo 10 Mandato Os Parlamentares terão um mandato comum de quatro (4) anos, contados a partir da data de assunção no cargo, e poderão ser reeleitos. Artigo 11 Requisitos e incompatibilidades 1. Os candidatos a Parlamentares deverão cumprir com os requisitos exigidos para ser deputado nacional, pelo direito do respectivo Estado Parte. 2. O exercício do cargo de Parlamentar é incompatível com o desempenho de mandato ou cargo legislativo ou executivo nos Estados Partes, assim como com o desempenho de cargos nos demais órgãos do MERCOSUL. 3. Serão aplicadas, além disso, as demais incompatibilidades para ser legislador, estabelecidas na legislação nacional do Estado Parte correspondente. Artigo 12 Prerrogativas e imunidades 1. O regime de prerrogativas e imunidades reger-se-á pelo estabelecido no Acordo Sede mencionado no artigo 21.
 
 220 Regimento Comum
 
 2. Os Parlamentares não poderão ser processados civil ou penalmente, em nenhum momento, pelas opiniões e votos emitidos no exercício de suas funções durante ou depois de seu mandato.
 
-Mercosul Mercosul 3. Os deslocamentos dos membros do Parlamento, para comparecer ao local de reunião e depois de regressar, não serão limitados por restrições legais nem administrativas. Artigo 13 Opiniões Consultivas O Parlamento poderá solicitar opiniões consultivas ao Tribunal Perma- nente de Revisão. Artigo 14 Aprovação do Regimento Interno O Parlamento aprovará e modificará seu Regulamento Interno por maioria qualificada. Artigo 15 Sistema de adoção de decisões 1. O Parlamento adotará suas decisões e atos por maioria simples, abso- luta, especial ou qualificada. 2. Para a maioria simples requerer-se-á o voto de mais da metade dos Parlamentares presentes. 3. Para a maioria absoluta requerer-se-á o voto de mais da metade do total dos membros do Parlamento. 4. Para a maioria especial requerer-se-á o voto de dois terços do total dos membros do Parlamento, que inclua também a Parlamentares de todos os Estados Partes. 5. Para a maioria qualificada requerer-se-á o voto afirmativo da maioria absoluta de integrantes da representação parlamentar de cada Estado Parte. 6. O Parlamento estabelecerá no seu Regimento Interno as maiorias re- queridas para a aprovação dos distintos assuntos. Artigo 16 Organização 1. O Parlamento contará com uma Mesa Diretora, que se encarregará da condução dos trabalhos legislativos e dos serviços administrativos.
+Mercosul Mercosul 3. Os deslocamentos dos membros do Parlamento, para comparecer ao local de reunião e depois de regressar, não serão limitados por restrições legais nem administrativas. Artigo 13 Opiniões Consultivas O Parlamento poderá solicitar opiniões consultivas ao Tribunal Permanente de Revisão. Artigo 14 Aprovação do Regimento Interno O Parlamento aprovará e modificará seu Regulamento Interno por maioria qualificada. Artigo 15 Sistema de adoção de decisões 1. O Parlamento adotará suas decisões e atos por maioria simples, absoluta, especial ou qualificada. 2. Para a maioria simples requerer-se-á o voto de mais da metade dos Parlamentares presentes. 3. Para a maioria absoluta requerer-se-á o voto de mais da metade do total dos membros do Parlamento. 4. Para a maioria especial requerer-se-á o voto de dois terços do total dos membros do Parlamento, que inclua também a Parlamentares de todos os Estados Partes. 5. Para a maioria qualificada requerer-se-á o voto afirmativo da maioria absoluta de integrantes da representação parlamentar de cada Estado Parte. 6. O Parlamento estabelecerá no seu Regimento Interno as maiorias requeridas para a aprovação dos distintos assuntos. Artigo 16 Organização 1. O Parlamento contará com uma Mesa Diretora, que se encarregará da condução dos trabalhos legislativos e dos serviços administrativos.
 
 Regimento Comum 221
 
 Será composta por um Presidente, e um Vice-presidente de cada um dos demais Estados Partes, de acordo ao estabelecido pelo Regimento Interno. Será assistida por um Secretário Parlamentar e um Secretário
 
-Mercosul Mercosul Administrativo. 2. O mandato dos membros da Mesa Diretora será de 2 (dois) anos, po- dendo seus membros ser reeleitos por uma só vez. 3. No caso de ausência ou impedimento temporário, o Presidente será substituído por um dos Vice-presidentes, de acordo com o estabelecido no Regimento Interno. 4. O Parlamento contará com uma Secretaria Parlamentar e uma Secretaria Administrativa, que funcionarão em caráter permanente na sede do Parlamento. 5. O Parlamento constituirá comissões, permanentes e temporárias, que contemplem a representação dos Estados Partes, cuja organização e funciona- mento serão estabelecidos no Regimento Interno. 6. O pessoal técnico e administrativo do Parlamento será integrado por cidadãos dos Estados Partes. Será designado por concurso público internacional e terá estatuto próprio, com um regime jurídico equivalente ao do pessoal da Secretaria do MERCOSUL. 7. Os conflitos em matéria laboral que surjam entre o Parlamento e seus funcionários serão resolvidos pelo Tribunal Administrativo Trabalhista do MERCOSUL. Artigo 17 Reuniões 1. O Parlamento reunir-se-á em sessão ordinária ao menos uma vez por mês. A pedido do Conselho do Mercado Comum ou por requerimento de Parlamentares, poderá ser convocado para sessões extraordinárias de acordo com o estabelecido no Regimento Interno. 2. Todas as reuniões do Parlamento e de suas Comissões serão públicas, salvo aquelas que sejam declaradas de caráter reservado.
+Mercosul Mercosul Administrativo. 2. O mandato dos membros da Mesa Diretora será de 2 (dois) anos, podendo seus membros ser reeleitos por uma só vez. 3. No caso de ausência ou impedimento temporário, o Presidente será substituído por um dos Vice-presidentes, de acordo com o estabelecido no Regimento Interno. 4. O Parlamento contará com uma Secretaria Parlamentar e uma Secretaria Administrativa, que funcionarão em caráter permanente na sede do Parlamento. 5. O Parlamento constituirá comissões, permanentes e temporárias, que contemplem a representação dos Estados Partes, cuja organização e funcionamento serão estabelecidos no Regimento Interno. 6. O pessoal técnico e administrativo do Parlamento será integrado por cidadãos dos Estados Partes. Será designado por concurso público internacional e terá estatuto próprio, com um regime jurídico equivalente ao do pessoal da Secretaria do MERCOSUL. 7. Os conflitos em matéria laboral que surjam entre o Parlamento e seus funcionários serão resolvidos pelo Tribunal Administrativo Trabalhista do MERCOSUL. Artigo 17 Reuniões 1. O Parlamento reunir-se-á em sessão ordinária ao menos uma vez por mês. A pedido do Conselho do Mercado Comum ou por requerimento de Parlamentares, poderá ser convocado para sessões extraordinárias de acordo com o estabelecido no Regimento Interno. 2. Todas as reuniões do Parlamento e de suas Comissões serão públicas, salvo aquelas que sejam declaradas de caráter reservado.
 
 222 Regimento Comum
 
 **Artigo 18** Deliberações 1. As reuniões do Parlamento e de suas Comissões poderão iniciar-se
 
-Mercosul Mercosul com a presença de pelo menos um terço de seus membros, sendo que, todos os Estados Partes devem estar representados. 2. Cada Parlamentar terá direito a um voto. 3. O Regimento Interno estabelecerá a possibilidade de que o Parlamento, em circunstâncias excepcionais, possa realizar sessão e adotar suas decisões e atos através de meios tecnológicos que permitam reuniões à distância. Artigo 19 Atos do Parlamento São atos do Parlamento: 1. Pareceres; 2. Projetos de normas; 3. Anteprojetos de normas; 4. Declarações; 5. Recomendações; 6. Relatórios; e 7. Disposições. Artigo 20 Orçamento 1. O Parlamento elaborará e aprovará seu orçamento, que será financiado por contribuições dos Estados Partes, em função do Produto Bruto Interno e do orçamento nacional de cada Estado Parte. 2. Os critérios de contribuição mencionados no inciso anterior, serão es- tabelecidos por Decisão do Conselho do Mercado Comum, considerando proposta do Parlamento. Artigo 21 Sede 1. A sede do Parlamento será a cidade de Montevidéu, República Oriental do Uruguai.
+Mercosul Mercosul com a presença de pelo menos um terço de seus membros, sendo que, todos os Estados Partes devem estar representados. 2. Cada Parlamentar terá direito a um voto. 3. O Regimento Interno estabelecerá a possibilidade de que o Parlamento, em circunstâncias excepcionais, possa realizar sessão e adotar suas decisões e atos através de meios tecnológicos que permitam reuniões à distância. Artigo 19 Atos do Parlamento São atos do Parlamento: 1. Pareceres; 2. Projetos de normas; 3. Anteprojetos de normas; 4. Declarações; 5. Recomendações; 6. Relatórios; e 7. Disposições. Artigo 20 Orçamento 1. O Parlamento elaborará e aprovará seu orçamento, que será financiado por contribuições dos Estados Partes, em função do Produto Bruto Interno e do orçamento nacional de cada Estado Parte. 2. Os critérios de contribuição mencionados no inciso anterior, serão estabelecidos por Decisão do Conselho do Mercado Comum, considerando proposta do Parlamento. Artigo 21 Sede 1. A sede do Parlamento será a cidade de Montevidéu, República Oriental do Uruguai.
 
 Regimento Comum 223
 
@@ -6170,9 +6170,9 @@ Regimento Comum 223
 
 224 Regimento Comum
 
-- “primeira etapa da transição”: o período compreendido entre 31 de de- zembro de 2006 e 31 de dezembro de 2010. - “segunda etapa da transição”: o período compreendido entre 1º de janei-
+- “primeira etapa da transição”: o período compreendido entre 31 de dezembro de 2006 e 31 de dezembro de 2010. - “segunda etapa da transição”: o período compreendido entre 1º de janei-
 
-Mercosul Mercosul ro de 2011 e 31 de dezembro de 2014. Segunda Integração Na primeira etapa da transição, o Parlamento será integrado por dezoito (18) Parlamentares por cada Estado Parte. O previsto no artigo 5, inciso 1, relativo à integração do Parlamento de acordo o critério de representação cidadã aplicável a partir da segunda etapa da transição, será estabelecido por Decisão do Conselho do Mercado Comum, por proposta do Parlamento adotada por maioria qualificada. Tal Decisão deverá ser aprovada até 31 de dezembro de 2007. Terceira Eleição Para a primeira etapa da transição, os Parlamentos nacionais estabelecerão as modalidades de designação de seus respectivos parlamentares, entre os le- gisladores dos Parlamentos nacionais de cada Estado Parte, designando os ti- tulares e igual número de suplentes. Para fins de realizar a eleição direta dos Parlamentares, mencionada no artigo 6, inciso 1, os Estados Partes, antes da conclusão da primeira etapa da transição, deverão efetuar eleições por sufrágio direto, universal e secreto de Parlamentares, cuja realização dar-se-á de acordo com a agenda eleitoral na- cional de cada Estado Parte. A primeira eleição prevista no artigo 6, inciso 4, realizar-se-á durante o ano 2014. A partir da segunda etapa da transição, todos os Parlamentares deverão ter sido eleitos de acordo com o artigo 6, inciso 1. Quarta Dia do MERCOSUL Cidadão O “Dia do MERCOSUL Cidadão”, previsto no artigo 6, inciso 4, será es- tabelecido pelo Conselho do Mercado Comum, por proposta do Parlamento, antes do final do ano 2012.
+Mercosul Mercosul ro de 2011 e 31 de dezembro de 2014. Segunda Integração Na primeira etapa da transição, o Parlamento será integrado por dezoito (18) Parlamentares por cada Estado Parte. O previsto no artigo 5, inciso 1, relativo à integração do Parlamento de acordo o critério de representação cidadã aplicável a partir da segunda etapa da transição, será estabelecido por Decisão do Conselho do Mercado Comum, por proposta do Parlamento adotada por maioria qualificada. Tal Decisão deverá ser aprovada até 31 de dezembro de 2007. Terceira Eleição Para a primeira etapa da transição, os Parlamentos nacionais estabelecerão as modalidades de designação de seus respectivos parlamentares, entre os legisladores dos Parlamentos nacionais de cada Estado Parte, designando os titulares e igual número de suplentes. Para fins de realizar a eleição direta dos Parlamentares, mencionada no artigo 6, inciso 1, os Estados Partes, antes da conclusão da primeira etapa da transição, deverão efetuar eleições por sufrágio direto, universal e secreto de Parlamentares, cuja realização dar-se-á de acordo com a agenda eleitoral nacional de cada Estado Parte. A primeira eleição prevista no artigo 6, inciso 4, realizar-se-á durante o ano 2014. A partir da segunda etapa da transição, todos os Parlamentares deverão ter sido eleitos de acordo com o artigo 6, inciso 1. Quarta Dia do MERCOSUL Cidadão O “Dia do MERCOSUL Cidadão”, previsto no artigo 6, inciso 4, será estabelecido pelo Conselho do Mercado Comum, por proposta do Parlamento, antes do final do ano 2012.
 
 Regimento Comum 225
 
@@ -6192,17 +6192,17 @@ QUADRO COMPARATIVO DAS ALTERAÇÕES INTRODUZIDAS NO REGIMENTO COMUM DO CONGRESSO
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-RCCN art. 4º, § 4º A escolha do líder da mi- A escolha do Líder da Alteração pro- noria do congresso Nacio- Minoria no Congresso movida pela Re- nal será anual e se fará de Nacional será de 2 (dois) solução nº 1 de forma alternada entre se- em 2 (dois) anos e far-se- 2024-CN. nadores e Deputados Fe- á de forma alternada en- derais, de acordo com o tre Senadores e Deputa-
+RCCN art. 4º, § 4º A escolha do líder da mi- A escolha do Líder da Alteração pro- noria do congresso Nacio- Minoria no Congresso movida pela Renal será anual e se fará de Nacional será de 2 (dois) solução nº 1 de forma alternada entre se- em 2 (dois) anos e far-se- 2024-CN. nadores e Deputados Fe- á de forma alternada en- derais, de acordo com o tre Senadores e Deputa-
 
 **§ 3º.** dos Federais, de acordo com o § 3º.
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 RCCN art. 4º, § 7º A estrutura de apoio para As representações partidá- Alteração e renu- funcionamento da lide- rias ou os blocos parla- meração promo- rança ficará a cargo da mentares de oposição ao vidas pela Reso- Casa a que pertencer o governo federal na Câma- lução nº 3 de parlamentar. ra dos Deputados e no 2025-CN. Senado Federal poderão constituir Liderança da Oposição no Congresso Nacional, com as mesmas prerrogativas da Lide- rança do Governo. RCCN art. 4º, § 8º O Líder da Oposição no Dispositivo Congresso Nacional será acrescido pela indicado pelo bloco parla- Resolução nº 3 mentar ou pela represen- de 2025-CN. tação partidária com maior número de repre- sentantes que faça opo- sição ao governo, de for- ma alternada, de 2 (dois) em 2 (dois) anos, entre Senadores e Deputados Federais. Resolução art. 3°, ca- Editar normas comple- Dispositivo nº 1 de put, Inciso mentares a esta Reso- acrescido pela 2006-CN V lução, em especial quanto Resolução nº 1 à análise de admissibilida- de 2025-CN. de de emendas.
+Quadro 2023 > 2025 Quadro 2023 > 2025 RCCN art. 4º, § 7º A estrutura de apoio para As representações partidá- Alteração e renu- funcionamento da lide- rias ou os blocos parla- meração promo- rança ficará a cargo da mentares de oposição ao vidas pela Reso- Casa a que pertencer o governo federal na Câma- lução nº 3 de parlamentar. ra dos Deputados e no 2025-CN. Senado Federal poderão constituir Liderança da Oposição no Congresso Nacional, com as mesmas prerrogativas da Liderança do Governo. RCCN art. 4º, § 8º O Líder da Oposição no Dispositivo Congresso Nacional será acrescido pela indicado pelo bloco parla- Resolução nº 3 mentar ou pela represen- de 2025-CN. tação partidária com maior número de representantes que faça oposição ao governo, de forma alternada, de 2 (dois) em 2 (dois) anos, entre Senadores e Deputados Federais. Resolução art. 3°, ca- Editar normas comple- Dispositivo nº 1 de put, Inciso mentares a esta Reso- acrescido pela 2006-CN V lução, em especial quanto Resolução nº 1 à análise de admissibilida- de 2025-CN. de de emendas.
 
 228 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 25, § 1º Os relatórios das maté- Os relatórios das maté- Renumeração nº 1 de rias de que trata o caput rias de que trata o caput promovida pela 2006-CN não poderão ser votados não poderão ser votados Resolução nº 1 pela CMO sem votação pela CMO sem votação de 2025-CN. prévia do relatório do prévia do relatório do Comitê, salvo deliberação Comitê, salvo deliberação em contrário do Plenário em contrário do Plenário da CMO. da CMO. Resolução art. 25, § 2° O Comitê divulgará Dispositivo nº 1 de orientações e diretrizes a acrescido pela 2006-CN respeito da avaliação de Resolução nº 1 admissibilidade antes da de 2025-CN. abertura do prazo para a apresentação de emen- das.
+Resolução art. 25, § 1º Os relatórios das maté- Os relatórios das maté- Renumeração nº 1 de rias de que trata o caput rias de que trata o caput promovida pela 2006-CN não poderão ser votados não poderão ser votados Resolução nº 1 pela CMO sem votação pela CMO sem votação de 2025-CN. prévia do relatório do prévia do relatório do Comitê, salvo deliberação Comitê, salvo deliberação em contrário do Plenário em contrário do Plenário da CMO. da CMO. Resolução art. 25, § 2° O Comitê divulgará Dispositivo nº 1 de orientações e diretrizes a acrescido pela 2006-CN respeito da avaliação de Resolução nº 1 admissibilidade antes da de 2025-CN. abertura do prazo para a apresentação de emendas.
 
 Quadro 2023 > 2025 Quadro 2023 > 2025 Resolução art. 37-A, As atas previstas neste Dispositivo nº 1 de caput Capítulo, referentes à acrescido pela 2006-CN apresentação, indicação Resolução nº 1 e alteração de emendas, de 2025-CN. devem: Resolução art. 37-A, ser elaboradas no sistema Dispositivo nº 1 de caput, I de apresentação de acrescido pela 2006-CN emendas, sempre que Resolução nº 1 possível; de 2025-CN. Resolução art. 37-A, permanecer disponíveis Dispositivo nº 1 de caput, II no sítio eletrônico oficial acrescido pela 2006-CN do Congresso Nacional, Resolução nº 1 em local claramente de 2025-CN. identificado e de fácil acesso ao público geral." Resolução art. 38, § 2° Será inadmitida a emen- (Revogado) Dispositivo revo- nº 1 de da de remanejamento gado pela Reso- 2006-CN que não atenda ao dispos- lução nº 1 de to neste artigo e nos arts. 2025-CN. 47 e 48. Resolução art. 39, ca- outras dotações, defini- outras dotações, obedeci- Alteração pro- nº 1 de put, II das no Parecer Prelimi- do o disposto no inciso II movida pela Re- 2006-CN nar. do § 3º do art. 166 da solução nº 1 de Constituição Federal. 2025-CN.
 
@@ -6210,11 +6210,11 @@ Regimento Comum 229
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 41, § 1° Somente será aprovada Alteração e renu- nº 1 de emenda que proponha meração promo- 2006-CN anulação de despesa vidas pela Reso- mencionada nas alíneas lução nº 2 de do inciso II do caput 2025-CN. quando se referir à cor- reção de erros ou omissões. Resolução art. 41, § 2° Caso a emenda de acrésci- Dispositivo nº 1 de mo ou de inclusão seja acrescido pela 2006-CN aprovada nos termos do Resolução nº 2
+Resolução art. 41, § 1° Somente será aprovada Alteração e renu- nº 1 de emenda que proponha meração promo- 2006-CN anulação de despesa vidas pela Reso- mencionada nas alíneas lução nº 2 de do inciso II do caput 2025-CN. quando se referir à correção de erros ou omissões. Resolução art. 41, § 2° Caso a emenda de acrésci- Dispositivo nº 1 de mo ou de inclusão seja acrescido pela 2006-CN aprovada nos termos do Resolução nº 2
 
 **§ 5º** do art. 11 da Lei de 2025-CN. Complementar nº 210, de 25 de novembro de 2024, as programações dela de-
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 correntes: Resolução art. 41, § 2°, deverão receber os identi- Dispositivo nº 1 de I ficadores próprios das acrescido pela 2006-CN despesas discricionárias Resolução nº 2 do Poder Executivo, em de 2025-CN. atenção aos §§ 2º e 5º, in- ciso I, do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024; Resolução art. 41, § 2°, não se sujeitam às indi- Dispositivo nº 1 de II cações de que tratam o acrescido pela 2006-CN art. 3º, § 2º, e o art. 5º da Resolução nº 2
+Quadro 2023 > 2025 Quadro 2023 > 2025 correntes: Resolução art. 41, § 2°, deverão receber os identi- Dispositivo nº 1 de I ficadores próprios das acrescido pela 2006-CN despesas discricionárias Resolução nº 2 do Poder Executivo, em de 2025-CN. atenção aos §§ 2º e 5º, inciso I, do art. 11 da Lei Complementar nº 210, de 25 de novembro de 2024; Resolução art. 41, § 2°, não se sujeitam às indi- Dispositivo nº 1 de II cações de que tratam o acrescido pela 2006-CN art. 3º, § 2º, e o art. 5º da Resolução nº 2
 
 Lei Complementar nº de 2025-CN. 210, de 25 de novembro de 2024; e Resolução art. 41, § 2°, serão consideradas como Dispositivo nº 1 de III despesas discricionárias acrescido pela 2006-CN do Poder Executivo, sem Resolução nº 2 distinção na execução de 2025-CN. orçamentária.” (NR)
 
@@ -6228,51 +6228,51 @@ emendas individuais de emendas de mesmo au- mesmo autor, observado tor. o limite
 
 ## Anexo I
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 Resolução art. 44, ca- ter caráter institucional e ter caráter institucional e Alteração pro- nº 1 de put, II representar interesse na- representar interesse na- movida pela Re- 2006-CN cional, observado o dis- cional ou regional, obser- solução nº 1 de posto no art. 47, incisos vada a definição de ações 2025-CN. II a V, vedada a desti- estruturantes do § 1º do nação a entidades priva- art. 2º da Lei Complemen- das, salvo se contempla- tar nº 210, de 2024, veda- rem programação cons- da a destinação a entida- tante do projeto; des privadas, salvo se contemplarem progra- mação constante do pro- jeto ou relativa a ações e serviços públicos de saú- de; Resolução art. 44, ca- conter, na sua justifi- conter, na sua justifi- Alteração pro- nº 1 de put, III cação, elementos, crité- cação, elementos que movida pela Re- 2006-CN rios e fórmulas que deter- permitam aferir os benefí- solução nº 1 de minem a aplicação dos cios sociais e econômicos 2025-CN. recursos, em função da para a população benefi- população beneficiada ciada pela respectiva pela respectiva política política pública. pública, quando se tratar de transferências voluntá- rias de interesse nacional.
+Quadro 2023 > 2025 Quadro 2023 > 2025 Resolução art. 44, ca- ter caráter institucional e ter caráter institucional e Alteração pro- nº 1 de put, II representar interesse na- representar interesse na- movida pela Re- 2006-CN cional, observado o dis- cional ou regional, obser- solução nº 1 de posto no art. 47, incisos vada a definição de ações 2025-CN. II a V, vedada a desti- estruturantes do § 1º do nação a entidades priva- art. 2º da Lei Complemen- das, salvo se contempla- tar nº 210, de 2024, veda- rem programação cons- da a destinação a entida- tante do projeto; des privadas, salvo se contemplarem programação constante do projeto ou relativa a ações e serviços públicos de saúde; Resolução art. 44, ca- conter, na sua justifi- conter, na sua justifi- Alteração pro- nº 1 de put, III cação, elementos, crité- cação, elementos que movida pela Re- 2006-CN rios e fórmulas que deter- permitam aferir os benefí- solução nº 1 de minem a aplicação dos cios sociais e econômicos 2025-CN. recursos, em função da para a população benefi- população beneficiada ciada pela respectiva pela respectiva política política pública. pública, quando se tratar de transferências voluntárias de interesse nacional.
 
 Regimento Comum 231
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 44, § 1º Poderão ser apresenta- Poderão ser apresenta- Alteração pro- nº 1 de das, por comissão, até 8 das, por comissão, até 6 movida pela Re- 2006-CN (oito) emendas, sendo 4 (seis) emendas de apro- solução nº 1 de (quatro) de apropriação priação e 2 (duas) de re- 2025-CN. e 4 (quatro) de remaneja- manejamento. mento. Resolução art. 44, § 3º Os parlamentares encami- Dispositivo nº 1 de nharão as sugestões de acrescido pela 2006-CN emendas às comissões Resolução nº 1 utilizando sistema dispo- de 2025-CN. nibilizado para apresen- tação de emendas. Resolução art. 44, § 4º Será designado relator, Dispositivo nº 1 de no âmbito de cada co- acrescido pela 2006-CN missão permanente, para Resolução nº 1
+Resolução art. 44, § 1º Poderão ser apresenta- Poderão ser apresenta- Alteração pro- nº 1 de das, por comissão, até 8 das, por comissão, até 6 movida pela Re- 2006-CN (oito) emendas, sendo 4 (seis) emendas de apro- solução nº 1 de (quatro) de apropriação priação e 2 (duas) de re- 2025-CN. e 4 (quatro) de remaneja- manejamento. mento. Resolução art. 44, § 3º Os parlamentares encami- Dispositivo nº 1 de nharão as sugestões de acrescido pela 2006-CN emendas às comissões Resolução nº 1 utilizando sistema dispo- de 2025-CN. nibilizado para apresentação de emendas. Resolução art. 44, § 4º Será designado relator, Dispositivo nº 1 de no âmbito de cada co- acrescido pela 2006-CN missão permanente, para Resolução nº 1
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 proceder à análise das de 2025-CN. sugestões de emendas apresentadas. Resolução art. 44, § 5º O relatório aprovado será Dispositivo nº 1 de encaminhado à CMO acrescido pela 2006-CN juntamente com a ata da Resolução nº 1 reunião e disponibilizado de 2025-CN. nas páginas da comissão permanente e da CMO. Resolução art. 44, § 6º As solicitações de alte- Dispositivo nº 1 de rações nas programações acrescido pela 2006-CN orçamentárias oriundas Resolução nº 1 de emendas de comissão, de 2025-CN. nos termos do § 8º do art. 165 da Constituição Fede- ral, deverão obedecer aos requisitos estabelecidos na respectiva lei orça- mentária anual, devendo as solicitações serem enca- minhadas conforme mo- delo constante no Anexo II.
+Quadro 2023 > 2025 Quadro 2023 > 2025 proceder à análise das de 2025-CN. sugestões de emendas apresentadas. Resolução art. 44, § 5º O relatório aprovado será Dispositivo nº 1 de encaminhado à CMO acrescido pela 2006-CN juntamente com a ata da Resolução nº 1 reunião e disponibilizado de 2025-CN. nas páginas da comissão permanente e da CMO. Resolução art. 44, § 6º As solicitações de alte- Dispositivo nº 1 de rações nas programações acrescido pela 2006-CN orçamentárias oriundas Resolução nº 1 de emendas de comissão, de 2025-CN. nos termos do § 8º do art. 165 da Constituição Federal, deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as solicitações serem encaminhadas conforme modelo constante no Anexo II.
 
 232 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 44, § 7º A solicitação de alteração Dispositivo nº 1 de de programação decorren- acrescido pela 2006-CN te de emenda somente Resolução nº 2 será deliberada pela co- de 2025-CN. missão quando proposta formalmente pelo parla- mentar solicitante da
+Resolução art. 44, § 7º A solicitação de alteração Dispositivo nº 1 de de programação decorren- acrescido pela 2006-CN te de emenda somente Resolução nº 2 será deliberada pela co- de 2025-CN. missão quando proposta formalmente pelo parlamentar solicitante da
 
-emenda aprovada. Resolução art. 44, § 8º Os recursos alocados pa- Dispositivo nº 1 de ra complementação de acrescido pela 2006-CN transferências automáti- Resolução nº 2 cas e regulares da União de 2025-CN. para os fundos de saúde dos demais entes, destina- das ao custeio da atenção
+emenda aprovada. Resolução art. 44, § 8º Os recursos alocados pa- Dispositivo nº 1 de ra complementação de acrescido pela 2006-CN transferências automáti- Resolução nº 2 cas e regulares da União de 2025-CN. para os fundos de saúde dos demais entes, destinadas ao custeio da atenção
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 primária da saúde e da média e alta complexida- de, poderão ser utilizados para pagamento de despe- sas com pessoal ativo, desde que sejam referen- tes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa nature- za, devendo o ente benefi- ciário administrar as res- pectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos ser- viços ofertados à popu- lação.”
+Quadro 2023 > 2025 Quadro 2023 > 2025 primária da saúde e da média e alta complexidade, poderão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.”
 
 Regimento Comum 233
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 45, ca- As emendas de remaneja- As emendas de remaneja- Alteração pro- nº 1 de put mento somente poderão mento somente poderão movida pela Re- 2006-CN propor acréscimos e can- propor acréscimos e can- solução nº 1 de celamentos em dotações celamentos em dotações 2025-CN. de caráter institucional e no âmbito do mesmo de interesse nacional, no órgão orçamentário, ob- âmbito do mesmo órgão servada a compatibilida- orçamentário e do mes- de das fontes de recursos. mo grupo de natureza de despesa, observada a compatibilidade das fon- tes de recursos. Resolução art. 45-A, As indicações das emen- D i s p o s i t i v o nº 1 de caput das de comissão: acrescido pela 2006-CN Resolução nº 1
+Resolução art. 45, ca- As emendas de remaneja- As emendas de remaneja- Alteração pro- nº 1 de put mento somente poderão mento somente poderão movida pela Re- 2006-CN propor acréscimos e can- propor acréscimos e can- solução nº 1 de celamentos em dotações celamentos em dotações 2025-CN. de caráter institucional e no âmbito do mesmo de interesse nacional, no órgão orçamentário, ob- âmbito do mesmo órgão servada a compatibilida- orçamentário e do mes- de das fontes de recursos. mo grupo de natureza de despesa, observada a compatibilidade das fontes de recursos. Resolução art. 45-A, As indicações das emen- D i s p o s i t i v o nº 1 de caput das de comissão: acrescido pela 2006-CN Resolução nº 1
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 de 2025-CN. Resolução art. 45-A, quando encaminhadas Dispositivo nº 1 de caput, I pelos líderes partidários acrescido pela 2006-CN para deliberação das co- Resolução nº 1 missões, constarão de ata de 2025-CN. da reunião da bancada partidária, aprovada pela maioria dos membros, conforme modelo cons- tante do Anexo III Resolução art. 45-A, serão apreciadas pelas Dispositivo nº 1 de caput, II respectivas comissões acrescido pela 2006-CN temáticas, devendo as in- Resolução nº 1 dicações aprovadas serem de 2025-CN. encaminhadas ao Poder Executivo, no prazo de 5 (cinco) dias, com a ata da reunião que as aprovou, conforme modelo cons- tante do Anexo IV. Resolução art. 45-A, As atas das reuniões das Dispositivo nº 1 de § 1º comissões em que forem acrescido pela 2006-CN aprovadas as indicações Resolução nº 1 serão encaminhadas à de 2025-CN. CMO para publicação
+Quadro 2023 > 2025 Quadro 2023 > 2025 de 2025-CN. Resolução art. 45-A, quando encaminhadas Dispositivo nº 1 de caput, I pelos líderes partidários acrescido pela 2006-CN para deliberação das co- Resolução nº 1 missões, constarão de ata de 2025-CN. da reunião da bancada partidária, aprovada pela maioria dos membros, conforme modelo constante do Anexo III Resolução art. 45-A, serão apreciadas pelas Dispositivo nº 1 de caput, II respectivas comissões acrescido pela 2006-CN temáticas, devendo as in- Resolução nº 1 dicações aprovadas serem de 2025-CN. encaminhadas ao Poder Executivo, no prazo de 5 (cinco) dias, com a ata da reunião que as aprovou, conforme modelo constante do Anexo IV. Resolução art. 45-A, As atas das reuniões das Dispositivo nº 1 de § 1º comissões em que forem acrescido pela 2006-CN aprovadas as indicações Resolução nº 1 serão encaminhadas à de 2025-CN. CMO para publicação
 
 234 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 45-A, Havendo alterações da Dispositivo nº 1 de § 2º competência regimental acrescido pela 2006-CN das comissões entre a Resolução nº 1 apresentação das emen- de 2025-CN. das e a deliberação sobre as indicações, o encami- nhamento das propostas de indicações pelos líde- res partidários, na forma do inciso II do caput, atenderá à nova vincu- lação entre emendas e competências dos colegia- dos. Resolução art. 45-A, Caso seja necessária alte- Dispositivo
+Resolução art. 45-A, Havendo alterações da Dispositivo nº 1 de § 2º competência regimental acrescido pela 2006-CN das comissões entre a Resolução nº 1 apresentação das emen- de 2025-CN. das e a deliberação sobre as indicações, o encaminhamento das propostas de indicações pelos líderes partidários, na forma do inciso II do caput, atenderá à nova vinculação entre emendas e competências dos colegiados. Resolução art. 45-A, Caso seja necessária alte- Dispositivo
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 nº 1 de § 3º ração de indicação realiza- acrescido pela 2006-CN da em emenda de co- Resolução nº 1 missão, os ajustes de- de 2025-CN. verão ser solicitados pelo Presidente da Comissão, conforme modelo cons- tante do Anexo V Resolução art. 45-A, A solicitação de alteração Dispositivo nº 1 de § 4º de indicação para a exe- acrescido pela 2006-CN cução somente será deli- Resolução nº 2 berada pela comissão de 2025-CN. quando proposta formal- mente pelo parlamentar solicitante da indicação que será objeto de modifi- cação. Resolução art. 45-A, As indicações somente Dispositivo nº 1 de § 5º, caput poderão contemplar co- acrescido pela 2006-CN mo beneficiário entidade Resolução nº 2 privada que atenda aos de 2025-CN. seguintes requisitos, sem prejuízo de outros conti- dos nas leis de diretrizes orçamentárias:
+Quadro 2023 > 2025 Quadro 2023 > 2025 nº 1 de § 3º ração de indicação realiza- acrescido pela 2006-CN da em emenda de co- Resolução nº 1 missão, os ajustes de- de 2025-CN. verão ser solicitados pelo Presidente da Comissão, conforme modelo constante do Anexo V Resolução art. 45-A, A solicitação de alteração Dispositivo nº 1 de § 4º de indicação para a exe- acrescido pela 2006-CN cução somente será deli- Resolução nº 2 berada pela comissão de 2025-CN. quando proposta formalmente pelo parlamentar solicitante da indicação que será objeto de modificação. Resolução art. 45-A, As indicações somente Dispositivo nº 1 de § 5º, caput poderão contemplar co- acrescido pela 2006-CN mo beneficiário entidade Resolução nº 2 privada que atenda aos de 2025-CN. seguintes requisitos, sem prejuízo de outros contidos nas leis de diretrizes orçamentárias:
 
 Regimento Comum 235
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 45-A, ter sede em funcionamen- D i s p o s i t i v o nº 1 de § 5º, I to contínuo nos últimos acrescido pela 2006-CN 3 (três) anos; Resolução nº 2 de 2025-CN. Resolução art. 45-A, ter comprovada capacida- Dispositivo nº 1 de § 5º, II de gerencial, técnica e acrescido pela 2006-CN operacional, com corpo Resolução nº 2 técnico próprio, para de 2025-CN. atuar no Estado favoreci- do e na área a que se refe- re a programação orça- mentária decorrente da
+Resolução art. 45-A, ter sede em funcionamen- D i s p o s i t i v o nº 1 de § 5º, I to contínuo nos últimos acrescido pela 2006-CN 3 (três) anos; Resolução nº 2 de 2025-CN. Resolução art. 45-A, ter comprovada capacida- Dispositivo nº 1 de § 5º, II de gerencial, técnica e acrescido pela 2006-CN operacional, com corpo Resolução nº 2 técnico próprio, para de 2025-CN. atuar no Estado favorecido e na área a que se refere a programação orçamentária decorrente da
 
 emenda parlamentar; Resolução art. 45-A, ter prestações de contas Dispositivo nº 1 de § 5º, III aprovadas dos recursos acrescido pela
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN anteriormente recebidos, Resolução nº 2 quando for o caso, nos de 2025-CN. prazos e nas condições estabelecidos na legis- lação, e inexistência de prestação de contas rejei- tada; e Resolução art. 45-A, comprometer-se a dispo- Dispositivo nº 1 de § 5º, IV nibilizar ao cidadão, em acrescido pela 2006-CN seu sítio eletrônico ou, na Resolução nº 2 falta deste, em sua sede, de 2025-CN. consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamen- to da aplicação dos recur- sos. Resolução art. 47, ca- As emendas de Bancada As emendas de Bancada Alteração pro- nº 1 de put Estadual deverão: Estadual: movida pela Re- 2006-CN solução nº 1 de 2025-CN.
+Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN anteriormente recebidos, Resolução nº 2 quando for o caso, nos de 2025-CN. prazos e nas condições estabelecidos na legislação, e inexistência de prestação de contas rejeitada; e Resolução art. 45-A, comprometer-se a dispo- Dispositivo nº 1 de § 5º, IV nibilizar ao cidadão, em acrescido pela 2006-CN seu sítio eletrônico ou, na Resolução nº 2 falta deste, em sua sede, de 2025-CN. consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamento da aplicação dos recursos. Resolução art. 47, ca- As emendas de Bancada As emendas de Bancada Alteração pro- nº 1 de put Estadual deverão: Estadual: movida pela Re- 2006-CN solução nº 1 de 2025-CN.
 
 236 Regimento Comum
 
@@ -6282,101 +6282,101 @@ Resolução art. 47, ca- ser apresentadas junta- deverão ser apresentadas Alter
 
 Anexo VI; Resolução art. 47, ca- identificar de forma pre- quando destinarem recur- Alteração pro- nº 1 de put, II cisa o seu objeto, vedada sos a projetos de investi- movida pela Re- 2006-CN a designação genérica de mentos de obras, deverão solução nº 1 de programação que possa identificar de forma pre- 2025-CN.
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 contemplar obras distin- cisa o seu objeto, não po- tas ou possam resultar, na dendo resultar na exe- execução, em transferên- cução por múltiplos entes cias voluntárias, convê- ou entidades, ressalvados nios ou similares para os projetos para região mais de um ente federati- metropolitana ou região vo ou entidade privada; integrada de desenvolvi- mento; Resolução art. 47, ca- no caso de projetos, con- considerarão, no caso de Alteração pro- nº 1 de put, III, ca- templar, alternativamen- demais projetos e ações movida pela Re- 2006-CN put te a: estruturantes, aquelas solução nº 1 de definidas no § 3º do art. 2025-CN. 2º da Lei Complementar nº 210, de 2024 Resolução art. 47, ca- projeto de grande vulto, (Suprimido) Supressão pro- nº 1 de put, III, a conforme definido na lei movida pela Re- 2006-CN do plano plurianual; solução nº 1 de 2025-CN. Resolução art. 47, ca- projeto estruturante, nos (Suprimido) Supressão pro- nº 1 de put, III, b termos do Parecer Preli- movida pela Re- 2006-CN minar, especificando-se solução nº 1 de o seu objeto e a sua locali- 2025-CN. zação;
+Quadro 2023 > 2025 Quadro 2023 > 2025 contemplar obras distin- cisa o seu objeto, não po- tas ou possam resultar, na dendo resultar na exe- execução, em transferên- cução por múltiplos entes cias voluntárias, convê- ou entidades, ressalvados nios ou similares para os projetos para região mais de um ente federati- metropolitana ou região vo ou entidade privada; integrada de desenvolvimento; Resolução art. 47, ca- no caso de projetos, con- considerarão, no caso de Alteração pro- nº 1 de put, III, ca- templar, alternativamen- demais projetos e ações movida pela Re- 2006-CN put te a: estruturantes, aquelas solução nº 1 de definidas no § 3º do art. 2025-CN. 2º da Lei Complementar nº 210, de 2024 Resolução art. 47, ca- projeto de grande vulto, (Suprimido) Supressão pro- nº 1 de put, III, a conforme definido na lei movida pela Re- 2006-CN do plano plurianual; solução nº 1 de 2025-CN. Resolução art. 47, ca- projeto estruturante, nos (Suprimido) Supressão pro- nº 1 de put, III, b termos do Parecer Preli- movida pela Re- 2006-CN minar, especificando-se solução nº 1 de o seu objeto e a sua locali- 2025-CN. zação;
 
 Regimento Comum 237
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 47, ca- no caso de atividades ou somente poderão desti- Alteração pro- nº 1 de put, IV operações especiais, res- nar recursos para unida- movida pela Re- 2006-CN tringir-se às modalidades de da Federação não re- solução nº 1 de de aplicação 30 (trinta - presentada pela bancada 2025-CN. governo estadual) e 90 quando se tratar de proje- (noventa – aplicação dire- tos de amplitude nacio- ta); nal; deverão, em relação às demais ações e equipa- mentos públicos prioritá- rios para a unidade da Federação representada pela bancada, observar o seguinte: Resolução art. 47, ca- em sua justificação, con- deverão, em relação às Alteração pro- nº 1 de put, V, ca- ter, no mínimo: demais ações e equipa- movida pela Re-
+Resolução art. 47, ca- no caso de atividades ou somente poderão desti- Alteração pro- nº 1 de put, IV operações especiais, res- nar recursos para unida- movida pela Re- 2006-CN tringir-se às modalidades de da Federação não resolução nº 1 de de aplicação 30 (trinta - presentada pela bancada 2025-CN. governo estadual) e 90 quando se tratar de proje- (noventa – aplicação diretos de amplitude nacio- ta); nal; deverão, em relação às demais ações e equipamentos públicos prioritários para a unidade da Federação representada pela bancada, observar o seguinte: Resolução art. 47, ca- em sua justificação, con- deverão, em relação às Alteração pro- nº 1 de put, V, ca- ter, no mínimo: demais ações e equipa- movida pela Re-
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN put mentos públicos prioritá- solução nº 1 de rios para a unidade da 2025-CN. Federação representada pela bancada, observar o seguinte: Resolução art. 47, ca- os elementos necessários é vedada a apresentação Alteração pro- nº 1 de put, V, a para avaliar a relação de emendas cuja progra- movida pela Re- 2006-CN custo-benefício da ação mação possa resultar, na solução nº 2 de pretendida e seus aspec- execução, em transferên- 2025-CN. tos econômico-sociais; cias voluntárias, convê- nios ou similares para mais de um ente federati- vo ou entidade privada, ressalvada a destinação de recursos para o fundo estadual de saúde e para um ou mais fundos muni- cipais de saúde;
+Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN put mentos públicos prioritá- solução nº 1 de rios para a unidade da 2025-CN. Federação representada pela bancada, observar o seguinte: Resolução art. 47, ca- os elementos necessários é vedada a apresentação Alteração pro- nº 1 de put, V, a para avaliar a relação de emendas cuja progra- movida pela Re- 2006-CN custo-benefício da ação mação possa resultar, na solução nº 2 de pretendida e seus aspec- execução, em transferên- 2025-CN. tos econômico-sociais; cias voluntárias, convênios ou similares para mais de um ente federativo ou entidade privada, ressalvada a destinação de recursos para o fundo estadual de saúde e para um ou mais fundos municipais de saúde;
 
 238 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 47, ca- o valor total estimado, a é admitida a destinação Alteração pro- nº 1 de put, V, b execução orçamentária e de recursos para outra movida pela Re- 2006-CN física acumulada e o cro- unidade da Federação, solução nº 1 de nograma da execução a desde que se trate da ma- 2025-CN. realizar, em caso de proje- triz da entidade e que ela to; tenha sede em Estado di- verso do Estado da banca- da onde será realizada a aquisição de equipamen- tos ou a realização dos serviços. Resolução art. 47, ca- as demais fontes de finan- (Suprimido) Supressão pro- nº 1 de put, V, Alí- ciamento da ação e as movida pela Re- 2006-CN nea c eventuais contrapartidas. solução nº 1 de 2025-CN.
+Resolução art. 47, ca- o valor total estimado, a é admitida a destinação Alteração pro- nº 1 de put, V, b execução orçamentária e de recursos para outra movida pela Re- 2006-CN física acumulada e o cro- unidade da Federação, solução nº 1 de nograma da execução a desde que se trate da ma- 2025-CN. realizar, em caso de proje- triz da entidade e que ela to; tenha sede em Estado diverso do Estado da bancada onde será realizada a aquisição de equipamentos ou a realização dos serviços. Resolução art. 47, ca- as demais fontes de finan- (Suprimido) Supressão pro- nº 1 de put, V, Alí- ciamento da ação e as movida pela Re- 2006-CN nea c eventuais contrapartidas. solução nº 1 de 2025-CN.
 
 Quadro 2023 > 2025 Quadro 2023 > 2025 Resolução art. 47, ca- deverão, em sua justifi- Dispositivo nº 1 de put, VI cação, conter, no míni- acrescido pela 2006-CN mo, elementos que permi- Resolução nº 1 tam identificar a relevân- de 2025-CN. cia social e econômica da proposta, e os benefícios gerados para a população afetada. Resolução art. 47, § 1º, Poderão ser apresentadas Poderão ser apresentadas Alteração pro- nº 1 de caput no mínimo 15 (quinze) e até 11 (onze) emendas movida pela Re- 2006-CN no máximo 20 (vinte) por bancada, sendo 3 solução nº 1 de
 
 emendas de apropriação, (três) destinadas, exclusi- 2025-CN. além de 3 (três) emendas vamente, à continuidade de remanejamento, sendo de obras já iniciadas, até que: sua conclusão, desde que tenham objeto certo e determinado e constem do registro de que trata o
 
-**§ 15** do art. 165 da Cons- tituição Federal.
+**§ 15** do art. 165 da Constituição Federal.
 
 Regimento Comum 239
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 47, § 1º, as Bancadas Estaduais (Suprimido) Supressão pro- nº 1 de I com mais de 11 (onze) movida pela Re- 2006-CN parlamentares poderão solução nº 1 de apresentar, além do míni- 2025-CN. mo de 15 (quinze) emen- das, uma emenda de apropriação para cada grupo completo de 10 (dez) parlamentares da bancada que exceder a 11 (onze) parlamentares; Resolução art. 47, § 1º, nas Bancadas Estaduais (Suprimido) Supressão pro- nº 1 de II integradas pormais de 18 movida pela Re- 2006-CN (dezoito) parlamentares, solução nº 1 de caberá à representação do 2025-CN.
+Resolução art. 47, § 1º, as Bancadas Estaduais (Suprimido) Supressão pro- nº 1 de I com mais de 11 (onze) movida pela Re- 2006-CN parlamentares poderão solução nº 1 de apresentar, além do míni- 2025-CN. mo de 15 (quinze) emendas, uma emenda de apropriação para cada grupo completo de 10 (dez) parlamentares da bancada que exceder a 11 (onze) parlamentares; Resolução art. 47, § 1º, nas Bancadas Estaduais (Suprimido) Supressão pro- nº 1 de II integradas pormais de 18 movida pela Re- 2006-CN (dezoito) parlamentares, solução nº 1 de caberá à representação do 2025-CN.
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 Senado Federal a iniciati- va da apresentação de 3 (três) emendas de apro- priação dentre aquelas de que trata o caput. Resolução art. 47, § 2º, Os projetos constantes de Os projetos constantes de Alteração pro- nº 1 de caput lei orçamentária anual, lei orçamentária anual, movida pela Re- 2006-CN oriundos de aprovação de oriundos de aprovação de solução nº 1 de
+Quadro 2023 > 2025 Quadro 2023 > 2025 Senado Federal a iniciativa da apresentação de 3 (três) emendas de apropriação dentre aquelas de que trata o caput. Resolução art. 47, § 2º, Os projetos constantes de Os projetos constantes de Alteração pro- nº 1 de caput lei orçamentária anual, lei orçamentária anual, movida pela Re- 2006-CN oriundos de aprovação de oriundos de aprovação de solução nº 1 de
 
-emendas de Bancada Es- emendas de Bancada Es- 2025-CN. tadual, uma vez iniciados, tadual, uma vez iniciados, deverão ser, anualmente, deverão ser, anualmente, objeto de emendas apre- objeto de emendas apre- sentadas pela mesma sentadas pela mesma Bancada Estadual até a Bancada até a sua con- sua conclusão, salvo se: clusão, salvo se: Resolução art. 47, § 2º, constem do projeto de lei constarem do projeto de Alteração pro- nº 1 de I orçamentária; ou lei orçamentária; movida pela Re- 2006-CN solução nº 1 de 2025-CN. Resolução art. 47, § 2º, a execução física não ti- os recursos inscritos em Alteração pro- nº 1 de II ver alcançado 20 % (vinte restos a pagar forem sufi- movida pela Re- 2006-CN por cento) do total da cientes para a conclusão solução nº 1 de obra; ou da obra; ou 2025-CN. Resolução art. 47, § 2º, houver comprovado im- houver comprovado im- Alteração pro- nº 1 de III pedimento legal à conti- pedimento legal à conti- movida pela Re- 2006-CN nuidade da obra; ou nuidade da obra. solução nº 1 de 2025-CN.
+emendas de Bancada Es- emendas de Bancada Es- 2025-CN. tadual, uma vez iniciados, tadual, uma vez iniciados, deverão ser, anualmente, deverão ser, anualmente, objeto de emendas apre- objeto de emendas apresentadas pela mesma sentadas pela mesma Bancada Estadual até a Bancada até a sua con- sua conclusão, salvo se: clusão, salvo se: Resolução art. 47, § 2º, constem do projeto de lei constarem do projeto de Alteração pro- nº 1 de I orçamentária; ou lei orçamentária; movida pela Re- 2006-CN solução nº 1 de 2025-CN. Resolução art. 47, § 2º, a execução física não ti- os recursos inscritos em Alteração pro- nº 1 de II ver alcançado 20 % (vinte restos a pagar forem sufi- movida pela Re- 2006-CN por cento) do total da cientes para a conclusão solução nº 1 de obra; ou da obra; ou 2025-CN. Resolução art. 47, § 2º, houver comprovado im- houver comprovado im- Alteração pro- nº 1 de III pedimento legal à conti- pedimento legal à conti- movida pela Re- 2006-CN nuidade da obra; ou nuidade da obra. solução nº 1 de 2025-CN.
 
 240 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 47, § 2º, houver decisão em contrá- (Revogado) Dispositivo revo- nº 1 de IV rio da unanimidade da gado pela Reso- 2006-CN bancada. lução nº 1 de 2025-CN. Resolução art. 47, § 4º As solicitações de alte- Dispositivo nº 1 de rações nas programações acrescido pela 2006-CN orçamentárias oriundas Resolução nº 1 de emendas de bancada, de 2025-CN. quando realizadas nos termos do § 8º do art. 165 da Constituição Federal, deverão obedecer aos re- quisitos estabelecidos na respectiva lei orçamentá- ria anual, devendo as soli-
+Resolução art. 47, § 2º, houver decisão em contrá- (Revogado) Dispositivo revo- nº 1 de IV rio da unanimidade da gado pela Reso- 2006-CN bancada. lução nº 1 de 2025-CN. Resolução art. 47, § 4º As solicitações de alte- Dispositivo nº 1 de rações nas programações acrescido pela 2006-CN orçamentárias oriundas Resolução nº 1 de emendas de bancada, de 2025-CN. quando realizadas nos termos do § 8º do art. 165 da Constituição Federal, deverão obedecer aos requisitos estabelecidos na respectiva lei orçamentária anual, devendo as soli-
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 citações serem encami- nhadas conforme modelo constante no Anexo VII. Resolução art. 47, § 4º- A solicitação de alteração Dispositivo nº 1 de A de programação decorren- acrescido pela 2006-CN te de emenda somente Resolução nº 2 será deliberada pela ban- de 2025-CN. cada quando proposta formalmente por parla- mentar solicitante da
+Quadro 2023 > 2025 Quadro 2023 > 2025 citações serem encaminhadas conforme modelo constante no Anexo VII. Resolução art. 47, § 4º- A solicitação de alteração Dispositivo nº 1 de A de programação decorren- acrescido pela 2006-CN te de emenda somente Resolução nº 2 será deliberada pela ban- de 2025-CN. cada quando proposta formalmente por parlamentar solicitante da
 
-emenda aprovada. Resolução art. 47, § 5º Excluem-se da vedação Dispositivo nº 1 de prevista na alínea "a" do acrescido pela 2006-CN inciso V do caput as pro- Resolução nº 1 gramações divisíveis, não de 2025-CN. podendo cada parte inde- pendente ser inferior a 10% (dez por cento) do valor da emenda. Resolução art. 47, § 6º, Considera-se parte inde- D i s p o s i t i v o nº 1 de caput pendente: acrescido pela 2006-CN Resolução nº 1 de 2025-CN. Resolução art. 47, § 6º, a compra de equipamen- Dispositivo nº 1 de I tos e material permanen- acrescido pela 2006-CN te por um mesmo ente Resolução nº 1 federativo; de 2025-CN.
+emenda aprovada. Resolução art. 47, § 5º Excluem-se da vedação Dispositivo nº 1 de prevista na alínea "a" do acrescido pela 2006-CN inciso V do caput as pro- Resolução nº 1 gramações divisíveis, não de 2025-CN. podendo cada parte independente ser inferior a 10% (dez por cento) do valor da emenda. Resolução art. 47, § 6º, Considera-se parte inde- D i s p o s i t i v o nº 1 de caput pendente: acrescido pela 2006-CN Resolução nº 1 de 2025-CN. Resolução art. 47, § 6º, a compra de equipamen- Dispositivo nº 1 de I tos e material permanen- acrescido pela 2006-CN te por um mesmo ente Resolução nº 1 federativo; de 2025-CN.
 
 Regimento Comum 241
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 47, § 6º, a compra de equipamen- Dispositivo nº 1 de II tos e material permanen- acrescido pela 2006-CN te, desde que possa ser Resolução nº 1 executada na mesma ação de 2025-CN. orçamentária; Resolução art. 47, § 6º, as despesas com custeio, Dispositivo nº 1 de III desde que possam ser acrescido pela 2006-CN executadas na mesma Resolução nº 1 ação orçamentária. de 2025-CN. Resolução art. 47, § 7º No caso de aquisição de Dispositivo nº 1 de equipamentos e materiais acrescido pela 2006-CN permanentes por um Resolução nº 1 único ente, o percentual de 2025-CN. referente a partes divisí- veis abrange todos os
+Resolução art. 47, § 6º, a compra de equipamen- Dispositivo nº 1 de II tos e material permanen- acrescido pela 2006-CN te, desde que possa ser Resolução nº 1 executada na mesma ação de 2025-CN. orçamentária; Resolução art. 47, § 6º, as despesas com custeio, Dispositivo nº 1 de III desde que possam ser acrescido pela 2006-CN executadas na mesma Resolução nº 1 ação orçamentária. de 2025-CN. Resolução art. 47, § 7º No caso de aquisição de Dispositivo nº 1 de equipamentos e materiais acrescido pela 2006-CN permanentes por um Resolução nº 1 único ente, o percentual de 2025-CN. referente a partes divisíveis abrange todos os
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 equipamentos e matérias possíveis de serem adqui- ridos no âmbito da ação orçamentária, indepen- dentemente do seu tipo e dos destinatários da doação ou cessão dos mesmos.
+Quadro 2023 > 2025 Quadro 2023 > 2025 equipamentos e matérias possíveis de serem adquiridos no âmbito da ação orçamentária, independentemente do seu tipo e dos destinatários da doação ou cessão dos mesmos.
 
 242 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 47, § 8º Os recursos alocados pa- Dispositivo nº 1 de ra complementação de acrescido pela 2006-CN transferências automáti- Resolução nº 2 cas e regulares da União de 2025-CN. para os fundos de saúde dos demais entes, destina- das ao custeio da atenção primária da saúde e da média e alta complexida- de, poderão ser utilizados para pagamento de despe- sas com pessoal ativo, desde que sejam referen- tes aos profissionais da área da saúde que atuem diretamente na prestação
+Resolução art. 47, § 8º Os recursos alocados pa- Dispositivo nº 1 de ra complementação de acrescido pela 2006-CN transferências automáti- Resolução nº 2 cas e regulares da União de 2025-CN. para os fundos de saúde dos demais entes, destinadas ao custeio da atenção primária da saúde e da média e alta complexidade, poderão ser utilizados para pagamento de despesas com pessoal ativo, desde que sejam referentes aos profissionais da área da saúde que atuem diretamente na prestação
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 de serviços dessa nature- za, devendo o ente benefi- ciário administrar as res- pectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos ser- viços ofertados à popu- lação.” Resolução art. 48, ca- As emendas de remaneja- (Revogado) Dispositivo revo- nº 1 de put mento somente poderão gado pela Reso- 2006-CN propor acréscimos e can- lução nº 1 de celamentos em dotações 2025-CN. no âmbito da respectiva Unidade da Federação, mesmo órgão e mesmo grupo de natureza de despesa, observada a compatibilidade das fon- tes de recursos.
+Quadro 2023 > 2025 Quadro 2023 > 2025 de serviços dessa natureza, devendo o ente beneficiário administrar as respectivas despesas a cada exercício financeiro de forma a não prejudicar a continuidade dos serviços ofertados à população.” Resolução art. 48, ca- As emendas de remaneja- (Revogado) Dispositivo revo- nº 1 de put mento somente poderão gado pela Reso- 2006-CN propor acréscimos e can- lução nº 1 de celamentos em dotações 2025-CN. no âmbito da respectiva Unidade da Federação, mesmo órgão e mesmo grupo de natureza de despesa, observada a compatibilidade das fontes de recursos.
 
 Regimento Comum 243
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 48-A, As indicações serão feitas Dispositivo nº 1 de caput pela bancada, mediante acrescido pela 2006-CN registro em ata, e encami- Resolução nº 1 nhadas ao Poder Executi- de 2025-CN. vo pelos respectivos coor- denadores, conforme modelo constante no
+Resolução art. 48-A, As indicações serão feitas Dispositivo nº 1 de caput pela bancada, mediante acrescido pela 2006-CN registro em ata, e encami- Resolução nº 1 nhadas ao Poder Executi- de 2025-CN. vo pelos respectivos coordenadores, conforme modelo constante no
 
 Anexo VII Resolução art. 48-A, As indicações deverão Dispositivo nº 1 de § 1º observar as regras quanto acrescido pela 2006-CN à divisibilidade de emen- Resolução nº 1 das previstas no art. 47, de 2025-CN. quando for o caso. Resolução art. 48-A, As atas das bancadas esta- Dispositivo nº 1 de § 2º duais que decidiram pela acrescido pela
 
 Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN indicação de emendas Resolução nº 1 serão encaminhadas à de 2025-CN. CMO para publicação. Resolução art. 48-A, Caso seja necessária a al- Dispositivo nº 1 de § 3º teração de indicação rea- acrescido pela 2006-CN lizada pela bancada, os Resolução nº 1 ajustes deverão ser solici- de 2025-CN. tados pelo coordenador da bancada, conforme modelo constante do
 
-Anexo IX. Resolução art. 48-A, A solicitação de alteração Dispositivo nº 1 de § 4º de indicação para a exe- acrescido pela 2006-CN cução deverá ser aprova- Resolução nº 2 da pela maioria da banca- de 2025-CN. da, vedada a individuali- zação. Resolução art. 48-A, As indicações somente Dispositivo nº 1 de § 5º, caput poderão contemplar co- acrescido pela 2006-CN mo beneficiário entidade Resolução nº 2 privada que atenda aos de 2025-CN. seguintes requisitos, sem prejuízo de outros conti- dos nas leis de diretrizes orçamentárias:
+Anexo IX. Resolução art. 48-A, A solicitação de alteração Dispositivo nº 1 de § 4º de indicação para a exe- acrescido pela 2006-CN cução deverá ser aprova- Resolução nº 2 da pela maioria da banca- de 2025-CN. da, vedada a individualização. Resolução art. 48-A, As indicações somente Dispositivo nº 1 de § 5º, caput poderão contemplar co- acrescido pela 2006-CN mo beneficiário entidade Resolução nº 2 privada que atenda aos de 2025-CN. seguintes requisitos, sem prejuízo de outros contidos nas leis de diretrizes orçamentárias:
 
 244 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 48-A, ter sede em funcionamen- D i s p o s i t i v o nº 1 de § 5º, I to contínuo nos últimos acrescido pela 2006-CN 3 (três) anos; Resolução nº 2 de 2025-CN. Resolução art. 48-A, ter comprovada capacida- Dispositivo nº 1 de § 5º, II de gerencial, técnica e acrescido pela 2006-CN operacional, com corpo Resolução nº 2 técnico próprio, para de 2025-CN. atuar no Estado favoreci- do e na área a que se refe- re a programação orça- mentária decorrente da
+Resolução art. 48-A, ter sede em funcionamen- D i s p o s i t i v o nº 1 de § 5º, I to contínuo nos últimos acrescido pela 2006-CN 3 (três) anos; Resolução nº 2 de 2025-CN. Resolução art. 48-A, ter comprovada capacida- Dispositivo nº 1 de § 5º, II de gerencial, técnica e acrescido pela 2006-CN operacional, com corpo Resolução nº 2 técnico próprio, para de 2025-CN. atuar no Estado favorecido e na área a que se refere a programação orçamentária decorrente da
 
 emenda parlamentar; Resolução art. 48-A, ter prestações de contas Dispositivo nº 1 de § 5º, III aprovadas dos recursos acrescido pela
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN anteriormente recebidos, Resolução nº 2 quando for o caso, nos de 2025-CN. prazos e nas condições estabelecidos na legis- lação, e inexistência de prestação de contas rejei- tada; e Resolução art. 48-A, comprometer-se a dispo- Dispositivo nº 1 de § 5º, IV nibilizar ao cidadão, em acrescido pela 2006-CN seu sítio eletrônico ou, na Resolução nº 2 falta deste, em sua sede, de 2025-CN. consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamen- to da aplicação dos recur- sos.
+Quadro 2023 > 2025 Quadro 2023 > 2025 2006-CN anteriormente recebidos, Resolução nº 2 quando for o caso, nos de 2025-CN. prazos e nas condições estabelecidos na legislação, e inexistência de prestação de contas rejeitada; e Resolução art. 48-A, comprometer-se a dispo- Dispositivo nº 1 de § 5º, IV nibilizar ao cidadão, em acrescido pela 2006-CN seu sítio eletrônico ou, na Resolução nº 2 falta deste, em sua sede, de 2025-CN. consulta ao extrato do convênio ou instrumento congênere, que conterá, no mínimo, o objeto, a finalidade e o detalhamento da aplicação dos recursos.
 
 Regimento Comum 245
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 49, ca- As emendas individuais As atas das bancadas esta- Alteração pro- nº 1 de put ao projeto de lei orça- duais que decidiram pela movida pela Re- 2006-CN mentária terão como indicação de emendas solução nº 1 de montante 1,2%(um intei- serão encaminhadas à 2025-CN. ro e dois décimos por CMO para publicação. cento) da receita corrente líquida prevista no proje- to encaminhado pelo Po- der Executivo, distribuí- do pela quantidade de parlamentares no exercí- cio do mandato. Resolução a r t . 4 9 , Cada parlamentar poderá As atas das bancadas esta- Alteração pro- nº 1 de Parágrafo apresentar até 25 (vinte e duais que decidiram pela movida pela Re- 2006-CN único cinco) emendas ao proje- indicação de emendas solução nº 1 de
+Resolução art. 49, ca- As emendas individuais As atas das bancadas esta- Alteração pro- nº 1 de put ao projeto de lei orça- duais que decidiram pela movida pela Re- 2006-CN mentária terão como indicação de emendas solução nº 1 de montante 1,2%(um intei- serão encaminhadas à 2025-CN. ro e dois décimos por CMO para publicação. cento) da receita corrente líquida prevista no projeto encaminhado pelo Poder Executivo, distribuído pela quantidade de parlamentares no exercício do mandato. Resolução a r t . 4 9 , Cada parlamentar poderá As atas das bancadas esta- Alteração pro- nº 1 de Parágrafo apresentar até 25 (vinte e duais que decidiram pela movida pela Re- 2006-CN único cinco) emendas ao proje- indicação de emendas solução nº 1 de
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 to de lei orçamentária serão encaminhadas à 2025-CN. anual. CMO para publicação. Resolução art. 50, ca- As atas das bancadas esta- Dispositivo nº 1 de put, IV duais que decidiram pela acrescido pela 2006-CN indicação de emendas Resolução nº 1 serão encaminhadas à de 2025-CN. CMO para publicação. Resolução art. 50, ca- no caso de destinarem Dispositivo nº 1 de put, V recursos para ações e ser- acrescido pela 2006-CN viços públicos de saúde, Resolução nº 2 observar a vedação de de 2025-CN. custeio de despesas com pessoal e encargos sociais relativos a ativos, inativos e pensionistas, constante do art. 166, § 10, e do art. 166-A, § 1º, inciso I, da Constituição Federal. Resolução art. 50-A, As indicações serão feitas Dispositivo nº 1 de caput pelos parlamentares auto- acrescido pela 2006-CN res das emendas conten- Resolução nº 2 do, no mínimo, os benefi- de 2025-CN. ciários, os objetos e a or- dem de prioridade em sistema disponibilizado pelo Poder Executivo.
+Quadro 2023 > 2025 Quadro 2023 > 2025 to de lei orçamentária serão encaminhadas à 2025-CN. anual. CMO para publicação. Resolução art. 50, ca- As atas das bancadas esta- Dispositivo nº 1 de put, IV duais que decidiram pela acrescido pela 2006-CN indicação de emendas Resolução nº 1 serão encaminhadas à de 2025-CN. CMO para publicação. Resolução art. 50, ca- no caso de destinarem Dispositivo nº 1 de put, V recursos para ações e ser- acrescido pela 2006-CN viços públicos de saúde, Resolução nº 2 observar a vedação de de 2025-CN. custeio de despesas com pessoal e encargos sociais relativos a ativos, inativos e pensionistas, constante do art. 166, § 10, e do art. 166-A, § 1º, inciso I, da Constituição Federal. Resolução art. 50-A, As indicações serão feitas Dispositivo nº 1 de caput pelos parlamentares auto- acrescido pela 2006-CN res das emendas conten- Resolução nº 2 do, no mínimo, os benefi- de 2025-CN. ciários, os objetos e a ordem de prioridade em sistema disponibilizado pelo Poder Executivo.
 
 246 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 50-A, A indicação de beneficiá- Dispositivo nº 1 de § 1º rios de que trata o caput acrescido pela 2006-CN deverá observar o dispos- Resolução nº 2 to no art. 166, § 9º, da de 2025-CN. Constituição Federal, no tocante à destinação obrigatória de, pelo me- nos, 50% (cinquenta por cento) dos valores para ações e serviços públicos de saúde. Resolução art. 50-A, No caso das emendas in- Dispositivo nº 1 de § 2º dividuais na modalidade acrescido pela 2006-CN transferência com finali- Resolução nº 2 dade definida, quando da de 2025-CN.
+Resolução art. 50-A, A indicação de beneficiá- Dispositivo nº 1 de § 1º rios de que trata o caput acrescido pela 2006-CN deverá observar o dispos- Resolução nº 2 to no art. 166, § 9º, da de 2025-CN. Constituição Federal, no tocante à destinação obrigatória de, pelo menos, 50% (cinquenta por cento) dos valores para ações e serviços públicos de saúde. Resolução art. 50-A, No caso das emendas in- Dispositivo nº 1 de § 2º dividuais na modalidade acrescido pela 2006-CN transferência com finali- Resolução nº 2 dade definida, quando da de 2025-CN.
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 indicação de beneficiário, poderão ser associadas indicações de diferentes parlamentares para o mesmo plano de traba- lho. Resolução art. 50-A, No caso das emendas in- Dispositivo nº 1 de § 3º dividuais na modalidade acrescido pela 2006-CN transferência especial, Resolução nº 2 quando da indicação de de 2025-CN. beneficiário, o autor da
+Quadro 2023 > 2025 Quadro 2023 > 2025 indicação de beneficiário, poderão ser associadas indicações de diferentes parlamentares para o mesmo plano de trabalho. Resolução art. 50-A, No caso das emendas in- Dispositivo nº 1 de § 3º dividuais na modalidade acrescido pela 2006-CN transferência especial, Resolução nº 2 quando da indicação de de 2025-CN. beneficiário, o autor da
 
 emenda deverá: Resolução art. 50-A, informar o objeto, com Dispositivo nº 1 de § 3º, I destinação preferencial acrescido pela 2006-CN para obras inacabadas de Resolução nº 2 sua autoria, conforme de 2025-CN. disposto no art. 7º da Lei Complementar nº 210, de 25 de novembro de 2024; Resolução art. 50-A, observar os valores míni- Dispositivo nº 1 de § 3º, II mos estabelecidos pelo acrescido pela 2006-CN Poder Executivo para ca- Resolução nº 2 da objeto. de 2025-CN.
 
@@ -6386,29 +6386,29 @@ Norma Dispositivo Texto consolidado Texto alterado durante Observação em janei
 
 Resolução art. 53, § 1º O limite financeiro de (Revogado) Dispositivo revo- nº 1 de que trata o inciso IV não gado pela Reso- 2006-CN poderá ser superior ao lução nº 1 de valor total das emendas 2025-CN. de que tratam os § 11 e
 
-**§ 12** do art. 166 da Cons- tituição Federal e não se aplica às emendas elabo- radas nos termos dos inci- sos I e II do art. 144. Resolução art. 53, § 2º, Dos valores previstos no (Revogado) Dispositivo revo- nº 1 de caput § 1º: gado pela Reso- 2006-CN lução nº 1 de 2025-CN. Resolução art. 53, § 2º, pelo menos 50% das indi- (Revogado) Dispositivo revo-
+**§ 12** do art. 166 da Constituição Federal e não se aplica às emendas elaboradas nos termos dos incisos I e II do art. 144. Resolução art. 53, § 2º, Dos valores previstos no (Revogado) Dispositivo revo- nº 1 de caput § 1º: gado pela Reso- 2006-CN lução nº 1 de 2025-CN. Resolução art. 53, § 2º, pelo menos 50% das indi- (Revogado) Dispositivo revo-
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 nº 1 de I cações realizadas pelo gado pela Reso- 2006-CN Relator-Geral deverão ser lução nº 1 de executados em ações e 2025-CN. serviços públicos de saú- de, educação e de assistên- cia social. Resolução art. 69-A, O Relator-Geral poderá (Revogado) Dispositivo revo- nº 1 de caput realizar indicações para gado pela Reso- 2006-CN execução das progra- lução nº 1 de mações a que se refere o 2025-CN. inciso IV do art. 53, oriundas exclusivamente de indicações cadastradas por parlamentares, as quais podem ser funda- mentadas em demandas apresentadas por agentes públicos ou por represen- tantes da sociedade civil.
+Quadro 2023 > 2025 Quadro 2023 > 2025 nº 1 de I cações realizadas pelo gado pela Reso- 2006-CN Relator-Geral deverão ser lução nº 1 de executados em ações e 2025-CN. serviços públicos de saúde, educação e de assistência social. Resolução art. 69-A, O Relator-Geral poderá (Revogado) Dispositivo revo- nº 1 de caput realizar indicações para gado pela Reso- 2006-CN execução das progra- lução nº 1 de mações a que se refere o 2025-CN. inciso IV do art. 53, oriundas exclusivamente de indicações cadastradas por parlamentares, as quais podem ser fundamentadas em demandas apresentadas por agentes públicos ou por representantes da sociedade civil.
 
 248 Regimento Comum
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 69-A, As indicações e as solici- (Revogado) Dispositivo revo- nº 1 de § 1º tações que as fundamen- gado pela Reso- 2006-CN taram, referidas no caput, lução nº 1 de serão publicadas indivi- 2025-CN. dualmente e disponibili- zadas em relatório em sí- tio eletrônico pela CMO e encaminhadas ao Poder Executivo. Resolução art. 69-A, As indicações somente (Revogado) Dispositivo revo- nº 1 de § 2º poderão ser feitas quando gado pela Reso- 2006-CN compatíveis com o plano lução nº 1 de plurianual e com a lei de 2025-CN. diretrizes orçamentárias, e estiverem de acordo
+Resolução art. 69-A, As indicações e as solici- (Revogado) Dispositivo revo- nº 1 de § 1º tações que as fundamen- gado pela Reso- 2006-CN taram, referidas no caput, lução nº 1 de serão publicadas indivi- 2025-CN. dualmente e disponibilizadas em relatório em sítio eletrônico pela CMO e encaminhadas ao Poder Executivo. Resolução art. 69-A, As indicações somente (Revogado) Dispositivo revo- nº 1 de § 2º poderão ser feitas quando gado pela Reso- 2006-CN compatíveis com o plano lução nº 1 de plurianual e com a lei de 2025-CN. diretrizes orçamentárias, e estiverem de acordo
 
 Quadro 2023 > 2025 Quadro 2023 > 2025 com a legislação aplicável à política pública a ser atendida. Resolução art. 69-A, As indicações do Relator- (Revogado) Dispositivo revo- nº 1 de § 3º, caput Geral das programações gado pela Reso- 2006-CN referidas no caput, obede- lução nº 1 de cerão, em relação ao va- 2025-CN. lor previsto no § 1º, do
 
-art. 53, a seguinte pro- porção: Resolução art. 69-A, até 5% oriundas de indi- (Revogado) Dispositivo revo- nº 1 de § 3º, I cações conjuntas do Rela- gado pela Reso- 2006-CN tor-Geral e do Presidente lução nº 1 de da CMO; 2025-CN. Resolução art. 69-A, até 7,5% oriundas de indi- (Revogado) Dispositivo revo- nº 1 de § 3º, II cações da Comissão Dire- gado pela Reso- 2006-CN tora do Senado Federal, lução nº 1 de formalizadas pelo respec- 2025-CN. tivo Presidente ao Rela- tor-Geral; Resolução art. 69-A, até 7,5% oriundas de indi- (Revogado) Dispositivo revo- nº 1 de § 3º, III cações da Comissão Dire- gado pela Reso- 2006-CN tora da Câmara dos Depu- lução nº 1 de tados, formalizadas pelo 2025-CN. respectivo Presidente ao Relator-Geral;
+art. 53, a seguinte proporção: Resolução art. 69-A, até 5% oriundas de indi- (Revogado) Dispositivo revo- nº 1 de § 3º, I cações conjuntas do Rela- gado pela Reso- 2006-CN tor-Geral e do Presidente lução nº 1 de da CMO; 2025-CN. Resolução art. 69-A, até 7,5% oriundas de indi- (Revogado) Dispositivo revo- nº 1 de § 3º, II cações da Comissão Dire- gado pela Reso- 2006-CN tora do Senado Federal, lução nº 1 de formalizadas pelo respec- 2025-CN. tivo Presidente ao Relator-Geral; Resolução art. 69-A, até 7,5% oriundas de indi- (Revogado) Dispositivo revo- nº 1 de § 3º, III cações da Comissão Dire- gado pela Reso- 2006-CN tora da Câmara dos Depu- lução nº 1 de tados, formalizadas pelo 2025-CN. respectivo Presidente ao Relator-Geral;
 
 Regimento Comum 249
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução art. 69-A, até 23,33% oriundas de (Revogado) Dispositivo revo- nº 1 de § 3º, IV indicações cadastradas gado pela Reso- 2006-CN pelos senadores, obede- lução nº 1 de cendo a proporcionalida- 2025-CN. de partidária e cabendo ao líder do partido a for- malização ao Relator-Ge- ral; e Resolução art. 69-A, até 56,66% oriundas de (Revogado) Dispositivo revo- nº 1 de § 3º, V indicações cadastradas gado pela Reso- 2006-CN pelos deputados, obede- lução nº 1 de cendo a proporcionalida- 2025-CN. de partidária e cabendo ao líder do partido a for- malização ao Relator-Ge-
+Resolução art. 69-A, até 23,33% oriundas de (Revogado) Dispositivo revo- nº 1 de § 3º, IV indicações cadastradas gado pela Reso- 2006-CN pelos senadores, obede- lução nº 1 de cendo a proporcionalida- 2025-CN. de partidária e cabendo ao líder do partido a formalização ao Relator-Ge- ral; e Resolução art. 69-A, até 56,66% oriundas de (Revogado) Dispositivo revo- nº 1 de § 3º, V indicações cadastradas gado pela Reso- 2006-CN pelos deputados, obede- lução nº 1 de cendo a proporcionalida- 2025-CN. de partidária e cabendo ao líder do partido a formalização ao Relator-Ge-
 
 Quadro 2023 > 2025 Quadro 2023 > 2025 ral. Resolução Anexo 1 - Anexo 1 acrescido Anexo acrescido nº 1 de A p r e s e n - pela Resolução 2006-CN tação De nº 2 de 2025-
 
-Emendas CN. De Co- missão Per- manente Ao PLOA Resolução Anexo 2 - Anexo 2 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Progra- nº 2 de 2025- mação De CN.
+Emendas CN. De Comissão Permanente Ao PLOA Resolução Anexo 2 - Anexo 2 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Progra- nº 2 de 2025- mação De CN.
 
 Emenda De Comissão Permanente Resolução Anexo 3 - Anexo 3 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Progra- nº 2 de 2025- mação De CN.
 
@@ -6420,15 +6420,15 @@ Norma Dispositivo Texto consolidado Texto alterado durante Observação em janei
 
 Resolução Anexo 4 - Anexo 4 acrescido Anexo acrescido nº 1 de Indicação pela Resolução 2006-CN De Benefi- nº 2 de 2025- ciários De CN.
 
-Emendas De Co- missão Per- manente Resolução Anexo 5 - Anexo 5 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Indi- nº 2 de 2025- cação De CN. Beneficiá- rios De
+Emendas De Comissão Permanente Resolução Anexo 5 - Anexo 5 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Indi- nº 2 de 2025- cação De CN. Beneficiários De
 
 Emendas
 
-Quadro 2023 > 2025 Quadro 2023 > 2025 De Co- missão Per- manente Resolução Anexo 6 - Anexo 6 acrescido Anexo acrescido nº 1 de A p r e s e n - pela Resolução 2006-CN tação De nº 2 de 2025-
+Quadro 2023 > 2025 Quadro 2023 > 2025 De Comissão Permanente Resolução Anexo 6 - Anexo 6 acrescido Anexo acrescido nº 1 de A p r e s e n - pela Resolução 2006-CN tação De nº 2 de 2025-
 
 Emendas CN. De Bancada Estadual Ao PLOA Resolução Anexo 7 - Anexo 7 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Progra- nº 2 de 2025- mação De CN.
 
-Emenda De Bancada Es- tadual Resolução Anexo 8 - Anexo 8 acrescido Anexo acrescido nº 1 de Indicação pela Resolução 2006-CN De Benefi- nº 2 de 2025- ciários De CN.
+Emenda De Bancada Estadual Resolução Anexo 8 - Anexo 8 acrescido Anexo acrescido nº 1 de Indicação pela Resolução 2006-CN De Benefi- nº 2 de 2025- ciários De CN.
 
 Emendas De Bancada Estadual
 
@@ -6436,7 +6436,7 @@ Regimento Comum 251
 
 Norma Dispositivo Texto consolidado Texto alterado durante Observação em janeiro de 2023 a 57ª Legislatura
 
-Resolução Anexo 9 - Anexo 9 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Indi- nº 2 de 2025- cação De CN. Beneficiá- rios De
+Resolução Anexo 9 - Anexo 9 acrescido Anexo acrescido nº 1 de A l t e r a ç ã o pela Resolução 2006-CN De Indi- nº 2 de 2025- cação De CN. Beneficiários De
 
 Emendas De Bancada Estadual
 
@@ -6454,7 +6454,7 @@ Regimento Comum 253
 
 A
 
-ABERTURA DA SESSÃO - art. 28; art. 29; ver SESSÃO CONJUNTA. ABERTURA DA SESSÃO LEGISLATIVA - art. 1º, I; art. 55, parágrafo único; art. 57; ver INAUGURAÇÃO DA SESSÃO LEGISLATIVA. ADIAMENTO DE DISCUSSÃO - art. 40. ADIAMENTO DE VOTAÇÃO - art. 40. APOIAMENTO: • contra inadmissibilidade de emendas - art. 11, §2º; • destaque de emenda à matéria orçamentária - art. 132, Res. nº 1/2006 - CN; • verificação de quórum durante apreciação de matéria orça- mentária - art. 135, Res. nº 1/2006 - CN; • verificação de votação de matéria orçamentária - art. 137, Res. nº 1/2006 - CN.
+ABERTURA DA SESSÃO - art. 28; art. 29; ver SESSÃO CONJUNTA. ABERTURA DA SESSÃO LEGISLATIVA - art. 1º, I; art. 55, parágrafo único; art. 57; ver INAUGURAÇÃO DA SESSÃO LEGISLATIVA. ADIAMENTO DE DISCUSSÃO - art. 40. ADIAMENTO DE VOTAÇÃO - art. 40. APOIAMENTO: • contra inadmissibilidade de emendas - art. 11, §2º; • destaque de emenda à matéria orçamentária - art. 132, Res. nº 1/2006 - CN; • verificação de quórum durante apreciação de matéria orçamentária - art. 135, Res. nº 1/2006 - CN; • verificação de votação de matéria orçamentária - art. 137, Res. nº 1/2006 - CN.
 
 Índice Remissivo Índice Remissivo ALTERAÇÃO DO REGIMENTO COMUM – art. 128; ver REFORMA DO REGIMENTO COMUM. ANAIS - art. 147, parágrafo único. APROVAÇÃO DE PROPOSIÇÃO: - art. 52; art. 134; • promulgação: - art. 52, parágrafo único; ■ da proposta de Emenda à Constituição - art. 85; ■ de projeto de resolução - art. 122. • sanção - art. 53; art. 139. ARQUIVAMENTO DE PROPOSIÇÃO - art. 16, parágrafo único. ATA: • publicação - art. 30, §1º; • retificação - art. 30, §2º;
 
@@ -6466,7 +6466,7 @@ art. 10-B; art. 23, I; art. 27, caput; art. 29, §2º; art. 30, §2º; art.
 
 Índice Remissivo Índice Remissivo 34, parágrafo único; art. 42, caput; art. 52, parágrago único;
 
-art. 132, caput; ver PRESIDENTE DO CONGRESSO NACIO- NAL. • 1º Secretário - art. 30, caput; art. 58; art. 65; ver PRIMEIRO SECRETÁRIO DO CONGRESSO NACIONAL. AVULSOS: • delegação legislativa - art. 119, §1º; art. 120; art. 121, parágrafo único; • matérias constantes da Ordem do Dia - art. 33; • matéria vetada - art. 106; • parecer de comissão mista - art. 18; • reforma do regimento comum - art. 128, §2º.
+art. 132, caput; ver PRESIDENTE DO CONGRESSO NACIONAL. • 1º Secretário - art. 30, caput; art. 58; art. 65; ver PRIMEIRO SECRETÁRIO DO CONGRESSO NACIONAL. AVULSOS: • delegação legislativa - art. 119, §1º; art. 120; art. 121, parágrafo único; • matérias constantes da Ordem do Dia - art. 33; • matéria vetada - art. 106; • parecer de comissão mista - art. 18; • reforma do regimento comum - art. 128, §2º.
 
 Regimento Comum 255
 
@@ -6486,13 +6486,13 @@ parágrafo único; • assessoramento - art. 145; • ata de reunião - art. 19;
 
 256 Regimento Comum
 
-• despesas administrativas - art. 150; • eleição da Mesa- art. 10, § 2º; • emendas: art. 11; ■ inadmissibilidade - art. 11, §1º; ■ prazo de apresentação - art. 11, caput; ver também art. 4º da Res. nº 1/2002-CN. • instalação - art. 10, § 2º; • parecer: - arts. 13 a 18; ■ arquivamento - art. 16, parágrafo único; ■ conclusão - art. 16; ■ em Plenário - art. 20; ■ sobre a proposta de delegação legislativa - art. 119, §§1º e 2º; art. 121; art. 124; ■ sobre emendas - art. 17; art. 121; art. 143, III. • prazo para apresentação de emendas: ■ medida provisória - art. 4º da Res. nº 1/2002; ■ matéria orçamentária - art. 82, III, VIII; art. 92, IV, VI; art. 105, IV, VI; art. 112, II; art. 116, II; art. 120, III, da Res. nº 1/2006 - CN; ■ regra geral - art. 11, §1º. • quórum: ■ abertura da reunião - art. 12; ■ deliberação e aprovação - art. 14, caput. • recurso contra inadmissibilidade de emenda: ■ prazo - art. 11, §2º; ■ votação - art. 11, §3º. • redação final - art. 51, caput; • secretaria - art. 10, §2º; • substitutivo - art. 16; art. 49, §4º. COMISSÃO MISTA DE ASSUNTOS RELACIONADOS À COMUNI- DADE DOS PAÍSES DE LÍNGUA PORTUGUESA (CMCPLP) - Res. nº 2/2014-CN.
+• despesas administrativas - art. 150; • eleição da Mesa- art. 10, § 2º; • emendas: art. 11; ■ inadmissibilidade - art. 11, §1º; ■ prazo de apresentação - art. 11, caput; ver também art. 4º da Res. nº 1/2002-CN. • instalação - art. 10, § 2º; • parecer: - arts. 13 a 18; ■ arquivamento - art. 16, parágrafo único; ■ conclusão - art. 16; ■ em Plenário - art. 20; ■ sobre a proposta de delegação legislativa - art. 119, §§1º e 2º; art. 121; art. 124; ■ sobre emendas - art. 17; art. 121; art. 143, III. • prazo para apresentação de emendas: ■ medida provisória - art. 4º da Res. nº 1/2002; ■ matéria orçamentária - art. 82, III, VIII; art. 92, IV, VI; art. 105, IV, VI; art. 112, II; art. 116, II; art. 120, III, da Res. nº 1/2006 - CN; ■ regra geral - art. 11, §1º. • quórum: ■ abertura da reunião - art. 12; ■ deliberação e aprovação - art. 14, caput. • recurso contra inadmissibilidade de emenda: ■ prazo - art. 11, §2º; ■ votação - art. 11, §3º. • redação final - art. 51, caput; • secretaria - art. 10, §2º; • substitutivo - art. 16; art. 49, §4º. COMISSÃO MISTA DE ASSUNTOS RELACIONADOS À COMUNIDADE DOS PAÍSES DE LÍNGUA PORTUGUESA (CMCPLP) - Res. nº 2/2014-CN.
 
-Índice Remissivo Índice Remissivo COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTE- LIGÊNCIA (CCAI) - Res. nº 2/2013-CN.
+Índice Remissivo Índice Remissivo COMISSÃO MISTA DE CONTROLE DAS ATIVIDADES DE INTELIGÊNCIA (CCAI) - Res. nº 2/2013-CN.
 
 Regimento Comum 257
 
-COMISSÃO MISTA DE MEDIDA PROVISÓRIA (CMMPV): - Res. nº 1/2002 - CN; • composição - art. 2º, §2º; • extinção - art. 11, §3º; • parecer - art. 5º; • prazo de emendas - art. 4º, caput; • presidência - art. 3º; • relatoria - art. 3º, §1º. COMISSÃO MISTA DE PLANOS, ORÇAMENTOS PÚBLICOS E FIS- CALIZAÇÃO (CMO): - Res. nº 1/2006 - CN; • apreciação das contas - art. 115; art. 116; • competência - art. 2º; • composição - art. 5º; art. 12; • eleição da Mesa - art. 10; art. 12; • prazo para indicação - art. 7º, caput; • vedação de designação - art. 7º, §1º; • vedação à apreciação de matérias - art. 11. COMISSÃO MISTA ESPECIAL - art. 10-B. COMISSÃO MISTA PERMANENTE SOBRE MUDANÇAS CLIMÁTI- CAS (CMMC) - Res. nº 4/2008-CN. COMISSÃO MISTA REPRESENTATIVA DO CONGRESSO NACIO- NAL NO FÓRUM INTERPARLAMENTAR DAS AMÉRICAS (FIPA) - Res. nº 2/2007-CN. COMISSÃO PARLAMENTAR MISTA DE INQUÉRITO (CPMI): - art. 21; • criação (requisitos) - art. 21, caput; • proporcionalidade partidária - art. 21, parágrafo único. COMISSÃO REPRESENTATIVA DO CONGRESSO NACIONAL (CRCN) - Res. nº 3/1990-CN.
+COMISSÃO MISTA DE MEDIDA PROVISÓRIA (CMMPV): - Res. nº 1/2002 - CN; • composição - art. 2º, §2º; • extinção - art. 11, §3º; • parecer - art. 5º; • prazo de emendas - art. 4º, caput; • presidência - art. 3º; • relatoria - art. 3º, §1º. COMISSÃO MISTA DE PLANOS, ORÇAMENTOS PÚBLICOS E FISCALIZAÇÃO (CMO): - Res. nº 1/2006 - CN; • apreciação das contas - art. 115; art. 116; • competência - art. 2º; • composição - art. 5º; art. 12; • eleição da Mesa - art. 10; art. 12; • prazo para indicação - art. 7º, caput; • vedação de designação - art. 7º, §1º; • vedação à apreciação de matérias - art. 11. COMISSÃO MISTA ESPECIAL - art. 10-B. COMISSÃO MISTA PERMANENTE SOBRE MUDANÇAS CLIMÁTICAS (CMMC) - Res. nº 4/2008-CN. COMISSÃO MISTA REPRESENTATIVA DO CONGRESSO NACIONAL NO FÓRUM INTERPARLAMENTAR DAS AMÉRICAS (FIPA) - Res. nº 2/2007-CN. COMISSÃO PARLAMENTAR MISTA DE INQUÉRITO (CPMI): - art. 21; • criação (requisitos) - art. 21, caput; • proporcionalidade partidária - art. 21, parágrafo único. COMISSÃO REPRESENTATIVA DO CONGRESSO NACIONAL (CRCN) - Res. nº 3/1990-CN.
 
 Índice Remissivo Índice Remissivo COMISSÃO PERMANENTE MISTA DE COMBATE À VIOLÊNCIA CONTRA A MULHER (CMCVM): - Res. nº 1/2014-CN. • competência - art. 7º;
 
@@ -6508,7 +6508,7 @@ DATA NACIONAL - art. 1º, §1º. DECLARAÇÃO DE VOTO - art. 45, caput. DELEGAÇ
 
 Regimento Comum 259
 
-• insubsistência - art. 127; • parecer da comissão mista: - art. 119, §§ 1º e 2º; art. 124; ■ prazo - art. 119, §2º; art. 124. • promulgação - art. 122; art. 123; • vedações - art. 117; • votação - art. 128. DELIBERAÇÃO: - art. 43; • ausência de quórum - art. 35; • processamento da votação - art. 49; • rejeição - art. 43, §1º; • sobrestamento - art. 106, §3º; • votação nominal - art. 46; • votação secreta - art. 47; • votação simbólica - art. 45, caput. DESTAQUE: • deliberação do Plenário: - art. 49, §1º; ■ dispensa para requerimento de bancada (veto) - art. 106-D, caput; ■ dispensa para requerimento de bancada (matéria orçamentá- ria) - art. 132-A, Res. nº 1/2006-CN. • matéria orçamentária - art. 132 e 132-A, Res. nº 1/2006-CN; • para apreciação no painel eletrônico - art. 106-D; • requerimento - art. 50; • requerimento de bancada de partido (independente de delibe- ração Plenária): ■ matéria orçamentária - art. 132-A, Res. nº 1/2006-CN. ■ veto – 106-D; • veto: - art. 106-D; ■ apreciação em painel eletrônico - art. 106-D, caput e §3º; ■ dispositivos individuais ou conexos - art. 106-D, caput; ■ duplicação da quantidade de destaques - art. 106-D, §2º;
+• insubsistência - art. 127; • parecer da comissão mista: - art. 119, §§ 1º e 2º; art. 124; ■ prazo - art. 119, §2º; art. 124. • promulgação - art. 122; art. 123; • vedações - art. 117; • votação - art. 128. DELIBERAÇÃO: - art. 43; • ausência de quórum - art. 35; • processamento da votação - art. 49; • rejeição - art. 43, §1º; • sobrestamento - art. 106, §3º; • votação nominal - art. 46; • votação secreta - art. 47; • votação simbólica - art. 45, caput. DESTAQUE: • deliberação do Plenário: - art. 49, §1º; ■ dispensa para requerimento de bancada (veto) - art. 106-D, caput; ■ dispensa para requerimento de bancada (matéria orçamentária) - art. 132-A, Res. nº 1/2006-CN. • matéria orçamentária - art. 132 e 132-A, Res. nº 1/2006-CN; • para apreciação no painel eletrônico - art. 106-D; • requerimento - art. 50; • requerimento de bancada de partido (independente de deliberação Plenária): ■ matéria orçamentária - art. 132-A, Res. nº 1/2006-CN. ■ veto – 106-D; • veto: - art. 106-D; ■ apreciação em painel eletrônico - art. 106-D, caput e §3º; ■ dispositivos individuais ou conexos - art. 106-D, caput; ■ duplicação da quantidade de destaques - art. 106-D, §2º;
 
 Índice Remissivo Índice Remissivo ■ encaminhamento de votação - art. 106-D, §3º; ■ inadmissibilidade (sobreposição de lideranças) - art. 106-D,
 
@@ -6626,9 +6626,9 @@ PARECER: • CCJ: ■ atualização de projeto de lei de código - art. 139-A, �
 
 Regimento Comum 269
 
-• apresentação de emenda perante a comissão mista (regra geral) - art. 11, caput; • apresentação de emenda perante a CMMPV - art. 4º, Res. nº 1/2002-CN; • apresentação de emenda a matéria orçamentária - Res. nº 1/2006-CN; • delegação legislativa: ■ convocação da sessão conjunta para discutir delegação legis- lativa - art. 120; ■ dar conhecimento ao Congresso Nacional da solicitação do Presidente da República - art. 119, caput; ■ elaboração de lei delegada - art. 119, § 2º; ■ elaboração de lei delegada (descumprimento) - art. 127; ■ parecer da comissão mista sobre projeto de lei delegada -
+• apresentação de emenda perante a comissão mista (regra geral) - art. 11, caput; • apresentação de emenda perante a CMMPV - art. 4º, Res. nº 1/2002-CN; • apresentação de emenda a matéria orçamentária - Res. nº 1/2006-CN; • delegação legislativa: ■ convocação da sessão conjunta para discutir delegação legislativa - art. 120; ■ dar conhecimento ao Congresso Nacional da solicitação do Presidente da República - art. 119, caput; ■ elaboração de lei delegada - art. 119, § 2º; ■ elaboração de lei delegada (descumprimento) - art. 127; ■ parecer da comissão mista sobre projeto de lei delegada -
 
-art. 124; ■ parecer sobre emendas ao projeto de resolução de delegação legislativa - art. 121, caput; ■ promulgação de projeto de resolução de delegação legislativa - art. 122; ■ remessa à comissão mista de projeto elaborado pelo Presi- dente da República - art. 124. • envio de projetos aprovados à sanção presidencial - art. 139; • inclusão na pauta de matéria não relatada no prazo regimental – art. 20; art. 100; • projeto de comissão mista: ■ discussão em primeiro turno - art. 143, I; ■ discussão em segundo turno - art. 143, VI. • publicação de avulsos das matérias constantes da ordem do dia - art. 33; • redação final - art. 51, caput; • reforma do regimento comum: ■ parecer sobre emendas - art. 129; ■ parecer sobre PRN (iniciativa de parlamentares) - art. 128,
+art. 124; ■ parecer sobre emendas ao projeto de resolução de delegação legislativa - art. 121, caput; ■ promulgação de projeto de resolução de delegação legislativa - art. 122; ■ remessa à comissão mista de projeto elaborado pelo Presidente da República - art. 124. • envio de projetos aprovados à sanção presidencial - art. 139; • inclusão na pauta de matéria não relatada no prazo regimental – art. 20; art. 100; • projeto de comissão mista: ■ discussão em primeiro turno - art. 143, I; ■ discussão em segundo turno - art. 143, VI. • publicação de avulsos das matérias constantes da ordem do dia - art. 33; • redação final - art. 51, caput; • reforma do regimento comum: ■ parecer sobre emendas - art. 129; ■ parecer sobre PRN (iniciativa de parlamentares) - art. 128,
 
 Índice Remissivo Índice Remissivo
 
@@ -6670,7 +6670,7 @@ Regimento Comum 273
 
 PROJETO DE LEI DELEGADA: - arts. 116 a 127; ver DELEGAÇÃO LEGISLATIVA. PROJETO DE LEI ORÇAMENTÁRIA - Res. nº 1/2006-CN.
 
-Índice Remissivo Índice Remissivo PROJETO DE RESOLUÇÃO DO CONGRESSO NACIONAL (PRN): • delegação legislativa - arts. 116 a 127; ver DELEGAÇÃO LE- GISLATIVA;
+Índice Remissivo Índice Remissivo PROJETO DE RESOLUÇÃO DO CONGRESSO NACIONAL (PRN): • delegação legislativa - arts. 116 a 127; ver DELEGAÇÃO LEGISLATIVA;
 
 274 Regimento Comum
 
@@ -6678,7 +6678,7 @@ PROJETO DE LEI DELEGADA: - arts. 116 a 127; ver DELEGAÇÃO LEGISLATIVA. PROJETO
 
 PROMULGAÇÃO - art. 52, parágrafo único. PROMULGAÇÃO DE EMENDA À CONSTITUIÇÃO: • promulgação pelas Mesas da CD e do SF - art. 85; • sessão solene - art. 1º, III. PROPORCIONALIDADE PARTIDÁRIA: • composição de comissão mista - art. 10, caput; • composição de CPMI - art. 21, parágrafo único; • destaque (veto) - art. 106-D; • rodízio bancadas minoritárias - art. 10-A. PRORROGAÇÃO DE SESSÃO CONJUNTA: • decisão do Plenário: - art. 23, caput; ■ discussão e encaminhamento (inadmissibilidade) - art. 23,
 
-**§4º.** • interrupção de orador - art. 23, § 1º; • nova solicitação - art. 23, § 3º; • prazo fixo - art. 23, § 2º; • proposta do presidente - art. 23, I; • requerimento de congressista - art. 23, II; • votação em andamento - art. 22, parágrafo único. PUBLICAÇÃO DAS SESSÕES E REUNIÕES DO CONGRESSO NACIO- NAL - art. 144.
+**§4º.** • interrupção de orador - art. 23, § 1º; • nova solicitação - art. 23, § 3º; • prazo fixo - art. 23, § 2º; • proposta do presidente - art. 23, I; • requerimento de congressista - art. 23, II; • votação em andamento - art. 22, parágrafo único. PUBLICAÇÃO DAS SESSÕES E REUNIÕES DO CONGRESSO NACIONAL - art. 144.
 
 Índice Remissivo Índice Remissivo Q
 
@@ -6698,13 +6698,13 @@ RECEPÇÃO DE CHEFE DE ESTADO ESTRANGEIRO: - arts. 68 a 71; • comissão de rec
 
 276 Regimento Comum
 
-RECURSO: • contra inadmissibilidade de emenda - art. 11, § 2º; • em questão de ordem - art. 132, § 1º. REDAÇÃO DO VENCIDO: • projeto de comissão mista - art. 143, caput, V e VI. REDAÇÃO FINAL • comissão mista - art. 51, caput; • discussão e votação - art. 51, § 1º; • dispensa - art. 51, § 2º;. • prazo - art. 51, caput. REFORMA DO REGIMENTO COMUM: - arts. 128 a 130; • discussão: art. 128, § 4º; • iniciativa - art. 128, I e II; • parecer: ■ das Mesas do SF e da CD para PRN de iniciativa parlamentar - art. 128, §3º; ■ sobre as emendas - art. 129; ■ único das Mesas do SF e da CD -art. 130. • sessão conjunta - art. 1º, XI; art. 128, §1º; • votação da matéria - art. 129. REGIMENTO COMUM: • casos omissos - art. 151; • questão de ordem - art. 131, caput; • reforma - art. 1º, XI; arts. 128 a 130 (ver REFORMA DO REGI- MENTO COMUM); • uso subsidiário dos RISF e RICD - art. 151. REGIMENTO INTERNO DA CÂMARA DOS DEPUTADOS (RICD): • constituição de representação partidária - art. 4º, § 6º; • maioria e minoria (definição) - art. 4º, §6º; • uso subsidiário - art. 151.
+RECURSO: • contra inadmissibilidade de emenda - art. 11, § 2º; • em questão de ordem - art. 132, § 1º. REDAÇÃO DO VENCIDO: • projeto de comissão mista - art. 143, caput, V e VI. REDAÇÃO FINAL • comissão mista - art. 51, caput; • discussão e votação - art. 51, § 1º; • dispensa - art. 51, § 2º;. • prazo - art. 51, caput. REFORMA DO REGIMENTO COMUM: - arts. 128 a 130; • discussão: art. 128, § 4º; • iniciativa - art. 128, I e II; • parecer: ■ das Mesas do SF e da CD para PRN de iniciativa parlamentar - art. 128, §3º; ■ sobre as emendas - art. 129; ■ único das Mesas do SF e da CD -art. 130. • sessão conjunta - art. 1º, XI; art. 128, §1º; • votação da matéria - art. 129. REGIMENTO COMUM: • casos omissos - art. 151; • questão de ordem - art. 131, caput; • reforma - art. 1º, XI; arts. 128 a 130 (ver REFORMA DO REGIMENTO COMUM); • uso subsidiário dos RISF e RICD - art. 151. REGIMENTO INTERNO DA CÂMARA DOS DEPUTADOS (RICD): • constituição de representação partidária - art. 4º, § 6º; • maioria e minoria (definição) - art. 4º, §6º; • uso subsidiário - art. 151.
 
 Índice Remissivo Índice Remissivo REGIMENTO INTERNO DO SENADO FEDERAL (RISF): • constituição de representação partidária - art. 4º, § 6º;
 
 Regimento Comum 277
 
-• maioria e minoria (definição) - art. 4º, §6º; • uso subsidiário - art. 151. REJEIÇÃO DE MATÉRIA LEGISLATIVA: • conclusão de parecer - art. 16, caput; • votação simbólica - art. 45, caput; • voto contrário de uma das Casas - art. 43, § 1º; • voto pela rejeição - art. 16, parágrafo único. RELATOR • apresentação de relatório - art. 13, caput; • de Plenário - art. 20; art. 100; • designação - art. 10, § 3º; • parecer (conclusivo e fundamentado) - art. 13, parágrafo único; • uso da palavra: art. 13, caput; art. 39, §2º. REPRESENTAÇÃO BRASILEIRA NO PARLAMENTO DO MERCOSUL: - Res. nº 1/2007-CN. REQUERIMENTO (DE, PARA): • adiamento de discussão (inadmissibilidade) - art. 40; • adiamento de votação - art. 40; • destaque: ■ comum - art. 50; ■ matéria orçamentária - arts. 132 e 132-A, Res. nº 1/2006-CN; ■ veto - art. 106-D. • de bancada (veto) - art. 106-D; • de bancada (matéria orçamentária) - art. 132-A, Res. nº 1/2006- CN; • deliberação do Plenário - art. 49, §1º; ■ dispensa para requerimento de bancada (veto) - art. 106-D, caput; ■ dispensa para requerimento de bancada (matéria orçamentá- ria) - art. 132-A, Res. nº 1/2006-CN. • encerramento de discussão - art. 39, § 1º;
+• maioria e minoria (definição) - art. 4º, §6º; • uso subsidiário - art. 151. REJEIÇÃO DE MATÉRIA LEGISLATIVA: • conclusão de parecer - art. 16, caput; • votação simbólica - art. 45, caput; • voto contrário de uma das Casas - art. 43, § 1º; • voto pela rejeição - art. 16, parágrafo único. RELATOR • apresentação de relatório - art. 13, caput; • de Plenário - art. 20; art. 100; • designação - art. 10, § 3º; • parecer (conclusivo e fundamentado) - art. 13, parágrafo único; • uso da palavra: art. 13, caput; art. 39, §2º. REPRESENTAÇÃO BRASILEIRA NO PARLAMENTO DO MERCOSUL: - Res. nº 1/2007-CN. REQUERIMENTO (DE, PARA): • adiamento de discussão (inadmissibilidade) - art. 40; • adiamento de votação - art. 40; • destaque: ■ comum - art. 50; ■ matéria orçamentária - arts. 132 e 132-A, Res. nº 1/2006-CN; ■ veto - art. 106-D. • de bancada (veto) - art. 106-D; • de bancada (matéria orçamentária) - art. 132-A, Res. nº 1/2006- CN; • deliberação do Plenário - art. 49, §1º; ■ dispensa para requerimento de bancada (veto) - art. 106-D, caput; ■ dispensa para requerimento de bancada (matéria orçamentária) - art. 132-A, Res. nº 1/2006-CN. • encerramento de discussão - art. 39, § 1º;
 
 Índice Remissivo Índice Remissivo • inversão da Ordem do Dia - art. 34, parágrafo único; • preferência - art. 49, § 5; art. 50;
 
@@ -6760,7 +6760,7 @@ Regimento Comum 283
 
 § 3º; ■ parecer perante a comissão mista - art. 13, caput; ■ preferência de líder - art. 7º; ■ projeto de comissão mista - art. 143; ■ projeto de lei de código - art. 139-A; ■ redação final - art. 52, §1º; ■ reforma do regimento comum - art. 128, §§2º e 4º; art. 129; ■ veto - art. 106-A. • encaminhamento de votação - art. 49, caput; • encaminhamento de votação de requerimento: ■ preferência e destaque (inadmissibilidade) - art. 50; ■ regra geral - art. 41, caput; ■ proposta de realização de sessão secreta - art. 27, §3º. • inauguração da sessão legislativa (inadmissiblidade) - art. 55,
 
-parágrafo único; • interrupção de orador - art. 23, § 1º; art. 35, § 2º; • líder - art. 6º; art. 7º; • membro de comissão mista - art. 13, caput; • período do expediente - art. 31; • posse do Presidente e do Vice-Presidente da República (inad- missibilidade) - art. 55, parágrafo único; • Presidente da República - art. 66; • questão de ordem -art. 131, caput; • recepção de Chefe de Estado estrangeiro - art. 69, § 2º; art. 70; • relator em Plenário (prazo) - art. 39, § 2º; • relator de comissão mista - art. 13, caput; • sessão solene - art. 55, caput.
+parágrafo único; • interrupção de orador - art. 23, § 1º; art. 35, § 2º; • líder - art. 6º; art. 7º; • membro de comissão mista - art. 13, caput; • período do expediente - art. 31; • posse do Presidente e do Vice-Presidente da República (inadmissibilidade) - art. 55, parágrafo único; • Presidente da República - art. 66; • questão de ordem -art. 131, caput; • recepção de Chefe de Estado estrangeiro - art. 69, § 2º; art. 70; • relator em Plenário (prazo) - art. 39, § 2º; • relator de comissão mista - art. 13, caput; • sessão solene - art. 55, caput.
 
 V
 
@@ -6798,7 +6798,7 @@ art. 45, caput; • do presidente de comissão mista - art. 14, caput; • em se
 
 Regimento Comum 287
 
-• em branco (veto) - art. 106-C; • favorável (parecer de comissão mista) - art. 15, parágrafo único; • impedimento por interesse pessoal - art. 48; • processamento da votação: ■ em Plenário - art. 43; ■ em comissão mista sem paridade numérica - art. 14, parágra- fo único. • pelas conclusões (parecer de comissão mista) - art. 15; • vencido (parecer de comissão mista) - art. 15, caput.
+• em branco (veto) - art. 106-C; • favorável (parecer de comissão mista) - art. 15, parágrafo único; • impedimento por interesse pessoal - art. 48; • processamento da votação: ■ em Plenário - art. 43; ■ em comissão mista sem paridade numérica - art. 14, parágrafo único. • pelas conclusões (parecer de comissão mista) - art. 15; • vencido (parecer de comissão mista) - art. 15, caput.
 
 Índice Remissivo Índice Remissivo
 

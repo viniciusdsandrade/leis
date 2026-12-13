@@ -21,7 +21,7 @@ LEI N° 5.819, DE 4 DE JULHO DE 2024. Dispõe sobre a adoção de procedimento d
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica obrigada, no estado de Rondônia, a identificação do consumidor da operação nas contratações remotas de operações de crédito por pessoa idosa e a disponibilização do contrato por e- mail ou outro meio que possibilite a impressão do contrato para a devida verificação das condições pelo consumidor.
+**Art. 1°** Fica obrigada, no estado de Rondônia, a identificação do consumidor da operação nas contratações remotas de operações de crédito por pessoa idosa e a disponibilização do contrato por email ou outro meio que possibilite a impressão do contrato para a devida verificação das condições pelo consumidor.
 
 **§ 1°** Considera-se contrato de operação de crédito, para fins desta Lei, todo e qualquer tipo de contrato, serviços ou produtos na modalidade de consignação para desconto em aposentadorias, pensões, pecúlios, poupanças, contas correntes, tais como empréstimos, financiamentos, arrendamentos, hipotecas, seguros, aplicações financeiras, investimentos ou qualquer outro tipo de operação que possua natureza de crédito.
 

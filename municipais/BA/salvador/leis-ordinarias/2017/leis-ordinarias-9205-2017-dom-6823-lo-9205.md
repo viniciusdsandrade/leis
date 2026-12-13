@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "768f75bee065afed3fa4a978a4dc341b82c31b9e689b10f92d2c8d813cd559fd"
-sha256_texto: "825ca3c8512dbd6dd2f82f57ff1fed23777449576da8dca758696b8d793b6d62"
+sha256_texto: "34a8d3a0a379d944479fa1e4615ece970ca993f5861a155cc3e63823af22c88d"
 publicacao: "DOM nº 6823 de 18/04/2017"
 data_publicacao: 2017-04-18
 codigo_identificador: "DOM-6823-LO-9205"
@@ -748,7 +748,7 @@ VII - desempenhar atividades correlatas, em apoio ao desenvolvimento dos trabalh
 
 **Parágrafo único.** A Coordenação de Orçamento, Contabilidade e Prestação de Contas será compostapelas seguintes unidadessubordinadas:
 
-a) Supervisão de Orçamento e Contabilidade;  Supervisão de Prestação deContas.
+a) Supervisão de Orçamento e Contabilidade; • Supervisão de Prestação deContas.
 
 **Art. 34.** Compete à Supervisão de Orçamento e Contabilidade:
 

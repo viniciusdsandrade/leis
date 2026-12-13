@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/775/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/775/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "775"
-sha256_texto: "9948dd73a3575b1ef27c4ba621f7dfcf403892034a0622f78c15ab95d8937e9b"
+sha256_texto: "dff34700d2da92df9ba5dd5d01ab8e120eb75ac07c04bddd45a01b1aaad24d7f"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CSAR nº 10, de 29 de agosto de 1990
@@ -41,4 +41,4 @@ Preenchimento do Documento de Arrecadação de Receitas Federais - DARF para rec
 
 5 - Preenchimento:
 
-CAMPO DO DARF O QUE DEVE CONTER 01 Carimbo padronizado do CGC, cobrindo o espaço sombreado de forma legivel; 03 A data correspondente ao dia mês e ano que a declaração será entregue; 04 O exercício a que se referir o recolhi- mento; 05 O mês e o ano a que se referir a decla- ração,se for o caso; 08 O código 3738; 10 O valor da multa a ser recolhida, em cruzeiro; 14 O valor indicado no campo 10; e 16 Telefone do contribuinte para contato. CAMPO DO DARF O QUE DEVE CONTER 01 Carimbo padronizado do CGC, cobrindo o espaço sombreado de forma legivel; 03 A data correspondente ao dia mês e ano que a declaração será entregue; 04 O exercício a que se referir o recolhi- mento; 05 O mês e o ano a que se referir a decla- ração,se for o caso; 08 O código 3738; 10 O valor da multa a ser recolhida, em cruzeiro; 14 O valor indicado no campo 10; e 16 Telefone do contribuinte para contato.
+CAMPO DO DARF O QUE DEVE CONTER 01 Carimbo padronizado do CGC, cobrindo o espaço sombreado de forma legivel; 03 A data correspondente ao dia mês e ano que a declaração será entregue; 04 O exercício a que se referir o recolhimento; 05 O mês e o ano a que se referir a declaração,se for o caso; 08 O código 3738; 10 O valor da multa a ser recolhida, em cruzeiro; 14 O valor indicado no campo 10; e 16 Telefone do contribuinte para contato. CAMPO DO DARF O QUE DEVE CONTER 01 Carimbo padronizado do CGC, cobrindo o espaço sombreado de forma legivel; 03 A data correspondente ao dia mês e ano que a declaração será entregue; 04 O exercício a que se referir o recolhimento; 05 O mês e o ano a que se referir a declaração,se for o caso; 08 O código 3738; 10 O valor da multa a ser recolhida, em cruzeiro; 14 O valor indicado no campo 10; e 16 Telefone do contribuinte para contato.

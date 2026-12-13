@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142068
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142068/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142068"
-sha256_texto: "df53d07bca97b57fadaa5e48a552cbc52a3eb3cfe02d9149e191d513dc1fa774"
+sha256_texto: "384eab2ec33da44b4f9f004bcda1f91d877896886ab38942fbfd5428f3432f53"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98437, de 6 de dezembro de 2024
@@ -106,7 +106,7 @@ c) Cianamida cálcica e escórias de desfosforação.
 
 d) Sulfato de amônio, superfosfatos e fosfatos de potássio.
 
-e) Nitrato de amônio, superfosfatos e sulfato ou cloreto de potássio. 2) Por reações químicas, como o adubo (fertilizante) que se obtém tratando- se os fosfatos de cálcio naturais pelo ácido nítrico, eliminando-se por arrefecimento e centrifugação o nitrato de cálcio resultante, neutralizando- se a solução pelo amoníaco após separação, adicionando-se sais de potássio e, por fim, evaporando-se até à desidratação completa. (Este produto é às vezes denominado, impropriamente, nitrofosfato de potássio, embora não tenha constituição química definida).
+e) Nitrato de amônio, superfosfatos e sulfato ou cloreto de potássio. 2) Por reações químicas, como o adubo (fertilizante) que se obtém tratando-se os fosfatos de cálcio naturais pelo ácido nítrico, eliminando-se por arrefecimento e centrifugação o nitrato de cálcio resultante, neutralizando- se a solução pelo amoníaco após separação, adicionando-se sais de potássio e, por fim, evaporando-se até à desidratação completa. (Este produto é às vezes denominado, impropriamente, nitrofosfato de potássio, embora não tenha constituição química definida).
 
 3) Por combinação dos dois processos acima descritos. Deve notar-se que não se consideram adubos (fertilizantes) compostos ou complexos da presente posição os adubos (fertilizantes) referidos nas posições 31.02, 31.03 e 31.04 que contenham como impurezas, quantidades muito pequenas de um elemento fertilizante diferente dos indicados no texto daquelas posições (nitrogênio (azoto), fósforo e potássio).
 

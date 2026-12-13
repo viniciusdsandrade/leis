@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1106"
 data: 1993-12-17
-ementa: "\"ESTIMA A RECEITA, FIXA A DESPESA DO ES­TADO PARA O EXERCÍCIO FINANCEIRO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.\""
+ementa: "\"ESTIMA A RECEITA, FIXA A DESPESA DO ESTADO PARA O EXERCÍCIO FINANCEIRO DE 1994 E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/694"
@@ -179,5 +179,3 @@ baixado_em: 2026-10-13
 **Governador do Estado do Acre**
 
 **OBS:** Referidos anexos encontra-se disponível na Subsecretaria de Atividades Legislativas.
-
-SEITE \\\*Arabisch 6

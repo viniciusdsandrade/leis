@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-15- 06 - 28 D.O. ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 326 de 14 de junho de 19 88 CRIA O QUADRO DE ORGANIZAÇÃO E O REGU- LAMENTO DA ASSESSORIA MILITAR DA ASSEM ELÉIA LEGISLATIVA DO ESTADO DE ALAGOAS E DA PROVIDÊNCIAS CORRELATAS.
+15- 06 - 28 D.O. ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 326 de 14 de junho de 19 88 CRIA O QUADRO DE ORGANIZAÇÃO E O REGULAMENTO DA ASSESSORIA MILITAR DA ASSEM ELÉIA LEGISLATIVA DO ESTADO DE ALAGOAS E DA PROVIDÊNCIAS CORRELATAS.
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
@@ -63,7 +63,7 @@ IV - Preparar a coordenar a execução dos deslocamentos oficiais dos Srs. Deput
 
 V - Exercer representação do Presidente, mediante designação;
 
-VI - Planejar solenidades de caráter militar que se realizem na As- sembléia Legislativa;
+VI - Planejar solenidades de caráter militar que se realizem na Assembléia Legislativa;
 
 VII - Assessorar o Presidente no trato dos assuntos relativos às For ças Armadas, à Polícia Militar e demais órgãos responsáveis pe la'segurança pública.
 
@@ -71,7 +71,7 @@ VII - Assessorar o Presidente no trato dos assuntos relativos às For ças Armad
 
 I - Ao Assessor Chefe :
 
-a) Dirigir, coordenar e supervisionar os serviços afetos à As- sessoria Militar;
+a) Dirigir, coordenar e supervisionar os serviços afetos à Assessoria Militar;
 
 b) Acompanhar o Chefe do Poder Legislativo ou promover seu acompanhamento em todas as suas atividades;
 
@@ -101,17 +101,17 @@ c) Escalar Ajudantes de Ordem para o serviço de permanência;
 
 d) Elaborar o Relatório Anual da Assessoria Militar;
 
-e) Exercer, por delegação do Assessor Chefe, funções de coor- denação e supervisão de serviços afetos à Assessoria Mili- tar;
+e) Exercer, por delegação do Assessor Chefe, funções de coordenação e supervisão de serviços afetos à Assessoria Militar;
 
 f) Manter sob sua guarda compêndio de legislação militar para fins de consulta;
 
-g) Exercer outras atividades que lhe forem delegadas. Art.. 7º - O Assessor Chefe, para a execução das atividades relacionadas, es pecialmente ao acompanhamento e representação do Chefe do Poder Legislativo, con- tará com Ajudantes de Ordem, aos quais incumbe:
+g) Exercer outras atividades que lhe forem delegadas. Art.. 7º - O Assessor Chefe, para a execução das atividades relacionadas, es pecialmente ao acompanhamento e representação do Chefe do Poder Legislativo, contará com Ajudantes de Ordem, aos quais incumbe:
 
 a) Acompanhar o Presisente quando solicitado;
 
 b) Acompanhar as audiências do Presidente.
 
-**Art. 82** - O Assessor Chefe, no concernente à coordenação, supervisão e exe cução das atividades básicas, afetas ao órgão, será auxiliado por uma Seção Admi- nistrativa, que terá as seguintes atribuições:
+**Art. 82** - O Assessor Chefe, no concernente à coordenação, supervisão e exe cução das atividades básicas, afetas ao órgão, será auxiliado por uma Seção Administrativa, que terá as seguintes atribuições:
 
 a) organizar, controlar e manter um cadastro do pessoal que ' serve ao órgão, anotando as alterações e movimentações Thell ocorridas;
 
@@ -123,7 +123,7 @@ c) receber, controlar e distribuir o material encaminhado ao ' órgão, informan
 
 d) zelar pela conservação e limpeza das instalações e do patri mônio sob responsabilidade do órgão;
 
-e) organizar, controlar e manter arquivo das atividades do ór- gão;
+e) organizar, controlar e manter arquivo das atividades do órgão;
 
 f) executar as atividades de segurança do pessoal integrante e das instalações da Assembléia Legislativa.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.barradopirai.rj.leg.br/norma/4660"
 fonte_texto: "https://sapl.barradopirai.rj.leg.br/media/sapl/public/normajuridica/2026/4660/doe_157_-_data_28-08_-_emenda_a_lei_organica_no_1_de_27_de_agosto_de_2026_-_pelo_no_1-2026.pdf"
 sha256_fonte: "553d3418990500264cb4bcdbdcbcc74f1c24229c65626a707e9bae9eb1cb038b"
-sha256_texto: "9c108c6b1e20f73753300f88b4cd52895172c563537d9dccdb3e6dd946878f03"
+sha256_texto: "9341d7a8078b030a1adfc9e25c5ccd7f60d32b1565963ee13893fe5841a817a5"
 baixado_em: "2026-10-15"
 ---
 
@@ -43,7 +43,7 @@ emenda parlamentar impositiva deverá estar devidamente habilitada para o recebi
 
 **Art.2°-A.** Modifica o art. 64, que passa a viger com a seguinte redação: Minuta de Projeto de Lei 02125289 SEI BDP-020330/000479/2026 / pg. 1 DIÁRIO OFICIAL ELETRÔNICO garante autenticidade
 
-**Art.64.** O Prefeito, o Vice-Prefeito e o Secretário Municipal responderão por crimes comuns, por crimes de responsabilidade e por infrações político- administrativas.
+**Art.64.** O Prefeito, o Vice-Prefeito e o Secretário Municipal responderão por crimes comuns, por crimes de responsabilidade e por infrações político-administrativas.
 
 **Parágrafo único.** O Tribunal de Justiça julgará o Prefeito, o Vice-Prefeito e o Secretário Municipal nos crimes comuns e nos de responsabilidade, enquanto a Câmara Municipal julgá-los-á nas infrações político-administrativas.
 

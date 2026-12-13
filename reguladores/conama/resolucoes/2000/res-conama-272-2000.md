@@ -17,15 +17,15 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 272, de 14 de setembro de 2000 Publicada no DOU no 7, de 10 de janeiro de 2001, Seção 1, página 24
 
-Correlações: · Altera a Resolução n° 1/93 (altera o art. 2o e os §§ 2o e 3o do art. 7o) e estabelece novos limites para veículos construídos a partir janeiro de 2001 (tabela 1 da Re- solução no 1/93)
+Correlações: · Altera a Resolução n° 1/93 (altera o art. 2o e os §§ 2o e 3o do art. 7o) e estabelece novos limites para veículos construídos a partir janeiro de 2001 (tabela 1 da Resolução no 1/93)
 
-Dispõe sobre os limites máximos de ruído para os veículos nacionais e importados em aceleração, exceto motocicle- tas, motonetas, ciclomotores e veículos assemelhados.
+Dispõe sobre os limites máximos de ruído para os veículos nacionais e importados em aceleração, exceto motocicletas, motonetas, ciclomotores e veículos assemelhados.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competên- cias que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990 e tendo em vista o disposto em seu Regimento Interno e, Considerando que o ruído excessivo causa danos à saúde física e mental e afeta particularmente a audição; Considerando a necessidade de se reduzir a poluição sonora nos centros urbanos consoante às Resoluções CONAMA nos 1, de 11 de fevereiro de 1993; 8, de 31 de agosto de 1993; 17, de 13 de dezembro de 1995 e 252, de 7 de janeiro de 1999; Considerando que os veículos rodoviários automotores são uma das principais fontes de ruído no meio ambiente; Considerando que a utilização de tecnologias adequadas e conhecidas permite atender às necessidades de controle da poluição sonora; Considerando os objetivos do Programa Nacional de Educação e Controle da Polui- ção Sonora - “SILÊNCIO”, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990 e tendo em vista o disposto em seu Regimento Interno e, Considerando que o ruído excessivo causa danos à saúde física e mental e afeta particularmente a audição; Considerando a necessidade de se reduzir a poluição sonora nos centros urbanos consoante às Resoluções CONAMA nos 1, de 11 de fevereiro de 1993; 8, de 31 de agosto de 1993; 17, de 13 de dezembro de 1995 e 252, de 7 de janeiro de 1999; Considerando que os veículos rodoviários automotores são uma das principais fontes de ruído no meio ambiente; Considerando que a utilização de tecnologias adequadas e conhecidas permite atender às necessidades de controle da poluição sonora; Considerando os objetivos do Programa Nacional de Educação e Controle da Poluição Sonora - “SILÊNCIO”, resolve:
 
-**Art. 1o** Estabelecer, para os veículos automotores nacionais e importados, fabrica- dos a partir da data da publicação desta Resolução, exceto motocicletas, motonetas, ciclomotores, bicicletas com motor auxiliar e veículos assemelhados, limites máximos de ruído com os veículos em aceleração.
+**Art. 1o** Estabelecer, para os veículos automotores nacionais e importados, fabricados a partir da data da publicação desta Resolução, exceto motocicletas, motonetas, ciclomotores, bicicletas com motor auxiliar e veículos assemelhados, limites máximos de ruído com os veículos em aceleração.
 
-§ 1o Para os veículos nacionais produzidos para o mercado interno e veículos im- portados, entram em vigor os limites máximos de ruído, com o veículo em aceleração, definidos na Tabela constante desta Resolução, conforme o cronograma abaixo.
+§ 1o Para os veículos nacionais produzidos para o mercado interno e veículos importados, entram em vigor os limites máximos de ruído, com o veículo em aceleração, definidos na Tabela constante desta Resolução, conforme o cronograma abaixo.
 
 I - Veículos automotores da categoria “a”:
 
@@ -57,17 +57,17 @@ Potência máxima igual ou 80 80 80 superior a 150 kW (204 cv)
 
 Designação do veículo conforme NBR-6067 PBT: Peso Bruto Total Potência: Potência efetiva líquida máxima (NBR/ISO 1585)
 
-§ 4o Para os veículos equipados com mais de um eixo trator, de acionamento per- manente ou não, os valores limites serão aumentados, em 1 dB(A) para os veículos que estiverem equipados com um motor de potência inferior a 150 kW e; de 2 dB(A), se estiverem equipados com um motor de potência igual ou superior a 150 kW (204 cv).
+§ 4o Para os veículos equipados com mais de um eixo trator, de acionamento permanente ou não, os valores limites serão aumentados, em 1 dB(A) para os veículos que estiverem equipados com um motor de potência inferior a 150 kW e; de 2 dB(A), se estiverem equipados com um motor de potência igual ou superior a 150 kW (204 cv).
 
-**Art. 2o** Os fabricantes, seus representantes legais ou importadores deverão solicitar ao IBAMA a Declaração de Atendimento aos limites de ruído conforme anexo desta Resolu- ção, enviando para análise ao IBAMA os ensaios de ruído de cada configuração mestre e a cópia do documento de Recolhimento de Receitas - DR - Controle Ambiental pagos.
+**Art. 2o** Os fabricantes, seus representantes legais ou importadores deverão solicitar ao IBAMA a Declaração de Atendimento aos limites de ruído conforme anexo desta Resolução, enviando para análise ao IBAMA os ensaios de ruído de cada configuração mestre e a cópia do documento de Recolhimento de Receitas - DR - Controle Ambiental pagos.
 
-**Art. 3o** Os pneus utilizados para o ensaio serão selecionados pelo fabricante do veícu- lo e deverão estar disponíveis para o mercado; correspondendo a uma das designações da medida do pneu conforme NBR-6087 e NBR-6088, indicadas para o veículo pelo seu fabricante através do anexo A, item 8.4 da Resolução CONAMA no 1, de 11 de fevereiro de 1993, e satisfazer os requisitos relativos à profundidade do sulco dos pneus conforme Resolução CONTRAN no 558 ou sucedâneas. Os pneus deverão ser calibrados com as pressões previstas para a massa de ensaio do veículo.
+**Art. 3o** Os pneus utilizados para o ensaio serão selecionados pelo fabricante do veículo e deverão estar disponíveis para o mercado; correspondendo a uma das designações da medida do pneu conforme NBR-6087 e NBR-6088, indicadas para o veículo pelo seu fabricante através do anexo A, item 8.4 da Resolução CONAMA no 1, de 11 de fevereiro de 1993, e satisfazer os requisitos relativos à profundidade do sulco dos pneus conforme Resolução CONTRAN no 558 ou sucedâneas. Os pneus deverão ser calibrados com as pressões previstas para a massa de ensaio do veículo.
 
-**Art. 4o** Os veículos concebidos exclusivamente para aplicação militar, de competição, máquinas agrícolas, máquinas rodoviárias e outros de aplicação especial, bem como aqueles que não são utilizados para o transporte urbano e/ou rodoviário, serão dispen- sados do atendimento das exigências desta Resolução.
+**Art. 4o** Os veículos concebidos exclusivamente para aplicação militar, de competição, máquinas agrícolas, máquinas rodoviárias e outros de aplicação especial, bem como aqueles que não são utilizados para o transporte urbano e/ou rodoviário, serão dispensados do atendimento das exigências desta Resolução.
 
 **Art. 5o** O art. 2o e os §§ 2o e 3o do art. 7o da Resolução no 1, de 11 de fevereiro de 1993, passam a vigorar com a seguinte redação:
 
-“Art. 2o Os ensaios para medição dos níveis de ruído para fins desta Resolução, de- verão ser realizados de acordo com as normas brasileiras NBR-8433 (1995) - Veículos rodoviários automotores em aceleração - Determinação do nível de ruído; e NBR-9714 (1999) - Veículos rodoviários automotores - Ruído emitido na condição parado, no que se refere à medição de ruído nas proximidades do escapamento. Os equipamentos para realizar os ensaios de medição de níveis de ruído devem ser calibrados pelo INMETRO ou laboratório credenciado pertencente à Rede Brasileira de Calibração-RBC e o local do ensaio deve ser verificado pelo IBAMA para a obtenção da Declaração de Verificação de Conformidade.
+“Art. 2o Os ensaios para medição dos níveis de ruído para fins desta Resolução, deverão ser realizados de acordo com as normas brasileiras NBR-8433 (1995) - Veículos rodoviários automotores em aceleração - Determinação do nível de ruído; e NBR-9714 (1999) - Veículos rodoviários automotores - Ruído emitido na condição parado, no que se refere à medição de ruído nas proximidades do escapamento. Os equipamentos para realizar os ensaios de medição de níveis de ruído devem ser calibrados pelo INMETRO ou laboratório credenciado pertencente à Rede Brasileira de Calibração-RBC e o local do ensaio deve ser verificado pelo IBAMA para a obtenção da Declaração de Verificação de Conformidade.
 
 **Art. 7o** ..................................................
 
@@ -91,7 +91,7 @@ Declaramos para os devidos fins, perante às autoridades de trânsito, de comér
 
 MARCA CONFIGURAÇÃO MESTRE ORIGEM
 
-Informamos, outrossim, que esta Declaração de Atendimento continua válida desde que as configurações acima citadas não sofram nenhuma alteração de componentes e/ou sistemas que influem nos valores de emissão de ruído já homologados/declarados pelo fabricante ou importador, sendo destes a inteira responsabilidade, o ônus e as con- seqüências decorrentes de qualquer situação irregular constatada nos referidos veículos pelas autoridades competentes.
+Informamos, outrossim, que esta Declaração de Atendimento continua válida desde que as configurações acima citadas não sofram nenhuma alteração de componentes e/ou sistemas que influem nos valores de emissão de ruído já homologados/declarados pelo fabricante ou importador, sendo destes a inteira responsabilidade, o ônus e as conseqüências decorrentes de qualquer situação irregular constatada nos referidos veículos pelas autoridades competentes.
 
 Brasília, de de 2000.
 

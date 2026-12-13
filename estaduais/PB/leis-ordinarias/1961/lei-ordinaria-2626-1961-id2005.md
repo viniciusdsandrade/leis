@@ -27,6 +27,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - Fica o Poder Executivo autorizado a abrir o crédito necessário para o pagamento acima especificado , com a vigência de dois exercícios (1961 e 1962) respectivamente.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 15 de dezembro de 1961; 72º da Proclamaçao da República.
+**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de dezembro de 1961; 72º da Proclamaçao da República.
 
 16 12 elia-do pu mo. • 19-1=62

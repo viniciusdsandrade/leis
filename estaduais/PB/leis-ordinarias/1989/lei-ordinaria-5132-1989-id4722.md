@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI NO 5.132 de 28 de março de 1989
 
-Reajus ta yencim entos, gratifi cações e proven tos dos servid ores do Quadro de Pessoa l da Secret aria do Tribun al de Contas do Estado da Paraíb a, e dá outras provid ências .
+Reajus ta yencim entos, gratificações e proven tos dos servid ores do Quadro de Pessoa l da Secret aria do Tribun al de Contas do Estado da Paraíb a, e dá outras provid ências .
 
 . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 

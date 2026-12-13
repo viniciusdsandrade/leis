@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 1, DE 14 DE NOVEMBRO DE 1984. Dispõe sobre o Estatuto dos 
 
 **Art. 19** A presente Lei Complementar estabelece o regime jurídico dos Funcionários Civis do Estado de Rondônia.
 
-**Art. 29** Para os efeitos deste Estatuto, defi ne-se como funcionário público a pessoa legalmente investida em cargo público criado por lei, que percebe dos cofres estaduais ven cimentos ou remuneração pelos serviços prestados.
+**Art. 29** Para os efeitos deste Estatuto, define-se como funcionário público a pessoa legalmente investida em cargo público criado por lei, que percebe dos cofres estaduais ven cimentos ou remuneração pelos serviços prestados.
 
 ### TÍTULO II CARGOS E DA FUNÇÃO GRATIFICADA DOS
 
@@ -95,7 +95,7 @@ VIII - reversão;
 
 IX - readaptação.
 
-**Art. 13** Excetuados os casos de acumulação pre- vistos em lei e verificados pelo órgão competente, não poderá o fun cionário, sem prejuízo do seu cargo, ser provido em outro cargo efetivo.
+**Art. 13** Excetuados os casos de acumulação previstos em lei e verificados pelo órgão competente, não poderá o fun cionário, sem prejuízo do seu cargo, ser provido em outro cargo efetivo.
 
 **Art. 14** Compete ao Chefe do Poder Executivo pro ver, por decreto, os cargos públicos estaduais, na conformidade da Constituição Estadual e das leis em vigor.
 
@@ -277,7 +277,7 @@ IV - eficiência.
 
 **§ 49** O término do prazo do estágio probatório sem exoneração do funcionário importa em declaração automática de sua estabilidade no serviço público.
 
-**Art. 41** O funcionário estável (V E T A D O) fi ca dispensado de novo estágio probatório, quando nomeado para ou tro cargo.
+**Art. 41** O funcionário estável (V E T A D O) fica dispensado de novo estágio probatório, quando nomeado para ou tro cargo.
 
 #### CAPÍTULO III DA PROGRESSÃO E ASCENSÃO FUNCIONAL
 
@@ -387,7 +387,7 @@ funcionário estudante de uma para outra cidade ficara suspenso se, na nova sede
 
 **Art. 63** A reintegração será feita no cargo an teriormente ocupado.
 
-**§ 18** Se o cargo houver sido transformado, far- se-á a reintegração no que dele resultar.
+**§ 18** Se o cargo houver sido transformado, far-se-á a reintegração no que dele resultar.
 
 **§ 29** No caso de extinção do cargo anteriormen te ocupado, far-se-á a reintegração em cargo de vencimento equiva lente, respeitada a habilitação profissional.
 
@@ -437,7 +437,7 @@ III - seja julgado apto em inspeção de saúde.
 
 **Art. 75** A reversão "ex-offício" será feita quando insubsistentes as razões que determinaram a aposentadoria por invalidez.
 
-**Art. 76** Será tornada sem efeito a reversão "ex- offício" e cassada a aposentadoria do funcionário que reverter não tomar posse ou entrar em exercício dentro do prazo.
+**Art. 76** Será tornada sem efeito a reversão "ex-offício" e cassada a aposentadoria do funcionário que reverter não tomar posse ou entrar em exercício dentro do prazo.
 
 **Parágrafo único.** Em casos especiais, a juízo da Administração, poderá o aposentado reverter para outro cargo de igual referência, respeitados os requisitos para provimento deste cargo.
 
@@ -457,7 +457,7 @@ I - quando ficar comprovada a modificação estado físico ou das condições de
 
 II - quando o nível de desenvolvimento mental do funcionário não mais corresponder as exigências da função. CAPITULO X DA SUBSTITUIÇÃO
 
-**Art. 80** Haverá substituição no impedimento le gal e temporário de ocupante de cargo em comissão ou função gratifi cada.
+**Art. 80** Haverá substituição no impedimento le gal e temporário de ocupante de cargo em comissão ou função gratificada.
 
 **Art. 81** A substituição, que recairá sempre em funcionário público, quando não for automática, dependerá da expedi ção de ato de autoridade competente e independerá de posse.
 
@@ -777,7 +777,7 @@ II - que se recusar, sem justo motivo, à pres tação de serviço extraordinár
 
 **Art. 119** A gratificação pela elaboração ou exe cução de trabalho técnico ou científico será concedida quando se tratar:
 
-I - de trabalho de que venha resultar benefi cio para a humanidade;
+I - de trabalho de que venha resultar beneficio para a humanidade;
 
 II - de trabalho de que venha resultar melhoria das condições econômicas da Nação ou do Estado, ou do bem estar da coletividade;
 
@@ -923,7 +923,7 @@ Art. 14l Verificada, a qualquer tempo, a falsi dade dos documentos apresentados,
 
 ##### Seção VI Do Auxílio-Doença
 
-**Art. 143** Após cada período de vinte e quatro (24) meses consecutivos de licença para tratamento de saúde, o fun cionário terá direito a um mês de vencimento, a título de auxílio- doença.
+**Art. 143** Após cada período de vinte e quatro (24) meses consecutivos de licença para tratamento de saúde, o fun cionário terá direito a um mês de vencimento, a título de auxílio-doença.
 
 **Parágrafo único.** Quando se tratar de licença profissio concedida por motivo de acidente no trabalho ou doença nal, assim conceituados no artigo 180, ou das moléstias indicadas na letra c, do inciso I, do artigo 154, o funcionário fará jus ao auxílio-doença de que trata este artigo, após cada periodo de doze (12) meses consecutivos de licença.
 
@@ -1019,7 +1019,7 @@ missão ou funções gratificadas, perceberá os proventos corresponden tes ao c
 
 **§ 29** No caso do funcionário ter exercido mais de um cargo em comissão ou função gratificada sem que tenha alcan gado o período minimo de dois (2) anos em qualquer deles, percebe rá os proventos do último cargo em comissão ou função gratificada exercida.
 
-**§ 39** No caso do funcionário que, para o exercí cio de cargo em comissão, tiver optado pelo vencimento do cargo efe tivo acrescido da gratificação prevista no artigo 98, entende- se por vantagem do cargo em comissão, para os efeitos deste artigo, a percepção dessa gratificação.
+**§ 39** No caso do funcionário que, para o exercí cio de cargo em comissão, tiver optado pelo vencimento do cargo efe tivo acrescido da gratificação prevista no artigo 98, entende-se por vantagem do cargo em comissão, para os efeitos deste artigo, a percepção dessa gratificação.
 
 **Art. 157** O funcionário que contar tempo de ser viço igual ou superior ao fixado para aposentadoria voluntária pas sará à inatividade:
 
@@ -1051,9 +1051,9 @@ com o que ocupava. § lº Restabelecido o cargo, ainda que modifica da a sua den
 
 **Art. 162** É permitida a consignação em folha de vencimento, remuneração ou proventos, a entidades beneficentes ou de direito público, podendo servir a garantia de:
 
-I - juros e amortização de empréstimos ou fi nanciamentos imobiliários;
+I - juros e amortização de empréstimos ou financiamentos imobiliários;
 
-II - pagamento de contribuições e despesas fi nanciadas ou afiançadas por entidades associativas e beneficentes ou de previdência social.
+II - pagamento de contribuições e despesas financiadas ou afiançadas por entidades associativas e beneficentes ou de previdência social.
 
 **Art. 163** Além de consignação em folha, para fins do artigo anterior, poderão ser admitidos os seguintes descon tos :
 
@@ -1109,9 +1109,9 @@ ao período de ausência e, se esta exceder a trinta (30) dias, fica rá o funci
 
 **Art. 169** A licença concedida, dentro de sessen ta (60) dias contados do término da anterior, será considerada como prorrogação.
 
-**Parágrafo único.** O pedido de prorrogação deve rá ser apresentado pelo menos oito (8) dias antes de findo o prazo da licença; se indeferido, contar-se-á como de licença o período do comparecimento entre o seu término e a data do conhecimento ofi cial do despacho denegatório.
+**Parágrafo único.** O pedido de prorrogação deve rá ser apresentado pelo menos oito (8) dias antes de findo o prazo da licença; se indeferido, contar-se-á como de licença o período do comparecimento entre o seu término e a data do conhecimento oficial do despacho denegatório.
 
-**Art. 170** A licença poderá ser prorrogada "ex- officio" ou mediante solicitação do funcionário.
+**Art. 170** A licença poderá ser prorrogada "ex-officio" ou mediante solicitação do funcionário.
 
 **Art. 171** São competentes para conceder as licen ças :
 
@@ -1429,7 +1429,7 @@ c) os filhos que atingirem a maioridade ou possuam recursos próprios para a sua
 
 **Art. 221** Fica assegurado à viúva e aos filhos do funcionário estadual, sem prejuízo da pensão devida normalmen te pelo órgão previdenciário, o direito de perceberem uma pensão especial:
 
-I - correspondente a cincoenta por cento (50%) da remuneração do mês anterior ao do falecimento, quando este o correr em consequência de doença profissional ou doença especifi cada em lei;
+I - correspondente a cincoenta por cento (50%) da remuneração do mês anterior ao do falecimento, quando este o correr em consequência de doença profissional ou doença especificada em lei;
 
 II - correspondente a cincoenta por cento (50%) da remuneração do mês anterior ao do falecimento do funcionário, quando este ocorrer em consequência de acidente no serviço;
 
@@ -1651,7 +1651,7 @@ V - destituição de função;
 
 VI - demissão;
 
-VII - cassação de aposentadoria ou disponibili- dade.
+VII - cassação de aposentadoria ou disponibilidade.
 
 **Art. 250** Na aplicação das penas disciplinares serão consideradas a natureza e a gravidade da infração, os danos que dela provierem para o serviço público e os antecedentes fun cionais do servidor.
 
@@ -1939,7 +1939,7 @@ dentro do prazo de cinco (5) dias, depositará ou apresentará rol de testemunha
 
 **§ 19** Observar-se- á, então, no que couber o disposto no artigo 290.
 
-**§ 2º** No caso de revelia, será designado pe lo Presidente um funcionário para servir de defensor, observando- se o disposto na parte final deste artigo, e no que couber, o dis
+**§ 2º** No caso de revelia, será designado pe lo Presidente um funcionário para servir de defensor, observando-se o disposto na parte final deste artigo, e no que couber, o dis
 
 posto no artigo 290.
 

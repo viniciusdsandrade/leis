@@ -27,4 +27,4 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Parágrafo único** - O grupo escolar de que tra ta o citado dispositivo devera ser instalado no prazo de seis- meses. Paço da Assembléia Legislativa do Estado da Paraiba, em 27 de Dezembro de 1948. Jack trate lovis Bezerra baralcante MIL•
 
-Publicada no DIARIO OFICIAL do dia 29 de de- zembro corrente• SECRETARIA DA ASSEMBLÉIA LEGISLATIVA, 29-De- zembro-1948. 1° Secretario
+Publicada no DIARIO OFICIAL do dia 29 de dezembro corrente• SECRETARIA DA ASSEMBLÉIA LEGISLATIVA, 29-De- zembro-1948. 1° Secretario

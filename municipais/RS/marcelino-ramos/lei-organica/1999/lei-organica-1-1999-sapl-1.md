@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.marcelinoramos.rs.leg.br/norma/1"
 fonte_texto: "https://sapl.marcelinoramos.rs.leg.br/media/sapl/public/normajuridica/1999/1/lei_organica_municipal.pdf"
 sha256_fonte: "eb49dff0be86f2fe5567bf45a80986fa08d45cdbdb32fbcf304d3e949261c625"
-sha256_texto: "dc70bddf5f03d3ceb7136b33bbf7881676d3735f82b6e7d4d5a167d10c860454"
+sha256_texto: "e06f2f761459a5e5317f4b229fb1bba2e642188a001bb9f68404a69ad6a13f84"
 baixado_em: "2026-10-16"
 ---
 
@@ -105,7 +105,7 @@ VI - instituir, executar e apoiar programas educacionais e culturais que propici
 
 VII - amparar, de modo especial, os idosos e os portadores de deficiência,
 
-VIII - elaborar as diretrizes orçamentarias, o orçamento anual e o plano pluri- anual;
+VIII - elaborar as diretrizes orçamentarias, o orçamento anual e o plano plurianual;
 
 IX - instituir e arrecadar tributos, bem como aplicar as suas rendas;
 
@@ -181,7 +181,7 @@ d) iluminação pública;
 
 XLII - assegurar a expedição de certidões requeridas às repartições administrativas municipais, para defesa de direitos e esclarecimentos de situações, estabelecendo os prazos de atendimento.
 
-**§ 1°** As compeíências previstas neste artigo não esgotam o exercício privativo de outras, na forma da lei, desde que atenda ao peculiar interesse do Município e ao bem- estar de sua população e não conflite com a competência federal e estadual.
+**§ 1°** As compeíências previstas neste artigo não esgotam o exercício privativo de outras, na forma da lei, desde que atenda ao peculiar interesse do Município e ao bem-estar de sua população e não conflite com a competência federal e estadual.
 
 **§ 2°** As normas de loteamento e arruamento a que se referem o inciso XIX deste artigo deverão exigir reserva de áreas destinadas a:
 
@@ -249,7 +249,7 @@ VI - outorgar isenções e anistias fiscais, ou permitir a remissão da dívida,
 
 VII - exigir ou aumentar tributos sem lei que o estabeleça;
 
-VIII - instituir tratamento desigual entre contribuinte que se encontre em situ- ação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercidas, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+VIII - instituir tratamento desigual entre contribuinte que se encontre em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercidas, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
 
 IX - estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino;
 
@@ -269,7 +269,7 @@ a) património, renda ou serviços da União, do Estado e de outros Municípios;
 
 b) templos de qualquer culto;
 
-c) património, rendas ou serviços dos partidos políticos, inclusive suas fun- dações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei federal;
+c) património, rendas ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores, das instituições de educação e de assistência social, sem fins lucrativos, atendidos os requisitos da lei federal;
 
 d) livros, jornais, periódicos e o papel destinado à sua impressão.
 
@@ -417,7 +417,7 @@ IV - transferências oriundas da União ou do Estado, através de convénio ou n
 
 **§ 1°** A Mesa da Câmara se compõe de um Presidente, de um Vice-Presidente, e de um Secretário , os quais se substituirão nesta ordem.
 
-**§ 2°** Na constituição da Mesa é assegurada, tanto quanto possível a repre- sentação proporcionai dos partidos ou dos blocos parlamentares que participam da Casa.
+**§ 2°** Na constituição da Mesa é assegurada, tanto quanto possível a representação proporcionai dos partidos ou dos blocos parlamentares que participam da Casa.
 
 **§ 3°** Na ausência dos membros da Mesa o Vereador mais idoso presente assumirá a Presidência.
 
@@ -437,13 +437,13 @@ IV - receber petições, reclamações, representações ou queixas de qualquer 
 
 V - solicitar depoimento de qualquer autoridade ou cidadão;
 
-VI - exercer, no âmbito de sua competência a fiscalização dos atos do Exe- cutivo e da administração indireta.
+VI - exercer, no âmbito de sua competência a fiscalização dos atos do Executivo e da administração indireta.
 
 **§ 2°** As Comissões especiais criadas por deliberação do Plenário, serão destinadas ao estudo de assuntos específicos e à representação da Câmara em congresso, solenidades ou outros atos públicos.
 
 **§ 3°** As Comissões Processantes, criadas da forma que dispuser o Regimento Interno da Câmara, atuarão no caso de processo de cassação pela prática de infracão político-administrativa do Prefeito ou de Vereador, observando-se os procedimentos e as disposições previstas na lei federal aplicável e nesta Lei Orgânica.
 
-**§ 4°** As comissões parlamentares de inquérito, que ferão poderes de investi- gação próprios das autoridades judiciais, além de outros previstos no Regimento Interno da Casa, serão criadas pela Câmara Municipal, mediante requerimento de um terço dos seus membros para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público para que promova a responsabilidade civil ou criminal dos infratores.
+**§ 4°** As comissões parlamentares de inquérito, que ferão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimento Interno da Casa, serão criadas pela Câmara Municipal, mediante requerimento de um terço dos seus membros para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público para que promova a responsabilidade civil ou criminal dos infratores.
 
 **§ 5°** Na formação das comissões, assegurar-se-á tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares existentes na Câmara.
 
@@ -571,7 +571,7 @@ I - eleger os membros de sua Mesa Diretora;
 
 II - elaborar o Regimento Interno;
 
-III - dispor sobre a sua organização, funcionamento, policia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços e a iniciativa de lei para fixação e alteração da respectiva remuneração, observados os parâmetros estabelecidos na Constituição Federal, nesta Lei Orgânica e na lei de di-retrizes orçamentarias;
+III - dispor sobre a sua organização, funcionamento, policia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços e a iniciativa de lei para fixação e alteração da respectiva remuneração, observados os parâmetros estabelecidos na Constituição Federal, nesta Lei Orgânica e na lei de diretrizes orçamentarias;
 
 IV - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
 
@@ -591,7 +591,7 @@ XI - estabelecer e mudar temporariamente o local de suas reuniões;
 
 XII - convocar os Secretários Municipais ou ocupantes de cargos da mesma natureza para prestar informações sobre matéria de sua competência;
 
-XIII - fiscalizar e controlar os atos do Poder Executivo, incluídos os da admi- nistração indireía;
+XIII - fiscalizar e controlar os atos do Poder Executivo, incluídos os da administração indireía;
 
 XIV - deliberar sobre o adiamento ou a suspensão de suas reuniões;
 
@@ -611,7 +611,7 @@ XIX - fixar o número de Vereadores a serem eleitos no Município, em cada legis
 
 l - reunir-se extraordinariamente sempre que convocada pelo Presidente; U - zelar pelas prerrogativas do Poder Legislativo;
 
-III - zelar pela observância da Lei Orgânica e dos direitos e garantias indivi- duais;
+III - zelar pela observância da Lei Orgânica e dos direitos e garantias individuais;
 
 IV - autorizar o Prefeito a se ausentar do Município por mais de dez dias;
 
@@ -635,11 +635,11 @@ Dos Vereadores
 
 I - desde a expedição do diploma:
 
-a) firmar ou manter contrato com o Município, com suas autarquias, funda- ções, empresas públicas, sociedades de economia mista ou com suas empresas concessionárias de serviço público, salvo quando o contrato obedecer à cláusulas
+a) firmar ou manter contrato com o Município, com suas autarquias, fundações, empresas públicas, sociedades de economia mista ou com suas empresas concessionárias de serviço público, salvo quando o contrato obedecer à cláusulas
 
 uniformes;
 
-b) aceitar cargo, emprego ou função, no âmbito da administração pública di- reta ou indireta municipal, salvo mediante aprovação em concurso público e ob- servado o disposto do art. 38 da Constituição Federal.
+b) aceitar cargo, emprego ou função, no âmbito da administração pública direta ou indireta municipal, salvo mediante aprovação em concurso público e observado o disposto do art. 38 da Constituição Federal.
 
 II - desde a posse.
 
@@ -655,7 +655,7 @@ ArtI 39. Perderá o mandato o Vereador:
 
 l - que infringir qualquer das proibições estabelecidas no artigo anterior; H - cujo procedimento for declarado incompatível com o decoro parlamentar ou atentatório às instituições vigentes;
 
-III - que uíi/izar-se do mandato para a prática de aios de corrupção ou de im- probidade administrativa;
+III - que uíi/izar-se do mandato para a prática de aios de corrupção ou de improbidade administrativa;
 
 IV - que deixar de comparecer, em cada sessão legislativa anual, à terça parte das sessões ordinárias da Câmara, salvo doença comprovada, licença ou missão autorizada pela edilidade;
 
@@ -663,7 +663,7 @@ V - que fixar residência fora do Município;
 
 VI - que perder ou tiver suspenso os direitos políticos.
 
-**§ 1°** Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar-se-á incompatível com o decoro parlamentar, o abuso das prer- rogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
+**§ 1°** Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar-se-á incompatível com o decoro parlamentar, o abuso das prerrogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
 
 **§ 2°** Nos casos dos incisos l e II a perda do mandato será declarada pela Câmara por voto secreto e maioria absoluta, mediante provocação da Mesa ou de Partido Político representado na Câmara, assegurada ampla defesa.
 
@@ -683,7 +683,7 @@ Vereador investido no cargo de Secretário Municipal ou em cargo da mesma nature
 
 **§ 2°** Ao Vereador licenciado nos termos do inciso l/l, a Câmara poderá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio especial.
 
-**§ 3°** O auxílio de que trata o parágrafo anterior poderá ser fixado no curso da Legislatura e não será computado para o efeito de cálculo dos subsídios dos Ve- readores.
+**§ 3°** O auxílio de que trata o parágrafo anterior poderá ser fixado no curso da Legislatura e não será computado para o efeito de cálculo dos subsídios dos Vereadores.
 
 **§ 4°** A licença para tratar de interesse particular não será inferior a trinta dias e o Vereador não poderá reassumir o exercício do mandato antes do término da licença.
 
@@ -767,7 +767,7 @@ Hl - fixação e alteração dos subsídios dos Vereadores, Prefeito, Vice-Prefe
 
 Parágrafo Único - Nos projetos de competência da Mesa da Câmara não será admitida emenda que aumente a despesa prevista, ressalvado o disposto no inciso l! deste artigo, desde que assinada pela metade dos membros da Câmara.
 
-Art 48. O Prefeito poderá solicitar urgência para apreciação de projeto de sua ini- ciativa.
+Art 48. O Prefeito poderá solicitar urgência para apreciação de projeto de sua iniciativa.
 
 **§ 1°** Solicitada a urgência a Câmara deverá se manifestar em até quarenta e cinco dias sobre a proposição, contados da data em que foi feita a solicitação.
 
@@ -775,7 +775,7 @@ Art 48. O Prefeito poderá solicitar urgência para apreciação de projeto de s
 
 **§ 3°** O prazo previsto no § 1° não corre no período de recesso da Câmara, nem se aplica aos projetos de íei complementar.
 
-**Art. 49.** Aprovado o projeto de lei, será este enviado ao Prefeito, no prazo de cinco dias úteis, que aquiescendo, o sancionará no prazo máximo de quinze dias, en- caminhando cópia da íei ao Poder Legislativo.
+**Art. 49.** Aprovado o projeto de lei, será este enviado ao Prefeito, no prazo de cinco dias úteis, que aquiescendo, o sancionará no prazo máximo de quinze dias, encaminhando cópia da íei ao Poder Legislativo.
 
 **§ 1°** O Prefeito considerando o projeto, no iodo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de quinze dias, contados da data de seu recebimento,
 
@@ -815,7 +815,7 @@ Parágrafo Único - Nos casos de projeto de resolução e de projeto de decreto 
 
 **Art. 53.** A fiscalização contábil, financeira e orçamentaria, operacional e patrimonial do Município e das entidades da administração direta e indireta, quanto à legalidade, à legitimidade e à economicidade das aplicações das subvenções e da renúncia de receitas, será exercida pela Câmara Municipal, mediante controle externo, e pêlos sistemas de controle interno de cada Poder, nos termos da lei.
 
-**§ 1°** O controle externo da Câmara será exercido com auxílio do Tribunal de Contas do Estado ou órgão estadual a que for atribuída essa incumbência, e compreenderá a apreciação das contas do Município, o acompanhamento das ativida-des financeiras e orçamentarias do Município, o desempenho das funções de auditoria financeira e orçamentaria, bem como o julgamento das contas dos administradores e demais responsáveis por bens e valores públicos.
+**§ 1°** O controle externo da Câmara será exercido com auxílio do Tribunal de Contas do Estado ou órgão estadual a que for atribuída essa incumbência, e compreenderá a apreciação das contas do Município, o acompanhamento das atividades financeiras e orçamentarias do Município, o desempenho das funções de auditoria financeira e orçamentaria, bem como o julgamento das contas dos administradores e demais responsáveis por bens e valores públicos.
 
 **§ 2°** As contas do Município, prestadas anualmente, serão julgadas pela Câmara, dentro de sessenta d/as, após o recebimento do parecer prévio do Tribunal de Contas ou órgão estadual a que for atribuída essa incumbência.
 
@@ -845,7 +845,7 @@ Do Poder Executivo
 
 ##### Seção l Do Prefeito e do Vice-Prefeito
 
-**Art. 56.** O Poder Executivo Municipal é exercido pelo Prefeito, com funções políticas, executivas e administrativas, auxiliado pêlos Secretários Municipais ou ocu-pantes de cargos da mesma natureza.
+**Art. 56.** O Poder Executivo Municipal é exercido pelo Prefeito, com funções políticas, executivas e administrativas, auxiliado pêlos Secretários Municipais ou ocupantes de cargos da mesma natureza.
 
 Parágrafo Único - Aplicam-se as condições de elegibilidade para Prefeito e Vice- Prefeito o disposto no § 1° do art. 15 desta Lei Orgânica, e idade mínima de vinte e um anos.
 
@@ -863,7 +863,7 @@ assumido o cargo, este será declarado vago pelo Plenário.
 
 **§ 2°** Enquanto não ocorrer a posse do Prefeito, assumirá o Vice-Prefeito, e, na falta ou impedimento deste, o Presidente da Câmara.
 
-**§ 3°** É conferido ao Prefeito eleito, após quinze dias da proclamação dos re- sultados oficiais das eleições, o direito de vista em toda a documentação, máquinas, veículos, equipamentos e instalações da Prefeitura, para tomar ciência da real situação em que o Município se encontra, para fins de planejamento de sua gestão.
+**§ 3°** É conferido ao Prefeito eleito, após quinze dias da proclamação dos resultados oficiais das eleições, o direito de vista em toda a documentação, máquinas, veículos, equipamentos e instalações da Prefeitura, para tomar ciência da real situação em que o Município se encontra, para fins de planejamento de sua gestão.
 
 **Art. 59.** Substituirá o Prefeito, no caso de impedimento e suceder-lhe-á, no de vaga, o Vice-Prefeito.
 
@@ -883,7 +883,7 @@ I - ocorrendo a vacância dos três primeiros anos do mandato dar-se-á eleiçã
 
 II - ocorrendo a vacância do último ano do mandato, assumirá o Presideníe da Câmara que completará o período.
 
-**Art. 62.** O mandato do Prefeito é de quatro anos, tendo início em primeiro de janeiro do ano seguinte ao da sua eleição, permitida a reeleição para um período sub- sequente.
+**Art. 62.** O mandato do Prefeito é de quatro anos, tendo início em primeiro de janeiro do ano seguinte ao da sua eleição, permitida a reeleição para um período subsequente.
 
 **Art. 63.** O Prefeito e Vice-Prefeito, quando no exercício do cargo não poderão sem licença da Câmara Municipal, ausentar-se do Município por período superior a dez dias, sob pena de perda do cargo ou mandato.
 
@@ -987,7 +987,7 @@ XXXVI - ordenar o pagamento a todos os servidores públicos municipais, ativos e
 
 Parágrafo Único - o Prefeito poderá delegar por decreto a seus auxiliares as funções administrativas previstas nos incisos IX, XV e XXIV deste artigo.
 
-**Art. 67.** Até trinta dias antes do término do mandato, o Prefeito Municipal entrega- rá ao seu sucessor e publicará, relatório da situação da administração municipal que conterá, dentre outras, informações atualizadas sobre:
+**Art. 67.** Até trinta dias antes do término do mandato, o Prefeito Municipal entregará ao seu sucessor e publicará, relatório da situação da administração municipal que conterá, dentre outras, informações atualizadas sobre:
 
 I - dívida do Município, por credor, com as datas dos respectivos vencimentos, inclusive das dívidas a longo prazo e encargos decorrentes de operações de crédito, informando sobre a capacidade da administração municipal de realizar operações de crédito de qualquer natureza;
 
@@ -1053,7 +1053,7 @@ III - recebendo o processo, o Presidente da comissão iniciará os trabalhos den
 
 IV - o denunciado deverá ser intimado de todos os atos do processo, pessoalmente ou na pessoa do seu Procurador, com antecedência mínima de vinte e quatro horas, sendo-lhe permitido assistir as diligências e audiências, bem como formular perguntas às testemunhas e requerer o que for de interesse da defesa;
 
-V - concluída a instrução, será aberta vista do processo ao denunciado, para razões finais, no prazo de cinco dias, e, após a Comissão Processante emitirá Parecer Final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar- se verbalmente pelo tempo máximo de dez minutos cada um, e, ao final, o denunciado ou seu Procurador terá o prazo máximo de duas horas para produzir a sua defesa oral;
+V - concluída a instrução, será aberta vista do processo ao denunciado, para razões finais, no prazo de cinco dias, e, após a Comissão Processante emitirá Parecer Final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar-se verbalmente pelo tempo máximo de dez minutos cada um, e, ao final, o denunciado ou seu Procurador terá o prazo máximo de duas horas para produzir a sua defesa oral;
 
 VI - concluída a defesa proceder-se-á a tantas votações secretas quantas forem as infracões articuladas na denúncia. Considerar-se-á definitivamente afastado do cargo o denunciado que for declarado, pelo voto de dois terços, pelo menos, dos Membros da Câmara, incurso em qualquer das infracões definidas no art. 69 desta Lei Orgânica. Concluído o julgamento, o Presidente da Câmara proclamará imediatamente o resultado e fará lavrar ata que consigne a votação secreta sobre cada infração, e, se houver condenação expedirá o competente decreto legislativo de cassação do mandato do Prefeito;
 
@@ -1147,7 +1147,7 @@ IX - a lei estabelecerá os casos de contratação por tempo determinado para at
 
 X - a remuneração dos servidores públicos e os subsídios do Prefeito, Vice- Prefeito, Vereadores e Secretários Municipais somente poderão ser fixados ou alterados por lei específica, observada a iniciativa privativa em cada caso, assegurada revisão geral anual, sempre na mesma data e sem distinção de índices.
 
-XI -a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros dos Poderes Executivo e Legislativo do Município, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remune-ratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal;
+XI -a remuneração e o subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, autárquica e fundacional, dos membros dos Poderes Executivo e Legislativo do Município, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remuneratória, percebidos cumulativamente ou não, incluídas as vantagens pessoais de qualquer outra natureza, não poderão exceder o subsídio mensal, em espécie, dos Ministros do Supremo Tribunal Federal;
 
 XII - os vencimentos dos cargos do Poder Legislativo, não poderão ser superiores aos pagos pelo Poder Executivo;
 
@@ -1227,15 +1227,15 @@ III - as peculiaridades dos cargos.
 
 **§ 3°** A lei disporá sobre o estatuto do servidor público municipal.
 
-**§ 4°** aplica- se aos servidores ocupantes de cargo público o disposto no art. 7°, IV, VIl, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+**§ 4°** aplica-se aos servidores ocupantes de cargo público o disposto no art. 7°, IV, VIl, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
 **§ 5°** O membro de Poder, o detentor de mandato eletivo e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prémio, verba de representação ou outra espécie remuneratória, obedecido, em qualquer caso, o disposto no art. 81, X e XI, desta Lei Orgânica.
 
-**§ 6°** Lei municipal poderá estabelecer a relação entre a maior e a menor re- muneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 81, XI.
+**§ 6°** Lei municipal poderá estabelecer a relação entre a maior e a menor remuneração dos servidores públicos, obedecido, em qualquer caso, o disposto no art. 81, XI.
 
 **§ 7°** Os Poderes Executivo e Legislativo publicarão anualmente os valores do subsídio e da remuneração dos cargos e empregos públicos.
 
-**§ 8°** Lei municipal disciplinará a aplicação de recursos orcamentários prove- nientes da economia com despesas correntes em cada órgão, autarquia e fundação, para aplicação no desenvolvimento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização do serviço público, inclusive sob a forma de adicional ou prémio de produtividade.
+**§ 8°** Lei municipal disciplinará a aplicação de recursos orcamentários provenientes da economia com despesas correntes em cada órgão, autarquia e fundação, para aplicação no desenvolvimento de programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização do serviço público, inclusive sob a forma de adicional ou prémio de produtividade.
 
 **Art. 84.** Aplica-se aos servidores públicos municipais, para efeito de estabilidade, o disposto na Constituição Federal e suas alterações.
 
@@ -1263,9 +1263,9 @@ Da Estrutura Administrativa
 
 **§ 2°** As entidades dotadas de personalidade jurídica própria que compõem a administração indireía do Município se classificam em:
 
-I - autarquia - o serviço autónomo, criado por lei, com personalidade jurídica, património e receita próprios, para executar atividades típicas da administração pública que requeira, para seu melhor funcionamento, gestão administrativa e fi- nanceira descentralizada;
+I - autarquia - o serviço autónomo, criado por lei, com personalidade jurídica, património e receita próprios, para executar atividades típicas da administração pública que requeira, para seu melhor funcionamento, gestão administrativa e financeira descentralizada;
 
-II - empresa pública - entidade dotada de personalidade jurídica de direito privado, com património e capital do Município, criada por lei, para exploração de atividades económicas que o Município seja levado a exercer, por força de contin- gência ou conveniência administrativa, podendo revestir-se de qualquer das formas admitidas em direito;
+II - empresa pública - entidade dotada de personalidade jurídica de direito privado, com património e capital do Município, criada por lei, para exploração de atividades económicas que o Município seja levado a exercer, por força de contingência ou conveniência administrativa, podendo revestir-se de qualquer das formas admitidas em direito;
 
 III - sociedade de economia mista - entidade dotada de personalidade jurídica de direito privado, criada por lei, para exploração de atividades económicas sob a forma de sociedade anónima, cujas acões com direito a voto pertençam, em sua maioria, ao Município ou a entidade da administração indireta;
 
@@ -1273,7 +1273,7 @@ IV - fundação pública - a entidade dotada de personalidade jurídica de direi
 
 privado, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgão ou entidades de direito público, com autonomia administrativa, património próprio gerido pêlos respectivos órgãos de direção, e funcionamento custeado por recursos do Município e de outras fontes.
 
-**§ 3°** A entidade que trata o inciso IV do parágrafo anterior, adquire persona- lidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas.
+**§ 3°** A entidade que trata o inciso IV do parágrafo anterior, adquire personalidade jurídica com a inscrição da escritura pública de sua constituição no Registro Civil de Pessoas Jurídicas.
 
 #### CAPÍTULO II
 
@@ -1297,7 +1297,7 @@ II - mensalmente, o balancete resumido da receita e da despesa;
 
 III - mensalmente, os montantes de cada um dos tributos arrecadados e os recursos recebidos;
 
-IV - anualmente, até trinta de março, pelo órgão oficial, ou no átrio da Pre- feitura Municipal onde são publicados os seus atos, as contas da administração, constituídas do balanço financeiro, do balanço patrimonial, do balanço orçamentá-rio e demonstração das variações patrimoniais, em forma sintética.
+IV - anualmente, até trinta de março, pelo órgão oficial, ou no átrio da Prefeitura Municipal onde são publicados os seus atos, as contas da administração, constituídas do balanço financeiro, do balanço patrimonial, do balanço orçamentário e demonstração das variações patrimoniais, em forma sintética.
 
 ##### Seção II
 
@@ -1323,7 +1323,7 @@ c) regulamentação interna dos órgão que forem criados na administração mun
 
 d) abertura de créditos especiais e suplementares, até o limite autorizado por lei, assim como de créditos extraordinários;
 
-e) declaração de utilidade pública ou necessidade social, para fins de desa- propriação ou de servidão administrativa;
+e) declaração de utilidade pública ou necessidade social, para fins de desapropriação ou de servidão administrativa;
 
 f) aprovação de regulamento ou de regimento das entidades que compõem a administração municipal;
 
@@ -1371,7 +1371,7 @@ Dos Bens Municipais
 
 **Art. 94.** São bens do Município de MARCELINO RAMOS - RS, os que atualmente lhe pertencem e os que vier a adquirir, cabendo ao Prefeito a sua administração, respeitada a competência da Câmara Municipal quanto àqueles utilizados em seus serviços.
 
-Parágrafo Único - O Município participará no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elé-trica e de outros recursos minerais de seu território, na forma da legislação competente.
+Parágrafo Único - O Município participará no resultado da exploração de petróleo ou gás natural, de recursos hídricos para fins de geração de energia elétrica e de outros recursos minerais de seu território, na forma da legislação competente.
 
 **Art. 95.** Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando-se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem atribuídos.
 
@@ -1431,7 +1431,7 @@ justificação.
 
 **§ 4°** As concorrências para a concessão de serviços públicos deverão ser precedidas de ampla publicidade, observada a legislação federal pertinente.
 
-**Art. 105.** As tarifas dos serviços públicos deverão ser fixadas pelo Executivo, tendo- se em vista a sua justa remuneração.
+**Art. 105.** As tarifas dos serviços públicos deverão ser fixadas pelo Executivo, tendo-se em vista a sua justa remuneração.
 
 **Art. 106.** Nos serviços, obras e concessões do Município, bem como nas compras e alienações, será adotada a licitação, nos termos da lei.
 
@@ -1739,7 +1739,7 @@ Da Família
 
 **§ 2°** A lei disporá sobre a assistência aos idosos, à maternidade e aos excepcionais.
 
-**§ 3°** Compete ao Município suplementar a legislação federal e a estadual dispondo sobre a proteção à infância, à juventude, às pessoas portadoras de defi ciência e de terceira idade, garantindo-lhes o acesso a logradouros, edifícios públicos e veícufos de transporte coleí/vo.
+**§ 3°** Compete ao Município suplementar a legislação federal e a estadual dispondo sobre a proteção à infância, à juventude, às pessoas portadoras de deficiência e de terceira idade, garantindo-lhes o acesso a logradouros, edifícios públicos e veícufos de transporte coleí/vo.
 
 **§ 4°** Para a execução do previsto neste artigo, serão adotadas, entre outras, as seguintes medidas:
 
@@ -1823,7 +1823,7 @@ VI - atendimento ao educando, no ensino fundamentai, através de programas suple
 
 **§ 2°** O não oferecimento do ensino obrigatório pelo Município ou a sua oferta irregular, importa responsabilidade da autoridade competente.
 
-**§ 3°** Compete ao município recensear os educandos no ensino fundamental, fazer- lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
+**§ 3°** Compete ao município recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 
 **Art. 152.** O ensino oficial do município será gratuito em todos os graus e atuará prioritariamente no ensino fundamental e na educação infantil.
 
@@ -1935,7 +1935,7 @@ XIX - implantar banco de dados sobre o meio ambiente da região;
 
 XX - exigir a utilização de práticas conservacionisías que assegurem a potencialidade produtiva do solo;
 
-XXI - incentivar a formação de consórcio de Municípios, visando a preservação dos recursos hídricos da região e à adocão de providências que assegurem o desenvolvimento e a expansão urbana dentro dos limites que garantem a manu- tenção das condições ambientais imprescindíveis ao bem estar da população;
+XXI - incentivar a formação de consórcio de Municípios, visando a preservação dos recursos hídricos da região e à adocão de providências que assegurem o desenvolvimento e a expansão urbana dentro dos limites que garantem a manutenção das condições ambientais imprescindíveis ao bem estar da população;
 
 XXII - atender na forma da legislação específica à Curadoria do Meio Ambiente da Comarca, prioritariamente no transporte urgente de material coletado, destinado a perícia técnica e deslocamento de pessoal envolvido nas investigações de crimes contra o meio ambiente.
 
@@ -2001,7 +2001,7 @@ f) - Fica proibido, ainda, o desmatamento, a descaracterização e qualquer outr
 
 **§ 2°** - A preservação da fauna, será feita, nos termos da Lei federal n.° 5.197, de 03 de janeiro de 1967, e suas alterações posteriores.
 
-**Art. 167.** Fica proibido o abastecimento de pulverizador, de qualquer espécie, utili- zado para a aplicação de produtos químicos na agricultura e pecuária, direíamente nos
+**Art. 167.** Fica proibido o abastecimento de pulverizador, de qualquer espécie, utilizado para a aplicação de produtos químicos na agricultura e pecuária, direíamente nos
 
 cursos de água existentes no Município.
 
@@ -2023,7 +2023,7 @@ IV - manter convénio com a iniciativa privada, visando o incremento à especial
 
 Parágrafo Único - Para os fins deste artigo, somente após um ano do falecimento, poderá ser homenageada qualquer pessoa, salvo personalidades marcantes que tenham desempenhados altas funções na vida administrativa do Município, do Estado e do Pais.
 
-**Art. 170.** Os cemitérios, no Município, terão sempre caráter secular e serão administrados pela autoridade municipal, sendo permitido a todas as confissões religio- sas praticar neles os seus ritos.
+**Art. 170.** Os cemitérios, no Município, terão sempre caráter secular e serão administrados pela autoridade municipal, sendo permitido a todas as confissões religiosas praticar neles os seus ritos.
 
 Parágrafo Único - As associações religiosas e o seíor privado poderão na forma da lei, manter cemitérios próprios, fiscalizados, porém, pelo Município.
 

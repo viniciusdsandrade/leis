@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3312"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3312/3312_texto_integral.pdf"
 sha256_fonte: "e485538ec1757e74e663490172f312416503791bd73c8e8a88b858a0d139a57f"
-sha256_texto: "3224ef9eff40d9f7913c2acabf0afcea165cca69b52672fa7f03df469f569248"
+sha256_texto: "bb56c24e767ecd600fe5288cea2256238e481f88de3510422bd9a08ae4d32c94"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.843 DE 22 DE DEZEMBRO DE 2003 DENOMINA PRAÇA DR. LUIZ TORRES DE MIR
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Dr. Luiz Torres de Miranda, a Praça 02 do loteamento e arruamento Jd. Sul América, perimetrada pela Rua Eudes Batista Ribeiro, Rua 07, testada dos lotes 01 à 03 do Qt. 5754 e rua 04.
+**Art. 1º** - Fica denominada Praça Dr. Luiz Torres de Miranda, a Praça 02 do loteamento e arruamento Jd. Sul América, perimetrada pela Rua Eudes Batista Ribeiro, Rua 07, testada dos lotes 01 à 03 do Qt. 5754 e rua 04.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 22 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 55372/02 Autoria: Vereador Pedro Serafim
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 22 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 55372/02 Autoria: Vereador Pedro Serafim

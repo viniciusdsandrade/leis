@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA
 
 LEI N. 1.951, de 15 de Janeiro de 1959 Dá nova redação ao parágrafo sistência aos Médicos.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O parágrafo único do art. 4º. da Lei nº1.037, de 2 de Abril de 1954, passará a ter a seguinte redação: "Sem prejuiso do disposto neste artigo, incum- be também a fiscalização da taxa na parte que lhe for atinente, aos chefes e demais funcionários das Reparti ções Estaduais, às autoridades policiais e judiciárias e aos sócios da Sociedade de Medicina e Cirurgia da Paraíba, sem que porém percebam qualquer percenta ¿ em por êste ato".
+**Art. 12** - O parágrafo único do art. 4º. da Lei nº1.037, de 2 de Abril de 1954, passará a ter a seguinte redação: "Sem prejuiso do disposto neste artigo, incumbe também a fiscalização da taxa na parte que lhe for atinente, aos chefes e demais funcionários das Reparti ções Estaduais, às autoridades policiais e judiciárias e aos sócios da Sociedade de Medicina e Cirurgia da Paraíba, sem que porém percebam qualquer percenta ¿ em por êste ato".
 
 **Art. 2º** - O artigo 91, da referida Lei, passará a ter a seguinte redação: "O Estado delegará a execução do Serviço de As sistência Social aos Médicos, à Sociedade de Medicin a e Cirurgia da Paraíba".
 

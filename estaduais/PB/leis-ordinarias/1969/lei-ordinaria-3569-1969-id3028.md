@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica reconhecida de utilidade públi ca a Fundação Cristã Pessoense Urbano de João Pessoa, com séde nesta Capital.
 
-**Art. 20** - Revogadas as disposições em contrá- rio, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 03 de fevereirode 1969} 818 da Proclamação da República.
+**Art. 20** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 03 de fevereirode 1969} 818 da Proclamação da República.
 
 FIRL CADO NO D. OFICIAL DESTA DATA 1 9762
 

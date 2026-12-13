@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7836"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7836/7836_texto_integral.pdf"
 sha256_fonte: "320b71baf9d12e373432ada7a5bdeb1743338fc2aeadac6f02d6cfc103069833"
-sha256_texto: "32e7956c9021b60ac69b71dabe7fbda588622f0e0e5c09f80f79a291891829e9"
+sha256_texto: "c04cefb62b2a12636115ac8701a99905324dffa3ebd020acfc5a75f411e82328"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DISPÕE SOBRE A REALIZAÇÃO DE JOGOS PANAMERICANOS EM CAMPINAS.
 
 A Câmara Municipal aprovou e eu, prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo1º** ­ Fica aprovada a realização, no Município de Campinas, dos Jogos Panamericanos de 1.999.
+**Artigo1º** - Fica aprovada a realização, no Município de Campinas, dos Jogos Panamericanos de 1.999.
 
 **Artigo 2º** Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

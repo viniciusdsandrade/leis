@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO  27819 , PLO 1
 fonte: "https://sapl.campinas.sp.leg.br/norma/13633"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13633/13633_texto_integral.pdf"
 sha256_fonte: "582b4584586ae8c056a8b59472751d961fa1862ec19777c95fffbe3020cb67d6"
-sha256_texto: "137a8e3d94bf0c298b68894bc9562a3163bd9f40e5f2f66aa82655ebeb464e10"
+sha256_texto: "a27b9390fd921bce1223b36c9392e32afb5ef06855baee8b488a6b7b84d47011"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PERMUTA DE LOTE DE TERRENO DE PROPRIEDADE MUNICIPAL, PERTECENTE À CL
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas autorizada a permutar o lote de terreno de sua propriedade, pertencente á classe de bens patrimoniais, com parte ideal de imóvel de propriedade de José Lovato ou Sucessores, declarado de utilidade pública para ser desapropriado por via amigável ou judicial pelo decreto municipal nº 3902 de 24 de agosto de 1.971, imóveis esses a seguir descritos e caracterizados:
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas autorizada a permutar o lote de terreno de sua propriedade, pertencente á classe de bens patrimoniais, com parte ideal de imóvel de propriedade de José Lovato ou Sucessores, declarado de utilidade pública para ser desapropriado por via amigável ou judicial pelo decreto municipal nº 3902 de 24 de agosto de 1.971, imóveis esses a seguir descritos e caracterizados:
 
 a) – Imóvel pertencente à Prefeitura Municipal.
 
@@ -33,11 +33,11 @@ b) imóvel (parte ideal) pertencente a José Lovato ou sucessores.
 
 “Uma parte ideal do imóvel nº 145 da rua Expedicionário Paulo Tansini, com 615,50m² de área, medindo 46,90m de frente, 53,75m nos fundos onde divisa com
 
-a propriedade da Esso Brasileira de Petróleo S/A, ou Sucessores e 26,25m lateralmente à direita, onde divisa com o imóvel nº 125”. Artigo 2º­ A parte ideal do imóvel pertencente ao permutante José Lovato ou Sucessores, foi avaliada em Cr$ 14.597,60 (quatorze mil quinhentos e noventa e sete cruzeiros e sessenta centavos) e o lote de terreno de propriedade da Prefeitura Municipal em Cr$ 14.597,60 (quatorze mil quinhentos e noventa e sete cruzeiros e sessenta centavos). § único­ Não haverá reposição em dinheiro por nenhuma das partes permutantes.
+a propriedade da Esso Brasileira de Petróleo S/A, ou Sucessores e 26,25m lateralmente à direita, onde divisa com o imóvel nº 125”. Artigo 2º- A parte ideal do imóvel pertencente ao permutante José Lovato ou Sucessores, foi avaliada em Cr$ 14.597,60 (quatorze mil quinhentos e noventa e sete cruzeiros e sessenta centavos) e o lote de terreno de propriedade da Prefeitura Municipal em Cr$ 14.597,60 (quatorze mil quinhentos e noventa e sete cruzeiros e sessenta centavos). § único- Não haverá reposição em dinheiro por nenhuma das partes permutantes.
 
-Artigo 3º­ As despesas decorrentes da lavratura e do registro da escritura de permuta correrão por conta dos permutantes em partes iguais, onerando a pertinente à Prefeitura Municipal a verba do orçamento vigente codificada sob nº 5.1/3140/05.
+Artigo 3º- As despesas decorrentes da lavratura e do registro da escritura de permuta correrão por conta dos permutantes em partes iguais, onerando a pertinente à Prefeitura Municipal a verba do orçamento vigente codificada sob nº 5.1/3140/05.
 
-**Artigo 4º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 14 de abril de 1972.
 

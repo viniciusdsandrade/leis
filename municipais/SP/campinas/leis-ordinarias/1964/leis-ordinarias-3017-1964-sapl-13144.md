@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 13/64 PROCESSO 1749
 fonte: "https://sapl.campinas.sp.leg.br/norma/13144"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13144/13144_texto_integral.pdf"
 sha256_fonte: "f8febbf6da6c457c812938d5e3b29fc1959293ebe9005cab43e7b09c7816db49"
-sha256_texto: "3a671ffcc4a944bf91499ffa896afb76176fdb1ff0bdf7e787832520a0ef382a"
+sha256_texto: "a61bf84ba11d7f39ed6a2e6cdd13ed8433f40ff5faea5e81f5cb5eac321407a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE PAPA JOÃO XXIII A UMA PRAÇA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Papa João XXIII, a Praça delimitada pelas Ruas Marechal Deodoro Barreto Leme, Avenida Senador Saraiva e prolongamento da Rua Falcão Filho.
+**Artigo 1°** - Fica denominada Papa João XXIII, a Praça delimitada pelas Ruas Marechal Deodoro Barreto Leme, Avenida Senador Saraiva e prolongamento da Rua Falcão Filho.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 24 de fevereiro de 1964.
 

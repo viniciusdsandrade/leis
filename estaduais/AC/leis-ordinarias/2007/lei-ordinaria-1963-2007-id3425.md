@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Esta
 
 **Art. 1°** Ficam disciplinadas por esta lei as medidas de defesa sanitária vegetal, tendo em vista a integridade do patrimônio vegetal estadual e a preservação da saúde pública e do meio ambiente.
 
-**Art. 2°** A defesa sanitária vegetal integra as ações técnico- administrativas de iniciativa do poder público e da sociedade, mediante adoção de práticas conservacionistas integradas de proteção vegetal de interesse econômico, sendo um estímulo fundamental para os programas estaduais e regionais de desenvolvimento, reunindo elementos econômicos, de intercâmbio comercial e de proteção à saude humana.
+**Art. 2°** A defesa sanitária vegetal integra as ações técnico-administrativas de iniciativa do poder público e da sociedade, mediante adoção de práticas conservacionistas integradas de proteção vegetal de interesse econômico, sendo um estímulo fundamental para os programas estaduais e regionais de desenvolvimento, reunindo elementos econômicos, de intercâmbio comercial e de proteção à saude humana.
 
 **Art. 3°** As ações de defesa sanitária vegetal serão executadas tanto pelo poder público como por qualquer pessoa física ou jurídica de direito público ou privado.
 

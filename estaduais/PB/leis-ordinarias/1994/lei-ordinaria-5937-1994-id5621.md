@@ -17,11 +17,11 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s.937 , ele 06 de maio <le 1994
 
-RECONHECE DE UTILIDADE P0BLICA A FUNDAÇÃO FRANCELINO DE ALEN- CAR NEVES, E DÃ OUTRAS PROVI- D!!:NCIAS.
+RECONHECE DE UTILIDADE P0BLICA A FUNDAÇÃO FRANCELINO DE ALENCAR NEVES, E DÃ OUTRAS PROVI- D!!:NCIAS.
 
 O GOVEI<NADOR DO ESTADO DA PAH.AÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública a FUNDAÇÃO FRANCELINO DE ALENCAR NEVES, com sede e foro à Rua Presi- dente Castelo Branco, S/N - Centro, Igaracy/Paraiba.
+Art. lO - Fica reconhecida de Utilidade Pública a FUNDAÇÃO FRANCELINO DE ALENCAR NEVES, com sede e foro à Rua Presidente Castelo Branco, S/N - Centro, Igaracy/Paraiba.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

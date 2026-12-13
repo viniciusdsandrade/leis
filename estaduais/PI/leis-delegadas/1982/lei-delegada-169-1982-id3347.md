@@ -21,7 +21,7 @@ Diário Oficial n.°\_2C
 
 Conceiças
 
-do Art, 21 da Constituição Estadual e na Resolução nº 143, de 22.01,82, da Assembleia Legislativa do Estado, faz promulgar a seguinte Lei Dele- gada: Art, 19 - E fixado em 30 (trinta) cargos, classe única, o Quadro de Pes soal Técnico Jurídico da Procuradoria Geral do Estado, com o vencimento
+do Art, 21 da Constituição Estadual e na Resolução nº 143, de 22.01,82, da Assembleia Legislativa do Estado, faz promulgar a seguinte Lei Delegada: Art, 19 - E fixado em 30 (trinta) cargos, classe única, o Quadro de Pes soal Técnico Jurídico da Procuradoria Geral do Estado, com o vencimento
 
 **Art. 29** - Esta Lei Delegada entrará em vigor na data de sua publicação, revogadas as disposições em contrário, PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, UY de AOLO de
 
@@ -35,7 +35,7 @@ Diário Oficial n.°\_2C
 
 Conceiças
 
-do Art, 21 da Constituição Estadual e na Resolução nº 143, de 22.01,82, da Assembleia Legislativa do Estado, faz promulgar a seguinte Lei Dele- gada: Art, 19 - E fixado em 30 (trinta) cargos, classe única, o Quadro de Pes soal Técnico Jurídico da Procuradoria Geral do Estado, com o vencimento
+do Art, 21 da Constituição Estadual e na Resolução nº 143, de 22.01,82, da Assembleia Legislativa do Estado, faz promulgar a seguinte Lei Delegada: Art, 19 - E fixado em 30 (trinta) cargos, classe única, o Quadro de Pes soal Técnico Jurídico da Procuradoria Geral do Estado, com o vencimento
 
 **Art. 29** - Esta Lei Delegada entrará em vigor na data de sua publicação, revogadas as disposições em contrário, PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, UY de AOLO de
 

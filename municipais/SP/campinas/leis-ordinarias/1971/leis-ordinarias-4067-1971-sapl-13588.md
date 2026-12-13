@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27310 , PLO 99
 fonte: "https://sapl.campinas.sp.leg.br/norma/13588"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13588/13588_texto_integral.pdf"
 sha256_fonte: "6c0b51a74beeb72821cd0ebd61f51a37c6a93604222393279de14e7c75789a6e"
-sha256_texto: "0f6637fdbfd91ea83046ff65c7140f74a8089d81ded8a9f22659f29e08683777"
+sha256_texto: "1df29b3250e6f37c1998bd8699aa85dc7d33ed25e2dd1af167bfb9cde288f891"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE MUNICIPAL PÚBLICA MUNICIPAL A SOCIEDADE BENEFICENT
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal, a Sociedade Beneficente Bezerra de Menezes, com sede nesta cidade.
+**Artigo 1º** - Fica declarada Órgão de Utilidade Pública Municipal, a Sociedade Beneficente Bezerra de Menezes, com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 13 de dezembro de 1.971
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente do Gabinete do Prefeito na data supra.
 
 GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
 
-Número de toques ­ 680
+Número de toques - 680
 

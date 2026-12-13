@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica elevada para ($ 10.000,00 (dez mil cruzeiron) mensais, a subvenção da Associação dos Servidores Públicos no Butado da, Paraíba.
 
-**Art. 22** - A presente Lei entrara em vigor no dia 12 da 1ª- neiro de 1958, ficando elevada para @ 120.000,00 (cento e vinte mil ory zeiros) a dotação consignada no Orçamento do Estado em favor da referi- da Associação, a partir daquêle exercício.
+**Art. 22** - A presente Lei entrara em vigor no dia 12 da 1ª- neiro de 1958, ficando elevada para @ 120.000,00 (cento e vinte mil ory zeiros) a dotação consignada no Orçamento do Estado em favor da referida Associação, a partir daquêle exercício.
 
 **Art. 32** - Revogan-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Panego, 17 de novembro de 1958, 70º da Proclamação da Republica. Tedio pro
 

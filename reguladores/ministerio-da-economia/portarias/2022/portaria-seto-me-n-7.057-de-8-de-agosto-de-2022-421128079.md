@@ -19,7 +19,7 @@ PORTARIA SETO/ME Nº 7.057, DE 8 DE AGOSTO DE 2022
 
 Altera parcialmente grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei Orçamentária vigente, na Presidência da República, no valor de R$ 2.100.000,00.
 
-O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, no uso da competência que lhe foi subdelegada pelo art. 34, inciso I, da Portaria ME nº 406, de 8 de dezembro de 2020, e tendo em vista a autorização constante do art. 42, § 1º, inciso I, alínea a, da Lei nº 14.194, de 20 de agosto de 2021, resolve:
+O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, no uso da competência que lhe foi subdelegada pelo art. 34, inciso I, da Portaria ME nº 406, de 8 de dezembro de 2020, e tendo em vista a autorização constante do art. 42, § 1º, inciso I, alínea “a”, da Lei nº 14.194, de 20 de agosto de 2021, resolve:
 
 **Art. 1º** Alterar parcialmente os grupos de natureza de despesa no âmbito do mesmo subtítulo, constantes da Lei nº 14.303, de 21 de janeiro de 2022, na Presidência da República, no valor de R$ 2.100.000,00 (dois milhões e cem mil reais), conforme indicado nos Anexos I e II.
 

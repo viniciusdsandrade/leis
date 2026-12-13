@@ -19,8 +19,8 @@ GOVERNO DA PARAIBA
 
 LEI N.° 4.501 , de 22 de setembro de 19 83 Revoga e altera dispositivo da Lei nọ 4.125, de dezembro de 1979.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica revogado o artigo 45, da Lei no 4.125, de 27 de dezembro de 1979, e o artigo 91 da mesma Lei, passa a vigorar com a seguinte redação: "Art. 91. A correção monetária serã efetuada com ba- se na Tabela em vigor na data da efetiva líquidação do débito, conside- rando-se termo inicial o mês seguinte ao em que houver expirado o prazo normal para recolhimento do tributo".
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica revogado o artigo 45, da Lei no 4.125, de 27 de dezembro de 1979, e o artigo 91 da mesma Lei, passa a vigorar com a seguinte redação: "Art. 91. A correção monetária serã efetuada com base na Tabela em vigor na data da efetiva líquidação do débito, considerando-se termo inicial o mês seguinte ao em que houver expirado o prazo normal para recolhimento do tributo".
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 22 de de 1983; 959 da Proclamação da República. setembro WILSON LEITE, BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos SECRETARIO DAS FINANÇAS
+**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 22 de de 1983; 959 da Proclamação da República. setembro WILSON LEITE, BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos SECRETARIO DAS FINANÇAS
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 23 / setemero / 1983 Lukeide

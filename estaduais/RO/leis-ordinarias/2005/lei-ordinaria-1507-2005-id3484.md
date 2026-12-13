@@ -85,7 +85,7 @@ IV - Operação Especial, as despesas que não contribuem para a manutenção da
 
 ^ § 5o. São consideradas como operações especiais, as despesas relativas ao pagamento de inativos, financiamentos, refinanciamentos, indenizações, ressarcimentos, transferências a autarquias, fundações e fundos especiais, transferências constitucionais a municípios, juros, encargos e amortização da dívida pública, precatórios, sentenças judiciárias eoutras que não se possa associar um bem ou serviço ofertado diretamente à sociedade.
 
-**Art. 5o** Os orçamentos fiscal eda seguridade social discriminarão a despesa por unidade orçamentá ria, detalhada por categoria de programação em seu menor nível com suas respectivas dotações, especifi cando aesfera orçamentária, amodalidade de aplicação, afonte de recursos eos grupos de despesa, con forme a seguir discriminados:
+**Art. 5o** Os orçamentos fiscal eda seguridade social discriminarão a despesa por unidade orçamentá ria, detalhada por categoria de programação em seu menor nível com suas respectivas dotações, especificando aesfera orçamentária, amodalidade de aplicação, afonte de recursos eos grupos de despesa, con forme a seguir discriminados:
 
 I - pessoal e encargos sociais - 1;
 
@@ -329,7 +329,7 @@ V- clubes e associações de servidores ou quaisquer outras entidades congênere
 
 VI - pagamento, a qualquer título, a servidor da administração pública ou empregado de empresa pública ou de sociedade de economia mista, por serviços de consultoria ou assistência técnica, inclusive custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres, firmados com órgãos ou entidades de direito público ou privado, nacionais ou internacionais.
 
-**Parágrafo único.** Os serviços de consultoria somente serão contratados para execução de atividades que comprovadamente não possam ser desempenhadas por servidores da Administração Estadual, publi- cando-se no Diário Oficial do Estado, além do extrato do contrato, a justificativa e a autorização da con tratação.
+**Parágrafo único.** Os serviços de consultoria somente serão contratados para execução de atividades que comprovadamente não possam ser desempenhadas por servidores da Administração Estadual, publicando-se no Diário Oficial do Estado, além do extrato do contrato, a justificativa e a autorização da con tratação.
 
 **Art. 21.** Somente poderão ser incluídas no projeto de lei orçamentária dotações relativas às opera ções de crédito contratadas ou aprovadas pela Assembléia Legislativa do Estado, até 30 de junho de 2005.
 
@@ -357,7 +357,7 @@ I - instituiu, regulamentou e arrecada todos os tributos previstos nos artigos 1
 
 Emenda Constitucional nfi 3, de 17de março de 1993, quando comprovada a ausência do fato gerador, e
 
-II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade fi nanceira da respectiva unidade beneficiada, tendo como limite mínimo:
+II - existe previsão de contrapartida, que será estabelecida de modo compatível com a capacidade financeira da respectiva unidade beneficiada, tendo como limite mínimo:
 
 a) 5%(cinco por cento), para Municípios comaté 25.000 (vinte e cinco mil) habitantes; e
 
@@ -381,7 +381,7 @@ II - acompanhar a execução das atividades, projetos ou operações especiais, 
 
 § 4o. Não se consideram como transferências voluntárias para fins do disposto neste artigo as des centralizações de recursos a Municípios para realização de ações cuja competência seja exclusiva do Es tado.
 
-§ 5o. As Subvenções Sociais poderão ser transferidas através das Unidades Orçamentárias que de senvolvam as ações específicas, ou através da unidade orçamentária Recursos Sob a Supervisão da SE- PLAD.
+§ 5o. As Subvenções Sociais poderão ser transferidas através das Unidades Orçamentárias que de senvolvam as ações específicas, ou através da unidade orçamentária Recursos Sob a Supervisão da SEPLAD.
 
 **Art. 26.** A destinação de recursos destinados a ajuda financeira, a qualquer título, à empresa com fins lucrativos, observará o disposto no art. 18, parágrafo único, e art. 19, da Lei nfi 4.320, de 1964.
 
@@ -459,7 +459,7 @@ III - V E T A D O
 
 § Io. Para efeito de compatibilidade da programação orçamentária a que se refere este artigo com a
 
-Lei Federal n2 6.404, de 15 de dezembro de 1976, serão considerados investimentos as despesas com a- quisição do ativo imobilizado, excetuadas as relativas à aquisição de bens para arrendamento mercantil.
+Lei Federal n2 6.404, de 15 de dezembro de 1976, serão considerados investimentos as despesas com aquisição do ativo imobilizado, excetuadas as relativas à aquisição de bens para arrendamento mercantil.
 
 § 2o. A despesa será discriminada nos termos do art. 5a desta Lei, segundo a classificação funcional, expressa por categoria de programação em seu menor nível, inclusive com as fontes previstas no parágra fo seguinte.
 
@@ -519,7 +519,7 @@ V- projetos de investimentos nos setores energético, de infra-estrutura, saúde
 
 #### CAPÍTULO VIII DAS DISPOSIÇÕES SOBRE ALTERAÇÕES NA LEGISLAÇÃO TRIBUTÁRIA ESTADUAL
 
-**Art. 41.** A lei que conceda ou amplie incentivo, isenção ou benefício, de natureza tributária ou fi nanceira, somente entrará em vigor após anulação de despesas em valor equivalente, caso produzam im pacto financeiro no mesmo exercício.
+**Art. 41.** A lei que conceda ou amplie incentivo, isenção ou benefício, de natureza tributária ou financeira, somente entrará em vigor após anulação de despesas em valor equivalente, caso produzam im pacto financeiro no mesmo exercício.
 
 **Art. 42.** Na estimativa das receitas do projeto de lei orçamentária poderão ser considerados os efei tos de propostas de alterações na legislação tributária e das contribuições que sejam objeto de projeto de
 

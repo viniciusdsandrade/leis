@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIV A
 
 EMENDA CONSTITUCIONAL N° 073/2010
 
-Acrescenta parágrafos aos artigos da Constitui- ção Estadual, que tratam do teto do subsídio dos Procuradores do Estado e da remuneração dos servidores públicos estaduais.
+Acrescenta parágrafos aos artigos da Constituição Estadual, que tratam do teto do subsídio dos Procuradores do Estado e da remuneração dos servidores públicos estaduais.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional:
 
@@ -25,13 +25,13 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do
 
 "Art, 20-A .
 
-**Parágrafo único.** A implementação do teto remuneratório estabelecido no caput dependerá de lei de iniciativa de cada Chefe de Poder ou Instituição, não produzindo qualquer efeito o caput deste artigo enquanto não houver a devida regulamentação atra- vés da competente lei.
+**Parágrafo único.** A implementação do teto remuneratório estabelecido no caput dependerá de lei de iniciativa de cada Chefe de Poder ou Instituição, não produzindo qualquer efeito o caput deste artigo enquanto não houver a devida regulamentação através da competente lei.
 
 **Art. 104** .
 
-**§ 8°.** A implementação do subsídio do grau ou nível máximo da carreira de Procu- rador do Estado dependerá de lei de iniciativa do Chefe do Poder Executivo, não produ- zindo qualquer efeito o § 6° deste artigo enquanto não houver a devida regulamentação através da competente lei.
+**§ 8°.** A implementação do subsídio do grau ou nível máximo da carreira de Procurador do Estado dependerá de lei de iniciativa do Chefe do Poder Executivo, não produzindo qualquer efeito o § 6° deste artigo enquanto não houver a devida regulamentação através da competente lei.
 
-**§ 9°.** Aplica-se o disposto no § 6° deste artigo aos Advogados da Assembleia Le- gislativa. "
+**§ 9°.** Aplica-se o disposto no § 6° deste artigo aos Advogados da Assembleia Legislativa. "
 
 **Art. 2°.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 

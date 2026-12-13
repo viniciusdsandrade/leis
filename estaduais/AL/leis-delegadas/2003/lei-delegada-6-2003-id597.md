@@ -341,9 +341,9 @@ V – Secretaria Especializada Regional Sertão, com sede no município de Santa
 
 **Art. 18.** À Assessoria de Coordenação compete prestar assessoramento direto ao Secretário Especializado Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário Coordenador de Articulação Regional e pelo Secretário Especializado Regional a que estiver subordinada. (Redação dada pela Lei n° 6.670, de 3.01.2006).
 
-“Art. 18. À Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Especializado Regional, cumprindo- lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário Coordenador de Articulação e pelo Secretário Especializado Regional a que estiver subordinada.”
+“Art. 18. À Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Especializado Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário Coordenador de Articulação e pelo Secretário Especializado Regional a que estiver subordinada.”
 
-“Art. 18. Á Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Extraordinário Regional, cumprindo- lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário de Articulação Regional a que estiver subordinada.”
+“Art. 18. Á Assessoria de Coordenação compete prestar assessoramento especializado ao Secretário Extraordinário Regional, cumprindo-lhe desenvolver análise de estudos e pesquisas, além de desempenhar outras atribuições que lhe forem determinadas pelo Secretário de Articulação Regional a que estiver subordinada.”
 
 ###### Subseção III Da Divisão de Secretaria e Apoio de Coordenação
 

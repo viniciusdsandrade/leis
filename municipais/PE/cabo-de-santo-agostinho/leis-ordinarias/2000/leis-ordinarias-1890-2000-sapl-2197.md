@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2197"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2133/text"
 sha256_fonte: "3a3a845b9c05b4579496307d50801afb1fa3bfc9e14464d8f680f05f8d57be65"
-sha256_texto: "85e6ab41244d9297cf5a3019f511cdcbb6054477dfba6e8ebd9a7834f8389249"
+sha256_texto: "b2558a264b0721117e442b5ae1b68ddd238c2a39c38bc0ed21aa2fe7c1650931"
 capturado_em_fonte: "2026-10-27T21:50:26.238542-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -26,7 +26,7 @@ RECONHECE COMO DE UTILIDADE PÚBLICA A FUNDAÇÃO ESPIRITA LAR DO AMANHÃ, FAÇO
 
 Art. 1º.
 
-Fica reconhecida como de uti­lidade pública, à nível municipal, a FUNDAÇÃO ESPIRITA "LAR DO AMANHÃ", com sede na rodovia do Contorno da BR-101-Sul, Km 101 nesta cidade do Cabo de Santo Agostinho, Estado de Pernambuco.
+Fica reconhecida como de utilidade pública, à nível municipal, a FUNDAÇÃO ESPIRITA "LAR DO AMANHÃ", com sede na rodovia do Contorno da BR-101-Sul, Km 101 nesta cidade do Cabo de Santo Agostinho, Estado de Pernambuco.
 
 
 Art. 2º.

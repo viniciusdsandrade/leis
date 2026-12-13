@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.485 ' de 15 de outubro de 19 91
 
-Reconhece de Utilidade Pública a As- sociação dos Amigos e Moradores do Bairro Popular e dá outras providên- cias.
+Reconhece de Utilidade Pública a Associação dos Amigos e Moradores do Bairro Popular e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a As sociação dos Amigos e Moradores do Bairro Popular, com sede e foro na comarca de Santa Rita, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

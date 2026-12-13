@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.038 de 2 de abr11 de 1954. Autoriza o Governo do Es- tado a doar terreno.
+LEI N. 1.038 de 2 de abr11 de 1954. Autoriza o Governo do Estado a doar terreno.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei?
 

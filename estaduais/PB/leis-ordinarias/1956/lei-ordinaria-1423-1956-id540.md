@@ -51,18 +51,18 @@ c) @ 12.000,00 (doze mil cruzeiros) para as Esoolas Comerciais da Capital;
 
 d) @ 24.000,00 (vinte e quatro mil cruzeiros) para as Escolas Comerciaia do Interior do Estado.
 
-**Parágrafo único** - Não terão direito a êsse auxílio os estabelecimentos da Capital, que ministrarem outros cursos, a- lém do comercial.
+**Parágrafo único** - Não terão direito a êsse auxílio os estabelecimentos da Capital, que ministrarem outros cursos, além do comercial.
 
 **Art. 69** - Para fazer jús aos benefícios de que trata esta lei, o estabelecimento de ensino deverá preencher os se - guintes requisitos: 1) funcionar sob o regime de fiscalização do Govêrno Pederal; 2) ter personalidade jurídica; 3) ser reconhecida de utilidade pública, por lo1 nu- nicipal, estadual ou federal; 4) conceder a alunos pobres, abatimentos sobre as a- nuidades cobradas; 5) conceder bolsas de estudo gratuito a alunos reco - nhecidamente pobres, que as requererem, até 30% sôbre o total da matrícuta anual; 6) ser regiatrado no Departamento de Educação do Este, do• Parágrafo unico - O registro de que trata o presente artigo, sorá requerido poño extero desatabalecimento de ensi no, acompanhado de atestado fornecido pelo Serviço Nacional d' Aprendizagem Comeroial (SENAC), ao Secretário de Estado da Ee cação e Saúde e será deferido mediante a comprovação de que tisfaz os requisitos desta lei.
 
-**Art. 7°** - Os benefícios desta lei serão concedidos a requerimento do diretor do estabelecimento de ensino ou da Associação nantenedora da Escola, dirigido ao Secretario de Estado da Educação e Saúde e deverá, obrigatóriamente, ser a- companhado de laudo técnico opinativo do SENAC.
+**Art. 7°** - Os benefícios desta lei serão concedidos a requerimento do diretor do estabelecimento de ensino ou da Associação nantenedora da Escola, dirigido ao Secretario de Estado da Educação e Saúde e deverá, obrigatóriamente, ser acompanhado de laudo técnico opinativo do SENAC.
 
-**Art. 89** - Será cancelado o registro do estabelecimen to que deixr de preencher os requisitos do art. 69, que sus- pender o sei funcionamento ou que deixar de ser fiacalizado pelo Govêro Federal.
+**Art. 89** - Será cancelado o registro do estabelecimen to que deixr de preencher os requisitos do art. 69, que suspender o sei funcionamento ou que deixar de ser fiacalizado pelo Govêro Federal.
 
 **Art. 98** - Os auxilios concedidos em leis anteriores e que seja superiores aos concedidos na presente lei, serão mantidos.
 
 Art. 10! - Para fazer face às despesas decorrentes desta lei, a Secretaria de Educação e Saúde fará consignar no orçamento anual, em verba própria, a quantia necessária e cor respondente aos estabelecimentos nela registrados e maie uma quantia suficiente para o auxílio de instalação dos que entra rem em funcionamento durante o exercício.
 
-**Art. 119** - Esta lei entrará em vigor a 1º de janei- ro de 1956, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 9 de Janeiro de 1956
+**Art. 119** - Esta lei entrará em vigor a 1º de janeiro de 1956, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 9 de Janeiro de 1956
 
 Demis temant de com 22 Presidente 12 Secretário 2ª Secretario (PUBLICADA NO DIARIO DA ASSEMBLEIA LEGISLATIVA EM 11 - 1 - 56)

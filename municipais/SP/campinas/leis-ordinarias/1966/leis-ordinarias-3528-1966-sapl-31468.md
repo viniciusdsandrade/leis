@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 21638 - PLO 19
 fonte: "https://sapl.campinas.sp.leg.br/norma/31468"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1966/31468/31468_texto_integral.pdf"
 sha256_fonte: "047025822d8a8c55d0d4ff340db50f100c76b9dbdf57837343e18aed1ed767d2"
-sha256_texto: "b60894ddcf3c92e8568c311f4308e55360fa43acdf3075e5d12e8d070dce21b4"
+sha256_texto: "35b15cdc796b0c64fdef898fcccb2881470c66377f63b73f2c790352ac5bb6c1"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal DECRETA e eu prefeito do município de Campinas, promulgo a 
 
 **Art. 1º** – O imposto devido pelas transmissões oriundas de promessas ou compromisso de compra e venda e de permuta de imóveis poderá ser pago, até 28 de dezembro de 1966, a partir da publicação da presente lei, tomando-se por base o valor do imóvel prometido ou compromissado na data do compromisso ou promessa.
 
-**Art. 2º** – É facultado também, dentro do mesmo prazo do artigo anterior, ao compromissário comprador, bem como aos cessionários, ainda que esteja quitado ou vendido o compromisso, recolher por antecipação e pelo valor do imóvel na data do compromisso originário, o imposto sobre transmissão de propriedade imobiliária inter- vivos, devido pela transmissão.
+**Art. 2º** – É facultado também, dentro do mesmo prazo do artigo anterior, ao compromissário comprador, bem como aos cessionários, ainda que esteja quitado ou vendido o compromisso, recolher por antecipação e pelo valor do imóvel na data do compromisso originário, o imposto sobre transmissão de propriedade imobiliária inter-vivos, devido pela transmissão.
 
 **Art. 3º** – Nas hipóteses previstas nos artigos anteriores respeitar-se-á o valor constante do contrato o escritura quando neles figurarem, com outorgantes vendedores, entidades autárquicas municipais, estaduais e federais.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cacu.go.leg.br/norma/2245"
 fonte_texto: "https://sapl.cacu.go.leg.br/ta/223/text"
 sha256_fonte: "306341c899444e9ed6ebb457b34ac9ab68d527f6adf9f1ad91cea9867f23ae0d"
-sha256_texto: "1b7d00b9bfa73069b102ee102848b1623059e92f0d5c0ae34fda114b00f90daa"
+sha256_texto: "39e7e2390e4febc39ff94066e7af864da50f80737e3a8d1e4a517087fe6951cf"
 capturado_em_fonte: "2026-10-27T21:35:26.851929-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -147,7 +147,7 @@ O Comitê Gestor Municipal da Micro e Pequena Empresa terá como função princi
 
 § 2º
 
-O Comitê Gestor Municipal será responsável por realizar estudos ne-cessários à implantação da unicidade do processo de registro, legalização e baixa das MPE locais, devendo para tanto articular as competências da administração pública municipal com as dos demais órgãos de outras esferas públicas envolvidas na for¬malização empresarial, buscando, em conjunto, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo, sob a perspec¬tiva do usuário.
+O Comitê Gestor Municipal será responsável por realizar estudos necessários à implantação da unicidade do processo de registro, legalização e baixa das MPE locais, devendo para tanto articular as competências da administração pública municipal com as dos demais órgãos de outras esferas públicas envolvidas na for¬malização empresarial, buscando, em conjunto, compatibilizar e integrar procedimentos, de modo a evitar a duplicidade de exigências e garantir a linearidade do processo, sob a perspec¬tiva do usuário.
 
 
 § 3º
@@ -213,7 +213,7 @@ concentrar o atendimento ao público no que se refere a todas as ações burocr�
 
 II –
 
-disponibilizar todas as informações prévias necessárias ao em-presário para que ele se certifique, antes de iniciar o processo de abertura da empresa, de que não haverá restrições relativas à sua escolha quanto ao tipo de negócio, local de funciona¬mento e razão social, bem como das exigências legais a serem cumpridas nas esferas municipal, estadual e federal, tanto para abertura quanto para o funcionamento e baixa da empresa;
+disponibilizar todas as informações prévias necessárias ao empresário para que ele se certifique, antes de iniciar o processo de abertura da empresa, de que não haverá restrições relativas à sua escolha quanto ao tipo de negócio, local de funciona¬mento e razão social, bem como das exigências legais a serem cumpridas nas esferas municipal, estadual e federal, tanto para abertura quanto para o funcionamento e baixa da empresa;
 
 
 III –
@@ -424,7 +424,7 @@ não ocorrendo a contratação da microempresa ou empresa de pequeno porte, na f
 
 III –
 
-no caso de equivalência dos valores apresentados pelas mi-croempresas e empresas de pequeno porte que se encon¬trem nos intervalos estabelecidos nos §§ 1º e 2º do artigo 24 desta lei, será realizado sorteio entre elas para que se identifique aquela que primeiro poderá apresentar melhor oferta.
+no caso de equivalência dos valores apresentados pelas microempresas e empresas de pequeno porte que se encon¬trem nos intervalos estabelecidos nos §§ 1º e 2º do artigo 24 desta lei, será realizado sorteio entre elas para que se identifique aquela que primeiro poderá apresentar melhor oferta.
 
 
 § 1º
@@ -444,7 +444,7 @@ No caso de pregão, a microempresa ou empresa de pequeno porte mais bem classifi
 
 Art. 26.
 
-A Administração Pública Municipal poderá realizar processo licita-tório:
+A Administração Pública Municipal poderá realizar processo licitatório:
 
 
 I –

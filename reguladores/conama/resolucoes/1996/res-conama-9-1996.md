@@ -23,7 +23,7 @@ Define “corredor de vegetação entre remanescentes” como área de trânsito
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, alterada pela Lei nº 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto nº 99.274, de 06 de junho de 1990, e Lei nº 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei nº 8.490, de 19 de novembro de 1992, e tendo em vista o disposto em seu Regimento Interno, e Considerando o disposto no artigo 225 da Constituição Federal, em especial a definição de Mata Atlântica como Patrimônio Nacional; Considerando a necessidade de dinamizar a implementação do Decreto nº 750/93, referente à proteção da Mata Atlântica; Considerando a necessidade de se definir “corredores entre remanescentes” citado no artigo 7o do Decreto nº 750/93, assim como estabelecer parâmetros e procedimentos para a sua identificação e proteção, Resolve:
 
-**Art. 1o** Corredor entre remanescentes caracteriza-se como sendo faixa de cobertura vegetal existente entre remanescentes de vegetação primária em estágio médio e avança- do de regeneração, capaz de propiciar habitat ou servir de área de trânsito para a fauna residente nos remanescentes.
+**Art. 1o** Corredor entre remanescentes caracteriza-se como sendo faixa de cobertura vegetal existente entre remanescentes de vegetação primária em estágio médio e avançado de regeneração, capaz de propiciar habitat ou servir de área de trânsito para a fauna residente nos remanescentes.
 
 **Parágrafo único.** Os corredores entre remanescentes constituem-se:
 

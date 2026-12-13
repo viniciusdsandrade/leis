@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 **Art. 20** - 0 prazo de isenção correrá a partir do funcionamento do Moinho Paraibano S/A e esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de setembro de 1953; 65º da Proclamação da Re- pública.
+**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de setembro de 1953; 65º da Proclamação da República.
 
 Publicada no DIÁRIO CPICTAL deste dete.

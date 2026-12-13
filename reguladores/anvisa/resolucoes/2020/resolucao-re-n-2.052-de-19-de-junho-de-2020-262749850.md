@@ -827,19 +827,19 @@ braquetes cerâmicos u.o.
 
 VALFLUX COMERCIO DE MATERIAIS HOSPITALARES LTDA / 03.872.497/0001-26
 
-Oclusores Evermend - VSD
+Oclusores Evermend™ - VSD
 
 25351.376603/2020-82 / 80174300028
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 1379859206
 
-Oclusores Evermend - ASD
+Oclusores Evermend™ - ASD
 
 25351.069838/2020-11 / 80174300027
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 0316390203
 
-Oclusores Evermend - PDA
+Oclusores Evermend™ - PDA
 
 25351.376604/2020-27 / 80174300029
 

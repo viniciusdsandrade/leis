@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1153"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/516/text"
 sha256_fonte: "0b47478ec7a57f44bc4b84edb6e37df322fb8df7eacbb344eee644ffac399943"
-sha256_texto: "adfa442c7a75ecc21a56cfab0c644d538324be415ce9e0851f20bf129ea1a565"
+sha256_texto: "a7a141979f8b42b60129fd4c5fadbc2d17e8f60d378a855ceb0b121c515e8c72"
 capturado_em_fonte: "2026-10-27T17:24:46.558441-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -45,5 +45,5 @@ Revogadas as disposições em contrário, esta lei entrará em vigor na data de 
 Prefeitura Municipal de Bicas, 3 de dezembro de 1970.  
   
 Gilson Lamha  
-  Prefeito Municipal
+Prefeito Municipal
 

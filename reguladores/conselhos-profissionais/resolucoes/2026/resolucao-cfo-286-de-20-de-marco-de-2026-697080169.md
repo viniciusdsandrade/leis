@@ -168,7 +168,7 @@ VI - suporte para fluido endovenoso; e
 
 VII - carro ou maleta para atendimento de emergência cardiorrespiratória, contendo:
 
-a) ressuscitador manual do tipo balão autoinﬂável com reservatório e máscara;
+a) ressuscitador manual do tipo balão autoinflável com reservatório e máscara;
 
 b) sondas para aspiração;
 
@@ -226,7 +226,7 @@ VII - suporte para fluido endovenoso; e
 
 VIII - carro ou maleta para atendimento de emergência cardiorrespiratória, contendo:
 
-a) ressuscitador manual do tipo balão autoinﬂável com reservatório e máscara;
+a) ressuscitador manual do tipo balão autoinflável com reservatório e máscara;
 
 b) sondas para aspiração;
 

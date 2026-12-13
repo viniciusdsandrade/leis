@@ -449,7 +449,7 @@ a) realizar pesquisas relativas à transformação química e fisica das substâ
 
 derivados de petróleo, metais, tintas e vernizes, produtos alimentícios, materiais sintéticos e outros;
 
-b) estudar as operações de transformação fisico- química, analisando detalhadamente as diversas etapas dos processos de aquecimento, resfriamento, trituração, mistura, separação, destilação e filtragem, observando as reações químicas, como hidrólise, oxidação, eletrólise, absorção e outras, para aplicá-las com o objetivo de utilizá-las no controle de qualidade;
+b) estudar as operações de transformação fisico-química, analisando detalhadamente as diversas etapas dos processos de aquecimento, resfriamento, trituração, mistura, separação, destilação e filtragem, observando as reações químicas, como hidrólise, oxidação, eletrólise, absorção e outras, para aplicá-las com o objetivo de utilizá-las no controle de qualidade;
 
 c) acompanhar as diferentes fases de construção, montagem, operação, manipulação e reparação das instalações de tratamento químico, orientando os técnicos e agentes de mestria, para comprovar a observância das especificações técnicas e normas de segurança;
 
@@ -531,7 +531,7 @@ XI - preencher fonnulários, boletins, mapas, tabelas e outros documentos;
 
 XII - providenciar o material de consumo do setor;
 
-XIII - providenciar a manutenção e controlar a movimentação de bens patrimoniais do setor de trabalho; XIV executar outras atividades técnico- administrativas, no mesmo nível de complexidade, referentes às atribuições específicas do setor de trabalh~
+XIII - providenciar a manutenção e controlar a movimentação de bens patrimoniais do setor de trabalho; XIV executar outras atividades técnico-administrativas, no mesmo nível de complexidade, referentes às atribuições específicas do setor de trabalh~
 
 \* '
 

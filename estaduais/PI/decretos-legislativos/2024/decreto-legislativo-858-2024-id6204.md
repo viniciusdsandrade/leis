@@ -51,7 +51,7 @@ Senhor Marcello Terto e Silva,
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo que acolhendo proposição do Deputado Ziza Carvalho, o Plenário da Assembleia Legislativa do Estado do Piauí, nos termo da Resolução nº 417, de 17 de novembro de 2008, decidiu atribuir ao nobre Advogado a Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", honraria materializada através do Decreto Legislativo nº 858, de 28 de maio de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Respeitosamente,
 

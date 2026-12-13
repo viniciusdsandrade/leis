@@ -23,6 +23,6 @@ LEI N. 590 de 25 de de 19 51 outubro Autoriza a ahertura de crédito nara a cons
 
 **Art. 2º** - O Governador do Istado poderá desa - propriar ou adquirir por compra os terrenos que forem neces sarios a bacia hidraulica da obra de que trata a presente Lei.
 
-**Art. 3º** - Revoram-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 25 de outubro de 1951; 632 da Proclamação da Re pública. Joia frenan de de tima
+**Art. 3º** - Revoram-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 25 de outubro de 1951; 632 da Proclamação da Re pública. Joia frenan de de tima
 
 Publicada no DIÁRIO OFICIAL de 28 do corrente. SECRETARIA DO GOVERNO, 29-Outubro-195.

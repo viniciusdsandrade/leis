@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Publicação: JORNAL OF
 fonte: "https://sapl.jardinopolis.sp.leg.br/norma/342"
 fonte_texto: "https://sapl.jardinopolis.sp.leg.br/media/sapl/public/normajuridica/2026/342/emenda_constitucional_44_de_06-04-26_-_pec_001-26-leg_-_publicacao.pdf"
 sha256_fonte: "d6937c8a7ed4034d4b08937121e9e3bba82527a9ed60293bcf33c56ce42b2a44"
-sha256_texto: "03aae8839f39191e5d6007aaa1475fb50f9cdce4f3ecacbb54933471df175804"
+sha256_texto: "b26703e9810b2706be4048afb269a435fe77d6b62c9232e0a2ef91cb4bad2f2b"
 baixado_em: "2026-10-15"
 ---
 
@@ -18,7 +18,7 @@ baixado_em: "2026-10-15"
 
 JORNAL OFICIAL - MUNICÍPIO DE JARDINÓPOLIS Segunda-feira, 13 de abril de 2026 Ano XLI | Edição nº 1854 | Página 28 de 34
 
-Outros atos oﬁciais Outros atos oﬁciais
+Outros atos oficiais Outros atos oficiais
 
 Pág 1 de 2 | Validação & Hash: https://app.assinadoc.com/validate/b2cGhE6PLeoHT2wyAyzOqNThZpsLTpHO | Assinado digitalmente por Assinadoc®
 

@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 LEI N.0 5. 386 . de 07 de fevereiro de 1991
 
-Fixa o valor do salário basico de Funções Permanentes vinculadas à Lei Com- plementar nQ 25/81 que especifica, e ado- ta outras providências .
+Fixa o valor do salário basico de Funções Permanentes vinculadas à Lei Complementar nQ 25/81 que especifica, e adota outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a segumte Lei:
 
-Art. lQ - t:! fixado em Cr$ 30.142,99 (trinta mil, cen- to e quarenta e dois cruzeiros e noventa e nove centavos), a par- tir de lQ de dezembro de 1990, o valor do salário básico das Fun- ções Permanentes do quadro a que se refere a Lei Complementar nQ 25/81 e ao agrupamento regido pela CLT, a seguir identificada s:
+Art. lQ - t:! fixado em Cr$ 30.142,99 (trinta mil, cento e quarenta e dois cruzeiros e noventa e nove centavos), a partir de lQ de dezembro de 1990, o valor do salário básico das Funções Permanentes do quadro a que se refere a Lei Complementar nQ 25/81 e ao agrupamento regido pela CLT, a seguir identificada s:
 
 CLASSIFICAÇÃO FUNCIONAL DENOMINAÇÃO 0.014.85 Técnico de Arquivologia 0.030.85 Professor de Arquivologia
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 07 de fevereiro de 1991; 103Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de fevereiro de 1991; 103Q da Proclamação da República.
 
 /nvs
 

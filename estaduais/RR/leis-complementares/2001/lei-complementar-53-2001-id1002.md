@@ -699,7 +699,7 @@ II - investido no mandato de Prefeito, será afastado do cargo, emprego ou funç
 
 III - investido no mandato de Vereador:
 
-a) havendo compatibilidade de horário perceberá as vantagens de seu cargo, emprego ou função, er- se prejuízo da remuneração do cargo eletivo;
+a) havendo compatibilidade de horário perceberá as vantagens de seu cargo, emprego ou função, erse prejuízo da remuneração do cargo eletivo;
 
 b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe facultado optar pe a sua remuneração.
 
@@ -1261,7 +1261,7 @@ SEÇÃO 1 Do Inquérito
 
 Palácio Senador Helio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 OVERNO Tela.: (095) 623-1663/ 623-1979/ 623-1410 -- Fax: (095) 623-2410 E RORAIMA Idry fu4uu, é aqui,
 
-§ 2' O procurador do acusado poderá assistir ao interrogatório, bem como à inquirição das testemunhas, sendo-lhe vedado interferir nas perguntas e respostas, facultando-se-lhe, porém, reinquiri- las, por intermédio do presidente da comissão.
+§ 2' O procurador do acusado poderá assistir ao interrogatório, bem como à inquirição das testemunhas, sendo-lhe vedado interferir nas perguntas e respostas, facultando-se-lhe, porém, reinquiri-las, por intermédio do presidente da comissão.
 
 **Art. 154.** Quando houver dúvida sobre a sanidade mental do acusado, a comissão proporá à autoridade competente que ele seja submetido à exame por junta médica oficial, da qual participe pelo menos um médico psiquiatra.
 

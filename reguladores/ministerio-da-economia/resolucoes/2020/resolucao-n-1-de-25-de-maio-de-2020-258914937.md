@@ -31,13 +31,13 @@ Autorizar a obtenção de cooperação financeira não-reembolsável, nos seguin
 
 até US$ 1.000.000.000,00 - Banco Interamericano de Desenvolvimento - BID
 
-até  200.000.000,00 - Agência Francesa de Desenvolvimento - AFD
+até € 200.000.000,00 - Agência Francesa de Desenvolvimento - AFD
 
 5\. Valor do Empréstimo: até US$ 1.000.000.000,00 - Banco Internacional para Reconstrução e Desenvolvimento - BIRD
 
 até US$ 350.000.000,00 - Corporação Andina de Fomento - CAF
 
-até  350.000.000,00 - KfW Entwicklungsbank
+até € 350.000.000,00 - KfW Entwicklungsbank
 
 até US$ 1.000.000.000,00 - New Development Bank - NDB
 

@@ -17,7 +17,7 @@ GOVÊR NO DA PARAIBA
 
 LEI N.º s. 579 , de 19 de maio de 1992
 
-Reconh ece de Utilida de Públic a a Fun- dação Centro de Amparo à Velhic e "Je- sus Maria José", com sede e foro na ci dade de Sousa, neste Estado e dá ou- tras provid ências .
+Reconh ece de Utilida de Públic a a Fundação Centro de Amparo à Velhic e "Jesus Maria José", com sede e foro na ci dade de Sousa, neste Estado e dá outras provid ências .
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. lO - Fica reconh ecida de utilida de públic a a Fun dação Centro de Ampa
 
 **Art. 30** - Revoga m-se as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 19 de maio de 19921 1040 da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 19921 1040 da Proclam ação da Repúbl ica.
 
 ONMOOQ.\_;j GOVERNADOR
 

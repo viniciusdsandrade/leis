@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143477
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143477/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143477"
-sha256_texto: "2d5b9425fa3fdd9f671fb8e3986df33de730dc53704739ac3e77b9aa03559fd5"
+sha256_texto: "a1649e4d682f2f1f2dac106dabf8e836fd656b2816b95d77478e0edabad498ab"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 55, de 26 de março de 2025
@@ -158,7 +158,7 @@ Consolidação das Leis do Trabalho - CLT:
 
 § 1o Integram o salário a importância fixa estipulada, as gratificações legais e as comissões pagas pelo empregador. (Redação dada pela Lei nº 13.467, de 2017)
 
-§ 2o As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
+§ 2o As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
 
 § 4o Consideram-se prêmios as liberalidades concedidas pelo empregador em forma de bens, serviços ou valor em dinheiro a empregado ou a grupo de empregados, em razão de desempenho superior ao ordinariamente esperado no exercício de suas atividades. (Redação dada pela Lei nº 13.467, de 2017)
 

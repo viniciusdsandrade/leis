@@ -293,7 +293,7 @@ a) no recebimento, por delegação, das citações iniciais;
 
 b) na distribuição, aos órgãos de atividades-fim, dos processos administrativos encaminhados à Procuradoria Geral do Estado;
 
-c) na apreciação dos pareceres emitidos pelos órgãos de atividades- fim.
+c) na apreciação dos pareceres emitidos pelos órgãos de atividades-fim.
 
 IV - prestar assistência direta ao Procurador-Geral do Estado;
 

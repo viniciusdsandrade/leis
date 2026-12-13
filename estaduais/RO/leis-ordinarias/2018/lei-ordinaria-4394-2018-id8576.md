@@ -17,27 +17,27 @@ baixado_em: 2026-10-13
 
 AutorDep. Anderson do Singeperon D. O. n° 186 de 10/10/2018
 
-LEI N° 4.394, DE 3 DE OUTUBRO DE 2018. Torna obrigatório o ensino da disciplina de Língua Espanhola no currículo do ensino mé- dio da rede estadual de ensino do Estado de Rondônia, ao lado da Língua Inglesa, con- forme artigo 35 da Lei Federal n° 9.394/1996, alterada pela Lei Federal n° 13.415/17.
+LEI N° 4.394, DE 3 DE OUTUBRO DE 2018. Torna obrigatório o ensino da disciplina de Língua Espanhola no currículo do ensino médio da rede estadual de ensino do Estado de Rondônia, ao lado da Língua Inglesa, conforme artigo 35 da Lei Federal n° 9.394/1996, alterada pela Lei Federal n° 13.415/17.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** A oferta da disciplina de Língua Espanhola fica introduzida obrigatoriamen- te no currículo do ensino médio da rede estadual de ensino do Estado de Rondônia, ao lado da Língua Inglesa, conforme artigo 35 da Lei Federal n° 9.394/1996, alterada pela
+**Art. 1°.** A oferta da disciplina de Língua Espanhola fica introduzida obrigatoriamente no currículo do ensino médio da rede estadual de ensino do Estado de Rondônia, ao lado da Língua Inglesa, conforme artigo 35 da Lei Federal n° 9.394/1996, alterada pela
 
 Lei Federal n° 13.415/17.
 
-**§ 1º.** A oferta da disciplina de Língua Espanhola ficará facultativa no ensino funda- mental, dentro da parte diversificada do currículo.
+**§ 1º.** A oferta da disciplina de Língua Espanhola ficará facultativa no ensino fundamental, dentro da parte diversificada do currículo.
 
-**§ 2º.** A disciplina de Língua Espanhola terá, no mínimo, a carga horária de uma ho- ra-aula em cada ano letivo.
+**§ 2º.** A disciplina de Língua Espanhola terá, no mínimo, a carga horária de uma hora-aula em cada ano letivo.
 
 **Art. 2°.** As aulas de língua espanhola serão ofertadas no horário regular dos sistemas de ensino.
 
-**Art. 3º.** Processo de ensino-aprendizagem far-se-á seguindo orientações metodoló- gicas expressas na Base Nacional Comum Curricular.
+**Art. 3º.** Processo de ensino-aprendizagem far-se-á seguindo orientações metodológicas expressas na Base Nacional Comum Curricular.
 
-**Art. 4°.** Os profissionais que poderão lecionar esta disciplina deverão ser formados em Licenciatura Plena em Letras-Espanhol, Licenciatura Plena em Letras com dupla ha- bilitação em Espanhol-Português ou em Licenciatura Plena em Letras com pós-graduação em Espanhol.
+**Art. 4°.** Os profissionais que poderão lecionar esta disciplina deverão ser formados em Licenciatura Plena em Letras-Espanhol, Licenciatura Plena em Letras com dupla habilitação em Espanhol-Português ou em Licenciatura Plena em Letras com pós-graduação em Espanhol.
 
-**Art. 5º.** Os sistemas de ensino e as unidades educacionais deverão adaptar seus cur- rículos e grades curriculares para atendimento desta Lei a partir do ano letivo de 2019.
+**Art. 5º.** Os sistemas de ensino e as unidades educacionais deverão adaptar seus currículos e grades curriculares para atendimento desta Lei a partir do ano letivo de 2019.
 
-**Art. 6º.** Ao Poder Executivo caberá a elaboração dos atos de regulamentação refe- rentes às normas estabelecidas nesta Lei.
+**Art. 6º.** Ao Poder Executivo caberá a elaboração dos atos de regulamentação referentes às normas estabelecidas nesta Lei.
 
 **Art. 7°.** Fica revogada a Lei n° 1.609, de 24 de abril de 2006.
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 8.083, DE 7 DE JANEIRO DE 2026.
 
-ESTABELECE diretrizes para a preservação e restauração do patrimônio histórico- cultural do Estado do Amazonas.
+ESTABELECE diretrizes para a preservação e restauração do patrimônio histórico-cultural do Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

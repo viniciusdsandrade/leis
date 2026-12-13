@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tresranchos.go.leg.br/norma/2"
 fonte_texto: "https://sapl.tresranchos.go.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica.pdf"
 sha256_fonte: "f6e20e828e4af3b0d07dd8ec45f05d4ed62c11dd0dbd9152166153bbb6411e38"
-sha256_texto: "517d4d085ac21d4405c3d8f5608019b1f93aba93bedaa5ed1d55b96cbafbf65b"
+sha256_texto: "050e0fc1965c376243a6e2fd10bcc9eeae9e726b1c6f24e3fd2bfe0745d0610a"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,9 +23,9 @@ CAMARA MUNICIPAL DE TRES RANCHOS
 
 LEI ORGÂNICA DO MUNICÍPIO DE TRÊS RANCHOS
 
-SOB A PROTEÇÃO DE DEUS E EM NOME DO POVO DE TRÊS RAN- CHOS, NÓS, VEREADORES INVESTIDO NO PODER DE ELABORAR A •
+SOB A PROTEÇÃO DE DEUS E EM NOME DO POVO DE TRÊS RANCHOS, NÓS, VEREADORES INVESTIDO NO PODER DE ELABORAR A •
 
-LEI ORGÂNICA DO MUNICÍPIO, FIEIS ÀS TRADIÇÕES HISTÓRICAS' E AOS ANSEIOS DE NOSSO POVO, À PROTEÇÃO DOS DIREITOS FUN- DAMENTAIS DA PESSOA HUMANA E AO MEIO AMBIENTE, BUSCANDO ' DEFINIR E LIMITAR A AÇÃO DO MUNICÍPIO, NA CONSECUÇÃO DE ' SEUS OBJETIVOS, VISANDO PROMOVER A LIBERDADE, PAZ E A JUS TIÇA SOCIAL, APROVAMOS E PROMULGAMOS A PRESENTE LEI ORGÂ- NICA DO MUNICÍPIO. TRÊS RANCHOS-GO, 05 DE ABRIL DE 1990.
+LEI ORGÂNICA DO MUNICÍPIO, FIEIS ÀS TRADIÇÕES HISTÓRICAS' E AOS ANSEIOS DE NOSSO POVO, À PROTEÇÃO DOS DIREITOS FUNDAMENTAIS DA PESSOA HUMANA E AO MEIO AMBIENTE, BUSCANDO ' DEFINIR E LIMITAR A AÇÃO DO MUNICÍPIO, NA CONSECUÇÃO DE ' SEUS OBJETIVOS, VISANDO PROMOVER A LIBERDADE, PAZ E A JUS TIÇA SOCIAL, APROVAMOS E PROMULGAMOS A PRESENTE LEI ORGÂNICA DO MUNICÍPIO. TRÊS RANCHOS-GO, 05 DE ABRIL DE 1990.
 
 SUMARIO
 
@@ -105,19 +105,19 @@ TITULO I DA ORGANIZAÇÃO GERAL DO MUNICIPIO CAPITULO I
 
 ##### SEÇÃO I DA ORGANIZAÇÃO POLITICO-ADMINISTRATIVA Proun ego a Prusente lei, registre-se exublidue-se
 
-**Art. 1º** - O Município de Três Ranchos é uma unidade do ter ritório do Estado de Goiás e integrante da organização político-ad- ministrativa da República Federativa do Brasil. É dotado de autono- mia política, administrativa e financeira e reger-se-a pela Consti- tuição Federal, pela Constitução Estadual e por esta Lei Orgânica, votada em dois turnos, com interstício mínimo de dez dias e aprova- ção por dois terços do Plenário da Câmara Municipal, que a promulga rá, para que seja publicada pelo Executivo Municipal no prazo de ' dez dias, não lhe cabendo veto.
+**Art. 1º** - O Município de Três Ranchos é uma unidade do ter ritório do Estado de Goiás e integrante da organização político-ad- ministrativa da República Federativa do Brasil. É dotado de autonomia política, administrativa e financeira e reger-se-a pela Constituição Federal, pela Constitução Estadual e por esta Lei Orgânica, votada em dois turnos, com interstício mínimo de dez dias e aprovação por dois terços do Plenário da Câmara Municipal, que a promulga rá, para que seja publicada pelo Executivo Municipal no prazo de ' dez dias, não lhe cabendo veto.
 
 **Art. 2º** - São símbolos do Município a Bandeira e o Hino, ' que representam a sua cultura e a sua história.
 
 **Art. 3º** - 0 dia 19 de outubro é data magna municipal.
 
-**Art. 4º** - São poderes do Município, independentes e harmô- nicos entre si, o Legislativo, exercido pela Câmara Municipal, e o Executivo, exercido pelo Prefeito. § Unico - Ressalvadas as exceções previstas nesta Lei, é ' vedado, a qualquer dos Poderes, delegar atribuições; quem for inves tido na função de um deles não poderá exercer a de outro.
+**Art. 4º** - São poderes do Município, independentes e harmônicos entre si, o Legislativo, exercido pela Câmara Municipal, e o Executivo, exercido pelo Prefeito. § Unico - Ressalvadas as exceções previstas nesta Lei, é ' vedado, a qualquer dos Poderes, delegar atribuições; quem for inves tido na função de um deles não poderá exercer a de outro.
 
 **Art. 5º** - A sede do Município dá-lhe o nome e tem a catego ria de cidade.
 
 ##### SEÇÃO II Da Divisão Administrativa do Município
 
-**Art. 60** - Lei Municipal disporá sobre a criação, organiza- ção, supressão e fusão de Distritos com finalidade administrativa,' atendidos os seguintes requisitos:
+**Art. 60** - Lei Municipal disporá sobre a criação, organização, supressão e fusão de Distritos com finalidade administrativa,' atendidos os seguintes requisitos:
 
 I - consulta prévia, mediante plebiscito, às populações di retamente interessadas;
 
@@ -125,19 +125,19 @@ CÂMARA MUNICIPAL DE TRES RANCHOS
 
 II - população, eleitorado e arrecadação não inferiores à 5ª parte exigida para a criação de Municípios;
 
-III - existência concomitante, na povoação-sede, de pelo me nos 50 moradias, escola pública, posto de saíde, posto policial e ca deia pública. § Unico - O processo de criação de Distritos terá início ' com representação dirigida à Câmara Municipal, assinada, no mínimo,' por 30% dos eleitores, com domicílio eleitoral na respectiva povoa-' ção, comprovando-se os requisitos mencionados nos incisos I, II e ' III do artigo anterior com a juntada de certidões da Fundação Insti- tuto Brasileiro de Geografia e Estatistica, do Tribunal Regional E- leitoral, do agente municipal de estatística ou repartição do Municí pio, dos órgãos fazendários estadual e municipal, da Secretaria esta dual ou municipal de Educação e das Secretarias de Saúde e Segurança Pública do Estado.
+III - existência concomitante, na povoação-sede, de pelo me nos 50 moradias, escola pública, posto de saíde, posto policial e ca deia pública. § Unico - O processo de criação de Distritos terá início ' com representação dirigida à Câmara Municipal, assinada, no mínimo,' por 30% dos eleitores, com domicílio eleitoral na respectiva povoa-' ção, comprovando-se os requisitos mencionados nos incisos I, II e ' III do artigo anterior com a juntada de certidões da Fundação Instituto Brasileiro de Geografia e Estatistica, do Tribunal Regional E- leitoral, do agente municipal de estatística ou repartição do Municí pio, dos órgãos fazendários estadual e municipal, da Secretaria esta dual ou municipal de Educação e das Secretarias de Saúde e Segurança Pública do Estado.
 
 **Art. 7º** - A área do Distrito terá as divisas descritas com precisão, com a observância das seguintes normas:
 
-I - linhas geodésicas entre pontos bem identificados, evi-' ta do-se, tarto quanto possível, formas assimétricas, estrangulamen- tos e alongamentos exagerados;
+I - linhas geodésicas entre pontos bem identificados, evi-' ta do-se, tarto quanto possível, formas assimétricas, estrangulamentos e alongamentos exagerados;
 
 II - na hipótese de inexistência de linhas naturais, util1- zar-se-á linha reta, cujos extremos, pontos naturais ou não, sejam ' facilmente identificáveis.
 
-**§ 1º** - Os Distritos terão áreas contíguas e serão preserva- das a continuidade territorial e a unidade histórico-cultural do am- bi ente urbano.
+**§ 1º** - Os Distritos terão áreas contíguas e serão preservadas a continuidade territorial e a unidade histórico-cultural do ambi ente urbano.
 
 **§ 2º** - A criação de Distrito somente poderá ocorrer em ano que imediatamente preceder ao da realização de eleições municipais.
 
-**§ 3º** - A representação prevista no § único do artigo 6º da- rá entrada na Câmara Municipal até o dia 3l de maio do ano anterior' ao das eleições municipais.
+**§ 3º** - A representação prevista no § único do artigo 6º dará entrada na Câmara Municipal até o dia 3l de maio do ano anterior' ao das eleições municipais.
 
 **§ 40** - A administração do Distrito se fará com o auxílio de um Sub-prefeito nomeado pelo Prefeito, dentre os integrantes de uma lista tríplice com mais de 30% de assinaturas de eleitores da nova il nidade administrativa.
 
@@ -147,9 +147,9 @@ pelo Prefeito, em solenidade por este presidida, dentro do prazo de 30 dias, sob
 
 **Art. 9º** - A criação de Distrito far-se-á também pela fusão' de dois ou mais Distritos, que serão suprimidos, dispensável, nessa hipótese, a verificação dos requisitos do artigo 69.
 
-**Art. 10** - Somente mediante consulta plebiscitária à popula- ção do Distrito se fará a extinção deste ou, mediante lei municipal, nos seguintes casos:
+**Art. 10** - Somente mediante consulta plebiscitária à população do Distrito se fará a extinção deste ou, mediante lei municipal, nos seguintes casos:
 
-I - se verificada a perda de qualquer dos requisitos do ar- tigo 6º;
+I - se verificada a perda de qualquer dos requisitos do artigo 6º;
 
 II - destruição da sede, quando materialmente impossível a transferência da mesma para outro ponto do território municipal.
 
@@ -161,7 +161,7 @@ I - os que atualmente lhe pertencem e os que lhe vierem a ser atribuídos;
 
 II - direitos e ações e as coisas móveis e imóveis situadas no seu território e que não pertencerem à União, ao Estado e aos par ticulares.
 
-III - o produto da arrecadação dos tributos mencionados no artigo 12, inciso IV. § único - É assegurada ao Município, nos termos da lel, participação no resultado da exploração de recursos hídricos para fins de geração de energia elétrica, de outros recursos minerais ou de eventual zona econômica exclusiva no seu território, ou compensa- ção financeira por essa exploração. CAPITULO II Da Competência do Município
+III - o produto da arrecadação dos tributos mencionados no artigo 12, inciso IV. § único - É assegurada ao Município, nos termos da lel, participação no resultado da exploração de recursos hídricos para fins de geração de energia elétrica, de outros recursos minerais ou de eventual zona econômica exclusiva no seu território, ou compensação financeira por essa exploração. CAPITULO II Da Competência do Município
 
 ##### SEÇÃO I Da Competência Privativa
 
@@ -177,9 +177,9 @@ III - elaborar o orçamento anual e plurianual de investi-' mentos;
 
 IV - instituir e arrecadar os tributos de sua competencia, bem como aplicar suas rendas, sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei;
 
-V - criar, organizar, suprimir e fundir Distritos observa- da a legislação estadual;
+V - criar, organizar, suprimir e fundir Distritos observada a legislação estadual;
 
-VI - organizar e prestar, diretamente ou sob regime de con cessão ou permissão, os serviços públicos de interesse local, in- ' cluído e de transporte coletivo que terá caráter essencial e conce- der licença a exploração de táxis e fixar os pontos de estacionamen to;
+VI - organizar e prestar, diretamente ou sob regime de con cessão ou permissão, os serviços públicos de interesse local, in- ' cluído e de transporte coletivo que terá caráter essencial e conceder licença a exploração de táxis e fixar os pontos de estacionamen to;
 
 VII - manter, com a cooperação técnica e financeira da U- nião e do Estado, programas de educação pré-escolar e de ensino fun damental;
 
@@ -193,7 +193,7 @@ XI - dispor sobre administração, utilização e alienação ' dos bens públic
 
 XII - atuar prioritariamente no ensino fundamental e pré-! escolar;
 
-XIII - recensear os educandos no ensino; fazer-lhes a cha- mada e zelar, junto aos pais ou responsáveis, pela frequência à es- cola;
+XIII - recensear os educandos no ensino; fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola;
 
 XIV - aplicar, anualmente, nunca menos de vinte e cinco ' por cento, no mínimo, da receita resultante de impostos, compreendi da a proveniente de transferências, na manutenção e no desenvolvi-' mento do ensino, atendidos os princípios estabelecidos na Constitui ção da República e na Constituição do Estado;
 
@@ -201,7 +201,7 @@ CAMARA MUNICIPAL DE TRES RANCHOS
 
 XV - abrir, arborizar, conservar, melhorar e pavimentar as vias públicas;
 
-XVI - denominar, emplacar e numerar os logradouros e as e- dificações neles existentes;
+XVI - denominar, emplacar e numerar os logradouros e as edificações neles existentes;
 
 XVII - sinalizar as vias urbanas municipais, bem como regu lamentar e fiscalizar sua utilização;
 
@@ -209,19 +209,19 @@ XVIII - estabelecer normas de edificação, de arruamento de zoneamento urbano e
 
 XIX - autorizar e fiscalizar as edificações, bem como as 2 bras de conservação, modificação ou demolição que nelas devam ser e fetuadas;
 
-XX - responder pela limpeza dos logradouros e pela remoção do lixo domiciliar e hospitalar e promover o seu adequado tratamen- to;
+XX - responder pela limpeza dos logradouros e pela remoção do lixo domiciliar e hospitalar e promover o seu adequado tratamento;
 
-XXI - conceder licença ou autorização para abertura e fun- cionamento de estabelecimentos comerciais, industriais e similares, bem como fixar condições e horários para aquele funcionamento, res- peitada a legislação do trabalho;
+XXI - conceder licença ou autorização para abertura e funcionamento de estabelecimentos comerciais, industriais e similares, bem como fixar condições e horários para aquele funcionamento, respeitada a legislação do trabalho;
 
 XXII - conceder alvará para o exercício de atividade pro-' fissional liberal;
 
 XXIII - exercer inspeção sobre os estabelecimentos comer-' ciais, industriais e similares, para neles impedir ou suspender os atos ou fatos que importem em prejuízo da saúde, higiene, moralida de, segurança, tranquilidade e meio ambiente;
 
-XXIV - autorizar a fixação de cartazes e anúncios e a uti- lização de quaisquer outros meios de publicidade ou propaganda vi-' sual;
+XXIV - autorizar a fixação de cartazes e anúncios e a utilização de quaisquer outros meios de publicidade ou propaganda vi-' sual;
 
 XXV - demarcar e sinalizar as zonas de silêncios;
 
-XXVI - disciplinar os serviços de carga e descarga e a to- nelagem máxima permitida aos veículos que devam executá-los;
+XXVI - disciplinar os serviços de carga e descarga e a tonelagem máxima permitida aos veículos que devam executá-los;
 
 XXVII - adquirir bens para a constituição do patrimônio mu nicipal, inclusive através de desapropriação por necessidade ou uti 11dade pública, ou por interesse social, bem como administrá-los e ali ená-los, mediante licitação;
 
@@ -237,13 +237,13 @@ XXXI - prestar assistência nas emergências médico-hospitala- res de pronto-so
 
 XXXII - promover a proteção do patrimonio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e esta-' dual;
 
-XXXIII - aplicar penalidade, por infração de suas leis e re- gulamentos;
+XXXIII - aplicar penalidade, por infração de suas leis e regulamentos;
 
 XXXIV - elaborar o Plano Local de Desenvolvimento Integrado;
 
 XXXV - colocar as contas do Município, durante sessenta dias anualmente à disposição de qualquer contribuinte, para exame e apre-' ciação, o qual poderá questionar-lhes a legitimidade, nos termos da 1 ei ;
 
-XXXVI - regular o tráfego e o trânsito nas vias públicas mu- nicipais, atendidas as necessidades de locomoção das pessoas portado- ras de deficiência física;
+XXXVI - regular o tráfego e o trânsito nas vias públicas municipais, atendidas as necessidades de locomoção das pessoas portadoras de deficiência física;
 
 XXXVII - dispor sobre a concessão, permissão e autorização ' de uso dos bens públicos municipais;
 
@@ -253,7 +253,7 @@ XXXIX - disciplinar a localização de substância potencialmen te perigosa nas 
 
 XL - exercer o poder de polícia administrativa nas matérias' acima enumeradas, inclusive quanto à funcionalidade e estética urba-' nas, dispondo sobre as penalidades por infração às referidas normas;
 
-XII - assegurar a expedição de certidões requeridas às repar tições administrativas municipais, para defesa de direitos e esclare- cimentos de situações, estabelecendo os prazos de atendimento.
+XII - assegurar a expedição de certidões requeridas às repar tições administrativas municipais, para defesa de direitos e esclarecimentos de situações, estabelecendo os prazos de atendimento.
 
 **§ 1º** - As normas de loteamento e arruamento a que se refere' o inciso IX deste artigo deverão exigir reserva de áreas destinadas a:
 
@@ -267,17 +267,17 @@ CAMARA MUNICIPAL DE TRES RANCHOS pluviais com largura mínima de dois metros nos
 
 **§ 2º** - A lei complementar de criação da guarda municipal es tabelecerá a organização e competencia dessa força auxiliar na prote ção dos bens, serviços e instalações municipais.
 
-**Art. 13** - O Município poderá celebrar convênios com outros, com o Estado e a União para a realização de obras, atividades e ser- viços de interesse comum e contrair empréstimos interno e externo, e fazer operações visando ao seu desenvolvimento econômico, científico tecnológico, cultural e artístico. § único - O Município pode, ainda, através de consórcios a- provados por lei municipal, criar autarquias ou entidades intermuni- cipais para a realização de obras, atividades ou serviços de interes se comum.
+**Art. 13** - O Município poderá celebrar convênios com outros, com o Estado e a União para a realização de obras, atividades e serviços de interesse comum e contrair empréstimos interno e externo, e fazer operações visando ao seu desenvolvimento econômico, científico tecnológico, cultural e artístico. § único - O Município pode, ainda, através de consórcios aprovados por lei municipal, criar autarquias ou entidades intermunicipais para a realização de obras, atividades ou serviços de interes se comum.
 
 **Art. 14** - O Município criará sistema de previdência social' para os seus servidores ou poderá vincular-se, através de convênio,' ao sistema previdenciário do Estado. SEÇAO II Da Competência Comum
 
 **Art. 15** - É competência comum do Município com a União e o Estado:
 
-I - zelar pela guarda da Constituição das leis e das insti- tuições democráticas e conservar o patrimônio público;
+I - zelar pela guarda da Constituição das leis e das instituições democráticas e conservar o patrimônio público;
 
 II - cuidar da saúde e assistência pública, da proteção e ' garantia das pessoas portadoras de deficiência;
 
-III - proteger os documentos, as obras e outros bens de va- lor histórico, artísti co e cultural, os monumentos, as paisagens na- turais notáveis e os sítios arqueológicos;
+III - proteger os documentos, as obras e outros bens de valor histórico, artísti co e cultural, os monumentos, as paisagens naturais notáveis e os sítios arqueológicos;
 
 IV - impedir a evasão, a destruição e a descaracterização ' de obras de arte e de outros bens de valor histórico, artístico e cultural;
 
@@ -287,9 +287,9 @@ VI - proteger o meio ambiente e combater a poluição em qual quer de suas forma
 
 CÂMARA MUNICIPAL DE TRES RANCHOS
 
-VII - fomentar a produção agropecuária e organizar o abas- tecimento alimentar;
+VII - fomentar a produção agropecuária e organizar o abastecimento alimentar;
 
-VIII - promover programas de construção de moradia e a me- lhoria das condições habitacionais e de saneamento básico;
+VIII - promover programas de construção de moradia e a melhoria das condições habitacionais e de saneamento básico;
 
 IX - combater as causas da pobreza e os fatores de margina lização, promovendo a integração social dos setores desfavorecidos;
 
@@ -299,11 +299,11 @@ XI - estabelecer e implantar política de educação para a segurança do trâns
 
 ##### SEÇÃO III Da Competencia Suplementar
 
-**Art. 16** - Ao Município compete suplementar a legislação fe deral e a estadual no que couber e naquilo que disser ao seu pecu-' liar interesse. § Unico - A competência prevista neste artigo será exerci- da em relação às legislações federal e estadual, no que digam res-' peito ao peculiar interesse municipal, visando adaptá-las à realida de local.
+**Art. 16** - Ao Município compete suplementar a legislação fe deral e a estadual no que couber e naquilo que disser ao seu pecu-' liar interesse. § Unico - A competência prevista neste artigo será exercida em relação às legislações federal e estadual, no que digam res-' peito ao peculiar interesse municipal, visando adaptá-las à realida de local.
 
 #### CAPÍTULO III DAS VEDAÇOES
 
-**Art. 17** - Ao Município é vedado: 1 - estabelecer cultos religiosos ou igrejas, subvencioná- los, embaraçar-lhes o funcionamento ou manter com eles ou seus re- presentantes relações de dependencia ou aliança, ressalvada, na for ma da lei, a colaboração de interesse público;
+**Art. 17** - Ao Município é vedado: 1 - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependencia ou aliança, ressalvada, na for ma da lei, a colaboração de interesse público;
 
 II - recusar fé aos documentos públicos;
 
@@ -311,11 +311,11 @@ III - criar distinções ou preferência entre brasileiros;
 
 IV - usar, ou consentir que se use, qualquer dos bens ou serviços municipais ou pertencentes à administração;
 
-V - doar bens imóveis de seu patrimônio, ou constituir so- bre eles ônus real, ou conceder isenções fiscais ou remissões de di vidas fora dos casos de manifesto interesse público, com expressa '
+V - doar bens imóveis de seu patrimônio, ou constituir sobre eles ônus real, ou conceder isenções fiscais ou remissões de di vidas fora dos casos de manifesto interesse público, com expressa '
 
 CAMARA MUNICIPAL DE TRES RANCHOS autorização da Câmara Municipal, sob pena de nulidade do ato.
 
-VI - subvencionar ou auxiliar, de qualquer modo, com recur- sos pertencentes aos cofres públicos, quer pela imprensa, rádio, te- levisão, serviço de alto-falante ou qualquer outro meio de comunica- ção, propaganda político-partidária ou fins estranhos à administra-' gão;
+VI - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou fins estranhos à administra-' gão;
 
 VII - manter a publicidade de atos, programas, obras, servi gos e campanhas de órgãos públicos que não tenham carater educativo, informativo ou de orientação social, assim como a publicidade da ' qual constem nomes, símbolos ou imagens que caracterizem promoção ' pessoal de autoridades ou servidores públicos;
 
@@ -323,7 +323,7 @@ VIII - outorgar isenções e anistias fiscais, ou permitir a remissão de dívid
 
 IX - exigir ou aumentar tributo sem lei que o estabeleça;
 
-X - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, indepen- dentemente da denominação jurídica dos rendimentos, títulos ou direi tos;
+X - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direi tos;
 
 XI - estabelecer diferença tributária entre bens e serviços de qualquer natureza, em razão de sua procedência ou destino;
 
@@ -335,7 +335,7 @@ b) no mesmo exercício financeiro em que haja sido publicada a lei que os instit
 
 XIII - utilizar tributos com efeito de confisco;
 
-XIV - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos, ressalvada a cobrança de pedágio pela utiliza- ção de vias conservadas pelo Poder Público;
+XIV - estabelecer limitações ao tráfego de pessoas ou bens, por meio de tributos, ressalvada a cobrança de pedágio pela utilização de vias conservadas pelo Poder Público;
 
 XV - instituir impostos sobre:
 
@@ -351,7 +351,7 @@ d) livros, jornais, periódicos e o papel destinado a sua im pressão.
 
 **§ 1º** - A vedação do inciso XV, "a", é extensiva às autar-' quias e às fundações instituídas e mantidas pelo Poder Público, no que se refere ao patrimônio, à renda, e aos serviços, vinculados às suas finalidades essenciais ou às delas decorrentes;
 
-**§ 2º** - As vedações do inciso XV, "a", e do parágrafo ante-' rior não se aplicam ao patrimônio, à renda e aos serviços relaciona- dos com exploração de atividades econômicas regidas pelas normas a- plicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promi- tente comprador, da obrigação de pagar imposto relativamente ao bem imóvel;
+**§ 2º** - As vedações do inciso XV, "a", e do parágrafo ante-' rior não se aplicam ao patrimônio, à renda e aos serviços relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços ou tarifas pelo usuário, nem exonera o promitente comprador, da obrigação de pagar imposto relativamente ao bem imóvel;
 
 **§ 3º** - As vedações expressas no inciso XV, alíneas "a" e ' "c", compreendem somente o patrimônio, a renda e os serviços relacio nados com as finalidades essenciais das entidades nelas mencionadas;
 
@@ -363,9 +363,9 @@ d) livros, jornais, periódicos e o papel destinado a sua im pressão.
 
 **Art. 18** - O Poder Legislativo do Município é exercido pela Câmara Municipal. § Único - Cada legislatura terá a duração de quatro anos, a iniciar-se a lº de janeiro do ano seguinte ao da eleição, compreen-' dendo cada ano uma sessão legislativa.
 
-**Art. 19** - A Câmara Municipal é composta de Vereadores elei- tos pelo sistema proporcional, como representantes do povo, com man- dato de quatro anos.
+**Art. 19** - A Câmara Municipal é composta de Vereadores eleitos pelo sistema proporcional, como representantes do povo, com mandato de quatro anos.
 
-**§ 1º** - São condições de elegibilidade para o mandato de Ve- reador, na forma da lel federal:
+**§ 1º** - São condições de elegibilidade para o mandato de Vereador, na forma da lel federal:
 
 CÂMARA MUNICIPAL DE TRES RANCHOS
 
@@ -385,41 +385,41 @@ VII - ser alfabetizado.
 
 **§ 2º** - O número de vereadores, guardada a proporcionalidade com a população do município, será de no mínimo nove e, no máximo ' cinquenta e cinco, nas proporções fixadas na Constituição do Estado.
 
-**§ 3º** - A fixação do número de vereadores terá por base o nú mero de habitantes no município, obtido por recenseamento ou estima- tiva da Fundação Instituto Brasileiro de Geografia e Estatística, em 3l de dezembro do ano imediatamente anterior ao da eleição municipal e será estabelecido até cento e oitenta dias antes desta.
+**§ 3º** - A fixação do número de vereadores terá por base o nú mero de habitantes no município, obtido por recenseamento ou estimativa da Fundação Instituto Brasileiro de Geografia e Estatística, em 3l de dezembro do ano imediatamente anterior ao da eleição municipal e será estabelecido até cento e oitenta dias antes desta.
 
-**Art. 20** - A Câmara Municipal, reunir-se-á, anualmente, na sede do Município, de 15 de fevereiro a 30 de junho e de 1º de agos- to a 15 de dezembro.
+**Art. 20** - A Câmara Municipal, reunir-se-á, anualmente, na sede do Município, de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro.
 
-**§ 1º** - As reuniões marcadas para essas datas serão transfe- ridas para o primeiro dia útil subsequente, quando recairem em saba- dos, somingos ou feriados.
+**§ 1º** - As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil subsequente, quando recairem em saba- dos, somingos ou feriados.
 
 **§ 2º** - A Câmara se reunirá em sessões ordinárias, extraordi nárias ou solenes, conforme dispuser o seu Regimento Interno.
 
-**§ 3º** - A convocação extraordinária da Camara Municipal far- se-á:
+**§ 3º** - A convocação extraordinária da Camara Municipal far-se-á:
 
 I - Pelo Prefeito, quando este a entender necessária;
 
-II - pelo Presidente da Câmara, para o compromisso e a pos- se do Prefeito e do Vice-Prefeito;
+II - pelo Presidente da Câmara, para o compromisso e a posse do Prefeito e do Vice-Prefeito;
 
 III - pelo Presidente da Câmara ou a requerimento da maio-' ria dos membros da Casa, em caso de urgência ou interesse público re levante;
 
 IV - pela Comissão Representativa da Câmara, conforme pre-' visto no art. 31, V, desta Lei Orgânica.
 
-**§ 4º** - Na sessão legislativa extraordinária, a Câmara Muni- cipal somente deliberará sobre a matéria para a qual foi convocada.
+**§ 4º** - Na sessão legislativa extraordinária, a Câmara Municipal somente deliberará sobre a matéria para a qual foi convocada.
 
-**Art. 21** - As deliberações da Câmara serão tomadas por maio- ria de votos, presente a maioria de seus membros, salvo disposição ' em contrário constante na Constitufcão Federal e peeta Lai Orcarina
+**Art. 21** - As deliberações da Câmara serão tomadas por maioria de votos, presente a maioria de seus membros, salvo disposição ' em contrário constante na Constitufcão Federal e peeta Lai Orcarina
 
 CAMARA MUNICIPAL DE TRES RANCHOS
 
-**Art. 22** - A sessão legislativa ordinária não será interrom- pida sem a deliberação sobre o projeto de lei orçamentária.
+**Art. 22** - A sessão legislativa ordinária não será interrompida sem a deliberação sobre o projeto de lei orçamentária.
 
-**Art. 23** - As sessões da Camara deverão ser realizadas em re- cinto destinado ao seu funcionamento, observado o disposto no artigo 38, XVI, desta Lei Orgânica.
+**Art. 23** - As sessões da Camara deverão ser realizadas em recinto destinado ao seu funcionamento, observado o disposto no artigo 38, XVI, desta Lei Orgânica.
 
-**§ 1º** - Comprovada a impossibilidade de acesso ao recinto da Camara, ou outra causa que impeça a sua utilização, poderão ser rea- lizadas em outro local designado pelo Juíz de Direito da Comarca no auto de verificação da ocorrencia.
+**§ 1º** - Comprovada a impossibilidade de acesso ao recinto da Camara, ou outra causa que impeça a sua utilização, poderão ser realizadas em outro local designado pelo Juíz de Direito da Comarca no auto de verificação da ocorrencia.
 
 **§ 2º** - As sessões solenes poderão ser realizadas fora do re cinto da Câmara.
 
 **Art. 24** - As sessões serão públicas, salvo deliberação em contrário, de dois terços (2/3) dos Vereadores, adotada em razão de motivo relevante.
 
-**Art. 25** - As sessões somente poderão ser abertas com a pre- sença de, no mínimo, um terço dos membros da Câmara. § Unico - Considerar-se-á presente à sessão o Vereador que' assinar o livro de presença até o início da Ordem do Dia, participar dos trabalhos do Plenário e das votações.
+**Art. 25** - As sessões somente poderão ser abertas com a presença de, no mínimo, um terço dos membros da Câmara. § Unico - Considerar-se-á presente à sessão o Vereador que' assinar o livro de presença até o início da Ordem do Dia, participar dos trabalhos do Plenário e das votações.
 
 SEÇÃO 11 Do Funcionamento da Câmara
 
@@ -429,7 +429,7 @@ SEÇÃO 11 Do Funcionamento da Câmara
 
 **§ 2º** - O Vereador que não tomar posse na sessão prevista no parágrafo anterior deverá fazê-lo dentro do prazo de 15 (quinze) ' dias do início do funcionamento normal da Câmara, sob pena de perda' do mandato, salvo motivo justo, aceito pela maioria absoluta dos mem bros da Câmara.
 
-**§ 3º** - Imediatamente após a posse, os Vereadores reunir- se-ão sob a Presidência do mais idoso dentre os presentes e, haven do maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa, que serão automaticamente empossados.
+**§ 3º** - Imediatamente após a posse, os Vereadores reunir-se-ão sob a Presidência do mais idoso dentre os presentes e, haven do maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa, que serão automaticamente empossados.
 
 **§ 4º** - Inexistindo número legal, o Vereador mais idoso ' dentre os presentes permanecerá na Presidência e convocará sessões diárias, até que seja eleita a Mesa.
 
@@ -437,7 +437,7 @@ SEÇÃO 11 Do Funcionamento da Câmara
 
 **Art. 27** - A Mesa da Câmara se compõe do Presidente, Vice-Presidente, do Primeiro Secretário e do Segundo Secretário, ' os quais se substituirão nessa ordem.
 
-**§ 19** - Na constituição da Mesa é assegurado, tanto quan- to possível, a representação proporcional dos partidos ou dos blo- cos parlamentares que participam da Casa.
+**§ 19** - Na constituição da Mesa é assegurado, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da Casa.
 
 **§ 2º** - Na ausência dos membros da Mesa, o Vereador mais' idoso dentre os presentes assumirá a Presidência.
 
@@ -457,15 +457,15 @@ IV - receber petições, reclamações, representações ou queixas de qualquer 
 
 V - solicitar depoimento de qualquer autoridade ou cida-
 
-VI - exercer, no âmbito de cua competência, a fiscaliza- ção dos atos do Executivo e da Administração Indireta.
+VI - exercer, no âmbito de cua competência, a fiscalização dos atos do Executivo e da Administração Indireta.
 
-**§ 2º** - As comissões especiais, criadas por deliberação ' do Plenário, serão destinadas ao estudo de assuntos específicos e à representação da Câmara em congressos, solenidades ou outros a- tos públicos.
+**§ 2º** - As comissões especiais, criadas por deliberação ' do Plenário, serão destinadas ao estudo de assuntos específicos e à representação da Câmara em congressos, solenidades ou outros atos públicos.
 
 **§ 3º** - Na formação das comissões, assegurar-se-á, tanto' quanto possível, a representação proporcional dos Partidos ou dos blocos parlamentares que participem da Camara.
 
-**§ 40** - As comissões parlamentares de inquérito que te- rão poderes de investigação próprios das autoridades judiciais, a- lém de outros previstos no Regimerto Interno da Casa, serão cria - das pela Câmara, mediante requerimento de um terço (1/3) dos seus membros, para a apuração de fato determinado e por prazo certo, ' sendo suas conclusões, se for o caso, encaminhadas ao Ministério ' Público, para que promova a responsabilidade civil ou criminal dos infratores.
+**§ 40** - As comissões parlamentares de inquérito que terão poderes de investigação próprios das autoridades judiciais, além de outros previstos no Regimerto Interno da Casa, serão cria - das pela Câmara, mediante requerimento de um terço (1/3) dos seus membros, para a apuração de fato determinado e por prazo certo, ' sendo suas conclusões, se for o caso, encaminhadas ao Ministério ' Público, para que promova a responsabilidade civil ou criminal dos infratores.
 
-**Art. 29** - A Maioria, a Minoria, as Representações Parti- dárias com número de membros superior a um décimo (1/10) da compo- sição da Casa, e os blocos parlamentares terão Líder e Vice-Lider. 9 1º - A indicação dos Líderes será feita em documento : subscrito pelos membros das representações majoritárias, minoritá- rias, blocos parlamentares ou Partidos Políticos à Mesa, nas vin- te e quatro horas que se seguirem à instalação do primeiro período legislativo anual.
+**Art. 29** - A Maioria, a Minoria, as Representações Partidárias com número de membros superior a um décimo (1/10) da composição da Casa, e os blocos parlamentares terão Líder e Vice-Lider. 9 1º - A indicação dos Líderes será feita em documento : subscrito pelos membros das representações majoritárias, minoritárias, blocos parlamentares ou Partidos Políticos à Mesa, nas vinte e quatro horas que se seguirem à instalação do primeiro período legislativo anual.
 
 **§ 20** - Os Líderes indicarão os respectivos Vice-Líderes, dando conhecimento à Mesa da Câmara dessa designação.
 
@@ -493,7 +493,7 @@ VII - deliberações;
 
 VIII - todo e qualquer assunto de sua administração inter na.
 
-**Art. 32** - Por deliberação da maioria de seus membros, a Câmara poderá convocar Secretário Municipal para, pessoalmente, prestar informações acerca de assuntos previamente estabelecidos. • § Unico - A falta de comparecimento do Secretário Munici- pal, sem justificativa razoável, será considerado desacato à Câmara e se o Secretário for Vereador licenciado, o não comparecimento nas condições mencionadas caracterizará procedimerto incompatível com a dignidade da Câmara, para instauração do respectivo processo, na forma da lei federal e consequente cassação do mandato.
+**Art. 32** - Por deliberação da maioria de seus membros, a Câmara poderá convocar Secretário Municipal para, pessoalmente, prestar informações acerca de assuntos previamente estabelecidos. • § Unico - A falta de comparecimento do Secretário Municipal, sem justificativa razoável, será considerado desacato à Câmara e se o Secretário for Vereador licenciado, o não comparecimento nas condições mencionadas caracterizará procedimerto incompatível com a dignidade da Câmara, para instauração do respectivo processo, na forma da lei federal e consequente cassação do mandato.
 
 **Art. 33** - O Secretário Municipal, a seu pedido, poderá ' comparecer perante o Plenário ou qualquer comissão da Câmara para ' expor assunto e discutir projeto de lei ou qualquer outro ato norma tivo relacionado com o seu serviço administrativo.
 
@@ -515,7 +515,7 @@ V - representar, junto ao Executivo, sobre necessiaades ' de economia interna;
 
 VI - contratar, na forma da lei, por tempo determinado, ' para atender a necessidade temporária de excepcional interesse pú-' blico.
 
-**Art. 36** - Dentre outras atribuições, compete ao Presiden- te da Câmara:
+**Art. 36** - Dentre outras atribuições, compete ao Presidente da Câmara:
 
 I - representar a Câmara em juízo e fora dele;
 
@@ -523,7 +523,7 @@ Il - dirigir, executar e disciplinar os trabalhos legisla tivos e administrativo
 
 III - interpretar e fazer cumprir o Regimento Interno;
 
-IV - promulgar as leis com sanção tácita ou cujo veto te- nha sido rejeitado pelo Plenário, desde que não aceita esta decisão em tempo hábil, pelo Prefeito;
+IV - promulgar as leis com sanção tácita ou cujo veto tenha sido rejeitado pelo Plenário, desde que não aceita esta decisão em tempo hábil, pelo Prefeito;
 
 VI - fazer publicar os atos da Mesa, as resoluções, decre tos legislativos e as leis que vier a promulgar;
 
@@ -535,7 +535,7 @@ IX - solicitar, por decisão da maioria absoluta da Câmara a intervenção no M
 
 X - manter a ordem no recinto da Câmara, podendo sol1c1-' tar a força necessária para esse fim;
 
-XI - encaminhar, para parecer prévio, a prestação de con- ta do Município ao Tribunal de Contas dos Municípios ou órgão a que for atribuída tal competência.
+XI - encaminhar, para parecer prévio, a prestação de conta do Município ao Tribunal de Contas dos Municípios ou órgão a que for atribuída tal competência.
 
 ##### SEÇÃO III Das Atribuições da Camara Municipal
 
@@ -555,35 +555,35 @@ V - subvenções ou auxílios a serem concedidos pelo Munici pio e qualquer outr
 
 VI - criação dos órgãos permanentes necessários à execu-' ção dos serviços públicos locais, inclusive autarquias e fundações' e constituição de empresas públicas e sociedades de economia mista;
 
-VII - regime jurídico dos servidores públicos municipais, criação, transformação e extinção de cargos, empregos e funções pú- blicas, estabilidade e aposentadoria e fixação e alteração de remu- neração;
+VII - regime jurídico dos servidores públicos municipais, criação, transformação e extinção de cargos, empregos e funções públicas, estabilidade e aposentadoria e fixação e alteração de remuneração;
 
 VIII - concessão, permissão ou autorização de serviços puí blicos da competência municipal, respeitadas as normas desta Lei Or gânica e da Constituição da República;
 
 IX - normas gerais de ordenação urbanística e regulamen-' tos sobre ocupação e uso do espaço urbano, parcelamento do solo e s dificações;
 
-X - concessão e cassação de licença para abertura, locali zação, funcionamento e inspeção de estabelecimentos comerciais, in- dustriais, prestacionais ou similares;
+X - concessão e cassação de licença para abertura, locali zação, funcionamento e inspeção de estabelecimentos comerciais, industriais, prestacionais ou similares;
 
-XI - exploração dos serviços municipais de transporte co- letivo de passageiros e critérios para fixação de tarifas a serem ' cobradas;
+XI - exploração dos serviços municipais de transporte coletivo de passageiros e critérios para fixação de tarifas a serem ' cobradas;
 
-XII - critérios para permissão dos serviços de táxi e fi- xação de suas tarifas;
+XII - critérios para permissão dos serviços de táxi e fixação de suas tarifas;
 
 XIII - autorização para aquisição de bens imóveis, salvo' quando houver dotação orçamentária para esse fim destinada ou nos casos de doação sem encargos;
 
-XIV - cessão ou permissão de uso de bens municipais e au- torização para que os mesmos sejam gravados com ônus reais;
+XIV - cessão ou permissão de uso de bens municipais e autorização para que os mesmos sejam gravados com ônus reais;
 
-XV - Plano de Desenvolvimento Urbano, obrigatório para Mu nicípios com mais de vinte mil habitantes e facultativo para os de- mais, e modificações que nele possam ou devam ser introduzidas;
+XV - Plano de Desenvolvimento Urbano, obrigatório para Mu nicípios com mais de vinte mil habitantes e facultativo para os demais, e modificações que nele possam ou devam ser introduzidas;
 
-XVI - feriados municipais, nos termos da legislação fede- ral;
+XVI - feriados municipais, nos termos da legislação federal;
 
 XVII - alienação de bens da administração direta, indire-
 
 CÂMARA MUNICIPAL DE TRES RANCHOS ta e fundacional, vedada esta, em qualquer hipótese, nos últimos ' três meses do mandato do Prefe to;
 
-XVIII - isenções e anistias fiscais e a remissão de dívi- das;
+XVIII - isenções e anistias fiscais e a remissão de dívidas;
 
 XIX - denominar e alterar a denominação de próprios, vias e logradouros públicos.
 
-**Art. 38** - Compete privativamente à Câmara Municipal exer- cer as seguintes atribuições, dentre outras:
+**Art. 38** - Compete privativamente à Câmara Municipal exercer as seguintes atribuições, dentre outras:
 
 I - receber o compromisso dos Vereadores, do Prefeito e do Vice-Prefeito e dar-lhes posse;
 
@@ -603,11 +603,11 @@ VIII - tomar e julgar as contas do Prefeito, deliberando' sobre parecer do Tribu
 
 a) o parecer do Tribunal somente deixará de prevalecer ! por decisão de dois terços (2/3) dos membros da Câmara;
 
-b) decorrido o prazo de sessenta (60) dias, sem delibera- ção pela Câmara, as contas serão consideradas aprovadas ou rejeita- das, de acordo com a conclusão do parecer do Tribunal de Contas;
+b) decorrido o prazo de sessenta (60) dias, sem deliberação pela Câmara, as contas serão consideradas aprovadas ou rejeita- das, de acordo com a conclusão do parecer do Tribunal de Contas;
 
-c) rejeitadas as contas, serão estas, imediatamente, re- metidas ao Ministério Público para os fins de direito;
+c) rejeitadas as contas, serão estas, imediatamente, remetidas ao Ministério Público para os fins de direito;
 
-IX - decretar a perda do mandato do Prefeito e dos Verea- dores, nos casos indicados na Constituição Federal, nesta Lei Orgâ- nica e na legislação federal aplicável;
+IX - decretar a perda do mandato do Prefeito e dos Vereadores, nos casos indicados na Constituição Federal, nesta Lei Orgânica e na legislação federal aplicável;
 
 X - sustar os atos normativos do Poder Executivo que exor bitem do Poder regularmente ou dos limites de delegação legislativa;
 
@@ -615,7 +615,7 @@ CAMARA MUNICIPAL DE TRES RANCHOS
 
 XI - autorizar referendo e convocar plebiscito na forma! da lei;
 
-XII - suspender, no todo ou em parte, a execução de leis ou atos normativos municipais declarados inconstitucionais por de- cisão definitiva do Tribunal de Justiça;
+XII - suspender, no todo ou em parte, a execução de leis ou atos normativos municipais declarados inconstitucionais por decisão definitiva do Tribunal de Justiça;
 
 XIII - autorizar a realização de empréstimo, operação ou acordo externo de qualquer natureza, de interesse do Município;
 
@@ -625,7 +625,7 @@ XV - aprovar convênio, acordo ou qualquer outro instru-' mento celebrado pelo M
 
 XVI - estabelecer e mudar temporariamente o local de ' suas reuniões;
 
-XVII - convocar o Prefeito e o Secretário do Município ' para prestar esclarecimentos, aprazando dia e hora para o compare- cimento;
+XVII - convocar o Prefeito e o Secretário do Município ' para prestar esclarecimentos, aprazando dia e hora para o comparecimento;
 
 XVIII - deliberar sobre o adiamento e a suspensão de ' suas reuniões;
 
@@ -637,27 +637,27 @@ XXI - solicitar a intervenção do Estado no Município;
 
 XXII - julgar o Prefeito, o Vice-Prefeito e os Vereado-' res, nos casos previstos em lei federal;
 
-XXIII - fiscalizar e controlar os atos do Poder Executi- vo, incluídos os da Administração Indireta.
+XXIII - fiscalizar e controlar os atos do Poder Executivo, incluídos os da Administração Indireta.
 
 **Art. 39** - As Câmaras Municipais fixarão, até trinta dias' antes da eleição municipal, a remuneração do Prefeito, do Vice-Pre- feito, Presidente da Camara e Vereadores, para vigorar na legislatu
 
 ra subsequente, entendendo-se prorrogadas as fixações existentes, se não estabelecidas no devido tempo, observado o que dispõem os arts.' 37, XI; 150, II; 153, III e 153, § 2º, I, da Constituição Federal;
 
-**§ 1º** - A remuneração do Prefeito Municipal não poderá ul- trapassar, anualmente, vinte por cento da média da receita do municí pio nos dois últimos anos, excluídas desta as resultantes de opera-' ções de crédito a qualquer título e as auferidas pela administração! indireta, inclusive pelas fundações e pelas autarquias.
+**§ 1º** - A remuneração do Prefeito Municipal não poderá ultrapassar, anualmente, vinte por cento da média da receita do municí pio nos dois últimos anos, excluídas desta as resultantes de opera-' ções de crédito a qualquer título e as auferidas pela administração! indireta, inclusive pelas fundações e pelas autarquias.
 
-**§ 2º** - Em nenhuma hipótese a remuneração do Prefeito pode- rá ser fixada em valor inferior a dez por cento da dos Deputados Es- taduais, caso em que poderá ultrapassar o limite do parágrafo ante-' rior•
+**§ 2º** - Em nenhuma hipótese a remuneração do Prefeito poderá ser fixada em valor inferior a dez por cento da dos Deputados Estaduais, caso em que poderá ultrapassar o limite do parágrafo ante-' rior•
 
-**§ 3º** - A remuneração dos Vereadores terá como limite míni- mo cinco por cento da dos Deputados Estaduais, e não poderá exceder' a cinquenta por cento da do Prefeito Municipal, exceto nos municí-' pios com mais de duzentos mil habitantes, caso em que ficará limita- da a sententa por cento da remuneração dos Deputados Estaduais, res- peitado o disposto no art. 37, XI da Constituição da República.
+**§ 3º** - A remuneração dos Vereadores terá como limite mínimo cinco por cento da dos Deputados Estaduais, e não poderá exceder' a cinquenta por cento da do Prefeito Municipal, exceto nos municí-' pios com mais de duzentos mil habitantes, caso em que ficará limitada a sententa por cento da remuneração dos Deputados Estaduais, respeitado o disposto no art. 37, XI da Constituição da República.
 
 **§ 4º** - Ao Vice Prefeito poderá ser fixada representação ' que não exceda a do Prefeito e à qual fará jus o servidor estadual ' ou municipal investido no cargo.
 
-**§ 5º** - Ao Presidente da Câmara poderá ser fixada represen- tação que não exceda a cinquenta por certo de sua remuneração, l1mi- tada esta ao que perceber o Prefeito.
+**§ 5º** - Ao Presidente da Câmara poderá ser fixada representação que não exceda a cinquenta por certo de sua remuneração, l1mi- tada esta ao que perceber o Prefeito.
 
 **§ 69** - Nos municípios a serem instalados, admitir-se-á fixação da remuneração dos agentes políticos no primeiro mês da le-' gislatura.
 
-**Art. 40** - Ao término de cada sessão legislativa, a Câmara' elegerá, dentre os seus membros, em votação secreta, uma Comissão Re presentativa, cuja composição reproduzirá tanto quanto possível, proporcionalidade da representação partidária ou dos blocos parlamen tares na Casa, que funcionará nos interregnos das sessões legislati- vas ordinárias, com as seguintes atribuições:
+**Art. 40** - Ao término de cada sessão legislativa, a Câmara' elegerá, dentre os seus membros, em votação secreta, uma Comissão Re presentativa, cuja composição reproduzirá tanto quanto possível, proporcionalidade da representação partidária ou dos blocos parlamen tares na Casa, que funcionará nos interregnos das sessões legislativas ordinárias, com as seguintes atribuições:
 
-I - reunir-se ordinariamente uma vez por semana e extraor- dinariamente sempre que convocada pelo Presidente;
+I - reunir-se ordinariamente uma vez por semana e extraordinariamente sempre que convocada pelo Presidente;
 
 II - zelar pelas prerrogativas do Poder Legislativo;
 
@@ -669,27 +669,27 @@ V - convocar extraordinariamente a Câmara em caso de urgen cia ou interesse pú
 
 **§ 1°** - A Comissão Representativa, constituída por número ' Impar de Vereadores, será presidida pelo Presidente da Câmara;
 
-**§ 2º** - A Comissão Representativa deverá apresentar relató- rio dos trabalhos por ela realizados, quando do reinício do período! de funcionamento ordinário da Câmara.
+**§ 2º** - A Comissão Representativa deverá apresentar relatório dos trabalhos por ela realizados, quando do reinício do período! de funcionamento ordinário da Câmara.
 
 ##### SEÇÃO IV Dos Vereadores
 
 **Art. 41** - Os Vereadores são invioláveis no exercício do ' mandato, e na circunscrição do Município, por suas opiniões, pala- ' vras e votos.
 
-**§ 1º** - Aplicam-se à inviolabilidade dos Vereadores as re- gras contidas na Constituição do Estado relativas aos Deputados Esta duais.
+**§ 1º** - Aplicam-se à inviolabilidade dos Vereadores as regras contidas na Constituição do Estado relativas aos Deputados Esta duais.
 
-**§ 2º** - Aplicam-se igualmente aos Vereadores as regras per- tinentes às licenças e afastamentos, remunerados ou não, dos Deputa- dos, inclusive quarto ao afastamento para exercício de cargos em co- missão do Poder Executivo.
+**§ 2º** - Aplicam-se igualmente aos Vereadores as regras pertinentes às licenças e afastamentos, remunerados ou não, dos Deputados, inclusive quarto ao afastamento para exercício de cargos em comissão do Poder Executivo.
 
 **Art. 42** - É vedado ao Vereador:
 
 I - desde a expedição do diploma:
 
-a) firmar ou manter contrato com o Município, com suas au-' tarquías, fundações, empresas públicas, sociedades de economia mista' ou com suas empresas concessionárias de serviço público, salvo quan- do o contrato obedecer a cláusulas uniformes;
+a) firmar ou manter contrato com o Município, com suas au-' tarquías, fundações, empresas públicas, sociedades de economia mista' ou com suas empresas concessionárias de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;
 
-b) aceitar cargo, emprego ou função, no âmbito da Adminis-' tração Pública Direta ou Indireta municipal, salvo mediante aprovação em concurso público e observado o disposto no art. 86, I, IV e V des- ta Lei Orgânica.
+b) aceitar cargo, emprego ou função, no âmbito da Adminis-' tração Pública Direta ou Indireta municipal, salvo mediante aprovação em concurso público e observado o disposto no art. 86, I, IV e V desta Lei Orgânica.
 
 II - desde a posse:
 
-a) ocupar cargo, função ou emprego, na Administração Públi- ca Direta ou Indireta do Município, de que seja exonerável "ad nutum" salvo o cargo de Secretário Municipal, desde que se licencie do exer- cício do mandato;
+a) ocupar cargo, função ou emprego, na Administração Pública Direta ou Indireta do Município, de que seja exonerável "ad nutum" salvo o cargo de Secretário Municipal, desde que se licencie do exercício do mandato;
 
 b) exercer outro cargo eletivo federal, estadual ou munici-
 
@@ -697,13 +697,13 @@ CÂMARA MUNICIPAL DE TRES RANCHOS
 
 c) ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito ' público do Município, ou nela exercer função remunerada;
 
-d) patrocinar causa junto ao Município em que seja interes- sada qualquer das entidades a que se refere a alínea "a" do inciso I.
+d) patrocinar causa junto ao Município em que seja interessada qualquer das entidades a que se refere a alínea "a" do inciso I.
 
 **Art. 43** - Perderá o mandato o Vereador:
 
 I - que infringir qualquer das proibições estabelecidas no artigo anterior;
 
-II - cujo procedimento for declarado incompatível com o de- coro parlamentar ou atentatório às instituições vigentes;
+II - cujo procedimento for declarado incompatível com o decoro parlamentar ou atentatório às instituições vigentes;
 
 III - que utilizar-se do mandato para a prática de atos de corrupção ou de improbidade administrativa;
 
@@ -713,9 +713,9 @@ V - que fixar residência fora do Município;
 
 VI - que perder ou tiver suspensos os direitos políticos.
 
-**§ 1º** - Além de outros casos definidos no Regimento Interno! da Camara Municipal, considerar-se-á incompatível com o decoro parla- mentar o abuso das prerrogativas asseguradas ao Vereador ou a percep- ção de vantagens ilícitas ou imorais.
+**§ 1º** - Além de outros casos definidos no Regimento Interno! da Camara Municipal, considerar-se-á incompatível com o decoro parlamentar o abuso das prerrogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
 
-**§ 2º** - Nos casos dos incisos I e II a perda do mandato será declarada pela Câmara por voto secreto e maioria absoluta, mediante ' provocação da Mesa ou de Partido Político representado na Câmara, as- segurada ampla defesa.
+**§ 2º** - Nos casos dos incisos I e II a perda do mandato será declarada pela Câmara por voto secreto e maioria absoluta, mediante ' provocação da Mesa ou de Partido Político representado na Câmara, assegurada ampla defesa.
 
 **§ 30** - Nos casos previstos nos incisos III a VI, a perda se rá declarada pela Mesa da Câmara, de ofício ou mediante provocação de qualquer de seus membros ou de Partido Político representado na Casa, assegurada ampla defesa.
 
@@ -725,7 +725,7 @@ I - por motivo de doença;
 
 II - para tratar, sem remeração, de interesse particular, desde que o afastamento não ultrapasse cento e vinte (120) dias por sessão legislativa;
 
-III - para desempenhar missões temporárias, de caráter cul- tural ou de interesse do Município;
+III - para desempenhar missões temporárias, de caráter cultural ou de interesse do Município;
 
 **§ 1º** - Não perderá o mandato, considerando-se automaticamen
 
@@ -733,11 +733,11 @@ te licenciado, o Vereador investido no cargo de Secretário Municipal. § Pº - 
 
 § 3ª - 0 auxílio de que trata o parágrafo anterior poderá ' ser fixado no curso da legislatura e não será computado para o efeito de cálculo da remuneração dos Vereadores.
 
-**§ 4º** - A licença para tratar de interesse particular não se rá inferior a trinta (30) dias e o Vereador não poderá reassumir o e- xercício do mandato antes do término da licença.
+**§ 4º** - A licença para tratar de interesse particular não se rá inferior a trinta (30) dias e o Vereador não poderá reassumir o exercício do mandato antes do término da licença.
 
 § 5ª - Independentemente de requerimento, considerar-se-á ' como licença o não comparecimento às reuniões de Vereador privado, ' temporariamente, de sua liberdade, em virtude de processo criminal em curso.
 
-**§ 69** - Na hipótese do § 1ª, o Vereador poder optar pela re- muneração do mandato.
+**§ 69** - Na hipótese do § 1ª, o Vereador poder optar pela remuneração do mandato.
 
 **Art. 45** - Dar-se-á a convocação do Suplente de Vereador nos casos de vaga ou de licença.
 
@@ -761,7 +761,7 @@ V - decretos legislativos;
 
 VI - resoluções.
 
-**Art. 47** - A Lei Orgânica Municipal poderá ser emendada me- diante proposta:
+**Art. 47** - A Lei Orgânica Municipal poderá ser emendada mediante proposta:
 
 I - de un terço, no mínino, dos membros da Câmara Munici»' pel ;
 
@@ -775,7 +775,7 @@ II - de Prefeito Municipal.
 
 **Art. 48** - A iniciativa das leis cabe a qualquer Vereador,' ao Prefeito e ao eleitorado que a exercerá sob a forma de meção arti culada, subscrita, ne mínine, por cince por cente (5%) de tetal de número de eleiteres de Municipio.
 
-**Art. 49** - As leis complementares somente serão aprovadas ' se obtiverem maioria absoluta dos votos dos membros da Câmara Munici pal, observados os demeie termos de votação das leis ordinárias. § Único - Serão leis complementares, dentre outras previs- tas nesta Lei Orgânica:
+**Art. 49** - As leis complementares somente serão aprovadas ' se obtiverem maioria absoluta dos votos dos membros da Câmara Munici pal, observados os demeie termos de votação das leis ordinárias. § Único - Serão leis complementares, dentre outras previstas nesta Lei Orgânica:
 
 I - Cédigo Trihutário de Municípie;
 
@@ -811,7 +811,7 @@ II - organização dos serviços administrativos da Câmara, ' criação, transf
 
 **§ 19** - Solicitada a urgência, a Câmare deverá se manifes-' tar em até noventa (90) dias sobre a proposiçãe, contados da data em que for feita a solicitação.
 
-**§ 2º** - Esgotado • prazo previsto no parágrafo anterior ' sem deliberação pela Câmara, será a proposição incluída na Ordem do Dia, sobrestando-se as demaisproposições, para que se ultime a vota- ção.
+**§ 2º** - Esgotado • prazo previsto no parágrafo anterior ' sem deliberação pela Câmara, será a proposição incluída na Ordem do Dia, sobrestando-se as demaisproposições, para que se ultime a votação.
 
 **Art. 53** - Aprovado o projeto de lei, será este enviado ao Prefeito, que, aquiescento, o sancionará.
 
@@ -829,29 +829,29 @@ II - organização dos serviços administrativos da Câmara, ' criação, transf
 
 CAMARA MUNICIPAL DE TRES RANCHOS
 
-§ 7ª «A mãe promulgação da lei ne praze de quarenta e oi- to (48) horas pele Prefeito, nos casse dos §$ 3° e 5%, criara para e Presidente da Câmara a obrigação de fazê-lo em igual prazo.
+§ 7ª «A mãe promulgação da lei ne praze de quarenta e oito (48) horas pele Prefeito, nos casse dos §$ 3° e 5%, criara para e Presidente da Câmara a obrigação de fazê-lo em igual prazo.
 
 **Art. 54** - As leis delegadas serão elaberadas pelo Prefeite que deverá solicitar a delegação à Câmara Municipal.
 
-§ 1ª - Os ates de competência privativa da Câmara, a maté- ria reservada à lei complementar e os planes plurianuais e orçamen-' tos não serão objeto de delegação.
+§ 1ª - Os ates de competência privativa da Câmara, a matéria reservada à lei complementar e os planes plurianuais e orçamen-' tos não serão objeto de delegação.
 
 § 2ª - A delegação ao Prefeito será efetuada sob a forma ' de decreto legislativo, que especificará e seu conteúde e os termos' de seu exercício.
 
-§ 3ª = O decreto legislativo poderá determinar a aprecia-' ção de projeto pela Cânara que a fará em votação única, vedada a a- presentação de emenda.
+§ 3ª = O decreto legislativo poderá determinar a aprecia-' ção de projeto pela Cânara que a fará em votação única, vedada a apresentação de emenda.
 
-**Art. 55** - Os projetes de resolução disporão sobre matérias de interesse interno da Cânara e os projetos de decreto legislative' sobre os demais casos de sua competência privativa. § Unico - Nos casos de projeto de resolução e de projeto ' de decreto legislativo, considerar«se-ã encerrada, com a votação fi- nal, a elaboração da norma jurídica, que será promulgada pele Presi- dente da Câmara,
+**Art. 55** - Os projetes de resolução disporão sobre matérias de interesse interno da Cânara e os projetos de decreto legislative' sobre os demais casos de sua competência privativa. § Unico - Nos casos de projeto de resolução e de projeto ' de decreto legislativo, considerar«se-ã encerrada, com a votação final, a elaboração da norma jurídica, que será promulgada pele Presidente da Câmara,
 
-**Art. 56** - A matéria constante de projeto de lei rejeitado' somente podera constituir objeto de novo projeto na mesma sessão le- gislativa, mediante proposta da maioria absoluta dos membros da Câma ra e
+**Art. 56** - A matéria constante de projeto de lei rejeitado' somente podera constituir objeto de novo projeto na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Câma ra e
 
 ##### SEÇÃO VI De Fiscalização Contabil, Financeira e Crgementária
 
-**Art. 57** - A fiacalização contábil, firanceira e orçamenta- ria do Município será exercida pela Câmara Municipal, mediante con-'
+**Art. 57** - A fiacalização contábil, firanceira e orçamentaria do Município será exercida pela Câmara Municipal, mediante con-'
 
 CAMARA MUNICIPAL DE TRES RANCHOS trole externo, e pelos sistemas de controle interno do Executivo, ina tituídos em lei.
 
-§ 1ª - O controle externo da Câmara será exercido com o au- xílio do Tribunal de Contas do Município e compreenderá a apreciação' das Contas do Prefeito e da Mesa da Câmara, o acompanhamento das ati- vidades financeiras e orçamentarias do Município, o desempenho das ' funções de auditoria financeira e orçamentaria, bem como o julgamento das contas dos administradores e demais responsávela por bens e valo- res publicos.
+§ 1ª - O controle externo da Câmara será exercido com o auxílio do Tribunal de Contas do Município e compreenderá a apreciação' das Contas do Prefeito e da Mesa da Câmara, o acompanhamento das atividades financeiras e orçamentarias do Município, o desempenho das ' funções de auditoria financeira e orçamentaria, bem como o julgamento das contas dos administradores e demais responsávela por bens e valores publicos.
 
-§ 2ª - As contas do Prefeito e da Câmara Municipal, presta- das anualmente, serão julgadas pela Câmera dentro de sessenta (6C) ' dias após o recebimento do parecer prévio do Tribunal de Contas dos ' Municípios, considerando-se julgadas nos termos das conclusões desse parecer, se não houver deliberação dentro desse prazo. $ 3ª - Somente por decisão de dois terços (2/3) dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tri- bunal de Contas dos Municípios.
+§ 2ª - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, serão julgadas pela Câmera dentro de sessenta (6C) ' dias após o recebimento do parecer prévio do Tribunal de Contas dos ' Municípios, considerando-se julgadas nos termos das conclusões desse parecer, se não houver deliberação dentro desse prazo. $ 3ª - Somente por decisão de dois terços (2/3) dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas dos Municípios.
 
 **§ 4º** - As contas relativas à aplicação dos recursos tranefe ridos pela União e Estado serão prestadas na forma de legielação fede ral e estadual em vigor, poderdo o Município suplementar essas contas sem prejuízo de sua inclusão na prestação anual de contas.
 
@@ -865,15 +865,15 @@ III - avaliar os resultados alcançados pelos administrado-! res;
 
 IV - verificar a execução dos contratos.
 
-Art. 59¿¿¿As contas do Município ficarão, durante sessenta (60) dias, anualmente, à disposição de qualquer contribuinte para e- xame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
+Art. 59¿¿¿As contas do Município ficarão, durante sessenta (60) dias, anualmente, à disposição de qualquer contribuinte para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
 
 CAPÍTULO IT Do Foder Executivo
 
 ##### SEÇÃO I Do Frefeito e do Vice-Prefeito
 
-**Art. 60** - O Foder Executivo municipal é exercido pelo Pre- feito, auxiliado pelos Secretários Municipais. § Único - Aplicam-se à elegibilidade para Prefeito e Vice- Prefeito o disposto no § 19 do art. 19 deste Lei Orgânica e a exigên cia de idade mínima de vinte e um (21) anos.
+**Art. 60** - O Foder Executivo municipal é exercido pelo Prefeito, auxiliado pelos Secretários Municipais. § Único - Aplicam-se à elegibilidade para Prefeito e Vice- Prefeito o disposto no § 19 do art. 19 deste Lei Orgânica e a exigên cia de idade mínima de vinte e um (21) anos.
 
-**Art. 61** - A eleição do Prefeito e do Vice-Prefeito reali-' zar-se-á simultaneamente, nos termos estabelecidos no art. 29, inci- sos I e II da Constituição Pederal.
+**Art. 61** - A eleição do Prefeito e do Vice-Prefeito reali-' zar-se-á simultaneamente, nos termos estabelecidos no art. 29, incisos I e II da Constituição Pederal.
 
 § 1ª - A eleição do Frefeito importará a do Vice-Prefeito' com ele registrado.
 
@@ -881,13 +881,13 @@ CAPÍTULO IT Do Foder Executivo
 
 § 3ª - Se nenhum candidato alcançar maioria absoluta na ' primeira votação, far-se-á neva eleição em até vinte (20) dias após a preclamação do resultado, concorrendo os dois candidatos mais vota dos e considerando-se eleito aquele que obtiver a maioria dos votos' validos.
 
-**§ 4º** - Ocorrendo, antes de realizaão o segundo turno, mor- te, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação.
+**§ 4º** - Ocorrendo, antes de realizaão o segundo turno, morte, desistência ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de maior votação.
 
 CÂMARA MUNICIPAL DE TRES RANCHOS
 
 **§ 59** - Na hipétese dos paragrafos anteriores, remanescende, em segunde lugar, mais de um candidato com a mesma votação, qualifi-' car-se-á o mais idoso.
 
-**Art. 62** - O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro de ano subsequente à eleição, em sesaão da Câmara Muni- cipal, prestande o compromisse de manter, defender e cumprir a Lei Or gânica, observar as leis da União, do Estado e do Município, pronever e bem geral des municipes e exercer o cargo sob a inspiraçãe da deme- cracia, da legitinidade e da legalidade. § Unice - Decorridos dez dias da data fixada para a pesse,' se o Prefeito ou o Vice-Prefeito, salvo motive de força maior, não ti ver assumido e cargo, este será declarado vago.
+**Art. 62** - O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro de ano subsequente à eleição, em sesaão da Câmara Municipal, prestande o compromisse de manter, defender e cumprir a Lei Or gânica, observar as leis da União, do Estado e do Município, pronever e bem geral des municipes e exercer o cargo sob a inspiraçãe da deme- cracia, da legitinidade e da legalidade. § Unice - Decorridos dez dias da data fixada para a pesse,' se o Prefeito ou o Vice-Prefeito, salvo motive de força maior, não ti ver assumido e cargo, este será declarado vago.
 
 **Art. 63** - Subetituirá e Prefeito, ne caso de impedimento e suceder-lhe-a, no de vaga, o Vice-Prefeito.
 
@@ -903,23 +903,23 @@ I - ocorrendo a vacância nos três primeiros anos do mandato
 
 CÂMARA MUNICIPAL DE TRES RANCHOS dar-se-á eleição noventa (90) dias após a sua abertura, cabendo aos e leitos completar o período dos seus antecessores.
 
-II - ocorrendo a vacância no último ano do mandato, assumi- rá o Presidente da Câmara, que completará o período.
+II - ocorrendo a vacância no último ano do mandato, assumirá o Presidente da Câmara, que completará o período.
 
 **Art. 66** - O mandato de Prefeito é de quatro anos, vedada a reeleição para o período subsequente, e terá início em 1ª de janeiro' do ano subsequente ao da sua eleição.
 
-**Art. 67** - O Prefeito e o Vice-Prefeito, quando no exercício do cargo, não poderão, sem licença da Câmara Municipal, ausentar-se ' do Município por período superior a vinte (20) dias, sob pena de per- da do cargo ou de mandato.
+**Art. 67** - O Prefeito e o Vice-Prefeito, quando no exercício do cargo, não poderão, sem licença da Câmara Municipal, ausentar-se ' do Município por período superior a vinte (20) dias, sob pena de perda do cargo ou de mandato.
 
-§ 1ª ' = O Prefeito regularmente licenciado terá direito a perceber a remuneração, quando: I = impossibilitado de exercer o cargo, por motivo de doen- ça devidamente comprovada;
+§ 1ª ' = O Prefeito regularmente licenciado terá direito a perceber a remuneração, quando: I = impossibilitado de exercer o cargo, por motivo de doença devidamente comprovada;
 
 II - a serviço ou em missão de representação do Município.
 
 **§ 20** - A remuneração do Frefeito será estipulada na forma ' artigo 39 desta Iei Orgânica.
 
-**Art. 68** - Na ocasião da posse e ao término do mandato, o ' Prefeito fará declaração de seus bens, es quais ficarão arquivadas na Câmara, constatando das respectivas atas o seu resumo. § único - O Vice-Prefeito fará declaração de bens no momen- to em que assumir, pela prineira vez, o exercício do cargo.
+**Art. 68** - Na ocasião da posse e ao término do mandato, o ' Prefeito fará declaração de seus bens, es quais ficarão arquivadas na Câmara, constatando das respectivas atas o seu resumo. § único - O Vice-Prefeito fará declaração de bens no momento em que assumir, pela prineira vez, o exercício do cargo.
 
 ##### SEÇÃO II Das Atribuições de Prefeito
 
-**Art. 69** - Ao Prefeito, como chefe da administração, compete dar cumprimento àe deliberações da Câmara, dirigir, fiscalizar e de- fender os interesses de Município, bem como adotar, de acordo com a lei, todas as medidas administrativas de utilidade pública, sem exce-
+**Art. 69** - Ao Prefeito, como chefe da administração, compete dar cumprimento àe deliberações da Câmara, dirigir, fiscalizar e defender os interesses de Município, bem como adotar, de acordo com a lei, todas as medidas administrativas de utilidade pública, sem exce-
 
 der as verbas orçamentárias.
 
@@ -931,9 +931,9 @@ Lei Orgânica;
 
 II - representar o Município em Juízo e fora dele;
 
-III - sancionar, promulgar e fazer publicar as leis aprova- das pela Câmara e expedir os regulamentos para sua fiel execução;
+III - sancionar, promulgar e fazer publicar as leis aprovadas pela Câmara e expedir os regulamentos para sua fiel execução;
 
-IV - vetar, no todo ou em parte, os projetos de lei aprova- dos pela Câmara;
+IV - vetar, no todo ou em parte, os projetos de lei aprovados pela Câmara;
 
 V - decretar, nos termos de lei, a desapropriação por neces sidade ou utilidade publica, ou por interesse social;
 
@@ -943,7 +943,7 @@ VII - permitir ou autorizar o uso de bens municipais por ' terceiros;
 
 VIII - permitir ou autorizar a execução de serviços públi-' cos, por terceiros;
 
-IX - prover os cargos públicos e expedir os demais atos re- ferentes à situação funcional doe servidores;
+IX - prover os cargos públicos e expedir os demais atos referentes à situação funcional doe servidores;
 
 I - enviar à Câmara os projetos de lei relativos ao orçamen to anual e ao plano plurianual do Município e das suas autarquias;
 
@@ -953,27 +953,27 @@ XII - encaminhar aos órgãos competentes os planos de aplica ção e as presta�
 
 XIII - fazer publicar os atos oficiais;
 
-XIV - prestar à Câmara, dentro de quinze (15) dias, as in-' formações pela mesma solicitadas, salvo prorrogação, a seu pedido e por prazo determinado, em face da complexidade da matéria ou da difi- culdade de obtenção nas respectivas fontes, dos dados pleiteados;
+XIV - prestar à Câmara, dentro de quinze (15) dias, as in-' formações pela mesma solicitadas, salvo prorrogação, a seu pedido e por prazo determinado, em face da complexidade da matéria ou da dificuldade de obtenção nas respectivas fontes, dos dados pleiteados;
 
 XV - prover os serviços e obras da administração pública;
 
 IVI - superintender a arrecadação dos tributos, bem como a
 
-CÂMARA MUNICIPAL DE TRES RANCHOS guarda e aplicação, da receita, autorizando as despesas e pagamentos' dentro das disponibilidades orçamentárias ou dos créditos votados pe- la Câmara;
+CÂMARA MUNICIPAL DE TRES RANCHOS guarda e aplicação, da receita, autorizando as despesas e pagamentos' dentro das disponibilidades orçamentárias ou dos créditos votados pela Câmara;
 
 IVII - colocar à disposição da Câmara, até o dia vinte (20) de cada mês, o duodécimo de sua dotação orçamentária, nos termos de
 
 lei complementar prevista no art. 165, § 9ª da Constituição da Repú-' blica; XVIII ‚« aplicar multas previstas em leis e contratos, bem ' como revê¿¿as quando impostas irregularmente;
 
-XIX - resolver sobre os requerimentos, reclamações ou repre sentações que lhe forem dirigidas; XX¿ỗạ oficializar, obedecidas as normas urbanísticas aplicá- veis, as vias e logradouros publicos, mediante denominação aprovada ' pela Câmara;
+XIX - resolver sobre os requerimentos, reclamações ou repre sentações que lhe forem dirigidas; XX¿ỗạ oficializar, obedecidas as normas urbanísticas aplicáveis, as vias e logradouros publicos, mediante denominação aprovada ' pela Câmara;
 
 XXI - convocar extraordinariamente a Câmara quando o inte-' resse da aâministração o exigir;
 
-XXII - aprovar projetos de edificação e planos de loteamen- to, arruamento e zoneamente urbano ou para fins urbanos;
+XXII - aprovar projetos de edificação e planos de loteamento, arruamento e zoneamente urbano ou para fins urbanos;
 
 XXIII - apresentar, anualmente, à Câmara, relatérie oircung tanciado sobre e estado das obras e dos serviços municipais, bem ae- sim o programa da administração para o ano seguinte;
 
-XXIV - organizar os serviços internos das repartições cria- das por lei, sem exceder as verbas para tal destinadas;
+XXIV - organizar os serviços internos das repartições criadas por lei, sem exceder as verbas para tal destinadas;
 
 XXV - contrair empréstinos e realizar operações de crédito, mediante prévia autorização da Câmara;
 
@@ -995,7 +995,7 @@ XXXII - solicitar o auxílio das auteridades policiaie de Ea tado para garantia 
 
 XXXIII - solicitar, obrigatoriamente, autorização à Câmara' para ausentar-se de Município por tempo superior a vinte (20) dias;
 
-XXXIV - adotar providências para a conservação e salvaguar- da do patrimênio municipal;
+XXXIV - adotar providências para a conservação e salvaguarda do patrimênio municipal;
 
 XXXV - publicar, até trinta (30) dias após o encerramento • de cada binestre, relatório resumido da execução orçamentária.
 
@@ -1007,7 +1007,7 @@ XXXV - publicar, até trinta (30) dias após o encerramento • de cada binestre
 
 § 1ª - É igualmente vedado ao Prefeito e ao Vice-Préfeito ' desempenhar função de administração em qualquer empresa privada.
 
-§ 2ª - O Prefeito não poderá, sem licença da Câmara Munici- pal, ausentar-se do Município por período superior a vinte (20) dias, sob pena de perda do mandato.
+§ 2ª - O Prefeito não poderá, sem licença da Câmara Municipal, ausentar-se do Município por período superior a vinte (20) dias, sob pena de perda do mandato.
 
 **Art. 73** - As incompatibilidades declaradas no art. 42 e ' seus incisos e letras desta lei Orgânica, estendem-se, no que forem e plicáveis, ao Prefeito e sos Secretários Municipais.
 
@@ -1021,7 +1021,7 @@ I - ocorrer falecimento, renuncia ou condenação por crime ' funcional ou eleit
 
 II - deixar de tomar posse, sem motivo justo aceito pela Cá mara, dentro do prazo de dez (10) dias;
 
-III - infringir as normas dos artigos 42 e 67 desta Lei Or- gânica.
+III - infringir as normas dos artigos 42 e 67 desta Lei Orgânica.
 
 IV - perder ou tiver suspensos os direitos políticos.
 
@@ -1055,13 +1055,13 @@ III - apresentar ao Prefeito relatório anual dos serviços ' realizados por sua
 
 IV - comparecer à Câmara Municipal, sempre que convocados ' pela mesma, para prestação de esclarecimentos oficiais.
 
-**§ 18** - Os decretos, atos e regulamentos referentes aos ser- viços autônonos ou autárquicos serão referendados pelos Secretários.
+**§ 18** - Os decretos, atos e regulamentos referentes aos serviços autônonos ou autárquicos serão referendados pelos Secretários.
 
-§ 2ª - A infringência ao inciso IV deste artigo, sem justi- ficação, importa em crime de responsabilidade.
+§ 2ª - A infringência ao inciso IV deste artigo, sem justificação, importa em crime de responsabilidade.
 
 **Art. 81** - Os Secretários são solidariamente responsáveia ' com o Prefeito pelos atos que assinarem, erdenarem ou praticarem.
 
-**Art. 82** - A competência do Subprefeito limitar-se-á ao Dis- trito para o qual foi nomeado. § Único - Aos Subprefeitos, como delegados do Executivo, ' compete:
+**Art. 82** - A competência do Subprefeito limitar-se-á ao Distrito para o qual foi nomeado. § Único - Aos Subprefeitos, como delegados do Executivo, ' compete:
 
 I - cumprir e fazer cumprir, de acordo com as instruções re cebidas do Prefeito, as leis, resoluções, regulamentos e demais atos' dos Prefeito e da Câmara;
 
@@ -1097,9 +1097,9 @@ VI - é garantido ao servider público civil o direito à li-'
 
 vre associação sindical;
 
-VII - o direito de greve será exercido nos termos e nos li- mites definidos em lei complementar federal; VIII¿¿a lei reservará percentual dos cargos e empregos pu- blocos para as pessoas portadoras de deficiência e definirá os crité- rios de sua admissão;
+VII - o direito de greve será exercido nos termos e nos limites definidos em lei complementar federal; VIII¿¿a lei reservará percentual dos cargos e empregos pu- blocos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão;
 
-IX - a lei estabelecerá os casos de contratação por tempo ' determinado para atender a recessidade temporária de excepcional in- teresse público;
+IX - a lei estabelecerá os casos de contratação por tempo ' determinado para atender a recessidade temporária de excepcional interesse público;
 
 X - a revisão geral da remuneração dos servidores públicos' far-se-á sempre na nesma data;
 
@@ -1109,7 +1109,7 @@ XII - os vencimentos dos cargos do Poder legislativo não po derão ser superior
 
 XIII - é vedada a vinculação ou equiparação de vencimentos, para efeito de remuneração de pessoal do serviço público, ressalvado' o disposto no inciso anterior e no art. 87, § 1ª, desta Iei Orgânica;
 
-XIV - os acréscimos pecuniários percebidos por servidor pú- blico não serão computados nem acumulados, para fina de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento;
+XIV - os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados, para fina de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento;
 
 XV - os vencimentos dos servidores públicos são irredutíveis e a remuneração observará o que diapõem os arts. 37, XI, XII; 150, II¡ 153, III; e 153, § 2ª, da Conetituição Pederal;
 
@@ -1117,35 +1117,35 @@ XVI - é vedada a acumulação remunerada de cargos públicos,' exceto, quando h
 
 a) a de dois cargos de professor;
 
-b) a de um cargo de professor com outro técnico ou científi co j
+b) a de um cargo de professor com outro técnico ou científico j
 
 c) a de dois cargos privativos de médico.
 
-XVII - a proibição de acumular estende-se a empregos e fun- ções e abrange autarquias, empresas públicas, sociedades de economia' mista e fundações mantidas pelo Poder Público; XVIII «a administração fazendária e seus servidores Pis- ' cais terão, dentro de suas áreas de competência e jurisdição, prece-' dência sobre oe demais setores administrativos, na forma da lei;
+XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia' mista e fundações mantidas pelo Poder Público; XVIII «a administração fazendária e seus servidores Pis- ' cais terão, dentro de suas áreas de competência e jurisdição, prece-' dência sobre oe demais setores administrativos, na forma da lei;
 
-XIX - somente por lei específica poderão ser criadas empre- sa pública, sociedade de economia mista, autarquia ou fundação públi- ca ;
+XIX - somente por lei específica poderão ser criadas empresa pública, sociedade de economia mista, autarquia ou fundação pública ;
 
 IX - depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
 
-XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante pro- cesso de licitação pública que assegure igualdade de condições a to-' dos oe concorrentes, com cláusulas que estabeleçam obrigações de paga mento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações.
+XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a to-' dos oe concorrentes, com cláusulas que estabeleçam obrigações de paga mento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações.
 
-**§ 12** - A publicidade doe atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, infornati vo ou de orientação social, dela não podendo constar nomes, símbolos' ou imagens que caracterizem promoção pessoal de autoridades ou servi- dores públicos.
+**§ 12** - A publicidade doe atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, infornati vo ou de orientação social, dela não podendo constar nomes, símbolos' ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
 § 2ª - A não observância do disposto nos incisos II e III ' implicará a nulidade do ato e a punição da autoridade responsável, ' nos termos de lei.
 
-§ 3ª - As reclamações relativas à prestação de serviços pú- blicos serão disciplinadas em lei.
+§ 3ª - As reclamações relativas à prestação de serviços públicos serão disciplinadas em lei.
 
-**§ 4º** - Ca atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função publica, a dispo- nibilidade dos bens e o ressarcimento ao erário, na forma e gradação'
+**§ 4º** - Ca atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função publica, a disponibilidade dos bens e o ressarcimento ao erário, na forma e gradação'
 
 CÂMARA MUNICIPAL DE TRES RANCHOS previstas em lei, sem prejuízo da ação penal cabível.
 
 § 5ª - A lei federal estabelecerá os prazos de prescrição ' para ilícitos praticados por qualquer agente, servidor ou não, que ' causem prejuízos ao erário, ressalvadas as respectivas ações de res-' garcimento.
 
-**§ 69** - As pessoas jurídicas de direito público e as de di- reito privado prestadoras de serviços publicos responderão pelos da- nos que seus agentes nessa qualidade, causarem a terceiros, assegura do o direito de regressão contra o responsável nos casos de dolo ou culpe.
+**§ 69** - As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços publicos responderão pelos danos que seus agentes nessa qualidade, causarem a terceiros, assegura do o direito de regressão contra o responsável nos casos de dolo ou culpe.
 
-**Art. 86** - Ao servidor público com exercício de mandato ele- tivo aplicam-se as seguintes disposições:
+**Art. 86** - Ao servidor público com exercício de mandato eletivo aplicam-se as seguintes disposições:
 
-I - tratando-se de mandato eletivo federal, ou estadual, fi cará afastado de seu cargo, emprego ou função;
+I - tratando-se de mandato eletivo federal, ou estadual, ficará afastado de seu cargo, emprego ou função;
 
 II - investido no mandato de Prefeito, será afastado do car go, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 
@@ -1175,13 +1175,13 @@ a) aos trinta e cinco (35) anos de serviço se homem, e aos trinta (30), se mulh
 
 b) aos trinta (30) anos de efetivo exercício em funções de magistério, se professor, e vinte e cince (25), se professora, com ' proventos integrais;
 
-c) aos trinta anos de serviço, se homem, e aos vinte e cin- co, se mulher, com proventos proporcionaie a esse tempo;
+c) aos trinta anos de serviço, se homem, e aos vinte e cinco, se mulher, com proventos proporcionaie a esse tempo;
 
 d) aos sessenta e cinco (65) anos de idade, se homem, e aos sessenta ( 60 ) , se mulher, com proventos proporcionais ae tempo ' de serviço.
 
-**§ 10** - lei complementar poderá estabelecer exceções ao dis- posto no inciso III, a e o, no caso de exercício de atividades consi- deradas penosas, insalubres ou perigosas.
+**§ 10** - lei complementar poderá estabelecer exceções ao disposto no inciso III, a e o, no caso de exercício de atividades consideradas penosas, insalubres ou perigosas.
 
-**§ 29** - A lei disporá sobre a aposentadoria em cargos ou em- pregos temporários.
+**§ 29** - A lei disporá sobre a aposentadoria em cargos ou empregos temporários.
 
 CÂMARA MUNICIPAL DE TRES RANCHOS
 
@@ -1189,7 +1189,7 @@ CÂMARA MUNICIPAL DE TRES RANCHOS
 
 § 4ª - Os proventos da aposentadoria serão revistos, na neg ma proporção e na mesma data, sempre que se modificar a remuneração ' dos servidores em atividade, sendo também estendidos aos inativos ' quaisquer benefícios ou vantagens posteriormente concedidos aos servi dores em atividade, inclusive quando decorrentes da tranefermação ou reclassificação de cargo ou função em que se deu a aposentadoria, na forma da lei.
 
-§ 5ª - O benefício da pensão por morte corresponderá a tota lidade dos vencimentos ou proventos de servidor falecido, até o limi- te estabelecido em lei, observado o dispeste no parágrafo anterior.
+§ 5ª - O benefício da pensão por morte corresponderá a tota lidade dos vencimentos ou proventos de servidor falecido, até o limite estabelecido em lei, observado o dispeste no parágrafo anterior.
 
 **Art. 89** - São estáveis, após dois anos de efetivo exeroício, os servidores nomeades em virtude de concurso públice.
 
@@ -1197,13 +1197,13 @@ CÂMARA MUNICIPAL DE TRES RANCHOS
 
 § 2ª - Invalidada por sentença judicial a demissão do servi dor estável, será ele reintegrado, e o eventual ocupante da vaga re-' conduzido ao cargo de origem, sem direito a indenização, aproveitado' em outro cargo ou posto em disponibilidade.
 
-§ 3ª - Extinto o cargo ou declarada sua desnecessidade, servidor estável ficará em disponibilidade remunerada até seu adequa- do aproveitamento em outro cargo.
+§ 3ª - Extinto o cargo ou declarada sua desnecessidade, servidor estável ficará em disponibilidade remunerada até seu adequado aproveitamento em outro cargo.
 
 ##### SEÇÃO VII Segurança Fublica
 
-**Art. 90** - O Município poderá constituir guarda mnieipal, \* força auxiliar destinada à proteção de seus bens, serviços e instala- ções, nos termos da lei complementar.
+**Art. 90** - O Município poderá constituir guarda mnieipal, \* força auxiliar destinada à proteção de seus bens, serviços e instalações, nos termos da lei complementar.
 
-§ ]° - A lei complementar de criação da guarda municipal ' disporá sobre acesso, direitos, deveres, vantagens e regime de traba- lho, com base na hierarquia e disciplina.
+§ ]° - A lei complementar de criação da guarda municipal ' disporá sobre acesso, direitos, deveres, vantagens e regime de trabalho, com base na hierarquia e disciplina.
 
 § 2ª - A investidura nos cargos da guarda municipal far-se- á mediante concurso público de provas ou de provas e títules.
 
@@ -1215,13 +1215,13 @@ CÂMARA MUNICIPAL DE TRES RANCHOS
 
 § 2ª = As entidades detas de persenalidade jurídica prépria que cempõem a Administraçãe Indireta de Municípie se classificam em:
 
-I - autarquia - • serviçe autênens, criade per lei, com per senalidade jurídica, patrimênis e receita préprias, para executar ati vidades típicas da administraçãs pública, que requeiram, para seu me- lher funcienamente, gestãs administrativa e financeira descentraliza- das;
+I - autarquia - • serviçe autênens, criade per lei, com per senalidade jurídica, patrimênis e receita préprias, para executar ati vidades típicas da administraçãs pública, que requeiram, para seu me- lher funcienamente, gestãs administrativa e financeira descentralizadas;
 
 II - empresa pública - a entidade detada de persenalidade ' jurídica de direite privade, com patrimênie e capital de Municípie, ' criada per lei, para expleraçãe de atividades ecenêmicas que • Municí pie seja levade a exercer, per ferça de centingência administrativa,' pedende revestir-se de qualquer das fermas admitidas em direite;
 
 III - sociedade de ecenemia mista - a entidade de persenali dade jurídica de direite privade, criada per lei, para expleraçãe de atividades ecenêmicas, seb a ferma de seciedade anênima, cujas ações'
 
-com direite a vete pertençam, em sua maieria, se Municípie ou à enti- dade da Administração Indireta;
+com direite a vete pertençam, em sua maieria, se Municípie ou à entidade da Administração Indireta;
 
 IV - fundaças publica - a entidade detada de persenalidade' jurídica de direite privado, criada em virtude de auterizaçãe legisla tiva, para • desenvelvimente de atividades que não exijam per érgãs ' su entidades de direite públice, cem autenemia administrativa, patri- mênie préprie geride peles respectives érgães de direçãs, e funciena- mente custeade per recurses de Municípis e de eutras fentes.
 
@@ -1257,13 +1257,13 @@ Livros Dos
 
 **Art. 94** - O Município mantera os livros que forem necessa-' rios ao registro de seus serviços.
 
-§ 1ª - Os livros serão abertos, rebricados e encerrados pe- lo Prefeito ou pelo Presidente da Câmara, conforme o caso, ou por fun cionário designado para tal fim.
+§ 1ª - Os livros serão abertos, rebricados e encerrados pelo Prefeito ou pelo Presidente da Câmara, conforme o caso, ou por fun cionário designado para tal fim.
 
-§ 2ª - Os livros referidos neste artigo poderão ser substi- tuídos por fichas ou outro sistema, convenientemente autenticado.
+§ 2ª - Os livros referidos neste artigo poderão ser substituídos por fichas ou outro sistema, convenientemente autenticado.
 
 ##### SEÇÃO III Dos Atos Administrativos
 
-**Art. 95** - Os atos administrativos de competência do Prefei- to devem ser expedidos com obediência às seguintes normas:
+**Art. 95** - Os atos administrativos de competência do Prefeito devem ser expedidos com obediência às seguintes normas:
 
 I - Decreto, numerado em ordem cronológica, nos seguintes ' casos:
 
@@ -1293,15 +1293,15 @@ a) provimento e vacância dos cargos públicos e demais atos' de efeitos individ
 
 b) lotação e relotação nos quadros de pessoal;
 
-c) abertura de sindicância e processos administrativos, a- plicação de penalidades e demais atos individuais de efeitos internos
+c) abertura de sindicância e processos administrativos, aplicação de penalidades e demais atos individuais de efeitos internos
 
 d) outros casos determinados em lei ou decreto.
 
 III - Contrato, nos seguintes casos:
 
-a) admissão de servidores para serviços de carater tempora- rio, nos termos do art. 85, IX, desta Lei Crgânica;
+a) admissão de servidores para serviços de carater temporario, nos termos do art. 85, IX, desta Lei Crgânica;
 
-b) execução de obras e serviços municipais, nos termos da lei. § Unico - Ce atos constantes dos itens II e III deste arti- go, poderão ser delegados.
+b) execução de obras e serviços municipais, nos termos da lei. § Unico - Ce atos constantes dos itens II e III deste artigo, poderão ser delegados.
 
 ##### SEÇÃO IV Das Proibições
 
@@ -1309,7 +1309,7 @@ b) execução de obras e serviços municipais, nos termos da lei. § Unico - Ce 
 
 CAMARA MUNICIPAL DE TRES RANCHOS § Único - Não se incluem nesta proibição os contratos cujas cláusulas e condições sejam uniformes para todos os interessados.
 
-**Art. 97** - A pessoa jurídica em débito com o sistema de segu ridade social, como estabelecido em lei federal, não poderá contratar com o Poder Público Municipal nem dele receber benefícios ou incenti- vos fiscais ou creditícios.
+**Art. 97** - A pessoa jurídica em débito com o sistema de segu ridade social, como estabelecido em lei federal, não poderá contratar com o Poder Público Municipal nem dele receber benefícios ou incentivos fiscais ou creditícios.
 
 ##### SEÇÃO V Das Certidões
 
@@ -1317,25 +1317,25 @@ CAMARA MUNICIPAL DE TRES RANCHOS § Único - Não se incluem nesta proibição o
 
 #### CAPÍTULO III Dos Bens Municipais
 
-**Art. 99** - Cabe ao Prefeito a administração dos bens munici- pais, respeitada a competência da Câmara quanto àqueles utilizados em seus serviços.
+**Art. 99** - Cabe ao Prefeito a administração dos bens municipais, respeitada a competência da Câmara quanto àqueles utilizados em seus serviços.
 
-**Art. 100** - Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando-se os móveis segundo o que' for estabelecido em regulamento, os quais ficarão sob a responsabili- dade do chefe da Secretaria ou Diretoria a que forem ‹distribuídos.
+**Art. 100** - Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando-se os móveis segundo o que' for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da Secretaria ou Diretoria a que forem ‹distribuídos.
 
 **Art. 101** - Os bens patrimoniais do Município deverão ser classificados: 1 - pela sua natureza;
 
 II - em relação a cada serviço. § Único - Deverá ser feita, anualmente, a conferência de es crituração patrimonial com os bens existentes, e, na prestação de con tas de cada exercício, será incluído o inventário de todos os bens mu nicipais.
 
-**Art. 102** - A alienação de bens municipais, subordinada à e- xistência de interesse público devidamente justificado, será sempre ' precedida de avaliação e obedecerá as seguintes normas:
+**Art. 102** - A alienação de bens municipais, subordinada à existência de interesse público devidamente justificado, será sempre ' precedida de avaliação e obedecerá as seguintes normas:
 
 I - quando imóveis, dependerá de autorização legislativa e concorrência pública, despensada esta nos casos de doação e permuta;
 
-II - quando móveis, dependerá apenas de concorrência públi- ca, dispensada esta nos casos de doação, que será permitida exclusiva mente para fins assistenciais ou quando houver interesse público rele vante, justificado pelo Executivo.
+II - quando móveis, dependerá apenas de concorrência pública, dispensada esta nos casos de doação, que será permitida exclusiva mente para fins assistenciais ou quando houver interesse público rele vante, justificado pelo Executivo.
 
-**Art. 103** - O Município, preferentemente à venda ou doação ' de seus bens imóveis, outorgará concessão de direito real de uso, me- diante prévia autorização legislativa e concorrência pública.
+**Art. 103** - O Município, preferentemente à venda ou doação ' de seus bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização legislativa e concorrência pública.
 
-§ 1ª - A concorrência poderá ser dispensada por lei, quando o uso se destinar a concessionária de serviço público, a entidades as sistenciais, ou quando houver relevante interesse público, devidamen- te justificado.
+§ 1ª - A concorrência poderá ser dispensada por lei, quando o uso se destinar a concessionária de serviço público, a entidades as sistenciais, ou quando houver relevante interesse público, devidamente justificado.
 
-**§ 2º** - A venda aos proprietários de imóveis lindeiros de a- reas urbanas remanescentes e inaproveitáveis para edificações, resul- tantes de obras públicas, dependerá apenas de prévia avaliação e auto rização legislativa, dispensada a licitação. As áreas resultantes de modificações de alinhamento serão alienadas nas mesmas condições, quer sejan aproveitáveis ou não.
+**§ 2º** - A venda aos proprietários de imóveis lindeiros de areas urbanas remanescentes e inaproveitáveis para edificações, resultantes de obras públicas, dependerá apenas de prévia avaliação e auto rização legislativa, dispensada a licitação. As áreas resultantes de modificações de alinhamento serão alienadas nas mesmas condições, quer sejan aproveitáveis ou não.
 
 ESTADO DE GOIAS
 
@@ -1347,65 +1347,65 @@ ESTADO DE GOIAS
 
 **§ 18** - A concessão de uso dos bens publicos de uso especial e dominicais dependerá de lei e concorrência e será feita mediante ' contrato, sob pena de nulidade do ato, ressalvada a hipótese do § 12' do art. 103, desta Lei Orgânica.
 
-**§ 2º** - A concessão administrativa de bens públicos de uso ' comum somente poderá ser outorgada para finalidades escolares, de as- sistência social ou turística, mediante autorização legislativa.
+**§ 2º** - A concessão administrativa de bens públicos de uso ' comum somente poderá ser outorgada para finalidades escolares, de assistência social ou turística, mediante autorização legislativa.
 
 § 3ª - A permissão de uso, que poderá incidir sobre qualquer bem público, será feita, a título precário, por ato unilateral do Pre feito, através de decreto.
 
 **Art. 107** - Poderão ser cedidos a particulares, para servi-' ços transitórios, máquinas e operadores da Prefeitura, desde que não haja prejuízos para os trabalhos do Município e o interessado recolha, previamente, a remuneração dos bens cedidos.
 
-**Art. 108** - A utilização e administração dos bens públicos ' de uso especial, como mercados, matadouros, estações, recintos de es- petaculos e campos de esporte, serão feitas na forma da lai e regula- mentos respectivos.
+**Art. 108** - A utilização e administração dos bens públicos ' de uso especial, como mercados, matadouros, estações, recintos de espetaculos e campos de esporte, serão feitas na forma da lai e regulamentos respectivos.
 
 CÂMARA MUNICIPAL DE TRES RANCHOS
 
 #### CAPÍTULO IV Das Obras e Serviços Municipais
 
-**Art. 109** - Nenhum empreendimento de obras e serviços do Mu- nicípio poderá ter início sem prévia elaboração do plano respectivo,' no qual, obrigatoriamente, conste:
+**Art. 109** - Nenhum empreendimento de obras e serviços do Município poderá ter início sem prévia elaboração do plano respectivo,' no qual, obrigatoriamente, conste:
 
 I - a viabilidade do empreendimento, sua conveniência e o-' portunidade para o interesse comum;
 
 II - os pormenores para a sua execução;
 
-III - os recursos para o atendimento das respectivas despe- sas i
+III - os recursos para o atendimento das respectivas despesas i
 
 IV - os prazos para o seu início e conclusão, acompanhados' da respectiva justificação;
 
 § 1ª - Nenhuma obra, serviço ou melhoramento, salvo casos ' de extrema urgência, será executada sem prévio orçamento de seu custo.
 
-§ 2ª - As obras públicas poderão ser executadas pela Prefei tura, por suas autarquias e demais entidades da administração indire- ta, e, por terceiros, mediante licitação.
+§ 2ª - As obras públicas poderão ser executadas pela Prefei tura, por suas autarquias e demais entidades da administração indireta, e, por terceiros, mediante licitação.
 
 **Art. 110** - A permissão de serviço público a título precário será outorgada por decreto do Prefeito, após edital de chamamento de interessados para escolha do melhor pretendente, sendo que a conces-' são só será feita com autorização legislativa, mediante contrato, pre cedido de concorrência publica.
 
 **§ 18** - Serão nulas de pleno direito as permissões, as con-' cessões, bem como quaisquer outros ajustes feitos em desacordo com o estabelecido neste artigo.
 
-§ 2ª - Os serviços permitidos ou concedidos ficarão sempre' sujeitos à regulamentação e fiscalização do Município, incumbindo, ' aos que os executem, sua permanente atualização e adequação às neces- sidades dos usuários.
+§ 2ª - Os serviços permitidos ou concedidos ficarão sempre' sujeitos à regulamentação e fiscalização do Município, incumbindo, ' aos que os executem, sua permanente atualização e adequação às necessidades dos usuários.
 
-§ 3ª = o Município poderá retomar, sem indenização, os ser- viços permitidos ou concedidos, desde que executaãos em desconformida de com o ato ou contrato, bem como aqueles que se revelaren insuficien
+§ 3ª = o Município poderá retomar, sem indenização, os serviços permitidos ou concedidos, desde que executaãos em desconformida de com o ato ou contrato, bem como aqueles que se revelaren insuficien
 
 tes para o atendimento dos usuários.
 
 § 4ª - As concorrências para a concessão de serviço público deverão ser precedidas de ampla publicidade, em jornais e rádios lo-' cais, inclusive em orgãos da imprensa da capital do Estado, mediante' edital ou comunicado resumido.
 
-Art. 1ll - As tarifas dos serviços públicos deverão ser fi- xadas pelo Executivo, tendo-se en vista a justa remuneração.
+Art. 1ll - As tarifas dos serviços públicos deverão ser fixadas pelo Executivo, tendo-se en vista a justa remuneração.
 
-**Art. 112** - Nos serviços, obras e concessões do Município, ' bem como nas compras e alienações, será adotada a licitação, nos ter- mos da lei.
+**Art. 112** - Nos serviços, obras e concessões do Município, ' bem como nas compras e alienações, será adotada a licitação, nos termos da lei.
 
 **Art. 113** - O Município poderá realizar obras e serviços de' interesse comum, mediante convênio com o Estado, a União ou entidades particulares, bem assim, através de consórcio, com outros Municípios. CAPÍTULC V Da Administração Tributária e Financeira
 
 ##### SEÇÃO I Dos Tributos Municipais
 
-**Art. 114** - São tributos municipais os impostos, as taxas e as contribuições de melhoria, decorrentes de obras públicas, instituí dos por lei municipal, atendidos os princípios estabelecidos na Cons- tituição Pederal e nas normas gerais de direito tributário.
+**Art. 114** - São tributos municipais os impostos, as taxas e as contribuições de melhoria, decorrentes de obras públicas, instituí dos por lei municipal, atendidos os princípios estabelecidos na Constituição Pederal e nas normas gerais de direito tributário.
 
 **Art. 115** - São de competência do Município os impostos so-' bre:
 
 I - propriedade predial e territorial urbana;
 
-II - tranamissão "inter-vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direi- tos reais sobre imóveis, exceto os de garantia, bem como cessão de di reitos a sua aquisição;
+II - tranamissão "inter-vivos", a qualquer título, por ato oneroso, de bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de di reitos a sua aquisição;
 
 III - vendas a varejo de combustíveis líquidos e gasosos, ' exceto óleo diesel e gas liquefeito de petróleo (GIP);
 
 IV - serviços de qualquer natureza, não compreendidos na ' competência do Estado, definidos na lei complementar prevista no art. 146 da Conatituição Federal.
 
-§ 1ª - O imposto previsto no inciso I poderá ser progressi- vo, nos termos da lei, de forma a assegurar o cumprimento da função ' social.
+§ 1ª - O imposto previsto no inciso I poderá ser progressivo, nos termos da lei, de forma a assegurar o cumprimento da função ' social.
 
 § 2ª - O imposto previsto no inciso II não incide sobre a ' transmissão de bens ou direitos incorporados ao patrimônio de pessoa' jurídica em realização de capital, nem sobre a transmissão de bens ou direitos decorrentes de fusão, incorporação, cisão ou extinção de pes soa jurídica, salvo se, nesses casos, a atividade preponderante do ad quirente for a compra e venda desses bens ou direitos, locação de bens imoveis ou arrendamento mercantil.
 
@@ -1415,29 +1415,29 @@ IV - serviços de qualquer natureza, não compreendidos na ' competência do Est
 
 **Art. 117** - A contribuição de melhoria poderá ser cobrada dos proprietários de imóveis valorizados por obras públicas munici-' pais, tendo como limite individual o acréscino de valor que da obra ' resultar para cada imóvel beneficiado.
 
-**Art. 118** - Sempre que possível os impostos terão caráter ' pessoal e serão graduados segundo a capacidade econômica do contri- ' buinte, facultado à administração municipal, especialmente para confe rir efetividade a esses objetivos, identificar, respeitados os direi- tos individuais e nos termos da lei, o patrimônio, os rendimentos as atividades econômicas do contribuinte.
+**Art. 118** - Sempre que possível os impostos terão caráter ' pessoal e serão graduados segundo a capacidade econômica do contri- ' buinte, facultado à administração municipal, especialmente para confe rir efetividade a esses objetivos, identificar, respeitados os direitos individuais e nos termos da lei, o patrimônio, os rendimentos as atividades econômicas do contribuinte.
 
 § Único - As taxas não poderão ter base de cáleulo própria' de impostos.
 
-**Art. 119** - O Município poderá instituir contribuição, cobra da de seus servidores, para o custeio, em benefício destes, de siste- mas de previdência e assistência social.
+**Art. 119** - O Município poderá instituir contribuição, cobra da de seus servidores, para o custeio, em benefício destes, de sistemas de previdência e assistência social.
 
 ##### SEÇÃO II Da Receita e da Despesa
 
-**Art. 120** - A receita municipal conetituir-se-a da arrecada- ção dos tributos municipais, da participação em tributos da União e do Estado, dos recuraos resultantes do Fundo de Participação dos Muni cípios e da utilização de seus hens, serviços, atividades e de outros ingressos.
+**Art. 120** - A receita municipal conetituir-se-a da arrecadação dos tributos municipais, da participação em tributos da União e do Estado, dos recuraos resultantes do Fundo de Participação dos Muni cípios e da utilização de seus hens, serviços, atividades e de outros ingressos.
 
 **Art. 121** - Pertencem ao Nunicípio:
 
-I - o produto da arrecadação do imposto de União sobre ren- das e proventos de qualquer natureza, incidente na fonte, sobre rendi mentos pagos, a qualquer título, pela administração direta, autarquia e fundações municipais;
+I - o produto da arrecadação do imposto de União sobre rendas e proventos de qualquer natureza, incidente na fonte, sobre rendi mentos pagos, a qualquer título, pela administração direta, autarquia e fundações municipais;
 
 II - cinquenta por cento do produto da arrecadação do impos to da União sobre a propriedade territorial rural, relativamente aos imóveis situados no Município;
 
-III - cinquenta por cento do produto da arrecadação do in-' posto do Estado sobre a propriedade de veículos automotores licencia- dos no território municipal;
+III - cinquenta por cento do produto da arrecadação do in-' posto do Estado sobre a propriedade de veículos automotores licenciados no território municipal;
 
-IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativa à circulação de marcado- ' rias e sobre prestações de serviços de transporte interestadual e in- termunicipal de comunicação.
+IV - vinte e cinco por cento do produto da arrecadação do imposto do Estado sobre operações relativa à circulação de marcado- ' rias e sobre prestações de serviços de transporte interestadual e intermunicipal de comunicação.
 
-**Art. 122** - A fixação dos preços públicos, devidos pela uti- lização de bens, serviços e atividades municipais, será feita pelo ' Prefeito, mediante edição de decreto.
+**Art. 122** - A fixação dos preços públicos, devidos pela utilização de bens, serviços e atividades municipais, será feita pelo ' Prefeito, mediante edição de decreto.
 
-CAMARA MUNICIPAL DE TRES RANCHOS § Unico - As tarifas dos serviços deverão cobrir os seus custos, sendo reajustáveis quando se tornarem deficientes ou exceden- tes.
+CAMARA MUNICIPAL DE TRES RANCHOS § Unico - As tarifas dos serviços deverão cobrir os seus custos, sendo reajustáveis quando se tornarem deficientes ou excedentes.
 
 **Art. 123** - Nenhum contribuinte será obrigado ao pagamento ' de qualquer tributo lançado pela Prefeitura, sem prévia notificação.
 
@@ -1455,11 +1455,11 @@ CAMARA MUNICIPAL DE TRES RANCHOS § Unico - As tarifas dos serviços deverão co
 
 ##### SEÇÃO III Do Orçamento
 
-**Art. 128** - A elaboração e a execução da lei orçamentária a- nual e plurianual de investimentos obedecerá às regras estabelecidas'
+**Art. 128** - A elaboração e a execução da lei orçamentária anual e plurianual de investimentos obedecerá às regras estabelecidas'
 
-na Constituição Federal, na Constituição do Estado, nas normas de Di- reito Financeiro e nos preceitos desta lei Crgânica.
+na Constituição Federal, na Constituição do Estado, nas normas de Direito Financeiro e nos preceitos desta lei Crgânica.
 
-**§ 18** - O Poder Executivo publicará, até trinta (30) dias a- pós o encerramento de cada bimestre, relatório resumido da execução ' orçamentaria.
+**§ 18** - O Poder Executivo publicará, até trinta (30) dias após o encerramento de cada bimestre, relatório resumido da execução ' orçamentaria.
 
 § 2º¿Ạạ¿O Município divulgará, até o último dia do mês subse quente ao da arrecadação, os montantes de cada um dos tributos arreca dados, os recursos recebidos, os valores de origem tributária entre-' gues e a entregar e a expressão numérica dos critérios de rateio.
 
@@ -1467,7 +1467,7 @@ na Constituição Federal, na Constituição do Estado, nas normas de Di- reito 
 
 I - examinar e emitir parecer sobre os projetos e as contas apresentadas anualmente pelo Prefeito Municipal;
 
-Il - examinar e emitir parecer sobre os planos e programas' de investimentos e exercer o acompanhamento e fiscalização orçamentá- ria, sem prejuízo de atuação das demais Comissões da Câmara;
+Il - examinar e emitir parecer sobre os planos e programas' de investimentos e exercer o acompanhamento e fiscalização orçamentária, sem prejuízo de atuação das demais Comissões da Câmara;
 
 **§ 18** - As emendas serão apresentadas na comissão, que sobre elas emitirá parecer, e apreciadas na forma regimental.
 
@@ -1499,7 +1499,7 @@ II - o orçamento de investimento das empresas em que o Muni cípio, direta ou i
 
 III - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculados, da administração direta e indire ta, bem como os fundos instituídos pelo Poder Público.
 
-**Art. 131** - O Prefeito enviará à Câmara, no prazo consignado na lei complementar federal, a proposta de orçamento anual do Municí- pio para o exercício seguinte.
+**Art. 131** - O Prefeito enviará à Câmara, no prazo consignado na lei complementar federal, a proposta de orçamento anual do Município para o exercício seguinte.
 
 § 1ª - O não cumprimento do disposto no caput deste artigo' implicará a elaboração pela Câmara, independentemente do envio da pro posta, da competente Lei de Meios, tomando por base a lei orçamentá-' ria em vigor.
 
@@ -1507,7 +1507,7 @@ III - o orçamento da seguridade social, abrangendo todas as entidades e órgão
 
 **Art. 132** - A Câmara não enviando, no prazo consignado na '
 
-lei complementar federal, o projeto de lei orçamentária à sanção, se- rá promulgada como lei, pelo Prefeito, o projeto originário do Execu- tivo.
+lei complementar federal, o projeto de lei orçamentária à sanção, será promulgada como lei, pelo Prefeito, o projeto originário do Executivo.
 
 **Art. 133** - Rejeitado pela Câmara é projeto de lei orçamenta ria anual, prevalecerá, para o ano seguinte, o orçamento do exercício em curso, aplicando-se-lhe a atualização dos valores.
 
@@ -1515,15 +1515,15 @@ CAMARA MUNICIPAL DE TRES RANCHOS
 
 **Art. 134** - Aplicam-se ao projeto de lei orçamentária, no ' que não contrariar o diaposto nesta Seção, as regras do processo le-' gislativo.
 
-**Art. 135** - O Município, para execução de projetos, progra-' mas, obras, serviços ou despesas cuja execução se prolongue além de ' um exercício financeiro, deverá elaborar orçamentos plurianuais de in vestimentos. § Único - As dotações anuais dos orçamentos plurianuais de- verão ser incluídos no orçamento de cada exercício, para utilização ' do respectivo crédito.
+**Art. 135** - O Município, para execução de projetos, progra-' mas, obras, serviços ou despesas cuja execução se prolongue além de ' um exercício financeiro, deverá elaborar orçamentos plurianuais de in vestimentos. § Único - As dotações anuais dos orçamentos plurianuais deverão ser incluídos no orçamento de cada exercício, para utilização ' do respectivo crédito.
 
-**Art. 136** - O orçamento será uno, incorporando-se, obrigato- riamente, na receita, todos os tributos, rendas e suprimentos de fun- dos, e incluindo-se, discriminadamente, na despesa, as dotações neces sárias ao custeio de todos os serviços municipais.
+**Art. 136** - O orçamento será uno, incorporando-se, obrigatoriamente, na receita, todos os tributos, rendas e suprimentos de fundos, e incluindo-se, discriminadamente, na despesa, as dotações neces sárias ao custeio de todos os serviços municipais.
 
-**Art. 137** - O orçamento não conterá dispositivo estranho à previsão da receita, nem a fixação da despesa anteriormente autoriza- da. Não se incluem nesta proibição a:
+**Art. 137** - O orçamento não conterá dispositivo estranho à previsão da receita, nem a fixação da despesa anteriormente autorizada. Não se incluem nesta proibição a:
 
 I - autorização para abertura de créditos suplementares;
 
-II - contratação de operações de crédito, ainda que por an- tecipação de receita, nos termos da lei.
+II - contratação de operações de crédito, ainda que por antecipação de receita, nos termos da lei.
 
 **Art. 138** - São vedados:
 
@@ -1535,27 +1535,27 @@ III - a realização de operações de créditos que excedam montante das despes
 
 IV - a vinculação de receita de impostos a órgão, fundo ou despesa, ressalvadas a repartição do produto de arrecadação dos impos tos a que se referem os arts. 158 e 159 da Constituição Federal, a ' destinação de recursos para manutenção e desenvolvimento do ensino, ' como determinado pelo art. 162 desta Lei Orgânica e a prestação de ga rantias às operações de crédito por antecipação de receita, previstas no art. 136, II desta Lei Orgânica.
 
-V - a abertura de crédito suplementar ou especial sem pré-' via autorização legislativa e sem indicação dos recuros corresponden- tes;
+V - a abertura de crédito suplementar ou especial sem pré-' via autorização legislativa e sem indicação dos recuros correspondentes;
 
-VI - a transposição, o remanejamento ou a transferência de recuros de uma categoria de programação para outra ou de um órgão pa- ra outro, sem prévia autorização legislativa;
+VI - a transposição, o remanejamento ou a transferência de recuros de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização legislativa;
 
 VII - a concessão ou utilização de créditos ilimitados;
 
-VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir' necessidade ou cobrir déficit de empresas, fundações e fundos, inclu- sive dos mencionados no art.130 desta Lei Crgânica;
+VIII - a utilização, sem autorização legislativa específica, de recursos dos orçamentos fiscal e da seguridade social para suprir' necessidade ou cobrir déficit de empresas, fundações e fundos, inclusive dos mencionados no art.130 desta Lei Crgânica;
 
-IX - a instituição de fundos de qualquer natureza, sem pré- via autorização legislativa.
+IX - a instituição de fundos de qualquer natureza, sem prévia autorização legislativa.
 
-§ 1ª - Nenhum investimento, cuja execução ultrapasse um e- xercício financeiro, poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a sua inclusão, sob pena de crime de responsabilidade.
+§ 1ª - Nenhum investimento, cuja execução ultrapasse um exercício financeiro, poderá ser iniciado sem prévia inclusão no plano plurianual, ou sem lei que autorize a sua inclusão, sob pena de crime de responsabilidade.
 
-§ 2ª - Os créditos especiais e extraordinários terão vigên- cia no exercício financeiro em que forem autorizados, salvo se o ato' de autorização for promulgado nos últimos quatro meses daquele exercí cio, caso em que, reabertos nos limites de seus saldos, serão incorpo rados ao orçamento do exercício financeiro subsequente.
+§ 2ª - Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato' de autorização for promulgado nos últimos quatro meses daquele exercí cio, caso em que, reabertos nos limites de seus saldos, serão incorpo rados ao orçamento do exercício financeiro subsequente.
 
 **§ 38** - A abertura de crédito extraordinário somente será ad mitida para atender a despesas imprevisíveis e urgentes, como as de-' correntes de calamidade pública.
 
-**Art. 139** - Os recursos correspondentes às dotações orçamen- tárias, compreendidos oe créditos suplementares e especiais, destina-
+**Art. 139** - Os recursos correspondentes às dotações orçamentárias, compreendidos oe créditos suplementares e especiais, destina-
 
 CÂMARA MUNICIPAL DE TRES RANCHOS dos à Câmara Municipal, ser-lhes-ão entregues até o dia 20 de cada ' mês.
 
-**Art. 140** - A despesa com pessoal ativo e inativo do Munici- pio não poderá exceder os limites estabelecidos em lei complementar. § Unico - A concessão de qualquer vantagem ou aumento de re muneração, a criação de cargos ou alteração de estrutura de carreiras, bem como a admissão de pessoal, a qualquer título, pelos órgãos e en- tidades da administração direta ou indireta, só poderão ser feitas se houver prévia dotação orçamentaria suficiente para atender às proje-' ções de despesa de pessoal e aos acréscimos dela decorrentes.
+**Art. 140** - A despesa com pessoal ativo e inativo do Municipio não poderá exceder os limites estabelecidos em lei complementar. § Unico - A concessão de qualquer vantagem ou aumento de re muneração, a criação de cargos ou alteração de estrutura de carreiras, bem como a admissão de pessoal, a qualquer título, pelos órgãos e entidades da administração direta ou indireta, só poderão ser feitas se houver prévia dotação orçamentaria suficiente para atender às proje-' ções de despesa de pessoal e aos acréscimos dela decorrentes.
 
 ### TÍTULO IV Da Ordem Econômica e Social
 
@@ -1567,21 +1567,21 @@ CÂMARA MUNICIPAL DE TRES RANCHOS dos à Câmara Municipal, ser-lhes-ão entregu
 
 **Art. 143** - O trabalho é obrigação social, garantido a todos o direito ao emprego e à justa remuneração, que proporcione existên-' cia digna na familia e na sociedade,
 
-**Art. 144** - O Município considerará o capital não apenas co- mo instrumento produtor de lucro, mas também como meio de expansão e- conômica e de bem-estar coletivo.
+**Art. 144** - O Município considerará o capital não apenas como instrumento produtor de lucro, mas também como meio de expansão econômica e de bem-estar coletivo.
 
 **Art. 145** - O Município assistirá os trabalhos rurais e suas
 
-organizações legais, procurando proporcionar-lhes, entre outros bene- fícios, meios de produção e de trabalho, crédito fácil e preço justo, saude e bem-estar social. § Unico - São isentas de impostos as respectivas Cooperati- vas •
+organizações legais, procurando proporcionar-lhes, entre outros benefícios, meios de produção e de trabalho, crédito fácil e preço justo, saude e bem-estar social. § Unico - São isentas de impostos as respectivas Cooperativas •
 
-**Art. 146** - O Município manterá órgãos especializados, incum bidos de exercer ampla fiscalização dos serviços públicos por ele con cedidos e da revisão de suas tarifas. § Unico - A fiscalização de que trata este artigo compreen- de o exame contábil e as perícias necessárias à apuração das inver- ' sões de capital e dos lucros auferidos pelas empresas concessionárias.
+**Art. 146** - O Município manterá órgãos especializados, incum bidos de exercer ampla fiscalização dos serviços públicos por ele con cedidos e da revisão de suas tarifas. § Unico - A fiscalização de que trata este artigo compreende o exame contábil e as perícias necessárias à apuração das inver- ' sões de capital e dos lucros auferidos pelas empresas concessionárias.
 
-**Art. 147** - O Município dispensará à microempresa e à empre- sa de pequeno porte, assim definidas em lei federal, tratamento juri- dico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e credití- ' cias ou pela eliminação ou redução destas, por meio de lei. CAPITULO II Da Previdência e Assistência Social
+**Art. 147** - O Município dispensará à microempresa e à empresa de pequeno porte, assim definidas em lei federal, tratamento juridico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e credití- ' cias ou pela eliminação ou redução destas, por meio de lei. CAPITULO II Da Previdência e Assistência Social
 
-**Art. 148** - O Município, dentro de sua competência, regulará o serviço social, favorecendo e coordenando as iniciativas particula- res que visem a este objetivo.
+**Art. 148** - O Município, dentro de sua competência, regulará o serviço social, favorecendo e coordenando as iniciativas particulares que visem a este objetivo.
 
-**§ 1º** - Caberá ao Município promover e executar as obras que por sua natureza e extensão, não possam ser atendidas pelas institui- ções de caráter privado.
+**§ 1º** - Caberá ao Município promover e executar as obras que por sua natureza e extensão, não possam ser atendidas pelas instituições de caráter privado.
 
-§ 2e - O plano de assistência social do Município, nos ter- mos que a lei estabelecer, terá por objetivo a correção dos desequilí brios do sistema social e a recuperação dos elementos desajustados, ' visando a um desenvolvimento social harmônico, consoante previsto no
+§ 2e - O plano de assistência social do Município, nos termos que a lei estabelecer, terá por objetivo a correção dos desequilí brios do sistema social e a recuperação dos elementos desajustados, ' visando a um desenvolvimento social harmônico, consoante previsto no
 
 art. 203 da Constituição Federal.
 
@@ -1599,9 +1599,9 @@ III - combate às moléstias específicas, contagiosas e infeg to-contagiosas;
 
 IV - combate ao uso de toxico;
 
-V - serviços de assistência à maternidade e à infância. § Unico - Compete ao Município suplementar, se necessário,' a legislação federal e a estadual que disponham sobre a regulamenta-' ção, fiscalização e controle das ações e serviços de saúde, que cons- tituem um sistema único.
+V - serviços de assistência à maternidade e à infância. § Unico - Compete ao Município suplementar, se necessário,' a legislação federal e a estadual que disponham sobre a regulamenta-' ção, fiscalização e controle das ações e serviços de saúde, que constituem um sistema único.
 
-**Art. 151** - A inspeção médica, nos estabelecimentos de ensi- no municipal terá caráter obrigatório. § Único - Constituirá exigência indispensável a apresenta-' ção, no ato de matrícula, de atestado de vacina contra moléstias in-' fecto-contagiosas.
+**Art. 151** - A inspeção médica, nos estabelecimentos de ensino municipal terá caráter obrigatório. § Único - Constituirá exigência indispensável a apresenta-' ção, no ato de matrícula, de atestado de vacina contra moléstias in-' fecto-contagiosas.
 
 **Art. 152** - O Município cuidará do desenvolvimento das obras e serviços relativos ao saneamento e urbanismo, com a assistência da União e do Estado, sob condições estabelecidas na lei complementar fe deral.
 
@@ -1611,25 +1611,25 @@ CAMARA MUNICIPAL DE TRES RANCHOS
 
 **Art. 153** - O Município dispensará proteção especial ao casa mento e assegurara condições morais, físicas e sociais indispensáveis ao desenvolvimento, segurança e estabilidade da família.
 
-§ 1ª - Serão proporcionadas aos interessados todas as faci- lidades para a celebração do casamento.
+§ 1ª - Serão proporcionadas aos interessados todas as facilidades para a celebração do casamento.
 
-**§ 2º** - A lei disporá sobre a assistência aos idosos, à ma- ternidade e sos excepcionais.
+**§ 2º** - A lei disporá sobre a assistência aos idosos, à maternidade e sos excepcionais.
 
 § 3ºạ Compete ao Municópio suplementar a legislação fede-' ral e a estadual dispondo sobre a proteção à infância, à juventude e às pessoas portadoras de deficiência, garantindo-lhes o acesso à lo-' gradouros, edifícios públicos e veículos de transporte coletivo.
 
-**§ 48** - Para a execução do previsto neste artigo, serão ado- tadas, entre outras, as seguintes medidas:
+**§ 48** - Para a execução do previsto neste artigo, serão adotadas, entre outras, as seguintes medidas:
 
 I - amparo às famílias numerosas e sem recursos;
 
 II - ação contra os males que são instrumentos da dissolu-' ção da familia;
 
-III - estímulo aos pais e às organizações sociais para for- mação moral, cívica, física e intelectual da juventude;
+III - estímulo aos pais e às organizações sociais para formação moral, cívica, física e intelectual da juventude;
 
 IV - colaboração com sa entidades assistenciais que visem à proteção e educação da criança;
 
 V - amparo às pessoas idosas, assegurando sua participação' na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhe' o direito à vida;
 
-VI - colaboração com a União, com o Estado e com outros Mu- nicípios para a solução do problema dos menores desamparados ou desa- justados, através de processos adequados de permanente recuperação.
+VI - colaboração com a União, com o Estado e com outros Municípios para a solução do problema dos menores desamparados ou desajustados, através de processos adequados de permanente recuperação.
 
 **Art. 154** - O Município estimulará o desenvolvimento das , ciências, das artes, das letras e da cultura em geral, observado o ' disposto na Conatituição Federal.
 
@@ -1657,7 +1657,7 @@ V - acesso aos níveis mais elevados do ensino, da pesquisa' e da criação art�
 
 VI - oferta de ensino noturno regular, adequado às condi- ' ções do educando;
 
-VII - atendimento ao educando, no ensino fundamental, atra- vés de programas suplementares de material didático-escolar, transpor te, alimentação e assistência à saúde.
+VII - atendimento ao educando, no ensino fundamental, através de programas suplementares de material didático-escolar, transpor te, alimentação e assistência à saúde.
 
 § 1ª - O acesso ao ensino obrigatório e gratuito é direito' publico subjetivo, acionável mediante mandado de injução.
 
@@ -1671,7 +1671,7 @@ VII - atendimento ao educando, no ensino fundamental, atra- vés de programas su
 
 **§ 18** - O ensino religioso, de matrícula facultiva, constitui disciplina dos horários das escolas oficiais do Município e será minig trado de acordo com a confiesão religiosa do aluno, manifestada por g le, se for capaz, ou por seu representante legal ou responsável.
 
-**§ 2º** - 0 ensino fundamental regular será ministrado em lín- gua portuguesa.
+**§ 2º** - 0 ensino fundamental regular será ministrado em língua portuguesa.
 
 **§ 38** - O Município orientará e estimulará, por todos os meios, a educação física, que será obrigatória nos estabelecimentos ' municipais de ensino e nos particulares que recebam auxílio do Nunicí pio.
 
@@ -1679,9 +1679,9 @@ VII - atendimento ao educando, no ensino fundamental, atra- vés de programas su
 
 I - cumprimento das normas gerais da educação nacional;
 
-II - autorização e avaliação de qualidade pelos órgãos com- petentes.
+II - autorização e avaliação de qualidade pelos órgãos competentes.
 
-**Art. 159** - Os recursos de Município serão destinados às es- colas públicas, podendo ser dirigidos a escolas comunitárias, confes- sionais ou filantrópicas, definidas em lei federal, que:
+**Art. 159** - Os recursos de Município serão destinados às escolas públicas, podendo ser dirigidos a escolas comunitárias, confessionais ou filantrópicas, definidas em lei federal, que:
 
 I - comprovem finalidade não-lucrativa e apliquem seus exce dentes financeiros em educação;
 
@@ -1691,7 +1691,7 @@ la comunitária, filantropica ou confessional ou ao Município no caso' de encer
 
 § 1ª - Os recuros de que trata este artigo serão destinados a bolsas de estudo para o ensino fundamental, na forma de lei, para ' os que demonstrarem insuficiência de recursos, quando houver falta de vagas e cursos regulares da rede publica na localidade da residência' do educando, ficando o Município obrigado a investir prioritariamente na expansão de sua rede na localidade.
 
-**Art. 160** - O Município auxiliará, pelos meios ao seu alcan- ce, as organizações beneficientes, culturais e amadoristas nos termos da lei, sendo que se amadoristas e as colegiais terão prioridade no uso de estádios, campos e instalações de propriedade do Município.
+**Art. 160** - O Município auxiliará, pelos meios ao seu alcance, as organizações beneficientes, culturais e amadoristas nos termos da lei, sendo que se amadoristas e as colegiais terão prioridade no uso de estádios, campos e instalações de propriedade do Município.
 
 **Art. 161** - O Município manterá o professorado municipal em nível econômico, social e moral à altura de suas funções.
 
@@ -1705,7 +1705,7 @@ la comunitária, filantropica ou confessional ou ao Município no caso' de encer
 
 **Art. 165** - A política de desenvolvimento urhano, executada' pelo Poder Público municipal, conforme diretrizes gerais fixadas
 
-lei, tem por objetivo ordenar o pleno desenvolvimento das funções so- ciais da cidade e garantir o bem-estar de seus habitantes. 9 1ª - 0 Plano diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urba- na.
+lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes. 9 1ª - 0 Plano diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana.
 
 **§ 2º** - A propriedade urbana cumpre sua função social quando atende às exigências fundamentais de ordenação da cidade, expressas ' no plano diretor.
 
@@ -1713,19 +1713,19 @@ lei, tem por objetivo ordenar o pleno desenvolvimento das funções so- ciais da
 
 **Art. 166** - O direito à propriedade é inerente à natureza do homem, dependendo seus limites e seu uso da conveniência social.
 
-**§ 12** - O Nunicípio poderá, mediante lei específica, para á- rea incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utili- zado, que promova seu adequado aproveitamento, sob pena, sucessivamen te, de:
+**§ 12** - O Nunicípio poderá, mediante lei específica, para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamen te, de:
 
 I - parcelamento ou edificação compulsória;
 
 II - imposto sobre propriedade predial e territorial urbana, progressivo no tempo;
 
-III - desapropriação, com pagamento mediante título da dívi da pública de emissão previamente aprovada pelo Senado Federal, com ' prazo de resgate de até dez anos, em parcelas anuais, iguais e suces- sivas, assegurados o valor real da indenização e os juros legais.
+III - desapropriação, com pagamento mediante título da dívi da pública de emissão previamente aprovada pelo Senado Federal, com ' prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais.
 
-§ 2ª - Poderá tambén o Município organizar fazendas coleti- vas, orientadas ou administradas pelo Poder Público, destinadas à for mação de elementos aptos às atividades agrícolas.
+§ 2ª - Poderá tambén o Município organizar fazendas coletivas, orientadas ou administradas pelo Poder Público, destinadas à for mação de elementos aptos às atividades agrícolas.
 
-**Art. 167** - São isentos de tributos os veículos de tração a- nimal e os demais instrumentos de trabalho do pequeno agricultor, em- pregados no serviço da própria lavoura ou no transporte de seus produ
+**Art. 167** - São isentos de tributos os veículos de tração animal e os demais instrumentos de trabalho do pequeno agricultor, empregados no serviço da própria lavoura ou no transporte de seus produ
 
-**Art. 168** - Aquele que possuir como sua área urbana de até ' duzentos e cinquenta metros quadrados, por cinco anos, ininterrupta-' mente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietério de outro i- móvel urbano ou rural.
+**Art. 168** - Aquele que possuir como sua área urbana de até ' duzentos e cinquenta metros quadrados, por cinco anos, ininterrupta-' mente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietério de outro imóvel urbano ou rural.
 
 § 1e - O título de domínio e a concessão de uso serão confe ridos ao homem ou à mulher, ou a ambos, independentemente do estado ' civil.
 
@@ -1737,13 +1737,13 @@ I - Fica isento da aplicação das normas do art. 169:
 
 a) a área urbana destinada ao uso de interesse público;
 
-b) as áreas menores, desde que sejam remembradas a outra á- rea confrontante totalizando a parcela mínima confrontada; e,
+b) as áreas menores, desde que sejam remembradas a outra área confrontante totalizando a parcela mínima confrontada; e,
 
 e) a íntegra do art. 168 desta lei Orgânica.
 
 #### CAPÍTULO VI Do Meio Ambiente
 
-**Art. 170** - Todos têm direito ao meio ambiente ecologicamen- te equilibrado, bem de uso comum do povo e essencial à sadia qualida- de de vida, impondo-se ao Poder Público municipal e à coletividade e dever de defendê-lo e preservá-lo para as presentes futuras gerações.
+**Art. 170** - Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público municipal e à coletividade e dever de defendê-lo e preservá-lo para as presentes futuras gerações.
 
 **§ 18** - Para assegurar a efetivade desse direito, incumbe ao Poder Público:
 
@@ -1753,9 +1753,9 @@ II - preservar a diversidade e a integridade do patrimônio' genético do País 
 
 nipulação de material genético;
 
-III - definir espaços territoriais e seus componentes a se- rem especialmente protegidos, sendo a alteração e a supressão permiti das somente através de lei, vedada qualquer utilização que comprometa a integridade dos atributos que justifiquem sua proteção;
+III - definir espaços territoriais e seus componentes a serem especialmente protegidos, sendo a alteração e a supressão permiti das somente através de lei, vedada qualquer utilização que comprometa a integridade dos atributos que justifiquem sua proteção;
 
-IV - exigir, na forma da lei, para inatalação de obra ou a- tividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicida de ;
+IV - exigir, na forma da lei, para inatalação de obra ou atividade potencialmente causadora de significativa degradação do meio ambiente, estudo prévio de impacto ambiental, a que se dará publicida de ;
 
 V - controlar a produção, a comercialização e o emprego de' técnicas, métodos e subetâncias que comportem risco para a vida, qualidade de vida é o meio ambiente;
 
@@ -1763,7 +1763,7 @@ VI - promover a educação ambiental em todos os níveis de en sino e a conscien
 
 VII - proteger a fauna e a flora, vedadas, na forna da lei, as práticas que coloquem em risco sua função ecológica, provoquem extinção de espécies ou submetam os animais a crueldade.
 
-§ 2ª - Aquele que explorar recuros minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica e- xigida pelo órgão público competente, na forma da lei.
+§ 2ª - Aquele que explorar recuros minerais fica obrigado a recuperar o meio ambiente degradado, de acordo com solução técnica exigida pelo órgão público competente, na forma da lei.
 
 **§ 38** - As condutas e atividades consideradas lesivas ao meio ambiente sujeitarão os infratores, pessoas físicas, a sanções penais' e administrativas, independentemente da obrigação de reparar os danos causados.
 
@@ -1771,11 +1771,11 @@ VII - proteger a fauna e a flora, vedadas, na forna da lei, as práticas que col
 
 **Art. 171** - Incumbe ao Município:
 
-I - auscultar, permanentemente, a opinião pública; para is- so, sempre que o interesse público não aconselhar o contrário, os Po- deres Executivo e Legislativo divulgarão com a devida antecedência, ' os projetos de lei para o recebimento de sugestões;
+I - auscultar, permanentemente, a opinião pública; para isso, sempre que o interesse público não aconselhar o contrário, os Poderes Executivo e Legislativo divulgarão com a devida antecedência, ' os projetos de lei para o recebimento de sugestões;
 
-II - adoter medidas para assegurar e celeridade na tramita- ção e solução dos expedientes administrativos, punindo, disciplinar-' mente, nos termos da lei, os servidores faltosos;
+II - adoter medidas para assegurar e celeridade na tramitação e solução dos expedientes administrativos, punindo, disciplinar-' mente, nos termos da lei, os servidores faltosos;
 
-III - facilitar, no interesse educacional do povo, a difu-' são de jornais e outras publicações periódicas, assim como das trans- missões pelo rádio e pela televisão.
+III - facilitar, no interesse educacional do povo, a difu-' são de jornais e outras publicações periódicas, assim como das transmissões pelo rádio e pela televisão.
 
 **Art. 172** - É lícito a qualquer cidadão obter informações e certidões sobre assuntos referentes à administração municipal.
 
@@ -1783,21 +1783,21 @@ III - facilitar, no interesse educacional do povo, a difu-' são de jornais e ou
 
 **Art. 174** - O Município não poderá dar nome de pessoas vivas a bene e serviços públicos de qualquer natureza, § Unico - Para os fina deste artigo, somente após um ano do falecimento poderá ser homenageada qualquer pessoa, salvo personalida des marcantes que tenham desempenhado altas funções na vida adminis-' trativa do Município, do Fetado ou do País.
 
-**Art. 175** - Os cemitérios, no Município, terão sempre cará-' ter secular, e serão administrados pela autoridade municipal, sendo ' permitido a todas as confissões religiosas praticar neles os seus ri- tos. § Unico - As associações religiosas e os particulares pode- rão, na forma da lei, manter cemitérios próprios, fiscalizados, porém, pelo Município.
+**Art. 175** - Os cemitérios, no Município, terão sempre cará-' ter secular, e serão administrados pela autoridade municipal, sendo ' permitido a todas as confissões religiosas praticar neles os seus ritos. § Unico - As associações religiosas e os particulares poderão, na forma da lei, manter cemitérios próprios, fiscalizados, porém, pelo Município.
 
-**Art. 176** - Até a promulgação da lei complementar referida ' no art. 140 desta lei Orgânica, é vedado ao Município despender mais do que sessenta e cinco por cento do valor da receita corrente, limi- te este a ser alcançado no máximo, en cinco anos, à razão de un quin- to por ano.
+**Art. 176** - Até a promulgação da lei complementar referida ' no art. 140 desta lei Orgânica, é vedado ao Município despender mais do que sessenta e cinco por cento do valor da receita corrente, limite este a ser alcançado no máximo, en cinco anos, à razão de un quinto por ano.
 
 ESTADO DE GOIAS
 
-**Art. 177** - Até a entrada em vigor da lei complementar fede- ral, o projeto do plano plurianual, para vigência até o final do man- dato en curso do Prefeito, e o projeto de lei orçamentaria anual, se- rão encaminhados à Câmara até quatro meses antes do encerramento do e xercicio financeiro e devolvidos para sanção até o encerramento da ' sessão legislativa.
+**Art. 177** - Até a entrada em vigor da lei complementar federal, o projeto do plano plurianual, para vigência até o final do mandato en curso do Prefeito, e o projeto de lei orçamentaria anual, serão encaminhados à Câmara até quatro meses antes do encerramento do e xercicio financeiro e devolvidos para sanção até o encerramento da ' sessão legislativa.
 
-**Art. 178** - Esta Lei Orgánica, aprovada e assinada pelos in- tegrantes da Câmara Nunicipal, será promulgada pela Mesa e entrará em vigor na data de sua promulgação, revogadas as disposições em contrá- rio. TRES RANCHOS, 05 DE ABRIL DE 1.990 JOÃO CALAÇA DE ELLO, Presidente - JOSE RENATO PEREIRA QUE DES, Vice-Presidente - WALDENAR PEREIRA NETO, Relator - DI LENO BARBOSA - AURÉO LEITE DE REZENDE - CARIOS ANTÔNIO LO- PES - ANTONIO ALEIXO AIVES - JOÃO ALVES - BRAZ BERNARDES • DE MELO. PRESIDENTE INTE Y fere VICE-PRESIDENTE Colanes Puras vit RELATOR line Ah... Intpaia Auree beite de teget Colos Antise Topes leno Barloro sras Bernder de deit
+**Art. 178** - Esta Lei Orgánica, aprovada e assinada pelos integrantes da Câmara Nunicipal, será promulgada pela Mesa e entrará em vigor na data de sua promulgação, revogadas as disposições em contrário. TRES RANCHOS, 05 DE ABRIL DE 1.990 JOÃO CALAÇA DE ELLO, Presidente - JOSE RENATO PEREIRA QUE DES, Vice-Presidente - WALDENAR PEREIRA NETO, Relator - DI LENO BARBOSA - AURÉO LEITE DE REZENDE - CARIOS ANTÔNIO LOPES - ANTONIO ALEIXO AIVES - JOÃO ALVES - BRAZ BERNARDES • DE MELO. PRESIDENTE INTE Y fere VICE-PRESIDENTE Colanes Puras vit RELATOR line Ah... Intpaia Auree beite de teget Colos Antise Topes leno Barloro sras Bernder de deit
 
 Câmara Municipal de Três Ranchos
 
-EMENDA MODIFICATIVA A Câmara Municipal de Três Ranchos, no uso de suas atribuições le- gais e de acordo com o Art. 47, I, da Lei Orgânica Municipal, RESOLVE:
+EMENDA MODIFICATIVA A Câmara Municipal de Três Ranchos, no uso de suas atribuições legais e de acordo com o Art. 47, I, da Lei Orgânica Municipal, RESOLVE:
 
-**Art. 1°** - Ficam modificados o inciso VII do art 38, o caput do art 67 e o § 2° do art 72 da Lei Orgânica Municipal, que passam a vigorar com a se- guinte redação: "Art. 38 - [...]
+**Art. 1°** - Ficam modificados o inciso VII do art 38, o caput do art 67 e o § 2° do art 72 da Lei Orgânica Municipal, que passam a vigorar com a seguinte redação: "Art. 38 - [...]
 
 VII - autorizar o Prefeito a ausentar-se do Municipio, por mais de quinze (15) dias, por necessidade do serviço; [...]
 
@@ -1805,11 +1805,11 @@ VII - autorizar o Prefeito a ausentar-se do Municipio, por mais de quinze (15) d
 
 **Art. 72** - [..]
 
-**§ 2°** - O Prefeito não poderá, sem licença da Câmara Municipal, ausentar- se do Município por período superior a quinze (15) dias, sob pena de perda do mandato."
+**§ 2°** - O Prefeito não poderá, sem licença da Câmara Municipal, ausentar-se do Município por período superior a quinze (15) dias, sob pena de perda do mandato."
 
 Câmara Municipal de Três Ranchos
 
-**Art. 2°** - Esta emenda passa a vigorar na data de sua aprovação, revoga- das as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 16 de novembro de 2002. Aosta ANTONIEL DO ROSÁRIO COSTA PRESIDENTE жано MILSOM MENDES SANTAN 1° SECRETARI ANTONIO JOSÉ DA COSTA 2° SECRETÁRIO
+**Art. 2°** - Esta emenda passa a vigorar na data de sua aprovação, revogadas as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 16 de novembro de 2002. Aosta ANTONIEL DO ROSÁRIO COSTA PRESIDENTE жано MILSOM MENDES SANTAN 1° SECRETARI ANTONIO JOSÉ DA COSTA 2° SECRETÁRIO
 
 Câmara Municipal de Três Ranchos
 
@@ -1817,7 +1817,7 @@ EMENDA MODIFICATIVA A Câmara Municipal de Três Ranchos, no uso de suas atribui
 
 Art. 47, I, da Lei Orgânica Municipal, RESOLVE:
 
-**Art. 1°** - Fica modificado o art 66 da Lei Orgânica Municipal, que passa a vigorar com a seguin- te redação: "Art. 66 - O mandato de Prefeito é de quatro anos, assegurada a reeleição para um único perío- do subsequente."
+**Art. 1°** - Fica modificado o art 66 da Lei Orgânica Municipal, que passa a vigorar com a seguinte redação: "Art. 66 - O mandato de Prefeito é de quatro anos, assegurada a reeleição para um único período subsequente."
 
 **Art. 2°** - Esta emenda passa a vigorar na data de sua aprovação, revogadas as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 16 de novembro de 2002. esta ANTONIEL DO ROSÁRIO COSTA PRESIDENTE Sulano MILSON MENDES SANTANA 1° SECRETARIO rostos ANTONIO JOSÉ DA COSTA 2° SECRETARIO
 
@@ -1837,15 +1837,15 @@ Art 39-A à Lei Orgânica Municipal, que dispõe sobre limites de despesas com o
 
 **Art. 1°** - Fica modificado o § 3° do Art 39 da Lei Orgânica Municipal, que passa a vigorar com a seguinte redação: "Art. 39 [...]
 
-**§ 3º** - O subsídio dos Vereadores será fixado pelas respectivas Câmaras Municipais em cada Legislatura para a subsequente, observado o que dispõe o Art. 37, XI da Constitui- ção Federal, observado os critérios estabelecidos na respectiva Lei Orgânica e o seguinte limite máximo: 1 - O subsídio máximo dos Vereadores corresponderá a vinte por cento do subsídio dos Deputados Estaduais;
+**§ 3º** - O subsídio dos Vereadores será fixado pelas respectivas Câmaras Municipais em cada Legislatura para a subsequente, observado o que dispõe o Art. 37, XI da Constituição Federal, observado os critérios estabelecidos na respectiva Lei Orgânica e o seguinte limite máximo: 1 - O subsídio máximo dos Vereadores corresponderá a vinte por cento do subsídio dos Deputados Estaduais;
 
-II - O total da despesa com remuneração dos Vereadores não poderá ultrapassar o mon- tante de cinco por cento da receita do município; [...Ạại
+II - O total da despesa com remuneração dos Vereadores não poderá ultrapassar o montante de cinco por cento da receita do município; [...Ạại
 
-**Art. 2°** - Fica acrescido à Lei Orgânica Municipal o Art 39-A, que passa a vigorar com a seguinte redação: ồArt. 39-A - O total da despesa do Poder Legislativo Municipal, incluídos os subsídios dos Vereadores e excluídos os gastos com inativos, não poderá ultrapassar aos oito por cento, relativos ao somatório da receita tributária e das transferências previstas no § 5° do Art. 153 e nos Arts 158 e 159 da Constituição Federal, efetivamente realizado no exercicio an- terior.
+**Art. 2°** - Fica acrescido à Lei Orgânica Municipal o Art 39-A, que passa a vigorar com a seguinte redação: ồArt. 39-A - O total da despesa do Poder Legislativo Municipal, incluídos os subsídios dos Vereadores e excluídos os gastos com inativos, não poderá ultrapassar aos oito por cento, relativos ao somatório da receita tributária e das transferências previstas no § 5° do Art. 153 e nos Arts 158 e 159 da Constituição Federal, efetivamente realizado no exercicio anterior.
 
 **§ 1°** - A Câmara Municipal não gastará mais de setenta por cento de sua receita com folha de pagamento, incluindo o gasto com o subsídio dos Vereadores;
 
-**§ 2°** - Constitui crime de responsabilidade do Presidente da Câmara Municipal o desres- peito ao § 1° deste artigo;
+**§ 2°** - Constitui crime de responsabilidade do Presidente da Câmara Municipal o desrespeito ao § 1° deste artigo;
 
 **§ 3°** - Constitui crime de responsabilidade do Prefeito Municipal:
 
@@ -1855,7 +1855,7 @@ II - Não enviar o repasse até o dia vinte de cada mês; ou
 
 III - Enviá-lo a menor em relação à proporção fixada na Lei Orçamentáriaại
 
-**Art. 3°** - Esta emenda entrará em vigor em 1° de janeiro de 2003, revogadas as disposi- ções em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 14 de dezembro de 2002. Aosta ANTONIEL DO ROSÁRIO COSTA PRESIDENTE каго MILSON MENDES SANTANA 1° SECRETÁRIO ANTONIO JOSÉ DA COSTA 2° SECRETARIO
+**Art. 3°** - Esta emenda entrará em vigor em 1° de janeiro de 2003, revogadas as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 14 de dezembro de 2002. Aosta ANTONIEL DO ROSÁRIO COSTA PRESIDENTE каго MILSON MENDES SANTANA 1° SECRETÁRIO ANTONIO JOSÉ DA COSTA 2° SECRETARIO
 
 PODER LEGISLATIVO
 
@@ -1863,9 +1863,9 @@ TRABALHANDO AO LADO DA POPULAÇÃO
 
 EMENDA MODIFICATIVA N° 01/04 DE 18 DE MARÇO DE 2004. Promulgo a presente Resolução "Modifica o Art 169 da Lei em todos os seus artigos. Orgânica Municipalại listre-se e publique-s 19 0. 000007 laripzam Leite de Rezeno Presidente da Câmara Municipal A Câmara Municipal de Três Ranchos, no uso de suas atribuições legais e de acordo com o Art. 47, 1, da Lei Orgânica Municipal, aprova e o presidente da Câmara Promulga a presente emenda:
 
-**Art. 1°** - Fica modificado o caput do art 169 da Lei Orgânica Municipal, que passa a vigorar com a seguinte redação: ồiArt. 169 -Fica fixado em 200 Mº (duzentos metros quadrados) a parcela mínima para desmem- bramento de terra territorial Urbana, desde que as áreas resultantes do desmembramento fiquem com um minimo de 08 (oito metros) de frente para a rua ou avenida (...iẠỊại
+**Art. 1°** - Fica modificado o caput do art 169 da Lei Orgânica Municipal, que passa a vigorar com a seguinte redação: ồiArt. 169 -Fica fixado em 200 Mº (duzentos metros quadrados) a parcela mínima para desmembramento de terra territorial Urbana, desde que as áreas resultantes do desmembramento fiquem com um minimo de 08 (oito metros) de frente para a rua ou avenida (...iẠỊại
 
-**Art. 2°** - Esta emenda passa a vigorar na data de sua aprovação, revogadas as disposições em con- trário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 18 de março de 2004. MARIOZAM LEITE DE REZENDE Mosta Posta Presidente ANTONIEL DO ROSARIO COSTA ANTONIO JOSE DA COSTA 2° Secretário 1° Secretário PARECER DA COMISSÃO DE OBRAS E PARECER DA COMISSÃO DE CONSTITUIÇÃO SERVIÇOS PUBLICO E JUSTIÇA, LEGISLAÇÃO E REDAÇÃO Opinamos pela aprovação da presente Opinamos pela aprovação da presente
+**Art. 2°** - Esta emenda passa a vigorar na data de sua aprovação, revogadas as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 18 de março de 2004. MARIOZAM LEITE DE REZENDE Mosta Posta Presidente ANTONIEL DO ROSARIO COSTA ANTONIO JOSE DA COSTA 2° Secretário 1° Secretário PARECER DA COMISSÃO DE OBRAS E PARECER DA COMISSÃO DE CONSTITUIÇÃO SERVIÇOS PUBLICO E JUSTIÇA, LEGISLAÇÃO E REDAÇÃO Opinamos pela aprovação da presente Opinamos pela aprovação da presente
 
 Emenda n° 01/94, de 18 de Março de 2004.
 
@@ -1879,7 +1879,7 @@ EMENDA ADITIVA N° 02/04 DE 24 DE JUNHO DE 2004. Promulgo a presente Emenda "Dá
 
 **Art. 1°** - O inciso XIX do art. 37 da Lei Orgânica Municipal passa a vigorar com a seguinte redação:
 
-**Art. 37** [...] "XIX - Denominar e Alterar a denominação de nomes próprios de vias e logradouros públicos, obe- decendo aos seguintes requisitos: "a - Somente será dado ou modificado o nome de via pública com a anuência por escrito da meta- de mais 1 (um) dos moradores situados a mesma. "b - O nome de logradouro será dado conforme a conveniência do órgão, sendo defeso a homena- gem a pessoa viva.
+**Art. 37** [...] "XIX - Denominar e Alterar a denominação de nomes próprios de vias e logradouros públicos, obedecendo aos seguintes requisitos: "a - Somente será dado ou modificado o nome de via pública com a anuência por escrito da metade mais 1 (um) dos moradores situados a mesma. "b - O nome de logradouro será dado conforme a conveniência do órgão, sendo defeso a homenagem a pessoa viva.
 
 **Art. 2°** - Esta emenda passa a vigorar na data de sua publicação, revogaando-se as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos, Goiás, em 24 de Junho de 2004. mangan PARECER DA COMISSÃO DE CONSTITUIÇÃO MARIOZAM LEITE DE REZENDE E JUSTIÇA, LEGISLAÇÃO E REDAÇÃO Presidente. Opinamos pela aprovação da presente Posto
 
@@ -1891,9 +1891,9 @@ LEGISLATIVO AO LADO DA POPULAÇÃO
 
 LEI MUNICIPAL N° 903 DE 06 DE OUTUBRO DE 2005 "Faz Emenda na Lei Orgânica do Municipio"
 
-A Mesa da Câmara Municipal de Três Ranchos, nos termos do art. 47, I. §$ 1° e 2° da Lei Orgânica do Município, e considerando o que preceitua os incisos V, VI e VII do art. 29, incisos X e X1 do art. 37 e parágrafo 4° do art. 39 da Constituição Federal e, considerando a Emenda Constitucional n° 25, de 14/02/2000, que altera a redação do in- ciso VI do art. 29 e acrescenta o art. 29-A à Carta Magna e, considerando o artigo 68 e seus parágrafos da Constituição do Estado de Goiás, Promulga a seguinte emenda ao seu texto:
+A Mesa da Câmara Municipal de Três Ranchos, nos termos do art. 47, I. §$ 1° e 2° da Lei Orgânica do Município, e considerando o que preceitua os incisos V, VI e VII do art. 29, incisos X e X1 do art. 37 e parágrafo 4° do art. 39 da Constituição Federal e, considerando a Emenda Constitucional n° 25, de 14/02/2000, que altera a redação do inciso VI do art. 29 e acrescenta o art. 29-A à Carta Magna e, considerando o artigo 68 e seus parágrafos da Constituição do Estado de Goiás, Promulga a seguinte emenda ao seu texto:
 
-**Art. 1°** -O artigo 39 e seus parágrafos, da Lei Orgânica do Município de Três Ranchos, passam a ter a seguinte redação: "Art. 39 - A Câmara Municipal fixará, em até 30 (trinta) dias antes das eleições municipais, mediante lei de iniciativa própria, os subsídios do Prefeito, Vice-Prefeito, Presidente da Câmara e Vereadores, respetadas as condições e limites previstos na Constituição Federal, Constituição Estadual e normas do Tribunal de Contas dos Municípios". "§ 1° - Ao Prefeito e ao Vereador não poderá ser fixado subsídio inferior ao valor monetário equivalente, respectivamente a 10% (dez por cento) e 5% (cinco por cento) do subsídio dos Deputados EstaduaisiẠại "§ 2° - O limite máximo para fixação do subsídio do Prefeito é o teto do Ministro do Supremo Tribunal Federal". "§ 3° - Os subsídios dos Vereadores e Presidente da Câmara serão fixados em moeda corrente, por lei de iniciativa da Câmara Municipal, observado o disposto no artigo 29, da Constituição Federal". "§ 4º - O subsídio do Vice-Prefeito terá como limite máximo o valor monetário equi- valente a 50% (cinqüenta por cento) do subsídio do Prefeito. "§ 5° - Ao Presidente da Câmara Municipal poderá ser fixada parcela indenizatória, em valor não superior a 50% dos subsídios dos demais vereadores, em razão dos en- cargos da função". Av. Francelina Mendes Coelho, 252 Centro - CEP 75720-000 - Trés Ranchos/GO Fonte Fax: (0X X64) 475-1179
+**Art. 1°** -O artigo 39 e seus parágrafos, da Lei Orgânica do Município de Três Ranchos, passam a ter a seguinte redação: "Art. 39 - A Câmara Municipal fixará, em até 30 (trinta) dias antes das eleições municipais, mediante lei de iniciativa própria, os subsídios do Prefeito, Vice-Prefeito, Presidente da Câmara e Vereadores, respetadas as condições e limites previstos na Constituição Federal, Constituição Estadual e normas do Tribunal de Contas dos Municípios". "§ 1° - Ao Prefeito e ao Vereador não poderá ser fixado subsídio inferior ao valor monetário equivalente, respectivamente a 10% (dez por cento) e 5% (cinco por cento) do subsídio dos Deputados EstaduaisiẠại "§ 2° - O limite máximo para fixação do subsídio do Prefeito é o teto do Ministro do Supremo Tribunal Federal". "§ 3° - Os subsídios dos Vereadores e Presidente da Câmara serão fixados em moeda corrente, por lei de iniciativa da Câmara Municipal, observado o disposto no artigo 29, da Constituição Federal". "§ 4º - O subsídio do Vice-Prefeito terá como limite máximo o valor monetário equivalente a 50% (cinqüenta por cento) do subsídio do Prefeito. "§ 5° - Ao Presidente da Câmara Municipal poderá ser fixada parcela indenizatória, em valor não superior a 50% dos subsídios dos demais vereadores, em razão dos encargos da função". Av. Francelina Mendes Coelho, 252 Centro - CEP 75720-000 - Trés Ranchos/GO Fonte Fax: (0X X64) 475-1179
 
 ESTADO DE GOIAS PODER LEGISLATIVO
 
@@ -1901,9 +1901,9 @@ LEGISLATIVO AO LADO DA POPULAÇÃO
 
 LEI MUNICIPAL N° 903 DE 06 DE OUTUBRO DE 2005
 
-Art. 2°- Acrescentam os parágrafos 7°, 8°, 9° e 10° ao artigo 39, com o seguinte texto: "§ 7° - Os agentes políticos terão direito ao 13° salário, em valor igual ao da remuneração mensal vi- genteẠỊi "§ 8° - A parcela indenizatória relativa à convocação extraordinária dos Vereadores pelo Prefeito pode- rá ser fixada no ato que estabelecer o subsídio, ou em lei específica, e o somatório dos valores percebidos, por sessão, no mês, não poderá ser superior ao seu subsidio mensaliại "§ 9° - O subsídio dos Secretários Municipais será fixado por lei de iniciativa da Câmara Municipal, nos termos do artigo 29, V, da Constituição FederalỊii "§ 10° - Aos subsídios dos Prefeitos, Vice-Prefeitos, Secretários Municipais, Presidente da Câmara e Vereadores fica assegurada a revisão geral anual, mediante lei especifica, sempre na mesma data e sem distinção de indices, consoante prevê o inciso X do artigo 37 da Constituição Federal".
+Art. 2°- Acrescentam os parágrafos 7°, 8°, 9° e 10° ao artigo 39, com o seguinte texto: "§ 7° - Os agentes políticos terão direito ao 13° salário, em valor igual ao da remuneração mensal vi- genteẠỊi "§ 8° - A parcela indenizatória relativa à convocação extraordinária dos Vereadores pelo Prefeito poderá ser fixada no ato que estabelecer o subsídio, ou em lei específica, e o somatório dos valores percebidos, por sessão, no mês, não poderá ser superior ao seu subsidio mensaliại "§ 9° - O subsídio dos Secretários Municipais será fixado por lei de iniciativa da Câmara Municipal, nos termos do artigo 29, V, da Constituição FederalỊii "§ 10° - Aos subsídios dos Prefeitos, Vice-Prefeitos, Secretários Municipais, Presidente da Câmara e Vereadores fica assegurada a revisão geral anual, mediante lei especifica, sempre na mesma data e sem distinção de indices, consoante prevê o inciso X do artigo 37 da Constituição Federal".
 
-**Art. 3°** - Esta emenda entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos-GO, aos 06 dias do mês de outu- bro de 2005. CRISTIANO CARLOS CAVALCANTE PRESIDENTE JOSÉ CARLOS BERNARDES JOSE LUIZ DO NASCIMENTO 1° SECRETARIO 2° SECRETARIO PARECER DA COMISSÃO DE CONSTITUIÇÃO PARECER DA COMISSÃO DE FINANÇAS, OR- E JUSTIÇA, LEGISLAÇÃO E REDAÇÃO ÇAMENTO E FISCALIZAÇAO FINANCEIRA Opinamos pela aprovação da presente Opinamos pela aprovação da presente
+**Art. 3°** - Esta emenda entra em vigor na data de sua publicação, revogando-se as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos-GO, aos 06 dias do mês de outubro de 2005. CRISTIANO CARLOS CAVALCANTE PRESIDENTE JOSÉ CARLOS BERNARDES JOSE LUIZ DO NASCIMENTO 1° SECRETARIO 2° SECRETARIO PARECER DA COMISSÃO DE CONSTITUIÇÃO PARECER DA COMISSÃO DE FINANÇAS, OR- E JUSTIÇA, LEGISLAÇÃO E REDAÇÃO ÇAMENTO E FISCALIZAÇAO FINANCEIRA Opinamos pela aprovação da presente Opinamos pela aprovação da presente
 
 Lei n° 903 de 06 de outubro de 2005.
 
@@ -1913,11 +1913,11 @@ PODER LEGISLATIVO
 
 LEGISLATIVO AO LADO DA POPULAÇÃO
 
-EMENDA A LEI ORGÂNICA N° 01 DE 08 DE MARÇO DE 2007 Promulgo a Presente Emenda em todos seus artigos. Sala das Sessões da Cámara Municipal \*Faz emenda a Lei Orgânica do Municipio" de Três Ranchos, 08 de março de 2007 Mison ender Santana Presidente A CÂMARA MUNICIPAL DE TRÊS RANCHOS, Estado de Goiás, aprovou e a mesa di- retora promulga a seguinte:
+EMENDA A LEI ORGÂNICA N° 01 DE 08 DE MARÇO DE 2007 Promulgo a Presente Emenda em todos seus artigos. Sala das Sessões da Cámara Municipal \*Faz emenda a Lei Orgânica do Municipio" de Três Ranchos, 08 de março de 2007 Mison ender Santana Presidente A CÂMARA MUNICIPAL DE TRÊS RANCHOS, Estado de Goiás, aprovou e a mesa diretora promulga a seguinte:
 
 Emenda à Lei Orgânica do Município
 
-**Art. 1°** - O caput do Artigo 169, da Lei Orgânica do Município de Três Ranchos, passa a ter a seguinte redação "Art. 169 - fica fixado em 300 m' (trezentos metros quadrados) a parcela minima para desmembramento de área territorial urbana, desde que as áreas resultantes do desmem- bramento fiquem com no minimo de 12 (doze) metros de frente para a rua ou avenida.
+**Art. 1°** - O caput do Artigo 169, da Lei Orgânica do Município de Três Ranchos, passa a ter a seguinte redação "Art. 169 - fica fixado em 300 m' (trezentos metros quadrados) a parcela minima para desmembramento de área territorial urbana, desde que as áreas resultantes do desmembramento fiquem com no minimo de 12 (doze) metros de frente para a rua ou avenida.
 
 **Art. 2°** - Esta emenda entra em vigor na data de sua publicação, aplicando seus efeitos a partir de 10 de abril de 2007, revogando-se as disposições em contrário. Sala das Sessões da Câmara Municipal de Três Ranchos - GO, ao 08 dia do mês de março de 2007. MILSOM MENDES SANTANA PRESIDENTE · JOSÉ LUIZ DO NASCIMENTO JOÃO B. FERREIRA DA FONSECA 1° SECRETÁRIO 2° SECRETARIO PARECER DA COMISSÃO DE CONSTITUIÇÃO PARECER DA COMISSÃO DE FINANÇAS, OR- E JUSTIÇA, LEGISLAÇÃO E REDAÇÃO CAMENTO E FISCALIZAÇAO FINANCEIRA Opinamos pela aprovação da presente Opinamos pela aprovação da presente
 

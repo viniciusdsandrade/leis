@@ -19,6 +19,6 @@ D.O.24-4-73 ESTADO DE ALAGOAS ESTADUAL ASSEMBLEIA LEGISLATIVA de 1973. RESOLUÇ�
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte RESOLUÇÃO:
 
-Art. 19- O artigo 49 da Resolução n° 249 de 13 de dezembro de 1972, passa a vigorar com a seguinte reda- ção: "Art. 40- A outorga da Medalha será efetua de em Sessão Solene".
+Art. 19- O artigo 49 da Resolução n° 249 de 13 de dezembro de 1972, passa a vigorar com a seguinte redação: "Art. 40- A outorga da Medalha será efetua de em Sessão Solene".
 
-Art. 29- Esta Resolução entrará em vigor - na data de sua publicação, revogadas as disposições em con- trário. SAIA DAS SESSÕES DA ASSEMBLÉTA LEGISLATIVA ESTADUAL, em Maceió, 16 de abril de 1973. Divaldo Purnogy DIVALDO SURUAGY Presidente Publicada na Secretaria da Assembléia Le- gislativa Estadual, em Maceió, 16 de abril de 1975. EDWALDO DE METRA BARBOSA Diretor Geral
+Art. 29- Esta Resolução entrará em vigor - na data de sua publicação, revogadas as disposições em contrário. SAIA DAS SESSÕES DA ASSEMBLÉTA LEGISLATIVA ESTADUAL, em Maceió, 16 de abril de 1973. Divaldo Purnogy DIVALDO SURUAGY Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 16 de abril de 1975. EDWALDO DE METRA BARBOSA Diretor Geral

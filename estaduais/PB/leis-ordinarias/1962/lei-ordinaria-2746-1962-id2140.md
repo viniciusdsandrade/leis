@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 2.746, , de 2 de Janeiro de 19 62 Reestrutura a carreira de Econo - mista do Quadro Permanente do Estado.
 
-O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - A carreira de Economista do Quadro Per- manente do Estado, criada pela Lei nº 1.451, de 21 de Março de 1956, passa a ter a seguinte estrutura: cargos da classe 2-3
+O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - A carreira de Economista do Quadro Permanente do Estado, criada pela Lei nº 1.451, de 21 de Março de 1956, passa a ter a seguinte estrutura: cargos da classe 2-3
 
 A carços de classo 2mi cargos da classe 2-1
 

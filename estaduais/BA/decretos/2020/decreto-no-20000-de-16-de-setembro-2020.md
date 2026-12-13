@@ -20,7 +20,7 @@ Reconhecimento do Curso Superior de Tecnologia em Jogos Digitais - Graduação T
 
 D E C R E T A
 
-**Art. 1º** - Fica reconhecido pelo período de 06 (seis) anos, o Curso Superior de Tecnologia em Jogos Digitais, Graduação Tecnológica, na Universidade do Estado da Bahia - UNEB, Departamento de Ciências Exatas e da Terra, *Campus* I, no Município de Salvador - Bahia, com carga horária de 2.265 horas, 25 (vinte e cinco) vagas bi- anual, oferta regular, na modalidade presencial, na forma do Parecer CEE nº 88/2020, publicado no Diário Oficial do Estado de 16 de julho de 2020 e republicado no Diário Oficial do Estado de 08 de agosto de 2020.
+**Art. 1º** - Fica reconhecido pelo período de 06 (seis) anos, o Curso Superior de Tecnologia em Jogos Digitais, Graduação Tecnológica, na Universidade do Estado da Bahia - UNEB, Departamento de Ciências Exatas e da Terra, *Campus* I, no Município de Salvador - Bahia, com carga horária de 2.265 horas, 25 (vinte e cinco) vagas bianual, oferta regular, na modalidade presencial, na forma do Parecer CEE nº 88/2020, publicado no Diário Oficial do Estado de 16 de julho de 2020 e republicado no Diário Oficial do Estado de 08 de agosto de 2020.
 
 **Art. 2º** - Este Decreto entrar em vigor na data de sua publicação.
 

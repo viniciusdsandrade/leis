@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4552"
 data: 2018-02-23
-ementa: "CONSIDERA COMO DE UTILIDADE PÚBLICA O INSTITUTO JAPIIM &#8211; IJAP."
+ementa: "CONSIDERA COMO DE UTILIDADE PÚBLICA O INSTITUTO JAPIIM – IJAP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.709"
 fonte: "https://sapl.al.am.leg.br/norma/10025"

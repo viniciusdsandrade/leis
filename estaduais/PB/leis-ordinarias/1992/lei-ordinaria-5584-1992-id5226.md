@@ -17,13 +17,13 @@ GOVÊ RNO DA PARAIBA
 
 LEI N.º 5.584 , de 19 de de maio de 19 92
 
-Transf orma a Audit oria Geral do Esta- do em Secre taria de Contr ole da Des- pesa Públic a, e dá outras provid ên- cias.
+Transf orma a Audit oria Geral do Estado em Secre taria de Contr ole da Despesa Públic a, e dá outras provid ências.
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 **Art. 10** - Fica transf ormad a em Secre taria de Contr ole da Despe sa Públic a a Audit oria Geral do Estad o, integr ante da Gover - nador ia, órgão do Sistem a de Contr ole Intern o do Poder Execu tivo pre visto no artigo 70 da Const ituiçã o Estad ual, tendo por finali dade:
 
-I - avalia r o cumpr imento das metas previ stas no pla- no pluria nual, a execuç ão dos progra mas de govern o e do orçam ento do Estado ;
+I - avalia r o cumpr imento das metas previ stas no plano pluria nual, a execuç ão dos progra mas de govern o e do orçam ento do Estado ;
 
 II - compr ovar a legali dade e avalia r os result ados, quanto a eficác ia e eficiê ncia da gestão orçam entári a, financ eira e patrim onial dos órgãos e entida des da admin istraç ão estad ual, bem co mo da aplica ção de recurs os públic os por entida des de direit o priva - do;
 
@@ -57,13 +57,13 @@ de estr u- Art . 60 - Fica m ext into s os carg os não fore m tran sfor mad os 
 
 reta ria Art . 70 - Pass am a ser lota dos na Sec ocu pan tes dos carg os de Ana - de Con trol e da Des pesa Púb lica , os a Aux ilia r de Int er- list a de Con trol e Inte rno e Ana list Esta do. no, bem com o os dem ais serv ido res da
 
--3- Art. BQ - São transferidos para a Secretaria de Controle da Despesa Pública os recursos, as dotações orçamen- tárias e o patrimõnio da Auditoria Geral do Estado.
+-3- Art. BQ - São transferidos para a Secretaria de Controle da Despesa Pública os recursos, as dotações orçamentárias e o patrimõnio da Auditoria Geral do Estado.
 
 Art. 9Q - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 10** - Revogam-se as disposições em con- trário.
+**Art. 10** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 1 9 de maio de 1992; 104Q da Proclamação da Re- pública.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 1 9 de maio de 1992; 104Q da Proclamação da República.
 
 ( ~~4 ~~:~~~D~R Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 

@@ -37,7 +37,7 @@ II - após a realização de atos instrutórios de ofício, nos termos do artigo
 
 **§ 1º** A Superintendência-Geral deverá constituir apartado sigiloso, de acesso exclusivo aos responsáveis pela investigação, ao passo que o Procedimento Preparatório de Inquérito Administrativo seguirá em apuração sem as informações protegidas pelo caput.
 
-**§ 2º** A restrição de acesso estabelecida no caput deste dispositivo não se aplica caso se configure denunciação caluniosa (art. 339 do Decreto-lei n. 2.848/40 - Código Penal) ou ﬂagrante má-fé por parte do denunciante.
+**§ 2º** A restrição de acesso estabelecida no caput deste dispositivo não se aplica caso se configure denunciação caluniosa (art. 339 do Decreto-lei n. 2.848/40 - Código Penal) ou flagrante má-fé por parte do denunciante.
 
 **§ 3º** Os fatos narrados não serão considerados para efeito de prova e deverão ser confirmados por quaisquer dos meios de instrução do art. 13 da Lei nº 12.529/2011.
 

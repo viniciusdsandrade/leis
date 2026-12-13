@@ -21,13 +21,13 @@ LEI hº 864, de 30 de dezembro de 1952. Organiza o corpo docente da Escola de Pr
 
 **Art. 18** - A Escola de Professores, crioda pela Lei nº 16, de 13 de dezembro de 1535, como porte integrante do Instituto de Educaçao, destina-se a preparer professores e aûministradores de ensiro primário e a ministrar curgos de especialização e aperfeiços - mento pedagógico.
 
-**Art. 29** - O curso de preparação do magintério, ra Escola de Professores, terá a duração de três (3) anos, com a seguin- te seriaçao de disciplinas: 1) Português e Literaturas Portuguêsa e Bragileira; 2) Notemática; 3) Física e Química; 4) Biologin Geral e Educacional; 5) Abatomia e Fisiologia Humenas; 6) Higiêne, Educaçao Sanitária e Puericultura; 7) Psicologia Geral e Educacional; 8) História e Filosoria de Educação; 9) Metodologia do Ensino Primaric; 10) Prática de Ensipo; 11) Sociologia Geral e Educacional;
+**Art. 29** - O curso de preparação do magintério, ra Escola de Professores, terá a duração de três (3) anos, com a seguinte seriaçao de disciplinas: 1) Português e Literaturas Portuguêsa e Bragileira; 2) Notemática; 3) Física e Química; 4) Biologin Geral e Educacional; 5) Abatomia e Fisiologia Humenas; 6) Higiêne, Educaçao Sanitária e Puericultura; 7) Psicologia Geral e Educacional; 8) História e Filosoria de Educação; 9) Metodologia do Ensino Primaric; 10) Prática de Ensipo; 11) Sociologia Geral e Educacional;
 
 - 2 - - 241 - 12) Geografia e História da América; 13) Geografia e Hintória da América; 14) Desenho e Artes Aplicadas; 15) Múnico e Conto Orfeônico; 16) Educaçao Física, Recreação e Jogos.
 
-**Art. 3º** - Os cursos para administradores de ensino primário e de especiolizaçao e aperfeiçoamento pedagógico serao orga- nizados, mediante instrução do Diretor do Departamento de Educação.
+**Art. 3º** - Os cursos para administradores de ensino primário e de especiolizaçao e aperfeiçoamento pedagógico serao organizados, mediante instrução do Diretor do Departamento de Educação.
 
-**Art. 4º** - Para matrícula no 19 ano dos cursos de preparação ao magistério primário a que se refere o art. 29, serão exi- gidas do candidato as seguintes condições;
+**Art. 4º** - Para matrícula no 19 ano dos cursos de preparação ao magistério primário a que se refere o art. 29, serão exigidas do candidato as seguintes condições;
 
 a) qualidade de brasileiro;
 
@@ -43,7 +43,7 @@ f) certificado de conclusão de curso ginasial, do 12 ciclo do ensino normal ou 
 
 g) certificado de aprovação en exame de admissão ou vestibular, nos termos de legislação em vigor.
 
-**Art. 59** - 0 regime escolar e didático abedecerá à le gislação do insino Normal, adotada no dstado de Paráíba, e ao Regimen- to do Instituto de Cducaçno.
+**Art. 59** - 0 regime escolar e didático abedecerá à le gislação do insino Normal, adotada no dstado de Paráíba, e ao Regimento do Instituto de Cducaçno.
 
 **Art. 69** - Pora regência catedrática das disciplina s indicados no art. 2º, ficam criades no Quadre Permanente dezesseis ... (16) cargos de Frofessor Unterrítico, Padião K, de provimento efetivo.
 
@@ -63,7 +63,7 @@ g) certificado de aprovação en exame de admissão ou vestibular, nos termos de
 
 **§ 20** - As disciplinas de turno da noite serão regi - das pelos titulares das respectivas disciplinas no turno do dia.
 
-**§ 38** - Paro efeito de remuneração, poderão ser consi deredas uma só disciplina, ou disciplinas distintas, de acôrdo com as necessidades do ensino, Histório Geral e do Brosil, Geografin Geral e do Brosil, Trabalhos Nanuais e Economia Doméstica. 5 4e - As nulos de coda matéria que excederen o núme ro de doze (12), serão remmerados à razão de r$ 30,00 (trinta cruzei- ros) por hora de trebalho, considerendo-se como tal cinquenta (50) mi- nutos de aula durante o dia e quarenta (40) à noite. 3 5º - Em nenhuna hipótese poderá o núnero de aulas extroordinárias exceder de cinco (5) por dia. 3 69 - O Diretor do Colégio, quando ocupente do car- So de Professor, fico obrigado a ministrar uma aula por dia.
+**§ 38** - Paro efeito de remuneração, poderão ser consi deredas uma só disciplina, ou disciplinas distintas, de acôrdo com as necessidades do ensino, Histório Geral e do Brosil, Geografin Geral e do Brosil, Trabalhos Nanuais e Economia Doméstica. 5 4e - As nulos de coda matéria que excederen o núme ro de doze (12), serão remmerados à razão de r$ 30,00 (trinta cruzeiros) por hora de trebalho, considerendo-se como tal cinquenta (50) minutos de aula durante o dia e quarenta (40) à noite. 3 5º - Em nenhuna hipótese poderá o núnero de aulas extroordinárias exceder de cinco (5) por dia. 3 69 - O Diretor do Colégio, quando ocupente do car- So de Professor, fico obrigado a ministrar uma aula por dia.
 
 - 243 - - 4 -
 
@@ -73,7 +73,7 @@ g) certificado de aprovação en exame de admissão ou vestibular, nos termos de
 
 **Art. 122** - Ficam extintos sete (7) corgos vagos de Professor Chtedrático Padrão "I", lotados no antico Colégio Estadual da Paraíba.
 
-**Art. 13º** - A carreira de Professor, do ensino primá rio, integrente do Quadro Permanente, passa a ter a seguinte estrutu- ra: O cargos da classe e 50 cargos da classe 100 cargos da classe 300 cargos da classe D 500 cargos da classe C
+**Art. 13º** - A carreira de Professor, do ensino primá rio, integrente do Quadro Permanente, passa a ter a seguinte estrutura: O cargos da classe e 50 cargos da classe 100 cargos da classe 300 cargos da classe D 500 cargos da classe C
 
 **Parágrafo único** - É considerada extinta a atual clas se B, composta de 480 carços, devendo os seus ocupantes permanecer em nos respectivos cargos enquanto não forem promovidos à classe C.
 

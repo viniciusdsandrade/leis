@@ -59,7 +59,7 @@ munioípio de Cuitegí, oom os res pe ctivos suplentes, na forma da
 
 legislação em vigor.
 
-Art. SQ - Fica mantidc o Cart ó rio do Registro Ci- vil das Pe s scae Naturais do ext into dietrito de CUitegÍ, resp el
+Art. SQ - Fica mantidc o Cart ó rio do Registro Civil das Pe s scae Naturais do ext into dietrito de CUitegÍ, resp el
 
 PUBLICADO f\~J L. O. 1.." 1:,"' . ,< \ L, IA I " "
 

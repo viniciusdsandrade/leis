@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 15 de 2,815 , de de 19 62 • fevereiro Dispoe sôbre criaçao de escolas prá- ticas de agricultura e dá outras providên -
+LEI N.° 15 de 2,815 , de de 19 62 • fevereiro Dispoe sôbre criaçao de escolas práticas de agricultura e dá outras providên -
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -25,8 +25,8 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para ocorrer com as despesas decorrentes da presente Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício, pela Secretaria da Agricultura, créditos especiais, até o montante de Cr$ 1.000.000,00 (hum milhão de cruzeiros).
 
-**Art. 3º** - A Secretaria da Agricultura baixará regula- mento à presente Lei, dentro do prazo de 60 dias, a partir da sua vi gência.
+**Art. 3º** - A Secretaria da Agricultura baixará regulamento à presente Lei, dentro do prazo de 60 dias, a partir da sua vi gência.
 
-Art. 4ª - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes- soa, 15 de feverciro de 1962; 73º da Proclamação da República. orales
+Art. 4ª - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 15 de feverciro de 1962; 73º da Proclamação da República. orales
 
 PUDICADO NO D.O. Im 1b / 2 ' 62

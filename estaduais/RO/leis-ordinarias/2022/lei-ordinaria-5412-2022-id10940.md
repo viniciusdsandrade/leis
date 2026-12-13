@@ -35,15 +35,15 @@ VII - espécie híbrida: espécie obtida a partir do cruzamento entre espécies 
 
 ........................................................................................................................
 
-IX - manifestação prévia dos órgãos e entidades gestoras de recursos hídricos: qualquer ato administrativo emitido pela autoridade outorgante competente, inserido no procedimento de obtenção da outorga de direito de uso de recursos hídricos, que corresponda à outorga preventiva, deﬁnida na legislação de regência, destinada a reservar vazão passível de outorga, possibilitando aos investidores o planejamento de empreendimentos que necessitem desses recursos;
+IX - manifestação prévia dos órgãos e entidades gestoras de recursos hídricos: qualquer ato administrativo emitido pela autoridade outorgante competente, inserido no procedimento de obtenção da outorga de direito de uso de recursos hídricos, que corresponda à outorga preventiva, definida na legislação de regência, destinada a reservar vazão passível de outorga, possibilitando aos investidores o planejamento de empreendimentos que necessitem desses recursos;
 
 ..........................................................................................................................
 
-XV - sistema de cultivo extensivo: sistema de produção em que os espécimes cultivados dependem principalmente de alimento natural disponível, podendo receber complementarmente alimento artiﬁcial e tendo como característica a baixa densidade de espécimes, variando de acordo com a espécie utilizada, com produtividade de até 3 (três) toneladas por hectare;
+XV - sistema de cultivo extensivo: sistema de produção em que os espécimes cultivados dependem principalmente de alimento natural disponível, podendo receber complementarmente alimento artificial e tendo como característica a baixa densidade de espécimes, variando de acordo com a espécie utilizada, com produtividade de até 3 (três) toneladas por hectare;
 
-XVI - sistema de cultivo intensivo: sistema de produção em que os espécimes cultivados dependem integralmente da oferta de alimento artiﬁcial, tendo como uma de suas características a alta densidade de espécimes, variando de acordo com a espécie utilizada, com produtividade acima de 8 (oito) toneladas por hectare;
+XVI - sistema de cultivo intensivo: sistema de produção em que os espécimes cultivados dependem integralmente da oferta de alimento artificial, tendo como uma de suas características a alta densidade de espécimes, variando de acordo com a espécie utilizada, com produtividade acima de 8 (oito) toneladas por hectare;
 
-XVII - sistema de cultivo semi-intensivo: sistema de produção em que os espécimes cultivados dependem principalmente da oferta de alimento artiﬁcial, podendo buscar suplementarmente o alimento natural disponível, tendo como característica a média densidade de espécimes, variando de acordo com a espécie utilizada, com produtividade acima de 3 (três) até 8 (oito) toneladas por hectare;
+XVII - sistema de cultivo semi-intensivo: sistema de produção em que os espécimes cultivados dependem principalmente da oferta de alimento artificial, podendo buscar suplementarmente o alimento natural disponível, tendo como característica a média densidade de espécimes, variando de acordo com a espécie utilizada, com produtividade acima de 3 (três) até 8 (oito) toneladas por hectare;
 
 ..........................................................................................................................
 

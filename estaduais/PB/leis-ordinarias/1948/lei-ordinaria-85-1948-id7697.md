@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA de 1948
 
-LEI N 85 de 3 de Agôsto Concede, à Faculda à • de Ciencias Econômicas da Pa- raiba, uma subvençao anual.
+LEI N 85 de 3 de Agôsto Concede, à Faculda à • de Ciencias Econômicas da Paraiba, uma subvençao anual.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 1°** - Fica concedida à Faculdade de Ciên- cias Econômicas da Paraíba, enquanto preencher os seus fins, uma subvenção anual de cento e vinte mil cruzeiros (€$ 120.000,00).
+**Art. 1°** - Fica concedida à Faculdade de Ciências Econômicas da Paraíba, enquanto preencher os seus fins, uma subvenção anual de cento e vinte mil cruzeiros (€$ 120.000,00).
 
 art. 28 - E' aberto, no presente exercício, o crédito especial de cento e vinte mil cruzeiros ($ 120.000,00), para ocorrer às despesas decorrentes desta lei, considerada em vigor desde 1s de Janeiro do ano em curso.
 

@@ -25,13 +25,13 @@ Faço saber que o Poder Legislativo decreta e en sanciono a seguinte Lei:
 
 #### CAPÍTULO I Das Disposições Preliminares
 
-**Art. 1°** São estabelecidas, em cumprimento ao disposto no are 166, inciso lI, § 2°, da Constituição Estadual, e na Lei Complementar Federal n° !OI, de 04 de maio de 2000, as diretrizes orçamentárias do Estado para o exercício fi- nanceiro de 2011, compreendendo:
+**Art. 1°** São estabelecidas, em cumprimento ao disposto no are 166, inciso lI, § 2°, da Constituição Estadual, e na Lei Complementar Federal n° !OI, de 04 de maio de 2000, as diretrizes orçamentárias do Estado para o exercício financeiro de 2011, compreendendo:
 
 I - as prioridades e metas da Administração Pública Estadual;
 
 II - a estrutura e a organização dos orçamentos;
 
-III - as diretrizes gerais, as orientações e os critérios para a elabora- ção e a execução dos orçamentos do Estado e suas alterações;
+III - as diretrizes gerais, as orientações e os critérios para a elaboração e a execução dos orçamentos do Estado e suas alterações;
 
 IV - as disposições sobre alterações na legislação tributária;
 
@@ -51,7 +51,7 @@ c) Anexo III - Prioridades e Metas.
 
 CAPÍTULO 11 Das Prioridades e Metas da Administração Pública Estadual
 
-**Art. 2°** - As despesas de capital, as metas e as prioridades para o exercício de 2011, que constarão do projeto de lei orçamentária, são as especifi- cadas no Plano Plurianual 2008 - 2011, devendo observar os seguintes eixos:
+**Art. 2°** - As despesas de capital, as metas e as prioridades para o exercício de 2011, que constarão do projeto de lei orçamentária, são as especificadas no Plano Plurianual 2008 - 2011, devendo observar os seguintes eixos:
 
 I - melhoria da qualidade de vida e valorização da cultura;
 
@@ -65,29 +65,29 @@ V - ampliação e democratização da educação e do conhecimento;
 
 VI - conservação e recuperação do meio ambiente natural;
 
-VII - melhoria da eficiência e aumento da transparência governa- mental.
+VII - melhoria da eficiência e aumento da transparência governamental.
 
-**Art. 3°** Na lei orçamentária, os recursos relativos a programas so- ciais serão destinados ao atendimento de habitantes de municípios de menor Ín- dice de Desenvolvimento Humano - IDH, inclusive as periferias das cidades de médio e grande porte do Estado, e todos os órgãos da Administração Estadual observarão, na aplicação dos recursos durante o exercício de 2011, as disposi- ções e regras da Lei Estadual n° 7.020/2001 e sens regulamentos.
+**Art. 3°** Na lei orçamentária, os recursos relativos a programas sociais serão destinados ao atendimento de habitantes de municípios de menor Índice de Desenvolvimento Humano - IDH, inclusive as periferias das cidades de médio e grande porte do Estado, e todos os órgãos da Administração Estadual observarão, na aplicação dos recursos durante o exercício de 2011, as disposições e regras da Lei Estadual n° 7.020/2001 e sens regulamentos.
 
-**Parágrafo único.** Para o disposto no caput, consideram-se progra- mas sociais aqueles destinados à melhoria qualitativa e quantitativa nas áreas de educação, saúde, saneamento básico, segurança, assistência social, habitação, geração de emprego e renda e suplementação alimentar.
+**Parágrafo único.** Para o disposto no caput, consideram-se programas sociais aqueles destinados à melhoria qualitativa e quantitativa nas áreas de educação, saúde, saneamento básico, segurança, assistência social, habitação, geração de emprego e renda e suplementação alimentar.
 
-**Art. 4°** As ações e metas prioritárias da Administração Pública Es- tadual são as discriminadas no Anexo III desta Lei, as quais terão precedência na alocação dos recursos no projeto de lei orçamentário anual para 2011, não se constituindo, todavia, em limite à programação das despesas.
+**Art. 4°** As ações e metas prioritárias da Administração Pública Estadual são as discriminadas no Anexo III desta Lei, as quais terão precedência na alocação dos recursos no projeto de lei orçamentário anual para 2011, não se constituindo, todavia, em limite à programação das despesas.
 
 #### CAPÍTULO III Da Estrutura e Organização dos Orçamentos
 
-**Art. 5°** A lei orçamentária para o exercício de 2011, compreenden- do os orçamentos fiscal, da seguridade social e de investimentos das Empres~s Estatais, será elaborada, conforme as diretrizes estabelecidas nesta Lei, no Plano Plurianual 2008-2011, nas normas da Lei Complementar Federal n° 101, de 04 de maio de 2000, e na Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
+**Art. 5°** A lei orçamentária para o exercício de 2011, compreendendo os orçamentos fiscal, da seguridade social e de investimentos das Empres~s Estatais, será elaborada, conforme as diretrizes estabelecidas nesta Lei, no Plano Plurianual 2008-2011, nas normas da Lei Complementar Federal n° 101, de 04 de maio de 2000, e na Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
 **Art. 6°** Para efeito desta Lei, considera-se:
 
-I - programa: é o instrumento de organização da atuação governa- mental que articula um conjunto de ações que concorrem para a concretização de um objetivo comum preestabelecido, mensurado por indicadores instituídos no Plano Plurianual, visando à solução de um problema ou o atendimento de de- terminada necessidade ou demanda da sociedade;
+I - programa: é o instrumento de organização da atuação governamental que articula um conjunto de ações que concorrem para a concretização de um objetivo comum preestabelecido, mensurado por indicadores instituídos no Plano Plurianual, visando à solução de um problema ou o atendimento de determinada necessidade ou demanda da sociedade;
 
-II - ação: são operações das quais resultam produtos (bens ou servi- ços), que contribuem para atender ao objetivo de um programa;
+II - ação: são operações das quais resultam produtos (bens ou serviços), que contribuem para atender ao objetivo de um programa;
 
-III - atividade: é um instrumento de programação utilizado para al- cançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto ou servi- ço necessário à manutençao da ação de governo;
+III - atividade: é um instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações que se realizam de modo contínuo e permanente, das quais resulta um produto ou serviço necessário à manutençao da ação de governo;
 
-IV - projeto: é um instrumento de programação utilizado para al- cançar o objetivo de um programa, envolvendo um conjunto de operações limi- tadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoamento da ação de governo;
+IV - projeto: é um instrumento de programação utilizado para alcançar o objetivo de um programa, envolvendo um conjunto de operações limitadas no tempo, das quais resulta um produto que concorre para a expansão ou aperfeiçoamento da ação de governo;
 
-V - operação especial: são despesas que não contribuem para a ma- nutenção, expansão ou o aperfeiçoamento das ações de governo, das quais não resulta um produto, e não gera contraprestação direta sob a forma de bens ou serVIços.
+V - operação especial: são despesas que não contribuem para a manutenção, expansão ou o aperfeiçoamento das ações de governo, das quais não resulta um produto, e não gera contraprestação direta sob a forma de bens ou serVIços.
 
 § 1" Cada programa identificará as ações necessárias e suficientes ao atingimento de seus objetivos, sob a forma de projetos, atividades ou operações especiais, especificando, quando se tratar de programas finalísticos, os produtos, os valores, e as metas, com a especificação, localização e quantificação física dos objetivos definidos, bem como as unidades orçamentárias responsáveis pela realização da ação.
 
@@ -95,17 +95,17 @@ V - operação especial: são despesas que não contribuem para a ma- nutenção
 
 § 3" VETADO
 
-Art, 7" Os orçamentos fiscal e da seguridade social compreenderão a programação dos Poderes, seus fundos, autarquias, ínclusive as especiais, e fundações instituídas e mantidas pelo Poder Público, bem como as empresas pú- blicas, sociedades de economia mista e demais entidades em que o Estado, direta ou indiretamente, detenba a maioria do capital social com direito a voto e que recebam recursos do Tesouro Estadual para sua manutenção.
+Art, 7" Os orçamentos fiscal e da seguridade social compreenderão a programação dos Poderes, seus fundos, autarquias, ínclusive as especiais, e fundações instituídas e mantidas pelo Poder Público, bem como as empresas públicas, sociedades de economia mista e demais entidades em que o Estado, direta ou indiretamente, detenba a maioria do capital social com direito a voto e que recebam recursos do Tesouro Estadual para sua manutenção.
 
-Parágrafo único, Excluem-se do disposto no caput deste artigo as empresas públicas e as sociedades de economia mista que recebem recursos do Estado em razão de aumento de capital social, pagamento pelo fornecimento de bens e/ou serviços ou, ainda, em razão da amortização de empréstimos e finan- ciamentos, inclusive juros e encargos.
+Parágrafo único, Excluem-se do disposto no caput deste artigo as empresas públicas e as sociedades de economia mista que recebem recursos do Estado em razão de aumento de capital social, pagamento pelo fornecimento de bens e/ou serviços ou, ainda, em razão da amortização de empréstimos e financiamentos, inclusive juros e encargos.
 
-**Art. 8°** As dotações orçamentárias constantes nos orçamentos fiscal e da seguridade social serão agregadas segundo unidades orçamentárias, fun- ções, subfunções, programas de governo e ação.
+**Art. 8°** As dotações orçamentárias constantes nos orçamentos fiscal e da seguridade social serão agregadas segundo unidades orçamentárias, funções, subfunções, programas de governo e ação.
 
 **§ 1°** As unidades orçamentárias serão agrupadas em órgãos, sendo estes os de maior nível da classificação institucional.
 
 **§ 2°** As funções serão agregadas nas diversas áreas de atuação do setor público.
 
-**§ 3°** As subfunções representam um nível de agregação imediata- mente inferior à função.
+**§ 3°** As subfunções representam um nível de agregação imediatamente inferior à função.
 
 **§ 4°** Os programas e ações obedecerão à classificação constante do PPA 2008-2011, aprovado pela Lei Estadual n° 8.484, de 09 de janeiro de 2008, ou em suas alterações legais.
 
@@ -117,15 +117,15 @@ Parágrafo único, Excluem-se do disposto no caput deste artigo as empresas púb
 
 Ar!. 12. Cada projeto constará somente de uma esfera orçamentária e de um programa.
 
-**Art. 13.** As atividades com a mesma finalidade de outras já existen- tes deverão observar o mesmo código, independentemente da unidade executora.
+**Art. 13.** As atividades com a mesma finalidade de outras já existentes deverão observar o mesmo código, independentemente da unidade executora.
 
-**Art. 14.** O Projeto da Lei Orçamentária de 2011, que o Poder Exe- cutivo encaminbará à Assembléia Legislativa, e a respectiva Lei serão constituí- dos de:
+**Art. 14.** O Projeto da Lei Orçamentária de 2011, que o Poder Executivo encaminbará à Assembléia Legislativa, e a respectiva Lei serão constituídos de:
 
 I - texto de lei;
 
 II - quadros orçamentários consolidados;
 
-III - anexo dos orçamentos Fiscal e da Seguridade Social, conten- do:
+III - anexo dos orçamentos Fiscal e da Seguridade Social, contendo:
 
 a) receitas, discriminadas por natureza e fonte de recursos;
 
@@ -137,25 +137,25 @@ v - anexo do Orçamento de Investimentos a que se refere o art. 165, § 5°, inc
 
 VI - programação referente à manutenção e ao desenvolvimento da Educação Básica e de Valorização do Magistério, nos termos da Lei Federal n°. 11.494, de 20 de junho de 2007;
 
-VII - programação referente à manutenção e ao desenvolvimento do ensino, nos termos do art. 210 da Constituição Estadual, observando o conti, do no ar!. 60, ADCT, CF, com as alterações levadas a éfeito pela Emenda Cons- titucional n° 53/2006;
+VII - programação referente à manutenção e ao desenvolvimento do ensino, nos termos do art. 210 da Constituição Estadual, observando o conti, do no ar!. 60, ADCT, CF, com as alterações levadas a éfeito pela Emenda Constitucional n° 53/2006;
 
 VIII - programação referente ao atendimento da aplicação em ações e serviços públicos de saúde, nos termos da Emenda Constitucional n° 29/2000;
 
-IX - demonstrativo do efeito sobre as receitas e as despesas decor- rentes de renúncia fiscal, em cumprimento ao disposto no § IOdo ar!. 167, da Constituição Estadual;
+IX - demonstrativo do efeito sobre as receitas e as despesas decorrentes de renúncia fiscal, em cumprimento ao disposto no § IOdo ar!. 167, da Constituição Estadual;
 
 X - dívida pública do Estado.
 
-**Art. 15.** A mensagem que encaminhar o Projeto da Lei Orçamentá- ria Anual apresentará resumo da política econômica e social do Governo para 2011.
+**Art. 15.** A mensagem que encaminhar o Projeto da Lei Orçamentária Anual apresentará resumo da política econômica e social do Governo para 2011.
 
-**Art. 16.** A lei orçamentária discriminará, em categorias de progra- mação específicas, as dotações destinadas:
+**Art. 16.** A lei orçamentária discriminará, em categorias de programação específicas, as dotações destinadas:
 
-I - ao pagamento de precatórios judiciários, que constarão das uni- dades orçamentárias responsáveis pelos débitos;
+I - ao pagamento de precatórios judiciários, que constarão das unidades orçamentárias responsáveis pelos débitos;
 
 Il - à participação em constituição ou aumento de capital social de empresas;
 
 III - às despesas com publicidade, propaganda e divulgação oficial, vinculados a unidades da Administração Direta do Poder Executivo;
 
-IV - às despesas com auxílio-alimentação, vale refeição e assistên-• cia médico-odontológica para os servidores públicos, no âmbito dos Poderes Le- gislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas do Estado, inclusive das entidades da Administração Indireta que recebam recur- sos à conta dos orçamentos fiscal e da seguridade social.
+IV - às despesas com auxílio-alimentação, vale refeição e assistên-• cia médico-odontológica para os servidores públicos, no âmbito dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas do Estado, inclusive das entidades da Administração Indireta que recebam recursos à conta dos orçamentos fiscal e da seguridade social.
 
 **Art. 17.** O Poder Executivo poderá incorporar, na elaboração dos orçamentos, as eventuais modificações na estrutura organizacional do Estado, ocorridas após o encaminhamento da LD0/20 11 à Assembléia Legislativa.
 
@@ -169,21 +169,21 @@ IV - às despesas com auxílio-alimentação, vale refeição e assistên-• ci
 
 § 2" Os valores apresentados no Anexo de Metas Fiscais estão a preços de fevereiro de 2010, podendo ser atualizados em conformidade com o disposto no art. 18 desta Lei.
 
-**Art. 19.** No projeto orçamentário anual, as receitas e as despesas se- rão orçadas a preços de julho de 201 O, com base nos indicadores discriminados no Anexo I desta Lei.
+**Art. 19.** No projeto orçamentário anual, as receitas e as despesas serão orçadas a preços de julho de 201 O, com base nos indicadores discriminados no Anexo I desta Lei.
 
 **Art. 20.** Na programação da despesa, não poderão ser:
 
-I - fixadas despesas, sem que existam fontes de recursos compatí- veis e sem que as unidades executoras estejam instituídas legalmente;
+I - fixadas despesas, sem que existam fontes de recursos compatíveis e sem que as unidades executoras estejam instituídas legalmente;
 
-II - incluídos projetos com a mesma finalidade em mais de um ór- gão, ressalvados aqueles que complementem as ações;
+II - incluídos projetos com a mesma finalidade em mais de um órgão, ressalvados aqueles que complementem as ações;
 
-III - incluídos recursos em favor de clubes e associações de servi- dores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar;
+III - incluídos recursos em favor de clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar;
 
 IV - consignadas dotações para investimento com duração superior a um exercício financeiro que não esteja previsto no Plano Plurianual ou em Lei que autorize sua inclusão, conforme disposto no § IOdo art. 170 da Constituição Estadual;
 
-V - incluídos pagamentos, a qualquer título, a servidor da adminis- tração pública, empregado de empresa pública ou de sociedade de economia mista, por serviços de consultoria ou assistência técnica, exclusive aqueles cus- teados com recursos provenientes de convênios, acordos, ajustes ou instrumen- tos congêneres, firmados com órgãos de direito público ou privado, nacionais ou internacionais.
+V - incluídos pagamentos, a qualquer título, a servidor da administração pública, empregado de empresa pública ou de sociedade de economia mista, por serviços de consultoria ou assistência técnica, exclusive aqueles custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres, firmados com órgãos de direito público ou privado, nacionais ou internacionais.
 
-**Parágrafo único.** O disposto no inciso V não se aplica a pesquisa- dores de instituições de pesquisas e de Ensino Superior, bem como a instrutores de programas de capacitação de recursos humanos.
+**Parágrafo único.** O disposto no inciso V não se aplica a pesquisadores de instituições de pesquisas e de Ensino Superior, bem como a instrutores de programas de capacitação de recursos humanos.
 
 Ar!. 21. É vedada a destinação de recursos a título de subvenções sociais, ressalvadas aquelas destinadas a entidades privadas sem fins lucrativos que preencham uma das seguintes condições ou atendam aos requisitos da Lei n".7.020/2001:
 
@@ -195,73 +195,73 @@ III - tenham proposta de trabalho aprovada pelo Conselho Gestor do Fundo de Comb
 
 **Parágrafo único.** Para habilitar-se ao recebimento de subvenções sociais, a entidade privada sem fins lucrativos deverá apresentar declaração de funcionamento regular no ano de 2010, emitida por autoridade local competente.
 
-**Art. 22.** É vedada a destinação de recursos a título de auxílio, pre- vistos no art. 12, § 6°, da Lei Federal n° 4.320, de 17 de março de 1964, às enti' dades privadas, ressalvadas àquelas, sem fins lucrativos, enquadráveis na forma da Lei n°. 7020/2001 e desde que sejam:
+**Art. 22.** É vedada a destinação de recursos a título de auxílio, previstos no art. 12, § 6°, da Lei Federal n° 4.320, de 17 de março de 1964, às enti' dades privadas, ressalvadas àquelas, sem fins lucrativos, enquadráveis na forma da Lei n°. 7020/2001 e desde que sejam:
 
-I - de atendimento direto e gratuito ao público e voltadas para o en- sino especial;
+I - de atendimento direto e gratuito ao público e voltadas para o ensino especial;
 
-II - voltadas para as ações de saúde e educação e de atendimento direto e gratuito ao público, estando registradas no Conselho Estadual de Assis- tência Social- CEAS.
+II - voltadas para as ações de saúde e educação e de atendimento direto e gratuito ao público, estando registradas no Conselho Estadual de Assistência Social- CEAS.
 
-Ar!. 23. A execução das despesas de que tratam os arts. 21 e 22 desta Lei atenderão, ainda, ao disposto no art. 26 da Lei Complementar Federal n° 101, de 04 de maio de 2000, e às regras da Lei 7.020/2001, a serem observa- das por todas as unidades da Administração Direta e Indireta do Estado.
+Ar!. 23. A execução das despesas de que tratam os arts. 21 e 22 desta Lei atenderão, ainda, ao disposto no art. 26 da Lei Complementar Federal n° 101, de 04 de maio de 2000, e às regras da Lei 7.020/2001, a serem observadas por todas as unidades da Administração Direta e Indireta do Estado.
 
-**Art. 24.** Somente poderão ser incluídas, no Projeto da Lei Orç~­ mentária, dotações relativas às operações de créditos contratadas ou com autori- zações concedidas até 30 de agosto 2010.
+**Art. 24.** Somente poderão ser incluídas, no Projeto da Lei Orç~- mentária, dotações relativas às operações de créditos contratadas ou com autorizações concedidas até 30 de agosto 2010.
 
-**Art. 25.** Os recursos para compor a contrapartida de empréstimos internos e externos, para o pagamento de sinal, amortização, juros e outros en- cargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro de origem técnica ou legal na alocação desses recursos ou por meio da abertura de créditos adicionais com autorização específica.
+**Art. 25.** Os recursos para compor a contrapartida de empréstimos internos e externos, para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro de origem técnica ou legal na alocação desses recursos ou por meio da abertura de créditos adicionais com autorização específica.
 
-**Art. 26.** As receitas vinculadas e as diretamente arrecadadas pelas entidades definidas no art. 7° desta Lei, respeitadas as disposições previstas em legislação específica, somente poderão ser programadas para investimentos e in- versões financeiras depois de atenderem às necessidades relativas ao custeio ad- ministrativo e operacional, inclusive pessoal e encargos sociais, bem como ao pagamento de amortização, juros e encargos da dívida e à destinação de contra- partida das operações de crédito e convênios, firmados com o Governo Federal.
+**Art. 26.** As receitas vinculadas e as diretamente arrecadadas pelas entidades definidas no art. 7° desta Lei, respeitadas as disposições previstas em legislação específica, somente poderão ser programadas para investimentos e inversões financeiras depois de atenderem às necessidades relativas ao custeio administrativo e operacional, inclusive pessoal e encargos sociais, bem como ao pagamento de amortização, juros e encargos da dívida e à destinação de contrapartida das operações de crédito e convênios, firmados com o Governo Federal.
 
-**Art. 27.** Na Lei Orçamentária Anual, serão destinados obrigatoria- mente recursos para:
+**Art. 27.** Na Lei Orçamentária Anual, serão destinados obrigatoriamente recursos para:
 
 I - manutenção e desenvolvimento do ensino, de acordo com o art. 210 da Constituição Estadual, combinado com o disposto no art. 60, ADCT, da Constituição Federal;
 
-II - manutenção e desenvolvimento da Educação Básica e de Valo- rização do Magistério, de acordo com a Lei n°. 11.494/2007;
+II - manutenção e desenvolvimento da Educação Básica e de Valorização do Magistério, de acordo com a Lei n°. 11.494/2007;
 
-III - atendimento da aplicação em ações e serviços públicos de saú- de, em cumprimento ao disposto na Emenda Constitucional n° 29, de 14 de se- tembro de 2000, e na Lei n°. 8.107, de 05 de dezembro de 2006 e suas alterá- ções;
+III - atendimento da aplicação em ações e serviços públicos de saúde, em cumprimento ao disposto na Emenda Constitucional n° 29, de 14 de setembro de 2000, e na Lei n°. 8.107, de 05 de dezembro de 2006 e suas alterá- ções;
 
-IV - despesas de caráter obrigatório e continuado, conforme defini- do no·art. 17 da Lei Complementar n°. 10112000;
+IV - despesas de caráter obrigatório e continuado, conforme definido no·art. 17 da Lei Complementar n°. 10112000;
 
 V - atendimento às situações de emergência e calamidade pública do Estado e dos Murúcípios, nos termos da legislação pertinente.
 
 VI-VETADO
 
-§ 1" A receita base para vinculação dos gastos com ações e serviços públicos de saúde compreenderá a soma dos valores decorrentes da arrecadação de Receita de Impostos do Estado, inclusive dívida ativa, multas, juros e atuali- zações monetárias decorrentes destes, e recursos recebidos da União a título de FPE, quota estadual do IPI - Exportação, Lei Kandir e IOF - Ouro, subtraindo-se do total a parcela constitucionalmente devida aos Municípios e 70% (setenta por cento) dos valores consignados a título de perdas em favor do FUNDEB.
+§ 1" A receita base para vinculação dos gastos com ações e serviços públicos de saúde compreenderá a soma dos valores decorrentes da arrecadação de Receita de Impostos do Estado, inclusive dívida ativa, multas, juros e atualizações monetárias decorrentes destes, e recursos recebidos da União a título de FPE, quota estadual do IPI - Exportação, Lei Kandir e IOF - Ouro, subtraindo-se do total a parcela constitucionalmente devida aos Municípios e 70% (setenta por cento) dos valores consignados a título de perdas em favor do FUNDEB.
 
-**§ 2°** Nos gastos com Manutenção e Desenvolvimento do Ensino, se- rão computados até 70% (setenta por cento) das despesas custeadas pelo Tesou- ro com o pagamento de Inativos e Pensionistas oriundos do Sistema Estadual de Ensino.
+**§ 2°** Nos gastos com Manutenção e Desenvolvimento do Ensino, serão computados até 70% (setenta por cento) das despesas custeadas pelo Tesouro com o pagamento de Inativos e Pensionistas oriundos do Sistema Estadual de Ensino.
 
-**§ 3°** Nos 'gastos com ações e serviços públicos de saúde, serão com- putados até 70% (setenta por cento) das despesas custeadas pelo Tesouro, relati- vas a encargos e à amortização da dívida, contratada anteriormente aIO de janei- ro de 2000, cujo produto da correspondente operação de crédito tenha sido apli- cado em gastos com saneamento, inclusive ambiental.
+**§ 3°** Nos 'gastos com ações e serviços públicos de saúde, serão computados até 70% (setenta por cento) das despesas custeadas pelo Tesouro, relativas a encargos e à amortização da dívida, contratada anteriormente aIO de janeiro de 2000, cujo produto da correspondente operação de crédito tenha sido aplicado em gastos com saneamento, inclusive ambiental.
 
 **Art. 28.** O Projeto da Lei Orçamentária e seus créditos adicionais, observado o disposto no art. 45 da Lei Complementar Federal n° 101, de 04 de maio de 2000, somente incluirão projetos novos, se;
 
 I - tiverem sido adequadamente contemplados todos os projetos ém andamento;
 
-II - for comprovada sua viabilidade técnica, econômica e financei- ra.
+II - for comprovada sua viabilidade técnica, econômica e financeira.
 
 **Parágrafo único.** Serão entendidos como projetos em andamento, constantes ou não da proposta, aqueles cuja execução financeira, até 30 de julho de 2010, ultrapassar 30% (trinta por cento) do seu custo total estimado ou, ainda,
 
 aqueles vinculados a operações de crédito já contratados e a ajustes com a União ou Municípios Paraibanos.
 
-**Art. 29.** A Lei Orçamentária incluirá, na previsão da receita e na fi- xação da despesa, todos os recursos oriundos de transferências, inclusive as de convênios.
+**Art. 29.** A Lei Orçamentária incluirá, na previsão da receita e na fixação da despesa, todos os recursos oriundos de transferências, inclusive as de convênios.
 
-**Art. 30.** As emendas apresentadas ao Projeto da Lei Orçamentária Anual deverão obedecer ao disposto no art. 169 e seus parágrafos da Constitui- ção Estadual.
+**Art. 30.** As emendas apresentadas ao Projeto da Lei Orçamentária Anual deverão obedecer ao disposto no art. 169 e seus parágrafos da Constituição Estadual.
 
-**§ 1°** Fica vedada apresentação de emendas que impliquem o aumen- to de despesas sem a estimativa de seu valor e sem indicação de fontes de recur- sos.
+**§ 1°** Fica vedada apresentação de emendas que impliquem o aumento de despesas sem a estimativa de seu valor e sem indicação de fontes de recursos.
 
-**Art. 31.** A lei orçamentária anual conterá dotação consignada à re- serva de contingência em valor equivalente até 1,5% (um e meio por cento) da receita corrente líquida, para atender o disposto no inciso m, do art. 5°, da Lei Complementar Federal n° 101 de 2000.
+**Art. 31.** A lei orçamentária anual conterá dotação consignada à reserva de contingência em valor equivalente até 1,5% (um e meio por cento) da receita corrente líquida, para atender o disposto no inciso m, do art. 5°, da Lei Complementar Federal n° 101 de 2000.
 
-**Parágrafo único.** A não utilização dos créditos consignados à Re- serva e Contingência, nos fins previstos no "caput" até 30 de novembro de 20 li, poderá dar cobertura a créditos adicionais para suprir insuficiência orçamentária.
+**Parágrafo único.** A não utilização dos créditos consignados à Reserva e Contingência, nos fins previstos no "caput" até 30 de novembro de 20 li, poderá dar cobertura a créditos adicionais para suprir insuficiência orçamentária.
 
 **Art. 32.** VETADO
 
-**Art. 33.** A Secretaria de Estado do Planejamento e Gestão, até o dia 10 de agosto do corrente ano, encaminhará aos Poderes Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas do Estado e à Defensoria Pública as informações relativas às estimativas das receitas para o exercício de 2011, in- clusive da receita corrente líquida dos Orçamentos Fiscal e da Seguridade So- cial, com suas respectivas memórias de cálculos, e informará, também, a receita corrente líquida dos Orçamentos Fiscal e da Seguridade Social, prevista e reali- zada de 2009 e a realizada nos primeiros seis meses de 201 O.
+**Art. 33.** A Secretaria de Estado do Planejamento e Gestão, até o dia 10 de agosto do corrente ano, encaminhará aos Poderes Legislativo e Judiciário, ao Ministério Público, ao Tribunal de Contas do Estado e à Defensoria Pública as informações relativas às estimativas das receitas para o exercício de 2011, inclusive da receita corrente líquida dos Orçamentos Fiscal e da Seguridade Social, com suas respectivas memórias de cálculos, e informará, também, a receita corrente líquida dos Orçamentos Fiscal e da Seguridade Social, prevista e realizada de 2009 e a realizada nos primeiros seis meses de 201 O.
 
-**Art. 34.** para fins de consolidação, os Poderes Legislativo e Judici- ário, o Ministério Público, o Tribunal de Contas do Estado e a Defensoria Públi- ca encaminharão à Secretaria de Estado do Planejamento e Gestão, via INTRA- NET, até 10 de setembro do corrente ano, suas respectivas propostas orçamentá- rias para fins de consolidação, observadas as disposições desta Lei.
+**Art. 34.** para fins de consolidação, os Poderes Legislativo e Judiciário, o Ministério Público, o Tribunal de Contas do Estado e a Defensoria Pública encaminharão à Secretaria de Estado do Planejamento e Gestão, via INTRANET, até 10 de setembro do corrente ano, suas respectivas propostas orçamentárias para fins de consolidação, observadas as disposições desta Lei.
 
 **Art. 35.** A Secretaria de Estado do Planejamento e Gestão, com base na estimativa da receita e\_tendo em vista o equilíbrio fiscal do Estado, esta-
 
-**Art. 36.** A reabertura dos créditos especiais e extraordinários, con- forme o disposto no art, 170, § 2°, da Constituição Estadual, será efetivada me- diante Decreto do Governador do Estado.
+**Art. 36.** A reabertura dos créditos especiais e extraordinários, conforme o disposto no art, 170, § 2°, da Constituição Estadual, será efetivada mediante Decreto do Governador do Estado.
 
 **Art. 37.** Os recursos próprios do Tesouro Estadual serão alocados para atender, em ordem de prioridade, às seguintes despesas:
 
-I - transferências e aplicações vinculadas previstas em dispositivos constitucionais e legais; 11 - pessoal e encargos sociais, inclusive as despesas com a revisão geral anual da renumeração dos servidores públicos, observados os limites pre- vistos na Lei Complementar Federal n° 101, de 2000;
+I - transferências e aplicações vinculadas previstas em dispositivos constitucionais e legais; 11 - pessoal e encargos sociais, inclusive as despesas com a revisão geral anual da renumeração dos servidores públicos, observados os limites previstos na Lei Complementar Federal n° 101, de 2000;
 
 III - juros, encargos e amortizações das dívidas interna e externa;
 
@@ -269,7 +269,7 @@ IV - contrapartidas previstas em contratos de empréstimos internos e externos, 
 
 V - demais despesas administrativas e de investimentos.
 
-**Art. 38.** Os ajustes nos programas e ações do Plano Plurianual, bem como as alterações em suas metas físicas e financeiras serão incluídos na Pro- posta Orçamentária de 2011.
+**Art. 38.** Os ajustes nos programas e ações do Plano Plurianual, bem como as alterações em suas metas físicas e financeiras serão incluídos na Proposta Orçamentária de 2011.
 
 SEÇÃO 11 Das Diretrizes Específicas do Orçamento da Seguridade Social
 
@@ -287,15 +287,15 @@ VI - convênios, contratos, acordos e ajustes com órgãos e entidades que integ
 
 VII - outras receitas do Tesouro Estadual.
 
-**Parágrafo único.** Os créditos orçamentários para concessão e paga- mento de benefícios previdenciários serão consignados à Autarquia PBPREV - Paraíba Previdência, integrante do orçamento da seguridade social, em confor- midade com o disposto na Lei n°. 7.517, de 29 de dezembro de 2003, e suas alte- rações.
+**Parágrafo único.** Os créditos orçamentários para concessão e pagamento de benefícios previdenciários serão consignados à Autarquia PBPREV - Paraíba Previdência, integrante do orçamento da seguridade social, em conformidade com o disposto na Lei n°. 7.517, de 29 de dezembro de 2003, e suas alterações.
 
 SEÇÃOIlI Das Diretrizes Específicas do Orçamento de Investimentos
 
-**Art. 40.** O Orçamento de Investimento das empresas estatais, pre- visto no inciso 11 do art. 167, da Constituição do Estado, será apresentado para cada empresa pública, sociedade de economia mista e demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direi- to a voto.
+**Art. 40.** O Orçamento de Investimento das empresas estatais, previsto no inciso 11 do art. 167, da Constituição do Estado, será apresentado para cada empresa pública, sociedade de economia mista e demais entidades em que o Estado, direta ou indiretamente, detenha a maioria do capital social com direito a voto.
 
-**Art. 41.** As empresas dependentes, que recebem recursos do Tesou- ro para sua manutenção e pagamento de Pessoal e Encargos, terão sua progra- mação constante integralmente no orçamento fiscal ou no orçamento da seguri- dade social, de acordo com o disposto no art. 7° desta Lei.
+**Art. 41.** As empresas dependentes, que recebem recursos do Tesouro para sua manutenção e pagamento de Pessoal e Encargos, terão sua programação constante integralmente no orçamento fiscal ou no orçamento da seguridade social, de acordo com o disposto no art. 7° desta Lei.
 
-**Art. 42.** O orçamento de investimento das empresas estatais deta- lhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos, e a despesa, segundo as categorias econômicas e o grupo de natu- reza de despesa. .
+**Art. 42.** O orçamento de investimento das empresas estatais detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos, e a despesa, segundo as categorias econômicas e o grupo de natureza de despesa. .
 
 **Art. 43.** Às empresas integrantes do orçamento de investimentos, aplicar-se-ão, no que couberem, as normas gerais estabelecidas na Lei Federal n° 4.320, de 17 de março de 1964, e na Lei Estadual n°. 3.654, de 10 de fevereiro de 1971.
 
@@ -303,11 +303,11 @@ SEÇÃOIlI Das Diretrizes Específicas do Orçamento de Investimentos
 
 **Art. 44.** Para efeitos desta Lei, considera-se:
 
-I - concedente: o órgão ou a entidade da Administração Pública Di- reta ou Indireta responsável pela transferência de recursos financeiros ou des- centralização de créditos orçamentários destinados a este fim; 11 - convenente: o órgão ou a entidade da Administração Pública Direta ou Indireta e as entidades privadas beneficiária de recursos provenientes da transferência voluntária.
+I - concedente: o órgão ou a entidade da Administração Pública Direta ou Indireta responsável pela transferência de recursos financeiros ou descentralização de créditos orçamentários destinados a este fim; 11 - convenente: o órgão ou a entidade da Administração Pública Direta ou Indireta e as entidades privadas beneficiária de recursos provenientes da transferência voluntária.
 
 **Art. 45.** As transferências de recursos do Estado aos Municípios, mediante contrato, convênio, acordo, ajuste ou outros instrumentos congêneres, ressalvadas as repartições de receitas Ijjbutárias e as destinadas a atender a esta-
 
-do de calamidade pública, legalmente reconhecido por ato do Governador do Es- tado, dependerão da comprovação por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que:
+do de calamidade pública, legalmente reconhecido por ato do Governador do Estado, dependerão da comprovação por parte da unidade beneficiada, no ato da assinatura do instrumento original, de que:
 
 I - atende ao disposto no art. 25 da Lei Complementar Federal n° 101, de 04 de maio de 2000;
 
@@ -317,25 +317,25 @@ III - atende ao disposto no art. 212 da Constituição Federal;
 
 IV - não está inadimplente:
 
-I) com as obrigações previstas na legislação do FGTS e do INSS; 2) com a prestação de contas relativa a recursos anteriormente rece- bidos da Administração Pública Estadual, mediante contratos, convênios, ajus- tes, contribuições, subvenções sociais e similares; 3) com a prestação de contas junto ao Tribunal de Contas do Esta, do, inclusive quanto à remessa de Balancetes, Relatórios Bimestrais Resumidos da Execução Orçamentária e Relatórios de Gestão Fiscal.
+I) com as obrigações previstas na legislação do FGTS e do INSS; 2) com a prestação de contas relativa a recursos anteriormente recebidos da Administração Pública Estadual, mediante contratos, convênios, ajustes, contribuições, subvenções sociais e similares; 3) com a prestação de contas junto ao Tribunal de Contas do Esta, do, inclusive quanto à remessa de Balancetes, Relatórios Bimestrais Resumidos da Execução Orçamentária e Relatórios de Gestão Fiscal.
 
 V - os projetos ou as atividades contemplados pelas transferências estejam inclusas na Lei Orçamentária do Município a que estiver subordinada a unidade beneficiada ou em créditos adicionais abertos no exercício;
 
-VI - atenda ao disposto na Emenda Constitucional n° 29, de 14 de setembro de 2000, que trata da aplicação mínima de recursos em ações e servi- ços públicos de saúde.
+VI - atenda ao disposto na Emenda Constitucional n° 29, de 14 de setembro de 2000, que trata da aplicação mínima de recursos em ações e serviços públicos de saúde.
 
-**Art. 46.** É obrigatória a contrapartida dos Municípios para recebi- mento de recursos, mediante convênios, acordos, ajustes e similares firmados com o Governo Estadual, podendo ser atendida através de recursos financeiros, humanos ou materiais, ou de bens e serviços economicamente mensuráveis, ten- do como limites mínimos:
+**Art. 46.** É obrigatória a contrapartida dos Municípios para recebimento de recursos, mediante convênios, acordos, ajustes e similares firmados com o Governo Estadual, podendo ser atendida através de recursos financeiros, humanos ou materiais, ou de bens e serviços economicamente mensuráveis, tendo como limites mínimos:
 
-1- 3% (três por cento) do valor total da transferência para os Muni- cípios com coeficiente de FPM menor ou igual a 1,6;
+1- 3% (três por cento) do valor total da transferência para os Municípios com coeficiente de FPM menor ou igual a 1,6;
 
 II - 5% (cinco por cento) do valor total da transferência para os Municípios com coeficiente de FPM maior que 1,6 e menor ou igual a 2,4;
 
-III - 8% (oito por cento) do valor total da transferência para os Mu- nicípios com coeficiente de FPM maior que 2,4.
+III - 8% (oito por cento) do valor total da transferência para os Municípios com coeficiente de FPM maior que 2,4.
 
-**Parágrafo único.** A exigência da contrapartida não se aplica aos re- cursos transferidos pelo Estado:
+**Parágrafo único.** A exigência da contrapartida não se aplica aos recursos transferidos pelo Estado:
 
-a) oriundos de operações de crédito internas e externas, salvo quan- do o contrato dispuser de forma diferente;
+a) oriundos de operações de crédito internas e externas, salvo quando o contrato dispuser de forma diferente;
 
-b) a Municípios que se encontrar em situação de calamidade públi- ca, formalmente reconhecida, durante o período em que esta subsistir, desde que os recursos a serem transferidos sejam destinados ao atendimento da situação de calamidade;
+b) a Municípios que se encontrar em situação de calamidade pública, formalmente reconhecida, durante o período em que esta subsistir, desde que os recursos a serem transferidos sejam destinados ao atendimento da situação de calamidade;
 
 c) para atendimento dos programas de educação básica e das ações básicas de saúde.
 
@@ -347,11 +347,11 @@ c) para atendimento dos programas de educação básica e das ações básicas d
 
 **Art. 49.** A Lei Orçamentária de 2011 somente incluirá dotações para o pagamento de precatórios cujos processos já tenbam sido transitados em julgado da decisão exequenda e tenbam sido encaminhados à SEPLAG até I ° de julho de 2010.
 
-**Art. 50.** Os órgãos e as entidades da Administração Pública Esta- dual, inclusive as integrantes da administração indireta, fundações, empresas pú- blicas e sociedades de economia mista, submeterão, previamente à liquidação ou formalização de acordos, os processos referentes ao pagamento de precatórios à apreciação da Procuradoria Geral do Estado, visando ao atendimento da requisi- ção judicial.
+**Art. 50.** Os órgãos e as entidades da Administração Pública Estadual, inclusive as integrantes da administração indireta, fundações, empresas públicas e sociedades de economia mista, submeterão, previamente à liquidação ou formalização de acordos, os processos referentes ao pagamento de precatórios à apreciação da Procuradoria Geral do Estado, visando ao atendimento da requisição judicial.
 
 #### CAPÍTULO V Das Disposições Sobre Alterações na Legislação Tributária
 
-**Art. 51.** A concessão ou a ampliação de benefício fiscal somente pcderá ocorrer se atendidas as determinações contidas no art. 14 da Lei Comple- mentar Federal n°. 101, de 04 de maio de 2000.
+**Art. 51.** A concessão ou a ampliação de benefício fiscal somente pcderá ocorrer se atendidas as determinações contidas no art. 14 da Lei Complementar Federal n°. 101, de 04 de maio de 2000.
 
 **Art. 52.** Na estimativa das receitas do Projeto da Lei Orçamentária Anual, serão considerados os efeitos de alterações na legislação tributária que sejam realizadas até 31 de julho de 2009, em especial:
 
@@ -365,11 +365,11 @@ IV - outras alterações na legislação modificando a receita tributária.
 
 #### CAPÍTULO VI Das Disposições Relativas às Despesas Com Pessoal
 
-Art. 53.· As despesas de pessoal e os encargos sociais serão estima- das para o exercício de 2011, com base na folha do mês de julho de 2010, obser- vando a legislação em vigor e os limites previstos na Lei Complementar nO. 10112000.
+Art. 53.· As despesas de pessoal e os encargos sociais serão estimadas para o exercício de 2011, com base na folha do mês de julho de 2010, observando a legislação em vigor e os limites previstos na Lei Complementar nO. 10112000.
 
 **Parágrafo único.** Na estimativa das despesas de que trata o caput deste artigo, serão considerados ainda os valores referentes a férias, 13° mês de vencimentos, eventuais acréscimos legais, impactos do salário mínimo, e outras variáveis que afetam as despesas de pessoal e encargos sociais.
 
-**Art. 54.** Para fins de atendimento ao disposto no art. 169. § 1°, li, da Constituição Federal, ficam autorizadas as concessões de quaisquer vanta- gens, aumentos ou reajustamentos de remuneração, inclusive a revisão geral anual das remunerações e proventos em geral dos servidores; criação de cargos, empregos e funções; alterações de estrutura de cargos e carreiras de pessoal dos Poderes Executivo, Legislativo Judiciário, do Ministério Público, do Tribunal de Contas do Estado e da Defensoria Pública e de suas entidades descentraliza- das, instituídas e mantidas pelo Poder Público Estadual. desde que obedecidos os limites estabelecidos nos artigos 19 e 20 da Lei Complementar Federal n° 10 I, de 2000. observado em relação à revisão geral anual das renumerações o que dispõe os artigos 17 e seu § 6°; o inciso I do Parágrafo único do art. 22 e o
+**Art. 54.** Para fins de atendimento ao disposto no art. 169. § 1°, li, da Constituição Federal, ficam autorizadas as concessões de quaisquer vantagens, aumentos ou reajustamentos de remuneração, inclusive a revisão geral anual das remunerações e proventos em geral dos servidores; criação de cargos, empregos e funções; alterações de estrutura de cargos e carreiras de pessoal dos Poderes Executivo, Legislativo Judiciário, do Ministério Público, do Tribunal de Contas do Estado e da Defensoria Pública e de suas entidades descentralizadas, instituídas e mantidas pelo Poder Público Estadual. desde que obedecidos os limites estabelecidos nos artigos 19 e 20 da Lei Complementar Federal n° 10 I, de 2000. observado em relação à revisão geral anual das renumerações o que dispõe os artigos 17 e seu § 6°; o inciso I do Parágrafo único do art. 22 e o
 
 art. 71 dessa Lei Complementar.
 
@@ -383,21 +383,21 @@ III - houver dotação orçamentária sufICiente para o atendimento in- tegraI d
 
 IV - for observado o limite das despesas com pessoal previsto nos artigos 19 e 20 da Lei de Responsabilidade Fiscal.
 
-**Art. 56.** Na forma do art. 37, da Constituição Federal ficam os Po- deres Legislativo, Judiciário e Executivo e o Ministério Público autorizados a realizar concurso público, desde que devidamente justificado, e observado o li- mite definido nos arts. 19 e 20, da Lei Complementar Federal n° 101, de 04 de maio de 2000, em consonância com o que determina o ar!. 71 da referida Lei.
+**Art. 56.** Na forma do art. 37, da Constituição Federal ficam os Poderes Legislativo, Judiciário e Executivo e o Ministério Público autorizados a realizar concurso público, desde que devidamente justificado, e observado o limite definido nos arts. 19 e 20, da Lei Complementar Federal n° 101, de 04 de maio de 2000, em consonância com o que determina o ar!. 71 da referida Lei.
 
-Parágrafo único· Na insuficiência de dotação orçamentária para atendimento ao disposto no "caput" dos arts. 54, 55 e 56 poderão ser abertos cré- ditos adicionais desde que comprovados a disponibilidade de recursos e capaci- dade de pagamento do Tesouro Estadual.
+Parágrafo único· Na insuficiência de dotação orçamentária para atendimento ao disposto no "caput" dos arts. 54, 55 e 56 poderão ser abertos créditos adicionais desde que comprovados a disponibilidade de recursos e capacidade de pagamento do Tesouro Estadual.
 
 **Art. 57.** Na elaboração de suas propostas orçamentãrias, os Poderes Legislativo, Judiciãrio e Executivo, o Ministério Público e o Tribunal de Contas do Estado, para o montante da despesa de pessoal e encargos sociais, observarão os limites estabelecidos nos artigos 19 e 20 da Lei Complementar Federal n°. 101, de 04 de maio de 2000.
 
 Ar!. 58.,A realização de gastos adicionais com pessoal, a qualquer
 
-título, quando a despesa houver extrapolado os percentuais previstos nos artigos 19 e 20 da Lei Complementar Federal n°. 101, de 2000, somente poderão ocor- rer, quando destinado a atendimento de relevantes interesses públicos, de situa- ções emergenciais de risco ou prejuízo para a sociedade, e à revisão geral anual das remunerações dos servidores públicos prevista na Constituição, especial- mente os voltados para as ãreas de saúde, educação, assistência social e seguran- ça pública.
+título, quando a despesa houver extrapolado os percentuais previstos nos artigos 19 e 20 da Lei Complementar Federal n°. 101, de 2000, somente poderão ocorrer, quando destinado a atendimento de relevantes interesses públicos, de situações emergenciais de risco ou prejuízo para a sociedade, e à revisão geral anual das remunerações dos servidores públicos prevista na Constituição, especialmente os voltados para as ãreas de saúde, educação, assistência social e segurança pública.
 
-**Art. 59.** O disposto no § IOdo art. 18 da Lei Complementar Federal n°. 101, de 04 de maio de 2000, aplica-se exclusivamente para fins de cálculo do limite da despesa total com pessoal independentemente da legalidade ou valida- de dos contratos.
+**Art. 59.** O disposto no § IOdo art. 18 da Lei Complementar Federal n°. 101, de 04 de maio de 2000, aplica-se exclusivamente para fins de cálculo do limite da despesa total com pessoal independentemente da legalidade ou validade dos contratos.
 
 **Parágrafo único.** Para atendimento do caput deste artigo, serão consideradas "Outras Despesas de Pessoal" as seguintes:
 
-a) despesas decorrentes de serviços prestados por pessoas físicas não enquadradas nos elementos de despesas específicas, pagas diretamente a es- tas para realização de trabalhos técnicos inerentes às competências do órgão ou entidade, que, comprovadamente, não possam ser desempenhados por servidores ou empregados da Administração Pública Estadual;
+a) despesas decorrentes de serviços prestados por pessoas físicas não enquadradas nos elementos de despesas específicas, pagas diretamente a estas para realização de trabalhos técnicos inerentes às competências do órgão ou entidade, que, comprovadamente, não possam ser desempenhados por servidores ou empregados da Administração Pública Estadual;
 
 b) despesas com a contratação de pessoal por tempo determinado, para atender à necessidade temporãria de excepcional interesse público.
 
@@ -405,17 +405,17 @@ b) despesas com a contratação de pessoal por tempo determinado, para atender �
 
 #### CAPÍTULO VII Das Disposições Relativas à Dívida Pública Estadual
 
-**Art. 61.** As operações de crédito internas e externas reger-se-ão pe- las normas das Resoluções nos 40 e 43/200 I, complementadas pelas de nO' 3 e 5/2002, do Senado Federal, e na forma da Lei Complementar Federal n° 10 I, de 04 de maio de 2000.
+**Art. 61.** As operações de crédito internas e externas reger-se-ão pelas normas das Resoluções nos 40 e 43/200 I, complementadas pelas de nO' 3 e 5/2002, do Senado Federal, e na forma da Lei Complementar Federal n° 10 I, de 04 de maio de 2000.
 
 #### CAPÍTULO VIII Das Disposições Gerais
 
-**Art. 62.** O Projeto da Lei Orçamentária será encaminhado à Assem- bléia Legislativa até o dia 30 de setembro do corrente ano e devolvido para san- ção até o encerramento dos trabalhos legislativos do exercício.
+**Art. 62.** O Projeto da Lei Orçamentária será encaminhado à Assembléia Legislativa até o dia 30 de setembro do corrente ano e devolvido para sanção até o encerramento dos trabalhos legislativos do exercício.
 
-**Parágrafo único.** Simultaneamente com o encaminhamento à san- ção do Governador do Estado, do autógrafo do Projeto de Lei do Orçamento Anual, o Poder Legislativo enviará cópias das emendas nele aprovadas, para se- rem incorporadas ao texto da Lei e de seus anexos, quando não seja possível a inserção no autógrafo elaborado pela Assembléia Legislativa.
+**Parágrafo único.** Simultaneamente com o encaminhamento à sanção do Governador do Estado, do autógrafo do Projeto de Lei do Orçamento Anual, o Poder Legislativo enviará cópias das emendas nele aprovadas, para serem incorporadas ao texto da Lei e de seus anexos, quando não seja possível a inserção no autógrafo elaborado pela Assembléia Legislativa.
 
-**Art. 63.** Se o Projeto da Lei Orçamentária Anual não for encami- nhado para sanção até 31 de dezembro de 201 O, a programação nele constante poderá ser executada até o limite mensal de um doze avos do total de cada dota- ção' na forma da proposta remetida ao Legislativo, até que seja sancionada e promulgada a respectiva Lei Orçamentária.
+**Art. 63.** Se o Projeto da Lei Orçamentária Anual não for encaminhado para sanção até 31 de dezembro de 201 O, a programação nele constante poderá ser executada até o limite mensal de um doze avos do total de cada dotação' na forma da proposta remetida ao Legislativo, até que seja sancionada e promulgada a respectiva Lei Orçamentária.
 
-**§ 1°** Considerar-se-á antecipação de crédito à conta da Lei Orça- mentária, a utilização dos recursos autorizados neste artigo.
+**§ 1°** Considerar-se-á antecipação de crédito à conta da Lei Orçamentária, a utilização dos recursos autorizados neste artigo.
 
 § 2" Não se incluem, no limite previsto neste artigo, as dotações para atendimento de despesas com:
 
@@ -431,27 +431,27 @@ V - pagamento de benefícios previdenciários;
 
 VI - pagamentos de despesas decorrentes de sentenças judiciárias.
 
-**§ 4°** As despesas financiadas com recursos próprios da Administra- ção Indireta poderão ser executadas até o limite da receita efetivamente arreca- dada entre 1° de janeiro de 2011e a data da sanção da Lei Orçamentária para o ano de 2011.
+**§ 4°** As despesas financiadas com recursos próprios da Administração Indireta poderão ser executadas até o limite da receita efetivamente arrecadada entre 1° de janeiro de 2011e a data da sanção da Lei Orçamentária para o ano de 2011.
 
-**Art. 64.** O Poder Executivo deverá elaborar e publicar, até 30 (trin- ta) dias após a publicação da Lei Orçamentária de 2011, o cronograma anual de desembolso mensal e o programa de metas bimestrais de arrecadação, nos ter- mos dos arts. 8° e 13 da Lei Complementar Federal n°. 101, de 04 de maio de 2000, com vistas ao cumprimento das metas estabelecidas no Anexo 1 desta Lei.
+**Art. 64.** O Poder Executivo deverá elaborar e publicar, até 30 (trinta) dias após a publicação da Lei Orçamentária de 2011, o cronograma anual de desembolso mensal e o programa de metas bimestrais de arrecadação, nos termos dos arts. 8° e 13 da Lei Complementar Federal n°. 101, de 04 de maio de 2000, com vistas ao cumprimento das metas estabelecidas no Anexo 1 desta Lei.
 
-**Art. 65.** Se houver necessidade de limitação de empenho das dota- ções orçamentárias e da movimentação financeira, para atingir a meta de resulta- do primário prevista no anexo a que se refere o art. 18 desta Lei, conforme de- terminado pelo art. 9° da Lei Complementar Federal n°. 10 I, de 04 de maio de 2000, serão fixados percentual de limitação para o conjunto de outras despesas correntes e despesas de capital calculado de forma proporcional à participação
+**Art. 65.** Se houver necessidade de limitação de empenho das dotações orçamentárias e da movimentação financeira, para atingir a meta de resultado primário prevista no anexo a que se refere o art. 18 desta Lei, conforme determinado pelo art. 9° da Lei Complementar Federal n°. 10 I, de 04 de maio de 2000, serão fixados percentual de limitação para o conjunto de outras despesas correntes e despesas de capital calculado de forma proporcional à participação
 
-dos Poderes, do Tribunal de Contas do Estado e do Ministério Público no total das dotações iniciais constantes da Lei Orçamentária de 2011, excluídas as des- pesas que constituem obrigação constitucional ou legal de execução.
+dos Poderes, do Tribunal de Contas do Estado e do Ministério Público no total das dotações iniciais constantes da Lei Orçamentária de 2011, excluídas as despesas que constituem obrigação constitucional ou legal de execução.
 
-**§ 1°** Na hipótese da ocorrência do disposto no caput deste artigo, o Poder Executivo comunicará aos demais Poderes, ao Tribunal de Contas do Es- tado e ao Ministério Público, até o término do mês subsequente ao final do bi- mestre, o montante que caberá a cada um.
+**§ 1°** Na hipótese da ocorrência do disposto no caput deste artigo, o Poder Executivo comunicará aos demais Poderes, ao Tribunal de Contas do Estado e ao Ministério Público, até o término do mês subsequente ao final do bimestre, o montante que caberá a cada um.
 
-**§ 2°** Os Poderes, o Tribunal de Contas do Estado e o Ministério PÚ- blico, com base na comunicação de que trata o § 1° deste artigo, publicarão ato, até o final do mês subsequente ao encerramento do respectivo bimestre, estabe- lecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
+**§ 2°** Os Poderes, o Tribunal de Contas do Estado e o Ministério PÚ- blico, com base na comunicação de que trata o § 1° deste artigo, publicarão ato, até o final do mês subsequente ao encerramento do respectivo bimestre, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
 
-§ 3" Caso ocorra recuperação da receita prevista, far-se-á a recom- posição das dotações limitadas de forma proporcional às reduções realizadas.
+§ 3" Caso ocorra recuperação da receita prevista, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 **Art. 66.** O Quadro de Detalhamento da Despesa - QDD será parte integrante da Lei Orçamentária Anual- LOA de 2011, especificando, para cada categoria de programação, os grupos de despesas e respectivos desdobramentos até a modalidade de aplicação e fonte de recursos.
 
-**Art. 67.** Os relatórios resumidos da execução orçamentária serão elaborados e divulgados na conformidade dos arts. 52 e 53 da Lei Complemen- tar Federal n°. 101, de 04 de maio de 2000.
+**Art. 67.** Os relatórios resumidos da execução orçamentária serão elaborados e divulgados na conformidade dos arts. 52 e 53 da Lei Complementar Federal n°. 101, de 04 de maio de 2000.
 
-**Art. 68.** O Poder Executivo enviará à Assembléia Legislativa, im- presso e por meios eletrônicos, o Projeto da Lei Orçamentária Anual.
+**Art. 68.** O Poder Executivo enviará à Assembléia Legislativa, impresso e por meios eletrônicos, o Projeto da Lei Orçamentária Anual.
 
-**Art. 69.** A Secretaria de Estado do Planejamento e Gestão - SE- PLAG divulgará, através do seu site - www.seplag.pb.gov.br - as Leis de Dire- trizes Orçamentárias e Orçamentária Anual.
+**Art. 69.** A Secretaria de Estado do Planejamento e Gestão - SEPLAG divulgará, através do seu site - www.seplag.pb.gov.br - as Leis de Diretrizes Orçamentárias e Orçamentária Anual.
 
 **Art. 70.** Esta Lei entra em vigor na data de sua publicação.
 
@@ -599,7 +599,7 @@ I - o pagamento de pessoas físicas, de cárter eventual, para conservação, re
 
 RAZÕES DO VETO
 
-A Lei Complementar 101, de 04.05.2000, em seu artigo 18, ao estabelecer os limites para a despesa total de pessoal, fixa o entendimento acerca dos gastos que devem ser considerados como despesa de pessoal, neles in- cluindo os dispêndios com cargos, funções e empregos, determinando que sejam contabilizados como "Outras Despesas de Pessoal" os valores dos contratos de terceirização de mão de obra que se refiram à substituição de servidores e empre- gados públicos. Constata-se que a disposição introduzida na lei de diretrizes orça- mentárias contraria as regras de finanças públicas contidas na Lei de Responsabi-, lidade Fiscal. Portanto, há contrariedade ao interesse público.
+A Lei Complementar 101, de 04.05.2000, em seu artigo 18, ao estabelecer os limites para a despesa total de pessoal, fixa o entendimento acerca dos gastos que devem ser considerados como despesa de pessoal, neles incluindo os dispêndios com cargos, funções e empregos, determinando que sejam contabilizados como "Outras Despesas de Pessoal" os valores dos contratos de terceirização de mão de obra que se refiram à substituição de servidores e empregados públicos. Constata-se que a disposição introduzida na lei de diretrizes orçamentárias contraria as regras de finanças públicas contidas na Lei de Responsabi-, lidade Fiscal. Portanto, há contrariedade ao interesse público.
 
 Anexo lU Melas prioritárias Ar!. 4"
 
@@ -1133,7 +1133,7 @@ es e em imunohematologia, sorologia e o 3
 
 ESTADO DA PARAÍBA
 
-1.1.85 Operações que destinem equipamentos didáticos, ICMS 104.500,00 109.202,50 114.116,61 científicos e medico-hospitalares ao MEC; 1.1.86 Operações com produtos classificados na NBM/SH ICMS 528.540,10 552.324,40 577.179.00 8412.80.00, 8413.81.00, 8419.19.10, 8501.31.20 e 8502.31.00' 1.1.87 Saí~as do ativo imob. e uso ou consumo da ICMS 83.453,70 87.209,12 91.133,53 EMBRAPA' 1.1.88 Diferencial de Alíquota na aquisição ativo ICMS 1.260.024,4 1.316.725,5 1.375.978,1 imobilizado e uso ou consumo. pela EMBRAPA; 3 2 7 1.1.89 Remessa de animais à EMBRAPA para ICMS 52.250,00 54.601,25 57.058,31 inseminação e inovulação' 1.1.90 Operações c/preservativos; ICMS 2.364.521,5 2.470.924,9 2.582.116,5 O 7 9 .. 1.91 Importação de equiq. médico- hospitalar por ICMS 1.237.896,5 1.293.601,8 1.351.813,9 clínica ou hospital que se comprometa a compensar o 5 9 8 beneficio conforme Droarama da Secretaria de Saúde" 1.1.92 VeIculos para deficientes físicos; ICMS 4.090.495.7 4.274.568,0 4.466.923,6 5 6 2 1.1.93 Mercadoria (Programa Fome Zero); ICMS 904.081,75 944.765.43 987.279,87 1.1.94 Medicamentos (Interferon); ICMS 125.180,55 130.813,67 136.700,29 1.1.95 Operações Internas com leite de cabra; ICMS 486.813,25 508.719,85 531.612,24 1.1.96 Medicamentos destinados a Adm. Pública; ICMS 764.992,25 799.416,90 835.390,66 1.1.97 Agua dessalinlzada envasada; ICMS 486.813,25 508.719,85 531.612,24 1.1.98 Fibra de sisal de produtor; ICMS 257.315,58 268.894,78 280.995,04 1.1.99 Medicamentos (vacinação gov. federal); ICMS 1.112.716.0 1.162.788,2. 1.215.113,6 O 2 9 1.1.100 Oleo diesel para embarcações pesqueiras; ICMS 904.081,75 944.765.43 987.279,87 1.1.101 Sai das internas de animais financiados pelo ICMS 417.268,50 436.045,58 455.667,63 PRONAF' 1.1.102 Saídas internas de bens para modernização ICMS 1.896.675,0 1.982.025,3 2.071.216,5 I portuárias' O 8 2 ~.1.103 Transferência de bens para o gasoduto Brasil ICMS 114.950,00 120.122,75 125.528,27 dolívla' 1.1.104 Sai das internas de mercadorias promovidas por ICMS 505.780,00 528.540,10 552.324,40 produtores rurais I~~ograma de Compra Direta Local de Agricultura Familiar' 1.1.105 Prestações internas de serviço de transporte ICMS 1.011.560,0 1.057.080,2 1.104.648.8 intermunicipal de cargas; O O 1 1.1.106 Operações de circulação de mercadorias - ICMS 379.335,00 396.405,08 414.243,30 Warrant Agropecuário - WA e Certificado de Depósito Agropecuário COA' 1.1.107 ~~iculos destinados a utilização como Táxi ICMS 4.046.240,0 4.228.320,8 4.418.595,2 aquisição' O O 4 1.1.108 Operações com reagentes qui micos, Kils ICMS 137.940,00 144.147,30 150.633,93 laboratoriais e equipamentos destinados a pesquisas envolvendo seres humanos' 1.1.109 Importação de máquinas e equipamentos por ICMS 287.375,00 300.306,88 313.820.68 empresa concessioná ria da prestação de serviços públicos de radio difusão sonora e de sons e imagens de recepção livre e gratuita' 1.1.110 Saidas de reagentes destinadas • 6rgão ou entidade da Adm. Pública, suas Autarquias e Fundações; ICMS 52.250,00 54.601,25 57.058,31
+1.1.85 Operações que destinem equipamentos didáticos, ICMS 104.500,00 109.202,50 114.116,61 científicos e medico-hospitalares ao MEC; 1.1.86 Operações com produtos classificados na NBM/SH ICMS 528.540,10 552.324,40 577.179.00 8412.80.00, 8413.81.00, 8419.19.10, 8501.31.20 e 8502.31.00' 1.1.87 Saí~as do ativo imob. e uso ou consumo da ICMS 83.453,70 87.209,12 91.133,53 EMBRAPA' 1.1.88 Diferencial de Alíquota na aquisição ativo ICMS 1.260.024,4 1.316.725,5 1.375.978,1 imobilizado e uso ou consumo. pela EMBRAPA; 3 2 7 1.1.89 Remessa de animais à EMBRAPA para ICMS 52.250,00 54.601,25 57.058,31 inseminação e inovulação' 1.1.90 Operações c/preservativos; ICMS 2.364.521,5 2.470.924,9 2.582.116,5 O 7 9 .. 1.91 Importação de equiq. médico-hospitalar por ICMS 1.237.896,5 1.293.601,8 1.351.813,9 clínica ou hospital que se comprometa a compensar o 5 9 8 beneficio conforme Droarama da Secretaria de Saúde" 1.1.92 VeIculos para deficientes físicos; ICMS 4.090.495.7 4.274.568,0 4.466.923,6 5 6 2 1.1.93 Mercadoria (Programa Fome Zero); ICMS 904.081,75 944.765.43 987.279,87 1.1.94 Medicamentos (Interferon); ICMS 125.180,55 130.813,67 136.700,29 1.1.95 Operações Internas com leite de cabra; ICMS 486.813,25 508.719,85 531.612,24 1.1.96 Medicamentos destinados a Adm. Pública; ICMS 764.992,25 799.416,90 835.390,66 1.1.97 Agua dessalinlzada envasada; ICMS 486.813,25 508.719,85 531.612,24 1.1.98 Fibra de sisal de produtor; ICMS 257.315,58 268.894,78 280.995,04 1.1.99 Medicamentos (vacinação gov. federal); ICMS 1.112.716.0 1.162.788,2. 1.215.113,6 O 2 9 1.1.100 Oleo diesel para embarcações pesqueiras; ICMS 904.081,75 944.765.43 987.279,87 1.1.101 Sai das internas de animais financiados pelo ICMS 417.268,50 436.045,58 455.667,63 PRONAF' 1.1.102 Saídas internas de bens para modernização ICMS 1.896.675,0 1.982.025,3 2.071.216,5 I portuárias' O 8 2 ~.1.103 Transferência de bens para o gasoduto Brasil ICMS 114.950,00 120.122,75 125.528,27 dolívla' 1.1.104 Sai das internas de mercadorias promovidas por ICMS 505.780,00 528.540,10 552.324,40 produtores rurais I~~ograma de Compra Direta Local de Agricultura Familiar' 1.1.105 Prestações internas de serviço de transporte ICMS 1.011.560,0 1.057.080,2 1.104.648.8 intermunicipal de cargas; O O 1 1.1.106 Operações de circulação de mercadorias - ICMS 379.335,00 396.405,08 414.243,30 Warrant Agropecuário - WA e Certificado de Depósito Agropecuário COA' 1.1.107 ~~iculos destinados a utilização como Táxi ICMS 4.046.240,0 4.228.320,8 4.418.595,2 aquisição' O O 4 1.1.108 Operações com reagentes qui micos, Kils ICMS 137.940,00 144.147,30 150.633,93 laboratoriais e equipamentos destinados a pesquisas envolvendo seres humanos' 1.1.109 Importação de máquinas e equipamentos por ICMS 287.375,00 300.306,88 313.820.68 empresa concessioná ria da prestação de serviços públicos de radio difusão sonora e de sons e imagens de recepção livre e gratuita' 1.1.110 Saidas de reagentes destinadas • 6rgão ou entidade da Adm. Pública, suas Autarquias e Fundações; ICMS 52.250,00 54.601,25 57.058,31
 
 ESTADO DA PARAÍBA
 

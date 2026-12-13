@@ -227,9 +227,9 @@ FORNECER ALIMENTAÇÃO PARA 21.001.03.421.1242.2893 3390 0213 1.800.000,00 POPUL
 
 TOTAL R$ 17.752.668,17
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 24/09/2018, às 19:07, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3121385 e o código CRC DC3638CD.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3121385 e o código CRC DC3638CD.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.330365/2018-53 SEI nº 3121385
 

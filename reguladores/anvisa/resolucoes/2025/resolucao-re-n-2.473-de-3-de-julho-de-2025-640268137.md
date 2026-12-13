@@ -417,7 +417,7 @@ MAGLUMI T4 (CLIA)
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0862303257
 
-MAGLUMI CEA (CLIA)
+MAGLUMI™ CEA (CLIA)
 
 25351.646804/2018-38 / 80102512156
 
@@ -429,25 +429,25 @@ MAGLUMI CRP (CLIA)
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0862300258
 
-MAGLUMI CA 125 (CLIA)
+MAGLUMI™ CA 125 (CLIA)
 
 25351.738859/2018-73 / 80102512188
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0862209251
 
-MAGLUMI CA 72-4 (CLIA)
+MAGLUMI™ CA 72-4 (CLIA)
 
 25351.657213/2018-96 / 80102512161
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0862233259
 
-MAGLUMI CA 19-9 (CLIA)
+MAGLUMI™ CA 19-9 (CLIA)
 
 25351.738924/2018-61 / 80102512189
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0862205255
 
-MAGLUMI CA 15-3 (CLIA)
+MAGLUMI™ CA 15-3 (CLIA)
 
 25351.657211/2018-05 / 80102512158
 
@@ -501,7 +501,7 @@ MAGLUMI GAD65 (CLIA)
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0862744253
 
-MAGLUMI PSA Total (CLIA)
+MAGLUMI™ PSA Total (CLIA)
 
 25351.646783/2018-51 / 80102512155
 

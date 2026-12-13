@@ -23,13 +23,13 @@ Autoriza a conceder pensão especial a viúva e filhos menores do ex-serven tuá
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - Fica o Governado r do Estado autorizad o a conceder a D. Severina Morais de Lucena, viúva do Ex-Servid or da Jus- tiça Luiz Galvão de Lucena, falecido no cargo de Depositár io Público, bem como aos seus filhos menores, pensão mensal no valor correspon - dente ao Depositár io Público, Código PJ-STAE - 206, 1ª Entrância .
+**Art. 10** - Fica o Governado r do Estado autorizad o a conceder a D. Severina Morais de Lucena, viúva do Ex-Servid or da Justiça Luiz Galvão de Lucena, falecido no cargo de Depositár io Público, bem como aos seus filhos menores, pensão mensal no valor correspon - dente ao Depositár io Público, Código PJ-STAE - 206, 1ª Entrância .
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua p~ blicação.
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de abril de 1990; 1020 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de abril de 1990; 1020 da Proclamaç ão da República .
 
 TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

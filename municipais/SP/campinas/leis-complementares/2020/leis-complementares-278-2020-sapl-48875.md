@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/48875"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48875/48875_texto_integral.pdf"
 sha256_fonte: "956b189e406c221be5cc5f361e6f5ef072a8f78a299daf309045c9bce9d4fc74"
-sha256_texto: "0e96d8085d51842d90958e96fdf3592ccdfcbb29cfa4bb576eb06342df246933"
+sha256_texto: "3ee17241616a9b151dc61f5be79e36f13bf2ccf01eb333a72adfff02fc440d32"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 1º** Fica alterado o art. 1º da Lei Complementar nº 133, de 23 de dezembro de 2015, que passa a vigorar com a seguinte redação:
 
-"Art. 1º Fica o Poder Executivo Municipal autorizado a alienar, mediante licitação, um prédio sob nº 54 pela Rua Malaquias Ghirlanda, edificado no lote 05 da Quadra 25 do loteamento Parque Industrial, de propriedade da Municipalidade, com área a seguir descrita e caracterizada: 'na frente pelo alinhamento da Rua Malaquias Ghirlanda (antiga Rua 22), mede 9,85m com AZ 46°13'11", do lado direito confrontando com o terreno do prédio nº 64 pela Rua Malaquias Ghirlanda (lote 04) de propriedade de José Clemente Penhalbel e Lucy Maria Gagliardi Penhalbel, mede 32,35m com AZ 135°38'50"; do lado esquerdo com o terreno do prédio nº 36/40 pela Rua Malaquias Ghirlanda (lote 06) de propriedade de Otavio Aoki, mede 32,34m com AZ 315°57'57"; e pelos fundos confronta com o terreno do prédio nº 174 pela Rua Manoel Francisco Monteiro (antiga Rua 25) (lote 15) de propriedade de João Bemes e Outros, mede 10,03m com AZ 226°15'22", encerrando a área de 321,51m², conforme Certidão Descritiva emitida em 24/06/2019 e Certidão Gráfi ca nº A4-1638, elaborados pela Secretaria Municipal de Planejamento e Urbanismo da Prefeitura Municipal de Campinas - protocolo 2012/10/36575'." (NR)
+"Art. 1º Fica o Poder Executivo Municipal autorizado a alienar, mediante licitação, um prédio sob nº 54 pela Rua Malaquias Ghirlanda, edificado no lote 05 da Quadra 25 do loteamento Parque Industrial, de propriedade da Municipalidade, com área a seguir descrita e caracterizada: 'na frente pelo alinhamento da Rua Malaquias Ghirlanda (antiga Rua 22), mede 9,85m com AZ 46°13'11", do lado direito confrontando com o terreno do prédio nº 64 pela Rua Malaquias Ghirlanda (lote 04) de propriedade de José Clemente Penhalbel e Lucy Maria Gagliardi Penhalbel, mede 32,35m com AZ 135°38'50"; do lado esquerdo com o terreno do prédio nº 36/40 pela Rua Malaquias Ghirlanda (lote 06) de propriedade de Otavio Aoki, mede 32,34m com AZ 315°57'57"; e pelos fundos confronta com o terreno do prédio nº 174 pela Rua Manoel Francisco Monteiro (antiga Rua 25) (lote 15) de propriedade de João Bemes e Outros, mede 10,03m com AZ 226°15'22", encerrando a área de 321,51m², conforme Certidão Descritiva emitida em 24/06/2019 e Certidão Gráfica nº A4-1638, elaborados pela Secretaria Municipal de Planejamento e Urbanismo da Prefeitura Municipal de Campinas - protocolo 2012/10/36575'." (NR)
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

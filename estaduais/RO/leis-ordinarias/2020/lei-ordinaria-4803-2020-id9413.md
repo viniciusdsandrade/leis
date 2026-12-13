@@ -39,9 +39,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 11.025.26.782.2106.1386 REALIZAR INFRAESTRUTURA DA MALHA VIÁRIA TOTAL R$ 19.675.674,13
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012234013 e o código CRC A0D5BBA8.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012234013 e o código CRC A0D5BBA8.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.173259/2020-23 SEI nº 0012234013
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138862
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138862/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138862"
-sha256_texto: "8e2e4f881baf002f2ad150e0af76a3ed7fcb0d5217f62938b75b67d7741c6b47"
+sha256_texto: "b5e6d8b4b4bdcdbec5fd49cb795c62c166ae96bcbca598c3341737f73d489d40"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 167, de 20 de junho de 2024
@@ -83,7 +83,7 @@ III - colocação à disposição da empresa contratante, a cessão do trabalhad
 
 **§ 2º** A caracterização da cessão de mão de obra independe da existência de poder de gerência ou direção do tomador do serviço sobre os trabalhadores colocados à sua disposição. (Solução de Consulta Interna Cosit nº 4, de 28 de maio de 2021)
 
-15. Com base nos critérios definidos no referido art. 108 da IN RFB nº 2.110, de 2022, constata- se que os serviços objeto da consulta subsomem-se na hipótese descritiva de cessão de mão de obra, haja vista os trabalhadores serem colocados à disposição da contratante, ocorrerem fora das dependências da contratada (consulente) e os serviços serem de natureza contínua. 16. Vale ressaltar que o fato de a contratante ser instituída sob personalidade jurídica de autarquia de direito público não constitui impedimento à obrigatoriedade de aplicação da retenção
+15. Com base nos critérios definidos no referido art. 108 da IN RFB nº 2.110, de 2022, constata-se que os serviços objeto da consulta subsomem-se na hipótese descritiva de cessão de mão de obra, haja vista os trabalhadores serem colocados à disposição da contratante, ocorrerem fora das dependências da contratada (consulente) e os serviços serem de natureza contínua. 16. Vale ressaltar que o fato de a contratante ser instituída sob personalidade jurídica de autarquia de direito público não constitui impedimento à obrigatoriedade de aplicação da retenção
 
 da Contribuição Social Previdenciária, conforme previsto no art. 205 da IN RFB nº 2.110, de 2022, a seguir reproduzido:
 

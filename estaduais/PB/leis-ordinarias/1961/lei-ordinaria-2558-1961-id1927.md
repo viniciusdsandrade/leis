@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Dª Maria do Carmo Vasconcelos, viúva do ex-funcionário José Joa quim de Vasconcelos, uma pensão mensal de 0$ 5.000,00 (cinco m11 cruzeiros).
 
-**Art. 2º** - Para fazer face ao cumprimento da presente Lei, no corrente exercício, fica o Chefe do Executivo Estadual autori- zado a abrir, pela Secretaria das Finanças, o crédito especial de Cr$ 30.000,00 (trinta mil cruzeiros).
+**Art. 2º** - Para fazer face ao cumprimento da presente Lei, no corrente exercício, fica o Chefe do Executivo Estadual autorizado a abrir, pela Secretaria das Finanças, o crédito especial de Cr$ 30.000,00 (trinta mil cruzeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de motembro de 1961; 72º da Proclamação de República орн
 

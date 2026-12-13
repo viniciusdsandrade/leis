@@ -17,17 +17,17 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.609 , de 30 de junho de 19 92
 
-Reconhe ce de Utilidad e Pública o Ins- tituto Evangél ico Batista de Ação so- cial, e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública o Instituto Evangél ico Batista de Ação social, e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-**Art. 10** - Fica reconhec ido de Utilidad e Pública o Ins tituto Evangél ico Batista de Ação Social, com sede e foro no Municí- pio de João Pessoa, neste Estado.
+**Art. 10** - Fica reconhec ido de Utilidad e Pública o Ins tituto Evangél ico Batista de Ação Social, com sede e foro no Município de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação .
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
 
 **Art. 30** - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 30 de junho de 1992; 1040 da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 30 de junho de 1992; 1040 da Proclama ção da Repúbli ca.
 
 \_\_,{ .· / ) ·.~ . /'l~/~~ ~~ALDO CU~HA LIMA GOVERNADOR
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 2.992 , de 4 de de 19 63 Abril Abre crédito especi- al para o fim que específica.
+LEI N.° 2.992 , de 4 de de 19 63 Abril Abre crédito especial para o fim que específica.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

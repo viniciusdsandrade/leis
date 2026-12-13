@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.2°** - Não ocorrendo o início da obra da construção da Sede referida no período de 02 (dois) anos, a partir da data de efeti vação, o terreno reverterá ao patrimônio do Estado.
 
-**Art. 3°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de novembro de 1980; 92° da Proclamação da República. Tan ( Tarcísio de Miranda Burity ) GOYERNADOR ( клані возвий a dus чали Gadelha SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 3°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de novembro de 1980; 92° da Proclamação da República. Tan ( Tarcísio de Miranda Burity ) GOYERNADOR ( клані возвий a dus чали Gadelha SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUEL CADO RETIL DESTA LATA Em 221-11 : 80 alliana

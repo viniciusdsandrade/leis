@@ -54,5 +54,3 @@ COHAB-Acre................................................ Ncr$ 49.900,00
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

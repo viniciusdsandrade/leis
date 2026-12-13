@@ -192,7 +192,7 @@ Cartucho com Agulhas Descartáveis para tatuagem
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 DERMILON PELÍCULA PROTETORA - LENÇO UMEDECIDO
 
@@ -506,7 +506,7 @@ PLEXR
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 
@@ -524,7 +524,7 @@ Heartmate 3 - Sistema de Assistência Ventricular Esquerda
 
 80219 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de componentes em sistema / 1643153242
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 

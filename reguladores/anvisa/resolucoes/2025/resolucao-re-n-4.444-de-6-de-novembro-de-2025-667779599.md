@@ -339,13 +339,13 @@ Familia de aparelho auditivo retroauricular Sonic Radiant SE
 
 CORDIS MEDICAL BRASIL LTDA / 27.548.227/0001-22
 
-DISPOSITIVO DE ENCERRAMENTO VASCULAR MYNX CONTROL
+DISPOSITIVO DE ENCERRAMENTO VASCULAR MYNX CONTROL™
 
 25351.102620/2023-28 / 81576620003
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 1448914256
 
-DISPOSITIVO DE ENCERRAMENTO VASCULAR MYNX CONTROL
+DISPOSITIVO DE ENCERRAMENTO VASCULAR MYNX CONTROL™
 
 25351.102620/2023-28 / 81576620003
 
@@ -405,13 +405,13 @@ Famíília de Frascos de Hemocultura Automatizados EBD
 
 ECOMED COMERCIO DE PRODUTOS MEDICOS LTDA / 29.992.682/0001-48
 
-Cânula Endocavitária Vitro PRO
+Cânula Endocavitária Vitro PRO™
 
 25351.338295/2024-11 / 10337850149
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1189039257
 
-Capa Cobertura para Sonda Envision
+Capa Cobertura para Sonda Envision™
 
 25351.439038/2024-03 / 10337850150
 
@@ -579,7 +579,7 @@ Cateter balão endoscópico biliar Jiuhong Medical
 
 ICU MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-Agulha de Bloqueio de Nervo Periférico EchoGlo Injeção única
+Agulha de Bloqueio de Nervo Periférico EchoGlo™ Injeção única
 
 25351.367467/2019-04 / 80228990157
 
@@ -591,7 +591,7 @@ TRANSDUTORES DE PRESSÃO DESCARTÁVEIS TRANSTAR
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 1208885251
 
-Agulha de Bloqueio de Nervo Periférico EchoGlo Injeção única
+Agulha de Bloqueio de Nervo Periférico EchoGlo™ Injeção única
 
 25351.367467/2019-04 / 80228990157
 

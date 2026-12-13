@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7613"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7613/7613_texto_integral.pdf"
 sha256_fonte: "47c7987be553373214da5bc7ebbf20647ea56780eb029b4e1db3d94fb8f821ad"
-sha256_texto: "4d1708975e86fa256d8fa23582baa778284200825e18ffee0c1ea23f0f3ecd01"
+sha256_texto: "c5836dff637859839d75f727f19ffe824bf88db478acaedcf12daa1935165beb"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.187 DE 27 DE DEZEMBRO DE 2004 DENOMINA PRAÇA WELLINGTON ROBERTO COE
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Wellington Roberto Coelho, a Praça 02 do arruamento e loteamento Jardim Petrópolis continuação, perimetrada pelas Ruas 10, Joaquim Vieira, João Cachiné e gleba 165 de Nicola Mariottini.
+**Art. 1º** - Fica denominada Praça Wellington Roberto Coelho, a Praça 02 do arruamento e loteamento Jardim Petrópolis continuação, perimetrada pelas Ruas 10, Joaquim Vieira, João Cachiné e gleba 165 de Nicola Mariottini.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 27 de dezembro de 2004 IZALENE TIENE
 

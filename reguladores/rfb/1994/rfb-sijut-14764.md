@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/14764/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/14764/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "14764"
-sha256_texto: "66651cc846f520823cf21a814305953899ad0456acaf8b62ff4af11b2065710a"
+sha256_texto: "a876b0d4792687a2a6b7a356ffcede3d9c388f41df0175461f9b2d2bd9f10468"
 baixado_em: "2026-10-21"
 ---
 # Instrução Normativa SRF nº 114, de 27 de dezembro de 1994
@@ -33,7 +33,7 @@ II - ...
 
 III - o valor das mercadorias armazenadas em Entreposto Industrial, Depósito Especial Alfandegado - DEA, Depósito Aduaneiro de Distribuição - DAD, deposito de uso privado localizado no EIZOF e outros recintos alfandegados de uso privativo:
 
-a) quando da importação de mercadorias, após desem- baraço aduaneiro para adminssão e armazenamento no recinto
+a) quando da importação de mercadorias, após desembaraço aduaneiro para adminssão e armazenamento no recinto
 
 ........................................................................ 15%
 

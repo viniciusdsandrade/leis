@@ -514,7 +514,7 @@ DENISE PIRES DE CARVALHO
 | França | Valbonne | Provence-Alpes-Cote d´Azur |
 | França | Valence | Region Rhone-Alpes |
 | França | Valenciennes | Region Nord-Pas-de-Calais |
-| França | Vanduvre-lès-Nancy | Region Lorraine |
+| França | Vandœuvre-lès-Nancy | Region Lorraine |
 | França | Velizy-Villacoublay | Ile-de-France |
 | França | Venette | Region Picardie |
 | França | Venissieux | Region Rhone-Alpes |

@@ -17,7 +17,7 @@ baixado_em: 2026-10-21
 
 PORTARIA Nº 798, DE 16 DE OUTUBRO DE 2019
 
-O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE MINERAÇÃO, no uso das atribuições que lhe foram conferidas pelo art. 8º do Regimento Interno da ANM, aprovado pela Resolução nº 02, de 12 de dezembro de 2018, publicada no Diário Oﬁcial da União de 14 de dezembro de 2018, e com base na Portaria MME nº 20, de 11 de janeiro de 2019, resolve:
+O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE MINERAÇÃO, no uso das atribuições que lhe foram conferidas pelo art. 8º do Regimento Interno da ANM, aprovado pela Resolução nº 02, de 12 de dezembro de 2018, publicada no Diário Oficial da União de 14 de dezembro de 2018, e com base na Portaria MME nº 20, de 11 de janeiro de 2019, resolve:
 
 **Art. 1º.** Criar a Comissão de Instalação do Conselho Setorial da Mineração, que terá como finalidade a interlocução entre a ANM e as entidades representativas do setor mineral, para definição das regras e elaboração do estatuto do Conselho Setorial da Mineração.
 

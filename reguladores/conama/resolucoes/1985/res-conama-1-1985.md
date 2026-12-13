@@ -20,7 +20,7 @@ Dispõe sobre a suspensão da concessão de licença para a implantação de nov
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o item III, do artigo 71, de seu Regimento Interno, resolve:
 
-Determinar que a Secretaria Especial do Meio Ambiente169 e os órgãos estaduais do Mato Grosso e do Mato Grosso do Sul, responsáveis pelo meio ambiente, suspendam a concessão de licença para a implantação de novas destilarias de álcool nas bacias hidro- gráficas localizadas no Pantanal Matogrossense, até que o plenário do Conselho Nacional do Meio Ambiente se posicione conclusivamente sobre o assunto.
+Determinar que a Secretaria Especial do Meio Ambiente169 e os órgãos estaduais do Mato Grosso e do Mato Grosso do Sul, responsáveis pelo meio ambiente, suspendam a concessão de licença para a implantação de novas destilarias de álcool nas bacias hidrográficas localizadas no Pantanal Matogrossense, até que o plenário do Conselho Nacional do Meio Ambiente se posicione conclusivamente sobre o assunto.
 
 PAULO NOGUEIRA NETO – Presidente do Conselho
 
@@ -28,4 +28,4 @@ NOTA: Publicado no Boletim de Serviço nº 956, de 22/03/85, do Ministério do I
 
 Este texto não substitui o publicado no Boletim de Serviço no 2 do MDU, de 3 de maio de 1985.
 
-169 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recur- sos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.
+169 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.

@@ -21,7 +21,7 @@ LEI N.1.322, de 11 de novembro de 19 55 Autoriza a abertura do crédito especial
 
 O Governador do Estado da Paralba: Paço saber que o Poder Iegislativo decreta e eu crociono : seminte Iei:
 
-**Art. 10** - Fica o Podor Executivo putorizado a abrir o crédito especiel deồại 200.000,00 (trezentes mil cruzei- ros), pera prosseguimento da construção do edifício da Faculda- de de Filosofia.
+**Art. 10** - Fica o Podor Executivo putorizado a abrir o crédito especiel deồại 200.000,00 (trezentes mil cruzeiros), pera prosseguimento da construção do edifício da Faculdade de Filosofia.
 
 **Art. 29** - Revoram-se as disposicões em contrá 10 • Palácio do Govôrno do Estado da Poraíba, em João Fossos, 11 de novorbro de 1955, 678 da Proclamação da Repú plica. Santao l
 

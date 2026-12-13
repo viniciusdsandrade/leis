@@ -21,7 +21,7 @@ LEI N.° 2.996 , de 10 de Autoriza o Govêrno do Estado a abrir o crédito espec
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédi to especial de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), para aquisição da propriedade Vilu, na zona suburbana da cidade de Soledade, destina- do a um Pôsto de Monta de Animais.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédi to especial de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), para aquisição da propriedade Vilu, na zona suburbana da cidade de Soledade, destinado a um Pôsto de Monta de Animais.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 759 da Proclamação da Republica. eą15
 

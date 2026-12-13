@@ -46,17 +46,3 @@ Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Le
 Governador
 
 Publicada no Suplemento do DOE do dia 7/7/2023.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-**PALÁCIO REPÚBLICA DOS PALMARES**
-
-Rua Cincinato Pinto s/n – Centro – Maceió/AL – CEP 57020-050
-
-Tel: 0\*\* 82 3315-2004 – FAX : 0\*\* 82 3315-2002
-
-ROD E:01101.0000002079/2023

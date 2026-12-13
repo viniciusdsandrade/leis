@@ -26,9 +26,9 @@ Financiamento com prazo percentual aplicavel equalizavel: (% ao ano)
 
 de 1 ano 2,0 acima de 1 e ate 2 anos 2,2 acima de 2 e ate 3 anos 2,4 acima de 3 e ate 4 anos 2,6 acima de 4 e ate 5 anos 2,8 acima de 5 e ate 6 anos 3,0 acima de 6 e ate 7 anos 3,2 acima de 7 e ate 8 anos 3,4 acima de 8 e ate 9 anos 3,6 acima de 9 e ate 10 anos 3,8
 
-2. Os percentuais indicados acima serao avaliados perio- dicamente, pelo menos uma vez a cada semestre.
+2. Os percentuais indicados acima serao avaliados periodicamente, pelo menos uma vez a cada semestre.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 4. Fica revogada a Carta-Circular n. 2.274, de 15.05.92.
 

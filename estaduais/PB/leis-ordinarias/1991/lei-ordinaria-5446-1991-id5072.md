@@ -17,17 +17,17 @@ GOV~RNO DA PARAISA
 
 LEI N.º 5.446 , de 2s de agosto de 19 91
 
-Dá nova redação ao artigo 24 do Código de Organização Judiciária, cria cargos e dá outras providên- cias.
+Dá nova redação ao artigo 24 do Código de Organização Judiciária, cria cargos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e eu
 
 sanciono a seguinte Lei:
 
-Art. lQ - O art. 24 do Código de Organização Judi- ciária do Estado da Paraíba (Resolução 1/75) passa a ter a seguinte redação:
+Art. lQ - O art. 24 do Código de Organização Judiciária do Estado da Paraíba (Resolução 1/75) passa a ter a seguinte redação:
 
-"Art. 24 - A Corregedoria de Justiça, órgão de fis- calização, disciplina e orientação administrativa, com jurisdição em todo Estado e sede na Capital, será exercida por um Desembarga- dor, com título de Corregedor, auxiliado por quatro Juizes Correge- dores de 3<1 entrância, respeitadas as situações existentes".
+"Art. 24 - A Corregedoria de Justiça, órgão de fiscalização, disciplina e orientação administrativa, com jurisdição em todo Estado e sede na Capital, será exercida por um Desembargador, com título de Corregedor, auxiliado por quatro Juizes Corregedores de 3<1 entrância, respeitadas as situações existentes".
 
-Art. 2Q - São criadas dois cargos de Juiz Substitu- tos da 3<1 entrância, símbolo PJ-2.
+Art. 2Q - São criadas dois cargos de Juiz Substitutos da 3<1 entrância, símbolo PJ-2.
 
 Art. 3Q - Ficam transformados os cargos de Juizes Substitutos das Comarcas de João Pessoa e Campina Grande, em Juizes Substitutos da 3<1 entrância, símbolo PJ-2, respeitados os direitos dos seus atuais ocupantes.
 

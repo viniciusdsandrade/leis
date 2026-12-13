@@ -356,5 +356,3 @@ baixado_em: 2026-10-13
 01 - Aparelho de ar condicionado 18.000 BTU, em precário estado de conservação.
 
 02 - 15 aparelhos telefônicos, em precário estado de conservação.
-
-SEITE \\\*Arabisch 7

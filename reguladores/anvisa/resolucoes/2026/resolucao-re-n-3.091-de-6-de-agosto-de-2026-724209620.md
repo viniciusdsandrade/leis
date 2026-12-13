@@ -794,7 +794,7 @@ PRG Barrier Coat
 
 SIRONA DENTAL COMÉRCIO DE PRODUTOS E SISTEMAS ODONTOLÓGICOS LTDA. / 12.483.930/0001-22
 
-Limas ProTaper Ultimate Rotatórias
+Limas ProTaper Ultimate™ Rotatórias
 
 25351.007936/2021-45 / 80745400043
 

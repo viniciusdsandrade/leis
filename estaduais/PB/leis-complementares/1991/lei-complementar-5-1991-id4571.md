@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR NO 05 de 08 de janeiro de 1991
 
-Define a isonomia de vencimentos existente entre os membros do Ministé- rio Público e os Procuradores do Esta- do.
+Define a isonomia de vencimentos existente entre os membros do Ministério Público e os Procuradores do Estado.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - A isonomia de vencimentos prevista nos Artigos 32, Parágrafo Onico, e 136, inciso VII, da Constituição do Esta- do, no que tange à correspondência entre as carreiras do Ministério Pú- blico e da Procuradoria-Geral do Estado, se expressa na perfeita equiva- lência de simbolos e correspondente remuneração dos cargos assemelhados, consoante o detalhamento do quadro seguinte:
+Art. lo - A isonomia de vencimentos prevista nos Artigos 32, Parágrafo Onico, e 136, inciso VII, da Constituição do Estado, no que tange à correspondência entre as carreiras do Ministério Público e da Procuradoria-Geral do Estado, se expressa na perfeita equivalência de simbolos e correspondente remuneração dos cargos assemelhados, consoante o detalhamento do quadro seguinte:
 
 CARGOS DO MINISTtRIO POBLICO CARGOS DA PROCURADORIA-GERAL DO ESTADO
 

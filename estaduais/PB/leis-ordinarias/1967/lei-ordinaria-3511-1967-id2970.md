@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3511 , de 28 de DEZEMBRO de 19 67 Reconhece de utilidade pu- blica a Organização das Voluntarias - Nucleo de Sape.
+LEI N. 3511 , de 28 de DEZEMBRO de 19 67 Reconhece de utilidade publica a Organização das Voluntarias - Nucleo de Sape.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-art. 10 - Fica reconhecida de utilidade pública a Orga- nização das Voluntários - Núcleo do Sapó.
+art. 10 - Fica reconhecida de utilidade pública a Organização das Voluntários - Núcleo do Sapó.
 
 art. 28 - Esto lei entrarí en vigor na data de sua pu - blicação, revogados as disposições em contrário. Palácio do Govôro do Estado da Faraíba, em João Fessoa, 28 de dezembro de 1967; 798 da Proclamação da RepúbIca.
 

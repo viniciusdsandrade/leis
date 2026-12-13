@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 CAPfTULO I Das Disposições Gerais
 
-Art. lO - Fica instituída a Taxa Judiciária pela utili- zação dos serviços judiciais, assim considerados aqueles prestados pe- los órgãos do Poder Judiciário no exercício de sua competência.
+Art. lO - Fica instituída a Taxa Judiciária pela utilização dos serviços judiciais, assim considerados aqueles prestados pelos órgãos do Poder Judiciário no exercício de sua competência.
 
 CAPfTULO II
 
@@ -115,9 +115,9 @@ I - de ordin ário, antes da distri buiçã o do
 
 feito ou despac ho do pedido inicia l ou da reconv enção ;
 
-II - nos inven tários , arrola mento , separa çoes iudic iais e divórc ios por mútuo conse ntime nto, a final, junta- mente com a conta de custa s;
+II - nos inven tários , arrola mento , separa çoes iudic iais e divórc ios por mútuo conse ntime nto, a final, juntamente com a conta de custa s;
 
-III - nas ações propo stas por benef iciári o da ju~ tiça qratu ita ou pela União , Estad os, Munic ípios e demai s en- tidade s de Direi to Públic o Intern o, a final, pelo réu, se ven- cido, mesmo em parte.
+III - nas ações propo stas por benef iciári o da ju~ tiça qratu ita ou pela União , Estad os, Munic ípios e demai s entidade s de Direi to Públic o Intern o, a final, pelo réu, se vencido, mesmo em parte.
 
 Parág rafo único - Nas ações conde natóri as ou , quando for iulqad a proced ente a impug nação ao valor da causa havend o resídu o, a compl ementa ção será efetua da no final.
 
@@ -129,31 +129,31 @@ Da Fiscalização
 
 **Art. 10** - A fiscalização da Taxa Judiciária em autos e papéis que tramitarem na esfera judiciária compete, de ordinário, ao Juiz do feito e à Corregedoria da Justiça.
 
-**Art. 11** - Nenhum Juiz ou Tribunal poderá despa- char petições iniciais ou reconvenção, dar andamento aos fei- tos ou proferir sentenças em autos sujeitos à Taxa Judiciária sem que deles conste o respectivo pagamento.
+**Art. 11** - Nenhum Juiz ou Tribunal poderá despachar petições iniciais ou reconvenção, dar andamento aos feitos ou proferir sentenças em autos sujeitos à Taxa Judiciária sem que deles conste o respectivo pagamento.
 
 **Art. 12** - Nenhum serventuário da Justiça poderá
 
-distribuir papéis, tirar mandados iniciais, dar andamento a re convencões ou fazer conclusões de autos para sentença defini- tiva ou interlocutória em autos sujeitos à Taxa Judiciária sem que esta tenha sido paga.
+distribuir papéis, tirar mandados iniciais, dar andamento a re convencões ou fazer conclusões de autos para sentença definitiva ou interlocutória em autos sujeitos à Taxa Judiciária sem que esta tenha sido paga.
 
-**Art. 13** - O Relator do feito, em segunda ins- tância, quando lhe for presente algum processo em que a taxa devida não tenha sido paga, providenciará, antes de qualquer outra diligência e da revisão para julgamento, a determinação do efetivo pagamento.
+**Art. 13** - O Relator do feito, em segunda instância, quando lhe for presente algum processo em que a taxa devida não tenha sido paga, providenciará, antes de qualquer outra diligência e da revisão para julgamento, a determinação do efetivo pagamento.
 
 CAPITULO X
 
 Das Penalidades
 
-**Art. 14** - Apurando-se a falta de recolhimento ou pagamento insuficiente da taxa, a importância devida sera cobrada acrescida da correção monetária do tributo devido, com multa de 100% (cem por cento), juntamente com a conta de cus- tas.
+**Art. 14** - Apurando-se a falta de recolhimento ou pagamento insuficiente da taxa, a importância devida sera cobrada acrescida da correção monetária do tributo devido, com multa de 100% (cem por cento), juntamente com a conta de custas.
 
 CAPITULO XI
 
 Das Disposições Finais
 
-**Art. 15** - Fica o Chefe do Poder Judiciário au- torizado a baixar normas regulamentares desta Lei.
+**Art. 15** - Fica o Chefe do Poder Judiciário autorizado a baixar normas regulamentares desta Lei.
 
 li GOVERNO 00 ESTAOO OA PARAISA -5-
 
 **Art. 16** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 17** - Revogam-se as disposições em contrá- rio.
+**Art. 17** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 24 de janeiro de 1990; 102Q da Proclamação da República.
 

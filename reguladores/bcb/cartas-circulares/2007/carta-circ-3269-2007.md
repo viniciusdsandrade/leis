@@ -92,7 +92,7 @@ VII - o subtítulo 3.0.9.73.07-3 no 30.9.8.40.07-1;
 
 VIII - o subtítulo 4.9.9.95.05-9 no 40.9.1.05.00-1.
 
-7. Ficam incluídos na Tabela de Classificação de Ativos de que trata o art. 2º, § 1º, do Regu-lamento anexo IV à Resolução 2.099, de 17 de agosto de 1994, e alterações posteriores, os seguintes sub-
+7. Ficam incluídos na Tabela de Classificação de Ativos de que trata o art. 2º, § 1º, do Regulamento anexo IV à Resolução 2.099, de 17 de agosto de 1994, e alterações posteriores, os seguintes sub-
 
 títulos do Cosif:
 

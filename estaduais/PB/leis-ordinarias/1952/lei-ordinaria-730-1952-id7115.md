@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 30 - Autoriza o Governo do Estado a ad- quirir uma ambulancia para servir ao Posto Médico e ao Posto de Puericultura de Umbu - zeiro• O GOVEREADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legialativo decreta e eu parcioro a seguinte Lei:
+- 30 - Autoriza o Governo do Estado a adquirir uma ambulancia para servir ao Posto Médico e ao Posto de Puericultura de Umbu - zeiro• O GOVEREADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legialativo decreta e eu parcioro a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrro do Estado autoriza- do n adiuirir uma ambulâncis para servir ao Posto Médico e no Posto de Puericultura de Umbuzeiro.
+**Art. 1º** - Fica o Govêrro do Estado autorizado n adiuirir uma ambulâncis para servir ao Posto Médico e no Posto de Puericultura de Umbuzeiro.
 
-**Art. 29** - Para ocorrer an despesas criadas - pela presente Lei, fica o Govêrro do Estado autorizado a abrir um cré- dito especial de (r$ 150.000,00 (certo e cinquenta mil cruzeiros).
+**Art. 29** - Para ocorrer an despesas criadas - pela presente Lei, fica o Govêrro do Estado autorizado a abrir um crédito especial de (r$ 150.000,00 (certo e cinquenta mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em con - trário.
 
@@ -31,9 +31,9 @@ LEI Nº 730, de 4 de jareiro de 1052. Autoriza o Poder Executivo a cona truir ed
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autoriza- do a construir pelo D.V.O.P. (Departamento de Viação e Obras Públi - cas), da Secretaria da Agricultura, Visção e Obras Públicco, edifí - cios destirados a hoteis ras cidades de Patos, Areia, Sapé, Bananei- ras, Sta. Luzia, Souza, Pombal, e Catolé do Rocha, com as respecti - vas instalações e em terrenos a serem doados pelas Prefeituras daque les Nunicípios.
+**Art. 19** - Fica o Poder Executivo autorizado a construir pelo D.V.O.P. (Departamento de Viação e Obras Públi - cas), da Secretaria da Agricultura, Visção e Obras Públicco, edifí - cios destirados a hoteis ras cidades de Patos, Areia, Sapé, Bananeiras, Sta. Luzia, Souza, Pombal, e Catolé do Rocha, com as respecti - vas instalações e em terrenos a serem doados pelas Prefeituras daque les Nunicípios.
 
-**Parágrafo único** - Ao D.V.O.P. (Departamen- to de Viação e Obras Públicas) cumprirá proceder o leventamento das olantas dos edifícios em apreço, e, ben assin, a elaborar os seus or gamentos.
+**Parágrafo único** - Ao D.V.O.P. (Departamento de Viação e Obras Públicas) cumprirá proceder o leventamento das olantas dos edifícios em apreço, e, ben assin, a elaborar os seus or gamentos.
 
 Art. 2ª - 0 crédito necessário às citadas construções deverá correr por conta da Lei nº 524, de 8 de Fevereiro de 1951, revogadas as disposições em contrário.
 

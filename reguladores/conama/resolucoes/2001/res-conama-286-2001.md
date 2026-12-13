@@ -17,7 +17,7 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 286, de 30 de agosto de 2001 Publicada no DOU no 239, de 17 de dezembro de 2001, Seção 1, página 223
 
-Dispõe sobre o licenciamento ambiental de empreendi- mentos nas regiões endêmicas de malária.
+Dispõe sobre o licenciamento ambiental de empreendimentos nas regiões endêmicas de malária.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições que lhe foram conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de julho de 1990, e em seu Regimento Interno, e Considerando a necessidade de se evitar a potencialização dos fatores de risco para ocorrência de casos de malária nas regiões endêmicas decorrentes de ações e obras de projetos desenvolvimentistas; Considerando a necessidade de regulamentação para o licenciamento ambiental de projetos de desenvolvimento para evitar o aumento da morbimortalidade por doenças transmissíveis relacionadas a fatores biológicos ambientais, especialmente malária; e Considerando a necessidade de propiciar uma política sócio-econômica integrada nos projetos de desenvolvimento, resolve:
 
@@ -33,7 +33,7 @@ a) identificar os municípios localizados nas áreas endêmicas de malária;
 
 b) participar no processo de licenciamento ambiental no que se refere a fatores de risco relacionados a transmissão da malária; e
 
-c) acompanhar a implementação das recomendações e medidas de prevenção e con- trole da malária.
+c) acompanhar a implementação das recomendações e medidas de prevenção e controle da malária.
 
 **Art. 4o** Esta Resolução entra em vigor na data de sua publicação.
 

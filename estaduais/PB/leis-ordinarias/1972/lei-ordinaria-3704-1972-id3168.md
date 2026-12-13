@@ -21,7 +21,7 @@ LEI N.° 3.704 , de 11 de de 19 72 dezembro Autoriza a constituição da "A U- N
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a consti tuir uma sociedade de economia mista, denominada "A UNIÃO" - Compa- nhia Editora, vinculada à Secretaria da Divulgação e Turismo, com sede e fôro na cidade de João Pessoa e jurisdição em todo o territó rio nacional, sendo indeterminado o prazo de sua duração.
+**Art. 18** - Fica o Poder Executivo autorizado a consti tuir uma sociedade de economia mista, denominada "A UNIÃO" - Companhia Editora, vinculada à Secretaria da Divulgação e Turismo, com sede e fôro na cidade de João Pessoa e jurisdição em todo o territó rio nacional, sendo indeterminado o prazo de sua duração.
 
 **Art. 22** - A "A UNIÃO" - Companhia Editora terd por objetivo:
 
@@ -33,7 +33,7 @@ III - Indústrias gráfica e o comércio de papel em ge - ral para o serviço p�
 
 IV - Executar atividades correlatas e afins.
 
-**Art. 38** - A "A UNIÃO" - Companhia Editora adotará , no exercício de suas atividades, as normas concernentes às empresas privadas, inclusive no que diz respeito à estrutura de custos, for- mação de preços, rentabilidade dos investimentos e contabilidade, re gendo-se nesse particular, pelos estatutos e regulamentos que forem
+**Art. 38** - A "A UNIÃO" - Companhia Editora adotará , no exercício de suas atividades, as normas concernentes às empresas privadas, inclusive no que diz respeito à estrutura de custos, formação de preços, rentabilidade dos investimentos e contabilidade, re gendo-se nesse particular, pelos estatutos e regulamentos que forem
 
 -2- adotados. Arte 42 - O capital inicial da Companhia será de Cr$ 4.000.000,00 (quatro milhões de cruzeiros) dividido en 400.000 • (quatrocentes nil) ações nominativas, ordinárias e preferenciais, de valor nominal de Cr$ 10,00 (dez cruzeiros) cada uma. § le - A Companhia poderá ter come acionista pes soas físicas e entidades públicas e privadas.
 
@@ -43,11 +43,11 @@ IV - Executar atividades correlatas e afins.
 
 **Art. 52** - Para a realização de capital que será subscrito pele Estado, fica e Poder Executivo auterizado a:
 
-I - Transferir para a Companhia: • atual acervo da Editora "A UNIÃO consi derado útil e necessário as funcionamento da Empresa; b - • prédio e respectivo terreno localiza do no Distrito Industrial de João Pessoa, de propriedade de Estado, e destinado a ins- talações da Companhia;
+I - Transferir para a Companhia: • atual acervo da Editora "A UNIÃO consi derado útil e necessário as funcionamento da Empresa; b - • prédio e respectivo terreno localiza do no Distrito Industrial de João Pessoa, de propriedade de Estado, e destinado a instalações da Companhia;
 
 c - as máquinas, oquipamentos e acessórios, 9 ra em fase de aquisição pelo Estado, destinados ao projeto de implantação da Companhia; d - outros bens necesedrios o úteis as funcio namento da Empresa.
 
-II - Abrir, na Secretaria da Divulgação e Turismo , um crédito especial de Cr$ 200.000,00 (duzentos mil cruzeires), classi ficado sob • cédigo 4.0.0.0 - Despesas de Capital - 4.1.0.0 - Investi- mentos - 4.1.5.0 - Participação em Constituição ou Aumente de Capi tal
+II - Abrir, na Secretaria da Divulgação e Turismo , um crédito especial de Cr$ 200.000,00 (duzentos mil cruzeires), classi ficado sob • cédigo 4.0.0.0 - Despesas de Capital - 4.1.0.0 - Investimentos - 4.1.5.0 - Participação em Constituição ou Aumente de Capi tal
 
 - 3 - da Empresa ou Entidades Industriais e Agrícolas - 4.1.5.1 - Participa ção no capital de \*A UNIÃO" - Companhia Editora. Paragrafo Unico - A incorporação ao patrimonio da Companhia dos bens e recursos discriminados neste artigo, poderá ser feita de uma sé vez ou progressivamente,
 
@@ -61,27 +61,27 @@ II - Abrir, na Secretaria da Divulgação e Turismo , um crédito especial de Cr
 
 **Art. 10** - Fica, ainda, • Poder Executive autoriza de 2:
 
-I - Nomear uma comissão composta de 3 (três) mem- bras, que deverá elaborar os estatutos da Com panhia, com observância de disposto nesta Lei o na legislação relativa às sociedades anôni- mas, especialmente • Decreto-Iei n° 2.627, de 26 de setembro de 1940, e ultimar as demais ! providências necessárias à constituição de "A UNIÃO" - Companhia Editera, no prazo de 60
+I - Nomear uma comissão composta de 3 (três) mem- bras, que deverá elaborar os estatutos da Com panhia, com observância de disposto nesta Lei o na legislação relativa às sociedades anônimas, especialmente • Decreto-Iei n° 2.627, de 26 de setembro de 1940, e ultimar as demais ! providências necessárias à constituição de "A UNIÃO" - Companhia Editera, no prazo de 60
 
 - 4 - (sessenta) dias, contados da data da publica - ção do ato de nomeação de seus membres;
 
 II - Subscrever, sempre que necessdrio, ações para aumente de capital social, obedecidas às exi - gências da legislação em vigor;
 
-III - Reorganizar a Secretaria da Divulgação e Turis mo, em função das modificações estruturais in- troduzidas por esta lei, mediante a extinção ' de órgãos e serviços que desempenham ativida - des incluídas na competência da Companhia;
+III - Reorganizar a Secretaria da Divulgação e Turis mo, em função das modificações estruturais introduzidas por esta lei, mediante a extinção ' de órgãos e serviços que desempenham ativida - des incluídas na competência da Companhia;
 
-IV - Anular parcialmente, para ocorrer a despesa pre vista no Item II, do artigo 52, desta lei, a seguinte dotação consignada no vigente Orçamen to Administrativo dos Órgãos da Administração' Direta do Poder Executivo: 4.12 - SECRETARIA DA AGRICULTURA, INDUSTRIA E COMERCIO Projeto 05.02.072. 4.0.0.0 - Despesas de Capital 4.1.0.0 - Investimentes 4.1.5.0 - Participação em Constituição ou Aumento de Capital de Empre- sas ou Entidades Industriais e Agrícolas. 4.1.5.5 - Participação em aumento de capital da CIDAGRO ($ 200.000,00.
+IV - Anular parcialmente, para ocorrer a despesa pre vista no Item II, do artigo 52, desta lei, a seguinte dotação consignada no vigente Orçamen to Administrativo dos Órgãos da Administração' Direta do Poder Executivo: 4.12 - SECRETARIA DA AGRICULTURA, INDUSTRIA E COMERCIO Projeto 05.02.072. 4.0.0.0 - Despesas de Capital 4.1.0.0 - Investimentes 4.1.5.0 - Participação em Constituição ou Aumento de Capital de Empresas ou Entidades Industriais e Agrícolas. 4.1.5.5 - Participação em aumento de capital da CIDAGRO ($ 200.000,00.
 
-**Art. 11** - Os servidores dos órgãos ou serviços ex- tintos, nos termos do artigo 10, Item III desta lei, poderão ser apro- veitados nos quadros da Companhia, de acordo com a respectiva habilita ção e se satisfizerem as condições exigidas para a admissão do pessoal contratado, sob regime da legislação trabalhista, assegurada a conta - gem de tempo de serviço anterior para fins de indenização.
+**Art. 11** - Os servidores dos órgãos ou serviços extintos, nos termos do artigo 10, Item III desta lei, poderão ser aproveitados nos quadros da Companhia, de acordo com a respectiva habilita ção e se satisfizerem as condições exigidas para a admissão do pessoal contratado, sob regime da legislação trabalhista, assegurada a conta - gem de tempo de serviço anterior para fins de indenização.
 
 **§ 1°** - Dentro de 90 (novente) dias, a partir de sua constituição, a Companhia organizard, mediante prévia inscrição, tes - tes de seleção para os servidores que, nos termos deste artigo, quei - ram integrar o quadro de pessoal da Empresa, regido pela C.L.I.
 
 - 5 -
 
-**§ 22** - Os servidores que não forem aproveitados nos quadros da Companhia, ficarão à disposição da Secretaria da Ad- ministração, para efeito de posterior relotação en outros órgãos da administração estadual.
+**§ 22** - Os servidores que não forem aproveitados nos quadros da Companhia, ficarão à disposição da Secretaria da Administração, para efeito de posterior relotação en outros órgãos da administração estadual.
 
-**§ 3º** - Os cargos dos érgãos dissolvidos em de - corrência desta lei, serão, igualmente, declarados extintos, à pro- porção que vagarem.
+**§ 3º** - Os cargos dos érgãos dissolvidos em de - corrência desta lei, serão, igualmente, declarados extintos, à proporção que vagarem.
 
-**Art. 12** - A Companhia é declarada de utilidade' pública e gozard dos favores de desapropriação por utilidade públi- ca, na forma da Lei.
+**Art. 12** - A Companhia é declarada de utilidade' pública e gozard dos favores de desapropriação por utilidade pública, na forma da Lei.
 
 **Art. 13** - As custas e emolumentos de qualquer ' natureza, a que estiver sujeita a Companhia, em qualquer repartição de Estado, inclusive as subordinadas ao Poder Judicidrios, serão pa gas com a redução de 50% (cincoenta por cento).
 

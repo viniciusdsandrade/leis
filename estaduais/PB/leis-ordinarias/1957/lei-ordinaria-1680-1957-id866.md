@@ -21,7 +21,7 @@ LEI N. 1.680 de 29 de março de 19 57 Reconhece de ut1l1dade pública Associaça
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infân- cia do município de Cabaceiras.
+**Art. 10** - Fica reconhecida de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infância do município de Cabaceiras.
 
 **Art. 20** - 4 presente Lei entrara em vigor na da ta de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1957, 690 da Proclamação da República. Hario ditais
 

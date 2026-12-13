@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1668, DE 25 DE AGOSTO DE 2006. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 14.071.555,00 em favor da Secre- taria de Estado da Agricultura, Produção e do Desen- volvimento Econômico e Social - SEAPES, Recursos Sob a Supervisão da SEFIN - RS/SEFIN, Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC e Secretaria de Estado de Administração Penitenciária - SEAPEN.
+LEI N° 1668, DE 25 DE AGOSTO DE 2006. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 14.071.555,00 em favor da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES, Recursos Sob a Supervisão da SEFIN - RS/SEFIN, Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC e Secretaria de Estado de Administração Penitenciária - SEAPEN.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar, para o atendimento de des- pesas correntes e de capital no presente exercício, até o montante de R$ 14.071.555,00 (quatorze milhões, setenta e um mil e quinhentos e cinqüenta e cinco reais), em favor da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES, Recursos Sob a Supervisão da SEFIN - RS/SEFIN, Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC e Secretaria de Estado de Administração Penitenciária - SEAPEN, em conformidade com o anexo II desta Lei.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar, para o atendimento de despesas correntes e de capital no presente exercício, até o montante de R$ 14.071.555,00 (quatorze milhões, setenta e um mil e quinhentos e cinqüenta e cinco reais), em favor da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES, Recursos Sob a Supervisão da SEFIN - RS/SEFIN, Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC e Secretaria de Estado de Administração Penitenciária - SEAPEN, em conformidade com o anexo II desta Lei.
 
 **Art. 2º** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulações parciais de dotações orçamentárias, indicadas no anexo I desta Lei e nos montantes especificados.
 
@@ -37,7 +37,7 @@ to regional
 
 ANEXO II ACRESCENTA
 
-1901.206011237.2871 Apoio tecnológico nas iniciativas co- munitárias 4420
+1901.206011237.2871 Apoio tecnológico nas iniciativas comunitárias 4420
 
 Recursos sob a Supervisão da SEFIN - RS/SEFIN 1402.288450000.0137 Transferência aos Municípios: ICMS, IPVA 3340 3.000.000,00
 

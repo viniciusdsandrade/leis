@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36457"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36457/36457_texto_integral.pdf"
 sha256_fonte: "873f8f2f04126a4f1a1fd81492e3dd465ec562d55f25b0f874b12e86b81c0b72"
-sha256_texto: "001f16a45594eef30c2df1eb6cc8e782d32db2f6f36349704726ab3de081ea29"
+sha256_texto: "3a610f3a36b5b3d50179cf668fd24f2c2797f012f36875e53f2e74725ff1c20b"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,11 +37,11 @@ V - inserção e acompanhamento sistemático na rede de serviços, visando à pr
 
 VI - contribuir na superação da situação vivida pelas crianças e adolescentes com menor grau de sofrimento e perda, preparando-os para a reintegração familiar ou colocação em família substituta.
 
-**Art. 2º** As crianças e adolescentes somente serão encaminhados para a inclusão no “Serviço de Acolhimento em Família Acolhedora” através de determinação da autoridade judiciária competente, considerando a existência de disponibilidade de famílias cadastradas e a manifestação do “Serviço”, ﬁcando a este também vinculadas.
+**Art. 2º** As crianças e adolescentes somente serão encaminhados para a inclusão no “Serviço de Acolhimento em Família Acolhedora” através de determinação da autoridade judiciária competente, considerando a existência de disponibilidade de famílias cadastradas e a manifestação do “Serviço”, ficando a este também vinculadas.
 
 #### CAPÍTULO II ÓRGÃOS ENVOLVIDOS
 
-**Art. 3º** A gestão do “Serviço de Acolhimento em Família Acolhedora” ﬁca vinculada à Secretaria Municipal de Cidadania, Assistência e Inclusão Social e sua execução se dá através dos serviços públicos e da rede de organizações de assistência social, tendo como principais parceiros:
+**Art. 3º** A gestão do “Serviço de Acolhimento em Família Acolhedora” fica vinculada à Secretaria Municipal de Cidadania, Assistência e Inclusão Social e sua execução se dá através dos serviços públicos e da rede de organizações de assistência social, tendo como principais parceiros:
 
 I - Poder Judiciário;
 
@@ -91,7 +91,7 @@ VI - não manifestarem interesse por adoção da criança e do adolescente parti
 
 VII - estarem os membros da família em comum acordo com o acolhimento.
 
-**Art. 6º** A inscrição das famílias interessadas em participar do “Serviço de Acolhimento em Família Acolhedora” será gratuita e permanente, realizada por meio do preenchimento de Ficha de Cadastro do Serviço, cuja disponibilização será amplamente divulgada na imprensa oﬁ cial e no sítio eletrônico da Prefeitura Municipal, com a apresentação dos documentos abaixo indicados:
+**Art. 6º** A inscrição das famílias interessadas em participar do “Serviço de Acolhimento em Família Acolhedora” será gratuita e permanente, realizada por meio do preenchimento de Ficha de Cadastro do Serviço, cuja disponibilização será amplamente divulgada na imprensa oficial e no sítio eletrônico da Prefeitura Municipal, com a apresentação dos documentos abaixo indicados:
 
 I - Carteira de Identidade - RG e Cadastro de Pessoas Físicas - CPF/MF;
 
@@ -131,7 +131,7 @@ II - participar do processo de preparação, formação e acompanhamento;
 
 III - prestar informações sobre a situação da criança ou adolescente acolhido aos profissionais que estão acompanhando a situação;
 
-IV - contribuir na preparação da criança ou adolescente para o retorno à família de origem, sempre sob orientação técnica dos proﬁssionais do Serviço de Acolhimento em Família Acolhedora;
+IV - contribuir na preparação da criança ou adolescente para o retorno à família de origem, sempre sob orientação técnica dos profissionais do Serviço de Acolhimento em Família Acolhedora;
 
 V - nos casos de inadaptação, proceder a desistência formal da guarda, responsabilizando-se pelos cuidados da criança ou adolescente acolhido até novo encaminhamento, o qual será determinado pela autoridade judiciária.
 
@@ -153,7 +153,7 @@ II - orientação e supervisão, quando a equipe técnica e os envolvidos avalia
 
 **Art. 14** Fica o Executivo Municipal autorizado a conceder às Famílias Acolhedoras, através do membro designado no Termo de Guarda e Responsabilidade, uma bolsa auxílio mensal de até 272,00 (duzentos e setenta e duas) UFICs - Unidades Fiscais de Campinas, para cada criança ou adolescente acolhido, durante o período que perdurar o acolhimento, nos termos do regulamento.
 
-**§ 1°** Em casos de crianças ou adolescentes com deﬁciência ou com demandas específicas de saúde, devidamente comprovadas com laudo médico, o valor máximo poderá ser ampliado, em até 1/3 (um terço) do montante;
+**§ 1°** Em casos de crianças ou adolescentes com deficiência ou com demandas específicas de saúde, devidamente comprovadas com laudo médico, o valor máximo poderá ser ampliado, em até 1/3 (um terço) do montante;
 
 **§ 2°** Em caso de acolhimento, pela mesma família, de mais de uma criança e/ou adolescente, o valor da bolsa auxílio será proporcional ao número de crianças e/ou adolescentes até o máximo de 3 (três) vezes o valor mensal, ainda que o número de crianças e/ou adolescentes acolhidos ultrapasse 3 (três).
 
@@ -161,17 +161,17 @@ II - orientação e supervisão, quando a equipe técnica e os envolvidos avalia
 
 **Art. 15** O valor da bolsa auxílio será repassado através de depósito em conta bancária, em nome do membro designado no Termo de Guarda.
 
-**Art. 16** A família acolhedora que tenha recebido a bolsa auxílio e não tenha cumprido as prescrições desta Lei ﬁca obrigada ao ressarcimento da importância recebida durante o período da irregularidade.
+**Art. 16** A família acolhedora que tenha recebido a bolsa auxílio e não tenha cumprido as prescrições desta Lei fica obrigada ao ressarcimento da importância recebida durante o período da irregularidade.
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES GERAIS
 
-**Art. 17** Fica autorizado o Executivo Municipal a editar normas e procedimentos de execução e ﬁscalização do “Serviço de Acolhimento em Família Acolhedora”, através de Decreto Regulamentar, que deverão seguir a legislação nacional, bem como as políticas, planos e orientações dos demais órgãos oﬁciais.
+**Art. 17** Fica autorizado o Executivo Municipal a editar normas e procedimentos de execução e fiscalização do “Serviço de Acolhimento em Família Acolhedora”, através de Decreto Regulamentar, que deverão seguir a legislação nacional, bem como as políticas, planos e orientações dos demais órgãos oficiais.
 
-**Art. 18** A família acolhedora prestará serviço de caráter voluntário não gerando, em nenhuma hipótese, vínculo empregatício ou proﬁssional com o órgão executor do Serviço.
+**Art. 18** A família acolhedora prestará serviço de caráter voluntário não gerando, em nenhuma hipótese, vínculo empregatício ou profissional com o órgão executor do Serviço.
 
 **Art. 19** A família acolhedora, em nenhuma hipótese, poderá se ausentar do Município de Campinas com a criança ou adolescente acolhido sem a prévia comunicação à da Equipe Técnica do Serviço.
 
-**Art. 20** Fica o Município de Campinas autorizado a celebrar convênios com entidades de direito público ou privado, a ﬁm de desenvolver atividades complementares relativas ao Serviço de Acolhimento em Família Acolhedora e/ou subsidiar os custos do Serviço de Acolhimento em Família Acolhedora, bem como para a formação continuada das Equipes Técnicas do “Serviço de Acolhimento em Família Acolhedora”.
+**Art. 20** Fica o Município de Campinas autorizado a celebrar convênios com entidades de direito público ou privado, a fim de desenvolver atividades complementares relativas ao Serviço de Acolhimento em Família Acolhedora e/ou subsidiar os custos do Serviço de Acolhimento em Família Acolhedora, bem como para a formação continuada das Equipes Técnicas do “Serviço de Acolhimento em Família Acolhedora”.
 
 **Art. 21** Fica instituído o mês de junho de cada ano para ações de mobilização municipal de acolhimento familiar, denominado “Campinas acolhendo suas crianças e adolescentes”, visto ser o mês de implantação do primeiro Serviço de Acolhimento em Família Acolhedora no Município.
 

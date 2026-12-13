@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2043 de 17 de Abril de 1959 Autoriza o Govêrno do Estado a contratar com firma especializada prestaçao de serviços técnicos na ad- ministração financeira.
+LEI N. 2043 de 17 de Abril de 1959 Autoriza o Govêrno do Estado a contratar com firma especializada prestaçao de serviços técnicos na administração financeira.
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a contratar con empresa especializada, a prestação de serviçostéc nicos à administração financeira estadual nos seguintes setores:
 
-I) IEVANTAMENTO DO CADASTRO FISCAL DO IMPOSTO DE VENDAS E CON- SIGNAÇÕES; II) PLANIFICAÇÃO E IMPIANTAÇÃO DOS SERVIÇOS CEN- TRAIS DE CONTROLE TECNICO CADASTRAL E ADMINISTRATIVO, NOS SITO- RES DA ADMINISTRAÇÃO ADJETIVA DO I.V.C.; III) ESTUDO DA LEGIS- LAÇÃO TRIBUTARIA IN VIGOR, VISANDO SIMPLIFICAR O SISTIMA ARRECA DADOR; IV) PROJETO DOS ATOS NORMATIVOS PRÓPRIOS DO LEGISLATIVO E DO EXECUTIVO PARA A OBTENÇÃO DE MAIOR CONTROLE, AUTOMATICIDA- DE NA COBRANÇA, REDUÇÃO DA EVASÃO E FACILITAR A ARRECADAÇÃO DO CONTRIBUINTE; e V) PLANO DE REORGANIZAÇÃO DAS ROTINAS EXECUTI - VAS DO PAGAMENTO A PESSOAL E CADASTRAMENTO.
+I) IEVANTAMENTO DO CADASTRO FISCAL DO IMPOSTO DE VENDAS E CONSIGNAÇÕES; II) PLANIFICAÇÃO E IMPIANTAÇÃO DOS SERVIÇOS CENTRAIS DE CONTROLE TECNICO CADASTRAL E ADMINISTRATIVO, NOS SITO- RES DA ADMINISTRAÇÃO ADJETIVA DO I.V.C.; III) ESTUDO DA LEGISLAÇÃO TRIBUTARIA IN VIGOR, VISANDO SIMPLIFICAR O SISTIMA ARRECA DADOR; IV) PROJETO DOS ATOS NORMATIVOS PRÓPRIOS DO LEGISLATIVO E DO EXECUTIVO PARA A OBTENÇÃO DE MAIOR CONTROLE, AUTOMATICIDA- DE NA COBRANÇA, REDUÇÃO DA EVASÃO E FACILITAR A ARRECADAÇÃO DO CONTRIBUINTE; e V) PLANO DE REORGANIZAÇÃO DAS ROTINAS EXECUTI - VAS DO PAGAMENTO A PESSOAL E CADASTRAMENTO.
 
 **Art. 2º** - Para atender às despesas decorrentes da execução do contrato, fica o Executivo autorizado a abrir créditos até a inportância de l$ 5.000.000,00 (cinco milhões de cruzeiros), vigorando esta autorizaçao en dois (2) exercícios.
 

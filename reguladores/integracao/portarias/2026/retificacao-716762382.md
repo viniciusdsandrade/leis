@@ -20,4 +20,4 @@ Na Portaria SEDEC/MIDR n° 2088, de 25 de junho de 2026, publicada no Diário Of
 
 **Art. 2º** Os recursos financeiros serão transferidos em parcela única, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil no Plano Orçamentário (PO) 0002 - Ações de Resposta e de Recuperação de Infraestrutura danificada ou destruída por Desastres.
 
-Leia- se: Art. 2º Os recursos financeiros serão transferidos em duas parcelas, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil no Plano Orçamentário (PO) 0002 - Ações de Resposta e de Recuperação de Infraestrutura danificada ou destruída por Desastres.
+Leia-se: Art. 2º Os recursos financeiros serão transferidos em duas parcelas, a título de Transferência Legal, onerando a classificação orçamentária 06.182.2318.22BO - Ações de Proteção e Defesa Civil no Plano Orçamentário (PO) 0002 - Ações de Resposta e de Recuperação de Infraestrutura danificada ou destruída por Desastres.

@@ -30,7 +30,7 @@ de dezembro de 2025.
 
 LEODEGAR RODRIGUES, Prefeito Municipal de Novo Cabrais,
 Estado do Rio Grande do Sul, no uso de suas atribuições e com base
-do disposto no artigo 57, Inciso IV, da Lei Orgânica do Municí-pio de
+do disposto no artigo 57, Inciso IV, da Lei Orgânica do Município de
 Novo Cabrais, faz saber que a Câmara Municipal aprovou e eu
 sanciono e promulgo a seguinte Lei:
 Art. 1º - Fica o Poder Executivo autorizado a prorrogar a vigência do

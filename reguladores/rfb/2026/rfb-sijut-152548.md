@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152548
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152548/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152548"
-sha256_texto: "2dc726d2b31490656be76be65af30caea4f29b397e01cb3c23925c847d3f9905"
+sha256_texto: "24079304a69a38637ce938b4a77a732b41cb8faad9f943a83d1245f119d10b19"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -170,7 +170,7 @@ II - representantes, quando tiverem celebrado convênio mútuo com seguradoras e
 
 CONDIÇÕES GERAIS PARA O SEGURO DE RESPONSABILIDADE CIVIL DO TRANSPORTADOR RODOVIÁRIO EM VIAGEM INTERNACIONAL DANOS À CARGA TRANSPORTADA - RCTR-VI-C Cláusula 1ª - Objeto do Seguro e Risco Coberto 1.1. O presente contrato de seguro tem por objeto, nos termos das presentes condições e do Convênio sobre Transporte Internacional Terrestre, reembolsar ao Segurado (até o limite do valor segurado) as quantias pelas quais, por disposição das leis comerciais e civis, for ele responsável, em virtude das perdas ou danos sofridos pelos bens ou mercadorias pertencentes a terceiros e que lhe tenham sido entregues para transporte por rodovia, em viagem internacional, contra conhecimento de transporte rodoviário de carga, ou ainda, outro documento hábil, ... (...) Cláusula 2ª - Âmbito Geográfico 2.1. As disposições deste contrato de seguro aplicam-se exclusivamente às ocorrências fora do território do país em que tenha sido emitida a apólice, podendo ser adotadas internamente, a critério de cada signatário do Convênio, e por disposição especial e expressa em Cláusula Particular. (...) (destacou-se)
 
-14. Verifica-se que o RCTR-VI-C, via de regra, é um seguro internacional, ou seja, voltado para bens e mercadorias entregues para transporte por rodovia em viagem internacional, aplicando- se exclusivamente às ocorrências fora do território do país em que tenha sido emitida a apólice.
+14. Verifica-se que o RCTR-VI-C, via de regra, é um seguro internacional, ou seja, voltado para bens e mercadorias entregues para transporte por rodovia em viagem internacional, aplicando-se exclusivamente às ocorrências fora do território do país em que tenha sido emitida a apólice.
 
 14.1. Entretanto, conforme cláusula 2ª que trata do âmbito geográfico do RCTR-VI-C, existe a possibilidade de adoção das disposições do referido contrato de seguro em âmbito interno.
 
@@ -184,7 +184,7 @@ IN Conjunta SNT/DpRF nº 58, de 1991 Institui o Conhecimento Internacional de Tr
 
 1. Instituir o Conhecimento Internacional de Transporte Rodoviário – CRT, aprovado na Reunião acima referida, com as características constantes do Anexo I à esta Instrução Normativa. (...) 6. O CRT constitui-se em documento obrigatório a ser utilizado na prestação de serviços de transporte de carga em viagens internacionais no tráfego entre o Brasil e os Países do Cone Sul. 6.1 – O CRT constitui-se em documento necessário nos despachos aduaneiros de importação, exportação e de regimes aduaneiros especiais e atípicos, quando as mercadorias, tiverem sido objeto de transporte internacional rodoviário iniciado em 01/11/91. (...)
 
-ANEXO INSTRUÇÕES PARA O PREENCHIMENTO DO CRT Os procedimentos abaixo devem ser observados no preenchimento do Conhecimento Internacional de Transporte Rodoviário - CRT. (...) CAMPO 3 - NOME E ENDEREÇO DO TRANSPORTADOR - razão social e endereço, inclusive país da matriz da empresa transportadora. este campo poderá ser pré- impresso no momento da confecção do formulário. CAMPO 4 - NOME E ENDEREÇO DO DESTINATÁRIO - nome e endereço, inclusive o país, do destinatário da mercadoria.
+ANEXO INSTRUÇÕES PARA O PREENCHIMENTO DO CRT Os procedimentos abaixo devem ser observados no preenchimento do Conhecimento Internacional de Transporte Rodoviário - CRT. (...) CAMPO 3 - NOME E ENDEREÇO DO TRANSPORTADOR - razão social e endereço, inclusive país da matriz da empresa transportadora. este campo poderá ser pré-impresso no momento da confecção do formulário. CAMPO 4 - NOME E ENDEREÇO DO DESTINATÁRIO - nome e endereço, inclusive o país, do destinatário da mercadoria.
 
 https://www.abti.org.br/anexos/19910827\_Instru%C3%A7%C3%A3oNormativa\_58\_CRT.pdf
 

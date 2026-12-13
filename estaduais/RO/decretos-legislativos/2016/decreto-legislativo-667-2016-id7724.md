@@ -19,9 +19,9 @@ DECRETO LEGISLATIVO N° 667, DE 30 DE NOVEMBRO DE 2016.
 
 Suspende a execução do Decreto Legislativo n" 507, de 19 de fevereiro de 2014.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso' IX do § 1° do artigo 14 do Regimento Interno, pro- mulgado o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso' IX do § 1° do artigo 14 do Regimento Interno, promulgado o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica suspensa, nos termos do incido XX do artigo 29 da Constituição Es- tadual, a execução do Decreto Legislativo n° 507, de 19 de fevereiro de 2014, que "Sus- ta o Decreto n° 5.124, de 6 de junho de 1991, do Poder Executivo", por ter sido declara- do inconstitucional.
+**Art. 1°.** Fica suspensa, nos termos do incido XX do artigo 29 da Constituição Estadual, a execução do Decreto Legislativo n° 507, de 19 de fevereiro de 2014, que "Sus- ta o Decreto n° 5.124, de 6 de junho de 1991, do Poder Executivo", por ter sido declarado inconstitucional.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

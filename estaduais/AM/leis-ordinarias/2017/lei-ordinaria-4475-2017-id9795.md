@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4475"
 data: 2017-05-08
-ementa: "DISPÕE SOBRE A CRIAÇÃO DO CONSELHO ESTADUAL DE COMBATE À DISCRIMINAÇÃO LGBT &#8211; CECOD E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DO CONSELHO ESTADUAL DE COMBATE À DISCRIMINAÇÃO LGBT – CECOD E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.517"
 fonte: "https://sapl.al.am.leg.br/norma/9795"

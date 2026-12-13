@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7604"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7604/7604_texto_integral.pdf"
 sha256_fonte: "61311e16a122ee4649b864eb9cad1c61b1cb4c7ff30de40efbddd231212a4889"
-sha256_texto: "6b05430d2511c35ae68eb49b3ac11bdb3506e6dc8d0433ebed8065c44f24b105"
+sha256_texto: "890c3e55c982926a5e4b5e8bf06e6b507e0acdd0c83b92babac66247ca14fd82"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA EMÍLIA PHILOMENA RUBIM” UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguindo lei:
 
-**Artigo 1º** ­ Fica denominada “RUA EMÍLIA PHILOMENA RUBIM”, a Rua 16 do Jardim Nilópolis, com início na Rua Ana Arruda Camargo e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA EMÍLIA PHILOMENA RUBIM”, a Rua 16 do Jardim Nilópolis, com início na Rua Ana Arruda Camargo e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogada as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogada as disposições em contrário.
 
 PAÇO MUNICIPAL, 29 de junho de 1993
 

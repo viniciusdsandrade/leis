@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "64"
 data: 1971-08-30
-ementa: "DISPÕE SOBRE A FIXAÇÃO DO QUADRO DE PESSOAL DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ &#8211; IAPEP."
+ementa: "DISPÕE SOBRE A FIXAÇÃO DO QUADRO DE PESSOAL DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ – IAPEP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3074"
@@ -127,7 +127,7 @@ Lei n Dispõe sobre a fixação de cargos do
 
 02 de abril de 1969, Art. 21, da Constituição do Piauí e Resolução n° 108, de 22 de Junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a se-
 
-**Art. 12** - É fixado en 16, o núnero de cargos de Oficial de Administração, nível 14, em 9 o de Escriturário, nível 8 e em 2 o de Porteiro, nível 4, res- pectivamente, do Quadro de Pessoal do Instituto de Assistencia e Previdência
+**Art. 12** - É fixado en 16, o núnero de cargos de Oficial de Administração, nível 14, em 9 o de Escriturário, nível 8 e em 2 o de Porteiro, nível 4, respectivamente, do Quadro de Pessoal do Instituto de Assistencia e Previdência
 
 **Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada
 

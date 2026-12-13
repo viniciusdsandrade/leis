@@ -319,7 +319,7 @@ II - relatório de atividades desenvolvidas.
 
 I - currículo lattes;
 
-II - comprovante de aprovação em processo seletivo da instituição promotora do programa de pós- graduação stricto sensu;
+II - comprovante de aprovação em processo seletivo da instituição promotora do programa de pós-graduação stricto sensu;
 
 III - cópia do resultado do processo seletivo de que trata o art. 34, comprovando a aprovação do servidor;
 

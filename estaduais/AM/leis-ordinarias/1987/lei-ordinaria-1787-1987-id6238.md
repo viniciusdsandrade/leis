@@ -19,9 +19,9 @@ LEI Nº 1787 de 17/07/1987
 
 AUTORIZA o Poder Executivo Estadual assinar e/ou intervir na operação financiamento a ser formalizado entre o Departamento de Estradas de Rodagem do Amazonas – DER-AM e o Banco Nacional de Desenvolvimento Econômico e Social - BNDES. (ERRATA D.Of. nº 26.298, de 12.08.87)
 
-**Art. 1º** - Fica o Poder Executivo Estadual autorizado a intervir na operação de financiamento a ser formalizada entre o Departamento de Estradas e Rodagem do Amazonas - DER-Am e o Banco Nacional de Desenvolvimento Econômico e Social - BNDES, até o montante de 321.432 OTN's ( Trezentos e Vinte e Uma Mil Quatro-centos e Trinta e Duas Obrigações do Tesouro Nacional), equivalentes em maio de 1987 a Cz$ 80.859.434,00 (oitenta milhões, oito-centos e cinquenta e nove mil, quatrocentos e trinta e quatro cruzados), destinados ao Programa de Construção de 02 ( dois) Ferry-Boats e 03 (Três) Balsas.
+**Art. 1º** - Fica o Poder Executivo Estadual autorizado a intervir na operação de financiamento a ser formalizada entre o Departamento de Estradas e Rodagem do Amazonas - DER-Am e o Banco Nacional de Desenvolvimento Econômico e Social - BNDES, até o montante de 321.432 OTN's ( Trezentos e Vinte e Uma Mil Quatrocentos e Trinta e Duas Obrigações do Tesouro Nacional), equivalentes em maio de 1987 a Cz$ 80.859.434,00 (oitenta milhões, oitocentos e cinquenta e nove mil, quatrocentos e trinta e quatro cruzados), destinados ao Programa de Construção de 02 ( dois) Ferry-Boats e 03 (Três) Balsas.
 
-**Art. 2º** - Autoriza o Governo do Estado a vincu-lar parte da receita do Fundo Rodoviário Nacional ou outros recursos que vierem a substituí-lo, para garantia da referida opera-ção.
+**Art. 2º** - Autoriza o Governo do Estado a vincular parte da receita do Fundo Rodoviário Nacional ou outros recursos que vierem a substituí-lo, para garantia da referida operação.
 
 **Art. 3º** - Revogam-se as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 

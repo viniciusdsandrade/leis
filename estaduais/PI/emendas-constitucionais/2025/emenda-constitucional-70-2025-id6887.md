@@ -27,7 +27,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de dezembro de 2025.
 
-EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá- la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
+EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá-la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
@@ -61,7 +61,7 @@ II - o caso de bens móveis, títulos e créditos, se o de cujus era domiciliado
 
 **§ 3º** O imposto será progressivo em razão do valor do quinhão, do legado ou da doação.
 
-**§ 4º** Não incidirá sobre as transmissões e as doações para as instituições sem ﬁns lucrativos com ﬁnalidade de relevância pública e social, inclusive as organizações assistenciais e beneﬁcentes de entidades religiosas e institutos cie ntíﬁcos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar.”
+**§ 4º** Não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos cie ntíficos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar.”
 
 “Art. 170-A. .............................................................................................................. ............................................................................................................................... ...
 
@@ -69,11 +69,11 @@ II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da util
 
 III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados:
 
-a) aeronaves agrícolas e de operador certiﬁcado para prestar serviços aéreos a terceiros;
+a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros;
 
 b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência;
 
-c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja ﬁnalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal;
+c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal;
 
 d) tratores e máquinas agrícolas.” (NR)
 
@@ -127,9 +127,9 @@ ESTADO DO PIAUÍ PODER LEGISLATIVO
 
 ANO XVII - N° 238 - Teresina(PI), 16 de dezembro de 2025. Diário da Assembleia 7
 
-**Art. 171-B.** O Estado e os Municípios deverão participar do Comitê Gestor do Imposto sobre Bens e Serviços, a ﬁm de exercer, de forma integrada, as competências administrativas previstas no artigo 156-B da Constituição Federal.
+**Art. 171-B.** O Estado e os Municípios deverão participar do Comitê Gestor do Imposto sobre Bens e Serviços, a fim de exercer, de forma integrada, as competências administrativas previstas no artigo 156-B da Constituição Federal.
 
-**§ 1º** A ﬁscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto previsto no artigo 171-A serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias do Estado e dos Municípios, que poderão deﬁnir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos;
+**§ 1º** A fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto previsto no artigo 171-A serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias do Estado e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos;
 
 **§ 2º** As competências exclusivas das carreiras da administração tributária e das procura dorias do Estados e dos Municípios serão exercidas, no Comitê Gestor e na representação deste, por servidores das referidas carreiras;
 
@@ -141,7 +141,7 @@ II – os Municípios participarã o das eleições para indicar os representant
 
 **Art. 3º** O art. 54 da Constituição do Estado do Piauí passa a vigorar acrescido do § 11, com a seguinte redação: “Art 54. ............................................................................................................... .................................................................. ..........................................................
 
-**§ 11.** Para os ﬁns do disposto no inciso X do caput, os servidores de carreira das administrações tributárias do Estado e dos Municípios sujeitam-se ao limite aplicável aos servidores da União conforme inciso XI do artigo 37 da Constituição Federal." (NR)
+**§ 11.** Para os fins do disposto no inciso X do caput, os servidores de carreira das administrações tributárias do Estado e dos Municípios sujeitam-se ao limite aplicável aos servidores da União conforme inciso XI do artigo 37 da Constituição Federal." (NR)
 
 **Art. 4º** A alteração do art. 169, II, da Constituição do Estado do Piauí, promovida pelo art. 1º desta Emenda Constitucional, aplica-se às sucessões abertas a partir de 20 de dezembro de 2023.
 
@@ -169,7 +169,7 @@ ANO XVII - N° 238 - Teresina(PI), 16 de dezembro de 2025.
 
 "Art. 166 ............................................................................................................... ............................................................................................................................
 
-**§ 5º** Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuiç ões, só poderá ser concedido mediante lei especíﬁca, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição.
+**§ 5º** Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuiç ões, só poderá ser concedido mediante lei específica, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição.
 
 ..............................................................................................................." (NR )
 
@@ -389,7 +389,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de dezembro de 2025.
 
-EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá- la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
+EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá-la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
@@ -419,7 +419,7 @@ II - o caso de bens móveis, títulos e créditos, se o de cujus era domiciliado
 
 **§ 3º** O imposto será progressivo em razão do valor do quinhão, do legado ou da doação.
 
-**§ 4º** Não incidirá sobre as transmissões e as doações para as instituições sem ﬁns lucrativos com ﬁnalidade de relevância pública e social, inclusive as organizações assistenciais e beneﬁcentes de entidades religiosas e institutos cientíﬁcos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar.”
+**§ 4º** Não incidirá sobre as transmissões e as doações para as instituições sem fins lucrativos com finalidade de relevância pública e social, inclusive as organizações assistenciais e beneficentes de entidades religiosas e institutos científicos e tecnológicos, e por elas realizadas na consecução dos seus objetivos sociais, observadas as condições estabelecidas em lei complementar.”
 
 “Art. 170-A. .............................................................................................................. ..................................................................................................................................
 
@@ -427,11 +427,11 @@ II - poderá ter alíquotas diferenciadas em função do tipo, do valor, da util
 
 III - incidirá sobre a propriedade de veículos automotores terrestres, aquáticos e aéreos, excetuados:
 
-a) aeronaves agrícolas e de operador certiﬁcado para prestar serviços aéreos a terceiros;
+a) aeronaves agrícolas e de operador certificado para prestar serviços aéreos a terceiros;
 
 b) embarcações de pessoa jurídica que detenha outorga para prestar serviços de transporte aquaviário ou de pessoa física ou jurídica que pratique pesca industrial, artesanal, científica ou de subsistência;
 
-c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja ﬁnalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal;
+c) plataformas suscetíveis de se locomoverem na água por meios próprios, inclusive aquelas cuja finalidade principal seja a exploração de atividades econômicas em águas territoriais e na zona econômica exclusiva e embarcações que tenham essa mesma finalidade principal;
 
 d) tratores e máquinas agrícolas.” (NR)
 
@@ -477,9 +477,9 @@ IV - 5% (cinco por cento) em montantes iguais para todos os Municípios do Estad
 
 Parágrafo Único: Nas operações contratadas pela administração pública direta, por autarquias e por fundações públicas, inclusive suas importações, do Estado e dos Municípios, o produto da arrecadação do imposto do caput seguirá o previsto no art. 149-C da Constituição Federal. SEGOV\_Proposição 0021667675 SEI 00009.012092/2025-57 / pg. 3
 
-**Art. 171-B.** O Estado e os Municípios deverão participar do Comitê Gestor do Imposto sobre Bens e Serviços, a ﬁm de exercer, de forma integrada, as competências administrativas previstas no artigo 156-B da Constituição Federal.
+**Art. 171-B.** O Estado e os Municípios deverão participar do Comitê Gestor do Imposto sobre Bens e Serviços, a fim de exercer, de forma integrada, as competências administrativas previstas no artigo 156-B da Constituição Federal.
 
-**§ 1º** A ﬁscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto previsto no artigo 171-A serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias do Estado e dos Municípios, que poderão deﬁnir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos;
+**§ 1º** A fiscalização, o lançamento, a cobrança, a representação administrativa e a representação judicial relativos ao imposto previsto no artigo 171-A serão realizados, no âmbito de suas respectivas competências, pelas administrações tributárias e procuradorias do Estado e dos Municípios, que poderão definir hipóteses de delegação ou de compartilhamento de competências, cabendo ao Comitê Gestor a coordenação dessas atividades administrativas com vistas à integração entre os entes federativos;
 
 **§ 2º** As competências exclusivas das carreiras da administração tributária e das procuradorias do Estados e dos Municípios serão exercidas, no Comitê Gestor e na representação deste, por servidores das referidas carreiras;
 
@@ -491,7 +491,7 @@ II – os Municípios participarão das eleições para indicar os representante
 
 **Art. 3º** O art. 54 da Constituição do Estado do Piauí passa a vigorar acrescido do § 11, com a seguinte redação: “Art 54. ............................................................................................................... ............................................................................................................................
 
-**§ 11.** Para os ﬁns do disposto no inciso X do caput, os servidores de carreira das administrações tributárias do Estado e dos Municípios sujeitam-se ao limite aplicável aos servidores da União conforme inciso XI do artigo 37 da Constituição Federal." (NR)
+**§ 11.** Para os fins do disposto no inciso X do caput, os servidores de carreira das administrações tributárias do Estado e dos Municípios sujeitam-se ao limite aplicável aos servidores da União conforme inciso XI do artigo 37 da Constituição Federal." (NR)
 
 **Art. 4º** A alteração do art. 169, II, da Constituição do Estado do Piauí, promovida pelo art. 1º desta Emenda Constitucional, aplica-se às sucessões abertas a partir de 20 de dezembro de 2023.
 
@@ -513,7 +513,7 @@ SEGOV\_Proposição 0021667675 SEI 00009.012092/2025-57 / pg. 4
 
 "Art. 166 ............................................................................................................... ............................................................................................................................
 
-**§ 5º** Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei especíﬁca, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição.
+**§ 5º** Qualquer subsídio ou isenção, redução de base de cálculo, concessão de crédito presumido, anistia ou remissão, relativos a impostos, taxas ou contribuições, só poderá ser concedido mediante lei específica, estadual ou municipal, que regule exclusivamente as matérias acima enumeradas ou o correspondente tributo ou contribuição.
 
 ..............................................................................................................." (NR)
 

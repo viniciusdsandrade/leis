@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.503 , de 18 de novembro de 1991
 
-Reconhece de utilidade pública a Asso- ciação de Desenvolvimento Comunitário do Distrito do Damião, e dá outras pr2 vidências.
+Reconhece de utilidade pública a Associação de Desenvolvimento Comunitário do Distrito do Damião, e dá outras pr2 vidências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lO - Fica reconhecida de utilidade pública a As- sociação de Desenvolvimento Comunitário do Distrito do Damião, com sede e foro na cidade de Barra de Santa Rosa, neste Estado.
+Art. lO - Fica reconhecida de utilidade pública a Associação de Desenvolvimento Comunitário do Distrito do Damião, com sede e foro na cidade de Barra de Santa Rosa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 18 de novembro de 1991; 1030 da Proclamação da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República .
 
 .a--~ C!CERO DE GOVERNADOR EM EX
 

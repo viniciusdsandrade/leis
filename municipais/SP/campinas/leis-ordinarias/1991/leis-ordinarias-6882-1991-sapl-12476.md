@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12476"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12476/12476_texto_integral.pdf"
 sha256_fonte: "44a43de0a22fbc84829e1e46c3f69012adcae6774801bbb76394db855b916a00"
-sha256_texto: "7355694257bf592ec064bb02301fe49129af09b58607c9b4efe81345b34e8ac0"
+sha256_texto: "8c8eeb337fa7cc402189d50560526c7bcc8219be26bb706b7602437a617a9dc1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA O PODER EXCUTIVO A REAJUSTAR OS VENCIMENTOS DOS SERVIDORES PUBLICOS MUN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Executivo autorizado a reajustar os vencimentos dos servidores públicos municipais independentemente do Plano de Cargos e Salários.
+**Artigo 1º** - Fica o Executivo autorizado a reajustar os vencimentos dos servidores públicos municipais independentemente do Plano de Cargos e Salários.
 
 **Parágrafo único** – O reajuste de que trata o caput deste artigo fica limitado ao valor máximo permitido pela Constituição Federal aos gastos com pessoal da administração Pública.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de Dezembro de 1.991.
 

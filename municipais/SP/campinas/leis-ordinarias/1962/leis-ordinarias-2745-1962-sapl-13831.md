@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 167/62, PROCESSO 15
 fonte: "https://sapl.campinas.sp.leg.br/norma/13831"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13831/13831_texto_integral.pdf"
 sha256_fonte: "54d4f56e40cc5ccff80675233562b8d857f0aa2a28c54be9f729c5c443ecfd48"
-sha256_texto: "c49f4abd19c040b4d3b8c56c7dadeedc6af3c637aa53be3752f17e9388513158"
+sha256_texto: "ee7b2fcc9b043fbcaacc0479904cab98b9d041e9ca39bb2609461af0885fc738"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DA O NOME DE RUA DAS PERDIZES A UMA VIA PUBLICA DA CIDADE
 
 A CAMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICIPIO DE CAMPINAS, PROMULGO Á SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica denominada RUA DAS PREDIZES a rua situada entre os quarteirões 1300 e 1301 do Cadastro Municipal com inicio na RUA A e termino na RUA JOÃO TEODORO.
+**Artigo 1º** - Fica denominada RUA DAS PREDIZES a rua situada entre os quarteirões 1300 e 1301 do Cadastro Municipal com inicio na RUA A e termino na RUA JOÃO TEODORO.
 
-Artigo 2º­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2º- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 11 de outubro de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

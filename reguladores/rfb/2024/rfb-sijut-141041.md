@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141041
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141041/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141041"
-sha256_texto: "f67f125f03398de83dc81da9cd8e9ec9f706fd456017ef3f62c4c38e2895d483"
+sha256_texto: "34881c6f3fe096b575e4320e8c4eaaae19cb9c0c17fd4c412651bad1138dafad"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98324, de 27 de setembro de 2024
@@ -86,7 +86,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, e alterações posteriores, a caixa de plástico objeto da consulta formulada neste processo CLASSIFICA-SE no código NCM/SH 3926.90.90.
 

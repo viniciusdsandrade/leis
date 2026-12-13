@@ -135,7 +135,7 @@ PRISMAFLEX
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Insyte Autoguard BC
+BD Insyte™ Autoguard™ BC
 
 25351.519555/2022-95 / 10033439104
 
@@ -381,7 +381,7 @@ SISTEMA DE FILTRO PARA VEIA CAVA OPTEASE
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 iceprotection membrana anticongelante
 
@@ -1011,7 +1011,7 @@ Dilatador Ureteral
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter ViewFlex Xtra ICE
+Cateter ViewFlex™ Xtra ICE
 
 25351.493537/2015-67 / 10332340381
 

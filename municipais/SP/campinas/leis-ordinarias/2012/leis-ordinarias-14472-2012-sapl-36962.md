@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/36962"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36962/36962_texto_integral.pdf"
 sha256_fonte: "82ccc7068cf13b4a4d53244c040ae5c783faf0bcc2a420abf516101980d59058"
-sha256_texto: "a3b46210f3997ebfdfefc5e0b19381deb994ec10a0ade4174cc9fd728aeca0ba"
+sha256_texto: "8e89438465877794445ac0d278176d906d60ea2e8a44f15ec049e7e624836636"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,11 +25,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** É assegurada a reserva, para gestantes e pessoas com crianças de colo, de vagas preferenciais nos estacionamentos públicos e privados, as quais deverão ser posicionadas de forma a garantir a melhor comodidade.
 
-**Parágrafo único** As vagas a que se refere o caput deste artigo deverão ser em número equivalente a dois por cento do total, garantida, no mínimo, uma vaga, devidamente sinalizada e com as especiﬁcações técnicas de desenho e traçado de acordo com as normas técnicas vigentes.
+**Parágrafo único** As vagas a que se refere o caput deste artigo deverão ser em número equivalente a dois por cento do total, garantida, no mínimo, uma vaga, devidamente sinalizada e com as especificações técnicas de desenho e traçado de acordo com as normas técnicas vigentes.
 
-I - A utilização das vagas será feita mediante a utilização de adesivo de identiﬁcação, afixado no veículo, fornecido pela autoridade de trânsito local;
+I - A utilização das vagas será feita mediante a utilização de adesivo de identificação, afixado no veículo, fornecido pela autoridade de trânsito local;
 
-II - A obtenção do adesivo de identiﬁcação se dará exclusivamente por meio da apresentação de laudo médico atestando o período gestacional junto à autoridade de trânsito;
+II - A obtenção do adesivo de identificação se dará exclusivamente por meio da apresentação de laudo médico atestando o período gestacional junto à autoridade de trânsito;
 
 III - Deverá constar no adesivo período de inscrição e validade.
 

@@ -37,7 +37,7 @@ RESULTADOS PRELIMINARES DO CENSO ESCOLAR DA EDUCAÇÃO BÁSICA DE 2026
 | Os resultados são apresentados por Unidade da Federação, em ordem alfabética, segundo os municípios. |  |  |  |  |  |  |  |
 | Unidades da Federação Municípios Dependência Administrativa | Ensino Regular | EJA |  |  |  |  |  |
 |  | Educação Infantil | Ensino Fundamental | Médio | EJA Presencial |  |  |  |
-|  | Creche | Pré- escola | Anos Iniciais | Anos Finais |  | Fundamental | Médio |
+|  | Creche | Pré-escola | Anos Iniciais | Anos Finais |  | Fundamental | Médio |
 | BRASIL | 2.791.392 | 3.894.913 | 11.560.145 | 9.287.205 | 6.148.975 | 1.304.074 | 546.439 |
 | Estadual | 4.467 | 50.817 | 1.427.987 | 4.346.337 | 6.113.986 | 208.703 | 541.031 |
 | Municipal | 2.786.925 | 3.844.096 | 10.132.158 | 4.940.868 | 34.989 | 1.095.371 | 5.408 |

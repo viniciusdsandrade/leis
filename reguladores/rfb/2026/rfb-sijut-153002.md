@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153002
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153002/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153002"
-sha256_texto: "d93da56b7e8aaed2154b30956cb75170fae6a0d814c6c8d905d4db3a8c9b8c3f"
+sha256_texto: "861ec6587ce8bf95610f7a115a2b58b8a4d23a02cac6bedc4e156eb13b5a262d"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -68,7 +68,7 @@ A) As impressoras. Incluem-se neste grupo os aparelhos para a impressão de text
 
 carregado negativamente é atraído pela força eletrostática para a superfície fotocondutora, reproduzindo a imagem original. O toner é transferido por efeito eletrostático para o suporte de impressão, que tem uma carga positiva claramente mais forte do que a da superfície fotocondutora, e a imagem é depois formada no suporte de impressão por aplicação de pressão e calor. 2) As impressoras de jato de tinta. [...] (sublinhou-se)
 
-7. Em consonância com as Nesh, acima transcritas, as impressoras eletrostáticas a laser pertencem ao grupo das “outras impressoras”, a que se refere a segunda parte do texto da posição 84.43. Portanto, tratando-se de uma impressora eletrostática a laser combinada com aparelhos de copiar (fotocópia e digitalização) e aparelho de telecopiar (fax), a mercadoria sob análise classifica- se na referida posição 84.43, que se desdobra nas seguintes subposições de primeiro nível:
+7. Em consonância com as Nesh, acima transcritas, as impressoras eletrostáticas a laser pertencem ao grupo das “outras impressoras”, a que se refere a segunda parte do texto da posição 84.43. Portanto, tratando-se de uma impressora eletrostática a laser combinada com aparelhos de copiar (fotocópia e digitalização) e aparelho de telecopiar (fax), a mercadoria sob análise classifica-se na referida posição 84.43, que se desdobra nas seguintes subposições de primeiro nível:
 
 Máquinas e aparelhos de impressão por meio de placas, cilindros e outros elementos de impressão da posição 84.42; outras impressoras, 84.43 aparelhos de copiar e aparelhos de telecopiar (fax), mesmo combinados entre si; partes e acessórios. - Máquinas e aparelhos de impressão por meio de placas, cilindros e 8443.1 outros elementos de impressão da posição 84.42 - Outras impressoras, aparelhos de copiar e aparelhos de telecopiar 8443.3 (fax), mesmo combinados entre si
 

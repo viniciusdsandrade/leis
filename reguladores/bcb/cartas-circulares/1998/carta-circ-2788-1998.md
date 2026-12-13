@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002788
 
 Esclarece a respeito da publicacao de demonstracoes financeiras.
 
-Tendo em vista duvidas suscitadas pelo mercado a res- peito do contido na Circular n. 2.804, de 11.02.98, que estabelece diretrizes para publicacao de demonstracoes financeiras pelas insti- tuicoes financeiras e demais instituicoes autorizadas a funcionar pe- lo Banco Central do Brasil, esclarecemos que, nos termos do art. 9. do citado normativo, referidas instituicoes devem observar, alem dos comandos constantes da mencionada Circular, o disposto na legislacao e regulamentacao especificas, relativo a publicacao de demonstracoes financeiras.
+Tendo em vista duvidas suscitadas pelo mercado a respeito do contido na Circular n. 2.804, de 11.02.98, que estabelece diretrizes para publicacao de demonstracoes financeiras pelas instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil, esclarecemos que, nos termos do art. 9. do citado normativo, referidas instituicoes devem observar, alem dos comandos constantes da mencionada Circular, o disposto na legislacao e regulamentacao especificas, relativo a publicacao de demonstracoes financeiras.
 
 Brasilia, 19 de fevereiro de 1998.
 

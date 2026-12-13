@@ -19,11 +19,11 @@ GOVÊRNO DA PARAÍBA
 
 LEI N° 656, de 5 de dezembro de 1951. Autoriza o, Poder Executivo construir um predio para a Cadeia Pu- olica e Delegacia da cidade de Pianco
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica o Poder Executivo autoriza do a construir um prédio destinado a Cadeia Pública e à Delega cia de Policia da cidade de Plancó.
 
-**Art. 2º** - Para atender às despesas decor- rentes da presente Lei, fica aberto, à Secretaria competente, o crédito especial de $ 400 000,00 (quatrocentos mil cruzeiros).
+**Art. 2º** - Para atender às despesas decorrentes da presente Lei, fica aberto, à Secretaria competente, o crédito especial de $ 400 000,00 (quatrocentos mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 630 da Proclamação da República. Ja tuas de Lima Tos Mensa
 

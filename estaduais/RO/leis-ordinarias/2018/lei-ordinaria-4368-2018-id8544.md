@@ -21,13 +21,13 @@ LEI N° 4.368, DE 27 DE AGOSTO DE 2018. Dispõe sobre a exigência de garantia d
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Todos os órgãos da Administração Pública Direta, Indireta e Fundacional do Estado deverão exigir das empresas vencedoras de processos licitatórios pertinentes a obras e serviços, inclusive de publicidade, como condição para assinatura de contrato, a comprovação ou o compromisso de adoção de mecanismo para garantir a equidade sala- rial entre homens e mulheres com o mesmo cargo, atribuições e tempo de serviço, e com graus de instrução iguais ou equivalentes.
+**Art. 1°.** Todos os órgãos da Administração Pública Direta, Indireta e Fundacional do Estado deverão exigir das empresas vencedoras de processos licitatórios pertinentes a obras e serviços, inclusive de publicidade, como condição para assinatura de contrato, a comprovação ou o compromisso de adoção de mecanismo para garantir a equidade salarial entre homens e mulheres com o mesmo cargo, atribuições e tempo de serviço, e com graus de instrução iguais ou equivalentes.
 
-**Art. 2º.** A empresa vencedora de processo licitatório deverá comprovar documen- talmente o cumprimento da exigência de equidade salarial em seu quadro de funcioná- rios no prazo de 5 (cinco) dias, contados da publicação do resultado da licitação e prorro- gável, justificadamente, por igual período e uma única vez, por meio de:
+**Art. 2º.** A empresa vencedora de processo licitatório deverá comprovar documentalmente o cumprimento da exigência de equidade salarial em seu quadro de funcionários no prazo de 5 (cinco) dias, contados da publicação do resultado da licitação e prorrogável, justificadamente, por igual período e uma única vez, por meio de:
 
 I - documento assinado por contador responsável, contendo o nome de todos os funcionários e respectivos cargos, tempo de serviço, grau de instrução, raça declarada e remuneração; e
 
-II - relatório sobre ações afirmativas adotadas para garantir a igualdade de condi- ções no ingresso e na ascensão profissional, e o combate às práticas discriminatórias, in- clusive de raça e à ocorrência de assédios moral e sexual na empresa pelo menos nas áreas de:
+II - relatório sobre ações afirmativas adotadas para garantir a igualdade de condições no ingresso e na ascensão profissional, e o combate às práticas discriminatórias, inclusive de raça e à ocorrência de assédios moral e sexual na empresa pelo menos nas áreas de:
 
 a) política de benefícios;
 
@@ -37,13 +37,13 @@ Major Amarante 390 Arigolândia Porto Velho|RO.
 
 c) capacitação e treinamento.
 
-**§ 1º.** A empresa que não contar com mecanismo de garantia de equidade salarial no ato do chamamento para assinatura do contrato poderá apresentar, no mesmo prazo esta- belecido no caput, plano para adoção das ações elencadas no inciso II deste artigo, ou outras que visem ao alcance do mesmo objetivo, com prazo para implantação de no má- ximo 90 (noventa) dias.
+**§ 1º.** A empresa que não contar com mecanismo de garantia de equidade salarial no ato do chamamento para assinatura do contrato poderá apresentar, no mesmo prazo estabelecido no caput, plano para adoção das ações elencadas no inciso II deste artigo, ou outras que visem ao alcance do mesmo objetivo, com prazo para implantação de no máximo 90 (noventa) dias.
 
-**§ 2º.** O plano para adoção das ações afirmativas apresentado pela empresa vencedo- ra deverá constar de cláusula do contrato a ser assinado com a Administração Pública, e o não comprometimento do mesmo ensejará a rescisão do contrato e demais consequências legais.
+**§ 2º.** O plano para adoção das ações afirmativas apresentado pela empresa vencedora deverá constar de cláusula do contrato a ser assinado com a Administração Pública, e o não comprometimento do mesmo ensejará a rescisão do contrato e demais consequências legais.
 
-**Art. 3º.** A exigência de que trata o artigo 1° desta Lei e os prazos para comprovação de seu atendimento deverão constar dos editais de licitação publicados pelos órgãos pú- blicos estaduais.
+**Art. 3º.** A exigência de que trata o artigo 1° desta Lei e os prazos para comprovação de seu atendimento deverão constar dos editais de licitação publicados pelos órgãos públicos estaduais.
 
-**Art. 4º.** A empresa vencedora de processo licitatório que não aceitar as condições impostas por esta Lei ficará impedida de assinar o respectivo termo de contrato, ficando a Administração Pública autorizada a convocar os licitantes remanescentes, na ordem de classificação, para fazê-lo em igual prazo e nas mesmas condições propostas pelo primei- ro classificado, inclusive quanto aos preços atualizados de conformidade com o ato con- vocatório, ou revoga a licitação, de acordo com o dispositivo pela Lei Federal n° 8.666, de 21 de junho de 1993.
+**Art. 4º.** A empresa vencedora de processo licitatório que não aceitar as condições impostas por esta Lei ficará impedida de assinar o respectivo termo de contrato, ficando a Administração Pública autorizada a convocar os licitantes remanescentes, na ordem de classificação, para fazê-lo em igual prazo e nas mesmas condições propostas pelo primeiro classificado, inclusive quanto aos preços atualizados de conformidade com o ato convocatório, ou revoga a licitação, de acordo com o dispositivo pela Lei Federal n° 8.666, de 21 de junho de 1993.
 
 **Art. 5º.** As despesas decorrentes da execução desta Lei correrão a conta de dotações orçamentárias próprias.
 

@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI NO 9, DE 05 DE DEZEMBRO DE 1983. Autoriza o Poder Executivo a contratar empréstimo com a Cai- xa Econômica Federal e dá providências cor relatas. Faço saber que a ASSEMBLÉIA LEGISLATIVA decre ta e eu sanciono a seguinte lei:
+LEI NO 9, DE 05 DE DEZEMBRO DE 1983. Autoriza o Poder Executivo a contratar empréstimo com a Caixa Econômica Federal e dá providências cor relatas. Faço saber que a ASSEMBLÉIA LEGISLATIVA decre ta e eu sanciono a seguinte lei:
 
-**Art. 1º** Fica o Poder Executivo autorizado a, em nome do Estado de Rondônia, contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvol vimento Social - FAS, no valor equivalente a 136.948,42 Obriga ções Reajustáveis do Tesouro Nacional - ORTN, destinado à im- plantação de Penitenciária Agro-Industrial do Estado de Rondô- nia.
+**Art. 1º** Fica o Poder Executivo autorizado a, em nome do Estado de Rondônia, contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvol vimento Social - FAS, no valor equivalente a 136.948,42 Obriga ções Reajustáveis do Tesouro Nacional - ORTN, destinado à implantação de Penitenciária Agro-Industrial do Estado de Rondônia.
 
-**Art. 2º** Para garantia do principal e acessó- rios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto sobre Circulação de Mercadorias - ICM (ou Fundo de Par ticipação dos Estados), durante o prazo de vigência do contra- to de financiamento autorizado por esta Lei.
+**Art. 2º** Para garantia do principal e acessórios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto sobre Circulação de Mercadorias - ICM (ou Fundo de Par ticipação dos Estados), durante o prazo de vigência do contrato de financiamento autorizado por esta Lei.
 
-**Art. 3º** O Poder Executivo consignará nos or- çamentos anual e plurianual do Estado, durante o prazo que vier estabelecido para o financiamento, dotações suficien- a\_\_ ser tes à amortização do principal e acessórios resultantes do cum primento desta Lei.
+**Art. 3º** O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante o prazo que vier estabelecido para o financiamento, dotações suficien- a\_\_ ser tes à amortização do principal e acessórios resultantes do cum primento desta Lei.
 
 **Art. 4º** Esta Lei entrará em vigor a partir da data de sua publicação.
 
-**Art. 50** Revogam-se as disposições em contrá- rio, Palácio do Governo, de dezembro de 1983. лир JORGE TEIXEIRA DE OLIVEIRA Governador
+**Art. 50** Revogam-se as disposições em contrário, Palácio do Governo, de dezembro de 1983. лир JORGE TEIXEIRA DE OLIVEIRA Governador
 
 Oftelel COXERMO DO EB! nº 466 do dia 7 1 12183 Diárie Publicado no

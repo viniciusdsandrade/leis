@@ -21,7 +21,7 @@ LEI N. 1.625 de 7 de dezembro de 1956 Altera dispositivos da Lel n° 991 de 14 d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte:
 
-**Art. 10** - O art. 24 de Lei n° 991, de 14 de de zembro de 1953, passará a ter a seguinte redação: "Art. 24 - Compete às 1ª e 28 Câmaras pro cessar e julgar todos os feitos, recursos e in cidentes, de natureza civel e criminal, afetos ao conhecimento do Tribunal de Justiça, inclu- sive os pedidos originarios de "habeas-corpus", Se o e da ritual do a pa corajade. Juiz de Direito, bem como todos os feitos que nao estejam compreendidos na competencia Tribunal Pleno, "ex-vi" do disposto no artigo antecedente".
+**Art. 10** - O art. 24 de Lei n° 991, de 14 de de zembro de 1953, passará a ter a seguinte redação: "Art. 24 - Compete às 1ª e 28 Câmaras pro cessar e julgar todos os feitos, recursos e in cidentes, de natureza civel e criminal, afetos ao conhecimento do Tribunal de Justiça, inclusive os pedidos originarios de "habeas-corpus", Se o e da ritual do a pa corajade. Juiz de Direito, bem como todos os feitos que nao estejam compreendidos na competencia Tribunal Pleno, "ex-vi" do disposto no artigo antecedente".
 
 **Art. 20** - É suprimida a letra 1, do inciso ... xxiii, do art. 25, da bel ne 991. art.Ạ e - O art. 220 do mesmo diploma passaré a ter a seguínte redaçao: ạArt. 220 - Serao de ferlas coletivas, n ribunal de Justiça, os periodos de 15 a 30 Junho e de l° de dezembro a 15 de janeiroii
 

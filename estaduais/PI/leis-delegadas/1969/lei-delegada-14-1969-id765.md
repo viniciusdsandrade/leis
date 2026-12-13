@@ -21,7 +21,7 @@ Lei n.. Il: de 16 de Abri1 de 19 69
 
 FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté LeF No uso das atribuições que lhe são conferidas pelo ¡to Institucional nº 8 de 02 de abril de 1969 e Resolução nº 90, de 02 de setembro de 1963, da Assen- bléia Legislativa do Estado, faz promulger a seguinte Lei Delegada:
 
-**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anual- mente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
+**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
 **§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
@@ -29,11 +29,11 @@ III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o jul- gamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
-**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por inter- médio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
+**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
-**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca infe- riores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
+**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca inferiores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
 
 ESTADODOS
 
@@ -41,7 +41,7 @@ Lei n.. Il: de 16 de Abri1 de 19 69
 
 FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté LeF No uso das atribuições que lhe são conferidas pelo ¡to Institucional nº 8 de 02 de abril de 1969 e Resolução nº 90, de 02 de setembro de 1963, da Assen- bléia Legislativa do Estado, faz promulger a seguinte Lei Delegada:
 
-**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anual- mente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
+**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
 **§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
@@ -49,11 +49,11 @@ III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o jul- gamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
-**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por inter- médio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
+**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
-**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca infe- riores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
+**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca inferiores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
 
 ESTADODOS
 
@@ -61,7 +61,7 @@ Lei n.. Il: de 16 de Abri1 de 19 69
 
 FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté LeF No uso das atribuições que lhe são conferidas pelo ¡to Institucional nº 8 de 02 de abril de 1969 e Resolução nº 90, de 02 de setembro de 1963, da Assen- bléia Legislativa do Estado, faz promulger a seguinte Lei Delegada:
 
-**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anual- mente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
+**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
 **§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
@@ -69,11 +69,11 @@ III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o jul- gamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
-**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por inter- médio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
+**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
-**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca infe- riores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
+**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca inferiores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
 
 ESTADO DO PLALY de 16 de Abril de 19 59
 
@@ -123,7 +123,7 @@ Lei n.. Il: de 16 de Abri1 de 19 69
 
 FAÇO saber que Rodoř Legislativo decretá e eu saneiro e prómułgo a segalté LeF No uso das atribuições que lhe são conferidas pelo ¡to Institucional nº 8 de 02 de abril de 1969 e Resolução nº 90, de 02 de setembro de 1963, da Assen- bléia Legislativa do Estado, faz promulger a seguinte Lei Delegada:
 
-**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anual- mente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
+**Art. 19** - Os auxílios e subvenções sociais concedidos pelo Estado, anualmente, serão discriminados e agrupados por finalidade e elemento de despesa,in tegrando anexo ao orçamento.
 
 **§ 10** - Sòmente poderão receber os auxílios e subvenções sociais as entida
 
@@ -131,14 +131,14 @@ III - prova de aceitação da comprovaçao feita ao Tribunal de Contas do Estado
 
 IV - plano de aplicação do auxílio ou subvenções sociais a ser recebi
 
-**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o jul- gamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
+**§ 20** - O pagamento dos auxílios e subvenções sociais far-se-á após o julgamento favorável, pelos órgãos de fiscalização e contrôle, das condições favo
 
-**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por inter- médio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
+**Art. 28** - A comprovação dos auxílios e subvenções sociais anteriormente rocebidos, deverão ser encaninhados ao Tribunal de Contas do Estado por intermédio da Secretaria de Estado ou órgão diretamente subordinado ao Governador , pela qual receberam o auxílio ou a subvenção social na forma estabelecida no
 
-**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca infe- riores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
+**Art. 30** - A Lei orçamentária consignará, anualmente, recursos nunca inferiores à proposta do Executivo e suficientes para atender os auxílios e subven ções, obedecido o critério de afinidade entre a atividade principal da Secreta ria de Estado ou órgão subordinado diretamente ao Governador e a finalidade a
 
-Art. 4e - Revogadas as disposições en contrário, a presente lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, en Teresina, 16 de abril đe 1969. Yamos лино Sibr Dulco Rito de ence Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do més de abril do ano de mil nove- centos e sessanta e nove.
+Art. 4e - Revogadas as disposições en contrário, a presente lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, en Teresina, 16 de abril đe 1969. Yamos лино Sibr Dulco Rito de ence Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do més de abril do ano de mil novecentos e sessanta e nove.
 
-Art. 4e - Revogadas as disposições en contrário, a presente lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, en Teresina, 16 de abril đe 1969. Yamos лино Sibr Dulco Rito de ence Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do més de abril do ano de mil nove- centos e sessanta e nove.
+Art. 4e - Revogadas as disposições en contrário, a presente lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, en Teresina, 16 de abril đe 1969. Yamos лино Sibr Dulco Rito de ence Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do més de abril do ano de mil novecentos e sessanta e nove.
 
-**Art. 40** - Pevogadas as disposições en contrário, a presente lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, en Teresina, 16 de abril de 1969. Nunes E шко Sebastián Outo Ribeiro de inic Selada, numerada, sancionada e pronulsada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do mês de abril do ano de mil nove- centos e sessanta e nove. шло NUNES FILHO AURI . DO GOVÊRNO. SECRETÁRIO DE ES DO.
+**Art. 40** - Pevogadas as disposições en contrário, a presente lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, en Teresina, 16 de abril de 1969. Nunes E шко Sebastián Outo Ribeiro de inic Selada, numerada, sancionada e pronulsada a presente Lei, na Secretaria de Estado do Govêrno, aos dezesseis dias do mês de abril do ano de mil novecentos e sessanta e nove. шло NUNES FILHO AURI . DO GOVÊRNO. SECRETÁRIO DE ES DO.

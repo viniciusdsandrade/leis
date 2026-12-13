@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA de 1948
 
-LEI N. 118, de 6 de SETEMBRO Autoriza a construção de um Grupo Escolar na Vila de Mal- ta, municipiò de Pombal, e da ou tras providencias.
+LEI N. 118, de 6 de SETEMBRO Autoriza a construção de um Grupo Escolar na Vila de Malta, municipiò de Pombal, e da ou tras providencias.
 
 O Governador do Estado da Paraba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a mandar construir um Grupo Escolar na Vila de Malta do Muni- cípio de Pombal.
+**Art. 1º** - Fica o Poder Executivo autorizado a mandar construir um Grupo Escolar na Vila de Malta do Município de Pombal.
 
 **Art. 2º** - Para execução da presente lei fica o Govêrno do Estado autorizado a abrir o crédito de cento e dois mil, cento e trinta e cinco cruzeiros ($ 102.135,00) , à Secretaria de Educação e Saúde.
 

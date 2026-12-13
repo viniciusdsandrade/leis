@@ -31,9 +31,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 1° de setembro de 2020, 132° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/09/2020, às 18:12, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/09/2020, às 18:12, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013206464 e o código CRC 39A6AF93.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013206464 e o código CRC 39A6AF93.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.316931/2020-39 SEI nº 0013206464
 

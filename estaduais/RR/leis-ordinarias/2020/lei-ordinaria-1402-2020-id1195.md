@@ -35,7 +35,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **§ 2º** Dentre os tipos de vitimização, objeto do REVEAL, incluem-se: vítimas de ocorrência em serviço ou em razão do serviço, bem como outros tipos de vitimização fora do envolvimento direto com a função, como homicídio consumado ou tentado, latrocínio, suicídio tentado ou
 
-SEMBLEIA EGISLATIVA consumado, roubo, furto, óbito ou lesão corporal por acidente de trânsito, outros tipos de lesão corporal, violência doméstica, alcoolismo, entorpecentes, doenças virais, incluindo- se doenças causadoras de epidemias.
+SEMBLEIA EGISLATIVA consumado, roubo, furto, óbito ou lesão corporal por acidente de trânsito, outros tipos de lesão corporal, violência doméstica, alcoolismo, entorpecentes, doenças virais, incluindo-se doenças causadoras de epidemias.
 
 **§ 3º** O Relatório deverá conter dados que identifiquem o nome do Encarregado da Aplicação da Lei, instituição a qual pertence, data de ingresso na instituição, data de nascimento, data da ocorrência e data dos óbitos, se for o caso, horário e local do fato, sexo, causa da morte, tipo de crime em que foi vítima, no caso de ocorrência criminal, partes do corpo atingidas, síntese da dinâmica do fato, entre outros detalhamentos com vistas a robustecer a análise do caso.
 

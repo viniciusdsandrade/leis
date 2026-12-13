@@ -21,13 +21,13 @@ LEI N. 0 5. 432 , de 19 de agosto de 19 91
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ficam criados os abrigos, vinculados à Se- cretaria de Interior e Justiça, para acolhimento provisório de mu- lheres e crianças vítimas de violência, principalmente física e sexual, bem como para a sua subsistência, Assistência Jurídica,Médi ca, Psicológia e de inserção no mercado de trabalho.
+**Art. 10** - Ficam criados os abrigos, vinculados à Secretaria de Interior e Justiça, para acolhimento provisório de mulheres e crianças vítimas de violência, principalmente física e sexual, bem como para a sua subsistência, Assistência Jurídica,Médi ca, Psicológia e de inserção no mercado de trabalho.
 
 Onico - As mulheres e crianças vítimas de violência § física ou sexual serão encaminhadas aos abrigos pelas Delegacias de Defesa da Mulher.
 
-**Art. 20** - Os recursos destinados a criação, manuten- ção e funcionamento destes abrigos terão origem no orçamento da Se- cretaria de Interior e Justiça.
+**Art. 20** - Os recursos destinados a criação, manutenção e funcionamento destes abrigos terão origem no orçamento da Secretaria de Interior e Justiça.
 
-**Art. 30** - Fica criada uma comissão especial da Secre- taria referida no artigo lo, com a função de coordenar a implantação e funcionamento destes abrigos, composta por:
+**Art. 30** - Fica criada uma comissão especial da Secretaria referida no artigo lo, com a função de coordenar a implantação e funcionamento destes abrigos, composta por:
 
 I - 01 (um) representante da Secretaria de Segurança
 
@@ -35,15 +35,15 @@ I - 01 (um) representante da Secretaria de Segurança
 
 II - 01 (um) representante da Procuradoria Geral da Justiça;
 
-III - 02 (dois) representantes dos Movimen- tos Organizados de Mulheres;
+III - 02 (dois) representantes dos Movimentos Organizados de Mulheres;
 
 IV - 01 (um) representante da Defensoria
 
 V - 01 (um) representante da Secretaria de Interior e Justiça;
 
-§ único - O Governador do Estado nomeará os participantes da Comissão, mediante consulta prévia a Õrgãos e Secretarias envolvidos e às Entidades do Movimento de Mu- lheres.
+§ único - O Governador do Estado nomeará os participantes da Comissão, mediante consulta prévia a Õrgãos e Secretarias envolvidos e às Entidades do Movimento de Mulheres.
 
-**Art. 40** - Esta Lei será regulamentada no pra- zo de 90 (noventa) dias após a sua aprovação.
+**Art. 40** - Esta Lei será regulamentada no prazo de 90 (noventa) dias após a sua aprovação.
 
 **Art. 50** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -289,7 +289,7 @@ Da Taxa de Cadastro de Promotor e de Estabelecimento que Comercializa Insumos Ve
 
 ##### Seção III Do Lançamento
 
-**Art. 52.** A taxa de registro de estabelecimento avícola será lançada pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando- se a adequação às legislações vigentes.
+**Art. 52.** A taxa de registro de estabelecimento avícola será lançada pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando-se a adequação às legislações vigentes.
 
 #### CAPÍTULO XVII DA EMISSÃO DE GUIA DE TRÂNSITO ANIMAL – GTA
 
@@ -305,7 +305,7 @@ Da Taxa de Cadastro de Promotor e de Estabelecimento que Comercializa Insumos Ve
 
 ##### Seção III Do Lançamento
 
-**Art. 55.** A taxa de emissão de Guia de Trânsito Animal será lançada pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando- se a adequação às legislações vigentes.
+**Art. 55.** A taxa de emissão de Guia de Trânsito Animal será lançada pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando-se a adequação às legislações vigentes.
 
 #### CAPÍTULO XVIII DA EMISSÃO DE TERMO DE TRANSFERÊNCIA DE ANIMAIS
 
@@ -333,7 +333,7 @@ Da Taxa de Cadastro de Promotor e de Estabelecimento que Comercializa Insumos Ve
 
 ##### Seção III Do Lançamento
 
-**Art. 61.** A taxa de realização de Eventos Agropecuários será lançada pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando- se a adequação às legislações vigentes.
+**Art. 61.** A taxa de realização de Eventos Agropecuários será lançada pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando-se a adequação às legislações vigentes.
 
 #### CAPÍTULO XX DA TAXA DE SERVIÇOS REFERENTE AO PROGRAMA NACIONAL DE CONTROLE E ERRADICAÇÃO DA BRUCELOSE E DA TUBERCULOSE ANIMAL – PNCEBT
 
@@ -363,7 +363,7 @@ Da Taxa de Cadastro de Promotor e de Estabelecimento que Comercializa Insumos Ve
 
 ##### Seção III Do Lançamento
 
-**Art. 68.** As Taxas de Serviços Referente ao Programa Nacional de Controle e Erradicação da Brucelose e Tuberculose Animal serão lançadas pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando- se a adequação às legislações vigentes.
+**Art. 68.** As Taxas de Serviços Referente ao Programa Nacional de Controle e Erradicação da Brucelose e Tuberculose Animal serão lançadas pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando-se a adequação às legislações vigentes.
 
 #### CAPÍTULO XXI DA TAXA DOS SERVIÇOS DA DEFESA ANIMAL
 
@@ -385,7 +385,7 @@ Da Taxa de Cadastro de Promotor e de Estabelecimento que Comercializa Insumos Ve
 
 ##### Seção III Do Lançamento
 
-**Art. 73.** As Taxas dos Serviços da Defesa Animal serão lançadas pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando- se a adequação às legislações vigentes.
+**Art. 73.** As Taxas dos Serviços da Defesa Animal serão lançadas pelo órgão competente após requerimento da pessoa física ou jurídica interessada junto ao órgão competente de fiscalização, controle zoossanitário e trânsito de animais, constatando-se a adequação às legislações vigentes.
 
 #### CAPÍTULO XXII DA TAXA DE SERVIÇOS RELATIVOS À INSPEÇÃO ANIMAL
 
@@ -421,7 +421,7 @@ Da Taxa de Cadastro de Promotor e de Estabelecimento que Comercializa Insumos Ve
 
 ##### Seção I Da Fundamentação
 
-**Art. 81.** A Taxa de Defesa Sanitária Animal e a Taxa de Indenização destinam- se a formação de fundos financeiros para a indenização a produtores, na hipótese de sacrifícios sanitários, abate sanitário ou destruição de produtos de origem animal afetados por zoonoses indenizáveis, em conformidade com a Lei nº 2.923 de 27 de outubro de 2004, combinado com a
+**Art. 81.** A Taxa de Defesa Sanitária Animal e a Taxa de Indenização destinam-se a formação de fundos financeiros para a indenização a produtores, na hipótese de sacrifícios sanitários, abate sanitário ou destruição de produtos de origem animal afetados por zoonoses indenizáveis, em conformidade com a Lei nº 2.923 de 27 de outubro de 2004, combinado com a
 
 Lei Federal nº 569, de 21 de dezembro de 1948 e ações de defesa sanitária animal visando a prevenção de ocorrências que prejudiquem a produção e a produtividade da pecuária ou coloquem em risco a saúde pública ou o meio ambiente.
 

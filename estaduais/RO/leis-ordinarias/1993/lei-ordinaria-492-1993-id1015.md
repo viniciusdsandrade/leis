@@ -75,7 +75,7 @@ Art. 9Q - A Lei Orçamentária incluirá, na previsão da receita e sua aplicaç
 
 DA ELABORAÇÃO DA PROPOSTA ORÇAMENTÁRIA
 
-**Art. 10** - A proposta orçamentária a ser encaminhada pelo Poder Executivo ao Poder Legislativo compor- se-á de:
+**Art. 10** - A proposta orçamentária a ser encaminhada pelo Poder Executivo ao Poder Legislativo compor-se-á de:
 
 I - Mensagem;
 
@@ -173,7 +173,7 @@ X - prioridade para projetos de desen volvimento da pesca e da psicultura.
 
 DAS DISPOSIÇÕES GERAIS
 
-**Art. 22** - A Secretaria de Estado do Planejamento e Coordenação Geral divulgará, por unidade orçamenta ria de cada órgão, fundo e entidade que integram os orçamentos de que trata esta Lei, os quadros de detalhamento de despesa, especifi cando, para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos, com os valores fi xados na forma do que dispõe o Art. 79 e parágrafo desta Lei.
+**Art. 22** - A Secretaria de Estado do Planejamento e Coordenação Geral divulgará, por unidade orçamenta ria de cada órgão, fundo e entidade que integram os orçamentos de que trata esta Lei, os quadros de detalhamento de despesa, especificando, para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos, com os valores fixados na forma do que dispõe o Art. 79 e parágrafo desta Lei.
 
 **Art. 23** - As prioridades estabelecidas na Lei de Diretrizes Orçamentárias poderão ser adequadas na propôs ta orçamentária, desde que devidamente justificadas na Mensagem de encaminhamento do Projeto de Lei.
 

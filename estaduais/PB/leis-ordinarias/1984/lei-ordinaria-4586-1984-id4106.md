@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 13 de Abril de 19 84
 
-LEI N.° 4.586 Acrescenta parágrafo único ao Artigo 91, da Lei n° 3.909, de 14 de julho de 1977, que dispõe sobre o Es- tatuto dos Policiais Militares do Es- tado da Paraíba.
+LEI N.° 4.586 Acrescenta parágrafo único ao Artigo 91, da Lei n° 3.909, de 14 de julho de 1977, que dispõe sobre o Estatuto dos Policiais Militares do Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 91** - ....
 
-**Parágrafo único** - O coronel PM, da ativa, que à epo- ca de ser transferido para a reserva remunerada, de conformidade com a letra a, dos incisos I e II, do art. 90, da mencionada Lei, se en- contrar no exercício do cargo de Comandante Geral da Polícia Militar poderá, a critério do Governador do Estado, continuar na ativa e per manecer no cargo.
+**Parágrafo único** - O coronel PM, da ativa, que à epoca de ser transferido para a reserva remunerada, de conformidade com a letra a, dos incisos I e II, do art. 90, da mencionada Lei, se encontrar no exercício do cargo de Comandante Geral da Polícia Militar poderá, a critério do Governador do Estado, continuar na ativa e per manecer no cargo.
 
 **Art.2** 9 - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 13 de abril de 1984; 968 da Proclamação da República. тихо JOSE CARLOS/DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Luiz Silvio Ramalho Secretário do Interior e Justiça
 

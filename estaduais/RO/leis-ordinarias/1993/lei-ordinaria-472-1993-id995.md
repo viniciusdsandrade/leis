@@ -29,7 +29,7 @@ Art. 2Q - Compete ã Secretaria de Estado da Educação, analisar e selecionar o
 
 **Art. 49** Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 59** - Revogam-afe ãs disposições em con- trário,
+**Art. 59** - Revogam-afe ãs disposições em contrário,
 
 ASSEMBLÉIA LEGISLAI M/A, 12 de abril de 19 93.
 

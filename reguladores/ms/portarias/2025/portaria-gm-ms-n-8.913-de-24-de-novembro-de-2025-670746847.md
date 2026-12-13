@@ -141,7 +141,7 @@ Art. I0. Publicada a portaria autorizativa do Ministério da Saúde, o Emissor d
 
 **Art. 11.** O Ministério da Saúde autorizará a emissão das debêntures incentivadas e debêntures de infraestrutura até o limite de:
 
-I - 100% (cem por cento) do valor de despesas de capital do empreendimento para os Projetos de Investimentos definidos no inciso I ou no inciso II, alínea "a", do art. 7º
+I - 100% (cem por cento) do valor de despesas de capital do empreendimento para os Projetos de Investimentos definidos no inciso I ou no inciso II, alínea "a", do art. 7º•
 
 II - 90% (noventa por cento) do valor de despesas de capital do empreendimento para os Projetos de Investimentos que atenderem as alíneas "b" ou "c" do inciso II, do art. 7º; e
 

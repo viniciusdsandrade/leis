@@ -63,7 +63,7 @@ XIII - Perfodo Probatório: periodo de apuração dos requisitos necessários à
 
 XIV - Servidor Estável: servidor efetivo aprovado no Perfodo Probatório;
 
-XV - Capacitação Profissional: processo didático- pedagógico realizado em Instituições de Ensino, por iniciativa da UEPB ou dos próprios servidores, visando a uma qualificação profissional;
+XV - Capacitação Profissional: processo didático-pedagógico realizado em Instituições de Ensino, por iniciativa da UEPB ou dos próprios servidores, visando a uma qualificação profissional;
 
 XVI - Aproveitamento: alocação de servidor ocupante de cargo extinto ou declarado desnecessário em outro cargo, conforme o disposto no Art. 28 da Lei Complementar n° 58/2003.
 
@@ -311,7 +311,7 @@ realizado até 5 (cinco) anos anteriores à sua aprovação ou realizá-lo duran
 
 Art.· 23. Será criada e regulamentada, pelo CONSUNI, Comissão de Reenquadramento, composta de dois Servidores Técnico-Administrativos indicados por seus pares, dois representantes da administração superior da Universidade e um membro convidado de outra Instituiç!o Publica de Ensino Superior, para mandato de dois meses, prorrogável por igual periodo, cuja presidência será exercida pelo membro escolhido por seus pares para cada período, executando primordialmente:
 
-I - levantamento e publicação das vagas de funções existentes, preenchidas ou não, do cargo único do pessoal técnico- administrativo, a partir da aprovação do novo Plano~
+I - levantamento e publicação das vagas de funções existentes, preenchidas ou não, do cargo único do pessoal técnico-administrativo, a partir da aprovação do novo Plano~
 
 li - reenquadramento de oficio, no prazo de 60 dias da publicação da nova estrutura do Plano dos Servidores Técnico- Administrativos dos ocupantes dos cargos da estrutura anterior para a nova configuração, respeitando-se o número de referências por antigüidade já conquistadas pelo servidor, a compatibilidade com as condições funcionais da nova função e a titulação possufda, quando for o caso~
 
@@ -395,7 +395,7 @@ PLANO ANTIGO PLANO NOVO Cargo no Plano Antigo Classe Fuf'!ção no Plano Novo Cl
 
 Artlfice GNA Carpinteiro A ~inteiro/Marceneiro ArtHice GNA Marceneiro A \_çarpinteiro/Marceneiro - Artifice Pedreiro GNA Pedreiro A Artffice Eletricista GNA Eletricista A Impressor Gráfico GNA Impressor Gráfico A Motorista GNA Motorista A - Vigilante GNA Vigilante A Mestre de Obra GNA Mestre de Obra A Telefonista GNM Operador de Centro A Telefônico 1-
 
-I•~--------------------------- - - ---- Operador de Máquina A - Reprográfi ca ---- Aux. de Laboratório de A ~--- ------------------ -- ------
+I•~--------------------------- - - ---- Operador de Máquina A - Reprográfica ---- Aux. de Laboratório de A ~--- ------------------ -- ------
 
 --
 

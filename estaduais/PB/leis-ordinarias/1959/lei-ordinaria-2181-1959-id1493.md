@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 59
 
-LEI N. 2.131 de 23 de Cutubro Cria cargos no Quadro Per manente do Estado e da outras providen- cias.
+LEI N. 2.131 de 23 de Cutubro Cria cargos no Quadro Per manente do Estado e da outras providencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - É extinta a função gratificada de Diretor da Divi - são Administrativa, símbolo PG-7, do Departamento do Serviço Social.
 
-**Art. 4º** - Para ocorrer à despesa decorrente da execução desta Lei, no corrente exercício, fica o Poder Executivo autorizado a abrir o cré- dito especial da importância até 06 150.000,00 (cento e cinquenta mil cruzei ros).
+**Art. 4º** - Para ocorrer à despesa decorrente da execução desta Lei, no corrente exercício, fica o Poder Executivo autorizado a abrir o crédito especial da importância até 06 150.000,00 (cento e cinquenta mil cruzei ros).
 
 **Art. 59** - Esta Lei entrará em vigor no data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, en essoa, de Cutubro de 1959; 712 da Procianação da República. ния
 

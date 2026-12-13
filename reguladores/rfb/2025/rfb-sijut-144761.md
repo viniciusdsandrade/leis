@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144761
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144761/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144761"
-sha256_texto: "ceb4647ce1d29d3611cbb5e6a0a630ba14dcd7dfa91c87bf109c10e186f4f182"
+sha256_texto: "f8f20b1d4c4556baaaa4052a6c6ab92d28a46f047ea637e1072e9aef24aa4df7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 90, de 18 de junho de 2025
@@ -84,7 +84,7 @@ art. 25 da Instrução Normativa RFB nº 2.058, de 2021. 13. O segundo momento d
 
 II – Primeira e segunda indagações da consulente 16. Em sua primeira indagação, a consulente descreve uma situação em que adquire
 
-insumos sujeitos à alíquota zero da Contribuição para o PIS/Pasep e da Cofins, para utilizá-los na produção de bens sujeitos ao pagamento dessas contribuições, e indaga se está autorizada a apurar créditos da não cumulatividade dessas contribuições vinculados ao frete na referida aquisição, que foi pago por ela. Em outras palavras, a interessada indaga se, na aquisição de insumos, a apuração dos créditos vinculados ao frete pago pelo adquirente segue o mesmo regime jurídico da apuração dos créditos vinculados aos referidos insumos. 17. A sistemática de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins foi instituída pelas Leis nº 10.637, de 2002, e nº 10.833, de 2003, respectivamente, e baseia- se em um sistema de creditamento exaustivo estabelecido no art. 3º dessas leis. Transcreve-se o disposto da Lei nº 10.833, de 2003 (grifou-se):
+insumos sujeitos à alíquota zero da Contribuição para o PIS/Pasep e da Cofins, para utilizá-los na produção de bens sujeitos ao pagamento dessas contribuições, e indaga se está autorizada a apurar créditos da não cumulatividade dessas contribuições vinculados ao frete na referida aquisição, que foi pago por ela. Em outras palavras, a interessada indaga se, na aquisição de insumos, a apuração dos créditos vinculados ao frete pago pelo adquirente segue o mesmo regime jurídico da apuração dos créditos vinculados aos referidos insumos. 17. A sistemática de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins foi instituída pelas Leis nº 10.637, de 2002, e nº 10.833, de 2003, respectivamente, e baseia-se em um sistema de creditamento exaustivo estabelecido no art. 3º dessas leis. Transcreve-se o disposto da Lei nº 10.833, de 2003 (grifou-se):
 
 Lei nº 10.833, de 2003:
 

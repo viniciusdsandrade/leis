@@ -33,7 +33,7 @@ gislativo do Estado decreta e promulga a seguinte Lei.
 
 - 236 -ł
 
-**Art. 1º** - Fica concedida a D. Luzia de Mesquita Lei- te, viúva do funcionário público falecido Gustavo Justivo Leite, uma pensão no valor de O$ 200,00 (duzentos cruzeiros) menaais.
+**Art. 1º** - Fica concedida a D. Luzia de Mesquita Leite, viúva do funcionário público falecido Gustavo Justivo Leite, uma pensão no valor de O$ 200,00 (duzentos cruzeiros) menaais.
 
 **Art. 2º** - A presente Lei autoriza o Govêrno do Esta-' do a abrir o crédito especial até G$ 2.000,00 (dois mil cruzeiros), pa ra ocorrer com as despesas resultantes da sua publicação no presente - exercício, devendo as mesmas constarem nos orçamentos subsequentes.
 

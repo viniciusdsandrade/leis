@@ -637,7 +637,7 @@ XXXVIII - a Instrução nº 01/SFO, de 14 de abril de 1997;
 
 XXXIX - a Instrução nº 01/SFO, de 19 de outubro de 1996;
 
-XL - a Portaria nº 1.536, de 4 de- novembro de 1996;
+XL - a Portaria nº 1.536, de 4 de-novembro de 1996;
 
 XLI - a Portaria nº 1.533, de 4 de novembro de 1996;
 

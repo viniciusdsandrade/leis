@@ -346,7 +346,7 @@ Agulhas para anestesia- Spinal Needle
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Introdutor Direcionável Agilis NxT Dual-Reach
+Introdutor Direcionável Agilis™ NxT Dual-Reach™
 
 25351.049942/2025-01 / 10332340529
 

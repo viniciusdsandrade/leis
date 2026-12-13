@@ -177,13 +177,13 @@ Bainha Medikit
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1185250247
 
-Acquire Flexible - Dispositivo de Biopsia (FNB) para Ecografia Endoscópica
+Acquire™ Flexible - Dispositivo de Biopsia (FNB) para Ecografia Endoscópica
 
 25351.348505/2017-43 / 10341350921
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0879618248
 
-Cateter-balão para PTA com revestimento de paclitaxel Ranger Over-the-wire
+Cateter-balão para PTA com revestimento de paclitaxel Ranger™ Over-the-wire
 
 25351.509842/2020-25 / 10341350986
 
@@ -623,7 +623,7 @@ Conjunto de extensão para alimentação MIC-KEY
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1185159240
 
-Allplex Bacterial Vaginosis plus Assay
+Allplex™ Bacterial Vaginosis plus Assay
 
 25351.584932/2022-67 / 80102512926
 

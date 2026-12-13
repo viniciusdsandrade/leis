@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pedrasdemariadacruz.mg.leg.br/norma/21"
 fonte_texto: "https://sapl.pedrasdemariadacruz.mg.leg.br/media/sapl/public/normajuridica/1999/21/lei_organica_municipal.pdf"
 sha256_fonte: "a74f47f436c2f49ee490faa7ec093f7fc33ae20814c5ce30cc37bcfe487d89f0"
-sha256_texto: "176985961c64cf9b7465ea8a7f2fab68fcd323fb2ecf7c13b2bfd7ac0cc4bc9e"
+sha256_texto: "b918e701129e89d08239d82fa67a180d538be31ccdf47d7ae4677e962e830264"
 baixado_em: "2026-10-15"
 ---
 
@@ -398,7 +398,7 @@ I - em qualquer dos poderes do Município, por servidor público. ocupante de ca
 
 **§ 1°** - As empresas públicas municipais e as sociedades de economia mista da administração indireta adotarão o regime celetista.
 
-**§ 2°** - O regime jurídico único do servidor público municipal decorrerá dos seguintes fundamentos: - valorização e dignificação da função pública e do servidor público; - profissionalização e aperfeiçoamento do servidor público; constituição de quadro dirigente, mediante formação e aperfeiçoamento de adminis- tradores, em consonância com critérios profissionais éticos especialmente estabele- cidos; - sistema de mérito objetivamente apurado para ingresso no serviço e desenvolvimento na carreira; - remuneração compatível com a complexidade e responsabilidade das tarefas e com escolaridade exigida para o seu desempenho.
+**§ 2°** - O regime jurídico único do servidor público municipal decorrerá dos seguintes fundamentos: - valorização e dignificação da função pública e do servidor público; - profissionalização e aperfeiçoamento do servidor público; constituição de quadro dirigente, mediante formação e aperfeiçoamento de administradores, em consonância com critérios profissionais éticos especialmente estabelecidos; - sistema de mérito objetivamente apurado para ingresso no serviço e desenvolvimento na carreira; - remuneração compatível com a complexidade e responsabilidade das tarefas e com escolaridade exigida para o seu desempenho.
 
 **§ 3°** - Ao servidor público, que, por acidente ou por doença se tornar inapto para exercer sua função de origem, o Município assegurará o direito à reabilitação a uma nova função, sem perdas de qualquer espécies.
 
@@ -468,7 +468,7 @@ Parágrafo Único - Os cargos de direção da entidade serão ocupados por servi
 
 **Art. 55** - O servidor público municipal será responsável, perante o Município, civil, criminal e administrativamente, pelos atos que praticar no exercício de cargo ou função, ou a pretexto de exercê - los .
 
-**§ 1°** As cominações civis, penais e disciplinares podem acumular- se. Sendo umas e outras independentes entre si, bem como as instâncias civil, penal e administrativa.
+**§ 1°** As cominações civis, penais e disciplinares podem acumular-se. Sendo umas e outras independentes entre si, bem como as instâncias civil, penal e administrativa.
 
 **§ 2°** A responsabilidade civil decorre de procedimento doloso ou culposo que importe em prejuízo para o Município, ou de terceiro, reconhecida expressamente pelo servidor, ou declarada em sentença judicial com trânsito em julgado.
 
@@ -1166,11 +1166,11 @@ Art. 181- Os portadores de deficiência física e de limitação sensorial, assi
 
 #### CAPÍTULO IV DA POLÍTICA RURAL
 
-**Art. 182** - A política de desenvolvimento rural municipal estabelecida de conformidade com diretrizes gerais fixadas em lei; tem por objetivo orientar e direcionar a ação do Poder Público Municipal no planejamento e na execução das atividades de apoio à produção, comercialização, armazenamento, agro- industrialização transporte e abastecimento de insumos e produtos.
+**Art. 182** - A política de desenvolvimento rural municipal estabelecida de conformidade com diretrizes gerais fixadas em lei; tem por objetivo orientar e direcionar a ação do Poder Público Municipal no planejamento e na execução das atividades de apoio à produção, comercialização, armazenamento, agroindustrialização transporte e abastecimento de insumos e produtos.
 
 **Art. 183** - Fica instituído o fomento à agropecuária, observadas as Cidições do municipio, através de programas a serem fixados em lei inclusive a criação de Secretaria Municipal de Agricultura ou órgão equivalente que deve gerir toda a política rural do Município.
 
-**Art. 184** - O Município para sua política desenvolvimentarista, assentada na livre iniciativa e nos superiores interesses da coletividade, terá como instrumento básico a elaboração do Plano de Desenvolvimento Agropecuário e Agro- industrial de Pedras de Maria da Cruz.
+**Art. 184** - O Município para sua política desenvolvimentarista, assentada na livre iniciativa e nos superiores interesses da coletividade, terá como instrumento básico a elaboração do Plano de Desenvolvimento Agropecuário e Agro-industrial de Pedras de Maria da Cruz.
 
 **§ 1°** - As diretrizes para elaboração do plano serão estabelecidas pelo Conselho Municipal de Agropecuária, a ser criado por Lei, com representantes do Poder Público, Produtores independentes, trabalhadores, comerciantes, Associações de produtores, Cooperativas, tendo ainda, a participação efetiva de órgãos técnicos de diversas áreas e especificações.
 
@@ -1524,7 +1524,7 @@ Art. 2" - Os Servidores remanescentes do Município de origem. efetivos ou está
 
 **Art. 5°** - A proteção dos bens, serviços e instalações do Municipio poderá ficar à cargo a Polícia Militar do estado, mediante convênio. até que seja instituída a Guarda Municipal.
 
-**Art. 6°** - O Município elaborará o Plano Diretor quando sua popu- lação atingir o número de 25.000 habitantes e o Plano de Desenvolvimento Integrado no prazo máximo de 03 (três) anos, a contar da promulgação desta Lei Orgânica. devendo, para isso, consignar a respectiva dotação, nos orçamentos anuaïs.
+**Art. 6°** - O Município elaborará o Plano Diretor quando sua população atingir o número de 25.000 habitantes e o Plano de Desenvolvimento Integrado no prazo máximo de 03 (três) anos, a contar da promulgação desta Lei Orgânica. devendo, para isso, consignar a respectiva dotação, nos orçamentos anuaïs.
 
 **Art. 7°** - O Municipio elaborará o Plano de Desenvolvimento Ag. pecuário e Agro jndustrial como parte do Plano de Desenvolvimenio integrado nos mesmos prazos e condições estabelecidas no Art 6° tatro
 

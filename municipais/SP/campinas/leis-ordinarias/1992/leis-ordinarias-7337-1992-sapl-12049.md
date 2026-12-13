@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12049"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12049/12049_texto_integral.pdf"
 sha256_fonte: "829bddc14b36117da0d9ff65b4c505a1b060ef52c02fc45e2a3f99ef60c4b0a0"
-sha256_texto: "dd35366aa2e35976a60621a805a6f8d4271eb26075c0fbfb444ce511ee80f369"
+sha256_texto: "a55798ba3c20b0c249e3a55313813e48d0cc2a5f30ba36a94f802838e0cd0c69"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA GERALDO VAZ UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Geraldo Vaz a Rua 83 do Parque Via Norte 3ª parte, com início na Rua Antonio Arnaldo Albergaria Pereira e término na Rua Francisco Lopes Mesquita.
+**Artigo 1º** - Fica denominada Rua Geraldo Vaz a Rua 83 do Parque Via Norte 3ª parte, com início na Rua Antonio Arnaldo Albergaria Pereira e término na Rua Francisco Lopes Mesquita.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

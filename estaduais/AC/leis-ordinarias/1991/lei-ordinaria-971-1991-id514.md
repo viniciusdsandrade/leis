@@ -85,5 +85,3 @@ baixado_em: 2026-10-13
 
 | 60% de Risco de Vida sobre o Salário Base | Diferença entre o Salário Base do Cargo e o Salário de Delegado de Nível Superior Estágio Inicial |
 | --- | --- |
-
-SEITE \\\*Arabisch 3

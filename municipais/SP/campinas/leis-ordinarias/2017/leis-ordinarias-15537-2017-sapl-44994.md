@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/44994"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44994/44994_texto_integral.pdf"
 sha256_fonte: "07b0b52cb5d93780bf36dadc44a2c65e3628db691c94b905532ada0a734d7745"
-sha256_texto: "cc0a59ac4e6be4767b035ebcad4c2c9caff30ab25ddccaa27dd10daba379878a"
+sha256_texto: "df9b5477888da1ba48dd36371ce54b58eef7a7f141d6fc2ebd98fdb519fc1a55"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ I - o sistema de garantia dos direitos da criança e do adolescente;
 
 II - a promoção, defesa e garantia do acesso da criança e do adolescente a eventos culturais e diversões públicas, como espetáculos e exposições de artes visuais, adequados ao seu desenvolvimento; e
 
-III - a divulgação de informações com o fi m de esclarecer e indicar previamente aos pais ou responsáveis a existência e o grau de incidência de conteúdos relacionados a sexo, nudez, violência e drogas em eventos culturais e diversões públicas, como espetáculos e exposições de artes visuais, permitindo-lhes escolher o que considerar adequado à formação da criança ou adolescente.
+III - a divulgação de informações com o fim de esclarecer e indicar previamente aos pais ou responsáveis a existência e o grau de incidência de conteúdos relacionados a sexo, nudez, violência e drogas em eventos culturais e diversões públicas, como espetáculos e exposições de artes visuais, permitindo-lhes escolher o que considerar adequado à formação da criança ou adolescente.
 
 **Art. 2º** Os eventos culturais e diversões públicas, como espetáculos e exposições de artes visuais, serão classificados nas seguintes categorias:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/4385"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4385/4385_texto_integral.pdf"
 sha256_fonte: "16eb923946c13c3f7e52779e48fc7f330be6d3ef43f43d71f29d4ac305af683a"
-sha256_texto: "52d70f5b34e4099791ccf029e71be396e91cb363be93a2eb08f21d9d974e65a1"
+sha256_texto: "3fadccf8e155a3ee037ee8e3500e24b962c53c7c6429a726753a0c7613418a9e"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 11.959 DE 29 DE ABRIL DE 2004 DISPÕE SOBRE A APROVAÇÃO DE NOVOS LOTE
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Para a aprovação de novos loteamentos no município de Campinas, as quadras terão a extensão máxima de 300m (trezentos metros) e a profundidade mínima de 40m (quarenta metros).
+**Art. 1º** - Para a aprovação de novos loteamentos no município de Campinas, as quadras terão a extensão máxima de 300m (trezentos metros) e a profundidade mínima de 40m (quarenta metros).
 
 **Parágrafo único** – Poderão ser aceitas alterações das dimensões definidas no caput deste artigo, desde que certificado pelo setor técnico competente, estando asseguradas as condições de acessibilidade a todos os lotes.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1868 Autoria: Vereador Sebastião dos Santos
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1868 Autoria: Vereador Sebastião dos Santos

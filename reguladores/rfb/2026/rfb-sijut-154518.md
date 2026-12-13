@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154518
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154518/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154518"
-sha256_texto: "d103e19f0c1a190492f46e0a005b03378cf4f4d3f83f72d511edac9ead91a4f5"
+sha256_texto: "88875bf7d197f36cda3ee6bb84ba0a6db4d037eef7cebf69fedbdd9be9519d7e"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 222, de 10 de novembro de 2026
@@ -149,7 +149,7 @@ D O C UM E N TO V A L ID AD O
 
 14. Como se vê, a própria lei federal define a tarifa de remuneração do serviço como a soma do preço público cobrado do usuário com a receita oriunda de outras fontes de custeio, e qualifica a diferença entre essa tarifa e a tarifa pública como déficit ou subsídio tarifário, a ser coberto, entre outras fontes, por subsídios orçamentários instituídos pelo poder público delegante. Isso indicia que a remuneração complementar descrita pelo consulente, destinada a suprir essa diferença, integra a tarifa de remuneração da prestação do serviço, isto é, o preço devido ao prestador pelo serviço prestado.
 
-15. Conforme a descrição apresentada pelo consulente, a remuneração complementar acontece para adimplir o custo do serviço de transporte público frente às concessionárias e permissionárias, quando o montante que resulta do pagamento da tarifa pública e das receitas alternativas for inferior ao valor do custo de referência acordado em contrato, sendo assim a remuneração complementar é pagamento que decorre da própria prestação de serviço. Ressalte- se, ainda, que a remuneração complementar é apurada por produção quilométrica, ou seja, é
+15. Conforme a descrição apresentada pelo consulente, a remuneração complementar acontece para adimplir o custo do serviço de transporte público frente às concessionárias e permissionárias, quando o montante que resulta do pagamento da tarifa pública e das receitas alternativas for inferior ao valor do custo de referência acordado em contrato, sendo assim a remuneração complementar é pagamento que decorre da própria prestação de serviço. Ressalte-se, ainda, que a remuneração complementar é apurada por produção quilométrica, ou seja, é
 
 mensurada em função do serviço efetivamente prestado, o que reforça seu caráter de contraprestação.
 

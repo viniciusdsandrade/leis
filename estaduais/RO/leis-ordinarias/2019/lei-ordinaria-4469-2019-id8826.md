@@ -21,15 +21,15 @@ LEI N° 4,469, DE 22 DE ABRIL DE 2019. Estabelece diretrizes para a Política Es
 
 **Art. 1°.** Ficam criadas as diretrizes que consolidam a Política Estadual de Atenção Integral a Saúde das Pessoas com Diagnóstico de Doença Renal com a finalidade de promover-lhes a qualidade de vida e melhor acesso aos serviços de saúde.
 
-**Art. 2º.** As diretrizes a que se refere o artigo 1° desta Lei, são: 1 - o atendimento integral e regionalizado para o tratamento das pessoas com doen- ça renal;
+**Art. 2º.** As diretrizes a que se refere o artigo 1° desta Lei, são: 1 - o atendimento integral e regionalizado para o tratamento das pessoas com doença renal;
 
-II - a universalização do acesso às diferentes modalidades de terapia renal substitu- tiva e aos medicamentos da assistência farmacêutica básica e excepcional;
+II - a universalização do acesso às diferentes modalidades de terapia renal substitutiva e aos medicamentos da assistência farmacêutica básica e excepcional;
 
-III - a promoção de educação permanente dos profissionais de saúde para qualifica- ção da assistência as pessoas com doença renal; e
+III - a promoção de educação permanente dos profissionais de saúde para qualificação da assistência as pessoas com doença renal; e
 
-IV - o desenvolvimento de projetos estratégicos para o estudo, bem como a incor- poração tecnológica no tratamento da doença renal.
+IV - o desenvolvimento de projetos estratégicos para o estudo, bem como a incorporação tecnológica no tratamento da doença renal.
 
-**Art. 3º.** O Estado poderá articular junto às universidades sediadas em seu território, formas de incentivá-las a realizar pesquisas e projetos com foco na doença renal e na me- lhoria da qualidade de vida das pessoas com diagnóstico de doença renal.
+**Art. 3º.** O Estado poderá articular junto às universidades sediadas em seu território, formas de incentivá-las a realizar pesquisas e projetos com foco na doença renal e na melhoria da qualidade de vida das pessoas com diagnóstico de doença renal.
 
 **Art. 4º.** Os recursos necessários a execução da Política Estadual de Atenção Integral as Pessoas com Doença Renal serão previstos no orçamento estadual.
 

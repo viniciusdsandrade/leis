@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3056"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3056/3056_texto_integral.pdf"
 sha256_fonte: "040ac6a3cf8c5243f77e4dbd911e1e40e262dc5ed7c8e77afa093b8ef874acae"
-sha256_texto: "4cddb45ac81246ff30cf907eabfb91ceb5932bd5593bfb67263948691e845ae9"
+sha256_texto: "a0794c12549a212da20b87cfda49110e25b19194c8ae0dff688c7a74dcde8175"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.769 DE 26 DE NOVEMBRO DE 2003 DENOMINA PRAÇA DE ESPORTES PRIMAVERA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça de Esportes Primavera, a praça de esportes localizada na Quadra 01 do Arruamento e Loteamento Conjunto Habitacional Presidente Costa e Silva, perimetrada pelas: Rua dos Aimorés, Avenida Pamplona, Rua Frei Francisco de Mont’Alverne, e área de propriedade da C.C.T.C. ou sucessores.
+**Art. 1º** - Fica denominada Praça de Esportes Primavera, a praça de esportes localizada na Quadra 01 do Arruamento e Loteamento Conjunto Habitacional Presidente Costa e Silva, perimetrada pelas: Rua dos Aimorés, Avenida Pamplona, Rua Frei Francisco de Mont’Alverne, e área de propriedade da C.C.T.C. ou sucessores.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3852 Autoria: Vereador Paulo Bufalo
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 26 de novembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3852 Autoria: Vereador Paulo Bufalo

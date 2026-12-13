@@ -67,9 +67,9 @@ I - realizar consulta ao órgão jurídico nos casos de previsão legal de manif
 
 II - promover as diligências necessárias à perfeita instrução dos processos, podendo requisitar ou solicitar, conforme o caso, informações externas ou de outros órgãos da Administração Pública; e
 
-III - apresentar os processos para deliberação no prazo de 30 (trinta) dias, a contar da instrução completa do processo, prorrogável por igual período, mediante justiﬁcativa nos autos, encaminhando à Secretaria-Geral para inclusão em pauta.
+III - apresentar os processos para deliberação no prazo de 30 (trinta) dias, a contar da instrução completa do processo, prorrogável por igual período, mediante justificativa nos autos, encaminhando à Secretaria-Geral para inclusão em pauta.
 
-**§ 1º** A setorial técnica competente terá o prazo de 30 (trinta) dias para atendimento das diligências, a contar do recebimento do processo, salvo justiﬁcativa nos autos.
+**§ 1º** A setorial técnica competente terá o prazo de 30 (trinta) dias para atendimento das diligências, a contar do recebimento do processo, salvo justificativa nos autos.
 
 **§ 2º** Haverá interrupção do prazo de 30 (trinta) dias quando o Diretor promover diligências no processo, na forma dos incisos I e II do caput deste artigo.
 
@@ -111,9 +111,9 @@ III - os processos classificados como sigilosos.
 
 **§ 2º** As reuniões presenciais serão realizadas quinzenalmente na sede da Antaq e preferencialmente às quintas-feiras, com início às 9 (nove) horas, quando realizadas no período da manhã, e às 15 (quinze) horas, quando realizadas no período da tarde.
 
-**§ 3º** Caberá ao Diretor-Geral deliberar sobre a solicitação justiﬁcada de alteração do calendário das Reuniões da Diretoria Colegiada, a qual será divulgada no sítio eletrônico da Agência.
+**§ 3º** Caberá ao Diretor-Geral deliberar sobre a solicitação justificada de alteração do calendário das Reuniões da Diretoria Colegiada, a qual será divulgada no sítio eletrônico da Agência.
 
-**§ 4º** Em caso de urgência justiﬁcada, o Diretor-Geral ou a maioria dos Diretores, poderá convocar reunião presencial extraordinária, com antecedência mínima de 3 (três) dias úteis, com divulgação de pauta, dia, horário e local no sítio eletrônico da Antaq.
+**§ 4º** Em caso de urgência justificada, o Diretor-Geral ou a maioria dos Diretores, poderá convocar reunião presencial extraordinária, com antecedência mínima de 3 (três) dias úteis, com divulgação de pauta, dia, horário e local no sítio eletrônico da Antaq.
 
 **Art. 14.** As decisões da Diretoria serão tomadas pelo voto da maioria absoluta de seus membros, cabendo ao Diretor-Geral o voto de qualidade, vedada a abstenção.
 
@@ -227,7 +227,7 @@ I - realizar consulta ao órgão jurídico quando houver dúvida jurídica; e
 
 II - promover as diligências internas complementares à instrução processual, quando entender cabível.
 
-**Parágrafo único.** A setorial técnica competente terá o prazo de 30 (trinta) dias para atendimento das diligências, a contar do recebimento do processo, salvo justiﬁcativa nos autos.
+**Parágrafo único.** A setorial técnica competente terá o prazo de 30 (trinta) dias para atendimento das diligências, a contar do recebimento do processo, salvo justificativa nos autos.
 
 **Art. 29.** O processo com pedido de vista deverá ser incluído automaticamente na pauta da reunião presencial subsequente pela Secretaria-Geral.
 
@@ -245,7 +245,7 @@ II - promover as diligências internas complementares à instrução processual,
 
 ##### Seção VI — Da Sustentação Oral
 
-**Art. 32.** Nas reuniões de Diretoria Colegiada, será facultada a participação das partes e/ou interessados, em causa própria ou representados por seus procuradores devidamente constituídos, a ﬁm de sustentarem oralmente suas razões.
+**Art. 32.** Nas reuniões de Diretoria Colegiada, será facultada a participação das partes e/ou interessados, em causa própria ou representados por seus procuradores devidamente constituídos, a fim de sustentarem oralmente suas razões.
 
 **§ 1º** O pedido de sustentação oral deverá ser apresentado à Secretaria-Geral, até 24 (vinte e quatro) horas antes do início da reunião da Diretoria Colegiada.
 

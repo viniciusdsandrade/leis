@@ -898,7 +898,7 @@ Máscara Nasal CARA
 
 MASIMO IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTOS MÉDICOS LTDA / 08.172.593/0001-85
 
-Oxímetro de pulso para a ponta do dedo MightySat Rx
+Oxímetro de pulso para a ponta do dedo MightySat™ Rx
 
 25351.386857/2022-71 / 81944289002
 
@@ -1370,7 +1370,7 @@ Atellica CH Proteína C Reativa de Alta Sensibilidade 2 (hCRP2)
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0035704268
 
-Família Dimension® EXL Ensaio total de vitamina D LOCI
+Família Dimension® EXL™ Ensaio total de vitamina D LOCI
 
 25351.506944/2017-93 / 10345162134
 
@@ -1414,7 +1414,7 @@ INSTRUMENTAIS DE PERFURAÇÃO MICA
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0051002264
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA ANKLE FUSION
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA ANKLE FUSION
 
 25351.459798/2021-86 / 80005430727
 

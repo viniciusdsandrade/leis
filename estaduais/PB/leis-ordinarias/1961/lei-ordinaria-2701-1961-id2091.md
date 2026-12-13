@@ -23,13 +23,13 @@ o Governador do Estado ela Pal"afba:
 
 Faço saber que o Poder Legislativo decreta e eu ::la!!. ciono a seguinte Lei:
 
-Art. lQ - É criado o Munioípio de ITAPOROROCA, ten- do por séde a Vila do mesmo nome, que fica elevada à oategoria de cidade, desmembrado do município de Mamanguape.
+Art. lQ - É criado o Munioípio de ITAPOROROCA, tendo por séde a Vila do mesmo nome, que fica elevada à oategoria de cidade, desmembrado do município de Mamanguape.
 
 **Parágrafo único** - O município ora criado terá os me smos limites do atual Distrito e constantes da vigente Lei de Divisão Administra tiva do Estado.
 
-Art. 2Q - As eleições para Prefeito, Vice-Pref eito e Vereadores realizar-se-ão em data fixada pelo Tribunal Regio- nal Eleitoral, de acôrdo com a Legislaçao em vigor.
+Art. 2Q - As eleições para Prefeito, Vice-Pref eito e Vereadores realizar-se-ão em data fixada pelo Tribunal Regional Eleitoral, de acôrdo com a Legislaçao em vigor.
 
-**Parágrafo único** - Será de sete (7) o número de Ver~ adores do municípi o . Ar t . 3Q - Fic a exti nto o Suboomissariad o de Polícia do antigo dis t rito e cri ad o o Comissar iado de Polícia de Itapo- roroca, com oa res pectivos Suplentes na f orma da Lei.
+**Parágrafo único** - Será de sete (7) o número de Ver~ adores do municípi o . Ar t . 3Q - Fic a exti nto o Suboomissariad o de Polícia do antigo dis t rito e cri ad o o Comissar iado de Polícia de Itapororoca, com oa res pectivos Suplentes na f orma da Lei.
 
 **Art. 4** Q - Fica pertenoendo a o município ora criado o Cartório de Re g is t ~o Civil das Pessoas Naturais do extinto D~
 

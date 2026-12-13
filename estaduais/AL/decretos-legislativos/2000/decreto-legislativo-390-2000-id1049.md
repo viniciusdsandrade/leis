@@ -21,8 +21,8 @@ DECRETO LEGISLATIVO N: 390 de 25 de dexkx 20 MAIO CRIA COMISSÃO PARLAMENTAR DE 
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-ART. 19 - Fica criada na forma do disposto no § 3º do arti- go 83, da Constituição do Estado de Alagoas, combinado com o artigo 128 e seus parágrafos da Resolução nº 369, de 11 de janeiro de 1993 (Regimento Interno), uma Comissão Parlamentar de Inquérito, compos- ta dos Senhores Deputados Antonio Albuquerque, Isnaldo Bulhões, Cí- cero Amélio, Francisco Carvalho, Celso Luiz, Francisco Tenório e Cí cero Ferro, para no prazo de 120 (cento e vinte) dias, apurar fatos relacionados as denúncias de sonegação fiscal, praticadas pelas dis tribuidoras, transportadoras e revendedoras retalhistas de combusti veis do Estado de Alagoas.
+ART. 19 - Fica criada na forma do disposto no § 3º do artigo 83, da Constituição do Estado de Alagoas, combinado com o artigo 128 e seus parágrafos da Resolução nº 369, de 11 de janeiro de 1993 (Regimento Interno), uma Comissão Parlamentar de Inquérito, composta dos Senhores Deputados Antonio Albuquerque, Isnaldo Bulhões, Cícero Amélio, Francisco Carvalho, Celso Luiz, Francisco Tenório e Cí cero Ferro, para no prazo de 120 (cento e vinte) dias, apurar fatos relacionados as denúncias de sonegação fiscal, praticadas pelas dis tribuidoras, transportadoras e revendedoras retalhistas de combusti veis do Estado de Alagoas.
 
 ART. 29 - Este Decreto Legislativo entrará em vigor na data de sua publicação.
 
-ART. 30 - Revogam-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Ma- ceió, 25 de maio de 2000. DEPUTADA ZIANE COSTA Presidenta PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 25 de maio de 2000. buiz Henrique Amorim Rocha Diretor Geral
+ART. 30 - Revogam-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 25 de maio de 2000. DEPUTADA ZIANE COSTA Presidenta PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 25 de maio de 2000. buiz Henrique Amorim Rocha Diretor Geral

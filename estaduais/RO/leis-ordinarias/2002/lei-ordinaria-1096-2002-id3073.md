@@ -737,7 +737,7 @@ T ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1096, DE 06 DE AGOSTO DE 2002
 
-Partes Vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformando na Lei n° 1096, de 06 de agosto de 2002, que "Dispõe sobre as Diretrizes Orça- mentárias para o exercício de 2003, e dá outras providências", nas partes referentes ao § 2° e incisos do
+Partes Vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformando na Lei n° 1096, de 06 de agosto de 2002, que "Dispõe sobre as Diretrizes Orçamentárias para o exercício de 2003, e dá outras providências", nas partes referentes ao § 2° e incisos do
 
 art 3°, art. 15 e parágrafo único e, parágrafo único do art. 35:
 
@@ -771,7 +771,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA 24.000.000,00 (vinte e quatro milhõ
 
 **Art. 35** .
 
-**Parágrafo único.** A despesa total com pessoal do Estado não excederá o percentual de 60% (sessen- ta por cento) da Receita Corrente Líquida, ficando preservado os limites e dotações consignadas aos Po- deres e órgãos constantes na redação original do projeto de lei orçamentária anual, nas suplementações e remanejamentos amparados por lei".
+**Parágrafo único.** A despesa total com pessoal do Estado não excederá o percentual de 60% (sessenta por cento) da Receita Corrente Líquida, ficando preservado os limites e dotações consignadas aos Poderes e órgãos constantes na redação original do projeto de lei orçamentária anual, nas suplementações e remanejamentos amparados por lei".
 
 ASSEMBLÉIA LEGISLA TIV A, 22 de outub o de
 

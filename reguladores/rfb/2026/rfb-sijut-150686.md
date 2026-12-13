@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150686
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150686/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150686"
-sha256_texto: "c6ca76106d85526032f5dea2e00f8fdf1b501a1f8dcc009f06c8b8f40adfb259"
+sha256_texto: "10048dac6e4afb8ed1908faf6d7eb7aa63c28f94397cb821a03749d5c632f1a0"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98113, de 13 de abril de 2026
@@ -167,7 +167,7 @@ deste último, o subitem correspondente, entendendo-se que apenas são comparáv
 
 8517.62.69 Outros, por satélite
 
-18. Por correspondência direta ao seu texto, reaplicando-se a RGC 1, o produto classifica- se no subitem 8517.62.62, que corresponde ao seu código NCM de classificação.
+18. Por correspondência direta ao seu texto, reaplicando-se a RGC 1, o produto classifica-se no subitem 8517.62.62, que corresponde ao seu código NCM de classificação.
 
 CONCLUSÃO
 

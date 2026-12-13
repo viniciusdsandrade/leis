@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7770"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7770/7770_texto_integral.pdf"
 sha256_fonte: "8252d5ac6da3c1165518979c6d045af03c9213e1fbf4e4282e33478e4df5642b"
-sha256_texto: "106608afc13e13d8ed5284f2e927efa622243bc3363cfad7220d592bb6616d03"
+sha256_texto: "e63ba9897579ec2cb11c65670c474f0eab1e9517bce2ea12be45b0bf3f3a419a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE A IMPLANTAÇÃO DE VIELAS DE PASSAGEM PARA PEDESTRES EM PROJETOS D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica proibida a implantação de vielas de passagem para pedestres em projetos de novos loteamentos no Município de Campinas.
+**Artigo 1º** - Fica proibida a implantação de vielas de passagem para pedestres em projetos de novos loteamentos no Município de Campinas.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 22 de outubro de 1993
 

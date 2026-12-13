@@ -73,7 +73,7 @@ VETO PARCIAL
 
 Senhor Presidente da Assembléia Legislativa da Paraíba,
 
-Comunico a Vossa Excelência que, nos termos dos §§ I ° e 2° do artigo 65 da Constituição Estadual, resolvi vetar, parcialmente, por inconstitucionalidade, o inciso VI do Art. 3° do Projeto de Lei n° 5112011, que dispõe sobre o cadastro para hospedagem de ~TIanças c adolescentes em hotéis, pousadas, pensões e estabelecimentos congêneres no Estado da Paraíba e dá outras providências, manifestando- me quanto a dispositivos a seguir:
+Comunico a Vossa Excelência que, nos termos dos §§ I ° e 2° do artigo 65 da Constituição Estadual, resolvi vetar, parcialmente, por inconstitucionalidade, o inciso VI do Art. 3° do Projeto de Lei n° 5112011, que dispõe sobre o cadastro para hospedagem de ~TIanças c adolescentes em hotéis, pousadas, pensões e estabelecimentos congêneres no Estado da Paraíba e dá outras providências, manifestando-me quanto a dispositivos a seguir:
 
 "'Art. 3· ................................................................................. .
 

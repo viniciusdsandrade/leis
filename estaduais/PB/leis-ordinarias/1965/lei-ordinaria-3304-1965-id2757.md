@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 20 de
 
-LEI N.° 3.304 de 19 65 abril Autoriza o Govêrno do Es- tado a construir um Grupo Escolar no distrito de Sossêgo, no município d e Cuite.
+LEI N.° 3.304 de 19 65 abril Autoriza o Govêrno do Estado a construir um Grupo Escolar no distrito de Sossêgo, no município d e Cuite.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

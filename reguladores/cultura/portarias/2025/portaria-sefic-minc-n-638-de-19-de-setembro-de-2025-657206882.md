@@ -1391,7 +1391,7 @@ Valor Aprovado: R$ 199.996,83
 
 Prazo de Captação: 22/09/2025 à 31/12/2025
 
-Resumo do Projeto: Revisão, edição e impressão de 3 mil exemplares da Trilogia: As Aventuras de Lupita: a trilogia dos cristais falantes, por Terezitta Fernandes, autora. Promovendo o acesso à literatura infanto- juvenil de qualidade, estimulando a imaginação, a criatividade e a valorização da cultura e das belezas e patrimônio natural de Minas Gerais.
+Resumo do Projeto: Revisão, edição e impressão de 3 mil exemplares da Trilogia: As Aventuras de Lupita: a trilogia dos cristais falantes, por Terezitta Fernandes, autora. Promovendo o acesso à literatura infanto-juvenil de qualidade, estimulando a imaginação, a criatividade e a valorização da cultura e das belezas e patrimônio natural de Minas Gerais.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 

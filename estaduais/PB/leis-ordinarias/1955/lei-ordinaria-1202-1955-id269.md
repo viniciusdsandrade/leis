@@ -21,9 +21,9 @@ LEI N. 1.202, de 4 de abril de 19 55 Autoriza o, Poder Exeçutivo a a das obras 
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir crédito até a importância de @$ 100.000,00 (cem mil cruzel - ros) destinado à publicação das obras inéditas do escritor e jor- nalista Alyrio Meira Wanderley.
+**Art. 18** - Fica o Poder Executivo autorizado a abrir crédito até a importância de @$ 100.000,00 (cem mil cruzel - ros) destinado à publicação das obras inéditas do escritor e jornalista Alyrio Meira Wanderley.
 
-Art. 2ª - O produto da venda da primeira edi- ção de tais obras caberá, inteiramente, à esposa e filhos do falg cido escritor, aos quais, porigual, pertencera a propriedade lite raria das edições seguintes.
+Art. 2ª - O produto da venda da primeira edição de tais obras caberá, inteiramente, à esposa e filhos do falg cido escritor, aos quais, porigual, pertencera a propriedade lite raria das edições seguintes.
 
 **Art. 39** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de abr11 de 1955, 678 da Proclamação da República.
 

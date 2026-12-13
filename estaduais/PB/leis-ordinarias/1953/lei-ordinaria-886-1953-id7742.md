@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA LEIN. 886, de 3 de de 1953. março Abre o crédito especial de l\* 60.000,00 destinado ao Cam- po de Pouso da cidade de Areia.
+GOVERNO DA PARAÍBA LEIN. 886, de 3 de de 1953. março Abre o crédito especial de l\* 60.000,00 destinado ao Campo de Pouso da cidade de Areia.
 
 O Governador do Estado da Paralba, Faço saber que à Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

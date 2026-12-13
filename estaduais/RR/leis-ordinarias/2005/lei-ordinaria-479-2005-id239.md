@@ -81,7 +81,7 @@ XVII - PROVEDOR DO RECURSO GENÉTICO: entidade que está capacitada, de acordo c
 
 XVIII - RECURSOS BIOLÓGICOS: organismos ou partes destes, populações ou qualquer outro componente biótico de ecossistemas, compreendendo os recursos genéticos;
 
-XIX - RECURSOS GENÉTICOS: a variabilidade genética de espécies de plantas, animais e microorganismos integrantes da biodiversidade, de interesse sócio- econômico atual ou potencial, para utilização imediata ou no melhoramento genético, na biotecnologia, em outras ciências e/ou empreendimentos afins;
+XIX - RECURSOS GENÉTICOS: a variabilidade genética de espécies de plantas, animais e microorganismos integrantes da biodiversidade, de interesse sócio-econômico atual ou potencial, para utilização imediata ou no melhoramento genético, na biotecnologia, em outras ciências e/ou empreendimentos afins;
 
 XX - REPARTIÇÃO DE BENEFÍCIOS, compreende as medidas para promover e antecipar o acesso prioritário aos resultados de pesquisa e desenvolvimento, de comercialização ou de licenciamento derivados do uso de recursos genéticos providos; o acesso e transferência de tecnologia relacionada a recursos genéticos, incluindo biotecnologia e a participação em atividades de pesquisa e desenvolvimento relacionados a recursos biológicos;
 

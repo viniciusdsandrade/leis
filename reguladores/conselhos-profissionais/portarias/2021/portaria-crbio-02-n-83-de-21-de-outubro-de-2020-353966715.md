@@ -1,6 +1,6 @@
 ---
 titulo: "PORTARIA CRBIO-02 Nº 83, DE 21 DE OUTUBRO DE 2020"
-orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA  2ª REGIÃO"
+orgao: "Entidades de Fiscalização do Exercício das Profissões Liberais/CONSELHO REGIONAL DE BIOLOGIA – 2ª REGIÃO"
 tipo: "Portaria"
 numero: "83"
 data: 2020-10-21

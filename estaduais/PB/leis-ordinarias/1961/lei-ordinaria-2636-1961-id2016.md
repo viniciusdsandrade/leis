@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 61.
 
-LEI Nº2.636, de 20 de Dezembro Autoriza o Poder Exe- cutivo a subvencionar a FACULDA- DE CATOLICA DE FILOSOFIA e a FA- CUIDADE DE SERVIÇO SOCIAL, ambas de Çampina Grande e dá outras pro • Governador do Estada& Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI Nº2.636, de 20 de Dezembro Autoriza o Poder Executivo a subvencionar a FACULDADE CATOLICA DE FILOSOFIA e a FA- CUIDADE DE SERVIÇO SOCIAL, ambas de Çampina Grande e dá outras pro • Governador do Estada& Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a subvencio- nar, com r$ 120.000,00 (cento e vinte mil cruzeiros) e 0$ ....... 120.000,00 (cento e vinte mil cruzeiros) anuais, respectivamente, a FACULDADE CATÓLICA DE FILOSOFIA e FACULDADE DE SERVIÇO SOCIAL ambas de Campina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a subvencionar, com r$ 120.000,00 (cento e vinte mil cruzeiros) e 0$ ....... 120.000,00 (cento e vinte mil cruzeiros) anuais, respectivamente, a FACULDADE CATÓLICA DE FILOSOFIA e FACULDADE DE SERVIÇO SOCIAL ambas de Campina Grande.
 
 **Art. 22** - Fica, igualmente, o Poder Executivo autorizado a abrir o crédito especial até a importância de 0$ 240.000,00 (du zentos e quarenta mil cruzeiros) para atender aos encargos ora criados. Palácio do Govêrno do Estado da Paraíta, em João Pessoa, 20 de Dezembro de 1961; 72º da Proclamação da República. xe
 

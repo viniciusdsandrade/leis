@@ -21,7 +21,7 @@ Dispõesobre a revisão geral anual da remuneração dos servidorespúbti.cosati
 
 O GOVERNADOR DO ESTADODE RORAIMA Faço saber que a Assembleia Legislativa aprovou e eu sanciona a seguinte Lei:
 
-Art. lg Fica concedida. a partir de lg de janeiro de 2026, a revi-são geral anual- da remuneraçãodos servidores públicos ativos do Tri.bunat de Contas do Estado de Roraima. no percentual de 5,0% (cinco por cento), nos termosdo art. 37, X, da Constituição Federal, do art. 20-C da Consta.tuiçãodo Estadode Roraima e da Lei Estadual ne 1.297/2019.
+Art. lg Fica concedida. a partir de lg de janeiro de 2026, a revisão geral anual- da remuneraçãodos servidores públicos ativos do Tri.bunat de Contas do Estado de Roraima. no percentual de 5,0% (cinco por cento), nos termosdo art. 37, X, da Constituição Federal, do art. 20-C da Consta.tuiçãodo Estadode Roraima e da Lei Estadual ne 1.297/2019.
 
 Art. 2e As despesasdecorrentesda aplicação desta Lei correrão à conta de dotação orçamentári.a do Tribunal de Contas do Estado de Roraima. L f Art 3e Esta Leí entra em vigor na data de sua publicação.
 

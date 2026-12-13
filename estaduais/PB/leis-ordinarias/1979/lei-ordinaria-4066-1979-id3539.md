@@ -21,7 +21,7 @@ LEI N.° 4.066 , de 22 de de 19 79 junho Autoriza a abertura de Crédito Especia
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a a- brir crédito especial, no valor de Cr$ 20.000.000,00 (vinte mi- lhões de cruzeiros), ao orçamento do FUNDO DE DESENVOLVIMENTO ESTADUAL, destinado a reforçar o capital do Banco do Estado da Paraíba S/A., tomando a despesa a classificação abaixo: 3001 - FUNDO DE DESENVOLVIMENTO ESTADUAL - FDE - RECURSOS SOB A SUPERVISÃO DA SECRETARIA DO PLANEJAMENTO E COORDENAÇÃO GERAL - SEPLAN 03080351.065 - PARTICIPAÇÃO NO CAPITAL DO BANCO DO ESTADO DA PARAIBA S.A. - BEP 4260.00-02 - CONSTITUIÇÃO OU AUMENTO DE CAPITAL DE EM- PRESAS COMERCIAIS OU FINANCEIRAS.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito especial, no valor de Cr$ 20.000.000,00 (vinte milhões de cruzeiros), ao orçamento do FUNDO DE DESENVOLVIMENTO ESTADUAL, destinado a reforçar o capital do Banco do Estado da Paraíba S/A., tomando a despesa a classificação abaixo: 3001 - FUNDO DE DESENVOLVIMENTO ESTADUAL - FDE - RECURSOS SOB A SUPERVISÃO DA SECRETARIA DO PLANEJAMENTO E COORDENAÇÃO GERAL - SEPLAN 03080351.065 - PARTICIPAÇÃO NO CAPITAL DO BANCO DO ESTADO DA PARAIBA S.A. - BEP 4260.00-02 - CONSTITUIÇÃO OU AUMENTO DE CAPITAL DE EMPRESAS COMERCIAIS OU FINANCEIRAS.
 
 **Art. 2º** - Os recursos necessários à cobertura do credito de que trata o artigo anterior serão indicados no res - pectivo Decreto de abertura.
 
@@ -35,6 +35,6 @@ Lei n° 4.066, de 22 de junho de 1979 PROJETO DE LEI N° 48/79 Autoriza a abertu
 
 **Art. 2º** - Os recursos necessários à cobertura do crédito de que trata o artigo anterior serão indicados no respectivo Decreto de abertu ra.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 ·495 F1,2 Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa, 19 de junho de 1979. SANCIONO: EVAL Em 22 / 06 / 1979 • QUE TROZ CALVES ¡PRESIDENT! GOVERNADOR мил 1° SECRETÁRIO 2° SECRETÁRIO

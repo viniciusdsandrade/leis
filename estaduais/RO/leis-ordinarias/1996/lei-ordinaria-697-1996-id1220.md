@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 697, DE 27 DE DEZEMBRO DE 1996. Autoriza o Poder Executivo a prorrogar o prazo dos contratos celebrados por força da
 
-Lei n° 617, de 08 de agosto de 1995, e dá ou- tras providências.
+Lei n° 617, de 08 de agosto de 1995, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - A prorrogação de que trata este artigo terá duração de um ano, a contar de 01 de janeiro de 1997.
 
-**Art. 2°** - Os contratos sob regime de Consolidação das Leis do Traba- lho-CLT, perceberão vencimentos na forma disposta no art. 5°, da Lei n° 617, de 08 de agosto de 1995.
+**Art. 2°** - Os contratos sob regime de Consolidação das Leis do Trabalho-CLT, perceberão vencimentos na forma disposta no art. 5°, da Lei n° 617, de 08 de agosto de 1995.
 
-**Parágrafo único** - O disposto no "caput" deste artigo é conferido tam- bém aos profissionais da saúde de Nível Superior-NS, técnicos e auxiliares.
+**Parágrafo único** - O disposto no "caput" deste artigo é conferido também aos profissionais da saúde de Nível Superior-NS, técnicos e auxiliares.
 
-**Art. 3º** - As despesas decorrentes da execução desta Lei, correrão a conta da verba orçamentária própria da Secretaria de Estado da Saúde-SESAU, suplemen- tada, se necessário.
+**Art. 3º** - As despesas decorrentes da execução desta Lei, correrão a conta da verba orçamentária própria da Secretaria de Estado da Saúde-SESAU, suplementada, se necessário.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação.
 

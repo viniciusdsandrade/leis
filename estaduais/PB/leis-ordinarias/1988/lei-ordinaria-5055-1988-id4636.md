@@ -21,9 +21,9 @@ LEI N.° 5.055 , de 06 de de 1988 julho "Reconhece de Utilidade Pública Associa
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.1º** - Fica reconhecida de Utilidade Pública à Associa- ção dos Moradores do Conjunto Clóvis Bezerra no Município de Guarabira- Pb .
+**Art.1º** - Fica reconhecida de Utilidade Pública à Associação dos Moradores do Conjunto Clóvis Bezerra no Município de Guarabira- Pb .
 
-**Art.2º** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art.2º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1988; 1009 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR mas a Ana some tima 'secretário da Justi So on Henriques de Sa e Benevidas Chefe Secretário do Gabinete Civi
 

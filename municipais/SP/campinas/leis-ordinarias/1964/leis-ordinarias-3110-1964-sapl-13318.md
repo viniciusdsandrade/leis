@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 178/63 PROCESSO 178
 fonte: "https://sapl.campinas.sp.leg.br/norma/13318"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13318/13318_texto_integral.pdf"
 sha256_fonte: "c576faf9bc8479c39b43b3c646111defb695d7d8a61d554185f0703c8effddf1"
-sha256_texto: "6a58b6e6ffbe21f37c6aa83d5f0797d9831dad86b8e7d1d0a213e51961cef1e0"
+sha256_texto: "6a99e27d33c67257614440a096ec1fb2f8a2c5f52def01433be4c46da2b13277"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA RECEBER DOAÇÃO DE FAIXA DE TERRENO, NECESSÁRIA AO NOVO ALINHAMENTO D
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica o Prefeito Municipal autorizado a receber, por doação pura e simples, a faixa de terreno abaixo descrita, de propriedade do Sr. Adão Benedito dos Santos ou sucessores, necessária ao novo alinhamento da Rua Paulo Lacerda, nesta cidade, a saber: “Uma faixa de terreno, parte do imóvel situado à Rua Paulo Lacerda n° 4, lote 33, quadra 31, da Vila São Bernardo, com 6,50m2 (seis metros e cinquenta decímetros quadrados) de área, medindo 10,00 (dez metros) pelo novo alinhamento da Rua Paulo Lacerda, 0,40m (quarenta centímetros) lateralmente à direita onde divisa com Adelino Carvalho e 0,90m (noventa centímetros) lateralmente à esquerda onde divisa com a faixa municipal”.
+Artigo 1°- Fica o Prefeito Municipal autorizado a receber, por doação pura e simples, a faixa de terreno abaixo descrita, de propriedade do Sr. Adão Benedito dos Santos ou sucessores, necessária ao novo alinhamento da Rua Paulo Lacerda, nesta cidade, a saber: “Uma faixa de terreno, parte do imóvel situado à Rua Paulo Lacerda n° 4, lote 33, quadra 31, da Vila São Bernardo, com 6,50m2 (seis metros e cinquenta decímetros quadrados) de área, medindo 10,00 (dez metros) pelo novo alinhamento da Rua Paulo Lacerda, 0,40m (quarenta centímetros) lateralmente à direita onde divisa com Adelino Carvalho e 0,90m (noventa centímetros) lateralmente à esquerda onde divisa com a faixa municipal”.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 16 de outubro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 16 de outubr
 
 DEOCLÉSIO LÉO CHIACCHIO Diretor Interino do Departamento do Expediente.
 
-Número de toques ­ 1268
+Número de toques - 1268
 

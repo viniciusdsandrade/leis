@@ -123,7 +123,7 @@ III - priorização da segurança e da saúde ocupacional dos servidores, com fo
 
 a) realizar implementação de iniciativas dos programas de qualidade de vida no trabalho, assegurando condições para que os servidores possam exercer suas atividades de forma saudável;
 
-b) priorizar recursos para o custeio dos programas de qualidade de vida e bem- estar no trabalho, a serem oferecidos pela SUSEP;
+b) priorizar recursos para o custeio dos programas de qualidade de vida e bem-estar no trabalho, a serem oferecidos pela SUSEP;
 
 c) propiciar a adoção de práticas que permitam prevenir riscos à saúde física e mental das pessoas; e
 

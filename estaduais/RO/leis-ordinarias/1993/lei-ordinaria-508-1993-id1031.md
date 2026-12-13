@@ -53,7 +53,7 @@ Art. 4Q - No regime fechado, a pena será cumprida em estabelecimento de seguran
 
 **§ 49** - Nos primeiros três meses da perma nência do condenado no regime de que trata o "caput" deste arti go, serão observadas pela Comissão de Classificação, Disciplina e Triagem do estabelecimento prisional e pelo Centro de Observa ção, a personalidade do condenado e sua integração ã vida comum, com o objetivo de proporcionar ao interno, trabalho, instrução, formação profissional, recreação, bem como assistência religiosa.
 
-**§ 59** - No regime fechado, o condenado fi cará sujeito ao trabalho, no período diurno e a isolamento, du rante o repouso noturno.
+**§ 59** - No regime fechado, o condenado ficará sujeito ao trabalho, no período diurno e a isolamento, du rante o repouso noturno.
 
 **§ 69** - o trabalho do condenado será co mum dentro do estabelecimento.
 
@@ -135,7 +135,7 @@ I - condenado maior de . 70 (setenta) anos;
 
 II - condenado acometido de doença gra ve;
 
-III - condenado com filho menor ou defi ciente físico ou mental;
+III - condenado com filho menor ou deficiente físico ou mental;
 
 IV - condenada gestante.
 
@@ -231,7 +231,7 @@ SUB-SEÇÃO II
 
 DO TRABALHO EXTERNO
 
-Art. 28-0 juiz antes de decidir so bre o pedido de trabalho externo, ouvirá a Comissão de Classifi cação, Disciplina e Triagem, o Diretor do estabelecimento prisio nal e colherá a manifestação do Ministério Público.
+Art. 28-0 juiz antes de decidir so bre o pedido de trabalho externo, ouvirá a Comissão de Classificação, Disciplina e Triagem, o Diretor do estabelecimento prisio nal e colherá a manifestação do Ministério Público.
 
 **Art. 29** - Os condenados incursos nos
 
@@ -277,7 +277,7 @@ II - necessidade de tratamento médico (§ 2Q do artigo 14 da Lei de Execução 
 
 **Parágrafo único** - A permissão de saída será concedida pelo Diretor do estabelecimento onde se encontra o preso (art. 120, parágrafo único da Lei de Execução Penal).
 
-**Art. 36** - A permissão de saída do preso fora do estabelecimento prisional terá a duração necessária à fi nalidade da saída.
+**Art. 36** - A permissão de saída do preso fora do estabelecimento prisional terá a duração necessária à finalidade da saída.
 
 Art. 37-0 Diretor do estabelecimento
 

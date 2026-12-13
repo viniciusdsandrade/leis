@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11098.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11098/2017"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766350c4dc01636dbcbef70046"
 sha256_fonte: "2ab8cb8fb03098d49bc4e18ad3d63428e139ed6ec47707f8cb3e515da10a11b5"
-sha256_texto: "99b1e29c30ff925b98201cc5a62f23ef8eca1e3e962534d2d8129346e19690aa"
+sha256_texto: "2dec58cb6973eadbc2cff4fe286081e6f797382b070f64a0337d9509145f0b90"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -67,7 +67,7 @@ Ação: 2900 - Serviços Administrativos e Financeiros
 
 Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
 
-2018 | 2019 | 2020 | 2021 | | R$ | 500.000,00 | 5.000.000,00 | 5.000.000,00 | 5.000.000,00
+<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p>2018</p> </td> <td>   <p>2019</p> </td> <td>   <p>2020</p> </td> <td>   <p>2021</p> </td> </tr> <tr> <td>   <p>R$</p> </td> <td>   <p>500.000,00</p> </td> <td>   <p>5.000.000,00</p> </td> <td>   <p>5.000.000,00</p> </td> <td>   <p>5.000.000,00</p> </td> </tr> </tbody> </table>
 
 Área de resultado: 10 - Atendimento ao Cidadão e Melhoria da Gestão Pública
 
@@ -87,7 +87,7 @@ Ação: 2900 - Serviços Administrativos e Financeiros
 
 Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
 
-2018 | 2019 | 2020 | 2021 | | R$ | 500.000,00 | 3.000.000,00 | 3.000.000,00 | 3.000.000,00
+<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p>2018</p> </td> <td>   <p>2019</p> </td> <td>   <p>2020</p> </td> <td>   <p>2021</p> </td> </tr> <tr> <td>   <p>R$</p> </td> <td>   <p>500.000,00</p> </td> <td>   <p>3.000.000,00</p> </td> <td>   <p>3.000.000,00</p> </td> <td>   <p>3.000.000,00</p> </td> </tr> </tbody> </table>
 
 2) ACRÉSCIMO:
 
@@ -97,7 +97,7 @@ Programa: 146 - Gestão da Política Municipal de Cultura
 
 Ação: 2906 - Requalificação das Unidades e Espaços Culturais
 
-2018 | 2019 | 2020 | 2021 | | R$ | 300.000,00 | 0,00 | 0,00 | 0,00
+<table> <tbody> <tr> <td>   <p><br></p> </td> <td>   <p>2018</p> </td> <td>   <p>2019</p> </td> <td>   <p>2020</p> </td> <td>   <p>2021</p> </td> </tr> <tr> <td>   <p>R$</p> </td> <td>   <p>300.000,00</p> </td> <td>   <p>0,00</p> </td> <td>   <p>0,00</p> </td> <td>   <p>0,00</p> </td> </tr> </tbody> </table>
 
 Subação: 1 - Qualificação das Unidades e Espaços Culturais
 

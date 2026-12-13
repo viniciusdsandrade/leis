@@ -159,7 +159,7 @@ impedimenntos;
 
 DESCRIÇÃO SUMÁRIA DA FUNÇÃO
 
-Planejar, coordenar, orientar e supervisionar a execução das atividades de sua área; com intuito de tomar as medidas necessárias ao fiel cumprimento da avença administrativa, pois lhe incumbem as estratégias de gestão, com relação as questões relacionadas ao equilíbrio econômico- financeiro do contrato, tais como pagamento e outros inerentes a serem observados e agir conforme as determina a legislação.
+Planejar, coordenar, orientar e supervisionar a execução das atividades de sua área; com intuito de tomar as medidas necessárias ao fiel cumprimento da avença administrativa, pois lhe incumbem as estratégias de gestão, com relação as questões relacionadas ao equilíbrio econômico-financeiro do contrato, tais como pagamento e outros inerentes a serem observados e agir conforme as determina a legislação.
 
 ATRIBUIÇÕES
 

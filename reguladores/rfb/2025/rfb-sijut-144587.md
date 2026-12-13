@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144587
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144587/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144587"
-sha256_texto: "71a1a73ee40fb2d37ee5fb8b946583a97ec612231f8be5da10aa31480f6a4ba1"
+sha256_texto: "46f077ab4f0dbc35d8552331ac80a46ac6d692867d035b64054fb6b2a915d9d3"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 83, de 6 de junho de 2025
@@ -94,7 +94,7 @@ II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimon
 
 14. Diante do exposto, é forçoso reconhecer que o acréscimo patrimonial decorrente do ingresso de doações e/ou patrocínios via Pronac deve ser considerado, ordinariamente, como
 
-receita tributável. De notar que a Cosit já se manifestou em relação ao assunto, embora restringindo-se a determinados patrocínios, mas alinhando-se ao que foi até aqui externado. Veja- se: Solução de Consulta Cosit nº 141, de 26 de setembro de 2016 ASSUNTO: IMPOSTO SOBRE A RENDA DE PESSOA JURÍDICA – IRPJ ISENÇÕES. PATROCÍNIOS. PROGRAMA NACIONAL DE APOIO À CULTURA - PRONAC - REQUISITOS. Os valores recebidos a título de patrocínio para eventos particulares com publicidade oferecida como contrapartida, se conceituam como uma operação de venda de serviços de publicidade. De um lado uma empresa contribui com recursos financeiros para determinado evento e por outro lado a realizadora do evento veicula a marca da empresa doadora, ou seja, prestação de serviço de publicidade. Os valores recebidos pela realizadora do evento estão sujeitos à tributação do Imposto de Renda Pessoa Jurídica - IRPJ, Contribuição Social sobre o Lucro Líquido - CSLL -, Contribuição para o PIS/Pasep e Contribuição para o Financiamento da Seguridade Social - Cofins.
+receita tributável. De notar que a Cosit já se manifestou em relação ao assunto, embora restringindo-se a determinados patrocínios, mas alinhando-se ao que foi até aqui externado. Veja-se: Solução de Consulta Cosit nº 141, de 26 de setembro de 2016 ASSUNTO: IMPOSTO SOBRE A RENDA DE PESSOA JURÍDICA – IRPJ ISENÇÕES. PATROCÍNIOS. PROGRAMA NACIONAL DE APOIO À CULTURA - PRONAC - REQUISITOS. Os valores recebidos a título de patrocínio para eventos particulares com publicidade oferecida como contrapartida, se conceituam como uma operação de venda de serviços de publicidade. De um lado uma empresa contribui com recursos financeiros para determinado evento e por outro lado a realizadora do evento veicula a marca da empresa doadora, ou seja, prestação de serviço de publicidade. Os valores recebidos pela realizadora do evento estão sujeitos à tributação do Imposto de Renda Pessoa Jurídica - IRPJ, Contribuição Social sobre o Lucro Líquido - CSLL -, Contribuição para o PIS/Pasep e Contribuição para o Financiamento da Seguridade Social - Cofins.
 
 A Lei nº 8.313, de 23 de dezembro de 1991 criou o Programa Nacional de Apoio à Cultura PRONAC. Para usufruir dos benefícios fiscais previstos na Lei, os contribuintes devem previamente apresentar projeto ao Ministério da Cultura, ou a quem este delegar atribuição. Por falta de previsão legal, não são isentos de tributação os valores recebidos a título de patrocínio para pessoas jurídicas realizarem simpósios, palestras ou atividades do gênero. Dispositivos Legais: Lei nº 8.313, de 23 de dezembro de 1991, arts. 1º, 2º, 4º, 19 e 20 a 23; Decreto nº 3.000, de 26 de março de 1999 - Regulamento do Imposto de Renda - RIR/99, art. 219; Lei nº 8.981, de 20 e janeiro de 1995, art. 57. [...]
 
@@ -140,7 +140,7 @@ realizado de ofício ou mediante comunicação do MEI.
 
 **§ 7º** O desenquadramento mediante comunicação do MEI à Secretaria da Receita Federal do Brasil - RFB dar-se-á:
 
-I - por opção, que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano- calendário da comunicação;
+I - por opção, que deverá ser efetuada no início do ano-calendário, na forma disciplinada pelo Comitê Gestor, produzindo efeitos a partir de 1º de janeiro do ano-calendário da comunicação;
 
 II - obrigatoriamente, quando o MEI incorrer em alguma das situações previstas no
 

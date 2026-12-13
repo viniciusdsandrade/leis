@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 15 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 832 DE 09 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao cientista Gabriel Reis Ferreira, por relevantes serviços prestados ao estado do Piauí​.
+DECRETO LEGISLATIVO Nº 832 DE 09 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo ao cientista Gabriel Reis Ferreira, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo do estado do Piauí, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
 
@@ -53,7 +53,7 @@ Senhor Gabriel Reis Ferreira,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la de que, acolhendo proposição do Deputado Rubens Vieira, a Assembleia Legislativa do Estado do Piauí aprovou, com base na Resolução nº 175, de 04 de dezembro de 1991, e de conformidade com o disposto no art. 19, inciso VI, alínea "j", do Regimento Interno desta Casa Legislativa, atribuir-lhe a Medalha do Mérito Legislativo, materializada através do Decreto Legislativo nº 832, de 09 de abril de 2024, via original anexa, em razão dos relevantes serviços prestados ao Estado do Piauí.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

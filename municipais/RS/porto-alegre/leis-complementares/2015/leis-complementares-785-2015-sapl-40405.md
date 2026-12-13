@@ -7,11 +7,11 @@ data: "2015-12-16"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 15.0.000003275-1\r\n<a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_785_20151216_1.html\" target=\"_blank\" >Norma_785_20151216_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 15.0.000003275-1 Norma_785_20151216_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_785_20151216_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40405"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%20Complementar%20785.pdf"
 sha256_fonte: "164d5b0d956152490cda0e7c1b0c5c8a9ca5e3ec6dd7d38d49852e9088551bf9"
-sha256_texto: "7567b657ffbc93fc9c0a85827781b0f07e06c8953085c8dec07dc63b1bf3fe3b"
+sha256_texto: "809b1f7b2b7e70242a4d85000bf668238b180195e9d3510663ba21944ab0be76"
 baixado_em: "2026-10-28"
 ---
 
@@ -27,7 +27,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 “Art. 21. ....................................................................................................................
 
-XXVII – serviços previstos no item 2 da Lista de Serviços anexa, na área de tec- nologia em saúde, devidamente certificados nos termos previstos em decreto: 2,0% (dois por cento), até 31 de dezembro de 2020.
+XXVII – serviços previstos no item 2 da Lista de Serviços anexa, na área de tecnologia em saúde, devidamente certificados nos termos previstos em decreto: 2,0% (dois por cento), até 31 de dezembro de 2020.
 
 .........................................................................................................................” (NR)
 
@@ -35,7 +35,7 @@ XXVII – serviços previstos no item 2 da Lista de Serviços anexa, na área de
 
 “Art. 70. .....................................................................................................................
 
-XXX – empresas de base tecnológica, empresas inovadoras e empresas de eco- nomia criativa, localizadas nos Bairros Floresta, São Geraldo, Navegantes, Humaitá e Farrapos, para os imóveis adquiridos ou locados nesses bairros e utilizados no desenvolvimento de suas atividades, pelo período de 5 (cinco) anos, contados do exercício seguinte ao da solicitação, que deverá ser feita até 31 de dezembro de 2020.
+XXX – empresas de base tecnológica, empresas inovadoras e empresas de economia criativa, localizadas nos Bairros Floresta, São Geraldo, Navegantes, Humaitá e Farrapos, para os imóveis adquiridos ou locados nesses bairros e utilizados no desenvolvimento de suas atividades, pelo período de 5 (cinco) anos, contados do exercício seguinte ao da solicitação, que deverá ser feita até 31 de dezembro de 2020.
 
 **§ 14.** O benefício previsto no inc. XXX do caput deste artigo depende da
 
@@ -49,7 +49,7 @@ II – até 15% (quinze por cento) de redução, se o pagamento for efetuado at�
 
 .........................................................................................................................” (NR)
 
-**Art. 4º** No art. 8º na Lei Complementar nº 197, de 21 de março de 1989, e altera- ções posteriores, ficam incluídos inc. VII no caput e § 7º, conforme segue:
+**Art. 4º** No art. 8º na Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores, ficam incluídos inc. VII no caput e § 7º, conforme segue:
 
 “Art. 8º .....................................................................................................................
 
@@ -59,13 +59,13 @@ VII – na primeira aquisição, por empresas de base tecnológica, empresas ino
 
 ou de economia criativa.” (NR)
 
-**Art. 5º** No art. 6º da Lei Complementar nº 773, de 8 de outubro de 2015, fica re- nomeado o parágrafo único para § 1º, mantendo-se sua redação atual, e fica incluído § 2º, con- forme segue:
+**Art. 5º** No art. 6º da Lei Complementar nº 773, de 8 de outubro de 2015, fica re- nomeado o parágrafo único para § 1º, mantendo-se sua redação atual, e fica incluído § 2º, conforme segue:
 
 “Art. 6º .....................................................................................................................
 
 **§ 1º** ............................................................................................................................
 
-**§ 2º** Excepcionalmente, para os termos de adesão firmados até o dia 30 de no- vembro de 2015, em conformidade com o disposto no art. 11 desta Lei Complementar, o paga- mento da primeira parcela poderá ser efetuado até o dia 28 de dezembro de 2015, tomando-se, para consolidação do crédito tributário e cálculo dos acréscimos devidos, a competência do mês de dezembro de 2015.” (NR)
+**§ 2º** Excepcionalmente, para os termos de adesão firmados até o dia 30 de novembro de 2015, em conformidade com o disposto no art. 11 desta Lei Complementar, o pagamento da primeira parcela poderá ser efetuado até o dia 28 de dezembro de 2015, tomando-se, para consolidação do crédito tributário e cálculo dos acréscimos devidos, a competência do mês de dezembro de 2015.” (NR)
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 

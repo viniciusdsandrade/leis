@@ -17,11 +17,11 @@ GOVÊRNO DA PARl\IBA
 
 LEI N.º 5.368 de 21 de janeiro de 19 91 '
 
-Cria cargos para instalação da Co- marca de Santana dos Garrotes, de pri- me ira entrância, e dá outras providên- cias.
+Cria cargos para instalação da Comarca de Santana dos Garrotes, de prime ira entrância, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei :
 
-Art. lQ - Para a instalação e funcionamento da Comar- ca de Santana dos Garrotes, criada pela Lei nQ 4.022, de 30.12.1978, ficam criados os seguintes cargos:
+Art. lQ - Para a instalação e funcionamento da Comarca de Santana dos Garrotes, criada pela Lei nQ 4.022, de 30.12.1978, ficam criados os seguintes cargos:
 
 a) - um cargo de Juiz de Direito, símbolo PJ-1;
 
@@ -47,7 +47,7 @@ i) - um cargo de Depositário Público Judicial. .:;8-
 
 Civ il
 
-Art. 2Q - O atua l Car tóri o de Reg istro ões defi nida s no ar inte grar á a nova Com arca , com as atri buiç ação Jud iciá ria do tigo 187, letr a "b", do Cód igo de Org aniz lion ato. Esta do, exc luíd a a com petê ncia de tabe
+Art. 2Q - O atua l Car tóri o de Reg istro ões definida s no ar inte grar á a nova Com arca , com as atri buiç ação Jud iciá ria do tigo 187, letr a "b", do Cód igo de Org aniz lion ato. Esta do, exc luíd a a com petê ncia de tabe
 
 data
 

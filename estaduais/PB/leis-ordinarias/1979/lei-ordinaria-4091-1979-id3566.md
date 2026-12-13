@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.091 , de 17 de setembro de 19 79 Cria o Distrito de Carnaubinha, no município de Souss, neste Esta- do
+LEI N.° 4.091 , de 17 de setembro de 19 79 Cria o Distrito de Carnaubinha, no município de Souss, neste Estado
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,4 +29,4 @@ c) Sul, Estrada de Rede Ferroviaria Ceg rense
 
 d) Norte, com o Rio do Peixe
 
-Art.2ª - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrá- rio. Palácio do Governo do Estado da Paraíba, em J. Pessos, 17 de setembro de 1979,91° da Pro clamação da República. San TARCISÃO DE MIRANDA BURITY ordem Ananias Pordeus Gadelha
+Art.2ª - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em J. Pessos, 17 de setembro de 1979,91° da Pro clamação da República. San TARCISÃO DE MIRANDA BURITY ordem Ananias Pordeus Gadelha

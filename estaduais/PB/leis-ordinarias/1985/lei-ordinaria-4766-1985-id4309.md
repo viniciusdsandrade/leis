@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA
 
-LEI N.º 4:766 , de 03 de de 19 85 dezembro Estima a Receita e fixa a Des- pesa do Estado para o exercício finan - ceiro de 1986.
+LEI N.º 4:766 , de 03 de de 19 85 dezembro Estima a Receita e fixa a Despesa do Estado para o exercício finan - ceiro de 1986.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,11 +35,11 @@ F1.02-
 
 F1.03
 
-2 - PROGRAMAÇÃO À CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA E FUNDA- ÇÕES 689.643.603 ............... 1 - PROGRAMAÇÃO À CONTA DE RECURSOS DO TESOURO POR PODER E ÓRGÃOS: 1.1 - Poder Legislativo 57.268.300 1.1.1 - Assembléia Legislativa 44.167.000 1.1.2 - Tribunal de Contas 13.101.300 1.2 - Poder Judiciário .. 43.069.432 1.2.1 - Conselho Penitenciário 275.160 1.2.2 - Justiça Comum .. 41.726.477 1.2.3 - Justiça Militar . 638.620 1.2.4 - Corregedoria Geral da Justiça 429.175 1.3 - Poder Executivo ..... 5.424.193.895 1.3.1 - Casa Civil 44.462.247 1.3.2 - Secretaria do Governo 1.802.630 1.3.3 - Gabinete Militar . 2.673.200 1.3.4 - Procuradoria Geral do Estado .. 24.897.700 1.3.5 - Procuradoria Geral da Justiça.. 15.188.700 1.3.6 - Procuradoria de Assistência Judiciária 10.879.800 1.3.7 - Secretaria Extraordinária Para Assuntos de Comunicação 19.144.948 1.3.8 - Gabinete Civil do Vice-Governador 1.432.900 1.3.9 - Secretaria Extraordinária para a Coordenação dos Escritórios de Representação do Governo nos Es tados .... 2.518.50OŚ 1.3. 10 - Secretaria da Administração 33.903.900 1.3.11 - Secretaria das Finanças 96.094.800 1.3.12 - Secretaria do Planejamento e Co ordenação Geral. 1.975.289.599 1.3.13 - Secretaria da Agricultura e A - bastecimento .... 73.870.910
+2 - PROGRAMAÇÃO À CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA E FUNDAÇÕES 689.643.603 ............... 1 - PROGRAMAÇÃO À CONTA DE RECURSOS DO TESOURO POR PODER E ÓRGÃOS: 1.1 - Poder Legislativo 57.268.300 1.1.1 - Assembléia Legislativa 44.167.000 1.1.2 - Tribunal de Contas 13.101.300 1.2 - Poder Judiciário .. 43.069.432 1.2.1 - Conselho Penitenciário 275.160 1.2.2 - Justiça Comum .. 41.726.477 1.2.3 - Justiça Militar . 638.620 1.2.4 - Corregedoria Geral da Justiça 429.175 1.3 - Poder Executivo ..... 5.424.193.895 1.3.1 - Casa Civil 44.462.247 1.3.2 - Secretaria do Governo 1.802.630 1.3.3 - Gabinete Militar . 2.673.200 1.3.4 - Procuradoria Geral do Estado .. 24.897.700 1.3.5 - Procuradoria Geral da Justiça.. 15.188.700 1.3.6 - Procuradoria de Assistência Judiciária 10.879.800 1.3.7 - Secretaria Extraordinária Para Assuntos de Comunicação 19.144.948 1.3.8 - Gabinete Civil do Vice-Governador 1.432.900 1.3.9 - Secretaria Extraordinária para a Coordenação dos Escritórios de Representação do Governo nos Es tados .... 2.518.50OŚ 1.3. 10 - Secretaria da Administração 33.903.900 1.3.11 - Secretaria das Finanças 96.094.800 1.3.12 - Secretaria do Planejamento e Co ordenação Geral. 1.975.289.599 1.3.13 - Secretaria da Agricultura e A - bastecimento .... 73.870.910
 
 F1.04
 
-1.3.14 - Secretaria da Educação ....... 1.104.275.944 1.3.15 - Secretaria da Indústria e do Comércio. 24.841.345 1.3.16 - Secretaria do Interior e Justi ça 27.946.571 1.3.17 - Secretaria da Saúde ....... 122.749.471 1.3.18 - Secretaria da Segurança Pública 32.892.042 1.3.19 - Secretaria de Serviços Sociais 38.933.715 1.3.20 - Secretaria dos Transportes e 0 bras . 106.395.923 1.3.21 - Policia Militar do Estado 132.038.893 1.3.22 - Secretaria das Minas, Energia e Meio Ambiente .. 19.440.390 1.3.23 - Secretaria de Saneamento e Ha- bitação 41.836.200 1.3.24 - Secretaria da Cultura, Espor - tes e Turismo .. 60.402.467 1.3.25 - Secretaria de Recursos Hídricos 48.124.350 1.3.26 - Encargos Gerais do Estado 1.134.456.250 1.3.27 - Transferências à Municípios 227.700.500 SUB-TOTAL 5.524.531.627 PROGRAMAÇÃO A CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA E FUNDA- ÇÕES 689.643.603 TOTAL GERAL 6.214.175.230
+1.3.14 - Secretaria da Educação ....... 1.104.275.944 1.3.15 - Secretaria da Indústria e do Comércio. 24.841.345 1.3.16 - Secretaria do Interior e Justi ça 27.946.571 1.3.17 - Secretaria da Saúde ....... 122.749.471 1.3.18 - Secretaria da Segurança Pública 32.892.042 1.3.19 - Secretaria de Serviços Sociais 38.933.715 1.3.20 - Secretaria dos Transportes e 0 bras . 106.395.923 1.3.21 - Policia Militar do Estado 132.038.893 1.3.22 - Secretaria das Minas, Energia e Meio Ambiente .. 19.440.390 1.3.23 - Secretaria de Saneamento e Habitação 41.836.200 1.3.24 - Secretaria da Cultura, Espor - tes e Turismo .. 60.402.467 1.3.25 - Secretaria de Recursos Hídricos 48.124.350 1.3.26 - Encargos Gerais do Estado 1.134.456.250 1.3.27 - Transferências à Municípios 227.700.500 SUB-TOTAL 5.524.531.627 PROGRAMAÇÃO A CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA E FUNDAÇÕES 689.643.603 TOTAL GERAL 6.214.175.230
 
 **Art. 4º** - A execução da Despesa é condicionada à existência de recursos financeiros suficientes, cabendo ao Poder Executivo tomar as medidas necessárias, para ajustar o fluxo dos dispendios ao dos ingressos.
 
@@ -47,7 +47,7 @@ Parágrafo Único - Durante a execução orçamentá ria, o Poder Executivo é a
 
 F1.05
 
-to, por antecipação da Receita, até o limite de 25% (vinte e cin ‚co por cento) da Receita do Tesouro, estimada para o exercicio fi nanceiro, de acordo com o Artigo 46 da Constituição Estadual.
+to, por antecipação da Receita, até o limite de 25% (vinte e cin ‚co por cento) da Receita do Tesouro, estimada para o exercicio financeiro, de acordo com o Artigo 46 da Constituição Estadual.
 
 **Art. 5º** - O Poder Executivo, no interesse da Administração, podera designar órgãos centrais para movimentar do tações atribuídas as Unidades Orçamentárias, nos termos do Artigo 74, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 

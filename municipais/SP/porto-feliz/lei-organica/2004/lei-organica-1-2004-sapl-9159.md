@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.portofeliz.sp.leg.br/norma/9159"
 fonte_texto: "https://sapl.portofeliz.sp.leg.br/media/sapl/public/normajuridica/2004/9159/lei_organica_revisada_e_aprovada_2004.pdf"
 sha256_fonte: "dce1eb81eb6f535df809cc7af05dcde9f6842fe54d13cb304ed33b3c26c11272"
-sha256_texto: "f6e758dc476da8bea5ed595e058154001a806396e418532bc82914b46c781a4f"
+sha256_texto: "4a6b5e12446502471df46c1b3eb9c25a1462c0279520e07ba51e84ed5a586055"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ
 
 PREÂMBULO
 
-O POVO DE PORTO FELIZ, POR SEUS REPRESENTANTES, SOBERANA E DEMOCRATICAMENTE ELEITOS, SOB A INSPIRAÇÃO DE SUAS TRADIÇÕES E SUA CULTURA, INVOCANDO A PROTEÇÃO DE DEUS E ORIENTADO PELOS PRINCÍPIOS CONSTITUCIONAIS DA REPÚBLICA FEDERATIVA DO BRASIL E DO ESTADO DE SÃO PAULO, NO OBJETIVO DE PROMOVER, NO NÍVEL LOCAL, A JUSTIÇA SOCIAL, O DESENVOLVIMENTO ECONÔMICO SUSTENTADO, A EDUCAÇÃO, A SAÚDE E O BEM- ESTAR GERAL DA COMUNIDADE QUE O INTEGRA, PROMULGA A LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ.
+O POVO DE PORTO FELIZ, POR SEUS REPRESENTANTES, SOBERANA E DEMOCRATICAMENTE ELEITOS, SOB A INSPIRAÇÃO DE SUAS TRADIÇÕES E SUA CULTURA, INVOCANDO A PROTEÇÃO DE DEUS E ORIENTADO PELOS PRINCÍPIOS CONSTITUCIONAIS DA REPÚBLICA FEDERATIVA DO BRASIL E DO ESTADO DE SÃO PAULO, NO OBJETIVO DE PROMOVER, NO NÍVEL LOCAL, A JUSTIÇA SOCIAL, O DESENVOLVIMENTO ECONÔMICO SUSTENTADO, A EDUCAÇÃO, A SAÚDE E O BEM-ESTAR GERAL DA COMUNIDADE QUE O INTEGRA, PROMULGA A LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ.
 
 TITULO I
 
@@ -483,7 +483,7 @@ SECÇAO V DOS VEREADORES
 
 a) firmar ou manter contrato com o Município, suas autarquias, fundações, empresas públicas, sociedades de economia mista ou empresas concessionárias de serviços públicos, salvo quando o contrato obedecer a cláusulas uniformes, determinadas pela contratante e aceitas pelo contratado;
 
-b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que seja demissível ad- nutum, nas entidades constantes da alínea anterior;
+b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que seja demissível adnutum, nas entidades constantes da alínea anterior;
 
 c) ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato celebrado com pessoa jurídica de direito público municipal ou nela exerçer função remunerada;
 
@@ -1183,7 +1183,7 @@ Parágrafo Único - Os atos constantes dos itens II e III deste artigo poderão 
 
 **Art. 84** – Cabe ao Prefeito, diretamente, por delegação, ou designação, a guarda, manutenção e administração dos bens municipais, respeitada a competência da Câmara quanto àqueles utilizados em seus serviços ou alocados em sua sede.
 
-**Art. 85** – Todos os bens municipais deverão ser cadastrados com a identificação indelével, numerando- se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem distribuídos.
+**Art. 85** – Todos os bens municipais deverão ser cadastrados com a identificação indelével, numerando-se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem distribuídos.
 
 **Art. 86** – Os bens patrimoniais do Município deverão ser classificados:
 
@@ -1653,7 +1653,7 @@ Parágrafo Único: O Município poderá, nos termos do artigo 182, § 4º, da Co
 
 #### CAPÍTULO VII DO MEIO AMBIENTE
 
-**Art. 147** – Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público Municipal e à coletividade o dever de defendê- lo e preservá-lo para as presentes e futuras gerações.
+**Art. 147** – Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público Municipal e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
 
 **§ 1º** – Para assegurar a efetividade desse direito, incumbe ao Poder Público:
 

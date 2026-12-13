@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7924"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/7924/7924_texto_integral.pdf"
 sha256_fonte: "a9bacfd6e4ab43f6a90c2c79807222a98e10b4111e9f5b5257b830d0ff16faa4"
-sha256_texto: "8b527f958193619652b01fcbec4935b0054cba9a625790c0dc37756011219343"
+sha256_texto: "04a6436bb99daf9c4080d73d4cbd16b0c147967cbaf38c27cc5b81c4b408718b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA DENOMINADO “OBSERVATÓRIO MUNICIPAL PROFESSOR JEAN NICOLINI” O OBSERVAT
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominado “OBSERVATÓRIO MUNICIPAL PROFESSOR JEAN NICOLINI” o atual Observatório Municipal de Campinas localizado no Monte Urânia, no Distrito de Joaquim Egídio, comarca de Campinas, com ares total de 21.329,50 m², gleba desmembrada da Fazenda São Pedro, bairro de Cabras, de propriedade da empresa Borghi Agrícola Comercial S/A, ou sucessores.
+**Artigo 1º** - Fica denominado “OBSERVATÓRIO MUNICIPAL PROFESSOR JEAN NICOLINI” o atual Observatório Municipal de Campinas localizado no Monte Urânia, no Distrito de Joaquim Egídio, comarca de Campinas, com ares total de 21.329,50 m², gleba desmembrada da Fazenda São Pedro, bairro de Cabras, de propriedade da empresa Borghi Agrícola Comercial S/A, ou sucessores.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Janeiro de 1.992.
 

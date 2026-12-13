@@ -47,7 +47,7 @@ VI - deliberar com a presença da maioria absoluta dos seus integrantes, havendo
 
 **Parágrafo único.** É assegurado a todos, amplo acesso aos estudos da validade técnica, econômica, financeira e ambiental relativos a planos, programas, projetos e serviços de Ínteresse coletivo, no âmbito da Região Metropolitana.
 
-**Art. 5°** A fiscalização de obras e serviços, bem como das demais ações em consequência dessa Lei, será ampla e executada por órgãos e instituições públicas, garantindo-se as entidades não- governamentais e população em geral dela participar.
+**Art. 5°** A fiscalização de obras e serviços, bem como das demais ações em consequência dessa Lei, será ampla e executada por órgãos e instituições públicas, garantindo-se as entidades não-governamentais e população em geral dela participar.
 
 Art. 6" Os recursos financeiros do Estado e/ou derivados de convênios, acoIdos, ajustes, financiamentos e/ou empréstimos destinados ao desenvolvimento de ações de interesse da Regiao Metropolitana de Ilabaiana serlio aplicados attavés do Fundo de Desenvolvimento Esladllal (FDE).
 

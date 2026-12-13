@@ -277,11 +277,11 @@ R$ TOTAL 335.202.786,56
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16798674&infra\_… 9/10
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/12/2020, às 12:56, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/12/2020, às 12:56, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014998535 e o código CRC EB58CBCB.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014998535 e o código CRC EB58CBCB.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.481369/2020-66 SEI nº 0014998535
 

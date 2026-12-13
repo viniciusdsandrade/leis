@@ -21,9 +21,9 @@ LEI N.° 2.967 , de 14de dezembro de 19 62 Fleva padrão de vencimentos de cargo
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - O cargo de Gerente do Departamento de Publicidade, de provimento em comissão, passa a integrar, no Qua dro Permanente do Estado, a Tabela dos cargos isolados, de pro- vimento efetivo, classificado no Nível F-24.
+**Art. 1°** - O cargo de Gerente do Departamento de Publicidade, de provimento em comissão, passa a integrar, no Qua dro Permanente do Estado, a Tabela dos cargos isolados, de provimento efetivo, classificado no Nível F-24.
 
-**Art. 28** - É aberto à Casa Civil do Governador o crédito especial de C$ 12.000,00 (doze mil cruzeiros) para a- tender, no corrente exercício, à despesa de que trata o artigo precedente.
+**Art. 28** - É aberto à Casa Civil do Governador o crédito especial de C$ 12.000,00 (doze mil cruzeiros) para atender, no corrente exercício, à despesa de que trata o artigo precedente.
 
 **Art. 3º** - A presente Lei entrará em vigor no dia 12 de Janeiro de 1963, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de dezembro de 1962; 74º da Proclamação da República.
 

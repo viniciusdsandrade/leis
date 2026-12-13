@@ -19,7 +19,7 @@ LEI Nº 2040 de 28/05/1991
 
 CONSIDERA de Utilidade Pública o Conselho Comunitário dos Moradores do Bairro da Paz – COMBP
 
-**Art. 1º** - Fica considerada de Utilidade Púublica o Con-selho Comunitário dos Moradores do Bairro da Paz - COMBP, com sede e foro na cidade de Manaus, capital do Estado do Amazonas.
+**Art. 1º** - Fica considerada de Utilidade Púublica o Conselho Comunitário dos Moradores do Bairro da Paz - COMBP, com sede e foro na cidade de Manaus, capital do Estado do Amazonas.
 
 Parágrafo Único - Incumbe à Secretaria de Estado da Justiça o exame da documentação a que se refere a Lei nº 86 , de 04.12.63, alterada pela Lei nº 15, de 1º. 08.86. MLMF:.
 

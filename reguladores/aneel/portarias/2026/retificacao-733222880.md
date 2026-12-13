@@ -28,7 +28,7 @@ não se tratar de pedido de exclusão de responsabilidade.
 
 Leia-se:
 
-II - Alterar, mediante justiﬁcativa técnica, autorizações de Reforços e Melhorias de instalações de transmissão de energia elétrica, observadas as seguintes condições:
+II - Alterar, mediante justificativa técnica, autorizações de Reforços e Melhorias de instalações de transmissão de energia elétrica, observadas as seguintes condições:
 
 a) uma única alteração de prazo e por, no máximo, 50% (cinquenta por cento) do prazo original;
 

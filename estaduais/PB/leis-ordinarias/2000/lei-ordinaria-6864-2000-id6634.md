@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ' ''·'
 
-En1, -··· ~-?­ GABINr.1 • · . O L\_\~ ,,.ovr~ ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
+En1, -··· ~-?- GABINr.1 • · . O L\_\~ ,,.ovr~ ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 
 LEI Nº 6.864 DE 17 DE FEVEREIRO DE 2000
 

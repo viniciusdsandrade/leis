@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.° 4.993 , de 23 de dezembro de 19 87 Autoriza o Poder Executivo Estadual a contrair empréstimo com a Caixa Econô- mica Federal e dá outras providências.
+LEI N.° 4.993 , de 23 de dezembro de 19 87 Autoriza o Poder Executivo Estadual a contrair empréstimo com a Caixa Econômica Federal e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo Estadual autorizado a contratar, em nome do Estado da Paraíba, empréstimo com a caixa Econômi ca Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no valor em cruzados, equivalente a 585.166,93 Obrigações do Tesouro Na cional - OTN, destinado à implantação de um Centro Integrado de Assis - tência ao Deficiente.
 
-**Art. 2º** - As condições de financiamento, no que concer- ne ao desembolso, prazo, carência, amortização, taxa de juros e reembol so, serão negociadas entre o Governo do Estado e a Caixa Econômica Fede ral, respeitadas as normas sobre a matéria.
+**Art. 2º** - As condições de financiamento, no que concerne ao desembolso, prazo, carência, amortização, taxa de juros e reembol so, serão negociadas entre o Governo do Estado e a Caixa Econômica Fede ral, respeitadas as normas sobre a matéria.
 
-**Art. 3º** - Para garantia do principal e acessórios, fica o Poder Executivo Estadual autorizado a oferecer em garantia cotas par- tes do Imposto sobre Circulação de Mercadorias - ICM, ou do Fundo de Participação dos Estados - FPE, durante o prazo de vigência do contrato de financiamento autorizado por esta Lei.
+**Art. 3º** - Para garantia do principal e acessórios, fica o Poder Executivo Estadual autorizado a oferecer em garantia cotas partes do Imposto sobre Circulação de Mercadorias - ICM, ou do Fundo de Participação dos Estados - FPE, durante o prazo de vigência do contrato de financiamento autorizado por esta Lei.
 
 **Art. 4º** - O Poder Executivo Estadual consignará no orça mento anual e plurianual do Estado, durante o prazo que vier a ser esta belecido para o financiamento, dotações suficientes à amortização do
 

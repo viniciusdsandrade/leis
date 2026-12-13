@@ -25,7 +25,7 @@ A Superintendente Federal de Agricultura, Pecuária e Abastecimento substituta n
 
 **Art. 2º** O cadastro consiste na entrega de requerimento acompanhado de cópia de estatuto da organização, regimento ou documento em que conste a vinculação de sua atuação a representação pretendida, até o dia 30/08/2024, através das seguintes formas:
 
-I - Em meio físico, postado ou protocolado, no endereço: Rua Dom Aquino, no 2696, Centro, Campo Grande - MS, CEP 79.002-182, na SFA/MS, no horário das 07:30 às 11:30 e das 13:30 às 17:30 de segunda- feira à sexta-feira ou em meio digital, através do correio eletrônico celso.martins@agro.gov.br.
+I - Em meio físico, postado ou protocolado, no endereço: Rua Dom Aquino, no 2696, Centro, Campo Grande - MS, CEP 79.002-182, na SFA/MS, no horário das 07:30 às 11:30 e das 13:30 às 17:30 de segunda-feira à sexta-feira ou em meio digital, através do correio eletrônico celso.martins@agro.gov.br.
 
 **Parágrafo único** - A solicitação de formulário de requerimento para cadastro assim como dúvidas referentes ao processo de cadastramento ou de escolha dos membros da CPORG/MS, deverão ocorrer através do endereço eletrônico: celso.martins@agro.gov.br e as vias originais dos documentos devem ser apresentadas para conferência na SFA/MS/MAPA, até a data de realização da assembleia onde serão definidos os membros que comporão a CPORG/MS - Comissão da Produção Orgânica do Estado de Mato Grosso do Sul, observando a paridade entre representantes do setor público e representantes do setor privado.
 

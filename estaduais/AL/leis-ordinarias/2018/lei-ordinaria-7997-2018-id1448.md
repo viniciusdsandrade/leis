@@ -48,7 +48,3 @@ III – a multa do inciso II deste artigo será aplicada em dobro no caso do des
 Governador
 
 Publicada no DOE do dia 4/4/2018.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR

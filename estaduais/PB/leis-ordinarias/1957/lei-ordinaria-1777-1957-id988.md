@@ -21,7 +21,7 @@ INI N° 1.7TI, DE 27 DE NOVEMBRO DE 1957. T.O. PL 111 13/12 / 1957 Dispõe sobre
 
 O Presidente de Assembléia faz saber que o Poder la gislativo do Estado deoreta e promulga a seguinte leis
 
-**Art. 12** - Será levada à conta da contribuição pro- Vista no artigo 20 da Constituição Federal, a importância corres- pondente à percentagem que os govêrnos municipais, em virtude do convênio firmado com a Secretaria das Finanças, pagam ao Estadora la arrecadação da parte variável do imposto de Indústria e Profia são•
+**Art. 12** - Será levada à conta da contribuição pro- Vista no artigo 20 da Constituição Federal, a importância correspondente à percentagem que os govêrnos municipais, em virtude do convênio firmado com a Secretaria das Finanças, pagam ao Estadora la arrecadação da parte variável do imposto de Indústria e Profia são•
 
 **Art. 28** - Para efeito do disposto nesta Lei, a 1m- portância da percentagem, contabilizada como receita estadual, não será deduzida do produto da arrecadação do imposto mensalmente ra colhido pela repartição arrecadadora do Estado à Prefeitura lo - cal, devendo ser, pela Secretaria das Finanças, levada a conta do crédito de cada mmicípio referente à cota prevista no artigo 20 da Constituição Federal.
 

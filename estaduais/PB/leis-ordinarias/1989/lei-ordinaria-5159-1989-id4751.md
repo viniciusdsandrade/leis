@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública a Associaçã o de Apoio Comunitár io de Cruz d
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10110 a seguinte l ei:
 
-Art. lO - Fica reconhecid a de utilidade pública a Asso- ciação de Apoio Comunitár io de cruz das Armas, sociedade civil sem fins lucrativo s, com sede e foro nesta Capital.
+Art. lO - Fica reconhecid a de utilidade pública a Associação de Apoio Comunitár io de cruz das Armas, sociedade civil sem fins lucrativo s, com sede e foro nesta Capital.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 27 de julho de 1989; 1010 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de julho de 1989; 1010 da Proclamaç ão da República .
 
 TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

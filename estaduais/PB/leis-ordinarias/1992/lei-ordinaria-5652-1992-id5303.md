@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5 .652 , de 25 de setembro de 1992
 
-Reconhece de Utilidade Pública a As- sociação Cinológica do Estado da Pa- raíba, ACPB e dá outras providências.
+Reconhece de Utilidade Pública a Associação Cinológica do Estado da Paraíba, ACPB e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 

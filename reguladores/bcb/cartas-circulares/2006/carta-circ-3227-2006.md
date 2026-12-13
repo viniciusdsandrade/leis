@@ -100,11 +100,11 @@ III - "6134 - SFH FCVS Novado Alienado Direc".
 
 36. A quantidade de unidades habitacionais referidas no item 34 deve ser informada no domínio "6145 - SFH Quant.imov.resid.Art.13 Reg.3347".
 
-37. Os valores médios de avaliação ou de negociação Vi, a que se refere o art. 13 do Regulamento anexo à Resolução 3.347, de 2006, relativos aos financiamentos mencionados no item 25, devem ser infor- mados no domínio "6151 - SFH val.aval.orig.prod.Art.13 Reg.3347".
+37. Os valores médios de avaliação ou de negociação Vi, a que se refere o art. 13 do Regulamento anexo à Resolução 3.347, de 2006, relativos aos financiamentos mencionados no item 25, devem ser informados no domínio "6151 - SFH val.aval.orig.prod.Art.13 Reg.3347".
 
 38. O valor informado no domínio "6151 - SFH val.aval.orig.prod.
 
-**Art.13** Reg.3347" deve corresponder à soma dos valores médios Vi das unidades residenciais do empreendimento, cujo respectivo financiamen- to para produção está sendo registrado no domínio "6148 - SFH fin. prod.c/mult.Art.13 Reg.3347".
+**Art.13** Reg.3347" deve corresponder à soma dos valores médios Vi das unidades residenciais do empreendimento, cujo respectivo financiamento para produção está sendo registrado no domínio "6148 - SFH fin. prod.c/mult.Art.13 Reg.3347".
 
 39. Os valores médios de avaliação a que se refere o item 37 devem corresponder aos valores médios de avaliação na data da contratação do financiamento.
 

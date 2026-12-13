@@ -19,7 +19,7 @@ GOVÊRNO DA PARA BA
 
 LEI N. 2.498 de 23 de outubro de 1961 Autoriza o Govêrno do Estado a abrir o crédito especial de "''do coleta Estel de prédio remas.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 600.000,00 (seiscentos mil cruzeiros), para a construção do prédio destinado à Coletoria Estadual de Coremas.
 

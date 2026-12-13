@@ -21,7 +21,7 @@ LEI N. 286. de 21 de Autoriza a abertura crédito especial de ........ C 500.000
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o credito especial de quinhentos mil cruzeiros .. 500.000,00), destinado à criação da Faculdade de F1losofia e Letras da Paraíba, em cumprimento ao que preceitua o art. 15 do Ato das Disposições Constitucionais Transitórias, da Constituição Estadual. Paragrafo único - O referido crédito tera vi- gência dilatada até o ano de 1949.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o credito especial de quinhentos mil cruzeiros .. 500.000,00), destinado à criação da Faculdade de F1losofia e Letras da Paraíba, em cumprimento ao que preceitua o art. 15 do Ato das Disposições Constitucionais Transitórias, da Constituição Estadual. Paragrafo único - O referido crédito tera vigência dilatada até o ano de 1949.
 
 **Art. 2º** - Revogam-se as disposições em contrá r10. Palácio do Govêrno do Estado da Paraíba, em João Pessos, 21 de dezemoro de 1948; 600 da Proclamação da República. 20 Cing
 

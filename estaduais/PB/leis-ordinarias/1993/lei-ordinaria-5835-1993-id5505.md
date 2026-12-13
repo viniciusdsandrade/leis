@@ -23,15 +23,15 @@ na, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo, através da Companhia de Habitação Popular - CEHAP, autorizado a conceder o direito real de uso, resolúvel, aos atuais ocupantes dos imóveis residenciais cons- truídos pela referida Companhia de Habitação Popular, constantes do
+Art. lQ - Fica o Poder Executivo, através da Companhia de Habitação Popular - CEHAP, autorizado a conceder o direito real de uso, resolúvel, aos atuais ocupantes dos imóveis residenciais construídos pela referida Companhia de Habitação Popular, constantes do
 
 anexo Único a esta lei.
 
-**Parágrafo único** - Uma vez levantadas as hipotecas que oneram os respectivos terrenos, constituídas em favor da Caixa Econô- mica Federal, os imóveis residenciais de que trata este artigo serão doados aos seus legítimos ocupantes.
+**Parágrafo único** - Uma vez levantadas as hipotecas que oneram os respectivos terrenos, constituídas em favor da Caixa Econômica Federal, os imóveis residenciais de que trata este artigo serão doados aos seus legítimos ocupantes.
 
-Art. 2Q - ~ o Poder Executivo autorizado a adotar as providências legais cabíveis, objetivando a doação, pela Companhia de Habitação Popular - CEHAP, aos atuais ocupantes de lotes de terre- nos dos Conjuntos Residenciais Ramadinha I, II e III, localizados na cidade de Campina Grande, neste Estado.
+Art. 2Q - ~ o Poder Executivo autorizado a adotar as providências legais cabíveis, objetivando a doação, pela Companhia de Habitação Popular - CEHAP, aos atuais ocupantes de lotes de terrenos dos Conjuntos Residenciais Ramadinha I, II e III, localizados na cidade de Campina Grande, neste Estado.
 
-Art. 3Q - O direito real de uso, concedido a título precário, e as doações autorizadas por esta lei independem de licita- ção (art. SQ, § 4Q, da Constituição Estadual).
+Art. 3Q - O direito real de uso, concedido a título precário, e as doações autorizadas por esta lei independem de licitação (art. SQ, § 4Q, da Constituição Estadual).
 
 CAE/nvs
 
@@ -153,7 +153,7 @@ Jl - U '""°' •"':ATA ... " , ., .• ""'' 'V"' " l'odn l ...;.i.,; ..........
 
 "'""""' • "'t'''"" ln: l i • llM:llO UOll CA~AU>S
 
-H • 10U8A ICOllJ, oa. IUll " nol IOUI" IC:Otl.J• l''-'!J DMl&al '" JUt. lit - 11<:• o Poder l•ec:<1tho, •l••••• da Coropanhl• ck 91ablt•~io 1'<>rool•• - cr1u.P, a<1torhado • conced•r o dhelto real d• llOUO, fCON.I, POJ'Ut.UIJ "' '" .. U • IOt.EDAOI ,. • .,. ,.•<>l•h•I, aoa atv.ate \_..,.,..,., •• doa i.&••h raeld•ndah U • IUlll '" .",." u11ldo• J>"l• Hletlda C"'"'1"'11hh d• llUoluçlo topulH, co.,.UntH do J7 • IMITA CAUI •-•n .i..t..., • •Ue 1•1 • n - H ''° \_,.t11 • IUAA IUJK'A r.11.,,.,,. (1.,1" - , \_ ••• 1..... , •• , ..... 111,......... , .. ,. 411 • IAO JU'I DCJ rjlifllU ...,.,.,. oa •••1•~11•"• I•••"""ª• co11nlt.,ld•• - rnno da cal•• l••on~­ 41 • IM JOll 0011 COltl.lll wt •lca l•d•ul, o• 1..:.... 11 1aaldeftCl•l• . . .,... trela e1t• •rtlp •~ln \_ . . • ..,. . . . . 1. . 111-. OC'npaftte•. u O - 1ol.111u. • TM"JM '"" •••· ie - 1 o.....,., lnratl" ... 1u1l•••I" • ••h11H 'T'O TA 1, ••••••••••,.-••••••••"''''•· 1.,,' "''"'t-"'oclu l . .•11 c•l>l . . i., ot>J•tl ...... • doarlo, pola c-r•••hl• PUll.ICAOO 110 llCI u.u.n .i. a.t.lt•rio r,,....h1 - ["UUl.f, -.o• eu"h ttc11p.ont•• H lot•• de tarH- nru1uCADO "°" t!ICOauçAIJ - • 4<'• c.,,.j.,nloe .. ald<ol'Cl•U -dlnheo 1, 11 e Jllt 1-dlHdo• "" \*~ • c-i.- e;,, . . . . , \_ ,. . . -.....
+H • 10U8A ICOllJ, oa. IUll " nol IOUI" IC:Otl.J• l''-'!J DMl&al '" JUt. lit - 11<:• o Poder l•ec:<1tho, •l••••• da Coropanhl• ck 91ablt•~io 1'<>rool•• - cr1u.P, a<1torhado • conced•r o dhelto real d• llOUO, fCON.I, POJ'Ut.UIJ "' '" .. U • IOt.EDAOI ,. • .,. ,.•<>l•h•I, aoa atv.ate \_..,.,..,., •• doa i.&••h raeld•ndah U • IUlll '" .",." u11ldo• J>"l• Hletlda C"'"'1"'11hh d• llUoluçlo topulH, co.,.UntH do J7 • IMITA CAUI •-•n .i..t..., • •Ue 1•1 • n - H ''° \_,.t11 • IUAA IUJK'A r.11.,,.,,. (1.,1" - , \_ ••• 1..... , •• , ..... 111,......... , .. ,. 411 • IAO JU'I DCJ rjlifllU ...,.,.,. oa •••1•~11•"• I•••"""ª• co11nlt.,ld•• - rnno da cal•• l••on~- 41 • IM JOll 0011 COltl.lll wt •lca l•d•ul, o• 1..:.... 11 1aaldeftCl•l• . . .,... trela e1t• •rtlp •~ln \_ . . • ..,. . . . . 1. . 111-. OC'npaftte•. u O - 1ol.111u. • TM"JM '"" •••· ie - 1 o.....,., lnratl" ... 1u1l•••I" • ••h11H 'T'O TA 1, ••••••••••,.-••••••••"''''•· 1.,,' "''"'t-"'oclu l . .•11 c•l>l . . i., ot>J•tl ...... • doarlo, pola c-r•••hl• PUll.ICAOO 110 llCI u.u.n .i. a.t.lt•rio r,,....h1 - ["UUl.f, -.o• eu"h ttc11p.ont•• H lot•• de tarH- nru1uCADO "°" t!ICOauçAIJ - • 4<'• c.,,.j.,nloe .. ald<ol'Cl•U -dlnheo 1, 11 e Jllt 1-dlHdo• "" \*~ • c-i.- e;,, . . . . , \_ ,. . . -.....
 
 titulo ATOS DO PODER EXECUTIVO 1t1-•ol•. • ••-eh• ••torh•6•• por ••t• l•I ,..,,..,.,...\_.,d• Hc:tt.- "º'° '"-· " ................ ,,. cie I•••. ••· • ••· ,.. c-u••l1le ........ u. O Go1u,..\_ .. F.a...s. tia 1'111lla ...... - k t . •• - •u• l•l ,;u. •• •l"I"' na data .... - , \_ , , , .• ~:i,.,. ta......... ªª ...... 1c,,.. - ........ ..... ~ •tllb"l~g.,. ""'" lhe •lo ~·..,l•rH•• . . I• •UI. . li, l • J - 1, . . C-.•U•J.
 

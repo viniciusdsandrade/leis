@@ -31,7 +31,7 @@ I - os valores liberados pela Caixa Econômica Federal serão utilizados exclusi
 
 Art. 2" A CAGEPA, na qualidade de tomadora das operações de crédito previstas no artigo anterior, deverá oferecer como Garantia, o produto de suas receitas auferidas com a cobrança de tarifas de sua competência, até o montante dos frnanciamentos e respectivas obrigações deles decorrentes, durante a vigência dos mútuos, conforme aprovado pelo Conselho de Administração da Companhia.
 
-**Art. 3°** Em caso de inadimplência por parte da CAGEPA, fica o ESTADO, por meio do Chefe do Poder Executivo, autorizado a ceder e a transferir para a CAIXA, em caráter irrevogável, parcela de sua cota- parte do Fundo de Participação dos Estados e do Distrito Federal (PPE), na forma da legislação vigente.
+**Art. 3°** Em caso de inadimplência por parte da CAGEPA, fica o ESTADO, por meio do Chefe do Poder Executivo, autorizado a ceder e a transferir para a CAIXA, em caráter irrevogável, parcela de sua cota-parte do Fundo de Participação dos Estados e do Distrito Federal (PPE), na forma da legislação vigente.
 
 Parágrafo UDlCO. Ocorrendo a situação constante do caput deste artigo, a CAGEPA fica obrigada a ceder e a transferir 'ao Estado as contragarantias na forma de receitas de tarifas, bens e patrimônio, integrantes de seu ativo, conversíveis em moeda corrente, em atendimento às disposições da Resolução nO 043/2001 do Senado Federal.
 

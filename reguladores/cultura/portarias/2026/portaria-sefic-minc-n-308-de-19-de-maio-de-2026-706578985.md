@@ -602,7 +602,7 @@ Resumo do Projeto: Décima segunda edição do projeto "Clássicos em Cena" que 
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-263250 - Oficinas de MÃºsica Caipira 9Âª EdiÃ§Ã£o
+263250 - Oficinas de Música Caipira 9ª Edição
 
 KALITHEA PRODUCOES LTDA
 

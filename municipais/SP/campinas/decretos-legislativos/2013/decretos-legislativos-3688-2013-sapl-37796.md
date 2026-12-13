@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:VEREADOR AURELI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37796"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37796/37796_texto_integral.pdf"
 sha256_fonte: "131fbc1a9c37663b9f86433b5108783835c2700538d337fbb2b97391195cf55a"
-sha256_texto: "0c1e72769d61ad41f415855fbc6581073b9a9535768dddf408ef19d1590b79d1"
+sha256_texto: "e9a4179d8634dbb6ee9f6856637cb6e1c93c023521dbf971733ef531a2381737"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Mario Antonio de Moraes Macedo, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro- brasileira.
+**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Mario Antonio de Moraes Macedo, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro-brasileira.
 
 **Art. 2º** - Ao homenageado será entregue diploma em conformidade com o disposto no artigo 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

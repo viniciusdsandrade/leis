@@ -19,13 +19,13 @@ LEI N.º 5 .145 , de 01 de junho de 1989
 
 Autor iza o Chefe do Poder Execu tivo reali zar, garan tir, ou contr agara ntir opera ções de as-
 
-sunçã o, confi ssão e compo sição de dívid as con trada s ou firma das em regim e de auto financi~ mente , por Empre sas Const rutor as Nacio nais junto ao Banco do Norde ste do Brasi l S/A, e
+sunçã o, confissão e compo sição de dívid as con trada s ou firma das em regim e de auto financi~ mente , por Empre sas Const rutor as Nacio nais junto ao Banco do Norde ste do Brasi l S/A, e
 
 dá outra s provi dênci as,
 
 O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguin te Lei:
 
-a rea- Art. lQ - Fica o Chefe do Poder Execu tivo autor izado confi ssão e compo si- lizar , garan tir ou contr agara ntir opera ções de assun ção, Nacio nais, decor rente s de ção de dívid as direta mente com EMpre sas Const rutora s de respo nsabi lidad es do contr atos para execu ção de servi ços e obras públi cas como lastre ar opera - Estad o da Paraí ba, em regim e de auto financ iamen to, bem a ser contr atada s por çÕes semel hante s às acima descr itas que foram ou venham ste do Brasi l S/A, pro- empre sas const rutor as nacio nais junto ao Banco do Norde aludi das obras , até o venie nte de repas se de mútuo exter no, em benef ício de nta milhõ es de dolar es equiv alente em cruza dos novos a US$ 70.00 0.000 ,00 (sete Norte - Amer icano s).
+a rea- Art. lQ - Fica o Chefe do Poder Execu tivo autor izado confissão e compo si- lizar , garan tir ou contr agara ntir opera ções de assun ção, Nacio nais, decor rente s de ção de dívid as direta mente com EMpre sas Const rutora s de respo nsabi lidad es do contr atos para execu ção de servi ços e obras públi cas como lastre ar opera - Estad o da Paraí ba, em regim e de auto financ iamen to, bem a ser contr atada s por çÕes semel hante s às acima descr itas que foram ou venham ste do Brasi l S/A, pro- empre sas const rutor as nacio nais junto ao Banco do Norde aludi das obras , até o venie nte de repas se de mútuo exter no, em benef ício de nta milhõ es de dolar es equiv alente em cruza dos novos a US$ 70.00 0.000 ,00 (sete Norte - Amer icano s).
 
 abran -
 

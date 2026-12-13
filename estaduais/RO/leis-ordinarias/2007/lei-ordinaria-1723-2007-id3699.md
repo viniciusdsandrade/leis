@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2°.** m -
 
-a) 1,5% (um inteiro e cinco décimos por cento) sobre o faturamento total, para o Fundo para Infra- estrutura de Transporte e Habitação - FITHA, quando se tratar de estabelecimento cuja atividade principal seja a indicada nos incisos I, IV e V do artigo 1°;
+a) 1,5% (um inteiro e cinco décimos por cento) sobre o faturamento total, para o Fundo para Infra-estrutura de Transporte e Habitação - FITHA, quando se tratar de estabelecimento cuja atividade principal seja a indicada nos incisos I, IV e V do artigo 1°;
 
 b) 1,0 % (um inteiro por cento) do valor das operações incentivadas, até o mês de janeiro de 2007, e 0,7% (sete décimos por cento) sobre o faturamento total, a partir do mês de fevereiro de 2007, para o Programa Pró-Leite da Associação de Assistência Técnica e Extensão Rural - EMATER-RO, quando se tratar de estabelecimento cuja atividade principal seja a indicada no inciso Il do artigo 1°; e
 

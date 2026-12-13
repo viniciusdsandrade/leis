@@ -119,7 +119,7 @@ Valor total atual: R$ 7.419.381,25
 
 237883 - Leitura em Ação: Inspirando Jovens Leitores.
 
-ASSOCIAÃÂAO PASSOS MAGICOS
+ASSOCIAÇAO PASSOS MAGICOS
 
 CNPJ/CPF: 26.616.356/0001-48
 

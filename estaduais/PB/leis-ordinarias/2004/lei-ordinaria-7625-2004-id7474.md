@@ -447,7 +447,7 @@ lei orçamentária de 2005, excluídas as despesas que constituem obrigação co
 
 **§ 2º** - Os Poderes, o Tribunal de Contas do Estado e o Ministério Público, com base na comunicação de que trata o parágrafo anterior, publicarão ato, até o final do mês subseqüente ao encerramento do respectivo bimestre, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
 
-**§ 3º** - Caso ocorra recuperação da receita prevista, far- se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
+**§ 3º** - Caso ocorra recuperação da receita prevista, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 Art 59 - São vedados quaisquer procedimentos no âmbito dos sistemas de orçamento, de programação financeira e de contabilidade, que viabilizem a execução de despesas sem disponibilidade de dotação orçamentária e fonte de recurso.
 

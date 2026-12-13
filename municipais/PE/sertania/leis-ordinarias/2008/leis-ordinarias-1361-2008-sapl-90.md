@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/90"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2008/90/lo-1361-2008_3169.pdf"
 sha256_fonte: "2469e483e94c73422a8137861baff6cd8b88b3dd7cb6ce188d7cb40793d5a129"
-sha256_texto: "59f7bea46ca21abfdd7c7880760846625e866a1b22e38ed813d76f10e345d416"
+sha256_texto: "ac51d0ea9ade82e8f3e26a45e9d705754dfe34987c6a0adf771dc0f8290d627a"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,9 +21,9 @@ GABINETE DO PREFEITO
 
 LEI 1.361/08
 
-EMENTA:- Dá nome ao prédio do Açougue Público do distrito de Albuquerque Né, no município de Sertânia e dá outras providên- cias.
+EMENTA:- Dá nome ao prédio do Açougue Público do distrito de Albuquerque Né, no município de Sertânia e dá outras providências.
 
-O Prefeito Constitucional do Município de Sertânia, Estado de Per- nambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
+O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
 
 Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:
 

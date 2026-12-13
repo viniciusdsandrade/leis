@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - A despesa decorrente da execução da presente Lei, correrá por conta das dotações próprias do orçamento do Estado.
 
-**Art. 30** - Esta lei entra em vigor na data de sua publica- ção.
+**Art. 30** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 49** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de junho de 1988; 1000 da Proclamação da República. yar 0/15 TARCISIO DE MIRANDA BURITA GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça José Virgolino de Alencar Secretário das Finanças
 

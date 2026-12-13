@@ -62,17 +62,17 @@ Descrição das alterações
 
 7.0
 
- Índice:
+• Índice:
 
 \- Reposicionamento do capítulo "Pagamento imediato ou com vencimento através de QR Code dinâmico" do capítulo 11 para o capítulo 07 e ajustes da numeração dos capítulos subsequentes;
 
 \- Inclusão do novo capítulo 15 - "Pix Automático" e ajustes da numeração dos capítulos subsequentes
 
- Capítulo 01:
+• Capítulo 01:
 
 \- Página 04 - Introdução: alteração na menção ao número do capítulo que trata do serviço de iniciação de transação de pagamento (de capítulo 15 para capítulo 16).
 
- Capítulo 02:
+• Capítulo 02:
 
 \- Página 07 - item 07: inclusão do Pix Agendado e do Pix Automático nas nomenclaturas obrigatórias;
 
@@ -86,11 +86,11 @@ de registro de reclamações no âmbito do Pix;
 
 \- Página 10 - item 17 (novo): inclusão de obrigatoriedade de apresentação das informações e ícones ("check" ou "calendar clock") constantes das telas de conclusão das jornadas de pagamento e agendamento nos respectivos comprovantes.
 
- Capítulo 03:
+• Capítulo 03:
 
 \- Página 16 - item 11: ajustes na redação (apresentação das informações de forma mais resumida, com migração de parte do texto para o capítulo 12 - "Pix Agendado", com alterações).
 
- Capítulo 04:
+• Capítulo 04:
 
 \- Página 19 - item 02: ajustes na redação (exclusão de "caso o PSP possua essa informação (por exemplo, se o usuário recebedor for seu
 
@@ -98,7 +98,7 @@ cliente");
 
 \- Página 21 - item 07: ajustes na redação (apresentação das informações de forma mais resumida, com migração de parte do texto para o capítulo 12 - "Pix Agendado", com alterações, e substituição do CPF/CNPJ pelo nome do recebedor).
 
- Capítulo 07:
+• Capítulo 07:
 
 \- Página 38 - item 12: ajustes na redação (apresentação das informações de forma mais resumida, com migração de parte do texto para o
 
@@ -108,7 +108,7 @@ capítulo 12 - "Pix Agendado", com alterações);
 
 \- Migração dos itens 15, 16 e 17 para o capítulo 12 -" Pix Agendado" (com alterações)
 
- Capítulo 08:
+• Capítulo 08:
 
 \- Página 40 - item 03 (novo): inclusão de obrigatoriedade de identificação do Pix Agendado no extrato da conta e, caso disponibilizado, no
 
@@ -120,7 +120,7 @@ extrato Pix;
 
 \- Página 40: inclusão de exemplos de transações Pix Agendado, Pix Agendado recorrente e Pix Automático nas telas ilustrativas.
 
- Capítulo 11:
+• Capítulo 11:
 
 \- Página 53 - exclusão de "por período" e inclusão de menção ao Pix Agendado e ao Pix Automático no subtítulo do capítulo;
 
@@ -146,17 +146,17 @@ diário diferenciado nas informações sobre cadastro de beneficiários e cadast
 
 \- Páginas 54, 55, 59, 60 e 62: ajustes nas telas para inclusão do Pix Agendado e do Pix Automático.
 
- Capítulo 12:
+• Capítulo 12:
 
 \- Páginas 64 a 69: reformulação geral do capítulo, com ajustes de redação e inclusão de novos itens para tratar do Pix Agendado recorrente
 
 , do limite específico para transações agendadas e de aprimoramentos realizados nos comprovantes de agendamento, assim como para considerar informações sobre o envio de notificação após a liquidação da transação agendada antes existentes no capítulo 03 - "Pix com Chave Pix", no capítulo 04 - "Pix com inserção manual dos dados de conta transacional" e no capítulo 07 - "Pagamento imediato ou com vencimento através de QR Code dinâmico".
 
- Capítulo 15 (novo):
+• Capítulo 15 (novo):
 
 \- Inclusão do novo capítulo "Pix Automático" e ajustes da numeração dos capítulos e páginas subsequentes.
 
- Capítulo 16:
+• Capítulo 16:
 
 \- Padronização do termo "prestador de serviço de iniciação de transação de pagamento (PSI)" em todo o capítulo;
 
@@ -176,7 +176,7 @@ diário diferenciado nas informações sobre cadastro de beneficiários e cadast
 
 \- Página 108 - item 18 (novo): inclusão de recomendação referente à disponibilização da funcionalidade de consulta ao histórico de autorizações do Pix Automático.
 
- Capítulo 20 (Anexo I):
+• Capítulo 20 (Anexo I):
 
 \- Ajustes de numeração de páginas e itens citados;
 
@@ -188,29 +188,29 @@ diário diferenciado nas informações sobre cadastro de beneficiários e cadast
 
 \- Páginas 124 e 125: Inclusão dos itens a serem avaliados no processo de verificação de aderência referentes ao cap. "Pix Automático".
 
- Alterações nas interfaces das telas exemplificativas.
+• Alterações nas interfaces das telas exemplificativas.
 
- Pequenos ajustes de forma.
+• Pequenos ajustes de forma.
 
 02/2025
 
 7.1
 
- Índice:
+• Índice:
 
 \- Inclusão do novo capítulo 16 - "Autoatendimento MED" e ajustes da numeração dos capítulos subsequentes.
 
- Capítulo 01:
+• Capítulo 01:
 
 \- Página 04 - Introdução: alteração da aplicabilidade das obrigações contidas neste documento de aplicativos destinados a pessoas físicas para pessoas naturais;
 
 \- Página 04 - Introdução: alteração na menção ao número do capítulo que trata do serviço de iniciação de transação de pagamento (de capítulo 16 para capítulo 17).
 
- Capítulo 02:
+• Capítulo 02:
 
 \- Página 06 - item 04: alteração do termo pessoa física para pessoa natural na menção ao custo do Pix.
 
- Capítulo 03:
+• Capítulo 03:
 
 \- Página 13 - item 05: inclusão do retorno de chave bloqueada quando houver consulta de chave no DICT e do termo indisponibilidade de chave como mensagem a ser informada ao usuário;
 
@@ -218,11 +218,11 @@ diário diferenciado nas informações sobre cadastro de beneficiários e cadast
 
 \- Página 16 - item 12: ajuste de forma do texto sobre dados mínimos a serem apresentados no comprovante de pagamento que passou a ser apresentado em tópicos. Inclusão da data da liquidação como informação mínima a ser apresentada.
 
- Capítulo 04:
+• Capítulo 04:
 
 \- Página 21 - item 08: ajuste de forma do texto sobre dados mínimos a serem apresentados no comprovante de pagamento que passou a ser apresentado em tópicos. Inclusão da data da liquidação como informação mínima a ser apresentada.
 
- Capítulo 06:
+• Capítulo 06:
 
 \- Página 29 - item 07: ajuste de texto e inclusão do erro de leitura de QR Code pelo motivo de chave bloqueada e do termo chave indisponível como mensagem a ser informada ao usuário;
 
@@ -230,7 +230,7 @@ diário diferenciado nas informações sobre cadastro de beneficiários e cadast
 
 exibição da chave Pix vinculada ao QR Code estático e dos dados bancários (agência e conta) do recebedor no comprovante de pagamento, quando o campo "Identificador" (TxId) estiver preenchido.
 
- Capítulo 07:
+• Capítulo 07:
 
 \- Página 36 - exclusão de uma das telas exemplificativas;
 
@@ -238,15 +238,15 @@ exibição da chave Pix vinculada ao QR Code estático e dos dados bancários (a
 
 \- Página 38 - item 13: ajuste de forma do texto sobre dados mínimos a serem apresentados no comprovante de pagamento que passou a ser apresentado em tópicos. Inclusão da data da liquidação como informação mínima a ser apresentada. Exclusão do trecho "sempre que estiver preenchido" associado à mensagem do campo "Identificador" (TxId). Inclusão de frase sobre vedação à exibição da chave Pix vinculada ao QR Code dinâmico e dos dados bancários (agência e conta) do recebedor no comprovante de pagamento.
 
- Capítulo 08:
+• Capítulo 08:
 
 \- Página 40 - item 03: inclusão da especificação "lançamentos futuros" no extrato da conta ou extrato Pix, onde serão disponibilizadas as transações Pix Agendado. Inserção da possibilidade de identificar o Pix Agendado em um menu de consulta específico para agendamentos.
 
- Capítulo 10:
+• Capítulo 10:
 
 \- Página 47 - item 02: exclusão do trecho "em caso de Pix iniciados por QR Code" em frase que possibilita, a critério do PSP pagador, a exibição do nome do prestador de serviços de pagamento ao qual a chave está vinculada.
 
- Capítulo 12:
+• Capítulo 12:
 
 \- Página 64 - item 04: inclusão da especificação "com vencimento" na frase "para agendamentos únicos realizados por meio do QR code dinâmico". Exclusão dos trechos "sempre que estiver preenchido" e "conforme o tipo de pagamento";
 
@@ -268,7 +268,7 @@ exibição da chave Pix vinculada ao QR Code estático e dos dados bancários (a
 
 \- Página 69 - item 23: inclusão de "Agendado" para especificar o tipo de transações Pix.
 
- Capítulo 15:
+• Capítulo 15:
 
 \- Página 85 - item 08: alteração de item 15 para item 16 na referência à continuidade da jornada de autorização;
 
@@ -302,19 +302,19 @@ pagamento já agendado, o PSP pagador poderá informar o fato ao usuário pagado
 
 mesmo ciclo, nos casos em que um agendamento não foi realizado por ultrapassar o valor máximo estabelecido para a autorização.
 
- Capítulo 16 (novo):
+• Capítulo 16 (novo):
 
 \- Inclusão do novo capítulo "Autoatendimento MED" e ajustes da numeração dos capítulos e páginas subsequentes.
 
- Capítulo 21 (Anexo I):
+• Capítulo 21 (Anexo I):
 
 \- Ajustes de numeração de páginas e itens citados;
 
 \- Página 136: Inclusão dos itens a serem avaliados no processo de verificação de aderência referentes ao cap. "Autoatendimento MED".
 
- Alterações nas interfaces das telas exemplificativas.
+• Alterações nas interfaces das telas exemplificativas.
 
- Pequenos ajustes de forma.
+• Pequenos ajustes de forma.
 
 NOTA
 

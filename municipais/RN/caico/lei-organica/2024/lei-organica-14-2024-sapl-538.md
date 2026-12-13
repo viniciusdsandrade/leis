@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.caico.rn.leg.br/norma/538"
 fonte_texto: "https://sapl.caico.rn.leg.br/media/sapl/public/normajuridica/2024/538/lei_organca_-_caico_atualizada_2025.pdf"
 sha256_fonte: "4bb9d1b4361abf04265aba45f54e1f38aeff3159126e729d1a703b254abc457a"
-sha256_texto: "53b6146da4832c03e527a52f2710aafce0e6d78981c7b4604e017c439add0cf1"
+sha256_texto: "e30c510176ad6b81dc9bb44acfde325ca7e24e7104a0fb7fe03c77983dfd51e5"
 baixado_em: "2026-10-15"
 ---
 
@@ -129,7 +129,7 @@ Parágrafo Único - A defesa dos interesses municipalistas fica assegurada por m
 
 **Art. 4º** - São símbolos do Município de Caicó a Bandeira e o Brasão Municipais.
 
-##### SEÇÃO II A ORGANIZAÇÃO POLÍTICO- ADMINISTRATIVA
+##### SEÇÃO II A ORGANIZAÇÃO POLÍTICO-ADMINISTRATIVA
 
 **Art. 5º** - O Município de Caicó, unidade territorial do Estado do Rio Grande do Norte, pessoa jurídica de direito público interno, com autonomia política, administrativa e financeira, é organizado e regido pela presente Lei Orgânica, na forma da Constituição Federal e da Constituição Estadual.
 
@@ -1137,7 +1137,7 @@ VII - atendimento ao educando, no ensino fundamental, através de programas supl
 
 **§ 1º** - O Município atua prioritariamente no ensino fundamental e pré-escolar;
 
-**§ 2º** - Compete ao Poder Público Municipal recensear os educandos no ensilo fundamental, fazer- lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência escolar.
+**§ 2º** - Compete ao Poder Público Municipal recensear os educandos no ensilo fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência escolar.
 
 **§ 3º** - O não-oferecimento de ensino obrigatório pelo Poder Público Municipal ou sua oferta irregular importam responsabilidade da autoridade competente.
 
@@ -1179,7 +1179,7 @@ II - ensino fundamental -com duração mínima de oito anos obrigatórios a part
 
 III - ensino médio -posterior ao fundamental e com duração mínima de três anos ou duas mil quinhentas e vinte horas de trabalho escolar.
 
-**Art. 100** - A educação básica tem por objetivo geral o desenvolvimento do indivíduo, assegurando- lhe a formação comum a que todos têm direito para poder participar ativamente, como cidadãos, da vida em sociedade e prosseguir desenvolvendo-se, seja no trabalho, seja em estudos posteriores, e na vida social em geral.
+**Art. 100** - A educação básica tem por objetivo geral o desenvolvimento do indivíduo, assegurando-lhe a formação comum a que todos têm direito para poder participar ativamente, como cidadãos, da vida em sociedade e prosseguir desenvolvendo-se, seja no trabalho, seja em estudos posteriores, e na vida social em geral.
 
 **Art. 101** - A educação infantil, etapa preliminar da educação básica, tem por objetivo o desenvolvimento da criança, promovendo a ampliação de suas experiências e conhecimentos, através de propostas pedagógicas apropriadas à sua faixa etária, em complementação à ação da família.
 

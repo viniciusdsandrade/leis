@@ -169,7 +169,7 @@ m^=j=é^=^^m t qs teus se - ios ünirt-dcs ser - ras yran - de:\* !a-so> sao o> 
 
 JJ A» Cm Fl
 
-8E==3E==?=3S£ !g •tàiii£i" (•• • V/ »ua bo-ca dou-ra - da Te-pe-quém. Su-a - pi
+8E==3E==?=3S£ !g •tàiii£i" (•• • V/ »ua boca dou-ra - da Te-pe-quém. Su-a - pi
 
 4 tt =fcgfc\*=r^g=giznzz ^«—j^-jh^at i^^£S^#-^-^= Ter-ra do C"u - ra- ca - ra- ruí do ca-ju. se - ri - gu - e - Ia
 

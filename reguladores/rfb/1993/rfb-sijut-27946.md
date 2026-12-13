@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/27946/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/27946/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "27946"
-sha256_texto: "d2964eca504cd4ffea23e7438fea927ef57b20e7f60e8e68ee9c4119b134e3cf"
+sha256_texto: "7195d8e65f4ffc89f33a9378e99eda17be77796456ffaa80c619f485f554fd71"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 454, de 20 de agosto de 1993
@@ -31,15 +31,15 @@ CODIGO DA TAB MERCADORIA
 
 6903.90.9900 "Ex" 001 - Moldes cerâmicos côncavos ou convexos para a fabricação de lentes multifocais.
 
-7001.00.0199 "Ex" 001 - Blocos prensados, moldados de vidro ótico sem polimento ótico, próprio para fabricação de len- tes corretivas de transparência variável, fotocromática.
+7001.00.0199 "Ex" 001 - Blocos prensados, moldados de vidro ótico sem polimento ótico, próprio para fabricação de lentes corretivas de transparência variável, fotocromática.
 
 8443.50.9900 "Ex" 001 - Máquina automática de impressão pelo sistema "hot stamping"
 
 8458.99.0600 "Ex" 001 - Torno copiador para confecção de suporte de surfaçagem, em alumínio, para lentes oftálmicas.
 
-8459.10.0301 "Ex" 001 - Fresadeira automática para lentes oftálmi- cas com sistema eletrônico de leitura de armação de óculos.
+8459.10.0301 "Ex" 001 - Fresadeira automática para lentes oftálmicas com sistema eletrônico de leitura de armação de óculos.
 
-8462.10.0000 "Ex" 001 - Prensa pneumática para aplicação de lixa em molde de surfacagem para confecção de lentes of- tálmicas.
+8462.10.0000 "Ex" 001 - Prensa pneumática para aplicação de lixa em molde de surfacagem para confecção de lentes oftálmicas.
 
 9003.90.0100 "Dobradiça ou charneira para óculos.
 

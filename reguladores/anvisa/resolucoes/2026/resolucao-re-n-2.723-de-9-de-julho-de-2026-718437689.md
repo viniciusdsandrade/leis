@@ -764,13 +764,13 @@ PRÓTESE NÃO CONVENCIONAL PARA MEMBROS SUPERIORES MUTARS
 
 PASSROD IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS PARA SAÚDE LTDA - ME / 26.185.222/0001-10
 
-Sistema Deep Tissue Laser Terapia
+Sistema Deep Tissue Laser Terapia™
 
 25351.336019/2022-56 / 81504790344
 
 80220 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de local de fabricação (unidade fabril) / 0631466266
 
-Sistema Deep Tissue Laser Terapia
+Sistema Deep Tissue Laser Terapia™
 
 25351.335892/2022-21 / 81504790340
 
@@ -878,7 +878,7 @@ UltiPace
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 0647297264
 
-AVEIR AR 2 Leadless Pacemaker System
+AVEIR™ AR 2 Leadless Pacemaker System
 
 25351.056492/2026-86 / 10332340530
 
@@ -890,7 +890,7 @@ Aveir DR Leadless Pacemaker System
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 0647282267
 
-Aveir Leadless Pacemaker System
+Aveir™ Leadless Pacemaker System
 
 25351.383873/2024-73 / 10332340501
 
@@ -1020,13 +1020,13 @@ CATETER DE ESTIMULAÇÃO BIPOLAR BIOPTIMAL
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 0193436264
 
-SISTEMA DE PREVENÇÃO DE EMBOLIA CARÓTIDA CGUARD
+SISTEMA DE PREVENÇÃO DE EMBOLIA CARÓTIDA CGUARD™
 
 25351.137963/2023-11 / 80102512985
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 0183461266
 
-VÁLVULA CARDÍACA PERICARBON MORE
+VÁLVULA CARDÍACA PERICARBON™ MORE
 
 25351.210983/2009-92 / 80102510859
 

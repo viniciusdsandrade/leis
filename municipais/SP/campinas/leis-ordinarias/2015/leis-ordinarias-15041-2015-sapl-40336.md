@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/40336"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40336/40336_texto_integral.pdf"
 sha256_fonte: "2eac6b2e0e4cdae9fddc7cd04cb49e3cf8a48ed2b2b0daa567dab9ae20ce45e4"
-sha256_texto: "e53f1da97f41f0f5aebbb2a43947032cd8f62b89c390de49448fd3c1206dce9a"
+sha256_texto: "8e330929de24f8a71765b5ab1d5be03c10e6fb1f0ca5ac5f0c4512136d16af2d"
 baixado_em: "2026-10-21"
 ---
 
@@ -125,7 +125,7 @@ II - suspensão das demandas ajuizadas, no caso de parcelamento, após assinatur
 
 **§ 1º** - Para todos os créditos, nos casos de parcelamento, fica interrompida a prescrição.
 
-**§ 2º** - Os sujeitos passivos, ao aderirem ao CONJUD CAMPINAS-2015, sujeitam- se à aceitação plena e irretratável das condições estabelecidas nesta Lei.
+**§ 2º** - Os sujeitos passivos, ao aderirem ao CONJUD CAMPINAS-2015, sujeitam-se à aceitação plena e irretratável das condições estabelecidas nesta Lei.
 
 **Art. 11.** - O interessado deverá protocolizar na Prefeitura Municipal de Campinas o pedido de adesão ao CONJUD CAMPINAS/2015 e:
 

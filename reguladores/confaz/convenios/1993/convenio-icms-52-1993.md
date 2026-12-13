@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "52"
 data: 1993-04-30
-ementa: "Dispõe sobre a substituição tributá­ria nas operações com veículos de duas rodas motorizados."
+ementa: "Dispõe sobre a substituição tributária nas operações com veículos de duas rodas motorizados."
 revogada: true
 situacao_fonte: "Revogado, a partir de 01.01.18, pelo Conv. ICMS 200/17."
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
@@ -30,7 +30,7 @@ Vide Despacho 104/12, relativamente à alíquota de ES.
 
 Revogado, a partir de 01.01.18, pelo Conv. ICMS 200/17.
 
-Dispõe sobre a substituição tributá­ria nas operações com veículos de duas rodas motorizados.
+Dispõe sobre a substituição tributária nas operações com veículos de duas rodas motorizados.
 
 **O Ministro de Estado da Fazenda e os Secretários de Fazenda, Economia ou Finanças dos Estados e do Distrito Federal,** na 70ª Reunião Ordinária do Conselho Nacional de Política Fazendária, realizada em Salvador, Bahia, no dia 30 de abril de 1993, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, e nos artigos 102 e 199 do Código Tributário Nacional, resolvem celebrar o seguinte
 

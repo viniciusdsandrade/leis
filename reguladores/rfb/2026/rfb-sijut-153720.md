@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153720
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153720/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153720"
-sha256_texto: "b7ed5cebe095ec518378869ebfad5bc46947a72cce49c730dc734fdfee49ac51"
+sha256_texto: "3553152d2caa4e34accbf18e7d4b17deb983a2a00c8e64f1fabcf55a70c12195"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -108,7 +108,7 @@ transporte atende os requisitos previstos nas alíneas 'a' e 'c' acima transcrit
 
 13. Quanto à exigência de que os artigos sejam apresentados em conjunto para a satisfação de uma necessidade específica ou para o exercício de uma atividade determinada, a consulente alegou, em suma, que tais artigos ajudam no processo de aprendizagem e serão manuseados com frequência durante o aprendizado, “de forma conjunta ou individual”, sendo necessários para acompanhamento, compreensão e rendimento satisfatório dos alunos e servindo para a realização de experimentos com vista à avaliação da velocidade de reações, da reação de neutralização ácido-base, da influência da energia térmica no grau de agitação das moléculas, das ligações químicas e propriedades dos materiais e da condutibilidade por solução iônica e não iônica.
 
-14. Assim sendo, observa-se que, conquanto os artigos em questão sejam apresentados em conjunto na maleta de transporte, eles não serão utilizados ao mesmo tempo no exercício de uma atividade determinada, pois a aprendizagem, por si só, é um conceito amplo e pode-se afirmar que tudo que é utilizado durante o curso nas atividades práticas e teóricas destina- se à aprendizagem do aluno. No caso em exame, é certo que cada atividade específica desenvolvida
+14. Assim sendo, observa-se que, conquanto os artigos em questão sejam apresentados em conjunto na maleta de transporte, eles não serão utilizados ao mesmo tempo no exercício de uma atividade determinada, pois a aprendizagem, por si só, é um conceito amplo e pode-se afirmar que tudo que é utilizado durante o curso nas atividades práticas e teóricas destina-se à aprendizagem do aluno. No caso em exame, é certo que cada atividade específica desenvolvida
 
 no curso não exigirá, necessariamente, a utilização de todos os artigos que compõem o conjunto acondicionado na maleta.
 

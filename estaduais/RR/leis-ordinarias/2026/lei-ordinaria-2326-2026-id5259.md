@@ -29,7 +29,7 @@ Art. I' O art. I' da Lei n' 853, de 27 de jullho de 2012, passa a vigorar com a 
 
 'Ai't. I' Fica instiülído o Quadro de Pessoale o Plano de (:arreira da Defensoria Pública do Estado de Roraima, composto por cargos de provimento efetivo, cargos em comissão e ftlnções de confiança, caiu as respectivasdenominações,iluantitativos, níveis e padrões de vencimentos constantes nos Anexos l a X desta Lei.
 
-**Parágrafo único.** A composição, organização e competências do segmento técnico- administrativo serão def:unidasmediante Reso]ução do C;onse]ho Superior da])éfensoria Pública." (NR)
+**Parágrafo único.** A composição, organização e competências do segmento técnico-administrativo serão def:unidasmediante Reso]ução do C;onse]ho Superior da])éfensoria Pública." (NR)
 
 Art. 2' O art. 12 da Lei n' 853, de 2012, passaa vigorar acrescidodos $$ 4' e 5', colo a seguinte redução
 

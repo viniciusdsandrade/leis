@@ -160,7 +160,7 @@ combustível veicular, necessários ao atendimento dos limites fixados nesta Res
 
 **§ 2º** Para veículos, cujos agrupamentos de motores classificados conforme NBR 14.008, tenham previsão de vendas anuais de até 15.000 (quinze mil) unidades, poder-se-á adotar, opcionalmente, o fator de deterioração de 10% (dez por cento) para cada poluente regulamentado.
 
-**Art. 17.** Os veículos automotores pesados, com motor do ciclo Otto, com massa total máxima autorizada entre 3.856 kg e 4.536 kg, poderão ser ensaiados, alternativamente, como veículo leve comercial com massa para ensaio maior que 1.700 quilos, aplicando- se o disposto no art. 3º desta Resolução.
+**Art. 17.** Os veículos automotores pesados, com motor do ciclo Otto, com massa total máxima autorizada entre 3.856 kg e 4.536 kg, poderão ser ensaiados, alternativamente, como veículo leve comercial com massa para ensaio maior que 1.700 quilos, aplicando-se o disposto no art. 3º desta Resolução.
 
 **Art. 18.** A partir de 1º de janeiro de 2015, para os veículos automotores leves do ciclo Diesel, será exigido o porte de dispositivos/sistemas para autodiagnose (OBD), das funções de gerenciamento do motor que exerçam influência sobre a emissão de poluentes do ar.
 
@@ -186,7 +186,7 @@ combustível veicular, necessários ao atendimento dos limites fixados nesta Res
 
 **Art. 27.** Os Itens 3.3, 3.4, 3.5 e 3.7 do Anexo da Resolução nº 299, de 25 de outubro de 2001, do CONAMA, terão as amostragens reduzidas de 0,1 ponto percentual, sendo aplicados os novos valores de amostragem a partir do semestre civil seguinte à data de publicação desta Resolução.
 
-**Art. 28.** Para efeito de controle de emissão da produção, para apresentação do Relatório Valores de Emissão da Produção-RVEP, conforme Resolução nº 299, de 2001, do CONAMA, os fabricantes e importadores de veículos leves ficam autorizados a apresentar os valores medidos de hidrocarbonetos totais (HC), alternativamente aos valores de hidrocarbonetos não metano (NMHC), aplicando- se, neste caso, o limite de 0,15g/km (quinze centésimos de grama por quilômetro).
+**Art. 28.** Para efeito de controle de emissão da produção, para apresentação do Relatório Valores de Emissão da Produção-RVEP, conforme Resolução nº 299, de 2001, do CONAMA, os fabricantes e importadores de veículos leves ficam autorizados a apresentar os valores medidos de hidrocarbonetos totais (HC), alternativamente aos valores de hidrocarbonetos não metano (NMHC), aplicando-se, neste caso, o limite de 0,15g/km (quinze centésimos de grama por quilômetro).
 
 **Parágrafo único.** No caso de optar pela alternativa de apresentar os valores de hidrocarbonetos totais (HC) o fabricante ou importador deverá apresentar, no mínimo, cinco veículos por modelo com os resultados medidos de hidrocarbonetos não metano (NMHC).
 

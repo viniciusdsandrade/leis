@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VERERADOR APAR
 fonte: "https://sapl.campinas.sp.leg.br/norma/6540"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6540/6540_texto_integral.pdf"
 sha256_fonte: "f5f9e6388013f7b8b91c8bd7ec6f58d8c654dd8992010dd5b8bce916463ff2e9"
-sha256_texto: "86b5f1b73664d51f5a280f7de1fcef45975f049f156ff6d2e3ea0b3830197e5d"
+sha256_texto: "3cb0800affc3a5baa66b1546e0aeceea11e1b577aa0d8827f69aa5979aad65ce"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA HERMÍNIA SILVEIRA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito de Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Hermínia Silveira a Rua 8 do loteamento Parque Cidade Campinas, com início na Rua 7 e término na Rua 18.
+**Artigo 1º** - Fica denominada Rua Hermínia Silveira a Rua 8 do loteamento Parque Cidade Campinas, com início na Rua 7 e término na Rua 18.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de novembro de 1995.
 

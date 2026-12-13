@@ -17,13 +17,13 @@ a'\* GOVÊRNO DA PARAÍBA , '
 
 LEI N.0 5. 522 , de 26 de dezembro de 19 91
 
-Reconhece de Utilidade Pública Estadu- al a Sociedade São Vicente de Paulo, Cuité-Pb.
+Reconhece de Utilidade Pública Estadual a Sociedade São Vicente de Paulo, Cuité-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública Es- tadual a Sociedade são Vicente de Paulo, com sede e foro na cidade de Cuité-Pb.
+**Art. 10** - Fica reconhecida de Utilidade Pública Estadual a Sociedade são Vicente de Paulo, com sede e foro na cidade de Cuité-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

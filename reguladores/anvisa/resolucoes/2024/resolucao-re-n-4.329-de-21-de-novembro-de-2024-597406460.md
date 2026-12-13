@@ -83,7 +83,7 @@ BD MAX UVE Specimen Collection Kit
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1585659240
 
-BD Onclarity HPV Cervical Brush Collection Kit
+BD Onclarity™ HPV Cervical Brush Collection Kit
 
 25351.129341/2018-44 / 10033430760
 
@@ -527,7 +527,7 @@ MAGLUMI Androstenediona (CLIA)
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1570024243
 
-MAGLUMI AMH (CLIA)
+MAGLUMI™ AMH (CLIA)
 
 25351.564614/2019-84 / 80102512370
 

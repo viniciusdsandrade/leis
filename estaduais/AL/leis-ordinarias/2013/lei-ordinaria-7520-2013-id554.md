@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7520"
 data: 2013-07-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O INSTITUTO AFRO REGGAE CULTURAL E ASSISTENCIAL DO ESTADO DE ALAGOAS &#8211; IARCA."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O INSTITUTO AFRO REGGAE CULTURAL E ASSISTENCIAL DO ESTADO DE ALAGOAS – IARCA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/554"

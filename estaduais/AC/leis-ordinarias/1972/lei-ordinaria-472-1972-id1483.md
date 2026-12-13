@@ -36,5 +36,3 @@ baixado_em: 2026-10-13
 **ALBERTO BARBOSA DA COSTA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 1

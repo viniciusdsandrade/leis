@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/37516"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37516/37516_texto_integral.pdf"
 sha256_fonte: "ec0323d4cb1e01cba932125d46d4b7e5ebe029be50566d8cf3f14f9aa54a9de0"
-sha256_texto: "914f6b8724bafd3b133ed397fb132219b671e01c55976aa1ce98f56b783e3641"
+sha256_texto: "34ba5b0b585dbf693ca95bbe5cf61207b23b23f4d8ccdef09695fd37822b264d"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica acrescida ao Anexo de Prioridades e Metas da Lei de Diretrizes Orçamentárias de 2013, Lei nº 14.347, de 24 de julho de 2012, a Unidade Gestora nº 237100 - Fundo de Recuperação, Manutenção e Preservação do Meio Ambiente - PROAMB, contendo 1(um) Programa e 3 (três) Ações.
 
-**Art. 2º** - O Programa e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** - O Programa e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 

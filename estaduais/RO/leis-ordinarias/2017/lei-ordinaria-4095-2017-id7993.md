@@ -23,7 +23,7 @@ Presidente - ALE/RO RECEBIDO NA DITEL Em 26 / 06 1/7 Horas 12: OS Por: Lennis
 
 Major Amarante 390 Arigolândia Porto Velho|RO.
 
-LEI N° 4.095, DE 26 DE JUNHO DE 2017. Dá nova redação à Ementa, ao caput do art. 1° e ao art. 5º, da Lei n° 4.059, de 22 de maio de 2017, que "Dispõe sobre vigilância armada 24 (vinte e quatro) horas nas agências bancárias públicas e privadas e nas cooperativas de cré- dito do Estado de Rondônia, e dá outras pro- vidênciasạẠỊi
+LEI N° 4.095, DE 26 DE JUNHO DE 2017. Dá nova redação à Ementa, ao caput do art. 1° e ao art. 5º, da Lei n° 4.059, de 22 de maio de 2017, que "Dispõe sobre vigilância armada 24 (vinte e quatro) horas nas agências bancárias públicas e privadas e nas cooperativas de crédito do Estado de Rondônia, e dá outras pro- vidênciasạẠỊi
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

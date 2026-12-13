@@ -49,7 +49,7 @@ limite entre os municípios de Solânea e Casserengue; deste, segue pelo leito d
 
 IV - A Oeste limita-se com os Municípios de Damião e Cuité:
 
-Do P17 deste, segue confrontando com o município de Damião, com azimute de 353°26'3S" e distância de 11.240,64m chega- se ao ponto PIS de coordenadas E=ISl.S60,OOm e N=9.272.050.00m, limite entre os municípios de Damião e Cuité; deste, segue confrontando com o município de Cuité, com azimute de 16°06'36" e distância de 3.SIS,S6m, chega-se ao ponto POl, início desta descrição. Tendo como referência o Datum SAD-69, meridiano central, MC 33°WGr e fuso nO 25 Sul, cuja planta passa a ser parte deste memorial.
+Do P17 deste, segue confrontando com o município de Damião, com azimute de 353°26'3S" e distância de 11.240,64m chega-se ao ponto PIS de coordenadas E=ISl.S60,OOm e N=9.272.050.00m, limite entre os municípios de Damião e Cuité; deste, segue confrontando com o município de Cuité, com azimute de 16°06'36" e distância de 3.SIS,S6m, chega-se ao ponto POl, início desta descrição. Tendo como referência o Datum SAD-69, meridiano central, MC 33°WGr e fuso nO 25 Sul, cuja planta passa a ser parte deste memorial.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

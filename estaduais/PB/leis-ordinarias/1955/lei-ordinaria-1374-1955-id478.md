@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.374, de 9 de dezembro de 1955 Fica o Poder Executivo autori- zado a conceder auxilio ao Ginasio "N. Senhora da Luz", de Guarabira.
+LEI N. 1.374, de 9 de dezembro de 1955 Fica o Poder Executivo autorizado a conceder auxilio ao Ginasio "N. Senhora da Luz", de Guarabira.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

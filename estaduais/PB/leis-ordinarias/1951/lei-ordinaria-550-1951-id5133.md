@@ -21,7 +21,7 @@ LEI N. 550 de 20 de setembro de 19 51. Concede pensao a viuva Tereza de Souza Al
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedida a Tereza de Souza Almeida, viúva do Capitão da Polícia M1l1tar do Estado, He- ráclito Augusto de Almeida, uma pensão mensal de duzentos cruzeiros (@$ 200,00 ).
+**Art. 1°** - Fica concedida a Tereza de Souza Almeida, viúva do Capitão da Polícia M1l1tar do Estado, Heráclito Augusto de Almeida, uma pensão mensal de duzentos cruzeiros (@$ 200,00 ).
 
 **Art. 22** - A presente Lei entrará em vigôr a partir de lº de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 20 de setembro de 1951; 632 da Proclamação da República.
 

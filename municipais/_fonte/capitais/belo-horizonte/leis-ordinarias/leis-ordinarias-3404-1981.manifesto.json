@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "3404",
+  "data": "1981-12-23",
+  "data_publicacao": "1981-12-30",
+  "titulo": "Lei nº 3.404, de 23 de dezembro de 1981",
+  "slug": "leis-ordinarias-3404-1981",
+  "arquivo_sil": "lei3404-atual.doc",
+  "ementa_sil": "Fixa novos valores correspondentes aos níveis de vencimentos, salários e proventos, estabelece a composição das classes do Quadro Permanente da Prefeitura e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/3404/1981",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762380a8600123e2febc7b0b22",
+  "sil_id_doc_da_norma": "2c907f762380a8600123e2febc7b0b22",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1981/leis-ordinarias-3404-1981.md",
+  "sha256": "b7f18b160adae210a0558982622ea6aee538d10871664e57adaab42da62325f4",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-3404-1981.doc",
+  "sha256_fonte": "5526ddb8c660467560d2079d9e70972769620a53956115426bdd977e8ea1613a",
+  "sha256_corpo": "4f9a5f2c408181dd9a8edbbe801b8016ac61972c6c3e1cb2394c880a91c45c47",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-08T02:58:41.294041",
+  "anexos": [
+    {
+      "nome": "lei3404 - anexos.doc",
+      "sil_id_doc_da_norma": "2c907f7636e5f77a01375645e8e500f1",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7636e5f77a01375645e8e500f1",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei3404-anexos.doc",
+      "sha256_fonte": "ea814f82fb94ffdc0f3eb413bde3a990c13ff1ecec07bba9b29f2f24e95f4d8e",
+      "bytes": 611840
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

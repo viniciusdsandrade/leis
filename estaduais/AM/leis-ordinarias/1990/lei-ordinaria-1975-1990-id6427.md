@@ -145,7 +145,7 @@ I - Análise técnica, econômico-financeira e parecer sobre o projeto;
 
 II - Definição do enquadramento nas áreas de prioridade do Plano de Desenvolvimento Científico e Tecnológico em execução;
 
-III - Discriminação detalhada das etapas do projeto, com defi-nição de valor, compatibilizando com recursos disponíveis do FUNDO a indicação do percentual a ser financiado pelo FUMCITEC/AM;
+III - Discriminação detalhada das etapas do projeto, com definição de valor, compatibilizando com recursos disponíveis do FUNDO a indicação do percentual a ser financiado pelo FUMCITEC/AM;
 
 **§1º** - FUNCITEC/AM poderá financiar até 80% (oitenta por cento) do valor total do projeto, respeitado os limites para os beneficiários objeto do artigo 4º incisos III e V desta Lei.
 
@@ -193,7 +193,7 @@ V - Elaborar os relatórios informativos do estágio e andamento dos projetos.
 
 **Art. 13** - Compete ao Banco do Estado do Amazonas a guarda e operacionalização do FUMCITEC/AM em atendimento às determinações emanadas da SEPLAN/AM, resguardadas as previstas em Lei, a que se sujeita o FUNDO.
 
-**Art. 14** - A aplicação dos recursos do FUNCITEC/AM estará sujeito ao acompanhamento, inclusive dos planos, programas e projetos, pelo Conse-lho Estadual de Meio Ambiente, Ciência e Tecnologia - CECITEC.
+**Art. 14** - A aplicação dos recursos do FUNCITEC/AM estará sujeito ao acompanhamento, inclusive dos planos, programas e projetos, pelo Conselho Estadual de Meio Ambiente, Ciência e Tecnologia - CECITEC.
 
 **Art. 15** - Os financiamentos autorizados poderão ser suspensos a qualquer tempo, por denúncia de um dos seus agentes ao Conselho, se constatado desvio à sua finalidade, ficando o seu tomador obrigado a devolver de imediato ao FUNCITEC/AM a quantia em seu poder devidamente corrigida, acrescida de juros correspondente, mais multa de 10% (dez por cento) incidente sobre o valor do financiamento.
 

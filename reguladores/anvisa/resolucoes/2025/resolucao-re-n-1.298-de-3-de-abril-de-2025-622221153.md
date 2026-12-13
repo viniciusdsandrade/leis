@@ -216,7 +216,7 @@ PARAFUSO DO COMPONENTE ACETABULAR METÁLICO
 
 BIODINA INSTRUMENTOS CIENTIFICOS LTDA / 29.375.441/0001-50
 
-SyringeABG Arterial Blood Gas Sampler, REF: ABS03N
+SyringeABG™ Arterial Blood Gas Sampler, REF: ABS03N
 
 25351.009860/2025-16 / 10301160272
 
@@ -934,25 +934,25 @@ parafusos para coluna pedicular spine implantes
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 0376260254
 
-Cateter de Ablação TactiCath SE
+Cateter de Ablação TactiCath™ SE™
 
 25351.533073/2017-81 / 10332340427
 
 80222 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de método de esterilização ou reprocessamento e validade / 0376667257
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 
 80222 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de método de esterilização ou reprocessamento e validade / 0376296259
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 

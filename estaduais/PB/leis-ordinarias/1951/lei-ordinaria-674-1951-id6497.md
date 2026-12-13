@@ -25,8 +25,8 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - Aos atuais ocupantes dos cargos de Ajudante de Tesoureiro e Ajudante de Almoxarife é assegura da a efetividade nos cargos de Tesoureiro Auxiliar e Almoxari fe Auxiliar a que se refere o artigo anterior.
 
-**Art. 30** - Os Tesoureiros Auxiliares serão responsáveis pelo movimento da Tesouraria na parte a seu car- go, ficando obrigados a prestação de fiança, correspondente a uma terça parte da fiança do Tesoureiro respectivo.
+**Art. 30** - Os Tesoureiros Auxiliares serão responsáveis pelo movimento da Tesouraria na parte a seu cargo, ficando obrigados a prestação de fiança, correspondente a uma terça parte da fiança do Tesoureiro respectivo.
 
-**Art. 40** - Esta Lei entrará em vigôr na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamação da Re pública. Erguer fe de Lima
+**Art. 40** - Esta Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamação da Re pública. Erguer fe de Lima
 
 Publicada no DIARIO OFICIAL de 23 do corrente. SECIPETARTA DO COVERNO, 2A-DEEEMbTO-1851 pari

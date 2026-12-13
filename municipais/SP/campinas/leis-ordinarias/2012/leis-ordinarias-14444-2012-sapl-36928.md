@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36928"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36928/36928_texto_integral.pdf"
 sha256_fonte: "891d47268465e0a2af7445ecbea5f4f8d65e8b39252e1f7ae4b684aa2f64a823"
-sha256_texto: "cd748a3be78a85d34d12ffa8919940b48fbda47be90435f02a442d3e191ce15e"
+sha256_texto: "cebb9fb324da2f5f5de735f1317afe4faeb92b7a5a01a51ceff03a609ad13e9a"
 baixado_em: "2026-10-21"
 ---
 
@@ -35,7 +35,7 @@ Art 2º Fica o Poder Público do Município autorizado a alienar a área descrit
 
 **Art. 4°** O produto da venda das áreas objeto da presente Lei será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal nº 4.851, de 15 de dezembro de 1978.
 
-**Art. 5°** As despesas decorrentes da venda autorizada por esta Lei ﬁcarão a cargo do comprador.
+**Art. 5°** As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo do comprador.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação.
 

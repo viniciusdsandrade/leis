@@ -19,7 +19,7 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA , DE 27 DE ABRIL
 
 LEI N. 2726 DE 2012. Autoriza o Poder Executivo proceder à cessão de uso gratuito de bem imóvel à Cooperativa Mista Agro-Industrial - COOPEMAGRI de propriedade do Estado de Rondônia.
 
-O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: . Fica o Executivo Estadual autorizado a proceder à cessão de uso gratuito à Cooperativa Mista Agro-Industrial - COOPEMAGRI, do imóvel constituído no Lote n° 012, Quadra 21, Setor 01, localizado na Avenida Presidente Kennedy, s/n, no Município de Pimenta Bueno, medindo de frente 11,50 m, lado direito confrontando-se com o lote 10, medindo 50 m, lado esquerdo medindo 50 m, confrontando- se com os lotes 13 e 14, fundos medindo 11,50 m, confrontando-se com o lote 05.
+O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei: . Fica o Executivo Estadual autorizado a proceder à cessão de uso gratuito à Cooperativa Mista Agro-Industrial - COOPEMAGRI, do imóvel constituído no Lote n° 012, Quadra 21, Setor 01, localizado na Avenida Presidente Kennedy, s/n, no Município de Pimenta Bueno, medindo de frente 11,50 m, lado direito confrontando-se com o lote 10, medindo 50 m, lado esquerdo medindo 50 m, confrontando-se com os lotes 13 e 14, fundos medindo 11,50 m, confrontando-se com o lote 05.
 
 **Art. 2º.** O imóvel, objeto da presente cessão de uso de que trata esta Lei, deverá ser utilizado especificamente para ações propostas pela COOPEMAGRI.
 

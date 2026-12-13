@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1169"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2023/1169/lei_1160-2023_altera_paragrafo_do_art__6_da_lei_928_de_2019_vale_alimentacao_pdf.pdf"
 sha256_fonte: "8f70bc3cfcf5abba3e71d0587295d5443d7f786e35fd1590a0d22224381d4d12"
-sha256_texto: "31bdfaf0988efacc191fa12627137de68c4850e3c5340bf4daa89d728acae930"
+sha256_texto: "66372f1b0252c50c7201bdaa80ae3a4c3294b8740b69e4416627473a43632d0d"
 baixado_em: "2026-10-16"
 ---
 
@@ -33,7 +33,7 @@ LEI
 
 **§1º** Não se computará no cálculo da carga horária base as horas extras. (...)”
 
-**Art. 2°** - Esta Lei entra em vigor na data de sua publicação, revogando- se as disposições em contrário.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Gabinete do Prefeito Municipal de Santa Lúcia-Pr, em 24 de outubro de 2023.
 

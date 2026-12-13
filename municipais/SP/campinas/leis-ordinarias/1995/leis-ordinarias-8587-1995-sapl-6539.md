@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6539"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6539/6539_texto_integral.pdf"
 sha256_fonte: "cc0f73c80f7c022fe80709827845dd14a2adbde9306d235b8348f18ffa9c35e3"
-sha256_texto: "2e00c17397aac0dacd481480ed040af221b42b772e9e6e9dc5d5ae7e014e22fc"
+sha256_texto: "31e63e52414d102834943c19f55bf4ab833cd4f9a557dfc904dc22a818678e0a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ DANIEL FERREIRA DA SILVA UMA VIA PÚBLICA DO MUNICÍPIO DE CA
 
 A câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua José Daniel Ferreira da Silva a Rua 48 A, do Conjunto Habitacional DIC V, com início na Rua Engº Samuel Rubinsky Neto e término na Rua Hermínio Camargo Souza.
+**Artigo 1º** - Fica denominada Rua José Daniel Ferreira da Silva a Rua 48 A, do Conjunto Habitacional DIC V, com início na Rua Engº Samuel Rubinsky Neto e término na Rua Hermínio Camargo Souza.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de novembro de 1995
 

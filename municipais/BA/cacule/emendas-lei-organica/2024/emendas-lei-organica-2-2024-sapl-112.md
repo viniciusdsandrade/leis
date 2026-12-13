@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cacule.ba.leg.br/norma/112"
 fonte_texto: "https://sapl.cacule.ba.leg.br/media/sapl/public/normajuridica/2024/112/diario_oficial_edicao_53.pdf"
 sha256_fonte: "9d2128944e867cd312ae00c349fdaa35d466179d7e0ca91efb1081caa620edbc"
-sha256_texto: "28ea2d5b3097bd932ca51a2689827a5a4e0ce5a717636cea2ee81fc92fa447ae"
+sha256_texto: "49b162cd4ba2aded5a1fb5ccc54714fdc2317aba57acadaf7ced02b3eced6713"
 baixado_em: "2026-10-15"
 ---
 
@@ -569,7 +569,7 @@ XXIV - criar, extinguir e definir a estrutura e atribuições das Secretarias, �
 
 XXV - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação infantil e de ensino fundamental;
 
-XXVI - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população, inclusive assistência nas emergências médico- hospitalares de pronto-socorro, com recursos próprios ou mediante convênio com entidades especializadas;
+XXVI - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população, inclusive assistência nas emergências médico-hospitalares de pronto-socorro, com recursos próprios ou mediante convênio com entidades especializadas;
 
 XXVII - regular, executar, licenciar, fiscalizar, conceder, permitir ou autorizar, conforme o caso, os serviços de construção e conservação de estradas vicinais, avenidas, ruas e vias municipais, inclusive fixando a faixa de domínio;
 
@@ -1019,7 +1019,7 @@ XI - não remeter à Câmara Municipal, até o dia 20 de cada mês, as parcelas 
 
 **Parágrafo único.** Sobre os atos praticados pelo substituto do Prefeito, enquanto no exercício da Chefia do Poder Executivo, ainda que temporário, incidem as infrações político-administrativas de que trata este artigo, sendo-lhe aplicável o processo pertinente, ainda que cessada a substituição.
 
-**Art. 59.** São consideradas, ainda, crimes de responsabilidade e infrações político- administrativas do Prefeito Municipal as condutas estabelecidas na legislação federal.
+**Art. 59.** São consideradas, ainda, crimes de responsabilidade e infrações político-administrativas do Prefeito Municipal as condutas estabelecidas na legislação federal.
 
 ###### Subseção I Do Processo de Cassação do Mandato de Agente Político pela Câmara Municipal
 
@@ -1111,7 +1111,7 @@ Página 49 de 191 Edição Nº 53, Quarta-Feira, 13 - Novembro - 2024
 
 I - tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo emprego ou função;
 
-II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado optar pela sua remuneração;
+II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 
 III - investido no mandato de Vereador, havendo compatibilidade de horário, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo de remuneração do cargo eletivo e, não havendo compatibilidade, terá de optar por uma das remunerações;
 
@@ -2637,7 +2637,7 @@ I - o produto da arrecadação do Imposto da União sobre rendas e proventos de 
 
 II - 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados em seu território e, em relação a veículos aquáticos e aéreos, cujos proprietários sejam domiciliados em seu território;
 
-III - 50% (cinquenta por cento) do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis situados no Município, cabendo- lhe a totalidade se o Município optar, na forma da lei, por fiscalizar e cobrar, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal;
+III - 50% (cinquenta por cento) do produto da arrecadação do imposto da União sobre a propriedade territorial rural, relativamente aos imóveis situados no Município, cabendo-lhe a totalidade se o Município optar, na forma da lei, por fiscalizar e cobrar, desde que não implique redução do imposto ou qualquer outra forma de renúncia fiscal;
 
 IV - 70% (setenta por cento) do produto da arrecadação do imposto da União sobre operações de crédito, câmbio e seguro, ou relativas a títulos ou valores mobiliários, incidentes sobre o ouro, observado o disposto no § 5º do artigo 153 da Constituição Federal;
 
@@ -3365,7 +3365,7 @@ Página 153 de 191 Edição Nº 53, Quarta-Feira, 13 - Novembro - 2024
 
 **Art. 272.** A mobilização dos recursos da ciência e da tecnologia do Município constitui condição fundamental para a promoção do desenvolvimento municipal.
 
-**Art. 273.** O Município estimulará, através de esforços próprios ou por meio de convênio com órgãos da União ou do Estado ou com entidades privadas, o desenvolvimento da ciência e da tecnologia e a difusão do conhecimento especializado, tendo em vista o bem- estar da população e a solução dos problemas econômicos e sociais.
+**Art. 273.** O Município estimulará, através de esforços próprios ou por meio de convênio com órgãos da União ou do Estado ou com entidades privadas, o desenvolvimento da ciência e da tecnologia e a difusão do conhecimento especializado, tendo em vista o bem-estar da população e a solução dos problemas econômicos e sociais.
 
 **Art. 274.** A política de desenvolvimento científico e tecnológico estabelecerá prioridade para:
 
@@ -3469,7 +3469,7 @@ V - proceder à ordenação do território municipal, observados os objetivos e 
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 285.** A ordem social tem por base o primado do trabalho e como objetivo o bem- estar e a justiça social.
+**Art. 285.** A ordem social tem por base o primado do trabalho e como objetivo o bem-estar e a justiça social.
 
 **Art. 286.** O Município prestará assistência social a quem dela necessitar, obedecidos os princípios e normas da Constituição da República e da Constituição do Estado.
 
@@ -3845,7 +3845,7 @@ VIII - são diretrizes da política de atendimento municipal à criança e ao ad
 
 a) criação de conselhos municipais;
 
-b) criação e manutenção de programas específicos, observada a descentralização político- administrativa;
+b) criação e manutenção de programas específicos, observada a descentralização político-administrativa;
 
 c) manutenção de fundos municipais vinculados aos respectivos conselhos de defesa dos direitos da criança e do adolescente;
 
@@ -3987,7 +3987,7 @@ IV – qualquer outro gênero de serviço, operação ou atividade, nos termos d
 
 **Art. 339.** A política e as ações de saneamento básico são de natureza pública, competindo ao Município, com a assistência técnica e financeira do Estado, a oferta, a execução, a manutenção e o controle de qualidade dos serviços delas decorrentes.
 
-**§ 1º.** Constitui-se direito de todos a oferta dos serviços de saneamento básico, garantindo- se a participação popular no estabelecimento das diretrizes e da política de saneamento básico do Município, bem como na fiscalização e no controle dos serviços prestados.
+**§ 1º.** Constitui-se direito de todos a oferta dos serviços de saneamento básico, garantindo-se a participação popular no estabelecimento das diretrizes e da política de saneamento básico do Município, bem como na fiscalização e no controle dos serviços prestados.
 
 **§ 2°.** Consideram-se como saneamento básico os serviços referentes à:
 

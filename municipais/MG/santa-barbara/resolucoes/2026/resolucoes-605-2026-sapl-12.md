@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santabarbara.mg.leg.br/norma/12"
 fonte_texto: "https://sapl.santabarbara.mg.leg.br/media/sapl/public/normajuridica/2026/12/resolucao_605_2026.pdf"
 sha256_fonte: "d129eed2a3284048cd834e8b398e23a56a7739f81e77f62be8d683d7185d1c56"
-sha256_texto: "ff6bd1c5a9d169a63a9407ca9c9badab1ae0c65165466cacb64df1ae7f0da5b3"
+sha256_texto: "162efcceb863b651dc63cc3d6e098011e5cf417e88304029f92a5515b95c45ad"
 baixado_em: "2026-10-16"
 ---
 
@@ -27,7 +27,7 @@ Fixa o horário de funcionamento administrativo da Câmara Municipal de Santa B�
 
 A Câmara Municipal de Santa Bárbara aprova e eu, nos termos regimentais, promulgo a seguinte Resolução:
 
-**Art. 1º** Fica fixado o horário de funcionamento administrativo da Câmara Municipal de Santa Bárbara, de segunda a sexta- feira, das 7h às 13h, com jornada diária de 6 horas.
+**Art. 1º** Fica fixado o horário de funcionamento administrativo da Câmara Municipal de Santa Bárbara, de segunda a sexta-feira, das 7h às 13h, com jornada diária de 6 horas.
 
 **Parágrafo único.** O horário previsto no caput aplica-se ao expediente administrativo ordinário da Câmara Municipal, sem prejuízo das sessões legislativas, reuniões de comissões, audiências públicas, solenidades, eventos institucionais e demais atividades parlamentares ou administrativas que, por sua natureza, devam ocorrer em horário diverso.
 

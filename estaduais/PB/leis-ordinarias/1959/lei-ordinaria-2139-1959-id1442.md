@@ -19,9 +19,9 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N. °2.139, DE 5 DE JUNHO DE 1959 . Eleva pensão.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada para li 2.000,00 (dola mil cruseiros) e pensão de 1l100 Alcêntare Viana, viúva do ex- servidor público Pedro de Alcântara.
+**Art. 18** - Fica elevada para li 2.000,00 (dola mil cruseiros) e pensão de 1l100 Alcêntare Viana, viúva do ex-servidor público Pedro de Alcântara.
 
 **Art. 28** - P1o2 aberto o crédito de 1$ 10.806,00 (des nil e oitocentos cruseiros) para atender no presente axaz efeio à despesa correspondente.
 

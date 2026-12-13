@@ -53,7 +53,7 @@ Lei N° 5.003, DE 20 DE MAIO DE 2021. (0018080922) SEI 0035.177640/2021-42 / pg.
 
 Forma de Implementação: Direta. Esfera: Fiscal. Descrição do Produto: Contratados por tempo determinado remunerados. Unidade de Medida: Unidade. Meta Física: Não cumulativo. Programa PDES: Diretriz 04 e Programa 001 - Apoio à Modernização da Gestão Pública.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018080922 e o código CRC E8238F1F.
 

@@ -19,9 +19,9 @@ Autor bibunal de Justiça D. O. n° de de 05 / 01/2015
 
 LEI COMPLEMENTAR N° 811, DE 5 DE JANEIRO DE 2015. Dispõe sobre a criação de cargos efetivos e comissionados para o Poder Judiciário do Estado de Rondônia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar: . Ficam criados os cargos constantes do Anexo único desta Lei Complemen- tar, que passa a integrar o Anexo V, Quadros I e II da Lei Complementar n° 568, de 2010.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar: . Ficam criados os cargos constantes do Anexo único desta Lei Complementar, que passa a integrar o Anexo V, Quadros I e II da Lei Complementar n° 568, de 2010.
 
-**Art. 2º.** As despesas decorrentes da criação dos cargos serão suportadas pelas dota- ções orçamentárias do Tribunal de Justiça, suplementadas, se necessário, respeitados os limites estabelecidos na Lei Complementar Federal n° 101, de 2000.
+**Art. 2º.** As despesas decorrentes da criação dos cargos serão suportadas pelas dotações orçamentárias do Tribunal de Justiça, suplementadas, se necessário, respeitados os limites estabelecidos na Lei Complementar Federal n° 101, de 2000.
 
 **Art. 3°** Esta Lei Complementar entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 5 de janeiro de 2015. Deputado MAURAO DE CARVALHO - 1° Vice-Presidente - ALE/RO
 

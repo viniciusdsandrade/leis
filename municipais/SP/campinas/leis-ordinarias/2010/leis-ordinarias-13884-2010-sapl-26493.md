@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/26493"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2010/26493/26493_texto_integral.pdf"
 sha256_fonte: "dd1ff7c5e50b925387060d8cca441d45cbaf369b419f69ed84ee940e3005d2d7"
-sha256_texto: "3f1631929f353c711d58d47e865d2140c36b9c8a74df5a2cace436209d98503f"
+sha256_texto: "9db2c91befdd963c95a53a04144a238f2749dc60bf3666f698a9188f9fea4c82"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,7 +39,7 @@ c) Agente do Tesouro Municipal: 80% mês para 100 pontos/mês.
 
 II - parcela de incentivo à produtividade quadrimestral extraordinária, não incorporável, no valor correspondente a 1 (um) padrão salarial inicial das respectivas carreiras, a cada quadrimestre, devida desde que atingido o crescimento da receita tributária própria da Prefeitura Municipal de Campinas maior ou igual a 0,2% (dois décimos por cento), observado o disposto nos artigos 5o. e 8o. desta Lei.
 
-**Parágrafo único** - O cálculo do crescimento da receita tributária própria da Prefeitura Municipal de Campinas referido no inciso II deste artigo deverá ser efetuado comparando- se o valor da receita tributária própria da Prefeitura Municipal de Campinas do quadrimestre de apuração em Unidade Fiscal de Campinas - UFIC ou outro índice que venha a substituí-la, com o valor da receita própria da Prefeitura Municipal de Campinas do respectivo quadrimestre do exercício anterior em Unidade Fiscal de Campinas - UFIC ou outro índice que venha a substituí-la.
+**Parágrafo único** - O cálculo do crescimento da receita tributária própria da Prefeitura Municipal de Campinas referido no inciso II deste artigo deverá ser efetuado comparando-se o valor da receita tributária própria da Prefeitura Municipal de Campinas do quadrimestre de apuração em Unidade Fiscal de Campinas - UFIC ou outro índice que venha a substituí-la, com o valor da receita própria da Prefeitura Municipal de Campinas do respectivo quadrimestre do exercício anterior em Unidade Fiscal de Campinas - UFIC ou outro índice que venha a substituí-la.
 
 ..........................................................
 

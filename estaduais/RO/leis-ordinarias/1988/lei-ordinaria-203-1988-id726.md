@@ -139,7 +139,7 @@ VI - convênios, empréstimos, doações sem encargos e outros recursos.
 
 **Art. 11** - Além da supervisão e controle feito pelo Conselho Consultivo, o ITERON sujeitar-se-á, igualmente, ao controle e fiscalização do Tribunal de Contas do Estado de Rondônia.
 
-**Art. 12** - O acervo documental existente em qualquer órgão da Administração Estadual, relacionado com o patrimô- nio fundiário do Estado, será transferido para o ITERON.
+**Art. 12** - O acervo documental existente em qualquer órgão da Administração Estadual, relacionado com o patrimônio fundiário do Estado, será transferido para o ITERON.
 
 **Art. 13** - Nas ações de desapropriação , possessórias, discriminatórias, usucapião, demarcatórias, divisórias águas e todas as que versarem sobre o patrimonio imobiliário do Estado, o ITERON far-se-á representar ativa e passivamente em juízo pela Procura doria Geral do Estado.
 

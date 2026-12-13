@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Lei no yo de 15 de maio de 1910 ESTADO DO PRAŁO Dispõe sobre o Istituto do Insino Médio do Estado e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando das atribuições que lhe são corferidas pela Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Istido e téndo em via ta o disposto no artigo 13 da Lei 2.990, de 05 de rovembro de 1969, promulgar a seguinte IE DELEGIDA: DISFOSICOES PRELIMINARDS
 
-**Art. 19** - Ista lei institui o regime jurídico do Pessoal do Ensino Mé- dio vinculado à adninistração do Estedo do Piauí.
+**Art. 19** - Ista lei institui o regime jurídico do Pessoal do Ensino Médio vinculado à adninistração do Estedo do Piauí.
 
 Art. 2l - É considerado professor quem ministra, dirize, supervisiona ou orienta a educação e o ensino sistemáticos, assim como quem, legalmente habilitado, colabora diretamente nessas funções, nos têrmos do presente Is tatuto.
 
@@ -25,7 +25,7 @@ Art. 2l - É considerado professor quem ministra, dirize, supervisiona ou orient
 
 de 13 de maio de 1970 Dispõe sôbre o Ist tuto do Insino Médio do Estado e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI Usando das atribuições que lhe são conferidas pela Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado e téndo em vis ta o disposto no artigo 13 da Lei 2.990, de 05 de novembro de 1969, faz promulgar a seguinte LEI DELE DA: DISPOSIÇÕES PREAIMINARES
 
-**Art. 1º** - Ista lei institui o regime jurídico do Pessoal do Ensino Mé- dio vinculado e administração do Estedo do Piauí.
+**Art. 1º** - Ista lei institui o regime jurídico do Pessoal do Ensino Médio vinculado e administração do Estedo do Piauí.
 
 **Art. 20** - É considerado professor quem ministra, dirice, supervisiona ou orienta a educação e o ensino sistemáticos, assim como quen, legalmente habilitado, colabora diret mente nessas funções, nos têrmos do presente Es tatuto.
 
@@ -39,7 +39,7 @@ III - Fessoal Técnico.
 
 **§ 16** = Os cargos do Pessoal do Ensino Médio poderão constituir, em corres pondência compesta classificação, grupos ocupacionais distintos, para efeito de vencimentos, salários e ventagens, direitos, deveres, obrigações e respon sabilidades.
 
-**§ 29** - Pertence ao Pessoal Docente o ocupante de cargo que, no estabele- cimento de ensino, está encarregido, de formo permenente e direta, do ensino e da educação do aluno.
+**§ 29** - Pertence ao Pessoal Docente o ocupante de cargo que, no estabelecimento de ensino, está encarregido, de formo permenente e direta, do ensino e da educação do aluno.
 
 **§ 30** - Pertence ao Pessoal Aministrativo o ocupante de cargo que, forma permanente e direta, no estebelecimento de ensino e nos órgãos interme diórios e superiores da Secretaria de Rucação e Cultura, dirige, administra e fiscaliza o pessoal a seu cargo e os serviços de competência do respectivo estabelecimento ou órgão, ou, ainda, assessora ou coordena as atividades do Pessoal Docente, do Pessoal Técnico e as das direções e chefias.
 
@@ -53,7 +53,7 @@ III - Pessoal Técnico.
 
 **§ 10** = Os ćargos do Pessoal do Ensino Médio poderão constituir, em corres pondência com esta classificação, grupos ocupacionais distintos, para efeito de vencimentos, salários e ventagens, direitos, deveres, obrigações e respon sabilidades.
 
-**§ 29** - Pertence ao Pessoal Docente o ocupante de cargo que, no estabele- cimento de ensino, está encarregido, de forma permanente e direta, do ensino e da educação do aluno.
+**§ 29** - Pertence ao Pessoal Docente o ocupante de cargo que, no estabelecimento de ensino, está encarregido, de forma permanente e direta, do ensino e da educação do aluno.
 
 **§ 32** - Pertence ao Pessoal faministrativo o ocupante de cargo que, de forma permanente e direta, no estebelecimento de ensino e nos órgãos interne diérios e superiores da Secreteria de Iucação e Cultura, dirige, administra e fiscaliza o pessoal a seu cargo e os serviços de competência do respectivo estabelecimento ou órgão, ou, ainda, assessora ou coordena as atividades do Pessoal Docente, do Pessoal Técnico e as das direções e chefias.
 
@@ -67,13 +67,13 @@ I - Professôres de Ansino Médio; e
 
 II - Instritores de Insino Médio.
 
-**§ 19** - Os Frefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se en consideração o tempo de serviço e o dis posto no art. 122 de Lei n° 2387, de 05 de julho de 1968, no prazo estabe- lecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
+**§ 19** - Os Frefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se en consideração o tempo de serviço e o dis posto no art. 122 de Lei n° 2387, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
 
 **§ 2º** - 1 categoria de Instrutores de Ansino Médio é constituída dos docentes não portadores de registro para o megistério, mas que tenham auto rização pera exercê-lo.
 
-**Art. 59** - Exige-se, coro requisito preliminar e indispensával para o exercício do cergo de professor ou de instrutor, a habilitagão e a qualj ficação estabelecidas nas leis estaduais e federais. Parágrefo único - Para o exercício de cargo próprio do Fessoal Téc- nico exige-se, como requisito indispensável e preliminar, diploma de cúrsá superior específico de fucação, ou curso de especialização.
+**Art. 59** - Exige-se, coro requisito preliminar e indispensával para o exercício do cergo de professor ou de instrutor, a habilitagão e a qualj ficação estabelecidas nas leis estaduais e federais. Parágrefo único - Para o exercício de cargo próprio do Fessoal Técnico exige-se, como requisito indispensável e preliminar, diploma de cúrsá superior específico de fucação, ou curso de especialização.
 
-**Art. 69** - O exercício do cargo de provimento em comissão ou de fun- ção gratificada transfere, por tôda a sua duração, o servidor de um quadro de pessoal para outro, acarretando-lhe, inse facte, sujeição a leis, regu- lementos e normas correspondentes à comissão ou função. TITULO I
+**Art. 69** - O exercício do cargo de provimento em comissão ou de função gratificada transfere, por tôda a sua duração, o servidor de um quadro de pessoal para outro, acarretando-lhe, inse facte, sujeição a leis, regu- lementos e normas correspondentes à comissão ou função. TITULO I
 
 #### CAPÍTULO I DOS CARGOS E FUNCOES DOS CARGOS
 
@@ -99,15 +99,15 @@ I - Professôres de Ensino Médio; e
 
 II - Instrutores de Ensino Médio.
 
-**§ 19** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabe- lecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
+**§ 19** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
 
 **§ 2º** - A categoria de Instrutores de Ensino Médio é constituída dos docentes não portadores de registro para o magistério, mas que tenham auta rização para exercê-lo.
 
 **Art. 59** - Exige-se, coro requisito preliminar e indispensável para o exercício do cergo de professor ou de instrutor, a habilitação e a quali ficação estabelecidas nas leis estaduais e federais.
 
-**Parágrafo único** - Para o exercício de cargo próprio do Pessoal Téc- nico exige-se, como requisito indispensável e prelininar, diploma de cúrsá superior específico de Iducação, ou curso de especialização.
+**Parágrafo único** - Para o exercício de cargo próprio do Pessoal Técnico exige-se, como requisito indispensável e prelininar, diploma de cúrsá superior específico de Iducação, ou curso de especialização.
 
-**Art. 62** - O exercício do cargo de provimento em comissão ou de fun- ção gratificada transfere, por tôda a sua duração, o servidor de um quadro de pessoal para outro, acarretendo-lhe, inse fecta, sujeição a leis, regu- lamentos e normas correspondentes à comissão ou função. TITULO I
+**Art. 62** - O exercício do cargo de provimento em comissão ou de função gratificada transfere, por tôda a sua duração, o servidor de um quadro de pessoal para outro, acarretendo-lhe, inse fecta, sujeição a leis, regulamentos e normas correspondentes à comissão ou função. TITULO I
 
 #### CAPÍTULO I DOS CARGOS E FUNÇOES CARGOS DOS
 
@@ -123,7 +123,7 @@ II - Parte Suplementar.
 
 **§ 10** - A Parte Permanente é integrada pelos cargos de Professôres de Ensino Médio e os de provimento em comissão.
 
-**§ 22** - A Parte Suplementar é constituída dos cargos previstos no pa- rágrafo 29, do ert. 42, dêste Estatuto.
+**§ 22** - A Parte Suplementar é constituída dos cargos previstos no parágrafo 29, do ert. 42, dêste Estatuto.
 
 pedagogia e demais ciências da Educação.
 
@@ -133,15 +133,15 @@ I - Professôres de Ensino Médio; e
 
 II - Instrutores de Ensino Médio.
 
-**§ 19** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabe- lecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
+**§ 19** - Os Prefessôres de Ensino Médio serão enquadrados em classe ou série de classes, levando-se em consideração o tempo de serviço e o dis posto no art. 122 da Lei nº 2887, de 05 de julho de 1968, no prazo estabelecido no art. 14 da Lei nº 2990, de 05 de novembro de 1969.
 
 **§ 2º** - A categoria de Instrutores de Ensino Médio é constituída dos docentes não portadores de registro para o magistério, mas que tenham auta rização para exercê-lo.
 
 **Art. 59** - Exige-se, coro requisito preliminar e indispensável para o exercício do cergo de professor ou de instrutor, a habilitação e a quali ficação estabelecidas nas leis estaduais e federais.
 
-**Parágrafo único** - Para o exercício de cargo próprio do Pessoal Téc- nico exige-se, como requisito indispensável e prelininar, diploma de cúrsá superior específico de Iducação, ou curso de especialização.
+**Parágrafo único** - Para o exercício de cargo próprio do Pessoal Técnico exige-se, como requisito indispensável e prelininar, diploma de cúrsá superior específico de Iducação, ou curso de especialização.
 
-**Art. 62** - O exercício do cargo de provimento em comissão ou de fun- ção gratificada transfere, por tôda a sua duração, o servidor de um quadro de pessoal para outro, acarretendo-lhe, inse fecta, sujeição a leis, regu- lamentos e normas correspondentes à comissão ou função. TITULO I
+**Art. 62** - O exercício do cargo de provimento em comissão ou de função gratificada transfere, por tôda a sua duração, o servidor de um quadro de pessoal para outro, acarretendo-lhe, inse fecta, sujeição a leis, regulamentos e normas correspondentes à comissão ou função. TITULO I
 
 #### CAPÍTULO I DOS CARGOS E FUNÇOES CARGOS DOS
 
@@ -157,7 +157,7 @@ II - Parte Suplementar.
 
 **§ 10** - A Parte Permanente é integrada pelos cargos de Professôres de Ensino Médio e os de provimento em comissão.
 
-**§ 22** - A Parte Suplementar é constituída dos cargos previstos no pa- rágrafo 29, do ert. 42, dêste Estatuto.
+**§ 22** - A Parte Suplementar é constituída dos cargos previstos no parágrafo 29, do ert. 42, dêste Estatuto.
 
 -3-
 
@@ -339,25 +339,25 @@ c) prova didática;
 
 d) prova prática (se a dispiplina o exigir).
 
-**Art. 17** - A inscrição para o concurso público destinado ao provimento dos cargos de magistério de nível médio será aberta pelo órgão competente ' da Secretaria da Educação e Cultura, dentro de 60 ( sessenta) dias da ocor- rência dé vega, devendo realizar-se no prazo de 180 (cento e oitenta) dias, a contar do encerramento de inscrição.
+**Art. 17** - A inscrição para o concurso público destinado ao provimento dos cargos de magistério de nível médio será aberta pelo órgão competente ' da Secretaria da Educação e Cultura, dentro de 60 ( sessenta) dias da ocorrência dé vega, devendo realizar-se no prazo de 180 (cento e oitenta) dias, a contar do encerramento de inscrição.
 
 **§ 19** - O prazo para a inscrição será fixado em edital, observadas as normas contidas no Decreto nº 911, de 31 de dezembro de 1968.
 
 **§ 29** - Só poderão inscrever-se como condidatos ao concurso regulado ' neste ertigo os docentes que tenham registro, no órgão competente, para o ' megistério de disciplina, ou autorização para lecionar, nos têrmos de lesta lação em vizor.
 
-**Art. 18** - O concurso para provimento dos cargos do Ensino Médio será julgedo por uma comissão de três membros, escolhidos entre professôres, de ensino médio ou superior, da matéria a que se referir o concurso, ou de dig ciplina afim. • § 19 - 1 comissão será constituída por porteria do Secretário de Edu- cação e Cultura.
+**Art. 18** - O concurso para provimento dos cargos do Ensino Médio será julgedo por uma comissão de três membros, escolhidos entre professôres, de ensino médio ou superior, da matéria a que se referir o concurso, ou de dig ciplina afim. • § 19 - 1 comissão será constituída por porteria do Secretário de Educação e Cultura.
 
 **§ 22** - Publicado o resultado do concurso, com a respectiva classifica ção, der-se-á vistas aos candidatos, pelo prazo de três dias, des provas es critas, admitindo-se pedido de revisão de julgamento até 10 (dez) dias após a publicação. 3 3ª - O perecer da comisso, indicando os candidatos aptos para provimento da vaga, sera submetido a homologação do Secretario de Educação e Cultura, por intermédio de órgão competente.
 
 **Art. 19** - As nomeações pera os cargos do Ensino Médio far-se-ão com rigorosa observância da classificação obtida pelos candidatos aprovados.
 
-**Art. 17** - A inscrição pare o concurso público destinado ao provimento dos cargos de magistério de nível médio será aberta pelo órgão competente ' da Secretaria da Educação e Cultura, dentro de 60 ( sessenta) dias da ocor- rência de vega, devendo realizer-se no prazo de 180 (cento e oitenta)dias, a contar do encerramento de inscrição.
+**Art. 17** - A inscrição pare o concurso público destinado ao provimento dos cargos de magistério de nível médio será aberta pelo órgão competente ' da Secretaria da Educação e Cultura, dentro de 60 ( sessenta) dias da ocorrência de vega, devendo realizer-se no prazo de 180 (cento e oitenta)dias, a contar do encerramento de inscrição.
 
 **§ 10** - O prazo para a inscrição será fixado em edital, observadas as normas contidas no Decreto nº 911, de 31 de dezembro de 1968.
 
 **§ 29** - Só poderão inscrever-se como cendidatos ao concurso regulado ' neste artigo os docentes que tenham registro, no órgão competente, para o ' magistério da disciplina, ou autorização para lecioner, nos têrmos de lecis lação em vigor.
 
-**Art. 18** - O concurso para provimento dos cargos do Insino Médio será julgedo por uma comissão de três membros, escolhidos entre professôres, de ensino médio ou superior, da matéria a que se referir o concurso, ou de dia ciplina afim. ' § 19 - ! comissão será constituída por portaria do Secretério de Edu- cação e Cultura.
+**Art. 18** - O concurso para provimento dos cargos do Insino Médio será julgedo por uma comissão de três membros, escolhidos entre professôres, de ensino médio ou superior, da matéria a que se referir o concurso, ou de dia ciplina afim. ' § 19 - ! comissão será constituída por portaria do Secretério de Educação e Cultura.
 
 **§ 29** - Publicado o resultado do concurso, com a respectiva classifica ção, der-se-á vistas aos cendidatos, pelo prazo de tres dias, das provas es critas, admitindo-se pedido de revisão de julgamento ate 10 (dez) dias após a publicação. 9 3ª - O perecer da comissao, indicando os candidatos aptos para provimento da vega, sera submetido a homologação do Secretário de Educação e Cultura, por intermédio de órgão competente.
 
@@ -401,7 +401,7 @@ a) ficar à disposição de outra instituição de direito público, nos têrmos
 
 b) aperfeiçoer-se em instituição nacional ou estrangeira, ou comparecer a congressos e reuniões científicas relacionadas com a sua ativi dade docente;
 
-c) prestar assistência técnica a qualquer órgão da administra ção estadual. Parégrafo único - O právimento, em substituição, de cargo do Ensino ' Médio, far-se-á com observância das exígências previstes nos ítens I a VIII do art. 13, dêste Estatuto. CAFÍTULO VI DA POSSE ert. 21 - Posse é o ato de investidura em corgo ou função gratificada do quadro do Insino Médio. Farégrefo único - Será dispensada a posse nos casos de promoção, remo- ção, designação pire o desempenho de função não gratificada e reintegração.
+c) prestar assistência técnica a qualquer órgão da administra ção estadual. Parégrafo único - O právimento, em substituição, de cargo do Ensino ' Médio, far-se-á com observância das exígências previstes nos ítens I a VIII do art. 13, dêste Estatuto. CAFÍTULO VI DA POSSE ert. 21 - Posse é o ato de investidura em corgo ou função gratificada do quadro do Insino Médio. Farégrefo único - Será dispensada a posse nos casos de promoção, remoção, designação pire o desempenho de função não gratificada e reintegração.
 
 **Art. 22** - São competentes para der posse:
 
@@ -445,9 +445,9 @@ II - a critério da administração, quando se trater de corgo em comissão. - A
 
 **Art. 26** - Im um mesmo estebelecimento de ensino, não poderá o docen te ministrar, por dia, mais de quetro aulas consecutivas nem mais de nove intercaladas.
 
-**Art. 27** - A natureza da atividade do pessoal docentè e, as horas de trobalho a ela correspondentes serão fixadas, no início de cada período le- tivo, pelo órgão competente do estabelecimento, de acôrdo com as disposições contidas no presente regimento. rt. 28 - O Professor que não completer, na respectiv: cadeira, o nú mero de aulos a que está obrigado, será aproveitado em disciplinas correla- tas, ou ficerá à disposição dá estabelecimento até completar o número de ha ras determinadas neste lei. CAPITULO II DO REGIME DE TEMPO INTEGRAL
+**Art. 27** - A natureza da atividade do pessoal docentè e, as horas de trobalho a ela correspondentes serão fixadas, no início de cada período letivo, pelo órgão competente do estabelecimento, de acôrdo com as disposições contidas no presente regimento. rt. 28 - O Professor que não completer, na respectiv: cadeira, o nú mero de aulos a que está obrigado, será aproveitado em disciplinas correlatas, ou ficerá à disposição dá estabelecimento até completar o número de ha ras determinadas neste lei. CAPITULO II DO REGIME DE TEMPO INTEGRAL
 
-**Art. 29** - Considera-se regime de tempo integral o exercício de ati- vidades funcionais com dedicação exclusiva, em que o servidor fica proibido de exercer, cumulativemente, qualquer outro cargo, função ou atividade de carater profissional lucrativa, ainda que de natureza privada.
+**Art. 29** - Considera-se regime de tempo integral o exercício de atividades funcionais com dedicação exclusiva, em que o servidor fica proibido de exercer, cumulativemente, qualquer outro cargo, função ou atividade de carater profissional lucrativa, ainda que de natureza privada.
 
 **§ 1º** - Não se compreendem nas proibições dêste ertigo: a - o exercício em órgão de deliberação coletiva, desde que re Lecionado com o cargo; b - o exercício de atividades do magistério na sede de insti - tuição, desde que se limitem aos cosos e condições previstos neste Ist tuto ou no Regimento do estabelecimento;
 
@@ -459,9 +459,9 @@ c - as atividedos culturais que, não tendo caráter profissional. ou lucrativo,
 
 **Art. 26** - Em um mesmo estabelecimento de ensino, não poderá o docen te ministrar, por dia, mais de quatro aulas consecutivas nem mais de nove intercaladas•
 
-**Art. 27** - A natureza da atividade do pessoal docenté e as horas de trabalho a ela correspondentes serão fixadas, no início de cada período le- tivo, pelo órgão competente do estabelecimento, de acôrdo com as disposições contidas no presente regimento. rt. 28 - O Frofessor que não completer, na respectiva cadeira, o nú mero de aulas a que está obrigado, será aproveitado em disciplinas correla- tas, ou ficará à disposição dá estabelecimento até completar o número de ho ras determinadas neste lei. CAPITULO II DO REGIMA DE TIMPO INTEGRAL
+**Art. 27** - A natureza da atividade do pessoal docenté e as horas de trabalho a ela correspondentes serão fixadas, no início de cada período letivo, pelo órgão competente do estabelecimento, de acôrdo com as disposições contidas no presente regimento. rt. 28 - O Frofessor que não completer, na respectiva cadeira, o nú mero de aulas a que está obrigado, será aproveitado em disciplinas correlatas, ou ficará à disposição dá estabelecimento até completar o número de ho ras determinadas neste lei. CAPITULO II DO REGIMA DE TIMPO INTEGRAL
 
-**Art. 29** - Considera-se regime de tempo integral o exercício de ati- vidades funcionais com dedicação exclusiva, em que o servidor fica proibido de exercer, cumulativemente, qualquer outro cargo, função ou atividade de caráter profissiopal lucretiva, ainde que de natureza privada.
+**Art. 29** - Considera-se regime de tempo integral o exercício de atividades funcionais com dedicação exclusiva, em que o servidor fica proibido de exercer, cumulativemente, qualquer outro cargo, função ou atividade de caráter profissiopal lucretiva, ainde que de natureza privada.
 
 **§ 1º** - Não se compreendem nas proibições dêste artigo: a - o exercício em órgão de deliberação coletiva, desde que re Lecionado com o cargo; b - o exercício de atividades do magistério na sede de insti - tuição, desde que se limitem cos casos e condições previstos neste Estituto ou no Regimento do estebelecimento; e - as atividades culturais que, não tendo caráter profissional. ou lucretivo, se destinem à difusão e enlicação de idéias e conhecimentos.
 
@@ -475,7 +475,7 @@ c - as atividedos culturais que, não tendo caráter profissional. ou lucrativo,
 
 **Art. 32** - O docente submetido ao regime de tempo integral ficará a disposição do estabelecimento de ensino durante, pelo menos, 200 (duzentas) horas mensais. Ferégrefo único - Num mesmo setor de atividade, será permitida a ' coexistência de servidoros em regime de tempo integral e em regime normal dé trabalho.
 
-**Art. 33** - 1 designação para servir em regime de tempo integral de- pende de sua necessidode pare o ensino e de proposta de direção do estabele cimento a que estiver ligado o servidor designado, na qual se demonstre a existência de instelação, equipamentos e recursos para o aproveitamento in- tensivo das opørtunidades de trabelho.
+**Art. 33** - 1 designação para servir em regime de tempo integral depende de sua necessidode pare o ensino e de proposta de direção do estabele cimento a que estiver ligado o servidor designado, na qual se demonstre a existência de instelação, equipamentos e recursos para o aproveitamento intensivo das opørtunidades de trabelho.
 
 **§ 19** - A proposta, acolhida pelo Secretário de Educação e Cultura, será submetida ao órgão competente para emissão de parecer, encaminhando-se posteriormente, ao Chefe do Poder ixecutivo para decisão final. ert. 34 - O ocumente de cargo do Insino Médio que, ao se aposentai estiver en regime de tempo integral, teré direito a incorporar a respectiva gretificação aos proventos da aposentadoria, integralmente, quendo superior
 
@@ -507,7 +507,7 @@ III - a de um cargo de professor com um de Juiz
 
 **Art. 37** - Ao servidor nomeado para o exercício de cargo em comissão é facultado optar pelo vencimento e demais vantagens de seu cargo, acrescidos de gratificação fixa, correspondente a 50% (cinquenta por cento) do valor ' do símbolo do cargo em comissão, ou optar por êste último.
 
-**Art. 38** - 0 pessoal contratado terá os mesmos direitos e deveres que os ocupantes efetivos de cargos do Ensino Médio, nos planos didático, cien- tífico e administrativo.
+**Art. 38** - 0 pessoal contratado terá os mesmos direitos e deveres que os ocupantes efetivos de cargos do Ensino Médio, nos planos didático, científico e administrativo.
 
 -6- a 10 anos a duração daquele exercício.
 
@@ -537,7 +537,7 @@ III - a de um cargo de professor com um de Juiz
 
 **Art. 37** - Ao servidor nomeado para o exercício de cargo em comissão é facultado optar pelo vencimento e demais vantagens de seu cargo, acrescidos de gratificação fixa, correspondente a 50% (cinquenta por cento) do valor ' do símbolo do cargo em comissão, ou optar por êste último.
 
-**Art. 38** - 0 pessoal contratado terá os mesmos direitos e deveres que os ocupantes efetivos de cargos do Ensino Médio, nos planos didático, cien- tífico e administrativo.
+**Art. 38** - 0 pessoal contratado terá os mesmos direitos e deveres que os ocupantes efetivos de cargos do Ensino Médio, nos planos didático, científico e administrativo.
 
 CAPITULO II DAS AULAS IXCEDENTES
 
@@ -561,13 +561,13 @@ I - auxílio pera produção de obras e publicações de trabas lhos de sua espe
 
 II - bôlsas de estudo ou pessagens destinadas a viagens de observações, cursos e estágios; e
 
-III - percepção de vencimentos integreis e de tôdas as vanta gens em cujo gozo se encontrar, quando do afastamento para aperfeiçoar-se em instituição nacional ou estrangeira, bem como para comperecer a congres- sos ou reuniões cientificas, desde que prèviemente autorizado pelo Chefe do Poder Executivo.
+III - percepção de vencimentos integreis e de tôdas as vanta gens em cujo gozo se encontrar, quando do afastamento para aperfeiçoar-se em instituição nacional ou estrangeira, bem como para comperecer a congressos ou reuniões cientificas, desde que prèviemente autorizado pelo Chefe do Poder Executivo.
 
-**§ 10** - Os benefícios discriminados neste artigo só serão concedi - ¿os quando seus motivos atenderem aos interêsses do ensino e do Estado, com- provados mediante perecer do órgão competente da Secretaria de Iducação culturas § 20 - Para êste ofeito, estenden-so po
+**§ 10** - Os benefícios discriminados neste artigo só serão concedi - ¿os quando seus motivos atenderem aos interêsses do ensino e do Estado, comprovados mediante perecer do órgão competente da Secretaria de Iducação culturas § 20 - Para êste ofeito, estenden-so po
 
 **§ 29** - Para este efeito, entendem-se por cursos quaisquer modalida des de reuniões de estudos, pramovidos pelos órgãos educacionais competent- tes•
 
-**Art. 45** - As demais vantagens e que fazem jus os docentes de ensi- no médio, são regulamentadas pelo Estatuto dos Funcionérios Públicos Civis do Estado, salvo as situações anteriormente constituídas.
+**Art. 45** - As demais vantagens e que fazem jus os docentes de ensino médio, são regulamentadas pelo Estatuto dos Funcionérios Públicos Civis do Estado, salvo as situações anteriormente constituídas.
 
 ### TÍTULO III PARTICIPAÇÃO EM ÓRGÃOS COLEGIADOS
 
@@ -579,17 +579,17 @@ III - percepção de vencimentos integreis e de tôdas as vanta gens em cujo goz
 
 **Art. 44** - O docente de nível médio fará jus ès seguintes vantagens especiais:
 
-I - auxílio para produção de obras e publicações de traba- lhos de sua especialização;
+I - auxílio para produção de obras e publicações de trabalhos de sua especialização;
 
 II - bôlsas de estudo ou passagens destinadas a viagens de observações, cursos e estáfios; e
 
-III - percepção de vencimentos integrais e de todas as vanta gens em cujo gozo se encontrar, quando do afastomento para aperfeiçoar-se em instituição nacional ou estrangeira, bem como paro comparecer a congres- sos ou reuniões científicas, desde que prévimente autorizado pelo chefe do Poder Executivo.
+III - percepção de vencimentos integrais e de todas as vanta gens em cujo gozo se encontrar, quando do afastomento para aperfeiçoar-se em instituição nacional ou estrangeira, bem como paro comparecer a congressos ou reuniões científicas, desde que prévimente autorizado pelo chefe do Poder Executivo.
 
-**§ 1º** - Os benefícios discriminados neste artigo só serão concedi - dos quando seus motivos atenderem aos interêsses do ensino e do Estido, com- provados mediante parecer do órgão competente da Secretaria de Educação Cultura.
+**§ 1º** - Os benefícios discriminados neste artigo só serão concedi - dos quando seus motivos atenderem aos interêsses do ensino e do Estido, comprovados mediante parecer do órgão competente da Secretaria de Educação Cultura.
 
 **§ 29** - Para este efeito, entendem-se por cursos quaisquer modalida des de reuniões de estudos, pramovidos pelos órgãos educacionais competent- tes•
 
-**Art. 45** - As demais vantagens e que fazem jus os docentes de ensi- no médio, são regulamentadas pelo Estatuto dos Funcionários Públicos Civis do Estado, salvo as situações anteriormente constituídas.
+**Art. 45** - As demais vantagens e que fazem jus os docentes de ensino médio, são regulamentadas pelo Estatuto dos Funcionários Públicos Civis do Estado, salvo as situações anteriormente constituídas.
 
 ### TÍTULO III PARTICIPAÇÃO EM ORGAOS COLEGIADOS
 
@@ -635,11 +635,11 @@ c - lealdade as instituições; a - observância das normas estetutarias e regim
 
 #### CAPÍTULO II DAS PENALIDADES
 
-**Art. 52** - linda que tenha sofrido desconto em seus vencimentos por fal- ta e aula, não se ressarcirá o docente por aula de recuperação ministrada pa ra obidiência ao calendário escolar, salvo se êle rão houver dado causa deficit da aula respectiva.
+**Art. 52** - linda que tenha sofrido desconto em seus vencimentos por falta e aula, não se ressarcirá o docente por aula de recuperação ministrada pa ra obidiência ao calendário escolar, salvo se êle rão houver dado causa deficit da aula respectiva.
 
-**Art. 53** - Sem prejuizo das sanções penais ou disciplinares previstas na legislação em vigor, o integrante do corpo docente estará sujeito às seguin- tes sanções: a - quando deixar de ministrar, sem causa justificada, 364 do programa do ensino a seu cargo, ou faltar a 25% (vinte e cinco por cento) das aulas previstas, poderá ser suspenso até 30 dias, a critério do diretor do estabelecimento, ouvido o órgão competente da Secretaria de Educação e cultura; b - a reincidência na falta prevista na alínea a sujeitará o in frator à perda do cargo, mediante inquérito administrativo;
+**Art. 53** - Sem prejuizo das sanções penais ou disciplinares previstas na legislação em vigor, o integrante do corpo docente estará sujeito às seguintes sanções: a - quando deixar de ministrar, sem causa justificada, 364 do programa do ensino a seu cargo, ou faltar a 25% (vinte e cinco por cento) das aulas previstas, poderá ser suspenso até 30 dias, a critério do diretor do estabelecimento, ouvido o órgão competente da Secretaria de Educação e cultura; b - a reincidência na falta prevista na alínea a sujeitará o in frator à perda do cargo, mediante inquérito administrativo;
 
-c - quando, em regime de tempo integral, deixar de cumprir as obrigações a êle inerentes ou infringir os dispositivos que regem a sua con- cessão, retornará ao regime normal de trabalho;
+c - quando, em regime de tempo integral, deixar de cumprir as obrigações a êle inerentes ou infringir os dispositivos que regem a sua concessão, retornará ao regime normal de trabalho;
 
 **Art. 54** - As faltas dos docentes de nível médio, para efeito de abono , serão contadas por dia e não por aula,
 
@@ -649,9 +649,9 @@ I - quando vitálício, em virtude de sentença judicial;
 
 II - quando estável, na hipótese do número anterior ou mediante processo administrativo, em que lhe tenha sido assegurada ampla defesa.
 
-**Parágrafo único** - Invalidada por sentença a demissão, o docente será imediatamente reintegrado, con direito à percepção de todos os vencimentos e vantagens tribuídos ao exercício do cargo durante o seu afastamento, e quem lhe ocupava o lugar será exonerado ou, se ocupava outro cargo, a êste recon- duzido, sem direito a indenização.
+**Parágrafo único** - Invalidada por sentença a demissão, o docente será imediatamente reintegrado, con direito à percepção de todos os vencimentos e vantagens tribuídos ao exercício do cargo durante o seu afastamento, e quem lhe ocupava o lugar será exonerado ou, se ocupava outro cargo, a êste reconduzido, sem direito a indenização.
 
-**Art. 56** - Para aplicação das penas previstas neste capítulo, são compe- tentes:
+**Art. 56** - Para aplicação das penas previstas neste capítulo, são competentes:
 
 I - o Governador do Estado, nos casos de demissão, cassação de aposentadoria e disponibilidade;
 
@@ -659,7 +659,7 @@ II - o Secretário de Educação e Cultura, nos casos de suspensão por mais de 
 
 III - o Diretor de estabelecimento de ensino, nos casos de adver- tância, repreensão e suspensão até 30 dias.
 
-**Art. 57** - Responderá pelo crime previsto no artigo 320, do Código Penal, o Diretor de estabelecirento de ensino que deixar de levar ao conhecimento do órgão competente da Secretaria de Educação e Cultura a infração prevista na alfnea a do artigo 56, dêste Estatuto, sem prejuízo de outras cominações le- gais.
+**Art. 57** - Responderá pelo crime previsto no artigo 320, do Código Penal, o Diretor de estabelecirento de ensino que deixar de levar ao conhecimento do órgão competente da Secretaria de Educação e Cultura a infração prevista na alfnea a do artigo 56, dêste Estatuto, sem prejuízo de outras cominações legais.
 
 ### TÍTULO V DA ADMINISTRAÇIO DOS ESTABECECIMENTOS DE ENSINO MÉDIO CAFITULO I DA ADMINISTRAÇÃO
 
@@ -667,11 +667,11 @@ III - o Diretor de estabelecimento de ensino, nos casos de adver- tância, repre
 
 **Art. 60** - O diretor de estabelecimento de ensino sujeito à legislação estadual deverá ser educador qualificado con registro na Secretaria de Iduca ção e Cultura.
 
-**Parágrafo único** - Os requisitos para qualificação e as normas para re- gistro de diretor serão fixadas pelo Conselho Istadual de Educação.
+**Parágrafo único** - Os requisitos para qualificação e as normas para registro de diretor serão fixadas pelo Conselho Istadual de Educação.
 
 **Art. 61** - Compete ao Governador do Estado a nomeação do Diretor e a do Vice-Diretor de estabelecimento de ensino médio, por indicação do Secretário de Educação e Cultura.
 
-**Art. 62** - Compete ao Diretor: a - cumprir e fazer cumprir êste Estatuto, o Regimento do esta belecimento e as leis e regulamentos do ensino, as determinações da Secreta- ria de Iducação e Cultura, as resoluções do Conselho Istedual de iducação , bem como as deliberações da Congregação. b - supervisionar todo o trabalho docente e discente, inclusi- ve as atividades educativas extraclasse, naquilo que fôr da sua competencia;
+**Art. 62** - Compete ao Diretor: a - cumprir e fazer cumprir êste Estatuto, o Regimento do esta belecimento e as leis e regulamentos do ensino, as determinações da Secretaria de Iducação e Cultura, as resoluções do Conselho Istedual de iducação , bem como as deliberações da Congregação. b - supervisionar todo o trabalho docente e discente, inclusive as atividades educativas extraclasse, naquilo que fôr da sua competencia;
 
 c - zelar pelo ensino, verificando a eficiência, assiduidade e pontualidade dos professôres, frequência e aproveitemento dos alunos; a - incrementar a mais estreita colaboração entre pais e mes - tres, numa constente aproximação entre a escola e a família; e - manter a disciplina escolar, aplicar es penelidades de sua competência e propor às autoridades superiores as que escapem às suas atri - buições; f. - superintender a economia do estabelecimento, ter sob sua guarda e responsabilidade o petrimônio, elaborar, quando fôr o caso, a pro - posta orgamentária anual, executar o orçamento e aplicar criteriosamente os recursoséconômicos que lhe forem consignados; g - propor a nomeação e designação dos professôres e maxili - ares da administração, observadas as normas dêste Estatuto e do Regimento do educandário ;
 
@@ -679,11 +679,11 @@ c - zelar pelo ensino, verificando a eficiência, assiduidade e pontualidade dos
 
 **Art. 60** - O diretor de estabelecimento de ensino sujeito à legislação estadual deverá ser educador qualificado con registro na Secretária de Iduca ção e Cultura.
 
-**Parágrafo único** - Os requisitos para qualificação e as normas para re- gistro de diretor serão fixadas pelo Conselho Estaduel de Educação.
+**Parágrafo único** - Os requisitos para qualificação e as normas para registro de diretor serão fixadas pelo Conselho Estaduel de Educação.
 
 **Art. 61** - Compete ao Governado do Estado a nomeação do Diretor e a do Vice-Diretor de estabelecimento de ensino médio, por indicação do Secretário de Faucação e Cultura.
 
-**Art. 62** - Compete ao Diretor: a - cumprir e fazer cumprir êste Estatuto, o Regimento do esta belecimento e as leis e regulamentos do ensino, as determinações da Secreta- ria de Iducação e Cultura, as resoluções do Conselho Estadual de iducação , bem como as deliberações de Congregação. b - supervisionar todo o trabalho docente e discente, inclusi- ve as atividades educativas extraclasse, naquilo que fôr da sua competencia;
+**Art. 62** - Compete ao Diretor: a - cumprir e fazer cumprir êste Estatuto, o Regimento do esta belecimento e as leis e regulamentos do ensino, as determinações da Secretaria de Iducação e Cultura, as resoluções do Conselho Estadual de iducação , bem como as deliberações de Congregação. b - supervisionar todo o trabalho docente e discente, inclusive as atividades educativas extraclasse, naquilo que fôr da sua competencia;
 
 c - zolar pelo ensino, verificando e eficiência, assiduidade e pontualidade dos professôres, frequência e aproveitemento dos alunos; a - incrementar a mais estreita colaboração entre pais e mes - tres, numa constante aproximação entre a escola e a família; e - manter a disciplina escolar, aplicar as penalidades de sua competência e propor às autoridades superiores as que escapem às suas atri - buições; f. - superintender a economia do estabelecimento, ter sob sua guarda e responsabilidade o patrimônio, elaborar, quando fôr o caso, a pro - posta orçamentária anual, executar o orçamento e aplicar criteriosamente os recursoséconômicos que lhe forem consignados; g - propor a nomeação e designação dos professôres e maxili - ares da administração, observadas as normas dêste Estatuto e do Regimento do educandário;
 
@@ -713,9 +713,9 @@ n - apresentary anualmente, nos prazos legais, à Secretaria de Educação e Cul
 
 **Art. 71** - Das deliberações da Congregação caberá recurso, sem efeito ' suspensivo, para o Secretério de Educação e Cultura..
 
-**Parágrafo único** - O recurso deverá ser interposto até oito dias depois do conhecimento da deliberação, cabendo ao presidente da Congregação encami- nhá-1o, informando a deliberição impugnada. TITULO VI DAS DISPOSIÇOES GERAIS E TRANSITORIAS Art.. 72 - O Govêrno do Istado poderá, no interêsse do ensino, contratar professôres e instrutores de ensino médio, atendida a exigencia de habilita- ção profissional prevista neste Estatuto, mediante seleção.
+**Parágrafo único** - O recurso deverá ser interposto até oito dias depois do conhecimento da deliberação, cabendo ao presidente da Congregação encaminhá-1o, informando a deliberição impugnada. TITULO VI DAS DISPOSIÇOES GERAIS E TRANSITORIAS Art.. 72 - O Govêrno do Istado poderá, no interêsse do ensino, contratar professôres e instrutores de ensino médio, atendida a exigencia de habilitação profissional prevista neste Estatuto, mediante seleção.
 
-**Parágrafo único** - A seleção de que trata êste artigo, constará de pro- va de títulos e de prova didática.
+**Parágrafo único** - A seleção de que trata êste artigo, constará de prova de títulos e de prova didática.
 
 **Art. 73** - Os contretados a que se refere o artigo anterior, serão semi rados obrigatórios do Instituto de Assistência e Previdência do Estado do Piauf.
 
@@ -731,43 +731,43 @@ n - apresentary anualmente, nos prazos legais, à Secretaria de Educação e Cul
 
 **Art. 71** - Das deliberações da Congregação caberá recurso, sem efeito ' suspensivo, para o Secretério de Educação e Cultura..
 
-**Parágrafo único** - O recurso deverá ser interposto até oito dias depois do conhecimento da deliberação, cabendo ao presidente da Congregação encami- nhá-1o, informando a deliberição impugnada. TITULO VI DAS DISPOSIÇOES GERAIS E TRANSITORIAS Art.. 72 - O Govêrno do Istado poderá, no interêsse do ensino, contratar professôres e instrutores de ensino médio, atendida a exigencia de habilita- ção profissional prevista neste Estatuto, mediante seleção.
+**Parágrafo único** - O recurso deverá ser interposto até oito dias depois do conhecimento da deliberação, cabendo ao presidente da Congregação encaminhá-1o, informando a deliberição impugnada. TITULO VI DAS DISPOSIÇOES GERAIS E TRANSITORIAS Art.. 72 - O Govêrno do Istado poderá, no interêsse do ensino, contratar professôres e instrutores de ensino médio, atendida a exigencia de habilitação profissional prevista neste Estatuto, mediante seleção.
 
-**Parágrafo único** - A seleção de que trata êste artigo, constará de pro- va de títulos e de prova didática.
+**Parágrafo único** - A seleção de que trata êste artigo, constará de prova de títulos e de prova didática.
 
 **Art. 73** - Os contretados a que se refere o artigo anterior, serão semi rados obrigatórios do Instituto de Assistência e Previdência do Estado do Piauf.
 
 ert. 74 - Os atuais regentes de turmas amparados pelo art. 177, 9 19 de Constituição do Bras11, de 24.01.67, serão enquadrados como professõres 1 ou instrutores de Insino Médio, respeitadas as disposições dêste Estatuto.
 
-**Art. 75** - Fica assegurada aos docentes habilitados no concurso presta- do nos têrmos da portaria n° 647-10-52/69, do Secretário de Iducação e Cultu- ra, a nomeação para cargos do Insino Médio, respeitado o disposto no art. 42 déste Estatuto. Irt. 76 - O professor efetivo do magistério primério do Istedo que, na data da publicação dêste Estatuto, estiver há cinco anos no exercício do ma- gistério de nível médio, poderá optar pelo cargo de professor de ensino mé- dio, atendidas as exigências do art. 19 dêste Istatuto.
+**Art. 75** - Fica assegurada aos docentes habilitados no concurso prestado nos têrmos da portaria n° 647-10-52/69, do Secretário de Iducação e Cultura, a nomeação para cargos do Insino Médio, respeitado o disposto no art. 42 déste Estatuto. Irt. 76 - O professor efetivo do magistério primério do Istedo que, na data da publicação dêste Estatuto, estiver há cinco anos no exercício do magistério de nível médio, poderá optar pelo cargo de professor de ensino médio, atendidas as exigências do art. 19 dêste Istatuto.
 
 **Art. 77** - Mualmente, a Secretaria de Educação e Cultura, através do órgão competente, procederá à revisão geral dos quadros do Insino Médio, pre pondo e criação ou extinção de cargos, bem como a redistribuição dos já exis tentes.
 
 **Art. 78** - 1 Secreteria de Educação e Cultura procedera ao levmtamento dos cargos de Insino Médio existentes, providenciando, em seguida, nos têr - mos dêste Estatuto, a realização de concurso para preenchimento de vagas.
 
-**Art. 79** - Dentro do prazo de 90 dias, contados da publicação déste Es- tatuto, a Secreteria de Educação e Cultura adotará providências junto aos ór gãos competentes, visando à adaptação dos regimentos dos estabelecimentos o- ficiais do Estado aos dispositivos e normas do presente diploma legal.
+**Art. 79** - Dentro do prazo de 90 dias, contados da publicação déste Estatuto, a Secreteria de Educação e Cultura adotará providências junto aos ór gãos competentes, visando à adaptação dos regimentos dos estabelecimentos oficiais do Estado aos dispositivos e normas do presente diploma legal.
 
-**Art. 80** - In caráter exdepcional, poderá o govêrno contratar estrangei ros pera a realização de trabalho de pesquisa ou de natureza técnica ou cien tifica, respeitada a legislação Federel. At. 81 - plica-se, subsidiariamente, ao pessoal docente de nivel me- dio a legislação pertinente sos funcionários civis do Poder Executivo.
+**Art. 80** - In caráter exdepcional, poderá o govêrno contratar estrangei ros pera a realização de trabalho de pesquisa ou de natureza técnica ou cien tifica, respeitada a legislação Federel. At. 81 - plica-se, subsidiariamente, ao pessoal docente de nivel medio a legislação pertinente sos funcionários civis do Poder Executivo.
 
 **Art. 74** - Os atuais regentes de turmas amparados pelo art. 177, § 12 da Constituição do Brasil, de 24.01.67, serão enquadrados como professôres ' ou instrutores de Ensino Médio, respeitadas as disposições dêste Estatuto.
 
-**Art. 75** - Fica assegurada aos docentes habilitados no concurso presta- do nos têrmos da portaria nº 615-10-52/69, do Secretário de Educação e Cultu- ra, a nomeação para cargos do Insino Médio, respeitado o disposto no art. 42 dêste Estatuto. Irt. 76 - O professor efetivo do magistério primério do Estado que, na data de publicação dêste Estatuto, estiver há cinco anos no exercício do ma- gistério de nível médio, poderá optar pelo cargo de professor de ensino mé- dio, atendidas as exigências do art. 19 dêste Estatuto.
+**Art. 75** - Fica assegurada aos docentes habilitados no concurso prestado nos têrmos da portaria nº 615-10-52/69, do Secretário de Educação e Cultura, a nomeação para cargos do Insino Médio, respeitado o disposto no art. 42 dêste Estatuto. Irt. 76 - O professor efetivo do magistério primério do Estado que, na data de publicação dêste Estatuto, estiver há cinco anos no exercício do magistério de nível médio, poderá optar pelo cargo de professor de ensino médio, atendidas as exigências do art. 19 dêste Estatuto.
 
 **Art. 77** - Mualmente, a Secretaria de Educação e Cultura, através órgão competente, procederá à revisão geral dos quadros do Ensino Médio, pro pondo a criação ou extinção de cargos, bem como a redistribuição dos já exis tentes.
 
-**Art. 78** - ^ Secreteria de Educação e Cultura procederá ao levantamento dos cargos de Insino Médio existentes, providenciando, em seguida, nos tôr - mos dêste Estatuto, a realização de concurso para preenchimento de vagas. rt. 79 - Dentro do prazo de 90 dias, contados de publicação dêste Es- tatuto, a Secreteria de Educação e Cultura adotará providências junto aos ór sãos competentes, visando à adaptação dos regimentos dos estabelecimentos o- ficiais do Estado aos dispositivos e normas do presente diploma legal.
+**Art. 78** - ^ Secreteria de Educação e Cultura procederá ao levantamento dos cargos de Insino Médio existentes, providenciando, em seguida, nos tôr - mos dêste Estatuto, a realização de concurso para preenchimento de vagas. rt. 79 - Dentro do prazo de 90 dias, contados de publicação dêste Estatuto, a Secreteria de Educação e Cultura adotará providências junto aos ór sãos competentes, visando à adaptação dos regimentos dos estabelecimentos oficiais do Estado aos dispositivos e normas do presente diploma legal.
 
-**Art. 80** - In caráter exdepcional, poderá o govêrno contratar estrangei ros para a realização de trabalho de pesquisa ou de natureza técnica ou cier tífica, respeitada a legislação federel. Rt. 81 - plica-se, subsidiarismente, ao pessoal docente de nível mé- dio a legislação pertinente aos funcionários civis do Poder Executivo.
+**Art. 80** - In caráter exdepcional, poderá o govêrno contratar estrangei ros para a realização de trabalho de pesquisa ou de natureza técnica ou cier tífica, respeitada a legislação federel. Rt. 81 - plica-se, subsidiarismente, ao pessoal docente de nível médio a legislação pertinente aos funcionários civis do Poder Executivo.
 
-irt. 82 - O Dia do Prefessor será assinalado com solenidades que propor- cionem a confraternização do pessoal do magistério, sempre que possível atra - vés da entidade máxima de classe.
+irt. 82 - O Dia do Prefessor será assinalado com solenidades que proporcionem a confraternização do pessoal do magistério, sempre que possível atra - vés da entidade máxima de classe.
 
-**Art. 83** - A Secretaria de Educação e Cultura, através do órgão competen- te, expedirá, mediante exames de suficiência, certificados de registro de pro- fessor nas disciplinas complementares e optativas relacionadas pelo Conselho i Estadual de Educação.
+**Art. 83** - A Secretaria de Educação e Cultura, através do órgão competente, expedirá, mediante exames de suficiência, certificados de registro de professor nas disciplinas complementares e optativas relacionadas pelo Conselho i Estadual de Educação.
 
 **Art. 84** - O Govêrno do Estado assegurará:
 
 I - a realização de cursos de aperfeiçoamento pedagógico para o pessoal docente da réde estadual de ensino médio;
 
-II - os limites recomendados pelas normas pedagógicas, para lota- ção de alunos nas classes;
+II - os limites recomendados pelas normas pedagógicas, para lotação de alunos nas classes;
 
 III - remuneração condigna ao pessoal docente e adequada à profun- da relevância social de suas atribuições;
 
@@ -775,17 +775,17 @@ IV - o regime de promoção por merecimento e antiguidade, de modo a estimular o
 
 **Art. 85** - Os professôres aposentados ou que vierem a se aposentar no de correr da implantação do sistena ora instituído, terão as aulas extras computa das, tomando-se por base o maior número de aulas ministradas no semestre que antecedeu a decretação da aposentedoria, até o limite fixado no art. 41 dêste Estatuto.
 
-**Art. 86** - O Poder Executivo expedirá, dentro de trezentos e sessenta di- as, contados da data da publicação desta Lei, todos os regulamentos necessári- os para a sua fiel execução.
+**Art. 86** - O Poder Executivo expedirá, dentro de trezentos e sessenta dias, contados da data da publicação desta Lei, todos os regulamentos necessários para a sua fiel execução.
 
-**Parágrafo único** - A mecida que fôrem sendo expedidos os regulamentos, en- trarão em vigor as matérias e disciplinas de que tratem. Int. 87 - Revogadas as disposições em contrério, a presente Lei-Delegada entrará em vigor na data de sua publicação. de 197 PALACIO DO GOVERNO DO ISI/DO DO PIAUI, em Teresina, 13 de mais
+**Parágrafo único** - A mecida que fôrem sendo expedidos os regulamentos, entrarão em vigor as matérias e disciplinas de que tratem. Int. 87 - Revogadas as disposições em contrério, a presente Lei-Delegada entrará em vigor na data de sua publicação. de 197 PALACIO DO GOVERNO DO ISI/DO DO PIAUI, em Teresina, 13 de mais
 
-**Art. 82** - O Dia do Prefessor será assinalado com solenidades que propor- cionem a confraternização do pessoal do magistério, sempre que possível atra - vés da entidade máxima de classe.
+**Art. 82** - O Dia do Prefessor será assinalado com solenidades que proporcionem a confraternização do pessoal do magistério, sempre que possível atra - vés da entidade máxima de classe.
 
-**Art. 83** - 4 Secretaria de Iducação e Cultura, através do órgão competen- te, expedirá, mediante ex-mes de suficiência, certificados de registro de pro- fessor nas disciplinas complementares e optativas relacionadas pelo Conselho ' Estadual de Educação. Ert. 84 - O Govêrno do Estado assegurará:
+**Art. 83** - 4 Secretaria de Iducação e Cultura, através do órgão competente, expedirá, mediante ex-mes de suficiência, certificados de registro de professor nas disciplinas complementares e optativas relacionadas pelo Conselho ' Estadual de Educação. Ert. 84 - O Govêrno do Estado assegurará:
 
 I - a realização de cursos de aperfeiçoamento pedagógico para o pessoal docente da rêde estadual de ensino médio;
 
-II - os limites recomendados pelas normas pedagógicas, para lota- ção de alunos nas classes;
+II - os limites recomendados pelas normas pedagógicas, para lotação de alunos nas classes;
 
 III - remuneração condigna ao pessoal docente e adequada à profun- da relevância social de suas atribuições;
 
@@ -793,19 +793,19 @@ IV - o regime de promoção por merecimento e antiguidade, de modo a estimular o
 
 **Art. 85** - Os professôres aposentados ou que vierem a se aposentar no de correr da implantação do sistema ora instituído, terão as aulas extras computa das, tomando-se por base o maior número de aulas ministradas no semestre que antecedeu a decretação da aposentedoria, até o limite fixado no art. 41 dêste Estatuto.
 
-**Art. 86** - O Poder Executivo expedirá, dentro de trezentos e sessenta di- as, contados da deta da publicação desta Lel, todos os regulamentos necessári- os para a sua fiel execução.
+**Art. 86** - O Poder Executivo expedirá, dentro de trezentos e sessenta dias, contados da deta da publicação desta Lel, todos os regulamentos necessários para a sua fiel execução.
 
-**Parágrafo único** - A medida que fôrem sendo expedidos os regulamentos, en- trarão em vigor as matérías e disciplinas de que tratem.
+**Parágrafo único** - A medida que fôrem sendo expedidos os regulamentos, entrarão em vigor as matérías e disciplinas de que tratem.
 
 **Art. 87** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 13 de mais de 1970
 
-**Art. 82** - O Dia do Prefessor será assinalado com solenidades que propor- cionem a confraternização do pessoal do magistério, sempre que possível atra - vés da entidade máxima de classe.
+**Art. 82** - O Dia do Prefessor será assinalado com solenidades que proporcionem a confraternização do pessoal do magistério, sempre que possível atra - vés da entidade máxima de classe.
 
-**Art. 83** - A Secretaria de Iducação e Cultura, através do órgão competen- te, expedirá, mediante exemes de suficiência, certificados de registro de pro- fessor nas disciplinas complementares e optativas relacionadas pelo Conselho i Estadual de Educação. Irt. 84 - O Governo do Estado assegurará:
+**Art. 83** - A Secretaria de Iducação e Cultura, através do órgão competente, expedirá, mediante exemes de suficiência, certificados de registro de professor nas disciplinas complementares e optativas relacionadas pelo Conselho i Estadual de Educação. Irt. 84 - O Governo do Estado assegurará:
 
 I - a realização de cursos de aperfeiçoamento pedagógico para o pessoal docente da rede estadual de ensino médio;
 
-II - os limites recomendados pelas normas pedagógicas, para lota- ção de alunos nas classes;
+II - os limites recomendados pelas normas pedagógicas, para lotação de alunos nas classes;
 
 III - remuneração condigna ao pessoal docente e adequada a profun- da relevância social de suas atribuições;
 
@@ -813,9 +813,9 @@ IV - o regime de promoção por merecimento e antiguidade, de modo a estimular o
 
 **Art. 85** - Os professôres aposentados ou que vierem a se aposentar no de correr da implantação do sistema ora instituído, terão as aulas extras computa das, tomando-se por base o maior número de aulas ministradas no semestre que antecedeu a decretação da aposentadoria, até o limite fixado no art. 41 dêste Estatuto.
 
-**Art. 86** - O Poder Executivo expedirá, dentro de trezentos e sessenta di- as, contados da data da publicação desta Lei, todos os regulamentos necessári- os para a sua fiel execução.
+**Art. 86** - O Poder Executivo expedirá, dentro de trezentos e sessenta dias, contados da data da publicação desta Lei, todos os regulamentos necessários para a sua fiel execução.
 
-**Parágrafo único** - A mecida que fôrem sendo expedidos os regulamentos, en- trarão em vigor as matérias e disciplinas de que tratem.
+**Parágrafo único** - A mecida que fôrem sendo expedidos os regulamentos, entrarão em vigor as matérias e disciplinas de que tratem.
 
 **Art. 87** - Revogadas as disposições em contrério, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO EST/DO DO PIAUI, em Teresina, 13 de saio de 1970 Aliam
 

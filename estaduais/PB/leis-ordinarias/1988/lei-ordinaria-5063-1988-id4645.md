@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1988 , de 06
 
-LEI N.° 5.063 de julho Reconhece de Utilidade Pública a ASSOCIAÇÃO COMUNITÁRIA DOS MORADO- RES DO LOTEAMENTO CASA BRANCA.
+LEI N.° 5.063 de julho Reconhece de Utilidade Pública a ASSOCIAÇÃO COMUNITÁRIA DOS MORADORES DO LOTEAMENTO CASA BRANCA.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a ASSO- CIAÇÃO COMUNITÁRIA DOS MORADORES DO LOTEAMENTO CASA BRANCA, localizada na Rua Tenente José Heleno nº 265, na Cidade de Bayeux-Pb.
+**Art. 19** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO COMUNITÁRIA DOS MORADORES DO LOTEAMENTO CASA BRANCA, localizada na Rua Tenente José Heleno nº 265, na Cidade de Bayeux-Pb.
 
-**Art. 20** -Esta Lei entra em vigor na data de sua publica- ção .
+**Art. 20** -Esta Lei entra em vigor na data de sua publicação .
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Vira dos bantos Lima Secretário da Justin an Solon Henriques de Sã è Benevides Secretário Chofe do cubrate civil
 

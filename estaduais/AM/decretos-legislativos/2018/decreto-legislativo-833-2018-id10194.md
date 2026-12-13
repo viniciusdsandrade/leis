@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "833"
 data: 2018-10-11
-ementa: "APROVA O NOME INDICADO PARA COMPOR O CONSELHO DE SEGURANÇA ALIMENTAR E NUTRICIONAL &#8211; CONSEA/AM."
+ementa: "APROVA O NOME INDICADO PARA COMPOR O CONSELHO DE SEGURANÇA ALIMENTAR E NUTRICIONAL – CONSEA/AM."
 publicacao: "e-DOALEAM N. 1.199"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/10194"

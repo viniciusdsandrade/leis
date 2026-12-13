@@ -69,7 +69,7 @@ XI – mapear e disponibilizar o contato e endereço dos locais de atendimento p
 
 **§ 1º** As equipes multiprofissionais deverão desenvolver ações para a melhoria da qualidade do processo de ensino-aprendizagem, com a participação da comunidade escolar, atuando na mediação das relações sociais e institucionais.
 
-**§ 2º** O trabalho da equipe multiprofissional deverá considerar o projeto político- pedagógico do Sistema Público de Educação Básica de Ensino.
+**§ 2º** O trabalho da equipe multiprofissional deverá considerar o projeto político-pedagógico do Sistema Público de Educação Básica de Ensino.
 
 **Art. 5º** Fica o Poder Executivo Estadual autorizado a instituir instrumentos de amparo psicossocial e psiquiátrico aos profissionais da educação e estudantes da rede de ensino, podendo para isso realizar convênios, contratos, parcerias e cooperação técnica com a União, Municípios e Sociedade Civil Organizada, para alcançar os objetivos estabelecidos nesta Lei.
 

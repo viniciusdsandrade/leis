@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE Nº 002/26;\r\nSEI
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/51735"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2026/51735/lc1081.pdf"
 sha256_fonte: "6aad1c22fa5acf72801d17881f0b9f2abf845b391040461a31999a495fd1a43d"
-sha256_texto: "3d2d0846c5d725413e44dd1a3070d9316df0eaeebe01ee872d6530b799e0db03"
+sha256_texto: "57e55983b1a83bb95d0ee43ef96438611a2072862e545d805d51205137475a21"
 baixado_em: "2026-10-28"
 ---
 
@@ -91,7 +91,7 @@ III – comprovação da equivalência econômica entre o débito do ocupante ir
 
 **Art. 29-D.** As permissões de uso de caráter não oneroso observarão as condições e o rito processual estabelecidos em regulamento próprio, e serão outorgadas em decorrência de manifesto interesse público e social, para finalidades educacionais, sociais, ambientais, culturais, de inovação ou outras que se coadunem com os objetivos da Administração Pública Municipal.
 
-**Parágrafo único.** A fiscalização do uso do imóvel e da execução do projeto dar- se-á pelos órgãos municipais competentes, nos termos da regulamentação, garantindo o fiel cumprimento das condições e finalidades da permissão, concessão ou autorização de uso.
+**Parágrafo único.** A fiscalização do uso do imóvel e da execução do projeto dar-se-á pelos órgãos municipais competentes, nos termos da regulamentação, garantindo o fiel cumprimento das condições e finalidades da permissão, concessão ou autorização de uso.
 
 **Art. 29-E.** Os TPUs, onerosos ou não onerosos, estabelecerão as obrigações do permissionário e as cláusulas essenciais para a segurança e fiscalização da outorga, conforme detalhado na regulamentação específica.
 

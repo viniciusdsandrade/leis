@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/40171"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1926/40171/40171_texto_integral.pdf"
 sha256_fonte: "f37ef6003ab3a3e7ff252f0826e0ca5d5c4fd37f22685dde3bce1a94b9ba2edc"
-sha256_texto: "e9fcdf831aeeda312d25212bc06b024bbcad045569b928579beb052750b922f2"
+sha256_texto: "f29748659aedefc0fef9b98f9538c71701feb2de4a3dd430cafd027a69fb0f69"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ formas, gazolina e acessoric
 
 a) — NA CIDADE Material e fardamento. - Garage e officina mechanica
 
-**Art. 2°** - Por conta da verba fixada no art. 1.° fica a Prefeitu- ra autorisada a despender, sob riquisição do Presidente da Camara, 9.0 - CEMITERIO com os serviços a cargo desta, a quantia de 18:000$000, pela ma- neira seguinte: Pessoal.
+**Art. 2°** - Por conta da verba fixada no art. 1.° fica a Prefeitura autorisada a despender, sob riquisição do Presidente da Camara, 9.0 - CEMITERIO com os serviços a cargo desta, a quantia de 18:000$000, pela maneira seguinte: Pessoal.
 
 § unico — SECRETARIA DA CAMARA 109 - MERCADO - Pessoal. : 12:900$000 1 - Pessoal 18:000$000 5:1005000 11.0 - BOSQUE DOS JE 2 - Expediente, etc. . Despeza do Legislativo - Pessoal.
 
@@ -143,7 +143,7 @@ Bebidos alcoolicas - Lic - 350$000 5°% 15°
 
 Fabricante de, em grande escal 5°% 15%% - 500$000 • de mais de 40 media pequena » Arl. 16.0 - As casas particulares, que tiverem garage para uso a uma ponta es de seus proprietarios ou locatarios, pagarão o imposto de licença, de Bebídas não alcoolicos 205000 por anno, se a garage fôr interna, e de 40$000 por anno, se Fabricante de, em grande escal situada no alinhamento das vias publicas, ou a uma distancia até 3 media metros desse alinhamento. pequena
 
-Fica a Prefeitur mercaderes de café em chicaras, $ 3.9 Botequins, ¡acia Regional de Policia, as fructas, doces, não vendendo alcool ou bebidas al- do disposto no 9 anterior. coolicas
+Fica a Prefeitur mercaderes de café em chicaras, $ 3.9 Botequins, ¡acia Regional de Policia, as fructas, doces, não vendendo alcool ou bebidas aldo disposto no 9 anterior. coolicas
 
 **Art. 190** - As subvence de 1.- ordem.
 

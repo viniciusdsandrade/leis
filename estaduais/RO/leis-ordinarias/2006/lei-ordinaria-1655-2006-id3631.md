@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1655, DE 21 DE JULHO DE 2006. Autoriza o Poder Executivo a estabelecer alíquotas diferenciadas de Imposto sobre operações relativas à Circulação de Mercadorias e sobre Prestação de Ser- viços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo a energia elétrica para os consumidores da zona rural.
+LEI N° 1655, DE 21 DE JULHO DE 2006. Autoriza o Poder Executivo a estabelecer alíquotas diferenciadas de Imposto sobre operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo a energia elétrica para os consumidores da zona rural.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Carlão de Oliveira, Presidente de Assembléia Legislativa, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei: . Fica o Poder Executivo autorizado a estabelecer as seguintes alíquotas diferenciadas de Im-
 
-**Art. 1°.** posto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transpor- te Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações e prestações internas de distribuição e consumo de energia elétrica para os consumidores da zona rural:
+**Art. 1°.** posto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS relativo às operações e prestações internas de distribuição e consumo de energia elétrica para os consumidores da zona rural:
 
 I - isentos até 80 (oitenta) kwh;
 

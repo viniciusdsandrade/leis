@@ -21,8 +21,8 @@ LEI N° 1.488 , DE 17 DE ABRIL DE 1956 Autoriza o Governo do Esta do a conceder 
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei:
 
-Art. 1ª - Fica o Govêrno do Estado autorizado a conce- der a d. Francisca Lopes da S1lva, uma pensão mensal de ($ 600,00 ( seiscentos cruzeiros ).
+Art. 1ª - Fica o Govêrno do Estado autorizado a conceder a d. Francisca Lopes da S1lva, uma pensão mensal de ($ 600,00 ( seiscentos cruzeiros ).
 
-Art. 2ª - Fica o Chefe do Executivo autorizado a abrir o crédito especial de ($ 6.000,00 ( seis mil cruzeiros ), para o- correr com as despesas decorrentes desta Lei no presente exerci- cio.
+Art. 2ª - Fica o Chefe do Executivo autorizado a abrir o crédito especial de ($ 6.000,00 ( seis mil cruzeiros ), para ocorrer com as despesas decorrentes desta Lei no presente exercicio.
 
-Art. 3ª - Esta Lei entrará en vigôr na data de sua pu- blicação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessos, 17 de abril de 1956. PRESIDENTE 1° SECRETARIO сии 2° SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 21-ABRIL-1956
+Art. 3ª - Esta Lei entrará en vigôr na data de sua publicação, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessos, 17 de abril de 1956. PRESIDENTE 1° SECRETARIO сии 2° SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 21-ABRIL-1956

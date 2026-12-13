@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 14 de
 
-LEI N.° 4.389 de 19 82 maio Cria cargos, para a instalação da Comarca de Remígio de prineira en- trância e dã outras providências.
+LEI N.° 4.389 de 19 82 maio Cria cargos, para a instalação da Comarca de Remígio de prineira entrância e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Para a instalação e funcionamento da Comarca de Remigio, criada pelo art. 3º da lei n° 4.022, de 30.11.78, ficam cria- dos os seguintes cargos:
+**Art. 1°** - Para a instalação e funcionamento da Comarca de Remigio, criada pelo art. 3º da lei n° 4.022, de 30.11.78, ficam criados os seguintes cargos:
 
 a) - um cargo de Juíz de Direito, símbolo PJ-1;
 
 b) - un cargo de Promotor de Justiça, símbolo MP-1;
 
-c) - um cargo de Tabelião Público, Judicial e Notas, Escri- vão do Cível, Orfãos e seus anexos, do Crime, Júri e Execuções Criminais, Títulos e Documentos, Oficial de Protestos e Letras e Oficial do Registro de Imóveis;
+c) - um cargo de Tabelião Público, Judicial e Notas, Escrivão do Cível, Orfãos e seus anexos, do Crime, Júri e Execuções Criminais, Títulos e Documentos, Oficial de Protestos e Letras e Oficial do Registro de Imóveis;
 
 d) - dois cargos de Oficial de Justiça, código PCJ-614;
 

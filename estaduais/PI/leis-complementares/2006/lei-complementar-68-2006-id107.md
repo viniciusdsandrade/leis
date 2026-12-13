@@ -273,7 +273,7 @@ III – por ter passado à disposição de órgãos federais, estaduais, do Dist
 
 **§ 1º** Para a apresentação do recurso, a praça terá o prazo de quinze dias corridos, a contar do recebimento da notificação do ato que julga prejudicá-la ou da publicação oficial no Boletim do Comando-Geral.
 
-**§ 2º** Recebido o recurso, o Comandante-Geral da Corporação deverá encaminhá- lo ao Governador do Estado do Piauí, após avaliação pela Comissão de Promoção de Praças e com o parecer jurídico da Procuradoria-Geral do Estado do Piauí.
+**§ 2º** Recebido o recurso, o Comandante-Geral da Corporação deverá encaminhá-lo ao Governador do Estado do Piauí, após avaliação pela Comissão de Promoção de Praças e com o parecer jurídico da Procuradoria-Geral do Estado do Piauí.
 
 **§ 3º** O recurso referente à composição de Quadro de Acesso e a promoção deverá ser solucionado no prazo de 60 (sessenta) dias, contados a partir da data de seu recebimento.
 

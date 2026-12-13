@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.208 dz 7 de DEZEMBRO de 19 59 Orçamento do Estado para o exercício financeiro de 1960.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - O Orçamento Geral do Estado para o exercício fi- nanceiro de 1960, discriminado pelos Anexos integrantes desta Lei, estime a RECEITA em Cr$ 1.063.183.600,00 (hum bilhão, sessenta três milhões, cento e oitenta e três mil e seiscentos cruzeiros) e fixa a DESPESA em Cr$ 1.042.149.998,00 (hum bilhão, quarenta e dois milhões, cento e quarenta e nove mil e novecentos e noventa e oito cruzeiros).
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - O Orçamento Geral do Estado para o exercício financeiro de 1960, discriminado pelos Anexos integrantes desta Lei, estime a RECEITA em Cr$ 1.063.183.600,00 (hum bilhão, sessenta três milhões, cento e oitenta e três mil e seiscentos cruzeiros) e fixa a DESPESA em Cr$ 1.042.149.998,00 (hum bilhão, quarenta e dois milhões, cento e quarenta e nove mil e novecentos e noventa e oito cruzeiros).
 
 **Art. 2º** - A Receita será realizada mediante arrecadação dos tributos e outras contribuições ordinárias e extraordinárias, na forma das Legislações em vigor e das especificações constantes do respectivo Anexo, de acôrdo com o seguinte desdobramento: 1 - RECEITA ORDINÁRIA Renda Tributária ... C$ 1.028.650.000,00 Renda Patrimonial .. 2.144.000,00 Renda Industrial ... 15.850.000,00 Rendas Diversas .... 4.000.000,00 1.050.644000,00 2 - RECEITA EXTRAORDINÁRIA 12.539600,00 Total da Receita.. 1.063.183600,00
 

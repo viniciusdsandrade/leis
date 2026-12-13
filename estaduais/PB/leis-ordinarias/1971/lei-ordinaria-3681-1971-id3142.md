@@ -21,7 +21,7 @@ LEI N.° 3.681, , de 20 de dezembro Reconhece de utilidade pública a Sociedade 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade publica a So- ciedade de Proteção à Lateridade e à Infância, mantenedora da Mater nidade "Silva Lariz" da cidade de Catolé do Rocha, nêste Estado.
+**Art. 1º** - Fica reconhecida de utilidade publica a Sociedade de Proteção à Lateridade e à Infância, mantenedora da Mater nidade "Silva Lariz" da cidade de Catolé do Rocha, nêste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 20 de dezembro de 1971; 83ª da Proclamação da República.
 

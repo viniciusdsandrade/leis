@@ -19,10 +19,10 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
 LEI N° 243, DE 3 DE DEZEMBRO DE 1948 Manda contar pelo dobro, pari efeito de aposentadoria, o tempo serviço noturno dos funcionarios da In prensa Oficial.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Para efeito de aposentadoria, conta- se pelo dôbro o tempo de serviço noturno prestado pelos fun- cionarios da Imprensa Oficial.
+**Art. 18** - Para efeito de aposentadoria, conta-se pelo dôbro o tempo de serviço noturno prestado pelos funcionarios da Imprensa Oficial.
 
-**Art. 28** - Revogam-se as disposições em contra- rio. Paço da Assembléia Legislativa do Estado da Pa- raíba, em 3 de Dezembro de 1948. tarie didiurbant, Jeat Guilherme Franz Clavistzenabrah
+**Art. 28** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 3 de Dezembro de 1948. tarie didiurbant, Jeat Guilherme Franz Clavistzenabrah
 
-LICADA no DIário Oficial do dia 7 de imo corrente. BECRETARIA DA ASCIDIOTA LEGISLA- TIVA de dezembro de 1948. I300TTO-
+LICADA no DIário Oficial do dia 7 de imo corrente. BECRETARIA DA ASCIDIOTA LEGISLATIVA de dezembro de 1948. I300TTO-

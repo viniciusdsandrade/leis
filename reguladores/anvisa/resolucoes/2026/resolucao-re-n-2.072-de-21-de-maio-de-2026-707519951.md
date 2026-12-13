@@ -342,7 +342,7 @@ CATETER DE DILATAÇÃO POR BALÃO STERLING
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0427462258
 
-V-14 CONTROLWIRE® GUIDEWIRE - FIO-GUIA COM REVESTIMENTO HIDROFÍLICO
+V-14™ CONTROLWIRE® GUIDEWIRE - FIO-GUIA COM REVESTIMENTO HIDROFÍLICO
 
 25351.051080/2012-30 / 10341350682
 
@@ -360,7 +360,7 @@ Injection Gold Probe - Cateter para Eletro-Hemostasia Bipolar
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0400392267
 
-GOLD PROBE
+GOLD PROBE™
 
 25351.048317/2004-18 / 10341350350
 
@@ -668,7 +668,7 @@ Fios, Arcos e Molas - CrNi
 
 ECOMED COMERCIO DE PRODUTOS MEDICOS LTDA / 29.992.682/0001-48
 
-Capa Protetora Envision
+Capa Protetora Envision™
 
 25351.299764/2019-10 / 10337850132
 
@@ -920,7 +920,7 @@ Tubo de Oxigênio
 
 Intermedic Technology Importação e Exportação Ltda / 01.390.500/0001-40
 
-Instrumentais para Discectomia Lateral MD-Vue
+Instrumentais para Discectomia Lateral MD-Vue™
 
 25351.006424/2024-12 / 80094170110
 

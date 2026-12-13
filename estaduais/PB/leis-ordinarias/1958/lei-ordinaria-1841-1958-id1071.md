@@ -21,7 +21,7 @@ LEI N. 1.841, de 26 de de 19 58 agosto Abre crédito especial para o fim que esp
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto, pela Secretaria da Viação e Obras Públicas, o crédito especial até a importância de € 600.000,00 (seis- centos mil cruzciros), destinado ¿ construção de um prédio para insta lação de um Posto de Higiene na cidade de Pirpirituba.
+**Art. 18** - Fica aberto, pela Secretaria da Viação e Obras Públicas, o crédito especial até a importância de € 600.000,00 (seiscentos mil cruzciros), destinado ¿ construção de um prédio para insta lação de um Posto de Higiene na cidade de Pirpirituba.
 
 **Art. 21** - Esta Lei entrará en vigor na data de sua publi cação, revogadas as disposições en contrario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 26 de agosto de 1958, 70º da Proclamação da República. - Fedoisa
 

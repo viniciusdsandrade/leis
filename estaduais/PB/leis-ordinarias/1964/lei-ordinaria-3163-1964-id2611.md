@@ -21,7 +21,7 @@ LEI N. 3.163 de 19 ó4 , de 23 de Transforma cargo de carreira em cargo isolado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica transformado, no Quadro Permanente do Esta do, um (1) cargo do nível F-6, da carreira de Estatístico Auxiliar, atualmente va- go, em um (1) cargo de Assistente de Estatística, isolado, de provimento efetivo, b tado no Departamento Estadual de Estatística e classificado no nível F-18, com as atribuições a serem definidas por Decreto do Poder Executivo.
+**Art. 1º** - Fica transformado, no Quadro Permanente do Esta do, um (1) cargo do nível F-6, da carreira de Estatístico Auxiliar, atualmente vago, em um (1) cargo de Assistente de Estatística, isolado, de provimento efetivo, b tado no Departamento Estadual de Estatística e classificado no nível F-18, com as atribuições a serem definidas por Decreto do Poder Executivo.
 
 **Art. 2º** - O cargo de Assistente de Estatística, de que trata o artigo precedente, será provido, a juizo do Governador do Estado, por ocupante da carreira de Estatístico Auxiliar, de preferência entre portadores de curso de especialização ou estágio de aperfeiçoamento na matéria.
 

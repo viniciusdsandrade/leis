@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 81 , de 23 de
 
-LEI N.° 4.292 outubro Reconhece de utilidade pú blica a Sociedade Esportiva Palmei- ras, com sede em João Pessoa e dá outras providências.
+LEI N.° 4.292 outubro Reconhece de utilidade pú blica a Sociedade Esportiva Palmeiras, com sede em João Pessoa e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade pública a So- ciedade Esportiva Palmeiras, com sede em João Pessoa.
+**Art. 1°** - Fica reconhecida de utilidade pública a Sociedade Esportiva Palmeiras, com sede em João Pessoa.
 
 Art. 2ª - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 23 de outubro de 1981; 93° da Proclamação da República. SareinisM ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.portofeliz.sp.leg.br/norma/9147"
 fonte_texto: "https://sapl.portofeliz.sp.leg.br/media/sapl/public/normajuridica/1990/9147/lei_organica_municipal_1990.pdf"
 sha256_fonte: "cf3bffc319cb31b73a20082826371af3f272e3c687ad77a2db81eb82ddbcfe80"
-sha256_texto: "a7111851f68dc8d1879e5242520fc09a6e9059679d60b39848643d929b84fc05"
+sha256_texto: "791ae8538c185b50319e838e891d961f9c129a8f576ccdc37af5dd723c1cff9a"
 baixado_em: "2026-10-15"
 ---
 
@@ -69,7 +69,7 @@ XVIII - Adquirir bens, inclusive mediante desapropriação;
 
 XIX - Regular a disposição, o traçado e as demais condições dos bens públicos de uso
 
-XX - Regulamentar a utilização dos logradouros públicos e, especialmente no perímetro ur- bano, determinar o itinerário e os pontos de parada dos transportes coletivos;
+XX - Regulamentar a utilização dos logradouros públicos e, especialmente no perímetro urbano, determinar o itinerário e os pontos de parada dos transportes coletivos;
 
 XXI - Fixar os locais de estacionamento de táxis e demais veiculos; serviços de transporte coletivo e de taxi,
 
@@ -85,7 +85,7 @@ c) - transportes coletivos estritamente municipais;
 
 d) - iluminação pública;
 
-XLVI - Assegurar a expedição de certidões requeridas às repartições administrativas munici- pais, para defesa de direitos e esclarecimento de situações, estabelecendo os prazos de atendimento;
+XLVI - Assegurar a expedição de certidões requeridas às repartições administrativas municipais, para defesa de direitos e esclarecimento de situações, estabelecendo os prazos de atendimento;
 
 XLVII - Dispor sobre serviços públicos em geral, regulamentando-os inclusive os de caráter estabelecendo os ou de uso coletivo: como os de água, gás, luz e energia elétrica, respectivos processos de instalação, distribuição e consumo no Municipio.
 
@@ -107,11 +107,11 @@ VII - Preservar as florestas, a fauna e a flora;
 
 VIII - Fomentar a produção agropecuária e organizar o abastecimento alimentar;
 
-IX - Promover programas de construção de moradias e a melhoria das condições habitacio- nais e de saneamento básico;
+IX - Promover programas de construção de moradias e a melhoria das condições habitacionais e de saneamento básico;
 
-X - Combater as causas da pobreza e os fatores de marginalização, promovendo a integra- ção social dos setores desfavorecidos;
+X - Combater as causas da pobreza e os fatores de marginalização, promovendo a integração social dos setores desfavorecidos;
 
-XI - Registrar, acompanhar e fiscalizar as concessões ou direitos de pesquisa e explora- ção de recursos hidricos e minerais em seu território;
+XI - Registrar, acompanhar e fiscalizar as concessões ou direitos de pesquisa e exploração de recursos hidricos e minerais em seu território;
 
 XII - Estabelecer e implantar a política de educação para a segurança do trânsito;
 
@@ -119,7 +119,7 @@ XIII - Fiscalizar, nos locais de venda direta ao consumidor;
 
 ##### SEÇÃO III DA COMPETÊNCIA SUPLEMENTAR ARTIGO 89 - Ao Município compete suplementar a legislação federal e a estadual no que couber e naquilo que disser respeito ao seu peculiar interesse.
 
-Parágrafo único: A competência prevista neste artigo será exercida em relação às legis- lações federal e estadual no que digam respeito ao peculiar interesse municipal, visando a adapta- las à realidade local.
+Parágrafo único: A competência prevista neste artigo será exercida em relação às legislações federal e estadual no que digam respeito ao peculiar interesse municipal, visando a adapta- las à realidade local.
 
 XXIIl - Fixar e sinalizar as zonas de silêncio e de trânsito e tráfego em condições
 
@@ -133,9 +133,9 @@ XXVII - Prover sobre a limpeza das vias e logradouros públicos, remoção e des
 
 XXVIII - Ordenar as atividades urbanas, fixando condições e horários para funcionamento de estabelecimentos industriais, comerciais e de serviços, observadas as federais pertinentes:
 
-XXIX - Dispor sobre os serviços funerários e de cemitérios, encarregando-se da administra- ção daqueles que forem públicos e fiscalizando os pertencentes a entidades privadas;
+XXIX - Dispor sobre os serviços funerários e de cemitérios, encarregando-se da administração daqueles que forem públicos e fiscalizando os pertencentes a entidades privadas;
 
-XXX - Regulamentar, licenciar, permitir, autorizar e fiscalizar a afixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propagan- da, nos locais sujeitos ao poder de polícia municipal;
+XXX - Regulamentar, licenciar, permitir, autorizar e fiscalizar a afixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
 XXXI - Prestar assistência nas emergências médico-hospitalares de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
@@ -143,7 +143,7 @@ XXXII - Organizar e manter os serviços de fiscalização necessários ao exerc�
 
 XXXIII - Fiscalizar, nos locais de vendas, pesos, medidas e condições sanitárias dos gêneros alimenticios;
 
-XXXIV - Dispor sobre o depósito e venda de animais, exceto selvagem e mercadorias apreendi- dos em decorrência de transgressão da legislação municipal;
+XXXIV - Dispor sobre o depósito e venda de animais, exceto selvagem e mercadorias apreendidos em decorrência de transgressão da legislação municipal;
 
 XXXV - Dispor sobre registro, vacinação e captura de animais, com a finalidade precipua de erradicar as moléstias de que possam ser portadores ou transmissores;
 
@@ -155,19 +155,19 @@ XXXVIII - Promover a proteção do patrimônio histórico-cultural local, observ
 
 XXXIX - Elaborar e executar a política de desenvolvimento urbano com o objetivo de ordenar as funções sociais das áreas habitadas do município e garantir o bem estar de
 
-XL - Exigir, na forma da lei, para a execução de obras atividades, ou o exercicio de potencialmente causadoras de degradação do meio ambiente, estudo prévio dos respec- tivos impactos ambientais;
+XL - Exigir, na forma da lei, para a execução de obras atividades, ou o exercicio de potencialmente causadoras de degradação do meio ambiente, estudo prévio dos respectivos impactos ambientais;
 
-XLI - Exigir do proprietário do solo urbano não edificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento, na forma do plano diretor, sob pena, suces- sivamente, de parcelamento ou edificação compulsórios, imposto sobre a propriedade urbana progressiva no tempo e desapropriação com pagamento mediante títulos da divi- da pública municipal, com prazo de resgate até 10 anos, em parcelas anuais e suces- sivas, assegurados o valor real da indenização e os juros legais;
+XLI - Exigir do proprietário do solo urbano não edificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento, na forma do plano diretor, sob pena, sucessivamente, de parcelamento ou edificação compulsórios, imposto sobre a propriedade urbana progressiva no tempo e desapropriação com pagamento mediante títulos da divida pública municipal, com prazo de resgate até 10 anos, em parcelas anuais e sucessivas, assegurados o valor real da indenização e os juros legais;
 
 XLII - Constituir a Guarda Municipal destinada à proteção de seus bens, serviços e instala-
 
 XLIIl - Planejar e promover a defesa permanente contra as calamidades públicas;
 
-XLIV - Legislar sobre a licitação e contratação em todas as modalidades, para administração pública municipal, direta e indiretamente, inclusive as fundações públicas munici- pais e em empresas sob seu controle, respeitadas as normas gerais da legislação
+XLIV - Legislar sobre a licitação e contratação em todas as modalidades, para administração pública municipal, direta e indiretamente, inclusive as fundações públicas municipais e em empresas sob seu controle, respeitadas as normas gerais da legislação
 
 XLIll - Planejar e promover a defesa permanente contra as calamidades públicas;
 
-XLIV - Legislar sobre a licitação e contratação em todas as modalidades, para administração pública municipal, direta e indiretamente, inclusive as fundações públicas munici- pais e em empresas sob seu controle, respeitadas as normas gerais da legislação fe-
+XLIV - Legislar sobre a licitação e contratação em todas as modalidades, para administração pública municipal, direta e indiretamente, inclusive as fundações públicas municipais e em empresas sob seu controle, respeitadas as normas gerais da legislação fe-
 
 CAPITULO III DAS VEDAÇÕES ARTIGO 99 - Ao Municipio é vedado:
 
@@ -261,7 +261,7 @@ IV - Pela Comissão Representativa da Câmara, conforme previsto no ARTIGO 22, d
 
 SEÇÃO II DO FUNCIONAMENTO DA CÂMARA 18 - A Câmara reunir-se-á em sessão solene no dia 19 de janeiro, às 10 horas, no primeiro ano da legislatura, para a posse de seus membros, do Prefeito e do Vice-Prefeito e eleição da Mesa, independentemente de número e sob a Presidência do Vereador mais votado dentre os presentes. Parágrafo 19 - O Vereador que não tomar posse na sessão prevista no parágrafo deverá fazê-lo dentro do prazo de justo, aceito pela maioria absoluta dos membros da Câmara. Parágrafo 29 - Imediatamente após a posse, os Vereadores reunir-se-ão sob a presidência do mais votado dentre os presentes e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da mesa, que serão automaticamente empossados. Parágrafo 3º - Inexistindo número legal, o Vereador mais votado dentre os presentes permanecerá na presidência e convocará sessões diárias, até que seja eleita a Mesa. Parágrafo 49 - A eleição da Mesa da Câmara, para o segundo biênio, far-se-á na última sessão ordinária do segundo ano de cada legislatura, cuja posse dar-se-á no dia 10 de janeiro do 29 biênio. Parágrafo 59 - No ato da posse os vereadores deverão desimcompatibizar-se e, na mesma ocasião, bem como ao término do mandato, deverão fazer declaração de seus bens, as quais ficarão arquivadas na Câmara, constando das respectivas atas o seu resumo. ARTIGO 19 - O mandato da Mesa será de dois anos, vedada a reccndução para o mesmo cargo na eleição imediatamente subsequente.
 
-SEÇÃO III DA MESA E DAS COMISSÕES ARTIGO 20 - A Mesa da Câmara se compõe do Presidente, do Vice-Presidente, do Primeiro e Segundo Secretários, os quais se substituirão nessa ordem. Parágrafo 1° - Na ausência dos membros da Mesa o Vereador mais idoso assumirá a Presi- dência. Parágrafo 29 - Qualquer componente da Mesa poderá ser destituido da mesma, pelo voto de dois terços (2/3) dos membros da Câmara, quando faltoso, omisso ou ineficiente no desempenho de suas atribuições regimentais, elegendose outro Vereador para a complementação do mandato. ARTIGO 21 - A Câmara terá conissões permanentes e especiais. Parágrafo 10 - Às comissões permanentes em razão da matéria de sua competência, cabe:
+SEÇÃO III DA MESA E DAS COMISSÕES ARTIGO 20 - A Mesa da Câmara se compõe do Presidente, do Vice-Presidente, do Primeiro e Segundo Secretários, os quais se substituirão nessa ordem. Parágrafo 1° - Na ausência dos membros da Mesa o Vereador mais idoso assumirá a Presidência. Parágrafo 29 - Qualquer componente da Mesa poderá ser destituido da mesma, pelo voto de dois terços (2/3) dos membros da Câmara, quando faltoso, omisso ou ineficiente no desempenho de suas atribuições regimentais, elegendose outro Vereador para a complementação do mandato. ARTIGO 21 - A Câmara terá conissões permanentes e especiais. Parágrafo 10 - Às comissões permanentes em razão da matéria de sua competência, cabe:
 
 I - Realizar audiências públicas com entidades da sociedade civil, Diretores equivalentes, os Secretários Municipais para prestar informações sobre assuntos inerentes a suas atribuições;
 
@@ -501,7 +501,7 @@ ARTIGO 46 - A matéria constante de projeto de lei rejeitado somente poderá con
 
 **Parágrafo único** - Nos casos de projeto de Resolução e de projeto de decreto legislativo, considerar-se-á encerrada com a votação final a elaboração da Norma Jurídica, que será promulgada pelo Presidente da Câmara.
 
-SEÇÃO VII DA FISCALIZAÇÃO CONTÂBIL, FINANCEIRA E ORÇAMENTARIA ARTIGO 50 - A fiscalização contábil, orçamentária do Municipio será financeira e Câmara Municipal, mediante controle externo, e pelos sistemas de controle interno do exercida pela Executivo, instituídos em Lei. Parágrafo 19 - O controle externo da Câmara será exercido com o auxilio do Tribunal de Contas do Estado ou órgão Estadual a que for atribuida essa incumbência, e compreenderá a apreciação das contas do Prefeito e da Mesa da Câmara, o acompanhamento das atividades financeiras e orçamentárias do Município, o desempenho das funções de auditoria financeira e orçamentária, bem como o julgamento das contas dos administradores e demais responsáveis por bens e valores públicos Parágrafo 20 - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, julgadas pela Câmara dentro de 60 (sessenta) dias após o recebimento do parecer prévio de Tribunal de Contas ou órgão Estadual a que for atribuída essa incumbência, excluindo-se o recesso parlamen- tar, considerando-se julgadas nos termos das conclusões desse parecer, senão houver deliberação dentro desse prazo. Parágrafo 3° - Somente por decisão de dois terços dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas do Estado ou órgão Estadual incumbido dessa missão. Parágrafo 40 - As contas relativas à aplicação dos recursos transferidos pela União e da Legislação Federal e Estadual em vigor, podendo o Municipio Estado serão prestadas na forma suplementar essas contas, sem prejuízo de sua inclusão na prestação anual de contas ARTIGO S1 - O Executivo manterá sistema de controle interno a fim de
+SEÇÃO VII DA FISCALIZAÇÃO CONTÂBIL, FINANCEIRA E ORÇAMENTARIA ARTIGO 50 - A fiscalização contábil, orçamentária do Municipio será financeira e Câmara Municipal, mediante controle externo, e pelos sistemas de controle interno do exercida pela Executivo, instituídos em Lei. Parágrafo 19 - O controle externo da Câmara será exercido com o auxilio do Tribunal de Contas do Estado ou órgão Estadual a que for atribuida essa incumbência, e compreenderá a apreciação das contas do Prefeito e da Mesa da Câmara, o acompanhamento das atividades financeiras e orçamentárias do Município, o desempenho das funções de auditoria financeira e orçamentária, bem como o julgamento das contas dos administradores e demais responsáveis por bens e valores públicos Parágrafo 20 - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, julgadas pela Câmara dentro de 60 (sessenta) dias após o recebimento do parecer prévio de Tribunal de Contas ou órgão Estadual a que for atribuída essa incumbência, excluindo-se o recesso parlamentar, considerando-se julgadas nos termos das conclusões desse parecer, senão houver deliberação dentro desse prazo. Parágrafo 3° - Somente por decisão de dois terços dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas do Estado ou órgão Estadual incumbido dessa missão. Parágrafo 40 - As contas relativas à aplicação dos recursos transferidos pela União e da Legislação Federal e Estadual em vigor, podendo o Municipio Estado serão prestadas na forma suplementar essas contas, sem prejuízo de sua inclusão na prestação anual de contas ARTIGO S1 - O Executivo manterá sistema de controle interno a fim de
 
 I - criar condições indispensáveis para assegurar eficácia ao controle externo e regularidade à realização da receita e despesa.
 
@@ -1019,7 +1019,7 @@ VIl - proteger a fauna e a flora, vedadas na forma da lei, as práticas que exti
 
 I - adotar medidas para assegurar a celeridade na tramitação e solução dos expedientes administrativos, punindo, disciplinarmente, nos termos da lei, os servidores faltosos;
 
-Il - facilitar, no interesse educacional do povo, a difusão de jornais e outras obrigações periódicas, assim como as transmissões pelo rádio e pela televisão; ARTIGO 161 - é lícito a qualquer cidadão obter informações e certidões sobre assuntos referentes à administração municipal. ARTIGO 162 - Qualquer cidadão será parte legítima para pleitear a declaração de nulida- de ou anulação dos atos ao patrimônio municipal. ARTIGO 163 - O Município não poderá dar nome de pessoas vivas a bens e serviços publicos de qualquer natureza. secular, e serão terão sempre caráter ARTIGO 164 - Os cemitérios no Municipio, administrados pela autoridade municipal, sendo permitido a todas as confissões religiósas praticar neles os seus ritos.
+Il - facilitar, no interesse educacional do povo, a difusão de jornais e outras obrigações periódicas, assim como as transmissões pelo rádio e pela televisão; ARTIGO 161 - é lícito a qualquer cidadão obter informações e certidões sobre assuntos referentes à administração municipal. ARTIGO 162 - Qualquer cidadão será parte legítima para pleitear a declaração de nulidade ou anulação dos atos ao patrimônio municipal. ARTIGO 163 - O Município não poderá dar nome de pessoas vivas a bens e serviços publicos de qualquer natureza. secular, e serão terão sempre caráter ARTIGO 164 - Os cemitérios no Municipio, administrados pela autoridade municipal, sendo permitido a todas as confissões religiósas praticar neles os seus ritos.
 
 **Parágrafo único** - As associações religiosas e empresas particulares poderão, na forma da lei, manter cemitérios próprios, fiscalizados, porém, pelo Municipio. ARTIGO 165 - Até a entrada em vigor da Lei Complementar Federal, o projeto do Plano plurianual para vigência até o final do mandato em curso do Prefeito, e o projeto de Lei Orçamentária anual, serão encaminhados à Câmara até quatro meses antes do encerramento do exercício financeiro e devolvidos para sanção até o encerramento da sessão legislativa. ARTIGO 166 - Esta Lei Orgânica, aprovada e assinada pelos integrantes da Câmara Municipal, será promulgada pela Mesa e entrará em vigor na data de sua promulgação, revogadas as disposições em contrário. CAMARA MUNICIPAL DE PORTO FELIZ, 15 DE JANEIRO DE 1990. GRUPO DE TRABALHO: - V E R E A D O R E S Sando Madurari Rogado. Leonardo Marchesoni Rogado bakulartu lo de Oliyeira Eliete Lisboa Marteli Paulo Roberto Guerini Jecel Campos
 

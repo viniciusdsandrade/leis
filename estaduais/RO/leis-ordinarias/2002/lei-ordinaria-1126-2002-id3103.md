@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1126, DE 26 NOVEMBRO DE 2002 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- jeto de Lei que "Impede que concessionária de serviços públicos interrompa o fornecimento do bem ou do serviço sem aviso prévio ao consumidor". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1126, DE 26 NOVEMBRO DE 2002 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Impede que concessionária de serviços públicos interrompa o fornecimento do bem ou do serviço sem aviso prévio ao consumidor". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica vedado às empresas concessionárias de serviços públicos interromper a prestação dos serviços ou o fornecimento de bens, por qualquer motivo, sem aviso prévio por escrito ao consumidor, com 5 (cinco) dias de antecedência.
 
-**§ 1º** O não cumprimento do disposto no caput deste artigo implicará na imediata retomada da pres- tação do serviço ou fornecimento do bem, bem como no pagamento de multa de 1.000 UFIR a 10.000 OFIR. •§ 2º Na fixação da multa referida no parágrafo anterior serão levadas em consideração como cir- cunstâncias agravantes, ser o infrator reincidente, trazer a infração conseqüências danosas à saúde ou à segurança do consumidor, deixar o infrator, tendo conhecimento do ato lesivo, de tomar as providências para evitá-lo, ter o infrator agido com dolo ou má-fé.
+**§ 1º** O não cumprimento do disposto no caput deste artigo implicará na imediata retomada da prestação do serviço ou fornecimento do bem, bem como no pagamento de multa de 1.000 UFIR a 10.000 OFIR. •§ 2º Na fixação da multa referida no parágrafo anterior serão levadas em consideração como circunstâncias agravantes, ser o infrator reincidente, trazer a infração conseqüências danosas à saúde ou à segurança do consumidor, deixar o infrator, tendo conhecimento do ato lesivo, de tomar as providências para evitá-lo, ter o infrator agido com dolo ou má-fé.
 
-**§ 3º** A multa referida no § 1º deste artigo será aplicada pelos órgãos de proteção e defesa do con- sumidor, mediante provocação do interessado, respeitado o procedimento legal, e será distribuída na for- ma prevista nos artigos 24 a 27 do Decreto Federal n° 861/93.
+**§ 3º** A multa referida no § 1º deste artigo será aplicada pelos órgãos de proteção e defesa do consumidor, mediante provocação do interessado, respeitado o procedimento legal, e será distribuída na forma prevista nos artigos 24 a 27 do Decreto Federal n° 861/93.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 26 de novembro de 2002 Deputado Natanael Silva Presidente
 

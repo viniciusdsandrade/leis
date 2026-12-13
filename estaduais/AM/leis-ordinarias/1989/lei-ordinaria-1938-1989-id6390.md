@@ -37,17 +37,17 @@ V - Grupo Ocupacional é o conjunto de categorias funcionais, segundo a correla�
 
 **Art. 4º** - Os padrões de vencimentos fixados no Anexo II da presente Lei serão reajustados automaticamente, a partir da base inicial, de acordo com o menor salário pago pelo Governo do Estado, à data da publicação desta Lei, respeitados os percentuais de diferença estabelecidos entre as progressões horizontais e verticais.
 
-Parágrafo Único - Enquanto o servidor não atender os requi-sitos exigidos para o seu enquadramento no Plano de Cargos e Salários, aqui estabelecido, terá seu vencimento ou salário pago de acordo com os padrões anteriores.
+Parágrafo Único - Enquanto o servidor não atender os requisitos exigidos para o seu enquadramento no Plano de Cargos e Salários, aqui estabelecido, terá seu vencimento ou salário pago de acordo com os padrões anteriores.
 
 **Art. 5º** - Os cargos do Quadro de Pessoal da Secretaria de Estado da Saúde - SESAU serão preenchidos mediante Concurso Público e Concurso Interno.
 
-**§ 1º** - Os funcionários que, até a data da instalação da Assembléia Estadual Constituinte, foram admitidos sem observância do dis-posto no CAPUT deste Art. submeter-se-ão a Concurso Interno na forma esta-belecida no Art. 3º do Ato das Disposições Constitucionais Transitórias, da Constituição Estadual.
+**§ 1º** - Os funcionários que, até a data da instalação da Assembléia Estadual Constituinte, foram admitidos sem observância do disposto no CAPUT deste Art. submeter-se-ão a Concurso Interno na forma estabelecida no Art. 3º do Ato das Disposições Constitucionais Transitórias, da Constituição Estadual.
 
-**§ 2º** - A fim de assegurar a Ascensão Funcional previs-ta no Estatuto dos Servidores Públicos Civis do Estado do Amazonas, após o enquadramento resultante da presente Lei, a SESAU promoverá sempre antecedendo ao Concurso Público, Concurso Interno.
+**§ 2º** - A fim de assegurar a Ascensão Funcional prevista no Estatuto dos Servidores Públicos Civis do Estado do Amazonas, após o enquadramento resultante da presente Lei, a SESAU promoverá sempre antecedendo ao Concurso Público, Concurso Interno.
 
 **Art. 6º** - O Poder Executivo disporá por Decreto o quadro de lotação de todos os órgãos integrantes da estrutura organizacional da SESAU, obedecendo o limite global de vagas do Anexo I, desta Lei.
 
-**Art. 7º** - Serão extintos os cargos previstos no quadro de lotação dos órgãos integrantes da estrutura organizacional da SESAU, relativos ao pessoal que for absorvido pela Administração Municipal, quando da implanta-ção do
+**Art. 7º** - Serão extintos os cargos previstos no quadro de lotação dos órgãos integrantes da estrutura organizacional da SESAU, relativos ao pessoal que for absorvido pela Administração Municipal, quando da implantação do
 
 sistema de municipalização dos serviços e ações de saúde previsto no inciso V do Art. 183 da Constituição Estadual.
 
@@ -55,7 +55,7 @@ sistema de municipalização dos serviços e ações de saúde previsto no incis
 
 **Art. 9º** - O Poder Executivo constituirá Comissão Especial de Enquadramento para implantação do presente Plano de Cargos e Salários e baixará atos complementares a execução desta Lei.
 
-**Art. 10** - O Poder Executivo promoverá o enquadramento dos servidores aposentados da Secretaria de Estado da Saúde, de modo a assegurar os direitos a eles atribuídos no inciso XXI do Art. 109 da Constituição Esta-dual.
+**Art. 10** - O Poder Executivo promoverá o enquadramento dos servidores aposentados da Secretaria de Estado da Saúde, de modo a assegurar os direitos a eles atribuídos no inciso XXI do Art. 109 da Constituição Estadual.
 
 **Art. 11** - Os servidores efetivos e os servidores públicos civis, sob qualquer regime jurídico, amparados pelo Art. 19 do Ato das Disposições Constitucionais Transitórias da Constituição Federal, serão enquadrados nas categorias do Anexo I, obedecidos os seguintes critérios:
 
@@ -67,7 +67,7 @@ III - Na classe "A" os admitidos de 06.10.83 a 10 anos de serviço.
 
 **§ 1º** - O enquadramento previsto neste Art. precederá a nomeação dos classificados nos Concursos Público e Interno.
 
-**§ 2º** - Para classificação na referência de cada clas-se, adotar-se-á o critério de 02 (dois) anos completos de serviço prestado à SESAU, apurados até a data da publicação da presente Lei.
+**§ 2º** - Para classificação na referência de cada classe, adotar-se-á o critério de 02 (dois) anos completos de serviço prestado à SESAU, apurados até a data da publicação da presente Lei.
 
 **§ 3º** - Ocorrendo maior número de servidores que de vagas em cada classe, serão obedecidos, sucessivamente, os seguintes critérios:
 
@@ -85,11 +85,11 @@ V- Idade cronológica - com preferência ao servidor mais idoso.
 
 Parágrafo Único - Na hipótese da preferência do servidor pelo regime da C. L. T., criar-se-á um Quadro Suplementar, cujas vagas serão extintas à medida que vagarem.
 
-**Art. 13º** - O enquadramento dar-se-á segundo os valores pa-drões de vencimentos estabelecidos no Anexo II.
+**Art. 13º** - O enquadramento dar-se-á segundo os valores padrões de vencimentos estabelecidos no Anexo II.
 
-Parágrafo Único - Na hipótese do valor do vencimento ou salá-rio ser inferior ao fixado no valor padrão de vencimento, o funcionário será enquadrado no padrão imediatamente superior, obedecidos, rigorosamente, os cri-térios do Manual de Cargos.
+Parágrafo Único - Na hipótese do valor do vencimento ou salário ser inferior ao fixado no valor padrão de vencimento, o funcionário será enquadrado no padrão imediatamente superior, obedecidos, rigorosamente, os critérios do Manual de Cargos.
 
-**Art. 14** - O funcionário que se julgar prejudicado, em fun-ção do seu enquadramento, terá assegurado o direito de recorrer, no prazo de 15 (quinze) dias, contados da data da publicação do ato de enquadramento, por expediente dirigido ao Governador do Estado que, em igual prazo, decidirá, ouvida a Comissão de Enquadramento.
+**Art. 14** - O funcionário que se julgar prejudicado, em função do seu enquadramento, terá assegurado o direito de recorrer, no prazo de 15 (quinze) dias, contados da data da publicação do ato de enquadramento, por expediente dirigido ao Governador do Estado que, em igual prazo, decidirá, ouvida a Comissão de Enquadramento.
 
 Parágrafo Único - Esgotado o prazo do recurso estabelecido no CAPUT deste Art., sem que o interessado tenha manifestado o seu direito, considerar-se-á, em relação a ele, o enquadramento como definitivo.
 
@@ -99,7 +99,7 @@ dezembro de 1988.
 
 **Art. 16** - Ficam mantidas as Gratificações:
 
-I - Localidade, instituída pelo Art. 13 da Lei de nº 3.121, de 28 de dezembro de 1978, alterada pelo Art. 2º da Lei nº 1.363, de 27 de dezembro de 1979, estendida pelo Art. 13 da Lei nº 1.821, de 11 de de-zembro de 1987, aos servidores lotados no interior e regulamentada pelo Decreto nºs 12.363, de 21 de setembro de 1989.
+I - Localidade, instituída pelo Art. 13 da Lei de nº 3.121, de 28 de dezembro de 1978, alterada pelo Art. 2º da Lei nº 1.363, de 27 de dezembro de 1979, estendida pelo Art. 13 da Lei nº 1.821, de 11 de dezembro de 1987, aos servidores lotados no interior e regulamentada pelo Decreto nºs 12.363, de 21 de setembro de 1989.
 
 II - Risco de Vida, instituída através do Decreto ns 1.912, de 16 de maio de 1985.
 
@@ -109,7 +109,7 @@ Parágrafo Único - A gratificação será calculada com base nos percentuais de
 
 **Art. 18** - As despesas decorrentes desta Lei correrão à conta dos recursos orçamentários próprios para o exercício financeiro de 1990.
 
-**Art. 19** - Os efeitos financeiros decorrentes da implantação do Plano de Cargos e Salários passarão a vigorar a partir de 1º de janei-ro de 1990.
+**Art. 19** - Os efeitos financeiros decorrentes da implantação do Plano de Cargos e Salários passarão a vigorar a partir de 1º de janeiro de 1990.
 
 **Art. 20** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 

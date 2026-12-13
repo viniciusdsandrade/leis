@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica o Poder Decutivo autorizado a abrir, no corrente excrcício, o crédito nocessário ao pagamento do encargo e levado no artico anterior.
 
-**Art. 3º** - Esta lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parafba, em João Pes- soa, 24 de outubro de 1961; 72º da Ppoclamação da República.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parafba, em João Pessoa, 24 de outubro de 1961; 72º da Ppoclamação da República.
 
 PLi EN me6!

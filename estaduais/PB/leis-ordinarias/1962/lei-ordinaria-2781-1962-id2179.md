@@ -21,7 +21,7 @@ LEI N.° 2.781 , de 31 de de 1962 janeiro Autoriza o Govêrno do Estado conceder
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conceder un auxilio até Cr$ 100.000,00 (cen mil cruzeiros), pe- la Secretaria de Educaçao e Cultura, à "Juventude Teatral, de Cruz das Armas, de João Pessoa".
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder un auxilio até Cr$ 100.000,00 (cen mil cruzeiros), pela Secretaria de Educaçao e Cultura, à "Juventude Teatral, de Cruz das Armas, de João Pessoa".
 
 **Art. 2º** - O presente auxílio se destinará à construção, em terreno anexo à Igreja Sao José, medindo 28 x 13 de um prédio para o funcionamento do teatro da Juventude de Cruz das Armas.
 

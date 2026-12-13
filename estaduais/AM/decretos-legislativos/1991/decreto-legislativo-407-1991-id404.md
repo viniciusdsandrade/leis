@@ -23,11 +23,11 @@ CONCEDE licença ao Deputado RONALDO TIRADENTES para ausentar-se do País no per
 
 Texto:
 
-A MESA. DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ES TADO DO AMAZONAS, na forma do que estabelece a alínea "i", do inciso I, do artigo 12, da Resolução Legisla-tiva nº 103, de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que o presente virem que promulgo o seguinte
+A MESA. DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ES TADO DO AMAZONAS, na forma do que estabelece a alínea "i", do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que o presente virem que promulgo o seguinte
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** - fica concedida licença ao Deputado RONALDO TIRADENTES, para ausentar-se do País, no perío-do de 25 a 31 de outubro do corrente ano, com destino a Ciudad Del Leste no Paraguai.
+**Art. 1º** - fica concedida licença ao Deputado RONALDO TIRADENTES, para ausentar-se do País, no período de 25 a 31 de outubro do corrente ano, com destino a Ciudad Del Leste no Paraguai.
 
 **Art. 2º** - Respeitado o disposto no artigo anterior, este Decreto Legislativo entrará em vigor na data de sua publicação.
 

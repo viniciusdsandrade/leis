@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública e dá ou tras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a As- sociação de Moradores do Distrito de Pitombeira de Dentro, com sede e foro na cidade de Santana dos Garrotes, Estado da Paraíba.
+Art. lQ - Fica reconhecida de utilidade pública a Associação de Moradores do Distrito de Pitombeira de Dentro, com sede e foro na cidade de Santana dos Garrotes, Estado da Paraíba.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 04 de novembro de 1993; 1050 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de novembro de 1993; 1050 da Proclamação da República.
 
 RONALDO C GOVERNADOR
 

@@ -49,6 +49,6 @@ V - aposentadoria, pela média de pon tos obtidos nos últimos 12 meses".
 
 **Art. 39** - As despesas decorrentes da aplicação desta Lei Complementar, correrão à conta das dotações orçamentárias próprias, suplementadas se necessário.
 
-**Art. 49** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos fi nanceiros à 1º de março de 1993.
+**Art. 49** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros à 1º de março de 1993.
 
 **Art. 5º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 18 de de 1993, 1059 da República. maio OSWALDO PIANA FILHO Governador

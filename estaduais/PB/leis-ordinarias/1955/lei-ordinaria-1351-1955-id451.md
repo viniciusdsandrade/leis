@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 para GOVÊRNO DA PARAÍBA
 
-LEI N.1.351, de 28 de novembro de 1955 Autoriza e doação de pró- prios do Estado as Prefeituras de Alagoinha e de Catole do Ro - cha•
+LEI N.1.351, de 28 de novembro de 1955 Autoriza e doação de próprios do Estado as Prefeituras de Alagoinha e de Catole do Ro - cha•
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei: Art. lº - Fica o Poder Executivo autorizado a doar à Prefeitura de Alagoínha, o prédio do antigo Grupo Esco - lar "'Solon de Lucena" para instalação dos seus serviços e, bem assim, à Prefeitura de Catolé do Rocha, o prédio do antigo Gru- po Escolar "Antônio Gomes", para instalação do "Forum" • Cartó- rios locais.
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei: Art. lº - Fica o Poder Executivo autorizado a doar à Prefeitura de Alagoínha, o prédio do antigo Grupo Esco - lar "'Solon de Lucena" para instalação dos seus serviços e, bem assim, à Prefeitura de Catolé do Rocha, o prédio do antigo Grupo Escolar "Antônio Gomes", para instalação do "Forum" • Cartórios locais.
 
 **Art. 28** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembho de 1955, 670 da Proclamação da Repú blica. фіно Вро
 

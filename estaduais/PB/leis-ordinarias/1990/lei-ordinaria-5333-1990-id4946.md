@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.333 , de 27 de novembro de 1990
 
-Denomina de Prefeito DAMÃSIO BARBOSA DA FRANCA, o Centro de Saúde de Man- dacarú, e dá outras providências .
+Denomina de Prefeito DAMÃSIO BARBOSA DA FRANCA, o Centro de Saúde de Mandacarú, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lO - Fica denominada de "Prefeito DAMÃSIO BARBOSA DA FRANCA", o Centro de Saúde de Mandacarú, nesta Capital.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu- blicação, revogando-se as disposições em contrário.
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 27 de novembro de 1990; 1020 da Proclamação da República.
 

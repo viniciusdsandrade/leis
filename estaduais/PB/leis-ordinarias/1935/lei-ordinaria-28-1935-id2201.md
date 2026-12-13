@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI N. 28 Institúe medidas de hygiene aos nascituros. A Assembléa Legislativa do Estado decreta e eu sancciono, a Lel
 
-Art. 1." — #' obrigatoria a instillação de duas gottas de solução do nitrato de prata, a um por cento, nos olhos das crianças, centro de duas ho- ras de seu nascimento.
+Art. 1." — #' obrigatoria a instillação de duas gottas de solução do nitrato de prata, a um por cento, nos olhos das crianças, centro de duas horas de seu nascimento.
 
-**Art. 2°** — São responsaveis pelo cumprimento do artigo anterior o medico, a parteira assistente, e, na falta deses, os paes dos recemnascidos 3.º — A falta de cumprimento do disposto no artigo 1.", será pu- nida com a multa de vinte (209000) a duzentos (200$000) mil réis. 4.° - Revogam-se as disposições em contrario. em Jeão Pessôa, 19 de dezembro de 1935, Palacio da Redempção, 47• da Proclamação da Republica. ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz
+**Art. 2°** — São responsaveis pelo cumprimento do artigo anterior o medico, a parteira assistente, e, na falta deses, os paes dos recemnascidos 3.º — A falta de cumprimento do disposto no artigo 1.", será punida com a multa de vinte (209000) a duzentos (200$000) mil réis. 4.° - Revogam-se as disposições em contrario. em Jeão Pessôa, 19 de dezembro de 1935, Palacio da Redempção, 47• da Proclamação da Republica. ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz

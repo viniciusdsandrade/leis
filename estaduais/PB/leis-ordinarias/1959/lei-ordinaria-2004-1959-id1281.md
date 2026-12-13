@@ -21,7 +21,7 @@ LEI N. 2.004 de 18 de Março Autoriza o Poder Executivo a fir mar acôrdo, e dá
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e su sanciono a seguinte Leis
 
-**Art. 1º** - Fica o Poder Executivo autorizado a firmar, com o Govêrno da União, através do Ministério da Agricultura ou de seus órgãos, acôr- do para a execução de serviços articulados de fomento de produção animal, in- cluindo na proposta orçamentaria, na rubrica própria, dotação correspondente à sua contribuição.
+**Art. 1º** - Fica o Poder Executivo autorizado a firmar, com o Govêrno da União, através do Ministério da Agricultura ou de seus órgãos, acôrdo para a execução de serviços articulados de fomento de produção animal, incluindo na proposta orçamentaria, na rubrica própria, dotação correspondente à sua contribuição.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Março de 1959, 718 da Proclamação da República Sana prime
 

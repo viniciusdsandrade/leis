@@ -27,11 +27,11 @@ I - nos municípios de até mil habitantes ,nove vereadores;
 
 II - nos municípios de dez mil e um a vinte mil habitantes, onze vereadores;
 
-III - nos municípios de vinte mil e um a quaren- ta mil habitantes, treze vereadores;
+III - nos municípios de vinte mil e um a quarenta mil habitantes, treze vereadores;
 
 IV - nos municípios de quarenta mil e um a seten ta mil habitantes, quinze vereadores;
 
-V - nos municípios de setenta mil e um a cento e cinquenta mil habitantes, dezessete vere- adores;
+V - nos municípios de setenta mil e um a cento e cinquenta mil habitantes, dezessete vereadores;
 
 VI - nos municipios de cento e cinquenta mil e um a duzentos e cinquenta mil habitantes, dezenove vereadores;
 
@@ -41,9 +41,9 @@ PUBLICADO NO D. OFICIAL DEZA PATA Em 03! 12 / 1088 CABINETE TELLO GOVERNADOR REP
 
 GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 20** - O Tribunal Regional Eleitoral, na fixação do número de vagas às Câmaras Municipais, tomará como base de cál- culo a população estimada pelo IBGE e redifinirá o número de vere- adores sempre que houver alteração da legislação pertinente.
+**Art. 20** - O Tribunal Regional Eleitoral, na fixação do número de vagas às Câmaras Municipais, tomará como base de cálculo a população estimada pelo IBGE e redifinirá o número de vereadores sempre que houver alteração da legislação pertinente.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 40** - Revogam-se as disposição em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1988; 1000 da Proclamação da República. Tamar diz TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 
@@ -53,6 +53,6 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA IEL GOMPLEMENTAR N° 48/88 Republioar p
 
 LEI COMPLEMENTAR NQ 48, de 02 de dezembro de 1988 Modifica a Lei Complementar de n° 26, de 04 de dezembro de 1981.
 
-**Art. 18** - ... ....... ... Inciso VII - onde se lê: ỗnos municípios com mais de duzentos mil e um ha- bitantes, vinte e um Vereadores". "nos municípios com mais de duzentos e cinquenta Leia-se: mil e um habitantes, vinte e um Vereadores". REPUBLICADO POR INCORREÇÃO DIARIO OFICIAL DE 03.12.1988
+**Art. 18** - ... ....... ... Inciso VII - onde se lê: ỗnos municípios com mais de duzentos mil e um habitantes, vinte e um Vereadores". "nos municípios com mais de duzentos e cinquenta Leia-se: mil e um habitantes, vinte e um Vereadores". REPUBLICADO POR INCORREÇÃO DIARIO OFICIAL DE 03.12.1988
 
 PUBLICADO NO D. OFICIAL NA DATA Em 0 / 19. P GABlis. 1L DO COVERNADOR Rep: em 07/92/88

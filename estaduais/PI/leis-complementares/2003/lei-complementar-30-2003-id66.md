@@ -79,7 +79,7 @@ IV – os demais bens e direitos que vier a adquirir durante a sua existência.
 
 **Art. 6o** . Constituem receitas da Fundação:
 
-I – as dotações orçamentárias ou concedidas em créditos adicionais ou extra- orçamentários que vier a lhe consignar o Estado;
+I – as dotações orçamentárias ou concedidas em créditos adicionais ou extra-orçamentários que vier a lhe consignar o Estado;
 
 II – os recursos oriundos de convênios, acordos e contratos;
 

@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA de 19 60
 
 LEI N. 2.230 de 31 de Março Concede à ASPEP o au xílio de G$ 175.000,00.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. l2 - Fica concedido à Associação dos Servidores Públicos no Estado da Paraíba (ASPEP) o auxilio da importância de G$ 175.000,00 (cento e setenta e cinco mil cruzeiros).
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica concedido à Associação dos Servidores Públicos no Estado da Paraíba (ASPEP) o auxilio da importância de G$ 175.000,00 (cento e setenta e cinco mil cruzeiros).
 
 **Art. 22** - É o Poder Executivo autorizado a abrir o crédito adicional da importância e para o fim consignado no artigo anterior.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12368"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12368/12368_texto_integral.pdf"
 sha256_fonte: "a17c3d0ce983d1c01f50fec43f9d4e1e022fa449cab2875036bdba9f26b98f6c"
-sha256_texto: "5245a2e3ed80f8131aaa402e6b0fb86b05a9292cb1b363f8de6364e25bfebb46"
+sha256_texto: "1d15b4a0d88f8574fadcb3197970d71ac369b842786b543f2a5878afe65989fc"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MARIA JOSÉ SIMÕES AGUIAR UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Maria José Simões Aguiar, a Rua 8 do Jardim Nova Mercedes, com início na Rua 6 e término na rua 9 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Maria José Simões Aguiar, a Rua 8 do Jardim Nova Mercedes, com início na Rua 6 e término na rua 9 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogando­se as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Dezembro de 1.991.
 

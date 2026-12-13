@@ -103,7 +103,7 @@ IV - exercitar as atribuições fixadas na legis lação de pessoal como da comp
 
 V - expedir instruções e provimentos para os membros da Procuradoria Geral e para seu pessoal administrativo sobre o exer cício das respectivas atribuições;
 
-VI - designar os Procuradores do Estado que de vam ter exercício junto às Secretarias de Estado, nos órgãos diretamente subordina- dos ao Governador e nas regiões adminis trativas;
+VI - designar os Procuradores do Estado que de vam ter exercício junto às Secretarias de Estado, nos órgãos diretamente subordinados ao Governador e nas regiões adminis trativas;
 
 VII - presidir o Conselho de Procuradores;
 
@@ -135,7 +135,7 @@ II - 3 Membros nomeados pelo Governador do Esta do, para um mandato de dois (2) 
 
 Fls. 07 efetivos, em suas faltas, ausências e impedimento e complementarão o biênio em caso de vacância.
 
-**Art. 10** - O Conselho de Procuradores reu nir-se-á, ordinariamente, duas vezes por mês e, extraordinariamen- te, sempre que convocado pelo Procurador Geral do Estado ou pela maioria dos seus membros efetivos.
+**Art. 10** - O Conselho de Procuradores reu nir-se-á, ordinariamente, duas vezes por mês e, extraordinariamente, sempre que convocado pelo Procurador Geral do Estado ou pela maioria dos seus membros efetivos.
 
 Parágrafo Único - As decisões do Conselho se rão tomadas, no mínimo, pela maioria absoluta de seus membros.
 
@@ -157,7 +157,7 @@ VI - deliberar sobre a oportunidade de realiza ção dos concursos para ingresso
 
 VII - exercer o poder disciplinar relativamente aos membros da Procuradoria Geral do Esta do, na forma regimental;
 
-VIII - conhecer das representações dos Procurado- res do Estado, quando decorrentes do exer cício de suas atribuições.
+VIII - conhecer das representações dos Procuradores do Estado, quando decorrentes do exer cício de suas atribuições.
 
 ##### SEÇÃO III DOS ÓRGÃOS A NÍVEL DE GERÊNCIA
 
@@ -229,7 +229,7 @@ Parágrafo Único - Aos atuais Procuradores do Estado que tiveram seus cargos de
 
 **Art. 22** - Ressalvados os direitos adquiridos e a estabilidade conferida por Lei, o ingresso na série de classes de que trata esta Lei, far-se-á no nível inicial - SEJ-303 - me diante concurso público de provas e títulos.
 
-Parágrafo Único - Fica assegurado o ingresso, automatico na classe especial, aos atuais procuradores que tenham cumprido mais da metade do tempo de serviço efetivo para aposenta- doria voluntária na condição de Procuradores do Estado e/ou passe melhados, e, preencha um dos seguintes requisitos:
+Parágrafo Único - Fica assegurado o ingresso, automatico na classe especial, aos atuais procuradores que tenham cumprido mais da metade do tempo de serviço efetivo para aposentadoria voluntária na condição de Procuradores do Estado e/ou passe melhados, e, preencha um dos seguintes requisitos:
 
 I - ter exercido cargo de Secretário de Esta três do ou equivalente, em qualquer dos poderes; dos
 
@@ -583,15 +583,15 @@ II - O Conselho de Procuradores do Estado, nos demais casos.
 
 ##### SEÇÃO I DO PROCESSO ADMINISTRATIVO
 
-**Art. 61** - A apuração de infração funcional im putada a membro da série de classe da carreira de Procurador do ES tado será feita por sindicância ou processo administrativo, median te determinação do Procurador Geral do Estado depois de, previamen- te, ser ouvido o Conselho de Procuradores, assegurando-se ao acusa do pleno direito de defesa.
+**Art. 61** - A apuração de infração funcional im putada a membro da série de classe da carreira de Procurador do ES tado será feita por sindicância ou processo administrativo, median te determinação do Procurador Geral do Estado depois de, previamente, ser ouvido o Conselho de Procuradores, assegurando-se ao acusa do pleno direito de defesa.
 
 Parágrafo Único - O processo administrativo precederá sempre a aplicação das penas de suspensão, destituição de função, demissão e cassação de aposentadoria ou disponibilidade.
 
 **Art. 62** - O processo administrativo será rea lizado por uma comissão composta de três (3) Procuradores do Esta do, sempre que possível de classe igual ou superior à do indiciado.
 
-**§ 19** - Será pedida a instauração de sindicân- cia, quando a falta funcional não se revelar evidente ou for incer ta a perticipação do integrante do quadro de Procuradores.
+**§ 19** - Será pedida a instauração de sindicância, quando a falta funcional não se revelar evidente ou for incer ta a perticipação do integrante do quadro de Procuradores.
 
-**§ 29** - Quando a sindicância revelar a ocorrên cia de falta que possa implicar em pena de suspensão superior a trinta (30) dias, demissão, cassação de aposentadoria ou da disponi bilidade, será obrigatória a instauração de inquérito administrati- vo.
+**§ 29** - Quando a sindicância revelar a ocorrên cia de falta que possa implicar em pena de suspensão superior a trinta (30) dias, demissão, cassação de aposentadoria ou da disponi bilidade, será obrigatória a instauração de inquérito administrativo.
 
 **Art. 63** - Ressalvadas as disposições espe revi ciais desta Lei, o processo administrativo disciplinar e sua são obedecerão às normas gerais estabelecidas no Estatuto dos Fun cionários Públicos Civis do Estado, e, nos casos omissos, no Código Penal.
 
@@ -691,7 +691,7 @@ Fls. 29 cia desta Lei estejam aposentados, terão seus proventos calculados com 
 
 Decreto do Chefe do Poder Executivo.
 
-**Art. 83** - Após o enquadramento e classifica- ção dos atuais Procuradores do Estado, o número de Procuradores de 29 classe ficará reduzido para 20 (vinte) Procuradores.
+**Art. 83** - Após o enquadramento e classificação dos atuais Procuradores do Estado, o número de Procuradores de 29 classe ficará reduzido para 20 (vinte) Procuradores.
 
 **Art. 84** - O Estatuto dos Funcionários Públi cos Civis do Estado aplica-se subsidiariamente aos integrantes da carreira de Procurador do Estado.
 

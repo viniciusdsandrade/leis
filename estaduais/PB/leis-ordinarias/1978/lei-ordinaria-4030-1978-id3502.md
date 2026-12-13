@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.º 4.03o ‚ de 12 de Dezembro de 19 78 Autoriza o Chefe do Poder Executivo a contrair empréstimo jun- to ao Banco Nacional de Desenvolvi - mento Econômico - BNDE.
+LEI N.º 4.03o ‚ de 12 de Dezembro de 19 78 Autoriza o Chefe do Poder Executivo a contrair empréstimo junto ao Banco Nacional de Desenvolvi - mento Econômico - BNDE.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Chefe do Poder Executivo autoriza do a contrair junto ao BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO - BNDE, operação de crédito até o montante de Cr$ 25.000.000,00 (vin te e cinco milhões de cruzeiros), por prazo não superior a sete (7) anos, juros nao superiores a 12% (doze por cento) ao ano, e demais condições estabelecidas pelo BNDE.
 
-**Art. 20** - Os recursos oriundos da Operação de Cré- dito a que se refere o art. 19, serão destinados à integralização do capital social subscrito pelo Governo do Estado da Paraíba jun- to ao Banco do Estado da Paraiba S/A, instituição financeira mista da qual detém o controle acionário.
+**Art. 20** - Os recursos oriundos da Operação de Crédito a que se refere o art. 19, serão destinados à integralização do capital social subscrito pelo Governo do Estado da Paraíba junto ao Banco do Estado da Paraiba S/A, instituição financeira mista da qual detém o controle acionário.
 
-**Art. 39** - Fica o Chefe do Poder Executivo autoriza do a oferecer ao BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO -BNDE, as garantias que forem julgadas necessárias à efetivação do finan- ciamento Paragrafo Único - As garantias de que trata este artigo ficarão cedidas ao BNDE e vinculadas à operação de crédito, em montantes anuais necessarios para amortizar as prestações do principal e acessórios, na forma da legislação em vigor.
+**Art. 39** - Fica o Chefe do Poder Executivo autoriza do a oferecer ao BANCO NACIONAL DE DESENVOLVIMENTO ECONÔMICO -BNDE, as garantias que forem julgadas necessárias à efetivação do financiamento Paragrafo Único - As garantias de que trata este artigo ficarão cedidas ao BNDE e vinculadas à operação de crédito, em montantes anuais necessarios para amortizar as prestações do principal e acessórios, na forma da legislação em vigor.
 
 2.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 77 , de 22 de março
 
-LEI N.° 3.895 MItora a Loi n° 5.443, de 06.11.56 e dá outras providên- cias.
+LEI N.° 3.895 MItora a Loi n° 5.443, de 06.11.56 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

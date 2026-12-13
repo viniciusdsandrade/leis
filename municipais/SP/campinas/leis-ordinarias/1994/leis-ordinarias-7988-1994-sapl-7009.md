@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7009"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/7009/7009_texto_integral.pdf"
 sha256_fonte: "063e588c24e9f257a51a62934d66e79a5f34aec411cdc123b9fae04233fed74b"
-sha256_texto: "a5cd096a591e521ed0ef28cd1d67fa150d69a2c32e5a26ba25f99eb8ce409913"
+sha256_texto: "5f237de0bd8aa69517baef19f812ad7ec58c9f6379ccb3abdb1119cdec520a18"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DISPÕE SOBRE MOVIMENTAÇÃO DO SERVIDOR NA CARREIRA SOB A FORMA DE AUMENTO POR 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - A movimentação do servidor na carreira sob a forma de aumento por mérito, far- se-á com base nas condições e fatores estabelecidos nesta lei.
+**Artigo 1º** - A movimentação do servidor na carreira sob a forma de aumento por mérito, far-se-á com base nas condições e fatores estabelecidos nesta lei.
 
 **Artigo 2º** - O aumento por mérito, para efeito desta lei, é a passagem do servidor e, atividade, para a faixa de padrão salarial horizontal imediatamente superior, até o limite da amplitude de seu cargo ou emprego, mediante avaliação de desempenho, de acordo com a disponibilidade orçamentária.
 

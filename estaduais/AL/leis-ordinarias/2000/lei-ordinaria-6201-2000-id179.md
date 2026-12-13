@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6201"
 data: 2000-12-07
-ementa: "AUTORIZA O PODER EXECUTIVO A CONSTITUIR A COMPANHIA DE EMPREENDIMENTOS, INTERMEDIAÇÃO E PARCERIAS DE ALAGOAS &#8211; CEPAL."
+ementa: "AUTORIZA O PODER EXECUTIVO A CONSTITUIR A COMPANHIA DE EMPREENDIMENTOS, INTERMEDIAÇÃO E PARCERIAS DE ALAGOAS – CEPAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/179"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/179/179
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.201, de 07 de dezembro de 2000
-
-EMBED Word.Picture.8
 
 **ESTADO DE ALAGOAS**
 

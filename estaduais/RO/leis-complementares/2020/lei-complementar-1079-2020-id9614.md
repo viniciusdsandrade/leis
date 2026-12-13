@@ -161,13 +161,13 @@ I - o IDP for igual ou inferior a 29 (vinte e nove) pontos;
 
 II - houver cumprido suspensão no mês em curso, mesmo quando convertida em multa ou se completar afastamento superior a 30 (trinta) dias; e
 
-III - o servidor que registrar 4 (quatro) ou mais faltas mensais injustiﬁcadas, não perceberá a Gratificação de Bônus de Desempenho no referido mês.
+III - o servidor que registrar 4 (quatro) ou mais faltas mensais injustificadas, não perceberá a Gratificação de Bônus de Desempenho no referido mês.
 
 **Parágrafo único.** Consideram-se faltas justificadas as elencadas no art. 61 da Lei Complementar n° 68, de 9 de dezembro de 1992, e as faltas ao serviço por motivo particular não são justificadas para qualquer efeito, computando-se como ausência.
 
 **Art. 11.** .....................................................................................................................................................
 
-I - o servidor registrar de 1 (uma) a 3 (três) faltas mensais injustiﬁcadas, perceberá, no máximo, 30% (trinta por cento) do valor da Gratificação de Bônus de Desempenho, descontado o valor diário das faltas e a depender do desempenho e análise justificada do chefe imediato;
+I - o servidor registrar de 1 (uma) a 3 (três) faltas mensais injustificadas, perceberá, no máximo, 30% (trinta por cento) do valor da Gratificação de Bônus de Desempenho, descontado o valor diário das faltas e a depender do desempenho e análise justificada do chefe imediato;
 
 II - no mês da concessão das férias, o servidor perceberá a vantagem com base na média dos valores da Gratificação de Bônus de Desempenho, recebida no mês imediatamente anterior ao período das respectivas férias;
 
@@ -1861,13 +1861,13 @@ Assinatura do Chefe Imediato
 
 Assinatura do Servidor
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2020, às 14:38, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/12/2020, às 14:38, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17225845&infra… 76/77
 
 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015394931 e o código CRC D7757ABB.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015394931 e o código CRC D7757ABB.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0017.346365/2020-51 SEI nº 0015394931
 

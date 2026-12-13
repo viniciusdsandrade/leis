@@ -81,7 +81,7 @@ VI – oferecer resistência à fiscalização, caracterizada pela negativa de a
 
 VII – revelar indícios de incompatibilidade entre a operação ou a prestação realizada e a capacidade econômico-financeira evidenciada;
 
-VIII – revelar indícios de incompatibilidade entre o volume dos recursos utilizados em operação ou prestação que realizar e a capacidade econômico- financeira dos sócios; e
+VIII – revelar indícios de incompatibilidade entre o volume dos recursos utilizados em operação ou prestação que realizar e a capacidade econômico-financeira dos sócios; e
 
 IX – incidir em prática que caracterize crime contra a ordem tributária, não sendo possível apurar o imposto, em decorrência da omissão de lançamento nos livros fiscais ou contábeis ou de lançamento fictício ou inexato.
 

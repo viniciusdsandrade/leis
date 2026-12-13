@@ -431,7 +431,7 @@ CNPJ/CPF: 30.980.423/0001-86
 
 Processo: 01400027219202572
 
-Cidade: HumaitÃ¡ - AM;
+Cidade: Humaitá - AM;
 
 Valor Aprovado: R$ 146.645,98
 

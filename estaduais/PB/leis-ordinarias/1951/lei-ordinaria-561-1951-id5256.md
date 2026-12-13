@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA outubro
 
 LEI N. 561 de 2 de de 1951. Concede pensao ao antigo servi dor Jose Norberto da Silva.
 
-O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica concedida, antigo servi - dor José Norberto da Silva, atualmente inválido, a pensão men sal de ($ 300,00 (trezentos cruzeiros).
 

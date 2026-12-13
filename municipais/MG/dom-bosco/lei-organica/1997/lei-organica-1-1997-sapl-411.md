@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.dombosco.mg.leg.br/norma/411"
 fonte_texto: "https://sapl.dombosco.mg.leg.br/media/sapl/public/normajuridica/1997/411/lei_organica_dom_bosco_1997.pdf"
 sha256_fonte: "de0254427fd71fe97c66b448675ee71e94642f1dc848b5e49fb87acf8b843155"
-sha256_texto: "62bed54b4e096f49bc2e424e0f332bda2f938841ffb674977272ed0bec81579c"
+sha256_texto: "d9871e9155b22fb7dd40899a3ffa751ca837a4de8619a4caecd6f2386288989e"
 baixado_em: "2026-10-16"
 ---
 
@@ -677,7 +677,7 @@ V - que fixar residência fora do Município;
 
 VI - que perder ou tiver suspensos os direitos políticos.
 
-**§1.º** - Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar- se-á incompatível com o decoro parlamentar, o abuso das prerrogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
+**§1.º** - Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar-se-á incompatível com o decoro parlamentar, o abuso das prerrogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
 
 **§2.º** - Nos casos dos incisos I e II, a perda do mandato será declarada pela Câmara por voto secreto de 2/3 (dois terços), mediante provocação da Mesa ou de partido político representado na Câmara, assegurada ampla defesa.
 
@@ -875,7 +875,7 @@ VI - verificar a execução dos contratos.
 
 **Parágrafo único** - O Presidente da Câmara, recusando-se por qualquer motivo, a assumir o cargo de Prefeito, renunciará incontinente, à sua função de dirigente do Legislativo, ensejando, assim, a eleição de outro membro para ocupar como Presidente da Câmara, a chefia do Poder Executivo.
 
-**Art. 63** - Verificando-se a vacância do cargo de Prefeito e inexistindo Vice-Prefeito, observar- se-á o seguinte:
+**Art. 63** - Verificando-se a vacância do cargo de Prefeito e inexistindo Vice-Prefeito, observar-se-á o seguinte:
 
 I - ocorrendo a vacância nos três primeiros anos do mandato, far-se-á eleição 90 (noventa) dias após a sua abertura, cabendo aos eleitos completar os períodos dos seus antecessores;
 
@@ -1707,7 +1707,7 @@ II - das receitas e impostos e taxas, arrecadadas pela Prefeitura, será destaca
 
 **Art. 133** - O Município assistirá os trabalhadores rurais e suas organizações legais, procurando proporcionar-lhes entre outros benefícios, meios de produção e de trabalho, crédito fácil e preço justo, saúde e bem estar social.
 
-**§1.º** - Para atender ao disposto neste artigo, o Município instituirá o Fundo de Desenvolvimento Agrícola de Dom Bosco, entidade autárquica, de direito público e destinará nunca menos de 5% (cinco por cento) de sua receita, para assistência aos peque-nos e médios agricultores locais.
+**§1.º** - Para atender ao disposto neste artigo, o Município instituirá o Fundo de Desenvolvimento Agrícola de Dom Bosco, entidade autárquica, de direito público e destinará nunca menos de 5% (cinco por cento) de sua receita, para assistência aos pequenos e médios agricultores locais.
 
 **§2.º** - São isentos de impostos as respectivas cooperativas.
 

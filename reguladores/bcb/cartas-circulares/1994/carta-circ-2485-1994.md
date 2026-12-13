@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002485
 
-Divulga o Demonstrativo do Saldo Exigi- vel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94
+Divulga o Demonstrativo do Saldo Exigivel - Depositos Judiciais de que trata a Circular n. 2.462, de 10.08.94
 
 As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.462, de 10.08.94, para efeito do recolhimento com- pulsorio/encaixe obrigatorio previsto na referida Circular, deverao preencher o Demonstrativo do Saldo Exigivel - Depositos Judiciais, conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
 
@@ -26,7 +26,7 @@ SEGMENTO CODIGO CADOC
 
 Bancos Comerciais .................................. 20.1.3.085-7 Bancos Multiplos ................................... 26.1.3.085-1 Caixas Economicas Estaduais ........................ 36.1.3.085-8 Caixa Economica Federal ............................ 38.0.3.085-3 Sociedades de Credito Imobiliario .................. 83.1.3.085-6
 
-2. Alternativamente, as instituicoes financeiras poderao informar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional onde estiver jurisdicionada, na forma do demons- trativo citado no paragrafo anterior, observado o prazo estabelecido no paragrafo 2. do art. 3. da referida Circular.
+2. Alternativamente, as instituicoes financeiras poderao informar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional onde estiver jurisdicionada, na forma do demonstrativo citado no paragrafo anterior, observado o prazo estabelecido no paragrafo 2. do art. 3. da referida Circular.
 
 3. Fica revogada a Carta-Circular n. 2.463, de 01.06.94.
 
@@ -78,7 +78,7 @@ QUADRO - Identificacao da instituicao
 
 Campo 04 - Nome completo da instituicao.
 
-Campo 05 - Preencher com o numero de inscricao da instituicao no Ca- dastro Geral de Contribuintes do Ministerio da Fazenda
+Campo 05 - Preencher com o numero de inscricao da instituicao no Cadastro Geral de Contribuintes do Ministerio da Fazenda
 
 Campo 06 - Preencher, se for o caso.
 
@@ -92,7 +92,7 @@ Campo 09 - Preencher com o valor do calculo indicado.
 
 Campo 10 - Preencher com o valor recolhido em 15.06.94.
 
-Campo 11 - Preencher com o valor do Campo 10, atualizado pela TR + 0,5% a.m., utilizando a TR de cada data de ajuste, a par- tir da de 15.06.94.
+Campo 11 - Preencher com o valor do Campo 10, atualizado pela TR + 0,5% a.m., utilizando a TR de cada data de ajuste, a partir da de 15.06.94.
 
 QUADRO - Calculo da Exigibilidade
 

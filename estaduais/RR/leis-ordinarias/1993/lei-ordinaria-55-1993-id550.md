@@ -25,7 +25,7 @@ CONSTITUO,- C^N^eÍho) ESTA^âL DE CULTURA DE RORAIMA E DÁ |OUTRAS PROVIDENCIAS
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assemblé ia Legislativa aprovou e eu sanciono a seguinte LEI: j
 
-**Art. 12** - O Conselho Estadual de Cultura (CEÇ), criado pela Constituição do Estado de Roraima no seu art. 161, é um órgão cole- giado de deliberação coletiva vinculado a Secretaria Estadual da Educação, Cultura e Desporto, sendo órgão superior de assessoramen- to à mesma, de âmbito CONSULTIVO, NORMATIVO, FISCALIZÁDOR e DELIBE RATIVO na orientação das atividades culturais do Estado.
+**Art. 12** - O Conselho Estadual de Cultura (CEÇ), criado pela Constituição do Estado de Roraima no seu art. 161, é um órgão colegiado de deliberação coletiva vinculado a Secretaria Estadual da Educação, Cultura e Desporto, sendo órgão superior de assessoramento à mesma, de âmbito CONSULTIVO, NORMATIVO, FISCALIZÁDOR e DELIBE RATIVO na orientação das atividades culturais do Estado.
 
 **Art. 22** - Ao Conselho Estadual de Cultura de Roraima |básica mente compete, na observância do que dispõe os artigos 157 ei 158 da Constituição Estadual de Roraima:
 
@@ -109,7 +109,7 @@ Art. 72-0 CEC delibera por maioria de votos cabendo ao seu
 
 Presidente, além do voto comum, o de desempate, sendo os votos dos Conselheiros abertos e declarados.
 
-**Art. 82** - Para efeito de pagamento de gratificação de presen- ça (jetons) aos seus Conselheiro, o CEC fica classificado como
+**Art. 82** - Para efeito de pagamento de gratificação de presença (jetons) aos seus Conselheiro, o CEC fica classificado como
 
 órgão de deliberação coletiva de 3S grau conforme alínea "c" do ar tigo 12 do Decreto Federal n2 60.382 de 19 de outubro de 197Í1. í
 
@@ -153,7 +153,7 @@ b) recursos materiais, financeiros e humanos.
 
 Secretaria Estadual da Educação, Cultura e Desporto.
 
-**§ 22** - o CEC constitui unidade orçamentária da Secretaria da Educação, Cultura e Desporto, devendo encaminhar à mesma sua programação anual, com previsão orçamentária para, inclusão no or- çamento Global da Secretaria.
+**§ 22** - o CEC constitui unidade orçamentária da Secretaria da Educação, Cultura e Desporto, devendo encaminhar à mesma sua programação anual, com previsão orçamentária para, inclusão no orçamento Global da Secretaria.
 
 Art. 12-0 CEC, de acordo com a legislação em vigor, terá sua estrutura administrativa e demais atribuições definidas no seu Regimento Interno.
 

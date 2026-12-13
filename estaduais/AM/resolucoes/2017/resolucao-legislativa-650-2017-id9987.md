@@ -17,7 +17,7 @@ Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 
 RESOLUÇÃO LEGISLATIVA N. 650, DE 19 DE DEZEMBRO DE 2017.
 
-CONCEDE um benefício extra de vale- alimentação e vale-medicamentos aos servidores da Assembleia Legislativa do Estado do Amazonas, e dá outras providências.
+CONCEDE um benefício extra de vale-alimentação e vale-medicamentos aos servidores da Assembleia Legislativa do Estado do Amazonas, e dá outras providências.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso de suas atribuições, especiais amparada no artigo 17, I, alínea a, do Regimento Interno, Resolução Legislativa n. 469, de 19 de março de 2010, promulga a seguinte
 

@@ -39,7 +39,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 'Art. 270.
 
-**Parágrafo único.** O auxiliar judiciário pode ser lotado no cartório judicial, competindo- lhe, nesse caso, exercer as atribuições designadas pelo magistrado ou pela chefia respectiva".
+**Parágrafo único.** O auxiliar judiciário pode ser lotado no cartório judicial, competindo-lhe, nesse caso, exercer as atribuições designadas pelo magistrado ou pela chefia respectiva".
 
 e sua publicação.
 

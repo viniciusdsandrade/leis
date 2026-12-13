@@ -70,5 +70,3 @@ Convênios - 06...........Cr$ 500.000.000,00
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

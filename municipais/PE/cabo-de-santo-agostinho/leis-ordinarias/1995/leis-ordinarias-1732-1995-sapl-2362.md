@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2362"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4510/text"
 sha256_fonte: "58614b3b0fa805b31b2403c139644c1c6165e33d975cc5ac70f84f5138372646"
-sha256_texto: "4cb1efa3420c798389aed331ba447984b14734daedc855a0a05adad78c319271"
+sha256_texto: "6d3744b13868b9cae5e17867b0258c903a3da254259e364a515f215557429fac"
 capturado_em_fonte: "2026-10-27T21:56:05.438778-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,12 +21,12 @@ revogada: null
 
 # Lei Ordinária nº 1.732, de 21 de dezembro de 1995
 
-O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTI- NHO, ESTADO DE PERNAMBUCO, SR. JACÓ GOMES DA SILVA, FAÇO SA- BER QUE O PODER LEGISLATIVO APROVOU E EU SANCIONO A SEGUINTE LEI:
+O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, SR. JACÓ GOMES DA SILVA, FAÇO SABER QUE O PODER LEGISLATIVO APROVOU E EU SANCIONO A SEGUINTE LEI:
 
 
 Art. 1º.
 
-Ficam isentas dos IMPOSTOS MUNICIPAIS as Empresas TELECOMUNICAÇÕES DE PERNAMBUCO S/A - TELPE e GRAHAM BELL ENGENHARIA DE TELECOMUNICAÇÕES LTDA, neste muni- cípio, na implantação do Projeto de PCT (Planta Comunitária de Telefonia) no Distrito de Pontezinha e Ponte dos Carva- lhos.
+Ficam isentas dos IMPOSTOS MUNICIPAIS as Empresas TELECOMUNICAÇÕES DE PERNAMBUCO S/A - TELPE e GRAHAM BELL ENGENHARIA DE TELECOMUNICAÇÕES LTDA, neste município, na implantação do Projeto de PCT (Planta Comunitária de Telefonia) no Distrito de Pontezinha e Ponte dos Carvalhos.
 
 
 Art. 2º.

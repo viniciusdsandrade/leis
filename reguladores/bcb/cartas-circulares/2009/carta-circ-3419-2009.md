@@ -98,7 +98,7 @@ II - pelo valor presente das contraprestações previstas nos contratos, obtido 
 
 Anexo à Resolução nº 2.309, de 28 de agosto de 1996, com a redação dada pelo art. 1º da Resolução nº 2.465, de 19 de fevereiro de 1998, no caso das operações de arrendamento mercantil operacional;
 
-III - pelo valor das faturas a vencer relativas a aquisições de bens e serviços, pelo valor financiado ao cliente em função de não- pagamento da fatura no vencimento, de pagamento restrito ao valor mínimo indicado na fatura, de pagamento parcelado com ou sem juros e de saques em espécie, acrescido das receitas e encargos de qualquer natureza auferidos, no caso de operações decorrentes da utilização de cartões de crédito;
+III - pelo valor das faturas a vencer relativas a aquisições de bens e serviços, pelo valor financiado ao cliente em função de não-pagamento da fatura no vencimento, de pagamento restrito ao valor mínimo indicado na fatura, de pagamento parcelado com ou sem juros e de saques em espécie, acrescido das receitas e encargos de qualquer natureza auferidos, no caso de operações decorrentes da utilização de cartões de crédito;
 
 IV - pelo valor adiantado ou financiado ao cliente, acrescido das receitas e encargos de qualquer natureza auferidos, nas operações de Adiantamento sobre Contratos de Câmbio (ACC), de Adiantamento sobre Cambiais Entregues (ACE) e de outros adiantamentos em moeda nacional;
 

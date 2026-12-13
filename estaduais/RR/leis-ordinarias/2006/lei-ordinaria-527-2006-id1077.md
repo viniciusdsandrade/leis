@@ -27,7 +27,7 @@ Art. Io Fica criada a Universidade Virtual de Roraima - UNIVIRR, Unidade Adminis
 
 § 2o A UNIVIRR atenderá prioritariamente aos profissionais estaduais de educação e aos alunos oriundos das escolas do sistema estadual de ensino, no interior e na capital;
 
-§ 3o A UNIVIRR poderá atuar e participar de atividades complementares de educação, assim como, em programas e ações governamentais, especialmente naquelas onde a infra- estrutura e os recursos humanos, físicos e tecnológicos disponíveis possam servir de apoio e sejam decisivos para a otimização dos resultados.
+§ 3o A UNIVIRR poderá atuar e participar de atividades complementares de educação, assim como, em programas e ações governamentais, especialmente naquelas onde a infra-estrutura e os recursos humanos, físicos e tecnológicos disponíveis possam servir de apoio e sejam decisivos para a otimização dos resultados.
 
 Art 2o A UNIVIRR será operacionalizada e gerenciada como Unidade Administrativa Desconcentrada da Secretaria de Estado da Educação, Cultura e Desporto - SECD, nos termosdo Art. 36, da Lei N° 498, de 19 de julho de 2005, especialmente no que se refereji sua autonomia relativa
 

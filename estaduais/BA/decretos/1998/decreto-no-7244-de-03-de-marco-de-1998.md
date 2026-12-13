@@ -86,7 +86,7 @@ II - tendo em vista que a redação dada ao supramencionado dispositivo regulame
 
 **Art. 5º.** Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 03 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 03 de março de 1998.
 
 PAULO SOUTO
 
@@ -122,7 +122,7 @@ ALTERAÇÃO Nº 5 DO REGULAMENTO DO ICMS DO ESTADO DA BAHIA
 
 5 - O inciso V do art. 14:
 
-"V- de 04/10/93 até 31/3/98, nas saídas de arroz, feijão, milho e farinha de mandioca efetuadas pela Companhia Nacional de Abastecimento (CONAB), dentro do Programa de Distribuição Emergencial de Alimentos no Nordeste Semi-Ãrido (PRODEA), quando doados à SUDENE para serem distribuídos às populações alistadas em frentes de emergência constituídas no âmbito do Programa de Combate à Fome no Nordeste (Convs. ICMS 108/93, 124/93, 68/94, 22/95, 21/96, 20/97, 48/97, 67/97 e 121/97);"
+"V- de 04/10/93 até 31/3/98, nas saídas de arroz, feijão, milho e farinha de mandioca efetuadas pela Companhia Nacional de Abastecimento (CONAB), dentro do Programa de Distribuição Emergencial de Alimentos no Nordeste Semi-Árido (PRODEA), quando doados à SUDENE para serem distribuídos às populações alistadas em frentes de emergência constituídas no âmbito do Programa de Combate à Fome no Nordeste (Convs. ICMS 108/93, 124/93, 68/94, 22/95, 21/96, 20/97, 48/97, 67/97 e 121/97);"
 
 6 - O inciso XIV do art. 14:
 
@@ -224,19 +224,19 @@ c) amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (m
 
 "Art. 23. De 16/6/97 até 31/5/98, são isentas do ICMS as operações de saídas internas de automóveis destinados ao transporte de passageiros na categoria de aluguel (táxi), com motor até 127 HP de potência bruta (SAE), realizadas pelo 4777/estabelecimento concessionário (Conv. ICMS 83/97)."
 
-11 - A alínea "a" do inciso I do Â§ 1º do art. 23:
+11 - A alínea "a" do inciso I do § 1º do art. 23:
 
 "a) exercesse, na data de 26/9/97, a atividade de condutor autônomo de passageiros, na categoria de aluguel (táxi), em veículo de sua propriedade;"
 
-12 - A alínea "c" do inciso I do Â§ 1º do art. 23:
+12 - A alínea "c" do inciso I do § 1º do art. 23:
 
 "c) não tenha adquirido, nos últimos 3 anos, veículo com isenção ou redução da base de cálculo do ICMS outorgada à categoria;"
 
-13 - O inciso I do Â§ 6º do art. 23:
+13 - O inciso I do § 6º do art. 23:
 
 "I- obter declaração, em 3 vias, probatória de que exerce atividade de condutor autônomo de passageiros e já a exercia na data de 26/9/97, na categoria de automóvel de aluguel (táxi);"
 
-14 - O inciso I do Â§ 7º do art. 23:
+14 - O inciso I do § 7º do art. 23:
 
 "I- mencionar, na Nota Fiscal emitida para entrega do veículo ao adquirente, que a operação é beneficiada com isenção do ICMS, nos termos do Convênio ICMS 83/97, e que, nos primeiros 3 anos, o veículo não poderá ser alienado sem autorização do fisco;"
 
@@ -270,7 +270,7 @@ c) amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (m
 
 22 - O inciso IX do art. 32:
 
-"IX- de 08/1/97 até 31/3/98, nas operações, bem como nas prestações de serviços de transporte, relativas a mercadorias destinadas ao Programa de Fortalecimento e Modernização da Ãrea Fiscal Estadual, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de Desenvolvimento - BID (Convs. ICMS 94/96, 20/97, 48/97, 67/97 e 121/97);"
+"IX- de 08/1/97 até 31/3/98, nas operações, bem como nas prestações de serviços de transporte, relativas a mercadorias destinadas ao Programa de Fortalecimento e Modernização da Área Fiscal Estadual, adquiridas através de licitações ou contratações efetuadas dentro das normas estabelecidas pelo Banco Interamericano de Desenvolvimento - BID (Convs. ICMS 94/96, 20/97, 48/97, 67/97 e 121/97);"
 
 23 - A denominação da Seção III do Capítulo V do Título I:
 
@@ -310,7 +310,7 @@ II - suspensão da incidência: art. 341."
 
 1 - sendo o adquirente pessoa não inscrita no cadastro estadual ou inscrita na condição de microempresa comercial varejista ou de microempresa ambulante;
 
-2 - nos demais casos que a legislação preveja o pagamento do imposto por antecipação, nos termos do Â§ 2º do art. 352;"
+2 - nos demais casos que a legislação preveja o pagamento do imposto por antecipação, nos termos do § 2º do art. 352;"
 
 28 - O inciso V do art. 61:
 
@@ -318,7 +318,7 @@ II - suspensão da incidência: art. 341."
 
 29 - O inciso III do art. 72:
 
-"III- o destinatário dos veículos de que tratam os Â§Â§ 1º, 2º e 3º do art. 76 reduzirá a base de cálculo de tal forma que a carga tributária total corresponda ao percentual estipulado nos supramencionados parágrafos (Convs. ICMS 39/96 e 129/97)."
+"III- o destinatário dos veículos de que tratam os §§ 1º, 2º e 3º do art. 76 reduzirá a base de cálculo de tal forma que a carga tributária total corresponda ao percentual estipulado nos supramencionados parágrafos (Convs. ICMS 39/96 e 129/97)."
 
 30 - O "caput" do art. 75:
 
@@ -388,7 +388,7 @@ II - nas saídas interestaduais dos produtos relacionados no inciso XI do art. 2
 
 38 - A alínea "b" do inciso V do art. 93, com efeitos retroativos a 01/1/98:
 
-"b) a partir de 01/1/2000, ao uso ou consumo do próprio estabelecimento, assim entendidas as mercadorias que não forem destinadas a comercialização, industrialização, produção, geração, extração ou prestação, por não serem consumidas nem integrarem o produto final ou o serviço na condição de elemento indispensável ou necessário à sua produção, composição ou prestação (Â§ 11) (Lei nº 7.247/97);"
+"b) a partir de 01/1/2000, ao uso ou consumo do próprio estabelecimento, assim entendidas as mercadorias que não forem destinadas a comercialização, industrialização, produção, geração, extração ou prestação, por não serem consumidas nem integrarem o produto final ou o serviço na condição de elemento indispensável ou necessário à sua produção, composição ou prestação (§ 11) (Lei nº 7.247/97);"
 
 39 - O § 1º do art. 93, com efeitos retroativos a 01/1/97:
 
@@ -420,7 +420,7 @@ II - as operações ou prestações subseqüentes sejam tributadas pelo imposto,
 
 "2.2 - a partir de 01/1/2000, tratando-se de bens de uso ou materiais de consumo procedentes de outras unidades da Federação, inclusive os serviços de transporte correspondentes (Lei nº 7.247/97)."
 
-44 - O Â§ 12 do art. 93, surtindo efeitos a partir de 01/3/98:
+44 - O § 12 do art. 93, surtindo efeitos a partir de 01/3/98:
 
 "§ 12. Além dos lançamentos de que cuida o parágrafo anterior, os créditos referentes a bens do ativo imobilizado serão objeto de outro lançamento, em documento denominado Controle de Crédito de ICMS do Ativo Permanente (CIAP), nos termos do parágrafo único do art. 339."
 
@@ -444,7 +444,7 @@ II - as operações ou prestações subseqüentes sejam tributadas pelo imposto,
 
 "§ 4º. Nas transferências interestaduais entre estabelecimentos da mesma empresa, de bens de uso ou de materiais de consumo, observar-se-á o disposto na alínea "b" do inciso III do parágrafo único do art. 624, quando ocorrer a hipótese ali prevista."
 
-50 - O Â§ 7º do art. 100:
+50 - O § 7º do art. 100:
 
 "§ 7º. Relativamente à alienação de bens do ativo:
 
@@ -496,9 +496,9 @@ b) e 02/1/98 até 30/6/98, na produção dos veículos automotores destinados a 
 
 "III- às entradas:
 
-a) dos veículos automotores, inclusive o crédito relativo aos serviços de transporte correspondentes, que venham a ser objeto das reduções de base de cálculo de que cuidam os Â§Â§ 1º, 2º e 3º do art. 76, bem como os créditos relativos aos insumos e serviços empregados na fabricação dos aludidos veículos, relativamente à parcela do imposto que deveria ser estornada proporcionalmente àquela redução, enquanto perdurarem os referidos benefícios (Convs. ICMS 52/95 e 129/97);
+a) dos veículos automotores, inclusive o crédito relativo aos serviços de transporte correspondentes, que venham a ser objeto das reduções de base de cálculo de que cuidam os §§ 1º, 2º e 3º do art. 76, bem como os créditos relativos aos insumos e serviços empregados na fabricação dos aludidos veículos, relativamente à parcela do imposto que deveria ser estornada proporcionalmente àquela redução, enquanto perdurarem os referidos benefícios (Convs. ICMS 52/95 e 129/97);
 
-b) das mercadorias destinadas a utilização como matéria-prima, material secundário ou de embalagem, na fabricação dos veículos objeto da redução da base de cálculo de que cuida o Â§ 5º do art. 76, bem como o crédito relativo aos serviços relacionados com aquelas mercadorias, relativamente à parcela do imposto que deveria ser estornada proporcionalmente àquela redução, enquanto perdurar o referido benefício (Conv. ICMS 15/96);"
+b) das mercadorias destinadas a utilização como matéria-prima, material secundário ou de embalagem, na fabricação dos veículos objeto da redução da base de cálculo de que cuida o § 5º do art. 76, bem como o crédito relativo aos serviços relacionados com aquelas mercadorias, relativamente à parcela do imposto que deveria ser estornada proporcionalmente àquela redução, enquanto perdurar o referido benefício (Conv. ICMS 15/96);"
 
 59 - O inciso V do art. 105, com efeitos retroativos:
 
@@ -598,11 +598,11 @@ II - Auto de Infração pendente de julgamento na esfera administrativa."
 
 "I- o produtor rural e o extrator, quando não equiparados a comerciantes ou a industriais (art. 38), ainda que se trate de estabelecimento eventualmente inscrito na condição de contribuinte especial;"
 
-72 - O Â§ 3º do art. 193:
+72 - O § 3º do art. 193:
 
 "§ 3º. Caberá à Gerência de Informações Econômico-Fiscais (GEIEF) do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda autorizar a impressão da Nota Fiscal Avulsa, de emissão exclusiva da Secretaria da Fazenda."
 
-73 - O Â§ 4º do art. 193:
+73 - O § 4º do art. 193:
 
 "§ 4º. É dispensada a autorização para impressão dos documentos especificados nas alíneas "a" a "j" do inciso XXVIII do art. 192."
 
@@ -618,13 +618,13 @@ II - Auto de Infração pendente de julgamento na esfera administrativa."
 
 "III- seis algarismos, em seqüência direta, correspondendo ao número da AIDF por INFAZ;"
 
-77 - O inciso I do Â§ 2º do art. 197:
+77 - O inciso I do § 2º do art. 197:
 
 "I- adoção de séries distintas, nos termos do inciso I do art. 200 (Ajuste SINIEF 9/97);"
 
 78 - O inciso V do art. 198:
 
-"V- em substituição aos blocos, o uso de formulários contínuos ou jogos soltos, a serem emitidos por processamento de dados ou por processo mecanizado, observadas as disposições dos arts. 683 a 712 ou 713 a 718, conforme o caso, bem como do Â§ 1º, II, e do 2º do art. 200."
+"V- em substituição aos blocos, o uso de formulários contínuos ou jogos soltos, a serem emitidos por processamento de dados ou por processo mecanizado, observadas as disposições dos arts. 683 a 712 ou 713 a 718, conforme o caso, bem como do § 1º, II, e do 2º do art. 200."
 
 79 - O art. 200:
 
@@ -632,7 +632,7 @@ II - Auto de Infração pendente de julgamento na esfera administrativa."
 
 I - na adoção de séries da Nota Fiscal, modelos 1 e 1-A, observar-se-á o seguinte (Ajustes SINIEF 4/95 e 9/97):
 
-a) será obrigatória a utilização de séries distintas, no caso de uso concomitante da Nota Fiscal e da Nota Fiscal-Fatura a que se refere o Â§ 7º do art. 219;
+a) será obrigatória a utilização de séries distintas, no caso de uso concomitante da Nota Fiscal e da Nota Fiscal-Fatura a que se refere o § 7º do art. 219;
 
 b) sem prejuízo do disposto na alínea anterior, será permitida a utilização de séries distintas, quando houver interesse por parte do contribuinte;
 
@@ -698,13 +698,13 @@ V - os contribuintes que possuírem inscrição centralizada poderão adotar sé
 
 84 - O § 6º do art. 331:
 
-"§ 6º. Os créditos relativos a entradas de bens destinados ao ativo imobilizado, escriturados na forma do parágrafo único do art. 339, estarão sujeitos a estorno no Registro de Apuração do ICMS, sempre que se verificar a hipótese do Â§ 9º do art. 100, observados os critérios previstos nos §§ 10, 11, 12 e 13 do referido art. 100."
+"§ 6º. Os créditos relativos a entradas de bens destinados ao ativo imobilizado, escriturados na forma do parágrafo único do art. 339, estarão sujeitos a estorno no Registro de Apuração do ICMS, sempre que se verificar a hipótese do § 9º do art. 100, observados os critérios previstos nos §§ 10, 11, 12 e 13 do referido art. 100."
 
 85 - O "caput" do art. 333:
 
 "Art. 333 - Deverão apresentar, mensalmente, a Declaração e Apuração Mensal do ICMS (DMA), Anexo 80, os contribuintes inscritos no cadastro estadual na condição de contribuintes normais, inclusive os que optarem pelo pagamento do imposto pelo regime de apuração em função da receita bruta, exceto as microempresas industriais e os estabelecimentos inscritos sob o código de atividade 57.02-3 (depósitos fechados) (Lei Complementar nº 63/90; Conv. SINIEF, de 15/12/70; Ajustes SINIEF 1/96, 3/96 e 7/96)."
 
-86 - O Â§ 3º do art. 333:
+86 - O § 3º do art. 333:
 
 "§ 3º. A DMA e a CS-DMA (Anexos 80 e 81) serão entregues à repartição fazendária em meio magnético, ou opcionalmente por meio eletrônico de transmissão de dados, devendo os valores ser informados em moeda nacional, considerando-se os centavos, tendo as vias do recibo de entrega a seguinte destinação:
 
@@ -720,7 +720,7 @@ II - no caso de ser feita a entrega por meio eletrônico de transmissão de dado
 
 "§ 6º. A repartição fazendária ou o posto de recepção atestará o recebimento da DMA e da CS-DMA mediante aposição de carimbo e data, além da assinatura e do cadastro do funcionário ou pessoa responsável pelo atendimento, nas 2 vias do recibo de entrega. Quanto se tratar de entrega por meio eletrônico de transmissão de dados, a recepção será comprovada mediante chancela eletrônica, contendo data, hora e número de controle gerado no ato da recepção, no recibo a que se refere o inciso II do § 3º."
 
-88 - O Â§ 9º do art. 333:
+88 - O § 9º do art. 333:
 
 "§ 9º. A Secretaria da Fazenda tornará disponível aos contribuintes do ICMS aplicativo em disquete para uso obrigatório na entrega da DMA e da CS-DMA (Ajuste SINIEF 3/96)."
 
@@ -728,29 +728,29 @@ II - no caso de ser feita a entrega por meio eletrônico de transmissão de dado
 
 "Art. 335. Os contribuintes inscritos no cadastro estadual na condição de microempresas industriais ou de microempresas comerciais varejistas apresentarão, anualmente, a Declaração do Movimento Econômico de Microempresa (DME), Anexo 82, à repartição fazendária do seu domicílio fiscal, até o dia 20 de março de cada ano, exceto os estabelecimentos inscritos sob o código de atividade 57.02-3 (depósitos fechados)."
 
-// 90 - O "caput" do inciso I do Â§ 3º do art. 335 :
+// 90 - O "caput" do inciso I do § 3º do art. 335 :
 
 "I- sua entrega poderá ser feita em meio magnético (Anexo 82-A), acompanhado do recibo de entrega gerado, em 3 vias, devendo os valores ser informados em moeda nacional, considerando-se os centavos, tendo as vias do recibo de entrega a seguinte destinação:"
 
-// 91 - O "caput" do inciso II do Â§ 3º do art. 335 :
+// 91 - O "caput" do inciso II do § 3º do art. 335 :
 
 "II- na hipótese de o contribuinte não poder apresentar a DME em meio magnético, será utilizado formulário próprio (Anexo 82), a ser fornecido pela repartição fiscal, sem ônus para o contribuinte, devendo ser preenchido datilograficamente ou em letra de forma, em 3 vias, sem emendas ou rasuras, considerando-se os centavos, as quais terão a seguinte destinação:"
 
-// 92 - O Â§ 4º do art. 335 :
+// 92 - O § 4º do art. 335 :
 
-"Â§ 4º. A repartição fazendária atestará o recebimento da DME mediante aposição de carimbo e data, além da assinatura e cadastro do funcionário responsável pelo atendimento, nas 3 vias do recibo de entrega ou do formulário próprio, conforme o caso, a depender de ser feita ou não a entrega em meio magnético."
+"§ 4º. A repartição fazendária atestará o recebimento da DME mediante aposição de carimbo e data, além da assinatura e cadastro do funcionário responsável pelo atendimento, nas 3 vias do recibo de entrega ou do formulário próprio, conforme o caso, a depender de ser feita ou não a entrega em meio magnético."
 
 93 - A alínea "b" do inciso I do art. 339:
 
-"b) possibilidade de utilização dos créditos relativos às aquisições de bens ou materiais de uso, consumo ou ativo imobilizado: art. 93, V, e Â§Â§ 11 e 12, e parágrafo único do presente artigo (direito ao crédito, escrituração, CIAP); art. 98, parágrafo único (transferência de crédito); art. 100, Â§Â§ 7º a 14 (estorno, cancelamento do crédito); arts. 106 a 110, art. 402 e art. 442, IV (crédito acumulado);"
+"b) possibilidade de utilização dos créditos relativos às aquisições de bens ou materiais de uso, consumo ou ativo imobilizado: art. 93, V, e §§ 11 e 12, e parágrafo único do presente artigo (direito ao crédito, escrituração, CIAP); art. 98, parágrafo único (transferência de crédito); art. 100, §§ 7º a 14 (estorno, cancelamento do crédito); arts. 106 a 110, art. 402 e art. 442, IV (crédito acumulado);"
 
 94 - A alínea "c" do inciso I do art. 339:
 
-"c) documentação e escrituração fiscal: art. 93, Â§Â§ 11 e 12, e parágrafo único do presente artigo (lançamentos - Registro de Entradas e Registro de Apuração); art. 98, parágrafo único (transferência de crédito); art. 322 (Registro de Entradas);"
+"c) documentação e escrituração fiscal: art. 93, §§ 11 e 12, e parágrafo único do presente artigo (lançamentos - Registro de Entradas e Registro de Apuração); art. 98, parágrafo único (transferência de crédito); art. 322 (Registro de Entradas);"
 
 95 - A alínea "h" do inciso II do art. 339:
 
-"h) documentação e escrituração da diferença de alíquotas: art. 93, Â§Â§ 11 e 12; art. 116, III, "b", 4; art. 322, Â§Â§ 4º e 5º; art. 230; art. 369, II; parágrafo único do presente artigo;"
+"h) documentação e escrituração da diferença de alíquotas: art. 93, §§ 11 e 12; art. 116, III, "b", 4; art. 322, §§ 4º e 5º; art. 230; art. 369, II; parágrafo único do presente artigo;"
 
 96 - O inciso IV do art. 339:
 
@@ -764,29 +764,29 @@ a) desincorporação:
 
 3 - base de cálculo: art. 83, I;
 
-b) estorno de crédito: art. 100, e Â§Â§ 7º a 14; parágrafo único do presente artigo;"
+b) estorno de crédito: art. 100, e §§ 7º a 14; parágrafo único do presente artigo;"
 
 97 - O inciso XLIII do art. 343:
 
 "XLIII- de 01/10/97 até 05/11/97, nas sucessivas saídas, dentro do Estado, dos insumos agropecuários de que cuida o art. 20."
 
-98 - O Â§ 2º do art. 344:
+98 - O § 2º do art. 344:
 
-"Â§ 2º. Não haverá diferimento do lançamento do imposto quando o adquirente ou destinatário não for inscrito na condição de contribuinte normal, sendo que:
+"§ 2º. Não haverá diferimento do lançamento do imposto quando o adquirente ou destinatário não for inscrito na condição de contribuinte normal, sendo que:
 
 I - esse requisito será observado pela repartição fazendária no ato da concessão da habilitação;
 
 II - se o adquirente ou destinatário for dispensado de habilitação, o pagamento do imposto será feito em atendimento ao disposto no art. 348."
 
-99 - O Â§ 3º do art. 345:
+99 - O § 3º do art. 345:
 
-"Â§ 3º. Não será concedida habilitação para operar no regime de diferimento a contribuinte que se encontrar em débito para com a fazenda pública estadual, inscrito em Dívida Ativa, enquanto não proceder à extinção da dívida, salvo nos casos de débitos parcelados que estejam sendo pontualmente pagos."
+"§ 3º. Não será concedida habilitação para operar no regime de diferimento a contribuinte que se encontrar em débito para com a fazenda pública estadual, inscrito em Dívida Ativa, enquanto não proceder à extinção da dívida, salvo nos casos de débitos parcelados que estejam sendo pontualmente pagos."
 
-100 - A alínea "c" do inciso I do Â§ 2º do art. 348:
+100 - A alínea "c" do inciso I do § 2º do art. 348:
 
 "c) no prazo previsto para o pagamento do ICMS relativo às operações próprias, devido pelo responsável, com o qual se confunde o imposto cujo lançamento tenha sido diferido, quando o termo final do diferimento for a entrada da mercadoria no estabelecimento, para abate ou industrialização por conta do destinatário, adotando-se como base de cálculo a pauta fiscal;"
 
-101 - O inciso II do Â§ 1º do art. 350:
+101 - O inciso II do § 1º do art. 350:
 
 "II- sua entrega será feita em meio magnético, devendo os valores ser informados em moeda nacional, considerando-se os centavos, tendo as vias do recibo de entrega a seguinte destinação:
 
@@ -794,19 +794,19 @@ a) 1ª via, dossiê do contribuinte;
 
 b) 2ª via, contribuinte, servindo como recibo de entrega."
 
-102 - O Â§ 2º do art. 350:
+102 - O § 2º do art. 350:
 
-"Â§ 2º. A DMD será entregue na repartição fiscal da circunscrição do contribuinte ou em qualquer outra Inspetoria Fazendária ou em postos previamente autorizados, inclusive no caso de não ter havido operação com ICMS diferido no período considerado."
+"§ 2º. A DMD será entregue na repartição fiscal da circunscrição do contribuinte ou em qualquer outra Inspetoria Fazendária ou em postos previamente autorizados, inclusive no caso de não ter havido operação com ICMS diferido no período considerado."
 
-103 - O Â§ 3º do art. 350:
+103 - O § 3º do art. 350:
 
-"Â§ 3º. O contribuinte que deixar de apresentar a DMD por mais de 2 meses consecutivos terá cancelada sua habilitação, por ato do Diretor do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda, até que providencie a atualização das informações e requeira a regularização de sua situação cadastral."
+"§ 3º. O contribuinte que deixar de apresentar a DMD por mais de 2 meses consecutivos terá cancelada sua habilitação, por ato do Diretor do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda, até que providencie a atualização das informações e requeira a regularização de sua situação cadastral."
 
-104 - O inciso III do Â§ 1º do art. 359:
+104 - O inciso III do § 1º do art. 359:
 
 "III- mercadorias destinadas a fornecedores de refeições, restaurantes, cantinas, bares, hotéis, motéis, pousadas e similares, para emprego no preparo de refeições ou de produtos alimentícios sujeitos a tributação;"
 
-105 - A alínea "b" do inciso VI do Â§ 1º do art. 359, com efeitos retroativos a 01/1/98:
+105 - A alínea "b" do inciso VI do § 1º do art. 359, com efeitos retroativos a 01/1/98:
 
 // "b) para uso ou consumo, a partir de 01/1/2000 ( Lei nº 7.247/97 )."
 
@@ -816,11 +816,11 @@ b) 2ª via, contribuinte, servindo como recibo de entrega."
 
 107 - O art. 392:
 
-"Art. 392 - Como faculdade prevista no Â§ 5º do art. 27 da Lei nº 7.014/96, as microempresas industriais enquadradas no regime de apuração do imposto em função da receita bruta poderão beneficiar-se dos incentivos creditícios do Programa de Crédito Especial à Microempresa (PROCEM) junto ao sistema financeiro do Estado, tomando como referência as vendas de mercadorias sujeitas ao ICMS, conforme as normas do regulamento daquele Programa."
+"Art. 392 - Como faculdade prevista no § 5º do art. 27 da Lei nº 7.014/96, as microempresas industriais enquadradas no regime de apuração do imposto em função da receita bruta poderão beneficiar-se dos incentivos creditícios do Programa de Crédito Especial à Microempresa (PROCEM) junto ao sistema financeiro do Estado, tomando como referência as vendas de mercadorias sujeitas ao ICMS, conforme as normas do regulamento daquele Programa."
 
 108 - O parágrafo único do art. 393:
 
-"Parágrafo único. Como faculdade prevista no Â§ 5º do art. 27 da Lei nº 7.014/96, as microempresas comerciais varejistas e as microempresas ambulantes poderão beneficiar-se dos incentivos creditícios do Programa de Crédito Especial à Microempresa (PROCEM) junto ao sistema financeiro do Estado, tomando como referência as vendas de mercadorias sujeitas ao ICMS, conforme as normas do regulamento daquele Programa."
+"Parágrafo único. Como faculdade prevista no § 5º do art. 27 da Lei nº 7.014/96, as microempresas comerciais varejistas e as microempresas ambulantes poderão beneficiar-se dos incentivos creditícios do Programa de Crédito Especial à Microempresa (PROCEM) junto ao sistema financeiro do Estado, tomando como referência as vendas de mercadorias sujeitas ao ICMS, conforme as normas do regulamento daquele Programa."
 
 109 - A alínea "d" do inciso II do art. 394:
 
@@ -836,7 +836,7 @@ b) 2ª via, contribuinte, servindo como recibo de entrega."
 
 112 - O Capítulo XXX do Título III, compreendendo os arts. 504 e 505:
 
-"CAPÃTULO XXX DAS OPERAÇÕES REALIZADAS POR CONTRIBUINTES OPTANTES PELO PAGAMENTO DO IMPOSTO EM FUNÇÃO DA RECEITA BRUTA
+"CAPÍTULO XXX DAS OPERAÇÕES REALIZADAS POR CONTRIBUINTES OPTANTES PELO PAGAMENTO DO IMPOSTO EM FUNÇÃO DA RECEITA BRUTA
 
 SEÇÃO I - Das Operações Realizadas por Restaurantes, Churrascarias, Pizzarias, Lanchonetes, Bares, Padarias, Pastelarias, Confeitarias, Doçarias, Bombonerias, Sorveterias, Casas de Chá, Lojas de "Delicatessen", Serviços de "Buffet", Hotéis, Motéis, Pousadas, Fornecedores de Refeições e Outros Serviços de Alimentação
 
@@ -884,7 +884,7 @@ b) deixar de exercer, com exclusividade, atividade compatível com o regime, na 
 
 c) prestar declarações inexatas, hipótese em que será exigido o imposto que houver deixado de recolher, em cotejo com os critérios de apuração do imposto pelo regime de apuração normal, sem prejuízo dos acréscimos legais e da aplicação das sanções cabíveis.
 
-I - observar-se-ão as regras de escrituração do Â§ 11 do art. 93;
+I - observar-se-ão as regras de escrituração do § 11 do art. 93;
 
 II - não obstante o cálculo do imposto a ser recolhido ser feito pelo regime de apuração em função da receita bruta, o valor do crédito a ser utilizado pelo adquirente ou destinatário será o correspondente ao imposto devido sobre a operação.
 
@@ -900,11 +900,11 @@ II - base de cálculo: art. 59, I e III;
 
 III - isenção, nos fornecimentos de refeições e alimentação: art. 32, X e XI;
 
-IV - diferimento do lançamento do imposto: art. 343, XVIII; art. 344, Â§ 1º, III, "a";
+IV - diferimento do lançamento do imposto: art. 343, XVIII; art. 344, § 1º, III, "a";
 
 V - crédito fiscal:
 
-a) nas aquisições de mercadorias com imposto pago por antecipação: art. 359, Â§ 1º, III; art. 506;
+a) nas aquisições de mercadorias com imposto pago por antecipação: art. 359, § 1º, III; art. 506;
 
 b) nas aquisições de produtos derivados do abate de gado art. 450;
 
@@ -978,45 +978,45 @@ f) se encontrar em débito com a fazenda pública estadual, inscrito em Dívida 
 
 g) obtiver receita bruta mensal superior ao valor correspondente a 30.000 UPFs-BA, em qualquer período de apuração.
 
-I - observar-se-ão as regras de escrituração do Â§ 11 do art. 93;
+I - observar-se-ão as regras de escrituração do § 11 do art. 93;
 
 II - não obstante o cálculo do imposto a ser recolhido ser feito pelo regime de apuração em função da receita bruta, o valor do crédito a ser utilizado pelo adquirente ou destinatário será o correspondente ao imposto devido sobre a operação.
 
-113 - O Â§ 8º do art. 506:
+113 - O § 8º do art. 506:
 
-"Â§ 8º. As padarias e pastelarias que optarem pelo regime de apuração em função da receita bruta observarão, ainda, as regras do art. 504."
+"§ 8º. As padarias e pastelarias que optarem pelo regime de apuração em função da receita bruta observarão, ainda, as regras do art. 504."
 
 114 - O subitem 2.1 da alínea "a" do inciso II do art. 511, efeitos a partir de 01/2/98:
 
 "2.1 - o estabelecimento distribuidor de combustíveis destinatário elaborará relação mensal, em 4 vias, conforme modelo do Anexo III do Convênio ICMS 105/92, com a configuração dada pelo Convênio ICMS 130/97, para o álcool etílico anidro para fins carburantes, devendo remeter, até o quinto dia do mês subseqüente à entrada, uma via para a empresa refinadora de petróleo ou suas bases, outra via para a unidade federada remetente do álcool anidro, e outra via à unidade federada onde estiver localizada a distribuidora, retendo a quarta via (Conv. ICMS 130/97);"
 
-115 - A alínea "b" do inciso II do Â§ 4º do art. 512, efeitos a partir de 18/12/97:
+115 - A alínea "b" do inciso II do § 4º do art. 512, efeitos a partir de 18/12/97:
 
 "b) óleo diesel, nas operações internas e interestaduais em que o sujeito passivo por substituição seja a refinaria de petróleo ou suas bases (Conv. ICMS 128/97):
 
-116 - A alínea "a" do inciso III do Â§ 4º do art. 512:
+116 - A alínea "a" do inciso III do § 4º do art. 512:
 
 "a) os percentuais de margem de valor adicionado (MVA) são os constantes no item 3 da alínea "a" e na alínea "b" do inciso anterior, a serem aplicados sobre o valor da base de cálculo definida no "caput" deste parágrafo, tomando-se como valor da operação o preço FOB (Convs. ICMS 105/92, 80/97 e 128/97);"
 
-117 - O inciso II do Â§ 11 do art. 512, efeitos a partir de 01/2/98:
+117 - O inciso II do § 11 do art. 512, efeitos a partir de 01/2/98:
 
 "II- elaborar relatório mensal, em 4 vias, por unidade federada de destino, conforme modelo do Anexo II do Convênio ICMS 105/92, com a configuração dada pelo Convênio ICMS 130/97 (Convs. ICMS 3/97 e 130/97);"
 
-118 - O inciso II do Â§ 12 do art. 512, efeitos a partir de 01/2/98:
+118 - O inciso II do § 12 do art. 512, efeitos a partir de 01/2/98:
 
 "II- na hipótese de a retenção ter sido efetuada pelo industrial, a distribuidora, com base na relação a que se refere a alínea "c" do inciso III, deverá elaborar relatório conforme modelo do Anexo VI do Convênio ICMS 105/92, com a configuração dada pelo Convênio ICMS 130/97, e entregá-lo até o dia 5 do mês subseqüente ao sujeito passivo por substituição, remetendo cópias para as unidades federadas de origem e de destino (Convs. ICMS 126/95, 31/97 e 130/97);"
 
-119 - O "caput" do Â§ 4º do art. 525:
+119 - O "caput" do § 4º do art. 525:
 
-"Â§ 4º. A Requisição de Peças, enfeixada em blocos de 20 ou de 50 jogos, será emitida em, no mínimo, 2 vias, que terão a seguinte destinação:"
+"§ 4º. A Requisição de Peças, enfeixada em blocos de 20 ou de 50 jogos, será emitida em, no mínimo, 2 vias, que terão a seguinte destinação:"
 
 120 - A alínea "a" do inciso II do art. 533:
 
 "a) será emitida Nota Fiscal para baixa no estoque e estorno do crédito fiscal relativo à entrada ou aquisição das mercadorias, ou para desincorporação do bem, conforme o caso, sendo que, em caso de bem do ativo imobilizado, será feito o estorno do crédito porventura também escriturado no documento denominado Controle de Crédito de ICMS do Ativo Permanente (CIAP) de que cuida o parágrafo único do art. 339;"
 
-121 - O Â§ 2º do art. 563:
+121 - O § 2º do art. 563:
 
-"Â§ 2º. Inscrever-se-á na repartição fiscal do seu domicílio a pessoa jurídica que se dedicar à prática de arrendamento mercantil ("leasing"), na condição de arrendadora (art. 150, V, "c", e art. 154, V, "b")."
+"§ 2º. Inscrever-se-á na repartição fiscal do seu domicílio a pessoa jurídica que se dedicar à prática de arrendamento mercantil ("leasing"), na condição de arrendadora (art. 150, V, "c", e art. 154, V, "b")."
 
 122 - A alínea "b" do inciso I do parágrafo único do art. 624:
 
@@ -1032,9 +1032,9 @@ II - não obstante o cálculo do imposto a ser recolhido ser feito pelo regime d
 
 "III- para os efeitos da alínea "b" do inciso I, conforme o caso, será:"
 
-124 - O Â§ 3º do art. 684:
+124 - O § 3º do art. 684:
 
-"Â§ 3º. Uma vez protocolizado o pedido, a Inspetoria Fiscal procederá ao seu exame e emitirá parecer e decisão, no prazo de 15 dias, contado da data do recebimento ou de sua devolução, em caso de diligência."
+"§ 3º. Uma vez protocolizado o pedido, a Inspetoria Fiscal procederá ao seu exame e emitirá parecer e decisão, no prazo de 15 dias, contado da data do recebimento ou de sua devolução, em caso de diligência."
 
 125 - O parágrafo único do art. 711:
 
@@ -1044,9 +1044,9 @@ II - não obstante o cálculo do imposto a ser recolhido ser feito pelo regime d
 
 "XIV- dispositivo inibidor do funcionamento do ECF, na hipótese de término da bobina autocopiativa destinada à impressão da Fita-Detalhe e do documento original (Conv. ICMS 132/97);"
 
-127 - O Â§ 5º do art. 778, efeitos a partir de 01/3/98:
+127 - O § 5º do art. 778, efeitos a partir de 01/3/98:
 
-"Â§ 5º. A bobina de papel para uso em ECF deve atender, no mínimo, às seguintes disposições, vedada a utilização de papel contendo revestimento químico agente e reagente na mesma face (tipo "self") (Convs. ICMS 73/97 e 132/97):
+"§ 5º. A bobina de papel para uso em ECF deve atender, no mínimo, às seguintes disposições, vedada a utilização de papel contendo revestimento químico agente e reagente na mesma face (tipo "self") (Convs. ICMS 73/97 e 132/97):
 
 I - ser autocopiativa com, no mínimo, 2 vias;
 
@@ -1068,9 +1068,9 @@ V - ter comprimento mínimo de 10 metros para bobinas com 3 vias, e 20 metros pa
 
 VI - no caso de bobina com 3 vias, a via intermediária deve conter, na frente, revestimento químico reagente e, no verso, revestimento químico agente ("coating front and back")."
 
-128 - O Â§ 6º do art. 778, efeitos a partir de 01/3/98:
+128 - O § 6º do art. 778, efeitos a partir de 01/3/98:
 
-"Â§ 6º. No caso de ECF-MR com duas estações impressoras e sem possibilidade de interligação a computador, aplicam-se apenas as exigências contidas no inciso II e nas alíneas "b" dos incisos III e IV do parágrafo anterior, hipótese em que a bobina de papel deverá ter comprimento mínimo de 25 metros (Convs. ICMS 73/97 e 132/97)."
+"§ 6º. No caso de ECF-MR com duas estações impressoras e sem possibilidade de interligação a computador, aplicam-se apenas as exigências contidas no inciso II e nas alíneas "b" dos incisos III e IV do parágrafo anterior, hipótese em que a bobina de papel deverá ter comprimento mínimo de 25 metros (Convs. ICMS 73/97 e 132/97)."
 
 129 - O parágrafo único do art. 779, efeitos a partir de 01/3/98:
 
@@ -1114,9 +1114,9 @@ I - os equipamentos homologados pela COTEPE/ICMS existentes em estoque em 31/12/
 
 II - os fabricantes dos equipamentos a que se refere o inciso anterior deveriam informar à COTEPE/ICMS, até 10/1/96, por escrito, os respectivos estoques, discriminando a marca, o modelo e o número de fabricação do equipamento (Conv. ICMS 130/95)."
 
-134 - O Â§ 4º do art. 902:
+134 - O § 4º do art. 902:
 
-"Â§ 4º. Não será concedido regime especial a contribuinte que se encontrar em débito com a fazenda pública estadual, quando já inscrito em Dívida Ativa, enquanto não proceder à extinção da dívida, salvo nos casos de débitos parcelados que estejam sendo pontualmente pagos."
+"§ 4º. Não será concedido regime especial a contribuinte que se encontrar em débito com a fazenda pública estadual, quando já inscrito em Dívida Ativa, enquanto não proceder à extinção da dívida, salvo nos casos de débitos parcelados que estejam sendo pontualmente pagos."
 
 135 - A alínea "a" do inciso XV do art. 915:
 
@@ -1236,9 +1236,9 @@ b) placas (lajes) para pavimentação ou revestimento, vidradas ou esmaltadas (N
 
 c) azulejos e ladrilhos, decorados ou não (NBM/SH 6908.90.00)."
 
-147 - O Â§ 16 ao art. 93:
+147 - O § 16 ao art. 93:
 
-"Â§ 16. No caso de serviço de comunicação cujo documento fiscal indique como tomador o nome de terceiro que não o efetivo usuário, por se tratar de aparelho ou equipamento locado, arrendado ou cedido em comodato, a utilização do crédito fiscal pelo usuário do serviço condiciona-se a que:
+"§ 16. No caso de serviço de comunicação cujo documento fiscal indique como tomador o nome de terceiro que não o efetivo usuário, por se tratar de aparelho ou equipamento locado, arrendado ou cedido em comodato, a utilização do crédito fiscal pelo usuário do serviço condiciona-se a que:
 
 I - haja comprovação do fato mediante documentação regular;
 
@@ -1260,7 +1260,7 @@ b) para fazer jus ao crédito de que cuida este inciso, deverá o contribuinte h
 
 d) os Secretários da Fazenda e da Indústria, Comércio e Mineração, no âmbito das respectivas competências, estabelecerão as condições necessárias à habilitação de contribuinte para fruição do presente benefício fiscal;"
 
-"XV- aos fabricantes de artigos de borracha para uso médico-cirúrgico, pessoal e doméstico (código de atividade 18.51-6), nas saídas de produtos em cuja industrialização sejam aplicadas mercadorias recebidas com o tratamento fiscal previsto nos incisos XLIV e XLV do art. 343, enquanto perdurar o tratamento ali disciplinado, sendo que, na definição do valor do crédito a ser utilizado, serão observados os critérios e condições do Â§ 7º do art. 347;"
+"XV- aos fabricantes de artigos de borracha para uso médico-cirúrgico, pessoal e doméstico (código de atividade 18.51-6), nas saídas de produtos em cuja industrialização sejam aplicadas mercadorias recebidas com o tratamento fiscal previsto nos incisos XLIV e XLV do art. 343, enquanto perdurar o tratamento ali disciplinado, sendo que, na definição do valor do crédito a ser utilizado, serão observados os critérios e condições do § 7º do art. 347;"
 
 "XVI- nas operações com gado e produtos resultantes do seu abate (arts. 444 a 464):
 
@@ -1310,9 +1310,9 @@ a) terá como natureza da operação a expressão "Transferência de crédito: a
 
 b) conterá o destaque do crédito fiscal a ser transferido para o estabelecimento de destino, que corresponderá ao valor do crédito a ser estornado pelo estabelecimento de origem, atendidas as regras do parágrafo único do art. 339."
 
-150 - O Â§ 14 ao art. 100:
+150 - O § 14 ao art. 100:
 
-"Â§ 14. Nas transferências de bens do ativo imobilizado entre estabelecimentos do mesmo titular, para os efeitos do Â§ 7º, serão adotadas as regras do:
+"§ 14. Nas transferências de bens do ativo imobilizado entre estabelecimentos do mesmo titular, para os efeitos do § 7º, serão adotadas as regras do:
 
 I - art. 98, parágrafo único, nas transferências internas;
 
@@ -1330,9 +1330,9 @@ II - art. 624, nas transferências interestaduais."
 
 "XI- às operações de que cuida o inciso XI do art. 87, no tocante ao imposto da operação própria do substituto tributário, enquanto perdurar aquele benefício."
 
-153 - O Â§ 6º ao art. 109:
+153 - O § 6º ao art. 109:
 
-"Â§ 6º. O cálculo do crédito fiscal acumulado, quando, simultaneamente com as operações com direito à manutenção do crédito, o contribuinte também efetuar operações em que não faça jus ao mesmo direito, será feito em função das regras dos Â§Â§ 1º e 2º do art. 100."
+"§ 6º. O cálculo do crédito fiscal acumulado, quando, simultaneamente com as operações com direito à manutenção do crédito, o contribuinte também efetuar operações em que não faça jus ao mesmo direito, será feito em função das regras dos §§ 1º e 2º do art. 100."
 
 154 - O inciso III ao art. 118:
 
@@ -1344,33 +1344,33 @@ II - art. 624, nas transferências interestaduais."
 
 156 - Os incisos VIII e IX ao art. 171:
 
-"VIII- nas hipóteses do art. 333, Â§ 11, e do art. 335, Â§ 7º;"
+"VIII- nas hipóteses do art. 333, § 11, e do art. 335, § 7º;"
 
 "IX- quando o contribuinte deixar de atender a intimações referentes a programações fiscais específicas, eventualmente programadas e autorizadas mediante Portaria do Secretário da Fazenda, desde que regularmente intimado por escrito."
 
-157 - o Â§ 6º ao art. 193:
+157 - o § 6º ao art. 193:
 
-"Â§ 6º Tratando-se de produtor ou extrator não equiparado a comerciante ou a industrial que, por opção própria, houver obtido inscrição no cadastro estadual na condição de contribuinte especial, a autorização para impressão de documentos fiscais dependerá de prévia autorização mediante regime especial, ouvida a repartição fazendária local."
+"§ 6º Tratando-se de produtor ou extrator não equiparado a comerciante ou a industrial que, por opção própria, houver obtido inscrição no cadastro estadual na condição de contribuinte especial, a autorização para impressão de documentos fiscais dependerá de prévia autorização mediante regime especial, ouvida a repartição fazendária local."
 
-158 - O Â§ 7º ao art. 202:
+158 - O § 7º ao art. 202:
 
-"Â§ 7º. É vedada a utilização simultânea dos modelos 1 e 1-A da Nota Fiscal, salvo quando adotadas séries distintas, nos termos do inciso I do art. 200 (Ajustes SINIEF 4/95 e 9/97)."
+"§ 7º. É vedada a utilização simultânea dos modelos 1 e 1-A da Nota Fiscal, salvo quando adotadas séries distintas, nos termos do inciso I do art. 200 (Ajustes SINIEF 4/95 e 9/97)."
 
 159 - O inciso X ao art. 315:
 
 "X- estabelecimentos industriais do ramo de vestuário, calçados e artefatos de tecidos - dispensa parcial: art. 505, XVIII."
 
-160 - Os Â§Â§ 11 e 12 ao art. 333:
+160 - Os §§ 11 e 12 ao art. 333:
 
-"Â§ 11. O contribuinte que deixar de apresentar a DMA e, quando for o caso, a CS-DMA, por mais de 2 meses consecutivos ou 5 meses alternados, no mesmo exercício, será intimado para regularizar a sua inscrição estadual, sob pena de cancelamento, por ato do Diretor do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda (art. 171, Â§ 2º), sendo que, após providenciar a atualização das informações, poderá requerer a regularização de sua situação cadastral."
+"§ 11. O contribuinte que deixar de apresentar a DMA e, quando for o caso, a CS-DMA, por mais de 2 meses consecutivos ou 5 meses alternados, no mesmo exercício, será intimado para regularizar a sua inscrição estadual, sob pena de cancelamento, por ato do Diretor do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda (art. 171, § 2º), sendo que, após providenciar a atualização das informações, poderá requerer a regularização de sua situação cadastral."
 
-"Â§ 12. A Secretaria da Fazenda, quando solicitada pelas Prefeituras Municipais, disponibilizará relatórios, preexistentes, dos documentos previstos no "caput", a fim de que possam acompanhar e controlar a movimentação econômica do seu município."
+"§ 12. A Secretaria da Fazenda, quando solicitada pelas Prefeituras Municipais, disponibilizará relatórios, preexistentes, dos documentos previstos no "caput", a fim de que possam acompanhar e controlar a movimentação econômica do seu município."
 
-161 - Os Â§Â§ 6º e 7º ao art. 335:
+161 - Os §§ 6º e 7º ao art. 335:
 
-"Â§ 6º. A apresentação da DME, quando em meio magnético, poderá ser feita na repartição fiscal do domicílio tributário do contribuinte ou em qualquer outra Inspetoria Fiscal, ou em postos previamente autorizados."
+"§ 6º. A apresentação da DME, quando em meio magnético, poderá ser feita na repartição fiscal do domicílio tributário do contribuinte ou em qualquer outra Inspetoria Fiscal, ou em postos previamente autorizados."
 
-"Â§ 7º. O contribuinte que deixar de apresentar a DME por 2 anos consecutivos terá cancelada a sua inscrição estadual, por ato do Diretor do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda, até que providencie a atualização das informações e requeira a regularização de sua situação cadastral."
+"§ 7º. O contribuinte que deixar de apresentar a DME por 2 anos consecutivos terá cancelada a sua inscrição estadual, por ato do Diretor do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda, até que providencie a atualização das informações e requeira a regularização de sua situação cadastral."
 
 162 - O inciso VII ao art. 339:
 
@@ -1378,17 +1378,17 @@ II - art. 624, nas transferências interestaduais."
 
 a) direito ao crédito: art. 93, V;
 
-b) escrituração fiscal: art. 93, Â§Â§ 11 e 12; parágrafo único do presente artigo;
+b) escrituração fiscal: art. 93, §§ 11 e 12; parágrafo único do presente artigo;
 
 c) transferência de crédito, nas transferências internas de bens do ativo imobilizado: art. 98, parágrafo único;
 
-d) estorno do crédito: art. 100, Â§Â§ 7º a 14;
+d) estorno do crédito: art. 100, §§ 7º a 14;
 
 e) crédito acumulado: arts. 106 a 110, art. 402 e art. 442, IV."
 
 163 - O seguinte parágrafo ao art. 339, surtindo efeitos a partir de 01/3/98:
 
-"Parágrafo único. Além dos lançamentos convencionais, em conjunto com os demais créditos fiscais, para efeito da compensação entre débitos e créditos do imposto (art. 93, Â§ 11), os créditos resultantes de operações e prestações relativas a entradas de bens destinados ao ativo imobilizado serão objeto de outro lançamento, no documento denominado Controle de Crédito de ICMS do Ativo Permanente (CIAP), observado o seguinte (Ajuste SINIEF 8/97):
+"Parágrafo único. Além dos lançamentos convencionais, em conjunto com os demais créditos fiscais, para efeito da compensação entre débitos e créditos do imposto (art. 93, § 11), os créditos resultantes de operações e prestações relativas a entradas de bens destinados ao ativo imobilizado serão objeto de outro lançamento, no documento denominado Controle de Crédito de ICMS do Ativo Permanente (CIAP), observado o seguinte (Ajuste SINIEF 8/97):
 
 FINALIDADE
 
@@ -1448,21 +1448,21 @@ e) quadro 3: Demonstrativo do Estorno de Crédito:
 
 5 - coluna 5 - "Fração Mensal": o quociente de 1/60 (um sessenta avos);
 
-6 - coluna 6 - "Estorno por Saídas Isentas ou Não Tributadas": o valor do estorno de crédito proporcional ao valor das saídas e prestações isentas ou não tributadas ocorridas no mês, encontrado mediante a multiplicação do coeficiente de estorno pelo saldo acumulado e pela fração mensal (art. 100, Â§ 10);
+6 - coluna 6 - "Estorno por Saídas Isentas ou Não Tributadas": o valor do estorno de crédito proporcional ao valor das saídas e prestações isentas ou não tributadas ocorridas no mês, encontrado mediante a multiplicação do coeficiente de estorno pelo saldo acumulado e pela fração mensal (art. 100, § 10);
 
-7 - coluna 7 - "Estorno por Saída ou Perda": o valor do estorno do crédito em função de perecimento, extravio, deterioração ou de alienação do bem antes de completado o qüinqüênio, contado da data de sua aquisição, ou, ainda, em outra situação estabelecida expressamente na legislação, deduzindo-se, se for o caso, o valor dos estornos ocorridos no ano da saída ou perda (art. 100, Â§ 7º);
+7 - coluna 7 - "Estorno por Saída ou Perda": o valor do estorno do crédito em função de perecimento, extravio, deterioração ou de alienação do bem antes de completado o qüinqüênio, contado da data de sua aquisição, ou, ainda, em outra situação estabelecida expressamente na legislação, deduzindo-se, se for o caso, o valor dos estornos ocorridos no ano da saída ou perda (art. 100, § 7º);
 
 8 - coluna 8 - "Total do Estorno Mensal": o valor obtido mediante a soma dos valores escriturados nas colunas "Estorno por Saídas Isentas ou Não Tributadas" e "Estorno por Saída ou Perda", cujo resultado deve ser escriturado no Registro de Apuração do ICMS, no quadro "Débito do Imposto - Estornos de Créditos";
 
 f) o saldo acumulado não sofrerá redução em função do estorno mensal de crédito, somente se alterando com nova aquisição ou na ocorrência de alienação, transferência, perecimento, extravio, deterioração, baixa ou outra movimentação de bem;
 
-g) na alienação do bem, além da escrituração de baixa do valor total do crédito apropriado quando de sua aquisição, na coluna "Saída ou Baixa" do quadro 2, o contribuinte deverá escriturar, na coluna 7 - "Estorno por Saída ou Perda" - do quadro 3, o valor do crédito total apropriado, se a alienação ocorrer no primeiro ano de utilização, ou parcial, se ocorrer após esse prazo e até o final do qüinqüênio (art. 100, Â§ 7º);
+g) na alienação do bem, além da escrituração de baixa do valor total do crédito apropriado quando de sua aquisição, na coluna "Saída ou Baixa" do quadro 2, o contribuinte deverá escriturar, na coluna 7 - "Estorno por Saída ou Perda" - do quadro 3, o valor do crédito total apropriado, se a alienação ocorrer no primeiro ano de utilização, ou parcial, se ocorrer após esse prazo e até o final do qüinqüênio (art. 100, § 7º);
 
 h) na transferência do bem, a escrituração da baixa do crédito relativo à sua aquisição será feita:
 
 1 - pelo valor total, apenas na coluna "Saída ou Baixa" do quadro 2, quando a legislação estadual previr a incidência do imposto nessa operação (art. 624, parágrafo único);
 
-2 - pelo valor total, na coluna "Saída ou Baixa" do quadro 2, e pelo valor proporcional ao período restante para completar o qüinqüênio, na coluna 7 - "Estorno por Saída ou Perda" - do quadro 3, quando a legislação estadual previr a não-incidência ou isenção do imposto nessa operação (art. 6º, VIII; art. 27, I, e Â§ 2º);
+2 - pelo valor total, na coluna "Saída ou Baixa" do quadro 2, e pelo valor proporcional ao período restante para completar o qüinqüênio, na coluna 7 - "Estorno por Saída ou Perda" - do quadro 3, quando a legislação estadual previr a não-incidência ou isenção do imposto nessa operação (art. 6º, VIII; art. 27, I, e § 2º);
 
 i) após decorrido o prazo de 5 anos, contado da data de aquisição do bem, deverá ser escriturada a baixa do valor total do crédito apropriado quando da entrada, apenas na coluna "Saída ou Baixa" do quadro 2;
 
@@ -1506,7 +1506,7 @@ d) quadro 3 - "Saída": as informações fiscais relativas à saída do bem, con
 
 3 - "Data da Saída": a data da saída do bem do estabelecimento do contribuinte;
 
-e) quadro 4 - "Estorno Mensal": destina-se à escrituração, nas colunas sob os títulos correspondentes do 1º ao 5º ano, do estorno proporcional à relação entre as saídas e prestações isentas e/ou não tributadas e o total das saídas e prestações escrituradas no mês, contendo os seguintes campos (art. 100, Â§ 10):
+e) quadro 4 - "Estorno Mensal": destina-se à escrituração, nas colunas sob os títulos correspondentes do 1º ao 5º ano, do estorno proporcional à relação entre as saídas e prestações isentas e/ou não tributadas e o total das saídas e prestações escrituradas no mês, contendo os seguintes campos (art. 100, § 10):
 
 1 - "Mês": o mês objeto de escrituração;
 
@@ -1514,7 +1514,7 @@ e) quadro 4 - "Estorno Mensal": destina-se à escrituração, nas colunas sob os
 
 3 - "Valor": o valor do estorno, que será obtido pela multiplicação do fator pelo valor do crédito apropriado por ocasião da entrada do bem;
 
-f) quadro 5 - "Estorno por Saída ou Perda": destina-se à escrituração do saldo sujeito ao estorno, quando ocorrer perecimento, extravio, deterioração ou alienação do bem antes de completado o qüinqüênio, contado da data da sua aquisição, ou, ainda, em outra situação estabelecida expressamente na legislação estadual, contendo os seguintes campos (art. 100, Â§ 7º):
+f) quadro 5 - "Estorno por Saída ou Perda": destina-se à escrituração do saldo sujeito ao estorno, quando ocorrer perecimento, extravio, deterioração ou alienação do bem antes de completado o qüinqüênio, contado da data da sua aquisição, ou, ainda, em outra situação estabelecida expressamente na legislação estadual, contendo os seguintes campos (art. 100, § 7º):
 
 1 - "Ano": o ano da ocorrência;
 
@@ -1594,7 +1594,7 @@ i) para efeito dos procedimentos disciplinados na alínea anteriores, será obse
 
 165 - Os incisos XLIV, XLV, XLVI, XLVII e XLVIII ao art. 343:
 
-"XLIV- de 01/3/97 até 31/12/99, nas entradas, no estabelecimento do importador, das seguintes mercadorias, desde que as importações sejam efetuadas por estabelecimentos industriais que se dediquem à fabricação de artigos de borracha para uso médico-cirúrgico, pessoal e doméstico (código de atividade 18.51-6), para o momento em que ocorrer a saída das mercadorias para outra unidade da Federação ou para o exterior ou a saída dos produtos resultantes de sua industrialização (art. 347, Â§ 7º):
+"XLIV- de 01/3/97 até 31/12/99, nas entradas, no estabelecimento do importador, das seguintes mercadorias, desde que as importações sejam efetuadas por estabelecimentos industriais que se dediquem à fabricação de artigos de borracha para uso médico-cirúrgico, pessoal e doméstico (código de atividade 18.51-6), para o momento em que ocorrer a saída das mercadorias para outra unidade da Federação ou para o exterior ou a saída dos produtos resultantes de sua industrialização (art. 347, § 7º):
 
 a) borracha natural, balata, gutapercha, guaiúle, chicle e gomas naturais análogas, em formas primárias ou em chapas, folhas ou tiras - NBM/SH 4001;
 
@@ -1614,7 +1614,7 @@ f) outras:
 
 3 - outras - NBM/SH 4001.29.90;"
 
-"XLV- de 01/3/97 até 31/12/99, nas saídas internas das mercadorias especificadas nas alíneas do inciso anterior, efetuadas por estabelecimento beneficiador de látices naturais de borracha, quando destinados a estabelecimento industrial que satisfaça às exigências previstas no inciso precedente, para o momento em que ocorrer a saída das mercadorias para outra unidade da Federação ou para o exterior ou a saída dos produtos resultantes de sua industrialização (art. 347, Â§ 7º);"
+"XLV- de 01/3/97 até 31/12/99, nas saídas internas das mercadorias especificadas nas alíneas do inciso anterior, efetuadas por estabelecimento beneficiador de látices naturais de borracha, quando destinados a estabelecimento industrial que satisfaça às exigências previstas no inciso precedente, para o momento em que ocorrer a saída das mercadorias para outra unidade da Federação ou para o exterior ou a saída dos produtos resultantes de sua industrialização (art. 347, § 7º);"
 
 "XLVI- a partir de 20/11/97, nos recebimentos, do exterior, de chapas de alumínio, em bobinas, para fabricação de tampas de latas ("Aluminium tabotock") e "chaves" de abertura ("Aluminium endstock"), classificadas na posição 7606.92.00 da NBM/SH, quando importadas por estabelecimento industrial inscrito neste Estado sob o código de atividades 11.51-4 ? fabricação de latas e folhas-de-flandres ? , ainda que as mercadorias sejam desembarcadas em porto ou aeroporto situado fora deste Estado, quando destinadas ao fabrico de produtos desse setor, para o momento em que ocorrer a saída:
 
@@ -1648,13 +1648,13 @@ b) a comprovação da ausência de similaridade aludida no item 1 da alínea ant
 
 c) o interessado deverá firmar declaração no sentido de que os bens se destinam a utilização exclusiva na implantação, ampliação ou automação da planta de produção, conforme o caso."
 
-166 - O Â§ 7º ao art. 347:
+166 - O § 7º ao art. 347:
 
-"Â§ 7º. Relativamente às hipóteses dos incisos XLIV e XLV do art. 343, enquanto perdurar o tratamento fiscal ali disciplinado, os estabelecimentos fabricantes de artigos de borracha para uso médico-cirúrgico, pessoal e doméstico (código de atividade 18.51-6), nas saídas de produtos em cuja industrialização sejam aplicadas mercadorias recebidas com diferimento do lançamento do imposto em decorrência do tratamento fiscal previsto nos aludidos incisos, poderão utilizar como crédito fiscal o valor do imposto destacado no documento fiscal correspondente às saídas, sob a condição de que não sejam utilizados os créditos fiscais relativos à aquisição de outros insumos destinados a emprego na fabricação dos produtos contemplados com o benefício de que cuida este parágrafo."
+"§ 7º. Relativamente às hipóteses dos incisos XLIV e XLV do art. 343, enquanto perdurar o tratamento fiscal ali disciplinado, os estabelecimentos fabricantes de artigos de borracha para uso médico-cirúrgico, pessoal e doméstico (código de atividade 18.51-6), nas saídas de produtos em cuja industrialização sejam aplicadas mercadorias recebidas com diferimento do lançamento do imposto em decorrência do tratamento fiscal previsto nos aludidos incisos, poderão utilizar como crédito fiscal o valor do imposto destacado no documento fiscal correspondente às saídas, sob a condição de que não sejam utilizados os créditos fiscais relativos à aquisição de outros insumos destinados a emprego na fabricação dos produtos contemplados com o benefício de que cuida este parágrafo."
 
-167 - O Â§ 4º ao art. 350:
+167 - O § 4º ao art. 350:
 
-"Â§ 4º. A Secretaria da Fazenda, quando solicitada pelas Prefeituras Municipais, disponibilizará relatórios, preexistentes, dos documentos previstos no "caput", a fim de que possam acompanhar e controlar a movimentação econômica do seu município."
+"§ 4º. A Secretaria da Fazenda, quando solicitada pelas Prefeituras Municipais, disponibilizará relatórios, preexistentes, dos documentos previstos no "caput", a fim de que possam acompanhar e controlar a movimentação econômica do seu município."
 
 168 - Os itens 21 a 28 ao inciso II do art. 353 (surtindo efeitos, nas operações internas, a partir de 01/4/98):
 
@@ -1684,21 +1684,21 @@ c) o interessado deverá firmar declaração no sentido de que os bens se destin
 
 28 - pilhas elétricas e baterias de pilhas elétricas - NBM/SH 8506.1 e 8506.20 -, exceto: pilhas e baterias para uso em informática, baterias automotivas e outros acumuladores elétricos (Protocolo ICM 18/85 e Protocolo ICMS 17/97);"
 
-169 - O Â§ 9º ao art. 506:
+169 - O § 9º ao art. 506:
 
-"Â§ 9º É reduzida a base de cálculo do ICMS:
+"§ 9º É reduzida a base de cálculo do ICMS:
 
 I - das operações internas com farinha de trigo, observado o disposto no inciso IX do art. 87, enquanto perdurar aquele benefício;
 
 II - das operações de importação, do exterior, de trigo e farinha de trigo, observado o disposto no inciso X do art. 87, enquanto perdurar aquele benefício."
 
-170 - O Â§ 7º ao art. 563:
+170 - O § 7º ao art. 563:
 
-"Â§ 7º. As empresas legalmente habilitadas a operar com arrendamento mercantil ("leasing") como arrendadoras ficam dispensadas do cumprimento de obrigações acessórias, ressalvada a obrigatoriedade de inscrição cadastral e manutenção de documentos pelo prazo decadencial."
+"§ 7º. As empresas legalmente habilitadas a operar com arrendamento mercantil ("leasing") como arrendadoras ficam dispensadas do cumprimento de obrigações acessórias, ressalvada a obrigatoriedade de inscrição cadastral e manutenção de documentos pelo prazo decadencial."
 
-171 - O Â§ 4º ao art. 597:
+171 - O § 4º ao art. 597:
 
-"Â§ 4º. O contribuinte remetente deverá conservar pelo prazo mencionado no art. 144 os documentos relativos ao transporte das mercadorias, assim como o documento expedido pela SUFRAMA relacionado com o internamento das mercadorias (Ajuste SINIEF 7/97)."
+"§ 4º. O contribuinte remetente deverá conservar pelo prazo mencionado no art. 144 os documentos relativos ao transporte das mercadorias, assim como o documento expedido pela SUFRAMA relacionado com o internamento das mercadorias (Ajuste SINIEF 7/97)."
 
 172 - O inciso V ao parágrafo único do art. 688:
 
@@ -1718,9 +1718,9 @@ II - das operações de importação, do exterior, de trigo e farinha de trigo, 
 
 "XXVIII- Contador de Leitura "X" (Conv. ICMS 132/97)."
 
-174 - Os Â§Â§ 12 e 13 ao art. 768, efeitos a partir de 06/10/97:
+174 - Os §§ 12 e 13 ao art. 768, efeitos a partir de 06/10/97:
 
-"Â§ 12. O equipamento poderá ter Modo de Treinamento (MT), com a finalidade de possibilitar o aprendizado do seu funcionamento, desde que seja parte integrante da programação do "software" básico, devendo a rotina desenvolvida para este modo atender ainda às seguintes condições (Conv. ICMS 95/97):
+"§ 12. O equipamento poderá ter Modo de Treinamento (MT), com a finalidade de possibilitar o aprendizado do seu funcionamento, desde que seja parte integrante da programação do "software" básico, devendo a rotina desenvolvida para este modo atender ainda às seguintes condições (Conv. ICMS 95/97):
 
 I - imprima a expressão "Trei" no lugar do Logotipo Fiscal (BR);
 
@@ -1740,7 +1740,7 @@ VIII - indique a situação tributária no documento emitido, quando for o caso;
 
 IX - a gravação na Memória Fiscal do número de inscrição federal e estadual ou municipal do primeiro usuário deve encerrar definitivamente a utilização do Modo de Treinamento."
 
-"Â§ 13. O equipamento que possibilite a autenticação de documentos deverá atender às seguintes condições (Conv. ICMS 95/97):
+"§ 13. O equipamento que possibilite a autenticação de documentos deverá atender às seguintes condições (Conv. ICMS 95/97):
 
 I - limitar a 4 repetições para uma mesma autenticação;
 
@@ -1762,9 +1762,9 @@ f) facultativamente, a identificação do estabelecimento;
 
 IV - as informações das alíneas "a" a "e" do inciso anterior serão de comando exclusivo do "software" básico."
 
-175 - Os Â§Â§ 14, 15, 16, 17, 18, 19 e 20 ao art. 768, efeitos a partir de 01/3/98:
+175 - Os §§ 14, 15, 16, 17, 18, 19 e 20 ao art. 768, efeitos a partir de 01/3/98:
 
-"Â§ 14. O equipamento poderá imprimir cheque, desde que o comando de impressão seja controlado exclusivamente pelo "software" básico, devendo conter os seguintes argumentos (Conv. ICMS 132/97):
+"§ 14. O equipamento poderá imprimir cheque, desde que o comando de impressão seja controlado exclusivamente pelo "software" básico, devendo conter os seguintes argumentos (Conv. ICMS 132/97):
 
 I - quantia em algarismos, de preenchimento obrigatório, com no máximo 16 dígitos, cujo extenso será impresso automaticamente pelo "software" básico;
 
@@ -1776,7 +1776,7 @@ IV - data, no formato "ddmma", "ddmmaa", "ddmmaaa" ou "ddmmaaaa", sendo a impres
 
 V - informações adicionais, com até 120 caracteres, utilizando no máximo 2 linhas."
 
-"Â§ 15. O comando das formas de pagamento será gerenciado pelo "software" básico, devendo ser o único aceito imediatamente após a totalização das operações, possuindo os seguintes argumentos (Conv. ICMS 132/97):
+"§ 15. O comando das formas de pagamento será gerenciado pelo "software" básico, devendo ser o único aceito imediatamente após a totalização das operações, possuindo os seguintes argumentos (Conv. ICMS 132/97):
 
 I - identificação da forma de pagamento, com 2 dígitos e de preenchimento obrigatório;
 
@@ -1784,9 +1784,9 @@ II - valor pago, com até 16 dígitos e de preenchimento obrigatório;
 
 III - informações adicionais, com até 80 caracteres, utilizando, no máximo, 2 linhas."
 
-"Â§ 16. Na hipótese do parágrafo anterior, quando a soma das formas de pagamento igualar ou exceder o valor total do documento, a operação deverá ser finalizada automaticamente e indicar, se for o caso, a expressão "TROCO", integrante do "software" básico, seguida do valor correspondente (Conv. ICMS 132/97)."
+"§ 16. Na hipótese do parágrafo anterior, quando a soma das formas de pagamento igualar ou exceder o valor total do documento, a operação deverá ser finalizada automaticamente e indicar, se for o caso, a expressão "TROCO", integrante do "software" básico, seguida do valor correspondente (Conv. ICMS 132/97)."
 
-"Â§ 17. Em todos os documentos emitidos, além das demais exigências regulamentares, serão impressos os seguintes elementos de identificação do equipamento (Conv. ICMS 132/97):
+"§ 17. Em todos os documentos emitidos, além das demais exigências regulamentares, serão impressos os seguintes elementos de identificação do equipamento (Conv. ICMS 132/97):
 
 I - a marca;
 
@@ -1796,7 +1796,7 @@ III - o número de série de fabricação gravado na Memória Fiscal;
 
 IV - a versão do "software" básico."
 
-"Â§ 18. O equipamento deverá imprimir, ao ser ligado e em intervalo máximo de uma hora em funcionamento, comandado pelo "software" básico, exclusivamente os valores acumulados (Conv. ICMS 132/97):
+"§ 18. O equipamento deverá imprimir, ao ser ligado e em intervalo máximo de uma hora em funcionamento, comandado pelo "software" básico, exclusivamente os valores acumulados (Conv. ICMS 132/97):
 
 I - no Contador de Ordem de Operação;
 
@@ -1806,7 +1806,7 @@ III - no Totalizador de Venda Bruta Diária;
 
 IV - nos demais totalizadores parciais tributados e não tributados ativos armazenados na Memória de Trabalho."
 
-"Â§ 19. Na hipótese do parágrafo anterior, deverão ser observados os seguintes critérios (Conv. ICMS 132/97):
+"§ 19. Na hipótese do parágrafo anterior, deverão ser observados os seguintes critérios (Conv. ICMS 132/97):
 
 I - havendo documento em emissão, a impressão deverá ocorrer imediatamente após a finalização do documento;
 
@@ -1818,17 +1818,17 @@ IV - somente os valores significativos deverão ser impressos, sem indicação d
 
 V - os totalizadores parciais ativos deverão ser impressos na ordem em que forem apresentados na Leitura "X".
 
-"Â§ 20. A placa controladora do módulo impressor no ECF-PDV não deverá conter processador, devendo a impressão ser gerenciada unicamente pela placa controladora fiscal (Conv. ICMS 132/97)."
+"§ 20. A placa controladora do módulo impressor no ECF-PDV não deverá conter processador, devendo a impressão ser gerenciada unicamente pela placa controladora fiscal (Conv. ICMS 132/97)."
 
-176 - Os Â§Â§ 9º e 10 ao art. 769, efeitos a partir de 01/3/98:
+176 - Os §§ 9º e 10 ao art. 769, efeitos a partir de 01/3/98:
 
-"Â§ 9º. No caso de esgotamento ou dano irrecuperável na Memória Fiscal que inviabilize o uso do ECF, o fabricante poderá colocar nova "PROM" ou "EPROM" que atenda ao disposto no inciso X do art. 821, observado, ainda, o seguinte (Conv. ICMS 132/97):
+"§ 9º. No caso de esgotamento ou dano irrecuperável na Memória Fiscal que inviabilize o uso do ECF, o fabricante poderá colocar nova "PROM" ou "EPROM" que atenda ao disposto no inciso X do art. 821, observado, ainda, o seguinte (Conv. ICMS 132/97):
 
 I - a "PROM" ou "EPROM" que contiver a Memória Fiscal danificada deverá ser retirada do equipamento, ou, no caso de impossibilidade de sua remoção, a "PROM" ou "EPROM" deverá ser inutilizada de forma que não possibilite o seu uso;
 
 II - deverá ser anexado ao Atestado de Intervenção documento fornecido pelo fabricante atestando que a substituição da "PROM" ou "EPROM" atendeu às exigências e especificações do Convênio ICMS 156/94."
 
-"Â§ 10. Na hipótese do parágrafo anterior, a nova "PROM" ou "EPROM" da Memória Fiscal deverá ser inicializada pelo fabricante, com a gravação do mesmo número de série de fabricação acrescido de uma letra, respeitada a ordem alfabética crescente, devendo ser afixada nova plaqueta de identificação no equipamento, mantida a anterior (Conv. ICMS 132/97)."
+"§ 10. Na hipótese do parágrafo anterior, a nova "PROM" ou "EPROM" da Memória Fiscal deverá ser inicializada pelo fabricante, com a gravação do mesmo número de série de fabricação acrescido de uma letra, respeitada a ordem alfabética crescente, devendo ser afixada nova plaqueta de identificação no equipamento, mantida a anterior (Conv. ICMS 132/97)."
 
 177 - Os incisos XVI, XVII, XVIII, XIX, XX e XXI ao art. 821, efeitos a partir de 01/3/98:
 
@@ -1844,11 +1844,11 @@ II - deverá ser anexado ao Atestado de Intervenção documento fornecido pelo f
 
 "XXI- Contador de Leitura "X" - o acumulador irreversível com, no mínimo, 4 dígitos, incrementado de uma unidade ao ser emitida uma Leitura "X" (Conv. ICMS 132/97)."
 
-178 - O Â§ 10 ao art. 915:
+178 - O § 10 ao art. 915:
 
 "10. Relativamente à falta de escrituração do Registro de Inventário, quando não couber a aplicação da multa de que cuida o inciso XII, por não serem preenchidos os requisitos legais ali estipulados, a multa aplicável é a prevista na alínea "d" do inciso XV."
 
-179 - O inciso III ao Â§ 3º do art. 947:
+179 - O inciso III ao § 3º do art. 947:
 
 "III- no caso de fitas-detalhe ou de outros documentos, papéis ou meios magnéticos em que, por algum motivo, seja impossível a obtenção de cópia, ao ser feita a liberação, a autoridade fiscal fará constar essa circunstância no Termo de Liberação, ficando o sujeito passivo obrigado a manter a guarda dos elementos liberados pelo prazo mencionado no art. 144."
 
@@ -1920,11 +1920,11 @@ As saídas, por vendas, de mercadorias sujeitas ao regime de substituição trib
 
 // Ficam revogados os seguintes dispositivos do Regulamento do ICMS aprovado pelo Decreto n.º 6.284, de 14 de março de 1997:
 
-186 - Os Â§Â§ 8º, 9º, 10, 11 e 12 do art. 23 (Conv. ICMS 83/97).
+186 - Os §§ 8º, 9º, 10, 11 e 12 do art. 23 (Conv. ICMS 83/97).
 
 187 - O inciso X do art. 28 (Conv. ICMS 121/97).
 
-188 - O Â§ 8º do art. 93.
+188 - O § 8º do art. 93.
 
 189 - Os incisos VIII e X do art. 96.
 
@@ -1934,21 +1934,21 @@ As saídas, por vendas, de mercadorias sujeitas ao regime de substituição trib
 
 ##### SEÇÃO IV - DISPOSIÇÕES DIVERSAS
 
-192 - O parágrafo único do art. 27 passa a constituir o seu Â§ 1º, acrescentando-se ao referido artigo o seguinte parágrafo:
+192 - O parágrafo único do art. 27 passa a constituir o seu § 1º, acrescentando-se ao referido artigo o seguinte parágrafo:
 
-"Â§ 2º. Nas transferências de bens do ativo imobilizado entre estabelecimentos do mesmo titular, situados neste Estado, observar-se-á o disposto no parágrafo único do art. 98."
+"§ 2º. Nas transferências de bens do ativo imobilizado entre estabelecimentos do mesmo titular, situados neste Estado, observar-se-á o disposto no parágrafo único do art. 98."
 
-193 - O parágrafo único do art. 171 passa a constituir o seu Â§ 1º, acrescentando-se ao referido artigo o seguinte parágrafo:
+193 - O parágrafo único do art. 171 passa a constituir o seu § 1º, acrescentando-se ao referido artigo o seguinte parágrafo:
 
-"Â§ 2º. Nos casos de que cuida o inciso VIII, a responsabilidade pela publicação do edital a que se refere o parágrafo anterior será da Gerência de Informações Econômico-Fiscais (GEIEF) do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda."
+"§ 2º. Nos casos de que cuida o inciso VIII, a responsabilidade pela publicação do edital a que se refere o parágrafo anterior será da Gerência de Informações Econômico-Fiscais (GEIEF) do Departamento de Arrecadação, Crédito e Controle (DARC) da Secretaria da Fazenda."
 
-194 - O parágrafo único do art. 708 passa a constituir o seu Â§ 2º, acrescentando-se ao referido artigo o seguinte parágrafo:
+194 - O parágrafo único do art. 708 passa a constituir o seu § 2º, acrescentando-se ao referido artigo o seguinte parágrafo:
 
-"Â§ 1º. Por acesso imediato entende-se, inclusive, o fornecimento dos recursos e informações necessários para verificação e/ou extração de quaisquer dados, tais como senhas, manuais de aplicativos e sistemas operacionais e formas de desbloqueio de áreas de disco (Conv. ICMS 96/97)."
+"§ 1º. Por acesso imediato entende-se, inclusive, o fornecimento dos recursos e informações necessários para verificação e/ou extração de quaisquer dados, tais como senhas, manuais de aplicativos e sistemas operacionais e formas de desbloqueio de áreas de disco (Conv. ICMS 96/97)."
 
-195 - O parágrafo único do art. 806 passa a constituir o seu Â§ 1º, acrescentando-se ao referido artigo o seguinte parágrafo, surtindo efeitos a partir de 06/10/97:
+195 - O parágrafo único do art. 806 passa a constituir o seu § 1º, acrescentando-se ao referido artigo o seguinte parágrafo, surtindo efeitos a partir de 06/10/97:
 
-"Â§ 2º. A utilização do Modo de Treinamento, previsto no Â§ 12 do art. 768, fica condicionada a prévia comunicação à repartição fiscal do domicílio do contribuinte (Conv. ICMS 95/97)."
+"§ 2º. A utilização do Modo de Treinamento, previsto no § 12 do art. 768, fica condicionada a prévia comunicação à repartição fiscal do domicílio do contribuinte (Conv. ICMS 95/97)."
 
 ##### SEÇÃO V -
 
@@ -1960,7 +1960,7 @@ INCORPORADOS AO RICMS-BA/97
 
 MANUAL DE ORIENTAÇÃO
 
-PARA USUÃRIOS DE SISTEMA
+PARA USUÁRIOS DE SISTEMA
 
 ELETRÔNICO DE PROCESSAMENTO DE DADOS
 
@@ -2704,11 +2704,11 @@ a que se refere o art. 333
 
 lª OPÇÃO DE ENTREGA:
 
-Digitação dos dados, pelo contribuinte, gerando as informações em meio magnético, imprimindo-se afinal o recibo de entrega em 2 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do Â§ 9º do art. 333.
+Digitação dos dados, pelo contribuinte, gerando as informações em meio magnético, imprimindo-se afinal o recibo de entrega em 2 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do § 9º do art. 333.
 
 2ª OPÇÃO DE ENTREGA:
 
-Tratando-se de usuário de sistema eletrônico de processamento de dados autorizado pelo fisco para emissão de documentos ou escrituração de livros fiscais, poderá fazer uso das especificações técnicas a seguir, para geração das informações em meio magnético, imprimindo-se ao final o recibo de entrega em 2 vias, através de programa a ser fornecido pela Secretaria da Fazenda, nos termos do Â§ 9º art. 333.
+Tratando-se de usuário de sistema eletrônico de processamento de dados autorizado pelo fisco para emissão de documentos ou escrituração de livros fiscais, poderá fazer uso das especificações técnicas a seguir, para geração das informações em meio magnético, imprimindo-se ao final o recibo de entrega em 2 vias, através de programa a ser fornecido pela Secretaria da Fazenda, nos termos do § 9º art. 333.
 
 1 - Especificações Técnicas da DMA via meio magnético:
 
@@ -2720,55 +2720,55 @@ Formato: TXT
 
 Estrutura do arquivo:
 
-Â· Tipo 00 - Registro-mestre do arquivo
+· Tipo 00 - Registro-mestre do arquivo
 
 Contém dados genéricos e dados do responsável. Só deve conter um único registro desse tipo no arquivo, e deve ser o primeiro.
 
-Â·Tipo 01 - Registro-mestre da DMA
+·Tipo 01 - Registro-mestre da DMA
 
 Contém dados do estabelecimento, podendo conter um ou vários registros desse tipo, sendo um por DMA contida no arquivo.
 
-Â·Tipo 08 - Registro de entradas SINIEF da DMA
+·Tipo 08 - Registro de entradas SINIEF da DMA
 
 Contém dados de entradas SINIEF, podendo conter nenhum ou vários registros desse tipo para cada DMA no arquivo.
 
 Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo UF="ZZ".
 
-Â· Tipo 09 - Registro de saídas SINIEF da DMA
+· Tipo 09 - Registro de saídas SINIEF da DMA
 
 Contém dados de saídas SINIEF, podendo conter nenhum ou vários registros desse tipo para cada DMA no arquivo.
 
 Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo UF="ZZ".
 
-Â·Tipo 10 - Registro de entradas da DMA Contém dados de entradas, podendo conter nenhum ou vários registros desse tipo para cada DMA no arquivo. Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo Num\_detalhe=9 e Tip\_detalhe=99. Vide tabela de Entradas(\*).
+·Tipo 10 - Registro de entradas da DMA Contém dados de entradas, podendo conter nenhum ou vários registros desse tipo para cada DMA no arquivo. Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo Num\_detalhe=9 e Tip\_detalhe=99. Vide tabela de Entradas(\*).
 
-Â·Tipo 11- Registro de saídas da DMA Contém dados de saídas, podendo conter nenhum ou vários registros desse tipo para cada DMA no arquivo. Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo Num\_detalhe=9 e Tip\_detalhe=99. Vide tabela de Saídas(\*).
+·Tipo 11- Registro de saídas da DMA Contém dados de saídas, podendo conter nenhum ou vários registros desse tipo para cada DMA no arquivo. Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo Num\_detalhe=9 e Tip\_detalhe=99. Vide tabela de Saídas(\*).
 
-Â· Tipo 12 - Registro de estoque da DMA Contém dados de estoque, podendo conter nenhum ou vários registros desse
+· Tipo 12 - Registro de estoque da DMA Contém dados de estoque, podendo conter nenhum ou vários registros desse
 
 tipo, sendo um para cada DMA contida no arquivo. Vide tabela de Estoque(\*!.
 
-Â·Tipo 13 - Registro de valores dedutíveis da DMA
+·Tipo 13 - Registro de valores dedutíveis da DMA
 
 Contém dados de valores dedutíveis, podendo conter vários registros desse tipo, sendo um para cada DMA contida no
 
 arquivo.
 
-Â·Tipo 14 - Registro de apuração da DMA
+·Tipo 14 - Registro de apuração da DMA
 
 Contém dados de apuração, podendo conter vários registros desse tipo, sendo um para cada DMA contida no arquivo.
 
-Â· Tipo 15 - Registro de apuração da DMA (continuação do tipo 14)
+· Tipo 15 - Registro de apuração da DMA (continuação do tipo 14)
 
 Contém dados de apuração, podendo conter vários registros desse tipo, sendo um para cada DMA contida no arquivo.
 
-Â·Tipo 16 - Registro de valores diversos da DMA
+·Tipo 16 - Registro de valores diversos da DMA
 
 Contém dados relativos a ICMS substituição tributaria, importação, diferimento, imposto recolhido, podendo conter
 
 vários registros desse tipo, sendo um para cada DMA contida no arquivo.
 
-Â· Tipo 17 - Registro de valores diversos da DMA
+· Tipo 17 - Registro de valores diversos da DMA
 
 Contém dados relativos a número de empregados, consumo de energia, valor COFINS, valor do ICMS creditado no
 
@@ -2776,13 +2776,13 @@ recebimento de bens do ativo imobilizado e valor do ICMS creditado no recebiment
 
 podendo conter vários registros desse tipo, sendo um para cada DMA contida no arquivo.
 
-Â· Tipo 18 - Registro de valores diversos da DMA
+· Tipo 18 - Registro de valores diversos da DMA
 
 Contém dados de continuação do registro tipo 17, bem como dados do crédito fiscal acumulado na exportação de
 
 mercadorias, podendo conter vários registros desse último tipo, sendo um para cada DMA contida no arquivo.
 
-Â· Tipo 19 - Registro de valores diversos da DMA
+· Tipo 19 - Registro de valores diversos da DMA
 
 Contém dados do crédito fiscal acumulado na exportação de mercadorias, bem como dados do crédito fiscal acumulado
 
@@ -2790,7 +2790,7 @@ em virtude de diferimento, isenção, redução de base de cálculo e outros mot
 
 último tipo, sendo um para cada DMA contida no arquivo.
 
-Â· Tipo 20 - Registro de valores diversos da DMA
+· Tipo 20 - Registro de valores diversos da DMA
 
 Contém dados do crédito fiscal acumulado em virtude de diferimento, isenção, redução de base de cálculo e outros
 
@@ -2798,17 +2798,17 @@ motivos (continuação do registro tipo 19), podendo conter vários registros de
 
 no arquivo.
 
-Â· Tipo 21 - Registro de contabilista da DMA
+· Tipo 21 - Registro de contabilista da DMA
 
 Contém dados do contabilista, podendo conter vários registros desse tipo, sendo um para cada DMA contida no arquivo.
 
-Â· Tipo 22 - Registro de contabilista da DMA (continuação do tipo 21)
+· Tipo 22 - Registro de contabilista da DMA (continuação do tipo 21)
 
 Contém dados do contabilista (continuação do 21), podendo conter vários registros desse tipo, sendo um para cada
 
 DMA contida no arquivo.
 
-Â· Tipo 30 - Registro de entrada da CS-DMA
+· Tipo 30 - Registro de entrada da CS-DMA
 
 Contém dados de entrada da CS-DMA, podendo conter nenhum ou vários registros desse tipo para cada DMA contida
 
@@ -2816,13 +2816,13 @@ no arquivo. Contendo pelo menos um registro, deve ter um outro com o total, send
 
 Cod\_Municipio="99994".
 
-Â· Tipo 31 - Registro de saída da CS-DMA
+· Tipo 31 - Registro de saída da CS-DMA
 
 Contém dados de saída da CS-DMA, podendo conter vários registros desse tipo para cada DMA contida no arquivo.
 
 Contendo pelo menos um registro, deve ter um outro com o total, sendo o conteúdo do campo Cod\_Municipio="99994".
 
-Â· Tipo 99 - Registro finalização do arquivo
+· Tipo 99 - Registro finalização do arquivo
 
 Contém dados de quantidade de DMA gravadas. Só deve conter um único registro desse tipo no arquivo, e deve ser o
 
@@ -2888,15 +2888,15 @@ CONTRIBUINTE COM INSCRIÇÃO ÚNICA
 
 (CS-DMA)
 
-a que se refere o art. 333, Â§ 1º, II
+a que se refere o art. 333, § 1º, II
 
 1ª OPÇÃO DE ENTREGA:
 
-Digitação dos dados, pelo contribuinte , gerando informações em meio magnético, imprimindo-se afinal o recibo de entrega em 2 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do Â§ 9º do art. 333.
+Digitação dos dados, pelo contribuinte , gerando informações em meio magnético, imprimindo-se afinal o recibo de entrega em 2 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do § 9º do art. 333.
 
 2ª OÇÃO DE ENTREGA:
 
-Tratando-se de usuário de sistema eletrônico de processamento de dados autorizado pelo fisco para emissão de documentos ou escrituração de livros fiscais, poderá fazer uso das especificações técnicas constantes no Anexo 80, para geração das informações em meio magnético, imprimindo-se afinal recibo de entrega em 2 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do Â§ 9º art. 333.
+Tratando-se de usuário de sistema eletrônico de processamento de dados autorizado pelo fisco para emissão de documentos ou escrituração de livros fiscais, poderá fazer uso das especificações técnicas constantes no Anexo 80, para geração das informações em meio magnético, imprimindo-se afinal recibo de entrega em 2 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do § 9º art. 333.
 
 ## ANEXO 82
 
@@ -3000,7 +3000,7 @@ Preencher com os valores totais das mercadorias em estoque, inventariadas no in�
 
 referência da DME, considerando o seu valor de custo.
 
-LINHA 02 ? FINAL (INVENTARIADO NO TÉRMINO DO PERÃODO);
+LINHA 02 ? FINAL (INVENTARIADO NO TÉRMINO DO PERÍODO);
 
 Preencher com os valores totais das mercadorias em estoque, inventariadas no final do período de
 
@@ -3022,11 +3022,11 @@ a que se refere o art. 335
 
 lª OPÇÃO DE ENTREGA:
 
-Digitação dos dados, pelo contribuinte, gerando as informações em meio magnético, imprimindo-se afinal o recibo de entrega em 3 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do Â§ 5º do art. 335.
+Digitação dos dados, pelo contribuinte, gerando as informações em meio magnético, imprimindo-se afinal o recibo de entrega em 3 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do § 5º do art. 335.
 
 2ª OPÇÃO DE ENTREGA:
 
-Tratando-se de usuário de sistema eletrônico de processamento de dados autorizado pelo fisco para emissão de documentos ou escrituração de livros fiscais, poderá fazer uso das especificações técnicas a seguir, para geração das informações em meio magnético, imprimindo-se afinal o recibo de entrega em 3 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do Â§ 5º art. 335.
+Tratando-se de usuário de sistema eletrônico de processamento de dados autorizado pelo fisco para emissão de documentos ou escrituração de livros fiscais, poderá fazer uso das especificações técnicas a seguir, para geração das informações em meio magnético, imprimindo-se afinal o recibo de entrega em 3 vias, com base em programa a ser fornecido pela Secretaria da Fazenda, nos termos do § 5º art. 335.
 
 1 - Especificações Técnicas do DME via meio magnético:
 
@@ -3036,25 +3036,25 @@ Formato do arquivo: TXT
 
 Estrutura do arquivo:
 
-Â· Tipo 00 - Registro-mestre do arquivo
+· Tipo 00 - Registro-mestre do arquivo
 
 Contém dados genéricos e dados do responsável. Só deve conter um único registro desse tipo no arquivo, e deve ser o
 
 primeiro registro.
 
-Â· Tipo 01 - Registro da DME
+· Tipo 01 - Registro da DME
 
 Contém dados do estabelecimento, valor do estoque inicial, final e valor do ICMS recolhido, podendo conter vários
 
 registros desse tipo, sendo um para cada DME contida no arquivo.
 
-Â· Tipo 02 - Registro da DME
+· Tipo 02 - Registro da DME
 
 Contém dados do valor de recursos e aplicações, podendo conter vários registros desse tipo, sendo um para cada DME
 
 contida no arquivo.
 
-Â· Tipo 99 - Registro-mestre do final de arquivo
+· Tipo 99 - Registro-mestre do final de arquivo
 
 Contém dados genéricos e dados do responsável. Só deve conter um único registro desse tipo no arquivo, e deve ser o último registro.
 
@@ -3088,7 +3088,7 @@ INSCRIÇÃO ESTADUAL:
 
 \- Preencher com o número da inscrição no Cadastro de Contribuintes do ICMS do Estado da Bahia.
 
-PERÃODO DE REFERÊNCIA:
+PERÍODO DE REFERÊNCIA:
 
 \- Preencher com o mês e o ano a que se referem as informações declaradas.
 
@@ -3132,7 +3132,7 @@ Municipio de origem
 
 municipio, quantidade e valor comercial do produto.
 
-SAÃDAS:
+SAÍDAS:
 
 Municipio de Destino
 

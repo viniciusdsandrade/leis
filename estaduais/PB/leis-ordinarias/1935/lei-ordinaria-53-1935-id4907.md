@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI B: 53 Estabelece estações Jiscaes de Alagoa Nova e S. João do Cariry. A Assembléa Legislativa do Estodo decreta e en sancciono, com oi veto parcial abaixo, a lei seguinte:
 
-Art. 1" - Fica o Poder Escutivo autorizado a restabtiecer as es- tações fiscars de Alagõa Nova e S. João de Carity, retros, com os limites
+Art. 1" - Fica o Poder Escutivo autorizado a restabtiecer as estações fiscars de Alagõa Nova e S. João de Carity, retros, com os limites
 
 **Art. 2°** - Para occorrer ás despesas correspendentes fica autorizada dos respectivos municipios. a abertura de credito até o limite de dez contos de réis (10:000$900).
 

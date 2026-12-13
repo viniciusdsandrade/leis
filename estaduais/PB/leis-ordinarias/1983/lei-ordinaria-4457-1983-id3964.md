@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - As representações partidárias na Assembléia terão um Líder e Vice-Líderes, estes, na proporção de um para cada grupo de 04 (quatro) deputados.
 
-**Art. 2°** - Em cada Gabinete das Vice-Lideranças funcio narão duas assessorias, cujos titulares farão jus a uma gratificação cor- respondente ao simbolo FAG-3.
+**Art. 2°** - Em cada Gabinete das Vice-Lideranças funcio narão duas assessorias, cujos titulares farão jus a uma gratificação correspondente ao simbolo FAG-3.
 
 **Art. 3°** - Nos Gabinetes dos Vice-Presidente e dos 2°, 3º e 4º Secretários, funcionará mais uma assessoria, do mesmo símbolo das assessorias existentes. Art, 4º - Revogadas as disposições em contrario, esta
 

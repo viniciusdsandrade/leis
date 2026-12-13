@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/3898"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3898/3898_texto_integral.pdf"
 sha256_fonte: "219bd06cdc2811e09eb9c57a02eb507a62ca7a5d5bcac0f04a4e85377c50f347"
-sha256_texto: "1ca323dd6ef5b5ba55474fe216f1a2a2459d00287b6ace5d4483ab45dba8046c"
+sha256_texto: "831606d019e408f3bfe0838c04efddb688936d7894d5eba7d6283fa636db318b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.902 DE 11 DE MARÇO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA O 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominado Órgão de Utilidade Pública Municipal o Santuário Mestra Nada.
+**Art. 1º** - Fica denominado Órgão de Utilidade Pública Municipal o Santuário Mestra Nada.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 11 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/511 Autoria: Vereador Cid Ferreira
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 11 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/511 Autoria: Vereador Cid Ferreira

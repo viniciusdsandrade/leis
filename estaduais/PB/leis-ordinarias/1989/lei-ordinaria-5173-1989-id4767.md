@@ -23,7 +23,7 @@ Dá denominação a Escola de 19 Grau da Cidade de São José do Bonfim.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominada Escola Estadual de lO Grau, Maria de Lourdes Meira, a Escola Estadual de lO Grau Padrão A-1 da Ci- dade de São José do Bonfim.
+**Art. 19** - Fica denominada Escola Estadual de lO Grau, Maria de Lourdes Meira, a Escola Estadual de lO Grau Padrão A-1 da Cidade de São José do Bonfim.
 
 **Art. 20** - Revogam-se as disposições em contrário.
 

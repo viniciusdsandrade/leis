@@ -21,7 +21,7 @@ LEI N. 2.112
 
 O Governador do Estado da Paraíba, \*o cher me o roder no lolativo decreta e 01 9 r0loro /'22 uito Dei:
 
-**Art. 10** - ios entado no município de fossei rimo, o ristrito de monóndo, con séle no Tocar de igual nome, que A alevado à ento eria de Tilo, cujos limites dão os se pintos: Lo norte, con o Tabdo do rio munde do Nor- te; do nascente, comoyando da Cazenda Inlungú , pars odo na fasenda Chchoeirinha, prosseguindo até encontrur limites do Motado do Rio D ide de Tonte; 4o sul, como, ando nos li ites do município de H4. Jazia, parando ren Cozerda Catolé, Jeridozinho, Pedras Pre So, té cheger na fae da Vuluná¡ do roente, com o município de Santa Luzia.
+**Art. 10** - ios entado no município de fossei rimo, o ristrito de monóndo, con séle no Tocar de igual nome, que A alevado à ento eria de Tilo, cujos limites dão os se pintos: Lo norte, con o Tabdo do rio munde do Norte; do nascente, comoyando da Cazenda Inlungú , pars odo na fasenda Chchoeirinha, prosseguindo até encontrur limites do Motado do Rio D ide de Tonte; 4o sul, como, ando nos li ites do município de H4. Jazia, parando ren Cozerda Catolé, Jeridozinho, Pedras Pre So, té cheger na fae da Vuluná¡ do roente, com o município de Santa Luzia.
 
 art. 2º - Fica criado, no Distrito de Temório, m Cartório do Registro Civil de Pecsos dal raio, no forna Lei. et. 39 - 3 criado u Sub-Coniosariado de Po-
 

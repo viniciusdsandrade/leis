@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7725"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7725/7725_texto_integral.pdf"
 sha256_fonte: "265c7a697d419dff0e7d29dec19b45fc6a33a17ff1ab03cf09e76868645345cc"
-sha256_texto: "2836c51a21046eeccf34966a993bddbbd79960213d3d519a92096febb4f27ec8"
+sha256_texto: "c54b4ac6ca63a876b16250475331ce2781caea88dfcca3a5ad43ccd32e358eba"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA LUÍZ ROCATO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Luiz Rocato a Rua 7 do loteamento Parque Valença, continuação, 1º parte, com início na divisa do loteamento com gleba de Nero de Abreu ou sucessores e término na Rua 1 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Luiz Rocato a Rua 7 do loteamento Parque Valença, continuação, 1º parte, com início na divisa do loteamento com gleba de Nero de Abreu ou sucessores e término na Rua 1 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de setembro de 1993
 

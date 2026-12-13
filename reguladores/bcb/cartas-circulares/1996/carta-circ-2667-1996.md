@@ -20,9 +20,9 @@ CARTA-CIRCULAR N. 002667
 
 Esclarece sobre procedimentos para movimentacao de numerario entre Instituicoes Financeiras.
 
-Com referencia a Circular 002702, de 03.07.96, que fa- culta a movimentacao de numerario entre Instituicoes Financeiras, es- clarecemos que:
+Com referencia a Circular 002702, de 03.07.96, que faculta a movimentacao de numerario entre Instituicoes Financeiras, es- clarecemos que:
 
-I - as Instituicoes Financeiras deverao ajustar previa- mente o valor do movimento de numerario a ser realizado, trocando do- cumentacao entre si, caso julguem necessario;
+I - as Instituicoes Financeiras deverao ajustar previamente o valor do movimento de numerario a ser realizado, trocando documentacao entre si, caso julguem necessario;
 
 II - em hipotese alguma o Banco Central interferira no processo de movimento fisico do numerario, limitando-se a efetuar lancamentos de debito e credito nas contas de "Reservas Bancarias", de acordo com os registros efetuados no SISBACEN pelas Instituicoes envolvidas na operacao;
 

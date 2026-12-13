@@ -1284,5 +1284,3 @@ baixado_em: 2026-10-13
 \- lataria em péssimo estado
 
 \- Preço Mínimo: R$ 1.500,00 (hum mil e quinhentos reais)
-
-SEITE \\\*Arabisch 18

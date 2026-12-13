@@ -465,13 +465,13 @@ II - Coorde nadoria Admin istrativ a de Acomp anhame nto aos(às) Defens ores( a
 
 **Art. 48.** A estrutu ra da Defens oria Pública é compos ta, em nível de execuç ão, pelos cargos privativ os de Defens or (a) Públi co (a) do Estado.
 
-I - O membr o em regime de teletrab alho deverá disponi bilizar obrigat oriame nte e as suas expens as, além do seu e-mail funcion al, outro meio de comun icação com o público que possibi lite atendim ento em tempo real durante a sua jornada de trabalh o, devend o mantê- lo atualiza do perante a Correg edoria Geral da Defens oria Pública .
+I - O membr o em regime de teletrab alho deverá disponi bilizar obrigat oriame nte e as suas expens as, além do seu e-mail funcion al, outro meio de comun icação com o público que possibi lite atendim ento em tempo real durante a sua jornada de trabalh o, devend o mantê-lo atualiza do perante a Correg edoria Geral da Defens oria Pública .
 
 II - O canal de atendim ento mencio nado no Inciso anterio r deverá ser amplam ente publica do na comarc a, inclusiv e nas salas e Núcleo s da Defens oria Pública , nos fóruns, delegac ias de policia , Ministé rio Público , e outra institui ções que manten ham contato com a Defens oria Pública .
 
 III - Sempre que necessa no, o membr o da Defens oria Pública deverá compar ecer presenc ialmen te a comarc a, inclusiv e para fins de atendim ento aos assistid os, observa do os que não saibam ou não tenham como acessar os recurso s necessá rios para serem remota mente atendim entos.
 
-**Art. 50.** Fica instituí da, no Quadro da Defens oria Pública do Estado, a carreira de Defens or (a) Público (a) do Estado , compo sta de 04 (quatro ) categor ias, identifi cadas na seguint e forma:
+**Art. 50.** Fica instituí da, no Quadro da Defens oria Pública do Estado, a carreira de Defens or (a) Público (a) do Estado , compo sta de 04 (quatro ) categor ias, identificadas na seguint e forma:
 
 I - Defens or( a) Público ( a) do Estado de Primei ra Catego ria - DP-1;
 
@@ -619,7 +619,7 @@ II - A segunda avaliação , ao completar o período de exercício não superior
 
 **§ 5°** Na ausência de normas procedimentais em relação ao processo de confirmação do(a) avaliado(a), aplica-se o código de processo civil.
 
-**Art.70.** O Conselho Superior proferirá sua decisão antes do(a) Defensor(a) Público(a) completar o prazo de 02 (dois) anos de exercício de suas funções no estágio probatório, após o que, completado o período sem manifestação expressa, considerar- se-á automaticamente confirmado o estágio probatório e adquirida a estabilidade na carreira.
+**Art.70.** O Conselho Superior proferirá sua decisão antes do(a) Defensor(a) Público(a) completar o prazo de 02 (dois) anos de exercício de suas funções no estágio probatório, após o que, completado o período sem manifestação expressa, considerar-se-á automaticamente confirmado o estágio probatório e adquirida a estabilidade na carreira.
 
 **§ 1º** Da decisão do Conselho Superior que não confirmar o(a) Defensor(a) Público(a) em estágio probatório, caberá recurso de revisão, sem efeito suspensivo, no prazo máximo de 01 (um) ano, a contar da data da exoneração. ( ...)
 

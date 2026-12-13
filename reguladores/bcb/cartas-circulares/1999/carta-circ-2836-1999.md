@@ -22,13 +22,13 @@ Define cronograma para implantacao da devolucao eletronica de documentos no Serv
 
 Comunicamos que, tendo em conta o disposto na Circular n. 772, de 08.04.83, e no art. 2. da Circular n. 2.398, de 29.12.93:
 
-I - as instituicoes financeiras participantes do SCCOP deverao efetuar a devolucao dos cheques por meio eletronico, observado o se- guinte cronograma:
+I - as instituicoes financeiras participantes do SCCOP deverao efetuar a devolucao dos cheques por meio eletronico, observado o seguinte cronograma:
 
 a) a partir de 09.04.99, para os cheques ate o valor limite definido para a troca nas sessoes especificas;
 
 b) a partir de 07.05.99, para os cheques acima do valor limite definido para a troca nas sessoes especªficas.
 
-II - O Executante do SCCOP fica incumbido de divulgar os proce- dimentos e as rotinas necessarios ao cumprimento do disposto nesta Carta-Circular.
+II - O Executante do SCCOP fica incumbido de divulgar os procedimentos e as rotinas necessarios ao cumprimento do disposto nesta Carta-Circular.
 
 2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 

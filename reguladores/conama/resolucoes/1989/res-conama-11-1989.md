@@ -27,7 +27,7 @@ Enviar à Presidência da República a seguinte proposta de Decreto:
 
 **Parágrafo único.** Constitui também parte integrante da ARIE o mar territorial numa extensão de 2 km (dois quilômetros) de raio em torno de cada ilha.
 
-**Art. 2o** Fica o Ministro da Marinha autorizado a colocar e operar, na ARIE, os equi- pamentos e estruturas necessárias à segurança da navegação e ao exercício de outras atividades de âmbito de suas atribuições.
+**Art. 2o** Fica o Ministro da Marinha autorizado a colocar e operar, na ARIE, os equipamentos e estruturas necessárias à segurança da navegação e ao exercício de outras atividades de âmbito de suas atribuições.
 
 **Art. 3o** Na Área de Relevante Interesse Ecológico do Arquipélago das Ilhas Cagarras, ficam proibidas:
 
@@ -37,7 +37,7 @@ II - A pesca, com utilização de redes, armadilhas e outros apetrechos que o IB
 
 III - As competições esportivas bem como quaisquer atividades que possam perturbar a fauna aquática e as aves marinhas que habitam essas ilhas e seu entorno;
 
-IV - A utilização de barracas ou qualquer tipo de acampamento, sem prévia autori- zação do IBAMA.
+IV - A utilização de barracas ou qualquer tipo de acampamento, sem prévia autorização do IBAMA.
 
 Art 4o A ARIE será supervisionada e fiscalizada pelo IBAMA, que para isso poderá fazer convênios com órgãos públicos ou acordos com entidades conservacionistas sem finalidade de lucro.
 

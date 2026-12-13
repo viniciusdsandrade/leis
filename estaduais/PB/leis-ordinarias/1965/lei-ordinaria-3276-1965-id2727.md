@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A entidade beneficiada pela presente lei, ficará obrigada a desenvolver e estimular a cultura física entre seus associados, bem como a organizar e participar de festas comemorativas das grandes datas naci onais, podendo para isso cooperar com as autoridades locais, federais, esta - duais ou municipais ou fazê-las por ela própria.
 
-**Art. 3º** - A presente lei vigorará a partir de sua publica - ção ficando o Chefe do Executivo autorizado a abrir o crédito especial necessá rio à sua execução, o qual terá vigência em dois exercícios, revogadas as dis- posições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1965; ano 779 da Proclamação da República. 29 de março 22 00
+**Art. 3º** - A presente lei vigorará a partir de sua publica - ção ficando o Chefe do Executivo autorizado a abrir o crédito especial necessá rio à sua execução, o qual terá vigência em dois exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1965; ano 779 da Proclamação da República. 29 de março 22 00
 
 C DO NO D. OFICIAL DESTA DATA J 1965 Em 301\_

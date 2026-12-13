@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/83"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/274/text"
 sha256_fonte: "9d35e2f9d229d981eaa85b14eeb647f9ef29443edd764ec5199d94761a66ad4c"
-sha256_texto: "d97f80384a854a9e22b8dfe726da22510704fb9c70d182a623a034494b67bfdc"
+sha256_texto: "30e097be72f16f2058955eb693280ae619911f218fd70f25a18e8cefb01179ed"
 capturado_em_fonte: "2026-10-28T12:52:14.662617-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -89,7 +89,7 @@ A décima - primeira rua a contar do Ponto de partida eixo da Rua Bom Jesus sent
 
 § 12
 
-A décima- segunda rua a contar do Ponto de partida eixo da Rua Bom Jesus sentido Oeste/Leste passa a ser denominada Rua Canaã;
+A décima-segunda rua a contar do Ponto de partida eixo da Rua Bom Jesus sentido Oeste/Leste passa a ser denominada Rua Canaã;
 
 
 § 13

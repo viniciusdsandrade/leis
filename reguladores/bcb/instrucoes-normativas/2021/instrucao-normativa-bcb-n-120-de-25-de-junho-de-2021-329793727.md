@@ -71,7 +71,7 @@ I - duas chamadas de interface ao mês, por instituição participante, por clie
 
 II - quatro chamadas de interface ao dia, por instituição participante e por cliente, no que se refere aos dados de transações de que trata o art. 5º, inciso I, alínea "d", itens 1 a 5, da Resolução Conjunta nº 1, de 2020.
 
-**§ 3º** As limitações relativas ao tipo de API, quantidades de consentimentos válidos e de chamadas de interface e regime de funcionamento previstas nos §§ 1º e 2º serão suspensas após o tér-mino do 4º ciclo de que trata o inciso IV do § 1º.
+**§ 3º** As limitações relativas ao tipo de API, quantidades de consentimentos válidos e de chamadas de interface e regime de funcionamento previstas nos §§ 1º e 2º serão suspensas após o término do 4º ciclo de que trata o inciso IV do § 1º.
 
 **§ 4º** Os Departamentos de Regulação do Sistema Financeiro (Denor), de Tecnologia da Informação (Deinf) e de Supervisão Bancária (Desup) do Banco Central do Brasil acompanharão o processo de lançamento escalonado e eficiente de que trata o caput, podendo adotar medidas complementares ao disposto nesta Instrução Normativa.
 

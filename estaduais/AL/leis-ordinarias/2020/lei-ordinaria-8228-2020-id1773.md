@@ -301,7 +301,7 @@ III – outro meio de identificação que contenha.
 
 ##### Seção I Das Disposições Gerais
 
-**Art. 27.** A inspeção e a fiscalização dos estabelecimentos fabricantes de produtos derivados lácteos produzidos de forma artesanal, no que se refere aos aspectos higiênico- sanitários e de qualidade, serão de responsabilidade dos serviços de inspeção oficial estadual e/ou municipal, desde que devidamente credenciamento pela ADEAL, visando a assegurar o cumprimento das exigências desta Lei e dos demais dispositivos legais aplicáveis.
+**Art. 27.** A inspeção e a fiscalização dos estabelecimentos fabricantes de produtos derivados lácteos produzidos de forma artesanal, no que se refere aos aspectos higiênico-sanitários e de qualidade, serão de responsabilidade dos serviços de inspeção oficial estadual e/ou municipal, desde que devidamente credenciamento pela ADEAL, visando a assegurar o cumprimento das exigências desta Lei e dos demais dispositivos legais aplicáveis.
 
 **Art. 28.** As ações de fiscalização na unidade de produção de queijo deverão ter natureza prioritariamente orientadora, possuindo linguagem acessível ao produtor de queijo ou responsável.
 
@@ -315,7 +315,7 @@ III – outro meio de identificação que contenha.
 
 **Art. 29.** A ocorrência de descumprimento do disposto nesta Lei e na legislação pertinente acarretarão, isoladas ou cumulativamente, as seguintes sanções:
 
-I – advertência, nos casos de primeira infração, em que não se configure dolo ou má- fé e desde que não haja risco iminente de natureza higiênico-sanitária, devendo a situação ser regularizada no prazo estabelecido pela fiscalização;
+I – advertência, nos casos de primeira infração, em que não se configure dolo ou má-fé e desde que não haja risco iminente de natureza higiênico-sanitária, devendo a situação ser regularizada no prazo estabelecido pela fiscalização;
 
 II – multa, fixada pelo órgão competente, que terá redução de 70% (setenta por cento) do valor previsto em lei, nos casos não compreendidos no inciso anterior;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 99/63 PROCESSO 1757
 fonte: "https://sapl.campinas.sp.leg.br/norma/12975"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/12975/12975_texto_integral.pdf"
 sha256_fonte: "a923151d2a295dddbef0bb0a1af2903b47dd288294c9eb0aba4195c7b5816d91"
-sha256_texto: "ef07fc1b4f166388ffae11f549e48acb65be1f01aa3ba2292a8a46a488ef5a81"
+sha256_texto: "32d9d6eef2051bbc9295d7b4f8411afb20fb059aed0f97b27089b4a888e2bc4a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica declarada órgão de utilidade pública a Associação dos Servidores Públicos Municipais de Campinas, na forma da lei que dispõe sobre o assunto.
+**Artigo 1°** - Fica declarada órgão de utilidade pública a Associação dos Servidores Públicos Municipais de Campinas, na forma da lei que dispõe sobre o assunto.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 

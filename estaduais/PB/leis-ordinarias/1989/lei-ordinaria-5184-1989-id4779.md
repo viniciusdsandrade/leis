@@ -27,7 +27,7 @@ FAÇO SABER QUE A ASSEMBLtIA LEGISLATIVA DECRETA E EU PROMULGO 1\ SEGUINTE LEI:
 
 **Art. 29** - O Distrito ora criado terá os seguintes limites:
 
-- Norle, com o Município de Mãe D' 11.gua e com o Município II.o de Teixeira, na divisa feita pela estrada Pedra D'Âgua - Mata Escu- ra e eslracla Mata - Escura - Penhora até encontrar a rodovia PB-306.
+- Norle, com o Município de Mãe D' 11.gua e com o Município II.o de Teixeira, na divisa feita pela estrada Pedra D'Âgua - Mata Escura e eslracla Mata - Escura - Penhora até encontrar a rodovia PB-306.
 
 - Ao Sul, com o Estado de Pernambuco e Município de Imaculada.
 
@@ -51,6 +51,6 @@ Constituição Federal e na Lei de Organização Judiciária.
 
 **Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-Paço da Assembléia Le~islativa do Eshado da Pa- ralba, cm 20 de setembro de 1989.
+Paço da Assembléia Le~islativa do Eshado da Paralba, cm 20 de setembro de 1989.
 
 ,i ~1C0v9 srZv~ 01i?- FERNANPE7 DA PRESIDENTE

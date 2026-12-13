@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.varginha.mg.leg.br/norma/217"
 fonte_texto: "https://sapl.varginha.mg.leg.br/media/sapl/public/normajuridica/2006/217/emenda_lei_organica_28-2006.pdf"
 sha256_fonte: "f5a8c499547f7cdc45773b7116013efed6059976ee537e2dcbf1f2caff26ca3d"
-sha256_texto: "233270ff33b6becc411f52e63c30ecebbbb29f5037b087863519b5ab74386614"
+sha256_texto: "4eefb759bed2fcf98f6afd45936d829556e9553ae130c208e72512e7efdaae8f"
 baixado_em: "2026-10-15"
 ---
 
@@ -111,7 +111,7 @@ I - propor ao Plenária Projetos de Resolução que criem, transformem e extinga
 
 §l p - A Mesa decidirá sempre por maioria de seus membros.
 
-g2. - A Mesa da Câmara poderá encaminhar pedidos escritos de informações a Secretários Municipais, importando em crime de responsabilidade a recusa, ou o não- atendimento, no prazo de trinta dias, bem como a prestação de informações falsas."
+g2. - A Mesa da Câmara poderá encaminhar pedidos escritos de informações a Secretários Municipais, importando em crime de responsabilidade a recusa, ou o não-atendimento, no prazo de trinta dias, bem como a prestação de informações falsas."
 
 Art, 13 - O "caput" do art. 27 da Lei Orgânica de Varginha passa a ter a seguinte redação
 
@@ -275,7 +275,7 @@ Câmara Municipal de Varginha 2(/
 
 **Art. 32** - O art. 57 passa a ter a seguinte redação:
 
-"Art. 57 - O Decreto Legislativo destina- se a regular matéria de competência exclusiva da Câmara, que produza efeitos externos."
+"Art. 57 - O Decreto Legislativo destina-se a regular matéria de competência exclusiva da Câmara, que produza efeitos externos."
 
 Art. 33- O parágrafo único do art. 58 passa a ter a seguinte redação:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13172"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13172/13172_texto_integral.pdf"
 sha256_fonte: "56e6e29db298a21c3a336db2658ec1ef376e07ca345f12131ec8fd9d04c3b352"
-sha256_texto: "34548ac7111b921675843b2c5f65ff3405ad7c76b81fc8b75ea9652f0381251c"
+sha256_texto: "a9b0858a63d9c17b5406ead62dc67b3e108b33fede9aaf097cab14a5577a0448"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ ALTERA DISPOSITIVO DO DECRETO N° 6.517, DE 08 DE JULHO DE 1.981, QUE DÁ DENOMI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-“Artigo 1° ­ O inciso VII do artigo 1° do Decreto n° 6.517, de 08 de julho de 1.981, passa a vigorar com a seguinte redação.
+“Artigo 1° - O inciso VII do artigo 1° do Decreto n° 6.517, de 08 de julho de 1.981, passa a vigorar com a seguinte redação.
 
-“Artigo 1° ­ ... .......................
+“Artigo 1° - ... .......................
 
 VII – Fica denominado Rua Fernando Paes de Barros, a Rua 10 do Jardim Estoril, com início na Rua do mesmo nome e término na Rua Iberê Gomes Grosso, sendo continuação natural da mesma.”
 
-**Artigo 2°** ­ Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.”
+**Artigo 2°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.”
 
 PAÇO MUNICIPAL, 14 de Dezembro de 1.990.
 

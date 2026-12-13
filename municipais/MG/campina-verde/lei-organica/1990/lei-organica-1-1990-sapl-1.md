@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.campinaverde.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.campinaverde.mg.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica.pdf"
 sha256_fonte: "c418b3405c1f6adec83a3e77876a3d44addbd483bb4e0bb60a05cdc73ecec1a3"
-sha256_texto: "128a801b415eafbd9a78747cb5cecb67d0662dbbdc6264737cccd70f74923edd"
+sha256_texto: "1ed71af66ba00414560ebe66e338f01f7beca16d5d97e1b6f367a1b86156bb1c"
 baixado_em: "2026-10-16"
 ---
 
@@ -631,7 +631,7 @@ d) defender e preservar o meio ambiente ecologicamente equilibrado, que é bem c
 
 **Art. 27** – Ao Município compete suplementar a legislação federal e estadual no que couber e naquilo que disser respeito ao seu peculiar interesse.
 
-Parágrafo Único – A competência prevista neste artigo será exercida em relação às legislações federal e estadual no que digam respeito ao peculiar interesse municipal, visando adaptá- las à realidade local.
+Parágrafo Único – A competência prevista neste artigo será exercida em relação às legislações federal e estadual no que digam respeito ao peculiar interesse municipal, visando adaptá-las à realidade local.
 
 #### CAPÍTULO IV DAS VEDAÇÕES
 
@@ -725,7 +725,7 @@ Parágrafo Único – Considerar-se-á presente à sessão o vereador que assina
 
 ##### SEÇÃO II DO FUNCIONAMENTO DA CÂMARA
 
-**Art. 38** – A Câmara reunir-se-á em sessão solene de instalação, no dia 1º de janeiro, no primeiro ano da legislatura, às 9:00 horas, para a posse de seus membros, eleição da Mesa e posse do Prefeito e Vice-Prefeito. Parágrafo 1º - Em sessão preparatória, sob a Presidência do Juiz de Direito Local, serão empossados os Vereadores eleitos, independente do número de presentes ao ato. Logo após, em sessão solene, já sob a Presidência do Vereador mais votado, far-se-á a eleição da Mesa, a qual, logo a seguir, dará posse ao Prefeito e Vice-Prefeito. Parágrafo 2º - O vereador que não tomar posse na sessão prevista neste artigo, deverá fazê- lo no prazo de quinze dias, sob pena de perda do mandato, salvo motivo justo, aceito pela maioria absoluta dos membros da Câmara. Parágrafo 3º - Inexistindo número legal, o vereador mais votado dentre os presentes permanecerá na presidência e convocará sessões diárias, até que seja eleita a Mesa. Parágrafo 4º - A eleição da Mesa Diretora da Câmara Municipal far-se-á sempre no primeiro dia da sessão legislativa, considerando-se automaticamente empossados os eleitos. Parágrafo 5º - No ato da posse e ao término do mandato os vereadores deverão fazer declaração de seus bens, as quais ficarão arquivadas na Câmara, constando das respectivas atas o seu resumo.
+**Art. 38** – A Câmara reunir-se-á em sessão solene de instalação, no dia 1º de janeiro, no primeiro ano da legislatura, às 9:00 horas, para a posse de seus membros, eleição da Mesa e posse do Prefeito e Vice-Prefeito. Parágrafo 1º - Em sessão preparatória, sob a Presidência do Juiz de Direito Local, serão empossados os Vereadores eleitos, independente do número de presentes ao ato. Logo após, em sessão solene, já sob a Presidência do Vereador mais votado, far-se-á a eleição da Mesa, a qual, logo a seguir, dará posse ao Prefeito e Vice-Prefeito. Parágrafo 2º - O vereador que não tomar posse na sessão prevista neste artigo, deverá fazê-lo no prazo de quinze dias, sob pena de perda do mandato, salvo motivo justo, aceito pela maioria absoluta dos membros da Câmara. Parágrafo 3º - Inexistindo número legal, o vereador mais votado dentre os presentes permanecerá na presidência e convocará sessões diárias, até que seja eleita a Mesa. Parágrafo 4º - A eleição da Mesa Diretora da Câmara Municipal far-se-á sempre no primeiro dia da sessão legislativa, considerando-se automaticamente empossados os eleitos. Parágrafo 5º - No ato da posse e ao término do mandato os vereadores deverão fazer declaração de seus bens, as quais ficarão arquivadas na Câmara, constando das respectivas atas o seu resumo.
 
 **Art. 39** – O mandato da Mesa será de um ano, vedada a recondução para o mesmo cargo na eleição imediatamente subseqüente.
 
@@ -1113,9 +1113,9 @@ IV – verificar a execução dos contratos.
 
 Parágrafo Único – São inelegíveis os inalistáveis e os analfabetos.
 
-**Art. 74** – A eleição do Prefeito e do Vice-Prefeito, para mandato de quatro anos, realizar- se-á, mediante pleito direto e simultâneo em todo o país.
+**Art. 74** – A eleição do Prefeito e do Vice-Prefeito, para mandato de quatro anos, realizar-se-á, mediante pleito direto e simultâneo em todo o país.
 
-**Art. 75** – A eleição do Prefeito importará, para mandato correspondente, a do Vice-Prefeito com ele registrado. Parágrafo 1º - Será considerado eleito Prefeito o candidato que, registrado por partido político, obtiver maioria dos votos. Parágrafo 2º - O Vice-Prefeito substituirá o Prefeito, no caso de impedimento e suceder- lhe-á no de vaga. Parágrafo 3º - O Vice-prefeito não poderá se recusar a substituir ou suceder o Prefeito, sob pena de extinção do mandato. Parágrafo 4º - O Vice-Prefeito, além de outras atribuições que lhe forem conferidas por lei, auxiliará o Prefeito sempre que por ele for convocado para missões especiais.
+**Art. 75** – A eleição do Prefeito importará, para mandato correspondente, a do Vice-Prefeito com ele registrado. Parágrafo 1º - Será considerado eleito Prefeito o candidato que, registrado por partido político, obtiver maioria dos votos. Parágrafo 2º - O Vice-Prefeito substituirá o Prefeito, no caso de impedimento e suceder-lhe-á no de vaga. Parágrafo 3º - O Vice-prefeito não poderá se recusar a substituir ou suceder o Prefeito, sob pena de extinção do mandato. Parágrafo 4º - O Vice-Prefeito, além de outras atribuições que lhe forem conferidas por lei, auxiliará o Prefeito sempre que por ele for convocado para missões especiais.
 
 **Art. 76** – O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro do ano subseqüente à eleição, em sessão da Câmara Municipal, prestando o seguinte compromisso: “Prometo manter, defender e cumprir a Constituição da República, do Estado e a Lei Orgânica deste município, observar as leis, promover o bem geral do povo campinaverdense e exercer o cargo sob a inspiração da democracia, da legitimidade e da legalidade”.
 
@@ -1389,7 +1389,7 @@ XXII – todo órgão ou entidade municipal prestará aos interessados, no prazo
 
 I – tratando-se de mandato eletivo federal, estadual, ou distrital, ficará afastado do seu cargo;
 
-II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado optar pela sua remuneração;
+II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 
 III – investido no mandato de vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
 
@@ -1815,7 +1815,7 @@ Parágrafo Único – Constituirá exigência indispensável a apresentação, n
 
 #### CAPÍTULO IV DA FAMÍLIA, DA EDUCAÇÃO, DA CULTURA E DO DESPORTO
 
-**Art. 171** – O Município dispensará proteção especial ao casamento nos termos do art. 226 da Constituição Federal e assegurará condições morais, físicas e sociais indispensáveis ao desenvolvimento, segurança e estabilidade da família. Parágrafo 1º - A lei disporá sobre a assistência aos idosos, à maternidade e aos excepcionais. Parágrafo 2º - Compete ao município suplementar a legislação federal e a estadual dispondo sobre a proteção à infância, à juventude e às pessoas portadoras de deficiência, garantindo- lhes o acesso a logradouros, edifícios e veículos de transporte coletivo. Parágrafo 3º - Para a execução do previsto neste artigo, serão adotadas, entre outras, as seguintes medidas:
+**Art. 171** – O Município dispensará proteção especial ao casamento nos termos do art. 226 da Constituição Federal e assegurará condições morais, físicas e sociais indispensáveis ao desenvolvimento, segurança e estabilidade da família. Parágrafo 1º - A lei disporá sobre a assistência aos idosos, à maternidade e aos excepcionais. Parágrafo 2º - Compete ao município suplementar a legislação federal e a estadual dispondo sobre a proteção à infância, à juventude e às pessoas portadoras de deficiência, garantindo-lhes o acesso a logradouros, edifícios e veículos de transporte coletivo. Parágrafo 3º - Para a execução do previsto neste artigo, serão adotadas, entre outras, as seguintes medidas:
 
 I – amparo às famílias numerosas e sem recursos;
 

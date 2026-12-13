@@ -21,4 +21,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - Fica aprovada a prestação de Con - tas da Mesa Diretora da Assembléia Legialativa, referente ao exercí cio financeiro de 1981.
 
-**Art. 29** - Esta Resolugão entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ' ESTADUAL, em Maceió, 26 de abril de 1982. Alessande milto Ficho ALEXANDRE MILITO FILHO Presidente Publicado na Secretaria da Assembléia Legis- lativa Estadual, em Maceió, 26de abril de 1982, Cambos Aluia Buk. EDWALDO DE MEIRA BARBOSA Diretor Geral egd
+**Art. 29** - Esta Resolugão entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ' ESTADUAL, em Maceió, 26 de abril de 1982. Alessande milto Ficho ALEXANDRE MILITO FILHO Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 26de abril de 1982, Cambos Aluia Buk. EDWALDO DE MEIRA BARBOSA Diretor Geral egd

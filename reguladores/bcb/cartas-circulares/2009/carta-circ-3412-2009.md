@@ -32,9 +32,9 @@ DIVULGA:
 
 **Art. 3º** Ficam alterados os parágrafos 1º, 10, 20 e o caput do parágrafo 14 da Carta-Circular nº 3.235, de 17 de maio de 2006, que passam a vigorar com a seguinte redação:
 
-" O Banco Central do Brasil, no exercício das atribuições que lhe confere o art. 10, inciso II, da Lei nº 4.595, de 31 de dezembro de 1964, tendo em vista uniformizar procedimentos para a manutenção do bom estado do meio circulante, que é requisito fundamental para assegurar o reconhecimento de suas características de segurança, vem estabelecer critérios para a classificação do numerário a ser encaminhado, à Instituição Custodiante, pelas instituições financei- ras titulares de conta Reservas Bancárias ou Conta de Liquidação."
+" O Banco Central do Brasil, no exercício das atribuições que lhe confere o art. 10, inciso II, da Lei nº 4.595, de 31 de dezembro de 1964, tendo em vista uniformizar procedimentos para a manutenção do bom estado do meio circulante, que é requisito fundamental para assegurar o reconhecimento de suas características de segurança, vem estabelecer critérios para a classificação do numerário a ser encaminhado, à Instituição Custodiante, pelas instituições financeiras titulares de conta Reservas Bancárias ou Conta de Liquidação."
 
-"10. Quando da apresentação de cédulas dilaceradas pelo público, as instituições referidas no parágrafo 1º deverão considerá-las inadequadas para a circulação e substituí-las por seu valor integral ou acatá-las em pagamentos ou depósitos e, posteriormente, encaminhá- las - separadas das demais - para troca junto à Instituição Custodiante."
+"10. Quando da apresentação de cédulas dilaceradas pelo público, as instituições referidas no parágrafo 1º deverão considerá-las inadequadas para a circulação e substituí-las por seu valor integral ou acatá-las em pagamentos ou depósitos e, posteriormente, encaminhá-las - separadas das demais - para troca junto à Instituição Custodiante."
 
 "14. As instituições financeiras titulares de conta Reservas Bancárias ou Conta de Liquidação deverão recompor as cédulas dilaceradas que não se apresentarem inteiras ou que se encontrarem rasgadas, da seguinte forma:"
 

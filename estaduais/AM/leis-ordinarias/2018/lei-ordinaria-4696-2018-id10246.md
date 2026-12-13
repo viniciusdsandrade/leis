@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4696"
 data: 2018-11-29
-ementa: "DECLARA COMO PATRIMÔNIO CULTURAL DO ESTADO DO AMAZONAS, DE NATUREZA IMATERIAL, O &#8220;FESTIVAL FOLCLÓRICO DE NOVA OLINDA DO NORTE&#8221;."
+ementa: "DECLARA COMO PATRIMÔNIO CULTURAL DO ESTADO DO AMAZONAS, DE NATUREZA IMATERIAL, O “FESTIVAL FOLCLÓRICO DE NOVA OLINDA DO NORTE”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.890"
 fonte: "https://sapl.al.am.leg.br/norma/10246"

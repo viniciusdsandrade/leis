@@ -49,7 +49,7 @@ IV - tutoria no acompanhamento dos cursos;
 
 V - supervisão de Estágio de Curso Técnico;
 
-VI - orientação de trabalhos de conclusão em curso de formação de nível técnico, pós técnico e pós- graduação, finalizados; e
+VI - orientação de trabalhos de conclusão em curso de formação de nível técnico, pós técnico e pós-graduação, finalizados; e
 
 VII - coordenação de Atividades Educativas de Curta, Média e Longa Duração.
 

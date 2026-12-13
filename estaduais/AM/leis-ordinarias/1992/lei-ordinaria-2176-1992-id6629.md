@@ -315,7 +315,7 @@ p) Idem, idem do Centro de S. Meguno Kado Cr$ 150.000.000,00
 
 q) Construção de 2 (dois) Postos de Saúde no
 
-Municí-pio de Barcelos Cr$ 40.000.000,00 Cr$ 2.930.000.000,00
+Município de Barcelos Cr$ 40.000.000,00 Cr$ 2.930.000.000,00
 
 XX - Na verba destinada ao Projeto 13.75.447.3371.000 - Construção e/ou Recuperação de Poços Artesianos e Semi-Artesianos.
 
@@ -365,7 +365,7 @@ XXII - Na verba destinada a Atividade 15.81.486.4045 - Concessão de Auxílios �
 
 **Art. 5º** - Passa a integrar o Programa de Trabalho da Secretaria Especial para Ação Social o Projeto 15.81.485.3455.000 - Construção de um Albergue para Idosos a ser construído na Capital com dotação inicial de Cr$ 1.000.000.000,00 (Hum Bilhão de Cruzeiros) deduzido do crédito atribuído a Atividade 15.81.486.4045 - Concessão de Auxílios à Pessoas Necessitadas e/ou Instituições Assistenciais de responsabilidade da mesma Secretaria.
 
-**Art. 6º** - Deduza-se da verba atribuída ao item de despesa 3111.01 Vencimentos e Vantagens Fixas, que integra a Atividade 01.01.001.4001.000 - Administração e processamento Legislativo o valor de Cr$ 25.400.000.000,00 (Vinte e Cinco Bilhões e Quatrocen-tos Milhões de Cruzeiros), para efeito de reforço das dotações componentes da mesma atividade, na forma que a seguir, se especifica:
+**Art. 6º** - Deduza-se da verba atribuída ao item de despesa 3111.01 Vencimentos e Vantagens Fixas, que integra a Atividade 01.01.001.4001.000 - Administração e processamento Legislativo o valor de Cr$ 25.400.000.000,00 (Vinte e Cinco Bilhões e Quatrocentos Milhões de Cruzeiros), para efeito de reforço das dotações componentes da mesma atividade, na forma que a seguir, se especifica:
 
 a) 3111.03 - Outras Despesas Variáveis - Cr$ 7.400.000.000,00
 

@@ -19,7 +19,7 @@ LEI-DETECADA / 62 DE 28 DE fillo DE 1982 LEX N.° Reestrutura a Empresa de Turis
 
 O Governador do Estado do Piauí БA@OXXbик хх xx ×Rudex xkepixaxive×«вонк хаХЕи хакіокихохх хох no uso de suas atribuições legais, com fundamento no disposto no caput do art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele gada: CAPITULO I DA FINALIDADE E ATRIBUIÇÕES
 
-**Art. 19** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vincula- da à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
+**Art. 19** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
 
 **Art. 29** - São atribuições da EMPRESA DE TURISMO DO PIAUI - PIEMTUR: - executar a política Estadual de Turismo;
 
@@ -33,7 +33,7 @@ LEI-DETECADA / 62 DE 28 DE fillo DE 1982 LEX N.° Reestrutura a Empresa de Turis
 
 O Governador do Estado do Piauí БA@OXXbик хх xx ×Rudex xkepixaxive×«вонк хаХЕи хакіокихохх хох no uso de suas atribuições legais, com fundamento no disposto no caput do art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele gada: CAPITULO I DA FINALIDADE E ATRIBUIÇÕES
 
-**Art. 19** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vincula- da à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
+**Art. 19** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei nº 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
 
 **Art. 29** - São atribuições da EMPRESA DE TURISMO DO PIAUI - PIEMTUR: - executar a política Estadual de Turismo;
 
@@ -49,7 +49,7 @@ O Governador do Estado do Piauí КА@0×хавик хрих хо ×Rudax×kapix
 
 #### CAPÍTULO I DA FINALIDADE E ATRIBUIÇÕES
 
-**Art. 10** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei n° 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vincula- da à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
+**Art. 10** - A Empresa de Turismo do Piauí - PIEMTUR, instituí da nos termos da Lei n° 3.077, de 28.06.71 e transformada em empresa pública, na forma da Lei n° 3.782, de 03 de dezembro de 1980, vinculada à Secretaria de Indústria e Comércio do Estado do Piauí, tem por ob jetivo a execução da Política Estadual de Turismo.
 
 **Art. 29** - São atribuições da EMPRESA DE TURISMO DO PIAUI - PIEMTUR: - executar a política Estadual de Turismo; I
 
@@ -61,17 +61,17 @@ IV - estimular a expans! ca estadual:
 
 - orientar e participar de investimentos turísticos privados; - elaborar e executar o Plano Estadual de Turismo e VI coordenar a atuação dos órgãos que participam de sua execução; - desenvolver estudos e programas para melhoria das VII práticas administrativas e eliminação dos obstácu los institucionais que dificultarem a atuação do Governo Estadual no setor;
 
-VIII - acompanhar a execução dos projetos de interesse ' turístico a cargo de outras entidades públicas e privadas; - sugerir ao Governo do Estado, através da Secreta- IX ria de Indústria e Comércio do Piauí, a legisla- ção complementar que se fizer necessária à execu- ção do Plano Estadual de Turismo; - promover a tomada de quaisquer outras medidas exi gíveis ao funcionamento pleno dos projetos e ati- vidades de interesse para o desenvolvimento tu- rístico do Estado do Piauí.
+VIII - acompanhar a execução dos projetos de interesse ' turístico a cargo de outras entidades públicas e privadas; - sugerir ao Governo do Estado, através da Secreta- IX ria de Indústria e Comércio do Piauí, a legislação complementar que se fizer necessária à execução do Plano Estadual de Turismo; - promover a tomada de quaisquer outras medidas exi gíveis ao funcionamento pleno dos projetos e atividades de interesse para o desenvolvimento turístico do Estado do Piauí.
 
 #### CAPÍTULO II DA ESTRUTURA BÁSICA
 
-**Art. 30** - A EMPRESA DE TURISMO DO PIAUÍ - PIEMTUR, tem a se- guinte estrutura basica: 1. Orgãos Colegiados 1.1 - Conselho Fiscal 2. Órgãos Técnicos 2.1 - Assessoria Técnica 2.2 - Assessoria de Comunicação 2.3 - Assessoria Jurídica 3. Órgãos de Direção Superior 3.1 - Presidência 3.2 - Diretoria de Planejamento e Operações 3.2.1 - Diretoria Adjunta de Operações 3.3 - Diretoria Administrativa Financeira 4. Órgãos de Execução 4.1 - Centro Estadual de Informação e Promoção Turísti ca; 4.2 - Centro Estadual de Treinamento Turístico; 4.3 - Centro de Localidades e Unidades Turísticas: 4.4 - Centro de Turismo Social e Cultural; 4.5 - Centro de Coordenação de Convênios
+**Art. 30** - A EMPRESA DE TURISMO DO PIAUÍ - PIEMTUR, tem a seguinte estrutura basica: 1. Orgãos Colegiados 1.1 - Conselho Fiscal 2. Órgãos Técnicos 2.1 - Assessoria Técnica 2.2 - Assessoria de Comunicação 2.3 - Assessoria Jurídica 3. Órgãos de Direção Superior 3.1 - Presidência 3.2 - Diretoria de Planejamento e Operações 3.2.1 - Diretoria Adjunta de Operações 3.3 - Diretoria Administrativa Financeira 4. Órgãos de Execução 4.1 - Centro Estadual de Informação e Promoção Turísti ca; 4.2 - Centro Estadual de Treinamento Turístico; 4.3 - Centro de Localidades e Unidades Turísticas: 4.4 - Centro de Turismo Social e Cultural; 4.5 - Centro de Coordenação de Convênios
 
-- orientar e participar de investimentos turísticos privados; - elaborar e executar o Plano Estadual de Turismo e VI coordenar a atuação dos órgãos que participam de sua execução; - desenvolver estudos e programas para melhoria das VII práticas administrativas e eliminação dos obstácu los institucionais que dificultarem a atuação do Governo Estadual no setor; - acompanhar a execução dos projetos de interesse ' VIII turístico a cargo de outras entidades públicas e privadas; - sugerir ao Governo do Estado, através da Secreta- IX ria de Indústria e Comércio do Piauí, a legisla- ção complementar que se fizer necessária à execu- ção do Plano Estadual de Turismo; - promover a tomada de quaisquer outras medidas exi gíveis ao funcionamento pleno dos projetos e ati- vidades de interesse para o desenvolvimento tu- rístico do Estado do Piauí.
+- orientar e participar de investimentos turísticos privados; - elaborar e executar o Plano Estadual de Turismo e VI coordenar a atuação dos órgãos que participam de sua execução; - desenvolver estudos e programas para melhoria das VII práticas administrativas e eliminação dos obstácu los institucionais que dificultarem a atuação do Governo Estadual no setor; - acompanhar a execução dos projetos de interesse ' VIII turístico a cargo de outras entidades públicas e privadas; - sugerir ao Governo do Estado, através da Secreta- IX ria de Indústria e Comércio do Piauí, a legislação complementar que se fizer necessária à execução do Plano Estadual de Turismo; - promover a tomada de quaisquer outras medidas exi gíveis ao funcionamento pleno dos projetos e atividades de interesse para o desenvolvimento turístico do Estado do Piauí.
 
 #### CAPÍTULO II DA ESTRUTURA BÁSICA
 
-**Art. 39** - A EMPRESA DE TURISMO DO PIAUÍ - PIEMTUR, tem a se- guinte estrutura básica: 1. Órgãos Colegiados 1.1 - Conselho Fiscal 2. Órgãos Técnicos 2.1 - Assessoria Técnica 2.2 - Assessoria de Comunicação 2.3 - Assessoria Jurídica 3. Órgãos de Direção Superior 3.1 - Presidência 3.2 - Diretoria de Planejamento e Operações 3.2.1 - Diretoria Adjunta de Operações 3.3 - Diretoria Administrativa Financeira 4. Órgãos de Execução 4.1 - Centro Estadual de Informação e Promoção Turísti ca; 4.2 - Centro Estadual de Treinamento Turístico; 4.3 - Centro de Localidades e Unidades Turísticas; 4.4 - Centro de Turismo Social e Cultural; 4.5 - Centro de Coordenação de Convênios
+**Art. 39** - A EMPRESA DE TURISMO DO PIAUÍ - PIEMTUR, tem a seguinte estrutura básica: 1. Órgãos Colegiados 1.1 - Conselho Fiscal 2. Órgãos Técnicos 2.1 - Assessoria Técnica 2.2 - Assessoria de Comunicação 2.3 - Assessoria Jurídica 3. Órgãos de Direção Superior 3.1 - Presidência 3.2 - Diretoria de Planejamento e Operações 3.2.1 - Diretoria Adjunta de Operações 3.3 - Diretoria Administrativa Financeira 4. Órgãos de Execução 4.1 - Centro Estadual de Informação e Promoção Turísti ca; 4.2 - Centro Estadual de Treinamento Turístico; 4.3 - Centro de Localidades e Unidades Turísticas; 4.4 - Centro de Turismo Social e Cultural; 4.5 - Centro de Coordenação de Convênios
 
 ANEXO I GRUPO - ATIVIDADES DE NÍVEL SUPERIOR - DENOMINAÇÃO / CLASSE VENCIMENTO Técnico de Turismo, Técnico de Administração, Economista, Contador, Arquiteto, Assistente Jurídico e Assistente Técnico. Assistente 83.500,00 Classe A 87.500,00 91.500,00 Classe B Classe C 96.500,00
 
@@ -101,27 +101,27 @@ A N E X O IV GRUPO DAI - DIREÇÃO E ASSESSORAMENTO INTERMEDIÁRIO QUANTIDADE DE
 
 #### CAPÍTULO III DO PESSOAL TECNICO-ADMINISTRATIVO
 
-**Art. 49** - Os Quadros de Cargos e os de Direção e Assessoramento Su- periores (DAS) e Intermediários (DAI), da Empresa de Turismo do Piauí são constantes dos Anexos I, II, III e IV com as respectivas denominações, níveis salariais e gratificações. CAPITULO IV DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
+**Art. 49** - Os Quadros de Cargos e os de Direção e Assessoramento Superiores (DAS) e Intermediários (DAI), da Empresa de Turismo do Piauí são constantes dos Anexos I, II, III e IV com as respectivas denominações, níveis salariais e gratificações. CAPITULO IV DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
-**Art. 59** - Os atuais servidores da PIEMTUR serão enquadrados nos di- ferentes cargos constantes do Anexo I, II e III observados as normas dispos- tas por Decreto do Chefe do Poder Executivo.
+**Art. 59** - Os atuais servidores da PIEMTUR serão enquadrados nos diferentes cargos constantes do Anexo I, II e III observados as normas dispostas por Decreto do Chefe do Poder Executivo.
 
 **Art. 69** - Fica assegurado aos servidores postos à disposição da PI- EMTUR o direito de opção pelo enquadramento no Quadro de Cargos da Empresa, observados os critérios estabelecidos em Decreto.
 
-**Art. 79** - O Chefe do Poder Executivo expedirã, por Decreto, o Regu- lamento da PIEMTUR, dispondo sobre as atribuições dos órgãos e o enquadramen- to dos servidores e o funcionamento de seus serviços.
+**Art. 79** - O Chefe do Poder Executivo expedirã, por Decreto, o Regulamento da PIEMTUR, dispondo sobre as atribuições dos órgãos e o enquadramento dos servidores e o funcionamento de seus serviços.
 
 **Art. 89** - Esta Lei-Delegada entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 2J de JultO de 1.AM COLERNADOR DO ESTADO SECRETÁRIO • DE OVERN DE INDUSTRIA E SECRETÁRIO COMERCIO
 
 5. Orgãos da Administração 5.1 - Divisão de Administração 5.1.1 - Secretaria Geral 5.1.2 - Seção de Material e Patrimônio 5.1.3 - Seção de Pessoal 5.1.4 - Seção de Serviços Gerais 5.2 - Divisão Financeira e Contábil 5.2.1 - Seção de Tesouraria 5.2.2 - Seção de Controle Contabil CAPITULO III DO PESSOAL TÉCNICO-ADMINISTRATIVO
 
-**Art. 49** - Os Quadros de Cargos e os de Direção e Assessoramento Su- periores (DAS) e Intermediários (DAI), da Empresa de Turismo do Piauí são constantes dos Anexos I, II, III e IV com as respectivas denominações, níveis salariais e gratificações.
+**Art. 49** - Os Quadros de Cargos e os de Direção e Assessoramento Superiores (DAS) e Intermediários (DAI), da Empresa de Turismo do Piauí são constantes dos Anexos I, II, III e IV com as respectivas denominações, níveis salariais e gratificações.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES GERAIS E TRANSITORIAS
 
-**Art. 59** - Os atuais servidores da PIEMTUR serão enquadrados nos di- ferentes cargos constantes do Anexo I, II e III observados as normas dispos- tas por Decreto do Chefe do Poder Executivo.
+**Art. 59** - Os atuais servidores da PIEMTUR serão enquadrados nos diferentes cargos constantes do Anexo I, II e III observados as normas dispostas por Decreto do Chefe do Poder Executivo.
 
 **Art. 69** - Fica assegurado aos servidores postos ã disposição da PI- EMTUR o direito de opção pelo enquadramento no Quadro de Cargos da Empresa, observados os critérios estabelecidos em Decreto.
 
-**Art. 79** - O Chefe do Poder Executivo expedirá, por Decreto, o Regu- lamento da PIEMTUR, dispondo sobre as atribuições dos órgãos e o enquadramen- to dos servidores e o funcionamento de seus serviços.
+**Art. 79** - O Chefe do Poder Executivo expedirá, por Decreto, o Regulamento da PIEMTUR, dispondo sobre as atribuições dos órgãos e o enquadramento dos servidores e o funcionamento de seus serviços.
 
 **Art. 89** - Esta Lei-Delegada entrara em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, IÍ de JUltO de GOVERNADOR DO ESTADO GOVERNO SECRETÁRIO • DE DE INDOSTRIA E SECRETÁRIO COMERCIO
 
@@ -129,14 +129,14 @@ A N E X O IV GRUPO DAI - DIREÇÃO E ASSESSORAMENTO INTERMEDIÁRIO QUANTIDADE DE
 
 #### CAPÍTULO III DO PESSOAL TÉCNICO-ADMINISTRATIVO
 
-**Art. 49** - Os Quadros de Cargos e os de Direção e Assessoramento Su- periores (DAS) e Intermediários (DAI), da Empresa de Turismo do Piauí são Os constantes dos Anexos I, II, III e IV com as respectivas denominações, níveis salariais e gratificações.
+**Art. 49** - Os Quadros de Cargos e os de Direção e Assessoramento Superiores (DAS) e Intermediários (DAI), da Empresa de Turismo do Piauí são Os constantes dos Anexos I, II, III e IV com as respectivas denominações, níveis salariais e gratificações.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
-**Art. 59** - Os atuais servidores da PIEMTUR serão enquadrados nos di- ferentes cargos constantes do Anexo I, II e III observados as normas dispos- tas por Decreto do Chefe do Poder Executivo.
+**Art. 59** - Os atuais servidores da PIEMTUR serão enquadrados nos diferentes cargos constantes do Anexo I, II e III observados as normas dispostas por Decreto do Chefe do Poder Executivo.
 
 **Art. 69** - Fica assegurado aos servidores postos à disposição da PI- Empresa, EMTUR o direito de opção pelo enquadramento no Quadro de Cargos da observados os critérios estabelecidos em Decreto.
 
-**Art. 79** - O Chefe do Poder Executivo expedirã, por Decreto, o Regu- lamento da PIEMTUR, dispondo sobre as atribuições dos órgãos e o enquadramen- to dos servidores e o funcionamento de seus serviços.
+**Art. 79** - O Chefe do Poder Executivo expedirã, por Decreto, o Regulamento da PIEMTUR, dispondo sobre as atribuições dos órgãos e o enquadramento dos servidores e o funcionamento de seus serviços.
 
 **Art. 89** - Esta Lei-Delegada entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, LY de JultO de COTCERNADOR DO ESTADO De cartas lel • DE SECRETÁRIO GOVERNO SECRETÁRIO DE INDUSTRIA E /COMÉRCIO yus

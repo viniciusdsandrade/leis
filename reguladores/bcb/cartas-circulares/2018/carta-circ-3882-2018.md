@@ -75,7 +75,7 @@ b) 1.4.1.20.00-0 - Cheques e Outros Papéis a Remeter;
 
 c) 1.4.1.30.00-7 - Cheques e Outros Papéis Remetidos; e
 
-d) 1.4.1.40.00-4 - Recebimentos de Documentos Enviados por Outros Partici-pantes do Sistema” (NR).
+d) 1.4.1.40.00-4 - Recebimentos de Documentos Enviados por Outros Participantes do Sistema” (NR).
 
 **Art. 2º** Esta Carta Circular entra em vigor na data de sua publicação.
 

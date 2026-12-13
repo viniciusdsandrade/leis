@@ -45,7 +45,7 @@ III - o laudo ou relatório do médico ou odontólogo responsável, atestando a 
 
 **Art. 4°** As informações de que trata esta Lei serão prestadas por meio de documento escrito, com identificação do fornecedor, o qual poderá ser encaminhado por e-mail ou qualquer outro meio que assegure ao consumidor o seu recebimento, vedada a utilização exclusiva de comunicação verbal.
 
-**Art. 5º** Na hipótese de o consumidor estar impossibilitado ou com dificuldade para solicitar ou receber os documentos e as informações, poderá fazê- lo, independentemente de procuração ou autorização: 1 - parente, por consanguinidade ou afinidade, nos termos da Lei civil;
+**Art. 5º** Na hipótese de o consumidor estar impossibilitado ou com dificuldade para solicitar ou receber os documentos e as informações, poderá fazê-lo, independentemente de procuração ou autorização: 1 - parente, por consanguinidade ou afinidade, nos termos da Lei civil;
 
 Il - pessoa que estiver acompanhando o consumidor no local de atendimento, independentemente de parentesco;
 

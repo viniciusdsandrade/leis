@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/45655"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45655/45655_texto_integral.pdf"
 sha256_fonte: "509ef89983f2cac9fdc8f867a311bdaf41d66950de32a14517f31fde82cd3a67"
-sha256_texto: "65799c1dcef7c67857a353e1756a972b66976f2ddec56d21f419b2858034d3a2"
+sha256_texto: "eeb8121d84833efe694ccf5e12bad14dfef0920ae4f2c08e79fe6a716bac18ee"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito Esportivo “Sérgio José Salvucci” aos atletas Jo
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Ficam concedidos Diplomas de Mérito Esportivo “Sérgio José Salvucci” aos atletas João Pedro Mascherpe Cuelbas e Leonardo da Silva Ferraz por suas contribui- ções ao esporte.
+**Art. 1º** Ficam concedidos Diplomas de Mérito Esportivo “Sérgio José Salvucci” aos atletas João Pedro Mascherpe Cuelbas e Leonardo da Silva Ferraz por suas contribuições ao esporte.
 
 **Art. 2º** Aos homenageados serão entregues diplomas conforme especificações do art.17 da Resolução nº 717, de 16 de dezembro de 1999.
 

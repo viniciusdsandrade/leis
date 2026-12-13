@@ -21,9 +21,9 @@ LEI N.° 4.322 de 19 81 Autoriza conceder pensão especial em favor de Maria Jú
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica autorizada a concessão de uma pensão especial mensal de três (3) salários mínimos em favor de D. Maria Júlia Baracuhy da Nóbrega, viúva do Engenhelro Gorgônio da Nóbrega Filho, ex- servidor do Departamento de Estradas de Rodagem do Estado da Paraíba.
+**Art. 1°** - Fica autorizada a concessão de uma pensão especial mensal de três (3) salários mínimos em favor de D. Maria Júlia Baracuhy da Nóbrega, viúva do Engenhelro Gorgônio da Nóbrega Filho, ex-servidor do Departamento de Estradas de Rodagem do Estado da Paraíba.
 
-**Art. 2°** - A pensão ora autorizada sera paga a partir de primeiro de janeiro de 1982, abrindo-se, desde logo, o crédito espe cial necessârio para cobrir a despesa criada, que será incluída no or- çamento da despesa a partir do exercício de 1983.
+**Art. 2°** - A pensão ora autorizada sera paga a partir de primeiro de janeiro de 1982, abrindo-se, desde logo, o crédito espe cial necessârio para cobrir a despesa criada, que será incluída no orçamento da despesa a partir do exercício de 1983.
 
 **Art. 3º** - Esta Lel entrará em vigor a 1º de janeiro de 1982. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 09 de dezembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Geraldo Medeiros ) SECRETÁRIO DAS FINANÇAS
 

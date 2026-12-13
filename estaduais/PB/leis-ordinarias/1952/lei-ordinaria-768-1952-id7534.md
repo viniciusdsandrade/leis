@@ -25,7 +25,7 @@ LEI Nº 768, de 21 de agôsto de 1952. Conceée pensão.
 
 Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 12** - Fica concedida a D. Sérvula Velôso Lei te, viúva do Dr. Gilberto Justino de Farias Leite, servidor público, falecido em plena atividade, una pensão no valor de G$ 800,00 (oito- centos cruzeiros) mensais.
+**Art. 12** - Fica concedida a D. Sérvula Velôso Lei te, viúva do Dr. Gilberto Justino de Farias Leite, servidor público, falecido em plena atividade, una pensão no valor de G$ 800,00 (oitocentos cruzeiros) mensais.
 
 **Art. 2º** - Para atender às despesas ocorrentes con a publicação da presente Lei, no exeroício em curso, fica o Govêr n o do Estado autorizado a abrir o crédito especial, até a importância de G$ 5.000,00 (o1noo mil cruzeiros).
 
@@ -43,7 +43,7 @@ Legislativo do Estado decreta • promulga a seguinte Lei:
 
 **Art. 12** - $ concedida à Escola Remington da cida de de Cajazeiras, a subvenção anual de G$ 3.600,00 (três mil e seia- centos cruzeiros), que será paga em prestações mensais de 0$ 300,00 (trezentos cruzeiros).
 
-**Art. 28** - Fica o Poder Brecutivo autorizado a a- brir, no corrente exercicio, o crédito especial de igual valor para atendimento da presente Lei que entrará em vigor a partir da data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Para iba, 22 de Agosto de 1952.
+**Art. 28** - Fica o Poder Brecutivo autorizado a abrir, no corrente exercicio, o crédito especial de igual valor para atendimento da presente Lei que entrará em vigor a partir da data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Para iba, 22 de Agosto de 1952.
 
 Tertuliano Corréa da Costa Brito
 

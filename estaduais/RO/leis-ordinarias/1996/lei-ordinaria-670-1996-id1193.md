@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1°** - O item IV, da Tabela IV, e o item VIII da Tabela VI, da
 
-Lei n° 301, de 21 de dezembro de 1990, alterada pela Lei n° 475, de 26 de abril de 1993, pas- sam a ter a seguinte redação: "Tabela IV
+Lei n° 301, de 21 de dezembro de 1990, alterada pela Lei n° 475, de 26 de abril de 1993, passam a ter a seguinte redação: "Tabela IV
 
 I - .
 
@@ -29,7 +29,7 @@ I -
 
 II -
 
-IV - os emolumentos devidos pelos atos relacionados com a pri- meira aquisição imobiliária para fins residenciais, financiada pelo Sistema Financeiro da Habita- ção, serão reduzidos em 50% (cinqüenta por cento). Tabela VI
+IV - os emolumentos devidos pelos atos relacionados com a primeira aquisição imobiliária para fins residenciais, financiada pelo Sistema Financeiro da Habitação, serão reduzidos em 50% (cinqüenta por cento). Tabela VI
 
 I - ....•
 
@@ -45,7 +45,7 @@ VII - ..
 
 Offcłà. D'ário Pubicado no 10355280 dia 17107196
 
-VIII - os emolumentos devidos pelos atos relacionados com a pri- meira aquisição imobiliária para fins residenciais, financiada pelo Sistema Financeiro da Habili- tação, serão reduzidos em 50% (cinqüenta por cento).i
+VIII - os emolumentos devidos pelos atos relacionados com a primeira aquisição imobiliária para fins residenciais, financiada pelo Sistema Financeiro da Habilitação, serão reduzidos em 50% (cinqüenta por cento).i
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 

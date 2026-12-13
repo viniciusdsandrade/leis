@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 205/206/209/210, Tambaú, nesta capital, CGC n. 00.371.600/0001-66, pelo prazo de 25 (vinte e cinco) anos, renovável por igual período.
 
-**Art. 2º** - A área de terra descritas no artigo precedente limita- se ao Norte com faixa de domínio da rede elétrica da CHESF, ao Sul com terras remanescentes do Estado da Paraíba, ao Leste com terras do Dr. Geraldo Teixeira de Carvalho, e ao Oeste com terras da Companhia Estadual de Habitação Popular - CEHAP.
+**Art. 2º** - A área de terra descritas no artigo precedente limita-se ao Norte com faixa de domínio da rede elétrica da CHESF, ao Sul com terras remanescentes do Estado da Paraíba, ao Leste com terras do Dr. Geraldo Teixeira de Carvalho, e ao Oeste com terras da Companhia Estadual de Habitação Popular - CEHAP.
 
 **Art. 3º** - A presente concessão de uso é gratuita, e destina-se à implantação de uma Usina Termoelétrica.
 

@@ -53,7 +53,7 @@ Art. 2Q - Os venciment os dos cargos de que trata o artigo anterior são os defi
 
 Art. 3Q - As despesas decorrent es desta Lei correrão as contas de recursos orçamentá rios consignad os em favor do Poder Judiciári o.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. SQ - Revogam-s e as disposiçõ es em contrário .
 

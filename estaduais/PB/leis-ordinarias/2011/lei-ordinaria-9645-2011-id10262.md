@@ -61,7 +61,7 @@ XlII - avaliar e aprovar as propostas de implantação de postos avançados da R
 
 XIV - analisar e aprovar os projetos da RBCAAT na Paraíba, a serem encaminhados ao Conselho Nacional e outras instâncias, para eventual apoio financeiro;
 
-XV - promover a realização de diagnósticos sócio- ambientais nas áreas da reserva, de modo a embasar a definição de ações • ." pnontanas; 1( ·1
+XV - promover a realização de diagnósticos sócio-ambientais nas áreas da reserva, de modo a embasar a definição de ações • ." pnontanas; 1( ·1
 
 ESTADO DA PARAíBA
 

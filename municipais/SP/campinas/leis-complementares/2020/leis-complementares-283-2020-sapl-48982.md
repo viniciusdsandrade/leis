@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48982"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48982/48982_texto_integral.pdf"
 sha256_fonte: "c1da68969118e6007fe93baa3243f9342e2e1906baed4feb1202b338188df579"
-sha256_texto: "1ff1d2ce183baa3b48b02fa39e6d0295c71d21bd49677f1f0a834baa7ac6120f"
+sha256_texto: "0cb17f62e39dacc4fde5cc3eab0f105ce5d418c3488fd53d865dc7753e782735"
 baixado_em: "2026-10-21"
 ---
 
@@ -45,7 +45,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 5º** O produto da venda autorizada por esta Lei Complementar será revertido ao Fundo Especial para Pagamento de Indenizações a Expropriados, nos termos da Lei nº 4.851, de 15 de dezembro de 1978.
 
-**Art. 6º** As despesas decorrentes da venda autorizada por esta Lei Complementar fi carão a cargo do comprador, que deverá também providenciar o registro da aquisição junto ao cartório de registro de imóveis.
+**Art. 6º** As despesas decorrentes da venda autorizada por esta Lei Complementar ficarão a cargo do comprador, que deverá também providenciar o registro da aquisição junto ao cartório de registro de imóveis.
 
 **Art. 7º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

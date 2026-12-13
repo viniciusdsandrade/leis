@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11455.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11455/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686a744400186cb2f508c008c"
 sha256_fonte: "ef7aaa7c006c0a9301961fd590733f60937c367c62e4857397b4f52e114b81c6"
-sha256_texto: "560183171b2d38095dc692926b7c5c3509a3aa61820d383bbbc21d2a68773b3d"
+sha256_texto: "3983fdc962443205b07ec6f848fc91a8e53afdf18d3b5ce4a9068903f5722948"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -39,35 +39,7 @@ Prefeito de Belo Horizonte
 
 ## ANEXO
 
-<table>   <tbody>     <tr>       <td>         <p>Atualização da Classificação Viária, conforme art. 83</p>       </td>     </tr>   </tbody> </table>
-
-**Logradouro** | **Regional** | **Bairro** | **Trecho** | **PU1** | **Reunião** | **CV2** | | Rua das Ostras
-
-Oeste
-
-Santa Maria
-
-Em toda a sua extensão
-
-VM
-
-262
-
-\_
-
-Rua Rubens Caporali Ribeiro
-
-Oeste
-
-Buritis
-
-Entre a Avenida Aggeo Pio Sobrinho e a Rua Senador José Augusto
-
-VM
-
-275
-
-\_
+<table> <tbody> <tr> <td colspan="7">   <p>Atualização da Classificação Viária, conforme art. 83</p> </td> </tr> <tr> <td>   <p><strong>Logradouro</strong></p> </td> <td>   <p><strong>Regional</strong></p> </td> <td>   <p><strong>Bairro</strong></p> </td> <td>   <p><strong>Trecho</strong></p> </td> <td>   <p><strong>PU</strong><sup><strong>1</strong></sup></p> </td> <td>   <p><strong>Reunião</strong></p> </td> <td>   <p><strong>CV</strong><sup><strong>2</strong></sup></p> </td> </tr> <tr> <td>   <p>Rua das Ostras</p> </td> <td>   <p>Oeste</p> </td> <td>   <p>Santa Maria</p> </td> <td>   <p>Em toda a sua extensão</p> </td> <td>   <p>VM</p> </td> <td>   <p>262</p> </td> <td>   <p>_</p> </td> </tr> <tr> <td>   <p>Rua Rubens Caporali Ribeiro</p> </td> <td>   <p>Oeste</p> </td> <td>   <p>Buritis</p> </td> <td>   <p>Entre a Avenida Aggeo Pio Sobrinho e a Rua Senador José Augusto</p> </td> <td>   <p>VM</p> </td> <td>   <p>275</p> </td> <td>   <p>_</p> </td> </tr> </tbody> </table>
 
 1PU: classificação quanto à permissividade de usos.
 

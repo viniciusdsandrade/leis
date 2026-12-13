@@ -22,7 +22,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembleia Legislativa decret
 
 **Parágrafo único** - A descrição e as coordenadas da área a ser doada são as constantes do Anexo Único desta Lei.
 
-**Art. 2º** - A área de terra de que trata o art. 1º desta Lei destina-se à implantação de estrutura voltada para a investigação e desenvolvimento de tecnologias sobre doenças crônico- degenerativas, expansão do curso de pós-graduação e criação de plataforma tecnológica para atendimento da FIOCRUZ e outras instituições de ensino e pesquisa no Estado da Bahia.
+**Art. 2º** - A área de terra de que trata o art. 1º desta Lei destina-se à implantação de estrutura voltada para a investigação e desenvolvimento de tecnologias sobre doenças crônico-degenerativas, expansão do curso de pós-graduação e criação de plataforma tecnológica para atendimento da FIOCRUZ e outras instituições de ensino e pesquisa no Estado da Bahia.
 
 **Art. 3º** - Fica a FIOCRUZ responsável pelos encargos civis, administrativos e tributários que incidam sobre a área de terra objeto desta Lei, assumindo, ainda, a obrigação de zelar pelo imóvel e mantê-lo afetado à finalidade da Fundação.
 

@@ -45,6 +45,6 @@ II – o Selo poderá ser emitido também nos produtos e em embalagens da instit
 
 **Art. 8º** O usuário da marca receberá uma cópia digital reproduzível do Selo Estudantes Doadores, junto com manual de cores e utilização.
 
-**Parágrafo único.** O usuário não está autorizado a fazer qualquer alteração gráfica na marca, alterações nas dimensões da marca são autorizadas, desde que respeitem as proporções do tamanho, não distorçam, alterem ou danifiquem a figuração do Selo, mantendo- o legível.
+**Parágrafo único.** O usuário não está autorizado a fazer qualquer alteração gráfica na marca, alterações nas dimensões da marca são autorizadas, desde que respeitem as proporções do tamanho, não distorçam, alterem ou danifiquem a figuração do Selo, mantendo-o legível.
 
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação.

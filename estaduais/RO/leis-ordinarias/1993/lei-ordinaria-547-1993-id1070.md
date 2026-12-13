@@ -309,13 +309,13 @@ GOVERNO DO ESTADO DE RONDÔNIA 11.
 
 çao garimpeira serao objeto de disciplinamento específico, compre endendo normas técnicas e regulamentares fixadas pelo Sistema Esta dual de Desenvolvimento Ambiental - SEDAR, objetivando a adoção de mitigadoras ou impeditivas dos impactos ambientais decorrentes de tais atividades.
 
-**Art. 20** - Nas Unidades de Conservação con~ tuídas em terras sob o domínio do Estado, levando-se em considera ção sua significativa importãncia ecológica, não serão permitidas atividades de pesquisa ou exploração minerária, ressalvando os ca sos de minerais estratégicos, após ouvido o Conselho Estadual de política Arnbiental-CONSEPA e nos termos das estritas condições fi xadas no regulamento desta Lei.
+**Art. 20** - Nas Unidades de Conservação con~ tuídas em terras sob o domínio do Estado, levando-se em considera ção sua significativa importãncia ecológica, não serão permitidas atividades de pesquisa ou exploração minerária, ressalvando os ca sos de minerais estratégicos, após ouvido o Conselho Estadual de política Arnbiental-CONSEPA e nos termos das estritas condições fixadas no regulamento desta Lei.
 
 **Art. 21** - As fontes de poluição a serem in dicadas no regulamento desta Lei, já instaladas anteriormente a 1986, ficam sujeitas a registro no Conselho Estadual de política Arnbiehtal-CONSEPA, que lhe verificará a conformidade com as normas editadas nesta Lei e, no seu regulamento assinará ao responsável, prazo para a adaptação que se fizer necessária.
 
 **Art. 22** - Os órgãos da Administração pú blica Estadual, bem corno as fundações vinculadas ao Estado, somen te aprovarão projetos de financiamento para a instalação, constru ção, ampliação ou operação de fonte de poluição, assim considera das em conformidade com as disposições do regulamento desta Lei, à vista das licenças de que trata oart. 15, inciso I, 11 e 111 des te diploma legal, sob pena de nulidade.
 
-**Art. 23** - Para garantir a execuçao das me didas estabelecidas nesta Lei, seu regulamento e nas demais normas baixadas pelo Conselho Estadual de política Arnbiental-CONSEPA, fi ca assegurado aos agentes fiscais credenciados da Secretaria de Es tado do Desenvolvimento Ambiental-SEDAM a entrada em estabelecimen tos ou áreas de propriedade pública ou privada podendo alí permane cer o tempo que for necessário.
+**Art. 23** - Para garantir a execuçao das me didas estabelecidas nesta Lei, seu regulamento e nas demais normas baixadas pelo Conselho Estadual de política Arnbiental-CONSEPA, fica assegurado aos agentes fiscais credenciados da Secretaria de Es tado do Desenvolvimento Ambiental-SEDAM a entrada em estabelecimen tos ou áreas de propriedade pública ou privada podendo alí permane cer o tempo que for necessário.
 
 **Art. 24** - O Poder Executivo Estadual, pa ra concessao de incentivos fiscais e financiamento a projetos de desenvolvimento econômico, bem corno para a sua implementação, se obriga, sob pena de responsabilidade, a exigir do interessado, o comprovante de que está em dia com as obrigações previstas na legis lação ambiental.
 

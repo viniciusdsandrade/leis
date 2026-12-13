@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DR. P
 fonte: "https://sapl.campinas.sp.leg.br/norma/36182"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36182/36182_texto_integral.pdf"
 sha256_fonte: "7f331b597f7a705798952d06253ae8a24737d0e39a9275dafeff8e83d6072660"
-sha256_texto: "41ee76db412998101d4b34f79e7c014287f8d75c9879496afcaafc24589724b7"
+sha256_texto: "ba7a31d027769b0c0bddb8db974bfffb0f83e2da75f1198c3e1c45a7d88091af"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-30"
 
 D.O.M - P2/ 12/2011
 
-ONCEDEO LEGISI ATIO2012%, DE O1 DE DEZEMBRO PY^\* CONCEDE DIPLOMA DE MÉRITO ESPORTIVO 'SÉRGIO JOSÉ SAL- VUCCI'AS PESSOAS QUE ESPECIFICA. A Câmara Municipal aprovou e eu, Pedro Serafin, seu Presidente, promulgo o seguin.
+ONCEDEO LEGISI ATIO2012%, DE O1 DE DEZEMBRO PY^\* CONCEDE DIPLOMA DE MÉRITO ESPORTIVO 'SÉRGIO JOSÉ SALVUCCI'AS PESSOAS QUE ESPECIFICA. A Câmara Municipal aprovou e eu, Pedro Serafin, seu Presidente, promulgo o seguin.
 
 **Art. 1°** - Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci'", pelos relevantes serviços prestados ao esporte, elevando o nome de Campinas, aos seguintes atletas: Keyla Costa, Jem Carlos da Silva e Joilson Bernardo de Silva por conta de verbas próprias da Secretaría da Câmara Municipal, consignndas no or- çarento, suplementadas, se necessário.
 

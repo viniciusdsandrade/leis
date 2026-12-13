@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137074
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137074"
-sha256_texto: "72073f828c0becb6b37533f53b2f6d794aaaee3a209e7902d9dcf556148278af"
+sha256_texto: "6fdf89a508e724cb64416ad1da25a0dac54db9b1cc3887a3cc0b6674602e8e60"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 68, de 2 de abril de 2024
@@ -62,7 +62,7 @@ art. 22, inciso III, da Lei nº 8.212, de 1991.
 
 FUNDAMENTOS
 
-8. Há que se destacar, inicialmente, que o processo de consulta, regido pelos artigos 48 a 50 da Lei n.º 9.430, de 27 de dezembro de 1996, artigos 46 a 53 do Decreto n.º 70.235, de 6 de março de 1972, e pela Instrução Normativa RFB n.º 2.058, de 09 de dezembro de 2021, destina- se exclusivamente a dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal.
+8. Há que se destacar, inicialmente, que o processo de consulta, regido pelos artigos 48 a 50 da Lei n.º 9.430, de 27 de dezembro de 1996, artigos 46 a 53 do Decreto n.º 70.235, de 6 de março de 1972, e pela Instrução Normativa RFB n.º 2.058, de 09 de dezembro de 2021, destina-se exclusivamente a dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal.
 
 9. O instituto da consulta não se encontra, portanto, no campo da aplicação do direito, mas unicamente da sua interpretação, conforme se verifica claramente na disposição preliminar da IN RFB nº 2.058, de 2021, que, em seu artigo 1º, define que o seu objeto é regulamentar o processo de consulta sobre interpretação da legislação tributária e aduaneira dos
 

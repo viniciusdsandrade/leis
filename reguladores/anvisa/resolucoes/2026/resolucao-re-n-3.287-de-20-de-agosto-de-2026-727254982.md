@@ -238,7 +238,7 @@ Sistema WaveWriter Alpha
 
 80219 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de componentes em sistema / 0840187262
 
-HYDRATOME RX Esfincterótomo para Canulação
+HYDRATOME™ RX Esfincterótomo para Canulação
 
 25351.100457/2019-82 / 10341350960
 
@@ -274,7 +274,7 @@ ESFINCTEROTOMO AUTOTOME RX
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 0823744264
 
-TRUETOME ESFINCTERÓTOMO PARA CANULAÇÃO
+TRUETOME™ ESFINCTERÓTOMO PARA CANULAÇÃO
 
 25351.311204/2013-31 / 10341350760
 

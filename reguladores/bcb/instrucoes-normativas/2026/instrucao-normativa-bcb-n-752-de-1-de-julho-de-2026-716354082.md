@@ -600,41 +600,41 @@ Seção 20.1.9 "Cancelamento de devolução" renomeada para "Contestação de tr
 
 Alterações em caso de rejeição de uma notificação de infração: durante a Recuperação de Valores, após a rejeição de uma notificação de infração o DICT cancelará automaticamente todas as notificações de infração vinculadas às transações subsequentes para as quais não seja possível identificar um caminho conexo desde a transação raiz. Seções alteradas:
 
- Seção 10.1: Notificação de infração para solicitação de devolução
+• Seção 10.1: Notificação de infração para solicitação de devolução
 
- Seção 20.1.5: Análise
+• Seção 20.1.5: Análise
 
- Seção 20.1.6: Devolução: esclarecimento de que a etapa de devolução acontecerá apenas se a recuperação de valores não tiver sido concluída automaticamente após a etapa de análise.
+• Seção 20.1.6: Devolução: esclarecimento de que a etapa de devolução acontecerá apenas se a recuperação de valores não tiver sido concluída automaticamente após a etapa de análise.
 
- Seção 20.3: Fluxo de Análise: alteração no passo 9
+• Seção 20.3: Fluxo de Análise: alteração no passo 9
 
 01/07/2026
 
 8.4
 
- Seção 1: Alteração do formato da chave CNPJ para padrão alfanumérico.
+• Seção 1: Alteração do formato da chave CNPJ para padrão alfanumérico.
 
- Seção 17: exclusão da necessidade de monitoramento da conta após devolução parcial ou rejeição de solicitações de devolução com RefundReason = FRAUD, pequenos ajustes no texto para fins de esclarecimento.
+• Seção 17: exclusão da necessidade de monitoramento da conta após devolução parcial ou rejeição de solicitações de devolução com RefundReason = FRAUD, pequenos ajustes no texto para fins de esclarecimento.
 
- Seção 20: correção da obrigatoriedade do campo TrackingGraphParameters.
+• Seção 20: correção da obrigatoriedade do campo TrackingGraphParameters.
 
- Seção 20.1.1: esclarecimento sobre os tipos de transação pacs.004 que podem ser contestadas.
+• Seção 20.1.1: esclarecimento sobre os tipos de transação pacs.004 que podem ser contestadas.
 
- Seção 20.1.4: revisão do texto e esclarecimento sobre o valor total a ser bloqueado em caso de recebimento de várias notificações de infração vinculadas a uma mesma transação.
+• Seção 20.1.4: revisão do texto e esclarecimento sobre o valor total a ser bloqueado em caso de recebimento de várias notificações de infração vinculadas a uma mesma transação.
 
- Seção 20.1.5: esclarecimento sobre a possibilidade de recebimento de várias notificações de infração associadas à uma mesma transação e sobre o campo ReporterParticipant da Notificação de Infração.
+• Seção 20.1.5: esclarecimento sobre a possibilidade de recebimento de várias notificações de infração associadas à uma mesma transação e sobre o campo ReporterParticipant da Notificação de Infração.
 
- Seção 20.1.6: esclarecimento que o DICT finalizará automaticamente as recuperações de valores cuja etapa de devolução não
+• Seção 20.1.6: esclarecimento que o DICT finalizará automaticamente as recuperações de valores cuja etapa de devolução não
 
 tenha sido iniciada pelo PSP Recuperador dentro do prazo permitido e exclusão da necessidade de monitoramento da conta.
 
- Seção 20.1.9: esclarecimento sobre quais tipos de transação de devolução podem ser contestadas.
+• Seção 20.1.9: esclarecimento sobre quais tipos de transação de devolução podem ser contestadas.
 
- Seção 20.1.10: esclarecimento que a recuperação de valores pode ser cancelada a qualquer momento.
+• Seção 20.1.10: esclarecimento que a recuperação de valores pode ser cancelada a qualquer momento.
 
- Seção 20.1.11: esclarecimento que a alteração da Recuperação de Valores não é replicada nas Notificações de Infração.
+• Seção 20.1.11: esclarecimento que a alteração da Recuperação de Valores não é replicada nas Notificações de Infração.
 
- Seção 20.3: alteração do texto do passo 12
+• Seção 20.3: alteração do texto do passo 12
 
 NOTA
 

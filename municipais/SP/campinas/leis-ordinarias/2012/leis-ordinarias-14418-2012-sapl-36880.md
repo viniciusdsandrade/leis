@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36880"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36880/36880_texto_integral.pdf"
 sha256_fonte: "8f1515b266f3495036ea0e20570e2267807f073a59d63fe1dc041b20751de363"
-sha256_texto: "6d9ffe02094c80330a997b5d59be3af051fb33f4ba71138e0feda825a06e0315"
+sha256_texto: "01897a13df9e884bd150f874561d4b18b0758fe5af619b8e6ad36aa81c81a43d"
 baixado_em: "2026-10-21"
 ---
 
@@ -67,7 +67,7 @@ c) Sistema de informações de acesso telefônico para atendimento aos geradores
 
 II - Ações integradas relativas à:
 
-a) Informação e educação ambiental dos munícipes, dos transportadores de resíduos e das instituições sociais multiplicadoras, a serem defi nidos em programa específico mediante Decreto do Executivo;
+a) Informação e educação ambiental dos munícipes, dos transportadores de resíduos e das instituições sociais multiplicadoras, a serem definidos em programa específico mediante Decreto do Executivo;
 
 b) Fiscalização dos agentes envolvidos a ser estabelecida em Decreto do Executivo.
 
@@ -123,7 +123,7 @@ decreto.
 
 #### CAPÍTULO IV DA DESTINAÇÃO DOS PEQUENOS VOLUMES
 
-**Art. 12** Os Pontos de Entrega receberão de munícipes e pequenos transportadores, descargas limitadas ao volume defi nido em regulamento de resíduos de construção, que não causem danos ou prejuízos à saúde pública e ao meio ambiente.
+**Art. 12** Os Pontos de Entrega receberão de munícipes e pequenos transportadores, descargas limitadas ao volume definido em regulamento de resíduos de construção, que não causem danos ou prejuízos à saúde pública e ao meio ambiente.
 
 **§ 1º** Os Pontos de Entrega, sem comprometimento de suas funções originais, poderão ser utilizados para disposição de lixo seco reciclável.
 
@@ -163,7 +163,7 @@ III - a aceitação de descargas não acompanhadas do Controle de Transporte de 
 
 **Art. 18** O Poder Público Municipal, por meio do órgão competente, criará procedimento de registro e licenciamento para que proprietários de áreas que necessitem de regularização geométrica possam executar Aterro de Resíduos de Construção Civil, mediante parecer técnico do órgão ambiental municipal e estadual, obedecidas as normas técnicas brasileiras específicas.
 
-**Art. 19** Os resíduos da construção civil de natureza mineral, classificados como Classe A nas Resoluções do CONAMA, obrigatoriamente, terão uso preferencial na forma de agregado reciclado em obras públicas de infraestrutura como: revestimento primário de vias, camadas de pavimento, passeios e muros, artefatos, drenagem urbana e em obras de edifi cações como concreto, argamassas, artefatos e outros, conforme regulamentação do Poder Executivo.
+**Art. 19** Os resíduos da construção civil de natureza mineral, classificados como Classe A nas Resoluções do CONAMA, obrigatoriamente, terão uso preferencial na forma de agregado reciclado em obras públicas de infraestrutura como: revestimento primário de vias, camadas de pavimento, passeios e muros, artefatos, drenagem urbana e em obras de edificações como concreto, argamassas, artefatos e outros, conforme regulamentação do Poder Executivo.
 
 **§ 1º** O uso preferencial de agregados reciclados estende-se às obras contratadas ou executadas pela administração pública direta e indireta, obedecidas as normas técnicas brasileiras.
 
@@ -189,7 +189,7 @@ IV - fazer o deslocamento de resíduos sem o respectivo CTR - Controle de Transp
 
 V - o estacionamento das caçambas em desrespeito à regulamentação do Poder Executivo.
 
-**Art. 22** Será coibida pela ação de fi scalização, sob pena da aplicação das penalidades previstas nesta Lei:
+**Art. 22** Será coibida pela ação de fiscalização, sob pena da aplicação das penalidades previstas nesta Lei:
 
 I - a prestação de serviços por transportador não licenciado;
 
@@ -259,7 +259,7 @@ II - as circunstâncias atenuantes ou agravantes; e
 
 III - os antecedentes do infrator.
 
-**§ 2º** A quitação da multa, pelo infrator, não o exime do cumprimento de outras obrigações legais nem o isentará da obrigação de reparar os danos resultantes da infração detectada pela fi scalização.
+**§ 2º** A quitação da multa, pelo infrator, não o exime do cumprimento de outras obrigações legais nem o isentará da obrigação de reparar os danos resultantes da infração detectada pela fiscalização.
 
 **Art. 31** As multas serão aplicadas cumulativamente quando o infrator cometer simultaneamente duas ou mais infrações.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 6169 , PLO 262
 fonte: "https://sapl.campinas.sp.leg.br/norma/22960"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1955/22960/22960_texto_integral.pdf"
 sha256_fonte: "4bb62d06a0cdaf6cfd40a58a3c9599cac0ac3101b80c1d8e319e5dae3e1d7862"
-sha256_texto: "97f1c333421e5a85ce3786c8ad7d981172b59a87592ca0d4ae1d44ff14054620"
+sha256_texto: "fec90922b36bfdb443c63308b5277376f74b9e415169d4a7d75d57bced3ed4be"
 baixado_em: "2026-10-30"
 ---
 
@@ -227,7 +227,7 @@ III - Em apólice de seguros de fidelidade funcional, emitidas por instituto ofi
 
 ##### Seção V Do Exercício
 
-**Art. 32.** O exercício é a prática de atos inerentes à função pública, caracterizando- se pela frequência e pela prestação de serviços no cargo.
+**Art. 32.** O exercício é a prática de atos inerentes à função pública, caracterizando-se pela frequência e pela prestação de serviços no cargo.
 
 **Art. 33.** O início, a interrupção e o reinicio do exercício serão registrados no assentamento individual do funcionário.
 
@@ -1221,7 +1221,7 @@ III - À contagem do tempo de serviço correspondente ao período de afastamento
 
 **Art. 233.** Contar-se-ão por dias corridos os prazos previstos neste Estatuto.
 
-**Parágrafo único.** Na contagem dos prazos, salvo disposições em contrário, excluir- se-á o dia do começo e incluir-se-á o do vencimento. Se esse dia cair em feriado, sábado, domingo ou ponto facultativo, o prazo considerar-se-á prorrogado até o primeiro dia útil.
+**Parágrafo único.** Na contagem dos prazos, salvo disposições em contrário, excluir-se-á o dia do começo e incluir-se-á o do vencimento. Se esse dia cair em feriado, sábado, domingo ou ponto facultativo, o prazo considerar-se-á prorrogado até o primeiro dia útil.
 
 **Art. 234.** São isentos de selo os requerimentos, certidões e outros papéis que na ordem administrativa interessarem a qualidade de servidor público municipal, ativo ou inativo.
 

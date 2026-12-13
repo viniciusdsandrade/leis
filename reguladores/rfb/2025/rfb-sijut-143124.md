@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143124
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143124/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143124"
-sha256_texto: "e015a98a9552735cc141f1cdfe7fb7d963d329f93bfa6fe8045e7176b5025eb1"
+sha256_texto: "a623c23c339be1f0d2a40b0024aeb24f7cc8578eee8a495d852b8eb37fba2b5d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 22, de 27 de fevereiro de 2025
@@ -38,7 +38,7 @@ CNPJ/CPF 00.000-00000/0000-00
 
 Assunto: Simples Nacional TRANSIÇÃO DO LUCRO PRESUMIDO PARA O SIMPLES NACIONAL. REGIME DE CAIXA. PARCELAS REMANESCENTES DE VENDAS A PRAZO. FATO GERADOR. BASE DE CÁLCULO. No regime de tributação do Lucro Presumido ou do Simples Nacional, com
 
-base no critério de reconhecimento de receitas à medida do recebimento, considera-se ocorrido o fato gerador e existentes os seus efeitos a receita decorrente da efetiva entrada dos recursos monetários. No Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte, as parcelas vincendas de vendas realizadas sob a égide do regime de tributação com base no Lucro Presumido, no critério de reconhecimento de receitas à medida do recebimento, quando recebidas após a mudança para o Simples Nacional, mantendo-se o regime de caixa, serão tributadas pelas regras do Simples Nacional. Nada obstante, as parcelas não vencidas, tributadas mensalmente à medida do recebimento, deverão obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano- calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias. Dispositivos Legais: Lei nº 5.172, de 1966, (CTN), art. 114; Lei complementar nº 123, de 14 de dezembro de 2006, art. 18 caput e parágrafos 3º e 4º-A; Resolução CGSN nº 140, de 22 de maio de 2018, arts. 16, 19 e 20.
+base no critério de reconhecimento de receitas à medida do recebimento, considera-se ocorrido o fato gerador e existentes os seus efeitos a receita decorrente da efetiva entrada dos recursos monetários. No Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte, as parcelas vincendas de vendas realizadas sob a égide do regime de tributação com base no Lucro Presumido, no critério de reconhecimento de receitas à medida do recebimento, quando recebidas após a mudança para o Simples Nacional, mantendo-se o regime de caixa, serão tributadas pelas regras do Simples Nacional. Nada obstante, as parcelas não vencidas, tributadas mensalmente à medida do recebimento, deverão obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias. Dispositivos Legais: Lei nº 5.172, de 1966, (CTN), art. 114; Lei complementar nº 123, de 14 de dezembro de 2006, art. 18 caput e parágrafos 3º e 4º-A; Resolução CGSN nº 140, de 22 de maio de 2018, arts. 16, 19 e 20.
 
 RELATÓRIO
 
@@ -62,7 +62,7 @@ LEI COMPLEMENTAR Nº 123, DE 14 DE DEZEMBRO DE 2006
 
 **§ 3º** Sobre a receita bruta auferida no mês incidirá a alíquota efetiva determinada
 
-na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano- calendário. (Redação dada pela Lei Complementar nº 155, de 2016)
+na forma do caput e dos §§ 1º, 1º-A e 2º deste artigo, podendo tal incidência se dar, à opção do contribuinte, na forma regulamentada pelo Comitê Gestor, sobre a receita recebida no mês, sendo essa opção irretratável para todo o ano-calendário. (Redação dada pela Lei Complementar nº 155, de 2016)
 
 9. Um primeiro ponto a ser observado é o fato de não haver previsão legal de que as receitas recebidas no Simples Nacional sob o regime de caixa, oriundas de vendas parceladas no Lucro Presumido sob o mesmo regime de caixa, devam ser segregadas da base de cálculo do Simples Nacional. No mesmo art. 18, acima referido, encontra-se a lista das receitas passíveis de segregação e, dentre elas, não consta a situação em análise, como a seguir demonstrado:
 
@@ -96,7 +96,7 @@ auferida (Regime de Competência) ou recebida (Regime de Caixa), conforme opçã
 
 **Art. 19.** A opção pelo regime de reconhecimento de receita bruta a que se refere o § 1º do art. 16 deverá ser registrada em aplicativo disponibilizado no Portal do Simples Nacional no momento da apuração dos valores devidos: (Lei Complementar nº 123, de 2006, art. 18, § 3º)
 
-I - relativos ao mês de novembro de cada ano-calendário, com efeitos para o ano- calendário subsequente, na hipótese de ME ou EPP já optante pelo Simples Nacional;
+I - relativos ao mês de novembro de cada ano-calendário, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP já optante pelo Simples Nacional;
 
 II - relativos ao mês de dezembro, com efeitos para o ano-calendário subsequente, na hipótese de ME ou EPP em início de atividade, com efeitos da opção pelo Simples Nacional no mês de dezembro; e
 
@@ -106,7 +106,7 @@ III - relativos ao mês de início dos efeitos da opção pelo Simples Nacional,
 
 **Art. 20.** Para a ME ou a EPP optante pelo Regime de Caixa: (Lei Complementar nº 123, de 2006, art. 18, § 3º)
 
-I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano- calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
+I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
 
 II - a receita auferida e ainda não recebida deverá integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional, na hipótese de:
 
@@ -120,7 +120,7 @@ c) exclusão do Simples Nacional, no mês anterior ao dos efeitos da exclusão; 
 
 presumido para o Simples Nacional, está incluso nas hipóteses do inciso III do art. 19. Este dispositivo, por sua vez, se subsome ao parágrafo único do mesmo artigo que estabelece que a opção pelo regime de caixa servirá para a apuração da base de cálculo mensal, e o regime de competência deve ser aplicado para as demais finalidades, a saber, a determinação dos limites e sublimites, bem como da alíquota a ser aplicada sobre a receita bruta recebida no mês. Assim, as parcelas vincendas de uma eventual venda a prazo realizada no âmbito do lucro presumido integrarão o cálculo da receita bruta da empresa no ano anterior para verificar se não ultrapassou o limite de enquadramento para ingresso no Simples Nacional. Porém, as parcelas vencidas e recebidas a partir do mês de opção integrarão a base de cálculo do Simples Nacional dali para frente. 10.1.1. Em outras palavras, uma vez mantida a continuidade das operações da entidade na mudança do Lucro Presumido para o Simples Nacional, e sem previsão legal de segregação de receitas, presume-se que não houve interrupção do regime de caixa. Assim, o recebimento de parcelas de vendas efetuadas no regime de lucro presumido, sob a égide do regime de caixa, ensejará um eventual fato imponível no novo regime (desde que a parcela seja efetivamente quitada), que será a base de cálculo para a aplicação das alíquotas vigentes do Simples Nacional. 10.2. Por fim, as delimitações dos incisos I e II do art. 20 devem ser observadas, destacando-se que “a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias”. 11. Destaque-se que no regime de competência, o aumento patrimonial advém da disponibilidade econômica e pode se dar independentemente do recebimento dos recursos
 
-monetários. Por outro lado, a opção pelo regime de caixa implica que a lei permitiu considerar a mutação patrimonial apenas na entrada da moeda. Como corolário, o fato gerador dos tributos, no regime de caixa, se concretiza com o acréscimo monetário ao patrimônio do contribuinte e não pelo acréscimo contábil. Ou seja, salvo exceções previstas em lei, mantendo-se o regime de caixa deve- se ter em conta o aspecto temporal da ocorrência do fato gerador, submetendo-se ao disposto no
+monetários. Por outro lado, a opção pelo regime de caixa implica que a lei permitiu considerar a mutação patrimonial apenas na entrada da moeda. Como corolário, o fato gerador dos tributos, no regime de caixa, se concretiza com o acréscimo monetário ao patrimônio do contribuinte e não pelo acréscimo contábil. Ou seja, salvo exceções previstas em lei, mantendo-se o regime de caixa deve-se ter em conta o aspecto temporal da ocorrência do fato gerador, submetendo-se ao disposto no
 
 art. 114 do CTN. 12. Conclui-se que no Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte, as parcelas vincendas de vendas realizadas sob a égide do regime de tributação com base no Lucro Presumido, no critério de reconhecimento de receitas à medida do recebimento, quando recebidas após a mudança para o Simples Nacional, mantendo-se o regime de caixa, serão tributadas pelas regras do Simples Nacional. Nada obstante, as parcelas não vencidas, tributadas mensalmente à medida do recebimento, deverão obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias.
 

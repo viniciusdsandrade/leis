@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 56
 
-LEI N. 1.467, de 11 de abr11 Extingue função gratifi cada na Secretaria de Educa- çao e Saude.
+LEI N. 1.467, de 11 de abr11 Extingue função gratificada na Secretaria de Educaçao e Saude.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica extinta a função gratificada de Inspetor Geral do Ensino Primário FG-8.
 
-**Art. 20** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 68º da Proclamação da Repúbli- ca•
+**Art. 20** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 68º da Proclamação da República•
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO GOVERNADOR, 17-ABRIL-1956, SECRETARIO DO GOVERNO

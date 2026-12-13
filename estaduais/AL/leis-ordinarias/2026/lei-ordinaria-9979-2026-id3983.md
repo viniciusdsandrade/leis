@@ -17,7 +17,7 @@ LEI Nº 9.979, DE 2 DE JULHO DE 2026. ALTERA A LEI ESTADUAL Nº 8.669, DE 19 DE 
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Esta Lei altera a Lei Estadual nº 8.669, de 19 de maio de 2022, para adequá- la à Lei Federal nº 14.751, de 12 de dezembro de 2023.
+**Art. 1º** Esta Lei altera a Lei Estadual nº 8.669, de 19 de maio de 2022, para adequá-la à Lei Federal nº 14.751, de 12 de dezembro de 2023.
 
 **Art. 2º** Os dispositivos adiante indicados da Lei Estadual nº 8.669, de 2022, passam a vigorar com as seguintes redações:
 

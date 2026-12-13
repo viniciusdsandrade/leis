@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica reconhecida de utilidade pública a Sociedade "Pró-telhoramentos do bairro de Bodocongo", sediada na cidade de Campina Gran cie.
 
-**Art. 20** - Esta lei entrara em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Covêmo do Estado da Parañva, em João Pessoa, 03 de fevereiro de 1969; 610 da Proclamação da República.
+**Art. 20** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Covêmo do Estado da Parañva, em João Pessoa, 03 de fevereiro de 1969; 610 da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em E/ 2 / 1962 tina 1.13 ritosa

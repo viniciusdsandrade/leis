@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - O imposto de que trata este artigo tem incidência anual e será lançado de acordo com o ano-calendário expedido pela Secretaria das Finanças.
 
-**Art. 29** - O imposto nao incide nas hipóteses em que o pro- prietário, residente no exterior, cujo veículo não seja registrado ou li- cenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legislação pertinente.
+**Art. 29** - O imposto nao incide nas hipóteses em que o proprietário, residente no exterior, cujo veículo não seja registrado ou licenciado no País, obtiver licença, em caráter temporário, para trafegar no território nacional, de acordo com a legislação pertinente.
 
 **Art. 39** - ~ imune ao imposto a propriedade de veículos automotores que integrem o patrimônio:
 
@@ -51,7 +51,7 @@ c) manterem escrituraç ão de suas receitas e despesas em livros revestido s de
 
 **§ 19** - Na falta de cumprimen to do disposto nas alineas "a", "b" e "e", do inciso IV deste artigo, a autoridad e com petente suspenderá a aplicação do benefício .
 
-**§ 29** - O disposto neste artigo não exclui a a- tribuição da qualidade de responsáv el, nem dispensa da prática de atos que assegurem o cumprimen to de obrigaçõe s tributária s por par- te de terceiros .
+**§ 29** - O disposto neste artigo não exclui a atribuição da qualidade de responsáv el, nem dispensa da prática de atos que assegurem o cumprimen to de obrigaçõe s tributária s por parte de terceiros .
 
 **Art. 49** - São isentos do imposto:
 
@@ -79,23 +79,23 @@ f) a dimensão ou o modelo.
 
 li GOVERNO 00 'STAOO OA PARAIBA J
 
-**§ 29** - o valor venal do veiculo novo e o preço comercial, na data da aquisição, fixado pelos órgãos com- petentes ou, na sua falta, o preço não inferior ao do mercado , constante do documento representativo da transmissão de propri~ dade.
+**§ 29** - o valor venal do veiculo novo e o preço comercial, na data da aquisição, fixado pelos órgãos competentes ou, na sua falta, o preço não inferior ao do mercado , constante do documento representativo da transmissão de propri~ dade.
 
-**§ 39** - O valor venal do veículo automotor de origem estrangeira e o fixado pela autoridade federal com- petente, por ocasião do desembaraço aduaneiro:
+**§ 39** - O valor venal do veículo automotor de origem estrangeira e o fixado pela autoridade federal competente, por ocasião do desembaraço aduaneiro:
 
 **Art. 69** - O valor do imposto constará de tabela anualmente expedida pelo Secretario das Finanças.
 
 **Art. 79** As alíquotas do imposto sao:
 
-I 1% ( um por cento) para ônibus, micro-ônibus, caminhões, motos e similares (até 350cc) de proce- dência nacional, embarcações de casco de fibra e aeronaves, bem como para veiculos automotores que:
+I 1% ( um por cento) para ônibus, micro-ônibus, caminhões, motos e similares (até 350cc) de procedência nacional, embarcações de casco de fibra e aeronaves, bem como para veiculos automotores que:
 
 a) sejam detentores de permissão para trans porte público;
 
-b) tenham permissão para realizar, por alu- guel, transporte individual, coletivo ou misto e de carga;
+b) tenham permissão para realizar, por aluguel, transporte individual, coletivo ou misto e de carga;
 
-c) sejam da categoria de ambulância e asse- melhados.
+c) sejam da categoria de ambulância e assemelhados.
 
-II - 2% (dois por cento) para automó- veis, camionetas, utilitários nacionais, motos e similares (acima de 350cc);
+II - 2% (dois por cento) para automóveis, camionetas, utilitários nacionais, motos e similares (acima de 350cc);
 
 III - 4% (quatro por cento) para automóveis, camionetas e utilitários estrangeiros.
 
@@ -111,41 +111,41 @@ lo pagamento do imposto e acréscimos devidos, as pessoas que te \_\_ \_ nham in
 
 **Art. 11** - São responsáveis pelo pagamento do imposto e acréscimos devidos:
 
-I - o adquirente ou remitente de veicu lo automotor, em relação aos tributos devidos pelo anterior ou an- teriores proprietários, concernentes à propriedade do veiculo au- tomotor adquirido ou remido; II o fiduciante ou possuidor direto , em relação ao imposto referente a propriedade do veiculo automotor objeto de alienação fiduciária em garantia.
+I - o adquirente ou remitente de veicu lo automotor, em relação aos tributos devidos pelo anterior ou anteriores proprietários, concernentes à propriedade do veiculo automotor adquirido ou remido; II o fiduciante ou possuidor direto , em relação ao imposto referente a propriedade do veiculo automotor objeto de alienação fiduciária em garantia.
 
-Parãgrafo único - A responsabilidade referi- da neste artigo exclui a do sucedido ou do substituido, exceto gua~ to à hipótese do inciso II, em que o fiduciário ou possuidor indire to responde subsidiariamente pelo crédito tributário.
+Parãgrafo único - A responsabilidade referida neste artigo exclui a do sucedido ou do substituido, exceto gua~ to à hipótese do inciso II, em que o fiduciário ou possuidor indire to responde subsidiariamente pelo crédito tributário.
 
 **Art. 12** - São obrigações do contribuinte ou responsável:
 
-I - pagar o imposto devido no prazo fi xado no regulamento;
+I - pagar o imposto devido no prazo fixado no regulamento;
 
 II - facilitar a açao fiscal, franquea~ dcà fiscalização, seus estabelecimentos, livros fiscais, documentos ou papéis necessários ao desempenho funcional da autoridade adminis trativa fiscal;
 
-**Parágrafo único** - O disposto no inciso II,de~ te artigo, aplica-se as pessoas naturais ou juridicas, contribuin- tes ou não, inclusive às que gozem de imunidade tributária ou isen- çao do imposto.
+**Parágrafo único** - O disposto no inciso II,de~ te artigo, aplica-se as pessoas naturais ou juridicas, contribuintes ou não, inclusive às que gozem de imunidade tributária ou isen- çao do imposto.
 
-**Art. 13** - O pagamento do imposto poderá ser efetuado de uma so vez ou em até 03 (trés) parcelas mensais e su- cessivas, em agência do Banco do Estado da Paraíba S/A-PARAIBAN, observado o disposto no art. 69 desta Lei.
+**Art. 13** - O pagamento do imposto poderá ser efetuado de uma so vez ou em até 03 (trés) parcelas mensais e sucessivas, em agência do Banco do Estado da Paraíba S/A-PARAIBAN, observado o disposto no art. 69 desta Lei.
 
-**§ 19** - O pagamento de que trata este ar- tigo precederá o registro inicial do veiculo automotor ou a renovação da licença para trafegar ou para ser utilizado segundo a destinação. ~--
+**§ 19** - O pagamento de que trata este artigo precederá o registro inicial do veiculo automotor ou a renovação da licença para trafegar ou para ser utilizado segundo a destinação. ~--
 
 - GOVERNO DO ESTADO DA PARAIBA 5
 
-**§ 29** - Na hipóte se de veícul o automo tor trans- ferido para este Estado , não sera exigid o o pagame nto do imposto desde que comprG vadame nte quitado no Estado de origem .
+**§ 29** - Na hipóte se de veícul o automo tor transferido para este Estado , não sera exigid o o pagame nto do imposto desde que comprG vadame nte quitado no Estado de origem .
 
-**Art. 14** - o pagame nto inicia l do imposto inci- dente sobre a proprie dade de v e1-culo s automo tores de proced ência estran geira será efetuad o por ocasião do desemb araço aduane iro.
+**Art. 14** - o pagame nto inicia l do imposto incidente sobre a proprie dade de v e1-culo s automo tores de proced ência estran geira será efetuad o por ocasião do desemb araço aduane iro.
 
 **Art. 15** - O pagame nto do imposto devido , nao
 
-efetuad o na forma e prazo estabe lecido s no regulam ento, será acres- cido de multa morató ria de:
+efetuad o na forma e prazo estabe lecido s no regulam ento, será acrescido de multa morató ria de:
 
-I - 10% (dez por cento) do valor do im- posto, se recolh ido dentro de 30 (trinta ) dias, contad os do término do prazo previs to para o recolhi mento tempes tivo;
+I - 10% (dez por cento) do valor do imposto, se recolh ido dentro de 30 (trinta ) dias, contad os do término do prazo previs to para o recolhi mento tempes tivo;
 
-II - 20% (vinte por cento) do valor do impost o, se recolh ido depois de 30 e até 60 dias, contad os do tér- mino do prazo previs to para o recolhi mento tempes tivo;
+II - 20% (vinte por cento) do valor do impost o, se recolh ido depois de 30 e até 60 dias, contad os do término do prazo previs to para o recolhi mento tempes tivo;
 
 III - 30% (trinta por cento) do valor do impost o, se recolh ido depois de 60 e até 90 dias, contad os do térmi no do prazo previs to para o recolhi mento tempes tivo;
 
 IV - 40% (quaren ta por cento) do ~alor do impost o, se recolh ido depois de 90 dias, contad os do término do prazo previs to para o recolhi mento tempes tivo do impost o.
 
-Parágr afo único - Após 120 dias, contad os do término do prazo previs to para o recolhi mento tempes tivo, o impos- to será acresc ido dos juros de mora de 1% (um por cento) ao mes.
+Parágr afo único - Após 120 dias, contad os do término do prazo previs to para o recolhi mento tempes tivo, o imposto será acresc ido dos juros de mora de 1% (um por cento) ao mes.
 
 **Art. 16** - Nos casos de auto-lap çamento oo lan1;amento de ofíci9, quando consta tada a existên cia de dolo, conlui o ou fraude , aplica r-se-á a multa de 100% (cem por cento) do valor do impost o.
 
@@ -167,11 +167,11 @@ receita do Estado .
 
 I - cumprir e fazer cumprir as disposições E\_e ferentes ao imposto;
 
-II - orientar o contribuinte ou respon- sável, diretamente ou através das associações de classe;
+II - orientar o contribuinte ou responsável, diretamente ou através das associações de classe;
 
-III - lavrar termos, notificações, inti- mações e outros documentos fiscais, efetuando ou revendo, de ofício, quando for o caso, o lançamento do crédito tributário.
+III - lavrar termos, notificações, intimações e outros documentos fiscais, efetuando ou revendo, de ofício, quando for o caso, o lançamento do crédito tributário.
 
-**Art. 20** - o poder Executivo expedirá o regu- lamento desta Lei no prazo de 60(sessenta) dias, a contar da data de sua vigéncia.
+**Art. 20** - o poder Executivo expedirá o regulamento desta Lei no prazo de 60(sessenta) dias, a contar da data de sua vigéncia.
 
 **Art. 21** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 19 de março de 1989.
 
@@ -185,7 +185,7 @@ Jos ide Silveira de a Secr io das Fin
 
 V E T O P A R C I A L
 
-No uso das atribuições que me confere o art. 60, inciso IV, da Constituição do Estado, VETO PARCIALMENTE a EMENDA que acrescentou o inciso III ao art. 49, do Projeto de Lei n9 02/89, na parte que amplia a isenção concedida, objeto da Emenda, aos Patrulheiros Rodoviários Federais, por ser contrário ao in - teresse público, na medida em que confere privilégio a uma clas- se de funcionários públicos, em detrimento de outras que exercem as mesmas funções no âmbito estadual.
+No uso das atribuições que me confere o art. 60, inciso IV, da Constituição do Estado, VETO PARCIALMENTE a EMENDA que acrescentou o inciso III ao art. 49, do Projeto de Lei n9 02/89, na parte que amplia a isenção concedida, objeto da Emenda, aos Patrulheiros Rodoviários Federais, por ser contrário ao in - teresse público, na medida em que confere privilégio a uma classe de funcionários públicos, em detrimento de outras que exercem as mesmas funções no âmbito estadual.
 
 João Pessoa, 27 de janeiro de 1989
 

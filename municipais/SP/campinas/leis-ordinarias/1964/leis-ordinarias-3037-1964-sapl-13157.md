@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 165/61 PROCESSO 152
 fonte: "https://sapl.campinas.sp.leg.br/norma/13157"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13157/13157_texto_integral.pdf"
 sha256_fonte: "7302b35971da032d43040e5ccfabaef7c9fcac3281bd0ed514e0829a6b3a7d19"
-sha256_texto: "e254a8281393678503baffa3d1a12090dc7b2320426f5c642544997b64d8a2de"
+sha256_texto: "3b9e0302cd3192a240ad22c6f44faac31fedfb30143e49ee7a77e17cfd6a88d8"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO MENSAL À DONA JOSEFINA CORATI.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Josefina Corati, viúva do ex­servidor municipal Sr. Lázaro Aníbal.
+**Artigo 1°** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei n° 2395, de 30 de dezembro de 1960, pessoal e intransferível e vitalícia à dona Josefina Corati, viúva do ex-servidor municipal Sr. Lázaro Aníbal.
 
-**Artigo 2°** ­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
+**Artigo 2°** - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
 
-**Artigo 3°** ­ As despesas decorrentes da presente Lei, correrão por conta de verba própria do orçamento vigente, suplementadas se necessário.
+**Artigo 3°** - As despesas decorrentes da presente Lei, correrão por conta de verba própria do orçamento vigente, suplementadas se necessário.
 
-**Artigo 4°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 6 de maio de 1964.
 

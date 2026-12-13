@@ -15,11 +15,11 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-D.0.210490 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇAO N.º 337 de 20 de abril de 19 90. CONCEDE LICENÇA AOS DEPUTADOS JOTA DUARTE E FRAN- CISCO MELLO
+D.0.210490 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇAO N.º 337 de 20 de abril de 19 90. CONCEDE LICENÇA AOS DEPUTADOS JOTA DUARTE E FRANCISCO MELLO
 
 O Presidente da ASSEMBLEiA LEGISLATIVA faz saber que o Dode Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - É considerado diplomática missão atribuída aos Srs. Deputa- dos Jota Duarte e Francisco Mello com o objetivo de conhocar e estudar a vali- dade de implantação dos projetos no Estado de Alagoas por parte da Empresa ' S.A.A.S.-EPI, sediada em Paris, Capital da França, ficando os Parlamentares li cenciados pelo prazo de 30 (trinta) dias a partir de 12 (doze) do corrente.
+**Art. 1º** - É considerado diplomática missão atribuída aos Srs. Deputados Jota Duarte e Francisco Mello com o objetivo de conhocar e estudar a validade de implantação dos projetos no Estado de Alagoas por parte da Empresa ' S.A.A.S.-EPI, sediada em Paris, Capital da França, ficando os Parlamentares li cenciados pelo prazo de 30 (trinta) dias a partir de 12 (doze) do corrente.
 
 Art. 2ª - Não haverá ônus para o Poder Legislativo de Alagoas.
 

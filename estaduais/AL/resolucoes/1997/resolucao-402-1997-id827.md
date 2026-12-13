@@ -15,15 +15,15 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-DE OS DE Agosto DE 1592 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 402 de agosto de 1997 de 07 APROVA O PROTOCOLO DE APOIO ENTRE O GOVERNO FE- DERAL E O GOVERNO DO ESTADO DE ALAGOAS.
+DE OS DE Agosto DE 1592 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 402 de agosto de 1997 de 07 APROVA O PROTOCOLO DE APOIO ENTRE O GOVERNO FEDERAL E O GOVERNO DO ESTADO DE ALAGOAS.
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 10** - Fica aprovado pela Assembléia Legislativa do Es- tado de Alagoas o Protocolo de Acordo celebrado entre o Governo Fe- deral e o Poder Executivo do Estado de Alagoas.
+**Art. 10** - Fica aprovado pela Assembléia Legislativa do Estado de Alagoas o Protocolo de Acordo celebrado entre o Governo Federal e o Poder Executivo do Estado de Alagoas.
 
-**Art. 29** - No Protocolo de Acordo de que trata o artigo an- terior, com data de 24 de julho de 1997, o Governo Federal é repre- sentado pelos Ministros de Estado da Justiça, da Fazenda e do Plane- jamento e Orçamento, pelo Presidente do Banco Nacional de Desenvolvi mento Econômico e Social - BNDES e pelo Presidente das Centrais Elé- tricas Brasileiras S/A - ELETROBRÁS e o Poder Executivo do Estado de Alagoas representado por seu Governador em exercício.
+**Art. 29** - No Protocolo de Acordo de que trata o artigo anterior, com data de 24 de julho de 1997, o Governo Federal é representado pelos Ministros de Estado da Justiça, da Fazenda e do Planejamento e Orçamento, pelo Presidente do Banco Nacional de Desenvolvi mento Econômico e Social - BNDES e pelo Presidente das Centrais Elétricas Brasileiras S/A - ELETROBRÁS e o Poder Executivo do Estado de Alagoas representado por seu Governador em exercício.
 
-**Art. 30** - A aprovação de que trata o Art. 19, não inibe a competência do Poder Legislativo de Alagoas que permanece no exercí- cio pleno de seus poderes constitucionais.
+**Art. 30** - A aprovação de que trata o Art. 19, não inibe a competência do Poder Legislativo de Alagoas que permanece no exercício pleno de seus poderes constitucionais.
 
 **Art. 49** - Esta resolução entrará em vigor na data de sua publicação. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 07 de agosto de 1997. AO NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ES- de agosto de 1997. TADO DE ALAGOAS; EM Maceió, JOSTRLANOUSO SOARES PEREIRA Dirat
 

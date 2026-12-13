@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3895"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3895/3895_texto_integral.pdf"
 sha256_fonte: "84f8c2cc0d0af76d943a2128233df5085858b8f65580ce7f92a8a492eb0b70e0"
-sha256_texto: "23bcf15529e024b91d3e16cae7bed4a8b4931f0d8ade07d258fa24b91f6c59b9"
+sha256_texto: "a1af5fb5a84236e914e93ff4037f307579c8c6b9a9015fd261a22a98a62a1c47"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.899 DE 11 DE MARÇO DE 2004 DENOMINA PRAÇA REVERENDO AMÉRICO JUSTI
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Reverendo Américo Justiniano Ribeiro, a praça sem designação do loteamento e arruamento Vila Presidente Castelo Branco, situada entre R. Monte Prano, Ls. 31 e 32 ­ quadra 22, Rua Dona Augusta Parreira Belinteni, Ls. 34 e 33 ­ quadra 23.
+**Art. 1º** - Fica denominada Praça Reverendo Américo Justiniano Ribeiro, a praça sem designação do loteamento e arruamento Vila Presidente Castelo Branco, situada entre R. Monte Prano, Ls. 31 e 32 - quadra 22, Rua Dona Augusta Parreira Belinteni, Ls. 34 e 33 - quadra 23.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 11 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 02/10/6872 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 11 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 02/10/6872 Autoria: Vereador Romeu Santini

@@ -21,11 +21,11 @@ LEI N.° 4.657 , de 06 de de 19 84 dezembro AUTORIZA O PODER EXECUTI VO A CONTRA
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a, em nome do Estado da Paraíba, contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento So cial-FAS, no valor equivalente a 155.380 ORTN (cento e cinquenta e cinco mil, trezentos e oitenta Obrigações Reajustáveis do Tesouro Nacional), destinado à melhoria do Sistema de Segurança- Renovação da Frota de Veículos da Policia Civil, cujo valor contratado em ORIN será ajustado a cruzeiros na data das liberações dos recursos fi- nanceiros.
+**Art. 1º** - Fica o Poder Executivo autorizado a, em nome do Estado da Paraíba, contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento So cial-FAS, no valor equivalente a 155.380 ORTN (cento e cinquenta e cinco mil, trezentos e oitenta Obrigações Reajustáveis do Tesouro Nacional), destinado à melhoria do Sistema de Segurança- Renovação da Frota de Veículos da Policia Civil, cujo valor contratado em ORIN será ajustado a cruzeiros na data das liberações dos recursos financeiros.
 
-**Art. 2º** - As condições de financiamento, no que diz respeito ao desembolso, prazos do contrato, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as nor- mas sobre a matéria.
+**Art. 2º** - As condições de financiamento, no que diz respeito ao desembolso, prazos do contrato, de carência e de amortização, taxas de juros e reembolso, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, respeitadas as normas sobre a matéria.
 
-**Art. 3º** - Para garantia do principal e acessó- rios fica o Poder Executivo autorizado a vincular cotas-partes do Imposto sobre Circulação de Mercadorias e/ou do Fundo de Participa ção do Estado - FPE, obrigando-se a consignar anualmente em seu or çamento, durante a vigência do contrato, parceias das referidas co tas-partes suficientes à amortização do principal e acessórios re- sultantes desta Lei.
+**Art. 3º** - Para garantia do principal e acessórios fica o Poder Executivo autorizado a vincular cotas-partes do Imposto sobre Circulação de Mercadorias e/ou do Fundo de Participa ção do Estado - FPE, obrigando-se a consignar anualmente em seu or çamento, durante a vigência do contrato, parceias das referidas co tas-partes suficientes à amortização do principal e acessórios resultantes desta Lei.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 07 / 12 / 1984 Afluend c
 

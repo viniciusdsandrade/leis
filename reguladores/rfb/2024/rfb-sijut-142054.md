@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142054
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142054/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142054"
-sha256_texto: "466811f146619f915b36b8b29f74e5077f26d93a2797e3ef72670343fc8a854d"
+sha256_texto: "00262d6844742a826c40bba4d37cb2f0aa55f4951daebef348862478664907a8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98420, de 27 de novembro de 2024
@@ -58,7 +58,7 @@ subposições, entendendo-se que apenas são comparáveis subposições do mesmo
 
 A) As preparações para utilização na alimentação humana, quer no estado em que se encontram, quer depois de tratamento (cozimento, dissolução ou ebulição em água, leite, etc.).
 
-B) As preparações constituídas, inteira ou parcialmente, por substâncias alimentícias que entrem na preparação de bebidas ou de alimentos destinados ao consumo humano. Incluem- se, entre outras, nesta posição as preparações constituídas por misturas de produtos químicos (ácidos orgânicos, sais de cálcio, etc.) com substâncias alimentícias (farinhas, açúcares, leite em pó, por exemplo), para serem incorporadas em preparações alimentícias, quer como ingredientes destas preparações, quer para melhorar-lhes algumas das suas características (apresentação, conservação, etc.) (ver as Considerações Gerais do Capítulo 38). (negrito original, sublinhou-se) 10. O produto alimentício em questão se classifica, por aplicação da RGI 1, na posição 21.06, por não haver posição mais específica para esse tipo de alimento. Essa posição desdobra-se nas seguintes subposições:
+B) As preparações constituídas, inteira ou parcialmente, por substâncias alimentícias que entrem na preparação de bebidas ou de alimentos destinados ao consumo humano. Incluem-se, entre outras, nesta posição as preparações constituídas por misturas de produtos químicos (ácidos orgânicos, sais de cálcio, etc.) com substâncias alimentícias (farinhas, açúcares, leite em pó, por exemplo), para serem incorporadas em preparações alimentícias, quer como ingredientes destas preparações, quer para melhorar-lhes algumas das suas características (apresentação, conservação, etc.) (ver as Considerações Gerais do Capítulo 38). (negrito original, sublinhou-se) 10. O produto alimentício em questão se classifica, por aplicação da RGI 1, na posição 21.06, por não haver posição mais específica para esse tipo de alimento. Essa posição desdobra-se nas seguintes subposições:
 
 21.06 Preparações alimentícias não especificadas nem compreendidas noutras posições.
 

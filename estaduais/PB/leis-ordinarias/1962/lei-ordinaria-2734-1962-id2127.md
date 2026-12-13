@@ -21,6 +21,6 @@ LEI N.° 2.734 , de 2. de de 19 62 JANEIRO Autoriza o Govêrno do Estado a abrir
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Autoriza o Govêrno do Estado a abrir um crédito especial de G$700.000,00(setecentos mil cruzei- ros), destinado à construção de um prédio para a Coletoria Estadual de Cuité.
+**Art. 18** - Autoriza o Govêrno do Estado a abrir um crédito especial de G$700.000,00(setecentos mil cruzeiros), destinado à construção de um prédio para a Coletoria Estadual de Cuité.
 
 **Art. 29** - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições, Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamaçao da Repu blica.

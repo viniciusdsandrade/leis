@@ -21,6 +21,6 @@ O Governador do Estado da Paraíba: Faço sebor que o Polor lorislativo decreta 
 
 **Art. 18** - Fica e Govêrno de Estedo autorizado a coreodor à Coctodado (destolóice de Compim Crendo, un auxt- Io do :: 100.000,00 (con mil cruzeiros), destirado à aquisição de um Gabinote Destário para a instelação de Arsistência Dentá - ria Infertil.
 
-**Art. 28** - Pero atenier à desposa ora crieda , fica o Govêrno do Estado auterizado a abrir o resneetivo crédi- to.
+**Art. 28** - Pero atenier à desposa ora crieda , fica o Govêrno do Estado auterizado a abrir o resneetivo crédito.
 
 **Art. 30** - Este Lei entroré em vivor na datade sua publicação, rovorados as disposiçãos em contrário. Palácio do Govârno do Estedo de Parelha, João Possoa, 20 de novenbro de 1956, 680 de Preclamação de Momi blice. tario Bibiro Asiloso

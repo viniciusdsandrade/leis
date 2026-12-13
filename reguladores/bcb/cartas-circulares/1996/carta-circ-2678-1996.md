@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002678
 
-Divulga relacao de municipios dos Esta- dos de Mato Grosso, Minas Gerais, Rio Grande do Sul, Santa Catarina e Sao Paulo, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola).
+Divulga relacao de municipios dos Estados de Mato Grosso, Minas Gerais, Rio Grande do Sul, Santa Catarina e Sao Paulo, para os efeitos das Resolucoes n. 2.294, de 28.06.96, e 2.311, de 29.08.96 (zoneamento agricola).
 
-Tendo em vista o disposto nos arts. 1. e 4. da Resolu- cao n. 2.294, de 28.06.96, e 1. da Resolucao n. 2.311, de 29.08.96, encontram-se anexas informacoes relativas a zoneamento agricola ela- boradas pelo Ministerio da Agricultura e do Abastecimento (MA), con- templando os seguintes Estados e produtos, respectivos cronogramas de plantio e listagem de variedades de sementes recomendadas:
+Tendo em vista o disposto nos arts. 1. e 4. da Resolucao n. 2.294, de 28.06.96, e 1. da Resolucao n. 2.311, de 29.08.96, encontram-se anexas informacoes relativas a zoneamento agricola elaboradas pelo Ministerio da Agricultura e do Abastecimento (MA), contemplando os seguintes Estados e produtos, respectivos cronogramas de plantio e listagem de variedades de sementes recomendadas:
 
 I - Mato Grosso - arroz, feijao, milho e soja;
 

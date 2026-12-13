@@ -1345,7 +1345,7 @@ existentes
 
 AGRICULTURA, SILVICULTURA E CRIAÇÃO DE ANIMAIS - Culturas de café, laranja, limão, Área Útil em ha de 240.0001 de 1.000,0001 de 50,0001 até BAIXO até 50 acima de 5.000 uva e 84.1 culturas outras
 
-até 1.000 até 5.000 (hectare) permanentes. de 1.000,0001 - Culturas de algodão, arroz, cana- de 50,0001 até Área Útil em ha de 240.0001 até 5.000 acima de 5.000 até 50 BAIXO de-açúcar, feijão, milho. soja 84.2 até 1.000
+até 1.000 até 5.000 (hectare) permanentes. de 1.000,0001 - Culturas de algodão, arroz, cana-de 50,0001 até Área Útil em ha de 240.0001 até 5.000 acima de 5.000 até 50 BAIXO de-açúcar, feijão, milho. soja 84.2 até 1.000
 
 (hectare) e outras culturas temporárias.
 

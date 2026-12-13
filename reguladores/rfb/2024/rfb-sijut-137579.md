@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137579
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137579/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137579"
-sha256_texto: "b808dcb6280a1fa99ab54a8fd7a2eaa2920f3831b07eb607e11e46839d1e043b"
+sha256_texto: "6938619d959f90d5b4ddad909c569958ac510dc95807a6633335612c1258b419"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 95, de 18 de abril de 2024
@@ -193,7 +193,7 @@ Recurso Especial Provido (grifou-se).
 
 REEXAME NECESSÁRIO E APELAÇÃO EM MANDADO DE SEGURANÇA. TRIBUTÁRIO. RESTITUIÇÃO OU COMPENSAÇÃO DA TAXA DE LICENCIAMENTO DE IMPORTAÇÃO (TAXA CACEX). COMPETÊNCIA DA RECEITA FEDERAL. REEXAME E RECURSO DESPROVIDOS. 1.A jurisprudência remansosa do STJ e deste Tribunal admite a restituição e a compensação tributárias de créditos oriundos da taxa CACEX com tributos administrados pela Receita Federal, observando-se apenas o regramento atinente quando do ajuizamento das demandas repetitórias - ressalvado o direito
 
-de o contribuinte pleitear administrativamente o crédito alcançado, submetendo- se assim às normas posteriores. 2.Assim, insubsistente os fundamentos expostos pelo órgão administrativo quando do indeferimento do pedido de habilitação dos créditos, cumprindo afastá-los para fins da requerida habilitação. A determinação judicial não impede o indeferimento por motivo diverso, se existente, como consubstanciado nos termos da sentença.
+de o contribuinte pleitear administrativamente o crédito alcançado, submetendo-se assim às normas posteriores. 2.Assim, insubsistente os fundamentos expostos pelo órgão administrativo quando do indeferimento do pedido de habilitação dos créditos, cumprindo afastá-los para fins da requerida habilitação. A determinação judicial não impede o indeferimento por motivo diverso, se existente, como consubstanciado nos termos da sentença.
 
 (TRF-3 - AMS: 00197117720154036100 SP, Relator: DESEMBARGADOR FEDERAL JOHONSOM DI SALVO, Data de Julgamento: 22/06/2017, SEXTA TURMA, Data de Publicação: e-DJF3 Judicial 1 DATA:29/06/2017) (grifou-se).
 

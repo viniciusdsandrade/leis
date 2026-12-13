@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "147"
 data: 2008-12-05
-ementa: "Autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
+ementa: "Autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
 revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 09.12.08, pelo Despacho 99/08 ."
@@ -23,7 +23,7 @@ Ratificação Nacional no DOU de 29.12.08, pelo Ato Declaratório 17/08 .
 
 Alterado pelos Convs. ICMS 15/09 , 147/10 .
 
-Autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
+Autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
 
 **O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 132ª reunião ordinária, realizada em Foz do Iguaçu, PR, no dia 5 de dezembro de 2008, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 

@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 10** - 0 Quadro de Pessoal da Secretaria do Tribu nal de Contas do Estado terá sua estrutura estabelecida de acordo com esta Lei.
 
-**Art. 20** - Os cargos criados nesta Lei são classifica dos como de provimento efetivo e de provimento en comissão, enqua- drando-se basicamente nos seguintes grupos: DE PROVIMENTO EM COMISSÃO GRUPO I - Direção e Assessoramento Superiores GRUPO II - Atividades de Apoio Administrativo DE PROVIMENTO EFETIVO GRUPO III - Serviços Auxiliares GRUPO IV - Outras Atividades de Nível Superior
+**Art. 20** - Os cargos criados nesta Lei são classifica dos como de provimento efetivo e de provimento en comissão, enquadrando-se basicamente nos seguintes grupos: DE PROVIMENTO EM COMISSÃO GRUPO I - Direção e Assessoramento Superiores GRUPO II - Atividades de Apoio Administrativo DE PROVIMENTO EFETIVO GRUPO III - Serviços Auxiliares GRUPO IV - Outras Atividades de Nível Superior
 
-**Art. 30** - Segundo a correlação e afinidades, a natu- reza dos trabalhos ou o nível de conhecimentos aplicados, cada Gru- categorias funcionais, compreenderá: po, abrangendo várias
+**Art. 30** - Segundo a correlação e afinidades, a natureza dos trabalhos ou o nível de conhecimentos aplicados, cada Gru- categorias funcionais, compreenderá: po, abrangendo várias
 
 I - Direção e Assessoramento Suporiores, designado pelo Código rC-pAs-100, constituído das seguintes categorias funci- 1. onais:
 
@@ -37,9 +37,9 @@ a) Direção Superior, designado pelo Código IC-DAS- -101, compreendendo os car
 
 b) Assessoramento Superior, designado pelo Código RC-DAS-102, compreendendo os cargos de assessoramento em nível hie rárquico superior do Tribunal de Contas, constantes do Anexo I.
 
-II - Atividades de Apoio Administrativo, designado pe lo Código TC-MA-200, compreendendo os cargos de direção e gerên- cia das atividades administrativas do Tribunal de Contas, constan- tes do Anexo II.
+II - Atividades de Apoio Administrativo, designado pe lo Código TC-MA-200, compreendendo os cargos de direção e gerência das atividades administrativas do Tribunal de Contas, constantes do Anexo II.
 
-III - Serviços Auxiliares, designado pelo Código TC- -SPA-300, compreendendo os cargos de natureza administrativa em ge ral quando não de nível superior, integrado das categorias funcio- nais constantes do Anexo III.
+III - Serviços Auxiliares, designado pelo Código TC- -SPA-300, compreendendo os cargos de natureza administrativa em ge ral quando não de nível superior, integrado das categorias funcionais constantes do Anexo III.
 
 IV - Outras Atividades de Nível Superior, designado pelo Cóligo TC-ANS-400, compreendendo os cargos para os quais seja exigido diplona de curso superior de ensino ou habilitação legal equivalente, integrado das categorias funcionais constantes do Ane xO IV.
 
@@ -47,7 +47,7 @@ IV - Outras Atividades de Nível Superior, designado pelo Cóligo TC-ANS-400, co
 
 a) por transposição ou transformação dos atuais car gos da Secretaria do Tribunal de Contas, criados pela Lei nº 3.646, de 08 de fevereiro de 1971.
 
-b) por aproveitamento, em qualquer cargo das clas- ses iniciais ros Grupos III e IV do artigo 20, mediante teste de seleção, dos atuais servidores da Secretaria do pribunal de Contas ou que tenham sido colocados a sua disposição, até o dia 19 de ou- tubro de 1976. alínea
+b) por aproveitamento, em qualquer cargo das classes iniciais ros Grupos III e IV do artigo 20, mediante teste de seleção, dos atuais servidores da Secretaria do pribunal de Contas ou que tenham sido colocados a sua disposição, até o dia 19 de outubro de 1976. alínea
 
 Art. 5? - O enquadramento de que trata a "a" do artigo anterior, obedecerá aos seguintes critérios:
 
@@ -67,23 +67,23 @@ II - por transformação:
 
 a) na catcgoria funcional de Agente Administrativo, Código IC-SEA-301, níveis 09, 08 e 07, os cargos de Assistente de Alministração, níveis TC-11, TC-10 e TC-09, respectivamente.
 
-h) ra categoria funcional de Agente Administrativo Auxiliar, Código TC-CEA-303, níveis 09, 07 e 06, os cargos de Es- crevente Datilógrafo, níveis TC-10, TC-09 e °C-03, respectivamente.
+h) ra categoria funcional de Agente Administrativo Auxiliar, Código TC-CEA-303, níveis 09, 07 e 06, os cargos de Escrevente Datilógrafo, níveis TC-10, TC-09 e °C-03, respectivamente.
 
 c) na categoria funcional de Agente Administrativo Auxiliar, Código TC-SEA-304, níveis 07, 06 e 05, os cargos de Auxi liar de Administração, níveis TC-7, !C-6 e TC-5, respectivamente.
 
-d) na categoria funcional de Agente de Portaria, Có- digo TC-SFA-307, níveis 05, 04 e 03, os cargos de Contínuo, níveis PC-04, IC-03 e IC-02, respectivamente.
+d) na categoria funcional de Agente de Portaria, Código TC-SFA-307, níveis 05, 04 e 03, os cargos de Contínuo, níveis PC-04, IC-03 e IC-02, respectivamente.
 
-e) na categoria funcional de Agente de Serviços Ge- rais, Código TC-SEA-308, níveis 03, 02 e 01, os cargos de Auxiliar de Serviço, níveis IC-03, TC-02 e TC-01, respectivamente. Art. fo - Concluído o enquadranento de que trata artigo 50, as vagas remanescentes do Quadro de Pessoal criado nes- ta Lei, poderão ser preenchidas, por aproveitamento, observados os critérios estabelecidos na alínea "b", do artigo 49.
+e) na categoria funcional de Agente de Serviços Gerais, Código TC-SEA-308, níveis 03, 02 e 01, os cargos de Auxiliar de Serviço, níveis IC-03, TC-02 e TC-01, respectivamente. Art. fo - Concluído o enquadranento de que trata artigo 50, as vagas remanescentes do Quadro de Pessoal criado nesta Lei, poderão ser preenchidas, por aproveitamento, observados os critérios estabelecidos na alínea "b", do artigo 49.
 
 **Art. 70** - As normas referentes aos testes de seleção e prazos relativos ao enquadramento a que se refere a alínea "h", do artigo 49, serão baixadas pelo Presidente do Tribunal de Contas, no prazo de trinta (30) dias, contados da data da publicação desta Lei. Art. Bọ - Na concorrência para o mesmo cargo, os ser vidores habilitados nos testes de seleção, serão classificados com observância dos sequintos critérios de prioridade, pela ordem indi cados:
 
-I - tempo de serviço prestado à Secretaria do Tribu- nal de Contas;
+I - tempo de serviço prestado à Secretaria do Tribunal de Contas;
 
-II - tempo de serviço prestado à Secretaria do Tribu- nal de Contas e ao Estado;
+II - tempo de serviço prestado à Secretaria do Tribunal de Contas e ao Estado;
 
 III - tempo de serviço público en geral.
 
-Art. 9ọ - Os sinbolos e valores das funções gratifi- cadas necessárias ao atendimento dos encargos de chefia, assessora mento e secretariado do Tribunal de Contas são os constantes ão
+Art. 9ọ - Os sinbolos e valores das funções gratificadas necessárias ao atendimento dos encargos de chefia, assessora mento e secretariado do Tribunal de Contas são os constantes ão
 
 Anexo V..
 
@@ -97,15 +97,15 @@ Art. 1? - Ficam criados, na Procuradoria do Tribu nal de Contas, três (03) carg
 
 **Art. 13** - Os cargos que integram as séries de classes de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal de Contas, criados pela Lei nº 3.729, de de dezembro de 1973, passam a ter, a partir da vigência desta Lei, número, níveis e padrões de vencimentos de acordo com o Anexo VII.
 
-**Art. 14** - São declarados extintos os cargos de Se cretário Geral, símbolo TCC-2; Subsecretário, símbolo TCC-3, Se- cretário do Presidente, símbolo TCC-4 e Tesoureiro, símbolo TCC- -5, de provimento em comissão, criados pela Lei nº 3.645, de
+**Art. 14** - São declarados extintos os cargos de Se cretário Geral, símbolo TCC-2; Subsecretário, símbolo TCC-3, Secretário do Presidente, símbolo TCC-4 e Tesoureiro, símbolo TCC- -5, de provimento em comissão, criados pela Lei nº 3.645, de
 
 de fevereiro de 1971.
 
 **Art. 15** - O regime jurídico dos servidores do Qua dro de Pessoal da Secretaria do Tribunal de Contas, criado nesta Lei, será o do Estatuto dos Funcionários Públicos Civis do Estado (Lei Complementar no 3, de 29 de julho de 1976).
 
-**Art. 16** - As vantagens pecuniarias decorrentes do enquadramento de que fala o artigo 49, alínea "a" e da retribui- ção dos cargos de provimento em comissão e das funções gratifica- das são devidas, aos servidores beneficiados, a partir de 19 de outubro de 197f.
+**Art. 16** - As vantagens pecuniarias decorrentes do enquadramento de que fala o artigo 49, alínea "a" e da retribuição dos cargos de provimento em comissão e das funções gratificadas são devidas, aos servidores beneficiados, a partir de 19 de outubro de 197f.
 
-**Parágrafo único** - In relação aos servidores apro- veitados conforme o que dispõe a alínca "b" do artigo 49, os bene fícios são devidos a partir da data da declaraçao de enquadramen tO •
+**Parágrafo único** - In relação aos servidores aproveitados conforme o que dispõe a alínca "b" do artigo 49, os bene fícios são devidos a partir da data da declaraçao de enquadramen tO •
 
 **Art. 17** - Os funcionários do Fribunal de Contas do Estado ficam obrigados, a partir da vigência desta Lei, a 1, prestar serviço em regine de quarenta (40) horas semanais. altera
 

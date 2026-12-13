@@ -30,9 +30,9 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 Art.l 0. O caput do artigo 1° da Lei n° 920, de 10 de outubro de 2000 passa a vigorar com a seguinte redação:
 
-"Art.l o. Fica estabelecida a obrigatoriedade de hastear e arriar, as bandeiras do Bra- sil, Brasil Império e do Estado em todas as escolas públicas estaduais e particulares em todo Estado, do ensino fundamental e médio, durante todos os dias letivos."
+"Art.l o. Fica estabelecida a obrigatoriedade de hastear e arriar, as bandeiras do Brasil, Brasil Império e do Estado em todas as escolas públicas estaduais e particulares em todo Estado, do ensino fundamental e médio, durante todos os dias letivos."
 
-**Art. 2°.** Fica acrescentado o Parágrafo único ao artigo 2° da Lei 'n° 920, de 10 de ou- tubro de 2000, com a seguinte redação:
+**Art. 2°.** Fica acrescentado o Parágrafo único ao artigo 2° da Lei 'n° 920, de 10 de outubro de 2000, com a seguinte redação:
 
 "Art.2° .
 

@@ -66,7 +66,7 @@ II - nos incisos III, IV e V do artigo anterior, o Subgrupo IV - Processamento d
 
 **Art. 4º** Após as providências previstas na Cláusula segunda do Convênio ICMS 72/97, de 25 de julho de 1997, a Secretaria Executiva da COTEPE/ICMS agendará com o Coordenador Geral a data para a realização da análise prévia do equipamento.
 
-**Parágrafo único.** A análise prévia do equipamento será feita pelo Coordenador Geral ou por um dos Coordenadores de Subgrupo por ele desig-nado.
+**Parágrafo único.** A análise prévia do equipamento será feita pelo Coordenador Geral ou por um dos Coordenadores de Subgrupo por ele designado.
 
 **Art. 5º** Após a análise prévia, o Coordenador Geral comunicará à Secretaria Executiva da COTEPE/ICMS o Subgrupo designado para efetuar a análise do equipamento, para que esta convoque seus integrantes e informe ao fabricante ou importador qual o Subgrupo indicado e a data da reunião de análise.
 

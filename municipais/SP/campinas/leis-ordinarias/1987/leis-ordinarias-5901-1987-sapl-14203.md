@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14203"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/14203/14203_texto_integral.pdf"
 sha256_fonte: "b6d00bbab18680e354629d5c5fd0b8b849e2a2dc3893ac668da2f14463a48e5c"
-sha256_texto: "7700ca322a645b1ada05cbe7358da6cb3fc22dd367cc20144a6a4159333adf82"
+sha256_texto: "62cd21ce01fe6ad0957f9014fcc56db9b2c771dd3381df2af7384ccceca516fd"
 baixado_em: "2026-10-30"
 ---
 
@@ -89,9 +89,9 @@ a) item 4 6%
 
 b) itens 19 e 20 3%
 
-c) item 27; qto. Aos ser- viços de transporte cole- tivo. 7%
+c) item 27; qto. Aos serviços de transporte coletivo. 7%
 
-d) item 28: a, b, c, d, e, f, g, exceto jogos eletrôni- cos 10% jogos eletrônicos e simi- lares 20%
+d) item 28: a, b, c, d, e, f, g, exceto jogos eletrônicos 10% jogos eletrônicos e similares 20%
 
 e) serviços prestados por instituições financeiras 10%
 
@@ -123,9 +123,9 @@ de 000 a 001 2,96 empregado de 002 a 005 5,93 empregados de 006 a 008 8,89 empre
 
 2.1 - Profissionais liberais e as semelhados 2,96
 
-2.2 - Depósito de inflamáveis, ex- plosivos, postos de abastecimento e congêneres 17,79
+2.2 - Depósito de inflamáveis, explosivos, postos de abastecimento e congêneres 17,79
 
-2.3 - Postos de serviços e forne- cimento de combustíveis para veículo motorizados 17,79
+2.3 - Postos de serviços e fornecimento de combustíveis para veículo motorizados 17,79
 
 2.4 - Depósito fechado 2,96
 
@@ -175,11 +175,11 @@ ciais, agro-pecuários, de prestação de serviços e outros. Por ano e por unid
 
 d) Publicidade em cinemas, teatros, boates e similares Por meio de painéis e dispositivos. Por ano e por unidade. 2,96
 
-e) Publicidade em geral, qualquer que seja o sistema de colocação, desde que visíveis de quaisquer vias ou logra- douros públicos, inclusive as rodovias, estradas e caminhos municipais, estaduais ou federais. Por ano e por unidade. 0,11
+e) Publicidade em geral, qualquer que seja o sistema de colocação, desde que visíveis de quaisquer vias ou logradouros públicos, inclusive as rodovias, estradas e caminhos municipais, estaduais ou federais. Por ano e por unidade. 0,11
 
-f) Publicidade em qualquer veículo que contenha modali- dade de publicidade escrita e sonora. Por ano e por unidade. 0,30
+f) Publicidade em qualquer veículo que contenha modalidade de publicidade escrita e sonora. Por ano e por unidade. 0,30
 
-g) Publicidade no interior de veículo de uso público, não destinado a publicidade como ramo de negócio. Por veí- culo e por ano. 2,37
+g) Publicidade no interior de veículo de uso público, não destinado a publicidade como ramo de negócio. Por veículo e por ano. 2,37
 
 h) Publicidade por meio de projeção de filmes em cinemas, teatros, boates e similares, em vias ou logradouros públicos. Por ano e por unidade. 8,89
 
@@ -199,7 +199,7 @@ Habitação econômica e barracão sem divisão. 0,024 Residencial singular. 0,1
 
 Quando se tratar de prédio misto, a taxa será calculada pela alíquota de maior valor apurado entre os tipos de construção classificados neste item.
 
-Item 2 - Construção de chaminés com altura superior a 5,00m, em estabelecimentos indus- triais ou comerciais, pilares, fossas e outras instalações externas. 3,15
+Item 2 - Construção de chaminés com altura superior a 5,00m, em estabelecimentos industriais ou comerciais, pilares, fossas e outras instalações externas. 3,15
 
 Item 3 - Construções de piscinas:
 
@@ -219,7 +219,7 @@ até 20m2 0,31 mais de 20m2 0,90 mais de 50m2 1,90
 
 Item 6 - Construção de andaimes e tapumes no alinhamento das ruas ou no passeio, por trimestre, por metro linear. 2,24
 
-Item 7 - Qualquer outra espécie de construção de difícil medi- ção que não possa ser cobrada em função dos itens anteriores. 0,9
+Item 7 - Qualquer outra espécie de construção de difícil medição que não possa ser cobrada em função dos itens anteriores. 0,9
 
 Item 8 - Demolição de prédios, por imóvel, por trimestre. 0,59
 

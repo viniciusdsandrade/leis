@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.111 , de 27 de novembro de 1963 Autoriza o Govêrno do Esta- do a conceder pensão aos filhos meno- res de Juvino da Costa Honteiro.
+LEI N.° 3.111 , de 27 de novembro de 1963 Autoriza o Govêrno do Estado a conceder pensão aos filhos menores de Juvino da Costa Honteiro.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 

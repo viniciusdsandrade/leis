@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO РЕББОА, P.B.
 
-LEI N° 208, DE 11 DE NOVEMBRO DE 1948 Autoriza o Poder Exe- cutivo a abrir o credito espe cial\_de () 100.000,00 para cons truçao de uma Cadeia Publica na cidade de Batalhao.
+LEI N° 208, DE 11 DE NOVEMBRO DE 1948 Autoriza o Poder Executivo a abrir o credito espe cial\_de () 100.000,00 para cons truçao de uma Cadeia Publica na cidade de Batalhao.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a mandar construir na cidade de Batalhão um prédio, com as neces sárias instalações, destinado à Cadeia Pública do município do mesmo nome.
 
-**Art. 28** - Para ocorrer às despesas com a execu- çao da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial de @ 100.000,00 ( Cem mil cruzeiros ).
+**Art. 28** - Para ocorrer às despesas com a execuçao da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial de @ 100.000,00 ( Cem mil cruzeiros ).
 
-**Art. 38** - Revogam-se as disposições em contrá - rio• Paço da Assembléia Legislativa do Estado da Pa- raíba, em 11 de Novembro de 1948. Hais Airaban PRESIDENTE Josh Fratz 20 SECRETÁRIO
+**Art. 38** - Revogam-se as disposições em contrá - rio• Paço da Assembléia Legislativa do Estado da Paraíba, em 11 de Novembro de 1948. Hais Airaban PRESIDENTE Josh Fratz 20 SECRETÁRIO
 
 Publicada no DIARIO OFICIAL de 13 de novembro do correnta año. SECESTARIA DA ASERMELÉIA, 13-Novombro-1948. T RECHERIO

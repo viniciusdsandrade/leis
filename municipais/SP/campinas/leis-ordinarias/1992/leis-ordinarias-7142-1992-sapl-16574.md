@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/16574"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/16574/16574_texto_integral.pdf"
 sha256_fonte: "7775463eb69363477945d8647f4bcebd6176c57606e5e44a67a2cf7c195d5cd7"
-sha256_texto: "fab049f815c3538ebcbe1404763aa9a01ad9372a9ab61f7259f2164efee9613a"
+sha256_texto: "f90d1f79b78dd5326f90dc0d68bc22a6ec0d29f8d241fcefa7e0ed34a57bfecc"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, promulgo nos termos do Artigo 
 
 **Artigo 1º** - Ficam os consumidores em débito para a SANASA – Campinas, referente às tarifas de água e esgoto, com direito de parcelamento do mesmo, independente do pagamento de juros, multa e correção, desde que o façam dentro do prazo de 90 dias, a contar da data de publicação da presente.
 
-**Parágrafo único** – O setor competente da SANASA estudará a situação sócio- econômica dos consumidores em débito, para fins de parcelamento, dentro de 15 dias, a contar da data da solicitação.
+**Parágrafo único** – O setor competente da SANASA estudará a situação sócio-econômica dos consumidores em débito, para fins de parcelamento, dentro de 15 dias, a contar da data da solicitação.
 
 **Artigo 2º** - As entidades assistenciais e beneficentes prestadoras de serviços integralmente gratuitos, desde que declaradas de utilidade pública por Lei Municipal, estarão isentas de pagamento de tarifas de água e esgoto, até o limite apurado pela média de consumo obtida nos últimos 12 meses.
 

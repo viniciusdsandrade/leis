@@ -19,15 +19,15 @@ baixado_em: 2026-10-15
 
 RESOLUÇÃO N.° 357 de 20 de maio de 19 92. DISPOE SOBRE A ATUALIZAÇÃO DOS VALORES' DE REMUNERAÇÃO DO QUADRO DE PESSOAL DA SECRETARIA DA ASSEMBLEIA LEGISLATIVA ES TADUAL.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Regislativo decreta e promulga a seguinte resolução: Art. lº - Os vencimentos dos funcionários do Quadro de Pes- soal da Secretaria da Assembléia Legislativa Estadual, passam a ser os constantes da tabela de que trata o Anexo Unico a esta Resolução.
+O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Regislativo decreta e promulga a seguinte resolução: Art. lº - Os vencimentos dos funcionários do Quadro de Pessoal da Secretaria da Assembléia Legislativa Estadual, passam a ser os constantes da tabela de que trata o Anexo Unico a esta Resolução.
 
 **Art. 2º** - A remuneração atribuída ao pessoal classificado ' nos símbolos ALS é constituído de vencimento-base e gratificação de re presentação.
 
 **Art. 3º** - Os efeitos desta Resolução serão extensivos ao ' pessoal inativo do Poder Legislativo.
 
-**Art. 4º** - A remuneração por serviços extraordinários não se rá superior a cem por cento (100%) do vencimento do servidor e enquan- to não houver Lei específica regulando a escala de sua aplicação, não' poderá ser concedida em valor superior a cinquenta por cento (50%).
+**Art. 4º** - A remuneração por serviços extraordinários não se rá superior a cem por cento (100%) do vencimento do servidor e enquanto não houver Lei específica regulando a escala de sua aplicação, não' poderá ser concedida em valor superior a cinquenta por cento (50%).
 
-**Art. 5º** - As despesas decorrentes da execução desta Resolu- ção correrão a conta de dotação própria consignada no orçamento vi - gente.
+**Art. 5º** - As despesas decorrentes da execução desta Resolução correrão a conta de dotação própria consignada no orçamento vi - gente.
 
 **Art. 6º** - Esta Resolução entrará em vigor na data de sua pu blicação e seus efeitos financeiros retroagirão a lº de maio de 1992 , revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA
 

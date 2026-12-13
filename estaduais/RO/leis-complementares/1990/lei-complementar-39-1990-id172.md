@@ -205,7 +205,7 @@ derá de prova de capacidade física e mental mediante inspeção por junta méd
 
 ##### Seção VIII Da Readaptação
 
-**Art. 34** - Readaptação é a investidura do funcionário em outro cargo mais compatível com a sua capacidade fi sica ou intelectual, que revelou-se, comprovadamente, inapto para o exercício das atribuições, deveres e responsabilidades inerentes ao cargo que vinha ocupando.
+**Art. 34** - Readaptação é a investidura do funcionário em outro cargo mais compatível com a sua capacidade fisica ou intelectual, que revelou-se, comprovadamente, inapto para o exercício das atribuições, deveres e responsabilidades inerentes ao cargo que vinha ocupando.
 
 **Art. 35** - A readaptação verificar-se-á:
 
@@ -295,7 +295,7 @@ III - cessação do impodimento, na hipótese do artigo 47.
 
 **Parágrafo único** - O funcionário sob licença para o exercício do mandato sindical importará em ônus para o ór gão de origem.
 
-**Art. 51** - O cargo de provimento efetivo fi ca sujeito a quarenta horas semanais trabalho, salvo quando a lei estabelecer duração diversa.
+**Art. 51** - O cargo de provimento efetivo fica sujeito a quarenta horas semanais trabalho, salvo quando a lei estabelecer duração diversa.
 
 **§ 10** - Além do cumprimento no disposto des te artigo, o exercício de cargo em comissão exigirá do seu ocupan te integral dedicação ao serviço, podendo ser convocado sempre que houver interesse dos serviços.
 
@@ -619,7 +619,7 @@ Subseção Do Adicional de Férias será
 
 **Art. 92** - LIMINAR CONCEDIDA. $ 19 - LIMINAR CONCEDIDA. fun
 
-**§ 29** - O substituto do titular das ções de direção e chefia, legalmente designado, fará jus à gratifi cação tratada neste artigo, na proporção dos dias de efetiva subs tuição. $ 30 - LIMINAR CONCEDIDA.
+**§ 29** - O substituto do titular das ções de direção e chefia, legalmente designado, fará jus à gratificação tratada neste artigo, na proporção dos dias de efetiva subs tuição. $ 30 - LIMINAR CONCEDIDA.
 
 ###### Subseção VII Da Gratificação Natalina
 
@@ -1101,7 +1101,7 @@ d) auxílio-reclusão. $ lº - As aposentadorias e pensões se rão concedidas e
 
 **Art. 152** - O funcionário será aposenta do :
 
-I - por invalidez permanente, sendo os proventos integrais quando decorrentes de acidente em serviço, molés tia profissional ou doença grave, contagiosa ou incurável, especifi cadas em lei, e proporcionais nos demais casos;
+I - por invalidez permanente, sendo os proventos integrais quando decorrentes de acidente em serviço, molés tia profissional ou doença grave, contagiosa ou incurável, especificadas em lei, e proporcionais nos demais casos;
 
 II - compulsoriamente, aos 70 (setenta) anos de idade, com proventos proporcionais ao tempo de serviço;
 
@@ -1219,7 +1219,7 @@ Seção Da Licença à Gestanete, à Adotante e da Licença-Paternidade
 
 **§ 49** - No caso de aborto não criminoso, atestado por médico oficial, a funcionária terá direito a trinta dias úteis.
 
-**Art. 174** - Para amamentar o próprio fi lho, até a idade de seis meses, a funcionária lactente terá direi to, durante a jornada de trabalho, a duas horas de descanso, que podera ser parcelada em dois períodos de uma hora.
+**Art. 174** - Para amamentar o próprio filho, até a idade de seis meses, a funcionária lactente terá direi to, durante a jornada de trabalho, a duas horas de descanso, que podera ser parcelada em dois períodos de uma hora.
 
 **Art. 175** - À funcionária que adotar ou obtiver guarda judicial de criança de até um ano de idade serão concedidos noventa dias de licença remunerada, para ajustamento do adotado ao novo lar.
 
@@ -1971,7 +1971,7 @@ VI - atender a outras situações de urgên cia que vierem a ser definidas em le
 
 **Art. 266** - Por motivo de convicção re ligiosa, filosófica ou política, nenhum funcionário poderá ser pri vado de quaisquer de seus direitos, nem sofrer alterações em sua vi da funcional.
 
-**Art. 267** - É vedada a remoção"ex-offi cio" do funcionário investido em mandato eletivo, a partir do dia da diplomação até o término do mandato.
+**Art. 267** - É vedada a remoção"ex-officio" do funcionário investido em mandato eletivo, a partir do dia da diplomação até o término do mandato.
 
 **Parágrafo único** - É vedada a remoção "ex-officio" de dirigentes sindicais desde a inscrição das chapas até um ano após o fim do manaato.
 
@@ -2019,7 +2019,7 @@ Lei Complementar a serem publicadas em 30 (trinta) dias.
 
 **Art. 282** - Aos funcionários amparados pelas Leis Complementares nºs 02/84, 09/85 e 10/85, contara para efeito de quinquênio, o tempo celetista efetivamente trabalhado pa ra o Estado de Rondônia.
 
-**Parágrafo único** - Estendem-se aos fun cionários aprovados em Concurso Interno, publicado no Diário Ofi cial do Estado "caput" deste artigo.
+**Parágrafo único** - Estendem-se aos fun cionários aprovados em Concurso Interno, publicado no Diário Oficial do Estado "caput" deste artigo.
 
 **Art. 283** - O Poder Executivo promove rá as medidas necessárias à formação e ao aperfeiçoamento dos fun cionários regidos por esta Lei Complementar, notadamente para o de sempenho de cargos em comissão e de funções gratificadas, observa do o respectivo grau hierárquico, a natureza das atribuições e as condições básicas necessárias ao seu exercício.
 

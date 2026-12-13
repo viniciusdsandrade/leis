@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Abre, pela Secretaria de Educação e Saúde, o crédito especial de @$ 106.300,00 (cento e seis m11 e tre zentos cruzeiros), destinado a fazer face às despesas com a cria ção da Divisão de Pesquises e Orientação Educacional, obedecendo a seguinte distribuição: 1 - Diretor de Divisão Padrão N.. $ 45.500,00 3 - Chefes de Secção PG - 3 ..... @ 10.800,00 DESPESAS DIVERSAS Manutenção de serviço ฿$ 50.000,00 G$106.300,00 Total ....
 
-**Art. 22** - O crédito aberto pela presente Le1 tem vigência de dois (2) exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 660 da Proclamação da Repú- blica. Antoniet marary
+**Art. 22** - O crédito aberto pela presente Le1 tem vigência de dois (2) exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 660 da Proclamação da República. Antoniet marary
 
 Publicado no DIÁRTO OFICTAL desta data. GADITDR3 CI IT DO GOVEPHADOR, 31,12.1954

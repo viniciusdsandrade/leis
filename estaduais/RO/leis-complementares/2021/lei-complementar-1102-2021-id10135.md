@@ -119,7 +119,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **Art. 9°** O ingresso nos cargos de provimento efetivo de Policial Penal dar-se-á na classe inicial, mediante aprovação em concurso público de provas e títulos.
 
-**§ 1°** O concurso público para provimento do cargo a que se refere o caput conterá, dentre suas fases, exame médico, investigação social, teste de aptidão física -TAF, curso de formação técnico- profissional e exame psicotécnico, todos de caráter eliminatório.
+**§ 1°** O concurso público para provimento do cargo a que se refere o caput conterá, dentre suas fases, exame médico, investigação social, teste de aptidão física -TAF, curso de formação técnico-profissional e exame psicotécnico, todos de caráter eliminatório.
 
 **§ 2°** A investigação social tem por finalidade verificar a conduta irrepreensível e a idoneidade moral necessárias ao exercício dos cargos, consistindo na comprovação da ausência de antecedentes criminais, relativos à acusação de delitos cometidos cuja punibilidade não esteja extinta e não tenha ocorrido a reabilitação, compreendendo processos na Justiça Comum, na Justiça Federal, na Justiça Federal Militar e Justiça Eleitoral, bem como a apresentação de Certidão Negativa de Antecedentes expedida pela Polícia Federal, Polícia Civil e Auditoria Militar, sem prejuízo de outras exigências previstas em legislação específica.
 
@@ -425,7 +425,7 @@ II - fiscalizar o cumprimento da jornada de trabalho dos servidores(as);
 
 III - elaborar a escala de serviço extraordinário, de férias e licença especial, com anuência do Diretor do estabelecimento penal e, após a anuência, comunicar ao Chefe de Núcleo de Segurança para ciência;
 
-IV - cientificar os servidores(as) da concessão de benefícios por eles requeridos e informá- los de qualquer assunto pertinente a sua situação funcional;
+IV - cientificar os servidores(as) da concessão de benefícios por eles requeridos e informá-los de qualquer assunto pertinente a sua situação funcional;
 
 V - promover a execução dos serviços referentes à legalização, manutenção, conservação, movimentação, guarda e solicitação de requisição para abastecimento de veículos ou maquinários;
 
@@ -737,7 +737,7 @@ XI - retirar qualquer equipamento, objeto ou documento das repartições públic
 
 XII - deixar de prestar informação em procedimento administrativo, quando intimado, ou de atender à convocação da autoridade penitenciária, correcional ou de seus representantes, salvo por motivo justificado;
 
-XIII - exercer cargo ou função antes de atendidos os requisitos legais ou continuar a exercê- los sabendo ser indevido;
+XIII - exercer cargo ou função antes de atendidos os requisitos legais ou continuar a exercê-los sabendo ser indevido;
 
 XIV - ter sob suas ordens, em cargo em comissão ou função de confiança, cônjuge, companheiro ou parente até o segundo grau ou afim, salvo se tratar de servidor ocupante de cargo em provimento efetivo ou de função pública, já lotado anteriormente na mesma unidade;
 

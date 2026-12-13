@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6.042 , de 08 de maio de 1995
 
-Denomina de Prof. RENATO FONStCA FILHO, a Escola Estadual de lo Grau do Distrito de Cuité, no Mu- nicípio de Mamanguape.
+Denomina de Prof. RENATO FONStCA FILHO, a Escola Estadual de lo Grau do Distrito de Cuité, no Município de Mamanguape.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica denominada de Prof. RENATO FONStCA FI- LHO, a Escola Estadual de lO Grau do Distrito de Cuité, no Município de Mamanguape.
+Art. lo - Fica denominada de Prof. RENATO FONStCA FILHO, a Escola Estadual de lO Grau do Distrito de Cuité, no Município de Mamanguape.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua p~ blicação.
 

@@ -46,7 +46,7 @@ e) Especificação do Envio das Informações: deverão ser prestadas ao Banco C
 
 6. O leiaute e as instruções de preenchimento estão disponíveis no endereço na internet http://www.bcb.gov.br/htms/pstaw10docs.asp.
 
-7. O demonstrativo Anexo I, assim como toda a documentação de suporte e respectiva memória de cálculo, com o detalhamento de todas as posições individuais das instituições financeiras e não- financeiras do conglomerado devem permanecer à disposição do Banco Central do Brasil pelo prazo de cinco anos.
+7. O demonstrativo Anexo I, assim como toda a documentação de suporte e respectiva memória de cálculo, com o detalhamento de todas as posições individuais das instituições financeiras e não-financeiras do conglomerado devem permanecer à disposição do Banco Central do Brasil pelo prazo de cinco anos.
 
 8. Os procedimentos relativos à apuração das exposições nos termos desta Carta-Circular, bem como os respectivos controles e a tempestiva prestação das informações ao Banco Central do Brasil ficarão sob a responsabilidade de diretor ou sócio-gerente, conforme o caso, indicado pela instituição à representação desta Autarquia que jurisdicione a sua sede por meio de correio eletrônico.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 126/62 PROCESSO 165
 fonte: "https://sapl.campinas.sp.leg.br/norma/12517"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12517/12517_texto_integral.pdf"
 sha256_fonte: "65e385a48f04708ae2da2b68ca9f555ded8a83e7cc716c33c4fbe446ffcee990"
-sha256_texto: "2443e737aa074bea4cf56d7951f3b1ec5ab1e0deed104142186d7c2554f20200"
+sha256_texto: "738d9a3cc6bf3e552c8d8c449052225324f9ab66067f307a1eddc74eb67e8e8b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ISENTA DO IMPOSTO DE INDÚSRIAS E PROFISSÕES OS VENDEDORES AMBULANTES DE BILHET
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ao artigo 362º, do Código Tributário do Município de Campinas, inclui­se mais uma letra, que será a “z” e terá a seguinte redação:
+**Artigo 1º** - Ao artigo 362º, do Código Tributário do Município de Campinas, inclui-se mais uma letra, que será a “z” e terá a seguinte redação:
 
 z – Os vendedores ambulantes de bilhetes de loteria.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 17 de janeiro de 1963.
 

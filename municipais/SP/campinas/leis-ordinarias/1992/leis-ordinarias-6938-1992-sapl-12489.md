@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12489"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12489/12489_texto_integral.pdf"
 sha256_fonte: "0ae9cef1dff45d8bbfc44acb3c8ceb214175e766126c43f3e88f342895bd747f"
-sha256_texto: "cadab2239fcf0f2bfa0e4f95daaf247397ec2df8cb67046362713a8281422d62"
+sha256_texto: "f63b13f6afbc3c17fecf5120a6d1016a69341cc584e5bc5231570de3d5e54e76"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “FRANCISCO POMPEO DO AMARAL”, UMA VIA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Francisco Pompeo do Amaral”, as Ruas 17 e 18 do Jardim Santa Rosa, com início na Rua 05 e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Francisco Pompeo do Amaral”, as Ruas 17 e 18 do Jardim Santa Rosa, com início na Rua 05 e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Abril de 1.992.
 

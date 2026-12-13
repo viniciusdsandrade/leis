@@ -19,15 +19,15 @@ D.O 14 / 12 /91 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇAO N.�
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Os vencimentos dos cargos de provimento em comissão jas funções Gratificadas do Quadro de Pessoal da Secretaria da Assemblé ia Legislativa do Estado de Alagoas, serão os constantes do anexo Uni- co desta Resolução.
+**Art. 1º** - Os vencimentos dos cargos de provimento em comissão jas funções Gratificadas do Quadro de Pessoal da Secretaria da Assemblé ia Legislativa do Estado de Alagoas, serão os constantes do anexo Unico desta Resolução.
 
 **Art. 2º** - Os efeitos desta Resolução são extensivos aos servidores inativos.
 
-**Art. 3º** - O valor do vencimento de que trata o artigo 1º desta Reso lução será alterado à época e na mesma proporção dos aumentos gerais a- tribuídos aos funcionários públicos do Estado de Alagoas.
+**Art. 3º** - O valor do vencimento de que trata o artigo 1º desta Reso lução será alterado à época e na mesma proporção dos aumentos gerais atribuídos aos funcionários públicos do Estado de Alagoas.
 
 **Art. 4º** - As despesas decorrentes da execução desta Resolução cor rerão à conta de recursos próprios consignados na Lei Orçamentária.
 
-**Art. 5º** - Esta Resolução entrará em vigor na data de sua publicação revogadas as disposições em contrário e seus efeitos financeiros a par- tir de 1º de janeiro de 1992. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió /R de dezembro de 1991. IAG OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Ma ceió, 12 de dezembro de 1991. ели \_BERTO VILLAR TORRES GI Diretor Geral
+**Art. 5º** - Esta Resolução entrará em vigor na data de sua publicação revogadas as disposições em contrário e seus efeitos financeiros a partir de 1º de janeiro de 1992. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió /R de dezembro de 1991. IAG OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Ma ceió, 12 de dezembro de 1991. ели \_BERTO VILLAR TORRES GI Diretor Geral
 
 ÚNICO
 

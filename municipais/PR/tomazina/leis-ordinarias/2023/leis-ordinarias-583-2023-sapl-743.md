@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tomazina.pr.leg.br/norma/743"
 fonte_texto: "https://sapl.tomazina.pr.leg.br/media/sapl/public/normajuridica/2023/743/lei_583-2023_-_fundo_municipal_de_cultura_de_tomazina.pdf"
 sha256_fonte: "9058a66001e0d8cca72fb9c56e47530aac8370cd3b3d4cf2a8faf74b0f2a82c8"
-sha256_texto: "1b109e6ad31d6e8560e603e47d3985d84286a22965b3357a5ec14bab36e9f3be"
+sha256_texto: "539984d4ade56f5a7266c15607da4ffd2c954403261aead225eeb7268ae11e21"
 baixado_em: "2026-10-16"
 ---
 
@@ -31,15 +31,15 @@ Súmula: Institui o Fundo Municipal de Cultura de Tomazina - FUMCUT e adota outr
 
 I – Dotação orçamentária própria ou créditos que lhe sejam destinados;
 
-II – Contribuições, transferências, subvenções, auxílios ou doações dos setores público e pri-vado;
+II – Contribuições, transferências, subvenções, auxílios ou doações dos setores público e privado;
 
-III – produto do desenvolvimento de suas finalidades institucionais, como arrecadação dos preços públicos cobrados pela cessão de bens municipais sujeitos à administração da Secretaria Municipal do Esportes, Cultura, Turismo e Meio Ambiente ou resultado da venda de ingressos de espetáculos e de outros eventos artísticos, promoções de caráter cultural efetivadas com o intuito de arre-cadação de recursos aprovados pelo Conselho Municipal de Cultura;
+III – produto do desenvolvimento de suas finalidades institucionais, como arrecadação dos preços públicos cobrados pela cessão de bens municipais sujeitos à administração da Secretaria Municipal do Esportes, Cultura, Turismo e Meio Ambiente ou resultado da venda de ingressos de espetáculos e de outros eventos artísticos, promoções de caráter cultural efetivadas com o intuito de arrecadação de recursos aprovados pelo Conselho Municipal de Cultura;
 
 IV – Rendimentos oriundos da aplicação de seus próprios recursos;
 
-V – Resultado de convênios, contratos e acordos firmados com instituições públicas ou priva-das, nacionais ou estrangeiras;
+V – Resultado de convênios, contratos e acordos firmados com instituições públicas ou privadas, nacionais ou estrangeiras;
 
-VI – Quaisquer outros recursos, créditos, rendas adicionais e extraordinárias e outras contri-buições financeiras legalmente incorporáveis.
+VI – Quaisquer outros recursos, créditos, rendas adicionais e extraordinárias e outras contribuições financeiras legalmente incorporáveis.
 
 **Art. 3º** – O fundo criado por esta lei será acompanhado e fiscalizado pelo Conselho Municipal de Cultura, nos termos de sua lei específica e conforme definido em regulamento próprio editado pelo chefe do poder executivo municipal.
 
@@ -49,9 +49,9 @@ VI – Quaisquer outros recursos, créditos, rendas adicionais e extraordinária
 
 **Art. 5º** – Todos os recursos destinados ao fundo de que trata esta lei, bem como as receitas geradas pelo desenvolvimento de suas atividades institucionais, serão automaticamente transferidos, depositados ou recolhidos em conta bancária única, aberta no Banco do Brasil. Parágrafo 1º – As aplicações financeiras de recursos do fundo serão objeto de análise do Conselho Municipal de Cultura, quando for o caso. Parágrafo 2º – Os saldos porventura existentes no término de um exercício financeiro constituirão parcela da receita do exercício subsequente, até sua integral aplicação, respeitada a legislação vigente.
 
-**Art. 6º** – O Secretário Municipal do Esportes, Cultura, Turismo e Meio Ambiente submeterá trimestralmente para a aprecia-ção do prefeito municipal relatório das atividades desenvolvidas pelo fundo de que trata esta lei, instruído com prestação de
+**Art. 6º** – O Secretário Municipal do Esportes, Cultura, Turismo e Meio Ambiente submeterá trimestralmente para a apreciação do prefeito municipal relatório das atividades desenvolvidas pelo fundo de que trata esta lei, instruído com prestação de
 
-contas dos atos de sua gestão, acompanhada de respectiva docu-mentação comprobatória, sem prejuízo da submissão a outros instrumentos de controle financei-ro, genericamente instituídos para a administração municipal.
+contas dos atos de sua gestão, acompanhada de respectiva documentação comprobatória, sem prejuízo da submissão a outros instrumentos de controle financeiro, genericamente instituídos para a administração municipal.
 
 **Art. 7º** – Esta lei será regulamentada no prazo de 90 (noventa dias) dias, a contar de sua publicação, por instrumento normativo a ser expedido pelo chefe do poder executivo municipal.
 

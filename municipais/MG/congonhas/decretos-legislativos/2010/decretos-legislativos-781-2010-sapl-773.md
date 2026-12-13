@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.congonhas.mg.leg.br/norma/773"
 fonte_texto: "https://sapl.congonhas.mg.leg.br/ta/3213/text"
 sha256_fonte: "3a5125ee4af9fef640aea521d61279a43ca937a90d7d3377604a746fe0eea382"
-sha256_texto: "c7429a845bdc3671aed82c9f3b9dc5c6b5fe94f8c6598e79b57237732b79e8ed"
+sha256_texto: "64064e109245980eb1056d5488791ca6afe7bb503644aa3d3f2e16568804f29c"
 capturado_em_fonte: "2026-10-28T07:44:58.521588-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -29,7 +29,7 @@ A Mesa da Câmara Municipal de Congonhas, no uso de suas atribuições legais, D
 
 Art. 1º.
 
-Passa a denonimar-se Rua José Sena a Travessa I, localizada na Vila Condé, neste Municí­pio.
+Passa a denonimar-se Rua José Sena a Travessa I, localizada na Vila Condé, neste Município.
 
 
 Art. 2º.

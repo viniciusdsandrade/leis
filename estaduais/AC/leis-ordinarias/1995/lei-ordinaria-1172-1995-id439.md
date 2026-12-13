@@ -92,5 +92,3 @@ baixado_em: 2026-10-13
 **BRASILÉIA**
 
 01 - GURGEL, a gasolina, cor branca, CHASSI X1215808, placa AC-3434. Estado de conservação: caixa de marcha e instalação elétrica regulares. Valor R$ 2.500,00 (dois mil e quinhentos reais).
-
-SEITE \\\*Arabisch 3

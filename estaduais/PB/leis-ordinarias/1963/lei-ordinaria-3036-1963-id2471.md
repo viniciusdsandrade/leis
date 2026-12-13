@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 3.036 , de 17 de Maio de 19 63 Altera o art. 6°, da
 
-Lei n° 2.954, de 12 de Dezem- bro de 1962.
+Lei n° 2.954, de 12 de Dezembro de 1962.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,7 @@ b) um representante da Secretaria da Viação o Obras Públicas;
 
 c) um representante da Secretaria das Finan ças;
 
-d) um representantes da Escola de Engenha- ria da Universidade da Paraíba;
+d) um representantes da Escola de Engenharia da Universidade da Paraíba;
 
 e) um representante da Associação Comerci al;
 
@@ -43,7 +43,7 @@ PUBLI
 
 g) o Diretor Geral do Departamento de Estra das de Rodagem (DER);
 
-h) um representante da Associação Paraiba- na de Imprensa;
+h) um representante da Associação Paraibana de Imprensa;
 
 **§ 2º** - O Presidente será engenheiro civil, livremen te escolhido pelo Governador do Estado."
 

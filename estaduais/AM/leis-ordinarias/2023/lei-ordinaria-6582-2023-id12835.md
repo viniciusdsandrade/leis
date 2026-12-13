@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI Nº 6.582, DE 27 DE NOVEMBRO DE 2023.
 
-ESTABELECE a obrigação de clínicas, consultórios veterinários, pet shops e demais estabelecimentos veterinários, quando constatarem nos animais indícios de maus- tratos, comunicar o fato à Polícia Civil do Estado do Amazonas.
+ESTABELECE a obrigação de clínicas, consultórios veterinários, pet shops e demais estabelecimentos veterinários, quando constatarem nos animais indícios de maus-tratos, comunicar o fato à Polícia Civil do Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

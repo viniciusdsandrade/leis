@@ -19,6 +19,6 @@ LEI N." 142 Autoriza o Governo de Estado a mandar construir e instalar nesta Cap
 
 Art. 2." - Haverá no alberate una escola primaria com horario especial, de maneira a que possam os gazeteiros frequental-a. - Os agentes de jornaes são obrigados a ter 11232 registro dos seus pazeleiros, com todos os esclarecimentos necessarios, de mancira a saber quaes os que precisarão pernoitar no albergue, por terein casa não
 
-Art. 1." - Os agentes de jornaes serão ainda obrigados a só ac- ceitar gazeleiros que foran matriculados na escola, sob pena multa de 30$000. Art ã° - A escola fornecerá aos gazeteiros cadernelas de matricula, mediante as quaes serão admitidos nas agencias.
+Art. 1." - Os agentes de jornaes serão ainda obrigados a só acceitar gazeleiros que foran matriculados na escola, sob pena multa de 30$000. Art ã° - A escola fornecerá aos gazeteiros cadernelas de matricula, mediante as quaes serão admitidos nas agencias.
 
 Art. 6." - Para a execução da presente lei fica o Govérno autorizado A abrir o credito de 60:000s000. Ar. 7." - Revogam-se as disposições em contrario. PALACIO DA REDEMPÇÃO, em João Pessoa, 29 de dezembro de da Proclamação da Republica: 1036. 18.0 ARGEMIRO DE FIGUEIREDO José Marques de Silva Mariz Isidro Gomes da Silva

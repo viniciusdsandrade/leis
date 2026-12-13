@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7353"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7353/7353_texto_integral.pdf"
 sha256_fonte: "d4354dbde61332b3778238778b74b79d93d380b5db00b62ba062cfc913e22463"
-sha256_texto: "89c9429eec596e93809b71ee7f9df36895cc576f952c3d66045784394d673b07"
+sha256_texto: "f71f01073e6e00ce2b283e781116cb8f250d418e1a70104b6477e7b2be926ac2"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.141 DE 12 DE NOVEMBRO DE 2004 DENOMINA RUA RUTH BOTELHO GÓES UMA VI
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Ruth Botelho Góes, a Rua 14 do arruamento e loteamento Nova Bandeirante Residencial, com início na Rua 01 e término na Rua 04.
+**Art. 1º** - Fica denominada Rua Ruth Botelho Góes, a Rua 14 do arruamento e loteamento Nova Bandeirante Residencial, com início na Rua 01 e término na Rua 04.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 12 de novembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 02/10/558 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 12 de novembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 02/10/558 Autoria: Vereador Dário Saadi

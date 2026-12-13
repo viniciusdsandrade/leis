@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - Quando a noncação para cargos en comissão recair en pessoa requisitada com ôaus para órgãos da União, ou - tros Estados e lunicibios, aplicar-so-a o disposto no artico 139, inciso I, da Lei n° 952, de 05 de novembro de 1953.
 
-**Art. 3°** - As despesas decorrentes da aplicação des- ta lei correrão à conta das dotações próprias, consignadas no Or- canento do lstado.
+**Art. 3°** - As despesas decorrentes da aplicação desta lei correrão à conta das dotações próprias, consignadas no Or- canento do lstado.
 
 **Art. 4º** - Esta Lei terá sua vigência a partir de 31 de rarço de 1075, revogadas as disposições em contrário. Palácio do Coverno do Istado da Paraíba, em João Pessoa, 14 de maio de 1975; 87° da Proclamação da República. hone Ser
 

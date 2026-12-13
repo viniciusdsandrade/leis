@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a conceder uma pensao mensal de G$ 5.000,00 (cinco mil cruzeiros) a De Maria Augusta de Melo, Viúva do ex-servidor José Florêncio Vieira de Me- 10.
 
-**Art. 28** - Fica, outrossim, o Govêrno do Estado autoriza- do a abrir o crédito especial até a importância de ($ 25.000,00 ( vinte e cinco mil cruzeiros), para atender às despesas da presente
+**Art. 28** - Fica, outrossim, o Govêrno do Estado autorizado a abrir o crédito especial até a importância de ($ 25.000,00 ( vinte e cinco mil cruzeiros), para atender às despesas da presente
 
 Lei no exercício atual.
 

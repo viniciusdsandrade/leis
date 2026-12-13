@@ -111,7 +111,7 @@ c) comprovação de desenvolvimento, a cada progressão requerida de, no mínimo
 
 25. participar, representando a UNCISAL, de bancas de Trabalho de Conclusão de Curso – TCC e/ou de Pós-Graduação e/ou de concurso público para professor efetivo ou substituto;
 
-26. orientar Trabalho de Conclusão de Curso – TCC de graduandos e/ou pós- graduandos na UNCISAL;
+26. orientar Trabalho de Conclusão de Curso – TCC de graduandos e/ou pós-graduandos na UNCISAL;
 
 27. orientar dissertação e/ou tese de programas de Mestrado e Doutorado stricto sensu na UNCISAL;
 

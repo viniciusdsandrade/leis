@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6592"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6592/6592_texto_integral.pdf"
 sha256_fonte: "22ab3a4ad87247ffa9700c4c0eb7427aa30e30d87dc33162718f51b8a3412a09"
-sha256_texto: "cc7193c1edd1319454ee34b4d789f338fa1d92f5d0b5fdf3bce563bd9a2a8d5d"
+sha256_texto: "a5965b816b90da6428ca1f6014efdbcbcafe1cda6c71ef4a49ff41fa971865e0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA WILSON BATISTA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Wilson Batista Rua 4 do loteamento Núcleo Residencial Boa Vista II, com início na Rua 1 e término na Rua 9.
+**Artigo 1º** - Fica denominada Rua Wilson Batista Rua 4 do loteamento Núcleo Residencial Boa Vista II, com início na Rua 1 e término na Rua 9.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

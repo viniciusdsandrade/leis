@@ -143,7 +143,7 @@ II - endereço eletrônico do Encarregado pelo tratamento de dados pessoais: enc
 |  |  | 2. Os dados ficam armazenados em servidor próprio do MTur SQLSERVER (O nome da base de dados é cadastur e está hospedado no servidor LSTSEDEPRDSQL02). |  |  |
 |  |  | 3. As Secretarias Estaduais de turismo, mediante Acordo de cooperação técnica, detém as funções delegadas de análise, processamento e validação dos dados do Cadastro dos Guias de turismo diretamente pelo sistema. Em casos excepcionais, o MTur também realiza a análise desses cadastros. |  |  |
 |  |  | 4. Os dados pessoais são utilizados também pela área de fiscalização da SNPTUR, exclusivamente para fins de cumprimento de obrigação legal e execução de políticas públicas de ordenamento da atividade turística, conforme previsto na Lei nº 11.771/2008. |  |  |
-|  |  | 5. Determinadas informações cadastrais  como nome e CPF do guia  são disponibilizadas por meio de API no Conecta.Gov, e de forma limitada e anonimizada no Portal de Dados Abertos, visando subsidiar políticas públicas e estudos setoriais, nos termos do Acórdão nº 1.372/2025-TCU. |  |  |
+|  |  | 5. Determinadas informações cadastrais — como nome e CPF do guia — são disponibilizadas por meio de API no Conecta.Gov, e de forma limitada e anonimizada no Portal de Dados Abertos, visando subsidiar políticas públicas e estudos setoriais, nos termos do Acórdão nº 1.372/2025-TCU. |  |  |
 |  |  | 6. O nome, município de atuação, telefone, e-mail e foto do guia também são disponibilizados para consulta a qualquer cidadão no Cadastur, em sou turista, mediante consentimento expresso no formulário de cadastro e termo de responsabilidade pelo titular. relacionadas aos cadastros. |  |  |
 |  |  | 7. A CGST realiza atendimento ao público por meio de e-mail (conta institucional no outlook), telefone e FalaBR, solicitando e recebendo dados pessoais (nome, CPF, e-mail, etc.) para atualização das contas de acesso dos usuários do Cadastur e orientações relacionadas aos cadastros. |  |  |
 |  |  | 8. O tratamento de dados pessoais é conduzido sob supervisão da Secretaria-Executiva, por meio do Comitê Gestor de Governança, Riscos e Controles (CGRC), que monitora a conformidade com a Política de Privacidade e com os princípios da LGPD. |  |  |
@@ -184,7 +184,7 @@ Os dados pessoais e funcionais são coletados através de formulários quando do
 
 Formulação dos Assentamento Funcionais dos servidores ativos, aposentados e pensionistas do órgão.
 
-Nome, CPF, RG, formação acadê- mica, estado civil, raça, endereço residencial, número de telefone fixo residencial, número celular pessoal, e-mail pessoal, etc
+Nome, CPF, RG, formação acadêmica, estado civil, raça, endereço residencial, número de telefone fixo residencial, número celular pessoal, e-mail pessoal, etc
 
 Data de Nascimento, sexo, nacionalidade, naturalidade, tipo sanguíneo etc. Autorização de acesso à Declaração do Imposto de Renda,
 
@@ -206,7 +206,7 @@ Nome, data de nascimento, naturalidade, filiação, e-mail, celular, título de 
 
 local de nascimento, nacionalidade.
 
-Declaração sobre vínculo familiar para fins de apuração de situação de nepotismo Diplomas e certifi-cados de cursos. Diplomas, certificados de cursos,
+Declaração sobre vínculo familiar para fins de apuração de situação de nepotismo Diplomas e certificados de cursos. Diplomas, certificados de cursos,
 
 experiências profissionais.
 
@@ -422,7 +422,7 @@ Histórico de estadias em meios de
 
 1\. O hóspede fornece seus dados pessoais ao meio de hospedagem no momento da reserva ou check-in, podendo fazê-lo por login no GOV.BR (preferencial), por formulário eletrônico disponibilizado pelo meio de hospedagem ou presencialmente, mediante informação verbal ou preenchimento físico da ficha. O meio de hospedagem deve apresentar o aviso de privacidade informando as finalidades e o tratamento dos dados.
 
-hospedagens, motivo das viagens (lazer, negócios), meio de trans-porte. Dados de acompanhantes: Nome completo, data de nascimento, CPF, sexo.
+hospedagens, motivo das viagens (lazer, negócios), meio de transporte. Dados de acompanhantes: Nome completo, data de nascimento, CPF, sexo.
 
 O dado pode ser preenchido pelo recepcionista por meio da verificação de documento e de forma verbal na recepção.
 
@@ -448,7 +448,7 @@ CNPJ, razão social, e-mail, categoria de atuação do Guia de Turismo e tipo de
 
 A proposta é envolver não apenas os prestadores de serviços cadastrados no Cadastur, mas também outros atores do turismo
 
- como taxistas, artesãos, artistas, organizações do terceiro setor e órgãos públicos  que podem integrar a rede de proteção e atuar como multiplicadores do Código
+— como taxistas, artesãos, artistas, organizações do terceiro setor e órgãos públicos — que podem integrar a rede de proteção e atuar como multiplicadores do Código
 
 Tramitação interna de Pedidos de Acesso à Informação por meio do SEI.
 

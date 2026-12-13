@@ -19,9 +19,9 @@ TAI HO 2009, MO 8 DE JANBIRO DE 195h. Concede pensão.
 
 O Presidente da Assembléia faz saber que • Poder La gislative do Estade decreta e promulga a presente leis
 
-**Art. 19** - Fica concedida a Maria Alves de Carvalho • Berenice Alvos de Carvalho, rospectivamente, viúva e filha de seI vider publico falecido Antônia Geraldo de Carvalho uma pensão men- sal de l$ 300,00.
+**Art. 19** - Fica concedida a Maria Alves de Carvalho • Berenice Alvos de Carvalho, rospectivamente, viúva e filha de seI vider publico falecido Antônia Geraldo de Carvalho uma pensão mensal de l$ 300,00.
 
-**Parágrafo único** - A pensão acima referida norá divi- dida, em partes iguais, entre a primeira e segunda benefiolárias.
+**Parágrafo único** - A pensão acima referida norá dividida, em partes iguais, entre a primeira e segunda benefiolárias.
 
 Art. 2e - Para atender às despêsas com a execução da presente lei, fica e Chefe de Executivo Estadual autorizado a abrir • crédito especial até a importância de ( 3,600,00.
 

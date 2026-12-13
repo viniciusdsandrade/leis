@@ -19,7 +19,7 @@ Ementa: DENOMINA a dependência atualmente ocupada pela biblioteca da Assembléi
 
 Texto:
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno - faz saber aos que a presente virem que promul-ga a seguinte
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno - faz saber aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 

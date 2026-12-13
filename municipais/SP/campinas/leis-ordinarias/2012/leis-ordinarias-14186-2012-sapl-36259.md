@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36259"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36259/36259_texto_integral.pdf"
 sha256_fonte: "7c96f10bff416181d17290555302f96f7b174149fec93d87ce18d978cf2d9796"
-sha256_texto: "b2869c090ff04e82cd3ef4657bd0dd91be9bcc1c92f62fdc9a1300acb8d5b6c7"
+sha256_texto: "fed77887daea3a29ac21c836f9c431720508dc8344c458766ba9f05c82688c8f"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DISPENSA OS MOTORISTAS DE TÁXI DO USO DE CARTÕES DA ZONA AZUL POR ATÉ 30 (TRI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Ficam os táxis dispensados do uso do cartão da zona azul, por até 30 (trinta) minutos, desde que o veículo ﬁque com o pisca alerta ligado e o taxímetro registrando a corrida.
+**Art. 1º** - Ficam os táxis dispensados do uso do cartão da zona azul, por até 30 (trinta) minutos, desde que o veículo fique com o pisca alerta ligado e o taxímetro registrando a corrida.
 
 **Parágrafo único** - Será obrigatória a permanência do motorista no veículo para efeito da dispensa objeto desta Lei.
 

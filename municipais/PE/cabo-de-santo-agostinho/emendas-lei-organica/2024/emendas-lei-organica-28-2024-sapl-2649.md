@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2649"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/media/sapl/public/normajuridica/2024/2649/28-2024.pdf"
 sha256_fonte: "ee0681c502e44ad5f62bdcd82df9a797ac1ec9924e941c171a1763fdff7573e6"
-sha256_texto: "0038ce9990c43f8d89f15df92c35ec5c45c1705f6ad6aa2eb403c4872d0076b5"
+sha256_texto: "7022834f540f17d40ca32283f335cb0dffb73910652eda38bd2e36b2acd549e1"
 baixado_em: "2026-10-16"
 ---
 
@@ -25,7 +25,7 @@ EMENDA À LEI ORGÂNICA MUNICIPAL Nº 28/2024
 
 EMENDA À LEI ORGÂNICA MUNICIPAL Nº 28/2024
 
-Ementa:​Dispõe sobre alteração da Lei Orgânica Municipal do Cabo de Santo Agostinho, Pernambuco
+Ementa:Dispõe sobre alteração da Lei Orgânica Municipal do Cabo de Santo Agostinho, Pernambuco
 
 A MESA DA CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO PROMULGA A SEGUINTE EMENDA A LEI ORGÂNICA MUNICIPAL:
 

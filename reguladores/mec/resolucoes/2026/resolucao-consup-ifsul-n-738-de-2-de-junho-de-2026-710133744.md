@@ -126,7 +126,7 @@ IV - pesquisa e disponibilização de legislação, notas técnicas, pareceres e
 
 I - orientação e acompanhamento de novos servidores;
 
-II - organização, controle e atualização da documentação gerada pelos servidores do Câmpus e seus dados cadastrais para posterior encaminhamento de documentação e demanda à Pró- reitoria de Gestão de Pessoas;
+II - organização, controle e atualização da documentação gerada pelos servidores do Câmpus e seus dados cadastrais para posterior encaminhamento de documentação e demanda à Pró-reitoria de Gestão de Pessoas;
 
 III - identificação das necessidades de capacitação dos servidores;
 

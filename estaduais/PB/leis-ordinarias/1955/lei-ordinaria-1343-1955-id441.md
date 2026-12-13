@@ -21,4 +21,4 @@ O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta 
 
 **Art. 18** - Fica o Govêrno do Estado autorisado a o0g ceder a pensão mensal de (] 600,00 (seiscentos cruzeiros), a de Ana de Albuquerque Mesquita, viúva do ex-servidor público Joaquim Car neiro de Mesquita.
 
-**Art. 29** - O Executivo Estadual abrirá o creditora cessário para ocorrer às despesas da presente lei, a qual entrará em vigor na data de sua publicação, revogadas as disposições contrário. Paço da Assembléia Legislativa do Estado da Paral- ba, 18 de Novembro de 1955. PRESIDENTE вівцена ванованя. 18 BECRETÁRIO 28 SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 22-novembro-1955)
+**Art. 29** - O Executivo Estadual abrirá o creditora cessário para ocorrer às despesas da presente lei, a qual entrará em vigor na data de sua publicação, revogadas as disposições contrário. Paço da Assembléia Legislativa do Estado da Paralba, 18 de Novembro de 1955. PRESIDENTE вівцена ванованя. 18 BECRETÁRIO 28 SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISLATIVO de 22-novembro-1955)

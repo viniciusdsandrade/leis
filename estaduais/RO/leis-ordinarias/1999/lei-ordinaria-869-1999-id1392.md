@@ -47,7 +47,7 @@ Art. 26-
 
 d).
 
-2) cervejas e bebidas alcoólicas, exceto as classifi cadas na posição 2202 da NBM/SH;
+2) cervejas e bebidas alcoólicas, exceto as classificadas na posição 2202 da NBM/SH;
 
 **Art. 54** -
 
@@ -63,7 +63,7 @@ Art. 60-
 
 **Art. 79** -
 
-IX - retirar do estabelecimento máquina registrado ra, terminal ponto de venda - PDV ou equipamento emissor de cupom fiscal - ECF, sem a autorização da autoridade fiscal competente - multa de 200 (duzen- tas)UPF por equipamento;
+IX - retirar do estabelecimento máquina registrado ra, terminal ponto de venda - PDV ou equipamento emissor de cupom fiscal - ECF, sem a autorização da autoridade fiscal competente - multa de 200 (duzentas)UPF por equipamento;
 
 XIV - deixar de comunicar ao fisco a comercializa ção de máquina registradora, terminal ponto de venda - PDV ou equipamento emissor de cupom fiscal - ECF ao usuário final estabelecido neste Estado - multa de 100 (cem) UPF por equipamento;
 
@@ -121,7 +121,7 @@ II - a decisão for fundamentada exclusivamente no reconhecimento de erro de fat
 
 **Art. 134** - Proferida a decisão de primeira instância administrativa, terá o autuado prazo de 30 (trinta) dias para, sob pena de inscri ção na Dívida Ativa, liquidar o crédito tributário ou interpor Recurso Voluntário perante o Tribunal Administrativo de Tributos Estaduais - TATE.
 
-**Art. 135** - Interposto o recurso voluntário, o Julga dor de segunda instância, verificará a necessidade da apresentação das contra- razões que será realizada pelo autuante ou, no seu impedimento, a outro Auditor Fiscal de Tributos Estaduais, no prazo de 15 (quinze) dias.
+**Art. 135** - Interposto o recurso voluntário, o Julga dor de segunda instância, verificará a necessidade da apresentação das contra-razões que será realizada pelo autuante ou, no seu impedimento, a outro Auditor Fiscal de Tributos Estaduais, no prazo de 15 (quinze) dias.
 
 **Art. 138** -
 
@@ -145,7 +145,7 @@ a) em grau de recurso voluntário, quando não for interposto o recurso de revis
 
 c) em grau de recurso de revisão;
 
-**Art. 146** - De toda decisão proferida em Processo Administrativo Tributário - PAT, será feita intimação ao sujeito passivo, fixando- se prazo para seu cumprimento ou para dela recorrer, se for o caso.
+**Art. 146** - De toda decisão proferida em Processo Administrativo Tributário - PAT, será feita intimação ao sujeito passivo, fixando-se prazo para seu cumprimento ou para dela recorrer, se for o caso.
 
 **Parágrafo único** - A intimação de que trata este ar tigo será feita na forma do artigo 112.
 

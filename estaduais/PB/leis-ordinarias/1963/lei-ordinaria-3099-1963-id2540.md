@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.099 , de 8 de Novembro de 1963 Dá nova denomina ção ao Conservatório de Can to Orfeônico da Paraíba, es- trutura-o em moldes diver - sos do atual e determina ou - tras providências.
+LEI N.° 3.099 , de 8 de Novembro de 1963 Dá nova denomina ção ao Conservatório de Can to Orfeônico da Paraíba, estrutura-o em moldes diver - sos do atual e determina ou - tras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,7 +35,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 9/ 11 / 1263 Eur 20.11. 63
 
 **Parágrafo único** - No último ano de estudos deverá empres tar-se especíal cuidado à preparação didática do futuro professor, sem que tal atividade interrompa a continuidade do trabalho técnico e cultural.
 
-**Art. 59** - Poderão ingressar no primeiro ano do citado cur so, mediante exame de habilitação, todos os candidatos portadores de certifica- do ou diploma de curso médio completo.
+**Art. 59** - Poderão ingressar no primeiro ano do citado cur so, mediante exame de habilitação, todos os candidatos portadores de certificado ou diploma de curso médio completo.
 
 **Art. 69** - A "Escola de Música Antenor Navarro"', conser - vada sua denominação, passará a integrar o "Instituto Superior de Educação Mu sicalại como um dos seus departamentos e à sua direção subordinada.
 
@@ -69,9 +69,9 @@ d) curso de nível colegial (29 cíclo médio), distribuído em três séries, q
 
 **§ 29** - O restante pessoal administrativo será aproveitado entre os servidores lotados na mesma Divisão.
 
-**§ 39** - Gozarão de preferência para efeito de preenchimen- to das cadeiras que comporão o curso superior do I.S. E.M. os atuais professo res do Conservatório de Canto Orfeônico da Paraíba, considerados os seus títu los e dentro do critério de igualdade ou correlação de assuntos e programas, particularidades que serão estudadas pelo Conselho Estadual de Educação, in - cumbindo ao Secretário de Educação e Cultura propor o citado preenchimen - to de acôrdo com as sugestões daquele órgão consultivo.
+**§ 39** - Gozarão de preferência para efeito de preenchimento das cadeiras que comporão o curso superior do I.S. E.M. os atuais professo res do Conservatório de Canto Orfeônico da Paraíba, considerados os seus títu los e dentro do critério de igualdade ou correlação de assuntos e programas, particularidades que serão estudadas pelo Conselho Estadual de Educação, in - cumbindo ao Secretário de Educação e Cultura propor o citado preenchimen - to de acôrdo com as sugestões daquele órgão consultivo.
 
-**Art. 109** - Os Professores Catedráticos do 1.S. E.M. pode rão lecionar disciplinas constantes nos currículos dos vários outros cursos alí ministrados, mediante gratificação por aula, equivalente a 1,5 % de seus ven- cimentos, desde que haja afinidade de matéria ou estejam habilitados legalmen te para o seu exercício.
+**Art. 109** - Os Professores Catedráticos do 1.S. E.M. pode rão lecionar disciplinas constantes nos currículos dos vários outros cursos alí ministrados, mediante gratificação por aula, equivalente a 1,5 % de seus vencimentos, desde que haja afinidade de matéria ou estejam habilitados legalmen te para o seu exercício.
 
 **§ 19** - O número máximo obrigatório de aulas do profes - sor em sua cadeira sera de nove (9) semanais, pagas as excedentes de acôrdo com a proporção acima especificada.
 
@@ -79,11 +79,11 @@ d) curso de nível colegial (29 cíclo médio), distribuído em três séries, q
 
 #>>¿7 - 5 - do catedrático, vigorante nos Colégios Estaduais ou no próprio cřuso superior do I.S. E. M., conforme o nível das mesmas.
 
-**§ 39** - Os proventos de técnicos especializados que venham a ser contratados para a Escola de Música Antenor Navarro, terão fixação vari- ável, de acôrdo com as características e montante das obrigações que lhes se - jam inerentes, não prevalecendo as limitações padronizadas.
+**§ 39** - Os proventos de técnicos especializados que venham a ser contratados para a Escola de Música Antenor Navarro, terão fixação variável, de acôrdo com as características e montante das obrigações que lhes se - jam inerentes, não prevalecendo as limitações padronizadas.
 
 **Art. 11** - Para atender às despesas decorrentes desta Lei , sejam relativas aos cargos criados, professores contratados ou técnicos especi alizados, bem como equipamento e obras, fica o Govêrno do Estado autorizado a abrir os créditos necessários, até o limite de quinze milhões de cruzeiros ... (Cr$ 15.000. 000, 00, os quais reforçarão as verbas orçamentárias próprias à Divisão de Educação Artística.
 
-**Art. 12** - Fica elevado para o Nível F-26, o cargo de Dire- tor da Divisão de Educação Artística.
+**Art. 12** - Fica elevado para o Nível F-26, o cargo de Diretor da Divisão de Educação Artística.
 
 **Art. 13** - Os alunos que iniciaram o antigo curso do Conser vatório de Canto Orfeônico poderão concluí-lo segundo as normas anteriores ou pelas que vierem a ser estipuladas, mediante adaptação.
 

@@ -29,15 +29,15 @@ RESOLUÇÃO LEGISLATIVA
 
 **Art. 2º** - Os valores dos Cargos Comissionados, das Funções Gratificadas, da Gratificação de Representação do Motorista do Presidente e do pessoal de comunicação credenciado de que trata a Resolução Legislativa nº 184/92, são fixados de acordo com as Tabelas II, III e IV, anexas.
 
-**Art. 3º** - Os vencimentos do Diretor Geral, do Procurador Geral, do Assessor Chefe e do Sub-Diretor Geral, serão calculados de acordo com a Instrução normati-va nº 018/93-CSP/SEAD, conforme estabelece a Lei nº 2083/91. Proibida a vinculação com outros cargos.
+**Art. 3º** - Os vencimentos do Diretor Geral, do Procurador Geral, do Assessor Chefe e do Sub-Diretor Geral, serão calculados de acordo com a Instrução normativa nº 018/93-CSP/SEAD, conforme estabelece a Lei nº 2083/91. Proibida a vinculação com outros cargos.
 
 **Art. 4º** - Os cargos Comissionados de Assistente Militar e Assistente Militar Adjunto, ficam transformados em Gratificação de Representação com os valores constantes da Tabela IV, anexa.
 
-**Art. 5º** - Ficam criados dez (10) GPL-4, para atender as seguintes neces-sidades: - Plenário ( 02 ), Serviço de Taquigrafia ( 02 ), Departamento de Pessoal ( 02 ), Departamento de Apoio Legislativo ( 02 ) e Departamento de Cerimonial (02).
+**Art. 5º** - Ficam criados dez (10) GPL-4, para atender as seguintes necessidades: - Plenário ( 02 ), Serviço de Taquigrafia ( 02 ), Departamento de Pessoal ( 02 ), Departamento de Apoio Legislativo ( 02 ) e Departamento de Cerimonial (02).
 
-**Art. 6º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Es-tado do Amazonas.
+**Art. 6º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
 
-**Art. 7º** - Revogado o disposto no artigo 3º e 10, da Resolução Legislativa na 200/93, alterado pelo artigo 1º da Resolução Legislativa nº 202/93 e parágrafo úni-co do artigo 3º da Resolução Legislativa na 203/93, esta Resolução Legislativa, en-trará em vigor na data de sua publicação, com efeitos financeiros retroativos a 1º de outubro de 1993.
+**Art. 7º** - Revogado o disposto no artigo 3º e 10, da Resolução Legislativa na 200/93, alterado pelo artigo 1º da Resolução Legislativa nº 202/93 e parágrafo único do artigo 3º da Resolução Legislativa na 203/93, esta Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros retroativos a 1º de outubro de 1993.
 
 TABELA I
 

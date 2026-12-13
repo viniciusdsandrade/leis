@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7693"
 data: 2015-04-20
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A COLÔNIA DE PESCADORES Z&#8211;25, LOCALIZADA NO MUNICÍPIO DE PORTO DE PEDRAS - AL"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A COLÔNIA DE PESCADORES Z–25, LOCALIZADA NO MUNICÍPIO DE PORTO DE PEDRAS - AL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/130"

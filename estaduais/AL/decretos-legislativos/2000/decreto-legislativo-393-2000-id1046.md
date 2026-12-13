@@ -23,4 +23,4 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 19** - Ficam aprovadas as Contas da Assembléia Legislativa do Estado de Alagoas relativas ao exercício financeiro de 1998.
 
-**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Ma- ceió, 27 de novembro de 2000. Deputada ZIANE COSTA Presidente Luiz Henrique Amorim Rocha Diretor Geral
+**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 27 de novembro de 2000. Deputada ZIANE COSTA Presidente Luiz Henrique Amorim Rocha Diretor Geral

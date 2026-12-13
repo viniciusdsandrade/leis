@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.453 , de 06 de setembro de 19 91
 
-Reconhece de Utilidade Pública a As- sociação de Desenvolvimento Comuni- tário são Sebastião, em Riacho dos Cavalos e dá outras providências.
+Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário são Sebastião, em Riacho dos Cavalos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a As- sociação de Desenvolvimento Comunitário São Sebastião, com sede no Mu nicípio de Riacho dos Cavalos, Comarca de Catolé do Rocha, neste Esta do.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação de Desenvolvimento Comunitário São Sebastião, com sede no Mu nicípio de Riacho dos Cavalos, Comarca de Catolé do Rocha, neste Esta do.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publi cação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de setembro de 1991; 1030 da Proclamação da República •
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de setembro de 1991; 1030 da Proclamação da República •
 
 .1.2.:.Ji?.-- C1 CE RO DE Governador em exercício
 

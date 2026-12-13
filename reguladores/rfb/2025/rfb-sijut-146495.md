@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146495
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146495/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146495"
-sha256_texto: "f345f7d03e893f29f3987dd0b2b4491ff002554803a3945fbc30773e470b37a7"
+sha256_texto: "1c7b5dbbaece282823ba40d383265daf6f3b9f114faba9078ed3d1d2319a67ab"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 176, de 12 de setembro de 2025
@@ -97,7 +97,7 @@ I - os rendimentos do trabalho assalariado, pagos ou creditados por pessoas fís
 
 II - os demais rendimentos percebidos por pessoas físicas, que não estejam sujeitos à tributação exclusiva na fonte, pagos ou creditados por pessoas jurídicas.
 
-**§ 1º** O imposto a que se refere este artigo será retido por ocasião de cada pagamento ou crédito e, se houver mais de um pagamento ou crédito, pela mesma fonte pagadora, aplicar- se-á a alíquota correspondente à soma dos rendimentos pagos ou creditados à pessoa física no mês, a qualquer título. (grifos não constam do original)
+**§ 1º** O imposto a que se refere este artigo será retido por ocasião de cada pagamento ou crédito e, se houver mais de um pagamento ou crédito, pela mesma fonte pagadora, aplicar-se-á a alíquota correspondente à soma dos rendimentos pagos ou creditados à pessoa física no mês, a qualquer título. (grifos não constam do original)
 
 22. O art. 7º, caput, inciso II, da Lei nº 7.713, de 22 de dezembro de 1988, é o fundamento legal do art. 685 do RIR/2018, transladado logo a seguir:
 
@@ -213,7 +213,7 @@ Vide item 23 desta Solução.
 
 trabalho não assalariado, não isento pelo referido imposto e sujeito, portanto, à incidência do IRRF, o qual deverá ser retido e recolhido pela fonte pagadora. 27. Com relação às indicações das Soluções de Consulta Cosit n os 84, de 2 de abril de 2014, e 63, de 19 de dezembro de 2002, como dispositivos da legislação tributária que ensejaram a consulta, convém copiar suas ementas: Solução de Consulta Cosit nº 84, de 2014 ASSUNTO: Imposto sobre a Renda de Pessoa Física – IRPF.
 
-EMENTA: IRPF. Auxílio-moradia. Natureza Tributária. Desde que o beneficiário comprove à pessoa jurídica de direito público o valor das despesas, mediante apresentação do contrato de locação, quando for o caso, ou recibo comprovando os pagamentos realizados, não integra a remuneração o valor recebido a título de auxílio- moradia, em substituição ao direito de uso de imóvel funcional, não se sujeitando à incidência do imposto de renda, na fonte ou na declaração de ajuste. A fonte pagadora é a responsável pela retenção e recolhimento do imposto de renda na fonte incidente sobre os rendimentos pagos a título de auxílio-moradia quando caracterizados como rendimentos tributáveis. Independente da fonte pagadora efetuar a retenção do imposto de renda, deve o beneficiário incluir os rendimentos em sua declaração de ajuste anual relativa ao ano-base
+EMENTA: IRPF. Auxílio-moradia. Natureza Tributária. Desde que o beneficiário comprove à pessoa jurídica de direito público o valor das despesas, mediante apresentação do contrato de locação, quando for o caso, ou recibo comprovando os pagamentos realizados, não integra a remuneração o valor recebido a título de auxílio-moradia, em substituição ao direito de uso de imóvel funcional, não se sujeitando à incidência do imposto de renda, na fonte ou na declaração de ajuste. A fonte pagadora é a responsável pela retenção e recolhimento do imposto de renda na fonte incidente sobre os rendimentos pagos a título de auxílio-moradia quando caracterizados como rendimentos tributáveis. Independente da fonte pagadora efetuar a retenção do imposto de renda, deve o beneficiário incluir os rendimentos em sua declaração de ajuste anual relativa ao ano-base
 
 correspondente.
 

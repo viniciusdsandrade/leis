@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica concedido o título de Cidadão Paraibe no ao Irmão Pedro Augusto Porto Caminha.
 
-**Art. 22** - Esta Lei entrard em vigor na data de 8 0a publicação, retogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1972; 84° de Proclamação da Repúbli- ca. Синие А
+**Art. 22** - Esta Lei entrard em vigor na data de 8 0a publicação, retogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de dezembro de 1972; 84° de Proclamação da República. Синие А
 
 • 0 C F. O0R GOY L. IL PƯẼ: ! / 19.72 Em 2

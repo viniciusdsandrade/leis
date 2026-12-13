@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a conceder um auxílio de um milhão de cruzeiros (Cr$ 1.000.000) pa ra ajudar às comemorações do cincoentenário da Diocese da cidade de Cajazeiras, no dia 5 de agosto do corrente ano.
 
-Art. 2% - O Poder Executivo fica igualmente, auto- rizado a abrir crédito especial da importância constante do arti go anterior, para dar comprimento a esta Lei.
+Art. 2% - O Poder Executivo fica igualmente, autorizado a abrir crédito especial da importância constante do arti go anterior, para dar comprimento a esta Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de julho de 1965; ano 77% da Proclamação da Repúbli ca.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17941"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17941/17941_texto_integral.pdf"
 sha256_fonte: "8020438cd86c867b74c318596c25df09f912c582329daef98a54a3ebe38ae419"
-sha256_texto: "2d0914f9d44316fe289cd8312fef359c5eec7f82e440d258c027ec11b86a55c9"
+sha256_texto: "cf01b618a68d16b39de419676687d1836c856685cb432a8093eda4a86800c644"
 baixado_em: "2026-10-30"
 ---
 
@@ -51,7 +51,7 @@ Instituto de Previdência dos Municipiários de Campinas CZ$ 148.397.600 Serviç
 
 TOTAL GERAL DA DESPESA CZ$ 2.816.422.581 CZ$ 8.734.895.635 CZ$ 1,00 2. Funções de Governo 2.1. Administração Direta
 
-Legislativa CZ$ 38.500.000 Administração e Planejamento CZ$ 2.713.053.589 Agricultura CZ$ 50.000 Comunicação CZ$ 9.150.000 Defesa Nacional e Segurança Pú- blica CZ$ 39.014.200 Educação e Cultura CZ$ 1.273.012.009 Habitação e Urbanismo CZ$ 1.350.099.868 Indústria, Comércio e Serviços CZ$ 22.462.147 Saúde e Saneamento CZ$ 747.750.235 Assistência e Previdência CZ$ 997.530.482 Transporte CZ$ 1.023.668.992 CZ$ 420.604.113
+Legislativa CZ$ 38.500.000 Administração e Planejamento CZ$ 2.713.053.589 Agricultura CZ$ 50.000 Comunicação CZ$ 9.150.000 Defesa Nacional e Segurança Pública CZ$ 39.014.200 Educação e Cultura CZ$ 1.273.012.009 Habitação e Urbanismo CZ$ 1.350.099.868 Indústria, Comércio e Serviços CZ$ 22.462.147 Saúde e Saneamento CZ$ 747.750.235 Assistência e Previdência CZ$ 997.530.482 Transporte CZ$ 1.023.668.992 CZ$ 420.604.113
 
 2.2. Administração Indireta (Receitas Próprias)
 
@@ -119,7 +119,7 @@ CÓDIGO ESPECIFICAÇÃO DESDOBRAMENTO FONTE CATEGORIA ECONÔMICA
 
 1120.00.00 TAXAS 304.000.000
 
-1121.00.00 TAXAS PELO EXERCÍCIO DO PODER DE POLÍCIA 120.000.000 1121.01.00 Licença para Instalação e Funcionamento 58.900.000 1121.02.00 Licença para Funcionamento em Horário Extra- ordinário 8.550.000 1121.03.00 Licença para Publicidade 3.850.000 1121.04.00 Licença para Execução de Obras Particulares 48.700.000
+1121.00.00 TAXAS PELO EXERCÍCIO DO PODER DE POLÍCIA 120.000.000 1121.01.00 Licença para Instalação e Funcionamento 58.900.000 1121.02.00 Licença para Funcionamento em Horário Extraordinário 8.550.000 1121.03.00 Licença para Publicidade 3.850.000 1121.04.00 Licença para Execução de Obras Particulares 48.700.000
 
 1122.00.00 TAXAS PELA PRESTAÇÃO DE SERVIÇOS 184.000.000 1122.01.00 Serviços Urbanos 183.600.000 1122.02.00 Pavimentação e Serviços Preparatórios 400.000
 
@@ -345,7 +345,7 @@ CÓDIGO DISCRIMINAÇÃO REALIZADA FIXADA PREVISTA 1986 1987 1988
 
 3.1.0.0 DESPESAS DE CUSTEIO 730.754.207 1.060.597.297 5.180.732.023 3.1.1.0 Pessoal e Encargos 495.806.666 710.958.088 3.717.495.122 3.1.2.0 Material de Consumo 83.443.815 140.146.016 475.620.221 3.1.3.0 Serviços de Terceiros e Encargos 150.937.507 201.219.413 961.116.676 3.1.3.1 Remuneração de Serviços Pessoais 4.360.341 7.870.359 13.874.286 3.1.3.2 Outros Serviços e Encargos 146.577.165 193.349.054 947.242.390 3.1.9.0 Diversas Despesas de Custeio 566.219 8.273.780 26.500.000
 
-3.2.0.0 TRANSFERÊNCIAS CORRENTES 168.139.106 240.987.951 1.020.232.708 3.2.1.0 Transferências Intragovernamentais 474.821 488.400 22.321.640 3.2.3.0 Transferência a Instituições Privadas 6.086.751 7.697.011 32.977.580 3.2.5.0 Transferências a Pessoas 60.088.547 90.002.540 478.733.488 3.2.6.0 Encargos da Dívida Interna 88.752.982 61.100.000 183.000.000 3.2.7.0 Encargos da Dívida Externa 40.000.000 224.200.000 3.2.8.0 Contribuição para Formação do Patri- mônio do Servidor Público - PASEP 12.736.005 41.700.000 79.000.000 3.2.9.2 Despesas de Exercícios Anteriores
+3.2.0.0 TRANSFERÊNCIAS CORRENTES 168.139.106 240.987.951 1.020.232.708 3.2.1.0 Transferências Intragovernamentais 474.821 488.400 22.321.640 3.2.3.0 Transferência a Instituições Privadas 6.086.751 7.697.011 32.977.580 3.2.5.0 Transferências a Pessoas 60.088.547 90.002.540 478.733.488 3.2.6.0 Encargos da Dívida Interna 88.752.982 61.100.000 183.000.000 3.2.7.0 Encargos da Dívida Externa 40.000.000 224.200.000 3.2.8.0 Contribuição para Formação do Patrimônio do Servidor Público - PASEP 12.736.005 41.700.000 79.000.000 3.2.9.2 Despesas de Exercícios Anteriores
 
 4.0.0.0 DESPESAS DE CAPITAL 417.363.815 503.200.622 2.113.326.791
 

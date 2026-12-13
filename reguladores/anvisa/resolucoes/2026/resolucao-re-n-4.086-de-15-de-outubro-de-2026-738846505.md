@@ -117,13 +117,13 @@ Cáteter de infusão com válvula Cragg McNamara
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Insyte Autoguard
+BD Insyte™ Autoguard™
 
 25000.006104/98-91 / 10033430186
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1025287266
 
-BD Insyte Autoguard BC
+BD Insyte™ Autoguard™ BC
 
 25351.519555/2022-95 / 10033439104
 
@@ -169,7 +169,7 @@ EQUIPAMENTO PARA ULTRASONOGRAFIA DOPPLER TRANSCRANIANO DIGITAL DIGI-LITE
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Tria Stent ureteral
+Tria™ Stent ureteral
 
 25351.223607/2020-69 / 10341350984
 

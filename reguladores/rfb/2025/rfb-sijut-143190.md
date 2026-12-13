@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143190
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143190/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143190"
-sha256_texto: "9fe6f59e1dbf705b3afd02d183a1e9f46f03743b985f70b650acca649e2899fa"
+sha256_texto: "3caf5609485c37eedc7476afe8853e2b1223402b1a3094fe62bc79d4a01c95af"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 24, de 27 de fevereiro de 2025
@@ -141,7 +141,7 @@ II - consideram-se salários o valor da base de cálculo da contribuição previ
 
 art. 18, § 26)
 
-**§ 4º** Na hipótese de a ME ou EPP ter menos de 13 (treze) meses de atividade, adotar- se-ão, para a determinação da folha de salários anualizada, incluídos encargos, os mesmos critérios para a determinação da receita bruta total acumulada, estabelecidos no art. 22, no que couber. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º) (Redação dada pelo(a) Resolução CGSN nº 142, de 21 de agosto de 2018)
+**§ 4º** Na hipótese de a ME ou EPP ter menos de 13 (treze) meses de atividade, adotar-se-ão, para a determinação da folha de salários anualizada, incluídos encargos, os mesmos critérios para a determinação da receita bruta total acumulada, estabelecidos no art. 22, no que couber. (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º) (Redação dada pelo(a) Resolução CGSN nº 142, de 21 de agosto de 2018)
 
 **§ 5º** Para fins de determinação do fator “r”, considera-se: (Lei Complementar nº 123, de 2006, art. 2º, inciso I e § 6º)
 

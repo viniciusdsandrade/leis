@@ -27,6 +27,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 Art. 56-A.
 
-**§ 3°.** Consideram-se, para efeito desta Lei, todos os profissionais de saúde de niveis auxiliar, técnico e superior, com profissões e conselhos profissionais devidamente regu- lamentados por Lei FederaliẠạỊ
+**§ 3°.** Consideram-se, para efeito desta Lei, todos os profissionais de saúde de niveis auxiliar, técnico e superior, com profissões e conselhos profissionais devidamente regulamentados por Lei FederaliẠạỊ
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 5 de novembro de 2018. Deputado MAURÃO DE CARVALHO Presidente - ALE/RO DEPUTADOS Major Amarante 390 Arigolândia Porto Velho|RO. Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br ESTADUAIS Unidos com o Povo Assembleia Legislativa de Rondônia

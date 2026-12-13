@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.305 , de 20 de abril de 1965 Subvenciona a Associação Rural de Cuité e dá outras providênci- as.
+LEI N.° 3.305 , de 20 de abril de 1965 Subvenciona a Associação Rural de Cuité e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica ainda autorizado o Chefe do Poder Executi vo a abrir o crédito necessário ao cumprimento da presente Lei no corrente exercício, constando do Orçamento do Estado dos anos subsequentes.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 20 de abril de 1965; ano 779 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 20 de abril de 1965; ano 779 da Proclamação da República.
 
 PUBLICADO NO DOR DESTA DATI 1 1765 Ema 411.

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a conceder , à Casa do Estudante de Campina Grande, a subvenção anual de Cr$ 1.200000, 00 (hum milhão e duzentos mil cruzeiros), a ser paga em parcelas mensais de .... Cr$ 100. 000, 00 (cem mil cruzeiros).
 
-**Art. 2º** - É, também, autorizado o Chefe do Poder Executi vo a abrir crédito especial na importância acima referida, para atender ao dis- posto no artigo precedente.
+**Art. 2º** - É, também, autorizado o Chefe do Poder Executi vo a abrir crédito especial na importância acima referida, para atender ao disposto no artigo precedente.
 
 **Art. 3º** - A presente Lei entrará em vigor a partir de 19 de janeiro de 1964, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de de 1964; 76° da Proclamação da República. março
 

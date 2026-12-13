@@ -46,7 +46,7 @@ Afonso Bandeira Florence
 
 Secretário da Casa Civil
 
-​
+
 
 **Casa Civil | Estado da Bahia**
 

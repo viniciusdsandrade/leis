@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002664
 
-Divulga relacao das instituicoes finan- ceiras pertencentes aos grupos "A" e "B", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista.
+Divulga relacao das instituicoes financeiras pertencentes aos grupos "A" e "B", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista.
 
-Tendo em conta a edicao da Circular n. 2.700, de 28.06.96, que trata do recolhimento compulsorio e do encaixe obriga- torio sobre recursos a vista, divulgamos, em anexo, as relacoes dis- criminando a composicao de cada grupo, conforme estabelecido no para- grafo unico do artigo 3. da mencionada Circular.
+Tendo em conta a edicao da Circular n. 2.700, de 28.06.96, que trata do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista, divulgamos, em anexo, as relacoes discriminando a composicao de cada grupo, conforme estabelecido no paragrafo unico do artigo 3. da mencionada Circular.
 
 Brasilia, 28 de junho de 1996
 

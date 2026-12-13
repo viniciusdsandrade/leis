@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14497"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1973/14497/14497_texto_integral.pdf"
 sha256_fonte: "8e097d222037bdeb9179faa21c9bfa30a3a494baf752dc18139dda841007a054"
-sha256_texto: "f22c222d9ff1ab6bc45b4b3897ef5714090fd40c4da3e06625a0e0e42c8ae2eb"
+sha256_texto: "1fc72d5a315fa22dac3923cf18661071252c335f24c4b110a90620be38de5015"
 baixado_em: "2026-10-30"
 ---
 
@@ -147,7 +147,7 @@ II – do resultado econômico da exploração do imóvel;
 
 III – do cumprimento de quaisquer exigências legais regulamentares ou administrativas, relativas ao imóvel.
 
-**Art. 17** – Exclui-se da incidência deste imposto os imóveis que comprovadamente sejam utilizados em exploração agrícola, pecuária, extrativa vegetal ou agro- industrial e que possuam a área superior a 1 (um) hectare, independentemente de sua localização.
+**Art. 17** – Exclui-se da incidência deste imposto os imóveis que comprovadamente sejam utilizados em exploração agrícola, pecuária, extrativa vegetal ou agro-industrial e que possuam a área superior a 1 (um) hectare, independentemente de sua localização.
 
 **Art. 18** – Considera-se ocorrido o fato gerador, para todos os efeitos legais, o dia 1° de janeiro de cada ano.
 
@@ -591,7 +591,7 @@ Parágrafo 1° - Antes da expedição do “habite-se”, os contribuintes dever
 
 Parágrafo 2° - Caso e constate que o imposto recolhido não atinge o mínimo fixado na pauta referida no parágrafo anterior, será obrigado o contribuinte a
 
-recolher a diferença que se apurar, sem o que, não lhe será fornecido o “habite- se”.
+recolher a diferença que se apurar, sem o que, não lhe será fornecido o “habite-se”.
 
 **Art. 69** – Quando o contribuinte pretender provar, com documentação hábil, a critério da Fazenda Municipal, a inexistência de resultado econômico, por não ter prestado serviços tributáveis pelo Município, deverá apresentar o competente documento de arrecadação , mensalmente, no prazo previsto no artigo 64 desta Lei, para controle do órgão fiscalizador.
 
@@ -857,7 +857,7 @@ CÁLCULO
 
 ESPÉCIE DE PUBLICIDADE Alíquota sobre o salário mínimo PERIODO DE VALIDADE diário mensal anual 1 – Publicidade relativa á atividade exercida no local, afixada parte externa de estabelecimento industriais, comerciais, agro-pecuários, de prestação de serviços e outros. Por - - 0,5 publicidade .....................
 
-2 – Publicidade de terceiros, afixada na parte externa ou interna de estabelecimento industrial, comerciais, agro- pecuários, de prestação de serviços e outros – Por anunciantes, por - - 1,0 estabelecimento ................... .
+2 – Publicidade de terceiros, afixada na parte externa ou interna de estabelecimento industrial, comerciais, agropecuários, de prestação de serviços e outros – Por anunciantes, por - - 1,0 estabelecimento ................... .
 
 3 – Publicidade:
 
@@ -1775,7 +1775,7 @@ DAS INTIMAÇÕES, NOTIFICAÇÕES E PRAZOS
 
 **Art. 251** – As notificações far-se-ão:
 
-I – pelo autor do procedimento ou por agente do órgão preparador, pessoalmente ao sujeito passivo ou a seu representante ou preposto, mediante entrega, contra- recibo, de cópia do auto de infração.
+I – pelo autor do procedimento ou por agente do órgão preparador, pessoalmente ao sujeito passivo ou a seu representante ou preposto, mediante entrega, contra-recibo, de cópia do auto de infração.
 
 II – sob registro postal, acompanhada de cópia do auto;
 
@@ -1915,7 +1915,7 @@ VI – o parcelamento será requerido através de petição, ou preenchimento de
 
 **Art. 272** – Continuam em vigor as leis n.°s 3857 de 27 de maio de 1970. 3891 de 4 de setembro de 1970, - 4319 de 19 e setembro de 1972.
 
-**Art. 273** – Esta lei entrará em vigor a partir de 1° de janeiro de 1974, revogando- se as disposições em contrário, especialmente as leis n.°s 4222 de 18 de dezembro de 1972, 3838 de 30 de dezembro de 1969 e os diplomas legais posteriores que a alterarem.
+**Art. 273** – Esta lei entrará em vigor a partir de 1° de janeiro de 1974, revogando-se as disposições em contrário, especialmente as leis n.°s 4222 de 18 de dezembro de 1972, 3838 de 30 de dezembro de 1969 e os diplomas legais posteriores que a alterarem.
 
 Paço Municipal de Campinas, aos 28 de dezembro de 1973.
 

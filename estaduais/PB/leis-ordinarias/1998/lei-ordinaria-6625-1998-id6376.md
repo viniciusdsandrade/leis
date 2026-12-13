@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 6.625 , DE 17 DE junho 1998
 
-Reconhece de Utilidade Pública, à Associação dos Mo- radores de Canafistula - AMOC e dá outras providências.
+Reconhece de Utilidade Pública, à Associação dos Moradores de Canafistula - AMOC e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

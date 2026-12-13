@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 25 12 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA ISI NA 1.787, DE 23 DE DEZEMBRO DE 89570ão Pessoa, Ph Concede vantanges a do Estado e de outras providências,
 
-O Presidente da Assembléia faz saber que o Poder legislati- vo do Estado decreta e promulga a seguinte leis
+O Presidente da Assembléia faz saber que o Poder legislativo do Estado decreta e promulga a seguinte leis
 
 **Art. 18** - Os funcionários que tenham desempenhado, correte mente, as funções do cargo de Guarda Fiscal ou de Agente Fiscal • que se acham prejudicados em seus vencimentos em virtude de jantar; perdi do o direito à percepção de cotas ou percentagens de arrecadação por estarem exercendo outros cargos do Quadro Permanente do Estado, pasas rão a fazer jús às referidas cotas nas nesnas condições e vantages des demala servidores do fisco, se na data da publicação desta lei estiva rem servindo na pasta arrecadadora, ou seja na Secretaria das Finanças,
 

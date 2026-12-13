@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; PROC. Nº   0895/21\r\n
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44396"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44396/958_-_r0895-21_-_documentos_que_os_projetos_de_lei_de_denoninacao_de_log....docx"
 sha256_fonte: "62354bedda684008b6d7e980af8357f34227effa9acd3206c4d75506d2459506"
-sha256_texto: "41ee9180118235e41531a7eb3ddfbe73dc0e119447931b16df73c9661e17e505"
+sha256_texto: "db6e98596f0b82c6227a2136c313424f8c3995fa3203b8e4c7057e16af7eb2f4"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 958, de 04 de outubro de 2022
 
-LEI COMPLEMENTAR Nº 958, DE 4 DE OUTUBRO DE 2022.
+**LEI COMPLEMENTAR Nº 958, DE 4 DE OUTUBRO DE 2022.**
 
-Altera o caput do art. 5º e o caput do art. 9º; inclui incs. I e II e parágrafo único no art. 5º, incs. I a XX no art. 9º, art. 12-A e art. 12-B; e revoga o art. 7º, todos na Lei Complementar nº 320, de 2 de maio de 1994, e alterações posteriores, definindo os documentos que os projetos de lei de denoninação de logradouros devem conter, ampliando e definindo as categorias passíveis de serem utilizadas para a denominação, dispondo sobre monumentos e espaços no interior de logradouros e excluindo a necessidade de apresentação de manifestação favorável da comunidade em caso de denominação de logradouro não cadastrado.
+**Altera o *caput* do art. 5º e o *caput* do art. 9º; inclui incs. I e II e parágrafo único no art. 5º, incs. I a XX no art. 9º, art. 12-A e art. 12-B; e revoga o art. 7º, todos na Lei Complementar nº 320, de 2 de maio de 1994, e alterações posteriores, definindo os documentos que os projetos de lei de denoninação de logradouros devem conter, ampliando e definindo as categorias passíveis de serem utilizadas para a denominação, dispondo sobre monumentos e espaços no interior de logradouros e excluindo a necessidade de apresentação de manifestação favorável da comunidade em caso de denominação de logradouro não cadastrado.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** Fica alterado o caput e ficam incluídos incs. I e II e parágrafo único no art. 5º da Lei Complementar nº 320, de 2 de maio de 1994, e alterações posteriores, conforme segue:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica alterado o *caput* e ficam incluídos incs. I e II e parágrafo único no art. 5º da Lei Complementar nº 320, de 2 de maio de 1994, e alterações posteriores, conforme segue:
 
 “Art. 5º Os projetos de lei de denominação de logradouros públicos de que trata esta Lei Complementar, quando de sua apresentação, deverão conter os seguintes documentos de identificação:
 
@@ -33,7 +35,7 @@ II – informações cadastrais do logradouro.
 
 **Parágrafo único.** O croqui que acompanha a lei de denominação deve ser elaborado em planta padrão e as informações cadastrais do logradouro serão fornecidos pela Secretaria Municipal do Meio Ambiente, Urbanismo e Sustentabilidade (Smamus).” (NR)
 
-**Art. 2º** Fica alterado o caput e ficam incluídos incs. I a XX no art. 9º da Lei Complementar nº 320, de 1994, e alterações posteriores, conforme segue:
+**Art. 2º** Fica alterado o *caput* e ficam incluídos incs. I a XX no art. 9º da Lei Complementar nº 320, de 1994, e alterações posteriores, conforme segue:
 
 “Art. 9º As denominações de logradouros e equipamentos públicos serão objeto de lei de iniciativa do prefeito municipal ou dos vereadores, utilizando-se as seguintes categorias para os logradouros:
 
@@ -127,7 +129,7 @@ XX – via de acesso o logradouro de caráter coletor, ou seja, caracterizado po
 
 XXI – via de tráfego compartilhada o logradouro público com caracerísticas infraestruturais e paisagísticas próprias de espaços abertos de uso de pedestres e tráfego veicular.
 
-**Parágrafo único.** Os acessos referidos no inc. I do caput deste artigo, mediante análise, poderão ser considerados de uso público.”
+**Parágrafo único.** Os acessos referidos no inc. I do *caput* deste artigo, mediante análise, poderão ser considerados de uso público.”
 
 **Art. 5º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
@@ -135,9 +137,13 @@ XXI – via de tráfego compartilhada o logradouro público com caracerísticas 
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4 de outubro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Cristiane da Costa Nery, Procuradora-Geral do Município, em exercício.
+Cristiane da Costa Nery,
+
+Procuradora-Geral do Município, em exercício.
 

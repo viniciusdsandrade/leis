@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12715"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12715/12715_texto_integral.pdf"
 sha256_fonte: "7c1c351a5bb7d4194f8068c2a0826116ec6324f1d1d991bd9218e95aa2097037"
-sha256_texto: "8d46d7e3705759e9d55a230bae89000eace350f361674af635cf2f7a150412b8"
+sha256_texto: "9093b89df738924f79510b7bc4dbf11ed7e65d6bd9b4606a56e4347f95494a58"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA MARIA CRISTINA DE LIMA TAVARES CORREIA” VIAS PÚBLICAS DO MUNI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Maria Cristina de Lima Tavares Correia” as Ruas H da Vila Palmeiras e D da Vila Palmeiras – Continuação, início na Avenida O da Vila Palmeiras e término na Rua J da Vila Palmeiras – Continuação.
+**Artigo 1º** - Fica denominada “Rua Maria Cristina de Lima Tavares Correia” as Ruas H da Vila Palmeiras e D da Vila Palmeiras – Continuação, início na Avenida O da Vila Palmeiras e término na Rua J da Vila Palmeiras – Continuação.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 22 de Julho de 1992
 

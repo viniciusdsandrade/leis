@@ -151,7 +151,7 @@ Parágrafo Único - Os órgãos da administração direta e indireta do
 
 Estado de Roraima, as empresas e as entidades com representantes no CMCT obrigam- -se aos termos do "caput" deste artigo e para os efeitos legais receberão comuni cado atestando a ausência.
 
-Aít» 11 - Os Conselheiros não auferirão compensação pecuniária regu- lar por sua participação no CMCT, mas terão direito ao pagamento de diárias quan- do da necessidade de se ausentarem da sede a serviço do mesmo.
+Aít» 11 - Os Conselheiros não auferirão compensação pecuniária regular por sua participação no CMCT, mas terão direito ao pagamento de diárias quando da necessidade de se ausentarem da sede a serviço do mesmo.
 
 Parágrafo Único - As diárias dos Conselheiros serão fixadas com
 

@@ -27,7 +27,7 @@ Parágrafo Único - Os limites do Município de são Domingos de Cabaceiras são
 
 I - Ao Norte e Leste: com o Município de Cabaceiras começa na foz do Riacho Macambira no Riacho Algodoais, segue por este riacho à jusante até o cruzamento da estrada Cabaceiras/R ia- cho Fundo, segue por esta estrada até confrontar o Rio Paraíba.
 
-II- Ao Sul: com o Município de Barra de são Miguel :c~ meça na confrontação da estrada Cabaceiras/R iacho Fundo, no Rio Paraíba, segue por este rio à montante até a foz do Riacho Bolão, segue por este riacho à montante até a foz do Riacho Doce, dai vai por linha reta até a foz do Riacho do Boi no Rio ParaÍba;ain- da ao Sul, com o Município de são João do Cariri, começa na foz do Riacho do Boi no Rio Paraíba, vai por uma linha reta a foz do Riacho Cachoeirinha no Riacho Salgadinho.
+II- Ao Sul: com o Município de Barra de são Miguel :c~ meça na confrontação da estrada Cabaceiras/R iacho Fundo, no Rio Paraíba, segue por este rio à montante até a foz do Riacho Bolão, segue por este riacho à montante até a foz do Riacho Doce, dai vai por linha reta até a foz do Riacho do Boi no Rio ParaÍba;ainda ao Sul, com o Município de são João do Cariri, começa na foz do Riacho do Boi no Rio Paraíba, vai por uma linha reta a foz do Riacho Cachoeirinha no Riacho Salgadinho.
 
 IV- A Oeste: com o Município de são João do Cariri ~~ meça na foz do Riacho Cachoeirinha no Riacho Salgadinho, dai p~
 

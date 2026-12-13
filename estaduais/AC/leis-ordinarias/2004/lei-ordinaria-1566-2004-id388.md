@@ -125,7 +125,7 @@ baixado_em: 2026-10-13
 
 **I** – adicional de titulação;
 
-**II** – sexta- parte dos vencimentos;
+**II** – sexta-parte dos vencimentos;
 
 **III** – adicional de nível superior;
 

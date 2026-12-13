@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148201
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148201/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148201"
-sha256_texto: "fd9fadd6bdfd25b7b7fdc092b362bc3bd09ba54b0f6735f89a83f4d0e11e685d"
+sha256_texto: "5c573e531983cd6aa541c97159cb8bcd2909ed72115a8b92b55dc098ece46903"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98385, de 28 de novembro de 2025
@@ -90,7 +90,7 @@ a) As ligas de metais comuns classificam-se como o metal que predomine em peso s
 
 (...)
 
-9. Como a liga em questão tem o níquel como o metal que predomina em peso, mostra- se oportuno analisar o Capítulo 75, integrante da Seção XV da Nomenclatura, que diz respeito ao níquel e suas obras. A posição 75.04 refere-se aos “Pós e escamas, de níquel”. A Nota Legal 8 b) da
+9. Como a liga em questão tem o níquel como o metal que predomina em peso, mostra-se oportuno analisar o Capítulo 75, integrante da Seção XV da Nomenclatura, que diz respeito ao níquel e suas obras. A posição 75.04 refere-se aos “Pós e escamas, de níquel”. A Nota Legal 8 b) da
 
 ##### Seção XV assim define o conceito de pós, no âmbito da mesma Seção:
 

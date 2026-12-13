@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "638"
 data: 2017-06-05
-ementa: "ACRESCENTA O INCISO VI, AO ARTIGO 33 DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 &#8211; REGIMENTO INTERNO. (ATRIBUIÇÃO DAS COMISSÕES)"
+ementa: "ACRESCENTA O INCISO VI, AO ARTIGO 33 DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 – REGIMENTO INTERNO. (ATRIBUIÇÃO DAS COMISSÕES)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 947"
 fonte: "https://sapl.al.am.leg.br/norma/9815"

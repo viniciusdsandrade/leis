@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003164
 
-Divulga procedimentos quanto à presta- ção de informações e ao cálculo da exigibilidade de recolhimento compul- sório e encaixe obrigatório sobre recursos à vista, de que trata a Cir- cular 3.274, de 10 de fevereiro de 2005.
+Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimento compulsório e encaixe obrigatório sobre recursos à vista, de que trata a Circular 3.274, de 10 de fevereiro de 2005.
 
 Tendo em vista o disposto no art. 11 da Circular 3.274, de 2005, esclarecemos que a prestação das informações relativas ao recolhimento compulsório e ao encaixe obrigatório sobre recursos à vista deve ser efetuada por meio da mensagem "RCO0002 - IF informa demonstrativo", do Grupo de Serviços Recolhimento Compulsório (RCO) do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro, utilizando-se os seguintes códigos do Dicionário de Domínios:
 
@@ -54,15 +54,15 @@ n) CodItem 1031 - saldo total da rubrica "4.1.9.10.00-1 Depósitos para Investim
 
 II - adicionalmente aos itens do inciso I desta carta- circular:
 
-a) CodItem 1018 - somatório dos valores com liquidação no dia útil imediatamente seguinte ao acolhimento ou pagamento e que ge- rem tranferências entre contas Reservas Bancárias das instituições financeiras, correspondentes: aos cheques com valor superior ao valor-limite de que trata o inciso I, § 1º, da Carta-Circular 2.883, de 1º de dezembro de 1999, recebidos pela instituição, no dia, das instituições financeiras acolhedoras; aos Documentos de Crédito - DOCs remetidos pela instituição a sistema de liquidação e de compen- sação no dia; e aos bloquetos de cobrança pagos na instituição no dia e remetidos para liquidação;
+a) CodItem 1018 - somatório dos valores com liquidação no dia útil imediatamente seguinte ao acolhimento ou pagamento e que gerem tranferências entre contas Reservas Bancárias das instituições financeiras, correspondentes: aos cheques com valor superior ao valor-limite de que trata o inciso I, § 1º, da Carta-Circular 2.883, de 1º de dezembro de 1999, recebidos pela instituição, no dia, das instituições financeiras acolhedoras; aos Documentos de Crédito - DOCs remetidos pela instituição a sistema de liquidação e de compensação no dia; e aos bloquetos de cobrança pagos na instituição no dia e remetidos para liquidação;
 
-b) CodItem 1019 - somatório dos valores com liquidação no dia útil imediatamente seguinte ao acolhimento ou pagamento e que ge- rem transferências entre contas Reservas Bancárias das intituições financeiras, correspondentes: aos cheques acolhidos no dia, em depó- sito ou para qualquer outra finalidade, sacados contra outras insti- tuições financeiras; aos DOCs recebidos pela instituição, no dia, de sistema de liquidação e de compensação; e aos bloquetos de cobran- ça recebidos pela instituição, no dia, pagos em outras instituições financeiras.
+b) CodItem 1019 - somatório dos valores com liquidação no dia útil imediatamente seguinte ao acolhimento ou pagamento e que gerem transferências entre contas Reservas Bancárias das intituições financeiras, correspondentes: aos cheques acolhidos no dia, em depósito ou para qualquer outra finalidade, sacados contra outras instituições financeiras; aos DOCs recebidos pela instituição, no dia, de sistema de liquidação e de compensação; e aos bloquetos de cobrança recebidos pela instituição, no dia, pagos em outras instituições financeiras.
 
 2. A exigibilidade de recolhimento compulsório e de encaixe obrigatório sobre recursos à vista corresponderá ao resultado do cálculo abaixo:
 
 Somatório VSR diárioajustado E = [( ) - D] x A, onde: n
 
-E = exigibilidade; n = número de dias úteis do período de cálculo; D = dedução estabelecida no art. 4º da Circular 3.274; A = alíquota incidente sobre a base de cálculo, estabele- cida no art. 5º da Circular 3.274;
+E = exigibilidade; n = número de dias úteis do período de cálculo; D = dedução estabelecida no art. 4º da Circular 3.274; A = alíquota incidente sobre a base de cálculo, estabelecida no art. 5º da Circular 3.274;
 
 VSR = VSR + Ajuste, onde: diárioajustado diário
 

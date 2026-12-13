@@ -17,17 +17,17 @@ GOVÊRN O DA PARAIBA
 
 LEI N.º 5. 629 , de 06 de julho de 19 92
 
-Reconhe ce de Utilidad e Pública a Asso- ciação de Amigos e Morador es do Balea- do, com sede e foro na cidade de João Pessoa, neste Estado e dá outras pro- vidência s.
+Reconhe ce de Utilidad e Pública a Associação de Amigos e Morador es do Balea- do, com sede e foro na cidade de João Pessoa, neste Estado e dá outras providência s.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública a As- sociação de Amigos e Morador es do Baleado , com sede e foro na cidade de João Pessoa, no Estado da Paraíba.
+Art. lQ - Fica reconhe cida de Utilidad e Pública a Associação de Amigos e Morador es do Baleado , com sede e foro na cidade de João Pessoa, no Estado da Paraíba.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação .
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação .
 
 Art. 3Q - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de julho de 1992; 104Q da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992; 104Q da Proclama ção da Repúbli ca.
 
 GOVERNADO
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154089
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154089/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154089"
-sha256_texto: "3617fc66e432d20378c8da5e076ec8fef917c07db851b2cd0bac32e36127aa02"
+sha256_texto: "b836602c1f9b2f5a63dbf2d2f8ef894cfc470e48e46f1d334481bea9d319b78f"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -98,7 +98,7 @@ II – contribuições para a Previdência Social da União, dos Estados, do Dis
 
 **§ 6º** Na hipótese do § 5º, o Imposto sobre a Renda Retido na Fonte será considerado antecipação do imposto devido apurado na Declaração de Ajuste Anual.
 
-**§ 7º** Os rendimentos de que trata o caput, recebidos entre 1º de janeiro de 2010 e o dia anterior ao de publicação da Lei resultante da conversão da Medida Provisória no 497, de 27 de julho de 2010, poderão ser tributados na forma deste artigo, devendo ser informados na Declaração de Ajuste Anual referente ao ano- calendário de 2010.
+**§ 7º** Os rendimentos de que trata o caput, recebidos entre 1º de janeiro de 2010 e o dia anterior ao de publicação da Lei resultante da conversão da Medida Provisória no 497, de 27 de julho de 2010, poderão ser tributados na forma deste artigo, devendo ser informados na Declaração de Ajuste Anual referente ao ano-calendário de 2010.
 
 **§ 8º** (VETADO)
 

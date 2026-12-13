@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12835"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12835/12835_texto_integral.pdf"
 sha256_fonte: "030dc88c6ce765dca911a5135c7c9925c83795f15fe8d12c275608291b77ac33"
-sha256_texto: "c1e3ff39dd32ae9ed4961352488772e300478fd85ece6a136830dc09dd599f7c"
+sha256_texto: "d2431a7eae5732d35df33a54a21c08f5973feeef51c2748cafaacd6b549a7a1c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA EDUARDO HENRIQUE” a Rua 12 do Jardim Maracanã e Rua 04 do Jardim Santa Clara, com início na Rua 02 do Jardim Santa Clara e término na Rua 05 do Jardim Maracanã.
+**Artigo 1º** - Fica denominada “RUA EDUARDO HENRIQUE” a Rua 12 do Jardim Maracanã e Rua 04 do Jardim Santa Clara, com início na Rua 02 do Jardim Santa Clara e término na Rua 05 do Jardim Maracanã.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Novembro de 1990
 

@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1696"
 data: 2006-01-16
-ementa: "&#8220;AUTORIZA O PODER EXECUTIVO, EM CONFORMIDADE COM A LEI N. 8.666, DE 22 DE JUNHO DE 1993, A VENDER BENS MÓVEIS DE SUA PROPRIEDADE.&#8221;"
+ementa: "“AUTORIZA O PODER EXECUTIVO, EM CONFORMIDADE COM A LEI N. 8.666, DE 22 DE JUNHO DE 1993, A VENDER BENS MÓVEIS DE SUA PROPRIEDADE.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1895"

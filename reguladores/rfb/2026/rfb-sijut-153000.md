@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153000
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153000/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153000"
-sha256_texto: "f7f62c33fbe6f7720afbaf0f3920b19127ce9dda794bff416dde2dc908e6c64a"
+sha256_texto: "0aab87f41d308c9d97295dd92552701f4151307f9b719cbb3939384b45c46e15"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -113,7 +113,7 @@ ainda, alguns outros, com comprimento indeterminado para serem ajustados no mome
 
 As construções desta posição podem ser equipadas ou não. Contudo, só o equipamento fixo fornecido normalmente com essas construções é admitido, o qual pode englobar, por exemplo, a instalação elétrica (cabos, tomadas de corrente, interruptores, disjuntores, campainhas, etc.), a aparelhagem de aquecimento ou de ar-condicionado (caldeiras, radiadores, aparelhos de ar-condicionado, etc.), o equipamento sanitário (banheiras, duchas, aquecedores de água, etc.) ou de cozinha (pias, coifas aspirantes (exaustores), fogões, etc.), bem como os móveis embutidos ou concebidos para serem embutidos (armários, etc.).
 
-8. Dessa forma, por corresponder perfeitamente ao conceito de “construções pré- fabricadas” definido na Nota 4 do Capítulo 94, bem como as Notas Explicativas da posição 94.06, a mercadoria, por aplicação da RGI 1, classifica-se na posição NCM 94.06, que apresenta o seguinte texto e aberturas em subposições de primeiro nível:
+8. Dessa forma, por corresponder perfeitamente ao conceito de “construções pré-fabricadas” definido na Nota 4 do Capítulo 94, bem como as Notas Explicativas da posição 94.06, a mercadoria, por aplicação da RGI 1, classifica-se na posição NCM 94.06, que apresenta o seguinte texto e aberturas em subposições de primeiro nível:
 
 94.06 Construções pré-fabricadas. 9406.10 - De madeira 9406.10.10 Estufas 9406.10.90 Outras 9406.20.00 - Unidades de construção modulares, de aço 9406.90 - Outras 9406.90.10 Estufas 9406.90.20 Com estrutura de ferro ou aço e paredes exteriores constituídas principalmente dessas matérias
 

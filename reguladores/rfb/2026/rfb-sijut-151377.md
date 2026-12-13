@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151377
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151377/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151377"
-sha256_texto: "1e83b5c8d9acab02ee2d9ebefafd6da9aec5279aa3c4bba75b0a53cdee7947bf"
+sha256_texto: "fce93a7961846af0f9b40ae3d2215eade10165dd98dabec05cdfbae938ecfb8c"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -144,7 +144,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 94.03 Outros móveis e suas partes. 9403.10.00 -Móveis de metal, do tipo utilizado em escritórios 9403.20 - Outros móveis de metal 9403.30.00 -Móveis de madeira, do tipo utilizado em escritórios 9403.40.00 -Móveis de madeira, do tipo utilizado em cozinhas 9403.50.00 -Móveis de madeira, do tipo utilizado em quartos de dormir 9403.60.00 -Outros móveis de madeira 9403.70.00 -Móveis de plástico -Móveis de outras matérias, incluindo o rotim, vime, bambu ou 9403.8 matérias semelhantes: 9403.9 -Partes:
 
-13. Em se tratando de um móvel de metal, no caso ferro, o presente produto classifica- se na subposição 9403.20, uma vez que não é do tipo utilizado em escritórios.
+13. Em se tratando de um móvel de metal, no caso ferro, o presente produto classifica-se na subposição 9403.20, uma vez que não é do tipo utilizado em escritórios.
 
 14. Para a correta determinação de um item dentro de uma subposição nos guiamos pela Regra Geral Complementar do Mercosul nº 1 (RGC/NCM 1) que determina:
 

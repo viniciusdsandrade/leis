@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR VINiC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37334"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37334/37334_texto_integral.pdf"
 sha256_fonte: "13b138d80934934827b156768e12298e64ce51eaa3ad7754ad3cfa61e2c70756"
-sha256_texto: "c0a3b9d980936b83739a51f1535c00ab08be67a9651514c6830e2652d49466c9"
+sha256_texto: "af31830a0809880ae5ad14885f5f4285d2628a560c9c39bfeebaea5c61609f7c"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a Bruna Ellen da Silva Pereira, pelos relevantes serviços esportivos prestados à cidade de Campinas.
 
-**Art. 2º** À homenageada será entregue diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** À homenageada será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

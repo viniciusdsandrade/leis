@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14211"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/14211/14211_texto_integral.pdf"
 sha256_fonte: "c72579359e965aa0304c2a80ee5f7ba07158f692446165e1954d8c48c7a7d867"
-sha256_texto: "8cc89dca34c69d06bcd04dfb95948afb42bdb97c9a8c73c4a5be4ed71a395656"
+sha256_texto: "934547efa5f46f69c9af4f0f5e7ae68d17e73b0385b7a7487cc79c5f8c69bf57"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,15 +39,15 @@ V - Lote 5 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamen
 
 VI - Lote 6 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 5 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 7 da denominada quadra;
 
-VII - Lote 7 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 6 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 8 da denominada
+VII - Lote 7 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 6 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 8 da denominada quadra;
 
 VIII - Lote 8 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 7 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 9 da denominada quadra;
 
 IX - Lote 9 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 8 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 10 da denominada quadra;
 
-X - Lote 10 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 9 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 11 da denominada
+X - Lote 10 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 9 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 11 da denominada quadra;
 
-XI - Lote 11 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 10 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 12 da denominada
+XI - Lote 11 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 10 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 12 da denominada quadra;
 
 XII - Lote 12 da denominada “quadra A”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua Projetada; 25,00m lateralmente à direita, onde confronta com o lote 11 da denominada quadra; 10,00m aos fundos, onde confronta com área de propriedade de Waldomiro Morelli ou sucessores; 25,00m lateralmente à esquerda, onde confronta com o lote 13 da denominada quadra;
 
@@ -55,7 +55,7 @@ XX - Lote 13 da denominada “quadra B”, parte do Sistema de Recreio 2, loteam
 
 XXI - Lote 15 da denominada “quadra B”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 437,48m2 e as seguintes medidas: 13,42m de frente pelo alinhamento da parte da Rua 15 do citado loteamento; 19,55m em curva de concordância entre os alinhamentos da parte da Rua 4 e Rua Projetada do mesmo loteamento; 17,07m lateralmente à direita, onde confronta com o lote 16 da denominada quadra; 15,51m aos fundos, onde confronta com o lote 14 da denominada quadra; 14,24m lateralmente à esquerda, onde confronta com a Rua Projetada;
 
-XXII - Lote 16 da denominada “quadra B”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 290,71m2 e as seguintes medidas: 14,00m de frente pelo alinhamento da parte da Rua 15 do citado loteamento; 24,46m lateralmente à direita, onde confronta com o lote 17 da denominada quadra; 15,83m aos fundos, onde confronta com o lote 14 da denominada quadra; 17,07m lateralmente à esquerda, onde confronta com o lote 15 da denominada
+XXII - Lote 16 da denominada “quadra B”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 290,71m2 e as seguintes medidas: 14,00m de frente pelo alinhamento da parte da Rua 15 do citado loteamento; 24,46m lateralmente à direita, onde confronta com o lote 17 da denominada quadra; 15,83m aos fundos, onde confronta com o lote 14 da denominada quadra; 17,07m lateralmente à esquerda, onde confronta com o lote 15 da denominada quadra;
 
 XXIII - Lote 17 da denominada “quadra B”, parte do Sistema de Recreio 2, loteamento Parque Valença, com área de 271,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da parte da Rua 15 do citado loteamento; 29,74m lateralmente à direita, onde confronta com o lote 18 da denominada quadra; 11,31m aos fundos, onde confronta com o lote 13 da denominada quadra; 24,46m lateralmente à esquerda, onde confronta com o lote 16 da denominada quadra;
 
@@ -71,11 +71,11 @@ I – “Lote 22, localizado na quadra D, loteamento Jardim Recreio Leblon, de p
 
 II - Lote 4, localizado na quadra G, loteamento Jardim Recreio Leblon, de propriedade de Orlando Correia e outros ou sucessores, com área de 260,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do mesmo loteamento; 26,00m lateralmente à direita, onde confronta com o lote 5 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 30 da mesma quadra; 26,00m lateralmente à esquerda, onde confronta com o lote 3 da mesma quadra;
 
-III - Lote 30, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de José Carlos Isaias ou sucessores, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Avenida 1 do citado loteamento; 25,00m lateralmente à direita, onde confronta com os lotes 1 e 2 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 6 da mesma quadra; 25,00m lateralmente à esquerda, onde confronta com o lote 29 da mesma
+III - Lote 30, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de José Carlos Isaias ou sucessores, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Avenida 1 do citado loteamento; 25,00m lateralmente à direita, onde confronta com os lotes 1 e 2 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 6 da mesma quadra; 25,00m lateralmente à esquerda, onde confronta com o lote 29 da mesma quadra;
 
 IV - Lote 14, localizado na quadra D, loteamento Jardim Recreio Leblon, de propriedade de Claudio Pinton ou sucessores, com área de 302,20m2 e as
 
-seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do mesmo loteamento; 31,90m lateralmente à direita, onde confronta com o lote 15 da mesma quadra; 8,60m aos fundos, onde confronta com o lote 23 da mesma quadra; 33,10m lateralmente à esquerda, onde confronta com o lote 13 da mesma
+seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do mesmo loteamento; 31,90m lateralmente à direita, onde confronta com o lote 15 da mesma quadra; 8,60m aos fundos, onde confronta com o lote 23 da mesma quadra; 33,10m lateralmente à esquerda, onde confronta com o lote 13 da mesma quadra;
 
 V - Lote 2, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de Roberto de Castro Vieira e outros ou sucessores, com área de 301,40m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 6 do citado loteamento; 30,37m lateralmente à direita, onde confronta com o lote 3 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 30 da mesma quadra; 29,91m lateralmente à esquerda, onde confronta com o lote 1 da mesma quadra;
 
@@ -83,7 +83,7 @@ VI - Lote 26, localizado na quadra F, loteamento Jardim Recreio Leblon, de propr
 
 VII - Lote 21, localizado na quadra D, loteamento Jardim Recreio Leblon, de propriedade de Iolanda Olga Rodes ou sucessores, com área de 300,30m2 e as seguintes medidas: 13,00m de frente pelo alinhamento da Rua 5 do citado loteamento; 25,40m lateralmente à direita, onde confronta com o lote 22 da mesma quadra; 13,80m aos fundos, onde confronta com os lotes 16 e 17 da mesma quadra; 20,80m lateralmente à esquerda, onde confronta com o lote 20 da mesma quadra;
 
-VIII - Lote 10, localizado na quadra D, loteamento Jardim Recreio Leblon, de propriedade de Antonio Afonso Tonon ou sucessores, com área de 342,50m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do citado loteamento; 39,50m lateralmente à direita, onde confronta com o lote 11 da mesma quadra; 7,00m aos fundos, onde confronta com o lote 26 da mesma quadra; 40,90m lateralmente à esquerda, onde confronta com o lote 9 da mesma
+VIII - Lote 10, localizado na quadra D, loteamento Jardim Recreio Leblon, de propriedade de Antonio Afonso Tonon ou sucessores, com área de 342,50m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do citado loteamento; 39,50m lateralmente à direita, onde confronta com o lote 11 da mesma quadra; 7,00m aos fundos, onde confronta com o lote 26 da mesma quadra; 40,90m lateralmente à esquerda, onde confronta com o lote 9 da mesma quadra;
 
 IX – Lote 18, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de Osvaldo Mariano da Silva ou sucessores, com área de 265,00m2 e as seguintes medidas: 2,80m de frente pelo alinhamento da Avenida 1 do citado loteamento; 15,00m em curva de concordância entre os alinhamentos da Avenida 1 e Rua 2 do mesmo loteamento; 28,86m lateralmente à direita, onde confronta com o lote 19 da mesma quadra; 5,65m aos fundos, onde confronta com o lote 17 da mesma quadra; 21,00m lateralmente à esquerda, onde confronta com a Rua 2 do mesmo loteamento;
 
@@ -101,13 +101,13 @@ XIV – Lote 24, localizado na quadra F, loteamento Jardim Recreio Leblon, de pr
 
 XV – Lote 22, localizado na quadra G, loteamento Jardim Recreio Leblon, de propriedade de Claudemir Roque da Silva ou sucessores, com área de 260,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 3 do citado loteamento; 26,00m lateralmente à direita, onde confronta com o lote 23 da
 
-mesma quadra; 10,00m aos fundos, onde confronta com o lote 12 da mesma quadra; 26,00m lateralmente à esquerda, onde confronta com o lote 21 da mesma
+mesma quadra; 10,00m aos fundos, onde confronta com o lote 12 da mesma quadra; 26,00m lateralmente à esquerda, onde confronta com o lote 21 da mesma quadra;
 
 XVI – Lote 1, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de Haroldo Vargas de Oliveira ou sucessores, com área de 317,60m2 e as seguintes medidas: 1,00m de frente pelo alinhamento da Rua 6 do citado loteamento; 14,00m em curva de concordância entre os alinhamentos da Avenida 1 e Rua 6 do mesmo loteamento; 29,91m lateralmente à direita, onde confronta com o lote 2 da mesma quadra; 11,40m aos fundos, onde confronta com o lote 30 da mesma quadra; 20,45m lateralmente à esquerda, onde confronta com a Avenida 1 do mesmo loteamento;
 
 XVII – Lote 9, localizado na quadra H, loteamento Jardim Recreio Leblon, de propriedade de Edegar Germano e outros ou sucessores, com área de 300,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 3 do citado loteamento; 30,00m lateralmente à direita, onde confronta com o lote 10 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 26 da mesma quadra; 30,00m lateralmente à esquerda, onde confronta com a passagem de pedestres;
 
-XVIII – Lote 8, localizado na quadra G, loteamento Jardim Recreio Leblon, de propriedade de Antonio Carlos Fernandes e outros ou sucessores, com área de 260,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do citado loteamento; 26,00m lateralmente à direita, onde confronta com o lote 9 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 26 da mesma quadra; 26,00m lateralmente à esquerda, onde confronta com o lote 7 da mesma
+XVIII – Lote 8, localizado na quadra G, loteamento Jardim Recreio Leblon, de propriedade de Antonio Carlos Fernandes e outros ou sucessores, com área de 260,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do citado loteamento; 26,00m lateralmente à direita, onde confronta com o lote 9 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 26 da mesma quadra; 26,00m lateralmente à esquerda, onde confronta com o lote 7 da mesma quadra;
 
 XIX – Lote 23, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de Vivaldo Firmino da Silva e outros ou sucessores, com área de
 
@@ -117,7 +117,7 @@ XX – Lote 20, localizado na quadra H, loteamento Jardim Recreio Leblon, de pro
 
 XXI – Lote 26, localizado na quadra C, loteamento Jardim Recreio Leblon, de propriedade de Edmar Carvalho da Silva ou sucessores, com área de 250,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Avenida 1 do citado loteamento; 25,00m lateralmente à direita, onde confronta com o lote 27 da mesma quadra; 10,00m aos fundos, onde confronta com o lote 10 da mesma quadra; 25,00m lateralmente à esquerda, onde confronta com o lote 25 da mesma quadra;
 
-XXII – Lote 19, localizado na quadra B, loteamento Jardim Recreio Leblon, de propriedade de Francisco Mota Ferreira ou sucessores, com área de 319,00m2 e as seguintes medidas: 10,50m de frente pelo alinhamento da Rua 6 do citado loteamento; 41,82m lateralmente à direita, onde confronta com os lotes 20 e 23 da mesma quadra; 5,00m aos fundos, onde confronta com o lote 24 da mesma quadra; 40,52m lateralmente à esquerda, onde confronta com o lote 18 da mesma
+XXII – Lote 19, localizado na quadra B, loteamento Jardim Recreio Leblon, de propriedade de Francisco Mota Ferreira ou sucessores, com área de 319,00m2 e as seguintes medidas: 10,50m de frente pelo alinhamento da Rua 6 do citado loteamento; 41,82m lateralmente à direita, onde confronta com os lotes 20 e 23 da mesma quadra; 5,00m aos fundos, onde confronta com o lote 24 da mesma quadra; 40,52m lateralmente à esquerda, onde confronta com o lote 18 da mesma quadra;
 
 XXIII – Lote 27, localizado na quadra E, loteamento Jardim Recreio Leblon, de propriedade de Manoel Barbosa de Souza ou sucessores, com área de 297,00m2 e as seguintes medidas: 10,00m de frente pelo alinhamento da Rua 2 do citado loteamento; 27,00m lateralmente à direita, onde confronta com o lote 28 da mesma quadra; 12,00m aos fundos, onde confronta com os lotes 13 e 14 da mesma quadra; 26,85m lateralmente à esquerda, onde confronta com o lote 26 da mesma quadra;
 

@@ -23,7 +23,7 @@ Cria a Vantagem Pessoal Nominalmente Identificada - VPNI, dos militares estaduai
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
-**Art. 1°.** Fica criado a Vantagem Pessoal Nominalmente Identiﬁcada dos militares estaduais inativos e pensionistas, no âmbito das corporações da Polícia Militar e Corpo de Bombeiros Militar, em conformidade com os termos do artigo 21 da Lei Federal n° 13.954, de 16 de dezembro de 2019.
+**Art. 1°.** Fica criado a Vantagem Pessoal Nominalmente Identificada dos militares estaduais inativos e pensionistas, no âmbito das corporações da Polícia Militar e Corpo de Bombeiros Militar, em conformidade com os termos do artigo 21 da Lei Federal n° 13.954, de 16 de dezembro de 2019.
 
 **Art. 2°.** O VPNI destina-se a compensar o decréscimo salarial dos militares estaduais inativos e pensionistas, em razão da implantação e a publicação da Lei n° 13.954, de 2019, que Reestrutura a Carreira Militar e dispõe sobre o Sistema de Proteção Social dos Militares.
 
@@ -47,9 +47,9 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12903363&in… 1/2
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/05/2020, às 00:08, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/05/2020, às 00:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011470354 e o código CRC ECEB0F4B.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011470354 e o código CRC ECEB0F4B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0037.054715/2020-17 SEI nº 0011470354
 

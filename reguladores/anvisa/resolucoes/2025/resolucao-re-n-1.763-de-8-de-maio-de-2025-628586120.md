@@ -236,13 +236,13 @@ MAXXIPOSITION - SENSOR DE POSIÇÃO PARA PSG
 
 MEIQ LTDA / 40.956.550/0001-01
 
-Dermaxgel 
+Dermaxgel ™
 
 25351.374182/2024-89 /
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 0974273244
 
-Dermaxgel 
+Dermaxgel ™
 
 25351.374159/2024-94 /
 

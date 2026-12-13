@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saovicente.sp.leg.br/norma/8743"
 fonte_texto: "https://sapl.saovicente.sp.leg.br/media/sapl/public/normajuridica/2000/8743/emenda_lom_no_43.pdf"
 sha256_fonte: "c83bd016a75b5127900a82e0289d55732ccd2b77d765fb957117d71cd5f52ac9"
-sha256_texto: "caf0588b01e4d5c9976f680113193a8cfaa072cda3c824de15a1b20dae3494de"
+sha256_texto: "213ef97b9444b7c840f6c86b443c508f92aad9801c9fe891a9866cb0e68d556f"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ Câmara Munioipal de São Vicente
 
 Cellula Mater da Nacionalidade
 
-A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUI- ÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
+A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
 
 EMENDA N.° 43 À LEI ORGÂNICA. Altera a redação do parágrafo único do art. 42 e do inciso III do art. 33 da Lei Orgânica Municipal que tratam da presença dos Vereadores nas Sessões da Câmara. Autoria: Vereador José Soares
 
@@ -33,7 +33,7 @@ EMENDA N.° 43 À LEI ORGÂNICA. Altera a redação do parágrafo único do art.
 
 **Art. 2.°** - Passa a ter a seguinte redação o inciso III do art. 33 da Lei Orgânica Municipal: "Art. 33 - 1 - . 11- ...
 
-III - fazer a chamada dos Vereadores nas sessões, anotando as ausên- cias ao término das sessões, procedendo à rubrica da folha e do livro de presençaẠỊịi "Drimeira Câmara das Américas
+III - fazer a chamada dos Vereadores nas sessões, anotando as ausências ao término das sessões, procedendo à rubrica da folha e do livro de presençaẠỊịi "Drimeira Câmara das Américas
 
 Câmara Munisipal de São Vicente
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 673, de 20 de dezembro de 19 51. Autoriza o Estado a assumir responsabilidade solidaria,do em prestimo em favor do Municipio Teixeira, bem assim de emissao apolices. o VI Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Estado autorizado a assumir a responsabilidade solidária de um empréstimo de 0$ 500.000,00 ( quinhentos mil cruzeiros) a ser contraído pelo Município delei xeira, com a Caixa Econômica Federal da Paraíba, vencendo Ju- ros de 10%, resgatável no prazo de cinco (5) anos a partir da celebração do contrato, mediante prestações mensais de .... @$ do s 50.000,00 (cinquenta mil cruzeiros) cada uma, acrescida juros correspondentes.
+**Art. 19** - Fica o Estado autorizado a assumir a responsabilidade solidária de um empréstimo de 0$ 500.000,00 ( quinhentos mil cruzeiros) a ser contraído pelo Município delei xeira, com a Caixa Econômica Federal da Paraíba, vencendo Juros de 10%, resgatável no prazo de cinco (5) anos a partir da celebração do contrato, mediante prestações mensais de .... @$ do s 50.000,00 (cinquenta mil cruzeiros) cada uma, acrescida juros correspondentes.
 
 **Art. 20** - Além da responsab1l1dade solidária do Estado, a operação de que trata esta Lei terá a garantia real de 1.000 apólices da dívida pública, do Município de Teixeira, do valor nominal de ($ 1.000,00 (mil cruzeiros) cada uma, ju - ros de 10% ao ano, que serão emitidas pelo Município e dadas em caução à Caixa Econômica.
 
@@ -29,4 +29,4 @@ LEI N. 673, de 20 de dezembro de 19 51. Autoriza o Estado a assumir responsabili
 
 Publicada no DIÁRIO OFICIAL de 83-18-1951. SECHETARIA DO GOVERNO, 24-Dezembro-1951 — >
 
-**Art. 5º** - Revogam-se as disposições em contrá- r10. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de dezembro de 1 951; 630 da Proclamação da Re- publica.
+**Art. 5º** - Revogam-se as disposições em contrá- r10. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de dezembro de 1 951; 630 da Proclamação da Republica.

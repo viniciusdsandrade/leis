@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.343 da 23 de Setembro de 19 61 Abre crédito para fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Para construção e instalação de um prédio pa- ra a Coletoria Estadual do Municipio de Bayeux, é o Govêrno do Estado, autorizado a abrir, pela Secretaria de Viação Obras Públicas, o crédito especial até a importância de ($... 1.000.000,00 (hum milhão de cruzeiros).
+**Art. 19** - Para construção e instalação de um prédio para a Coletoria Estadual do Municipio de Bayeux, é o Govêrno do Estado, autorizado a abrir, pela Secretaria de Viação Obras Públicas, o crédito especial até a importância de ($... 1.000.000,00 (hum milhão de cruzeiros).
 
 **Art. 22** - Tem vigência em quatro exercícios, o crédito de que trata o artigo anterior.
 

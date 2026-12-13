@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - A Escola Estadual de 19 Grau no Conjunto "Bivar Olinto" na Cidade de Patos, será denominada de Antonia Araújo.
 
-**Art. 28** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 27 de junho de 1984;969 da Proclamação da República. сакании JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO JOSE JACKSON CARNEIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
+**Art. 28** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984;969 da Proclamação da República. сакании JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO JOSE JACKSON CARNEIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 3015 0611954

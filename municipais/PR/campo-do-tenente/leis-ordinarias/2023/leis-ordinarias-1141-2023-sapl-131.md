@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/131"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2023/131/diario_projeto_16.pdf"
 sha256_fonte: "ed987d29d49d7ca665e3168b12616796757b7580852375bd55698db57a442756"
-sha256_texto: "38c767e5891d53351e1fe9961c95487a9ed0848aa00402ab37dad232ee7d1b0f"
+sha256_texto: "be3fbb2207d6d987006cbe4f8517acc34ec76aa1aef9a65bbc135b867ad63e16"
 baixado_em: "2026-10-20"
 ---
 
@@ -27,7 +27,7 @@ REGULAMENTA E INSTITUI NORMAS DE CONCESSÃO, DISTRIBUIÇÃO E PAGAMENTO DE VALE-
 
 WEVERTON WILLIAN VIZENTIN, Prefeito do Município de Campo do Tenente, Estado do Paraná, no uso de suas atribuições legais, faz saber a todos os habitantes do Município que a Câmara Municipal aprovou e ele sanciona a seguinte Lei:
 
-**Art. 1º** Fica autorizado o Poder Executivo a conceder vale- refeição para servidores que se deslocam do Município a serviço ou no interesse da Administração Pública Municipal.
+**Art. 1º** Fica autorizado o Poder Executivo a conceder vale-refeição para servidores que se deslocam do Município a serviço ou no interesse da Administração Pública Municipal.
 
 **Art. 2º** O vale-refeição será concedido nas hipóteses e critérios abaixo definidos:
 
@@ -51,7 +51,7 @@ de concessão assinado pelo superior hierárquico.
 
 **Art. 5º** O Secretário e ou responsável manterá relatório de concessão de vale-refeição para manter o fiel e transparente controle, em conformidade com os critérios desta lei e aqueles do decreto regulamentador.
 
-**Art. 6º** Não poderá ser combinado o pagamento de vale- refeição e diária para o mesmo deslocamento ou para o mesmo dia.
+**Art. 6º** Não poderá ser combinado o pagamento de vale-refeição e diária para o mesmo deslocamento ou para o mesmo dia.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a 1º de agosto de 2023, revogadas as disposições em contrário.
 

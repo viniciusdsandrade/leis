@@ -27,13 +27,13 @@ Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br
 
 Assembleia Legislativa de Rondonia
 
-LEI COMPLEMENTAR N° 933, DE 28 DE MARÇO DE 2017. Dá nova redação ao caput do art. 56 e acres- centa o art. 56-A, da Lei Complementar n° 68, de 9 de dezembro de 1992, e dá outras providências.
+LEI COMPLEMENTAR N° 933, DE 28 DE MARÇO DE 2017. Dá nova redação ao caput do art. 56 e acrescenta o art. 56-A, da Lei Complementar n° 68, de 9 de dezembro de 1992, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1º.** O caput do art. 56 e acrescenta o art. 56-A da Lei Complementar n° 68, de 9 de dezembro de 1992, passa a vigorar na forma a seguir: "Art. 56. A jornada de trabalho dos professores poderá ser de 20 horas e 40 horas semanais, conforme dispuserem os respectivos regulamentos.
 
-**Art. 56-A.** A jornada de trabalho dos profissionais da área da saúde, com profissão regulamentada, poderá ser compreendida pela cumulação de dois vínculos, desde que não haja incompatibilidade de horário e não ultrapasse 80 (oitenta) horas semanais, bem co- mo trabalhem em regime de plantão em pelo menos um dos vínculos.
+**Art. 56-A.** A jornada de trabalho dos profissionais da área da saúde, com profissão regulamentada, poderá ser compreendida pela cumulação de dois vínculos, desde que não haja incompatibilidade de horário e não ultrapasse 80 (oitenta) horas semanais, bem como trabalhem em regime de plantão em pelo menos um dos vínculos.
 
 **§ 1º.** Serão aceitos os vínculos públicos que assim se constituírem:
 
@@ -55,7 +55,7 @@ b) plantão de 12 (doze) horas corridas; e
 
 c) plantão de 24 (vinte e quatro) horas corridas.
 
-**§ 3º.** Considera-se profissionais da saúde para surtir os efeitos desta Lei Comple- mentar, as seguintes categorias:
+**§ 3º.** Considera-se profissionais da saúde para surtir os efeitos desta Lei Complementar, as seguintes categorias:
 
 a) Assistentes Sociais;
 

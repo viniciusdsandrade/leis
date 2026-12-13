@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LEl N. 2.098 de 8 de Maio de 19 59 Reestrutura o Depertanen to Estadual de Istatística.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legioletivo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legioletivo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - O Depart mento Istadual de Istatística (D.C. E.), Órgão subordinado diretamente ao Chefe do Poder Executivo, tem por fin elaborar e divagar as estatísticas de âmbito estadual mais aquelas de interêsse da administração e do desenvolvimento de qualquer atividade regional.
 
 **Art. 2º** - O F.C.D. é filiado ao Instituto Brasileiro- de Geocrafia e rotatistica e subordinado, técnicamente, ao Conse - lho Nacional de Setatistica.
 
-**Art. 3º** - O D.D.D., rara cumprir os seus objetivos, a cirá diretamente junto aos informantes, ou por intermédio das Acên cias Municipais de Istatística e de qualquer Órgão do Foder Públi- co •
+**Art. 3º** - O D.D.D., rara cumprir os seus objetivos, a cirá diretamente junto aos informantes, ou por intermédio das Acên cias Municipais de Istatística e de qualquer Órgão do Foder Público •
 
 **Art. 4º** - O D.N.D. é constituido de:
 

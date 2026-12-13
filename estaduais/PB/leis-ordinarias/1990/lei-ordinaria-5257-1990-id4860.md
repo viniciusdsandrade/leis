@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 257 , de 16 de abril de 19 90
 
-Reconhece de Utilidade Pública a Associação de Amigos e Moradores da Imaculada Concei- ção - Bayeux.
+Reconhece de Utilidade Pública a Associação de Amigos e Moradores da Imaculada Conceição - Bayeux.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Asso- ciação de Amigos e Moradores da Imaculada Conceição Bayeux - Pb.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Associação de Amigos e Moradores da Imaculada Conceição Bayeux - Pb.
 
 **Art. 29** - Revogam-se as disposições em contrário.
 

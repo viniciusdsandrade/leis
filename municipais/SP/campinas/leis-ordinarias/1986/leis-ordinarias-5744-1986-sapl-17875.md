@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17875"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1986/17875/17875_texto_integral.pdf"
 sha256_fonte: "900ca55a638233c9256cfde867285a09dd467a41ba446b5f3d38bf681e0071b2"
-sha256_texto: "911874e7c0897d163ebb4f4390211ca5a495781b4130d68c412c1a273bf9fea5"
+sha256_texto: "4836b2f3062e860a18990c7d03fb854fd35e2f18b099eed6b9b87dd1ca058ac8"
 baixado_em: "2026-10-30"
 ---
 
@@ -169,7 +169,7 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 SECRETARIA MUNICIPAL DE CULTURA, ESPORTES E TURISMO
 
-CAMPO DE ATUAÇÃO  Difusão e promoção da cultura em todos os seus aspectos, bem como, manutenção das unidades de difusão cultural;  Proteção do patrimônio histórico e cultural;  Orientação e difusão da prática de educação física, esportes e recreação nos núcleos recreacionistas, nas praças de esportes e nos estabelecimentos oficiais do Município;  Promoção de campeonatos e competições esportivas;  Execução de planos e programas de propaganda e difusão do turismo do Município.
+CAMPO DE ATUAÇÃO • Difusão e promoção da cultura em todos os seus aspectos, bem como, manutenção das unidades de difusão cultural; • Proteção do patrimônio histórico e cultural; • Orientação e difusão da prática de educação física, esportes e recreação nos núcleos recreacionistas, nas praças de esportes e nos estabelecimentos oficiais do Município; • Promoção de campeonatos e competições esportivas; • Execução de planos e programas de propaganda e difusão do turismo do Município.
 
 LEGISLAÇÃO LEIS: 1.441 – 02/01/1956 4.632 – 09/07/1976 2.719 – 23/08/1962 4.651 – 14/09/1976 2.811 – 16/01/1963 4.712 – 03/05/1977 2.876 – 21/08/1963 4.786 – 11/05/1978 3.208 – 07/01/1965 4.806 – 01/09/1978 3.421 – 29/12/1965 4.828 – 14/11/1978 3.533 – 12/12/1966 4.898 – 25/06/1979 3.707 – 13/11/1968 4.907 – 17/07/1979 3.761 – 05/02/1969 5.025 – 07/10/1980 4.261 – 21/02/1972 5.057 – 19/12/1980 4.334 – 20/10/1973 5.118 – 14/07/1981 4.408 – 12/06/1974 5.181 – 11/12/1981 4.460 – 09/01/1975 5.256 – 21/05/1982
 
@@ -207,7 +207,7 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNÍCIPIO PROGRAMA DE T
 
 SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS
 
-CAMPO DE ATUAÇÃO  Elaboração de Projetos e Orçamentos das obras públicas municipais;  Execução, por administração direta ou indireta. De obras públicas municipais;  Conservação e manutenção de bens imóveis do município, vias urbanas, praças, parques, jardins, estradas municipais e demais logradouros públicos;  Aprovação, controle e fiscalização da execução de obras particulares;  Controle da preservação da estética e paisagem urbana;  Controle da execução do Plano Diretor do município;  Fornecimento de meios de transporte a todos os órgãos da Administração, bem como a manutenção da frota de veículos e máquinas rodoviárias;  Manutenção dos serviços de limpeza pública do município;  Fiscalização dos serviços de utilidade pública concedidos;  Fiscalização da construção de muros, passeios, tapumes, rebaixamento de guias e limpeza de terrenos particulares;  Assessoramento ao Prefeito em assuntos relativos a obras e serviços públicos.
+CAMPO DE ATUAÇÃO • Elaboração de Projetos e Orçamentos das obras públicas municipais; • Execução, por administração direta ou indireta. De obras públicas municipais; • Conservação e manutenção de bens imóveis do município, vias urbanas, praças, parques, jardins, estradas municipais e demais logradouros públicos; • Aprovação, controle e fiscalização da execução de obras particulares; • Controle da preservação da estética e paisagem urbana; • Controle da execução do Plano Diretor do município; • Fornecimento de meios de transporte a todos os órgãos da Administração, bem como a manutenção da frota de veículos e máquinas rodoviárias; • Manutenção dos serviços de limpeza pública do município; • Fiscalização dos serviços de utilidade pública concedidos; • Fiscalização da construção de muros, passeios, tapumes, rebaixamento de guias e limpeza de terrenos particulares; • Assessoramento ao Prefeito em assuntos relativos a obras e serviços públicos.
 
 LEGISLAÇÃO LEIS: 758 – 03/10/1952 1.441 – 02/01/1956 3.533 – 12/12/1966 3.707 – 13/11/1968 3.866 – 03/09/1970 4.302 – 05/07/1973 4.499 – 06/06/1975 4.504 – 12/06/1975
 
@@ -217,7 +217,7 @@ DECRETOS: 4.090 – 07/07/1972 4.315 – 03/09/1973 5.390 – 03/05/1978 5.440 �
 
 SECRETARIA DE PLANEJAMENTO E COORDENAÇÃO
 
-CAMPO DE ATUAÇÃO  Definição e manutenção de indicadores relativos aos aspectos físico-territoriais, sociais, econômicas e institucionais do Município e da Região;  Manutenção de indicadores relativos ao desempenho dos órgãos e entidades municipais;  Detalhamento das diretrizes gerais definidas pelo Prefeito;  Elaboração, em coordenação com os demais órgãos da Administração, de programas de governo;  Coordenação de forma ampla, da atuação dos órgãos da Administração Municipal, com avaliação substantiva das matas alcançadas;  Apresentação de sugestões ao Prefeito consubstanciadas em medidas que garantam a coerência e racionalidade da aplicação dos recursos públicos;  Coleta e manutenção de informações físico-territoriais, sociais, econômicas e institucionais;  Elaboração de projetos específicos solicitados pelo Prefeito e pelos órgãos da Administração;  Desempenho de missões especiais determinadas pelo Prefeito;  Definição de uma Política Global de Desenvolvimento Urbano do Município;  Assessoramento ao Prefeito em assuntos de Planejamento e de Governo em geral.
+CAMPO DE ATUAÇÃO • Definição e manutenção de indicadores relativos aos aspectos físico-territoriais, sociais, econômicas e institucionais do Município e da Região; • Manutenção de indicadores relativos ao desempenho dos órgãos e entidades municipais; • Detalhamento das diretrizes gerais definidas pelo Prefeito; • Elaboração, em coordenação com os demais órgãos da Administração, de programas de governo; • Coordenação de forma ampla, da atuação dos órgãos da Administração Municipal, com avaliação substantiva das matas alcançadas; • Apresentação de sugestões ao Prefeito consubstanciadas em medidas que garantam a coerência e racionalidade da aplicação dos recursos públicos; • Coleta e manutenção de informações físico-territoriais, sociais, econômicas e institucionais; • Elaboração de projetos específicos solicitados pelo Prefeito e pelos órgãos da Administração; • Desempenho de missões especiais determinadas pelo Prefeito; • Definição de uma Política Global de Desenvolvimento Urbano do Município; • Assessoramento ao Prefeito em assuntos de Planejamento e de Governo em geral.
 
 LEGISLAÇÃO LEIS: 4.855 – 21/12/1978 5.241 – 06/05/1982
 
@@ -279,13 +279,13 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO DEMONSTRATIVO
 
 CÂMARA MUNICIPAL
 
-CAMPO DE ATUAÇÃO  Legislar sobre tributos municipais, bem como autorizar isenções e anistias fiscais e a
+CAMPO DE ATUAÇÃO • Legislar sobre tributos municipais, bem como autorizar isenções e anistias fiscais e a
 
-remissão de dívidas;  Votar o orçamento anual e o plurianual de investimentos, bem como autorizar a abertura de créditos suplementares e especiais;  Deliberar sobre obtenção e concessão de empréstimos e operações de crédito;  Autorizar a concessão de auxílios e subvenções;  Autorizar a concessão de serviços públicos;  Autorizar a concessão do direito real de uso de bens municipais;  Autorizar a concessão administrativa de uso de bens municipais;  Autorizar a alienação de bens imóveis;  Autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo;  Criar, alterar e extinguir cargos públicos e fixar os respectivos vencimentos, inclusive os dos serviços da Câmara;  Aprovar o Plano Diretor de Desenvolvimento Integrado;  Autorizar convênios com entidades públicas ou particulares e consórcios com outros Municípios;  Delimitar o perímetro urbano;  Autorizar a alteração da denominação de próprios, vias e logradouros públicos;  Dar posse ao Prefeito e ao Vice-Prefeito quando eleitos, conhecer de sua renúncia e afasta-los definitivamente do exercício do cargo;  Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para afastamento do cargo;  Autorizar o Prefeito, por necessidade de serviço, à ausentar-se do Município por mais de quinze dias;  Criar comissões especiais de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros;  Conceder título de cidadão honorário ou qualquer outra honraria ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante decreto legislativo, aprovado pelo voto de, no mínimo, dois terços de seus membros;  Julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei;  Tomar e julgar as contas do Prefeito e da Mesa.
+remissão de dívidas; • Votar o orçamento anual e o plurianual de investimentos, bem como autorizar a abertura de créditos suplementares e especiais; • Deliberar sobre obtenção e concessão de empréstimos e operações de crédito; • Autorizar a concessão de auxílios e subvenções; • Autorizar a concessão de serviços públicos; • Autorizar a concessão do direito real de uso de bens municipais; • Autorizar a concessão administrativa de uso de bens municipais; • Autorizar a alienação de bens imóveis; • Autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo; • Criar, alterar e extinguir cargos públicos e fixar os respectivos vencimentos, inclusive os dos serviços da Câmara; • Aprovar o Plano Diretor de Desenvolvimento Integrado; • Autorizar convênios com entidades públicas ou particulares e consórcios com outros Municípios; • Delimitar o perímetro urbano; • Autorizar a alteração da denominação de próprios, vias e logradouros públicos; • Dar posse ao Prefeito e ao Vice-Prefeito quando eleitos, conhecer de sua renúncia e afasta-los definitivamente do exercício do cargo; • Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para afastamento do cargo; • Autorizar o Prefeito, por necessidade de serviço, à ausentar-se do Município por mais de quinze dias; • Criar comissões especiais de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros; • Conceder título de cidadão honorário ou qualquer outra honraria ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante decreto legislativo, aprovado pelo voto de, no mínimo, dois terços de seus membros; • Julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei; • Tomar e julgar as contas do Prefeito e da Mesa.
 
-LEGISLAÇÃO  Constituição Federal;
+LEGISLAÇÃO • Constituição Federal;
 
- Decreto-Lei estadual nº 9/69 – Lei Orgânica dos Municípios;  Regime interno.
+• Decreto-Lei estadual nº 9/69 – Lei Orgânica dos Municípios; • Regime interno.
 
 PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO NATUREZA DA DESPESA ÓRGÃO UNIDADE ORÇAMENTÁRIA 01-CÂMARA MUNICIPAL 01.01-CÂMARA MUNICIPAL Cz$ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA
 
@@ -303,7 +303,7 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 GABINETE DO PREFEITO
 
-CAMPO DE ATUAÇÃO  Assessoramento ao Chefe do Executivo em suas relações com os municípios, Associações de Classe e Órgãos da Administração;  Execução das atividades de Relações Públicas da Prefeitura;  Auxílio ao Prefeito nas atividades administrativas;  Preparar, registrar, publicar e expedir os atos do Prefeito;  Elaborar, coordenar e controlar a execução dos planos e programas de Governo Municipal.
+CAMPO DE ATUAÇÃO • Assessoramento ao Chefe do Executivo em suas relações com os municípios, Associações de Classe e Órgãos da Administração; • Execução das atividades de Relações Públicas da Prefeitura; • Auxílio ao Prefeito nas atividades administrativas; • Preparar, registrar, publicar e expedir os atos do Prefeito; • Elaborar, coordenar e controlar a execução dos planos e programas de Governo Municipal.
 
 LEGISLAÇÃO LEIS: 3.707 – 13/11/1968 4.301 – 05/07/1973 4.773 – 27/03/1978 4.842 – 11/12/1978 4.851 – 15/12/1978 4.864 – 06/03/1979 4.886 – 14/05/1979 4.964 – 12/12/1979 5.347 – 01/07/1983
 
@@ -327,9 +327,9 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 SECRETARIA DE ADMINISTRAÇÃO
 
-CAMPO DE ATUAÇÃO  Recrutamento, seleção, treinamento e desenvolvimento de pessoal;  Controle funcional do pessoal;  Estudo, aperfeiçoamento e aplicação dos regimes jurídicos dos servidores municipais, bem como da política salarial;  Realização de licitação pública;  Padronização, aquisição e distribuição de materiais;  Tombamento, registro, inventário, proteção e conservação dos bens móveis e imóveis;  Administração do Paço Municipal;
+CAMPO DE ATUAÇÃO • Recrutamento, seleção, treinamento e desenvolvimento de pessoal; • Controle funcional do pessoal; • Estudo, aperfeiçoamento e aplicação dos regimes jurídicos dos servidores municipais, bem como da política salarial; • Realização de licitação pública; • Padronização, aquisição e distribuição de materiais; • Tombamento, registro, inventário, proteção e conservação dos bens móveis e imóveis; • Administração do Paço Municipal;
 
- Recepção, controle, distribuição r arquivamento definitivo dos papéis da Prefeitura;  Assessoramento ao Prefeito em assuntos de administração geral.
+• Recepção, controle, distribuição r arquivamento definitivo dos papéis da Prefeitura; • Assessoramento ao Prefeito em assuntos de administração geral.
 
 LEGISLAÇÃO LEIS: 3.533 – 12/12/1966 3.707 – 13/11/1968 4.499 – 06/06/1975 4.522 – 11/11/1975
 
@@ -353,7 +353,7 @@ CÓDIGO ESPECIFICAÇÕES PROJETOS ATIVIDADES TOTAL
 
 SECRETARIA DOS NEGÓCIOS JURÍDICOS
 
-CAMPO DE ATUAÇÃO  Atribuição de representar o Município em Juízo;  Elaboração de minutas de decretos e redação final de projetos de lei e respectivas mensagens;  Realização de desapropriações amigáveis e judiciais;  Lavratura de escrituras e instrumentos particulares de compromissos de compra e venda relativos a imóveis;  Exame e participação em contratos e convênios em que for parte a Prefeitura;  Emissão de pareceres sobre questões jurídicas em processos administrativos;  Processamento dos inquéritos administrativos;  Participação em comissões de revisão, alteração, reforma ou elaboração de códigos e leis municipais;  Realização de estudos, pesquisas, elaboração de trabalhos e documentos sobre matéria jurídica de interesse do Município;  Uniformização da jurisprudência administrativa;  Realização de sindicância para apuração de faltas ou irregularidades;  Assessoramento jurídico ao Prefeito e aos órgãos da Prefeitura.
+CAMPO DE ATUAÇÃO • Atribuição de representar o Município em Juízo; • Elaboração de minutas de decretos e redação final de projetos de lei e respectivas mensagens; • Realização de desapropriações amigáveis e judiciais; • Lavratura de escrituras e instrumentos particulares de compromissos de compra e venda relativos a imóveis; • Exame e participação em contratos e convênios em que for parte a Prefeitura; • Emissão de pareceres sobre questões jurídicas em processos administrativos; • Processamento dos inquéritos administrativos; • Participação em comissões de revisão, alteração, reforma ou elaboração de códigos e leis municipais; • Realização de estudos, pesquisas, elaboração de trabalhos e documentos sobre matéria jurídica de interesse do Município; • Uniformização da jurisprudência administrativa; • Realização de sindicância para apuração de faltas ou irregularidades; • Assessoramento jurídico ao Prefeito e aos órgãos da Prefeitura.
 
 LEGISLAÇÃO LEIS: 3.533 – 12/12/1966 3.707 – 13/11/1968 4.645 – 02/09/1976 4.752 – 21/11/1977 4.876 – 11/04/1979 5.273 – 08/07/1982 5.274 – 08/07/1982
 
@@ -375,9 +375,9 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 SECRETARIA DAS FINANÇAS
 
-CAMPO DE ATUAÇÃO  Administração dos recursos financeiros da Prefeitura, envolvendo a sua arrecadação, guarda e aplicação;  Aplicação, fiscalização e controle da legislação tributária;  Elaboração, execução e controle dos Orçamentos Programa Anual e Plurianual de Investimentos;
+CAMPO DE ATUAÇÃO • Administração dos recursos financeiros da Prefeitura, envolvendo a sua arrecadação, guarda e aplicação; • Aplicação, fiscalização e controle da legislação tributária; • Elaboração, execução e controle dos Orçamentos Programa Anual e Plurianual de Investimentos;
 
- Registro contábil da execução orçamentária, econômica, financeira e patrimonial, inclusive o levantamento mensal do balancete financeiro e anual do balanço geral.
+• Registro contábil da execução orçamentária, econômica, financeira e patrimonial, inclusive o levantamento mensal do balancete financeiro e anual do balanço geral.
 
 LEGISLAÇÃO LEIS: 1.441 – 02/01/1956 2.811 – 16/01/1963 4.570 – 29/12/1975 5.273 – 08/07/1982
 
@@ -399,9 +399,9 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 SECRETARIA MUNICIPAL DE EDUCAÇÃO
 
-CAMPO DE ATUAÇÃO  Administração das escolas municipais e parques infantis mantidos pelo Município;  Lavratura de convênios com o Estado e a União para execução de programas e campanhas de educação e construção de prédios escolares;  Desenvolvimento profissional do magistério municipal;  Orientação pedagógica;  Execução do programa de alimentação escolar;  Execução da política de concessão de bolsas de estudo;
+CAMPO DE ATUAÇÃO • Administração das escolas municipais e parques infantis mantidos pelo Município; • Lavratura de convênios com o Estado e a União para execução de programas e campanhas de educação e construção de prédios escolares; • Desenvolvimento profissional do magistério municipal; • Orientação pedagógica; • Execução do programa de alimentação escolar; • Execução da política de concessão de bolsas de estudo;
 
- Realização de estudos e pesquisas de natureza técnico-educacional;  Execução, a nível local, do Programa do Movimento Brasileiro de Alfabetização;  Vigilância sobre as condições de higiene e segurança das instalações educacionais;  Fornecimento de Ensino Supletivo e educação pré-escolar;  Apoio às atividades das Associações de Pais e Mestres;  Assessoramento do Prefeito em assuntos educacionais.
+• Realização de estudos e pesquisas de natureza técnico-educacional; • Execução, a nível local, do Programa do Movimento Brasileiro de Alfabetização; • Vigilância sobre as condições de higiene e segurança das instalações educacionais; • Fornecimento de Ensino Supletivo e educação pré-escolar; • Apoio às atividades das Associações de Pais e Mestres; • Assessoramento do Prefeito em assuntos educacionais.
 
 LEGISLAÇÃO LEIS: 3.707 – 13/11/1968 4.261 – 21/02/1973 4.576 – 30/12/1975 5.157 – 10/11/1981 5.273 – 08/07/1982
 
@@ -423,7 +423,7 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 SECRETARIA MUNICIPAL DE SAÚDE
 
-CAMPO DE ATUAÇÃO  Assistência médica geral à comunidade;  Assistência médica e odontológica aos alunos da rede de ensino municipal;  Promoção do serviço de controle de zoonoses;  Fiscalização sanitária e de alimentação pública, de acordo com a legislação específica;  Execução de campanhas e programas de saúde pública em conjunto com o Estado ou a União, através de convênios;  Inspeção dos servidores municipais para fins de admissão, licença, aposentadoria e outros fins legais.
+CAMPO DE ATUAÇÃO • Assistência médica geral à comunidade; • Assistência médica e odontológica aos alunos da rede de ensino municipal; • Promoção do serviço de controle de zoonoses; • Fiscalização sanitária e de alimentação pública, de acordo com a legislação específica; • Execução de campanhas e programas de saúde pública em conjunto com o Estado ou a União, através de convênios; • Inspeção dos servidores municipais para fins de admissão, licença, aposentadoria e outros fins legais.
 
 LEGISLAÇÃO LEIS: 1.658 – 06/12/1956 2.811 – 16/01/1963 3.043 – 19/05/1964 3.533 – 12/12/1966 3.707 – 13/11/1968 4.426 – 21/10/1974 4.733 – 17/08/1977 4.734 – 17/08/1977 4.735 – 22/08/1977 5.330 – 12/05/1983
 
@@ -445,7 +445,7 @@ PREFEITURA MUNICIPAL DE CAMPINAS ORÇAMENTO PROGRAMA DO MUNICÍPIO PROGRAMA DE T
 
 SECRETARIA DE PROMOÇÃO SOCIAL
 
-CAMPO DE ATUAÇÃO  Desenvolvimento de programas de saúde, higiene, nutrição, lazer e recreação, educação familiar e vicinal em áreas carentes;  Assistência técnica a grupos naturais ou institucionais da comunidade;  Registro, orientação e coordenação das entidades assistenciais beneficentes e promocionais;  Prevenção à formação de núcleos de sub-habitação;  Assistência ao problema de subemprego e desemprego.
+CAMPO DE ATUAÇÃO • Desenvolvimento de programas de saúde, higiene, nutrição, lazer e recreação, educação familiar e vicinal em áreas carentes; • Assistência técnica a grupos naturais ou institucionais da comunidade; • Registro, orientação e coordenação das entidades assistenciais beneficentes e promocionais; • Prevenção à formação de núcleos de sub-habitação; • Assistência ao problema de subemprego e desemprego.
 
 LEGISLAÇÃO LEIS: 3.533 – 12/12/1966 3.707 – 13/11/1968 4.508 – 27/06/1975 4.510 – 30/06/1975 4.525 – 22/09/1975 4.826 – 10/11/1978 4.850 – 15/12/1978 4.863 – 08/02/1979 4.985 – 08/05/1980 5.005 – 16/07/1980 5.079 – 30/03/1981 5.126 – 04/08/1981 5.410 – 04/04/1984
 
@@ -453,7 +453,7 @@ DECRETOS: 3.160 – 27/05/1968 3.484 – 19/09/1969 3.732 – 23/11/1970 4.777 �
 
 SECRETARIA DE TRANSPORTES
 
-CAMPO DE ATUAÇÃO  Formulação e proposição da política geral de transportes e tráfego;  Planejamento e administração dos serviços de transporte coletivo municipal;  Planejamento e administração dos serviços de transporte por táxi e lotação;  Planejamento e regulamentação do transporte de carga e terminais;  Planejamento, regulamentação e implantação da operação do sistema viário municipal.
+CAMPO DE ATUAÇÃO • Formulação e proposição da política geral de transportes e tráfego; • Planejamento e administração dos serviços de transporte coletivo municipal; • Planejamento e administração dos serviços de transporte por táxi e lotação; • Planejamento e regulamentação do transporte de carga e terminais; • Planejamento, regulamentação e implantação da operação do sistema viário municipal.
 
 LEGISLAÇÃO LEIS: 5.078 – 26/03/1981 5.125 – 03/08/1981 5.197 – 23/12/1981 5.211 – 19/01/1982 5.249 – 10/05/1982 5.273 – 08/07/1982 5.350 – 12/07/1983 5.422 – 21/05/1984
 

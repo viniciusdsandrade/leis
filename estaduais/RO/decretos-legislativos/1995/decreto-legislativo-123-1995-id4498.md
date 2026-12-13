@@ -21,13 +21,13 @@ ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 123 DE 09 DE JUNHO DE 1995.
 
-Aprova o nome do Senhor Devanir An- tônio da Silva para o cargo de Adminis- trador do Município de Alto Alegre dos Parecis.
+Aprova o nome do Senhor Devanir Antônio da Silva para o cargo de Administrador do Município de Alto Alegre dos Parecis.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
 **Art. 1°** - Fica aprovado o nome do Senhor Devanir Antônio da Silva para o cargo de Administrador do Município de Alto Alegre dos Parecis.
 
-Art, 2° - Este Dect;ét~ Legisla~O entra em vigor na data de sua publi- cação. j
+Art, 2° - Este Dect;ét~ Legisla~O entra em vigor na data de sua publicação. j
 
 **Art. 3°** - Revo
 

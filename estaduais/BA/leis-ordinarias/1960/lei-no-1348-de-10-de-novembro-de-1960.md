@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Lei Ordinária"
 numero: "1348"
 data: 1960-11-10
-ementa: "Abre crédito especial no valor de dois milhões, duzentos e setenta e cinco mil cruzeiros (Cr$2.275.000,00) para paga-mento de alugueres."
+ementa: "Abre crédito especial no valor de dois milhões, duzentos e setenta e cinco mil cruzeiros (Cr$2.275.000,00) para pagamento de alugueres."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-1348-de-10-de-novembro-de-1960"
@@ -14,7 +14,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 1.348 DE 10 DE NOVEMBRO DE 1960
 
-Abre crédito especial no valor de dois milhões, duzentos e setenta e cinco mil cruzeiros (Cr$2.275.000,00) para paga-mento de alugueres.
+Abre crédito especial no valor de dois milhões, duzentos e setenta e cinco mil cruzeiros (Cr$2.275.000,00) para pagamento de alugueres.
 
 O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -17,9 +17,9 @@ GOV~RNO DA PARAlsA
 
 LEI N. 967, de 26 de novembro de 1953.
 
-,Dispõe sôb~e a criação do municipio de Solanea~ da comar- ca de igual nome e da outras p~ vidênc1as.
+,Dispõe sôb~e a criação do municipio de Solanea~ da comarca de igual nome e da outras p~ vidênc1as.
 
-o Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei: , A Art. lQ - Fica criado o municipio de Solanea , , , com sede na atual vila do mesmo nome, elevada a categoria de ci- dade. , .
+o Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei: , A Art. lQ - Fica criado o municipio de Solanea , , , com sede na atual vila do mesmo nome, elevada a categoria de cidade. , .
 
 Art. 2Q - O municipio de 6018nea, constituido
 
@@ -69,7 +69,7 @@ gistro Facultativo de Titulos e Documentos, de Protestos de La - - ~ , ~ tra s e
 
 Art. 10Q - Para ocorrer as de."pesas com a exe-
 
-cuçao da presente Lei, ficara o POde;:- Executivo autorizado a a - ~ '. ~ brir um credito especial ate a lmportancia de' 150.000,00 (cen- to e cinquenta mil cruzeiros).
+cuçao da presente Lei, ficara o POde;:- Executivo autorizado a a - ~ '. ~ brir um credito especial ate a lmportancia de' 150.000,00 (cento e cinquenta mil cruzeiros).
 
 Art. llQ - Esta Lei entrara em vigor a partir , - de 30 de Dezembro de 1953, quando tera lugar a instalaçao do no- , A ,
 

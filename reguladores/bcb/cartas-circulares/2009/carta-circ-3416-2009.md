@@ -30,25 +30,25 @@ I - integral - modalidade em que o participante poderá:
 
 a) enviar direta e simultaneamente mensagens informativas ou de transferência de fundos, por ele digitadas, por intermédio de aplicativo disponível em sítio específico na Internet; e
 
-b) enviar arquivos, por intermédio do Serviço de Transferên- cia de Arquivos do Banco Central - PSTA, que contenham exclusivamente mensagens de transferências de fundos do grupo de serviços STR.
+b) enviar arquivos, por intermédio do Serviço de Transferência de Arquivos do Banco Central - PSTA, que contenham exclusivamente mensagens de transferências de fundos do grupo de serviços STR.
 
-II - parcial - modalidade em que o participante poderá soli- citar a inserção, pelo Banco Central do Brasil, das seguintes mensa- gens relativas a ordens de transferência de fundos:
+II - parcial - modalidade em que o participante poderá solicitar a inserção, pelo Banco Central do Brasil, das seguintes mensagens relativas a ordens de transferência de fundos:
 
 a) LDL0004 - IF requisita Transferência do resultado líquido de negociações;
 
-b) LDL0005 - Câmara requisita Transferência do resultado lí- quido de negociações LDL;
+b) LDL0005 - Câmara requisita Transferência do resultado líquido de negociações LDL;
 
-c) LDL0006 - IF ou Câmara requisita transferência por devo- lução de créditos;
+c) LDL0006 - IF ou Câmara requisita transferência por devolução de créditos;
 
 d) LDL0011 - IF requisita Transferência da conta corrente câmara para conta liquidação;
 
-e) LDL0020 - Câmara requisita Transferência do resultado lí- quido;
+e) LDL0020 - Câmara requisita Transferência do resultado líquido;
 
-f) LDL0022 - IF requisita Transferência para depósito opera- cional;
+f) LDL0022 - IF requisita Transferência para depósito operacional;
 
-g) RCO0010 - IF requisita Transferência recursos de compul- sórios para conta Reservas Bancárias;
+g) RCO0010 - IF requisita Transferência recursos de compulsórios para conta Reservas Bancárias;
 
-h) RCO0011 - IF requisita Transferência de Reservas Bancá- rias para compulsórios, exclusivamente quando se tratar de transfe- rência de fundos destinada à liquidação de obrigações interbancárias decorrentes das sessões diárias da Centralizadora da Compensação de Cheques - Compe;
+h) RCO0011 - IF requisita Transferência de Reservas Bancárias para compulsórios, exclusivamente quando se tratar de transferência de fundos destinada à liquidação de obrigações interbancárias decorrentes das sessões diárias da Centralizadora da Compensação de Cheques - Compe;
 
 i) RDC0002 - IF requisita Redesconto intradia;
 
@@ -72,9 +72,9 @@ o)STR0011 - IF requisita Cancelamento de lançamento STR pendente.
 
 7. No fechamento diário do STR, o participante retornará à condição de operação normal, ainda que não tenha solicitado a saída do serviço de contingência.
 
-8. Encerrada a utilização do serviço de contingência, o par- ticipante deverá solicitar o extrato de sua conta, utilizando men- sagem específica para esse fim, constante do Catálogo de Mensagens e de Arquivos da RSFN, e receberá o aviso de cobrança da tarifa pela u- tilização do serviço.
+8. Encerrada a utilização do serviço de contingência, o participante deverá solicitar o extrato de sua conta, utilizando mensagem específica para esse fim, constante do Catálogo de Mensagens e de Arquivos da RSFN, e receberá o aviso de cobrança da tarifa pela utilização do serviço.
 
-9. O algoritmo para cálculo da chave de segurança será infor- mado por correspondência encaminhada pelo Deban e os componentes ne- cessários para o cálculo da chave de segurança, quais sejam, a tabela de números randômicos sequenciais (RDLIST) e a tabela de números ran- dômicos por valor (VLOPER), serão fornecidos preferencialmente por meio eletrônico e devem, juntamente com o algoritmo para o cálculo da chave de segurança, ser objeto de tratamento sigiloso pelo partici- pante, que terá inteira responsabilidade pela sua correta utilização.
+9. O algoritmo para cálculo da chave de segurança será informado por correspondência encaminhada pelo Deban e os componentes necessários para o cálculo da chave de segurança, quais sejam, a tabela de números randômicos sequenciais (RDLIST) e a tabela de números ran- dômicos por valor (VLOPER), serão fornecidos preferencialmente por meio eletrônico e devem, juntamente com o algoritmo para o cálculo da chave de segurança, ser objeto de tratamento sigiloso pelo participante, que terá inteira responsabilidade pela sua correta utilização.
 
 10. Para obter as tabelas RDLIST e VLOPER, o participante deverá seguir as orientações contidas na correspondência citada no item 9, bem como as instruções constantes no Manual da Contingência.
 
@@ -88,7 +88,7 @@ o)STR0011 - IF requisita Cancelamento de lançamento STR pendente.
 
 15. Os procedimentos operacionais para a utilização dos serviços de inserção de mensagem e de transmissão de arquivos em regime de contingência estão estabelecidos no Manual da Contingência.
 
-16. O envio de arquivos, disponível somente para os participan- tes considerados aptos em testes homologatórios específicos definidos pelo Deban, deve, obrigatoriamente, ocorrer enquanto o participante estiver utilizando o serviço de contingência integral e dentro do ho- rário de funcionamento do STR para registro de ordens de transferên- cia de fundos previsto no caput do art. 9º do regulamento anexo à Circular nº 3.100, sendo rejeitados os arquivos que não atenderem a essas premissas.
+16. O envio de arquivos, disponível somente para os participantes considerados aptos em testes homologatórios específicos definidos pelo Deban, deve, obrigatoriamente, ocorrer enquanto o participante estiver utilizando o serviço de contingência integral e dentro do horário de funcionamento do STR para registro de ordens de transferência de fundos previsto no caput do art. 9º do regulamento anexo à Circular nº 3.100, sendo rejeitados os arquivos que não atenderem a essas premissas.
 
 17. O arquivo será submetido à validação, conforme definido no Manual da Contingência, e o resultado da validação será enviado, pela mesma via, ao participante remetente. Se integralmente válido, será disponibilizado, no sítio da contingência na Internet, o resumo das informações constantes do arquivo para que o participante confirme ou cancele o seu envio para processamento.
 
@@ -102,13 +102,13 @@ I - os créditos a favor do participante serão efetivados normalmente;
 
 II - as mensagens geradas no sítio da Internet e as mensagens recebidas anteriormente à entrada em contingência que, naquele momento, estiverem na fila de espera, serão processadas normalmente, de acordo com a regulamentação em vigor;
 
-III - qualquer tentativa de envio de mensagem pelo par- ticipante, por meio da RSFN, resultará em mensagem "GEN0004 - GEN informa Erro de transmissão na mensagem", indicando o código de erro EGEN0021 (ISPB Emissora em Contingência); e
+III - qualquer tentativa de envio de mensagem pelo participante, por meio da RSFN, resultará em mensagem "GEN0004 - GEN informa Erro de transmissão na mensagem", indicando o código de erro EGEN0021 (ISPB Emissora em Contingência); e
 
 IV - o participante contará com o suporte da Gerência de Monitoramento do Deban a qual estiver vinculado.
 
-21. As comunicações telefônicas com a Gerência de Monitora- mento do Deban são gravadas e consideradas firmes e com validade para todos os fins.
+21. As comunicações telefônicas com a Gerência de Monitoramento do Deban são gravadas e consideradas firmes e com validade para todos os fins.
 
-22. Esta Carta-Circular entra em vigor na data de sua publica- ção, quando fica revogada a Carta-Circular nº 3.402, de 23 de junho de 2009.
+22. Esta Carta-Circular entra em vigor na data de sua publicação, quando fica revogada a Carta-Circular nº 3.402, de 23 de junho de 2009.
 
 Brasília, 6 de outubro 2009.
 

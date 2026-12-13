@@ -25,7 +25,7 @@ a) AO NORTE, com o Município de Joazeirinho, por uma linha que parte da porteir
 
 b) - A LESTE, partindo da Fazenda Malhada pela es trada carroçável de Boa Vista, até encontrar o Município de Campina Grande;
 
-c) - AO SUL, com os limites do município de So- ledade com Campina Grande, até encontrar os limites do município de Soledade com o município de São João do Carirí, daí prosseguindo a- té a Fazenda Pendência, com os limites do município de Soledade e
+c) - AO SUL, com os limites do município de Soledade com Campina Grande, até encontrar os limites do município de Soledade com o município de São João do Carirí, daí prosseguindo a- té a Fazenda Pendência, com os limites do município de Soledade e
 
 PUBLICADO NO D.O. DESTA LATA Q Em 23/1 / 1959
 

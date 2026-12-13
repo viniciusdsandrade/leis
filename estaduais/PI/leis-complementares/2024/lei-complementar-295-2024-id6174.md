@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 295, DE 20 DE MAIO DE 2024
 
-Altera a Lei Complementar de nº 12, de 18 de dezembro de 1993, quanto ao regime, procedimentos e processo administrativo disciplinares dos membros no âmbito do Ministério Público do estado do Piauí, criando o instituto Termo de Ajustamento de Conduta Disciplinar - TACD na esfera disciplinar​.
+Altera a Lei Complementar de nº 12, de 18 de dezembro de 1993, quanto ao regime, procedimentos e processo administrativo disciplinares dos membros no âmbito do Ministério Público do estado do Piauí, criando o instituto Termo de Ajustamento de Conduta Disciplinar - TACD na esfera disciplinar.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 “Art. 12..............................................................................................................
 
-XXXV - celebrar ou ﬁrmar Termo de Ajustamento de Conduta Disciplinar quando o acusado for Procurador de Justiça; (NR)
+XXXV - celebrar ou firmar Termo de Ajustamento de Conduta Disciplinar quando o acusado for Procurador de Justiça; (NR)
 
-XXXVI - homologar Termo de Ajustamento de Conduta Disciplinar ﬁrmado nos casos em que seria competente para julgar o processo administrativo disciplinar. (NR) (...)"
+XXXVI - homologar Termo de Ajustamento de Conduta Disciplinar firmado nos casos em que seria competente para julgar o processo administrativo disciplinar. (NR) (...)"
 
 "Art. 16................................................................................................................
 
@@ -33,11 +33,11 @@ VIII - (...)
 
 j) que não homologou Termo de Ajustamento de Conduta Disciplinar. (NR)
 
-XV - ﬁrmar e homologar Termo de Ajustamento de Conduta Disciplinar quando o acusado for o Procurador-Geral de Justiça. (NR) (...)"
+XV - firmar e homologar Termo de Ajustamento de Conduta Disciplinar quando o acusado for o Procurador-Geral de Justiça. (NR) (...)"
 
 "Art. 23................................................................................................................
 
-XIX - homologar Termo de Ajustamento de Conduta Disciplinar ﬁrmado nos casos em
+XIX - homologar Termo de Ajustamento de Conduta Disciplinar firmado nos casos em
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 1
 
@@ -47,7 +47,7 @@ que seria competente para julgar o respectivo processo administrativo disciplina
 
 V - instaurar, de ofício ou por provocação de órgão da Administração Superior do Ministério Público, notícia de fato disciplinar, reclamação disciplinar, sindicância ou processo administrativo disciplinar contra membro da instituição, presidindo-o na forma desta lei; (NR)
 
-XIII - celebrar ou ﬁrmar Termo de Ajustamento de Conduta Disciplinar nos casos em que seria competente para instaurar o respectivo processo administrativo disciplinar. (NR) (...)"
+XIII - celebrar ou firmar Termo de Ajustamento de Conduta Disciplinar nos casos em que seria competente para instaurar o respectivo processo administrativo disciplinar. (NR) (...)"
 
 "Art. 142..............................................................................................................
 
@@ -57,9 +57,9 @@ XIII - celebrar ou ﬁrmar Termo de Ajustamento de Conduta Disciplinar nos casos
 
 "Art. 143..............................................................................................................
 
-**Parágrafo único.** O Corregedor-Geral do Ministério Público, à vista das informações enviadas pelos Procuradores de Justiça, fará aos Promotores de Justiça, por escrito, em caráter reservado, as determinações, orientações ou observações que julgar cabíveis, dando- lhes ciência dos elogios." (NR)
+**Parágrafo único.** O Corregedor-Geral do Ministério Público, à vista das informações enviadas pelos Procuradores de Justiça, fará aos Promotores de Justiça, por escrito, em caráter reservado, as determinações, orientações ou observações que julgar cabíveis, dando-lhes ciência dos elogios." (NR)
 
-"Art. 144. As visitas de inspeção serão realizadas em caráter informal, pelo Corregedor- Geral ou por delegação deste ao Corregedor-Geral Substituto ou a um de seus Assessores, lotados na Corregedoria-Geral, sendo procedimento eventual de veriﬁcação especíﬁca do funcionamento eﬁciente dos órgãos, unidades, cargos ou serviços do Ministério Público, nas hipóteses de evidências de irregularidades, tais como: (NR)
+"Art. 144. As visitas de inspeção serão realizadas em caráter informal, pelo Corregedor- Geral ou por delegação deste ao Corregedor-Geral Substituto ou a um de seus Assessores, lotados na Corregedoria-Geral, sendo procedimento eventual de verificação específica do funcionamento eficiente dos órgãos, unidades, cargos ou serviços do Ministério Público, nas hipóteses de evidências de irregularidades, tais como: (NR)
 
 I - abusos, erros ou omissões que incompatibilizem o membro do Ministério Público para o exercício do cargo ou função;
 
@@ -71,31 +71,31 @@ III - descumprimento de dever funcional ou procedimento incorreto.
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 2
 
-"Art. 145. A correição ordinária será efetuada pelo Corregedor-Geral, diretamente ou por delegação de competência, inclusive, para seus Assessores, com a ﬁnalidade de veriﬁcar a regularidade do serviço, a eﬁciência, pontualidade, assiduidade e integridade dos membros do Ministério Público, no exercício de suas funções, bem como a observância ao cumprimento de seus deveres funcionais e das normas e determinações de caráter obrigatório, advindas do Conselho, da Corregedoria Nacional do Ministério Público, da Procuradoria-Geral de Justiça e da Corregedoria-Geral do Ministério Público do Estado do Piauí. (NR)
+"Art. 145. A correição ordinária será efetuada pelo Corregedor-Geral, diretamente ou por delegação de competência, inclusive, para seus Assessores, com a finalidade de verificar a regularidade do serviço, a eficiência, pontualidade, assiduidade e integridade dos membros do Ministério Público, no exercício de suas funções, bem como a observância ao cumprimento de seus deveres funcionais e das normas e determinações de caráter obrigatório, advindas do Conselho, da Corregedoria Nacional do Ministério Público, da Procuradoria-Geral de Justiça e da Corregedoria-Geral do Ministério Público do Estado do Piauí. (NR)
 
 **§ 1º** A Corregedoria-Geral realizará, anualmente, correições ordinárias, em no mínimo um terço dos órgãos de execução. (NR)
 
 **§ 3º** O Corregedor-Geral poderá, desde logo, adotar as providências de sua atribuição e propor ao Conselho Superior a adoção das demais medidas cabíveis, à vista do apurado em suas atividades de correição e inspeção. (NR)
 
-**§ 4º** O relatório ﬁnal da correição será levado ao conhecimento do Conselho Superior para ciência e adoção de eventuais providências no âmbito de suas atribuições, ouvido o membro do Ministério Público diretamente interessado. (NR)
+**§ 4º** O relatório final da correição será levado ao conhecimento do Conselho Superior para ciência e adoção de eventuais providências no âmbito de suas atribuições, ouvido o membro do Ministério Público diretamente interessado. (NR)
 
-**§ 5º** O relatório ﬁnal da correição, nas constatações relativas à seara eleitoral, será levado ao conhecimento do Procurador Regional Eleitoral, para ciência e adoção de eventuais providências no âmbito de suas atribuições." (NR)
+**§ 5º** O relatório final da correição, nas constatações relativas à seara eleitoral, será levado ao conhecimento do Procurador Regional Eleitoral, para ciência e adoção de eventuais providências no âmbito de suas atribuições." (NR)
 
-"Art. 146. A correição extraordinária será realizada pelo Corregedor-Geral, de ofício ou por determinação do Conselho Nacional do Ministério Público, da Corregedoria Nacional do Ministério Público, da Procuradoria-Geral de Justiça, do Colégio de Procuradores de Justiça ou do Conselho Superior do Ministério Público, para a veriﬁcação do funcionamento eﬁciente de órgão não contemplado no calendário de correições ou avaliar a atuação em uma matéria específica. (NR) (...)"
+"Art. 146. A correição extraordinária será realizada pelo Corregedor-Geral, de ofício ou por determinação do Conselho Nacional do Ministério Público, da Corregedoria Nacional do Ministério Público, da Procuradoria-Geral de Justiça, do Colégio de Procuradores de Justiça ou do Conselho Superior do Ministério Público, para a verificação do funcionamento eficiente de órgão não contemplado no calendário de correições ou avaliar a atuação em uma matéria específica. (NR) (...)"
 
 "Art. 147. Com base nas observações feitas nas inspeções ou correições, o Corregedor- Geral poderá expedir determinações, orientações e recomendações, de caráter geral ou não, aos Procuradores e Promotores de Justiça. (NR)
 
-**§ 1º** As determinações terão caráter especíﬁco, obrigatório e com prazo determinado para cumprimento, bem como se destinarão ao saneamento de eventuais atrasos processuais ou procedimentais e à observância dos deveres funcionais. (NR)
+**§ 1º** As determinações terão caráter específico, obrigatório e com prazo determinado para cumprimento, bem como se destinarão ao saneamento de eventuais atrasos processuais ou procedimentais e à observância dos deveres funcionais. (NR)
 
-**§ 2º** As orientações terão caráter especíﬁco, não vinculativo e atenderão às consultas gerais efetuadas perante o órgão correicional. (NR)
+**§ 2º** As orientações terão caráter específico, não vinculativo e atenderão às consultas gerais efetuadas perante o órgão correicional. (NR)
 
 **§ 3º** As recomendações terão caráter geral, sem vinculação e servirão para indicar aspectos gerais ou específicos da atuação finalística dos membros." (NR)
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 3
 
-"Art. 148. Sempre que, em correição ou visita de inspeção, veriﬁcar-se a violação dos deveres impostos aos membros do Ministério Público, o órgão de correição tomará notas reservadas do que coligir o exame dos autos, livros, papéis e das demais informações obtidas de sistema informatizado ou de quaisquer pessoas, desde que colhidas e/ou obtidas por meios lícitos, e, após relatório, estes deverão ser encaminhados ao Corregedor-Geral para análise acerca de instauração do devido procedimento disciplinar adequado à hipótese ou para o seu devido encaminhamento à autoridade competente para promover a instauração da adequada persecução disciplinar. (NR)
+"Art. 148. Sempre que, em correição ou visita de inspeção, verificar-se a violação dos deveres impostos aos membros do Ministério Público, o órgão de correição tomará notas reservadas do que coligir o exame dos autos, livros, papéis e das demais informações obtidas de sistema informatizado ou de quaisquer pessoas, desde que colhidas e/ou obtidas por meios lícitos, e, após relatório, estes deverão ser encaminhados ao Corregedor-Geral para análise acerca de instauração do devido procedimento disciplinar adequado à hipótese ou para o seu devido encaminhamento à autoridade competente para promover a instauração da adequada persecução disciplinar. (NR)
 
-**Parágrafo único.** Quando no curso da visita de inspeção ou correição ou mediante acusação documentada, veriﬁcar-se possível ocorrência de prática de infração disciplinar, esta será imediatamente comunicada ao Corregedor-Geral, para as mesmas ﬁnalidades do caput. (NR) (...)"
+**Parágrafo único.** Quando no curso da visita de inspeção ou correição ou mediante acusação documentada, verificar-se possível ocorrência de prática de infração disciplinar, esta será imediatamente comunicada ao Corregedor-Geral, para as mesmas finalidades do caput. (NR) (...)"
 
 "Art. 151. ..........................................................................................................
 
@@ -123,7 +123,7 @@ imposição. (NR) (...)"
 
 "Art. 157. A pena de demissão será aplicada aos membros não vitaliciados no cargo, nos casos de: (NR)
 
-VIII - nas hipóteses de infração disciplinar tipiﬁcada com base no art. 150 desta Lei." (NR)
+VIII - nas hipóteses de infração disciplinar tipificada com base no art. 150 desta Lei." (NR)
 
 "Art. 158..............................................................................................................
 
@@ -143,9 +143,9 @@ II - ao Conselho Superior do Ministério Público para a aplicação de quaisque
 
 **§ 4º** É vedado ao Conselho Superior do Ministério Público, na hipótese do parágrafo anterior, fazer retornar ao Procurador-Geral de Justiça os autos do processo disciplinar, cabendo ao referido Colegiado, nesse caso, decidir pela absolvição ou pela aplicação de quaisquer das penas disciplinares previstas nesta Lei. (NR)
 
-**§ 5º** Quando o Conselho Superior do Ministério Público decidir pela aplicação da pena de disponibilidade, remeterá os autos ao Procurador-Geral de Justiça, para os ﬁns do artigo 23, inciso VIII, desta Lei. (NR)
+**§ 5º** Quando o Conselho Superior do Ministério Público decidir pela aplicação da pena de disponibilidade, remeterá os autos ao Procurador-Geral de Justiça, para os fins do artigo 23, inciso VIII, desta Lei. (NR)
 
-**§ 6º** As decisões aplicadas de pena disciplinar, constarão do prontuário do infrator, com menção dos fatos que lhe deram causa, devendo o Setor de Recursos Humanos manter cadastro especíﬁco e atualizado das penalidades aplicadas aos membros do Ministério
+**§ 6º** As decisões aplicadas de pena disciplinar, constarão do prontuário do infrator, com menção dos fatos que lhe deram causa, devendo o Setor de Recursos Humanos manter cadastro específico e atualizado das penalidades aplicadas aos membros do Ministério
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 5
 
@@ -153,15 +153,15 @@ Público. (NR)
 
 **§ 7º** As decisões condenatórias transitadas em julgado serão comunicadas à Corregedoria Geral, no prazo de até 05(cinco) dias, acompanhadas com cópia da certidão de trânsito em julgado e do ato de aplicação da sanção. (NR)
 
-**§ 8º** Na aplicação das penas disciplinares previstas nesta Lei, durante a dosimetria e ﬁxação da sanção disciplinar in concreto, deverão ser consideradas, por meio da realização de um juízo de ponderação que leve em consideração circunstâncias e aspectos atenuantes e agravantes a seguir discriminados: (NR)
+**§ 8º** Na aplicação das penas disciplinares previstas nesta Lei, durante a dosimetria e fixação da sanção disciplinar in concreto, deverão ser consideradas, por meio da realização de um juízo de ponderação que leve em consideração circunstâncias e aspectos atenuantes e agravantes a seguir discriminados: (NR)
 
 I - a natureza e gravidade da infração, os danos que dela provierem para o serviço e para a imagem da instituição;
 
-II - os antecedentes funcionais do infrator, bem como a sua postura durante a persecução disciplinar como a sua colaboração voluntária com a investigação para a elucidação dos fatos ou, contrariamente, a criação de obstáculos e embaraços com o ﬁm de tumultuar a investigação como deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso, opuser resistência injustiﬁcada ao andamento do procedimento, proceder de modo temerário em qualquer incidente ou ato do procedimento, provocar incidente manifestamente infundado e interpuser recurso com intuito manifestamente protelatório;
+II - os antecedentes funcionais do infrator, bem como a sua postura durante a persecução disciplinar como a sua colaboração voluntária com a investigação para a elucidação dos fatos ou, contrariamente, a criação de obstáculos e embaraços com o fim de tumultuar a investigação como deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso, opuser resistência injustificada ao andamento do procedimento, proceder de modo temerário em qualquer incidente ou ato do procedimento, provocar incidente manifestamente infundado e interpuser recurso com intuito manifestamente protelatório;
 
 III - a reincidência, bem como a existência ou inexistência de outro processo disciplinar em andamento e a adesão e conclusão de planos de atuação finalística.
 
-**§ 9º** É vedada a aplicação por analogia de qualquer sanção disciplinar que não se encontre expressamente prevista nesta lei, não se admitindo, consequentemente, em nenhuma hipótese, como fundamento idôneo para excepcionar tal vedação, a invocação do art. 161, ressalvada a possibilidade de se aplicar sanção com base em lei que também deﬁne a infração disciplinar correspondente ou residual a qual o membro tenha praticado, nos termos de norma remissiva como a disposta no cap​ut do art. 150 ou código de ética aplicável ao membro do Ministério Público." (NR)
+**§ 9º** É vedada a aplicação por analogia de qualquer sanção disciplinar que não se encontre expressamente prevista nesta lei, não se admitindo, consequentemente, em nenhuma hipótese, como fundamento idôneo para excepcionar tal vedação, a invocação do art. 161, ressalvada a possibilidade de se aplicar sanção com base em lei que também define a infração disciplinar correspondente ou residual a qual o membro tenha praticado, nos termos de norma remissiva como a disposta no caput do art. 150 ou código de ética aplicável ao membro do Ministério Público." (NR)
 
 "Art. 161. Aos casos omissos em procedimentos ou processos disciplinares, como também na hipótese de lacuna na legislação vigente no âmbito do Ministério Público do Estado do Piauí sobre matéria disciplinar, aplicam-se subsidiariamente, nesta ordem, as normas vigentes no âmbito do Conselho Nacional do Ministério Público, da Lei Orgânica do Ministério Público da União, da lei de processo administrativo no âmbito da Administração Pública do Estado do Piauí, do Estatuto dos Servidores Públicos Civis do Estado do Piauí, da lei de processo administrativo no âmbito da Administração Pública Federal, do Código de Processo Penal, do Código de Processo Civil, do Código Penal, como também o entendimento e a práxis administrativa consolidados no âmbito correicional em órgãos do Estado do Piauí e/ou da União." (NR)
 
@@ -175,7 +175,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 6
 
 III - em seis anos, a falta punível com a demissão ou disponibilidade. (NR)
 
-**Parágrafo único.** A conduta caracterizada como infração disciplinar, também, prevista ou tipiﬁcada na lei penal como crime submete-se ao mesmo prazo prescricional, previsto na
+**Parágrafo único.** A conduta caracterizada como infração disciplinar, também, prevista ou tipificada na lei penal como crime submete-se ao mesmo prazo prescricional, previsto na
 
 lei penal, para o crime correspondente, independentemente de ter sido instaurado ou não qualquer procedimento de investigação criminal ou de eventual oferecimento ou recebimento de denúncia concernente ao ilícito penal. (NR) (...)"
 
@@ -203,7 +203,7 @@ V - a vigência de Termo de Ajustamento de Conduta Disciplinar a partir da sua c
 
 VI - eventual ordem ou decisão judicial que determine a suspensão da tramitação, andamento ou processamento de procedimentos disciplinares previstos no caput do art. 165. (NR)
 
-**Parágrafo único.** Cessada a causa de suspensão do ﬂuxo do prazo prescricional, o prazo recomeçará a correr a partir do marco temporal de contagem de onde havia parado." (NR)
+**Parágrafo único.** Cessada a causa de suspensão do fluxo do prazo prescricional, o prazo recomeçará a correr a partir do marco temporal de contagem de onde havia parado." (NR)
 
 **Art. 164.** .............................................................................................................
 
@@ -217,31 +217,31 @@ PRELIMINARES contida no CAPÍTULO X DO REGIME DISCIPLINAR passa a vigorar conten
 
 título “DOS PROCEDIMENTOS E DO PROCESSO ADMINISTRATIVO DISCIPLINARES DISPOSIÇÕES GERAIS” com as seguintes subseções contendo alterações, acréscimos e nova organização topográfica de seus dispositivos que passam a vigorar da seguinte forma: "SEÇÃO V DOS PROCEDIMENTOS E DO PROCESSO ADMINISTRATIVO DISCIPLINARES DISPOSIÇÕES GERAIS
 
-**Art. 165.** A apuração das infrações funcionais será realizada pelos procedimentos disciplinares notícia de fato disciplinar, reclamação disciplinar, sindicância ou processo administrativo disciplinar que serão instaurados, de oﬁcio ou mediante representação de qualquer autoridade ou pessoa interessada, pelo Corregedor-Geral do Ministério Público ou por outra autoridade com competência prevista nesta lei para promover a instauração, assegurados a ampla defesa e contraditório na forma da lei. (NR)
+**Art. 165.** A apuração das infrações funcionais será realizada pelos procedimentos disciplinares notícia de fato disciplinar, reclamação disciplinar, sindicância ou processo administrativo disciplinar que serão instaurados, de oficio ou mediante representação de qualquer autoridade ou pessoa interessada, pelo Corregedor-Geral do Ministério Público ou por outra autoridade com competência prevista nesta lei para promover a instauração, assegurados a ampla defesa e contraditório na forma da lei. (NR)
 
 **§ 1º** A instrução dos procedimentos disciplinares previstos no caput correrão em segredo, a ela só tendo acesso o sindicado ou acusado em um processo administrativo disciplinar, o seu defensor, os membros da respectiva comissão sindicante ou processante, o membro com delegação para realizar atos instrutórios na sindicância ou processo administrativo disciplinar, além do Corregedor-Geral do Ministério Público, bem como eventual unidade ou órgão por onde o procedimento necessite tramitar. (NR)
 
-**§ 2º** Enquanto a fase de instrução estiver em curso, é vedada a divulgação a terceiros de qualquer informação concernente a procedimento disciplinar, salvo quando autorizado previamente pelo Corregedor-Geral ou Presidente da Comissão e não comprometer a eﬁcácia ou instrumentalidade das diligências ou atos de investigação em curso nas hipóteses previstas em lei ou quando forem destinadas ao Poder Judiciário, Tribunal de Contas, Conselho Nacional do Ministério Público e a outros órgãos, unidades ou entidades legalmente habilitadas para receberem a informação. (NR)
+**§ 2º** Enquanto a fase de instrução estiver em curso, é vedada a divulgação a terceiros de qualquer informação concernente a procedimento disciplinar, salvo quando autorizado previamente pelo Corregedor-Geral ou Presidente da Comissão e não comprometer a eficácia ou instrumentalidade das diligências ou atos de investigação em curso nas hipóteses previstas em lei ou quando forem destinadas ao Poder Judiciário, Tribunal de Contas, Conselho Nacional do Ministério Público e a outros órgãos, unidades ou entidades legalmente habilitadas para receberem a informação. (NR)
 
-**§ 3º** O acesso à informação obtida, por meio da autorização prevista no parágrafo anterior, quando classiﬁcada como sigilosa, pela decisão autorizadora do Corregedor- Geral ou do Presidente da Comissão, cria a obrigação de resguardar o sigilo para aquele que a obteve, inclusive, para o membro investigado ou acusado e seu defensor, que deverá em todo e qualquer caso observar os §§1º e 2º. (NR)
+**§ 3º** O acesso à informação obtida, por meio da autorização prevista no parágrafo anterior, quando classificada como sigilosa, pela decisão autorizadora do Corregedor- Geral ou do Presidente da Comissão, cria a obrigação de resguardar o sigilo para aquele que a obteve, inclusive, para o membro investigado ou acusado e seu defensor, que deverá em todo e qualquer caso observar os §§1º e 2º. (NR)
 
-**§ 4º** A divulgação, pelo membro investigado, acusado ou na condição de defensor dativo, das informações concernentes aos procedimentos previstos no caput em desacordo com as hipóteses previstas nos parágrafos anteriores, conﬁgura a infração disciplinar prevista no art. 157, inciso III, desta Lei, sujeitando-o à pena disciplinar de demissão ou disponibilidade, nos termos do caput do precitado artigo ou do art. 158 da aludida lei orgânica, ressalvada a possibilidade de encaminhamento à Ordem dos Advogados do Brasil para a apuração de infração disciplinar e/ou ética quando a divulgação nessa hipótese for realizada por advogado, sem prejuízo da apuração das responsabilidades civil e criminal na forma da lei. (NR)
+**§ 4º** A divulgação, pelo membro investigado, acusado ou na condição de defensor dativo, das informações concernentes aos procedimentos previstos no caput em desacordo com as hipóteses previstas nos parágrafos anteriores, configura a infração disciplinar prevista no art. 157, inciso III, desta Lei, sujeitando-o à pena disciplinar de demissão ou disponibilidade, nos termos do caput do precitado artigo ou do art. 158 da aludida lei orgânica, ressalvada a possibilidade de encaminhamento à Ordem dos Advogados do Brasil para a apuração de infração disciplinar e/ou ética quando a divulgação nessa hipótese for realizada por advogado, sem prejuízo da apuração das responsabilidades civil e criminal na forma da lei. (NR)
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 8
 
 e criminal na forma da lei. (NR)
 
-**§ 5º** Eventual manejo ou oposição, na via administrativa, de meio de impugnação ou exceção, pelo membro investigado ou acusado, bem como pelo seu defensor, durante o curso dos procedimentos previstos no caput, não suspenderá a sua tramitação nem o seu processamento e caso, ao ﬁnal da instrução do procedimento, haja a comprovação de que o meio de impugnação ou exceção se tratara apenas de um estratagema para criar obstáculos e embaraços com o ﬁm de tumultuar a investigação, como deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso, opuser resistência injustiﬁcada ao andamento do procedimento, proceder de modo temerário em qualquer incidente ou ato do procedimento, provocar incidente manifestamente infundado e interpuser recurso com intuito manifestamente protelatório, deverá ocorrer a exasperação da pena disciplinar durante o processo de individualização da sanção disciplinar, nos termos do art. 160, §8º, inciso II, desta lei. (NR)
+**§ 5º** Eventual manejo ou oposição, na via administrativa, de meio de impugnação ou exceção, pelo membro investigado ou acusado, bem como pelo seu defensor, durante o curso dos procedimentos previstos no caput, não suspenderá a sua tramitação nem o seu processamento e caso, ao final da instrução do procedimento, haja a comprovação de que o meio de impugnação ou exceção se tratara apenas de um estratagema para criar obstáculos e embaraços com o fim de tumultuar a investigação, como deduzir pretensão ou defesa contra texto expresso de lei ou fato incontroverso, opuser resistência injustificada ao andamento do procedimento, proceder de modo temerário em qualquer incidente ou ato do procedimento, provocar incidente manifestamente infundado e interpuser recurso com intuito manifestamente protelatório, deverá ocorrer a exasperação da pena disciplinar durante o processo de individualização da sanção disciplinar, nos termos do art. 160, §8º, inciso II, desta lei. (NR)
 
-**§ 6º** As petições, representações ou notícias de fato que tenham como objeto fatos que, ao menos em tese, autorizem a instauração dos procedimentos disciplinares previstos no caput, deverão ser acompanhadas da qualiﬁcação do autor, mediante a informação de seu nome completo e a apresentação de cópia dos documentos de identidade, inscrição no Cadastro das Pessoas Físicas - CPF ou no Cadastro Nacional das Pessoas Jurídicas - CNPJ, comprovante de endereço, bem como e-mail em que possa ser contatado, sob pena de não serem conhecidas pelo Corregedor-Geral ou pela autoridade com competência para realizar, no caso concreto, o seu juízo de admissibilidade, ressalvada a hipótese do § 9º deste artigo. (NR)
+**§ 6º** As petições, representações ou notícias de fato que tenham como objeto fatos que, ao menos em tese, autorizem a instauração dos procedimentos disciplinares previstos no caput, deverão ser acompanhadas da qualificação do autor, mediante a informação de seu nome completo e a apresentação de cópia dos documentos de identidade, inscrição no Cadastro das Pessoas Físicas - CPF ou no Cadastro Nacional das Pessoas Jurídicas - CNPJ, comprovante de endereço, bem como e-mail em que possa ser contatado, sob pena de não serem conhecidas pelo Corregedor-Geral ou pela autoridade com competência para realizar, no caso concreto, o seu juízo de admissibilidade, ressalvada a hipótese do § 9º deste artigo. (NR)
 
-**§ 7º** A autoridade com competência para realizar, no caso concreto, o juízo de admissibilidade que antecede à autuação e/ou instauração dos procedimentos disciplinares previstos no caput, ao veriﬁcar que o expediente previsto no parágrafo anterior não preenche os requisitos legais, apresenta irregularidades capazes de diﬁcultar a análise e julgamento, ou, ainda, contenha cumulação de pedidos que não guardem pertinência temática ou lógica entre si, determinará que o autor, no prazo de 05 (cinco) dias, a emende ou a complete, indicando com precisão o que deve ser corrigido, completado ou esclarecido, sob pena de arquivamento. (NR)
+**§ 7º** A autoridade com competência para realizar, no caso concreto, o juízo de admissibilidade que antecede à autuação e/ou instauração dos procedimentos disciplinares previstos no caput, ao verificar que o expediente previsto no parágrafo anterior não preenche os requisitos legais, apresenta irregularidades capazes de dificultar a análise e julgamento, ou, ainda, contenha cumulação de pedidos que não guardem pertinência temática ou lógica entre si, determinará que o autor, no prazo de 05 (cinco) dias, a emende ou a complete, indicando com precisão o que deve ser corrigido, completado ou esclarecido, sob pena de arquivamento. (NR)
 
-**§ 8º** Se a petição apresentada por procurador não estiver acompanhada do instrumento de mandato, do qual constem poderes especiais para essa ﬁnalidade, a autoridade mencionada no parágrafo anterior estabelecerá o prazo de 05 (cinco) dias, prorrogável, nos casos de ato considerado urgente ou para evitar preclusão, decadência ou prescrição, por igual período, para exibição da procuração, sob pena de arquivamento. (AC)
+**§ 8º** Se a petição apresentada por procurador não estiver acompanhada do instrumento de mandato, do qual constem poderes especiais para essa finalidade, a autoridade mencionada no parágrafo anterior estabelecerá o prazo de 05 (cinco) dias, prorrogável, nos casos de ato considerado urgente ou para evitar preclusão, decadência ou prescrição, por igual período, para exibição da procuração, sob pena de arquivamento. (AC)
 
-**§ 9º** A autoridade mencionada no §7º, mediante despacho fundamentado, considerará suprida a eventual ausência de qualiﬁcação ou defeito de representação e dará prosseguimento ao feito, quando a gravidade e/ou a relevância dos fatos noticiados exigirem apuração, caso em que a Corregedoria-Geral ou autoridade ou comissão processante constará como autora. (NR)
+**§ 9º** A autoridade mencionada no §7º, mediante despacho fundamentado, considerará suprida a eventual ausência de qualificação ou defeito de representação e dará prosseguimento ao feito, quando a gravidade e/ou a relevância dos fatos noticiados exigirem apuração, caso em que a Corregedoria-Geral ou autoridade ou comissão processante constará como autora. (NR)
 
-**§ 10.** As comunicações, notiﬁcações e intimações no âmbito dos procedimentos disciplinares previstos no caput ocorrerão, preferencialmente, via correio eletrônico,
+**§ 10.** As comunicações, notificações e intimações no âmbito dos procedimentos disciplinares previstos no caput ocorrerão, preferencialmente, via correio eletrônico,
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 9
 
@@ -261,7 +261,7 @@ aplicativo de mensagens instantâneas ou recursos tecnológicos similares, obser
 
 **Art. 166.** Os prazos serão computados excluindo o dia do começo e incluindo o do vencimento. (NR)
 
-**§ 1º** Os dias do começo e do vencimento do prazo serão protraídos para o primeiro dia útil seguinte, se coincidirem com ﬁm de semana, feriado, dia sem expediente ou em que o expediente no Ministério Público e/ou na Procuradoria Geral de Justiça for encerrado antes ou iniciado depois do horário normal. (NR)
+**§ 1º** Os dias do começo e do vencimento do prazo serão protraídos para o primeiro dia útil seguinte, se coincidirem com fim de semana, feriado, dia sem expediente ou em que o expediente no Ministério Público e/ou na Procuradoria Geral de Justiça for encerrado antes ou iniciado depois do horário normal. (NR)
 
 **§ 2º** Na contagem de prazo em dias, computar-se-ão dias corridos. (NR)
 
@@ -277,7 +277,7 @@ III - à juntada aos autos do mandado cumprido, quando houver;
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 10
 
-IV - ao ﬁm da dilação assinada pelo Corregedor-Geral ou presidente da Comissão, quando a citação ou a intimação for por edital;
+IV - ao fim da dilação assinada pelo Corregedor-Geral ou presidente da Comissão, quando a citação ou a intimação for por edital;
 
 V - à data de juntada do comunicado de realização do ato pela autoridade deprecada ou, não havendo esse, a data de juntada da carta precatória aos autos de origem devidamente cumprida, quando a citação ou a intimação se realizar em cumprimento de carta; e
 
@@ -293,7 +293,7 @@ VII - à data de publicação no Diário Oficial eletrônico da instituição, q
 
 **§ 1º** Nas hipóteses previstas em lei e naquelas em que a preservação do direito à intimidade assim o recomendar, as audiências poderão ser realizadas em caráter reservado, com a presença apenas do Corregedor-Geral ou presidente da Comissão, bem como dos demais membros da Comissão ou da Corregedoria Geral encarregados da instrução, dos servidores eventualmente designados para auxiliar nos trabalhos, das partes e de seus advogados. (NR)
 
-**§ 2º** As audiências poderão ser realizadas por meio de videoconferência, conforme determinação por despacho fundamentado do Corregedor-Geral ou presidente da Comissão, sempre que houver motivo justiﬁcado, sendo as oitivas gravadas em mídia própria que será fornecida às partes. (NR)
+**§ 2º** As audiências poderão ser realizadas por meio de videoconferência, conforme determinação por despacho fundamentado do Corregedor-Geral ou presidente da Comissão, sempre que houver motivo justificado, sendo as oitivas gravadas em mídia própria que será fornecida às partes. (NR)
 
 **Art. 166-B.** O Secretário dos trabalhos lavrará a Ata de Audiência, na qual registrará o número do procedimento a que ela se referir, o dia e a hora da abertura e do encerramento, o motivo de sua realização, o nome da autoridade que a tiver presidido, bem como das partes e de seus respectivos advogados, se presentes, e, ainda, eventuais requerimentos verbais e ocorrências. (NR)
 
@@ -301,7 +301,7 @@ VII - à data de publicação no Diário Oficial eletrônico da instituição, q
 
 **Art. 166-C.** Concluindo o Corregedor-Geral ou autoridade competente pela instauração de reclamação disciplinar, sindicância ou processo administrativo disciplinar contra membro do Ministério Público, deverá ser feita, na capa dos autos físicos ou em campo correspondente quando se tratar de autos eletrônicos, a anotação do prazo prescricional aplicável, em tese, à penalidade das infrações disciplinares que tenham motivado a instauração do procedimento. (NR)
 
-**§ 1º** O termo ﬁnal do prazo de prescrição a ser aposto na capa dos autos e registrado no
+**§ 1º** O termo final do prazo de prescrição a ser aposto na capa dos autos e registrado no
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 11
 
@@ -319,7 +319,7 @@ sistema informatizado deverá tomar como base a pena mínima ou correspondente a
 
 **§ 1º** Celebrado o Termo de Ajustamento de Conduta Disciplinar este será remetido, no prazo de cinco dias, à autoridade competente para homologação. (NR)
 
-**§ 2º** Se a autoridade competente homologar o Termo de Ajustamento de Conduta Disciplinar, remeterá os autos à Corregedoria-Geral para sua implementação, ﬁscalização e acompanhamento do seu cumprimento e eficácia. (NR)
+**§ 2º** Se a autoridade competente homologar o Termo de Ajustamento de Conduta Disciplinar, remeterá os autos à Corregedoria-Geral para sua implementação, fiscalização e acompanhamento do seu cumprimento e eficácia. (NR)
 
 **§ 3º** Não sendo homologado o Termo de Ajustamento de Conduta Disciplinar, deverá ser instaurado o processo administrativo disciplinar. (NR)
 
@@ -329,15 +329,15 @@ sistema informatizado deverá tomar como base a pena mínima ou correspondente a
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 12
 
-**§ 6º** O Termo de Ajustamento de Conduta Disciplinar ﬁrmado em desacordo com as disposições regulamentares aplicáveis é nulo, não se aplicando a regra prevista no art. 189, §§1º, 2º e 3º desta lei. (NR)
+**§ 6º** O Termo de Ajustamento de Conduta Disciplinar firmado em desacordo com as disposições regulamentares aplicáveis é nulo, não se aplicando a regra prevista no art. 189, §§1º, 2º e 3º desta lei. (NR)
 
 **§ 7º** A concessão irregular dos benefícios inerentes ao instituto do Termo de Ajustamento de Conduta Disciplinar sujeitará à responsabilização de quem deu causa conforme as disposições legais e infralegais aplicáveis. (NR)
 
 ###### Subseção I Da Notícia de Fato Disciplinar
 
-**Art. 167.** A notícia de fato disciplinar constitui procedimento prévio à instauração de reclamação disciplinar, de sindicância ou de processo administrativo disciplinar, quando se mostrar conveniente à instrução disciplinar futura e para se delimitar precisamente a identiﬁcação dos noticiados e/ou a conduta com potencial de repercussão no âmbito disciplinar, possibilitando a solicitação de informações aos órgãos e membros do Ministério Público. (NR)
+**Art. 167.** A notícia de fato disciplinar constitui procedimento prévio à instauração de reclamação disciplinar, de sindicância ou de processo administrativo disciplinar, quando se mostrar conveniente à instrução disciplinar futura e para se delimitar precisamente a identificação dos noticiados e/ou a conduta com potencial de repercussão no âmbito disciplinar, possibilitando a solicitação de informações aos órgãos e membros do Ministério Público. (NR)
 
-**§ 1º** A notícia de fato disciplinar conterá como registros somente a identiﬁcação do noticiante e o objeto da comunicação. (NR)
+**§ 1º** A notícia de fato disciplinar conterá como registros somente a identificação do noticiante e o objeto da comunicação. (NR)
 
 **§ 2º** A notícia de fato disciplinar poderá ser indeferida de plano nas seguintes hipóteses de: (NR)
 
@@ -347,7 +347,7 @@ II - manifesta ausência de caráter disciplinar ao se delimitar a conduta notic
 
 III - manifesta ausência de atribuição da Corregedoria Geral ou de autoridade do Ministério Público com atribuição natural para promover a persecução disciplinar no caso concreto;
 
-IV - ausência de elementos de informação mínimos que viabilize a deﬂagração do início de uma apuração; e
+IV - ausência de elementos de informação mínimos que viabilize a deflagração do início de uma apuração; e
 
 V - o fato narrado já for objeto de investigação disciplinar no âmbito do Ministério Público do Estado do Piauí;
 
@@ -369,27 +369,27 @@ notícia de fato disciplinar em reclamação disciplinar ou determinar, desde lo
 
 ###### Subseção II Da Reclamação Disciplinar
 
-**Art. 168.** A reclamação disciplinar é o procedimento investigativo prévio que tem por ﬁnalidade elucidar o objeto da notícia de falta disciplinar atribuída a membro do Ministério Público. (NR)
+**Art. 168.** A reclamação disciplinar é o procedimento investigativo prévio que tem por finalidade elucidar o objeto da notícia de falta disciplinar atribuída a membro do Ministério Público. (NR)
 
-**§ 1º** São requisitos de admissibilidade da reclamação disciplinar a descrição objetiva dos fatos, a identiﬁcação do representado e a qualiﬁcação do representante, bem como os requisitos previstos nas disposições do §§ 6º ao 9º do art. 165, sob pena de indeferimento liminar. (NR)
+**§ 1º** São requisitos de admissibilidade da reclamação disciplinar a descrição objetiva dos fatos, a identificação do representado e a qualificação do representante, bem como os requisitos previstos nas disposições do §§ 6º ao 9º do art. 165, sob pena de indeferimento liminar. (NR)
 
 **§ 2º** Diante da gravidade, relevância ou verossimilhança dos fatos noticiados, poderá a autoridade com competência para realizar, no caso concreto, o juízo de admissibilidade que antecede à autuação ou instauração dos procedimentos disciplinares previstos no caput do art. 165, por meio de decisão fundamentada, considerar suprida a ausência de qualificação e, de ofício, prosseguir na instrução. (NR)
 
-**§ 3º** Considera-se autoridade competente para instaurar a reclamação disciplinar, bem como para ﬁns do parágrafo anterior, aquela que detém a competência para instaurar a sindicância e/ou o processo administrativo disciplinar correlato. (NR)
+**§ 3º** Considera-se autoridade competente para instaurar a reclamação disciplinar, bem como para fins do parágrafo anterior, aquela que detém a competência para instaurar a sindicância e/ou o processo administrativo disciplinar correlato. (NR)
 
-**§ 4º** Até decisão deﬁnitiva sobre a matéria, a autoridade, mencionada no §2º, poderá conferir tratamento sigiloso em relação aos dados referentes à autoria da reclamação. (NR)
+**§ 4º** Até decisão definitiva sobre a matéria, a autoridade, mencionada no §2º, poderá conferir tratamento sigiloso em relação aos dados referentes à autoria da reclamação. (NR)
 
-**Art. 168-A.** A autoridade mencionada no §2º do art. 168, não entendendo pelo arquivamento de plano da reclamação disciplinar, notiﬁcará o reclamado para, no prazo máximo de 10 (dez) dias, prestar informações e juntar documentos que entender pertinentes. (NR)
+**Art. 168-A.** A autoridade mencionada no §2º do art. 168, não entendendo pelo arquivamento de plano da reclamação disciplinar, notificará o reclamado para, no prazo máximo de 10 (dez) dias, prestar informações e juntar documentos que entender pertinentes. (NR)
 
 **Art. 168-B.** Inerte o reclamado ou prestadas as informações e cumpridas as diligências determinadas, a autoridade mencionada no §2º do art. 168 poderá, por despacho fundamentado: (NR)
 
-I - rejeitar, de plano, o pedido, se estiver insuﬁcientemente instruído ou não preencher os requisitos previstos no art. 168, §1º;
+I - rejeitar, de plano, o pedido, se estiver insuficientemente instruído ou não preencher os requisitos previstos no art. 168, §1º;
 
 II - negar seguimento à reclamação, por ser manifestamente inadmissível, improcedente ou prejudicada;
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 14
 
-III - instaurar no âmbito de sua competência a sindicância quando ainda houver manifesta necessidade de realização de diligências investigatórias de maior amplitude com o ﬁm de elucidar precisamente o objeto da notícia de falta disciplinar ou encaminhar os autos à autoridade competente no caso concreto para a instauração da sindicância;
+III - instaurar no âmbito de sua competência a sindicância quando ainda houver manifesta necessidade de realização de diligências investigatórias de maior amplitude com o fim de elucidar precisamente o objeto da notícia de falta disciplinar ou encaminhar os autos à autoridade competente no caso concreto para a instauração da sindicância;
 
 IV - instaurar o processo administrativo disciplinar no âmbito da sua competência, se houver indícios suficientes de autoria e materialidade da infração disciplinar.
 
@@ -399,7 +399,7 @@ IV - instaurar o processo administrativo disciplinar no âmbito da sua competên
 
 ###### Subseção III Da Sindicância
 
-**Art. 169.** A sindicância é um procedimento de caráter inquisitivo e de valor comprobatório de cunho informativo, que será instaurado ex oﬃcio ou por provocação dos órgãos da administração superior, bem como em razão de representação escrita ou reduzida a termo, subscrita por qualquer pessoa, quando deverá conter a qualiﬁcação do representante e a exposição dos fatos com a indicação das provas, na hipótese de a reclamação disciplinar não ter se mostrado o suﬁciente ou eﬁcaz para elucidar precisamente o objeto da notícia de falta disciplinar atribuída a membro do Ministério Público, subsistindo a necessidade da realização de diligências investigatórias de maior amplitude tendo por ﬁnalidade o robustecimento dos indícios de materialidade delineados até então, evitando-se o arquivamento temerário da reclamação disciplinar ou a instauração infundada de processo administrativo disciplinar. (NR)
+**Art. 169.** A sindicância é um procedimento de caráter inquisitivo e de valor comprobatório de cunho informativo, que será instaurado ex officio ou por provocação dos órgãos da administração superior, bem como em razão de representação escrita ou reduzida a termo, subscrita por qualquer pessoa, quando deverá conter a qualificação do representante e a exposição dos fatos com a indicação das provas, na hipótese de a reclamação disciplinar não ter se mostrado o suficiente ou eficaz para elucidar precisamente o objeto da notícia de falta disciplinar atribuída a membro do Ministério Público, subsistindo a necessidade da realização de diligências investigatórias de maior amplitude tendo por finalidade o robustecimento dos indícios de materialidade delineados até então, evitando-se o arquivamento temerário da reclamação disciplinar ou a instauração infundada de processo administrativo disciplinar. (NR)
 
 **§ 1º** A representação deverá ser arquivada pela autoridade sindicante caso não atenda aos requisitos do caput do presente artigo e das disposições do §§ 6º ao 9º do art. 165, ou se ela for manifestamente improcedente, dando-se ciência ao membro sindicado, ao representante e ao Procurador-Geral de Justiça. (NR)
 
@@ -423,9 +423,9 @@ Art. 170........................................................................
 
 I - a instalação dos trabalhos deverá ocorrer no prazo máximo de cinco dias, a contar da ciência do sindicante de sua designação, lavrando-se ata resumida da ocorrência; (NR)
 
-II - a comissão deliberará sobre as diligências investigatórias que entender necessárias produzir, citando o sindicado, pessoalmente ou via e-mail institucional, para, no prazo de 05 (cinco) dias, apresentar manifestação escrita expondo o que entender necessário à elucidação dos fatos, o que julgar pertinente a seu interesse processual ou justiﬁcação, podendo ainda apresentar elementos comprobatórios e arrolar até três testemunhas, sob pena de preclusão; (NR)
+II - a comissão deliberará sobre as diligências investigatórias que entender necessárias produzir, citando o sindicado, pessoalmente ou via e-mail institucional, para, no prazo de 05 (cinco) dias, apresentar manifestação escrita expondo o que entender necessário à elucidação dos fatos, o que julgar pertinente a seu interesse processual ou justificação, podendo ainda apresentar elementos comprobatórios e arrolar até três testemunhas, sob pena de preclusão; (NR)
 
-III - se o sindicado não for encontrado ou for revel, a autoridade sindicante nomeará defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do sindicado, para exercer a faculdade processual prevista no inciso anterior, o qual não poderá se escusar da incumbência, salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipiﬁcado no art. 82, inciso XIV, observando-se no que couber o art. 176, §§ 4º e 5º desta Lei; (NR)
+III - se o sindicado não for encontrado ou for revel, a autoridade sindicante nomeará defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do sindicado, para exercer a faculdade processual prevista no inciso anterior, o qual não poderá se escusar da incumbência, salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipificado no art. 82, inciso XIV, observando-se no que couber o art. 176, §§ 4º e 5º desta Lei; (NR)
 
 IV - apresentada a manifestação escrita prevista nos incisos II ou III, a comissão colherá os elementos de informação que entender necessários, inclusive, ouvindo, quando houver, as testemunhas que arrolar e as arroladas pelo sindicado; (NR)
 
@@ -455,9 +455,9 @@ IV - nos casos quando a produção de provas seja complexa ou demande período d
 
 **§ 5º** Surgindo, no curso das investigações, indícios de qualquer participação de outro membro do Ministério Público nos fatos objeto da sindicância, obedecer-se-á ao disposto no inciso II deste artigo, qualquer que seja a fase em que se encontre o procedimento. (NR)
 
-Subseção IV Do Processo Administrativo Disciplinar “Art. 172. O processo administrativo disciplinar será instaurado ex oﬃcio ou por provocação dos órgãos da administração superior, bem como em razão de representação escrita ou reduzida a termo, subscrita por qualquer pessoa, devendo nesta última hipóteses conter a qualiﬁcação do representante e a exposição dos fatos com a indicação das provas, tendo por ﬁnalidade a apuração da responsabilidade disciplinar de membro do Ministério Público, cujos indícios de autoria e materialidade já estejam precisamente delineados. (NR)
+Subseção IV Do Processo Administrativo Disciplinar “Art. 172. O processo administrativo disciplinar será instaurado ex officio ou por provocação dos órgãos da administração superior, bem como em razão de representação escrita ou reduzida a termo, subscrita por qualquer pessoa, devendo nesta última hipóteses conter a qualificação do representante e a exposição dos fatos com a indicação das provas, tendo por finalidade a apuração da responsabilidade disciplinar de membro do Ministério Público, cujos indícios de autoria e materialidade já estejam precisamente delineados. (NR)
 
-**§ 1º** A portaria da instauração do processo administrativo disciplinar conterá a qualiﬁcação do acusado, a exposição circunstanciada dos fatos imputados, a indicação dos dispositivos legais violados e a previsão legal sancionadora. (NR)
+**§ 1º** A portaria da instauração do processo administrativo disciplinar conterá a qualificação do acusado, a exposição circunstanciada dos fatos imputados, a indicação dos dispositivos legais violados e a previsão legal sancionadora. (NR)
 
 **§ 2º** Quando o processo administrativo disciplinar for instaurado em razão de representação, observará os requisitos previstos no art. 169, §1º, desta lei. (NR)
 
@@ -495,7 +495,7 @@ IV - nos casos quando a produção de provas seja complexa ou demande período d
 
 **§ 2º** Se a citação não for consumada pelo motivo de o acusado não ser encontrado, de estar impondo obstáculo ou se esquivando da citação, far-se-á por Edital, com prazo de cinco dias, publicado uma vez no Diário Oficial eletrônico da instituição. (NR)
 
-**§ 3º** Se o acusado não atender à citação por edital, será declarado revel, designando-se, para promover-lhe a defesa, defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do acusado, o qual não poderá se escusar da incumbência, salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipiﬁcado no art. 82, inciso XIV, desta Lei. (NR)
+**§ 3º** Se o acusado não atender à citação por edital, será declarado revel, designando-se, para promover-lhe a defesa, defensor dativo dentre os membros do Ministério Público, de categoria funcional ou entrância igual ou superior ao do acusado, o qual não poderá se escusar da incumbência, salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela infração ao dever funcional tipificado no art. 82, inciso XIV, desta Lei. (NR)
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 18
 
@@ -505,7 +505,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 18
 
 **§ 6** O acusado e a comissão processante poderão arrolar até cinco testemunhas para oitiva em relação à cada fato imputado. (NR)
 
-**§ 7º** Durante a vigência do prazo previsto no § 1º, franqueado à defesa, os autos ﬁcarão à disposição do acusado para consulta na secretaria da comissão ou mediante disponibilização de seu acesso eletrônico aos autos, sem prejuízo de serem retirados, mediante carga, pelo advogado ou defensor dativo ou por meio de disponibilização de seu acesso eletrônico aos autos ou de cópia integral dos autos digitalizada. (NR)
+**§ 7º** Durante a vigência do prazo previsto no § 1º, franqueado à defesa, os autos ficarão à disposição do acusado para consulta na secretaria da comissão ou mediante disponibilização de seu acesso eletrônico aos autos, sem prejuízo de serem retirados, mediante carga, pelo advogado ou defensor dativo ou por meio de disponibilização de seu acesso eletrônico aos autos ou de cópia integral dos autos digitalizada. (NR)
 
 **§8°** Após a apresentação da defesa escrita referente à resposta à acusação, será designada data para realização da audiência de instrução. (NR)
 
@@ -517,7 +517,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 18
 
 **§ 5º** As testemunhas poderão ser inquiridas por todos os integrantes da comissão e reinquiridas pelo presidente, após as perguntas do acusado. (NR)
 
-**§ 6º** Se a autoridade processante veriﬁcar que a presença do acusado poderá inﬂuir no ânimo do denunciante ou de testemunhas de modo que prejudique a verdade dos depoimentos, solicitará a sua retirada, prosseguindo na inquirição com a presença de seu defensor, devendo constar do termo a ocorrência e os motivos que a determinaram. (NR)
+**§ 6º** Se a autoridade processante verificar que a presença do acusado poderá influir no ânimo do denunciante ou de testemunhas de modo que prejudique a verdade dos depoimentos, solicitará a sua retirada, prosseguindo na inquirição com a presença de seu defensor, devendo constar do termo a ocorrência e os motivos que a determinaram. (NR)
 
 **§ 7º** A comissão poderá denegar, mediante decisão fundamentada, as provas propostas, pelo acusado ou por sua defesa, quando se mostrarem ilícitas, impertinentes, desnecessárias ou protelatórias. (NR)
 
@@ -539,9 +539,9 @@ salvo se explicitar justo motivo, sob pena de responder disciplinarmente pela in
 
 **Art. 181.** Finda a fase prevista no artigo anterior, o acusado será intimado para, no prazo de 15 (quinze) dias, oferecer alegações finais de defesa. (NR)
 
-**Art. 182.** O acusado e seu procurador serão intimados pessoalmente ou por e-mail institucional ou pelo Diário Eletrônico Oﬁcial do Ministério Público, de todos os atos e termos do processo, com antecedência mínima de quarenta e oito horas, quando não o forem em audiência. (NR)
+**Art. 182.** O acusado e seu procurador serão intimados pessoalmente ou por e-mail institucional ou pelo Diário Eletrônico Oficial do Ministério Público, de todos os atos e termos do processo, com antecedência mínima de quarenta e oito horas, quando não o forem em audiência. (NR)
 
-**Art. 183.** Os atos e termos para os quais não forem ﬁxados prazos serão realizados dentro daqueles que o presidente determinar, respeitado o limite máximo de 15 (quinze) dias. (NR)
+**Art. 183.** Os atos e termos para os quais não forem fixados prazos serão realizados dentro daqueles que o presidente determinar, respeitado o limite máximo de 15 (quinze) dias. (NR)
 
 **Art. 184.** Esgotado o prazo de que trata o artigo 181, desta Lei, a comissão, dentro do prazo de 20 (vinte) dias, apreciando os elementos de convicção, apresentará relatório conclusivo, propondo motivadamente a absolvição ou a punição do acusado, indicando a sanção disciplinar cabível e seu fundamento legal, ressalvada a hipótese de consumação da prescrição ou de outra questão processual de ordem pública que impeça juridicamente a análise do mérito. (NR)
 
@@ -559,7 +559,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 20
 
 **§ 3º** O julgamento poderá acatar parcialmente ou integralmente o relatório da comissão processante, adotando-o como fundamentação, salvo quando for manifestamente contrário às provas dos autos ou ao ordenamento jurídico. (NR)
 
-**Art. 188.** O acusado, em qualquer caso, será intimado da decisão, pessoalmente ou via e- mail institucional, ou se for revel, através do Diário Oficial eletrônico da instituição. (NR)
+**Art. 188.** O acusado, em qualquer caso, será intimado da decisão, pessoalmente ou via email institucional, ou se for revel, através do Diário Oficial eletrônico da instituição. (NR)
 
 **Art. 189.** Somente será declarada a nulidade de ato processual se houver prova inequívoca de prejuízo à defesa. (NR)
 
@@ -577,7 +577,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 20
 
 LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 21
 
-intimação, por meio de petição dirigida ao Procurador-Geral de Justiça, contendo, desde logo, as razões de impugnação, cuja legitimidade recursal se restringe ao acusado ou ao seu defensor, bem como ao Corregedor-Geral no caso de absolvição ou desclassiﬁcação da pena sugerida pela Comissão Processante. (NR) (...)"
+intimação, por meio de petição dirigida ao Procurador-Geral de Justiça, contendo, desde logo, as razões de impugnação, cuja legitimidade recursal se restringe ao acusado ou ao seu defensor, bem como ao Corregedor-Geral no caso de absolvição ou desclassificação da pena sugerida pela Comissão Processante. (NR) (...)"
 
 "Art. 200. A Comissão Revisora, com ou sem alegações do requerente, relatará o processo no prazo de dez dias, e o encaminhará ao Colégio de Procuradores de Justiça que decidirá no prazo de trinta dias, cujo julgamento se dará de acordo com as normas regimentais. (NR) (...)"
 

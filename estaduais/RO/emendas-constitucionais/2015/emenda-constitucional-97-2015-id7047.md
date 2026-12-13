@@ -17,23 +17,23 @@ baixado_em: 2026-10-13
 
 Autor Poder Executio D. 0.1° 061 de 15/04/2095
 
-EMENDA CONSTITUCIONAL N° 097/2015 Altera e acrescenta dispositivos da Consti- tuição Estadual, estabelece critérios para o ingresso na carreira e fixa parâmetros para remuneração dos Delegados de Polícia Ju- diciária Civil e dá outras providências.
+EMENDA CONSTITUCIONAL N° 097/2015 Altera e acrescenta dispositivos da Constituição Estadual, estabelece critérios para o ingresso na carreira e fixa parâmetros para remuneração dos Delegados de Polícia Judiciária Civil e dá outras providências.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 
-**Art. 1°.** O artigo 146, da Constituição do Estado de Rondônia, passa a vigorar con- forme segue: "Art. 146. A Polícia Judiciária Civil, instituição permanente, dotada de autonomia administrativa e financeira, instrumental a propositura de ações penais, incumbida das funções de polícia judiciária e da apuração de infrações penais, exceto as militares e res- salvada a competência da União, é dirigida por Delegado de Polícia de última classe na carreira, de livre escolha, nomeação e exoneração pelo Governador do Estado.
+**Art. 1°.** O artigo 146, da Constituição do Estado de Rondônia, passa a vigorar conforme segue: "Art. 146. A Polícia Judiciária Civil, instituição permanente, dotada de autonomia administrativa e financeira, instrumental a propositura de ações penais, incumbida das funções de polícia judiciária e da apuração de infrações penais, exceto as militares e ressalvada a competência da União, é dirigida por Delegado de Polícia de última classe na carreira, de livre escolha, nomeação e exoneração pelo Governador do Estado.
 
-**§ 1º.** As funções de Polícia Judiciária e a apuração de infrações penais exercidas pe- lo Delegado de Polícia são de natureza jurídica, essencial e exclusiva de Estado, com vencimentos compatíveis com a importância e complexidade da atividade da Autoridade Policialạ
+**§ 1º.** As funções de Polícia Judiciária e a apuração de infrações penais exercidas pelo Delegado de Polícia são de natureza jurídica, essencial e exclusiva de Estado, com vencimentos compatíveis com a importância e complexidade da atividade da Autoridade Policialạ
 
-**§ 2º.** A carreira será estruturada em quadro próprio, dependendo o respectivo in- gresso de provimento condicionado à classificação em concurso público de provas e títu- los, realizado pela Polícia Judiciária Civil, com participação da Ordem dos Advogados do Brasil, Seção de Rondônia.
+**§ 2º.** A carreira será estruturada em quadro próprio, dependendo o respectivo ingresso de provimento condicionado à classificação em concurso público de provas e títulos, realizado pela Polícia Judiciária Civil, com participação da Ordem dos Advogados do Brasil, Seção de Rondônia.
 
-**§ 3º.** O Cargo de Delegado de Polícia Judiciária Civil é prívativo de Bacharel em Direito, exigindo-se, no mínimo, 3 (três) anos de atividade jurídica, devendo ser dispen- sado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defen- soria Pública e do Ministério Público.
+**§ 3º.** O Cargo de Delegado de Polícia Judiciária Civil é prívativo de Bacharel em Direito, exigindo-se, no mínimo, 3 (três) anos de atividade jurídica, devendo ser dispensado o mesmo tratamento protocolar que recebem os magistrados, os membros da Defensoria Pública e do Ministério Público.
 
-**§ 4º.** A exigência de tempo de atividade jurídica será dispensada para os que conta- rem com, no mínimo, 3 (três) anos de efetivo exercício em cargo de natureza policial.
+**§ 4º.** A exigência de tempo de atividade jurídica será dispensada para os que contarem com, no mínimo, 3 (três) anos de efetivo exercício em cargo de natureza policial.
 
 **§ 5º.** O ingresso na carreira de Delegado de Polícia Judiciária Civil do Estado de Rondônia se dará na classe inicial denominado Delegado de Polícia Judiciário Civil Substituto.
 
-**§ 6º.** O subsídio do Delegado de Polícia Judiciária Civil Classe Especial correspon- derá a 90,25% (noventa vírgula vinte e cinco por cento) do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal, sendo os subsídios dos demais integrantes da categoria fixados em lei e escalonados, não podendo a diferença entre um e outro ser su- perior a 16,5% (dezesseis vírgula cinco por cento) ou inferior a 5% (cinco por cento), na forma do disposto nos artigos 37, inciso XI, e 39, § 4°, da Constituição Federal.
+**§ 6º.** O subsídio do Delegado de Polícia Judiciária Civil Classe Especial corresponderá a 90,25% (noventa vírgula vinte e cinco por cento) do subsídio mensal fixado para os Ministros do Supremo Tribunal Federal, sendo os subsídios dos demais integrantes da categoria fixados em lei e escalonados, não podendo a diferença entre um e outro ser superior a 16,5% (dezesseis vírgula cinco por cento) ou inferior a 5% (cinco por cento), na forma do disposto nos artigos 37, inciso XI, e 39, § 4°, da Constituição Federal.
 
 **§ 7º.** A implementação do subsídio do Delegado de Polícia Judiciária Civil Classe Especial dependerá de Lei de iniciativa do Chefe do Poder Executivo, não produzindo qualquer efeito enquanto não houver a devida regulamentação mediante lei específica." °. Fica revogado o § 2° do artigo 147, da Constituição do Estado de Rondônia.
 

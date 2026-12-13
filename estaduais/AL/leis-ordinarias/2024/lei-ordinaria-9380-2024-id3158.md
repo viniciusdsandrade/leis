@@ -21,7 +21,7 @@ INSTITUI O PROGRAMA DE SAÚDE SUPLEMENTAR NO ÂMBITO DA DEFENSORIA PÚBLICA DO E
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica instituído o Programa de Saúde Suplementar de membros da Defensoria Pública do Estado de Alagoas, ativos ou inativos, compreendendo assistência médica, hospitalar, odontológica, psicológica, psiquiátrica, fisioterapêutica, nutricional, fonoaudiológica e farmacêutica, além de serviços relacionados à saúde ocupacional e ao bem- estar físico e mental, incluindo ações preventivas voltadas à promoção da saúde, que será prestado diretamente pelo órgão, na forma de auxílio de parcela mensal indenizatória limitada até 1/8 (um oitavo) do subsídio da classe inicial da carreira, ao qual não se incorporará em nenhuma hipótese.
+**Art. 1º** Fica instituído o Programa de Saúde Suplementar de membros da Defensoria Pública do Estado de Alagoas, ativos ou inativos, compreendendo assistência médica, hospitalar, odontológica, psicológica, psiquiátrica, fisioterapêutica, nutricional, fonoaudiológica e farmacêutica, além de serviços relacionados à saúde ocupacional e ao bem-estar físico e mental, incluindo ações preventivas voltadas à promoção da saúde, que será prestado diretamente pelo órgão, na forma de auxílio de parcela mensal indenizatória limitada até 1/8 (um oitavo) do subsídio da classe inicial da carreira, ao qual não se incorporará em nenhuma hipótese.
 
 **Art. 2º** Os membros da Defensoria Pública do Estado de Alagoas que estiverem em fruição de licença para tratar de assuntos particulares, licença para atividade política, ou em casos de licenças e afastamentos não remunerados, não farão jus à parcela mensal na forma de auxílio.
 

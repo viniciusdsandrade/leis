@@ -55,7 +55,7 @@ I - QOPM, QOSPM, QOAPM e QOEPM, nos dias 21 de abril, 20 de agosto de 25 de deze
 
 II - QOBM, nos dias 2 de abril, 02 de julho e 25 de dezembro, para ° as vagas abertas e publicadas oficialmente até os dias 1 de abril, 9 de junho e 5 de dezembro, respectivamente, bem como as decorrentes de promoções.
 
-**Parágrafo único** - A antigüidade no posto é contada a partir da data do ato de promoção, ressalvados os casos de desconto de tempo não computáveis de acordo com o Estatuto dos Policiais Militares e de promoção "post- mortem'; por bravura e em ressarcimento de preterição, quando poder ' ser estabelecida outras data". '\ ' \
+**Parágrafo único** - A antigüidade no posto é contada a partir da data do ato de promoção, ressalvados os casos de desconto de tempo não computáveis de acordo com o Estatuto dos Policiais Militares e de promoção "post-mortem'; por bravura e em ressarcimento de preterição, quando poder ' ser estabelecida outras data". '\ ' \
 
 •
 

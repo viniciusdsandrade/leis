@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145553
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145553/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145553"
-sha256_texto: "1ddc6c086930d179bc2f76dffafc8c9dc1afdd26cac03ef70bd33cdda7984593"
+sha256_texto: "306d18035ded114b443fe1743540100778e9686226e9c67ff627b663181d15c5"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98175, de 10 de julho de 2025
@@ -66,7 +66,7 @@ Não obstante, esta posição abrange somente os aparelhos desta natureza de uso
 
 suspensas, etc.). No entanto, o fato de que certas ferramentas de uso manual comportam por vezes encaixes que permitem fixá-las temporariamente a um suporte não as exclui desta posição; essas ferramentas permanecem classificadas aqui, incluindo seu suporte se ele for apresentado simultaneamente, desde que o uso manual na acepção indicada acima constitua a sua característica essencial. As ferramentas de uso manual comportam muitas vezes dispositivos acessórios (por exemplo, um aspirador e seu saco, para recolher o pó durante o trabalho); esse conjunto permanece classificado nesta posição. Não se incluem, portanto, nesta posição, os aparelhos que, especialmente por causa do seu peso elevado ou das suas grandes dimensões, não podem manifestamente destinar-se ao uso manual nas condições acima. Excluem-se também os artigos, mesmo portáteis, providos de uma base ou de qualquer outro dispositivo que permita fixá-los, por exemplo, a um banco, ao solo, à parede, para deslocá-los em trilhos (carris) (especialmente no caso das moto-entalhadoras e das máquinas para colocar tira-fundos, para trabalhos em vias férreas), e as máquinas com condutor ou máquinas semelhantes sobre rodas conduzidas manualmente, por exemplo as máquinas para esmerilar pisos de concreto (betão), mármore, madeira, etc. (sublinhamos)
 
-10. Das Notas Explicativas apresentadas acima, com ênfase nos termos grifados, conclui- se que nos termos da Nomenclatura Comum do Mercosul (NCM), para efeitos de classificação fiscal de mercadorias, ferramentas manuais são aquelas operadas manualmente durante sua utilização,
+10. Das Notas Explicativas apresentadas acima, com ênfase nos termos grifados, conclui-se que nos termos da Nomenclatura Comum do Mercosul (NCM), para efeitos de classificação fiscal de mercadorias, ferramentas manuais são aquelas operadas manualmente durante sua utilização,
 
 ou seja, o deslocamento da máquina, necessário a execução de suas funções, é realizado por uma pessoa durante a operação.
 

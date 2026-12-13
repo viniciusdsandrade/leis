@@ -138,13 +138,13 @@ SISTEMA S-HIP NÃO CIMENTADO - TPS CERÂMICA
 
 MICO BIOMED DO BRASIL LTDA / 40.749.573/0001-37
 
-WizDx COVID-19 CrystalMix Multi PCR
+WizDx™ COVID-19 CrystalMix™ Multi PCR
 
 25351.033703/2026-11 /
 
 80154 - IVD - Desistência de petição/processo a pedido / 0983217262
 
-WizDx CrystalMix MTB/MDR
+WizDx™ CrystalMix MTB/MDR
 
 25351.099968/2026-73 /
 

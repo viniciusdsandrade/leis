@@ -39,31 +39,31 @@ Do s Ca rg os e Fu nç õe s
 
 .&INETF C h 'l !9~
 
-·:. i·.\:1c; DA F'AHtdÍ~1\ (iS:~~:,'.;íf~;,J~JJ\ LE.(1!SLt~ Tl"•i,\ '.~/·.'.::i1. 01' EPIT ÁC:o PESSOA § lQ - O Grupo Ocupacional desenvolverá, a nível funcio- nal e a nível administrativo, um conjunto de tarefas, segundo as a- tribuições dos seus cargos, correspondentes às atividades, meio e fim da prestação de serviços aos órgãos de execução do Ministério PÚ blico.
+·:. i·.\:1c; DA F'AHtdÍ~1\ (iS:~~:,'.;íf~;,J~JJ\ LE.(1!SLt~ Tl"•i,\ '.~/·.'.::i1. 01' EPIT ÁC:o PESSOA § lQ - O Grupo Ocupacional desenvolverá, a nível funcional e a nível administrativo, um conjunto de tarefas, segundo as atribuições dos seus cargos, correspondentes às atividades, meio e fim da prestação de serviços aos órgãos de execução do Ministério PÚ blico.
 
-§ 2Q - As diversas carreiras de cargos do mencionado Gru- po Ocupacional compreendem 07 (sete) níveis verticais, em ordem cres cente de A a G, cujos valores terão uma dixerença de 5% (cinco por cento), a partir do cargo inicial sobre o vencimento do nível imedia tamente anterior.
+§ 2Q - As diversas carreiras de cargos do mencionado Grupo Ocupacional compreendem 07 (sete) níveis verticais, em ordem cres cente de A a G, cujos valores terão uma dixerença de 5% (cinco por cento), a partir do cargo inicial sobre o vencimento do nível imedia tamente anterior.
 
-Art. 4Q - A partir da vigéncia desta Lei, com exceçao dos ocupantes dos cargos de livre provimento, os cargos de provimento em comissão serão privativos dos integrantes do Grupo Ocupacional, con- tendo, em cada grupo, atribuições que se prestam a desenvolver tare- fas específicas de níveis gerencial, de execução e assessoramento.
+Art. 4Q - A partir da vigéncia desta Lei, com exceçao dos ocupantes dos cargos de livre provimento, os cargos de provimento em comissão serão privativos dos integrantes do Grupo Ocupacional, contendo, em cada grupo, atribuições que se prestam a desenvolver tarefas específicas de níveis gerencial, de execução e assessoramento.
 
-§ lQ - Os cargos de Chefe de Gabinete do Procurador Ge- ral, Secretário do Procurador Geral, Secretário do Corregedor Geral, Assessor de Imprensa, Assessor de Gabinete de Procurador de Justiça e Assistente de Gabinete do Procurador geral de Justiça serão de li- vre provimento.
+§ lQ - Os cargos de Chefe de Gabinete do Procurador Geral, Secretário do Procurador Geral, Secretário do Corregedor Geral, Assessor de Imprensa, Assessor de Gabinete de Procurador de Justiça e Assistente de Gabinete do Procurador geral de Justiça serão de livre provimento.
 
 § 2Q - A remuneraçao dos cargos em comissão se constitui de uma gratificação de exercício, de 2,0 (Dois vírgula zero)inteiros sobre o respectivo vencimento básico.
 
-§ 3Q - A remuneraçao dos cargos em comissão exercidos pe- los servidores relacionados no § lQ deste artigo compreende vencime~
+§ 3Q - A remuneraçao dos cargos em comissão exercidos pelos servidores relacionados no § lQ deste artigo compreende vencime~
 
-to e uma gratificação de exercício, de 1,0 (hum vírgula zero) intei- ro do respectivo vencimento.
+to e uma gratificação de exercício, de 1,0 (hum vírgula zero) inteiro do respectivo vencimento.
 
-§ 4Q - Os cargos em comissão de Secretário Geral e de As- sessor Técnico são privativos de membros do Ministério Público, da última entrância, incidindo a gratificação de exercício sobre o res- pectivo vencimento básico.
+§ 4Q - Os cargos em comissão de Secretário Geral e de Assessor Técnico são privativos de membros do Ministério Público, da última entrância, incidindo a gratificação de exercício sobre o respectivo vencimento básico.
 
 '.;·1·,\:.,ic"/ [)/\ Pf,flAIÍ}A . ,:;,:c·.c ... " 'iP' ' ·:·G''-:t r'IA L.L -l...... 'r1··1A ,, ,.\_J'\ 1
 
 ·:;r.,S/l. ')E Li-'IT Ácro PESSOA
 
-§ 5Q - Os cargos de Assesso r do Colégio de Procura dores de Justiça e do Conselho Superio r do Ministé rio Público , previsto s na Lei n9 5.241, de 24 de janeiro de 1990, cujos limites constarã o do Regimen to Interno da Procura doria Geral de Justiça , serao priva- tivos de servido res auxiliar es, Bacharé is em Direito .
+§ 5Q - Os cargos de Assesso r do Colégio de Procura dores de Justiça e do Conselho Superio r do Ministé rio Público , previsto s na Lei n9 5.241, de 24 de janeiro de 1990, cujos limites constarã o do Regimen to Interno da Procura doria Geral de Justiça , serao privativos de servido res auxiliar es, Bacharé is em Direito .
 
 C A P 1 T U L O III Das Disposic ;Ões Gerais
 
-**Art. 59** - Serão devidas aos Servido res Auxilia res do Mi- nistério Público as seguinte s vantage ns:
+**Art. 59** - Serão devidas aos Servido res Auxilia res do Ministério Público as seguinte s vantage ns:
 
 I - Indeniza ções
 
@@ -73,19 +73,19 @@ III - Adicion ais
 
 **§ 19** - As gratific ações incidirã o sempre sobre o valor do vencime nto, na referênc ia e nível a que pertença o servido r, e serão inacumu láveis, exceto a natalina e a gratific ação pelo exercíc io de atividad es insalub res, perigosa s e penosas em relação às demais.
 
-**§ 29** - Os adicion ais por tempo de serviço serao calcula - dos à base de 1% (um por cento), por anuênio , atê 35 (trinta e cin- co), a partir do segundo ano de exercíc io.
+**§ 29** - Os adicion ais por tempo de serviço serao calcula - dos à base de 1% (um por cento), por anuênio , atê 35 (trinta e cinco), a partir do segundo ano de exercíc io.
 
-**§ 39** - A vantagem prevista no inciso II deste artigo pode ra ser conferid a, em casos excepci onais e de extrema necessid ade, a servidor es públicos à disposiç ão do Ministé rio Público e aos contra- tados na forma do inciso IX do artigo 37 da Constitu ição Federal e do art. 12 da Lei Estadua l N9 5.391, de 22 de fevereir o de 1991.
+**§ 39** - A vantagem prevista no inciso II deste artigo pode ra ser conferid a, em casos excepci onais e de extrema necessid ade, a servidor es públicos à disposiç ão do Ministé rio Público e aos contratados na forma do inciso IX do artigo 37 da Constitu ição Federal e do art. 12 da Lei Estadua l N9 5.391, de 22 de fevereir o de 1991.
 
-**Art. 60** - O Regulam ento Adminis trativo do Quadro de Ser- vidores Auxilia res do Ministé rio Público conside rar-se-à parte inte- grante, complem entar e subsidi ário desta Lei.
+**Art. 60** - O Regulam ento Adminis trativo do Quadro de Servidores Auxilia res do Ministé rio Público conside rar-se-à parte integrante, complem entar e subsidi ário desta Lei.
 
 **§ 19** - A Estrutu ra Organiz acional, o desenvo lvimento das carreir as, as competê ncias e atribuiç ões dos cargos, os direitos e deveres , o regime discipli nar, :e::ev::~:::~' ee<ão diepoeto e ~ gulamen to de que trata o caput
 
 :, :-,·no DA P/,fif.lÍll\ :,;;;;c:;;;;;:\_flf\ UéGJSLATIVA c;.:;,i, DE EPlTÁCfu P~SSOA
 
-**§ 20** - As alterações do Regulamento Administrativo serão aprovadas pela maioria absoluta do Colégio de Procuradores de Justi- ça.
+**§ 20** - As alterações do Regulamento Administrativo serão aprovadas pela maioria absoluta do Colégio de Procuradores de Justiça.
 
-**§ 30** - Ressalvam-se do disposto no parágrafo anterior as adaptações ao Regulamento provenientes de modificações em instrumen- tos normativos superiores.
+**§ 30** - Ressalvam-se do disposto no parágrafo anterior as adaptações ao Regulamento provenientes de modificações em instrumentos normativos superiores.
 
 **§ 40** - O Regulamento Administra~ivo disciplinará sobre a Comissão Permanente de Licitação, observada a legislação federal peE tinente, a Comissão Permanente de Pessoal, a Comissão Permanente de Inquérito e a Junta Médica do Ministério Público.
 
@@ -93,11 +93,11 @@ C A P 1 T U L O IV
 
 Das Disposições Finais e Transitõrias
 
-**Art. 70** - Os cargos efetivos e em comissão do quadro de Servidores Auxiliares do Ministério Público, com os respectivos val2 rs de vencimentos iniciais, e os grupos a que pertencem, são defini- dos nos Anexos desta Lei, sem prejuízo dos atuais ocupantes dos car- gos em Comissão de Assessor do Conselho Superior do Ministério Pú- blico, de Diretor de Planejamento, Tesoureiro, Coordenador de Servi- ços Gerais e Assessor de Expediente e Comunicação da Diretoria Admi- nistrativa.
+**Art. 70** - Os cargos efetivos e em comissão do quadro de Servidores Auxiliares do Ministério Público, com os respectivos val2 rs de vencimentos iniciais, e os grupos a que pertencem, são definidos nos Anexos desta Lei, sem prejuízo dos atuais ocupantes dos cargos em Comissão de Assessor do Conselho Superior do Ministério Público, de Diretor de Planejamento, Tesoureiro, Coordenador de Serviços Gerais e Assessor de Expediente e Comunicação da Diretoria Administrativa.
 
-**Parágrafo único** - Os ocupantes dos cargos em comissão re- feridos na última parte do caput deste artigo, perceberão, a título de gratificação de exercício, a retribuição auferida, atualmente, a- té a vacância dos mesmos.
+**Parágrafo único** - Os ocupantes dos cargos em comissão referidos na última parte do caput deste artigo, perceberão, a título de gratificação de exercício, a retribuição auferida, atualmente, a- té a vacância dos mesmos.
 
-**Art. 80** - Fica mantido o disposto no art. Jo da lei 5.240, de 24 de janeiro de 1990, com as alterações introduzidas pela Lei NO 5.549, de 14 de janeiro de 1992, face a existência de Grupo Ocu- pacional único, observada a mesma denominação dos cargos.
+**Art. 80** - Fica mantido o disposto no art. Jo da lei 5.240, de 24 de janeiro de 1990, com as alterações introduzidas pela Lei NO 5.549, de 14 de janeiro de 1992, face a existência de Grupo Ocupacional único, observada a mesma denominação dos cargos.
 
 **Art. 90** - são considerados sem efeito todos os atos que concederam gratificação de atividades especiais e de tempo integral~-
 
@@ -105,13 +105,13 @@ Das Disposições Finais e Transitõrias
 
 **Art. 10** - Os cargos de Secretário Administrativo, Secret~
 
-rio de Finanças, Secretário de Planejamento, Secretário de Apoio Fun cional, Secretário da Corregedoria Geral, Secretário da Assessoria Técnica, Assessor de Gabinete do Secretário da Procuradoria Geral de Justiça e Assistente de Gabinete passam a denominar-se de Diretor Administrativo, Diretor de Finanças, Diretor de Planejamento, Dire- tor da Corregedoria Geral, Coordenador da Assessoria Técnica, Asses sor ·do Secretário Geral e Assistente de Gabinete do Procurador Ge- ral de Justiça respectivamente.
+rio de Finanças, Secretário de Planejamento, Secretário de Apoio Fun cional, Secretário da Corregedoria Geral, Secretário da Assessoria Técnica, Assessor de Gabinete do Secretário da Procuradoria Geral de Justiça e Assistente de Gabinete passam a denominar-se de Diretor Administrativo, Diretor de Finanças, Diretor de Planejamento, Diretor da Corregedoria Geral, Coordenador da Assessoria Técnica, Asses sor ·do Secretário Geral e Assistente de Gabinete do Procurador Geral de Justiça respectivamente.
 
-**Art. 11** - o servidor que houver incorporado o valor da gratificação pelo exercício do cargo comissionado do quadro do Minis tério Público, com fundamento na Lei Complementar NQ 39/85, percebe- rá a mesma na forma dos §§ 2Q e 3Q do artigo 40 desta Lei.
+**Art. 11** - o servidor que houver incorporado o valor da gratificação pelo exercício do cargo comissionado do quadro do Minis tério Público, com fundamento na Lei Complementar NQ 39/85, perceberá a mesma na forma dos §§ 2Q e 3Q do artigo 40 desta Lei.
 
-**Art. 12** - Nenhum servidor poderá perceber, a qualquer tí- tulo, remuneraçao superior a de Procurador de Justiça.
+**Art. 12** - Nenhum servidor poderá perceber, a qualquer título, remuneraçao superior a de Procurador de Justiça.
 
-**Art. 13** A classificação dos servidores do Ministério PÚ blico, nas tabelas do Grupo Ocupacional ora criado, obedecerá a mes- ma nomenclatura dos cargos atuais e níveis a que pertencem.
+**Art. 13** A classificação dos servidores do Ministério PÚ blico, nas tabelas do Grupo Ocupacional ora criado, obedecerá a mesma nomenclatura dos cargos atuais e níveis a que pertencem.
 
 **Art. 14** - O Regulamento a que se refere o art. 60 deverá ser aprovado pelo Colégio de Procuradores de Justiça, dentro de 30 (trinta) dias, a contar da publicação desta Lei.
 
@@ -123,7 +123,7 @@ lação em vigor.
 
 **Art. 17** - Revogam -se as disposiç ões em cotrário .
 
-ASSEMBL~IA LEGISLATIVA DO ESTADO DA PARAÍBA, em João Pes- soa, 07 de janeiro de 1993, 12ª Legisla tura.
+ASSEMBL~IA LEGISLATIVA DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1993, 12ª Legisla tura.
 
 ' ·11: ' ~'"··~' l •:~,!~ \· .~··- : ,·,·., .... ~~·,.i-t\.i~- ESTADO DA l'Al\A(ll A l\llNlS TÉRlü PÚBLI CO PROCURADORIA GERA L DE JUSTI ÇA
 

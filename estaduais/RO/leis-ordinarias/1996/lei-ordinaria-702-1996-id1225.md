@@ -67,7 +67,7 @@ CAPITULO ffl DO FATO GERADOR
 
 I - na data da aquisição, em relação a veículos nacionais novos;
 
-II - na data do desembaraço aduaneiro, em relação ao veículo importa- do;
+II - na data do desembaraço aduaneiro, em relação ao veículo importado;
 
 III - no dia Io de janeiro de cada ano, em relação a veículos adquiridos ou desembaraçados em anos anteriores;
 
@@ -197,7 +197,7 @@ I - 0,25% (vinte e cinco centésimos percentuais) por dia de atraso, até o limi
 
 II - 100% (cem por cento), quando o recolhimento ocorrer após o iní cio de qualquer ação fiscal.
 
-**Parágrafo único** - O sujeito passivo, no prazo previsto para impugna- ção da ação fiscal poderá saldar o débito com redução de 50% (cinqüenta por cento) sobre o valor da multa.
+**Parágrafo único** - O sujeito passivo, no prazo previsto para impugnação da ação fiscal poderá saldar o débito com redução de 50% (cinqüenta por cento) sobre o valor da multa.
 
 ##### SEÇÃO IV DA FORMA DE PAGAMENTO
 
@@ -245,11 +245,11 @@ VII - nos cartórios de registros públicos.
 
 **Parágrafo único** - A fiscalização de que trata o "caput" será realizada de conformidade com as disposições legais e de acordo com que dispuser o Protocolo fir mado entre os órgãos envolvidos.
 
-**Art. 23** - Às infiações à legislação do Imposto sobre a Propriedade de Veículos Automotores - IPVA, aplicam-se as disposições concernentes ao Processo Admi nistrativo Tributário - PAT, previstas na legislação do Imposto sobre Operações Relativas à Circulação de Mercadorias e a Prestação de Serviços de Transporte Interestadual e Inter- municipal e de Comunicação - ICMS.
+**Art. 23** - Às infiações à legislação do Imposto sobre a Propriedade de Veículos Automotores - IPVA, aplicam-se as disposições concernentes ao Processo Admi nistrativo Tributário - PAT, previstas na legislação do Imposto sobre Operações Relativas à Circulação de Mercadorias e a Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
 
 **Art. 24** - Verificada qualquer infração a esta Lei deverá ser iniciado, imediatamente, o Processo Administrativo Tributário - PAT.
 
-**Parágrafo único** - Será lavrada ultimação ou notificação quando verifi cado o recolhimento inferior ao devido ou fundada suspeita de irregularidade.
+**Parágrafo único** - Será lavrada ultimação ou notificação quando verificado o recolhimento inferior ao devido ou fundada suspeita de irregularidade.
 
 Ait. 25-0 Auto de Infração obedecerá modelo aprovado em Resolu ção do Secretário de Estado da Fazenda.
 

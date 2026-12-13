@@ -25,9 +25,9 @@ I - ao financiamento de pesquisas em áreas de interesse para o desenvolvimento 
 
 **Art. 5º** - Os financiamentos às pessoas físicas e às empresas de micro e pequeno porte estarão sujeitos a retorno e a encargos financeiros, prazos e limites a serem definidos por Decreto do Governador do Amazonas.
 
-**Art. 6º** - Para habilitação ao financiamento, os bene-ficiários, de que trata o artigo 4º desta Lei, deverão encaminhar pedido formal ao Conselho Estadual de Meio Ambiente, Ciência e Tecnologia - CECITEC, através da sua Secretaria Executiva, capeando projeto simplificado ou formulário apropriado, conforme estabelecer resolução específica do CECITEC.
+**Art. 6º** - Para habilitação ao financiamento, os beneficiários, de que trata o artigo 4º desta Lei, deverão encaminhar pedido formal ao Conselho Estadual de Meio Ambiente, Ciência e Tecnologia - CECITEC, através da sua Secretaria Executiva, capeando projeto simplificado ou formulário apropriado, conforme estabelecer resolução específica do CECITEC.
 
-**§ 1º** - O CECITEC poderá, a seu critério, definir nor-mas operacionais para os casos que julgar necessário.
+**§ 1º** - O CECITEC poderá, a seu critério, definir normas operacionais para os casos que julgar necessário.
 
 **§ 2º** - Nos casos que o CECITEC julgar necessário, será requerido do interessado a apresentação de projeto detalhado.
 
@@ -93,8 +93,8 @@ de agosto de 1990, com as alterações decorrentes desta presente Lei.
 
 **Art. 5º** - Fica criado o cargo de Secretário Executivo do Fundo Especial do Meio Ambiente e de Apoio ao Desenvolvimento Científico e Tecnológico - FUMCITEC, integrado à estrutura administrativa da Secretaria de Estado do Meio Ambiente, Ciência e Tecnologia, com remuneração correspondente à de titular de cargo de Direção Intermediária da Administração Indireta do Poder Executivo.
 
-**Art. 6º** - A Secretaria de Estado do Meio Ambiente, Ciência e Tecnologia, no exercício das funções que lhe são atribuídas 'pela Lei nº 1975, de 31 de agosto de 1990, com as alterações decorrentes desta presente Lei, poderá, "ad-referendum" do Conselho Estadual de Meio Ambiente, Ciência e Tecnologia, objetivando a operacionaliza-ção burocrática do FUMCITEC/AM, firmar convênios, contratar serviços' especializados de pessoas físicas ou jurídicas para execução de atividades de análise de propostas ou projetos, elaboração de estudos ' específicos, pareceres, auditorias, elaboração e outros que se fizerem necessários ao atingimento dos objetivos estabelecidos para aquele Fundo.
+**Art. 6º** - A Secretaria de Estado do Meio Ambiente, Ciência e Tecnologia, no exercício das funções que lhe são atribuídas 'pela Lei nº 1975, de 31 de agosto de 1990, com as alterações decorrentes desta presente Lei, poderá, "ad-referendum" do Conselho Estadual de Meio Ambiente, Ciência e Tecnologia, objetivando a operacionalização burocrática do FUMCITEC/AM, firmar convênios, contratar serviços' especializados de pessoas físicas ou jurídicas para execução de atividades de análise de propostas ou projetos, elaboração de estudos ' específicos, pareceres, auditorias, elaboração e outros que se fizerem necessários ao atingimento dos objetivos estabelecidos para aquele Fundo.
 
-**Art. 7º** - Fica estipulado novo prazo de 90 (noventa) dias, a contar da data da publicação do Decreto que regulamenta a Lei nº 1975, de 31 de agosto de 1990, com as alterações decorrentes desta presente Lei, para que a Secretaria de Estado do Meio Ambiente, Ciência e Tecnologia estabeleça e dê divulgação aos critérios e nor-mas para habilitação e aplicação dos recursos do FUMCITEC/AM.
+**Art. 7º** - Fica estipulado novo prazo de 90 (noventa) dias, a contar da data da publicação do Decreto que regulamenta a Lei nº 1975, de 31 de agosto de 1990, com as alterações decorrentes desta presente Lei, para que a Secretaria de Estado do Meio Ambiente, Ciência e Tecnologia estabeleça e dê divulgação aos critérios e normas para habilitação e aplicação dos recursos do FUMCITEC/AM.
 
 **Art. 8º** - Esta Lei entrará em vigor na data de sua publicação, revogando as disposições em contrário.

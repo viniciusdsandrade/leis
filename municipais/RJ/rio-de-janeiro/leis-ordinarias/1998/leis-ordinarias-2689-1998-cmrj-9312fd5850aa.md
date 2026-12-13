@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9312FD5850AADF63032576AC00733885?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/9312FD5850AADF63032576AC00733885?OpenDocument"
 sha256_fonte: "8f1c96c7c771950402a7313887f34f2c04b45cec35dae77f4006ff6f6df24510"
-sha256_texto: "fa4fc1476c81223d19edb1fe00b9f95007997903dcb46d621c59729b736180ed"
+sha256_texto: "23c9346f8418ebcefb0e096eade4c8ebd7f90abc41cd47e6cfa5e949dbb1039a"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -107,56 +107,56 @@ Parágrafo Único - A compensação do crédito especial de que trata o *caput* 
 
 **INSTITUTO MUNICIPAL DE URBANISMO PEREIRA PASSOS ÁREA DE PROJETOS ESPECIAIS**  
   
- Planejar, coordenar e supervisionar o desenvolvimento de projetos urbanÝsticos de grande porte, coordenando as aþ§es dos ¾rgÒos prestadores de serviþos de utilidade p·blica;  
- acompanhar e fiscalizar a execuþÒo de estudos, planos, programas, projetos e atividades adjudicados a terceiros;  
- desenvolver estudos e pesquisas necessßrios aos projetos urbanÝsticos;  
- promover a interaþÒo e/ou integraþÒo dos projetos urbanÝsticos com as comunidades envolvidas;  
- coordenar os estudos e projetos de infra-estrutura urbana referentes aos projetos urbanÝsticos de grande porte;  
+• Planejar, coordenar e supervisionar o desenvolvimento de projetos urbanÝsticos de grande porte, coordenando as aþ§es dos ¾rgÒos prestadores de serviþos de utilidade p·blica;
+• acompanhar e fiscalizar a execuþÒo de estudos, planos, programas, projetos e atividades adjudicados a terceiros;
+• desenvolver estudos e pesquisas necessßrios aos projetos urbanÝsticos;
+• promover a interaþÒo e/ou integraþÒo dos projetos urbanÝsticos com as comunidades envolvidas;
+• coordenar os estudos e projetos de infra-estrutura urbana referentes aos projetos urbanÝsticos de grande porte;
   
   
 **ÁREA DE INFORMAÇÕES GEOGRÁFICAS**  
   
- Planejar, coordenar e supervisionar a elaboraþÒo e execuþÒo de planos, programas, projetos e atividades na ßrea de cartografia e cadastros tÚcnicos de interesse do MunicÝpio;  
- coordenar o Sistema de Geoprocessamento Municipal;  
- desenvolver pesquisas, estudos e trabalhos necessßrios ao levantamento, tratamento e mapeamento, por mÚtodos convencionais ou automatizados de informaþ§es estatÝsticas, cadastrais e cartogrßficas do MunicÝpio do Rio de Janeiro;  
- promover a organizaþÒo e a manutenþÒo dos acervos de dados e informaþ§es cartogrßficas do MunicÝpio, atendendo Ós demandas de outros ¾rgÒos governamentais e do p·blico em geral sobre esses dados;  
- manter entrosamento permanente com entidades p·blicas e particulares, visando ao fornecimento de dados e informaþ§es de carßter s¾cio-econ¶mico, necessßrios ao cadastro tÚcnico;  
- consolidar o plano geral de mapeamento do MunicÝpio do Rio de Janeiro;  
- fazer implantaþÒo, revisÒo e manutenþÒo permanente dos marcos da rede planoaltimÚtrica do MunicÝpio;  
- promover e executar levantamentos geogrßficos e mapeamentos de dados s¾cio-econ¶micos;  
- elaborar plantas, mapas e cartas, integrando os dados digitalizados da base fÝsico-territorial do MunicÝpio com os cadastros dos demais sistemas informatizados.  
+• Planejar, coordenar e supervisionar a elaboraþÒo e execuþÒo de planos, programas, projetos e atividades na ßrea de cartografia e cadastros tÚcnicos de interesse do MunicÝpio;
+• coordenar o Sistema de Geoprocessamento Municipal;
+• desenvolver pesquisas, estudos e trabalhos necessßrios ao levantamento, tratamento e mapeamento, por mÚtodos convencionais ou automatizados de informaþ§es estatÝsticas, cadastrais e cartogrßficas do MunicÝpio do Rio de Janeiro;
+• promover a organizaþÒo e a manutenþÒo dos acervos de dados e informaþ§es cartogrßficas do MunicÝpio, atendendo Ós demandas de outros ¾rgÒos governamentais e do p·blico em geral sobre esses dados;
+• manter entrosamento permanente com entidades p·blicas e particulares, visando ao fornecimento de dados e informaþ§es de carßter s¾cio-econ¶mico, necessßrios ao cadastro tÚcnico;
+• consolidar o plano geral de mapeamento do MunicÝpio do Rio de Janeiro;
+• fazer implantaþÒo, revisÒo e manutenþÒo permanente dos marcos da rede planoaltimÚtrica do MunicÝpio;
+• promover e executar levantamentos geogrßficos e mapeamentos de dados s¾cio-econ¶micos;
+• elaborar plantas, mapas e cartas, integrando os dados digitalizados da base fÝsico-territorial do MunicÝpio com os cadastros dos demais sistemas informatizados.
   
   
 **ÁREA DE INFORMAÇÕES DA CIDADE**  
   
- Planejar, coordenar e supervisionar a elaboraþÒo e execuþÒo de planos, programas, projetos e atividades nas ßreas de informaþ§es gerenciais e estatÝsticas, de interesse do MunicÝpio;  
- manter intercÔmbio com agÛncias, ¾rgÒos e entidades de outras esferas governamentais, p·blicas e privadas, concernentes a sua ßrea de atuaþÒo;  
- promover a organizaþÒo e a manutenþÒo dos acervos de dados e informaþ§es de carßter estatÝstico, de editoraþÒo e de informaþ§es gerenciais de interesse para a Cidade;  
- promover o atendimento Ós demandas sobre informaþ§es de outros ¾rgÒos governamentais, de acordo com as condiþ§es previamente estabelecidas pela PresidÛncia e Conselho EstratÚgico de Informaþ§es da Cidade.  
+• Planejar, coordenar e supervisionar a elaboraþÒo e execuþÒo de planos, programas, projetos e atividades nas ßreas de informaþ§es gerenciais e estatÝsticas, de interesse do MunicÝpio;
+• manter intercÔmbio com agÛncias, ¾rgÒos e entidades de outras esferas governamentais, p·blicas e privadas, concernentes a sua ßrea de atuaþÒo;
+• promover a organizaþÒo e a manutenþÒo dos acervos de dados e informaþ§es de carßter estatÝstico, de editoraþÒo e de informaþ§es gerenciais de interesse para a Cidade;
+• promover o atendimento Ós demandas sobre informaþ§es de outros ¾rgÒos governamentais, de acordo com as condiþ§es previamente estabelecidas pela PresidÛncia e Conselho EstratÚgico de Informaþ§es da Cidade.
   
   
 **ÁREA DE URBANISMO**  
   
- Planejar, coordenar e supervisionar a elaboraþÒo e execuþÒo de planos, programas, e projetos de urbanismo;  
- subsidiar o Presidente nos convÛnios, contratos e projetos que envolvam aþ§es de urbanismo;  
- articular-se com as instÔncias competentes da Secretaria Municipal de Urbanismo para a definiþÒo de projetos de intervenþÒo e de novas centralidades, com vistas ao desenvolvimento urbano;  
- providenciar o intercÔmbio e o entrosamento do Instituto com outras entidades visando Ó conjugaþÒo e Ó otimizaþÒo de conhecimentos para viabilizar o desenvolvimento de projetos de urbanismo;  
- desenvolver planos, projetos e programas especÝficos, de acordo com as diretrizes emanadas da Autarquia;  
- propor diretrizes urbanÝsticas para a ocupaþÒo do solo do MunicÝpio, no todo ou em parte, por iniciativa p·blica ou particular;  
- desenvolver estudos urbanÝsticos e propor as adequaþ§es necessßrias Ós legislaþ§es e normas que regulam os espaþos urbanos, sujeitos a tratamentos urbanÝsticos especÝficos;  
- definir ┴reas de Especial Interesse UrbanÝstico - AEIU’s;  
- orientar o p·blico e ¾rgÒos da AdministraþÒo Municipal em assuntos relacionados aos projetos de alinhamento e loteamento;  
- vistoriar, analisar e emitir pareceres referentes a processos de instalaþÒo e apresentaþÒo de projetos de mobilißrio urbano.  
+• Planejar, coordenar e supervisionar a elaboraþÒo e execuþÒo de planos, programas, e projetos de urbanismo;
+• subsidiar o Presidente nos convÛnios, contratos e projetos que envolvam aþ§es de urbanismo;
+• articular-se com as instÔncias competentes da Secretaria Municipal de Urbanismo para a definiþÒo de projetos de intervenþÒo e de novas centralidades, com vistas ao desenvolvimento urbano;
+• providenciar o intercÔmbio e o entrosamento do Instituto com outras entidades visando Ó conjugaþÒo e Ó otimizaþÒo de conhecimentos para viabilizar o desenvolvimento de projetos de urbanismo;
+• desenvolver planos, projetos e programas especÝficos, de acordo com as diretrizes emanadas da Autarquia;
+• propor diretrizes urbanÝsticas para a ocupaþÒo do solo do MunicÝpio, no todo ou em parte, por iniciativa p·blica ou particular;
+• desenvolver estudos urbanÝsticos e propor as adequaþ§es necessßrias Ós legislaþ§es e normas que regulam os espaþos urbanos, sujeitos a tratamentos urbanÝsticos especÝficos;
+• definir ┴reas de Especial Interesse UrbanÝstico - AEIU’s;
+• orientar o p·blico e ¾rgÒos da AdministraþÒo Municipal em assuntos relacionados aos projetos de alinhamento e loteamento;
+• vistoriar, analisar e emitir pareceres referentes a processos de instalaþÒo e apresentaþÒo de projetos de mobilißrio urbano.
   
   
 **ÁREA DE ADMINISTRAÇÃO E FINANÇAS**  
   
- Planejar, coordenar e supervisionar as atividades relativas a pessoal, transporte, comunicaþ§es administrativas, serviþos gerais, material, patrim¶nio, contabilidade e controle financeiro e orþamentßrio do Instituto e dos contratos e/ou convÛnios firmados com a interveniÛncia da Entidade;  
- aprovar, previamente, e encaminhar para aprovaþÒo superior, interna e/ou externa, boletins, balancetes, balanþos, prestaþ§es de contas e relat¾rios em geral;  
- propor Ó PresidÛncia a aquisiþÒo, alienaþÒo ou gravame de bens im¾veis do Instituto, assim como a aceitaþÒo de quaisquer doaþ§es em espÚcie;  
- supervisionar a sede do Instituto;  
- manter contatos externos concernentes Ó atuaþÒo da Diretoria;  
- comercializar os produtos de estudos e projetos elaborados pelo IPP .
+• Planejar, coordenar e supervisionar as atividades relativas a pessoal, transporte, comunicaþ§es administrativas, serviþos gerais, material, patrim¶nio, contabilidade e controle financeiro e orþamentßrio do Instituto e dos contratos e/ou convÛnios firmados com a interveniÛncia da Entidade;
+• aprovar, previamente, e encaminhar para aprovaþÒo superior, interna e/ou externa, boletins, balancetes, balanþos, prestaþ§es de contas e relat¾rios em geral;
+• propor Ó PresidÛncia a aquisiþÒo, alienaþÒo ou gravame de bens im¾veis do Instituto, assim como a aceitaþÒo de quaisquer doaþ§es em espÚcie;
+• supervisionar a sede do Instituto;
+• manter contatos externos concernentes Ó atuaþÒo da Diretoria;
+• comercializar os produtos de estudos e projetos elaborados pelo IPP .
 
 **ANEXO II CARGOS EM COMISSÃO E FUNÇÕES GRATIFICADAS CRIADOS PARA O INSTITUTO MUNICIPAL DE URBANISMO PEREIRA PASSOS QUADRO QUANTITATIVO**
 

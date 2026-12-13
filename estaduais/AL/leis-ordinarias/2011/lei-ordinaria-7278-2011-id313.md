@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7278"
 data: 2011-09-26
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O FÓRUM PARA O DESENVOLVIMENTO DA BARRA DE SÃO MIGUEL &#8211; PENSE BRASIL."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O FÓRUM PARA O DESENVOLVIMENTO DA BARRA DE SÃO MIGUEL – PENSE BRASIL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/313"

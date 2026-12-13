@@ -21,7 +21,7 @@ LEI N.° 3.523 , de 21 de FEVEREIRO de 1968 Dispoe sôbre fixação de tarifas e
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Saneamento de Campina Grande S/A (SANESA) soci edade de economia mista, subsidiária da Companhia de Águas e Esgotos da Paraí- ba - CAGEPA - autorizado a fixar e arrecadar as tarifas correspondentes aos seus serviços públicos, com promoção de reajustamentos periódicos, de modo a que aten dam à cobertura de amortizações, custos operacionais, manutenção e acúmulo de re servas para expansão dos sistemas sob sua responsabilidade, bem assim a cobrar as receitas especiais, nésse sentido, instituidas em lei.
+**Art. 1º** - Fica o Saneamento de Campina Grande S/A (SANESA) soci edade de economia mista, subsidiária da Companhia de Águas e Esgotos da Paraíba - CAGEPA - autorizado a fixar e arrecadar as tarifas correspondentes aos seus serviços públicos, com promoção de reajustamentos periódicos, de modo a que aten dam à cobertura de amortizações, custos operacionais, manutenção e acúmulo de re servas para expansão dos sistemas sob sua responsabilidade, bem assim a cobrar as receitas especiais, nésse sentido, instituidas em lei.
 
 **Parágrafo único** - As tarifas serão fixadas ou reajustadas em re solução da Diretoria da SANESA e somente terão vigência depois de publicada a Re solução no Diário Oficial do Estado.
 

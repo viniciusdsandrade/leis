@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA
 
 LEI N° 3.911, de 1° de agosto de 1977 Revoga a Lei n° 3.846, de 1° de junho de 1976.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que nos têrnos do art. 60, inciso III,com binado com o art. 36, da Constituição do Estado, sanciono e promul- go a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que nos têrnos do art. 60, inciso III,com binado com o art. 36, da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
-**Art. 1°** - Fica revogada a Lei n° 3.846, de 1º de ju- nho de 1976, que criou a insígnia do Governador do Estado.
+**Art. 1°** - Fica revogada a Lei n° 3.846, de 1º de junho de 1976, que criou a insígnia do Governador do Estado.
 
 **Art. 2°** - ista Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 1º de agosto de 1977; 89° da Proclamação da República. D Blue S
 

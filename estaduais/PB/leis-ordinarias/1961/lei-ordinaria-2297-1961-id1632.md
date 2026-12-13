@@ -21,8 +21,8 @@ LEI N. 2,297 de 3 de Abril de 19 61 Transfere ao Domínio da União o patrimôni
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica transferido ao Domínio da Uni ão o patrimônio dos estabelecimentos integrantes da Univer- sidade da Paraíba, mencionados no art. 2º da Lei nº 3 835 , de 13 de Dezembro de 1960.
+**Art. 1º** - Fica transferido ao Domínio da Uni ão o patrimônio dos estabelecimentos integrantes da Universidade da Paraíba, mencionados no art. 2º da Lei nº 3 835 , de 13 de Dezembro de 1960.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de ¿bril de 1961; 79º da Proclamação da República. earo Antănho hominando vis
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de ¿bril de 1961; 79º da Proclamação da República. earo Antănho hominando vis
 
 :OBLICAL S NO TL PE:.. IAlez. Fm 4/ 4 DG1 Kourdnh

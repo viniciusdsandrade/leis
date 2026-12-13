@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/3460"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/2589/text"
 sha256_fonte: "12b92e2480d369bce8249bc6deb275c5bc57a2c01ccea80a1be6b143c8f59ae4"
-sha256_texto: "20e59bdfea462f23f11bb57469400edfc8e6dcbba7cc1b4c0345fb6d1325b67c"
+sha256_texto: "02eb0b5c5a6e93b5083b1b925b45e9fb7097e9fd502fe78e250053f99fe36a6b"
 capturado_em_fonte: "2026-10-27T18:38:28.581358-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -77,7 +77,7 @@ A Prefeitura Municipal podera proceder, com base nas declarações dos contribui
 
 § 1º
 
-No caso da vistoria do imóvel recomendar modificações ou obras complementares que restabeleçam a integridade da edificação, o interessado tera 90 (noventa) dias de prazo para tomar as providências cabíveis, sem prejuízo das vantagens que a presente Lei faculta e independente do caráter de transito- riedade que a caracteriza.
+No caso da vistoria do imóvel recomendar modificações ou obras complementares que restabeleçam a integridade da edificação, o interessado tera 90 (noventa) dias de prazo para tomar as providências cabíveis, sem prejuízo das vantagens que a presente Lei faculta e independente do caráter de transitoriedade que a caracteriza.
 
 
 § 2º

@@ -47,7 +47,7 @@ Senhor Flávio Boson Gambogi,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Henrique Pires, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadão Piauiense, materializado através do Decreto Legislativo nº 753, de 22 de agosto de 2023, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

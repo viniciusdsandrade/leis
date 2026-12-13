@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18686"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1982/18686/18686_texto_integral.pdf"
 sha256_fonte: "f7724f6d8f31137550fa1e02ccb78e1c5c2ec23d62b28d635fdebad1cc1e370d"
-sha256_texto: "3494c685fa3644b845130172b6ff532dd502164b419338e1c54508eb6f963ca9"
+sha256_texto: "1419ec8314662c65eb270bfbc1f46203a2fc1d1a53eda1394595b882b1da2fc3"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ a) CR$. 420.000.000,00 (quatrocentos e vinte milhões de cruzeiros) para o Plano
 
 b) CR$. 25.000.000,00(vinte e cinco milhões de cruzeiros) para a construção de creche no Jardim Ipaussurama;
 
-c) CR$ 355.000.000,00 (trezentos e cinqüenta e cinco milhões de cruzeiros) para a liquidação de débitos da Empresa Municipal de Desenvolvimento de
+c) CR$ 355.000.000,00 (trezentos e cinqüenta e cinco milhões de cruzeiros) para a liquidação de débitos da Empresa Municipal de Desenvolvimento de Campinas S/A - EMDEC;
 
 d) 50.000.000,00 (cinqüenta milhões de cruzeiros) para as obras de pavimentação e serviços complementares nas estradas e acessos aos bairros de Matão e Guará:
 
@@ -57,7 +57,7 @@ a) crédito adicional suplementar à dotação do orçamento-programa vigente, c
 
 b) crédito adicional especial no valor CR$ 25.000.000,00, para atender às despesas com a construção de creche no Jardim Ipaussurama;
 
-c) crédito adicional especial de CR$ 355.000.000,00, para atender ás despesas com a Liquidação de débitos da Empresa Municipal de Desenvolvimento de
+c) crédito adicional especial de CR$ 355.000.000,00, para atender ás despesas com a Liquidação de débitos da Empresa Municipal de Desenvolvimento de Campinas S/A - EMDEC;
 
 d) crédito adicional especial de CR$ 50.000.000,00, para atender às despesas com a pavimentação e obras complementares ao acesso dos bairros de Matão
 

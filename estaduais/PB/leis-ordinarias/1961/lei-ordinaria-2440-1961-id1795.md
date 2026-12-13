@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a cons truir un Pôsto Médico, na cidade de Ibiara.
 
-**Art. 28** - Para fazer face as despesas decorrentes - da presente Lei, fica o Chefe do Executivo autorizado a abrir pela Secretaria de Viação e Obras Públicas, o crédito especial de ($ 150.000,00 (cento e cinquenta mi1 cruzeiros), com vigên- cia em dois exercícios.
+**Art. 28** - Para fazer face as despesas decorrentes - da presente Lei, fica o Chefe do Executivo autorizado a abrir pela Secretaria de Viação e Obras Públicas, o crédito especial de ($ 150.000,00 (cento e cinquenta mi1 cruzeiros), com vigência em dois exercícios.
 
 **Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 729 da Proclamação de República. para
 

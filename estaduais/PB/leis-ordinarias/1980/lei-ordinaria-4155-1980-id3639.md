@@ -21,7 +21,7 @@ LEI N.° 4.155 Cria o Distrito de ''DAMIÃO" e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado no Município de Barra de Santa Rosa, o dis- trito Administrativo e Judiciário denominado de "DAMIÃO", cujos limites são os seguintes:
+**Art. 1º** - Fica criado no Município de Barra de Santa Rosa, o distrito Administrativo e Judiciário denominado de "DAMIÃO", cujos limites são os seguintes:
 
 a) Ao NORTE, com o Município de Cuité, começando no Sítio Canoas e seguindo uma linha reta até o final do Sítio Lagoa do Boi.
 
@@ -31,7 +31,7 @@ c) A LESTE, com o distrito Policial de "TELHA", obedecendo suas limitações leg
 
 d) A OESTE, com o distrito Policial de "TELHA", obedecendo as suas limitações legais.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a criar um Cartório de pessoas naturais de registro de nascimento e óbito, e bem assim, uma sub-delegacia de Polícia, com os respectivos suplentes, com jurisdição no territorio do Distrito ora ins- tituido, na forma da Lei.
+**Art. 2º** - Fica o Poder Executivo autorizado a criar um Cartório de pessoas naturais de registro de nascimento e óbito, e bem assim, uma sub-delegacia de Polícia, com os respectivos suplentes, com jurisdição no territorio do Distrito ora instituido, na forma da Lei.
 
 **Art. 3º** - A instalação do novo Distrito, dar-se à trinta dias após a publicação desta lei, perante o Juiz de Direito da Comarca, da qual faça parte.
 
@@ -53,11 +53,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 a) Ao Norte, com o Município de Cuité, começando do Sítio Canoas e seguindo uma linha reta até o final do Sítio Lagoa do Boi.
 
-b) Ao Sul, com o distrito Policial' de "TELHA", obedecendo as li- mitações do Município de Barra de Santa Rosa.
+b) Ao Sul, com o distrito Policial' de "TELHA", obedecendo as limitações do Município de Barra de Santa Rosa.
 
 c) A Leste, com o Distrito Policial de "TELHA", obedecendo as suas limitações legais.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a criar um Cartorio de pessoas naturais de registro de nascimento e óbito, e bem assim, uma Sub-Delegacia de Policia, com os respectivos suplentes, com jurisdição no território do Distrito ora insti- tuido, na forma da lei.
+**Art. 2º** - Fica o Poder Executivo autorizado a criar um Cartorio de pessoas naturais de registro de nascimento e óbito, e bem assim, uma Sub-Delegacia de Policia, com os respectivos suplentes, com jurisdição no território do Distrito ora instituido, na forma da lei.
 
 **Art. 3º** - A instalação do novo Distrito, dar-se-a trinta dias após a publicação desta lei, perante o Juiz de Direito da Comarca, do qual faça parte.
 

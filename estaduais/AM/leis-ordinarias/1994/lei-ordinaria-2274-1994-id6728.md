@@ -23,7 +23,7 @@ AUTORIZA o Chefe do Poder Executivo a permutar ações representativas do capita
 
 **§ 1º** - As ações de que trata o “caput” deste artigo correspondem a 17.846.160 ações ordinárias nominativas (ON) e 19.745.280 ações preferenciais nominativas (PN), totalizando 37.591.440 ações.
 
-**§ 2º** - As ações serão negociadas pelo seu valor nomi-nal de Cr$ 1,00 (Hum Cruzeiro Real), por ação, totalizando o valor de Cr$ 37.591.440,00 (Trinta e Sete Milhões, Quinhentos e Noventa e Um Mil, Quatrocentos e Quarenta Cruzeiros Reais), valor esse regis-trado no Balanço Geral do Estado, em 31 de dezembro de 1993.
+**§ 2º** - As ações serão negociadas pelo seu valor nominal de Cr$ 1,00 (Hum Cruzeiro Real), por ação, totalizando o valor de Cr$ 37.591.440,00 (Trinta e Sete Milhões, Quinhentos e Noventa e Um Mil, Quatrocentos e Quarenta Cruzeiros Reais), valor esse registrado no Balanço Geral do Estado, em 31 de dezembro de 1993.
 
 **Art. 2º** - 0 saldo credor na Conta de Resultados a Com pensar (CRC), pertencente à Companhia Energética do Amazonas - CEAM, objeto da permuta, corresponde a 66.924.030,040 (sessenta e seis milhões, novecentos e vinte quatro mil, trinta vírgula quarenta Unidade Fiscal de Referência – UFIR) e será utilizado pelo Estado do Amazonas para a dedução do saldo devedor apurado na renegociação de sua dívida interna, na forma prevista no § 5º, do art. 1º da Lei Federal nº 8.727, de 05 de novembro de 1993 e na Lei Estadual nº 2.266, de 29 de dezembro de 1993.
 

@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003205
 
-Divulga novas formas de credenciamen- to para acesso e uso do Sisbacen para usuários especiais pessoas físicas e procedimentos decorrentes.
+Divulga novas formas de credenciamento para acesso e uso do Sisbacen para usuários especiais pessoas físicas e procedimentos decorrentes.
 
 Com base no art. 5º da Circular 3.232, de 6 de abril de 2004, e tendo em vista o disposto na Resolução nº 2.025, de 24 de novembro de 1993; na Carta-Circular 2.847, de 13 de abril de 1999; na Medida Provisória nº 2.200-2, de 24 de agosto de 2001; e na Instrução Normativa nº 222 da Secretaria de Receita Federal do Ministério da Fazenda, de 11 de outubro de 2002, divulgamos que estarão disponíveis para homologação a partir de 5 de setembro de 2005 e em produção a partir de 19 de setembro de 2005, as seguintes modalidades de autocredenciamento de usuários especiais pessoas físicas para acesso e uso do Sisbacen:
 
 I - por meio eletrônico, utilizando certificado digital padrão e-CPF; e
 
-II - por meio eletrônico, utilizando os serviços de auto- atendimento de instituições financeiras de que são clientes.
+II - por meio eletrônico, utilizando os serviços de auto-atendimento de instituições financeiras de que são clientes.
 
 2. Será opcional às instituições financeiras a oferta aos seus clientes dos serviços a que se refere o inciso II do item anterior.
 
@@ -36,7 +36,7 @@ II - por meio eletrônico, utilizando os serviços de auto- atendimento de insti
 
 6. As instituições financeiras deverão enviar previamente seus certificados digitais por meio do aplicativo PSTAW10, sob o código de documento CAPF.
 
-7. Em até dois dias úteis após a validação do certificado digital enviado, o Banco Central do Brasil autorizará a instituição financei- ra no serviço STRA960 para que ela autorize um operador de serviço responsável pelo web service de autocredenciamento.
+7. Em até dois dias úteis após a validação do certificado digital enviado, o Banco Central do Brasil autorizará a instituição financeira no serviço STRA960 para que ela autorize um operador de serviço responsável pelo web service de autocredenciamento.
 
 8. Os pedidos enviados pelas instituições financeiras por meio de web service seguirão os padrões divulgados pelo Banco Central do Brasil, contendo as seguintes informações:
 

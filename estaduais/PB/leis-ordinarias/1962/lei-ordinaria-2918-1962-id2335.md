@@ -19,9 +19,9 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.2.918 , DE 20 DE AGOSTO DE 1962. Autoriza\_o Governo do Estado conceder pensão a Severina Tite Bar - ros tima e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - $ o Govêrno do Batado autorizado a conceder a Severina Tita Ferros Ilne, viúva do ex-servidor es tadual Mamuel de Sousa Lima, una pensão nensal de 0$ 5.000,00 (oinco nil oruzeiros). Arte 28 - O Govêrno do Estado abrirá o orédi- to especial necessário, para atender àa despesas decorrentes - da presente lei.
+**Art. 18** - $ o Govêrno do Batado autorizado a conceder a Severina Tita Ferros Ilne, viúva do ex-servidor es tadual Mamuel de Sousa Lima, una pensão nensal de 0$ 5.000,00 (oinco nil oruzeiros). Arte 28 - O Govêrno do Estado abrirá o orédito especial necessário, para atender àa despesas decorrentes - da presente lei.
 
 **Art. 38** - Esta Lei entrará en vigor na data - de sua publicação, revogadas as disposições en contrário. Pago da Assembléia Legialativa do Estado da Paraíba, em João Possoa, 20 de ajocto de 1962. MA 2a SECRETERIO Sand envenen 22 SECRETÁRIO
 

@@ -271,7 +271,7 @@ II - Rifle Sanitário.
 
 **§ 1º** Fica o Poder Executivo autorizado, conforme dispuser o regulamento, a conceder premiação a quem denunciar a transgressão do disposto neste artigo e que, comprovadamente, através desta, ocorra a apreensão de animais, produtos e materiais.
 
-**§ 2°** Além das penalidades previstas no parágrafo único do artigo 25, o infrator daquele e deste artigo pagará uma multa igual a 10 (dez) vezes o valor dos animais, produtos ou subprodutos, ou mate- riais biológicos apreendidos.
+**§ 2°** Além das penalidades previstas no parágrafo único do artigo 25, o infrator daquele e deste artigo pagará uma multa igual a 10 (dez) vezes o valor dos animais, produtos ou subprodutos, ou materiais biológicos apreendidos.
 
 **Art. 27.** O controle e o combate aos endo e ectoparasitos ou outras doenças que acometam os animais domésticos e selvagens com a utilização de substâncias proibidas ou nocivas à saúde humana implicarão, obrigatoriamente, o sacrifício desses animais. O proprietário dos animais sacrificados, sem prejuízo das sanções cíveis ou penais cabíveis, não terá direito a indenizações de quaisquer especies.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/590"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/587/text"
 sha256_fonte: "3706f7010b4767e82a81e81b14ccc41d98405cdbc8102d345edd00feac0a3fe9"
-sha256_texto: "f4a57d1f29b07c18aecf2a51068381216c8f52a2030788a9e3c3c1cbe3d1b558"
+sha256_texto: "ce94dc15e3480217f24b7626a6db443ea96f68faae0eb03401a71a378016c04b"
 capturado_em_fonte: "2026-10-28T12:44:47.891463-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -942,7 +942,7 @@ Havendo dois ou menos suplentes disponíveis, a qualquer tempo deverá o Conselh
 
 § 10
 
-Caso haja necessidade de processo de escolha suplementar nos últimos dois anos de mandato, poderá o Conselho Municipal dos Direitos da Criança e do Adolescente realizá- lo de forma indireta, tendo os Conselheiros de Direitos como colégio eleitoral, facultada a redução de prazos e observadas as demais disposições referentes ao processo de escolha.
+Caso haja necessidade de processo de escolha suplementar nos últimos dois anos de mandato, poderá o Conselho Municipal dos Direitos da Criança e do Adolescente realizá-lo de forma indireta, tendo os Conselheiros de Direitos como colégio eleitoral, facultada a redução de prazos e observadas as demais disposições referentes ao processo de escolha.
 
 
 § 11
@@ -1591,7 +1591,7 @@ O membro do Conselho Tutelar será responsável pelo uso indevido das informaç�
 
 § 3º
 
-As requisições efetuadas pelo Conselho Tutelar às autoridades, órgãos e entidades da Administração Pública direta, indireta ou fundacional dos Poderes Legislativo e Executivo Municipais serão cumpridas gratuitamente e com a mais absoluta prioridade, respeitando- se os princípios da razoabilidade e da legalidade.
+As requisições efetuadas pelo Conselho Tutelar às autoridades, órgãos e entidades da Administração Pública direta, indireta ou fundacional dos Poderes Legislativo e Executivo Municipais serão cumpridas gratuitamente e com a mais absoluta prioridade, respeitando-se os princípios da razoabilidade e da legalidade.
 
 
 § 4º
@@ -1947,7 +1947,7 @@ O procedimento administrativo disciplinar contra membro do Conselho Tutelar obse
 
 § 1º
 
-A aplicação de sanções por descumprimento dos deveres funcionais do Conselheiro Tutelar deverá ser precedida de sindicância ou procedimento administrativo, assegurando- se a imparcialidade dos responsáveis pela apuração.
+A aplicação de sanções por descumprimento dos deveres funcionais do Conselheiro Tutelar deverá ser precedida de sindicância ou procedimento administrativo, assegurando-se a imparcialidade dos responsáveis pela apuração.
 
 
 § 2º
@@ -2368,7 +2368,7 @@ As despesas decorrentes desta Lei correrão à conta das dotações próprias co
 
 § 1º
 
-Sem prejuízo do disposto no parágrafo acima, é obrigatório o fornecimento, pelo Poder Executivo Municipal, de capacitação com carga horária mínima de 40 (quarenta) horas- aula por ano a todos os membros titulares do Conselho Tutelar, os quais deverão comparecer obrigatoriamente ao curso, sob pena de incorrer em falta grave.
+Sem prejuízo do disposto no parágrafo acima, é obrigatório o fornecimento, pelo Poder Executivo Municipal, de capacitação com carga horária mínima de 40 (quarenta) horas-aula por ano a todos os membros titulares do Conselho Tutelar, os quais deverão comparecer obrigatoriamente ao curso, sob pena de incorrer em falta grave.
 
 
 § 2º

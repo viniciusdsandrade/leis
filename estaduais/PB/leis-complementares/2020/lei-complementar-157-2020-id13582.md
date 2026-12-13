@@ -197,7 +197,7 @@ Parágrafo UDlCO. Os contratos e respectivos aditivos celebrados entre a PB Saú
 
 I - objeto e seus elementos característ icos; 11 - regime de execução;
 
-III - preço e as condições de pagamento, os critérios, data- base e periodicidade do reajustamento de preços;
+III - preço e as condições de pagamento, os critérios, data-base e periodicidade do reajustamento de preços;
 
 IV - prazos: de início, de etapas de execução, de conclusão, de entrega, de observação e de recebimento definitivo, conforme o caso;
 
@@ -225,7 +225,7 @@ Xli - condições para a renovação, a alteração, a suspensão e a rescisão,
 
 A rt. 19, O Poder Público Estadual delimitará e defin irá anualmcnte, as rubricas orçamentárias das quais se originarão os recursos para pagamento dos serviços que vier a contratar com a PB Sa úde, por meio do orçamento específico destinado à Secretaria de Estado da Saúde, Tais rubricas orçamentárias também serão discriminadas nos contratos a serem celebrados,
 
-A rt. 20, A PB Saúde poderá celebrar contratos. convênios e outros ajustes do gênero com órgãos, organizações ou en tidades públicas e privadas para a consecução de suas fina lidades e competências, observadas as diretrizes 1v- princípios do SUS, podendo, inclusive, contratar serviços pro fi ssionais eSPeCialiZadOS'r
+A rt. 20, A PB Saúde poderá celebrar contratos. convênios e outros ajustes do gênero com órgãos, organizações ou en tidades públicas e privadas para a consecução de suas fina lidades e competências, observadas as diretrizes 1v- princípios do SUS, podendo, inclusive, contratar serviços profissionais eSPeCialiZadOS'r
 
 8144
 
@@ -305,7 +305,7 @@ do tempo desde que observadas a necessidades de sustentabilidade da entidade e a
 
 **§ 4°** O Estatuto deverá prever que, na negociação do prcço dos serviços prestados. sejam computados os custos operacionais de que trata o caput, observando-se os critérios de rateio definidos pelo Conselho de Administração da PB Saúde.
 
-**Art. 29.** Para fins de orçamento fi scal e da Lei Complementar Federal nO 101, de 04 de maio de 2000, a PB Saúde é Fund ação Estatal de Direito Pri vado não depend ente.
+**Art. 29.** Para fins de orçamento fiscal e da Lei Complementar Federal nO 101, de 04 de maio de 2000, a PB Saúde é Fund ação Estatal de Direito Pri vado não depend ente.
 
 #### CAPÍTULO XI EDUCAÇ ÃO EM SAÚDE, PESQUISA E INOVAÇÃO
 

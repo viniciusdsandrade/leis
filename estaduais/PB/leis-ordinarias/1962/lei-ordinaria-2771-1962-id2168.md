@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 32** - I ainda criado, no Distrito Judiciário de Cachoeirinha, um Cartório de Registro Civil de Pessoas Natu reis, o qual reger-se-á pela lei de Organização Judiciária em vigor.
 
-**Art. 4º** - A presente Lei entrará en vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Fepoca, 22 de Janeiro de 1962; 13º da Procla raçao da Repúbli - ca• зеа
+**Art. 4º** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Fepoca, 22 de Janeiro de 1962; 13º da Procla raçao da Repúbli - ca• зеа
 
 1: 24: 1
 

@@ -85,7 +85,7 @@ SI" ~ o OU\ idm SubSlit ul() sn;i ind iL,,,l n, Lkl1llC' '" Prllcur"don.:s de Ju
 
 Ar!. 27-11 () U,,\ IlIm, dura!lle (, 111,1 , ,i"" ,11
 
-fi ca rú afastado de suas ;l!rihl.li(ilL' ~ de' II rigcm, CIll L'ilratcr '. \ L'C pc'i' lild' IL' mporario, medi,1I1tc deliben,ç~() fll !ld;lI11cl1tad" do C"IL\:ill ll ~ I'rncul"I,I,JI'L" til' Jusliça, c"ndic iCln nda à prévia "pn':Sl' lltal:"') de reqllui I1 'ntn C"1l1 " S 1ll11lI v()S litlc .illsliriqucIll o afaslilll1elllO ,
+fica rú afastado de suas ;l!rihl.li(ilL' ~ de' II rigcm, CIll L'ilratcr '. \ L'C pc'i' lild' IL' mporario, medi,1I1tc deliben,ç~() fll !ld;lI11cl1tad" do C"IL\:ill ll ~ I'rncul"I,I,JI'L" til' Jusliça, c"ndic iCln nda à prévia "pn':Sl' lltal:"') de reqllui I1 'ntn C"1l1 " S 1ll11lI v()S litlc .illsliriqucIll o afaslilll1elllO ,
 
 Art, 27-1 O Ouvidor" o Ou, iti ilr " Uh,III UIIl I',.,kr:o", ser deqituíd(lS (k slI:IS fUIl I.:<)(':s pelo ('olcg. io .I" I'r, 'c l""dll ll, de !"""';,, "ssegurados () cllntr"diI IÚ'il) L' a ill11p l,l , klcsol. medi " nl l rC ',1 L'rilllL' ,lI l, UI' Procurador-C era I de .J uslic.;<I, CIlIll h"sl' eIll rcprcselll"..;;i" IUI',,',l lllenl :I,LI LIc- IllClllbrt) do I\l ill i~ l ér i o I'úhlicoo cicl:td:'II, ('()lIs" lI" l ('1111,"11 ' l ' ,'n' ,.! .. d, públ ica ()U privada , n(\~ casos de :Jbu~() liL' rl)(kr , tiL' ,:<)llduI ( 11l1'1l1l;P'III' ,0, com ()~ deveres d" carg() ou nas hip()ICSI':' tIL- l'\ lIltk: na ,:;'t(' r< I! I IJ~\(,.)\I '1\..11.:. ou impmbid:llk adlllillis tr:ltiv a, ,)h,~cn':lIl dll os c rlt ' ql" t' \ )llll:: r
 

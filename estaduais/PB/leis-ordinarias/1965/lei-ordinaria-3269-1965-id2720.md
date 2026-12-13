@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N. °3.269, DE 15 DE MARÇO DE 1965 •.: 1
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arto 19 - a00 Perferefo Inico - Os benefelos desta Los atiest- rão os Agrizonos e Thaniooo Aprioalas, se • queado da inativi dade. Paço da Lasembléia Legislativa do Retado de Paras he, e João Merasa, do março de 19651 670 da Proclamação de Silenisgalabel
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arto 19 - a00 Perferefo Inico - Os benefelos desta Los atiest- rão os Agrizonos e Thaniooo Aprioalas, se • queado da inativi dade. Paço da Lasembléia Legislativa do Retado de Paras he, e João Merasa, do março de 19651 670 da Proclamação de Silenisgalabel
 
 PUBLICADO NO D. ORCIA DESTA DATA / 1 Em\_-

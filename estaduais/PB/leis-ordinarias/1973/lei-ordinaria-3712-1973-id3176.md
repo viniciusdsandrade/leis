@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - A transcrição da Relação das Despesas Rea lizadas com os recursos do Fundo de Participação, nos municípios de população até 500.000 habitantes, exceto o da Capital, obrigatoria mente feita nos Cartórios de Títulos e Documentos, na conformidade do disposto no parágrafo único, do art. 35, da Resolução nº 118, de 6 de dezembro de 1972, do Tribunal de Contas da União, ficará 1 senta do pagamento dos respectivos emolumentos.
 
-Parágrafo Único - Igual 1senção ocorrerá quando, não existindo Cartório do Registro de Títulos e Documentos na sede do Município, for a transcrição realizada no Cartório do Registro Ci- vil.
+Parágrafo Único - Igual 1senção ocorrerá quando, não existindo Cartório do Registro de Títulos e Documentos na sede do Município, for a transcrição realizada no Cartório do Registro Civil.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de junho de 1973; 852 da Proclamação da República.
 

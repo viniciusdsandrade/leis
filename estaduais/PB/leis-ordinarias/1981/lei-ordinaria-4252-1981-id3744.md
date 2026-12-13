@@ -41,6 +41,6 @@ LEI N° 4.252 DE 25 DE
 
 DE 1981
 
-ARt. 3º - A instalação do novo Distrito, dar- -se-á trinta dias após a publicação desta lei, na forma estabele- cida na Lei Complementar n° 14, de 19 de junho de 1978.
+ARt. 3º - A instalação do novo Distrito, dar- -se-á trinta dias após a publicação desta lei, na forma estabelecida na Lei Complementar n° 14, de 19 de junho de 1978.
 
 **Art. 4°** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 25 de junho de 1981; 93° da Proclamação da Repú blica. ( Tarcísio de Miranda Burity ) GOYERNADOR nanias pordeus Ananias SECRETÁRIO DO INTERIOR E JUSTIÇA ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA

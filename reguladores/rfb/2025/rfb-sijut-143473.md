@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143473
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143473/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143473"
-sha256_texto: "6a783ad8940c460eed7e283db3067d48469071994dde482c1fa1444d90c8e6cf"
+sha256_texto: "e5f9107bd5f90d919b677f9b93eb991b5f6afa84a15b78feb9ce9f8bed4dda7a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 53, de 25 de março de 2025
@@ -106,7 +106,7 @@ IV - não se aplica às despesas ressarcidas por entidade de qualquer espécie o
 
 V - na hipótese de despesas com aparelhos ortopédicos e próteses ortopédicas e dentárias, exige-se a comprovação com receituário médico e nota fiscal em nome do beneficiário. [...]
 
-7. O seguro-saúde ofertado por seguradoras especializadas é regulado pela Lei nº 10.185, de 12 de fevereiro de 2001, e submete-se à Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre os planos e seguros privados de assistência à saúde. 8. O seguro-saúde para ser dedutível na apuração do IRPF não precisa ser contratado pelo próprio interessado, podendo ter natureza empresarial, desde que os pagamentos sejam suportados pelo contribuinte pessoa física que apura o IRPF. 9. Nesse sentido, a pergunta 361 do Perguntas e Respostas do Imposto sobre a Renda – Pessoa Física – Exercício 2020 (disponível em http://receita.economia.gov.br/ interface/cidadao/irpf/2020/perguntao/p-r-irpf-2020-v-1-0- 2020-02-19.pdf, acesso em 28.02.2020 – destacou-se): SEGURO-SAÚDE 361 2 — Há limite para dedução dos pagamentos efetuados pelo contribuinte a instituições que oferecem cobertura de despesas médico- hospitalares, comumente denominadas de seguro-saúde? Não. Pode ser deduzido o total dos valores das prestações mensais pagas para participação em planos de saúde que assegurem direitos de atendimento ou ressarcimento de despesas de natureza médica, odontológica ou hospitalar, prestado por empresas domiciliadas no Brasil, em benefício próprio ou de seus dependentes relacionados na Declaração de Ajuste Anual.
+7. O seguro-saúde ofertado por seguradoras especializadas é regulado pela Lei nº 10.185, de 12 de fevereiro de 2001, e submete-se à Lei nº 9.656, de 3 de junho de 1998, que dispõe sobre os planos e seguros privados de assistência à saúde. 8. O seguro-saúde para ser dedutível na apuração do IRPF não precisa ser contratado pelo próprio interessado, podendo ter natureza empresarial, desde que os pagamentos sejam suportados pelo contribuinte pessoa física que apura o IRPF. 9. Nesse sentido, a pergunta 361 do Perguntas e Respostas do Imposto sobre a Renda – Pessoa Física – Exercício 2020 (disponível em http://receita.economia.gov.br/ interface/cidadao/irpf/2020/perguntao/p-r-irpf-2020-v-1-0- 2020-02-19.pdf, acesso em 28.02.2020 – destacou-se): SEGURO-SAÚDE 361 2 — Há limite para dedução dos pagamentos efetuados pelo contribuinte a instituições que oferecem cobertura de despesas médico-hospitalares, comumente denominadas de seguro-saúde? Não. Pode ser deduzido o total dos valores das prestações mensais pagas para participação em planos de saúde que assegurem direitos de atendimento ou ressarcimento de despesas de natureza médica, odontológica ou hospitalar, prestado por empresas domiciliadas no Brasil, em benefício próprio ou de seus dependentes relacionados na Declaração de Ajuste Anual.
 
 A resposta nº 361 do Manual P&R 2020 corresponde à resposta nº 373 do Manual P&R 2023.
 

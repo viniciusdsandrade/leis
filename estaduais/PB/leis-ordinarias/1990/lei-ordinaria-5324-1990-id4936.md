@@ -21,11 +21,11 @@ Reconhece de Utilidade Pública a Sociedade de SÃO VICENTE DE PAULO, no Estado 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO- Fica reconhecida de utilidade pública, no Esta- do da Paraíba, a Sociedade de São Vicente de Paulo, com sede central na cidade de João Pessoa e foro em todo território paraibano.
+Art. lO- Fica reconhecida de utilidade pública, no Estado da Paraíba, a Sociedade de São Vicente de Paulo, com sede central na cidade de João Pessoa e foro em todo território paraibano.
 
-Art. 20- Que a sociedade de são Vicente de Paulo,no Esta do da Paraíba, está composta de: Conselho Metropolitano;Conselhos Cen- trais; Conselhos Particulares; Conferencias Vicentinas e Obras Unidas, para todos os efeitos da Lei.
+Art. 20- Que a sociedade de são Vicente de Paulo,no Esta do da Paraíba, está composta de: Conselho Metropolitano;Conselhos Centrais; Conselhos Particulares; Conferencias Vicentinas e Obras Unidas, para todos os efeitos da Lei.
 
-Art. 30- Esta Lei entra em vigor na data de sua publica- çao revogadas as disposições em contrário.
+Art. 30- Esta Lei entra em vigor na data de sua publicaçao revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de outubro de 1990; 1020 da Proclamação da República.
 

@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002872
 
-Esclarece acerca do atendimento dos limites mini- mos de capital realizado e patrimonio liquido das instituicoes financeiras e demais instituicoes au- torizadas a funcionar pelo Banco Central do Bra- sil.
+Esclarece acerca do atendimento dos limites minimos de capital realizado e patrimonio liquido das instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil.
 
-Tendo em vista o disposto no art. 4. do Regulamento Anexo II a Resolucao n. 2.099, de 17 de agosto de 1994, com a redacao dada pelo art. 1. da Resolucao n. 2.607, de 27 de maio de 1999, esclarece- mos que deve ser utilizada a formula abaixo, para efeito de calculo e verificacao do atendimento dos limites minimos de capital realizado e patrimonio liquido das instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil no periodo com- preendido entre 30 de junho de 2000 e 29 de junho de 2001:
+Tendo em vista o disposto no art. 4. do Regulamento Anexo II a Resolucao n. 2.099, de 17 de agosto de 1994, com a redacao dada pelo art. 1. da Resolucao n. 2.607, de 27 de maio de 1999, esclarece- mos que deve ser utilizada a formula abaixo, para efeito de calculo e verificacao do atendimento dos limites minimos de capital realizado e patrimonio liquido das instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil no periodo compreendido entre 30 de junho de 2000 e 29 de junho de 2001:
 
 LI = LA + ( (LME - LA) / 2 ), onde:
 

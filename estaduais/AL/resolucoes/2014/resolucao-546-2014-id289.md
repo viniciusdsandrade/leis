@@ -51,7 +51,7 @@ II- o grau de profissionalismo e o valor da contribuição para a causa da cidad
 
 Parágrafo Único – As agraciadas comparecerão pessoalmente à solenidade. (AC)”. “Art. 3º B entrega da insígnia e do diploma correspondente será efetuada pelo Presidente da Assembleia Legislativa.
 
-§ 1º- As agraciadas comparecerão pessoalmente à solenidade, ou, tratando- se de “post morten”o seu representante.
+§ 1º- As agraciadas comparecerão pessoalmente à solenidade, ou, tratando-se de “post morten”o seu representante.
 
 **§ 2º** - O diploma será subscrito pelo Presidente da Assembleia Legislativa (AC)”.
 

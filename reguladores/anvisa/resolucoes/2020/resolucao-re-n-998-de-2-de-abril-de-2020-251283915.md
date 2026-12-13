@@ -109,7 +109,7 @@ Shiley Cânula de traqueostomia neonatal e pediátrica com cuff TaperGuard
 
 80009 - MATERIAL - Cadastro de Famílias de Material de Uso Médico / 0168102208
 
-Affinity NT Oxigenador com biossuperfície Balance e reservatório de cardiotomia/venoso
+Affinity NT™ Oxigenador com biossuperfície Balance™ e reservatório de cardiotomia/venoso
 
 25351.049049/2020-63 / 10349000870
 
@@ -185,7 +185,7 @@ Cateter Balão para Dilatação Periférica Passeo-35 Xeo
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Compliance EndoKit
+Compliance EndoKit™
 
 25351.738854/2019-21 / 10341350973
 
@@ -881,7 +881,7 @@ Stent biliar revestido com silicone
 
 PROSURGERY- IMPORTAÇÃO E COMÉRCIO DE MATERIAL CIRÚRGICO LTDA ME / 13.179.728/0001-74
 
-PRÓTESE NITI-S SPAXUS
+PRÓTESE NITI-S SPAXUS™
 
 25351.414731/2019-06 / 81040530078
 

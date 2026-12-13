@@ -17,13 +17,13 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.0 5.524 , de 26 de dezembro de 1991
 
-Reconhece de Utilidade Pública a "Jun- ta Executiva da Convenção Batista Pa- raibana" e dá outras providências .
+Reconhece de Utilidade Pública a "Junta Executiva da Convenção Batista Paraibana" e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanciono a seguinte Lei :
 
 Art. lo - Fica reconhecida de Utilidade Pública a Junta Executiva da Convenção Batista Paraibana, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

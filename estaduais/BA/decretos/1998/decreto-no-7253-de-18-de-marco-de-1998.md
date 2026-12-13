@@ -40,7 +40,7 @@ III - estabelecer itinerário de interesse comum dos usuários, com horários pr
 
 **Art. 6º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 18 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 18 de março de 1998.
 
 PAULO SOUTO
 

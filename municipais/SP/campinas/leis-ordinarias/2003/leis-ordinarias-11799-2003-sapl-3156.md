@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3156"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3156/3156_texto_integral.pdf"
 sha256_fonte: "dd3a0bf654b5a6ef54c88e1ea1a1fb2af87daf07c10f53411f2d0175b82dde7e"
-sha256_texto: "0caaaba23a0a648569f1701807bf80c5d813aca7e62221d7305afe8e4ef9885b"
+sha256_texto: "337d3aa047321e962df8a9f2ca8467b5b8b894a26c4485467a7ea28055f93582"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.799 DE 03 DE DEZEMBRO DE 2003 DENOMINA RUA LÁZARO BARBOSA (LAZINHO)
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Lázaro Barbosa (Lazinho), a Via F do Loteamento e Arruamento Parque Aeroporto (Viracopos), com início na Via C e término na Via E.
+**Art. 1º** - Fica denominada Rua Lázaro Barbosa (Lazinho), a Via F do Loteamento e Arruamento Parque Aeroporto (Viracopos), com início na Via C e término na Via E.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 74139/01 Autoria: Vereador Pedro Serafim
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 74139/01 Autoria: Vereador Pedro Serafim

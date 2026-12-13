@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.amapa.ap.leg.br/norma/1"
 fonte_texto: "https://sapl.amapa.ap.leg.br/media/sapl/public/normajuridica/2003/1/lei_organica.pdf"
 sha256_fonte: "aa0b85612bf822aa33fd767256c2e225cc6e7e8cb66c8332a0a877c0caaf9cb7"
-sha256_texto: "5ff4843dae66f3ab5550a0a85d3ac46f55d3fbba304c50a6cab70e5450837597"
+sha256_texto: "d22763183d201c70248d04da12a13e9dee892e3daad26ef032fd7c7a1de0e20b"
 baixado_em: "2026-10-15"
 ---
 
@@ -169,7 +169,7 @@ III - na inexistência de linhas naturais, utilizar-se-á linha reta, cujos extr
 
 X - cassar a licença de es saúde, à higiene, ao sossego, à
 
-IV - é vedada a interrupção de continuidade territorial do municí- pio ou distrito de origem. cessar a atividade temporaria estabelecimento;
+IV - é vedada a interrupção de continuidade territorial do município ou distrito de origem. cessar a atividade temporaria estabelecimento;
 
 **Parágrafo único.** As divisas distritais serão descritas trecho a trecho, salvo, para evitar duplicidade, nos trechos que coincidirem com
 
@@ -227,9 +227,9 @@ II - outorgar isenções e
 
 XXVI - fiscalizar, nos locais de venda, as condições sanitárias dívidas, sem interesse públic dos gêneros alimenticios;
 
-XXVII - dispor sobre o depósito de animais e mercadorias apreen- didos em decorrência de transgressão da legislação municipal; DA ORGANI
+XXVII - dispor sobre o depósito de animais e mercadorias apreendidos em decorrência de transgressão da legislação municipal; DA ORGANI
 
-XXVIII - dispor sobre o registro de vacinação e captura de ani- mais, com a finalidade precípua de erradicar as moléstias de que pos- sam ser portadores ou transmissores; DO POI
+XXVIII - dispor sobre o registro de vacinação e captura de animais, com a finalidade precípua de erradicar as moléstias de que possam ser portadores ou transmissores; DO POI
 
 XXIX - estabelecer e aplicar penalidades por infrações de suas leis e regulamentos; DA CÂI
 
@@ -293,19 +293,19 @@ VII - autorizar a alienaç somente deliberará sobre a matéria para a qual foi 
 
 VIII - autorizar a aquisiç
 
-**Art. 14.** As deliberações da Câmara serão tomadas por maio- de doação sem encargo; ria de votos de seus membros presentes, salvo disposições em con- trário, constantes na Constituição Federal, Estadual e nesta Lei
+**Art. 14.** As deliberações da Câmara serão tomadas por maio- de doação sem encargo; ria de votos de seus membros presentes, salvo disposições em contrário, constantes na Constituição Federal, Estadual e nesta Lei
 
 IX - criar, transformar públicas e fixar os respectivo Orgânica.
 
 X - criar, estruturar e co
 
-**Art. 15.** As sessões da Câmara deverão ser realizadas em re- cinto destinados ao seu funcionamento, observado o seu Regimento e equivalentes e órgãos de ac
+**Art. 15.** As sessões da Câmara deverão ser realizadas em recinto destinados ao seu funcionamento, observado o seu Regimento e equivalentes e órgãos de ac
 
 XI - aprovar o Plano Di Interno.
 
 XII - autorizar convênic
 
-**§ 1º** Comprovada a impossibilidade de acesso ao recinto da Câ- mara ou outra causa que impeça a sua utilização, poderão ser utilizadas e consórcios com outros mun
+**§ 1º** Comprovada a impossibilidade de acesso ao recinto da Câmara ou outra causa que impeça a sua utilização, poderão ser utilizadas e consórcios com outros mun
 
 XIII - delimitar o perím as dependências de outro local designado pelo Presidente da Câmara,
 
@@ -411,7 +411,7 @@ II - organização dos ser Mesa da Câmara com o respectivo número de ordem.
 
 **§ 1°** Solicitada a urgênc município. 45 (quarenta e cinco) dias sol for feita a solicitação.
 
-**Art. 24.** As leis complementares somente serão aprovadas se ob- tiverem a maioria absoluta dos votos dos membros da Câmara
+**Art. 24.** As leis complementares somente serão aprovadas se obtiverem a maioria absoluta dos votos dos membros da Câmara
 
 **§ 2°** Esgotado o prazo Municipal, observados os termos de votação das leis ordinárias. liberação pela Câmara, se dia, sobrestando-se as dem
 
@@ -629,7 +629,7 @@ II - os agentes distritais. res, as funções administrativas previstas nos inci
 
 art. 41.
 
-**Art. 49.** A lei municipal estabelecerá as atribuições dos auxiliares DA ADMIN diretos do Prefeito, definindo-lhes a competência, deveres e responsa- bilidades.
+**Art. 49.** A lei municipal estabelecerá as atribuições dos auxiliares DA ADMIN diretos do Prefeito, definindo-lhes a competência, deveres e responsabilidades.
 
 **Art. 55.** A lei fixará o
 
@@ -643,7 +643,7 @@ IV - comparecer à Câmara Municipal, sempre que convocados
 
 **Art. 56.** O município i por ela, para prestação de esclarecimentos oficiais. reira para os servidores da a
 
-**§ 1º** Os decretos, atos e regulamentos aos serviços autônomos ou e das fundações públicas. autárquicos serão referendados pelo Secretário ou diretor da adminis- tração DA SEG
+**§ 1º** Os decretos, atos e regulamentos aos serviços autônomos ou e das fundações públicas. autárquicos serão referendados pelo Secretário ou diretor da administração DA SEG
 
 **§ 2º** A infringência ao inciso IV deste artigo, sem justificação, importa em crime de responsabilidade.
 
@@ -699,7 +699,7 @@ III - sociedade de economia mista - a entidade dotada de persona-
 
 IV - anualmente, até 15 lidade jurídica de direito privado, criada por lei, para exploração de contas da administração, con atividades econômicas, sob a forma de sociedade anônima, cujas ações patrimonial, do balanço orç com direito a voto pertençam, em sua maioria, ao município ou a enti- patrimoniais de forma sintét dade da administração indireta.
 
-IV - fundação pública - a entidade dotada de personalidade jurí- dica de direito privado, criada em virtude de autorização legislativa, - para o desenvolvimento das atividades que não exijam execução por órgão ou entidades de direito público, com autonomia administrativa,
+IV - fundação pública - a entidade dotada de personalidade jurídica de direito privado, criada em virtude de autorização legislativa, - para o desenvolvimento das atividades que não exijam execução por órgão ou entidades de direito público, com autonomia administrativa,
 
 **Art. 61.** O município r patrimônio próprio dirigido; respectivos órgãos de direção e funciona- registro de seus serviços; mento custeado por recursos do município e de outras fontes.
 
@@ -731,7 +731,7 @@ d) abertura de créditos especiais e suplementares, até o limite autorizado por
 
 e) declaração de utilidade pública ou necessidade social, para fins de desapropriação ou servidão administrativa; DAS
 
-f) aprovação de regulamento de regime das entidades que com- põem a administração municipal;
+f) aprovação de regulamento de regime das entidades que compõem a administração municipal;
 
 **Art. 65.** A Prefeitura e a
 
@@ -795,7 +795,7 @@ II - quando móveis, dependerá apenas de concorrência pública, servação e d
 
 **§ 2º** A venda aos proprietários de imóveis de áreas urbanas rema- cípio poderá ter início sem p nescentes e inaproveitáveis para edificação resultante de obras públicas qual obrigatoriamente conste
 
-I - a viabilidade do emp dependerá apenas de prévia avaliação e autorização legislativa, dispen- nidade para o interesse comu sada a licitação. As áreas resultantes de modificação de alinhamento se- rão alienadas nas mesmas condições, que sejam aproveitáveis ou não.
+I - a viabilidade do emp dependerá apenas de prévia avaliação e autorização legislativa, dispen- nidade para o interesse comu sada a licitação. As áreas resultantes de modificação de alinhamento serão alienadas nas mesmas condições, que sejam aproveitáveis ou não.
 
 Il - os pormenores para
 
@@ -807,7 +807,7 @@ IV - os prazos para seu dependerá de prévia autorização legislativa.
 
 **Art. 72.** E proibida a doação, venda ou concessão de uso de qual- pectiva justificação.
 
-**§ 1º** Nenhuma obra, se • quer fração dos parques, praças, jardins ou largos públicos, salvo pe- queno espaço destinados à venda de jornais e revistas ou refrigerantes. extrema urgência, será execu
+**§ 1º** Nenhuma obra, se • quer fração dos parques, praças, jardins ou largos públicos, salvo pequeno espaço destinados à venda de jornais e revistas ou refrigerantes. extrema urgência, será execu
 
 **§ 2º** As obras públicas
 
@@ -851,7 +851,7 @@ a) com a correção de nas compras e alienações, será adotada a licitação, 
 
 b) com os dispositiv
 
-**Art. 80.** O município poderá realizar obras e serviços de interes- se comum, mediante convênio com o Estado, a União ou entidades
+**Art. 80.** O município poderá realizar obras e serviços de interesse comum, mediante convênio com o Estado, a União ou entidades
 
 **§ 3º** Os recursos que, e particulares, bem assim, através do consórcio com outros municípios. ção do projeto de lei orçame pondentes poderão ser utiliz especiais ou complementare:
 
@@ -877,7 +877,7 @@ III - o orçamento da se tituição Federal, na Constituição do Estado, nas no
 
 **Art. 86.** Rejeitado pel
 
-I - examinar e emitir parecer sobre os projetos e as contas apre- sentadas anualmente pelo Prefeito Municipal; prevalecerá para o ano segu
+I - examinar e emitir parecer sobre os projetos e as contas apresentadas anualmente pelo Prefeito Municipal; prevalecerá para o ano segu
 
 II - examinar e emitir parecer sobre os planos e programas de aplicando-se-lhe a atualizaçã investimentos e exercer o acompanhamento e fiscalização orçamentá-
 
@@ -913,9 +913,9 @@ II - contratação de operações de créditos ainda que por antecipação menta
 
 **Art. 95.** O município de exercer ampla fiscalização nos serviços públicos por ele concedidos serviços relativos ao sanear e da divisão de suas tarifas. União e do Estado, sob cond
 
-**Parágrafo único.** A fiscalização de que trata este artigo com- federal. preende o exame contábil e as perícias necessárias à apuração das Inversões de capital e dos lucros auferidos pelas empresas conces- sionárias. DA FAMIL
+**Parágrafo único.** A fiscalização de que trata este artigo com- federal. preende o exame contábil e as perícias necessárias à apuração das Inversões de capital e dos lucros auferidos pelas empresas concessionárias. DA FAMIL
 
-**Art. 92.** O município dispensará à microempresa e à empresa de DA CULTU pequeno porte, assim definidas em lei federal, tratamento jurídico dife- renciado visando incentivá-las pela simplificação de suas obrigações
+**Art. 92.** O município dispensará à microempresa e à empresa de DA CULTU pequeno porte, assim definidas em lei federal, tratamento jurídico diferenciado visando incentivá-las pela simplificação de suas obrigações
 
 **Art. 96.** A lei disporá so administrativas, tributárias previdenciárias e creditícias ou pela elimi- e aos excepcionais. nação ou redução destas, por meio de lei.
 
@@ -971,7 +971,7 @@ IV - oferta de ensino noturno regular, adequada às condições do município. e
 
 **Art. 106.** A lei regulara
 
-**§ 2º** Compete ao Poder Público recensear os educandos do ensi- buições do Conselho Municip no fundamental, fazer-lhes a chamada e zelar, junto aos pais ou respon- de Cultura. sáveis, pela frequência à escola.
+**§ 2º** Compete ao Poder Público recensear os educandos do ensi- buições do Conselho Municip no fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responde Cultura. sáveis, pela frequência à escola.
 
 **Art. 107.** O município a
 
@@ -999,7 +999,7 @@ IV - oferta de ensino noturno regular, adequada às condições do município. e
 
 **§ 1º** Para assegurar a e Plano Diretor. Público:
 
-**§ 3º** As desapropriações de imóveis urbanos serão feitas com pré- via e justa indenização em dinheiro. 1 - preservar e restaurar
+**§ 3º** As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro. 1 - preservar e restaurar
 
 **Art. 110.** O direito à propriedade é inerente à natureza do o manejo ecológico das espo homem, dependendo dos seus limites e seu uso da conveniência social.
 
@@ -1041,7 +1041,7 @@ VII - proteger a fauna e
 
 **Art. 7°** Esta Lei Orgâni DOS RECURSOS NATURAIS da Câmara Municipal, será p
 
-**Art. 114.** Lei complementar assegurará a política de recursos na- na data da sua promulgação, turais a ser adotada pelo município, observado o que dispõe a Consti- tuição Federal no § 1º do art. 20. ATO DAS DISPOSIÇÕES GERAIS VEREADORES CON
+**Art. 114.** Lei complementar assegurará a política de recursos na- na data da sua promulgação, turais a ser adotada pelo município, observado o que dispõe a Constituição Federal no § 1º do art. 20. ATO DAS DISPOSIÇÕES GERAIS VEREADORES CON
 
 **Art. 1º** Incumbe ao município: César da Silva (PL) - Elvira M 1 - auscultar, permanentemente, a opinião pública; para isso, sempre ra Sucupira (PMDB) - José do que o interesse público não aconselhar o contrário, os Poderes Execu- (PFL) - Maria Selma de Cas tivo e Legislativo divulgarão, com a devida antecedência, os projetos Monteiro (PMDB) - Merlin de lei para o recebimento de sugestões; Ramos (PFL).
 

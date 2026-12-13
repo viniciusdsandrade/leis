@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GUSTA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38160"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38160/38160_texto_integral.pdf"
 sha256_fonte: "5391ab1742d05a57a15cbcb60fa8c0c00e40a9bec1fdf091620c3f3e64cbc859"
-sha256_texto: "788bf026251d78a4e68b120cf9d4c8cedf6c3e280eba2e77b03192c2dbe89f30"
+sha256_texto: "38658c2b69c4eb7042f2bec7920530ac53e36e3f17e46610f38f621bf2ffe31c"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 1º** - Fica concedido Diploma de Honra ao Mérito a Alonso Lino de Farias , pelos relevantes serviços prestados ao município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

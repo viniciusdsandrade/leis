@@ -52,7 +52,7 @@ CONVÊNIOICMS 145/08 - Altera o Anexo Único do Convênio ICMS 115/03, que disp�
 
 CONVÊNIOICMS 146/08 - Dispõe sobre a disponibilização de informações de interessedo Departamento Nacional de Trânsito - DENATRAN pelas Secretarias de Fazenda,Finanças, Receita ou Tributação das Unidades da Federação, Secretaria daReceita Federal do Brasil - RFB, através do Sistema Público de EscrituraçãoDigital - SPED, relacionada às operações de vendas de veículos automotoresnovos efetuados por meio de faturamento através de nota Fiscal Eletrônica NF-e.
 
-CONVÊNIOICMS 147/08 - Autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, MatoGrosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins aconceder crédito presumido do ICMS na aquisição de equipamento Emissor de CupomFiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins desubstituição de equipamento sem requisito de MFD.
+CONVÊNIOICMS 147/08 - Autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, MatoGrosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins aconceder crédito presumido do ICMS na aquisição de equipamento Emissor de CupomFiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins desubstituição de equipamento sem requisito de MFD.
 
 CONVÊNIOICMS 148/08 - Altera o Convênio ICMS 66/08, que autoriza o Estado doTocantins a conceder isenção do ICMS, relativamente ao diferencial de alíquotasna aquisição interestadual de vagões.
 

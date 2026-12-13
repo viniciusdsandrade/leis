@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146352
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146352/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146352"
-sha256_texto: "e41293aa3e787ba9989c7c13963e44674625b6f980d3240b5739e5c036c58baf"
+sha256_texto: "455e4b277d029f229d8bb7c4e8bf14c74e8e42308a21c2397e9920d6bf57f78a"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98224, de 28 de agosto de 2025
@@ -58,7 +58,7 @@ b) Quando se possam identificar como exclusiva ou principalmente destinadas a um
 
 c) As outras partes e acessórios classificam-se na posição 90.33. (grifou-se) 6. O fixador ajustável para cânula de traqueostomia não se encontra compreendido em qualquer das posições do Capítulo 90 ou dos Capítulos 84, 85 e 91, e deve seguir a classificação do instrumento a que se destina, nos termos da Nota 2 b) do Capítulo 90, transcrita acima. 7. Como as cânulas traqueais classificam-se na posição 90.18, o seu fixador inclui-se também, pela RGI 1, na posição 90.18: “Instrumentos e aparelhos para medicina, cirurgia, odontologia e
 
-veterinária, incluindo os aparelhos para cintilografia e outros aparelhos eletromédicos, bem como os aparelhos para testes visuais.” 8. As Nesh da posição 90.18 esclarecem: A presente posição compreende um conjunto - particularmente vasto - de instrumentos e aparelhos, de quaisquer matérias (incluindo os metais preciosos), que se caracterizam essencialmente pelo fato de que o seu uso normal exige, na quase totalidade dos casos, a intervenção de um técnico (médico, cirurgião, dentista, veterinário, parteira, etc.), para estabelecer um diagnóstico, para prevenir ou tratar uma doença, para operar, etc. Classificam- se também nesta posição os instrumentos e aparelhos para trabalhos de anatomia ou de dissecação, para autópsias e, sob certas condições, os instrumentos e aparelhos para oficinas de prótese dentária (ver a parte II, abaixo). (...) I.- INSTRUMENTOS E APARELHOS UTILIZADOS EM MEDICINA OU EM CIRURGIA HUMANAS Entre estes, devem mencionar-se:
+veterinária, incluindo os aparelhos para cintilografia e outros aparelhos eletromédicos, bem como os aparelhos para testes visuais.” 8. As Nesh da posição 90.18 esclarecem: A presente posição compreende um conjunto - particularmente vasto - de instrumentos e aparelhos, de quaisquer matérias (incluindo os metais preciosos), que se caracterizam essencialmente pelo fato de que o seu uso normal exige, na quase totalidade dos casos, a intervenção de um técnico (médico, cirurgião, dentista, veterinário, parteira, etc.), para estabelecer um diagnóstico, para prevenir ou tratar uma doença, para operar, etc. Classificam-se também nesta posição os instrumentos e aparelhos para trabalhos de anatomia ou de dissecação, para autópsias e, sob certas condições, os instrumentos e aparelhos para oficinas de prótese dentária (ver a parte II, abaixo). (...) I.- INSTRUMENTOS E APARELHOS UTILIZADOS EM MEDICINA OU EM CIRURGIA HUMANAS Entre estes, devem mencionar-se:
 
 A) Os instrumentos e aparelhos que, sob denominações idênticas, servem para atividades múltiplas, tais como:
 

@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 ll GOVERNO DA PARAÍBA
 
-LEI N. 0 s.964 , de 24 de agosto de 19 RECONHECE DE UTILIDADE PÚBLICA A FUNDAÇÃO CONSTEX/FUNDAÇÃO CLODOA~ DO GOUVEIA, E DÃ OUTRAS PROVID~N­
+LEI N. 0 s.964 , de 24 de agosto de 19 RECONHECE DE UTILIDADE PÚBLICA A FUNDAÇÃO CONSTEX/FUNDAÇÃO CLODOA~ DO GOUVEIA, E DÃ OUTRAS PROVID~N-
 
 CIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Fun- dação Constex/Fund ação Clodoaldo Gouveia, com sede e foro nesta Cap~ tal à Rla Desembargado r Souto Maior, 162 - Centro.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Fundação Constex/Fund ação Clodoaldo Gouveia, com sede e foro nesta Cap~ tal à Rla Desembargado r Souto Maior, 162 - Centro.
 
 **Art. 29** - Esta Lei entra em vigor na data de sua publ~ cação.
 

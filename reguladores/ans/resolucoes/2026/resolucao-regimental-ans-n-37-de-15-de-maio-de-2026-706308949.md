@@ -195,7 +195,7 @@ Diretor-Presidente
 | 1.1.2. ASSESSORIA DE APOIO À GESTÃO - ASSEG | Chefe de Assessoria | CCE-1.12 | 1 |
 | 1.1.3. ASSESSORIA DE GOVERNANÇA - ASGOV | Chefe de Assessoria | CCE-1.12 | 1 |
 | 1.1.4. ASSESSORIA DE ANÁLISE DE DADOS E INTELIGÊNCIA DE MERCADO - ASDIM | Chefe de Assessoria | FCE-1.13 | 1 |
-| 1.1.5. GERÊNCIA-GERAL DE ACOMPANHAMENTO ECONÔMICO- FINANCEIRO DAS OPERADORAS E MERCADO - GGAME | Gerente-Geral | FCE-1.15 | 1 |
+| 1.1.5. GERÊNCIA-GERAL DE ACOMPANHAMENTO ECONÔMICO-FINANCEIRO DAS OPERADORAS E MERCADO - GGAME | Gerente-Geral | FCE-1.15 | 1 |
 |  | Assistente | FCE-2.07 | 1 |
 |  | Assistente | FCE-2.07 | 1 |
 |  | Assistente | FCE-2.07 | 1 |
@@ -251,7 +251,7 @@ Diretor-Presidente
 | 1.3.3.GERÊNCIA ECONÔMICO-FINANCEIRA E ATUARIAL DOS PRODUTOS - GEFAP | Gerente | FCE-1.14 | 1 |
 | 1.3.3.1. DIVISÃO DE MONITORAMENTO ECONÔMICOFINANCEIRODOS PRODUTOS - DIMEP | Chefe de Divisão | FCE-1.09 | 1 |
 | 1.3.3.2. DIVISÃO ATUARIAL DE PRECIFICAÇÃO E FINANCIAMENTO DOS PRODUTOS - DIAFP | Chefe de Divisão | FCE-1.09 | 1 |
-| 1.3.3.3. DIVISÃO REGULATÓRIA DO MODELO ECONÔMICO- FINANCEIRO DOS PRODUTOS - DIREF | Chefe de Divisão | FCE-1.09 | 1 |
+| 1.3.3.3. DIVISÃO REGULATÓRIA DO MODELO ECONÔMICO-FINANCEIRO DOS PRODUTOS - DIREF | Chefe de Divisão | FCE-1.09 | 1 |
 | 1.3.3.4. DIVISÃO DE ACOMPANHAMENTO DO FINANCIAMENTO DOS PRODUTOS - DIFIP | Chefe de Divisão | FCE-1.09 | 1 |
 | 1.4. GERÊNCIA-GERAL DE REGULAÇÃO ASSISTENCIAL - GGRAS | Gerente-Geral | FCE-1.15 | 1 |
 |  | Assessor Técnico | FCE-2.12 | 1 |
@@ -511,7 +511,7 @@ I - auxiliar diretamente o Diretor e o Diretor-Adjunto, especialmente em assunto
 
 II - acompanhar as tendências de desempenho dos entes regulados, avaliando os impactos destas tendências na conformidade dos entes regulados para com os padrões de conduta cuja supervisão compete à Diretoria, inclusive de modo a subsidiar análises de impacto regulatório e avaliações de resultado regulatório.
 
-#### CAPÍTULO IV — DA GERÊNCIA GERAL DE ACOMPANHAMENTO ECONÔMICO- FINANCEIRO DAS OPERADORAS E MERCADO - GGAME
+#### CAPÍTULO IV — DA GERÊNCIA GERAL DE ACOMPANHAMENTO ECONÔMICO-FINANCEIRO DAS OPERADORAS E MERCADO - GGAME
 
 **Art. 15.** À GGAME compete:
 
@@ -533,7 +533,7 @@ VII - subsidiar os trabalhos técnicos desenvolvidos no âmbito dos assuntos de 
 
 **Art. 16.** À GEAOP compete, sem prejuízo da execução de outras tarefas determinadas pelo Gerente- Geral:
 
-I - coordenar, controlar e executar as atividades de acompanhamento econômico- financeiro regular das operadoras;
+I - coordenar, controlar e executar as atividades de acompanhamento econômico-financeiro regular das operadoras;
 
 II - acompanhar a situação econômico-financeira das operadoras e o cumprimento das normas relativas à regulação econômica da ANS;
 
@@ -545,7 +545,7 @@ V - executar todos os procedimentos relacionados ao planejamento e execução da
 
 VI - analisar aspectos atuariais de Provisões Técnicas;
 
-VII - proceder ao monitoramento quanto ao envio de documentos e informações econômico- financeiras periódicas pelas operadoras;
+VII - proceder ao monitoramento quanto ao envio de documentos e informações econômico-financeiras periódicas pelas operadoras;
 
 VIII - auxiliar o Diretor na elaboração de votos nos assuntos de sua competência; e
 
@@ -567,7 +567,7 @@ III - classificar as operadoras, conforme as suas peculiaridades;
 
 IV - manter atualizadas as informações de natureza cadastral das operadoras;
 
-V - coordenar e realizar estudos setoriais no tocante aos aspectos de concentração, econômico- financeiros, mercadológicos e organizacionais do mercado de saúde suplementar;
+V - coordenar e realizar estudos setoriais no tocante aos aspectos de concentração, econômico-financeiros, mercadológicos e organizacionais do mercado de saúde suplementar;
 
 VI - promover os atos necessários para a aceitação, monitoramento e controle dos ativos garantidores das provisões técnicas;
 
@@ -821,7 +821,7 @@ XXVI - acompanhar o cumprimento das normas atuariais e estatísticas dos planos 
 
 XXVII - monitorar as informações de natureza econômico-financeira e estatístico- atuarial dos planos e produtos, com vistas à homologação de reajustes e revisões dos preços;
 
-XXVIII - monitorar os aspectos mercadológicos dos planos de saúde nas características econômico- financeiras dos produtos que influenciam a concorrência do setor;
+XXVIII - monitorar os aspectos mercadológicos dos planos de saúde nas características econômico-financeiras dos produtos que influenciam a concorrência do setor;
 
 XXIX - monitorar a evolução dos preços de planos privados de assistência à saúde;
 
@@ -953,7 +953,7 @@ XXXVI - propor e participar da implementação de projetos de desenvolvimento de
 
 XXXVII - estudar, formular e propor projetos de avaliação econômica e de impacto orçamentário de tecnologias em saúde.
 
-**§ 1º** A Assessoria de Informações Assistenciais - ASSIA, a Gerência de Cobertura Assistencial e Incorporação de Tecnologias em Saúde - GCITS e a Gerência de Direção Técnica - GEDIT subordinam- se diretamente à Gerência-Geral de Regulação Assistencial - GGRAS, cabendo a esta o planejamento, a coordenação, a orientação e o controle das suas atividades.
+**§ 1º** A Assessoria de Informações Assistenciais - ASSIA, a Gerência de Cobertura Assistencial e Incorporação de Tecnologias em Saúde - GCITS e a Gerência de Direção Técnica - GEDIT subordinam-se diretamente à Gerência-Geral de Regulação Assistencial - GGRAS, cabendo a esta o planejamento, a coordenação, a orientação e o controle das suas atividades.
 
 **§ 2º** À ASSIA compete auxiliar a GGRAS, em especial, no exercício das atribuições previstas nos incisos V, VII a XII, XIV a XVI e XVIII do caput deste artigo.
 
@@ -1397,7 +1397,7 @@ III - realizar demais atividades solicitadas pela Diretoria-Adjunta.
 
 **§ 5º** À Assessoria Normativa da DIDES - ASSNT/DIDES compete:
 
-I - auxiliar diretamente o Diretor e o Diretor-Adjunto, especialmente em assuntos técnico- normativos;
+I - auxiliar diretamente o Diretor e o Diretor-Adjunto, especialmente em assuntos técnico-normativos;
 
 II - auxiliar a Diretoria Adjunta no exercício de suas atribuições, em especial, aquelas previstas nos incisos I, II, IV, VI, VII, VIII, IX, X, XI, XVIII, XIX, XXI do caput do artigo 3º; e
 

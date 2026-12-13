@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2379"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2273/text"
 sha256_fonte: "ff9168ac2a3e4be22b0ef31f9d1eac0d32e1074e69948f16bade21750480f855"
-sha256_texto: "f605b4672174b3ef2b1ad3c88cbf082087f8dac3135df1554111c8523cf45044"
+sha256_texto: "990d3f3f42fca71fc3a9d1f94179a1f8256c0190f008910dfa66e893d685ee4d"
 capturado_em_fonte: "2026-10-27T21:56:47.425328-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, SR. J
 
 Art. 1º.
 
-Fica denominada de Rua ANTÔNIO ALVES DA CUNHA a atual Rua 10, integrante do Loteamento Bom Conse­lho, em Ponte dos Carvalhos.
+Fica denominada de Rua ANTÔNIO ALVES DA CUNHA a atual Rua 10, integrante do Loteamento Bom Conselho, em Ponte dos Carvalhos.
 
 
 Art. 2º.
@@ -39,7 +39,7 @@ Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3º.
 
-Revogam-se as disposições em contrá­rio.
+Revogam-se as disposições em contrário.
 
 
 PALÁCIO CONDE DA BOA VISTA, em 03 de maio de 1995.  

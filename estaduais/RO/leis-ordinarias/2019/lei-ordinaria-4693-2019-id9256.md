@@ -21,7 +21,7 @@ LEI N° 4.693, DE 11 DE DEZEMBRO DE 2019 Estabelece que hospitais e maternidades
 
 **Art. 1°** Ficam obrigados os hospitais e maternidades, no âmbito do Estado de Rondônia, a oferecer aos pais e/ou aos responsáveis de recém-nascidos orientações e capacitação para primeiros socorros em caso de engasgamento, aspiração de corpo estranho e prevenção de morte súbita.
 
-**§ 1º** Os procedimentos elencados no caput deverão ser ministrados antes da alta do recém- nascido.
+**§ 1º** Os procedimentos elencados no caput deverão ser ministrados antes da alta do recém-nascido.
 
 **§ 2º** A participação nos procedimentos instrutivos fica a critério dos pais e/ou dos responsáveis.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria Previc Nº 35, DE 15 DE janeiro DE 2024
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea a do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.006610/2023-68, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “a” do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.006610/2023-68, resolve:
 
 **Art.1º** Aprovar as alterações propostas ao regulamento do Plano de Benefícios ARM PREV, CNPB nº 2001.0011-18, administrado pelo Multipensions Bradesco - Fundo Multipatrocinado de Previdencia Privada, CNPJ nº 02.866.728/0001-26.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.476 , de 6 de de 19 67 julho Reconhece de utilidade pú- blica o Instituto Manaira de João Pes- soa.
+LEI N.° 3.476 , de 6 de de 19 67 julho Reconhece de utilidade pública o Instituto Manaira de João Pessoa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

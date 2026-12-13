@@ -591,7 +591,7 @@ VI – o beneficiário que incorrer em acumulação ilícita de pensão por mort
 
 VII – a mãe e o pai, na hipótese de habilitação de algum dos beneficiários previstos nos incisos I a IV do art. 39 desta Lei Complementar;
 
-VIII – o cônjuge supérstite, o companheiro ou a companheira, o ex-cônjuge, o ex- companheiro ou a ex-companheira, beneficiários de alimentos sobreviventes, nos casos de:
+VIII – o cônjuge supérstite, o companheiro ou a companheira, o ex-cônjuge, o ex-companheiro ou a ex-companheira, beneficiários de alimentos sobreviventes, nos casos de:
 
 a) casamento;
 
@@ -833,7 +833,7 @@ IV – art. 3º da Emenda Constitucional nº 47, de 5 de julho de 2005.
 
 **Art. 56.** Ressalvados os servidores que ingressaram no serviço público do Estado do Tocantins até a data de entrada em vigor desta Lei Complementar, no cálculo necessário para a fixação dos proventos de aposentadoria é considerada a média aritmética simples dos salários de contribuição e das remunerações, adotados como base para contribuições a regime próprio de previdência social e ao RGPS, ou como base para contribuições decorrentes das atividades militares de que tratam os arts. 42 e 142 da Constituição Federal, atualizados monetariamente, correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994, ou desde o início da contribuição, se posterior àquela competência.
 
-**§1º** Para os servidores que não se enquadrem nas regras que garantem proventos calculados com base na última remuneração no cargo em que se der a aposentadoria, considera- se no cálculo a totalidade do resultado da média aritmética simples das maiores remunerações utilizadas como base para as contribuições do servidor aos regimes de previdência a que esteve vinculado, correspondentes a 80% (oitenta por cento) de todo o período contributivo, desde a competência julho de 1994 ou desde a do início da contribuição, se posterior.
+**§1º** Para os servidores que não se enquadrem nas regras que garantem proventos calculados com base na última remuneração no cargo em que se der a aposentadoria, considera-se no cálculo a totalidade do resultado da média aritmética simples das maiores remunerações utilizadas como base para as contribuições do servidor aos regimes de previdência a que esteve vinculado, correspondentes a 80% (oitenta por cento) de todo o período contributivo, desde a competência julho de 1994 ou desde a do início da contribuição, se posterior.
 
 **§2º** A média a que se refere o caput deste artigo será limitada ao valor máximo do salário de contribuição do RGPS para os servidores públicos civis que ingressarem no serviço público estadual a partir da autorização da constituição e funcionamento do regulamento do plano de benefícios e custeio pela Superintendência Nacional de Previdência Complementar, bem como aos que tenham ingressado antes e que tenham optado, de forma livre, prévia e expressa, por aderir ao Regime de Previdência Complementar do Tocantins.
 
@@ -1051,7 +1051,7 @@ II – outorga de poderes irrevogáveis ou em causa própria para o recebimento.
 
 **Art. 80.** Fica vedada a celebração de convênio, consórcio ou outra forma de associação para a concessão dos benefícios previdenciários de que trata esta Lei Complementar com a União, Estados, Distrito Federal ou Municípios.
 
-**Art. 81.** A taxa de administração do RPPS-TO é de 1,1% (um inteiro e um décimo por cento) do valor total da remuneração de contribuição de todos os servidores efetivos vinculados ao Regime Próprio de Previdência Social, relativo ao exercício financeiro anterior, observando- se que:
+**Art. 81.** A taxa de administração do RPPS-TO é de 1,1% (um inteiro e um décimo por cento) do valor total da remuneração de contribuição de todos os servidores efetivos vinculados ao Regime Próprio de Previdência Social, relativo ao exercício financeiro anterior, observando-se que:
 
 I – é destinada exclusivamente ao custeio das despesas correntes e de capital necessárias à organização e ao funcionamento do órgão gestor do regime próprio;
 

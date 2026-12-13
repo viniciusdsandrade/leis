@@ -21,7 +21,7 @@ LEI N.° 3.856 , de 03 de agosto de 1976 Altera os incisos I e II, do art. 71 da
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os incisos I e II do art. ?1 da Lei nº 3.832, de 22 de dezembro de 1975 passarão a ter a seguinte re- dação:
+**Art. 1º** - Os incisos I e II do art. ?1 da Lei nº 3.832, de 22 de dezembro de 1975 passarão a ter a seguinte redação:
 
 I - Em cargo de classe inicial da carreira prevista na alínea "a" do art. 70, curso de 19 grau ou equivalen- tei
 

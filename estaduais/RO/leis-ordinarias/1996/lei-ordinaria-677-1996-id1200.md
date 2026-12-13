@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa 
 
 **Art. 4o** - Os concursos serão realizados semestralmente ou quando vagos, pelo menos, cinco serviços notariais ou de registros.
 
-**Art. 5o** - O prazo para inscrição serão de vinte dias, no míni mo, publicando-se o edital por três vezes seguidas no Diário da Justiça. O edital arrolará as serventias vagas na ordem a ser observada pelos critérios de ingresso e remoção, tomando- se por base a data de criação do serviço, se idêntica a data de sua vacância.
+**Art. 5o** - O prazo para inscrição serão de vinte dias, no míni mo, publicando-se o edital por três vezes seguidas no Diário da Justiça. O edital arrolará as serventias vagas na ordem a ser observada pelos critérios de ingresso e remoção, tomando-se por base a data de criação do serviço, se idêntica a data de sua vacância.
 
 **Art. 6o** - Os concursos serão efetuados de forma agrupada, por natureza e fim do serviço, conforme relação constante do edital, devendo realizar-se em dias diversos, com intervalo mínimo de uma semana.
 
@@ -65,7 +65,7 @@ IV - ser bacharel em direito, com título registrado, ou ter exer cido por dez a
 
 V - comprovar conduta condigna paia o exercício da atividade delegada.
 
-§ Io- Constará do edital a relação dos documentos comproba- tórios dos requisitos deste artigo.
+§ Io- Constará do edital a relação dos documentos comprobatórios dos requisitos deste artigo.
 
 § 2o - Deverão ser apresentadas certidões cíveis, criminais e de protestos das localidades em que o candidato morou nos últimos dez anos antes do primeiro edital.
 
@@ -93,7 +93,7 @@ VI - título reconhecido de doutorado ou mestrado na área cí vel: 0,3 (três d
 
 **Art. 11** - A pontuação a que se refere o artigo anterior se apli cará, no que for pertinente, ao concurso de remoção.
 
-**Art. 12** - Os títulos serão apresentados na oportunidade indi- cada no edital.
+**Art. 12** - Os títulos serão apresentados na oportunidade indicada no edital.
 
 **Art. 13** - A classificação dos candidatos observará os seguintes critérios:
 
@@ -121,7 +121,7 @@ III - maiores encargos de família.
 
 **Art. 17** - A posse, perante o Juiz Corregedor Permanente, dar-se-á em 30 (trinta) dias, prorrogáveis por igual período.
 
-**Parágrafo único** - O exercício da atividade delegada ini- ciar-se-á com a posse, dando-se ciência imediata à Corregedoria Geral de Justiça.
+**Parágrafo único** - O exercício da atividade delegada iniciar-se-á com a posse, dando-se ciência imediata à Corregedoria Geral de Justiça.
 
 **Art. 18** - Não ocorrendo a posse e o exercício no prazo, o ato da delegação será tomado sem efeito por decisão do Piesidente do Tribunal de Justiça.
 

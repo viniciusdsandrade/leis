@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12331"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12331/12331_texto_integral.pdf"
 sha256_fonte: "c9b9d5e928dfd10f441b5157ffa823d76553354a060189e9ed89c20f6ac7ad0e"
-sha256_texto: "648e74bd0866228ca97515efd316d7160fc6ab428791f81568ad69f43708c8c1"
+sha256_texto: "3dbc4042f58723bf083028f2dacf81b03029d9353c4dbbe0f4d200162e3a78bb"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA O CENTRO DE VIVÊNCIA DA MULHER – CEVIM.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado de Utilidade Pública o CENTRO DE VIVÊNCIA DA MULHER – CEVIM, com sede neste Município.
+**Artigo 1º** - Fica declarado de Utilidade Pública o CENTRO DE VIVÊNCIA DA MULHER – CEVIM, com sede neste Município.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 de Novembro de 1.991.
 

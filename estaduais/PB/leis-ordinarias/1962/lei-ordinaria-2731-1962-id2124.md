@@ -25,4 +25,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta
 
 **Art. 2º** - Fica ainda o Governo do Estado autori zado a abrir o crédito especial necessário para as despesas decorrentes da presente Lei.
 
-**Art. 3º** - Esta Lei entrará em vigr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamação da Repú- blica. De do por
+**Art. 3º** - Esta Lei entrará em vigr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de janeiro de 1962; 73º da Proclamação da República. De do por

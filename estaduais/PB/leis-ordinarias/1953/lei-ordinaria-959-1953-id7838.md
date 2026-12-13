@@ -25,6 +25,6 @@ O Governador do Estado da Paralba; Faco saber que o Poder Legislativo decreta e 
 
 **Art. 28** - São isentas do imposto, as vendas e consignações de qualquer produto efetuados por agricultores , criadores, industriais e comerciantes, cujo movimento anualnão ultrapasse de 0) 10.000,00 (dez mil cruzeiros).
 
-**Art. 38** - Esta Lei entrará em vigor a partir de 10 de janciro de 1954, revogadas as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953; 65º da Proclamação da República. beas Alunos de lieso
+**Art. 38** - Esta Lei entrará em vigor a partir de 10 de janciro de 1954, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953; 65º da Proclamação da República. beas Alunos de lieso
 
 Publicada no DIÁRTO OFICIAL de 15 do corrente. SECRITARIA DO COVARIO, 16-Novembro-1953

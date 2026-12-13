@@ -21,9 +21,9 @@ LEI N. 1.571 de 31 de outubro de 1956. Autoriza o Govêrno do Ba tado a subvenci
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Govêrno do Estado autoriza- do a conceder uma subvenção mensal de f$ 10.000,00 (dez m11 cruzeiros) ao "Aéro Clube da Paraiba".
+**Art. 1°** - Fica o Govêrno do Estado autorizado a conceder uma subvenção mensal de f$ 10.000,00 (dez m11 cruzeiros) ao "Aéro Clube da Paraiba".
 
-**Art. 2°** - Para atender às despesas com a exe cução da presente Lei, no corrente exercício, poderá o Govêr no do Estado, abrir um crédito espesial de 0$ 40.000,00 (qua- renta mil cruzeiros).
+**Art. 2°** - Para atender às despesas com a exe cução da presente Lei, no corrente exercício, poderá o Govêr no do Estado, abrir um crédito espesial de 0$ 40.000,00 (quarenta mil cruzeiros).
 
 **Art. 38** - A presente subvenção constará dos Orçamentos do Estado a partir do ano de 1957.
 

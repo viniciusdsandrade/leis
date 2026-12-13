@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
-LEI N° 153, DE 19 DE OUTUBRO DE 1948. Autoriza o Govêrno do Es- tado a construir um Grupo Escolar na vila de Sao Sebastiag do Umgu- zeiro, abrindo o necessario credi Ạ¿ Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguint• lei:"
+LEI N° 153, DE 19 DE OUTUBRO DE 1948. Autoriza o Govêrno do Estado a construir um Grupo Escolar na vila de Sao Sebastiag do Umgu- zeiro, abrindo o necessario credi Ạ¿ Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguint• lei:"
 
-Art1go 18 - Fica o Govêrno do Estado autori zado a construir um Grupo Escolar na vila de São Sebastião do Umbuzeiro, no município de Monteiro. Artigo 28 - Para ocorrer as despesas decor- rentes desta lei, fica aberto o crédito especial de ...... @$ 160.000,00 ( Cento e sessenta m11 cruzeiros ), na Secre- taria de Agricultura, Viação e Obras Públicas. Artigo 38 - Revogam-se as disposições em con trário. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, EM 19 DE OUTUBRO DE 1948. PRESIDENTE
+Art1go 18 - Fica o Govêrno do Estado autori zado a construir um Grupo Escolar na vila de São Sebastião do Umbuzeiro, no município de Monteiro. Artigo 28 - Para ocorrer as despesas decorrentes desta lei, fica aberto o crédito especial de ...... @$ 160.000,00 ( Cento e sessenta m11 cruzeiros ), na Secretaria de Agricultura, Viação e Obras Públicas. Artigo 38 - Revogam-se as disposições em con trário. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, EM 19 DE OUTUBRO DE 1948. PRESIDENTE
 
 Pabllenda no DIÁRIO OFICIAL de 21 de outubro corrente. EECREFFARIA DA ARREMALÉIA, 22-OntUbro-1948 10 SECRETÁRIO
 

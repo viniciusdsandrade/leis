@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública a Asso ciação Comunitária de Prata, com sede 
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei~
 
-Art. lo - Fica reconhecida de utilidade pública a Associação Comunitária de Prata, com sede e foro na cidade de Pra- ta-Pb.
+Art. lo - Fica reconhecida de utilidade pública a Associação Comunitária de Prata, com sede e foro na cidade de Prata-Pb.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

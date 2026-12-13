@@ -21,7 +21,7 @@ Dá nova redação ao parágrafo único do
 
 art. 17 da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 30 do art. 38, da Constituição Estadual, pro- mulga a seguinte Emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 30 do art. 38, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
 **Art. 10** - O parágrafo único do art, 17 da Constituição Estadual passa a vigorar com a seguinte redação:
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.78ęŚ , de 4 de julho de 19 75 Desmembra a Secretaria de Agricul- tura, Indústria e Comércio e dã outras providências.
+LEI N. 3.78ęŚ , de 4 de julho de 19 75 Desmembra a Secretaria de Agricultura, Indústria e Comércio e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - A atual Secretaria de Agricultura, Indús- tria e Comércio fica desmembrada en Secretaria da Agricultura e A bastecimento e Secretaria da Indústria e do Comércio.
+**Art. 1°** - A atual Secretaria de Agricultura, Indústria e Comércio fica desmembrada en Secretaria da Agricultura e A bastecimento e Secretaria da Indústria e do Comércio.
 
-**Art. 2º** - Os órgãos integrantes da estrutura da Se- cretaria da Agricultura, Industria e Comércio serão distribuídos às novas Secretarias, de acordo com as respectivas áreas de compe tência.
+**Art. 2º** - Os órgãos integrantes da estrutura da Secretaria da Agricultura, Industria e Comércio serão distribuídos às novas Secretarias, de acordo com as respectivas áreas de compe tência.
 
 **Art. 3º** - Constitui-se área de competência da Secre taria da Agricultura e Abastecimento:
 
@@ -31,7 +31,7 @@ I - Agricultura, pecuária, caça e pesca;
 
 II - Abastecimento e economia rural;
 
-III - Estímulos financeiros e creditícios às ativida- des agropecuárias;
+III - Estímulos financeiros e creditícios às atividades agropecuárias;
 
 IV - Orientação, pesquisa e experinentação tecnoló - gica;
 
@@ -53,7 +53,7 @@ IX - Meteorologia e Clinatologia;
 
 X - Assistência ao Cooperativismo.
 
-**Art. 4°** - Fican vinculados à Secretaria de Agricul- tura e Abastecimento os seguintes órgãos:
+**Art. 4°** - Fican vinculados à Secretaria de Agricultura e Abastecimento os seguintes órgãos:
 
 I - Centrais de Abastecimento da Paraiba S/A-(CEASA/ (P3) ;
 
@@ -91,15 +91,15 @@ V - Junta Comercial do Estado da Paraíba (JCEP);
 
 VI - Instituto de Pesos e Medidas do Estado da Paraí ba (IPE).
 
-**Art. 7°** - São extintos a Secretaria da Divulgação e Turismo e os cargos em comissão que integram a sua estrutura, na forma do Decreto n° 6.013, de 11 de dezembro de 1973, ficando os seus serviços, suas dotações orçamentárias e atribuições transfe- ridos para a Secretaria da Indústria e do Comércio. Paragrafo Unico - A lotação do pessoal da Secretaria ora extinta passa a ser fixada na Secretaria da Indústria e do Co-
+**Art. 7°** - São extintos a Secretaria da Divulgação e Turismo e os cargos em comissão que integram a sua estrutura, na forma do Decreto n° 6.013, de 11 de dezembro de 1973, ficando os seus serviços, suas dotações orçamentárias e atribuições transferidos para a Secretaria da Indústria e do Comércio. Paragrafo Unico - A lotação do pessoal da Secretaria ora extinta passa a ser fixada na Secretaria da Indústria e do Co-
 
 - 3 - mércio.
 
-**Art. 8º** - Fica criado na Secretaria da Indústria e do Corércio o Departamento Central de Divulgação, que absorverá as atribuições do Serviço Central de Divulgação, que fica extin- to juntamente com o respectivo cargo em conissão, símbolo C-4.
+**Art. 8º** - Fica criado na Secretaria da Indústria e do Corércio o Departamento Central de Divulgação, que absorverá as atribuições do Serviço Central de Divulgação, que fica extinto juntamente com o respectivo cargo em conissão, símbolo C-4.
 
-**Art. 9°** - A fim de atender as necessidades dos ór- gãos de que trata esta Lei, ficam criados os cargos constantes do Anexo Único.
+**Art. 9°** - A fim de atender as necessidades dos órgãos de que trata esta Lei, ficam criados os cargos constantes do Anexo Único.
 
-**Art. 10** - A estruturação ou reestruturação dos ór- gãos criados ou transformados por esta Lei, será feita por Decre to do Poder Executivo.
+**Art. 10** - A estruturação ou reestruturação dos órgãos criados ou transformados por esta Lei, será feita por Decre to do Poder Executivo.
 
 **Art. 11** - Passam a denominar-se de Secretario da A gricultura e Abastecimento e Subsecretário da Agricultura e Abas tecimento, respectivamente, os atuais cargos de Secretário da A- gricultura, Indústria e Comércio e Subsecretário da Agricultura, Indústria e Comércio.
 

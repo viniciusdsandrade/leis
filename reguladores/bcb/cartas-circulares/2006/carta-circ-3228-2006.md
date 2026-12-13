@@ -96,7 +96,7 @@ IV- prestação de informação falsa ao Banco Central do Brasil - 100% (cem por
 
 2.6 Atendimento ao declarante
 
-Para esclarecimento de dúvidas sobre a Declaração de Capitais Brasi- leiros no Exterior ou para a solução de problemas relativos ao seu preenchimento, o atendimento ao declarante será feito por meio do endereço eletrônico conar.decic@bcb.gov.br e dos telefones abaixo relacionados:
+Para esclarecimento de dúvidas sobre a Declaração de Capitais Brasileiros no Exterior ou para a solução de problemas relativos ao seu preenchimento, o atendimento ao declarante será feito por meio do endereço eletrônico conar.decic@bcb.gov.br e dos telefones abaixo relacionados:
 
 Brasília (DF): SBS, Quadra 3, Bloco B. CEP 70074-900. tel.: (61) 3414-1777/ 3414-2141
 
@@ -112,7 +112,7 @@ Rio de Janeiro (RJ): Av. Presidente Vargas 730, 9º andar CEP 20071-900 tel.: (2
 
 São Paulo (SP): Av. Paulista, 1804 - CEP 01310-922 tel.: (11) 3491-6289/3491-6259
 
-3. Como fazer a declaração A Declaração pode ser feita diretamente na página do Banco Central do Brasil na internet (www.bcb.gov.br >> Câmbio e Capitais Estrangeiros >> Capitais Brasileiros no Exterior),ou utilizando o Programa - De- claração disponível na mesma página (download), que deverá ser instalado no computador do declarante.
+3. Como fazer a declaração A Declaração pode ser feita diretamente na página do Banco Central do Brasil na internet (www.bcb.gov.br >> Câmbio e Capitais Estrangeiros >> Capitais Brasileiros no Exterior),ou utilizando o Programa - Declaração disponível na mesma página (download), que deverá ser instalado no computador do declarante.
 
 3.1 Qual programa utilizar?
 
@@ -184,7 +184,7 @@ Para declarar a existência de ativos no exterior é necessário registrar no "C
 
 - País: Informar país de residência, sede ou domicílio do não- residente;
 
-- CNAE: Atividade econômica geradora de receitas das pessoas jurídicas, de acordo com a Classificação Nacional de Atividades Econômicas - CNAE. Aplica-se por analogia aos titulares não- residentes.
+- CNAE: Atividade econômica geradora de receitas das pessoas jurídicas, de acordo com a Classificação Nacional de Atividades Econômicas - CNAE. Aplica-se por analogia aos titulares não-residentes.
 
 3.3.7.1 Operacionalização do Cadastro Na barra de Menu selecionar "Cadastro", opção "Não-Residente", teclar "+" para incluir e preencher os campos solicitados.
 
@@ -262,7 +262,7 @@ Ano-base:informar o ano-base da declaração.
 
 Declaração é retificadora?: selecionar "Sim" ou "Não", conforme seja ou não retificadora a declaração a ser registrada (ver item 2.4).
 
-Como você tomou conhecimento da Declaração?: selecionar a forma pela qual o declarante tomou conhecimento da necessidade de fazer a Decla- ração de Capitais Brasileiros no Exterior.
+Como você tomou conhecimento da Declaração?: selecionar a forma pela qual o declarante tomou conhecimento da necessidade de fazer a Declaração de Capitais Brasileiros no Exterior.
 
 4.2 Depósito no Exterior
 
@@ -358,7 +358,7 @@ Financiamentos concedidos a não-residentes para aquisição de mercadorias ou s
 
 Campos:
 
-Financiado não-residente:selecionar, dentre as "pessoas não- residentes" cadastradas pelo declarante (ver item 3.3.7), o receptor do financiamento.
+Financiado não-residente:selecionar, dentre as "pessoas não-residentes" cadastradas pelo declarante (ver item 3.3.7), o receptor do financiamento.
 
 Moeda:selecionar a moeda do financiamento na qual deverão ser informados todos os valores nesta ficha.
 
@@ -398,7 +398,7 @@ Valor de mercado do investimento: informar o valor de mercado do investimento em
 
 Avaliação do valor de mercado: selecionar a base de avaliação do valor de mercado entre as seguintes opções: "Bolsa/balcão", "Última negociação", "Último valor patrimonial apurado" ou "Valor de aquisição".
 
-Moeda do reinvestimento: selecionar a moeda do reinvestimento. Rein- vestimento é a participação do investidor no lucro líquido distribuído pela empresa receptora do investimento que foi utilizado na aquisição de mais ações da empresa geradora dos lucros. Este campo não deve ser preenchido quando não houver lucros reinvestidos em 2005, ou seja, quando for informado 0 (zero) no campo valor do reinvestimento.
+Moeda do reinvestimento: selecionar a moeda do reinvestimento. Reinvestimento é a participação do investidor no lucro líquido distribuído pela empresa receptora do investimento que foi utilizado na aquisição de mais ações da empresa geradora dos lucros. Este campo não deve ser preenchido quando não houver lucros reinvestidos em 2005, ou seja, quando for informado 0 (zero) no campo valor do reinvestimento.
 
 Valor do reinvestimento: informar o valor dos lucros reinvestidos, no ano de 2005, na moeda selecionada como "Moeda do reinvestimento". Quando não houver lucros reinvestidos em 2005, informar 0 (zero).
 
@@ -412,7 +412,7 @@ Contrato conferindo o uso de ativo fixo exportado, durante um tempo especificado
 
 Campos:
 
-Arrendatário não-residente: selecionar, dentre as "pessoas não- residentes" cadastradas pelo declarante (ver item 3.3.7), o arrendatário no exterior.
+Arrendatário não-residente: selecionar, dentre as "pessoas não-residentes" cadastradas pelo declarante (ver item 3.3.7), o arrendatário no exterior.
 
 Moeda da operação:selecionar a moeda do arrendamento na qual deverão ser informados todos os valores nesta ficha.
 
@@ -448,7 +448,7 @@ Moeda dos rendimentos: selecionar a moeda dos rendimentos na qual será informad
 
 Valor dos rendimentos: informar valores líquidos dos rendimentos do investimento, recebidos durante o ano de 2005, na moeda selecionada como "Moeda dos rendimentos".
 
-Prazo: selecionar "Curto" se não há intenção de permanecer com o in- vestimento por mais de 365 dias; caso contrário, selecionar "Longo".
+Prazo: selecionar "Curto" se não há intenção de permanecer com o investimento por mais de 365 dias; caso contrário, selecionar "Longo".
 
 Objeto do investimento: indicar o objeto do investimento ou ativo: imóvel, obra de arte, etc.
 
@@ -496,11 +496,11 @@ Valor dos rendimentos: informar valores líquidos recebidos durante o ano de 200
 
 País do emissor: informar país da sede da empresa emissora do título ou do direito de participação societária, ou ainda do administrador do fundo de ações.
 
-País de aquisição: informar o país onde foi adquirido o ativo da par- ticipação societária.
+País de aquisição: informar o país onde foi adquirido o ativo da participação societária.
 
 Tipo de aplicação: Selecionar o tipo de aplicação, conforme abaixo:
 
-- Ações: participações no capital de empresas por ações, no exte- rior, inferiores a 10%. Participações iguais ou superiores a 10% devem ser declaradas na ficha "Investimento Direto".
+- Ações: participações no capital de empresas por ações, no exterior, inferiores a 10%. Participações iguais ou superiores a 10% devem ser declaradas na ficha "Investimento Direto".
 
 - Participações de Capital: participações no capital de empresas em formas diferentes de ações, no exterior, inferiores a 10%. Participações iguais ou superiores a 10% devem ser declaradas na ficha "Investimento Direto".
 

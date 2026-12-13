@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Po
 
 “Art. 95 ..................................................................................................................................................................................................................................... VII - .........................................................................................................................................................................................................................................
 
-e) Vara de Crimes contra a Dignidade Sexual e Vulneráveis, privativa dos crimes contra a dignidade sexual, dos crimes sexuais contra criança e adolescente, dos crimes sexuais contra idosos e pessoas com deﬁciência, dos crimes deﬁnidos na Lei nº 10.741, de 1º de outubro de 2003, dos crimes deﬁnidos na Lei nº 8.069, de 13 de julho de 1990 e dos crimes praticados contra pessoa com deﬁciência, nos termos da Lei nº 13.146, de 6 de julho de 2016;" (NR)
+e) Vara de Crimes contra a Dignidade Sexual e Vulneráveis, privativa dos crimes contra a dignidade sexual, dos crimes sexuais contra criança e adolescente, dos crimes sexuais contra idosos e pessoas com deficiência, dos crimes definidos na Lei nº 10.741, de 1º de outubro de 2003, dos crimes definidos na Lei nº 8.069, de 13 de julho de 1990 e dos crimes praticados contra pessoa com deficiência, nos termos da Lei nº 13.146, de 6 de julho de 2016;" (NR)
 
 **Art. 3º** Acrescer o § 3º do artigo 95 da Lei Complementar nº 266, de 2022, que passa a vigorar com a seguinte redação:
 

@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.327 , de 12 de novembro de 19 90
 
-Dispõe sobre a retribuiçã o dos cargos ~ proviment o em comissão e funções grati- ficadas das entidades da Administr ação Di- reta Descentra lizada, Direta Desconcen trada e fundacion al do Estado e dá outras provi- dências.
+Dispõe sobre a retribuiçã o dos cargos ~ proviment o em comissão e funções gratificadas das entidades da Administr ação Direta Descentra lizada, Direta Desconcen trada e fundacion al do Estado e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a segtnnte l\_ei:
 
 Art. lQ - A retribuiçã o dos cargos de proviment o em comissão e das funções gratificad as das entidades da Administr ação Direta Descentra lizada, da Administr ação Direta Desconcen trada e fun dacional do Estado, passa a ser a constante dos Anexos I a XXIV, a esta lei.
 
-Art. 2Q - Esta lei entra em vigor na data de sua pu- blicação, retroagind o seus efeitos pecuniário s ao dia lQ de agosto de 1990.
+Art. 2Q - Esta lei entra em vigor na data de sua publicação, retroagind o seus efeitos pecuniário s ao dia lQ de agosto de 1990.
 
 Art. 3Q - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 12 de novembro de 1990; 102Q da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 12 de novembro de 1990; 102Q da Proclamaç ão da República .
 
 TARC!SIO DE
 

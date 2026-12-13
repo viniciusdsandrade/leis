@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50684"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50684/50684_texto_integral.pdf"
 sha256_fonte: "f9e735ef7012fe34a615680fe416e26b93075c8db48c86c94cc922b71ac24a6e"
-sha256_texto: "790fcef6bd1bc833679fe6fcd1cccea7a72fcee0b938741e8a8e01a2a62e62f4"
+sha256_texto: "d353ee29ff6372e03cc66ff7931b3c34d8554e3feef0fe116b000f7f0a10d52e"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 4º** Os orçamentos ou os créditos adicionais deverão consignar as dotações necessárias às amortizações e aos pagamentos dos encargos anuais relativos aos contratos de financiamento a que se refere o art. 1º desta Lei Complementar.
 
-**Art. 5º** No caso da operação de crédito de que trata esta Lei Complementar contratada sem garantia da União, fica o Poder Executivo autorizado a ceder ou vincular, em garantia da operação de crédito de que trata esta Lei Complementar, as cotas de repartição constitucional do Imposto sobre Circulação de Mercadorias e Serviços - ICMS e/ou do Fundo de Participação dos Municípios - FPM até o limite sufi ciente para o pagamento das prestações e demais encargos decorrentes desta Lei Complementar.
+**Art. 5º** No caso da operação de crédito de que trata esta Lei Complementar contratada sem garantia da União, fica o Poder Executivo autorizado a ceder ou vincular, em garantia da operação de crédito de que trata esta Lei Complementar, as cotas de repartição constitucional do Imposto sobre Circulação de Mercadorias e Serviços - ICMS e/ou do Fundo de Participação dos Municípios - FPM até o limite suficiente para o pagamento das prestações e demais encargos decorrentes desta Lei Complementar.
 
 **§ 1º** No caso da operação de crédito de trata esta Lei Complementar contratada com garantia da União, fica o Poder Executivo autorizado a vincular, como contragarantia à garantia da União à operação de crédito, em caráter irrevogável e irretratável, a modo pro solvendo , as receitas a que se referem o art. 158 e as alíneas “b”, “d” e “e” do inciso I do art. 159, complementadas pelas receitas tributárias estabelecidas no art. 156, nos termos do § 4º do art. 167, todos da Constituição Federal, bem como outras garantias admitidas em direito.
 

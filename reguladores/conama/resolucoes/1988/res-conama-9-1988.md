@@ -23,7 +23,7 @@ Dispõe sobre a alteração da Resolução no 7/87.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o § 1o, do artigo 7o e artigo 48, do Decreto nº 88.351, de 1º de junho de 1983122, resolve:
 
-**Art. 1o** O caput do artigo 6o, da Resolução CONAMA nº 7, de 16 de setembro de 1987, passa a vigorar com a seguinte redação: “Art. 6o A Secretaria Especial do Meio Ambiente-SEMA123, em articulação com os de- mais órgãos competentes, apresentará à Câmara Técnica de Poluição Industrial, em até 90 (noventa) dias, a partir da data da publicação desta Resolução, estudos visando a: a)............................ b)............................”
+**Art. 1o** O caput do artigo 6o, da Resolução CONAMA nº 7, de 16 de setembro de 1987, passa a vigorar com a seguinte redação: “Art. 6o A Secretaria Especial do Meio Ambiente-SEMA123, em articulação com os demais órgãos competentes, apresentará à Câmara Técnica de Poluição Industrial, em até 90 (noventa) dias, a partir da data da publicação desta Resolução, estudos visando a: a)............................ b)............................”
 
 **Art.2o** Esta Resolução entra em vigor na data de sua publicação.
 
@@ -33,4 +33,4 @@ JOÃO ALVES FILHO - Presidente do Conselho FERNANDO CÉSAR DE MOREIRA MESQUITA -
 
 Este texto não substitui o publicado no DOU, de 11 de agosto de 1989.
 
-122 Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990. 123 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recur- sos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.
+122 Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990. 123 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente.

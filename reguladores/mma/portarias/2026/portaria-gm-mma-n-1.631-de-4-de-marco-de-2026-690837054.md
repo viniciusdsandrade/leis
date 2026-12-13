@@ -32,7 +32,7 @@ MARINA SILVA
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama |  |  |  |  |  |  |  |  |  |
 | Período de 1º de junho de 2025 a 31 de maio de 2026 |  |  |  |  |  |  |  |  |  |
-| Nº do Indicador | Nome da Meta | Nome do Indicador | Índice da Meta | Unidade de Medida | Forma de Cálculo | ODS | Alcance Parcial | Percentual da Parcial | Respon-sável |
+| Nº do Indicador | Nome da Meta | Nome do Indicador | Índice da Meta | Unidade de Medida | Forma de Cálculo | ODS | Alcance Parcial | Percentual da Parcial | Responsável |
 | 1 | Elaborar, executar e/ou gerir programas, projetos e planos de reabilitação, conservação e controle de fauna | Programas, projetos e planos de reabilitação, conservação e controle de fauna, elaborados, executados e/ou geridos | 6 | Unidade | Número de programas, projetos e planos de reabilitação, conservação e controle de fauna, elaborados, executados e/ou geridos | 12, 15 | 4 | 66,67% (sessenta e seis inteiros e sessenta e sete centésimos por cento) | DBFlo |
 | 2 | Gerir sistema de controle de flora | Número de sistemas de controle da flora geridos no período | 2 | Unidade | Quantidade de sistemas de controle da flora geridos | 12, 15 | 2 | 100% (cem por cento) | DBFlo |
 | 3 | Cadastrar e qualificar áreas passíveis de recuperação no Sistema Recooperar | Hectares de áreas passíveis de recuperação cadastradas e qualificadas no Sistema Recooperar | 30.000 | Hectares | Área total, em hectares, das áreas cadastradas e qualificadas no sistema Recooperar | 12, 15 | 91.787,70 he | 100% (cem por cento) | DBFlo |

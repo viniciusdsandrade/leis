@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.732 ‚ de 12 de de 1973 dezembro Retifica níveis de vencimentos dos cargos integrantes do Quadro da Procurado- ria Geral do Estado e dá outras providên - cias.
+LEI N.° 3.732 ‚ de 12 de de 1973 dezembro Retifica níveis de vencimentos dos cargos integrantes do Quadro da Procuradoria Geral do Estado e dá outras providên - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

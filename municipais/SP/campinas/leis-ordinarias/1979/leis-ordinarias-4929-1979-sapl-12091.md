@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12091"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12091/12091_texto_integral.pdf"
 sha256_fonte: "94f7fe40bd9249e0e23e7a73fa7901135f87424cf6a9a53be648be0f6837a2db"
-sha256_texto: "a54a498bef35be4f17066ccfefce68839151238aefc1a4463ba96cc7f4297099"
+sha256_texto: "c27499006c6406f0a1716720b76888543b52f363c8c501874e41be3b8a4c2922"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ DISPÕE SOBRE A INSTALAÇÃO DE INCINERADOR NO MUNICÍPIO DE CAMPINAS E DÁ OUTR
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Executivo Municipal autorizado a instalar no Município de Campinas, fora do perímetro urbano, um incinerador de lixo, destinado a receber os resíduos dos nosocômios.
+**Artigo 1º** - Fica o Executivo Municipal autorizado a instalar no Município de Campinas, fora do perímetro urbano, um incinerador de lixo, destinado a receber os resíduos dos nosocômios.
 
 **Parágrafo único** – A construção e instalação poderão ficar a cargo do município ou de qualquer de suas autarquias, ou mediante concessão a terceiros, neste caso pelo prazo mínimo de 20 (vinte) anos.
 
-**Artigo 2º** ­ O Executivo firmara convênio com os hospitais, casas de saúde, maternidades e prontos­socorros, para coleta e incineração dos resíduos provenientes dos referidos nosocômios.
+**Artigo 2º** - O Executivo firmara convênio com os hospitais, casas de saúde, maternidades e prontos-socorros, para coleta e incineração dos resíduos provenientes dos referidos nosocômios.
 
-**Artigo 3º** ­ O resíduo deverá ser depositado em sacos plásticos lacrados, recolhidos em coletores metálicos, providos de tampa, de propriedade dos nosocômios, para posterior coleta pelo órgão municipal.
+**Artigo 3º** - O resíduo deverá ser depositado em sacos plásticos lacrados, recolhidos em coletores metálicos, providos de tampa, de propriedade dos nosocômios, para posterior coleta pelo órgão municipal.
 
-**Artigo 4º** ­ Dentro de 60 (sessenta) dias após a promulgação, o Executivo regulamentará a presente lei.
+**Artigo 4º** - Dentro de 60 (sessenta) dias após a promulgação, o Executivo regulamentará a presente lei.
 
-**Artigo 5º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de outubro de 1979.
 
@@ -41,5 +41,5 @@ Dr. FRANCISCO AMARAL Prefeito Municipal
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe do Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe do Gabinete do Prefeito
 

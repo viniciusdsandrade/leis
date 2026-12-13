@@ -296,7 +296,7 @@ fiscalizar estes serviços quando forem prestados por entidade própria, ou atra
 regulação dos serviços próprios e conveniados, monitorando doenças e agravos, realizando a vigilância sanitária sobre produtos e serviços de
 interesse da saúde, visando, com isso, uma população maissaudável.
 §3º Deverá ainda, em meio às suas atribuições, integrar-se ao Sistema Único de Saúde (SUS), ensejando nas suas interfaces o estreitamento de laço
-político- administrativo com a União e o Estado, devendo monitorar, fiscalizar e auditar convênios com entes privados que prestam serviço ao SUS,
+político-administrativo com a União e o Estado, devendo monitorar, fiscalizar e auditar convênios com entes privados que prestam serviço ao SUS,
 promovendo a qualidade de vida do cidadão no que diz respeito à atenção integral à saúde básica preventiva, individual ecoletiva.
 Art. 22. A estrutura básica da Secretaria Municipal de Saúde, conforme definida pela Lei Municipal nº 1.749/2006, será composta pelos cargos e
 funções descritos nesta Lei, cujas simbologias e vencimentos devem ser compatíveis com os estabelecidos neste texto legal. A organização interna

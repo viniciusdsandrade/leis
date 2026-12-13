@@ -20,13 +20,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002967
 
-Divulga as instrucoes de preenchi- mento, processamento e remessa do documento Estatisticas Bancarias Internacionais - EBI.
+Divulga as instrucoes de preenchimento, processamento e remessa do documento Estatisticas Bancarias Internacionais - EBI.
 
-Tendo em vista o disposto na Circular n. 3047, de 13 de ju- lho de 2001, comunicamos que o preenchimento, o processamento e a re- messa do documento Estatisticas Bancarias Internacionais - EBI devem obedecer as instrucoes constantes do documento anexo a esta Carta- Circular.
+Tendo em vista o disposto na Circular n. 3047, de 13 de julho de 2001, comunicamos que o preenchimento, o processamento e a remessa do documento Estatisticas Bancarias Internacionais - EBI devem obedecer as instrucoes constantes do documento anexo a esta Carta- Circular.
 
-2. Demais esclarecimentos podem ser solicitados ao Banco Cen- tral do Brasil por meio do endereco eletronico ebi@bcb.gov.br.
+2. Demais esclarecimentos podem ser solicitados ao Banco Central do Brasil por meio do endereco eletronico ebi@bcb.gov.br.
 
-3. Esta Carta-Circular entra em vigor na data da sua publica- cao.
+3. Esta Carta-Circular entra em vigor na data da sua publicacao.
 
 Brasilia, 17 de julho de 2001.
 

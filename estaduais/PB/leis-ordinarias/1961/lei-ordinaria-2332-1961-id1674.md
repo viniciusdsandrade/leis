@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LIl Nº2.332, de 11 de Agôsto de 1961 Autoriza o Govêmo do
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrete e eu sanci ono seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a assu- mir responsabilidade solidária em empréstimo, até o montante de .... C$ 6.000.000,00 (seis milhões de cruzeiros), a ser contraido pela Pre Feitura do Município de Malta, com a Caiza Econômica Federal da raíba.
+**Art. 18** - Fica o Govêrno do Estado autorizado a assumir responsabilidade solidária em empréstimo, até o montante de .... C$ 6.000.000,00 (seis milhões de cruzeiros), a ser contraido pela Pre Feitura do Município de Malta, com a Caiza Econômica Federal da raíba.
 
 **Art. 28** - O empréstimo de que trata o artigo anterio r terá a aplicação exclusiva na execução do plano de eletrificação da mencionada cidade de Malta, e para o qual, por Leis Municijais nes 96, de 24 de março e 87, de 25 de maio de 1960, publicadas no Diário Oficial do Estado, será oferecido 50% da quota do Imposto de Renda, previsto no § 4º, do art. 15, da Constituição da República.
 

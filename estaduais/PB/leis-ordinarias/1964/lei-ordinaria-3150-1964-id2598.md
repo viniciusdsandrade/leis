@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.150 , de 24 de de 1964 março Autoriza construir Ca- deia Pública e dá outras providên cias.
+LEI N.° 3.150 , de 24 de de 1964 março Autoriza construir Cadeia Pública e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -21,7 +21,7 @@ CRIA a Secretaria de Estado de Justiça Segurança Pública e Cidadania e dá ou
 
 **Art. 1º** - Fica criada a Secretaria de Estado de Justiça,Segurança Pública a Cidadania, com a competência de coordenar, supervisionar e controlar as atividades de justiça, segurança pública e cidadania do Estado, de acordo com as diretrizes estabelecidas pelo Governo.
 
-**Art. 2º** - Ficam extintas a Secretaria de Estado da Justiça e aMLMF:. Secretaria de Estado da Segurança Pública, bem como os respectivos cargos de Secretários e Subsecretários de Estado, passando as suas atribuições, acervo patrimonial, servidores, direitos e respon-sabilidade resultantes de contrato ou ato administrativo para a competência da Secretaria de Estado de Justiça, Segurança Pública e Cidadania.
+**Art. 2º** - Ficam extintas a Secretaria de Estado da Justiça e aMLMF:. Secretaria de Estado da Segurança Pública, bem como os respectivos cargos de Secretários e Subsecretários de Estado, passando as suas atribuições, acervo patrimonial, servidores, direitos e responsabilidade resultantes de contrato ou ato administrativo para a competência da Secretaria de Estado de Justiça, Segurança Pública e Cidadania.
 
 **Art. 3º** - A Secretaria de Estado de Justiça, Segurança Pública e Cidadania será dirigida por um Secretário de Estado, auxiliado pelo Subsecretário de Justiça e pelo Subsecretário da Segurança Pública, nomeados em comissão pelo Governador do Estado, com prerrogativas, impedimentos e remuneração atribuída aos cargos de idêntica nomenclatura, ficando desde já criados os referidos cargos.
 

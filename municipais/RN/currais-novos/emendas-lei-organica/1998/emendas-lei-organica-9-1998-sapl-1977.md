@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1977"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/1998/1977/elo_009.1998.pdf"
 sha256_fonte: "dc361e2e3b0344d7d60924bc0b5a99d7f6093a85793f59da24a7c980707354b7"
-sha256_texto: "2a8e1876aaa632f498bc79bd991fab9277fefec86424381e40fa4b1887118e5b"
+sha256_texto: "540393c2940aba37b0b30dd2e49ac38e6afdf0e1258ad9a47134bc1f3335e24b"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ ESTADO DO RIO GRANDE DO NORTE CÂMARA MUNICIPAL DE CURRAIS NOVOS Rua Vivaldo Per
 
 EMENDA À LEI ORGÂNICA MUNICIPAL Nº 011/98: EMENTA-MATÉRIA CONSTITUCIONAL DE IN TERESSE DO MUNICÍPIO-DÁ NOVA REDA ÇÃO AO ART. 9º DA LEI ORGÂNICA MUNI CIPAL •
 
-A Mesa Diretora da Câmara Municipal de Currais Novos, Esta- do do Rio Grande do Norte, no uso das atribuições que lhe são conferi das e obedecido o disposto no artigo 29 da Constituição federal, pro- mulga a seguinte Emenda ao texto da Lei Orgânica Municipal:
+A Mesa Diretora da Câmara Municipal de Currais Novos, Estado do Rio Grande do Norte, no uso das atribuições que lhe são conferi das e obedecido o disposto no artigo 29 da Constituição federal, promulga a seguinte Emenda ao texto da Lei Orgânica Municipal:
 
 **Art. 1º** - Dá nova redação ao art. 9e daiei Orgânica Munici pal, com a completa alteração de seus incisos, com a inclusão e resta belecimento dos feriados, quer seja civis ou religiosos:
 
@@ -39,5 +39,5 @@ IV - 26 de julho - Padroeira do Município
 
 V - 08 de dezembro - Dia de Nossa Senhora da Conceição.
 
-Parágrafo Único - Fica assegurada a guarda obrigatória, pe- los estabelecimentos comerciais, industriais, prestadores de serviços, órgãos públicos e demais entidades sediadas neste município nos dias estabelecidos neste artigo. 2º - Esta Emenda entra em vigor na data de sua promul- AX T gação, revogadas as disposições em contrario. Palacio Vereador Humberto Gama, 17 de junho de 1998. Genival Felix da Silva 1° SECRETARIO PRESIDENTE
+Parágrafo Único - Fica assegurada a guarda obrigatória, pelos estabelecimentos comerciais, industriais, prestadores de serviços, órgãos públicos e demais entidades sediadas neste município nos dias estabelecidos neste artigo. 2º - Esta Emenda entra em vigor na data de sua promul- AX T gação, revogadas as disposições em contrario. Palacio Vereador Humberto Gama, 17 de junho de 1998. Genival Felix da Silva 1° SECRETARIO PRESIDENTE
 

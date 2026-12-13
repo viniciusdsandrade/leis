@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO CA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a a- bir um crédito especial de Cr$ 200.000,00 (duzentos mil cruzei - ros), ao Círculo Operário de Souza, destinado ao aparelhamento e instalação de sua séde.
 
-**Art. 2º** - O Poder Executivo abrirá o crédito espe- cial correspondente ao auxílio concedido, efetuando-se o pagamen- to em duas parcelas.
+**Art. 2º** - O Poder Executivo abrirá o crédito especial correspondente ao auxílio concedido, efetuando-se o pagamento em duas parcelas.
 
 **Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 14 de fevereiro de 1962; 73º da Proclamação da República.
 

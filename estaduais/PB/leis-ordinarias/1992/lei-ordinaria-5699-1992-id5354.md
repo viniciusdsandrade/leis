@@ -63,9 +63,9 @@ Art. 4!2 - A Despesa total no mesmo valor da Receita total, é fixada em Gr$ 2D.
 
 - No Orçamento Fiscal, em Gr$ 16.29D.816.49D (dezesseis trilhões, duzentos e noventa bllhlles, oitocentos e dezesseis mi lhlles, quatrocentos e noventa mi 1 cruzeiros>.
 
-li No Orçamento da Seguridade Social, em Gr$ 3.736.681.086 <três trilhões setecentos e trinta e seis bllhlles, seiscentos e oitenta e hum mllhlles, oitenta e seis mil cruzei- ros>.
+li No Orçamento da Seguridade Social, em Gr$ 3.736.681.086 <três trilhões setecentos e trinta e seis bllhlles, seiscentos e oitenta e hum mllhlles, oitenta e seis mil cruzeiros>.
 
-Art. 5!2 - A Despesa fixada, observada a progra- mação constante dos quadros que Integram esta Lei, seguinte desdobramento:
+Art. 5!2 - A Despesa fixada, observada a programação constante dos quadros que Integram esta Lei, seguinte desdobramento:
 
 1 - Despesa por Categoria Econômica
 

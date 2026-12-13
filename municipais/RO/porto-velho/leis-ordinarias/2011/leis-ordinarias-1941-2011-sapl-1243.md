@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/1243"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/3000/text"
 sha256_fonte: "b02f039f85bd17116726c7a2d23597c41f4a963e0d523f09402cb65811544d25"
-sha256_texto: "102478fb7576d50e49f5d1c54ee15f84d0198170afa4cd5303458ac9fad86770"
+sha256_texto: "53c7acebdad800c6fb659dd3f3da893f779ea0535644065d4b29ec8452847e6d"
 capturado_em_fonte: "2026-10-27T21:13:20.753014-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -38,7 +38,7 @@ Fica o Poder Executivo Municipal autorizado a doar ao Sindicato dos Trabalhadore
 
 Art. 2º.
 
-A área de que trata o artigo anterior destina-se, exclusivamente, aos empreendimentos e atividades próprias do Sindicato dos Trabalhadores em Segurança, Vigilância, Transportes de Valores, Curso de Formação de Vigilantes do Estado de Rondônia – SINTESVRO, ficando proibida qualquer forma de alienação, bem como cessão a terceiros, inclusive por comodato ou locação, sob pena de anulação da doação.
+A área de que trata o artigo anterior destina-se, exclusivamente, aos empreendimentos e atividades próprias do Sindicato dos Trabalhadores em Segurança, Vigilância, Transportes de Valores, Curso de Formação de Vigilantes do Estado de Rondônia – SINTESV-RO, ficando proibida qualquer forma de alienação, bem como cessão a terceiros, inclusive por comodato ou locação, sob pena de anulação da doação.
 
 
 Parágrafo único

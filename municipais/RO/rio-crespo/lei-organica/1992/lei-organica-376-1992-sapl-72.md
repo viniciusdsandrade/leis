@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riocrespo.ro.leg.br/norma/72"
 fonte_texto: "https://sapl.riocrespo.ro.leg.br/media/sapl/public/normajuridica/1992/72/lei_organica_do_municipio_de_rio_crespo.pdf"
 sha256_fonte: "f977f64d08a1c1bba111141f860d29955bfcc29c5f904e7050183052eb83fe26"
-sha256_texto: "e8b9150ff2a39eada50ba6007bc7e7e951bda010b1f6c73cbc3f9ec13eddc06b"
+sha256_texto: "54ea306ab193fba158c34acf80b18b767a653fec94895c740c9c2e18eaa56fca"
 baixado_em: "2026-10-16"
 ---
 
@@ -121,7 +121,7 @@ XXIII - Conceder licença para:
 
 a) localização, instalação e funcionamento de estabelecimentos industriais, comerciais e de serviços;
 
-b) a fixação de cartazes, letreiros, anúncios, faixas e emblemas, utilização de alto- falantes para fins de publicidade e propaganda comerciais e de instituições;
+b) a fixação de cartazes, letreiros, anúncios, faixas e emblemas, utilização de alto-falantes para fins de publicidade e propaganda comerciais e de instituições;
 
 c) exercício de comércio eventual ou ambulante;
 
@@ -691,7 +691,7 @@ II - nos projetos sobre organização dos servidores administrativos da Câmara 
 
 **§ 1º** - Se até o dia 10 (dez) de janeiro o Prefeito ou Vice-prefeito, salvo motivo de força maior devidamente comprovado e aceito pela Câmara Municipal, tiver assumido o cargo será declarado vago.
 
-**§ 2º** - Enquanto não ocorrer a posse do Prefeito, assumirá o cargo o Vice- prefeito e na falta ou impedimento deste, o Presidente da Câmara Municipal.
+**§ 2º** - Enquanto não ocorrer a posse do Prefeito, assumirá o cargo o Vice-prefeito e na falta ou impedimento deste, o Presidente da Câmara Municipal.
 
 **§ 3º** - No ato da posse e no término do mandato, o Prefeito e o Vice-prefeito, farão a declaração pública de seus bens, a qual será transcrita em livro próprio resumidas em atas e divulgadas para o conhecimento público.
 
@@ -1585,7 +1585,7 @@ III - a promoção da integração ao mercado de trabalho;
 
 IV - a habitação e reabilitação das pessoas portadoras de deficiências e a promoção de sua integração à vida comunitária;
 
-V - a garantia de um salário mínimo mensal às pessoas portadoras de deficiências e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê- la provida por sua família.
+V - a garantia de um salário mínimo mensal às pessoas portadoras de deficiências e ao idoso que comprovem não possuir meios de prover à própria manutenção ou de tê-la provida por sua família.
 
 **Art. 185** - O Município garantirá, na forma da Lei, tratamento diferenciado quanto à tributação e à incentivos a pequenos produtores rurais, parceiros, arrendatários, beneficiários de projetos rurais que cumprem a função social da propriedade.
 
@@ -1627,7 +1627,7 @@ f) proteger os pântanos e as espécies que neles sobrevivem.
 
 **Art. 196** - O Município assegurará a participação das entidades representativas da comunidade no planejamento e na fiscalização de proteção ambiental, garantindo o amplo acesso dos interessados às informações sobre as fontes de poluição e degradação ambiental ao seu dispor.
 
-**Art. 197** - O Município participará, com o Estado, na elaboração de um plano de integração regional, relativo ao uso, conservação e controle dos recursos hídricos, tendo por base as bacias hidrográficas com os Municípios de abrangência, incluindo- se, neste planejamento regional, a conservação do solo, a cobertura vegetal e a fauna.
+**Art. 197** - O Município participará, com o Estado, na elaboração de um plano de integração regional, relativo ao uso, conservação e controle dos recursos hídricos, tendo por base as bacias hidrográficas com os Municípios de abrangência, incluindo-se, neste planejamento regional, a conservação do solo, a cobertura vegetal e a fauna.
 
 **Art. 198** - É de interesse do Município a exploração racional promovendo orientação quanto à utilização das águas superficiais e subterrâneas.
 
@@ -1795,7 +1795,7 @@ entregue até o dia 20 (vinte) de cada mês, na forma que dispuser a lei complem
 
 **Art. 234** - Os vencimentos dos servidores Municipais devem ser pagos até o último dia útil do mês de trabalho, corrigindo-se os seus valores, na forma da Lei, se tal prazo ultrapassar o 10º dia do mês subseqüente ao vencido.
 
-**Art. 235** - O Município protegerá os manifestos da cultura popular indígena, afro- brasileira, italiana, alemã e de outros grupos participantes do processo civilizatório do Município.
+**Art. 235** - O Município protegerá os manifestos da cultura popular indígena, afro-brasileira, italiana, alemã e de outros grupos participantes do processo civilizatório do Município.
 
 **Art. 236** - Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da lei denunciar irregularidade ou ilegalidades, à Comissão permanente de Finanças e Orçamento Municipal ou Tribunal de Contas do Estado.
 

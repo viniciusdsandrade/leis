@@ -352,7 +352,7 @@ Prazo de Captação: 21/03/2026 à 31/08/2026
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-253713 - 37Âª Feira do Livro de Passo Fundo
+253713 - 37ª Feira do Livro de Passo Fundo
 
 ACADEMIA PASSOFUNDENSE DE LETRAS
 

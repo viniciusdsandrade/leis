@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/40441"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40441/40441_texto_integral.pdf"
 sha256_fonte: "100bc048645f2e237cc5a66204992f85f8bf68496e700e10e0f92b424be00924"
-sha256_texto: "1895321be7037e35e6912aea9aa9c46515e31e3780801326e1c30aa018d040b1"
+sha256_texto: "ecb33f03660ace781953d931c31c67e1b03fb7535e72ad8581da9494f41867f6"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 I - 2% (dois por cento) para os serviços de: ................................................
 
-c) ensino do subitem 8.01 da lista anexa, exclusivamente sobre as receitas provenientes dos cursos técnicos voltados para a área de saúde e sobre as receitas provenientes do ensino superior para os cursos de graduação, pós- graduação, especialização e aperfeiçoamento, para formação de profissionais da área da saúde, assistência médica e congêneres, desde que a instituição de ensino promova atendimento a pessoas carentes, nas condições a serem estabelecidas nas normas regulamentadoras. .............................................”. (NR)
+c) ensino do subitem 8.01 da lista anexa, exclusivamente sobre as receitas provenientes dos cursos técnicos voltados para a área de saúde e sobre as receitas provenientes do ensino superior para os cursos de graduação, pós-graduação, especialização e aperfeiçoamento, para formação de profissionais da área da saúde, assistência médica e congêneres, desde que a instituição de ensino promova atendimento a pessoas carentes, nas condições a serem estabelecidas nas normas regulamentadoras. .............................................”. (NR)
 
 **Art. 2º** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

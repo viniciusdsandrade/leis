@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38161"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38161/38161_texto_integral.pdf"
 sha256_fonte: "280bf70a115673d910d151def3aa2e1b1adcf2d71678345e97c3ed05733dd654"
-sha256_texto: "ae6467319c6dfe48d75cd526b28298b8cdf1d8cce5917f319e27a6ea32c65387"
+sha256_texto: "93fd4bc41ee0128f1bfeabde8a18127c80882776cd74290edfa664b958d21b0e"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art. 1º** - Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a Vera Cruz Associação Esportiva Benefi cente Cultural, pelos relevantes serviços esportivos prestados à cidade de Campinas.
+**Art. 1º** - Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a Vera Cruz Associação Esportiva Beneficente Cultural, pelos relevantes serviços esportivos prestados à cidade de Campinas.
 
 **Art. 2º** - À entidade homenageada será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 

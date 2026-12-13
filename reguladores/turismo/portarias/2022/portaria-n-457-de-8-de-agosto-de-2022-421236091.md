@@ -105,7 +105,7 @@ Valor Aprovado: R$ 198.755,70
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: Montagem e circulação do Espetáculo O que o vento Sopra. por cinco cidades com apresentações abertas e gratuita à população local, estimulando à retomada aos Teatros. Em contrapartida social as apresentações serão para alunos e professores da rede pública de ensino de cada cidade. Em complementação ao projeto teremos: Roda de bate papo ao término do espetáculo, visitas guiadas para pessoas de baixa visão ou cegas, cabine de audiodescrição para pessoas com deficiência auditiva e vídeo completo do espetáculo disponibilizado no youtube com legenda e audiodescrição. exposição de fotos do processo de montagem no saguão do teatro.
+Resumo do Projeto: Montagem e circulação do Espetáculo “O que o vento Sopra”. por cinco cidades com apresentações abertas e gratuita à população local, estimulando à retomada aos Teatros. Em contrapartida social as apresentações serão para alunos e professores da rede pública de ensino de cada cidade. Em complementação ao projeto teremos: Roda de bate papo ao término do espetáculo, visitas guiadas para pessoas de baixa visão ou cegas, cabine de audiodescrição para pessoas com deficiência auditiva e vídeo completo do espetáculo disponibilizado no youtube com legenda e audiodescrição. exposição de fotos do processo de montagem no saguão do teatro.
 
 220623 - TEATRO DE BONECOS NAS ÁGUAS - CIRCULAÇÃO KABANA
 
@@ -171,7 +171,7 @@ Valor Aprovado: R$ 213.394,50
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: O projeto CD INICIAÇÃO AO VIOLÃO CLÁSSICO realizará a gravação de um álbum musical do artista proponente com intuito de promover a valorização da música instrumental no Brasil.
+Resumo do Projeto: O projeto “CD INICIAÇÃO AO VIOLÃO CLÁSSICO” realizará a gravação de um álbum musical do artista proponente com intuito de promover a valorização da música instrumental no Brasil.
 
 220656 - Espetáculo de Natal de Navegantes
 
@@ -251,7 +251,7 @@ Valor Aprovado: R$ 339.488,52
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: Circulação de concerto clássico, com apresentações musicais no Rio Grande do Sul, pela Orquestra Sphaera Mundi da "Integral dos concertos de Bach para violino. Este repertório contará com a gravação de áudio (Suporte para música) inédita, realizada pela primeira vez, por uma orquestra brasileira. O projeto também contará com a realização de um concerto didático para alunos de escolas públicas, como contrapartida social.
+Resumo do Projeto: Circulação de concerto clássico, com apresentações musicais no Rio Grande do Sul, pela Orquestra Sphaera Mundi da "Integral dos concertos de Bach para violino”. Este repertório contará com a gravação de áudio (Suporte para música) inédita, realizada pela primeira vez, por uma orquestra brasileira. O projeto também contará com a realização de um concerto didático para alunos de escolas públicas, como contrapartida social.
 
 220644 - RUTE GEBLER 80 ANOS
 
@@ -401,7 +401,7 @@ Valor Aprovado: R$ 137.995,00
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: Impressão da obra de literatura infantojuvenil As Aventuras de Ygor, o PeixeBarbado - Nas Águas de Campo Grande/MS,em português e traduzida para o inglês e espanhol, bem como na contação da história, versão podcast - digital - no português, inglês e espanhol, para dar acessibilidade aos que possuem deficiência visual, baixa visão ou crianças não alfabetizada, e distribuída com registros fotográficos, para todas bibliotecas das escolas públicas municipais e estaduais da Capital sul-mato-grossense, objetivando conhecer e preservar o local onde moramos.
+Resumo do Projeto: Impressão da obra de literatura infantojuvenil “As Aventuras de Ygor, o PeixeBarbado - Nas Águas de Campo Grande/MS”,em português e traduzida para o inglês e espanhol, bem como na contação da história, versão podcast - digital - no português, inglês e espanhol, para dar acessibilidade aos que possuem deficiência visual, baixa visão ou crianças não alfabetizada, e distribuída com registros fotográficos, para todas bibliotecas das escolas públicas municipais e estaduais da Capital sul-mato-grossense, objetivando conhecer e preservar o local onde moramos.
 
 220641 - O ETERNO ARTISTA BRASILEIRO: ALEIJADINHO
 
@@ -417,7 +417,7 @@ Valor Aprovado: R$ 478.122,30
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: Como produto principal deste projeto, apresentamos o livro de arte fotográfica O ETERNO ARTISTA BRASILEIRO: ALEIJADINHO, onde o destaque será suas esculturas em pedra-sabão, entalhes em madeira, altares e igrejas. Além da arte fotográfica, o livro contará parte da história do maior artista do gênero no Brasil, que viveu em Minas Gerais no século XVIII e produziu peças famosas do barroco mineiro e do rococó. Como contrapartida social, realizaremos o curso "Vida e Obra do Eterno Artista Brasileiro: Aleijadinho" , com duração de 40 horas, em uma escola pública de ensino fundamental e médio, com presença de alunos e professores, na cidade de Itaúna/MG.
+Resumo do Projeto: Como produto principal deste projeto, apresentamos o livro de arte fotográfica “O ETERNO ARTISTA BRASILEIRO: ALEIJADINHO”, onde o destaque será suas esculturas em pedra-sabão, entalhes em madeira, altares e igrejas. Além da arte fotográfica, o livro contará parte da história do maior artista do gênero no Brasil, que viveu em Minas Gerais no século XVIII e produziu peças famosas do barroco mineiro e do rococó. Como contrapartida social, realizaremos o curso "Vida e Obra do Eterno Artista Brasileiro: Aleijadinho" , com duração de 40 horas, em uma escola pública de ensino fundamental e médio, com presença de alunos e professores, na cidade de Itaúna/MG.
 
 ÁREA: 9 MUSEUS E MEMÓRIA (Artigo 18 , § 1º )
 
@@ -453,7 +453,7 @@ Valor Aprovado: R$ 403.920,00
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: O projeto DVD JENIFER LIMA realizará apresentações musicais da artista proponente no segmento sertanejo, incluindo a gravação de um DVD com faixas inéditas.
+Resumo do Projeto: O projeto “DVD JENIFER LIMA” realizará apresentações musicais da artista proponente no segmento sertanejo, incluindo a gravação de um DVD com faixas inéditas.
 
 220671 - Primeiro Amor
 
@@ -469,7 +469,7 @@ Valor Aprovado: R$ 329.818,50
 
 Prazo de Captação: 09/08/2022 à 31/12/2022
 
-Resumo do Projeto: O projeto Primeiro Amor realizará a gravação de um EP da artista proponente no segmento musical gospel, seguido de apresentações musicais regionais com intuito de estimular e democratizar cada vez mais o estilo.
+Resumo do Projeto: O projeto “Primeiro Amor” realizará a gravação de um EP da artista proponente no segmento musical gospel, seguido de apresentações musicais regionais com intuito de estimular e democratizar cada vez mais o estilo.
 
 ÁREA: 4 ARTES VISUAIS (Artigo 26)
 

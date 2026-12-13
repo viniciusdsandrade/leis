@@ -15,17 +15,17 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LEl N.2.463 de 12 de Outubro de 19 61 Reconhece de utilidade pública e autoriza o Govêrno do Estado e con- ceder subvençao à Campanha Educacio - nal de Esperança e dá o tras providên cias.
+GOVÊRNO DA PARAÍBA LEl N.2.463 de 12 de Outubro de 19 61 Reconhece de utilidade pública e autoriza o Govêrno do Estado e conceder subvençao à Campanha Educacio - nal de Esperança e dá o tras providên cias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica reconhecida como de utilidade pública a Campanha Educacional de Esperança.
 
-**Art. 2º** - Pica o Govêrno do Estado autorizado a con- ceder à Instituição constante do artigo anterior, uma subvenção anual de 00240.000,00(duzentos e quarenta il cruzeiros).
+**Art. 2º** - Pica o Govêrno do Estado autorizado a conceder à Instituição constante do artigo anterior, uma subvenção anual de 00240.000,00(duzentos e quarenta il cruzeiros).
 
 **Art. 3º** - Para ocorrer às despesas constantes desta Lei, fica igualmente, o Chefe do Poder Executivo autorizado abrir o crédito especial necessário.
 
-art. 48 - A subvenção constante do art. 2º, será pa- ga mensalmente, devendo constar dos futuros orçamentos, a dota - ção correspondente ao cumprimento desta Lei.
+art. 48 - A subvenção constante do art. 2º, será paga mensalmente, devendo constar dos futuros orçamentos, a dota - ção correspondente ao cumprimento desta Lei.
 
 **Art. 5º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Gorêrno do Estopo da Paraiba, em João Peg soa, 12de outubro de 1961; 72º da Proclamaçao da-Repúblic Шарона бо unbt
 

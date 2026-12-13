@@ -21,7 +21,7 @@ LEI N. 2.246 de 3 Reconhece de utilidade pública e concede subvenção.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-Art. 1l - Fica o Govêrno do Estado autorizado a reconhe cer de utilidade pública e subvencionar com a quantia de Cr$ .... 36.000,00 (trinta e seis mil cruzeiros) anuais, a Escola de Músi ca anexa à Charanga Nossa Senhora da Conceição, da cidade de Ca- baceiras.
+Art. 1l - Fica o Govêrno do Estado autorizado a reconhe cer de utilidade pública e subvencionar com a quantia de Cr$ .... 36.000,00 (trinta e seis mil cruzeiros) anuais, a Escola de Músi ca anexa à Charanga Nossa Senhora da Conceição, da cidade de Cabaceiras.
 
 **Art. 2º** - Fica, igualmente, o Govêrno do Estado autori zado a abrir o crédito necessário para cumprimento desta Lei.
 

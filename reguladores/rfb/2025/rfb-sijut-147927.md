@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147927
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147927/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147927"
-sha256_texto: "a8779eaff8368de6d90ab2e90e2eeb7313f3f6d727927d0a345b0a30635c7639"
+sha256_texto: "088e2d4727633175e6dc806a9bf3aa53ee010c0d5b29bc747734bce22c7f1885"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98367, de 12 de novembro de 2025
@@ -56,7 +56,7 @@ Harmonizado (Nesh).
 
 6. Por meio da RGI 1, não é possível determinar um código único na NCM para a mercadoria em análise, visto que é constituída pela reunião de artigos diferentes e inexiste posição especifica que abarque tal mercadoria na sua totalidade. Tal fato, determina a utilização da RGI/SH nº 3.
 
-7. Isso posto, segue-se a análise do enquadramento na NCM com base nas diretrizes estabelecidas na RGI/SH nº 3. REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+7. Isso posto, segue-se a análise do enquadramento na NCM com base nas diretrizes estabelecidas na RGI/SH nº 3. REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente
 

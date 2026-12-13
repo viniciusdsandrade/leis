@@ -21,8 +21,8 @@ LEI N.° 4.438 Reconhece de Utilidade Pública o CLUBE DE MÃES NOSSA SE NHORA D
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública o Clu- be de Mães Nossa Senhora do Carmo, da Cidade de Puxinanã, e dá outras providências.
+**Art. 1º** - Fica reconhecida de Utilidade Pública o Clube de Mães Nossa Senhora do Carmo, da Cidade de Puxinanã, e dá outras providências.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1982; 94° da Proclamação da República. CLÓVIS BEZERRA CAVALCANTI GOVERNADOR ANANIAS PORDEUS GADELHA SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1982; 94° da Proclamação da República. CLÓVIS BEZERRA CAVALCANTI GOVERNADOR ANANIAS PORDEUS GADELHA SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 FICIAL / 19.82

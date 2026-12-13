@@ -53,9 +53,9 @@ FORTALECER A TOMADA DE DECISÃO POR MEIO DE 14.001.04.123.2008.3018 3390 0348 21
 
 TOTAL R$ 3.570.214,02
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 01/07/2020, às 16:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012234037 e o código CRC 2E8A2E5E.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012234037 e o código CRC 2E8A2E5E.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.212697/2020-14 SEI nº 0012234037
 

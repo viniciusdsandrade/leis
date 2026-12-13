@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lo - Fica denominado de JOÃO SILVEIRA GUIMARÃES o Colégio Estadual de lO e 20 graus da cidade de são Bento,PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

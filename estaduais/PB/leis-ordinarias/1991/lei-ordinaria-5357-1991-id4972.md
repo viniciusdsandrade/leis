@@ -17,7 +17,7 @@ GOV ÊRN O DA PAR AIBA
 
 LEI N. 0 5.35 7 , de 16 de jane iro de 1991
 
-Disp õe sobr e os obje tivo s e a es- trut ura orga niza cion al bási ca do INST ITU- TO DO PATRIM0NIO HISTÕRICO E ART! STIC O DO ESTADO DA PARA!BA (IPH AEP) , vinc ula órgã o e dá outr as prov idên cias .
+Disp õe sobr e os obje tivo s e a estrut ura orga niza cion al bási ca do INST ITU- TO DO PATRIM0NIO HISTÕRICO E ART! STIC O DO ESTADO DA PARA!BA (IPH AEP) , vinc ula órgã o e dá outr as prov idên cias .
 
 O GOV ERN ADO R DO ESTA DO DA PAR AÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -37,27 +37,27 @@ III - clas sifi car, inve ntar iar, cada stra r, esta bele cer norm as, tomb ar,
 
 -2-
 
-IV - proceder à catalogação sistemática e a proteção dos museus e arquivos estaduais, municipais e par- ticulares, cujos acervos sejam do interesse do Estado, quer por sua vinculação a episódios da história paraibana, quer por seu valor arqueológico, botânico, etnográfico, folcló- rico e artesanal;
+IV - proceder à catalogação sistemática e a proteção dos museus e arquivos estaduais, municipais e particulares, cujos acervos sejam do interesse do Estado, quer por sua vinculação a episódios da história paraibana, quer por seu valor arqueológico, botânico, etnográfico, folclórico e artesanal;
 
-V - manter entrosamento com entidades muni- cipais, estaduais, regionais, federais, paraestatais e in- ternacionais, com vista à conservação, restauração, preser- vação, cadastramento e tombamento de bens móveis e imóveis considerados de valor histórico, artístico e cultural.
+V - manter entrosamento com entidades municipais, estaduais, regionais, federais, paraestatais e internacionais, com vista à conservação, restauração, preservação, cadastramento e tombamento de bens móveis e imóveis considerados de valor histórico, artístico e cultural.
 
-**Art. 30** - O IPHAEP tem a seguinte Estrutu- ra Organizacional Básica:
+**Art. 30** - O IPHAEP tem a seguinte Estrutura Organizacional Básica:
 
-1 - Õrgão de Direção e Deliberação Superior 1.1. Diretor Executivo 1.2. Conselho de Proteção dos Bens His- tóricos Culturais
+1 - Õrgão de Direção e Deliberação Superior 1.1. Diretor Executivo 1.2. Conselho de Proteção dos Bens Históricos Culturais
 
 2 - Õrgão de Assessoramento 2.1. Assessoria Jurídica
 
-3 - õrgão Instrumental 3.1. Coordenadoria Administrativa 3.1.1. Divisão de Recursos Humanos e Patrimônio 3.1.2. Divisão Financeira 3.1.2.1. Sub-Divisão de Or- çamento e Programa 3.1.2.2. Sub-Divisão Finan- ceira e Contábil
+3 - õrgão Instrumental 3.1. Coordenadoria Administrativa 3.1.1. Divisão de Recursos Humanos e Patrimônio 3.1.2. Divisão Financeira 3.1.2.1. Sub-Divisão de Orçamento e Programa 3.1.2.2. Sub-Divisão Financeira e Contábil
 
-4 - Õrgão de Execução Programática 4.1. Coordenadoria de Assuntos Históri- cos, Artísticos e Culturais 4.1.1. Divisão de Pesquisa e Docu- mentação 4.2. Coordenadoria de Arquitetura e Ecologia 4.2.1. Divisão de Cadastramento e Tombamento
+4 - Õrgão de Execução Programática 4.1. Coordenadoria de Assuntos Históricos, Artísticos e Culturais 4.1.1. Divisão de Pesquisa e Documentação 4.2. Coordenadoria de Arquitetura e Ecologia 4.2.1. Divisão de Cadastramento e Tombamento
 
 -3-
 
-4.2.2. Divisão de Projetos de Pro- teção e Revitalização 4.2.3. Divisão de Sítios Históri- cos e Ecológicos 4.2.4. Divisão de Fiscalização, In fração e Multas
+4.2.2. Divisão de Projetos de Proteção e Revitalização 4.2.3. Divisão de Sítios Históricos e Ecológicos 4.2.4. Divisão de Fiscalização, In fração e Multas
 
 **Art. 40** - Por ato do Diretor-Executivo, nas Coordenadorias poderão ser criadas até 03 (três) unidades técnico-administrativas.
 
-**Art. 50** - O Conselho de Proteção dos Bens Históricos-Culturais-CONPEC é o órgão de orientação supe- rior do IPHAEP, com poder de policia, composto de 15 (quin- ze) membros titulares e seus respectivos suplentes, sendo:
+**Art. 50** - O Conselho de Proteção dos Bens Históricos-Culturais-CONPEC é o órgão de orientação superior do IPHAEP, com poder de policia, composto de 15 (quinze) membros titulares e seus respectivos suplentes, sendo:
 
 I - O Secretário da Educação e Cultura, ou seu representante;
 
@@ -67,39 +67,39 @@ III - um representante do Conselho Regional de Engenharia e Arquitetura;
 
 IV - um representante da Superintendência de Desenvolvimento do Meio Ambiente;
 
-V - um representante da Associação Paraiba- na dos Amigos da Natureza;
+V - um representante da Associação Paraibana dos Amigos da Natureza;
 
-VI - um representante do Instituto dos Ar- quitetos do Brasil, Secção da Paraíba;
+VI - um representante do Instituto dos Arquitetos do Brasil, Secção da Paraíba;
 
-VII - um representante do Instituto Brasilei- ro do Patrimônio Cultural, Secção da Paraíba;
+VII - um representante do Instituto Brasileiro do Patrimônio Cultural, Secção da Paraíba;
 
-VIII - um representante do Instituto Brasilei- ro do Meio Ambiente e dos Recursos Na- turais Renováveis, Delegacia da Parai- ba;
+VIII - um representante do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis, Delegacia da Paraiba;
 
-IX - um representante das Prefeituras Muni- cipais;
+IX - um representante das Prefeituras Municipais;
 
 X - um representante da Comissão Estadual de Gerenciamento Costeiro, através de sua Secretaria Executiva;
 
 XI - dois representantes da Comunidade, de notório saber histórico-cultural.
 
--4- § lQ - O Presiden te do Conselho é o Secre- tário da Educação e Cultura , e no seu impedim ento, o Dire- tor-Exec utivo do IPHAEP.
+-4- § lQ - O Presiden te do Conselho é o Secretário da Educação e Cultura , e no seu impedim ento, o Diretor-Exec utivo do IPHAEP.
 
-§ 2Q - Os membros titulare s e respecti vos suplente s do CONPEC serão nomeado s pelo Governa dor do Esta- do, por indicaçã o do Diretor- Executi vo para o mandato de 02 (dois) anos, permitid a a reconduç ão.
+§ 2Q - Os membros titulare s e respecti vos suplente s do CONPEC serão nomeado s pelo Governa dor do Estado, por indicaçã o do Diretor- Executi vo para o mandato de 02 (dois) anos, permitid a a reconduç ão.
 
-§ 3Q - Os represen tantes da Comissão Esta- dual de Gerencia mento Costeiro e das Prefeitu ras somente particip arão das reuniões do CONPEC cujo o assunto disser respeito as suas áreas de atuação .
+§ 3Q - Os represen tantes da Comissão Estadual de Gerencia mento Costeiro e das Prefeitu ras somente particip arão das reuniões do CONPEC cujo o assunto disser respeito as suas áreas de atuação .
 
-Art. 6Q - O CONPEC terá uma Secreta ria Exe- cutiva, cujo titular será nomeado pelo Governa dor, por in- dicação do Diretor- Executi vo, perceben do a Gratific ação de Exercíc io correspo ndente ao Símbolo DAS-4.
+Art. 6Q - O CONPEC terá uma Secreta ria Executiva, cujo titular será nomeado pelo Governa dor, por indicação do Diretor- Executi vo, perceben do a Gratific ação de Exercíc io correspo ndente ao Símbolo DAS-4.
 
-Art. 7Q - Por sessão a que, efetivam ente, compare cerem, os membros do CONPEC receberã o gratific ação correspo ndente a 50% (cinquen ta por cento) do valor do ven- cimento atribuíd o ao nível I do Quadro Permane nte do Servi- ço Civil da Adminis tração Direta do Poder Executiv o.
+Art. 7Q - Por sessão a que, efetivam ente, compare cerem, os membros do CONPEC receberã o gratific ação correspo ndente a 50% (cinquen ta por cento) do valor do vencimento atribuíd o ao nível I do Quadro Permane nte do Serviço Civil da Adminis tração Direta do Poder Executiv o.
 
 Art. SQ - Constitu em receitas do IPHAEP:
 
 I - dotações consigna das no Orçamen to do Es tado;
 
-II - rendas eventua is, inclusiv e as de cor- rentes da prestaçã o de serviços , multas e taxas;
+II - rendas eventua is, inclusiv e as de correntes da prestaçã o de serviços , multas e taxas;
 
-III - recursos de convêni os, acordos , contra- tos e ajustes com entidade s particu la- res, naciona is, internac ionais e es- trangeir as;
+III - recursos de convêni os, acordos , contratos e ajustes com entidade s particu lares, naciona is, internac ionais e es- trangeir as;
 
-IV - doações , auxílios , subvençõ es e contri- buições de entidade s públicas e priva- das.
+IV - doações , auxílios , subvençõ es e contribuições de entidade s públicas e privadas.
 
 Art. 9Q - Para execução de suas atividad es, o IPHAEP poderá firmar convêni os, acordos e ajustes com ins tituiçõe s públicas e privada s, naciona is, internac ionais e estrang eiras, e contrat ar serviços técnicos especia lizados.
 
@@ -107,19 +107,19 @@ Art. 9Q - Para execução de suas atividad es, o IPHAEP poderá firmar convêni 
 
 **Art. 10** - A Comis são Perma nente de Desen - volvim ento do Centro Histó rico de João Pesso a, e sua equipe técnic a, criada pelo Decre to nQ 12.239 , de 24 de novem bro de 1987, ora no Gabin ete do Planej ament o e Ação Govern amen- tal, passa a integ rar a estrut ura do IPHAE P, vincu lada ao CONPEC manten do suas atuais atribu ições .
 
-Parág rafo Onico - Os atuais ocupa ntes do cargo de Coord enador Adjun to da Comis são Perma nente de De- senvo lvimen to do Centro Histó rico de João Pessoa passar ão a perce ber, na nova estrut ura, Gratif icação de Exerc ício do Símbo lo DAS-4 .
+Parág rafo Onico - Os atuais ocupa ntes do cargo de Coord enador Adjun to da Comis são Perma nente de Desenvo lvimen to do Centro Histó rico de João Pessoa passar ão a perce ber, na nova estrut ura, Gratif icação de Exerc ício do Símbo lo DAS-4 .
 
 **Art. 11** - O Plano de Aplica ção dos recur - sos orçam entári os ou prove niente s de recei tas, do IPHAE P, será subme tido à aprova ção do CONPEC.
 
 **Art. 12** - Os cargos de provim ento em Comis - são do IPHAEP são os consta ntes do Anexo Onico a esta Lei.
 
-**Art. 13** - A compe tência e atribu ições dos órgão s de que trata o artigo 32 serão defini dos em Regim en- to Intern o.
+**Art. 13** - A compe tência e atribu ições dos órgão s de que trata o artigo 32 serão defini dos em Regim ento Intern o.
 
-**Art. 14** - Decre to do Poder Execu tivo regu- lamen tará a presen te Lei.
+**Art. 14** - Decre to do Poder Execu tivo regulamen tará a presen te Lei.
 
 **Art. 15** - Esta Lei entra em vigor na data da sua public ação.
 
-**Art. 16** - Revog am-se as dispo sições em con- trário .
+**Art. 16** - Revog am-se as dispo sições em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 16 de janeir o 1991; 1032 da Procla mação da Repúb lica.
 

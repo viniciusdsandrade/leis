@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 744 , de 09 de junho <le 19 93
 
-Dispõe sobre a remuneraç ão dos inte- grantes do Grupo Ocupacion al Apoio Judiciário - GAJ-1700, e dá outras providênc ias.
+Dispõe sobre a remuneraç ão dos integrantes do Grupo Ocupacion al Apoio Judiciário - GAJ-1700, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,9 +29,9 @@ I - Gratificaç ão de Risco de Vida - 100%
 
 II - Gratificaç ão de Dedicação Exclusiva - 100%
 
-Parágrafo Onico - Não farão jus às gratificaç ões de que trata este artigo os funcionár ios cedidos a outros órgãos, ainda que com Õnus para a repartição de origem, ou afastados de suas funções, salvo se estiverem em missão de estudo, assim com- preendida como de efetivo exercício .
+Parágrafo Onico - Não farão jus às gratificaç ões de que trata este artigo os funcionár ios cedidos a outros órgãos, ainda que com Õnus para a repartição de origem, ou afastados de suas funções, salvo se estiverem em missão de estudo, assim compreendida como de efetivo exercício .
 
-**Art. 30** - O adicional por tempo de serviço devido aos integrante s do Grupo Ocupacion al Apoio Judiciário será pago à razão de 1% (hum por cento) para cada ano de serviço público, in- cidente sobre o venciment o do cargo ocupado p funcionár io.
+**Art. 30** - O adicional por tempo de serviço devido aos integrante s do Grupo Ocupacion al Apoio Judiciário será pago à razão de 1% (hum por cento) para cada ano de serviço público, incidente sobre o venciment o do cargo ocupado p funcionár io.
 
 CAE/nvs
 

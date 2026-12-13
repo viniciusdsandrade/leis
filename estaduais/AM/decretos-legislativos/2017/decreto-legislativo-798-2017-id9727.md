@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "798"
 data: 2017-03-08
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DO AMAZONAS &#8211; FAPEAM."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DO AMAZONAS – FAPEAM."
 publicacao: "e-DOALEAM n. 900"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/9727"

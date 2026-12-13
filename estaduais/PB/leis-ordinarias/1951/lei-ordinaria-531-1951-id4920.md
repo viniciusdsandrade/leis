@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 531, de 19 de fevereiro de 19 51 Autoriza a abertura do credito especial de (} 66.000,00 para pagamen- to da subvenção à Guarda Noturna da Capital.
+LEI N. 531, de 19 de fevereiro de 19 51 Autoriza a abertura do credito especial de (} 66.000,00 para pagamento da subvenção à Guarda Noturna da Capital.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

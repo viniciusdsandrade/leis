@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12749"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12749/12749_texto_integral.pdf"
 sha256_fonte: "7b53305c53bf1acf9e99df8d60f85ebc61786ab8aefd08f679b7ba0e3c4def88"
-sha256_texto: "66e4521ca602b3a0ac3b8498c373b172cbfe3e1d4b17d5f9dcf6fa5c3bb07fb3"
+sha256_texto: "2a5a5aea4da91727c97b0c21ba3a24b3a9016550190ecc30560742b6b41f50d6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DENOMINA VIAS E LOGRADOUROS PÚBLICOS DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ As ruas descritas neste artigo, ficam denominadas como segue:
+**Artigo 1º** - As ruas descritas neste artigo, ficam denominadas como segue:
 
 1. “Rua Netuno”, as ruas 1, 4 e 6 do Jardim do Sol, com inicio na Estrada Municipal e término na Rua 12 do mesmo loteamento.
 
@@ -33,13 +33,15 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 4. “Rua Saturno”, a rua 12 do Jardim do Sol e rua 8 do Condomínio Residencial Parque Rio das Pedras, com inicio na Estrada Municipal e término na avenida 1 do Condomínio Residencial Parque Rio das Pedras.
 
-5. “Rua Vênus”, a rua 7 do Jardim do Sol, com início na rua 2 e término na rua 6
+5. “Rua Vênus”, a rua 7 do Jardim do Sol, com início na rua 2 e término na rua 6 do mesmo loteamento.
 
 6. “Rua Terra”, a rua 8 do Jardim do Sol, com inicio na rua 2 e término na rua 4
 
+do mesmo loteamento.
+
 7. “Rua Lua”, a rua 9 do Jardim do Sol, com inicio na rua 2 e término na Estrada Municipal.
 
-8. "Rua Urano", a rua 10 do Jardim do Sol, com inicio na rua 2 e término na rua 4
+8. "Rua Urano", a rua 10 do Jardim do Sol, com inicio na rua 2 e término na rua 4 do mesmo loteamento.
 
 9. “Rua Meteoro”, a rua 11 do Jardim do Sol, com inicio na rua 2 e término na rua 4 do mesmo loteamento.
 
@@ -53,7 +55,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 14. “Rua do Sol”, a Estrada Municipal do Jardim do Sol, com inicio na Estrada Municipal (Rhodia) e término na divisa do loteamento ou gleba de Dionísio Bortolotto ou sucessores.
 
-**Artigo 2º** ­ As praças descritas neste artigo ficam denominadas como segue:
+**Artigo 2º** - As praças descritas neste artigo ficam denominadas como segue:
 
 1. “Praça Galáxia”, a praça 1 do Jardim do Sol, fazendo divisa com a gleba Dionísio Bortolotto, Fazenda Rio das Pedras, rua 1 e parte da rua 6 do loteamento Jardim do Sol.
 
@@ -63,7 +65,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 4. “Praça Universo”, a praça 4 do Jardim do Sol, circundada pelas ruas 3, 12, 14 e gleba de Jorge Vinicius da Silva ou sucessores.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de MAIO de 1990
 

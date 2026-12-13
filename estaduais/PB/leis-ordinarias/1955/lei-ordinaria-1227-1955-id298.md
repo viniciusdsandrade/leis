@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 1955
 
-LEI N.1.221, de 13 de julho Considera de utilidade pu- blica o Foto-Clube da Paraiba.
+LEI N.1.221, de 13 de julho Considera de utilidade publica o Foto-Clube da Paraiba.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo único - É considerado de ut111dade pú- blica o Foto-Clube da Paraíba, associação cultural fundada nes- ta cidade, a 30 de malo de 1953, revogadas as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 13 de Julho de 1955, 678 da Proclamação da Repúbl1- ca• Isies Macsesma
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo único - É considerado de ut111dade pública o Foto-Clube da Paraíba, associação cultural fundada nesta cidade, a 30 de malo de 1953, revogadas as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 13 de Julho de 1955, 678 da Proclamação da Repúbl1- ca• Isies Macsesma
 
 Publicado no DIÁRIO OFICIAL desta data. CABINETE CITEX DO GOVERNADOR, 16-10292955/ гоги SECRETÁRIO DO GOVERNO

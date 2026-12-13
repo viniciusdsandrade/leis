@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Fica concedida a Medalha de Mérito "TAVARES BASTOS", ao músico HERMETO PASCOAL, alagoano de Lagoa da Ca - noá, cujo talento é reconhecido, nacional e internacionalmen- te:
+**Art. 1º** - Fica concedida a Medalha de Mérito "TAVARES BASTOS", ao músico HERMETO PASCOAL, alagoano de Lagoa da Ca - noá, cujo talento é reconhecido, nacional e internacionalmente:
 
 **Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO' DE ALAGOAS, em Maceió, 30 de junho de 1993. haus BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO
 

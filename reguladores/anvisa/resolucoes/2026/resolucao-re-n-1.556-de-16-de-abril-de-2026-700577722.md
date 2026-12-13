@@ -198,25 +198,25 @@ Analisador Automático de Bioquímica
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-PureWickFlex Cateter Externo Feminino (Acute Care)
+PureWick™Flex Cateter Externo Feminino (Acute Care)
 
 25351.039027/2026-81 / 10033430903
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 0213434261
 
-BD PhaSeal Optima Injectors
+BD PhaSeal™ Optima Injectors
 
 25351.059798/2026-94 / 10033439124
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0328961264
 
-BD PhoenixSpec AP Calibrator Kit
+BD PhoenixSpec™ AP Calibrator Kit
 
 25351.042654/2026-07 / 10033430904
 
 80197 - IVD - Notificação de produto Classe I / 0235287261
 
-BD Phoenix AP ID Broth
+BD Phoenix™ AP ID Broth
 
 25351.042683/2026-61 / 10033430905
 
@@ -228,19 +228,19 @@ BD Vacutainer Serum Blood Collection Tubes (Com Aditivo)
 
 80197 - IVD - Notificação de produto Classe I / 0271487267
 
-BD PhaSeal Optima Protectors
+BD PhaSeal™ Optima Protectors
 
 25351.059846/2026-44 / 10033430907
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 0329078267
 
-BD PhaSeal Optima Protector (P32-O)
+BD PhaSeal™ Optima Protector (P32-O)
 
 25351.059801/2026-70 / 10033430906
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 0328965260
 
-BD PhaSeal Optima Connector (C35-O)
+BD PhaSeal™ Optima Connector (C35-O)
 
 25351.059810/2026-61 / 10033439125
 
@@ -846,13 +846,13 @@ Cateter de Angiografia Periférica Ares
 
 LATIN HEALTH IMPORTADORA E DISTRIBUIDORA LTDA. / 29.986.299/0001-87
 
-ParaFloat Intestinal Parasite Concentrator (Ova)
+ParaFloat™ Intestinal Parasite Concentrator (Ova)
 
 25351.044744/2026-24 / 81778810061
 
 80197 - IVD - Notificação de produto Classe I / 0245505261
 
-ParaSpin Intestinal Parasite Concentrator KU-F05-IV
+ParaSpin™ Intestinal Parasite Concentrator KU-F05-IV
 
 25351.044743/2026-80 / 81778810060
 
@@ -864,7 +864,7 @@ SISTEMA CIRÚRGICO ULTRASSÔNICO
 
 8024 - EQUIPAMENTO - Notificação de Dispositivo Médico Classe II / 0240258266
 
-ParaSpin Intestinal Parasite Concentrator KU-F05-I
+ParaSpin™ Intestinal Parasite Concentrator KU-F05-I
 
 25351.044602/2026-67 / 81778810059
 

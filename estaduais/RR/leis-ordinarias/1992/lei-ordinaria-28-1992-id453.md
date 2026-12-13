@@ -19,7 +19,7 @@ LEI N2 28 DE 23 DE DEZEMBRO DE 1992
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a (seguinte Lei:
 
-**Art. 12** - Fica instituída, para os servidores perten centes ao quadro de pessoal do extinto Território Federal de RoraJ. ma, ocupantes do cargo de Agente Fiscal, no exercício das ativida des de fiscalização na Secretaria de Estado da Fazenda, a Gratifi cação de Estímulo à Produtividade - GEP, retroativa a outubro de 1992, pelo atingimento de metas de desempenho e eficácia, ijios ter mos e condições fixadas nesta Lei e no seu regulamento, até a apro vação de norma disciplinadora da carreira, no âmbito do Governo do Estado de Roraima. ;
+**Art. 12** - Fica instituída, para os servidores perten centes ao quadro de pessoal do extinto Território Federal de RoraJ. ma, ocupantes do cargo de Agente Fiscal, no exercício das ativida des de fiscalização na Secretaria de Estado da Fazenda, a Gratificação de Estímulo à Produtividade - GEP, retroativa a outubro de 1992, pelo atingimento de metas de desempenho e eficácia, ijios ter mos e condições fixadas nesta Lei e no seu regulamento, até a apro vação de norma disciplinadora da carreira, no âmbito do Governo do Estado de Roraima. ;
 
 **Art. 22** - Farão jus à percepção da GEP os Agentes Fis cais quando:
 
@@ -45,7 +45,7 @@ b) gozo de licenças;
 
 **§ 22** - Se, em um mis, o servidor alcançar mais de 1.000 (um mil) pontos, para efeito de recebimento, os pontos exce dentes serão computados para os meses seguintes e, seu pagamento se ra efetuado na forma que dispuser o regulamento.
 
-**§ 32** - a expressão monetária inicial de cada ponto a que se refere este artigo corresponderá a 1,5% (um inteiro e cinco décimo) por cento da Unidade Fiscal do Estado de Roraima - UFERR , sendo que, suas majorações posteriores corresponderão aos mesmos ín dices de aumento de vencimento concedidos pela União Federal, caben do ao Chefe do Poder Executivo Estadual compensá-los, positiva ou negativamente, em percentuais correspondentes ao superávit ou défi cit real na receita tributária, naquele período. ,
+**§ 32** - a expressão monetária inicial de cada ponto a que se refere este artigo corresponderá a 1,5% (um inteiro e cinco décimo) por cento da Unidade Fiscal do Estado de Roraima - UFERR , sendo que, suas majorações posteriores corresponderão aos mesmos ín dices de aumento de vencimento concedidos pela União Federal, caben do ao Chefe do Poder Executivo Estadual compensá-los, positiva ou negativamente, em percentuais correspondentes ao superávit ou déficit real na receita tributária, naquele período. ,
 
 Art. 42-0 Poder Executivo regulamentará, no prazo de 30 (trin ta) dias, a forma e os procedimentos para a percepção e o recebimen to da Gratificação instituída por esta Lei. I
 

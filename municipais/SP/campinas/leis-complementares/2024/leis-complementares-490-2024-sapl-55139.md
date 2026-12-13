@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/55139"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55139/lei_complementar_no_490_-_04-07-2024.pdf"
 sha256_fonte: "77e76f891b748a2d3678aa1735c92e9c0a0971dbceb8c90fb3c67781383db980"
-sha256_texto: "f4c31af226bc9198ba86ffe38b61fdf8a82a0a76a18486da88ddb4bad6798dcd"
+sha256_texto: "b229f610407a659d528c358c2ae1069e2a04066cdad81968ac0d6c805920bde5"
 baixado_em: "2026-10-21"
 ---
 
@@ -125,7 +125,7 @@ III - faixa de 120 a 160 metros a partir da borda dos fragmentos de vegetação 
 
 “Art. 19....................................
 
-I - os parcelamentos destinados à implantação de habitação de interesse social destinada a famílias cuja renda se enquadre da faixa 1 até a faixa 2, conforme estabelecido no Programa Minha Casa, Minha Vida, do Governo Federal, ou em outro que vier a substituí- lo, nos termos do art. 60 da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico; .......................................” (NR)
+I - os parcelamentos destinados à implantação de habitação de interesse social destinada a famílias cuja renda se enquadre da faixa 1 até a faixa 2, conforme estabelecido no Programa Minha Casa, Minha Vida, do Governo Federal, ou em outro que vier a substituí-lo, nos termos do art. 60 da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico; .......................................” (NR)
 
 “Art. 21.........................
 

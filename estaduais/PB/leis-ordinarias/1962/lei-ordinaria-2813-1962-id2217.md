@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA LEl N.° 2,813 , de 15 de feverciro de 19 62 Eleva subvenção e dá outras providên- cias.
+GOVERNO DA PARAIBA LEl N.° 2,813 , de 15 de feverciro de 19 62 Eleva subvenção e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica elevada para Cr$ 60.000,00 (sessen- ta mil cruzeiros) anuais, a subvenção concedida à Escola Comerci- al Professor Gevársio Bonavides, de Soledade.
+**Art. 1º** - Fica elevada para Cr$ 60.000,00 (sessenta mil cruzeiros) anuais, a subvenção concedida à Escola Comercial Professor Gevársio Bonavides, de Soledade.
 
 Art. 2ª - É o Govêrno do Estado autorizado a abrir o crédito especial necessário ao pagamento da despesa criada com a presente Lei, no corrente exercício, devendo nos posteriores - constar a mesma no Orçamento do Estado.
 

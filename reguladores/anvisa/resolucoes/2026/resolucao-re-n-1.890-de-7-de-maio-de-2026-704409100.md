@@ -122,7 +122,7 @@ RENU SENSITIVE SOLUÇÃO MULTIUSO
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Athletis Cateter de Dilatação por Balão para PTA
+Athletis™ Cateter de Dilatação por Balão para PTA
 
 25351.114380/2025-76 / 10341359021
 

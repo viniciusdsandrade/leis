@@ -26,7 +26,7 @@ Considerando a necessidade de se estabelecer um período de produção assistida
 
 I - em regime de produção assistida, a partir da data-base de 31 de julho de 2010, inclusive; e
 
-II - em regime de produção definitiva, a partir da data- base de 30 de novembro de 2010, inclusive."
+II - em regime de produção definitiva, a partir da data-base de 30 de novembro de 2010, inclusive."
 
 2. Esta carta-circular entra em vigor na data de sua publicação.
 

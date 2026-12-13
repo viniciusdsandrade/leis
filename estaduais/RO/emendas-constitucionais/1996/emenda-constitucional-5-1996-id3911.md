@@ -21,7 +21,7 @@ ESTADO DE RONDONIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 05
 
-Dá nova redação a dispositivo do arti- go 28 da Constituição Estadual.
+Dá nova redação a dispositivo do artigo 28 da Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.001 , de 7 junio de de 19 63 Autoriza o Go- vêrno a conceder subvenção ao Artesanato D. Adauto e dá ou - tras providências.
+LEI N. 3.001 , de 7 junio de de 19 63 Autoriza o Govêrno a conceder subvenção ao Artesanato D. Adauto e dá ou - tras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conce- der uma subvenção anual de Cr$ 100. 000, 00 (cem mil cruzeiros) ao Artesana- to "D. Adauto", da cidade de Areia.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder uma subvenção anual de Cr$ 100. 000, 00 (cem mil cruzeiros) ao Artesanato "D. Adauto", da cidade de Areia.
 
 **Art. 2º** - Fica, igualmente, o Govêrno do Estado au - torizado a abrir o crédito especial na importância de Cr$ 100. 000, 00 (cem mil cruzeiros) para ocorrer o pagamento correspondente ao exercício de 1963.
 

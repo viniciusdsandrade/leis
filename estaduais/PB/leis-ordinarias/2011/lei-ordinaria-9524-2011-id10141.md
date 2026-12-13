@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifico,.para os ?evidos fins, que esta
 
-LEI fOI Dub!Jcad.:l n8 DOE • Ne"e.Dat.J5 /- f ~ 1------"f ""'Q'-'IA T;-- ~0v'7 O< ~ ",- '" ~ ~m\_ ~er~ncja ExecuTt:'ãd~·i{égl;tN.'''Jd~iõs-;;;­ eglslação da Casa CjyjJ do Governador
+LEI fOI Dub!Jcad.:l n8 DOE • Ne"e.Dat.J5 /- f ~ 1------"f ""'Q'-'IA T;-- ~0v'7 O< ~ ",- '" ~ ~m\_ ~er~ncja ExecuTt:'ãd~·i{égl;tN.'''Jd~iõs-;;;- eglslação da Casa CjyjJ do Governador
 
 ESTADO DA PARAlsA
 

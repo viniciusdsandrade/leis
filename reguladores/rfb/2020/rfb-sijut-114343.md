@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/114343
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/114343/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "114343"
-sha256_texto: "ea286bdd37156208875f92ac2a515a0e4f91210b96b39332c414ba7e00329afc"
+sha256_texto: "66311a7b1e6152382bdbe9d681ab4dcdbd58840bcca199620c2543c99f28dbba"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 1102, de 14 de dezembro de 2020
@@ -23,7 +23,7 @@ Concede, à pessoa jurídica que menciona CO-HABILITAÇÃO para operar no Regime
 
 O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NATAL/RN, no uso das atribuições que lhe confere o art. 360, inciso III, do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, tendo em vista o disposto no artigo 587 da Instrução Normativa RFB nº 1.911, de 11 de outubro de 2019, publicada no Diário Oficial da União de 15 de outubro de 2019 e considerando o que consta do processo nº 10166.750733/2020-10, resolve:
 
-**Art. 1º.** Co-habilitar a pessoa Jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144 de 2007 com suas alterações, nos exatos termos da Portaria SPDE/MME nº 117/SPE, de 17/04/2020, publicada no DOU em 22/04/2020 e nos termos do contrato firmado com a pessoa jurídica titular do projeto: Oitis 2 Energia RenovÃ¡vel S.A, CNPJ nº 34.238.187/0001-88.
+**Art. 1º.** Co-habilitar a pessoa Jurídica abaixo identificada para operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura (REIDI), instituído pela Lei nº 11.488/2007 e regulamentado pelo Decreto nº 6.144 de 2007 com suas alterações, nos exatos termos da Portaria SPDE/MME nº 117/SPE, de 17/04/2020, publicada no DOU em 22/04/2020 e nos termos do contrato firmado com a pessoa jurídica titular do projeto: Oitis 2 Energia Renovável S.A, CNPJ nº 34.238.187/0001-88.
 
 Pessoa Jurídica Co-Habilitada: DOIS A ENGENHARIA E TECNOLOGIA LTDA
 

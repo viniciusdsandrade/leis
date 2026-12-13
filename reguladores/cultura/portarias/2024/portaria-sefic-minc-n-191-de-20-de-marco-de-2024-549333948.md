@@ -333,7 +333,7 @@ Resumo do Projeto: A proposta tem como objetivo a circulação do espetáculo "P
 
 241342 - Caravana Luanda Ruanda - Histórias Africanas
 
-Stephany Cristyne de Souza Silva MetÃ³dio
+Stephany Cristyne de Souza Silva Metódio
 
 CNPJ/CPF: XXX.564.074-XX
 

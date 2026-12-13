@@ -23,6 +23,6 @@ O Presidente da Assembléia Legislativa do Es tado faz saber que o Poder Legisla
 
 **Art. 12** - Ficam elevadas de 6.000,00 para .. 12.000,00 as subvenções anuais concedidas à Escola Normal Re gional "padre Diniz" e ao Colégio Imaculada Conceição, da c1 dade de Itaporanga.
 
-**Art. 20** - Esta lei entrará em vigor a partir de 10 de Janeiro de 1949, revogadas as disnosições em contrá- rio. Paço da Assembléia Legislativa do Estado da Pa raíba, em 27 de Dezembro de 1948. loin Begera bavolcanti MLL•
+**Art. 20** - Esta lei entrará em vigor a partir de 10 de Janeiro de 1949, revogadas as disnosições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 27 de Dezembro de 1948. loin Begera bavolcanti MLL•
 
-Publicada no DIÁBIO OFICIAL do dia 29 de de- zembro correntes SECRETARIA DA ASSEMBLÉIA LEGISLATIVA, 29-DO- zembro-1948. I secretarie
+Publicada no DIÁBIO OFICIAL do dia 29 de dezembro correntes SECRETARIA DA ASSEMBLÉIA LEGISLATIVA, 29-DO- zembro-1948. I secretarie

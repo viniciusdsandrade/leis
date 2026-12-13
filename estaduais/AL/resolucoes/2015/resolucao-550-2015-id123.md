@@ -28,7 +28,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS faz saber que o Pod
 
 Art. 1º- Fica concedida a COMENDA ZUMBI DOS PALMARES ao Senador da República MARCELO BEZERRA CRIVELLA, pelos relevantes serviços prestados ao Estado de Alagoas, quando no exercício do cargo de Ministro de Estado da Pesca e Aquicultura.
 
-Art. 2º- Esta Resolução entra em vigor na data de sua publicação, revogando- se as disposições em contrário.
+Art. 2º- Esta Resolução entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, em 03 de junho de 2015.
 

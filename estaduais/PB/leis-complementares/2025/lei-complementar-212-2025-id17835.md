@@ -275,7 +275,7 @@ Procurador do Estado de carreira, nomeado pelo Chefe do Poder Executivo para exe
 
 § 6o O Centro de Comunicação Social é órgão de assessoramento à direção geral, chefiado por um Coronel da ativa do Quadro de Oficiais de Estado-Maior (QOEM), com a finalidade de exercer funções de comunicação institucional e de assistência direta ao Comandante-Geral.
 
-§ 7o O Centro de Controle Interno e o Centro de Contratações são órgãos de apoio à direção geral, chefiados por um Oficial da ativa do Quadro de Oficiais de Estado-Maior (QOEM), com a finalidade de exercer funções técnico- administrativas e de assistência direta ao Comandante-Geral.
+§ 7o O Centro de Controle Interno e o Centro de Contratações são órgãos de apoio à direção geral, chefiados por um Oficial da ativa do Quadro de Oficiais de Estado-Maior (QOEM), com a finalidade de exercer funções técnico-administrativas e de assistência direta ao Comandante-Geral.
 
 **Art. 14.** O Subcomandante-Geral, auxiliar imediato e substituto eventual do Comandante-Geral, será exclusivamente um Coronel da ativa do Quadro de Oficiais de Estado-Maior (QOEM), nomeado pelo Chefe do Poder Executivo, com honras, prerrogativas, direitos e obrigações de Secretário Executivo de Estado.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14589"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1974/14589/14589_texto_integral.pdf"
 sha256_fonte: "1d32b65de4935bc45ba36bf0316f2ef49caf548dfadc27ae1f179ef74808e835"
-sha256_texto: "58edb665c58c886571a417a030a45196f11cf8feef7678568af880b7de01bcb2"
+sha256_texto: "4b8f01d36726347c80addea4d68c1f8536787e5046b78fe11a03a4d079960e4e"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI N° 4449 DE 23 DE DEZEMBRO DE 1974
 
-DÁ NOVA REDAÇÃO, AOS ARTIGOS 2° E 3° DA LEI N° 4131 DE 26 DE MAIO DE 1972, QUE AUTORIZA O EXECUTIVO A CELEBRAR CONVÊNIO COM O DEPARTAMENTO NACIONAL DE OBRAS DE SANEAMENTO E DÁ
+DÁ NOVA REDAÇÃO, AOS ARTIGOS 2° E 3° DA LEI N° 4131 DE 26 DE MAIO DE 1972, QUE AUTORIZA O EXECUTIVO A CELEBRAR CONVÊNIO COM O DEPARTAMENTO NACIONAL DE OBRAS DE SANEAMENTO E DÁ OUTRAS PROVIDÊNCIAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
@@ -44,6 +44,8 @@ RETIFICAÇÕES PUBLICADA NO DOM DE 27/12/1974
 LEI N° 4449 DE 23 DE DEZEMBRO DE 1974
 
 DÁ NOVA REDAÇÃO, AOS ARTIGOS 2° E 3° DA LEI N° 4131 DE 26 DE MAIO DE 1972, QUE AUTORIZA O EXECUTIVO A CELEBRAR CONVÊNIO COM O DEPARTAMENTO NACIONAL DE OBRAS DE SANEAMENTO E DÁ
+
+OUTRAS PROVIDÊNCIAS.
 
 Onde se lê: Artigo 4° - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

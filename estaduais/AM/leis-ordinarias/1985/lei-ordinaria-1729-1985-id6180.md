@@ -35,7 +35,7 @@ DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Estado do Interi
 
 **Art. 6º** - Os funcionários que se sentirem prejudicados com o enquadramento poderão recorrer no prazo de 30 (trinta) dias, a contar da data da publicação do ato, sendo-lhes facultada a permanência nua, situação funcional anterior.
 
-**Parágrafo único** - Na hipótese de permanência do funcionário na situação anterior, o ato de enquadramento será anulado e seu cargo ficará no Quadro Suplementar, sendo extinto após a vacân-cia.
+**Parágrafo único** - Na hipótese de permanência do funcionário na situação anterior, o ato de enquadramento será anulado e seu cargo ficará no Quadro Suplementar, sendo extinto após a vacância.
 
 **Art. 7º** - Ficam extintos os atuais cargos de provimento efetivo vagos, existentes na Sede da Secretaria de Estado do Interior e Justiça e nas suas Unidades Penitenciárias, assim como a hierarquia salarial aplicada em função da Lei nº 1497, de 29 de dezembro de 1981.
 
@@ -45,7 +45,7 @@ DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Estado do Interi
 
 **Art. 10** - Os salários dos servidores celetistas ficam reajustados no valor correspondente à referencia I, da classe inicial, da série de classes, do cargo de igual denominação ao emprego que ocupam, fixado nesta Lei.
 
-**Parágrafo único** - Na hipótese da não existência de cargo de igual denominação, o reajusto dar-se-á na referência I da classe inicial da série de classes de acordo com a equivalência es-tabelecida no Anexo III.
+**Parágrafo único** - Na hipótese da não existência de cargo de igual denominação, o reajusto dar-se-á na referência I da classe inicial da série de classes de acordo com a equivalência estabelecida no Anexo III.
 
 **Art. 11** - Os encargos financeiros decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias da Secretaria de Estado do Interior e Justiça.
 

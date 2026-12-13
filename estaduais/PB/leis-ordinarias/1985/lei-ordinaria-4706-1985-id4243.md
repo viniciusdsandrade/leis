@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.706 , de 29 de de 19 85 maio Que reconhece de Utilidade Pública a Fundação Médica e Hospitalar de São Vi- cente do Seridó e contém outras providên - cias.
+LEI N.° 4.706 , de 29 de de 19 85 maio Que reconhece de Utilidade Pública a Fundação Médica e Hospitalar de São Vicente do Seridó e contém outras providên - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

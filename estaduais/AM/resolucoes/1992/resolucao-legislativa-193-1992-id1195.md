@@ -23,7 +23,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ES TADO DO AMAZONAS, na forma do q
 
 RESOLUÇÃO LEGISLATIVA
 
-**Art. 1º** - O vencimento dos funcionários não estáveis da Assembléia Legislativa observará a Tabela de Níveis dos funcionários estáveis, aplicando-se os va-lores da Referência A, na hipótese dos Níveis 1 a 9.
+**Art. 1º** - O vencimento dos funcionários não estáveis da Assembléia Legislativa observará a Tabela de Níveis dos funcionários estáveis, aplicando-se os valores da Referência A, na hipótese dos Níveis 1 a 9.
 
 **Art. 2º** - As despesas decorrentes da execução desta Resolução Legislativa correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
 

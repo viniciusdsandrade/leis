@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.497, de 19 de março de 2008
 
-Certifi co . para os devidos fins. que esta
+Certifico . para os devidos fins. que esta
 
 LEI foi publicada nO ~OE. neste Data ~ Q~ ~i:;;? O Gerên cia Exocutiva ele RroiFtTO de Atos e I r ... ·r '..,,..· ", ':' .iVl\ '-I • '\" emado!'
 

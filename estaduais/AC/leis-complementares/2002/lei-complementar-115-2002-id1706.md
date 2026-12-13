@@ -73,7 +73,7 @@ baixado_em: 2026-10-13
 
 **I - Administração Direta**
 
-**Governadoria:**
+1\. **Governadoria:**
 
 **1.1. Órgãos Consultivos e de Assessoramento:**
 
@@ -83,11 +83,11 @@ baixado_em: 2026-10-13
 
 **c)** Gabinete Militar.
 
-**Vice-Governadoria:**
+2\. **Vice-Governadoria:**
 
 **a)** Gabinete do Vice-Governador.
 
-**Órgãos Essenciais à Administração da Justiça:**
+3\. **Órgãos Essenciais à Administração da Justiça:**
 
 **a)** Ministério Público Estadual;
 
@@ -95,7 +95,7 @@ baixado_em: 2026-10-13
 
 **c)** Defensoria Pública-Geral.
 
-**Secretarias de Estado:**
+4\. **Secretarias de Estado:**
 
 **4.1. da Área de Gestão e Segurança Institucional:**
 
@@ -351,9 +351,9 @@ Social;
 
 **c)** Corpo de Bombeiros Militar;
 
-Departamento Estadual de Trânsito – DETRAN; e
+d) Departamento Estadual de Trânsito – DETRAN; e
 
-Departamento de Administração Penitenciária – DAP.”(NR)
+e) Departamento de Administração Penitenciária – DAP.”(NR)
 
 #### CAPÍTULO IV
 

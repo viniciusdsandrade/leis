@@ -22,4 +22,4 @@ na Epígrafe, onde se lê:
 
 PORTARIA Nº 2.977, de 9 de setembro de 2026.
 
-Leia- se: PORTARIA Nº 2983, de 9 de setembro de 2026.
+Leia-se: PORTARIA Nº 2983, de 9 de setembro de 2026.

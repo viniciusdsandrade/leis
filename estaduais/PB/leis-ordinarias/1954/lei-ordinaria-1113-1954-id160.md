@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.113, de ?7 de dezembro de 19 54 Dispõe sôbre a dotação de tergos no quadra permas ou- tras providencias.
+LEI N. 1.113, de ?7 de dezembro de 19 54 Dispõe sôbre a dotação de tergos no quadra permas outras providencias.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder legislativo decreta eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam dotados, na carreira de Asses- sor Administrotivo, un (1) cargo de classe "M" e seis (6) cargos, na classe "K", na carroire de Oficial. Administretivo, dois (2) cargos na classe"J" e quatro (4) cargos na classe "I"; e na de Escriturário, quinze (15) cargos na classe IPi, todos criados pe la Lei nº 1.041, de 2 de abril de 1954.
+**Art. 18** - Ficam dotados, na carreira de Assessor Administrotivo, un (1) cargo de classe "M" e seis (6) cargos, na classe "K", na carroire de Oficial. Administretivo, dois (2) cargos na classe"J" e quatro (4) cargos na classe "I"; e na de Escriturário, quinze (15) cargos na classe IPi, todos criados pe la Lei nº 1.041, de 2 de abril de 1954.
 
 **Art. 22** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de O 53.500,00 (cinquente e três mil e quinhentos cruzeiros), paro atender às despesas decorrentes da presente lei durante o ano em curso.
 

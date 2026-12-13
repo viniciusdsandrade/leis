@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribui�
 
 **Art. 1º** Ficam obrigados todos os hospitais, clínicas, postos de saúde e afins, públicos e privados a disponibilizarem, no mínimo, uma maca, uma cadeira de rodas e um leito (quando for o caso) dimensionados para atender pessoas com obesidade, no âmbito do Estado de Alagoas.
 
-**Art. 2º** O descumprimento ao disposto nesta Lei sujeitará os hospitais, prontos- socorros, postos de atendimento ambulatorial e outras unidades de saúde privadas as seguintes penalidades, sem prejuízo de outras previstas em legislação vigente:
+**Art. 2º** O descumprimento ao disposto nesta Lei sujeitará os hospitais, prontos-socorros, postos de atendimento ambulatorial e outras unidades de saúde privadas as seguintes penalidades, sem prejuízo de outras previstas em legislação vigente:
 
 I – primeira infração: advertência;
 

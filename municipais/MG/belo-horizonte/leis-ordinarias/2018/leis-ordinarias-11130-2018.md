@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11130.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11130/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7665c8aa1d0165d7dbafda001d"
 sha256_fonte: "6c0e1669a5de91354c36a074eabe8e645880d8acd6ff536737d1e89d90f67af9"
-sha256_texto: "2472139f8cdef1539a9e8f2a10dd86f93a9e758c3ec347894f92410c5be18079"
+sha256_texto: "08ea8c105af2935476d0752273e6cb88687e4e21312a20ccb41b59987a271a19"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "64 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: as tabelas do anexo de metas fiscais e os gráficos e as fórmulas da avaliação atuarial"
 revogada: null
 ---
 
@@ -653,11 +654,15 @@ O Demonstrativo das Metas Anuais – Tabela 1.1 – estabelece a meta de Resulta
 
 Tabela 1.1
 
+[imagem não transcrita]
+
 O cálculo das projeções foi realizado considerando-se o cenário macroeconômico contido no Projeto de Lei de Diretrizes Orçamentárias para 2019 do Governo Federal, encaminhado ao Congresso em abril de 2018, cujos parâmetros encontram-se na tabela 1.2, com exceção do último parâmetro, que se trata de projeção realizada pelo Poder Executivo municipal.
 
 Tabela 1.2
 
 Variáveis Selecionadas
+
+[imagem não transcrita]
 
 A meta de resultado primário para 2019 é de déficit de R$261 milhões em valores correntes, devendo a receita primária situar-se em torno de R$10.081 milhões e a despesa primária em torno de R$10.342 milhões. Quanto à previsão do resultado nominal para 2019, estima-se um aumento da dívida consolidada líquida no valor de R$52 milhões.
 
@@ -676,6 +681,8 @@ Vale ressaltar que, a partir de 2018, está em vigor o novo ementário da receit
 Dentro desse contexto, foram feitas as projeções anuais das receitas municipais, transferências constitucionais e recursos negociados, calculadas a partir das variáveis mencionadas, conforme a tabela 1.3, para os exercícios de 2019 a 2021.
 
 Tabela 1.3
+
+[imagem não transcrita]
 
 2.1.1 – Imposto sobre Propriedade Territorial Predial e Urbana – IPTU
 
@@ -719,15 +726,15 @@ As transferências correntes são recursos recebidos de outras pessoas de direit
 
 Compõem esse grupo as seguintes receitas:
 
-FPM – projeção realizada em função da arrecadação histórica, levando em conta o nível da atividade econômica e a variação da inflação no exercício.
+• FPM – projeção realizada em função da arrecadação histórica, levando em conta o nível da atividade econômica e a variação da inflação no exercício.
 
-ICMS – imposto fortemente afetado pela atividade econômica, tendo como parâmetro para a previsão da receita o nível de crescimento econômico – PIB – e a variação da inflação no exercício.
+• ICMS – imposto fortemente afetado pela atividade econômica, tendo como parâmetro para a previsão da receita o nível de crescimento econômico – PIB – e a variação da inflação no exercício.
 
-IPVA – projeção de receita estimada em função do nível de crescimento econômico e a variação da inflação no exercício.
+• IPVA – projeção de receita estimada em função do nível de crescimento econômico e a variação da inflação no exercício.
 
-FUNDEB – previsão realizada em função da arrecadação histórica, considerando-se o comportamento da receita prevista para os impostos que compõem sua base (ICMS, IPVA, FPM, Desoneração Lei Complementar Federal nº 87, de 13 de setembro de 1996, IPI e ITR), bem como a projeção de crescimento do número de alunos matriculados no Município, nos ensinos infantil e fundamental.
+• FUNDEB – previsão realizada em função da arrecadação histórica, considerando-se o comportamento da receita prevista para os impostos que compõem sua base (ICMS, IPVA, FPM, Desoneração Lei Complementar Federal nº 87, de 13 de setembro de 1996, IPI e ITR), bem como a projeção de crescimento do número de alunos matriculados no Município, nos ensinos infantil e fundamental.
 
-Demais Transferências – As receitas de convênios foram projetadas considerando os projetos já formalizados e com previsão de formalização entre a prefeitura e outros entes, tais como governo federal e governo estadual e instituições privadas. Entre as Demais Transferências Correntes, vale destacar a receita de transferência de recursos do Sistema Único de Saúde – SUS, repasse Fundo a Fundo, para atendimentos aos programas de atenção básica, procedimentos de alta e média complexidade e outros programas financiados por repasses regulares e automáticos. Incluem-se também repasses do Fundo Nacional de Assistência Social e do Fundo Nacional do Desenvolvimento da Educação. Todas estas transferências foram projetadas considerando-se o histórico da arrecadação e os parâmetros econômicos já citados.
+• Demais Transferências – As receitas de convênios foram projetadas considerando os projetos já formalizados e com previsão de formalização entre a prefeitura e outros entes, tais como governo federal e governo estadual e instituições privadas. Entre as Demais Transferências Correntes, vale destacar a receita de transferência de recursos do Sistema Único de Saúde – SUS, repasse Fundo a Fundo, para atendimentos aos programas de atenção básica, procedimentos de alta e média complexidade e outros programas financiados por repasses regulares e automáticos. Incluem-se também repasses do Fundo Nacional de Assistência Social e do Fundo Nacional do Desenvolvimento da Educação. Todas estas transferências foram projetadas considerando-se o histórico da arrecadação e os parâmetros econômicos já citados.
 
 2.1.10 – Outras Receitas Correntes
 
@@ -748,6 +755,8 @@ As metas anuais para as despesas do Poder Executivo foram projetadas com base na
 Os valores dos grupos de despesas previstas para o triênio estão consolidados na tabela 1.4
 
 Tabela 1.4
+
+[imagem não transcrita]
 
 2.2.1 – Despesas Correntes
 
@@ -775,6 +784,8 @@ A tabela 1.5 apresenta a metodologia de cálculo dos resultados primários do Mu
 
 Tabela 1.5
 
+[imagem não transcrita]
+
 2.4 – Metodologia e Memória de Cálculo para o Resultado Nominal
 
 O Resultado Nominal tem como objetivo medir a evolução da Dívida Fiscal Líquida em um determinado período e representa a diferença entre o saldo da dívida fiscal líquida de um exercício financeiro em relação ao período anterior.
@@ -785,6 +796,8 @@ A metodologia e a memória de cálculo do Resultado Nominal têm como referênci
 
 Tabela 1.6
 
+[imagem não transcrita]
+
 I.2 – Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior
 
 Este demonstrativo visa comparar o resultado efetivamente realizado em 2017 com as metas fixadas na Lei nº 10.963, de 24 de agosto de 2016, Lei de Diretrizes Orçamentárias para 2017.
@@ -792,6 +805,8 @@ Este demonstrativo visa comparar o resultado efetivamente realizado em 2017 com 
 A tabela 2.1 demonstra essa comparação e destaca as informações referentes às receitas totais e primárias, despesas totais e primárias, resultado primário, resultado nominal e dívida pública consolidada e líquida.
 
 Tabela 2.1
+
+[imagem não transcrita]
 
 A Lei de Diretrizes Orçamentárias para 2017, em seu anexo I-2, estabeleceu que a execução da Lei Orçamentária fosse compatível com a obtenção de um superávit primário de R$117 milhões, segundo os parâmetros econômicos para 2017 de crescimento do PIB de 1,0% em 2017 e uma inflação de 6,0% ao ano para 2017, conforme projeções constantes do Projeto de Lei de Diretrizes Orçamentárias do Governo Federal.
 
@@ -813,11 +828,15 @@ A tabela 3.1 apresenta a preços correntes o comparativo das metas anuais fixada
 
 Tabela 3.1
 
+[imagem não transcrita]
+
 I.4 – Evolução do Patrimônio Líquido do Município de Belo Horizonte
 
 O demonstrativo do Patrimônio Líquido, Tabela 4.1, tem por finalidade evidenciar a evolução do patrimônio da prefeitura, compreendendo a diferença entre o ativo e o passivo no exercício financeiro, e compõe os dados de todos os órgãos da Administração Direta e Indireta e Empresas Dependentes, evidenciando o resultado consolidado e o resultado sem o regime previdenciário.
 
 Tabela 4.1
+
+[imagem não transcrita]
 
 I.5 – Origem e Aplicação dos Recursos Obtidos com a Alienação de Ativos
 
@@ -825,9 +844,11 @@ O demonstrativo a seguir – Tabela 5.1 – tem como finalidade demonstrar a rec
 
 Tabela 5.1
 
+[imagem não transcrita]
+
 I.6 – Avaliação da Situação Financeira e Atuarial do Regime Próprio de Previdência (alínea “a” do inciso IV do § 2º do art. 4º da Lei Complementar Federal nº 101/00)
 
-Introdução
+1\. Introdução
 
 O correto dimensionamento do chamado passivo atuarial é de extrema relevância para que se possa aferir a saúde atuarial de qualquer Entidade/Autarquia que administre planos de benefícios, principalmente no caso de planos de benefício definido, única opção dos Regimes Próprios de Previdência Social. Para tanto, o presente estudo tem como finalidade reavaliar atuarialmente os planos de benefícios previdenciários do Regime Próprio de Previdência Social dos Servidores Públicos do Município de Belo Horizonte (MG) – RPPS -BH –, na data base de 31 de dezembro de 2017 bem como apurar os custos, as contribuições necessárias dos servidores e do Ente Federativo, as provisões técnicas, o passivo atuarial, as projeções atuariais de despesas e receitas previdenciárias e as estatísticas referentes aos servidores do município.
 
@@ -841,19 +862,19 @@ O embasamento técnico por detrás dos cálculos realizados bem como as metodolo
 
 Por fim, informa-se que a Nota Técnica Atuarial (NTA) de referência, cadastrada junto ao Ministério da Previdência no sistema CADPREV-web, são as de números 2018.000114.1 e 2018.000114.2, devidamente enviadas e cujos respectivos Certificados já foram também assinados pelas partes envolvidas.
 
-Embasamento legal
+1.1. Embasamento legal
 
 Para o desenvolvimento da presente avaliação atuarial foram considerados todos os critérios preconizados pela legislação em vigor, bem como as instruções da Secretaria de Previdência Social para fins de preenchimento de Demonstrativo de Resultados da Avaliação Atuarial.
 
 O demonstrativo contábil das provisões matemáticas respeita as regras constantes do Anexo I da PT/MPS Nº 95, de 6 de março de 2007.
 
-**Art. 40** da CRFB
+1.1.1. Art. 40 da CRFB
 
 Aos servidores titulares de cargos efetivos da União, dos Estados, do Distrito Federal e dos Municípios, incluídas suas autarquias e fundações, é assegurado regime de previdência de caráter contributivo e solidário, mediante contribuição do respectivo ente público, dos servidores ativos e inativos e dos pensionistas, observados critérios que preservem o equilíbrio financeiro e atuarial e o disposto neste artigo.
 
 Destaca-se as regras dispostas pela Emenda Constitucional nº 20, de dezembro de 1998, pela Emenda Constitucional nº 41, de dezembro de 2003, e pela Emenda Constitucional nº 47, de julho de 2005.
 
-Lei nº 9.717, de 27 de novembro de 1998
+1.1.2. Lei nº 9.717, de 27 de novembro de 1998
 
 A Lei em epígrafe dispõe sobre regras gerais para a organização e o funcionamento dos regimes próprios de previdência social dos servidores públicos da União, dos Estados, do Distrito Federal e dos Municípios, dos militares dos Estados e do Distrito Federal e dá outras providências.
 
@@ -861,31 +882,33 @@ Estabelece a realização de avaliação atuarial inicial e em cada balanço uti
 
 Conforme disposições, as alíquotas de contribuição dos servidores ativos dos Estados, do Distrito Federal e dos Municípios para os respectivos regimes próprios de previdência social não serão inferiores às dos servidores titulares de cargos efetivos da União, devendo ainda ser observadas, no caso das contribuições sobre os proventos dos inativos e sobre as pensões, as mesmas alíquotas aplicadas às remunerações dos servidores em atividade do respectivo ente estatal.
 
-Lei nº 9.796, de 5 de maio de 1999
+1.1.3. Lei nº 9.796, de 5 de maio de 1999
 
 Dispõe sobre a compensação financeira entre o Regime Geral de Previdência Social e os regimes de previdência dos servidores da União, dos Estados, do Distrito Federal e dos Municípios, nos casos de contagem recíproca de tempo de contribuição para efeito de aposentadoria, e dá outras providências.
 
-Lei nº 10.887, de 18 de junho de 2004
+1.1.4. Lei nº 10.887, de 18 de junho de 2004
 
 Dispõe sobre a aplicação de disposições da Emenda Constitucional nº 41, de 19 de dezembro de 2003, altera dispositivos das Leis nº 9.717, de 27 de novembro de 1998, nº 8.213, de 24 de julho de 1991, nº 9.532, de 10 de dezembro de 1997, e dá outras providências.
 
-Portaria MPS nº 402, de 10 de dezembro de 2008
+1.1.5. Portaria MPS nº 402, de 10 de dezembro de 2008
 
 Disciplina os parâmetros e as diretrizes gerais para organização e funcionamento dos regimes próprios de previdência social dos servidores públicos ocupantes de cargos efetivos da União, dos Estados, do Distrito Federal e dos Municípios, em cumprimento das Leis nº 9.717, de 1998, e nº 10.887, de 2004.
 
-Portaria MPS nº 403, de 10 de dezembro de 2008
+1.1.6. Portaria MPS nº 403, de 10 de dezembro de 2008
 
 Dispõe sobre as normas aplicáveis às avaliações e reavaliações atuariais dos Regimes Próprios de Previdência Social – RPPS – da União, dos Estados, do Distrito Federal e dos Municípios, define parâmetros para a segregação da massa e dá outras providências.
 
-Resumo dos Planos de Benefícios
+2\. Resumo dos Planos de Benefícios
 
 Atualmente o Regime Próprio de Previdência Social dos Servidores Públicos do Município de Belo Horizonte – RPPS-BH – possui dois planos de benefícios denominados Plano Previdenciário e Plano Financeiro, sendo seus benefícios, plano de custeio e massa de segurados descritos a seguir:
 
-Descrição dos benefícios cobertos pelo RPPS:
+2.1. Descrição dos benefícios cobertos pelo RPPS:
 
 O RPPS-BH, garante aos seus segurados os seguintes benefícios:
 
 SEGURADOS
+
+[imagem não transcrita]
 
 Aposentadoria Por Tempo de Contribuição
 
@@ -895,31 +918,35 @@ Aposentadoria Por Invalidez
 
 DEPENDENTES
 
+[imagem não transcrita]
+
 Pensão por Morte
 
-Plano de custeio 2017
+3.
+
+3.1. Plano de custeio 2017
 
 O Plano de Custeio atual está regulado na Lei nº 10.362, de 29 de dezembro de 2011, na qual estão definidas alíquotas contributivas dos segurados e do ente federativo, sendo esta calculada sobre o salário de contribuição dos segurados ativos.
 
-Contribuições Vertidas ao RPPS em 2017
+Tabela 1. Contribuições Vertidas ao RPPS em 2017
 
 <table>   <tbody>     <tr>       <td>         <p>DESCRIÇÃO</p>       </td>       <td>         <p>PLANO PREVIDENCIÁRIO</p>       </td>       <td>         <p>PLANO FINANCEIRO</p>       </td>     </tr>     <tr>       <td>         <p>Contribuição Segurado </p>       </td>       <td>         <p>11,00%</p>       </td>       <td>         <p>11,00%</p>       </td>     </tr>     <tr>       <td>         <p>Contribuição do Ente Federativo</p>       </td>       <td>         <p>22,00%</p>       </td>       <td>         <p>22,00%</p>       </td>     </tr>   </tbody> </table>
 
-Resultado atuarial 2017
+3.2. Resultado atuarial 2017
 
 No exercido de 2017 os estudos de avaliação atuarial do RPPS-BH demonstraram um resultado atuarial conforme descrito na tabela a seguir:
 
-Ativo Financeiro e Resultado Atuarial do Exercício de 2017
+Tabela 2. Ativo Financeiro e Resultado Atuarial do Exercício de 2017
 
 <table>   <tbody>     <tr>       <td>         <p>RESULTADOS</p>       </td>       <td>         <p>PLANO PREVIDENCIÁRIO</p>         <p>2017*</p>       </td>       <td>         <p>PLANO FINANCEIRO</p>         <p>2017</p>       </td>     </tr>     <tr>       <td>         <p>Ativo Real Líquido do Plano</p>       </td>       <td>         <p>R$ 533.801.012,09</p>       </td>       <td>         <p>R$ 23.276.566,70</p>       </td>     </tr>     <tr>       <td>         <p>Resultado Atuarial</p>       </td>       <td>         <p>R$ 32.151.676,03</p>       </td>       <td>         <p>-R$ 55.509.915.008,59</p>       </td>     </tr>   </tbody> </table>
 
-Análise da Base Cadastral
+4\. Análise da Base Cadastral
 
 Para o desenvolvimento de uma avaliação atuarial o primeiro passo é a obtenção de dados e informações confiáveis e fidedignas à realidade do RPPS.
 
 Assim, as informações referentes aos segurados titulares ativos, inativos, pensionistas e seus respectivos dependentes, para a Avaliação Atuarial, nos foram enviadas em arquivo digitais pelo RPPS-BH, com data-base em 31 de agosto de 2017 em layout solicitado pela Lumens Atuarial, os quais foram objetos de análise e testes de consistências conforme tópico a seguir.
 
-Validação dos dados
+4.1. Validação dos dados
 
 Os arquivos contemplando a base cadastral nos foram encaminhados ao longo do período de fevereiro de 2018 a março de 2018. Foram realizados testes de consistência que indicaram a necessidade de adequações anteriormente à realização dos estudos técnicos. Novas versões nos foram encaminhadas sendo a última considerada razoável para o início da Avaliação Atuarial.
 
@@ -935,7 +962,7 @@ Quanto aos inativos, foram informados os tipos das aposentadorias de cada um dos
 
 No que se refere aos dados dos dependentes tanto dos servidores ativos como dos aposentados, tais informações vieram completas e consistentes, não carecendo retificações por parte do RPPS.
 
-Recomendações
+4.2. Recomendações
 
 Quanto à questão das informações relativas ao Tempo de Serviço Anterior à Prefeitura, recomenda-se seja realizado um recadastramento a fim de obter tais informações dos servidores ativos, ou, no caso deste recadastramento já ter sido realizado, recomenda-se que as informações colhidas sejam transformadas em dados que possam compor as planilhas para envio à consultoria atuarial contratada, para utilização nas avaliações atuariais seguintes. Desta forma, a estimativa de idade de atingimento das elegibilidades completas à aposentadoria será mais realista, gerando, consequentemente, reservas matemáticas mais bem estimadas e próximas da realidade.
 
@@ -947,39 +974,43 @@ Destaca-se também a necessidade do recadastramento periódico para que se mante
 
 Vale ressaltar também que a Portaria nº 403, de 10 de dezembro de 2008, estabelece limites quanto às estimativas do Valor da Compensação Previdenciária a Receber quando a Base de Dados apresentar inconsistências ou estiver incompleta.
 
-Resumo Estatístico
+5\. Resumo Estatístico
 
 O RPPS-BH possui atualmente um contingente de 50.684 segurados, divididos entre ativos e inativos. Desses 40.010 são do Plano Financeiro e 10.674 do Plano Previdenciário.
 
-Estatísticas Gerais dos Segurados do Plano Previdenciário
+Tabela 3. Estatísticas Gerais dos Segurados do Plano Previdenciário
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>SITUAÇÃO DA POPULAÇÃO COBERTA</p>       </td>       <td>         <p>QUANTIDADE</p>       </td>       <td>         <p>REMUNERAÇÃO MÉDIA (R$)</p>       </td>       <td>         <p>IDADE MÉDIA</p>       </td>     </tr>     <tr>       <td>         <p>SEXO FEMININO</p>       </td>       <td>         <p>SEXO MASCULINO</p>       </td>       <td>         <p>SEXO            FEMININO</p>       </td>       <td>         <p>SEXO MASCULINO</p>       </td>       <td>         <p>SEXO FEMININO</p>       </td>       <td>         <p>SEXO MASCULINO</p>       </td>     </tr>     <tr>       <td>         <p>Ativos</p>       </td>       <td>         <p>9181</p>       </td>       <td>         <p>1472</p>       </td>       <td>         <p>R$ 2.302,68</p>       </td>       <td>         <p>R$ 3.804,32</p>       </td>       <td>         <p>39,47</p>       </td>       <td>         <p>37,64</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados por Tempo de Contribuição</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>R$ 2.230,37</p>       </td>       <td>         <p>R$ 0,00</p>       </td>       <td>         <p>58,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados por idade</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>R$ 0,00</p>       </td>       <td>         <p>R$ 0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados - Compulsória</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>R$ 0,00</p>       </td>       <td>         <p>R$ 937,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>73,00</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados por Invalidez</p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>R$ 1.061,14</p>       </td>       <td>         <p>R$ 1.088,93</p>       </td>       <td>         <p>47,00</p>       </td>       <td>         <p>53,00</p>       </td>     </tr>     <tr>       <td>         <p>Pensionistas</p>       </td>       <td>         <p>6</p>       </td>       <td>         <p>7</p>       </td>       <td>         <p>R$ 1.942,99</p>       </td>       <td>         <p>R$ 1.667,16</p>       </td>       <td>         <p>35,83</p>       </td>       <td>         <p>30,43</p>       </td>     </tr>   </tbody> </table>
 
 Grafíco 1 – Distribuição Geral da População por Status – Plano Previdenciário
 
-Estatísticas Gerais dos Segurados do Plano Financeiro
+**[imagem não transcrita]**
+
+Tabela 4. Estatísticas Gerais dos Segurados do Plano Financeiro
 
 <table>   <tbody>     <tr>       <td rowspan="2">         <p>SITUAÇÃO DA POPULAÇÃO COBERTA</p>       </td>       <td>         <p>QUANTIDADE</p>       </td>       <td>         <p>REMUNERAÇÃO MÉDIA          (R$)</p>       </td>       <td>         <p>IDADE MÉDIA</p>       </td>     </tr>     <tr>       <td>         <p>SEXO FEMININO</p>       </td>       <td>         <p>SEXO MASCULINO</p>       </td>       <td>         <p>SEXO            FEMININO</p>       </td>       <td>         <p>SEXO MASCULINO</p>       </td>       <td>         <p>SEXO FEMININO</p>       </td>       <td>         <p>SEXO MASCULINO</p>       </td>     </tr>     <tr>       <td>         <p>Ativos</p>       </td>       <td>         <p>16685</p>       </td>       <td>         <p>6268</p>       </td>       <td>         <p>R$ 4.299,60</p>       </td>       <td>         <p>R$ 4.704,32</p>       </td>       <td>         <p>48,31</p>       </td>       <td>         <p>46,13</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados por Tempo de Contribuição</p>       </td>       <td>         <p>9587</p>       </td>       <td>         <p>2373</p>       </td>       <td>         <p>R$ 4.674,58</p>       </td>       <td>         <p>R$ 5.300,60</p>       </td>       <td>         <p>64,91</p>       </td>       <td>         <p>72,43</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados por idade</p>       </td>       <td>         <p>681</p>       </td>       <td>         <p>95</p>       </td>       <td>         <p>R$ 1.888,60</p>       </td>       <td>         <p>R$ 2.882,69</p>       </td>       <td>         <p>71,28</p>       </td>       <td>         <p>75,45</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados - Compulsória</p>       </td>       <td>         <p>102</p>       </td>       <td>         <p>44</p>       </td>       <td>         <p>R$ 1.802,09</p>       </td>       <td>         <p>R$ 2.181,04</p>       </td>       <td>         <p>78,08</p>       </td>       <td>         <p>78,70</p>       </td>     </tr>     <tr>       <td>         <p>Aposentados por Invalidez</p>       </td>       <td>         <p>809</p>       </td>       <td>         <p>344</p>       </td>       <td>         <p>R$ 2.140,92</p>       </td>       <td>         <p>R$ 2.683,37</p>       </td>       <td>         <p>64,07</p>       </td>       <td>         <p>67,56</p>       </td>     </tr>     <tr>       <td>         <p>Pensionistas</p>       </td>       <td>         <p>2384</p>       </td>       <td>         <p>638</p>       </td>       <td>         <p>R$ 2.744,63</p>       </td>       <td>         <p>R$ 2.321,06</p>       </td>       <td>         <p>71,08</p>       </td>       <td>         <p>54,65</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 Gráfico 2 – Distribuição Geral da População por Status – Plano Financeiro
 
-Hipóteses/Premissas Atuariais
+**[imagem não transcrita]**
 
-Hipóteses Econômico-Financeiras
+6\. Hipóteses/Premissas Atuariais
+
+6.1. Hipóteses Econômico-Financeiras
 
 <table>   <tbody>     <tr>       <td>         <p>HIPÓTESES</p>       </td>       <td>         <p>P. PREVIDENCIÁRIO</p>       </td>       <td>         <p>P. FINANCEIRO</p>       </td>     </tr>     <tr>       <td>         <p>Taxa de juros atuariais</p>       </td>       <td>         <p>5,10%</p>       </td>       <td>         <p>0,00%</p>       </td>     </tr>     <tr>       <td>         <p>Fator de Capacidade Salarial</p>       </td>       <td>         <p>100,00%</p>       </td>       <td>         <p>100,00%</p>       </td>     </tr>     <tr>       <td>         <p>Fator de Capacidade de Benefício</p>       </td>       <td>         <p>100,00%</p>       </td>       <td>         <p>100,00%</p>       </td>     </tr>     <tr>       <td>         <p>Projeção de Crescimento Real Anual do Salário dos Ativos</p>       </td>       <td>         <p>2,50%</p>       </td>       <td>         <p>2,50%</p>       </td>     </tr>     <tr>       <td>         <p>Projeção de Crescimento Real Anual dos Benefícios dos Inativos</p>       </td>       <td>         <p>0,00%</p>       </td>       <td>         <p>0,00%</p>       </td>     </tr>     <tr>       <td>         <p>Critério para Concessão de Aposentadoria pela regra da Média (sem e com paridade)</p>       </td>       <td>         <p>92,00% / 98,00% da remuneração projetada</p>       </td>       <td>         <p>92,00% / 98,00% da remuneração projetada</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
-Hipóteses Biométricas
+6.2. Hipóteses Biométricas
 
 <table>   <tbody>     <tr>       <td>         <p>HIPÓTESES</p>       </td>       <td>         <p>P. PREVIDENCIÁRIO</p>       </td>       <td>         <p>P. FINANCEIRO</p>       </td>     </tr>     <tr>       <td>         <p>Tábua de Mortalidade de Válidos (Evento Gerador - Morte)</p>       </td>       <td>         <p>AT-2000 B MALE (“Básica”)</p>       </td>       <td>         <p>AT-2000 B MALE (“Básica”)</p>       </td>     </tr>     <tr>       <td>         <p>Tábua de Mortalidade de Válidos (Evento Gerador - Sobrevivência)</p>       </td>       <td>         <p>AT-2000 B MALE (“Básica”)</p>       </td>       <td>         <p>AT-2000 B MALE (“Básica”)</p>       </td>     </tr>     <tr>       <td>         <p>Entrada em Invalidez</p>       </td>       <td>         <p>ALVARO VINDAS</p>       </td>       <td>         <p>ALVARO VINDAS</p>       </td>     </tr>     <tr>       <td>         <p>Sobrevivência de Inválidos</p>       </td>       <td>         <p>AT-2000 B MALE (“Básica”)</p>       </td>       <td>         <p>AT-2000 B MALE (“Básica”)</p>       </td>     </tr>     <tr>       <td>         <p>Morbidez</p>       </td>       <td>         <p>-</p>       </td>       <td>         <p>-</p>       </td>     </tr>     <tr>       <td>         <p>Rotatividade</p>       </td>       <td>         <p>0,00%</p>       </td>       <td>         <p>0,00%</p>       </td>     </tr>   </tbody> </table>
 
-Hipóteses Demográficas
+6.3. Hipóteses Demográficas
 
 <table>   <tbody>     <tr>       <td>         <p>HIPÓTESES</p>       </td>       <td>         <p>P. PREVIDENCIÁRIO</p>       </td>       <td>         <p>P. FINANCEIRO</p>       </td>     </tr>     <tr>       <td>         <p>Idade de entrada no mercado de trabalho (Servidores sem informação cadastral)</p>       </td>       <td>         <p>26 anos</p>       </td>       <td>         <p>26 anos</p>       </td>     </tr>     <tr>       <td>         <p>Novos Entrados (Geração Futura)</p>       </td>       <td>         <p>1/1, observada a média de idade de ingresso como servidor efetivo dos atuais segurados ativos, sendo assumida esta idade para o ingresso no mercado de trabalho da geração futura.</p>       </td>       <td>         <p>Grupo Fechado</p>       </td>     </tr>     <tr>       <td>         <p>Composição familiar</p>       </td>       <td>         <p>Hipótese de que 90,00% dos segurados Ativos e Inativos, ao falecer, gerarão pensão vitalícia para um dependente 3 anos mais velho, se segurado do sexo feminino e 2 anos mais novo, se segurado do sexo masculino.</p>       </td>       <td>         <p>Hipótese de que 90,00% dos segurados Ativos e Inativos, ao falecer, gerarão pensão vitalícia para um dependente 2 anos mais velho, se segurado do sexo feminino e -3 anos mais novo, se segurado do sexo masculino.</p>       </td>     </tr>   </tbody> </table>
 
-Justificativas
+6.4. Justificativas
 
-Taxa de Juros
+6.4.1. Taxa de Juros
 
 A taxa de juros expressa o valor para a taxa de retorno esperada acima da inflação nas aplicações dos recursos do Plano Previdenciário, tratando-se da expectativa de rentabilidade real. Quanto maior a expectativa da taxa de juros a ser alcançada, menor será o valor atual dos benefícios futuros, pois há dessa forma, a presunção de maior retorno nas aplicações dos recursos do Plano. Conforme estabelece a Portaria MPS nº 403/2008, a taxa máxima real de juros admitida nas projeções atuariais do Plano de benefícios é de 5,10%, ou a sua equivalente mensal, devendo ser observada sua sustentabilidade no médio e longo prazo.
 
@@ -995,7 +1026,7 @@ Afora as considerações acima, rentabilidades inferiores à meta estabelecida a
 
 Quanto ao Plano Financeiro, apesar de estar estruturado em Regime Financeiro de Repartição Simples – não havendo a formação de provisões matemáticas – tendo em vista as instruções da Secretaria de Previdência Social (SPS), para uma análise de longo prazo do referido plano, foram calculados os valores presentes atuariais dos benefícios e das contribuições futuras, bem como das provisões matemáticas hipotéticas com taxa de juros de 0,00% ao ano.
 
-Crescimento Salarial
+6.4.2. Crescimento Salarial
 
 A hipótese de Crescimento Salarial refere-se à estimativa dos futuros aumentos das remunerações dos servidores do município. Pode-se dizer que, num plano estruturado na modalidade de Benefício Definido, tal qual o ora avaliado, quanto maior o crescimento real de salário esperado, maior será o custo do Plano, pois o valor do benefício tem relação direta com o valor da remuneração na data de aposentadoria.
 
@@ -1013,7 +1044,7 @@ Porém, tendo em vista que a prefeitura de Belo Horizonte (MG) projeta conceder 
 
 Desta forma, o departamento de Recursos Humanos da Prefeitura de Belo Horizonte (MG), ciente dos impactos causados pela concessão de reajustes acima do percentual adotado, deve anteriormente à referida concessão, avaliar financeira e atuarialmente os impactos que serão causados no Regime Próprio de Previdência Social.
 
-Critério para Concessão de Aposentadoria pela regra da Média (com e sem paridade)
+6.4.3. Critério para Concessão de Aposentadoria pela regra da Média (com e sem paridade)
 
 Não obstante a maioria dos benefícios de aposentadoria concedidos pelos RPPS’s até o momento da realização da presente reavaliação atuarial seja pela regra da integralidade (última remuneração), já há concessões de benefícios pela regra da média das remunerações de contribuição.
 
@@ -1023,13 +1054,13 @@ Portanto, para todos aqueles segurados cuja regra da concessão dos seus benefí
 
 Conforme já mencionado, tal percentual é muito superior à média que está sendo observada pela experiência desta empresa, o que garante alto grau de conservadorismo na adoção desta hipótese.
 
-Crescimento de Benefícios
+6.4.4. Crescimento de Benefícios
 
 A hipótese de Crescimento dos Benefícios refere-se a uma garantia real dos futuros aumentos dos benefícios concedidos aos segurados e pensionistas do município. Pode-se dizer que, num plano estruturado na modalidade de Benefício Definido, tal qual o ora avaliado, quanto maior o crescimento real dos benefícios esperado, maior será o custo do Plano, pois a evolução do valor do benefício tem relação direta com o valor das reservas matemáticas necessárias para custear tal benefício.
 
 Para a presente Avaliação Atuarial não foi utilizada a hipótese de crescimento dos benefícios, adotando-se a hipótese de que os mesmos sofrerão reajustes anuais apenas pela inflação esperada.
 
-Fator de Determinação dos Salários e dos Benefícios
+6.4.5. Fator de Determinação dos Salários e dos Benefícios
 
 A hipótese referente ao Fator de Determinação é utilizada para estimar as perdas inflacionárias decorrentes dos efeitos da inflação futura ao longo do tempo sobre as remunerações e benefícios.
 
@@ -1037,13 +1068,13 @@ Dados os referidos efeitos da inflação, ocorrem perdas do poder de compra tant
 
 Para a hipótese do Fator de Determinação dos Salários e dos Benefícios, adota-se uma projeção de inflação, a qual será determinada pela aplicação da seguinte formulação:
 
-EMBED Equation.3 , sendo EMBED Equation.3 ,
+[imagem não transcrita], sendo [imagem não transcrita],
 
 Onde,
 
-EMBED Equation.3 : Corresponde à hipótese adotada de inflação anual;
+[imagem não transcrita] : Corresponde à hipótese adotada de inflação anual;
 
-EMBED Equation.3 : Corresponde à inflação mensal calculada com base na hipótese;
+[imagem não transcrita] : Corresponde à inflação mensal calculada com base na hipótese;
 
 n: Corresponde a 12 meses.
 
@@ -1051,7 +1082,7 @@ De qualquer sorte, esta é uma hipótese que redunda em redução das reservas m
 
 Ou seja, traduzindo tal opção no resultado da fórmula, o fator de capacidade é de 100,00%.
 
-Tábuas Biométricas
+6.4.6. Tábuas Biométricas
 
 As hipóteses referentes às tábuas biométricas são utilizadas para a mensuração das ocorrências dos eventos atinentes à morte de válidos e inválidos e à entrada em invalidez. A partir das tábuas biométricas também se obtêm as expectativas de sobrevivência daqueles que se aposentam e recebem pensão.
 
@@ -1065,13 +1096,13 @@ Entrada em Invalidez: ALVARO VINDAS
 
 Mortalidade de Inválidos: AT-2000 B MALE
 
-Tábua de Morbidez
+6.4.7. Tábua de Morbidez
 
 A tábua de morbidez é utilizada para a mensuração dos compromissos relativos aos benefícios de Auxílio-Doença.
 
 A hipótese em questão não se aplica ao plano de benefícios tendo em vista que o mesmo não garante a cobertura do auxílio doença.
 
-Novos Entrados (Geração Futura)
+6.4.8. Novos Entrados (Geração Futura)
 
 Esta hipótese se refere a probabilidade de ingresso de novos servidores na prefeitura, e, por conseguinte, o ingresso de novos segurados no Instituto de Previdência, que auxiliariam no financiamento do custo do Plano.
 
@@ -1089,17 +1120,17 @@ Assim sendo, como se faz mister a adoção desta hipótese no conjunto da Avalia
 
 Tendo em vista se tratar de plano com massa fechada, dada a impossibilidade de novos ingressos, essa hipótese foi desconsiderada no cálculo dos encargos, contribuições futuras e provisões hipotéticas do Plano Financeiro.
 
-Idade de Entrada no Mercado de Trabalho
+6.4.9. Idade de Entrada no Mercado de Trabalho
 
 Tendo em vista a inexistência de dados relativos ao tempo de contribuição previdenciária anterior ao ingresso dos servidores no município de Belo Horizonte (MG), para a grande maioria dos segurados constantes da base cadastral, para a projeção da idade de aposentadoria, onde os Servidores completarão todas as condições de elegibilidade, foi adotada hipótese de 26 anos como a idade de início das atividades profissionais.
 
-Composição Familiar
+6.4.10. Composição Familiar
 
 A hipótese de composição familiar expressa a família padrão associada a cada idade dos servidores do município e segurados do Plano de Benefícios em epígrafe, de modo que, para um segurado de idade x, a sua composição familiar é composta, por exemplo, de cônjuge de idade y e filhos de idades r1, r2 e r3. Com base nessas estimativas é que serão estabelecidas as anuidades atuariais para a pensão por morte.
 
 Para a composição familiar média foram realizados estudos da população atual de segurados do plano, sendo o cônjuge de sexo feminino 2 anos mais jovem que o segurado titular, e o cônjuge do sexo masculino 3 anos mais velho que a segurada titular. Tais informações foram obtidas da base cadastral encaminhada para realização dos estudos atuariais. Por fim, adotou-se, por conservadorismo, um percentual de que 90,00% dos segurados possui dependente vitalício.
 
-Regimes Financeiros e Métodos de Financiamento
+7\. Regimes Financeiros e Métodos de Financiamento
 
 Tendo em vista que o RPPS-BH instituiu a segregação de massas por meio da Lei n° 10.362, de 30 de dezembro de 2011, todos os benefícios garantidos pelo Plano Financeiro são financiados em Regime de Repartição Simples.
 
@@ -1111,13 +1142,13 @@ Considerando a segregação de massas instituída pela Lei Complementar nº 349,
 
 Para a avaliação atuarial do Plano Previdenciário, observadas as disposições da Portaria MPS 403, de 2008, foram adotados os seguintes Regimes Financeiros e Métodos Atuariais para financiamento dos benefícios:
 
-Repartição Simples
+7.1. Repartição Simples
 
 Para o regime de repartição simples, ou regime de caixa, as receitas arrecadadas em um determinado período devem ser suficientes para pagar toda a despesa ocorrida neste mesmo período, ou seja, as despesas esperadas para um exercício devem ser financiadas no mesmo exercício. Não há formação de reservas.
 
 Não há benefícios no Plano Previdenciário que foram financiados pelo Regime Financeiro de Repartição Simples.
 
-Repartição de Capitais de Cobertura
+7.2. Repartição de Capitais de Cobertura
 
 Para o regime de repartição de capitais de cobertura as receitas arrecadadas em um determinado período devem ser suficientes para cobrir toda a despesa gerada no mesmo período até o fim de sua duração. Há formação de reservas apenas quando do fato gerador do benefício, sendo, reserva para benefícios concedidos.
 
@@ -1129,7 +1160,7 @@ Reversão em Pensão de Aposentadoria por Invalidez e
 
 Pensão por Morte (ativos).
 
-Regime de Capitalização
+7.3. Regime de Capitalização
 
 O Regime Financeiro de Capitalização possui uma estrutura técnica que consiste em determinar as contribuições necessárias e suficientes a serem arrecadadas ao longo do período laborativo do segurado para custear a sua aposentadoria ao longo da fase de percepção de renda.
 
@@ -1137,7 +1168,7 @@ Pressupõe a formação de reservas, pois as contribuições são antecipadas no
 
 Não obstante, cada método determina um nível de custeio e a velocidade com que se observará o crescimento das reservas técnicas. A seguir são apresentados alguns dos métodos atuariais que se pode adotar para financiamento do Valor Atual dos Benefícios Futuros dos segurados do plano.
 
-Método Crédito Unitário Projetado
+7.3.1. Método Crédito Unitário Projetado
 
 No método Crédito Unitário Projetado – CUP – as contribuições são crescentes ao longo da fase contributiva e a constituição da Reserva Garantidora se dá de forma mais acelerada quanto mais se aproxima da data de concessão do benefício.
 
@@ -1155,9 +1186,9 @@ Aposentadoria por Tempo de Contribuição e Idade;
 
 Reversão em Pensão de Aposentadoria Programada.
 
-Resultados Atuariais – Plano Previdenciário
+8\. Resultados Atuariais – Plano Previdenciário
 
-Ativo Real Líquido
+8.1. Ativo Real Líquido
 
 Conforme definições da Portaria MPS nº 403, de 10 de dezembro de 2008, entende-se por Ativo Real Líquido o montante representativo dos recursos já acumulados pelo RPPS, garantidores dos benefícios previdenciários.
 
@@ -1165,25 +1196,25 @@ Para desenvolvimento da presente Avaliação Atuarial nos foi informado o montan
 
 O referido patrimônio será comparado às provisões matemáticas para se apurar o resultado técnico do plano. Entende-se por provisão matemática o montante calculado atuarialmente, em determinada data, que expressa, em valor presente, o total dos recursos necessários ao pagamento dos compromissos do plano de benefícios ao longo do tempo, considerando também as contribuições futuras.
 
-Saldo de Compensação Previdenciária
+8.2. Saldo de Compensação Previdenciária
 
 Para a estimativa do saldo de Compensação Previdenciária – Comprev – deste RPPS, estão previstas a consideração tanto os valores estimados a receber como aqueles estimados a pagar para outros regimes previdenciários, sendo que tais estimativas, consequentemente, dependem da disponibilidade das informações constantes da base de dados encaminhada pela Unidade Gestora e pelo setor de Relação Humanas – RH – do Ente Federativo.
 
-Compensação Previdenciária a Receber
+8.2.1. Compensação Previdenciária a Receber
 
 Assim sendo, sob a ótica da receita do RPPS, tem-se que a estimativa da Comprev a receber é oriunda tanto dos segurados ativos que possuem tempo de contribuição vertido a outros regimes previdenciários – precipuamente ao INSS – como dos próprios inativos, cujos processos de entrada junto ao regime previdenciário de origem ou não foram iniciados ou ainda não foram deferidos.
 
 Desta feita, para o presente caso, foi estimada uma COMPREV a receber no valor total de R$243.886.576,32, sendo composta em sua integralidade pela reserva matemática de benefícios a conceder (RMBaC).
 
-Compensação Previdenciária a Pagar
+8.2.2. Compensação Previdenciária a Pagar
 
 Ao passo que a estimativa da Comprev a Receber parece ser mais próxima da realidade de ser estimada, é de conhecimento que, praticamente, todos os RPPS, possuam igualmente um passivo a título de COMPREV a pagar.
 
 Podemos discriminar tal passivo em duas frentes distintas:
 
-Processos de Comprev a pagar que já tenham sido deferidos a outros regimes previdenciários, ou seja, que atualmente o RPPS já esteja arcando com o pagamento de fluxo mensal enquanto tais benefícios subsistirem em seus respectivos regimes instituidores; e
+1\. Processos de Comprev a pagar que já tenham sido deferidos a outros regimes previdenciários, ou seja, que atualmente o RPPS já esteja arcando com o pagamento de fluxo mensal enquanto tais benefícios subsistirem em seus respectivos regimes instituidores; e
 
-Estimativa de um passivo referente a todas as pessoas que seriam passíveis de perceber, futuramente, compensação previdenciária do RPPS, por ter tido vinculação de cargo efetivo com o Ente Federativo em questão e, por conseguinte, contribuído ao RPPS em tal período. De forma resumida, consideramos que o grupo dos servidores efetivos exonerados do ente público se enquadra nestas características apontadas. Trata-se de uma estimativa mais complexa e passível de maior erro, tendo em vista que é provável que se desconheça a situação atual destas pessoas, como, por exemplo, se estão vivas, se – de fato – irão um dia se aposentar e, caso positivo, com que idade e valor de benefício, etc.
+2\. Estimativa de um passivo referente a todas as pessoas que seriam passíveis de perceber, futuramente, compensação previdenciária do RPPS, por ter tido vinculação de cargo efetivo com o Ente Federativo em questão e, por conseguinte, contribuído ao RPPS em tal período. De forma resumida, consideramos que o grupo dos servidores efetivos exonerados do ente público se enquadra nestas características apontadas. Trata-se de uma estimativa mais complexa e passível de maior erro, tendo em vista que é provável que se desconheça a situação atual destas pessoas, como, por exemplo, se estão vivas, se – de fato – irão um dia se aposentar e, caso positivo, com que idade e valor de benefício, etc.
 
 Quanto à base de dados para a execução de tais estimativas, ressalvamos que os dados encaminhados foram suficientes para que se procedessem aos cálculos da COMPREV a pagar.
 
@@ -1201,7 +1232,7 @@ Conclusivamente, temos que:
 
 Portanto, o valor do saldo final relativo à estimativa de COMPREV para a Avaliação Atuarial 2018 do RPPS-BH é positivo em R$237.416.929,13, o que quer dizer que há mais Comprev a Receber do que Comprev a Pagar.
 
-Provisões Matemáticas e Resultado Atuarial
+8.3. Provisões Matemáticas e Resultado Atuarial
 
 O Resultado Atuarial é obtido pela diferença entre o Ativo Real Líquido, que representa os recursos garantidores do plano de benefícios, e a Provisão Matemática, que se refere ao montante atualmente necessário para fazer jus aos benefícios futuros cobertos pelo Plano.
 
@@ -1222,6 +1253,8 @@ De forma comparativa aos exercícios anteriores, tem-se os seguintes resultados:
 \* Dados extraídos dos respectivos DRAA cadastrados no site do MPS.
 
 Evolução Anual: Ativo Líquido X Provisões Matemáticas
+
+**[imagem não transcrita]**
 
 O resultado apurado para a Avaliação Atuarial 2018 remontou a um superávit atuarial no valor de R$32.151.676,03, e foi apurado considerando a as alíquotas normais de contribuição de 11,00% dos Segurados e de 22,00% do Ente Federativo, bem como o Saldo de Compensação Previdenciária, todos já abordados.
 
@@ -1271,7 +1304,7 @@ Vale destacar ainda que, em relação à hipótese atuarial de novos entrados, e
 
 No entanto, vale ressalvar novamente, que os resultados da avaliação dos futuros servidores (hipótese de Novos Entrados) em nada influenciam tanto os resultados como o plano de custeio da geração atual, conforme determinado pela legislação em vigor.
 
-Plano de Custeio – Alíquotas de Equilíbrio
+8.3.1. Plano de Custeio – Alíquotas de Equilíbrio
 
 Tendo em vista os resultados apurados, considerando os regimes financeiros, métodos e hipóteses atuariais apresentados, sugere-se a manutenção do plano de custeio atual com a consequente manutenção do custo normal e manutenção do atual plano de amortização, conforme tabelas a seguir:
 
@@ -1283,17 +1316,17 @@ Em virtude de ter sido apurado um resultado superavitário para o RPPS-BH no enc
 
 Entretanto, caso seja verificada a manutenção de superávits nas avaliações subsequentes, poderá ser analisada, em conjunto com o Instituto e o Ente Federativo, a viabilidade de redução, primeiro, do Plano de Amortização, para, somente após a sua supressão, poder ser cogitada a alteração das alíquotas contributivas, desde que tal redução esteja em conformidade com as disposições legais sobre a matéria.
 
-Resultados Atuariais – Plano Financeiro
+9\. Resultados Atuariais – Plano Financeiro
 
 O Plano Financeiro possui como segurados os servidores públicos de cargo efetivo do Município de Belo Horizonte, na condição de ativos, cuja data de admissão tenha ocorrido até 29/12/2011 e todos os inativos (aposentados e pensionistas) de responsabilidade do RPPS-BH nesta mesma data, sendo fechado a novos ingressos, conforme Lei Municipal nº 10.362, de 2011.
 
 Conforme orientações da Secretaria de Previdência Social (SPS), no intuito de avaliar o plano no longo prazo, foram apurados os montantes que se deveria ter no plano hoje para, contando com as contribuições futuras, exista recursos suficientes no futuro para cobertura dos encargos. Tais valores foram apurados considerando taxa de juros de 0% ao ano.
 
-Ativo Real Líquido
+9.1. Ativo Real Líquido
 
 Para desenvolvimento da presente Avaliação Atuarial nos foi informado o montante de R$23.276.566,70 como o somatório dos recursos vinculados ao Plano Financeiro, posicionado em 31/12/2017 em conformidade com o Demonstrativo de Aplicações e Investimentos dos Recursos – DAIR – do último bimestre do ano de 2018 enviado ao MPS.
 
-Encargos, Contribuições Futuras e Aporte Complementar
+9.2. Encargos, Contribuições Futuras e Aporte Complementar
 
 Conforme mencionado, o Resultado Atuarial para o plano Financeiro é obtido pela diferença entre o Ativo Real Líquido, que representa os recursos garantidores do plano de benefícios, e o valor atual dos encargos futuros líquidos das contribuições futuras.
 
@@ -1325,17 +1358,17 @@ Relação (Receitas X Despesas): 48,54%
 
 Para que o RPPS-BH possa ter um acompanhamento da sua situação financeira, e não somente restringir as análises à questão atuarial, comparativamente, a relação entre receitas de contribuições e despesas com benefícios em 11/2016 era de 58,71%. Os benefícios consumiam 170,33% da arrecadação das contribuições da época, e havia uma falta financeira mensal de R$26.118.491,63.
 
-Plano de Custeio Atual
+9.3. Plano de Custeio Atual
 
 Tendo em vista a estruturação do Plano Financeiro, financiado em Regime de Repartição Simples, e dada a previsão de uma receita previdenciária ainda superior às despesas no exercício de 2018, sugere-se a manutenção do referido plano de custeio, nos mesmos moldes do Plano Previdenciário, conforme tabelas abaixo:
 
-Alíquota de custeio por contribuinte
+Tabela 5. Alíquota de custeio por contribuinte
 
 <table>   <tbody>     <tr>       <td>         <p>Contribuinte</p>       </td>       <td>         <p>Normal %</p>       </td>     </tr>     <tr>       <td>         <p>Ente Público</p>       </td>       <td>         <p>22,00%</p>       </td>     </tr>     <tr>       <td>         <p>Servidor Ativo</p>       </td>       <td>         <p>11,00%</p>       </td>     </tr>     <tr>       <td>         <p>Servidor Aposentado</p>       </td>       <td>         <p>11,00%</p>       </td>     </tr>     <tr>       <td>         <p>Pensionista</p>       </td>       <td>         <p>11,00%</p>       </td>     </tr>     <tr>       <td>         <p><strong>Total</strong></p>       </td>       <td>         <p><strong>33,00%</strong></p>       </td>     </tr>   </tbody> </table>
 
-Alíquota de custeio por tipo de benefício
+Tabela 6. Alíquota de custeio por tipo de benefício
 
-Benefícios Cobertos | Normal % | Aposentadoria Programada | 24,29% | Aposentadoria por Invalidez | 0,97% | Pensão por Morte de Ativo | 1,20% | Reversão em Pensão de Aposentadoria Programada | 6,28% | Reversão em Pensão de Aposentadoria por Invalidez | 0,26% | Auxílio Doença | 0,00% | Salário Maternidade | 0,00% | Auxílio Reclusão | 0,00% | Salário Família | 0,00% | Administração | 0,00% | Total | 33,00%
+<table> <tbody> <tr> <td>   <p>Benefícios Cobertos</p> </td> <td>   <p>Normal %</p> </td> </tr> <tr> <td>   <p>Aposentadoria Programada</p> </td> <td>   <p>24,29%</p> </td> </tr> <tr> <td>   <p>Aposentadoria por Invalidez</p> </td> <td>   <p>0,97%</p> </td> </tr> <tr> <td>   <p>Pensão por Morte de Ativo</p> </td> <td>   <p>1,20%</p> </td> </tr> <tr> <td>   <p>Reversão em Pensão de Aposentadoria Programada</p> </td> <td>   <p>6,28%</p> </td> </tr> <tr> <td>   <p>Reversão em Pensão de Aposentadoria por Invalidez</p> </td> <td>   <p>0,26%</p> </td> </tr> <tr> <td>   <p>Auxílio Doença</p> </td> <td>   <p>0,00%</p> </td> </tr> <tr> <td>   <p>Salário Maternidade</p> </td> <td>   <p>0,00%</p> </td> </tr> <tr> <td>   <p>Auxílio Reclusão</p> </td> <td>   <p>0,00%</p> </td> </tr> <tr> <td>   <p>Salário Família</p> </td> <td>   <p>0,00%</p> </td> </tr> <tr> <td>   <p>Administração</p> </td> <td>   <p>0,00%</p> </td> </tr> <tr> <td>   <p>Total</p> </td> <td>   <p>33,00%</p> </td> </tr> </tbody> </table>
 
 Os percentuais apresentados na primeira tabela refletem o plano de custeio vigente para o Plano Financeiro, sendo 11,00% como alíquota contributiva para o Servidor e 22,00% para o ente.
 
@@ -1345,7 +1378,7 @@ Vale destacar que, com relação ao grupo de segurados do plano financeiro, a de
 
 No entanto, após essa primeira fase de evolução das despesas, esses gastos começarão a reduzir em função dos óbitos esperados. Com isso o custo previdenciário passará a ser decrescente, reduzindo gradativamente até a completa extinção do grupo de segurados deste plano.
 
-Considerações Finais
+10\. Considerações Finais
 
 Considerando todos os aspectos abordados no presente relatório, os resultados apresentados acima foram apurados em consonância com as disposições constantes da Portaria MPS nº 403, de 10 de dezembro de 2008, que estabelece os parâmetros mínimos a serem adotados nas Avaliações e Reavaliações de Planos de Benefícios administrados por Regimes Próprios de Previdência Social.
 
@@ -1363,7 +1396,9 @@ Ressaltamos que devido à avaliação atuarial espelhar os resultados de acordo 
 
 Desta forma, julgamos sob o ponto de vista atuarial que o RPPS-BH encontra-se em condições de honrar seus compromissos previdenciários de curto, médio e longo prazos, devendo, entretanto, atentar às recomendações constantes do presente relatório de Avaliação Atuarial.
 
-Canoas (RS), 26/03/2018.
+[imagem não transcrita]Canoas (RS), 26/03/2018.
+
+[imagem não transcrita]
 
 <table>   <tbody>     <tr>       <td>         <p><strong>Guilherme Walter</strong></p>         <p>Atuário MIBA n° 2.091</p>         <p>LUMENS ATUARIAL – Consultoria e Assessoria</p>       </td>       <td>         <p><strong>Rafael Porto de Almeida</strong></p>         <p>Atuário MIBA n° 1.738</p>         <p>LUMENS ATUARIAL – Consultoria e Assessoria</p>       </td>     </tr>   </tbody> </table>
 
@@ -1395,6 +1430,8 @@ Pelo Gráfico a seguir se observa uma massa não muito jovem de segurados e que,
 
 GRÁFICO 3 – PROJEÇÕES ATUARIAIS - PREVIDENCIÁRIO
 
+[imagem não transcrita]
+
 As projeções atuariais podem também ser utilizadas pelos gestores financeiros para otimizar a alocação dos recursos do RPPS, buscando comprar os melhores títulos cujos vencimentos sejam compatíveis com o fluxo do passivo. À técnica de compatibilização de ativos e passivos previdenciários se dá o nome de ALM (Asset Liability Management). Existem diversos modelos de ALM no mercado, desde os mais simples e determinísticos, até os complexos sistemas estocásticos.
 
 ANEXO III – Projeções Atuariais – Plano Financeiro
@@ -1417,6 +1454,8 @@ Vale ressaltar ainda que se trata de cálculos considerando uma massa fechada de
 
 GRÁFICO 4 – Projeção Atuarial de Receitas e Despesas Previdenciárias
 
+[imagem não transcrita]
+
 O Gráfico acima nos apresenta o fluxo atuarial estimado de Despesas Previdenciárias, de Contribuições Normais e de Contribuições Complementares para cobertura da insuficiência financeira.
 
 Destaca-se novamente que, com relação ao grupo de segurados do plano financeiro, a despesa previdenciária evoluirá gradativamente, havendo, em determinado momento a necessidade de elevação da contribuição complementar do Ente Federativo dado que à medida que o número de participantes ativos reduzir e o de aposentados e pensionistas aumentar, o valor da arrecadação com a contribuição normal não será suficiente para arcar com as despesas correntes.
@@ -1437,43 +1476,75 @@ TABELA 7 – Distribuição Geral da População
 
 Gráfico 5 – Distribuição da População por Sexo
 
+[imagem não transcrita]
+
 Gráfico 6 – Distribuição Geral da População por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 7 – Distribuição Geral da População por Status
+
+[imagem não transcrita]
 
 2\. Estatísticas dos Servidores Ativos
 
 Gráfico 8 – Distribuição dos Segurados Ativos, por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 9 – Distribuição dos Segurados Ativos, por Sexo
+
+[imagem não transcrita]
 
 Gráfico 10 – Distribuição dos Segurados Ativos, por Estado Civil
 
+[imagem não transcrita]
+
 Gráfico 11 – Distribuição dos Segurados Ativos, por Faixa de Salário de Contribuição
+
+[imagem não transcrita]
 
 Gráfico 12 – Salário Médio dos Segurados Ativos por Idade
 
+[imagem não transcrita]
+
 Gráfico 13 – Distribuição da população de segurados ativos por tempo de espera
 
+[imagem não transcrita]
+
 Gráfico 14 – Tempo Médio de Contribuição dos Segurados Ativos
+
+[imagem não transcrita]
 
 3 – Estatísticas dos Servidores Inativos
 
 Gráfico 15 – Distribuição dos Segurados Inativos por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 16 – Distribuição dos Segurados Inativos por Sexo
+
+[imagem não transcrita]
 
 Gráfico 17 – Distribuição dos Segurados Inativos por Faixa de Benefício
 
-Gráfico 18 – Distribuição dos Segurados Inativos por Tipo de Benefício
+[imagem não transcrita]
+
+Gráfico 18 – Distribuição dos Segurados Inativos por Tipo de Benefício**[imagem não transcrita]**
 
 4 – Estatísticas dos Pensionistas
 
 Gráfico 19 – Distribuição de Pensionistas por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 20 – Distribuição de Pensionista por Sexo
 
+[imagem não transcrita]
+
 Gráfico 21 – Distribuição de Pensionista por Faixa de Benefício
+
+[imagem não transcrita]
 
 5 – Análise Comparativa
 
@@ -1501,43 +1572,77 @@ Tabela 11 – Distribuição Geral da População
 
 Gráfico 22 – Distribuição da População por Sexo
 
+[imagem não transcrita]
+
 Gráfico 23 – Distribuição Geral da População por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 24 – Distribuição Geral da População por Status
+
+[imagem não transcrita]
 
 2 – Estatísticas dos Servidores Ativos
 
 Gráfico 25 – Distribuição dos Segurados Ativos, por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 26 – Distribuição dos Segurados Ativos, por Sexo
+
+[imagem não transcrita]
 
 Gráfico 27 – Distribuição dos Segurados Ativos, por Estado Civil
 
+[imagem não transcrita]
+
 Gráfico 28 – Distribuição dos Segurados Ativos, por Faixa de Salário de Contribuição
+
+[imagem não transcrita]
 
 Gráfico 29 – Salário Médio dos Segurados Ativos por Idade
 
+[imagem não transcrita]
+
 Gráfico 30 – Distribuição da População de Segurados Ativos por Tempo de Espera
 
+[imagem não transcrita]
+
 Gráfico 31 – Tempo Médio de Contribuição dos Segurados Ativos
+
+[imagem não transcrita]
 
 3 – Estatísticas dos Servidores Inativos
 
 Gráfico 32 – Distribuição dos Segurados Inativos por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 33 – Distribuição dos Segurados Inativos por Sexo
+
+[imagem não transcrita]
 
 Gráfico 34 – Distribuição dos Segurados Inativos por Faixa de Benefício
 
+[imagem não transcrita]
+
 Gráfico 35 – Distribuição dos Segurados Inativos por Tipo de Benefício
+
+[imagem não transcrita]
 
 4 – Estatísticas dos Pensionistas
 
 Gráfico 36 – Distribuição de Pensionistas por Faixa Etária
 
+[imagem não transcrita]
+
 Gráfico 37 – Distribuição de Pensionista por Sexo
 
+[imagem não transcrita]
+
 Gráfico 38 – Distribuição de Pensionista por Faixa de Benefício
+
+[imagem não transcrita]
 
 5 – Análise Comparativa
 
@@ -1603,6 +1708,16 @@ v) Reserva para Oscilações de Riscos e Riscos Não Expirados: A Reserva de Ris
 
 w) Reserva de Benefícios a Regularizar: É a soma dos benefícios já concedidos e devidos, porém ainda não efetivamente pagos.
 
+[imagem não transcrita]
+
+[imagem não transcrita]
+
+[imagem não transcrita]
+
+[imagem não transcrita]
+
+[imagem não transcrita]
+
 I.7 – Demonstrativo da Estimativa e Compensação da Renúncia de Receita
 
 Este demonstrativo atende ao disposto no art. 4º, § 2º, inciso V, da Lei de Responsabilidade Fiscal e apresenta os benefícios fiscais concedidos, considerando que, conforme o art. 14, § 1º, da LRF, “a renúncia compreende anistia, remissão, subsídio, crédito presumido, concessão de isenção em caráter não geral, alteração de alíquota ou modificação de base de cálculo que implique redução discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento diferenciado”.
@@ -1610,6 +1725,8 @@ Este demonstrativo atende ao disposto no art. 4º, § 2º, inciso V, da Lei de R
 Estima-se que a renúncia de receita atinja o montante de R$ 59,8 milhões em 2019, compreendidas neste total as remissões, as isenções, o desconto pelo pagamento antecipado do IPTU e o incentivo à cultura.
 
 As remissões estão avaliadas em cerca de R$3,0 milhões. As isenções respondem por, aproximadamente, R$21,4 milhões anuais da renúncia fiscal. Os benefícios fiscais concedidos por meio do IPTU estão estimados em R$2,6 milhões e, por meio do ITBI, em R$6,0 milhões, e os incentivos à cultura poderão chegar a R$12,8 milhões. O desconto concedido pela antecipação do pagamento do IPTU está estimado em R$35,4 milhões, referentes tanto à antecipação total quanto a parcelas do imposto.
+
+[imagem não transcrita]
 
 I.8 – Margem de Expansão das Despesas Obrigatórias de Caráter Continuado
 
@@ -1624,6 +1741,8 @@ Seguindo interpretação do governo federal, entende-se que a efetivação deste
 Baseado no entendimento do aumento da arrecadação para fins de apuração do acréscimo das despesas obrigatórias, estima-se um aumento permanente de receita de R$208,9 milhões, sendo já parcialmente consumida no estabelecimento da meta fiscal referente à despesa, gerando uma margem líquida de expansão de R$16,8 milhões.
 
 Tabela 8.1
+
+[imagem não transcrita]
 
 I.9 – PRIORIDADES PARA 2019
 
@@ -1797,4 +1916,3 @@ Portaria MPS nº 403/2008: “Art. 17. As avaliações e reavaliações atuariai
 Portaria MPS nº 403/2008: “Art. 17. (...)
 
 **§ 3º** Deverão constar do Relatório da Avaliação Atuarial os critérios definidos pela Nota Técnica Atuarial e a separação entre os compromissos, custos e demais informações relativos aos integrantes da geração atual e das gerações futuras.”
-

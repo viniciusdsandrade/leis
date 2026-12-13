@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/36368"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36368/36368_texto_integral.pdf"
 sha256_fonte: "52a586f5ba2cfb6d0f7bfd765a3803f5c6ce5378e21a6b015a0a9711869fd1dd"
-sha256_texto: "77655f84d6fca1b3dd994cb41f54f98f7d61daf9242ffa77a4171b8a94defa62"
+sha256_texto: "a8ea2826ee469622d6aec112751afeeddf530737b6e2a39c65694ba2085064c2"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,11 +25,11 @@ DISPÕE SOBRE A UTILIZAÇÃO DE PAPEL PROVENIENTE DE FLORESTAS BEM MANEJADAS, RE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - O Poder Público Municipal bem como os órgãos da administração pública direta e indireta devem adquirir papel proveniente de ﬂorestas bem manejadas, renováveis e de fontes controladas.
+**Art. 1º** - O Poder Público Municipal bem como os órgãos da administração pública direta e indireta devem adquirir papel proveniente de florestas bem manejadas, renováveis e de fontes controladas.
 
 **§ 1º** – VETADO
 
-**§ 2º** - A aquisição de que trata o caput deste artigo obedecerá ao devido processo licitatório, quando for o caso, sendo que no edital deverá constar a exigência do certiﬁ cado, nos termos desta Lei.
+**§ 2º** - A aquisição de que trata o caput deste artigo obedecerá ao devido processo licitatório, quando for o caso, sendo que no edital deverá constar a exigência do certificado, nos termos desta Lei.
 
 **Art. 2º** - O Executivo Municipal regulamentará a presente lei, no que couber, e o Poder Legislativo por ato administrativo de sua mesa diretora.
 

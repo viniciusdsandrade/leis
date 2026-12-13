@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36447"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36447/36447_texto_integral.pdf"
 sha256_fonte: "daf4c022dc9eba5a7fd6edaba004bbcd89a92819ee021f1afd19a5dedcc618d3"
-sha256_texto: "3e0724b5c863c9f5eef659b52a74de8d9e06669de5650a5a8aa63741bff76f78"
+sha256_texto: "ed07f6c15c5d56f0b926bb107c644dadebd02f9287232c8f8bd34825e7703a3b"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.249 DE 27 DE ABRIL DE 2012 AUTORIZA O PODER EXECUTIVO MUNICIPAL A CEL
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica o Poder Executivo Municipal autorizado a celebrar convênio com o Governo do Estado de São Paulo - Secretaria de Segurança Pública, visando à execução de planejamento e emprego operacional integrados entre a Polícia Estadual e a Guarda Municipal de Campinas, além de receber cooperação técnica para instrução e treinamento de capacitação técnico-proﬁssional aos guardas municipais, preservando sua autonomia e competência.
+**Art. 1º** Fica o Poder Executivo Municipal autorizado a celebrar convênio com o Governo do Estado de São Paulo - Secretaria de Segurança Pública, visando à execução de planejamento e emprego operacional integrados entre a Polícia Estadual e a Guarda Municipal de Campinas, além de receber cooperação técnica para instrução e treinamento de capacitação técnico-profissional aos guardas municipais, preservando sua autonomia e competência.
 
 **Art. 2º** A integração do pessoal e a coordenação das atividades de que trata o art. 1º desta lei deverão pautar-se pela complementaridade das ações, de acordo com as competências institucionais das corporações.
 

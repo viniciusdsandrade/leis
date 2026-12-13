@@ -21,7 +21,7 @@ Reconhe ce de Utilidad e Pública a Associaç ão Comunit ária Benefic iente do
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Associaç ão Comunit ária Benefic iente dos Morador es do Bairro Sal- gadinho , com sede à Rua Augustin ho Justo, s/n - Bairro do Sal- gadinho , municíp io de Patos, Estado da Paraíba .
+Art. lQ - Fica reconhe cida de utilidad e pública a Associaç ão Comunit ária Benefic iente dos Morador es do Bairro Salgadinho , com sede à Rua Augustin ho Justo, s/n - Bairro do Salgadinho , municíp io de Patos, Estado da Paraíba .
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
 

@@ -130,19 +130,19 @@ Sepax 2
 
 Domo Salute Consultoria Regulatória Ltda / 26.263.959/0001-03
 
-Labmaster LUCIA Kit CRP para Amostras de Sangue Total
+Labmaster LUCIA™ Kit CRP para Amostras de Sangue Total
 
 25351.681873/2021-93 / 81464750104
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0413317251
 
-Labmaster LUCIA Analyzer
+Labmaster LUCIA™ Analyzer
 
 25351.525716/2021-07 / 81464750102
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0413179257
 
-Labmaster LUCIA Kit MxA para Amostras de Sangue Total
+Labmaster LUCIA™ Kit MxA para Amostras de Sangue Total
 
 25351.631600/2021-06 / 81464750103
 

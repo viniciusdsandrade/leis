@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL da PGM/Porto Alegre (norma/17478, 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/17478"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%2007.doc"
 sha256_fonte: "2346b3bf1ab7a3baab498fb5a0b74754d413cf9f810dda11ae5a4192f3cb0a5f"
-sha256_texto: "d66cccae6091fde593a1341801e6113fbf30441dbcf415a1ec76b9607e952ac7"
+sha256_texto: "93b7fc01b10bd80e59176e624f8d12c11b00cfec5086e48bb58ecb3c9ff3e254"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -465,7 +465,7 @@ Art. l9 [29] - Contribuinte do imposto é o prestador do serviço.
 
 **§ 2º** - Não são contribuintes os que prestam serviços em relação de emprego, os trabalhadores avulsos e os diretores e membros de conselhos consultivos ou fiscais de sociedades.
 
-**§ 3º** - Para efeitos do Imposto Sobre Serviços de Qualquer Natureza entende- se:
+**§ 3º** - Para efeitos do Imposto Sobre Serviços de Qualquer Natureza entende-se:
 
 I - por profissional autônomo, todo aquele que fornece o próprio trabalho, sem vínculo empregatício;
 
@@ -1349,7 +1349,7 @@ livros, revistas e congêneres.
 
 83 - Taxidermia.
 
-84 - Recrutamento, agenciamento, seleção, colocação e fornecimento de mão- de-obra, mesmo em caráter temporário, inclusive por empregados do prestador do serviço ou por trabalhadores avulsos por ele contratados.
+84 - Recrutamento, agenciamento, seleção, colocação e fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive por empregados do prestador do serviço ou por trabalhadores avulsos por ele contratados.
 
 85 - Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários (exceto sua impressão, reprodução ou fabricação).
 
@@ -1387,7 +1387,7 @@ TABELA I [102]
 
 TABELA PARA LANÇAMENTO DO IMPOSTO SOBRE SERVIÇOS DE QUALQUER NATUREZA, NOS TERMOS DOS PARÁGRAFOS 2º E 5º DO ARTIGO 20.
 
-|CÓDIGO | ATIVIDADE | URM | | A | Trabalho Pessoal. | | |A.1 |Profissionais: profissionais liberais com curso | | | |superior e os equiparados, por exer- | | | |cício. |5,0 | | A.2 |Diversos corretores de imóveis, corretores de | 3,0 | | |seguros, corretores de veículos, corre- tor | | | |oficial, corretores de títulos quais- quer, | | | |despachantes, comissionados, repre- sentantes | | | |comerciais autônomos, os proté- ticos, os | | | |técnicos em contabilidade e ou- tros técnicos com| | | |curso profissionalizan- | | | |te equivalente ao 2º grau, por exercício. | | | B | Sociedades Civis: Por profissional habilita- | 1,0 | | |do, sócio, empregados ou não, por mês. | | | C | Serviços de Transportes. | | |C.1 |1 - Táxi, por veículo e por mês. |0,5 | | C.2 | 2 - Táxi-lotação, por veículo por mês. | 0,5 | | C.3 | 3 - Transporte Escolar, por veículo e por mês. | 0,5 |
+|CÓDIGO | ATIVIDADE | URM | | A | Trabalho Pessoal. | | |A.1 |Profissionais: profissionais liberais com curso | | | |superior e os equiparados, por exer- | | | |cício. |5,0 | | A.2 |Diversos corretores de imóveis, corretores de | 3,0 | | |seguros, corretores de veículos, corretor | | | |oficial, corretores de títulos quaisquer, | | | |despachantes, comissionados, representantes | | | |comerciais autônomos, os protéticos, os | | | |técnicos em contabilidade e outros técnicos com| | | |curso profissionalizan- | | | |te equivalente ao 2º grau, por exercício. | | | B | Sociedades Civis: Por profissional habilita- | 1,0 | | |do, sócio, empregados ou não, por mês. | | | C | Serviços de Transportes. | | |C.1 |1 - Táxi, por veículo e por mês. |0,5 | | C.2 | 2 - Táxi-lotação, por veículo por mês. | 0,5 | | C.3 | 3 - Transporte Escolar, por veículo e por mês. | 0,5 |
 
 TAXA DE FISCALIZAÇÃO DE LOCALIZAÇÃO E FUNCIONAMENTO TFLF
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canoinhas.sc.leg.br/norma/9019"
 fonte_texto: "https://sapl.canoinhas.sc.leg.br/media/sapl/public/normajuridica/2007/9019/9019_texto_integral.pdf"
 sha256_fonte: "2b4b7f52631f034dd1fa777480a1e51b3c67aff593ff21510bd7e63a2e248dcf"
-sha256_texto: "f893181649f22424177fe8a3cf758be1242374a5c62d2b85afbc58e0ec2f2afe"
+sha256_texto: "4b85f602a06b91b9d2adb0a0a7eba16289f11e190e30ba74fbf460868b65238f"
 baixado_em: "2026-10-15"
 ---
 
@@ -39,7 +39,7 @@ II - pelo Presidente da Câmara Municipal ou a requerimento da maioria absoluta 
 
 **§4°** A sessão legislativa não será interrompida sem a deliberação sobre Projeto de Lei do Orçamento;
 
-**§5°** Além de outros casos previstos nesta Lei Orgânica, a Câmara reunir- se-a para:
+**§5°** Além de outros casos previstos nesta Lei Orgânica, a Câmara reunir-se-a para:
 
 I - inaugurar a sessão legislativa;
 

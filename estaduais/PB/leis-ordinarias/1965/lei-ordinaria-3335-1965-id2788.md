@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.335 , de 12 de de 19 65 junho Autoriza o Govêrno do Esta- do a elevar subvenção e dá outras pro - vidências.
+LEI N.° 3.335 , de 12 de de 19 65 junho Autoriza o Govêrno do Estado a elevar subvenção e dá outras pro - vidências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a elevar d e Cr$ 24.000 (vinte e quatro mil cruzeiros) para Cr$ 240. 000 (duzentos e quaren- ta mil cruzelros), anuais, a subvenção concedida à Campanha Educacional de Me nores, sediada em João Pessoa.
+**Art. 1º** - Fica o Poder Executivo autorizado a elevar d e Cr$ 24.000 (vinte e quatro mil cruzeiros) para Cr$ 240. 000 (duzentos e quarenta mil cruzelros), anuais, a subvenção concedida à Campanha Educacional de Me nores, sediada em João Pessoa.
 
-**Art. 2º** - O Govêrno do Estado fica autorizado a abrir cré- dito especial para fazer face às despesas desta Lei.
+**Art. 2º** - O Govêrno do Estado fica autorizado a abrir crédito especial para fazer face às despesas desta Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pensoa, 12 de junho de 1965; ano 779 da Proclamação da República. edis оз сене
 

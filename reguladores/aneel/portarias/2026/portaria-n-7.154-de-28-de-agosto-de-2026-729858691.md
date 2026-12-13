@@ -68,7 +68,7 @@ III- Coordenação de Relações Governamentais - CORIG:
 
 a) coordenar o relacionamento institucional da ANEEL com os Poderes Legislativo, Executivo e Judiciário, em todas as esferas federativas, ressalvadas as competências específicas da Procuradoria Federal e da AIN;
 
-b) coordenar o ﬂuxo de atendimento e de elaboração de respostas a requerimentos de informação e demandas institucionais oriundas do público governamental, articulando com as áreas técnicas a elaboração das respostas
+b) coordenar o fluxo de atendimento e de elaboração de respostas a requerimentos de informação e demandas institucionais oriundas do público governamental, articulando com as áreas técnicas a elaboração das respostas
 
 c) monitorar a tramitação de proposições legislativas que impactem o setor elétrico ou a atuação da Agência, coordenando a produção de análises e subsídios técnicos junto às unidades organizacionais; e
 

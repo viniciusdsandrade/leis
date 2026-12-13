@@ -39,7 +39,7 @@ baixado_em: 2026-10-13
 
 **§ 2º** As atividades da ANAC serão supervisionadas pela Secretaria de Estado de Planejamento e Desenvolvimento Econômico Sustentável - SEPLANDS, auxiliada por um comitê, integrado por membros desta Secretaria, da Secretaria de Estado de Extrativismo e Produção Familiar – SEPROF, Secretaria de Estado de Turismo, Secretaria de Estado de Floresta, Secretaria de Estado da Fazenda e Gestão Pública, representante das federações ligadas ao setor produtivo, Serviço de Apoio às Micro e Pequenas Empresas do Estado do Acre – SEBRAE/AC, Instituições de Crédito Oficiais, um membro da Comissão de Orçamento e Finanças do Poder Legislativo e um representante da assembléia geral da entidade, para representar os acionistas minoritários.” (NR)
 
-**Art. 2º** Acrescente- se à Lei 1.351, de 2000, artigos com a seguinte redação:
+**Art. 2º** Acrescente-se à Lei 1.351, de 2000, artigos com a seguinte redação:
 
 **“Art. 2º- A** A ANAC, por deliberação em assembléia geral, poderá participar da constituição acionária de empresas privadas de caráter estratégico, observado o seguinte:
 

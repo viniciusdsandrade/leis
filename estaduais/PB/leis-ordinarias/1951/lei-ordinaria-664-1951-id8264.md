@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Certifico, para os devidos fins, que esta
 
-LEI foi publicada no DOE 11791 Nesta Data, - GOVÊRNO DA PARAÍBA Gerencia Executiva de Registro de Atos: Legislação da Casa Civil do Governade LIT Nº 664, de 12 de dezembro de 1951. Gria cur: os no Departamento de Saude e da utras providenci- as.
+LEI foi publicada no DOE 11791 Nesta Data, - GOVÊRNO DA PARAÍBA Gerencia Executiva de Registro de Atos: Legislação da Casa Civil do Governade LIT Nº 664, de 12 de dezembro de 1951. Gria cur: os no Departamento de Saude e da utras providencias.
 
 O Governador do Estado da Paraiba, Faço saber que o Pode Legislativo decreta e eu sanciono a seguinte Lei:
 

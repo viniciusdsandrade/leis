@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR APARE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6476"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6476/6476_texto_integral.pdf"
 sha256_fonte: "11149842fe5b8ebc4ba5646d2e233e0c222703a1f72bbc7b5ff5b0297d816ed9"
-sha256_texto: "cba1ae1e901f72d0d40520abde8c9955c345254b02098d1c20799270c2a93825"
+sha256_texto: "073ca4071c38bc1bf4c642273e6f86e5f0cf023254cf4fc4ced499bcd2b41fc0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA DANIEL VICENTE DE OLIVEIRA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas Rua Daniel Vicente de Oliveira, as Ruas 13 do Jardim Melina e 6 do Jardim São Pedro (de Viracopos) com inicio na Rua Odilla Silveira P. de Moura e término na divisa do segundo loteamento.
+**Artigo 1º** - Ficam denominadas Rua Daniel Vicente de Oliveira, as Ruas 13 do Jardim Melina e 6 do Jardim São Pedro (de Viracopos) com inicio na Rua Odilla Silveira P. de Moura e término na divisa do segundo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995.
 

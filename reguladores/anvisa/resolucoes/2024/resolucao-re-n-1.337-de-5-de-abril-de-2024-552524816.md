@@ -157,7 +157,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.817359/2023-64 / 302271053</p>
   <p class="dou-paragraph" >30020 - REG. SANEANTES - Registro de produtos saneantes / 0330621246</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >STEROPTIMAL - Desinfetante de Nível Intermediário</p>
   <p class="dou-paragraph" >25351.226759/2023-66 / 346280058</p>
   <p class="dou-paragraph" >390 - REG. SANEANTES - Mudança de Nome de Produto / 1153548232</p>

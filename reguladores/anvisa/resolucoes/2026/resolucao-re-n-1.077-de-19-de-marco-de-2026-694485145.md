@@ -208,7 +208,7 @@ Tubo BD Vacutainer® Fluoreto de Sódio com Oxalato de Potássio
 
 80197 - IVD - Notificação de produto Classe I / 0127030263
 
-Família BD Multi-Check Control
+Família BD Multi-Check™ Control
 
 25351.020708/2026-75 / 10033430901
 
@@ -1198,7 +1198,7 @@ Transbond Plus Self Etching Primer
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0220070261
 
-Clarity Ultra SL
+Clarity™ Ultra SL
 
 25351.046587/2026-91 / 83255939048
 
@@ -1228,19 +1228,19 @@ Bracket cerâmico Gemini Clear
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0236224263
 
-Instrumento para remoção do bracket Clarity Ultra SL
+Instrumento para remoção do bracket Clarity™ Ultra SL
 
 25351.044642/2026-17 / 83255930010
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 0245144269
 
-Instrumento para abertura e fechamento do bracket Clarity Ultra SL
+Instrumento para abertura e fechamento do bracket Clarity™ Ultra SL
 
 25351.044656/2026-22 / 83255930011
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 0245190261
 
-Clarity Ultra SL com APC Flash Free
+Clarity™ Ultra SL com APC Flash Free
 
 25351.046584/2026-58 / 83255939046
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48428"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48428/48428_texto_integral.pdf"
 sha256_fonte: "d6efac12a3ede6b2a0b582a8f0056795dc0b354d8b0e3c84a7669416f653a7f2"
-sha256_texto: "e226def0c17367eadbc8b3b2222cf89feadf1b719f5ff83606d9975bffd1fb56"
+sha256_texto: "37932dd879c6fec2b4454ab559da35ea0e29fcc7d89095f957e7d5d6cfc17acc"
 baixado_em: "2026-10-21"
 ---
 
@@ -85,13 +85,13 @@ Sanasa, poderão ser executados os serviços de pavimentação mesmo com a inexi
 
 **Art. 8º** Após a conclusão integral das obras, a empresa pavimentadora solicitará ao Município a expedição do Termo de Verificação e Recebimento de Obras - TVRO.
 
-**§ 1º** O Município, através do fiscal responsável, deverá vistoriar as obras, aceitando-as quando implantadas de acordo com suas determinações ou rejeitando-as quando em desacordo com as especifi cações técnicas.
+**§ 1º** O Município, através do fiscal responsável, deverá vistoriar as obras, aceitando-as quando implantadas de acordo com suas determinações ou rejeitando-as quando em desacordo com as especificações técnicas.
 
 **§ 2º** As obras de infraestrutura ficarão sob a responsabilidade da empresa pavimentadora e dos proprietários, pelos defeitos, danos e avarias, durante os prazos fixados nas normas de regência, contados da data em que o Município expedir o TVRO.
 
 **§ 3º** Havendo desconformidade entre o projeto aprovado e sua execução, a empresa pavimentadora ficará obrigada a promover o seu refazimento, suportando os custos decorrentes, além de responder pelas perdas e danos que tenha causado ou venha a causar ao Município ou a terceiros com a readaptação imposta, sem prejuízo das demais sanções legais cabíveis.
 
-**Art. 9º** Os proprietários e a empresa pavimentadora ficarão sujeitos a multa no valor correspondente a 10% (dez por cento) do custo dos serviços executados de forma clandestina ou em desacordo com as especifi cações aprovadas.
+**Art. 9º** Os proprietários e a empresa pavimentadora ficarão sujeitos a multa no valor correspondente a 10% (dez por cento) do custo dos serviços executados de forma clandestina ou em desacordo com as especificações aprovadas.
 
 **Art. 10.** Na hipótese de recapeamento, deverão ser recuperadas todas as sinalizações horizontais anteriormente existentes.
 

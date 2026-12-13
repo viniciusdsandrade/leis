@@ -19,13 +19,13 @@ LEI Nº 1795 de 24/08/1987
 
 AUTORIZA o Poder Executivo a contratar empréstimo que menciona.
 
-**Art. 1º** - Fica o Poder Executivo Estadual autorizado a contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao De-senvolvimento Social - FAS, no valor equivalente a 426.484,96 (Quatrocentos e Vnte e Seis Mil, Quatrocentos e Oitenta e Quatro, Noventa e Seis Obri-gações do Tesouro Nacional – OTN’s), destinado à ampliação e reforma do sistema de abastecimento d’água de municípios do Estado do Amazonas.
+**Art. 1º** - Fica o Poder Executivo Estadual autorizado a contratar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social - FAS, no valor equivalente a 426.484,96 (Quatrocentos e Vnte e Seis Mil, Quatrocentos e Oitenta e Quatro, Noventa e Seis Obrigações do Tesouro Nacional – OTN’s), destinado à ampliação e reforma do sistema de abastecimento d’água de municípios do Estado do Amazonas.
 
 Parágrafo Único - A amortização e pagamento dos encargos do financiamento contratado na forma deste artigo será de exclusiva responsabilidade da Companhia de Saneamento do Amazonas – COSAMA.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a oferecer recursos provenientes do Fundo de Participação dos Estados, do Distrito Fede-ral e dos Territórios - FPE e / ou do Imposto sobre Circulação de Mercadorias - ICM, como garantia à operação de crédito que venha a ser contratada nos termos das disposições do artigo anterior.
+**Art. 2º** - Fica o Poder Executivo autorizado a oferecer recursos provenientes do Fundo de Participação dos Estados, do Distrito Federal e dos Territórios - FPE e / ou do Imposto sobre Circulação de Mercadorias - ICM, como garantia à operação de crédito que venha a ser contratada nos termos das disposições do artigo anterior.
 
-**Art. 3º** - O Poder Executivo fica autorizado a abrir, quan-do se fizer oportuno, crédito especial para utilização dos recursos contratados na forma desta Lei, com fundamento no inciso IV, do § 1º, do artigo 43, da Lei Federal n° 4.320, de 17 de março de 1 964.
+**Art. 3º** - O Poder Executivo fica autorizado a abrir, quando se fizer oportuno, crédito especial para utilização dos recursos contratados na forma desta Lei, com fundamento no inciso IV, do § 1º, do artigo 43, da Lei Federal n° 4.320, de 17 de março de 1 964.
 
 **Art. 4º** - Os orçamentos do Estado dos exercícios subseqüentes conterão as dotações necessárias à Legislação das obrigações decorrentes desta Lei.
 

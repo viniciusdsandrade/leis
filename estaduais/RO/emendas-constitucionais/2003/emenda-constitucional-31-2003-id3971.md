@@ -25,7 +25,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do
 
 "Art. 28 .
 
-II - de forma preparatória, no início da legislatura, a partir de primeiro de fevereiro, para posse dos seus membros e eleição da Mesa Diretora Para a terceira sessão legislativa de cada legislatura, far- se-á a eleição da Mesa Diretora em qualquer dos períodos das sessões legislativas anteriores, e sua posse dar-se-á ao primeiro dia do mês de fevereiro, em sessão especialmente convocada, observados os demais dispositivos constitucionais."
+II - de forma preparatória, no início da legislatura, a partir de primeiro de fevereiro, para posse dos seus membros e eleição da Mesa Diretora Para a terceira sessão legislativa de cada legislatura, far-se-á a eleição da Mesa Diretora em qualquer dos períodos das sessões legislativas anteriores, e sua posse dar-se-á ao primeiro dia do mês de fevereiro, em sessão especialmente convocada, observados os demais dispositivos constitucionais."
 
 Art. ~ Esta Emenda Constitucional entra em vi e sua promulgação.
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 30 Creação dos impostos de vendas mercantis e de combustiveis para motores de explosão. A Assembléa Legislativa do Estado decreta e eu sancciono a Lei seguinte:
 
-**Art. 1°** — E creado de accôrdo com o art. 4º, n.° G, letra e, da, Cons- tituição Estadual, o imposto de cinco mil réis (5$000) por conto ou fracção de conto de réis, sobre vendas e consignações effectuadas por commerclantes e productores, inclusive os industriaes, ficando isenta a, primeira operação do pequeno productor. - O imposto de que trata este arligo será cobrado da se- guinte fórma: 18500 Até 2506000, inclusive De mais de 250$000 a sonicon 3$000 De mais de 500$000 a 7508000 De mais de 750$000 a 1:000$000. Dahi por diante 5$000 por 1:000$000 cu fracção de conto Isenção mas São coniderados pequenos productores para o effeito de
+**Art. 1°** — E creado de accôrdo com o art. 4º, n.° G, letra e, da, Constituição Estadual, o imposto de cinco mil réis (5$000) por conto ou fracção de conto de réis, sobre vendas e consignações effectuadas por commerclantes e productores, inclusive os industriaes, ficando isenta a, primeira operação do pequeno productor. - O imposto de que trata este arligo será cobrado da seguinte fórma: 18500 Até 2506000, inclusive De mais de 250$000 a sonicon 3$000 De mais de 500$000 a 7508000 De mais de 750$000 a 1:000$000. Dahi por diante 5$000 por 1:000$000 cu fracção de conto Isenção mas São coniderados pequenos productores para o effeito de
 
-a) Qs lavradores e criadores que sómente ulilizarem nas suas indus- trias a sua propria, producção, desde que esta não exceda do valor de cinco contos de réis (5:000$000) annuaes.
+a) Qs lavradores e criadores que sómente ulilizarem nas suas industrias a sua propria, producção, desde que esta não exceda do valor de cinco contos de réis (5:000$000) annuaes.
 
-b) Os artistas, os vendedores a domicilio ou nas feiras de hortaliças, legumes, cereses, fructas, leite, ovos, aves, peixe, carvão e outros artigos se- melhantes, salvo quando estabelecidos com casa de negocio de lacs generos:
+b) Os artistas, os vendedores a domicilio ou nas feiras de hortaliças, legumes, cereses, fructas, leite, ovos, aves, peixe, carvão e outros artigos semelhantes, salvo quando estabelecidos com casa de negocio de lacs generos:
 
 **Art. 2.º** - O imposto acima referido, Incidirá sobre as operações à nista e a credito, podendo ser adoptado para a sua cobrança e fiscalização c regulamento que baixou com o decreto federal sob n.° 22.060 de 9 de novembro
 

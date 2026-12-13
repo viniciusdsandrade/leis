@@ -21,11 +21,11 @@ LEI N° 273, DE 15 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a abrir o cred
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a in cluir no plano de obras do atual exercício a construção de um prédio destinado ao Grupo Escolar do bairro do Prado, da cida- de de Patos•
+**Art. 18** - Fica o Poder Executivo autorizado a in cluir no plano de obras do atual exercício a construção de um prédio destinado ao Grupo Escolar do bairro do Prado, da cidade de Patos•
 
-Parágrafo Único - O prédio mencionado sera edifi cado em terreno a ser doado pela Prefeitura Municipal de Patoso
+Parágrafo Único - O prédio mencionado sera edificado em terreno a ser doado pela Prefeitura Municipal de Patoso
 
-**Art. 28** - Para ocorrer à despesa decorrente da referida construção, concede-se ao Govêrno do Estado a autori- zação para abrir, no presente exercício, o crédito especial de @$ 200.000,00 ( Duzentos m11 cruzeiros ).
+**Art. 28** - Para ocorrer à despesa decorrente da referida construção, concede-se ao Govêrno do Estado a autorização para abrir, no presente exercício, o crédito especial de @$ 200.000,00 ( Duzentos m11 cruzeiros ).
 
 **Art. 38** - O disposto nesta Lei será transferido automaticamente para o exercício seguinte, caso o Govérno de Estado nao o execute no ano em curso.
 

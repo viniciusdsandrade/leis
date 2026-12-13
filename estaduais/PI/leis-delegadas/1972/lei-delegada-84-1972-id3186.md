@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADODO PLALY
 
-Lei n. 84 de 31 deentuto de 1972 Reorganiza a Casa Militar, denomi- nando-a Gabinete Militar do Governador e da outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, Lei n° 2888, de 22 de juñho de 1968 e Resolu- ção n° 114, de 21 de março de 1972, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I Gabinete Militar
+Lei n. 84 de 31 deentuto de 1972 Reorganiza a Casa Militar, denominando-a Gabinete Militar do Governador e da outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, Lei n° 2888, de 22 de juñho de 1968 e Resolução n° 114, de 21 de março de 1972, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I Gabinete Militar
 
 ##### Seção I Das Finalidades e Competências
 
@@ -33,13 +33,13 @@ III - efetuar contactos de natureza militar;
 
 IV - zelar pela segurança pessoal do Governador, de seus familiares e, quando fôr o caso, de Chefes de Estado ou outras autoridades convidadas ' pelo Governador;
 
-V - manter a segurança dos palácios e de outros locais onde se en- contre o Governador;
+V - manter a segurança dos palácios e de outros locais onde se encontre o Governador;
 
 VI - dirigir os Serviços de Segurança, transportes e comunicações ' dos palácios governamentais; • VII - colaborar na manutenção da disciplina do pessoal dos palácios governamentais; WIII - estabelecer os contatos do Governador do Estado com as autori-
 
 dades. militares.
 
-IX - manter o Governador do Estado informado sobre os principais assuntos de inter esse militar e de segurança pública em estreita cola- boração com a Secretaria de Justiça e Segurança Pública;
+IX - manter o Governador do Estado informado sobre os principais assuntos de inter esse militar e de segurança pública em estreita colaboração com a Secretaria de Justiça e Segurança Pública;
 
 X - desempenhar-se da representação militar do Governador do Es dado;
 
@@ -75,15 +75,15 @@ XI - Protocolo Capitulo II Da Competência dos Orgãos
 
 **Art. 4º** - A Chefia do Gabinete Militar compete:
 
-I - superinternder, dirigir, coordenar, orientar e controlar to- das as atividades atinentes ao Gabinete Militar, de modo a assegurar na' esfera de sua competência, eficiente assistência ao Governador do Estado;
+I - superinternder, dirigir, coordenar, orientar e controlar todas as atividades atinentes ao Gabinete Militar, de modo a assegurar na' esfera de sua competência, eficiente assistência ao Governador do Estado;
 
-II - estudar problemas e papéis relacionados com interesses mili- tares e/ou de segurança pública;
+II - estudar problemas e papéis relacionados com interesses militares e/ou de segurança pública;
 
-III - exercer atividades de representação social e política do Go- vernador em áreas específicas, mediante determinação do Chefe do Executi vo.
+III - exercer atividades de representação social e política do Governador em áreas específicas, mediante determinação do Chefe do Executi vo.
 
 dades. militares.
 
-IX - manter o Governador do Estado informado sobre os principais assuntos de inter esse militar e de segurança pública em estreita cola- boração com a Secretaria de Justiça e Segurança Pública;
+IX - manter o Governador do Estado informado sobre os principais assuntos de inter esse militar e de segurança pública em estreita colaboração com a Secretaria de Justiça e Segurança Pública;
 
 X - desempenhar-se da representação militar do Governador do Es dado;
 
@@ -121,15 +121,15 @@ XI - Protocolo Capitulo II Da Competência dos Órgãos
 
 **Art. 4°** - A Chefia do Gabinete Militar compete:
 
-I - superinternder, dirigir, coordenar, orientar e controlar to- das as atividades atinentes ao Gabinete Militar, de modo a assegurar na' esfera de sua competência, eficiente assistência ao Governador do Estado;
+I - superinternder, dirigir, coordenar, orientar e controlar todas as atividades atinentes ao Gabinete Militar, de modo a assegurar na' esfera de sua competência, eficiente assistência ao Governador do Estado;
 
-II - estudar problemas e papéis relacionados com interesses mili- tares e/ou de segurança pública;
+II - estudar problemas e papéis relacionados com interesses militares e/ou de segurança pública;
 
-III - exercer atividades de representaçao social e política do Go- vernador em áreas específicas, mediante determinação do Chefe do Executi vo.
+III - exercer atividades de representaçao social e política do Governador em áreas específicas, mediante determinação do Chefe do Executi vo.
 
 dades. militares.
 
-IX - manter o Governador do Estado informado sobre os principais assuntos de inter esse militar e de segurança pública em estreita cola- boração com a Secretaria de Justiça e Segurança Pública;
+IX - manter o Governador do Estado informado sobre os principais assuntos de inter esse militar e de segurança pública em estreita colaboração com a Secretaria de Justiça e Segurança Pública;
 
 X - desempenhar-se da representação militar do Governador do Es dado;
 
@@ -167,11 +167,11 @@ XI - Protocolo Capitulo II Da Competência dos Órgãos
 
 **Art. 4°** - À Chefia do Gabinete Militar compete:
 
-I - superinternder, dirigir, coordenar, orientar e controlar to- das as atividades atinentes ao Gabinete Militar, de modo a assegurar na' esfera de sua competência, eficiente assistência ao Governador do Estado;
+I - superinternder, dirigir, coordenar, orientar e controlar todas as atividades atinentes ao Gabinete Militar, de modo a assegurar na' esfera de sua competência, eficiente assistência ao Governador do Estado;
 
-II - estudar problemas e papéis relacionados com interesses mili- tares e/ou de segurança pública;
+II - estudar problemas e papéis relacionados com interesses militares e/ou de segurança pública;
 
-III - exercer atividades de representaçao social e política do Go- vernador em áreas específicas, mediante determinação do Chefe do Executi vo.
+III - exercer atividades de representaçao social e política do Governador em áreas específicas, mediante determinação do Chefe do Executi vo.
 
 ##### Seção II Da Divisão de Segurança
 
@@ -199,7 +199,7 @@ III - serviços de luz e força dos Palácios.
 
 ##### Seção IV Da Ajudância de Ordens
 
-**Art. 7º** - A Ajudância de Ordens compete asistir o Governador do Estado em todos os assuntos de serviços de natureza pessoal que lhes fo- ram determinados.
+**Art. 7º** - A Ajudância de Ordens compete asistir o Governador do Estado em todos os assuntos de serviços de natureza pessoal que lhes foram determinados.
 
 ##### Seção V Do Serviço de Administração Geral
 
@@ -207,13 +207,13 @@ III - serviços de luz e força dos Palácios.
 
 ##### Seção VI Mordomia
 
-**Art. 9°** - A Mordomia tem por finalidade desempenhar-se da admi- nistração, conservação e manutençaã dos Palácios Governamentais, compe - tindo-lhe:
+**Art. 9°** - A Mordomia tem por finalidade desempenhar-se da administração, conservação e manutençaã dos Palácios Governamentais, compe - tindo-lhe:
 
 I - inventariar e conservar todo o mobiliário e outros bens dos Pálácios;
 
 II - executar tarefas de limpeza e conservação dos Palácios e Jar dins;
 
-III - executar os serviços de copa e cozinha dos Palácios Governa- mentais;
+III - executar os serviços de copa e cozinha dos Palácios Governamentais;
 
 IV - promover o suprimento de material necessário ao perfeito fun cionamento dos Palácios Governamentais, na area de sua competência;
 
@@ -249,7 +249,7 @@ IV - exercer outras competências necessárias ao cumprimento de suas finalidade
 
 **Parágrafo único** - O oficial mais antigo, de acordo com a hierar quia militar, exercerá a função de Chefe.
 
-**Art. 14** - Os cargos de Chefe do Serviço de Administração Geral! Mordomo, Chefe da Assessoria de Programação e Orçamento e Secretária de Gabinete, poderão ser preenchidos por pessoal civil que perceberá venci- mento de acordo com o quadro anexo à presente Lei Delegada.
+**Art. 14** - Os cargos de Chefe do Serviço de Administração Geral! Mordomo, Chefe da Assessoria de Programação e Orçamento e Secretária de Gabinete, poderão ser preenchidos por pessoal civil que perceberá vencimento de acordo com o quadro anexo à presente Lei Delegada.
 
 QUADRO DE CARGOS EM COMISSÃO DA CASA MILITAR DISCRIMINAÇÃO QUANTIDADE SIMBOLO Mordomo 2C Chefe do SAG
 
@@ -275,7 +275,7 @@ Oficiais Subalternos
 
 **Art. 18** - Ficam extintos os Cargos em Comissão do órgão reorganiza do, não constantes do anexo referido no artigo anterior.
 
-**Art. 19** - Para efeito de Gratificação de Representação do Pessoal Militar que presta serviços junto aos Palácios Governamentais, será baixa- do decreto do Poder Executivo regulando a matéria, tendo em vista os novos cargos criados.
+**Art. 19** - Para efeito de Gratificação de Representação do Pessoal Militar que presta serviços junto aos Palácios Governamentais, será baixado decreto do Poder Executivo regulando a matéria, tendo em vista os novos cargos criados.
 
 **Art. 20** - Ficam criados as seguintes Unidades Orçamentárias:
 

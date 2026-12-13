@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145371
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145371/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145371"
-sha256_texto: "1345d0ad182ee508370e7c24d576c33a5430d78cbd10e537d4f2bb1503a45ff2"
+sha256_texto: "b183d7e745580f2461dc08deac5bb1908b5f5727c65735de65cbd1089521c8ec"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 125, de 28 de julho de 2025
@@ -125,9 +125,9 @@ IX – de dividendos e lucros pagos ao sócio, ostensivo ou participante, pessoa
 
 VII - relativamente aos rendimentos isentos e aos não tributáveis:
 
-d) os valores de lucros e dividendos efetivamente pagos ou creditados no ano- calendário, observado o limite estabelecido no inciso VIII do caput do art. 10;
+d) os valores de lucros e dividendos efetivamente pagos ou creditados no ano-calendário, observado o limite estabelecido no inciso VIII do caput do art. 10;
 
-**Art. 27.** Para a apresentação da Dirf, deve ser considerado, a partir do ano- calendário de 2020, o valor pago durante o respectivo ano-calendário igual ou superior a R$ 28.559,70 (vinte e oito mil, quinhentos e cinquenta e nove reais e setenta centavos).
+**Art. 27.** Para a apresentação da Dirf, deve ser considerado, a partir do ano-calendário de 2020, o valor pago durante o respectivo ano-calendário igual ou superior a R$ 28.559,70 (vinte e oito mil, quinhentos e cinquenta e nove reais e setenta centavos).
 
 9. Percebe-se que a legislação expressamente impõe a obrigação de entrega da EFD- Reinf às pessoas físicas e jurídicas residentes e domiciliadas no País que efetuarem pagamento, crédito, entrega, emprego ou remessa a pessoa física ou jurídica residente ou domiciliada no exterior, de valores referentes a lucros e dividendos distribuídos, ainda que não tenha havido retenção do imposto, conforme art. 2º, II, “c”, item 12, da IN RFB nº 1.990, de 2020. Uma vez enquadrada no referido dispositivo, a fonte pagadora deverá aplicar o art. 10, V, da IN, observado o disposto no § 6º, que remete ao limite do art. 27.
 

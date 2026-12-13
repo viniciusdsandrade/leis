@@ -39,9 +39,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Palácio do Governo do Estado de Rondônia, em 20 de maio de 2021, 133° da República.
 
-MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 11:52, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+MARCOS JOSÉ ROCHA DOS SANTOS Governador Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 11:52, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017932969 e o código CRC 028F1755.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017932969 e o código CRC 028F1755.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.187318/2021-89 SEI nº 0017932969
 

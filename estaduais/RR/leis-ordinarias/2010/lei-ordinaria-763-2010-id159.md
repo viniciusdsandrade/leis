@@ -39,7 +39,7 @@ Art 2o Poderão participar do programa "CIDADÃO SEM FOME" os consumidores finai
 
 Art 3o O alcance dos objetivos do programa "CIDADÃO SEM FOME" compreenderá as seguintes ações:
 
-I - por parte da população, a exigência de nota ou cupom fiscal para fins de troca por vale- alimentação ou para doação das mesmas às instituições credenciadas;
+I - por parte da população, a exigência de nota ou cupom fiscal para fins de troca por vale-alimentação ou para doação das mesmas às instituições credenciadas;
 
 II - por parte das instituições de educação, cultura, desportos, assistência social e saúde:
 

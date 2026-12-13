@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 3.809 , de 14 de de 19 75 novembro Reconhece de Utilidade pública a Fundação Médico-Hos- pitalar de Serraria, e da ou- tras providências.
+LEI N.º 3.809 , de 14 de de 19 75 novembro Reconhece de Utilidade pública a Fundação Médico-Hos- pitalar de Serraria, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

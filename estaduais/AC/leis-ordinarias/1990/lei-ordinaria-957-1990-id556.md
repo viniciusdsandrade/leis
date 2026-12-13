@@ -116,5 +116,3 @@ baixado_em: 2026-10-13
 | 01 | Sena Madureira | 35 |
 | 01 | Tarauacá | 35 |
 | 01 | Xapuri | 35 |
-
-SEITE \\\*Arabisch 3

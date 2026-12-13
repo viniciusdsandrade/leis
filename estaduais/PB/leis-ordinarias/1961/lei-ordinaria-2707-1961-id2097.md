@@ -21,9 +21,9 @@ Cria o Munioípio de Santa Cruz e dá outras providências.
 
 o GOVERNADOR 00 ESTADO DA P"'RAIBAI Faço saber que o Podsr Legislativo, decreta e eu sanciono a seguinte Lei:
 
-Art. lR - t oriado o Munio1pio de Santa Cruz, com eéde no distrito do mesmo nome que fioa elevado à oategoria de oidade. Parágrafo únioo - O Muniolpio de Santa Cruz, será oonstitu1do na sua totalidade pelo Território do atual distri- to, que terá os mesmos limites.
+Art. lR - t oriado o Munio1pio de Santa Cruz, com eéde no distrito do mesmo nome que fioa elevado à oategoria de oidade. Parágrafo únioo - O Muniolpio de Santa Cruz, será oonstitu1do na sua totalidade pelo Território do atual distrito, que terá os mesmos limites.
 
-Art. 2g - Enquanto não se verifioarem as eleições para Prefeito, Vice-Prefeito e Vereadores no Munio1pio, o Po- der Executivo será exercido por um 'P refeito, nomeado pelo Gov~ nador do Estado, o qual, além das atribuições deferidas em Lei, pOderá elaborar o Orçamento e expedir Deoreto.-Leis "ad-refere~
+Art. 2g - Enquanto não se verifioarem as eleições para Prefeito, Vice-Prefeito e Vereadores no Munio1pio, o Poder Executivo será exercido por um 'P refeito, nomeado pelo Gov~ nador do Estado, o qual, além das atribuições deferidas em Lei, pOderá elaborar o Orçamento e expedir Deoreto.-Leis "ad-refere~
 
 dum", da Câmara Munioipal.
 
@@ -41,6 +41,6 @@ da Legislação em vigor. -
 
 da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial necessário de ~200.000,OO(duzentos mil oru~l ros).
 
-Art. 6Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrn o do Estado da Paraíba, em João Pessoa,)'1 de dezembro de 1961; 72 Q da Proclamação da Repúbli- ca.
+Art. 6Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrn o do Estado da Paraíba, em João Pessoa,)'1 de dezembro de 1961; 72 Q da Proclamação da República.
 
 PUBU ~ f,CO NO n. O. l ..· ·i ,\ i ."l . :\ m..i!I.2 /..).tL.. "Gl i . . .:. . . . .. . . . ey . ... . . ...: !

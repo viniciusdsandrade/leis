@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146857
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146857/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146857"
-sha256_texto: "c7f9d3ed414cc54200fbaeb486a756c1a1ce1d2e5b59ea792fc51399177f17ae"
+sha256_texto: "ed36dd063c44c0bf52473a6ae6b4df2147f97627d783c01b19dce8e5cae4edc4"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98255, de 10 de setembro de 2025
@@ -40,7 +40,7 @@ mg de gadodiamida, por ml de produto. Dispositivos Legais: RGI 1, RGI 6 e RGC 1 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial
 
 FUNDAMENTOS
 

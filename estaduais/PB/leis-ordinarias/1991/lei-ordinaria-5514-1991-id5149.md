@@ -21,9 +21,9 @@ Reconhe ce de utilidad e pública a Associaç ão Comunit ária Educativ a dos A
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de utilidad e pública a Asso- ciação Comunit ária Educativ a dos Amigos de Chã de Areia e Adjacên cias - ASSECAD, com sede e foro no municíp io de Pilar, neste Estado.
+**Art. 19** - Fica reconhe cida de utilidad e pública a Associação Comunit ária Educativ a dos Amigos de Chã de Areia e Adjacên cias - ASSECAD, com sede e foro no municíp io de Pilar, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam -se as disposiç ões em contrár io.
 

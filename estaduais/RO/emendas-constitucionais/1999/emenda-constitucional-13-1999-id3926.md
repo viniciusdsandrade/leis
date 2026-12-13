@@ -19,15 +19,15 @@ EMENDA CONSTITUCIONAL N° 13
 
 Dá nova redação ao § 2° do
 
-art. 110, da Constituição Es- tadual
+art. 110, da Constituição Estadual
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do art. 38, da Constituição Esta- dual, promulga a seguinte Emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do art. 38, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
-Art. 1°- O § 2° do art. 110, da Constituição Estadual passa a vigo- rar com a seguinte redação:
+Art. 1°- O § 2° do art. 110, da Constituição Estadual passa a vigorar com a seguinte redação:
 
 "Art. 110 - . .... , , , , .
 
-**§ 2°** - O número de vereadores será fixado pela Câmara de Verea- dores de cada município para cada legislatura, em função do número de habitantes apu- rado pelo órgão federal competente até 31 de dezembro do ano anterior ao da eleição, observado o disposto nas alíneas a, b e c do ineiso IV do artigo 29, da Constituição Fede- ral" .
+**§ 2°** - O número de vereadores será fixado pela Câmara de Vereadores de cada município para cada legislatura, em função do número de habitantes apurado pelo órgão federal competente até 31 de dezembro do ano anterior ao da eleição, observado o disposto nas alíneas a, b e c do ineiso IV do artigo 29, da Constituição Federal" .
 
 **Art. 2°** - Esta Emenda à Constituição entra em vigor na data de sua publicação.
 

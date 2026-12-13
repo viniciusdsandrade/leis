@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48892"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48892/48892_texto_integral.pdf"
 sha256_fonte: "77a78800332e74717b84a7b3f5ca5e1f2a64369e93b31fb18d0b9e2be4a5f285"
-sha256_texto: "918e5fca80bce510b884f77cf6a446ca8f14deae130dcf5d024f51fb5ce86f36"
+sha256_texto: "31207b970fed45f4e052e48a8e7f9bd69a6927d3cb53709dec363dfcb92950f3"
 baixado_em: "2026-10-21"
 ---
 
@@ -201,7 +201,7 @@ III - Centros POP;
 
 IV - DAS.
 
-**Parágrafo único.** As instalações desses serviços devem ser compatíveis com as atividades ofertadas, com espaços para trabalhos em grupo e ambientes específicos para recepção e atendimento reservado das famílias e dos indivíduos, assegurada a acessibilidade às pessoas idosas e com defi ciência e observadas as normas gerais.
+**Parágrafo único.** As instalações desses serviços devem ser compatíveis com as atividades ofertadas, com espaços para trabalhos em grupo e ambientes específicos para recepção e atendimento reservado das famílias e dos indivíduos, assegurada a acessibilidade às pessoas idosas e com deficiência e observadas as normas gerais.
 
 **Art. 18.** As ofertas socioassistenciais nos serviços públicos pressupõem a constituição de equipe de referência na forma da regulamentação federal.
 
@@ -335,7 +335,7 @@ XXV - acompanhar a execução de parcerias firmadas entre o Município e as orga
 
 XXVI - normatizar, em âmbito local, o financiamento integral dos serviços, programas, projetos e benefícios de assistência social ofertados pelas organizações da sociedade civil vinculadas ao Sistema Único de Assistência Social - Suas, conforme § 3º do art. 6º-B da Lei Federal nº 8.742, de 1993, e sua regulamentação em âmbito federal, ressalvada a hipótese prevista pelo § 1º do art. 35 da Lei Federal nº 13.019, de 31 de julho de 2014;
 
-XXVII - aferir os padrões de qualidade de atendimento a partir dos indicadores definidos para a qualificação dos serviços e benefícios em consonância com as normas gerais; XXVIII - encaminhar para apreciação do Conselho Municipal de Assistência Social os relatórios trimestrais e anuais de atividades e de execução físico-fi nanceira a título de prestação de contas;
+XXVII - aferir os padrões de qualidade de atendimento a partir dos indicadores definidos para a qualificação dos serviços e benefícios em consonância com as normas gerais; XXVIII - encaminhar para apreciação do Conselho Municipal de Assistência Social os relatórios trimestrais e anuais de atividades e de execução físico-financeira a título de prestação de contas;
 
 XXIX - compor as instâncias de pactuação e negociação do Sistema Único de Assistência Social - Suas;
 
@@ -479,7 +479,7 @@ IX - desvinculação de comprovações complexas e vexatórias de pobreza, que e
 
 **Art. 36.** Os programas de assistência social compreendem ações integradas e complementares com objetivos, tempo e área de abrangência definidos para qualificar, incentivar e melhorar os benefícios e os serviços assistenciais.
 
-**§ 1º** Os programas serão definidos pelo Conselho Municipal de Assistência Social, obedecidas a Lei Federal nº 8.742, de 1993, e as demais normas gerais do Sistema Único de Assistência Social - Suas, com prioridade para a inserção profi ssional e social.
+**§ 1º** Os programas serão definidos pelo Conselho Municipal de Assistência Social, obedecidas a Lei Federal nº 8.742, de 1993, e as demais normas gerais do Sistema Único de Assistência Social - Suas, com prioridade para a inserção profissional e social.
 
 **§ 2º** Os programas voltados para o idoso e a integração da pessoa com deficiência serão devidamente articulados com o benefício de prestação continuada estabelecido no art. 20 da Lei Federal nº 8.742, de 1993.
 
@@ -489,7 +489,7 @@ IX - desvinculação de comprovações complexas e vexatórias de pobreza, que e
 
 ##### Seção III Da Relação com as Organizações da Sociedade Civil
 
-**Art. 38.** São organizações da sociedade civil vinculadas ao Sistema Único de Assistência Social - Suas aquelas sem fi ns lucrativos que, isolada ou cumulativamente, prestam atendimento e assessoramento aos beneficiários abrangidos pela Lei Federal nº 8.742, de 1993, bem como as que atuam na defesa e garantia de direitos.
+**Art. 38.** São organizações da sociedade civil vinculadas ao Sistema Único de Assistência Social - Suas aquelas sem fins lucrativos que, isolada ou cumulativamente, prestam atendimento e assessoramento aos beneficiários abrangidos pela Lei Federal nº 8.742, de 1993, bem como as que atuam na defesa e garantia de direitos.
 
 **Art. 39.** As organizações da sociedade civil vinculadas ao Suas e os serviços, programas, projetos e benefícios socioassistenciais deverão ser inscritos no Conselho Municipal de Assistência Social para que obtenham a autorização de funcionamento no âmbito da Política Municipal de Assistência Social e para que possam firmar parcerias com o Poder Público, observados os parâmetros nacionais de inscrição definidos pelo Conselho Nacional de Assistência Social.
 
@@ -505,7 +505,7 @@ IX - desvinculação de comprovações complexas e vexatórias de pobreza, que e
 
 **Art. 42.** Cabe ao órgão gestor da assistência social, responsável pela utilização dos recursos do Fundo Municipal de Assistência Social, o controle e o acompanhamento dos serviços, programas, projetos e benefícios socioassistenciais, por meio do Conselho Municipal de Assistência Social e de outros órgãos de controle, independentemente de ações do órgão repassador dos recursos.
 
-**Parágrafo único.** Os entes transferidores poderão requisitar informações referentes à aplicação dos recursos oriundos do seu fundo de assistência social, para fi ns de análise e acompanhamento de sua boa e regular utilização.
+**Parágrafo único.** Os entes transferidores poderão requisitar informações referentes à aplicação dos recursos oriundos do seu fundo de assistência social, para fins de análise e acompanhamento de sua boa e regular utilização.
 
 #### CAPÍTULO XII DAS DISPOSIÇÕES FINAIS
 

@@ -31,11 +31,11 @@ ria de cidade.
 
 tituido pelo território do antigo distrito, tem 08 seguintes
 
-limites: AO NORTE; oom o munioipio de Jo;o Peseoa (di8- trito de Conde), começa na passagem da estrada de rodagem JQ ao Pessoa-Recife, no rio Acaia; segue por um a1inhamento re- to à nascente do tributário da margem direita do rio Graú, à leste da casa da propriedade Massapê; segue pel o referido td butário, até sua afluênoia à margem direita do rio Graú; o o~ tinua pelo tal.vergue dêste rio, à jusante, até sua foz, no Ooeano Atlântico, e prossegue até o limite das águas territQ riaia; A OESTE, com 08 municípios de Alhandra e Ps-
+limites: AO NORTE; oom o munioipio de Jo;o Peseoa (di8- trito de Conde), começa na passagem da estrada de rodagem JQ ao Pessoa-Recife, no rio Acaia; segue por um a1inhamento reto à nascente do tributário da margem direita do rio Graú, à leste da casa da propriedade Massapê; segue pel o referido td butário, até sua afluênoia à margem direita do rio Graú; o o~ tinua pelo tal.vergue dêste rio, à jusante, até sua foz, no Ooeano Atlântico, e prossegue até o limite das águas territQ riaia; A OESTE, com 08 municípios de Alhandra e Ps-
 
 dras de Fogo (distrito de Caaporã). Com o municipio de Alhan
 
-dra, com eça na passagem da estrada de rodagem Joã o Pessoa-Re aife, DO rio Acaia; segue pelo talvergue dêste ri o , à ju san- te, até sua afluência na margem direita do rio Atêrro; segue
+dra, com eça na passagem da estrada de rodagem Joã o Pessoa-Re aife, DO rio Acaia; segue pelo talvergue dêste ri o , à ju sante, até sua afluência na margem direita do rio Atêrro; segue
 
 -\_.\_--------, PL'LlLL.M.:n Ml !l. O. • , .. . \ I ., .. \ I .\_ . . I ; l , :\ I,
 

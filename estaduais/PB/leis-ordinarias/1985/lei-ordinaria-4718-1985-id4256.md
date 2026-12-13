@@ -21,7 +21,7 @@ LEI N.° 4.718 , de 25 de de 19 85 junho Dispõe sobre aproveitamento de SERVIDO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governador do Estado autorizado a pro ceder o enquadramento dos servidores que, a qualquer título estejam, em 31 de maio de 1985, no efetivo exercício, em sala de aula, de funções docentes no Sistema Estadual de Ensino, e que nessa situação permaneçam até a publi- cação desta Lei.
+**Art. 1º** - Fica o Governador do Estado autorizado a pro ceder o enquadramento dos servidores que, a qualquer título estejam, em 31 de maio de 1985, no efetivo exercício, em sala de aula, de funções docentes no Sistema Estadual de Ensino, e que nessa situação permaneçam até a publicação desta Lei.
 
 **Art. 2º** - O enquadramento de que trata o artigo anteri or abrange os servidores que se encontrem, entre outras, nas seguintes si - tuações:
 
@@ -29,7 +29,7 @@ I - Sob o regime de CONTRATO DE EMERGÊNCIA;
 
 II - Servidores estaduais autorizados a lecionar median te Complementação Salarial;
 
-III - Regentes de ensino do QUADRO SUPLEMENTAR DO MAGIS- TÉRIO e que possuam habilitação específica para magistério.
+III - Regentes de ensino do QUADRO SUPLEMENTAR DO MAGISTÉRIO e que possuam habilitação específica para magistério.
 
 **Art. 38** - A inclusão dos referidos servidores no Grupo Magistério proceder-se-á gradativamente na forma que dispuser a regulamenta ção desta Lei.
 
@@ -49,6 +49,6 @@ II - Os portadores de Curso de Graduação obtido em Curso Específico de Licenc
 
 **Art. 79** - O Poder Executivo baixará os atos re gulamentares necessários à execução desta Lei.
 
-**Art. 89** - A Secretaria da Administração incum- birá a coordenação do processo de enquadramento, a ser implementado por Comissão Especial.
+**Art. 89** - A Secretaria da Administração incumbirá a coordenação do processo de enquadramento, a ser implementado por Comissão Especial.
 
 **Art. 99** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de junho de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR José Loureiro Lopes Secretário da Educação Carlos Alberto Pinto Mangueira Secretário da Administração

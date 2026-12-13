@@ -21,7 +21,7 @@ LEI N.° 2.830 , de 17 de de 19 62 abril Autoriza o Govêrno do Estado a abrir o
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autoriza do a abrir pela Secretaria de Viação e Obras Públicas, um crédi to especial de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) para construção de um Grupo Escolar no lugar denomi- nado Cardoso, no Município de Conceição.
+**Art. 1º** - Fica o Govêrno do Estado autoriza do a abrir pela Secretaria de Viação e Obras Públicas, um crédi to especial de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) para construção de um Grupo Escolar no lugar denominado Cardoso, no Município de Conceição.
 
 **Art. 2º** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contraxio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de abril 1962; 74º da Proçláneção da di e Repú blica.
 

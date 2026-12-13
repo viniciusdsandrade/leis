@@ -33,7 +33,7 @@ Art. 2ª - O Poder Executivo abrirá o crédito reces-
 
 - 238 - sário ao cumprimento desta lei, que entrará em vigor a partir de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí- ba, 26 de dezembro de 1952.
+**Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 26 de dezembro de 1952.
 
 Tertuliano Corrêa da Costa Brito 18 SECRETÁRIO Fernando Paulo Carrilho Milanês 22 SECRETARIO
 
@@ -41,4 +41,4 @@ Tertuliano Corrêa da Costa Brito 18 SECRETÁRIO Fernando Paulo Carrilho Milanê
 
 LEI Nº 863, de 30 de dezembro de 1052. Altera os limites do distrito de Sao José da Mata, do município de Campina Gran O GOVELMADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 1º** - Os limites do distrito de São José da Na- ta, do município de Campina Grarde, ficam assim estabelecidos: Ao Norte - começa na Catirina, no ponto de encontro da estrada de Serrotão, na fazenda da viúva Catão, acompanha a estra- da que vai à Lagoa de Dentro, até atingir a rodagem de Campina Grande ao sertão, segue, pela referida estrada, até a entreda da antiga roda gem de Puxinana, passa em Campo Dangola, Lagoa de Joso Gomes, Queima-
+**Art. 1º** - Os limites do distrito de São José da Na- ta, do município de Campina Grarde, ficam assim estabelecidos: Ao Norte - começa na Catirina, no ponto de encontro da estrada de Serrotão, na fazenda da viúva Catão, acompanha a estrada que vai à Lagoa de Dentro, até atingir a rodagem de Campina Grande ao sertão, segue, pela referida estrada, até a entreda da antiga roda gem de Puxinana, passa em Campo Dangola, Lagoa de Joso Gomes, Queima-

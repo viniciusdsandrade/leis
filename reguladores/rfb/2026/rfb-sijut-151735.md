@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151735
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151735/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151735"
-sha256_texto: "62784245706b28cae9251d161bd4ecfd0f39bb76cb9a5f5405f309bff56d0a1b"
+sha256_texto: "e9512385b0be4be7b152af282af1e323d709181f5d800cd422276b7ab6b6554e"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -52,7 +52,7 @@ Identificação da mercadoria:
 
 3. De acordo com o parecer técnico, a mercadoria apresenta cadeias poliméricas de dois tamanhos principais – aproximadamente 8 e 75 unidades constitucionais repetitivas (UCR), sendo que cada UCR é composta por dois motivos monoméricos. Logo, pode-se afirmar que a cadeia desse
 
-polímero é formada, em média, por mais do que 5 motivos monoméricos. Além disso, a análise laboratorial indicou a presença de uma substância orgânica de baixo peso molecular (827 Da). Tendo em vista que a Ficha de Segurança do produto informa que a mercadoria é constituída por 100% de Poli[[6-[(1,1,3,3-tetrametilbutil)amino]-s-triazina-2,4-diil]-[(2,2,6,6-tetrametil-4-piperidil)imino]- hexametileno-[(2,2,6,6-tetrametil-4-piperidil)imino]], e que o laudo laboratorial somente aferiu a presença deste composto e de suas matérias-primas, sem identificar o acréscimo de nenhuma outra substância, fica evidente que a substância orgânica de peso molecular 827 Da encontrada na análise (aproximadamente 40% em peso) não foi intencionalmente acrescentada à mercadoria, tratando- se de um “subproduto” resultante das reações químicas de síntese do polímero HALS a partir das matérias-primas empregadas, conforme afirmado pelo Parecer Técnico laboratorial.
+polímero é formada, em média, por mais do que 5 motivos monoméricos. Além disso, a análise laboratorial indicou a presença de uma substância orgânica de baixo peso molecular (827 Da). Tendo em vista que a Ficha de Segurança do produto informa que a mercadoria é constituída por 100% de Poli[[6-[(1,1,3,3-tetrametilbutil)amino]-s-triazina-2,4-diil]-[(2,2,6,6-tetrametil-4-piperidil)imino]- hexametileno-[(2,2,6,6-tetrametil-4-piperidil)imino]], e que o laudo laboratorial somente aferiu a presença deste composto e de suas matérias-primas, sem identificar o acréscimo de nenhuma outra substância, fica evidente que a substância orgânica de peso molecular 827 Da encontrada na análise (aproximadamente 40% em peso) não foi intencionalmente acrescentada à mercadoria, tratando-se de um “subproduto” resultante das reações químicas de síntese do polímero HALS a partir das matérias-primas empregadas, conforme afirmado pelo Parecer Técnico laboratorial.
 
 Classificação da mercadoria:
 

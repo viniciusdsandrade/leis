@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - E concedido ao Círculo Operário de João Pessoa o auxí110 de $ 100.000,00 (cem mil cruzeiros), para construção de seu Centro Social, nesta Capital.
 
-**Art. 2°** - A presente lei entrara em vigor a 1ª de Janeiro de 1949. Palácio do Govêrno do Estado da Paraíba em Jo ão Pessoa, 3 de Agôsto de 1948; 60° da Proclamação da Re- pública. PU - CCT -
+**Art. 2°** - A presente lei entrara em vigor a 1ª de Janeiro de 1949. Palácio do Govêrno do Estado da Paraíba em Jo ão Pessoa, 3 de Agôsto de 1948; 60° da Proclamação da República. PU - CCT -
 
-Publicado no dia 7 de agosto de 1948, no DIARIO OFI- CIAL DO ESTADO,
+Publicado no dia 7 de agosto de 1948, no DIARIO OFICIAL DO ESTADO,

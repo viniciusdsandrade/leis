@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Autor Lep. Jesuíno Baabarid D. O. n° 2759 de 12/08/2015 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 3.600, DE 12 DE AGOSTO DE 2015. Torna obrigatória a informação aos usuários dos serviços de energia elétrica de seus di- reitos, no âmbito do Estado de Rondônia, na forma que menciona.
+LEI N° 3.600, DE 12 DE AGOSTO DE 2015. Torna obrigatória a informação aos usuários dos serviços de energia elétrica de seus direitos, no âmbito do Estado de Rondônia, na forma que menciona.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

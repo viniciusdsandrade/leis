@@ -56,5 +56,3 @@ VI - Junta Comercial do Acre.”
 **OMAR SABINO DE PAULA**
 
 **Governador do Estado do Acre, em exercício**
-
-PAGE \\\*ARABIC 1

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOYERNO DA PARAIBA
 
-LEI N.° 4.001 de 1978 , de 20 de julho Denomina "Dr. FERREIRA JÚNIOR", o Forum de Cajazeiras, localizado na Unidade Adminis- trativa Integrada e dã outras providências.
+LEI N.° 4.001 de 1978 , de 20 de julho Denomina "Dr. FERREIRA JÚNIOR", o Forum de Cajazeiras, localizado na Unidade Administrativa Integrada e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

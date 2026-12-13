@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 18 de
 
-LEI N.° 4.538 de 19 83 novembro Reconhece de Utilidade Pública a CASA DO CAMINHO e dá outras providên- cias.
+LEI N.° 4.538 de 19 83 novembro Reconhece de Utilidade Pública a CASA DO CAMINHO e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

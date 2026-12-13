@@ -141,7 +141,7 @@ Regional-SUDERON, bem como os direitos que lhe forem transferi\_ dos ou que vier
 
 I - rendas resultantes de aplicações financeiras;
 
-II - auxílios e subvenções constantes do orçamento do Estado, sob a forma de dotações globais e específi cas para pessoal, material, serviços, encargos, obras e equipa mentos;
+II - auxílios e subvenções constantes do orçamento do Estado, sob a forma de dotações globais e específicas para pessoal, material, serviços, encargos, obras e equipa mentos;
 
 III - convênios, empréstimos,doações sem encargo e outros recursos;
 

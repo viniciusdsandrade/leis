@@ -21,13 +21,13 @@ LEI N. 2.017 de 2 de Abri1 Autoriza o Govêrno do Estado a construir Postos de P
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a celebrar con- vênios com a Legião Brasileira de Assistência para construção de Postos de Pue ricultura, nos municípios de Bonito de Santa Fé, Coremas, Malta, Santa Luzia, São Mamede, Viraúna, Antenor Navarro, Brejo do Cruz, Joazeirinho, Soledade, Ta peroa e Picuí.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a celebrar convênios com a Legião Brasileira de Assistência para construção de Postos de Pue ricultura, nos municípios de Bonito de Santa Fé, Coremas, Malta, Santa Luzia, São Mamede, Viraúna, Antenor Navarro, Brejo do Cruz, Joazeirinho, Soledade, Ta peroa e Picuí.
 
-**Art. 2º** - Ficara a cargo da L.B.A., conforme seu plano elabo- rado, a construção e instalação dos referidos Postos.
+**Art. 2º** - Ficara a cargo da L.B.A., conforme seu plano elaborado, a construção e instalação dos referidos Postos.
 
 **Art. 3º** - Ao Estado cabera a responsabilidade da manutenção dos Postos construidos nos têrmos do convênio.
 
-**Art. 4º** - A Secretaria de Saúde colocará no Orçamento Estadu- al, na Divisão de Assistência à Infância e à Maternidade, verba necessária pa ra fazer face as despesas dos Postos que forem sendo construidos.
+**Art. 4º** - A Secretaria de Saúde colocará no Orçamento Estadual, na Divisão de Assistência à Infância e à Maternidade, verba necessária pa ra fazer face as despesas dos Postos que forem sendo construidos.
 
 **Art. 5º** - Fica o Govêrno do Estado autorizado a abrir, no cor rente exercício, um crédito especial de ($1.000.000,00 (hum milhão de cruzei - roS).
 

@@ -43,11 +43,11 @@ Fl. 02
 
 Coma rca de Ca içar a.
 
-Art . 30 - A insta laçã o do Mun icípi o dar- se-á em lo de jane iro, com a poss e do Pref eito, Vice-Prefe~to e Vere adore s , elei tos em plei to dire to e simu ltâne o com os dema is muni cípio s do Pais .
+Art . 30 - A insta laçã o do Mun icípi o dar-se-á em lo de jane iro, com a poss e do Pref eito, Vice-Prefe~to e Vere adore s , elei tos em plei to dire to e simu ltâne o com os dema is muni cípio s do Pais .
 
 **Art. 40** - Esta Lei entra em vigo r na data de sua pub l icaçã o.
 
-**Art. 50** - Revog am- se as disp osiç ões em cont rá r io.
+**Art. 50** - Revog am-se as disp osiç ões em cont rá r io.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA !BA , em João Pesso a , 29 de abri l de 1994 ;1 060 da Proc lama ção da Repú blica .
 

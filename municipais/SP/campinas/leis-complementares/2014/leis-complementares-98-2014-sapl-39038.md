@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/39038"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/39038/39038_texto_integral.pdf"
 sha256_fonte: "e27d3ba88d4b4e89998d3b67efd7366eb7aab3be8036ab829793c81ae40c77c2"
-sha256_texto: "f21af58189d28818c623258fbea6565facc1690cce8e4ee19f691184a25e0769"
+sha256_texto: "4dcec2a00d2dcff7c6ff5cb09d34036bcf8fe14c88466f1571b4fa17d10e7b5a"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único.** - No processo de licitação, caso um dos proprietários lindeiros venha a desistir da aquisição do trecho longitudinal a que tem direito, este poderá ser adquirido exclusivamente pelo outro proprietário lindeiro, adquirente da faixa adjacente.
 
-**Art. 3º** - O preço dos bens a serem adquiridos será previamente defi nido pela Comissão para Avaliação Prévia dos Imóveis, atualizado quando da lavratura da escritura, nos termos da legislação municipal.
+**Art. 3º** - O preço dos bens a serem adquiridos será previamente definido pela Comissão para Avaliação Prévia dos Imóveis, atualizado quando da lavratura da escritura, nos termos da legislação municipal.
 
 **Parágrafo único.** - O pagamento do preço do bem poderá ser efetivado na forma das Leis Municipais n° 5.722, de 21 de novembro de 1986, e n° 6.585, de 28 de agosto de 1991.
 

@@ -17,7 +17,7 @@ li l GOVERNO DA PARA ÍBA
 
 LEI N. 0 5.860 , de 07 de janeir o de 19 94
 
-Recon hece de Utili dade Públi ca a As- socia ção Comu nitári a dos Amigo s e Mo rador es do Grotã o, e dá outra s pro- vidên cias.
+Recon hece de Utili dade Públi ca a Associa ção Comu nitári a dos Amigo s e Mo rador es do Grotã o, e dá outra s providên cias.
 
 O GOVEH.NADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret a e eu sancio no a seguin te Lei:
 
@@ -27,7 +27,7 @@ Art. lO - Fica recon hecid a de utilid ade públi ca a Assoc iação Comu nitár
 
 **Art. 30** - Revog am-se as dispo siçõe s em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 07 de janeir o de 1994; 1060 da Procl amaç ão da Repú bli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 07 de janeir o de 1994; 1060 da Procl amaç ão da Repú blica.
 
 í2..---<e- C!CERO DE GOVERNADOR EM f"J>~~
 

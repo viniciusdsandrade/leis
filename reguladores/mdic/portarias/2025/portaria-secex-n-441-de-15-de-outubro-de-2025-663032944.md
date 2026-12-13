@@ -375,11 +375,11 @@ A resposta ao questionário apresentada pela MUDRIKA, se presta, portanto, ao fi
 
 82\. Por fim, a manifestação da Mudrika levantou a questão do consensualismo da administração pública como tratamento de questões complexas:
 
-As razões que justificam a adoção do consensualismo no presente caso são inúmeras, a saber:  A administração não pode ignorar informações que são de seu conhecimento e que contradizem a conclusão de sua decisão, sem que haja qualquer respaldo fático ou jurídico nesse sentido;
+As razões que justificam a adoção do consensualismo no presente caso são inúmeras, a saber: • A administração não pode ignorar informações que são de seu conhecimento e que contradizem a conclusão de sua decisão, sem que haja qualquer respaldo fático ou jurídico nesse sentido;
 
- A presunção pretendida no presente caso não encontra respaldo legal; e
+• A presunção pretendida no presente caso não encontra respaldo legal; e
 
- Ao confirmar a opinião exarada no Relatório, a Administração acabará por impor restrições desnecessárias às exportações realizadas pela MUDRIKA, o que resultará em majoração artificial de custos e, por consequência, no aumento dos preços dos produtos no mercado interno brasileiro. Tal medida não apenas distorce a concorrência, como também gera impactos sociais negativos, na medida em que prejudica o consumidor final com a elevação do preço de bens de uso cotidiano."
+• Ao confirmar a opinião exarada no Relatório, a Administração acabará por impor restrições desnecessárias às exportações realizadas pela MUDRIKA, o que resultará em majoração artificial de custos e, por consequência, no aumento dos preços dos produtos no mercado interno brasileiro. Tal medida não apenas distorce a concorrência, como também gera impactos sociais negativos, na medida em que prejudica o consumidor final com a elevação do preço de bens de uso cotidiano."
 
 11.2. Do Posicionamento do DEINT
 

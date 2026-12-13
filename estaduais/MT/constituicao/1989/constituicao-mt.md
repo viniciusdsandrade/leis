@@ -26,7 +26,7 @@ Nós, representantes do povo mato-grossense, verdadeiro sujeito da vida polític
 
 **Parágrafo único** Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição Federal e desta Constituição.
 
-**Art. 2º** O Estado de Mato Grosso é o instrumento e a mediação da autonomia da população mato- grossense e de sua forma de expressão individual que é a cidadania.
+**Art. 2º** O Estado de Mato Grosso é o instrumento e a mediação da autonomia da população mato-grossense e de sua forma de expressão individual que é a cidadania.
 
 **Art. 3º** São princípios fundamentais e constituem objetivos prioritários do Estado:
 
@@ -82,7 +82,7 @@ II - por um terço dos deputados.
 
 **Art. 7º** O referendo popular é condição de eficácia de norma jurídica nos casos previstos em lei complementar.
 
-**Art. 8º** A iniciativa popular consiste no exercício direto do poder político pela população mato- grossense, podendo ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito, no mínimo, por um por cento dos eleitores inscritos no Estado, distribuído, pelo menos, por cinco Municípios.
+**Art. 8º** A iniciativa popular consiste no exercício direto do poder político pela população mato-grossense, podendo ser exercida pela apresentação à Assembleia Legislativa de projeto de lei subscrito, no mínimo, por um por cento dos eleitores inscritos no Estado, distribuído, pelo menos, por cinco Municípios.
 
 **Art. 9º** São Poderes do Estado, independentes, democráticos, harmônicos entre si e sujeitos aos princípios estabelecidos nesta Constituição e na Constituição Federal, o Legislativo, o Executivo e o Judiciário.
 
@@ -160,7 +160,7 @@ II - haverá previsão de medida semelhante na Lei de Organização Judiciária 
 
 **Parágrafo único** A inviolabilidade do domicílio é extensiva às sedes das entidades associativas, obedecidas as exceções previstas em lei.
 
-**Art. 13** É dever do Estado assegurar à criança e ao adolescente, com prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à convivência familiar e comunitária, bem como colocá- los a salvo de toda forma de negligência, discriminação, exploração, violência e maus tratos.
+**Art. 13** É dever do Estado assegurar à criança e ao adolescente, com prioridade, o direito à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à convivência familiar e comunitária, bem como colocá-los a salvo de toda forma de negligência, discriminação, exploração, violência e maus tratos.
 
 **Art. 14** Os meios de comunicação comungam com o Estado de Mato Grosso no dever de prestar e socializar a informação.
 
@@ -434,7 +434,7 @@ II - licenciado pela Assembleia Legislativa por motivo de doença ou para tratar
 
 **§ 7º** Excepcionalmente ao disposto no § 6º, a eleição da Mesa Diretora, para o segundo biênio da 19ª legislatura, dar-se-á em data e hora previamente designadas por Resolução Administrativa publicada com antecedência mínima de trinta dias do referido pleito, devendo ocorrer até a Ordem do Dia da primeira sessão do mês de setembro do segundo ano legislativo, sob a direção da Mesa Diretora, tomando posse os eleitos em 1º de fevereiro do ano subsequente. (Acrescentado pela EC nº 88, D.O. 08/04/2020)
 
-**Art. 35** A Assembleia Legislativa funcionará, ordinariamente, todos os dias úteis, à exceção de segunda- feira e sábado, com a presença de, pelo menos, um terço de seus membros, em sessões públicas, consoante o seu Regimento Interno.
+**Art. 35** A Assembleia Legislativa funcionará, ordinariamente, todos os dias úteis, à exceção de segunda-feira e sábado, com a presença de, pelo menos, um terço de seus membros, em sessões públicas, consoante o seu Regimento Interno.
 
 ##### Seção V Das Comissões
 
@@ -684,7 +684,7 @@ I - três, pelo Governador do Estado, com a aprovação da Assembleia Legislativ
 
 II - quatro pela Assembleia Legislativa. (Redação dada pela EC nº 06, D.O. 15/12/1993)
 
-**§ 3º** O auditor, quando em substituição a Conselheiro, não poderá exercer a presidência, a vice- presidência e a corregedoria-geral do Tribunal de Contas e terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de Juiz de Entrância Especial. (Redação dada pela EC nº 94, D.O. 28/10/2020)
+**§ 3º** O auditor, quando em substituição a Conselheiro, não poderá exercer a presidência, a vice-presidência e a corregedoria-geral do Tribunal de Contas e terá as mesmas garantias e impedimentos do titular e, quando no exercício das demais atribuições da judicatura, as de Juiz de Entrância Especial. (Redação dada pela EC nº 94, D.O. 28/10/2020)
 
 **§ 4º** É vedado aos Conselheiros, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função pública, salvo de um cargo de magistério, bem como receber, a qualquer título ou pretexto, custas ou participações nos processos, ou ainda, dedicar-se a atividades político-partidárias. (Acrescentado pela EC nº 39, D.O. 12/12/2005)
 
@@ -878,7 +878,7 @@ VI - comparecer perante a Assembleia Legislativa e a qualquer de suas Comissões
 
 VII - propor ao Governador, anualmente, o orçamento de sua pasta;
 
-VIII - delegar suas próprias atribuições, por ato expresso, aos seus subordinados, sem eximir- se, todavia, da responsabilidade administrativa, civil ou penal, ocasionada por prática de irregularidade que venha ocorrer em decorrência do exercício da delegação.
+VIII - delegar suas próprias atribuições, por ato expresso, aos seus subordinados, sem eximir-se, todavia, da responsabilidade administrativa, civil ou penal, ocasionada por prática de irregularidade que venha ocorrer em decorrência do exercício da delegação.
 
 **Art. 72** Os Secretários de Estado, nos crimes comuns, são julgados pelo Tribunal de Justiça.
 
@@ -1866,7 +1866,7 @@ b) sobre o valor total da operação, quando mercadorias forem fornecidas com se
 
 IX - não incidirá:
 
-a) sobre operações que destinem ao exterior produtos industrializados, excluídos os semi- elaborados definidos em lei complementar federal;
+a) sobre operações que destinem ao exterior produtos industrializados, excluídos os semi-elaborados definidos em lei complementar federal;
 
 b) sobre operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados e energia elétrica;
 
@@ -2560,7 +2560,7 @@ IV - rejeitadas as contas, a Mesa da Câmara Municipal remeterá, em quarenta e 
 
 **§ 2º** Os resultados das avaliações periódicas de eficiência na gestão dos recursos orçamentários deverão ser publicados e passarão a constituir um dos critérios para definição das políticas de saúde pública. (Acrescentado pela EC nº 111, D.O. 21/09/2023)
 
-**Art. 219** As ações e os serviços de saúde integram uma rede regionalizada e hierarquizada, constituindo- se em um Sistema único de Saúde, organizado de acordo com as seguintes diretrizes:
+**Art. 219** As ações e os serviços de saúde integram uma rede regionalizada e hierarquizada, constituindo-se em um Sistema único de Saúde, organizado de acordo com as seguintes diretrizes:
 
 I - descentralização, com direção única em cada esfera do governo;
 
@@ -2908,7 +2908,7 @@ III - provimento, por profissionais habilitados na área específica, dos cargos
 
 ##### Seção I Do Meio Ambiente
 
-**Art. 263** Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Estado, aos Municípios e à coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações.
+**Art. 263** Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Estado, aos Municípios e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
 
 **§ 1º** Para assegurar a efetividade desse direito, incumbe ao Estado e aos Municípios: (Redação dada pela EC nº 112, D.O. 21/09/2023)
 
@@ -2942,7 +2942,7 @@ XIV - definir espaços territoriais e seus componentes, a serem especialmente pr
 
 XV - promover o zoneamento antrópico-ambiental do seu território, estabelecendo políticas consistentes e diferenciadas para a preservação de ambientes naturais, paisagens notáveis, mananciais d’água, áreas de relevante interesse ecológico no contexto estadual, do ponto de vista fisiográfico, ecológico, hídrico e biológico;
 
-XVI - promover estudos técnico-científicos visando à reciclagem de resíduos de matérias- primas, bem como incentivar sua aplicação nas atividades econômicas;
+XVI - promover estudos técnico-científicos visando à reciclagem de resíduos de matérias-primas, bem como incentivar sua aplicação nas atividades econômicas;
 
 XVII - estimular a pesquisa, o desenvolvimento e a utilização de fontes de energia alternativas, não poluentes, bem como de tecnologias poupadoras de energia.
 
@@ -2998,7 +2998,7 @@ II - auto-monitorar suas atividades de acordo com o requerido pelo órgão ambie
 
 **Art. 274** A Chapada dos Guimarães e as porções situadas em território mato-grossense das bacias hidrográficas dos rios Paraguai, Araguaia e Guaporé são patrimônio estadual e a sua utilização far-se-á, na forma da lei, dentro de condições que assegurem a preservação do meio ambiente, inclusive quanto ao uso de seus recursos naturais.
 
-**Art. 275** Ficam vedadas, na forma da lei, a pesca no período de desova e a pesca predatória em qualquer período, bem como a caça amadora e profissional, apreensão e comercialização de animais silvestres no território mato- grossense, não provenientes de criatórios autorizados pelo órgão competente.
+**Art. 275** Ficam vedadas, na forma da lei, a pesca no período de desova e a pesca predatória em qualquer período, bem como a caça amadora e profissional, apreensão e comercialização de animais silvestres no território mato-grossense, não provenientes de criatórios autorizados pelo órgão competente.
 
 **Art. 276** O apreendido da caça, pesca ou captura proibidas de espécies da fauna terá destinação social e não será mutilado, incinerado ou sob qualquer forma, destruído.
 
@@ -4774,7 +4774,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE MATO GROSSO, nos termos 
 
 **Art. 1º** O art. 49 da Constituição Estadual fica acrescido do seguinte parágrafo: “Art. 49...
 
-**§ 4º** É vedado aos Conselheiros, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função pública, salvo de um cargo de magistério, bem como receber, a qualquer título ou pretexto, custas ou participações nos processos, ou ainda, dedicar-se a atividades político- partidárias.”
+**§ 4º** É vedado aos Conselheiros, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função pública, salvo de um cargo de magistério, bem como receber, a qualquer título ou pretexto, custas ou participações nos processos, ou ainda, dedicar-se a atividades político-partidárias.”
 
 **Art. 2º** O art. 50 da Constituição Estadual passa a ter a seguinte redação, com a revogação do § 3º:
 
@@ -4830,7 +4830,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE MATO GROSSO, nos termos 
 
 **Art. 1º** Ficam alterados os §§ 1º e 2º do art. 307 da Constituição do Estado de Mato Grosso, que passam a vigorar com a seguinte redação: “Art. 307 ...
 
-**§ 1º** O Plano Diretor é parte integrante de um processo contínuo de planejamento a ser conduzido pelos Municípios, abrangendo a totalidade de seu território e contendo diretrizes de uso e ocupação do solo, zoneamento, índices urbanísticos, áreas de interesse especial e social, diretrizes econômico- financeiras e administrativas, nos termos da lei.
+**§ 1º** O Plano Diretor é parte integrante de um processo contínuo de planejamento a ser conduzido pelos Municípios, abrangendo a totalidade de seu território e contendo diretrizes de uso e ocupação do solo, zoneamento, índices urbanísticos, áreas de interesse especial e social, diretrizes econômico-financeiras e administrativas, nos termos da lei.
 
 **§ 2º** É atribuição exclusiva do Município, através de seu órgão técnico, a elaboração do Plano Diretor e a condução de sua posterior implementação.”
 
@@ -5638,7 +5638,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE MATO GROSSO, nos termos d
 
 **Art. 45-A** A representação judicial, extrajudicial e a Consultoria Jurídica do Poder Legislativo, na defesa de sua independência frente aos demais Poderes, bem como a supervisão dos serviços de assessoramento jurídico serão exercidas pela Procuradoria Geral da Assembleia Legislativa, vinculada à Presidência.
 
-**§ 1º** Os Procuradores da Assembleia Legislativa oficiarão perante os atos e procedimentos administrativos no que respeita ao controle interno da legalidade dos atos emanados pelo Poder Legislativo e promoverão a defesa de seus interesses legítimos, incluídos os de natureza financeiro- orçamentária.
+**§ 1º** Os Procuradores da Assembleia Legislativa oficiarão perante os atos e procedimentos administrativos no que respeita ao controle interno da legalidade dos atos emanados pelo Poder Legislativo e promoverão a defesa de seus interesses legítimos, incluídos os de natureza financeiro-orçamentária.
 
 **§ 2º** Lei específica de iniciativa do Poder Legislativo organizará a Procuradoria da Assembleia Legislativa, observados os princípios e regras pertinentes da Constituição Federal e desta Constituição, disciplinará sua competência e disporá sobre o ingresso na classe inicial, mediante concurso público de provas e títulos, com exame oral e público dos candidatos, realizado com a participação da Ordem dos Advogados do Brasil, Seção do Estado de Mato Grosso, em todas as suas fases.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tracunhaem.pe.leg.br/norma/2"
 fonte_texto: "https://sapl.tracunhaem.pe.leg.br/media/sapl/public/normajuridica/1989/2/lei_organica_municipal.pdf"
 sha256_fonte: "08780f80ca3f55733f251afe675bf412459fd32e78c3c8fd6c56bc2b5fbf4c2f"
-sha256_texto: "65c62e21bcdcae28cd17b6bc70a9e25800f37497e8c06c74c77e11db115ad85a"
+sha256_texto: "5ea094d2e761dd87f665031e755baf8ceff9cfdafd8fa0d400392ef45d8a9382"
 baixado_em: "2026-10-15"
 ---
 
@@ -81,7 +81,7 @@ X - dispor sobre administração, utilização • ali nação dos bens público
 
 XX - ad^uirir bens, inclusive mediante desapropri^i ção por necessidade ou utilidade pública^ ef, interesse eooial
 
-XXL - organizar o quadro s estabelecer o regime ju- ridico único dos seus servidores públicos\* XUZ - plane^ar o uso c a ocupação do solo, estabeí\* condo normas para edificação-, loteonento e armamento, bem como % aoneamento urbano c rural, convenientea à ordenação de seu terri tório\*
+XXL - organizar o quadro s estabelecer o regime juridico único dos seus servidores públicos\* XUZ - plane^ar o uso c a ocupação do solo, estabeí\* condo normas para edificação-, loteonento e armamento, bem como % aoneamento urbano c rural, convenientea à ordenação de seu terri tório\*
 
 XIV — conceder e renovar licença para localização c funcionamento da estabelecimentos industriai-, comerciai a da / prestação de serviços a quaisquer outros', mantando-oa eob perna — cante fiscalização a revogando os respectivos alvarás doa que tojg narem-se nocivos ou inaovenientes à aaúda, & higiene, ao maio am bienta, ao sossego, ao bem estar, & segurança a aos bons costumes, fazendo cessar a atividade ou determinando o feohamento do estal^, lecimcntO, de aoordo oom a lei\*
 
@@ -205,7 +205,7 @@ IV - o domicílio eleitoral no
 
 V - a filiação partidária.
 
-VI - a idade mínima de dezoito anos} e TH - eer alfa^etizado. 29 - o núm^ro de vereadores será fixado pela Justiça Eleitoral, teíjdc em vista a população do Município e observados / os limites estabelecidos nc Art, 29, XV-, da Constituição Federal', e no que disciplina a Lei Complementar pertinente, Art, 12 - A Câmara Municipal reunir-se-á anualmente, na / eóde do Município, de 15 de fevereiro a 30 de junho e de 16 de a- gosto a 15 de dezembro, 16 — as reuniões marcadas para essas datas serão / /
+VI - a idade mínima de dezoito anos} e TH - eer alfa^etizado. 29 - o núm^ro de vereadores será fixado pela Justiça Eleitoral, teíjdc em vista a população do Município e observados / os limites estabelecidos nc Art, 29, XV-, da Constituição Federal', e no que disciplina a Lei Complementar pertinente, Art, 12 - A Câmara Municipal reunir-se-á anualmente, na / eóde do Município, de 15 de fevereiro a 30 de junho e de 16 de agosto a 15 de dezembro, 16 — as reuniões marcadas para essas datas serão / /
 
 Casa Barão de Tracunhaém Praça Costa Azevedo, 57- 9 -
 
@@ -383,7 +383,7 @@ VI — que sofrer condenação criminal, por sentença / transitada em Julgado',
 
 VXX - que deixar da residir no município.
 
-VXIX - que deixar de tomar posse, sem motivo Justifi cado, dentro do prazo estabelecido nesta lei Orgânica\*
+VXIX - que deixar de tomar posse, sem motivo Justificado, dentro do prazo estabelecido nesta lei Orgânica\*
 
 XX - que utilizar-se do mandato para a prática ds ^ tos de corrupção ou ds improbidade administrativa. 1 — extingue-se o mandato", s assim será deelarado pelo Presidente da Câmara, quando ocorrer falecimento ou renúnoji a por escrito do Vereador. 28 - nos easos dos incisos P,' XX, VX s VXX deste aj tigo, a perda do mandato será decidida pela ^amara, por voto se creto e maioria absoluta', mediante provocação da Mesa ou de Par tido Polítioo representado na Câmara', assegurado ampla defesa. 3B - nos casos dos incisos XXX, XV^ V^ VXII s IX1, a perda do mandato será declarada pej^ Mesa da Câmara', de ofício / ou mediante provocação de qualquer Vereador ou de partido polít co representado na Câmara, assegurada ampla defesa.
 
@@ -441,7 +441,7 @@ IV— criação', estruturação e atribuições da Becrct^^ ria s órgãos da a
 
 V- matéria orçamentária', e a qu\* autorize a aber tura ds créditos ou eonssda auxílios, prêmios • subvenções. Parágrafo tínico - Hão será admitido aumento na despe sa previstai Z - nos projetos da iniciativa privativa do Frefej^ to, ressalvado o disposto ia Constituição Paderal s na Constitui ção Estadual,
 
-II — nos projetos sobre a organização dos serviços administrativos da Câmara Municipal, —<& Art, 44^ Eos projetos de sua iniciativa, o Prefeito po- dera solicitar à Câmara Municipal que os apreoie em regime de U gênoia. 5 1\* - Recebida a solicitação de Prefeito^ a Câmara ter' terfío30 (trinta) dias para apreciação do Projeto de que trata o pedido. 2" - não havendo deliberação sobre o projeto', no / prazo previsto, será este incluído na Ordem do ^ia', sobrsstando— -se as demais proposições, para que se ultime a votação. 3 - o prazo de que trata este artigo será suspenso durante o recesso parlamentar, Art, 4^ - Ir&usoorridos trinta dias do recebimento de / qualquer projeto de lei em tramitação na Câmara Municipal, seu / Presidente, a requerimento de qualquer Vereador, mandará inclui - Io na Ordem do Dia para ser discutido e votado1, independentemente de parecer. Parágrafo tfnico - o projeto de lei somente eerá retira do da Ordem do Dia se o autor desistir do mesmo,
+II — nos projetos sobre a organização dos serviços administrativos da Câmara Municipal, —<& Art, 44^ Eos projetos de sua iniciativa, o Prefeito podera solicitar à Câmara Municipal que os apreoie em regime de U gênoia. 5 1\* - Recebida a solicitação de Prefeito^ a Câmara ter' terfío30 (trinta) dias para apreciação do Projeto de que trata o pedido. 2" - não havendo deliberação sobre o projeto', no / prazo previsto, será este incluído na Ordem do ^ia', sobrsstando— -se as demais proposições, para que se ultime a votação. 3 - o prazo de que trata este artigo será suspenso durante o recesso parlamentar, Art, 4^ - Ir&usoorridos trinta dias do recebimento de / qualquer projeto de lei em tramitação na Câmara Municipal, seu / Presidente, a requerimento de qualquer Vereador, mandará inclui - Io na Ordem do Dia para ser discutido e votado1, independentemente de parecer. Parágrafo tfnico - o projeto de lei somente eerá retira do da Ordem do Dia se o autor desistir do mesmo,
 
 **Art. 46** — As matérias constantes de projeto de lei rejei tado somente poderão constituir objeto de novo projeto na mesma sessão legislativa, mediante proposta da maioria dos membros da /
 
@@ -451,7 +451,7 @@ Casa Barão de Tracunhaém Praça Costa Azevedo, 57— 19 — — continuação 
 
 Câmara Municipal.
 
-**Art. 47** - Aprovado c projeto de lei, será e^te enviado ao Prefeito ire aquissoendo, o sancionará Ia - o Prefeito considerando o projeto notodo ou em parte inconstitucional ou contrário ao interesse puulioo veta- -lo-á, total ou paroíalmente, dentro àe quinas diae úteis', conta- dos da data do recebimento, expondo ou motivos do veto devolven do o Projeto ou a parte vetada ac Presidente da Câmara, dentro de quarenta e oito horas\* 2" - o veto parcial deverá abranger o texto integral do artigo, de parágrafos, de incisos ou ^lírwft, 3\* — Decorrido o prazo de quinze dias úteisr, o eilên cio do Prefeito importará sanção. 4 - o veto será apreciado no proso de trinta dia^^ a oontar de seu recebimento\*, só podendo ser rejeitado pelo voto / da maioria absoluta dos membros da üâaaru, em esorutínio seereto, 59 — se o veto for rejeitado, será o projeto enviado ao Prefeito, pelo Presidente da Câmara, em quarenta e oito horas para promulgação 6<< - ssgorado sem deliberação, o praso estabelecido no parágrafo 4a, o veto será oolooado na Ordem do Dia da eeseão medlata, sobrestadaa as demais proposiçõ^s, até a sua votação fi nal. S 7a - se nas hlpátssea dos parágrafos 3a e 5a. a lei n não fer promulgada pelo Prefeito, no praso de quarenta e oito ho ras, o Presidente da Câmara a promulgará, e^.ee este não o fizer em igual prazo caberá ao 1& Secretário da Câmara fazê-lo\* ^8a - nos casos de veto parcial, as disposições apro- vadas pela Câmara serão promulgadas pelo seu Presidente, no praao de quarenta e oito horas, com o mesmo número de lei original. 9a - o prazo previsto no parágrafo 4a não contam nos per^odos de reoesno da Câmarai 10 - a manutenção do veto não restaura matéria supr^ mida ou modificada pela Câmara\* 11 — na apreciação do veto a Câmara não poderá in - troduslr qualquer modificação no seu texto. Art\* 48 - As leis delegadas serão elaboradas pelo Prefei to, que devora solicitar a delegação à Câmara Municipal, ^fi - os atos de competência privativa da Câmara, a / matéria reservada à lei complementar e diretrizes orçamentárias / não serão objetos de delegação. 2 — a delegação ao Prefeito terá a forma de Hesolu- ção da Câmara Municipal, que especificará o seu oonteúdo a os teg mos de seu exercício. 3a "• se a Besolução determinar a apreciação do Proj, to pela Câmara, esta a fará em votação única, vedada qualquer e- menda.
+**Art. 47** - Aprovado c projeto de lei, será e^te enviado ao Prefeito ire aquissoendo, o sancionará Ia - o Prefeito considerando o projeto notodo ou em parte inconstitucional ou contrário ao interesse puulioo veta- -lo-á, total ou paroíalmente, dentro àe quinas diae úteis', contados da data do recebimento, expondo ou motivos do veto devolven do o Projeto ou a parte vetada ac Presidente da Câmara, dentro de quarenta e oito horas\* 2" - o veto parcial deverá abranger o texto integral do artigo, de parágrafos, de incisos ou ^lírwft, 3\* — Decorrido o prazo de quinze dias úteisr, o eilên cio do Prefeito importará sanção. 4 - o veto será apreciado no proso de trinta dia^^ a oontar de seu recebimento\*, só podendo ser rejeitado pelo voto / da maioria absoluta dos membros da üâaaru, em esorutínio seereto, 59 — se o veto for rejeitado, será o projeto enviado ao Prefeito, pelo Presidente da Câmara, em quarenta e oito horas para promulgação 6<< - ssgorado sem deliberação, o praso estabelecido no parágrafo 4a, o veto será oolooado na Ordem do Dia da eeseão medlata, sobrestadaa as demais proposiçõ^s, até a sua votação final. S 7a - se nas hlpátssea dos parágrafos 3a e 5a. a lei n não fer promulgada pelo Prefeito, no praso de quarenta e oito ho ras, o Presidente da Câmara a promulgará, e^.ee este não o fizer em igual prazo caberá ao 1& Secretário da Câmara fazê-lo\* ^8a - nos casos de veto parcial, as disposições aprovadas pela Câmara serão promulgadas pelo seu Presidente, no praao de quarenta e oito horas, com o mesmo número de lei original. 9a - o prazo previsto no parágrafo 4a não contam nos per^odos de reoesno da Câmarai 10 - a manutenção do veto não restaura matéria supr^ mida ou modificada pela Câmara\* 11 — na apreciação do veto a Câmara não poderá in - troduslr qualquer modificação no seu texto. Art\* 48 - As leis delegadas serão elaboradas pelo Prefei to, que devora solicitar a delegação à Câmara Municipal, ^fi - os atos de competência privativa da Câmara, a / matéria reservada à lei complementar e diretrizes orçamentárias / não serão objetos de delegação. 2 — a delegação ao Prefeito terá a forma de Hesolu- ção da Câmara Municipal, que especificará o seu oonteúdo a os teg mos de seu exercício. 3a "• se a Besolução determinar a apreciação do Proj, to pela Câmara, esta a fará em votação única, vedada qualquer emenda.
 
 **Art. 49** - Os projetos de Besolução dieporão sobre matéria
 
@@ -473,7 +473,7 @@ pai, a ComleeSo de Finanças e Or^amento da Câmara
 
 **Art. 53** - Ae eontaa do Prefeito e da Mesa da câmara Muni- Oipal, prestadas anualmente, deverão ser julgadas pela Câmara Mu nicipal, no prazo de trinta dias, após o recebimento do parecer / prévio do Tribunal de Contas do Estado, ouja rejeição só^ss veri ficará por decisão de 2/3 (dois terços) dos membros da Câmara, / considerando-se aprovado ainda o parecer do Tribunal de Contas, / se dentro do prazo aquiestipulado, não tiver sido expressamente / rejeitado\*
 
-Parágrafo Único — As contas relativas à aplicação dos recursos transferidos pela União e pelo Estado, serão prestadas / na forma da legislação federal e estadual em vigor, podendo o mu nicípio suplementar essas oontas, sem prejuízo de sua inclusão na prestação anual de contas\* Art\* 54 — 0 Poder Executivo manterá sistema de controle / interno, a fim dei Z - criar condições indispensáveis para assegurar ^ ficáeia ao controle externo e regularidade à realização da Recei- ta e Despesa\*
+Parágrafo Único — As contas relativas à aplicação dos recursos transferidos pela União e pelo Estado, serão prestadas / na forma da legislação federal e estadual em vigor, podendo o mu nicípio suplementar essas oontas, sem prejuízo de sua inclusão na prestação anual de contas\* Art\* 54 — 0 Poder Executivo manterá sistema de controle / interno, a fim dei Z - criar condições indispensáveis para assegurar ^ ficáeia ao controle externo e regularidade à realização da Receita e Despesa\*
 
 XI - aeompanhar as sxseuçÕes ds programas ds traba — lio s do orçamento\*
 
@@ -523,9 +523,9 @@ XI - exercer, sem o auxílio dos Secretários, a dire \* çao superior da admini
 
 XXX - iniciar o processo legislativo1^, na forma e nos / easos previ^tos mesta lei Orgânica;
 
-XV — sancionar, promulgar m fazer publicar as leis a- provadas pela Câmara Municipal, bem como expedir decretos e regula lamento para a fiel execução das leisi
+XV — sancionar, promulgar m fazer publicar as leis aprovadas pela Câmara Municipal, bem como expedir decretos e regula lamento para a fiel execução das leisi
 
-V - vetar, total ou pareiaOmente, projetos de lei a- provados pela Câmara Municipal^
+V - vetar, total ou pareiaOmente, projetos de lei aprovados pela Câmara Municipal^
 
 VI - dispor sobre a organissação a funeionamento da a mlniatração municipal; 7ZI - publicar até trinta di\_as, após o enoerramento ds cada bimestre, relatório resumido da eloigão orçamentária;
 
@@ -903,7 +903,7 @@ Casa Barão de Tracunhaém >q \_ Praça Costa Azevedo, 57"\* •" ~
 
 — oontinuação - 39 — rênoia da escrituração patrimo^ial oon os ^ens existentes', a1, na / prestação d\* contas de oada xeroíaio, serão inaluidas o inventar! o de todos os l>ens municipais\*
 
-**Art. 107** - A alienação de bens munio pais^, subordinada à xistênoia de interesse público, devidamente justificada, será sem pre procedida da avaliação, devendo', quando imóveis^, dependerem da autorlsação legislativa e concorrência, sendo dispensada a concor- rência, nos seguintes oasosi
+**Art. 107** - A alienação de bens munio pais^, subordinada à xistênoia de interesse público, devidamente justificada, será sem pre procedida da avaliação, devendo', quando imóveis^, dependerem da autorlsação legislativa e concorrência, sendo dispensada a concorrência, nos seguintes oasosi
 
 I - doações, que será permitida, exclusivamente\*, pa ra fins de interesse oooial II permuta XH — venda de ações, que será, obrigatoriamente^ efj^ tuada em bolsa\* Art\* 108 - 0 Município\*, preferentomsnte à venda ou doação de seus bens imóvel\*\*, outorgará concesiao de direito real do uso | mediante prévia autorlsação legislativa e concorrência pública. JU • concorrência podará ser dispensada', por lei, / quando o uso Ao destinar a oonoesalon'ria de serviço público', a ajz toridades assistenoiais, ou quando houver relevante interesse pú - blloo, devidamente justificado\* 2 - a venda aos proprietários de Imóveis lindeiros d de áreas urbanas remanesoentes e inaproyeitáveis para edificações, resultantes de obras públicas^, dependerá apenas de previa avalia — ção e autorização legislativa, dispensada a licitação\* As áreas i^ sultantes de modificações de alinhamento serão alienadas nas mas — mas condições, quer sejam aproveitáveis ou não\*
 
@@ -937,7 +937,7 @@ li - serão nulas de pleno direito as permissões\*^ as / eonoeseôes', bem eomo
 
 Casa Barão de Tracunhaém Praça Costa Azsvedo, 57— 41 — - continuação - 41 — insuficientes para o atendimento doa usuárioB. 49 - ae eoroorrêneias para a concessão de serviço pú blico, deverão eer prooediâoe da ampla publicidade, em ^o^nais e / rádio locr.io, inclusive em órgãos da impressa da oapital do Beta do, mediante edital ou comuiicado resum do
 
-**Art. 116** - As tarifas doe serviços público deverão ser fi xadas pelo Executivo, tomo—se em vieta a justa remuneração, Ari\* 117 - Kot. serviços, obras e oonoeesões do Município^, bem como nas oompzas e alienações, será adotada a licitação nos / termos da lei,
+**Art. 116** - As tarifas doe serviços público deverão ser fixadas pelo Executivo, tomo—se em vieta a justa remuneração, Ari\* 117 - Kot. serviços, obras e oonoeesões do Município^, bem como nas oompzas e alienações, será adotada a licitação nos / termos da lei,
 
 **Art. 118** - 0 Xurdoípio poderá realizar obras e serviços de interesse eomum, mediante oo.nvinio som o Betado', a União ou entidj dee particulares', bem assim, através de consórcio", oom outros Mut^ eípios. Parágrafo tJnico — A oonstituição de consórcios munioi— pais dependerá de autorização legislativa, Ait. 119 - Lei específica disporá sobrei
 
@@ -1037,19 +1037,19 @@ XI — cinqüenta por cento de produto da arreca daç^o do Imposto da União sob
 
 III — cinqüenta por cento do produto da arreca dação do imposto do Estado sobre a propriedade de veículos auto motores licenciados no território municipal!
 
-IV — vinte e cinco por conto do produto da ar- recadação do imposto do Estado sobre operações relativas a oirou
+IV — vinte e cinco por conto do produto da arrecadação do imposto do Estado sobre operações relativas a oirou
 
 Casa Barão de Tracunhaém^ ,g Praça Costa Azevedo, 57"\* "" - continuação - 46 —
 
 lação do mercadorias e sobre prestação âe serviços de •transporte interestadual e internwnieipal da comunicação
 
-**Art. 140** - Para obter o ressarcimento da prestação / de serviços de natureea comerciai ou industrial ou^de sua atua — ção na organização s exploração de atividades eaonômioas, e Kui oípio poderá cobrar preços públicos. Parágrafo tfnioo - Os preços devidos pela utiliza- ção de bens e serviços municipais deverão ser fixados de modo a cobrir oe custos doe respectivos serviços e ser reajustados qo^g de ss tornaram deficitários ou excedentes.
+**Art. 140** - Para obter o ressarcimento da prestação / de serviços de natureea comerciai ou industrial ou^de sua atua — ção na organização s exploração de atividades eaonômioas, e Kui oípio poderá cobrar preços públicos. Parágrafo tfnioo - Os preços devidos pela utilização de bens e serviços municipais deverão ser fixados de modo a cobrir oe custos doe respectivos serviços e ser reajustados qo^g de ss tornaram deficitários ou excedentes.
 
 **Art. 141** - A fixação dos preços públicos, devidos pe O Ia utilisação de bens, serviços e atividades municipais-, será / feita pelo Prefeito mediante edição de decreto\* Parágrafo tfnioo - lei Municipal eetubeleoerá ou — tros critérios para a fixação de preços públicos.
 
 **Art. 142** - Henlura contribuinte será obri^ado ao pagg mento de qualquer tributo rela Prefeitura, sem prévia notifica - ção. 1 — eonsidero^-se notificação a entrega do avi so de lançamento no domicilio fiooal do contribuinte, noa termos da legislação federal pertinente. 2fi - do lançamento do tributo cabe recurso ao / Prefeito', na forma da lei, assegurado para sua interpretação o / praso de 15 (quinto) dias, contados da notificação.
 
-**Art. 143** - 1 despesa pública atenderá aos princípios eotabeleoidoe na Constituição Federal t os normas de direito fi nanceiro.
+**Art. 143** - 1 despesa pública atenderá aos princípios eotabeleoidoe na Constituição Federal t os normas de direito financeiro.
 
 **Art. 144** — Henhuma despesa será ordenada ou satisfe^ f> ta sem que exista recursos disponíveis s crédito votado pela (JS— mara, salvo a qus oorrer por oonta de crédito extraordinário. Art, 145 - Menbuma lei que crie ou aumente despesa / será executada eem que dela conste a i^dicação de recurso para atendimento do correspondente oargo.
 
@@ -1083,7 +1083,7 @@ I — sejam oompatíyels com o plano plurianual e com a lei de diretrizes orçam
 
 XI - indiquem os reoursos necessários, admiti dos apenas ob provenientes ds anulação de despesa, excluídas as que incidam sobrei a)dotações para pessoal e seus enoarsos b)serviço da dívida
 
-XXX - sejam rskaeionadssi a)eom a oorreção de erros ou omissões| ou b)com os dispositivos do texto do projeto de lei. 5 4 — o Prefeito Munio.pal poderá enviar mensa gem & amara Municipal, para propor modificação dos projetos a / que se refere este artigo, enquanto não iniciada a votação, da / parte ouja alteração á proposta! 5 - aplioam-eo aos projetos mencionados neste artigo, no que não oontrariar o disposto nesta seção, as demais normas relativas ao processo legislativo! 6\* - os recursos que, cm deoorrânela do veto', e- menda ou rejeição do projeto de lei orçamentária anual, ficarem / sem despesas correspondentes poderão ser utilizados, conforme o / caso, mediante créditos especiais ou suplementares, eom prévia o específica autorização legislativa.
+XXX - sejam rskaeionadssi a)eom a oorreção de erros ou omissões| ou b)com os dispositivos do texto do projeto de lei. 5 4 — o Prefeito Munio.pal poderá enviar mensa gem & amara Municipal, para propor modificação dos projetos a / que se refere este artigo, enquanto não iniciada a votação, da / parte ouja alteração á proposta! 5 - aplioam-eo aos projetos mencionados neste artigo, no que não oontrariar o disposto nesta seção, as demais normas relativas ao processo legislativo! 6\* - os recursos que, cm deoorrânela do veto', emenda ou rejeição do projeto de lei orçamentária anual, ficarem / sem despesas correspondentes poderão ser utilizados, conforme o / caso, mediante créditos especiais ou suplementares, eom prévia o específica autorização legislativa.
 
 **Art. 150** - São vedados!
 
@@ -1115,7 +1115,7 @@ I — ae houver prévia dotação orçamentária suf^ olente para atender às pr
 
 II - se houver autorização específica na lei de diretrizes orçamentárias, ressalvadas as empresas públicas e as / sociedades de eaononia mista\*
 
-**Art. 152** - Os projetos de lei sobre o plano plurianu- al\* diretrizes orçamentárias e orçamentos anuais\* se-xüo enviados pelo Prefeito Municipal ao Poder legislativo\* ate trina de setem bro de cada ano\* Art\* 153 - Os projetos de lei de qus 'rata o artigo anterior, após apreciação pelo Poder legislativo, deverão ser en caminhados para sanção do Prefeito Municipal\* até trinta de noveja bro de cada ano. Parágrafo tínioo - não atendido o prazo estabeleci do no presente artigo\* os projetos de lei nele previsto serão pi^ mulgados oomo lei.
+**Art. 152** - Os projetos de lei sobre o plano plurianual\* diretrizes orçamentárias e orçamentos anuais\* se-xüo enviados pelo Prefeito Municipal ao Poder legislativo\* ate trina de setem bro de cada ano\* Art\* 153 - Os projetos de lei de qus 'rata o artigo anterior, após apreciação pelo Poder legislativo, deverão ser en caminhados para sanção do Prefeito Municipal\* até trinta de noveja bro de cada ano. Parágrafo tínioo - não atendido o prazo estabeleci do no presente artigo\* os projetos de lei nele previsto serão pi^ mulgados oomo lei.
 
 Casa Barão de Tracunhaém„ SQ „ Praça Costa Azevedo, 57 — continuação • 50 —
 
@@ -1203,13 +1203,13 @@ CAPÍTüIO IX BA PO^ÍTICA DBBAHA
 
 **Art. 175** - 0 direito a propriedade é inerente i natu reza do homem, dependendo seus limites e seu uso da conveniência social.
 
-l - o município poderá, mediante lei específi ca, para área incluída no Plano Diretor, exigir, noe termos da /
+l - o município poderá, mediante lei específica, para área incluída no Plano Diretor, exigir, noe termos da /
 
 lei federal, do propriet'rio do solo urbano não edifioado, eubu- tilizado ou não utilizado, que promova seu adquado aproveitamen to, sob pena, sucessivamente, dst Z — parcelamento ou edificação compulsória)
 
 XX - imposto sobre propriedade predial e terr^ torial urbana progressivo no tempo)
 
-XXI — desapropriação, com pagamento mediante ti tulo da dívida pública de emissão previamente aprovada pelo Sem do íederal, som prazo de resgate de até dez anos, em parcelas a- nuais, Iguais e sucessivas, assegurados o valor real da indeniza ção e oe juros legais. 29 - o disposto no parágrafo anterior só será a plioável a áreas incluídas previamente no Plano -Diretor da cida de-, oomo destinadas ai
+XXI — desapropriação, com pagamento mediante ti tulo da dívida pública de emissão previamente aprovada pelo Sem do íederal, som prazo de resgate de até dez anos, em parcelas anuais, Iguais e sucessivas, assegurados o valor real da indeniza ção e oe juros legais. 29 - o disposto no parágrafo anterior só será a plioável a áreas incluídas previamente no Plano -Diretor da cida de-, oomo destinadas ai
 
 I - construção de oonjuntos habitacionais para residênoias populares)
 
@@ -1223,7 +1223,7 @@ Casa Barão da Tracunhaàm Praça Costa Azevedo, 57^ 55 —
 
 eaúde, creches ou outras construções d relevants interesse so- oial.
 
-**Art. 176** - A política municipal de desenvolvimento urbano Tisa assegurara dentre outros objetivos! Z - a urbanização, a regularização de lotea- mentos de áreas fundiárias e urbanas|
+**Art. 176** - A política municipal de desenvolvimento urbano Tisa assegurara dentre outros objetivos! Z - a urbanização, a regularização de loteamentos de áreas fundiárias e urbanas|
 
 II - a cooperação das associações representa tiras no planejamento urbano municipal|
 
@@ -1275,7 +1275,7 @@ III — atendimento prioritário, à família caren te
 
 IV - formação de programas habitacionais pelo sistema de mutirão, autooonstrução e outras formas alternativas.
 
-**Art. 181** - A distribuição de recursos públicos prio- ri^ará o atendimento das necessidades sooiais, nos termos de po lítica municipal de habitação, e será prevista no ^^ano pluriartu ai e nos orçamentos do Município, ob quais destinarão recursos / específicos para programas de habitação de interesse social.
+**Art. 181** - A distribuição de recursos públicos priori^ará o atendimento das necessidades sooiais, nos termos de po lítica municipal de habitação, e será prevista no ^^ano pluriartu ai e nos orçamentos do Município, ob quais destinarão recursos / específicos para programas de habitação de interesse social.
 
 Casa Barão de Tracunhaém Praça Costa Azevedo, 57— 57 — — continuação - 57 —
 
@@ -1321,11 +1321,11 @@ II - a execução de programas de reeuperação e / conservação do solo, da re
 
 Cl - a diversificação e rotação de culturas |
 
-IV — o fomento da produção agropecuária c de a— limentos de consumo interno, bem como, a organi^ação do abasteci- mento alimentari ? - o incentivo à agro^ndústria| TI — o incentivo ao eooperativismo, ao sindica lismo c ao aseociatlvismoj TI1 - a implantação de cinturões verdes nas per ferias urbanas| 2\* — são instrumentos da política agrícolai
+IV — o fomento da produção agropecuária c de a— limentos de consumo interno, bem como, a organi^ação do abastecimento alimentari ? - o incentivo à agro^ndústria| TI — o incentivo ao eooperativismo, ao sindica lismo c ao aseociatlvismoj TI1 - a implantação de cinturões verdes nas per ferias urbanas| 2\* — são instrumentos da política agrícolai
 
 I — o ensino', a pesquisa, a extensão e a aseis tinoia técnica;~
 
-C - os estímulios à criação de centrais de com pra para abastecimento, de mlcroempresas, mioroprodutores rurais e empresas de pequeno porte, com vistas a diminuição do preço fi nal das mercadorias e produtos na venda ao consumidor;
+C - os estímulios à criação de centrais de com pra para abastecimento, de mlcroempresas, mioroprodutores rurais e empresas de pequeno porte, com vistas a diminuição do preço final das mercadorias e produtos na venda ao consumidor;
 
 III - o incentivo à ampliação da rede de estra — das vicinaie1, eletrificação e telefonia rural.
 
@@ -1349,7 +1349,7 @@ elaboração de planoar, programas c projetos ds proteção ambiental de interes
 
 **Art. 193** - 0 Município destinará1; não menos de cin qüenta por cento do total dos recursos provenientes da Imposto / Sobfe a Propriedade de Veículos Automotores licenciados no tarx^^ tório munioipal, para proteção do meio ambiente
 
-**Art. 114** - i vedado ao Poder Público eontratar c / Conceder privilégios fiscais a quem estiver em situação de irre gularidade face as normas de proteção ambiental\*. Parágrafo Bnico — As concessionárias ou per- missionárias ds serviços públicos municipais, ao caso de infra - ção as normas de proteção ambiental, não será admitida renovação ds concessão ou permissão, enquanto perdurar a situação de irre gularidade.
+**Art. 114** - i vedado ao Poder Público eontratar c / Conceder privilégios fiscais a quem estiver em situação de irre gularidade face as normas de proteção ambiental\*. Parágrafo Bnico — As concessionárias ou permissionárias ds serviços públicos municipais, ao caso de infra - ção as normas de proteção ambiental, não será admitida renovação ds concessão ou permissão, enquanto perdurar a situação de irre gularidade.
 
 **Art. 195** — 0 Município deve estabelecer e divulgar normas técnicas de saneamento básico, domiciliar residencial", 04 marcial e industrial, essenciais a proteção, de forma a se evi — tar contaminação ambiental de qualquer natureza.
 
@@ -1397,7 +1397,7 @@ III — a assistência à saúde;
 
 IV - a elaboração e atualização periódica do iLa no municipal de saúde, em termos de prioridade e estratégias munici pai, em consonância oom o plano estadual de saúde e de acordo oom as diretrizes do ^onselho Municipal de Saúda e aprovados em leij
 
-V — a elaboração e atualização da proposta or- çamentária do SUS para o Município{
+V — a elaboração e atualização da proposta orçamentária do SUS para o Município{
 
 VI — a proposição de projetos de leis municipais que contribuem para a viabilização concretização do SUS no Munioj
 
@@ -1513,7 +1513,7 @@ V — incentivar a publicação de obres e eas no oampo educacional, p^omovendo 
 
 VI - auxiliar na manutenção das creches.
 
-**Art. 231** — O acesso ao ensino obrigatório gratuito á direito público. 1\* — o não oferecimento do ensino obrigató rio gratuito ou a sua oferta irregular pela Poder Publioo Hunie^ pai' importam responsabilidade da autoridade competente. 2^ — compete ao Município recensear os edu- candários para o ensino fundamental1 e fazer-lhes a chamada, anuaj^ mente, 3a - transeorrldoa dam dias úteis do perío do de vaga, incorrer^ em responsabilidade administrativa a autor^ dada municipal competente que não garantir ao interessado devid^ mente habilitado o acesso & escola fundamental 4a — a comprovação do cumprimento do dever de freqüência obrigatória dos alunos do ensino fundamental', será feita por meio ds Instrumento apropriado, regulado por lei Art\* 232 - Ê assegurado aos pais, professoras, alu - nos s funcionários, organizarem-se, em todos os estabelecimentos municipais de ensino', através do associações, grêmios estudanti^, sírvulo ds pais s mestres e outras formas.
+**Art. 231** — O acesso ao ensino obrigatório gratuito á direito público. 1\* — o não oferecimento do ensino obrigató rio gratuito ou a sua oferta irregular pela Poder Publioo Hunie^ pai' importam responsabilidade da autoridade competente. 2^ — compete ao Município recensear os educandários para o ensino fundamental1 e fazer-lhes a chamada, anuaj^ mente, 3a - transeorrldoa dam dias úteis do perío do de vaga, incorrer^ em responsabilidade administrativa a autor^ dada municipal competente que não garantir ao interessado devid^ mente habilitado o acesso & escola fundamental 4a — a comprovação do cumprimento do dever de freqüência obrigatória dos alunos do ensino fundamental', será feita por meio ds Instrumento apropriado, regulado por lei Art\* 232 - Ê assegurado aos pais, professoras, alu - nos s funcionários, organizarem-se, em todos os estabelecimentos municipais de ensino', através do associações, grêmios estudanti^, sírvulo ds pais s mestres e outras formas.
 
 Parágrafo Único - Será responsabilizada a au toridade educacional que embaraçar ou impedir a organização ou o funcionamento das entidades referidas naste artigo.
 
@@ -1577,7 +1577,7 @@ SEÇlo III DO KiSPORTO
 
 Art, 251 — i dever do Município fomentar e amparar o desporto1^ e laser e recreação como direito de todos, observa - dool
 
-I - a promoção prioritária do desporto educa dlonal, em termos de recursos humanos, financeiro e materiais, em suas atividades", meio e fimf n - a dotação de instalação esportiva e re cre^tiva ^era as instituições escolares públiessi Ul - a garantia de oondição para prática da r duoação física, de lazer e do esporte ao deficiente físico, sen- sorial e mental,
+I - a promoção prioritária do desporto educa dlonal, em termos de recursos humanos, financeiro e materiais, em suas atividades", meio e fimf n - a dotação de instalação esportiva e re cre^tiva ^era as instituições escolares públiessi Ul - a garantia de oondição para prática da r duoação física, de lazer e do esporte ao deficiente físico, sensorial e mental,
 
 Art 252 — Compete, ao Município\*, legislar sobre a utilização das áreas de recreação e lazer e sobre a demarcação dos locais destinados ac recor^o, à pesca e ao desporto em geral,
 
@@ -1603,7 +1603,7 @@ c—"OAPlTUXO IH IAS ASSOCIAÇÕES S 103 CONSELHOS MUNICIPAIS
 
 Parágrafo Único — Para fins deste artigo^, / entende-ee como assoolação representativa qualquer grupo ongan eado, de fins lícitos, que tenha legitimidade para representar seus ^iliados independentemente de eeue objetivos ou\_jiatuasza\_\_ji
 
-Art\*\_25Z->-0s-4onseX&õsltúnieipais são órgãoe govx namsntaie, que tem por finalidade auxiliar a administração na o- rientação, planejamento", interpretação e julgamento de matéria / de sua competência.
+Art\*\_25Z->-0s-4onseX&õsltúnieipais são órgãoe govx namsntaie, que tem por finalidade auxiliar a administração na orientação, planejamento", interpretação e julgamento de matéria / de sua competência.
 
 **Art. 258** - A lei espeoif ieaxá as atribuições de ca da Conselho, sua organieação, composição, funcionamento, forma de nomeação de titular e suplente e prazo de duração do mandato.
 
@@ -1757,7 +1757,7 @@ Casa Barão de Tracunhadm Praça Costa Azevedo, 57
 
 Emo. Sr. Preside^te Vereador Fernando Barbosa, mormente também Pre
 
-sidente da Câmara Opganizante da lei Orgânica Municipal. ISmos. Srs. Vereadores desta Magna Câmara meus nobres colegas. Emo. Sr. Prefei — to . Exmns. ^w Prefei tngp Voi-ogA^ fl ,,..i<..thj wvihti. i^i..^ JbmoO. Sr. ^ereadorea de e^tro3-J-unicipioo^j\_\_S^a^--fe-^rgfeltgg^a-Srs. Ex-Vereado, res. Diretores e Presidentes de entidades representativas da nossa S^ ciedade. Srs. Secretários Municipais, Srs. Professores. Srs. Funciona rios Públicos. Srs. Artesãos. Trabalhadores Rurais. Caros Estudantes. Jovens, Crianças, Srs. e Sras. Autoridades porventura aqui presentes: Exmo. Sr. Juiz de Direito da Comarca de Nazaré da Mata. t^ A História de Tracunhaém a partir desta data,^éi coíitar que os Vereadores da atual legislatura a qual esta incluída este humilde Ve- reador, participailwj da elaboração da li Lei de Organização Municipal a Histórica e tão esperada e propagada Lei Orgânica. Se avançada e progressista, valeu a pena construí-la, se retro grada e pobre, haveremos de pagar o preço, pois assim como está sobre os.noesos ombres, promulgá-la nesta noite, assim também devemos assu mir quaisquer falhas nela contida, sSmo^ humanoa. porém, meus Senho - res e minhas senhoras o que nos faz felizes de verdade é aproximarmos definitivamente o executivo e o legislativo do nosso povo, da nossa ' comunidade através de instrumentos que permitam a organização da soei edade a fim de torna-la mais justa e capaz de super^rfi^s^^^^^^^aaa os nossos problema. Se disséssemos que este conjunto de Leis foi de iniciativa tão so mente nossa,, não estaríamos exprimindo a verdade, até porque Juristas renomados como Afonso Arinos e Pinto Ferreira, abriram espaços em seus Projetos de Constituição Federal e Estadual respectivamente para que' fosse enriquecido oom idéias de parlamentares e da Sociedade Organiza da, pois bem Senhores, nossa Lei orgânica levou em consideração o bri lhante Projeto do Municipalista e Vereador Liberato Costa Júnior, nós Vereadores nos debruçamos sobre as matérias apresentadas pela Ordem • dos Advogados do Brasil; do Programa Nacional de defesa da Criança e do Adolescentes consideramos as prioridades Municipais dentro do relê vante papel atribuido ao Município, foi profundamente analisada a que^3 tão agrícola tanto aos nossos olhos quanto a ética da Empresa Brasilejj. ra de Assistência Técnica e Extensão rural. Entendemos que a agricultu kxb ra é uma responsabilidade municipal no âmbito do estímulo, da ori entação, a agropecuária na nossa região é indispensável e a participa ção da comunidade é fundamental com planejamento e uma política agrí cola competente. Ho Capítulo qtie trata sobre saúde na nossa lei orgânica, vimos que é preciso estender tal benefício a todos os Munioipes, inclusive aqueles que muitas vezes não podem se deslocar do leito a propósito' de outros que escolhem o tipo de tratamento que desejam. Haverá dis positivos legais para um maior combate aos males que porventura ass leia nossa população, embora saibamos que o maior deles é a fome. Está portanto o município equipado para enfrentar os desafios que o espera. Educação, saúde, segurança, desportos e lazer, moio ambiente, turismo, cultura, saneamento básico, abastecimento, transporte, tribu tação, apoio a família e\
+sidente da Câmara Opganizante da lei Orgânica Municipal. ISmos. Srs. Vereadores desta Magna Câmara meus nobres colegas. Emo. Sr. Prefei — to . Exmns. ^w Prefei tngp Voi-ogA^ fl ,,..i<..thj wvihti. i^i..^ JbmoO. Sr. ^ereadorea de e^tro3-J-unicipioo^j\_\_S^a^--fe-^rgfeltgg^a-Srs. Ex-Vereado, res. Diretores e Presidentes de entidades representativas da nossa S^ ciedade. Srs. Secretários Municipais, Srs. Professores. Srs. Funciona rios Públicos. Srs. Artesãos. Trabalhadores Rurais. Caros Estudantes. Jovens, Crianças, Srs. e Sras. Autoridades porventura aqui presentes: Exmo. Sr. Juiz de Direito da Comarca de Nazaré da Mata. t^ A História de Tracunhaém a partir desta data,^éi coíitar que os Vereadores da atual legislatura a qual esta incluída este humilde Vereador, participailwj da elaboração da li Lei de Organização Municipal a Histórica e tão esperada e propagada Lei Orgânica. Se avançada e progressista, valeu a pena construí-la, se retro grada e pobre, haveremos de pagar o preço, pois assim como está sobre os.noesos ombres, promulgá-la nesta noite, assim também devemos assu mir quaisquer falhas nela contida, sSmo^ humanoa. porém, meus Senho - res e minhas senhoras o que nos faz felizes de verdade é aproximarmos definitivamente o executivo e o legislativo do nosso povo, da nossa ' comunidade através de instrumentos que permitam a organização da soei edade a fim de torna-la mais justa e capaz de super^rfi^s^^^^^^^aaa os nossos problema. Se disséssemos que este conjunto de Leis foi de iniciativa tão so mente nossa,, não estaríamos exprimindo a verdade, até porque Juristas renomados como Afonso Arinos e Pinto Ferreira, abriram espaços em seus Projetos de Constituição Federal e Estadual respectivamente para que' fosse enriquecido oom idéias de parlamentares e da Sociedade Organiza da, pois bem Senhores, nossa Lei orgânica levou em consideração o bri lhante Projeto do Municipalista e Vereador Liberato Costa Júnior, nós Vereadores nos debruçamos sobre as matérias apresentadas pela Ordem • dos Advogados do Brasil; do Programa Nacional de defesa da Criança e do Adolescentes consideramos as prioridades Municipais dentro do relê vante papel atribuido ao Município, foi profundamente analisada a que^3 tão agrícola tanto aos nossos olhos quanto a ética da Empresa Brasilejj. ra de Assistência Técnica e Extensão rural. Entendemos que a agricultu kxb ra é uma responsabilidade municipal no âmbito do estímulo, da ori entação, a agropecuária na nossa região é indispensável e a participa ção da comunidade é fundamental com planejamento e uma política agrí cola competente. Ho Capítulo qtie trata sobre saúde na nossa lei orgânica, vimos que é preciso estender tal benefício a todos os Munioipes, inclusive aqueles que muitas vezes não podem se deslocar do leito a propósito' de outros que escolhem o tipo de tratamento que desejam. Haverá dis positivos legais para um maior combate aos males que porventura ass leia nossa população, embora saibamos que o maior deles é a fome. Está portanto o município equipado para enfrentar os desafios que o espera. Educação, saúde, segurança, desportos e lazer, moio ambiente, turismo, cultura, saneamento básico, abastecimento, transporte, tribu tação, apoio a família e\
 
 Casa Barão de Tracunhaém Praça Costa Azevedo, 57 além de tudo e sobretudo a criação de conselhos municipais, para que haja um perfeito intercâmbio entre poder executivo e poiiunidade e comunidade e poder legislativo de tal foima que o Plano diretor previ^ to para o Município a cada exercício não se torne apenas papéis e papeis e seja realidade e sempre realidade com a harmonia e a comprensão de to dos os seguimentos. Entendemos também que o municipio não deve continuar um eterna de pendente da União e do Estado a nível de recursos. Se o estado não der condições não se constrói uma sala de aula. se a união não der uma mão zinha nãõ se constrói uma habitação sequer, permitam-me o citado exem plo. Partindo deste principio de autonomia administrativa que nos é pe, ouliar pelas novas leis, abrimos espaço para o apoio a pequena e a mé dia empresa estabelecendo uma economia ativa com o municipio utilizando o instrumento do recurso próprio através dos tributos arrecadados. Srs. e Sras. diante das disoursões plenári^s , atendendo ao chama mento de colégios e de outros órgãos que direta ou indiretamente nos e,s timularam a trabalhar por esta lei orgânica, oontaotamos com colegas àe diversos Munioipios em encontros de grupos àe interesse e até individu ais, fizemos a nossa parte, que o diga o grande colaborador Bartolomeu de Lira Falcão, certamente o nosso guia jurídico Dr. Djalma de Melo Cã mara que deve concordar conosco em gênero e em número . Já tive a opor tunidade de afirmar que as reformas constitucionais praticadas no Brasil a partir de 1988, tem nos oondu ido a um novo Brasil, com eleições em todos os níveis, com eleições em dois turnos para os cargos mais impor tantes, com espaços para a Democracia tão pregada pelos nossos patrioios de um passado recente, com a fantástica eleição para Presidente da Hepu blioa, com a valorização tão exelente do Vereador homem-povo, cabo elei toral muitas vezes sé lembrado em eleições dé Deputados e outros cargos, como calouro que sou na política, mas tenho conhecimento dessas verdades e tive a felicidade de chegar a câmara municipal neste momento de rara grandeza para o vereador. Obrigado Sr. Presidente pela oportunidade, obrigado sr. Prefeito pelo apoio a câmara neste momento, obrigado meus colegas ver. adores pela tolerância a intransigência muitas ve2es deste Vereador, as vezes moderado, as vezes agressivo, mas sempre Cristão e sempre democrata. Obrigado meu povo, exijam os seus direitos, a Câmara é a casa de Vo cês.
 
@@ -2371,7 +2371,7 @@ Art 4a - 0 Plenário, composto pelos Vereadores do Município de / Traounhaém, 
 
 - continuação - 2 -
 
-Orgânica, que será aprovada pelo voto favorável de 2/3 (dois ter- ços) da Comissão Organizante. 2B - Para possibilitar a realização de reunião extxa- ordinária, a Mesa Diretora poderá desoonvooar ou suspender qualquer outra reunião do Plenário ou da Comissão\* Aii. 5 - As reuniões do Plenário serão1
+Orgânica, que será aprovada pelo voto favorável de 2/3 (dois terços) da Comissão Organizante. 2B - Para possibilitar a realização de reunião extxa- ordinária, a Mesa Diretora poderá desoonvooar ou suspender qualquer outra reunião do Plenário ou da Comissão\* Aii. 5 - As reuniões do Plenário serão1
 
 I — Ordinárias, quando realizadas às segunda e quartas feiras, a partir das 19 (dezenove) horas.
 
@@ -2415,7 +2415,7 @@ bíib b bibí eopeqopB aOT^p^T^o eorasaxii ao mo© opuooe ep BpPíoaaeud ^uae on
 
 ^ continuação - 5 -
 
--o todos os membros presentes 18 - As deliberações serão tomadas pela maioria dos membros da Comissão, que votarão a favor ou oon- tia o parecer do Relator ou ainda com restri— / ções. Hesta hipótese, deverá ser apresentada imj, diatamente e por esorito a proposta de alteração do pareoer, para apreoiação também imediata, co- mo preliminar\* Hao formalizada a proposta de ai^ teração, o voto será havido como favorável ao pa reoer. 2 - Em caso ds proposta de alteração do pareoer, / deverá a mesma ser apreoiada antes do pareoer a qual aprovada deveiá fazer parte do parecer, oa~ so contrário, será o pareoer submetido a votação em sua foxma original 3 - A Presidente da omissão aplicas^ o disposto / no Artigo 8i Parágrafo 1 c 2\* ?• - Aprovada a matéria, aeiá encaminhada a Mesa D^ retora, para o aeu procedimento regi^ental\* 58 - Das reuniões das Comissões, serão lavradas a- tas susointas com o registro das mat'rias vota • das s dos votos favoráveis, contrários ou oom r restrições dadas às proposições\*
+-o todos os membros presentes 18 - As deliberações serão tomadas pela maioria dos membros da Comissão, que votarão a favor ou oon- tia o parecer do Relator ou ainda com restri— / ções. Hesta hipótese, deverá ser apresentada imj, diatamente e por esorito a proposta de alteração do pareoer, para apreoiação também imediata, como preliminar\* Hao formalizada a proposta de ai^ teração, o voto será havido como favorável ao pa reoer. 2 - Em caso ds proposta de alteração do pareoer, / deverá a mesma ser apreoiada antes do pareoer a qual aprovada deveiá fazer parte do parecer, oa~ so contrário, será o pareoer submetido a votação em sua foxma original 3 - A Presidente da omissão aplicas^ o disposto / no Artigo 8i Parágrafo 1 c 2\* ?• - Aprovada a matéria, aeiá encaminhada a Mesa D^ retora, para o aeu procedimento regi^ental\* 58 - Das reuniões das Comissões, serão lavradas atas susointas com o registro das mat'rias vota • das s dos votos favoráveis, contrários ou oom r restrições dadas às proposições\*
 
 OAPímo ni
 
@@ -2429,7 +2429,7 @@ SEÇÍO II Po Projeto
 
 Art. 19\* — Concluído o anteprojeto o Relator da Comissão de / Sistematiza^ão te o praso de 06 (seis dias corr^ dos para apresentar relatório fundamentado aprese,n laudo toda a matéria sistematizada a ser regulada na Lei Orgânica, inclusive Preâmbulo, Disposições / Gerais Transitórias e a exposição de motivos\*
 
-Art. 20\* - Publicado o anteprojeto a que se refere o artigo an terior, será aberto um prazo de 06 (seis) dias úteis destinados à sua disotissão e a apresentação de emsg das. 1\* — Encerrada a disoussão, o Relator terá o prazo de 03 (três) dias úteis para emitir pareoer sob as emendas, devendo conclui-lo oom a apresentação de substitutivo, que uma vez publicado, será em / seguida submetido à discussão e votação na Comis são ds Sistematização". 2\* — As deliberações da "omissão exigirão maioria ds votos, oabendo ao Presidente, além do voto oomumí^ quando for o oaso", o voto de desempate. 5 3\* - o voto será pela rejeitção, pela aprovação ou / pela aprovação oom restrições. 4\* — Cada membro da Comissão poderá, no momento da / votação, apresentar a justificativa escrita ou o- ral do seu voto.
+Art. 20\* - Publicado o anteprojeto a que se refere o artigo an terior, será aberto um prazo de 06 (seis) dias úteis destinados à sua disotissão e a apresentação de emsg das. 1\* — Encerrada a disoussão, o Relator terá o prazo de 03 (três) dias úteis para emitir pareoer sob as emendas, devendo conclui-lo oom a apresentação de substitutivo, que uma vez publicado, será em / seguida submetido à discussão e votação na Comis são ds Sistematização". 2\* — As deliberações da "omissão exigirão maioria ds votos, oabendo ao Presidente, além do voto oomumí^ quando for o oaso", o voto de desempate. 5 3\* - o voto será pela rejeitção, pela aprovação ou / pela aprovação oom restrições. 4\* — Cada membro da Comissão poderá, no momento da / votação, apresentar a justificativa escrita ou oral do seu voto.
 
 Art. 21\* — Encerrada a disoussão e votação1", o Relator terá o / prazo de 10 (dez) dias sorridos para elaborar o seu relatório com o projeto oonsolidadtf, e^caminhando o texto ao Presidente da Ilesa Diretora\*
 
@@ -2469,7 +2469,7 @@ Art. 27a - Admitir-se-á requerimento de destaque para votação em separado de 
 
 no mínimo 5^ (cinco por cento) dos eleitores cadastrados no mu nicípio, seguidos de seus nomes completos, endereços e dados dentificadores dos seus títulos eleitorais, respondendo crimi nal, civil e administrativamente pela veracidade das informa - ções, os su^scritores das propostas 4S - A proposta de emdnda popular deverá explicitar qual o representantes e respectivo suplente dos / proponente^, autorizado á defendê-la perante a C missão de istematização; 5a - A propostas oriundas das entidades só seião a- colhidas quando resultantes de aprovação em Assem bleia G-eral e devidamente acompanhada da Ata da / mesma,
 
-Art. 23a - Encerrado o prazo previsto no artigo ghterior, o Re lator da Comissão de Sistematização terá o prazo de 06 (seis) dias para apresentar à Mesa Diretora rela^ tório sohre as propostas de emdnas apresentadas Ia - Na apreciação das emendas, a decisão de não ac lhimento tomada pela maioria ahsoluta, determina- rá o arquivamento, definitivo e irrecorrível da /
+Art. 23a - Encerrado o prazo previsto no artigo ghterior, o Re lator da Comissão de Sistematização terá o prazo de 06 (seis) dias para apresentar à Mesa Diretora rela^ tório sohre as propostas de emdnas apresentadas Ia - Na apreciação das emendas, a decisão de não ac lhimento tomada pela maioria ahsoluta, determinará o arquivamento, definitivo e irrecorrível da /
 
 mesma 2a - A Comissão de Sistematização terá o prazo de 03 (três) dias paradeliberar e encaminhar à Mesa Di retora o seu parecer com o texto final do Proje - to.
 
@@ -2539,7 +2539,7 @@ CjAPímo iv Disposições Serajs e Transitórias>
 
 Art. 37> — Esta Resolução poderá ser modificada por enenda de , inioiatlva da Mesa Diretora ou subsorita por 3/3 ( ^ um terço) dos Vereadores\*'t 1 - Compete a Comissão de Slstematização dar pare- eer sobre as propostas ds alteração de gue trata este artigo. 2 A proposta tramitará em regime de urgência e / ' sofrerá única discussão e votação, sendo neoeesá l rio o voto favorável de 2/2 (dois terços) dos V^ readores para aprová-la
 
-Art 38 A Mesa Diretora regulamentará, dentro de 15 dias, contados da publicação desta Eesoluçõo\*, a ma de remuneração daqueles que, a qualquer titulo', trabalharam na elaboração da Lei Orgânica do MuniejÇ pio de Zracunhaén, desde a sessão de instalação o- corrida em 25 (vinte s cinco) de novembro de 1989 ( mil novecentos e oitenta e nove).
+Art 38 A Mesa Diretora regulamentará, dentro de 15 dias, contados da publicação desta Eesoluçõo\*, a ma de remuneração daqueles que, a qualquer titulo', trabalharam na elaboração da Lei Orgânica do MuniejÇ pio de Zracunhaén, desde a sessão de instalação ocorrida em 25 (vinte s cinco) de novembro de 1989 ( mil novecentos e oitenta e nove).
 
 Art. 39S — Esta Resolução entra am vigor na data de sua publica 9^
 
@@ -2643,13 +2643,13 @@ Art. 16a - Encerrada a discussão, passar—se-á imediatamente à votação do 
 
 - continuação - 5 -
 
--o todos os membros presentes 12 - As deliberações serão tomadas pela maioria dos membros da Comissão, que votarão a favor ou con tra ó parecer do Relator, ou ainda com restri- / ções Resta hipótese, deverá ser apresentada ime, diatamente e por esorito a proposta de alteração do parecer, pára apreciação também imediata, co mo preliminar. Hão formalizada a proposta de al% teração, o voto será havido como favorável ao pa recer. 22 - Em caso de proposta de alteração do parecer, / deverá a mesma ser apreciada antes do parecer, a qual aprovada deverá fazer parte do parecer, ca so contrário, será o parecer submetido a votação em sua forma original. 32 - A Presidente da comissão aplicãse o disposto / no Artigo 8s - Parágrafo 12 e 22. 42 - Aprovada a matéria, será encaminhada à Mesa Di retora, para o seu procedimento regimental. 52 - Das reuniões das Comissões, serão lavradas a- tas suscintas com o registro das mat'rias vota - das e dos votos favoráveis, contrários ou com r restrições dadas às proposições.
+-o todos os membros presentes 12 - As deliberações serão tomadas pela maioria dos membros da Comissão, que votarão a favor ou con tra ó parecer do Relator, ou ainda com restri- / ções Resta hipótese, deverá ser apresentada ime, diatamente e por esorito a proposta de alteração do parecer, pára apreciação também imediata, co mo preliminar. Hão formalizada a proposta de al% teração, o voto será havido como favorável ao pa recer. 22 - Em caso de proposta de alteração do parecer, / deverá a mesma ser apreciada antes do parecer, a qual aprovada deverá fazer parte do parecer, ca so contrário, será o parecer submetido a votação em sua forma original. 32 - A Presidente da comissão aplicãse o disposto / no Artigo 8s - Parágrafo 12 e 22. 42 - Aprovada a matéria, será encaminhada à Mesa Di retora, para o seu procedimento regimental. 52 - Das reuniões das Comissões, serão lavradas atas suscintas com o registro das mat'rias vota - das e dos votos favoráveis, contrários ou com r restrições dadas às proposições.
 
 #### CAPÍTULO III Do Pro.ieto de Lei Orgânica
 
 SEÇ^O I Do Anteprojeto
 
-Art. 172-0 Projeto de ". Leiu,.. „ da lei Orgânica Municipal S precedido de um anteprojeto consolidado, elaborado na forma desta Resolução, pela Comissão de Sistema- tização.
+Art. 172-0 Projeto de ". Leiu,.. „ da lei Orgânica Municipal S precedido de um anteprojeto consolidado, elaborado na forma desta Resolução, pela Comissão de Sistematização.
 
 Parágrafo Único - Para agilizar os trabalhos a Mesa Diretora poderá adotar um texto básico, a ser subme tido para apreciação da Comissão de sistematização.
 
@@ -2659,7 +2659,7 @@ Parágrafo Único - Para agilizar os trabalhos a Mesa Diretora poderá adotar um
 
 /SEÇÃO II Ho Pro.ieto
 
-Art'. . 19^ - Concluído o anteprojeto, o Relator da Comissão de / Sistematização terá o prazo de 06 (seis dias corri dos para apresentar relatório fundamentado, apresen tando toda a matéria sistematizada a ser regulada na lei Orgânica, inclusive Preâmbulo, Disposições / Gerais Transitórias e a exposição de motivos' Art, 202 - Publicado o anteprojeto a que se refere o artigo an terior, será aberto um prazo de 06 (seis) dias úteis destinados à sua discussão e a apresentação de emen das, ia - Encerrada a discussão, o Relator terá o prazo de 03 (três) dias úteis para emitir parecer sobre as emendas, devendo concluí-lo com a apresentação de substitutivo, que uma vez publicado, será em / iseguida submetido à discussão e votação na Comis são de Sistematizaçãoí 22 - As deliberações da ^Omissão exigirão maioria de votos, cabendo ao Presidente, além do voto connmfj quando for o caso, o voto de desempate, 32 - 0 voto será pela rejeitção, pela aprovação ou / pela aprovação com restrições. 4\* - Cada membro da Comissão poderá, no momento da / votação, apresentar a justificativa escrita ou o- ral do seu voto.
+Art'. . 19^ - Concluído o anteprojeto, o Relator da Comissão de / Sistematização terá o prazo de 06 (seis dias corri dos para apresentar relatório fundamentado, apresen tando toda a matéria sistematizada a ser regulada na lei Orgânica, inclusive Preâmbulo, Disposições / Gerais Transitórias e a exposição de motivos' Art, 202 - Publicado o anteprojeto a que se refere o artigo an terior, será aberto um prazo de 06 (seis) dias úteis destinados à sua discussão e a apresentação de emen das, ia - Encerrada a discussão, o Relator terá o prazo de 03 (três) dias úteis para emitir parecer sobre as emendas, devendo concluí-lo com a apresentação de substitutivo, que uma vez publicado, será em / iseguida submetido à discussão e votação na Comis são de Sistematizaçãoí 22 - As deliberações da ^Omissão exigirão maioria de votos, cabendo ao Presidente, além do voto connmfj quando for o caso, o voto de desempate, 32 - 0 voto será pela rejeitção, pela aprovação ou / pela aprovação com restrições. 4\* - Cada membro da Comissão poderá, no momento da / votação, apresentar a justificativa escrita ou oral do seu voto.
 
 **Art. 212** - Encerrada a discussão e votação, o Relator terá o / prazo de 10 (dez) dias corridos para elaborar o seu relatório com o projeto consolidado, e^caminhando o texto ao Presidente da Mesa Diretora
 

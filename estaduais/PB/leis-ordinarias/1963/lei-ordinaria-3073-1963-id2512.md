@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legisiativo decreta 
 
 **Art. 2º** - Fica, ainda, o Govêrno do Estado autorizado a a - brir o crédito especial necessário ao atendimento da presente, Lei, no corrente exercício.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Esado da Paráíba, em João Pessoa, 18 de Setembro de 1963; 75º da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Esado da Paráíba, em João Pessoa, 18 de Setembro de 1963; 75º da Proclamação da República.
 
 : 63ął

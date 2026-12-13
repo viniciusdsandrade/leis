@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O Govêrno do Estado, através da Secretaria d e Educação e Cultura e de seus órgãos técnicos, providenciará todos os meios ne cessários, perante a Diretoria do Ensino Secundário, no sentido de autorização para o seu funcionamento e de sua instalação.
 
-**Art. 3º** - Ficam criados (13) cargos de Professor Catedrá- tico, de provimento efetivo, respectivos às cátedras de que são fundadores, Ní- vel F-14, e correspondentes às cadeiras das diversas séries, devendo o poder público fazer as nomeações à medida que funcionem as mesmas.
+**Art. 3º** - Ficam criados (13) cargos de Professor Catedrático, de provimento efetivo, respectivos às cátedras de que são fundadores, Nível F-14, e correspondentes às cadeiras das diversas séries, devendo o poder público fazer as nomeações à medida que funcionem as mesmas.
 
 **§ 19** - Para o ato de nomeação, serão exigidos dos candida tos os requisitos previstos na Lei Orgânica do Ensino Secundário.
 
@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 -
 
-**Art. 49** - O corpo administrativo compor-se-á de um Dire- tor, cargo em comissão, Nível F-15, de um Secretário, cargo de provimento efetivo, Nível F-12 e de um Bibliotecário-Arquivista e de um Tesoureiro, car - gos de provimento em comissão, Nível F-11, os demais funcionários serão a - proveitados dos quadros do magistério primário e secundário oficial.
+**Art. 49** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Nível F-15, de um Secretário, cargo de provimento efetivo, Nível F-12 e de um Bibliotecário-Arquivista e de um Tesoureiro, car - gos de provimento em comissão, Nível F-11, os demais funcionários serão a - proveitados dos quadros do magistério primário e secundário oficial.
 
 **Parágrafo único** - Os cargos de Secretário e Bibliotecário- -Arquivista serão preenchidos por funcionários que possuam certificado de cur sos especializados.
 

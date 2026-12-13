@@ -1103,7 +1103,7 @@ Art. 103 A sala de recursos multifuncionais é atendida por professor habilitado
 para os estudantes público alvo da Educação Especial.
 Art. 104 O atendimento na sala de recursos multifuncionais ocorre no contraturno e de acordo com a disponibilidade dos/as estudantes.
 Art. 105 São atribuições do/a professor/a da sala de recursos multifuncionais:
-I-identificar, elaborar, produzir e organizar serviços e recursos pedagógicos de acessibilidade e estratégias de ensino- aprendizagem, considerando as
+I-identificar, elaborar, produzir e organizar serviços e recursos pedagógicos de acessibilidade e estratégias de ensino-aprendizagem, considerando as
 necessidades específicas dos estudantes público alvo da Educação Especial;
 II-elaborar e executar Plano de Desenvolvimento Individual (PDI), avaliando a funcionalidade e aplicabilidade dos recursos pedagógicos e de
 acessibilidade;
@@ -1469,7 +1469,7 @@ Municipal de Educação, em conformidade com a legislação vigente.
 Art. 139 São atribuições do professor em regência de classe:
 I- planejar e ministrar aulas, coordenando o processo de ensino e aprendizagem nas diferentes etapas e/ou modalidades de ensino;
 II- elaborar e executar programas educacionais;
-III- selecionar e elaborar o material didático utilizado no processo ensino- aprendizagem;
+III- selecionar e elaborar o material didático utilizado no processo ensino-aprendizagem;
 IV- organizar a sua prática pedagógica, observando o desenvolvimento do conhecimento nas diversas áreas, as características sociais e culturais
 do(a) estudante e da comunidade em que a Unidade Escolar se insere, bem como as demandas sociais conjunturais;
 V- elaborar, acompanhar e avaliar projetos pedagógicos e propostas curriculares;

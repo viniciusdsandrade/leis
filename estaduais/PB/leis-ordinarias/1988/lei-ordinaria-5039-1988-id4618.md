@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica reconhecida de Utilidade Pública o Clube das Mães "INÁCIA BULCÃO AIRES, com sede e fôro na cidade de São João do Cariri, Estado da Paraíba.
 
-**Art. 28** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 28** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 

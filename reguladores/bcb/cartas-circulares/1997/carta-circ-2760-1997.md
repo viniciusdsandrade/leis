@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002760
 
 Dispoe sobre registro no sistema RECOR de operacoes de credito rural alongadas ou renegociadas ao amparo da Lei n. 9.138, de 29.11.95, e da Resolucao n. 2.238, de 31.01.96.
 
-Comunicamos, a pedido da Secretaria do Tesouro Nacio- nal, que fica alterada, de 15.08.97 para 29.08.97, a data estabeleci- da no item 1, inciso III, da Carta-Circular n. 2.753, de 22.07.97, para cadastrar ou recadastrar no sistema Registro Comum de Operacoes Rurais (RECOR) as operacoes de credito rural alongadas ou renegocia- das ao amparo da Lei n. 9.138, de 29.11.95, e da Resolucao n. 2.238, de 31.01.96.
+Comunicamos, a pedido da Secretaria do Tesouro Nacional, que fica alterada, de 15.08.97 para 29.08.97, a data estabelecida no item 1, inciso III, da Carta-Circular n. 2.753, de 22.07.97, para cadastrar ou recadastrar no sistema Registro Comum de Operacoes Rurais (RECOR) as operacoes de credito rural alongadas ou renegocia- das ao amparo da Lei n. 9.138, de 29.11.95, e da Resolucao n. 2.238, de 31.01.96.
 
 Brasilia, 22 de agosto de 1997.
 

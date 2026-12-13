@@ -319,43 +319,43 @@ Cateter Stingray LP
 
 80003 - MATERIAL - Alteração/Inclusão/Exclusão da indicação de uso, contraindicações e precauções em registro. / 0143350204
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 
 8042 - MATERIAL - Alteração/Inclusão/Exclusão de apresentação comercial em registro. / 2057945194
 
-STENT URETERAL POLARIS ULTRA COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ ULTRA COM FIO GUIA ZIPWIRE™
 
 25351.467197/2011-12 / 10341350669
 
 80003 - MATERIAL - Alteração/Inclusão/Exclusão da indicação de uso, contraindicações e precauções em registro. / 0217168196
 
-STENT URETERAL POLARIS ULTRA COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ ULTRA COM FIO GUIA ZIPWIRE™
 
 25351.467197/2011-12 / 10341350669
 
 8046 - MATERIAL - Alteração de fabricante em registro - Inclusão / Substituição / Exclusão de fabricante ou unidade fabril, ou alteração dos endereços. / 0217136198
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 
 80003 - MATERIAL - Alteração/Inclusão/Exclusão da indicação de uso, contraindicações e precauções em registro. / 0217055198
 
-STENT URETERAL POLARIS ULTRA COM FIO GUIA ZIPWIRE
+STENT URETERAL POLARIS™ ULTRA COM FIO GUIA ZIPWIRE™
 
 25351.467197/2011-12 / 10341350669
 
 8042 - MATERIAL - Alteração/Inclusão/Exclusão de apresentação comercial em registro. / 0217144199
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 
 8046 - MATERIAL - Alteração de fabricante em registro - Inclusão / Substituição / Exclusão de fabricante ou unidade fabril, ou alteração dos endereços. / 0217018193
 
-STENT CONTOUR COM FIO GUIA ZIPWIRE
+STENT CONTOUR™ COM FIO GUIA ZIPWIRE™
 
 25351.467443/2011-34 / 10341350670
 

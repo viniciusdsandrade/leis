@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica denominada Escola Estadual de 10 grau "Benedito Marinho da Costa", a Escola de 19 Grau do Municipio de Nova Floresta, localizada na cidade de Nova Floresta.
 
-**Art. 2º** - Revogadas as disposições em contrário, es- ta Lei entrarã em vigor na data da sua publicação. • João PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em Pessoa, 13 de dezembro de 1983;950 da Proclamação da República. Jose Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 2º** - Revogadas as disposições em contrário, esta Lei entrarã em vigor na data da sua publicação. • João PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em Pessoa, 13 de dezembro de 1983;950 da Proclamação da República. Jose Jackson Carneiro de Carvalho Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 15112/ 1983 Suleide

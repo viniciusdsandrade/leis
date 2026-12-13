@@ -27,7 +27,7 @@ Municipal de Vereadores de Exu-PE APROVOU, em sessão ordinária
 realizada no dia 16 de abril de 2026, e eu SANCIONO e
 PROMULGO a seguinte lei:
 Art. 1º - Ficam revisados em 4,26% (quatro inteiros e vinte e seis
-centésimos por cento) os vencimentos- base dos servidores públicos
+centésimos por cento) os vencimentos-base dos servidores públicos
 da Câmara Municipal de Exu/ PE, correspondente à recomposição
 inflacionária pelo IPCA acumulado no exercício de 2025.
 Art. 2º Fica assegurado que nenhum servidor público da Câmara

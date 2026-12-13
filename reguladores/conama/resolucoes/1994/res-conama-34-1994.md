@@ -19,15 +19,15 @@ RESOLUÇÃO CONAMA nº 34, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Sergipe.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Sergipe.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições
 
-Biomas que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199255, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos es- tágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, e a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Sergipe, resolve:
+Biomas que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199255, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, e a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Sergipe, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversi- dade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
-**Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos na- turais de sucessão, após supressão total ou parcial da vegetação primária por ações antró- picas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
+**Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos naturais de sucessão, após supressão total ou parcial da vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
 **Art. 3o** Os estágios em regeneração da vegetação secundária a que se refere o artigo 6 do Decreto no 750/93, passam a ser assim definidos: o
 
@@ -69,7 +69,7 @@ i) A florística está representada em maior freqüência por: Sclerolobium dens
 
 III - Estágio avançado de regeneração:
 
-a) fisionomia arbórea dominante sobre as demais, formando dossel fechado e relati- vamente uniforme no porte, podendo apresentar árvores emergentes;
+a) fisionomia arbórea dominante sobre as demais, formando dossel fechado e relativamente uniforme no porte, podendo apresentar árvores emergentes;
 
 b) espécies emergentes ocorrendo com diferentes graus de intensidade;
 
@@ -77,7 +77,7 @@ c) copas superiores, horizontalmente amplas;
 
 d) distribuição diamétrica de grande amplitude: com DAP médio acima de 14 cm e altura média acima de 12 m;
 
-e) epífitas, presentes em grande número de espécies e com grande abundância, prin- cipalmente na floresta ombrófila; f ) trepadeiras geralmente lenhosas, e ricas em espécies;
+e) epífitas, presentes em grande número de espécies e com grande abundância, principalmente na floresta ombrófila; f ) trepadeiras geralmente lenhosas, e ricas em espécies;
 
 g) serapilheira abundante;
 
@@ -85,7 +85,7 @@ h) grande diversidade biológica;
 
 i) extrato herbáceo, arbustivo, e um notadamente arbóreo;
 
-j) florestas neste estágio podem apresentar fisionomia semelhante à vegetação pri- mária;
+j) florestas neste estágio podem apresentar fisionomia semelhante à vegetação primária;
 
 l) subosque normalmente menos expressivo do que no estágio médio;
 
@@ -97,9 +97,9 @@ n) a florística está representada em maior freqüência: Tabebuia spp (pau-d�
 
 **Parágrafo único.** As restingas serão objeto de regulamentação específica.
 
-**Art. 5o** Os parâmetros de altura média e DAP médio definidos nesta Resolução, excetu- ando-se manguezais e restingas, estão válidos para todas as demais formações florestais existentes no território do Estado de Sergipe previstas no Decreto no 750/93, os demais parâmetros podem apresentar diferenciações em função das condições de relevo, clima e solos locais, e do histórico do uso da terra.
+**Art. 5o** Os parâmetros de altura média e DAP médio definidos nesta Resolução, excetuando-se manguezais e restingas, estão válidos para todas as demais formações florestais existentes no território do Estado de Sergipe previstas no Decreto no 750/93, os demais parâmetros podem apresentar diferenciações em função das condições de relevo, clima e solos locais, e do histórico do uso da terra.
 
-**Art. 6o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 6o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 HENRIQUE BRANDÃO CAVALCANTI - Presidente do Conselho ROBERTO SÉRGIO STUDART WIEMER - Secretário-Executivo Substituto
 

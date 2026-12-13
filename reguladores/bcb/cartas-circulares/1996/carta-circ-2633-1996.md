@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002633
 
 Esclarece a respeito do ajuste nas quantidades equivalentes de produto, de que trata o inciso IV do art. 1. da Resolucao n. 2.241, de 05.02.96.
 
-Esclarecemos que, para fins do ajuste nas quantidades equivalentes de produto, de que trata o inciso IV do art. 1. da Reso- lucao n. 2.241, de 05.02.96, devem ser consideradas tambem as despe- sas decorrentes da classificacao oficial obrigatoria.
+Esclarecemos que, para fins do ajuste nas quantidades equivalentes de produto, de que trata o inciso IV do art. 1. da Resolucao n. 2.241, de 05.02.96, devem ser consideradas tambem as despesas decorrentes da classificacao oficial obrigatoria.
 
 Brasilia, 08 de marco de 1996.
 

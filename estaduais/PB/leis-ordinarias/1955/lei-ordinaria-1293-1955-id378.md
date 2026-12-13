@@ -21,7 +21,7 @@ LEI N. 1.293, de 22 de outubro Abre,, pela Secretaria de E 22 a6ã° 220.000,00 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sonciono a seguinte Lei:
 
-**Art. 18** - Fica aberto à Secretaria de Educa- ção e Saúdo, o crédito especial de " 220.000,00 (duzentos e vin- te mil cruzeiros), destinado a dotação de onze (11) cargos de Pro fessor Catedrítico, padrão "O", lotados na Escola Politécnica da Paraíba, durante o período de ecosto a dezembro do corrente ano.
+**Art. 18** - Fica aberto à Secretaria de Educação e Saúdo, o crédito especial de " 220.000,00 (duzentos e vinte mil cruzeiros), destinado a dotação de onze (11) cargos de Pro fessor Catedrítico, padrão "O", lotados na Escola Politécnica da Paraíba, durante o período de ecosto a dezembro do corrente ano.
 
 **Art. 20** - Revogam-se as disposições em con - trário. Palácio do Govôrno do Estado de Paraíba, em João Peseca, 23 de outubro de 1955, 678 da Proclamação da Repúb11 prisa ca. •
 

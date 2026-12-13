@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.979 , de 27 de dezembro de 19 62 Autoriza o Govêrno do Istado a abrir crédi- to especiol para o fim que especifica.
+LEI N. 2.979 , de 27 de dezembro de 19 62 Autoriza o Govêrno do Istado a abrir crédito especiol para o fim que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

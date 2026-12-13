@@ -17,17 +17,17 @@ m GOVERNO DA PARA1BA
 
 LEI N. 0 s. 996 , de 06 de dezembro de 19 94
 
-Reconhece de Utilidade Pública a As- sociação dos Pequenos Produtores Ru- rais no Sítio Tapera e dá outras pro vidências.
+Reconhece de Utilidade Pública a Associação dos Pequenos Produtores Rurais no Sítio Tapera e dá outras pro vidências.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lO - Fica reconhecida de Utilidade Pública a Associação dos Pequenos Produtores Rurais do Sítio Tapera, Muni- cípio de Olho D'Ãgua, neste Estado.
+Art. lO - Fica reconhecida de Utilidade Pública a Associação dos Pequenos Produtores Rurais do Sítio Tapera, Município de Olho D'Ãgua, neste Estado.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da República.
 
 '2...--c.- C!CERO DE
 

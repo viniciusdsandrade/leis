@@ -23,7 +23,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 19** - Fica instituido na Assembléia Legislativa Estadual de Alagoas, o Sistema de Divulgação das Resenhas dos Atos do Poder Legislativo Estadual.
 
-**Art. 29** - Os atos de que trata o "CAPUT" da presente resolu- ção serão divulgadas no Diário Oficial do Estado (DOE) e pelos veí culos de comunicação oficial do Estado, em horário previamente es tabelecidos pela Mesa da Assembléia, consoante ao art. 304, parágra fo 39 da Resolução 369 de janeiro de 1993.
+**Art. 29** - Os atos de que trata o "CAPUT" da presente resolução serão divulgadas no Diário Oficial do Estado (DOE) e pelos veí culos de comunicação oficial do Estado, em horário previamente es tabelecidos pela Mesa da Assembléia, consoante ao art. 304, parágra fo 39 da Resolução 369 de janeiro de 1993.
 
 **Art. 3º** - Compete à Mesa da Assembléia Legislativa, após en tendimento com a Direção das referidas emissoras, estabelecer parã metros com referência aos dias, horários e o tempo de duração ¿ RESENHA.
 

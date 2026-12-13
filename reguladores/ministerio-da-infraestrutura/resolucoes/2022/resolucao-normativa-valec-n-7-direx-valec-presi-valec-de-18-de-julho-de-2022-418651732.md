@@ -163,13 +163,13 @@ II - Durante e após a execução contratual: o Superintendente ou Chefe de Asse
 
 **§5º** A autoridade competente poderá declarar extinto o processo a qualquer tempo, caso julgue procedente as justificativas apresentadas pelo interessado, por meio de decisão devidamente fundamentada, ou quando reconhecer a decadência ou prescrição.
 
-**Art. 10.** Aquele que, no exercício de suas competências, tiver conhecimento de qualquer irregularidade que possa ensejar a aplicação das sanções previstas nesta norma e não tomar as medidas cabíveis, retardando ou omitindo-se no seu dever, incidirá em falta disciplinar, sujeitando- se à apuração de responsabilidade.
+**Art. 10.** Aquele que, no exercício de suas competências, tiver conhecimento de qualquer irregularidade que possa ensejar a aplicação das sanções previstas nesta norma e não tomar as medidas cabíveis, retardando ou omitindo-se no seu dever, incidirá em falta disciplinar, sujeitando-se à apuração de responsabilidade.
 
 ##### Seção V — Dos Impedimentos e da Suspeição
 
 **Art. 11.** Aplicam-se às autoridades competentes para decidir o Processo Sancionatório as regras de impedimento e suspeição da Lei nº 9.784/1999, que regula o processo administrativo no âmbito da Administração Pública.
 
-**§1º** A autoridade que incorrer em impedimento deve comunicar o fato ao seu substituto, abstendo- se de atuar.
+**§1º** A autoridade que incorrer em impedimento deve comunicar o fato ao seu substituto, abstendo-se de atuar.
 
 **§2º** A omissão do dever de comunicar o impedimento constitui falta grave, para efeitos disciplinares.
 

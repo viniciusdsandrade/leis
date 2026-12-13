@@ -33,7 +33,7 @@ LEI Nº 845, de 29 de novembro de 1952. Autoriza o Govêrno do Estado a
 
 - 181 - conceder pensao.
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a Ana da Costa Lins, viúva do funcionário público faleci- do, Júlio Lins Pessoa de Mélo, uma pensão mensal de Cr$ 242,50 (du- zentos e quarenta e dois cruzeiros e cinquenta centavos).
+**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a Ana da Costa Lins, viúva do funcionário público falecido, Júlio Lins Pessoa de Mélo, uma pensão mensal de Cr$ 242,50 (duzentos e quarenta e dois cruzeiros e cinquenta centavos).
 
 **Art. 2º** - Para atender as despesas decorrentes da presente lei, o Govêrno do Estado abrirá um crédito especial até a importância de Or$ 3.000,00 (três mil cruzeiros).
 
@@ -45,4 +45,4 @@ PRESIDENTE
 
 12 SECRETARIO Fernando Paulo Carrilho Milanes 2° SECRETARIC
 
-LEI Nº 846, de 29 de novembro de 1952. Autoriza a concessao de aumento de aumento de pensao a Eliza Xavier de Oli- veira.
+LEI Nº 846, de 29 de novembro de 1952. Autoriza a concessao de aumento de aumento de pensao a Eliza Xavier de Oliveira.

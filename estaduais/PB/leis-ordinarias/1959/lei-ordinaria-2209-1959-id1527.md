@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI N.° 2.209, DE 19 DE DEZEMBRO manga dioceito do pie e tage
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arbo 19 - Fica criado no municipio de Itaperan sa, o distrito de Pedra de Fumo, com séde no povoado do mesmoso mo, que é elevado à categoria de v1la e cujos llnites são on ae guintess
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arbo 19 - Fica criado no municipio de Itaperan sa, o distrito de Pedra de Fumo, com séde no povoado do mesmoso mo, que é elevado à categoria de v1la e cujos llnites são on ae guintess
 
 a) AO MORTE: Com o distrito da sódo, do Pogo à roelra ao Alacho de Emas, onde crusa a estrada de Genipapo a Pe dra de Fumo; de 40 SUL: Con o mnicípio de Princena Isabe) pela cuntada de Berra Lavadalra até o Riacho Gravatés
 
@@ -27,7 +27,7 @@ e) A LESI: Con o amicípio de Piencó, pelo lad to do Riacho Gravaté, até o Pa
 
 e) A OBSIM: Com o distrito de São Boaventura , do Blacho Suas, onda cruza a estrada de Genipapo a Pedra de Ja- no, ramo a oundada da ferra do Poço do Bol, seguindo pelo divi- nos das águas até igual o Poço do Datra, del com o novo diatri- to de Curral Talho, soguindo alade pelo divisor das águas, até e corra de Lavadalta, melofplo de Prinonra Jeabo]. Arto 28 - Fios criado no diatrito de Podre Puno um Cartório de Regietro Civil de Pessoaa Naturais, na SOR ma da Lei.
 
-**Art. 30** - É criado un Conisseriado de Polícia, que terá a mesma jurisdição do distrito instituido pela presen- te Lei, devendo ser provido das respectivas autoridades, na for aa prevista en lei.
+**Art. 30** - É criado un Conisseriado de Polícia, que terá a mesma jurisdição do distrito instituido pela presente Lei, devendo ser provido das respectivas autoridades, na for aa prevista en lei.
 
 ASSEMBLEIA LEGISLATIVA DA PARAIBA - 2 -
 

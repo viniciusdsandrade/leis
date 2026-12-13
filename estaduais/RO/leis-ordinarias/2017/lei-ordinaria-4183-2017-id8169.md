@@ -19,7 +19,7 @@ Assembleia Legislativa do Estado de Rondônia
 
 LEI N° 4.183, DE 16 DE NOVEMBRO DE 2017.
 
-Altera dispositivo da Lei n° 3.500, de 19 de janeiro de 2015, que "Fixa o subsídio do Governador, do Vice-Governador e de Se- cretário de Estado nos termos do § 2° do ar- tigo 28 da Constituição Federal."
+Altera dispositivo da Lei n° 3.500, de 19 de janeiro de 2015, que "Fixa o subsídio do Governador, do Vice-Governador e de Secretário de Estado nos termos do § 2° do artigo 28 da Constituição Federal."
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 

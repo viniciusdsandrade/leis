@@ -197,15 +197,15 @@ baixado_em: 2026-10-13
 
 **a)** cargos eletivos:
 
-um cargo de Procurador-Geral de Justiça;
+1) um cargo de Procurador-Geral de Justiça;
 
-um cargo de Subprocurador-Geral de Justiça; e
+2) um cargo de Subprocurador-Geral de Justiça; e
 
-um cargo de Corregedor-Geral.
+3) um cargo de Corregedor-Geral.
 
 **b)** cargos de provimento efetivo:
 
-quatorze cargos de Procurador de Justiça.
+1) quatorze cargos de Procurador de Justiça.
 
 **II –** na primeira instância:
 

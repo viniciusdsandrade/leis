@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI COMPLEMENTAR N. 156, DE 26 DE JANEIRO DE 2006**
 
-**“Revoga dispositivos das Leis Complemen-tares n. 67, de 29 de junho de 1999 e 144, de 4 de março de 2005.”**
+**“Revoga dispositivos das Leis Complementares n. 67, de 29 de junho de 1999 e 144, de 4 de março de 2005.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 

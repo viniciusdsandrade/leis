@@ -85,7 +85,7 @@ A Política de Apoio Institucional e de Patrocínio foi elaborada em consonânci
 
 Entende-se por apoio institucional a recomendação do Ipea a iniciativa de terceiro, com o fim de conceder aval a evento, sem investimento de recursos financeiros.
 
-Entende-se por patrocínio o apoio financeiro concedido a eventos de caráter técnico- científico de iniciativa de terceiros, que agregue valor à marca Ipea e esteja alinhado às estratégias e objetivos institucionais, promovendo e ampliando o relacionamento do Instituto com seus públicos de interesse.
+Entende-se por patrocínio o apoio financeiro concedido a eventos de caráter técnico-científico de iniciativa de terceiros, que agregue valor à marca Ipea e esteja alinhado às estratégias e objetivos institucionais, promovendo e ampliando o relacionamento do Instituto com seus públicos de interesse.
 
 2.OBJETIVO
 

@@ -19,8 +19,8 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3069, DE 10 DE SETEMBRO DE 19 63. Estabelece contagem de tempo de serviço.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica aesegurado ao Serventuário da Justiça que exercer cumulativamente a função de Escrivão Elei- toral, o direito de adicionar, somente para efeito de aposenta doria, o tempo de serviço prestado à Justiça Eleitoral.
+**Art. 18** - Fica aesegurado ao Serventuário da Justiça que exercer cumulativamente a função de Escrivão Eleitoral, o direito de adicionar, somente para efeito de aposenta doria, o tempo de serviço prestado à Justiça Eleitoral.
 
 Art. 2e - Esta Lei entrará em vigor a partir- da data de sua publicação, revogadas as disposições em contrá- I10. Paço da /'gembléia Legislativa do Estado da Paraíba, em João Pessoa, 10 de setembro de 1963. Camisa lant PRESIDENTE 1° SECRETÁRIO 2° SECRETARIO

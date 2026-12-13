@@ -167,7 +167,7 @@ Instrumental Cirúrgico para Sistema de Placas TDM
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-STENT VASCULAR E-LUMINEXX
+STENT VASCULAR E-LUMINEXX™
 
 25351.000817/2015-11 / 80689090074
 
@@ -193,7 +193,7 @@ BD Trucount Controls
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0164835245
 
-BD Multitest 6-color TBNK
+BD Multitest™ 6-color TBNK
 
 25351.135180/2020-42 / 10033430814
 

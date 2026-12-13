@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.900 , de 9 de de 19 62 agosto Autoriza o Poder Exe cutivo a abrir pela Secre- taria da Viaçao e Obras Pu pina e espection, part para
+LEI N. 2.900 , de 9 de de 19 62 agosto Autoriza o Poder Exe cutivo a abrir pela Secretaria da Viaçao e Obras Pu pina e espection, part para
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -44,5 +44,3 @@ Equipamentos e Instalações
 Tratores e equipamentos rodoviários e agrícolas....... 280.000,00
 
 TOTAL .........................................................NCR$ 280.000,00
-
-SEITE \\\*Arabisch 2

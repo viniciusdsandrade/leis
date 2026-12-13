@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, usando das atribuições que lhe confere o ar
 
 a) até 5% (cinco por cento) do produto da arrecadação do imposto de circulação pelo Estado;
 
-b) dotações orçamentárias e outros créditos destina- dos aos serviços de água e esgoto do Estado não administrados por entidades autônomas;
+b) dotações orçamentárias e outros créditos destinados aos serviços de água e esgoto do Estado não administrados por entidades autônomas;
 
 c) juros, dividendos, indenizações e quaisquer outras receitas derivadas da aplicação dos recursos do próprio FEAG;
 
@@ -45,17 +45,17 @@ PIRE CADO NO D. OFICIAL DESTA DATA Em 0// / 1267 пер. ст 20/467
 
 **Art. 3º** - A CAGEPA terá por finalidade:
 
-a) formular, para encaminhamento ao Conselho do Secreta- riado, a política geral de saneamento básico do Estado, sobretudo no que res - peita ao planejamento, implantação, modernização, complementação, ampliação e operação de serviços de água e esgoto;
+a) formular, para encaminhamento ao Conselho do Secretariado, a política geral de saneamento básico do Estado, sobretudo no que res - peita ao planejamento, implantação, modernização, complementação, ampliação e operação de serviços de água e esgoto;
 
 b) movimentar e administrar os recurgos do FEAG;
 
 - 3 -
 
-c) planejar, implantar, modernizar, complementar, ampli ar e operar os serviços de água e esgoto do Estado não subordinados a entida- des autonomas;
+c) planejar, implantar, modernizar, complementar, ampli ar e operar os serviços de água e esgoto do Estado não subordinados a entidades autonomas;
 
 d) constituir e participar de emprésas de caráter local, pa ra administração de serviços de água e esgoto, sempre que econômicamente re comendável;
 
-e) administrar, mediante convênio, serviços de água e es- goto implantados por entidades públicas federais ou municipais;
+e) administrar, mediante convênio, serviços de água e esgoto implantados por entidades públicas federais ou municipais;
 
 f) promover a extinção, fusão ou desdobramento de empre sas estaduais destinadas à exploração de serviços de água e esgoto;
 
@@ -63,17 +63,17 @@ g) propor e contratar, mediante autorização do Conselho do Secretariado, em pr
 
 h) contratar os serviços técnicos e administrativos neces - sários ao desenvolvimento de suas atividades.
 
-**Parágrafo único** - As operações financeiras a título onero. so que vierem a ser contratadas de acôrdo com a alínea "g", deste artigo, pode rão ser garantidas, isolada ou conjuntamente, pelo Tesouro do Estado, pelo Ban- co do Estado da Paraíba S/A (BEP), pelos recursos do FEAG e por outras for - mas de garantia permitidas em lei.
+**Parágrafo único** - As operações financeiras a título onero. so que vierem a ser contratadas de acôrdo com a alínea "g", deste artigo, pode rão ser garantidas, isolada ou conjuntamente, pelo Tesouro do Estado, pelo Banco do Estado da Paraíba S/A (BEP), pelos recursos do FEAG e por outras for - mas de garantia permitidas em lei.
 
 **Art. 4º** - A CAGEPA terá os órgãos essenciais às socieda des anônimas, definidos em lei e os órgãos administrativos indispensáveis à boa execução dos seus trabalhos, definidos nos respectivos Estatutos, e será administrada por uma Diretoria composta de três membros, eleitos em Assem
 
 - 4 - bléia Geral, com mandato de três anos, renovável, e atribuições estatutariamen te fixadas.
 
-**Art. 5º** - O Poder Executivo incorporará à CAGEPA, sob a forma de capital, de uma só vez ou progressivamente, o acêrvo constituído pelo patrimônio do Departamento de Obras e Saneamento do Estado (DOSE) e pe lo patrimônio dos serviços de água e esgoto implantados ou em implantação pe- lo Estado e não subordinados à administração de entidades autonomas.
+**Art. 5º** - O Poder Executivo incorporará à CAGEPA, sob a forma de capital, de uma só vez ou progressivamente, o acêrvo constituído pelo patrimônio do Departamento de Obras e Saneamento do Estado (DOSE) e pe lo patrimônio dos serviços de água e esgoto implantados ou em implantação pelo Estado e não subordinados à administração de entidades autonomas.
 
-**§ 19** - Serão igualmente incorporadas à CAGEPA, nos ter- mos dêste artigo, as ações de Emprêsas titulares da exploração de serviços de água e esgoto que tenham sido adquiridas ou venham a sê-lo pelo Estado ou por entidades autárquicas estaduais.
+**§ 19** - Serão igualmente incorporadas à CAGEPA, nos termos dêste artigo, as ações de Emprêsas titulares da exploração de serviços de água e esgoto que tenham sido adquiridas ou venham a sê-lo pelo Estado ou por entidades autárquicas estaduais.
 
-**§ 29** - Os bens e direitos ora atribuídos à CAGEPA passa- rão desde logo à sua posse e administração, devendo ser avaliados, para efeib de incorporação ao capital social, na forma da lei.
+**§ 29** - Os bens e direitos ora atribuídos à CAGEPA passarão desde logo à sua posse e administração, devendo ser avaliados, para efeib de incorporação ao capital social, na forma da lei.
 
 **§ 39** - Antes da respectiva incorporação e sempre que re - comendável técnica e econômicamente, poderão ser vendidos ou transferidos bens do acêrvo atribuído à CAGEPA nêste artigo, mediante, em cada caso, expo sição fundamentada do Secretário de Viação e Obras Públicas, aprovada pelo Co vernador do Estado e publicada no Diário Oficial. $ 49 - O produto das vendas que se fizerem nos termos do parágrafo anterior será, obrigatóriamente, incorporado ao capital social da CAGEPA, antes do fim do exercício em que ocorrer cada venda e, até a incor - poração, será contabilizado em conta especial.
 
@@ -83,11 +83,11 @@ h) contratar os serviços técnicos e administrativos neces - sários ao desenvo
 
 **Art. 6º** - O pessoal recrutado pela CAGEPA para os seus serviços será disciplinado pela legislação trabalhista e, em nenhuma hipótese, poderá obter a condição e direitos inerentes ao servidor público.
 
-**§ 19** - O sistema de remuneração do pessoal da CAGEPA bem como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de aprovados pelo Governador do Estado, nos termos fixados pelo regi- mento interno da Empresa.
+**§ 19** - O sistema de remuneração do pessoal da CAGEPA bem como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de aprovados pelo Governador do Estado, nos termos fixados pelo regimento interno da Empresa.
 
 **§ 29** - Aos servidores estaduais postos à sua disposição, me diante ato do Chefe do Poder Executivo, a CAGEPA poderá atribuir complemen tação salarial equivalente, no máximo, à diferença porventura existente entre o total dos vencimentos, direitos e vantagens que continuarem percebendo nos órgãos de origem e a remuneração fixada para igual função na CAGEPA, nos ter mos do parágrafo anterior.
 
-**Art. 7º** - A CAGEPA é declarada de utilidade pública, goza rá dos favores de desapropriação por utilidade pública na forma da legislação vigente, e seus atos constitutivos e modificativos, assim como seus bens, recei tas, serviços, direitos e operações serão isentos de quaisquer tributos estadu- ais.
+**Art. 7º** - A CAGEPA é declarada de utilidade pública, goza rá dos favores de desapropriação por utilidade pública na forma da legislação vigente, e seus atos constitutivos e modificativos, assim como seus bens, recei tas, serviços, direitos e operações serão isentos de quaisquer tributos estaduais.
 
 **Parágrafo único** - As custas e emolumentos de qualquer na tureza a que estiver sujeita a CAGEPA em qualquer repartição do Estado, inclu sive as subordinadas ao Poder Judiciário, serão pagos com a redução de 50% (cinquenta por cento).
 
@@ -99,8 +99,8 @@ h) contratar os serviços técnicos e administrativos neces - sários ao desenvo
 
 **§ 39** - Dentro de noventa dias a contar da constituição da CAGEPA sua Diretoria, através do Secretário de Viação e Obras Públicas, enca minhará ao Chefe do Poder Executivo o quadro de pessoal da entidade, para a provação, e a relação dos servidores do DOSE, indicando os que têm condições para prestar serviços à CAGEPA. $ 49 - O pessoal do DOSE que for admitido a prestar servi ços à CAGEPA poderá optar, em qualquer época, entre ser posto à disposição da Sociedade, sem perda do vínculo funcional de servidor público, ou integrar os quadros da CAGEPA, sob o regime da legislação trabalhista.
 
-**§ 59** - O regime disciplinar do pessoal que optar pela per- manência do vínculo funcional referido no parágrafo anterior será o da legisla- ção estadual, constituindo-se a CAGEPA delegada da Secretaria de Viação Obras Públicas para efeito da respectiva aplicação.
+**§ 59** - O regime disciplinar do pessoal que optar pela permanência do vínculo funcional referido no parágrafo anterior será o da legislação estadual, constituindo-se a CAGEPA delegada da Secretaria de Viação Obras Públicas para efeito da respectiva aplicação.
 
-**Art. 9º** - E autorizado o Poder Executivo a abrir, com vi- gência neste e no próximo exercício, crédito especial até o montante de Cr$... 500. 000. 000 (quinhentos milhões de cruzeiros), para ocorrer às despesas com a constituição e realização do capital inicial da CAGEPA.
+**Art. 9º** - E autorizado o Poder Executivo a abrir, com vigência neste e no próximo exercício, crédito especial até o montante de Cr$... 500. 000. 000 (quinhentos milhões de cruzeiros), para ocorrer às despesas com a constituição e realização do capital inicial da CAGEPA.
 
 **Art. 10** - Esta lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa 31 de dezembro de 1966; 789 da Proclamação da República.

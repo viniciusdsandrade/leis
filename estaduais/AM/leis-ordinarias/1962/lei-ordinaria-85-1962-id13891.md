@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI N.º 80, DE 31 DE DEZEMBRO DE 1962
 
-“TORNA gratuito o registro de nasci- mento, a celebração do casamento e a expedição de certidões de nascimentos e casamentos a pessoas pobres no sentido da lei e dá outras providências”
+“TORNA gratuito o registro de nascimento, a celebração do casamento e a expedição de certidões de nascimentos e casamentos a pessoas pobres no sentido da lei e dá outras providências”
 
 O GOVERNADOR DO ESTADO DO AMAZONAS.
 

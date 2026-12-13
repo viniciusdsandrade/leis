@@ -23,7 +23,7 @@ CAPITULO I Da Instituição, Regime e Fins da FUNDAC
 
 **Art. 1º** - Fica o Poder Executivo autorizado a instituir a Fundação Para o Desenvolvimento e Apoio Comunitário do Estado do Ama Zonas – FUNDAC, e se regerá por estatutos aprovados por Decreto do Governador do Estado.
 
-**Art. 2º** - A Fundação Para o Desenvolvimento e Apoio Comunitário do Estado do Ama Zonas - FUNDAC - será uma entidade autônoma e adquirirá personalidade jurídica a partir da inscrição, no registro civil das pessoas jurídicas, do seu ato constitutivo, com a qual serão apresentados os estatutos e o Decre-to que os aprovar.
+**Art. 2º** - A Fundação Para o Desenvolvimento e Apoio Comunitário do Estado do Ama Zonas - FUNDAC - será uma entidade autônoma e adquirirá personalidade jurídica a partir da inscrição, no registro civil das pessoas jurídicas, do seu ato constitutivo, com a qual serão apresentados os estatutos e o Decreto que os aprovar.
 
 **Art. 3º** - A FUNDAC gozará de autonomia administrativa e financeira e terá sede e foro na cidade de Manaus, vinculada ao Gabinete do Governador do Estado e jurisdição em todo o Estado do Amazonas.
 
@@ -31,7 +31,7 @@ CAPITULO I Da Instituição, Regime e Fins da FUNDAC
 
 a) Pelo imóvel pertencente ao Estado, localizado no Conjunto dos Secretários, na Rua 4, Casa nº 3, nesta cidade de Manaus, Estado do Amazonas, para cuja doação fica desde logo autorizado o Poder Executivo.
 
-b) de dotação orçamentária no valor de Cz$ 40.000.000,00 (quarenta milhões de cruza-dos) concedido através de um Crédito Adi-cional Especial e para cuja edição fica desde logo autorizado o Poder Executivo.
+b) de dotação orçamentária no valor de Cz$ 40.000.000,00 (quarenta milhões de cruzados) concedido através de um Crédito Adicional Especial e para cuja edição fica desde logo autorizado o Poder Executivo.
 
 **Art. 5º** - Constituem receitas da FUNDAC:
 
@@ -47,29 +47,29 @@ e) Rendas eventuais, inclusive as resultantes da prestação de serviços e prom
 
 f) Outras que lhes forem destinadas.
 
-**Art. 6º** - A FUNDAC tem como objetivo formular, implantar e planejar a política estadual de desenvolvimen-to das ações comunitárias, mediante o estudo dos problemas e planejamento das soluções, a orientação, coordenação, execução e fiscalização das entidades que executem atividades comunitárias.
+**Art. 6º** - A FUNDAC tem como objetivo formular, implantar e planejar a política estadual de desenvolvimento das ações comunitárias, mediante o estudo dos problemas e planejamento das soluções, a orientação, coordenação, execução e fiscalização das entidades que executem atividades comunitárias.
 
 **Art. 7º** - Fixam-se como diretrizes para a política estadual de ação comunitária a cargo da FUNDAC:
 
 I - Assegurar prioridade a execução de projetos e programas destinados às populações de baixa renda, principalmente aos moradores de favelas, de conjuntos habitacionais, de grupos de habitação transitória, aos ribeirinhos e aos sem terra.
 
-II - Planejar, coordenar, desenvolver e execu-tar projetos de construção de habitações populares, com o concurso e participação de comunidades beneficiadas, através de um regime de mutirão, com o aproveitamento preferencial da
+II - Planejar, coordenar, desenvolver e executar projetos de construção de habitações populares, com o concurso e participação de comunidades beneficiadas, através de um regime de mutirão, com o aproveitamento preferencial da
 
 mão-de-obra local, para faixas populacionais de baixa renda.
 
-III - Planejar, coordenar, desenvolver e execu-tar projetos de construção de centros educacionais profissionalizantes nas comunidades de baixa renda.
+III - Planejar, coordenar, desenvolver e executar projetos de construção de centros educacionais profissionalizantes nas comunidades de baixa renda.
 
-IV - Planejar, coordenar, desenvolver e execu-tar projetos de construção de centros ou postos médicos e creches nas comunidades de baixa renda.
+IV - Planejar, coordenar, desenvolver e executar projetos de construção de centros ou postos médicos e creches nas comunidades de baixa renda.
 
 V - Planejar, coordenar, desenvolver e executar projetos de saneamento básico e educação sanitária nas co-munidades de baixa renda.
 
-VI - Planejar, coordenar, desenvolver e execu-tar projetos que visem integrar a mão-de-obra existente nas comunidades de baixa renda ao mercado de trabalho.
+VI - Planejar, coordenar, desenvolver e executar projetos que visem integrar a mão-de-obra existente nas comunidades de baixa renda ao mercado de trabalho.
 
 VII - Planejar, coordenar, desenvolver e executar projetos e programas sociais, culturais e de lazer destinados às populações de baixa renda.
 
 VIII - Planejar, coordenar, desenvolver e executar projetos e programas estaduais, com o concurso da comunidade na esfera dos grandes eventos cívicos e populares.
 
-IX - Respeitar, no atendimento às necessidades de cada comunidade, as suas peculiaridades regionais, culturais e religiosas incentivando as iniciativas locais públicas ou privadas, e atuando como fator positivo na dinamização dessas comuni-dades.
+IX - Respeitar, no atendimento às necessidades de cada comunidade, as suas peculiaridades regionais, culturais e religiosas incentivando as iniciativas locais públicas ou privadas, e atuando como fator positivo na dinamização dessas comunidades.
 
 **Art. 8º** - Competirá à FUNDAC:
 
@@ -83,7 +83,7 @@ IV - Fiscalizar o cumprimento de convênios e contratos firmados com as entidade
 
 V - Opinar, quando solicitado pelo Chefe do Poder Executivo e pelos Secretários de Estado ou pelo Poder Executivo, nos processos pertinentes à concessão de auxílios ou subvenções, pelo Governo Estadual à entidades públicas ou particulares que se dediquem às atividades comunitárias.
 
-VI - Propiciar assistência técnica às entida-des comunitárias públicas ou privadas, que a solicitarem.
+VI - Propiciar assistência técnica às entidades comunitárias públicas ou privadas, que a solicitarem.
 
 VII - Mobilizar a opinião pública no sentido da indispensável participação de todos na vida comunitária.
 
@@ -129,7 +129,7 @@ Parágrafo Único - O plano geral de aplicação do FUCAM será aprovado pelo Go
 
 #### CAPÍTULO IV Das Disposições Gerais e Transitórias
 
-**Art. 14** - As entidades comunitárias que receberem dotações compulsórias, subvenções e auxílios de qualquer na-tureza, por parte do poder público estadual, para o desenvolvimento de ações comunitárias, serão obrigadas a planejar e execu-tar suas atividades em obediências às diretrizes traçadas pela FUNDAC e submeter-lhe, anualmente, seus planos de trabalho e relatório circunstanciado dos serviços executados.
+**Art. 14** - As entidades comunitárias que receberem dotações compulsórias, subvenções e auxílios de qualquer natureza, por parte do poder público estadual, para o desenvolvimento de ações comunitárias, serão obrigadas a planejar e executar suas atividades em obediências às diretrizes traçadas pela FUNDAC e submeter-lhe, anualmente, seus planos de trabalho e relatório circunstanciado dos serviços executados.
 
 Parágrafo Único - O inadimplemento dessa obrigação importará na perda da subvenção ou auxílio.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7263"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7263/7263_texto_integral.pdf"
 sha256_fonte: "1b07f383c1374711d9e85f904170f01a5048869d8db5a8ca6c80a5f8a9b39d34"
-sha256_texto: "7cdc020cf2c7c894c7de127d3993e1dbfc69c2fdffbbb7c6bfd7d721a02eebbb"
+sha256_texto: "46a98f288cba1a5655a094d426446e4c63e34c8edaebe5080ee3988ae4da8718"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.124 DE 26 DE OUTUBRO DE 2004 DENOMINA RUA JOSÉ MARIA DE SOUZA GOMID
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua José Maria de Souza Gomide, a Rua 03 (três) do arruamento e loteamento Parque Eldorado, com início na Rua 13 e término na Rua 17.
+**Art. 1º** - Fica denominada Rua José Maria de Souza Gomide, a Rua 03 (três) do arruamento e loteamento Parque Eldorado, com início na Rua 13 e término na Rua 17.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4014 Autoria: Vereador Campos Filho
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4014 Autoria: Vereador Campos Filho

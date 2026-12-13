@@ -14,7 +14,7 @@ data_publicacao: "2026-11-03"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/1957"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/2873_03071542.pdf"
 sha256_fonte: "7fd2cd91d1fe4fe74d3af2ff102b088c00a1fe0227e046d0469da1328c99edb8"
-sha256_texto: "80d3e972cd17ff5c7ada366173ac2a71446cd8a066e8a39d1b1cae7fe5f483ff"
+sha256_texto: "73a0d362fa599d41b367519f611db8da78bc18e71df59bf83e509406111d2a90"
 baixado_em: "2026-11-15"
 ---
 
@@ -34,7 +34,7 @@ A Câmara Municipal APROVOU e eu, Prefeito do Município de Paulínia, SANCIONO 
 
 **Art. 2.** Para entender esta Lei, consideram-se:
 
-I – Construção clandestina: aquela feita sem aprovação prévia nem alvará de cons-trução.
+I – Construção clandestina: aquela feita sem aprovação prévia nem alvará de construção.
 
 II – Construção irregular: aquela feita em desacordo com o projeto aprovado ou com as regras de obras do Município.
 

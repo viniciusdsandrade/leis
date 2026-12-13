@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4629"
 data: 2018-07-16
-ementa: "INSTITUI, NO ÂMBITO DO ESTADO DO AMAZONAS, O &#8220;DIA ESTADUAL DO MÚSICO&#8221;, A SER COMEMORADO, ANUALMENTE, EM 22 DE NOVEMBRO."
+ementa: "INSTITUI, NO ÂMBITO DO ESTADO DO AMAZONAS, O “DIA ESTADUAL DO MÚSICO”, A SER COMEMORADO, ANUALMENTE, EM 22 DE NOVEMBRO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.803"
 fonte: "https://sapl.al.am.leg.br/norma/10129"

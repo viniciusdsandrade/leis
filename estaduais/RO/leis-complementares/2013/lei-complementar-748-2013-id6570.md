@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 2º.** Durante o curso específico de formação no caput deste artigo, será concedido aos candidatos matriculados auxílio financeiro correspondente a cinquenta por cento da remuneração da classe inicial do cargo, calculado com base no respectivo vencimento básico, sem acréscimo de nenhuma vantagem.
 
-**§ 3º.** Na hipótese em que o candidato seja servidor público ou empregado da Administração Direta ou Indireta do Governo do Estado de Rondônia ou do Governo Federal à disposição do Estado de Rondônia, ser-lhe-á facultada a opção entre a percepção da remuneração do cargo efetivo e a bolsa- auxílio de que trata o § 4° deste artigo.
+**§ 3º.** Na hipótese em que o candidato seja servidor público ou empregado da Administração Direta ou Indireta do Governo do Estado de Rondônia ou do Governo Federal à disposição do Estado de Rondônia, ser-lhe-á facultada a opção entre a percepção da remuneração do cargo efetivo e a bolsa-auxílio de que trata o § 4° deste artigo.
 
 **§ 4º.** A percepção da bolsa-auxílio de que trata este artigo não configura relação empregatícia com o Governo do Estado de Rondônia.
 

@@ -43,7 +43,7 @@ V - organizar a lista geral de jurados anualmente;
 
 VI - fazer o sorteio e a convocação dos jurados componentes do júri para a sessão.
 
-**§ 3º** Ficará preventa a competência do Juiz Sumariante na hipótese de desclassiﬁcação, salvo se operada pelo Tribunal do Júri.
+**§ 3º** Ficará preventa a competência do Juiz Sumariante na hipótese de desclassificação, salvo se operada pelo Tribunal do Júri.
 
 **§ 4º** Ao Juiz Sumariante e ao Juiz Presidente, nas respectivas fases do processo em que exercerem a competência funcional, caberá decretar, relaxar ou regular a prisão do réu, bem como conceder-lhe liberdade provisória.” (NR)
 
@@ -65,7 +65,7 @@ a) Teresina, com 37 (trinta e sete) Varas, 2 (dois) Juizados de Violência Domé
 
 **Art. 6º** O artigo 95, caput e inciso VII da Lei Complementar n. 266, de 20 de setembro de 2022, passa a vigorar com a seguinte redação:
 
-“Art. 95. As 37 (trinta e sete) Varas e 2 (dois) Juizados de Violência Doméstica e Familiar contra a Mulher, da Comarca de Teresina, de entrância ﬁnal, cada uma com um juiz de direito, repartem-se em: .............................................................................
+“Art. 95. As 37 (trinta e sete) Varas e 2 (dois) Juizados de Violência Doméstica e Familiar contra a Mulher, da Comarca de Teresina, de entrância final, cada uma com um juiz de direito, repartem-se em: .............................................................................
 
 VII – 12 (doze) Varas criminais: ............................................................................" (NR)
 
@@ -75,7 +75,7 @@ VII – 12 (doze) Varas criminais: .............................................
 
 VII - .............................................................
 
-j) Vara de Delitos de Organização Criminosa, com competência exclusiva para processar e julgar delitos praticados por organizações criminosas e dos crimes deﬁnidos na Lei nº 10.741, de 1º de outubro de 2003, com sede na Capital e jurisdição em todo o território do Estado do Piauí;
+j) Vara de Delitos de Organização Criminosa, com competência exclusiva para processar e julgar delitos praticados por organizações criminosas e dos crimes definidos na Lei nº 10.741, de 1º de outubro de 2003, com sede na Capital e jurisdição em todo o território do Estado do Piauí;
 
 k) Vara de Delitos de Roubo, com competência exclusiva para processar e julgar os crimes de roubo; ....................................................................." (NR)
 
@@ -97,11 +97,11 @@ IX – 03 (três) Varas de competência do Tribunal do Júri. ..................
 
 **Art. 11.** Ficam criados 03 (três) cargos de Juízes Auxiliares na Comarca de Parnaíba.
 
-**Art. 12.** Fica renumerado o parágrafo único do artigo 97, bem como ﬁca acrescido o § 2º, todos da Lei Complementar n. 266, de 20 de setembro de 2022, que passam a vigorar com a seguinte redação:
+**Art. 12.** Fica renumerado o parágrafo único do artigo 97, bem como fica acrescido o § 2º, todos da Lei Complementar n. 266, de 20 de setembro de 2022, que passam a vigorar com a seguinte redação:
 
 "Art. 97 ....................................................... ….................................................................
 
-**§1º** Compete à 1ª Vara Criminal o processo e julgamento dos feitos relativos ao Tribunal do Júri, às execuções penais, às causas decorrentes de violência doméstica e familiar contra mulher e os habeas corpus relativos às infrações penais de sua competência; e à 2ª Vara Criminal, dos feitos relativos a tráﬁco de drogas, atos infracionais praticados por adolescentes, cartas precatórias e os habeas corpus relativos às infrações penais de sua competência.
+**§1º** Compete à 1ª Vara Criminal o processo e julgamento dos feitos relativos ao Tribunal do Júri, às execuções penais, às causas decorrentes de violência doméstica e familiar contra mulher e os habeas corpus relativos às infrações penais de sua competência; e à 2ª Vara Criminal, dos feitos relativos a tráfico de drogas, atos infracionais praticados por adolescentes, cartas precatórias e os habeas corpus relativos às infrações penais de sua competência.
 
 **§ 2º** Haverá, também, em Parnaíba, três Juízes Auxiliares de Entrância Final que atuarão, por designação do Presidente do Tribunal de Justiça, perante qualquer Vara ou Juizado Especial da mesma comarca, com jurisdição plena." (NR)
 

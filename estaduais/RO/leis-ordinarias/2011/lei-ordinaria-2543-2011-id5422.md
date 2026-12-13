@@ -83,7 +83,7 @@ obedecida o prazo legal de 180 (cento e oitenta) dias para executar e, 10 (dez) 
 
 §6o. Orepresentante legal responderá civil e criminalmente pelos atos que praticar em desacordo com esta Lei e que causem dano ao erário público.
 
-**Art. 6o.** Os processos administrativos correspondentes ao repasse dos recursos fi nanceiros às Unidades Executoras, serão instruídos de acordo com as instruções que tra tará o artigo terceiro e com a prova da aplicação dos recursos quando da prestação de contas sem prejuízo ao artigo 37, da Constituição Federal e demais dispositivos regula dores da administração pública, como a Lei n° 8.666, de 21 de junho de 1993, Lei n 4.320, de 17 de março de 1964, Lei Complementar n° 101, de 4 de maio de 2000 e Porta ria n° 448 STN/2002, de 13 de setembro de 2002. .
+**Art. 6o.** Os processos administrativos correspondentes ao repasse dos recursos financeiros às Unidades Executoras, serão instruídos de acordo com as instruções que tra tará o artigo terceiro e com a prova da aplicação dos recursos quando da prestação de contas sem prejuízo ao artigo 37, da Constituição Federal e demais dispositivos regula dores da administração pública, como a Lei n° 8.666, de 21 de junho de 1993, Lei n 4.320, de 17 de março de 1964, Lei Complementar n° 101, de 4 de maio de 2000 e Porta ria n° 448 STN/2002, de 13 de setembro de 2002. .
 
 **Art. 7o.** Para cada repasse dos recursosjftnahceiros providenciará aSEDUC , incon- tinentU a publicação do ato pela imprensa oficial, da qual constará, pelo menos, os se guintes elementos:
 

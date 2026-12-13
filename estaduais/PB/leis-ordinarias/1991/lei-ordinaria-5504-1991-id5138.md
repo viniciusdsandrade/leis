@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 504 , de 18 de novembro de 1991
 
-Denomina a Unidade Mixta de Saúde de Pedra Branca e dá outras providên- cias.
+Denomina a Unidade Mixta de Saúde de Pedra Branca e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. lO - Fica denominado de "Nenzinha Cunha Lima" a Unidade Mixta de Saúde, na
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 18 de novembro de 1991; 1030 da Proclamação da República •
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República •
 
 .e.--<!.- ctCERO DE GOVERNADOR EM
 

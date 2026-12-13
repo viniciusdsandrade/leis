@@ -53,7 +53,7 @@ Senhor Humberto Mácola de Lima,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição da Deputada Gracinha Mão Santa, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 869, de 28 de maio de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

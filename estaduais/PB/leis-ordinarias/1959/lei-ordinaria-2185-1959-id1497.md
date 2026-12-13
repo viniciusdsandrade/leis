@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI Nº2.185, de 3 de Novembro de 19 59 Autoriza abertura de cré dito especial e dá outras provi dências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei: Art. lº - Fica autorizado o Chefe do Executivo a a- brir o crédito especial até r$ 336.000,00 (trezentos e trinta e seis mil cruzeiros), para fazer face às despesas decorrentes da lei 1.423, de 9 de Janeiro de 1956.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei: Art. lº - Fica autorizado o Chefe do Executivo a abrir o crédito especial até r$ 336.000,00 (trezentos e trinta e seis mil cruzeiros), para fazer face às despesas decorrentes da lei 1.423, de 9 de Janeiro de 1956.
 
 Art. 2ª - O crédito previsto no artigo anterior será assim especificado: Escola Comercial "Antonio Bento", de Serraria: Instalação.....
 
@@ -43,7 +43,7 @@ PUBLICADO NO D.O. rm 6 / p// 1959
 
 Instalação...
 
-Manutenção... Escola Técnica de Comércio "Car los Dias Fernandes", de Mamangua- pe:
+Manutenção... Escola Técnica de Comércio "Car los Dias Fernandes", de Mamanguape:
 
 Instalação... Manutenção... 36.000,00
 

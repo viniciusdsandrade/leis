@@ -29,7 +29,7 @@ Art. 1" Os enfermeiros designados para assumir cargo de gerenciamento ou supervi
 
 **§ 10** Para os efeitos desta Lei são co nsideradas Unidades de Emergência as ullidades hospitalares como: Pronto Socorro; Sala de Emergência ou Pronto Atendimento. As unidades não hospitalares como: Pronto Socorro; Unidades de Atendi mento de Emergência; Bases de Estabilização; Serviços de Atendimento pré-ho;a~ar móvel (terrestre, aéreo ou fluvial) e fixo; transporte in\er-hOSPilal a~
 
-**§ 2°** A titulação emitida por asso oi ação de especialista em emergência reconhecida pelo siStema CORENICOFEN, somente poderá ser concedida para profissionais que atendam os requisitos pré- estabelecidos em estatutos específicos da associação da área de interesse.
+**§ 2°** A titulação emitida por asso oi ação de especialista em emergência reconhecida pelo siStema CORENICOFEN, somente poderá ser concedida para profissionais que atendam os requisitos pré-estabelecidos em estatutos específicos da associação da área de interesse.
 
 **Art. 2°** Os concursos públicos'dcstinados a preencher vagas em cargos de gestão, gerenciamento ou supervisão em Unidades de Emergência, deverão exigir como pré-requisito o Certificado de Especialista em Emergência, de que trata esta Lei.
 

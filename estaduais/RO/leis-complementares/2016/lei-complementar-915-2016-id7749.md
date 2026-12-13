@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 2º.** O processo seletivo de que trata este artigo deverá ser precedido de convocação por edital público e será disciplinado por ato do Procurador-Geral de Justiça.
 
-**Art. 3°.** Para o início do exercício do estágio MP-Residência, o estagiário deverá estar regularmente matriculado e cursando pós-graduação, em nível de especialização, mestrado, doutorado ou pós- doutorado, em instituição de ensino oficial ou reconhecida, em áreas afetas às funções institucionais do Ministério Público, ou com elas afim.
+**Art. 3°.** Para o início do exercício do estágio MP-Residência, o estagiário deverá estar regularmente matriculado e cursando pós-graduação, em nível de especialização, mestrado, doutorado ou pós-doutorado, em instituição de ensino oficial ou reconhecida, em áreas afetas às funções institucionais do Ministério Público, ou com elas afim.
 
 **Art. 4º.** O prazo máximo para o exercício da função de MP-Residente é de 3 (três) anos, não se admitindo, em hipótese alguma, qualquer forma de prorrogação.
 

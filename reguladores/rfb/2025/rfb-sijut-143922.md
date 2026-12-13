@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143922
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143922/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143922"
-sha256_texto: "1cd7342d21b4575855309d0f8338e9da1f1a4d7bfc3e87620a12bd3de23b577f"
+sha256_texto: "3ccd058b134202a58b9c53256b20dd28cbe013efc278939866b53e4208db2e91"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98090, de 31 de março de 2025
@@ -75,7 +75,7 @@ panificação". Estes últimos destinam-se, principalmente, a facilitar a manipu
 
 1905.90.10 Pão de forma 1905.90.20 Bolachas e biscoitos 1905.90.90 Outros
 
-17. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica- se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 18. O código NCM/SH 1905.90.90 possui o seguinte Ex do IPI : 01 Pão do tipo comum
+17. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica-se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 18. O código NCM/SH 1905.90.90 possui o seguinte Ex do IPI : 01 Pão do tipo comum
 
 19. Não sendo pão do tipo comum, o joelho recheado com doce de leite não possui enquadramento em Ex da Tipi vinculado ao código 1905.90.90.
 

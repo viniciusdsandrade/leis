@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147110
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147110/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147110"
-sha256_texto: "e130cc2dce830157dca2b90961670b1a3470b00468e90834565707b3c9b42706"
+sha256_texto: "4be0f88da6fe44e6f3a229fcce2dae02517e9184332cf01cff4394fde7adb5c8"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98339, de 15 de outubro de 2025
@@ -152,7 +152,7 @@ sólido e utiliza-se então em farmácia e como bactericida. 6) Terpina. Obtida 
 
 22. Com base na RGI/SH nº 6, que estabelece que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, será definida a correta subposição no âmbito da posição supracitada.
 
-23. A mercadoria atende aos dizeres do texto da subposição 2906.1. Essa subposição desdobra- se em quatro subposições de segundo nível:
+23. A mercadoria atende aos dizeres do texto da subposição 2906.1. Essa subposição desdobra-se em quatro subposições de segundo nível:
 
 2906.11.00 -- Mentol 2906.12.00 -- Cicloexanol, metilcicloexanóis e dimetilcicloexanóis 2906.13.00 -- Esteróis e inositóis 2906.19 -- Outros
 

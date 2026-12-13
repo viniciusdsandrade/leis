@@ -18,11 +18,11 @@ RESOLUÇÃO CONAMA nº 14, de 18 de dezembro de 1984 Publicada no Boletim/MI, de
 
 Correlações: · Complementada pela Resolução nº 27/86
 
-Dispõe sobre a execução de procedimentos administra- tivos visando a implementação da Áreas de Relevante Interesse Ecológico – Capetinga-Taquara/DF
+Dispõe sobre a execução de procedimentos administrativos visando a implementação da Áreas de Relevante Interesse Ecológico – Capetinga-Taquara/DF
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 7o, inciso X, do Decreto nº 88.351, de 1º de junho de 19833, e con- siderando haver necessidade urgente de tomar medidas para melhor salvaguardar algumas áreas naturais de grande importância ecológica, e tendo em vista o disposto no Decreto nº 89.336, de 31 de janeiro de 1984 e na Proposição CONAMA nº 16, de 18 de dezembro de 1984, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 7o, inciso X, do Decreto nº 88.351, de 1º de junho de 19833, e considerando haver necessidade urgente de tomar medidas para melhor salvaguardar algumas áreas naturais de grande importância ecológica, e tendo em vista o disposto no Decreto nº 89.336, de 31 de janeiro de 1984 e na Proposição CONAMA nº 16, de 18 de dezembro de 1984, resolve:
 
-Determinar que sua Secretaria Executiva prepare as respectivas minutas de Decreto e as encaminhe ao Poder Executivo, através do Ministério do Interior4, visando a implan- tação da seguinte Área de Relevante Interesse Ecológico: · Capetinga-Taquara, localizada na região das bacias dos córregos Capetinga e Taquara, em Brasília, Distrito Federal.
+Determinar que sua Secretaria Executiva prepare as respectivas minutas de Decreto e as encaminhe ao Poder Executivo, através do Ministério do Interior4, visando a implantação da seguinte Área de Relevante Interesse Ecológico: · Capetinga-Taquara, localizada na região das bacias dos córregos Capetinga e Taquara, em Brasília, Distrito Federal.
 
 PAULO NOGUEIRA NETO - Presidente do Conselho
 

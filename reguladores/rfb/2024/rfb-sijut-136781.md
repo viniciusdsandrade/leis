@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136781
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136781/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136781"
-sha256_texto: "46c31414e5f245c64e521e2aa548a7acda5caba4fb17acab2b1df48ac5dd08d6"
+sha256_texto: "63cfe5eb9935fc750951618fc211893b6c8b9f9b882c3809465404be0026ec83"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 41, de 20 de março de 2024
@@ -103,7 +103,7 @@ I – não distribuírem qualquer parcela de seu patrimônio ou de suas rendas, 
 
 I – não distribuírem qualquer parcela de seu patrimônio ou de suas rendas, a qualquer título; (Redação dada pela Lcp nº 104, de 2001) ...
 
-**§2º** - os serviços a que se refere a alínea c do inciso IV do art. 9º são exclusivamente os diretamente relacionados com os objetivos institucionais das entidades de que trata este artigo, previsto nos respectivos estatutos ou atos constitutivos. (negritou-se) 14. A Lei Complementar (LC) nº 104, de 10 de janeiro de 2001, deu nova redação à alínea “c” do inciso IV do art. 9º e ao inciso I do art. 14 do CTN. Enquanto a alteração promovida na alínea “c” do inciso IV do art. 9º teve por objetivo tão somente adaptá- la ao que consta na alínea “c” do inciso VI da CF 1988, o inciso I do art. 14 trouxe nova redação, a qual passou a conter vedação mais rígida e mais ampla (“a qualquer título”) que a redação anterior. 15. Evidentemente tal dispositivo não possui o condão de impedir que a entidade sindical possa usar da imunidade assumindo custos e despesas relacionados com a persecução das suas finalidades, visto que o exercício regular dos atos da vida
+**§2º** - os serviços a que se refere a alínea c do inciso IV do art. 9º são exclusivamente os diretamente relacionados com os objetivos institucionais das entidades de que trata este artigo, previsto nos respectivos estatutos ou atos constitutivos. (negritou-se) 14. A Lei Complementar (LC) nº 104, de 10 de janeiro de 2001, deu nova redação à alínea “c” do inciso IV do art. 9º e ao inciso I do art. 14 do CTN. Enquanto a alteração promovida na alínea “c” do inciso IV do art. 9º teve por objetivo tão somente adaptá-la ao que consta na alínea “c” do inciso VI da CF 1988, o inciso I do art. 14 trouxe nova redação, a qual passou a conter vedação mais rígida e mais ampla (“a qualquer título”) que a redação anterior. 15. Evidentemente tal dispositivo não possui o condão de impedir que a entidade sindical possa usar da imunidade assumindo custos e despesas relacionados com a persecução das suas finalidades, visto que o exercício regular dos atos da vida
 
 civil da entidade – pagar empregados, contas - não constitui, por si só, “distribuição de patrimônio ou renda”. Além disso, essa norma deve ser interpretada sistematicamente com o art. 521 do Decreto-Lei nº 5.452, de 1º de maio de 1943, a Consolidação das Leis do Trabalho (CLT), que assim dispõe:
 
@@ -159,7 +159,7 @@ b) no tocante às entidades sindicais dos trabalhadores, a regulamentação da f
 
 c) a exceção à vedação à distribuição de valores a qualquer título e, consequentemente, ao pagamento de quaisquer gratificações por parte das entidades sindicais a seus dirigentes, está estabelecida no parágrafo único do art. 521 da Consolidação das Leis do Trabalho (CLT) - Decreto-
 
-lei nº 5.452, de 1º de maio de 1943 -, e corresponde à hipótese em que o associado ao sindicato se afasta do trabalho para exercer mandato, sendo que a gratificação não pode superar o valor de sua remuneração: “Quando, para o exercício de mandato, tiver o associado de sindicato de empregados, de trabalhadores autônomos ou de profissionais liberais de se afastar do seu trabalho, poderá ser- lhe arbitrada pela assembleia geral uma gratificação nunca excedente da importância de sua remuneração na profissão respectiva.”; e
+lei nº 5.452, de 1º de maio de 1943 -, e corresponde à hipótese em que o associado ao sindicato se afasta do trabalho para exercer mandato, sendo que a gratificação não pode superar o valor de sua remuneração: “Quando, para o exercício de mandato, tiver o associado de sindicato de empregados, de trabalhadores autônomos ou de profissionais liberais de se afastar do seu trabalho, poderá ser-lhe arbitrada pela assembleia geral uma gratificação nunca excedente da importância de sua remuneração na profissão respectiva.”; e
 
 d) quando a entidade realiza reembolso de despesas efetivamente incorridas por dirigentes ou filiados no exercício de atividade sindical, não há que se falar em desvirtuamento capaz de afrontar o disposto no inciso I do art. 14 do CTN.
 

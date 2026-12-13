@@ -34,7 +34,7 @@ II - o subtítulo Atualização de Obrigações (-), código 4.9.8.98.60-6 do Co
 
 3. Fica dispensada a publicação da coluna de valor acumulado do Documento 7, DEMONSTRAÇÃO DAS VARIAÇÕES NAS DISPONIBILIDADES DE GRUPOS, constante do Anexo III à Carta-Circular nº 3.147, de 2004.
 
-4. Esta carta-circular entra em vigor na data de sua pu- blicação.
+4. Esta carta-circular entra em vigor na data de sua publicação.
 
 Brasília, 26 de abril de 2010.
 

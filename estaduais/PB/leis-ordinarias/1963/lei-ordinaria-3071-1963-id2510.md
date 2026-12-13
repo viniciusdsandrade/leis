@@ -21,7 +21,7 @@ LEI N.° 3.071 , de 10 de setembro de 19 63 Cria o Distrito Judici ário de Pind
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado no Município de Camalaú, o Distrito Judiciário de Pindurão, tendo por sede o povoado do mesmo nome, que passa- rá à categoria de Vila.
+**Art. 1º** - Fica criado no Município de Camalaú, o Distrito Judiciário de Pindurão, tendo por sede o povoado do mesmo nome, que passará à categoria de Vila.
 
 **Art. 2º** - Fica criado no Distrito de Pindurão, um Cartóri o do Registro Civil das Pessoas Naturais, o qual será regido pela Lei de Orga nização Judiciária e demais legislações em vigor.
 

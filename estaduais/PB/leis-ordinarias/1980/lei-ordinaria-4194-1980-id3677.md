@@ -19,7 +19,7 @@ GABINETE DO GOVERNADOR
 
 LEI N° 4.194 , de 05 de dezembro de 1980 Autoriza o Poder Executivo a con tratar empréstimo com o Banco Nacio nal do Desenvolvimento Econômico e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Le- gislativo decreta e eu saciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu saciono a seguinte Lei:
 
 **Art. 1°** - Fica o Poder Executivo autorizado a contratar financiamento com o Banco Nacional do Desenvolvimento Econômico no montante de ORTN 300.000 (trezentos mil Obrigações Reajustáveis do Tesouro Nacional), destinado a cobertura dos gastos do Programa de Expansão de Distritos Industriais, valor ajustável ao cruzeiro na data da assinatura do contrato.
 
@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Le- gislativo decreta
 
 **Art. 3°** - O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante o prazo que vier a ser estabelecido para o financiamento, as dotações neces sárias à amortização do principal e acessórios resultantes do cumprimento da presente Lei.
 
-**Art. 4°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1980; 92° da Proclamação da Re- publica. GOVERNADOR EM EXERCICIO
+**Art. 4°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1980; 92° da Proclamação da Republica. GOVERNADOR EM EXERCICIO
 
 LEI N° 4.194, de 05 de dezembro de 1980 ubiratan Guedes Pereira ) ( Marcus SEDRATARIO DAS FINANÇAS (cartes 050 i1ho ) SECRETARIO DA INDUSTRIA E DO COMERCIO

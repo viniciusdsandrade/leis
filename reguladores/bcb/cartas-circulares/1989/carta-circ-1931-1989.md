@@ -29,7 +29,7 @@ d) número seqüencial — 6 algarismos — posições 7 a.12;
 
 e) dígito verificador — 1 algarismo — posição 13;
 
-f) seqüência eventual de reembolso — 2 algarismos — posições 14 e 15. 3. Relativamente a cada um dos campos mencionados no item anterior, observar- se-á:
+f) seqüência eventual de reembolso — 2 algarismos — posições 14 e 15. 3. Relativamente a cada um dos campos mencionados no item anterior, observar-se-á:
 
 a) código do banco/praça — código de 4 algarismos atribuído a cada agência ou sucursal das instituições financeiras autorizadas a operar no Sistema, em cada país. Os códigos correspondentes às agências dos bancos brasileiros autorizados constam da “Lista de Instituições Autorizadas, no Brasil, a operar ao amparo dos Convênios de Créditos Recíprocos”;
 

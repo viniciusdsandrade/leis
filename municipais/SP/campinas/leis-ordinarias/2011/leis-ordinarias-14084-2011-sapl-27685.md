@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE DO
 fonte: "https://sapl.campinas.sp.leg.br/norma/27685"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27685/27685_texto_integral.pdf"
 sha256_fonte: "b51ccf453f090c40ad9aba31dc3316a336c19cf8566788501c44d02ca5318d5c"
-sha256_texto: "e5bea89dc9e13811f38b463d81a9d397d25b0998c30cc2c3d95285d7c160713b"
+sha256_texto: "b7d8d24d193ffe522e302fbb882cd21911b07a4d6d0fcc7f019884311e77ffee"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ Obriga Os Supermercados E Estabelecimentos Comerciais Congêneres Que Disponibil
 
 A Câmara Municipal aprovou e eu, seu Presidente, Pedro Serafim, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município a seguinte Lei:
 
-**Art. 1o.** - Ficam obrigados os supermercados e estabelecimentos comerciais congêneres que disponibilizam aos seus consumidores carrinho de compras com cadeira, a instalarem dispositivo de segurança para ﬁxação e acomodação segura das crianças.
+**Art. 1o.** - Ficam obrigados os supermercados e estabelecimentos comerciais congêneres que disponibilizam aos seus consumidores carrinho de compras com cadeira, a instalarem dispositivo de segurança para fixação e acomodação segura das crianças.
 
 **Art. 2o.** - O dispositivo de segurança de que trata o artigo anterior deverá ser constituído de material apropriado, de modo a não comprometer a integridade física dos usuários.
 
@@ -33,7 +33,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Pedro Serafim, promulgo nos te
 
 **Art. 4o.** - A inobservância do disposto nesta Lei implicará aos infratores as seguintes penalidades:
 
-I - notiﬁcação;
+I - notificação;
 
 II - advertência;
 
@@ -41,7 +41,7 @@ III - multa de 1.000 (um mil) UFIC’s - Unidade Fiscal do Município;
 
 IV - nos casos de reincidência, o dobro da multa imposta inicialmente, com a cassação do alvará de funcionamento.
 
-**Art. 5o.** - O Poder Executivo regulamentará a presente lei, naquilo que se ﬁzer necessário.
+**Art. 5o.** - O Poder Executivo regulamentará a presente lei, naquilo que se fizer necessário.
 
 **Art. 6o.** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 10 de junho de 2011
 

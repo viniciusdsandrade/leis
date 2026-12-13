@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.542 , de 09 de janeiro de 19 92
 
-Reconhece de Utilidade Pública o Cen- tro Assistencial e Comunitário de Queimadas-Pb .
+Reconhece de Utilidade Pública o Centro Assistencial e Comunitário de Queimadas-Pb .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica reconhecida de utilidade pública o Centro Assistencial e Comunitário de Queimadas, com sede e foro na cidade de Queimadas, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

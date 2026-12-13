@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-DECRETO-LEI N° 200 Orçamento do Estado para o exercicio finan- ceiro de 1942. O INTERVENTOR FEDERAL NO ESTADO DA PARAIBA, na conformidade do dispos- item II, do decreto-lei n. 1202, de o de abril de 1939, e com aprovação do to no art. 68, Departamento Administratigo, DECRETA : DA DESPESA Art. lº - A despesa do, Estado da Paraiba, realisada a conta dos creditos orçamentarios é fixada em 38,234:1364100 e ser de 1942, assim distribuidos e adiante especificados:
+DECRETO-LEI N° 200 Orçamento do Estado para o exercicio financeiro de 1942. O INTERVENTOR FEDERAL NO ESTADO DA PARAIBA, na conformidade do dispos- item II, do decreto-lei n. 1202, de o de abril de 1939, e com aprovação do to no art. 68, Departamento Administratigo, DECRETA : DA DESPESA Art. lº - A despesa do, Estado da Paraiba, realisada a conta dos creditos orçamentarios é fixada em 38,234:1364100 e ser de 1942, assim distribuidos e adiante especificados:
 
 **§ 12** - GOVERNO DO ESTADO 299:852$000 S 28 - DEPARTAMENTO ADMINISTRATIVO 113:400$000
 
@@ -29,7 +29,7 @@ DECRETO-LEI N° 200 Orçamento do Estado para o exercicio finan- ceiro de 1942. 
 
 182:640$000 2:040$
 
-4 - SECRETARIA DO INTERIOR E SE- GURANÇA PUBLICA
+4 - SECRETARIA DO INTERIOR E SEGURANÇA PUBLICA
 
 I - GABINETE DO SECRETÁRIO 8040 - Pessoal Fixo 159:960$ 8041 - Pessoal variavel 12:000$ 41800$000 8042 - Material permanente 25:800$ 8043 - material de consumo J08.560$000 8044 - Despesas diversas 196:000$
 
@@ -37,7 +37,7 @@ II - JUSTIÇA 1,520:340$ 8010 - Pessoal Fixo 8011- Pessoal variavel 6:720$ A1920
 
 III-DEPARTAMENTO DE EDICAÇÃO 1 - Administração 151:620$ 8500 - Pessoal 11x0 63000$000 • 8702 - Material permanente 32:400$ 8303 - Material de consumo 167:100฿ 8304 - Despesas diversas
 
-- 2- 2 - Ensino Primario e Secun- dario 3,283:206$500 8330 - Pessoal Fixo.. 717:440$000 8331 Pessoal variavel 85:400$000 material permanente 8352 2:040$00 8333 - Material de consumo 73:520$00 - Despesas diversas 8334 3 - Fiscalização 122:600$000 8360 - Pessoal Fixo 4 - Ensino Frofissional 23:520$000 8324 - Despesas div 5,004:846$500Śš 150:000$000 - Despesas diversas
+- 2- 2 - Ensino Primario e Secundario 3,283:206$500 8330 - Pessoal Fixo.. 717:440$000 8331 Pessoal variavel 85:400$000 material permanente 8352 2:040$00 8333 - Material de consumo 73:520$00 - Despesas diversas 8334 3 - Fiscalização 122:600$000 8360 - Pessoal Fixo 4 - Ensino Frofissional 23:520$000 8324 - Despesas div 5,004:846$500Śš 150:000$000 - Despesas diversas
 
 IV - POLICIA CIVIL 1 - Administração 223:350$000 8200 - Pessoal Fixo 3:000$000 - Material permanente 8202 24:600$000 - Material de consumo 8203 89:160$000 8204 - Despesas diversas 2 - Delegacia de Urdem Políti- 35:850$000 8250 - Pessoal fixo 3 - Assistência Policial 398:856$000 8240 - Pessoal Fixo 404:400$000 8243 - Naterial de consumo 8:400$000 8244 - Despesas diversas 4 - Inspetoria do Tráfego 250:080#000 8260 - Pessoal Fixo 12:00U$000 8262 - Material permanente 129:560$000 8263 - Material de consumo /:080$000 8264 - Despesas diversas 5 - Instituto Médico Legal 50:804$400 - Pessoal fixo 82/0 14:640$000 8273 - material de consumo 6 - Consêlho lenitenciário 1,657:720$400 5:940$000 8250 - Pessoal Fixo
 
@@ -149,7 +149,7 @@ XIV - SERVIÇOS MECANISADOS 24:000$000źł 8071 - Pessoal variavel 61000000
 
 136:200#000ł 106:200$000
 
-XV - EVENTUAIS 220:000$00ąźł 220:000$000ł 8994 - Despesas diversas 4.892:070$000 3,175:790$000 38:234:1363100 35,058:346฿100 Total geral RECEITA DA Arti 29 - A receita a arrecadar, estimada em trinta e seis mil quinhentos e no- venta e oito contos de reis ( 36,598:000$000), é quanto á sua nature- za claculada sob os titulos e sub-titulos seguintes : RECEITA ORDINARIA 24,450:000$000
+XV - EVENTUAIS 220:000$00ąźł 220:000$000ł 8994 - Despesas diversas 4.892:070$000 3,175:790$000 38:234:1363100 35,058:346฿100 Total geral RECEITA DA Arti 29 - A receita a arrecadar, estimada em trinta e seis mil quinhentos e noventa e oito contos de reis ( 36,598:000$000), é quanto á sua natureza claculada sob os titulos e sub-titulos seguintes : RECEITA ORDINARIA 24,450:000$000
 
 I - Tributaria. 60:000$000
 
@@ -165,6 +165,6 @@ b) Taxas i 260:000$00ął Taxa do Serviço de Transito.. 1.12.4 170:000$000 Taxa
 
 - 1 - PATRIMONIAL •40:000$000 2.01.O. Renda imobiliaria. 60:000#000 20:000:000 2.02.0. Renda de capitais. INDUSTRIAL 1,200:000:000 3.01.0. Transportes... .6,000:000$00ął 3.03.0. Serviços urbanos. 3.05.0. Estabelecimentos e serviços 8:800:000#000ł .. 1,600:000$000 diversos.. RECEITAS DIVERSAS 4.13.0. Receita de combustivel e lu- 1,550:000#000 1,550:000$000 brificantes.. RECEITA EXTRAORDINARIA 50:000#000 Alienação de bens patrimoniais 6.11.0 200:000$$000 6.12.0. Cobrança da Divida Ativa 60:000:000 6.13.0. Receita de exercicios findos 30:000·000 6.14.0 -Indenisações e restitulçues 6.16.0 -quotas de fiscalisações diversas68:000$000 200:000·000 6.17.0 -Contribuições da União 750:000$00ł 6.19.0 -Contribuiçao dos municipios 80:000$000 6.21.0 -Lultas 1,738:000$000 300:000$000 6.23.0 -Eventuais 36,598:0004000 340:000$000 36,258:000#000 TOTAL GERAI.. 1,636:136100 Deficit Previsto..
 
-**Art. 41** - O Governo poderá alterar, por decreto executivo, a discriminação ou es- pecialisação da Despesa, si o serviço público o exigir, contanto que não sejam excedidas as ver- bas Elobais, nos termos do disposto no paragraro 21, art. 27, do decreto-lei federal n. 1.202, de 8 de abril de 1939.
+**Art. 41** - O Governo poderá alterar, por decreto executivo, a discriminação ou es- pecialisação da Despesa, si o serviço público o exigir, contanto que não sejam excedidas as verbas Elobais, nos termos do disposto no paragraro 21, art. 27, do decreto-lei federal n. 1.202, de 8 de abril de 1939.
 
 **Art. 5º** - Revogam-se as disposiçoes em contrario. João Pegsos, du de Outubro do 1041, 53° da Proclamação ds repúblico. Nim kareir Janel Tucule мдми 0570-3941 4221

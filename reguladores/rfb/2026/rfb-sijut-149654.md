@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149654
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149654/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149654"
-sha256_texto: "e573888f651370533366ae0a2f894fcc0861014095b2f04c705dcf2f1b072993"
+sha256_texto: "d6c0aab2c35f6febdf2c3fdc5e98694ad50726e2203390cf5fc17d041d406aee"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98055, de 25 de fevereiro de 2026
@@ -122,7 +122,7 @@ mercadorias:
 
 I.- APARELHOS DE AÇÃO DESCONTÍNUA
 
-A) Os elevadores (ascensores) e monta-cargas. Os elevadores (ascensores) e os monta- cargas são, frequentemente, instalações constituídas por um guincho e um cabo ou por um pistão pneumático ou hidráulico, que se utilizam para elevar, entre guias verticais, uma cabina para pessoas ou uma plataforma de carga cujo peso é em geral parcialmente
+A) Os elevadores (ascensores) e monta-cargas. Os elevadores (ascensores) e os monta-cargas são, frequentemente, instalações constituídas por um guincho e um cabo ou por um pistão pneumático ou hidráulico, que se utilizam para elevar, entre guias verticais, uma cabina para pessoas ou uma plataforma de carga cujo peso é em geral parcialmente
 
 compensado por um contrapeso. Os dispositivos de parada automática das cabinas ou das plataformas, caso haja ruptura do cabo, bem como os equipamentos de comando ou de segurança - mesmo elétricos - classificam-se com os aparelhos. Classificam-se também aqui os pequenos aparelhos acionados manualmente, tais como os monta-pratos, monta- documentos (para escritórios, bancos, etc.) e os monta-cargas para adegas.
 

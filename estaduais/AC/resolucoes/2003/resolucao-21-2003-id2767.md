@@ -29,7 +29,7 @@ RESOLVE:
 
 **Art. 1º** ADMITIR, na forma do que preceitua a Resolução nº 292/92, de 18 de dezembro de 1992, o senhor Marcelo Araújo Parente, para exercer o cargo em comissão de Chefe de Gabinete, DAS.3, do Gabinete do 4º Secretário, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2º** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 3 de fevereiro de 2003.
+**Art. 2º** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 3 de fevereiro de 2003.
 
 **Art. 3º** Revogam-se as disposições em contrário.
 

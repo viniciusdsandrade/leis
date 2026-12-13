@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002530
 
 Divulga nova versao do Demonstrativo do Saldo Exigivel - Modelos A e B, de que trata a Circular n. 2.511, de 02.12.94.
 
-Tendo em conta o atingimento das aliquotas maximas de incidencia do recolhimento compulsorio/encaixe obrigatorio sobre ope- racoes ativas e passivas, previstas na Circular n. 2.511, de 02.12.94, divulgamos novo Demonstrativo - Saldo de Operacoes Ativas e Passivas - Modelos A e B, conforme anexos, em substituicao aos di- vulgados pelas Cartas-Circulares n.s 2.515, de 09.12.94 e 2.529, de 23.01.95.
+Tendo em conta o atingimento das aliquotas maximas de incidencia do recolhimento compulsorio/encaixe obrigatorio sobre operacoes ativas e passivas, previstas na Circular n. 2.511, de 02.12.94, divulgamos novo Demonstrativo - Saldo de Operacoes Ativas e Passivas - Modelos A e B, conforme anexos, em substituicao aos divulgados pelas Cartas-Circulares n.s 2.515, de 09.12.94 e 2.529, de 23.01.95.
 
 2. Esta Carta-Circular entra em vigor na data de sua publicacao, quando ficara revogada a Carta-Circular n. 2.529.
 
@@ -76,15 +76,15 @@ Campos 05 e 06 - Preencher conforme indicado.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO
 
-Campo 07 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA.
+Campo 07 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA.
 
 Campo 08 - Preencher, para os dias uteis constantes no Campo 07, com os saldos das operacoes realizadas ate 02.12.94.
 
 Campo 09 - Preencher, para os dias uteis constantes no Campo 07, com os saldos das operacoes realizadas a partir de 05.12.94.
 
-Campos 10 e 11 - Preencher com a soma dos valores inscritos nos Cam- pos 08 e 09, respectivamente.
+Campos 10 e 11 - Preencher com a soma dos valores inscritos nos Campos 08 e 09, respectivamente.
 
-Campos 12 e 13 - Preencher com a media aritmetica dos valores inscri- tos nos campos 08 e 09, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campos 12 e 13 - Preencher com a media aritmetica dos valores inscritos nos campos 08 e 09, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
 QUADRO - CALCULO DA EXIGIBILIDADE
 
@@ -164,7 +164,7 @@ Campos 05 e 06 - Preencher conforme indicado no demonstrativo.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO
 
-Campo 07 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA.
+Campo 07 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA.
 
 Campo 08 - Preencher, para os dias uteis constantes do campo 07, com os saldos das operacoes passivas de que trata o item VI do art. 1. da Circular n. 2.511, realizadas ate 13.07.94.
 
@@ -172,43 +172,43 @@ Campo 09 - Preencher, para os dias uteis constantes do campo 07, com os saldos d
 
 Campos 10 e 11 - Preencher com as somas dos valores inscritos nos campos 08 e 09, respectivamente.
 
-Campos 12 e 13 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 08 e 09, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campos 12 e 13 - Preencher com as medias aritmeticas dos valores inscritos nos campos 08 e 09, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
-Campo 14 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA.
+Campo 14 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA.
 
-Campos 15 a 19 - Preencher, para os dias uteis constantes do campo 14, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circu- lar n. 2.511, realizadas ate 02.12.94.
+Campos 15 a 19 - Preencher, para os dias uteis constantes do campo 14, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circular n. 2.511, realizadas ate 02.12.94.
 
-Campos 20 a 24 - Preencher com a soma dos valores inscritos nos cam- pos 15 a 19, respectivamente.
+Campos 20 a 24 - Preencher com a soma dos valores inscritos nos campos 15 a 19, respectivamente.
 
-Campos 25 a 29 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 15 a 19, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campos 25 a 29 - Preencher com as medias aritmeticas dos valores inscritos nos campos 15 a 19, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
 Campo 30 - Preencher conforme indicado no demonstrativo.
 
-Campo 31 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA.
+Campo 31 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA.
 
 Campos 32 a 34 - Preencher, para os dias uteis constantes do campo 31, com os saldos das operacoes passivas nas modalidades previstas nos itens I, II e V do art. 1. da Circular n. 2.511, realizadas ate 02.12.94.
 
-Campos 35 a 37 - Preencher com a soma dos valores inscritos nos cam- pos 32 a 34, respectivamente.
+Campos 35 a 37 - Preencher com a soma dos valores inscritos nos campos 32 a 34, respectivamente.
 
-Campos 38 a 40 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 32 a 34, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campos 38 a 40 - Preencher com as medias aritmeticas dos valores inscritos nos campos 32 a 34, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
 Campo 41 - Preencher conforme indicado no demonstrativo.
 
-Campo 42 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA.
+Campo 42 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA.
 
-Campos 43 a 47 - Preencher, para os dias uteis constantes do campo 42, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circu- lar n. 2.511, realizadas a partir de 05.12.94.
+Campos 43 a 47 - Preencher, para os dias uteis constantes do campo 42, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circular n. 2.511, realizadas a partir de 05.12.94.
 
-Campos 48 a 52 - Preencher com a soma dos valores inscritos nos cam- pos 43 a 47, respectivamente.
+Campos 48 a 52 - Preencher com a soma dos valores inscritos nos campos 43 a 47, respectivamente.
 
-Campos 53 a 57 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 43 a 47, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campos 53 a 57 - Preencher com as medias aritmeticas dos valores inscritos nos campos 43 a 47, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
-Campo 58 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA.
+Campo 58 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA.
 
 Campos 59 a 62 - Preencher, para os dias uteis constantes do campo 58, com os saldos das operacoes passivas nas modalidades previstas nos itens I, II, V e VI do art. 1. da Circular n. 2.511, realizadas a partir de 05.12.94.
 
-Campos 63 a 66 - Preencher com a soma dos valores inscritos nos cam- pos 59 a 62, respectivamente.
+Campos 63 a 66 - Preencher com a soma dos valores inscritos nos campos 59 a 62, respectivamente.
 
-Campos 67 a 70 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 59 a 62, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campos 67 a 70 - Preencher com as medias aritmeticas dos valores inscritos nos campos 59 a 62, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
 QUADRO - CALCULO DA EXIGIBILIDADE
 
@@ -216,9 +216,9 @@ Campos 71 a 86 - Preencher conforme indicado no demonstrativo.
 
 QUADRO - CUMPRIMENTO DA EXIGIBILIDADE
 
-Campo 87 - Preencher com o resultado da expressao indicada no demons- trativo.
+Campo 87 - Preencher com o resultado da expressao indicada no demonstrativo.
 
-Campo 88 - Preencher com o valor vinculado no ajuste anterior, devi- damente atualizado, observado que:
+Campo 88 - Preencher com o valor vinculado no ajuste anterior, devidamente atualizado, observado que:
 
 a) na data de entrega do demonstrativo, estimar o valor correspondente para a data de ajuste;
 
@@ -230,7 +230,7 @@ Campo 91 - Preencher conforme indicado no demonstrativo.
 
 QUADRO - MOVIMENTACAO LIQUIDA SOLICITADA PARA A DATA DE AJUSTE
 
-Campos 92 e 93 - Preencher com o valor que desejar vincular/desvincu- lar, limitado ao valor constante dos campos 89 e 90, con- forme o caso. Indicar valor positivo.
+Campos 92 e 93 - Preencher com o valor que desejar vincular/desvincu- lar, limitado ao valor constante dos campos 89 e 90, conforme o caso. Indicar valor positivo.
 
 Campo 94 - Preencher conforme indicado no demonstrativo.
 

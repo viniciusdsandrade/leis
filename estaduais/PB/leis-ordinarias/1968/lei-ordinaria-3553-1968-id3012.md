@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 3.553 , de 6 de de 19 68 dezembro Reconhece de utilidade pública a União Paraibana dos Servidores Fede - rais.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 19 - Fica reconhecida de utilidade pública a União Parai- bana dos Servidores Federais, fundada em 17 de maio de 1963, com séde nesta Ca- pital.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 19 - Fica reconhecida de utilidade pública a União Paraibana dos Servidores Federais, fundada em 17 de maio de 1963, com séde nesta Capital.
 
 **Art. 20** - A presente Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 6 de dezembro de 1968; 809 da Proclamação da República.
 

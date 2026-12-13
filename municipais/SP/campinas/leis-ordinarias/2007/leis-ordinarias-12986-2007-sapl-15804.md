@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/15804"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/15804/15804_texto_integral.pdf"
 sha256_fonte: "6e1f1416d7b9b5e9558b29f997e771a1a1319229ab5abfb9a96d64ad052f8d81"
-sha256_texto: "3693f62dcc117738d14b945a8cf7100be8b60ece7f8ed5944426dcd0cc33d7bc"
+sha256_texto: "329fd94647c230901e86bb4494325223e1d81746335fc8f87583c5e9bc14aa45"
 baixado_em: "2026-10-22"
 ---
 
@@ -269,7 +269,7 @@ XIII – Biologia;
 
 XIV – História;
 
-XV – Geografi a;
+XV – Geografia;
 
 XVI – Comunicação Social;
 

@@ -793,7 +793,7 @@ CNPJ/CPF: 56.720.774/0001-41
 
 Processo: 01400027816202505
 
-Cidade: Santa BÃ¡rbara D'Oeste - SP;
+Cidade: Santa Bárbara D'Oeste - SP;
 
 Valor Aprovado: R$ 88.992,00
 
@@ -853,7 +853,7 @@ Valor Aprovado: R$ 6.000.000,00
 
 Prazo de Captação: 17/09/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto tem como objetivo promover encontros gratuitos exclusivamente em escolas públicas, por meio de palestras que abordam temas relevantes para a formação humana. Essas ações são acompanhadas da distribuição gratuita de materiais de alta qualidade, que aprofundam os conteúdos apresentados e incentivam a leitura. Essa combinação é essencial para potencializar e fixar, de forma ampla, os conhecimentos transmitidos aos beneficiários do projeto  incluindo estudantes, familiares, professores e a equipe gestora das escolas.
+Resumo do Projeto: O projeto tem como objetivo promover encontros gratuitos exclusivamente em escolas públicas, por meio de palestras que abordam temas relevantes para a formação humana. Essas ações são acompanhadas da distribuição gratuita de materiais de alta qualidade, que aprofundam os conteúdos apresentados e incentivam a leitura. Essa combinação é essencial para potencializar e fixar, de forma ampla, os conhecimentos transmitidos aos beneficiários do projeto — incluindo estudantes, familiares, professores e a equipe gestora das escolas.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 

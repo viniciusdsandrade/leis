@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mercedes.pr.leg.br/norma/1476"
 fonte_texto: "https://sapl.mercedes.pr.leg.br/media/sapl/public/normajuridica/1993/1476/lei_organica_do_municipio.pdf"
 sha256_fonte: "d0f5af1d4a5ba1c1a76c010d1f94b7dd1956268ea23a5ca51939f9107d78b84b"
-sha256_texto: "611568c29055cbab3c0ae5d26d377f1af6fa556d9d5779062a2cf9769e716b3d"
+sha256_texto: "28277154cbe5ba55279431c8c14e80265d6bf31738da7b7b128e53d3ec931b32"
 baixado_em: "2026-10-15"
 ---
 
@@ -216,7 +216,7 @@ Página |9
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** - O Município de Mercedes, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político- administrativa da República Federativa do Brasil, dotada de autonomia política, administrativa, financeira e legislativa, nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
+**Art. 1º** - O Município de Mercedes, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político-administrativa da República Federativa do Brasil, dotada de autonomia política, administrativa, financeira e legislativa, nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
 
 **Art. 2º** - O território do Município poderá ser dividido em distritos, criados, organizados e suprimidos, observada a legislação estadual.
 
@@ -1176,7 +1176,7 @@ P á g i n a | 40
 
 **Art. 67** – O Município garantirá proteção especial à servidora gestante, adequando ou mudando temporariamente suas funções, nos tipos de trabalho comprovadamente prejudiciais à sua saúde e a do nascituro, sem que disso decorra qualquer ônus posterior para o Município.
 
-**Parágrafo único.** As servidoras municipais que requererem licença- maternidade ficarão afastadas de suas funções pelo período de 06 (seis) meses, sem prejuízo de vencimentos ou quaisquer outros adicionais a que tenham direito, retornando para a mesma função assim que vencido este período. (Texto introduzido pela Emenda à LOM n.º 009/2009)
+**Parágrafo único.** As servidoras municipais que requererem licença-maternidade ficarão afastadas de suas funções pelo período de 06 (seis) meses, sem prejuízo de vencimentos ou quaisquer outros adicionais a que tenham direito, retornando para a mesma função assim que vencido este período. (Texto introduzido pela Emenda à LOM n.º 009/2009)
 
 **Art. 68** – Os concursos públicos para preenchimento de cargos, empregos ou funções na Administração Municipal, seguirão o disposto nas Constituições Federal e Estadual.
 
@@ -1840,7 +1840,7 @@ c) estímulos fiscais e financeiros;
 
 d) serviços de suporte informativo ou de mercado.
 
-Parágrafo Único. As microempresas e as empresas de pequeno porte, assim deﬁnidas em lei, receberão do Município tratamento jurídico diferenciado, visando ao incentivo de sua criação, preservação e desenvolvimento, através da eliminação, redução ou simpliﬁcação de suas obrigações administrativas, tributárias e creditícias, por meio da lei. (Texto introduzido pela Emenda à LOM n.º 012/2013)
+Parágrafo Único. As microempresas e as empresas de pequeno porte, assim definidas em lei, receberão do Município tratamento jurídico diferenciado, visando ao incentivo de sua criação, preservação e desenvolvimento, através da eliminação, redução ou simplificação de suas obrigações administrativas, tributárias e creditícias, por meio da lei. (Texto introduzido pela Emenda à LOM n.º 012/2013)
 
 **Art. 146** – É de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, seja diretamente ou mediante delegação ao setor privado para esse fim.
 
@@ -1968,7 +1968,7 @@ IV – participação das entidades representativas da comunidade e dos usuário
 
 ##### SEÇÃO VII DA POLÍTICA DO MEIO AMBIENTE
 
-**Art. 161** – O Município deverá atuar no sentido de assegurar a todos o direito ao meio ambiente ecologicamente saudável e equilibrado, bem de uso comum do povo e essencial à qualidade de vida, impondo- se ao mesmo e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
+**Art. 161** – O Município deverá atuar no sentido de assegurar a todos o direito ao meio ambiente ecologicamente saudável e equilibrado, bem de uso comum do povo e essencial à qualidade de vida, impondo-se ao mesmo e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
 
 Parágrafo Único. Para assegurar a efetividade desse direito, incumbe ao Município:
 

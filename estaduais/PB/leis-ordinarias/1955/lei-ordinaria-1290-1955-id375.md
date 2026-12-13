@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Lerislativo decreta 
 
 **Art. 18** - Fica o Poder Executivo putorizado a fezer doação, ao Instituto de Aposentadoria e Pensõos dos Trans - portos e Cargas (I.A.P.E.!.B.C.), de uma área de torrono do Patri mônio do Estado e sitrado na cidade de Campina Grande, representa da pelas quadras A, 3 e E, compreendidas entre a rua Antenor Na - varro, IV, Isplanada da Estação e os limites do referido imóvel,de acôrdo com loteanento aprovado pela Prefeitura.
 
-**Art. 28** - O terreno referido será utilizadopa ra construção de casas para roridência dos associados do Sindica- to dos Rodoviarios de Carpina Grande.
+**Art. 28** - O terreno referido será utilizadopa ra construção de casas para roridência dos associados do Sindicato dos Rodoviarios de Carpina Grande.
 
 **Art. 38** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 22 de ontubro de 1955, 678 da Proclaração da República.
 

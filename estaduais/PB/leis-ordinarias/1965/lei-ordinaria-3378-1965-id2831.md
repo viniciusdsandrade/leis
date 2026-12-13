@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA
 
 LEI N.° 3.378 , de 11 de Dezembro de 19 65 Cria o Quadro Especial da Se cretaria do Interior e Justiça.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 1º - Fica criado o Quadro Especial da Secretaria do Interior e Justiça, que será organizado de conformidade com a presente Lei, pas- sando a ter nomenclatura, o número, os símbolos, a natureza de cargos como cona tante dos Anexos I e II.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 1º - Fica criado o Quadro Especial da Secretaria do Interior e Justiça, que será organizado de conformidade com a presente Lei, passando a ter nomenclatura, o número, os símbolos, a natureza de cargos como cona tante dos Anexos I e II.
 
-**Parágrafo único** - Os Anexos I e II, que alude êste arti- go, passam a fazer parte integrante da presente Lei.
+**Parágrafo único** - Os Anexos I e II, que alude êste artigo, passam a fazer parte integrante da presente Lei.
 
 **Art. 20** - Os cargos de Direção Superior de Secretário e o de Procurador Jurídico, que integram o Quadro Especial, conservam a classifica ção estabelecida nos artigos 2ª e 12 da Lei n° 3 218, de 24 de Novembro de 1964.
 
@@ -31,17 +31,17 @@ DESTA DATA 18/22 / 65 Rys em: 31. 3 66
 
 GOVERNO DA PARAIBA - 2 -
 
-**Art. 58** - Para efeito desta Lei, os cargos de Auxiliar de Escrita, Auxiliar de Escritório e as Funções de Auxiliar de Serviço, ficam trans- formados em Escrevente Datilógrafo; os de Auxiliar Técnico em Auxiliar de Adminig tração; o de Contabilista em Técnico de Contabilidade; e o de Auxiliar de Conta - bilista en Auxiliar Técnico de Contabilidade, sendo-lhes atribuida a classifica - ção do Anexo II.
+**Art. 58** - Para efeito desta Lei, os cargos de Auxiliar de Escrita, Auxiliar de Escritório e as Funções de Auxiliar de Serviço, ficam transformados em Escrevente Datilógrafo; os de Auxiliar Técnico em Auxiliar de Adminig tração; o de Contabilista em Técnico de Contabilidade; e o de Auxiliar de Conta - bilista en Auxiliar Técnico de Contabilidade, sendo-lhes atribuida a classifica - ção do Anexo II.
 
-**Art. 68** - No prazo de trinta (30) dias da data da publi- cação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classifi cação.
+**Art. 68** - No prazo de trinta (30) dias da data da publicação da presente Lei, o Chefe do Poder Executivo baixará Decreto estabelecendo o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
-**§ 12** - O enquadramento será feito por um grupo de traba- lho designado pelo Chefe do Poder Executivo, constituido de dois servidores da Secretaria do Interior e Justiça, sob a presidência de um técnico da Secretaria de Estado da Adninistração Geral, todos servidores estáveis, escolhidos dentre aquéles de reconhecida experiência em assunto de administração no Serviço Pú- blico.
+**§ 12** - O enquadramento será feito por um grupo de trabalho designado pelo Chefe do Poder Executivo, constituido de dois servidores da Secretaria do Interior e Justiça, sob a presidência de um técnico da Secretaria de Estado da Adninistração Geral, todos servidores estáveis, escolhidos dentre aquéles de reconhecida experiência em assunto de administração no Serviço Público.
 
-**§ 2º** - No enquadramento serão observados os critérios de natureza, complexidade e grau de responsabilidade das tarefas específicas desem- penhadas, atualmente em cada caso concreto.
+**§ 2º** - No enquadramento serão observados os critérios de natureza, complexidade e grau de responsabilidade das tarefas específicas desempenhadas, atualmente em cada caso concreto.
 
-**§ 32** - Baixado o Decreto de que trata êste artigo, o ór- gão, competente da Secretaria de Estado da Administração Geral fará a apostila declaratória da classificação nos títulos servidores nominalmente relacionados.
+**§ 32** - Baixado o Decreto de que trata êste artigo, o órgão, competente da Secretaria de Estado da Administração Geral fará a apostila declaratória da classificação nos títulos servidores nominalmente relacionados.
 
-**Art. 79** - Serão também apostilados os títulos dos servi- dores inativos, para efeito de revisão de proventos assegurada na Lei nº 1 851 , de 10 de Setembro de 1958.
+**Art. 79** - Serão também apostilados os títulos dos servidores inativos, para efeito de revisão de proventos assegurada na Lei nº 1 851 , de 10 de Setembro de 1958.
 
 **Parágrafo único** - Quando o cargo em que foi aposentado o servidor não tiver correspondente na classificação estabelecida na presente Lei,
 

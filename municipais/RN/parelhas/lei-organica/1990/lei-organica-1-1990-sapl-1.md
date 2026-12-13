@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.parelhas.rn.leg.br/norma/1"
 fonte_texto: "https://sapl.parelhas.rn.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_parelhas.pdf"
 sha256_fonte: "e8f428d12fc2ab99aa5e15d3399415e6ed9536585a0bcf078310b8d78b1c7209"
-sha256_texto: "bcb4771747d6b4088e4d0d2951ee120f9a8243c486183ba123724c1d25ace66a"
+sha256_texto: "e31ae88ef890a6efedf5243437fc9e6067f613f312e9610b6f26c0824a2a887b"
 baixado_em: "2026-10-15"
 ---
 
@@ -971,7 +971,7 @@ IV - Verificar a execução dos contratos
 
 **Parágrafo único** - Se decorridos dez dias da data fixada para a posse, o Prefeito e Vice-Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago pelo poder legislativo municipal.
 
-**Art. 58** - Substituirá o Prefeito, no caso de impedimento e suceder- lhe-á, no caso de vaga o Vice-Prefeito.
+**Art. 58** - Substituirá o Prefeito, no caso de impedimento e suceder-lhe-á, no caso de vaga o Vice-Prefeito.
 
 **§ 1º** - O Vice-Prefeito não poderá se recusar a substituir o Prefeito, sob pena de extinção do mandato.
 
@@ -989,7 +989,7 @@ Página 31
 
 **Art. 60** - Verificando-se a vacância do cargo de Prefeito e insistindo Vice-Prefeito, observar-se-á o seguinte:
 
-I - Ocorrendo a vacância nos três primeiros anos do mandato, dar- se-á a eleição noventa (90) dias após a sua abertura, cabendo aos eleitos completar o período dos seus antecessores;
+I - Ocorrendo a vacância nos três primeiros anos do mandato, dar-se-á a eleição noventa (90) dias após a sua abertura, cabendo aos eleitos completar o período dos seus antecessores;
 
 II - Ocorrendo a vacância no último ano do mandato, assumirá o Presidente da Câmara que completará o período;
 
@@ -1213,7 +1213,7 @@ VII - A lei reservará percentual dos cargos e empregos públicos para as pessoa
 
 VIII - A lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público1;
 
-IX - A revisão geral da remuneração dos servidores públicos, far- se-á sempre na mesma data;
+IX - A revisão geral da remuneração dos servidores públicos, far-se-á sempre na mesma data;
 
 X - A lei fixará o limite máximo e a relação de valores entre a maior e a menor remuneração dos servidores públicos, observando como limite
 
@@ -1245,7 +1245,7 @@ XV - A administração fazendária e seus servidores fiscais terão, dentro de s
 
 XVI - Somente por lei específica poderão ser criadas empresa pública, sociedade de economia mista, autarquia ou fundação pública;
 
-XVII - Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo- se a qualificação técnica econômica, indispensável à garantia do cumprimento das obrigações.
+XVII - Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnica econômica, indispensável à garantia do cumprimento das obrigações.
 
 **§ 1º** - A publicidade dos atos, programas, obras, serviços e campanha dos órgãos públicos deverá ter caráter educativo, informativo, ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
@@ -1709,7 +1709,7 @@ Página 55
 
 **Parágrafo único** - As dotações anuais dos orçamentos plurianuais deverão ser incluídas no orçamento de cada exercício para utilização do respectivo crédito.
 
-**Art. 133** - O orçamento será uno, incorporando-se obrigatoriamente na receita, todos os tributos, rendas e suprimentos de fundos, e incluindo- se, discriminadamente, na despesa, as dotações necessárias ao custeio de todos os serviços municipais.
+**Art. 133** - O orçamento será uno, incorporando-se obrigatoriamente na receita, todos os tributos, rendas e suprimentos de fundos, e incluindo-se, discriminadamente, na despesa, as dotações necessárias ao custeio de todos os serviços municipais.
 
 **Art. 134** - O orçamento não conterá dispositivo entranho à previsão da receita, nem à fixação de despesa anteriormente autorizada. Não se incluem nesta proibição a:
 
@@ -1941,7 +1941,7 @@ II - Impostos sobre propriedade predial e territorial urbana progressiva no temp
 
 III - Desapropriação, com pagamento mediante título de dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até 10 (dez) anos, em parcelas anuais, iguais e sucessivas. assegurados o valor real de indenização e os juros legais.
 
-**Art. 159** - Aquele que possuir como sua uma área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir- lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
+**Art. 159** - Aquele que possuir como sua uma área urbana de até duzentos e cinqüenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
 
 **§ 1º** - O título de domínio e a concessão de uso serão conferidos ao homem ou à sua mulher, ou a ambos, independentemente do estaco civil;
 

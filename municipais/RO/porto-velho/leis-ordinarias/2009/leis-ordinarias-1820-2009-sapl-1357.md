@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/1357"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/3109/text"
 sha256_fonte: "ac769d21c5043bc3f2ca2fa2915cc71907fb72339cb9b152fc4185f7cd1e0274"
-sha256_texto: "500db97cb2cd4f0092abf442d4086f6abb49fd158f293f23d0c1dac07e334e18"
+sha256_texto: "a4206372384cfaa3bf78f80877327fc3525b86d61b8e7b21c321ab3839f2e318"
 capturado_em_fonte: "2026-10-27T21:21:12.318198-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -51,7 +51,7 @@ A Fundação Cultural de Porto Velho – FUNCULTURAL, deverá realizar pagamento
 
 § 2º
 
-Os valores de que trata este artigo serão corrigidos anualmente pelo IPCAIBGE, ou pelo índice que vier a substituí-lo.
+Os valores de que trata este artigo serão corrigidos anualmente pelo IPCA-IBGE, ou pelo índice que vier a substituí-lo.
 
 
 Art. 3º.

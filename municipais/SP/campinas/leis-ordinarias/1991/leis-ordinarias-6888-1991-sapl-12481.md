@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12481"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12481/12481_texto_integral.pdf"
 sha256_fonte: "5e27556cbd233dc6af8475ff0712eb98a18a781c17f1c6228598bb302441eea0"
-sha256_texto: "e61e797e80bccf3957d1f70ee81894581518a48fd74167e7c9c0d872763934eb"
+sha256_texto: "ac005a8f08b1a6fa69865e99958351b5cc9b9195395a381d97d96402ab52a828"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,9 +29,9 @@ A câmara municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 CAPÍTULO ÚNICO DAS DISPOSIÇÕES PRELIMINARES
 
-**Artigo 1º** ­ Fica instituído pela presente lei, nos termos do artigo 148 da lei orgânica do município de Campinas, o regime próprio de previdência dos servidores da Prefeitura Municipal de Campinas, sob a orientação, coordenação e controle do instituto de Previdência dos Municipiários de Campinas – IPMC, com a finalidade de proporcionar a seus filiados e Inscritos a concessão e manutenção de benefícios, a prestação de serviços e determinar as fontes de custelo respectivas, exercendo a gestão financeira, administrativa e patrimonial do sistema. (REV. P/ LEI 7440)
+**Artigo 1º** - Fica instituído pela presente lei, nos termos do artigo 148 da lei orgânica do município de Campinas, o regime próprio de previdência dos servidores da Prefeitura Municipal de Campinas, sob a orientação, coordenação e controle do instituto de Previdência dos Municipiários de Campinas – IPMC, com a finalidade de proporcionar a seus filiados e Inscritos a concessão e manutenção de benefícios, a prestação de serviços e determinar as fontes de custelo respectivas, exercendo a gestão financeira, administrativa e patrimonial do sistema. (REV. P/ LEI 7440)
 
-**Artigo 2º** ­ O Instituto de Previdência dos Municipiários de Campinas – IPMC, autarquia municipal criada pela lei nº 3.201, de 07 de janeiro de 1.965, reorganizada e regulada pelos Decretos nº 3.481, de 17 de setembro de 1.969 e
+**Artigo 2º** - O Instituto de Previdência dos Municipiários de Campinas – IPMC, autarquia municipal criada pela lei nº 3.201, de 07 de janeiro de 1.965, reorganizada e regulada pelos Decretos nº 3.481, de 17 de setembro de 1.969 e
 
 3.636, de 02 de junho de 1.970, passa a ter o seu patrimônio Integrado ao sistema previdenciário Instituído por esta lei, mantida sua personalidade Jurídica, natureza autárquica e estrutura administrativa, com as modificações que ora lhe são Introduzidas.
 
@@ -57,7 +57,7 @@ b) Pecúlio por morte decorrente de acidente em serviço.
 
 ##### SEÇÃO I DA APOSENTADORIA
 
-**Artigo 5º** ­ O segurado terá direito ao recebimento do benefício da aposentadoria nas seguintes condições:
+**Artigo 5º** - O segurado terá direito ao recebimento do benefício da aposentadoria nas seguintes condições:
 
 I – Com proventos integrais:
 
@@ -75,7 +75,7 @@ c) Voluntariamente, aos 30 anos de serviço, se homem e aos 25 anos de serviço,
 
 d) Aos 65 anos de idade, se homem, e aos 60 anos, se mulher, com proventos proporcionais ao tempo de serviço, na mesma base da alínea “a”;
 
-**Parágrafo único** ­ Os proventos devidos para as aposentadorias especiais decorrentes de atividades penosas, insalubres ou perigosas, serão definidos em lei.
+**Parágrafo único** - Os proventos devidos para as aposentadorias especiais decorrentes de atividades penosas, insalubres ou perigosas, serão definidos em lei.
 
 **Artigo 6º** – Os proventos da aposentadoria serão revistos, na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade e estendidos aos inativos quaisquer benefícios ou vantagens
 
@@ -85,19 +85,19 @@ posteriormente concedidos aos servidores em atividade, inclusive quando decorren
 
 **Artigo 7º** – Por morte do segurado, aos dependentes fazem jus a uma pensão mensal de valor correspondente ao da respectiva remuneração ou provento, a partir da data do óbito, observando o limite estabelecido por lei.
 
-**Artigo 8º** – A pensão destíngue­se, quanto à sua natureza, em vitalícia e temporária.
+**Artigo 8º** – A pensão destíngue-se, quanto à sua natureza, em vitalícia e temporária.
 
 **§ 1º** – A pensão vitalícia é devida ao conjugue ou dependente incapaz, sendo constituída de cota ou cotas permanente, que somente se extinguirão ou reverterão com a morte do beneficiário.
 
 **§ 2º** – A pensão temporária é devida ao dependente econômico, sendo constituída de cota e cotas, que poderão se extinguir ou reverter por motivo de morte, cessação da invalidez e por maioridade do beneficiário.
 
-**Artigo 9º** ­ A pensão será concedida integralmente ao titular da pensão vitalícia, na forma do artigo 7°. Da presente lei, exceto se existirem beneficiários da pensão temporária.
+**Artigo 9º** - A pensão será concedida integralmente ao titular da pensão vitalícia, na forma do artigo 7°. Da presente lei, exceto se existirem beneficiários da pensão temporária.
 
 **§ 1º** – Ocorrendo habilitação de mais de um titular à pensão vitalícia, o seu valor será rateado em partes iguais entre os beneficiários habilitados.
 
-**§ 2º** ­ Ocorrendo habilitação à pensão vitalícia e temporária, metade do valor caberá ao titular ou titulares da pensão vitalícia, sendo a outra metade rateada em partes iguais, entre os titulares da pensão temporária.
+**§ 2º** - Ocorrendo habilitação à pensão vitalícia e temporária, metade do valor caberá ao titular ou titulares da pensão vitalícia, sendo a outra metade rateada em partes iguais, entre os titulares da pensão temporária.
 
-**§ 3º** ­ Ocorrendo habilitação somente à pensão temporária, o seu valor integral será rateado em partes iguais, entre os habilitados.
+**§ 3º** - Ocorrendo habilitação somente à pensão temporária, o seu valor integral será rateado em partes iguais, entre os habilitados.
 
 **Artigo 10** – A pensão poderá ser requerida dentro de cinco anos a contar do fato gerador, após o que ocorrerá a caducidade do direito.
 
@@ -109,13 +109,13 @@ posteriormente concedidos aos servidores em atividade, inclusive quando decorren
 
 **Artigo 12** – Não faz jus à pensão o beneficiário condenado pela prática de crime doloso de que tenha resultado a morte do segurado.
 
-**Artigo 13** – O benefício da pensão será revisto na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, estendendo­se­lhe quaisquer benefícios ou vantagens posteriormente concedidos, inclusive quando decorrentes da transformação ou reclassificação do cargo,
+**Artigo 13** – O benefício da pensão será revisto na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, estendendo-se-lhe quaisquer benefícios ou vantagens posteriormente concedidos, inclusive quando decorrentes da transformação ou reclassificação do cargo,
 
 emprego ou função que ocupava o servidor falecido, observando o limite estabelecido por lei.
 
 **Artigo 14** – A pensão se extinguirá nos seguintes casos:
 
-a) Para os viúvos que vierem a contrair novas núpcias, transferindo­se a pensão para os dependentes filhos, se houver, na forma do artigo 8 desta lei.
+a) Para os viúvos que vierem a contrair novas núpcias, transferindo-se a pensão para os dependentes filhos, se houver, na forma do artigo 8 desta lei.
 
 b) Para os separados e ou divorciados que passarem a viver em concubinato ou se casarem novamente.
 
@@ -165,17 +165,17 @@ II – Na qualidade de dependentes, as pessoas assim definidas no artigo 25.
 
 **Artigo 21** – São segurados obrigatórios os servidores da administração pública direta, das autarquias e das fundações públicas do município de Campinas.
 
-**§ 1º** ­ O servidor ocupante de dois cargos, na forma da lei, contribuirá obrigatoriamente sobre ambos.
+**§ 1º** - O servidor ocupante de dois cargos, na forma da lei, contribuirá obrigatoriamente sobre ambos.
 
-**§ 2º** ­ O disposto no parágrafo anterior aplica­se ao servidor aposentado, que vier a ser admitido ou nomeado para atividades remuneradas junto à administração Direta, Autarquias ou Fundações Municipais.
+**§ 2º** - O disposto no parágrafo anterior aplica-se ao servidor aposentado, que vier a ser admitido ou nomeado para atividades remuneradas junto à administração Direta, Autarquias ou Fundações Municipais.
 
-**§ 3º** ­ A caixa de assistência e Previdência dos servidores da câmara Municipal de Campinas, continua a ser regida pela lei nº 4.725 de 20 de junho de 1.977 e suas alterações posteriores, de forma autônoma e Independente.
+**§ 3º** - A caixa de assistência e Previdência dos servidores da câmara Municipal de Campinas, continua a ser regida pela lei nº 4.725 de 20 de junho de 1.977 e suas alterações posteriores, de forma autônoma e Independente.
 
 **Artigo 22** – São segurados facultativos os servidores públicos da Prefeitura Municipal de Campinas que deixaram de receber pelos seus cofres, por afastamento, em virtude de licença sem vencimentos ou comissionamento.
 
-**§ 1º** ­ A qualidade de segurado facultativo será objeto de processo próprio, devendo o interessado protocolar seu requerimento no prazo máximo de 90 (noventa) dias a partir da data do seu desligamento.
+**§ 1º** - A qualidade de segurado facultativo será objeto de processo próprio, devendo o interessado protocolar seu requerimento no prazo máximo de 90 (noventa) dias a partir da data do seu desligamento.
 
-**§ 2º** ­ A contribuição devida pelos segurados referidos no “caput” deste artigo será efetuada na forma do artigo 36 desta lei.
+**§ 2º** - A contribuição devida pelos segurados referidos no “caput” deste artigo será efetuada na forma do artigo 36 desta lei.
 
 **Artigo 23** – Perderá a qualidade de segurado aquele que deixar de contribuir para a IPMC durante 180 (cento e oitenta) dias consecutivos, sem direito aos benefícios e restituição das contribuições realizadas.
 
@@ -205,7 +205,7 @@ VIII – A pessoa designada, maior de 60 (sessenta) anos que viva sob a dependê
 
 IX – A pessoa designada que viva sob a dependência econômica do segurado, até 21 (vinte e um) anos de idade.
 
-**Parágrafo único** – Para efeito do inciso IV deste artigo, equiparem­se a pai e mãe, o padrasto e a madrasta, substitutivamente.
+**Parágrafo único** – Para efeito do inciso IV deste artigo, equiparem-se a pai e mãe, o padrasto e a madrasta, substitutivamente.
 
 **Artigo 26** – A perda da qualidade de dependente ocorrerá:
 
@@ -223,13 +223,13 @@ VI – pela cessação da dependência econômica.
 
 #### CAPÍTULO III DA INSCRIÇÃO
 
-**Artigo 27** – Considera­se inscrição para efeito desta lei:
+**Artigo 27** – Considera-se inscrição para efeito desta lei:
 
 I – Para o segurado: a qualificação pessoal perante o setor do instituto, comprovada por documentação hábil e oficial:
 
-II – Para os dependentes: através de processo próprio, instruído com a seguinte documentação: ­ Certidão de casamento, de nascimento e/ou tutela: ­ Certidão judicial de concessão de alimentos: ­ Registros como dependente no Imposto de renda
+II – Para os dependentes: através de processo próprio, instruído com a seguinte documentação: - Certidão de casamento, de nascimento e/ou tutela: - Certidão judicial de concessão de alimentos: - Registros como dependente no Imposto de renda
 
-**Parágrafo único** – considera­se companheiro ou companheira, para efeito do inciso III do artigo 25, a pessoa que, sem ser casada, comprove união estável como entidade familiar com o segurado ou segurada, nos termos do § 3º do artigo 226 da Constituição Federal.
+**Parágrafo único** – considera-se companheiro ou companheira, para efeito do inciso III do artigo 25, a pessoa que, sem ser casada, comprove união estável como entidade familiar com o segurado ou segurada, nos termos do § 3º do artigo 226 da Constituição Federal.
 
 **Artigo 28** – O IPMC poderá exigir dos beneficiários:
 
@@ -241,47 +241,47 @@ b) Quando entender conveniente, prova médica de permanência da invalidez.
 
 **Artigo 29** – Ocorrendo o cancelamento da inscrição não será imediata, em qualquer hipótese, sua renovação, salvo os casos previstos nos incisos V e VII do artigo 25.
 
-**Artigo 30** – A Diretoria executiva do IPMC será composta por: (ALT. P/ LEI 7422) ­ 01 (um) Presidente: ­ 01 (um) Diretor Financeiro: ­ 01 (um) Diretor Administrativo.
+**Artigo 30** – A Diretoria executiva do IPMC será composta por: (ALT. P/ LEI 7422) - 01 (um) Presidente: - 01 (um) Diretor Financeiro: - 01 (um) Diretor Administrativo.
 
-**§ 1º** ­ O Presidente e o Diretor Financeiro do IPMC serão indicados e nomeados pelo Prefeito Municipal, dentre os conselheiros eleitos na forma do artigo 31.
+**§ 1º** - O Presidente e o Diretor Financeiro do IPMC serão indicados e nomeados pelo Prefeito Municipal, dentre os conselheiros eleitos na forma do artigo 31.
 
-**§ 2º** ­ O diretor Administrativo do IPMC deverá ter no mínimo 5 (cinco) anos de contribuição, será escolhido pelo seu conselho de Servidores e nomeado pelo Prefeito Municipal.
+**§ 2º** - O diretor Administrativo do IPMC deverá ter no mínimo 5 (cinco) anos de contribuição, será escolhido pelo seu conselho de Servidores e nomeado pelo Prefeito Municipal.
 
-**§ 3º** ­ As atribuições e competência dos membros da Diretoria Executiva do IPMC e do seu conselho de Servidores serão estabelecidas em regulamento próprio.
+**§ 3º** - As atribuições e competência dos membros da Diretoria Executiva do IPMC e do seu conselho de Servidores serão estabelecidas em regulamento próprio.
 
-**§ 4º** ­ Os cargos de Presidente e Diretores do IPMC serão exercidos em comissão e sua remuneração corresponderá à de Secretário Municipal e Diretor de Administração Pública direta, respectivamente, ficando mo pagamento a cargo do Instituto, através de dotação orçamentária própria.
+**§ 4º** - Os cargos de Presidente e Diretores do IPMC serão exercidos em comissão e sua remuneração corresponderá à de Secretário Municipal e Diretor de Administração Pública direta, respectivamente, ficando mo pagamento a cargo do Instituto, através de dotação orçamentária própria.
 
-**§ 5º** ­ O processo de escolha dos membros da Diretoria Executiva do IPMC, estabelecido nos § 1º e 2º deste artigo, será renovado sempre que ocorrer renúncia ou exoneração de um deles, vedada sua recondução a membro do Conselho Deliberativo.
+**§ 5º** - O processo de escolha dos membros da Diretoria Executiva do IPMC, estabelecido nos § 1º e 2º deste artigo, será renovado sempre que ocorrer renúncia ou exoneração de um deles, vedada sua recondução a membro do Conselho Deliberativo.
 
 **Artigo 31** – O conselho Deliberativo será composto de membros, eleitos dentre os segurados do IPMC com, no mínimo (cinco) anos de contribuição. (ALT. P/ LEI 7440)
 
-**§ 1º** ­ Dentre os 9 (nove) candidatos ao Conselho Deliberativo mais votados, serão escolhidos e nomeados o Presidente e o Diretor Financeiro do IPMC, na forma do § 1º do artigo 30: os outros 07 (sete) serão membros titulares do Conselho Deliberativo, e os demais eleitos, suplentes, de acordo com a ordem numérica de votação. (REV. P/ LEI 7440)
+**§ 1º** - Dentre os 9 (nove) candidatos ao Conselho Deliberativo mais votados, serão escolhidos e nomeados o Presidente e o Diretor Financeiro do IPMC, na forma do § 1º do artigo 30: os outros 07 (sete) serão membros titulares do Conselho Deliberativo, e os demais eleitos, suplentes, de acordo com a ordem numérica de votação. (REV. P/ LEI 7440)
 
-**§ 2º** ­ Os membros titulares do Conselho Deliberativo cumprirão seus mandatos, a título de relevantes serviços prestados, não recebendo qualquer remuneração e não tendo direito ao afastamento dos respectivos cargos.
+**§ 2º** - Os membros titulares do Conselho Deliberativo cumprirão seus mandatos, a título de relevantes serviços prestados, não recebendo qualquer remuneração e não tendo direito ao afastamento dos respectivos cargos.
 
-**§ 3º** ­ As atribuições e competência do Conselho Deliberativo serão estabelecidos em regulamento próprio.
+**§ 3º** - As atribuições e competência do Conselho Deliberativo serão estabelecidos em regulamento próprio.
 
-**Artigo 32** – A escolha dos membros do Conselho Deliberativo far­se­á por eleição direta da qual concorrerão várias chapas previamente Inscritas junto ao setor competente do IPMC na forma do artigo 31, observando­se critérios de proporcionalidade a serem estabelecidos em regulamento próprio.
+**Artigo 32** – A escolha dos membros do Conselho Deliberativo far-se-á por eleição direta da qual concorrerão várias chapas previamente Inscritas junto ao setor competente do IPMC na forma do artigo 31, observando-se critérios de proporcionalidade a serem estabelecidos em regulamento próprio.
 
-**§ 1º** ­ As chapas concorrentes, representando a universalidade dos segurados do IPMC terão 12 (doze) vagas, devendo conter, obrigatoriamente, 01 (um) candidato para cada uma das autarquias e fundações municipais, ficando o restante das vagas reservado para candidatos da Administração Direta.
+**§ 1º** - As chapas concorrentes, representando a universalidade dos segurados do IPMC terão 12 (doze) vagas, devendo conter, obrigatoriamente, 01 (um) candidato para cada uma das autarquias e fundações municipais, ficando o restante das vagas reservado para candidatos da Administração Direta.
 
-**§ 2º** ­ A eleição do Conselho Deliberativo ocorrerá 90 (noventa) dias antes da data prevista para o 1º (primeiro) turno das eleições municipais, devendo a lista dos inscritos ser publicada no 15º dia que acontece sua realização.
+**§ 2º** - A eleição do Conselho Deliberativo ocorrerá 90 (noventa) dias antes da data prevista para o 1º (primeiro) turno das eleições municipais, devendo a lista dos inscritos ser publicada no 15º dia que acontece sua realização.
 
-**§ 3º** ­ A posse da Diretoria Executiva e dos membros do Conselho Deliberativo dar­se­á nos 10 (dez) dias seguintes à posse do Prefeito, e terá mandato de igual período.
+**§ 3º** - A posse da Diretoria Executiva e dos membros do Conselho Deliberativo dar-se-á nos 10 (dez) dias seguintes à posse do Prefeito, e terá mandato de igual período.
 
 #### CAPÍTULO II DO QUADRO PRÓPRIO DE SERVIDORES
 
-**Artigo 33** – O IPMC terá quadro próprio de servidores, nomeados após aprovação em concurso público de provas e títulos, aplicando­se­lhes o Estatuto dos Servidores Públicos do Município de Campinas e legislação complementar.
+**Artigo 33** – O IPMC terá quadro próprio de servidores, nomeados após aprovação em concurso público de provas e títulos, aplicando-se-lhes o Estatuto dos Servidores Públicos do Município de Campinas e legislação complementar.
 
-**§ 1º** ­ Os servidores já pertencentes ao atual quadro de pessoal do IPMC, admitidos pelo regime da consolidação das Leis do Trabalho, terão respeitados
+**§ 1º** - Os servidores já pertencentes ao atual quadro de pessoal do IPMC, admitidos pelo regime da consolidação das Leis do Trabalho, terão respeitados
 
-seus direitos a vantagens, sujeitando­se, porém, à compatibilização prevista na Constituição Federal e na lei Orgânica do Município de Campinas.
+seus direitos a vantagens, sujeitando-se, porém, à compatibilização prevista na Constituição Federal e na lei Orgânica do Município de Campinas.
 
-**§ 2º** ­ Os vencimentos dos servidores do IPMC terão os mesmos níveis estabelecidos para cargos ou empregos de atribuições iguais ou assemelhadas da Administração Pública Municipal Direta.
+**§ 2º** - Os vencimentos dos servidores do IPMC terão os mesmos níveis estabelecidos para cargos ou empregos de atribuições iguais ou assemelhadas da Administração Pública Municipal Direta.
 
-**§ 3º** ­ Os reajustes dos vencimentos dos servidores do IPMC terão os mesmos Índices e efetuar­se­ão nas mesmas datas daqueles concedidos aos servidores da Administração Pública Municipal Direta.
+**§ 3º** - Os reajustes dos vencimentos dos servidores do IPMC terão os mesmos Índices e efetuar-se-ão nas mesmas datas daqueles concedidos aos servidores da Administração Pública Municipal Direta.
 
-**§ 4º** ­ A estrutura organizacional funcional do IPMC, será estabelecida em lei complementar.
+**§ 4º** - A estrutura organizacional funcional do IPMC, será estabelecida em lei complementar.
 
 **Artigo 34** – ficam assegurados aos servidores do IPMC os mesmos benefícios e vantagens previdenciários definidos nesta lei.
 
@@ -339,19 +339,19 @@ XIV – Carteira habitacional.
 
 **Artigo 36** – As contribuições dos segurados serão consignadas nas respectivas folhas de pagamento, sendo devidas no percentual de 10% (dez por cento) sobre os vencimentos mensais e recolhidas ao IPMC no mesmo dia do desconto.
 
-**§ 1º** ­ O percentual fixado neste artigo poderá ser revisto anualmente, através de lei, com base no resultado do plano de custeio elaborado atuarialmente.
+**§ 1º** - O percentual fixado neste artigo poderá ser revisto anualmente, através de lei, com base no resultado do plano de custeio elaborado atuarialmente.
 
-**§ 2º** ­ Ao segurado temporariamente afastado sem remuneração será facultado o pagamento em dobro da contribuição mensal, assegurada a sua qualidade de segurado. Reincluído em folha de pagamento, cessará o recolhimento em dobro, uma vez comunicado o IPMC pelo serviço de controle de Pessoal.
+**§ 2º** - Ao segurado temporariamente afastado sem remuneração será facultado o pagamento em dobro da contribuição mensal, assegurada a sua qualidade de segurado. Reincluído em folha de pagamento, cessará o recolhimento em dobro, uma vez comunicado o IPMC pelo serviço de controle de Pessoal.
 
-**§ 3º** ­ No caso de acumulação de cargos, permitida por lei, a contribuição Incidirá sobre os vencimentos mensais dos cargos exercidos.
+**§ 3º** - No caso de acumulação de cargos, permitida por lei, a contribuição Incidirá sobre os vencimentos mensais dos cargos exercidos.
 
-**§ 4º** ­ As contribuições em atraso devidas pelo segurado serão acrescidas de juros legais e atualizadas monetariamente, de acordo com índices autorizados pelo Governo Federal, além de multa de 10% (dez por cento).
+**§ 4º** - As contribuições em atraso devidas pelo segurado serão acrescidas de juros legais e atualizadas monetariamente, de acordo com índices autorizados pelo Governo Federal, além de multa de 10% (dez por cento).
 
 **Artigo 37** – As obrigações patronais referidas no inciso II do artigo 35 desta lei serão devidas no percentual de 25% (vinte e cinco por cento), calculado sobre o total das respectivas folhas de pagamento.
 
-**§ 1º** ­ As obrigações de que tratam este artigo serão recolhidas mensalmente ao IPMC, no prazo de 10 (dez) dias contatados da data do pagamento dos vencimentos dos seus servidores, sob pena de responsabilidade de quem devendo fazê­las, não o fizer.
+**§ 1º** - As obrigações de que tratam este artigo serão recolhidas mensalmente ao IPMC, no prazo de 10 (dez) dias contatados da data do pagamento dos vencimentos dos seus servidores, sob pena de responsabilidade de quem devendo fazê-las, não o fizer.
 
-**§ 2º** ­ Aplica­se a este artigo o disposto no § 1º do artigo 36.
+**§ 2º** - Aplica-se a este artigo o disposto no § 1º do artigo 36.
 
 **Artigo 38** – O segurado poderá contribuir para o pecúlio especial, devido a pessoa por este designada, expressamente, em processo próprio, e na falta de designação, aos seus dependentes inscritos e/ou os herdeiros até 2º grau.
 
@@ -375,11 +375,11 @@ DO FUNDO DE APOSENTADORIA, PENSÃO E PECÚLIO.
 
 **Artigo 40** – As contribuições previdenciárias dos segurados e as obrigações patronais constituirão o fundo de aposentadoria, pensão e cobertura dos eventos e invalidez ou morte por acidente em serviço.
 
-Artigo 41­ Os servidores sujeitos ao regime da presente lei: constituirão seus respectivos fundos de aposentadoria np prazo de 25 (vinte e cinco) anos, contatados a partir da primeira contribuição feita pelo IPMC, reconhecido o tempo de contribuição creditado por instituição de previdência social oficial.
+Artigo 41- Os servidores sujeitos ao regime da presente lei: constituirão seus respectivos fundos de aposentadoria np prazo de 25 (vinte e cinco) anos, contatados a partir da primeira contribuição feita pelo IPMC, reconhecido o tempo de contribuição creditado por instituição de previdência social oficial.
 
-**§ 1º** ­ Concedida a aposentadoria antes do cumprimento do prazo estabelecido neste artigo, far­se­á a sua complementação, mediante a contribuição da alíquota de 20% (vinte por cento) ao mês.
+**§ 1º** - Concedida a aposentadoria antes do cumprimento do prazo estabelecido neste artigo, far-se-á a sua complementação, mediante a contribuição da alíquota de 20% (vinte por cento) ao mês.
 
-**§ 2º** ­ Estabelecido por lei complementar nos termos do art. 202, parágrafo 2º da Constituição Federal, os critérios para compensação financeira entre os diversos sistemas de previdência social, o prazo previsto neste artigo diminuirá proporcionalmente ao tempo de contribuição compensado.
+**§ 2º** - Estabelecido por lei complementar nos termos do art. 202, parágrafo 2º da Constituição Federal, os critérios para compensação financeira entre os diversos sistemas de previdência social, o prazo previsto neste artigo diminuirá proporcionalmente ao tempo de contribuição compensado.
 
 #### CAPÍTULO II FUNDO DE PECÚLIO ESPECIAL
 
@@ -403,9 +403,9 @@ Artigo 41­ Os servidores sujeitos ao regime da presente lei: constituirão seus
 
 **Artigo 47** – A movimentação dos fundos de reserva atenderá aos objetivos de sua criação.
 
-**§ 1º** ­ Excepcionalmente, fica facultado ao Presidente do IPMC, assistido pelos Diretores Financeiro e Administrativo, e mediante aprovação do conselho Deliberativo, transferir recursos de um fundo para outro, visando atender premente necessidade.
+**§ 1º** - Excepcionalmente, fica facultado ao Presidente do IPMC, assistido pelos Diretores Financeiro e Administrativo, e mediante aprovação do conselho Deliberativo, transferir recursos de um fundo para outro, visando atender premente necessidade.
 
-**§ 2º** ­ Os recursos transferidos deverão retornar aos seus respectivos fundos dentro do mesmo exercício financeiro.
+**§ 2º** - Os recursos transferidos deverão retornar aos seus respectivos fundos dentro do mesmo exercício financeiro.
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
@@ -429,7 +429,7 @@ Artigo 41­ Os servidores sujeitos ao regime da presente lei: constituirão seus
 
 **Artigo 55** – O IPMC anualmente, prestará suas contas na foram do artigo 107 da lei federal nº 4320/64.
 
-**Artigo 56** – A nomeação de servidores do quadro próprio do IPMC far­se­á na forma do artigo 132 e parágrafos da lei orgânica do Município de Campinas, podendo os concursos públicos ser realizados pela Prefeitura Municipal de Campinas ou pela própria autarquia.
+**Artigo 56** – A nomeação de servidores do quadro próprio do IPMC far-se-á na forma do artigo 132 e parágrafos da lei orgânica do Município de Campinas, podendo os concursos públicos ser realizados pela Prefeitura Municipal de Campinas ou pela própria autarquia.
 
 **Artigo 57** – Para atender à necessidade temporária de excepcional Interesse público, o IPMC poderá efetuar contratação por tempo determinado, nos termos do artigo 133 da lei Orgânica do Município de Campinas e de legislação Municipal.
 
@@ -465,13 +465,13 @@ Artigo 41­ Os servidores sujeitos ao regime da presente lei: constituirão seus
 
 **Artigo 70** – Os segurados aposentados pela Prefeitura municipal de Campinas até a promulgação desta lei constituirão um quadro especial de contribuintes em extinção.
 
-**§ 1º** ­ A contribuição previdenciária dos segurados referidos neste artigo, não sofrerão alterações, mantendo­se em 8% (oito por cento).
+**§ 1º** - A contribuição previdenciária dos segurados referidos neste artigo, não sofrerão alterações, mantendo-se em 8% (oito por cento).
 
-**§ 2º** ­ Ficam garantidos a esses assegurados de que trata este artigo, os benefícios e serviços assistenciais de saúde, adquiridos anteriormente à promulgação desta lei, Independente de pagamentos adicionais.
+**§ 2º** - Ficam garantidos a esses assegurados de que trata este artigo, os benefícios e serviços assistenciais de saúde, adquiridos anteriormente à promulgação desta lei, Independente de pagamentos adicionais.
 
 **Artigo 71** – A partir da vigência desta lei, os atuais pensionistas do IPMC passam a contribuir com alíquotas de 5% (cinco por cento) do valor de suas respectivas pensões.
 
-**Parágrafo único** – Estende­se a esses pensionistas o disposto no § 2º do artigo 70 da presente lei.
+**Parágrafo único** – Estende-se a esses pensionistas o disposto no § 2º do artigo 70 da presente lei.
 
 **Artigo 72** – A partir da promulgação desta lei, marido e mulher segurados contribuirão Individualmente para a fruição dos benefícios previdenciários.
 
@@ -489,7 +489,7 @@ publicação, podendo os mesmos, após esse prazo, optar pelos planos de saúde 
 
 **Artigo 77** – Fica prorrogada a data de eleição do novo Conselho Deliberativo do IPMC para 90 (noventa) dias anteriores a realização do 1º (primeiro) turno das eleições Municipais.
 
-**Artigo 78** – Revogam­se as disposições em contrário, especialmente os dispositivos incompatíveis com as presentes leis nº 3201, de 07 de janeiro de 1.965 de 3665, de 17 de maio de 1968, dos Decretos Municipais nº 7.975, de 27 de dezembro de 1983 e das suas posteriores alterações.
+**Artigo 78** – Revogam-se as disposições em contrário, especialmente os dispositivos incompatíveis com as presentes leis nº 3201, de 07 de janeiro de 1.965 de 3665, de 17 de maio de 1968, dos Decretos Municipais nº 7.975, de 27 de dezembro de 1983 e das suas posteriores alterações.
 
 **Artigo 79** – As despesas com a execução desta lei, correrão por conta de dotação orçamentária própria do instituto de Previdência dos Municipiários de Campinas, suplementada se necessário.
 

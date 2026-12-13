@@ -21,11 +21,11 @@ LEI N. 107 de 3 de SETEMBRO de 1948 Autoriza a constru - ção de um posto de Hi
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Governador do Estado autori- zado a construir na cidade de Bananeiras um prédio destina do a instalação do Posto de Higiene que funciona naquele Mu nicípio.
+**Art. 1º** - Fica o Governador do Estado autorizado a construir na cidade de Bananeiras um prédio destina do a instalação do Posto de Higiene que funciona naquele Mu nicípio.
 
 **Art. 2º** - A unidade sanitaria de que trata a presente lei, deverá ser planejada em moldes modernos, con patíveis com as necessidades locais.
 
-**Art. 3°** - Para ocorrer às despesas com a exe- cução da presente lei, fica o Governador do Estado autori- zado a abrir o crédito de cento e cinquenta mil cruzeiros- (€$ 150.000,00).
+**Art. 3°** - Para ocorrer às despesas com a execução da presente lei, fica o Governador do Estado autorizado a abrir o crédito de cento e cinquenta mil cruzeiros- (€$ 150.000,00).
 
 **Art. 4°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de setembro de 1y4oj 60° da Proclamação da Republica. Guiaranae Lacs накс нектас вор pei PU - -CCT-
 

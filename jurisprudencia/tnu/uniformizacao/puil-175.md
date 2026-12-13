@@ -16,7 +16,7 @@ baixado_em: 2026-10-15
 
 ## Questão
 
-Saber se é devida a incidência de Imposto de Renda sobre o valor recebido pelos gerentes do Banrisul, a título de auxílio- moradia.
+Saber se é devida a incidência de Imposto de Renda sobre o valor recebido pelos gerentes do Banrisul, a título de auxílio-moradia.
 
 ## Tese
 

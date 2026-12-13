@@ -207,7 +207,7 @@ DA DESPESA
 
 16 - Gratificação pela participação em órgão de deliberação coletiva
 
-17 - Gratificação a professor por aulas dadas além das normais - (pró- labore)
+17 - Gratificação a professor por aulas dadas além das normais - (pró-labore)
 
 18 - Diárias
 
@@ -2321,5 +2321,3 @@ Total da consignação 3.1.2.0...................................... 9.850,00
 Total da consignação 3.1.3.0........................................................... 2.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
-
-SEITE \\\*Arabisch 12

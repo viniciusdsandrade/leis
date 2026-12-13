@@ -23,7 +23,7 @@ I - Planejar, coordenar, executar, fiscalizar e controlar a execução de obras 
 
 II - Executar a conservação, manutenção e melhoramento dos bens imó veis do Estado;
 
-III - Estudar e acompanhar a execução das obras resultantes de convê- nios;
+III - Estudar e acompanhar a execução das obras resultantes de convênios;
 
 IV - Exercer outras competências necessárias ao cumprimento de sua f finalidade.
 
@@ -35,7 +35,7 @@ I - Planejar, coordenar, executar, fiscalizar e controlar a execução de obras 
 
 II - Executar a conservação, manutenção e melhoramento dos bens imó veis do Estado;
 
-III - Estudar e acompanhar a execução das obras resultantes de convê- nios;
+III - Estudar e acompanhar a execução das obras resultantes de convênios;
 
 IV - Exercer outras competências necessárias ao cumprimento de sua f finalidade.
 
@@ -43,7 +43,7 @@ CAPITULO II DA ORGANIZAÇÃO ADMINISTRATIVA
 
 ##### SEÇÃO I ESTRUTURA BÁSICA
 
-**Art. 29** - As atividades da Secretaria de Obras Públicas serão exer- cidas através dos seguintes órgãos:
+**Art. 29** - As atividades da Secretaria de Obras Públicas serão exercidas através dos seguintes órgãos:
 
 I - ÓRGÃOS DE ADMINISTRAÇÃO DIRETA I.l. De Assistência imediata ao Secretário e assessoramento: 1.1. Gabinete do Secretário 1.2. Assessoria de Programação e Orçamento I.2. De atividades-meio: 2.1. Serviço de Administração Geral I.3. De execução dos objetos específicos: 3.l. Departamento de Obras Públicas 3.2. Departamento de Poços e Açudagem 3..3 Departamento de Aeroportos
 
@@ -51,7 +51,7 @@ I - ÓRGÃOS DE ADMINISTRAÇÃO DIRETA I.l. De Assistência imediata ao Secretá
 
 ##### SEÇÃO I ESTRUTURA BÁSICA
 
-**Art. 29** - As atividades da Secretaria de Obras Públicas serão exer- cidas através dos seguintes órgãos:
+**Art. 29** - As atividades da Secretaria de Obras Públicas serão exercidas através dos seguintes órgãos:
 
 I - ÓRGÃOS DE ADMINISTRAÇÃO DIRETA I.1. De Assistência imediata ao Secretário e assessoramento: 1.1. Gabinete do Secretário 1.2. Assessoria de Programação e Orçamento I.2. De atividades-meio: 2.1. Serviço de Administração Geral I.3. De execução dos objetos específicos: 3.1. Departamento de Obras Públicas 3.2. Departamento de Poços e Açudagem 3.. 3 Departamento de Aeroportos
 
@@ -157,7 +157,7 @@ Secção II Da Assessoria de Programação e Orçamento
 
 I - Executar os Serviços de Administração de Pessoal, Material, Pa trimônio Móvel e Serviços Auxiliares;
 
-II - Executar outras atividades constantes da legislação específi ca.
+II - Executar outras atividades constantes da legislação específica.
 
 **Parágrafo único** - As atribuições dos órgãos integrantes do SAG se rão determinadas no Regimento Interno. Secção IV Do Departamento de Obras Públicas
 
@@ -171,7 +171,7 @@ III - Executar e fiscalizar os reparos em próprios estaduais ou a
 
 IV - Executar outras atividades relacionadas com a construção e ma nutenção das obras públicas do Estado.
 
-**Parágrafo único** - As atribuições dos órgãos componentes do Depar- tamento de Obras Públicas serão indicadas no Regimento Interno. Secção V Do Departamento de Poços e Açudagem
+**Parágrafo único** - As atribuições dos órgãos componentes do Departamento de Obras Públicas serão indicadas no Regimento Interno. Secção V Do Departamento de Poços e Açudagem
 
 **Art. 14** - O Departamento de Poços e Açudagem terá a seguinte compe tência:
 
@@ -195,7 +195,7 @@ Secção II Da Assessoria de Programação e Orçamento
 
 I - Executar os Serviços de Administração de Pessoal, Material, Pa trimônio Móvel e Serviços Auxiliares;
 
-II - Executar outras atividades constantes da legislação específi ca.
+II - Executar outras atividades constantes da legislação específica.
 
 **Parágrafo único** - As atribuições dos órgãos integrantes do SAG se rão determinadas no Regimento Interno. Secção IV Do Departamento de Obras Públicas
 
@@ -209,7 +209,7 @@ III - Executar e fiscalizar os reparos em próprios estaduais ou a ele locadas;
 
 IV - Executar outras atividades relacionadas com a construção e ma nutenção das obras públicas do Estado.
 
-**Parágrafo único** - As atribuições dos órgãos componentes do Depar- tamento de Obras Públicas serão indicadas no Regimento Interno. Secção V Do Departamento de Poços e Açudagem
+**Parágrafo único** - As atribuições dos órgãos componentes do Departamento de Obras Públicas serão indicadas no Regimento Interno. Secção V Do Departamento de Poços e Açudagem
 
 **Art. 14** - O Departamento de Poços e Açudagem terá a seguinte compe tência:
 
@@ -273,7 +273,7 @@ II - Técnicos de Nível Superior Cr$ 1.232,00 Assistente 1.540,00 Classe A 1.92
 
 **Parágrafo único** - Serã computado para todos os efeitos o tempo de' serviço prestado nos cargos de que trata este artigo.
 
-**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, fi cam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirá prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
+**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, ficam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirá prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
 
 dos Cargos em Comissão, que suostituirão, em denominação e valor, os atual mente existentes.
 
@@ -287,7 +287,7 @@ II - Técnicos de Nível Superior Assistente Cr$ 1.232,00 Classe A 1.540,00 Clas
 
 **Parágrafo único** - O Quadro de Técnicos da SOP é o constante do Ane xo a esta Lei, que a integra.
 
-**Art. 18** - Os atuais ocupantes dos cargos de que trata o artigo an terior serão enquadrados, automaticamente, por esta Lei, nos cargos da classe inicial da carreira correspondente, na mesma situação do seu enqua- dramento anterior.
+**Art. 18** - Os atuais ocupantes dos cargos de que trata o artigo an terior serão enquadrados, automaticamente, por esta Lei, nos cargos da classe inicial da carreira correspondente, na mesma situação do seu enquadramento anterior.
 
 **Parágrafo único** - O provimento das classes seguintes será feito - por promoção, conforme dispuser o Regimento Interno.
 
@@ -297,7 +297,7 @@ II - Técnicos de Nível Superior Assistente Cr$ 1.232,00 Classe A 1.540,00 Clas
 
 **Parágrafo único** - Serã computado para todos os efeitos o tempo de' serviço prestado nos cargos de que trata este artigo.
 
-**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, fi cam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirã prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
+**Art. 21** - Enquanto não for regulamentado o instituto de Acesso, ficam estabelecidas para o pessoal da SOP as normas constantes do Regimento' Interno, obedecidos os seguintes princípios: 19 - O acesso exigirã prova de títulos e de suficiência. 29 - Terão direito a acesso os funcionários estáveis, com mais de 2 (dois) anos no exercício do cargo que ocupem.
 
 **Art. 22** - Pare efeito do que trata o artigo anterior, ficam estabe lecidas as seguintes afinidades: 19 - Servente - Continuo Continuo - Porteiro 29 - Datilógrafo - Escriturário Escriturário - Oficial de Administração Oficial de Administração - Técnico Auxiliar
 

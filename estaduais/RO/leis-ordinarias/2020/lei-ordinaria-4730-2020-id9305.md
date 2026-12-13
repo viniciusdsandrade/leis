@@ -51,9 +51,9 @@ ASSEGURAR OS RECURSOS PARA PAGAMENTO DA DÍVIDA 14.002.28.843.0000.0128 4690 034
 
 R$ 1.453.244,71 TOTAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2020, às 13:23, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/04/2020, às 13:23, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0010988677 e o código CRC 8657C9C6.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010988677 e o código CRC 8657C9C6.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.120543/2020-05 SEI nº 0010988677
 

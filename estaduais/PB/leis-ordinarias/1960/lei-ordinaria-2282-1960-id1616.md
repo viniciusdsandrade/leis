@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 29** - Fica, ainda, o Govêrno autorizado a abrir, neste exercício, o crédito especial necessário ao cumprimento des ta lei.
 
-**Art. 32** - Revogadas as disposições em contrário, esta Iei entrará em vicor na data da sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 5 de Dezembro de 1960; 722 da Proclamação da República.
+**Art. 32** - Revogadas as disposições em contrário, esta Iei entrará em vicor na data da sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960; 722 da Proclamação da República.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.altaflorestadoeste.ro.leg.br/norma/3"
 fonte_texto: "https://sapl.altaflorestadoeste.ro.leg.br/media/sapl/public/normajuridica/1989/3/lei_organica_municipal_-_consolidada_wrc.pdf"
 sha256_fonte: "cd305f46e55a858acec39c1e53975ec20ea866212b4034de64b020446c9cde64"
-sha256_texto: "f3d0daffd15ef1364c8f9b88216db7bb9c4df3b169b319135808f7d6dba66036"
+sha256_texto: "b72178d465f1cb4bebe6f1b2a901b68d6378a59a131b536d0c52615642fa14c9"
 baixado_em: "2026-10-15"
 ---
 
@@ -239,7 +239,7 @@ XIII- Providenciar sobre a melhoria da saúde dos munícipes;
 
 Art. 9º- Ao Município de Alta Floresta D’Oeste, Estado de Rondônia, é vedado:
 
-I- Estabelecer cultos religiosos ou igrejas, subvencioná- las, embaraçar-lhes o funcionamento ou manter com eles os seus representantes, relações de dependência ou aliança, ressalvada, na forma da Lei, a colaboração de interesse público;
+I- Estabelecer cultos religiosos ou igrejas, subvencioná-las, embaraçar-lhes o funcionamento ou manter com eles os seus representantes, relações de dependência ou aliança, ressalvada, na forma da Lei, a colaboração de interesse público;
 
 II- Recusar fé nos documentos públicos;
 
@@ -313,7 +313,7 @@ produzira efeitos jurídicos a partir do dia primeiro de janeiro do ano subseque
 
 ##### SEÇÃO III Da Mesa da Câmara
 
-Art. 13- Imediatamente depois da posse, os Vereadores reunir- se-ão sob a presidência dos mais idoso dentre os presentes e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa, que ficarão automaticamente empossados.
+Art. 13- Imediatamente depois da posse, os Vereadores reunir-se-ão sob a presidência dos mais idoso dentre os presentes e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa, que ficarão automaticamente empossados.
 
 Parágrafo Único: Não havendo número legal, e Vereador mais idoso ou mias votado dentre os presentes permanecerá na Presidência e convocará sessões diárias, até que seja eleita a Mesa.
 
@@ -417,7 +417,7 @@ Art. 21- A Câmara Municipal, reunir-se-á anualmente, na sede do Município, de
 
 § 2º- A Câmara se reunirá em sessões ordinárias, extraordinárias ou solenes, conforme dispuser o seu Regimento Interno.
 
-§ 3º- A convocação extraordinária da Câmara Municipal far- se-á:
+§ 3º- A convocação extraordinária da Câmara Municipal far-se-á:
 
 I- Pelo Prefeito, quando este a entender necessária;
 
@@ -1591,7 +1591,7 @@ Art. 143- Ao Município compete implementar ações destinadas a cumprir as atri
 
 I- Formação de consciência sanitária individual nas primeiras idades, através do ensino pré-escolar e fundamental;
 
-II- Combate às moléstias específicas, contagiosas e infecto- contagiosas;
+II- Combate às moléstias específicas, contagiosas e infecto-contagiosas;
 
 III- Combate ao uso de substâncias entorpecentes afins;
 

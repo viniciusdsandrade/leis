@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/6474"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6474/6474_texto_integral.pdf"
 sha256_fonte: "7f02813250ab377ded9e3e99a76875a4b6d4e9a0ec8c498bf537b2182a829de3"
-sha256_texto: "310b729a6da2667c6ac1577f210b4f9c6c87cbd39c2cc1cc64def176b549ac2f"
+sha256_texto: "580f56ae4e827ed3d41a61c1e19198581a6fc048023bfd7e03b54fd069635619"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA IRMÃ MARIA BASÍLIA MAGARINÕS UMA VIA PÚBLICA DO MUNICÍPIO DE C
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denomina Rua Irmã Maria Basília Magarinõs, a Rua 53 do loteamento Cidade Satélite Íris, com inicio na rua 62 e término em parte da rua 63.
+**Artigo 1º** - Fica denomina Rua Irmã Maria Basília Magarinõs, a Rua 53 do loteamento Cidade Satélite Íris, com inicio na rua 62 e término em parte da rua 63.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 23 de outubro de 1995
 

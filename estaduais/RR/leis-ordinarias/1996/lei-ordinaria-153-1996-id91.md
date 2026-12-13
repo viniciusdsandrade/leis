@@ -649,7 +649,7 @@ INDICAÇÃO DELOTAÇÃO: Diretoria Geral
 
 TÍTULO DO CARGO: ATENDENTE GRUPO OCUPACIONAL: MN-4 DESCRIÇÃO SUMÁRIA: Atender ao público nas portarias dos prédios do Ministério Público e operar aparelhos e centrais telefônicas.
 
-1. Recepcionar e identificar as pessoasque procuram o Ministério Público, encaminhando- as aos órgãos competentes, mediante distribuição e controle de senhas e crachás de identificação;
+1. Recepcionar e identificar as pessoasque procuram o Ministério Público, encaminhando-as aos órgãos competentes, mediante distribuição e controle de senhas e crachás de identificação;
 
 2. Prestar informações gerais relacionadas com o local de trabalho, contatando as diversas áreas do Ministério Público, para a obtenção de informações e esclarecimentos;
 

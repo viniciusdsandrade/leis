@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.gurupi.to.leg.br/norma/22"
 fonte_texto: "https://sapl.gurupi.to.leg.br/media/sapl/public/normajuridica/2007/22/22_texto_integral.pdf"
 sha256_fonte: "a3a12afa5e2768545998d3206a9d82b34800f99d82efbbe21c816a711024712d"
-sha256_texto: "76c96222b20c5043ef79108263d30bec0fc3d09b0e6bbea37f7ceeececdade28"
+sha256_texto: "e898402f303b767f240564461eabb65ad3fff5ee3414cfdd02a256f828f1e503"
 baixado_em: "2026-10-15"
 ---
 
@@ -43,7 +43,7 @@ IV - promover o adequado ordenamento territorial, de modo a assegurar a qualidad
 
 b) no mesmo exercício financeiro em que haja sido publicada a lei que os instituiu ou aumentou, bem como antes de decorridos noventa días da data em que haja sido publicada a lei que os instituiu ou majorou;
 
-"Art.IOO·C···) C··· ) § I. ° A lei municipal poderá estabelecer alíquotas progressivas do imposto previsto no inciso I, em função do tempo, do valor do imóvel e da sua não-utilização ou sub- utilização, devendo, nesta última hipótese, observar o disposto no artigo 4.°, IV, da Lei 10.257, de 10 de julho de 2.001.
+"Art.IOO·C···) C··· ) § I. ° A lei municipal poderá estabelecer alíquotas progressivas do imposto previsto no inciso I, em função do tempo, do valor do imóvel e da sua não-utilização ou sub-utilização, devendo, nesta última hipótese, observar o disposto no artigo 4.°, IV, da Lei 10.257, de 10 de julho de 2.001.
 
 C··· ) Av Mo.,nh'n 1277\_Á centro CEP 77402-020 fonefax (63) 3315-1818 3315-1820 Gurupi-To
 

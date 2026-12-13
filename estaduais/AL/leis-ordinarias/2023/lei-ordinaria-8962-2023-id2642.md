@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **§ 4º** O acompanhamento psicológico, quando necessário, deverá ser disponibilizado também gratuitamente, auxiliando o paciente em todas as suas necessidades.
 
-**Art. 2º** Os casos de Fissura Lábio-Palatina detectados e confirmados ainda no pré- natal ou após o nascimento deverão ser encaminhados aos centros especializados para a cirurgia reparadora, impreterivelmente, logo após o nascimento do bebê.
+**Art. 2º** Os casos de Fissura Lábio-Palatina detectados e confirmados ainda no pré-natal ou após o nascimento deverão ser encaminhados aos centros especializados para a cirurgia reparadora, impreterivelmente, logo após o nascimento do bebê.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação. PALÁCIO REPÚBLICA DOS PALMARES, em Maceió, 14 de setembro de 2023, 207º da Emancipação Política e 135º da República.
 

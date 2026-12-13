@@ -31,9 +31,9 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO AGRICULTURA, PECUÁRIA E ABA
 
 **§ 2°** A largada das embarcações autorizadas que operam na pesca de arrasto da piramutaba, será permitida a partir de 00:00 h (zero hora) do dia 1º de dezembro de cada ano.
 
-**Art. 3°** As pessoas físicas ou jurídicas que atuam na captura, na modalidade de arrasto, da mesma forma, na conservação, beneﬁciamento, industrialização ou comercialização de piramutaba deverão fornecer a relação detalhada do estoque desta espécie existente às Superintendências Federais de Agricultura, Pecuária e Abastecimento do Ministério da Agricultura, Pecuária e Abastecimento - SFAs/MAPA ou por meio eletrônico, quando disponível, até o sexto dia útil, a partir do início do período de defeso estabelecido no art. 2º desta Instrução Normativa.
+**Art. 3°** As pessoas físicas ou jurídicas que atuam na captura, na modalidade de arrasto, da mesma forma, na conservação, beneficiamento, industrialização ou comercialização de piramutaba deverão fornecer a relação detalhada do estoque desta espécie existente às Superintendências Federais de Agricultura, Pecuária e Abastecimento do Ministério da Agricultura, Pecuária e Abastecimento - SFAs/MAPA ou por meio eletrônico, quando disponível, até o sexto dia útil, a partir do início do período de defeso estabelecido no art. 2º desta Instrução Normativa.
 
-**Parágrafo único.** O transporte, a estocagem, o beneﬁciamento, a industrialização e a comercialização da piramutaba, oriunda da pesca de arrasto durante o período de defeso estabelecido, só será permitido se originário do estoque declarado, conforme Anexo I desta Instrução Normativa, ou proveniente de outras modalidades de pesca, com origem comprovada.
+**Parágrafo único.** O transporte, a estocagem, o beneficiamento, a industrialização e a comercialização da piramutaba, oriunda da pesca de arrasto durante o período de defeso estabelecido, só será permitido se originário do estoque declarado, conforme Anexo I desta Instrução Normativa, ou proveniente de outras modalidades de pesca, com origem comprovada.
 
 **Art. 4°** Limitar em 48 (quarenta e oito) embarcações, a frota que opera na pesca de arrasto de piramutaba (Brachyplatystoma vaillantii), na área de pesca delimitada no art. 1º desta Instrução Normativa.
 
@@ -47,7 +47,7 @@ O SECRETÁRIO DE AQUICULTURA E PESCA DO MINISTÉRIO AGRICULTURA, PECUÁRIA E ABA
 
 **Art. 7°** As embarcações com autorização de pesca de rede de espera (rede de emalhar), só poderão operar cada uma com uma rede de no máximo 4.000 m (quatro mil metros) de rede entralhada e de malha igual ou superior à 140 mm (cento e quarenta milímetros), medida entre nós (ângulos) opostos da malha esticada.
 
-**Art. 8°** Para as embarcações com autorização de pesca de arrasto de piramutaba, ﬁca proibido o uso de rede de arrasto, com malha inferior a 100 mm (cem milímetros) , medida entre nós (ângulos) opostos da malha esticada para o saco túnel e as demais partes da rede deverão ser confeccionadas com malha superior a 100 mm (cem milímetros).
+**Art. 8°** Para as embarcações com autorização de pesca de arrasto de piramutaba, fica proibido o uso de rede de arrasto, com malha inferior a 100 mm (cem milímetros) , medida entre nós (ângulos) opostos da malha esticada para o saco túnel e as demais partes da rede deverão ser confeccionadas com malha superior a 100 mm (cem milímetros).
 
 **Art. 9°** Fica permitida a pesca de espécies alternativas mediante a Autorização de Pesca Complementar da modalidade de arrasto de piramutaba, cujos critérios e procedimentos serão definidos em norma específica a ser editada pela Secretaria de Aquicultura e Pesca do Ministério Agricultura, Pecuária e Abastecimento SAP/MAPA.
 

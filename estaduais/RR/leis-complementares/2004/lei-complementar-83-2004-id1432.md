@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprov
 
 **Art. 1°** Ficam definidas as infracOes e as penalidades a serem aplicadas nos casos de descumprimento das normas referentes a seguranca contra incendio e panico, no ambito do Estado de Roraima.
 
-**Art. 2°** A infracao as normas de seguranca contra incendio e panico caracteriza- se pela acao ou omissao praticada por pessoa fisica ou juridica que ponha em risco a incolumidade pnblica ou privada, individual ou coletiva, devido a inobservancia do Codigo Estadual de Protecao Contra Incendio e Emergencia de Roraima, das normas da Associacao Brasileira de Normas Tecnicas e demais normas tecnicas adotadas pelo Corpo de Bombeiros Militar de Roraima.
+**Art. 2°** A infracao as normas de seguranca contra incendio e panico caracteriza-se pela acao ou omissao praticada por pessoa fisica ou juridica que ponha em risco a incolumidade pnblica ou privada, individual ou coletiva, devido a inobservancia do Codigo Estadual de Protecao Contra Incendio e Emergencia de Roraima, das normas da Associacao Brasileira de Normas Tecnicas e demais normas tecnicas adotadas pelo Corpo de Bombeiros Militar de Roraima.
 
 **Art. 3°** Constituem infracOes:
 

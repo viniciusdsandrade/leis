@@ -139,7 +139,7 @@ o presente Projeto de Lei dispõe sobre as diretrizes para a elaboração da Lei
 
 til
 
-A redação do inciso II e do parágrafo 3° do Art. 6°, bem como do caput do Art 9° do referenciado Projeto de Lei, feita através de emendas parlamentares, confl ita com o disposto do Art. 36 do Projeto de Lei, consoante se deduz:
+A redação do inciso II e do parágrafo 3° do Art. 6°, bem como do caput do Art 9° do referenciado Projeto de Lei, feita através de emendas parlamentares, conflita com o disposto do Art. 36 do Projeto de Lei, consoante se deduz:
 
 "Art. 36. Na Lei Orçamentária, a discriminação da despesa, quanto à sua natureza, far-se-á por categoria econômica, grupo de natureza de despesa e modalidade de aplicação."
 

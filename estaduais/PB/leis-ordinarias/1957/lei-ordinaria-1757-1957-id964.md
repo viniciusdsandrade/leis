@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que • Poder Legislative decret
 
 **Art. 19** - Fica • Govérno do Estado autorizado a conceder • auxil1e de @$ 60.000,00 (sessenta m11 cruzeiros) a D. Marina Eduardo Pereira, para fazer um curso de cântico no Conservatório Nacional de Música, no Rio de Janeiro.
 
-**Art. 2°** - O crédito para execução da presente le1, será a- berto pela Secretaria de Educação e Cultura e terá a vigência em 2 (dois) exercícios.
+**Art. 2°** - O crédito para execução da presente le1, será aberto pela Secretaria de Educação e Cultura e terá a vigência em 2 (dois) exercícios.
 
 Art. 3ª - Esta lei entrará em viger na data de sua publica ção, revogadas as disposições em contrário. Palácio de Govêrno de Estado da Paraiba, em João Pessoa, 2] de Outubro de 1957, 69° da Proclamação da República. taria didieco

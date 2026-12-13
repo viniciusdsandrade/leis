@@ -12,20 +12,21 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12151.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12151/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a10b73fb01a13591d60f00b5"
 sha256_fonte: "d49e1015a2a4a1ad5c28ee3d114ded850c454b4b8faaafd9cf8af021fd0cb9c3"
-sha256_texto: "6c7a30fc980200ebb7ae0206e81afafb83d183eb21b9c02e83819b61e7a1ff10"
+sha256_texto: "e721b845064a568f356260d16866f9eb28494ed684c339698a6614f55627aa05"
 baixado_em: "2026-10-28"
+imagens_nao_transcritas: "5 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: os mapas da área de abrangência, do Anexo I ao I.4"
 revogada: null
 ---
 
 # Lei nº 12.151, de 9 de outubro de 2026
 
-LEI Nº 12.151, DE 9 DE OUTUBRO DE 2026
+**LEI Nº 12.151, DE 9 DE OUTUBRO DE 2026**
 
-Institui a OUS Somos Centro.
+**Institui a OUS Somos Centro.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
-#### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
+#### CAPÍTULO I — DAS DISPOSIÇÕES GERAIS
 
 **Art. 1º** - Fica instituída a Operação Urbana Simplificada Somos Centro - OUS Somos Centro, em conformidade com o disposto na Seção I do Capítulo V do Título II da Lei nº 11.181, de 8 de agosto de 2019.
 
@@ -287,7 +288,7 @@ II - após a vigência da OUS Somos Centro, os cálculos da revalidação serão
 
 **Art. 13** - Subsidiariamente e no que couber, aplica-se a legislação municipal.
 
-#### CAPÍTULO II DOS PARÂMETROS E DOS BENEFÍCIOS URBANÍSTICOS
+#### CAPÍTULO II — DOS PARÂMETROS E DOS BENEFÍCIOS URBANÍSTICOS
 
 **Art. 14** - Na área de abrangência da OUS Somos Centro:
 
@@ -437,7 +438,7 @@ II - ter redução na quota de terreno, proporcionalmente ao potencial construti
 
 **§ 2º** - Não é admitida a aplicação do previsto neste artigo cumulativamente à utilização do benefício decorrente da produção de habitação de interesse social - BPH - previsto na Lei nº 11.181, de 2019.
 
-#### CAPÍTULO III DOS BENEFÍCIOS FISCAIS
+#### CAPÍTULO III — DOS BENEFÍCIOS FISCAIS
 
 **Art. 22** - Será isento do pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU:
 
@@ -509,7 +510,7 @@ III - fiscalização de obras particulares.
 
 **Art. 27** - Para empreendimentos que se enquadrem no item 1 do Anexo III desta lei, não haverá cobrança de ônus urbanísticos para regularização de parâmetros urbanísticos que estejam em desconformidade com a legislação municipal, considerando a edificação existente até 18 de dezembro de 2024.
 
-#### CAPÍTULO IV DAS PENALIDADES
+#### CAPÍTULO IV — DAS PENALIDADES
 
 **Art. 28** - Aos processos administrativos que se fundamentarem nesta lei aplicam-se as penalidades previstas nas legislações urbanísticas municipais.
 
@@ -519,7 +520,7 @@ III - fiscalização de obras particulares.
 
 **Art. 29** - O descumprimento de cláusulas do TCU previsto no art. 8º desta lei poderá ensejar a aplicação de multa a ser destinada ao Fundo da OUS Somos Centro, nos termos do regulamento.
 
-#### CAPÍTULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+#### CAPÍTULO V — DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 30** - O prazo de vigência da OUS Somos Centro é de 12 (doze) anos, observado o seguinte:
 
@@ -561,59 +562,128 @@ IV - da TDC já transferida.
 
 **Art. 34** - O Executivo poderá promover interveniência em unidades residenciais vinculadas ao PMH, para garantir o atendimento ao direito à moradia.
 
-**Art. 35** - Fica revogada a Lei nº 11.783, de 6 de dezembro de 2024.
+**Art. 35** - Fica revogada a **Lei nº 11.783, de 6 de dezembro de 2024.**
 
 **Art. 36** - Esta lei entrará em vigor no prazo de 90 (noventa) dias, contado da data de sua publicação, ou na data de publicação de seu regulamento, o que ocorrer primeiro.
 
 Belo Horizonte, 9 de outubro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 574/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
 
-## ANEXO I
+*(Originária do Projeto de Lei nº 574/25, de autoria do Executivo)*
 
-[pic]ANEXO I
+## ANEXO I — [imagem não transcrita]ANEXO I
 
 ANEXO I.1
 
-[pic]
+[imagem não transcrita]
 
 ANEXO I.2
 
-[pic]
+[imagem não transcrita]
 
 ANEXO I.3
 
-[pic]
+[imagem não transcrita]
 
 ANEXO I.4
 
-[pic]
+[imagem não transcrita]
 
-ANEXO II PARÂMETROS URBANÍSTICOS
+## ANEXO II — PARÂMETROS URBANÍSTICOS
 
-|1|Afastamento frontal |1.1 Deve ser qualificado, conforme regulamento. | | |mínimo | | |2|Taxa de permeabilidade |2.1 Atendida a porcentagem prevista na Lei nº 11.181, de 8 de agosto| | | |de 2019, a qualificação para o seu cumprimento poderá ser | | | |flexibilizada, conforme regulamento. | |3|Limite altimétrico |3.1 Apenas se aplicam aqueles deliberados pelo Conselho Deliberativo| | | |do Patrimônio Cultural de Belo Horizonte - CDPCM-BH. | |4|Quota de terreno por |4.1 Em zona de Ocupação Preferencial 3 - OP-3, em |Sem limite. | | |unidade habitacional |Centralidade Regional, em Área de Grandes | | | | |Equipamentos de Uso Coletivo - Ageuc - e em Área de | | | | |Grandes Equipamentos Econômicos - Agee. | | | | |4.2 Em empreendimento de interesse social. | | | | |4.3 Nas demais zonas, além das previstas no item |17 (dezessete). | | | |4.1. | | |5|Afastamentos lateral e de|5.1 Na área de abrangência da Operação Urbana Simplificada Somos | | |fundos mínimo e altura |Centro - OUS: | | |máxima na divisa |5.1.1 Poderão ser dispensados, em fachada em que não houver | | | |aberturas ou vãos de iluminação. Havendo abertura, aplica-se o | | | |diâmetro de iluminação previsto na Lei nº 9.725, de 15 de julho de | | | |2009, nas respectivas fachadas. | | | |5.1.2 Os afastamentos laterais e de fundos mínimos são calculados | | | |conforme a Tabela 4 do Anexo XII da Lei nº 11.181/19 e como fator o | | | |B = 8 (oito). | | | |5.2 Para os imóveis receptores de Unidade de Regeneração - UR - | | | |previstos no art. 21 desta lei, localizados: | | | |5.2.1 Em OP-3 e em Centralidade Regional, os afastamentos laterais e| | | |de fundos mínimos serão fixos quanto ao resultado do cálculo | | | |previsto na Tabela 4 do Anexo XII da Lei nº 11.181/19 para o | | | |pavimento integralmente inferior cuja área atingir Taxa de Ocupação,| | | |a ser definida em regulamento, garantidos os afastamentos mínimos de| | | |2,30m (dois metros e trinta centímetros). | | | |5.2.2 Nas demais zonas do Município, aplica-se o 5.1.2. | | | |5.3 Em todos os casos, os parâmetros poderão ser flexibilizados, | | | |mediante apresentação de estudo técnico a respeito de iluminação e | | | |ventilação, a ser avaliado pelo grupo técnico do Comitê Gestor da | | | |OUS Somos Centro, com critérios definidos em regulamento. | |6|Número de vagas para |6.1 Mínimo: dispensado o atendimento. | | |veículos leves |6.2 Máximo: | | | |6.2.1 Subárea 1A: 1 (uma) vaga a cada 2 (duas) unidades residenciais| | | |e 1 (uma) vaga a cada 100m² (cem metros quadrados) destinados ao uso| | | |não residencial. | | | |6.2.2 Subárea 1B e Área 2: 1 (uma) vaga a cada 1 (uma) unidade | | | |residencial e 1 (uma) vaga a cada 100m² (cem metros quadrados) | | | |destinados ao uso não residencial. | |7|Número mínimo de vagas |7.1 Será admitida a manutenção das vagas existentes, ou sua redução,| | |para carga e descarga e |desde que atendido o disposto na Lei nº 11.181/19. | | |para embarque e | | | |desembarque | | |8|Distância entre blocos |8.1 É obtida pela somatória dos afastamentos mínimos laterais e de | | | |fundo, calculados conforme a Tabela 4 do Anexo XII da Lei nº | | | |11.181/19 e como fator o B = 8 (oito). | | | |8.2 Independentemente do resultado do cálculo previsto no 8.1, | | | |poderá ser utilizada a distância entre blocos de no máximo 10 (dez) | | | |metros. |
+<table>   <tbody>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>Afastamento frontal mínimo</p>       </td>       <td>         <p>1.1 Deve ser qualificado, conforme regulamento.</p>       </td>     </tr>     <tr>       <td>         <p>2</p>       </td>       <td>         <p>Taxa de permeabilidade</p>       </td>       <td>         <p>2.1 Atendida a porcentagem prevista na Lei nº 11.181, de 8 de agosto de 2019, a qualificação para o seu cumprimento poderá ser flexibilizada, conforme regulamento.</p>       </td>     </tr>     <tr>       <td>         <p>3</p>       </td>       <td>         <p>Limite altimétrico</p>       </td>       <td>         <p>3.1 Apenas se aplicam aqueles deliberados pelo Conselho Deliberativo do Patrimônio Cultural de Belo Horizonte - CDPCM-BH.</p>       </td>     </tr>     <tr>       <td rowspan="2">         <p>4</p>       </td>       <td rowspan="2">         <p>Quota de terreno por unidade habitacional</p>       </td>       <td>         <p>4.1 Em zona de Ocupação Preferencial 3 - OP-3, em Centralidade Regional, em Área de Grandes Equipamentos de Uso Coletivo - Ageuc - e em Área de Grandes Equipamentos Econômicos - Agee.</p>         <p>4.2 Em empreendimento de interesse social.</p>       </td>       <td>         <p>Sem limite.</p>       </td>     </tr>     <tr>       <td>         <p>4.3 Nas demais zonas, além das previstas no item 4.1.</p>       </td>       <td>         <p>17 (dezessete).</p>       </td>     </tr>     <tr>       <td>         <p>5</p>       </td>       <td>         <p>Afastamentos lateral e de fundos mínimo e altura máxima na divisa</p>       </td>       <td>         <p>5.1 Na área de abrangência da Operação Urbana Simplificada Somos Centro - OUS:</p>         <p>5.1.1 Poderão ser dispensados, em fachada em que não houver aberturas ou vãos de iluminação. Havendo abertura, aplica-se o diâmetro de iluminação previsto na Lei nº 9.725, de 15 de julho de 2009, nas respectivas fachadas.</p>         <p>5.1.2 Os afastamentos laterais e de fundos mínimos são calculados conforme a Tabela 4 do Anexo XII da Lei nº 11.181/19 e como fator o B = 8 (oito).</p>         <p>5.2 Para os imóveis receptores de Unidade de Regeneração - UR - previstos no art. 21 desta lei, localizados:</p>         <p>5.2.1 Em OP-3 e em Centralidade Regional, os afastamentos laterais e de fundos mínimos serão fixos quanto ao resultado do cálculo previsto na Tabela 4 do Anexo XII da Lei nº 11.181/19 para o pavimento integralmente inferior cuja área atingir Taxa de Ocupação, a ser definida em regulamento, garantidos os afastamentos mínimos de 2,30m (dois metros e trinta centímetros).</p>         <p>5.2.2 Nas demais zonas do Município, aplica-se o 5.1.2.</p>         <p>5.3 Em todos os casos, os parâmetros poderão ser flexibilizados, mediante apresentação de estudo técnico a respeito de iluminação e ventilação, a ser avaliado pelo grupo técnico do Comitê Gestor da OUS Somos Centro, com critérios definidos em regulamento.</p>       </td>     </tr>     <tr>       <td>         <p>6</p>       </td>       <td>         <p>Número de vagas para veículos leves</p>       </td>       <td>         <p>6.1 Mínimo: dispensado o atendimento.</p>         <p>6.2 Máximo:</p>         <p>6.2.1 Subárea 1A: 1 (uma) vaga a cada 2 (duas) unidades residenciais e 1 (uma) vaga a cada 100m² (cem metros quadrados) destinados ao uso não residencial.</p>         <p>6.2.2 Subárea 1B e Área 2: 1 (uma) vaga a cada 1 (uma) unidade residencial e 1 (uma) vaga a cada 100m² (cem metros quadrados) destinados ao uso não residencial.</p>       </td>     </tr>     <tr>       <td>         <p>7</p>       </td>       <td>         <p>Número mínimo de vagas para carga e descarga e para embarque e desembarque</p>       </td>       <td>         <p>7.1 Será admitida a manutenção das vagas existentes, ou sua redução, desde que atendido o disposto na Lei nº 11.181/19.</p>       </td>     </tr>     <tr>       <td>         <p>8</p>       </td>       <td>         <p>Distância entre blocos</p>       </td>       <td>         <p>8.1 É obtida pela somatória dos afastamentos mínimos laterais e de fundo, calculados conforme a Tabela 4 do Anexo XII da Lei nº 11.181/19 e como fator o B = 8 (oito).</p>         <p>8.2 Independentemente do resultado do cálculo previsto no 8.1, poderá ser utilizada a distância entre blocos de no máximo 10 (dez) metros.</p>       </td>     </tr>   </tbody> </table>
 
-ANEXO III INCENTIVOS URBANÍSTICOS
+## ANEXO III — INCENTIVOS URBANÍSTICOS
 
-III.1 - Empreendimentos Incentivados e Fatores de Regeneração III.1.1 - Caso incida mais de um Fator de Regeneração a um mesmo empreendimento incentivado, aplica-se apenas o mais elevado. III.1.2 - Os projetos devem ser protocolados observando os prazos abaixo, que são contados após a entrada em vigor desta lei. III.1.3 - A aplicação do disposto neste anexo é condicionada ao acatamento do protocolo.
+III.1 - Empreendimentos Incentivados e Fatores de Regeneração
 
-|EMPREENDIMENTO INCENTIVADO |FATOR DE REGENERAÇÃO | | |Até |Após dois |Após quatro | | |dois |anos e até |anos e até seis| | |anos |quatro anos |anos | |1|Retrofit e reconversão, conforme regulamento |1,0 |0,8 |0,6 | |2|Empreendimento de interesse social, atendido o disposto |1,0 |1,0 |1,0 | | |no art. 169 da Lei nº 11.181, de 8 de agosto de 2019 | | | | |3|Finalização ou substituição de obra abandonada, conforme |0,5 |0,4 |0,3 | | |regulamento | | | | |4|Substituição de estacionamento em funcionamento quando da|0,5 |0,4 |0,3 | | |publicação desta lei, caracterizado como imóvel | | | | | |subutilizado (inciso II do art. 41 da Lei nº 11.181/19) | | | | |5|Substituição de galpão, conforme regulamento |0,5 |0,4 |0,3 | |6|Edificação nas porções dos bairros Carlos Prates, Bonfim,|0,6 |0,6 |0,6 | | |Lagoinha, Colégio Batista e Floresta, situadas na Subárea| | | | | |1B | | | | |7|Substituição de edificação horizontal, nos termos do |0,5 |0,4 |0,3 | | |Anexo XI da Lei nº 11.181/19, com características de | | | | | |abandono e degradação, conforme regulamento | | | |
+III.1.1 - Caso incida mais de um Fator de Regeneração a um mesmo empreendimento incentivado, aplica-se apenas o mais elevado.
 
-III.2 - Área de Fruição Pública - AFP III.2.1 - As AFPs devem ser aprovadas pelo grupo técnico do Comitê Gestor da OUS Somos Centro. III.2.2 - Para a superação do Coeficiente de aproveitamento básico - CAbas - até o limite do Coeficiente de aproveitamento máximo - CAmax - ou do Coeficiente de aproveitamento centralidade - CAcent, ressalvado o disposto no § 4º do art. 45 da Lei nº 11.181/19, a cada 1,0m² (um metro quadrado) de AFP implantada, admitem-se os acréscimos de área líquida conforme o item 2 da tabela abaixo. III.2.3 - Poderão ser propostos equipamentos ou soluções adicionais, à exceção do atravessamento de quadra, que incluam estratégias inclusivas, notadamente voltadas a pessoas com deficiência e a pessoas com Transtorno do Espectro Autista, para as quais, mediante avaliação do Comitê Gestor da OUS Somos Centro, admite-se o acréscimo de área líquida de +0,25m² (zero vírgula vinte e cinco metros quadrados), 1 (uma) vez. III.2.4 - Poderão ser propostos outros equipamentos ou soluções adicionais, para os quais, mediante avaliação do grupo técnico do Comitê Gestor da OUS Somos Centro, admite-se o acréscimo de área líquida de +0,25m² (zero vírgula vinte e cinco metros quadrados).
+III.1.2 - Os projetos devem ser protocolados observando os prazos abaixo, que são contados após a entrada em vigor desta lei.
 
-|1. AFP |1.1 Simples, conforme |1.2 Com equipamentos ou soluções adicionais | | |critérios da Lei nº | | | |11.181/19 | | | | |1.2.1 |1.2.2 |1.2.3 |1.2.4 | | | |bebedouro |brinquedo |equipamento |atravessamento de | | | | | |esportivo |quadra | |2. Acréscimo |2.1 |2.2 |2.3 |2.4 |2.5 | | |1,0m² |+0,25m² |+0,25m² |+0,25m² |+0,5m² |
+III.1.3 - A aplicação do disposto neste anexo é condicionada ao acatamento do protocolo.
 
-III.2.5 - O grupo técnico do Comitê Gestor da OUS Somos Centro poderá dispensar ou reduzir a área mínima relativa à implantação de AFP nos casos de: III.2.5.1 - edificação consolidada; III. 2.5.2 - usos incompatíveis; III.2.5.3 - impossibilidade de compatibilização com os benefícios urbanísticos previstos nesta lei; III.2.5.4 - terrenos com condições físicas desfavoráveis. III.3 - Ao implantar fachada ativa, nos termos da Lei nº 11.181/19, será concedido o acréscimo de 1m² (um metro quadrado) de área líquida, a cada 1,7m² (um vírgula sete metros quadrados) da Área Total Edificada do térreo, para a superação do CAbas até o limite do CAmax ou do CAcent, ressalvado o disposto no § 4º do art. 45 da Lei nº 11.181/19.
+<table>   <tbody>     <tr>       <td rowspan="2">         <p>EMPREENDIMENTO INCENTIVADO</p>       </td>       <td>         <p>FATOR DE REGENERAÇÃO</p>       </td>     </tr>     <tr>       <td>         <p>Até dois anos</p>       </td>       <td>         <p>Após dois anos e até quatro anos</p>       </td>       <td>         <p>Após quatro anos e até seis anos</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>Retrofit e reconversão, conforme regulamento</p>       </td>       <td>         <p>1,0</p>       </td>       <td>         <p>0,8</p>       </td>       <td>         <p>0,6</p>       </td>     </tr>     <tr>       <td>         <p>2</p>       </td>       <td>         <p>Empreendimento de interesse social, atendido o disposto no art. 169 da Lei nº 11.181, de 8 de agosto de 2019</p>       </td>       <td>         <p>1,0</p>       </td>       <td>         <p>1,0</p>       </td>       <td>         <p>1,0</p>       </td>     </tr>     <tr>       <td>         <p>3</p>       </td>       <td>         <p>Finalização ou substituição de obra abandonada, conforme regulamento</p>       </td>       <td>         <p>0,5</p>       </td>       <td>         <p>0,4</p>       </td>       <td>         <p>0,3</p>       </td>     </tr>     <tr>       <td>         <p>4</p>       </td>       <td>         <p>Substituição de estacionamento em funcionamento quando da publicação desta lei, caracterizado como imóvel subutilizado (inciso II do art. 41 da Lei nº 11.181/19)</p>       </td>       <td>         <p>0,5</p>       </td>       <td>         <p>0,4</p>       </td>       <td>         <p>0,3</p>       </td>     </tr>     <tr>       <td>         <p>5</p>       </td>       <td>         <p>Substituição de galpão, conforme regulamento</p>       </td>       <td>         <p>0,5</p>       </td>       <td>         <p>0,4</p>       </td>       <td>         <p>0,3</p>       </td>     </tr>     <tr>       <td>         <p>6</p>       </td>       <td>         <p>Edificação nas porções dos bairros Carlos Prates, Bonfim, Lagoinha, Colégio Batista e Floresta, situadas na Subárea 1B</p>       </td>       <td>         <p>0,6</p>       </td>       <td>         <p>0,6</p>       </td>       <td>         <p>0,6</p>       </td>     </tr>     <tr>       <td>         <p>7</p>       </td>       <td>         <p>Substituição de edificação horizontal, nos termos do Anexo XI da Lei nº 11.181/19, com características de abandono e degradação, conforme regulamento</p>       </td>       <td>         <p>0,5</p>       </td>       <td>         <p>0,4</p>       </td>       <td>         <p>0,3</p>       </td>     </tr>   </tbody> </table>
 
-ANEXO IV FÓRMULAS
+III.2 - Área de Fruição Pública - AFP
 
-IV.1 - Para o cálculo da Unidade de Regeneração - UR, calculam-se: IV.1.1 - A Área Líquida - AL, considerando a Área Total Edificada - ATE; IV.1.2 - A Área Autoaplicada - AAp; IV.1.3 - A Área Gerada Transferível - AGT, considerando a aplicação do Fator de Regeneração - FR; IV.1.4 - A UR, considerando a AGT e o Imposto Sobre a Transmissão de Bens Imóveis por ato Oneroso Inter vivos - ITBI - do terreno gerador; IV.1.5 - A Área Equivalente no Receptor - AER, considerando a UR e o ITBI do terreno receptor. IV.1.1.1 - A AL do empreendimento incentivado gerador é calculada de forma padronizada a partir da ATE, para servir como referência para os demais cálculos, conforme a fórmula AL = ATE / 1,7, em que: IV.1.1.1.1 - ATE: é toda a área construída de uma edificação, medida externamente (área bruta); IV.1.1.1.2 - 1,7: um vírgula sete, que é o índice uniforme de conversão da ATE (área bruta) em AL. IV.1.2.1 - A AAp é a parcela de AL obrigatoriamente descontada do empreendimento incentivado gerador, a partir de quando exceder o coeficiente de aproveitamento máximo - CAmax - ou o coeficiente de aproveitamento de centralidade - CAcent - até o limite disposto no inciso III do art. 15 desta lei, sem gerar UR, conforme a fórmula AAp = AL - (CAmax ou CAcent × AT), em que: IV.1.2.1.1 - AL: vide item IV.1.1.1 deste anexo; IV.1.2.1.2 - CAmax é o coeficiente de aproveitamento máximo e CAcent é o coeficiente de aproveitamento de centralidade, nos termos da Lei nº 11.181, de 8 de agosto de 2019; IV.1.2.1.3 - AT: Área do Terreno, que é a área dos lotes do empreendimento incentivado gerador. IV.1.3 - A AGT é a parcela transferível de AL, após ser deduzida a AAp, a ser modulada pelo FR, sendo referência para a geração de UR, conforme a fórmula AGT = (AL - AAp) × FR, em que: IV.1.3.1 - AL: vide item IV.1.1.1 deste anexo; IV.1.3.2 - AAp: vide item IV.1.2.1 deste anexo; IV.1.3.3 - FR: vide Tabela III.1 do Anexo III desta lei. IV.1.4 - A UR converte a AGT em um valor padronizado, considerando o ITBI do terreno gerador e a escala de R$1.000,00 (mil reais) por m², conforme a fórmula UR = AGT × (ITBIger / 1000), em que: IV.1.4.1 - AGT: vide item IV.1.3 deste anexo; IV.1.4.2 - ITBIger: valor do ITBI (IV.4.2.1) por m² do lote gerador ou (IV.4.2.2) da média ponderada por área dos lotes geradores. IV.1.5 - A AER é a área líquida efetivamente recebida, convertendo as URs de acordo com o ITBI do terreno receptor, conforme a fórmula AER = UR / (ITBIrec / 1000), em que: IV.1.5.1 - UR: vide IV.1.4 IV.1.5.2 - ITBIrec: valor do ITBI (IV.5.2.1) por m² do lote receptor ou (IV.5.2.2) da média ponderada por área dos lotes receptores.
+III.2.1 - As AFPs devem ser aprovadas pelo grupo técnico do Comitê Gestor da OUS Somos Centro.
 
-ANEXO V PERCENTUAL DE ISENÇÃO DE OUTORGA ONEROSA DO DIREITO DE CONSTRUIR – ODC
+III.2.2 - Para a superação do Coeficiente de aproveitamento básico - CAbas - até o limite do Coeficiente de aproveitamento máximo - CAmax - ou do Coeficiente de aproveitamento centralidade - CAcent, ressalvado o disposto no § 4º do art. 45 da Lei nº 11.181/19, a cada 1,0m² (um metro quadrado) de AFP implantada, admitem-se os acréscimos de área líquida conforme o item 2 da tabela abaixo.
 
-V.1 Os projetos devem ser protocolados observando-se os prazos abaixo, que são contados após a entrada em vigor desta lei. V.2 A aplicação do disposto neste anexo é condicionada ao acatamento do protocolo.
+III.2.3 - Poderão ser propostos equipamentos ou soluções adicionais, à exceção do atravessamento de quadra, que incluam estratégias inclusivas, notadamente voltadas a pessoas com deficiência e a pessoas com Transtorno do Espectro Autista, para as quais, mediante avaliação do Comitê Gestor da OUS Somos Centro, admite-se o acréscimo de área líquida de +0,25m² (zero vírgula vinte e cinco metros quadrados), 1 (uma) vez.
 
-| |PERCENTUAL DE ISENÇÃO DE ODC | | |até dois anos |após dois anos e até quatro anos |após quatro anos | |Área 1 |75% |50% |0% | |Área 2 |50% |25% |0% |
+III.2.4 - Poderão ser propostos outros equipamentos ou soluções adicionais, para os quais, mediante avaliação do grupo técnico do Comitê Gestor da OUS Somos Centro, admite-se o acréscimo de área líquida de +0,25m² (zero vírgula vinte e cinco metros quadrados).
 
+<table>   <tbody>     <tr>       <td rowspan="2">         <p>1. AFP</p>       </td>       <td rowspan="2">         <p>1.1 Simples, conforme critérios da Lei nº 11.181/19</p>       </td>       <td>         <p>1.2 Com equipamentos ou soluções adicionais</p>       </td>     </tr>     <tr>       <td>         <p>1.2.1</p>         <p>bebedouro</p>       </td>       <td>         <p>1.2.2</p>         <p>brinquedo</p>       </td>       <td>         <p>1.2.3</p>         <p>equipamento esportivo</p>       </td>       <td>         <p>1.2.4</p>         <p>atravessamento de quadra</p>       </td>     </tr>     <tr>       <td>         <p>2. Acréscimo</p>       </td>       <td>         <p>2.1</p>         <p>1,0m²</p>       </td>       <td>         <p>2.2</p>         <p>+0,25m²</p>       </td>       <td>         <p>2.3</p>         <p>+0,25m²</p>       </td>       <td>         <p>2.4</p>         <p>+0,25m²</p>       </td>       <td>         <p>2.5</p>         <p>+0,5m²</p>       </td>     </tr>   </tbody> </table>
+
+III.2.5 - O grupo técnico do Comitê Gestor da OUS Somos Centro poderá dispensar ou reduzir a área mínima relativa à implantação de AFP nos casos de:
+
+III.2.5.1 - edificação consolidada;
+
+III. 2.5.2 - usos incompatíveis;
+
+III.2.5.3 - impossibilidade de compatibilização com os benefícios urbanísticos previstos nesta lei;
+
+III.2.5.4 - terrenos com condições físicas desfavoráveis.
+
+III.3 - Ao implantar fachada ativa, nos termos da Lei nº 11.181/19, será concedido o acréscimo de 1m² (um metro quadrado) de área líquida, a cada 1,7m² (um vírgula sete metros quadrados) da Área Total Edificada do térreo, para a superação do CAbas até o limite do CAmax ou do CAcent, ressalvado o disposto no § 4º do art. 45 da Lei nº 11.181/19.
+
+## ANEXO IV — FÓRMULAS
+
+IV.1 - Para o cálculo da Unidade de Regeneração - UR, calculam-se:
+
+IV.1.1 - A Área Líquida - AL, considerando a Área Total Edificada - ATE;
+
+IV.1.2 - A Área Autoaplicada - AAp;
+
+IV.1.3 - A Área Gerada Transferível - AGT, considerando a aplicação do Fator de Regeneração - FR;
+
+IV.1.4 - A UR, considerando a AGT e o Imposto Sobre a Transmissão de Bens Imóveis por ato Oneroso Inter vivos - ITBI - do terreno gerador;
+
+IV.1.5 - A Área Equivalente no Receptor - AER, considerando a UR e o ITBI do terreno receptor.
+
+IV.1.1.1 - A AL do empreendimento incentivado gerador é calculada de forma padronizada a partir da ATE, para servir como referência para os demais cálculos, conforme a fórmula AL = ATE / 1,7, em que:
+
+IV.1.1.1.1 - ATE: é toda a área construída de uma edificação, medida externamente (área bruta);
+
+IV.1.1.1.2 - 1,7: um vírgula sete, que é o índice uniforme de conversão da ATE (área bruta) em AL.
+
+IV.1.2.1 - A AAp é a parcela de AL obrigatoriamente descontada do empreendimento incentivado gerador, a partir de quando exceder o coeficiente de aproveitamento máximo - CAmax - ou o coeficiente de aproveitamento de centralidade - CAcent - até o limite disposto no inciso III do art. 15 desta lei, sem gerar UR, conforme a fórmula AAp = AL - (CAmax ou CAcent × AT), em que:
+
+IV.1.2.1.1 - AL: vide item IV.1.1.1 deste anexo;
+
+IV.1.2.1.2 - CAmax é o coeficiente de aproveitamento máximo e CAcent é o coeficiente de aproveitamento de centralidade, nos termos da Lei nº 11.181, de 8 de agosto de 2019;
+
+IV.1.2.1.3 - AT: Área do Terreno, que é a área dos lotes do empreendimento incentivado gerador.
+
+IV.1.3 - A AGT é a parcela transferível de AL, após ser deduzida a AAp, a ser modulada pelo FR, sendo referência para a geração de UR, conforme a fórmula AGT = (AL - AAp) × FR, em que:
+
+IV.1.3.1 - AL: vide item IV.1.1.1 deste anexo;
+
+IV.1.3.2 - AAp: vide item IV.1.2.1 deste anexo;
+
+IV.1.3.3 - FR: vide Tabela III.1 do Anexo III desta lei.
+
+IV.1.4 - A UR converte a AGT em um valor padronizado, considerando o ITBI do terreno gerador e a escala de R$1.000,00 (mil reais) por m², conforme a fórmula UR = AGT × (ITBIger / 1000), em que:
+
+IV.1.4.1 - AGT: vide item IV.1.3 deste anexo;
+
+IV.1.4.2 - ITBIger: valor do ITBI (IV.4.2.1) por m² do lote gerador ou (IV.4.2.2) da média ponderada por área dos lotes geradores.
+
+IV.1.5 - A AER é a área líquida efetivamente recebida, convertendo as URs de acordo com o ITBI do terreno receptor, conforme a fórmula AER = UR / (ITBIrec / 1000), em que:
+
+IV.1.5.1 - UR: vide IV.1.4
+
+IV.1.5.2 - ITBIrec: valor do ITBI (IV.5.2.1) por m² do lote receptor ou (IV.5.2.2) da média ponderada por área dos lotes receptores.
+
+## ANEXO V — PERCENTUAL DE ISENÇÃO DE OUTORGA ONEROSA DO DIREITO DE CONSTRUIR – ODC
+
+V.1 Os projetos devem ser protocolados observando-se os prazos abaixo, que são contados após a entrada em vigor desta lei.
+
+V.2 A aplicação do disposto neste anexo é condicionada ao acatamento do protocolo.
+
+<table>   <tbody>     <tr>       <td>         <p> </p>       </td>       <td>         <p>PERCENTUAL DE ISENÇÃO DE ODC</p>       </td>     </tr>     <tr>       <td>         <p> </p>       </td>       <td>         <p>até dois anos</p>       </td>       <td>         <p>após dois anos e até quatro anos</p>       </td>       <td>         <p>após quatro anos</p>       </td>     </tr>     <tr>       <td>         <p>Área 1</p>       </td>       <td>         <p>75%</p>       </td>       <td>         <p>50%</p>       </td>       <td>         <p>0%</p>       </td>     </tr>     <tr>       <td>         <p>Área 2</p>       </td>       <td>         <p>50%</p>       </td>       <td>         <p>25%</p>       </td>       <td>         <p>0%</p>       </td>     </tr>   </tbody> </table>

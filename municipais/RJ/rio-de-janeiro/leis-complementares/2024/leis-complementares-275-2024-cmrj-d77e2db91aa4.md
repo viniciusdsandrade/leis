@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D77E2DB91AA4447303258BCF006D5A19?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D77E2DB91AA4447303258BCF006D5A19?OpenDocument"
 sha256_fonte: "c17aebea1b9273855a77d441bcca4eea4ee59740df2aa686fc88d8588e074966"
-sha256_texto: "36a5d5a27e0edeca97e11107660a5c4146632092731b79331e59a2166558ead6"
+sha256_texto: "f063aa57020cbc603c1393480a595ed9ea07ecd4bd97f2992a45c1ad89186d0e"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -65,7 +65,7 @@ VIII - proteção de áreas de interesse histórico, cultural ou paisagístico.
 
 **§ 2º** 10% (dez por cento) dos recursos auferidos arrecadados na alienação dos imóveis localizados na Área de Planejamento 4 do Município serão obrigatoriamente transferidos pelo Poder Executivo Municipal para o Fundo de Mobilidade Urbana Sustentável do Rio de Janeiro - FMUS (Lei nº 6.320, de 16 de janeiro de 2018 e regulamentado pelo Decreto nº 46.402/2019) e obrigatoriamente investidos em projetos de mobilidade urbana na mesma Área de Planejamento.
 
-**Art. 3º** O promitente comprador ou, conforme o caso, o comprador do imóvel correspondente ao item 26 dos Anexos I e II desta Lei Complementar deverá adequá- lo de modo a assegurar, em favor do Município, a utilização de área suficiente para atender à necessidade da Administração Pública, devendo o edital do procedimento licitatório que versar sobre a alienação do bem contemplar os moldes da adequação em comento.
+**Art. 3º** O promitente comprador ou, conforme o caso, o comprador do imóvel correspondente ao item 26 dos Anexos I e II desta Lei Complementar deverá adequá-lo de modo a assegurar, em favor do Município, a utilização de área suficiente para atender à necessidade da Administração Pública, devendo o edital do procedimento licitatório que versar sobre a alienação do bem contemplar os moldes da adequação em comento.
 
 **Art. 4º** Para o cômputo da ATE (área total edificável) do imóvel referente ao item 26 dos Anexos I e II desta Lei Complementar será considerada a área total do lote, não sendo contabilizada no cálculo a área construída destinada à implantação de órgãos da Administração Pública, conforme disposto no art. 3º desta Lei Complementar.
 

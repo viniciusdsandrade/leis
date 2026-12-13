@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36655"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36655/36655_texto_integral.pdf"
 sha256_fonte: "6ef95824a62c3380bc4e10e82aaa454cc62ec7e6364610d70d29d6774525e4ce"
-sha256_texto: "476057bc88ea21563c16690b35ba71994e729e891dcd219e0ca98e8ea4949fee"
+sha256_texto: "68fd37283809bc52c0aa512211557463f5facef734b7d317d452cddd0d065958"
 baixado_em: "2026-10-21"
 ---
 
@@ -75,7 +75,7 @@ c) estar no gozo dos direitos políticos;
 
 d) estar quite, se do sexo masculino, com as obrigações militares;
 
-e) haver votado nas últimas eleições realizadas antes da inscrição ou ter justiﬁcado a ausência;
+e) haver votado nas últimas eleições realizadas antes da inscrição ou ter justificado a ausência;
 
 f) atender aos requisitos solicitados para o provimento do cargo e aos demais requisitos previstos em Edital.
 
@@ -85,7 +85,7 @@ f) atender aos requisitos solicitados para o provimento do cargo e aos demais re
 
 **Art. 9º** Em nenhuma hipótese haverá devolução do valor pago a título de taxa de inscrição.
 
-**Art. 10** No ato da inscrição não serão solicitados comprovantes das exigências contidas no artigo 8º desta lei, mas o candidato que não as satisﬁzer, mesmo que inscrito e aprovado, será automaticamente eliminado do concurso.
+**Art. 10** No ato da inscrição não serão solicitados comprovantes das exigências contidas no artigo 8º desta lei, mas o candidato que não as satisfizer, mesmo que inscrito e aprovado, será automaticamente eliminado do concurso.
 
 **Art. 11** O pedido de inscrição ao concurso implicará no conhecimento e na aceitação dos elementos indispensáveis à inscrição.
 
@@ -93,13 +93,13 @@ f) atender aos requisitos solicitados para o provimento do cargo e aos demais re
 
 **Art. 12** A natureza das provas dependerá da característica de cada cargo em concurso, observando-se que:
 
-I - as provas práticas serão aplicadas dependendo da especiﬁ cidade do cargo;
+I - as provas práticas serão aplicadas dependendo da especificidade do cargo;
 
 II - as provas de caráter eliminatório serão determinadas para cada concurso.
 
-**Art. 13** As provas escritas, sob pena de nulidade, não serão assinadas e nem conterão qualquer sinal que permita a identiﬁcação do autor.
+**Art. 13** As provas escritas, sob pena de nulidade, não serão assinadas e nem conterão qualquer sinal que permita a identificação do autor.
 
-**Parágrafo único** Em caso de correção por processo eletrônico o candidato poderá ser identiﬁ cado.
+**Parágrafo único** Em caso de correção por processo eletrônico o candidato poderá ser identificado.
 
 **Art. 14** Não será permitida, em hipótese alguma, a realização de provas fora do local designado.
 
@@ -121,13 +121,13 @@ II - as provas de caráter eliminatório serão determinadas para cada concurso.
 
 #### CAPÍTULO VI DA CLASSIFICAÇÃO FINAL
 
-**Art. 21** Os candidatos habilitados deverão ser classiﬁcados em ordem decrescente da nota ﬁnal, em listas de classiﬁcação por cargo e/ou especialidade.
+**Art. 21** Os candidatos habilitados deverão ser classificados em ordem decrescente da nota final, em listas de classificação por cargo e/ou especialidade.
 
-**Art. 22** Após a aplicação dos critérios especiais deﬁnidos em edital, em caso de empate na classiﬁcação terá preferência, sucessivamente, o candidato que:
+**Art. 22** Após a aplicação dos critérios especiais definidos em edital, em caso de empate na classificação terá preferência, sucessivamente, o candidato que:
 
 I - tiver maior idade entre os candidatos com 60 (sessenta) anos ou mais, conforme o disposto no artigo 27 da Lei Federal nº 10.741, de 1º de outubro de 2003;
 
-II - o que tiver maior número de ﬁlhos dependentes menores de 18 anos ou civilmente incapazes ou relativamente incapazes na forma do Código Civil;
+II - o que tiver maior número de filhos dependentes menores de 18 anos ou civilmente incapazes ou relativamente incapazes na forma do Código Civil;
 
 III - o mais idoso.
 
@@ -137,7 +137,7 @@ III - o mais idoso.
 
 **Parágrafo único** Será automaticamente excluído do concurso o candidato que não comparecer no horário, data e local estabelecidos na convocação.
 
-**Art. 24** O candidato que recusar a nomeação, ou nomeado, que deixar de tomar posse ou de entrar em exercício, perderá os direitos decorrentes de sua classiﬁcação e/ou nomeação.
+**Art. 24** O candidato que recusar a nomeação, ou nomeado, que deixar de tomar posse ou de entrar em exercício, perderá os direitos decorrentes de sua classificação e/ou nomeação.
 
 **Art. 25** É facultado à Prefeitura Municipal de Campinas exigir dos candidatos nomeados, além da documentação prevista no Estatuto dos Funcionários Públicos do Município de Campinas e no edital, outros documentos comprobatórios de bons antecedentes morais e criminais que julgar necessários.
 
@@ -149,13 +149,13 @@ III - o mais idoso.
 
 **Art. 27** A inscrição do candidato importará no conhecimento e na aceitação tácita das condições do concurso público, tais como se acham estabelecidas na edital.
 
-**Art. 28** A inexatidão das aﬁrmativas ou a irregularidade de documentos ou outras irregularidades constatadas no decorrer do processo, ainda que veriﬁcadas posteriormente, eliminarão o candidato do concurso público, anulando-se todos os atos decorrentes da inscrição.
+**Art. 28** A inexatidão das afirmativas ou a irregularidade de documentos ou outras irregularidades constatadas no decorrer do processo, ainda que verificadas posteriormente, eliminarão o candidato do concurso público, anulando-se todos os atos decorrentes da inscrição.
 
-**Art. 29** - De acordo com a legislação vigente, 5% (cinco por cento) das vagas existentes serão destinadas aos portadores de deﬁciência.
+**Art. 29** - De acordo com a legislação vigente, 5% (cinco por cento) das vagas existentes serão destinadas aos portadores de deficiência.
 
 **Parágrafo único** Para cálculo do número de vagas, nos termos deste artigo, serão desprezadas as frações inferiores a 0,5 (cinco décimos) e arredondadas para a unidade superior as frações iguais ou superiores a 0,5 (cinco décimos).
 
-**Art. 30** Inexistindo candidatos portadores de deﬁciência habilitados nas provas e nos exames médicos previstos na Lei nº 6.075/89, as vagas serão preenchidas por candidatos não portadores de deﬁciência.
+**Art. 30** Inexistindo candidatos portadores de deficiência habilitados nas provas e nos exames médicos previstos na Lei nº 6.075/89, as vagas serão preenchidas por candidatos não portadores de deficiência.
 
 **Art. 31** O disposto nesta lei aplica-se, no que couber, aos processos seletivos internos e externos.
 
@@ -173,7 +173,7 @@ LEI N.14.306 DE 03 DE JULHO DE 2012 ESTABELECE AS NORMAS PARA A REALIZAÇÃO DE 
 
 A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município o caput do art. 23 da Lei 14.306, de 03 de julho de 2012: "Art. 1º -.....................
 
-**Art. 23** - A convocação para reunião de preenchimento de vagas será realizada por meio do Diário Oﬁcial do Município e por carta encaminhada ao candidato, para o endereço por ele declarado no ato de inscrição, com ciência inequívoca, determinando o horário, o dia e local para a apresentação do candidato. ................................."
+**Art. 23** - A convocação para reunião de preenchimento de vagas será realizada por meio do Diário Oficial do Município e por carta encaminhada ao candidato, para o endereço por ele declarado no ato de inscrição, com ciência inequívoca, determinando o horário, o dia e local para a apresentação do candidato. ................................."
 
 Campinas, 12 de setembro de 2012 THIAGO FERRARI Presidente
 

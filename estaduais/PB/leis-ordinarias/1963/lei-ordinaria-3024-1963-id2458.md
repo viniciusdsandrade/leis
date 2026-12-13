@@ -25,4 +25,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Para a execução da referida obra, poderá o Govêr no do Estado firmar convênio com a Prefeitura Municipal de Serra Branca, ou com qualquer Órgão Federal.
 
-**Art. 3º** - Esta Lei terá vigor na data de sua publicação, re- vogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1963; 75° da Proclamação da Repubica
+**Art. 3º** - Esta Lei terá vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1963; 75° da Proclamação da Repubica

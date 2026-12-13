@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1781, DE 26 DE SETEMBRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislati- va, do Projeto de Lei queạDá nova redação ao § 2° do artigo 101, do Decreto-Lei 09-A, e ade- qua nomenclatura do Militar do Estado, nos termos da Constituição Federal". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presiden- te da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1781, DE 26 DE SETEMBRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei queạDá nova redação ao § 2° do artigo 101, do Decreto-Lei 09-A, e adequa nomenclatura do Militar do Estado, nos termos da Constituição Federal". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** O § 2° do artigo 101 do Decreto-Lei 09-A, passa a vigorar com a seguinte reda- ção: \*Art.101
+**Art. 1°.** O § 2° do artigo 101 do Decreto-Lei 09-A, passa a vigorar com a seguinte redação: \*Art.101
 
 § 1°….
 
@@ -39,6 +39,6 @@ VII - o de Segundo-Tenente PM, para 1° Sargento PM, 2° Sargento PM e 3° Sarge
 
 VIII - o de 3° Sargento PM, para Cabos e Policial de 1a e 2ª Classe." (NR)
 
-**Art. 2°.** Para efeito do Decreto-Lei 09-A, onde se lê "Policial Militar", passa-se a ler "Mi- litar do Estado"; onde se lê "Soldado', passa-se a ler "Policial Militar' de 1a, a, 2ª e 3ª Classe.
+**Art. 2°.** Para efeito do Decreto-Lei 09-A, onde se lê "Policial Militar", passa-se a ler "Militar do Estado"; onde se lê "Soldado', passa-se a ler "Policial Militar' de 1a, a, 2ª e 3ª Classe.
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 26 de setembro de 2007. Deputado Neodi Carlos

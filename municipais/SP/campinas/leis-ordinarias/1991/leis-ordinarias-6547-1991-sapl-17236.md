@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17236"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/17236/17236_texto_integral.pdf"
 sha256_fonte: "866ac52662c671e99d457fb7ef979df0a39525dc01212cc18d6c80d7ac0380ad"
-sha256_texto: "e284575e0313aced2e7975aa45105d2733d9ff7a65253db08bee3008188ecea5"
+sha256_texto: "049bd9a93eff09a96a601a53f0a9089333e048101e910c109ba3901292d4b1c3"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ Artigo 4º- O C.L.S, observará no exercício de suas atribuições, as diretriz
 
 **§ 3º** - O C.L.S. do Programa Saúde de Trabalhador terá seus usuários representado pelos seus respectivos sindicatos, de acordo com seus Estatutos já existentes.
 
-**Artigo 6º** - Os membros representantes (Titulares e Suplentes) dos usuários e trabalhadores da saúde vinculados ã unidade, serão indicados pelos respectivos pares através de processo de escolha que garantam a participação ampla e democrática de todos os mora-dores atingidos pela respectiva unidade.
+**Artigo 6º** - Os membros representantes (Titulares e Suplentes) dos usuários e trabalhadores da saúde vinculados ã unidade, serão indicados pelos respectivos pares através de processo de escolha que garantam a participação ampla e democrática de todos os moradores atingidos pela respectiva unidade.
 
 **§ 1º** - Os membros representantes da administração serão indicados pelo Secretário Municipal de Saúde.
 
@@ -77,7 +77,7 @@ IV - Possibilitar â população, amplo conhecimento do Sistema Municipal de Sa�
 
 V - Ter conhecimento pleno dos registros atualizados e fiéis do quadro de pessoal da unidade, bem como sua distribuição por turnos, carga horária e escala de plantões.
 
-VI - Ter integral acesso e avaliar todas as informações de caráter técnico- administrativo, orçamentário e operacional que digam respeito â estrutura e funcionamento da unidade.
+VI - Ter integral acesso e avaliar todas as informações de caráter técnico-administrativo, orçamentário e operacional que digam respeito â estrutura e funcionamento da unidade.
 
 VII - Participar do acompanhamento e avaliação de funcionamento do Sistema de Saúde no Município e na Região, encaminhando quando oportuno, propostas e pareceres à Secretaria de Saúde.
 

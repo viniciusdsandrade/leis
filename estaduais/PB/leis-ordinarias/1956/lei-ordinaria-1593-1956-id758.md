@@ -21,6 +21,6 @@ LEI N$ 1.593, DE 16 DE NOVEMBRO DE 1956. Autoriza a concessão de pensão a Jose
 
 O Presidente da Assembléia faz saber que o Poder la gislativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a con ceder a Josefa Alves Martins, viúva do ex-guarda civil João Martins do Nascimento, enquanto não contrair novas núpcias, a pensão men- sal de $ 600,00 (seiscentos cruzeiros). Art, 28 - Fica o Govêrno do Estado igualmente auto- rizado a abrir o crédito especial de lá 1.800,00 (hum nil e oitocen tos cruzeiros), destinado a atender, no corrente exercfeio, às deg pesas decorrentes da presente lei.
+**Art. 18** - Fica o Govêrno do Estado autorizado a con ceder a Josefa Alves Martins, viúva do ex-guarda civil João Martins do Nascimento, enquanto não contrair novas núpcias, a pensão mensal de $ 600,00 (seiscentos cruzeiros). Art, 28 - Fica o Govêrno do Estado igualmente autorizado a abrir o crédito especial de lá 1.800,00 (hum nil e oitocen tos cruzeiros), destinado a atender, no corrente exercfeio, às deg pesas decorrentes da presente lei.
 
 **Art. 38** - Esta lei entrará en vigor no dia 18 de Qu tubro de 1956, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 16 de Novembro de 1956. finanas Antia PRESIDERTE luisgatar 18 SECRETÁRIO anderei 20 SECRETÁRIO

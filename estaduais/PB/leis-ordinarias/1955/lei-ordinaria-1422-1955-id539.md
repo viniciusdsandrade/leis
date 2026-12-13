@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.422, de BO de dezembro de 19 55 Reestrutura carreiras no Quadro Permanente do Estado e da outras Pro- videncias.
+LEI N. 1.422, de BO de dezembro de 19 55 Reestrutura carreiras no Quadro Permanente do Estado e da outras Providencias.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei.
 
@@ -43,7 +43,7 @@ VI - ATENDENTE OBSTÉTRICA 3 cargos da classe F - vagos 5 cargos da classe E - v
 
 - 3 - das classes: O, P, Q, R e S da carreira de Médico; G. H e I da carreira de Técnico de Laboratório; F, G, H e I da carreira de Auxiliar de Enfermagem; C, D, E e F da carreira de Guarda Sani tário; B, C, D e E da carreira de Educadora Sanitária; A, B, C e D da carreira de Atendente Obstétrica e A, B, C, D e E, da carreira de Atendente.
 
-**Parágrafo único** - Fica sem efeito a provi- dência assegurada pelo parágrafo 28, do art. 13, da lei n° .... 1.163, de 17 de março de 1955, que instituiu o direito à percen ção de diferença de vencimentos, por fôrça da reestruturação ope rada pela referida lei nas carreiras de atendente, Guarda Sanitá r10, Educadora Sanitária e Técnico de Laboratório.
+**Parágrafo único** - Fica sem efeito a providência assegurada pelo parágrafo 28, do art. 13, da lei n° .... 1.163, de 17 de março de 1955, que instituiu o direito à percen ção de diferença de vencimentos, por fôrça da reestruturação ope rada pela referida lei nas carreiras de atendente, Guarda Sanitá r10, Educadora Sanitária e Técnico de Laboratório.
 
 **Art. 42** - Os médicos contratados percebe - rão vencimentos correspondentes aos do padrão da classe inicial da carreira ora reestruturada.
 

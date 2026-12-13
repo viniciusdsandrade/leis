@@ -24,7 +24,7 @@ Institui a Câmara Técnica de Biodiversidade, Fauna e Recursos Pesqueiros
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria no 499, de 18 de dezembro de 2002206, resolve:
 
-Art 1º Instituir a Câmara Técnica de Biodiversidade, Fauna e Recursos Pesqueiros com a ﬁnalidade de propor normas e padrões de proteção à biodiversidade e aos recursos pesqueiros, bem como normas e critérios para o licenciamento ambiental de atividades potencial ou efetivamente poluidoras.
+Art 1º Instituir a Câmara Técnica de Biodiversidade, Fauna e Recursos Pesqueiros com a finalidade de propor normas e padrões de proteção à biodiversidade e aos recursos pesqueiros, bem como normas e critérios para o licenciamento ambiental de atividades potencial ou efetivamente poluidoras.
 
 **Art. 2º** A Câmara Técnica de Biodiversidade, Fauna e Recursos Pesqueiros será composta por um representante dos órgãos e entidades abaixo indicados: I - Governo Federal:
 

@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "87"
 data: 1972-12-14
-ementa: "REORGANIZA A ESTRUTURA ADMINISTRATIVA DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ &#8211; IAPEP, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "REORGANIZA A ESTRUTURA ADMINISTRATIVA DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ – IAPEP, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3189"
@@ -19,11 +19,11 @@ baixado_em: 2026-10-13
 
 Lei n. Reorganiza a estrutura administrativa do Instituto de Assistência e Previdência - do Estado do Piauí (IAPEP), e da outras pro vidências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Resolução n° 114, de 21 de março de 1972, da Assembléia - Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 1º** - Os quadros de pessoal, de cargos em comissão e de funções gra tificadas do Instituto de Assistência e Previdência do Estado do Piauí(IAPEP) são os constantes dos Anexos 1,2 e 3 com os respectivos padrões de vencimen- tos.
+**Art. 1º** - Os quadros de pessoal, de cargos em comissão e de funções gra tificadas do Instituto de Assistência e Previdência do Estado do Piauí(IAPEP) são os constantes dos Anexos 1,2 e 3 com os respectivos padrões de vencimentos.
 
-**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter a denomina- ção do Anexo 5.
+**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter a denominação do Anexo 5.
 
-**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo 1, fi cam extintos os cargos do atual quadro de pessoal do IAPEP.
+**Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo 1, ficam extintos os cargos do atual quadro de pessoal do IAPEP.
 
 **§ 1º** - O enquadramento não significará mudança do vínculo jurídico que' une o servidor à Administração.
 
@@ -395,7 +395,7 @@ Chefe da Seção Administrativa - FG - 2 de Aśsistência Médica 420,00 Chefe d
 
 420,00 Chefe da Seção de Controle da Arrecada ção 420,00
 
-FG - 2 Chefe da Seção de Registro, Classifi cação e Empenho FG - 2
+FG - 2 Chefe da Seção de Registro, Classificação e Empenho FG - 2
 
 420,0o Chefe da Assessoria de RElações Pú FG - 2 blicas
 

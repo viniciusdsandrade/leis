@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7722"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7722/7722_texto_integral.pdf"
 sha256_fonte: "c8730296d38e05352bd98e10733d3e10d09f8269d1fcd40b46fa03875d674a96"
-sha256_texto: "2178b655bf5c6014bccac8f25f2ccb1db01b16207d9569c4654a5b35aaa91209"
+sha256_texto: "ba12ebcefafb8fe8a973c7c7ab344f4d0033bcec0d86543e966b588061d7b158"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ JORGE DE ALMEIDA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada, RUA JOSÉ JORGE DE ALMEIDA a Rua 36 do Jardim Nova América, com início na Rua Benedicto Apparecido Becker e término na Rua 35 do mesmo loteamento.
+**Artigo 1º** - Fica denominada, RUA JOSÉ JORGE DE ALMEIDA a Rua 36 do Jardim Nova América, com início na Rua Benedicto Apparecido Becker e término na Rua 35 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de setembro de 1993
 

@@ -781,7 +781,7 @@ Art 98. A estrutura organizacional serádefinida em ato normativo do Tribunal. "
 
 **Art. 68.** O art. 100 da Lei Complementar Estadual n° 006/94 passa a vigorar com a seguinte redação:
 
-"Art 100. A titularidade das chefias da área defiscalização será exercida por auditores- fiscais de contas públicas. "
+"Art 100. A titularidade das chefias da área defiscalização será exercida por auditores-fiscais de contas públicas. "
 
 **Art. 69.** O inciso II do art. 101 da Lei Complementar Estadual n° 006/94 passa a vigorar com a seguinteredação, acrescendo-se ao artigo o parágrafoúnico:
 

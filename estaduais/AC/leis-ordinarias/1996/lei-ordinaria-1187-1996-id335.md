@@ -296,11 +296,3 @@ Destacam-se como ações estratégicas sem desconsiderar as demais responsabilid
 | CATEGORIA FUNCIONAL | FUNÇÕES | CLASSE |
 | --- | --- | --- |
 | ATIVIDADE DE APOIO OPERACIONAL | Auxiliar Administrativo Digitador Motorista Servente | III |
-
-SEITE \\\*Arabisch 10
-
-SEITE \\\*Arabisch 10
-
-SEITE \\\*Arabisch 10
-
-SEITE \\\*Arabisch 10

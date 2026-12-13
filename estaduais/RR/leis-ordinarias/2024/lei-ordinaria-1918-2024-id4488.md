@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 1º** Esta Lei dispõe sobre a obrigatoriedade das empresas de centrais de atendimento telefônico – Call Centers, serviços de atendimento ao cliente – SAC e congêneres a disponibilizarem método de atendimento de chamada de vídeo ou outros métodos de atendimento que resguardem a acessibilidade para pessoas surdas, no âmbito do estado de Roraima.
 
-**§ 1º** Para atendimento ao disposto no caput deste artigo, as empresas poderão disponibilizar atendentes qualiﬁcados em Línguas Brasileira de Sinais – LIBRAS.
+**§ 1º** Para atendimento ao disposto no caput deste artigo, as empresas poderão disponibilizar atendentes qualificados em Línguas Brasileira de Sinais – LIBRAS.
 
 **§ 2º** As empresas que menciona o caput deste artigo disponibilizarão canal de atendimento exclusivo para pessoas acometidas de surdez.
 
@@ -35,7 +35,7 @@ II - multa entre 40 e 170 UFIR, que deverá ser revertida para o Fundo Estadual 
 
 **Parágrafo único.** Em caso de reincidência, a multa será duplicada.
 
-**Art. 3º** A ﬁscalização do cumprimento desta Lei, bem como a aplicação das sanções previstas no artigo anterior serão feitas por órgão ou entidade estadual.
+**Art. 3º** A fiscalização do cumprimento desta Lei, bem como a aplicação das sanções previstas no artigo anterior serão feitas por órgão ou entidade estadual.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11444448 SEI 13101.0003827/2023.29 / pg. 1
 

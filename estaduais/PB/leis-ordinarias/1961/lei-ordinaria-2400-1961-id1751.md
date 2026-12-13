@@ -27,7 +27,7 @@ a) adquirir e alienar os veículos e equipamentos para o serviço público estad
 
 b) atender à manutenção e conservação dos veículos a que se refere a alínea anterior.
 
-**Art. 2º** - O FEMAVE será administrado por um Conselho de Administração, presidido pelo Secretário das Finanças e integra- do ainda pelo Secretário do Conselho Estadual do Desenvolvimento ou quem o vier a suceder, e pelo Diretor Geral do Departamento do Serviço Público e ainda por um representante escolhido pelo Go - verador do Estado, em lista triplice apresentada pelos Partidos políticos, que fazem Oposição.
+**Art. 2º** - O FEMAVE será administrado por um Conselho de Administração, presidido pelo Secretário das Finanças e integrado ainda pelo Secretário do Conselho Estadual do Desenvolvimento ou quem o vier a suceder, e pelo Diretor Geral do Departamento do Serviço Público e ainda por um representante escolhido pelo Go - verador do Estado, em lista triplice apresentada pelos Partidos políticos, que fazem Oposição.
 
 **Art. 38** - O FEMAVE terá um Secretário Executivo, nomeado em caráter efetivo, pelo Governador do Estado, ao qual incumbe - executar as deliberações do Conselho de Administração e coorde - nar as atividades administrativas do FEMAVE.
 
@@ -35,13 +35,13 @@ Art. 4ª - O Fundo instituido por esta lei constituir-se- á das importâncias c
 
 PUBLICADO NO TAL. Em 131\_10/1901 es
 
-- Investimentos, destinados à aquisição de veículos, que só po- derao ser movimentados pelo FEMAVE, e de créditos adicionais que o Poder Executivo fica autorizado a abrir no corrente exercício, até a importância de 0$ 30.000.000,00 (trinta milhões de cruzei ros), bem como do produto de alienação de veículos e equipamen- tos de propriedade do Estado, inservíveis para o serviço públi- co •
+- Investimentos, destinados à aquisição de veículos, que só poderao ser movimentados pelo FEMAVE, e de créditos adicionais que o Poder Executivo fica autorizado a abrir no corrente exercício, até a importância de 0$ 30.000.000,00 (trinta milhões de cruzei ros), bem como do produto de alienação de veículos e equipamentos de propriedade do Estado, inservíveis para o serviço público •
 
 **Art. 5º** - As importâncias do Fundo instituido por esta
 
-Lei que terá caráter rotativo, serão obrigatóriamente deposita- das no Banco do Estado da Paraíba S/A, e a sua movimentação se- rá feita mediante documentos e cheques assinados pelo Secretá - rio das Finanças.
+Lei que terá caráter rotativo, serão obrigatóriamente depositadas no Banco do Estado da Paraíba S/A, e a sua movimentação será feita mediante documentos e cheques assinados pelo Secretá - rio das Finanças.
 
-**Art. 62** - Para regularidade e eficiência do serviço de manutenção de veículos e equipamentos FEMAVE providenciará a u- nificação das oficinas atualmente existentes nos órgãos adminis trativos compreendidos no seu âmbito de ação.
+**Art. 62** - Para regularidade e eficiência do serviço de manutenção de veículos e equipamentos FEMAVE providenciará a unificação das oficinas atualmente existentes nos órgãos adminis trativos compreendidos no seu âmbito de ação.
 
 **Art. 7º** - O FEMAVE estudará e proporá ao Govêrno a le - gislação adequada a disciplinar o uso dos veículos oficiais.
 
@@ -49,7 +49,7 @@ Lei que terá caráter rotativo, serão obrigatóriamente deposita- das no Banco
 
 lei serão observadas as normas estabelecidas, respectivamente , nos decretos-leis n° 143, de 9 de janeiro de 1941 e nº 445, de 18 de junho de 1943, devendo ser, entretanto, as concorrência s e coletas de preços processadas pelo FEMAVE.
 
-**Art. 92** - Os servidores necessários à execução dos tra- balhos afetos ao FEMAVE serão requisitados das diversas reparti ções e serviços estaduais e não poderão permanecer no FEMAVE - por prazo superior a um ano.
+**Art. 92** - Os servidores necessários à execução dos trabalhos afetos ao FEMAVE serão requisitados das diversas reparti ções e serviços estaduais e não poderão permanecer no FEMAVE - por prazo superior a um ano.
 
 **Art. 10** : - Fica criado no Quadro Permanente um cargo de Secretário Executico, padrão 2-3, isolado, de provimento erg
 
@@ -57,4 +57,4 @@ tivo e lotado no Fundo Especial de Manutenção e Aquisição de Ve ículos e Eq
 
 **Art. 118** - Fica o Poder Executivo autorizado a regula - mentar a presente Lei.
 
-Art. 12ª - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paláoio do Govêrno do Estado da Paraíba, en João Pessoa 12 de outubro de 1961; 722 da Proclamação da República. leon чоми
+Art. 12ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paláoio do Govêrno do Estado da Paraíba, en João Pessoa 12 de outubro de 1961; 722 da Proclamação da República. leon чоми

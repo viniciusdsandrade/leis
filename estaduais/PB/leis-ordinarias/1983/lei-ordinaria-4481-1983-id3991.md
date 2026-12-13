@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 01 de
 
-LEI N.° 4481 de 19 83 julho Autoriza o Poder Executivo a garantir emprés timo a ser contratado entre o PARAIBAN e A UNIÃO COM PANHIA EDITORA, para aquisição de máquinas e equipa- mentos, e dã outras providências.
+LEI N.° 4481 de 19 83 julho Autoriza o Poder Executivo a garantir emprés timo a ser contratado entre o PARAIBAN e A UNIÃO COM PANHIA EDITORA, para aquisição de máquinas e equipamentos, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a garantir financiamento entre o PARAIBAN - Banco do Estado da Paraíba S/A e A UNIÃO Companhia Editora, até o montante de 11.835 ORIN'S, equivalentes nesta data (junho de 1983), a Cr$ 50.000.000,00 (Cinquenta milhões de cruzei - ros), destinados à aquisição de máquinas e equipamentos gráficos, necessá rios a ampliação da empresa.
 
-**Art. 28** - As condições de financiamento, no que respei ta ao desembolso, prazos de carência, de amortização e do reembolso, se- rão negociadas oportunamente entre o órgão envolvido e o PARAIBAN - Banco do Estado da Paraíba S/A, respeitadas as normas do Banco Central.
+**Art. 28** - As condições de financiamento, no que respei ta ao desembolso, prazos de carência, de amortização e do reembolso, serão negociadas oportunamente entre o órgão envolvido e o PARAIBAN - Banco do Estado da Paraíba S/A, respeitadas as normas do Banco Central.
 
 **Art. 39** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas - partes do ICM - Imposto Sobre a Circulação de Mercadorias, e/ou FPE- Fundo de Participação do Estado, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, recursos necessários amortização do principal e encargos.
 

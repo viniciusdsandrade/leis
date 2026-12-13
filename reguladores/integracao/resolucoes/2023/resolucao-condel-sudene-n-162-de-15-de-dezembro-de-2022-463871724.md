@@ -49,7 +49,7 @@ IV - esteja localizado em uma Região Integrada de Desenvolvimento (RIDE).
 
 V - caso o empreendimento seja do setor de turismo, que esteja localizado em município que integre o Programa Investe Turismo - 30 Rotas Turísticas Estratégicas, com exceção das capitais estaduais.
 
-VI - esteja localizado na Bacia do Rio Parnaíba, na Bacia do Rio São Francisco ou na área de inﬂuência do Projeto de Integração do Rio São Francisco (PISF), com exceção das capitais estaduais.
+VI - esteja localizado na Bacia do Rio Parnaíba, na Bacia do Rio São Francisco ou na área de influência do Projeto de Integração do Rio São Francisco (PISF), com exceção das capitais estaduais.
 
 VII - esteja localizado em um município prioritário do Projeto de Desenvolvimento Federativo.
 
@@ -115,7 +115,7 @@ Prioridade 3.3 - Desenvolvimento da agropecuária.
 
 Projeto do PRDNE: Fortalecimento e adensamento dos Arranjos Produtivos Locais (APLs) da agropecuária.
 
-Prioridade setorial: Financiamento dos setores associados à aquicultura e pesca, ampliação de terminais pesqueiros, carcinicultura, piscicultura, ovino-caprino, apicultura, , avicultura, bovinocultura, suinocultura, cacauicultura, laticínios, couro, ﬂoricultura, fruticultura, agricultura orgânica, horticultura, algodão, mandioca, babaçu, carnaúba, cachaça e rapadura.
+Prioridade setorial: Financiamento dos setores associados à aquicultura e pesca, ampliação de terminais pesqueiros, carcinicultura, piscicultura, ovino-caprino, apicultura, , avicultura, bovinocultura, suinocultura, cacauicultura, laticínios, couro, floricultura, fruticultura, agricultura orgânica, horticultura, algodão, mandioca, babaçu, carnaúba, cachaça e rapadura.
 
 Projeto do PRDNE: Estudos e implantação de projetos de irrigação.
 

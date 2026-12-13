@@ -21,7 +21,7 @@ LEI N.° 2,802 Reconhece de utilidade pública a Associaçao de Cultura Franco-B
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade Pública, a Associação de Cultura Franco-Brasileira, com séde nesta Capi- tal.
+**Art. 19** - Fica reconhecida de utilidade Pública, a Associação de Cultura Franco-Brasileira, com séde nesta Capital.
 
 **Art. 28** - Revogan-se as disposições eu contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João de 1962; 732 da Proclanação da Repú- Pessoa, 14 de fevereiro blica.
 

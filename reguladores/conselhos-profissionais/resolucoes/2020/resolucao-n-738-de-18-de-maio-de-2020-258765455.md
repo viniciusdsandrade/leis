@@ -127,7 +127,7 @@ c) Os gestores que deixarem de exercer a função ou cargo de confiança no per�
 
 Periodicidade
 
- Avaliação anual com apuração a cada 02 (dois) anos
+• Avaliação anual com apuração a cada 02 (dois) anos
 
 A avaliação será composta de duas etapas realizadas anualmente e a apuração do resultado será a cada 02 (dois) anos, permitindo assim uma oportunidade de desenvolvimento para aqueles que não atinjam a meta na primeira etapa do processo.
 

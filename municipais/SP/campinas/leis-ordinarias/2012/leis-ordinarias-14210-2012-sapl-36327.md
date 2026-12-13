@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36327"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36327/36327_texto_integral.pdf"
 sha256_fonte: "852245ce8b2f899831a73ceb017c5fef9c250fdc75ca6b052f71bd4605f37a83"
-sha256_texto: "4ee95775e9fb25bbb3b9061aa5dcd2e30de1bcde135f0401333c3a6b9f5ae505"
+sha256_texto: "90cf7ac0fb87c5050edcca5d9210004b7aee8b2bcc05d263500e60200d26484c"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - A Prefeitura Municipal, por intermédio de seu órgão responsável, fará veicular nas salas de recepção e de espera das unidades básicas de saúde (centros de saúde), hospitais e ambulatórios públicos municipais e outras unidades de saúde, vídeos institucionais contendo informações de utilidade pública, a exemplo de: - cuidados com acidentes domésticos; - prevenções contra a propagação de doenças contagiosas; - importância da amamentação; - combate a queimadas; - cuidados com alimentos.
 
-**Art. 2º** - A Prefeitura Municipal poderá produzir vídeos a ﬁm de atender o disposto nesta lei, ou retransmitir programas gravados de outras instituições públicas ou privadas, desde que não haja custo para a municipalidade.
+**Art. 2º** - A Prefeitura Municipal poderá produzir vídeos a fim de atender o disposto nesta lei, ou retransmitir programas gravados de outras instituições públicas ou privadas, desde que não haja custo para a municipalidade.
 
 **Art. 3º** - Os vídeos poderão ser cedidos a outras entidades, públicas ou particulares, ligadas à saúde, para divulgação.
 

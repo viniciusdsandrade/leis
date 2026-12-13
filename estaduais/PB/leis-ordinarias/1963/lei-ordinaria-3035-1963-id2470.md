@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a cons truir um Grupo Escolar e um Pôsto Médico no Bairro Popular da cidade de San ta Rita, dêste Estado.
 
-**Art. 2º** - Fica, ainda, autorizado o Govêrno do Esta- do a abrir, no corrente exercício, o crédito necessário, até a importância de Cr$ 1.000. 000, 00 (hum milhão de cruzeiros), para cumprimento desta Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 10 de Maio de 1963; 75º da Proclamação da República
+**Art. 2º** - Fica, ainda, autorizado o Govêrno do Estado a abrir, no corrente exercício, o crédito necessário, até a importância de Cr$ 1.000. 000, 00 (hum milhão de cruzeiros), para cumprimento desta Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 10 de Maio de 1963; 75º da Proclamação da República
 
 19 6 3

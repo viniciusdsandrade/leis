@@ -209,7 +209,7 @@ produção de alimentos básicos e matérias-primas vegetais, respeitando a qual
 
 § Io. A pesquisa oficial em articulação com os demais órgãos públicos e a iniciativa privada, buscará a produção de conhecimentos voltados a melhoria da qualidadede vida do produtor rural, da produção e da produtividade agropecuárias.
 
-§ 2o. A pesquisa agrícola subsidiaráas ações voltadas à realização do zoneamento agro-ecológico, levando em consideração aspectos ambientais e sócio- econômicos.
+§ 2o. A pesquisa agrícola subsidiaráas ações voltadas à realização do zoneamento agro-ecológico, levando em consideração aspectos ambientais e sócio-econômicos.
 
 § 3o. A pesquisa agrícola buscará conhecimentos capazes de dotar a agropecuária do Estado de condições de competitividade, tendo em vista o abastecimento e a integração com outros mercados.
 
@@ -221,7 +221,7 @@ capitulo vra DA ASSISTÊNCIA TÉCNICA E EXTENSÃO RURAL
 
 § 2o. A Assistência Técnica e Extensão Rural Oficial se articulará com a pesquisa, visando transferir tecnologia, para a expansão da rede de atendimento aos produtores nos programas de desenvolvimento rural.
 
-§ 3o. A Assistência Técnica e Extensão Rural Oficial intensificará suas ações atravésda alocação de recursos materiais e humanos necessários às atividades de atendimento aos produtores rurais, considerando as condições peculiares do público beneficiário e das áreas a serem exploradas, de forma a assegurar a viabilidade sócio- econômica dos novos assentamentos.
+§ 3o. A Assistência Técnica e Extensão Rural Oficial intensificará suas ações atravésda alocação de recursos materiais e humanos necessários às atividades de atendimento aos produtores rurais, considerando as condições peculiares do público beneficiário e das áreas a serem exploradas, de forma a assegurar a viabilidade sócio-econômica dos novos assentamentos.
 
 Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil CEP: 69.301-970
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.250 de 1981 , de 25 de junho Cria a Coordenadoria de Agro- indústria e dã outras providências.
+LEI N.° 4.250 de 1981 , de 25 de junho Cria a Coordenadoria de Agro-indústria e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,7 @@ III - Elaborar e promover a execução de programas de desenvolvimen to agroindu
 
 IV - Estabelecer a integração das atividades do complexo rural;
 
-V - Elaborar estudos, projetos, levantamentos, pesquisas e ou- tras atividades destinadas à promoção agroindustrial;
+V - Elaborar estudos, projetos, levantamentos, pesquisas e outras atividades destinadas à promoção agroindustrial;
 
 VI - Fornecer elementos à Unidade Setorial de Planejamento para a elaboração de proposta orçamentária, programação, acompanhamento e avaliação das ativida des da Coordenadoria;
 

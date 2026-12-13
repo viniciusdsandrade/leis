@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.dracena.sp.leg.br/norma/4156"
 fonte_texto: "https://sapl.dracena.sp.leg.br/media/sapl/public/normajuridica/2001/4156/elo00801.pdf"
 sha256_fonte: "241988e91ca07fbddc0343222cfbd0b25fcea2aaae6bb6311ad46f418fcb5fdb"
-sha256_texto: "dc18f43c57effb1730f4a6f30a93f4d6617fcbfa8f461ca9550ab6b0b935da5e"
+sha256_texto: "5a48b3494baf80dd74f7d7ec5c40a21c4b588ab3b675d3a94fcd7ac77bc8a076"
 baixado_em: "2026-10-15"
 ---
 
@@ -57,7 +57,7 @@ XVIII – Os subsídios do Prefeito, Vice-Prefeito e dos Secretários Municipais
 
 **Artigo 32** - ................. ....................................
 
-**§ 2º** - Ao Vereador licenciado nos termos dos incisos I e IV, a Câmara deverá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio- doença ou de auxílio especial. Artigo 33 – Dar-se-á a convocação do Suplente na mesma sessão em que for autorizada a licença do Vereador titular, e este assumirá a vaga na 1ª. (primeira) sessão subseqüente, seja ordinária, extraordinária ou solene.
+**§ 2º** - Ao Vereador licenciado nos termos dos incisos I e IV, a Câmara deverá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio-doença ou de auxílio especial. Artigo 33 – Dar-se-á a convocação do Suplente na mesma sessão em que for autorizada a licença do Vereador titular, e este assumirá a vaga na 1ª. (primeira) sessão subseqüente, seja ordinária, extraordinária ou solene.
 
 **§ 1º** - O Suplente convocado deverá tomar posse no prazo de 15 (quinze) dias, contados da data da ciência da convocação, salvo justo motivo aceito pela Câmara, quando se prorrogará por mais 15 (quinze) dias. Artigo 34 - ................... .......................................
 

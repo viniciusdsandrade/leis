@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a conceder uma pensão de € 700,00 (setecentos cruzeiros) mensais a D. Maria de Lyra Vieira, viúva do ex-professor estadual Antônio Batista Guedes Vieira, recentemente falecido.
 
-**Art. 2º** - Para fazer face as despesas no corrente exercíci- o, fica o Poder ixecutivo autorizado a abrir o credito necessário de 65.600,00 (cinco mil e seiscentos cruzeiros).
+**Art. 2º** - Para fazer face as despesas no corrente exercício, fica o Poder ixecutivo autorizado a abrir o credito necessário de 65.600,00 (cinco mil e seiscentos cruzeiros).
 
 **Art. 3º** - Revogadas as disposições em contrario, a presente
 

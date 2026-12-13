@@ -20,7 +20,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembléia Legislativa decre
 
 **Art. 1º** - Fica assegurada, à Associação dos Magistrados da Bahia - AMAB, contribuição financeira do Estado destinada a atender despesas com serviços de caráter assistencial, previdenciário e cultural, na forma do respectivo estatuto, e fundamentalmente na manutenção da Escola de Preparação e Aperfeiçoamento de Magistrados.
 
-**Art. 2º** - A contribuição referida no artigo anterior cor-responderá ao valor mensal equivalente a 1.175 (hum mil cento e setenta e cinco) Obrigações do Tesouro Nacional (OTN's ).
+**Art. 2º** - A contribuição referida no artigo anterior corresponderá ao valor mensal equivalente a 1.175 (hum mil cento e setenta e cinco) Obrigações do Tesouro Nacional (OTN's ).
 
 Redação de acordo com o art. 3º da Lei nº 4.688, de 05 de dezembro de 1986.  
 Redação original: "Art. 2º - A contribuição referida no artigo anterior será estabelecida, em cada exercício, segundo o índice 0,0006 (seis décimos milésimos) calculados sobre o montante da despesa realizada pela Administração Centralizada do Estado à conta do elemento 3.1.1.0 - Pessoal, no exercício imediatamente anterior."

@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 4º** - As vantagens pecuniárias de caráter pessoal serão calculadas sobre o vencimentorbase e representação.
 
-**Art. 5º** - Os efeitos deste Decreto Legislativo são extensi- vos aos servidores inativos.
+**Art. 5º** - Os efeitos deste Decreto Legislativo são extensivos aos servidores inativos.
 
 **Art. 62** - As despesas decorrentes da execução deste Decreto Legislativo, correrão a conta de dotações próprias no orçamento' estadual.
 

@@ -28,7 +28,7 @@ II - o vendedor da moeda estrangeira confirma os dados e elementos da operacao n
 
 III - a operacao registrada pelo comprador da moeda estrangeira e nao confirmada pelo vendedor no prazo indicado no inciso anterior e bloqueada pelo sistema, ficando a reativacao do registro na dependencia de novo comando do comprador.
 
-2. O registro da moeda estrangeira pelo comprador e efetuado ate as 16h30 (dezesseis horas e trinta minutos) e a confirmacao pelo vendedor da moeda e efetuada ate as 17h (dezessete horas), referindo- se tais horarios a hora de Brasilia.
+2. O registro da moeda estrangeira pelo comprador e efetuado ate as 16h30 (dezesseis horas e trinta minutos) e a confirmacao pelo vendedor da moeda e efetuada ate as 17h (dezessete horas), referindo-se tais horarios a hora de Brasilia.
 
 3. As instrucoes complementares relativas a entrega da moeda estrangeira devem ser registradas em tela especifica da transacao PCAM380, devendo, para esse efeito, cada banco credenciado a operar no interbancario eletronico, cadastrar ate 9 (nove) banqueiros, por moeda, os quais receberao numeracao sequencial de 1 a 9, sendo o acesso a essa informacao restrito ao banco cadastrante.
 

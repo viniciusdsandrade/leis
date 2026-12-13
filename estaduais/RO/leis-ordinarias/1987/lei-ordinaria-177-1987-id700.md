@@ -17,33 +17,33 @@ Autor N1 ~ . i.JJ..W-o na.. l>ló de J<6 I Dei J~Oll D. ~ .•....... \_---\_ .�
 
 RESOLUÇÃO N° 177/2011
 
-Dá nova redação a dispositivos e revoga incisos do artigo 27 do Re- gimento Interno.
+Dá nova redação a dispositivos e revoga incisos do artigo 27 do Regimento Interno.
 
 A ASSEMBLEIA LEGISLA TIV A DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a seguinte Resolução:
 
-**Art. 1°.** Os artigos a seguir enumerados do Regimento Interno, aprovado pela Reso- lução n° 32, de 21 de agosto de 1990, passam a vigorar com as seguintes redações: • "Art, 27. A Assembléia Legislativa tem as seguintes Comissões Permanentes:
+**Art. 1°.** Os artigos a seguir enumerados do Regimento Interno, aprovado pela Resolução n° 32, de 21 de agosto de 1990, passam a vigorar com as seguintes redações: • "Art, 27. A Assembléia Legislativa tem as seguintes Comissões Permanentes:
 
 I - Comissão de Constituição e Justiça e de Redação, com 7 (sete) membros;
 
-II - Comissão de Finanças, Economia, Tributação e Orçamento, com 7 (sete) mem- bros;
+II - Comissão de Finanças, Economia, Tributação e Orçamento, com 7 (sete) membros;
 
 III - Comissão de Educação, Cultura, Desportos e Lazer, com 5 (cinco) membros;
 
-IV - Comissão de Políticas e Atividades Industriais, Comerciais, Rurais e Pesquei- ras, com 5 (cinco) membros;
+IV - Comissão de Políticas e Atividades Industriais, Comerciais, Rurais e Pesqueiras, com 5 (cinco) membros;
 
 V - Comissão de Saúde, Previdência e Assistência Social, com 5 (cinco) membros;
 
-VI - Comissão de Meio Ambiente e de Ciência e Tecnologia, com 5 (cinco) mem- bros;
+VI - Comissão de Meio Ambiente e de Ciência e Tecnologia, com 5 (cinco) membros;
 
 VII - Comissão de Transportes, Obras e Serviços Públicos, com 5 (cinco) membros; e
 
 VIII - Comissão de Defesa dos Direitos Individuais e Coletivos, com 5 (cinco) membros.
 
-**Art. 29.** As competências das Comissões Permanentes são as definidas nos parágra- fos deste artigo.
+**Art. 29.** As competências das Comissões Permanentes são as definidas nos parágrafos deste artigo.
 
 **§ 1°.** À Comissão de Constituição e Justiça e de Redação, compete opinar sobre:
 
-I - o aspecto constitucional, legal, regimental e de técnica legislativa das matérias que lhe forem distribuídas, inclusive aquela~~ae competência privativa de outras comis- sões, concluindo por projeto, quando cabível;-!j
+I - o aspecto constitucional, legal, regimental e de técnica legislativa das matérias que lhe forem distribuídas, inclusive aquela~~ae competência privativa de outras comissões, concluindo por projeto, quando cabível;-!j
 
 11- O mérito de matéria que não integre especificamente a competência de outras Comissões;
 
@@ -59,15 +59,15 @@ VII - recursos regimentais, bem como pedidos de audiência ou consulta formulado
 
 **§ 2°.** Compete ainda à Comissão de Constituição e Justiça e de Redação:
 
-I - ordenar e elaborar a redação final, sem modificar o sentido, de projetos aprova- dos ou emendados pelo Plenário, exceto os relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e a prestação de contas do Governador do Estado; e
+I - ordenar e elaborar a redação final, sem modificar o sentido, de projetos aprovados ou emendados pelo Plenário, exceto os relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e a prestação de contas do Governador do Estado; e
 
-11- verificar as condições e conhecer in loco a situação territorial em casos de cria- ção, desmembramento, fusão, extinção, incorporação de área e retificação de limites de municípios.
+11- verificar as condições e conhecer in loco a situação territorial em casos de criação, desmembramento, fusão, extinção, incorporação de área e retificação de limites de municípios.
 
 **§ 30.** À Comissão de Finanças, Economia, Tributação e Orçamento, compete opinar sobre:
 
-I - os projetos de leis do plano plurianual, das diretrizes orçamentárias, dos orça- mentos anuais e de autorização para abertura de créditos adicionais;
+I - os projetos de leis do plano plurianual, das diretrizes orçamentárias, dos orçamentos anuais e de autorização para abertura de créditos adicionais;
 
-II - o aspecto financeiro e orçamentário de todas as proposições, inclusive aquelas de competência privativa de outras comissões, desde que influam na despesa ou na recei- ta pública, ou no patrimônio do Estado;
+II - o aspecto financeiro e orçamentário de todas as proposições, inclusive aquelas de competência privativa de outras comissões, desde que influam na despesa ou na receita pública, ou no patrimônio do Estado;
 
 III - matéria tributária e financeira, dívida pública, economia interna, empréstimos, acordos e convênios;
 
@@ -81,25 +81,25 @@ I - ordenar e elaborar a redação final dos projetos de leis do plano plurianua
 
 ",
 
-II - elaborar o projeto de lei orçamentária, caso não seja enviado no prazo constitu- cional.
+II - elaborar o projeto de lei orçamentária, caso não seja enviado no prazo constitucional.
 
 **§ 5°.** À Comissão de Educação, Cultura, Desportos e Lazer, compete opinar sobre:
 
 I - os assuntos pertinentes à educação em geral, política e sistema educacional, em seus aspectos institucionais, estruturais, funcionais e legais;
 
-II - a organização do sistema desportivo, política e plano de educação física e des- portiva;
+II - a organização do sistema desportivo, política e plano de educação física e desportiva;
 
 t III - o desenvolvimento cultural, patrimonial e histórico, geográfico, arqueológico e artístico do Estado; e
 
 IV - matérias relativas às diversões e espetáculos públicos, datas comemorativas e homenagens cívicas.
 
-**§ 6°.** À Comissão de Políticas e Atividades Industriais, Comerciais, Rurais e Pes- queiras, compete opinar sobre:
+**§ 6°.** À Comissão de Políticas e Atividades Industriais, Comerciais, Rurais e Pesqueiras, compete opinar sobre:
 
-I - os assuntos relativos às atividades industriais, comerciais e de prestação de servi- ços;
+I - os assuntos relativos às atividades industriais, comerciais e de prestação de serviços;
 
 II - política estadual de desenvolvimento das micros, pequenas e médias empresas;
 
-III - política estadual das atividades industriais, comerciais e de prestação de servi- ços;
+III - política estadual das atividades industriais, comerciais e de prestação de serviços;
 
 IV - todos os assuntos pertinentes à política rural, agrária e pesqueira;
 
@@ -109,17 +109,17 @@ VI - matérias relativas à reforma agrária, ao crédito rural e ao cooperativi
 
 VII - políticas de desenvolvimento das indústrias extrativistas vegetais e minerais;
 
-VIII - políticas de acompanhamento, fiscalização e controle dos planos de desen- volvimento estadual, regional e setorial;
+VIII - políticas de acompanhamento, fiscalização e controle dos planos de desenvolvimento estadual, regional e setorial;
 
 IX - assuntos pertinentes ao sistema de abastecimento; e
 
-X - fiscalizar as atividades das empresas públicas e privadas, autarquias e socieda- des de economia mista que exerçam atividades relacionadas com minas e energia.
+X - fiscalizar as atividades das empresas públicas e privadas, autarquias e sociedades de economia mista que exerçam atividades relacionadas com minas e energia.
 
 § 7'. À Comissão de Saúde, Previdência e Assistência Social, compete opinar sObre~
 
 ·"
 
-I - assuntos relacionados à saúde, à previdência social e à assistência social em ge- ral;
+I - assuntos relacionados à saúde, à previdência social e à assistência social em geral;
 
 II - matérias que disponham sobre a organização institucional da seguridade social no Estado;
 
@@ -133,7 +133,7 @@ VI - programas de assistência à saúde dos servidores públicos estaduais; e
 
 VII - gestão de pessoal das categorias de trabalhadores envolvidas no Sistema de Seguridade Social.
 
-**§ 8°.** À Comissão de Meio Ambiente e de Ciência e Tecnologia, compete opinar so- bre:
+**§ 8°.** À Comissão de Meio Ambiente e de Ciência e Tecnologia, compete opinar sobre:
 
 I - política e sistema estadual de meio ambiente;
 
@@ -143,11 +143,11 @@ III - exploração e manutenção dos recursos estaduais naturais renováveis: f
 
 IV - normas que disciplinem a exploração ou plano de manejo sustentado de áreas florestadas ou objeto de reflorestamento para fins empresariais,
 
-V - implantação de instalações para produção em escala comercial de qualquer es- pécie de energia no Estado;
+V - implantação de instalações para produção em escala comercial de qualquer espécie de energia no Estado;
 
 VI - criação, ampliação, manutenção ou extinção de reservas biológicas ou recursos naturais;
 
-VII - política e programas de gestão e desenvolvimento do ecoturismo, e seus as- pectos institucionais e legais;
+VII - política e programas de gestão e desenvolvimento do ecoturismo, e seus aspectos institucionais e legais;
 
 VIII - matérias pertinentes à política estadual de ciência e tecnologia; e
 
@@ -161,21 +161,21 @@ I - averiguar denúncias e propor medidas contra a degradação do meio ambiente
 
 11 - participar voluntariamente de programas e projetos de fiscalização ambiental no Estado; e
 
-111 - propor medidas para a manutenção do meio ambiente ecologicamente equili- brado e, em especial, na fO,rmada lei, contribuir para:
+111 - propor medidas para a manutenção do meio ambiente ecologicamente equilibrado e, em especial, na fO,rmada lei, contribuir para:
 
-a) preservar e restaurar os processos ecológicos essenciais e prover o manejo ecoló- gico das espécies e ecossistemas; ,
+a) preservar e restaurar os processos ecológicos essenciais e prover o manejo ecológico das espécies e ecossistemas; ,
 
-b) preservar a diversidade e a integridade do patrimônio genético do Estado e fisca- lizar as entidades dedicadas à pesquisa e manipulação de material genético;
+b) preservar a diversidade e a integridade do patrimônio genético do Estado e fiscalizar as entidades dedicadas à pesquisa e manipulação de material genético;
 
-c) proteger a fauna e ~ flora contra práticas que coloquem em risco sua função eco- lógica, ou provoquem extinção de espécie ou submetam animais a tratamento cruel;
+c) proteger a fauna e ~ flora contra práticas que coloquem em risco sua função ecológica, ou provoquem extinção de espécie ou submetam animais a tratamento cruel;
 
-d) criar, em todas as regiões do Estado, espaços territoriais e seus componentes a se- rem especialmente protegidos;
+d) criar, em todas as regiões do Estado, espaços territoriais e seus componentes a serem especialmente protegidos;
 
-e) controlar a produção, a comercialização e o emprego de técnicas, métodos e subs- tâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente;
+e) controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente;
 
 f) promover a conscientização pública para preservação do meio ambiente; e
 
-g) informar sistematicamente a população sobre os níveis de poluição, a qualidade do meio ambiente, a situação de riscos de acidentes e a presença de substâncias potenci- almente danosas à saúde na água, no ar, no solo e nos alimentos.
+g) informar sistematicamente a população sobre os níveis de poluição, a qualidade do meio ambiente, a situação de riscos de acidentes e a presença de substâncias potencialmente danosas à saúde na água, no ar, no solo e nos alimentos.
 
 § 10, À Comissão de Transportes, Obras e Serviços Públicos, compete opinar sobre:
 
@@ -187,7 +187,7 @@ I - os assuntos referentes ao sistema viário e aos sistemas de transportes em g
 
 IV - políticas de habitação, urbanismo, infraestrutura urbana e saneamento básico;
 
-V - assuntos relacionados às regiões metropolitanas, aglomerações urbanas e mi- crorregiões;
+V - assuntos relacionados às regiões metropolitanas, aglomerações urbanas e microrregiões;
 
 VI - proposições relativas às estrutura urbana e saneamento báSiC~ s: públicas, transportes, sistema viário e infra-
 
@@ -199,13 +199,13 @@ VI - proposições relativas às estrutura urbana e saneamento báSiC~ s: públi
 
 VII - assuntos relativos cronograma de execução e fiscalização de obras públicas;
 
-VIII - interrupção, paralisação e alteração de empreendimentos públicos, seus cus- tos e aplicação dos recursos;
+VIII - interrupção, paralisação e alteração de empreendimentos públicos, seus custos e aplicação dos recursos;
 
 IX - proposições e assuntos relativos ao serviço público da administração pública direta e indireta;
 
-X - proposições e assuntos pertinentes ao regime jurídico, política salarial, forma- ção, capacitação e aperfeiçoamento dos servidores públicos estaduais; e •
+X - proposições e assuntos pertinentes ao regime jurídico, política salarial, formação, capacitação e aperfeiçoamento dos servidores públicos estaduais; e •
 
-XI - organização e reforma administrativa da administração pública direta e indire- ta.
+XI - organização e reforma administrativa da administração pública direta e indireta.
 
 **§ 11.** À Comissão de pefesa dos Direitos Individuais e Coletivos, compete opinar sobre:
 
@@ -219,13 +219,13 @@ IV - direitos e garantias individuais e coletivas;
 
 V - questões ligadas aos direitos de cidadania, com ênfase nos direitos do menor, da mulher, do idoso e das comunidades indígenas;
 
-VI - políticas de prevenção e combate à violência urbana e rural e discriminação ra- cial e social;
+VI - políticas de prevenção e combate à violência urbana e rural e discriminação racial e social;
 
-VII - matérias e assuntos referentes à economia popular, relações de consumo e po- lítica de preços;
+VII - matérias e assuntos referentes à economia popular, relações de consumo e política de preços;
 
 VIII - medidas de proteção e defesa dos direitos dos consumidores e repressão ao abuso do poder econômico; e
 
-IX - qualidade, apresentação, composição, publicidade e distribuição de bens e ser- viços ao consumidor;
+IX - qualidade, apresentação, composição, publicidade e distribuição de bens e serviços ao consumidor;
 
 **§ 12.** Compete ainda à Comissão de Defesa dos Direitos Individuais e Coletivos:
 
@@ -237,17 +237,17 @@ II - manter intercâmbio com órgãos governamentais e não governamentais dirig
 
 III - colaborar com a política estadual de direitos do consumidor.
 
-IV - acolher e investigar denúncias contra a economia popular, promovendo as pro- vidências que forem necessárias na defesa dos consumidores;
+IV - acolher e investigar denúncias contra a economia popular, promovendo as providências que forem necessárias na defesa dos consumidores;
 
-V - receber, avaliar e investigar denúncias relativas à ameaça ou violação dos direi- tos individuais e coletivos;
+V - receber, avaliar e investigar denúncias relativas à ameaça ou violação dos direitos individuais e coletivos;
 
 tVI - fiscalizar e acompanhar a execução de programas governamentais relativos à proteção dos direitos humanos e cidadania; e
 
 VII - colaborar com entidades não governamentais que atuam na defesa dos direitos humanos.
 
-**Art. 6°.** Para o segundo biênio da legislatura, a eleição da Mesa Diretora ocorrerá em qualquer período das sessões legislativas anteriores, em sessão específica, mediante convocação do Presidente em sessão ou através de expediente que comprove a sua regu- laridade, observadas as disposições pertinentes desta seção.
+**Art. 6°.** Para o segundo biênio da legislatura, a eleição da Mesa Diretora ocorrerá em qualquer período das sessões legislativas anteriores, em sessão específica, mediante convocação do Presidente em sessão ou através de expediente que comprove a sua regularidade, observadas as disposições pertinentes desta seção.
 
-**Art. 23.** Os membros das Comissões serão nomeados por ato do Presidente da As- sembléia, mediante indicação dos líderes de bancada ou bloco parlamentar, e publicado no Diário Oficial da Casa.
+**Art. 23.** Os membros das Comissões serão nomeados por ato do Presidente da Assembléia, mediante indicação dos líderes de bancada ou bloco parlamentar, e publicado no Diário Oficial da Casa.
 
 **Art. 24.** As Comissões da Assembléia poderão contar com serviço de assessoria e assistência técnica, constituído de elementos contratados nos termos da legislação vigente e regulamentação da Mesa Diretora, ou requisitados de órgãos públicos.
 
@@ -255,7 +255,7 @@ VII - colaborar com entidades não governamentais que atuam na defesa dos direit
 
 **§ 1°** .
 
-**§ 2°.** As reuniões conjuntas das c~:ljsões Permanentes serão presididas pelo Pre- sidente da Comissão de maior abrangênC~
+**§ 2°.** As reuniões conjuntas das c~:ljsões Permanentes serão presididas pelo Presidente da Comissão de maior abrangênC~
 
 · '" ,' ~. ""'''.!S.
 
@@ -263,13 +263,13 @@ VII - colaborar com entidades não governamentais que atuam na defesa dos direit
 
 **Art. 107** .
 
-II - ordinárias, as de qualquer sessão legislativa ordinária, realizadas em dias e ho- rários pré-estabelecidos e apenas uma vez por dia.
+II - ordinárias, as de qualquer sessão legislativa ordinária, realizadas em dias e horários pré-estabelecidos e apenas uma vez por dia.
 
-• Art. 108. As sessões ordinárias serão realizadas nas terças e quartas-feiras, a partir das 15 horas, e nas quintas-feiras, a partir das 9 horas, e terão duração de 4 (quatro) ho- ras, podendo ser prorrogadas pelo tempo necessário para apreciação da matéria constante da Ordem do Dia.
+• Art. 108. As sessões ordinárias serão realizadas nas terças e quartas-feiras, a partir das 15 horas, e nas quintas-feiras, a partir das 9 horas, e terão duração de 4 (quatro) horas, podendo ser prorrogadas pelo tempo necessário para apreciação da matéria constante da Ordem do Dia.
 
 **Art. 109.** Durante o período de 60 (sessenta) dias que anteceder as eleições gerais, serão realizadas duas sessões ordinárias por semana, em dias e horários estabelecidos por ato da Mesa Diretora."
 
-**Art. 2°.** Ficam revogados os incisos IX, X, XI e XII do artigo 27 do Regimento In- terno.
+**Art. 2°.** Ficam revogados os incisos IX, X, XI e XII do artigo 27 do Regimento Interno.
 
 **Art. 30.** Esta Resolução entra em vigor na data de s
 

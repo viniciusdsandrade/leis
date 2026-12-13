@@ -21,7 +21,7 @@ LEI Nº.2.639, dz 20 de Dezembro de 19 61. Cria no Municipio de Caiçara, o Dist
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica criado no Município de Caiçara, o Dis - trito de Logradouro, com séde no povoado de igual nome, que é e- levado a vila, com os limites descritos no Distrito Policial, cri ado pelo Decreto nº 2.360, de 16 de maio de 1961, do Governador do Estado, assim descrito:
+**Art. 12** - Fica criado no Município de Caiçara, o Dis - trito de Logradouro, com séde no povoado de igual nome, que é elevado a vila, com os limites descritos no Distrito Policial, cri ado pelo Decreto nº 2.360, de 16 de maio de 1961, do Governador do Estado, assim descrito:
 
 a) AO NORTE, com o Estado do Rio Grende do Norte;
 
@@ -41,4 +41,4 @@ GOVÊRNO DA PARAÍBA - 2 -
 
 **Art. 32** - É ainda criado no Distrito um Sub-Comissaria do de Polícia, com os respectivos suplentes, que serao nomeados, na forma da Legislação vigente.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 20 de dezemìro de 1961; 72º da Proclamação da República.
+**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezemìro de 1961; 72º da Proclamação da República.

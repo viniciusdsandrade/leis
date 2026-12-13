@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.658 , de 21 de outubro de 19 92
 
-Reconhece de Utilidade Pública a UNI- ÃO DOS POETAS REPENTISTAS DO BRASIL, e dá outras providênc ias.
+Reconhece de Utilidade Pública a UNIÃO DOS POETAS REPENTISTAS DO BRASIL, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancwno a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro de 1992; 1040 da Proclamaç ão da Repúbli- ca.
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de outubro de 1992; 1040 da Proclamaç ão da República.
 
 GOVERNADOR
 

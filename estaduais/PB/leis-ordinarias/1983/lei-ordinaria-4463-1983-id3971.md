@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.463 , de 20 de de 19 83 junho Denomina Conjunto residencial recém-construído pelo. CEHAP na ci dade de Ibiara e dá outras provi- dências.
+LEI N.° 4.463 , de 20 de de 19 83 junho Denomina Conjunto residencial recém-construído pelo. CEHAP na ci dade de Ibiara e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - Revogam-se as disposições em contrário, esta
 
-Lei entrará em vigor da data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAFRA, em JOão PeS- soa, 20 de junho de 1983; 95º da Proclamação da República. BRAGA ) VILSON LEITH GOVERNADOR ( ENIVALDO RIBEIRO ) SECRETÁRIO DE SANFAMENTO E HABITAÇÃO
+Lei entrará em vigor da data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAFRA, em JOão PeSsoa, 20 de junho de 1983; 95º da Proclamação da República. BRAGA ) VILSON LEITH GOVERNADOR ( ENIVALDO RIBEIRO ) SECRETÁRIO DE SANFAMENTO E HABITAÇÃO
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em / furta2 / 19.83

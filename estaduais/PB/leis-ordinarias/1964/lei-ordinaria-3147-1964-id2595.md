@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOYERNO DA PARAIBA
 
-LEI N.° 3.147 , de 23 de de 19 64 março Reconhece de utilidade pú- blica e autoriza o Govêrno do Estado a subvencionar a Associação Protetora de Meninos Pobres com Vocação Sacer dotal.
+LEI N.° 3.147 , de 23 de de 19 64 março Reconhece de utilidade pública e autoriza o Govêrno do Estado a subvencionar a Associação Protetora de Meninos Pobres com Vocação Sacer dotal.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a Associa - ção Proterora de Meninos Pobres com Vocação Sacerdotal, sediada nesta Capi- tal.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associa - ção Proterora de Meninos Pobres com Vocação Sacerdotal, sediada nesta Capital.
 
-**Art. 2º** - E o Poder Executivo autorizado a conceder à Ins- tituição referida no artigo anterior uma subvenção mensal de Cr$ 30.000,00 ( trinta mil cruzeiros).
+**Art. 2º** - E o Poder Executivo autorizado a conceder à Instituição referida no artigo anterior uma subvenção mensal de Cr$ 30.000,00 ( trinta mil cruzeiros).
 
-**Art. 3º** - Para o atendimento da despesa prevista nesta Lei, fica igualmente o Chefe do Poder Executivo autorizado a abrir o crédito especi- al necessário.
+**Art. 3º** - Para o atendimento da despesa prevista nesta Lei, fica igualmente o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Março de 1964; 769 da Proclamação da República.
+**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Março de 1964; 769 da Proclamação da República.
 
 PUBLIC."

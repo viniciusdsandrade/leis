@@ -21,9 +21,9 @@ Reconh ece de Utilida de Públic a a ASSOCIAÇÃO DE MORADORES DE CARRAPATEIRA, 
 
 O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconh ecida de Utilida de Públic a a ASSO- CIAÇÃO DE MORADORES DA CARRAPATEIRA, no municí pio de Carrap ateira- Pb, e dá outras provid ências .
+**Art. 19** - Fica reconh ecida de Utilida de Públic a a ASSOCIAÇÃO DE MORADORES DA CARRAPATEIRA, no municí pio de Carrap ateira- Pb, e dá outras provid ências .
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revoga m-se as dispos ições em contrá rio.
 

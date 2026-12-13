@@ -21,6 +21,6 @@ Art. 1" -- O cargo de Archivista do Tustituto de Identificação e
 
 **Art. 2°** - Fica revogado o art. 2." da lei n." 5ã. de 30 de dezem,
 
-**Art. 39** - Fica autorizado o Govêrno a crear no Gabinête de Hien- Legista com os vencimentos chração e Medico Legal o cargo de Medico amuaes de nove contos e seiscentos mil réis (9:600s(00). # mico - O Medico Legista prestará tambem seus serviços á Ca- deia Publica da Capital, em caracter permanente e sem mais onus para
+**Art. 39** - Fica autorizado o Govêrno a crear no Gabinête de Hien- Legista com os vencimentos chração e Medico Legal o cargo de Medico amuaes de nove contos e seiscentos mil réis (9:600s(00). # mico - O Medico Legista prestará tambem seus serviços á Cadeia Publica da Capital, em caracter permanente e sem mais onus para
 
 Art. 1Ạại - Fica o Governador do Estado autorizado a abrir o ne. cesario Arc. 59 \_ Revogam-se as disposições em contrario. em João Pessóa, 29 de dezembro de PALACIO DA REDEMPÇÃO 1936 48° da Proclamação da Republico. ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz Isidro Gomes da Silva

@@ -21,13 +21,13 @@ Reabre o prazo de adesão ao Programa de Recupe ração de Créditos da Fazenda 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. Io. Fica reaberto, por 180 (cento e oitenta) dias, a contar da vigência desta Lei, o prazo para a- desão ao Programa de Recuperação de Créditos da Fazenda Pública Estadual - REFAZ, instituído pela
+Art. Io. Fica reaberto, por 180 (cento e oitenta) dias, a contar da vigência desta Lei, o prazo para adesão ao Programa de Recuperação de Créditos da Fazenda Pública Estadual - REFAZ, instituído pela
 
 Lei n° 1226, de 29 de setembro de 2003.
 
 § Io. O sujeito passivo excluído do REFAZ por força do artigo 13 da Lei n° 1226, de 2003, poderá optar novamente pelo Programa.
 
-§ 2o. O sujeito passivo incluído no REFAZ que optar por aderir novamente a esse Programa terá seus créditos dele excluídos e retomados a seus valores originais, sendo estes então recalculados e rein- cluídos no REFAZ.
+§ 2o. O sujeito passivo incluído no REFAZ que optar por aderir novamente a esse Programa terá seus créditos dele excluídos e retomados a seus valores originais, sendo estes então recalculados e reincluídos no REFAZ.
 
 **Art. 2o.** Altera e acrescenta dispositivos na Lei n° 1226, de 2003, que instituiu o Programa de Recu peração de Créditos da Fazenda Pública Estadual - REFAZ:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/9689"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/9689/9689_texto_integral.pdf"
 sha256_fonte: "180e430f9acd14af9d7003da271946e7b375bb8e5ccbdfe0ea7f0ca3d93dee4e"
-sha256_texto: "7cfdc8d8081433935d79c43f5cf2f106ddebfe9e822498bea410ac28adbd1efb"
+sha256_texto: "efaa6987e3d436854a3d23a286e1519afdafb9d1e1cbce46b4f64a482c23a256"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº. 12.838 DE 10 DE JANEIRO DE 2007 DISPÕE SOBRE AS FORMAS DE PAGAMENTO DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Esta lei regula o pagamento à vista ou parcelado de créditos tributários e não- tributários, vencidos e não pagos, inscritos ou não na Divida Ativa do Município, pelo Departamento de Cobrança e Controle de Arrecadação e estabelece normas e condições pertinentes.
+**Art. 1º** - Esta lei regula o pagamento à vista ou parcelado de créditos tributários e não-tributários, vencidos e não pagos, inscritos ou não na Divida Ativa do Município, pelo Departamento de Cobrança e Controle de Arrecadação e estabelece normas e condições pertinentes.
 
 **Art. 2º** - A composição dos valores dos créditos a que se refere esta lei, denominado valor consolidado, abrange a somatória do principal, com atualização monetária, multas, encargos financeiros se houver, juros de mora e demais acréscimos previstos e calculados na forma da legislação aplicável à espécie.
 

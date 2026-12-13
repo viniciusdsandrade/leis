@@ -23,9 +23,9 @@ LEI N° 5.001, DE 20 DE MAIO DE 2021. Autoriza o Poder Executivo a abrir Crédit
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu promulgo a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 500.000,00 (quinhentos mil reais), em favor da Unidade Orçamentária Instituto Estadual de Desenvolvimento da Educação Proﬁssional - IDEP, para dar cobertura orçamentária às despesas correntes, no presente exercício, a serem alocadas conforme Anexo Único.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir Crédito Adicional Suplementar por Superavit Financeiro, até o valor de R$ 500.000,00 (quinhentos mil reais), em favor da Unidade Orçamentária Instituto Estadual de Desenvolvimento da Educação Profissional - IDEP, para dar cobertura orçamentária às despesas correntes, no presente exercício, a serem alocadas conforme Anexo Único.
 
-**Parágrafo único.** O superavit ﬁnanceiro indicado no caput deste artigo é proveniente de reprogramação do saldo ﬁnanceiro do exercício de 2020, apurado no balanço patrimonial, nas conciliações e extratos das contas bancárias específicas.
+**Parágrafo único.** O superavit financeiro indicado no caput deste artigo é proveniente de reprogramação do saldo financeiro do exercício de 2020, apurado no balanço patrimonial, nas conciliações e extratos das contas bancárias específicas.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 
@@ -43,7 +43,7 @@ CONTINUADA 339018 0621 60.000,00
 
 339030 0621 240.000,00 TOTAL R$ 500.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 20/05/2021, às 15:10, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0018080426 e o código CRC 0E0CF871.
 

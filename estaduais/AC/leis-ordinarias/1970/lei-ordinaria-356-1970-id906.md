@@ -39,11 +39,11 @@ baixado_em: 2026-10-13
 
 **1.1 - ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.16 - Passagens e transporte de Deputados......... 24.000,00 ................24.000,00
 
@@ -51,31 +51,31 @@ baixado_em: 2026-10-13
 
 **1.1 - ASSEMBLÉIA LEGISLATIVA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.9 - Combustíveis e lubrificantes.................... .......................... 2.000,00
 
-Peças e acessórios para viaturas de passageiros e cargas...... 4.000,00 ...... 6.000,00
+3.1.2.23- Peças e acessórios para viaturas de passageiros e cargas...... 4.000,00 ...... 6.000,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.15 – DIVERSOS......................................................................2.000,00 ....... 2.000,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.5 - Serviços de caráter secreto e reservado............................. 4.500,00
 
-\- Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens; prêmios, condecorações e medalhas.......... 4.000,00 ........... 8.500,00
+3.1.4.7 - Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens; prêmios, condecorações e medalhas.......... 4.000,00 ........... 8.500,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- MATERIAL PERMANENTE
+4.1.1.0 - MATERIAL PERMANENTE
 
 4.1.4.6 - Biblioteca, filmoteca e discotecas..................................... 1.000,00 ............1.000,00
 
@@ -85,44 +85,42 @@ TOTAL ..........................................................................
 
 **1.1 - ASSEMBLÉIA LEGISLATIVA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 03 – Subsídios ........................ 9.000,00 .............. 9.000,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de expediente.............. 12.000,00 ..............12.000,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.6 - Serviços de impressão e encadernação..................... 10.000,00
 
-\- Alimentação e hospedagem...................................... 3.000,00
+3.1.3.8 - Alimentação e hospedagem...................................... 3.000,00
 
 3.1.3.13 - Serviços de consultoria e assessoria adjudicados a terceiros... 2.000,00... 5.000,00
 
--ENCARGOS DIVERSOS
+3.1.4.0 -ENCARGOS DIVERSOS
 
 3.1.4.3 - Locação de veículos................................................ 1.500,00
 
-Seleção e aperfeiçoamento de pessoal..................... 1.500,00
+3.1.4.10- Seleção e aperfeiçoamento de pessoal..................... 1.500,00
 
-Diversos.................................................................. 1.500,00 .............. 4.500,00
+3.1.4.14- Diversos.................................................................. 1.500,00 .............. 4.500,00
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
-\- INVESTIMENTOS
+4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-Diversos.................................................................. 1.000,00 ............... 1.000,00
+4.1.4.21- Diversos.................................................................. 1.000,00 ............... 1.000,00
 
 TOTAL ................................................................................................41.500,00
-
-SEITE \\\*Arabisch 3

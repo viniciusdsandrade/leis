@@ -175,7 +175,7 @@ Conjunto Cateter Ureteral Duplo J
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-Arctic Sun Articgel Pads Neonatal (Almofadas Neonatais ArcticGel)
+Arctic Sun Articgel Pads Neonatal (Almofadas Neonatais ArcticGel™)
 
 25351.195688/2017-72 / 80689090154
 
@@ -289,7 +289,7 @@ Equipo de Infusão Gravitacional
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 DERMILON PLUS
 
@@ -1193,7 +1193,7 @@ CARBOSTENT EXPANSÍVEL POR BALÃO RADIX 2
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1564038254
 
-CRE8
+CRE8™
 
 25351.014422/2021-46 / 80102512927
 

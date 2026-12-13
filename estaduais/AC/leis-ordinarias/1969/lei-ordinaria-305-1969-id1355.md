@@ -143,7 +143,7 @@ TOTAL................................................ 34.816,60
 
 4.1.1.2 - Início de obras
 
-\- Construção de edifícios públicos
+4.1.1.5 - Construção de edifícios públicos
 
 12 - Para início da construção da Escola na colônia Fontenele de Castro, em Xapuri.. 2.500,00
 
@@ -380,5 +380,3 @@ b) Prosseguimento da construção de um galpão para a instalação do D.S.I ...
 ..... .......28.600,00 ....... 28.600,00
 
 TOTAL GERAL........................................................................................... 122.383,18
-
-SEITE \\\*Arabisch 8

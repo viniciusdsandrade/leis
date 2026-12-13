@@ -297,7 +297,7 @@ TOTAL 20.477,82
 
 3.1.3.1 - Passagens de funcionários a serviço da administração 3.000,00
 
-Comissões e corretagens 5.000,00
+3.1.3.12- Comissões e corretagens 5.000,00
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
@@ -315,9 +315,9 @@ TOTAL...........................................................................
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 08 - Porcentagem (quota-parte) 30.000,00
 
@@ -327,13 +327,13 @@ TOTAL...........................................................................
 
 18 - Diárias 3.000,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4\. 1.0.0 - INVESTIMENTOS
 
 4.1.2. 0 - EQUIPAMENTOS E INSTALAÇÕES
 
-\- Automóveis, auto-caminhões e outros veículos de tração mecânica.. 5.000,00 ....48.990,00
+4.1.2.1 - Automóveis, auto-caminhões e outros veículos de tração mecânica.. 5.000,00 ....48.990,00
 
 **6 - TESOURARIA GERAL**
 
@@ -341,9 +341,9 @@ TOTAL...........................................................................
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 10 - Adicional por tempo de serviço 120,00
 
@@ -361,9 +361,9 @@ TOTAL GERAL 109.543,82
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 6.000,00
 
@@ -371,9 +371,9 @@ TOTAL GERAL 109.543,82
 
 18 - Diárias 1.600,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transp. de funcionário a serviço da administração... 2.000,00 ... 10.800,00
+3.1.3.1 - Passagens e transp. de funcionário a serviço da administração... 2.000,00 ... 10.800,00
 
 TOTAL 10.800,00
 
@@ -383,9 +383,9 @@ TOTAL 10.800,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 06 - Retribuição de contratados sob o regime de locação de serviço 4.160,00
 
@@ -393,17 +393,17 @@ TOTAL 10.800,00
 
 13 - Gratificação pela prestação de serviço extraordinário 400,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de Expediente 600,00
 
-Gêneros alimentícios 2.000,00
+3.1.2.13- Gêneros alimentícios 2.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.04 -Despesas miúdas de pronto pagamento 400,00
 
-\- Máquinas para escritório 360,00
+4.1.3.9 - Máquinas para escritório 360,00
 
 4.1.3.14 - Mobiliário para escritório e museu 400,00 8.984,00
 
@@ -415,9 +415,9 @@ TOTAL 8.984,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 2.365,00
 
@@ -433,9 +433,9 @@ TOTAL 7.630,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 2.880,00
 
@@ -447,7 +447,7 @@ TOTAL 7.630,00
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
-\- INVESTIMENTOS
+4.1.0.0 - INVESTIMENTOS
 
 4.1.1.1 - OBRAS PÚBLICAS
 
@@ -457,13 +457,13 @@ TOTAL 7.630,00
 
 do Sul........................................ 6.000,00
 
-\- Prosseguimento e conclusão de obras
+4.1.1.3 - Prosseguimento e conclusão de obras
 
 1 - Ponte sobre o igarapé São Francisco (Aviário) e Redenção (Colônias São Francisco, Apolônio Sales e Banana Roxa) ..... 2.400,00
 
-\- EQUIPAMENTOS E INSTALAÇÕES
+4.1.2.0 - EQUIPAMENTOS E INSTALAÇÕES
 
-\- Máquinas motores e aparelhos
+4.1.2.1 - Máquinas motores e aparelhos
 
 05 - Equipamentos e instalação para montagem de indústria
 
@@ -481,9 +481,9 @@ TOTAL...........................................................................
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 2.200,00
 
@@ -491,15 +491,15 @@ TOTAL...........................................................................
 
 12 - Gratificação de função 2.400,00
 
-Drogas, produtos químicos e farmacêuticos 3.000,00
+3.1.2.10- Drogas, produtos químicos e farmacêuticos 3.000,00
 
-Forragens e outro alimentos para animais 3.000,00
+3.1.2.12- Forragens e outro alimentos para animais 3.000,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Desenvolvimento do apiário de Rio Branco (granja coronel Luiz Silvestre coelho)... 600,00
+3.1.4.1 - Desenvolvimento do apiário de Rio Branco (granja coronel Luiz Silvestre coelho)... 600,00
 
-Desenvolvimento da avicultura, idem, idem 1.200,00 15.620,00
+3.1.4.21- Desenvolvimento da avicultura, idem, idem 1.200,00 15.620,00
 
 TOTAL 15.620,00
 
@@ -509,9 +509,9 @@ TOTAL 15.620,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 1.680,00
 
@@ -529,9 +529,9 @@ TOTAL GERAL 70.442,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 04 - Representação 1.200,00 1.200,00
 
@@ -543,9 +543,9 @@ TOTAL 1.200,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salários de contratados sob o regime de Legislação Trabalhista 6.300,00
 
@@ -553,23 +553,23 @@ TOTAL 1.200,00
 
 18 - Diárias 4.000,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.11 - Reparos, adaptações e conservação de bens móveis 4.000,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.3 - Locação de veículos 1.000,00
 
-\- EQUIPAMENTOS E INSTALAÇÕES
+4.1.2.3 - EQUIPAMENTOS E INSTALAÇÕES
 
-\- Automóveis, auto-caminhões e outros veículos de tração mecânica.......6.000,00 21.684,00
+4.1.2.4 - Automóveis, auto-caminhões e outros veículos de tração mecânica.......6.000,00 21.684,00
 
 TOTAL 21.684,00
 
 **3 - CONSELHO PENITENCIÁRIO**
 
-\- MATERIAL PERMANENTE
+4.1.3.0 - MATERIAL PERMANENTE
 
 4.1.3.9 - Máquinas para escritório 350,00 350,00
 
@@ -581,9 +581,9 @@ TOTAL 350,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 2.880,00
 
@@ -599,13 +599,13 @@ TOTAL 5.830,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 2.880,00
 
-\- MATERIAL PERMANENTE
+4.1.3.0 - MATERIAL PERMANENTE
 
 4.1.3.9 - Máquinas para escritório 500,00 3.380,00
 
@@ -617,9 +617,9 @@ TOTAL 3.380,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão................... 2.880,00
 
@@ -631,19 +631,19 @@ TOTAL 3.380,00
 
 18 - Diárias 5.000,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.23- Material e acessórios para
 
 viaturas de passageiros e cargas 3.000,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.11- Reparos, conservação e adaptação de bens móveis 2.500,00
 
-\- MATERIAL PERMANENTE
+4.1.3.0 - MATERIAL PERMANENTE
 
-\- Aparelhos eletrodomésticos 1.200,00 88.800,00
+4.1.3.1 - Aparelhos eletrodomésticos 1.200,00 88.800,00
 
 TOTAL 88.800,00
 
@@ -653,19 +653,19 @@ TOTAL 88.800,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 384,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.13- Gêneros alimentícios 50.000,00
 
-\- Vestuários, uniformes e equipamentos 8.882,00
+3.1.2.21 - Vestuários, uniformes e equipamentos 8.882,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.13 - Salários de presos, educandos e internados 20.000,00 79.266,00
 
@@ -677,9 +677,9 @@ TOTAL 79.266,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salários de contratados sob o Regime de Legislação Trabalhista 17.400,00
 
@@ -697,15 +697,15 @@ TOTAL 26.457,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 384,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
-\- Peças e acessórios para viaturas 2.800,00 3.184,00
+3.1.2.1 - Peças e acessórios para viaturas 2.800,00 3.184,00
 
 TOTAL 3.184,00
 
@@ -715,9 +715,9 @@ TOTAL 3.184,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 384,00 384,00
 
@@ -731,9 +731,9 @@ TOTAL GERAL 230.535,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 04 - Representação 1.200,00
 
@@ -747,9 +747,9 @@ TOTAL 4.200,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 16 - Gratificações pela participação em órgãos de deliberação coletiva... 3.000,00 ... 3.000,00
 
@@ -761,9 +761,9 @@ TOTAL 3.000,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL 192,00
+3.1.1.1 - PESSOAL CIVIL 192,00
 
 12 - Gratificação de função
 
@@ -775,7 +775,7 @@ TOTAL 3.000,00
 
 3.1.2.3 - Material de expediente 2.350,00
 
-\- Material de limpeza, higiene e para toilette 950,00
+3.1.2.16 - Material de limpeza, higiene e para toilette 950,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
@@ -789,9 +789,9 @@ TOTAL 13.705,71
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob regime de Legislação Trabalhista 3.700,00
 
@@ -831,15 +831,15 @@ TOTAL 8.955,75
 
 3.1.2.3 - Artigos de expediente 2.914,00
 
-\- Material escolar didático 2.914,00
+3.1.2.15 - Material escolar didático 2.914,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIRO
 
 3.1.3.1 - Passagens e transporte de funcionários a serviço da administração 1.914,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
-\- Bolsa de estudo 585,00 101.322,00 TOTAL 101.322,00
+3.1.4.1 - Bolsa de estudo 585,00 101.322,00 TOTAL 101.322,00
 
 **4.2 - DIVISÃO DO ENSINO PRIMÁRIO**
 
@@ -861,9 +861,9 @@ TOTAL 8.955,75
 
 3.1.2.3 - Artigos de expediente
 
-\- Material para limpeza, higiene e para toilette 500,00
+3.1.2.16 - Material para limpeza, higiene e para toilette 500,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.01- Aluguel e arrendamento de imóveis 2.400,00 111.290,43
 
@@ -875,9 +875,9 @@ TOTAL 111.290,43
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob regime de Legislação Trabalhista 8.080,00
 
@@ -887,11 +887,11 @@ TOTAL 111.290,43
 
 (Pro. Labore) 3.557,11
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de expediente 2.000,00
 
-Material para limpeza, higiene e para toilette 300,00 15.937,11
+3.1.2.15- Material para limpeza, higiene e para toilette 300,00 15.937,11
 
 TOTAL 15.937,11
 
@@ -905,9 +905,9 @@ TOTAL GERAL 258.411,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 531,00
 
@@ -921,21 +921,21 @@ TOTAL 1.731,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 576,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de expediente 800,00
 
-Material para limpeza, higiene e toilette 800,00
+3.1.2.16- Material para limpeza, higiene e toilette 800,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionário a serviço da administração..... 2.000,00 ....4.176,00
+3.1.3.1 - Passagens e transporte de funcionário a serviço da administração..... 2.000,00 ....4.176,00
 
 TOTAL 4.176,00
 
@@ -945,9 +945,9 @@ TOTAL 4.176,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 06 - Retribuição de contratados sob regime de locação de serviço 150.926,03
 
@@ -955,23 +955,23 @@ TOTAL 4.176,00
 
 23 - Diversos 67.950,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de expedientes 1.500,00
 
-\- Material para uso médico, cirúrgico, odontológico em laboratório e
+3.1.2.7 - Material para uso médico, cirúrgico, odontológico em laboratório e
 
 enfermaria 20.000,00
 
-Drogas, produtos químicos e farmacêuticos 50.000,00
+3.1.2.10- Drogas, produtos químicos e farmacêuticos 50.000,00
 
-Gêneros alimentícios 40.000,00
+3.1.2.13- Gêneros alimentícios 40.000,00
 
-SERVIÇOS DE TERCEIROS
+3.1.2.14- SERVIÇOS DE TERCEIROS
 
-Passagens e transporte de funcionários a serviço da administrração 6.000,00
+3.1.2.15- Passagens e transporte de funcionários a serviço da administrração 6.000,00
 
-Reparos, adaptações e conservação de bens móveis de bens móveis 20.000,00
+3.1.3.11- Reparos, adaptações e conservação de bens móveis de bens móveis 20.000,00
 
 3.1.3.15 - Diversos 27.400,00 388.496,03
 
@@ -983,21 +983,21 @@ TOTAL 388.496,03
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 11 - Diferença de vencimentos 6.163,20
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
-\- Gêneros alimentícios 75.307,52
+3.1.2.1 - Gêneros alimentícios 75.307,52
 
-\- SERVIÇOS DE TERCEIROS
+3.1.2.2 - SERVIÇOS DE TERCEIROS
 
 3.1.3.1 – Acondicionamento de encomendas e cargas 400,00
 
-Salários de presos, educandoe internados 5.400,00 87.270,72
+3.1.4.13- Salários de presos, educandoe internados 5.400,00 87.270,72
 
 TOTAL 87.270,72
 
@@ -1007,9 +1007,9 @@ TOTAL 87.270,72
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 2.880,00
 
@@ -1017,13 +1017,13 @@ TOTAL 87.270,72
 
 18 - Diárias 2.000,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
-\- Artigos de expediente 1.000,00
+3.1.2.1 - Artigos de expediente 1.000,00
 
 3.1.4.0 - ENCARGOS DIVERSOS
 
-Assistência Social 8.000,00
+3.1.3.14- Assistência Social 8.000,00
 
 4.1.3.6 - Bibliotecas, filmotecas e discotecas 2.778,00
 
@@ -1031,9 +1031,9 @@ Assistência Social 8.000,00
 
 3.1.3.10 - Máquinas Cinematográficas e de projeção 3.345,40
 
-Mobiliário para lavandaria, copa, cozinha, sala e dormitório 5.500,00
+4.1.3.13- Mobiliário para lavandaria, copa, cozinha, sala e dormitório 5.500,00
 
-Mobiliário para escritório, biblioteca e museu 2.000,00 27.535,40
+4.1.3.14- Mobiliário para escritório, biblioteca e museu 2.000,00 27.535,40
 
 TOTAL 27.535,40
 
@@ -1045,9 +1045,9 @@ TOTAL GERAL 509.209,15
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 3.600,00
 
@@ -1061,9 +1061,9 @@ TOTAL 4.800,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 1.380,00
 
@@ -1081,9 +1081,9 @@ TOTAL 47.872,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 1.380,00
 
@@ -1097,9 +1097,9 @@ TOTAL 47.872,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 576,00
 
@@ -1115,9 +1115,9 @@ TOTAL 7.576,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 340,00 340,00
 
@@ -1129,9 +1129,9 @@ TOTAL 340,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função 230,00
 
@@ -1145,11 +1145,11 @@ TOTAL 340,00
 
 TOTAL 9.906,00
 
-\- EQUIPAMENTOS E INSTALAÇÕES
+4.1.2.0 - EQUIPAMENTOS E INSTALAÇÕES
 
-\- Máquinas e motores 20.000,00
+4.1.2.1 - Máquinas e motores 20.000,00
 
-\- Automóveis, autocaminhões e outros veículos 25.000,00 45.000,00
+4.1.2.2 - Automóveis, autocaminhões e outros veículos 25.000,00 45.000,00
 
 TOTAL 45.000,00
 
@@ -1161,9 +1161,9 @@ TOTAL GERAL 118.474,00
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 03 - Subsídios 3.000,00
 
@@ -1175,9 +1175,9 @@ TOTAL GERAL 118.474,00
 
 TOTAL 10.900,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da administração ... 1.000,00... 1.000,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da administração ... 1.000,00... 1.000,00
 
 TOTAL 1.000,00
 
@@ -1255,13 +1255,13 @@ TOTAL GERAL 105.640,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Serv. de impressão e encadernação 2.000,00
+3.1.3.6 - Serv. de impressão e encadernação 2.000,00
 
 3.1.3.8 - Alimentação e hospedagem 2.000,00 5.000,00
 
 **DEPARTAMENTO DE JUSTIÇA E INTERIOR**
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.8 - Alimentação e hospedagem 1.000,00 1.000,00
 
@@ -1299,7 +1299,7 @@ TOTAL PARCIAL 6.000,00
 
 e saúde 4.053,60
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.6 - Serv. de impressão e encadernação 1.500,00 43.701,60
 
@@ -1323,21 +1323,21 @@ TOTAL PARCIAL 43.701,60
 
 e saúde 727,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.2 - Artigos para copa e cozinha 48,00
 
-Material para limpeza, higiene e para toilette 332,00
+3.1.2.16- Material para limpeza, higiene e para toilette 332,00
 
-\- Filmes e chapas para fotografia e radiografias 1.500,00
+3.1.2.18 - Filmes e chapas para fotografia e radiografias 1.500,00
 
-Drogas e revelação de filmes 400,00
+3.1.2.19- Drogas e revelação de filmes 400,00
 
-ENCARGOS DIVERSOS
+3.1.2.20- ENCARGOS DIVERSOS
 
 3.1.4.3 - Locação de veículos 600,00
 
-\- Despesas miúdas de pronto pagamento 348,00
+3.1.4.4 - Despesas miúdas de pronto pagamento 348,00
 
 3.1.4.8 - Serviços educativos e culturais 1.000,00
 
@@ -1372,5 +1372,3 @@ TOTAL 1.000,00
 TOTAL PARCIAL 1.000,00
 
 TOTAL GERAL 71.162,60
-
-SEITE \\\*Arabisch 25

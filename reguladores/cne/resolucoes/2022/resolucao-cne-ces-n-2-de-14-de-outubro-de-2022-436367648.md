@@ -67,7 +67,7 @@ II - Apoio matricial e institucional.
 
 I - Análise de situações dadas;
 
-II - Prevenção e controle de condicionantes e determinantes dos estados de saúde- doença-agravos, riscos, vulnerabilidades e danos à saúde das populações;
+II - Prevenção e controle de condicionantes e determinantes dos estados de saúde-doença-agravos, riscos, vulnerabilidades e danos à saúde das populações;
 
 III - Monitoramento da situação de saúde, mediante sistemas de informação e sistemas de vigilância epidemiológica, sanitária, em saúde do trabalhador e em saúde ambiental; e
 

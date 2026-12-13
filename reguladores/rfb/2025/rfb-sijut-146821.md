@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146821
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146821/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146821"
-sha256_texto: "06ef5d54f0583b80bfce87c2233b08edaff048c2cd229359508928c83d3dd54d"
+sha256_texto: "0a1e143959500a42eef7f6e0e9d38373640e74ef10d7780ff86e6ec966f4a3af"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98254, de 10 de setembro de 2025
@@ -41,7 +41,7 @@ solução injetável embalada em frascos de 5 ml, 10 ml, 15 ml, 20 ml, 50 ml ou 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial
 
 FUNDAMENTOS
 

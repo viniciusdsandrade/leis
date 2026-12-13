@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1292 , DE 29 DE DEZEMBRO DE 2003. Cria o Tabelionato de Protesto de Títulos, o Ofício de Registro de Imóveis e o Ofício de Registro de Tí- tulos e Documentos e Civis das Pessoas Jurídicas nas Comarcas de Buritis e São Miguel do Guaporé.
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1292 , DE 29 DE DEZEMBRO DE 2003. Cria o Tabelionato de Protesto de Títulos, o Ofício de Registro de Imóveis e o Ofício de Registro de Títulos e Documentos e Civis das Pessoas Jurídicas nas Comarcas de Buritis e São Miguel do Guaporé.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Ficam criadas, na sede da Comarca de Buritis e São Miguel do Guaporé, as seguintes ser- ventias extrajudiciais: Tabelionato de Protesto de Títulos; Ofício de Registro de Imóveis e Ofício de Re- gistros de Títulos e Documentos e Civis das Pessoas Jurídicas.
+**Art. 1°** Ficam criadas, na sede da Comarca de Buritis e São Miguel do Guaporé, as seguintes serventias extrajudiciais: Tabelionato de Protesto de Títulos; Ofício de Registro de Imóveis e Ofício de Registros de Títulos e Documentos e Civis das Pessoas Jurídicas.
 
 **Art. 2°** As instalações e os provimentos das serventias ora criadas serão realizados na forma da legislação vigente.
 

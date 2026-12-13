@@ -24,7 +24,7 @@ Institui a Câmara Técnica de Unidades de Conservação e demais Áreas Protegi
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria no 499, de 18 de dezembro de 2002224, resolve:
 
-Art 1o Instituir a Câmara Técnica de Unidades de Conservação e demais Áreas Prote- gidas, com a finalidade de:
+Art 1o Instituir a Câmara Técnica de Unidades de Conservação e demais Áreas Protegidas, com a finalidade de:
 
 I - propor normas visando a efetiva implementação do Sistema Nacional de Unidade de Conservação da Natureza-SNUC; e
 
@@ -34,7 +34,7 @@ II - acompanhar a implementação do SNUC, por meio da análise de documentos a 
 
 b) Estado do Rio de Janeiro; III - Governos Municipais: a) Municípios da Região Nordeste;
 
-IV - Setor Empresarial: a) Confederação Nacional da Agricultura-CNA; V - Entidades da Sociedade Civil: a) Entidades Ambientalistas da Região Sudeste: 1 - Assembléia Permanen- te de Entidades em Defesa do Meio Ambiente-APEDEMA - Estado do Rio de Janeiro; b) Associação Civil indicada pelo Presidente da República: 1 - Associação de Defesa do Meio Ambiente-ADEMA - Estado de São Paulo. (revogado pela Resolução n° 360/05 e 376/06)
+IV - Setor Empresarial: a) Confederação Nacional da Agricultura-CNA; V - Entidades da Sociedade Civil: a) Entidades Ambientalistas da Região Sudeste: 1 - Assembléia Permanente de Entidades em Defesa do Meio Ambiente-APEDEMA - Estado do Rio de Janeiro; b) Associação Civil indicada pelo Presidente da República: 1 - Associação de Defesa do Meio Ambiente-ADEMA - Estado de São Paulo. (revogado pela Resolução n° 360/05 e 376/06)
 
 **Art. 3o** A Câmara Técnica de Unidades de Conservação e demais Áreas Protegidas será permanente.
 

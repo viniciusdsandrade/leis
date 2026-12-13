@@ -25,11 +25,11 @@ Dispõe sobre os vencimentos dos mem bros do Ministério Público e dá outras p
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O valor dos vencimentos dos membros do Minis- tério Público passa a ser o constante do Anexo a esta Lei, em obser- vância ao que dispõem o Art. 135 da Constituição Federal e Art. 24 das suas Disposições Transitórias .
+Art. lQ - O valor dos vencimentos dos membros do Ministério Público passa a ser o constante do Anexo a esta Lei, em observância ao que dispõem o Art. 135 da Constituição Federal e Art. 24 das suas Disposições Transitórias .
 
 **Parágrafo único** - A representação mensal a que fazem jus os membros do Ministério Público equivalerá a 2,0 (dois inteiros) do valor do respectivo vencimento.
 
-Art. 2Q - As vantagens a que se refere esta Lei são ex- tensivas aos inativos e pensionistas da carreira.
+Art. 2Q - As vantagens a que se refere esta Lei são extensivas aos inativos e pensionistas da carreira.
 
 Art. 3Q - Os vencimentos dos membros do Ministério PÚ- blico serão automaticame nte reajustados, na mesma data adotada para os servidores Públicos do Estado, mediante a aplicação de !ndice único para todas as categorias da carreira, observado o limite previsto no
 
@@ -37,7 +37,7 @@ Art. 93, V, da Constituição da República.
 
 Art. 4Q - As despesas decorrentes da aplicação desta
 
-Lei correrão a conta das dotações orçamentária s próprias consignadas no Orçamento do Estado ao Ministério Público, suplementada s, se neces- sário, nos termos da Legislação em vigor.
+Lei correrão a conta das dotações orçamentária s próprias consignadas no Orçamento do Estado ao Ministério Público, suplementada s, se necessário, nos termos da Legislação em vigor.
 
 fD l'J C JI ,... .'°).• " ~ 1l!I. OllllJJll. . D \T ll 1~m O d ' O~\_\_\_\_\_ / 'l.t'dL . CA31N.·
 
@@ -49,7 +49,7 @@ Art. SQ - Esta Lei entra em vigor na data de sua publicaçã o, produzindo seus 
 
 Art. 6Q - Revogam-s e as disposiçõ es em centrá- rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de junlio de 1989; lOlQ da Proclamaç ão da Re- pública.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de junlio de 1989; lOlQ da Proclamaç ão da República.
 
 \_Ç~(fLy1~ TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

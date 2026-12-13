@@ -209,7 +209,7 @@ II – a relação de passeriformes atualizada, expedida pelo sistema de gestão
 
 XXIII – o caput do art. 34 e seu parágrafo único:
 
-“Art. 34. É facultado aos Criadores de Passeriformes Nativos organizarem-se em federação, liga, associações ou clubes ornitófilos, os quais poderão representá- los por meio de procuração com reconhecimento de firma para qualquer assunto tratado nesta Lei, outorgando o poder de representação à pessoa física ou jurídica de seu interesse.
+“Art. 34. É facultado aos Criadores de Passeriformes Nativos organizarem-se em federação, liga, associações ou clubes ornitófilos, os quais poderão representá-los por meio de procuração com reconhecimento de firma para qualquer assunto tratado nesta Lei, outorgando o poder de representação à pessoa física ou jurídica de seu interesse.
 
 **Parágrafo único.** Será admitida a constituição e cadastramento de uma única federação no Estado para representar os Criadores de Passeriformes Nativos.” (NR)
 

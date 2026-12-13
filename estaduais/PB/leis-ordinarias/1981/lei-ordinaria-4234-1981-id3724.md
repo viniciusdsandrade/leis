@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 a) Ao Norte, com o rio Paraíba e o município de Mogeiro;
 
-b) Ao Sul com a Serra do Bode, Serra do Baixio e Serra do Ser- rote Vermelho;
+b) Ao Sul com a Serra do Bode, Serra do Baixio e Serra do Serrote Vermelho;
 
 c) A Leste partindo da Baixa do Zé Maria e o Município sede;
 
 d) A Oeste com o riacho Gerimum e o Município de Natuba.
 
-**Art. 3°** - Fica o Poder Executivo autorizado a criar no mencio- nado Distrito uma Sub-Delegacia de Polícia e um Cartório de Registro de Nascimento e Obito de Pessoas Naturais.
+**Art. 3°** - Fica o Poder Executivo autorizado a criar no mencionado Distrito uma Sub-Delegacia de Polícia e um Cartório de Registro de Nascimento e Obito de Pessoas Naturais.
 
 Art.4°- Esta Lei entrará em vigor na data de sua publicação, re vogadas as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1981; 93° da Proclamação da República. ja ( Tarcisio de Miranda Burity ) - GOVERNADOR SECRETARIO DO INTERIOR E JUSTIÇA
 

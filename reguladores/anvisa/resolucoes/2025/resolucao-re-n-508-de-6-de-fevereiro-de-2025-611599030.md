@@ -98,7 +98,7 @@ PROTETOR SOLAR FPS 60 RED APPLE
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PROSUMMER FPS30
 

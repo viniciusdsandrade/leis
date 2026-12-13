@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/29006/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/29006/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "29006"
-sha256_texto: "b4a5357db0ff04a312c0193cf549f9427faf285a917cfebc4ade3f1080f77eb1"
+sha256_texto: "490454d9223ef9979af3704bc0e34e218edbfca6183c3e425f6cdba14282f7b3"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 634, de 19 de maio de 1997
@@ -29,6 +29,6 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, tendo em vista o
 
 **Art. 3º** O prazo de permissão será de dez anos.
 
-**Art. 4º** Esta Portaria entra em vigor na data de sua publi- cação.
+**Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 
 EVERARDO MACIEL

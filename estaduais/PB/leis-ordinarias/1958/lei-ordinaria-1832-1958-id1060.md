@@ -21,9 +21,9 @@ LEI N° 1 832, DE 18 DE AGOSTO DE 1958. Eleva padrão de vencimen to.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei;
 
-Art. 1e - É classificado no padrão "pr o vencimen to do cargo de Diretor da Divisão Administrativa, lotado no De- partamento de Saúde, da Secretaria de Saúde e Assistência Soci- al.
+Art. 1e - É classificado no padrão "pr o vencimen to do cargo de Diretor da Divisão Administrativa, lotado no Departamento de Saúde, da Secretaria de Saúde e Assistência Social.
 
-**Art. 28** - A fin de ocorrer à despesa resultante da execução desta Lei, no corrente exercício, fica o Governador do Estado autorizado a abrir o crédito necessário, até a importân- cia de $ 14.000,00 (quatorze mil cruzeiros).
+**Art. 28** - A fin de ocorrer à despesa resultante da execução desta Lei, no corrente exercício, fica o Governador do Estado autorizado a abrir o crédito necessário, até a importância de $ 14.000,00 (quatorze mil cruzeiros).
 
 **Art. 39** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legialativa do Estado da Parai ba, 18 de agosto de 1958. PRESIDENTE Frascin drande bar tortil 1° SECRETÁRIO 2g SECRETÁRIO
 

@@ -21,17 +21,17 @@ LEI N.° 3.488 , de 24 de agosto de 19 67 Regulamenta o uso de veículos oficiai
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os veículos oficiais do Estado fican classifi- cados nas categorias seguintes:
+**Art. 19** - Os veículos oficiais do Estado fican classificados nas categorias seguintes:
 
 a) - automóveis de representação - destinados ao uso das autoridades relacionadas no art. 20 desta lei;
 
-b) - veiculos de serviço - destinados ao uso de reparti- ção pública, inclusive de autarquias;
+b) - veiculos de serviço - destinados ao uso de repartição pública, inclusive de autarquias;
 
 c) - veiculos de transporte - destinados ao transporte de cargas e ao transporte coletivo de funcionários em serviço;
 
 a) - viaturas policiais - destinados ao serviço de ordem publica.
 
-**Art. 20** - Usarão automóveis de representação, o Coverna- dor, os Secretários de Estado e os Chefes das Casas Civil e Militar.
+**Art. 20** - Usarão automóveis de representação, o Covernador, os Secretários de Estado e os Chefes das Casas Civil e Militar.
 
 **Art. 39** - Os veículos de serviço, os de transporte e as viaturas policiais só poderão ser utilizadas na execução de tarefas estritamente inerentes ao serviço público.
 
@@ -39,7 +39,7 @@ a) - viaturas policiais - destinados ao serviço de ordem publica.
 
 D: IBLICADO NO D. OFICIAL Em 2 ·TA BATA 10 67 Rep Em 31867
 
-- 2 - to a casas de diversões, rercados, feiras públicas ou estabelecimentos comerciais ou em passeios aos domingos e feriados, sem ordem especial, de serviço, serão no- tificados e o número da respectiva placa comunicado à Chefia da Casa Militar.
+- 2 - to a casas de diversões, rercados, feiras públicas ou estabelecimentos comerciais ou em passeios aos domingos e feriados, sem ordem especial, de serviço, serão notificados e o número da respectiva placa comunicado à Chefia da Casa Militar.
 
 **Art. 40** - f proibido o uso de placas oficiais em veículos particulares mesmo que estejam em serviço publico, e o de placas particulares em veículos oficiais, ben como o uso de viaturas sem o devido emplacamento.
 
@@ -55,7 +55,7 @@ parágrafo único - Excetuam-se da presente proibição os ve ículos utilizados
 
 **Art. 70** - Será estabelecido pelos órgãos competentes un plano de uniformização da côr de todos os veículos oficiais.
 
-Art. 8ọ - Compete à Chefia da Casa Militar, com a colabo- ração da Delegacia Especial de Trânsito e do SIMAVE, a execução e fiscalização da presente lei.
+Art. 8ọ - Compete à Chefia da Casa Militar, com a colaboração da Delegacia Especial de Trânsito e do SIMAVE, a execução e fiscalização da presente lei.
 
 - 3 -
 

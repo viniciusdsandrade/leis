@@ -17,7 +17,7 @@ baixado_em: 2026-10-20
 
 DELIBERAÇÃO CFC Nº 6, de 21 de fevereiro de 2022
 
-O Plenário do CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO, no uso de suas atribuições legais e regimentais, fundamentadas pelo item VIII do artigo 15º, do seu Regimento Interno, delibera:
+O Plenário do CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO, no uso de suas atribuições legais e regimentais, fundamentadas pelo item “VIII” do artigo “15º”, do seu Regimento Interno, delibera:
 
 Aprovação das Demonstrações Contábeis Anuais e Prestação de Contas do Exercício de 2021 do Conselho Regional de Contabilidade em Pernambuco, conforme Processo nº 001/2022 e Parecer da Câmara de Controle Interno nº 01/2022, que opinou pela regularidade das contas. As Demonstrações Contábeis anuais e o processo de prestação de contas do CRCPE estão disponíveis para consulta no portal da transparência, por meio do endereço eletrônico www.crcpe.org.br.
 

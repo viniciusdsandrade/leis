@@ -35,7 +35,7 @@ Parágrafo Único. A GAJ, na forma definida neste artigo, será implantada autom
 
 **Art. 4°** As despesas decorrentes da execução da presente Lei correrão à custa do orçamento do Poder Judiciário .
 
-**Art. 5°** Revogam- se as disposições em contrário.
+**Art. 5°** Revogam-se as disposições em contrário.
 
 **Art. 60** Esta Lei entra em vigor na data da sua publicação
 

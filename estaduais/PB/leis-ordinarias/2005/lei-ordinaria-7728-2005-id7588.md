@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 327.902,26m (trezentos e vinte e sete mil novecentos e dois vírgula vinte e seis metros quadrados) e um perímetro de 7.686,20m (sete mil seiscentos e oitenta e seis vírgula vinte metros).
 
-**Art. 2º** A área de que trata o artigo precedente limita- se, ao norte, com herdeiros de Inácio Marinho da Silva; ao sul, com herdeiros de Antônio Hemiliano e herdeiros de Joana Hemiliano; a oeste, com a antiga Mata de Burro; a leste, com herdeiros de Antônio Hemiliano.
+**Art. 2º** A área de que trata o artigo precedente limita-se, ao norte, com herdeiros de Inácio Marinho da Silva; ao sul, com herdeiros de Antônio Hemiliano e herdeiros de Joana Hemiliano; a oeste, com a antiga Mata de Burro; a leste, com herdeiros de Antônio Hemiliano.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

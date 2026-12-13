@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151716
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151716/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151716"
-sha256_texto: "060fe468746c834bdb03544018e3d93a4c3d18900dbb127c945cab6f7c372ce2"
+sha256_texto: "9d3387c1088d03dcc94463729d44126493f43338cb9bf69f58ace2e9ffea1c45"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -153,7 +153,7 @@ Ex 01 - Amplificadores seriais digitais para distribuição de sinais de vídeo,
 
 19. A Regra Geral Complementar da Tipi (RGC/Tipi) 1, determina que:
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo- se que apenas são comparáveis “Ex” de um mesmo código.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo-se que apenas são comparáveis “Ex” de um mesmo código.
 
 20. O terminal eletrônico em análise não se enquadra no citado “Ex” 01 da Tipi.
 

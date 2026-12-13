@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145551
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145551/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145551"
-sha256_texto: "6e1962e2402e5b61648d629c9815924987a27e2e23d0884c765bf686aeab2f1a"
+sha256_texto: "9465d10a3af3dd5160e207f26912b4250cad012e28639abd8e56e23f7c247cc5"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98173, de 10 de julho de 2025
@@ -68,7 +68,7 @@ mais pesados (como as calcadeiras), desde que não percam sua característica de
 
 exemplo as máquinas para esmerilar pisos de concreto (betão), mármore, madeira, etc. (sublinhamos)
 
-10. Das Notas Explicativas apresentadas acima, com ênfase nos termos grifados, conclui- se que nos termos da Nomenclatura Comum do Mercosul (NCM), para efeitos de classificação fiscal de mercadorias, ferramentas de uso manual são aquelas operadas manualmente durante sua utilização, mesmo que sejam temporariamente fixadas a um suporte.
+10. Das Notas Explicativas apresentadas acima, com ênfase nos termos grifados, conclui-se que nos termos da Nomenclatura Comum do Mercosul (NCM), para efeitos de classificação fiscal de mercadorias, ferramentas de uso manual são aquelas operadas manualmente durante sua utilização, mesmo que sejam temporariamente fixadas a um suporte.
 
 11. Este não é o caso da mercadoria em análise, que apesar de ser provida de uma base magnética para fixação no objeto a ser trabalhado, independe da intervenção manual durante sua operação.
 

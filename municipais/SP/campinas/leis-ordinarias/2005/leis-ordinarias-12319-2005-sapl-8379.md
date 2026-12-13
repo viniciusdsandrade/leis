@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8379"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8379/8379_texto_integral.pdf"
 sha256_fonte: "ff5209ce98905f74580162c470eecdbd0910c8149f3ebb7110c5c7fddda6e6d8"
-sha256_texto: "0968ed3443689345c5e0eed50d31ea8e916f05fbb8cce1f24550d4cd3b19c1b2"
+sha256_texto: "7fdcbd9f5c22ea00eeca199e69f7c178d89177620295045363565fc5b28e030c"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.319 DE 15 DE JULHO DE 2005 DENOMINA PRAÇA RONALDO DIAS GOMES UMA PR
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada PRAÇA RONALDO DIAS GOMES o canteiro central urbanizado situado entre as Ruas Manoel Militão de Mello e Rua Jorge de Campos Leite, no arruamento e loteamento Jd. Das Bandeiras.
+**Art. 1º** - Fica denominada PRAÇA RONALDO DIAS GOMES o canteiro central urbanizado situado entre as Ruas Manoel Militão de Mello e Rua Jorge de Campos Leite, no arruamento e loteamento Jd. Das Bandeiras.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 15 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS PREFEITO MUNICIPAL Autoria: Vereador Dário Saadi Prot. 05/08/01109
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 15 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS PREFEITO MUNICIPAL Autoria: Vereador Dário Saadi Prot. 05/08/01109

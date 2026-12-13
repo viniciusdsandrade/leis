@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saovicente.sp.leg.br/norma/8734"
 fonte_texto: "https://sapl.saovicente.sp.leg.br/media/sapl/public/normajuridica/1998/8734/emenda_lom_no_39.pdf"
 sha256_fonte: "7914341bc8d8f492239aa49e305ca96521393b0e721fe2bcb11580bccac24855"
-sha256_texto: "0ad48b4ab9cefbe3d704e2a715258be4f3bc241a7159973cd2f371481c502e95"
+sha256_texto: "5c088b9cf85df54c52b3ad168898dbcd7cdddc60b9b1c8f2b7f88e4c16d5b4aa"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,13 +21,13 @@ baixado_em: "2026-10-15"
 
 Câmara Municipal de Tão Vicente Cidade Monumento da História Pátria Cellula Mater da Nacionalidade
 
-A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUI- ÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
+A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
 
 EMENDA N.° 39 À LEI ORGÂNICA Altera redação do inciso IX do artigo 9.° da Lel Orgânica do Município que trata da criação, organização e supressão de distritos. Autoria: Vereador José Aparecido Dédinho
 
 **Art. 1.°** - Passa a ter a seguinte redação o inciso IX do art. 9.° da Lei Orgânica do Município: "Art. 9.° - ...
 
-IX - dispor sobre a criação, organização e supressão de distritos, garantida a participação popular na forma definida em lei com- plementar."
+IX - dispor sobre a criação, organização e supressão de distritos, garantida a participação popular na forma definida em lei complementar."
 
 **Art. 2.°** - Esta Emenda entra em vigor na data de sua publicação. SALA AGENOR LAPENNA, em 22 de maio de 1998. CARLOS SANTIAGO Presidente 7970..1 ALTAIR DI MARCO RICARDO VERON 2° Secretário ° Secretário Proc. n.° 59/98 mm "Primeira Câmara das Américas"
 

@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N. 1.029, DE 16 DE JULHO DE 2019. Dispõe sobre a revisão gera
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°.** Ficam reajustados em 3,75% (três vírgula setenta e cinco por cento) os vencimentos dos servidores efetivos e comissionados do Ministério Público do Estado de Rondônia, a contar da data- base janeiro de 2019, ficando alterados o Anexo I da Lei Complementar n° 790, de 28 de agosto de 2014, e os Anexos III e IV da Lei Complementar n° 303, de 26 de julho de 2004, conforme os Anexos I, II e III, respectivamente, da presente Lei Complementar.
+**Art. 1°.** Ficam reajustados em 3,75% (três vírgula setenta e cinco por cento) os vencimentos dos servidores efetivos e comissionados do Ministério Público do Estado de Rondônia, a contar da data-base janeiro de 2019, ficando alterados o Anexo I da Lei Complementar n° 790, de 28 de agosto de 2014, e os Anexos III e IV da Lei Complementar n° 303, de 26 de julho de 2004, conforme os Anexos I, II e III, respectivamente, da presente Lei Complementar.
 
 **Art. 2º.** As despesas resultantes da execução desta Lei Complementar correrão à conta das dotações orçamentárias consignadas ao Ministério Público Estadual, suplementadas, se necessário.
 

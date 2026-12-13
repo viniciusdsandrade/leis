@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15444",
+  "data": "2014-01-10",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.444, de 10 de janeiro de 2014",
+  "slug": "decretos-15444-2014",
+  "arquivo_sil": "dec15444.doc",
+  "ementa_sil": "Divulga os componentes das despesas aprovadas para o exercício de 2014.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15444/2014",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764335bcfe01438b35c94a019c",
+  "sil_id_doc_da_norma": "2c907f764335bcfe01438b35c94a019c",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2014/decretos-15444-2014.md",
+  "sha256": "7db507d7bebac4f2e59254937bc86734abce6cc33015430448537cb5039a31f3",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15444-2014.doc",
+  "sha256_fonte": "42a674ed6f5c9888a13d9c31d3a891a15c25783cded0e54cd04bddf63bc9bcd6",
+  "sha256_corpo": "73c0d1dac2c4f806b1ba17aa32c7a812967229d4103f8b037c7054a7217bf0fd",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T00:27:03.064409",
+  "anexos": [
+    {
+      "nome": "Anexo Único.pdf",
+      "sil_id_doc_da_norma": "2c907f764335bcfe01438b3308ea019a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764335bcfe01438b3308ea019a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/anexo-unico.pdf",
+      "sha256_fonte": "a535fd1c3bc0470ceabf6a95c3b3773502bb70870e160ee91285ec5078d1bf3f",
+      "bytes": 1471371
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

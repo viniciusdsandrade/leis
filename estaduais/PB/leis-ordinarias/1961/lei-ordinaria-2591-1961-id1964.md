@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.591 dz 8 de de 19 61 Novembro Autoriza o Poder Ixecuti vo a construir um Pôsto de HI giene em São José da Lagoa Ta pada.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Poder Executivo autorizado a construir um prédio destinado à instalação do Pôsto de Higiene da cidade de São José da Iagoa Tapada.
 

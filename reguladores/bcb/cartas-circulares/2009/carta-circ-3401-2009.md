@@ -22,7 +22,7 @@ CARTA-CIRCULAR N. 003401
 
 Divulga procedimentos atinentes ao monitoramento do Sistema de Transferência de Reservas - STR.
 
-Tendo em vista o disposto no art. 4º da Circular nº 3.100, de 28 de março de 2002, e no respectivo regulamento anexo, com as alterações introduzidas pela Circular nº 3.439, de 2 de março de 2009, esclarecemos que o monitoramento do Sistema de Transferência de Reservas - STR será realizado pela Gerência de Monitoramento do De- partamento de Operações Bancárias e de Sistema de Pagamentos - Deban, na sede e nas suas Gerências-Técnicas regionais.
+Tendo em vista o disposto no art. 4º da Circular nº 3.100, de 28 de março de 2002, e no respectivo regulamento anexo, com as alterações introduzidas pela Circular nº 3.439, de 2 de março de 2009, esclarecemos que o monitoramento do Sistema de Transferência de Reservas - STR será realizado pela Gerência de Monitoramento do Departamento de Operações Bancárias e de Sistema de Pagamentos - Deban, na sede e nas suas Gerências-Técnicas regionais.
 
 2. Os participantes deverão manter cadastro atualizado, na forma definida pelo Deban, de, no mínimo, dois monitores, os quais deverão estar prontamente disponíveis para contato, diariamente, a partir de trinta minutos antes do horário de abertura e até trinta minutos após o horário de fechamento do STR.
 
@@ -38,7 +38,7 @@ I - ocorrências que, direta ou indiretamente, afetem sua capacidade financeira 
 
 II - suas atividades operacionais ou relacionadas ao seu fluxo de caixa intradia, sempre que solicitado;
 
-III - ocorrências que afetem ou ameacem a conclusão tem- pestiva do ciclo de liquidação de câmaras ou de prestadores deser- viços de compensação e de liquidação; e
+III - ocorrências que afetem ou ameacem a conclusão tempestiva do ciclo de liquidação de câmaras ou de prestadores deserviços de compensação e de liquidação; e
 
 IV - qualquer fato relevante que potencialmente possa interferir no normal funcionamento do SPB.
 

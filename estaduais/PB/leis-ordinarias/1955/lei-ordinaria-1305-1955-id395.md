@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LE N1.705, de 4 de novenbro de 1955 Abre nola Secretaria de Educa ção e Saído o crédito ernecial" de 60.000,00, destindo a afonder des nualicacno de biografia pesas com a de D. Adouto Aurélio de Miranda Hen- riques.
+GOVÊRNO DA PARAIBA LE N1.705, de 4 de novenbro de 1955 Abre nola Secretaria de Educa ção e Saído o crédito ernecial" de 60.000,00, destindo a afonder des nualicacno de biografia pesas com a de D. Adouto Aurélio de Miranda Henriques.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Lecislativo decreta e er se ciono a seminte Lei:
 

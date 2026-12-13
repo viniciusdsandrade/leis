@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "832"
 data: 2018-10-11
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA AGÊNCIA DE DESENVOLVIMENTO SUSTENTÁVEL DO AMAZONAS &#8211; ADS."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA AGÊNCIA DE DESENVOLVIMENTO SUSTENTÁVEL DO AMAZONAS – ADS."
 publicacao: "e-DOALEAM N. 1.199"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/10193"

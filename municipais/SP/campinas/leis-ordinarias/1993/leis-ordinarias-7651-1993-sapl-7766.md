@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7766"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7766/7766_texto_integral.pdf"
 sha256_fonte: "2b2462b7e6feea49c1ba526949d9565d78f8c0470dc19e3cb111cdec559f03c0"
-sha256_texto: "ccee6cd9ea1772e0e36f7e5e51dccafa5de9cdf14f555e698bbf55e139f058f2"
+sha256_texto: "6814e9d7e046108e06ade3d2ef179f63f9c19101a5bd9c48f24e48c7671b9ddc"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA A FUNDAÇÃO DR. MANOEL RIOS MURARO DE ENS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública a Fundação Dr. Manoel Rios Muraro de Ensino e Pesquisa.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública a Fundação Dr. Manoel Rios Muraro de Ensino e Pesquisa.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 14 de outubro de 1993
 

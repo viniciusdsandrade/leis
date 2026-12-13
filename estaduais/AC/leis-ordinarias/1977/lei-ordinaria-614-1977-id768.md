@@ -31,7 +31,7 @@ baixado_em: 2026-10-13
 
 | **Denominação das Gratificações e Indenizações** | **Definição** | **Bases de Concessão e Valores** |
 | --- | --- | --- |
-| VII - Gratificação de Função Es- pecializada | Devida aos servidores das Categorias Funcionais de Médico e Dentista que não possuam outra atividade remunerada pelos cofres públicos, inclusive instituições previdenciárias, com dedicação exclusiva ao Estado e exercício em unidade de assistência médico-hospitalar ou de cargo em Comissão da Secretaria de Saúde. | Até 100% do vencimento-base, na forma da regulamentação específica. |
+| VII - Gratificação de Função Especializada | Devida aos servidores das Categorias Funcionais de Médico e Dentista que não possuam outra atividade remunerada pelos cofres públicos, inclusive instituições previdenciárias, com dedicação exclusiva ao Estado e exercício em unidade de assistência médico-hospitalar ou de cargo em Comissão da Secretaria de Saúde. | Até 100% do vencimento-base, na forma da regulamentação específica. |
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -40,5 +40,3 @@ baixado_em: 2026-10-13
 **GERALDO GURGEL DE MESQUITA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

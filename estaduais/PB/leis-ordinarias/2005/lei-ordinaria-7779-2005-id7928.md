@@ -183,7 +183,7 @@ VII - planejar ações destinadas a prevenir ou a minimizar os efeitos das secas
 
 VIII - promover a integração institucional e de procedimentos no âmbito do Sistema Estadual de Recursos Hídricos; e
 
-IX - realizar o planejamento de obras de infra- estrutura hídrica.
+IX - realizar o planejamento de obras de infra-estrutura hídrica.
 
 Art. lO. A execução das obras de infra-estrutura hídrica do Estado serão de competência da Secretaria de Estado da Infra- Estrutura, em conformidade com o estabelecido no inciso IX do artigo 19 desta Lei.
 

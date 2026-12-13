@@ -22,7 +22,7 @@ CARTA-CIRCULAR N. 002685
 
 Altera os anexos I, II, III e V da circular n. 2.466, de 18.08.94.
 
-Tendo em vista a edicao das Resolucoes ns.2.261, de 28/03/96, e 2.303,de 25/07/96, que alteraram, respectivamente, o teto do valor a ser financiado no ambito do Sistema Financeiro da Habita- cao SFH e o saldo das contas de Depositos de Poupanca consideradas inativas, esclarecemos que os formularios: DEPOSITOS DE POUPANCA - RECURSOS DO PUBLICO - DADOS MENSAIS, FINANCIAMENTOS HABITACIONAIS COM RECURSOS DO SBPE, CADERNETAS DE POUPANCA CENSO NACIONAL DADOS SEMESTRAIS, e SBPE - DISTRIBUICAO DO NUMERO DE PRESTACOES POR FAIXA DE VALOR, anexos I, II, III e V nessa ordem de referencia, da Circu- lar n. 2.466, de 18/08/94, passarao a ter a forma e as instrucoes de preenchimento estabelecidas nos modelos anexos.
+Tendo em vista a edicao das Resolucoes ns.2.261, de 28/03/96, e 2.303,de 25/07/96, que alteraram, respectivamente, o teto do valor a ser financiado no ambito do Sistema Financeiro da Habitacao SFH e o saldo das contas de Depositos de Poupanca consideradas inativas, esclarecemos que os formularios: DEPOSITOS DE POUPANCA - RECURSOS DO PUBLICO - DADOS MENSAIS, FINANCIAMENTOS HABITACIONAIS COM RECURSOS DO SBPE, CADERNETAS DE POUPANCA CENSO NACIONAL DADOS SEMESTRAIS, e SBPE - DISTRIBUICAO DO NUMERO DE PRESTACOES POR FAIXA DE VALOR, anexos I, II, III e V nessa ordem de referencia, da Circular n. 2.466, de 18/08/94, passarao a ter a forma e as instrucoes de preenchimento estabelecidas nos modelos anexos.
 
 Brasilia, 17 de setembro de 1996.
 

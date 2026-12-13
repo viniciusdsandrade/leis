@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 PEDIMADO NO D.O. ¡ НА ГДА 10/9/ął ; 1957 GOVÊRNO DA PARAÍBA de 1957•
 
-LEI N. 1.729 de 17 de Maio Autoriza a abertura de cré- de dito especial para construçao um edificio para o Forum de Campi- na Grande.
+LEI N. 1.729 de 17 de Maio Autoriza a abertura de cré- de dito especial para construçao um edificio para o Forum de Campina Grande.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 2e - Para execução da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito de ($2.000.000,00 (dois milhões de cruzeiros), com vigência em três (3) exercícios
 
-Art. 3e - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 17 de Maio de 1957, 698 da Proclamação da República. Haria ditara
+Art. 3e - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 698 da Proclamação da República. Haria ditara

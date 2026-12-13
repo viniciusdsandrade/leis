@@ -7,11 +7,11 @@ data: "2018-03-09"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; ADIN; 70077010890; suprimida a alteração d inciso I do art. 20 da LC 12/75\r\n; 0066301-89.2018.8.21.7000; Decretada Inconstitucionalidade; Processo 18.0.000000303-0/2018 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_832_20180309_1.html\" target=\"_blank\" >Norma_832_20180309_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; ADIN; 70077010890; suprimida a alteração d inciso I do art. 20 da LC 12/75 ; 0066301-89.2018.8.21.7000; Decretada Inconstitucionalidade; Processo 18.0.000000303-0/2018 Norma_832_20180309_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_832_20180309_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/41577"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%20Complementar%20832%202018.pdf"
 sha256_fonte: "011eda6a5a1b21eef546be88750f0bec516733c88b2a12bf8a91a7d631d66463"
-sha256_texto: "16a089e82acadafd0dce369f0bb7adacd61ddd98b6f5947c629170985bb0ee7d"
+sha256_texto: "0f05f7b4932abd1ebb1989b1ae30b63a6cf77412601b26cd7b9c36e67eafe9ac"
 baixado_em: "2026-10-28"
 ---
 
@@ -127,7 +127,7 @@ XII – depositar lixo em recipientes que não sejam do tipo aprovado pelo Munic
 
 ....................................................................................................................................
 
-XX – colocar, colar, fixar, pregar ou pintar indicações publicitárias de qualquer tipo sem licença do Município de Porto Alegre, inclusive as de cunho eleitoral, em postes, muros, paredes cegas, túneis, viadutos, pistas de rolamento de tráfego, rótulas, passarelas, árvores, parques, praças, jardins, refúgios de pedestres, sinalizadores de pista, canteiros, obras de arte e monumentos públicos, abrigos de paradas de ônibus, pontes, mesmo com a utilização de colunas, cabos, cavaletes, fios ou outros meios, bem como veicular propaganda político- partidária nos muros e nas fachadas de próprios municipais, cedidos ou não;
+XX – colocar, colar, fixar, pregar ou pintar indicações publicitárias de qualquer tipo sem licença do Município de Porto Alegre, inclusive as de cunho eleitoral, em postes, muros, paredes cegas, túneis, viadutos, pistas de rolamento de tráfego, rótulas, passarelas, árvores, parques, praças, jardins, refúgios de pedestres, sinalizadores de pista, canteiros, obras de arte e monumentos públicos, abrigos de paradas de ônibus, pontes, mesmo com a utilização de colunas, cabos, cavaletes, fios ou outros meios, bem como veicular propaganda político-partidária nos muros e nas fachadas de próprios municipais, cedidos ou não;
 
 Pena: multa de 500 (quinhentas) UFMs a 3.000 (três mil) UFMs.
 

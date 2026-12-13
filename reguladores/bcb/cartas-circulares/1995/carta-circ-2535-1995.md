@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002535
 
-Esclarece acerca da aplicacao das dis- posicoes dos arts. 5. e 6. da Circular n. 2.511, de 02.12.94, e da Circular n. 2.542, de 01.02.95.
+Esclarece acerca da aplicacao das disposicoes dos arts. 5. e 6. da Circular n. 2.511, de 02.12.94, e da Circular n. 2.542, de 01.02.95.
 
-Tendo em vista as disposicoes dos arts. 5. e 6. da Circular n. 2.511, de 02.12.94, e as da Circular n. 2.542, de 01.02.95, esclarecemos que a exigencia de registro dos ativos ali mencionados em sistema de registro e de liquidacao financeira admi- nistrado pela Central de Custodia e de Liquidacao Financeira de Titu- los - CETIP ou em outros sistemas de registro, de custodia e de li- quidacao autorizados pelo Banco Central do Brasil aplica-se, tao-so- mente, aos ativos objeto de inversoes realizadas apos as correspon- dentes datas-limites fixadas nos referidos normativos.
+Tendo em vista as disposicoes dos arts. 5. e 6. da Circular n. 2.511, de 02.12.94, e as da Circular n. 2.542, de 01.02.95, esclarecemos que a exigencia de registro dos ativos ali mencionados em sistema de registro e de liquidacao financeira administrado pela Central de Custodia e de Liquidacao Financeira de Titulos - CETIP ou em outros sistemas de registro, de custodia e de li- quidacao autorizados pelo Banco Central do Brasil aplica-se, tao-so- mente, aos ativos objeto de inversoes realizadas apos as correspondentes datas-limites fixadas nos referidos normativos.
 
-2. As aplicacoes nos ativos de que se trata, detidas nas aludidas datas-limites, deverao ser objeto de comunicacao a CETIP en- tre os dias 03 e 12.04.95, com informacoes individualizadas por tipo de ativo, o correspondente valor naquelas datas e a data do vencimen- to respectivo.
+2. As aplicacoes nos ativos de que se trata, detidas nas aludidas datas-limites, deverao ser objeto de comunicacao a CETIP entre os dias 03 e 12.04.95, com informacoes individualizadas por tipo de ativo, o correspondente valor naquelas datas e a data do vencimento respectivo.
 
 Brasilia, 31 de marco de 1995
 

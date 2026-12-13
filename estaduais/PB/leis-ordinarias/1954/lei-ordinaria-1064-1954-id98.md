@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 P 20 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.064, de 10 de julho de 1954 Cria a Escola de En- fermagem da Paraíba.
+LEI N. 1.064, de 10 de julho de 1954 Cria a Escola de Enfermagem da Paraíba.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,19 +25,19 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - A E.E.P. ficará sob a tutela adminis trativa do Diretor do Departamento de Saúde.
 
-**Parágrafo único** - Uma vez criada a Universida de da Paraíba, a E.F.P. perderá essa vinculação subordinativa pas sando, então, a integrar-se na Universidade, pela forma e condi- ções que a lei estabelecer.
+**Parágrafo único** - Uma vez criada a Universida de da Paraíba, a E.F.P. perderá essa vinculação subordinativa pas sando, então, a integrar-se na Universidade, pela forma e condições que a lei estabelecer.
 
 **Art. 30** - Além dos Cursos ordinários de Enfer magem e de Auxiliares de Enfermagem, poderão ser instituidos ou tros de pós-graduação, visando a ampliar os conhecimentos especi alizados de enfermagem ou de administração.
 
-**Art. 40** - A atual Escola de Auxiliares de En- fermagem da Paraíba (E.A.F.P.), criada pela Lei nº 875, de 24 de janeiro do corrente ano, é, automaticamente, anexada a E.E.P.
+**Art. 40** - A atual Escola de Auxiliares de Enfermagem da Paraíba (E.A.F.P.), criada pela Lei nº 875, de 24 de janeiro do corrente ano, é, automaticamente, anexada a E.E.P.
 
 Publicada no DIÁRIO OFICIAL desta data. АО TE TE, 6 de jo do 295у
 
-**Parágrafo único** - Enquanto não fôr instalada a Escola de Enfermagem da Paraíba, a E.A.E.P. continuará funcionan- do na forma por que foi criada, sem modificações no currículo de suas atividades.
+**Parágrafo único** - Enquanto não fôr instalada a Escola de Enfermagem da Paraíba, a E.A.E.P. continuará funcionando na forma por que foi criada, sem modificações no currículo de suas atividades.
 
 **Art. 5°** - A E.E.P. reger-se-a pela legislação federal atinente à espécie.
 
-**Art. 60** - Ficam criadas as funções gratifica - das de Diretor e Secretario, respectivamente, com @$ 800,00 (oito- centos cruzeiros) e ($ 500,00 (quinhentos cruzeiros) mensais.
+**Art. 60** - Ficam criadas as funções gratifica - das de Diretor e Secretario, respectivamente, com @$ 800,00 (oitocentos cruzeiros) e ($ 500,00 (quinhentos cruzeiros) mensais.
 
 **Art. 7°** - O Orçamento do Estado consignara as dotações próprias para a manutenção da E.E.P.
 

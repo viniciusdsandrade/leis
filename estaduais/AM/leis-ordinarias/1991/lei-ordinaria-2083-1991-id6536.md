@@ -21,9 +21,9 @@ EXTINGUE os cargos de Consultor do Quadro de Pessoal da Assembléia Legislativa 
 
 **Art. 1º** - Ficam extintos, no Quadro de Pessoal da Assembléia Legislativa reorganizado pela Lei n2 2.018, de 17 de Janeiro de 1991, doze (12) cargos de Consultor Técnico-Jurídico, quatro (04) cargos de Consultor Técnico e quatro (04) cargos de Consultor Especial.
 
-**Art. 2º** - Ficam criados 16 (dezesseis) cargos de Secretario MLMF:. Administrativo e 04 (quatro) cargos de Secretario Legislativo, que passam a integrar o Quadro de Pessoal Efetivo da Assembléia Legislati-va, com vencimento de Cr$ 300.000,00 (trezentos mil cruzeiros), correspondente ao nível XI.
+**Art. 2º** - Ficam criados 16 (dezesseis) cargos de Secretario MLMF:. Administrativo e 04 (quatro) cargos de Secretario Legislativo, que passam a integrar o Quadro de Pessoal Efetivo da Assembléia Legislativa, com vencimento de Cr$ 300.000,00 (trezentos mil cruzeiros), correspondente ao nível XI.
 
-**§ 1º** - Os cargos de Secretário Administrativo serão provi-dos pelos titulares dos cargos de Consultor Técnico-Jurídico e de Consultor Técnico, e os cargos de Secretário Legislativo serão ocupados pelos Consultores Especiais.
+**§ 1º** - Os cargos de Secretário Administrativo serão providos pelos titulares dos cargos de Consultor Técnico-Jurídico e de Consultor Técnico, e os cargos de Secretário Legislativo serão ocupados pelos Consultores Especiais.
 
 **§ 2º** - É garantido o pagamento da diferença entre o venci mento fixado por esta Lei e os valores do vencimento e representação percebidos pelos titulares dos cargos extintos, a título da Vantagem Pessoal, nominalmente identificável e absorvível, à base de 20% (vinte por cento), por futuros reajustamentos, cujo valor não será computado para efeito de cálculo de quaisquer outras vantagens.
 

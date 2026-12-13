@@ -21,7 +21,7 @@ LEI N.° 4.548 de 19 83 Dezembro Altera dispositivo da Lei nº 4.125, de 27 de d
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O artigo 109, da Lei n° 4.125, de 27 de de- zembro de 1979, passa a vigorar com a seguinte redação: "Art. 109 - A lavratura de auto de infração ou de re- presentação é de competência dos Agentes Fiscais da Fazenda Estadual com exercício nas repartições fiscais, conforme as infrações sejam apuradas nos serviços externo ou interno de fiscalização, na forma do Regulamento.' Parágrafo Unico - A competência de que trata este ar- tigo poderá ser extensiva aos funcionários da Secretaria das Finanças, pa ra isto credenciados, de acordo com o que dispuser o Regulamento".
+**Art. 18** - O artigo 109, da Lei n° 4.125, de 27 de dezembro de 1979, passa a vigorar com a seguinte redação: "Art. 109 - A lavratura de auto de infração ou de representação é de competência dos Agentes Fiscais da Fazenda Estadual com exercício nas repartições fiscais, conforme as infrações sejam apuradas nos serviços externo ou interno de fiscalização, na forma do Regulamento.' Parágrafo Unico - A competência de que trata este artigo poderá ser extensiva aos funcionários da Secretaria das Finanças, pa ra isto credenciados, de acordo com o que dispuser o Regulamento".
 
 **Art. 29** - Revogadas as disposições em contrário, esta
 

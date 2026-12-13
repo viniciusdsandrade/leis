@@ -37,28 +37,28 @@ DESTA DATA Em 131 3 1 1965
 
 - 2
 
-b) Estudar, sugerir, coordenar e implantar as reformas destinadas à adoção do sistema do mérito no serviço público estadual, através da classificação dos cargos, recrutamento e seleção do pes- soal, treinamento e promoções, escalas de vencimentos e salários e outras providências relacionadas com éste objetivo;
+b) Estudar, sugerir, coordenar e implantar as reformas destinadas à adoção do sistema do mérito no serviço público estadual, através da classificação dos cargos, recrutamento e seleção do pessoal, treinamento e promoções, escalas de vencimentos e salários e outras providências relacionadas com éste objetivo;
 
 c) Promover o registro e contrôle dos bens móveis e imó veis pertencentes ao Estado;
 
 d) Estudar e propor medidas para padronização do materi al utilizado pelas repartições públicas e unificar as normas para sua aquisição, uso e alienação;
 
-e) Coordenar as relações do Estado com entidades desti- nadas à formação e aperfeiçoamento de pessoal para o serviço público, estabelecendo convênios ou acordos com os mesmos, para execução de uma política de aprimoramento do nível do funcionalismo estadual;
+e) Coordenar as relações do Estado com entidades destinadas à formação e aperfeiçoamento de pessoal para o serviço público, estabelecendo convênios ou acordos com os mesmos, para execução de uma política de aprimoramento do nível do funcionalismo estadual;
 
 f) Cuidar dos problemas de previdência e assistência aos servidores do Estado, estudando e projetando as medidas necessárias a seu incremento;
 
-g) Despachar, por delegação do Governador do Estado, os processos de licença para tratamento de saúde, licença especial, 11- cença para interesses particulares e outros atos cuja descentraliza- ção possa contribuir para melhor rendimento do tempo dedicado pelo Chefe do Poder Executivo aos assuntos de sua competência decisória;
+g) Despachar, por delegação do Governador do Estado, os processos de licença para tratamento de saúde, licença especial, 11- cença para interesses particulares e outros atos cuja descentralização possa contribuir para melhor rendimento do tempo dedicado pelo Chefe do Poder Executivo aos assuntos de sua competência decisória;
 
-h) Colaborar com a Secretaria de Planejamento, Coordena ção e Contrôle e com a Secretaria das Finanças na elaboração da pro- posta orçamentária e contrôle da execução da Lei de Meios e nas ini- ciativas que dependem do entrosamento dêstes órgãos; 1) Dispensar ao Chefe do Governo o assessoramento neces sário a respeito dos assuntos de competência da Secretaria.
+h) Colaborar com a Secretaria de Planejamento, Coordena ção e Contrôle e com a Secretaria das Finanças na elaboração da proposta orçamentária e contrôle da execução da Lei de Meios e nas iniciativas que dependem do entrosamento dêstes órgãos; 1) Dispensar ao Chefe do Governo o assessoramento neces sário a respeito dos assuntos de competência da Secretaria.
 
 - 3 -
 
 Art. 4e - Ficam subordinados à Secretaria de Estad o dos Negócios da Administração o Departamento do Serviço Público e o Montepio do Estado da Paraíba.
 
-**Art. 58** - A Secretaria de Estado dos Negócios da Ad- ministração gozará de autonomia para contratar, dentro de suas dis- ponibilidades financeiras, técnicos em administração, para presta - rem serviços especializados, em regime de tempo integral ou parcial, os quais ficarão sujeitos às noras da legislação trabalhista.
+**Art. 58** - A Secretaria de Estado dos Negócios da Administração gozará de autonomia para contratar, dentro de suas disponibilidades financeiras, técnicos em administração, para presta - rem serviços especializados, em regime de tempo integral ou parcial, os quais ficarão sujeitos às noras da legislação trabalhista.
 
 **Art. 68** - O Poder Executivo fica autorizado a abrir créditos adicionais até à importância de 3 5.000.000,00 (cinco ml - Ihões de cruzeiros), com vigência em dois exercícios, para atender às despesas com a implantação do novo órgão e seu funcionamento no corrente ano•
 
-**Art. 72** - Dentro de sessenta (60) dias, a partir da publicação da presente Lei, o Poder Executivo baixará decreto regu- lamentando os seus dispositivos.
+**Art. 72** - Dentro de sessenta (60) dias, a partir da publicação da presente Lei, o Poder Executivo baixará decreto regulamentando os seus dispositivos.
 
-**Art. 80** - Esta Lei vigo rará a partir de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de Março de 1963; 750 da Proclamação da República. confordine
+**Art. 80** - Esta Lei vigo rará a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de Março de 1963; 750 da Proclamação da República. confordine

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICACAO NO DOM DE 
 fonte: "https://sapl.campinas.sp.leg.br/norma/39441"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39441/39441_texto_integral.pdf"
 sha256_fonte: "6a03ebe076c2bc07c311fb61126bb8ad9afb82773a24c244c0bd53bf40ece7b2"
-sha256_texto: "90e30130150044c37350679affdd18db4dbc95cbba854f08b9a10427127788e3"
+sha256_texto: "d9cf20f3c0eef3184ac94dce60717e9658f99ab5e19d3f289e2852bd929b39fd"
 baixado_em: "2026-10-21"
 ---
 
@@ -175,7 +175,7 @@ ESTRATÉGIAS:
 
 1.3 - Promover em parceria com o Conselho Municipal de Educação a busca ativa de escolas privadas de educação infantil não autorizadas, informando a obrigatoriedade da oficialização da escola através da autorização para funcionamento garantindo o atendimento das crianças de 0 (zero) a 5 (cinco) anos em estabelecimentos que atendam a parâmetros nacionais de qualidade e em consonância com as Diretrizes Curriculares Nacionais para a Educação Infantil;
 
-1.4 - Promover, no primeiro ano do PME, em parceria com o Conselho Municipal de Educação, Fórum Municipal de Educação e outros setores relacionados, campanhas de informação e conscientização dos pais e responsáveis sobre o direito da criança e das famílias à educação de qualidade e a importância de matricular seus fi lhos em escolas autorizadas pelo poder público municipal;
+1.4 - Promover, no primeiro ano do PME, em parceria com o Conselho Municipal de Educação, Fórum Municipal de Educação e outros setores relacionados, campanhas de informação e conscientização dos pais e responsáveis sobre o direito da criança e das famílias à educação de qualidade e a importância de matricular seus filhos em escolas autorizadas pelo poder público municipal;
 
 1.5 - Garantir que todas as unidades de Educação Infantil do município mantenham o cadastro permanente de crianças, conforme estabelece a Lei Municipal 11600/2003, como forma de atualizar a demanda permanente e planejar a oferta de vagas na rede pública;
 
@@ -201,7 +201,7 @@ ESTRATÉGIAS:
 
 1.17 - Garantir e manter, a partir da aprovação do PME, a busca ativa de crianças em idade correspondente à educação infantil, em parceria com órgãos públicos de assistência social, saúde e proteção à infância, informando sempre que as crianças de 0 a 5 anos e 11 meses e suas famílias têm direito a educação, preservando o direito de opção da família em relação as crianças de até 03 anos e 11 meses;
 
-1.18 - Sistematizar a demanda registrada no cadastro permanente das unidades de educação infantil, a partir da aprovação deste PME, e publicar semestralmente a demanda manifesta por educação infantil em creches e pré- escolas, como forma de planejar e verificar efetividade do atendimento da política de educação infantil;
+1.18 - Sistematizar a demanda registrada no cadastro permanente das unidades de educação infantil, a partir da aprovação deste PME, e publicar semestralmente a demanda manifesta por educação infantil em creches e pré-escolas, como forma de planejar e verificar efetividade do atendimento da política de educação infantil;
 
 1.19 - Adequar o módulo de relação adulto/criança em cada agrupamento/turma, em conformidade com o previsto pelos Indicadores de Qualidade do MEC;
 
@@ -237,7 +237,7 @@ ESTRATÉGIAS:
 
 2.8 - Promover a relação das escolas com instituições e movimentos culturais e ambientais, a fim de garantir a oferta regular de atividades culturais e socioambientais para a livre fruição dos (as) alunos (as) dentro e fora dos espaços escolares, instituições públicas e movimentos culturais locais populares;
 
-2.9 - Aprimorar e/ou criar mecanismos estáveis e contínuos para a participação dos pais ou responsáveis no acompanhamento das atividades escolares diárias dos (as) fi lhos (as) por meio do estreitamento das relações entre as escolas e as famílias;
+2.9 - Aprimorar e/ou criar mecanismos estáveis e contínuos para a participação dos pais ou responsáveis no acompanhamento das atividades escolares diárias dos (as) filhos (as) por meio do estreitamento das relações entre as escolas e as famílias;
 
 2.10 - Estabelecer, até o segundo ano de vigência do PME, normas, procedimentos e prazos para levantamento da demanda, no município, da população não atendida (urbana, imigratória, rural, do campo e grupos indígenas, quilombolas e ciganos) no Ensino Fundamental, em especial nos anos iniciais, como forma de planejar a oferta e verificar o atendimento da demanda;
 
@@ -255,7 +255,7 @@ ESTRATÉGIAS:
 
 a) para o ensino fundamental, anos iniciais: 20/25 estudantes por turma;
 
-b) para o ensino fundamental, anos fi nais: 25/30 estudantes por turma; 2.17 - Fornecer condições apropriadas de atendimento das crianças e de trabalho para os profissionais das UEs durante as reformas dos prédios escolares;
+b) para o ensino fundamental, anos finais: 25/30 estudantes por turma; 2.17 - Fornecer condições apropriadas de atendimento das crianças e de trabalho para os profissionais das UEs durante as reformas dos prédios escolares;
 
 2.18 - Planejar a construção de escolas evitando-se retirar a criança de sua comunidade para estudar em outra, reduzindo, gradativamente o percentual de alunos (as) que utilizem o transporte escolar por morarem a mais de 2 quilômetros da escola que estudam;
 
@@ -527,7 +527,7 @@ ESTRATÉGIAS:
 
 9.16 - Promover a relação das escolas com instituições culturais, equipamentos públicos de Cultura, bem como com movimentos culturais, a fim de garantir a oferta regular de atividades culturais para a livre fruição dos estudantes e de iniciação às linguagens artísticas dentro e fora dos espaços escolares, assegurando ainda que as escolas se tornem polos de criação e difusão cultural;
 
-9.17 - Garantir atendimento especializado aos jovens, adultos e idosos público- alvo da Educação Especial, por meio das SRM (Sala de Recursos Multifuncionais), além das ações da Educação Inclusiva realizadas nas escolas pelo coletivo de profissionais juntamente ao professor de Educação Especial;
+9.17 - Garantir atendimento especializado aos jovens, adultos e idosos público-alvo da Educação Especial, por meio das SRM (Sala de Recursos Multifuncionais), além das ações da Educação Inclusiva realizadas nas escolas pelo coletivo de profissionais juntamente ao professor de Educação Especial;
 
 9.18 - Garantir o acesso e continuidade de estudos às pessoas formadas pela EJA, a partir da aprovação deste plano, em cursos de formação profissional ofertados pelo poder público.
 
@@ -627,7 +627,7 @@ META 13 - QUALIDADE DA EDUCAÇÃO SUPERIOR Elevar a qualidade da educação supe
 
 ESTRATÉGIAS:
 
-13.1 - Fomentar a expansão da oferta de vagas em programas de pós- graduação stricto sensu em instituições públicas de ensino superior, até o final da vigência deste PME.
+13.1 - Fomentar a expansão da oferta de vagas em programas de pós-graduação stricto sensu em instituições públicas de ensino superior, até o final da vigência deste PME.
 
 13.2 - Estimular a formação continuada dos servidores públicos, prioritariamente dos profissionais da educação e em universidades, em programas de pós-graduação stricto sensu.
 
@@ -647,7 +647,7 @@ ESTRATÉGIAS:
 
 14.5 - Promover o intercâmbio científico e tecnológico, nacional e internacional, entre as instituições de ensino, pesquisa e extensão.
 
-META 15 - PROFISSIONAIS DE EDUCAÇÃO Garantir, em regime de colaboração entre a União e o Estado, no prazo de um ano de vigência deste PME, política municipal de formação dos profissionais da educação de que tratam os incisos I, II e III do art. 61 da Lei nº 9.394, de 20 de dezembro de 1996, assegurando-lhes a devida formação inicial, nos termos da legislação, e formação continuada em nível médio técnico, superior de graduação e pós- graduação, gratuita e na respectiva área de atuação.
+META 15 - PROFISSIONAIS DE EDUCAÇÃO Garantir, em regime de colaboração entre a União e o Estado, no prazo de um ano de vigência deste PME, política municipal de formação dos profissionais da educação de que tratam os incisos I, II e III do art. 61 da Lei nº 9.394, de 20 de dezembro de 1996, assegurando-lhes a devida formação inicial, nos termos da legislação, e formação continuada em nível médio técnico, superior de graduação e pós-graduação, gratuita e na respectiva área de atuação.
 
 ESTRATÉGIAS:
 
@@ -703,7 +703,7 @@ ESTRATÉGIAS:
 
 18.4 - Promover a formação continuada e em serviço, que subsidie o processo ensino e aprendizagem, principalmente com os alunos que apresentam necessidades educacionais especiais;
 
-18.5 - Manter parcerias com universidades e demais instituições para formação continuada dos educadores do município assegurando a progressão Funcional conforme Plano de Cargos e Salários inclusive em nível de pós- graduação Stricto Senso;
+18.5 - Manter parcerias com universidades e demais instituições para formação continuada dos educadores do município assegurando a progressão Funcional conforme Plano de Cargos e Salários inclusive em nível de pós-graduação Stricto Senso;
 
 18.6 - Garantir que o Fórum Municipal de Educação, tenha ampla representação de escolas públicas e privadas, de todos os níveis e modalidades de ensino e de segmentos que atuam com a educação e cultura afro-brasileira, indígena, quilombola e de comunidades itinerantes;
 
@@ -739,7 +739,7 @@ ESTRATÉGIAS:
 
 19.12 - Garantir, a partir da vigência desse PME, condições para a participação dos profissionais da educação nos fóruns e conselhos vinculados à educação do município;
 
-19.13 - Garantir que o Fórum Municipal de Educação tenha ampla representação de escolas públicas e privadas de todos os níveis e modalidades de ensino, e de segmentos que atuam com a educação e cultura afro- brasileira, indígena, quilombola, diversidades e comunidades itinerantes;
+19.13 - Garantir que o Fórum Municipal de Educação tenha ampla representação de escolas públicas e privadas de todos os níveis e modalidades de ensino, e de segmentos que atuam com a educação e cultura afro-brasileira, indígena, quilombola, diversidades e comunidades itinerantes;
 
 19.14 - Garantir a participação dos profissionais da educação em processos de definição das secretarias de educação, seleção e compra de materiais e serviços destinados às Unidades Educacionais;
 
@@ -793,9 +793,9 @@ ESTRATÉGIAS:
 
 22.2 - Implementar por meio de colegiado composto por educadores das redes públicas e membros dos movimentos sociais programa que contemple as demandas suscitadas pelas Leis nº 10.639/2003 e nº 11.645/2008;
 
-22.3 - Viabilizar a implementação das diretrizes curriculares nacionais para a educação das relações étnico-raciais e para o ensino de história e cultura afro- brasileira e africana no currículo das instituições de ensino da cidade de Campinas;
+22.3 - Viabilizar a implementação das diretrizes curriculares nacionais para a educação das relações étnico-raciais e para o ensino de história e cultura afro-brasileira e africana no currículo das instituições de ensino da cidade de Campinas;
 
-22.4 - Elaborar e garantir a divulgação e acesso às pesquisas, documentos, registros, bibliografias, relatos de experiências e materiais didáticos e paradidáticos em todas as áreas de conhecimento no tocante às questões étnico- raciais com ênfase nas culturas indígenas e afro-brasileiras;
+22.4 - Elaborar e garantir a divulgação e acesso às pesquisas, documentos, registros, bibliografias, relatos de experiências e materiais didáticos e paradidáticos em todas as áreas de conhecimento no tocante às questões étnico-raciais com ênfase nas culturas indígenas e afro-brasileiras;
 
 22.5 - Realizar levantamento da população autodeclarada afrodescendente e/ou indígena nas instituições de ensino da cidade de Campinas a fim de conhecer o perfil identitário dos grupos sociais e da comunidade local;
 
@@ -851,7 +851,7 @@ XI - vinculação do Plano Municipal de Educação ao projeto de desenvolvimento
 
 § 1o - O Município deverá buscar parcerias institucionais até o final do primeiro ano de vigência deste Plano Municipal de Educação (PME) a fim de construir o Censo Escolar Municipal.
 
-**§ 2º** - A Administração Pública municipal procederá a pesquisas com a finalidade de obter dados estatísticos para balizar o cumprimento das metas relativas ao perfil da população com deficiência, indígena, quilombola, sem- terra, de comunidades itinerantes e diversidade.
+**§ 2º** - A Administração Pública municipal procederá a pesquisas com a finalidade de obter dados estatísticos para balizar o cumprimento das metas relativas ao perfil da população com deficiência, indígena, quilombola, sem-terra, de comunidades itinerantes e diversidade.
 
 **Art. 5º** - A execução do Plano Municipal de Educação e o cumprimento de suas metas serão objeto de monitoramento contínuo e de avaliações periódicas pelos seguintes órgãos:
 
@@ -997,7 +997,7 @@ ESTRATÉGIAS:
 
 1.17 - Garantir e manter, a partir da aprovação do PME, a busca ativa de crianças em idade correspondente à educação infantil, em parceria com órgãos públicos de assistência social, saúde e proteção à infância, informando sempre que as crianças de 0 (zero) a 5 (cinco) anos e 11 (onze) meses e suas famílias têm direito a educação, preservando o direito de opção da família em relação às crianças de até 03 (três) anos e 11 (onze) meses;
 
-1.18 - Sistematizar a demanda registrada no cadastro permanente das unidades de educação infantil, a partir da aprovação deste PME, e publicar semestralmente a demanda manifesta por educação infantil em creches e pré- escolas, como forma de planejar e verificar efetividade do atendimento da política de educação infantil;
+1.18 - Sistematizar a demanda registrada no cadastro permanente das unidades de educação infantil, a partir da aprovação deste PME, e publicar semestralmente a demanda manifesta por educação infantil em creches e pré-escolas, como forma de planejar e verificar efetividade do atendimento da política de educação infantil;
 
 1.19 - Adequar o módulo de relação adulto-criança em cada agrupamento/turma, em conformidade com o previsto pelos Indicadores de Qualidade do MEC;
 
@@ -1323,7 +1323,7 @@ ESTRATÉGIAS:
 
 9.16 - Promover a relação das escolas com instituições culturais, equipamentos públicos de Cultura, bem como com movimentos culturais, a fim de garantir a oferta regular de atividades culturais para a livre fruição dos estudantes e de iniciação às linguagens artísticas dentro e fora dos espaços escolares, assegurando ainda que as escolas se tornem polos de criação e difusão cultural;
 
-9.17 - Garantir atendimento especializado aos jovens, adultos e idosos público- alvo da Educação Especial, por meio das SRMs (Salas de Recursos Multifuncionais), além das ações da Educação Inclusiva realizadas nas escolas pelo coletivo de profissionais juntamente ao professor de Educação Especial;
+9.17 - Garantir atendimento especializado aos jovens, adultos e idosos público-alvo da Educação Especial, por meio das SRMs (Salas de Recursos Multifuncionais), além das ações da Educação Inclusiva realizadas nas escolas pelo coletivo de profissionais juntamente ao professor de Educação Especial;
 
 9.18 - Garantir o acesso e continuidade de estudos às pessoas formadas pela EJA, a partir da aprovação deste plano, em cursos de formação profissional ofertados pelo poder público.
 
@@ -1425,7 +1425,7 @@ META 13 - QUALIDADE DA EDUCAÇÃO SUPERIOR Elevar a qualidade da educação supe
 
 ESTRATÉGIAS:
 
-13.1 - - Fomentar a expansão da oferta de vagas em programas de pós- graduação stricto sensu em instituições públicas de ensino superior, até o final da vigência deste PME;
+13.1 - - Fomentar a expansão da oferta de vagas em programas de pós-graduação stricto sensu em instituições públicas de ensino superior, até o final da vigência deste PME;
 
 13.2 - Estimular a formação continuada dos servidores públicos, prioritariamente dos profissionais da educação e em universidades, em programas de pós-graduação stricto sensu;
 
@@ -1445,7 +1445,7 @@ ESTRATÉGIAS:
 
 14.5 - Promover o intercâmbio científico e tecnológico, nacional e internacional, entre as instituições de ensino, pesquisa e extensão.
 
-META 15 - PROFISSIONAIS DE EDUCAÇÃO Garantir, em regime de colaboração entre a União e o Estado, no prazo de um ano de vigência deste PME, política municipal de formação dos profissionais da educação de que tratam os incisos I, II e III do art. 61 da Lei nº 9.394, de 20 de dezembro de 1996, assegurando-lhes a devida formação inicial, nos termos da legislação, e formação continuada em nível médio técnico, superior de graduação e pós- graduação, gratuita e na respectiva área de atuação.
+META 15 - PROFISSIONAIS DE EDUCAÇÃO Garantir, em regime de colaboração entre a União e o Estado, no prazo de um ano de vigência deste PME, política municipal de formação dos profissionais da educação de que tratam os incisos I, II e III do art. 61 da Lei nº 9.394, de 20 de dezembro de 1996, assegurando-lhes a devida formação inicial, nos termos da legislação, e formação continuada em nível médio técnico, superior de graduação e pós-graduação, gratuita e na respectiva área de atuação.
 
 ESTRATÉGIAS:
 
@@ -1501,7 +1501,7 @@ ESTRATÉGIAS:
 
 18.4 - Promover a formação continuada e em serviço, que subsidie o processo ensino e aprendizagem, principalmente com os alunos que apresentam necessidades educacionais especiais;
 
-18.5 - Manter parcerias com universidades e demais instituições para formação continuada dos educadores do Município assegurando a progressão Funcional conforme Plano de Cargos e Salários, inclusive em nível de pós- graduação Stricto Sensu;
+18.5 - Manter parcerias com universidades e demais instituições para formação continuada dos educadores do Município assegurando a progressão Funcional conforme Plano de Cargos e Salários, inclusive em nível de pós-graduação Stricto Sensu;
 
 18.6 - Garantir que o Fórum Municipal de Educação tenha ampla representação de escolas públicas e privadas, de todos os níveis e modalidades de ensino e de segmentos que atuam com a educação e cultura afro-brasileira, indígena, quilombola e de comunidades itinerantes;
 
@@ -1537,7 +1537,7 @@ ESTRATÉGIAS:
 
 19.12 - Garantir, a partir da vigência desse PME, condições para a participação dos profissionais da educação nos fóruns e conselhos vinculados à educação do Município;
 
-19.13 - Garantir que o Fórum Municipal de Educação tenha ampla representação de escolas públicas e privadas de todos os níveis e modalidades de ensino, e de segmentos que atuam com a educação e cultura afro- brasileira, indígena, quilombola, diversidades e comunidades itinerantes;
+19.13 - Garantir que o Fórum Municipal de Educação tenha ampla representação de escolas públicas e privadas de todos os níveis e modalidades de ensino, e de segmentos que atuam com a educação e cultura afro-brasileira, indígena, quilombola, diversidades e comunidades itinerantes;
 
 19.14 - Garantir a participação dos profissionais da educação em processos de definição das secretarias de educação, seleção e compra de materiais e serviços destinados às Unidades Educacionais;
 
@@ -1591,7 +1591,7 @@ ESTRATÉGIAS:
 
 22.2 - Implementar, por meio de colegiado composto por educadores das redes públicas e membros dos movimentos sociais, programa que contemple as demandas suscitadas pelas Leis nº 10.639/2003 e nº 11.645/2008;
 
-22.3 - Viabilizar a implementação das diretrizes curriculares nacionais para a educação das relações étnico-raciais e para o ensino de história e cultura afro- brasileira e africana no currículo das instituições de ensino da cidade de Campinas;
+22.3 - Viabilizar a implementação das diretrizes curriculares nacionais para a educação das relações étnico-raciais e para o ensino de história e cultura afro-brasileira e africana no currículo das instituições de ensino da cidade de Campinas;
 
 22.4 - Elaborar e garantir a divulgação e acesso às pesquisas, documentos, registros, bibliografias, relatos de experiências e materiais didáticos e paradidáticos em todas as áreas de conhecimento no tocante às questões étnico-raciais com ênfase nas culturas indígenas e afro-brasileiras;
 

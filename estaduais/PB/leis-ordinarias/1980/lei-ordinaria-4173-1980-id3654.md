@@ -21,9 +21,9 @@ LEI N.° 4.173 de setembro de 19 80 Denomina de IRACLES BROCOS PIRES, ° Centro 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de IRACLES BROCOS PIRES, o Centro de Estudos Supletivo, ora em construção na cidade de Cajazei- ras .
+**Art. 19** - Fica denominado de IRACLES BROCOS PIRES, o Centro de Estudos Supletivo, ora em construção na cidade de Cajazeiras .
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 1b setembro de 1980; 929 da Proclamação da República. Tan ( Tarcísio de Miranda Burity ) GOVERNADOR ciada horro bater, SECRETARIA DA EDUCAÇÃO E CULTURA
+**Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 1b setembro de 1980; 929 da Proclamação da República. Tan ( Tarcísio de Miranda Burity ) GOVERNADOR ciada horro bater, SECRETARIA DA EDUCAÇÃO E CULTURA
 
 -- : :
 

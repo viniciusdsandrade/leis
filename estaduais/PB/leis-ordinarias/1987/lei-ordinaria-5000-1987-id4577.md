@@ -303,19 +303,19 @@ IV - regularidade fiscal.
 
 **§ 20** - A documentação relativa à capacidade téc nica, conforme o caso, consistirá em: 1 - registro ou inscrição na entidade profissio nal competente, 2 - comprovação de aptidão para desempenho de atividade pertinente e compatível, em quan tidades e prazos com o objeto da licitação, e indicação das instalações e do aparelha mento técnico adequado e disponível para a realização do objeto da licitação; 3 - prova do atendimento de requisitos previs tos em lei especial, quando for o caso.
 
-**§ 30** - A documentação relativa à idoneidade fi nanceira, conforme o caso, consistirá em: 1 - demonstrações contábeis do último exercício que comprovem a boa situação financeira da empresa;
+**§ 30** - A documentação relativa à idoneidade financeira, conforme o caso, consistirá em: 1 - demonstrações contábeis do último exercício que comprovem a boa situação financeira da empresa;
 
 Fls. 13 2 - certidão negativa de pedido de falência ou concordata, ou execução patrimonial, expedi da pelo distribuidor da sede da pessoa juri dica ou domicílio da pessoa física. regularidade
 
 **§ 49** - A documentação relativa à fiscal, conforme o caso, consistirá em: 1 - prova de inscrição no Cadastro de Pessoas Físicas (CPF) ou no Cadastro Geral de Con tribuintes do Ministerio da Fazenda e no Ca dastro de Contribuintes do ICM do Estado se for o caso; 2 - prova de quitação com a Fazenda Federal, Es tadual e Municipal ou outra equivalente, na forma da Lei.
 
-**§ 50** - Os documentos referidos nos parágrafos anteriores poderão ser apresentados em original, por qualquer pro cesso de cópia autenticada ou publicação em órgão de imprensa ofi cial. $ 60 - Em cada licitação poderá ser exigida ainda, a relação de compromissos assumidos pelo interessado, que im portem diminuição de capacidade operativa ou absorção de disponibi- lidade financeira.
+**§ 50** - Os documentos referidos nos parágrafos anteriores poderão ser apresentados em original, por qualquer pro cesso de cópia autenticada ou publicação em órgão de imprensa oficial. $ 60 - Em cada licitação poderá ser exigida ainda, a relação de compromissos assumidos pelo interessado, que im portem diminuição de capacidade operativa ou absorção de disponibilidade financeira.
 
 **§ 70** - A documentação de que trata este artigo podera ser dispensada nos casos de convite, leilão e concurso. $ 80 - 0 certificado de registro cadastral que se refere o § 10 do art. 29, desta Lei, substitui os documentos enumerados neste artigo, obrigada a parte a declarar, sob as penali dades cabíveis, a superveniência de fato impeditivo da habilitação.
 
 **§ 90** - A Administração poderá aceitar certifica do de registro cadastral emitido por órgão ou entidade federal desde que previsto no edital.
 
-**§ 10** - As empresas estrangeiras que não funcio nem no país atenderão, nas concorrências internacionais, as exigên cias dos parágrafos anteriores mediante documentos equivalentes, au tenticados pelos respectivos Consulados e traduzidos por tradutor juramentado, devendo estar consorciadas com empresas nacionais ou ter representação legal no Brasil, com poderes expressos para rece ber citação e responder administrativamente ou judicialmente, hipó tese em que será exigido, ainda, um índice de nacionalização do ob jeto do contrato, de percentual a critério da autoridade contratan- te.
+**§ 10** - As empresas estrangeiras que não funcio nem no país atenderão, nas concorrências internacionais, as exigên cias dos parágrafos anteriores mediante documentos equivalentes, au tenticados pelos respectivos Consulados e traduzidos por tradutor juramentado, devendo estar consorciadas com empresas nacionais ou ter representação legal no Brasil, com poderes expressos para rece ber citação e responder administrativamente ou judicialmente, hipó tese em que será exigido, ainda, um índice de nacionalização do ob jeto do contrato, de percentual a critério da autoridade contratante.
 
 Fls. 14
 
@@ -351,7 +351,7 @@ Fls. 15
 
 **§ 20** - A atuação do licitante no cumprimento de obrigações assumidas será anotada no respectivo registro cadastral.
 
-**Art. 30** - A qualquer tempo poderá ser alterado, suspenso ou cancelado o registro do inscrito que deixar de satisfa- zer as exigências do art. 25, desta lei, ou as estabelecidas para a classificação cadastral.
+**Art. 30** - A qualquer tempo poderá ser alterado, suspenso ou cancelado o registro do inscrito que deixar de satisfazer as exigências do art. 25, desta lei, ou as estabelecidas para a classificação cadastral.
 
 ##### SEÇÃO IV PROCEDIMENTO E JULGAMENTO
 
@@ -383,7 +383,7 @@ XI - demais documentos relativos à licitação.
 
 **Parágrafo único** - As minutas dos editais de li citação devem ser encaminhadas previamente à Secretaria Especial de Controle Interno.
 
-**Art. 32** - O edital conterá, no preâmbulo, o nú mero de ordem em série anual, o nome da repartição interessada, a fi nalidade da licitação, a menção de que será regida por esta Lei, local, dia e hora para recebimento da documentação e da proposta bem como para início da abertura dos envelopes, e indicará o seguin te:
+**Art. 32** - O edital conterá, no preâmbulo, o nú mero de ordem em série anual, o nome da repartição interessada, a finalidade da licitação, a menção de que será regida por esta Lei, local, dia e hora para recebimento da documentação e da proposta bem como para início da abertura dos envelopes, e indicará o seguin te:
 
 I - objeto da licitação, em descrição sucinta e clara;
 
@@ -489,7 +489,7 @@ II - as propostas com preços excessivos ou mani festamente inexequíveis.
 
 Fls. 20
 
-**Art. 40** - A Administração não poderá celebrar o contrato, sob pena de nulidade, com preterição da ordem de classifi cação das propostas ou com terceiros estranhos ao procedimento lici tatório.
+**Art. 40** - A Administração não poderá celebrar o contrato, sob pena de nulidade, com preterição da ordem de classificação das propostas ou com terceiros estranhos ao procedimento lici tatório.
 
 **Art. 41** - A habilitação preliminar, a inscrição em registro cadastral, sua alteração ou cancelamento, e as propos tas serão processadas e julgadas por uma comissão, permanente ou es pecial, de, no mínimo, três membros.
 
@@ -549,7 +549,7 @@ VII - as responsabilidades das partes, penalidades e valor da multa;
 
 VIII - os casos de rescisão;
 
-IX - o reconhecimento dos direitos da Administra- ção, em caso de rescisão administrativa, pre vistos no art. 67;
+IX - o reconhecimento dos direitos da Administração, em caso de rescisão administrativa, pre vistos no art. 67;
 
 x - as condições de importação, a data e a taxa de câmbio para conversão, quando for o caso.
 
@@ -615,7 +615,7 @@ Fls. 25 aplica aos casos de extrema e comprovada urgência, se a eventual de mor
 
 Fls. 26 rar o instrumento equivalente, dentro do prazo e condições estabele cidos, sob pena de decair do direito à contratação sem prejuízo das sanções previstas no art. 73. $ 19 - O prazo da convocação poderá ser prorrogado, uma vez, por igual período, quando solicitado durante o seu transcurso pela parte, e desde que ocorra motivo justificado aceito pela Administração.
 
-**§ 20** - É facultado à Administração, quando o convocado não assinar o "termo de contrato" ou não aceitar ou re tirar o instrumento equivalente, no prazo e condições estabeleci dos, convocar os licitantes remanescentes, na ordem de classifica ção, para fazê-lo em igual prazo e nas mesmas condições propostas pelo l0 classificado, inclusive quanto aos preços, ou revogar a li citação, independentemente da cominação prevista no art. 71. $ 30 - Decorrido 60 (sessenta) dias da da ta da abertura das propostas, sem convocação para a contratação, fi cam os licitantes liberados dos compromissos assumidos.
+**§ 20** - É facultado à Administração, quando o convocado não assinar o "termo de contrato" ou não aceitar ou re tirar o instrumento equivalente, no prazo e condições estabeleci dos, convocar os licitantes remanescentes, na ordem de classifica ção, para fazê-lo em igual prazo e nas mesmas condições propostas pelo l0 classificado, inclusive quanto aos preços, ou revogar a li citação, independentemente da cominação prevista no art. 71. $ 30 - Decorrido 60 (sessenta) dias da da ta da abertura das propostas, sem convocação para a contratação, ficam os licitantes liberados dos compromissos assumidos.
 
 ##### SEÇÃO III ALTERAÇÃO DOS CONTRATOS
 

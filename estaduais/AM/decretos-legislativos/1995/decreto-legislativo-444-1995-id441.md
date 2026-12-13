@@ -23,14 +23,14 @@ CONCEDE licença ao Senhor Deputado JOSÉ LÚPERCIO RAMOS DE OLIVEIRA, para assu
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere o Artigo 183, § 2º, da Resolução Legislati­va nº 181, de 13 de dezembro de 1991 – REGIMENTO INTERNO ­ faz saber, que AD REFERENDUM do Plenário, promulga o seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere o Artigo 183, § 2º, da Resolução Legislativa nº 181, de 13 de dezembro de 1991 – REGIMENTO INTERNO - faz saber, que AD REFERENDUM do Plenário, promulga o seguinte
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** ­ Fica concedida licença ao Senhor Deputado JOSÉ LUPÉRCIO RAMOS DE OLIVEIRA, para nos termos do inciso I e § 3º, do artigo 25, da Constituição do Estado para exercer o cargo de Secretário de Estado.
+**Art. 1º** - Fica concedida licença ao Senhor Deputado JOSÉ LUPÉRCIO RAMOS DE OLIVEIRA, para nos termos do inciso I e § 3º, do artigo 25, da Constituição do Estado para exercer o cargo de Secretário de Estado.
 
-Parágrafo Único ­ A licença concedida no "caput" deste artigo será no período de 1º a 31.01.95.
+Parágrafo Único - A licença concedida no "caput" deste artigo será no período de 1º a 31.01.95.
 
-**Art. 2º** ­ Revogadas as disposições em contrá­rio, este Decreto entrará em vigor na data de sua promulgação.
+**Art. 2º** - Revogadas as disposições em contrário, este Decreto entrará em vigor na data de sua promulgação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

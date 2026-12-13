@@ -45,9 +45,9 @@ ASSEGURAR A MANUTENÇÃO 23.001.04.122.1015.2087 3390 0100 100.000,00 ADMINISTRA
 
 TOTAL R$ 100.000,00
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 06/08/2018, às 12:00, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 06/08/2018, às 12:00, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2540274 e o código CRC AF243E3B.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2540274 e o código CRC AF243E3B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.225178/2018-00 SEI nº 2540274
 

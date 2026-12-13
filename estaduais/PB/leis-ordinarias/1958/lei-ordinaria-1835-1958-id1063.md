@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 7.035 de 23 de de 19 5° subvenção do Centro Pleva Proletario "Alberto de Brito", desta Copital.
 
-O Governador do Estado da Paraíba: Paço saber que o Poder Lerislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Paço saber que o Poder Lerislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - vica elevada de E 200,00 (duzentos cruzeiros ) paro C 1.000,00 (hum mil emizeiros), a subvenção concedida pela Tei 386, de 17 de novembro de 1919, ao Centro Proletário "Alberto trito". Irt. 2º - É aberto o crédito de " 5.000,00 (cinco mil cru zeiros) para fazor face do parapento da despôsa decorrente da pre- conte Tei. Ard. 30 - VETADO. PalÍcio do Covêrno do Petado de Parciha, em João Pessoa, 23 de acosto de 1958, 70º de Proclaração de República. vedo pardue
 

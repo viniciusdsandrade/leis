@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 5.069 DE 02 DE AGOSOO DE 1988. de Cria cargos no Quadro Pessoal da Secretaria do Tribunal de Justiça do Es- tado • dá outras providên cias.
+LEI N° 5.069 DE 02 DE AGOSOO DE 1988. de Cria cargos no Quadro Pessoal da Secretaria do Tribunal de Justiça do Estado • dá outras providên cias.
 
 O Presidente da Assemblaia Legislativa faz as ber que o Poder Legislativo do Estado decrata • promulga a seguinte LO1;
 

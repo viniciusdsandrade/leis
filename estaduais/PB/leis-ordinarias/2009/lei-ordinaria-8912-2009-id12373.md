@@ -59,7 +59,7 @@ II - em zonas habitacionais declaradas por Lei como de interesse social.
 
 Lei deverão ser prestados por profissionais das áreas de arquitetura, urbanismo c engenharia que atuem como:
 
-r - servidores públicos do Estado; 11 - integrantcs de equipes de organizações não- governamentais sem fins lucrativos:
+r - servidores públicos do Estado; 11 - integrantcs de equipes de organizações não-governamentais sem fins lucrativos:
 
 III - profissionais inscritos cm programas de res idência acadêmica cm arquitetura, urbanismo ou engenharia ou em programas de extensão universitária, por meio de escritórios-modelos ou escritórios públicos com atuação na área, por meio de convênio ou ternlO de parceria com o Estado.
 

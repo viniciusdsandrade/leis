@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA -El N.1.296, de 26 de de 19 55 outubro Concede autílio para cons - trução do Ginésio Senta Maria Ma- dalena.
+GOVERNO DA PARAÍBA -El N.1.296, de 26 de de 19 55 outubro Concede autílio para cons - trução do Ginésio Senta Maria Madalena.
 
 O Governador do Estado da Paraíba,: Faço saber que o Foder Legislativo decreta e eu sanciono seguinte Lei:
 

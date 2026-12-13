@@ -13,4 +13,4 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 94, de 13 de maio de 2010
 
-Certifi co . para os clevidos fins , que est? LE f C OMP LEMENl~ foi publicada nr DOE, .tle~. [)c:~a~ u!Lij\_L{Q /{{)\_\_~ V..sú1~ I • -- (' ~a...~9..U-tl llUft~~l~d;:.\_,\_,9,..\_..\_\_...,,,Klft:,\_W- Gerência Executiva de Rea1stro de Atos E' Leoislacão ·- . dô Casa Ci vil do Governado 1
+Certifico . para os clevidos fins , que est? LE f C OMP LEMENl~ foi publicada nr DOE, .tle~. [)c:~a~ u!Lij\_L{Q /{{)\_\_~ V..sú1~ I • -- (' ~a...~9..U-tl llUft~~l~d;:.\_,\_,9,..\_..\_\_...,,,Klft:,\_W- Gerência Executiva de Rea1stro de Atos E' Leoislacão ·- . dô Casa Ci vil do Governado 1

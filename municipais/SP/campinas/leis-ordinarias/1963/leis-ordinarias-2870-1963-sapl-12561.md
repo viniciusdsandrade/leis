@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 49/63 PROCESSO 1725
 fonte: "https://sapl.campinas.sp.leg.br/norma/12561"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12561/12561_texto_integral.pdf"
 sha256_fonte: "f6c7a6a0af25ee12a9effacfdc388081d20e16e66e3d99bdafe1655bf84d6f07"
-sha256_texto: "3f435ab43998274e25c9d8b9d65d82abeab03bc363e0596d71769d41467aa682"
+sha256_texto: "53cda127f14bba7cb3d554f97f5b3b3a2e2b1d63a274d239937db326f6d834cc"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,13 +25,13 @@ CONCEDE PENSÃO MENSAL A DONA MIQUELINA SPINA SAM MARTINE
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela lei nº 2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia a Dona Miquelina Spina Sam Martine, viúva do ex ­servidor municipal Antonio Sam Martine.
+**Artigo 1º** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela lei nº 2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia a Dona Miquelina Spina Sam Martine, viúva do ex -servidor municipal Antonio Sam Martine.
 
-§ Único ­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
+§ Único - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do benefício.
 
-**Artigo 2º** ­ As despesas com a execução desta lei correrão por conta de verba própria do orçamento vigente.
+**Artigo 2º** - As despesas com a execução desta lei correrão por conta de verba própria do orçamento vigente.
 
-**Artigo 3º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 22 de julho de 1963.
 

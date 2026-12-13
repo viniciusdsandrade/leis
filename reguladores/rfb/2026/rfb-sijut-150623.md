@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150623
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150623/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150623"
-sha256_texto: "cb0a5e45f198b68d7f6e16132e870a53c771509b161807bdacb943a3c486e0d7"
+sha256_texto: "b05ac7f9cd656767bcd0b3ca81b76d282ca4bc6eb78107c8eda3e483602e8929"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98122, de 14 de abril de 2026
@@ -101,7 +101,7 @@ Notas Explicativas da posição 19.05
 
 A) Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mesmo adicionados de cacau.
 
-Nesta posição estão compreendidos todos os produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos; os ingredientes mais vulgarmente utilizados são as farinhas de cereais, a levedura e o sal, embora possam conter igualmente outros ingredientes, tais como: glúten, fécula, farinhas de leguminosas, extrato de malte, leite, determinadas sementes como a da dormideira (papoula), cominho, anis (erva-doce), açúcar, mel, ovos, matérias gordas, queijos, fruta, cacau em qualquer proporção, carne, peixe, etc., e ainda os produtos designados por “melhoradores de panificação”. Estes últimos destinam- se, principalmente, a facilitar a manipulação da massa, a acelerar a sua fermentação, a melhorar as características ou a apresentação dos produtos e a prolongar a duração da sua conservação. Os produtos da presente posição podem também ser obtidos a partir de uma massa à base de farinha, sêmola ou pó de batata.
+Nesta posição estão compreendidos todos os produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos; os ingredientes mais vulgarmente utilizados são as farinhas de cereais, a levedura e o sal, embora possam conter igualmente outros ingredientes, tais como: glúten, fécula, farinhas de leguminosas, extrato de malte, leite, determinadas sementes como a da dormideira (papoula), cominho, anis (erva-doce), açúcar, mel, ovos, matérias gordas, queijos, fruta, cacau em qualquer proporção, carne, peixe, etc., e ainda os produtos designados por “melhoradores de panificação”. Estes últimos destinam-se, principalmente, a facilitar a manipulação da massa, a acelerar a sua fermentação, a melhorar as características ou a apresentação dos produtos e a prolongar a duração da sua conservação. Os produtos da presente posição podem também ser obtidos a partir de uma massa à base de farinha, sêmola ou pó de batata.
 
 Farinha, sêmola, pó, flocos, grânulos e pellets, de batata.
 

@@ -89,7 +89,7 @@ Redação de acordo com a Lei nº 14.640 de 15 de dezembro de 2023.
 Redação anterior de acordo com o art. 2º da Lei nº 11.483, de 10 de julho de 2009: "Parágrafo único - Em suas ausências ou nos seus impedimentos, o Procurador-Geral será substituído pelo Procurador mais antigo no cargo e, sucessivamente, o que tiver maior idade, passando o substituto a fazer jus, durante a substituição, à percepção do subsídio do cargo exercido."  
 Redação original: "Parágrafo único - Em caso de vacância e em suas ausências e impedimentos por motivo de licença, férias ou outro afastamento legal, o procurador-geral será substituído por um dos procuradores, observando-se a ordem de antigüidade no cargo, ou a maior idade, no caso de idêntica antigüidade, fazendo jus, na substituição, aos vencimentos do cargo exercido."
 
-**Art. 3º-A** - A Corregedoria de Contas é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas, incumbindo- lhe, dentre outras atribuições:
+**Art. 3º-A** - A Corregedoria de Contas é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas, incumbindo-lhe, dentre outras atribuições:
 
 **I** - realizar correições e inspeções, remetendo relatório reservado ao Colégio de Procuradores de Contas;
 

@@ -125,7 +125,7 @@ a) urbano, edificado. destinado à moradia própria ou de sua família, desde qu
 
 1 - o beneficiário não possua outro imóvel residencial;
 
-2 - a doação, a legação ou a participação na herança limite- se a esse bem;
+2 - a doação, a legação ou a participação na herança limite-se a esse bem;
 
 3-o valor do bem seja igual ou inferior a 1.250 (um mil, duzentas e cinqüenta) UPFs;
 

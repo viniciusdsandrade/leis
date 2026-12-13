@@ -33,7 +33,7 @@ II - consulta à comunidade escolar para escolha de Diretor;
 
 Art. 11.
 
-I - organizar e conduzir o processo de consulta à comunidade escolar para escolha do Diretor e Vi- ce-Diretor e do Conselho Escolar de acordo com as normas estabelecidas pela Secretaria de Estado da Educação- SEDUC;
+I - organizar e conduzir o processo de consulta à comunidade escolar para escolha do Diretor e Vice-Diretor e do Conselho Escolar de acordo com as normas estabelecidas pela Secretaria de Estado da Educação- SEDUC;
 
 **Art. 12.** O Conselho Escolar garantirá, em sua composição, a representação de todos os segmentos da comunidade escolar, escolhidos na consulta à comunidade, assegurando a proporcionalidade de 50% (cinqüenta por cento) para professores e demais funcionários da escola e 50% (cinqüenta por cento) para pais, estudantes e membros da comunidade.
 
@@ -179,7 +179,7 @@ c) Licenciatura;
 
 mesmos deverão cumprir a carga horária de 20 horas em outra Instituição da Rede Pública Estadual de Ensino, conforme sua habilitação em efetivo exercício na sala de aula.
 
-§ 2o. Independente de a Unidade Escolar oferecer atendimento aos anos iniciais do Ensino Funda mental, anos escolares finais do Ensino Fundamental e Médio admitir-se-á a candidatura de profissionais com escolarização mínima de licenciatura plena ou equivalente e/ou formação específica em nível de pós- graduação.
+§ 2o. Independente de a Unidade Escolar oferecer atendimento aos anos iniciais do Ensino Funda mental, anos escolares finais do Ensino Fundamental e Médio admitir-se-á a candidatura de profissionais com escolarização mínima de licenciatura plena ou equivalente e/ou formação específica em nível de pós-graduação.
 
 § 3o. Na Unidade Escolar onde não haja registro de inscrito, a escolha do Diretor e do Vice-Diretor será de responsabilidade do titular da Secretaria de Estado da Educação - SEDUC, nomeado por ato do Governador do Estado de Rondônia.
 
@@ -217,7 +217,7 @@ III - mãe e pai ou responsável legal do estudante menorde 18 (dezoito) anos, m
 
 **Art. 35.** Caberá à Secretaria de Estado da Educação instituir e nomear a Comissão Coordenadora Estadual encarregada pela organização, execução e avaliação do processo de consulta à comunidade para escolha de Diretores e Vice-Diretores, nas Escolas da Rede Pública Estadual de Ensino.
 
-**Parágrafo único.** Serão constituídas Comissões Regionais e Escolares com responsabilidade de or ganizar, acompanhar e avaliar a execução do processo de consulta à comunidade no âmbito da Coordena- doria Regional de Educação - CRE e da Unidade Escolar, respectivamente, observando:
+**Parágrafo único.** Serão constituídas Comissões Regionais e Escolares com responsabilidade de or ganizar, acompanhar e avaliar a execução do processo de consulta à comunidade no âmbito da Coordenadoria Regional de Educação - CRE e da Unidade Escolar, respectivamente, observando:
 
 I - a Comissão Regional será nomeada pela Secretaria de Estado da Educação - SEDUC, mediante indicação da Coordenadoria Regional de Educação - CRE/SEDUC; e
 
@@ -339,7 +339,7 @@ I - por descumprimento de quaisquer cláusulas do Termo de Compromisso e Respons
 
 II - por descumprimento no que diz respeito às atribuições e responsabilidades previstas no capítulo IV, desta Lei;
 
-III - em caso de se tornar impossibilitado, por motivos legais, de exercer a gestão dos recursos fi nanceiros encaminhados às escolas;
+III - em caso de se tornar impossibilitado, por motivos legais, de exercer a gestão dos recursos financeiros encaminhados às escolas;
 
 IV - em caso de, no exercício do cargo ou da função, ter cometido atos que comprometam o funcio namento regular da Escola;
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145681
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145681/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145681"
-sha256_texto: "51be843cf03efb55b617f5cf5b8fa95522a85e4dbeae8b0975f00a749b039982"
+sha256_texto: "30fd7a031741a07342996e0c612824991320f85af367c89ec7c0260e4e34e57f"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 139, de 13 de agosto de 2025
@@ -97,7 +97,7 @@ Decreto nº 10.343, de 8 de maio de 2020 Dispõe sobre a execução do Quadragé
 
 **Art. 1º** O Quadragésimo Quarto Protocolo Adicional ao Acordo de Complementação Econômica nº 14, firmado pela República Federativa do Brasil e pela República
 
-Argentina, em 2 de dezembro de 2019, anexo a este Decreto, será executado e cumprido integralmente em seus termos. (...) ACORDO DE COMPLEMENTAÇÃO ECONÔMICA Nº 14 CELEBRADO ENTRE A REPÚBLICA FEDERATIVA DO BRASIL E A REPÚBLICA ARGENTINA Quadragésimo Quarto Protocolo Adicional (...) RESOLVEM: Artigo 1º - Prorrogar, por tempo indeterminado, a vigência do Trigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 14 desde que não contrarie as disposições pactuadas no presente Protocolo, além de deixar sem efeito as disposições incluídas nos Quadragésimo, Quadragésimo Primeiro, Quadragésimo Segundo e Quadragésimo Terceiro Protocolos Adicionais e substituí- las pelas disposições que figuram no presente Protocolo.
+Argentina, em 2 de dezembro de 2019, anexo a este Decreto, será executado e cumprido integralmente em seus termos. (...) ACORDO DE COMPLEMENTAÇÃO ECONÔMICA Nº 14 CELEBRADO ENTRE A REPÚBLICA FEDERATIVA DO BRASIL E A REPÚBLICA ARGENTINA Quadragésimo Quarto Protocolo Adicional (...) RESOLVEM: Artigo 1º - Prorrogar, por tempo indeterminado, a vigência do Trigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 14 desde que não contrarie as disposições pactuadas no presente Protocolo, além de deixar sem efeito as disposições incluídas nos Quadragésimo, Quadragésimo Primeiro, Quadragésimo Segundo e Quadragésimo Terceiro Protocolos Adicionais e substituí-las pelas disposições que figuram no presente Protocolo.
 
 As disposições do “Acordo sobre a Política Automotiva Comum entre a República Argentina e a República Federativa do Brasil”, anexo ao Trigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 14 aplicar-se-ão, em sua totalidade, ao intercâmbio comercial de Produtos Automotivos entre as Partes, com as alterações efetuadas pelo presente Protocolo. (...) Artigo 12 - Substituir o Apêndice I do “Acordo sobre a Política Automotiva Comum entre a República Argentina e a República Federativa do Brasil”, anexo ao Trigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 14, pelo que consta do Apêndice I ao presente Protocolo Adicional. No artigo 1º do “Acordo sobre a Política Automotiva Comum entre a República Argentina e a República Federativa do Brasil”, anexo do Trigésimo Oitavo Protocolo Adicional ao Acordo de Complementação Econômica nº 14, onde se lê “NCM - SH 2007”, leia-se “NCM - SH 2017”. (...)
 

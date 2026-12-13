@@ -239,7 +239,7 @@ Prazo de Captação: 06/03/2023 à 31/12/2023
 
 Resumo do Projeto: O projeto "Desafio 2030" tem como objetivo realizar uma exposição de arte com realidade aumentada, que ajude na disseminação dos 17 Objetivos do Desenvolvimento Sustentável da ONU. Como contrapartida social serão realizadas ações educativas para alunos e professores da rede pública com a temática.
 
-230853 - Efêmero - Festival Experimental de Fotografia - 2Âª Ed.
+230853 - Efêmero - Festival Experimental de Fotografia - 2ª Ed.
 
 DAYANE ARAUJO BILHAR
 

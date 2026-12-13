@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1959
 
-LEI N. 2013 de 2 de Abril Autoriza o Govêrno do Esta- do a abrir o crédito especial de Ciạiento 50.000,00, destinado a auxillar Cultural e Artístico Ma- naíra", no município de Piancó.
+LEI N. 2013 de 2 de Abril Autoriza o Govêrno do Estado a abrir o crédito especial de Ciạiento 50.000,00, destinado a auxillar Cultural e Artístico Ma- naíra", no município de Piancó.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria das Finanças, o crédito especial de C$ 50.000,00 (cinquenta mil cruzeiros), destinado a auxiliar o "Centro Cultural e Artístico Manaíra", na construção do "Cine Manafra", no município de Piancó.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1959, 712 da Froclamação da Repú- blica. Sane
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1959, 712 da Froclamação da República. Sane
 
 PUBLICADO NO DIO. ТЕТА ІЛІА Fm 3/ Y / 1959

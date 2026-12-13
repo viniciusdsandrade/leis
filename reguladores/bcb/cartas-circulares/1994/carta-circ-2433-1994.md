@@ -22,13 +22,13 @@ As Administradoras de Consorcio de Bens Moveis
 
 Operacoes de Consorcios - Institui novo modelo a ser preenchido em substituicao ao anexo a Circular 2.071, de 31.10.91.
 
-Tendo em vista as modificacoes ocorri- das na regulamentacao das operacoes de consorcio, fica o anexo a Circular 2.071 e sua instrucao de preenchimento, de 31.10.91, substituidos pelo modelo presente.
+Tendo em vista as modificacoes ocorridas na regulamentacao das operacoes de consorcio, fica o anexo a Circular 2.071 e sua instrucao de preenchimento, de 31.10.91, substituidos pelo modelo presente.
 
 2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia (DF), 10 de janeiro de 1994
 
-Departamento de Estudos Espe- ciais e Acompanhamento do Sis- tema Financeiro
+Departamento de Estudos Especiais e Acompanhamento do Sistema Financeiro
 
 Geraldo Santos Leite Sampaio Chefe, em exercicio
 

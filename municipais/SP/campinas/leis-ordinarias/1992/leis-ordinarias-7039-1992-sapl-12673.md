@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12673"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12673/12673_texto_integral.pdf"
 sha256_fonte: "3aa3a951270ba20fc2d41b80f0d64137c76a684227a0ed269532f049c6104780"
-sha256_texto: "93c3d96910bb32e49f617139dee77e7535c9454d085ce06dc1c3aa821276de02"
+sha256_texto: "b46f74780e2213ea00bd9e22248bcb9e630d4349d85901bddf45c0abb5c46b1f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA ADA DE OLIVEIRA” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Ada de Oliveira” a Rua L da Vila Palmeiras, continuação, com início na Rua A e término na Rua N do esmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Ada de Oliveira” a Rua L da Vila Palmeiras, continuação, com início na Rua A e término na Rua N do esmo loteamento.
 
-**Artigo 2º** ­ esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Junho de 1992
 

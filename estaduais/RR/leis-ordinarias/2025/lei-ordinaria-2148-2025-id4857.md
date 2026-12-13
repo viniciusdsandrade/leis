@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Lei Ordinária"
 numero: "2148"
 data: 2025-03-13
-ementa: "Dispõe sobre a organização e ordenação do uso do solo e fixação da faixa de domínio de rodovias estaduais de Roraima​."
+ementa: "Dispõe sobre a organização e ordenação do uso do solo e fixação da faixa de domínio de rodovias estaduais de Roraima."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.rr.leg.br/norma/4857"

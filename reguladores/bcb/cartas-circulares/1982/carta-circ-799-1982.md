@@ -82,7 +82,7 @@ XI - na hipótese prevista na alínea "a-IV" do item 1, até o 10° dia subseqü
 
 XII - na hipótese prevista na alínea "j" do item 1, até o 10° dia subseqüente ao da ocorrência:
 
-XIII - no caso de operação não liquidada no vencimento, com relação à qual o imposto devido tenha sido calculado pela aplicação da alíquota de 0,6% (seis décimos por cento) ao mês sobre a base de cálculo, ocorrerá nova cobrança do imposto, mediante aplicação da mesma ali- quota sobre o valor da obrigação vencida, quando do pagamento ou da transferência para "Créditos em Liquidação";
+XIII - no caso de operação não liquidada no vencimento, com relação à qual o imposto devido tenha sido calculado pela aplicação da alíquota de 0,6% (seis décimos por cento) ao mês sobre a base de cálculo, ocorrerá nova cobrança do imposto, mediante aplicação da mesma aliquota sobre o valor da obrigação vencida, quando do pagamento ou da transferência para "Créditos em Liquidação";
 
 XIV - a nova cobrança referida no inciso anterior somente ocorrerá quando o valor da obrigação vencida for superior a 3 (três) vezes o maior valor de referência vigente no Pais e se o atraso exceder a 5 (cinco) dias corridos, computando-se, para efeito de cálculo do tributo, os dias decorridos desde o vencimento;
 

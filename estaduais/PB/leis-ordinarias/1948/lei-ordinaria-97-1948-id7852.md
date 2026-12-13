@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica o Poder Executivo autoriz ad o a abrir, no corrente exercício, o crédito especial de cem mil cruzeiros (@$ 100.000,00), destinado e construção de um açude, na vila de Pedra Lavrada, município de Picuí, de acôrdo com a lei n° 58, de 3 de Dezembro de 1947.
 
-**Art. 2°** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 60ª da Proclamação da República. Cased ligues estelaça brecho -COT-
+**Art. 2°** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 60ª da Proclamação da República. Cased ligues estelaça brecho -COT-
 
 Publicado no dia 28 de agosto de 1948 no DIARIO OFICIAL do Estado. Secretaria do Govêrno, 29 de agosto. de 1948. SECRETÁRIO

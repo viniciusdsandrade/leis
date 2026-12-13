@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 27 de
 
-LEI N.°3.171 de 1964 maio Transforma o Serviço Espe cial de Assistência Técnica aos Muni- cípios (SETMA) em Departamento de Assistência Técnica aos Municípios.. (DATM) e dispõe sôbre a sua nova es trutura.
+LEI N.°3.171 de 1964 maio Transforma o Serviço Espe cial de Assistência Técnica aos Municípios (SETMA) em Departamento de Assistência Técnica aos Municípios.. (DATM) e dispõe sôbre a sua nova es trutura.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reorganizado o Serviço Especial de Assistên cia Técnica aos Municípios (SETMA), criado pela Lei n° 2. 750, de 2 de Janei- ro de 1962, que passa a denominar-se Departamento de Assistência Técnica aos Municípios (DATM).
+**Art. 1º** - Fica reorganizado o Serviço Especial de Assistên cia Técnica aos Municípios (SETMA), criado pela Lei n° 2. 750, de 2 de Janeiro de 1962, que passa a denominar-se Departamento de Assistência Técnica aos Municípios (DATM).
 
-**Art. 2º** - O DATM, diretamente subordinado à Secretaria do Interior e Justiça, é o órgão de ligação entre o Govêrno Estadual e os Gover - nos Municipais e se destina a prestar às municipalidades paraibanas que a soli- citarem, a assistência técnica referida no art. 24, da Constituição Federal e no art. 83, da Constituição do Estado.
+**Art. 2º** - O DATM, diretamente subordinado à Secretaria do Interior e Justiça, é o órgão de ligação entre o Govêrno Estadual e os Gover - nos Municipais e se destina a prestar às municipalidades paraibanas que a solicitarem, a assistência técnica referida no art. 24, da Constituição Federal e no art. 83, da Constituição do Estado.
 
 **Art. 3º** - O Departamento de Assistência Técnica aos Muni- nicípios compreende:
 
@@ -39,7 +39,7 @@ c) Divisão de Assistência Orçamentária e Contábil, encarregada de ins truir
 
 d) Divisão de Urbanismo, Planejamento e Estudos, responsável pela as sistência aos núcleos urbanos das comunas, quer estudando o zoneamento, quer e laborando planos diretores, cartas da cidade ou distribuindo modelos de Código de Posturas;
 
-e) Divisão de Organização de Administração Municipal, a fim de pres - tar assistência no tocante aos problemas de aplicação da moderna técnica adminis trativa, inclusive o da formação e aperfeiçoamento do pessoal dos quadros muni- cipais.
+e) Divisão de Organização de Administração Municipal, a fim de pres - tar assistência no tocante aos problemas de aplicação da moderna técnica adminis trativa, inclusive o da formação e aperfeiçoamento do pessoal dos quadros municipais.
 
 **§ 19** - Para efeito de administração interna, ficam criados o Serviço de Biblioteca e Documentação e o Serviço de Administração.
 
@@ -63,7 +63,7 @@ c) Secção de Contabilidade Interna.
 
 **Art. 4º** - O cargo de Superintendente do Serviço Especial de Assistência Técnica aos Municípios, criado, no Quadro Permanente do Estado, pe
 
-lo art. 89, da Lei n° 2. 750, de 2 de Janeiro de 1962, passa a denominar-se Dire- tor do Departamento de Assistência Técnica aos Municípios, também, isolado, de provimento em comissão e classificado no nível F-27.
+lo art. 89, da Lei n° 2. 750, de 2 de Janeiro de 1962, passa a denominar-se Diretor do Departamento de Assistência Técnica aos Municípios, também, isolado, de provimento em comissão e classificado no nível F-27.
 
 Parágrafo Único - O Diretor do DATM é considerado Assessor do Govêrno do Estado, para assuntos municipais.
 

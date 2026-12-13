@@ -27,4 +27,4 @@ O Presidente de Assembléda Pas cabar que o Padar Legia- Lativo do Estado dearot
 
 **Art. 9°** Fica o Podas Executivo autorizado a oriar na Dia- trito ora crtado uma Sub-Delegacia de Palácia e va Cartório de Registro ' de nascimento e Obito de pessses naturala.
 
-**Art. 49** - Este Lai entrará e virar na data de sua publi- cação, revogadas de disposiçõos em contrétio. Pago de Assembléia Legialativa do Estado da Paraiba, e João Passos, 19 de: março: de 1970. ANTONIO N EDRE TAVNES I VERCIO PIRES DE SOUZA 2ª Secretário
+**Art. 49** - Este Lai entrará e virar na data de sua publicação, revogadas de disposiçõos em contrétio. Pago de Assembléia Legialativa do Estado da Paraiba, e João Passos, 19 de: março: de 1970. ANTONIO N EDRE TAVNES I VERCIO PIRES DE SOUZA 2ª Secretário

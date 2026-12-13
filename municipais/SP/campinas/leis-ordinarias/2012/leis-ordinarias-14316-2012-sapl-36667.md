@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANGEL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36667"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36667/36667_texto_integral.pdf"
 sha256_fonte: "c60c793e44b4c1e23a86c2f6a87aed639de26dd0b68372e770e100f2f0467fb5"
-sha256_texto: "6cb8b6e7e94919475b4af050e7c22c42ca0beed4f95c25f191351cec06cd7047"
+sha256_texto: "1cef0c8a0ecd0675395fe9c3454bac4c42afbfd62a79f8e9dbfe6e1d9d75069b"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2º** -.....................................................................................................
 
-**§ 3º** Efetuada opção por parte do Agente Comunitário de Saúde em permanecer atuando junto à área original, nos termos do parágrafo anterior, e após a anuência por parte da Secretaria Municipal de Saúde, considerar-se-á a vaga em referência como designada ao proﬁssional.
+**§ 3º** Efetuada opção por parte do Agente Comunitário de Saúde em permanecer atuando junto à área original, nos termos do parágrafo anterior, e após a anuência por parte da Secretaria Municipal de Saúde, considerar-se-á a vaga em referência como designada ao profissional.
 
 **§ 4º** O permissivo legal constante nos parágrafos acima é aplicável aos Agentes Comunitários de Saúde a partir da data de sua contratação, mesmo que esta tenha ocorrido em data anterior à promulgação da presente Lei.
 

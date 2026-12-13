@@ -66,5 +66,3 @@ TOTAL NCR$ 48.000,00
 2 - Recursos para o Fundo de Expansão destinado ao financiamento de aquisição de módulo rural....................... 48.000,00 .................. 48.000,00
 
 TOTAL............................................ NCR$ 48.000,00
-
-SEITE \\\*Arabisch 2

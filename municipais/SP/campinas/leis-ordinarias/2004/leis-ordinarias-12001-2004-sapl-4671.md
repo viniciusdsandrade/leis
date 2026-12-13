@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4671"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4671/4671_texto_integral.pdf"
 sha256_fonte: "dd7da59549d36da9ba0df536f764ea9338ccaae3f331dd5811f341892d8e8249"
-sha256_texto: "1d2ff946455069474d15abf624cb4c9b9c82d405f63015c160260701427bbb2e"
+sha256_texto: "d22de1b6b5c61b7cc7e5c3e2785e89921895219352d49c276ce1acae67cc3063"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.001 DE 22 DE JUNHO DE 2004 DISPÕE SOBRE A DENOMINAÇÃO DO CENTRO M
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominado CEMEI Dr. Ruy de Almeida Barbosa, o Centro Municipal de Educação Infantil localizado na Rua Benjamin Moloise, esquina com a Rua Plínio Salgado, no Conjunto Habitacional Parque Itajaí.
+**Art. 1º** - Fica denominado CEMEI Dr. Ruy de Almeida Barbosa, o Centro Municipal de Educação Infantil localizado na Rua Benjamin Moloise, esquina com a Rua Plínio Salgado, no Conjunto Habitacional Parque Itajaí.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 22 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 55578/93 Autoria: Prefeitura Municipal de Campinas.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 22 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 55578/93 Autoria: Prefeitura Municipal de Campinas.

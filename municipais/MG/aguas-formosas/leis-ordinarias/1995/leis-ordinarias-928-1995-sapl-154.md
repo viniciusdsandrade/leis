@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.aguasformosas.mg.leg.br/norma/154"
 fonte_texto: "https://sapl.aguasformosas.mg.leg.br/ta/4/text"
 sha256_fonte: "33c907fe28c0ad224a9c598a511ee223a3d93bfbbad239b6f8f9c66859a349c4"
-sha256_texto: "e02f7271d2afa2a0fcfd2633c55afb44cadf2449c0e1ef5ddf3e06aa24f2bc5b"
+sha256_texto: "e4ba10f5e2d8bf50cddfd8245ddd2de2b7f226f41e11860997827fba75fb242f"
 capturado_em_fonte: "2026-10-21T05:00:24.437139-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -34,7 +34,7 @@ Fica criada neste Município, ajuda de custo para Promotor de Justiça e Juiz de
 
 Parágrafo único
 
-A ajuda de custo a que se refere o art. destinar- se-a a pagamento de hospedagem e aluguel residencial.
+A ajuda de custo a que se refere o art. destinar-se-a a pagamento de hospedagem e aluguel residencial.
 
 
 Art. 2º.

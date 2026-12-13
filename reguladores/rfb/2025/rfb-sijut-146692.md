@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146692
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146692/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146692"
-sha256_texto: "af8653c0b1daf4523ab099f92c7defc370af05fea204d06142a84ed5b388cecc"
+sha256_texto: "3c8fff316da58a332b283f5e9654a5daaa53c6b0cbacfffedbc810879cc11d4b"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4047, de 23 de setembro de 2025
@@ -326,7 +326,7 @@ CONCLUSÃO
 
 30. Diante do exposto, tendo em vista a orientação firmada pelas Soluções de Consulta Cosit nº 253, de 2023, e nº 169, de 2021, conclui-se que as subvenções para investimentos, inclusive mediante isenção ou redução de impostos, podem ser excluídas das bases de cálculos da
 
-Contribuição para o PIS/Pasep e da Cofins nos termos do art. 1º, § 3º, X, da Lei nº 10.637, de 30 de dezembro de 2002, e o art. 1º, § 3º, IX, da Lei nº 10.833, de 29 de dezembro de 2003. Para tal, deve- se observar a necessidade de que a subvenção tenha sido concedida como estímulo à implantação ou expansão de empreendimento econômico de que trata o art. 30 da Lei nº 12.973, de 2014. Ressalta-se que, neste caso, não há dispositivo legal que vincule tal exclusão ao registro das subvenções em reservas de incentivos fiscais (reserva de lucros a que se refere o art. 195-A da Lei nº 6.404, de 1976). 31. Todavia, no presente caso, a Consulente não demonstrou que os atos normativos indicados, ao instituírem os benefícios fiscais de ICMS, os concederam como estímulo à implantação ou expansão de empreendimentos econômicos, exigência imposta pela legislação para usufruir do benefício fiscal. É o entendimento. Encaminhe-se para procedimento próprio. Assinatura digital SAULO LOUREIRO DUBOURCQ SANTANA Auditor-Fiscal da Receita Federal do Brasil
+Contribuição para o PIS/Pasep e da Cofins nos termos do art. 1º, § 3º, X, da Lei nº 10.637, de 30 de dezembro de 2002, e o art. 1º, § 3º, IX, da Lei nº 10.833, de 29 de dezembro de 2003. Para tal, deve-se observar a necessidade de que a subvenção tenha sido concedida como estímulo à implantação ou expansão de empreendimento econômico de que trata o art. 30 da Lei nº 12.973, de 2014. Ressalta-se que, neste caso, não há dispositivo legal que vincule tal exclusão ao registro das subvenções em reservas de incentivos fiscais (reserva de lucros a que se refere o art. 195-A da Lei nº 6.404, de 1976). 31. Todavia, no presente caso, a Consulente não demonstrou que os atos normativos indicados, ao instituírem os benefícios fiscais de ICMS, os concederam como estímulo à implantação ou expansão de empreendimentos econômicos, exigência imposta pela legislação para usufruir do benefício fiscal. É o entendimento. Encaminhe-se para procedimento próprio. Assinatura digital SAULO LOUREIRO DUBOURCQ SANTANA Auditor-Fiscal da Receita Federal do Brasil
 
 ORDEM DE INTIMAÇÃO
 

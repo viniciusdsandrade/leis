@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/50735"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50735/50735_texto_integral.pdf"
 sha256_fonte: "5f22eda3fc24cc1c2911d901efb54678e570dd79a2199afba67976a13b18df4d"
-sha256_texto: "d62ede8823a1a5b42546439bc7304fff3a04ae5215bda61c731ea7fcf5c0d4e8"
+sha256_texto: "a73bfc0bba2f675d33f4e81968899119bd2d400ee813d4665723ac82d2b85d09"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Denomina Praça Victor Hugo Silva de Oliveira uma praça pública do município 
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica denominada Praça Victor Hugo Silva de Oliveira a Praça 21 (Quarteirão 7877, Código Cartográfi co 3322.5141.0156, com área de 260,00m²) do loteamento Parque Santa Bárbara - 1ª Parte, situada entre a Rua Mário Erbolato (Ruas 01 e 03) e a Rua Álvaro Ferreira da Costa (Rua 07), no mesmo loteamento.
+**Art. 1º** Fica denominada Praça Victor Hugo Silva de Oliveira a Praça 21 (Quarteirão 7877, Código Cartográfico 3322.5141.0156, com área de 260,00m²) do loteamento Parque Santa Bárbara - 1ª Parte, situada entre a Rua Mário Erbolato (Ruas 01 e 03) e a Rua Álvaro Ferreira da Costa (Rua 07), no mesmo loteamento.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

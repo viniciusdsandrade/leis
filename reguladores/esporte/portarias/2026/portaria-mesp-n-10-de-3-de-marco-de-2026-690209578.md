@@ -134,7 +134,7 @@ a) para projetos de realização de evento: data e local previstos, duração, b
 
 b) para projetos de continuidade: indicação do projeto executado ou em execução, destacando as alterações propostas;
 
-II - descrição sucinta do objeto e dos objetivos do projeto, garantindo- se a coesão entre os objetivos, as metas e o orçamento analítico;
+II - descrição sucinta do objeto e dos objetivos do projeto, garantindo-se a coesão entre os objetivos, as metas e o orçamento analítico;
 
 III - quantificação e apontamento, nas metas, dos indicadores e seus instrumentos de verificação;
 

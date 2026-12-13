@@ -21,8 +21,8 @@ LEI Nº 770 de 22 de agôsto de 1952 Fixa gratificações.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - E fixada en 0$ 5,00 (cinco cruzeiros) diários a gratificação devida aos radiotelegrafistas da Polícia Mi- litar do Estado, a partir de le de Janeiro do corrente ano.
+**Art. 12** - E fixada en 0$ 5,00 (cinco cruzeiros) diários a gratificação devida aos radiotelegrafistas da Polícia Militar do Estado, a partir de le de Janeiro do corrente ano.
 
-**Art. 28** - As despesas com a execução da presen- te Lei correrao por conta da Verba 1 - Pessoal - 8211 - 18, letra D - do Orçamento vigente - Gratificações aos radiotelegrafistas da Policia Militar.
+**Art. 28** - As despesas com a execução da presente Lei correrao por conta da Verba 1 - Pessoal - 8211 - 18, letra D - do Orçamento vigente - Gratificações aos radiotelegrafistas da Policia Militar.
 
-**Art. 39** - Revogam-se as disposições em contrá - r10. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 22 de agôsto de 1952; 649 da Proclamaçao da República. JOSE AMERICO Osías Nacre Gomes João Jurema (Publicada no "Diário Oficial" de 26.8.52). "M..."M... Lil Hº 771, de 22 de agôsto de 1952 Abre o crédito especial de ..... 0$ 40.000,00, para fins que especifica.
+**Art. 39** - Revogam-se as disposições em contrá - r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 649 da Proclamaçao da República. JOSE AMERICO Osías Nacre Gomes João Jurema (Publicada no "Diário Oficial" de 26.8.52). "M..."M... Lil Hº 771, de 22 de agôsto de 1952 Abre o crédito especial de ..... 0$ 40.000,00, para fins que especifica.

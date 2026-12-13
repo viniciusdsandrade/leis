@@ -43,7 +43,7 @@ VII - responsabilidade social; e
 
 VIII - responsabilidade ambiental.
 
-**Art. 4°.** O PPP será desenvolvido por meio de adequado planejamento, que definirá as prioridades quanto à implantação, expansão, melhoria, gestão ou exploração de bens, serviços, atividades, infra- estruturas, estabelecimentos ou empreendimentos públicos.
+**Art. 4°.** O PPP será desenvolvido por meio de adequado planejamento, que definirá as prioridades quanto à implantação, expansão, melhoria, gestão ou exploração de bens, serviços, atividades, infra-estruturas, estabelecimentos ou empreendimentos públicos.
 
 **Parágrafo único.** A execução dos projetos de parcerias público-privadas deverá ser acompanhada permanentemente para avaliação de sua eficiência, por meio de critérios objetivos previamente definidos.
 

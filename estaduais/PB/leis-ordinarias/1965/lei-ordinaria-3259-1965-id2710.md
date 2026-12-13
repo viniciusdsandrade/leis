@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. DE 19 65
 
 LEI N.°3.259, DE 19 DE JANEIRO Fixe os limites do m nicípio de Ibiare e de outras providencias.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - O Municipio de Ibiara terá os seus linites com o Municipio de Santana de Mangucira, assim fixa - довз AO LESTE - Partindo da propriedade Serra Arag ca seguindo rumo oeste pelo limite do sitio logradouro no di visor das águas até o Olho D'Ázua sêco, continuendo dai divi dinão o sítio Limoeiro, rumo certo à estrada carroçável, con tinuando por esta, dividindo o Sítio Calunga, até alcançar a
 

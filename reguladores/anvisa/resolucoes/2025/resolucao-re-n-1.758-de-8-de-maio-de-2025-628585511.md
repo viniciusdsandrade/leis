@@ -382,7 +382,7 @@ Alça de polipectomia
 
 Intermariner do Brasil Comercio, Importação e Exportação Ltda / 28.931.770/0001-77
 
-G-IVF
+G-IVF™
 
 25351.080444/2024-47 / 82592930012
 
@@ -736,7 +736,7 @@ SPECIMEN GATE LABORATORY PN 5002-0180
 
 80035 - EQUIPAMENTO - Cancelamento de registro ou notificação a pedido da empresa / 0572678258
 
-Dengucheck - WB - PN 502010010
+Dengucheck™ - WB - PN 502010010
 
 25351.572212/2022-59 / 10298910179
 

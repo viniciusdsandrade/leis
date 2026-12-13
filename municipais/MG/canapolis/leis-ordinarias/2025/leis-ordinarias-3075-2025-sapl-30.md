@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canapolis.mg.leg.br/norma/30"
 fonte_texto: "https://sapl.canapolis.mg.leg.br/media/sapl/public/normajuridica/2025/30/lei_3075-2025_-_autoriza_o_municipio_de_canapolis-mg_a_abrir_creditos_adicionais_suplementares_no_orcamento_de_2025_e_da_outras_providencias.pdf"
 sha256_fonte: "bf98aabb6d1a1e8207f9e876ed309a6717163f5a592857ba6e8ee2220f8e28a5"
-sha256_texto: "2873281036fb16986fd902a97e0106d83cc4cd56fffd3519230d438feda113f6"
+sha256_texto: "a86bc7e484ae46539259493a629c4d135cc07d4bba7e27f8645658b0afdd22d5"
 baixado_em: "2026-10-16"
 ---
 
@@ -37,7 +37,7 @@ III – o Superávit Financeiro apurado em balanço patrimonial do exercício an
 
 **Art. 2º.** O crédito suplementar referidos no artigo anterior serão desdobrados ao nível de elemento de despesa segundo a modalidade de aplicação e recurso, através de Decreto Municipal, e serão, exclusivamente, abertos no Grupo de Natureza da Despesa – Pessoal e Encargos Sociais.
 
-**Art. 3º.** Esta Lei entra em vigor na data de sua publicação, revogando- se as disposições em contrário.
+**Art. 3º.** Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Prefeitura Municipal de Canápolis - MG, 23 de dezembro de 2025. Assinado de forma digital por ENIVANDER ALVES DE ENIVANDER ALVES DE MORAIS:72406070620 MORAIS:72406070620 Dados: 2025.12.23 14:19:46 -03'00'
 

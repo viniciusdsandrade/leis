@@ -234,7 +234,7 @@ Presidente
 | Grupo de Atividade (atribuições) 2: Realizar o tratamento de matéria-prima, emissões atmosféricas, efluentes líquidos e de resíduos sólidos. |  |  |
 | --- | --- | --- |
 | DETALHAMENTO DA ATIVIDADE | COMPONENTES CURRICULARES |  |
-| 2.1 | Realizar a produção e o tratamento dos produtos químicos de origem animal, vegetal ou mineral, utilizados na operação e nos processamentos químicos e físico- químicos, utilizados nas etapas das indústrias de transformação, desde a matéria- prima, incluindo derivados, até o produto final. | QG/QI; QO; FQ; PQ; FT/OP |
+| 2.1 | Realizar a produção e o tratamento dos produtos químicos de origem animal, vegetal ou mineral, utilizados na operação e nos processamentos químicos e físico-químicos, utilizados nas etapas das indústrias de transformação, desde a matéria-prima, incluindo derivados, até o produto final. | QG/QI; QO; FQ; PQ; FT/OP |
 | 2.2 | Realizar a produção e o tratamento dos produtos químicos de origem animal, vegetal ou mineral, utilizados na operação e nos processamentos bioquímicos e biotecnológicos utilizados nas etapas das indústrias de transformação, desde a matéria-prima, incluindo derivados, até o produto final. | QG; QO; BB; BA/BT; MB; PQ/PB |
 | 2.3 | Realizar o controle de qualidade de processos químicos e físico-químicos utilizados nas etapas de produção das indústrias de transformação, desde a matéria-prima, incluindo derivados, até o produto final. | QG/QI; QA; QO;FQ; PQ/FT/OP |
 | 2.4 | Realizar o controle de qualidade de processos bioquímicos e biotecnológicos utilizados nas etapas de produção das indústrias de transformação, desde a matéria-prima, incluindo derivados, até o produto final. | QG; QA; QO; BB; MB; PQ/PB; FT/OP; BA/BT |

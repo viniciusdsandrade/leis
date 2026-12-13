@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 966, DE 9 DE JANEIRO DE 2018. Altera e acrescenta dispositivos da Lei Com- plementar n° 731, de 30 de setembro de 2013, que "Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da As- sembleia Legislativa do Estado de Rondônia.
+LEI COMPLEMENTAR N° 966, DE 9 DE JANEIRO DE 2018. Altera e acrescenta dispositivos da Lei Complementar n° 731, de 30 de setembro de 2013, que "Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar:
 
-**Art. 1°.** As Tabelas V e VI, do Anexo III - Estrutura de Classes, Referências e Vencimentos Básicos, e o Anexo V - Cargos em Extinção, da Lei Complementar n° 731, de 30 de setembro de 2013, que "Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia", passam a vi- gorar da seguinte forma: TABELA V 1° de novembro de 2017 a 31 de dezembro de 2017 Atividades Mé- Ensino Fun- dicas, Odontó- Atividade de Referência Atividade de Atividades Le- Atividades de logas, de En- Apoio Técnico damental em gislativas Suporte Apoio Especializado Extinção fermagem e Psicóloga Nível Superior com Nível Médio Especi- Nível Funda- Nível Superior Nível Superior Nivel Médio Registro Profissional alizado mental 10.038,14 8.754,06 14.554,99 21.809,25 7.470,26 5.559,36
+**Art. 1°.** As Tabelas V e VI, do Anexo III - Estrutura de Classes, Referências e Vencimentos Básicos, e o Anexo V - Cargos em Extinção, da Lei Complementar n° 731, de 30 de setembro de 2013, que "Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia", passam a vigorar da seguinte forma: TABELA V 1° de novembro de 2017 a 31 de dezembro de 2017 Atividades Mé- Ensino Fun- dicas, Odontó- Atividade de Referência Atividade de Atividades Le- Atividades de logas, de En- Apoio Técnico damental em gislativas Suporte Apoio Especializado Extinção fermagem e Psicóloga Nível Superior com Nível Médio Especi- Nível Funda- Nível Superior Nível Superior Nivel Médio Registro Profissional alizado mental 10.038,14 8.754,06 14.554,99 21.809,25 7.470,26 5.559,36
 
 IV 5.244,68 20.574,77 9.469,9ął 13.731,13
 
@@ -55,7 +55,7 @@ Major Amarante 390 Arigolândia Porto Velho RO.
 
 Major Amarante 390 Arigolândia Porto Velho RO
 
-TABELA VI A partir de 1° de Outubro de 2018 Atividades Mé- dicas, Odontó- Atividade de Ensino Fun- Atividades Atividades de Referência Atividade de logas, de En- Apoio Técnico damental em Legislativas Suporte Apoio fermagem e Especializado Extinção Psicóloga Nível Superior Nível Médio Espe- Nível Fundamen- com Registro Nível Superior Nível Superior Nível Médio cializado tal Profissional 25.730,11
+TABELA VI A partir de 1° de Outubro de 2018 Atividades Médicas, Odontó- Atividade de Ensino Fun- Atividades Atividades de Referência Atividade de logas, de En- Apoio Técnico damental em Legislativas Suporte Apoio fermagem e Especializado Extinção Psicóloga Nível Superior Nível Médio Espe- Nível Fundamen- com Registro Nível Superior Nível Superior Nível Médio cializado tal Profissional 25.730,11
 
 11.842,šîŘ 10.327,91 18.201,97 8.813,25 6.558,83 11.172,4Ęł 24.273,70
 
@@ -137,7 +137,7 @@ Major Amarante 390 Arigolândia Porto Velho|RO.
 
 "Art. 47-A. A Tabela de Atividades de Apoio Técnico Especializado somente se aplica aos servidores ativos e inativos detentores dos cargos Técnico em Artes Gráficas, Técnico em Contabilidade, Técnico em Eletrônica, Técnico em Enfermagem, Técnico em Laboratório, Técnico em Programa de Sistema, Revisor Legislativo I e Técnico em Tele- foniaẠạẠạ
 
-**Art. 3°.** As Tabelas I-A, II-A, III-A, IV-A, V-A e VI-A do Anexo III da Lei Com- plementar n° 731, de 2013, passam a integrar as Tabelas V e VI do Anexo III da mesma
+**Art. 3°.** As Tabelas I-A, II-A, III-A, IV-A, V-A e VI-A do Anexo III da Lei Complementar n° 731, de 2013, passam a integrar as Tabelas V e VI do Anexo III da mesma
 
 Lei Complementar, com as alterações dada por esta Lei Complementar.
 

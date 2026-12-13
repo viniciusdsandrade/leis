@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/26008"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/26008/resolucao_no_842_res._1027_e_1028sem_indice.pdf"
 sha256_fonte: "deba6774ceb9cbf155eaea2b507aeb37e534948850bfb338164bb2c5afeb76fa"
-sha256_texto: "6bb0dc5aaa83193980c0af9bac2b50b17bce83e20d0d5b6871d6e1fecb04f90a"
+sha256_texto: "34bfd2716feeb106afbfaeb65f7ccbb70d6ffd957ff0123917bbd1cb58030993"
 baixado_em: "2026-10-30"
 ---
 
@@ -607,7 +607,7 @@ IV - anotar o tempo que o orador ocupar a tribuna, quando for o caso, bem como, 
 
 **§ 2º** Aprovado por maioria absoluta o projeto de resolução aludido, serão sorteados 3 (três) vereadores para compor a Comissão de Investigação e Processante, que se reunirá dentro das 48 (quarenta e oito)
 
-horas seguintes, sob a presidência do mais idoso de seus membros, para eleição do presidente, vice- presidente e relator, bem como, para dar início aos trabalhos pertinentes.
+horas seguintes, sob a presidência do mais idoso de seus membros, para eleição do presidente, vice-presidente e relator, bem como, para dar início aos trabalhos pertinentes.
 
 **§ 3º** Não poderão fazer parte da Comissão o acusado ou acusados, o denunciante ou denunciantes, porém, poderão acompanhar todos os atos e diligências da Comissão Processante, salvo as oitivas.
 
@@ -741,7 +741,7 @@ c) as proposições que fixarem os salários, vantagens e benefícios dos servid
 
 II - elaborar a redação final:
 
-a) do projeto da lei orçamentária; do projeto de lei sobre os subsídios do Prefeito, do Vice- prefeito e dos secretários municipais;
+a) do projeto da lei orçamentária; do projeto de lei sobre os subsídios do Prefeito, do Vice-prefeito e dos secretários municipais;
 
 b) do projeto de resolução que disponha sobre os subsídios dos(as) vereadores(as) e do Presidente da Câmara.
 
@@ -765,7 +765,7 @@ e) meios de comunicação. (Alterado pela Resolução nº 858/2011.)
 
 a) relativas à saúde pública e à assistência social;
 
-b) atinentes à prestação, pelo Município, de assistência médico-hospitalar e de seus serviços de pronto- socorro à população;
+b) atinentes à prestação, pelo Município, de assistência médico-hospitalar e de seus serviços de pronto-socorro à população;
 
 c) que digam respeito às condições sanitárias de produção e comercialização de gêneros alimentícios;
 
@@ -879,7 +879,7 @@ b) sugestões de iniciativa legislativa apresentadas por associações e órgão
 
 c) pareceres técnicos, exposições e propostas oriundas de entidades científicas e culturais e outras;
 
-II - adequar tecnicamente a sugestão legislativa aprovada por votação no âmbito da Comissão e remetê- la à Mesa Diretora para tramitação normal, arquivando-a caso não seja aprovada.
+II - adequar tecnicamente a sugestão legislativa aprovada por votação no âmbito da Comissão e remetê-la à Mesa Diretora para tramitação normal, arquivando-a caso não seja aprovada.
 
 **Art. 52.** Compete à Comissão de Defesa dos Direitos da Criança, do Adolescente e da Juventude: (Nova Redação dada pela Resolução nº 946/2017.)
 
@@ -1369,7 +1369,7 @@ III - autorizar ou não a parte convidada a valer-se de assessores credenciados;
 
 IV - delimitar o prazo de duração da audiência pública, afim de otimizar os debates, e estender ou diminuir o tempo dos oradores.
 
-**Art. 88-A.** As discussões, exposições e questionamentos realizados na audiência pública deverão limitar- se ao tema ou questão em debate. (Acrescido pela Resolução nº 933/2017.)
+**Art. 88-A.** As discussões, exposições e questionamentos realizados na audiência pública deverão limitar-se ao tema ou questão em debate. (Acrescido pela Resolução nº 933/2017.)
 
 **§ 1º** O projeto em pauta na audiência pública será debatido somente se estiver presente: (Nova Redação dada pela Resolução nº 965/2019.)
 
@@ -1541,7 +1541,7 @@ b) o líder poderá usar da palavra, por até 10 (dez) minutos, por uma única v
 
 ##### Seção I Da divisão
 
-**Art. 100.** As reuniões ordinárias da Câmara serão realizadas às segundas e quartas- feiras e terão duração máxima de 5 (cinco) horas e mais um intervalo regimental de 15 (quinze) minutos, com início às 18h00, e constarão de:
+**Art. 100.** As reuniões ordinárias da Câmara serão realizadas às segundas e quartas-feiras e terão duração máxima de 5 (cinco) horas e mais um intervalo regimental de 15 (quinze) minutos, com início às 18h00, e constarão de:
 
 I - Primeira Parte (quando houver) - das 17h às 18h, com qualquer quorum, mediante requerimento aprovado; (Nova Redação dada pela Resolução nº 956/2018.)
 
@@ -1843,7 +1843,7 @@ XI – Substitutivos.
 
 **§ 7°** Os projetos e propostas de emenda à Lei Orgânica do Município, em regra, uma vez despachados pela presidência, nos termos da alínea “a” do inciso II do art. 25, não poderão ter alterada sua classificação, salvo quando a alteração decorrer de parecer justificado apresentado pela Procuradoria Legislativa mediante provocação de qualquer vereador ou do setor responsável e acatado pela Presidência até o momento da votação quanto à constitucionalidade e legalidade. (Acrescido pela Resolução nº 933/2017.)
 
-**§ 8º** Deferida sua admissibilidade, as proposições previstas nos incisos IV, V, VI, VII, VIII, com exceção daquelas de autoria do Executivo Municipal, fi carão submetidas a revisão para adequação à técnica
+**§ 8º** Deferida sua admissibilidade, as proposições previstas nos incisos IV, V, VI, VII, VIII, com exceção daquelas de autoria do Executivo Municipal, ficarão submetidas a revisão para adequação à técnica
 
 legislativa e ao português formal pelo prazo de até 5 (cinco) dias úteis contados a partir do dia subsequente ao do despacho do presidente quanto à admissibilidade. (Acrescido pela Resolução nº 933/2017.)
 
@@ -2583,7 +2583,7 @@ V - a defesa oral referida no inciso anterior poderá ser feita pelo responsáve
 
 #### CAPÍTULO II DOS TÍTULOS DE CIDADANIA
 
-**Art. 198.** Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos- legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.
+**Art. 198.** Os títulos de Cidadão Campineiro e Cidadão Emérito serão concedidos, através de decretos-legislativos às pessoas que radicadas ou não no Município tenham reconhecidamente prestado relevantes serviços a Campinas.
 
 **Parágrafo único.** O título de Cidadão Campineiro será outorgado a pessoas naturais de outras cidades e o de Cidadão Emérito aos nascidos em Campinas.
 

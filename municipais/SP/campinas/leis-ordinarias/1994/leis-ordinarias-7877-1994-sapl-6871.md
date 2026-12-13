@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6871"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6871/6871_texto_integral.pdf"
 sha256_fonte: "d9374f1de96d609a0635e9e9de84637608cbe39f9ac2433b06346d627c438f55"
-sha256_texto: "c60f2d6d75a6ac0f5b24b8f57da3e923d6de991880976af57d78f24fd5f8356f"
+sha256_texto: "e585a3547915346f3f87beaf99e7ce21a79c50882241402a573d8e5d380b80ff"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,7 +41,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2º** - Na hipótese de pagamento a prazo, o preço poderá ser parcelado em até 12 prestações mensais, iguais mensais, iguais e sucessivas, representadas por notas promissórias expressas em UFMC, devendo a primeira parcela ser satisfeita no ato da outorga da escritura, que será lavrada dentro do prazo de ate 30 (trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no mesmo dia dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-**§ 3º** - No caso de pagamento parcelado observar- se -á o seguinte:
+**§ 3º** - No caso de pagamento parcelado observar-se -á o seguinte:
 
 a ) O preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações;
 

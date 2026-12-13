@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação Comunitária de Santa Luzia do Cariri - ACSLC -, com sede no Distrito de mesmo nome.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 05 de dezembro de 1985; 979 da Proclamação da República. JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 979 da Proclamação da República. JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 FUBICADO NO D. OFICIAL DISTA DATA 11101 12 / 1985 SELETARIA DO GOVERNO

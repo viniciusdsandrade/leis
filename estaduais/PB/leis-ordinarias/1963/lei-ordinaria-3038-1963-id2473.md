@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.038 , de 17 de Maio de 19 63 Concede auxflio ao Gi- násio Leão XIII, de Catolé do Ro- cha.
+LEI N.° 3.038 , de 17 de Maio de 19 63 Concede auxflio ao Ginásio Leão XIII, de Catolé do Rocha.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica concedido ao Ginásio Leão XIII, de Ca- tolé do Rocha, sob a direção dos Frades Capuchinhos, a importância de ....... Cr$ 300. 000, 00 (trezentos mil cruzeiros).
+**Art. 1º** - Fica concedido ao Ginásio Leão XIII, de Catolé do Rocha, sob a direção dos Frades Capuchinhos, a importância de ....... Cr$ 300. 000, 00 (trezentos mil cruzeiros).
 
 **Art. 2º** - Esta importância será paga em três presta - ções iguais e aplicada na aquisição de mobiliário escolar, aparelhamento dos Gabinetes de Física, Química e Geografia, e de livros didáticos, para amplia - ção de sua biblioteca.
 

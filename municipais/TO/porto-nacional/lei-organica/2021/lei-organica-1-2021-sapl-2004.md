@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.portonacional.to.leg.br/norma/2004"
 fonte_texto: "https://sapl.portonacional.to.leg.br/media/sapl/public/normajuridica/2021/2004/lei_organica_2021.pdf"
 sha256_fonte: "6bb30d927c61e1e18a75f3a1480a2e37e51ec3cab9a20bc7f713cebdb62f8f38"
-sha256_texto: "392f50b6c2f7654c7636873979202fb226b48107c47ca7544fa24bc1d5b3545c"
+sha256_texto: "7e2176289576597ed2177f9337c7261bc39d814642489a4f0edc114571ea2288"
 baixado_em: "2026-10-16"
 ---
 
@@ -495,7 +495,7 @@ XXXI – dispor sobre o depósito venda e destino de animais e mercadorias apree
 
 XXXII – instituir regime jurídico único para servidores da Administração Pública Direta, das Autarquias e das Fundações Públicas, bem como dos respectivos planos de carreira;
 
-XXXIII – disciplinar o funcionamento e manutenção dos programas de educação pré- escolar e de ensino fundamental, com a cooperação técnica e financeira da União e do Estado;
+XXXIII – disciplinar o funcionamento e manutenção dos programas de educação pré-escolar e de ensino fundamental, com a cooperação técnica e financeira da União e do Estado;
 
 XXXIV – no tocante aos estabelecimentos industriais, comerciais e similares e de prestação de serviços, localizados no território do Município:
 
@@ -1129,7 +1129,7 @@ III - de Representação.
 
 **§ 1º.** As Comissões Temporárias serão compostas por membros em número previsto no ato ou requerimento de sua constituição, designados pelo Presidente, por indicação dos líderes, no prazo de dois dias a contar da aprovação da proposição, e, decorrido este prazo, sem pronunciamento das lideranças, o Presidente fá-lo-á em um dia.
 
-**§ 2º.** A participação do Vereador em Comissão Temporária dar- se-á sem prejuízo de suas funções em Comissões Permanentes.
+**§ 2º.** A participação do Vereador em Comissão Temporária dar-se-á sem prejuízo de suas funções em Comissões Permanentes.
 
 **§ 3º.** O prazo de funcionamento das Comissões Temporárias poderá ser prorrogado, sempre que necessário, a pedido da maioria dos membros.
 
@@ -1307,7 +1307,7 @@ V - mudança de partido.
 
 ##### SEÇÃO VII DAS REUNIÕES
 
-**Art. 59** - As Comissões reunir-se-ão na sede da Câmara Municipal em dias e horas prefixados, ordinariamente, de terça a sexta- feira.
+**Art. 59** - As Comissões reunir-se-ão na sede da Câmara Municipal em dias e horas prefixados, ordinariamente, de terça a sexta-feira.
 
 **§ 1º.** Em nenhum caso, o seu horário poderá coincidir com o da Ordem do Dia das Sessões Ordinárias ou Extraordinárias da Câmara.
 
@@ -2367,7 +2367,7 @@ VI – prestar contas ao Prefeito mensalmente, sempre que elas lhe forem solicit
 
 **Art. 130** – Compete a Assessoria Geral do Município, exercer a representação judicial, a consultoria e o assessoramento técnico-jurídico do Executivo Municipal.
 
-**§ 1º** Os Procuradores do Município oficiarão nos atos e procedimentos administrativos da Prefeitura, propiciando o controle interno da constitucionalidade e da legalidade deles, e prestarão ao Prefeito e aos Auxiliares Direto do Prefeito, consultoria e assessoria técnico- jurídica, entre outras atribuições.
+**§ 1º** Os Procuradores do Município oficiarão nos atos e procedimentos administrativos da Prefeitura, propiciando o controle interno da constitucionalidade e da legalidade deles, e prestarão ao Prefeito e aos Auxiliares Direto do Prefeito, consultoria e assessoria técnico-jurídica, entre outras atribuições.
 
 **§ 2º** Lei de iniciativa do Executivo Municipal organizará a Procuradoria-Geral do Município, disciplinará a sua competência e disporá sobre à ingresso na classe inicial, privativo de advogados em pleno exercício da profissão, mediante concurso público de provas e títulos, instituindo ainda planos de carreira, vencimentos e vantagens atribuíveis aos Procuradores Municipais.
 
@@ -2545,7 +2545,7 @@ XXIV – fica assegurada aos servidores da limpeza pública municipal a gratific
 
 I – tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu cargo, emprego ou função;
 
-II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado pela sua remuneração;
+II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado pela sua remuneração;
 
 III – investindo no mandato de Vereador, havendo compatibilidade de horário, perceberá as vantagens de seu cargo, emprego ou função sem prejuízo de remuneração do cargo eletivo e, não havendo compatibilidade, será aplicado à norma do inciso anterior;
 
@@ -2635,7 +2635,7 @@ d) aos sessenta e cinco anos de idade, se homem e aos sessenta, se mulher, com p
 
 I - advertidos e repreendidos, reincidirem no mesmo erro administrativamente significativo;
 
-II - configurarem o hábito de destratar os munícipes, abusar de sua autoridade ou valer- se de suas prerrogativas para a percepção de vantagens indevidas;
+II - configurarem o hábito de destratar os munícipes, abusar de sua autoridade ou valer-se de suas prerrogativas para a percepção de vantagens indevidas;
 
 III - relapsos, produzirem dano à administração, aos bens ou à imagem da administração pública municipal;
 
@@ -3067,7 +3067,7 @@ V – doar ou vender bens imóveis de seu patrimônio ou constituir sobre eles �
 
 **Art. 193** – A destinação de terras públicas municipais será compatibilizada com a política agrícola e com o plano nacional de reforma agrária.
 
-**Art. 194** – O meio ambiente ecologicamente equilibrado constitui bem público de uso comum do povo, impondo-se ao Poder Público Municipal o dever de defendê-lo e preservá- lo para presentes e futuras gerações.
+**Art. 194** – O meio ambiente ecologicamente equilibrado constitui bem público de uso comum do povo, impondo-se ao Poder Público Municipal o dever de defendê-lo e preservá-lo para presentes e futuras gerações.
 
 **Art. 195** – Qualquer cidadão é parte legitima para propor ação popular que vise anular o ato lesivo ao patrimônio público ou entidade que o município participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.
 
@@ -3461,7 +3461,7 @@ II – definir tecnologias para obras e serviços municipais de abastecimento de
 
 **§ 3º** - O Município apoiará e fomentará a criação e o funcionamento de associações conservacionistas, o ensino de ecologia na formação escolar básica, a produção e o plantio de essências nativas e reflorestamento, inclusive mantendo viveiros para o fornecimento de mudas a preço de custo, de árvores que se prestem a esses objetivos.
 
-**§ 4º** - Obriga-se o Município a cuidar das áreas sob sua res- ponsabilidade, de modo que sirvam de exemplo à comunidade.
+**§ 4º** - Obriga-se o Município a cuidar das áreas sob sua responsabilidade, de modo que sirvam de exemplo à comunidade.
 
 CAPITULO III DO DESENVOLVIMENTO URBANO
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.boavista.rr.leg.br/norma/5344"
 fonte_texto: "https://sapl.boavista.rr.leg.br/ta/690/text"
 sha256_fonte: "16df3a5476d1970a741d4a0a4e4242c58b9c109e2eb8cd10ce1d9ca2d7e454b4"
-sha256_texto: "eb760c614686833bde71222ac7289208df5397e7c50be9fa0b6166919bc2c608"
+sha256_texto: "881fa9b09fc07121c82eb1dd5abe72a067f143f307d477f9f665535d7684b163"
 capturado_em_fonte: "2026-10-20T23:31:38.283636"
 fuso_dia_captura: "não informado no timestamp original; dia literal preservado"
 baixado_em: "2026-10-20"
@@ -35,7 +35,7 @@ Fica instituído o Mês de Conscientização sobre a Neurodiversidade no Municí
 Parágrafo único
 
 Para os efeitos desta Lei, entende-se por neurodiversidade o conjunto de condições neurológicas diferenciadas resultantes das variações naturais  
-das funções cerebrais, como Transtorno do Espectro Autista (TEA), Transtorno do Décit de Atenção e Hiperatividade (TDAH), Dislexia, Discalculia e Transtorno do Processamento Sensorial, entre outras.
+das funções cerebrais, como Transtorno do Espectro Autista (TEA), Transtorno do Déficit de Atenção e Hiperatividade (TDAH), Dislexia, Discalculia e Transtorno do Processamento Sensorial, entre outras.
 
 
 Art. 2º.

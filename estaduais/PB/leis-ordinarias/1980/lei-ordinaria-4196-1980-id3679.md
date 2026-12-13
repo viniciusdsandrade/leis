@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - As Funções Gratificadas do Quadro de Pessoal da Secretaria do Tribunal de Justiça, designadas pelos símbolos FG-1, FG-2, FG-3 e FG-4, ficam reajustadas de acordo com o Anexo I.
 
-**Art. 2°** - As Funções Gratificadas de Assessor de Gabi- nete de Desembargador, símbolo FG-1, de que tratam a parte final do
+**Art. 2°** - As Funções Gratificadas de Assessor de Gabinete de Desembargador, símbolo FG-1, de que tratam a parte final do
 
 art. 4° e parágrafo único, da Lei n° 4.137, de 22 de abril de 1980, ficam transformadas em cargos em Comissão, Código TJ-GAA-200, Nível 3, com vencimentos definidos em Lei.
 
-**Art. 3º** - As vantagens decorrentes do reajuste previs- to no Art. 1º, serão devidas a partir de 1° de setembro do correnté ano, e as da transformação, a que se refere o art. 2° a contar da in vestidura nos respectivos cargos.
+**Art. 3º** - As vantagens decorrentes do reajuste previsto no Art. 1º, serão devidas a partir de 1° de setembro do correnté ano, e as da transformação, a que se refere o art. 2° a contar da in vestidura nos respectivos cargos.
 
 **Art. 4°** - Fica o Poder Executivo autorizado a abrir,no corrente exercício financeiro, o crédito suplementar de até CR$ .... 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) para atendimento das despesas decorrentes desta Lei.
 

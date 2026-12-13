@@ -35,7 +35,7 @@ LEI Nº 739, de 4 de jereiro de 1952.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sancioro a seguinte Lei:
 
-**Art. 1º** - Fica criado uma Bolsa de Estudo , com o objetivo de custear as aruidades dos aluron de condições modes tas, nos estabelecimentos de ensino superior e secundário, legalmen- te reconhecidos.
+**Art. 1º** - Fica criado uma Bolsa de Estudo , com o objetivo de custear as aruidades dos aluron de condições modes tas, nos estabelecimentos de ensino superior e secundário, legalmente reconhecidos.
 
 **Parágrafo único** - Esse benefício alcançará as matriculados nos cursos das escolas nuperiores ainda rão instaladas nêste Entado, em funcionemento na cidade de Recife.
 
@@ -67,7 +67,7 @@ c) os filhos de pequenos comerciantes, agri-
 
 Art. 5ª - Para terem direito a "Bolsas de Estudos", os irteressados deverão requerer à Secretaria de Educação entre os dias 2 de janeiro a 28 de fevereiro, anexando os seguintes documentos:
 
-a) Prova de matrícula em um dos estabeleci- mentos de ensino, enquadrado no art. 1ª da presente Lei;
+a) Prova de matrícula em um dos estabelecimentos de ensino, enquadrado no art. 1ª da presente Lei;
 
 b) Certificado de aprovação no aro anterior, com referência à média obtida;
 
@@ -75,7 +75,7 @@ c) Atestado do Departamento de Assistência Sociol de autoridade judicial, para 
 
 art. 41; atestado da reportição competente para os da alínea b; a- testado da Delegacia do Imposto de Renda ou Coletorias Federais, pa ra os enquedrados na alínea g, do referido artigo;
 
-d) Atestado de recusa de matrícula por fal- ta de vaga ros estabelecimentos oficiais, quando o candidato resi - dir em localidade onde os mesmos funcionem.
+d) Atestado de recusa de matrícula por falta de vaga ros estabelecimentos oficiais, quando o candidato resi - dir em localidade onde os mesmos funcionem.
 
 **Art. 68** - 0s bolsistas que obtiverem média geral superior a sete (7) terão direito a renovarem a concescão, re querendo-s com o atestado de aprovação, rubricado pelo Inspetor do estabelecimento.
 
@@ -85,9 +85,9 @@ d) Atestado de recusa de matrícula por fal- ta de vaga ros estabelecimentos ofi
 
 **Art. 8º** - Perderão a Bolsa de Estudo, os alu nos que deixerem de ser promovidos na primeira época, ainda quando por falta de frequência.
 
-**Art. 0°** - A Secretaria de Iducação enviará nté o dia 15 de março de cada aro, aos estabelecimentos de ensino re lacionados com bolsistas, o nome daqueles por quem se respormabili - zom, na forma da preserte Lei. Parágrafo úrico - O pagamento das anuidades, será feito em duas prestações, uma em Junho e outra em Dezembro, de- vendo para isto os estabelecimentos de ergiro enviarem à Secretaria de Iduceção, nos referidos mêses, a relação dos bolsistas recebidos, anexando à mesmo, os boletina de frequência de cada um, ben como despena total do semestre.
+**Art. 0°** - A Secretaria de Iducação enviará nté o dia 15 de março de cada aro, aos estabelecimentos de ensino re lacionados com bolsistas, o nome daqueles por quem se respormabili - zom, na forma da preserte Lei. Parágrafo úrico - O pagamento das anuidades, será feito em duas prestações, uma em Junho e outra em Dezembro, devendo para isto os estabelecimentos de ergiro enviarem à Secretaria de Iduceção, nos referidos mêses, a relação dos bolsistas recebidos, anexando à mesmo, os boletina de frequência de cada um, ben como despena total do semestre.
 
-**Art. 10º** - Caberá à Secretaria de Educação - complementar as informações fornecidas pelos diversos atestados, po- dendo, em função das prova, que venha a adquirir, neger ou suspender a concessão da "Bolos de Estudo", quando as mesmas expressarem o de- mérito do aluno.
+**Art. 10º** - Caberá à Secretaria de Educação - complementar as informações fornecidas pelos diversos atestados, podendo, em função das prova, que venha a adquirir, neger ou suspender a concessão da "Bolos de Estudo", quando as mesmas expressarem o de- mérito do aluno.
 
 **Art. 11º** - Fica o Poder Executivo autorizado e abrir o crédito especial de Cr$ 120.000,00 (cento e vinte mil cru - zeiros), para aterder às despesas decorrentes de presente Lei, deven do os compromissos posteriores dependerem da Lei Orçamentária.
 

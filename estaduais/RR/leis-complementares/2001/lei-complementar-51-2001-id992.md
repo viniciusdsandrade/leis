@@ -131,7 +131,7 @@ e) Cabo PM MUS.
 
 IX - Quadro Especialista de Pracas Policiais Militares (QEPPM
 
-a) 1° Sargento PM; 0000 GAB1NETE DO GOVERNADOR Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vis-ta - Roraima - Brosil - CEP 69.301-380 GOVERNO Tels.: (095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ldrv CI fur ..~... 6 aqu.,:
+a) 1° Sargento PM; 0000 GAB1NETE DO GOVERNADOR Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brosil - CEP 69.301-380 GOVERNO Tels.: (095)623-1663/ 623-1979/ 623-1410 - Fax: (095)623-2410 DE RORAIMA ldrv CI fur ..~... 6 aqu.,:
 
 "A/VtAZONIA: PATRIMONIO DOS BRASILEIROS"
 
@@ -787,7 +787,7 @@ TABELA I AJUDA DE CUSTO
 
 Valor Situacao Fundamento Representativo Militar, com dependentes, nas movimentacees Duas vezes o valor do A para fora da sede, superior a seis meses. soldo, na ida e na volta. Militar, com dependentes, nas movimentacees Duas vezes o valor do B para fora da sede, superior a tres meses e igual ou soldo, na ida, e uma vez inferior a seis meses. na volta. Art. 29, Inciso I, Militar, com dependentes, nas movimentacOes Uma vez o valor do alinea "c" e Art. C para fora da sede, igual ou superior a um mes e soldo, na ida, e outra na 3(), Inciso XI, igual ou inferior a tres meses. volta. desta Lei. Metade dos valores Militar, scm depcnclentes. nas situaeOes "a", "b" c estabelecidos para as D -c" desta tabela. situacOes "a", "b" e "c" desta tabela. /\
 
-o o GABINETE DO GOVERNADOR Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Br-asil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 1'ax: (095) 623-2410 DE RORAIMA ldry o e aqiu.
+o o GABINETE DO GOVERNADOR Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 1'ax: (095) 623-2410 DE RORAIMA ldry o e aqiu.
 
 ## ANEXO V
 

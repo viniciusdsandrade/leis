@@ -33,7 +33,7 @@ XI – o adicional de periculosidade.” (AC)
 
 **§ 1º** A implantação do adicional dar-se-á em 2 (duas) parcelas iguais, sendo a primeira na data da publicação desta Lei, no valor de R$ 250,00 (duzentos e cinquenta reais), e, a segunda, no mês de janeiro de 2020, no valor de R$ 250,00 (duzentos e cinquenta reais).
 
-**§ 2º** Depois de integralizado, o valor do adicional de periculosidade será corrigido na mesma data da Revisão Geral Anual da remuneração dos servidores, no mesmo índice da data- base aplicado no ano.
+**§ 2º** Depois de integralizado, o valor do adicional de periculosidade será corrigido na mesma data da Revisão Geral Anual da remuneração dos servidores, no mesmo índice da data-base aplicado no ano.
 
 **Art. 3º** Os recursos para a implantação desta Lei decorrerão das dotações consignadas no Orçamento do Poder Judiciário do Estado de Alagoas.
 

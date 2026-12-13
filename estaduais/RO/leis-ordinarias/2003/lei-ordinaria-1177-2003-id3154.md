@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1177, DE 23 DE JANEIRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 7.107.000,00 (sete milhões, cento e sete mil reais), em favor do Ministé- rio Público do Estado.
+LEI N° 1177, DE 23 DE JANEIRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 7.107.000,00 (sete milhões, cento e sete mil reais), em favor do Ministério Público do Estado.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Nata- nael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimen- to de despesas correntes, no presente exercício, até o montante de R$ 7.107.000,00 (sete milhões, cento e sete mil reais). em favor do Ministério Público do Estado, nos montantes indicados nos anexos I, II e III desta Lei.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimento de despesas correntes, no presente exercício, até o montante de R$ 7.107.000,00 (sete milhões, cento e sete mil reais). em favor do Ministério Público do Estado, nos montantes indicados nos anexos I, II e III desta Lei.
 
 **Art. 2°** Para cobertura ao crédito autorizado no artigo anterior, será utilizado o remanejamento parcial de dotações e o excesso de arrecadação, em conformidade com os incisos Il e III, do parágrafo 1° e parágrafo 3° do artigo 43 da Lei Federal n° 4.320. de 17 de março de 1964.
 
@@ -75,7 +75,7 @@ CODIGO
 
 N
 
-MINISTERIO PÚBLICO DO ESTADO 2901.020621090.2001 POTO PESSOAL, ENCARGOS SOCI- AIS A CARGO DO ESTADO 3190.0800 21.000,00
+MINISTERIO PÚBLICO DO ESTADO 2901.020621090.2001 POTO PESSOAL, ENCARGOS SOCIAIS A CARGO DO ESTADO 3190.0800 21.000,00
 
 3190.1100 1.290.000,00
 

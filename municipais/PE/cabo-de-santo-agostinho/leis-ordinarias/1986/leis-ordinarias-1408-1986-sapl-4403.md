@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4403"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4444/text"
 sha256_fonte: "3b62c3e035eb37c8972f1cbcdcb257c2620677e222754b406dc550b1671dc1fd"
-sha256_texto: "71855f249d63809bee6962009fb4eb576b7aaf66a79c479dca225de0d4ba4639"
+sha256_texto: "fee2f200cb807caaac76f60cc6609892adc4a10142d1c34a6eec4e9ec5f073d2"
 capturado_em_fonte: "2026-10-27T22:03:40.648318-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica denominada de Rua JOSÉ ANTONIO DA SILVA, a atual Rua 05, localizada no Lot
 
 Art. 2º.
 
-Esta LEI entrará em vigor na data de sua pu­blicação.
+Esta LEI entrará em vigor na data de sua publicação.
 
 
 Art. 3º.

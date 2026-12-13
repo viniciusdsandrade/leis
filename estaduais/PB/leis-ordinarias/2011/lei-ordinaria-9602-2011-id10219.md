@@ -25,7 +25,7 @@ ASSEMBLÉIA LEGISLATIV A Casa de Epitacio Pessoa
 
 LEI N° 9.602, DE 21 DE DEZEMBRO DE 2011 AUTO.RIA : DEPUTADO DOUTOR ANÍBAL
 
-Dispõe sobre a obdgatoriedade de afi xação nos H ospita is e Materni dades de placas informando o direito à presença de acompanhante durante todo o período de trabalho de parto e p ós-parto imediato.
+Dispõe sobre a obdgatoriedade de afixação nos H ospita is e Materni dades de placas informando o direito à presença de acompanhante durante todo o período de trabalho de parto e p ós-parto imediato.
 
 O l>RESIDEi'lTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz sabe r que a Assembléi a Legislativa decreta, e eu, em razão ela sanção tácita, nos termos do § 3° c/c o § 7° do art. 65, da Co nsti tuição Estadual, l>roI11ulgo a seguinte Lei:
 

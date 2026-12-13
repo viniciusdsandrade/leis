@@ -1167,7 +1167,7 @@ CNPJ/CPF: 17.394.688/0001-34
 
 Processo: 01400024773202506
 
-Cidade: CaculÃ© - BA;
+Cidade: Caculé - BA;
 
 Valor Aprovado: R$ 1.041.579,00
 

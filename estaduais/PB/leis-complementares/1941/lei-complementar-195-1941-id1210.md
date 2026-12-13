@@ -21,7 +21,7 @@ Decreto-Lein. 195 de 29 de setembro de 19 41. Altera o art. 14 e seu pa rágrafo
 
 **Art. 12** - O art. 14 e seu parágrafo, do capítulo II, do
 
-decreto-lei 147, de 8 de fevereiro de 1941, passa a vigorar com a seguinte redação: "Art. 14 - Na classificação por antiguidade, quando ocor- rer empate, terá preferência sucessivamente:
+decreto-lei 147, de 8 de fevereiro de 1941, passa a vigorar com a seguinte redação: "Art. 14 - Na classificação por antiguidade, quando ocorrer empate, terá preferência sucessivamente:
 
 a) o funcionário casado ou viuvo, que tiver maior número de filhos;
 
@@ -29,12 +29,12 @@ b) o funcionário casado;
 
 c) o funcionário solteiro que tiver filhos reconhecidos;
 
-d) o funcionário que tiver maior tempo de serviço no Es- tado, e
+d) o funcionário que tiver maior tempo de serviço no Estado, e
 
 e) o funcionário mais idoso.
 
 **§ 1º** - Não serão considerados para os efeitos dêste arti go os filhos maiores e os que exercem atividade remunerada.
 
-**§ 22** - Também não será considerado para os mesmos efei- tos, o estado de casado, desde que ambos os cônjuges sejam ser vidores do EstadoạẠỊ
+**§ 22** - Também não será considerado para os mesmos efeitos, o estado de casado, desde que ambos os cônjuges sejam ser vidores do EstadoạẠỊ
 
 **Art. 2º** - Revogam-se as disposições em contrário. JOÃO PESSOA, d/4 de setembro de 1941, 53ª da Proclamação da República. Any baseny Taul Set = iniguel Faledodealun PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. SICRETARIA DA INTERVENPORIA, 30-Setembro-1941 oficial administrativo cl. "K"

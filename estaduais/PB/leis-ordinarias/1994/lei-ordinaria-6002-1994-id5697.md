@@ -23,13 +23,13 @@ O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 CAP!TULO I DA POL!TICA FLORESTAL
 
-Art. lQ - As Florestas nativas e demais formas de vegetação natural existentes no território estadual, reconhecidas de utilidade das terras que revestem, são consideradas bens de in- teresse comum a todos os habitantes do Estado, exercendo-se os di- reitos de propriedades com as limitações que a legislação em geral e, especialmente, esta lei estabelece.
+Art. lQ - As Florestas nativas e demais formas de vegetação natural existentes no território estadual, reconhecidas de utilidade das terras que revestem, são consideradas bens de interesse comum a todos os habitantes do Estado, exercendo-se os direitos de propriedades com as limitações que a legislação em geral e, especialmente, esta lei estabelece.
 
 Art. 2Q - A política florestal do Estado tem por fim o uso adequado e racional dos recursos florestais com base nos conhecimentos ecológicos, visando à melhoria de qualidade de vida da população e à compatibilização do desenvolvimento sócio-econõmi co com a preservação do ambiente e do equilíbrio ecológico.
 
 Art. JQ - São objetivos específicos de política flo resta! do Estado:
 
-I - Identificar, criar, implantar e manter um Sis- tema Estadual de Unidades de Conservação de forma a proteger comu- nidades biológicas representativas dos ecossistemas naturais exis- tentes, em conformidade com o art. 227 da Constituição do Esta.4'-/.\_,,.,
+I - Identificar, criar, implantar e manter um Sistema Estadual de Unidades de Conservação de forma a proteger comunidades biológicas representativas dos ecossistemas naturais existentes, em conformidade com o art. 227 da Constituição do Esta.4'-/.\_,,.,
 
 CAE/nvs
 
@@ -37,25 +37,25 @@ CAE/nvs
 
 II - Facilitar e promover o desenvolvimento e difusão de pesquisas e tecnologias voltadas à atividade florestal;
 
-III - Incrementar a oferta de produtos específicos atra- vés de plantios florestais de uso múltiplo, de maneira que estas ações associem-se ao modelo produtivo atual;
+III - Incrementar a oferta de produtos específicos através de plantios florestais de uso múltiplo, de maneira que estas ações associem-se ao modelo produtivo atual;
 
-IV - Monitorar a cobertura florestal do Estado com a di vulgação de dados de forma a permitir o planejamento e racionaliza- ção das atividades florestais;
+IV - Monitorar a cobertura florestal do Estado com a di vulgação de dados de forma a permitir o planejamento e racionalização das atividades florestais;
 
 V - Exercer o Poder de Polícia florestal no território estadual, quer em áreas públicas ou privadas;
 
-VI - Instituir os programas de revegetação, de flores- tamento e reflorestamento considerando as características sócio-eco nômicas e ambientais das diferentes re~iões do Estado;
+VI - Instituir os programas de revegetação, de florestamento e reflorestamento considerando as características sócio-eco nômicas e ambientais das diferentes re~iões do Estado;
 
-VII - Estabelecer programas de educação formal e infor- mal, visando à formação de consciência ecológica quanto à necessida de do uso racional e conservação do patrimônio florestal;
+VII - Estabelecer programas de educação formal e informal, visando à formação de consciência ecológica quanto à necessida de do uso racional e conservação do patrimônio florestal;
 
 VIII - Facilitar e promover a proteção de recuperação dos recursos hídricos, edáficos e da diversidade biológica;
 
-IX - Promover a recuperação de áreas degradadas, espe- cialmente nas áreas de preservação permanente, reserva legal, entor no das unidades de conservação, bem como proteger as áreas ameaça- das de degradação;
+IX - Promover a recuperação de áreas degradadas, especialmente nas áreas de preservação permanente, reserva legal, entor no das unidades de conservação, bem como proteger as áreas ameaça- das de degradação;
 
-X - Instituir programas de proteção florestal que per- mitam prevenir e controlar pragas, doenças e incêndios florestais;
+X - Instituir programas de proteção florestal que permitam prevenir e controlar pragas, doenças e incêndios florestais;
 
-XI - Identificar, monitorar as associações vegetais re- levantes, espécies raras ou endêmicas e ameaçadas de extinção, obj~ tivando sua proteção e perpetuação;
+XI - Identificar, monitorar as associações vegetais relevantes, espécies raras ou endêmicas e ameaçadas de extinção, obj~ tivando sua proteção e perpetuação;
 
-XII - Implantar um banco de dados que reúna todas as in- formações existentes na área florestal;
+XII - Implantar um banco de dados que reúna todas as informações existentes na área florestal;
 
 \* GOVERNO DO ESTADO DA PARAIBA
 
@@ -63,9 +63,9 @@ XIII - Manter cadastro de produtos, comerciantes e consu- -3-
 
 midores de produtos florestais no Estado;
 
-XIV - Os consumidores de biomassa florestal para fins energéticos, exceto resíduos, deverão efetuar o plantio de quanti- dade de árvore ou outro vegetal que produza a equivalência ao volu- me consumido;
+XIV - Os consumidores de biomassa florestal para fins energéticos, exceto resíduos, deverão efetuar o plantio de quantidade de árvore ou outro vegetal que produza a equivalência ao volume consumido;
 
-XV - Planejar e implantar ações que permitam encontrar o equilíbrio dinâmico entre a oferta e a procura de matéria-prim a florestal no âmbito estadual, com base no principio do regime sus- tentado e uso múltiplo.
+XV - Planejar e implantar ações que permitam encontrar o equilíbrio dinâmico entre a oferta e a procura de matéria-prim a florestal no âmbito estadual, com base no principio do regime sustentado e uso múltiplo.
 
 Art. 4Q - O Õrgão Estadual do Meio Ambiente poderá fiE mar convênios com pessoas jurídicas de direito público e privado, visando a implantação e execução do programa de Desenvolvime nto Flo resta!.
 
@@ -85,9 +85,9 @@ VI - o incentivo à produção florestal;
 
 VII - o incentivo à preservação florestal;
 
-VIII - o monitorament o e fiscalização dos recursos flo- restais;
+VIII - o monitorament o e fiscalização dos recursos florestais;
 
-IX - o estabelecime nto de percentuais mínimos de cober- tura florestal;
+IX - o estabelecime nto de percentuais mínimos de cobertura florestal;
 
 X - o estudo prévio de impacto ambiental;
 
@@ -97,7 +97,7 @@ XII - a autorização para exploração florestal;
 
 XIII - a obrigatorieda de da reposição florestal;
 
-XIV - as sanções administrativ as e disciplinare s do des- cumprimento da legislação florestal;
+XIV - as sanções administrativ as e disciplinare s do descumprimento da legislação florestal;
 
 XV - as unidades de conservação estadual;
 
@@ -129,13 +129,13 @@ Pa rá gr af o On ico - A re po siç ão flo re st al de ca pu t de ste ar tig o
 
 de espé cies flor esta is nati vas, veda do o plan tio de exó tica s, cuja prod ução seja no míni mo igua l ao volu me anua l nece ssár io a plen a sust enta ção da ativ idad e dese nvol vida , cabe ndo ao órgã o com pete nte esta bele cer os parâ metr os para esse fim.
 
-**Art. 12** - As emp resas indu stria is que, por sua natu re- za, cons umir em gran des quan tidad es de maté ria-p rima flor esta l, se- rão obri gada s a man ter, dent ro de raio em que a expl oraç ão e o tran spor te sejam julg ados econ ômic os, um serv iço orga niza do, que asse gure o plan tio de nova s área s, em terr as próp rias ou pert ence n- tes a terc eiro s, cuja prod ução , sob expl oraç ão raci ona l, seja equi - vale nte ao cons umo para o seu abas tecim ento .
+**Art. 12** - As emp resas indu stria is que, por sua natu reza, cons umir em gran des quan tidad es de maté ria-p rima flor esta l, serão obri gada s a man ter, dent ro de raio em que a expl oraç ão e o tran spor te sejam julg ados econ ômic os, um serv iço orga niza do, que asse gure o plan tio de nova s área s, em terr as próp rias ou pert ence n- tes a terc eiro s, cuja prod ução , sob expl oraç ão raci ona l, seja equi - vale nte ao cons umo para o seu abas tecim ento .
 
-**Art. 13** - As emp resas side rúrg icas de tran spor te e ou- tras , a base de carv ão vege tal, lenh a ou outr a maté ria-p rima vege - tal, são obri gada s a man ter flor esta s próp rias para expl oraç ão ra- cion al ou a form ar, dire tame nte ou por inter méd io de empr eend imen - tos dos quai s part icip em, flor esta s dest inad as ao seu supr imen to.
+**Art. 13** - As emp resas side rúrg icas de tran spor te e outras , a base de carv ão vege tal, lenh a ou outr a maté ria-p rima vege - tal, são obri gada s a man ter flor esta s próp rias para expl oraç ão ra- cion al ou a form ar, dire tame nte ou por inter méd io de empr eend imen - tos dos quai s part icip em, flor esta s dest inad as ao seu supr imen to.
 
 **Art. 14** - Nas flor esta s plan tada s, não vinc ulad as, é livr e a expl oraç ão, tran spor tes e com ercia lizaç ão de maté ria-p rima flor esta l desd e que acom panh ada de docu ment o fisc al expe dido pelo órgã o amb ienta l com pete nte.
 
-**Art. 15** - A com ercia lizaç ão ou vend a de lenh a e a pro- duçã o de carv ão vege tal só será perm itida a part ir de flor esta s plan tada s ou prov enie ntes de subp rodu tos oriu ndos de flor esta s na- tiva s man ejad as conf orme esta bele cida no artig o 7Q dest a Lei.
+**Art. 15** - A com ercia lizaç ão ou vend a de lenh a e a pro- duçã o de carv ão vege tal só será perm itida a part ir de flor esta s plan tada s ou prov enie ntes de subp rodu tos oriu ndos de flor esta s nativa s man ejad as conf orme esta bele cida no artig o 7Q dest a Lei.
 
 **Art. 16** - A auto riza ção para utili zaçã o dos recu rsos flor esta is fica cond icion ada ao cump rime nto dest a Lei e à quit ação de débi tos oriu ndos de infr açôe s flor esta is, comp rova das atra vés de cert idão nega tiva de dívi das flor esta is.
 
@@ -153,9 +153,9 @@ Par ágr afo Oni co - Se pec uli ari dad es loc ais jus tif ica - rem o emp reg 
 
 Art . 20 - Fic am pro ibi dos a col eta , o com érc io e o tra nsp ort e de pla nta s orn am ent ais ori und as de flo res tas nat iva s.
 
-Par ágr afo Oni co - Ser á per mit ida a col eta de exe mp la- res , for a das uni dad es de con ser vaç ão; com fin alid ade cie ntí fic a, por pes qui sad ore s autô nom os ou ent ida des , me dia nte aut ori zaç ão pec ial do órg ão am bie nta l com pet es- ent e.
+Par ágr afo Oni co - Ser á per mit ida a col eta de exe mp lares , for a das uni dad es de con ser vaç ão; com fin alid ade cie ntí fic a, por pes qui sad ore s autô nom os ou ent ida des , me dia nte aut ori zaç ão pec ial do órg ão am bie nta l com pet es- ent e.
 
-Art . 21 - Fic am pro ibi das a col eta , a ind ust ria liz a- ção , o com érc io e o tra nsp ort e do xax im (di cki son ia sel wia na) ven ien te de flo res tas nat iva s. pro -
+Art . 21 - Fic am pro ibi das a col eta , a ind ust ria liz ação , o com érc io e o tra nsp ort e do xax im (di cki son ia sel wia na) ven ien te de flo res tas nat iva s. pro -
 
 Art . 22 - Fic am pro ibi dos o cor te, a exp lor açã o e a sup res são de veg eta ção pri má ria ou nos est ági os ava nça dos e de reg ene raç ão da Ma ta Atl ânt ica méd io .
 
@@ -169,13 +169,13 @@ CAP!TULO IV DISP OSIÇ ÕES FINA IS
 
 **Art. 24** - O Pod er Púb lico Esta dua l atra vés da inte gra - ção de órgã os púb lico s e priv ado s dev erá prom over , de form a perm a- nen te, prog ram as de con scie ntiz ação e educ ação amb ient al nos ens i- nos de prim eiro e segu ndo grau .
 
-**Art. 25** - Nos map as e cart as ofic iais do Esta do serã o obri gato riam ente assi nala das as unid ades esta dua is púb lica s de con- serv ação e área s indí gen as.
+**Art. 25** - Nos map as e cart as ofic iais do Esta do serã o obri gato riam ente assi nala das as unid ades esta dua is púb lica s de conserv ação e área s indí gen as.
 
 **Art. 26** - t cria do o Fund o Esta dua l de Prot eção ao Meio Amb ient e, a fim de arre cad ar recu rsos a exe cuta r a pol ític a am bien tal do Esta do com ênfa se a prot eção flor esta l.
 
 **Art. 27** - Fica o Pod er Exe cuti vo auto riza do a firm ar con vên ios, term os de coop eraç ão e ajus tes com o Ins titu to Bra sile i- ro do Meio Amb iente e dos Rec urso s Nat urai s Ren ováv eis - IBAMA e com outr os órgã os púb lico s, visa ndo dar fiel cum prim ento às dete r- min açõe s dest a Lei.
 
-**Art. 28** - o Esta do, dire tam ente , atra vés do órgã o am- bien tal com pete nte, ou em conv ênio com outr os órgã os esta dua is ou mun icip ais fisc aliz ará a apli caçã o dest e cód igo, pode ndo para tan- to, cria r os serv iços indi spen sáve is.
+**Art. 28** - o Esta do, dire tam ente , atra vés do órgã o ambien tal com pete nte, ou em conv ênio com outr os órgã os esta dua is ou mun icip ais fisc aliz ará a apli caçã o dest e cód igo, pode ndo para tanto, cria r os serv iços indi spen sáve is.
 
 **Art. 29** - Con stitu i infr açã o, para efe ito des ta Lei, qua lque r ação ou omi ssão que imp orte na inob serv ãnc ia dos seus pre- ceit os, bem como aos do regu lam ento e dem ais norm as dela dec orre n- tes.
 
@@ -195,10 +195,10 @@ V - suspensã o
 
 VI - cassação da licença.
 
-**Art. 31** - O Poder Executiv o regulam entará a presente Lei, no que for necessá rio à sua execuçã o, a contar da data da pu- blicação .
+**Art. 31** - O Poder Executiv o regulam entará a presente Lei, no que for necessá rio à sua execuçã o, a contar da data da publicação .
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu- blicação , revogada s as disposiç ões em contrár io.
+**Art. 32** - Esta Lei entrará em vigor na data de sua publicação , revogada s as disposiç ões em contrár io.
 
-PAL!i.CIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 29 de dezembro de 1994; 1060 da Proclam ação da Repúbli ca.
+PAL!i.CIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1994; 1060 da Proclam ação da Repúbli ca.
 
 Afrânio Ataíde Bezerra Cavalca nte Secretá rio da Justiça, Cidadan ia e Meio Ambient e

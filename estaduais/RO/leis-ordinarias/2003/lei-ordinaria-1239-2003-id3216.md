@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEIN° 1239 , DE 3 DE NOVEMBRO DE 2003. Introduz alterações na Lei n° 688, de 27 de dezembro de 1996, que institui o Imposto sobre Operações Rela- tivas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermuni- cipal e de Comunicação - ICMS.
+LEIN° 1239 , DE 3 DE NOVEMBRO DE 2003. Introduz alterações na Lei n° 688, de 27 de dezembro de 1996, que institui o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Passam a vigorar com a seguinte redação os dispositivos adiante enumerados da Lei n° 688, de 27 de dezembro de 1996, alterada pelas Leis de n° 765, de 29 de dezembro de 1997, n° 787, de 08 de julho de 1998, n° 828, de 07 de julho de 1999, n° 866, de 23 de dezembro de 1999, n° 869, de 23 de de- zembro de 1999, n° 952, de 22 de dezembro de 2000 e n° 1.057, de 01 de abril de 2002: "Art. 2°
+**Art. 1°** Passam a vigorar com a seguinte redação os dispositivos adiante enumerados da Lei n° 688, de 27 de dezembro de 1996, alterada pelas Leis de n° 765, de 29 de dezembro de 1997, n° 787, de 08 de julho de 1998, n° 828, de 07 de julho de 1999, n° 866, de 23 de dezembro de 1999, n° 869, de 23 de dezembro de 1999, n° 952, de 22 de dezembro de 2000 e n° 1.057, de 01 de abril de 2002: "Art. 2°
 
 **Parágrafo único** ..
 
@@ -65,7 +65,7 @@ f) aquele onde seja realizada a licitação, no caso de arrematação de mercado
 
 Art. 33
 
-I - somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabeleci- mento, nele entradas a partir de 01 de janeiro de 2007;
+I - somente darão direito de crédito as mercadorias destinadas ao uso ou consumo do estabelecimento, nele entradas a partir de 01 de janeiro de 2007;
 
 V
 
@@ -73,12 +73,12 @@ d) a partir de 01 de janeiro de 2007, nas demais hipóteses. VI
 
 c) a partir de 01 de janeiro de 2007, nas demais hipóteses."
 
-**Art. 2°** Ficam acrescentados os §§ 5° e 8º aos artigos 17 e 24, respectivamente, com a seguinte re- dação: "Art. 17 .
+**Art. 2°** Ficam acrescentados os §§ 5° e 8º aos artigos 17 e 24, respectivamente, com a seguinte redação: "Art. 17 .
 
-**§ 5º** Na hipótese de entrega da mercadoria ou bem importado do exterior, antes do desembaraço a- duaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável exigir, salvo disposição em contrário, a comprovação do pagamento do imposto.
+**§ 5º** Na hipótese de entrega da mercadoria ou bem importado do exterior, antes do desembaraço aduaneiro, considera-se ocorrido o fato gerador neste momento, devendo a autoridade responsável exigir, salvo disposição em contrário, a comprovação do pagamento do imposto.
 
 Art. 24.
 
-**§ 8°** Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subseqüentes poderá ser o preço a consumidor final usualmente praticado no mercado conside- rado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotan- do-se para sua apuração as regras estabelecidas no § 4oại
+**§ 8°** Em substituição ao disposto no inciso II do caput, a base de cálculo em relação às operações ou prestações subseqüentes poderá ser o preço a consumidor final usualmente praticado no mercado considerado, relativamente ao serviço, à mercadoria ou sua similar, em condições de livre concorrência, adotando-se para sua apuração as regras estabelecidas no § 4oại
 
-**Art. 3°** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos tributários a par- tir do exercício financeiro subseqüente. Palácio do Governo do Estado de Rondônia, em 3 de nOvembro de 2003, 115° da República. IVO NARCISO CASSOL Goyernador
+**Art. 3°** Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos tributários a partir do exercício financeiro subseqüente. Palácio do Governo do Estado de Rondônia, em 3 de nOvembro de 2003, 115° da República. IVO NARCISO CASSOL Goyernador

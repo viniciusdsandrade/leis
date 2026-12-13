@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.859 , de 07 de janeir o de 1994
 
-Recon hece de Utili dade Públi ca a Lo- ja Maçô nica Regen eraçã o Camp inens e, com sede e foro na cidad e de Camp ina Grand e, neste Estad o.
+Recon hece de Utili dade Públi ca a Loja Maçô nica Regen eraçã o Camp inens e, com sede e foro na cidad e de Camp ina Grand e, neste Estad o.
 
 O GOVERNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entra em vigor na data de sua publi cação .
 
 Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 07 de janeir o de 1994; 106º da Procl amaç ão da Repú bli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 07 de janeir o de 1994; 106º da Procl amaç ão da Repú blica.
 
 f? --""- C!CERO DE GOVERNADOR EM E~~.,,,.
 

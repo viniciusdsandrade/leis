@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
 LEI N° 113, de 4 de setembro de 1948 Modifica o artieo 153, do Decreto-Lei n° 202, de 28 de Outubro de 1941. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei;"
 
-**Art. 18** - O disposto no artigo 153, do Decreto-lei n8 202, de 28 de Outubro de 1941, não se aplica ao funcioná- rio licenciado para tratamento de saúde.
+**Art. 18** - O disposto no artigo 153, do Decreto-lei n8 202, de 28 de Outubro de 1941, não se aplica ao funcionário licenciado para tratamento de saúde.
 
 **Art. 28** - Revogam-se as disposições em contrario. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAI BA, EM 4 DE SETEMBRO DE 1948. Jest Guilherme pratz Везенавані PU-
 

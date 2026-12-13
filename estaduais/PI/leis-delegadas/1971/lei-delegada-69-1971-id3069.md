@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "69"
 data: 1971-11-26
-ementa: "REORGANIZA O SISTEMA DE PLANEJAMENTO, REESTRUTURA A COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO &#8211; CODESE, DENOMINA-A SECRETARIA DO PLANEJAMENTO E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "REORGANIZA O SISTEMA DE PLANEJAMENTO, REESTRUTURA A COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO – CODESE, DENOMINA-A SECRETARIA DO PLANEJAMENTO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3069"
@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Lei Delegada ESTADO DO PRAZął de 26 demorembro de 1971
 
-Reorganiza o Sistema de Planeja- mento, reestrutura a Coordenação do Desen-' volvimento do Estado - CODESE, denomina-a 1 Secretaria do Planejanento e dá outras pro- videncias: GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, con fundamento no ito Institucional ne 3; de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2388, de - 22 de julho de 1968 e fosolução nº 90, de 02 de setembro de 1968, prorrogada, na sua vigência, pela resolução n° 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz pronulger a seguinte Lei Delegada.
+Reorganiza o Sistema de Planejamento, reestrutura a Coordenação do Desen-' volvimento do Estado - CODESE, denomina-a 1 Secretaria do Planejanento e dá outras providencias: GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, con fundamento no ito Institucional ne 3; de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2388, de - 22 de julho de 1968 e fosolução nº 90, de 02 de setembro de 1968, prorrogada, na sua vigência, pela resolução n° 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz pronulger a seguinte Lei Delegada.
 
 #### CAPÍTULO I Estrutura e Finalidade do Sistena de Planejanento
 
@@ -33,7 +33,7 @@ II - Órgãos Setoriais: Assessoria de Progranação e Orçamento (APO'S). §ale
 
 Selegada ESTADO DO PRALY
 
-Lei n. 69 de 26 deportubro de 971 Reorganiza o Sistema de Planeja- mento, reestrutura a Coordenação do Desen-' volvimento do Estado - CODESE, denomina-a ' Secretaria do Planejanento e dá outras pro- videncias: GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, con fundamento no ato Institucional ne 3; de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2388, de - 22 de julho de 1968 e fesolução nº 90, de 02 de setembro de 1968, prorrogada, na sua vigência, pela Tesolução nº 108, de 22 de junho de 1971, da issembléia Legislativa do Estado, faz promulgor a seguinte Lei Delegada.
+Lei n. 69 de 26 deportubro de 971 Reorganiza o Sistema de Planejamento, reestrutura a Coordenação do Desen-' volvimento do Estado - CODESE, denomina-a ' Secretaria do Planejanento e dá outras providencias: GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, con fundamento no ato Institucional ne 3; de 02 de abril de 1969, artigo 21 da Constituição do Estado, Lei nº 2388, de - 22 de julho de 1968 e fesolução nº 90, de 02 de setembro de 1968, prorrogada, na sua vigência, pela Tesolução nº 108, de 22 de junho de 1971, da issembléia Legislativa do Estado, faz promulgor a seguinte Lei Delegada.
 
 CAPÍTULO I Estrutura e Finalidade do Sistena de Planejanento Art. lº - Fican reorganizadas sob a forma de sistena as atividades de pla nejanento, programação, organento e organização administrativa, a que se refe re a Lei Delegada nº 9, de 7 de fevereiro de 1969.
 
@@ -99,15 +99,15 @@ c) promover a compatibilização do planejamento estadual con o plano - nacional
 
 d) coordenar, orientar e controlar as despesas de capital do Istado, pl nos têrnos do artigo 79 e parágrafo único da Le1 Federal n° 4.320, de 17 de março de 1964;
 
-e) elaborar documentos de natureza orgamentaria, tais colo o Organen to Anual, o Orgamento Plurianual de Investinentos, o Programa Geral de In vestimentos e a Programação de Caixa do Govêrno, competindo-lhe ainda rez vér, analisar e avaliar as propostas parciais oriundas dos Órgãos e Enti- dades integrantes da administração direta e indireta do Estado} 'f) emitir normas e instruções sôbre o funcionamento das atividades - de planeja ento, programação, orgamento e organização administrativa;
+e) elaborar documentos de natureza orgamentaria, tais colo o Organen to Anual, o Orgamento Plurianual de Investinentos, o Programa Geral de In vestimentos e a Programação de Caixa do Govêrno, competindo-lhe ainda rez vér, analisar e avaliar as propostas parciais oriundas dos Órgãos e Entidades integrantes da administração direta e indireta do Estado} 'f) emitir normas e instruções sôbre o funcionamento das atividades - de planeja ento, programação, orgamento e organização administrativa;
 
-g) promover a integração e manter permanentenente o fluxo de informa- ções entre os sistemas de planejanento e estatístico;
+g) promover a integração e manter permanentenente o fluxo de informações entre os sistemas de planejanento e estatístico;
 
 h) realizar diretamente ou por meio de acórdos, convênios ou contratos con entidades privadas ou públicas, nacionais ou não, levantamentos, pesqui sas, projetos , programas e estudos necessários ao cumprimento de sua fina lidade ; 1) assessorar o Governador em assuntos que digam respeito a ařea de sua competência;
 
-j) exercer outras atividades necessarias ao cumprimento de suas fina- lidades.
+j) exercer outras atividades necessarias ao cumprimento de suas finalidades.
 
-**Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Arti- go abtange também os gastos da adninistração indireta, financiados con re- cursos liberados através da Secretaria da Fazenda.
+**Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Artigo abtange também os gastos da adninistração indireta, financiados con recursos liberados através da Secretaria da Fazenda.
 
 **Art. 69** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal nº 4.320, de 17 de narço de 1964.
 
@@ -115,7 +115,7 @@ j) exercer outras atividades necessarias ao cumprimento de suas fina- lidades.
 
 #### CAPÍTULO III Estrutura Básica da Secrctaria do Planejamento
 
-**Art. 72** - A Secretaria do Planejamento ten a seguinte estrutura basi- ca:
+**Art. 72** - A Secretaria do Planejamento ten a seguinte estrutura basica:
 
 a) - Gabinete do Secretário (GS)
 
@@ -145,15 +145,15 @@ c) promover a compatibilização do planejamento estadual con o plano - nacional
 
 d) coordenar, orientar e controlar as despesas de capital do Istado, pl nos têrnos do artigo 79 e parágrafo único da Le1 Federal n° 4.320, de 17 de março de 1964;
 
-e) elaborar documentos de natureza orgamentaria, tais colo o Organen to Anual, o Orgamento Plurianual de Investinentos, o Programa Geral de In vestimentos e a Programação de Caixa do Govêrno, competindo-lhe ainda rez vér, analisar e avaliar as propostas parciais oriundas dos Órgãos e Enti- dades integrantes da administração direta e indireta do Estado} 'f) emitir normas e instruções sôbre o funcionamento das atividades - de planeja ento, programação, orgamento e organização administrativa;
+e) elaborar documentos de natureza orgamentaria, tais colo o Organen to Anual, o Orgamento Plurianual de Investinentos, o Programa Geral de In vestimentos e a Programação de Caixa do Govêrno, competindo-lhe ainda rez vér, analisar e avaliar as propostas parciais oriundas dos Órgãos e Entidades integrantes da administração direta e indireta do Estado} 'f) emitir normas e instruções sôbre o funcionamento das atividades - de planeja ento, programação, orgamento e organização administrativa;
 
-g) promover a integração e manter permanentenente o fluxo de informa- ções entre os sistemas de planejanento e estatístico;
+g) promover a integração e manter permanentenente o fluxo de informações entre os sistemas de planejanento e estatístico;
 
 h) realizar diretamente ou por meio de acórdos, convênios ou contratos con entidades privadas ou públicas, nacionais ou não, levantamentos, pesqui sas, projetos , programas e estudos necessários ao cumprimento de sua fina lidade ; 1) assessorar o Governador em assuntos que digam respeito a ařea de sua competência;
 
-j) exercer outras atividades necessarias ao cumprimento de suas fina- lidades.
+j) exercer outras atividades necessarias ao cumprimento de suas finalidades.
 
-**Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Arti- go abtange também os gastos da adninistração indireta, financiados con re- cursos liberados através da Secretaria da Fazenda.
+**Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Artigo abtange também os gastos da adninistração indireta, financiados con recursos liberados através da Secretaria da Fazenda.
 
 **Art. 69** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal nº 4.320, de 17 de narço de 1964.
 
@@ -161,7 +161,7 @@ j) exercer outras atividades necessarias ao cumprimento de suas fina- lidades.
 
 #### CAPÍTULO III Estrutura Básica da Secrctaria do Planejamento
 
-**Art. 72** - A Secretaria do Planejamento ten a seguinte estrutura basi- ca:
+**Art. 72** - A Secretaria do Planejamento ten a seguinte estrutura basica:
 
 a) - Gabinete do Secretário (GS)
 
@@ -191,15 +191,15 @@ c) pronover a compatibilização do planejamento estadual con o plano - nacional
 
 d) coordenar, orientar e controlar as despesas de capital do Estado, /nos têrnos do artigo 79 e parágrafo único da Lei Federal nº 4.320, de 17 de narço de 1964;
 
-e) elaborar documentos de natureza organentária, tais como o Organen to Anual, o Orgamento Plurianual de Investimentos, o Programa Geral de In vestimentos e a Programação de Caixa do Govêrno, competindo-lhe ainda rez vér, analisar e avaliar as propostas parciais oriundas dos Órgãos e Enti- dades integrantes da administração direta e indireta do Estado} 'f) emitir normas e instruções sôbre o funcionamento das atividades - de planejarento, programação, orgamento e organização administrativa;
+e) elaborar documentos de natureza organentária, tais como o Organen to Anual, o Orgamento Plurianual de Investimentos, o Programa Geral de In vestimentos e a Programação de Caixa do Govêrno, competindo-lhe ainda rez vér, analisar e avaliar as propostas parciais oriundas dos Órgãos e Entidades integrantes da administração direta e indireta do Estado} 'f) emitir normas e instruções sôbre o funcionamento das atividades - de planejarento, programação, orgamento e organização administrativa;
 
-g) promover a integração e manter permanentenente o fluxo de informa- ções entre os sistemas de planejanento e estatístico;
+g) promover a integração e manter permanentenente o fluxo de informações entre os sistemas de planejanento e estatístico;
 
 h) realizar diretamente ou por meio de acôrdos, convênios ou contratos con entidades privadas ou públicas, nacionais ou não, levantamentos, pesqui sas, projetos, programas e estudos necessários ao cumprimento de sua fina lidade: ; 1) assessorar o Governador em assuntos que digan respeito à ářea de sua competência;
 
-j) exercer outras atividades necessárias ao cumprimento de suas fina- lidades.
+j) exercer outras atividades necessárias ao cumprimento de suas finalidades.
 
-**Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Arti- go abtange também os gastos da adninistração indireta, financiados com re- cursos liberados através da Secretaria da Fazenda.
+**Parágrafo único** - O contrôle a que se refere a alínea "e" dêste Artigo abtange também os gastos da adninistração indireta, financiados com recursos liberados através da Secretaria da Fazenda.
 
 **Art. 69** - A Secretaria do Planejanento é o órgão ao qual compete cumprimento do que dispõe o Art. 79 e Parágrafo Único da Lei Federal ne 4.320, de 17 de narço de 1964.
 
@@ -207,7 +207,7 @@ j) exercer outras atividades necessárias ao cumprimento de suas fina- lidades.
 
 #### CAPÍTULO III Estrutura Básica da Secrotaria do Planejamento
 
-**Art. 72** - A Secretaria do Flanejanento ten a seguinte estrutura bási- ca:
+**Art. 72** - A Secretaria do Flanejanento ten a seguinte estrutura básica:
 
 a) - Gabinete do Secretário (GS)
 
@@ -239,7 +239,7 @@ f) coletar e manter sistemàticamente tôda a documentação dados informativos 
 
 g) nanter biblioteca especializada;
 
-h) divulgar a documentação existente e de interêsse da promo- ção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
+h) divulgar a documentação existente e de interêsse da promoção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
 
 **Art. 98** - À Divisão de Assessoria Geral, compete:
 
@@ -247,7 +247,7 @@ a) assessorar o Secretário nos assuntos de planejamento ecôno- , mico e social
 
 b) estudar alternativas para fixação de diretrizes e metas de planejamento estadual;
 
-c) sugerir ao Secretário alternativas para elaboração dos Pla- nos e Programas de Gôvêrno;
+c) sugerir ao Secretário alternativas para elaboração dos Planos e Programas de Gôvêrno;
 
 d) exercer demais tarefas necessárias ao cumprinento de suas - finalidades.
 
@@ -277,7 +277,7 @@ f) coletar e manter sistemàticamente tôda a documentação dados informativos 
 
 g) nanter biblioteca especializada;
 
-h) divulgar a documentação existente e de interêsse da promo- ção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
+h) divulgar a documentação existente e de interêsse da promoção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
 
 **Art. 98** - À Divisão de Assessoria Geral, compete:
 
@@ -285,7 +285,7 @@ a) assessorar o Secretário nos assuntos de planejamento ecôno- , mico e social
 
 b) estudar alternativas para fixação de diretrizes e metas de planejamento estadual;
 
-c) sugerir ao Secretário alternativas para elaboração dos Pla- nos e Programas de Gôvêrno;
+c) sugerir ao Secretário alternativas para elaboração dos Planos e Programas de Gôvêrno;
 
 d) exercer demais tarefas necessárias ao cumprinento de suas - finalidades.
 
@@ -315,7 +315,7 @@ f) coletar e manter sistemàticamente tôda a documentação dados informativos 
 
 g) nanter biblioteca especializada;
 
-h) divulgar a documentação existente e de interêsse da promo- ção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
+h) divulgar a documentação existente e de interêsse da promoção do desenvolvimento; 1) exercer outras tarefas necessárias ao cumprimento de suas - finalidades.
 
 **Art. 98** - À Divisão de Assessoria Geral, compete:
 
@@ -323,7 +323,7 @@ a) assessorar o Secretário nos assuntos de planejamento ecôno- , mico e social
 
 b) estudar alternativas para fixação de diretrizes e metas de planejamento estadual;
 
-c) sugerir ao Secretário alternativas para elaboração dos Pla- nos e Programas de Gôvêrno;
+c) sugerir ao Secretário alternativas para elaboração dos Planos e Programas de Gôvêrno;
 
 d) exercer demais tarefas necessárias ao cumprinento de suas - finalidades.
 
@@ -397,7 +397,7 @@ DIRETOR DE DIVISÃO
 
 **Art. 13** - Enquanto não forem transferidad para outros Orgãos dsvatribui ções da Divisão de Assistência Técnica aos Municípios e da Divisão de Geolo gia, fixadas na Lei Delegada nº 9' de 7 de fevereiro de 1969, ficarão a car go da Secretaria do Planejamento, que pronoverár a execução dos serviços que competem àquelas Divisões.
 
-Parágrafo Único - Para a execução dessas atividades serão mantidos os servidores que ali prestan serviços, na forma que melhor convier ao bom an- damento dos trabalhos, a juizo do Secretário do Planejanento. CAPITULO VI Disposições Gerais
+Parágrafo Único - Para a execução dessas atividades serão mantidos os servidores que ali prestan serviços, na forma que melhor convier ao bom andamento dos trabalhos, a juizo do Secretário do Planejanento. CAPITULO VI Disposições Gerais
 
 **Art. 14** - O quadro de pessoal da Secretaria do Planejamento será o se - guinte, de acôrão com a Lei ne 2990 de 5 de novembro de 1969. NÍVEL QUANTIDADE CARGO Servente
 
@@ -415,7 +415,7 @@ Técnico em Contabilidade
 
 Programador
 
-**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servido- res da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
+**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
 
 § 2ª - A contratação de pessoal técnico especiclizado não constante ¡do - quadro acima, far-se-á de acôrdo con os níveis da Lei nº 3045 de 3 de desen-' bro de 1970 e consoante os padrões do mercado de trabalho.
 
@@ -429,7 +429,7 @@ Parágrafo Único - Para fins de percepção de vencinentos e salários a pre se
 
 **Art. 13** - Enquanto não forem transferidad para outros Orgãos dsvatribui ções da Divisão de Assistência Técnica aos Municípios e da Divisão de Geolo gia, fixadas na Lei Delegada nº 9' de 7 de fevereiro de 1969, ficarão a car go da Secretaria do Planejamento, que pronoverár a execução dos serviços que competem àquelas Divisões.
 
-Parágrafo Único - Para a execução dessas atividades serão mantidos os servidores que ali prestan serviços, na forma que melhor convier ao bom an- damento dos trabalhos, a juizo do Secretário do Planejanento. CAPITULO VI Disposições Gerais
+Parágrafo Único - Para a execução dessas atividades serão mantidos os servidores que ali prestan serviços, na forma que melhor convier ao bom andamento dos trabalhos, a juizo do Secretário do Planejanento. CAPITULO VI Disposições Gerais
 
 **Art. 14** - O quadro de pessoal da Secretaria do Planejamento será o se - guinte, de acôrão com a Lei ne 2990 de 5 de novembro de 1969. NÍVEL QUANTIDADE CARGO Servente
 
@@ -447,7 +447,7 @@ Técnico em Contabilidade
 
 Programador
 
-**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servido- res da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
+**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejanento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regine jurídico;
 
 § 2ª - A contratação de pessoal técnico especiclizado não constante ¡do - quadro acima, far-se-á de acôrdo con os níveis da Lei nº 3045 de 3 de desen-' bro de 1970 e consoante os padrões do mercado de trabalho.
 
@@ -461,7 +461,7 @@ Parágrafo Único - Para fins de percepção de vencinentos e salários a pre se
 
 **Art. 13** - Enquanto não forem transferidad para outros Òrgãos davatribui ções da Divisão de Assistência Técnica aos Municípios e da Divisão de Geolo gia, fixadas na Lei Delegada nº 9' de 7 de fevereiro de 1969, ficarão a car go da Secretaria do Planejamento, que pronoverár a execução dos serviços que competem quelas Divisões.
 
-Parágrafo Único - Para a execução dessas atividades serão mantidos os servidores que ali prestan serviços, na forma que melhor convier ao bom an- damento dos trabalhos, a juizo do Secretário do Planejamento. CAPITULO VI Disposições Gerais
+Parágrafo Único - Para a execução dessas atividades serão mantidos os servidores que ali prestan serviços, na forma que melhor convier ao bom andamento dos trabalhos, a juizo do Secretário do Planejamento. CAPITULO VI Disposições Gerais
 
 **Art. 14** - O quadro de pessoal da Secretaria do Planejanento sera o se - guinte, de acôrão com a Lei nº 2990 de 5 de novembro de 1969. NÍVEL CARGO QUANTIDADE Servente Contínuo
 
@@ -477,7 +477,7 @@ Técnico em Contabilidade
 
 Programador
 
-**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejamento serão desempenhados pelos servido- res da extinta CODESE, os quais poderão continuar sob o mesmo regime jurídico;
+**§ 19** - Enquanto não forem providos os cargos constantes do cuadro acima, os trabalhos da Secretaria do Planejamento serão desempenhados pelos servidores da extinta CODESE, os quais poderão continuar sob o mesmo regime jurídico;
 
 § 2ª - A cohtratação de pessoal técnico especiclizado não constante ¡do - quadro acima, far-se-á de acôrdo com os níveis da Lei nº 3045 de 3 de desen-' bro de 1970 e consoante os padrões do mercado de trabalho.
 

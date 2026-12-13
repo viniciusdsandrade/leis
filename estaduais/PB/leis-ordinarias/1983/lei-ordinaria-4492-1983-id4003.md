@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica reconhecida de utilidade pública a As sociação dos Municípios do Curimataú da Paraíba - AMCUP, com sede na ci dade de Cuité.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 20 de Julho de 1983; 95º da Proclamação da República. WILSON DESTE BRAGA GOVERNADOR LUIZ SILVIO RAMALHO SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de Julho de 1983; 95º da Proclamação da República. WILSON DESTE BRAGA GOVERNADOR LUIZ SILVIO RAMALHO SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFCA DESTA DATA Em 21: pulho : 1083 Suleids

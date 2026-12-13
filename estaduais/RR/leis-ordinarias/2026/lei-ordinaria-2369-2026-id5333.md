@@ -27,7 +27,7 @@ Art. le 0 Anexo lll, IV, V, VI, Vll, Vlll e IX. da Lei. n.Q 1.672, de 27 de abri
 
 **Art. 29** As despesas decorrentesda execução desta lei. correrão à conta das dotações própri.as da Secretari.a de Estado da Educação e Desporto - SEED.
 
-Art 3e Esta l.ei. ent ra em vi.gor na data de sua publ-icação.
+Art 3e Esta l.ei. ent ra em vi.gor na data de sua publicação.
 
 Paláci.o Senador Hél.i.o Campos/RR,le de abril de 2026
 

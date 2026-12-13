@@ -43,7 +43,7 @@ Art. 3" Para consecução dos objetivos desta Lei, o Governo do Estado terá por
 
 I - Motivar e incentivar a implantação de sistemas agroecológicos de produção e a certificação da produção orgânica, visando à ampliação da produção com regularidade de oferta;
 
-II - Apoiar as associações de produtores nas iniciativas de organização e certificação da produção, tratamento pós- colheita, processamento e comercialização em mercados e feiras de comercialização direta ao consumidor final;
+II - Apoiar as associações de produtores nas iniciativas de organização e certificação da produção, tratamento pós-colheita, processamento e comercialização em mercados e feiras de comercialização direta ao consumidor final;
 
 III - Desenvolver pesquisas e incentivar a produção de sementes de leguminosas para a adubação verde;
 

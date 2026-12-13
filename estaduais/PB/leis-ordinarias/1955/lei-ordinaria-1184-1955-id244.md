@@ -21,7 +21,7 @@ LEI N. 1.184, de 29 de de 1955 março Autoriza o Goyernador do Estado a conceder
 
 O Governador do Estado da Paraba,i Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Governador do Estado autoriza do a conceder à S.A. Costa Targino Indústria e Comércio, con se- de nesta Capital, isenção dos impostos estaduais pelo prazo de cinco (5) anos, para os produtos de sua fabricação, ou sejami de ladeiras, refrigeradores de quelquer tipo e câmaras frigoríficas, sem similares no Estado.
+**Art. 10** - Fica o Governador do Estado autoriza do a conceder à S.A. Costa Targino Indústria e Comércio, con sede nesta Capital, isenção dos impostos estaduais pelo prazo de cinco (5) anos, para os produtos de sua fabricação, ou sejami de ladeiras, refrigeradores de quelquer tipo e câmaras frigoríficas, sem similares no Estado.
 
 **Art. 28** - Esta Le1 entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 29 de março de 1955, 678 da Proclamação da Repúbl1- C8•
 

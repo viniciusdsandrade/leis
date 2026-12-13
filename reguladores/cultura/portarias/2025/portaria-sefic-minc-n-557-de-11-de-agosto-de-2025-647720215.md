@@ -163,7 +163,7 @@ CNPJ/CPF: 37.660.356/0001-61
 
 Processo: 01400023102202510
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Valor Aprovado: R$ 1.092.366,00
 
@@ -307,7 +307,7 @@ CNPJ/CPF: 35.345.533/0001-90
 
 Processo: 01400023127202513
 
-Cidade: FlorianÃ³polis - SC;
+Cidade: Florianópolis - SC;
 
 Valor Aprovado: R$ 1.370.803,50
 

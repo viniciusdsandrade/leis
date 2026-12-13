@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Complementar"
 numero: "165"
 data: 2016-07-07
-ementa: "PROMOVE AS ALTERAÇÕES NO ART. 290 NA LEI COMPLEMENTAR Nº 11, DE 17 DE DEZEMBRO DE 1993, QUE &#8220;DISPÕE SOBRE A LEI ORGÂNICA DO MINISTÉRIO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS&#8221;."
+ementa: "PROMOVE AS ALTERAÇÕES NO ART. 290 NA LEI COMPLEMENTAR Nº 11, DE 17 DE DEZEMBRO DE 1993, QUE “DISPÕE SOBRE A LEI ORGÂNICA DO MINISTÉRIO PÚBLICO E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE n. 33.319"
 fonte: "https://sapl.al.am.leg.br/norma/983"

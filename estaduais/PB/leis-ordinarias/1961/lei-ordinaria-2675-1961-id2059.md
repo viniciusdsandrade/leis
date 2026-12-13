@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta
 
 Parágrafo Único - Será de sete (7) o numero de Vereadores.
 
-**Art. 4°** - O Tribunal Regional Eleitoral designará data pa- ra realização das eleições de Prefeito, Vice-Prefeito e Vereadores, nos termos da Legislação em vigor.
+**Art. 4°** - O Tribunal Regional Eleitoral designará data para realização das eleições de Prefeito, Vice-Prefeito e Vereadores, nos termos da Legislação em vigor.
 
 **Art. 5º** - Ficam criados o Comissariado de Polícia, com os respectivos suplentes, ... (VETADO). Paragrafo Único - Fica criado, igualmente, um Cartório do
 
@@ -41,4 +41,4 @@ Registro Civil de Pessoas Naturais.
 
 **Art. 7º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 22 de Dezembro de 1961; 72º da Prytlamação da Repúbliça ото різ
 
-VETO PARCIAL O Decreto Legislativo n° 365, de 24 de novembro do corrente ano, oriundo do Projeto de Lei 138/60, cria o município de Riacho dos Cavalos e dá outras providências. Faço, apenas, restrição à parte final do art. 5º : " ... e uma Coletoria de 4º classe", por motivos já sobejamente postos em relêvo em vetos anteriores, e sòmente à luz de dados contábeis apu rados pela Pasta das Finanças, deve o Executivo criar unidades arreca- dadoras, sempre que as rendas locais o justifiquem. A objetivação de medida dessa natureza sem uma prévia auscultação de tal situação, re presentaria um ato inconsistente e desaconselhável para os interêsses da Administração Pública. Fica, assim vetada, no art. 5º a expressão acima, sem prejuizo da finalidade e do alcance que o Decreto em análise envol ve. Devolva-se ao Poder Legislativo, para os fins cons titucionais. Pedro Motono Condial GOVERPADOR
+VETO PARCIAL O Decreto Legislativo n° 365, de 24 de novembro do corrente ano, oriundo do Projeto de Lei 138/60, cria o município de Riacho dos Cavalos e dá outras providências. Faço, apenas, restrição à parte final do art. 5º : " ... e uma Coletoria de 4º classe", por motivos já sobejamente postos em relêvo em vetos anteriores, e sòmente à luz de dados contábeis apu rados pela Pasta das Finanças, deve o Executivo criar unidades arrecadadoras, sempre que as rendas locais o justifiquem. A objetivação de medida dessa natureza sem uma prévia auscultação de tal situação, re presentaria um ato inconsistente e desaconselhável para os interêsses da Administração Pública. Fica, assim vetada, no art. 5º a expressão acima, sem prejuizo da finalidade e do alcance que o Decreto em análise envol ve. Devolva-se ao Poder Legislativo, para os fins cons titucionais. Pedro Motono Condial GOVERPADOR

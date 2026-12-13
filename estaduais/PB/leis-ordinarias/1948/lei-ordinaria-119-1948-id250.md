@@ -21,7 +21,7 @@ LEI N. 119 de 6 de SETEMBRO Fixa no padrão "M"' os vencimentos do Tesoureiro Ge
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Sao fixados no padrão "M"' os venci- mentos do Tesoureiro Geral do Departamento da Fazenda.
+**Art. 18** - Sao fixados no padrão "M"' os vencimentos do Tesoureiro Geral do Departamento da Fazenda.
 
 **Art. 20** - A presente lei entrará em vigor a partir de 12 de janeiro de 1948.
 

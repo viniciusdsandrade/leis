@@ -51,9 +51,9 @@ PROMOVER O ACESSO E/OU 23.001.08.482.1292.2119 MELHORIA DA HABITAÇÃO DE 3390 1
 
 TOTAL R$ 2.748.082,37
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3725277 e o código CRC F3C24E1B.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3725277 e o código CRC F3C24E1B.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4286571&infr… 2/3
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - Fica criado no Nunicípio de Catinguei ra o distrito judiciário de \*mas, com séde no povoado de 1gu- al nome o qual será elevado à categoria de Vila.
 
-**Art. 2°** - Os limites da unidade judiciária aci- ma instituida serão os mesmos já especificados na lei que o considerou distrito policial.
+**Art. 2°** - Os limites da unidade judiciária acima instituida serão os mesmos já especificados na lei que o considerou distrito policial.
 
 **Art. 38** - E criado no distrito judiciário de E- mas um Cartório de Registro Civil de Pessoas Naturais, o qual será regido pela Lei de Organização Judiciária e demais legis lações em vigor.
 

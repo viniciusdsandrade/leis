@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/37072"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37072/37072_texto_integral.pdf"
 sha256_fonte: "0362fbb05f7295d7448ca5641d03b3ad5c86cee621c3671daa9e2fa4356721d7"
-sha256_texto: "73951381529ac1b63ba89a2e268e6a789d33389596948e72abded925f3d0681c"
+sha256_texto: "4462cc18c24d7a854854fdefb5b44e29faf84bc7ec50fecb5e6d3e038be098e2"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.520 DE 05 DE DEZEMBRO DE 2012 DENOMINA PRAÇA GERALDO CÉSAR BASSOLI 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica denominada PRAÇA GERALDO CÉSAR BASSOLI CEZARE, a área localizada entre as Ruas Santa Cruz, Major Solon e Irmãos Bierrenbach, no bairro Cambuí, Código Cartográﬁco 3421 - 4381.
+**Art. 1º** Fica denominada PRAÇA GERALDO CÉSAR BASSOLI CEZARE, a área localizada entre as Ruas Santa Cruz, Major Solon e Irmãos Bierrenbach, no bairro Cambuí, Código Cartográfico 3421 - 4381.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a Lei 14.250/2012.
 

@@ -21,15 +21,15 @@ Concede dispensa de frequência a ser vidores convocados para compor mesas eleit
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a 'eguinte 1 ei:
 
-**Art. 19** - Os servidores .oúblicos da administraçã o di - reta e indireta, das empresas públicas e sociedades de economia mis ta do Estado da Paraíba que forem convocados, pela Justiça Eleito- ral, para compor as mesas receptoras de votos, bem como os designa- dos para prestar serviços junto as mesas apuradoras, serão dispen- sados da fre,1uência, nos órgãos oncle estiverem lotados, nos cinco dias subse~uentes ao da eleição ou da apuração.
+**Art. 19** - Os servidores .oúblicos da administraçã o di - reta e indireta, das empresas públicas e sociedades de economia mis ta do Estado da Paraíba que forem convocados, pela Justiça Eleitoral, para compor as mesas receptoras de votos, bem como os designados para prestar serviços junto as mesas apuradoras, serão dispensados da fre,1uência, nos órgãos oncle estiverem lotados, nos cinco dias subse~uentes ao da eleição ou da apuração.
 
-**§ 19** - A dispensa de que trata este artigo será con- tada a partir do primeiro dia útil após a eleição ou apuraçao, con- forme o servidor tenha participado de mesa receptora ou apuradora de votos.
+**§ 19** - A dispensa de que trata este artigo será contada a partir do primeiro dia útil após a eleição ou apuraçao, conforme o servidor tenha participado de mesa receptora ou apuradora de votos.
 
 **§ 29** - (VETJIDO) .
 
-**Art. 29** - Os dias de dispensa de que trata esta Lei serão contados como de efetivo exercício, para todos os fins de di- reito.
+**Art. 29** - Os dias de dispensa de que trata esta Lei serão contados como de efetivo exercício, para todos os fins de direito.
 
-**Art. 39** - Esta Lei entra eB vigor na data de sua pu- blicação.
+**Art. 39** - Esta Lei entra eB vigor na data de sua publicação.
 
 CAE/nvs
 

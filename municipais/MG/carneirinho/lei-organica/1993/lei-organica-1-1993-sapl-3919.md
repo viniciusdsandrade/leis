@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.carneirinho.mg.leg.br/norma/3919"
 fonte_texto: "https://sapl.carneirinho.mg.leg.br/media/sapl/public/normajuridica/1993/3919/3919_texto_integral.pdf"
 sha256_fonte: "26c117e331a65be4d5a75eb34ddae3ccd051475220e28254e258980dfb601ccd"
-sha256_texto: "c50ba8bd1f7a212674d6c4be0c60b917470defb731c6597513f85a64747a91d0"
+sha256_texto: "f09d1e3924b1010161785eb235598f3f282c219e93d942155e2eb618f14837fd"
 baixado_em: "2026-10-15"
 ---
 
@@ -385,7 +385,7 @@ c) fiscalizar, incentivar e planejar a atividade econômica no Município;
 
 d) apoiar e estimular o cooperativismo e outras formas de associativismo;
 
-e) favorecer a organização da atividade garimpeira em cooperativas, levando em conta a proteção do meio ambiente e a promoção econômico- social dos garimpeiros;
+e) favorecer a organização da atividade garimpeira em cooperativas, levando em conta a proteção do meio ambiente e a promoção econômico-social dos garimpeiros;
 
 f) dispensar às microempresas e às empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias e creditícias, ou pela eliminação ou redução destas por meio de lei;
 
@@ -575,7 +575,7 @@ IV - dar posse ao Prefeito e ao Vice-Prefeito, conhecer sua renúncia e afastá-
 
 V - conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para o afastamento do cargo;
 
-VI - autorizar o Prefeito, por necessidade do serviço, a ausentar- se do Município por mais de 15 (quinze) dias;
+VI - autorizar o Prefeito, por necessidade do serviço, a ausentar-se do Município por mais de 15 (quinze) dias;
 
 VII - tomar e julgar as contas do Prefeito, deliberando sobre o parecer prévio do Tribunal de Contas do Estado no prazo máximo de 120 (cento e vinte) dias de seu recebimento, observados os seguintes preceitos:
 
@@ -715,7 +715,7 @@ DA MESA DA CÂMARA
 
 **§ 2º.** Na ausência dos membros da mesa, o vereador mais idoso assumirá a presidência.
 
-**§ 3º.** Se ocorrer vaga em cargo da mesa, cujo preenchimento implique em recondução de quem preencheu o mesmo cargo no período anterior, preceder- se-á a eleição, nas mesmas condições deste artigo, para o preenchimento da vaga.
+**§ 3º.** Se ocorrer vaga em cargo da mesa, cujo preenchimento implique em recondução de quem preencheu o mesmo cargo no período anterior, preceder-se-á a eleição, nas mesmas condições deste artigo, para o preenchimento da vaga.
 
 **§ 4º.** Qualquer componente da mesa poderá ser destituído, pelo voto de 2/3 (dois terços) dos membros da Câmara, quando faltoso, omisso ou ineficiente no desempenho de suas atribuições regimentais, elegendo-se outro Vereador para complementar o mandato.
 
@@ -817,7 +817,7 @@ livro de presença ou folha de chamada até o início da ordem do dia.
 
 DA SESSÃO LEGISLATIVA EXTRAORDINÁRIA
 
-**Art. 53.** A convocação extraordinária da Câmara Municipal far- se-á, em caso de urgência ou interesse público. (nova redação determinada pela Emenda 11/2000)
+**Art. 53.** A convocação extraordinária da Câmara Municipal far-se-á, em caso de urgência ou interesse público. (nova redação determinada pela Emenda 11/2000)
 
 I - pelo Prefeito, quando este entender necessária;
 
@@ -1215,7 +1215,7 @@ Parágrafo Único. O Prefeito em exercício deverá destinar um local com móvei
 
 **§ 3º.** No ato de posse, o Prefeito e o Vice-Prefeito, farão declaração pública de seus bens, registrada no Cartório de Títulos e Documentos, as quais serão transcritas em livro próprio, constando de ata o seu resumo, tudo sob pena de nulidade, de pleno direito, do ato de posse. Ao término do mandato deverá ser atualizada a declaração, sob pena de impedimento para o exercício de qualquer outro cargo no Município, e sob pena de responsabilidade.
 
-**§ 4º.** O Prefeito e o Vice-Prefeito deverão desincompatibilizar- se no ato da posse.
+**§ 4º.** O Prefeito e o Vice-Prefeito deverão desincompatibilizar-se no ato da posse.
 
 **§ 5º.** Se o Prefeito não receber qualquer remuneração por seu cargo, não precisará desincompatibilizar-se.
 
@@ -1297,7 +1297,7 @@ d) ser titular de mais de um cargo ou mandato público eletivo.
 
 **Art. 93.** Em caso de impedimento do Prefeito e do Vice- Prefeito, assumirá o Presidente da Câmara.
 
-Parágrafo Único. O Presidente da Câmara não poderá recusar- se a assumir, sob pena de extinção do respectivo mandato.
+Parágrafo Único. O Presidente da Câmara não poderá recusar-se a assumir, sob pena de extinção do respectivo mandato.
 
 **Art. 94.** Vagando os cargos de Prefeito e Vice-Prefeito, até o primeiro trimestre do 4º (quarto) ano de mandato, far-se-á eleição para o preenchimento destes cargos, observada a prescrição da lei eleitoral.
 

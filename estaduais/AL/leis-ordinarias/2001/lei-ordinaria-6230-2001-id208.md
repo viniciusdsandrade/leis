@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.230, de 19 de abril de 2001
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -225,7 +223,7 @@ b) Quadro de Oficiais de Saúde (QOS), composto de:
 
 1) Médicos, com acesso à carreira nos postos de 2.º Tenente PM até Coronel PM;
 
-Dentistas, com acesso à carreira nos postos de 2.º Tenente PM até Tenente Coronel PM;
+2) Dentistas, com acesso à carreira nos postos de 2.º Tenente PM até Tenente Coronel PM;
 
 3) Farmacêuticos, com acesso à carreira nos postos de 2.º Tenente PM até Tenente Coronel PM;
 
@@ -243,11 +241,11 @@ d) Quadro de Oficiais Especialistas, composto de:
 
 1) Músicos, com acesso à carreira nos postos de 2.º Tenente PM até Major PM;
 
-Motomecanização, com acesso à carreira nos postos de 2.º Tenente PM até Major PM;
+2) Motomecanização, com acesso à carreira nos postos de 2.º Tenente PM até Major PM;
 
-Comunicação, com acesso á carreira nos postos de 2.º Tenente até Major PM; e
+3) Comunicação, com acesso á carreira nos postos de 2.º Tenente até Major PM; e
 
-Capelães, com acesso à carreira nos postos de 2.º Tenente PM até Tenente Coronel PM;
+4) Capelães, com acesso à carreira nos postos de 2.º Tenente PM até Tenente Coronel PM;
 
 II – Quadro de Praças:
 
@@ -315,15 +313,15 @@ b) Quadro Permanente - constituído das seguintes Qualificações Policiais Mili
 
 (e) PMP/9.9 - Armadores;
 
-PMP/10 - Artífices:
+11) PMP/10 - Artífices:
 
-Artífice-Alfaiate (QPMP/10.1);
+(a) Artífice-Alfaiate (QPMP/10.1);
 
-Artífice-Sapateiro (QPMP/10.2);
+(b) Artífice-Sapateiro (QPMP/10.2);
 
-Artífice-Cabeleireiro (QPMP/10.3)
+(c) Artífice-Cabeleireiro (QPMP/10.3)
 
-Artífice-Ferrador (QPMP/10.4) e
+(d) Artífice-Ferrador (QPMP/10.4) e
 
 12) QPMP/11 - Taifeiro
 
@@ -331,7 +329,7 @@ Artífice-Ferrador (QPMP/10.4) e
 
 (b) QPMP/11.2 - Taifeiros - Cozinheiros;
 
-QPMP/11.3 - Taifeiros - Garçons;
+(c) QPMP/11.3 - Taifeiros - Garçons;
 
 ##### Seção III — Do Pessoal
 
@@ -753,25 +751,25 @@ IV - Batalhão de Polícia Escolar (BPEsc); Companhia de Policia Escolar (CiaPEs
 
 V - Batalhão de Polícia de Operações Especiais (BOpE); Companhia de Operações Especiais (CiaOpE); Pelotão de Operações Especiais (PelOpE) – Unidade, Subunidade e Pelotão, que tem a seu cargo as seguintes missões:
 
-controle de distúrbios civis;
+a) controle de distúrbios civis;
 
-ações repressivas contra assaltos e seqüestros;
+b) ações repressivas contra assaltos e seqüestros;
 
-ações de resgates e libertação de reféns; e
+c) ações de resgates e libertação de reféns; e
 
-ações preventivas e repressivas contra guerrilha urbana e rural;
+d) ações preventivas e repressivas contra guerrilha urbana e rural;
 
 VI – Batalhão de Polícia Ambiental (BPA); Companhia de Polícia Ambiental (CiaPA); Pelotão de Policia Ambiental (PelPA) - Subunidade e Pelotão que têm a seu cargo as seguintes missões:
 
-proteger e preservar a flora e os mananciais contra danos;
+a) proteger e preservar a flora e os mananciais contra danos;
 
-controlar as explorações florestais;
+b) controlar as explorações florestais;
 
-promover a segurança e a fiscalização de parques florestais públicos;
+c) promover a segurança e a fiscalização de parques florestais públicos;
 
-proteger reservas ecológicas, locais destinados a competições esportivas de tiro ao vôo de caça e jornadas de pesca; e
+d) proteger reservas ecológicas, locais destinados a competições esportivas de tiro ao vôo de caça e jornadas de pesca; e
 
-exercer outras atividades de proteção ao meio ambiente, definidas em lei.
+e) exercer outras atividades de proteção ao meio ambiente, definidas em lei.
 
 VII – Regimento de Polícia Montada (RPMon); Esquadrão de Policia Montada (EPMon); Pelotão de Policia Montada (PelPMon) - Unidade que tem a seu cargo as missões de policiamento ostensivo montado nos locais de difícil acesso a veículos, atuando também nas missões de controle de distúrbios civis e segurança nas áreas florestais e de mananciais;
 
@@ -781,11 +779,11 @@ IX - Companhia de Polícia Rodoviária Independente (CPRv/I); Pelotão de Polici
 
 X - Companhia de Polícia Militar Fazendária Independente (CPMFaz) ; Pelotão de Polícia Fazendária Independe Pel PFaz - Subunidade Independente e Pelotão que têm a seu cargo as missões de policiamento ostensivo fardado, com vista a:
 
-garantir a integridade física e moral dos integrantes do Fisco quando no exercício de suas atividades;
+a) garantir a integridade física e moral dos integrantes do Fisco quando no exercício de suas atividades;
 
-assegurar o exercício do Poder de Polícia do Estado de Alagoas na atividade de fiscalização e arrecadação de tributos; e
+b) assegurar o exercício do Poder de Polícia do Estado de Alagoas na atividade de fiscalização e arrecadação de tributos; e
 
-garantir a incolumidade do patrimônio pertencente á Secretaria Estadual da Fazenda.
+c) garantir a incolumidade do patrimônio pertencente á Secretaria Estadual da Fazenda.
 
 Parágrafo Único - Fica vedado o emprego de tropa ou fração de tropa pertencente ao Batalhão de Polícia de Operações Especiais em atividades normais de policiamento, ressalvado os casos de extrema necessidade do serviço, declarada formalmente pelo Comandante Geral.
 
@@ -835,21 +833,21 @@ III - Chefe de Gabinete;
 
 IV - Assessoria, compreendendo:
 
-Assistente;
+1) Assistente;
 
-Ajudância de Ordens;
+2) Ajudância de Ordens;
 
 IV - Conselhos;
 
 V - Comissões, compreendendo:
 
-Comissão de Promoção de Oficiais;
+a) Comissão de Promoção de Oficiais;
 
-Comissão Permanente de Licitação;
+b) Comissão Permanente de Licitação;
 
-Comissões Especiais;
+c) Comissões Especiais;
 
-Comissão Permanente de Uniformes;
+d) Comissão Permanente de Uniformes;
 
 VI - Centro Gerenciamento de Direitos Humanos e Polícia Comunitária;
 
@@ -1057,9 +1055,9 @@ b) desenvolver estudos e programas voltados para a conscientização dos direito
 
 II - Gerenciamento de Crises:
 
-antecipar-se, preventivamente, ao emprego da tropa regular nos conflitos urbanos e rurais, seqüestros, rebeliões, motins e outras formas de manifestações criminosas com presunção de desdobramento de violência; e
+a) antecipar-se, preventivamente, ao emprego da tropa regular nos conflitos urbanos e rurais, seqüestros, rebeliões, motins e outras formas de manifestações criminosas com presunção de desdobramento de violência; e
 
-conduzir negociações, de modo a garantir a aplicação da lei sem o emprego da força e sem deformação da dignidade humana.
+b) conduzir negociações, de modo a garantir a aplicação da lei sem o emprego da força e sem deformação da dignidade humana.
 
 III - Polícia Comunitária - Coordenar e apoiar as ações do Comando voltadas para o desenvolvimento e aprimoramento da filosofia de polícia comunitária na Corporação.
 
@@ -1219,9 +1217,9 @@ I – Subcomandante Geral;
 
 II - Assessoria, compreendendo:
 
-Assistente; e
+a) Assistente; e
 
-Ajudância de Ordens;
+b) Ajudância de Ordens;
 
 III - Comissão de Promoção de Praças; e
 
@@ -1365,17 +1363,17 @@ III - Secretaria; e
 
 IV - Seções do Estado Maior Geral, compreendendo:
 
-1.º Seção ( PM/1);
+a) 1.º Seção ( PM/1);
 
-2.ª Seção ( PM/2);
+b) 2.ª Seção ( PM/2);
 
-3.ª Seção ( PM/3);
+c) 3.ª Seção ( PM/3);
 
-4.ª Seção ( PM/4);
+d) 4.ª Seção ( PM/4);
 
-5ª Seção ( PM/5);
+e) 5ª Seção ( PM/5);
 
-6ª Seção (PM/6).
+f) 6ª Seção (PM/6).
 
 Parágrafo Único - As Seções do Estado Maior Geral se caracterizam pela capacidade funcional; possibilidade de trabalho contínuo; e capacidade de se deslocarem com o órgão a que pertence, sem interromper suas atividades.
 
@@ -1383,101 +1381,101 @@ Parágrafo Único - As Seções do Estado Maior Geral se caracterizam pela capac
 
 I - 1.ª Seção:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Subseção de Legislação;
+c) Subseção de Legislação;
 
-Subseção de Pessoal; e
+d) Subseção de Pessoal; e
 
-Grupo de Apoio Administrativo.
+e) Grupo de Apoio Administrativo.
 
 II - 2.ª Seção:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Assessoria de Análise;
+c) Assessoria de Análise;
 
-Subseção de Segurança Interna;
+d) Subseção de Segurança Interna;
 
-Subseção de Segurança Pública;
+e) Subseção de Segurança Pública;
 
-Subseção de Contra-Informação;
+f) Subseção de Contra-Informação;
 
-Subseção de Operações;
+g) Subseção de Operações;
 
-Subseção de Identificação; e
+h) Subseção de Identificação; e
 
-Pelotão de Apoio Administrativo.
+i) Pelotão de Apoio Administrativo.
 
 III - 3.ª Seção:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Subseção de Operações;
+c) Subseção de Operações;
 
-Subseção de Ensino e Instrução;
+d) Subseção de Ensino e Instrução;
 
-Grupo de Apoio Administrativo;
+e) Grupo de Apoio Administrativo;
 
-Centro de Pesquisa e Desenvolvimento:
+f) Centro de Pesquisa e Desenvolvimento:
 
-Núcleo de Pesquisa e Produção Científica;
+1) Núcleo de Pesquisa e Produção Científica;
 
-Núcleo de Estatística; e
+2) Núcleo de Estatística; e
 
-Núcleo de Avaliação e Controle de Qualidade.
+3) Núcleo de Avaliação e Controle de Qualidade.
 
 IV - 4.ª Seção:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Assessoria de Planejamento Administrativo;
+c) Assessoria de Planejamento Administrativo;
 
-Subseção de Orçamento;
+d) Subseção de Orçamento;
 
-Subseção de Logística; e
+e) Subseção de Logística; e
 
-Grupo de Apoio Administrativo.
+f) Grupo de Apoio Administrativo.
 
 V - 5.ª Seção:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Subseção de Ação de Ação Social;
+c) Subseção de Ação de Ação Social;
 
-Subseção de Comunicação Social e Relações Públicas;
+d) Subseção de Comunicação Social e Relações Públicas;
 
 1) Museu.
 
-Grupo de Apoio Administrativo.
+e) Grupo de Apoio Administrativo.
 
 VI - 6.ª Seção:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Secretaria;
+c) Secretaria;
 
-Subseção de Desenvolvimento Tecnológico;
+d) Subseção de Desenvolvimento Tecnológico;
 
-Subseção de Supervisão Técnica;
+e) Subseção de Supervisão Técnica;
 
-Subseção de Banco de Dados;
+f) Subseção de Banco de Dados;
 
-Subseção de Redes; e
+g) Subseção de Redes; e
 
-Assessoria de Planejamento, Pesquisa e Treinamento.
+h) Assessoria de Planejamento, Pesquisa e Treinamento.
 
 ###### Subseção II — Das Atribuições Orgânicas e Funcionais
 
@@ -1545,15 +1543,15 @@ a) definir as bases para o estabelecimento de urna política de pessoal adequada
 
 b) elaborar os Quadros de Organização da Corporação e o Plano de Desdobramento em consonância com o Plano de Articulação vigente;
 
-acompanhar a política de emprego de pessoal nas diversas atividades;
+c) acompanhar a política de emprego de pessoal nas diversas atividades;
 
-elaborar estudos sobre recompletamento de efetivo na Corporação;
+d) elaborar estudos sobre recompletamento de efetivo na Corporação;
 
-elaborar estudos sobre a aplicação da legislação vigente;
+e) elaborar estudos sobre a aplicação da legislação vigente;
 
-elaborar normas para controle de emprego de pessoal; e
+f) elaborar normas para controle de emprego de pessoal; e
 
-elaborar estudo visando ajuste dos efetivos distribuídos pelos órgãos no âmbito da Polícia Militar;
+g) elaborar estudo visando ajuste dos efetivos distribuídos pelos órgãos no âmbito da Polícia Militar;
 
 **Art. 107** - Compete ao Chefe da 1ª Seção do Estado Maior Geral:
 
@@ -1707,21 +1705,21 @@ c) elaborar o plano anual de aplicação dos recursos orçamentários e extra-or
 
 III - Logística:
 
-orientar, coordenar e controlar as atividades relativas a material, considerando, principalmente, o levantamento das necessidades, a obtenção, o armazenamento, a manutenção, a distribuição, o transporte, a evacuação e a destinação final;
+a) orientar, coordenar e controlar as atividades relativas a material, considerando, principalmente, o levantamento das necessidades, a obtenção, o armazenamento, a manutenção, a distribuição, o transporte, a evacuação e a destinação final;
 
-sugerir medidas referentes a pesquisa e experimentação de materiais para emprego administrativo e operacional;
+b) sugerir medidas referentes a pesquisa e experimentação de materiais para emprego administrativo e operacional;
 
-implantar quadros de dotação de materiais e tabelas de suprimento;
+c) implantar quadros de dotação de materiais e tabelas de suprimento;
 
-coordenar e supervisionar a execução de projetos e de atividades logísticas; e
+d) coordenar e supervisionar a execução de projetos e de atividades logísticas; e
 
-definir bases para o estabelecimento de uma doutrina logística na Corporação.
+e) definir bases para o estabelecimento de uma doutrina logística na Corporação.
 
 IV – Estatística:
 
-planejar, orientar, coordenar e controlar as atividades de estatísticas da Corporação referentes às atividades logísticas de modo geral; e
+a) planejar, orientar, coordenar e controlar as atividades de estatísticas da Corporação referentes às atividades logísticas de modo geral; e
 
-implantar um banco de dados estatísticos destinados ao suporte do planejamento e controle do Estado Maior Geral da Corporação.
+b) implantar um banco de dados estatísticos destinados ao suporte do planejamento e controle do Estado Maior Geral da Corporação.
 
 **Art. 113** – Compete ao Chefe da 4.ª Seção do Estado Maior Geral:
 
@@ -1837,9 +1835,9 @@ V – supervisionar e orientar as atividades de processamento de dados e coletas
 
 VI - definir normas e procedimentos que visem ao uso uniforme do processamento de dados referentes a:
 
-planejamento, implementação, manutenção e documentação do Sistema de Informação; e
+1) planejamento, implementação, manutenção e documentação do Sistema de Informação; e
 
-operação de equipamentos, manuseio, guarda e controle de documentos, arquivos, relatórios e digitalização.
+2) operação de equipamentos, manuseio, guarda e controle de documentos, arquivos, relatórios e digitalização.
 
 VII – promover a assistência e manutenção dos “software” das Unidades Policiais Militares, no que couber;
 
@@ -1879,11 +1877,11 @@ III - Ouvidoria; e
 
 IV - Seções:
 
-Seção de Polícia Disciplinar;
+a) Seção de Polícia Disciplinar;
 
-Seção de Polícia Judiciária Militar; e
+b) Seção de Polícia Judiciária Militar; e
 
-Serviço de Apoio Administrativo.
+c) Serviço de Apoio Administrativo.
 
 ###### Subseção II — Das Atribuições Orgânicas e Funcionais
 
@@ -1949,9 +1947,9 @@ VI - Aprovisionamento;
 
 VII - Secretaria Geral:
 
-Protocolo e Arquivo Geral; e
+a) Protocolo e Arquivo Geral; e
 
-Serviço de Mecanografia.
+b) Serviço de Mecanografia.
 
 VIII - Companhia de Comando e Serviço; e
 
@@ -2129,17 +2127,17 @@ X - processar a incorporação dos voluntários selecionados no recrutamento, de
 
 XI - preparar:
 
-atos de movimentação de oficiais e expedientes de movimentação de praças;
+a) atos de movimentação de oficiais e expedientes de movimentação de praças;
 
-processos de licenciamento a pedido ou a bem da disciplina;
+b) processos de licenciamento a pedido ou a bem da disciplina;
 
-expedientes de agregação;
+c) expedientes de agregação;
 
-concessão de licenças;
+d) concessão de licenças;
 
-transferência para a reserva remunerada ou reforma de oficiais ou de praças; e
+e) transferência para a reserva remunerada ou reforma de oficiais ou de praças; e
 
-aposentadoria do pessoal civil;
+f) aposentadoria do pessoal civil;
 
 XII - coordenar, fiscalizar, controlar e executar as atividades referentes à documentação de pessoal e controlar o andamento dos processos, fiscalizando o cumprimento dos prazos;
 
@@ -2227,13 +2225,13 @@ III – Secretaria;
 
 IV – Seções:
 
-de Suprimento (DAL/1);
+a) de Suprimento (DAL/1);
 
-de Manutenção (DAL/2);
+b) de Manutenção (DAL/2);
 
-de Patrimônio (DAL/3); e
+c) de Patrimônio (DAL/3); e
 
-de Apoio Administrativo (DAL/4).
+d) de Apoio Administrativo (DAL/4).
 
 V – Centro de Suprimento e Manutenção de Material de Intendência (CSMMI);
 
@@ -2247,49 +2245,49 @@ VIII – Centro de Suprimento e Manutenção de Obras (CSMO).
 
 I - Centro de Suprimento e Manutenção de Material de Intendência:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Seção de Estoque e Distribuição de Material de Intendência;
+c) Seção de Estoque e Distribuição de Material de Intendência;
 
-Seção de Estoque e Distribuição de Material de Consumo e Permanente; e
+d) Seção de Estoque e Distribuição de Material de Consumo e Permanente; e
 
-Seção de Manutenção de Material;
+e) Seção de Manutenção de Material;
 
 II - Centro de Suprimento e Manutenção de Material Bélico:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Seção de Manutenção de Armamento;
+c) Seção de Manutenção de Armamento;
 
-Seção de Manutenção de Material de Motomecanização; e
+d) Seção de Manutenção de Material de Motomecanização; e
 
-Seção de Manutenção de Material de Comunicação;
+e) Seção de Manutenção de Material de Comunicação;
 
 III - Centro de Suprimento e Manutenção de Material de Subsistência:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Seção de Víveres;
+c) Seção de Víveres;
 
 1) Panificação.
 
-Seção de Material.
+d) Seção de Material.
 
 IV - Centro de Suprimento e Manutenção de Obras:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Seção de Projetos; e
+c) Seção de Projetos; e
 
-Seção e Construção e Reforma.
+d) Seção e Construção e Reforma.
 
 ##### Seção II — Das Atribuições Orgânicas e Funcionais
 
@@ -2433,11 +2431,11 @@ II – Subdiretor;
 
 III – Seções:
 
-Técnica (DE/1);
+a) Técnica (DE/1);
 
-de Formação e Ensino (DE/2); e
+b) de Formação e Ensino (DE/2); e
 
-de Aperfeiçoamento e Especialização (DE/3);
+c) de Aperfeiçoamento e Especialização (DE/3);
 
 IV - Secretaria;
 
@@ -2451,121 +2449,121 @@ VII – Centro de Formação e Aperfeiçoamento de Praças (CFAP).
 
 I – Departamento de Educação Física e Desportos:
 
-Chefe; e
+a) Chefe; e
 
-Seções:
+b) Seções:
 
-Técnica; e
+1) Técnica; e
 
-de Desportos.
+2) de Desportos.
 
 II – Academia de Polícia Militar:
 
-Comandante;
+a) Comandante;
 
-Subcomandante;
+b) Subcomandante;
 
-Coordenadoria do Curso Superior de Polícia;
+c) Coordenadoria do Curso Superior de Polícia;
 
-Secretaria;
+d) Secretaria;
 
-Tesouraria;
+e) Tesouraria;
 
-Aprovisionamento;
+f) Aprovisionamento;
 
-Refeitório;
+1) Refeitório;
 
-Formação Sanitária;
+g) Formação Sanitária;
 
-Divisão Técnica;
+h) Divisão Técnica;
 
-Diretor; e
+1) Diretor; e
 
-Seção Técnica de Ensino;
+2) Seção Técnica de Ensino;
 
-Seção de Orientação Educacional;
+3) Seção de Orientação Educacional;
 
-Seção de Educação Física de Desportos.
+4) Seção de Educação Física de Desportos.
 
-Divisão de Meios;
+i) Divisão de Meios;
 
-Seção de Manutenção e Transporte;
+1) Seção de Manutenção e Transporte;
 
-Seção de Armamento e Tiro; e
+2) Seção de Armamento e Tiro; e
 
-Setor de Meios Auxiliares.
+3) Setor de Meios Auxiliares.
 
-Corpo de Alunos;
+j) Corpo de Alunos;
 
-Comandante;
+1) Comandante;
 
-Coordenadoria do Curso de Aperfeiçoamento de Oficiais;
+2) Coordenadoria do Curso de Aperfeiçoamento de Oficiais;
 
-Coordenadoria de Cursos de Especialização Técnica;
+3) Coordenadoria de Cursos de Especialização Técnica;
 
-Coordenadoria de Habilitação e Estágios de Oficiais; e
+4) Coordenadoria de Habilitação e Estágios de Oficiais; e
 
-Coordenadoria de Formação.
+5) Coordenadoria de Formação.
 
-Pelotão de Apoio Administrativo.
+e) Pelotão de Apoio Administrativo.
 
-Comandante;
+1) Comandante;
 
-Grupos de Apoio á Administração; e
+2) Grupos de Apoio á Administração; e
 
-Banda de Música.
+3) Banda de Música.
 
 III – Centro de Formação e Aperfeiçoamento de Praças:
 
-Comandante;
+a) Comandante;
 
-Subcomandante;
+b) Subcomandante;
 
-Tesouraria;
+c) Tesouraria;
 
-Almoxarifado;
+d) Almoxarifado;
 
-Aprovisionamento;
+e) Aprovisionamento;
 
-Refeitório.
+1) Refeitório.
 
-Formação Sanitária;
+f) Formação Sanitária;
 
-Divisão de Técnica;
+g) Divisão de Técnica;
 
-Diretor;
+1) Diretor;
 
-Seção Técnica de Ensino;
+2) Seção Técnica de Ensino;
 
-Seção de Orientação Educacional;
+3) Seção de Orientação Educacional;
 
-Seção de Educação Física e Desportos.
+4) Seção de Educação Física e Desportos.
 
-Divisão de Meios;
+h) Divisão de Meios;
 
-Diretor;
+1) Diretor;
 
-Seção de Manutenção e Transporte;
+2) Seção de Manutenção e Transporte;
 
-Seção de Armamento;
+3) Seção de Armamento;
 
-Setor de Meios Auxiliares.
+4) Setor de Meios Auxiliares.
 
-Corpo de Alunos;
+i) Corpo de Alunos;
 
-Comandante;
+1) Comandante;
 
-1.ª Coordenadoria;
+2) 1.ª Coordenadoria;
 
-2.ª Coordenadoria; e
+3) 2.ª Coordenadoria; e
 
-3.ª Coordenadoria.
+4) 3.ª Coordenadoria.
 
-Pelotão de Apoio Administrativo;
+j) Pelotão de Apoio Administrativo;
 
-Comandante; e
+1) Comandante; e
 
-Grupos de Apoio Administrativo.
+2) Grupos de Apoio Administrativo.
 
 ##### Seção II — Das Atribuições Orgânicas e Funcionais
 
@@ -2731,153 +2729,153 @@ IV – Tesouraria;
 
 V – Divisão de Juntas Médicas:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Secretaria;
+c) Secretaria;
 
-1.ª Junta Militar de Saúde;
+d) 1.ª Junta Militar de Saúde;
 
-2.ª Junta Militar de Saúde; e
+e) 2.ª Junta Militar de Saúde; e
 
-Junta Superior de Saúde;
+f) Junta Superior de Saúde;
 
 VI – Centro Médico Hospitalar:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Grupo de Apoio Administrativo;
+c) Grupo de Apoio Administrativo;
 
-Policlínica;
+d) Policlínica;
 
-Hospital Geral; e
+e) Hospital Geral; e
 
-Serviço de Pronto Atendimento;
+f) Serviço de Pronto Atendimento;
 
 VII – Centro Odontológico:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Clínica Geral;
+c) Clínica Geral;
 
-Endodontia;
+d) Endodontia;
 
-Ortodontia; e
+e) Ortodontia; e
 
-Cirurgia Buco Maxilar;
+f) Cirurgia Buco Maxilar;
 
 VIII - Centro de Enfermagem:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Secretaria; e
+c) Secretaria; e
 
-Serviços de Enfermagem:
+d) Serviços de Enfermagem:
 
-Pronto atendimento;
+1) Pronto atendimento;
 
-Clínica médica;
+2) Clínica médica;
 
-Clínica Cirúrgica;
+3) Clínica Cirúrgica;
 
-Centro Cirúrgico;
+4) Centro Cirúrgico;
 
-Central de Esterilização;
+5) Central de Esterilização;
 
-Maternidade;
+6) Maternidade;
 
-Berçário; e
+7) Berçário; e
 
-Unidade de Terapia Intensiva.
+8) Unidade de Terapia Intensiva.
 
 IX - Centro de Fisioterapia e Reabilitação
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Nucleio de Fisioterapia Motora; e
+c) Nucleio de Fisioterapia Motora; e
 
-Núcleo de Fisioterapia Respiratória e Cardio-pulmonar.
+d) Núcleo de Fisioterapia Respiratória e Cardio-pulmonar.
 
 X – Centro Veterinário:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Secretaria;
+c) Secretaria;
 
-Setor Animal;
+d) Setor Animal;
 
-Setor de Reprodução; e
+e) Setor de Reprodução; e
 
-Setor Cirúrgico.
+f) Setor Cirúrgico.
 
 XI – Centro Farmacêutico:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Secretaria;
+c) Secretaria;
 
-Laboratório de Manipulação; e
+d) Laboratório de Manipulação; e
 
-Dispensação:
+e) Dispensação:
 
-Farmácia Hospitalar;
+1) Farmácia Hospitalar;
 
-Farmácia Ambulatorial;
+2) Farmácia Ambulatorial;
 
-Farmácia Veterinária;
+3) Farmácia Veterinária;
 
-Farmácia Reembolsável;
+4) Farmácia Reembolsável;
 
-Laboratório de Controle de Qualidade:
+f) Laboratório de Controle de Qualidade:
 
 1) Serviço de Detetização.
 
 X II – Centro Laboratorial de Análise Clínica:
 
-Diretor;
+a) Diretor;
 
-Subdiretor;
+b) Subdiretor;
 
-Secretaria;
+c) Secretaria;
 
-Departamento Técnico:
+d) Departamento Técnico:
 
-Serviço de Hematologia;
+1) Serviço de Hematologia;
 
-Serviço de Parasitologia; e
+2) Serviço de Parasitologia; e
 
-Serviço de Imunologia;
+3) Serviço de Imunologia;
 
-Departamento de Pesquisa:
+e) Departamento de Pesquisa:
 
-Serviço de Bioquímica;
+1) Serviço de Bioquímica;
 
-Serviço de Uro-Análise;
+2) Serviço de Uro-Análise;
 
 XIII – Centro de Apoio ao Sistema Integrado de Saúde:
 
-Chefe;
+a) Chefe;
 
-Subchefe;
+b) Subchefe;
 
-Seção de Material;
+c) Seção de Material;
 
-Aprovisionamento; e
+d) Aprovisionamento; e
 
-Seção de Apoio Administrativo.
+e) Seção de Apoio Administrativo.
 
 ##### Seção II — Das Atribuições Orgânicas e Funcionais
 
@@ -3193,21 +3191,21 @@ XII - elaborar o seu regimento interno e submetê-lo à aprovação do Comandant
 
 **Art. 160** - O Centro de Apoio ao Sistema Integrado de Saúde é órgão de apoio subordinado diretamente ao Diretor de Saúde que tem por incumbência planejar, supervisionar, coordenar, controlar e fiscalizar:
 
-o orçamento e finanças ligados à Diretoria de Saúde;
+I - o orçamento e finanças ligados à Diretoria de Saúde;
 
-a contabilidade;
+II - a contabilidade;
 
-a modernização administrativa;
+III - a modernização administrativa;
 
-o provimento de material e controle de estoque;
+IV - o provimento de material e controle de estoque;
 
-o serviço de aprovisionamento;
+V - o serviço de aprovisionamento;
 
-o controle patrimonial;
+VI - o controle patrimonial;
 
-o controle dos transportes; e
+VII - o controle dos transportes; e
 
-a limpeza e conservação das instalações dos Centro Médico Hospitalar, Centro Odontológico, Centro Veterinário, Centro Farmacêutico e o Centro Laboratorial de Análise Clínica.
+VIII - a limpeza e conservação das instalações dos Centro Médico Hospitalar, Centro Odontológico, Centro Veterinário, Centro Farmacêutico e o Centro Laboratorial de Análise Clínica.
 
 Parágrafo Único - No exercício de suas funções, além de outras atribuições previstas em leis e regulamentos, ao Chefe do Centro de Apoio ao Sistema Integrado de Saúde, compete:
 
@@ -3255,13 +3253,13 @@ III - Secretaria
 
 IV - Estado Maior:
 
-Seção de Pessoal e assuntos administrativos (P/1);
+a) Seção de Pessoal e assuntos administrativos (P/1);
 
-Seção de Inteligência (P/2);
+b) Seção de Inteligência (P/2);
 
-Seção de Instrução e operações (P/3); e
+c) Seção de Instrução e operações (P/3); e
 
-Seção de Patrimônio e Controle Administrativo (P/4)
+d) Seção de Patrimônio e Controle Administrativo (P/4)
 
 V - Centro de Operações da Polícia Militar (COPOM);
 
@@ -3269,29 +3267,29 @@ VI - Seção de Apoio Administrativo; e
 
 VII – Unidades Operacionais:
 
-1.º Batalhão de Polícia Militar (1.º BPM);
+a) 1.º Batalhão de Polícia Militar (1.º BPM);
 
-4.º Batalhão de Polícia Militar (4.º BPM);
+b) 4.º Batalhão de Polícia Militar (4.º BPM);
 
-5.º Batalhão de Polícia Militar (5.º BPM);
+c) 5.º Batalhão de Polícia Militar (5.º BPM);
 
-8.º Batalhão de Polícia Militar (8.º BPM);
+d) 8.º Batalhão de Polícia Militar (8.º BPM);
 
-Batalhão de Rádio Patrulha (BPRp);
+e) Batalhão de Rádio Patrulha (BPRp);
 
-Batalhão de Polícia de Trânsito (BPTran);
+f) Batalhão de Polícia de Trânsito (BPTran);
 
-Batalhão de Polícia Escolar (BPEsc);
+g) Batalhão de Polícia Escolar (BPEsc);
 
-Batalhão de Polícia de Guardas (BPGd);
+h) Batalhão de Polícia de Guardas (BPGd);
 
-Batalhão de Operações Policiais Especiais (BOPE);
+i) Batalhão de Operações Policiais Especiais (BOPE);
 
-Regimento de Polícia Montada (RPMon);
+j) Regimento de Polícia Montada (RPMon);
 
-Batalhão de Polícia Ambiental (BPA); e
+k) Batalhão de Polícia Ambiental (BPA); e
 
-Companhia de Polícia Militar Independente (3.ª CPM / Ind).
+l) Companhia de Polícia Militar Independente (3.ª CPM / Ind).
 
 ##### Seção III — Dos Encargos e Competências
 
@@ -3427,13 +3425,13 @@ III - Secretaria
 
 IV - Estado Maior:
 
-Seção de Pessoal e assuntos administrativos (P/1);
+a) Seção de Pessoal e assuntos administrativos (P/1);
 
-Seção de Inteligência (P/2);
+b) Seção de Inteligência (P/2);
 
-Seção de Instrução e operações (P/3); e
+c) Seção de Instrução e operações (P/3); e
 
-Seção de Patrimônio e Controle Administrativo (P/4).
+d) Seção de Patrimônio e Controle Administrativo (P/4).
 
 V - Centro de Comunicação do Interior (CCI);
 
@@ -3441,29 +3439,29 @@ VI - Seção de Apoio Administrativo;
 
 VII – Comandos de Policiamento de Áreas do Interior(CPAI):
 
-CPAI I:
+a) CPAI I:
 
-7;º Batalhão de Polícia Militar; e
+1) 7;º Batalhão de Polícia Militar; e
 
-8.º Batalhão de Polícia Militar.
+2) 8.º Batalhão de Polícia Militar.
 
-CPA II :
+b) CPA II :
 
-3.º Batalhão de Polícia Militar;
+1) 3.º Batalhão de Polícia Militar;
 
-10.ª Batalhão de Polícia Militar;
+2) 10.ª Batalhão de Polícia Militar;
 
-11.ª batalhão de Polícia Militar; e
+3) 11.ª batalhão de Polícia Militar; e
 
-1.ª Companhia de Polícia Militar Independente.
+4) 1.ª Companhia de Polícia Militar Independente.
 
-CPA III:
+c) CPA III:
 
-2ª Batalhão de Polícia Militar;
+1) 2ª Batalhão de Polícia Militar;
 
-6ª Batalhão de Polícia Militar; e
+2) 6ª Batalhão de Polícia Militar; e
 
-2.ª Companhia de Polícia Independente.
+3) 2.ª Companhia de Polícia Independente.
 
 VIII - Companhia de Polícia Rodoviária Independente (CPRv / Ind); e
 
@@ -3627,13 +3625,13 @@ III - Secretaria
 
 IV - Estado Maior:
 
-Seção de Pessoal e assuntos administrativos (P/1);
+a) Seção de Pessoal e assuntos administrativos (P/1);
 
-Seção de Inteligência (P/2);
+b) Seção de Inteligência (P/2);
 
-Seção de Instrução e operações (P/3); e
+c) Seção de Instrução e operações (P/3); e
 
-Seção de Patrimônio e Controle Administrativo (P/4).
+d) Seção de Patrimônio e Controle Administrativo (P/4).
 
 V - Seção de Apoio Administrativo; e
 
@@ -3683,71 +3681,71 @@ Art 175 – As unidades e subunidades independentes de polícia militar integran
 
 I - Unidades:
 
-Comandante;
+a) Comandante;
 
-Subcomandante e Fiscal Administrativo;
+b) Subcomandante e Fiscal Administrativo;
 
-Estado Maior:
+c) Estado Maior:
 
-Chefe;
+1) Chefe;
 
-1ª Seção (P/1) - pessoal;
+2) 1ª Seção (P/1) - pessoal;
 
-2ª Seção (P/2) - informações;
+3) 2ª Seção (P/2) - informações;
 
-3ª Seção (P/3) - instrução e operação; e
+4) 3ª Seção (P/3) - instrução e operação; e
 
-4ª Seção (P/4) - assuntos administrativos.
+5) 4ª Seção (P/4) - assuntos administrativos.
 
-Secretaria;
+d) Secretaria;
 
-Tesouraria;
+e) Tesouraria;
 
-Almoxarifado
+f) Almoxarifado
 
-Aprovisionamento
+g) Aprovisionamento
 
-Seção de Material Bélico;
+h) Seção de Material Bélico;
 
-Formação Sanitária
+i) Formação Sanitária
 
-Pelotão de Apoio Administrativo; e
+j) Pelotão de Apoio Administrativo; e
 
-Subunidades, variáveis de acordo com a missão, em número nunca inferior a duas.
+k) Subunidades, variáveis de acordo com a missão, em número nunca inferior a duas.
 
 II - Subunidades Independentes:
 
-Comandante;
+a) Comandante;
 
-Subcomandante e Fiscal Administrativo;
+b) Subcomandante e Fiscal Administrativo;
 
-Estado Maior:
+c) Estado Maior:
 
-Chefe;
+1) Chefe;
 
-1ª Seção (P/1) - pessoal;
+2) 1ª Seção (P/1) - pessoal;
 
-2ª Seção (P/2) - informações;
+3) 2ª Seção (P/2) - informações;
 
-3ª Seção (P/3) - instrução e operação; e
+4) 3ª Seção (P/3) - instrução e operação; e
 
-4ª Seção (P/4) - assuntos administrativos.
+5) 4ª Seção (P/4) - assuntos administrativos.
 
-Secretaria;
+d) Secretaria;
 
-Tesouraria;
+e) Tesouraria;
 
-Almoxarifado
+f) Almoxarifado
 
-Aprovisionamento
+g) Aprovisionamento
 
-Seção de Material Bélico;
+h) Seção de Material Bélico;
 
-Formação Sanitária
+i) Formação Sanitária
 
-Seção de Apoio Administrativo; e
+j) Seção de Apoio Administrativo; e
 
-Pelotões, variáveis de acordo com a missão, em número nunca inferior a dois..
+k) Pelotões, variáveis de acordo com a missão, em número nunca inferior a dois..
 
 **Art. 176** - *O* comandante de unidade operacional ou subunidade operacional independente é responsável pela administração, instrução, disciplina e emprego da tropa sob suas ordens, em consonância com as diretrizes, planos e ordens emanadas do escalão superior.
 

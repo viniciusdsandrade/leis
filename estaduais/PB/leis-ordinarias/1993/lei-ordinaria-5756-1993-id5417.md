@@ -17,7 +17,7 @@ Ili GOVE RNO DA PARA ÍBA
 
 LEI N.º 5. 756 , de 12 de julho de 19 93
 
-Autor iza a doação de um terren o do Do- mínio do Estado para à FUNDAÇÃO DESEN- VOLVIMENTO DA CRIANÇA E DO ADOLESCEN- TE "ALICE DE ALMEIDA" - FUNDAC, e dá outras provid ências .
+Autor iza a doação de um terren o do Domínio do Estado para à FUNDAÇÃO DESENVOLVIMENTO DA CRIANÇA E DO ADOLESCENTE "ALICE DE ALMEIDA" - FUNDAC, e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -39,4 +39,4 @@ P:1.·r. :".'.DO NO D. OPJCIAti •·· e.Ti e:,TA . .~ r.:""j\ Dr ' 1tt7.~- - .
 
 Art. so - Esta Lei entra em vigor na da ta de sua publicaç ão, revogada s as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAI- BA, em João Pessoa, 12 de julho de 1993; 1050 da Proclam a- çao da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 12 de julho de 1993; 1050 da Proclam a- çao da Repúbli ca.

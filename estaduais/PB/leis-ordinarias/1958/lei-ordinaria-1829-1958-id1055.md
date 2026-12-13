@@ -23,6 +23,6 @@ O Governador do Estado da Parafba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - É reconhecida de utilidade pública a Associação Be neficente dos Fiscais Aduaneiros de João Pessoa, com sede nesta Capital.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de agôsto de 1958, 70º da Proclanação da República. чани ear oc
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de agôsto de 1958, 70º da Proclanação da República. чани ear oc
 
 P. O.

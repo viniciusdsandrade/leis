@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3,818 , de 25 de de 19 75 novembro Reconhece de Utilidade Pú- blica a Associação do Ministério Público da Paraíba.
+LEI N.° 3,818 , de 25 de de 19 75 novembro Reconhece de Utilidade Pública a Associação do Ministério Público da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 

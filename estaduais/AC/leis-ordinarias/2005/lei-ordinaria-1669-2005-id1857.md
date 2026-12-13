@@ -25,27 +25,27 @@ baixado_em: 2026-10-13
 
 **“Art. 2**º O conselho será constituído por doze membros, sendo :
 
-um representante do Executivo Estadual;
+a) um representante do Executivo Estadual;
 
-um representante do Executivo Municipal;
+b) um representante do Executivo Municipal;
 
-um representante do Conselho Estadual de Educação;
+c) um representante do Conselho Estadual de Educação;
 
-um representante do Tribunal de Contas do Estado do Acre;
+d) um representante do Tribunal de Contas do Estado do Acre;
 
-um representante da Promotoria da Infância e da Juventude;
+e) um representante da Promotoria da Infância e da Juventude;
 
-um representante dos Conselhos Escolares das Escolas Públicas Estaduais;
+f) um representante dos Conselhos Escolares das Escolas Públicas Estaduais;
 
-um representante da União Nacional dos Dirigentes Municipais de Educação;
+g) um representante da União Nacional dos Dirigentes Municipais de Educação;
 
-um representante do Sindicato dos Trabalhadores em Educação;
+h) um representante do Sindicato dos Trabalhadores em Educação;
 
-um representante do Colegiado de Diretores das Escolas Públicas;
+i) um representante do Colegiado de Diretores das Escolas Públicas;
 
-um representante do Conselho de Contabilidade do Estado do Acre;
+j) um representante do Conselho de Contabilidade do Estado do Acre;
 
-um representante da Comissão de Educação da Assembléia Legislativa do Estado do Acre; e
+k) um representante da Comissão de Educação da Assembléia Legislativa do Estado do Acre; e
 
 **l)** um representante da Casa do Estudante Acreano.
 

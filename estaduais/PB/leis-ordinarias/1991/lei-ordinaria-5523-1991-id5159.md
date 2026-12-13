@@ -17,11 +17,11 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.0 5.523 , de 26 de dezembro de 1991
 
-Reconhece de Utilidade Pública Estadu- al a Associação Comunitária da Favela do Riacho e dá outras providências .
+Reconhece de Utilidade Pública Estadual a Associação Comunitária da Favela do Riacho e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica reconhecida de Utilidade Pública Es- tadual a Associação Comunitária da Favela do Riacho, João Pessoa.
+Art. lo - Fica reconhecida de Utilidade Pública Estadual a Associação Comunitária da Favela do Riacho, João Pessoa.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -190,9 +190,9 @@ d) cirurgias genitais:
 
 \- faloplastias:
 
- metoidoplastia, que compreende retificação e alongamento do clitóris após estímulo hormonal, considerada o procedimento de eleição para faloplastia;
+• metoidoplastia, que compreende retificação e alongamento do clitóris após estímulo hormonal, considerada o procedimento de eleição para faloplastia;
 
- neofaloplastia, com retalho microcirúrgico de antebraço ou retalho de outras regiões. É considerada experimental, devendo ser realizada somente mediante as normas do Sistema CEP/Conep.
+• neofaloplastia, com retalho microcirúrgico de antebraço ou retalho de outras regiões. É considerada experimental, devendo ser realizada somente mediante as normas do Sistema CEP/Conep.
 
 Para complementar as faloplastias (metoidoplastia e neofaloplastia), são realizadas uretroplastia em um ou dois tempos, com enxertos de mucosa vaginal/bucal ou enxerto/retalhos genitais, escrotoplastia com pele dos grandes lábios e colocação de prótese testicular em primeiro ou segundo tempo.
 
@@ -214,9 +214,9 @@ Segregação dos procedimentos segundo potencial efeito esterilizador
 
 \- Cirurgias genitais (feminino → masculino) que não incluem remoção de ovários/útero:
 
- Neovaginoplastia, quando não acompanhada de remoção de ovários e útero;
+• Neovaginoplastia, quando não acompanhada de remoção de ovários e útero;
 
- Faloplastias (metoidoplastia ou neofaloplastia), com ou sem uretroplastia e escrotoplastia, também não implicam, por si mesmas, perda irreversível da capacidade reprodutiva, desde que não haja associação com histerectomia e/ou ooforectomia.
+• Faloplastias (metoidoplastia ou neofaloplastia), com ou sem uretroplastia e escrotoplastia, também não implicam, por si mesmas, perda irreversível da capacidade reprodutiva, desde que não haja associação com histerectomia e/ou ooforectomia.
 
 ANEXO IV PROJETO TERAPÊUTICO SINGULAR (PTS)
 

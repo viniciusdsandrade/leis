@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.597 de 8 de Novembro de 19 61 Autoriza a construção de um Grupo Escolar na cidade de Campi- na Grande e dá outras providências.
+LEI N. 2.597 de 8 de Novembro de 19 61 Autoriza a construção de um Grupo Escolar na cidade de Campina Grande e dá outras providências.
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica o Poder Executivo autorizado a construir um Grupo Escolar, no bairro da Conceição, na cidade de Campina Gran de. 28 - Para o cumprimento do disposto no art. 18, 1i- ca, igualmente, autorizado o Poder Executivo a abrir, pela Secreta- ria da Viação e Obras Públicas, um crédito especial até a importân- cia de 0$ 1.000.000,00 (hum milhão de cruzeiros).
+Art. 1ª - Fica o Poder Executivo autorizado a construir um Grupo Escolar, no bairro da Conceição, na cidade de Campina Gran de. 28 - Para o cumprimento do disposto no art. 18, 1i- ca, igualmente, autorizado o Poder Executivo a abrir, pela Secretaria da Viação e Obras Públicas, um crédito especial até a importância de 0$ 1.000.000,00 (hum milhão de cruzeiros).
 
 **Art. 38** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 8 de novembro de 1961; 72ª de Proclamaçac da Republica
 

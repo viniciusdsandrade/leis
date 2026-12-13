@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** A remuneração dos servidores efetivos do quadro de serviços auxiliares de apoio técnico e administrativo do Ministério Público do Estado de Alagoas, já incluída a revisão geral anual do exercício de 2012, que contempla um reajuste linear mínimo de 5,84% (cinco vírgula oitenta e quatro por cento) passa a ser a do Anexo desta Lei.
 
-**§ 1º** O percentual de reajuste de 5,84% (cinco vírgula oitenta e quatro por cento) aplica- se igualmente:
+**§ 1º** O percentual de reajuste de 5,84% (cinco vírgula oitenta e quatro por cento) aplica-se igualmente:
 
 I – à remuneração dos cargos de provimento em comissão de todas as categorias da estrutura administrativa do Ministério Público do Estado de Alagoas;
 

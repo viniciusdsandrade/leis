@@ -33,10 +33,10 @@ I - os §§ 4º e 5º da cláusula primeira:
 
 “§ 4º O disposto nesta cláusula aplica-se, também, às saídas em decorrência das aquisições de alimentos efetuadas pela Companhia Nacional de Abastecimento - CONAB - junto a produtores rurais, suas cooperativas, organizações ou associações, com a utilização de recursos descentralizados do Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome.
 
-**§ 5º** Os Estados do Amazonas, Bahia, Maranhão Mato Grosso, Minas Gerais, Paraíba e Tocantins ficam autorizados a conceder isenção nas saídas internas em decorrência das aquisições de mercadorias efetuadas pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, destinadas ao atendimento do Programa de Segurança Alimentar e Nutricional, conforme termo de adesão ou convênio ﬁrmado com órgãos da administração pública estadual ou municipal direta e indireta.”;
+**§ 5º** Os Estados do Amazonas, Bahia, Maranhão Mato Grosso, Minas Gerais, Paraíba e Tocantins ficam autorizados a conceder isenção nas saídas internas em decorrência das aquisições de mercadorias efetuadas pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome, destinadas ao atendimento do Programa de Segurança Alimentar e Nutricional, conforme termo de adesão ou convênio firmado com órgãos da administração pública estadual ou municipal direta e indireta.”;
 
 II - a cláusula primeira-A:
 
-“Cláusula primeira-A A prestação de contas com dados da quantidade de alimentos adquiridos e de entidades beneﬁciadas com as ações dos Programas beneﬁciários da isenção prevista nesse convênio serão encaminhadas anualmente ao Conselho Nacional de Política Fazendária - CONFAZ - pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome.”.
+“Cláusula primeira-A A prestação de contas com dados da quantidade de alimentos adquiridos e de entidades beneficiadas com as ações dos Programas beneficiários da isenção prevista nesse convênio serão encaminhadas anualmente ao Conselho Nacional de Política Fazendária - CONFAZ - pelo Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome.”.
 
 **Cláusula segunda** Este convênio entra em vigor na data da publicação de sua ratificação nacional no Diário Oficial da União.

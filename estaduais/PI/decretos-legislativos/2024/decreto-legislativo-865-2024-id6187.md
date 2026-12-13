@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de junho de 2024.
 
-DECRETO LEGISLATIVO Nº 865 DE 28 DE MAIO DE 2024 Dispõe sobre atribuição de Título de Cidadão Piauiense ao Senhor JOÃO RODRIGO DE LUNA E SILVA​.
+DECRETO LEGISLATIVO Nº 865 DE 28 DE MAIO DE 2024 Dispõe sobre atribuição de Título de Cidadão Piauiense ao Senhor JOÃO RODRIGO DE LUNA E SILVA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, faço saber que o Poder Legislativo, na conformidade do disposto no art. 27, inciso V, alínea “g” c/c o Art. 156 do Regimento Interno da Assembleia Legislativa do Estado do Piauí, aprovou, e eu, em obediência ao contido no art. 19, inciso, VI, alínea “j”, do mesmo Regimento, promulgo o seguinte:
 
@@ -53,7 +53,7 @@ Senhor João Rodrigo de Luna e Silva,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição da Deputada Gracinha Mão Santa, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 865, de 28 de maio de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

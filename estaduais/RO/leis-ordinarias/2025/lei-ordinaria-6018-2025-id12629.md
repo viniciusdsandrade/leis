@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 **§ 1º** As atividades visarão ao treinamento de mulheres em técnicas de defesa pessoal voltadas à dissuasão da violência doméstica e familiar, podendo incluir aulas regulares e itinerantes, palestras, seminários e atividades similares, preferencialmente ministradas por mulheres.
 
-**§ 2º** As atividades correlatas ao Programa de Defesa Pessoal para Mulheres desenvolver- se-ão prioritariamente em espaços de acesso público e de fácil acesso, como, em escolas, faculdades, praças, ginásios e demais espaços congéneres.
+**§ 2º** As atividades correlatas ao Programa de Defesa Pessoal para Mulheres desenvolver-se-ão prioritariamente em espaços de acesso público e de fácil acesso, como, em escolas, faculdades, praças, ginásios e demais espaços congéneres.
 
 **Art. 2°** O Poder Executivo poderá estabelecer parcerias com entidades não governamentais.
 

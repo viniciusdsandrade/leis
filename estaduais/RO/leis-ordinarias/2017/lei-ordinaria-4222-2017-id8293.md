@@ -65,6 +65,6 @@ VII - Comitê de Empreendedorismo.
 
 **§ 2º.** As ações previstas nos Eixos do Programa, dispostos no artigo 3º desta Lei, serão regulamentadas por ato normativo do Coordenador Executivo do PROFAZ. toure
 
-**Art. 6º.** Cabe a cada órgão parceiro, no âmbito de sua competência legal e autonomia administrativo- financeira, expedir os atos regulamentares necessários para a execução do estatuído na presente Lei, em conformidade com seu Planejamento Estratégico, bem como com a Lei de Diretrizes Orçamentárias, Plano Plurianual e Lei Orçamentária Anual, respeitada a legislação aplicável à espécie nos âmbitos Federal, Estadual e Municipal.
+**Art. 6º.** Cabe a cada órgão parceiro, no âmbito de sua competência legal e autonomia administrativo-financeira, expedir os atos regulamentares necessários para a execução do estatuído na presente Lei, em conformidade com seu Planejamento Estratégico, bem como com a Lei de Diretrizes Orçamentárias, Plano Plurianual e Lei Orçamentária Anual, respeitada a legislação aplicável à espécie nos âmbitos Federal, Estadual e Municipal.
 
 **Art. 7°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 18 de dezembro de 2017, 130° da República. CONFÚCIO AIRES MOURA Governador

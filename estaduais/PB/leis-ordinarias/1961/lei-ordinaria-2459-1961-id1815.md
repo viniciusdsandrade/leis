@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2.459 de 12 de Outubro de 19 61 Autoriza concessão de subven- ção anual à Associção de Proteção Maternidade e a Infância de São Mame-
+LEI N. 2.459 de 12 de Outubro de 19 61 Autoriza concessão de subvenção anual à Associção de Proteção Maternidade e a Infância de São Mame-
 
 O Governador do Estado da Paraíba: ono a seguinte faf? saber que o Poder Legislativo decreta e eu sanci-
 
-**Art. 12** - I autorizado o Govêrno do Estado a conceder subvenção anual de C$12.000,00 (doze mil cruzeiros) à Associação de Proteção à Maternidade e à Infância de São Mamede, abrindo pa- ra esse fim no corrente exercício financeiro na Seoretaria de Edu cação e Cultura, crédito especial relativo àquela quantia.
+**Art. 12** - I autorizado o Govêrno do Estado a conceder subvenção anual de C$12.000,00 (doze mil cruzeiros) à Associação de Proteção à Maternidade e à Infância de São Mamede, abrindo para esse fim no corrente exercício financeiro na Seoretaria de Edu cação e Cultura, crédito especial relativo àquela quantia.
 
 **Art. 28** - O pagamento da mencionada quantia far-se-á mediante prova do registro da pessoa jurídica de direito privado, beneficiada nesta Lei.
 

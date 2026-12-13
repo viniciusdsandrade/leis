@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147884
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147884"
-sha256_texto: "2df95325d6e36f9b73247404a97b0c57dd3e8bf92acb887cd7becc89ae547a6f"
+sha256_texto: "49e7cf8f5264f128963e8d68f5abdba3011c08dbffc8cb6f4f5adae42bfd6da3"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 239, de 24 de novembro de 2025
@@ -114,7 +114,7 @@ ponto de vista conceitual, o licenciamento de software por encomenda daquele lic
 
 12. Entretanto, a partir dos julgamentos das Ações Diretas de Inconstitucionalidade (ADI) nº 5.659/MG e nº 1.945/MT, o Supremo Tribunal Federal (STF) alterou substancialmente seu entendimento acerca da natureza jurídica do licenciamento e cessão de uso de software, decidindo que tais operações possuem natureza híbrida ou complexa, devendo ser consideradas prestação de serviço, tanto no casos do software feito por encomenda, quanto nos casos de software padronizado, fornecidos em larga escala.
 
-13. Quanto à incidência na fonte do IR, da CSLL, da Contribuição para o PIS/Pasep e da Cofins sobre os pagamentos pela prestação dos serviços de licenciamento de software, destaque- se a Solução de Consulta Cosit nº 157, de 4 de agosto de 2023, que trata desta matéria a partir do novo entendimento do Supremo Tribunal Federal, nos seguintes termos:
+13. Quanto à incidência na fonte do IR, da CSLL, da Contribuição para o PIS/Pasep e da Cofins sobre os pagamentos pela prestação dos serviços de licenciamento de software, destaque-se a Solução de Consulta Cosit nº 157, de 4 de agosto de 2023, que trata desta matéria a partir do novo entendimento do Supremo Tribunal Federal, nos seguintes termos:
 
 Fundamentos (...) 11. Em síntese, a consulente questiona se a mudança de posicionamento do STF quanto ao licenciamento e cessão de uso de softwares não customizáveis, que passou a ser considerado como prestação de serviço sujeito à incidência do Imposto sobre Serviços de Qualquer Natureza (ISSQN), também implicaria mudança no
 
@@ -452,7 +452,7 @@ XXII - geologia;
 
 XXIII - leilão;
 
-XXIV - medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto- socorro;
+XXIV - medicina, exceto aquela prestada por ambulatório, banco de sangue, casa de saúde, casa de recuperação ou repouso sob orientação médica, hospital e pronto-socorro;
 
 XXV - nutricionismo e dietética;
 

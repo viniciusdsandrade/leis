@@ -17,11 +17,11 @@ li GOVERNO DA PARAÍBA
 
 LEI N.º 5. 783 , de lº de setembro de 19 93
 
-Modifica os incisos I e II, do pará- grafo único, do artigo 7Q, da Lei nQ 5.404, de 06 de maio de 1991, e dá outras providências .
+Modifica os incisos I e II, do parágrafo único, do artigo 7Q, da Lei nQ 5.404, de 06 de maio de 1991, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os incisos I e II, do parágrafo Único, do artigo 7Q, da Lei nQ 5.404, de 06 de maio de 1991, passam a vi- gorar com a seguinte redação:
+Art. lQ - Os incisos I e II, do parágrafo Único, do artigo 7Q, da Lei nQ 5.404, de 06 de maio de 1991, passam a vigorar com a seguinte redação:
 
 "Art. 7Q - .. . . . . . . . . . . . . . .. . . . . . . . . ... . . . . . .. . . . . .
 
@@ -29,7 +29,7 @@ Art. lQ - Os incisos I e II, do parágrafo Único, do artigo 7Q, da Lei nQ 5.404
 
 I - 01 (um) cargo de Secretário Chefe do Escritó- ' rio de Representaçã o do Governo, Sirnbolo SE-1;
 
-II - 01 (um) cargo de Secretário Adjunto do Escri- tório de Representaçã o do Governo, Simbolo SE-2".
+II - 01 (um) cargo de Secretário Adjunto do Escritório de Representaçã o do Governo, Simbolo SE-2".
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

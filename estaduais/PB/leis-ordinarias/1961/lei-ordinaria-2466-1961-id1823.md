@@ -21,7 +21,7 @@ LEI N. 2.466 de 12 de Outubro Reconhece de utilidade pública e autoriza concess
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica reconhecido de utilidade pública o Ins- tituto Profissional "Monsenhor Valeriano", sediado na cidade d e Pombal, Eetado da Paraíba.
+**Art. 1º** - Fica reconhecido de utilidade pública o Instituto Profissional "Monsenhor Valeriano", sediado na cidade d e Pombal, Eetado da Paraíba.
 
 **Art. 2º** - Fica o Chefe do Poder Executivo autorizado a conceder ao Instituto Profissional "Monsenhor Valeriano", situado na cidade de Pombal, Estado da Paraíba, a subvenção mensal de .... Cr$ 5.000,00 (cinco mil cruzeiros).
 

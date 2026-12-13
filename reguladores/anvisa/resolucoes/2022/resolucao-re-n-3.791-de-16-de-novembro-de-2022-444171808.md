@@ -27,7 +27,7 @@ RONALDO LUCIO PONCIANO GOMES
 
 ## ANEXO
 
-1\. Empresa: Cosmoderma industria e com. ltda- me - CNPJ: 09.601.610/0001-15
+1\. Empresa: Cosmoderma industria e com. ltda-me - CNPJ: 09.601.610/0001-15
 
 Produto - (Lote): ENZYMAX ECO(2226502);
 
@@ -41,7 +41,7 @@ Ações de fiscalização: Interdição cautelar
 
 Motivação: Considerando o resultado insatisfatório no ensaio de DETERMINAÇÃO DA ATIVIDADE AMILOLÍTICA comprovado no Laudo de Análise Fiscal Inicial 1963.1P.0/2022, emitido pelo Instituto Adolfo Lutz - Laboratório Central do Estado de São Paulo, e tendo em vista o previsto nos arts 6º, 7º e inciso I do art. 67 da Lei 6360, de 23 de setembro de 1976.
 
-2\. Empresa: Cosmoderma industria e com. ltda- me - CNPJ: 09.601.610/0001-15
+2\. Empresa: Cosmoderma industria e com. ltda-me - CNPJ: 09.601.610/0001-15
 
 Produto - (Lote): MEGAZYME PREMIUM ESPUMA(2212203);
 
@@ -55,7 +55,7 @@ Ações de fiscalização: Interdição cautelar
 
 Motivação: Considerando o resultado insatisfatório no ensaio de DETERMINAÇÃO DE PH comprovado no Laudo de Análise Fiscal Inicial 1978.1P.0/2022, emitido pelo Instituto Adolfo Lutz - Laboratório Central do Estado de São Paulo, e tendo em vista o previsto nos arts 6º, 7º e inciso I do art. 67 da Lei 6360, de 23 de setembro de 1976.
 
-3\. Empresa: Cosmoderma industria e com. ltda- me - CNPJ: 09.601.610/0001-15
+3\. Empresa: Cosmoderma industria e com. ltda-me - CNPJ: 09.601.610/0001-15
 
 Produto - (Lote): SAYOZYME 3(2202502);
 

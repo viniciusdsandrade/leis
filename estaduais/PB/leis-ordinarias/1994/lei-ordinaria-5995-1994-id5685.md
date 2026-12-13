@@ -17,7 +17,7 @@ li GOVERN O DA PARAÍB A
 
 LEI N. 0 s. 995 , de 06 de dezembro de 19 94
 
-Reconhe ce de Utilidad e Pública a Asso- ciação de Desenvo lvimento Comunit ário de Salgadin ho-PB., - ADECOSA - e dá ou tras providê ncias.
+Reconhe ce de Utilidad e Pública a Associação de Desenvo lvimento Comunit ário de Salgadin ho-PB., - ADECOSA - e dá ou tras providê ncias.
 
 O GOVEI~NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

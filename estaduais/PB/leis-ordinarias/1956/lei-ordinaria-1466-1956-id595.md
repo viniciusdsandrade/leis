@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1956 abril
 
-LEI N. 1.466, de 11 de Abre crédito especial pa- ra transporte de presos.
+LEI N. 1.466, de 11 de Abre crédito especial para transporte de presos.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei!
 

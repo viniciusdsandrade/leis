@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/39210"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39210/39210_texto_integral.pdf"
 sha256_fonte: "b3fadc21159cd31b2f02dd887a4e113fa2e3bdbeff2df29a7703a3dd93837bed"
-sha256_texto: "1cfd408c7d4bc4ddfbd4fc33dd0fc6f7a700cbdbcca170ae8072dfce522e8934"
+sha256_texto: "c7139cf7f368f1db54faa041a11304b5eb0760b8a3821b03b8d7d3191e69ba44"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,17 +25,17 @@ ACRESCENTA O INCISO XI AO ARTIGO 49 E O INCISO X AO § 2º DO MESMO ARTIGO, DA L
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** - O art. 49 da Lei n° 7.058, de 08 de julho de 1992, fi ca acrescido do inciso XI, com a seguinte redação: “Art. 49 (?)
+**Art. 1º** - O art. 49 da Lei n° 7.058, de 08 de julho de 1992, fica acrescido do inciso XI, com a seguinte redação: “Art. 49 (?)
 
 XI - depositar, lançar ou atirar, nos passeios, vias ou logradouros públicos, escolas e demais locais de votação, no dia da eleição, material de propaganda eleitoral, de qualquer natureza.”
 
-**Art. 2º** - O § 2º do art. 49 da Lei n° 7.058, de 08 de julho de 1992, fi ca acrescido do inciso X, com a seguinte redação: “Art. 49 (?)
+**Art. 2º** - O § 2º do art. 49 da Lei n° 7.058, de 08 de julho de 1992, fica acrescido do inciso X, com a seguinte redação: “Art. 49 (?)
 
 **§ 2º** (?)
 
 X - Ao inciso XI, entre 3.000 (três mil) e 6.000 (seis mil) UFICs.”
 
-**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, fi cando revogadas as disposições em contrário.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
 
 Campinas, 09 de março de 2015.
 

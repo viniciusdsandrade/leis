@@ -64,7 +64,7 @@ RF-DUO
 
 BIOSYS LTDA / 02.220.795/0001-79
 
-Família ichroma Dengue IgG/IgM
+Família ichroma™ Dengue IgG/IgM
 
 25351.933737/2024-37 / 10350840475
 

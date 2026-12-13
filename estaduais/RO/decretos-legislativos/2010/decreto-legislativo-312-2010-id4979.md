@@ -21,7 +21,7 @@ Concede Título de Honra ao Mérito ao Senhor Mauro Sposito.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do in- ciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Neodi Carlos, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Neodi Carlos, promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedido Título de Honra ao Mérito ao Senhor MAURO SPOSITO, em reconhecimento aos serviços prestados ao Estado.
 

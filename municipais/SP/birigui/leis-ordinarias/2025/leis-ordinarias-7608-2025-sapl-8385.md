@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8385"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3521/text"
 sha256_fonte: "e078aa15874979619467ff69a9ace5cd1c73ca10a8a6832cb0a4ea5bf3319d41"
-sha256_texto: "b434919aa4ad3412be1505146f8a043cac14534070d9093b84e3863708c013ba"
+sha256_texto: "04868092a724b06b96f59fec17f9bec10c7fed629267eaebd4805520a2cfcdac"
 capturado_em_fonte: "2026-10-27T17:45:29.869121-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -112,7 +112,7 @@ Transferências da União e do Estado;
 
 V –
 
-Rendimentos de aplicações ﬁnanceiras;
+Rendimentos de aplicações financeiras;
 
 
 VI –
@@ -122,7 +122,7 @@ Outras receitas eventuais.
 
 Art. 6º.
 
-Os recursos do FMAPA serão depositados em conta especíﬁca indicada pela Secretaria Municipal de Finanças, administrados pelo Poder Executivo, por meio da Secretaria competente, e aplicados no ﬁnanciamento de projetos e programas que atendam aos objetivos desta Lei, observadas as deliberações e diretrizes do Conselho Municipal de Proteção e Bem-Estar Animal.
+Os recursos do FMAPA serão depositados em conta específica indicada pela Secretaria Municipal de Finanças, administrados pelo Poder Executivo, por meio da Secretaria competente, e aplicados no financiamento de projetos e programas que atendam aos objetivos desta Lei, observadas as deliberações e diretrizes do Conselho Municipal de Proteção e Bem-Estar Animal.
 
 
 § 1º

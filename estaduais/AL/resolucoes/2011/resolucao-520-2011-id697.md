@@ -311,7 +311,7 @@ I - por incapacidade civil absoluta julgada por sentença de interdição ou com
 
 II - por condenação criminal privativa de liberdade, cuja pena ultrapasse 02 (dois) anos.
 
-**§ 1º** No caso de o Deputado se negar a submeter-se ao exame de saúde, poderá o Plenário, em sessão secreta, por deliberação da maioria absoluta dos seus membros, aplicar- lhe a medida suspensiva.
+**§ 1º** No caso de o Deputado se negar a submeter-se ao exame de saúde, poderá o Plenário, em sessão secreta, por deliberação da maioria absoluta dos seus membros, aplicar-lhe a medida suspensiva.
 
 **§ 2°** A junta deverá ser constituída, no minimo, de três médicos de reputada idoneidade profissional, não pertencentes aos serviços da Assembleia Legislativa.
 
@@ -527,7 +527,7 @@ CAPITULO V DOS DELITOS COMETIDOS POR DEPUTADO NA ASSEMBLEIA
 
 **§ 3°** O Procurador Chefe da Procuradoria da Assembleia Legislativa participará de todos os depoimentos do inquérito, auvitando o Presidente. § +° Servirá de escrivão funcionario estavel da Assembleia Legislativa. designado pela Mesa Diretora. a pedido do Presidente do inquérito. § S° O inquérito será enviado. apos a sua conclusão. à autoridade judiciária competente.
 
-**§ 6°** Em caso de flagrante de crime inañançável. cometido por Deputado, realizar- se-á a prisão do agente da infração, que será entregue, com os autos respectivos. ao Presidente da Assembleia Legislativa. atendendo-se. nesta hipotese. o prescrito no art. 57 deste Código.
+**§ 6°** Em caso de flagrante de crime inañançável. cometido por Deputado, realizar-se-á a prisão do agente da infração, que será entregue, com os autos respectivos. ao Presidente da Assembleia Legislativa. atendendo-se. nesta hipotese. o prescrito no art. 57 deste Código.
 
 #### CAPÍTULO VI DO PEDIDO DE SUSTAÇÃO DE PROCESSO CRIMINAL CONTRA DEPUTADO
 

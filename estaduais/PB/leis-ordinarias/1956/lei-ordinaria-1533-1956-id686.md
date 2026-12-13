@@ -25,17 +25,17 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica mantido o valor das retribui - ções militares infra discriminadas:
 
-a) - de ($ 2,00 por quilômetro, nos casos pre- vistos pelo Decreto-Lei n° 428, de 4 de junho de 1943, tanto pa ra os oficiais como para as praças.
+a) - de ($ 2,00 por quilômetro, nos casos previstos pelo Decreto-Lei n° 428, de 4 de junho de 1943, tanto pa ra os oficiais como para as praças.
 
-b) - de ($ 1.000,00 a representação do Sub-Co- mandante Geral e de ($ 500,00 as dos Comandantes dos I e II Bata lhões, Chefia do S/I e S/S, comandantes da Companhia de Bombei- ros desta Capital e da Secção de Campina Grande.
+b) - de ($ 1.000,00 a representação do Sub-Co- mandante Geral e de ($ 500,00 as dos Comandantes dos I e II Bata lhões, Chefia do S/I e S/S, comandantes da Companhia de Bombeiros desta Capital e da Secção de Campina Grande.
 
-**Art. 30** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no pri- meiro ano de alistamento, a quantia mensal de $ 20,00 e recolhi da à Tesouraria Geral, onde se escriturará em depósito especial.
+**Art. 30** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no primeiro ano de alistamento, a quantia mensal de $ 20,00 e recolhi da à Tesouraria Geral, onde se escriturará em depósito especial.
 
 List 00 2, 2 setembro 956. 3174.
 
 GOVERNO DA PARAIBA -2-
 
-**§ 1º** - As importâncias descontadas serão resti tuídas nos casos de baixa, promoção a 30 Sargento ou elevação a Artífice de 3a classe, deduzindo-se, porém, a importância da di- vida para com a Fazenda Estadual. Igual restituição se fará às praças qua atingirem dez (10) anos de serviço ininterrupto.
+**§ 1º** - As importâncias descontadas serão resti tuídas nos casos de baixa, promoção a 30 Sargento ou elevação a Artífice de 3a classe, deduzindo-se, porém, a importância da divida para com a Fazenda Estadual. Igual restituição se fará às praças qua atingirem dez (10) anos de serviço ininterrupto.
 
 **§ 20** - Não se procederá ao ressarcimento às pra ças que desertarem ou forem expulsas, revertendo, nesse caso, o depósito as reservas administrativas da Corporação.
 

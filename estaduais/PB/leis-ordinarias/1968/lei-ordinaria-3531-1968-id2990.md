@@ -21,8 +21,8 @@ LEI N.° 3.531 , de 8 de abril de 19 68 reconhece de utilidade pública a União
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a União dos Re- talhistas Ambulantes e Liberais de João Pessoa.
+**Art. 1º** - Fica reconhecida de utilidade pública a União dos Retalhistas Ambulantes e Liberais de João Pessoa.
 
-**Art. 2º** - A presente lei entrará em vigor na data de sua publi- cação, revogadas as disposições en contrário. Palácio do Govêmo do Istado da Paraíba, en João Pessoa, 8 de abril de 1968; 809 da Proclamação da República.
+**Art. 2º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêmo do Istado da Paraíba, en João Pessoa, 8 de abril de 1968; 809 da Proclamação da República.
 
 CLICADO NO D. OI DESTA DATA

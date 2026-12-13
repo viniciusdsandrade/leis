@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 277, DE 3 DE JUNHO DE 2003. Altera e acrescenta dispositivos na Lei Complemen- tar n° 94, de 3 de novembro de 1993 - Código de Organização e Divisão Judiciária do Estado de Ron- dônia, e dá outras providências.
+LEI COMPLEMENTAR N° 277, DE 3 DE JUNHO DE 2003. Altera e acrescenta dispositivos na Lei Complementar n° 94, de 3 de novembro de 1993 - Código de Organização e Divisão Judiciária do Estado de Rondônia, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -29,7 +29,7 @@ I -
 
 III - 04 (quatro) Varas de Família, de 1ª (Primeira) a 4ª (Quarta), cabendo à Terceira Vara cumular os feitos relativos a sucessões; (NR)
 
-V - 02 (duas) Varas de Execuções Fiscais, de 1ª (Primeira) a 2ª (Segunda), cabendo à Primeira Vara cumular o cumprimento das cartas precatórias cíveis, a corregedoria permanente dos cartórios extrajudici- ais e os feitos relativos a registros públicos. (NR) TITULO II DAS COMARCAS DO INTERIOR
+V - 02 (duas) Varas de Execuções Fiscais, de 1ª (Primeira) a 2ª (Segunda), cabendo à Primeira Vara cumular o cumprimento das cartas precatórias cíveis, a corregedoria permanente dos cartórios extrajudiciais e os feitos relativos a registros públicos. (NR) TITULO II DAS COMARCAS DO INTERIOR
 
 #### CAPÍTULO I DA COMARCA DE JI-PARANÁ
 
@@ -57,7 +57,7 @@ Art. 108-B
 
 I-
 
-III - 01 (um) Juizado Especial, nas Comarcas de Rolim de Moura e Jaru, com competência cumula- tiva para processar e julgar as causas Cíveis e Criminais previstas na Lei Federal n° 9.099, de1995. (AC)
+III - 01 (um) Juizado Especial, nas Comarcas de Rolim de Moura e Jaru, com competência cumulativa para processar e julgar as causas Cíveis e Criminais previstas na Lei Federal n° 9.099, de1995. (AC)
 
 Art. 108-C
 
@@ -71,7 +71,7 @@ III - 01 (um) Juizado Especial com competência cumulativa para processar e julg
 
 #### CAPÍTULO III DAS COMARCAS DE COLORADO D' OESTE E OURO PRETO D'OESTE
 
-**Art. 109-A** Na Comarca de Ouro Preto D'Oeste a prestação jurisdicional relativa aos juizados espe- ciais será realizada por 01 (um) Juizado Especial com competência cumulativa para processar e julgar as causas Cíveis e Criminais previstas na Lei Federal n° 9.099, de 1995. (AC)
+**Art. 109-A** Na Comarca de Ouro Preto D'Oeste a prestação jurisdicional relativa aos juizados especiais será realizada por 01 (um) Juizado Especial com competência cumulativa para processar e julgar as causas Cíveis e Criminais previstas na Lei Federal n° 9.099, de 1995. (AC)
 
 ### TÍTULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 

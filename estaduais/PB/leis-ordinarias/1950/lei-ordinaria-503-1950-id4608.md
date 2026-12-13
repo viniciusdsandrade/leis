@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 503 de 30 de novembro de 19 50. Orçamento do Estado para o ex- ercício de 1951.
+LEI N. 503 de 30 de novembro de 19 50. Orçamento do Estado para o exercício de 1951.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O orçamento do Estado para o ex- ercício financeiro de 1951 é o constante dos anexos 1 e 2, integrantes desta Lei, em que a Receita é estimada em 137.820.000,00 (cento e trinta e sete milhões e oitocentos e vinte mil cruzeiros) e a Despêsa fixada em ........... (? 151.293.520,00 (cento e cinquenta e um milhões, duzentos e oitenta e três mil, quinhentos e vinte cruzeiros).
+**Art. 12** - O orçamento do Estado para o exercício financeiro de 1951 é o constante dos anexos 1 e 2, integrantes desta Lei, em que a Receita é estimada em 137.820.000,00 (cento e trinta e sete milhões e oitocentos e vinte mil cruzeiros) e a Despêsa fixada em ........... (? 151.293.520,00 (cento e cinquenta e um milhões, duzentos e oitenta e três mil, quinhentos e vinte cruzeiros).
 
-**Art. 20** - A Receita será realizada median- te a arrecadação dos tributos, rendas e outras contribuições ordinárias e extraordinárias, na forma da legislação em vi- gôr e das espeçificações constantes do Anexo 1, sob os se - guintes grupos: 1. RECEITA ORDINÁRIA
+**Art. 20** - A Receita será realizada mediante a arrecadação dos tributos, rendas e outras contribuições ordinárias e extraordinárias, na forma da legislação em vigôr e das espeçificações constantes do Anexo 1, sob os se - guintes grupos: 1. RECEITA ORDINÁRIA
 
 I - Receita Tributaria ..... 117.410.000,00
 
@@ -39,7 +39,7 @@ Publicado no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 14-Desembro-195
 
 Art. 4e - O Governador do Estado fica auto rizado a abrir, no sefundo semestre do exercicio de 1951, creditos suplementares as dotaçoes orçamentarias da Despesa. até o máximo de "' 10.000.000,00 (dez milhões de cruzeiros), assim como realizar operações de crédito por antecipação da receita até a quantia de € 10.000.000,00 (dez milhões de cru zeiros).
 
-**Art. 5º** - Revogam-se as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de novembro de 1950; 620 da Proclamação đa República. asé Vargu Mano resis perueis Hond os Anel arlo
+**Art. 5º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de novembro de 1950; 620 da Proclamação đa República. asé Vargu Mano resis perueis Hond os Anel arlo
 
 -3- SUMÁRIO RECEITA EFETIVA MUTAÇÕES
 
@@ -53,7 +53,7 @@ ANEXO Nº. 1 RECEITA código IVIOI DESIGNAÇÃO DA RECEITA gerai L. RECEITA ORDI
 
 I - RECEITA TRIBUTÁRIA
 
-a) Impostos: 4.200.00îŚ Imposto Territorial Imposto sobre Transmissão de Pro- priedade "causa-mortis" 1.500.000 Imposto sobre Transmissao de Pro- 5.500.000 priedade "inter vivos" Imposto sôbre Vendas e Consigna 90.000.000 Imposto sobre Exportação 9.150.000 2.400.000 Imposto do Selo Imposto sobre Transações de Inver 70.000 são de Capitais Imposto sobre Exploração Agrícola 0252 e Industrial 800.000
+a) Impostos: 4.200.00îŚ Imposto Territorial Imposto sobre Transmissão de Propriedade "causa-mortis" 1.500.000 Imposto sobre Transmissao de Pro- 5.500.000 priedade "inter vivos" Imposto sôbre Vendas e Consigna 90.000.000 Imposto sobre Exportação 9.150.000 2.400.000 Imposto do Selo Imposto sobre Transações de Inver 70.000 são de Capitais Imposto sobre Exploração Agrícola 0252 e Industrial 800.000
 
 b) Taxas: 1.000.000 laxa de Serviços de Transito 1124 Taxa de Estatistica .. 1.900.000 1134 720.000 Taxa para fins Hospitalares 11/4 117.440.000 200.000 Taxa para Extinção de Incendio 1154
 
@@ -91,7 +91,7 @@ ANEXO N° 2 DESPÉSA 1. PODER LEGISLATIV O DESIGNAÇÃO DA DESPÊSA CÓDIGO
 
 00 - Subsídio (parte fixa) 1.920.00ął 1.920.000 Variável: 8001 11 - Subsídio (Parte variável) 1.150.000 1.230.000ł 160.000 18 - Ajuda de Custo •• . . Soma do capitulo I1 ... 12. SECRETARIA DA ASSEMBLEIA 1. Pessoal
 
-8000 01 - Vencimentos: 1 - Diretor padrão "on 42.00ął 1 - Redator chefe dos anais 27.600ł padrão "L' 2 - Redatores de debates pa- drão "K" 50.400 1 - Taquigrafo padrão "N" 36.000 62.400 2 - Taquigrafos padrao "M 1-Oficial Administrativo pa - 36.000ł drao "Nr 3 - Oficiais Administrativos - 63.360 padrao "-" Escrituras para 56.160 32.64ąźł - Escriturarios padrao #F" -1.840 - Escriturațios padrao E" - B1bl1otecario Padrão "G 18.720 13.920 - Arquivista padrão ạE" .. 21.12ął - Tesoureiro padrao 18.720 - Porteiro padrao "G" .... 41.760 3 - Continuos padrão "E" 560.40îŘș 11.760 "D" 1 - Servente padrao ... Variável: 8001 16 - Gratificação por serviços 12.00ął extraordinarios ......... 22.00ęłŚ 10.000 - Subatituiçosa
+8000 01 - Vencimentos: 1 - Diretor padrão "on 42.00ął 1 - Redator chefe dos anais 27.600ł padrão "L' 2 - Redatores de debates padrão "K" 50.400 1 - Taquigrafo padrão "N" 36.000 62.400 2 - Taquigrafos padrao "M 1-Oficial Administrativo pa - 36.000ł drao "Nr 3 - Oficiais Administrativos - 63.360 padrao "-" Escrituras para 56.160 32.64ąźł - Escriturarios padrao #F" -1.840 - Escriturațios padrao E" - B1bl1otecario Padrão "G 18.720 13.920 - Arquivista padrão ạE" .. 21.12ął - Tesoureiro padrao 18.720 - Porteiro padrao "G" .... 41.760 3 - Continuos padrão "E" 560.40îŘș 11.760 "D" 1 - Servente padrao ... Variável: 8001 16 - Gratificação por serviços 12.00ął extraordinarios ......... 22.00ęłŚ 10.000 - Subatituiçosa
 
 2. MATERIAL PERMANENTE 8002 22 - Livro§ e revistas para bi 10.000 bliotecas .... ...... 24 - Máquinas de escritório, mo 30.00 20.00ął veis e utensilos em geral
 
@@ -147,7 +147,7 @@ Gera! 8514 4. DESPÊSAS DIVERSAS 40 - peua; asselo e artigos para 11m
 
 a) Taxas de saneamento
 
-b) Artigos de limpesa 1.200 - Alugueis de casa ..... 24.400 - Consertos e conservaçao 10.000 - Correspondencia e telefones 5.460 - Despesas Miudas 1.500 - Diligencias e transportes 20.000 - Iluminaçao e força motriz 2.000 - Publicaçoes oficiais, assinatu- ras de revistas e encadernaçoes 67.76ął 2.400 Soma do, Capitulo 24 .. 1.810.080 25 - COMISSÃO DE PLANEJAMENTO (Art. 144, da Constitui- çao do Estado): 1. Pessoal Variável: 8511 13 - Salários de extranumerários 131- Contratados 4 - Técnicos .. 120.000 Soma do Título 2 ... 3.685.062 RESUMO 2. GOVÊRNO D Q ESTADO 21 - Gabinête do Governador 254.400 22 - Secretaria do Governo .. 800.040 • 9 5 - Departamento do Serviço Pubiic 700.542 4 - Departamento de Classificacao d Produtos Agro-Pecuarios 1.810.080 25 - Comissao de Planejamento 120.000 Total 3.685.062
+b) Artigos de limpesa 1.200 - Alugueis de casa ..... 24.400 - Consertos e conservaçao 10.000 - Correspondencia e telefones 5.460 - Despesas Miudas 1.500 - Diligencias e transportes 20.000 - Iluminaçao e força motriz 2.000 - Publicaçoes oficiais, assinaturas de revistas e encadernaçoes 67.76ął 2.400 Soma do, Capitulo 24 .. 1.810.080 25 - COMISSÃO DE PLANEJAMENTO (Art. 144, da Constituiçao do Estado): 1. Pessoal Variável: 8511 13 - Salários de extranumerários 131- Contratados 4 - Técnicos .. 120.000 Soma do Título 2 ... 3.685.062 RESUMO 2. GOVÊRNO D Q ESTADO 21 - Gabinête do Governador 254.400 22 - Secretaria do Governo .. 800.040 • 9 5 - Departamento do Serviço Pubiic 700.542 4 - Departamento de Classificacao d Produtos Agro-Pecuarios 1.810.080 25 - Comissao de Planejamento 120.000 Total 3.685.062
 
 3. SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA
 
@@ -171,13 +171,13 @@ a) Taxa do Saneamento..
 
 ESPECIFICAÇÃO DA DESFESA
 
-39) - Soc. de 8, Vicente de Paulo, de Taporoa.•• ••. ••. 6.000 ..... 40) - 80c. de S. Vicente de Paulo, le 8. Joao do Cariri e Serri 12.00ąźł Branca ••. ••. 41) - Asg. de Demas de Caridade, de Joao Pessoa ••, 24.000 .... 42) - Centro Proletário ạẠAlberto de J. Pessoa • .. de Brito 43) - Soc. Beneficente Pe. Artur 4) - Coreia Seitade Mozinha, de 3. Pessoa 45) - Soc, 8. Vicente de Paulo, de 46) - sardio à 185°c. dos ... .. ,Servido res do Estado da Paraiba .... 47) - Auxilio a Vanguarda Estudan- til da Paraiba ... ... .... 48) - Auxilio a Soc, S. Tone Esp. Ciuge, de sume ... ... o..co 49) - Ayxílio à Soc. Musical Filar monica, de Sume .. 8994 62 - Despesas Eventuais .. .. ... 933.600 100,000 Sona do Capítulo 31 1.576.087 32. DEPARTAMENTO DA POLÍCIA CIVIL 1• Pessoal 8200
+39) - Soc. de 8, Vicente de Paulo, de Taporoa.•• ••. ••. 6.000 ..... 40) - 80c. de S. Vicente de Paulo, le 8. Joao do Cariri e Serri 12.00ąźł Branca ••. ••. 41) - Asg. de Demas de Caridade, de Joao Pessoa ••, 24.000 .... 42) - Centro Proletário ạẠAlberto de J. Pessoa • .. de Brito 43) - Soc. Beneficente Pe. Artur 4) - Coreia Seitade Mozinha, de 3. Pessoa 45) - Soc, 8. Vicente de Paulo, de 46) - sardio à 185°c. dos ... .. ,Servido res do Estado da Paraiba .... 47) - Auxilio a Vanguarda Estudantil da Paraiba ... ... .... 48) - Auxilio a Soc, S. Tone Esp. Ciuge, de sume ... ... o..co 49) - Ayxílio à Soc. Musical Filar monica, de Sume .. 8994 62 - Despesas Eventuais .. .. ... 933.600 100,000 Sona do Capítulo 31 1.576.087 32. DEPARTAMENTO DA POLÍCIA CIVIL 1• Pessoal 8200
 
-01 - Vencimentos: 1 - Chefe de Polícia padrão "R. 60.00îęîŚ 1 - Oficial-Administrativo clas- se rjr........... 23.520 16.32ął 1 - Escriturario classe 16.32łął 1 - Tesoureiro padrao &Ạạ" 2 - Auxiliares de Escritório cle nr... 27.84łął ... .• • ... 3 - Auxiliares de Escritorio cle 35.280 ... ... ... 1 - lavestigador chefe padrão «p" 16.320 117.60łął 10 - Investigadores padrão Dr .. 14 - Investigadores padrão "ci .. 164.640 374.400 40 - Investigadores padrao "g" . • 1 - Motorista classe Et ••o dio 13.920 1 - Motorista classe "D' ... 11•760 ... 21.120 2 - Continuos classe CM ... .•. 1 - Continuo classe "A" ... ... 8.160 02 - Funções Gratificadas! 1 - Chefe de Serviço de Aminis - 3.600 traçao •. •. ... ... ... ... 3.120 913.920 05 - Diferença de Vencimentos: Variável: 8201
+01 - Vencimentos: 1 - Chefe de Polícia padrão "R. 60.00îęîŚ 1 - Oficial-Administrativo classe rjr........... 23.520 16.32ął 1 - Escriturario classe 16.32łął 1 - Tesoureiro padrao &Ạạ" 2 - Auxiliares de Escritório cle nr... 27.84łął ... .• • ... 3 - Auxiliares de Escritorio cle 35.280 ... ... ... 1 - lavestigador chefe padrão «p" 16.320 117.60łął 10 - Investigadores padrão Dr .. 14 - Investigadores padrão "ci .. 164.640 374.400 40 - Investigadores padrao "g" . • 1 - Motorista classe Et ••o dio 13.920 1 - Motorista classe "D' ... 11•760 ... 21.120 2 - Continuos classe CM ... .•. 1 - Continuo classe "A" ... ... 8.160 02 - Funções Gratificadas! 1 - Chefe de Serviço de Aminis - 3.600 traçao •. •. ... ... ... ... 3.120 913.920 05 - Diferença de Vencimentos: Variável: 8201
 
 ESFECIFICAÇÃO DA DESPESA
 
-8) - Soc. União Operaria e Benefi cente Elisio de Souza, de J. Pessoa....•...•.. 1.200 9) - Soç. S. Vicente de Paulo, de 6.000 Joao Pessoa... 10) - Instituto de Proteção e AS sistencia a Infancia, de ￾J¿ Pessoa •.•• 36.000 ..... .. 11) - Associaçao dos Trabalhadores Sindicalizados, de Je Pessos 6.000 12) - As. P. de Cirurgião Dentis 3.000 tas, de Joao Pessoa. 13) - Cruz Vermelha Brasileira, Sec da Paraíba... ... •. 36-00oł 14) - Soc. Art. • Ope Mecânicos Liberais de Joao Pessoa. 2.400 15) - As, de Proteção e Assistên • 60.000 cia a Infancia de C. Grande. 16) - Asilo Deus E Caridade, de C. Grande... ••. 50.000 ... .. ..... 17) - Casa de Caridade Padre Ibia- 4.000 pina, de Areia... ... .0g 18) - Casa de Caridade Santa Fe, de 3.600 Arara••• 19) - Orfanato São José, de P. Iag 16.000 bot... 20) - Grêmio Artfético Cajazeiren- 6.000 21) - Cireulo operário de quarabi- 6.000 0 80 000 22) - CoA.8. Cẩnego Machado, de P. tos o.. 6.000 000 000 000 0008 25) - Soc. Beneficente S. Vicente 6.000 de Paulo, .de P. isagel...... 24) - U.B. Artista e Operarios, de 5.000 Patos• •••0 .... ••. ..... 25) - Circulo Operario Catolico, de Patos... 5.000 26) - SoBe Artistas e operários, de Pombal 6.000 ... 72.000 27) - Gyarda Noturna de J. Pessoa. 28) - Circ. Operario de Cajazeiras 6.000 29) - Circulo Operario Catolico, de Catole do Rocha... 6.000 ... • 30) - Soc.Beneficente Dr. Silva Ma riz, de souza... 6.000 31) - Soc. S. Vicente de Paulo, de 6.000 Bonito ... 32) - Soc. 8. Vicente de Paulo, de 6.000 Teixeira , S. Vicente de Paulo, de 55). - 800¢ 6.000 Sabirito Santo . 34) - 800. de 819. Pau 0o Saperand 6.000 35) - Soc. de S. Vicente de Paulo, de Soledade 3.000 36) - 8oc. de S. Vicente de Paulo, Antenor Navarro.. 10.000 37) - Soc. de S. Vicente de Paulo, 6.000 Bananeiras... 38) - Soc. de 8. Vicente de Paulo: ... de Santa Rita 10:000
+8) - Soc. União Operaria e Beneficente Elisio de Souza, de J. Pessoa....•...•.. 1.200 9) - Soç. S. Vicente de Paulo, de 6.000 Joao Pessoa... 10) - Instituto de Proteção e AS sistencia a Infancia, de ￾J¿ Pessoa •.•• 36.000 ..... .. 11) - Associaçao dos Trabalhadores Sindicalizados, de Je Pessos 6.000 12) - As. P. de Cirurgião Dentis 3.000 tas, de Joao Pessoa. 13) - Cruz Vermelha Brasileira, Sec da Paraíba... ... •. 36-00oł 14) - Soc. Art. • Ope Mecânicos Liberais de Joao Pessoa. 2.400 15) - As, de Proteção e Assistên • 60.000 cia a Infancia de C. Grande. 16) - Asilo Deus E Caridade, de C. Grande... ••. 50.000 ... .. ..... 17) - Casa de Caridade Padre Ibia- 4.000 pina, de Areia... ... .0g 18) - Casa de Caridade Santa Fe, de 3.600 Arara••• 19) - Orfanato São José, de P. Iag 16.000 bot... 20) - Grêmio Artfético Cajazeiren- 6.000 21) - Cireulo operário de quarabi- 6.000 0 80 000 22) - CoA.8. Cẩnego Machado, de P. tos o.. 6.000 000 000 000 0008 25) - Soc. Beneficente S. Vicente 6.000 de Paulo, .de P. isagel...... 24) - U.B. Artista e Operarios, de 5.000 Patos• •••0 .... ••. ..... 25) - Circulo Operario Catolico, de Patos... 5.000 26) - SoBe Artistas e operários, de Pombal 6.000 ... 72.000 27) - Gyarda Noturna de J. Pessoa. 28) - Circ. Operario de Cajazeiras 6.000 29) - Circulo Operario Catolico, de Catole do Rocha... 6.000 ... • 30) - Soc.Beneficente Dr. Silva Ma riz, de souza... 6.000 31) - Soc. S. Vicente de Paulo, de 6.000 Bonito ... 32) - Soc. 8. Vicente de Paulo, de 6.000 Teixeira , S. Vicente de Paulo, de 55). - 800¢ 6.000 Sabirito Santo . 34) - 800. de 819. Pau 0o Saperand 6.000 35) - Soc. de S. Vicente de Paulo, de Soledade 3.000 36) - 8oc. de S. Vicente de Paulo, Antenor Navarro.. 10.000 37) - Soc. de S. Vicente de Paulo, 6.000 Bananeiras... 38) - Soc. de 8. Vicente de Paulo: ... de Santa Rita 10:000
 
 ESFECIFICAÇÃO DA DESPESA
 
@@ -185,7 +185,7 @@ ESFECIFICAÇÃO DA DESPESA
 
 l - Pratiçante de Escrita ref •II . 50(
 
-L - Estatistico ref. V 8.160 1 - Arquivista ref. II 6,600 1 - Guarda ref. VI .. .. 8.400 16 - Gratificação por serviços oI traordinarios ... •. 8.000 18 - Diarias e ajuda de custo ... 4.000 65.28ąźł 8202 2. MATERIAL PERMANENTE 24 - Máquio a o - 10.00ął 26 - Material para obras instala- C008 000 000 800 000 1.000 11.000 00 00. 8203 30 MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 31 - Conter a para viciantes 5.000 ... .. 45.000 cros .. .. 00. 0o2 0o0 01 4 - Generos de alimentaçao. caI vao e gelo •• 0.. 10.000 ... 35 - Livros e Impressos pela • Im- prensa Oficial •. ••o ••. o. 10.00ął 39 - Vestiarios, fardamentos e te cidos em geral .. 5.000 75.00ął 8204 4. DESPESAS DIVERSAS 40 - Agua, asseio e artigos pera 11mpesa :
+L - Estatistico ref. V 8.160 1 - Arquivista ref. II 6,600 1 - Guarda ref. VI .. .. 8.400 16 - Gratificação por serviços oI traordinarios ... •. 8.000 18 - Diarias e ajuda de custo ... 4.000 65.28ąźł 8202 2. MATERIAL PERMANENTE 24 - Máquio a o - 10.00ął 26 - Material para obras instala- C008 000 000 800 000 1.000 11.000 00 00. 8203 30 MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 31 - Conter a para viciantes 5.000 ... .. 45.000 cros .. .. 00. 0o2 0o0 01 4 - Generos de alimentaçao. caI vao e gelo •• 0.. 10.000 ... 35 - Livros e Impressos pela • Imprensa Oficial •. ••o ••. o. 10.00ął 39 - Vestiarios, fardamentos e te cidos em geral .. 5.000 75.00ął 8204 4. DESPESAS DIVERSAS 40 - Agua, asseio e artigos pera 11mpesa :
 
 a) - Taxa de Saneamento ....
 
@@ -197,7 +197,7 @@ ESPECIFICAÇÃO DA DESPESA ZOTAL
 
 1 - Motorista classe "g" 13•92łął 1 - Contínuo classe "Ar • 8.160 02 - Funções gratificadas 1 - Chefe da Secção Policial 2.400 05 - Diferença de vencimentos 1•440 110.880 Variável: 8241 13 - Salários de extranumerários: 132 - Mensalistas: 1 - Praticante de escritório ref I 6.120 6.120 8244 4. DESPESAS DIVERSAS 48 - Diligências e transportes .... 30.000 Soma do inciso 321 ... ... ••. 147.000 322. DELEGACIA DE INVESTIGAÇÕES E CAPTURAS 1• Pessoal 8240
 
-Ql - Vencimentos: 1 - Delegado ‚padrão my" ... 31•200 ... 16.320 1 - Escriturario classe "piạ ... 11.760 z - Auxiliares de Escritorio cls.l 8.160 1 - Continuo classe A ••• •.• 02 - Funções Gratificadas: 1 - Chefe da Secção Policial 2.400 05 - Diferença de vencimentos .. 71.640 1.800 8244 4. DESPESAS DIVERSAS 48 - D1l1gências e transportes 30.00łął Soma do inciso 322 .. 101.640 ... 323. DELEGACIA DE TRẬNSITO E VIGI- LÂNCIA 1. Pessoal 8260
+Ql - Vencimentos: 1 - Delegado ‚padrão my" ... 31•200 ... 16.320 1 - Escriturario classe "piạ ... 11.760 z - Auxiliares de Escritorio cls.l 8.160 1 - Continuo classe A ••• •.• 02 - Funções Gratificadas: 1 - Chefe da Secção Policial 2.400 05 - Diferença de vencimentos .. 71.640 1.800 8244 4. DESPESAS DIVERSAS 48 - D1l1gências e transportes 30.00łął Soma do inciso 322 .. 101.640 ... 323. DELEGACIA DE TRẬNSITO E VIGILÂNCIA 1. Pessoal 8260
 
 0l - Vencimentos: 1 - Delegado padrão my" 31.200
 
@@ -205,7 +205,7 @@ i - Bscrivão padrão ic "'. 10.56ął
 
 ESPECIFICAÇÃO DA DESPESA
 
-1 - Escriturário classe rEi. 13.920 4 - Auxiliares de Escritório ei. ME1..0 000 000 000 55.680 ..... ogo 2 - Auxiliares de Escritorio ele 23.520 ••. 1 - Auxiliar de Escritorio cla se "C... ... 10•560 1 - Arquivista ciasse pn .. 11•760 1 - Almoxarife glasse pr 13.920 1 - Chefe de Trafego padrão "p", 11.760 10 - Fiscais de Transito classe D 117.600 369.60ął 35 - Fiscais de Transito classe C 15 - Fiscais de Transito classe B 421.200 117.600 10 - Guardas Civis classe 35 - Guardas Civis classe "C" • 369.600 421.200 15 - Guardas Civis ciàsse "B" ... 1 - Inspetor de Policia Maritimo padrão "'D" .. .. 11.760 2 - Ajudantes de Polícia Maríti- ma padrão "'C" ... ... ao oo. 21.120 02 - Funções Gratificadas: 1 - Chefe da Secção de Trânsit\_ 2.400 1 - Chefe da Secção de Policia mento ... 2.400 1 - Chefe da Secção de Adminis tração ... 1.800 8 - Chefes de Circunscrição\*° de Transito •••• o.0 00• 14.400 05 - Diferença de Vencimentos ... 2.056.680 3.120 Variavel: 8261 18 - Diárias e ajuda de custo ..• 6.000 6.000 8263 3. MATERIAL DE CONSUMO 30 - Artigos de expediente • esco 70.00ął tores a.. o.. do a.. 20.00ął .. 0.0 35 - Livros e impressos pola Im prensa Oficial .... 15.00łął ..... 39 - Vestuarios, fardamentos e tg cidos em geral .. .. 200.000 305.000 .... 8264 4. DESPESAS DIVERSAS 40 - Agua, a3501o a artigos mara limpesa:
+1 - Escriturário classe rEi. 13.920 4 - Auxiliares de Escritório ei. ME1..0 000 000 000 55.680 ..... ogo 2 - Auxiliares de Escritorio ele 23.520 ••. 1 - Auxiliar de Escritorio cla se "C... ... 10•560 1 - Arquivista ciasse pn .. 11•760 1 - Almoxarife glasse pr 13.920 1 - Chefe de Trafego padrão "p", 11.760 10 - Fiscais de Transito classe D 117.600 369.60ął 35 - Fiscais de Transito classe C 15 - Fiscais de Transito classe B 421.200 117.600 10 - Guardas Civis classe 35 - Guardas Civis classe "C" • 369.600 421.200 15 - Guardas Civis ciàsse "B" ... 1 - Inspetor de Policia Maritimo padrão "'D" .. .. 11.760 2 - Ajudantes de Polícia Marítima padrão "'C" ... ... ao oo. 21.120 02 - Funções Gratificadas: 1 - Chefe da Secção de Trânsit\_ 2.400 1 - Chefe da Secção de Policia mento ... 2.400 1 - Chefe da Secção de Adminis tração ... 1.800 8 - Chefes de Circunscrição\*° de Transito •••• o.0 00• 14.400 05 - Diferença de Vencimentos ... 2.056.680 3.120 Variavel: 8261 18 - Diárias e ajuda de custo ..• 6.000 6.000 8263 3. MATERIAL DE CONSUMO 30 - Artigos de expediente • esco 70.00ął tores a.. o.. do a.. 20.00ął .. 0.0 35 - Livros e impressos pola Im prensa Oficial .... 15.00łął ..... 39 - Vestuarios, fardamentos e tg cidos em geral .. .. 200.000 305.000 .... 8264 4. DESPESAS DIVERSAS 40 - Agua, a3501o a artigos mara limpesa:
 
 a) Taxa de Saneamento ДОС
 
@@ -215,7 +215,7 @@ b) Artigos para limpesa • 3•600 15.000 41 - Alugueis do Casa ... ... ... 45 
 
 ESPECIFICAÇÃO DA DESPESA
 
-2.409.480 Soma do inciso 323 . 324. DELEGACIA DE POLICIA DE CAM- PINA GRANDS 1. Pessoal 8240
+2.409.480 Soma do inciso 323 . 324. DELEGACIA DE POLICIA DE CAMPINA GRANDS 1. Pessoal 8240
 
 01 - Vencimentoss 25.200 1 - Delegado padrao I" 1 - Auziliar de Escritorio clas 1 - Aular de seritorio clas 13.92ął 11.760 1 - Auxiliar de Escritorio clas 9.360 10.56ął - - investigador padrao "C" 2 - Investigadores padrão "B" 18.72ął 89.520 Variavel: 8241 18 - Diárias e ajuda de custo ... 3.600 8243 3. MATERIAL DE CONSUMO 30 - Artigos de expediente • escl 31 - Combustiveis • ¡ubrificantes, 1.200 ... ... materiais para veiculos e mo tOros ....... a.. a.. 10.000 ...... Im- 35 - Livros e impressos pela prensa Oficial .. ... 12,400 1.200 .•• 8244 4. DESPESAS DIVERSAS 40 - Agua, asseio • artigos para limpesa •••
 
@@ -267,7 +267,7 @@ b) Artigos para limpesa : 23.200 43 - Consertos e conservação 4•000
 
 ESFECIFICAÇÃO DA DESPESA
 
-Gera! • material para veículos e no tores •.. ••. 25.000 ... 32 - Drogas e produtos químicos" farmacêuticos, para cirirgia. • enfermagem ... ... 10.000 33 - Forragem, ferragem e animais de para estudos e preparaçao 2.000 soros e vacinas. ... de alimentaçao, 34 - Generos car- vão e gêlo .. .. 200.000 35 - Livros e impressos pela in prensa Oficial .. •. 2.000 36 - Material de consumo para ser - viço de Campo ... 1.000 38 - Sementes e mudas de planta: 1.000 39 - Vestuários, fardamentos, teci dos em gerale.. • 270.000 25.00łął 4. DESPESAS DIVERSAS 8244 40 - Agua, asseio e artigos para 1impesa.. •. •. • .•. 3.000 43 - Consertos e conservação • 2,000 45 - Correspondencia e telefones • 6.000 1.000 Soma do inciso 327 • 519.860 328. CENTRO DE REEDUCAÇÃO SOCIAL 1o Pessoal Variável: 8291 13 - Salários de extranumerarios: 132 - Mensalistas: 3 - Guardas presídio ref. VI .... 25.20ął 133 - Diaristas: 4.800 1 - Enfermeira ... 30.00łął 8292 2. MATERIAL PERMANENTE 25 - Maquinismos e equipamentos •• 5.000 3. MATERIAL DE CONGAMO 8293 30 - Artica os8o~
+Gera! • material para veículos e no tores •.. ••. 25.000 ... 32 - Drogas e produtos químicos" farmacêuticos, para cirirgia. • enfermagem ... ... 10.000 33 - Forragem, ferragem e animais de para estudos e preparaçao 2.000 soros e vacinas. ... de alimentaçao, 34 - Generos carvão e gêlo .. .. 200.000 35 - Livros e impressos pela in prensa Oficial .. •. 2.000 36 - Material de consumo para ser - viço de Campo ... 1.000 38 - Sementes e mudas de planta: 1.000 39 - Vestuários, fardamentos, teci dos em gerale.. • 270.000 25.00łął 4. DESPESAS DIVERSAS 8244 40 - Agua, asseio e artigos para 1impesa.. •. •. • .•. 3.000 43 - Consertos e conservação • 2,000 45 - Correspondencia e telefones • 6.000 1.000 Soma do inciso 327 • 519.860 328. CENTRO DE REEDUCAÇÃO SOCIAL 1o Pessoal Variável: 8291 13 - Salários de extranumerarios: 132 - Mensalistas: 3 - Guardas presídio ref. VI .... 25.20ął 133 - Diaristas: 4.800 1 - Enfermeira ... 30.00łął 8292 2. MATERIAL PERMANENTE 25 - Maquinismos e equipamentos •• 5.000 3. MATERIAL DE CONGAMO 8293 30 - Artica os8o~
 
 31 - Drogas e produtos químicos farmacêuticos, para cirurgia' 7.000 60.000 to- 39 - Vestuarios, fardamentos cidos em geral • .. •.. 74.800 7•200 4. DESPESAS DIVERSAS 8294
 
@@ -287,13 +287,13 @@ b) Artigos para limpesa. 2.400 1.200 42 - Consertos e conservaçao. 1•500 45 -
 
 ESFECIFICAÇÃO DA DESPESA
 
-22 - Livros e revistas para bibli 1.200 oteca••. ...... .... ... 23 - Material de ensino e difusac cyltural...... 10.000 ... ago ... 24 - Maquinas de escritorio, mo- veis e utensilios em regal • 20.000 25 - Maquinismos • equipamentos.. 60.000 91.200 8213 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 31 - Combustiveis, jubrificantes 40.00łął e material para veiculos e 48.00ąłź motords: ••. ••• •.o .•. ... 32 - Drogas • produtos químicos farmacêuticos, para cirurgia • onformagem.•.• ••• 30.000 33 - Forragem, Terragem e animais para estudos e preparaçao de soros e vacinas. ... 40.00ął 34 - Gêneros de alimentação, car vão e gêlo..... ... 170.000 ... Im- 35 - Livros e impressos pela prensa oficial.. 16.000 ... 39 - Vestuarios, fardamentos e te 1.194.000ł cidos om geral.. ... 850.000 8214 4. DESPESAS DIVERSAS 40 - Agua, asseio e artigos para 11mpesa:
+22 - Livros e revistas para bibli 1.200 oteca••. ...... .... ... 23 - Material de ensino e difusac cyltural...... 10.000 ... ago ... 24 - Maquinas de escritorio, moveis e utensilios em regal • 20.000 25 - Maquinismos • equipamentos.. 60.000 91.200 8213 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 31 - Combustiveis, jubrificantes 40.00łął e material para veiculos e 48.00ąłź motords: ••. ••• •.o .•. ... 32 - Drogas • produtos químicos farmacêuticos, para cirurgia • onformagem.•.• ••• 30.000 33 - Forragem, Terragem e animais para estudos e preparaçao de soros e vacinas. ... 40.00ął 34 - Gêneros de alimentação, car vão e gêlo..... ... 170.000 ... Im- 35 - Livros e impressos pela prensa oficial.. 16.000 ... 39 - Vestuarios, fardamentos e te 1.194.000ł cidos om geral.. ... 850.000 8214 4. DESPESAS DIVERSAS 40 - Agua, asseio e artigos para 11mpesa:
 
 a) Taxas de Saneamento.
 
 b) Artigos para limpesa. 45.000 41 - Alugueis de Casa... •: 24•000 13 - Consertos e conservaçao. 30.000 15 - Correspondencia • telefones. 6.000 6.000 47 - Despesas miudas..• ..• 48 - Diligencias e transportes. 80.00łął 49 - Etapas para alimentação. 4.989.550 50 - Iluminaçao • força motriz .. 14.00ąłś 55 - Publicações, recortes e enca 6.000 dernaçoes.•• ••• 5•201.350 .•. Soma 15.177.790 331. COMPANHEA DE BOMBEIROS DE JOÃO PESSÕA 1. Pessoal 8210
 
-06 - Pessoal Militar:.. • 361.920 8212 2. MATERIAL PERMANENTE 24 - Maquinas de escritorio, mo- veis e utensilios em geral.. 10.000 25 - Maquinismos • equipamentos.. 50.000
+06 - Pessoal Militar:.. • 361.920 8212 2. MATERIAL PERMANENTE 24 - Maquinas de escritorio, moveis e utensilios em geral.. 10.000 25 - Maquinismos • equipamentos.. 50.000
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -317,7 +317,7 @@ Gera: 1 - Gráfico. 10.800 30.60łął 3 - Graficos 9 • 601 1 - Grafico. 80760
 
 - Graficos 29.20ął 2 - Graficos 28.47ął 2 - Graficos 27•74łąłś 2 - Graficos 52,56ął 4 - Graficos 49.64łął 4 - Gręficos 46.72ął 4 - Graficos 21.90ął 2 - Graficos 61.32łął 6 - Graficos 170.820 18 - Graficos 210.240 24 - Graficos 8.030 1 - Grgfico. 51.100 7 - Graficos ..... 72.270 11 - Grgficos 12 - Graficos 01052 - Grafico. 5. 650
 
-.•. 2 - Auxiliares de redação 10.22ął 20.440 2 - Radiotolegrafistas • 43.800 5 - Serventes 58.400 8 - Serventes .. 1 - Servente ... 60570 1 - Sorvente .. 3.650 16 - Gratificação por serviços ex traordinarios .. 88.00ął 17 - Gratificações diversas de 10756,140 11.280 pessoale ••o oo, ore ... ... 8692 20 MATERIAL PERMANENTE 24 - Maquinas de oscritorio, mo- veis e utensilios em geral • 20.000 220.000 200.000 25 - Maquinismos • equipamentos • 8693 30 MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 7.000 LAreS•• veis, ''iubriricantes 31 - Combustíveis, • material para veiculos 15.00ął motores • •• .... < - Drogas e produtos químico farmaceuticos, para cirurtia 34 - Se 6o pinta 12.00łął de alimentação, ca 30.00ął 37 - Materias primas o de trans formação para oficinas • 700.000 39 - Vestuarios, fardamentos e to cidos em geral . ... 794.00łął 30.000 4. DESPESAS DIVERSAS 8694 40 - Agua, asseio e artigos para limpesa:
+.•. 2 - Auxiliares de redação 10.22ął 20.440 2 - Radiotolegrafistas • 43.800 5 - Serventes 58.400 8 - Serventes .. 1 - Servente ... 60570 1 - Sorvente .. 3.650 16 - Gratificação por serviços ex traordinarios .. 88.00ął 17 - Gratificações diversas de 10756,140 11.280 pessoale ••o oo, ore ... ... 8692 20 MATERIAL PERMANENTE 24 - Maquinas de oscritorio, moveis e utensilios em geral • 20.000 220.000 200.000 25 - Maquinismos • equipamentos • 8693 30 MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 7.000 LAreS•• veis, ''iubriricantes 31 - Combustíveis, • material para veiculos 15.00ął motores • •• .... < - Drogas e produtos químico farmaceuticos, para cirurtia 34 - Se 6o pinta 12.00łął de alimentação, ca 30.00ął 37 - Materias primas o de trans formação para oficinas • 700.000 39 - Vestuarios, fardamentos e to cidos em geral . ... 794.00łął 30.000 4. DESPESAS DIVERSAS 8694 40 - Agua, asseio e artigos para limpesa:
 
 a) Taxas de Saneamento .
 
@@ -335,7 +335,7 @@ a) Taxas de Saneamento •
 
 b) Artigos para limpesa. 1.600 43 - Consertos e conservação. 3.000 44 - Contribuições e encargos di- 12.000 45 - Correspondencia e telefones. 1.000 47 - Despesas. miudas. ... 2.800 50 - Iluminaçao e força motriz 20.00łął 8914 59 - Seguros • previdencia em ge ral. .. 10.000 50.800 .... Soma do inciso 342 • ... ... 803.460 Soma do Capítulo 34. ... ... 4•135.600 35. ARQUIVO ESTADUAL 1. Pessoal 8070
 
-01 - Vencimentos: 1 - Diretor padrão E" • 25.200 1 - Arquivista classe "Ei 13.92îłŚ 1 - Auxiliar de escritorio clas- 30 DI • ... 11.760 1 - Auxiliar de escritorio clas 10.56ąłś ... 1 - Auxiliar de escritorio clas- se MB" • 000 a.. 0.. 9.360 1 - Contínuo classe "pr. 11.760 02 - Funçõos Gratificadas: 1 - Chefe do Serviço de Adminis- tração . . 1.200 ... ..... 05 - Diferença de vencimentos .. 84.960 1•200 Variavel: 8071 13 - Salários de extranumerários: 132 - Mensalistas: 1 - Arquivista ref. V 8.160 1 - Praticante de Escritorio ref 6.120 133 - Diaristas: 2 - Conservadores 16.060 1 - Servente ••. • 6.570 32.88ął 8072 2. MATERIAL PERMANENTE: 24 - Maquinas de escritorio, mo- veis e utensilios em geral • 8.000
+01 - Vencimentos: 1 - Diretor padrão E" • 25.200 1 - Arquivista classe "Ei 13.92îłŚ 1 - Auxiliar de escritorio clas- 30 DI • ... 11.760 1 - Auxiliar de escritorio clas 10.56ąłś ... 1 - Auxiliar de escritorio classe MB" • 000 a.. 0.. 9.360 1 - Contínuo classe "pr. 11.760 02 - Funçõos Gratificadas: 1 - Chefe do Serviço de Administração . . 1.200 ... ..... 05 - Diferença de vencimentos .. 84.960 1•200 Variavel: 8071 13 - Salários de extranumerários: 132 - Mensalistas: 1 - Arquivista ref. V 8.160 1 - Praticante de Escritorio ref 6.120 133 - Diaristas: 2 - Conservadores 16.060 1 - Servente ••. • 6.570 32.88ął 8072 2. MATERIAL PERMANENTE: 24 - Maquinas de escritorio, moveis e utensilios em geral • 8.000
 
 FARCIAL ESFECIFICAÇÃO DA DESPESA
 
@@ -345,7 +345,7 @@ a) Taxas de eSaneamento.
 
 b) Artigos para limpesa. 43 - Consertos a conservaçao. ... . 45 - Correspondencia e telefones. 20420 47 - Despesas miudas. ... Soma do Capítulo 35. 135.260 36. BIBLIOTECA PÚBLICA 1• Pessoal 8340
 
-01 - Vencimentos: 1 - Diretor padrão #K" . 25.200 1 - Oficial Administrativo clas 21.120 1 - Auxiliar de Escritorio clas- 98 MEr• ... 0.. 13.92ą 1 - Auxiliar de Escritorio cles- so "Ci. 10.560 ... 0g° 1 - Auxiliar de Escritorio clas- 1 - Con no e 9.360 .. .. 10.560 9.360 02 - Funções Gratificas: - - chere do Serviço de Adminis- tração • ... ... ... 1.200 05 - Diferença de vencimentos .•. 102.000
+01 - Vencimentos: 1 - Diretor padrão #K" . 25.200 1 - Oficial Administrativo clas 21.120 1 - Auxiliar de Escritorio clas- 98 MEr• ... 0.. 13.92ą 1 - Auxiliar de Escritorio cles- so "Ci. 10.560 ... 0g° 1 - Auxiliar de Escritorio clas- 1 - Con no e 9.360 .. .. 10.560 9.360 02 - Funções Gratificas: - - chere do Serviço de Administração • ... ... ... 1.200 05 - Diferença de vencimentos .•. 102.000
 
 Variável: 8341 13 - Salarios de ostr 132- Mensalistas: 1 - Auxiljar de escrita ref¿ VII 9.000 1 - Datilografo ref. III 7•200 133 - Diaristas: 1 - Fiscal • 11.680
 
@@ -375,7 +375,7 @@ Variável: 8291 13 - Salários de extranumerarios: 131 - Contratados; 1 - Assist
 
 JOTAL ESFECIFICAÇÃO DA DESPESA
 
-Gera: 10.80ął 2 - Auxiliares de serviços : :: 31.08ął 132 - Mensalistas: 18.00ł 1 - Contabilista ref. XVII • 2 - Contabilistas auxiliares ref 15.60ąłś 1 - praticar de oitorio 14.400 6,600 II • 3 - Praticantes de Escritorio 18.360 rof. I • •.. \*of: 6.120 1 - Regente de classe 30.600 5 - Enfermeiros ref. I 133 - Diaristas: 10.220 1 - Porteiro ... 130140 2 - Serventes •• ••• 13.140 3 - Serventes •• • • 17 - Gratificações diversas de peg soal: Gratificação a médicos • ... 387.220 20.000 8292 20 MATERIAL PERMANENTE mó- 4 - Maquinas de escritorio, 20.000ął reis e utensilios em geral • 26 - Material para obras e insta- lações • •.0 ... •• 26.00ął 6.000 8293 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 4.000 60.00ął 34 - 980 gio nimentago, cor 120.000 35 - Livros • impressos pela 2•400 prensa Oficial • ... 39 - Vestuarios, fardamentos • tg cidos em geral • ... 226.400 40.00ęŚ 8294 4. DESPESAS DIVERSAS 40 - Agua, asseio e artigos para limposa :
+Gera: 10.80ął 2 - Auxiliares de serviços : :: 31.08ął 132 - Mensalistas: 18.00ł 1 - Contabilista ref. XVII • 2 - Contabilistas auxiliares ref 15.60ąłś 1 - praticar de oitorio 14.400 6,600 II • 3 - Praticantes de Escritorio 18.360 rof. I • •.. \*of: 6.120 1 - Regente de classe 30.600 5 - Enfermeiros ref. I 133 - Diaristas: 10.220 1 - Porteiro ... 130140 2 - Serventes •• ••• 13.140 3 - Serventes •• • • 17 - Gratificações diversas de peg soal: Gratificação a médicos • ... 387.220 20.000 8292 20 MATERIAL PERMANENTE mó- 4 - Maquinas de escritorio, 20.000ął reis e utensilios em geral • 26 - Material para obras e instalações • •.0 ... •• 26.00ął 6.000 8293 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco 4.000 60.00ął 34 - 980 gio nimentago, cor 120.000 35 - Livros • impressos pela 2•400 prensa Oficial • ... 39 - Vestuarios, fardamentos • tg cidos em geral • ... 226.400 40.00ęŚ 8294 4. DESPESAS DIVERSAS 40 - Agua, asseio e artigos para limposa :
 
 a) Taxas de Saneame
 
@@ -387,7 +387,7 @@ D) jrtigos para limpesa• 12 - Auxilios em geral ••. 1.200.000 43 - Consert
 
 ESPECIFICAÇÃO DA DESPESA
 
-1.969.820Ś Soma do Capítulo 37. ... ... 29.198.657šŚ Total do título 3 .. ... ... R-E-S-U-M-O SECRETARIA DO INTERIOR E SEGURAN- ÇA PÚBLICA 72,00ął 30. SECRETARIA DE ESTADO. 1.576.087Śź 6.765.010 14.396.71ął 4.135.600 340 DEPARTAMENTO DE PUBLICIDADE. 135.26ął 35° ARQUIVO ESTAQUAL. •• 173.8 36. BIBLIOTECA PUBLICA•• .•. L 969•820 370 SERVIÇO DE ASSISTÊNCIA SOCIAI 29.198.657Śś TOTALO O ... .o. ...
+1.969.820Ś Soma do Capítulo 37. ... ... 29.198.657šŚ Total do título 3 .. ... ... R-E-S-U-M-O SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA 72,00ął 30. SECRETARIA DE ESTADO. 1.576.087Śź 6.765.010 14.396.71ął 4.135.600 340 DEPARTAMENTO DE PUBLICIDADE. 135.26ął 35° ARQUIVO ESTAQUAL. •• 173.8 36. BIBLIOTECA PUBLICA•• .•. L 969•820 370 SERVIÇO DE ASSISTÊNCIA SOCIAI 29.198.657Śś TOTALO O ... .o. ...
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -497,7 +497,7 @@ ESFECIFICAÇÃO DA DESPESA
 
 27.60ął \_ - Farmaceutico padrao "L" .. 69.600Śł - Tecnicos de Laboratorio clas,"Ei 42.240 • Oriciais ‚Administrativos clas"H" Escriturario classe "G" .. 18.72ął Auxiliares de Escritorio clas E" 27.840 Auxiliares de Escritorio clas"D" 70.560 Auxiliares de Escritorio clas"C" N 21.120 Auxiliar de Escritorio clas. "B" 9.360 Almoxarife classe ạH" 21.120 Mercelogista padrão "G"" 18.720 Estatistico classe 23.52ął Contabilista,auxiliar clas. "c" 10.560 - Guarda Sanitario classe "g" 13.920
 
-I - Auxiliar de Cosinha Dietética pa drao "A" ..ł 8.160 1 - Motorista classe ign ". 13.92ął 11.760 21.120 40.80ął 02 - Funções Gratificadas: 1 - Chere de Laboratório Farmacêutia 3.600 de Administraçao 3.600 1 - Chefe do Laboratgrio Bromatologico 3.600 1 - Chefe do Laboratorio Bacteriobgco 3.600 1 - Chefe da Secção Tecnica 3.600 1 - Chefe da Secção Vacinogênica 3.600 1 - Chefe da Secção Bacteriologica 3.600 - Chefe da I. do Exercicio Profis- sional ...... 3.600 05 - Diferença de Vencimentos: 3.960 673.800 Variavel: 8401 13 - Salários de extranumerários: 131 - Contratados: 1 - Médico .1 .. 24.000 1 - Auxiliar de Serviço 6.240 1 - Auxiliar de Serviço 5.040 1 - Atendente .. 5.400 132- Mensalistas: 1 - Laboratorista ref. VII 9.000 2 - Laboratorista ref. II • 13.200 1 - Arquivista ref. III .. 7.200 133- Diaristas: 1 - Artifice 8.760 1 - Artifice 6.570 1 - Servente 8.760 1 - Servente .. 7•300 5 - Serventes 32,850 3 - Serventes 17.520Ś 1 - Servente . 5.110 15 - Gratificação por aula . 10.000 16 - Gratificação p/serviços extraord 12.000 18 - Diarias e ajuda de custo 198.950 20.000 8402 2. Material Permanente
+I - Auxiliar de Cosinha Dietética pa drao "A" ..ł 8.160 1 - Motorista classe ign ". 13.92ął 11.760 21.120 40.80ął 02 - Funções Gratificadas: 1 - Chere de Laboratório Farmacêutia 3.600 de Administraçao 3.600 1 - Chefe do Laboratgrio Bromatologico 3.600 1 - Chefe do Laboratorio Bacteriobgco 3.600 1 - Chefe da Secção Tecnica 3.600 1 - Chefe da Secção Vacinogênica 3.600 1 - Chefe da Secção Bacteriologica 3.600 - Chefe da I. do Exercicio Profissional ...... 3.600 05 - Diferença de Vencimentos: 3.960 673.800 Variavel: 8401 13 - Salários de extranumerários: 131 - Contratados: 1 - Médico .1 .. 24.000 1 - Auxiliar de Serviço 6.240 1 - Auxiliar de Serviço 5.040 1 - Atendente .. 5.400 132- Mensalistas: 1 - Laboratorista ref. VII 9.000 2 - Laboratorista ref. II • 13.200 1 - Arquivista ref. III .. 7.200 133- Diaristas: 1 - Artifice 8.760 1 - Artifice 6.570 1 - Servente 8.760 1 - Servente .. 7•300 5 - Serventes 32,850 3 - Serventes 17.520Ś 1 - Servente . 5.110 15 - Gratificação por aula . 10.000 16 - Gratificação p/serviços extraord 12.000 18 - Diarias e ajuda de custo 198.950 20.000 8402 2. Material Permanente
 
 ESPECIFICAÇÃO DA DESFESA
 
@@ -519,7 +519,7 @@ Variavel: 8411 13 - Salários de extranumerário: 132 - Mensalistas: 1• 200 1 
 
 ESPECIFICAÇÃO DA DESPESA
 
-34 - Genêro de alimentação, carvão e Gêlo 800.000 39 - Vestuarios, fardamentos e teci- dos em geral .... 72.000 35 - Livros e Impressos P/I. Oficial 1.004.000 3.000 4. Despesas Diversas 8414 40 - Agua, asseio e artigos p/Impesa: 8.000
+34 - Genêro de alimentação, carvão e Gêlo 800.000 39 - Vestuarios, fardamentos e tecidos em geral .... 72.000 35 - Livros e Impressos P/I. Oficial 1.004.000 3.000 4. Despesas Diversas 8414 40 - Agua, asseio e artigos p/Impesa: 8.000
 
 a) Taxas de Saneamento 30.000 o Artigos de 1impesa 24.000 + - Consertos e conservação - Correspondencia e telefones
 
@@ -549,7 +549,7 @@ ESPECIFICAÇÃO DA DESPESA
 
 Administração e chefia de enferma- sem contratada com a Congregaçao das Irmaes Missionarias da Imacula da Conceição) Para / Religiosas 51.00ęłŚł Para 1 Capelão ....... 9.600 132- Mensalistas: 1 - Arquivista ref III 1•200 4 - Enfermeiros ref III 28.800 7 - Atendentes ref II 46.200 133 - Diaristas: 2 - Chacareiros •• 14.600 1 - Serviçal .. .. 5.840 5 - Serviçais 25.550 12 - Serventes 61.32łął 17 - Gratificações diversas de pessoa A um médico otorinolaringologista 9.600 259.710 8412 2. Material Permanente 20 - Livros e revistas p/bibliotecas
 
-8413 3. Material de Consumo 30 - Artigos de expediente e escola- res .... .. 1.000 .... .... .. 32 - Drogas e produtos quimicos, far maceuticos p/cirurgia e enferma 34 - côngros de alimentação, carvão 90.000ął e gelo .. 264.000 35 - Livros e impressos p/ imprensa Oficiąl .. • • 3.000 .... 39 - Vestuarios, fardamentos e teci- dos em geral .. .. 25.000 383.000 8414 4. Despesas Diversas 40 - Agua, asseio e artigo p/limpesa:
+8413 3. Material de Consumo 30 - Artigos de expediente e escolares .... .. 1.000 .... .... .. 32 - Drogas e produtos quimicos, far maceuticos p/cirurgia e enferma 34 - côngros de alimentação, carvão 90.000ął e gelo .. 264.000 35 - Livros e impressos p/ imprensa Oficiąl .. • • 3.000 .... 39 - Vestuarios, fardamentos e tecidos em geral .. .. 25.000 383.000 8414 4. Despesas Diversas 40 - Agua, asseio e artigo p/limpesa:
 
 a) Taxas de Saneamento .600
 
@@ -653,7 +653,7 @@ Ol - Vencinentos: 1 Secretario de Bstado padrãoigi 72.000 Soma do Capítulo 50 
 
 ESPECIFICAÇÃO DA DESPESA FOTAL
 
-8093 3 - Material de Consumo 30 - Artigos de expediente e escola- 8.000 31 - Combustivel, lubrificantes e mg térial para veiculos e motores. 70.000ł 35 - Livres • Impressos pela Impren- sa Oficial .... 10.000 39 - Vestuarios, fardamentos teci 96.00oął dos en geral 8.000ł 8094 4 - DeSPREAS DiVerSAR 40 - Água, asseio e artigos para lin pesa : 6.000 43 - Consertos e conservação •000 - Correspondencia e telefor 8.000 - De o Fransporte: - Despesas miudas 2.400 10.000 50 - Iluminação • força motriz 4.800 55 - Publicaçoes oficiais, recort • encadernaçoes ..... 18.00oął 8554 61 - Serviços de cooperaçao com o Governo Federal:
+8093 3 - Material de Consumo 30 - Artigos de expediente e escola- 8.000 31 - Combustivel, lubrificantes e mg térial para veiculos e motores. 70.000ł 35 - Livres • Impressos pela Imprensa Oficial .... 10.000 39 - Vestuarios, fardamentos teci 96.00oął dos en geral 8.000ł 8094 4 - DeSPREAS DiVerSAR 40 - Água, asseio e artigos para lin pesa : 6.000 43 - Consertos e conservação •000 - Correspondencia e telefor 8.000 - De o Fransporte: - Despesas miudas 2.400 10.000 50 - Iluminação • força motriz 4.800 55 - Publicaçoes oficiais, recort • encadernaçoes ..... 18.00oął 8554 61 - Serviços de cooperaçao com o Governo Federal:
 
 a) Cota para o Serviço de Fomen 650.000 to Agricola
 
@@ -667,7 +667,7 @@ b) Importancia destinada ao fun do de Abastecimento de Agua de acordo com a Lei 
 
 a) Cota para aposentadoria pensoes .......... 220.000 8944
 
-b) Indenizações por acidentes no trabalho .. 70.00ął 42 - Auxíliog op geral: 8984 Subvençao a Sociedade de Agri- cultura da Paraiba .. 12.000 62 - Despesas Eventuais ... 8994 10.907.200 50.000 Soma do Capítulo 51 11.498.06ął 52. ESCOLA DE AGRONOMIA DO NORDESTE 1 - Pessoal 8310
+b) Indenizações por acidentes no trabalho .. 70.00ął 42 - Auxíliog op geral: 8984 Subvençao a Sociedade de Agricultura da Paraiba .. 12.000 62 - Despesas Eventuais ... 8994 10.907.200 50.000 Soma do Capítulo 51 11.498.06ął 52. ESCOLA DE AGRONOMIA DO NORDESTE 1 - Pessoal 8310
 
 01 - Vencimentos:
 
@@ -737,7 +737,7 @@ Enfermeiro ref. X.
 
 ESFECIFICAÇÃO DA DESPESA
 
-155 - Diaristas: 17.88ął 1 Auxiliar de Administraçao 1 Auxiliar de Armazenista 9.720 Artifice 9•900 Artifices 19•440 Artifice 8.400 Guarda 9.000 Motorista 9.720 Auxiliar de Motorista 102T2 Mecanicos 24.820 Mestre de Obras 10.220 Encarregado de C 10.220 4 Artifices 45.000 Artifice 8.030 Artifices 14.00 Artifice •201 Auxiliares de serviço 32.85ął Auxiliares de serviço 28.47ęłŚ Auxiliar de serviço 8.760 Auxiliares de serviço 29.200 19.680 3 Auxiliares de serviço Auxiliar de serviço 5.840 Motorista 0•760 Ajudante de Motorista 6.570 6.570 Zelador Vigia • 6.570 Vigia 2•84 Trabalhador 8.03 Trabalhador 1• 300 . Serventes 26.28łł Servente 7,04 1 Servente 4•501 14 - Pessoal para obras 800.000 16 - Gratificação por serviços extr ordinarios 4.000 18 - Diárias • ajuda de custo 1.506.482łć 20.000 8802 2 - Material Permanente 22 - Livros e revistas para biblio 2h - Maquinas de escritório, movei: • utensílios em geral 2 ' maquinismos • equipamento o - Material para obras e instala çoes .. 950.600 800.000 8803 3-Material de Consumo 30 - Artigos de expediente • esco- 16.000 lares 31 - Combustivel, lubrificantes e material para veiculos • moto 160.000 Tes .......... 32 - Drogas +\* farmaceuticos, para cirurgia e enfermagem 3.000 35 - Livros e impressos pela Impren sa Oficial 8.000 36 - Material de consumo para servi co de campo 7.000 39 - Véstuarios, fardamentos e teci- dos em geral 7.200 201.200
+155 - Diaristas: 17.88ął 1 Auxiliar de Administraçao 1 Auxiliar de Armazenista 9.720 Artifice 9•900 Artifices 19•440 Artifice 8.400 Guarda 9.000 Motorista 9.720 Auxiliar de Motorista 102T2 Mecanicos 24.820 Mestre de Obras 10.220 Encarregado de C 10.220 4 Artifices 45.000 Artifice 8.030 Artifices 14.00 Artifice •201 Auxiliares de serviço 32.85ął Auxiliares de serviço 28.47ęłŚ Auxiliar de serviço 8.760 Auxiliares de serviço 29.200 19.680 3 Auxiliares de serviço Auxiliar de serviço 5.840 Motorista 0•760 Ajudante de Motorista 6.570 6.570 Zelador Vigia • 6.570 Vigia 2•84 Trabalhador 8.03 Trabalhador 1• 300 . Serventes 26.28łł Servente 7,04 1 Servente 4•501 14 - Pessoal para obras 800.000 16 - Gratificação por serviços extr ordinarios 4.000 18 - Diárias • ajuda de custo 1.506.482łć 20.000 8802 2 - Material Permanente 22 - Livros e revistas para biblio 2h - Maquinas de escritório, movei: • utensílios em geral 2 ' maquinismos • equipamento o - Material para obras e instala çoes .. 950.600 800.000 8803 3-Material de Consumo 30 - Artigos de expediente • esco- 16.000 lares 31 - Combustivel, lubrificantes e material para veiculos • moto 160.000 Tes .......... 32 - Drogas +\* farmaceuticos, para cirurgia e enfermagem 3.000 35 - Livros e impressos pela Impren sa Oficial 8.000 36 - Material de consumo para servi co de campo 7.000 39 - Véstuarios, fardamentos e tecidos em geral 7.200 201.200
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -759,7 +759,7 @@ b) Artigos para limpeza 2,200 41 - Alugueis de Casa .... 1.000 43 - Cabmertos & 
 
 ESFECIFICAÇÃO DA DESPESA
 
-1 Administrador padrão «y» 36.000 1 Tesoureiro padrao "G" 18.720 1 Ajudante de tesoureiro pa- drao tEạ 13•920 1 Escriturário cias: 16.32šŚ 1 Contabilista classe MI" 23.520 1 Contabilista auxiliar cl. "pn 16.320 2 Contabilistas auxiliares clas Se "I" 21.840 - Contabilista auxiliar el. mj» 11.760 2 Contabilistas auxiliares clas- 21.120 2 Auxiliares de Escritorio clas se "C 2 Auxiliares de Escritorio clas se "gr 1 Almoxarife classe "g" 1 Ajugante de Almoxarife pa - digo Di .... 1 Mecanico eletricista padrao H 2 Mecanicos padrao "C" 1 Encarfegado do Abastecimento padrao "G" 1 Fiscal padrgo "E" 1 Fiscal padrao MD" 1 Continuo classe "C" 1 Continuo classe ạB" - Funçoes Gratificadas: 1 Chefe de Divisgo Tecnica 1 Chefe de Divisão Administrati- 1 Chefe de Secçgo de Expediente 1 Chefe de Secçao de Contabil1- dado 04 - Auxílio para diferença de cai- 1.200 • • 05 - Diferença de vencimentos 2.970 379.770 Variavel; 8631 13 - Salarios de extranumerários: 131 - Contratados: 1 Quimico 25.20ęłŘŚ 1 Topografo 19.20ął i Fiscal de instalações domici- 3•600 liares 1 Recebedor de Taxas 8•400 132 - Mensalistas: 60500 1 Mecanografo ref. VIII 1 Datilografo ref. V •160 3 Praticantes de Escritorio 23.400 1 Motorista ref. IX 10.200
+1 Administrador padrão «y» 36.000 1 Tesoureiro padrao "G" 18.720 1 Ajudante de tesoureiro padrao tEạ 13•920 1 Escriturário cias: 16.32šŚ 1 Contabilista classe MI" 23.520 1 Contabilista auxiliar cl. "pn 16.320 2 Contabilistas auxiliares clas Se "I" 21.840 - Contabilista auxiliar el. mj» 11.760 2 Contabilistas auxiliares clas- 21.120 2 Auxiliares de Escritorio clas se "C 2 Auxiliares de Escritorio clas se "gr 1 Almoxarife classe "g" 1 Ajugante de Almoxarife pa - digo Di .... 1 Mecanico eletricista padrao H 2 Mecanicos padrao "C" 1 Encarfegado do Abastecimento padrao "G" 1 Fiscal padrgo "E" 1 Fiscal padrao MD" 1 Continuo classe "C" 1 Continuo classe ạB" - Funçoes Gratificadas: 1 Chefe de Divisgo Tecnica 1 Chefe de Divisão Administrati- 1 Chefe de Secçgo de Expediente 1 Chefe de Secçao de Contabil1- dado 04 - Auxílio para diferença de cai- 1.200 • • 05 - Diferença de vencimentos 2.970 379.770 Variavel; 8631 13 - Salarios de extranumerários: 131 - Contratados: 1 Quimico 25.20ęłŘŚ 1 Topografo 19.20ął i Fiscal de instalações domici- 3•600 liares 1 Recebedor de Taxas 8•400 132 - Mensalistas: 60500 1 Mecanografo ref. VIII 1 Datilografo ref. V •160 3 Praticantes de Escritorio 23.400 1 Motorista ref. IX 10.200
 
 - Diaristas: 1 Anotador 9.490 4 Aparelhadores 29.20îłŚ 1 Aparelhador 12.25zął 10.896 1 Aparelhador 1 Aparelhador ajudante . 6.570 1 Apontador 9.490 1 Artifice 9.072
 
@@ -789,7 +789,7 @@ Trabalhador 7•300 Trabalhadores 13.140 Trabalhador
 
 ESPECIFICAÇÃO DA DESPESA
 
-8632 2 - Matorial Permanente 22 - Livros • revistas para biblio- tecas .............. 10200 > - Maquinismos • equipamentos 20.000 6 - Material para obras • instala. Cos..... 30.000ł 27 - Materiai para abastecimento d: agua e esgotos 200.000 251.200 8633 3-Material de Consuno 30 - Artigos de expediente e escola. 10.000 31 - Combustível, lubrificantes e material para veiculos e mo- toros .... 70.00îłŚ 32 - Drogas e produtos quimicos, far maceuticos, para cirurgia • on Termagen 200.000 . .. ..... 35 - Livros • Impressos pela Impren sa Oficial ........ 20.000 36 - Material de consumo para servi ços de campo .. 6.000 ...... 37 - Matérias primas e material de transformaçao para oficinas 24.000ął 39 - Vestuarios, fardamentos e teci dos em geral ... 8.000 338.000 8634 4 - Despesas Divorgas 40 - Água, asseio • artigos para 11m
+8632 2 - Matorial Permanente 22 - Livros • revistas para bibliotecas .............. 10200 > - Maquinismos • equipamentos 20.000 6 - Material para obras • instala. Cos..... 30.000ł 27 - Materiai para abastecimento d: agua e esgotos 200.000 251.200 8633 3-Material de Consuno 30 - Artigos de expediente e escola. 10.000 31 - Combustível, lubrificantes e material para veiculos e mo- toros .... 70.00îłŚ 32 - Drogas e produtos quimicos, far maceuticos, para cirurgia • on Termagen 200.000 . .. ..... 35 - Livros • Impressos pela Impren sa Oficial ........ 20.000 36 - Material de consumo para servi ços de campo .. 6.000 ...... 37 - Matérias primas e material de transformaçao para oficinas 24.000ął 39 - Vestuarios, fardamentos e teci dos em geral ... 8.000 338.000 8634 4 - Despesas Divorgas 40 - Água, asseio • artigos para 11m
 
 a) Lax Taxas de Saneamento 1.400
 
@@ -805,7 +805,7 @@ ESPECIFICAÇÃO DA DESPESA
 
 05 - Diferença de vencimentos • 1.800 225.360 Variável; 8631 13 - Salarios de extranumerários: 131 - Contratados: 1 Quígico 25:200 1 Topografo 15+600 1 Maquinista 12.00ął 1 Estacionario 9.240 - Mensalistas:
 
-14•400 1 Contabilista ref. XIV, 1 Praticante de Escritorio ref.III 7.200 2 Praticantes de Escrit. ref. II 13.200 1 Apropriador ref. III 7.200 1 Mecanografo ref. VIII' 9.600 1 Desenhista ref. IV 7.800 1 Feitor ref. X 10.800 133 - Diaristas: 1 Administrador 10.950 1 Aparelhador 8.760 2 Aparelhadores 16.06îłŚ 2 Artifices 20.44ął 1 Artifice 8.030 1 Auxiliar \*•49 1 Chefe de turma 3• 760 10 Chafarizeiros 65•700 1 Encanador 8.030 1 Fiscal 8.030 1 Guarda Chefe 8.030 1 Guarda 7÷300 2 Guardas 13.140 2 Medidores 14.600 2 Operadores 16.060 1•301 1 Operador 1 Pedreiro 8.0x 24.090 3 Trabalhadores 7.300 1 Trabalhador 14 Trabalhadore 91.900 1 Trabalhador 5.840 1 Vigia • 1• 500 12 Vigias . 18.84C 2 Zeladores 18.980 8.030 1 Zelador 14 - Pessoal para obras 400.000 16 - Grat1floegen 6.000 ordinarios 18 - Diárias e ajuda de custo 6.000 1.025.310ł 8632 2 - Material Permanente 22 - Livros • revistas para biblio- tecas
+14•400 1 Contabilista ref. XIV, 1 Praticante de Escritorio ref.III 7.200 2 Praticantes de Escrit. ref. II 13.200 1 Apropriador ref. III 7.200 1 Mecanografo ref. VIII' 9.600 1 Desenhista ref. IV 7.800 1 Feitor ref. X 10.800 133 - Diaristas: 1 Administrador 10.950 1 Aparelhador 8.760 2 Aparelhadores 16.06îłŚ 2 Artifices 20.44ął 1 Artifice 8.030 1 Auxiliar \*•49 1 Chefe de turma 3• 760 10 Chafarizeiros 65•700 1 Encanador 8.030 1 Fiscal 8.030 1 Guarda Chefe 8.030 1 Guarda 7÷300 2 Guardas 13.140 2 Medidores 14.600 2 Operadores 16.060 1•301 1 Operador 1 Pedreiro 8.0x 24.090 3 Trabalhadores 7.300 1 Trabalhador 14 Trabalhadore 91.900 1 Trabalhador 5.840 1 Vigia • 1• 500 12 Vigias . 18.84C 2 Zeladores 18.980 8.030 1 Zelador 14 - Pessoal para obras 400.000 16 - Grat1floegen 6.000 ordinarios 18 - Diárias e ajuda de custo 6.000 1.025.310ł 8632 2 - Material Permanente 22 - Livros • revistas para bibliotecas
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -813,7 +813,7 @@ ESPECIFICAÇÃO DA DESPESA
 
 ESFECIFICAÇÃO DA DESPESA
 
-Gerai agua • esgôtos . 40.00ął 50.000 8633 3 - Material de Consuno 30 - Artigos de expediente • escola- 31 - combustfrei, cais o mor 1.000 ... terial para' 3 - brocatice para eirute e ar 3.000 fermagem ... 25.00oł 35 - Livros • Impressos pela Impren- sa Oficial .. 31.000 2.000 8634 4 - Despesas Divoraas 40 - Água, asseio e artigos para 111
+Gerai agua • esgôtos . 40.00ął 50.000 8633 3 - Material de Consuno 30 - Artigos de expediente • escola- 31 - combustfrei, cais o mor 1.000 ... terial para' 3 - brocatice para eirute e ar 3.000 fermagem ... 25.00oł 35 - Livros • Impressos pela Imprensa Oficial .. 31.000 2.000 8634 4 - Despesas Divoraas 40 - Água, asseio e artigos para 111
 
 peza 24.000 41 - Alugueis de Casa 45 - Correspondência • telefono:
 
@@ -823,7 +823,7 @@ peza 24.000 41 - Alugueis de Casa 45 - Correspondência • telefono:
 
 01 - Vencimentos:. 1 Diretor padrao "o" 42ỗ¿Ạ¿00 1 Diretor Tocnico padrão "j" 23.520ął 1 Oficial Administrativo el, "j» 23•520 1 Oficial,Administrativo cl. "I» 21.120 Escritumario classe "G" 18.720 Auxiliares de Escritório cl.ipi 17.040 Auxiliares de Escrit, classe "C" 63.500 28.08îźš 21.120 16.320ł 27.840 16.320 ....д.. Ajudante de Tesoureiro padrao 15•920 ugn
 
-Alpoxarife classe 15:920 1 Mecanico padrão "H" 21.120 1 Encarregado de Instalações pa- drão " ..... 21.120 2 Fiscais padrao "DM 220520 28.080 3 Continuos classe \*B" Funçoes 02 - 1 Chefé da Divisao Tecnica e Ofi- cinas 1.200 1 Chefe da Divigão Administrativa 5.600 2.400 1 Chefe da Secçao de Contabilidade 1 Chefe da Secção de C. • Ligaçao 2.400 1 Chefe da Turma de Atendentes ... 1.800 04 - Auxílios para diferença de caixa 1.200
+Alpoxarife classe 15:920 1 Mecanico padrão "H" 21.120 1 Encarregado de Instalações padrão " ..... 21.120 2 Fiscais padrao "DM 220520 28.080 3 Continuos classe \*B" Funçoes 02 - 1 Chefé da Divisao Tecnica e Oficinas 1.200 1 Chefe da Divigão Administrativa 5.600 2.400 1 Chefe da Secçao de Contabilidade 1 Chefe da Secção de C. • Ligaçao 2.400 1 Chefe da Turma de Atendentes ... 1.800 04 - Auxílios para diferença de caixa 1.200
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -841,9 +841,9 @@ ESPECIFICAÇÃO DA DESFESA
 
 4 Cabos de Caldeiras 37.440 2 Cabos de Campo 10.560 1 Cabo de Turma 8.640 2 Carpinteiros 1 Costureira 15 Condutores 109.440 187.560 23 Eletricistas 9.360 Enrolador Encarregado de Campo 9• 360 Encarregado de Ferram 8.64C 3 Ferreiros 25.040 1 Fruticultor 6.48C 18 Foguistas 154.080 18 Fiscais de Bondes 140•520 1 Fiscal de Campo 9•360 2 Inspetores do Trafego de Bonde 20.808 2 Lenheiros 12.960 2 Limpadores de Cinzas 12.96ąłś 13 Moforneiros 2•040 1 Mecanico 3.640 3 Maquinistas 29•376 5 Motoristas 41.040 1 Mestre Modelador 10,80ął 43.20ął 5 Operadores 20 Operarios 129.600 2 Pedreiros 18,000 Pintores 15,120 Soldadores 20.88ął
 
-Serralheiros 61.920 Serventes 61.20łął Torneiros 27.288 Verificadores do Consumo 22.32ął 8 Vigias . 52.56ą Para pagamento de serviço extra ordinarios do pessoal diarists 100.000 16 - Grasoal para obras . 700.000 - GratifIcação por serviços extr ordinarios 40.00ął 18 - Diarias • ajuda de custo 3.370.617 3.000 8632 2 - Material Permanente ‚de escritório, móveis 24 - Máquinas • utensílios em geral 10.000 26 - Material para obras • instala- coes ... 200.000 20 - Matgrial de transmissao e traçac •letrica . 200.000 410.000 8633 3 - Material de Consumo 30 - Artigos de expediente • escola- TOS .. 17.00ął 31 - Combustível, lubrificantes e ma terial para voiculos • motores 3.000.000
+Serralheiros 61.920 Serventes 61.20łął Torneiros 27.288 Verificadores do Consumo 22.32ął 8 Vigias . 52.56ą Para pagamento de serviço extra ordinarios do pessoal diarists 100.000 16 - Grasoal para obras . 700.000 - GratifIcação por serviços extr ordinarios 40.00ął 18 - Diarias • ajuda de custo 3.370.617 3.000 8632 2 - Material Permanente ‚de escritório, móveis 24 - Máquinas • utensílios em geral 10.000 26 - Material para obras • instalacoes ... 200.000 20 - Matgrial de transmissao e traçac •letrica . 200.000 410.000 8633 3 - Material de Consumo 30 - Artigos de expediente • escola- TOS .. 17.00ął 31 - Combustível, lubrificantes e ma terial para voiculos • motores 3.000.000
 
-x - Drogas • produtos quimicos, lai maceuticos para cirurgia e en- 5.000 lermagem . • 35 - Livros e Impressos pela Impren- sa Oficial ... 30.00ął 39 - Vestuários, fardamentos • tec1- dos em geral 70.00oł 3.122.000ł
+x - Drogas • produtos quimicos, lai maceuticos para cirurgia e en- 5.000 lermagem . • 35 - Livros e Impressos pela Imprensa Oficial ... 30.00ął 39 - Vestuários, fardamentos • tec1- dos em geral 70.00oł 3.122.000ł
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -885,7 +885,7 @@ I - Chefe da Secção Administrati-
 
 I - Chefe do Serviço de Comunica-
 
-I - porteiro : 05 - Diferença de vencimentos: 345.576 Variável: 8091 IO - Salário-Familia: Para pagamento do salário fa- milia aos servidores publicos do Estado. • • • • • • • • 6.600.000 13 - Salários de extranumerários: 131 - Contratados:
+I - porteiro : 05 - Diferença de vencimentos: 345.576 Variável: 8091 IO - Salário-Familia: Para pagamento do salário familia aos servidores publicos do Estado. • • • • • • • • 6.600.000 13 - Salários de extranumerários: 131 - Contratados:
 
 I - Chefe do Serviço de Mecanogra fia 21.60ął • Bul. 132 - Mensalistas:
 
@@ -919,7 +919,7 @@ b) Artigos de Limpesa 43 - Consertos e conservação. 10.000 45. - Correspondenc
 
 a) Aluguel do équipamento HOL 124.560 LERITH . • ... ...
 
-b) Cota dos Municipios previs 8964 da Consti - ta no art. co, tuição Federal. • 1.000.000 ... 51 - Inatividades e disponibilida- de s: 4.850.000
+b) Cota dos Municipios previs 8964 da Consti - ta no art. co, tuição Federal. • 1.000.000 ... 51 - Inatividades e disponibilidade s: 4.850.000
 
 a) Inativos 8924 50.00ął
 
@@ -939,7 +939,7 @@ II- Exercícios Findos • • 8784 Para pagamento de dívidas de exer 300.000 c
 
 OI - Vencimentos:
 
-I - Assistente Técnico 42.000 ] = Auxitar de escritorio elai se "p........... 51.36ąłś 9.360 8072 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio 2,000 teza........... 3. MATERIAL DE CONSUMO 8073 30 - Artigos de expediente e esco- lares • • 1.000 35 - Bivros e Impressos pelẺ i. o- 2.000 ficial. • 1.000 55.36ąłś Soma • 63. DEPARTAMENTO DA FAZENDA I. Pessoal
+I - Assistente Técnico 42.000 ] = Auxitar de escritorio elai se "p........... 51.36ąłś 9.360 8072 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio 2,000 teza........... 3. MATERIAL DE CONSUMO 8073 30 - Artigos de expediente e escolares • • 1.000 35 - Bivros e Impressos pelẺ i. o- 2.000 ficial. • 1.000 55.36ąłś Soma • 63. DEPARTAMENTO DA FAZENDA I. Pessoal
 
 8100 OI - Vencimentos: 42.00ął
 
@@ -971,23 +971,23 @@ I - Arquivista ref. \* • • 10.800 8.160 1 - Arquivista ref. V. • 1•000
 
 I - Datilggrafo ref. IV •
 
-I - Datilografo ref. II • 6.600 16 - Gratificação por serviços ex- traordinarios .. 20.000 ..... 8121 18 - Diarias e ajuda de custo: Para o serviço de Fiscalização 168.240 80.000 8102 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio 2.000 tecas • • • . • • • • ... 8103 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco- lares • • • 10,000 . ..
+I - Datilografo ref. II • 6.600 16 - Gratificação por serviços extraordinarios .. 20.000 ..... 8121 18 - Diarias e ajuda de custo: Para o serviço de Fiscalização 168.240 80.000 8102 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio 2.000 tecas • • • . • • • • ... 8103 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e escolares • • • 10,000 . ..
 
 ESPECIFICAÇÃO DA DESPESA
 
-35 - Livros e Impressos pela I. Ofi cial • • 25.00ął 35.00o 1.312.832 Soma 631. RECEBEDORIA DE JOÃO PESSOA I. Pessoal 8110
+35 - Livros e Impressos pela I. Oficial • • 25.00ął 35.00o 1.312.832 Soma 631. RECEBEDORIA DE JOÃO PESSOA I. Pessoal 8110
 
 OI - Vencimentos: 1 - Diretor padrão mom 42.00ęłŚ ] - talista dias 23.52ął 23.520ł 2 - Oficiais Administrativos clas 47.040ł 2 - Oficiais Administrativos cles 7 - Of1olais Administrativos clas 47.040 se '¡" . 147.84șîęśŚ
 
 I - Ajudante de Tésoureiro padrão .... 4.96 (213)• 98.560 6 - Agentes Fiscais classe min (2|3) • 74,880 - - Agente Fiscal classe wjw (2|3) 10.88ął 3 - Agentes Fiscais classe En (2|5)•• 27.84ął - Continuo classe "pm : 11.760 2 - Contínuos classe "pm" 18.72ął 02 - Funções Gratificadas:
 
-I - Chefe da S. de Preparo de Ar- recadaçao
+I - Chefe da S. de Preparo de Arrecadaçao
 
 I - Chefe da s: de Controle da Ar recadação
 
-I - Chefe da Secção de Fiscaliza- ção •
+I - Chefe da Secção de Fiscalização •
 
-I - Chefe da Secção Administrati- va • • • 04 - Auxilios para diferença de caixa. • • 1.200 05 - Diferença de vencimentos. : 29.975 653.255 Variável: 8111 12 - Percentagens • • • • 180.000 17 - Gratificações diversas de peg soal. ••• ••• A Agent 3.600 183.60łł 8112 2. MATERIAL PERMANENTE de escritório, móveis 24 - Maquinas e utensílios em geral : 7.000 8113 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco-
+I - Chefe da Secção Administrativa • • • 04 - Auxilios para diferença de caixa. • • 1.200 05 - Diferença de vencimentos. : 29.975 653.255 Variável: 8111 12 - Percentagens • • • • 180.000 17 - Gratificações diversas de peg soal. ••• ••• A Agent 3.600 183.60łł 8112 2. MATERIAL PERMANENTE de escritório, móveis 24 - Maquinas e utensílios em geral : 7.000 8113 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco-
 
 ESFECIFICAÇÃO DA DESPESA
 
@@ -1011,11 +1011,11 @@ I - Chefe da S. de Preparo da Ar- 2.400 recadaçao. •
 
 I - Chefe da S. de Controle da Ar 3.000 recadaçao.
 
-I - Chefe da Secção de Fiscaliza- ção. . • • 2.400 ...
+I - Chefe da Secção de Fiscalização. . • • 2.400 ...
 
 I - Chefe da Secção Administrati- 2.400 ... Porteiro.
 
-I - 1,200 O4 - Auxilio para difereng 1.200 609.096 xa • • Variavel: 8111 11 - Percentagens. 250.000 16 - Gratificação por serviços ex- traordinarios • • • • • • 2.000 17 - Gratificações diversas de pes
+I - 1,200 O4 - Auxilio para difereng 1.200 609.096 xa • • Variavel: 8111 11 - Percentagens. 250.000 16 - Gratificação por serviços extraordinarios • • • • • • 2.000 17 - Gratificações diversas de pes
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -1053,7 +1053,7 @@ I - Chefe da Secção Financeira 2.00
 
 I - Chefe da Secção Patrimonial 5.00 1 - Chefe da Secção de Tomada de Contas • • • • • • • 3.000 .... 05 - Diferença de Vencimentos .
 
-385.50ął Variavel: 8071 13 - Salários de extranumerários: 132 - Mensalistas: ] - Metanograro ter. V..:: • 14.400 8.160 16 - Gratificação por serviços ex- 65.000 87.560 traordinarios. • . . ... 8072 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio tecas • • 3.000 21 - Mantene 10 em toro, móvele 8.000 11.000 8073 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e esco- lares • • 6.000 35 - Livros e Impressos pela i. of1 cial •• • •••• 18.000 12.000 4. DESPESAS DIVERSAS 8074 43 - Consertos e conservação • 6.000 47 - Despesas miudas • • › - Publicações, recortes e enca- dernaçoes • • • • 3.000 12.00ął Soma do Capítulo 64. • 487.060 65. PROCURADORIA FISCAL I. Pessoal 8130
+385.50ął Variavel: 8071 13 - Salários de extranumerários: 132 - Mensalistas: ] - Metanograro ter. V..:: • 14.400 8.160 16 - Gratificação por serviços ex- 65.000 87.560 traordinarios. • . . ... 8072 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio tecas • • 3.000 21 - Mantene 10 em toro, móvele 8.000 11.000 8073 3. MATERIAL DE CONSUMO 30 - Artigos de expediente e escolares • • 6.000 35 - Livros e Impressos pela i. of1 cial •• • •••• 18.000 12.000 4. DESPESAS DIVERSAS 8074 43 - Consertos e conservação • 6.000 47 - Despesas miudas • • › - Publicações, recortes e enca- dernaçoes • • • • 3.000 12.00ął Soma do Capítulo 64. • 487.060 65. PROCURADORIA FISCAL I. Pessoal 8130
 
 OI - Vencimentos:
 
@@ -1061,7 +1061,7 @@ I - Procurador padrão "pn 48.000
 
 I - Escriturário classe "c" : 18.72฿
 
-I - Escriturario classe #F 16.32łął 83.040 8132 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio- 2.500 7.000 9.500 8133 3. MATI 30 - Artigos de expediente e esco- lares • • 1.500 35 - Livros e Impressos pal I. 'ofi cial 2.200 3.700 ...... 8134 4. DESPESAS DIVERSAS
+I - Escriturario classe #F 16.32łął 83.040 8132 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio- 2.500 7.000 9.500 8133 3. MATI 30 - Artigos de expediente e escolares • • 1.500 35 - Livros e Impressos pal I. 'oficial 2.200 3.700 ...... 8134 4. DESPESAS DIVERSAS
 
 ESFECIFICAÇÃO DA DESPESA
 
@@ -1105,7 +1105,7 @@ OI - Vencimentos: 15.000
 
 I - Procurador Geral do Estado 60.000
 
-I - Sub-Procurador • • • arca de 38 5 - Promotora do Entrancia • • : 180.000 .... 19 - Promotores de Comarca de 2a Entrância . • .. 598.500 20 - Ajudantes de Promotor de Co- marca de 1ª Entrância. . 163.200 1.073.700
+I - Sub-Procurador • • • arca de 38 5 - Promotora do Entrancia • • : 180.000 .... 19 - Promotores de Comarca de 2a Entrância . • .. 598.500 20 - Ajudantes de Promotor de Comarca de 1ª Entrância. . 163.200 1.073.700
 
 ESPECIFICAÇÃO DA DESPESA
 
@@ -1123,7 +1123,7 @@ I - Oficial Administrativo 21.120 18.720
 
 I - Escriturario . 16.32îłŘŚ₴
 
-I - Escriturario • • 69.600 5 - Escriturarios. 27.84ął 2 - Oficiais de Justiça. 27.84ął 2 - Continuos. • 2 - Continuos. . 367.68ęŚŘ 23.520 Variável: 8011 16 - Gratificações por serviços ex- traordinarios ::: 1•000 0.000 19 - Substituições • • 11.000 8012 2. MATERIAL PERMANENTE 22 - Livros e revistas para biblio- tecas:
+I - Escriturario • • 69.600 5 - Escriturarios. 27.84ął 2 - Oficiais de Justiça. 27.84ął 2 - Continuos. • 2 - Continuos. . 367.68ęŚŘ 23.520 Variável: 8011 16 - Gratificações por serviços extraordinarios ::: 1•000 0.000 19 - Substituições • • 11.000 8012 2. MATERIAL PERMANENTE 22 - Livros e revistas para bibliotecas:
 
 a) Revista Forense 21.000
 
@@ -1131,7 +1131,7 @@ b) Outras revistas é iivros. 6.000 -4 - Maquinas de escritorio, moveis • uten
 
 a) Taxas de Saneamento..
 
-b) Artigos de Liam 4.600 5.000 43 - Consertos e conservaçao • • 2•000 45 - Correspondencia e telefones 47 - Despesas miudas • • • 6.000 - Iluminação e força motři¿ 1.500 55 - Publicaçoes, recortes e enca- dernações: Para edição da Revista do Fôro 152.500 130.000 Soma do Capítulo 74 609.18ął
+b) Artigos de Liam 4.600 5.000 43 - Consertos e conservaçao • • 2•000 45 - Correspondencia e telefones 47 - Despesas miudas • • • 6.000 - Iluminação e força motři¿ 1.500 55 - Publicaçoes, recortes e encadernações: Para edição da Revista do Fôro 152.500 130.000 Soma do Capítulo 74 609.18ął
 
 ESFECIFICAÇÃO DA DESPESA
 
@@ -1181,4 +1181,4 @@ cidos em geral. • • 4. DESPESAS DIVERSAS 8014 40 - Água, asseio e artigos p
 
 ESFECIFICAÇÃO DA DESFESA
 
-Gera! TOTAL GERAL 1 - PODER LEGISLATIVO • • 3.945.400 2 - GOVERNO DO ESTADO • 3.685.062 3 - SECRETARIA DO INTERIOR E SE- GURANÇA PÚBLICA. . • 29.198.657 4 - SECRETARIA DE EDUCAÇÃO E SAO DE • • • 45.021-972 .... 5 - SECRETARIA DA AGRICULTURA VIA ÇÃO E OBRAS PÚBLICAS. . 35.300.864 6 - SECRETARIA DAS FINANÇAS . 28.255.465 7 - PODER JUDICIÁRIO. • • 5.876.100 SUMA • • • 151.283.520 .... TOTAL GERAL..•. 151.283.520
+Gera! TOTAL GERAL 1 - PODER LEGISLATIVO • • 3.945.400 2 - GOVERNO DO ESTADO • 3.685.062 3 - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA. . • 29.198.657 4 - SECRETARIA DE EDUCAÇÃO E SAO DE • • • 45.021-972 .... 5 - SECRETARIA DA AGRICULTURA VIA ÇÃO E OBRAS PÚBLICAS. . 35.300.864 6 - SECRETARIA DAS FINANÇAS . 28.255.465 7 - PODER JUDICIÁRIO. • • 5.876.100 SUMA • • • 151.283.520 .... TOTAL GERAL..•. 151.283.520

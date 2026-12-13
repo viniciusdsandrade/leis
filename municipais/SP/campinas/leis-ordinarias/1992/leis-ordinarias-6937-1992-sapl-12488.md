@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12488"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12488/12488_texto_integral.pdf"
 sha256_fonte: "c829985f73ff511cacbf4b683568ee299411b532c3f92a4d9155d3ad6e420d47"
-sha256_texto: "27c69d5a0e8eae34054e2721b9ad0de2c2c309f8d5b9b4f988b8f10f9214f60b"
+sha256_texto: "76dad02ee97162e05ecdf057bd5e275a96a17ae950c4c11a8fb5f0fdf20bfd92"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ ACRESCENTA DISPOSITIVO À LEI Nº 6.652, DE 08 DE OUTUBRO DE 1991, ALTERADA PELA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam acrescidos ao parágrafo único, do artigo 2º, da Lei nº 6.652, de 08 de outubro de 1991, o inciso VIII com a seguinte redação:
+**Artigo 1º** - Ficam acrescidos ao parágrafo único, do artigo 2º, da Lei nº 6.652, de 08 de outubro de 1991, o inciso VIII com a seguinte redação:
 
-“Artigo 2º ­ .................................................................................................................
+“Artigo 2º - .................................................................................................................
 
-**Parágrafo único** ­ .....................................................................................................
+**Parágrafo único** - .....................................................................................................
 
-V ­ .............................................................................................................................. VI ­ ............................................................................................................................. VII ­ ............................................................................................................................
+V - .............................................................................................................................. VI - ............................................................................................................................. VII - ............................................................................................................................
 
 VII – Educação.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Abril de 1992.
 

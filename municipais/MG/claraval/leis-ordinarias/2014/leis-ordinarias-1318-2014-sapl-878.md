@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/878"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/209/text"
 sha256_fonte: "293bb1d345c0226febe262adc460204f75a665cad4690472d02ee0edf5fa5a6d"
-sha256_texto: "f3ea70e889b17f6f65687a816cfcc68edb6f848ba42c7485f8b4a4fa89a5ac66"
+sha256_texto: "257b13b4903c46117d048631a3077e0406f2aeb2a80f30f95905d540b604c51c"
 capturado_em_fonte: "2026-10-27T22:50:58.179454-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -306,7 +306,7 @@ orientar os membros dos órgãos de Segurança Pública e os funcionários públ
 
 XV –
 
-orientar o Conselho Municipal de Educação para que o mesmo estimule a apresentação de programas de capacitação e qualificação em serviços turísticos para os que trabalham com hospitalidade e disponibilize a educação para o turismo, cultura e meio- ambiente nas escolas do Município;
+orientar o Conselho Municipal de Educação para que o mesmo estimule a apresentação de programas de capacitação e qualificação em serviços turísticos para os que trabalham com hospitalidade e disponibilize a educação para o turismo, cultura e meio-ambiente nas escolas do Município;
 
 
 XVI –

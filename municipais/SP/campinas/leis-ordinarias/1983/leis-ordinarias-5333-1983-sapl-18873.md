@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18873"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1983/18873/18873_texto_integral.pdf"
 sha256_fonte: "ee22e2dd1c85af8b680978748d6f15e091c425a2cce0bbfe9db5660b1437bcda"
-sha256_texto: "a0d68243d48ecfca025bed21b80f7ce20a1629c9a1fe633cd0d70b697b265b03"
+sha256_texto: "be84715627e51d4e0b132483ba1192b0d598464e071d9b544cd82ca4110ad44a"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ DISPÕE SOBRE A LIMPEZA E CONSERVAÇÃO DE TERRENOS, CONSTRUÇÃO DE MUROS E PAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - Ficam os proprietários e possuidores, a justo título, de terrenos localizados na área compreendida pelo perímetro urbano obrigados a mantê- los:
+**Artigo 1º** - Ficam os proprietários e possuidores, a justo título, de terrenos localizados na área compreendida pelo perímetro urbano obrigados a mantê-los:
 
 a) - limpos, livres de lixo, detritos, entulhos ou qualquer material nocivo à vizinhança e a coletividade;
 
@@ -63,7 +63,7 @@ c) - multa de até 2 (dois) valores de referência, para a falta de conservaçã
 
 d) - multa de até 6 (seis) valores de referência, para a obstrução do passeio.
 
-**§ 1º** - Para efeito da presente lei, considera-se como inexistente o muro ou passeio quando mais de 1/5 (um quinto) de suas respectivas áreas apresentar- se em precárias condições, em ruínas ou mau estado de conservação.
+**§ 1º** - Para efeito da presente lei, considera-se como inexistente o muro ou passeio quando mais de 1/5 (um quinto) de suas respectivas áreas apresentar-se em precárias condições, em ruínas ou mau estado de conservação.
 
 **§ 2º** - Pagando ou não a multa sem sanar a infração cometida, o infrator será considerado reincidente, sujeitando-se a multa, em dobro do valor da primeira.
 

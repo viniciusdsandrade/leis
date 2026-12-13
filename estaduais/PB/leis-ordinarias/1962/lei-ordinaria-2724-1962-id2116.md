@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta
 
 Lei n° 2.246, de 3 de maio de 1960, à Charanga Nossa Senhora da Conceição da cidade de C baceiras.
 
-**Art. 22** - Fica o Govêrno do Estado, igualmente, autorizado a abrir o crédito especial necessário para a exe- cução da presente Lei.
+**Art. 22** - Fica o Govêrno do Estado, igualmente, autorizado a abrir o crédito especial necessário para a execução da presente Lei.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Jo- ão Pessoa, 2 de Janeiro de 1962; 73º da Proclamaçao da República. sope
+**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 2 de Janeiro de 1962; 73º da Proclamaçao da República. sope
 
 CADO NO P.O. E21A 3/|° '62

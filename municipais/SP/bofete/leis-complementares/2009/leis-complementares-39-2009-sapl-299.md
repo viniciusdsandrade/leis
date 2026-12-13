@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bofete.sp.leg.br/norma/299"
 fonte_texto: "https://sapl.bofete.sp.leg.br/ta/216/text"
 sha256_fonte: "3a9d8a815daeff7208f5d3827f0a534b90bb87424318c1470258de551f1ddd9b"
-sha256_texto: "21a6ade98d14c8ed8f84fb9c162e13d73e85eceea3d7bcd895b7999639dab281"
+sha256_texto: "328a4efa2f9d854945e23a973eefec0e83852da5de988fab6a90bfbe895f7ff5"
 capturado_em_fonte: "2026-10-27T19:18:29.210184-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,17 +34,17 @@ Fica instituído o Programa de Recuperação Fiscal no Município de Bofete - RE
 
 § 1º
 
-O contribuinte com débito anteriormente parcelado poderá aderir ao presente Programa, deduzindo­se os valores já pagos até a data de adesão ao REFIS, corrigindo-­se o valor do débito até a data do parcelamento.
+O contribuinte com débito anteriormente parcelado poderá aderir ao presente Programa, deduzindo-se os valores já pagos até a data de adesão ao REFIS, corrigindo-se o valor do débito até a data do parcelamento.
 
 
 § 2º
 
-Os benefícios previstos na presente lei estendem­se aos contribuintes pessoas físicas e jurídicas em débito com a Fazenda Pública Municipal.
+Os benefícios previstos na presente lei estendem-se aos contribuintes pessoas físicas e jurídicas em débito com a Fazenda Pública Municipal.
 
 
 Art. 2º.
 
-Os débitos em geral, após corrigidos monetariamente, poderão ser parcelados em até 60 (sessenta) meses, sendo que os valores correspondentes a juros e multa de mora terão desconto, observando-­se:
+Os débitos em geral, após corrigidos monetariamente, poderão ser parcelados em até 60 (sessenta) meses, sendo que os valores correspondentes a juros e multa de mora terão desconto, observando-se:
 
 
 I –
@@ -99,7 +99,7 @@ As custas processuais devidas ao Estado deverão ser pagas á vista.
 
 § 2º
 
-Tratando-­se de débitos já ajuizados, o deferimento do requerimento de adesão ao presente Programa, deverá ser informado ao Juízo competente, valendo como confissão de dívida, devendo neste caso ser suspenso o processo até final e integral quitação da dívida.
+Tratando-se de débitos já ajuizados, o deferimento do requerimento de adesão ao presente Programa, deverá ser informado ao Juízo competente, valendo como confissão de dívida, devendo neste caso ser suspenso o processo até final e integral quitação da dívida.
 
 
 Art. 4º.

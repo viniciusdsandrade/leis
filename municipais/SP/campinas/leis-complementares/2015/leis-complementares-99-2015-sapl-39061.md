@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/39061"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39061/39061_texto_integral.pdf"
 sha256_fonte: "5e1ee5224865028ae0edf1d8265ed1f89c13c92080e31e0351d110285baa15c8"
-sha256_texto: "1506dc0ddfd663e4fbf7d3f80de8a9ed376a34a303ce2da8700850e960d17eec"
+sha256_texto: "4886876f14f42bda93d2c749bd6e9cbf9820228fdea8ad3b260220fcb79ba81f"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,7 +39,7 @@ b) AVCB - Auto de Vistoria do Corpo de Bombeiros dentro do seu prazo de validade
 
 **§5º** - Poderá ser concedido Alvará de Uso para atividade inicialmente não prevista para o zoneamento onde a mesma estiver localizada, desde que tal atividade, devidamente comprovada por autoridade competente, seja de interesse público e social, devendo, se for o caso, ser firmado Termo de Ajuste e Compromisso antes da concessão do alvará citado. (NR)” “Art. 5º - .......................................................................................................
 
-b) - O imóvel possua ou não Certificado de Conclusão de Obras (antigo habite- se) regularmente expedido conforme contido nesta lei, sendo, em especial nos casos que tratam o artigo 2º da mesma. (NR)”
+b) - O imóvel possua ou não Certificado de Conclusão de Obras (antigo habite-se) regularmente expedido conforme contido nesta lei, sendo, em especial nos casos que tratam o artigo 2º da mesma. (NR)”
 
 **Art. 2º** - O Poder Executivo regulamentará esta lei complementar, no que couber, no prazo máximo de 60 (sessenta) dias, contados da data de sua publicação.
 

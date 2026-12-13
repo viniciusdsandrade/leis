@@ -34,7 +34,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, faço saber que, nos termos do artigo 26, § 3�
 
 **Art. 3º** - O artigo 2º, da Lei nº 4.679, de 21 de agosto de 1986 , passa a ter a seguinte redação, abolido o seu parágrafo único.
 
-"Art. 2º - A contribuição referida no artigo anterior cor-responderá ao valor mensal equivalente a 1.175 (hum mil cento e setenta e cinco) Obrigações do Tesouro Nacional (OTN's )."
+"Art. 2º - A contribuição referida no artigo anterior corresponderá ao valor mensal equivalente a 1.175 (hum mil cento e setenta e cinco) Obrigações do Tesouro Nacional (OTN's )."
 
 **Art. 4º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 

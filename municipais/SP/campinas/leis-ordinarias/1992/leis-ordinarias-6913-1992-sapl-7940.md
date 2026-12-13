@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7940"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/7940/7940_texto_integral.pdf"
 sha256_fonte: "effbe2317de962bc0293807eb0a87f877c3ee52b8093e5e8f13b17102e6969cc"
-sha256_texto: "0557ee18f8c0dd7a9d23b04e6f3c71a92c08c6a6517976f1190775ed91e68ccd"
+sha256_texto: "776dffd3cc3f7dc37d01cfc4bb83c9164f90de5bec28ae9715d76d39f0588efd"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,11 +25,11 @@ AUTORIZA EMPRESAS A PATROCINAREM PLACAS DE DENOMINAÇÃO DE VIAS E PRAÇAS NO MU
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam as empresas, com sede ou não no Município, autorizadas a patrocinar placas de denominação de ruas e praças municipais.
+**Artigo 1º** - Ficam as empresas, com sede ou não no Município, autorizadas a patrocinar placas de denominação de ruas e praças municipais.
 
 **Parágrafo único** – a compensação por arcar com os custos da placa, será a autorização para a empresa utilizar um espaço de 45 cm (quarenta e cinco centímetros) de comprimento por 10 cm (dez centímetros) de altura, abaixo do nome da rua, para colocação de sua mensagem publicitária.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogando­se as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Janeiro de 1.992.
 

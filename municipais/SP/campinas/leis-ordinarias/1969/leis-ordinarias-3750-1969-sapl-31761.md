@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 24323 - PLO 11
 fonte: "https://sapl.campinas.sp.leg.br/norma/31761"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1969/31761/31761_texto_integral.pdf"
 sha256_fonte: "bebce03fb6a6ab2ec329f4a82ee8191038727de3bf44efba49b2f94b9b058a2c"
-sha256_texto: "7bd447b3c97d08bce25049e01f5ef75f3312fe37b1fab33dbc98ad21784d05d7"
+sha256_texto: "c3b6d4df56500211fccd7d11099e09e09431e3e96fd442ab111354b902af25ba"
 baixado_em: "2026-11-01"
 ---
 
@@ -49,7 +49,7 @@ I – Com exceção dos cargos em comissão, o provimento dos cargos isolados e 
 
 II – A competência do Presidente do Tribunal, quanto a nomeação, prevista no item III, do artigo 44 da Lei Municipal 3.719, de 16 de dezembro de 1968, relativamente ao provimento dos cargos em comissão, constantes das tabelas anexas, só será exercida, por fora do que dispõe o artigo 32, nº II da mesma lei, após a aprovação prévia, em votação secreta, do Tribunal, reunido em sessão plenária.
 
-III – Na hipótese de a nomeação em comissão recair em funcionário da Prefeitura ou da Câmara Municipal, fica o Prefeito ou o Presidente, respectivamente, autorizado a colocá- lo à disposição do Tribunal, sem prejuízo de direitos e vantagens de que é titular, permitida a opção pelos vencimentos e vantagens correspondentes ao cargo que vier a exercer no Tribunal, se mais elevados estes.
+III – Na hipótese de a nomeação em comissão recair em funcionário da Prefeitura ou da Câmara Municipal, fica o Prefeito ou o Presidente, respectivamente, autorizado a colocá-lo à disposição do Tribunal, sem prejuízo de direitos e vantagens de que é titular, permitida a opção pelos vencimentos e vantagens correspondentes ao cargo que vier a exercer no Tribunal, se mais elevados estes.
 
 IV – Será exigida, quando for o caso, para os cargos efetivos, em comissão ou ainda na hipótese de comissionamento de funcionário da Prefeitura, ou da Câmara Municipal, a habilitação profissional correspondente.
 

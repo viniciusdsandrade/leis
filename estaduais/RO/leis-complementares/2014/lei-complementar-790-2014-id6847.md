@@ -16,7 +16,7 @@ baixado_em: 2026-10-13
 
 Autor ~~. ----~~~~~~~-- LD\_.~O\_ .....n·.===d:.:e::.--=-=! z:..\_ .\_ .\_.~~~\_.\_ ..... .
 
-Dispõe sobre a criação da Classe Única para a Carreira de Médico, e estabelece os requisi- tos para a ocupação do Cargo de Chefe da
+Dispõe sobre a criação da Classe Única para a Carreira de Médico, e estabelece os requisitos para a ocupação do Cargo de Chefe da
 
 Seção de Assistência à Saúde do Ministério Público do Estado de Rondônia.
 
@@ -32,15 +32,15 @@ I - realizar consultas clínicas aos usuários da Seção de Assistência à Sa�
 
 II - participar das atividades de controle de patologias como hipertensão, diabetes, saúde mental e outros;
 
-III - executar ações de assistência aos Membros, servidores e dependentes cadastra- dos;
+III - executar ações de assistência aos Membros, servidores e dependentes cadastrados;
 
 IV - realizar consultas e procedimentos na Seção de Assistência à Saúde e, quando necessário, fora das dependências do Ministério Público do Estado de Rondônia;
 
 V - aliar a atuação clínica a prática da saúde coletiva;
 
-VI - quando necessário, promover a busca ativa de doenças infectocontagiosas, ado- tando as medidas necessárias de controle;
+VI - quando necessário, promover a busca ativa de doenças infectocontagiosas, adotando as medidas necessárias de controle;
 
-VII - realizar primeiros cuidados nas urgências e emergências clínicas, fazendo a in- dicação para a continuidade da assistência prestada, acionando o serviço destinado pra este fim;
+VII - realizar primeiros cuidados nas urgências e emergências clínicas, fazendo a indicação para a continuidade da assistência prestada, acionando o serviço destinado pra este fim;
 
 VIII - realizar pequenas cirurgias ambulatoriais, desde que as condições permitam;
 
@@ -54,11 +54,11 @@ XI - realizar outras atividades de área médica regulamentadas por ato do Procu
 
 **§ 1°.** Os atuais ocupantes do cargo efetivo de Médico deverão ser enquadrados na nova carreira, sendo reposicionado na referência igualou imediatamente superior ao de seu vencimento anterior.
 
-**§ 2°.** Ajomada de trabalho dos ocupantes dos cargos de provimento efetivo de Médi- co e Cirurgião Dentista poderá, atendidos os critérios de conveniência e oportunidade, ser reduzida de 40 (quarenta) para 20 (vinte) horas semanais, a pedido do servidor e com a consequente redução proporcional da sua remuneração.
+**§ 2°.** Ajomada de trabalho dos ocupantes dos cargos de provimento efetivo de Médico e Cirurgião Dentista poderá, atendidos os critérios de conveniência e oportunidade, ser reduzida de 40 (quarenta) para 20 (vinte) horas semanais, a pedido do servidor e com a consequente redução proporcional da sua remuneração.
 
 **Art. 4°.** O Cargo de Chefe da Sessão de Assistência à Saúde - símbolo MP-DAS-6, previsto no subitem 2 da alínea "a", inciso VII do § 5° do artigo 3° e Anexo lI, parte I da
 
-Lei Complementar n" 303, de 26 de julho de 2004, é de ocupação privativa de profissional de nível superior da área de saúde, conforme disposto no Anexo II desta Lei Complemen- tar.
+Lei Complementar n" 303, de 26 de julho de 2004, é de ocupação privativa de profissional de nível superior da área de saúde, conforme disposto no Anexo II desta Lei Complementar.
 
 **Parágrafo único.** Para fins desta Lei Complementar, entende-se como profissional de saúde aqueles que laboram em uma profissão regulamentada relacionada às ciências da saúde e que esteja regularmente inscrito no respectivo Conselho Regional.
 

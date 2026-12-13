@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7553"
 data: 2013-10-15
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O CAVIDA &#8211; CENTRO DE AMOR A VIDA."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O CAVIDA – CENTRO DE AMOR A VIDA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/664"

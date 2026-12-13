@@ -21,9 +21,9 @@ LEI N.° 4.63ł , de 23 de de 1984 outubro Reconhece de utilidade pública e dá
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a Cam- panha de Assistência aos Menores Catoleenses, como sede na cidade de Ca- tolé do Rocha, e em toda Comarca de Catolé do Rocha, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Campanha de Assistência aos Menores Catoleenses, como sede na cidade de Catolé do Rocha, e em toda Comarca de Catolé do Rocha, neste Estado.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1984; 969 da Proclamação da República. 23 de outubro MASON LETTE BRAGA GOVERNADOR Severind Judivan Cabral de Souza Secretário do Interior e Justiça
 

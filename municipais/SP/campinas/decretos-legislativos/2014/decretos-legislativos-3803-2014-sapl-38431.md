@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/38431"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38431/38431_texto_integral.pdf"
 sha256_fonte: "2719c1fb228f4cf25f110614c4bfe92c517d4fedd0f0bb11eb5d6f7fa22e9902"
-sha256_texto: "76aef5a17a82c7525fe0a9b1be885e3781a83fc4b623720fe164fb07d727140e"
+sha256_texto: "e5c87b7ce8bc0e19e8a34e779d7fa89639db562dc81c4221c30d31f9ae8f3989"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 1º** - Fica concedido Diploma de Mérito Médico ‘Dr. Roberto Maia Rocha Brito’ a Edwald Merlin Keppke, pelos relevantes serviços prestados no campo da medicina ao município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

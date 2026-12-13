@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6207"
 data: 2000-12-21
-ementa: "CRIA O FUNDO ESPECIAL DE APOIO AO DESENVOLVIMENTO RURAL DO ESTADO DE ALAGOAS &#8211; FUNDER."
+ementa: "CRIA O FUNDO ESPECIAL DE APOIO AO DESENVOLVIMENTO RURAL DO ESTADO DE ALAGOAS – FUNDER."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/185"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/185/185
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.207, de 21 de dezembro de 2000
-
-EMBED PBrush
 
 **ESTADO DE ALAGOAS**
 
@@ -72,5 +70,3 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 Governador
 
 (\*) Publicada no DOE de 22-12-00
-
-PAGE

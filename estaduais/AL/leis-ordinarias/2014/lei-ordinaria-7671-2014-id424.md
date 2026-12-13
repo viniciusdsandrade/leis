@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7671"
 data: 2014-12-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A &#8220;CÁRITAS DIOCESANA DE PALMEIRA DOS ÍNDIOS&#8221;."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A “CÁRITAS DIOCESANA DE PALMEIRA DOS ÍNDIOS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/424"

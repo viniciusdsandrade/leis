@@ -41,15 +41,4 @@ Publicada no DOE do dia 21/12/2017.
 
 **ANEXO ÚNICO**
 
-| **Nº DA NOTA DE RESERVA** | **PLANO INTERNO** | **PROGRAMA DE TRABALHO** | **ESPECIFICAÇÃO** | **NATUREZA DA DESPESA/FONTE DE RECURSO** | **VALOR (R$)** |
-| --- | --- | --- | --- | --- | --- |
-
-01493002.122.0003.2431.0000MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 1º GRAU3190-92/01004.068.000,0002493002.122.0003.2431.0000MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 1º GRAU3390-92/01002.000.000,0003160102.122.0003.2211.0000MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 2º GRAU3190-92/01003.548.000,0004160102.122.0003.2211.0000MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 2º GRAU3390-92/0100700.000,0005220602.061.0003.2396.0000MANUTENÇÃO DOS JUIZADOS ESPECIAIS3190-92/01001.519.556,4006220602.061.0003.2396.0000MANUTENÇÃO DOS JUIZADOS ESPECIAIS3390-92/0100300.000,00TOTALR$12.135.556,40
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-1101-5294/2017
-
-ALA
+<table> <tbody> <tr> <td>   <p><strong>Nº DA NOTA DE RESERVA</strong></p> </td> <td>   <p><strong>PLANO INTERNO</strong></p> </td> <td>   <p><strong>PROGRAMA DE TRABALHO</strong></p> </td> <td>   <p><strong>ESPECIFICAÇÃO</strong></p> </td> <td>   <p><strong>NATUREZA DA DESPESA/FONTE DE RECURSO</strong></p> </td> <td>   <p><strong>VALOR (R$)</strong></p> </td> </tr> <tr> <td>   <p>01</p> </td> <td>   <p>4930</p> </td> <td>   <p>02.122.0003.2431.0000</p> </td> <td>   <p>MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 1º GRAU</p> </td> <td>   <p>3190-92/0100</p> </td> <td>   <p>4.068.000,00</p> </td> </tr> <tr> <td>   <p>02</p> </td> <td>   <p>4930</p> </td> <td>   <p>02.122.0003.2431.0000</p> </td> <td>   <p>MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 1º GRAU</p> </td> <td>   <p>3390-92/0100</p> </td> <td>   <p>2.000.000,00</p> </td> </tr> <tr> <td>   <p>03</p> </td> <td>   <p>1601</p> </td> <td>   <p>02.122.0003.2211.0000</p> </td> <td>   <p>MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 2º GRAU</p> </td> <td>   <p>3190-92/0100</p> </td> <td>   <p>3.548.000,00</p> </td> </tr> <tr> <td>   <p>04</p> </td> <td>   <p>1601</p> </td> <td>   <p>02.122.0003.2211.0000</p> </td> <td>   <p>MANUTENÇÃO DOS ÓRGÃOS DO PODER JUDICIÁRIO – 2º GRAU</p> </td> <td>   <p>3390-92/0100</p> </td> <td>   <p>700.000,00</p> </td> </tr> <tr> <td>   <p>05</p> </td> <td>   <p>2206</p> </td> <td>   <p>02.061.0003.2396.0000</p> </td> <td>   <p>MANUTENÇÃO DOS JUIZADOS ESPECIAIS</p> </td> <td>   <p>3190-92/0100</p> </td> <td>   <p>1.519.556,40</p> </td> </tr> <tr> <td>   <p>06</p> </td> <td>   <p>2206</p> </td> <td>   <p>02.061.0003.2396.0000</p> </td> <td>   <p>MANUTENÇÃO DOS JUIZADOS ESPECIAIS</p> </td> <td>   <p>3390-92/0100</p> </td> <td>   <p>300.000,00</p> </td> </tr> <tr> <td>   <p>TOTAL</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>R$12.135.556,40</p> </td> </tr> </tbody> </table>

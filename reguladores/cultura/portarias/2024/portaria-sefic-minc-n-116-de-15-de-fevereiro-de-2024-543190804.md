@@ -191,7 +191,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 11/02/2024 à 31/12/2024
 
-223132 - Festival Internacional de Jazz - Tudo Ã© Jazz Brasil
+223132 - Festival Internacional de Jazz - Tudo é Jazz Brasil
 
 ASSOCIACAO LIVRE DE CULTURA E ESPORTE - ALCE
 

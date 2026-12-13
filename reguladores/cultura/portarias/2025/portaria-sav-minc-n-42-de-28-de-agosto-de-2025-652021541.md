@@ -171,7 +171,7 @@ CNPJ/CPF: 51.604.769/0001-50
 
 Processo: 01400025778202548
 
-Cidade: FlorianÃ³polis - SC;
+Cidade: Florianópolis - SC;
 
 Valor Aprovado: R$ 348.718,57
 
@@ -405,7 +405,7 @@ CNPJ/CPF: 11.474.955/0001-05
 
 Processo: 01400025798202519
 
-Cidade: VitÃ³ria - ES;
+Cidade: Vitória - ES;
 
 Valor Aprovado: R$ 8.430.182,79
 

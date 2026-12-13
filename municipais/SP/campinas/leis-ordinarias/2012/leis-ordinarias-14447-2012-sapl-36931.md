@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LEONI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36931"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36931/36931_texto_integral.pdf"
 sha256_fonte: "7691cb0526c086a87934a591f0c967a06728280e2869a9e28db2911575820853"
-sha256_texto: "110a79e94decce81774c06e09e20fb2fb9492e9eae3512c56b96a5fa407c1e70"
+sha256_texto: "789c3facff44070a528f87b6e25c6fdbc9202ef1039925568102f2113cf459ae"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.447 DE 18 DE OUTUBRO DE 2012 INSTITUI NO ÂMBITO DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituída a Semana de Prevenção às Doenças Cardiovasculares e suas Consequências na Mulher no âmbito do município de Campinas, que acontecerá anualmente na semana que englobe o dia 14 de agosto, dia em que se homenageia o proﬁssional cardiologista.
+**Art. 1º** Fica instituída a Semana de Prevenção às Doenças Cardiovasculares e suas Consequências na Mulher no âmbito do município de Campinas, que acontecerá anualmente na semana que englobe o dia 14 de agosto, dia em que se homenageia o profissional cardiologista.
 
-**Parágrafo único** A data ora instituída passará a constar do calendário oﬁcial de datas e eventos do município de Campinas.
+**Parágrafo único** A data ora instituída passará a constar do calendário oficial de datas e eventos do município de Campinas.
 
-**Art. 2º** A administração pública poderá ainda estabelecer convênio com pessoas jurídicas de direito público ou privado, entidades assistenciais, mídia e proﬁssionais liberais, a ﬁm de incentivar a realização de atividades voltadas à prevenção das doenças cardiovasculares, conforme no art. 1° desta Lei.
+**Art. 2º** A administração pública poderá ainda estabelecer convênio com pessoas jurídicas de direito público ou privado, entidades assistenciais, mídia e profissionais liberais, a fim de incentivar a realização de atividades voltadas à prevenção das doenças cardiovasculares, conforme no art. 1° desta Lei.
 
 **Art. 3°** Durante a Semana de que trata a Lei, serão desenvolvidas atividades, tais como palestras, seminários, realização de exames, campanha de esclarecimento, etc.
 

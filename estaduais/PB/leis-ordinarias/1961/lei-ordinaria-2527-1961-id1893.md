@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º2.527, de 25 de Outubro de 19 61. Reconhece de utilidade pública\_a "Ca out 1s provia noiade lhe subvenção
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a "Cru- zada Leão XịỊị, sociedade civil de natureza filantrópica, sediada na Capital do Estado.
+**Art. 1º** - Fica reconhecida de utilidade pública a "Cruzada Leão XịỊị, sociedade civil de natureza filantrópica, sediada na Capital do Estado.
 
 **Art. 2°** - ••• (VETADO)
 
@@ -29,4 +29,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 31: 10
 
-VEIO PARCIAL No uso das atribuições que me confere e art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE, • Decreto Legislativo n° 288, de 13.10.1961, que reconhece de utilida- de pública a "Cruzada Leão X", concede-lhe subvenção e dá ou tras providências. com o veto parcial ao projeto, e Gevêrno reconhece de utilidade pública a sociedade. É vetada a concessão da subvenção sob a forma de obrigação financeira imediata ao Eg tado. É o critério adotado pelo Govêrno no resguardo de in- teresse público. Palácio do Govêrno do Estado da Paraíb Joãe en Pessoa, 25 de outubro de 1961. Pedro Toxeño GOVERMADOR
+VEIO PARCIAL No uso das atribuições que me confere e art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE, • Decreto Legislativo n° 288, de 13.10.1961, que reconhece de utilidade pública a "Cruzada Leão X", concede-lhe subvenção e dá ou tras providências. com o veto parcial ao projeto, e Gevêrno reconhece de utilidade pública a sociedade. É vetada a concessão da subvenção sob a forma de obrigação financeira imediata ao Eg tado. É o critério adotado pelo Govêrno no resguardo de interesse público. Palácio do Govêrno do Estado da Paraíb Joãe en Pessoa, 25 de outubro de 1961. Pedro Toxeño GOVERMADOR

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47710"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47710/47710_texto_integral.pdf"
 sha256_fonte: "9bd59fa443deb356c11e4a9329cd56fbf8d4cef848fd3476eb0255e0c8bd0ab9"
-sha256_texto: "79f66a4ba73bf46b15c58a5e0d34e097af3d4e67e24ec6f40f9c9a54f9146681"
+sha256_texto: "105d0227ced6f5b18351e0d6882fd96c78b51c4c274d3f18132f34a41e55784a"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 242, DE 24 DE OUTUBRO DE 2019
 
-Dispõe sobre a desafetação de parte de praça da classe de bens públicos de uso comum do povo para afetação ao uso especial, a fi m de regularizar imóvel em que se encontra instalada unidade de saúde localizada no loteamento Vila Castelo Branco.
+Dispõe sobre a desafetação de parte de praça da classe de bens públicos de uso comum do povo para afetação ao uso especial, a fim de regularizar imóvel em que se encontra instalada unidade de saúde localizada no loteamento Vila Castelo Branco.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

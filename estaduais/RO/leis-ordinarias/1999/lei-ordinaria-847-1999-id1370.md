@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA
 
-LEI N° 847, DE 12 DE NOVEMBRO DE 1999. Dispõe sobre a identificação dos Militares Estaduais da Polícia Militar do Estado de Rondônia e dá outras provi- dências.
+LEI N° 847, DE 12 DE NOVEMBRO DE 1999. Dispõe sobre a identificação dos Militares Estaduais da Polícia Militar do Estado de Rondônia e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia
 
-decretou, o Governador do Estado de Rondônia sancionou, e eu, Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7º do Art. 42 da Constituição Estadu- al, promulgo a seguinte Lei:
+decretou, o Governador do Estado de Rondônia sancionou, e eu, Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7º do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** - Ficam instituídas, como documento de identificação dos Militares Estaduais da Polícia Militar do Estado de Rondônia, as cédulas de identidade.
 
 **Art. 2°** - As cédulas de identidade de que trata o artigo anterior é documento de uso pessoal, intransferível, de uso obrigatório quando em serviço, gozan- do de fé pública em todo o território nacional e contendo todos os dados relativos à identificação e à situação funcional dos Policiais Militares e será fornecida aos policiais militares da ativa, da reserva remunerada e reformados da Corporação.
 
-**Art. 3°** - A cédula de identidade será fornecida aos policiais milita- res, oficiais e praças, em modelo único.
+**Art. 3°** - A cédula de identidade será fornecida aos policiais militares, oficiais e praças, em modelo único.
 
 **Art. 4°** - As cédulas de identidade a que se refere esta Lei conterão os seguintes dados:
 
@@ -61,7 +61,7 @@ g) data de nascimento;
 
 h) nacionalidade;
 
-j) sinatude da cricidade expedidora; os dizereiẠỊEste documen- to tem fé pública para fins de identidadằ 1) os dizeres: "O portador tem porte de arma de fogo e franco acesso aos locais sob fiscalização policial e a ele deve ser dado todo apoio e auxilio ne- cessários no desempenho de suas funçõesằ\_
+j) sinatude da cricidade expedidora; os dizereiẠỊEste documento tem fé pública para fins de identidadằ 1) os dizeres: "O portador tem porte de arma de fogo e franco acesso aos locais sob fiscalização policial e a ele deve ser dado todo apoio e auxilio necessários no desempenho de suas funçõesằ\_
 
 **Art. 5°** - O documento de identidade de que trata esta Lei fará prova de todos os dados nele contidos, dispensando a apresentação dos documentos que lhe deram origem ou que nele tenham sido mencionados.
 

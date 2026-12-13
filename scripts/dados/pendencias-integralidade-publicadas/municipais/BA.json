@@ -3,6 +3,66 @@
   "criterio": "Textos preservados; integralidade não validada. Pendências não contam para progresso até revisão com fonte complementar. Estado conservador não afirma ausência definitiva.",
   "pendentes": [
     {
+      "path": "municipais/BA/salvador/decretos/2014/decretos-24872-2014-dom-6067-dec-24872.md",
+      "sha256_md": "3e8dbd2360348f9ef666a50d1a5f0e93f64d72fb8764463c42d0f7f9f90afcff",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem a foto aérea do anexo, com o contorno da área: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/0ba21304-0e56-48b1-9100-c3b323c0b53c_dom-6067-01-04-2014.pdf",
+        "sha256_fonte": "5bdd31c8cdbb27cb4940017228db475e51562c76f1a4e427aa2cd49bba933532",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2014/decretos-24886-2014-dom-6070-dec-24886.md",
+      "sha256_md": "30d66f3993a5f82c1f24d579998b2ee533fee7a73216f333af0b25cfdc4466ad",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem a foto aérea do anexo, com o contorno da área: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/3dd314cf-7fea-41e9-a7c5-35f3492a1075_dom-6070-04-04-2014.pdf",
+        "sha256_fonte": "ba954ea30bdb7b03dd84475870aa11f65d7b96714dada375ebc88c8a7a14963e",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2014/decretos-24887-2014-dom-6070-dec-24887.md",
+      "sha256_md": "5fc144718de9d5c771f5e9c9f7b4522c90fcc40e5eaab67e32d5618c43068999",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem a foto aérea do anexo, com o contorno da área: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/3dd314cf-7fea-41e9-a7c5-35f3492a1075_dom-6070-04-04-2014.pdf",
+        "sha256_fonte": "ba954ea30bdb7b03dd84475870aa11f65d7b96714dada375ebc88c8a7a14963e",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
+      "path": "municipais/BA/salvador/decretos/2015/decretos-25918-2015-dom-6308-dec-25918.md",
+      "sha256_md": "4c5d169dce4628b2d428ebf84def3e7dc0f106ea7c8a38ed5aed5cbd75a14257",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem a foto aérea do anexo, com o contorno da área: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/cb0dbce3-66b6-4d67-9145-530c278e3e67_dom-6308-28-03-2015.pdf",
+        "sha256_fonte": "fcd02304eb2e0b063c0fe8fe9b5c7a3ae0a0cd99ce96841d55237ba648fb3057",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 1
+        }
+      }
+    },
+    {
       "path": "municipais/BA/salvador/decretos/2020/decretos-33082-2020-dom-7834-dec-33082.md",
       "sha256_md": "3121392f31681f51d72be1efdea868ff693eb36022dd5856025803f9bd98e6c3",
       "estado": "texto_ilegivel_na_transcricao",
@@ -2991,8 +3051,23 @@
       }
     },
     {
+      "path": "municipais/BA/salvador/leis-ordinarias/2015/leis-ordinarias-8962-2015-dom-6500-lo-8962.md",
+      "sha256_md": "4959978efb7c1a56213e56a5a3fc763e8aee775e5445a83323882b421028286e",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem os mapas da poligonal do programa: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/76ca5256-2b83-494a-96f4-6158bfce14c9_dom-6500-13-01-2016.pdf",
+        "sha256_fonte": "00e463593dbb96b621153eaacd69bcd7c7220be43dad053a131ecacccb28c2cf",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 3
+        }
+      }
+    },
+    {
       "path": "municipais/BA/salvador/leis-ordinarias/2016/leis-ordinarias-9069-2016-dom-6620-lo-9069.md",
-      "sha256_md": "df77af4182bd7b76546e4a4cf3a35716fe85a55e7f27859c7ce189f7f81a21b7",
+      "sha256_md": "f598d67b79e42829f069cc9e7bf1e277431f0d7393a5e231f04b327b7937e65b",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
       "evidencia": {
@@ -3027,8 +3102,23 @@
       }
     },
     {
+      "path": "municipais/BA/salvador/leis-ordinarias/2017/leis-ordinarias-9233-2017-dom-6882-lo-9233.md",
+      "sha256_md": "db73213208f5252a8c9a9599d3cc80eaa09b5da19f11f735acc16ab4dbbf57ce",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem as plantas das áreas do anexo: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/3b932f16-e7b0-4849-9754-e07d34fc9da7_dom-6882-14-07-2017.pdf",
+        "sha256_fonte": "f03469774673b7d9484ee95cace9b94e11b53288b13cd1c284ac4b056641d6b3",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 9
+        }
+      }
+    },
+    {
       "path": "municipais/BA/salvador/leis-ordinarias/2020/leis-ordinarias-9509-2020-dom-7585-lo-9509.md",
-      "sha256_md": "96f610f4cc2238a9e084b5c86431998329efa4b101b4c4aaf7fdee7462095bf1",
+      "sha256_md": "a360b2b7247bada58a439964c3a06daa2e4fd60332d6dbe1ea59c7f288e8dc12",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 6 pontos.",
       "evidencia": {
@@ -3045,8 +3135,23 @@
       }
     },
     {
+      "path": "municipais/BA/salvador/leis-ordinarias/2021/leis-ordinarias-9602-2021-dom-8178-lo-9602.md",
+      "sha256_md": "c8b0317b40b895664bca40d8c7ddd230e20755cb9ba085f6e30ad817c5271ada",
+      "estado": "conteudo_visual_sem_transcricao",
+      "motivo": "O PDF do Diário Oficial traz em imagem as plantas das áreas do anexo: o arquivo traz o texto que há sobre ela, com a marca [imagem não transcrita].",
+      "evidencia": {
+        "fonte": "https://diario.softwarepublico.com.br/uploads/pdfs/68317740-d659-4509-8e58-59d8f09dbf57_dom-8178-17-12-2021.pdf",
+        "sha256_fonte": "205df95c3210021504eddcc97bc162429fcae67aed9c13e0c25b94c520071d06",
+        "regra": "símbolos das fontes MapInfoArrows e MapInfoSymbols na camada de texto do PDF",
+        "detectado_por": "varredura dos caracteres de uso privado do acervo, 2026-12-12",
+        "trecho": {
+          "marcas_no_texto": 22
+        }
+      }
+    },
+    {
       "path": "municipais/BA/salvador/leis-ordinarias/2022/leis-ordinarias-9624-2022-dom-8231-lo-9624.md",
-      "sha256_md": "1051c48e82110f53f06ea4573b8d60b8540a839d48cca70f9c3c7ef6a132e211",
+      "sha256_md": "795e1afcd898e12ece8e1adc7f56b34562383cf38a4d7b77ee98bef1ca142de4",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
       "evidencia": {
@@ -3190,7 +3295,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2025/leis-ordinarias-9921-2025-dom-9182-lo-9921.md",
-      "sha256_md": "233e3eb51f7f5c0906667a6dd6c50453d3587ccdc996741df64be17fe04c9b9f",
+      "sha256_md": "d6f435792315eaf1a68a07a8c62bf27d009e74fdce274d692321b40b13a30bc5",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 22 pontos.",
       "evidencia": {

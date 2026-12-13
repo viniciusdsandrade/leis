@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.411 , de 28 de de 19 66 janeiro Autoriza o Poder Executivo a pro- ver até três cargos de Secretarios Ex traordinários e dá outras providên cias.
+LEI N.° 3.411 , de 28 de de 19 66 janeiro Autoriza o Poder Executivo a prover até três cargos de Secretarios Ex traordinários e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -21,7 +21,7 @@ LEI N.1.051, de 13 de abril de 19 54 Concede aux111o Socieda de "União dos Barb
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a conceder à Sociedade Civil "União dos Barbeiros" de João Pessoa, com séde nesta Capital, o auxílio de E 2.400,00 (dois mil e qua- trocentos cruzeiros) no exercício de 1954, devendo o pagamento ser efetuado em quotas mensais de la 200,00 (duzentos cruzeiros).
+**Art. 19** - Fica o Poder Executivo autorizado a conceder à Sociedade Civil "União dos Barbeiros" de João Pessoa, com séde nesta Capital, o auxílio de E 2.400,00 (dois mil e quatrocentos cruzeiros) no exercício de 1954, devendo o pagamento ser efetuado em quotas mensais de la 200,00 (duzentos cruzeiros).
 
 **Art. 22** - A despesa decorrente da concessão do auxílio previsto na presente Lei, poderá correr à conta da rubri ca "Auxílios Diversos" do Orçamento de 1954.
 

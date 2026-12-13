@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito de um milhão de cruzeiros (@$ ........ 1.000.000,00) para aquisição de cultivadores destinados ao fomento da agricultura.
 
-**Parágrafo único** - Os cultivadores serão em - prestados aos agricultures pobres, por intermédio dos Pos- tos Agrícolas e outras Repartições competentes.
+**Parágrafo único** - Os cultivadores serão em - prestados aos agricultures pobres, por intermédio dos Postos Agrícolas e outras Repartições competentes.
 
 **Art. 22** - A aquisição dos cultivadores de que trata o artigo 1l poderá ser feita em um ou dois orçamen - tos, a critério do Poder Executívo.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6638"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6638/6638_texto_integral.pdf"
 sha256_fonte: "becf6c8c335f84e8d26df4341a142df7538bfd3e9ac10a875b96c62886f53e09"
-sha256_texto: "b7bff35822df55eb875adce34ce72c5cd076776b76fb5db2da6fe42dc5b2279f"
+sha256_texto: "acd4872afafdcca5051770d77c6c341c1861a4e9899141c0a35403c8ad93d696"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ASSIS VALENTE UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Assis Valente a Rua 7 do loteamento Núcleo Residencial Boa Vista II, com início na Rua I e término na Rua 9.
+**Artigo 1º** - Fica denominada Rua Assis Valente a Rua 7 do loteamento Núcleo Residencial Boa Vista II, com início na Rua I e término na Rua 9.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de dezembro de 1995.
 

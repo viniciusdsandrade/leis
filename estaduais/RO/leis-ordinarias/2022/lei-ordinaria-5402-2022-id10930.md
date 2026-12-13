@@ -729,7 +729,7 @@ VII - auxílio alimentação; e
 
 VIII - vale transporte.
 
-**§ 1°** O auxílio alimentação previsto no inciso VII deste artigo poderá ser concedido na forma de vale- alimentação ou vale-refeição, de acordo com a opção do empregado público, no valor máximo mensal de R$ 970,00
+**§ 1°** O auxílio alimentação previsto no inciso VII deste artigo poderá ser concedido na forma de vale-alimentação ou vale-refeição, de acordo com a opção do empregado público, no valor máximo mensal de R$ 970,00
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=30786865&… 17/28
 

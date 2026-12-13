@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mirantedaserra.ro.leg.br/norma/95"
 fonte_texto: "https://sapl.mirantedaserra.ro.leg.br/media/sapl/public/normajuridica/1993/95/lei_organica_muncipal_de_mirante_da_serra_atual.pdf"
 sha256_fonte: "13c0e3f77bf8aa64d47060b50d48322deda9b72e0447c1796a13579ef2934c13"
-sha256_texto: "474fc6b2d96fed08ddb7066bf4f3d3dbe5c4ff15db0230438c18f14178e08f53"
+sha256_texto: "6e6b5a4fbe965bdc0d1cfe436b3938ef437eea13da03f1bd7ff2b6f471c34c58"
 baixado_em: "2026-10-16"
 ---
 
@@ -1015,7 +1015,7 @@ V- deixar de apresentar a Câmara, no devido tempo e em forma regular a proposta
 
 VI-descumprir o Orçamento aprovado para o exercício financeiro;
 
-VII- praticar contra expressa disposição de Lei, ato de sua competência ou omitir- se na suaprática;
+VII- praticar contra expressa disposição de Lei, ato de sua competência ou omitir-se na suaprática;
 
 VIII- omitir-se negligenciar na defesa de bens rendas, direitos ou interesses de Município,sujeitos a Administração da Prefeitura;
 
@@ -1079,7 +1079,7 @@ VI-praticar os atos pertinentes às atribuições que lhes forem outorgadas pelo
 
 **Art. 75.** O cargo de Administrador Distrital ou equivalente é de confiança e não o quadro de Servidores Municipal, salva, se a escolha recair sobre um deles.
 
-**Art. 76.** O Orçamento Municipal, consignará verba especifica a serem empregadas na infra- estrutura e no bem estar social dos Distritos e equivalentes.
+**Art. 76.** O Orçamento Municipal, consignará verba especifica a serem empregadas na infra-estrutura e no bem estar social dos Distritos e equivalentes.
 
 **Art. 77.** Toda a arrecadação dos Distritos ou equivalentes, pertencentes ao Município de Mirante da Serra - Ro, deverá ser aplicado nos referidos Distritos e equivalentes pelo Administrador. Paragrafo único. Devendo a Prefeitura Municipal de Mirante da Serra - Ro, proporcionar mecanismos para a efetuação da arrecadação nos próprios Distritos e equivalentes.
 
@@ -1937,7 +1937,7 @@ III- ao incentivo à agro-industrial;
 
 IV-ao incentivo ao cooperativismo, ao sindicalismo e ao associativismo;
 
-VI- ao estimulo à criação de centrais de compras e vendas para atendimento às micro- empresas, micro-produtores rurais e empresas de pequeno porte, com vista à diminuição de preço final de mercadorias e produtos na venda ao consumidor;
+VI- ao estimulo à criação de centrais de compras e vendas para atendimento às microempresas, micro-produtores rurais e empresas de pequeno porte, com vista à diminuição de preço final de mercadorias e produtos na venda ao consumidor;
 
 VII-incentivo à zona de comercialização dos produtos gerados e comercializados pelo pequenoprodutor rural;
 

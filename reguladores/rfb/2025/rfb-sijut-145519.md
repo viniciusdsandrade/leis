@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145519
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145519/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145519"
-sha256_texto: "15f0b692c70cc5b832751da712dcf3a0b1cffe127192aea1740958d96b53c43f"
+sha256_texto: "1fb196b597cc7ce601f46cf4aedeeb09576efb30bfaf17f30238fdca038e6d4c"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 122, de 28 de julho de 2025
@@ -63,7 +63,7 @@ Lei nº 8.668, de 1993:
 
 **Art. 2º** O Fundo será constituído sob a forma de condomínio fechado, proibido o resgate de quotas, com prazo de duração determinado ou indeterminado. (...) 11 Do texto legal acima, verifica-se que o Fundo de Investimento Imobiliário realmente não tem personalidade jurídica. Não obstante, a Lei nº 9.779, de 19 de janeiro de 1999, em seu art.
 
-2º, ao proceder a alteração da legislação do Imposto sobre Renda relativamente à tributação dos Fundos de Investimento Imobiliário, entre outros assuntos, determinou que esses fundos sujeitam- se à tributação aplicável às pessoas jurídicas quando presentes as condições nele elencadas.
+2º, ao proceder a alteração da legislação do Imposto sobre Renda relativamente à tributação dos Fundos de Investimento Imobiliário, entre outros assuntos, determinou que esses fundos sujeitam-se à tributação aplicável às pessoas jurídicas quando presentes as condições nele elencadas.
 
 Lei nº 9.779, de 1999:
 

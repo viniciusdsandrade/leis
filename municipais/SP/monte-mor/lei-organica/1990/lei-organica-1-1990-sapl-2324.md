@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.montemor.sp.leg.br/norma/2324"
 fonte_texto: "https://sapl.montemor.sp.leg.br/media/sapl/public/normajuridica/1990/2324/lei_organcia_de_24_de_marco_de_1990.pdf"
 sha256_fonte: "f08e95df4921b6e41c140794c1f60a7c0d5e29a9b4b5445da61afcc135f2d3b5"
-sha256_texto: "c952f45459090314b7f8b5cd19e65402d3457c8a91cbfa647e0cbcdeda42a9d4"
+sha256_texto: "ec82a5c3b1a340dc39440dc65d4efc3d6dd91b80f0be2c64c383243aebe245c8"
 baixado_em: "2026-10-16"
 ---
 
@@ -117,7 +117,7 @@ XXIII - conceder licença para:
 
 a) localização, instalação e funcionamento de estabelecimentos comerciais, industriais e de serviços;
 
-b) afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto- falantes para fins de publicidade e propaganda;
+b) afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto-falantes para fins de publicidade e propaganda;
 
 c) exercício de comércio eventual e ambulante;
 
@@ -289,7 +289,7 @@ I - eleger a sua Mesa Diretora, bem como destituí-la na forma desta Lei Orgâni
 
 II - elaborar o seu Regimento Interno;
 
-III - fixar a remuneração do Prefeito, Vice-Prefeito e dos Vereadores, observando- se o disposto no inciso V, do artigo 29 da Constituição Federal e do estabelecido nesta
+III - fixar a remuneração do Prefeito, Vice-Prefeito e dos Vereadores, observando-se o disposto no inciso V, do artigo 29 da Constituição Federal e do estabelecido nesta
 
 Lei Orgânica;
 
@@ -659,7 +659,7 @@ DA CONVOCAÇÃO DOS SUPLENTES
 
 **§ 2º** - Ocorrendo vaga e não havendo suplente, o Presidente da Câmara comunicará o fato, dentro de 48 (quarenta e oito) horas ao Tribunal Regional Eleitoral.
 
-**§ 3º** - Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular- se-á o quorum em função dos vereadores remanescentes.
+**§ 3º** - Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-á o quorum em função dos vereadores remanescentes.
 
 ##### SEÇÃO XIV
 
@@ -763,7 +763,7 @@ II - nos projetos sobre organizações dos serviços administrativos da Câmara 
 
 **Artigo 55** - O Prefeito Municipal poderá solicitar urgência para apreciação de projetos de sua iniciativa, considerados relevantes, os quais deverão ser apreciados no prazo de 30 (trinta) dias.
 
-**§ 1°** - Decorrido, sem deliberação, o prazo fixado no "caput" deste artigo, o projeto será obrigatoriamente incluído na ordem do dia, para que se ultime sua votação, sobrestando- se a deliberação sobre qualquer matéria, exceto medida provisória, veto, e leis orçamentárias.
+**§ 1°** - Decorrido, sem deliberação, o prazo fixado no "caput" deste artigo, o projeto será obrigatoriamente incluído na ordem do dia, para que se ultime sua votação, sobrestando-se a deliberação sobre qualquer matéria, exceto medida provisória, veto, e leis orçamentárias.
 
 **§ 2º** - O prazo referido neste artigo não corre no período de recesso da Câmara e nem se aplica aos projetos de codificação.
 
@@ -1059,7 +1059,7 @@ DOS ATOS MUNICIPAIS
 
 **§ 2°** - A escolha do órgão de imprensa particular para divulgação dos atos municipais será feita por meio de licitação em que se levarão em conta, além dos preços, as circunstâncias de periodicidade, tiragem e distribuição.
 
-**Artigo 89** - A formalização dos atos administrativos da competência do Prefeito, far- se-á:
+**Artigo 89** - A formalização dos atos administrativos da competência do Prefeito, far-se-á:
 
 I - mediante decreto, numerado, em ordem cronológica, quando se tratar de:
 

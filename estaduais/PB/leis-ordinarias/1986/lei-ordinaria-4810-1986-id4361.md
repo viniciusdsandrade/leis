@@ -21,7 +21,7 @@ LEI N.° 4.810 , de 08 de ABR II Autoriza o Poder Executivo a contratar emprést
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contratar em nome do Estado da Paraíba, Operações de Crédito com a Caixa Econômica Fe- deral, com recursos oriundos do Fundo de Apoio ao Desenvolvimento Social - FAS, no valor correspondente, em moeda nacional a até 2.053.372,5 (dois mi lhões, cinquenta e três mil, trezentas e setenta e duas vírgula cinco) Obri gações do Tesouro Nacional - OTN's, destinados à implantação de serviços e obras integrantes da área de saneamento básico de municípios do Estado da Pa raiba.
+**Art. 1º** - Fica o Poder Executivo autorizado a contratar em nome do Estado da Paraíba, Operações de Crédito com a Caixa Econômica Federal, com recursos oriundos do Fundo de Apoio ao Desenvolvimento Social - FAS, no valor correspondente, em moeda nacional a até 2.053.372,5 (dois mi lhões, cinquenta e três mil, trezentas e setenta e duas vírgula cinco) Obri gações do Tesouro Nacional - OTN's, destinados à implantação de serviços e obras integrantes da área de saneamento básico de municípios do Estado da Pa raiba.
 
 **Art. 2º** - Para a garantia de pagamento do principal e acessórios, das operações de crédito de que trata o Art. anterior, fica Poder Executivo autorizado a vincular parcelas das receitas oriundas da cota estadual do Fundo de Participação dos Estados, do Distrito Federal e dos Ter ritórios - FPE e/ou do Imposto sobre Operações relativas à Circulação de Mer cadorias - ICM, durante o prazo de vigência dos contratos de financimento au torizados por esta Lei.
 

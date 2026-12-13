@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 711 , de cm de janeiro de 1993
 
-Reconhece de Utilidade Pública o Cen- tro Assistencial e Comunitário de Fa- gundes-Pb.
+Reconhece de Utilidade Pública o Centro Assistencial e Comunitário de Fagundes-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3Q - Revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, "08 de janeirode 1993; 105Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, "08 de janeirode 1993; 105Q da Proclamação da República.
 
 /G (;~DO ,J L~'CUN
 

@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI NO 1.655, DE 15 DE JANEIRO DE 1957. Eleva a subvençao do Hospital e Materidade S. Vicente de Paulo, de Itabaiana.
 
-O Presidente da Assembléla fas saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléla fas saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica elevada para 0) 300.000,00 (trezentos m11 cruzeiros) anuais, a subvenção do Hospital e Maternidade S. Vicente de Paulo, de Itabaiana.
 

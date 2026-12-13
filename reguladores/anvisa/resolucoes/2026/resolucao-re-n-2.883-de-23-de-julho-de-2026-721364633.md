@@ -210,19 +210,19 @@ BD Vacutainer Stretch Tourniquet
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0710051263
 
-BD Saf-T-Intima Safety System
+BD Saf-T-Intima™ Safety System
 
 25351.148410/2025-48 / 10033439113
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0596715269
 
-BD Saf-T-Intima Safety System
+BD Saf-T-Intima™ Safety System
 
 25351.122760/2025-84 / 10033439112
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0596800266
 
-BD MAX ExK TNA-3
+BD MAX™ ExK™ TNA-3
 
 25351.297547/2020-11 / 10033430797
 
@@ -284,7 +284,7 @@ Multilevel Dried Blood Spot Linearity Set incl. Ado, dAdo
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-SISTEMA SPYGLASS DIGITAL
+SISTEMA SPYGLASS™ DIGITAL
 
 25351.899396/2016-12 / 10341350849
 

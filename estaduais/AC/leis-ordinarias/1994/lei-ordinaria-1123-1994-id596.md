@@ -224,5 +224,3 @@ baixado_em: 2026-10-13
 | 182 | 08.00165 | Armário de aço com 2 portas de vridro, marca Marte | - | X | - | Ninfor-pesquisa |
 
 \*\* Material localizado sem tombamento
-
-SEITE \\\*Arabisch 5

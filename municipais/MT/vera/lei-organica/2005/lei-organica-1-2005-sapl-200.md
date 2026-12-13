@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.vera.mt.leg.br/norma/200"
 fonte_texto: "https://sapl.vera.mt.leg.br/media/sapl/public/normajuridica/2005/200/lei_organica_2005_-_atualizada.doc"
 sha256_fonte: "1166d718f5d9f1002057b1f31de87010bfbccc3618f302a31fcb1f9bdfa7d301"
-sha256_texto: "b0f79a51e0719f007805e09af1cd4b2c91912e3645420afc882e1b71e74def0f"
+sha256_texto: "0ea23ae9f88ea3c92e8b5aaa0aa52634cadaad4224e2df9280d85b530a8f67d7"
 baixado_em: "2026-10-15"
 ---
 
@@ -195,9 +195,9 @@ baixado_em: "2026-10-15"
 
 **§ 2º -** Na denominação dos distritos é vedado:
 
-a repetição de nomes de localidades, vilas ou distritos do Município;
+a) a repetição de nomes de localidades, vilas ou distritos do Município;
 
-a designação de datas, nome de pessoa viva e expressão composta por mais de três palavras, excluídas as partículas gramaticais.
+b) a designação de datas, nome de pessoa viva e expressão composta por mais de três palavras, excluídas as partículas gramaticais.
 
 **§ 3º -** Os Distritos serão geridos pela comunidade, através de um administrador distrital, com a cooperação de entidades representativas da comunidade local, e terão sua competência fixada em lei.
 
@@ -211,13 +211,13 @@ a designação de datas, nome de pessoa viva e expressão composta por mais de t
 
 **a)** planejamento Municipal, compreendendo:
 
-Plano diretor e legislação correlata;
+1) Plano diretor e legislação correlata;
 
-Plano Plurianual;
+2) Plano Plurianual;
 
-Lei de Diretrizes Orçamentárias;
+3) Lei de Diretrizes Orçamentárias;
 
-Orçamento anual.
+4) Orçamento anual.
 
 **b)** instituição e arrecadação de tributos de sua competência e aplicação de suas rendas;
 
@@ -225,15 +225,15 @@ Orçamento anual.
 
 **d)** organização e prestação, diretamente ou sob regime de concessão, permissão ou terceirização, dos serviços públicos de interesse local, incluído o transporte coletivo, que tem caráter essencial, estabelecendo:
 
-o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato, fiscalização e rescisão da concessão ou permissão;
+1) o regime das empresas concessionárias e permissionárias de serviços públicos, o caráter especial de seu contrato, fiscalização e rescisão da concessão ou permissão;
 
-os direitos dos usuários;
+2) os direitos dos usuários;
 
-as obrigações das concessionárias e das permissionárias;
+3) as obrigações das concessionárias e das permissionárias;
 
-política tarifária justa;
+4) política tarifária justa;
 
-obrigação de manter serviço adequado.
+5) obrigação de manter serviço adequado.
 
 **e)** poder de polícia administrativa, notadamente em matéria de saúde e higiene pública, construção, trânsito, tráfego, logradouros públicos e horário de funcionamento de estabelecimentos comerciais, industriais e de prestação de serviços;
 
@@ -261,17 +261,17 @@ obrigação de manter serviço adequado.
 
 **r)** administração Pública Municipal, notadamente sobre:
 
-cargos, empregos e funções públicas da administração pública direta, indireta ou fundacional;
+1) cargos, empregos e funções públicas da administração pública direta, indireta ou fundacional;
 
-criação de empresa pública, sociedade de economia mista, autarquia ou fundação;
+2) criação de empresa pública, sociedade de economia mista, autarquia ou fundação;
 
-publicidade dos atos, programas, obras, serviços e campanhas dos Órgãos Públicos, com caráter educativo, informativo ou de orientação social;
+3) publicidade dos atos, programas, obras, serviços e campanhas dos Órgãos Públicos, com caráter educativo, informativo ou de orientação social;
 
-reclamações relativas aos serviços públicos;
+4) reclamações relativas aos serviços públicos;
 
-prazos de prescrição para os ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízo ao erário;
+5) prazos de prescrição para os ilícitos praticados por qualquer agente, servidor ou não, que causem prejuízo ao erário;
 
-servidores públicos municipais.
+6) servidores públicos municipais.
 
 **s)** processo Legislativo Municipal;
 
@@ -281,13 +281,13 @@ servidores públicos municipais.
 
 **v)** questão da família, especialmente sobre:
 
-livre exercício do planejamento familiar;
+1) livre exercício do planejamento familiar;
 
-orientação psicossocial às famílias de baixa renda;
+2) orientação psicossocial às famílias de baixa renda;
 
-garantia dos direitos fundamentais à criança, ao adolescente e ao idoso;
+3) garantia dos direitos fundamentais à criança, ao adolescente e ao idoso;
 
-normas de construção dos logradouros e dos edifícios de uso Público e de adaptação de veículos de transporte coletivo, a fim de garantir acesso adequado às pessoas portadoras de deficiência.
+4) normas de construção dos logradouros e dos edifícios de uso Público e de adaptação de veículos de transporte coletivo, a fim de garantir acesso adequado às pessoas portadoras de deficiência.
 
 **x)** política de desenvolvimento Municipal.
 

@@ -20,11 +20,11 @@ CARTA-CIRCULAR N. 002479
 
 Divulga encerramento do Ajuste Tecnico Interbancario entre o Banco Central do Brasil e o Banco de Comercio Exterior da Romenia.
 
-Comunicamos que em 26.07.94 procederemos ao encerra- mento do Ajuste Tecnico Interbancario entre o Banco Central do Brasil e o Banco de Comercio Exterior da Romenia, na forma acordada entre as partes.
+Comunicamos que em 26.07.94 procederemos ao encerramento do Ajuste Tecnico Interbancario entre o Banco Central do Brasil e o Banco de Comercio Exterior da Romenia, na forma acordada entre as partes.
 
 2. Em decorrencia, a partir daquela data, os pagamentos referentes a transacoes comerciais e financeiras entre os dois paises serao realizadas exclusivamente em moedas de livre conversibilidade, observadas as disposicoes em vigor que lhes sao aplicaveis.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia (DF), 22 de julho de 1994
 

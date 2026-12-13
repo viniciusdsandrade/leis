@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LeI N° 701, de 28 de dezembro de 1951. Isenta de impostos estaduais a revenda de pulverizadores e inseti- cidas feita diretamente ags agricul tores, e da outras providencias.
+LeI N° 701, de 28 de dezembro de 1951. Isenta de impostos estaduais a revenda de pulverizadores e inseticidas feita diretamente ags agricul tores, e da outras providencias.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a segrinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a segrinte Lei:
 
-**Art. 1º** - Fica isenta de impostos estadu - ais a revenda de pulverizadores e inseticidas feita diretamente apa agricultores ao neoço do custo acrescido das/despesas de trans porte pelas firmas individuais ou coletivas que negociam com algo- dão ou seus sub-produtos.
+**Art. 1º** - Fica isenta de impostos estadu - ais a revenda de pulverizadores e inseticidas feita diretamente apa agricultores ao neoço do custo acrescido das/despesas de trans porte pelas firmas individuais ou coletivas que negociam com algodão ou seus sub-produtos.
 
 **Art. 20** - A Secretaria das Finangas baixará o regulamento necessário a fim de que as firmas interessadas sejam legalmente habilitadas a proceder a revenda de que trata o artigo 1º desta Lei.
 
 **Art. 30** - O Govêrno do Estado poderá ceder às firmas interessadas, pulverizadores e inseticidas que tenham sido adquiridos para revenda, na forma que o regulamento da presen te Lei determinar.
 
-**Art. 49** - Revogam-se as disposições em con- trario. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 28 de dezembro de 1951; 632 da Proclamação da Repú- blica.
+**Art. 49** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 28 de dezembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIARIO OFICIAL desta data. SECHETARIA DO GOVERNO, 3-Janeiro-1952

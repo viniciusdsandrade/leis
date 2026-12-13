@@ -7,11 +7,11 @@ data: "2009-08-17"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1025898094/2009 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_628_20090817_1.html\" target=\"_blank\" >Norma_628_20090817_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1025898094/2009 Norma_628_20090817_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_628_20090817_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36316"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2009/36316/lei_complementar_no_628.docx"
 sha256_fonte: "87550d6e43e12b2a4c75b3eb7f86e79d66f59963a1fa4bb6f90e8ba98eaafc07"
-sha256_texto: "7c2f350bba9dc159038597b62594f93d398666f974518c32ab97f6751c3cda53"
+sha256_texto: "f42e8fa48b837dee9b29f70211e9e4ecc5ddd2ecae44f921538861d9df4d57bb"
 baixado_em: "2026-10-28"
 ---
 
@@ -303,7 +303,7 @@ XV – elaborar proposta de regimento do Fórum Municipal dos Direitos da Crian�
 
 XVI – homologar inscrição de entidades no Fórum Municipal dos Direitos da Criança e do Adolescente.
 
-**Art. 32.** O Executivo Municipal dará suporte administrativo e financeiro ao CMDCA, utilizando-se, para tanto, de servidores, espaço físico e recursos fi nanceiros.
+**Art. 32.** O Executivo Municipal dará suporte administrativo e financeiro ao CMDCA, utilizando-se, para tanto, de servidores, espaço físico e recursos financeiros.
 
 #### CAPÍTULO V DO FÓRUM MUNICIPAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE
 
@@ -331,7 +331,7 @@ V – comprovar o trabalho direto ou indireto com crianças e adolescentes;
 
 VI – ter seu quadro composto por pessoas de reconhecida idoneidade; e
 
-VII – quando exercerem trabalho direto, atender aos requisitos específi cos de cada programa que desenvolvam.
+VII – quando exercerem trabalho direto, atender aos requisitos específicos de cada programa que desenvolvam.
 
 **§ 2º** O CMDCA homologará a inscrição da entidade após verificado o cumprimento dos requisitos constantes neste artigo.
 
@@ -449,7 +449,7 @@ III – residir no Município de Porto Alegre há, no mínimo, 2 (dois) anos;
 
 IV – apresentar o certificado de conclusão do Ensino Fundamental;
 
-V – ter efetivo trabalho e engajamento social na defesa dos direitos hu manos e na proteção à vida de crianças e adolescentes, no zelo pelas garantias constitucionais e pelo cumprimento dos direitos da criança e do adolescente defi nidos no ECA e em convenções internacionais por, no mínimo, 2 (dois) anos, ates tados pelo Ministério Público, pelo Juizado da Infância e da Juventude ou por 3 (três) entidades registradas no CMDCA e no CMAS;
+V – ter efetivo trabalho e engajamento social na defesa dos direitos hu manos e na proteção à vida de crianças e adolescentes, no zelo pelas garantias constitucionais e pelo cumprimento dos direitos da criança e do adolescente definidos no ECA e em convenções internacionais por, no mínimo, 2 (dois) anos, ates tados pelo Ministério Público, pelo Juizado da Infância e da Juventude ou por 3 (três) entidades registradas no CMDCA e no CMAS;
 
 VI – comprovar participação, nos 5 (cinco) anos imediatamente anterio res à inscrição, em cursos, seminários ou jornadas de estudos cujo objeto tenha sido o ECA ou discussões sobre políticas de atendimento à criança e ao adoles cente ou que tenham certificados reconhecidos por entidade técnica, científica ou órgão público, realizados em módulos com a duração mínima de 10 (dez) horas e com a carga horária total mínima de 120 (cento e vinte) horas;
 
@@ -657,7 +657,7 @@ V – expedir os boletins e as atas de apuração das urnas localizadas no seu C
 
 **Art. 76.** Aos candidatos com pedido de impugnação de sua candidatura dar-se-á o direito de defesa, que deverá ser apresentada em até 3 (três) dias úteis, a contar da notificação.
 
-**Art. 77.** A Comissão Eleitoral avaliará o pedido de impugnação e notifi cará da sua decisão o impugnante e o candidato.
+**Art. 77.** A Comissão Eleitoral avaliará o pedido de impugnação e notificará da sua decisão o impugnante e o candidato.
 
 **Art. 78.** Da decisão da Comissão Eleitoral caberá recurso ao CMDCA, que deverá ser apresentado em até 3 (três) dias úteis, contados da notificação da decisão. úteis.
 
@@ -709,7 +709,7 @@ c) qualquer outra prática que induza dolosamente o eleitor a erro com objetivo 
 
 **Art. 90.** Para fins de escolha de mesários e escrutinadores, os Poderes Executivo e Legislativo Municipais fornecerão à Comissão Eleitoral listagem de seus funcionários.
 
-**§ 1º** Na impossibilidade de completar-se o quadro de mesários e escrutinadores com servidores municipais, o CMDCA e a Comissão Eleitoral fi cam autorizados a convocar outros cidadãos, indicados por entidades.
+**§ 1º** Na impossibilidade de completar-se o quadro de mesários e escrutinadores com servidores municipais, o CMDCA e a Comissão Eleitoral ficam autorizados a convocar outros cidadãos, indicados por entidades.
 
 **§ 2º** Ocorrendo o previsto no § 1º deste artigo, fica o Executivo Munici pal autorizado a remunerar esses mesários e escrutinadores, tendo como parâmetro o valor fixado no Decreto nº 12.160, de 19 de novembro de 1998, e alterações posteriores.
 

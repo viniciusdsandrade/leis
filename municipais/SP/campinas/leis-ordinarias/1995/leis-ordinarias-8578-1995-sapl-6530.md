@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6530"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6530/6530_texto_integral.pdf"
 sha256_fonte: "7105fa5343cc1e42e1ca462d424ded92697a7f16b316f192256a70d02186a973"
-sha256_texto: "80418b2abef3f0da5c0fcdb48a737b3f4c7bbc695b03507aaca18e5aea8402b4"
+sha256_texto: "9a85c0a7d7867af842960c211a39c050808968900723e95b7c3daf7a606bd277"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOSÉ LUIZ RIZZI COELHO, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua José Luiz Rizzi Coelho, parte da Rua 9 do loteamento Village Campinas no Distrito de Barão Geraldo, com início na avenida 3 e término no balão de retorno entre as quadras M1 e 01.
+**Artigo 1º** - Fica denominada Rua José Luiz Rizzi Coelho, parte da Rua 9 do loteamento Village Campinas no Distrito de Barão Geraldo, com início na avenida 3 e término no balão de retorno entre as quadras M1 e 01.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 08 de novembro de 1995
 

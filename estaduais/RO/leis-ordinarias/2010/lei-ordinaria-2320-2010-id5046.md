@@ -39,7 +39,7 @@ I- implantar um sistema de atendimento aos alunos vítimas de abuso ou explora i
 
 II - criar um sistema próprio de registro dos atendimentos realizados, para fins de controle estatísticos; e
 
-III - incluir, no cronograma anual escolar, asemana de combate ao abuso ei ex ploração sexuaSm ointuito de debater edifundir otema, através da reahzaçao de Pa- lestras e trabalhos escolares. 8Io Os alunos identificados como vítima de abuso ou exploração sexual deverão além de ser encaminhados aos órgãos responsáveis de que trata esta Lei para receber os Sn^^^-c\*» acompanhamento psicológico com vista àsua recuperação e não desistência (ou reinserção) escolar.
+III - incluir, no cronograma anual escolar, asemana de combate ao abuso ei ex ploração sexuaSm ointuito de debater edifundir otema, através da reahzaçao de Palestras e trabalhos escolares. 8Io Os alunos identificados como vítima de abuso ou exploração sexual deverão além de ser encaminhados aos órgãos responsáveis de que trata esta Lei para receber os Sn^^^-c\*» acompanhamento psicológico com vista àsua recuperação e não desistência (ou reinserção) escolar.
 
 §2o. ASEDUC deverá prover oacompanhamento psicológico de que trata o§Io W deste artigo.
 

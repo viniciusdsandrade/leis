@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6143"
 data: 2000-01-06
-ementa: "DISPÕE SOBRE A CLASSIFICAÇÃO DE ALUNOS MEDIANTE PROMOÇÃO, NAS SÉRIES OU ETAPAS DO NIVEL ESCOLAR &#8220;EDUCAÇÃO BÁSICA&#8221;, DOS ESTABELECIMENTOS DE ENSINO DA REDE PÚBLICA DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS"
+ementa: "DISPÕE SOBRE A CLASSIFICAÇÃO DE ALUNOS MEDIANTE PROMOÇÃO, NAS SÉRIES OU ETAPAS DO NIVEL ESCOLAR “EDUCAÇÃO BÁSICA”, DOS ESTABELECIMENTOS DE ENSINO DA REDE PÚBLICA DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/95"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/95/95_t
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.143, de 06 de janeiro de 2000
-
-EMBED PBrush
 
 **ESTADO DE ALAGOAS**
 

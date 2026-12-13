@@ -187,7 +187,7 @@ IV - a Gerência de Controle Interno, exercer a fiscalização contábil, financ
 
 V - a Gerência de Tecnologia de Informação, atuar no planejamento, execução, coordenação, avaliação e controle das atividades de gestão dos recursos tecnológicos; zelar pela integridade e promover o desenvolvimento e manutenção de sistemas de informações no âmbito da Superintendência e gestão da infra-estrutura de redes e internet, e ainda, observar as diretrizes dos órgãos centrais de tecnologia de informação e comunicação do Estado;
 
-VI - a Gerência de Análise Processual, Redação e Divulgação, compete analisar a instrução do processo licitatório quanto aos aspectos formal e legal, verificando se o processo administrativo encontra- se devidamente autuado, protocolado e numerado, contendo a autorização respectiva, o termo de referência ou o projeto básico com os seus elementos necessários e suficientes, e a indicação do recurso orçamentário para a despesa, bem como redigir e divulgar os atos concernentes às licitações, tais como edital, minuta de contrato.
+VI - a Gerência de Análise Processual, Redação e Divulgação, compete analisar a instrução do processo licitatório quanto aos aspectos formal e legal, verificando se o processo administrativo encontra-se devidamente autuado, protocolado e numerado, contendo a autorização respectiva, o termo de referência ou o projeto básico com os seus elementos necessários e suficientes, e a indicação do recurso orçamentário para a despesa, bem como redigir e divulgar os atos concernentes às licitações, tais como edital, minuta de contrato.
 
 **Parágrafo único.** Os incisos IV, V e VI referem-se exclusivamente às competências e estrutura da SUPEL.,;
 

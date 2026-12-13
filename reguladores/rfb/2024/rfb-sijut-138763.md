@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138763
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138763"
-sha256_texto: "273c98136ae3312145f9dbeee76a4a3f67ef59aad416bc68021b857034e31125"
+sha256_texto: "a88df4a77ac3dbcf1d19e8884221096f872aa770a66e8e9f1ba6872f716d4c3b"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 156, de 10 de junho de 2024
@@ -196,7 +196,7 @@ Lei Complementar nº 194, de 2022)
 
 **§ 7º** Aplica-se o disposto no § 6º deste artigo aos insumos naftas, com Nomenclatura Comum do Mercosul/Sistema Harmonizado - NCM/SH 2710.12.49, outras misturas (aromáticos), NCM/SH 2707.99.90, óleo de petróleo parcialmente refinado, NCM 2710.19.99, outros óleos brutos de petróleo ou minerais (condensados), NCM 2709.00.10, e N-Metilanilina, NCM/SH 2921.42.90. (Incluído pela Lei Complementar nº 194, de 2022)
 
-**§ 8º** A suspensão de pagamento de que tratam os §§ 6º e 7º deste artigo converte- se em alíquota 0 (zero) após a utilização exigida pelos referidos dispositivos, aplicando-se à pessoa jurídica que adquire o produto com suspensão o disposto no
+**§ 8º** A suspensão de pagamento de que tratam os §§ 6º e 7º deste artigo converte-se em alíquota 0 (zero) após a utilização exigida pelos referidos dispositivos, aplicando-se à pessoa jurídica que adquire o produto com suspensão o disposto no
 
 art. 22 da Lei nº 11.945, de 4 de junho de 2009. (Incluído pela Lei Complementar nº 194, de 2022)
 
@@ -208,7 +208,7 @@ Contribuição para o PIS/Pasep e da Cofins na aquisição no mercado interno ou
 
 CONCLUSÃO
 
-16 Diante do exposto, proponho que a presente consulta seja solucionada, informando- se à consulente que: 16.1 é vedada, às pessoas jurídicas optantes, a apropriação de créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional, nos termos do art. 23 da Lei Complementar nº 123, de 2006; 16.2 a apuração de créditos sobre insumos está relacionada ao regime não cumulativo de apuração da Contribuição para o PIS/Pasep e da Cofins, de acordo com o art. 3º, II, das Leis nº 10.637, de 2002, e nº 10.833, de 2003, não se aplica ao regime cumulativo nem ao Simples Nacional; 16.3 no período de 11 de março a 31 de dezembro de 2022, a pessoa jurídica, sujeita à apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins, que adquirisse os produtos de que trata o caput do art. 9º da Lei Complementar nº 192, de 2022, dentre eles o óleo diesel, com alíquota reduzida a 0 (zero), para utilização como insumo, nos termos do inciso II do caput do art.
+16 Diante do exposto, proponho que a presente consulta seja solucionada, informando-se à consulente que: 16.1 é vedada, às pessoas jurídicas optantes, a apropriação de créditos relativos a impostos ou contribuições abrangidos pelo Simples Nacional, nos termos do art. 23 da Lei Complementar nº 123, de 2006; 16.2 a apuração de créditos sobre insumos está relacionada ao regime não cumulativo de apuração da Contribuição para o PIS/Pasep e da Cofins, de acordo com o art. 3º, II, das Leis nº 10.637, de 2002, e nº 10.833, de 2003, não se aplica ao regime cumulativo nem ao Simples Nacional; 16.3 no período de 11 de março a 31 de dezembro de 2022, a pessoa jurídica, sujeita à apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins, que adquirisse os produtos de que trata o caput do art. 9º da Lei Complementar nº 192, de 2022, dentre eles o óleo diesel, com alíquota reduzida a 0 (zero), para utilização como insumo, nos termos do inciso II do caput do art.
 
 3º da Lei nº 10.637, de 30 de dezembro de 2002, e do inciso II do caput do art. 3º da Lei nº 10.833, de 29 de dezembro de 2003, poderia fazer jus a créditos presumidos das referidas contribuições em relação à aquisição no mercado interno ou importação de tais produtos em cada período de apuração, conforme estabeleceu o § 3º do referido artigo, incluído pela Lei Complementar nº 194, de 2022.
 

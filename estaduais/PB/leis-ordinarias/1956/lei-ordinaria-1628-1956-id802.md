@@ -21,13 +21,13 @@ LEI N. 1.628 de 10 de dezembro de 19 56. Cria cargos no Quadro Permanente do, Es
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica criado, no Quadro Permanente do Estado, incluído na Tabela B, de cargos isolados de provimento g fetivo, o cargo de Assistente de Documentação, com os vencimen- tos do padrão I e lotação do seu ocupante fixada no Departamento do Serviço Público.
+**Art. 1°** - Fica criado, no Quadro Permanente do Estado, incluído na Tabela B, de cargos isolados de provimento g fetivo, o cargo de Assistente de Documentação, com os vencimentos do padrão I e lotação do seu ocupante fixada no Departamento do Serviço Público.
 
-**Art. 2°** - Fica criado o cargo isolado de provi mento efetivo de Superintendente do Dispensário de Higiêne Esco- lar do Centro de Saúde de João Pessoa, do Quadro Permanente do Estado, padrão "Q", com a lotação fixada na Divisão dos Serviços Distritais do Departamento de Saúde, da Secretaria de Saúde e 4g sistência Social.
+**Art. 2°** - Fica criado o cargo isolado de provi mento efetivo de Superintendente do Dispensário de Higiêne Escolar do Centro de Saúde de João Pessoa, do Quadro Permanente do Estado, padrão "Q", com a lotação fixada na Divisão dos Serviços Distritais do Departamento de Saúde, da Secretaria de Saúde e 4g sistência Social.
 
-**Art. 3°** - Para ocorrer as despesas relativas à presente lei, fica aberto o crédito especial de cento e cinquen- ta e quatro mil cruzeiros (f$ 154.000,00), com vigência em dois exercícios.
+**Art. 3°** - Para ocorrer as despesas relativas à presente lei, fica aberto o crédito especial de cento e cinquenta e quatro mil cruzeiros (f$ 154.000,00), com vigência em dois exercícios.
 
-Art. 4e - Revogam-se as disposições em contra- rio. Palácio do Govêrno do Estado da Paraiba, em Jo
+Art. 4e - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em Jo
 
 PUBLICADO NO DIARIO OFICIAL DE 12-DEZEMBRO-1956. GABINETE CIVIL, 12-DEZEMBRO-1956. ( SECTARIO DO GOVERNO )
 

@@ -21,13 +21,13 @@ LEI N.° 4.151 , de 20 de de 19 80 junho Autoriza a doação do imóvel para mó
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a doar ao Ministério da Educação e Cultura (MEC), um terreno, do patrimônio público Estadual, com area de doismil oitocentos e vinte metros quadrados (2.820m2), localizado nas imediações do Grupo Escolar "Nestorina Abrantes", da cida- de de Lastro, o qual terã os limites e confrontações seguintes: a) ao Nor te, numa extensão de quarenta e sete (47) metros, com imóvel pertencente ao Dr. Valdemar de Sena Moreira; b) ao Sul, numa extensão de quarenta e sete (47) metros, com imóveis pertencentes, respectivamente, aos herdel - ros de Pedro Abrantes Ferreira, e outro ao Dr. Valdemar de Sena Moreira;
+**Art. 1º** - Fica o Poder Executivo autorizado a doar ao Ministério da Educação e Cultura (MEC), um terreno, do patrimônio público Estadual, com area de doismil oitocentos e vinte metros quadrados (2.820m2), localizado nas imediações do Grupo Escolar "Nestorina Abrantes", da cidade de Lastro, o qual terã os limites e confrontações seguintes: a) ao Nor te, numa extensão de quarenta e sete (47) metros, com imóvel pertencente ao Dr. Valdemar de Sena Moreira; b) ao Sul, numa extensão de quarenta e sete (47) metros, com imóveis pertencentes, respectivamente, aos herdel - ros de Pedro Abrantes Ferreira, e outro ao Dr. Valdemar de Sena Moreira;
 
-c) ao Nascente, numa extensão de sessenta (60) metros, com imóvel perten- cente ao Dr. Augusto Gonçalves de Abrantes; e ao Poente, numa extensão de sessenta (60) metros, com imoveis pertencentes, respectivamente, um ao Dr. Augusto Gonçalves de Abrantes e outro, ao Dr. Valdemar de Sena Moreira.
+c) ao Nascente, numa extensão de sessenta (60) metros, com imóvel pertencente ao Dr. Augusto Gonçalves de Abrantes; e ao Poente, numa extensão de sessenta (60) metros, com imoveis pertencentes, respectivamente, um ao Dr. Augusto Gonçalves de Abrantes e outro, ao Dr. Valdemar de Sena Moreira.
 
 Parágrafo Único - O imóvel ora descrito destinar-se-ã a construção de um módulo esportivo, à conta de recursos oriundos daquele Ministerio.
 
-**Art. 2º** - O imóvel, uma vez doado, revertera ao patri- mônio do Estado, no prazo de dois (2) anos, contado da data da lavratura
+**Art. 2º** - O imóvel, uma vez doado, revertera ao patrimônio do Estado, no prazo de dois (2) anos, contado da data da lavratura
 
 DESTA DATA Em 03/ 07 / 1280
 

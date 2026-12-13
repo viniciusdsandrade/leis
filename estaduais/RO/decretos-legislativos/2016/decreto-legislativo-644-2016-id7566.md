@@ -17,13 +17,13 @@ Assembleia Legislativa do Estado de Rondônia
 
 DECRETO LEGISLATIVO N° 644, DE 29 DE JUNHO DE 2016.
 
-Concede Medalha do Mérito Legislativo ao Senhor Leandro Berg de Oliveira do Nas- cimento, conhecido popularmente como "Léo Nascimento".
+Concede Medalha do Mérito Legislativo ao Senhor Leandro Berg de Oliveira do Nascimento, conhecido popularmente como "Léo Nascimento".
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § IOdo artigo 14 do Regimento Interno e do
 
 Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelo Decreto Legislativo n° 627, de 30 de março de 2016, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor LEANDRO BERG DE OLIVEIRA DO NASCIMENTO, conhecido popularmente como "LÉO NASCIMENTO" em reconhecimento pelo estrelato nos palcos, trazendo conhecimen- to ao público de âmbito nacional e internacional de bons frutos que se desprenderam do Estado de Rondônia.
+**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor LEANDRO BERG DE OLIVEIRA DO NASCIMENTO, conhecido popularmente como "LÉO NASCIMENTO" em reconhecimento pelo estrelato nos palcos, trazendo conhecimento ao público de âmbito nacional e internacional de bons frutos que se desprenderam do Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

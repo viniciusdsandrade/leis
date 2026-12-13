@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.boavista.rr.leg.br/norma/5414"
 fonte_texto: "https://sapl.boavista.rr.leg.br/ta/680/text"
 sha256_fonte: "e10460fb657e02174e6bf99ae57baadddb66fef724a99d6374a4b0c1d6026680"
-sha256_texto: "b8aeab0b7c92c4e95e9f781c48990155753fa8d5f9190949d52a2675f393c910"
+sha256_texto: "5dd6805171c65abf2e23919ecc2aead2b7f00a59d3b2daf7bb090c75582bab16"
 capturado_em_fonte: "2026-10-20T23:31:11.515267"
 fuso_dia_captura: "não informado no timestamp original; dia literal preservado"
 baixado_em: "2026-10-20"
@@ -89,7 +89,7 @@ contratar e manter pessoas com TEA em seu quadro funcional, observando adequaç�
 
 II –
 
-promover programas de capacitação e desenvolvimento prossional voltados a pessoas com TEA;
+promover programas de capacitação e desenvolvimento profissional voltados a pessoas com TEA;
 
 
 III –

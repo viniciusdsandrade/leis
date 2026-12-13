@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7544"
 data: 2013-09-25
-ementa: "CRIA O CERTIFICADO &#8220;NOSSO GADO&#8221; PARA A CARNE DO BOVINO NASCIDO, CRIADO E ABATIDO NO ÂMBITO DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA O CERTIFICADO “NOSSO GADO” PARA A CARNE DO BOVINO NASCIDO, CRIADO E ABATIDO NO ÂMBITO DO ESTADO DE ALAGOAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/673"

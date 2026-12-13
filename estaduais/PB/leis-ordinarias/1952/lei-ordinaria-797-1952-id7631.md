@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 - 118 - (Publicada no "Diário Oficial" de 12.10.52). " " " "!
 
-LEI Nº 796 de 10 de outubro de 1952 Autoriza a abertura do crédito es- pecial de Cr$ 60.000,00 para fins que es pecifica.
+LEI Nº 796 de 10 de outubro de 1952 Autoriza a abertura do crédito especial de Cr$ 60.000,00 para fins que es pecifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Begislativo decreta e eu
 
-Artigo único - Fica o Executivo autorizado a a - brir o crédito especial de 0$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de perso- nalidades de relêvo e comissoes representativas de entidades coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govérno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 64º da Proclamaçao da República . JOSE AMERICO
+Artigo único - Fica o Executivo autorizado a a - brir o crédito especial de 0$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de personalidades de relêvo e comissoes representativas de entidades coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govérno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 64º da Proclamaçao da República . JOSE AMERICO
 
 (Publicada no "Diário Oficial" de 12.10.52). .......
 
@@ -41,6 +41,6 @@ LEI Nº 798, de 13 de outubro de 1952. Aumenta a pensão de D. Silvi- na Rodrigu
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 12** - Fica elevada, para G$ 700,00 (setecen- tos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
+**Art. 12** - Fica elevada, para G$ 700,00 (setecentos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
 
-Art. 2% - Para atender as despesas decorrentes da presente Lei, o Poder Executivo abrirá o crédito especial necessá- rio.
+Art. 2% - Para atender as despesas decorrentes da presente Lei, o Poder Executivo abrirá o crédito especial necessário.

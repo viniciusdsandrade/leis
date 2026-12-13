@@ -554,7 +554,7 @@ a) 70% (setenta por cento), no mínimo, do valor total devem estar representados
 
 b) os recursos remanescentes devem estar representados, isolada ou cumulativamente, por títulos da dívida pública federal, debêntures conversíveis em ações e disponibilidades.
 
-3 – Para efeito do atendimento ao disposto na alínea ―a‖ do item anterior, admite- se que posições diárias em ações se situem ao mínimo de 35% (trinta e cinco por cento) do valor total das aplicações, desde que a média dos últimos 360 (trezentos e sessenta) dias se situe ao mínimo de 70% (setenta por cento) do valor total das aplicações.(\*)
+3 – Para efeito do atendimento ao disposto na alínea ―a‖ do item anterior, admite-se que posições diárias em ações se situem ao mínimo de 35% (trinta e cinco por cento) do valor total das aplicações, desde que a média dos últimos 360 (trezentos e sessenta) dias se situe ao mínimo de 70% (setenta por cento) do valor total das aplicações.(\*)
 
 4 - Os fundos mútuos de ações resultantes da transformação ou incorporação de fundos fiscais de investimento — Decreto-Lei o. 157/67 devem observar, ainda, as seguintes condições especiais:(\*)
 

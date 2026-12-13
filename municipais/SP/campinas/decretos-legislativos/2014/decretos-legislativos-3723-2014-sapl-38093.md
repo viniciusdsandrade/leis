@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38093"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38093/38093_texto_integral.pdf"
 sha256_fonte: "7d70a1b10dd25df58c384d241b8687e5b2226914c232953a44a6cca16e711d4a"
-sha256_texto: "dc6a71c3c5f1303b96ce3459a464d85f4a7aeedf1227a6f41904971c10ee7d69"
+sha256_texto: "84f2079ff9989ecd9ff8fbbab8b2f174a3f63541cf30a55da26a4d24b28f40c9"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ CONCEDE MEDALHA DE MÉRITO FOTOGRÁFICO "HÉRCULES FLORENCE" A DÁRIO MENDES CRI
 
 A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** - Fica concedida Medalha de Mérito Fotográfi co 'Hércules Florence' a Dário Mendes Crispim da Silva, pelos relevantes serviços prestados na área da fotografi a, elevando o nome do Município de Campinas.
+**Art. 1º** - Fica concedida Medalha de Mérito Fotográfico 'Hércules Florence' a Dário Mendes Crispim da Silva, pelos relevantes serviços prestados na área da fotografia, elevando o nome do Município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue medalha, conforme especifi cação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue medalha, conforme especificação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

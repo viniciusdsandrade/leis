@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138254
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138254/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138254"
-sha256_texto: "6b08cf68f3394870b4c5c48481b12eec4c3159a38abccb243f50b91309b4bfff"
+sha256_texto: "fc51f610fffe914842ad456ea7189d927a99361bdad8bc362e91c9e55113ac72"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 137, de 20 de maio de 2024
@@ -104,7 +104,7 @@ Revogada pela Instrução Normativa RFB nº 2.121, de 15 de dezembro de 2022.
 
 consulente, sendo as análises feitas com base nas afirmações apresentadas, reservando-se sempre à administração tributária o direito de, caso necessário, averiguar no caso concreto a veracidade dos elementos nela narrados. 14. Nos termos do art. 28 da Instrução Normativa RFB nº 2.058, de 2021, a Divisão de Controle Documental e Processo Legislativo (Dileg) da Coordenação-Geral de Tributação (Cosit),
 
-anexou o Termo de Preparo à fl. 11, no qual declara que os requisitos previstos nos Capítulos I e II da citada norma encontram-se atendidos no presente processo. 15. Feitas essas ressalvas e considerando que os requisitos formais da consulta estão de acordo com o disposto na Instrução Normativa RFB nº 2.058, de 2021, passa-se à análise da consulta. 16. A dúvida da consulente refere-se à possibilidade de apurar créditos da Contribuição para o PIS/Pasep e da Cofins vinculados a dispêndios relativos (i) à contratação de empresa para empacotamento, (ii) ao frete e (iii) aos veículos utilizados para a entrega das mercadorias por ela adquiridas, empacotadas e vendidas a seus clientes. Créditos sobre insumos 17. A sistemática de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins foi instituída pelas Leis nº 10.637, de 2002, e nº 10.833, de 2003, respectivamente, e baseia- se em um sistema de creditamento exaustivo estabelecido no art. 3º dessas leis. Transcreve-se o disposto no art. 3º da Lei nº 10.833, de 2003 (grifou-se):
+anexou o Termo de Preparo à fl. 11, no qual declara que os requisitos previstos nos Capítulos I e II da citada norma encontram-se atendidos no presente processo. 15. Feitas essas ressalvas e considerando que os requisitos formais da consulta estão de acordo com o disposto na Instrução Normativa RFB nº 2.058, de 2021, passa-se à análise da consulta. 16. A dúvida da consulente refere-se à possibilidade de apurar créditos da Contribuição para o PIS/Pasep e da Cofins vinculados a dispêndios relativos (i) à contratação de empresa para empacotamento, (ii) ao frete e (iii) aos veículos utilizados para a entrega das mercadorias por ela adquiridas, empacotadas e vendidas a seus clientes. Créditos sobre insumos 17. A sistemática de apuração não cumulativa da Contribuição para o PIS/Pasep e da Cofins foi instituída pelas Leis nº 10.637, de 2002, e nº 10.833, de 2003, respectivamente, e baseia-se em um sistema de creditamento exaustivo estabelecido no art. 3º dessas leis. Transcreve-se o disposto no art. 3º da Lei nº 10.833, de 2003 (grifou-se):
 
 Lei nº 10.833, de 2003:
 
@@ -252,9 +252,9 @@ Lei nº 10.925, de 2004:
 
 **Art. 1º** Ficam reduzidas a 0 (zero) as alíquotas da contribuição para o PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social – COFINS incidentes na importação e sobre a receita bruta de venda no mercado interno de: (Vigência) (Vide Decreto nº 5.630, de 2005)
 
-I – adubos ou fertilizantes classificados no Capítulo 31, exceto os produtos de uso veterinário, da Tabela de Incidência do Imposto sobre Produtos Industrializados – TIPI, aprovada pelo Decreto nº 4.542, de 26 de dezembro de 2002, e suas matérias- primas;
+I – adubos ou fertilizantes classificados no Capítulo 31, exceto os produtos de uso veterinário, da Tabela de Incidência do Imposto sobre Produtos Industrializados – TIPI, aprovada pelo Decreto nº 4.542, de 26 de dezembro de 2002, e suas matérias-primas;
 
-II – defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias- primas;
+II – defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias-primas;
 
 III – sementes e mudas destinadas à semeadura e plantio, em conformidade com o disposto na Lei nº 10.711, de 5 de agosto de 2003, e produtos de natureza biológica utilizados em sua produção;
 
@@ -442,7 +442,7 @@ seção GASTOS APÓS A PRODUÇÃO relativa aos itens exigidos pela legislação 
 
 PRESTAÇÃO 55. Conforme salientado acima, em consonância com a literalidade do inciso II do caput do art. 3º da Lei nº 10.637, de 2002, e da Lei nº 10.833, de 2003, e nos termos decididos pela Primeira Seção do Superior Tribunal de Justiça, em regra somente podem ser considerados insumos para fins de apuração de créditos da Contribuição para o PIS/Pasep e da Cofins bens e serviços utilizados pela pessoa jurídica no processo de produção de bens e de prestação de serviços, excluindo-se do conceito os dispêndios realizados após a finalização do aludido processo, salvo exceções justificadas. 56. Destarte, exemplificativamente não podem ser considerados insumos gastos com transporte (frete) de produtos acabados (mercadorias) de produção própria entre estabelecimentos da pessoa jurídica, para centros de distribuição ou para entrega direta ao adquirente3, como: a) combustíveis utilizados em frota própria de veículos; b) embalagens para transporte de mercadorias acabadas; c) contratação de transportadoras.
 
-59. Assim, conclui-se que, em regra, somente são considerados insumos bens e serviços utilizados pela pessoa jurídica durante o processo de produção de bens ou de prestação de serviços, excluindo-se de tal conceito os itens utilizados após a finalização do produto para venda ou a prestação do serviço. Todavia, no caso de bens e serviços que a legislação específica exige que a pessoa jurídica utilize em suas atividades, a permissão de creditamento pela aquisição de insumos estende- se aos itens exigidos para que o bem produzido ou o serviço prestado possa ser disponibilizado para venda, ainda que já esteja finalizada a produção ou prestação.
+59. Assim, conclui-se que, em regra, somente são considerados insumos bens e serviços utilizados pela pessoa jurídica durante o processo de produção de bens ou de prestação de serviços, excluindo-se de tal conceito os itens utilizados após a finalização do produto para venda ou a prestação do serviço. Todavia, no caso de bens e serviços que a legislação específica exige que a pessoa jurídica utilize em suas atividades, a permissão de creditamento pela aquisição de insumos estende-se aos itens exigidos para que o bem produzido ou o serviço prestado possa ser disponibilizado para venda, ainda que já esteja finalizada a produção ou prestação.
 
 Aqui está em análise apenas a subsunção do item ao conceito de insumo (inciso II do caput do art. 3º da Lei nº 10.637, de 2002, e da Lei nº 10.833, de 2003). Nada impede que o item possa se enquadrar em outras modalidades de creditamento, como aquela estabelecido pelo inciso IX do art. 3º c/c inciso II do art. 15 da Lei nº 10.833, de 2003.
 

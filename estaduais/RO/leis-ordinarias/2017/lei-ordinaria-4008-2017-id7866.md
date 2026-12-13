@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 • ALE/RO Presidente RECEBIDO NA DITEL Em 29 / 03/2017 Horas 08 : 25 Por: Dennis DEBUTADOS Major Amarante 390 Arigolândia Porto Velho RO.
 
-LEI N° 4.008, DE 28 DE MARÇO DE 2017. Dispõe sobre o pagamento de indenização pelas instituições bancárias aos seus usuá- rios, quando atendidos em horário excedente ao limite máximo de tempo de espera, nos termos da Lei n° 3.522, de 24 de março de 2015, e dá outras providências.
+LEI N° 4.008, DE 28 DE MARÇO DE 2017. Dispõe sobre o pagamento de indenização pelas instituições bancárias aos seus usuários, quando atendidos em horário excedente ao limite máximo de tempo de espera, nos termos da Lei n° 3.522, de 24 de março de 2015, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
@@ -33,9 +33,9 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia L
 
 **Art. 3°.** Para os efeitos desta Lei, considera-se usuário da instituição bancária toda pessoa física ou jurídica que seja atendida pelos caixas, independentemente de a mesma ser ou não cliente do banco.
 
-**Art. 4°.** O usuário que se sentir prejudicado pela demora no atendimento, de posse da senha autenticada devolvida pelo caixa, deverá comunicar o fato ao gerente da insti- tuição financeira ou a qualquer outro funcionário designado para receber a reclamação, e solicitar o pagamento da indenização, que deverá ser feito no prazo máximo de 48 (qua- renta e oito) horas.
+**Art. 4°.** O usuário que se sentir prejudicado pela demora no atendimento, de posse da senha autenticada devolvida pelo caixa, deverá comunicar o fato ao gerente da instituição financeira ou a qualquer outro funcionário designado para receber a reclamação, e solicitar o pagamento da indenização, que deverá ser feito no prazo máximo de 48 (quarenta e oito) horas.
 
-**Art. 5º.** O valor da indenização será equivalente a 17 (dezessete) UPFS-RO (Unida- de Padrão Fiscal do Estado de Rondônia) vigente na data do atendimento, por cada usuá- rio atendido em horário excedente ao limite máximo de tempo de espera.
+**Art. 5º.** O valor da indenização será equivalente a 17 (dezessete) UPFS-RO (Unidade Padrão Fiscal do Estado de Rondônia) vigente na data do atendimento, por cada usuário atendido em horário excedente ao limite máximo de tempo de espera.
 
 ep.: 76.801-91T 69 3216.2816 www.ale.ro.gov.br
 

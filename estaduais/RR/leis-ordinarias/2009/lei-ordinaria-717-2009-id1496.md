@@ -83,9 +83,9 @@ i'y.y\) r--0'\_i;íj: ^<>n \*>ií:\*^ítí?í":rioj:r'•:•
 
 GOVERNO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
-XI - solicitar aos órgãos competentes o descredenciamento das organizações não- governamentais de apoio e atendimento aos idosos quando as mesmas não estiverem cumprindo as finalidades propostas e pelo uso indevido, comprovado, da aplicação dos recursos repassados; (NR)
+XI - solicitar aos órgãos competentes o descredenciamento das organizações não-governamentais de apoio e atendimento aos idosos quando as mesmas não estiverem cumprindo as finalidades propostas e pelo uso indevido, comprovado, da aplicação dos recursos repassados; (NR)
 
-XII - atuar na formulação da política de promoção e de defesa dos direitos do idoso, observada a legislação em vigor, atuando no sentido da plena inserção na vida sócio- econômica e político-cultural do Estado de Roraima, objetivando, ainda, a eliminação de preconceitos; (AC)
+XII - atuar na formulação da política de promoção e de defesa dos direitos do idoso, observada a legislação em vigor, atuando no sentido da plena inserção na vida sócio-econômica e político-cultural do Estado de Roraima, objetivando, ainda, a eliminação de preconceitos; (AC)
 
 XIII - estabelecer prioridades de atuação e definir a aplicação dos recursos públicos estaduais destinados às políticas sociais básicas de atenção ao idoso; (AC)
 
@@ -129,7 +129,7 @@ X - 01 (um) representante da Secretaria Extraordinária da Promoção Humana e D
 
 **§2°** A cada titular corresponderá um suplente, mantida a mesma representatividade. (AC)
 
-**§3°** O representante suplente substituirá o titular nas ausências e impedimentos, sucedendo- o, em caso de vacância, para completar o mandato. (AC)
+**§3°** O representante suplente substituirá o titular nas ausências e impedimentos, sucedendo-o, em caso de vacância, para completar o mandato. (AC)
 
 **§4°** O mandato dos Conselheiros será de 02 (dois) anos, permitida uma única recondução. (AC)
 

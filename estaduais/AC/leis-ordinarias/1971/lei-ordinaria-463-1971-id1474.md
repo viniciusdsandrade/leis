@@ -80,5 +80,3 @@ TOTAL ...................................................... 71.923,10
 **ALBERTO BARBOSA DA COSTA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 2

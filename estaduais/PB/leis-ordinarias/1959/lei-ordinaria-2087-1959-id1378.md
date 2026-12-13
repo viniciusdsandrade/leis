@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - I o Poder Executivo Estadual autorizado a subvencionar a Campanha Educacional de Menores, sediada em João- Pessoa - Paraíba, na importância anual de C$ 24.000,00 (vinte e quatro mil cruzeiros), em pagamentos mensais de 0ó 2.000,00 (.. dois mil cruzeiros).
 
-**Art. 29** - Fica igualmente autorizado o Poder Execu- tivo Estadual a abrir o crédito necessírio para atender à presen te Lei:
+**Art. 29** - Fica igualmente autorizado o Poder Executivo Estadual a abrir o crédito necessírio para atender à presen te Lei:
 
 **Art. 38** - Esta Lei terá vigência a começar de Janei ro de 1959, revogadas as disposições em contrário. Joao Palácio do Govêrno do Estado da Paraiba, em Pessoa, 5 de Maio de 1959; 71º da Proclemação da Repúbhica.
 

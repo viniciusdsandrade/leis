@@ -424,7 +424,7 @@ Resumo do Projeto: O Plano Anual de Cultura do Centro de Formação da Primeira 
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-267177 - Cultura ManÃ© 2027
+267177 - Cultura Mané 2027
 
 TASH PRODUCOES LTDA
 

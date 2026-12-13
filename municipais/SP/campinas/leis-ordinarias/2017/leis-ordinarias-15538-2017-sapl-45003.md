@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/45003"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/45003/45003_texto_integral.pdf"
 sha256_fonte: "8f156d4b598b923dc6607de1bf06688f37af662b13ec39998ec4de380dca1b41"
-sha256_texto: "a2b4b16cc8142ae4ad6f319788193f03a3a77985f80f0ebec6fc88de290b1c8a"
+sha256_texto: "a2ad0ead6ec17a47e61aa7387defb882724f1e9a5e8df9d4030244d212af7588"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Dispõe sobre o Conselho de Alimentação Escolar no âmbito do município de Ca
 
 O Prefeito Municipal de Campinas. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica instituído o Conselho de Alimentação Escolar - CAE do município de Campinas, órgão colegiado, de caráter fi scalizador, permanente, deliberativo e de assessoramento ao Governo Municipal, para execução do Programa Nacional de Alimentação Escolar - PNAE, nos termos da Lei Federal nº 11.947, de 16 de junho de 2009, da Resolução nº 26, de 17 de junho de 2013, e de alterações posteriores.
+**Art. 1º** Fica instituído o Conselho de Alimentação Escolar - CAE do município de Campinas, órgão colegiado, de caráter fiscalizador, permanente, deliberativo e de assessoramento ao Governo Municipal, para execução do Programa Nacional de Alimentação Escolar - PNAE, nos termos da Lei Federal nº 11.947, de 16 de junho de 2009, da Resolução nº 26, de 17 de junho de 2013, e de alterações posteriores.
 
 **Art. 2º** Compete ao Conselho de Alimentação Escolar no município de Campinas:
 
@@ -55,7 +55,7 @@ XIII - propor ao órgão de educação do Município ações inovadoras que obje
 
 XIV - elaborar o Regimento Interno, observando o disposto nesta Lei; e
 
-XV - elaborar o Plano de Ação do ano em curso e/ou subsequente, a fim de acompanhar a execução do PNAE nas escolas de sua rede de ensino, bem como nas escolas conveniadas e demais estruturas pertencentes ao Programa, contendo previsão de despesas necessárias para o exercício de suas atribuições e encaminhá- lo à EEx antes do início do ano letivo.
+XV - elaborar o Plano de Ação do ano em curso e/ou subsequente, a fim de acompanhar a execução do PNAE nas escolas de sua rede de ensino, bem como nas escolas conveniadas e demais estruturas pertencentes ao Programa, contendo previsão de despesas necessárias para o exercício de suas atribuições e encaminhá-lo à EEx antes do início do ano letivo.
 
 **§ 1º** O presidente é o responsável pela assinatura do Parecer Conclusivo do CAE; em seu impedimento legal, o vice-presidente o fará.
 
@@ -95,7 +95,7 @@ alunos e para a melhoria do rendimento escolar, em conformidade com a faixa etá
 
 I - um representante indicado pelo Poder Executivo;
 
-II - dois representantes das entidades de trabalhadores da educação e de discentes, indicados pelo respectivo órgão de representação, a serem escolhidos por meio de assembleia específica para tal fi m, registrada em ata, sendo que um deles deverá ser representado pelos docentes; e, ainda, os discentes só poderão ser indicados e eleitos quando forem maiores de dezoito anos ou emancipados;
+II - dois representantes das entidades de trabalhadores da educação e de discentes, indicados pelo respectivo órgão de representação, a serem escolhidos por meio de assembleia específica para tal fim, registrada em ata, sendo que um deles deverá ser representado pelos docentes; e, ainda, os discentes só poderão ser indicados e eleitos quando forem maiores de dezoito anos ou emancipados;
 
 III - dois representantes de pais de alunos, indicados pelos conselhos escolares, associações de pais e mestres ou entidades similares, escolhidos por meio de assembleia específica para tal fim, registrada em ata; e
 

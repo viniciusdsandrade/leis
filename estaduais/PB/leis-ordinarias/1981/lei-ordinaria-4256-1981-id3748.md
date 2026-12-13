@@ -21,7 +21,7 @@ LEI N.° 4.256 , de 03 de de 19 81 julho Dispõe sobre o Conselho de Justificaç
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O Conselho de Justificação é destinado a julgar, através de processo especial, da incapacidade do oficial da Polí- cia Militar do Estado da Paraíba para permanecer na ativa, criando-lhe, ao mesmo tempo, condições para se justificar.
+**Art. 1°** - O Conselho de Justificação é destinado a julgar, através de processo especial, da incapacidade do oficial da Polícia Militar do Estado da Paraíba para permanecer na ativa, criando-lhe, ao mesmo tempo, condições para se justificar.
 
 Parágrafo Único - O Conselho de Justificação pode tam bém ser aplicado ao oficial da reserva remunerada ou reformado, presumi - velmente incapaz de permanecer na situação de inatividade em que se encon tra.
 
@@ -41,11 +41,11 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 07/ 07 / 1082 Aquedis
 
 fl. 2.
 
-III - Afastado do Cargo, na forma do Estatuto dos Policiais Militares, por se tornar incompatível com o mesmo ou demonstrar incapacidade no exercício de funções policiais militares a ele inerentes, salvo se o afas- tamento é decorrência de fatos que motivam sua submissão a processo.
+III - Afastado do Cargo, na forma do Estatuto dos Policiais Militares, por se tornar incompatível com o mesmo ou demonstrar incapacidade no exercício de funções policiais militares a ele inerentes, salvo se o afastamento é decorrência de fatos que motivam sua submissão a processo.
 
 IV - Condenado por crime de natureza dolosa, não previsto na legislação especial concernente à Segurança Nacional, em Tribunal Civil ou Mi litar, à pena restritiva da liberdade individual até 02 (dois) anos, tão logo transite em julgado a sentença; ou
 
-V - Pertencente a partido político ou associação que exer- çam atividades prejudiciais ou perigosas à Segurança Nacional, suspensos ou dissolvidos por força de disposição legal ou decisão judicial. Parágrafo Unico - E considerado entre outros, pa- ra efeitos desta lei, pertencentes a partido ou associação, a que se refere este artigo, o oficial da Polícia Militar, que, osten- siva ou clandestinamente:
+V - Pertencente a partido político ou associação que exerçam atividades prejudiciais ou perigosas à Segurança Nacional, suspensos ou dissolvidos por força de disposição legal ou decisão judicial. Parágrafo Unico - E considerado entre outros, para efeitos desta lei, pertencentes a partido ou associação, a que se refere este artigo, o oficial da Polícia Militar, que, ostensiva ou clandestinamente:
 
 a) estiver inscrito como membro;
 
@@ -55,7 +55,7 @@ c) realizar propaganda de suas doutrinas; ou,
 
 d) colaborar, por qualquer forma, mas sempre de modo inequi voco ou doloso, em suas atividades.
 
-**Art. 3°** - 0 oficial da ativa da Polícia Militar, ao ser submetido a Conselho de Justificação, é afastado do exer- cício de suas funções:
+**Art. 3°** - 0 oficial da ativa da Polícia Militar, ao ser submetido a Conselho de Justificação, é afastado do exercício de suas funções:
 
 I - Automaticamente, nos casos dos ítens IV e V do Art. 2º; e
 
@@ -65,13 +65,13 @@ II - A critério do Comandante-Geral da Polícia Militar, no caso do item I do A
 
 **§ 1°** - O Comandante-Geral da Polícia Militar do Estado da Paraíba, com base nos antecedentes do oficial a ser jul gado e na natureza ou rarta ue consistencia dos fatos argüídos, pode considerar, desde logo, improcedente a acusação e indeferir,
 
-fl. 3. em consequência, o pedido de nomeação do Conselho de Justifica- ção.
+fl. 3. em consequência, o pedido de nomeação do Conselho de Justificação.
 
-**§ 2º** - O indeferimento do pedido de nomeação do Conselho de Justificação, devidamente fundamentado, deve ser pu- blicado em Boletim do Comando Geral e transcrito nos assentamen- tos do oficial, se este e da ativa.
+**§ 2º** - O indeferimento do pedido de nomeação do Conselho de Justificação, devidamente fundamentado, deve ser publicado em Boletim do Comando Geral e transcrito nos assentamentos do oficial, se este e da ativa.
 
-**Art. 5º** - O Conselho de Justificação é compos- to de 03 (três) oficiais da ativa, de posto superior ao do justi ficante, da Polícia Militar a que pertence o justificado.
+**Art. 5º** - O Conselho de Justificação é composto de 03 (três) oficiais da ativa, de posto superior ao do justi ficante, da Polícia Militar a que pertence o justificado.
 
-**§ 1º** - O membro mais antigo do Conselho de Jus tificação, no mínimo um oficial superior da ativa, é o presiden- te, o que se lhe segue em antiguidade é o interrogante e relator, e o mais moderno, o escrivão.
+**§ 1º** - O membro mais antigo do Conselho de Jus tificação, no mínimo um oficial superior da ativa, é o presidente, o que se lhe segue em antiguidade é o interrogante e relator, e o mais moderno, o escrivão.
 
 **§ 2°** - Não podem fazer parte do Conselho de Justificação:
 
@@ -81,35 +81,35 @@ b) os oficiais que tenham entre si, com o acusador ou com o acusado, parentesco 
 
 c) os oficiais subalternos.
 
-**§ 3º** - Quando o justificante é oficial superi- or do último posto, os membros do Conselho de Justificação serão nomeados dentre os oficiais daquele posto, da ativa ou na inati- vidade, mais antigos que o justificante.
+**§ 3º** - Quando o justificante é oficial superior do último posto, os membros do Conselho de Justificação serão nomeados dentre os oficiais daquele posto, da ativa ou na inatividade, mais antigos que o justificante.
 
 **§ 4°** - Quando o justificante é oficial da re - serva remunerada ou reformado, um dos membros do Conselho de Jus tificação pode ser da reserva remunerada.
 
-**Art. 6°** - O Conselho de Jsutificação funciona sempre com a totalidade de seus membros, em local onde a autori- dade nomeante julgue melhor indicado para a apuração do fato.
+**Art. 6°** - O Conselho de Jsutificação funciona sempre com a totalidade de seus membros, em local onde a autoridade nomeante julgue melhor indicado para a apuração do fato.
 
 **Art. 7º** - Reunido o Conselho de Justificação, convocado previamente por seu presidente, em local, dia e hora designados com antecedência, presente o justificante, o presiden te manda proceder à leitura e à autuação dos documentos que cons
 
-fl. 4. tituiram o ato de nomeação do Conselho; em seguida, ordena a qua lificação e o interrogatório do justificante, o que é reduzido a auto, assinado por todos os membros do Conselho e pelo justifi- cante, fazendo-se a juntada de todos os documentos por este ofe- recidos. Paragrafo Onico - Quando o justificante e ofi- cial da reserva remunerada ou reformado e não é localizado ou dei xa de atender à intimação por escrito para comparecer perante o Conselho de Justificação:
+fl. 4. tituiram o ato de nomeação do Conselho; em seguida, ordena a qua lificação e o interrogatório do justificante, o que é reduzido a auto, assinado por todos os membros do Conselho e pelo justificante, fazendo-se a juntada de todos os documentos por este oferecidos. Paragrafo Onico - Quando o justificante e oficial da reserva remunerada ou reformado e não é localizado ou dei xa de atender à intimação por escrito para comparecer perante o Conselho de Justificação:
 
 a) a intimação é publicada em órgão de divulgação na área de domicílio do justificante, fixado o prazo de 15 (quinze) dias; e
 
 b) o processo corre à revelia se o justificante não atender à publicação, no prazo de 15 (quinze) dias.
 
-**Art. 8°** - Aos membros do Conselho de Justifica ção, é lícito reperguntar ao justificante e às testemunhas, so- bre o objeto da acusação e propor diligências para o esclareci- mento dos fatos.
+**Art. 8°** - Aos membros do Conselho de Justifica ção, é lícito reperguntar ao justificante e às testemunhas, sobre o objeto da acusação e propor diligências para o esclarecimento dos fatos.
 
 **Art. 9°** - Ao justificante é assegurada ampla de fesa, tendo ele, após o interrogatório, prazo de 05 (cinco) dias para oferecer suas razões por escrito, devendo o Conselho de Jus tificação fornecer-lhe o libelo acusatório, onde se contenha com minúncias o relato dos fatos e a descrição dos atos que lhe são imputados.
 
-**§ 1°** - 0 justificante deve estar presente a to das as sessões do Conselho de Justificação, exceto à sessão se- creta de deliberação do relatório.
+**§ 1°** - 0 justificante deve estar presente a to das as sessões do Conselho de Justificação, exceto à sessão secreta de deliberação do relatório.
 
-**§ 2°** - Em sua defesa, pode o justificante re- querer a produção, perante o Conselho de Justificação, de todas as provas permitidas no Codigo de Processo Penal Militar.
+**§ 2°** - Em sua defesa, pode o justificante requerer a produção, perante o Conselho de Justificação, de todas as provas permitidas no Codigo de Processo Penal Militar.
 
-**§ 3°** - As provas a serem realizadas mediante Carta Precatória, são efetuadas por intermedio da autoridade po- licial-militar ou, na falta desta, da autoridade judiciária lo- cal.
+**§ 3°** - As provas a serem realizadas mediante Carta Precatória, são efetuadas por intermedio da autoridade policial-militar ou, na falta desta, da autoridade judiciária local.
 
-**Art. 10** - o Conselho de Justificação pode in- quirir o acusador ou receber, por escrito, seus esclarecimentos
+**Art. 10** - o Conselho de Justificação pode inquirir o acusador ou receber, por escrito, seus esclarecimentos
 
 fl. 5. ouvindo, posteriormente, a respeito, o justificante.
 
-**Art. 11** - O Conselho de Justificação dispõe de um prazo de 30 (trinta) dias, a contar da data de sua nomeação, para a conclusão de seus trabalhos, inclusive remessa do relató- rio. Parágrafo Onico - O Comandante-Geral da Polícia Militar do Estado da Paraíba, por motivos excepcionais, a requeri mento do Presidente do Conselho de Justificação, pode prorrogar até 20 (vinte) dias, o prazo de conclusão dos trabalhos.
+**Art. 11** - O Conselho de Justificação dispõe de um prazo de 30 (trinta) dias, a contar da data de sua nomeação, para a conclusão de seus trabalhos, inclusive remessa do relatório. Parágrafo Onico - O Comandante-Geral da Polícia Militar do Estado da Paraíba, por motivos excepcionais, a requeri mento do Presidente do Conselho de Justificação, pode prorrogar até 20 (vinte) dias, o prazo de conclusão dos trabalhos.
 
 **Art. 12** - Realizadas todas as diligências, o Conselho de Justificação passa a deliberar, em sessão secreta, so bre o relatório a ser redigido.
 
@@ -117,15 +117,15 @@ fl. 5. ouvindo, posteriormente, a respeito, o justificante.
 
 a) é ou não, culpado da acusação que lhe foi feita; ou
 
-b) no caso do ítem II do Art. 2°, está ou não, sem habi- litação para o acesso, em caráter definitivo; ou,
+b) no caso do ítem II do Art. 2°, está ou não, sem habilitação para o acesso, em caráter definitivo; ou,
 
-c) no caso do ítem IV do Art. 2°, levados em considera- ção os preceitos de aplicação de pena prevista no Código Penal Militar, está, ou não, incapaz de permanecer na ativa ou na situação em que se encontra na inatividade.
+c) no caso do ítem IV do Art. 2°, levados em consideração os preceitos de aplicação de pena prevista no Código Penal Militar, está, ou não, incapaz de permanecer na ativa ou na situação em que se encontra na inatividade.
 
-**§ 2°** - A deliberação do Conselho de Justifica- ção é tomada por maioria de votos de seus membros.
+**§ 2°** - A deliberação do Conselho de Justificação é tomada por maioria de votos de seus membros.
 
 **§ 3°** - Quando houver voto vencido, é facultada sua justificação por escrito.
 
-**§ 4º** - Elaborado o relatório, com um termo de encerramento o Conselho de Justificação remete o processo ao Co- mandante Geral da Polícia Militar do Estado da Paraíba.
+**§ 4º** - Elaborado o relatório, com um termo de encerramento o Conselho de Justificação remete o processo ao Comandante Geral da Polícia Militar do Estado da Paraíba.
 
 **Art. 13** - Recebidos os autos do Processo do Con selho de Justificação, o Comandante Geral da Polícia Militar, den tro do prazo de 20 (vinte) dias, aceitando ou não, seu julgamento e, neste último caso, justificando os motivos de seu despacho, de termina:
 
@@ -133,19 +133,19 @@ c) no caso do ítem IV do Art. 2°, levados em considera- ção os preceitos de 
 
 I - O arquivamento do processo, se considera proceden te a justificação.
 
-II - Aplicação de pena disciplinar, se considera trans- gressão disciplinar a razão pela qual o oficial foi julgado culpado.
+II - Aplicação de pena disciplinar, se considera transgressão disciplinar a razão pela qual o oficial foi julgado culpado.
 
 III - Na forma do Estatuto dos Policiais-Militares, a ado ção das providências necessárias à transferência para a reserva remunerada, pe lo Governador do Estado, se o oficial for considerado não habilitado para o acesso em caráter definitivo.
 
-IV - A remessa do processo ao auditor competente, se con sidera crime ou contravenção penal a razão pela qual o oficial foi considera- do culpado.
+IV - A remessa do processo ao auditor competente, se con sidera crime ou contravenção penal a razão pela qual o oficial foi considerado culpado.
 
 V - A remessa do processo ao Tribunal de Justiça do Es tado da Paraíba; ou,
 
 a) se a razão pela qual o oficial foi julgado culpado, está prevista nos ítens I, III e V do Art. 2º; e
 
-b) se, pelo crime cometido, previsto no item IV do Art. 2°, o oficial foi julgado incapaz de permanecer na ativa ou na inatividade. Parágrafo Unico - O despacho que julgou proceden- te a justificação deve ser publicado oficialmente e transcrito nos assentamentos do oficial, se este é da ativa.
+b) se, pelo crime cometido, previsto no item IV do Art. 2°, o oficial foi julgado incapaz de permanecer na ativa ou na inatividade. Parágrafo Unico - O despacho que julgou procedente a justificação deve ser publicado oficialmente e transcrito nos assentamentos do oficial, se este é da ativa.
 
-**Art. 14** - É da competência do Tribunal de Jus tiça do Estado julgar, em instância única, os processos oriundos do Conselho de Justificação, a ele remetidos pelo Comandante Ge- ral da Policia Militar.
+**Art. 14** - É da competência do Tribunal de Jus tiça do Estado julgar, em instância única, os processos oriundos do Conselho de Justificação, a ele remetidos pelo Comandante Geral da Policia Militar.
 
 **Art. 15** - No Tribunal de Justiça do Estado,dis tribuído o processo, é o mesmo relatado por um dos seus membros que, antes, deve abrir prazo de 05 (cinco) dias para a defesa se manifestar por escrito sobre a decisão do Conselho de Justifica - ção. Parágrafo Unico - Concluída esta fase, e o processo submetido a julgamento.
 

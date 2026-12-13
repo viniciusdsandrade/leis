@@ -41,7 +41,7 @@ visto no art. 43, II e III da Lei n2 4.320, de 17.03.64.
 
 GOVERNO DO ESTADO DE RORAIMA
 
-**Art. 42** - Fica o Poder Executivo autorizado a abrir crédito suplementar, no decorrer do exercício financeiro de 1991, ate o limite de 50% (cinqüenta por cento) do total da despesja fi xada nesta Lei, e vincular o valor de Cr$ 600.000.000,00 (Seiscen- tos milhões de cruzeiros) para abertura de crédito suplementar em favor da Assembléia Legislativa, fazendo uso dos recursos previs tos no art. 43, parágrafo 12, da Lei n2 4.320, de 17 de março de 1964.
+**Art. 42** - Fica o Poder Executivo autorizado a abrir crédito suplementar, no decorrer do exercício financeiro de 1991, ate o limite de 50% (cinqüenta por cento) do total da despesja fixada nesta Lei, e vincular o valor de Cr$ 600.000.000,00 (Seiscentos milhões de cruzeiros) para abertura de crédito suplementar em favor da Assembléia Legislativa, fazendo uso dos recursos previs tos no art. 43, parágrafo 12, da Lei n2 4.320, de 17 de março de 1964.
 
 **Art. 52** - Esta LEI entrará em vigor na data de sua
 

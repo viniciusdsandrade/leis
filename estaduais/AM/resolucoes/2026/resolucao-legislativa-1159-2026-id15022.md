@@ -49,9 +49,9 @@ p) responsabilidade por apurar maus-tratos, abandonos e descasos com animais;
 
 q) intervir administrativamente e/ou judicialmente nas modalidades de intervenção de terceiro admitidas no ordenamento brasileiro, sempre que houver oportunidade e conveniência;
 
-r) realizar a fiscalização autônoma ou em conjunto com as autoridades públicas de animais domésticos, silvestres ou exóticos em situação de maus- tratos ou que estejam em desconformidade com a legislação ambiental;
+r) realizar a fiscalização autônoma ou em conjunto com as autoridades públicas de animais domésticos, silvestres ou exóticos em situação de maus-tratos ou que estejam em desconformidade com a legislação ambiental;
 
-s) realizar ou auxiliar na captura, contenção, transporte e destinação de fauna doméstica, silvestre nativa ou exótica, em situação de vulnerabilidade, maus- tratos ou que estejam em desconformidade com a legislação ambiental;
+s) realizar ou auxiliar na captura, contenção, transporte e destinação de fauna doméstica, silvestre nativa ou exótica, em situação de vulnerabilidade, maus-tratos ou que estejam em desconformidade com a legislação ambiental;
 
 t) promover convênios, acordos de cooperação técnica ou parcerias com organizações não governamentais e profissionais correlacionados as áreas de atuação;
 

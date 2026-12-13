@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 a) de Cr$ 19. 000 (dezenove mil cruzeiros) a Maria Antônia da Conceição, viúva de João Alexandre Gonçalves, soldado da Polícia Militar do Estado, e seus filhos menores José Alexandre Gonçalves e Maria Alexandre Gonçalves;
 
-b) de Cr$ 21.000 (vinte e um mil cruzeiros) a Iva Fe- lix da Costa, viúva de José Costa Filho, soldado da Polícia Militar do Estado, e seus filhos menores Mirte Felix da Costa, Edgard Felix da Costa e Caubi Fe lix da Costa;
+b) de Cr$ 21.000 (vinte e um mil cruzeiros) a Iva Felix da Costa, viúva de José Costa Filho, soldado da Polícia Militar do Estado, e seus filhos menores Mirte Felix da Costa, Edgard Felix da Costa e Caubi Fe lix da Costa;
 
 c) de Cr$ 25. 000 (vinte e cinco mil cruzeiros) a Rita Maria Araújo de Souza, viúva de Manoel Balbino de Souza, Sargento da Polí - cia Militar do Estado, e seus filhos menores João Batista de Souza, Edvaldo
 
@@ -33,17 +33,17 @@ c) de Cr$ 25. 000 (vinte e cinco mil cruzeiros) a Rita Maria Araújo de Souza, v
 
 - 2 - Balbino de Souza, Carlos Antônio de Souza, Maria de Lourdes Balbino e Jo sé Balbino de Souza;
 
-d) de Cr$ 19. 000 (dezenove mil cruzeiros) a Maria de Lourdes Albuquerque, viúva de Vital Barbosa do Nascimento, Cabo da Po lícia Militar do Estado, e seus filhos menores Lucenar Albuquerque do Nas- cimento e Francimar Albuquerque do Nascimento;
+d) de Cr$ 19. 000 (dezenove mil cruzeiros) a Maria de Lourdes Albuquerque, viúva de Vital Barbosa do Nascimento, Cabo da Po lícia Militar do Estado, e seus filhos menores Lucenar Albuquerque do Nascimento e Francimar Albuquerque do Nascimento;
 
-e) de Cr$ 21.000 (vinte e um mil cruzeiros) a Ma- ria José dos Santos, viúva de José Martiniano dos Santos, soldado da Polí - cia Militar do Estado, e seus filhos menores Vera Lúcia dos Santos, José E veraldo dos Santos e Severino José dos Santos;
+e) de Cr$ 21.000 (vinte e um mil cruzeiros) a Maria José dos Santos, viúva de José Martiniano dos Santos, soldado da Polí - cia Militar do Estado, e seus filhos menores Vera Lúcia dos Santos, José E veraldo dos Santos e Severino José dos Santos;
 
 f) na base do valor mensal dos vencimentos de um Cabo da Polícia Militar do Estado a Maria José Lira dos Santos, viúva d o Cabo Joao Felipe dos Santos, e suas filhas menores Maria do Livramento Santos e Maria das Neves Felipe;
 
 g) de Cr$ 19. 000 (dezenove mil cruzeiros) a Severi- na Martins dos Santos, viúva de Manoel Ferreira Vaz II, Soldado da Polícia Militar do Estado, e seus filhos menores José e Paulo;
 
-h) de Cr$ 17.000 (dezessete mil cruzeiros) a Belar- mina Peixoto de Lima, viúva de Manoel Bezerra de Lima, Soldado da Polí - cia Militar do Estado, e sua filha menor Maria de Fátima Ferreira;
+h) de Cr$ 17.000 (dezessete mil cruzeiros) a Belarmina Peixoto de Lima, viúva de Manoel Bezerra de Lima, Soldado da Polí - cia Militar do Estado, e sua filha menor Maria de Fátima Ferreira;
 
-i) de Cr$ 15. 000 (quinze mil cruzeiros) a Maria Es- ter de Souza, viúva de Antônio Inácio da Silva, Sargento da Polícía Militar do Estado;
+i) de Cr$ 15. 000 (quinze mil cruzeiros) a Maria Ester de Souza, viúva de Antônio Inácio da Silva, Sargento da Polícía Militar do Estado;
 
 j) na base do valor mensal dos vencimentos de um
 
@@ -87,4 +87,4 @@ d) de mais de 120 mº até 200 m2 0,12
 
 e) de mais de 200 mº até 300 mº 0,15
 
-f) de mais de 300 mº por 30 m' ou fração que acrescer . 0-01 110TAS: 1ª. A taxa não incide sobre o imóvel residencial de taipa ou de, vila, do tipo popular o assemelhado; 2ª. A taxa e reduzida de 50% quando o proprieta- rio residir no imovel ou cuando se tratar de ing val ocupado por clube diversional;, 3ª, A taxa se ra cobrada no triplo, quando ,o inovel for utili- zado como deposito de inflamaveis ou explosivo de qualquer natureza; 4ª. A taxa nao sera cobra- da no municipio onde nao houver o serviço de ex' tinção de incêndio, posto a disposição do contri buinte polo Estado.
+f) de mais de 300 mº por 30 m' ou fração que acrescer . 0-01 110TAS: 1ª. A taxa não incide sobre o imóvel residencial de taipa ou de, vila, do tipo popular o assemelhado; 2ª. A taxa e reduzida de 50% quando o proprietario residir no imovel ou cuando se tratar de ing val ocupado por clube diversional;, 3ª, A taxa se ra cobrada no triplo, quando ,o inovel for utilizado como deposito de inflamaveis ou explosivo de qualquer natureza; 4ª. A taxa nao sera cobrada no municipio onde nao houver o serviço de ex' tinção de incêndio, posto a disposição do contri buinte polo Estado.

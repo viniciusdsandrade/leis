@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 4.809 , de 08 de ABRIL de 1986 Cria cargos para instalação da Comarca de Alhandra, de primeira en- trância, e dá outras providências.
+LEI N.º 4.809 , de 08 de ABRIL de 1986 Cria cargos para instalação da Comarca de Alhandra, de primeira entrância, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Para a instalação e funcionamento da Comar- ca de Alhandra, criada pelo Art. 29, da Lei n° 4.685, de 13 de fevereiro de 1985, ficam criados os seguintes cargos: a - um cargo de Juiz de Direito, simbolo PJ-1; b - um cargo de Promotor de Justiça, símbolo PJ-1;
+**Art. 18** - Para a instalação e funcionamento da Comarca de Alhandra, criada pelo Art. 29, da Lei n° 4.685, de 13 de fevereiro de 1985, ficam criados os seguintes cargos: a - um cargo de Juiz de Direito, simbolo PJ-1; b - um cargo de Promotor de Justiça, símbolo PJ-1;
 
 c - um cargo de Tabelião Público, Judicial e Notas, Es crivão do Cível, Órfão e seus anexos, do Crime, Ju ri e Execuções Criminais, Títulos e Documentos, O- ficial de Protestos e Letras e Oficial do Registro de Imóveis; d - dois cargos de Oficial de Justiça, Código PCJ-614; e - um cargo de Distribuidor; f - um cargo de Porteiro dos Auditórios; g - um cargo de Avaliador; h - um cargo de Contador e Partidor;
 

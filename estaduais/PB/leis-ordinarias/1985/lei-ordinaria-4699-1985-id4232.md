@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **§ 29** - O abono de que trata este artigo será pago a
 
-título de Complementação Salarial, e prevalecerá até a concessão do rea- justamento semestral subsequente ao da fixação do salário mínimo federal.
+título de Complementação Salarial, e prevalecerá até a concessão do reajustamento semestral subsequente ao da fixação do salário mínimo federal.
 
 **Art. 2º** - O benefício previsto nesta lei, afora a sujeição do desconto previdenciário, não servirá de base-de-cálculo para qualquer vantagem e nem será incorporado ao vencimento, salário ou pro - vento.
 
@@ -35,6 +35,6 @@ título de Complementação Salarial, e prevalecerá até a concessão do rea- j
 
 PUBLICADO NO D. OHEIAL DESTA DATA Em 18 / maia / 1935. Luleide
 
-**Art. 4º** - Fica o Poder Executivo autorizado a abrir ao Orçamento do Poder Legislativo, no corrente exercício, crédito suplementar de até Cr$ 900.000.000 (novecentos milhões de cruzeiros) para ocorrer à cobertura das despesas decorrentes des- ta Lei, correndo, nos anos subsequentes, à conta das dotações orça mentárias dos exercícios em que vierem a ocorrer.
+**Art. 4º** - Fica o Poder Executivo autorizado a abrir ao Orçamento do Poder Legislativo, no corrente exercício, crédito suplementar de até Cr$ 900.000.000 (novecentos milhões de cruzeiros) para ocorrer à cobertura das despesas decorrentes desta Lei, correndo, nos anos subsequentes, à conta das dotações orça mentárias dos exercícios em que vierem a ocorrer.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de maio de 1985; 978 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças

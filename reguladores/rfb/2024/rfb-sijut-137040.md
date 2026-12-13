@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137040
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137040/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137040"
-sha256_texto: "52bf90dfdbe152c345d18835ec42e88bfb2105570bc2d5ab6d3d37b57df12a50"
+sha256_texto: "6dc406275af23d60eed3e42498e509c5606a1e5a80d1e9ac05780c525854aedb"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98063, de 26 de março de 2024
@@ -134,7 +134,7 @@ Decreto nº 435, de 1992, e atualizadas pela Instrução Normativa RFB nº 2.169
 
 ORDEM DE INTIMAÇÃO
 
-Com base no relatório e fundamentação acima, a presente Solução de Consulta foi aprovada, nos termos do art. 48 da Lei nº 9.430, de 27 de dezembro de 1996, pela 2ª Turma, constituída pela Portaria RFB nº 1.921, de 13 de abril de 2017, à sessão de 26 de março de 2024. Divulgue-se e publique- se nos termos do art. 44 da Instrução Normativa RFB nº 2.057, de 9 de dezembro de 2021. Remeta-se o presente processo à unidade de jurisdição para ciência do interessado e demais providências cabíveis.
+Com base no relatório e fundamentação acima, a presente Solução de Consulta foi aprovada, nos termos do art. 48 da Lei nº 9.430, de 27 de dezembro de 1996, pela 2ª Turma, constituída pela Portaria RFB nº 1.921, de 13 de abril de 2017, à sessão de 26 de março de 2024. Divulgue-se e publique-se nos termos do art. 44 da Instrução Normativa RFB nº 2.057, de 9 de dezembro de 2021. Remeta-se o presente processo à unidade de jurisdição para ciência do interessado e demais providências cabíveis.
 
 (Assinado Digitalmente) (Assinado Digitalmente) DIVINO DEONIR DIAS BORGES ROBERTO COSTA CAMPOS AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL AUDITOR-FISCAL DA RECEITA FEDERAL DO BRASIL MEMBRO MEMBRO
 

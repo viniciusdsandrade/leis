@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2.461 de 12 de utubro de 19 61 Reconhece de utilidade publi- ca e autoriza o Govêrno do Estado conceder subvenção à "Casa da Mae Po- bre", de Itabaiana.
+LEI N. 2.461 de 12 de utubro de 19 61 Reconhece de utilidade publica e autoriza o Govêrno do Estado conceder subvenção à "Casa da Mae Pobre", de Itabaiana.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legialativo deoreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a "Ca- sa da Mãe Pobre", de Itabaiana.
+**Art. 18** - Fica reconhecida de utilidade pública a "Casa da Mãe Pobre", de Itabaiana.
 
-**Art. 28** - Fica o Govêrno do Estado autorizado a conce- der à instituição referida no art. 1ª, uma subvenção anual de até ($500.000,00(quinhentos mil cruzeiros), e a abrir o crédito espe - cial necessário ao atendimento da presente Lei.
+**Art. 28** - Fica o Govêrno do Estado autorizado a conceder à instituição referida no art. 1ª, uma subvenção anual de até ($500.000,00(quinhentos mil cruzeiros), e a abrir o crédito espe - cial necessário ao atendimento da presente Lei.
 
 **Art. 38** - Revogadas as disposições em contrário, esta
 

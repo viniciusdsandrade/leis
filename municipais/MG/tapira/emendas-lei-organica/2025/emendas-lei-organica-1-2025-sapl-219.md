@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tapira.mg.leg.br/norma/219"
 fonte_texto: "https://sapl.tapira.mg.leg.br/media/sapl/public/normajuridica/2025/219/processado_emenda_a_lei_organica_n_01-2025.pdf"
 sha256_fonte: "68e026021ab14ca0f05e66debd3379dcc45bf7443a76bf6d285d82a3413e0008"
-sha256_texto: "e137a591fbf8528219472f181e6efd0b9e7a874b8dc77fbafd22613ec6b1d090"
+sha256_texto: "029bb211b918267391c85e4f7ae4999da3f0f96f29d6d36bcf27d2ebd21f979f"
 baixado_em: "2026-10-15"
 ---
 
@@ -57,7 +57,7 @@ Tapira, 13 de outubro de 2025.
 
 Luiz Carlos Lira Júnior Presidente
 
-Ana Paula de Souza Ferreira Melo Vice- presidente
+Ana Paula de Souza Ferreira Melo Vice-presidente
 
 Gula E ops Primeiro Secretário
 

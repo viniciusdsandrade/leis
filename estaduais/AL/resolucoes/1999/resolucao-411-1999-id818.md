@@ -15,10 +15,10 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-D.O. 26/02/99 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 411 de 25 de FEVEREIRO de 19 99. ACRESCENTA INCISO AO ART. 24 DA RESO- LUÇÃO N° 369, DE 11 DE JANEIRO DE 1993.
+D.O. 26/02/99 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 411 de 25 de FEVEREIRO de 19 99. ACRESCENTA INCISO AO ART. 24 DA RESOLUÇÃO N° 369, DE 11 DE JANEIRO DE 1993.
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Regislativo decreta e promulga a seguinte resolução:
 
-**Art. 19** - O Art. 24 da Resolução nº 369, de 11 de janeiro de 1993, que institui o regimento interno deste Poder passa a vi- gorar acrescido do inciso X, com a seguinte redação: "X - Assinar, juntamente com o Presidente e o 1º Secretário, toda movimentação financeira da Assembléia Legislativa."
+**Art. 19** - O Art. 24 da Resolução nº 369, de 11 de janeiro de 1993, que institui o regimento interno deste Poder passa a vigorar acrescido do inciso X, com a seguinte redação: "X - Assinar, juntamente com o Presidente e o 1º Secretário, toda movimentação financeira da Assembléia Legislativa."
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Ma ceió, 25 de fevereiro de 1999. COSTA Presidenta PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA ESTADU- AL, em Maceió, 25 de fevergiro de 1999. JOTA DUARTE Diretor-Geral
+**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Ma ceió, 25 de fevereiro de 1999. COSTA Presidenta PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 25 de fevergiro de 1999. JOTA DUARTE Diretor-Geral

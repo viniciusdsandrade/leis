@@ -22,7 +22,7 @@ RESOLUÇÃO N.º 03, DE 18 DE JUNHO DE 1987
 
 Correlação • Revogada pela Resolução nº 03, de 1991
 
-Dispõe sobre a criação de Câmaras Técnicas de Zoneamento ecológico- econômico
+Dispõe sobre a criação de Câmaras Técnicas de Zoneamento ecológico-econômico
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe conferem o Artigo 9º, do Decreto nº 88.351, de 1º de junho de 1983, com a redação dada pelo Decreto nº 93.630, de 28 de novembro de 1986 e Artigo 10, de seu creto nº 93.630, de 28 de novembro de 1986 e Artigo 1º, do seu Regimento Interno, RESOLVE:
 

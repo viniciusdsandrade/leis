@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4390"
 data: 2018-09-28
-ementa: "ALTERA O ARTIGO 2º DA LEI Nº 2.165, DE 28 DE OUTUBRO DE 2009, QUE &#8220;DISPÕE SOBRE A CONCESSÃO DE ADICIONAL DE INSALUBRIDADE, DE PERICULOSIDADE E DE ATIVIDADE PENOSA AOS SERVIDORES PÚBLICOS DA ADMINISTRAÇÃO DIRETA, DAS AUTARQUIAS E DAS FUNDAÇÕES PÚBLICAS DO ESTADO&#8221;."
+ementa: "ALTERA O ARTIGO 2º DA LEI Nº 2.165, DE 28 DE OUTUBRO DE 2009, QUE “DISPÕE SOBRE A CONCESSÃO DE ADICIONAL DE INSALUBRIDADE, DE PERICULOSIDADE E DE ATIVIDADE PENOSA AOS SERVIDORES PÚBLICOS DA ADMINISTRAÇÃO DIRETA, DAS AUTARQUIAS E DAS FUNDAÇÕES PÚBLICAS DO ESTADO”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
 fonte: "https://sapl.al.ro.leg.br/norma/8563"
@@ -33,9 +33,9 @@ Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2018, 130º da 
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3170593 e o código CRC E8DA7EA8.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3170593 e o código CRC E8DA7EA8.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3650894&infr… 1/2
 

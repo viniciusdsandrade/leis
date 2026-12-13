@@ -119,7 +119,7 @@ III – capacitação profissional adequada ao mercado de trabalho.
 
 **Parágrafo único.** Ao aprendiz com idade inferior a 18 (dezoito) anos é assegurado o respeito à sua condição peculiar de pessoa em desenvolvimento.
 
-**Art. 9º** Consideram-se pessoas jurídicas qualificadas em formação técnico- profissional metódica:
+**Art. 9º** Consideram-se pessoas jurídicas qualificadas em formação técnico-profissional metódica:
 
 I – os Serviços Nacionais de Aprendizagem, assim identificados;
 
@@ -163,11 +163,11 @@ art. 9º desta Lei.
 
 I – a pessoa jurídica sem fins lucrativos, simultaneamente ao desenvolvimento do programa de aprendizagem, assume a condição de empregador, com todos os ônus dela decorrente, assinando a Carteira de Trabalho e Previdência Social (CTPS) do aprendiz e anotando, no espaço destinado ás anotações gerais, a informação de que o contrato de trabalho decorre de instrumento especifico firmado com a Administração Pública direta ou indireta, autárquica e fundacional Estadual para efeito do cumprimento de sua cota percentual de aprendizagem;
 
-II – a Administração Pública direta ou indireta, autárquica e fundacional Estadual assume a obrigação de proporcionar ao aprendiz a experiência pratica para formação técnico- profissional metódica a que este será submetido.
+II – a Administração Pública direta ou indireta, autárquica e fundacional Estadual assume a obrigação de proporcionar ao aprendiz a experiência pratica para formação técnico-profissional metódica a que este será submetido.
 
 **Art. 14.** Para a consecução dos objetivos do programa de que trata a presente lei fica, portanto, toda Administração Pública direta ou indireta, autárquica e fundacional Estadual autorizada, desde já, a firmar convênios ou instrumentos previstos no § 2º, do art. 13, respeitadas as disposições das legislações federal e estadual.
 
-**Art. 15.** Ao aprendiz, salvo condição mais favorável, será garantido o salário- mínimo hora.
+**Art. 15.** Ao aprendiz, salvo condição mais favorável, será garantido o salário-mínimo hora.
 
 **§ 1º.** Entende-se por condição mais favorável aquele fixado no contrato de aprendizagem onde se especifique o salário mais favorável ao aprendiz.
 
@@ -211,7 +211,7 @@ VII – desempenho insuficiente ou inadaptação do aprendiz.
 
 **Art. 21.** Para efeito das hipóteses descritas nos incisos do caput do artigo anterior desta lei. serão observadas as seguintes disposições:
 
-I – o desempenho insuficiente ou inadaptação do aprendiz referente as atividades do programa de aprendizagem será caracterizado mediante laudo ou relatório detalhado e fundamentado de avaliação elaborado pela pessoa jurídica qualificada em formação técnico- profissional metódica;
+I – o desempenho insuficiente ou inadaptação do aprendiz referente as atividades do programa de aprendizagem será caracterizado mediante laudo ou relatório detalhado e fundamentado de avaliação elaborado pela pessoa jurídica qualificada em formação técnico-profissional metódica;
 
 II – a falta disciplinar grave caracteriza-se por quaisquer das hipóteses descritas no
 

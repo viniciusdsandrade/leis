@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 017-24\r\n21.14.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49579"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49579/1.026-_r0651-24_-_plce_017-24-21.14.000004924-7.docx"
 sha256_fonte: "f145abf9b0975bd79583c953d0a0764afef810af31e90164358958f3e0a46dd3"
-sha256_texto: "f33b89ce44805922e06075c85de5eb411da3cb023d9ec3257915b83c478c95e2"
+sha256_texto: "e235940f5eb4d94dfa24470866d6a5906548de51d7bc236d8426838c090cb9a2"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.026, de 13 de dezembro de 2024
 
-LEI COMPLEMENTAR Nº 1.026, DE 13 DE DEZEMBRO DE 2024.
+**LEI COMPLEMENTAR Nº 1.026, DE 13 DE DEZEMBRO DE 2024.**
 
-Autoriza o Departamento Municipal de Habitação (Demhab) a desafetar e alienar os imóveis elencados, ocupados de forma consolidada por núcleo urbano informal, para fins de habitação e regularização fundiária para cooperativa ou associação de moradores que esteja legalmente constituída.
+**Autoriza o Departamento Municipal de Habitação (Demhab) a desafetar e alienar os imóveis elencados, ocupados de forma consolidada por núcleo urbano informal, para fins de habitação e regularização fundiária para cooperativa ou associação de moradores que esteja legalmente constituída.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Departamento Municipal de Habitação (Demhab) autorizado a alienar os seguintes imóveis, ocupados de forma consolidada por núcleo urbano informal, para fins de habitação e regularização fundiária, para cooperativa ou associação de moradores ocupantes que esteja legalmente constituída, conforme segue:
 
@@ -39,7 +41,7 @@ VI – Quadra L: LOTE 31 (Rua Terezinha Leal Oliveira, 1.138) – matrícula nº
 
 VII – Quadra M: LOTE 34 (Rua Terezinha Leal Oliveira, 1.123) – matrícula nº 49.542 do Registro de Imóveis da 6ª Zona – área 2.034,10 m² – R$ 229.000,00 (duzentos e vinte e nove mil reais) – Sei 21.14.000004924-7 – Cooperativa Habitacional Alzira Rosa – Cohamoar.
 
-**§ 1º** Os imóveis descritos no caput deste artigo ficam desafetados de destinação própria, se houver.
+**§ 1º** Os imóveis descritos no *caput* deste artigo ficam desafetados de destinação própria, se houver.
 
 **§ 2º** Em caso de excepcional necessidade, o valor de venda poderá ser atualizado por ocasião da celebração da escritura mediante nova avaliação pela área técnica do Demhab.
 
@@ -55,7 +57,7 @@ VII – Quadra M: LOTE 34 (Rua Terezinha Leal Oliveira, 1.123) – matrícula n�
 
 **Art. 4º** Nos termos do art. 33, § 2º, da Lei Federal nº 13.465, de 11 de julho de 2017, as alienações ficam condicionadas à firmatura de termo de compromisso pela cooperativa ou associação para promoção da Regularização Fundiária Urbana (REURB).
 
-**Art. 5º** Aplica-se a dispensa de licitação prevista na al. f do inc. I do art. 76 da Lei Federal nº 14.133, de 1º de abril de 2021, para as alienações de que trata esta Lei Complementar.
+**Art. 5º** Aplica-se a dispensa de licitação prevista na al. *f* do inc. I do art. 76 da Lei Federal nº 14.133, de 1º de abril de 2021, para as alienações de que trata esta Lei Complementar.
 
 **Art. 6º** As despesas decorrentes do instrumento de transmissão como tributos, custas cartoriais e registrais ficarão a cargo da parte adquirente.
 
@@ -63,9 +65,13 @@ VII – Quadra M: LOTE 34 (Rua Terezinha Leal Oliveira, 1.123) – matrícula n�
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 13 de dezembro de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

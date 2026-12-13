@@ -6,6 +6,7 @@ numero: "1131"
 data: 1994-07-11
 ementa: "\"DISPÕE SOBRE O ESTATUTO DA FUNDAÇÃO ESCOLA DO SERVIÇO PÚBLICO DO ESTADO DO ACRE - FESPAC, E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organogramas dos anexos do .doc da fonte, desenhados com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/605"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1994/605/605_texto_integral.doc"
@@ -1590,8 +1591,6 @@ INSTRUMENTAIS SUBSTANTIVAS
 ATIVIDADE
 
 FIM
-
-SEITE \\\*Arabisch 44
 
 3
 

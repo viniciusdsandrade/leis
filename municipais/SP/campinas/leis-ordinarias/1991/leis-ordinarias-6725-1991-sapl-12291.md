@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12291"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12291/12291_texto_integral.pdf"
 sha256_fonte: "6dc855589a41840ef255d64ae58d03359a861183b1aa03baaac89667430becf3"
-sha256_texto: "0a2ab75da1f66ab138e1a209f9b71ad507198bb122454ea9950c1950d81f62a1"
+sha256_texto: "c1e96ad3bde1715dee1dad80b3ca14c90d8b5a0859747bca39556c85ec60f5a0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ ALTERA DISPOSITIVO DA LEI Nº 5647, DE 18 DE DEZEMBRO DE 1985, QUE DESINCORPORA 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O inciso XVIII, do artigo 2º, da Lei nº 5647, de 18 de dezembro de 1985, passa a ter a seguinte redação:
+**Artigo 1º** - O inciso XVIII, do artigo 2º, da Lei nº 5647, de 18 de dezembro de 1985, passa a ter a seguinte redação:
 
-**Artigo 2º** ­ ......
+**Artigo 2º** - ......
 
-XVIII – “Gleba 04, localizada na Quadra 81­A, quarteirão 6584, do Cadastro Municipal, Jardim do Lago – continuação, com área de 3.218,80m² e as seguintes medidas: 41, 00m onde confronta com a Rua 64 do mesmo loteamento; 41,00m mais 26,50m onde confronta com a Gleba 5 do mesmo quarteirão; 39,00 onde confronta com a Rua 60 do mesmo loteamento; 76,50m onde confronta com a Gleba 3 do mesmo quarteirão.”
+XVIII – “Gleba 04, localizada na Quadra 81-A, quarteirão 6584, do Cadastro Municipal, Jardim do Lago – continuação, com área de 3.218,80m² e as seguintes medidas: 41, 00m onde confronta com a Rua 64 do mesmo loteamento; 41,00m mais 26,50m onde confronta com a Gleba 5 do mesmo quarteirão; 39,00 onde confronta com a Rua 60 do mesmo loteamento; 76,50m onde confronta com a Gleba 3 do mesmo quarteirão.”
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 06 de Novembro de 1991
 

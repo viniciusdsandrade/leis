@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saofidelis.rj.leg.br/norma/1"
 fonte_texto: "https://sapl.saofidelis.rj.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_do_municipio_de_sao_fidelis.pdf"
 sha256_fonte: "80de05cc4990d34ac85bf8251d4c21f1ab958c336c389c85575b881bb9318d2b"
-sha256_texto: "c7b094b625f4712c5b9d5790dcc29ae5592bdf7efaec9ba27248a0ba44d7800f"
+sha256_texto: "d4f4ca525e452612498dcc2f7e300b38c7a9cca568976423c631886c91b71b23"
 baixado_em: "2026-10-15"
 ---
 
@@ -799,7 +799,7 @@ III - para desempenhar missões temporárias, de caráter cultural ou de interes
 
 **§ 1º.** - Não perderá o mandato, considerando-se automaticamente licenciado o Vereador investido no cargo de Secretário Municipal ou Diretor equivalente, conforme previsto no art. 58, II, alínea “a” desta Lei Orgânica.
 
-**§ 2º.** - Ao Vereador licenciado nos termos dos incisos I e III, a Câmara poderá determinar o pagamento no valor que estabelecer e na forma que especificar, de auxílio- doença ou de auxílio especial.
+**§ 2º.** - Ao Vereador licenciado nos termos dos incisos I e III, a Câmara poderá determinar o pagamento no valor que estabelecer e na forma que especificar, de auxílio-doença ou de auxílio especial.
 
 **§ 3º.** - O auxílio de que trata o parágrafo anterior poderá ser fixado no curso da legislatura e não será computado para efeito de cálculo da remuneração dos vereadores.
 
@@ -997,7 +997,7 @@ V- decretar, nos termos da Lei, a desapropriação por necessidade ou utilidade 
 
 VI - expedir decretos, portarias e outros atos administrativos;
 
-VII - permitir ou autorizar o uso de bens municipais por terceiros, ad- referendum da Câmara Municipal;
+VII - permitir ou autorizar o uso de bens municipais por terceiros, ad-referendum da Câmara Municipal;
 
 VIII - permitir ou autorizar a execução de serviços públicos por terceiros, ad-referendum da Câmara Municipal;
 
@@ -2511,7 +2511,7 @@ Parágrafo Único - As consultas e atividades lesivas ao meio ambiente sujeitar�
 
 **§ 4º.** - Fica vedada a transferência de recursos para financiamento de ações não prevista nos planos do Fundo Municipal Social exceto em situações emergenciais ou de calamidade pública, de acordo com a deliberação do Conselho Comunitário Municipal, ad-referendum da Câmara Municipal.
 
-**§ 5º.** - A regulamentação deste artigo, será feita pelo Poder Executivo, ad- referendum da Câmara Municipal no prazo máximo de um ano, a contar da promulgação desta Lei.
+**§ 5º.** - A regulamentação deste artigo, será feita pelo Poder Executivo, ad-referendum da Câmara Municipal no prazo máximo de um ano, a contar da promulgação desta Lei.
 
 **Art. 2º.** - Fica criado o Conselho Municipal de Desenvolvimento Rural, com a finalidade de promover o planejamento da política de assistência rural do Município de São Fidélis.
 

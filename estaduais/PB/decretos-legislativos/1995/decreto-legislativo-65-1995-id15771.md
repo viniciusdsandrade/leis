@@ -21,7 +21,7 @@ Casa de Epitácio Pessoa
 
 DECRETO LEGISLATIVO N-
 
-F I C A A P R O V A D O 0 N O M E D O :::n g e n h e i ■■■■ RO JOSÉ MARQUES MARIZ, ARA 0 C U ­ PAR 0 CARGO DE CONSELHEIRO CO T R I B U N A L D E C O N T A S D O ESTADO.,
+F I C A A P R O V A D O 0 N O M E D O :::n g e n h e i ■■■■ RO JOSÉ MARQUES MARIZ, ARA 0 C U - PAR 0 CARGO DE CONSELHEIRO CO T R I B U N A L D E C O N T A S D O ESTADO.,
 
 A
 

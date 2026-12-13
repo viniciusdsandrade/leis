@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA de 19 58
 
 LEI N. 1.937, de 30 de Dezembro Reconhece de utilidade pu blica\_e subvenciona a "Campanha de E- ducaçao de Menores de Bananeiras".
 
-O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica reconhecida como de utilidade pública a "Campanha de Educação de Nenores de Bananeiras".
 
@@ -27,8 +27,8 @@ O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - ... (VETADO)
 
-art. 40 - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 30 de Dezembro de 1958, 700 da Froclamação de tejatican rodi Seare OL
+art. 40 - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 700 da Froclamação de tejatican rodi Seare OL
 
 PUBLICADO NO LA Em S1 / 12 1058
 
-PARCIAI No uso das atribuições que ne confere o art. 52, incido II e de acôrdo com o art. 33, § 19, da Constituição do istado, VETO PARCIUMEi o Decreto Legislativo originário do Projeto de Dei nº 82/58, que reconhece de utilidade pública e subvenciona a"Campanha de Aducação de Menores", de Bananeiras• O VETO às subvenções concedidas a entidades diversas a- través de projetos cujos dispositivos estabelecem obrigações imedi atas ao Estado é critério firmado e vigente. Fica a Lei restrita ao reconhecinento da utilidade pú - blica da Instituição. Palácio do Govêrno do Estado da Paraíba, em João Pesso a 30 de dezembro de 1958, 10º da Proclamação da República. Pedro Horeno Gondim GOVBRNADOR
+PARCIAI No uso das atribuições que ne confere o art. 52, incido II e de acôrdo com o art. 33, § 19, da Constituição do istado, VETO PARCIUMEi o Decreto Legislativo originário do Projeto de Dei nº 82/58, que reconhece de utilidade pública e subvenciona a"Campanha de Aducação de Menores", de Bananeiras• O VETO às subvenções concedidas a entidades diversas através de projetos cujos dispositivos estabelecem obrigações imedi atas ao Estado é critério firmado e vigente. Fica a Lei restrita ao reconhecinento da utilidade pú - blica da Instituição. Palácio do Govêrno do Estado da Paraíba, em João Pesso a 30 de dezembro de 1958, 10º da Proclamação da República. Pedro Horeno Gondim GOVBRNADOR

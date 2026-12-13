@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EX-VEREADOR CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/5733"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/5733/5733_texto_integral.pdf"
 sha256_fonte: "346e8a6f418dc958e1f1b65ef42c43c867607b246460356152de77ef25f23513"
-sha256_texto: "bf3313f4d59dfd8b16200e0838c9e7d655f56ecf5de86e6dde15a5f9eb12cbcd"
+sha256_texto: "a35a2866a17908a9016e75f3d0af389bf071248277834fbb81833d0dba3f71b8"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ ALTERA A REDAÇÃO DOS ARTIGOS 4.1.01.09 E 4.1.01.10 E ACRESCENTA O ARTIGO 4.1.0
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - O artigo 4.1.01.09, da Lei Municipal nº 7.413/92, passa a ter a seguinte
+**Artigo 1º** - O artigo 4.1.01.09, da Lei Municipal nº 7.413/92, passa a ter a seguinte redação:
 
 “Artigo 4.1.01.09 - Fica permitida a implantação de coberturas, toldos ou similares no recuo, em locais de atividade comercial, de prestação de serviços ou institucional, desde que:
 
@@ -53,7 +53,7 @@ IV - não acarretem prejuízos ao atendimento das exigências da Lei nº 8.232/9
 
 **§ 3º** - Na hipótese de desapropriação, o proprietário não fará jus a qualquer valor indenizatório, bem como ficará obrigado a remover de imediato a cobertura quando for intimado pelo Município".
 
-**Artigo 3º** - Fica acrescido o artigo 4.1.01.11 na Lei nº 7.413/92, com a seguinte
+**Artigo 3º** - Fica acrescido o artigo 4.1.01.11 na Lei nº 7.413/92, com a seguinte redação:
 
 "Artigo 4.1.01.11 - A autorização para implantação de coberturas, toldos e
 

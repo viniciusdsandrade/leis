@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADFORA LEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36543"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36543/36543_texto_integral.pdf"
 sha256_fonte: "f6745e7fcb60c5aba25b9759460b48a03b7e37f2ba5597ebae58142f3ae915c4"
-sha256_texto: "8dad788b29b4eafff6be865464fa9376ba9fca8f9b52e9111e5bf0e0377bdea1"
+sha256_texto: "428c4190fd78173a37cf0477705abd103a4ea6c74ff86ddcc06f3342285730c6"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº 14.275 DE 24 DE MAIO DE 2012 INSTITUI NO ÂMBITO DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituída a “Semana de Conscientização sobre a importância do ácido fólico para mulheres na faixa etária de 10 a 40 anos” no Calendário Oﬁcial do Município de Campinas, a ser comemorado, anualmente, na primeira semana do mês de outubro.
+**Art. 1º** Fica instituída a “Semana de Conscientização sobre a importância do ácido fólico para mulheres na faixa etária de 10 a 40 anos” no Calendário Oficial do Município de Campinas, a ser comemorado, anualmente, na primeira semana do mês de outubro.
 
-**Art. 2º** O Poder Público Municipal poderá apoiar eventos ligados à comemoração da data ora criada, bem como ﬁrmar convênios com a iniciativa privada, inclusive autorizando a realização de atividades de conscientização, promovendo palestras e debates sobre o tema.
+**Art. 2º** O Poder Público Municipal poderá apoiar eventos ligados à comemoração da data ora criada, bem como firmar convênios com a iniciativa privada, inclusive autorizando a realização de atividades de conscientização, promovendo palestras e debates sobre o tema.
 
 **Art. 3º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.
 

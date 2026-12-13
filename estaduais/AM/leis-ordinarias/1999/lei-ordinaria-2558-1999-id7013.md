@@ -21,7 +21,7 @@ ALTERA a redação do artigo 1º da Lei nº 2.446, de 09 de julho de 1997, e dá
 
 **Art. 1º** - O Artigo da Lei nº 2.446, de 09 de julho de 1997, passa a vigorar com a seguinte redação: “Art. 1º - Fica o Poder Executivo autorizado a contrair empréstimo junto à União, tendo como agente financeiro a Caixa Econômica Federal, no âmbito do Programa Nacional de Apoio à Administração Fiscal para os Estados Brasileiros -PNAFE, até o valor de R$ 25.000.000,00 ( vinte e cinco milhões de reais), para financiamento de projeto de modernização e melhoria das atividades da Secretaria de Estado da Fazenda, objetivando o aumento da arrecadação tributária”.
 
-**Art. 2º** - Revogam- se as disposições em contrário.
+**Art. 2º** - Revogam-se as disposições em contrário.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 

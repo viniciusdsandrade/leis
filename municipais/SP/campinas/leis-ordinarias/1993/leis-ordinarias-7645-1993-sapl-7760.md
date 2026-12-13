@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7760"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7760/7760_texto_integral.pdf"
 sha256_fonte: "422805e13fe38a2aaaf9526014887adfd206ff9f7a53aa58876348b2706dc930"
-sha256_texto: "6a6a19978f53db638d320b47111269b767e62ba6696b3e4badc25abecbdef44b"
+sha256_texto: "4978d4ace0844a3dbbde88e778c8dbb4fbc98c6905ba8614630c9f59ff0bdb79"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO MORADORES E AMIGO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal a ASSOCIAÇÃO MORADORES E AMIGOS “PARQUE TROPICAL”.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal a ASSOCIAÇÃO MORADORES E AMIGOS “PARQUE TROPICAL”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de outubro de 1993
 

@@ -21,4 +21,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que a Poder Legislativo decret
 
 **Art. 1º** - Fica aprovada a Prestação de Contas da Mesa Diretora da As- sembléià Legislativa, referente ao exercício financeiro de 1990.
 
-**Art. 2º** - Esta Resolução entrará em vigor a partir da data de sua pu- blicação, revogadas as disposições em contrário, SALA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ESTADUAL, em Maceió, 2U. de março de 1991. loạng tang Dụng OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Ma ceió, arço de 1991. GILBERTO VILLAR TORRE Diretor Geral
+**Art. 2º** - Esta Resolução entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário, SALA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ESTADUAL, em Maceió, 2U. de março de 1991. loạng tang Dụng OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Ma ceió, arço de 1991. GILBERTO VILLAR TORRE Diretor Geral

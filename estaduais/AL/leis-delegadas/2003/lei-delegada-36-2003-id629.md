@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "36"
 data: 2003-04-23
-ementa: "DISPÕE SOBRE A ESTRUTURA DO INSTITUTO DE EDUCAÇÃO PROFISSIONAL DO ESTADO DE ALAGOAS &#8211; INEPRO/AL, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DO INSTITUTO DE EDUCAÇÃO PROFISSIONAL DO ESTADO DE ALAGOAS – INEPRO/AL, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/629"

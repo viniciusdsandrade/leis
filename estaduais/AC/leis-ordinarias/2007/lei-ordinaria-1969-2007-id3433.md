@@ -85,7 +85,7 @@ g) um representante do Conselho Estadual de Contabilidade.
 
 **Art. 11.** A participação no conselho, bem como nas câmaras tecnicas setoriais, não será remunerada, sendo considerada prestação de serviço público relevante.
 
-**Art. 13.** O diretor-geral será nomeado pelo governador do Estado, dentre pessoas reconhecidamente qualificadas para a função, com formação de nível superior, reputação ilibada e experiência comprovada em assuntos de infra- estrutura, devendo seu nome ser referendado pela Assembléia Legislativa do Estado do Acre, antes de ser nomeado, e terá as mesmas garantias, prerrogativas, atribuições e impedimentos dos Secretários de Estado.
+**Art. 13.** O diretor-geral será nomeado pelo governador do Estado, dentre pessoas reconhecidamente qualificadas para a função, com formação de nível superior, reputação ilibada e experiência comprovada em assuntos de infra-estrutura, devendo seu nome ser referendado pela Assembléia Legislativa do Estado do Acre, antes de ser nomeado, e terá as mesmas garantias, prerrogativas, atribuições e impedimentos dos Secretários de Estado.
 
 **Art. 16.** ...
 

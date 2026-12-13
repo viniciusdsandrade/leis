@@ -19,11 +19,11 @@ Assembleia Legislativa do Estado de Rondônia.
 
 DECRETO LEGISLATIVO N° 395, DE 15 DE SETEMBRO DE 2011.
 
-Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Henrique Prata, Diretor-Presidente e ao Senhor. Luiz Antonio Zardini, Diretor de capta- ção de recurso do Hospital de Câncer de Barretos-SP, pelos relevantes serviços prestados aos portadores de câncer do Es- tado de Rondônia.
+Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Henrique Prata, Diretor-Presidente e ao Senhor. Luiz Antonio Zardini, Diretor de captação de recurso do Hospital de Câncer de Barretos-SP, pelos relevantes serviços prestados aos portadores de câncer do Estado de Rondônia.
 
-o PRESIDENTE A DA ASSEMBIsEIA--LEGISLATIVA / DO ESTADO DE RONDONIA, nos termos do inciso IX do § 1° do artigo l~o Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+o PRESIDENTE A DA ASSEMBIsEIA--LEGISLATIVA / DO ESTADO DE RONDONIA, nos termos do inciso IX do § 1° do artigo l~o Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidãdã do Estado de Rondônia ao Senhor HENRIQUE PRATA, Diretor-Presidente e ao Senhor LUIZ ANTONIO ZAR- DINI, Diretor de captação-de recu so do Hospital de Câncer de Barretos-SP, pelos rele- vantes serviços prestados aos portadores de câncer do Estado de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Cidãdã do Estado de Rondônia ao Senhor HENRIQUE PRATA, Diretor-Presidente e ao Senhor LUIZ ANTONIO ZARDINI, Diretor de captação-de recu so do Hospital de Câncer de Barretos-SP, pelos relevantes serviços prestados aos portadores de câncer do Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na da
 

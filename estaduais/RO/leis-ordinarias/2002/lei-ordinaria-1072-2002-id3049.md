@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N° 1072, DE 13 DE MAIO DE 2002. Institui e regulamenta o Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Esta- do de Rondônia sancionou, e eu Natanael Silva, Presidente da Assembléia, nos termos dos $$ 3° e 7°, do
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Natanael Silva, Presidente da Assembléia, nos termos dos $$ 3° e 7°, do
 
 **Art. 42** da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica criado o Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO, com a finalidade de prover recursos para reequipamento e manutenção do Corpo de Bombeiros Militar do Estado de Rondônia.
 
-**Art. 2°** O Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM- RO será constituído das seguintes fontes de recursos: 1 - receitas arrecadadas, proveniente de vistorias de Segurança Contra Incêndio e Taxa Anual de Combate a Incêndios, arrecadadas no exercício ou oriundas de dívidas ativas originárias deste tributo, bem como as demais receitas previstas no anexo único da Lei n° 853, de 30 de novembro de 1999 e de- mais taxas que venham a ser criadas por força de lei;
+**Art. 2°** O Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM- RO será constituído das seguintes fontes de recursos: 1 - receitas arrecadadas, proveniente de vistorias de Segurança Contra Incêndio e Taxa Anual de Combate a Incêndios, arrecadadas no exercício ou oriundas de dívidas ativas originárias deste tributo, bem como as demais receitas previstas no anexo único da Lei n° 853, de 30 de novembro de 1999 e demais taxas que venham a ser criadas por força de lei;
 
 II - auxílios, subvenções, doações ou dotações, municipais, federais, ou privadas, específicas ou oriundas de convênios ou ajustes firmados com o Governo do Estado de Rondônia, para serviço afetos ao Corpo de Bombeiros;
 
@@ -41,7 +41,7 @@ ESTADO DE RONDONIA
 
 VII - recursos advindos da co-participação de Estados limitrofes ou não de Rondônia, ajustados em convênio que regulem a cooperação, aprendizagem ou prestação de serviço do C'orpo de Bombeiros Militar: § IẠồiOs recursos aludidos neste artigo serão recolhidos na conta própria do Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO, através de documento de arreca dação próprio;
 
-**§ 2°** Fica a Secretaria de Estado de Finanças, encarregada de providenciar as devidas rubricas. bem como adequar o orçamento do Fundo Especial do Corpo de Bombeiros Militar do Listado de Rondo- nia - FUNESBOM-RO, à situação especificada no parágrafo anterior:
+**§ 2°** Fica a Secretaria de Estado de Finanças, encarregada de providenciar as devidas rubricas. bem como adequar o orçamento do Fundo Especial do Corpo de Bombeiros Militar do Listado de Rondonia - FUNESBOM-RO, à situação especificada no parágrafo anterior:
 
 **Art. 3º** O Saldo positivo do Fundo Especial do Corpo de Bombeiros Militar do Listado de Rondo nia - FUNESBOM-RO, apurado em balanço, em cada exercicio financeiro será transferido para o exercício seguinte, a crédito do mesmo. Art. + O Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM. RO, é dotado de autonomia administrativa e financeira, com personalidade contábil e orçamento próprio demonstrando a origem e aplicação dos recursos, com escrituração geral, clara e precisa, adequadas as Normas Brasileiras de Contabilidade e aos principios da Contabilidado Pública.
 
@@ -55,7 +55,7 @@ II - Corrente:
 
 a) custeio: 1 - despesa com pessoal; 2 - material de consumo; 3 - serviços de terceiros e encargos.
 
-**Parágrafo único.** As despesas correntes não poderão ultrapassar o limite de 30% (trinta por cento) da receita líquida do Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNES- BOM-RO.
+**Parágrafo único.** As despesas correntes não poderão ultrapassar o limite de 30% (trinta por cento) da receita líquida do Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO.
 
 **Art. 6°** O Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM- RO sujeitar-se-á, na aplicação dos recursos, às disposições desta Lei que o instituiu e regulamentou, bem como às normas legais e regulares expedidas pela Administração Pública referentes à: 1 - licitação e contratos administrativos relativos à obras. compras c alienações:
 
@@ -63,7 +63,7 @@ II - execução e controle orçamentário, financeiro e patrimonial.
 
 **§ 1°** Os recursos do Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO serão movimentados mediante a emissão de ordem bancária assinada pelo Coordenador Executivo e pelo Coordenador Financeiro, podendo o primeiro delegar sua competência.
 
-**§ 2°** Os bens adquiridos pelo Fundo Especial do Corpo de Bombeiros Militar do Estado de Ron- dônia - FUNESBOM-RO, deverão ser tombados e incorporados ao patrimônio do Corpo de Bombeiros Militar, inclusive os bens adquiridos anteriormente, e não poderão ser objeto de cessão, doação, aliena- ção, venda ou aforamento, senão em virtude de lei específica que disciplinará o seu procedimento.
+**§ 2°** Os bens adquiridos pelo Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO, deverão ser tombados e incorporados ao patrimônio do Corpo de Bombeiros Militar, inclusive os bens adquiridos anteriormente, e não poderão ser objeto de cessão, doação, alienação, venda ou aforamento, senão em virtude de lei específica que disciplinará o seu procedimento.
 
 **Art. 7°** O Plano de Aplicação dos recursos do Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO, será aprovado pelo Conselho Deliberativo em Assembléia.
 
@@ -93,9 +93,9 @@ V - fixar prioridade de aplicação dos recursos: VI resolver casos omissos nest
 
 VII - propor a fixação de valores das taxas vinculadas ao Fundo Especial do Corpo de Bombeiros Militar do Estado de Rondônia - FUNESBOM-RO.
 
-**Art. 12** O Conselho Deliberativo reunir-se-á mensalmente, em sessões ordinárias e. extraordinari- amente, quando convocado pelo Presidente, de oficio ou a requerimento da maioria de seus membros.
+**Art. 12** O Conselho Deliberativo reunir-se-á mensalmente, em sessões ordinárias e. extraordinariamente, quando convocado pelo Presidente, de oficio ou a requerimento da maioria de seus membros.
 
-**Parágrafo único.** As decisões serão tomadas pelo voto da maioria dos seus membros, reservando- se ao Presidente os votos simples ou de qualidade.
+**Parágrafo único.** As decisões serão tomadas pelo voto da maioria dos seus membros, reservando-se ao Presidente os votos simples ou de qualidade.
 
 **Art. 13** A Coordenadoria Executiva tem a finalidade de executar as atividades técnicas e de apoio administrativo, com a seguinte composição: 1 - o Sub-Comandante do Corpo de Bombeiros Militar, Coordenador Excentivo;
 

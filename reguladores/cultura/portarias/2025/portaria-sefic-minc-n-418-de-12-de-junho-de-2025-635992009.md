@@ -801,7 +801,7 @@ Resumo do Projeto: ARSENAL REPÚBLICA, VIDA E ROCK, Espetáculo cênico-musical 
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-253061 - Poesias em AcrÃ³sticos de A a Z
+253061 - Poesias em Acrósticos de A a Z
 
 SILVIA LOPES FIEL DOS SANTOS
 

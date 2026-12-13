@@ -156,7 +156,7 @@ Pistola de administração de cimento ósseo
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 0346305250
 
-Sistema de Mistura e Aplicação de cimento Ósseo - HiVac 7 & HiVac Syringe
+Sistema de Mistura e Aplicação de cimento Ósseo - HiVac™ 7 & HiVac Syringe
 
 25351.037818/2025-95 / 80537069003
 
@@ -168,7 +168,7 @@ Tigela de mistura, espátula - Open Bowl
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0347035256
 
-Misturador de Cimento Ósseo - HiVac Bowl
+Misturador de Cimento Ósseo - HiVac™ Bowl
 
 25351.037813/2025-62 / 80537069002
 

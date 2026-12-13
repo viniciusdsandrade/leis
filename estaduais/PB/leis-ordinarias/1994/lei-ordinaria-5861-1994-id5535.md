@@ -17,17 +17,17 @@ GOVÊRN O DA PARAÍBA
 
 LEI N.0 5.861 , de 07 de janeiro de 19.:14
 
-Reconhe ce de Utilidad e Pública a Asso- ciação dos Morador es do Conjunto José Vieira Diniz, com sede e foro, neste Es tado e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública a Associação dos Morador es do Conjunto José Vieira Diniz, com sede e foro, neste Es tado e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislat ivo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a As- sociação dos Morador es do Conjunto José Vieira Diniz, com sede e foro neste Estado.
+Art. lQ - Fica reconhe cida de utilidad e pública a Associação dos Morador es do Conjunto José Vieira Diniz, com sede e foro neste Estado.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua p~ blicação .
 
 Art. 3Q - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 07 de janeiro de 1994; 106Q da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1994; 106Q da Proclama ção da Repúbli ca.
 
 Q\_-~ ~:~ 02~$. C!CERO DE HO GOVERNADOR EM E C!CIO
 

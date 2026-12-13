@@ -17,7 +17,7 @@ GOVERN O DA PARAÍB A
 
 LEI N. 0 5.425 , de 16 de julho de 19 91
 
-Reconhe ce de Utilidad e Pública a So- ciedade Benefic ente João Alves de Car valho, com sede e foro na cidade de Caiçara , neste Estado e dá outras prQ vidênci as.
+Reconhe ce de Utilidad e Pública a Sociedade Benefic ente João Alves de Car valho, com sede e foro na cidade de Caiçara , neste Estado e dá outras prQ vidênci as.
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

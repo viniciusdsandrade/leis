@@ -31,21 +31,21 @@ baixado_em: 2026-10-13
 
 **III –** nas operações e prestações internas, vinte e cinco por cento, excetuadas as hipóteses do que trata o inciso V, para:
 
-armas e munições, exceto espingardas, chumbos, pólvoras, espoletas e cartuchos;
+1) armas e munições, exceto espingardas, chumbos, pólvoras, espoletas e cartuchos;
 
-embarcações de esporte e recreação;
+2) embarcações de esporte e recreação;
 
-perfumes, jóias, cigarros, fumos e seus derivados;
+3) perfumes, jóias, cigarros, fumos e seus derivados;
 
-automóveis importados;
+4) automóveis importados;
 
-bebidas alcoólicas;
+5) bebidas alcoólicas;
 
-combustíveis, exceto gás liqüefeito de petróleo para uso doméstico e óleo diesel destinado a geração em usina geradoras de energia elétrica; concessionárias de serviço público;
+6) combustíveis, exceto gás liqüefeito de petróleo para uso doméstico e óleo diesel destinado a geração em usina geradoras de energia elétrica; concessionárias de serviço público;
 
-comunicação; e
+7) comunicação; e
 
-energia elétrica.
+8) energia elétrica.
 
 **V -** as operações e prestações internas de distribuição de energia elétrica obedecerão ao seguinte:
 

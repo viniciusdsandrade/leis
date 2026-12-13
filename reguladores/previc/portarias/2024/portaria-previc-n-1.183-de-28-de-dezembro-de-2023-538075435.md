@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria Previc Nº 1.183, DE 28 DE dezembro DE 2023
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea c do inciso I do art. 16 do Decreto nº 11.241, de 18 de outubro de 2022, e considerando as manifestações técnicas exaradas no Processo nº 44011.005226/2023-48, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “c” do inciso I do art. 16 do Decreto nº 11.241, de 18 de outubro de 2022, e considerando as manifestações técnicas exaradas no Processo nº 44011.005226/2023-48, resolve:
 
 **Art. 1º** Aprovar as alterações propostas ao estatuto da entidade Enerprev - Previdência Complementar do Grupo Energias do Brasil, CNPJ nº 08.710.526/0001-77, nos termos do supracitado processo.
 

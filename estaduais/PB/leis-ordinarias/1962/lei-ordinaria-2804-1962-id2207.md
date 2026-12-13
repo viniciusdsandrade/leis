@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA LEI de 19 62 N. 2.804 , de 14 de fevereiro Concede pensão è
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedida a D. Simplicia Gomes de Lima, viúva do ex-sargento da Polícia Militar do Estado, João Go mes de Andrade, a pensão mensal de Cr$ 1.000,00 (hum mil cruzei- ros).
+**Art. 19** - Fica concedida a D. Simplicia Gomes de Lima, viúva do ex-sargento da Polícia Militar do Estado, João Go mes de Andrade, a pensão mensal de Cr$ 1.000,00 (hum mil cruzeiros).
 
-**Art. 22** - Para ocorrer a despesa decorrente des- ta Lei no exercício financeiro de 1959, fica aberto à Secretaria das Finanças o crédito especial de Cr$ 12.000,00 (doze mil cru - zeiros).
+**Art. 22** - Para ocorrer a despesa decorrente desta Lei no exercício financeiro de 1959, fica aberto à Secretaria das Finanças o crédito especial de Cr$ 12.000,00 (doze mil cru - zeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor no dia 12 de Janeiro de 1959, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de feverciro de 1962; 732 da Proclamagão da República. ean
 

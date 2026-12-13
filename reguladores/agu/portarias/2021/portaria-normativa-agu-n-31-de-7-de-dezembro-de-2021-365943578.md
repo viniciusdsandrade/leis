@@ -369,7 +369,7 @@ V - aprovar os pareceres, as notas, as informações e outros trabalhos jurídic
 
 VI - delegar aos Coordenadores-Gerais, Coordenadores e aos membros da Advocacia-Geral da União a prática de atos de sua competência;
 
-VII - indicar servidores em exercício na Consultoria Jurídica para representá- lo nas reuniões de grupo de trabalho, atribuir-lhes serviço, missão ou estudo em qualquer parte do território nacional;
+VII - indicar servidores em exercício na Consultoria Jurídica para representá-lo nas reuniões de grupo de trabalho, atribuir-lhes serviço, missão ou estudo em qualquer parte do território nacional;
 
 VIII - designar servidores para o exercício de funções no âmbito da Consultoria Jurídica;
 

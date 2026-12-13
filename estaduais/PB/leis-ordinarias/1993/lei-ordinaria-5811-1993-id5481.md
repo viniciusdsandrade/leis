@@ -17,16 +17,16 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.811 , de 27 de outubro de 19 93
 
-Autoriza o Poder Executivo conceder pen são especial a ADALGISA JACINTO DE OLI- VEIRA, e dá outras providências .
+Autoriza o Poder Executivo conceder pen são especial a ADALGISA JACINTO DE OLIVEIRA, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu s:mc1ono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a conce- der, mediante decreto, pensão especial à conta dos recursos do Tesou- ro, a ADALGISA JACINTO DE OLIVEIRA em valor corresponden te a duas (02) vezes o vencimento do nível 01 do Quadro Permanente do Poder Executivo (Lei no 3.625/70).
+**Art. 10** - Fica o Poder Executivo autorizado a conceder, mediante decreto, pensão especial à conta dos recursos do Tesouro, a ADALGISA JACINTO DE OLIVEIRA em valor corresponden te a duas (02) vezes o vencimento do nível 01 do Quadro Permanente do Poder Executivo (Lei no 3.625/70).
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 27 de , outu.J;>~o de 1993: 1050 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de , outu.J;>~o de 1993: 1050 da Proclamação da República.
 
 CAE/nvs

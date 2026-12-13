@@ -31,4 +31,4 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de maio de 1999; 109° da Proclamação da República.
 
-Publicodo Diário Oficial DESTA OATA '1 ; Í':r1t, ------~--~----­ -·---······-···· r;,~81N1:: T~ C!VI~ L';-J ·,,O(El-.!fADOk , 1-1 \_\_,, '
+Publicodo Diário Oficial DESTA OATA '1 ; Í':r1t, ------~--~---- -·---······-···· r;,~81N1:: T~ C!VI~ L';-J ·,,O(El-.!fADOk , 1-1 \_\_,, '

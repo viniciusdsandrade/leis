@@ -27,7 +27,7 @@ DOS DEPENDENTES
 
 **Art. 9º** - São dependentes do segurado:
 
-I - o cônjuge ou companheiro (a); os filhos, de qualquer condição, menores de dezoito (18) anos ou inválidos, os enteados, e os tutelados, que não possuírem bens suficientes para sua própria subsistência e educação; um (01) menor que se ache sob guarda e responsabilidade, por expressa decisão da autoridade judi-ciária competente, hipótese em que perde a qualidade de beneficiário dos pais;
+I - o cônjuge ou companheiro (a); os filhos, de qualquer condição, menores de dezoito (18) anos ou inválidos, os enteados, e os tutelados, que não possuírem bens suficientes para sua própria subsistência e educação; um (01) menor que se ache sob guarda e responsabilidade, por expressa decisão da autoridade judiciária competente, hipótese em que perde a qualidade de beneficiário dos pais;
 
 II - os pais, sem recursos financeiros para seu sustento, que vivam às expensas do segurado;
 
@@ -133,7 +133,7 @@ II - em caso de desaparecimento do segurado por motivo de catástrofe, acidente 
 
 "CAPÍTULO I DAS FONTES DE RECEITA
 
-**Art. 66** - O custeio da Previdência Social será atendido pelas seguin-tes fontes de receita:
+**Art. 66** - O custeio da Previdência Social será atendido pelas seguintes fontes de receita:
 
 I - Contribuição do Estado constituída por dotações específicas pa-ra a Previdência Social, consignadas na lei orçamentária anual, conforme determina-ção inserida no artigo 157, § 5º, inciso III, da Constituição Estadual.
 
@@ -165,19 +165,19 @@ VI - Doações, subvenções, legados e rendas extraordinárias ou eventuais.
 
 custo.
 
-**Art. 68** - Quando o segurado ocupar mais de um cargo no serviço publi-co, sua contribuição mensal abrangera a remuneração total desses cargos.
+**Art. 68** - Quando o segurado ocupar mais de um cargo no serviço publico, sua contribuição mensal abrangera a remuneração total desses cargos.
 
-**Art. 69** - A contribuição mensal dos segurados obrigatórios será feita através de descontos efetuados na folha de pagamento, porém a contribuição dos segurados facultativos, quando não for feita através de desconto na folha de pagamen-to, deverá ser recolhida pelo segurado diretamente aos cofres do IPASEA, até o dia 20 (vinte) do mês subseqüente ao vencido.
+**Art. 69** - A contribuição mensal dos segurados obrigatórios será feita através de descontos efetuados na folha de pagamento, porém a contribuição dos segurados facultativos, quando não for feita através de desconto na folha de pagamento, deverá ser recolhida pelo segurado diretamente aos cofres do IPASEA, até o dia 20 (vinte) do mês subseqüente ao vencido.
 
 **Art. 70** - O segurado obrigatório que se afastar temporariamente do serviço publico, a qualquer titulo, deverá recolher a sua contribuição mensal diretamente aos cofres do IPASEA, até o dia 20 ( vinte ) do mês subseqüente ao vencido.
 
 **Art. 71** - O não recolhimento da contribuição mensal pelos segurados facultativos e pelo segurado obrigatório na hipótese do artigo anterior acarretará a imediata suspensão das prestações bem como a atualização monetária das quantias não recolhidas no prazo legal, a imposição de multa de vinte por cento (20%) e de juros de mora de um por cento (1%) ao mês, incidentes sobre o débito atualizado.
 
-**Parágrafo único** - A atualização monetária do débito far-se-á de acor-do com os critérios estabelecidos pelo Governo Federal.
+**Parágrafo único** - A atualização monetária do débito far-se-á de acordo com os critérios estabelecidos pelo Governo Federal.
 
 **Art. 72** - O recolhimento das contribuições devidas pelas Prefeituras e Câmaras Municipais do Interior deverá ser efetuado sem quaisquer acréscimos até o trigésimo (30º) dia do mês seguinte àquele a que elas se referirem.
 
-**§ 1º** - As contribuições não recolhidas dentro do prazo estabelecido ' neste artigo serão acrescidas de juros de mora de um por cento (1%) ao mês calcula-dos sobre o valor do débito atualizado monetariamente de acordo com o disposto no parágrafo único do art. 71.
+**§ 1º** - As contribuições não recolhidas dentro do prazo estabelecido ' neste artigo serão acrescidas de juros de mora de um por cento (1%) ao mês calculados sobre o valor do débito atualizado monetariamente de acordo com o disposto no parágrafo único do art. 71.
 
 **§ 2º** - Esgotado o prazo de que trata o "caput" deste artigo, o não cumprimento pelas entidades conveniadas, de suas obrigações financeiras para com o IPASEA por mais de três (3) meses consecutivos determinará a imediata rescisão do convênio independentemente de notificação, e a conseqüente cessação dos benefícios e serviços aos seus servidores.
 

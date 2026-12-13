@@ -17,7 +17,7 @@ GOVÊ RNO DA PARAIBA
 
 LEI N.º 5.565 , , de 08 de abril de 19 92
 
-Reaju sta vencim entos, salári os, pro- vento s e pensõ es dos servid ores pú- blicos civis e milita res do Poder Execu tivo e dá outras provid ências .
+Reaju sta vencim entos, salári os, provento s e pensõ es dos servid ores públicos civis e milita res do Poder Execu tivo e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -47,7 +47,7 @@ Art. 4Q - Os prest adore s de servi ço em regim e es guard em iden "Pro- tempe 
 
 Fl.0 3
 
-Art. SQ - O Pode r Exec utivo nego ciará com as enti dade s repr esen tativ as dos serv idor es de Órgã os de regim e es- peci al, auta rqui as, fund açõe s e emp resas púb lica s, o reaj uste dos seus venc imen tos.
+Art. SQ - O Pode r Exec utivo nego ciará com as enti dade s repr esen tativ as dos serv idor es de Órgã os de regim e especi al, auta rqui as, fund açõe s e emp resas púb lica s, o reaj uste dos seus venc imen tos.
 
 **Art. 60** - Para todo s os efei tos dest a Lei, será obse rvad o o disp osto no pará graf o lo, do art. 30, da Lei Compleme~ tar no 11, de 11 de setem bro de 1991 .
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7272"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7272/7272_texto_integral.pdf"
 sha256_fonte: "813fd682b3772571d939588c17518c82535127555f1f0d5b0f80b3781631c298"
-sha256_texto: "6b39e08bc3eaa66378a019f0da6537846690c03b45a3ea78aeec95c2c9102481"
+sha256_texto: "216b9ad376ac38e1fcba3a2bdf8943237cbe94872161db0d3d0f142613ac5d73"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.130 DE 26 DE OUTUBRO DE 2004 DENOMINA PRAÇA RAPHAEL DI SANTO O ESPA
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Raphael Di Santo, o espaço físico do arruamento e loteamento Jardim Paulicéia, perimetrada pelas Ruas Oswaldo Oscar Barthelson, Padre João Batista de Carvalho, prolongamento da Av. Marechal Juarez Távora e Rua Engº Haroldo Paranhos.
+**Art. 1º** - Fica denominada Praça Raphael Di Santo, o espaço físico do arruamento e loteamento Jardim Paulicéia, perimetrada pelas Ruas Oswaldo Oscar Barthelson, Padre João Batista de Carvalho, prolongamento da Av. Marechal Juarez Távora e Rua Engº Haroldo Paranhos.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4015 Autoria: Vereador Campos Filho
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 26 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4015 Autoria: Vereador Campos Filho

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138909
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138909"
-sha256_texto: "c54ea2d1e80035adb6b443a094bd237926aa715c2d58deccc208bd63508a0dea"
+sha256_texto: "061db636ab16e8705f9b1ce10dd404fcc2f0a7f20906189ec3f92656df382d0c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 178, de 24 de junho de 2024
@@ -68,7 +68,7 @@ Lei nº 9.250, de 26 de dezembro de 1995
 
 **Art. 8º** A base de cálculo do imposto devido no ano-calendário será a diferença entre as somas:
 
-I - de todos os rendimentos percebidos durante o ano-calendário, exceto os isentos, os não- tributáveis, os tributáveis exclusivamente na fonte e os sujeitos à tributação definitiva;
+I - de todos os rendimentos percebidos durante o ano-calendário, exceto os isentos, os não-tributáveis, os tributáveis exclusivamente na fonte e os sujeitos à tributação definitiva;
 
 II - das deduções relativas: [...]
 
@@ -140,7 +140,7 @@ seu responsável legal), ainda que mediante depósito judicial, observe-se que n
 
 XIV - com o objetivo de obter a prestação de assessoria jurídica ou contábil-fiscal por parte da RFB.
 
-14. Assim, com relação ao segundo questionamento transcrito no item 5 supra, percebe- se claramente que o consulente não apresenta dúvidas em relação à legislação tributária federal, o que torna parte de seu pleito incabível de ser atendido no âmbito do processo de consulta, dado
+14. Assim, com relação ao segundo questionamento transcrito no item 5 supra, percebe-se claramente que o consulente não apresenta dúvidas em relação à legislação tributária federal, o que torna parte de seu pleito incabível de ser atendido no âmbito do processo de consulta, dado
 
 fugir por completo às finalidades a que se presta esse instituto, como explicitadas. 14.1. Cumpre esclarecer que, conforme a legislação citada, o processo de consulta não visa a orientar os contribuintes sobre o preenchimento da DAA. 15. Nesse sentido, resta óbvia a impossibilidade de valer-se do processo de consulta com essa finalidade; o que torna ineficaz, portanto, a presente consulta no que concerne a tal questionamento. 16. Para obter esclarecimentos sobre o preenchimento da DAA, o contribuinte deve procurar atendimento no setor competente da unidade da RFB de sua jurisdição. Esse atendimento, que não se sujeita às formalidades da IN RFB nº 2.058, de 2021, é o meio adequado para se obter esclarecimentos sobre aspectos básicos e gerais da legislação. 17. Registre-se, entretanto, que no ano-calendário em que ocorrer o pagamento dos valores a título de pensão alimentícia em face das normas do direito de família da pensão, quando em cumprimento de decisão judicial, o contribuinte depositante poderá: - cadastrar o alimentando preenchendo todos os campos da ficha “Alimentandos” da sua DAA; e - informar o valor pago na Ficha “Pagamentos Efetuados” (para isso selecione o código correspondente ao tipo de pensão alimentícia, em seguida, selecione o alimentando previamente cadastrado e registre no campo "Descrição" que o pagamento ocorreu mediante depósito judicial).
 

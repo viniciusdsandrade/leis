@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/7424"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7424/7424_texto_integral.pdf"
 sha256_fonte: "f918ddb57237f897266bc08f9d52469c3de67eb8f219aacede46eaeb7859818b"
-sha256_texto: "57ab9d86569423abd9024f2f7b20fb2a45697c5cb89347eba0c49118fd3e6516"
+sha256_texto: "7f020f2ff9fe356cc54bb469c153ec8275f212325629ef9bbd27e9a2fbffbfee"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.148 DE 30 DE NOVEMBRO DE 2004 DENOMINA MARLENE TRUZZI SIBILA UMA PRA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Marlene Truzzi Sibila, a Praça 16 do arruamento e loteamento Jardim Flamboyant, perimetrada pelas Ruas Paraibuna, Parapuã, Paulo de Faria e passagem de pedestres.
+**Art. 1º** - Fica denominada Praça Marlene Truzzi Sibila, a Praça 16 do arruamento e loteamento Jardim Flamboyant, perimetrada pelas Ruas Paraibuna, Parapuã, Paulo de Faria e passagem de pedestres.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 30 de novembro de 2004 IZALENE TIENE
 

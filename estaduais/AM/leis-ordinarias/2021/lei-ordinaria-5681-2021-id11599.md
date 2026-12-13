@@ -59,7 +59,7 @@ XV – promover distúrbio psicológico e comportamental;
 
 XVI – deixar, o motorista ou qualquer outro passageiro do veículo, de prestar o devido atendimento a animais atropelados;
 
-XVII – outras práticas que possam ser consideradas e constatadas como maus- tratos pela autoridade ambiental, sanitária, policial, judicial ou outra qualquer com esta competência;
+XVII – outras práticas que possam ser consideradas e constatadas como maus-tratos pela autoridade ambiental, sanitária, policial, judicial ou outra qualquer com esta competência;
 
 XVIII – negligenciar a saúde do animal, não o submetendo a tratamento adequado, quando necessário;
 
@@ -97,7 +97,7 @@ IV – procedimentos para pesquisa e uso científico de animais, conforme estabe
 
 I – advertência, por escrito;
 
-II – multa, no valor de R$ 1.000,00 (um mil reais), por animal em situação de maus- tratos, podendo ser majorada em até R$ 50.000,00 (cinquenta mil reais), nos casos em que a violência praticada causar a morte do animal;
+II – multa, no valor de R$ 1.000,00 (um mil reais), por animal em situação de maus-tratos, podendo ser majorada em até R$ 50.000,00 (cinquenta mil reais), nos casos em que a violência praticada causar a morte do animal;
 
 III – multa diária;
 

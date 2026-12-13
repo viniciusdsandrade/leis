@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arcos.mg.leg.br/norma/1231"
 fonte_texto: "https://sapl.arcos.mg.leg.br/media/sapl/public/normajuridica/2018/1231/emenda_loa_no_22.pdf"
 sha256_fonte: "9acbd3ea9ecbede955fd66f360f79a58d0593d289b3a6b6954e93129b306698f"
-sha256_texto: "21e8315dfe0305c4fa4e7fcce0f367ddd3622af1f923e9e4db38bc5c9d55a4bc"
+sha256_texto: "bc2b980c9842edc29c8dee256be92c51e287209209ce61aa6cbd2e753218eef3"
 baixado_em: "2026-10-15"
 ---
 
@@ -261,7 +261,7 @@ II - proceder a verificações contábeis em livros, papéis e documentos de ór
 
 III - requerer a intimação judicial ao juízo competente, quando do não comparecimento do intimado pela Comissão, por duas convocações consecutivas.
 
-**§ 2º** Será assegurado aos investigados, quando nominalmente indicados, manifestarem- se, pessoalmente ou por procuradores constituídos, no âmbito da Comissão Parlamentar de Inquérito acerca dos fatos que ensejaram a sua instauração.
+**§ 2º** Será assegurado aos investigados, quando nominalmente indicados, manifestarem-se, pessoalmente ou por procuradores constituídos, no âmbito da Comissão Parlamentar de Inquérito acerca dos fatos que ensejaram a sua instauração.
 
 **§ 3º** A Comissão Parlamentar de Inquérito deverá manter em segredo as informações obtidas mediante quebra de sigilo bancário, fiscal ou telefônico.
 

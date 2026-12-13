@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 987 , de 06 de dezembro de 19 94
 
-Denomina de São José dos Ramos o Mu- nicípio de são José de Pilar e deter mina outras providências.
+Denomina de São José dos Ramos o Município de são José de Pilar e deter mina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu .sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da República.
 
 .e-.--c- C!CERO DE GOVERNAD
 

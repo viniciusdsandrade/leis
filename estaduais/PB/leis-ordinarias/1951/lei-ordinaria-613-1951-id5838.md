@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Taco saber que o Poder Legislativo decreta e
 
 **Art. 20** - É concedida ao Proventório "Euni ce Veaveri de Toño posson, destinado a filhos de hansenia - nor, a subvenção anua? de ': 2 000,00.
 
-**Art. 39** - Para atender à desposa decorren- te da execução desta lei no corrente exercício, fica o Cover nador do Estado autorizado a abrir o crédito especial que se fizer necessário. Art. le - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paralha, em João Pessoa, 17 de novenhro de 1951; 632 da proclamação da Republica. Finands de kine она
+**Art. 39** - Para atender à desposa decorrente da execução desta lei no corrente exercício, fica o Cover nador do Estado autorizado a abrir o crédito especial que se fizer necessário. Art. le - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paralha, em João Pessoa, 17 de novenhro de 1951; 632 da proclamação da Republica. Finands de kine она
 
 Publicada no DIARIO OFICIAL desta dara. SECESTARIA DO GOVERNO, 17-Novembro-1951 → SECHET RIO

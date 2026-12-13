@@ -660,5 +660,3 @@ FONTE DE RECURSOS: FPE
 **JOAQUIM FALCÃO MACEDO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 9

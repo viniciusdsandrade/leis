@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2244"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2176/text"
 sha256_fonte: "363bd59f7b074dc3869790576d5d6e0405a8d588257f31922fd33ba047b2a182"
-sha256_texto: "cd584c345201aeedf218af93116cdbceeba9e3df5c08799484fd28dd9c600578"
+sha256_texto: "cf58cf1d44c4673b686688d1ac050d7c6caf6aafc1f29dbddb2aa30884ec6d37"
 capturado_em_fonte: "2026-10-27T21:51:50.745089-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -39,7 +39,7 @@ O Contribuinte da Taxa de Conservação e Manutenção de Vias Públicas é o pr
 
 § 1º
 
-Os veículos utilizados para transporte coletivo de passageiros, componentes do sistema de transporte urbano metropolitano, que operem linhas em que no seu trajeto, no território do Município do Cabo, regularmente tenham defini­dos pontos de acesso e saída de passageiros, mesmo de natureza Intermunicipal estarão sujeitos ao pagamento da taxa pela prestação de serviços públicos, mediante contrato de operação de linha.
+Os veículos utilizados para transporte coletivo de passageiros, componentes do sistema de transporte urbano metropolitano, que operem linhas em que no seu trajeto, no território do Município do Cabo, regularmente tenham definidos pontos de acesso e saída de passageiros, mesmo de natureza Intermunicipal estarão sujeitos ao pagamento da taxa pela prestação de serviços públicos, mediante contrato de operação de linha.
 
 
 § 2º
@@ -49,7 +49,7 @@ Os veículos utilizados para transportes de cargas e serviços, que tenham no se
 
 § 3º
 
-A Taxa de Conservação e manutenção de Vias Públicas será cobrada anualmente, considerando-se para a sua determinação o maior desgaste provocado pelo veí­culo em razão do seu peso, conforme a tabela a seguir:
+A Taxa de Conservação e manutenção de Vias Públicas será cobrada anualmente, considerando-se para a sua determinação o maior desgaste provocado pelo veículo em razão do seu peso, conforme a tabela a seguir:
 
 
 I –
@@ -64,7 +64,7 @@ Veículos acima de 650 Kg (seiscentos e cinquenta quilos) até 950 Kg (novecento
 
 III –
 
-Veículos acima de 950 Kg (novecentos e cinquenta quilos) até 1500 (um mil e qui­nhentos quilos) ...12 UFIRS;
+Veículos acima de 950 Kg (novecentos e cinquenta quilos) até 1500 (um mil e quinhentos quilos) ...12 UFIRS;
 
 
 IV –
@@ -77,12 +77,12 @@ Art. 3º.
 
 Art. 4º.
 
-O lançamento da Taxa de conservação e manutenção de vias Públicas será efetuado de ofício e devida quando da primeira matrícula do veículo e em cada renova­ção anual subsequente. Na hipótese de utilização da via de rodagem por veículo matriculado noutro Município, hipótese prevista no art. 2º desta lei, o órgão fiscalizador da prefeitura la­vrará multa e providenciará a sua inscrição na divida ativa.
+O lançamento da Taxa de conservação e manutenção de vias Públicas será efetuado de ofício e devida quando da primeira matrícula do veículo e em cada renovação anual subsequente. Na hipótese de utilização da via de rodagem por veículo matriculado noutro Município, hipótese prevista no art. 2º desta lei, o órgão fiscalizador da prefeitura lavrará multa e providenciará a sua inscrição na divida ativa.
 
 
 Art. 5º.
 
-Fica constituído o Fundo de Vias Públicas, que terá como recursos dis­poníveis a totalidade advinha da Taxa de conservação e Manutenção de Vias Públicas e outros que lhes forem destinados pelo orçamento.
+Fica constituído o Fundo de Vias Públicas, que terá como recursos disponíveis a totalidade advinha da Taxa de conservação e Manutenção de Vias Públicas e outros que lhes forem destinados pelo orçamento.
 
 
 § 1º
@@ -92,7 +92,7 @@ Os recursos que compõem o Fundo de Vias Públicas serão aplicados, exclusivame
 
 § 2º
 
-O Fundo de Vias Públicas tem como órgão gestor a Secretaria da Fa­zenda e como ordenadora de despesas a Secretaria de Serviços Urbanos.
+O Fundo de Vias Públicas tem como órgão gestor a Secretaria da Fazenda e como ordenadora de despesas a Secretaria de Serviços Urbanos.
 
 
 Art. 6º.
@@ -107,7 +107,7 @@ O não pagamento da Conservação de Manutenção de Vias Públicas, no prazo de
 
 Art. 8º.
 
-Esta lei entra em vigor na data de sua publicação, revogadas as dis­posições em contrário.
+Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 
 Palácio Conde da Boa Vista, 30 de dezembro de 1998.

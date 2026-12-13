@@ -21,7 +21,7 @@ LEI Nº 816, de 5 de novembro de 1952. Concede auxílio para diferenças de caix
 
 **Art. 18** - De acôrdo com o previsto no artigo 175 do
 
-Decreto-lei n° 202, de 28 de Outubro de 1941, fica concedido o auxí- lio para diferenças de caixa, na importância de Cr$ 45,00 (quarent a e circo cruzeiros) mensais, ao furcionário da Junta Comercial do Es- tado que exerce as funçoes de Tesoureiro da aludida entidade.
+Decreto-lei n° 202, de 28 de Outubro de 1941, fica concedido o auxílio para diferenças de caixa, na importância de Cr$ 45,00 (quarent a e circo cruzeiros) mensais, ao furcionário da Junta Comercial do Estado que exerce as funçoes de Tesoureiro da aludida entidade.
 
 **Art. 2º** - Revogam-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 5 de novembro de 1952; 64º da Proclamaçao da Republica.
 
@@ -31,7 +31,7 @@ Osias Nacre Gomes
 
 LEI Nº 817, de 5 de novembro de 1952.
 
-- 143 - Autoriza o Governo do Estado cons - truir uma barragem sobre o rio Sanhaua nes- ta Capital, e dá outras providências.
+- 143 - Autoriza o Governo do Estado cons - truir uma barragem sobre o rio Sanhaua nesta Capital, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 

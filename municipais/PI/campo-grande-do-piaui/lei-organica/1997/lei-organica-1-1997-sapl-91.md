@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campograndedopiaui.pi.leg.br/norma/91"
 fonte_texto: "https://sapl.campograndedopiaui.pi.leg.br/media/sapl/public/normajuridica/1997/91/lei_organcia.pdf"
 sha256_fonte: "18b410427c3f5f84576b833d8f00ea305840d6b47f23d4785a254cbb9f30d359"
-sha256_texto: "f7437edc5be52e1add96c9b096441794a211e6e7179f27c7f1eeb71de4d0fddd"
+sha256_texto: "f1dd188822265233c14fe14b0ecfa460874bdbb81bd4142dbe125302f1b66b77"
 baixado_em: "2026-10-15"
 ---
 
@@ -81,7 +81,7 @@ presentes, qualquer que seja o número desses, e prestarão o compromisso de "cu
 
 **§ 1°** - Os Vereadores desincompitibilizar-se-ão para a posse.
 
-**§ 2°** - O Vereador que não tomar posse na data prevista neste artigo deverá fazê- lo no prazo de quinze dias, salvo comprovando motivo de força maior.
+**§ 2°** - O Vereador que não tomar posse na data prevista neste artigo deverá fazê-lo no prazo de quinze dias, salvo comprovando motivo de força maior.
 
 ##### Seção II Do Exercício
 
@@ -183,7 +183,7 @@ XXI - Criar, transformar e extinguir cargos, funções e empregos públicos, e f
 
 II - Elaborar o Regimento Interno;
 
-II - Dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá- los definitivamente do exercício do cargo;
+II - Dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá-los definitivamente do exercício do cargo;
 
 IV - Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores;
 
@@ -247,7 +247,7 @@ VII - Designar Vereadores para missão de representação da Câmara Municipal, 
 
 Parágrafo Único - A Sessão Legislativa não será interrompida sem a aprovação dos projetos de leis de diretrizes orçamentárias e de orçamento anual.
 
-**Art. 21** - A Câmara Municipal poderá reunir-se extraordina-riamente para deliberar somente em matéria objeto da convocação. Parágrafo Unico - A Sessão Extraordinária será convocada pelo Presidente da Câmara Municipal ou a requerimento da maioria de seus membros, ou pelo Prefeito em caso de urgência ou de interesse público relevante.
+**Art. 21** - A Câmara Municipal poderá reunir-se extraordinariamente para deliberar somente em matéria objeto da convocação. Parágrafo Unico - A Sessão Extraordinária será convocada pelo Presidente da Câmara Municipal ou a requerimento da maioria de seus membros, ou pelo Prefeito em caso de urgência ou de interesse público relevante.
 
 **Art. 22** - Durante o recesso, haverá uma comissão representativa da Câmara Municipal, eleita na última sessão ordinária do período legislativo, com atribuições definidas no Regimento Interno, e cuja composição reproduzirá, quando possível, a proporcionalidade da representação partidária.
 
@@ -467,7 +467,7 @@ XXIV - Exercer outras atribuições previstas em lei. Parágrafo Unico - O Prefe
 
 #### CAPÍTULO I Disposições Gerais
 
-**Art. 53** - Os Vereadores, O Presidente da Câmara Municipal e o Prefeito responderão por crimes comuns, por crimes de responsabilidade e por infrações político- administrativas.
+**Art. 53** - Os Vereadores, O Presidente da Câmara Municipal e o Prefeito responderão por crimes comuns, por crimes de responsabilidade e por infrações político-administrativas.
 
 **§ 1°** - O Tribunal de Justiça julgará o Prefeito e os vereadores nos crimes comuns e nos de responsabilidades
 
@@ -521,7 +521,7 @@ X - Ausentar-se do Município, por tempo superior ao permitido nesta lei, sem co
 
 XI - Proceder de modo incompatível com a dignidade e o decoro do cargo; Parágrafo Unico - Sobre o Vice-Prefeito, ou quem vier a substituir o Prefeito, incidem as infrações politico-administrativas de que trata este artigo, sendo-lhe aplicável o processo pertinente, ainda que cassada a substituição. CAPITULO IV Da Suspensão e da Perda do Mandato
 
-**Art. 58** - Nos crimes comuns, nos de responsabilidade e nas infrações político- administrativas, é facultado à Câmara Municipal, uma vez recebida a respectiva denúncia pela autoridade competente, suspender o mandato do Vereador, do Presidente da Casa ou do Prefeito, pelo voto de dois terços de seus membros.
+**Art. 58** - Nos crimes comuns, nos de responsabilidade e nas infrações político-administrativas, é facultado à Câmara Municipal, uma vez recebida a respectiva denúncia pela autoridade competente, suspender o mandato do Vereador, do Presidente da Casa ou do Prefeito, pelo voto de dois terços de seus membros.
 
 **Art. 59** - O Vereador perderá o mandato: 1 - Por extinção, quando:
 
@@ -709,7 +709,7 @@ b) verificações concementes à intimidade e à liberdade de consciência e de 
 
 c) sigilo na prestação de informações sobre idoneidade e conduta de candidato, tanto no que respeita à identidade do informante como aos fatos e pessoas que referir,
 
-e) presença, na banca examinadora, de parente, ate o terceiro grau consangüíneos ou afins, de candidatos inscritos, admitida a argüição de suspensão ou de impedimento, nos termos da lei processual civil, sujeita a decisão a recursos hierárquico no prazo de cinco dias. Parágrafo Unico - A participação de que trata o inciso | será dispensada se, em dez dias o Conselho Seccional não se fizer representar, por titular e suplente, prosseguindo- se no concurso.
+e) presença, na banca examinadora, de parente, ate o terceiro grau consangüíneos ou afins, de candidatos inscritos, admitida a argüição de suspensão ou de impedimento, nos termos da lei processual civil, sujeita a decisão a recursos hierárquico no prazo de cinco dias. Parágrafo Unico - A participação de que trata o inciso | será dispensada se, em dez dias o Conselho Seccional não se fizer representar, por titular e suplente, prosseguindo-se no concurso.
 
 ##### Seção III Do Exercício
 
@@ -801,7 +801,7 @@ b) permuta;
 
 c) venda de ações, que possam ser negociadas em bolsa, ou de títulos na forma da legislação pertinente;
 
-**§ 1°** - A Administração concederá direito real de uso, preferen-cialmente a venda de bens imóveis.
+**§ 1°** - A Administração concederá direito real de uso, preferencialmente a venda de bens imóveis.
 
 **§ 2°** - Entende-se por investidura a alienação, aos proprietários de imóveis lindeiros, por preço nunca inferior ao da avaliação, de área remanescente ou resultante de obra pública e que se haja tornado inaproveitável, para fim de interesse público.
 
@@ -827,7 +827,7 @@ título precário, vedada a prorrogação por mais de uma vez, revogável a qual
 
 II - A par da satisfação da remuneração ou dos encargos específicos, incube ao concessionário ou permissionário, cessionário manter o imóvel em condições adequadas à sua destinação, assim devendo restituí-lo.
 
-**Art. 105** - A concessão, cessão ou permissão de uso de imóvel municipal vincular- se-á à atividade institucional do concessionário, do cessionário ou do permissionário,
+**Art. 105** - A concessão, cessão ou permissão de uso de imóvel municipal vincular-se-á à atividade institucional do concessionário, do cessionário ou do permissionário,
 
 constituindo o desvio de finalidade causa necessária de extinção, independentemente de qualquer outra.
 
@@ -1071,7 +1071,7 @@ decreto.
 
 **§ 2°** - As informações por escrito serão firmadas pelo agente público que se prestar.
 
-**§ 3º** - As certidões poderão ser extraídas de acordo com a solicitação do requerente, sob a forma resumida ou de inteiro teor, de assentamento constante de documentos ou de processo administrativo; na segunda hipótese, a certidão poderá constituir- se de cópias reprográficas das peças indicadas pelo requerente.
+**§ 3º** - As certidões poderão ser extraídas de acordo com a solicitação do requerente, sob a forma resumida ou de inteiro teor, de assentamento constante de documentos ou de processo administrativo; na segunda hipótese, a certidão poderá constituir-se de cópias reprográficas das peças indicadas pelo requerente.
 
 **§ 4°** - O requerente, ou seu procurador, terá vista de documento ou processo na própria repartição em que se encontre.
 

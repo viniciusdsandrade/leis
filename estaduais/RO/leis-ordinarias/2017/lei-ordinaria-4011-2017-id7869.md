@@ -25,15 +25,15 @@ Major Amarante 390 Arigolândia Porto Velho|RO.
 
 Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br
 
-LEI N° 4.011, DE 28 DE MARÇO DE 2017. Dispõe sobre a criação da Delegacia Eletrôni- ca de Proteção às Pessoas com Deficiência e Idosos - DEPPDI, e dá outras providências.
+LEI N° 4.011, DE 28 DE MARÇO DE 2017. Dispõe sobre a criação da Delegacia Eletrônica de Proteção às Pessoas com Deficiência e Idosos - DEPPDI, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1º.** A Secretaria de Estado da Segurança, Defesa da Cidadania criará acesso no seu portal a Delegacia Eletrônica de Proteção às Pessoas com Deficiência e Idosos - DEPPDI, para apresentação de notícia de fato tipificado como crime contra pessoas com deficiência e idosos.
 
-**Parágrafo único.** O acesso será nominado como DEPPDI - Delegacia Eletrônica de Proteção às Pessoas com Deficiência e Idosos e contará com atalhos nos portais eletrôni- cos da Polícia Civil e da Polícia Militar do Estado de Rondônia.
+**Parágrafo único.** O acesso será nominado como DEPPDI - Delegacia Eletrônica de Proteção às Pessoas com Deficiência e Idosos e contará com atalhos nos portais eletrônicos da Polícia Civil e da Polícia Militar do Estado de Rondônia.
 
-**Art. 2°.** Por ocasião da apresentação da notícia do fato, o denunciante deverá preen- cher os campos do sistema, fornecendo seus dados pessoais.
+**Art. 2°.** Por ocasião da apresentação da notícia do fato, o denunciante deverá preencher os campos do sistema, fornecendo seus dados pessoais.
 
 **Parágrafo único.** Os dados pessoais serão confirmados para liberação de acesso ao portal, possibilitando ao denunciante a opção de se enquadrar como testemunha protegi- da, mantendo ou não seus dados em sigilo.
 
@@ -75,7 +75,7 @@ g) endereço da página da internet, caso o próprio autor do crime faça a divu
 
 h) modelo e placa de veículo envolvido no delito, quando for o caso.
 
-**Art. 4º.** A SESDEC comunicará ao interessado, no prazo máximo de 10 (dez) dias, o registro da ocorrência e, quando for o caso, indicará a Delegacia de Polícia que promo- verá a apuração do fato.
+**Art. 4º.** A SESDEC comunicará ao interessado, no prazo máximo de 10 (dez) dias, o registro da ocorrência e, quando for o caso, indicará a Delegacia de Polícia que promoverá a apuração do fato.
 
 **Art. 5°.** Esta Lei entra em vigor na data de sua publicação.
 

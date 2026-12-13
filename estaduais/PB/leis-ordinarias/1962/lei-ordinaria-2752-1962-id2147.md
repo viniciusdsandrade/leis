@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a ele - var de C$600.000,00(seiscentos mil cruzeiros) para Cr$960.000,00 (nove centos e sessenta mil cruzeiros) a subvenção anual concedida à Socie dade Mantenedora do Hospital Sao Vicente de Paulo, de Itabaiana.
 
-**Art. 22** - Fica, igualmente, autorizado o Chefe do Exe- cutivo a conceder à Sociedade Obras de Amparo ao Berço e à Casa da Mae Pobre, de Catolé do Rocha, respectivamente, as gubvenções anuais de C$36.000,00(trinta e seis mil cruzeiros) e Cr$60.000,00(sessenta mil cruzeiros).
+**Art. 22** - Fica, igualmente, autorizado o Chefe do Executivo a conceder à Sociedade Obras de Amparo ao Berço e à Casa da Mae Pobre, de Catolé do Rocha, respectivamente, as gubvenções anuais de C$36.000,00(trinta e seis mil cruzeiros) e Cr$60.000,00(sessenta mil cruzeiros).
 
 **Art. 32** - Para cumprimento desta lei, é o Govêrno do Estado autorizado a abrir o crédito especial necessário.
 

@@ -67,43 +67,43 @@ Assessorar a Presidência do Conselho em todos os assuntos inerentes as atividad
 
 Responsabilidades:
 
-Planejar, coordenar, orientar e supervisionar a execução das atividades administrativas;
+•Planejar, coordenar, orientar e supervisionar a execução das atividades administrativas;
 
-Opinar sobre os assuntos jurídicos da unidade, dependentes de decisão superior;
+•Opinar sobre os assuntos jurídicos da unidade, dependentes de decisão superior;
 
-Colaborar na avaliação e no acompanhamento periódico dos projetos implantados e das atividades desenvolvidas na instituição;
+•Colaborar na avaliação e no acompanhamento periódico dos projetos implantados e das atividades desenvolvidas na instituição;
 
-Colaborar com as demais áreas no desempenho de suas atividades;
+•Colaborar com as demais áreas no desempenho de suas atividades;
 
-Assessorar os órgãos executivos do Conselho na implantação de novos projetos;
+•Assessorar os órgãos executivos do Conselho na implantação de novos projetos;
 
-Colaborar na execução do plano das atividades do Conselho;
+•Colaborar na execução do plano das atividades do Conselho;
 
-Coordenar a elaboração de estudos, planos e projetos de interesse da instituição;
+•Coordenar a elaboração de estudos, planos e projetos de interesse da instituição;
 
-Coordenar a avaliação e o controle periódico dos projetos implantados e das atividades desenvolvidas na instituição;
+•Coordenar a avaliação e o controle periódico dos projetos implantados e das atividades desenvolvidas na instituição;
 
-Colaborar com as demais áreas no desempenho de suas atividades, orientar quanto à política da direção;
+•Colaborar com as demais áreas no desempenho de suas atividades, orientar quanto à política da direção;
 
-Elaborar planos, programas e projetos, segundo as necessidades da instituição e solicitação da Presidência;
+•Elaborar planos, programas e projetos, segundo as necessidades da instituição e solicitação da Presidência;
 
-Elaborar e apresentar relatórios gerenciais, que reflitam o desempenho da instituição e subsidiem a tomada de decisão pela direção;
+•Elaborar e apresentar relatórios gerenciais, que reflitam o desempenho da instituição e subsidiem a tomada de decisão pela direção;
 
-Colaborar na elaboração de documentos e periódicos, que requerem alto nível de conhecimentos na comunicação escrita;
+•Colaborar na elaboração de documentos e periódicos, que requerem alto nível de conhecimentos na comunicação escrita;
 
-Executar outras ações relacionadas aos seus conhecimentos técnicos;
+•Executar outras ações relacionadas aos seus conhecimentos técnicos;
 
-Redigir atos e documentos regulamentares e outros instrumentos relativos a assuntos de relevância jurídica;
+•Redigir atos e documentos regulamentares e outros instrumentos relativos a assuntos de relevância jurídica;
 
-Analisar contratos e outros instrumentos;
+•Analisar contratos e outros instrumentos;
 
-Responder a consultas sobre interpretações de disposições legais de interesse do CRCES;
+•Responder a consultas sobre interpretações de disposições legais de interesse do CRCES;
 
-Prestar esclarecimentos, quando convocado, ao Plenário do CRCES;
+•Prestar esclarecimentos, quando convocado, ao Plenário do CRCES;
 
-Elaborar e examinar propostas de alteração das normas internas do CRCES;
+•Elaborar e examinar propostas de alteração das normas internas do CRCES;
 
-Desempenhar outras atividades correlatas.
+•Desempenhar outras atividades correlatas.
 
 "Anexo II - TABELA REFERENCIAL DE SALÁRIOS
 

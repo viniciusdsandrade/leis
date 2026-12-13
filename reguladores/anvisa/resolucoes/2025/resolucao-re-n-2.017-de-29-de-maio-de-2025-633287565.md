@@ -172,7 +172,7 @@ Electrosurgical Vessel Sealer / Divider
 
 ENDOTEC PRODUTOS MEDICOS S/A / 09.586.279/0001-01
 
-Cateter de Oclusão com Balão Scepter Mini
+Cateter de Oclusão com Balão Scepter Mini™
 
 25351.099625/2024-47 / 80583400034
 

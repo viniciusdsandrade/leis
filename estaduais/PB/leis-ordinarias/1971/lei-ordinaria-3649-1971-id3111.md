@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 3.049 , de 08 de de 19 71 fevereiro Isenta do imposto de transmissão de bens imóveis e de direitos a éle relativos as transações imobiliárias em que forem par- tes ou intervenientes o IPEP e a CEHAP.
+LEI N.º 3.049 , de 08 de de 19 71 fevereiro Isenta do imposto de transmissão de bens imóveis e de direitos a éle relativos as transações imobiliárias em que forem partes ou intervenientes o IPEP e a CEHAP.
 
-O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : Artigo 19 - São isentas do imposto de transmissão de bens imó- veis e de direitos a éle relativos todas as transações de compra e venda de imó veis em que o INSTITUTO DE PREVIDÊNCIA DO ESTADO DA PARAÍBA (IPEP) e a COMPA - NHIA ESTADUAL DE HABITAÇÃO POPULAR (CEHAP) figurem como adquirentes, transmiten tes ou intervenientes. Artigo 29 - Esta lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paráiba, em João Pessoa, 08 de fevereiro de 1971; 839 da Proclamação da República.
+O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : Artigo 19 - São isentas do imposto de transmissão de bens imóveis e de direitos a éle relativos todas as transações de compra e venda de imó veis em que o INSTITUTO DE PREVIDÊNCIA DO ESTADO DA PARAÍBA (IPEP) e a COMPA - NHIA ESTADUAL DE HABITAÇÃO POPULAR (CEHAP) figurem como adquirentes, transmiten tes ou intervenientes. Artigo 29 - Esta lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paráiba, em João Pessoa, 08 de fevereiro de 1971; 839 da Proclamação da República.
 
 : 71 E 1D ul C

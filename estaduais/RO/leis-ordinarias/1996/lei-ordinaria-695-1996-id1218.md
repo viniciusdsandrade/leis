@@ -33,11 +33,11 @@ IV - Programa Estadual de Desenvolvimento Integrado;
 
 V - Plano de Desenvolvimento da Agricultura na região Sul - Sudeste do Estado.
 
-**Art. 2°** - Fica, o Poder Executivo autorizado a oferecer, em garantia do financiamento objeto desta Lei, parte de seu direito de crédito no Fundo de Participação dos Estados - FPE, e se não for suficiente, parte do Imposto sobre Circulação de Mercado- rias e Serviços Operações Relativas sobre a Prestação de Serviços de Transportes Interesta- dual e Intermunicipal e de Comunicação - ICMS, no limite da operação, acrescido dos aces- sórios.
+**Art. 2°** - Fica, o Poder Executivo autorizado a oferecer, em garantia do financiamento objeto desta Lei, parte de seu direito de crédito no Fundo de Participação dos Estados - FPE, e se não for suficiente, parte do Imposto sobre Circulação de Mercadorias e Serviços Operações Relativas sobre a Prestação de Serviços de Transportes Interestadual e Intermunicipal e de Comunicação - ICMS, no limite da operação, acrescido dos acessórios.
 
 **Art. 3°** - A amortização do financiamento autorizado no Art. 1° desta Lei, será efetuada no prazo de até 10 (dez) anos, com até 02 (dois) anos de carência.
 
-**Parágrafo único** - Os orçamentos dos anos seguintes consignarão do- tações necessárias para o cumprimento das obrigações assumidas, inclusive das contraparti- das a cada projeto mencionado no Art. 1°, desta Lei.
+**Parágrafo único** - Os orçamentos dos anos seguintes consignarão dotações necessárias para o cumprimento das obrigações assumidas, inclusive das contrapartidas a cada projeto mencionado no Art. 1°, desta Lei.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação.
 

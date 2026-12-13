@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3340"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3340/3340_texto_integral.pdf"
 sha256_fonte: "0ed80ddef291009e7a40e0ee70d5cadbd402789d6fdbe9c76f589a72387326ee"
-sha256_texto: "7efcbc631ea9fcaa96fe86fa5ae4eeaca89e56ac29fdb59ea5133303e7942ec1"
+sha256_texto: "7b5df330250297b93ef2b2728963128f79154f1544c1e1f6974079e0ee90bf84"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.849 DE 31 DE DEZEMBRO DE 2003 DENOMINA RUA GERALDO DE SOUZA GOMIDE U
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Geraldo de Souza Gomide, a Rua 72 do Arruamento e Loteamento Parque Via Norte, com início na Rua Maria Edna Vilagelin Zakia e término na Rua Oswaldo Blum.
+**Art. 1º** - Fica denominada Rua Geraldo de Souza Gomide, a Rua 72 do Arruamento e Loteamento Parque Via Norte, com início na Rua Maria Edna Vilagelin Zakia e término na Rua Oswaldo Blum.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4066 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4066 Autoria: Vereador Dário Saadi

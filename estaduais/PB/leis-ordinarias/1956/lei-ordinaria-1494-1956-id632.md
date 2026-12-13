@@ -21,11 +21,11 @@ LEI N. 1.494, de 28 de de 19 56 junho Conçede isenção de impos tos à Empresa
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedida, pelo prażo de dez (10) anos, à ạẠạEmprêsa de Hoteis Ltda., sociedade por quota es- tabelecida nesta Capital, ou à sua sucessora no mesmo ramo, a isenção de imposto de Vendas e Consignações que possa incidir so bre o Paraíba Pálace Hotel, de sua propriedade.
+**Art. 18** - Fica concedida, pelo prażo de dez (10) anos, à ạẠạEmprêsa de Hoteis Ltda., sociedade por quota estabelecida nesta Capital, ou à sua sucessora no mesmo ramo, a isenção de imposto de Vendas e Consignações que possa incidir so bre o Paraíba Pálace Hotel, de sua propriedade.
 
-**Parágrafo único** - à concessionária Emprêsa de Hoteis Ltda., para gozar dos benefícios previstos nesta Lei, o- briga-se a ceder, gratuitamente, ao Estado, dois apartamentos destinados a hospedes oficiais.
+**Parágrafo único** - à concessionária Emprêsa de Hoteis Ltda., para gozar dos benefícios previstos nesta Lei, obriga-se a ceder, gratuitamente, ao Estado, dois apartamentos destinados a hospedes oficiais.
 
-**Art. 2°** - Para o fiel cumprimento das obriga- ções estabelecidas nesta Lei, fica criado o cargo de Fiscal do Govêrno do Estado Junto à firma concessionária, nediante o salá- rio mengal de @$ 1.000,00 (hum mil cruzeiros), pago pela benefi - ciada e recolhido à Secretaria das Finanças, para êsse fim.
+**Art. 2°** - Para o fiel cumprimento das obrigações estabelecidas nesta Lei, fica criado o cargo de Fiscal do Govêrno do Estado Junto à firma concessionária, nediante o salário mengal de @$ 1.000,00 (hum mil cruzeiros), pago pela benefi - ciada e recolhido à Secretaria das Finanças, para êsse fim.
 
 **Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de junho de 1956, 680 da Próclamação da República.
 

@@ -21,7 +21,7 @@ LEI N.° 2.975 , de 21 de dezembro de 19 62 Autoriza o Govêrno do Estado a subv
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - I o Chefe do Poder Executivo autori- zado a subvencionar com dez mil cruzeiros (0$ 10.000,00) mensais a "Liga de Amadores Brasileiros de Rádio Emissão"(LABRE), Direto ria Seccional da Paraíba, sediada nesta Capital.
+**Art. 1º** - I o Chefe do Poder Executivo autorizado a subvencionar com dez mil cruzeiros (0$ 10.000,00) mensais a "Liga de Amadores Brasileiros de Rádio Emissão"(LABRE), Direto ria Seccional da Paraíba, sediada nesta Capital.
 
 **Art. 29** - Fica o Poder Executivo igualmente au torizado a abrir o crédito especial competente para atender execução desta Lei.
 

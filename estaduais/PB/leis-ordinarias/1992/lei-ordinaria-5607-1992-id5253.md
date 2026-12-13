@@ -17,7 +17,7 @@ GOVÊRNO DA PARAI~A
 
 LEI N. 0 5.607 , de 26 de junho de 19 92
 
-Institui o Plano de Cargos e Carreiras do Tribunal de Contas do Estado da Pa- raíba (PC/TC), disciplinando sua im- plantação e operação, e dá outras pro- vidências.
+Institui o Plano de Cargos e Carreiras do Tribunal de Contas do Estado da Paraíba (PC/TC), disciplinando sua implantação e operação, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -25,11 +25,11 @@ CAPITULO I
 
 DISPOSIÇÕES GERAIS
 
-Art. lQ - Para implantação e operaçao de acordo com esta Lei e a legislação complementar aplicável, fica instituído o PLANO DE CARGOS E CARREIRAS do TRIBUNAL DE CONTAS DO ESTADO DA PA- RA!BA (TC/Pb), a seguir simplificadamente referido como PC/TC, no qual se observam as disposições constitucionais e se ponderam as se- guintes peculiaridades inerentes aos funcionários do mesmo Tribunal:
+Art. lQ - Para implantação e operaçao de acordo com esta Lei e a legislação complementar aplicável, fica instituído o PLANO DE CARGOS E CARREIRAS do TRIBUNAL DE CONTAS DO ESTADO DA PARA!BA (TC/Pb), a seguir simplificadamente referido como PC/TC, no qual se observam as disposições constitucionais e se ponderam as seguintes peculiaridades inerentes aos funcionários do mesmo Tribunal:
 
 I - especificidade dos encargos e tarefas;
 
-II - exigência, para desempenho destes últimos, de tra balho interdependente e multidisciplinar de equi- pe, envolvendo, simultaneamente, funcionários téE nices e administrativos, que devem ser quantifi- cados, classificados, selecionados, treinados, distribuídos, supervisionados mo do harmônico e compatível;
+II - exigência, para desempenho destes últimos, de tra balho interdependente e multidisciplinar de equipe, envolvendo, simultaneamente, funcionários téE nices e administrativos, que devem ser quantificados, classificados, selecionados, treinados, distribuídos, supervisionados mo do harmônico e compatível;
 
 CAE/nvs
 
@@ -39,21 +39,21 @@ REPUBLICADO NO D. OFICIA:..., ri ... 1·.~ J.IA'I'A ET tJ2, OJ ; , . ., <t.2- a 
 
 III - obrigato riedade de constan tes deslocam entos para fora da sede de trabalho ;
 
-IV - treiname nto e atualiza ção profissi onais perma- nentes, em função das sucessiv as alteraçõ es da legislaç ão e dos métodos de auditor ia e fiscali- zação, bem como da complex idade da própria admi- nistraçã o pública .
+IV - treiname nto e atualiza ção profissi onais permanentes, em função das sucessiv as alteraçõ es da legislaç ão e dos métodos de auditor ia e fiscalização, bem como da complex idade da própria administraçã o pública .
 
-**Art. 20** - Compree ndem-se no PC/TC todos os cargos, inclusiv e em comissão , definido s na Constitu ição ou nesta Lei, pa- ra cujos fins consider am-se:
+**Art. 20** - Compree ndem-se no PC/TC todos os cargos, inclusiv e em comissão , definido s na Constitu ição ou nesta Lei, para cujos fins consider am-se:
 
-I - CARGO: conjunto indivisí vel de atribuiç ões cria- do por Lei, com denomin ação própria e quantida de certa - cometido a um servido r legalme nte de- signado;
+I - CARGO: conjunto indivisí vel de atribuiç ões criado por Lei, com denomin ação própria e quantida de certa - cometido a um servido r legalme nte designado;
 
 II - CLASSE: agrupam ento de cargos com denomin ação, atribuiç ões e natureza funcion al iguais;
 
 III - CARREIRA: agrupam ento de classes semelha ntes, h! erarquiz adas segundo o grau de respons abilidad e e a complex idade das atribuiç ões;
 
-IV - GRUPO OCUPACIONAL: conjunto de cargos isolados ou de carreira correlat os no tocante às exigên- cias técnica para provime nto e à natureza das atribuiç ões que lhe sejam objetiva mente cometi- das;
+IV - GRUPO OCUPACIONAL: conjunto de cargos isolados ou de carreira correlat os no tocante às exigências técnica para provime nto e à natureza das atribuiç ões que lhe sejam objetiva mente cometidas;
 
-V - TRANSPOSIÇÃO DE CARGO: deslocam ento de cargo e- xistente , isolado ou de carreira , para classe única ou carreira integran te do Quadro Permane n- te, respeita dos a igualdad e de atribuiç ões ou funções e os requisit os de recrutam ento;
+V - TRANSPOSIÇÃO DE CARGO: deslocam ento de cargo existente , isolado ou de carreira , para classe única ou carreira integran te do Quadro Permane n- te, respeita dos a igualdad e de atribuiç ões ou funções e os requisit os de recrutam ento;
 
-VI - TRANSFORMAÇÃO DE CARGO: substitu ição de um cargo extinto por outro, simultan eamente criado, pre- servado s, entre o primeiro e o segundo , os mes- mos requisit os de recrutam ento e atribuiç ões idêntica s ou semelha ntes;
+VI - TRANSFORMAÇÃO DE CARGO: substitu ição de um cargo extinto por outro, simultan eamente criado, preservado s, entre o primeiro e o segundo , os mesmos requisit os de recrutam ento e atribuiç ões idêntica s ou semelha ntes;
 
 VII - REINTEGRAÇÃO: retorno de funcion ário ao Quadro Permane nte, com ressarci mento de direitos
 
@@ -61,19 +61,19 @@ VII - REINTEGRAÇÃO: retorno de funcion ário ao Quadro Permane nte, com ressar
 
 vantagens, por força de decisão judicial;
 
-VIII - REVERSÃO: reintegração de funcionário ao Quadro Permanente, quando julgados insubsistent es, no todo ou em parte, requisitos que tenham justifi- cado sua aposentadori a;
+VIII - REVERSÃO: reintegração de funcionário ao Quadro Permanente, quando julgados insubsistent es, no todo ou em parte, requisitos que tenham justificado sua aposentadori a;
 
-IX - APROVEITAMENTO: retorno ao trabalho de funcioná- rio do Quadro Permanente anteriorment e colocado em disponibilida de;
+IX - APROVEITAMENTO: retorno ao trabalho de funcionário do Quadro Permanente anteriorment e colocado em disponibilida de;
 
-X - RECONDUÇÃO: retorno, sem direito a indenização, de funcionário do Quadro Permanente ao cargo que exercia antes de ocupar vaga restituída, por de- cisão judicial, a outro funcionário do mesmo Qu~ dro;
+X - RECONDUÇÃO: retorno, sem direito a indenização, de funcionário do Quadro Permanente ao cargo que exercia antes de ocupar vaga restituída, por decisão judicial, a outro funcionário do mesmo Qu~ dro;
 
 XI - TEMPO L!QUIDO DE SERVIÇO P0BLICO: tempo total de serviço público, feitas as deduções previstas em lei;
 
 XII - TEMPO L!QUIDO DE SERVIÇO AO TC-Pb: tempo total de serviço prestado ao Tribunal, menos:
 
-a) - períodos de afastamento para trato de interesse particular, exclusive os corresponden tes à par- ticipação, previamente autorizada pelo Tr ibu- nal, em programas ou cursos de formação, trei- namente ou reciclagem que, a juízo do TC-Pb,cog corram para ampliar a eficiência do servidor;
+a) - períodos de afastamento para trato de interesse particular, exclusive os corresponden tes à participação, previamente autorizada pelo Tr ibu- nal, em programas ou cursos de formação, trei- namente ou reciclagem que, a juízo do TC-Pb,cog corram para ampliar a eficiência do servidor;
 
-b) - períodos de afastamento para prestar serviços em outros órgãos, exceto quando o TC-Pb consi- derar tais serviços de interesse para seus ob- jetivos instituciona is;
+b) - períodos de afastamento para prestar serviços em outros órgãos, exceto quando o TC-Pb considerar tais serviços de interesse para seus objetivos instituciona is;
 
 c) - faltas, superiores a 12 em cada ano civil;
 
@@ -81,7 +81,7 @@ CAP!TULO II
 
 DOS QUADROS INTEGRANTES DO PC/TC
 
-Art. 3Q - O PC/TC é integrado pelos Quadros de Pes- soal a seguir discriminado s e referidos nas demais desta lei pelas respectivas siglas:
+Art. 3Q - O PC/TC é integrado pelos Quadros de Pessoal a seguir discriminado s e referidos nas demais desta lei pelas respectivas siglas:
 
 -4-
 
@@ -91,7 +91,7 @@ II - Quadro Suplementar de Pessoal (QS);
 
 III - Quadro de Servidores em Comissão (QC).
 
-Art. 4Q - As transformações e transposições de car- gos relativas ao QS e ao QP são as discriminadas no Anexo IV a es- ta lei.
+Art. 4Q - As transformações e transposições de cargos relativas ao QS e ao QP são as discriminadas no Anexo IV a esta lei.
 
 CAP!TULO III
 
@@ -99,15 +99,15 @@ DO Q P
 
 Art. SQ - Integram o QP:
 
-I - os cargos de Conselheiro e Auditor, criados, prQ vidos e remunerados de acordo com os dispositi- vos constitucionais aplicáveis;
+I - os cargos de Conselheiro e Auditor, criados, prQ vidos e remunerados de acordo com os dispositivos constitucionais aplicáveis;
 
-II - os cargos de Sub-Procurador Geral e Procurador, da carreira de Ministério Público junto ao Tri- bunal, observados os requisitos de provimento es tabelecidos na Constituição e nesta lei;
+II - os cargos de Sub-Procurador Geral e Procurador, da carreira de Ministério Público junto ao Tribunal, observados os requisitos de provimento es tabelecidos na Constituição e nesta lei;
 
 III - os demais cargos discriminados, segundo grupos ocupacionais, classes, carreiras e atribuições na tabela e respectivas notas explicativas que constituem o Anexo I desta lei.
 
-Art. 6Q - O ingresso no cargo de Auditor, Procura- dor e nos cargos mencionados no inciso III do artigo anterior, dar se-á por nomeação, antecedida de aprovação em concurso público de provas ou de provas e títulos,na classe única de cargo isolado ou na classe inicial da carreira a que o cargo pertencer.
+Art. 6Q - O ingresso no cargo de Auditor, Procurador e nos cargos mencionados no inciso III do artigo anterior, dar se-á por nomeação, antecedida de aprovação em concurso público de provas ou de provas e títulos,na classe única de cargo isolado ou na classe inicial da carreira a que o cargo pertencer.
 
-Art. 7Q - A carreira "Ministério Público junto ao Tribunal" é constituída pelos cargos de Procurador e Sub-Procura- dor, aquele inicial e este final, diferenciados entre si, em ter- mos de vencimento básico, por não mais de 10% (dez por cento).
+Art. 7Q - A carreira "Ministério Público junto ao Tribunal" é constituída pelos cargos de Procurador e Sub-Procura- dor, aquele inicial e este final, diferenciados entre si, em termos de vencimento básico, por não mais de 10% (dez por cento).
 
 **Parágrafo único** - Observar-se-á o percentual de que trata este artigo para diferenciar, também, os cargos de Sub-Procu rador, do QP, e Procurador Geral, do QC.
 
@@ -115,31 +115,31 @@ Art. 8Q - As vagas do QP serao distribuídas pelas carreiras através de Resolu�
 
 -5-
 
-Art. 9Q - O funcionário poderá retornar ao QP por via de reintegração, reversão, aproveitamento ou recondução, ob- servados os conceitos do artigo 2Q desta Lei.
+Art. 9Q - O funcionário poderá retornar ao QP por via de reintegração, reversão, aproveitamento ou recondução, observados os conceitos do artigo 2Q desta Lei.
 
-Parágrafo Onico - Só se admitirá reversão quando ca- racterizado vício no preenchimento dos requisitos para aposentado- ria ou insubsistência dos motivos de saúde que, por invalidez, a tenham justificado.
+Parágrafo Onico - Só se admitirá reversão quando caracterizado vício no preenchimento dos requisitos para aposentadoria ou insubsistência dos motivos de saúde que, por invalidez, a tenham justificado.
 
 #### CAPÍTULO IV
 
 D O Q S
 
-**Art. 10** - O QS é integrado pelos cargos discrimina- dos no Anexo II, correspondentes a todos os funcionários do TC-Pb, à data desta Lei, e será extinto quando vagarem ditos cargos.
+**Art. 10** - O QS é integrado pelos cargos discriminados no Anexo II, correspondentes a todos os funcionários do TC-Pb, à data desta Lei, e será extinto quando vagarem ditos cargos.
 
 **Art. 11** - Após os procedimentos de enquadramento e classificação previstos nas disposições específicas subsequentes, permanecerão no QS:
 
 I - Os funcionários não estáveis do TC;
 
-II - Os funcionários efetivos ou estáveis ocupantes de cargos que devam ser extintos, quando vagarem, observadas as normas relativas à forma de enquadramento ou classificação, à re- muneração, à movimentação e ao exercício de cargos em comissão.
+II - Os funcionários efetivos ou estáveis ocupantes de cargos que devam ser extintos, quando vagarem, observadas as normas relativas à forma de enquadramento ou classificação, à remuneração, à movimentação e ao exercício de cargos em comissão.
 
 #### CAPÍTULO V
 
 D O Q C
 
-**Art. 12** - O QC é constituído de cargos isolados, de- vidamente hierarquizados, para fins administrativos e de remunera- ção, segundo a complexidade das suas atribuições, conforme a Tabe- la e respectivas notas explicativas que constituem o Anexo I I I a esta lei.
+**Art. 12** - O QC é constituído de cargos isolados, devidamente hierarquizados, para fins administrativos e de remuneração, segundo a complexidade das suas atribuições, conforme a Tabela e respectivas notas explicativas que constituem o Anexo I I I a esta lei.
 
-§ lQ - O ingresso no QC se dará por nomeação do Pre- sidente do TC-Pb., respeitados os requisitos de provimento estabelecidos no referido An xo III.
+§ lQ - O ingresso no QC se dará por nomeação do Presidente do TC-Pb., respeitados os requisitos de provimento estabelecidos no referido An xo III.
 
--6- § 2Q - O funcionário do TC-Pb., designado para car- go em comissão de livre nomeação poderá optar pela remuneração do seu cargo, acrescida da gratificação do cargo do QC.
+-6- § 2Q - O funcionário do TC-Pb., designado para cargo em comissão de livre nomeação poderá optar pela remuneração do seu cargo, acrescida da gratificação do cargo do QC.
 
 § JQ - Para exercício de cargo em comissão privativo de funcionário, este deverá contar com pelo menos, dois anos de serviço ao Tribunal.
 
@@ -147,27 +147,27 @@ CAPITULO VI
 
 DA MOVIMENTAÇÃO FUNCIONAL
 
-**Art. 13** - Nas condições estabelecidas nesta lei, os funcionários integrantes do QP e os integrantes do QS referidos no inciso II do artigo 11 terão direito a progressão e promoção, as- sim definidas:
+**Art. 13** - Nas condições estabelecidas nesta lei, os funcionários integrantes do QP e os integrantes do QS referidos no inciso II do artigo 11 terão direito a progressão e promoção, assim definidas:
 
 I - PROGRESSÃO: Passagem de um nível para outro do mesmo cargo.
 
-II - PROMOÇÃO: Passagem de uma classe para a imedia- tamente superior da mesma carreira.
+II - PROMOÇÃO: Passagem de uma classe para a imediatamente superior da mesma carreira.
 
-**Parágrafo único** - Excetuam-se do disposto neste ar- tigo os cargos de Procurador e Sub-Procurador Geral, cuja movimen- tação funcional seguirá as regras aplicáveis ao Ministério Públi- co junto ao Tribunal.
+**Parágrafo único** - Excetuam-se do disposto neste artigo os cargos de Procurador e Sub-Procurador Geral, cuja movimentação funcional seguirá as regras aplicáveis ao Ministério Público junto ao Tribunal.
 
-**Art. 14** - Para efeito de progressão, a cada cargo isolado ou inicial de classe correspondem 17 (dezessete) níveis de vencimento básico, inclusive o inicial, cada um, exceto este Últi- mo, de valor equivalente ao nível anterior, acrescido de cinco por cento do vencimento básico do nível I.
+**Art. 14** - Para efeito de progressão, a cada cargo isolado ou inicial de classe correspondem 17 (dezessete) níveis de vencimento básico, inclusive o inicial, cada um, exceto este Último, de valor equivalente ao nível anterior, acrescido de cinco por cento do vencimento básico do nível I.
 
-**Parágrafo único** - Aos cargos de cada classe sub se- quente a inicial de carreira corresponderão tantos níveis, até o máximo de dezessete, quantos necessários para observância do dis- posto nos artigos seguintes.
+**Parágrafo único** - Aos cargos de cada classe sub se- quente a inicial de carreira corresponderão tantos níveis, até o máximo de dezessete, quantos necessários para observância do disposto nos artigos seguintes.
 
-**Art. 15** - A progressão dar-se-á por merecimento, ob- servado o interstício de dois anos de tempo de serviço líquido e atendidos os requisitos de assiduidade, eficiência e disciplina tabelecidos no Regulamento de Pessoal do TC-Pb.
+**Art. 15** - A progressão dar-se-á por merecimento, observado o interstício de dois anos de tempo de serviço líquido e atendidos os requisitos de assiduidade, eficiência e disciplina tabelecidos no Regulamento de Pessoal do TC-Pb.
 
 -7-
 
 **Parágrafo único** - Para o fim de progressão, o tempo de serviço só será computado uma vez.
 
-**Art. 16** - As classes integrantes de carreiras, exceto Procurador e Sub-Procurador Geral, desdobrar-se-ão, ascendentemen- te, de "A" a "C", e seus respectivos níveis iniciais se diferencia- rão pelo equivalente a vinte pontos percentuais, aplicáveis sobre o valor do vencimento básico inicial da classe imediatamente infe- rior.
+**Art. 16** - As classes integrantes de carreiras, exceto Procurador e Sub-Procurador Geral, desdobrar-se-ão, ascendentemen- te, de "A" a "C", e seus respectivos níveis iniciais se diferencia- rão pelo equivalente a vinte pontos percentuais, aplicáveis sobre o valor do vencimento básico inicial da classe imediatamente inferior.
 
-**Art. 17** - A promoçao, restrita aos integrantes de cargos de carreira de múltiplas classes, dar-se-á do nível de clas- se a que o funcionário pertencer para idêntico nível da classe ime- diatamente superior e dependerá da quantidade de vagas existentes nesta Última, preenchendo-se ditas vagas por merecimento e por an- tiguidade, nas proporções de dois e um terços, respectivamente.
+**Art. 17** - A promoçao, restrita aos integrantes de cargos de carreira de múltiplas classes, dar-se-á do nível de classe a que o funcionário pertencer para idêntico nível da classe imediatamente superior e dependerá da quantidade de vagas existentes nesta Última, preenchendo-se ditas vagas por merecimento e por antiguidade, nas proporções de dois e um terços, respectivamente.
 
 **§ 10** - o funcionário será promovido:
 
@@ -175,7 +175,7 @@ a) por merecimento, no máximo duas vezes, a cada dez anos de tempo líquido de 
 
 b) por antiguidade, quando o funcionário estiver, há pelo menos um ano, no Último nível das classes A ou B.
 
-**§ 20** - No caso de empate para promoção ou no caso de número de vagas inferior ao de concorrentes à mesma, a classificação destes será feita medi- ante aplicação sucessiva dos critérios de maior tempo de serviço público e de maior ida- de.
+**§ 20** - No caso de empate para promoção ou no caso de número de vagas inferior ao de concorrentes à mesma, a classificação destes será feita mediante aplicação sucessiva dos critérios de maior tempo de serviço público e de maior idade.
 
 **Art. 18** - Não concorrerão à progressão nem à promoção os funcionários que, no decorrer do interstício exigido:
 
@@ -193,27 +193,27 @@ CAP!TULO VII
 
 DA REMUNERAÇÃO
 
-**Art. 20** - Respeitados os regimes específicos aplicá- veis a Conselheiros, Auditores, Procuradores e Sub-Procuradores Ge- rais, a remuneração de cada funcionário do QP será constituída de:
+**Art. 20** - Respeitados os regimes específicos aplicáveis a Conselheiros, Auditores, Procuradores e Sub-Procuradores Gerais, a remuneração de cada funcionário do QP será constituída de:
 
-I - vencimento básico correspondente ao nível do car- go em que estiver enquadrado ou classificado;
+I - vencimento básico correspondente ao nível do cargo em que estiver enquadrado ou classificado;
 
-II - adicionais e gratificações previstos em lei, de- vidos em caráter genérico ou pessoal.
+II - adicionais e gratificações previstos em lei, devidos em caráter genérico ou pessoal.
 
-Parágrafo Onico - Sempre que o valor nominal do piso salarial do TC, indicado no Anexo I, for ultrapassado pelo valor no minal do salário mínimo, o Presidente do Tribunal mandará restabe- lecer, a partir da data em que vigorar o novo nível de salário mí- nimo, a equivalência entre ambos, compensando a variação nos reaju~ tes subsequentes de remuneração dos funcionários que a tiverem per- cebido.
+Parágrafo Onico - Sempre que o valor nominal do piso salarial do TC, indicado no Anexo I, for ultrapassado pelo valor no minal do salário mínimo, o Presidente do Tribunal mandará restabelecer, a partir da data em que vigorar o novo nível de salário mínimo, a equivalência entre ambos, compensando a variação nos reaju~ tes subsequentes de remuneração dos funcionários que a tiverem percebido.
 
 **Art. 21** - Para os fins do artigo 37, inciso XI, da Constituição Federal, e do artigo 30, inciso XV, da Constituição do Estado, os vencimentos referidos nos Anexos I, I I e I I I a esta lei são expressos em UVTC (Unidade de Vencimento do Tribunal de Contas do Estado da Paraíba), correspondendo esta a um cem avos ou um por cento do vencimento básico do cargo de Conselheiro do Tribunal de Contas e devendo ter sua expressão monetária corrigida na data e se gundo o percentual pelo qual for atualizado dito vencimento.
 
-**Art. 22** - O TC-Pb., mediante Resolução, disciplinará a concessão de gratificação mensal de produtividade aos seus fun- cionários, observadas as seguintes regras gerais:
+**Art. 22** - O TC-Pb., mediante Resolução, disciplinará a concessão de gratificação mensal de produtividade aos seus funcionários, observadas as seguintes regras gerais:
 
 I - valor não superior a 10% (dez por cento) de soma dos demais itens que compõem a remuneração do mês de competência;
 
 II - superação, também no mês de competência, das m~Ç\ tas produção de que trata o parágrafo lQ, segui~ te.
 
--9- § lQ - Para os fins deste artigo, o TC fará elaborar, aprovando mediante Resolução e revisando tri- mestralmente, Índices que reflitam a produção mínima mensal esperada em termos de recepção, instrução e julgamento de processos, pondera- dos estes por pesos que expressem o respectivo grau de complexidade.
+-9- § lQ - Para os fins deste artigo, o TC fará elaborar, aprovando mediante Resolução e revisando trimestralmente, Índices que reflitam a produção mínima mensal esperada em termos de recepção, instrução e julgamento de processos, pondera- dos estes por pesos que expressem o respectivo grau de complexidade.
 
-§ 2Q - O pagamento da gratificação de produtividade relativa ao mês antecedente será autorizado pe lo Tribunal Pleno, no mês seguinte ao de com- petência, consignando-se na ata da sessão em que ocorrer a autorização os índices previstos e os Índices efetivos de produção.
+§ 2Q - O pagamento da gratificação de produtividade relativa ao mês antecedente será autorizado pe lo Tribunal Pleno, no mês seguinte ao de competência, consignando-se na ata da sessão em que ocorrer a autorização os índices previstos e os Índices efetivos de produção.
 
-§ JQ - Não farão jus à gratificação de produtividade os ocupantes dos cargos de CONSELHEIRO, AUDI- TOR, PROCURADOR GERAL, SUB-PROCURADOR GERAL e PROCURADOR.
+§ JQ - Não farão jus à gratificação de produtividade os ocupantes dos cargos de CONSELHEIRO, AUDITOR, PROCURADOR GERAL, SUB-PROCURADOR GERAL e PROCURADOR.
 
 CAP!TULO VIII
 
@@ -223,17 +223,17 @@ DO ENQUADRAMENTO E DA CLASSIFICAÇÃO
 
 I - por enquadramento, se efetivos;
 
-II - por classificação, se estabilizados mas não efe- tivos;
+II - por classificação, se estabilizados mas não efetivos;
 
-§ lQ - A classificação prevista no inciso II não exo- nera os respectivos beneficiários da obrigação de aprovação em concurso público de provas ou de provas e títulos, para o fim de efetivação, nos termos do artigo 19 do Ato das Disposições Transitórias da Constituição.
+§ lQ - A classificação prevista no inciso II não exonera os respectivos beneficiários da obrigação de aprovação em concurso público de provas ou de provas e títulos, para o fim de efetivação, nos termos do artigo 19 do Ato das Disposições Transitórias da Constituição.
 
 § 2Q - Os atuais Procuradores efetivos ou estabiliza- dos do TC-Pb serão enquadrados no cargo de Pr~ curador, integrante do Grupo Ocupacional "Mi-(\ nistério Público junto ao Tribunal" do QP. ~
 
 -10-
 
-**Art. 24** - O funcionário será enquadrado ou classifi- cado no QP na classe que estiver ocupando à data da publicação des- ta lei, sendo-lhe atribuído nível corresponden te ao número inteiro resultante da divisão por dois do seu tempo líquido de serviço ao TC-Pb.
+**Art. 24** - O funcionário será enquadrado ou classificado no QP na classe que estiver ocupando à data da publicação desta lei, sendo-lhe atribuído nível corresponden te ao número inteiro resultante da divisão por dois do seu tempo líquido de serviço ao TC-Pb.
 
-Parágrafo Onico - A fração de ano que resultar da di- visão prevista neste artigo constituirá crédito do funcionário pa- ra fins de progressão ou de promoção posteriores ao enquadrament o ou classificaçã o.
+Parágrafo Onico - A fração de ano que resultar da divisão prevista neste artigo constituirá crédito do funcionário para fins de progressão ou de promoção posteriores ao enquadrament o ou classificaçã o.
 
 **Art. 25** - Serão enquadrados no QS:
 
@@ -243,15 +243,15 @@ II - os funcionários não efetivos ou não estáveis.
 
 **Art. 26** - Extintos os atuais cargos em comissão e fun çÕes gratificadas do TC, o provimento dos cargos do QC, objeto do
 
-Anexo III se dará mediante emissão dos corresponden tes atos de de- signação pelo Presidente do Tribunal.
+Anexo III se dará mediante emissão dos corresponden tes atos de designação pelo Presidente do Tribunal.
 
 #### CAPÍTULO IX
 
 DA ADMINISTRAÇÃO DO PC-TC
 
-**Art. 27** - A implantação PC/TC, bem como os respecti- vos acompanhamen to, controle e avaliação permanentes competem ao Tribunal Pleno, que terá como órgão de assessoramen to a COMISSÃO DE ADMINISTRAÇÃO DE CARGOS E CARREIRAS (CACC), proposta ao mesmo pelo seu Presidente e integrada por um Conselheiro, um representant e de cada sindicato a que estejam filiados pelo menos trinta funcioná- rios do TC e três funcionários livremente escolhido pelo Presidente do õrgão.
+**Art. 27** - A implantação PC/TC, bem como os respectivos acompanhamen to, controle e avaliação permanentes competem ao Tribunal Pleno, que terá como órgão de assessoramen to a COMISSÃO DE ADMINISTRAÇÃO DE CARGOS E CARREIRAS (CACC), proposta ao mesmo pelo seu Presidente e integrada por um Conselheiro, um representant e de cada sindicato a que estejam filiados pelo menos trinta funcionários do TC e três funcionários livremente escolhido pelo Presidente do õrgão.
 
-**Art. 28** - O Regulamento do CACC será proposto por es- ta ao Presidente do Tribunal e submetido à homologação do Tribunal Pleno.
+**Art. 28** - O Regulamento do CACC será proposto por esta ao Presidente do Tribunal e submetido à homologação do Tribunal Pleno.
 
 #### CAPÍTULO X
 
@@ -293,31 +293,31 @@ XIV - Departamento , Divisões e Serviços de Auditoria e Fiscalização .
 
 § 2Q - Ainda a mesma Resolução declarará os órgãos da estrutura atual que serão transformado s ou adaptados aos derivados da estrutura básica de finida neste artigo.
 
-§ 3Q - A implantação da referida estrutura ocorrerá gradualmente , da forma julgada mais adequada à preservação da normalidade dos serviços do Tri bunal, considerando -se válidos os atos prati- cados pelos órgãos substituídos ou transforma- dos, bem como pelos respectivos titulares, den tro de suas atribuições atuais, até a declara- ção de sua extinção pelo Presidente.
+§ 3Q - A implantação da referida estrutura ocorrerá gradualmente , da forma julgada mais adequada à preservação da normalidade dos serviços do Tri bunal, considerando -se válidos os atos praticados pelos órgãos substituídos ou transformados, bem como pelos respectivos titulares, den tro de suas atribuições atuais, até a declaração de sua extinção pelo Presidente.
 
-§ 4Q - A estruturação do "Ministério Público junto ao Tribunal" se efetivará através da Lei Orgâni- ca do TC-Pb, prevista no artigo 74 da Consti- tuição do Estado.
+§ 4Q - A estruturação do "Ministério Público junto ao Tribunal" se efetivará através da Lei Orgânica do TC-Pb, prevista no artigo 74 da Constituição do Estado.
 
 **Art. 30** - os cargos em comissão e as funções gratifi- ~ cadas existentes no TC-Pb, à data desta lei serão exercidos até o provimento dos cargos em comissão integrantes do QC (Anexos III), quando os primeiros serão considerados automaticame nte extintos.
 
 -12-
 
-**Art. 31** - Todos os atos de provimento de cargo do QP e do QC produzirão efeito a partir do dia primeiro do mês subse- quente ao da publicação desta lei.
+**Art. 31** - Todos os atos de provimento de cargo do QP e do QC produzirão efeito a partir do dia primeiro do mês subsequente ao da publicação desta lei.
 
-**Art. 32** - Para efeito de remuneração, movimentação e exercício de cargos em comissão pelos seus ocupantes, os cargos de REDATOR DE ATAS e de T~CNICO DE NIVEL SUPERIOR do QS, a serem ex- tintos quando vagarem, são considerados equivalentes aos do Grupo Ocupacional APOIO GRADUADO, do QP.
+**Art. 32** - Para efeito de remuneração, movimentação e exercício de cargos em comissão pelos seus ocupantes, os cargos de REDATOR DE ATAS e de T~CNICO DE NIVEL SUPERIOR do QS, a serem extintos quando vagarem, são considerados equivalentes aos do Grupo Ocupacional APOIO GRADUADO, do QP.
 
-**Art. 33** - O atual cargo em Comissão de ASSESSOR JURI- DICO, integrante do Gabinete do Presidente do TC, passa a denomi- nar-se ASSISTENTE ESPECIAL DA PRESID~NCIA, com os vencimento e gra- tificação correspondentes aos do Código TC-COM-03 do QC.
+**Art. 33** - O atual cargo em Comissão de ASSESSOR JURIDICO, integrante do Gabinete do Presidente do TC, passa a denominar-se ASSISTENTE ESPECIAL DA PRESID~NCIA, com os vencimento e gratificação correspondentes aos do Código TC-COM-03 do QC.
 
-**Art. 34** - Observado o disposto nesta lei, ficam man- tidos, criados, extintos, transpostos ou transformados os cargos in tegrantes do QP, do QS e do QC, na forma descrita nos Anexos I, II e III.
+**Art. 34** - Observado o disposto nesta lei, ficam mantidos, criados, extintos, transpostos ou transformados os cargos in tegrantes do QP, do QS e do QC, na forma descrita nos Anexos I, II e III.
 
 **Art. 35** - O funcionário do QP ou do QS continuará peE cebendo, a título de vantagem pessoal, adicionais e gratificações específicas que, por disposição legal, tenham sido incorporados, em caráter permanente, à sua remuneração.
 
 Parágrafo Onico - Sobre os adicionais e gratificações de que trata este artigo incidirão, na mesma data, os percentuais aplicados para efeito de variação do valor nominal da UVTC.
 
-**Art. 36** - A discrição do TC-Pb., os funcionários não estáveis integrantes do QS continuarão no exercício dos cargos que ocupam até o preenchimento - através de concursos públicos de pro- vas ou de provas e títulos - de cargos semelhantes no QP,extinguin- do-se os primeiros a medida em que vagarem.
+**Art. 36** - A discrição do TC-Pb., os funcionários não estáveis integrantes do QS continuarão no exercício dos cargos que ocupam até o preenchimento - através de concursos públicos de provas ou de provas e títulos - de cargos semelhantes no QP,extinguin- do-se os primeiros a medida em que vagarem.
 
-§ lO - Os cargos do QS referidos neste artigo terão remuneração idêntica a dos seus corresponden- tes do QP, observado o Anexo IV.
+§ lO - Os cargos do QS referidos neste artigo terão remuneração idêntica a dos seus correspondentes do QP, observado o Anexo IV.
 
-**§ 20** - Os funcionários mencionados no "caput", aten- didos os requisitos do Anexo IV, poderão cer cargos em comissão.
+**§ 20** - Os funcionários mencionados no "caput", atendidos os requisitos do Anexo IV, poderão cer cargos em comissão.
 
 -13-
 
@@ -327,21 +327,21 @@ te de qualquer grupo ocupacional do TC, inserem-se:
 
 I - o dever de coordenar ou participar de diligências fora da sede de trabalho e em qualquer ponto do país para que seja designado;
 
-II - o impedimento de prestar, direta ou indiretamen- te, sob pena de falta grave, serviços de qualquer natureza, exceto magistério, a pessoas físicas ou jurídicas, de direito público ou privado, sujei- tas à jurisdição do Tribunal.
+II - o impedimento de prestar, direta ou indiretamente, sob pena de falta grave, serviços de qualquer natureza, exceto magistério, a pessoas físicas ou jurídicas, de direito público ou privado, sujeitas à jurisdição do Tribunal.
 
-**Parágrafo único** - O impedimento de que trata o inci- so II aplica-se, inclusive, a funcionários em disponibilidade ou sob licença de qualquer tipo.
+**Parágrafo único** - O impedimento de que trata o inciso II aplica-se, inclusive, a funcionários em disponibilidade ou sob licença de qualquer tipo.
 
-**Art. 38** - O Presidente do TC-Pb., de Ofício e median- te proposta da CACC, declarará a classificação ou o enquadramento, no QP, de cada funcionário, ao qual caberá, no prazo de quinze dias a partir da publicação do respectivo ato, recurso contra este ao Tribunal Pleno.
+**Art. 38** - O Presidente do TC-Pb., de Ofício e mediante proposta da CACC, declarará a classificação ou o enquadramento, no QP, de cada funcionário, ao qual caberá, no prazo de quinze dias a partir da publicação do respectivo ato, recurso contra este ao Tribunal Pleno.
 
-**Art. 39** - A partir da vigência desta lei, os funcio- nários do QP, do QS e do QC gozarão férias no mês de janeiro ou no de fevereiro, de cada ano civil, exceto os funcionários que o Tri- bunal Pleno designar para, durante as férias coletivas, manterem os serviços permanentes essenciais da Corte.
+**Art. 39** - A partir da vigência desta lei, os funcionários do QP, do QS e do QC gozarão férias no mês de janeiro ou no de fevereiro, de cada ano civil, exceto os funcionários que o Tribunal Pleno designar para, durante as férias coletivas, manterem os serviços permanentes essenciais da Corte.
 
-**Art. 40** - Esta lei produzirá efeitos econômicos e fi- nanceiros a partir do dia primeiro do mês subsequente ao de sua pu- blicação, entrando em vigor à data desta, revogadas as disposições em contrário.
+**Art. 40** - Esta lei produzirá efeitos econômicos e financeiros a partir do dia primeiro do mês subsequente ao de sua publicação, entrando em vigor à data desta, revogadas as disposições em contrário.
 
 **Art. 41** - Os recursos necessários à cobertura dos ga~
 
-tos decorrentes desta Lei correrão à conta das dotações orçamentá- rias próprias do TC-Pb.
+tos decorrentes desta Lei correrão à conta das dotações orçamentárias próprias do TC-Pb.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 26 de junho de 1992; 1040 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 26 de junho de 1992; 1040 da Proclamação da República.
 
 :e e 'J' e
 
@@ -387,7 +387,7 @@ Note. 01
 
 AGE NTE pE SER VTC OS GER AI·S
 
-Servi cos de segur anca ou vigilâ ncia, diurn a ou notur na, para prese rvaçã o do patrim ônio do TC, defes a dos seus servi ços e ins- talaç ões, proteç ão da segur ança indiv idual dos seus membros e servi dores , no âmbit o do TC ou onde este determ inar. das Execu ção de eerviç oe de limpe za, higie nizac ão e conee rvacã octivoo depen dênci as exter nas e intern as do TC. bem como doe respe móve is, equip ament os, instal ações , apare lhos, utens 1lios , ele- mento s decor ativo s e outro s bens simil ares. transp or- Execu cão de taref as intern as e exter nas de aquis icão, exped te. guard a, manus eio e distri buiçã o de mater ial de iente, bem como trami tação fieica de docum entos e proce ssos entre as v6ria s depen dênci as do TC ou entre estas e entid ades exter nas. ~eran­ Execu ção de serviç os de distri buiçã o de água, café, rsfri tee e simil ares a servid ores do TC e visita ntes da instit uição . Postag em, circu lação ou manus eio de carta s, ofici os, telegr amas, telex , fax e outra s forma s de comun icação eecri ta. - continu~ à pág. 2 -
+Servi cos de segur anca ou vigilâ ncia, diurn a ou notur na, para prese rvaçã o do patrim ônio do TC, defes a dos seus servi ços e instalaç ões, proteç ão da segur ança indiv idual dos seus membros e servi dores , no âmbit o do TC ou onde este determ inar. das Execu ção de eerviç oe de limpe za, higie nizac ão e conee rvacã octivoo depen dênci as exter nas e intern as do TC. bem como doe respe móve is, equip ament os, instal ações , apare lhos, utens 1lios , elemento s decor ativo s e outro s bens simil ares. transp or- Execu cão de taref as intern as e exter nas de aquis icão, exped te. guard a, manus eio e distri buiçã o de mater ial de iente, bem como trami tação fieica de docum entos e proce ssos entre as v6ria s depen dênci as do TC ou entre estas e entid ades exter nas. ~eran- Execu ção de serviç os de distri buiçã o de água, café, rsfri tee e simil ares a servid ores do TC e visita ntes da instit uição . Postag em, circu lação ou manus eio de carta s, ofici os, telegr amas, telex , fax e outra s forma s de comun icação eecri ta. - continu~ à pág. 2 -
 
 - 2 -
 
@@ -447,7 +447,7 @@ EN FE RM EIR O• e func ioná - Pres tar eerv içoa de enfe rmag em aoa mem bro
 
 Nota 13
 
-TN EO BM AT A• Peaq uiaa a, aná lise s, defi niçã o, imp lant acão , oper acão , man uten - proj etos de info rma tiza - cão e con trol e de eiete mae , prog rama s e usiv e med iante part icip a- cão de inte reee e para o Trib una l, incl . cão em grup os mul tidi scip lina res de trab alho - cont inua à pág. 5 -
+TN EO BM AT A• Peaq uiaa a, aná lise s, definiçã o, imp lant acão , oper acão , man uten - proj etos de info rma tiza - cão e con trol e de eiete mae , prog rama s e usiv e med iante part icip a- cão de inte reee e para o Trib una l, incl . cão em grup os mul tidi scip lina res de trab alho - cont inua à pág. 5 -
 
 - 6 -
 
@@ -541,7 +541,7 @@ NO TAS EXp T.IC A'T 'IVA S
 
 Do QUADRO SUPLEMENTAR DE PESSOAL (QS) farão parte todos os atuai s funci onári os do TC-P b, atê o enqua dram ento ou a class ifica cão. no QUADRO DE FUNCIONARIOS PERMANENTES (QP), daqu eles lega l- mente habi litad os. Persi s.tirã o no Quad ro Supl e- ment ar (QS), na forma prev ista na lei, oa fun- cion ârios que ria.o p-u. de r e r n ser enqua '- drado s ou class ifica dos no QP (Quad ro doa Func i- onâr ioa Perm anent es), a sabe r:
 
-a) - funci onári os efeti vos 011 estáv eis, ti- tular es de cargo s cons idera dos extin tos quand o vagar em:
+a) - funci onári os efeti vos 011 estáv eis, titular es de cargo s cons idera dos extin tos quand o vagar em:
 
 b) - funci onâri os não estav eis e não efet i- vos. A class ifica cão dos funci on6.r ioa estáv eis no QP não os exon era de concu rso públ ico, para o fim de efeti vaçã o, nos termo s do artig o 19 do A- to das Disp osiçõ es Tran sitór ias da Cons tituiç ão. As notas 01 a 24, nas págin as segu intes , contê m obser vaçõ es espe cific as em relac ão aos Grup os Ocup acion ais e Cargo s atua is do TC-P b e o corre spon dente trata ment o no PC-TC.
 
@@ -557,7 +557,7 @@ Oo~p~o~on~i é O Gr~po P em n o QP traneformaclop :A RE S EA S J: CO S" . "S ER 
 
 N. o. ta O 1; ; AG EN TE A D M IN IS TR A TI V O U- go tra nsf orm ado . Co rre spo nde rá, no QP , a "AGENTE DE DOC - Car MENTACAO".
 
-Note 02; AI JX TL IA R· AG EN TE AD M TN Tq TR A' ."" rT VO P~OTO­ nde ra, no QP , a AGENTE DE -Ca rgo tra nsf orm ado . Co rre spo COLO E TRAHITACAO
+Note 02; AI JX TL IA R· AG EN TE AD M TN Tq TR A' ."" rT VO P~OTO- nde ra, no QP , a AGENTE DE -Ca rgo tra nsf orm ado . Co rre spo COLO E TRAHITACAO
 
 Nota O S: CO ND tJT OR DE VE 'I CI JT ,O S; AG EN TE . - Ca rgo tra nsp ost o par a o QP
 
@@ -745,7 +745,7 @@ Nota 04·
 
 DI RE TO R PE AP OI O IN TE RN O;
 
-de Pro vim ent o· Liv re ind ica cao do Pre eid ent e do TC, .R~qui~a - r.e fun cio nár ios doe Gru poe hom olo gad a pel o Tri bun al Ple no, entNTROLE EXTERNO" e "CON~ULTORIA Ocu pac ion aie "APOIO GRADUADO", DE "CO JUR IDI CA" , do QP, ou "REDATO R ATAS" e "Tl!:CNICO DE NIVEL SUPE- RIO R", do QS. Dir eto r Exe cut ivo Ge ral, dir i- - Atr ibu icõ es• Sob a eup erv ieã o doefi ciê nci a. os õrs ãoe e eer viç oe a gir , res pon sab iliz and o-s e pelter de apo io adm inie trat iav o. ma ial e fin anc eir o ao dee env olv i- men to das ativ ida des téc nic as do TC.
+de Pro vim ent o· Liv re ind ica cao do Pre eid ent e do TC, .R~qui~a - r.e fun cio nár ios doe Gru poe hom olo gad a pel o Tri bun al Ple no, entNTROLE EXTERNO" e "CON~ULTORIA Ocu pac ion aie "APOIO GRADUADO", DE "CO JUR IDI CA" , do QP, ou "REDATO R ATAS" e "Tl!:CNICO DE NIVEL SUPERIO R", do QS. Dir eto r Exe cut ivo Ge ral, dir i- - Atr ibu icõ es• Sob a eup erv ieã o doefi ciê nci a. os õrs ãoe e eer viç oe a gir , res pon sab iliz and o-s e pelter de apo io adm inie trat iav o. ma ial e fin anc eir o ao dee env olv i- men to das ativ ida des téc nic as do TC.
 
 - con tinu a à pda . 3 -
 
@@ -761,7 +761,7 @@ CH EF E DE GA BIN ET E; o, pelo membro e pelo - Rcsu iJ3jt oe de Prov imen to: L
 
 Nota 07;
 
-CH EF E DE DE PA RT AM EN TO • çacã o do Pres iden te do TC, - Req uisi tos de Prov ,men to: Livr e indipaci entr e func ioná rios dos Grup os OcuJURIDICA onai s "APOIO GRADUADO", "CONTROLE EXTERNO" ou "CONSULTORIA ", do QP, ou "REDATOR DE ATAS" e "T:ECNICO DE NIVEL SUPERIOR".inse do QS, ouvi dos o..,D ireto r da área em que o Dep artam ento esti ver rido e o Dire tor Exe- cuti vo Ger al. ente , subo rdin ado - Atri buic ões: Dir igir , técn ica e adm inis trati vamfor desi gnad o, cu- à Dire tori a próp ria, o Dep artam ento para que , pelo Regim~nto jas fina lida des serã o defin .1.da s, em cada caso Inte rno do TC.
+CH EF E DE DE PA RT AM EN TO • çacã o do Pres iden te do TC, - Req uisi tos de Prov ,men to: Livr e indipaci entr e func ioná rios dos Grup os OcuJURIDICA onai s "APOIO GRADUADO", "CONTROLE EXTERNO" ou "CONSULTORIA ", do QP, ou "REDATOR DE ATAS" e "T:ECNICO DE NIVEL SUPERIOR".inse do QS, ouvi dos o..,D ireto r da área em que o Dep artam ento esti ver rido e o Dire tor Executi vo Ger al. ente , subo rdin ado - Atri buic ões: Dir igir , técn ica e adm inis trati vamfor desi gnad o, cu- à Dire tori a próp ria, o Dep artam ento para que , pelo Regim~nto jas fina lida des serã o defin .1.da s, em cada caso Inte rno do TC.
 
 - con tinu a à p!g. 4 -
 
@@ -779,7 +779,7 @@ SE CB ET AB TO DE CA MA EA · re nom eacã o do Pre side nte do TC. - Res .uis i
 
 Nota :1 1 • · AS SI ST EN TE ES PE CT AT . no PR ES J'.p EN TE
 
-- Reg llisi tos de Prov ime nto: Liv re nom eacã o do Pre side nte do 'l'C. pref eren cial men te com grad uaçã o em dire ito. - L\tr ibui cõe s• Aae eaao rar o Pre side nte no dese mpe nho de suaa fun- no proc essa men to e inst ru- cõe s inte rna s e exte rnas , nota dam ente ame cão do exp edie nte. incl usiv e acom panh nto de dem anda s e pro ce- dim ento s jud icia is em ~~ o Trib una l tenh a de inte rvir . - con tinu a a pás . 5 -
+- Reg llisi tos de Prov ime nto: Liv re nom eacã o do Pre side nte do 'l'C. pref eren cial men te com grad uaçã o em dire ito. - L\tr ibui cõe s• Aae eaao rar o Pre side nte no dese mpe nho de suaa fun- no proc essa men to e inst ru- cõe s inte rna s e exte rnas , nota dam ente ame cão do exp edie nte. incl usiv e acom panh nto de dem anda s e pro cedim ento s jud icia is em ~~ o Trib una l tenh a de inte rvir . - con tinu a a pás . 5 -
 
 - 6 -
 
@@ -889,7 +889,7 @@ To .be l-o . 'O RM AC AO TR AN SP OS I Ç FtO /T RA N SB d.e ce .:r s;o es
 
 Lei no 5.607, de 26 de junho de 1992
 
-Institui o Plar10 de Cargos e Carreiras do Tribunal de Contas do Estado da Pa- raiba (PC/TC) , disciplinando sua im- plantação e operação,e dã outras pro- vidências .
+Institui o Plar10 de Cargos e Carreiras do Tribunal de Contas do Estado da Paraiba (PC/TC) , disciplinando sua implantação e operação,e dã outras providências .
 
 . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . .. . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . III ,, ' 1 .-·. • ':l r e:> cl o EJ SEHVIDORES COMISSIONADOS (QC)
 
@@ -903,7 +903,7 @@ ti \13.lor ~1 ,11· 1 tif1i:-~c:10 do c.~rqJ ej!! co::iiss?.o. (d) - Acrescim'1 
 
 Lei nQ 5.607, de 2~ de junho de 1992
 
-Institui o Plano de Carg<>!; <-' Carreira s do Tribuna l de Contas do Estado da Pa- raíba (PC/TC), discipli nando sua im- plantaçã o e operação ,e dá outras pro- vidência s •
+Institui o Plano de Carg<>!; <-' Carreira s do Tribuna l de Contas do Estado da Paraíba (PC/TC), discipli nando sua im- plantaçã o e operação ,e dá outras providência s •
 
 . . . . . . ... . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . III ·' t l\_ .-\_' '":1 r o cl e:> Ei 3ERV IDOR ES COMI SSION ADOS (QC)
 

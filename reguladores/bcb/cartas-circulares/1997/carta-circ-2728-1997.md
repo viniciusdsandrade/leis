@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002728
 
-Esclarece acerca da aplicacao das dis- posicoes da Circular n. 2.740, de 19.02.97.
+Esclarece acerca da aplicacao das disposicoes da Circular n. 2.740, de 19.02.97.
 
-Tendo em vista duvidas suscitadas por instituicoes do mercado financeiro, esclarecemos que as disposicoes da Circular n. 2.740, de 19.02.97, nao se aplicam aos fundos de investimento finan- ceiro - divida estadual e/ou municipal, de que trata o Capitulo XIII do Regulamento anexo a Circular n. 2.616, de 18.09.95.
+Tendo em vista duvidas suscitadas por instituicoes do mercado financeiro, esclarecemos que as disposicoes da Circular n. 2.740, de 19.02.97, nao se aplicam aos fundos de investimento financeiro - divida estadual e/ou municipal, de que trata o Capitulo XIII do Regulamento anexo a Circular n. 2.616, de 18.09.95.
 
 Brasilia, 04 de abril de 1997.
 

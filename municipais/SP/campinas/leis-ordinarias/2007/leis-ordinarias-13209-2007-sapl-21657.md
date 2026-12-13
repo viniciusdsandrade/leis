@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/21657"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21657/21657_texto_integral.pdf"
 sha256_fonte: "6054d45b47f26e1a84a619c774702b3e5da23be95e95503549bf34c05b65c11a"
-sha256_texto: "1ab21f876ef1222ff20c2e4f1f20d9459ae6c3144716814d310c429343a08a02"
+sha256_texto: "e693f27d1edf6ac587890ed9af3d6b1decc53fc3b9519719b932385da00b013b"
 baixado_em: "2026-10-22"
 ---
 
@@ -81,7 +81,7 @@ d) a isenção de que trata este inciso será concedida na exata proporção da 
 
 III – como contratante, todo aquele que possuir:
 
-a) escritura de compra e venda ou contrato de compromisso de compra e venda, suas cessões ou promessas de cessões, desde que celebrados por instrumento público ou contrato particular que a lei confi ra tal caráter e não submetidos ao registro imobiliário;
+a) escritura de compra e venda ou contrato de compromisso de compra e venda, suas cessões ou promessas de cessões, desde que celebrados por instrumento público ou contrato particular que a lei confira tal caráter e não submetidos ao registro imobiliário;
 
 b) instrumento particular ou público relativo à conferência de bens imóveis para integralização de capital de pessoa jurídica, devidamente registrado na Junta Comercial ou no Cartório de Registro de Pessoas Jurídicas competente e não submetidos ao registro imobiliário; ...............................................”(NR)
 
@@ -127,7 +127,7 @@ VII – áreas de estacionamentos cobertos.
 
 **§ 2º.** - O desmembramento de condomínios em unidades autônomas, será efetuado mediante apresentação da planta aprovada ou certidão gráfica e da especificação, incorporação, convenção de condomínio, ou das matrículas individuais, registradas no ofício competente, acrescidas, a critério da repartição responsável pela administração do imposto, do respectivo quadro de áreas, conforme disciplinado em regulamento.
 
-**§ 3º.** - A alteração do lançamento, de conformidade com as disposições dos parágrafos anteriores, será efetuada a partir do exercício seguinte àquele em que se deu por operado o registro público das matrículas individuais ou da convenção, incorporação ou especifi cação de condomínio, o que ocorrer primeiro, observando-se as disposições dos artigos 5º, 6º e 6ºA e inciso II do art. 22 desta Lei.
+**§ 3º.** - A alteração do lançamento, de conformidade com as disposições dos parágrafos anteriores, será efetuada a partir do exercício seguinte àquele em que se deu por operado o registro público das matrículas individuais ou da convenção, incorporação ou especificação de condomínio, o que ocorrer primeiro, observando-se as disposições dos artigos 5º, 6º e 6ºA e inciso II do art. 22 desta Lei.
 
 **§ 4º.** - Na hipótese de anexação de fato, por conta de edificação comum a mais de um lote de terreno, o lançamento será calculado proporcionalmente à área edificada pertencente a cada lote.
 
@@ -135,7 +135,7 @@ VII – áreas de estacionamentos cobertos.
 
 **§ 6º.** - Para os casos previstos no § 4º deste artigo, apurando-se área construída comum coberta que exceda a área construída comum coberta das unidades concluídas, esta área será lançada na área remanescente do imóvel.
 
-**§ 7º.** - Na inexistência das matrículas individuais ou do registro público da convenção, incorporação ou especificação de condomínio e verificado que, de fato, o imóvel já se encontra desmembrado em unidades autônomas, o lançamento do IPTU poderá ser desmembrado em unidades autônomas por meio de especificação de condomínio homologada pela Administração Pública Municipal, acompanhada do respectivo quadro de áreas, de acordo com as exigências definidas em normas regulamentadoras, observando- se as disposições dos artigos 5º, 6º e 6ºA e inciso II do art. 22 desta Lei.
+**§ 7º.** - Na inexistência das matrículas individuais ou do registro público da convenção, incorporação ou especificação de condomínio e verificado que, de fato, o imóvel já se encontra desmembrado em unidades autônomas, o lançamento do IPTU poderá ser desmembrado em unidades autônomas por meio de especificação de condomínio homologada pela Administração Pública Municipal, acompanhada do respectivo quadro de áreas, de acordo com as exigências definidas em normas regulamentadoras, observando-se as disposições dos artigos 5º, 6º e 6ºA e inciso II do art. 22 desta Lei.
 
 § 8º.- Verificando-se divergência entre a área total construída existente no condomínio e a somatória das áreas privativas e comuns constantes das unidades autônomas, a administração tributária poderá efetuar a devida correção mediante apresentação de quadro de áreas atualizado.
 
@@ -145,11 +145,11 @@ VII – áreas de estacionamentos cobertos.
 
 **Art. 10.** Ficam alterados o caput e o § 2º do art. 23 da Lei nº 11.111, de 26 de dezembro de 2001, que passam a vigorar com a seguinte redação: “Art. 23. Enquanto não operada a decadência, poderão ser efetuados lançamentos substitutivos, adicionais ou complementares a outros que tenham sido elaborados com erro, vício ou irregularidade, assim como poderão ser efetuados lançamentos omitidos, por quaisquer circunstâncias. ...............................................
 
-**§ 2º.** - Na hipótese de substituição do lançamento, o pagamento de obrigação tributária decorrente do lançamento substituído será devidamente computado para fi ns de determinação do total devido pelo sujeito passivo. ...............................................” (NR)
+**§ 2º.** - Na hipótese de substituição do lançamento, o pagamento de obrigação tributária decorrente do lançamento substituído será devidamente computado para fins de determinação do total devido pelo sujeito passivo. ...............................................” (NR)
 
-**Art. 11** – Fica acrescido o artigo 32A à Lei n. 11.111, de 26 de dezembro de 2001, que passa a vigorar com a seguinte redação: “Art. 32A - Mediante parecer fundamentado do Secretário Municipal de Finanças, o valor do metro quadrado da construção, apurado de conformidade com as disposições da Lei nº. 12.920, de 04 de maio de 2007, será enquadrado na respectiva tabela de valores do metro quadrado da construção constante desta Lei, mediante arredondamento para o valor mais próximo, que será considerado na apuração do valor venal do imóvel para fi ns de tributação.” (NR)
+**Art. 11** – Fica acrescido o artigo 32A à Lei n. 11.111, de 26 de dezembro de 2001, que passa a vigorar com a seguinte redação: “Art. 32A - Mediante parecer fundamentado do Secretário Municipal de Finanças, o valor do metro quadrado da construção, apurado de conformidade com as disposições da Lei nº. 12.920, de 04 de maio de 2007, será enquadrado na respectiva tabela de valores do metro quadrado da construção constante desta Lei, mediante arredondamento para o valor mais próximo, que será considerado na apuração do valor venal do imóvel para fins de tributação.” (NR)
 
-**Art. 12.** Ficam alteradas as pontuações dos materiais de construção classifi cados como padrão alto, dos itens 7 - Piso Externo e 10 - Piso Interno, da Planilha de Informações Cadastrais - Categoria Construtiva: Não Residencial Horizontal - NRH, constantes do Anexo II, da Lei nº 11.111, de 26 de dezembro de 2001, que passam a vigorar com a seguinte redação:
+**Art. 12.** Ficam alteradas as pontuações dos materiais de construção classificados como padrão alto, dos itens 7 - Piso Externo e 10 - Piso Interno, da Planilha de Informações Cadastrais - Categoria Construtiva: Não Residencial Horizontal - NRH, constantes do Anexo II, da Lei nº 11.111, de 26 de dezembro de 2001, que passam a vigorar com a seguinte redação:
 
 ANEXO II PLANILHA DE INFORMAÇÕES CADASTRAIS - CATEGORIA CONSTRUTIVA: NÃO RESIDENCIAL HORIZONTAL - NRH “............................................... 7 - Piso Externo (Céu Aberto): ............................................... Alto: granito, mármore, asfalto, inox, paralelepípedo - 110 ............................................... 10 - Piso Interno: ............................................... Alto: granito, mármore, asfalto, inox, paralelepípedo, alumínio, piso elevado 120 ...............................................” (NR)
 

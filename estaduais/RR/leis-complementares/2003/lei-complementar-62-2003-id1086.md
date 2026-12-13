@@ -513,7 +513,7 @@ Paragrafo unico. Sempre que houver suspeita de risco a saude, a colheita de amos
 
 **§ 2°** Na hipatese prevista no § 1° deste artigo, se estivcrem ausentes as pessoas mencionadas, deverao ser convocadas duas testemunhas para presenciar a analise.
 
-**Art. 94.** Quando a analise fiscal concluir pela condenacao dos insumos, materias- primas, aditivos, coadjuvantes, recipientes, equipamentos, utensilios, embalagens, substancias e produtos de interesse a saade, a autoridade sanitaria devera notificar o responsavel para apresentar defesa escrita ou requerer pericia de contraprova.
+**Art. 94.** Quando a analise fiscal concluir pela condenacao dos insumos, materias-primas, aditivos, coadjuvantes, recipientes, equipamentos, utensilios, embalagens, substancias e produtos de interesse a saade, a autoridade sanitaria devera notificar o responsavel para apresentar defesa escrita ou requerer pericia de contraprova.
 
 **Art. 95.** O laudo analitico condenatorio devera scr considcrado detinitivo quando da nao apresentacao da defesa ou da solicitacao de pericia de contraprova pelo responsavel ou detentor, no prazo de 10 (dez) dias.
 
@@ -747,7 +747,7 @@ Paragrafo unico. Na impossibilidade de efetivacao da providencia a que se refere
 
 CAPITULO III PROCESSAMENTO DAS MULTAS
 
-**Art. 123.** Transcorrido o prazo fixado no inciso VI do artigo 128, sem que tenha havido interposicao de recurso ou pagamento de multa, o infrator sera notificado para recolhe- la no prazo de 30 (trinta) dias ao orgao arrecadador competente, sob pena de cobranca judicial.
+**Art. 123.** Transcorrido o prazo fixado no inciso VI do artigo 128, sem que tenha havido interposicao de recurso ou pagamento de multa, o infrator sera notificado para recolhe-la no prazo de 30 (trinta) dias ao orgao arrecadador competente, sob pena de cobranca judicial.
 
 **Art. 124.** Havendo interposicao de recurso, o processo, apos decisao denegatoria definitiva, sera restituido a autoridade autuante, a fim de ser lavrada a notificacao de que trata o artigo anterior.
 
@@ -805,7 +805,7 @@ Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Rorai
 
 4“, 13$3. as orgaos da Secretaria de Saude do Estado de Roraima, apOs decisao definitiva na esfera administrativa, farao publicar todas as penalidades aplicadas aos infratores r.1?\_ legislacao sanit a ria
 
-**Art. 137.** O disposto neste Codigo devera, na sua aplicacao, ser compatibilizado com a legislacao sanitaria correlata vigente, prevalecendo sempre os parametros legais e tecnico- cientificos de protecao, promocao e preservacao da saude.
+**Art. 137.** O disposto neste Codigo devera, na sua aplicacao, ser compatibilizado com a legislacao sanitaria correlata vigente, prevalecendo sempre os parametros legais e tecnico-cientificos de protecao, promocao e preservacao da saude.
 
 **Art. 138.** Na ausencia de norma legal especifica prevista neste Codigo e nos demais diplomas legais federais e estaduais vigentes, a autoridade sanitaria, fundamentada em documentos tecnicos reconhecidos pela comunidade cientifica, podera fazer exigencias que assegurem o cumprimento do artigo 2° deste Codigo.
 

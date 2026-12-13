@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/26901"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/26901/26901_texto_integral.pdf"
 sha256_fonte: "f314281ad25a7d084fd485df79d7bcb8c13c89cacddd355169d24363e77fd29d"
-sha256_texto: "54f94fe294ec996353d66962075e5aa243c417be19f185d10ef53ec350532350"
+sha256_texto: "2ee99770b92882504940a3f06c6f7c0ce5a9c4a55a2174b5b5e21b6eedfc2581"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,13 +37,9 @@ II - Parte da passagem de pedestres, localizada na quadra 10, quarteirão 5998 d
 
 **Art. 6º** - Será instituída servidão de viela sanitária a favor da Sociedade de Abastecimento de Água e Saneamento S.A. SANASA - CAMPINAS, nos seguintes trechos:
 
-I - medindo 25,00m de comprimento, 4,00m de largura e 100,00m² de área, localizado na
+I - medindo 25,00m de comprimento, 4,00m de largura e 100,00m² de área, localizado na passagem de pedestres da quadra 10, quarteirão 5998, Jardim São Marcos, confrontando à esquerda com o lote 31, à direita com o lote 30, no fundo com a passagem entre os lotes 5 e 6 e na frente com a Rua Marconi Guglielmo,
 
-à esquerda com o lote 31, à direita com o lote 30, no fundo com a passagem entre os lotes 5 e 6 e na frente com a Rua Marconi Guglielmo,
-
-II - medindo 3,00m de comprimento, 4,00m de largura e 12,00m² de área, localizado na
-
-à esquerda com o lote 6, à direita com o lote 5, no fundo com passagem entre os lotes 30 e 31 e na frente com o remanescente da faixa.
+II - medindo 3,00m de comprimento, 4,00m de largura e 12,00m² de área, localizado na passagem de pedestres da quadra 10, quarteirão 5998, Jardim São Marcos, confrontando à esquerda com o lote 6, à direita com o lote 5, no fundo com passagem entre os lotes 30 e 31 e na frente com o remanescente da faixa.
 
 **Art. 7º** - A concorrência será revogada se não houver interessados na compra de ambas as faixas de terreno.
 

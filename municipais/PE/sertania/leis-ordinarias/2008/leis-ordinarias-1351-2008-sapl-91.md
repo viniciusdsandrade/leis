@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/91"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2008/91/lo-1351-2008_3326.pdf"
 sha256_fonte: "c2c36001edde06e785c25f80c773cf68cd0dc52b5776ec88a943cdeed100587b"
-sha256_texto: "1067be71ba493248552908d05b43ccaa78e6e8755a678f29de335a92d263347d"
+sha256_texto: "aa9e92e31b20e97fcbf86208dd2197ac86f5872569511bcfcba31c3d3910cf7f"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,13 +21,13 @@ GABINETE DO PREFEITO
 
 LEI Nº 1.351/08
 
-EMENTA: Cria a denominação de Posto de Saúde Júlia Rita de Carvalho, ao Posto de Saúde localiza- do no Distrito de Albuquerque Né, no Município de Sertânia-PE.
+EMENTA: Cria a denominação de Posto de Saúde Júlia Rita de Carvalho, ao Posto de Saúde localizado no Distrito de Albuquerque Né, no Município de Sertânia-PE.
 
 O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, no uso de suas atribuições conferidas pelo Art. 47, inciso IV, da Lei Orgânica Municipal.
 
 Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica denominado de Posto de Saúde Júlia Rita de Car- valho, o Posto de Saúde do distrito de Albuquerque-Né, no Município de Sertânia-PE.
+**Art. 1º** - Fica denominado de Posto de Saúde Júlia Rita de Carvalho, o Posto de Saúde do distrito de Albuquerque-Né, no Município de Sertânia-PE.
 
 Art. 2º- Esta Lei entrará em vigor na data de sua publicação.
 

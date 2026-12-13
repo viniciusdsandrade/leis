@@ -21,10 +21,10 @@ LEI N. 2.171 de 14 de Outubro de 19 59 Autoriza a elevação de subvenção do A
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 1º** - Fica o Chefe do Poder Executivo autoriza do a elevar para Cr$ 300.000,00 (trezentos mil cruzeiros) anuais, a atu al subvenção do Asilo de Mendicidade "Carneiro da Cunha", desta Ca- pital.
+**Art. 1º** - Fica o Chefe do Poder Executivo autoriza do a elevar para Cr$ 300.000,00 (trezentos mil cruzeiros) anuais, a atu al subvenção do Asilo de Mendicidade "Carneiro da Cunha", desta Capital.
 
 **Art. 29** - A despesa decorrente da presente Lei consta rá na Lei Orçamentária Estadual a partir do exercício de 1960.
 
-**Art. 39** - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em Joao Pes- soa, 14 de outubro de 1959; 712 da Proclamação da República. ledo когани
+**Art. 39** - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em Joao Pessoa, 14 de outubro de 1959; 712 da Proclamação da República. ledo когани
 
 CO NO D.O. 101 16: 110 1959

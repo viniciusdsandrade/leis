@@ -165,7 +165,7 @@ VI - Defensoria Pública: 1,39%.
 
 **Art. 10.** A despesa deve ser discriminada por esfera, órgão, unidade orçamentária, classificação funcional, estrutura programática, grupo de despesa, modalidade de aplicação, fonte de recursos e Identificador de Uso.
 
-**§ 1º.** O Identificador de Uso - IU destina-se a indicar se os recursos compõem contrapartida estadual de empréstimos, de doações, ou destinam- se a outras aplicações, constando da Lei Orçamentária de 2020 e dos créditos adicionais pelos seguintes dígitos, que antecederão o código das Fontes de Recursos:
+**§ 1º.** O Identificador de Uso - IU destina-se a indicar se os recursos compõem contrapartida estadual de empréstimos, de doações, ou destinam-se a outras aplicações, constando da Lei Orçamentária de 2020 e dos créditos adicionais pelos seguintes dígitos, que antecederão o código das Fontes de Recursos:
 
 I - recursos não destinados à contrapartida - (IU O); e
 
@@ -667,7 +667,7 @@ Lei serão ajustados, considerando-se a execução prevista neste artigo, por de
 
 **§ 3º.** A distribuição a ser calculada pelo Poder Executivo deverá levar em consideração o percentual de participação no Orçamento do Estado de cada Poder, do Tribunal de Contas, do Ministério Público e da Defensoria Pública do Estado, excluindo-se, para fins de cálculo, os valores das dotações orçamentárias para despesa com precatórios judiciais.
 
-**Art. 59.** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações, cujos empenhos foram limitados dar- se-á de forma proporcional às reduções efetivadas, obedecendo ao estabelecido no artigo 9º, § 1º da Lei Complementar n° 101, de 2000.
+**Art. 59.** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações, cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas, obedecendo ao estabelecido no artigo 9º, § 1º da Lei Complementar n° 101, de 2000.
 
 ##### Seção III Da Execução do Orçamento
 

@@ -15,6 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 155 Autoriza pagamento aos Maria Felisminh deiros de d. Conceição. A Assembléa Legislativa do Estado decreta e eu saneciono a Jei 1° - Fica o Governador de Estado autorizado a abrir um credito de um conto e quinhentos mil réis 11:5005000› para pagamento aos herdeiros de d. Felismina Maria da Conceição, da diferença de meio sol- do que deixou de pereeber dos cofres publicos, na qualidade de genitora do Paulino Pinto de Carvalho.
+LEI N. 155 Autoriza pagamento aos Maria Felisminh deiros de d. Conceição. A Assembléa Legislativa do Estado decreta e eu saneciono a Jei 1° - Fica o Governador de Estado autorizado a abrir um credito de um conto e quinhentos mil réis 11:5005000› para pagamento aos herdeiros de d. Felismina Maria da Conceição, da diferença de meio soldo que deixou de pereeber dos cofres publicos, na qualidade de genitora do Paulino Pinto de Carvalho.
 
 Art. 2" - - Revogam-se as disposições em contrario. em Jeão Pessòa, 30 de dezembro de PALACIO DA REDEMPÇÃO. Proclamação da Republica. 1906, 182 da ARGEMIRO DE FIGUEIRÊDO Isidro Gomes da Silva

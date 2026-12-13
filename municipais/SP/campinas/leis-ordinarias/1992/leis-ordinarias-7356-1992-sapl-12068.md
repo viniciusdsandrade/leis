@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12068"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12068/12068_texto_integral.pdf"
 sha256_fonte: "5460f39f7d8cb05009554d5ebdf7017341ecab4ae9c08455e19539a27a6d810b"
-sha256_texto: "bca61b85299f6280b2c1f61ea16abd3aa8baae5d1020e8c0e1a8e810b1af23ca"
+sha256_texto: "3e29c3fb7897f652cd79f515205d4eef155a91110539fb4b770d362252cc7163"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DENOMINA JOÃO GUILHEN GARCIA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua João Guilhen Garcia a Rua 07 do Jardim Florence, com início na Avenida John Boyd Dunlop e término na Rua 149 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua João Guilhen Garcia a Rua 07 do Jardim Florence, com início na Avenida John Boyd Dunlop e término na Rua 149 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

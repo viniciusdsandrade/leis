@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 19** - As autarquias vinculadas à Administra ção estadual ficam sujeitas, em tudo que disser respeito às suas a- tividades, ao controle administrativo estabelecido nesta Lei.
+**Art. 19** - As autarquias vinculadas à Administra ção estadual ficam sujeitas, em tudo que disser respeito às suas atividades, ao controle administrativo estabelecido nesta Lei.
 
 **Parágrafo único** - Considera-se autarquia a enti dade criada por Lei estadual, oom personalidade juridica de direito público e afetação de patrimônio, ou de recursos, para a prestação de um serviço público ou o exercício de função administrativa.
 
-**Art. 28** - O contrôle a que se refere o artigoan terior compreenderá o exame da legitimidade e do mérito dos atos ad ministrativos das autarquias relacionadas com sua gestão econômico- financeira, ben assin con a função específica que lhes couber desen volver nos termos das leis e regulamentos respectivos.
+**Art. 28** - O contrôle a que se refere o artigoan terior compreenderá o exame da legitimidade e do mérito dos atos ad ministrativos das autarquias relacionadas com sua gestão econômico-financeira, ben assin con a função específica que lhes couber desen volver nos termos das leis e regulamentos respectivos.
 
 **Art. 38** - As autarquias serão administradas por órgãos de deliberação coletiva e por órgãos executivos, de acôrdo- com o que for estabelecido em lei especial relativa a cada uma de - las.
 
@@ -83,7 +83,7 @@ VI - Aplicação de Capitais.
 
 **Art. 108** - São vedadas as deduções nas rubricas de receita e nas dotações de despesa, devendo cada uma delas figurar no orçamento pelo seu total.
 
-**Art. 112** - Sempre que possível, o orçamento obe- decerá, em sua parte formal e na olassificação da receita e da despe sa, ao modêlo e códigos adotados pela Administração direta, deven do ser acompanhado das mesmas demonstrações e anexos, bem assim de tabe la explicativa.
+**Art. 112** - Sempre que possível, o orçamento obedecerá, em sua parte formal e na olassificação da receita e da despe sa, ao modêlo e códigos adotados pela Administração direta, deven do ser acompanhado das mesmas demonstrações e anexos, bem assim de tabe la explicativa.
 
 #### Capítulo II De exercicio financeiro
 
@@ -95,7 +95,7 @@ VI - Aplicação de Capitais.
 
 **Art. 158** - Classificam-se os créditos adicionais om:
 
-a) Suplementares, os destinados a refôrço da do- tação orçamentária;
+a) Suplementares, os destinados a refôrço da dotação orçamentária;
 
 - 4 - - 81 -
 
@@ -105,7 +105,7 @@ b) Especiais, os destinados a despesas para as quais não haja dotação orçame
 
 **Parágrafo único** - Consideram-se recursos para o fim previsto neste artigo:
 
-a) o superavit financeiro apurado em balanço pa- trimonial do exercício anterior;
+a) o superavit financeiro apurado em balanço patrimonial do exercício anterior;
 
 b) os provenientes de excesso de arrecadação , previsto por meio de índices técnicos baseados na execuçao orçamen - taria;
 
@@ -117,7 +117,7 @@ d) o produto de operações de crédito a curto pra 20.
 
 **Art. 178** - Adotar-se-á, na execução do orçamento, o regine de competência.
 
-**Art. 182** - O recolhimento de tôdas as receitas far-se-á com estrita observância do princípio de unidade de tesoura- ria, vedada a criação de caixas especiais.
+**Art. 182** - O recolhimento de tôdas as receitas far-se-á com estrita observância do princípio de unidade de tesouraria, vedada a criação de caixas especiais.
 
 **Parágrafo único** - O mesmo princípio de unidade a rá observado en relação ao pagamento da despesa, admitido, porém, o suprimento às repartigos pagadores sem contabilidade própria.
 
@@ -131,7 +131,7 @@ d) o produto de operações de crédito a curto pra 20.
 
 **Art. 222** - Consideram-se "Restos a Pagar" as des pesas nao pagas até o dia do encerramento do exercicio financeiro quer tenham sido simplesmente empenhadas, quer já tenham sido regia tradas ou liquidadas.
 
-**Art. 238** - A despesa, quando anulada dentro do exercício en que for fixada, reverterá à respectiva dotação; en ca- so contrário, constituirá receita extraordinária.
+**Art. 238** - A despesa, quando anulada dentro do exercício en que for fixada, reverterá à respectiva dotação; en caso contrário, constituirá receita extraordinária.
 
 **Art. 242** - Serão incorporadas è receita orçaneg tária, sob rubricas próprias quaisquer receitas.
 
@@ -139,13 +139,13 @@ d) o produto de operações de crédito a curto pra 20.
 
 **Art. 258** - Haverá, em cada entidade autárquica, um serviço especialmente destinado a proceder ao registro contábil das suas operações orçamentárias, financeiras e patrimoniais.
 
-**Art. 268** - O serviço a que alude o artigo ante- rior manterá o contrôle contábil dos direitos e obrigações oriundas de ajustes ou contratos em que a administraçao da autarquia for par te. Seoção II
+**Art. 268** - O serviço a que alude o artigo anterior manterá o contrôle contábil dos direitos e obrigações oriundas de ajustes ou contratos em que a administraçao da autarquia for par te. Seoção II
 
 - 6 - - 83 - Da escrituração
 
-**Art. 278** - O registro contábil da receita far-se- -á de conformidade com o orçamento, abrindo-se contas para os encar - regados da arrecadação, de forma que lhes seja fixada a responsabili- dade.
+**Art. 278** - O registro contábil da receita far-se- -á de conformidade com o orçamento, abrindo-se contas para os encar - regados da arrecadação, de forma que lhes seja fixada a responsabilidade.
 
-**Art. 288** - O registro contábil da despesa far-se- -é de acôrdo com as especificações constantes das dotações orçamentá- rias e dos créditos adicionais.
+**Art. 288** - O registro contábil da despesa far-se- -é de acôrdo com as especificações constantes das dotações orçamentárias e dos créditos adicionais.
 
 **Art. 298** - O registro de "Restos a Pagar" far-se- -á por exercício e por credores.
 
@@ -153,7 +153,7 @@ d) o produto de operações de crédito a curto pra 20.
 
 **Art. 319** - As operações relacionadas com o recebi mento, a distribuição o a aplicação de material serão escrituradas con a necessária individuaçao e especificação. Secção III Da Contabilidade patrimonial e industrial
 
-**Art. 328** - O levantamento geral do patrimônio te- rá por base o inventário analítico de cada unidade administrativa , com escrituração sintética na contabilidade geral.
+**Art. 328** - O levantamento geral do patrimônio terá por base o inventário analítico de cada unidade administrativa , com escrituração sintética na contabilidade geral.
 
 **Art. 33º** - Para fina orçamentários e para determi nação dos devedores far-se-á o registro contabil das rendas patrino - niais.
 
@@ -163,9 +163,9 @@ d) o produto de operações de crédito a curto pra 20.
 
 **Parágrafo único** - Far-se-á bienalmente inventá - rio dos bens, para fins de atualização.
 
-**Art. 358** - Os débitos • os créditos serão escri- turados especificadamente e com a necessária individuação.
+**Art. 358** - Os débitos • os créditos serão escriturados especificadamente e com a necessária individuação.
 
-**Art. 362** - As alterações da situação líquida pa- trimonial, compreendendo os resultados da execução orçamentária, as variações independentes dessa execução e as superveniências de execy ção orçamentária, bem assin as insubsistência ativas e passivas, cone tituirão elementos para a escrituração da conta do patrimônio.
+**Art. 362** - As alterações da situação líquida patrimonial, compreendendo os resultados da execução orçamentária, as variações independentes dessa execução e as superveniências de execy ção orçamentária, bem assin as insubsistência ativas e passivas, cone tituirão elementos para a escrituração da conta do patrimônio.
 
 **Art. 378** - As autarquias adminiatrativas de cara ter técnico manterão, alén da escrituração patrimonial • financeira, contabilidade especial para a demonstraçao do custo e do resultado das operações de caráter técnico.
 
@@ -183,7 +183,7 @@ V - Balanço Técnico
 
 VI - Demonstrações analíticas e historiadas das parcelas dôsse balanços. Secção IV Dos Balanços
 
-**Art. 382** - Os resultados gerais do exercício se- rão demonstrados no Balanço Orçamentário, no Balanço Financeiro, no Balançò Patrimonial e no Balanço Econômico em conformidade com mode- los que se elaborarem nos termos do disposto nesta Lei.
+**Art. 382** - Os resultados gerais do exercício serão demonstrados no Balanço Orçamentário, no Balanço Financeiro, no Balançò Patrimonial e no Balanço Econômico em conformidade com modelos que se elaborarem nos termos do disposto nesta Lei.
 
 **Art. 398** - O Balanço Orçamentário demonstrará as operações previstas en confronto com as realizadas.
 
@@ -191,9 +191,9 @@ VI - Demonstrações analíticas e historiadas das parcelas dôsse balanços. Se
 
 **Art. 40** - O Balanço Financeiro demonstrará a Re- coita e a Despesa Orçamentária, bem como os recebimentos • os panen- tos de natureza extraorçamentária conjugados com os saldos em espé - oie provenientes do exercício anterior e os que se transferem para o exercicio seguinte.
 
-**Parágrafo único** - Os "Restos a Pagar" do exercí- cio serão computados na receita extraorçamentaria para compensar sua inclusão na despesa orçamentária.
+**Parágrafo único** - Os "Restos a Pagar" do exercício serão computados na receita extraorçamentaria para compensar sua inclusão na despesa orçamentária.
 
-**Art. 412** - O Balanço Econômico demonstrará as va riações patrimoniais ativas e passivas, resultantes ou não da execu- ção orçamentária e evidenciará o resultado econônico do exeroíoio.
+**Art. 412** - O Balanço Econômico demonstrará as va riações patrimoniais ativas e passivas, resultantes ou não da execução orçamentária e evidenciará o resultado econônico do exeroíoio.
 
 **Art. 428** - O Balanço Patrimonial demonstrará os bens e direitos e as obrigações vinculados ao Estado.
 
@@ -211,9 +211,9 @@ V - O Saldo Permanente
 
 VI - As contas de compensação.
 
-**Art. 438** - Anualmente, até o dia 18 de março, as autarquias remeterão à Contadoria Geral do Estado as contas do exer- cicio anterior. Capitulo V Dos atos de administração financeira
+**Art. 438** - Anualmente, até o dia 18 de março, as autarquias remeterão à Contadoria Geral do Estado as contas do exercicio anterior. Capitulo V Dos atos de administração financeira
 
-**Art. 449** - de sonoras de material serão proces- sadas, sempre que possível, por órgãos centrais.
+**Art. 449** - de sonoras de material serão processadas, sempre que possível, por órgãos centrais.
 
 **Art. 458** - Salvo os casos previstos no parágrafo
 
@@ -225,11 +225,11 @@ VI - As contas de compensação.
 
 § 3e - A conoorrência limitada realizar-se-á por meio de correspondência, ou pelo registro de preços.
 
-**§ 48** - Poderá ser dispensada a concorrência, fa zendo-se, nesse caso, apenas coleta de preços: 1 - para a aquisição de materiais ou gêneros que constituam objeto de privilégio ou que só possam ser adquiridos do produtor ou de seus representantes; 2 - para as aquisições feitas a entidades públi- cas; 3 - para as aquisições de caráter urgente, até o valor de G$ 15.000,00 (quinze mil oruzeiros), quando não aduissível a demora exigida dos prazos de concorrência, mediante consultas re - gistradas em livro especial.
+**§ 48** - Poderá ser dispensada a concorrência, fa zendo-se, nesse caso, apenas coleta de preços: 1 - para a aquisição de materiais ou gêneros que constituam objeto de privilégio ou que só possam ser adquiridos do produtor ou de seus representantes; 2 - para as aquisições feitas a entidades públicas; 3 - para as aquisições de caráter urgente, até o valor de G$ 15.000,00 (quinze mil oruzeiros), quando não aduissível a demora exigida dos prazos de concorrência, mediante consultas re - gistradas em livro especial.
 
-**Art. 469** - As entidades autárquicas se regerao , quanto ao empenho da despesa, bem assim quanto à concessão • proces- sos de adiantamentos e suprimentos e respectivas prestações de con - tas, polas normas vigentes para a Administração direta, no que coube ren.
+**Art. 469** - As entidades autárquicas se regerao , quanto ao empenho da despesa, bem assim quanto à concessão • processos de adiantamentos e suprimentos e respectivas prestações de con - tas, polas normas vigentes para a Administração direta, no que coube ren.
 
-**Parágrafo único** - O Poder Brecutivo expedirá de- cretos especificando, em relação a cada autarquia, ou a cada grupo de autarquias da mesma natureza, as normas que lhe forem aplicáveis, ouvida a Secretaria das Finanças, pela Contadoria Geral do Estado.
+**Parágrafo único** - O Poder Brecutivo expedirá decretos especificando, em relação a cada autarquia, ou a cada grupo de autarquias da mesma natureza, as normas que lhe forem aplicáveis, ouvida a Secretaria das Finanças, pela Contadoria Geral do Estado.
 
 - 10 - - 87 -
 
@@ -243,23 +243,23 @@ c) seus fundos não serão aplicados senão em tí - tulos do Estado ou por êst
 
 **Parágrafo único** - Sôbre a fixação da importáncia das reservas será ouvido o Secretário das Finanças, cabendo recurso ao Governador do Estado. TITULO III DA ADMINISTRAÇÃO ESPECÍFICA
 
-**Art. 482** - No exercício da atividade especifica que lhes couber desenvolver nos termos das leis e regulamentos rela- tivos à sua organização e funcionamento aplicarao, subsidiàriamente, as autarquias, as normas que regulam or órgaos aos quais se ligam.
+**Art. 482** - No exercício da atividade especifica que lhes couber desenvolver nos termos das leis e regulamentos relativos à sua organização e funcionamento aplicarao, subsidiàriamente, as autarquias, as normas que regulam or órgaos aos quais se ligam.
 
 ### TÍTULO IV DA ADMINISTRAÇÃO DO PESSOAL
 
-**Art. 492** - O pessoal admitido nas autarquias , salvo o disposto no art. 55, servirá sob o regime jurídico do pesso- al extranumerário da Adainistração direta, na forma da legislação a êste aplicável e seu número será fixado por decreto executivo que es pecificará:
+**Art. 492** - O pessoal admitido nas autarquias , salvo o disposto no art. 55, servirá sob o regime jurídico do pessoal extranumerário da Adainistração direta, na forma da legislação a êste aplicável e seu número será fixado por decreto executivo que es pecificará:
 
 I - as séries funcionais dos mensalistas, segun-
 
 - 11 - - 88 - do a natureza de suas atribuições, e respectivas referências de salá rios e gratificações;
 
-II - a forma e as condições de admissão dos con- tratados, diaristas e tarefeiros;
+II - a forma e as condições de admissão dos contratados, diaristas e tarefeiros;
 
-III - o regime de trabalho, de acôrdo com a natu- reza da atividade exercida pela autarquia.
+III - o regime de trabalho, de acôrdo com a natureza da atividade exercida pela autarquia.
 
 **Art. 502** - A aduissão de extranumerários mensa - listas será feita obrigatóriamente, mediante concurso.
 
-**§ 1º** - Na falta de candidatos habilitados em con- curso, poderão, em casos excepcionais de necessidade urgente, ser ad mitidos extranumerários mensalistas, a título provisório • pelo pra- zo de um ano, findo o qual se considerarão automáticamente dispensa- dos.
+**§ 1º** - Na falta de candidatos habilitados em concurso, poderão, em casos excepcionais de necessidade urgente, ser ad mitidos extranumerários mensalistas, a título provisório • pelo prazo de um ano, findo o qual se considerarão automáticamente dispensados.
 
 **§ 2º** - O salário a ser pago aos mengalistas admi tidos nas condições do parágrafo anterior será o da referência inici al da série funcional correspondente.
 
@@ -267,7 +267,7 @@ III - o regime de trabalho, de acôrdo com a natu- reza da atividade exercida pe
 
 **Art. 528** - Aplicam-se, no que couber, a adminia- tração de pessoal extranumerário das autarquias, relativamente sistema de organização e aos salários e gratificações, os princípios e limites adotados na Administração direta.
 
-**Art. 538** - Os cargos criados en lei e integrados nos quadros dos atuais funcionários das autarquias, que tenham a qua lidade de funcionários públicos ou sejam a éles equiparados ou asse- melhados, para efeito da concessão de direitos e vantagens, consti - tuirão, em cada autarquia, quadro especial, continuando éstes funcio nários sujeitos à legislação aplicável aos funcionários publicos.
+**Art. 538** - Os cargos criados en lei e integrados nos quadros dos atuais funcionários das autarquias, que tenham a qua lidade de funcionários públicos ou sejam a éles equiparados ou assemelhados, para efeito da concessão de direitos e vantagens, consti - tuirão, em cada autarquia, quadro especial, continuando éstes funcio nários sujeitos à legislação aplicável aos funcionários publicos.
 
 **Art. 549** - Os cargos integrantes dos quadros de
 
@@ -277,11 +277,11 @@ III - o regime de trabalho, de acôrdo com a natu- reza da atividade exercida pe
 
 **§ 22** - Os cargos isolados serão extintos com a vacância, independentemente de qualquer condição.
 
-**§ 38** - Extintos os cargos referidos nos parágra- fos anteriores, criar-se-ão, se necessário, funções correspondentes, no regime estabelecido pelos artigos 49 e 52.
+**§ 38** - Extintos os cargos referidos nos parágrafos anteriores, criar-se-ão, se necessário, funções correspondentes, no regime estabelecido pelos artigos 49 e 52.
 
-**Art. 552** - Além dos extranumerários, destinados à execução de serviços que correspondam às atribuições dos cargos • carreiras dos quadros da Administração direta admitirão as autarqui- as:
+**Art. 552** - Além dos extranumerários, destinados à execução de serviços que correspondam às atribuições dos cargos • carreiras dos quadros da Administração direta admitirão as autarquias:
 
-a) segundo a natureza de suas atividades, o pes- soal destinado à execução de serviços de índole tipicamente privada, o qual se sujeitará à legislação trabalhista, nos termos da letra "D", do artigo 72, do Decreto-Lei Federal ne 5.452, de 18 de naio de 1943, con a redação modificada pelo artigo 18, do Decreto-Lei Fede - ral n° 8.079, de 11 de Outubro de 1945;
+a) segundo a natureza de suas atividades, o pessoal destinado à execução de serviços de índole tipicamente privada, o qual se sujeitará à legislação trabalhista, nos termos da letra "D", do artigo 72, do Decreto-Lei Federal ne 5.452, de 18 de naio de 1943, con a redação modificada pelo artigo 18, do Decreto-Lei Fede - ral n° 8.079, de 11 de Outubro de 1945;
 
 b) o pessoal para obras, destinado à prestaçuo de serviço relacionado com empreendimento de caráter transitório e du - rante o prazo de sua execuçao, correndo a despesa com o respectivo pagamento por conta dos próprios recursos destinados aquele serviço.
 
@@ -289,7 +289,7 @@ b) o pessoal para obras, destinado à prestaçuo de serviço relacionado com emp
 
 **Art. 578** - O contrôle administrativo a que se su jeitam as autarquias terá em vista os atos da administração especifi-
 
-- 13 - - 90 - oa • os da administração econômico-financeira e será exercido em re- lação à logitimidade como em relação ao nérito dêsses atos.
+- 13 - - 90 - oa • os da administração econômico-financeira e será exercido em relação à logitimidade como em relação ao nérito dêsses atos.
 
 **Parágrafo único** - Consistirao o contrôle da hogi timidade e o contrôle do mérito, respectivamente, no confronto do a- to com as normas jurídicas que o regulam e no exame do ato eu facede regras técnicas, critérios de oportunidade e conveniência e normas de boa administraçao.
 
@@ -297,23 +297,23 @@ b) o pessoal para obras, destinado à prestaçuo de serviço relacionado com emp
 
 **Art. 582** - Contrôle ordinário é o que se verifi- oa no exercício da atividade normal do órgão incumbido do contrôle da autarquia.
 
-**Parágrafo único** - O contrôle ordinário será pré- vio quando exigido como condição da expedição do ato, ou do iníciode sua execução, e posterior quando implique na aprovação de ato Já pra ticado. SECÇÃO I Do controle prévio
+**Parágrafo único** - O contrôle ordinário será prévio quando exigido como condição da expedição do ato, ou do iníciode sua execução, e posterior quando implique na aprovação de ato Já pra ticado. SECÇÃO I Do controle prévio
 
-**Art. 598** - Os orçamentos das entidades autárqui- cas, compreendendo verbas globais por elementos, segundo a natureza de seus serviços e de acôrdo com o plano que for estabelecido na Se- cretaria das Finanças, pela Contadoria Geral do Estado, serao aprova dos por decreto executivo. § lº - Para o fim previsto neste artigo, as au - tarquias remeterão à Secretaria das Finanças, para exane da Contado- ria Geral do Batado, até o dia 14 de Novenbro de cada ano, propostas orçamentárias acompanhadas de tabelas explicativas.
+**Art. 598** - Os orçamentos das entidades autárquicas, compreendendo verbas globais por elementos, segundo a natureza de seus serviços e de acôrdo com o plano que for estabelecido na Secretaria das Finanças, pela Contadoria Geral do Estado, serao aprova dos por decreto executivo. § lº - Para o fim previsto neste artigo, as au - tarquias remeterão à Secretaria das Finanças, para exane da Contadoria Geral do Batado, até o dia 14 de Novenbro de cada ano, propostas orçamentárias acompanhadas de tabelas explicativas.
 
 **§ 28** - É permitida, durante o exercício, a trang
 
 - 14 - - 91 - posição de ítens orçamentários, mediante proposta da Comissao de que trata o artigo 62 e autorizaçao do Conselho da entidade.
 
-**Art. 60°** - A abertura de créditos adicionais es- tará sujeita à autorização prévia do Secretário das Finanças.
+**Art. 60°** - A abertura de créditos adicionais estará sujeita à autorização prévia do Secretário das Finanças.
 
 **Art. 619** - É vedada a prática de atos de adminig traçao extraordinária sem prévia autorização do Governador do Estado.
 
 **Parágrafo único** - Compreende-se entre os atos da administração extraordinária a alienação de bens imóveis, desde que não constitua ato inerente ao fim da autarquia. Secçao II Do contrôle \_posteriori
 
-**Art. 622** - Haverá nas autarquias fiscalizaçao por manente da execução orçamentária, bem assim das contas dos responsá- veis que houverem recebido, administrado, arrecadado e dispendido di nheiros, depósitos de terceiros ou valores e bens de qualquer espé - cie.
+**Art. 622** - Haverá nas autarquias fiscalizaçao por manente da execução orçamentária, bem assim das contas dos responsáveis que houverem recebido, administrado, arrecadado e dispendido di nheiros, depósitos de terceiros ou valores e bens de qualquer espé - cie.
 
-**§ 12** - A fiscalização a que aludo êsse artigo , consistirá no exame aritmético e contábil, na confrontação dos docu- mentos e na verificação de haverem ou não sido observadas as disposi ções de lei relativas à receita e à despesa.
+**§ 12** - A fiscalização a que aludo êsse artigo , consistirá no exame aritmético e contábil, na confrontação dos documentos e na verificação de haverem ou não sido observadas as disposi ções de lei relativas à receita e à despesa.
 
 **§ 28** - Os contratos em que forem partes as autar quias estarão sujeitos ao exame da legalidade e do mérito, nos ter - mos desta lei. Secção III Dos órgãos de contrôle
 
@@ -325,7 +325,7 @@ a) 2 (dois) funcionários da Secretaria des Finan ças , dos quais um será obri
 
 b) 1 (um) Contador, ou funcionário, lotado Secção de Contabilidade da Secretaria do Estado a qual, pelos seus objetivos específicos, estiver ligada a autarquia.
 
-**§ 19** - O Presidente do Conselho da autarquia de- signará um funcionário pertencente ao seu órgão de contabilidade pa- ra acompanhar os trabalhos da Comissão de Contas, prestando-lhes os esclarecimentos que forem julgados necessários; designará, outrossim, os funcionários de que a mesma Comissão necessitar para os seus ser- viços de expediente.
+**§ 19** - O Presidente do Conselho da autarquia designará um funcionário pertencente ao seu órgão de contabilidade para acompanhar os trabalhos da Comissão de Contas, prestando-lhes os esclarecimentos que forem julgados necessários; designará, outrossim, os funcionários de que a mesma Comissão necessitar para os seus serviços de expediente.
 
 **§ 28** - A designação dos funcionários que deverão integrar a Comissao de Contas cabera aos Secretários de Estado aos quais estiverem subordinados.
 
@@ -343,7 +343,7 @@ o) manifestar-se sôbre as propostas de créditos adicionais, alterações do or
 
 d) examinar os processos de despesa;
 
-- 16 - - 93 - •) fiscalizar as contas dos responsáveis por di- nheiros e bens da autarquia, verificando as respectivas liquidaçoes; 1) dar parecer sôbre os balancêtes mensais • ba- lanços do exercício, em confronto com as peças que os acompanharem; 8) preparar o processo de prestação de contas doe órgãos de administração da autarquia, para ulterior julgamento polo Tribunal da Fazenda;
+- 16 - - 93 - •) fiscalizar as contas dos responsáveis por dinheiros e bens da autarquia, verificando as respectivas liquidaçoes; 1) dar parecer sôbre os balancêtes mensais • balanços do exercício, em confronto com as peças que os acompanharem; 8) preparar o processo de prestação de contas doe órgãos de administração da autarquia, para ulterior julgamento polo Tribunal da Fazenda;
 
 h) levar ao conhecimento do Conselho, promoven - do, Junto à Secretaria das Finanças, as medidas julgadas cabíveis a respeito, as irregularidades que se verificarem na gestão financeira • patrimonial da autarquia; 1) opinar sobre assuntos de contabilidade e admi nistração financeira que lhe forem propostos;
 
@@ -355,21 +355,21 @@ Art. 65% - Serão designados pelos Secretários de Estado aos quais se subordina
 
 **Art. 668** - Fica criada, na Contadoria Geral do Estado, da Secretaria das Finanças, mais uma Secção, que se denomina rá Secção de Autarquias.
 
-**§ 12** - Além das atribuições que são expressamen- te conferidas por esta Lei à Contadoria Geral do Estado, como órgão da Secretaria das Finanças, caberá à Secção criada neste artigo, e -
+**§ 12** - Além das atribuições que são expressamente conferidas por esta Lei à Contadoria Geral do Estado, como órgão da Secretaria das Finanças, caberá à Secção criada neste artigo, e -
 
 - 17 - - 94 - xercer açao normativa em tudo o que disser respeito a contabilidade e orçamento das autarquias, estabelecendo planos de contas, padrões • modelos a serem adotados.
 
-**§ 28** - Compete, ainda, à Secção criada neste ar tigo, elaborar instruções especiais, sujeitas à aprovação do Secre- tário das Finanças, que permitam a aplicaçao das normas gerais des- ta Lei, considerado o tipo de cada uma das autarquias, do ponto de vista da arrecadação da receita quando houver, e do processo da des pesa.
+**§ 28** - Compete, ainda, à Secção criada neste ar tigo, elaborar instruções especiais, sujeitas à aprovação do Secretário das Finanças, que permitam a aplicaçao das normas gerais desta Lei, considerado o tipo de cada uma das autarquias, do ponto de vista da arrecadação da receita quando houver, e do processo da des pesa.
 
 § 3ª - Fica criado, no Quadro da Secretaria das Pinanças, mais uma função gratificada de Chefe de Secção, com a gra tificação igual aos das demais Secçoes da mesma Contadoria. Capitulo II Do contrôle extraordinário
 
-**Art. 678** - Sempre que a ocorrência de irregula- ridades o aconselhar a juizo do Governador do Bátado, poderao ser feitas verificações nos livros e arquivos da autarquia.
+**Art. 678** - Sempre que a ocorrência de irregularidades o aconselhar a juizo do Governador do Bátado, poderao ser feitas verificações nos livros e arquivos da autarquia.
 
 **Art. 689** - Quando ocorreren fatos de gravidade tal que compromete a própria finalidade da autarquia, o contrôle ex traordinário terá o caráter subetitutivo, importando em intervenção.
 
 **§ 18** - A intervenção será feita por tempo deter minado e dependerá de decreto fundamentado do Governador do Estado.
 
-**§ 28** - Enquanto perdurar êsse contrôle, a auto- rização interventora, que dererá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a quem couber a direçao administrativa da autarquia, podendo praticar os atos que lhe couberem, inclusive os de naturesa disciplinar.
+**§ 28** - Enquanto perdurar êsse contrôle, a autorização interventora, que dererá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a quem couber a direçao administrativa da autarquia, podendo praticar os atos que lhe couberem, inclusive os de naturesa disciplinar.
 
 **§ 38** - No decurso da intervenção fica suspenso qualquer outro contrôle sobre a autarquia.
 
@@ -383,25 +383,25 @@ a) apresentar relatórios parciais e o final de sua gestao, sugerindo as medidas
 
 b) requisitar, diretamente, aos Secretários de Estado, a de ignaçao de auxiliares e peritos cujo concurso julgue ne cessário. TITULO VI DOS RECURSOS
 
-**Art. 698** - Dos atos dos administradores das au tarquias que contrariarem direito de dependentes delas, ou de parti- cular, caberá recurso ao Governador do Estado, obedecidas as seguin- tes regras:
+**Art. 698** - Dos atos dos administradores das au tarquias que contrariarem direito de dependentes delas, ou de particular, caberá recurso ao Governador do Estado, obedecidas as seguintes regras:
 
-I - O recurgo será interposto de decisão do ad- ministrador da autarquia e encaminhado por intermédio dêste.
+I - O recurgo será interposto de decisão do administrador da autarquia e encaminhado por intermédio dêste.
 
-II - Não havendo decisão dentro de quinze (15) di as, prorrogáveis polo dôbro do prazo, por motivo fundamentado, o po- dido será renovado e encaminhado diretamente pela parte ao Governa - dor do Estado.
+II - Não havendo decisão dentro de quinze (15) di as, prorrogáveis polo dôbro do prazo, por motivo fundamentado, o podido será renovado e encaminhado diretamente pela parte ao Governa - dor do Estado.
 
 III - Fora dessa hipótese nenhum recurso poderá ser dirigido mais de uma vez à mesma autoridade.
 
 IV - O prazo para decisão final que será contado da data do recebimento na repartição, não excederá de cento e vinte (120) đ1a8.
 
-V - Uma vez proferida, será imediatamente publi- cada a decisao, sob pena de responsabilidade do funcionário infrator.
+V - Uma vez proferida, será imediatamente publicada a decisao, sob pena de responsabilidade do funcionário infrator.
 
 - 96 - - 19 -
 
-VI - Os recursos não têm efeito suspensivo. Os que forem providos, darão, porén, lugar às retificações necessári- as, retroagindo os seus efeitos à data do ato impugnado, desde que outra providência não seja cabível quanto aos efeitos relativos ao passado.
+VI - Os recursos não têm efeito suspensivo. Os que forem providos, darão, porén, lugar às retificações necessárias, retroagindo os seus efeitos à data do ato impugnado, desde que outra providência não seja cabível quanto aos efeitos relativos ao passado.
 
 **Parágrafo único** - Será sempre ouvido, para : se fim, e segundo o caso, o órgão a que competir o contrôle devido sôbre a entidade autárquica interessada.
 
-**Art. 708** - O direito de pleitear, na conformi- dade desta Lei, prescreve a partir da data da publicação, no órgão oficial do ato impugnado:
+**Art. 708** - O direito de pleitear, na conformidade desta Lei, prescreve a partir da data da publicação, no órgão oficial do ato impugnado:
 
 a) em cinco (5) anos, quanto aos atos de quere correrem efeitos patrimoniais;
 
@@ -419,9 +419,9 @@ b) em cento e vinte (120) dias nos demais ca - 508.
 
 - 20 - - 97 - correrá à conta da verba, do orçamento vigente.
 
-**Art. 722** - Dentro do prazo de cento e oitenta (180) dias, contados da vigência desta Lei, elaborarão as autar - quias, para exame do Poder Executivo e ulterior encaminhamento à Assembléia Legislativa do Estado, projetos ajustando sua legisla- ção às normas desta Lei.
+**Art. 722** - Dentro do prazo de cento e oitenta (180) dias, contados da vigência desta Lei, elaborarão as autar - quias, para exame do Poder Executivo e ulterior encaminhamento à Assembléia Legislativa do Estado, projetos ajustando sua legislação às normas desta Lei.
 
-**Art. 732** - As Comissões de Contas subatitui - rao as Delegações de Contrôle ou órgaos semelhantes atulamente e- xistentes.
+**Art. 732** - As Comissões de Contas subatitui - rao as Delegações de Contrôle ou órgaos semelhantes atulamente existentes.
 
 **Art. 748** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 3 de setembro de 1952; 648 da Proclamação da Repúbli ca. JOSÉ AMERICO Osias Nacre Gomes João Jurena José Fernandes de Lina José Medeiros (Publicada no "Diário Oficial"de 5.9.52). ... .......
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTOTIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6595"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6595/6595_texto_integral.pdf"
 sha256_fonte: "d9754f26abf0aa9a71e9d9178a6829d329623c95e9b0931adf5c3954ab361ee2"
-sha256_texto: "6728390bc1942bea0921d5e50590ea122b4e4b1086e839ce86cb0dd76bcf9844"
+sha256_texto: "f29af09f28dac13bbfcb9b43966106c93603054ed0e6cbefb88b55ddcf38e832"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MARIA DA CONCEIÇÃO UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Maria da Conceição a Rua 20 do Residencial Arboreto dos Jequitibás, no Distrito de Souzas, com início na Rua 14 e término no balão de retorno.
+**Artigo 1º** - Fica denominada Rua Maria da Conceição a Rua 20 do Residencial Arboreto dos Jequitibás, no Distrito de Souzas, com início na Rua 14 e término no balão de retorno.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

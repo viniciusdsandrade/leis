@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 78
 
-LEI N.º 4.038 , de 27 de dezembro Reconhece de Utilidade Públi ca o "padre Zé Esporte Clube", da cida de de João Pessoa-Pb, e dã outras pro- vidências.
+LEI N.º 4.038 , de 27 de dezembro Reconhece de Utilidade Públi ca o "padre Zé Esporte Clube", da cida de de João Pessoa-Pb, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica reconhecido de Utilidade Pública o "Padre Zé Esporte Clube", desta cidade de João Pessoa, com sede na mesma ci- dade.
+**Art. 19** - Fica reconhecido de Utilidade Pública o "Padre Zé Esporte Clube", desta cidade de João Pessoa, com sede na mesma cidade.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 1978; 909 da Proclamação da República. Dorsival Terceira pete ( Dorgival Terceiro Neto GOVERNADOR ( Adailton Coelho Costa )

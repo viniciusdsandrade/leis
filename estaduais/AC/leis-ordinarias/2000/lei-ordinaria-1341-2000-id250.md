@@ -337,7 +337,7 @@ Chefe de Gabinete DAS – 01 1
 
 ## ANEXO II — QUADRO DESCRITIVO DOS CARGOS
 
-**Administrador 1**
+1\. **Administrador 1**
 
 **. Atribuições Sumárias:**
 
@@ -349,7 +349,7 @@ Chefe de Gabinete DAS – 01 1
 
 . Receber, classificar, conferir, protocolar, localizar, expedir e/ou arquivar expedientes e outros documentos; redigir correspondências simples e executar serviços gerais e de datilografia, controlar o material de consumo e/ou permanente existente no setor, realizar operação básica de micro-computador e periférico e executar atividades correlatas.
 
-**Agente de Fiscalização 10**
+3\. **Agente de Fiscalização 10**
 
 **. Atribuições Sumárias:**
 
@@ -361,13 +361,13 @@ Chefe de Gabinete DAS – 01 1
 
 . Assessoramento técnico, tanto nas áreas afins de atuação do órgão, quanto no âmbito jurídico, em matéria de direito administrativo, constitucional e do consumidor, assuntos pertinentes ao PROCON; opinando, através da emissão de pareceres e decisões nos processos administrativos da esfera tutelada pelo órgão, manifestando-se ainda, acerca da celebração de contratos, convênios e demais ajustes administrativos; zelar pelo bom andamento dos processos administrativos, bem como diligenciar para a sua correta instrução; providenciar subsídios e provas para a correta instrução dos processos sob sua responsabilidade.
 
-**Auxiliar Operacional de Serviços Diversos 10**
+5\. **Auxiliar Operacional de Serviços Diversos 10**
 
 **. Atribuições Sumárias:**
 
 . Executar trabalho rotineiro de conservação, manutenção e limpeza em geral de dependências internas e externas, móveis e acessórios, parques, jardins, áreas verdes e logradouros, a fim de mantê-los com boa aparência, e transportar móveis e outros, quando necessário.
 
-**Motorista 1**
+6\. **Motorista 1**
 
 **. Atribuições Sumárias:**
 

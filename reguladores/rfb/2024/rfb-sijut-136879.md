@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136879
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136879/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136879"
-sha256_texto: "3ad6c7ddcba8748c11e780891c860d5f93eb99518a1aee16b3d6a214abf380d7"
+sha256_texto: "5097b7c4aba20eba966894f47c0c4365cd4db66d78579ff2d336785b72dd42c0"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 44, de 20 de março de 2024
@@ -107,7 +107,7 @@ IN RFB nº 971, de 13 de novembro de 2009, substituída pela IN RFB nº 2110, de
 
 Corresponde ao Anexo VI da IN RFB nº 2110, de 2022.
 
-Esta Subclasse não compreende: - a instalação, manutenção e reparação de elevadores, escadas e esteiras rolantes para transporte e elevação de pessoas de fabricação própria (2822- 4/01).” 12. Conclui-se, assim, que, como regra geral, os serviços de instalação, manutenção e reparo de elevadores, escadas rolantes, esteiras rolantes e monta- cargas são considerados serviços de construção civil, submetendo-se à retenção prevista no art. 31 da Lei nº 8.212, de 1991, quando realizados mediante cessão de mão de obra ou empreitada.
+Esta Subclasse não compreende: - a instalação, manutenção e reparação de elevadores, escadas e esteiras rolantes para transporte e elevação de pessoas de fabricação própria (2822- 4/01).” 12. Conclui-se, assim, que, como regra geral, os serviços de instalação, manutenção e reparo de elevadores, escadas rolantes, esteiras rolantes e monta-cargas são considerados serviços de construção civil, submetendo-se à retenção prevista no art. 31 da Lei nº 8.212, de 1991, quando realizados mediante cessão de mão de obra ou empreitada.
 
 13. Ao contrário do mencionado pela Consulente, são consideradas como serviços de construção civil todas as atividades que se enquadrem na lista de CNAE-Fiscal do Anexo VI da IN RFB nº 2.110, de 2022, não importando se o serviço prestado implica alteração estrutural no prédio do contratante. 14. No que tange à atividade de instalações elétricas, indicada pelo interessado, o enquadramento é na CNAE-Fiscal nº 4321-5/00, pertencente à lista de serviços de construção civil do
 

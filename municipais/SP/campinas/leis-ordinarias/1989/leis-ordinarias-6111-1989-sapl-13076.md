@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13076"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13076/13076_texto_integral.pdf"
 sha256_fonte: "e9e37ee813f64cac1896ffa9b825612d0c0aeb6e2486b4e748ec108ce27dab27"
-sha256_texto: "2b1b34c336610f30fcc9949ce87f5f25aa9a74543c90c7daf370d5507a98ce90"
+sha256_texto: "1547d6d6951badd14cb0de3fd0ee08d037f2a849b97fe35d0be8f34da97af93c"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A RECEBER EM DOAÇÃO, COM ENCARGOS,
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O Poder Executivo fica autorizado a receber em doação, com encargos, 50% (cinqüenta por cento) das ações representativas do capital da Centrais de Abastecimento de Campinas – CEASA/CAMPINAS, pertencentes à União Federal.
+**Artigo 1º** - O Poder Executivo fica autorizado a receber em doação, com encargos, 50% (cinqüenta por cento) das ações representativas do capital da Centrais de Abastecimento de Campinas – CEASA/CAMPINAS, pertencentes à União Federal.
 
-**Artigo 2º** ­ Competirão à Prefeitura Municipal de Campinas os seguintes encargos:
+**Artigo 2º** - Competirão à Prefeitura Municipal de Campinas os seguintes encargos:
 
 I – manter inalterado o objeto social da Centrais de Abastecimento de Campinas S. A. – CEASA/CAMPINAS;
 
@@ -39,9 +39,9 @@ IV – doar à Companhia Brasileira de Alimento – COBAL, uma área de 5.000,00
 
 CEASA/CAMPINAS, sendo tal doação, submetida posteriormente à Câmara Municipal;
 
-V – implantar varejões em todos os terminais de transporte coletivo urbano do município. Artigo 3º ­ As despesas decorrentes da execução desta lei correrão por conta de dotação própria consignada no orçamento vigente, suplementada se necessário.
+V – implantar varejões em todos os terminais de transporte coletivo urbano do município. Artigo 3º - As despesas decorrentes da execução desta lei correrão por conta de dotação própria consignada no orçamento vigente, suplementada se necessário.
 
-**Artigo 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1989 JACÓ BITTAR Prefeito Municipal
 

@@ -25,7 +25,7 @@ Art. lQ - Fica denomi nada de DURVAL GUEDES, a Escola Estadu al de lQ Grau de AC
 
 Art. 2Q - Esta Lei entrar á em vigor na data de sua pu blicaçã o, revoga das as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 10 de janeiro de 1992; 104Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 10 de janeiro de 1992; 104Q da Proclam ação da Repúbl ica.
 
 CAE/nv s
 

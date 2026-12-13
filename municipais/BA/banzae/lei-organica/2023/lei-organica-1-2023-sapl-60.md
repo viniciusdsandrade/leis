@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.banzae.ba.leg.br/norma/60"
 fonte_texto: "https://sapl.banzae.ba.leg.br/media/sapl/public/normajuridica/2023/60/lei_organica_2024.pdf"
 sha256_fonte: "c2afd288c475e56a2500dc00311990d22876269031535aada7c2df2836053188"
-sha256_texto: "b0746281065635bae1ade835e70bc0f3684ac8fa63e0812f8ef2e5d42f57e701"
+sha256_texto: "d9a5e5861658dbf8c96016da5b515a781e6653ad8d5d8382db791600ecd19a5c"
 baixado_em: "2026-10-15"
 ---
 
@@ -323,7 +323,7 @@ III – afastamento por mais de 120 (cento e vinte) dias de licença do titular 
 
 **§ 1º** O suplente convocado deverá tomar posse no prazo de 15 (quinze) dias contados da data de convocação, salvo justo motivo aceito pela Câmara, quando se prorrogará o prazo.
 
-**§ 2º** Enquanto a vaga a que se refere o § 1° deste artigo não for preenchido, calcular- se-á quórum em função dos Vereadores remanescentes.
+**§ 2º** Enquanto a vaga a que se refere o § 1° deste artigo não for preenchido, calcular-se-á quórum em função dos Vereadores remanescentes.
 
 ##### Seção IV Das Comissões da Câmara
 
@@ -997,7 +997,7 @@ a) prejudicar a saúde, a segurança e o bem estar da população;
 
 b) criar condições inadequadas de uso do meio ambiente para fins públicos, domésticos, agropecuários e comerciais;
 
-c) ocasionar danos à flora, à fauna, ao equilíbrio ecológico, às propriedades físico- químicas e à estética do meio ambiente;
+c) ocasionar danos à flora, à fauna, ao equilíbrio ecológico, às propriedades físico-químicas e à estética do meio ambiente;
 
 X - compatibilizar o desenvolvimento econômico e social do Município, com a preservação, o melhoramento e a estabilidade do meio ambiento, resguardando sua capacidade de renovação e a melhoria da qualidade de vida;
 

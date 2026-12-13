@@ -21,7 +21,7 @@ LEI N. 611 de 17 de novembro Abre o crédito especial de 100 000,00 para constru
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legielativo decreta e en ranciono a seguinte lei:
 
-**Art. 12** - Fica o Govêrno do Estado autori- zado a abrir um crédito especial de " 100 000,00 (cem m11 cru zeiros), para construção de um prédio nara localização da Co- Letoria Estadual da cidade de Sumé.
+**Art. 12** - Fica o Govêrno do Estado autorizado a abrir um crédito especial de " 100 000,00 (cem m11 cru zeiros), para construção de um prédio nara localização da Co- Letoria Estadual da cidade de Sumé.
 
 **Art. 28** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Parafha, em João Posson, 17 de novembro de 1051; 639 da Proclamação da Teníblica. ao festas de lima z
 

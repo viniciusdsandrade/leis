@@ -159,7 +159,7 @@ XIV - um representante da Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA
 
 § 2o Cada membro do Conselho, a que se refere esta Lei, terá um suplente, escolhido e/ou indicado, com o titular.
 
-§ 3o O Governador do Estado editará Decreto, regulamentando a forma de indicação e de participação dos representantes, titulares e suplentes, das entidades não- governamentais e dos órgãos governamentais, no que couber.
+§ 3o O Governador do Estado editará Decreto, regulamentando a forma de indicação e de participação dos representantes, titulares e suplentes, das entidades não-governamentais e dos órgãos governamentais, no que couber.
 
 **Art. 6o** O Conselho Estadual de Desenvolvimento Rural - CEDR/RR deliberará por maioria simples, presentes no mínimo, mais da metade de seus membros.
 

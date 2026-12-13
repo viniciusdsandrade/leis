@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/887"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/782/text"
 sha256_fonte: "5f86b1838c921f08ba56cda7e1d88ffbd1b2ccff60d9739b2cecf8bc6628d794"
-sha256_texto: "974e3dbf5ed172f799048ba62b75ccf3b6f9105daf2bf80090da246ba9e92ab5"
+sha256_texto: "b1c18b408ae634a114b52e9944f59164af7e89c4f63ef8531f59b07fc8f6fa13"
 capturado_em_fonte: "2026-10-27T20:07:36.602688-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -57,7 +57,7 @@ A remuneração das sessões extraordinárias será de 25% (vinte e cinco por ce
 
 Art. 6º.
 
-A remuneração dos Vereadores não poderá ultra- passar 5% (cinco por cento) da arrecadação do Município.
+A remuneração dos Vereadores não poderá ultrapassar 5% (cinco por cento) da arrecadação do Município.
 
 
 Art. 7º.

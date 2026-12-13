@@ -646,7 +646,7 @@ BOLSA ENDOSCÓPICA CONMED
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0074945262
 
-Sistema de Recuperação de Tecido Anchor by CONMED
+Sistema de Recuperação de Tecido Anchor™ by CONMED
 
 25351.426618/2019-65 / 80102512291
 

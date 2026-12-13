@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "6001"
 data: 2025-04-14
-ementa: "Dispõe sobre a reposição salarial aos servidores ativos e inativos do Tribunal de Contas do Estado de Rondônia, com vista a recompor as perdas inﬂacionárias, e dá outras providências."
+ementa: "Dispõe sobre a reposição salarial aos servidores ativos e inativos do Tribunal de Contas do Estado de Rondônia, com vista a recompor as perdas inflacionárias, e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº 72"
 fonte: "https://sapl.al.ro.leg.br/norma/12570"

@@ -21,9 +21,9 @@ LEI N. 2.272 de 19 de AGÔSTO de 1960 Autoriza o Estado da Paraíba a ga rantir 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei.
 
-**Art. 1º** - Fica o Estado da Paraíba, por intermédio do seu Govêrno, autorizado a garantir um empréstimo até a imortância de ...... ($ 4.000.000,00 (quatro milhões de cruzeiros), a ser contraido pela Pre- feitura Municipal de Cajazeiros à Caixa Econômica Federal da Paraíba.
+**Art. 1º** - Fica o Estado da Paraíba, por intermédio do seu Govêrno, autorizado a garantir um empréstimo até a imortância de ...... ($ 4.000.000,00 (quatro milhões de cruzeiros), a ser contraido pela Prefeitura Municipal de Cajazeiros à Caixa Econômica Federal da Paraíba.
 
-**Art. 2º** - O emprestimo destinar-se-á à instalação de Tele- fones Automáticos na séde do município pleiteante.
+**Art. 2º** - O emprestimo destinar-se-á à instalação de Telefones Automáticos na séde do município pleiteante.
 
 **Art. 3º** - Caso venha e Estado, como fiador, a pagar algu-- mas prestações do empréstimo, utilizará a renda do Impôsto de Indústria e Profissão, parte variável, já arrecadado, conforme convênio existente entre a Prefeitura e o Estado, até completo ressarcimento da quantia dig pendida.
 

@@ -107,7 +107,7 @@ baixado_em: 2026-10-13
 
 **III** - Universidade Federal do Acre - UFAC.
 
-**§ 3º** São Representantes das Organizações não- governamentais:
+**§ 3º** São Representantes das Organizações não-governamentais:
 
 **I** - Conselho Indigenista Missionário – C.I.M.I/AO;
 

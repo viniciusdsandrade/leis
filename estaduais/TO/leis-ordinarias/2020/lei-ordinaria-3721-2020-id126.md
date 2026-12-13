@@ -53,7 +53,7 @@ V - idade não superior a 59 anos.
 
 **Art. 3°** São vedados: 1 - a admissão especial de caráter temporário de militar do Estado reformado ou transferido ex officio ou a pedido para a reserva remunerada com proventos proporcionais;
 
-Il - o exercício das funções de comando, subcomando, direção, subdireção, chefia e subchefia ao militar da reserva remunerada admitido na forma desta Lei, exceto nos Colégios Militares do Estado do Tocantins e nas escolas cívico- militares.
+Il - o exercício das funções de comando, subcomando, direção, subdireção, chefia e subchefia ao militar da reserva remunerada admitido na forma desta Lei, exceto nos Colégios Militares do Estado do Tocantins e nas escolas cívico-militares.
 
 **Art. 4°** A admissão especial do militar da reserva nos termos deste artigo: - se da pelo prazo de dois anos, prorrogável por igual período;
 

@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9011",
+  "data": "2005-01-01",
+  "data_publicacao": "2005-01-01",
+  "titulo": "Lei nº 9.011, de 1 de janeiro de 2005",
+  "slug": "leis-ordinarias-9011-2005",
+  "arquivo_sil": "lei9011-atual.doc",
+  "ementa_sil": "Dispõe sobre a estrutura organizacional da Administração Direta do Poder Executivo e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9011/2005",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768936924101893fcf04e70032",
+  "sil_id_doc_da_norma": "2c907f768936924101893fcf04e70032",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2005/leis-ordinarias-9011-2005.md",
+  "sha256": "80bc6dc774831f0fb6a7b592083d82eed0e34b36bb1f0f60c1f9115ef01279b2",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9011-2005.doc",
+  "sha256_fonte": "be72ae1ff8584b54249a02355e421452c33d25a6bd14c9b2778b58a4313cd86f",
+  "sha256_corpo": "7f7278510a99f3ff570f4cdd9c06892301aafc369f98ad430caa3508f3a106c9",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T11:20:14.457929",
+  "anexos": [
+    {
+      "nome": "lei9011-atual-Anexos I-II-III-IV-V e VI.doc",
+      "sil_id_doc_da_norma": "2c907f7689207b8f01892d6af95b0140",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689207b8f01892d6af95b0140",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9011-atual-anexos-i-ii-iii-iv-v-e-vi.doc",
+      "sha256_fonte": "11d8981c8af1ef7b6e84f5c555849ab92c278c4fd06e3143be82f6042555abbb",
+      "bytes": 446464
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

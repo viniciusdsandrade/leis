@@ -27,7 +27,7 @@ Ar t. 10 Os artigos 6° e 7°, da Lei 6.308, de 02 de julho de 1996, passam a vi
 
 r - Órgão de Coordenação: Secretaria de Estado da Ciência e Tecnologia e do Meio Ambiente - SECTMA; TI - Órgão Deliberati vo e Normativo: Conselho Estadual de Recursos Hídricos - CERH;
 
-III - Órgão Gestor: Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA; IV Órgãos de Gestão Participativa e Descentralizada: Comitês de Bacia Hidrográfi ca.
+III - Órgão Gestor: Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA; IV Órgãos de Gestão Participativa e Descentralizada: Comitês de Bacia Hidrográfica.
 
 Art. 7" ............ ......... ... ....... ..... ............................ ......... .
 
@@ -87,7 +87,7 @@ e) Associaçâo Brasileira de Engenharia Sanitária ABES;
 
 VII - um representante de cada um dos Comitês de Bacia Hidrográfica de rios de domínio estadual;
 
-VIII - um representante das organizações não- governamentais com objetivos, interesses e atuação comprovada na área de recursos lúdricos, com mais de um ano dc existência legal, e seu suplente, escolhido em processo seletivo a ser coordenado pelo Conselho Estadual de Recursos Hídricos - CERH.
+VIII - um representante das organizações não-governamentais com objetivos, interesses e atuação comprovada na área de recursos lúdricos, com mais de um ano dc existência legal, e seu suplente, escolhido em processo seletivo a ser coordenado pelo Conselho Estadual de Recursos Hídricos - CERH.
 
 **§ 1°** Os representantes de que tratam os incisos UI, V e VI do caput deste artigo e seus suplentes serâo indicados pelos titulares dos respectivos órgãos e entidades.
 
@@ -133,7 +133,7 @@ XII - aprovar propostas de instituição dos Comitês de Bacia Hidrográfica e e
 
 XIII - arbitrar, em segunda instância administrativa, os conflitos relacionados aos recursos hídricos;
 
-XIV - deli berar sobre as questões que lhe tenham sido encaminhadas pelos Comitês de Bacia Hidrográfi ca;
+XIV - deli berar sobre as questões que lhe tenham sido encaminhadas pelos Comitês de Bacia Hidrográfica;
 
 XV - arbitrar os conflitos existentes entre Comitês de Bacia Hidrográfica;
 
@@ -179,7 +179,7 @@ Art. ]9... ............ ............. ....... ................ .. ..............
 
 **§ 2°** Os critérios, mecanismos e valores a serem cobrados serão estabelecidos mediante Decreto do Poder Executivo, após aprovação pelo Conselho Estadual de Recursos Hídricos, com base em proposta de cobrança encaminhada pelo respectivo Comitê de Bacia . Hidrográfica, fundamentada em estudos técnicos elaborados pela Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA.
 
-**§ 3°** Os Comitês de Bacia Hidrográfica poderão propor ao Conselho Estadual de Recursos Hídricos mecanismos de incentivo e redução do valor a ser cobrado pelo uso de recursos hídricos, em razão de investimentos voluntários para ações de melhoria da qualidade e da quantidade da água e do regi me fl uvial, as quais resultem em sustentabilidade am biental da bacia e tenham sido aprovados pelo respectivo Comitê.
+**§ 3°** Os Comitês de Bacia Hidrográfica poderão propor ao Conselho Estadual de Recursos Hídricos mecanismos de incentivo e redução do valor a ser cobrado pelo uso de recursos hídricos, em razão de investimentos voluntários para ações de melhoria da qualidade e da quantidade da água e do regi me fluvial, as quais resultem em sustentabilidade am biental da bacia e tenham sido aprovados pelo respectivo Comitê.
 
 **§ 4°** Os valores da cobrança pelo uso de recursos hídricos originários de bacias hidrográficas local izadas em outros Estados, transferidos através de obras implantadas pela União, serão estabelecidos pela Agência Executiva de Gestão das Águas do Estado da Paraíba - AESA, em articulação com o órgão federal competente, assegurada a participação do Conselho Estadual de Recursos Hídricos e dos Comitês das bacias hi drográficas beneficiárias na discussão da proposta de cobrança.
 

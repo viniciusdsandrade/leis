@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica denominado de Engenheiro Hélio Maga - lhães o Edifício Sede do Departamento Estadual de Estradas de Rodagem - DER.
 
-**Art. 29** - Revogadas as disposições em contrário, es- ta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 1985; 970 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Hermano Augusto de Almeida Secretário dos Transportes e Obras
+**Art. 29** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 1985; 970 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Hermano Augusto de Almeida Secretário dos Transportes e Obras
 
 PUBLICADO NO D. OPCIAL DESTA DATA Em 09/ devereira 10.85

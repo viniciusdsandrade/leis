@@ -25,7 +25,7 @@ CORRIGE monetariamente as estimativas fixadas p/a Receita e a Despesa do Estado 
 
 **§ 2º** - Serão absorvidos pelo crédito de que trata o Parágrafo anterior todas as suplementações autorizadas até a data de publicação desta Lei, tendo como contra partida o excesso de arrecadação.
 
-**§ 3º** - Ficam inseridas no Orçamento Fiscal relativo ao exercício em vigor e objeto da mesma Lei nº2015, as seguintes Unidades Orçamentárias. . Secretaria para Assuntos Especiais de Ação Social; . Secretaria de Meio Ambiente, Ciência e Tecnolo-gia; . Imprensa Oficial.
+**§ 3º** - Ficam inseridas no Orçamento Fiscal relativo ao exercício em vigor e objeto da mesma Lei nº2015, as seguintes Unidades Orçamentárias. . Secretaria para Assuntos Especiais de Ação Social; . Secretaria de Meio Ambiente, Ciência e Tecnologia; . Imprensa Oficial.
 
 **Art. 3º** - A Secretaria de Governo e o Instituto de Desenvolvimento de Recursos Naturais e Proteção Ambiental-IMA, assistirão técnica e administrativamente, inclusive fornecendo-lhes os meios necessários à Secretaria para Assuntos Especiais da Ação Social, a primeira, e a Secretaria de Meio Ambiente, Ciência e Tecnologia, o segundo até disporem, essas Entidades, de condições de gerenciamento orçamentário financeiro próprio, na forma da legislação em vigor.
 

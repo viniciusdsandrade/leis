@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/45916"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45916/45916_texto_integral.pdf"
 sha256_fonte: "d92109f978eb714a3efeba2778039df7452fecb491f9d12c8f69328498f63f61"
-sha256_texto: "a9087d00ec29c7a637a28672f4333051c9b2f18284c91af749e3ae69e1853d05"
+sha256_texto: "a73cfcbf95398c83e3588dcc860f48360c9b80e58ebfb3def81d9a497b407b30"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito Odontológico "Dr. José Roberto Magalhães Teixeira"
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito Odontológico "Dr. José Roberto Maga- lhães Teixeira" a Vladimir Borin Pacheco Junior por sua contribuição ao campo da odontologia.
+**Art. 1º** Fica concedido Diploma de Mérito Odontológico "Dr. José Roberto Magalhães Teixeira" a Vladimir Borin Pacheco Junior por sua contribuição ao campo da odontologia.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

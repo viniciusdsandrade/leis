@@ -153,11 +153,11 @@ Assinatura com firma reconhecida em Cartório
 
 ## ANEXO II — TERMO DE RENÚNCIA/DESISTÊNCIA DE INTERPOSIÇÃO DE RECURSO ADMINISTRATIVO
 
-NOME DA EMPRESA OU DO AUTUADO PESSOA FÍSICA, inscrita no CNPJ/CPF ­­­­­­­­­­­­­­­\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, numa manifestação unilateral de vontade, RENUNCIA, de maneira irrevogável, a todo e qualquer direito de interpor recurso administrativo contra a decisão de imputação de débito no processo nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ em trâmite no Departamento Nacional de Infraestrutura de Transportes - DNIT.
+NOME DA EMPRESA OU DO AUTUADO PESSOA FÍSICA, inscrita no CNPJ/CPF \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, numa manifestação unilateral de vontade, RENUNCIA, de maneira irrevogável, a todo e qualquer direito de interpor recurso administrativo contra a decisão de imputação de débito no processo nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ em trâmite no Departamento Nacional de Infraestrutura de Transportes - DNIT.
 
 ou
 
-NOME DA EMPRESA OU DO AUTUADO PESSOA FÍSICA, inscrita no CNPJ/CPF ­­­­­­­­­­­­­­­\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, numa manifestação unilateral de vontade, DESISTE do recurso administrativo interposto contra a decisão de imputação de débito no processo nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ em trâmite no Departamento Nacional de Infraestrutura de Transportes - DNIT.
+NOME DA EMPRESA OU DO AUTUADO PESSOA FÍSICA, inscrita no CNPJ/CPF \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, numa manifestação unilateral de vontade, DESISTE do recurso administrativo interposto contra a decisão de imputação de débito no processo nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ em trâmite no Departamento Nacional de Infraestrutura de Transportes - DNIT.
 
 Por ser expressão da verdade, firmo o presente termo, para que surta seus efeitos legais e jurídicos.
 

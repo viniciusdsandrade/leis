@@ -17,9 +17,9 @@ Certifico, par. os devidos fins, que esta
 
 LEI foi publicada no DOE, Nesta, Doto, r'D'iJ cC; ./. f.~. /Í. '"I ~\.A ,\ Y 0\ v) '0\ .~- \_M.'\_~\_.\_ Gerência Executiva de Registro dtl i\tos t) Legislação da Casa Civil do GovernadOr
 
-LEIN° 9.357 ,DE 27 DE- ABRIL DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAlA
+LEIN° 9.357 ,DE 27 DE-ABRIL DE 2011 AUTORIA: DEPUTADO GERVÁSIO MAlA
 
-Dispõe sobre a obrigatoriedade de empresas prestadoras de serviço de assistência médico- hospitalar (planos de Saúde) informarem direitos e detalhamento do serviço contratado ao consumidor em suas faturas mensais e dá outras providências.
+Dispõe sobre a obrigatoriedade de empresas prestadoras de serviço de assistência médico-hospitalar (planos de Saúde) informarem direitos e detalhamento do serviço contratado ao consumidor em suas faturas mensais e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

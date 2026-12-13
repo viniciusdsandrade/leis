@@ -19,13 +19,13 @@ PUBLICALO NO D. OFICIAL DESTA DATA Em pel 22/ 195€ SECRETARIA DO GOVERNO ESTAD
 
 CASA DE EPITÁCIO PESSOA
 
-LEI N° 4.904, DE 19 DE DEZEMBRO DE 1986. Autoriza o funcionamento da Companhia de Água e Esgoto de Campina Grande e dá ou- tras providências.
+LEI N° 4.904, DE 19 DE DEZEMBRO DE 1986. Autoriza o funcionamento da Companhia de Água e Esgoto de Campina Grande e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SEGUIN TE LEI:
 
 **Art. 1º** - Fica autorizado a criação e funcionamen - to da Companhia de Água e Esgotos da cidade de Campina Grande.
 
-**Art. 2º** - Poderá o Governo do Estado transferir to- do o patrimônio administrativo pela Companhia de Água e Esgo- tos da Paraiba-CAGEPA, em funcionamento na cidade de Campina Grande, para a Companhia a ser criada, sob a denominação
+**Art. 2º** - Poderá o Governo do Estado transferir todo o patrimônio administrativo pela Companhia de Água e Esgotos da Paraiba-CAGEPA, em funcionamento na cidade de Campina Grande, para a Companhia a ser criada, sob a denominação
 
 Companhia de Água e Esgotos de Campina Grande.
 
@@ -37,4 +37,4 @@ CASA DE EPITACIO PESSOA
 
 **Art. 49** - Esta Lei entrará em vigor na data
 
-sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Pa- raíba, em João Pessoa, 19 de dezembro de 1986. GONÇALVES SEVALDO DE QUEIROZ) PRESIZENTE (SEVERINO RAMALHO LEITE) 19 SECRETÁRIO (EFRAIM DE ARAUJO MORAIS) 29 SECRETÁRIO
+sua publicação, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1986. GONÇALVES SEVALDO DE QUEIROZ) PRESIZENTE (SEVERINO RAMALHO LEITE) 19 SECRETÁRIO (EFRAIM DE ARAUJO MORAIS) 29 SECRETÁRIO

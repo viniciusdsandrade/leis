@@ -35,4 +35,4 @@ Art. 2' - Esta Lei entra em vigor na data de sua publicação;
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 17 de Setembro de 2003; 114° da Procíamação da República.
 
-~~ ~'""'"-':1:%.~ \\ ;:-,,..\_ 'IG~""·"'"'­ MARIA LAUREMILIA ASSIS DE LUCENA Governadora em Exercício
+~~ ~'""'"-':1:%.~ \\ ;:-,,..\_ 'IG~""·"'"'- MARIA LAUREMILIA ASSIS DE LUCENA Governadora em Exercício

@@ -23,7 +23,7 @@ a) Ao Morto, coa o Mundalplo da Catalá do Rocha,
 
 b) ao sus, com o funda{plo do Jardas,
 
-o) do Lasto, por uno linha camanaional qua do indalo no limita de Munielpio de Catalo de Rocha, à altu- ra de estia Suso do Boa Nasa on diração do Pazencias Jatabá, Batatas, Santana de Belxo, Sangradouro, Das ra da Leonar, Castingu dos Andrados, Pago Verda, Ca 11pórnio até o altio panta de Sorra, nos limitas - con o Pantalpio do Jariaó, Diatrito do Moto Gresso' • Mundalplo do Pombal.
+o) do Lasto, por uno linha camanaional qua do indalo no limita de Munielpio de Catalo de Rocha, à altura de estia Suso do Boa Nasa on diração do Pazencias Jatabá, Batatas, Santana de Belxo, Sangradouro, Das ra da Leonar, Castingu dos Andrados, Pago Verda, Ca 11pórnio até o altio panta de Sorra, nos limitas - con o Pantalpio do Jariaó, Diatrito do Moto Gresso' • Mundalplo do Pombal.
 
 e) Ao Oeste, pala Muniadase de trajo dos Santos.
 

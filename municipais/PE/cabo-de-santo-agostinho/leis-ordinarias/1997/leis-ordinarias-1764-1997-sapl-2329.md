@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2329"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2237/text"
 sha256_fonte: "4451c0cc8d8c0636b36229616d710e40af00a94051f057f540c8650170a79753"
-sha256_texto: "e6d175bcbe6f10bff7475459d5b4928b836fb101ac171caaf01c4efb62f6d439"
+sha256_texto: "580f92523a57323342308de7f8de55983d06d5e9ad9fa79a3b5ed88a3797ea6e"
 capturado_em_fonte: "2026-10-27T21:54:48.557065-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica reconhecido como de Utilidade Pública no âmbito municipal o CENTRO DAS MU
 
 Art. 2º.
 
-Esta Lei entra em vigor na data de sua publica­ção.
+Esta Lei entra em vigor na data de sua publicação.
 
 
 Art. 3º.

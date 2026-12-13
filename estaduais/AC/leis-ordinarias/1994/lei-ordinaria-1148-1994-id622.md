@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1148"
 data: 1994-12-16
-ementa: "\"DISPÕE SOBRE A OBRIGATORIEDADE DE EXAMES MÉDICOS E ACOMPANHAMENTO PERMANENTE DE PROFISSIONAIS DE EDUCAÇÃO FÍSICA NOS LOCAIS QUE MEN­CIONA E DÁ OUTRAS PROVIDÊNCIAS.\""
+ementa: "\"DISPÕE SOBRE A OBRIGATORIEDADE DE EXAMES MÉDICOS E ACOMPANHAMENTO PERMANENTE DE PROFISSIONAIS DE EDUCAÇÃO FÍSICA NOS LOCAIS QUE MENCIONA E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/622"
@@ -40,5 +40,3 @@ baixado_em: 2026-10-13
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

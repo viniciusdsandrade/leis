@@ -314,7 +314,7 @@ estudantes;
 VI - estabelecer, junto ao Coordenador Pedagógico, as estratégias
 necessárias ao desenvolvimento do protagonismo no âmbito da
 unidade de ensino e no universo dos estudantes, entre outras
-atividades escolares, inclusive por meio de parcerias, submetendo- as
+atividades escolares, inclusive por meio de parcerias, submetendo-as
 aos órgãos competentes;
 VII - orientar e acompanhar o desenvolvimento das atividades do
 pessoal docente, técnico e administrativo da respectiva unidade de
@@ -345,7 +345,7 @@ Ação, alinhado ao Plano de Ação da Escola.
 Art. 11°. São atribuições específicas do Coordenador Pedagógico
 Municipal das Escolas Municipais em Tempo Integral (EMTI):
 I - auxiliar o Gestor Geral da unidade de ensino na execução do
-projeto político- pedagógico de acordo com o Plano de Ação, o
+projeto político-pedagógico de acordo com o Plano de Ação, o
 currículo, a Agenda Bimestral, os Programas de Ação e os Guias de
 Aprendizagem;
 II - coordenar o planejamento da agenda de estudos/formação do

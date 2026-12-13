@@ -23,7 +23,7 @@ Cria, no Serviço Civil da Administraçã o Direta do Poder Execu tivo, os cargo
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanciono a seguinte Lei:
 
-Artigo lQ - Ficam criados, no Serviço Civil da Adminis- tração Direta do Poder Executivo, os seguintes cargos:
+Artigo lQ - Ficam criados, no Serviço Civil da Administração Direta do Poder Executivo, os seguintes cargos:
 
 I - de provimento em comissão:
 
@@ -39,15 +39,15 @@ II - de provimento efetivo:
 
 JLm\_{!\_ef . : .. . p~ \_\_\_J 19 'li ~TE Civ'iL DO GOVE RNAD OR
 
-ARTIGO 20 - Os Postos de Assistência Médica - PAM, do Ja- guaribe e da Primavera, localizados em João Pessoa, passarão a cate geria de Centro de Saúde Especializado - Porte 1 e Porte 2, res- pectivamente, tendo em suas estruturas os cargos em comissão cons- tantes dos Anexos I, II, IV e v.
+ARTIGO 20 - Os Postos de Assistência Médica - PAM, do Jaguaribe e da Primavera, localizados em João Pessoa, passarão a cate geria de Centro de Saúde Especializado - Porte 1 e Porte 2, respectivamente, tendo em suas estruturas os cargos em comissão constantes dos Anexos I, II, IV e v.
 
-ARTIGO 30 - Os Postos de Assistência Médica - PAM, aos mu nicípios de Areia, Cabedelo, Cajazeiras, Cruz das Armas (em João Pessoa), Guarabira, Itabaiana, Mamanguape, Monteiro, Patos, Rio Tin to, Santa Rita, Sapê e Sousa, passam a denominar-se Centro de Saúde Porte 2 - cs 2 , tendo, cada um, em sua estrutura os cargos em co- missão constantes dos Anexos III e VI.
+ARTIGO 30 - Os Postos de Assistência Médica - PAM, aos mu nicípios de Areia, Cabedelo, Cajazeiras, Cruz das Armas (em João Pessoa), Guarabira, Itabaiana, Mamanguape, Monteiro, Patos, Rio Tin to, Santa Rita, Sapê e Sousa, passam a denominar-se Centro de Saúde Porte 2 - cs 2 , tendo, cada um, em sua estrutura os cargos em comissão constantes dos Anexos III e VI.
 
-ARTIGO 40 - Os cargos de provimento em comissão de Chefe de Unidade de Controle de Serviço - Porte I (CG) código DAS-5; Che- fe de Unidade de Controle de Serviço - Porte II, código DAS-6 e Che fe de Unidade de Controle de Serviço, Porte III, código DAI-1, da Coordenadoria de Controle e Avaliação da Secretaria da Saúde, ficam reclassificados, para os códigos DAS-3; DAS-4 e DAS-5, respectiva- mente.
+ARTIGO 40 - Os cargos de provimento em comissão de Chefe de Unidade de Controle de Serviço - Porte I (CG) código DAS-5; Chefe de Unidade de Controle de Serviço - Porte II, código DAS-6 e Che fe de Unidade de Controle de Serviço, Porte III, código DAI-1, da Coordenadoria de Controle e Avaliação da Secretaria da Saúde, ficam reclassificados, para os códigos DAS-3; DAS-4 e DAS-5, respectivamente.
 
-ARTIGO 50 - Os cargos criados por esta lei são distribuí- dos a Secretaria da Saúde.
+ARTIGO 50 - Os cargos criados por esta lei são distribuídos a Secretaria da Saúde.
 
-ARTIGO 60 - Esta lei entra em vigor na data de sua publi- cação.
+ARTIGO 60 - Esta lei entra em vigor na data de sua publicação.
 
 ARTIGO 70 - Revogam-se as disposições em contrário.
 

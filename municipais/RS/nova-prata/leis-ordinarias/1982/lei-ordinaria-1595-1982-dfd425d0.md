@@ -1005,12 +1005,12 @@ vestíbulos, corredores e caixas de escada.
 IV. 1/15 (um quinze avos) da área do compartimento, para
 depósitos e garagens.
 
- 1º - As relações dos itens acima ficam alteradas, respectivamente, para
+§ 1º - As relações dos itens acima ficam alteradas, respectivamente, para
 ¼ (um quarto), 1/6 (um sexto), 1/8 (um oitavo) e 1/10 (um décimo), quando as aberturas
 abrirem para avarandados, terraços ou alpendres com mais de um metro e menos que os
 limites fixados no artigo 64.
 
- 2º - A área mínima permitida para iluminação e ventilação será, em
+§ 2º - A área mínima permitida para iluminação e ventilação será, em
 qualquer caso, de 0,50m (meio metro) quadrado.
 
 Art. 66 – Nas aberturas de iluminação, a distância entre a parte inferior
@@ -1024,11 +1024,11 @@ DAS ÁREAS
 Art. 68 – As áreas destinadas à insolação, iluminação, ventilação dos
 compartimentos das edificações, poderão ser de três categorias: áreas abertas, áreas
 fechadas e poços de ventilação.
- 1º - As áreas abertas, isto é, as que têm uma das faces abertas para o
+§ 1º - As áreas abertas, isto é, as que têm uma das faces abertas para o
 logradouro público, não poderão ter dimensão menor que 1,50 m (um metro e meio)
 mais 1/8 (um oitavo) da altura da edificação contada a partir do piso do pavimento
 servido pela área até forro do último pavimento.
- 2º - As áreas fechadas não poderão ter dimensão menor que 2,00m
+§ 2º - As áreas fechadas não poderão ter dimensão menor que 2,00m
 (dois metros) mais 1/8 (um oitavo) da altura da edificação medida a partir do piso do
 pavimento. Estas áreas não poderão, em nenhum caso, ter menos que 5,00m² (cinco
 metros quadrados). Em caso de iluminação e ventilação de peças de uso não
@@ -1041,12 +1041,12 @@ poderão em nenhum caso, ter menos de 5,00m² (cinco metros quadrados). Em
 caso de iluminação e ventilação de peças de peças de uso não prolongado, a
 área fica reduzida a 2,50m² (dois metros, cinqüenta decímetros quadrados) e
 dimensão menor de 1,50m (um metro e meio).
- 3º - Os poços não poderão ter área menor que 1,50 (um metro e meio)
+§ 3º - Os poços não poderão ter área menor que 1,50 (um metro e meio)
 quadrados nem dimensão menor que 1(um) metro; devem ser revestidos internamente e
 visitáveis na base. Somente serão permitidos em edificações de mais de dois (2)
 pavimentos e para ventilar gabinetes sanitários, banheiros, adegas, corredores, caixas de
 escada, porões e garagens.
- 4º - não será permitida ventilação unicamente por conduto forçado.
+§ 4º - não será permitida ventilação unicamente por conduto forçado.
 
 CAPÍTULO X
 
@@ -1112,7 +1112,7 @@ quadrados).
 IV. No caso de haver dependência de serviço, poderá ser admitido um
 dormitório de empregada, tendo área mínima de 5,00m² (cinco metros quadrados) e
 largura mínima de 2m (dois metros).
- 1º - Nas áreas mínimas estabelecidas neste artigo, poderão ser
+§ 1º - Nas áreas mínimas estabelecidas neste artigo, poderão ser
 incluídas as áreas de armários embutidos até o máximo de 1,50 m (um metro e meio)
 quadrados.
 ALTERAÇÃO DA LEI l.595: § 1º - Na ausência de dependência

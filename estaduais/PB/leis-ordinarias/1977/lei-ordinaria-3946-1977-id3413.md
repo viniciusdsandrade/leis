@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.946 , de 06 de de 1977 dezembro Concede o Título de Cida- dão Paraibano e dá outras pro- vidências.
+LEI N.° 3.946 , de 06 de de 1977 dezembro Concede o Título de Cidadão Paraibano e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

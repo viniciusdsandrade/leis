@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 1.936, de 30 de DEZEMBRO de 19 58 Reconhece de utilidade publi- ca e concede subvenção ao Núcleo Noelista da Paraíba.
+LEI N. 1.936, de 30 de DEZEMBRO de 19 58 Reconhece de utilidade publica e concede subvenção ao Núcleo Noelista da Paraíba.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
@@ -29,4 +29,4 @@ Art. 1ª - Fica reconhecido de utilidade pública ... ( VETADO ) o Núcleo Noeli
 
 PUBLICADO NO I DESTA TAQ " 58 Em 34 / 12
 
-VEIO PARCIAL No uso das atribuições que me confere o art. 52, inciso II, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo o riginário do Projeto de Lei n° 110/58, que reconhece de utilidade públi- ca e concede subvenção ao Núcleo Noelista da Paraíba. Com o VETO às expressões do art. 1º e a todo o art. 2º, limita-se o benefício da lei ao reconhecimento da utilidade pública da en tidade. É bastante, por enquanto, inclusive como preliminar credencia - mento a futura subvenção ou auxílio quando a medida atender ao interesse do Estado por mais propícia a conjuntura financcira. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 70º da Proclamação da República. Pedro Moreno Condim GOVERNADOR
+VEIO PARCIAL No uso das atribuições que me confere o art. 52, inciso II, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo o riginário do Projeto de Lei n° 110/58, que reconhece de utilidade pública e concede subvenção ao Núcleo Noelista da Paraíba. Com o VETO às expressões do art. 1º e a todo o art. 2º, limita-se o benefício da lei ao reconhecimento da utilidade pública da en tidade. É bastante, por enquanto, inclusive como preliminar credencia - mento a futura subvenção ou auxílio quando a medida atender ao interesse do Estado por mais propícia a conjuntura financcira. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 70º da Proclamação da República. Pedro Moreno Condim GOVERNADOR

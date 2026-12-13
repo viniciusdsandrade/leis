@@ -316,13 +316,13 @@ MONITOR CARDÍACO IMPLANTÁVEL BIOMONITOR III COM REMOTE ASSISTANT (MRI FULL BOD
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Captivator EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400194/2016-08 / 10341350899
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 1777796245
 
-Captivator EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400194/2016-08 / 10341350899
 
@@ -1344,7 +1344,7 @@ IMMULITE/IMMULITE 1000 ESTRIOL Não Conjugado
 
 SMART SURGICAL IMPORTAÇÃO E COMERCIO DE MATERIAL HOSPITALAR LTDA - EPP / 26.454.218/0001-00
 
-CC-Hook
+CC-Hook™
 
 25351.667935/2023-16 / 81528789012
 
@@ -1354,13 +1354,13 @@ CC-Hook
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1777133246
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
@@ -1372,7 +1372,7 @@ DURATA
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1777266246
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
@@ -1504,25 +1504,25 @@ Optisure
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1777565243
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 
 80230 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Exclusão de modelos, componentes do sistema, acessórios, partes, indicação de uso, método de esterilização / 1776875249
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1777114241
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1777115248
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 

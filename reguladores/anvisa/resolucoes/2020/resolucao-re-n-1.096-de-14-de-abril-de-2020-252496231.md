@@ -147,7 +147,7 @@ Motivação: Considerando a inspeção sanitária realizada na empresa TDV DENTA
 
 8\. Empresa: BOSTON SCIENTIFIC DO BRASIL LTDA - CNPJ: 01.513.946/0001-14
 
-Produto - (Lote): Emerge Cateter de Dilatação para PTCA - Monorail(21311605; 23960557; 23881230; 23881291; 22799195; 20909603; 23272475; 20669615; 21500615; 23364688);
+Produto - (Lote): Emerge™ Cateter de Dilatação para PTCA - Monorail(21311605; 23960557; 23881230; 23881291; 22799195; 20909603; 23272475; 20669615; 21500615; 23364688);
 
 Tipo de Produto: Produtos para Saúde (Correlatos)
 

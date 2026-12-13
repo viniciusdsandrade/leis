@@ -7,11 +7,11 @@ data: "1999-11-26"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1498/1999 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_15_19991126_1.html\" target=\"_blank\" >Norma_15_19991126_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1498/1999 Norma_15_19991126_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_15_19991126_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/30198"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2015.pdf"
 sha256_fonte: "c7e692b440f0f7f745962a0eae1b8f4b6052b163315ef887aa1ee999fc168aad"
-sha256_texto: "f152012e70f6acb6c8b02505d0a7cc394350df12d1b0c3f9071031d54c7cb85f"
+sha256_texto: "a165f22615b0a5ac22a3297c1b9cd536eb119c1ba1326a2b1c9504b4faa560ad"
 baixado_em: "2026-10-28"
 ---
 
@@ -29,9 +29,9 @@ de Porto egre
 
 , “EMENDA À LEI ORGÂNICA Nº 15
 
-Altera o art. 91 da Lei Orgânica do Muni- cípio de Porto Alegre.
+Altera o art. 91 da Lei Orgânica do Município de Porto Alegre.
 
-A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribui- ções que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município dé Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a se- guinte
+A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município dé Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinte
 
 EMENDA À LEI ORGÂNICA Nº 15
 

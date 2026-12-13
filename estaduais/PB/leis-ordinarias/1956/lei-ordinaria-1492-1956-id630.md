@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa. Pb.
 
-LEI N° 1.492 , DE 19 DE ABRIL DE 1956 Concede pensão à viúva do ex- servidor publico Dr. Ariosvaldo Pau- lo da Silva e filhos.
+LEI N° 1.492 , DE 19 DE ABRIL DE 1956 Concede pensão à viúva do ex-servidor publico Dr. Ariosvaldo Paulo da Silva e filhos.
 
-O Presidente da Assembléia faz saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica concedida a pensão mensal de (11.500,00 (hum mil e quinhentos cruzeiros) a d. Mary Toscano da Silva, viúva do ex-servidor do Estado, Dr. Ariosvaldo paulo da Silva, e de i ..• 1.500,00 (hum mil e quinhentos cruzeiros) aos seus 11lhos fácio, Tér cio e Tânia, enquanto subsistir a menoridade déstes.
 
-**Parágrafo único** - A beneficiária Tânia somente perde- rá o direito à pensão prevista neste artigo se vier a contrair nup- cias.
+**Parágrafo único** - A beneficiária Tânia somente perderá o direito à pensão prevista neste artigo se vier a contrair nupcias.
 
 **Art. 2°** - A pensão correspondente aos filhos, será 1g tegralmente para a d. Mary Toscano da Silva, à proporção que os meg mos atingirem maior idade.
 

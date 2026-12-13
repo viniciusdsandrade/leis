@@ -111,7 +111,7 @@ III - indicação de autoria, quando conhecida, com nome completo e cargo e, qua
 
 IV - indicação das testemunhas, se houver.
 
-**Parágrafo único.** A Corregedoria poderá, motivadamente, deixar de deﬂagrar procedimento correcional caso verifique a ocorrência de prescrição ou de prescrição em perspectiva.
+**Parágrafo único.** A Corregedoria poderá, motivadamente, deixar de deflagrar procedimento correcional caso verifique a ocorrência de prescrição ou de prescrição em perspectiva.
 
 **Art. 14.** A Corregedoria deverá, motivadamente, encerrar os processos cujas representações e denúncias dos casos:
 
@@ -127,7 +127,7 @@ III - não contenham os elementos mínimos de convicção que possibilitem, pelo
 
 **Art. 16.** As representações e as denúncias recebidas na Corregedoria serão analisadas em ordem estabelecida segundo os moldes da Matriz de Priorização, que será definida por meio de Instrução Normativa.
 
-**Art. 17.** As denúncias de conﬂito de interesses serão registradas na Ouvidoria, que as direcionará à Comissão de Ética do Ministério do Esporte para que seja efetuada a análise técnica acerca da existência de potencial conﬂito de interesses.
+**Art. 17.** As denúncias de conflito de interesses serão registradas na Ouvidoria, que as direcionará à Comissão de Ética do Ministério do Esporte para que seja efetuada a análise técnica acerca da existência de potencial conflito de interesses.
 
 **§ 1º** Após a devida análise, caso a Comissão de Ética entenda que a conduta da pessoa denunciada configure falta disciplinar, encaminhará os autos para a Corregedoria, para a devida apuração de responsabilidade.
 

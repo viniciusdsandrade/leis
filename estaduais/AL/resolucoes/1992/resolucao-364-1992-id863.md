@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-1.0. 24-09-92 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.º 364. de setembro de 19 92. de 22 DISPOE SOBRE A ATUALIZAÇÃO DOS VALORES DA REMUNERAÇÃO DO DIRETOR GERAL E DO COORDE- NADOR DOS ASSUNTOS LEGISLATIVOS DA ASSEM- BLEIA LEGISLATIVA DE ALASOAS.
+1.0. 24-09-92 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.º 364. de setembro de 19 92. de 22 DISPOE SOBRE A ATUALIZAÇÃO DOS VALORES DA REMUNERAÇÃO DO DIRETOR GERAL E DO COORDENADOR DOS ASSUNTOS LEGISLATIVOS DA ASSEMBLEIA LEGISLATIVA DE ALASOAS.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
@@ -25,7 +25,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 3º** - O valor da Gratificação de Representação será obti do pela aplicação do multiplicador 7,274 sobre a expressão do vencimento básico de que trata o artigo precedente.
 
-**Art. 4º** - As vantagens pecuniárias de carater pessoal, se- rão calculados na conformidade do que determina a Lei.
+**Art. 4º** - As vantagens pecuniárias de carater pessoal, serão calculados na conformidade do que determina a Lei.
 
 **Art. 5º** - Os efeitos desta Resolução serão extensivos aos ' membros inativos da Diretoria Geral e da Coordenadoria Geral dos Assun - tos Legislativos.
 

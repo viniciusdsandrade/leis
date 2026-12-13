@@ -21,9 +21,9 @@ LEI N. 308 de 31 de Majora em 50% as custas ne previstas no Decreto-lei 264, de 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Até que seja aprovado pela Assem - bléia Legislativo o Projeto de Regimento de Custas, em cur- so no plenário, ficam majoradas as custas previstas no De - creto-Lei n° 264, de 6 de maio de 1942, em cincoenta por cen to (50%)ął
+**Art. 19** - Até que seja aprovado pela Assem - bléia Legislativo o Projeto de Regimento de Custas, em curso no plenário, ficam majoradas as custas previstas no De - creto-Lei n° 264, de 6 de maio de 1942, em cincoenta por cen to (50%)ął
 
-**Art. 20** - São validas como certidão, as cópi- as fotostaticas de documentos, assinadas pelo atelier respon sável e conferidas e autenticadas por Tabelião Público.
+**Art. 20** - São validas como certidão, as cópias fotostaticas de documentos, assinadas pelo atelier respon sável e conferidas e autenticadas por Tabelião Público.
 
 **Art. 3º** - As custas dos atos referidos no ar- tiro anterior, contam-se como certidões.
 

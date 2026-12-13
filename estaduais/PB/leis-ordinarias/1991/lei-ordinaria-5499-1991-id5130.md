@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.499 , de 18 de novembro de 1991
 
-Reconhece de utilidade pública a Asso- ciação Comunitária dos Filhos e Amigos de Serraria de Baixo e dá outras provi- dências.
+Reconhece de utilidade pública a Associação Comunitária dos Filhos e Amigos de Serraria de Baixo e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Fica reconhecida de utilidade pública a As- sociação Comunitária dos Filhos e Amigos de Serraria de Baixo, com sede e foro no município de Boqueirão-Pb.
+Art. lO - Fica reconhecida de utilidade pública a Associação Comunitária dos Filhos e Amigos de Serraria de Baixo, com sede e foro no município de Boqueirão-Pb.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 18 de novembro de 1991; 1030 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República.
 
 ~ C!CERO DE FILHO GOVERNADOR EM EXERC!CIO
 

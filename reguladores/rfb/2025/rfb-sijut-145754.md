@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145754
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145754/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145754"
-sha256_texto: "1f77368bbc97f0839d3991897cbfbd32ac610173981fa193164990b2a1bb2ea9"
+sha256_texto: "b486c648f0e9d7d895f35f9455492408da8b060434e0164bd58e7eec1c9e24c9"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 143, de 14 de agosto de 2025
@@ -54,7 +54,7 @@ exatidão dos fatos apresentados pelo consulente, já que se limita a apresentar
 
 **Art. 20.** Para a ME ou a EPP optante pelo Regime de Caixa: (Lei Complementar nº 123, de 2006, art. 18, § 3º)
 
-I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano- calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
+I - na prestação de serviços ou nas operações com mercadorias com valores a receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
 
 II - a receita auferida e ainda não recebida deverá integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional, na hipótese de:
 

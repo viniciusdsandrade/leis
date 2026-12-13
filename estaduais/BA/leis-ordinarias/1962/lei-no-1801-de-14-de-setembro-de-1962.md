@@ -137,7 +137,7 @@ Art. 14- - A renda mensal será reajustada anualmente, a partir de abril de cada
 
 a) consolidação da dívida flutuante;
 
-b) financiamento de investimentos do Estado em obras, serviços e empreendimentos nos setores de sanea-mento, habitação popular, educação, saúde, abasteci-mento e fomento da produção, segundo créditos orçamentários ou adicionais.
+b) financiamento de investimentos do Estado em obras, serviços e empreendimentos nos setores de saneamento, habitação popular, educação, saúde, abastecimento e fomento da produção, segundo créditos orçamentários ou adicionais.
 
 **Parágrafo único** - Para os mesmos fins de artigo, poderá a Fazenda Estadual contrair empréstimos em Banco, Sociedades de Financiamento ou de Investimento, ou em Caixas Econômicas, oferecendo como garantia de Títulos de Renda emitidos na forma desta Lei.
 

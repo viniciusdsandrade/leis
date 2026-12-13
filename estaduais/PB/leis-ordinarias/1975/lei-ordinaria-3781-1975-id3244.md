@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.781 , de 02 de julho de 19 75 Cria o Gabinete do Vice Gover- nador do Istado e dá outras providên - cias.
+LEI N.° 3.781 , de 02 de julho de 19 75 Cria o Gabinete do Vice Governador do Istado e dá outras providên - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 1°** - Fica criado na estrutura da Adninistração Direta do Poder Executivo, o Gabinete Civil do Vice Covernador do istado.
 
-**Art. 2°** - f criado no Quadro Permanente do Serviço Civil da Adninistração Direta do Poder Uxecutivo, o cargo de Che- fe de Gabinete do Vico Governador, de provimento em conissão, sim bolo C-4.
+**Art. 2°** - f criado no Quadro Permanente do Serviço Civil da Adninistração Direta do Poder Uxecutivo, o cargo de Chefe de Gabinete do Vico Governador, de provimento em conissão, sim bolo C-4.
 
 **Art. 3º** - A estrutura, competência e atribuições do Gabinete Civil do Vice Covornador do Estado serão definidas em De creto do Poder Axecutivo.
 

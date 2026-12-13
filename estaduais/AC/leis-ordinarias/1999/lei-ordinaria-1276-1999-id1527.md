@@ -246,5 +246,3 @@ Em R$ 1,00
 **Governador do Estado do Acre**
 
 **OBS:** Referidos anexos estão disponíveis na Subsecretaria de Atividades Legislativas.
-
-SEITE \\\*Arabisch 7

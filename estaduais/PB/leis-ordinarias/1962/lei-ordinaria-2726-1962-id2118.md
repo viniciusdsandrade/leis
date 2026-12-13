@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LI.I N. 2.726 de 2 de JANEIRO de 19 62 Autoriza o Govêrno do Estado a elevar a subvençao do "Circulo Operá- rio Cajazeirense, da cidade de Caja -
+GOVÊRNO DA PARAIBA LI.I N. 2.726 de 2 de JANEIRO de 19 62 Autoriza o Govêrno do Estado a elevar a subvençao do "Circulo Operário Cajazeirense, da cidade de Caja -
 
 O Governador dá ESfado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
@@ -23,6 +23,6 @@ O Governador dá ESfado da Paraíba: Faço saber que o Poder Legislativo decreta
 
 **Art. 22** - As despesas decorrentes da presente Lei, cons tarãodo Orçamento do Estado, para o exercício de 1962.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicaçao, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- soa, 2 de janeiro de 1962; 732 da Proclamação da República. ....
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicaçao, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de janeiro de 1962; 732 da Proclamação da República. ....
 
 PEBLICADO NO D.O ПE8TA LAA 4 IS6 2 Em 3 //

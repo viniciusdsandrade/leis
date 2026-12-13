@@ -119,9 +119,9 @@ AGÊNCIA DE DEFESA SANITÁRIA AGROSILVOPASTORIL DO 12.720.000,00 ESTADO DE ROND�
 
 3191 0100 220.000,00 CONSOLIDAR AS AÇÕES 19.023.20.609.2096.2631 DE INSPEÇÃO E DEFESA 3390 0100 100.000,00 SANITÁRIA ANIMAL 3190 0100 500.000,00 TOTAL R$ 19.000.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013352205 e o código CRC 9F83EA16.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013352205 e o código CRC 9F83EA16.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.258296/2020-19 SEI nº 0013352205
 

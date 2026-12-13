@@ -21,7 +21,7 @@ Estima a Receita e fixa a Despesa do Estado da Paraíba para o Exer·cício Fina
 
 #### CAPÍTULO I Das Disposições Preliminares
 
-**Art. 1o** Esta Lei estima a Receita do Estado da Paraíba para o exercício financeiro de 2009, no montante de R$ 5.854.806.44 1,00 (c inco bilhões oitocentos e cinqüenta e quatro milhões oitocentos e seis mil c quatrocentos e quarenta e um reais) e fi xa a Despesa em igual valor, nos termos dos arts. L66 e 167 da Constituição Estadual c do art. 5° da Lei n° 8.620, de 15 de julho de 2008 - Lei de Diretrizes Orçamentárias para o exercício de 2009, compreendendo:
+**Art. 1o** Esta Lei estima a Receita do Estado da Paraíba para o exercício financeiro de 2009, no montante de R$ 5.854.806.44 1,00 (c inco bilhões oitocentos e cinqüenta e quatro milhões oitocentos e seis mil c quatrocentos e quarenta e um reais) e fixa a Despesa em igual valor, nos termos dos arts. L66 e 167 da Constituição Estadual c do art. 5° da Lei n° 8.620, de 15 de julho de 2008 - Lei de Diretrizes Orçamentárias para o exercício de 2009, compreendendo:
 
 J - o Orça mento Fiscal referente aos Poderes do Estado, seus fundos, órgãos c entidades da Administração Pública Estadual Direta e Indireta, inclusive fundações instituídas e mantidas pelo Poder Público, no montante de R$ 3.805.986.959,00;
 

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7574"
 data: 2013-12-30
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A UNIÃO DOS ESTUDANTES SECUNDARISTAS DE RIO LARGO &#8211; UMESE."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A UNIÃO DOS ESTUDANTES SECUNDARISTAS DE RIO LARGO – UMESE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/648"

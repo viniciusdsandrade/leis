@@ -23,13 +23,13 @@ DÁ nova redação ao Parágrafo Único do artigo 33 da Lei nº 1.939 de 27 de d
 
 Parágrafo Único - As Secretarias de Estado da Fazenda, da MLMF:. Industria Comércio e Turismo e do Trabalho e Bem Estar Social exercerão, sistematicamente e periodicamente, a fiscalização com referência ao que tratam os incisos I, II e III deste' artigo e, ainda, as restrições ao direito da mulher, quando aplicáveis as sanções do mesmo artigo, na ocorrência das seguintes transgressões:
 
-a) exigência ou solicitação de qualquer exame, teste medi-co e de laboratório que não seja determinado por lei.
+a) exigência ou solicitação de qualquer exame, teste medico e de laboratório que não seja determinado por lei.
 
 b) seleção de mulheres com base no seu estado civil.
 
 c) executar processos de revistas que atente contra a moral e os bons costumes.
 
-d) prática de violência sexual prevalecendo-se de sua con-dição hierárquica superior, na relação de trabalho.
+d) prática de violência sexual prevalecendo-se de sua condição hierárquica superior, na relação de trabalho.
 
 **Art. 2º** - Revogadas as disposições em contrário, esta proposição entrará em vigor na data de sua publicação.
 

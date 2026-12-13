@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 331, DE 29 DE DEZEMBRO DE 2025
 
-Altera a Lei Complementar nº 61, de 20 de dezembro de 2005, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração dos docentes da Universidade Estadual do Piauí – UESPI​.
+Altera a Lei Complementar nº 61, de 20 de dezembro de 2005, que dispõe sobre o Plano de Cargos, Carreiras e Remuneração dos docentes da Universidade Estadual do Piauí – UESPI.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -27,7 +27,7 @@ I - produção e defesa de um memorial; ou
 
 ll - defesa de tese original.” (NR)
 
-**Art. 2º** Acrescenta o Art. 51-A, a Lei Complementar nº 61, de 20 de dezembro de 2005, com a seguinte redação: "Art. 51-A. Ficam assegurados aos atuais docentes que se encontram assentados na classe de Titular nos quadros da UESPI, contemplados pela Portaria GR/UESPI nº 834/2001, de 05 de novembro de 2001, fundamentada no Regimento Geral da Universidade Estadual do Piauí, ﬁxado no Decreto 10.665, de 26 de outubro de 2001, publicado no DOE nº 211, em 01 de novembro de 2001, todos os direitos contidos na classe em referência, observadas as disposições desta Lei.
+**Art. 2º** Acrescenta o Art. 51-A, a Lei Complementar nº 61, de 20 de dezembro de 2005, com a seguinte redação: "Art. 51-A. Ficam assegurados aos atuais docentes que se encontram assentados na classe de Titular nos quadros da UESPI, contemplados pela Portaria GR/UESPI nº 834/2001, de 05 de novembro de 2001, fundamentada no Regimento Geral da Universidade Estadual do Piauí, fixado no Decreto 10.665, de 26 de outubro de 2001, publicado no DOE nº 211, em 01 de novembro de 2001, todos os direitos contidos na classe em referência, observadas as disposições desta Lei.
 
 **Parágrafo único.** Os professores enquadrados como Titulares Fundadores, na forma do caput, terão direito a:
 

@@ -17,15 +17,15 @@ GOVÊ RNO DA PARAIBA
 
 LEI N.º 5.396 , de 24 de abril de 19 91
 
-Dispõe sobre a classi ficaçã o das en- tidade s da Admin istraçã o Indire ta do Poder Execu tivo, para efeito de remu- neraçã o dos respe ctivos cargos de di- reção super ior, e adota outras provi - dênci as.
+Dispõe sobre a classi ficaçã o das entidade s da Admin istraçã o Indire ta do Poder Execu tivo, para efeito de remu- neraçã o dos respe ctivos cargos de direção super ior, e adota outras provi - dênci as.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - A remun eração dos cargos de direçã o supe- rior das Socied ades de Econom ia Mista , Empre sas Públic as e Socie da- des por Ações integr antes da Admin istraçã o Indire ta do Poder Execu - tivo obede cerá, em relaçã o aos itens de compo sição da remun eração do cargo de Secre tário de Estado -Adju nto, símbo lo SE-2, aos índice s da Tabela de Escalo namen to Verti cal consta nte do Anexo Onico , a esta lei.
+Art. lQ - A remun eração dos cargos de direçã o superior das Socied ades de Econom ia Mista , Empre sas Públic as e Socie dades por Ações integr antes da Admin istraçã o Indire ta do Poder Execu - tivo obede cerá, em relaçã o aos itens de compo sição da remun eração do cargo de Secre tário de Estado -Adju nto, símbo lo SE-2, aos índice s da Tabela de Escalo namen to Verti cal consta nte do Anexo Onico , a esta lei.
 
-Art. 2Q - Para efeito de aplica ção do dispo sto no ar- tigo prece dente , a classi ficaçã o das entida des nele referi das será feita media nte Decre to do Chefe do Poder Execu tivo.
+Art. 2Q - Para efeito de aplica ção do dispo sto no artigo prece dente , a classi ficaçã o das entida des nele referi das será feita media nte Decre to do Chefe do Poder Execu tivo.
 
-Art. 3Q - Esta lei entra em vigor na data de sua pu- blicaç ão.
+Art. 3Q - Esta lei entra em vigor na data de sua publicaç ão.
 
 Art. 4Q - Revog am-se as dispo sições em contr ário.
 

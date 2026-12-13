@@ -25,13 +25,13 @@ Art. lQ - O art. 4Q e seus §§ lQ, 4Q e 5Q; as alíneas ~e~' do art. 95; e as a
 
 I - Art. 4Q - O território do estado, para os efeitos da administração da Justiça Comum, divide-se em distritos,municípios, comarcas e comarcas integradas.
 
-§ lQ - Cada Comarca, que será constituída de um (1) ou mais municípios e respectivos distritos, terá a denominação do muni- cípio onde estiver a sua sede.
+§ lQ - Cada Comarca, que será constituída de um (1) ou mais municípios e respectivos distritos, terá a denominação do município onde estiver a sua sede.
 
 § 2Q - •••••••••••••••••••••••••••••••••••••••••••••••
 
 § 3Q - •••••••••••••••••••••••••••••••••••••••••••••••
 
-§ 4Q - O Tribunal de Justiça, para os efeitos de comu- nicação de atos processuais e da realização de diligências e atos pr~ batórios, poderá reunir duas (2) ou mais Comarcas para que constituam Comarcas Integradas, desde que sejam próximas e de fácil comunicação entre as sedes, disciplinada a matéria pelo Conselho da M~g'stratura, através de ato normativo.
+§ 4Q - O Tribunal de Justiça, para os efeitos de comunicação de atos processuais e da realização de diligências e atos pr~ batórios, poderá reunir duas (2) ou mais Comarcas para que constituam Comarcas Integradas, desde que sejam próximas e de fácil comunicação entre as sedes, disciplinada a matéria pelo Conselho da M~g'stratura, através de ato normativo.
 
 CAE/nvs
 

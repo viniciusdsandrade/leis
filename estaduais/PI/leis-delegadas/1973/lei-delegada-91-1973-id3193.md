@@ -33,7 +33,7 @@ II - elaborar as informações, que devam ser prestadas em mandado de segurança
 
 III - promover a suspensão da eficácia de medida liminar deferida - ou de sentença, quando para isso solicitada;
 
-IV - intervir, se necessário, em todos os mandados de segurança em que haja interesse do Estado, inclusive os originários de comarcas do inte- rior, quando seja o Estado interessado;
+IV - intervir, se necessário, em todos os mandados de segurança em que haja interesse do Estado, inclusive os originários de comarcas do interior, quando seja o Estado interessado;
 
 V - intervir, na segunda instância, nos feitos originários das co marcas da capital e do interior, quando seja o Estado neles interessado;
 
@@ -47,7 +47,7 @@ II - elaborar as informações, que devam ser prestadas em mandado de segurança
 
 III - promover a suspensão da eficária de medida liminar deferida - ou de sentença, quando para isso solicitada;
 
-IV - intervir, se necessário, em todos os mandados de segurança em que haja interesse do Estado, inclusive os originários de comarcas do inte- rior, quando seja o Estado interessado;
+IV - intervir, se necessário, em todos os mandados de segurança em que haja interesse do Estado, inclusive os originários de comarcas do interior, quando seja o Estado interessado;
 
 v - intervir, na segunda instância, nos feitos originários das co marcas da capital e do interior, quando seja o Estado neles interessado;
 
@@ -113,11 +113,11 @@ II - receber pessoalmente citações e notificações nas ações - propostas co
 
 III - exercitar as atřibuições previstas na legislação de pessoal como competência dos Secretários de Estado, no que concerne ao pessoal técni co-jurídico e administrativo da Procuradoria;
 
-IV - expedir instruções e provimentos para os membros da Procu radoria Geral do Estado e para o seu pessoal administrativo, sobre o exer- cício das respectivas funções;
+IV - expedir instruções e provimentos para os membros da Procu radoria Geral do Estado e para o seu pessoal administrativo, sobre o exercício das respectivas funções;
 
 V - promover a distribuição dos serviços entre os diferentes' Órgãos da Procuradoria Geral do Estado;
 
-VI - supervisionar os trabalhos dos órgãos juríticos das enti- dades da administração descentralizada e dos demais órgãos vinculados à administração estadual, sob qualquer modalidade legal;
+VI - supervisionar os trabalhos dos órgãos juríticos das entidades da administração descentralizada e dos demais órgãos vinculados à administração estadual, sob qualquer modalidade legal;
 
 VII - indicar ou designar Procuradores do Estado para partici par de assembléias gerais das sociedades de economia mista;
 
@@ -135,15 +135,15 @@ VIII - apresentar anualmente ao Governador do Estado relatório - das atividades
 
 **Parágrafo único** - Além da Sub-Procuradoria a que se refere o artigo 89, desta Lei Delegada, o Gabinète cotará com uma Assessoria de Pro gramação e Orçamento .(APO).
 
-**Art. 10** - A Secretaria será dirigida por um Diretor de Secre- taria, bacharel em direito, nomeado em comissão pelo Governador do Estado, sob proposta do Procurador Geral do Estado.
+**Art. 10** - A Secretaria será dirigida por um Diretor de Secretaria, bacharel em direito, nomeado em comissão pelo Governador do Estado, sob proposta do Procurador Geral do Estado.
 
 **Art. 11** - A Procuradoria Geral do Estado manterá uma Bibliote ca especializada para consulta e manuseio dos seus funcionários, e um Bole tim Informativo, de publicação periódica, destinado a divulgar os trabalhos da Procuradoria Geral do Estado e outras matérias de interesse jurídico pa ra os ergãos da administração estadual.
 
-IV - expedir instruções e provimentos para os membros da Procu radoria Geral do Estado e para o seu pessoal administrativo, sobre o exer- cício das respectivas funções;
+IV - expedir instruções e provimentos para os membros da Procu radoria Geral do Estado e para o seu pessoal administrativo, sobre o exercício das respectivas funções;
 
 V - promover a distribuição dos serviços entre os diferentes' Órgãos da Procuradoria Geral do Estado;
 
-VI - supervisionar os trabalhos dos órgãos juríticos das enti- dades da administração descentralizada e dos demais órgãos vinculados à administração estadual, sob qualquer modalidade legal;
+VI - supervisionar os trabalhos dos órgãos juríticos das entidades da administração descentralizada e dos demais órgãos vinculados à administração estadual, sob qualquer modalidade legal;
 
 VII - indicar ou designar Procuradores do Estado para partici par de assembléias gerais das sociedades de economia mista;
 
@@ -161,13 +161,13 @@ VIII - apresentar anualmente ao Governador do Estado relatório - das atividades
 
 **Parágrafo único** - Além da Sub-Procuradoria a que se refere o artigo 89, desta Lei Delegada, o Gabinète cotará com uma Assessoria de Pro gramação e Orçamento .(APO).
 
-**Art. 10** - A Secretaria será dirigida por um Diretor de Secre- taria, bacharel em direito, nomeado em comissão pelo Governador do Estado, sob proposta do Procurador Geral do Estado.
+**Art. 10** - A Secretaria será dirigida por um Diretor de Secretaria, bacharel em direito, nomeado em comissão pelo Governador do Estado, sob proposta do Procurador Geral do Estado.
 
 **Art. 11** - A Procuradoria Geral do Estado manterá uma Bibliote ca especializada para consulta e manuseio dos seus funcionários, e um Bole tim Informativo, de publicação periódica, destinado a divulgar os trabalhos da Procuradoria Geral do Estado e outras matérias de interesse jurídico pa ra os ergãos da administração estadual.
 
 CAPITULO III DO PESSOAL TÉCNICO-JURIDICO E ADMINISTRATIVO
 
-**Art. 12** - O Quadro de Pessoal Técnico-Juridico da Procurado - ria do Estado é constituido dos Procuradores do Estado, a nível de carrei- ra, e distribuidos em quatro (4) classes ascendentes:
+**Art. 12** - O Quadro de Pessoal Técnico-Juridico da Procurado - ria do Estado é constituido dos Procuradores do Estado, a nível de carreira, e distribuidos em quatro (4) classes ascendentes:
 
 I - Procuradores Assistentes I1 - Procuradores do Estado - 3a. Classe
 
@@ -183,7 +183,7 @@ IV - Procuradores do Estado - la. Classe
 
 CAPITULO III DO PESSOAL TÉCNICO-JURIDICO E ADMINISTRATIVO
 
-**Art. 12** - O Quadro de Pessoal Técnico-Juridico da Procurado - ria do Estado é constituido dos Procuradores do Estado, a nível de carrei- ra, e distribuidos em quatro (4) classes ascendentes:
+**Art. 12** - O Quadro de Pessoal Técnico-Juridico da Procurado - ria do Estado é constituido dos Procuradores do Estado, a nível de carreira, e distribuidos em quatro (4) classes ascendentes:
 
 I - Procuradores Assistentes
 
@@ -253,7 +253,7 @@ CAPITULO IV DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
 **Parágrafo único** - Os Procuradores do Estado que tenham sido - enquadrados em caráter provisório, passam a ocupar os cargos da classe ini cial da carreira de Procurador do Estado, sem prejuizo da renuneração que' já vem percebendo, assegurada a diferença, a título de complementação sala rial, nos termos da lei nº 2.990, de 05 de novembro de 1969, artigo 99,que sera absolvida nos aumentos de vencimentos que venham a ser concedidos nas leis estaduais posteriores a esta Lei-Delegada.
 
-**Art. 21** - São criados os seguintes cargos com lotação na Pro- curadoria Geral do Estado além dos constantes dos Anexos I e III: NÚMERO NIVEL NOMENCLARURA
+**Art. 21** - São criados os seguintes cargos com lotação na Procuradoria Geral do Estado além dos constantes dos Anexos I e III: NÚMERO NIVEL NOMENCLARURA
 
 I - PROCURADOR GERAL DO ESTADO Cr$ 3.000,00șŘšź
 
@@ -269,7 +269,7 @@ CAPITULO IV DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
 **Parágrafo único** - Os Procuradores do Estado que tenham sido - enquadrados em caráter provisório, passam a ocupar os cargos da classe ini cial da carreira de Procurador do Estado, sem prejuizo da renuneração que' já vem percebendo, assegurada a diferença, a título de complementação sala rial, nos termos da Lei n° 2.990, de 05 de novembro de 1969, artigo 99, que sera absolvida nos aumentos de vencimentos que venham a ser concedidos nas leis estaduais posteriores a esta Lei-Delegada.
 
-**Art. 21** - São criados os seguintes cargos com lotação na Pro- curadoria Geral do Estado além dos constantes dos Anexos I e III: NÍVEL NÚMERO NOMENCLARURA Cr$ 3.000,00›
+**Art. 21** - São criados os seguintes cargos com lotação na Procuradoria Geral do Estado além dos constantes dos Anexos I e III: NÍVEL NÚMERO NOMENCLARURA Cr$ 3.000,00›
 
 I - PROCURADOR GERAL DO ESTADO Cr$ 2.700,00
 
@@ -321,37 +321,37 @@ Chefe de Material
 
 6F Chefe da Contabilidade 6F
 
-Chefe da Assessoria de Programação e Orça- mento 6E
+Chefe da Assessoria de Programação e Orçamento 6E
 
 **Parágrafo único** - A forma de provimento dos cargos criados neste artigo é a definida nos artigos, 40 e 89, desta Lei-Delegada.
 
-**Art. 22** - O Procurador Geral do Estado fara jus a uma gratifica- ção de representação mensal equivalente a Cr$ 1.000,00 (mil cruzeiros), retrea gindo os efeitos deste dispositivo a 19 de janeiro de 1973.
+**Art. 22** - O Procurador Geral do Estado fara jus a uma gratificação de representação mensal equivalente a Cr$ 1.000,00 (mil cruzeiros), retrea gindo os efeitos deste dispositivo a 19 de janeiro de 1973.
 
 **Art. 23** - Serão enquadrados no cargo inicial da carreira de Procu rador do Estado os funcionários do extinto Departamento Juridico do Estado, p portadores de diploma de bacharel em direito, que tenham sido comprovadamente desviados das funções de seu cargo para as de Procurador do Estado, por neces sidade de serviço.
 
 **Art. 24** - Por solicitação dos seus titulares, o Procurador Geral do Estado poderá designar Procuradores do Estado para ter exercício junto às Secretárias de Estado e ôrgãos ou entidades da administração estadual, prestan dolhes assitência juridica e emitindo pareceres nos processos que lhes sejam' encaminhados.
 
-**Parágrafo único** - Os pareceres emitidos pelos Procuradores do Es tado em exercício nas Secretarias de Estado e órgãos ou entidades da adminis- tração estadual, somente produzirão efeitos quando aprovados pelo Procurador' Geral do Estado.
+**Parágrafo único** - Os pareceres emitidos pelos Procuradores do Es tado em exercício nas Secretarias de Estado e órgãos ou entidades da administração estadual, somente produzirão efeitos quando aprovados pelo Procurador' Geral do Estado.
 
-**Art. 25** - Os Procuradores do Estado cumprirão o expediente normal de 6 (seis) horas dirias, num total de 30 (trinta) horas semanais, podendo' parte do expediente ser cumprido fora da repartição, quando houver motivo su- perior devidamente comprovado.
+**Art. 25** - Os Procuradores do Estado cumprirão o expediente normal de 6 (seis) horas dirias, num total de 30 (trinta) horas semanais, podendo' parte do expediente ser cumprido fora da repartição, quando houver motivo superior devidamente comprovado.
 
-**Art. 26** - Os Procuradores do Estado que, possuindo tempo de ser- viço bastante ou comprovada invalidez para o serviço público, venham a requer rer a aposentadoria, dentro de 120 (cento e vinte) dias contados da data des- ta Lei-Delegada, terão os seus vencimentos a partir do mes em que manifestarem o pedido, aumentados de 30% (trinta por cento) a título de compensação pelas' vantagens retiradas pela Emenda Constitucional nº 1, de 17 de outubro de 1969, sem prejuizo de quaisquer direitos e vantagens por outras vias legais já seu favor constituidas, para fins de aposentadoria.
+**Art. 26** - Os Procuradores do Estado que, possuindo tempo de serviço bastante ou comprovada invalidez para o serviço público, venham a requer rer a aposentadoria, dentro de 120 (cento e vinte) dias contados da data desta Lei-Delegada, terão os seus vencimentos a partir do mes em que manifestarem o pedido, aumentados de 30% (trinta por cento) a título de compensação pelas' vantagens retiradas pela Emenda Constitucional nº 1, de 17 de outubro de 1969, sem prejuizo de quaisquer direitos e vantagens por outras vias legais já seu favor constituidas, para fins de aposentadoria.
 
 **Art. 27** - -dentro de 60 (sessenta) dias, contados da data desta' Lei, será baixado o Regimento Interno da Procuradoria Geral do Estado, por de creto do Governador do Estado.
 
 **Parágrafo único** - A forma de provimento dos cargos criados neste artigo é a definida nos artigos, 40 e 89, desta Lei-Delegada.
 
-**Art. 22** - O Procurador Geral do Estado fara jus a uma gratifica- ção de representação mensal equivalente a Cr$ 1.000,00 (mil cruzeiros), retrea gindo os efeitos deste dispositivo a 19 de janeiro de 1973.
+**Art. 22** - O Procurador Geral do Estado fara jus a uma gratificação de representação mensal equivalente a Cr$ 1.000,00 (mil cruzeiros), retrea gindo os efeitos deste dispositivo a 19 de janeiro de 1973.
 
 **Art. 23** - Serão enquadrados no cargo inicial da carreira de Procu rador do Estado os funcionários do extinto Departamento Juridico do Estado, p portadores de diploma de bacharel em direito, que tenham sido comprovadamente desviados das funções de seu cargo para as de Procurador do Estado, por neces sidade de serviço.
 
 **Art. 24** - Por solicitação dos seus titulares, o Procurador Geral do Estado poderá designar Procuradores do Estado para ter exercício junto às Secretárias de Estado e ôrgãos ou entidades da administração estadual, prestan dolhes assitência juridica e emitindo pareceres nos processos que lhes sejam' encaminhados.
 
-**Parágrafo único** - Os pareceres emitidos pelos Procuradores do Es tado em exercício nas Secretarias de Estado e órgãos ou entidades da adminis- tração estadual, somente produzirão efeitos quando aprovados pelo Procurador' Geral do Estado.
+**Parágrafo único** - Os pareceres emitidos pelos Procuradores do Es tado em exercício nas Secretarias de Estado e órgãos ou entidades da administração estadual, somente produzirão efeitos quando aprovados pelo Procurador' Geral do Estado.
 
-**Art. 25** - Os Procuradores do Estado cumprirão o expediente normal de 6 (seis) horas dirias, num total de 30 (trinta) horas semanais, podendo' parte do expediente ser cumprido fora da repartição, quando houver motivo su- perior devidamente comprovado.
+**Art. 25** - Os Procuradores do Estado cumprirão o expediente normal de 6 (seis) horas dirias, num total de 30 (trinta) horas semanais, podendo' parte do expediente ser cumprido fora da repartição, quando houver motivo superior devidamente comprovado.
 
-**Art. 26** - Os Procuradores do Estado que, possuindo tempo de ser- viço bastante ou comprovada invalidez para o serviço público, venham a requer rer a aposentadoria, dentro de 120 (cento e vinte) dias contados da data des- ta Lei-Delegada, terão os seus vencimentos a partir do mes em que manifestarem o pedido, aumentados de 30% (trinta por cento) a título de compensação pelas' vantagens retiradas pela Emenda Constitucional nº 1, de 17 de outubro de 1969, sem prejuizo de quaisquer direitos e vantagens por outras vias legais já seu favor constituidas, para fins de aposentadoria.
+**Art. 26** - Os Procuradores do Estado que, possuindo tempo de serviço bastante ou comprovada invalidez para o serviço público, venham a requer rer a aposentadoria, dentro de 120 (cento e vinte) dias contados da data desta Lei-Delegada, terão os seus vencimentos a partir do mes em que manifestarem o pedido, aumentados de 30% (trinta por cento) a título de compensação pelas' vantagens retiradas pela Emenda Constitucional nº 1, de 17 de outubro de 1969, sem prejuizo de quaisquer direitos e vantagens por outras vias legais já seu favor constituidas, para fins de aposentadoria.
 
 **Art. 27** - -dentro de 60 (sessenta) dias, contados da data desta' Lei, será baixado o Regimento Interno da Procuradoria Geral do Estado, por de creto do Governador do Estado.
 

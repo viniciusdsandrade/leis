@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6545"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6545/6545_texto_integral.pdf"
 sha256_fonte: "fbf7f2b12e8bf7795b3d719b1a91a97b351a66dd63bec11c17c57d1f91b3aaf4"
-sha256_texto: "36e3f6fff8a19eddcd1df353279228231091a5a9ba8ca2589d6d2b4d9af067ad"
+sha256_texto: "ee157ee015d79809d2797c7705dbf6886c224952245df22f23c2762238839816"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA RONALDO DE LIMA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Ronaldo de Lima, a Rua 47 do Conjunto Habitacional DIC V, com início na Rua 46 e término na Rua 44.
+**Artigo 1º** - Fica denominada Rua Ronaldo de Lima, a Rua 47 do Conjunto Habitacional DIC V, com início na Rua 46 e término na Rua 44.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de novembro de 1995
 

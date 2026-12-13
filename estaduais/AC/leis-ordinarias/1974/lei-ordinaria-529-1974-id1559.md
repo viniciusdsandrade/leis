@@ -1081,5 +1081,3 @@ baixado_em: 2026-10-13
 | **CLASSE** | **CARGO** | **FORMAÇÃO MÍNIMA** |
 | --- | --- | --- |
 | Regente | Professor | 8ª Série de 1º grau |
-
-SEITE \\\*Arabisch 1

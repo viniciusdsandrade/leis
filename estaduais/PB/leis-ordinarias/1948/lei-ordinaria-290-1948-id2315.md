@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P. B.
 
-LEI N° 290, DE 23 DE DEZEMBRO DE 1948 Reorganiza a Tabela D - Fun- ções Gratificadas, do Quadro Único do Estado.
+LEI N° 290, DE 23 DE DEZEMBRO DE 1948 Reorganiza a Tabela D - Funções Gratificadas, do Quadro Único do Estado.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - A Tabela D - Funções Gratificadas, do quadro Único do Estado, passa a vigorar na forma da que acom panha a presente Lei.
 
-**Art. 28** - As designações para o preenchimentc das funções gratificadas, constantes da Tabela D, serão fei- tas por Decreto do Govêrno, mediante proposta do Secretar1 o de Estado, em cuja Secretaria deva ocorrer o preenchimento.
+**Art. 28** - As designações para o preenchimentc das funções gratificadas, constantes da Tabela D, serão feitas por Decreto do Govêrno, mediante proposta do Secretar1 o de Estado, em cuja Secretaria deva ocorrer o preenchimento.
 
 **Art. 38** - Não será permitido efetuar pagamento de qualquer natureza, inclusive a título de prestação de ser viços extraordinários, pelo exercício de função de chefia, ou diversas, senão a funcionários, designados, na forma desta lel, para funções previstas na respectiva tabela.
 
-**Art. 48** - 0 disposto nos artigos 18 e 28 entra rá em vigor a 18 de Janeiro de 1949; e o estatuído no arti- go 38, a partir da publicação da presente Lei.
+**Art. 48** - 0 disposto nos artigos 18 e 28 entra rá em vigor a 18 de Janeiro de 1949; e o estatuído no artigo 38, a partir da publicação da presente Lei.
 
-**Art. 58** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa- raíba, em 23 de Dezembro de 1948. YEPM/
+**Art. 58** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 23 de Dezembro de 1948. YEPM/
 
 Publicada no DIÁRIO OFICIAL de /"de dezembro corrente. SECRETARIA DA ASSÊMBLEIA LEGISLATIVA, de Zoibro de 1940. neiro 1ª Secretario
 

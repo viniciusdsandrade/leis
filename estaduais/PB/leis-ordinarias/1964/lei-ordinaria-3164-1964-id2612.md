@@ -21,7 +21,7 @@ LEI N° 3.164 , de 23 de Abril de 19 64 Reconhece de utilidade pú - blica a "As
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade publica a socieda- de civil "Associação de Assistência Sanitária e Social do Nordeste", com sede e fôro na cidade de Campina Grande, dêste Estado.
+**Art. 1º** - Fica reconhecida de utilidade publica a sociedade civil "Associação de Assistência Sanitária e Social do Nordeste", com sede e fôro na cidade de Campina Grande, dêste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1964; 76? da Proclamação da República.
 

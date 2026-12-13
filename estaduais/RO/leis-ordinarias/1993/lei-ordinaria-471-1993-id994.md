@@ -43,6 +43,6 @@ i
 
 **Art. 50** - Esta Lei entra em vigor na data de sua publicação.
 
-Art 6Q - Revogam-se as disposições em contrá- rio.
+Art 6Q - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGIECATIVA, 12 de abril •••• • v

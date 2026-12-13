@@ -21,7 +21,7 @@ LEI N.° 4.295 Disciplina a participação dos Municípios na arrecadação do I
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Do produto da arrecadação do Imposto sobre a Circulação de Mercadorias - ICM, 80% (oitenta por cento) constituem re- ceita do Estado e 20% (vinte por cento), dos Municípios.
+**Art. 1º** - Do produto da arrecadação do Imposto sobre a Circulação de Mercadorias - ICM, 80% (oitenta por cento) constituem receita do Estado e 20% (vinte por cento), dos Municípios.
 
 **§ 1°** - As parcelas pertencentes aos Municípios, serão creditadas em conta especial, aberta no BANCO DO ESTADO DA PARAIBA S.A.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2°** - As parcelas de receita pertencentes aos Muni cípios, a que se refere o artigo anterior, serão distribuídas de acordo com os seguintes critérios:
 
-I - 90% (noventa por cento) na proporção do valor adi- cionados nas operações relativas à circulação de mercadorias realizadas em seus respectivos territórios;
+I - 90% (noventa por cento) na proporção do valor adicionados nas operações relativas à circulação de mercadorias realizadas em seus respectivos territórios;
 
 II - 5% (cinco por cento) proporcional à população de cada Município; e
 

@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16244",
+  "data": "2016-03-03",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.244, de 3 de março de 2016",
+  "slug": "decretos-16244-2016",
+  "arquivo_sil": "dec16244.doc",
+  "ementa_sil": "Dispõe sobre medidas visando o equilíbrio orçamentário e financeiro para o encerramento do mandato no exercício de 2016, e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16244/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765301387501534178687c0177",
+  "sil_id_doc_da_norma": "2c907f765301387501534178687c0177",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16244-2016.md",
+  "sha256": "aa6c80182aa954b2a3ef7893908b0d3a36ed39db9e67bc4d2e610a260e060f42",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16244-2016.doc",
+  "sha256_fonte": "46c6704047ee11a0d550b625cc281c10c051c51b043a8695f38b500686f49b24",
+  "sha256_corpo": "6f6745e486aa7c5a82c38c9c1dc471b399eb9c8c1da13989ef9a9138dcd3a215",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T22:09:57.669974",
+  "anexos": [
+    {
+      "nome": "dec16244-anexo.xls",
+      "sil_id_doc_da_norma": "2c907f7653013875015341b89ab7018d",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7653013875015341b89ab7018d",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16244-anexo.xls",
+      "sha256_fonte": "f4cb09cd7af11eb4b74448cdff2ace349b78783b9282fe0eae5f4ed795f10181",
+      "bytes": 38400
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

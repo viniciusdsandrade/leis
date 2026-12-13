@@ -19,13 +19,13 @@ de JE / oq /.:Kxf1 -----
 
 DECRETO LEGISLATIVO N° 285, DE 27 DE AGOSTO DE 2009.
 
-Aprova o encaminhamento de propos- .tas de emendas à Constituição da Re- pública ao Senado Federal, através do Colegiado dos Presidentes das Assem- bleias Legislativas.
+Aprova o encaminhamento de propos- .tas de emendas à Constituição da República ao Senado Federal, através do Colegiado dos Presidentes das Assembleias Legislativas.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembleia Legislativa decretou, nos termos do artigo 166 do Regimento Interno, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o se- guinte Decreto Legislativo:
+Faço saber que a Assembleia Legislativa decretou, nos termos do artigo 166 do Regimento Interno, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica aprovado o encaminhamento das propostas de emendas à Constituição da República, constantes dos anexos I, II, III e IV, ao Senado Federal, através do Colegia- do dos Presidentes das Assembleias Legislativas, para o fim previsto no inciso III do artigo 60 da Constituição Federal.
+**Art. 1°.** Fica aprovado o encaminhamento das propostas de emendas à Constituição da República, constantes dos anexos I, II, III e IV, ao Senado Federal, através do Colegiado dos Presidentes das Assembleias Legislativas, para o fim previsto no inciso III do artigo 60 da Constituição Federal.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
@@ -45,9 +45,9 @@ artigo 60 da Constitucional da Republica, promulgam a seguinte Emenda Constituci
 
 "Art. 22 .
 
-I - direito civil, comercial, penal, eleitoral, marítimo, aeronáutico, espacial e do tra- balho;"
+I - direito civil, comercial, penal, eleitoral, marítimo, aeronáutico, espacial e do trabalho;"
 
-**Art. 2°.** O artigo 24 da Constituição Federal passa a vigorar com as seguintes alte- rações:
+**Art. 2°.** O artigo 24 da Constituição Federal passa a vigorar com as seguintes alterações:
 
 "Art. 24 .
 
@@ -69,7 +69,7 @@ XX - direito agrário.
 
 que for de predominante interesse regional.
 
-**§ 4°.** Inexistindo lei federal sobre normas gerais, os Estados e o Distrito Federal e- xercerão a competência legislativa plena, para atender a suas peculiaridades.
+**§ 4°.** Inexistindo lei federal sobre normas gerais, os Estados e o Distrito Federal exercerão a competência legislativa plena, para atender a suas peculiaridades.
 
 **§ 5°.** A superveniência da lei federal sobre normas gerais suspende a eficácia da lei estadual ou distrital, no que lhe for contrário."
 
@@ -83,13 +83,13 @@ que for de predominante interesse regional.
 
 I - regular as diversões e espetáculos públicos, cabendo ao Poder Público informar sobre a natureza deles, as faixas etárias a que não se recomendam e locais e horários em que sua apresentação se mostre inadequada;
 
-II - estabelecer os meios legais que garantam à pessoa e à família a possibilidade de se defenderem de programas ou programações de rádio e televisão que contrariem o disposto no artigo 221, bem como da propaganda de produtos, práticas e serviços que pos- sam ser nocivos à saúde e ao meio ambiente."
+II - estabelecer os meios legais que garantam à pessoa e à família a possibilidade de se defenderem de programas ou programações de rádio e televisão que contrariem o disposto no artigo 221, bem como da propaganda de produtos, práticas e serviços que possam ser nocivos à saúde e ao meio ambiente."
 
 **Art. 4°.** Fica acrescentado ao artigo 61 da Constituição da República o seguinte § 2°, passando o seu § 2° a vigorar como § 3°:
 
 "Art. 61 .
 
-**§ 2°.** Mediante proposta da maioria dos membros de qualquer das Casas do Con- gresso Nacional, poderá ser apresentado projeto de lei que verse sobre matéria de iniciativa do Presidente da República, exceto quanto à criação e extinção de Ministérios e órgãos da administração pública e quanto às matérias previstas no artigo 165.
+**§ 2°.** Mediante proposta da maioria dos membros de qualquer das Casas do Congresso Nacional, poderá ser apresentado projeto de lei que verse sobre matéria de iniciativa do Presidente da República, exceto quanto à criação e extinção de Ministérios e órgãos da administração pública e quanto às matérias previstas no artigo 165.
 
 **§ 3°** "
 
@@ -111,9 +111,9 @@ artigo 60 da Constituição Federal, promulgam a seguinte Emenda Constitucional:
 
 "Art. 26 .
 
-**Parágrafo único.** O disposto no caput deste artigo aplica-se aos Estados constituídos a partir da transformação de territórios federais em Estado, desde a data da transforma- ção."
+**Parágrafo único.** O disposto no caput deste artigo aplica-se aos Estados constituídos a partir da transformação de territórios federais em Estado, desde a data da transformação."
 
-**Art. 2°.** O Poder Executivo federal, no prazo de noventa dias contados da data da publicação desta Emenda Constitucional providenciará, caso ainda não o tenha feito, a transferência para o patrimônio do Estado, constituído a partir da transformação de territó- rio federal, dos bens pertencentes ao território que lhe deu origem ou dos bens de proprie- dade da União nele situados, respeitado o disposto no artigo 20.
+**Art. 2°.** O Poder Executivo federal, no prazo de noventa dias contados da data da publicação desta Emenda Constitucional providenciará, caso ainda não o tenha feito, a transferência para o patrimônio do Estado, constituído a partir da transformação de território federal, dos bens pertencentes ao território que lhe deu origem ou dos bens de propriedade da União nele situados, respeitado o disposto no artigo 20.
 
 **Art. 3°.** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
@@ -123,13 +123,13 @@ Altera o artigo 132 da Constituição da República.
 
 artigo 60 da Constituição da República, promulgam a seguinte Emenda Constitucional:
 
-**Art. 10.** O artigo 132 da Constituição Federal passa a vigorar com as seguintes alte- rações:
+**Art. 10.** O artigo 132 da Constituição Federal passa a vigorar com as seguintes alterações:
 
 "Art. 132 .
 
-**§ 1°.** A representação judicial e a consultoria jurídica das Assembléias Legislativas poderão ser exercidas por sua Procuradoria-Geral ou Advocacia-Geral, a que caberá tam- bém representação do Estado em processo judicial que verse sobre ato praticado pelo Po- der Legislativo ou por sua administração, observado o disposto no caput deste artigo quan- to à carreira e à forma de ingresso dos respectivos servidores.
+**§ 1°.** A representação judicial e a consultoria jurídica das Assembléias Legislativas poderão ser exercidas por sua Procuradoria-Geral ou Advocacia-Geral, a que caberá também representação do Estado em processo judicial que verse sobre ato praticado pelo Poder Legislativo ou por sua administração, observado o disposto no caput deste artigo quanto à carreira e à forma de ingresso dos respectivos servidores.
 
-**§ 2°.** Aos Procuradores referidos no caput e no § 1° deste artigo é assegurada esta- bilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das Corregedorias."
+**§ 2°.** Aos Procuradores referidos no caput e no § 1° deste artigo é assegurada estabilidade após três anos de efetivo exercício, mediante avaliação de desempenho perante os órgãos próprios, após relatório circunstanciado das Corregedorias."
 
 **Art. 2°.** Esta Emenda à Constituição entra em vigor na data de sua publicação.
 
@@ -137,11 +137,11 @@ artigo 60 da Constituição da República, promulgam a seguinte Emenda Constituc
 
 ## ANEXO IV
 
-Dá nova redação ao artigo 198 da Constituição Federal e ao § 4 ° do artigo 77 do Ato das Dis- posições Constitucionais Tran- sitórias.
+Dá nova redação ao artigo 198 da Constituição Federal e ao § 4 ° do artigo 77 do Ato das Disposições Constitucionais Transitórias.
 
 artigo 60 da Constituição Federal, promulgam a seguinte Emenda Constitucional:
 
-**Art. 1°.** O artigo 198 da Constituição Federal passa a vigorar com as seguintes alte- rações:
+**Art. 1°.** O artigo 198 da Constituição Federal passa a vigorar com as seguintes alterações:
 
 "Art. 198 .
 
@@ -155,6 +155,6 @@ I - O percentual de recursos que a União aplicará anualmente, em ações e ser
 
 "Art. 77 .
 
-**§ 4°.** Na ausência das Leis Complementares a que se referem os §§ 3° e 7° do arti- go 198, a partir do exercício financeiro de 2005, aplicar-se-á à União, aos Estados, ao Dis- trito Federal e aos Municípios o disposto neste artigo."
+**§ 4°.** Na ausência das Leis Complementares a que se referem os §§ 3° e 7° do artigo 198, a partir do exercício financeiro de 2005, aplicar-se-á à União, aos Estados, ao Distrito Federal e aos Municípios o disposto neste artigo."
 
 **Art. 2°.** Esta Emenda à Constituição entra em vigor na data de sua publicação.

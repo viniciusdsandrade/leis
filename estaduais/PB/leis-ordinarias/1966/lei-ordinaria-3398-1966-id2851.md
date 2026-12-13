@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.398 , de 7 de Janeiro de 19 66 Institui o Quadro Especial da Escola de Formação de Professores do Insti- tuto de Educação e dá outras providências.
+LEI N.° 3.398 , de 7 de Janeiro de 19 66 Institui o Quadro Especial da Escola de Formação de Professores do Instituto de Educação e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -45,7 +45,7 @@ OFICIAL DATA 113.66
 
 **§ 3º** - No enquadramento serão observados os critérios de nature za, complexidade e grau de responsabi!idade de tarefas especificamente atribuidas, atualmente a cada servidor.
 
-**§ 4º** - Uma vez publicado o Decreto de enquadramento, órgão con- petente da Secretaria de Estado da Adninistração Geral fará a apostila declarató- ria da clagsificação nos títulos dos servidores nominalmente relacionados, dentro do prazo de trinta (30) dias.
+**§ 4º** - Uma vez publicado o Decreto de enquadramento, órgão con- petente da Secretaria de Estado da Adninistração Geral fará a apostila declaratória da clagsificação nos títulos dos servidores nominalmente relacionados, dentro do prazo de trinta (30) dias.
 
 **Art. 69** - O servidor aposentado tera apostilado o seu título ou portaria, considerando o cargo ou função constante de uma e de outra.
 

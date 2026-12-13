@@ -19,11 +19,11 @@ GOVERNO DA PARAIBA
 
 CÓPIA
 
-LEI N° 126 Concede uma pensão aos filhos do ex-guarda Sanitario Francisco Ribeiro de Andrade. "O Presidente da Assembleia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte lei:"
+LEI N° 126 Concede uma pensão aos filhos do ex-guarda Sanitario Francisco Ribeiro de Andrade. "O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"
 
 **Art. 18** - Fica concedida uma pensão mensal de $ 300,00 (Trezentos cruzeiros), aos menores José da Costa Ribeiro e Ju - 11a da Costa Ribeiro, filhos do ex-guarda Sanitário, Francisco Ribei r o de Andrade, até atingirem a maioridade por qualquer dos meios previsto. s em lei.
 
-**§ 18** - A pensão de que trata esta lei sera di vidida com 1gualdade entre os beneficiários, que ficam obrigados a apre- sentar prova de sua paternidade.
+**§ 18** - A pensão de que trata esta lei sera di vidida com 1gualdade entre os beneficiários, que ficam obrigados a apresentar prova de sua paternidade.
 
 **§ 28** - Mesmo atingindo a maioridade, a f11 ha do falecido ficará recebendo integralmente a pensão enquanto solteira • desempregada. Mundata le1 entrará em vigor na data desa publicação, ficando aberto desde Já o crédito necessário de 0$ 1.200,00 ( Mil e duzentos cruzeiros), correspondente ao corrente exercicio.
 

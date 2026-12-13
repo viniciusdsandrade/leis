@@ -31,9 +31,9 @@ DO-e-ALE/RO ANO XI - N° 105 JUNHO DE 2022. Kesley Josué Teodoro. de 2021, prom
 
 JUNHO DE 2022. Legislativo à atleta paralímpica Ketyla Teodoro. ciso IX do § 1° do artigo 14, do Regimento Interno e do
 
-Decreto Legislativo n° 591, de 20 de maio de 2015, alte- rado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
+Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Le- gislativo à atleta paralímpica KETYLA TEODORO, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Legislativo à atleta paralímpica KETYLA TEODORO, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
@@ -41,17 +41,17 @@ Autenticidade, integridade e interoperalidade - ICP BRASIL 14/06/2022
 
 DECRETO LEGISLATIVO N° 1.802, DE 9 DE JUNHO DE 2022. Concede a Medalha do Mérito Legislativo ao atleta paralímpico Mateus Evangelista.
 
-O PRESIDENTE DA ASSEMBLEIA LEGIS- LATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento In- terno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o se- guinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelos Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao atleta paralímpico MATEUS EVANGE- LISTA, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao atleta paralímpico MATEUS EVANGELISTA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 DECRETO LEGISLATIVO N° 1.803, DE 9 DE JUNHO DE 2022. Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Ari Santos.
 
-O PRESIDENTE DA ASSEMBLEIA LEGIS- LATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor ARI SAN- TOS, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor ARI SANTOS, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

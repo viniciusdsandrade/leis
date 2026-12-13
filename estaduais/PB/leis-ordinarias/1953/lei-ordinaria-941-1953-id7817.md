@@ -23,6 +23,6 @@ O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e
 
 **Art. 10** - Fica reconhecida de ut1lidade públi ca a Escola Técnica de Comércio de Cajazeiras, instalada na cida de do mesmo nome, dêste Estado.
 
-**Art. 20** - Revogam¿Se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953$ 650 da Proclamação da Repú- blica. Dia traule de ling
+**Art. 20** - Revogam¿Se as disposições em contré rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953$ 650 da Proclamação da República. Dia traule de ling
 
 Publicada no DIÁRIO OFICIAL de 1ª do corrente SECRETARÍA DO GOVÊRNO, 3-Novembro 1953

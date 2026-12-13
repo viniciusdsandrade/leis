@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/1018"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2001/1018/1018_texto_integral.pdf"
 sha256_fonte: "e57d0eff21ab889d9a99a282d1462767e7bcd1872fa1f06bed87650daf4e78b2"
-sha256_texto: "3eb62790069b00b3d82fa41543c4ef7c9b379702fe55589666a31d4fcdeadfd5"
+sha256_texto: "04d79473e3906f75d32b8bc86ad414b851b6f17f497f18ee5597daf83556391c"
 baixado_em: "2026-10-22"
 ---
 
@@ -69,7 +69,7 @@ VIII - vantagens pecuniárias incorporadas, nos termos da Lei n° 7.802, de 29 d
 
 **Art. 6º** - Fica instituído adicional de magistério de 10% (dez por cento) sobre o valor da hora/aula paga aos professores que exercem suas atividades em sala de aula. (Revogado pela Lei n° 12.012, de 29/06/2004)
 
-**Art. 7º** - Aos profissionais da Educação será dada prioridade ao pagamento de licença- prêmio em pecúnia, de modo que não haja prejuízo do processo pedagógico.
+**Art. 7º** - Aos profissionais da Educação será dada prioridade ao pagamento de licença-prêmio em pecúnia, de modo que não haja prejuízo do processo pedagógico.
 
 **Art. 8º** - Fica concedido, aos aposentados e pensionistas com proventos de até R$ 800,00 (oitocentos reais), um abono correspondente ao valor da contribuição previdenciária devida.
 

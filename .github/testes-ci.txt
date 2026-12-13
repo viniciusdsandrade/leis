@@ -30,10 +30,17 @@ test_colisoes_lote_municipal.py
 test_colunas_sapl.py
 test_comum_decodificar.py
 test_comum_executar.py
+test_comum_sem_html.py
 test_comum_datas_conferidas.py
 test_comum_celulas_word.py
 test_comum_campos_word.py
 test_comum_retencao_word.py
+test_numeracao_word.py
+test_planilha_word.py
+test_uso_privado.py
+test_colunas_pdf.py
+test_windows1252.py
+test_tabelas_word.py
 test_contexto_completo_ta.py
 test_continuacao_indice_ta_coerente_20261027.py
 test_corrigir_ocr.py
@@ -142,3 +149,5 @@ test_transcricao_manaus.py
 test_legibilidade_ocr.py
 test_recorte_ocr.py
 test_indice_promulgacoes.py
+test_caracteres_invisiveis.py
+test_hifen_de_linha.py

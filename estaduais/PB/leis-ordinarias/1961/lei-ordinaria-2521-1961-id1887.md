@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 61.
 
-LEI N° 2.521, de 24 de Outubro Cria o Ginásio Estadual de Pa- tos, dispoe sobre a sua organização e dá outras providências.
+LEI N° 2.521, de 24 de Outubro Cria o Ginásio Estadual de Patos, dispoe sobre a sua organização e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legisativo decreta e eu sanciono a seguinte Leis
 
@@ -31,7 +31,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legisativo decreta e
 
 **Art. 42** - Ficam criados vinte cargos de Catedráticos, padrao "Q", nomeados sob o regime da Lei n° 1.376, de 12/12/1955, e cor respondentes às diversas cadeiras, devendo tais nomeações SOr feitas à medida que as mesmas funcionam.
 
-**§ 18** - Para o ato da nomeaçao, serão exigidos dos candida- tos os requisitos previstos na Lei Orgânica do Ensino Secundário e legislaçao complementar.
+**§ 18** - Para o ato da nomeaçao, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Secundário e legislaçao complementar.
 
 **§ 22** - O catedrático está obrigado a ministrar nove (9) au las semanais, sendo as aulas excedentes pagas consoante fazem os estabelecimentos estaduais de ensino secundário.
 
@@ -45,7 +45,7 @@ plementares, contratar professores em regine de pro-labore.
 
 **§ 22** - Demais funcionários imprescindíveis, serao aproveitados dos Quadros do funcionalismo público estadual.
 
-**Art. 62** - O Ginásio Estadual de Patos será intei- ramente gratuito, nao sendo permitida a cobrança de taxas.
+**Art. 62** - O Ginásio Estadual de Patos será inteiramente gratuito, nao sendo permitida a cobrança de taxas.
 
 **Art. 7º** - Está o Govêrno do Estado autorizado a abfir o crédito especial até a importância de G$30.000.000,00( trinta milhoes de cruzeiros) necessário às despesas decorrentes da execução da presente lei, e relativas à construção e manu - tençao.
 

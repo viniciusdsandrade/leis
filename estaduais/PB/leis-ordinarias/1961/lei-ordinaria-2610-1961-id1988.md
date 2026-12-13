@@ -21,11 +21,11 @@ o Governftc1or do Estado da Pal-afba: Faço aaber que o Poder Legislativo decret
 
 Art. lQ - Fica criado o Município de Salgado de são Fe - lix, tendo por aéde a atual vila do mesmo nome, elevada à cat~ goria de cidade.
 
-**Parágrafo único** o Município de Salgado de são Feliz co,!! preende o Ter ritório do distrito do mesmo nome, conforme limi- tes constantes da Lei n Q 1.198, de 2 de abril de 1955.
+**Parágrafo único** o Município de Salgado de são Feliz co,!! preende o Ter ritório do distrito do mesmo nome, conforme limites constantes da Lei n Q 1.198, de 2 de abril de 1955.
 
-Art. 2Q - As eleiç oes para Prefeito, Vioe-Prefeito e Ve- readores realizar-ae-ao em data desi gna da pelo Tribunal Regio- nal Eleitoral, observa do o diQPosto no art. 17, da Lei n Q 321, de 8 de janeiro de 1949.
+Art. 2Q - As eleiç oes para Prefeito, Vioe-Prefeito e Vereadores realizar-ae-ao em data desi gna da pelo Tribunal Regional Eleitoral, observa do o diQPosto no art. 17, da Lei n Q 321, de 8 de janeiro de 1949.
 
-**Art. 3** Q - Fica extinto o Sub-Comissariado de Polícia do antigo dis t rit o de Salga do de Sao Felix e criado no seu lugar o Comissariado de Policia do municípiO de igual denominação,com os respectivoQ suplente s , na forma estabeleoida pela Lei Esta- dual em vigor.
+**Art. 3** Q - Fica extinto o Sub-Comissariado de Polícia do antigo dis t rit o de Salga do de Sao Felix e criado no seu lugar o Comissariado de Policia do municípiO de igual denominação,com os respectivoQ suplente s , na forma estabeleoida pela Lei Estadual em vigor.
 
 **Art. 4** Q - Para faz er face às deQpellas decorrentes da pr~ sente Lei, fica, desde logo, o Poder Executivo autorizado a abrir um crédit o especi al até a importância de ~S150.000,00(oeD
 

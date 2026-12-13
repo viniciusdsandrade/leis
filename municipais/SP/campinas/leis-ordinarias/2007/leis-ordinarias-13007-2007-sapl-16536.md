@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/16536"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/16536/16536_texto_integral.pdf"
 sha256_fonte: "f6239fea71476a09c0b036aee961a927236bce86c52c45f66425830cf2e09473"
-sha256_texto: "ce7a7a37ba3564633df4de853f54ee3b5f2d458ae1e14798ad74eadea92cbe3a"
+sha256_texto: "6d06929b7bb9023da62e3c3c1af6f5d85344cb23a1f172c05e8d80444d7630d1"
 baixado_em: "2026-10-22"
 ---
 
@@ -33,7 +33,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 5º** - Ocorrendo a prestação de serviço em outro Município, deverá a Sociedade de Abastecimento de Água e Saneamento S/A, publicar, semestralmente, no Diário Oficial do Município relatório físico-financeiro minucioso acerca da prestação de serviços realizados.
 
-**§ 6º** - A Sociedade de Abastecimento de Água e Saneamento S/A, com a autorização do Poder Executivo do Município de Campinas, poderá participar de empresas públicas ou de sociedades de economia mista nacionais e internacionais, beneficiando- se dos incentivos fiscais, conforme a legislação aplicável e participar de convênios ou consórcios nacionais ou internacionais.
+**§ 6º** - A Sociedade de Abastecimento de Água e Saneamento S/A, com a autorização do Poder Executivo do Município de Campinas, poderá participar de empresas públicas ou de sociedades de economia mista nacionais e internacionais, beneficiando-se dos incentivos fiscais, conforme a legislação aplicável e participar de convênios ou consórcios nacionais ou internacionais.
 
 **§ 7º** - A Sociedade de Abastecimento de Água e Saneamento S/A poderá, mediante autorização legislativa, para cada caso, constituir subsidiárias , beneficiando-se dos incentivos fiscais, conforme a legislação aplicável, ou sob a mesma condição e fora do âmbito do Município, coligar-se ou participar de qualquer empresa privada ligada, direta ou indiretamente, ao saneamento básico.
 

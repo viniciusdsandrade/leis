@@ -1,0 +1,52 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9037",
+  "data": "2005-01-14",
+  "data_publicacao": "2005-01-15",
+  "titulo": "Lei nº 9.037, de 14 de janeiro de 2005",
+  "slug": "leis-ordinarias-9037-2005",
+  "arquivo_sil": "lei9037-atual.doc",
+  "ementa_sil": "Institui o plano de ação - Programa de Recuperação e Desenvolvimento Ambiental da Bacia da Pampulha - PROPAM - em Belo Horizonte, e regulamenta as ADE's da Bacia da Pampulha, da Pampulha e Trevo, em conformidade com as Leis nºs 7.165/96 e 7.166/96.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9037/2005",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766f673d31017014ece98b0182",
+  "sil_id_doc_da_norma": "2c907f766f673d31017014ece98b0182",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2005/leis-ordinarias-9037-2005.md",
+  "sha256": "db696d92e3c5006ac52696a36497e2c0a3f35780a85241e1d9c54b01e2a14726",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9037-2005.doc",
+  "sha256_fonte": "aca07e1c4e5aaf4a52fbe4126475574d529aa25a177b0a3cd22e8ac33c8f27a2",
+  "sha256_corpo": "087397b40c1c50f87f2a3ab4e1f26e2d226d7b094cf10abe80bbaf86a68fd781",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T11:15:53.668342",
+  "anexos": [
+    {
+      "nome": "Anexo VI.pdf",
+      "sil_id_doc_da_norma": "2c907f7629a36d3f0129fb19c375057b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7629a36d3f0129fb19c375057b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-vi.pdf",
+      "sha256_fonte": "6d4986da3c3f44c6959d71f149580900eb4c015370c01284d483d26a194b1be9",
+      "bytes": 1250278
+    },
+    {
+      "nome": "Anexo VII.pdf",
+      "sil_id_doc_da_norma": "2c907f7629a36d3f0129fb23cf80057f",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7629a36d3f0129fb23cf80057f",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-vii.pdf",
+      "sha256_fonte": "a80693cd9c7f319c305a8096798c694fc57f751b3e0c6509ec478cc877c5975d",
+      "bytes": 179793
+    },
+    {
+      "nome": "lei9037-Anexo IV-atual.pdf",
+      "sil_id_doc_da_norma": "2c907f762d524303012dc241a33b0272",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762d524303012dc241a33b0272",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9037-anexo-iv-atual.pdf",
+      "sha256_fonte": "26a9d9673d45b222a63b36f0e2c37783be4c7bdf8029009be12d4ec04cd9c2ef",
+      "bytes": 549793
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

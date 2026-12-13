@@ -21,15 +21,15 @@ APROVADO EM /= BISOUSSAOÙ A LEZa +8₴ COMISSO.S Em 19/ 12/8 Ful/ Alanase Presi
 
 9112 Em\_
 
-MACEIÓ, 11 dezembro Preladio PROJETO DE LEI N 138/67 DEFINE A ESTRUTURA ADMINISTRATIVA E O PLANO DE CARGOS E VENCIMENTOS DO QUA DRO DE PESSOAL DA SECRETARIA DA AS - SEMBLÉIA LEGISLATIVA ESTADUAL E ADO- TA PROVIDÊNCIAS CORRELATAS. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS decreta :
+MACEIÓ, 11 dezembro Preladio PROJETO DE LEI N 138/67 DEFINE A ESTRUTURA ADMINISTRATIVA E O PLANO DE CARGOS E VENCIMENTOS DO QUA DRO DE PESSOAL DA SECRETARIA DA AS - SEMBLÉIA LEGISLATIVA ESTADUAL E ADOTA PROVIDÊNCIAS CORRELATAS. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS decreta :
 
-**Art. 1º** - A Estrutura Administrativa da Assembléia Legis- lativa do Estado de Alagoas é a constante do Anexo I a esta lei e se- rá exercida com os funcionários ocupantes dos cargos definidos no Ane xo II do presente diploma legal.
+**Art. 1º** - A Estrutura Administrativa da Assembléia Legislativa do Estado de Alagoas é a constante do Anexo I a esta lei e será exercida com os funcionários ocupantes dos cargos definidos no Ane xo II do presente diploma legal.
 
 **Art. 2º** - Os cargos em Comissão e as Funções Gratificadas são os constantes do Anexo III.
 
 **Art. 3º** - O Anexo IV à presente lei define os valores dos vencimentos dos cargos de que trata a presente lei.
 
-**Art. 4º** - Os cargos de provimento efetivo serão preenchi- dos mediante prévia seleção em concurso público de provas e títulos , respeitada a rigorosa ordem de classificação dos candidatos aprovados.
+**Art. 4º** - Os cargos de provimento efetivo serão preenchidos mediante prévia seleção em concurso público de provas e títulos , respeitada a rigorosa ordem de classificação dos candidatos aprovados.
 
 Parágrafo Único - O ingresso dar-se-á, obrigatoriamente, na classe e na faixa vencimental iniciais da categoria funcional a que pertencer o cargo a ser provido.
 
@@ -37,21 +37,21 @@ Parágrafo Único - O ingresso dar-se-á, obrigatoriamente, na classe e na faixa
 
 Parágrafo Único - As Funções Gratificadas serão exercidas por ocupantes de cargos permanentes especialmente designados por Ato da Mesa Diretora da Assembléia Legislativa Estadual.
 
-**Art. 6º** - É assegurada, ao funcionário efetivo da Secreta- ria da Assembléia Legislativa Estadual, progressão vertical, que con - siste em avanço funcionais mediante promoção, observados os critérios g0, alternadamerśęŚł cl de merecimento e antiguidade
+**Art. 6º** - É assegurada, ao funcionário efetivo da Secretaria da Assembléia Legislativa Estadual, progressão vertical, que con - siste em avanço funcionais mediante promoção, observados os critérios g0, alternadamerśęŚł cl de merecimento e antiguidade
 
 02.
 
-**Art. 7º** - Dar-se-ão, trimestralmente, as progressões ver- ticais, desde que existam vagas a serem preenchidas por promoção.
+**Art. 7º** - Dar-se-ão, trimestralmente, as progressões verticais, desde que existam vagas a serem preenchidas por promoção.
 
 § 19- Apenas será promovido o servidor que contar com, pelo menos, um ano de exercício na classe em que se encontra.
 
-§ 2º- Não se concederá promoção ao servidor que se en- contrar afastado do exercício do cargo permanente que ocupa, salvo em i virtude do exercício de mandato eletivo, no caso de avanço vertical por antiguidade ou, ainda, em razão de desempenho de cargo de provimen to em comissão, de licença a gestante ou para tratamento da própria saúde.
+§ 2º- Não se concederá promoção ao servidor que se encontrar afastado do exercício do cargo permanente que ocupa, salvo em i virtude do exercício de mandato eletivo, no caso de avanço vertical por antiguidade ou, ainda, em razão de desempenho de cargo de provimen to em comissão, de licença a gestante ou para tratamento da própria saúde.
 
 **Art. 8º** - O merecimento será apurado pelo órgão de pessoal da Assembléia Legislativa Estadual, com base nas informações dos che - fes dos diversos setores da administração da Assembléia Legislativa , considerados os elementos: 1 - AssidUidade 2 - Pontualidade 3 - Urbanidade 4 - Eficiência no cumprimento do dever funcional e 5 - Experiência profissional demonstrada.
 
 **Art. 9º** - A antiguidade será apurada levando-se em conta o período de desempenho na classe a que pertence o servidor.
 
-Parágrafo Único - Ocorrendo empate, será promovido o ser- vidor que contar maior tempo de serviço na categoria funcional a que pertença o cargo que ocupa, permanecendo o empate será ele resolvido mediante a utilização sucessivamente dos critérios a saber: a - maior tempo de serviço na Assembléia Legislativa b - maior tempo de serviço público estadual
+Parágrafo Único - Ocorrendo empate, será promovido o servidor que contar maior tempo de serviço na categoria funcional a que pertença o cargo que ocupa, permanecendo o empate será ele resolvido mediante a utilização sucessivamente dos critérios a saber: a - maior tempo de serviço na Assembléia Legislativa b - maior tempo de serviço público estadual
 
 c - maior tempo de serviço público d - idade mais avançada.
 
@@ -71,13 +71,13 @@ lei e o disposto no art. 9º da Lei nº 4757, de 30.01.86, passa a vi - ger com 
 
 **Art. 13** - O pessoal integrante da Assessoria Militar sofrerá prejuízo em seus vencimentos, vantagens e direitos do posto ou graduação, inclusive, arregimentação policial-militar.
 
-Parágrafo Único - É considerado serviço de natureza rele- vante, para todos os efeitos legais, o período em que o policial mili tar servir na Assessoria Militar ora instituída.
+Parágrafo Único - É considerado serviço de natureza relevante, para todos os efeitos legais, o período em que o policial mili tar servir na Assessoria Militar ora instituída.
 
-**Art. 14** - Ao pessoal integrante da Assessoria Militar po- derá ser concedida, pela Mesa Diretora, 1/3 (um terço) de seus venci- mentos pela prestação de serviços extraordinários.
+**Art. 14** - Ao pessoal integrante da Assessoria Militar poderá ser concedida, pela Mesa Diretora, 1/3 (um terço) de seus vencimentos pela prestação de serviços extraordinários.
 
 **Art. 15** - As atribuições do pessoal da Assessoria Militar serão definidas em resolução proposta pela Mesa Diretora da Assembléia Legislativa Estadual
 
-**Art. 16** - 0 1º Secretário da Assembléia Legislativa Esta- dual apostilará no Título de Nomeação dos funcionários a nova situa - ção decorrente da presente 1
+**Art. 16** - 0 1º Secretário da Assembléia Legislativa Estadual apostilará no Título de Nomeação dos funcionários a nova situa - ção decorrente da presente 1
 
 **Art. 17** - Incidirá sobre os proventos do pessoal inati vo do Poder Legislativo Estadual um percentual de aumento de 70% ' (setenta por cento), observado o disposto no § 2º do ítem II, do
 
@@ -85,7 +85,7 @@ art. 75 da Constituição Estadual.
 
 **Art. 18** - As despesas decorrentes desta lei correrão ' por conta de verba própria consignada no orçamento de 1988.
 
-**Art. 19** - Esta lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário, e seus efeitos fi nanceiros começarão a fluir a partir de 1º de janeiro de 1988. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 11 de dezembro de 1987. Presidente ale veget \_, 1º Vice-Presidente 72º Vice-Presidente 3º Vice-Presidente lº Secretário 2º Secretário 3º Secretário -, 4º Secretário
+**Art. 19** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, e seus efeitos financeiros começarão a fluir a partir de 1º de janeiro de 1988. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 11 de dezembro de 1987. Presidente ale veget \_, 1º Vice-Presidente 72º Vice-Presidente 3º Vice-Presidente lº Secretário 2º Secretário 3º Secretário -, 4º Secretário
 
 ANEXO I ESTRUTURA ADMINISTRATIVA 1 - GABINETE DO DIRETOR GERAL 2 - DIRETORIA DE APOIO ADMINISTRATIVO - Departamento de Patrimônio - Divisao de Guarda 2.1.2 - Divisão de Manutenção 2.1.2 - Divisão de Transportes 2.2 - Departamento de Material 2.2.1 - Divisão de Compras 2.2.2 - Divisão de Almoxarifado 2.2.3 - Divisão de Licitação 2.3 - Departamento de Serviços Gerais 2.3.1 - Divisão de Expediente 2.3.1.1 - Seção de Correspondência 1.2 - Seção de Expedição 1.3 - Seção de Protocolo 2.3.2 - Divisao de Transporte 2.3.2.1 - Seção de Controle de Tráfego .3.2.2 - Seção de Administração e Manutenção de Veículos 2.3.2 - Divisão de Serviços de Sonorização e Comunicação 2.3.3.1 - Seção de Som e Gravação 2.3.3.2 - Seção de Mecanografia 2.3.3.3 - Seção de Telefonia ApS 11aй) 2.3.3.4 - Seção de Telex 2.3.3.5 - Seção Gráfica e Reprodyção
 
@@ -147,13 +147,13 @@ TROYADO 1112187 Presidente
 
 ASSEMBLÉIA LEGISLATIVA ESTADUAL PARECER N. 262/87 \_COMISSÃO DE CONSTITUIÇÃO E JUSTIÇA DA Pop Apanio Dergetti Processo N.° Relator de Recebemos, para emitir competente Parecer, o Projeto
 
-Lei n° 138/87, de autoria da Mesa Diretora do Poder Legislativa Esta dual, que " Reestrutura o Plano de Cargos e Salários da Secretaria' da Assembléia Legislativa". A proposição em análise vem oportunamente atender a cons tantes reinvidicações dos Servidores desta Casa Legislativa, que se encontram atualmente com seus salários defasados em virtude da cri- se infracionária existente no País. Oportuno, conveniente e justo, o Projeto sob o ponto de vista jurídico-constitucional e técnica legislativa nada contém que mereça reparos, ajustando-se, inteiramente, aos canônes que regem a sistemática desses diferentes campos do mundo jurídico. E o Parecer. SALA DAS COMISSÕES DA ASSEMELÉIA LEGISLATIVA ESTADUAL, em Maceió, de dezembro de 1987. Dils Presidente \_Relator
+Lei n° 138/87, de autoria da Mesa Diretora do Poder Legislativa Esta dual, que " Reestrutura o Plano de Cargos e Salários da Secretaria' da Assembléia Legislativa". A proposição em análise vem oportunamente atender a cons tantes reinvidicações dos Servidores desta Casa Legislativa, que se encontram atualmente com seus salários defasados em virtude da crise infracionária existente no País. Oportuno, conveniente e justo, o Projeto sob o ponto de vista jurídico-constitucional e técnica legislativa nada contém que mereça reparos, ajustando-se, inteiramente, aos canônes que regem a sistemática desses diferentes campos do mundo jurídico. E o Parecer. SALA DAS COMISSÕES DA ASSEMELÉIA LEGISLATIVA ESTADUAL, em Maceió, de dezembro de 1987. Dils Presidente \_Relator
 
 APROVADO La V12 18. ASSEMBLEIA LÉGISLATIVA ESTADUAL /Presidente 05520' DE287 R1000 ESTADO DE ALAGOAS PROTOCOLO
 
 PARECER N. 268 DA 3ª COMISSÃO DE ORÇAMENTO, FINANÇAS, PLANEJAMENTO E ECONOMIA. Processo N.° Relator — , constante do Projeto de Examinamos o Processo nº
 
-Lei nº 138/87 de origem da Mesa Diretora desta Casa, que reestrutu ra o Plano de Cargos e Salários da Secretaria deste Poder. A matéria vem atender em tempo hábil aos funcionários ' desta Casa que há muito vem sofrendo com a crise inflacionária que assola o nosso País. Assim, e na competência regimental desta Comissão, nada' há que contrarie o aspecto financeiro da matéria, podendo o Proje- to de Lei nº 138/87, ser reconhecido pelos demais Deputados. É o nosso Parecer. SALA DAS COMISSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Macosó, 14 de dezemlro de 1987 Parece o PRESIDENTE RELATOR Tou as caleca do e To waco
+Lei nº 138/87 de origem da Mesa Diretora desta Casa, que reestrutu ra o Plano de Cargos e Salários da Secretaria deste Poder. A matéria vem atender em tempo hábil aos funcionários ' desta Casa que há muito vem sofrendo com a crise inflacionária que assola o nosso País. Assim, e na competência regimental desta Comissão, nada' há que contrarie o aspecto financeiro da matéria, podendo o Projeto de Lei nº 138/87, ser reconhecido pelos demais Deputados. É o nosso Parecer. SALA DAS COMISSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Macosó, 14 de dezemlro de 1987 Parece o PRESIDENTE RELATOR Tou as caleca do e To waco
 
 TOVADO 14112/82 Presidente
 

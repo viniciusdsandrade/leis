@@ -126,7 +126,7 @@ d) por determinação do Banco Central. (Circ, 559-1-XXVI-d)
 
 45 - A taxa prevista no item 31 reverterá em favor de fundo gerido pelo Banco Central, denominado FUNCHEQUE, destinado, a aprimorar as operações bancárias, patrocinar a divulgação do correto uso do cheque e a custear as despesas de elaboração e divulgação do Cadastro de Emitentes de Cheques sem Fundos - CCF. (Circ. 868)
 
-46 - Nas praças onde não existir o Serviço de Compensação de Cheques e Outros Papéis, aplica- se aos casos de cheques devolvidos na forma do item 26, no que couber, a disciplina estabelecida nesta seção. (Circ. 559-1-XXIX)
+46 - Nas praças onde não existir o Serviço de Compensação de Cheques e Outros Papéis, aplica-se aos casos de cheques devolvidos na forma do item 26, no que couber, a disciplina estabelecida nesta seção. (Circ. 559-1-XXIX)
 
 47 - O banco sacado não poderá cobrar do cliente a taxa de serviço prevista no item 44 se já tiver se ressarcido, na forma do item 31, pela mesma ocorrência, (Circ. 597-2)
 

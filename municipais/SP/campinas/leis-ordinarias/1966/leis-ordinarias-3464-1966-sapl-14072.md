@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 21035 - PLO 59
 fonte: "https://sapl.campinas.sp.leg.br/norma/14072"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1966/14072/14072_texto_integral.pdf"
 sha256_fonte: "3d59abc35e6833acfe6ca9410b69fddae64632e6b008c5282905ed70c07022b9"
-sha256_texto: "7b77569f1120414ec0c6d44b7742f014306bda8dd33403189cdbbc978d3c4dd6"
+sha256_texto: "08713e1b2b55e7a38e39b7d65e706bd07b4c06faa5aa495aaf891222279249c7"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ LEI ORGÂNICA DOS MUNICÍPIOS, PROMULGA A SEGUINTE LEI:
 
 **Artigo 1º** - O imposto devido pelas transmissões oriundas de promessas ou compromissos de compra e venda e de permutas de imóveis, poderá ser pago até 15 de julho de 1966, a partir da publicação da presente Lei, tomando-se por base o valor do imóvel prometido ou compromissado na data do compromisso ou promessa.
 
-**Artigo 2º** - É facultado, também, dentro do mesmo prazo do artigo anterior, ao compromissário comprador, bem como aos cessionários, ainda que esteja quitado ou vendido o compromisso, recolher por antecipação, e pelo valor do imóvel na data do compromisso originário, o imposto sobre transmissão de propriedade imobiliária “inter- vivos”, devido pela transmissão.
+**Artigo 2º** - É facultado, também, dentro do mesmo prazo do artigo anterior, ao compromissário comprador, bem como aos cessionários, ainda que esteja quitado ou vendido o compromisso, recolher por antecipação, e pelo valor do imóvel na data do compromisso originário, o imposto sobre transmissão de propriedade imobiliária “inter-vivos”, devido pela transmissão.
 
 **Artigo 3º** - Nas hipóteses previstas nos artigos anteriores respeitar-se-á o valor constante do contrato ou escritura quando neles figurarem, como outorgantes vendedores, entidades autárquicas municipais, estaduais ou federais.
 

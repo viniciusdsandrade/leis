@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4272"
 data: 2018-05-14
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO BENEFICENTE APRENDER &#8211; ABA, COM SEDE NO MUNICÍPIO DE PORTO VELHO&#8221;."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO BENEFICENTE APRENDER – ABA, COM SEDE NO MUNICÍPIO DE PORTO VELHO”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 088"
 fonte: "https://sapl.al.ro.leg.br/norma/8351"

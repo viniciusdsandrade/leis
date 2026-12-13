@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.723 , de 19 de de 19 73 outubro Autoriza o Poder Executivo a doar terreno à União Federal e dá outras pro- vidências.
+LEI N.° 3.723 , de 19 de de 19 73 outubro Autoriza o Poder Executivo a doar terreno à União Federal e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36756"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36756/36756_texto_integral.pdf"
 sha256_fonte: "7d9262577c4e5d1fa3cbfccccef804e708b1d26e1740613f943b9e2b887302de"
-sha256_texto: "c96444fcaceb18847f30a65bf78efc1dd244b9cd27c9be6fe27fe6763b38a2a4"
+sha256_texto: "fdcdf02a115673283e75c52b5e7cdadac8c6d161f77824a79c04c5196c6665fe"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº 14.363 DE 22 DE AGOSTO DE 2012 DECLARA "CIDADES IRMÃS" AS CIDADES DE CA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica oﬁcialmente reconhecido o título de Cidades Irmãs, atribuído a Salinas em Minas Gerais e Campinas em São Paulo, a ﬁm de estabelecer maior intercâmbio das relações artísticas, culturais e principalmente turísticas.
+**Art. 1º** Fica oficialmente reconhecido o título de Cidades Irmãs, atribuído a Salinas em Minas Gerais e Campinas em São Paulo, a fim de estabelecer maior intercâmbio das relações artísticas, culturais e principalmente turísticas.
 
-**Art. 2º** Reconhecido oﬁcialmente o título pelo Município de Salinas, a Prefeitura de Campinas promoverá por seus órgãos competentes, as medidas previstas no artigo anterior.
+**Art. 2º** Reconhecido oficialmente o título pelo Município de Salinas, a Prefeitura de Campinas promoverá por seus órgãos competentes, as medidas previstas no artigo anterior.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

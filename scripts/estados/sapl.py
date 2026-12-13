@@ -21,7 +21,7 @@ import subprocess
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from comum import (  # noqa: E402
     RAIZ_ESTADUAIS, _ACENTOS, caminhos, canonico, documento_para_md, executar, gravar,
-    extrair_texto, html_para_md, imagem_bruta,
+    extrair_texto, html_para_md, imagem_bruta, sem_campo_pagina_word,
 )
 
 from integridade_texto import motivo_retencao
@@ -217,6 +217,9 @@ def converter_anexo_sem_omissoes(bruto, url):
                 return None, "anexo sem HTML verificável; exige extração própria"
             exigir_sem_imagem_omitida(html)
             corpo = html_para_md(html)
+            if bruto.startswith(b"\xd0\xcf\x11\xe0") or bruto[:2] == b"PK" or bruto[:5] == b"{\\rtf":
+                # o cabeçalho, o rodapé e o número de página do Word, que o textutil põe no fim, como em documento_para_md
+                corpo = sem_campo_pagina_word(corpo, bruto)
         if len(re.sub(r"\W", "", corpo)) < 80:
             return None, "anexo sem texto normativo suficiente"
         if motivo_retencao(corpo):

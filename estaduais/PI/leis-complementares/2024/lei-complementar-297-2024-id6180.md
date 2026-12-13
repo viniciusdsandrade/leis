@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 297, DE 29 DE MAIO DE 2024
 
-Dispõe sobre extinção, por transação judicial, de créditos tributários objeto de execução ﬁscal movida pelo estado do Piauí.
+Dispõe sobre extinção, por transação judicial, de créditos tributários objeto de execução fiscal movida pelo estado do Piauí.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 **§ 1º** A transação de natureza tributária deve ser realizada nos termos do art. 171 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
 
-**§ 2º** As transações celebradas com base nesta Lei devem ser publicadas em meio eletrônico, com informações sobre os seus termos, as partes e os valores das transações deferidas, resguardado o sigilo em relação à situação econômica ou ﬁnanceira do contribuinte, nos termos do art. 198 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
+**§ 2º** As transações celebradas com base nesta Lei devem ser publicadas em meio eletrônico, com informações sobre os seus termos, as partes e os valores das transações deferidas, resguardado o sigilo em relação à situação econômica ou financeira do contribuinte, nos termos do art. 198 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
 
 **Art. 2º** A transação tem por objeto obrigação tributária de pagar, aplicando-se:
 
 I - aos créditos tributários do estado do Piauí, inscritos em dívida ativa pela Procuradoria- Geral do Estado – PGE, em período definido por ato do Procurador-Geral do Estado; e
 
-II - às execuções ﬁscais e às ações exacionais, principais ou incidentais, que questionem a obrigação a ser transacionada, parcial ou integralmente.
+II - às execuções fiscais e às ações exacionais, principais ou incidentais, que questionem a obrigação a ser transacionada, parcial ou integralmente.
 
 **Parágrafo único.** A dívida inscrita não executada pode ser incluída em transação ajuizada, a requerimento do devedor, desde que a inscrição em dívida ativa pela Procuradoria-Geral do Estado – PGE tenha ocorrido em período definido por ato do Procurador-Geral do Estado.
 
@@ -51,15 +51,15 @@ LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 1
 
 I - não alienar nem onerar bens ou direitos apresentados em garantia de cumprimento da transação sem a devida comunicação à Procuradoria-Geral do Estado;
 
-II - não utilizar pessoa natural ou jurídica interposta para ocultar ou dissimular a origem ou a destinação de bens, direitos e de valores, os seus reais interesses ou identidade dos beneﬁciários de seus atos, em prejuízo do estado do Piauí;
+II - não utilizar pessoa natural ou jurídica interposta para ocultar ou dissimular a origem ou a destinação de bens, direitos e de valores, os seus reais interesses ou identidade dos beneficiários de seus atos, em prejuízo do estado do Piauí;
 
 III - desistir de impugnações ou dos recursos administrativos que tenham por objeto créditos incluídos na transação e renunciar a quaisquer alegações de direito sobre as quais se fundem as referidas impugnações ou recursos; e
 
 IV - renunciar aos direitos sobre os quais se fundem ações judiciais, inclusive as coletivas, ou recursos que tenham por objeto os débitos incluídos na transação, por meio de requerimento de extinção do respectivo processo com resolução de mérito, nos termos da lei processual, especialmente conforme a alínea "c" do inciso III do caput do art. 487 da Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
-**§ 1º** A celebração da transação implica conﬁssão dos débitos nela contemplados e aceitação plena e irretratável de todas as condições estabelecidas em lei, regulamentos e edital aplicáveis, além daquelas previstas nos respectivos instrumentos, nos termos da lei processual, especialmente nos artigos 389 a 395 da Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
+**§ 1º** A celebração da transação implica confissão dos débitos nela contemplados e aceitação plena e irretratável de todas as condições estabelecidas em lei, regulamentos e edital aplicáveis, além daquelas previstas nos respectivos instrumentos, nos termos da lei processual, especialmente nos artigos 389 a 395 da Lei Federal nº 13.105, de 16 de março de 2015 (Código de Processo Civil).
 
-**§ 2º** Quando a transação deferida envolver moratória ou parcelamento, aplica-se, para todos os ﬁns, o disposto na lei tributária, especialmente nos incisos I e VI do caput do art. 151 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
+**§ 2º** Quando a transação deferida envolver moratória ou parcelamento, aplica-se, para todos os fins, o disposto na lei tributária, especialmente nos incisos I e VI do caput do art. 151 da Lei Federal nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional).
 
 **§ 3º** Os débitos abrangidos pela transação devem ser extintos quando integralmente cumpridas as condições previstas no respectivo termo, edital e regulamento.
 
@@ -85,9 +85,9 @@ VI - envolva o adicional de ICMS destinado ao Fundo Estadual de Combate e Erradi
 
 VII - tenha por objeto, exclusivamente, ação de repetição de indébito; e
 
-VIII - não esteja em conformidade com outras condições deﬁnidas por ato do Procurador- Geral do Estado.
+VIII - não esteja em conformidade com outras condições definidas por ato do Procurador- Geral do Estado.
 
-**§ 1º** Na transação podem ser aceitas quaisquer modalidades de garantia previstas em lei, inclusive garantias reais ou ﬁdejussórias, seguro garantia, cessão ﬁduciária de direitos creditórios, alienação ﬁduciária de bens imóveis, bem como créditos líquidos e certos do contribuinte em desfavor do Estado do Piauí, reconhecidos em decisão transitada em julgado.
+**§ 1º** Na transação podem ser aceitas quaisquer modalidades de garantia previstas em lei, inclusive garantias reais ou fidejussórias, seguro garantia, cessão fiduciária de direitos creditórios, alienação fiduciária de bens imóveis, bem como créditos líquidos e certos do contribuinte em desfavor do Estado do Piauí, reconhecidos em decisão transitada em julgado.
 
 **§ 2º** É vedada a acumulação das reduções eventualmente oferecidas na transação com quaisquer outras aplicáveis aos débitos em cobrança e objeto da transação.
 
@@ -113,13 +113,13 @@ LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 3
 
 **§ 4º** As transigências de que trata este artigo devem ser aplicadas ao caso concreto a critério da Procuradoria-Geral do Estado, observado o disposto no art. 10 desta Lei.
 
-**§ 5º** Os descontos devem ser ﬁxados em razão inversamente proporcional ao grau de recuperabilidade das dívidas, de forma que as mais bem classiﬁcadas tenham descontos menores relativamente às dívidas com pouca probabilidade de recuperação, conforme regulamentado por ato do Procurador-Geral do Estado.
+**§ 5º** Os descontos devem ser fixados em razão inversamente proporcional ao grau de recuperabilidade das dívidas, de forma que as mais bem classificadas tenham descontos menores relativamente às dívidas com pouca probabilidade de recuperação, conforme regulamentado por ato do Procurador-Geral do Estado.
 
 **§ 6º** As transigências de que trata o caput devem ser conferidas de acordo com o rating das dívidas incluídas na transação, apurado segundo os critérios previstos em ato expedido pelo Procurador- Geral do Estado.
 
 **Art. 8º** Na hipótese de transação que envolva pessoa natural, microempresa ou empresa de pequeno porte, a redução máxima do débito tributário consolidado será de até 70% (setenta por cento), exclusivamente, de multas e juros de mora, incidentes sobre débitos inscritos em dívida ativa, conforme critérios estabelecidos nos termos do inciso V do caput do art. 11 desta Lei, e o prazo máximo de quitação será de até 145 (cento e quarenta e cinco) meses, conforme regulamentado por ato do Procurador-Geral do Estado.
 
-**Parágrafo único.** Também se incluem no mesmo percentual de desconto e no mesmo prazo máximo de quitação previstos no caput, os créditos devidos por empresas em processo de recuperação judicial, liquidação judicial, liquidação extrajudicial ou falência, classiﬁcados como irrecuperáveis ou de difícil recuperação, conforme regulamentado por ato do Procurador-Geral do Estado.
+**Parágrafo único.** Também se incluem no mesmo percentual de desconto e no mesmo prazo máximo de quitação previstos no caput, os créditos devidos por empresas em processo de recuperação judicial, liquidação judicial, liquidação extrajudicial ou falência, classificados como irrecuperáveis ou de difícil recuperação, conforme regulamentado por ato do Procurador-Geral do Estado.
 
 **Art. 9º** Implica a rescisão da transação:
 
@@ -139,7 +139,7 @@ VII - a inobservância de quaisquer disposições desta Lei ou do edital; e
 
 VIII - qualquer questionamento judicial sobre a matéria transacionada e a própria transação.
 
-**§ 1º** O devedor deve ser notiﬁcado sobre a incidência de hipótese de rescisão da transação e pode apresentar impugnação no prazo de 30 (trinta) dias.
+**§ 1º** O devedor deve ser notificado sobre a incidência de hipótese de rescisão da transação e pode apresentar impugnação no prazo de 30 (trinta) dias.
 
 **§ 2º** Quando sanável, é admitida a regularização do vício que ensejaria a rescisão durante o prazo concedido para impugnação, preservada a transação em todos os seus termos.
 
@@ -153,7 +153,7 @@ adesão.
 
 **§ 5º** Aos contribuintes com transação rescindida é vedada, pelo prazo de 02 (dois) anos, contado da data de rescisão, a formalização de nova transação, ainda que relativa a débitos distintos.
 
-**Art. 10.** A Procuradoria-Geral do Estado deve ﬁxar os termos e condições gerais aplicáveis às transações do exercício financeiro seguinte.
+**Art. 10.** A Procuradoria-Geral do Estado deve fixar os termos e condições gerais aplicáveis às transações do exercício financeiro seguinte.
 
 **Art. 11.** O Procurador-Geral do Estado deve regulamentar:
 
@@ -187,7 +187,7 @@ LEI COMPLEMENTAR 297 (012754183) SEI 00003.001814/2024-17 / pg. 5
 
 **Art. 12.** Em relação aos débitos quitados com os benefícios previstos nesta Lei, os honorários advocatícios decorrentes da cobrança da dívida ativa tributária serão reduzidos na proporção da redução do crédito tributário total.
 
-**Art. 13.** Os agentes públicos que participarem do processo de composição do conﬂito, judicial ou extrajudicialmente, com o objetivo de celebração de transação nos termos desta Lei, somente podem ser responsabilizados, inclusive perante os órgãos públicos de controle interno e externo, quando agirem com dolo ou fraude para obter vantagem indevida para si ou para outrem.
+**Art. 13.** Os agentes públicos que participarem do processo de composição do conflito, judicial ou extrajudicialmente, com o objetivo de celebração de transação nos termos desta Lei, somente podem ser responsabilizados, inclusive perante os órgãos públicos de controle interno e externo, quando agirem com dolo ou fraude para obter vantagem indevida para si ou para outrem.
 
 **Art. 14.** Esta Lei Complementar entra em vigor 90 (noventa) dias após a data de sua publicação.
 

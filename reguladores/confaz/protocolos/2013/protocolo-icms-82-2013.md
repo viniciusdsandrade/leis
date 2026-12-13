@@ -97,7 +97,7 @@ I - os Anexos referentes aos períodos de apuração compreendidos entre janeiro
 
 Redação original, efeitos até 31.12.13.
 
-I - Os Anexos referentes aos períodos de apuração compreendidos entre janeiro/2013 e o que se encerra no mês anterior ao da entrada em vigor deste Protocolo, entregues no leiaute anterior, deverão ser reapresentados, no mesmo prazo da apresentação dos Anexos do período de apuração estabelecido na cláusula quarta, observando- se os procedimentos estabelecidos neste protocolo.
+I - Os Anexos referentes aos períodos de apuração compreendidos entre janeiro/2013 e o que se encerra no mês anterior ao da entrada em vigor deste Protocolo, entregues no leiaute anterior, deverão ser reapresentados, no mesmo prazo da apresentação dos Anexos do período de apuração estabelecido na cláusula quarta, observando-se os procedimentos estabelecidos neste protocolo.
 
 II - Ficam dispensados os recolhimentos dos valores apurados nos anexos de que trata o inciso anterior, cabendo aos Estados envolvidos promover as compensações necessárias decorrentes das diferenças entre os valores apurados nos anexos entregues no leiaute anterior e os anexos de que trata o inciso I;
 

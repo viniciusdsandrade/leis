@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA NEUS
 fonte: "https://sapl.campinas.sp.leg.br/norma/37390"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37390/37390_texto_integral.pdf"
 sha256_fonte: "5aa0038048e0fbf538d718e4245e9cee88e976dfd4bee38c78371b56be41b991"
-sha256_texto: "e6fb816efaddde0ddfa9d7d5cd6ad7ddb4b9e989a4aebad36c9619c77aaaac3d"
+sha256_texto: "319267cd3fa76e495efde309fa6f7ecd0d0463b3e72224578b3064adf7d7d3be"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedida Medalha 'Carlos Gomes' a Eduardo Adib Abumrad, pelos relevantes serviços prestados ao Município de Campinas.
 
-**Art. 2º** Ao homenageado será entregue medalha, conforme especiﬁcação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue medalha, conforme especificação do artigo 17, da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143384
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143384/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143384"
-sha256_texto: "b412ffe741ed71690579eea598eb5b8286a5c050c7933598ad360173524ffe0a"
+sha256_texto: "e65bcddc094219a0b0e9ad4fdd987972afcea5d08cf2a2e3cccf1ea1e986ec2f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 46, de 19 de março de 2025
@@ -96,7 +96,7 @@ VII - os rendimentos ou ganhos líquidos auferidos em aplicações de renda fixa
 
 **Art. 15.** Não poderá recolher os tributos pelo Simples Nacional a pessoa jurídica ou entidade equiparada: (Lei Complementar nº 123, de 2006, art. 17, caput)
 
-I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano- calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação
+I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano-calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação
 
 para o exterior, observado o disposto no art. 3º; (Lei Complementar nº 123, de 2006,
 

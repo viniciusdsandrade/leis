@@ -17,7 +17,7 @@ li GOVEI~NO DA PARAÍBA
 
 LEI N. 0 s .807 , de 18 de outubro de 1993
 
-Reconhece de Utilidade Pública a Fun- dação Saraiva Leão, e dá outras pro- vidências .
+Reconhece de Utilidade Pública a Fundação Saraiva Leão, e dá outras providências .
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

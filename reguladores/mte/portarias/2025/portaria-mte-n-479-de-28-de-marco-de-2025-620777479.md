@@ -140,7 +140,7 @@ LUIZ MARINHO
 
 ## ANEXO IV — DETALHAMENTO DAS AÇÕES
 
-| Progra-mática | Programa/ Ação/ Produto | Valor | Grupo de Despesa | Detalhamento de Valor |
+| Programática | Programa/ Ação/ Produto | Valor | Grupo de Despesa | Detalhamento de Valor |
 | --- | --- | --- | --- | --- |
 | 0301 | 11-TRABALHO | 10.478.706.157,70 |  | 10.478.706.157,70 |
 |  | Apoio Administrativo | 740.531.397,57 |  |  |

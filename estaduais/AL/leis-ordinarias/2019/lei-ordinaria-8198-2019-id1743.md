@@ -43,7 +43,7 @@ III - elevar a política estadual à categoria de ação de governo, garantindo 
 
 IV - estimular o debate público acerca das questões relacionadas ao tema.
 
-**Art. 4º** Ficam instituídos os dias de campanha para o incentivo a doação de medula óssea, que serão realizados mensalmente de janeiro a novembro nas últimas quintas e sextas- feiras de cada mês culminando na semana de mobilização estadual para doação de medula óssea, de 14 a 21 de dezembro.
+**Art. 4º** Ficam instituídos os dias de campanha para o incentivo a doação de medula óssea, que serão realizados mensalmente de janeiro a novembro nas últimas quintas e sextas-feiras de cada mês culminando na semana de mobilização estadual para doação de medula óssea, de 14 a 21 de dezembro.
 
 **§ 1º** Durante os dias serão desenvolvidos atividades de esclarecimentos, conscientização e incentivo à doação de medula óssea e a captação de doadores.
 

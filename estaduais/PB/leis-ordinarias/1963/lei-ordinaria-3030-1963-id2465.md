@@ -21,7 +21,7 @@ LEI N.° 3.030 , de 23 de de 19 63 Abril Autoriza o Govêrno do Es tado a elevar
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a ele- var para Cr$ 36. 000, 00 (trinta e seis mil cruzeiros) a subvenção concedida an - teriormente ao "Serviço de Assistência aos Inválidos e Menores Abandonados" , da cidade de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 36. 000, 00 (trinta e seis mil cruzeiros) a subvenção concedida an - teriormente ao "Serviço de Assistência aos Inválidos e Menores Abandonados" , da cidade de Cajazeiras.
 
 **Art. 2º** - As despesas decorrentes da presente Lei constarão do Orçamento do Estado, para o exercício de 1963.
 

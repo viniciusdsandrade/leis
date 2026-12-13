@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 83 Regula a effectividade dos serventuorios de justiça interinos. A Assembléa Legislativa do Estado decreta e eu sancciono a lei seguinte :
 
-Art. 1" - Fica com direilo no provimento effeelivo do cargo, inde- pendente de concurso, o serventario de justiça interino que preencher os \*eguintes requesitos:
+Art. 1" - Fica com direilo no provimento effeelivo do cargo, independente de concurso, o serventario de justiça interino que preencher os \*eguintes requesitos:
 
 d) ser maior de 18 anos; b› ter folha corrica;
 
 c) ser eleitor;
 
-d) ter comprovada idoncidade moral e capacidade intel- interino das funeções e attes- tados pelo Juiz da Comarca ou Termo em que servir.
+d) ter comprovada idoncidade moral e capacidade intel- interino das funeções e attestados pelo Juiz da Comarca ou Termo em que servir.
 
 **Art. 2.º** - Os serventuarios de Justiça beneficiados com a presente lei, ficarão sujeitos as exigencias, vantagens e penalidades prescriplas pelo
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4382"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4423/text"
 sha256_fonte: "020402e702facc025377272b093949438b836c5acc8c465e40d40ea174e167ed"
-sha256_texto: "c8f105573cbf0d8e0a038378de436dd7c4738fe5fb9c63a6c4aed37895dc96d0"
+sha256_texto: "1a49ac9ed5f8c0d10681c6b3ed5b12952036887d28fff6880629571dd40a6e32"
 capturado_em_fonte: "2026-10-27T22:04:24.539168-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ As pessoas maiores de 65 (sessenta e cinco) anos, residentes no Município do Ca
 
 Art. 2º.
 
-Para fazer Jus a este benefício, o interessa­do deverá:
+Para fazer Jus a este benefício, o interessado deverá:
 
 
 a)

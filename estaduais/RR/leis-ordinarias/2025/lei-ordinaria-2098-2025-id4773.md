@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Parágrafo único.** Para efeito desta Lei, considera-se a data da implantação do Conselho Seccional da Ordem dos Advogados do Brasil no estado de Roraima.
 
-**Art. 2º** O estado de Roraima e a Sociedade Civil, em especial a Ordem dos Advogados do Brasil – Secção de Roraima poderão ﬁrmar parcerias para realização de eventos com o objetivo de valorizar a Advocacia Roraimense.
+**Art. 2º** O estado de Roraima e a Sociedade Civil, em especial a Ordem dos Advogados do Brasil – Secção de Roraima poderão firmar parcerias para realização de eventos com o objetivo de valorizar a Advocacia Roraimense.
 
 **Art. 3º** Esta Lei entra em vigor na data da sua publicação.
 

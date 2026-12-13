@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 Auror Dep. Léo Meraes D. O. n° 126 de13 107/18 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 4.332, DE 12 DE JULHO DE 2018. Dispõe sobre penalidades às pessoas que cometerem maus tratos a animais domésti- cos na forma que específica.
+LEI N° 4.332, DE 12 DE JULHO DE 2018. Dispõe sobre penalidades às pessoas que cometerem maus tratos a animais domésticos na forma que específica.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica proibida de obter a guarda do animal agredido, bem como de outros a- nimais, toda pessoa que comprovadamente cometer maus tratos contra animais domésti- cos que estejam sob sua guarda ou de outrem.
+**Art. 1°.** Fica proibida de obter a guarda do animal agredido, bem como de outros animais, toda pessoa que comprovadamente cometer maus tratos contra animais domésticos que estejam sob sua guarda ou de outrem.
 
-**Art. 2°.** Ficará o agressor dos maus tratos responsável por custear as despesas vete- rinárias, medicamentos e tratamentos que forem necessários para a reabilitação do ani- mal.
+**Art. 2°.** Ficará o agressor dos maus tratos responsável por custear as despesas veterinárias, medicamentos e tratamentos que forem necessários para a reabilitação do animal.
 
 **Art. 3º.** O agressor poderá ter a guarda de um animal doméstico após o decurso de 5 (cinco) anos contados da agressão cometida, reiniciando-se a contagem do prazo se outra constatação de maus tratos foi apurada.
 

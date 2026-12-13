@@ -21,9 +21,9 @@ Reconhe ce de Utilidad e Pública a Associa - çao dos Amigos do Bairro Dr. Bern
 
 O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhe cida de Utilidad e Pública a Asso- ciação dos Amigos do Bairro Dr. Bernard ino Lemos, com sede e forum na cidade de Monteir o-Pb.
+**Art. 19** - Fica reconhe cida de Utilidad e Pública a Associação dos Amigos do Bairro Dr. Bernard ino Lemos, com sede e forum na cidade de Monteir o-Pb.
 
-**Art. 29** - Esta Lei entrará em vigor a partir de sua pu- blicação , revogand o-se as disposiç ões em contrár io.
+**Art. 29** - Esta Lei entrará em vigor a partir de sua publicação , revogand o-se as disposiç ões em contrár io.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17de janeiro de 1990; 1029 da Proclam ação da Repúbli ca.
 

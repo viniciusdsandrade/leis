@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 10 de de 1985 DEZEMBRO
 
-LEI N.° 4.792 Considera de Utilidade Pública a Associação dos Administradores Es colares do Estado da Paraíba "AAEP", nesta Capital e dá outras providên- cias.
+LEI N.° 4.792 Considera de Utilidade Pública a Associação dos Administradores Es colares do Estado da Paraíba "AAEP", nesta Capital e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

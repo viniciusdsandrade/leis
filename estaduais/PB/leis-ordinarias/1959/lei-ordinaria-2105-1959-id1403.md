@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.105 de 8 de Maio de 1959 Autoriza o novero do Dotado a cmceder penero.
 
-O Governador do Estado da Paraíba: Paço saber que o Poder Legi lativo decreta e eu san- ciono a socirte Dei:
+O Governador do Estado da Paraíba: Paço saber que o Poder Legi lativo decreta e eu sanciono a socirte Dei:
 
-**Art. 19** - Pic: o Govêrno do Tetudo autorizado a con- ceder a De Gaverina de Alcântara Bandeira, vidra do es-Zubelião Publico, José Bandeira de Albaquerque, uns penato mensal de ... 04 1.500,0C (hum mil e quinhentos cruzeiros).
+**Art. 19** - Pic: o Govêrno do Tetudo autorizado a conceder a De Gaverina de Alcântara Bandeira, vidra do es-Zubelião Publico, José Bandeira de Albaquerque, uns penato mensal de ... 04 1.500,0C (hum mil e quinhentos cruzeiros).
 
 **Art. 28** - Pica, iguulmente, o Poder Ixecativo, autori redo a abrir o crédito especial necesadrio anatendirento da - presente Vei, ro corrente exercício, constando dos organentos - futuros, a verba correspondente.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149950
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149950/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149950"
-sha256_texto: "e299f7f8b82f1cc7a02dce04dd44d0571563bac141901ed1a33e35b3399ae7a7"
+sha256_texto: "6e3dacd2172835c3e32c5e5cfb17ba121d80cb7eca42f75bac73e9437d8158e6"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98078, de 11 de março de 2026
@@ -41,7 +41,7 @@ função air fryer aquecido por resistência elétrica de 1950 W, medindo 49,5 c
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 
@@ -53,7 +53,7 @@ Identificação da mercadoria:
 
 9. As Notas Explicativas do Sistema Harmonizado (Nesh) trazem as seguintes orientações acerca da posição:
 
-E - OUTROS APARELHOS ELETROTÉRMICOS DE USO DOMÉSTICO Este grupo compreende os aparelhos que se utilizam normalmente em trabalhos caseiros. Alguns deles (aquecedores de água, aparelhos para aquecimento de ambientes, secadores de cabelo e ferros de passar, por exemplo) já foram citados acima com os aparelhos industriais correspondentes. Entre os outros, podem citar- se: [...] 2) Os outros fornos e fogões de cozinha, fogareiros (incluindo as chapas de cocção), grelhas e assadeiras (aparelhos de resistência, de convecção, de raios infravermelhos ou de indução de alta frequência e aparelhos mistos gás- eletricidade, por exemplo). [...] (grifos acrescidos)
+E - OUTROS APARELHOS ELETROTÉRMICOS DE USO DOMÉSTICO Este grupo compreende os aparelhos que se utilizam normalmente em trabalhos caseiros. Alguns deles (aquecedores de água, aparelhos para aquecimento de ambientes, secadores de cabelo e ferros de passar, por exemplo) já foram citados acima com os aparelhos industriais correspondentes. Entre os outros, podem citar-se: [...] 2) Os outros fornos e fogões de cozinha, fogareiros (incluindo as chapas de cocção), grelhas e assadeiras (aparelhos de resistência, de convecção, de raios infravermelhos ou de indução de alta frequência e aparelhos mistos gás- eletricidade, por exemplo). [...] (grifos acrescidos)
 
 10. Assim, a mercadoria em comento, fogão de cozinha por indução com forno elétrico, classifica-se na posição 85.16, que se divide em subposições de 1º nível da seguinte forma:
 
@@ -65,7 +65,7 @@ supracitado, é necessária a devida correlação das características determina
 
 CONCLUSÃO
 
-14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 85.16) e RGI 6 (texto da subposição de primeiro nível 8516.60.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA- SE no código NCM 8516.60.00 – Ex Tipi 01.
+14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 85.16) e RGI 6 (texto da subposição de primeiro nível 8516.60.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA-SE no código NCM 8516.60.00 – Ex Tipi 01.
 
 ORDEM DE INTIMAÇÃO
 

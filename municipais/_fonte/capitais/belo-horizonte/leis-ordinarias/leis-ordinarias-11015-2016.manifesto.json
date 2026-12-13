@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11015",
+  "data": "2016-12-30",
+  "data_publicacao": "2016-12-31",
+  "titulo": "Lei nº 11.015, de 30 de dezembro de 2016",
+  "slug": "leis-ordinarias-11015-2016",
+  "arquivo_sil": "lei11015.doc",
+  "ementa_sil": "Dispõe sobre a revisão do Plano Plurianual de Ação Governamental - PPAG 2014-2017, para o exercício de 2017.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11015/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76594efc2901595fccf519007f",
+  "sil_id_doc_da_norma": "2c907f76594efc2901595fccf519007f",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2016/leis-ordinarias-11015-2016.md",
+  "sha256": "c5e9454e5785ccb8ebf962cd6687eaef3ef73d313e906de66e1a0d77eeeed8e6",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11015-2016.doc",
+  "sha256_fonte": "708b9221d2215690e99fba6cc2d8f56a76622ec2f70d1f2835f3fe9379a7aee5",
+  "sha256_corpo": "d74ed64adbcbc1a6d7a15218fb6ff3a120e4af2725402319d422caab64f1bf7f",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:43:08.924976",
+  "anexos": [
+    {
+      "nome": "Anexo PPAG - Revisão 2017.pdf",
+      "sil_id_doc_da_norma": "2c907f7659d23032015a3e4acf380187",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7659d23032015a3e4acf380187",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-ppag-revisao-2017.pdf",
+      "sha256_fonte": "37903adda2d8f0c757627560d6eeef17339520133e723717814f00fcaaca3ef0",
+      "bytes": 11945048
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

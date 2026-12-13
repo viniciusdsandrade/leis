@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49386"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49386/49386_texto_integral.pdf"
 sha256_fonte: "e22fd54cd9425591a19e29c92a13cf235bb77a96b70686a5e6c767afb4749120"
-sha256_texto: "02f362899a1e5a80d284f430a396fc7cc0f12ce2a3aa50876b68a24e49f29963"
+sha256_texto: "b45ed76a66a7d41078cf210a622243667033521d026bb1c7fec11c233ce722d6"
 baixado_em: "2026-10-21"
 ---
 
@@ -197,7 +197,7 @@ XVII - a prevenção e o controle efetivos da poluição atmosférica, considera
 
 **Art. 5º** São objetivos da Política Municipal de Enfrentamento dos Impactos da Mudança do Clima e da Poluição Atmosférica de Campinas:
 
-I - assegurar a contribuição do Município de Campinas para o cumprimento dos propósitos da Convenção- Quadro das Nações Unidas sobre Mudança do Clima por meio de uma estratégia de redução das emissões antrópicas de gases de efeito estufa no nível municipal e de ações efetivas para a necessária proteção do sistema climático, colaborando para o alcance das metas da Contribuição Nacionalmente Determinada, condizentes com o impedimento de uma interferência antrópica perigosa no sistema climático, prevenindo, minimizando, mitigando, compensando e reparando os impactos e danos gerados, em prazo sufi ciente para permitir aos ecossistemas uma adaptação natural à mudança do clima;
+I - assegurar a contribuição do Município de Campinas para o cumprimento dos propósitos da Convenção- Quadro das Nações Unidas sobre Mudança do Clima por meio de uma estratégia de redução das emissões antrópicas de gases de efeito estufa no nível municipal e de ações efetivas para a necessária proteção do sistema climático, colaborando para o alcance das metas da Contribuição Nacionalmente Determinada, condizentes com o impedimento de uma interferência antrópica perigosa no sistema climático, prevenindo, minimizando, mitigando, compensando e reparando os impactos e danos gerados, em prazo suficiente para permitir aos ecossistemas uma adaptação natural à mudança do clima;
 
 II - propiciar a compatibilização do desenvolvimento socioeconômico com a proteção do sistema climático e da qualidade do ar, com vistas ao desenvolvimento sustentável;
 

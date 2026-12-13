@@ -37,7 +37,7 @@ NO D. OFICIAL PUBLICAD PATA DERi 1 1967 Em 15.
 
 - 2 - computando para ésse efeito, exclusivamente, adicionais por tempo de serviço e salário família.
 
-**Art. 59** - E o Poder Executivo autorizado a abrir na Secreta- ria das Finanças, o crédito especial de NCr$ 300. 000, 00 (trezentos mil cruzei ros novos) para atender, no exercício de 1967, às despesas resultantes d a execução desta Lei.
+**Art. 59** - E o Poder Executivo autorizado a abrir na Secretaria das Finanças, o crédito especial de NCr$ 300. 000, 00 (trezentos mil cruzei ros novos) para atender, no exercício de 1967, às despesas resultantes d a execução desta Lei.
 
 **Art. 69** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de julho de 1967; ano 79° da Proclamação da República.
 

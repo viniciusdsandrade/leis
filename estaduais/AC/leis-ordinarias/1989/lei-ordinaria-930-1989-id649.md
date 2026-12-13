@@ -6,6 +6,7 @@ numero: "930"
 data: 1989-12-19
 ementa: "“CRIA A FUNDAÇÃO HOSPITAL ESTADUAL DO ACRE - FUNDHACRE E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/649"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1989/649/649_texto_integral.doc"
@@ -122,8 +123,6 @@ diretoria
 | . Pessoal.................................................................. . encargos................................................................ | 176.944,00 61.930,00 |
 | . material escritório limpeza enfermagem . medicamentos . serviços públicos . manutenção . gasoterapia . financeiras | 355.791,00 |
 | . honorários médico.................................................. TOTAL GERAL - NCZ$ 711.582,00 x 4 = ............ | 116.917,00 2.846.382,00 |
-
-SEITE \\\*Arabisch 5
 
 SECRETARIA
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 733 , de 12 de maio de 19 93
 
-Reconh ece de Utilida de Públic a o Sin- dicato dos Advoga dos do Estado da Pa- raíba e dá outras provid ências .
+Reconh ece de Utilida de Públic a o Sindicato dos Advoga dos do Estado da Paraíba e dá outras provid ências .
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

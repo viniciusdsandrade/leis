@@ -441,13 +441,13 @@ Equipos Fotossensíveis para bomba de infusão Lifemed - Uso Parenteral
 
 MANDALA BRASIL IMPORTAÇÃO E DISTRIBUIÇÃO DE PRODUTO MÉDICO HOSPITALAR LTDA / 09.117.476/0001-81
 
-L.u.m.i.s.
+L.u.m.i.s.™
 
 25351.468471/2017-19 / 80686360197
 
 80149 - MATERIAL - Alteração de fabricante em registro de material implantável em ortopedia - Inclusão/Substituição/Exclusão de fabricante ou unidade fabril, ou alteração dos endereços. / 3189300197
 
-U.L.I.S
+U.L.I.S™
 
 25351.445833/2017-05 / 80686360171
 
@@ -457,7 +457,7 @@ U.L.I.S
 
 Medical Log Comercio de Produtos Medicos Ltda - EPP / 20.541.898/0001-12
 
-SONDA PARA ALIMENTAÇÃO ENTERAL DE BAIXO PERFIL COM BALÃO - AQUARIUS
+SONDA PARA ALIMENTAÇÃO ENTERAL DE BAIXO PERFIL COM BALÃO - AQUARIUS™
 
 25351.038722/2020-30 / 81325540001
 
@@ -689,7 +689,7 @@ Vital Signs® Circuito Respiratório com Tubo, Bolsa e Filtro
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0596176209
 
-Absorvente de Dióxido de Carbono Medisorb 
+Absorvente de Dióxido de Carbono Medisorb ™
 
 25351.129169/2018-29 / 80102512035
 

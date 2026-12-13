@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.538, de 27 de setembro de 1956 Reconhece de utilida de pública a Sociedade AI tística Educadora de Con- ceição.
+LEI N. 1.538, de 27 de setembro de 1956 Reconhece de utilida de pública a Sociedade AI tística Educadora de Conceição.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

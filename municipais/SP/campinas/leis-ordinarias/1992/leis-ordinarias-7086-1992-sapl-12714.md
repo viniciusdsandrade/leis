@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12714"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12714/12714_texto_integral.pdf"
 sha256_fonte: "e37a1df4cfcdc5de8a201b810da60302590e95107197eeee0b35e34c82d24df3"
-sha256_texto: "877c256989e5a4c775fa049a632d4c46c11f7f262bada3c8d6fe7d01a23ef69d"
+sha256_texto: "31d0e3ba11d45dd2c626f086aa090c0446d9f5dfbf27b86ef13082e5414617cd"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,19 +29,19 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 DA CONSTITUIÇÃO, DOS OBJETOS E COMPETENCIAS DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER.
 
-**Artigo 1º** ­ Fica criado, no âmbito do município de Campinas, o CONSELHO MUNICIPAL DOS DIREITOS DA MULHER.
+**Artigo 1º** - Fica criado, no âmbito do município de Campinas, o CONSELHO MUNICIPAL DOS DIREITOS DA MULHER.
 
-**Artigo 2º** ­ o Conselho tem como objetivos: deliberar, normalizar, fiscalizar e executar políticas relativas aos diretos da mulher.
+**Artigo 2º** - o Conselho tem como objetivos: deliberar, normalizar, fiscalizar e executar políticas relativas aos diretos da mulher.
 
-**Artigo 3º** ­ O Conselho Municipal dos Direitos da Mulher será um centro permanentemente de debates entre os vários setores da sociedade.
+**Artigo 3º** - O Conselho Municipal dos Direitos da Mulher será um centro permanentemente de debates entre os vários setores da sociedade.
 
-**Artigo 4º** ­ A autonomia do Conselho se exercerá nos limites da legislação em vigor e do compromisso com a democratização das relações sociais.
+**Artigo 4º** - A autonomia do Conselho se exercerá nos limites da legislação em vigor e do compromisso com a democratização das relações sociais.
 
-**Artigo 5º** ­ São atribuições e competência do Conselho Municipal dos Direitos da Mulher:
+**Artigo 5º** - São atribuições e competência do Conselho Municipal dos Direitos da Mulher:
 
 I – Fiscalizar cumprimento de leis federais, estaduais e municipais, que atendem aos interesses das mulheres;
 
-II – Formular diretrizes em promover atividades que objetivam a defesa dos direitos da mulher, a eliminação das discriminações e a sua plena integração na via sócio­economia, política e cultural;
+II – Formular diretrizes em promover atividades que objetivam a defesa dos direitos da mulher, a eliminação das discriminações e a sua plena integração na via sócio-economia, política e cultural;
 
 III – Desenvolver programas que visem a participação da mulher em todos os campos de atividades;
 
@@ -61,75 +61,75 @@ X – Definir critérios para a realização de concurso público para a contrat
 
 #### CAPÍTULO II DA COMPOSIÇÃO DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER.
 
-**Artigo 6º** ­ O conselho Municipal dos Direitos da Mulher será constituído de:
+**Artigo 6º** - O conselho Municipal dos Direitos da Mulher será constituído de:
 
-I – Uma representante do S.O.S. Ação Mulher; II ­ Uma representante da União de Mulheres de Campinas; III ­ Uma representante do CEVIM; IV ­ Uma representante da Comissão Mulheres Negras; V ­ Uma representante da O.A.B.; VI ­ Uma representante da Delegacia de defesa da Mulher; VII ­ Uma representante da Central Única dos Trabalhadores; VIII ­ Uma representante das Mulheres da Periferia; IX ­ Uma representante do Centro de Defesa dos Direitos Humanos; X ­ Uma representante da Pastoral da Mulher Marginalizada; XI ­ Uma representante da PUCC; XII ­ Uma representante da UNICAMP; XIII ­ Uma representante da Central de Movimentos Populares de Campinas e região; XIV ­ Uma representante das Soroptimista; XV ­ Uma representante da Câmara Municipal de Campinas; XVI ­ Uma representante da Secretaria Municipal da Promoção Social; XVII ­ Uma representante da Secretaria Municipal dos Negócios Jurídicos.
+I – Uma representante do S.O.S. Ação Mulher; II - Uma representante da União de Mulheres de Campinas; III - Uma representante do CEVIM; IV - Uma representante da Comissão Mulheres Negras; V - Uma representante da O.A.B.; VI - Uma representante da Delegacia de defesa da Mulher; VII - Uma representante da Central Única dos Trabalhadores; VIII - Uma representante das Mulheres da Periferia; IX - Uma representante do Centro de Defesa dos Direitos Humanos; X - Uma representante da Pastoral da Mulher Marginalizada; XI - Uma representante da PUCC; XII - Uma representante da UNICAMP; XIII - Uma representante da Central de Movimentos Populares de Campinas e região; XIV - Uma representante das Soroptimista; XV - Uma representante da Câmara Municipal de Campinas; XVI - Uma representante da Secretaria Municipal da Promoção Social; XVII - Uma representante da Secretaria Municipal dos Negócios Jurídicos.
 
 Parágrafo Único – Fica facultada a integração de novas entidades ao CMDM, mediante indicação de uma de suas conselheiras e aprovação de 2/3 do total de seus membros.
 
 #### CAPÍTULO III DA ELEIÇÃO DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER.
 
-**Artigo 7º** ­ As conselheiras serão indicadas por suas entidades representativas;
+**Artigo 7º** - As conselheiras serão indicadas por suas entidades representativas;
 
 Parágrafo Único – A designação de membros do Conselho deverá considerar e comprovar sua atuação na área dos Direitos da Mulher.
 
-**Artigo 8º** ­ A Presidente, vice­presidente e Secretária Geral do Conselho serão escolhidas entre seus pares, em eleição direta e voto secreto.
+**Artigo 8º** - A Presidente, vice-presidente e Secretária Geral do Conselho serão escolhidas entre seus pares, em eleição direta e voto secreto.
 
-**Artigo 9º** ­ A função da conselheira do Conselho Municipal dos Direitos da Mulher não será remunerada. Artigo 10 ­ O mandato de conselheira será de 2 (dois) anos.
+**Artigo 9º** - A função da conselheira do Conselho Municipal dos Direitos da Mulher não será remunerada. Artigo 10 - O mandato de conselheira será de 2 (dois) anos.
 
 Parágrafo Único – Cada conselheira somente poderá ocupar o mandato por duas gerações ininterruptas.
 
 #### CAPÍTULO IV DAS REUNIÕES ORDINÁRIAS E EXTRAORDINÁRIAS.
 
-**Artigo 11** ­ As reuniões ordinárias do Conselho terão periodicidade bimestral, com calendário anual de reuniões já marcadas antecipadamente, no ato da pose.
+**Artigo 11** - As reuniões ordinárias do Conselho terão periodicidade bimestral, com calendário anual de reuniões já marcadas antecipadamente, no ato da pose.
 
-**Artigo 12** ­ As reuniões serão presididas pela presidente eleita pelo conselho.
+**Artigo 12** - As reuniões serão presididas pela presidente eleita pelo conselho.
 
-Parágrafo Único – Na ausência da Presidente, esta será substituída pela Vice­ Presidente e pela Secretária Geral, sucessivamente.
+Parágrafo Único – Na ausência da Presidente, esta será substituída pela Vice-Presidente e pela Secretária Geral, sucessivamente.
 
-**Artigo 13** ­ As conselheiras terão sempre direito a voz e voto.
+**Artigo 13** - As conselheiras terão sempre direito a voz e voto.
 
-**Artigo 14** ­ As conselheiras suplentes poderão participar das reuniões em direito a voz.
+**Artigo 14** - As conselheiras suplentes poderão participar das reuniões em direito a voz.
 
-**Artigo 15** ­ A conselheira suplente somente terá direito a voto quando estiver substituída conselheira efetiva.
+**Artigo 15** - A conselheira suplente somente terá direito a voto quando estiver substituída conselheira efetiva.
 
-**Artigo 16** ­ O conselho Municipal dos Direitos da Mulher poderá se reunir a qualquer época em caráter extraordinário, mediante convocação por escrito:
+**Artigo 16** - O conselho Municipal dos Direitos da Mulher poderá se reunir a qualquer época em caráter extraordinário, mediante convocação por escrito:
 
 I – pela presidente do Conselho;
 
 II – por 1/3 das conselheiras efetivas e requerimento dirigido a presidente, especificando os motivos da convocação.
 
-**§ 1º** ­ A convocação por escrito, de que trata este artigo, deverá chegar individualmente a cada uma das conselheiras efetivas ou suplentes, no mínimo 48 (quarenta e oito) horas antes da reunião, que comprovará o seu recebimento.
+**§ 1º** - A convocação por escrito, de que trata este artigo, deverá chegar individualmente a cada uma das conselheiras efetivas ou suplentes, no mínimo 48 (quarenta e oito) horas antes da reunião, que comprovará o seu recebimento.
 
-**§ 2º** ­ A reunião extraordinária do Conselho se fará sempre segundo a pauta para a qual foi convocada e que deverá constar da carta convocatória.
+**§ 2º** - A reunião extraordinária do Conselho se fará sempre segundo a pauta para a qual foi convocada e que deverá constar da carta convocatória.
 
-**Artigo 17** ­ A conselheira efetiva que faltar a duas reuniões seguidas, sem justificativa por escrito, deverá ser substituída por uma suplente mediante exoneração e convocação por escrito pela presidente.
+**Artigo 17** - A conselheira efetiva que faltar a duas reuniões seguidas, sem justificativa por escrito, deverá ser substituída por uma suplente mediante exoneração e convocação por escrito pela presidente.
 
 Parágrafo Único – No caso de reincidência, a entidade será eliminada do CMDM por aprovação de 2/3 de seus membros.
 
-**Artigo 18** ­ O Conselho deverá ter sempre a pauta de cada reunião discutida e aprovada no início da mesma, e suas deliberações deverão constar de ata lavrada em livro próprio.
+**Artigo 18** - O Conselho deverá ter sempre a pauta de cada reunião discutida e aprovada no início da mesma, e suas deliberações deverão constar de ata lavrada em livro próprio.
 
 Parágrafo Único – As atas de reuniões deverão estar sempre à disposição das conselheiras.
 
-**Artigo 19** ­ Qualquer membro do Conselho poderá elaborar propostas ou fornecer sugestões, devidamente arrazoadas, a serem objeto de apreciação e aprovação por maioria simples de seus pares.
+**Artigo 19** - Qualquer membro do Conselho poderá elaborar propostas ou fornecer sugestões, devidamente arrazoadas, a serem objeto de apreciação e aprovação por maioria simples de seus pares.
 
-**Artigo 20** ­ As reuniões serão realizadas em primeira convocação, com presença de maioria absoluta dos membros do Conselho ou segunda convocação, 30 (trinta) minutos após, com qualquer quorum.
+**Artigo 20** - As reuniões serão realizadas em primeira convocação, com presença de maioria absoluta dos membros do Conselho ou segunda convocação, 30 (trinta) minutos após, com qualquer quorum.
 
-**Artigo 21** ­ As deliberações do Conselho deverão ir a voto, desde que estejam presentes a maioria absoluta dos conselheiros.
+**Artigo 21** - As deliberações do Conselho deverão ir a voto, desde que estejam presentes a maioria absoluta dos conselheiros.
 
-**§ 1º** ­ Na ausência de conselheiros efetivos, assumirá com direto a voto, igual número de suplentes.
+**§ 1º** - Na ausência de conselheiros efetivos, assumirá com direto a voto, igual número de suplentes.
 
-**§ 2º** ­ Não serão permitida votos por procuração.
+**§ 2º** - Não serão permitida votos por procuração.
 
-**§ 3º** ­ Não será permitida a acumulação de votos, tendo cada conselheiro, direito a voto individual.
+**§ 3º** - Não será permitida a acumulação de votos, tendo cada conselheiro, direito a voto individual.
 
-**§ 4º** ­ Em caso de empate, cabe ao presidente do Conselho exercer o voto de desempate.
+**§ 4º** - Em caso de empate, cabe ao presidente do Conselho exercer o voto de desempate.
 
 #### CAPÍTULO V DAS DISPOSIÇÕES GERAIS
 
-**Artigo 22** ­ Cabe ao Conselho Municipal dos Direitos da Mulher a elaboração de seu regimento interno.
+**Artigo 22** - Cabe ao Conselho Municipal dos Direitos da Mulher a elaboração de seu regimento interno.
 
-**Artigo 23** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 23** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 22 de Julho de 1992
 
@@ -141,11 +141,11 @@ REGIMENTO INTERNO
 
 #### CAPÍTULO I – DA INSTITUIÇÃO E SUAS FINALIDADES
 
-**Artigo 1º** ­ O Conselho Municipal dos Direitos da Mulher de Campinas anteriormente denominado Conselho Municipal da Condição Feminina foi criado pela Lei Municipal 7086, 22/07/1992, sendo vinculado à Secretaria Municipal de Assistência Social.
+**Artigo 1º** - O Conselho Municipal dos Direitos da Mulher de Campinas anteriormente denominado Conselho Municipal da Condição Feminina foi criado pela Lei Municipal 7086, 22/07/1992, sendo vinculado à Secretaria Municipal de Assistência Social.
 
-**Artigo 2º** ­ O Conselho Municipal dos Direitos da Mulher tem como objetivos propor, deliberar, normalizar e fiscalizar políticas relativas aos direitos da Mulher.
+**Artigo 2º** - O Conselho Municipal dos Direitos da Mulher tem como objetivos propor, deliberar, normalizar e fiscalizar políticas relativas aos direitos da Mulher.
 
-**Artigo 3º** ­ São atribuições e competências do Conselho Municipal dos Direitos da Mulher:
+**Artigo 3º** - São atribuições e competências do Conselho Municipal dos Direitos da Mulher:
 
 I – fiscalizar o cumprimento das leis federais, estaduais e municipais, que atendam aos interesses das mulheres.
 
@@ -167,11 +167,11 @@ IX – deliberar, estabelecer diretrizes de funcionamento e critérios gerais re
 
 #### CAPÍTULO II – DA ESTRUTURA ORGANIZACIONAL
 
-**Artigo 4º** ­ O Conselho Municipal dos Direitos da Mulher de Campinas é órgão colegiado constituído por representantes de OG’S e ONG’S, indicadas pelas respectivas organizações, representadas por um membro titular e um suplente.
+**Artigo 4º** - O Conselho Municipal dos Direitos da Mulher de Campinas é órgão colegiado constituído por representantes de OG’S e ONG’S, indicadas pelas respectivas organizações, representadas por um membro titular e um suplente.
 
 Parágrafo Único – As representantes das OG’S e ONG’S indicados para fazerem parte do Conselho Municipal dos Direitos da Mulher devem ser mulheres com atuação comprovada na área dos direitos da Mulher.
 
-**Artigo 5º** ­ O Conselho Municipal dos Direitos da Mulher será constituído de:
+**Artigo 5º** - O Conselho Municipal dos Direitos da Mulher será constituído de:
 
 I – uma representante titular e uma suplente do S.O.S. Ação Mulher e Família;
 
@@ -213,27 +213,27 @@ XIX – uma representante titular e uma suplente da Secretaria Municipal de Saú
 
 XX – uma representante titular e uma suplente da Secretaria Municipal de Educação de Campinas;
 
-XXI – uma representante titular e uma suplente de Secretaria Municipal de Cultural de Campinas; XXII ­ uma representante titular e uma suplente de Lions Clube de Campinas; XXIII ­ uma representante titular e uma suplente do Rotary Clube de Campinas; XXIV ­ uma representante titular e uma suplente do Sindicato de Costureira de Campinas; XXV ­ uma representante titular e uma suplente do Sindicato de Empregadas Doméstica de Campinas; XXVI ­ uma representante titular e uma suplente do Conselho Comunitário de Campinas; XXVII ­ uma representante titular e uma suplente do Centro de Educação e Assistência Popular – CEAP; XXVIII ­ uma representante titular e uma suplente da Secretaria Municipal da Cidadania de Campinas; XXIX ­ uma representante titular e uma suplente do Clube da Lady de Campinas; XXX ­ uma representante titular e uma suplente da Policia Militar Feminina de Campinas; XXXI ­ uma representante titular e uma suplente da Guarda Municipal de Campinas; XXXII ­ uma representante titular e uma suplente do Espaço Mulher Internacional de Campinas; XXXIII ­ uma representante titular e uma suplente do Sindicato dos Empregados em Estabelecimentos de Serviços de Saúde de Campinas;
+XXI – uma representante titular e uma suplente de Secretaria Municipal de Cultural de Campinas; XXII - uma representante titular e uma suplente de Lions Clube de Campinas; XXIII - uma representante titular e uma suplente do Rotary Clube de Campinas; XXIV - uma representante titular e uma suplente do Sindicato de Costureira de Campinas; XXV - uma representante titular e uma suplente do Sindicato de Empregadas Doméstica de Campinas; XXVI - uma representante titular e uma suplente do Conselho Comunitário de Campinas; XXVII - uma representante titular e uma suplente do Centro de Educação e Assistência Popular – CEAP; XXVIII - uma representante titular e uma suplente da Secretaria Municipal da Cidadania de Campinas; XXIX - uma representante titular e uma suplente do Clube da Lady de Campinas; XXX - uma representante titular e uma suplente da Policia Militar Feminina de Campinas; XXXI - uma representante titular e uma suplente da Guarda Municipal de Campinas; XXXII - uma representante titular e uma suplente do Espaço Mulher Internacional de Campinas; XXXIII - uma representante titular e uma suplente do Sindicato dos Empregados em Estabelecimentos de Serviços de Saúde de Campinas;
 
 Parágrafo Primeiro – Fica assegurado as ex –presidentas assento permanente no conselho, com direito à voz e voto;
 
 Parágrafo Segundo – Fica facultada a integração de novas entidades ao C.M.D.M., mediante indicação de qualquer Conselheira e desde que aprovada por 2/3 (dois terços) de seus membros.
 
-**Artigo 6º** – O Conselho Municipal dos Direitos da Mulher é dirigido por uma comissão diretora, que será composta por: uma presidenta, uma vice­presidenta, uma secretária e uma tesoureira, escolhidas por seus pares, em eleição e referendadas pelo Sr. (a) Prefeito (a) Municipal.
+**Artigo 6º** – O Conselho Municipal dos Direitos da Mulher é dirigido por uma comissão diretora, que será composta por: uma presidenta, uma vice-presidenta, uma secretária e uma tesoureira, escolhidas por seus pares, em eleição e referendadas pelo Sr. (a) Prefeito (a) Municipal.
 
 **Parágrafo único** – As Conselheiras e a Comissão diretora serão empossadas pelo Sr. (a) Prefeito (a) Municipal para um mandato de 2 (dois) anos a partir da data da posse.
 
-**Artigo 7º** ­ A sede do Conselho Municipal dos Direitos da Mulher deverá funcionar em local designado pela Secretaria Municipal de assistência Social, a qual terá a incumbência e responsabilidade de prover a manutenção do mesmo, inclusive com recursos humanos e materiais necessários à sua infra­estrutura.
+**Artigo 7º** - A sede do Conselho Municipal dos Direitos da Mulher deverá funcionar em local designado pela Secretaria Municipal de assistência Social, a qual terá a incumbência e responsabilidade de prover a manutenção do mesmo, inclusive com recursos humanos e materiais necessários à sua infra-estrutura.
 
 **Parágrafo único** – Cada Conselheira somente poderá ocupar o mandato por, no Maximo, duas gestões ininterruptas.
 
 #### CAPÍTULO III DO FUNCIONAMENTO DO CONSELHO MUNICIPAL DOS DIREITOS DA MULHER
 
-**Artigo 8º** ­ O Conselho Municipal dos Direitos da Mulher reunir­se­á ordinária ou extraordinariamente, por convocação da Presidente ou em decorrência de requerimento subscrito por mínimo, 1/3 das Conselheiras.
+**Artigo 8º** - O Conselho Municipal dos Direitos da Mulher reunir-se-á ordinária ou extraordinariamente, por convocação da Presidente ou em decorrência de requerimento subscrito por mínimo, 1/3 das Conselheiras.
 
 I – as reuniões ordinárias serão convocadas mediante carta, enviada com a antecedência de, no mínimo, 10 (dez) dias, na qual deverá constar a pauta de assuntos a serem abordados. As reuniões extraordinárias deverão ter convocação com no mínimo 24 (vinte e quatro) horas de antecedência, por telefonema ou por telegrama.
 
-II– as reuniões serão realizadas com a periodicidade de, no mínimo, uma a cada mês, preferencialmente a última quarta­feira do mês , no horário das 09:00 hs às 11:30 hs.
+II– as reuniões serão realizadas com a periodicidade de, no mínimo, uma a cada mês, preferencialmente a última quarta-feira do mês , no horário das 09:00 hs às 11:30 hs.
 
 III – as reuniões serão realizadas em primeira convocação, com a presença da maioria absoluta dos membros do Conselho. Em segunda convocação, após 30 minutos, com qualquer quorum.
 
@@ -255,9 +255,9 @@ XIX – a critério da Presidente ou, por deliberação do Conselho Municipal do
 
 pessoas interessadas no movimento em prol dos direitos da mulher, que possam contribuir para o estabelecimento das matérias em discussão.
 
-**Artigo 9º** ­ As eleições deverão ocorrer a cada biênio, na segunda quinzena de fevereiro, na última reunião do mês e as Conselheiras eleitas deverão ser empossadas na última semana do mês de Março pelo (a) Sr.(a) Prefeito(a) Municipal.
+**Artigo 9º** - As eleições deverão ocorrer a cada biênio, na segunda quinzena de fevereiro, na última reunião do mês e as Conselheiras eleitas deverão ser empossadas na última semana do mês de Março pelo (a) Sr.(a) Prefeito(a) Municipal.
 
-**Artigo 10** ­ Cabe ao conselho Municipal dos Direitos da Mulher, enquanto órgão colegiado, dar cumprimento às suas propostas, finalidades e atribuições, acima enumeradas e, especialmente, deliberar sobre:
+**Artigo 10** - Cabe ao conselho Municipal dos Direitos da Mulher, enquanto órgão colegiado, dar cumprimento às suas propostas, finalidades e atribuições, acima enumeradas e, especialmente, deliberar sobre:
 
 I – matérias que sejam encaminhadas e digam respeito à condição da mulher;
 
@@ -277,7 +277,7 @@ VIII – apreciação sobre a oportunidade de substituição das conselheiras;
 
 #### CAPÍTULO IV DAS COMPETÊNCIAS DA PRESIDENTA
 
-**Artigo 11** ­ À Presidenta do conselho Municipal dos Direitos da Mulher compete dirigir, viabilizar e supervisionar suas atividades, cabendo­lhe especificamente;
+**Artigo 11** - À Presidenta do conselho Municipal dos Direitos da Mulher compete dirigir, viabilizar e supervisionar suas atividades, cabendo-lhe especificamente;
 
 I – representar o conselho Municipal dos Direitos da Mulher perante as autoridades municipais, estaduais, federais e internacionais;
 
@@ -307,19 +307,19 @@ XIII – praticar os demais atos dentro das suas atribuições que se façam nec
 
 XIV – exercer suas atividades de modo imparcial, protegendo os direitos da mulher, independente de qualquer política partidária.
 
-DA VICE­PRESIDENTA
+DA VICE-PRESIDENTA
 
-**Artigo 12** ­ Compete à vice­presidenta do conselho Municipal dos Direitos da Mulher:
+**Artigo 12** - Compete à vice-presidenta do conselho Municipal dos Direitos da Mulher:
 
 I – representar o conselho Municipal dos Direitos da Mulher mediante pedido da Sra Presidenta, em seus impedimentos provisórios;
 
-II – representar o conselho Municipal dos Direitos da Mulher em todas as suas atribuições retro­mencionadas, em caso de impedimento definitivo da Presidenta até o final do mandato. DA SECRETÁRIA
+II – representar o conselho Municipal dos Direitos da Mulher em todas as suas atribuições retro-mencionadas, em caso de impedimento definitivo da Presidenta até o final do mandato. DA SECRETÁRIA
 
-**Artigo 13** ­ Compete à Secretária do conselho Municipal dos Direitos da Mulher:
+**Artigo 13** - Compete à Secretária do conselho Municipal dos Direitos da Mulher:
 
 I – participar de todas as reuniões, elaborar atas, arquivar documentos executar as ordens deliberadas pela presidenta do conselho Municipal dos Direitos da Mulher;
 
-II – substituir a presidenta e a vice­presidenta a pedido das mesmas, em seus impedimentos;
+II – substituir a presidenta e a vice-presidenta a pedido das mesmas, em seus impedimentos;
 
 III – ter sob sua guarda a responsabilidade de todos os livros;
 
@@ -339,7 +339,7 @@ X – elaborar e propor a presidenta, propostas que enriqueçam os programas de 
 
 DA TESOUREIRA
 
-**Artigo 14** ­ Compete à Tesoureira do conselho Municipal dos Direitos da Mulher:
+**Artigo 14** - Compete à Tesoureira do conselho Municipal dos Direitos da Mulher:
 
 I – ter sob sua guarda a responsabilidade sobre o patrimônio do conselho Municipal dos Direitos da Mulher;
 
@@ -353,11 +353,11 @@ V – elaborar o balanço anual e o inventário patrimonial, incluindo as doaç�
 
 DAS CONSELHEIRAS
 
-**Artigo 15** ­ Compete as Conselheiras do conselho Municipal dos Direitos da Mulher, além das atribuições previstas na lei nº7086/92:
+**Artigo 15** - Compete as Conselheiras do conselho Municipal dos Direitos da Mulher, além das atribuições previstas na lei nº7086/92:
 
 I – participar ativamente do conselho Municipal dos Direitos da Mulher compondo as comissões de trabalho , conforme suas vocações;
 
-II – comunicar a falta ou impedimentos, justificando­os, à Presidenta do conselho Municipal dos Direitos da Mulher, com antecedência;
+II – comunicar a falta ou impedimentos, justificando-os, à Presidenta do conselho Municipal dos Direitos da Mulher, com antecedência;
 
 III – votas nas reuniões;
 
@@ -375,11 +375,11 @@ IX – verificar, nos órgãos municipais programas que possam ser desenvolvidas
 
 X – avaliar periodicamente os trabalhos desenvolvidos em conjunto.
 
-DAS EX­PRESIDENTAS
+DAS EX-PRESIDENTAS
 
-**Artigo 16** ­ Compete às ex­presidentas do conselho Municipal dos Direitos da Mulher:
+**Artigo 16** - Compete às ex-presidentas do conselho Municipal dos Direitos da Mulher:
 
-I – auxiliar a atual Presidenta e Vice­Presidenta ao que for necessário e solicitado pelas mesmas;
+I – auxiliar a atual Presidenta e Vice-Presidenta ao que for necessário e solicitado pelas mesmas;
 
 II – representar o conselho Municipal dos Direitos da Mulher, a pedido da Presidenta;
 
@@ -387,9 +387,9 @@ III – participar das reuniões com direto a voz e voto;
 
 IV – participar das comissões de trabalho, conforme sua vocação, auxiliando no que for necessário.
 
-DAS DISPOSIÇÕES GERAIS Artigo 17 ­ Cabe ao conselho Municipal dos Direitos da Mulher, a elaboração e ou qualquer alteração referente ao Regime Interno, após aprovação de 2/3 (dois terços) de seus membros.
+DAS DISPOSIÇÕES GERAIS Artigo 17 - Cabe ao conselho Municipal dos Direitos da Mulher, a elaboração e ou qualquer alteração referente ao Regime Interno, após aprovação de 2/3 (dois terços) de seus membros.
 
-**Artigo 18** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 18** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 31 de Janeiro de 2002
 
@@ -397,5 +397,5 @@ CHRISTINA LUCAS Presidenta
 
 ATUAL DIRETORIA DO CONSELHO MUNICIPAL DOS DIREITOS DAS MULHERES
 
-BIÊNIO: 2000 E 2002 PRESIDENTE: CHRISTINA LUCAS VICE­PRESIDENTE: LEONILDE GORI MACEDO SECRETÁRIA: MARLENE BEZERRA BATISTA TESOUREIRA: MARIA NILDES DO NASCIMENTO
+BIÊNIO: 2000 E 2002 PRESIDENTE: CHRISTINA LUCAS VICE-PRESIDENTE: LEONILDE GORI MACEDO SECRETÁRIA: MARLENE BEZERRA BATISTA TESOUREIRA: MARIA NILDES DO NASCIMENTO
 

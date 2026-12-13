@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ANT
 fonte: "https://sapl.campinas.sp.leg.br/norma/4959"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/4959/4959_texto_integral.pdf"
 sha256_fonte: "b89e842ff402da37ace9a626dd0398250fd173d5342c6a35bf384df4262b000f"
-sha256_texto: "7d47486c0189efce6af64cf4fd562e0e87304d71fe4b032be42d7efd7644c1ce"
+sha256_texto: "a44ed7303cc07372e721fd525531d26349764f253414f73fc38d47834c16c859"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,13 +33,13 @@ XXVIII - Unidade autônoma ou módulo comercial é a parte da edificação vincu
 
 “Artigo 14 - Os estabelecimentos comerciais, de serviços e institucionais a serem instalados nas edificações classificam-se, em função do porte, em:
 
-I - Estabelecimentos de pequeno porte - Estabelecimento instalado em unidade autônoma ou modulo comercial, com área privativa máxima de 500,00 m², para atividades comerciais e de serviços, e de 1.000,00m² para atividades
+I - Estabelecimentos de pequeno porte - Estabelecimento instalado em unidade autônoma ou modulo comercial, com área privativa máxima de 500,00 m², para atividades comerciais e de serviços, e de 1.000,00m² para atividades institucionais.
 
 II - Estabelecimentos de médio porte - Estabelecimento instalado em unidade autônoma ou modulo comercial, com área privativa máxima de 1.000,00m² para
 
-atividades comerciais e de serviços, e de 2.500,00m² para atividades
+atividades comerciais e de serviços, e de 2.500,00m² para atividades institucionais.
 
-III - Estabelecimentos de grande porte - Estabelecimento instalado em unidade autônoma ou módulo comercial, com área privativa máxima acima de 1.000,00m² para atividades comerciais e de serviços, e acima de 2.500,00m² para atividades
+III - Estabelecimentos de grande porte - Estabelecimento instalado em unidade autônoma ou módulo comercial, com área privativa máxima acima de 1.000,00m² para atividades comerciais e de serviços, e acima de 2.500,00m² para atividades institucionais.
 
 **Parágrafo único** - Não serão consideradas para cálculo do porte do estabelecimento, as áreas das garagens a ele vinculadas.
 

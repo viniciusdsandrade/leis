@@ -45,7 +45,7 @@ Excelentíssimo Senhor Teodoro Silva Santos,
 
 Tenho a satisfação de comunicar a Vossa Excelência, que acolhendo proposição do Deputado Henrique Pires, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder-lhe o Título de Cidadania Piauiense, em reconhecimento aos relevantes serviços prestados à comunidade piauiense, materializado através do Decreto Legislativo nº 941, de 11 de fevereiro de 2025, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

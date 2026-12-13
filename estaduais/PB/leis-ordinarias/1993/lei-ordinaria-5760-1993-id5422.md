@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5. 760 , de 12 de julho de 19 93
 
-Dispõe sobre a Nova Estrutura Organi- zacional Básica do Projeto Nordeste do Estado da Paraíba (PNE/PB), e dá outras providênc ias.
+Dispõe sobre a Nova Estrutura Organizacional Básica do Projeto Nordeste do Estado da Paraíba (PNE/PB), e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. lQ - O Projeto Nordeste do Estado da Paraíba, com sigla PNE/PB, constitui 
 
 Art. 2Q - São seus objetivos :
 
-I - Definir, formular e coordenar o planejame nto das ações govername ntais direcionad as aos programas de apoio às pequenas comunidad es rurais com base em projetos comunitár ios de acordo com o Programa Reformula do de Apoio ao Pequeno Produtor Ru ral (PAPP), detalhado no Documento "Diretrize s e Critérios Bási- cos";
+I - Definir, formular e coordenar o planejame nto das ações govername ntais direcionad as aos programas de apoio às pequenas comunidad es rurais com base em projetos comunitár ios de acordo com o Programa Reformula do de Apoio ao Pequeno Produtor Ru ral (PAPP), detalhado no Documento "Diretrize s e Critérios Básicos";
 
 II - Assegurar a execução unificada das metas dos Planos Operativo s Anuais (POA);
 
@@ -119,7 +119,7 @@ VIII - Outras atuaçõ es afins.
 
 **Art. 70** - Compe te à Asses soria Juríd ica:
 
-I Presta r assess orame nto jurídi co aos or- - gaos integr antes da estrut ura do Proje to Norde ste, emitin d pare- ceres e elabor ando docum entos neces sários ao desem penho
+I Presta r assess orame nto jurídi co aos or- - gaos integr antes da estrut ura do Proje to Norde ste, emitin d pareceres e elabor ando docum entos neces sários ao desem penho
 
 -04-
 
@@ -131,7 +131,7 @@ Art. 8Q - Comp ete a Asse ssori a Espe cial:
 
 I - Asse ssora r a Coord enaçã o Geral em todas as áreas de atuaç ão do Proje to Nord este, propo ndo alter nativ as té~ nicas capaz es de otimi zar a execu ção de seus plano s e ativi dade s;
 
-II - Asse ssora r as Coor denad orias , em maté- rias de natur eza técni ca, nas ativi dade s de análi se dos proje tos em refer ência a sua viabi lidad e, inves timen to e custo -bene fício ;
+II - Asse ssora r as Coor denad orias , em matérias de natur eza técni ca, nas ativi dade s de análi se dos proje tos em refer ência a sua viabi lidad e, inves timen to e custo -bene fício ;
 
 III - Orga nizar e promo ver a cobe rtura jorna - lísti ca dos event os e ações desen volvi das pelo Proje to Nord este da Paraí ba;
 
@@ -145,13 +145,13 @@ II - Desen volve r, impla ntar, opera r e mante r os sistem as comp utado rizad 
 
 III - Prest ar asses soram ento em assun tos de "Hard ware" e de "Soft ware" ;
 
-IV - Inter agir com os dema is setor es com vis- tas à impla ntaçã o ou reman ejame nto de novos sistem as e à conti nui- dade da produ ção dos sistem as já impla ntado s;
+IV - Inter agir com os dema is setor es com vistas à impla ntaçã o ou reman ejame nto de novos sistem as e à conti nui- dade da produ ção dos sistem as já impla ntado s;
 
 V - Coord enar a elabo ração e contr ole do Pla no Diret or de Infor mátic a - CPD;
 
 VI - Coord enar o plane jamen to das ativi dade s relat ivas à micro -info rmáti ca e ao contr ole de proce ssos;
 
-VII - Estud ar, elabo rar e prepa rar instru men- tos norm ativo s e decis órios que estab eleça m polít icas, diret rizes e metas para as ativi dade s de infor mátic as;
+VII - Estud ar, elabo rar e prepa rar instru mentos norm ativo s e decis órios que estab eleça m polít icas, diret rizes e metas para as ativi dade s de infor mátic as;
 
 VIII - Cent raliz ar a gerên cia dos contr atos de manu tençã o das máqu inas e equip amen tos espec ífico s da área de com-
 
@@ -159,9 +159,9 @@ VIII - Cent raliz ar a gerên cia dos contr atos de manu tençã o das máqu ina
 
 -os-
 
-IX - Coord enar junto às áreas usuár ias o le- vanta mento das neces sidad es de treina ment o em micro -info rmáti ca;
+IX - Coord enar junto às áreas usuár ias o levanta mento das neces sidad es de treina ment o em micro -info rmáti ca;
 
-X - Cont ribui r para o estab eleci ment o de tro ca de inform ações entre as areas usuár ias com a final idade de evi- tar a dupli cidad e de esfor ços no desen volvi mento de aplic ativo s proce ssado s em micro -com putad ores;
+X - Cont ribui r para o estab eleci ment o de tro ca de inform ações entre as areas usuár ias com a final idade de evitar a dupli cidad e de esfor ços no desen volvi mento de aplic ativo s proce ssado s em micro -com putad ores;
 
 XI - Pesqu isar a exist ência de aplic ativo s que possa m ser utiliz ados pelo CPD, com a final idade de promo ver econo mia de mão-d e-obr a no seu desen volvi mento ;
 
@@ -173,23 +173,23 @@ XIII - Outra s atuaç ões afins .
 
 I - Reali zar a admi nistra ção de pesso al;
 
-II - Proce der a aquis ição, guard a e supri men- to de mate rial;
+II - Proce der a aquis ição, guard a e supri mento de mate rial;
 
 III - Mante r a guard a, conse rvaçã o e contr ole de patrim ônio;
 
-IV - Reali zar os servi ços de trans porte s, co- munic ação, vigil ância e repro grafi a;
+IV - Reali zar os servi ços de trans porte s, comunic ação, vigil ância e repro grafi a;
 
 V - Colab orar na prepa ração de docum entos re sulta ntes dos traba lhos da Coord enaçã o Geral ;
 
 VI - Artic ular- se com as dema is Coord enado - rias do Proje to para a efici ência e eficá cia da Coord enaçã o Gera l, no ating imen to das metas do Progr ama;
 
-VII - Supe rvisio nar as Gerên cias na area admi- nistr ativa ;
+VII - Supe rvisio nar as Gerên cias na area administr ativa ;
 
 VIII - Outra s atuaç ões afins .
 
 **Art. 11** - Comp ete a Coord enado ria Técn ica:
 
-I - Coord enar as ações de plane jamen to e as- sesso rar na prepa ração e imple menta ção de plano s opera tivos , la- tório s e docum entos de contr ole opera ciona l;
+I - Coord enar as ações de plane jamen to e assesso rar na prepa ração e imple menta ção de plano s opera tivos , la- tório s e docum entos de contr ole opera ciona l;
 
 ~
 
@@ -201,17 +201,17 @@ III - Subsid iar e assess orar tecnica mente a Co ordena ção Geral;
 
 IV - Presta r assesso rament o técnico às sub- coorde nadoria s e Gerênc ias Region ais;
 
-V - Elabor ar termos de referên cia e subsí- dios técnico s necess ários à contra tação de serviço s especi aliza- dos;
+V - Elabor ar termos de referên cia e subsídios técnico s necess ários à contra tação de serviço s especi aliza- dos;
 
-VI - Analis ar e emitir parece res técnico s so- bre serviço s técnico s contra tados pelo Projeto Nordes te ou Õrgãos conven iados;
+VI - Analis ar e emitir parece res técnico s sobre serviço s técnico s contra tados pelo Projeto Nordes te ou Õrgãos conven iados;
 
-VII - Analis ar e emitir parece res sobre libe- ração de recurso s e pedido s de reprogr amação físico- financ eira;
+VII - Analis ar e emitir parece res sobre liberação de recurso s e pedido s de reprogr amação físico- financ eira;
 
 VIII - Coorde nar as ativida des do sistem a de avaliaç ão do program a;
 
 IX - Promov er avaliaç ões perman entes sobre o desenv olvime nto das ações program adas no âmbito das subcoo rdenad o- rias, buscand o alterna tivas para redirec ioname nto das ativida des;
 
-X - Coorde nar e acompa nhar a polític a de re- cursos humano s, para garant ir a concep ção e estraté gia de program a em conjun to com as subcoo rdenad orias;
+X - Coorde nar e acompa nhar a polític a de recursos humano s, para garant ir a concep ção e estraté gia de program a em conjun to com as subcoo rdenad orias;
 
 XI - Analis ar e aprova r program as de trabalh o e liberaç ão de recurso s financ eiros ineren tes aos subpro jetos de ação concen trada e fundo de apoio comun itário;
 
@@ -219,7 +219,7 @@ XII - Promov er encont ros e seminá rios para di- vulgaç ão das ações desen
 
 XIII - Institu ir instrum entos de acompa nhamen to e superv isão com relação à execuç ão das ações a nível de subcoo r- denado rias e Gerênc ias Region ais;
 
-XIV - Apoiar técnica e finance iramen te as or- ganiza ções comun itárias dos pequen os produt ores rurais , nas ativi- dades ligadas aos Subpro jetos, PAC, e FUMAC;
+XIV - Apoiar técnica e finance iramen te as organiza ções comun itárias dos pequen os produt ores rurais , nas atividades ligadas aos Subpro jetos, PAC, e FUMAC;
 
 XV - Outras atuaçõ es afins.
 
@@ -231,7 +231,7 @@ I - Coor dena r e cont rolar a aplic ação dos re curso s finan ceiro s;
 
 II - Impl antar e acom panh ar nos órgã os exec u- tores siste mas de cont as espe cific as;
 
-III - Anal isar as pres taçõ es de cont as e re- curso s trans ferid os aos órgã os exec utore s para exec ução de proj e- tos, emit indo pare cere s conc lusiv os sobre aplic ação dess es recu r- sos;
+III - Anal isar as pres taçõ es de cont as e recurso s trans ferid os aos órgã os exec utore s para exec ução de proj e- tos, emit indo pare cere s conc lusiv os sobre aplic ação dess es recu r- sos;
 
 IV - Proc eder à escr itura ção cont ábil da exe- cuçã o finan ceira ;
 
@@ -239,13 +239,13 @@ V - Emit ir rela tório s, demo nstra tivos e ba- lanc etes finan ceiro s;
 
 VI - Elab orar o Bala nço Anua l ( Orça ment ário, Fina nceir o e Patri mon ial);
 
-VII - Elab orar as pres taçõ es de cont as dos re- curso s receb idos dos órgã os finan ciad ores e enca minh á-las para anã lise e apro vaçã o;
+VII - Elab orar as pres taçõ es de cont as dos recurso s receb idos dos órgã os finan ciad ores e enca minh á-las para anã lise e apro vaçã o;
 
 VIII - Real izar audi toria s perió dica s dest ina- das a exam inar as cont as das entid ades exec utora s dos proj etos ;
 
 IX - Outr as atuaç ões afin s.
 
-**Art. 13** - Comp ete à Sub- Coor dena doria de Im- plem entaç ão de Proj etos :
+**Art. 13** - Comp ete à Sub- Coor dena doria de Implem entaç ão de Proj etos :
 
 I - Acom panha mento técn ico da impl antaç ão das obra s e serv iços dos subp rojet os;
 
@@ -261,21 +261,21 @@ V - Coor denaç ão das aplic açõe s dos do FINACOM nos subp rojet os;
 
 VI - Coor dena ção das apli caçõ es dos recu rsos do FUNDO ROTATIVO "con vivê ncia com o bicu do" na área do subp roje to Algo dão Agre ste;
 
-VII - Pres taçã o e asse ssor ame nto técn ico à Co- orde nado ria Gera l e Coo rden ador ia Teén ica rela cion ado com a pro- gram ação e exec ução físic a e fina ncei ra dos subp roje tos;
+VII - Pres taçã o e asse ssor ame nto técn ico à Coorde nado ria Gera l e Coo rden ador ia Teén ica rela cion ado com a program ação e exec ução físic a e fina ncei ra dos subp roje tos;
 
 VIII - Outr as atua ções afin s.
 
 **Art. 14** - Com pete à Sub- Coo rden ador ia de Apoi o Mun icipa l:
 
-I - Divu lgar o FUMAC em sua estr atég ia, pla- no de ação , impl emen tação e aval iaçã o do impa cto;
+I - Divu lgar o FUMAC em sua estr atég ia, plano de ação , impl emen tação e aval iaçã o do impa cto;
 
 II - Def inir, em acor do com o Núcl eo de Info r máti ca, os siste mas info rmat izad os para cont role do Prog rama no ãm bito Esta dual ;
 
 III - Prep arar e dist ribu ir docu ment os teén
 
-i- cos que cont ribu am com as Asso ciaç ões na orga niza ção de suas ati- vida des;
+i- cos que cont ribu am com as Asso ciaç ões na orga niza ção de suas ativida des;
 
-IV - Part icip ar da elab oraç ão da prop osta or- çam entá ria anua l, com o fim de prog rama r as ativ idad es do FUMAC se gund o os recu rsos de cont rapa rtida ;
+IV - Part icip ar da elab oraç ão da prop osta orçam entá ria anua l, com o fim de prog rama r as ativ idad es do FUMAC se gund o os recu rsos de cont rapa rtida ;
 
 V - Prog rama r a aloc ação dos recu rsos orça - men tário s ao long o do ano;
 
@@ -295,7 +295,7 @@ e. Anál~s~ e.avaliação.d~s tend ênci as proj etos , para base ar as prov ide
 
 -09- f. Elab orar os rela tóri os físic o-fi nan ceir os para a Coor dena ção Gera l, SEPL AN-P B, SUDENE e Banc o Mun dial;
 
-VII - Enc erra r o proj eto e subm eter a audi to- ria;
+VII - Enc erra r o proj eto e subm eter a audi toria;
 
 VIII - Outr as atua ções afin s.
 
@@ -325,9 +325,9 @@ X - Divu lgar o PAC em seus obje tivo s, meta s, crit ério s de eleg ibili dad 
 
 XI - Sub sidia r a elab oraç ão do Plan o Ope rativ o Anu al, atra vés da cons olid ação das dema ndas prio riza das pela s comu - nida des e repr esen taçã o dos trab alha dore s rura us;
 
-XII - Sub sidia r a Coor dena ção Técn ica e o Nú- cleo de Info rmá tica com info rmaç ões oriu ndas das com unid ades para con trib uir no mon itora men to e aval iaçã o glob al do PAPP ;
+XII - Sub sidia r a Coor dena ção Técn ica e o Núcleo de Info rmá tica com info rmaç ões oriu ndas das com unid ades para con trib uir no mon itora men to e aval iaçã o glob al do PAPP ;
 
-XIII - Def inir crit ério s e real izar cada stro pa- ra cont rata ção e assi stên cia técn ica espe cial izad a no plan ejam ento e acom panh amen to dos PAC 's;
+XIII - Def inir crit ério s e real izar cada stro para cont rata ção e assi stên cia técn ica espe cial izad a no plan ejam ento e acom panh amen to dos PAC 's;
 
 **Art. 16** - Com pete às Gerê ncia s Reg iona is:
 
@@ -335,9 +335,9 @@ I - A Coor dena ção e exec ução das ativ idad es do Proj eto Nord este do Es
 
 II - O acom panh amen to dire to do dese mpen ho dos órgã os exec utor es;
 
-III - O proc esso de inte graç ão e part icip ação das comu nida des na prog rama ção, acom panh amen to e aval iaçã o das ati- vida des do Proj eto Nord este do Esta do da Para íba;
+III - O proc esso de inte graç ão e part icip ação das comu nida des na prog rama ção, acom panh amen to e aval iaçã o das ativida des do Proj eto Nord este do Esta do da Para íba;
 
-IV - A real izaç ão de desp esas prev iame nte au- toriz adas pelo Coor dena dor Gera l;
+IV - A real izaç ão de desp esas prev iame nte autoriz adas pelo Coor dena dor Gera l;
 
 V - A pres taçã o de cont as dos recu rsos fina n- ceir os rece bido s;
 
@@ -359,21 +359,21 @@ CAPITULO VI DAS DISPO SIÇÕE S FINA IS
 
 Pará grafo Onic o - Os valo res corre spon dent es às funçõ es grat ifica das serão fixad os em port aria conj unta do Secr e- tário do Plan ejam ento e Coor dena dor Gera l do Proj eto Nord este.
 
-**Art. 19** - O pess oal técn ico-a dmin istra tivo ne- cess ário ao funci onam ento do Proj eto Nord este será solic itado da ad- mini straç ão fede ral, estad ual ou mun icipa l.
+**Art. 19** - O pess oal técn ico-a dmin istra tivo necess ário ao funci onam ento do Proj eto Nord este será solic itado da admini straç ão fede ral, estad ual ou mun icipa l.
 
 Pará grafo Onic o - O núme ro de serv idore s à disp osiçã o fica defin ido no ANEXO II a esta Lei.
 
-**Art. 20** - Ao serv idor públ ico, coloc ado à dis- posiç ão do Proj eto Nord este, será conc edida uma grat ifica ção de ati- vidad es espe ciais em razão da natu reza pecu liar do traba lho desem pe- nhado em vinc ulaçã o com os proj etos .
+**Art. 20** - Ao serv idor públ ico, coloc ado à disposiç ão do Proj eto Nord este, será conc edida uma grat ifica ção de atividad es espe ciais em razão da natu reza pecu liar do traba lho desem pe- nhado em vinc ulaçã o com os proj etos .
 
 Pará grafo Onic o - O valo r dess a grat ifica ção será defin ido em port aria conj unta do Secr etári o de Plan ejam ento e Coor dena dor Gera l.
 
 **Art. 21** - são inacu mulá veis as grat ifica ções de ativi dade s e de funçã o.
 
-**Art. 22** - As grat ifica ções serão paga s com re- curso s próp rios do Proj eto Nord este ou de recu rsos oriun dos de trans ferên cia do orçam ento do Esta do.
+**Art. 22** - As grat ifica ções serão paga s com recurso s próp rios do Proj eto Nord este ou de recu rsos oriun dos de trans ferên cia do orçam ento do Esta do.
 
 **Art. 23** - Ao Gove rnado r do Estad o comp ete a n~ meaç ão do Coor dena dor Gera l e a este , a desig naçã o para as dema is funçõ es grat ifica das.
 
-**Art. 24** - ~ cond ição esse ncia l exig ida ao ocu- pante de funçã o grat ifica da de coord enad or ter diplo ma de curso su- a ela inere ntes duel1t~1 ~ perio r e expe riênc ia comp rovad a em ativi dade um perío do mínim o de dois anos . ~~
+**Art. 24** - ~ cond ição esse ncia l exig ida ao ocupante de funçã o grat ifica da de coord enad or ter diplo ma de curso sua ela inere ntes duel1t~1 ~ perio r e expe riênc ia comp rovad a em ativi dade um perío do mínim o de dois anos . ~~
 
 -12-
 
@@ -383,7 +383,7 @@ Pará grafo Onic o - O valo r dess a grat ifica ção será defin ido em port ar
 
 **Art. 27** - Ficam revoga das as dispo sições em contr ário, especi almen te o Decre to nQ 12.640 , de 06 de setem bro de 1988.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a,12 de julho de 1993; lOSQ da Procla mação da Repú- blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a,12 de julho de 1993; lOSQ da Procla mação da República .
 
 C!c;v;l~~~i~gues Catão do Planej ament o
 

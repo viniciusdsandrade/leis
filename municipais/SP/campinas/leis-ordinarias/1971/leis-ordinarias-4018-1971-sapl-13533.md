@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27283 , PLO 89
 fonte: "https://sapl.campinas.sp.leg.br/norma/13533"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13533/13533_texto_integral.pdf"
 sha256_fonte: "cad31aa648ff83cf62e4da9695daf62ead43b2d36e301acadd97c407ba0e6c81"
-sha256_texto: "f7d96cbdb10bd636ecc887fd3285999f7d674422b4ddadbb055b5b840ae11574"
+sha256_texto: "77628b2ddaec05194a2725b533b9459a2228000ce4285e012869b2ad56ca92a4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DISPÕE SOBRE ABERTURA DE CRÉDITO SUPLEMENTAR NO VALOR DE Cr$ 73.000,00 (SETENT
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DE CAMPINAS, DE ACORDO COM O DECRETO – LEI ESTADUAL COMPLEMENTAR Nº 9, DE 31 DE DEZEMBRO DE 1969, ARTIGO 30, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica aberto na Secretaria da Fazenda um crédito de Cr$ 73.000,00 (setenta e três mil cruzeiros), suplementar à verba do orçamento vigente codificada sob numero 09.1.2/4130/84/II.
+**Artigo 1º** - Fica aberto na Secretaria da Fazenda um crédito de Cr$ 73.000,00 (setenta e três mil cruzeiros), suplementar à verba do orçamento vigente codificada sob numero 09.1.2/4130/84/II.
 
-**Artigo 2º** ­ Para atender à suplementação de que trata o artigo anterior, fica reduzida no mesmo orçamento a verba codificada sob nº 09.1.1/4110/84/I em Cr$ 73.000,00 (setenta e três mil cruzeiros).
+**Artigo 2º** - Para atender à suplementação de que trata o artigo anterior, fica reduzida no mesmo orçamento a verba codificada sob nº 09.1.1/4110/84/I em Cr$ 73.000,00 (setenta e três mil cruzeiros).
 
-**Artigo 3º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 8 de setembro de 1.971
 

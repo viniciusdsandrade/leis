@@ -21,7 +21,7 @@ LEI N. 1.503, de 8 de agosto de 19 56 Autoriza a abertura do cré dito especial 
 
 O Governador do Estado da Paraíba; Fago saber que o Poder Legislativo decreta e en sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a Ito especfal de 0 1|0.000,00 (quarenta n11 cruzeins) abrir o cr destinado a atender às despesas decorrentes de pagamento da á- rea de terreno es que Po1 construído o Grupo EscolarẠateus R1 betroồại situado no bafrro do Varjão, desta Capital.
+**Art. 12** - Fica o Poder Executivo autorizado a Ito especfal de 0 1|0.000,00 (quarenta n11 cruzeins) abrir o cr destinado a atender às despesas decorrentes de pagamento da área de terreno es que Po1 construído o Grupo EscolarẠateus R1 betroồại situado no bafrro do Varjão, desta Capital.
 
 **Art. 20** - Revogam-se as disposições em contra rir. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, ° de agosto do 1956, 680 na Proclamação da Reputi ca. • Haria Aideseg
 

@@ -243,7 +243,7 @@ Resumo do Projeto: O projeto "Retiro dos Artistas - Uma História" tem como obje
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-253247 - PÃ©s de Pomba
+253247 - Pés de Pomba
 
 NILTON SOARES PEREIRA
 

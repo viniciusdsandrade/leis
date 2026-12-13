@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.174, de 28 de de 19 55 março pela Secretaria da Agri Abre fiação e Obras Publicas ! cultura. 12.000.000 es para rins que especi- fica.
+LEI N. 1.174, de 28 de de 19 55 março pela Secretaria da Agri Abre fiação e Obras Publicas ! cultura. 12.000.000 es para rins que especifica.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica aberto, pela Secretaria da Agri cultura, Viação e Obras Públicas, o crédito especial de M ........ 12.000.000,00 (doze milhões de cruzeiros), destinado aos fins abal xo especificados:
 
-a) Ampliação da rede dagua e esgô to da Capital, inclusive cons- trução de caixas dágua ......$$5.000.000,00
+a) Ampliação da rede dagua e esgô to da Capital, inclusive construção de caixas dágua ......$$5.000.000,00
 
-b) Aquisição de madidores de luz e hidrometros e material des- tinado ao reequipamento dos serviços elétricos da Capital 6.000.000,00
+b) Aquisição de madidores de luz e hidrometros e material destinado ao reequipamento dos serviços elétricos da Capital 6.000.000,00
 
 c) Construçao, jerorma e reparo: de cadeias publicas ...... -.000.000,00 ₩$ 12.000.000,00
 

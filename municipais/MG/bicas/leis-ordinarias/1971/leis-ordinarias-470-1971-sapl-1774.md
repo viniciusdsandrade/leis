@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1774"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/521/text"
 sha256_fonte: "c5193452f902480e1018a097e093831099b01392e463cbc424d427f75e7cc64e"
-sha256_texto: "68a5d004e0899d8dda336db969737ac9fd6b93efa9beb7efb2dc146d67569a0e"
+sha256_texto: "586f77ff0e88bca6064d1b7877cf68ce5e070d3362e9b5d0e44629c4a368df04"
 capturado_em_fonte: "2026-10-27T17:24:36.693406-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -49,6 +49,6 @@ Revogadas as disposições em contrário, esta lei entrará em vigor na data de 
 
 Prefeitura Municipal de Bicas, 26 de abril de 1971.  
   
-  Prefeito Municipal   
+Prefeito Municipal
 Homero José Mattos de Souza.
 

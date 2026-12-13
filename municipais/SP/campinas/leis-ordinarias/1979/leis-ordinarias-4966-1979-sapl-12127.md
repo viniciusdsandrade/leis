@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12127"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12127/12127_texto_integral.pdf"
 sha256_fonte: "90e851904864516b650b716519dffc71663ad840a436c573a557ccb35f109fc4"
-sha256_texto: "8508ce4c9df1db3475d2d6d1fe555c67776b9ec488e287b60c5c0127114727a2"
+sha256_texto: "2c1a680a2584a1de8e95b8177a4c2d8aca46feddebedba5a1e79d195cdcada4c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “SOCIEDADE DE MEDICINA E CIR
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada órgão de utilidade pública municipal, a “SOCIEDADE DE MEDICINA E CIRURGIA DE CAMPINAS”, com sede nesta cidade.
+**Artigo 1º** - Fica declarada órgão de utilidade pública municipal, a “SOCIEDADE DE MEDICINA E CIRURGIA DE CAMPINAS”, com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 19 de dezembro de 1979.
 
@@ -33,5 +33,5 @@ Dr. JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal em Exercício
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe de Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe de Gabinete do Prefeito
 

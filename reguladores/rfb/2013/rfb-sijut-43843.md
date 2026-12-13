@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/43843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/43843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "43843"
-sha256_texto: "e0f3a4bf165983a8568bb17e14d591bedad4c68154a7463dd3948c5812c46529"
+sha256_texto: "873c6d5cce4bdf8f33e50d02df20e5ed23f7a200eaecd6f7bfcc7ef51cb19957"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Executivo DRF/PEL nº 12, de 12 de julho de 2013
@@ -25,7 +25,7 @@ A DELEGADA SUBSTITUTA DA RECEITA FEDERAL DO BRASIL EM PELOTAS-RS no uso das atri
 
 **Art. 1º** Os produtos relacionados neste Ato Declaratório Executivo (ADE), para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados (IPI) de que trata o art. 1º da Lei nº 7.798, de 10 de julho de 1989, passam a ser classificados ou a ter sua classificação alterada conforme Anexo Único.
 
-**Art. 2º** Os produtos referidos no art. 1º, acondicionados em recipientes de capacidade superior a 1.000ml (um mil mililitros), estão sujeitos à incidência do IPI, proporcionalmente ao que for estabelecido no enquadramento para o recipiente de capacidade de 1.000ml (um mil mililitros), arredondando- se para 1.000ml (mil mililitros) a fração residual, se houver, conforme disposto no § 9º do art. 210 do Decreto nº 7.212, de 15 de junho de 2010 (RIPI).
+**Art. 2º** Os produtos referidos no art. 1º, acondicionados em recipientes de capacidade superior a 1.000ml (um mil mililitros), estão sujeitos à incidência do IPI, proporcionalmente ao que for estabelecido no enquadramento para o recipiente de capacidade de 1.000ml (um mil mililitros), arredondando-se para 1.000ml (mil mililitros) a fração residual, se houver, conforme disposto no § 9º do art. 210 do Decreto nº 7.212, de 15 de junho de 2010 (RIPI).
 
 **Art. 3º** As classes de enquadramento previstas neste ADE, salvo nos casos expressamente definidos, referem-se a produtos comercializados em qualquer tipo de vasilhame.
 

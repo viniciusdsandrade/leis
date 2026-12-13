@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003219
 
-Informa novos horários relaciona- dos à liquidação financeira dos resultados apurados na Centraliza- dora da Compensação de Cheques e Outros Papéis - Compe.
+Informa novos horários relacionados à liquidação financeira dos resultados apurados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe.
 
 Com base no disposto no art. 6º da Circular 3.102, de 28 de março de 2002, informamos que os horários relacionados à liquidação financeira das obrigações interbancárias apuradas nas sessões de compensação diurnas na Centralizadora da Compensação de Cheques e Outros Papéis - Compe, de que tratam o citado normativo, passam a ser os seguintes:
 

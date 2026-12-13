@@ -29,7 +29,7 @@ DECRETA:
 
 **Art. 2º** São atribuições da doula:
 
-I – fornecer suporte emocional à gestante durante o trabalho de parto, parto e pós- parto;
+I – fornecer suporte emocional à gestante durante o trabalho de parto, parto e pós-parto;
 
 II – oferecer orientação e informações sobre o processo de trabalho de parto, opções de manejo da dor, técnicas de relaxamento, posições confortáveis e estratégias para promover o progresso do trabalho de parto;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/70"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2024/70/lo_2285_2024.pdf"
 sha256_fonte: "094d6edcf38cb448323e535e964fc36ed5d9179576e320e4d8e0899ebe84b864"
-sha256_texto: "2c4187df373f7b287c2825463e9d53eb840c311fc489511a8ab25ac4796c9b3f"
+sha256_texto: "62031c4fbcecae8a2884be5ab8a236c27090d3db44691741c0a90ef617d326cf"
 baixado_em: "2026-11-17"
 ---
 
@@ -23,7 +23,7 @@ LEI N° 2285 DE 08 DE ABRIL DE 2024.
 
 "Autoriza a denominação do Salão de Beleza, localizado no Centro de Soluções e Formação Profissional Prefeito Júlio Zanoni, Av. Ernesto de Moraes, n° 333 Centro, como “José Francisco Franco”.
 
- DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
+  DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 
 **Art. 1º.** Fica autorizada a denominação do Salão de Beleza, localizado no Centro de Soluções e Formação Profissional “Prefeito Júlio Zanoni, Av. Ernesto de Moraes, n° 333 Centro, como José Francisco Franco”.
 

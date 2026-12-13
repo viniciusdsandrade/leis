@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12571"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12571/12571_texto_integral.pdf"
 sha256_fonte: "ac9e0fc231a2ce123d450b9c4b645cc20f6c448df7d4e7eafacdc4162d42cc68"
-sha256_texto: "f21ada2497d4e0f57b16d073e412de0de9377bf408ad802703052cc41f158e51"
+sha256_texto: "36f572153a008b91734548938c7ae21401bf67df838dfc753d4070cd12f7a728"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA VIAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito de Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas as ruas abaixo, assim relacionadas: ­ Rua Odécio Paulati a Rua 06 do Jardim Tamoio com início na Rua Osvaldo Antonio Bossoni e término na divisa do mesmo loteamento. ­ Rua Antonio Marchi a Rua 07 do Jardim Tamoio com início na Rua 06 e término na divisa do loteamento. ­ Rua Vicente de Oliveira a Rua 14 do Jardim Monte Líbano, com início na Rua Gastão Tepedino e término na Rua 13 do mesmo loteamento. ­ Rua Nelson Santini a Rua 28 do Jardim Santa Rosa com início na Rua 03 e término na Rua 02 do mesmo loteamento. ­ Rua Martinho Menezes a Rua 29 do Jardim Santa Rosa, com início na Rua 04 e término na divisa do mesmo loteamento. ­ Rua Maria Helena Delamin Pupo Nogueira a Rua 37 do Jardim Santa Rosa com início na Rua 13 e término na divisa do mesmo loteamento.
+**Artigo 1º** - Ficam denominadas as ruas abaixo, assim relacionadas: - Rua Odécio Paulati a Rua 06 do Jardim Tamoio com início na Rua Osvaldo Antonio Bossoni e término na divisa do mesmo loteamento. - Rua Antonio Marchi a Rua 07 do Jardim Tamoio com início na Rua 06 e término na divisa do loteamento. - Rua Vicente de Oliveira a Rua 14 do Jardim Monte Líbano, com início na Rua Gastão Tepedino e término na Rua 13 do mesmo loteamento. - Rua Nelson Santini a Rua 28 do Jardim Santa Rosa com início na Rua 03 e término na Rua 02 do mesmo loteamento. - Rua Martinho Menezes a Rua 29 do Jardim Santa Rosa, com início na Rua 04 e término na divisa do mesmo loteamento. - Rua Maria Helena Delamin Pupo Nogueira a Rua 37 do Jardim Santa Rosa com início na Rua 13 e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 de ABRIL de 1992
 

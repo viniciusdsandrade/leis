@@ -23,7 +23,7 @@ LEI NO 4 125 DE 26 DE MARÇO DE 1980, E REVO GA DISPOSIÇÕES EM CONTRÁRIO.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 
-**Art. 19** - O artigo 19 da Lei n° 4 125, de 26 de março de 1 980, passa a viger com a seguinte redação: "Art. 19 - Os atuais vencimentos, salários, proven- tos e gratificações de funções do pessoal civil do Poder Executivo, dos membros da Magistratura, bem assim os a - tuais valores dos soldos dos postos e graduações da Polí cia Militar serão reajustados em 68, 75% (sessenta e oito inteiros e setenta e cinco centêsimos por cento), sendo:
+**Art. 19** - O artigo 19 da Lei n° 4 125, de 26 de março de 1 980, passa a viger com a seguinte redação: "Art. 19 - Os atuais vencimentos, salários, proventos e gratificações de funções do pessoal civil do Poder Executivo, dos membros da Magistratura, bem assim os a - tuais valores dos soldos dos postos e graduações da Polí cia Militar serão reajustados em 68, 75% (sessenta e oito inteiros e setenta e cinco centêsimos por cento), sendo:
 
 I - 25% (vinte e cinco por cento) a partir de 19 de
 
@@ -37,7 +37,7 @@ I - com base no disposto pelos incisos I e II do
 
 **Art. 19** para os inativos aos quais se estende - ram os efeitos de classificação ou reclassifica çao dos cargos em que se aposentaram;
 
-II - com base nas alineas deste inciso, para os ina- tivos aos quais não se estenderam os efeitos de classificação ou reclassificação dos cargos em que se aposentaram, 81,25% (oitenta e um intei- ros e vinte e cinco centêsimos por cento), sen- do :
+II - com base nas alineas deste inciso, para os inativos aos quais não se estenderam os efeitos de classificação ou reclassificação dos cargos em que se aposentaram, 81,25% (oitenta e um inteiros e vinte e cinco centêsimos por cento), sendo :
 
 a) 25% (vinte e cinco por cento) a partir de 19 de
 

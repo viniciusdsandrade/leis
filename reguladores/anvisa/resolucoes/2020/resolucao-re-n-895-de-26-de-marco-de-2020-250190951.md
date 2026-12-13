@@ -355,7 +355,7 @@ Sistema de Placas Retas Bloqueadas LPS em Titânio para Grandes e Pequenos Fragm
 
 OTOLÓGICA BRASIL PRODUTOS HOSPITALARES LTDA - ME / 22.122.630/0001-71
 
-Sistema de Perfuração Cirúrgica DragonFly
+Sistema de Perfuração Cirúrgica DragonFly™
 
 25351.162697/2020-12 / 81363889001
 

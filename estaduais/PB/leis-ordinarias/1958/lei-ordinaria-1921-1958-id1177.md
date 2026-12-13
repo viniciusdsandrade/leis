@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 58
 
-LEI N. 1.921, de 29 de Dezembro Considera de utilidade pú- blica a Sociedade Mantenedora do Hospi tal Regional e da Associaçao de Prote- çao e Assistencia a Maternidade e a In fancia "Nossa Senhora de Fatima", de I taporanga.
+LEI N. 1.921, de 29 de Dezembro Considera de utilidade pública a Sociedade Mantenedora do Hospi tal Regional e da Associaçao de Prote- çao e Assistencia a Maternidade e a In fancia "Nossa Senhora de Fatima", de I taporanga.
 
-O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Leis
+O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
 **Art. 19** - Fica considerada de utilidade pública a Sociedade Mantenedora do Hospital Regional e da Associação de Proteção e Assistência à Ma ternidade e à Infância "Nossa Senhora de Fátima", de Itaporanga.
 

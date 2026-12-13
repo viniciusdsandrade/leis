@@ -27,7 +27,7 @@ Art. 22-o município criado por esta Lei, tem seus limites assim definidos: part
 
 Art. 32-o município de Santa Luzia D'0es. te passará a pertencer a Comarca de Rolim de Moura.
 
-**Art. 42** - a instalação do município dar- se-a com a posse do Prefeito, Vice/Prefeito e Vereadores eleit os na forma da Lei.
+**Art. 42** - a instalação do município dar-se-a com a posse do Prefeito, Vice/Prefeito e Vereadores eleit os na forma da Lei.
 
 & #\<^
 

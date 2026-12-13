@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4056"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/557/text"
 sha256_fonte: "4d81944411899a5272fbd103a5c54c10434d87cb93e75587b8521ae037930501"
-sha256_texto: "d94883e3195e494f3660f193c5d5634635a1f9a655d43d6e32becc48b12acfcb"
+sha256_texto: "2327ee492d2bfbf892ad42952ec60a99edb7e14fa42ba7bc51cc6c1b3bee78a9"
 capturado_em_fonte: "2026-10-27T17:24:05.164981-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -77,7 +77,7 @@ A difusão, por intermédio dos meios de comunicação de massa, de programas ed
 
 II –
 
-A ampla participação das escolas, e de organizações não governamentais na formulação e execução de programas e atividades vinculadas à educação ambiental não- formal;
+A ampla participação das escolas, e de organizações não governamentais na formulação e execução de programas e atividades vinculadas à educação ambiental não-formal;
 
 
 III –

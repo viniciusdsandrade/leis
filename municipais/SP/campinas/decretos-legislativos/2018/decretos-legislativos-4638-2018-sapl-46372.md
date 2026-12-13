@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/46372"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46372/46372_texto_integral.pdf"
 sha256_fonte: "d83003fbde549a5f01e7661339a0590e9a03dbc83ef8a6024da050b0820cc6e8"
-sha256_texto: "6373758ef15b8916c4154b7bd5a7b3d902e19271e4d362cb1f54ed88ead623f3"
+sha256_texto: "dad8a1f3dd78d7235897bb27539c2da4efd3cb9f4b7da5b4882fa82b49d828d6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Vanessa Cristina Dias.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Vanessa Cristina Dias por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Vanessa Cristina Dias por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

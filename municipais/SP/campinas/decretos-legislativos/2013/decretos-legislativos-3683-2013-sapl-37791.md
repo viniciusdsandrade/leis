@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR TICO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37791"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37791/37791_texto_integral.pdf"
 sha256_fonte: "08b798288212f8ed109ba6e391f367659506b9140f114d6ee8315f916971bdef"
-sha256_texto: "8a8dfcee2cd963a6fd37427d8c537da4f81beebeec5d45e9607be2303bba9369"
+sha256_texto: "fb21c2faf64365bf98ac3ebf7efb1e5386ed0f714bde494b9f282c426d7a518f"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Adriana Neves de Assis Honório, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro- brasileira.
+**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Adriana Neves de Assis Honório, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro-brasileira.
 
 **Art. 2º** - À homenageada será entregue diploma em conformidade com o disposto no artigo 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

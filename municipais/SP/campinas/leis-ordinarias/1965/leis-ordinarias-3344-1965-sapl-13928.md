@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Proceso 20302;PLO 221/6
 fonte: "https://sapl.campinas.sp.leg.br/norma/13928"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1965/13928/13928_texto_integral.pdf"
 sha256_fonte: "50d61e75223b496f4e76e612ba52601e4eeeb642cd14bffe70474d7f3ea1a67c"
-sha256_texto: "200f5b4918860e4b2c7aa2189714b006bdb49cd5ae72a4534c629750ac49325d"
+sha256_texto: "de74df13e7aeafff5cb06f8f3fe6422fd62162e01050dfdfaa8e99ed52905387"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A
 
 **Artigo 2º** - Durante o prazo da prorrogação, continuarão em inteiro vigor as clausulas constantes do instrumento mencionado no artigo anterior, acrescidas das seguintes:
 
-a) se ocorrer defeito nos geradores de corrente contínua, instalados na sub- estação da Companhia Paulista de Força e Luz, que impeça o normal funcionamento dos bondes, o Executivo constituirá uma comissão especial de técnicos, composta de três engenheiros eletricistas, dois indicados pela Prefeitura e o terceiro pela concessionária, a fim de verificar as causas do evento e opinar a respeito de sua recuperação.
+a) se ocorrer defeito nos geradores de corrente contínua, instalados na sub-estação da Companhia Paulista de Força e Luz, que impeça o normal funcionamento dos bondes, o Executivo constituirá uma comissão especial de técnicos, composta de três engenheiros eletricistas, dois indicados pela Prefeitura e o terceiro pela concessionária, a fim de verificar as causas do evento e opinar a respeito de sua recuperação.
 
 b) se a Comissão concluir pela possibilidade de recuperação e desde que o custo dos reparos não exceda à importância equivalente a cinco por cento da receita bruta do serviço de bondes, verificada no mês anterior ao do acidente, será a concessionária obrigada a providenciar os consertos que se impuserem, no menor lapso de tempo possível, de acordo com as recomendações de ordem técnica formuladas pela Comissão.
 

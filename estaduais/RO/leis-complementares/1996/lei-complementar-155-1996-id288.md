@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI COMPLEMENTAR N° 155, DE 27 DE NOVEMBRO DE 1996. Altera o Art. 57, da Lei Complementar n° 20, de 02 de julho de 1987, e dá outras providên- cias.
+LEI COMPLEMENTAR N° 155, DE 27 DE NOVEMBRO DE 1996. Altera o Art. 57, da Lei Complementar n° 20, de 02 de julho de 1987, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 2°** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos ao saldo remanescente em poder do Centro de Estudos.
 
-**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de novem- bro de 1996, 108° da República. VALDE POUSAR NATOS
+**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de novembro de 1996, 108° da República. VALDE POUSAR NATOS
 
 Pub'Icado no 1º 364360 dia 281 118, 96

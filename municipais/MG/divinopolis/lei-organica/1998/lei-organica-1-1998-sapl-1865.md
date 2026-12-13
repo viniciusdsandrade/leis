@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; EMENDA À LEI ORGÂNICA
 fonte: "https://sapl.divinopolis.mg.leg.br/norma/1865"
 fonte_texto: "https://sapl.divinopolis.mg.leg.br/media/sapl/public/normajuridica/1998/1865/lom_-_atualizada_-_com_timbre.pdf"
 sha256_fonte: "b689f2ddb2f3247ef607335092dba3da4df0a874643fbeb59802f2b57c663864"
-sha256_texto: "e6c5f68d9d5d04e0c4344b6d6c8e396d0dde0bf15f3b4fec4294e9927fd816e5"
+sha256_texto: "0882e654203f9278bddebbd791af87c834b2d252e6c6161ad5a506b7595b693c"
 baixado_em: "2026-10-15"
 ---
 
@@ -423,7 +423,7 @@ XVIII - zelar pela liberdade de consciência e de crença e pelo livre exercíci
 
 XIX - estimular a educação e as atividades esportivas e culturais;
 
-XX - prestar assistência aos munícipes, nas emergências médico-hospitalares e de pronto- socorro, por seus próprios serviços ou mediante convênio com instituições especializadas, públicas ou privadas;
+XX - prestar assistência aos munícipes, nas emergências médico-hospitalares e de pronto-socorro, por seus próprios serviços ou mediante convênio com instituições especializadas, públicas ou privadas;
 
 Portal: www.divinopolis.mg.leg.br e-mail: camara@divinopolis.mg.leg.br 12
 
@@ -553,7 +553,7 @@ Da Administração Pública
 
 **§ 2º** A publicidade dos atos, programas, projetos, obras, serviços e campanhas da administração pública direta ou indireta, fundações e órgãos controlados pelo poder público, ainda que custeados por entidades privadas, deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades, servidores públicos ou partidos políticos.
 
-**§ 3º** O não cumprimento do disposto neste artigo implicará em infração político- administrativa.
+**§ 3º** O não cumprimento do disposto neste artigo implicará em infração político-administrativa.
 
 **Art. 24.** Administração pública direta é aquela que compete a órgão de qualquer dos Poderes do Município.
 
@@ -873,7 +873,7 @@ IX - conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para afast
 
 X - autorizar o Prefeito e o Vice-Prefeito a se ausentarem do Município, do Estado ou do País, quando a ausência exceder a 15 (quinze) dias;
 
-XI - processar e julgar o Prefeito, o Vice-Prefeito e os titulares dos cargos comissionados de recrutamento amplo dos órgãos da administração direta e indireta, nas infrações político- administrativas;
+XI - processar e julgar o Prefeito, o Vice-Prefeito e os titulares dos cargos comissionados de recrutamento amplo dos órgãos da administração direta e indireta, nas infrações político-administrativas;
 
 XII - destituir do cargo o Prefeito e o Vice-Prefeito após condenação por crime comum ou de responsabilidade, ou por infração político-administrativa, e os titulares de cargos comissionados de recrutamento amplo dos órgãos da administração direta e indireta, após condenação por crime comum ou por infração político-administrativa;
 
@@ -1745,7 +1745,7 @@ VI - incentivo à participação da comunidade no processo educacional;
 
 VII - preservação dos aspectos humanísticos e profissionalizantes do ensino médio;
 
-VIII - expansão e manutenção de rede municipal de ensino, com dotação de pessoal, infra- estrutura física e equipamentos adequados;
+VIII - expansão e manutenção de rede municipal de ensino, com dotação de pessoal, infra-estrutura física e equipamentos adequados;
 
 IX - respeito à liberdade e apreço à tolerância;
 

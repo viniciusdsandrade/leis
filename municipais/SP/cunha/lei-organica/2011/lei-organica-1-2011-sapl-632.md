@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cunha.sp.leg.br/norma/632"
 fonte_texto: "https://sapl.cunha.sp.leg.br/media/sapl/public/normajuridica/2011/632/lei_organica_atualizada_07042025.pdf"
 sha256_fonte: "b4527ee5094301e52f6c56abc28e6c9c665ba80e164b1a31532fde021f1fc790"
-sha256_texto: "b352309011fad544fbbb5911daa69aa8856f7d4871606bd8d35ce8d1f4c2128e"
+sha256_texto: "346ccb353b80cff0eadf44b801cccf4210970680768b9ecfba32b3e105706811"
 baixado_em: "2026-10-15"
 ---
 
@@ -1293,7 +1293,7 @@ c) Já disciplinadas em projeto de lei aprovado pela Câmara Municipal e pendent
 
 **§2º.** As medidas provisórias, ressalvado o disposto nos §§ 7º e 8º perderão eficácia desde a edição se não forem convertidas em lei no prazo de 60 (sessenta) dias, prorrogável por igual período, devendo a Câmara Municipal disciplinar por decreto legislativo as relações jurídicas delas decorrentes. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
-**§3º.** O prazo a que se refere o §2º contar-se-á da publicação da medida provisória, suspendendo- se durante os períodos de recesso da Câmara Municipal. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
+**§3º.** O prazo a que se refere o §2º contar-se-á da publicação da medida provisória, suspendendo-se durante os períodos de recesso da Câmara Municipal. (Parágrafo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 42 de 142
 
@@ -2453,7 +2453,7 @@ LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 82 de 142
 
 **Art. 139.** A notificação exigida será dispensada quando a autorização do pagamento do tributo se der na forma estabelecida pela Lei.
 
-**Art. 140.** A falta das medidas cabíveis na defesa das rendas municipais é considerada infração político- administrativa, imputada ao Chefe do Executivo, independentemente da obrigação de ressarcir os prejuízos causados ao erário municipal.
+**Art. 140.** A falta das medidas cabíveis na defesa das rendas municipais é considerada infração político-administrativa, imputada ao Chefe do Executivo, independentemente da obrigação de ressarcir os prejuízos causados ao erário municipal.
 
 LEI ORGÂNICA DA ESTÂNCIA CLIMÁTICA DE CUNHA – SP Página 83 de 142
 
@@ -3853,7 +3853,7 @@ V – o acervo histórico, arqueológico, arquitetônico, artístico, documental
 
 **Art. 224-A.** Lei municipal, de iniciativa do Poder Executivo, disporá sobre a composição, atribuições e funcionamento do Conselho Municipal de Cultura. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de
 
-**Art. 224-B.** O Município estimulará o pluralismo cultural, incentivando as manifestações artístico- culturais individuais e coletivas, de modo a garantir a participação de todos na vida cultural. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
+**Art. 224-B.** O Município estimulará o pluralismo cultural, incentivando as manifestações artístico-culturais individuais e coletivas, de modo a garantir a participação de todos na vida cultural. (Artigo acrescentado por Emenda da Resolução nº. 002/2011 de 05/09/2011).
 
 #### CAPÍTULO XVIII - DOS ESPORTES, DO LAZER E DO TURISMO.
 

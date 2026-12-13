@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4550"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/4550/4550_texto_integral.pdf"
 sha256_fonte: "5f1204e83a630a38281f0d5a1e347bb07fb87b2aef768a74da89d4914b0ecf59"
-sha256_texto: "55d5380d85fd2bb7ca183ca9ce0f3f491b16b77599ead97255bf915d8d9881af"
+sha256_texto: "bf6a62cffc9cb61adaa1896bda89831e6cdb32c7eaa1cced3d8e297f4d0750e2"
 baixado_em: "2026-10-30"
 ---
 
@@ -97,7 +97,7 @@ III - na data do pedido regular, ao respectivo órgão, de autorização, conces
 
 I - para os interessados em iniciar as atividades ou a prática de atos sujeitos à incidência da taxa, antes do início das atividades ou da prática de atos para os quais a Iegislação tributária municipal tenha instituído taxa própria, devendo ser recolhido integralmente, para o exercício corrente, até o momento do pedido da inscrição no respectivo Cadastro de Contribuintes Mobiliários observando-se, também, o que determinar a lei instituidora;
 
-II - nos momentos em que ocorrer o fato gerador, conforme definido nesta lei, observando- se o que dispuser a lei instituidora da respectiva taxa e o § 1º, do artigo 75:
+II - nos momentos em que ocorrer o fato gerador, conforme definido nesta lei, observando-se o que dispuser a lei instituidora da respectiva taxa e o § 1º, do artigo 75:
 
 III - no momento em que a lei determinar, nos casos em que tenha sido regularmente lançado, em ação fiscal, por Auto de Infração e Imposição de Multa-AIIM.
 

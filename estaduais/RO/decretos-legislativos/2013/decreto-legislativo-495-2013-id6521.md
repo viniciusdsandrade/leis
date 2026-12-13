@@ -21,7 +21,7 @@ Concede Título Honorífico de Cidadão do Estado de Rondônia ao Dr. Samuel Cá
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido Título Honorífico de Cidadão do Estado de Rondônia ao Dr. SAMUEL CÁSSIO FERREIRA, em reconhecimento aos relevantes serviços pres- tados ao Estado de Rondônia.
+**Art. 1°.** Fica concedido Título Honorífico de Cidadão do Estado de Rondônia ao Dr. SAMUEL CÁSSIO FERREIRA, em reconhecimento aos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

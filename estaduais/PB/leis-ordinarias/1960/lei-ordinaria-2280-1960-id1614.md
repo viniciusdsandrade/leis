@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 2.280 de 2 de Dezembro de 1960 Altera dispositivos da Lei nº 2.128, de 14 de Saio de 1959.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - O art. 2º da Lei nº 2.128, de 14 de Ihio de 1959, pas sa a ter a seguinte redação: "Os despachos serão cobrados conforme a Tabela abaixo: TABELA C DESPACHO - VIA TERRESTRE COMISSÃO Valor da fatura até $ 5.000,00 50,00 Valor da fatura de € 5.000,01 a R$ 10.000,00 70,00 Valor da fatura de 0$10.000,01 a ($ 25.000,00 90,00 Valor da fatura de ($25.000,01 a Q$ 50.000,00 CES 120,00 Valor da fatura de C$50.000,01 a 0$100.000,00 150,00 Valor da fatura de 0$100.000,01 a 0$200.000,00 200,00 Valor da fatura de Q$200.000,01 em diante 300,00
 

@@ -633,7 +633,7 @@ JORNADA DE TRABALHO: 40 horas
 
 09 - DENOMINAÇÃO DO CARGO: Analista em Trânsito/Engenheiro Civil com Especialização na Área Trânsito , GRUPO 1- GRUPO OCUPACIONAL TÉCNICO SUPERIOR
 
-HABILITAÇÃO PROFISSIONAL: Curso de nível superior em Engenharia Civil com pós- graduação em Engenharia de Trânsito e registro profissional no CREA
+HABILITAÇÃO PROFISSIONAL: Curso de nível superior em Engenharia Civil com pós-graduação em Engenharia de Trânsito e registro profissional no CREA
 
 JORNADA DE TRABALHO: 40 horas
 
@@ -665,7 +665,7 @@ GOVERNADOR IA
 
 • fornecer orientação técnica e revisão tconca e pratica a profissionais e auxiliares. no desenvolvimento de projetos e detalhes complementares, acompanhando a sua execução, para possibilitar o atendimento às normas e especi ficaçõcs técnicas;
 
-• analisar, planejar. coordenar e prover condições satisfatórias para o desempenho técnico- educacional de trânsito, bem como para o desenvolvimento das atividades que permitam o desencadeamento do processo educativo;
+• analisar, planejar. coordenar e prover condições satisfatórias para o desempenho técnico-educacional de trânsito, bem como para o desenvolvimento das atividades que permitam o desencadeamento do processo educativo;
 
 • assistir e orientar profissionais técnicos de trânsito dentro de sua área de competência e de interesse do órgão;
 

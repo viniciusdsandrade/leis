@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/25125"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/7769/text"
 sha256_fonte: "d985bb0568977a3c41ceb6a60d1a29bfeba2c24d005c83fcce25e9d2d0431edd"
-sha256_texto: "df9944a5892597371d16cf0c5e6cc5b082f43dc96fa1aa102b5417db3d2a4072"
+sha256_texto: "afd616b71f995f6ad6654a3cddac6643790dfcabda3e0c1c59f4e3ff19795ac9"
 capturado_em_fonte: "2026-10-21T05:43:56.112985-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -24,7 +24,7 @@ revogada: null
 Dispõe sobre a nomeação de membros para compor o Conselho Municipal de Políticas Culturais para o biênio 2023/2024.
 
 
-**O PREFEITO DO MUNICÍPIO DE PORTO VELHO**, usando da atribuição que lhe confere no inciso IV do artigo 87, da Lei Orgânica do Munício de Porto Velho e tendo em vista o que consta no Ofício nº 129/ASTEC/GAB/FUNCULTURAL, de 03 de abril de 2023 (eDOC 4C3995FA).
+**O PREFEITO DO MUNICÍPIO DE PORTO VELHO**, usando da atribuição que lhe confere no inciso IV do artigo 87, da Lei Orgânica do Munício de Porto Velho e tendo em vista o que consta no Ofício nº 129/ASTEC/GAB/FUNCULTURAL, de 03 de abril de 2023 (e-DOC 4C3995FA).
 
 **RESOLVE:**
 

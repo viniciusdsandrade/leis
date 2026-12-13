@@ -17,7 +17,7 @@ baixado_em: 2026-10-20
 
 RESOLUÇÃO Nº 194, DE 29 DE MARÇO DE 2022
 
-Dispõe sobre o reconhecimento obrigatório de diplomas de mestrado e doutorado obtidos em instituições estrangeiras por instituição de ensino superior brasileira que possua curso de pós- graduação reconhecido e validado na mesma área de conhecimento, alterando-se as Resolução CSMPT nº 165/2019 e CSMPT nº 143/2017 que tratam, respectivamente, dos afastamentos de membros(as) do Ministério Público do Trabalho para frequência de cursos de aperfeiçoamento e estudos e estabelece normas sobre o concurso público para ingresso na carreira do Ministério Público do Trabalho.
+Dispõe sobre o reconhecimento obrigatório de diplomas de mestrado e doutorado obtidos em instituições estrangeiras por instituição de ensino superior brasileira que possua curso de pós-graduação reconhecido e validado na mesma área de conhecimento, alterando-se as Resolução CSMPT nº 165/2019 e CSMPT nº 143/2017 que tratam, respectivamente, dos afastamentos de membros(as) do Ministério Público do Trabalho para frequência de cursos de aperfeiçoamento e estudos e estabelece normas sobre o concurso público para ingresso na carreira do Ministério Público do Trabalho.
 
 O CONSELHO SUPERIOR DO MINISTÉRIO PÚBLICO DO TRABALHO, no uso das atribuições que lhe são conferidas pelo art. 98, inciso I, da Lei Complementar nº 75, de 20 de maio de 1993, e considerando o que consta do Procedimento Administrativo CSMPT PGEA 20.02.0001.0007462/2021-98;
 
@@ -41,7 +41,7 @@ I - aproveitamento desses diplomas como títulos acadêmicos em concursos públi
 
 II - utilização nos concursos de promoção ou remoção por merecimento; e
 
-III - aproveitamento nos processos seletivos de estágios de pós- graduação, no âmbito do Ministério Público, havendo previsão editalícia.
+III - aproveitamento nos processos seletivos de estágios de pós-graduação, no âmbito do Ministério Público, havendo previsão editalícia.
 
 **Parágrafo único.** O não atendimento do disposto no caput deste artigo gera a nulidade dos pontos eventualmente atribuídos na fase específica do concurso público e ainda da formação da lista tríplice nos concursos em relação apenas ao(à) candidato(a) beneficiado com o desatendimento dessa regra, preservando-se os(as) demais integrantes da lista que não tenham sido beneficiados.
 
@@ -49,7 +49,7 @@ III - aproveitamento nos processos seletivos de estágios de pós- graduação, 
 
 **Parágrafo único.** Os órgãos competentes pelos registros ou averbações do Ministério Público do Trabalho comunicará aos(às) interessados(as) que tenham registrado, averbado ou anotado títulos em seus prontuários ou assentamentos funcionais sem comprovar o reconhecimento do título por instituição de ensino superior brasileira que possua curso de pós-graduação reconhecido e avaliado, na mesma área de conhecimento e em nível equivalente ou superior, a fim de que comprovem, no prazo de 60 (sessenta dias), esse reconhecimento, sob pena de não gerarem os efeitos previstos no artigo 1º.
 
-**Art. 3º** No caso de concessão de licença, total ou parcial, para frequência a cursos de pós-graduação em nível de mestrado ou doutorado no exterior, ficam os(as) licenciados(as) obrigados(as) a, no prazo de 2 (dois) anos, contados da conclusão do curso, apresentar prova, junto ao órgão competente para autorizar a concessão da licença, do reconhecimento do título de pós- graduação por instituição de ensino superior brasileira que possua curso de pós-graduação reconhecido e avaliado, na mesma área de conhecimento e em nível equivalente ou superior.
+**Art. 3º** No caso de concessão de licença, total ou parcial, para frequência a cursos de pós-graduação em nível de mestrado ou doutorado no exterior, ficam os(as) licenciados(as) obrigados(as) a, no prazo de 2 (dois) anos, contados da conclusão do curso, apresentar prova, junto ao órgão competente para autorizar a concessão da licença, do reconhecimento do título de pós-graduação por instituição de ensino superior brasileira que possua curso de pós-graduação reconhecido e avaliado, na mesma área de conhecimento e em nível equivalente ou superior.
 
 **§ 1º** O desatendimento ao disposto no caput desse artigo sem justa causa, a ser avaliada pelo órgão competente para a autorização da licença, sem prejuízo de implicar responsabilidade funcional do(a) membro(a) ou servidor(a), acarreta a necessidade de restituição dos subsídios ou remunerações e demais vantagens financeiras percebidos durante o gozo da licença.
 

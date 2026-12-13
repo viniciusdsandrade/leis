@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141769
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141769/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141769"
-sha256_texto: "2cdd791ed480fd5e2548ead8855b2f691f164df801ecae7e3b46695d8db1dd56"
+sha256_texto: "2e997418831562b1b1c462e2fd11481340dacd57609df08c1c01df07def8b6c5"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4046, de 22 de novembro de 2024
@@ -108,7 +108,7 @@ CONCLUSÃO
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo esta Solução de Consulta e declaro a sua vinculação à Solução de Consulta Cosit nº 104, de 2017, com fundamento no art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique- se na forma do art. 43 da referenciada instrução normativa. Dê-se ciência à consulente.
+Aprovo esta Solução de Consulta e declaro a sua vinculação à Solução de Consulta Cosit nº 104, de 2017, com fundamento no art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique-se na forma do art. 43 da referenciada instrução normativa. Dê-se ciência à consulente.
 
 Assinado digitalmente FLÁVIO OSÓRIO DE BARROS Auditor-Fiscal da Receita Federal do Brasil Chefe da SRRF04/Disit
 

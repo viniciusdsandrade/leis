@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28549/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28549/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28549"
-sha256_texto: "b1730f12ee5f8eb800a012aa0479aee41297d192f8a625535d2590a6e60bd8e1"
+sha256_texto: "e541ce5e33910189733bf49fe55bc807ea403beab71ff358f085299fd16feca7"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 538, de 27 de outubro de 1994
@@ -29,7 +29,7 @@ CÓDIGO DA TAB MERCADORIA 8309.90.0000 "Ex" 001 - Tampas para recipientes tubula
 
 **Art. 2º** A Portaria nº 214, de 19 de abril de 1994, publicada no Diário Oficial da União de 20 de abril de 1994, fica assim retificada:
 
-Onde se lê: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capaci- dade igual ou superior a 350 ml, com tampa; Leia-se: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capaci- dade igual ou superior a 350 ml. Onde se lê: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capaci- dade igual ou superior a 350 ml, com tampa; Leia-se: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capaci- dade igual ou superior a 350 ml.
+Onde se lê: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capacidade igual ou superior a 350 ml, com tampa; Leia-se: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capacidade igual ou superior a 350 ml. Onde se lê: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capacidade igual ou superior a 350 ml, com tampa; Leia-se: 7612.90.9901 "Ex" 001 - Recipientes tubulares de alumínio para acondicionamento de bebidas com capacidade igual ou superior a 350 ml.
 
 **Art. 3º** Esta Portaria entra em vigor na data da sua publicação no Diário Oficial da União, podendo ser revogada, a qualquer tempo, se assim o recomendar o interesse nacional.
 

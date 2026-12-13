@@ -21,9 +21,9 @@ Denomina de José Gonçalves Barreto, a Escola Estadual de lQ grau, no municípi
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Denomina de "José Gonçalves Barreto", a Esco- la Estadual de lQ grau, existente no sítio Rancho do Povo, no municí- pio de Catolé do Rocha, neste Estado.
+Art. lQ - Denomina de "José Gonçalves Barreto", a Escola Estadual de lQ grau, existente no sítio Rancho do Povo, no município de Catolé do Rocha, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

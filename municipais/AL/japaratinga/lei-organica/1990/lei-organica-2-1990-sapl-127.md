@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.japaratinga.al.leg.br/norma/127"
 fonte_texto: "https://sapl.japaratinga.al.leg.br/media/sapl/public/normajuridica/1990/127/lei_organica_do_municipio-_comprimida.pdf"
 sha256_fonte: "f01b7ed568dbc099db3e3f791cc354517982d27771f3d4408a57d42e1f5d7fdd"
-sha256_texto: "d423ab05dd142295405a030c52825630e1d84aa3248467f73348319c07500684"
+sha256_texto: "d7aff23cb9ea395ef55f01a7db55bfe0c4f43be74d1d047bd46ab78fcc5c958c"
 baixado_em: "2026-10-15"
 ---
 
@@ -174,7 +174,7 @@ Capitulo IlI DA EDUCAÇÃO, DA CULTURA E DO DESPORTO
 
 Seção 1 DA EDUCAÇÃO
 
-**Art. 117.** O Município, com colaboração da União e Estado de Alagoas, organizará o seu sistema de ensino e atuará, prioritariamente, nas áreas de ensino fundamental e pré- escolar. Parágrafo Unico - O Municipio valorizará as profissionais do ensino, garantido, na forma da lei, planos de carreiras para o magistério público, com piso salarial profissional e ingresso exclusivamente por concurso público de provas e titulos.
+**Art. 117.** O Município, com colaboração da União e Estado de Alagoas, organizará o seu sistema de ensino e atuará, prioritariamente, nas áreas de ensino fundamental e pré-escolar. Parágrafo Unico - O Municipio valorizará as profissionais do ensino, garantido, na forma da lei, planos de carreiras para o magistério público, com piso salarial profissional e ingresso exclusivamente por concurso público de provas e titulos.
 
 **Art. 118.** O ensino fundamental e obrigatório e gratuito e será ministrado em lingua nacional.
 
@@ -368,7 +368,7 @@ Art126. Observando o que dispuser a legislação federal, serão punidos todos o
 
 Seção !!! DO DESPORTO, DO TURISMO E DO LAZER
 
-**Art. 127.** Serão fomentadas, pelo Município, as práticas esportivas formais e não- formais, como direito de cada um, respeitadas as disposições especificas estabelecidas nas instalação e Constituição da República, cumprindo-lhes, inclusive, promover a manutenção de quadra polivalente de esportes na sede do Municipio. ArL. 128. O Município estimulará o turisino, instituindo, inclusive, área destinada a "camping", com a indispensavel infra-estrutura, bem assim incentivara o lazer como torma de promoção social. Capitulo IV DA FAMILIA, DA CRIANÇA, DO ADOLESCENTE, DO IDOSO E DO PORTADOR DE DEFICIENCIA
+**Art. 127.** Serão fomentadas, pelo Município, as práticas esportivas formais e não-formais, como direito de cada um, respeitadas as disposições especificas estabelecidas nas instalação e Constituição da República, cumprindo-lhes, inclusive, promover a manutenção de quadra polivalente de esportes na sede do Municipio. ArL. 128. O Município estimulará o turisino, instituindo, inclusive, área destinada a "camping", com a indispensavel infra-estrutura, bem assim incentivara o lazer como torma de promoção social. Capitulo IV DA FAMILIA, DA CRIANÇA, DO ADOLESCENTE, DO IDOSO E DO PORTADOR DE DEFICIENCIA
 
 **Art.129.** A assistência à família será oferecida na pessoa de cada um de seu integrante.
 
@@ -490,7 +490,7 @@ b) Com os dispositivos do texto do projeto de lei. 4- As emendas aos projetos de
 
 1°. Os bens públicos do patrimônio municipal são inalienáveis, ressalvada a hipótese de desafetação e previa autorização legislativa para transferência do domínio, e ainda imprescritiveis e impenhoráveis. 20-- É obrigatório e inventário anual dos bens integrantes do patrimônio municipal.
 
-Art. 77- Ao município, no exercício da autonomia que lhe é assegurada, incube gerir os bens integrantes do seu patrimônio, controlando-lhe a utilização e promovendo- lhes a conservação.
+Art. 77- Ao município, no exercício da autonomia que lhe é assegurada, incube gerir os bens integrantes do seu patrimônio, controlando-lhe a utilização e promovendo-lhes a conservação.
 
 Art. 78- A alienação de bens municipais, subordinada a comprovação de interesse público na efetuação da medida, será sempre precedida de avaliação e respeitará os seguintes princípios:
 
@@ -532,7 +532,7 @@ Art. 79- O uso de bens municipais por terceiros poderá ser autorizado, permitid
 
 **Art. 106.** O Município incentivará o turismo como fator de desenvolvimento social e econômico. TITULO VIII DA INTERVENÇÃO DA PROPRIEDADE PRIVADA
 
-**Art. 107.** O Poder Público Municipal, no exercício do domínio eminente sobre todos os bens situados no território do municipio, poderá intervir na propriedade privada mediante o estabelecimento de timitações administrativas, ou ainda pela requisição, pela ocupação temporária, pelo servidão administrativa e pela desapropriação. 1°- Entende-se por limitações administrativas as diretrizes pertinentes ao uso e ao gozo dos bens, tendo por finalidade o planejamento da cidade. 2\*- A requisição, destinada a utilização temporária de bens imóveis e serviços privados, terá sempre por fim o atendimento de necessidades urgentes da Administração, assegurada a indenização ao proprietário. 3\*- A ocupação temporária será graciosa ou remunerada, recaindo sempre sobre imóveis, cuja utilização, pela municipalidade, tenha caráter urgente e precário. 4°- A servidão administrativa tem por objeto a facilitação e a prestação de serviços públicos, não aplicando prejuizos quanto ao exercicio da posse pelo proprietário e garantindo- lhe ressarcimento pelos prejuízos que da medida the possam resultar.
+**Art. 107.** O Poder Público Municipal, no exercício do domínio eminente sobre todos os bens situados no território do municipio, poderá intervir na propriedade privada mediante o estabelecimento de timitações administrativas, ou ainda pela requisição, pela ocupação temporária, pelo servidão administrativa e pela desapropriação. 1°- Entende-se por limitações administrativas as diretrizes pertinentes ao uso e ao gozo dos bens, tendo por finalidade o planejamento da cidade. 2\*- A requisição, destinada a utilização temporária de bens imóveis e serviços privados, terá sempre por fim o atendimento de necessidades urgentes da Administração, assegurada a indenização ao proprietário. 3\*- A ocupação temporária será graciosa ou remunerada, recaindo sempre sobre imóveis, cuja utilização, pela municipalidade, tenha caráter urgente e precário. 4°- A servidão administrativa tem por objeto a facilitação e a prestação de serviços públicos, não aplicando prejuizos quanto ao exercicio da posse pelo proprietário e garantindo-lhe ressarcimento pelos prejuízos que da medida the possam resultar.
 
 **Art.108.** O processo expropriatório observará as disposições específicas da Constituição Federal e se processará na conformidade do que a lei estabelecer. TITULO IX
 

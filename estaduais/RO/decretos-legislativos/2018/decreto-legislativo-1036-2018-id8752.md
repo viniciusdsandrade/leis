@@ -17,15 +17,15 @@ baixado_em: 2026-10-15
 
 Autor DEp. caura de Varitalho D.O. n° 210 de 13/22/2058
 
-DECRETO LEGISLATIVO N° 1.036, DE 12 DE DEZEMBRO DE 2018. Suspende a execução das Leis Complementa- res n° 432, de 3 de março de 2008, n° 759, de 2 de janeiro de 2014, das Leis n° 2.492, de 30 de maio de 2011, n° 3.610, de 15 de setembro de 2015, n° 3.686, de 8 de dezembro de 2014 e do Decreto Legislativo n° 646, de 8 de de- zembro de 2014.
+DECRETO LEGISLATIVO N° 1.036, DE 12 DE DEZEMBRO DE 2018. Suspende a execução das Leis Complementares n° 432, de 3 de março de 2008, n° 759, de 2 de janeiro de 2014, das Leis n° 2.492, de 30 de maio de 2011, n° 3.610, de 15 de setembro de 2015, n° 3.686, de 8 de dezembro de 2014 e do Decreto Legislativo n° 646, de 8 de dezembro de 2014.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica suspensa, por inconstitucionalidade, nos termos do inciso XX do arti- go 29 da Constituição Estadual, a execução:
+**Art. 1°.** Fica suspensa, por inconstitucionalidade, nos termos do inciso XX do artigo 29 da Constituição Estadual, a execução:
 
 I - da Lei Complementar n° 432, de 2 de janeiro de 2014, que "Dispõe sobre a Nova Organização do Regime Próprio de Previdência Social dos Servidores Públicos Civis e Militares do Estado de RondôniaạẠạ
 
-II - da Lei Complementar n° 759, 2 de janeiro de 2014, que "Acrescenta dispositi- vos à Lei Complementar n° 215, de 19 de julho de 1999, que 'Cria a Agência de Defesa Agrosilvopastoril do Estado de Rondônia - IDARON' e dá outras providências.;
+II - da Lei Complementar n° 759, 2 de janeiro de 2014, que "Acrescenta dispositivos à Lei Complementar n° 215, de 19 de julho de 1999, que 'Cria a Agência de Defesa Agrosilvopastoril do Estado de Rondônia - IDARON' e dá outras providências.;
 
 III - da Lei n° 2.492, de 30 de maio de 2011, que "Autoriza o Poder Executivo a destinar 1% da verba orçamentária destinada à saúde no Estado para que seja utilizada na prevenção, tratamento e recuperação de dependentes de drogas de quaisquer naturezaạ
 

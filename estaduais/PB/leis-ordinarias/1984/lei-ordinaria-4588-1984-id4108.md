@@ -17,17 +17,17 @@ baixado_em: 2026-10-15
 
 GOVÉRNO DA PARAIBA , de 19 de
 
-LEI N.° 4.588 de 19 84 junho Institui a semestralidade pa ra a concessão de reajustamento geral do funcionalismo estadual, reajusta venci - mentos, salários, gratificações, soldos e proventos dos servidores civis e milita- res do Estado, e dá outras providências.
+LEI N.° 4.588 de 19 84 junho Institui a semestralidade pa ra a concessão de reajustamento geral do funcionalismo estadual, reajusta venci - mentos, salários, gratificações, soldos e proventos dos servidores civis e militares do Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos padrões, referências, símbolos de vencimento, gratificações, soldos, salários, proventos, pensões espe- ciais, salário-família, bem como os encargos de gabinete e de assessoria especial, dos servidores civis e militares do Estado, serão reajustados semestralmente, nos meses de janeiro e julho, de cada ano.
+**Art. 19** - Os valores dos padrões, referências, símbolos de vencimento, gratificações, soldos, salários, proventos, pensões especiais, salário-família, bem como os encargos de gabinete e de assessoria especial, dos servidores civis e militares do Estado, serão reajustados semestralmente, nos meses de janeiro e julho, de cada ano.
 
 **Art. 29** - São reajustados os níveis de reatribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os critérios desta lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
 
-I - o vencimento dos cargos de provimento efetivo inte grantes dos Quadros Permanentes do Serviço Civil da Administração Dire- ta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secreta ria do Tribunal de Contas (Anexo I - Tabelas 1, 2, 3, 4 e 5);
+I - o vencimento dos cargos de provimento efetivo inte grantes dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secreta ria do Tribunal de Contas (Anexo I - Tabelas 1, 2, 3, 4 e 5);
 
-II - o vencimento dos membros da Magistratura, do Minis tério Público, dos Conselheiros, Auditores, Procuradores e Procurador- -Geral do Tribunal de Contas, e integrantes do Grupo Ocupacional Servi- cos Jurídicos - SJ-300 (Anexos, II, III, IV, V, VI, VII e VIII - Tabelas Únicas);
+II - o vencimento dos membros da Magistratura, do Minis tério Público, dos Conselheiros, Auditores, Procuradores e Procurador- -Geral do Tribunal de Contas, e integrantes do Grupo Ocupacional Servicos Jurídicos - SJ-300 (Anexos, II, III, IV, V, VI, VII e VIII - Tabelas Únicas);
 
 junho г, 84 lerde
 
@@ -37,17 +37,17 @@ LEI 4.588 1984 JUNHO
 
 DE DE DE
 
-III - a retribuição dos cargos de provimento em comissão dos Quadros Permanentes do Serviço Civil da Adminis- tração Direta do Poder Executivo, das Secretarias do Tribunal de Justiça e de Contas (Anexo IX - Tabelas 1, 2, 3, 4, 5, 6, 7 e 8) ;
+III - a retribuição dos cargos de provimento em comissão dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, das Secretarias do Tribunal de Justiça e de Contas (Anexo IX - Tabelas 1, 2, 3, 4, 5, 6, 7 e 8) ;
 
-IV - o vencimento dos cargos que compõem as ca tegorias funcionais (Professor e Especialistas em Educação) do Grupo Magistério - MAG-400, assim como a retribuição dos car- gos de provimento em comissão que lhe são pertinentes (Anexo
+IV - o vencimento dos cargos que compõem as ca tegorias funcionais (Professor e Especialistas em Educação) do Grupo Magistério - MAG-400, assim como a retribuição dos cargos de provimento em comissão que lhe são pertinentes (Anexo
 
 X - Tabelas 1, 2 e 3);
 
-V - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Tributação, Arrecadação e Fiscali zação - TAF-500; dos cargos de provimento efetivo de Técnico de Controle Externo e Auxiliar de Controle Externo do Tribunal de Contas e de Técnico de Controle Interno e Auxiliar de Con- trole Interno da Auditoria Geral do Estado (Anexo XI- Tabelas 1, 2 e 3);
+V - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Tributação, Arrecadação e Fiscali zação - TAF-500; dos cargos de provimento efetivo de Técnico de Controle Externo e Auxiliar de Controle Externo do Tribunal de Contas e de Técnico de Controle Interno e Auxiliar de Controle Interno da Auditoria Geral do Estado (Anexo XI- Tabelas 1, 2 e 3);
 
 VI - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Policia Civil e Justiça - PCJ - 600 (Anexo XII - Tabelas 1, 2 e 3);
 
-VII - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Outras Atividades de Nível Supe- rior da Administração Direta do Poder Executivo - PE-ANS-900, da Secretaria do Tribunal de Justiça - TJANS-400 e da Secretaria do Tribunal de Contas - TC-ANS-400 (Anexo XIII - Tabelas 1, 2 e 3);
+VII - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Outras Atividades de Nível Superior da Administração Direta do Poder Executivo - PE-ANS-900, da Secretaria do Tribunal de Justiça - TJANS-400 e da Secretaria do Tribunal de Contas - TC-ANS-400 (Anexo XIII - Tabelas 1, 2 e 3);
 
 VIII - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Ciência, Pesquisa e Tecnologia - - CIPES - 1100 (Anexo XIV - Tabela Unica);
 
@@ -61,15 +61,15 @@ LEI N° 4.588
 
 XI - o vencimento dos cargos que integram o Qua dro Suplementar do Poder Executivo, e bem assim, o Quadro Suple mentar do Magistério (Anexo XVII - Tabelas 1, 2 e 3);
 
-XII - o valor das funções gratificadas da Secre- taria do Tribunal de Justiça (Anexo XVIII - Tabela Única); e
+XII - o valor das funções gratificadas da Secretaria do Tribunal de Justiça (Anexo XVIII - Tabela Única); e
 
-XIII - os salários dos servidores da Administra- ção Direta do Poder Executivo, da Secretaria do Tribunal de Con tas, e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direito do Trabalho (Anexo XIX - Tabela 1 e 2).
+XIII - os salários dos servidores da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Con tas, e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direito do Trabalho (Anexo XIX - Tabela 1 e 2).
 
-**§ 18** - No vencimento fixado no Anexo II, Tabe- la Unica, está incorporada, integralmente, a Representação men- sal pelo Exercício de Função Judicante de que trata o Decreto n° 10.180, de 27 de fevereiro de 1984; a representação indicada em forma de percentual altera e substitui os percentuais estabe lecidos no Decreto n° 9.390, de 05 de março de 1982.
+**§ 18** - No vencimento fixado no Anexo II, Tabela Unica, está incorporada, integralmente, a Representação mensal pelo Exercício de Função Judicante de que trata o Decreto n° 10.180, de 27 de fevereiro de 1984; a representação indicada em forma de percentual altera e substitui os percentuais estabe lecidos no Decreto n° 9.390, de 05 de março de 1982.
 
 **§ 29** - O vencimento estabelecido no Anexo X, Tabela 1 e 2, respectivamente, para as Categorias Funcionais MAG-401.5 a MAG-401.7 (PROFESSOR), e MAG-402.2 a MAG-402.4; MAG 403.2 a MAG-403.4; MAG-404.1 a MAG-404.3; MAG-405.1 a MAG-405.3; MAG-406.1 a MAG-406.3; MAG-407.1 a MAG-407.3 e MAG-408.2 a MAG- 408.4, incorpora, integralmente, a Gratificação de Nível Superi or (GNS), instituidapela lei n° 4.433, de 05 de novembro de 1982, e alterada pela lei n° 4.549, de 05 de dezembro de 1983, a qual fica extinta a partir da vigência desta lei.
 
-**§ 39** - Os funcionários dos Grupos Ocupacionais CIPES-1100; ATC-1200 e ATI- 1300 que foram aproveitados em car- gos de nível de vencimento inferior ao salário-padrão percebido nos órgãos de origem, e beneficiados pelas disposições do § 28, do Decreto n° 10.190, de 28 de março de 1984, terão reajustamen- to no mesmo índice deferido aos Grupos Ocupacionais a que perten çam, incidente sobre o valor do vencimento da Cláusula 4ª do Ter mo de Opção a que se refere o artigo 48 da Lei n° 4.585/84.
+**§ 39** - Os funcionários dos Grupos Ocupacionais CIPES-1100; ATC-1200 e ATI- 1300 que foram aproveitados em cargos de nível de vencimento inferior ao salário-padrão percebido nos órgãos de origem, e beneficiados pelas disposições do § 28, do Decreto n° 10.190, de 28 de março de 1984, terão reajustamento no mesmo índice deferido aos Grupos Ocupacionais a que perten çam, incidente sobre o valor do vencimento da Cláusula 4ª do Ter mo de Opção a que se refere o artigo 48 da Lei n° 4.585/84.
 
 **Art. 39** - O soldo dos Policiais-Militares - ati vos e inativos - fica reajustado na forma do Anexo XX - Tabela Ú nica, de acordo com os indices de Escalonamento Vertical fixado no artigo 112, da lei n° 4.410, de 12 de agosto de 1982.
 
@@ -83,33 +83,33 @@ Parágrafo Único - Fica concedida aos inativos da Polícia Militar - a título 
 
 **Art. 59** - As pensões pagas à conta do Estado são reajustadas para os valores constantes do Anexo XXII, Tabela Uni ca.
 
-**Art. 69** - As gratificações de funções de asses- soria especial e de gabinete são reajustadas em 50% (cinquenta por cento).
+**Art. 69** - As gratificações de funções de assessoria especial e de gabinete são reajustadas em 50% (cinquenta por cento).
 
 **Art. 78** - É fixada em Cr$ 2.000,00 ( dois mil cruzeiros) por dependente, o valor do Salário-Família.
 
 **Art. 89** - Fica majorado em 50% ( cinquenta por cento ) o valor de cada uma das quotas percebidas pelos funcioná rios ativos da Secretaria das Finanças, de que tratam os artigos 18, 20 e 30 da lei n° 3.364, de 29 de novembro de 1965.
 
-**Art. 99** - Fica acrescentado ao artigo 88, da lei número 4.273, de 21 de agosto de 1981, um parágrafo único, com a seguinte redação: "São incorporáveis aos proventos de aposentado- ria as gratificações de que trata este artigo".
+**Art. 99** - Fica acrescentado ao artigo 88, da lei número 4.273, de 21 de agosto de 1981, um parágrafo único, com a seguinte redação: "São incorporáveis aos proventos de aposentadoria as gratificações de que trata este artigo".
 
-**Art. 10** - A parcela paga aos servidores que op- tarem pelo regime estatutário a que se refere a lei n° 4.585, de 14 de março de 1984, caracterizada como "Vantagem Irreajustável e Pessoal" no artigo 58, parágrafo único dessa lei, será incorpo rada ao vencimento de cada funcionário em duas parcelas iguais, uma em janeiro de 1985 e a outra, em janeiro de 1986. Art. ll - Os servidores das entidades referidas no artigo 18, da lei n° 4.585/84, que não tiverem seus salários reajustados a partir de janeiro de 1984, terão um reajuste nas mesmas bases do concedido nesta lei aos servidores do Estado, e farão jus, futuramente, e em obediência ao ciclo semestral, a re ajustamentos em indices idênticos aos deferidos aos servidores da Administração Direta do Poder Executivo.
+**Art. 10** - A parcela paga aos servidores que optarem pelo regime estatutário a que se refere a lei n° 4.585, de 14 de março de 1984, caracterizada como "Vantagem Irreajustável e Pessoal" no artigo 58, parágrafo único dessa lei, será incorpo rada ao vencimento de cada funcionário em duas parcelas iguais, uma em janeiro de 1985 e a outra, em janeiro de 1986. Art. ll - Os servidores das entidades referidas no artigo 18, da lei n° 4.585/84, que não tiverem seus salários reajustados a partir de janeiro de 1984, terão um reajuste nas mesmas bases do concedido nesta lei aos servidores do Estado, e farão jus, futuramente, e em obediência ao ciclo semestral, a re ajustamentos em indices idênticos aos deferidos aos servidores da Administração Direta do Poder Executivo.
 
 E.P. GABINETE DO GOVERNADOR 5.
 
 LEI N° 4.588 DE 19 DE JUNHO DE 1984
 
-**Art. 12** - Procedida a atualização ordenada pelo artigo 29 desta lei (Anexo XI, Tabela 1), fica incorporada a ca- da nível de vencimento do Grupo Ocupacional Tributação, Arrecada- ção e Fiscalização - TAF-500, uma parcela correspondente a 50 (cinquenta) pontos de produtividade, sacados do teto máximo da gratificação estabelecida no artigo 19 da lei n° 4.566, de 06 de dezembro de 1983.
+**Art. 12** - Procedida a atualização ordenada pelo artigo 29 desta lei (Anexo XI, Tabela 1), fica incorporada a cada nível de vencimento do Grupo Ocupacional Tributação, Arrecadação e Fiscalização - TAF-500, uma parcela correspondente a 50 (cinquenta) pontos de produtividade, sacados do teto máximo da gratificação estabelecida no artigo 19 da lei n° 4.566, de 06 de dezembro de 1983.
 
-**§ 19** - O valor remanescente da Gratificação de Produtividade - correspondente a 150 (cento e cinquenta) pontos, será atribuída aos Agentes Fiscais da Fazenda Estadual distribuí dos pelas atividades de Tributação, Arrecadação e Fiscalização, de conformidade com os critérios a serem estabelecidos em Decre- to do Chefe do Poder Executivo.
+**§ 19** - O valor remanescente da Gratificação de Produtividade - correspondente a 150 (cento e cinquenta) pontos, será atribuída aos Agentes Fiscais da Fazenda Estadual distribuí dos pelas atividades de Tributação, Arrecadação e Fiscalização, de conformidade com os critérios a serem estabelecidos em Decreto do Chefe do Poder Executivo.
 
-**§ 29** - Após o reajustamento a que alude o arti- go 49, desta lei, fica incorporada aos proventos dos Agentes Fis cais inativos uma parcela correspondente a 50 (cinquenta) pontos da Gratificação de Produtividade fixada para os Agentes Fiscais em atividade no artigo 19 da lei n° 4.566/83.
+**§ 29** - Após o reajustamento a que alude o artigo 49, desta lei, fica incorporada aos proventos dos Agentes Fis cais inativos uma parcela correspondente a 50 (cinquenta) pontos da Gratificação de Produtividade fixada para os Agentes Fiscais em atividade no artigo 19 da lei n° 4.566/83.
 
-**Art. 13** - A Gratificação de Produtividade, ins- tituida pelo artigo 49, da lei n° 3.600, de 14 de novembro de 1969, devida aos Agentes Fiscais em atividade, será atribuída me diante o sistema de pontos, correspondendo, cada um, a 0,01 (um centésimo) do vencimento do cargo de Agente Fiscal da Fazenda Es tadual, código TAF-501.1, nível I.
+**Art. 13** - A Gratificação de Produtividade, instituida pelo artigo 49, da lei n° 3.600, de 14 de novembro de 1969, devida aos Agentes Fiscais em atividade, será atribuída me diante o sistema de pontos, correspondendo, cada um, a 0,01 (um centésimo) do vencimento do cargo de Agente Fiscal da Fazenda Es tadual, código TAF-501.1, nível I.
 
-**Art. 14** - Os valores e níveis mensais de retri- buição dos servidores civis e militares - ativos e inativos - re sultantes da aplicação dos critérios estabelecidos nesta lei, são reajustados, a partir de 19 de janeiro de 1985, em 60% (sessenta
+**Art. 14** - Os valores e níveis mensais de retribuição dos servidores civis e militares - ativos e inativos - re sultantes da aplicação dos critérios estabelecidos nesta lei, são reajustados, a partir de 19 de janeiro de 1985, em 60% (sessenta
 
 art. 15 - fica o poder executivo autorizado jor por cento). brir, no corrente exercício financeiro, crédito suplementar de, até, Cr$ 50.000.000.000,00 (cinquenta bilhões de cruzeiros), des tinados a suportar os encargos decorrentes da execução desta lei.
 
-**Art. 16** - Esta lei entra em vigor no dia 19 (pri- meiro) de julho de 1984, e revoga as disposições em contrário.
+**Art. 16** - Esta lei entra em vigor no dia 19 (primeiro) de julho de 1984, e revoga as disposições em contrário.
 
 E.P. GABINETE DO GOVERNADOR PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João possoa, 19 de Junho de 1984; 960 da Progar cão da (República. CARLOS JOSE DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Luiz Silvio Ramalho Secretário do Interior e Justiça Pelo reten buedes pra de den dos Santos Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e abastecimento Secretario da Segurança Pública José Jackson Carneiro de Carvalho Secretário da Educação e Cultura Hermano Augusto de Almeida Secretário dos Transportes e Obras José Tota Soares de Figueiredo Secretário da Saúde Adailton Coelho Costa Secretário da Administração Mardelo de Figueiredo Iopes Secretario do Planejamento e Coordenaçao Geral secretario de Servicos Sociais ..... Secretário da Indústria e do Comércio Patrício Leal de Melo Filho Secretário de Minas, Energia e Meio Ambiente Enivaldo Ribeiro Secretário de Saneamento e Habitação
 

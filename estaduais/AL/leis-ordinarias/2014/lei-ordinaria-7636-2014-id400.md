@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7636"
 data: 2014-06-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO BENEFICENTE CRISTÃ &#8211; ASBEC"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO BENEFICENTE CRISTÃ – ASBEC"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/400"

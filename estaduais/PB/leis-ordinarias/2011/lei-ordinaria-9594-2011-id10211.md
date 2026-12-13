@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Certifico, para os daviaos fins, que esta
 
-LEI foi publicada no DOE, 6 \_\_\_ LK.L'P!:1.( ., No.'. Da! :J<.;'1L;;:~",·:::·.","Co 10; :; c( G"'.:-:r!..:n~cf.'i.~E~-6cutiva d-õ H~gj~tro d'e'Ã't',::~'-;~­ Legislação da Casa Civil do Governador
+LEI foi publicada no DOE, 6 \_\_\_ LK.L'P!:1.( ., No.'. Da! :J<.;'1L;;:~",·:::·.","Co 10; :; c( G"'.:-:r!..:n~cf.'i.~E~-6cutiva d-õ H~gj~tro d'e'Ã't',::~'-;~- Legislação da Casa Civil do Governador
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa
 

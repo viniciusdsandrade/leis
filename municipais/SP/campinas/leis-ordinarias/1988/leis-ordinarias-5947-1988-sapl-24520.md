@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ALTERADA PELA LEI 6199;
 fonte: "https://sapl.campinas.sp.leg.br/norma/24520"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1988/24520/24520_texto_integral.pdf"
 sha256_fonte: "10b6ae3202cae899134976902d07a9aa553279b4c9972a1386556669598b67f5"
-sha256_texto: "d940225491a1bbf569a312eea59c920d1162bdc5fc9bc11cfec1ecfeb683e979"
+sha256_texto: "d42a0651210ef15e7c8545d98732593554f488150f2902f1b56d87624a38c144"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ VIII – Rua “SEVERIANO DO AMARAL CAMPOS”, a atual rua 9 do loteamento Jardi
 
 IX – Rua “REINALDO CALIL”, a atual rua 25 do Jardim Botânico, no Distrito de Sousas, com início na rua 24 e término na rua 32 do loteamento Colinas do Ermitage.
 
-X – Rua “ANTONIO FERREIRA DE MAGALHÃES”, a atual rua 10 do loteamento Parque Jatibaia, no Distrito de Sousas, com início na rua 2 e término na rua 1 do mesmo
+X – Rua “ANTONIO FERREIRA DE MAGALHÃES”, a atual rua 10 do loteamento Parque Jatibaia, no Distrito de Sousas, com início na rua 2 e término na rua 1 do mesmo loteamento.
 
 XI – Rua “CLAUDIO ABRAMO”, a atual rua 28 do Jardim Botânico, no Distrito de Sousas, com início na rua 29 e término na rua 24 do mesmo loteamento.
 
@@ -71,7 +71,7 @@ XXII – Rua “JOSIAS DE PAIVA PINHEIRO”, a atual rua 8 do Parque das Anhumas
 
 XXIII – Rua “ZILDO GOZZI”, a atual rua 11 do loteamento Real Parque, no Distrito de Barão Geraldo, com início na rua 2 e término na rua 9 do mesmo loteamento.
 
-XXIV – Rua “DIONÍSIO PIRES”, o caminho 15 do loteamento Chácaras Belvedère, no Distrito de Barão Geraldo, com início no caminho 16 e término no caminho 1 do mesmo
+XXIV – Rua “DIONÍSIO PIRES”, o caminho 15 do loteamento Chácaras Belvedère, no Distrito de Barão Geraldo, com início no caminho 16 e término no caminho 1 do mesmo loteamento.
 
 XXV – Rua “AGUINALDO DOS SANTOS FILHO”, a atual rua 3 do loteamento Real Parque, no Distrito de Barão Geraldo, com início na rua 6 e término na rua 5 do mesmo loteamento.
 

@@ -23,7 +23,7 @@ O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 12** - Fica denomi nada de JARDIM UNIVER SITÃRIO a área reside ncial compre endida entre o Ginásio de Esport e da Univer - sidade Federa l da Paraíb a, o Hospit al Unive rsitário e o conjun to Castelo Branco I.
 
-**Art. 22** - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+**Art. 22** - Esta Lei entra em vigor na data de sua publicaçã o.
 
 **Art. 32** - Revoga m-se as dispos ições em contrá rio.
 

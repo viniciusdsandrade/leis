@@ -45,7 +45,7 @@ VII – o Convênio ICMS 72/20, que altera o Convênio ICMS 142/18, que dispõe 
 
 I – o Convênio ICMS 83/20, que altera o Convênio ICMS 61/20, que autoriza as unidades federadas que menciona a suspender, por 90 (noventa) dias, a rescisão dos programas de parcelamento vigentes, e o restabelecimento na situação em que especifica;
 
-II – o Convênio ICMS 91/20, que altera o Convênio ICMS 190/17, que dispõe, nos termos autorizados na Lei Complementar n. 160, de 7 de agosto de 2017, sobre a remissão de créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro- fiscais, instituídos em desacordo com o disposto na alínea g do inciso XII do §2.º do art. 155 da Constituição Federal, bem como sobre as correspondentes reinstituições;
+II – o Convênio ICMS 91/20, que altera o Convênio ICMS 190/17, que dispõe, nos termos autorizados na Lei Complementar n. 160, de 7 de agosto de 2017, sobre a remissão de créditos tributários, constituídos ou não, decorrentes das isenções, dos incentivos e dos benefícios fiscais ou financeiro-fiscais, instituídos em desacordo com o disposto na alínea g do inciso XII do §2.º do art. 155 da Constituição Federal, bem como sobre as correspondentes reinstituições;
 
 III – o Convênio ICMS 101/20, que revigora e prorroga disposições de Convênio que concedem benefícios fiscais.
 

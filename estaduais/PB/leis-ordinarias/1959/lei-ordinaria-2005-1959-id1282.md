@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1959
 
-LEI N. 2.005 de 18 de Março Concede auxílio ao Cen- tro Proletário Beneficente do Bair ro de Mandacarú e dá outras provi- dências.
+LEI N. 2.005 de 18 de Março Concede auxílio ao Centro Proletário Beneficente do Bair ro de Mandacarú e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu promul go a seguinte Lei:
 

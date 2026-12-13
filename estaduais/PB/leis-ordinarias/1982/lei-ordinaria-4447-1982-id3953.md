@@ -21,7 +21,7 @@ LEI N.° 4.447 , de 09 de dezembro de 19 82 Reconhece de utilidade Públi ca o '
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecido de utilidade pública o LAR FABIANO DE CRISTO, sociedade civil sem fins lucrativos, de natureza fi- lantrópica, com o objetivo principal de amparar a infância carente, fun cionando em vários estados do país, inclusive na Paraíba, em João Pessoa, com sede e foro na cidade do Rio de Janeiro.
+**Art. 1°** - Fica reconhecido de utilidade pública o LAR FABIANO DE CRISTO, sociedade civil sem fins lucrativos, de natureza filantrópica, com o objetivo principal de amparar a infância carente, fun cionando em vários estados do país, inclusive na Paraíba, em João Pessoa, com sede e foro na cidade do Rio de Janeiro.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes - soa, 11 de dezembro de 1982; 94º da Proclamação da República. lelani eua CLÓVIS BEZERRA CAVALCANTI GOVERNADOR ANANIAS PORDEUS GADELHA SECRETÁRIO DO INTERIOR E JUSTIÇA ADAILTON COELHO COSTA SECRETÁRIO DO TRABALHO E SERVIÇOS SOCIAIS
 

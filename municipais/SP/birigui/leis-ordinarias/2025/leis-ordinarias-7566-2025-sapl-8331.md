@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8331"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3175/text"
 sha256_fonte: "87ddbfb6596bb8a57e374a4e7c7614d1133468b311bd5f017eca06e67eef324c"
-sha256_texto: "41adec0ab01cc7287d4243ef5f4e77eb5121bb799c2101030bfe20027b8da61e"
+sha256_texto: "615805e07edb367cf6b361c2c13dd5436d32d8c20839b100f950e16dacdd7c35"
 capturado_em_fonte: "2026-10-27T17:47:20.184280-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Eu, **SAMANTA PAULA ALBANI BORINI**, Prefeita Municipal de Birigui, do Estado de
 
 Art. 1º.
 
-Fica o Poder Executivo Municipal autorizado a outorgar a escritura deﬁnitiva dos lotes 06, 07, 08 e 09 da quadra 01, da Avenida Geraldo Liesse – 2º Distrito Industrial “Armando Penterich”, doada através de Termo de Compromisso de Doação à empresa **BIOPEL INDÚSTRIA E COMÉRCIO DE PAPÉIS E ARTEFATOS LTDA.**, inscrita no CNPJ sob nº 11.404.073/0001-65, representada pelo senhor **GABRIEL ANHÊ PEREZ CAITANO**, nos termos do art. 5º da Lei Municipal nº 5.477, de 11 de novembro de 2011, alterado pela Lei Municipal nº 6.664 de 13 de dezembro de 2018.
+Fica o Poder Executivo Municipal autorizado a outorgar a escritura definitiva dos lotes 06, 07, 08 e 09 da quadra 01, da Avenida Geraldo Liesse – 2º Distrito Industrial “Armando Penterich”, doada através de Termo de Compromisso de Doação à empresa **BIOPEL INDÚSTRIA E COMÉRCIO DE PAPÉIS E ARTEFATOS LTDA.**, inscrita no CNPJ sob nº 11.404.073/0001-65, representada pelo senhor **GABRIEL ANHÊ PEREZ CAITANO**, nos termos do art. 5º da Lei Municipal nº 5.477, de 11 de novembro de 2011, alterado pela Lei Municipal nº 6.664 de 13 de dezembro de 2018.
 
 
 Art. 2º.

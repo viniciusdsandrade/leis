@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.803 de 19 75 , de 10 de outubro Cria cargos no quadro Per- manente do Serviço Civil da Admi nistração Direta do Poder Exe- cutivo e da outras providências.
+LEI N.° 3.803 de 19 75 , de 10 de outubro Cria cargos no quadro Permanente do Serviço Civil da Admi nistração Direta do Poder Executivo e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam criados, no Vaudro Permanente do serviço Civil da Administração Direta do Poder Executivo, com 10- tação fixada na secretaria da Administração, os cargos constantes do Alixo a esta Lei, em número, na forma e com os valores de re- tribuição mensal aí estabelecidos, para atender aos encargos de Direção da Frefeitura do centro doministrativo do estado, de que trata o artigo 1º, da lei n° 3.788, de 15 de julho de 1975.
+**Art. 18** - Ficam criados, no Vaudro Permanente do serviço Civil da Administração Direta do Poder Executivo, com 10- tação fixada na secretaria da Administração, os cargos constantes do Alixo a esta Lei, em número, na forma e com os valores de retribuição mensal aí estabelecidos, para atender aos encargos de Direção da Frefeitura do centro doministrativo do estado, de que trata o artigo 1º, da lei n° 3.788, de 15 de julho de 1975.
 
 **Art. 29** - asta Lei entra eu vigor na data da sua pu blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João de 1975; 87% da Proclamação da lepúbli ressoa, 10 de outubro Cil. O Balne S1
 

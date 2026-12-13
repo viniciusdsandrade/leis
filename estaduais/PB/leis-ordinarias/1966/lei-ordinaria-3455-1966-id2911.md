@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o a
 
 **Art. 19** - O impôsto sôbre a transmissão de bens imóveis e de direitos a êles relativos incide sôbre:
 
-I - a transmissão da propriedade de bens imóveis, em con- sequência de:
+I - a transmissão da propriedade de bens imóveis, em consequência de:
 
 a) sucessão legítima ou testamentária, inclusive institui ção de fideicomisso;
 
@@ -41,7 +41,7 @@ h) sentença declaratória de usucapião ou supletiva
 
 PUBLICADO NO D. OFIGIAL DESTA DATA En 341+ 22 1 1966 24. Rep 20 1 67
 
-- 2 - GÒVÊRNO DA PARAÍBA de manifestação de vontade na transnissão de bens 1 móveis e de direito a éles relativos; 1) mandato em causa própria e seus substabelecimen- tos, quando o instrumento contiver os requisitos eg senciais à compra e venda;
+- 2 - GÒVÊRNO DA PARAÍBA de manifestação de vontade na transnissão de bens 1 móveis e de direito a éles relativos; 1) mandato em causa própria e seus substabelecimentos, quando o instrumento contiver os requisitos eg senciais à compra e venda;
 
 j) outros quaisquer atos e contratos tranglativo s da propriedade de bens imóveis, sujeitos à transcri ção na forma da lei.
 
@@ -49,7 +49,7 @@ II - a transmissão de domínio útil, por ato entre vivos ou por causa de morte
 
 III - a instituição de usufruto, convencional ou testamen tário, sôbre bens imóveis e sua extinção, por conso lidação, na pessoa do nú-proprietário;
 
-IV - a cessão de direitos relativos às transmissões pre- vistas nos incisos I e II;
+IV - a cessão de direitos relativos às transmissões previstas nos incisos I e II;
 
 V - a permuta de bens e direitos a que se refere éstear tigo; Paragrafo único - Nas tranamissões decorrentes de suceg são legítima ou testamentaria, ocorrem tantos fatos geradores distintos quantos se jan os herdeiros ou legatários.
 
@@ -67,7 +67,7 @@ GOVÊRNO DA PARAÍBA - 3 - Estado, ainda que a mutação patrimonial decorra de 
 
 I - a transmissão de bens e direito referido nesta lei ao patrinônio:
 
-a) da União, dos Estados e dos Municípios, inclusi- ve autarquias;
+a) da União, dos Estados e dos Municípios, inclusive autarquias;
 
 b) de partidos políticos e de templos de qualquer culto;
 
@@ -75,7 +75,7 @@ c) de instituições de educação ou de assistência 90- cial, observados os re
 
 II - a incorporação dos bens e direitos referidos nesta
 
-lei ao patrimônio de pessoa jurídica, em pagamento do capital subscrito, ressalvado o disposto no arti- go seguinte;
+lei ao patrimônio de pessoa jurídica, em pagamento do capital subscrito, ressalvado o disposto no artigo seguinte;
 
 III- a desincorporação dos bens e direitos transmitidos na forma do inciso anterior, quando reverterem aos primitivos alienantes;
 
@@ -85,21 +85,21 @@ V - a transmissão do domínio, direto e da núa-proprieda- de ;
 
 VI - a cessão prevista no inciso IV do artigo 1º, quando o cedente fôr qualquer das entidades referidas no in ciso I dêste artigo.
 
-**Parágrafo único** - O disposto na letra e do inciso I dês- te artigo condiciona-se a observância dos seguintes requisitos, pelas entidades ne- la referidas:
+**Parágrafo único** - O disposto na letra e do inciso I dêste artigo condiciona-se a observância dos seguintes requisitos, pelas entidades nela referidas:
 
 a) não distribuirem a seus dirigentes ou associados qual
 
 - 4 - GOVÊRNO DA PARAÍBA quer parcela de seu patrimônio ou de suas rendas, a tí tulo de partícipação nos respectivos lucros;
 
-b) aplicarem integralmente, no país os seus recursos na manutenção e no desenvolvimento dos objetivos soci- ais;
+b) aplicarem integralmente, no país os seus recursos na manutenção e no desenvolvimento dos objetivos sociais;
 
 c) manteren escrituração de suas receitas e despesas, en livros revestidos das formalidades capazes de asse- furar sua exatidão.
 
-**Art. 5º** - O disposto no inciso II do artigo anterior não se aplica quando a pessoa jurídica adquirente tem como atividade preponderan- te a venda ou a locação da propriedade inobiliária, ou a cessão de direitos rela- tivos à sua aquisição.
+**Art. 5º** - O disposto no inciso II do artigo anterior não se aplica quando a pessoa jurídica adquirente tem como atividade preponderante a venda ou a locação da propriedade inobiliária, ou a cessão de direitos relativos à sua aquisição.
 
 **§ 19** - Considera-se caracterizada a atividade preponde rante referida neste artigo quando mais de 50% (cinquenta por cento) da receita 9 peracional da pessoa jurídica adquirente nos 2 (dois) anos anteriores e nos 2 (dois) anos subsequentes a aquisição, decorrer de transações mencionadas nêste artigo.
 
-**§ 20** - Se a pessoa jurídica adquirente iniciar suas a- tividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior, levando-se em conta os 3 (três) pri meiros anos seguintes à data da aquisição.
+**§ 20** - Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no parágrafo anterior, levando-se em conta os 3 (três) pri meiros anos seguintes à data da aquisição.
 
 **§ 3º** - Verificada a preponderância referida nêste arti 30, tornar-se-á devido o inpôsto nos têrmos da lei vizente à data da aquisição, sê bre o valor dos bens ou direitos nesta data.
 
@@ -139,7 +139,7 @@ II - no caso do inciso IV do artigo 18, o cedente;
 
 III - na permuta, cada un dos pernutantes.
 
-**Art. 10** - O impôsto é recolhido no tempo e na forma que o regulamento dispuser, observadas as disposições da lei civil, no que forem apli- cáveis.
+**Art. 10** - O impôsto é recolhido no tempo e na forma que o regulamento dispuser, observadas as disposições da lei civil, no que forem aplicáveis.
 
 **Art. 11** - O comprovante do pagamento do impôsto estará sujeito a revalidação quando a trangmissão da propriedade ou dos direitos a ela re lativos não se efetivar dentro de 90 (noventa) dias, contados da data de sua enis- são•
 
@@ -147,27 +147,27 @@ III - na permuta, cada un dos pernutantes.
 
 I - quando não se efetivar o ato ou contrato sôbre que se tiver pago o impôsto;
 
-II - quando fôr declarado, por decisão judicial, passa- da en julgado, a nulidade do ato ou contrato sôbre oue se tiver pago o impôsto;
+II - quando fôr declarado, por decisão judicial, passada en julgado, a nulidade do ato ou contrato sôbre oue se tiver pago o impôsto;
 
 III - quando fôr posteriormente reconhecida a não-inci - dência ou o direito à isenção;
 
 IV - êrro de fato. Paragrafo único - Na retrovenda e na compra e venda clay sulada com pacto de melhor comprador não e devido o impôsto na volta dos bens ao domínio do alienante, mas não se restitui o imposto pago.
 
-**Art. 13** - O instrunento de compromisso de compra e ven- da de terreno ou de parte ideal dêste, ben como o de cessão dos respectivos direi- tos, cumulado com o de construção, por empreitada de lavor e nateriais, deve ser exibido à Fazenda, antes de iniciada a obra contratada.
+**Art. 13** - O instrunento de compromisso de compra e venda de terreno ou de parte ideal dêste, ben como o de cessão dos respectivos direitos, cumulado com o de construção, por empreitada de lavor e nateriais, deve ser exibido à Fazenda, antes de iniciada a obra contratada.
 
-**Parágrafo único** - Na falta da formalidade prevista nes- te artigo, a base para cálculo do impôsto incluirá o valor venal da construção, no estado em que se encontrar, no momento do pagamento do tributo.
+**Parágrafo único** - Na falta da formalidade prevista neste artigo, a base para cálculo do impôsto incluirá o valor venal da construção, no estado em que se encontrar, no momento do pagamento do tributo.
 
-**Art. 14** - As disposições desta lei aplican-se as trans- missões decorrentes de sucessão aberta antes da data de sua vigência, desde que, na mesma data, não exista nos respectivos autos de inventario ou arrolamento, deci
+**Art. 14** - As disposições desta lei aplican-se as transmissões decorrentes de sucessão aberta antes da data de sua vigência, desde que, na mesma data, não exista nos respectivos autos de inventario ou arrolamento, deci
 
 - 7 - GOVÊRNO DA FARAÍBA são definitiva sôbre o calculo do imposto devido.
 
 **Art. 15** - As infrações a esta lei, ao seu regulamento e aos atos normativos destinados a completá-los serão punidas:
 
-I - com multa igual a una até três vezes o valor do im pôsto não inferior ao valor do maior salário mínimo vigente no Istado, quando a infração se referir a falta de recolhimento do tributo nos prazos regula- mentares;
+I - com multa igual a una até três vezes o valor do im pôsto não inferior ao valor do maior salário mínimo vigente no Istado, quando a infração se referir a falta de recolhimento do tributo nos prazos regulamentares;
 
 II - com multa iqual a metade até três vezes o valor do maior salário mínino mensal vigente no Estado, nos demais casos.
 
-**Parágrafo único** - Ocorrendo fraude ou sonegação, a mul- ta será aumentada de 100% (cem por cento), e, no caso de reincidência, será aplica da em dôbro.
+**Parágrafo único** - Ocorrendo fraude ou sonegação, a multa será aumentada de 100% (cem por cento), e, no caso de reincidência, será aplica da em dôbro.
 
 **Art. 16** - O Poder Executivo regulanentara a execução des ta lei, estabelecendo as medidas de fiscalização e contrôle de arrecadação necessa rias a assegurar a exata cobrança do tributo.
 

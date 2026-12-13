@@ -91,7 +91,7 @@ II – Subprograma de Fomento ao Mercado de Hidrogênio Verde.
 
 ##### Seção II Do Subprograma de Pesquisa, Desenvolvimento e Inovação
 
-**Art. 9º** O Subprograma de Pesquisa, Desenvolvimento e Inovação tem como finalidade o fomento a pesquisas científico-tecnológicas voltadas ao desenvolvimento tecnológico da produção do Hidrogênio Verde e de seus derivados utilizados ou processados na indústria, mobilidade urbana e transportes, e à concepção de modelos econômico- financeiros para a cadeia produtiva do Hidrogênio Verde no Estado do Estado de Alagoas.
+**Art. 9º** O Subprograma de Pesquisa, Desenvolvimento e Inovação tem como finalidade o fomento a pesquisas científico-tecnológicas voltadas ao desenvolvimento tecnológico da produção do Hidrogênio Verde e de seus derivados utilizados ou processados na indústria, mobilidade urbana e transportes, e à concepção de modelos econômico-financeiros para a cadeia produtiva do Hidrogênio Verde no Estado do Estado de Alagoas.
 
 **Parágrafo único.** Constituem objetivos específicos do Subprograma de Pesquisa, Desenvolvimento e Inovação:
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 60 de MAIO
 
-LEI N.2. 248 de 20 Autoriza a concessão de crédi to especial de C$200.000,00, destina- do a Escola Comercial "Conogo José Vi ana", de Souza.
+LEI N.2. 248 de 20 Autoriza a concessão de crédi to especial de C$200.000,00, destinado a Escola Comercial "Conogo José Vi ana", de Souza.
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Legialativo decreta e eu s noio no a seguinte lei:
 
-**Art. 12** - Fica o Govêrno do Estudo, autorizado a conce der a Escola Comercial "Conego José Viana", na cida e de Sou- sa, un auxilio de C$200.000,00 (duzentos mil cruzeiros), des- tinado ao aparelhamento e instalações da nova sede do referi- do educandário.
+**Art. 12** - Fica o Govêrno do Estudo, autorizado a conce der a Escola Comercial "Conego José Viana", na cida e de Sousa, un auxilio de C$200.000,00 (duzentos mil cruzeiros), destinado ao aparelhamento e instalações da nova sede do referido educandário.
 
 **Art. 2º** - O Poder Executivo abrirá o crédito especial correspondente ao auxílio concedido, efetuando o pag mento em três parcelas.
 

@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA de 28 de novembro de 19 50.
 
 LEI N. 501 Concede pensão.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-Art. 1e - Fica o Governo do Estado autori zado a conceder a pensão mensa] de $ 250,00 ( duzentos e cincoen- ta cruzeiros ) a D. Alvina Moura da Fonseca, viuva do ex-funcioná rio público estadual, Teodósio José da Fonseca Júnior.
+Art. 1e - Fica o Governo do Estado autori zado a conceder a pensão mensa] de $ 250,00 ( duzentos e cincoenta cruzeiros ) a D. Alvina Moura da Fonseca, viuva do ex-funcioná rio público estadual, Teodósio José da Fonseca Júnior.
 
 **Art. 20** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de novembro de 1950; 622 da Proclamação da República. José Verguia Jean de fis for
 

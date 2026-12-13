@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002791
 
-Esclarece a respeito do servico de au- ditoria independente em operacoes de consorcio.
+Esclarece a respeito do servico de auditoria independente em operacoes de consorcio.
 
-Tendo em vista duvidas suscitadas pelo mercado a res- peito do contido no Regulamento anexo a Circular n. 2.766, de 03.07.97, esclarecemos que as despesas referentes aos servicos de au- ditoria independente pertinentes ao segmento de consorcio devem ser cobertas pela remuneracao recebida pela empresa administradora a ti- tulo de taxa de administracao.
+Tendo em vista duvidas suscitadas pelo mercado a respeito do contido no Regulamento anexo a Circular n. 2.766, de 03.07.97, esclarecemos que as despesas referentes aos servicos de auditoria independente pertinentes ao segmento de consorcio devem ser cobertas pela remuneracao recebida pela empresa administradora a titulo de taxa de administracao.
 
 Brasilia, 10 de marco de 1998.
 

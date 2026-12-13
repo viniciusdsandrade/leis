@@ -62,7 +62,7 @@ a) a elevação dos preços dos veículos beneficiados em percentual superior ao
 
 b) a revogação da redução de alíquota do IPI;
 
-c) o descumprimento do compromisso celebrado entre repre-sentantes de trabalhadores, de empresários das indústrias automobilísticas e do governo que assegura:
+c) o descumprimento do compromisso celebrado entre representantes de trabalhadores, de empresários das indústrias automobilísticas e do governo que assegura:
 
 1 - a manutenção do nível de emprego e garantia de salário entre 27 de março de 1992 e 30 de junho de 1992;
 

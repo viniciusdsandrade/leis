@@ -21,7 +21,7 @@ LEI Nº2.156, de 12 de Setembro Autoriza a abertura do credito especial de Q$ 1.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir, no cor- rente exercício, pela Secretaria do Interior e Segurança Pública, o crédito especial da quantia de Q$ 1.000.000,00 (hum milhão de cruzeiros), para aten- der à instalação e manutenção do Departamento de Assistência e Proteção aos Menores, criada pelo Decreto nº 912, de 29 de Dezembro de 1937.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, pela Secretaria do Interior e Segurança Pública, o crédito especial da quantia de Q$ 1.000.000,00 (hum milhão de cruzeiros), para atender à instalação e manutenção do Departamento de Assistência e Proteção aos Menores, criada pelo Decreto nº 912, de 29 de Dezembro de 1937.
 
 **Art. 2º** - Ficam equiparados aos vencimentos do Delegado d a Ordem Política e Social, os do Diretor do Departamento de Assistência e Prote ção a henores.
 

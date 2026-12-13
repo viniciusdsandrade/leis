@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.agudo.rs.leg.br/norma/2824"
 fonte_texto: "https://sapl.agudo.rs.leg.br/ta/5172/text"
 sha256_fonte: "5f109a3ad62ad6dee3318aa58a8a19fddb44d59b2beb6169ac25e72292026041"
-sha256_texto: "a8c3de2483a2659552b457cb18d8c43acad5dac93e68150650b8fdf5ef93971b"
+sha256_texto: "2da7c49b8535c3668ac7807c339c81c2c2ea820f6d73ac42daeae0b5ba9ae0b9"
 capturado_em_fonte: "2026-10-21T07:22:04.480549-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -37,7 +37,7 @@ Art. 1º.
 
 Parágrafo único.
 
-O laureado com a homenagem a que se refere este artigo é natural de Agudo, nascido em 26 de outubro de 1957; tem formação acadêmica em Teologia, pós- graduação e doutorado em Teologia - Bíblia; é Pastor da Igreja Evangélica de Confissão Luterana no Brasil - IECLB, ocupando os cargos de Vice-Pastor Sinodal do Sínodo Nordeste Gaúcho, Secretário Geral e Pastor Presidente para o quadriênio 2011-2015; é professor de Teologia na Escola Superior de Teologia de São Leopoldo; pregador e escritor de temas religiosos vinculados à IECLB para todo o Brasil.
+O laureado com a homenagem a que se refere este artigo é natural de Agudo, nascido em 26 de outubro de 1957; tem formação acadêmica em Teologia, pós-graduação e doutorado em Teologia - Bíblia; é Pastor da Igreja Evangélica de Confissão Luterana no Brasil - IECLB, ocupando os cargos de Vice-Pastor Sinodal do Sínodo Nordeste Gaúcho, Secretário Geral e Pastor Presidente para o quadriênio 2011-2015; é professor de Teologia na Escola Superior de Teologia de São Leopoldo; pregador e escritor de temas religiosos vinculados à IECLB para todo o Brasil.
 
 
 Art. 2º.

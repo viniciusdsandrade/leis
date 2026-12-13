@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143595
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143595/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143595"
-sha256_texto: "582552884e734d3d93c29c3c21f16bd07d4d80658eb954de618e910750a9a794"
+sha256_texto: "aeed9d1f82490ecff3b3b437aaa386b3f32cc13e9961019c30e6e48de5427ec6"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4013, de 2 de abril de 2025
@@ -136,7 +136,7 @@ k) Para fins de se determinar as bases de cálculos (percentual sobre a receita 
 
 FUNDAMENTOS
 
-6. A consulta preenche os requisitos de admissibilidade, devendo ser conhecida. Ressalte- se, porém, que a Solução de Consulta não se presta a verificar a exatidão dos fatos apresentados pela interessada, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, partindo da premissa de que há conformidade entre estes e a realidade
+6. A consulta preenche os requisitos de admissibilidade, devendo ser conhecida. Ressalte-se, porém, que a Solução de Consulta não se presta a verificar a exatidão dos fatos apresentados pela interessada, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, partindo da premissa de que há conformidade entre estes e a realidade
 
 factual. Nesse sentido, não convalida nem invalida quaisquer informações, interpretações, ações ou classificações fiscais apresentadas pela consulente, e não gera qualquer efeito caso se constate, a qualquer tempo, que não foram descritos, adequadamente, os fatos, aos quais, em tese, se aplica a Solução de Consulta. Feitas estas considerações, passamos à análise do caso. 7. O art. 592 do RIR/2018 decorre do art. 15, da Lei nº 9.249, de 26 de dezembro de 1995, que trata do Imposto sobre a Renda da Pessoa Jurídica (IRPJ) apurado na sistemática do lucro presumido. Tal dispositivo possui conexão com o art. 20 da mesma Lei, que trata da Contribuição Social sobre o Lucro Líquido (CSLL) apurada com base no resultado presumido. Portanto, a presente consulta alcança os dois dispositivos legais, vez que a sistemática de determinação da base de cálculo do IRPJ e da CSLL, na opção pelo lucro presumido, passa pela aplicação dos percentuais definidos nos arts. 15 e 20 da Lei nº 9.249, de 1995, à receita bruta auferida pela pessoa jurídica. 8. Transcrevem-se abaixo os dispositivos legais e normativos pertinentes (grifos nossos), assim como as Soluções de Consultas emitidas pela Coordenação-Geral de Tributação – Cosit, que possuem efeito vinculante no âmbito da RFB por força do art. 33, I, da Instrução Normativa RFB nº 2.058 de 9 de dezembro de 2021:
 

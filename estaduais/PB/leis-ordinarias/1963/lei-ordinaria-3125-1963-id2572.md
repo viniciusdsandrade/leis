@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N: 3.125 , de 12 de de 19 63 dezembro Autoriza o Governo do Estado a abrir credito especi- al para o fim que menciona.
+LEI N: 3.125 , de 12 de de 19 63 dezembro Autoriza o Governo do Estado a abrir credito especial para o fim que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a a- brir crédito especial até à quantia de @ 10.000.000,00 (dez ml - lhões de cruzeiros), destinado à construção e instalação de pré - dios para o funcionamento dos Comissariados de Polícia de Cruz das Armas, Jaguaribe, Torrelândia, Rogers e Tambaú, todos nesta Capi- tal.
+**Art. 19** - Fica o Govêrno do Estado autorizado a abrir crédito especial até à quantia de @ 10.000.000,00 (dez ml - lhões de cruzeiros), destinado à construção e instalação de pré - dios para o funcionamento dos Comissariados de Polícia de Cruz das Armas, Jaguaribe, Torrelândia, Rogers e Tambaú, todos nesta Capital.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1963; 75º da Proclamação da República.

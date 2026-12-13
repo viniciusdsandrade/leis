@@ -21,9 +21,9 @@ LEI N.° 5.061 Reconhece de Utilidade Pública a ASSOCIAÇÃO DE AMIGOS E MORADO
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a ASSOCIA- ÇÃO DE AMIGOS E MORADORES DO MANGUINHO, localizada na Rua Manguinho BR 111 nº 202, na cidade de Bayeux-Pb.
+**Art. 10** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DE AMIGOS E MORADORES DO MANGUINHO, localizada na Rua Manguinho BR 111 nº 202, na cidade de Bayeux-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR waldyd YiYa dos Santos Lima da Justiça Secretário de sã e Benevides Saton Henriques do Gabinete Civil Secretário Chefe
 

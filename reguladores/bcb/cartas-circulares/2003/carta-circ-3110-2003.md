@@ -44,7 +44,7 @@ SEÇÃO : Procedimentos Especiais - 11
 
 2 - Os documentos trocados no penúltimo dia útil do ano, girados contra as praças centralizadas, poderão ser devolvidos até o primeiro dia útil do ano seguinte. (Cta-Circ 3110 1)
 
-3 - O Executante fica incumbido de divulgar os horários, estabeleci- dos em comum acordo com os participantes, para a realização: (Cta-Circ 3110 1)
+3 - O Executante fica incumbido de divulgar os horários, estabelecidos em comum acordo com os participantes, para a realização: (Cta-Circ 3110 1)
 
 a) no dia 24 de dezembro e na Quarta-Feira de Cinzas, das sessões de troca e de devolução; (Cta-Circ 3110 1)
 

@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - 0 crédito a que se refere o artigo anterior terá vigência em dois exercícios.
 
-**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba,. em Joao Pes- soa, 23 de abril de 1963; 752 da Proclamação da República.
+**Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba,. em Joao Pessoa, 23 de abril de 1963; 752 da Proclamação da República.
 
 - 12

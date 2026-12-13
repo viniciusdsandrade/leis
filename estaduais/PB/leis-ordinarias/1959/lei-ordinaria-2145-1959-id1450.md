@@ -21,6 +21,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Jegislativo decreta 
 
 **Art. 19** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria das Finanças, o crédito especial de ($ 50.000,00 (cinquenta mil cruzeiros), destinado a auxiliar a Associação de Pro teção e Assistência à Maternidade e à Infância de Piancó, mantenedo ra da Maternidade "Violante Leite", daquela cidade.
 
-**Art. 20** - ista Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 15 de julho de 1959; 712 da Proclamação da República. Sean
+**Art. 20** - ista Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de julho de 1959; 712 da Proclamação da República. Sean
 
 PUBLIADO AO 1.1. DESTI DA 1 Q -/1959

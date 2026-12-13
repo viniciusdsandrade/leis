@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/9164"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/9164/9164_texto_integral.pdf"
 sha256_fonte: "a8bd7341c763d0f51bf7528cebcce478023e0f1a62b27109499051a48804add0"
-sha256_texto: "a7e58e8f76d49fcfc7d621278a26b4b6c3dd86f6297d2d85bb5a1b71d3a8716d"
+sha256_texto: "4c53a1399abab295c3fe91feea9a6665c8811fc36e04ae8c03e18113bd0b3e69"
 baixado_em: "2026-10-22"
 ---
 
@@ -49,11 +49,11 @@ X – Praça Triangular, localizada no loteamento Jardim Paranapanema, de propri
 
 **Art. 2º** - O §1º do art. 2º da Lei nº 5.410, de 04 de abril de 1984, passa a vigorar com a seguinte redação: “Art. 2º .......................................................................................................
 
-**§ 1º** - Na hipótese de os concessionários ou sucessores descumprirem as cláusulas constantes do Termo Administrativo as áreas dos terrenos respectivos reverterão ao patrimônio municipal, sem qualquer ônus para a Prefeitura. (NR)
+**§ 1º** - Na hipótese de os concessionários ou sucessores descumprirem as cláusulas constantes do Termo Administrativo as áreas dos terrenos respectivos reverterão ao patrimônio municipal, sem qualquer ônus para a Prefeitura. (NR) .......................................................................................................”
 
 **Art. 3º** - O caput do art. 3º da Lei 5.410, de 04 de abril de 1984, passa a vigorar com a seguinte redação:
 
-“Art. 3º - A concessão de direito real de uso será formalizada e outorgada pela Prefeitura Municipal, por meio de Termo Administrativo, a ser registrado posteriormente em livro próprio do competente Cartório de Registro de Imóveis. (NR)
+“Art. 3º - A concessão de direito real de uso será formalizada e outorgada pela Prefeitura Municipal, por meio de Termo Administrativo, a ser registrado posteriormente em livro próprio do competente Cartório de Registro de Imóveis. (NR) .......................................................................................................”
 
 **Art. 4º** - Esta lei entra em vigor na data da sua publicação.
 

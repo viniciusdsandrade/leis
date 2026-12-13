@@ -25,13 +25,13 @@ DtNCIAS.
 
 O GOVERNADO R DO ESTADO DA PARAlBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica criado o Município de São Bento de Pombal, tendo por sede o povoado de igual nome, elevado à catego- ria de cidade.
+Art. lQ - Fica criado o Município de São Bento de Pombal, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
 Parágrafo Único - Os limites do Município de São Bento de Pombal são os seguintes:
 
-I - Ao Norte, começando pelo Município de Pom- bal e pelas propriedades "Capuchu", "Serraria", "Povoado de Ar- ruda Câmara","Ala gadiço", "Sitio Algodões" e o Município de Con- dado;
+I - Ao Norte, começando pelo Município de Pombal e pelas propriedades "Capuchu", "Serraria", "Povoado de Arruda Câmara","Ala gadiço", "Sitio Algodões" e o Município de Condado;
 
-II - Ao Sul, pelas propriedades "Caetano", "Di~ trito de Cajazeiras", Sitio Vizinho, Riacho da Santana e Forqui- lha;
+II - Ao Sul, pelas propriedades "Caetano", "Di~ trito de Cajazeiras", Sitio Vizinho, Riacho da Santana e Forquilha;
 
 III - A Leste, com o Município de Condado, pelas propriedades "São Vicente", "Jatoba", "Cachoeira" e "Pintado";
 
@@ -53,4 +53,4 @@ Art. 5Q - Revogam-se as disposições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de abril de 1994; 106Q da Proclamação da República.
 
-~.e,,.-­ ctCERO DE
+~.e,,.- ctCERO DE

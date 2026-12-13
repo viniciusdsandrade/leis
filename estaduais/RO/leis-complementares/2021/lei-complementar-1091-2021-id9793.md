@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 5. Gerência de Assessoramento e Acompanhamento de Emendas Parlamentares:
 
-A Gerência de Assessoramento e Acompanhamento de Emendas Parlamentares, será exercida preferencialmente por proﬁssional da área de engenharia e/ou arquitetura, tendo as seguintes atribuições:
+A Gerência de Assessoramento e Acompanhamento de Emendas Parlamentares, será exercida preferencialmente por profissional da área de engenharia e/ou arquitetura, tendo as seguintes atribuições:
 
 ................................................................................................................................................
 
@@ -461,7 +461,7 @@ Chefe de Divisão de Protocolo
 
 DIVISÃO DE Geral PROTOCOLO GERAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/07/2021, às 19:05, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/07/2021, às 19:05, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0019166081 e o código CRC AD9EEFAE.
 

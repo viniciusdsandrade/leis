@@ -21,7 +21,7 @@ LEI Nº?.520, de 24 de Outubro Autoriza o Govêrno do Estado a à Maternidade co
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
-Art. 1ª - Fica autorizado o Govêrno do Estado a con- ceder um auxílio até a importância de C$400.000,00(quatrocentos mil cruzeiros), destinados à manutenção da Maternidade Nossa Se- nhora das Mercês de Cuité.
+Art. 1ª - Fica autorizado o Govêrno do Estado a conceder um auxílio até a importância de C$400.000,00(quatrocentos mil cruzeiros), destinados à manutenção da Maternidade Nossa Senhora das Mercês de Cuité.
 
 **Art. 2º** - Para fazer face às despesas decorrentes da presente Lei, ficará o Chefe do Executivo, autorizado a abrir o respectivo crédito especial.
 

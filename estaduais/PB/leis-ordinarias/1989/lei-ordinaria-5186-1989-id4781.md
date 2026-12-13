@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5 .186 , de 10 de outubro de 19 89
 
-Concede abono provisório aos servi- dores civis e militares da Administração di- reta do Poder Executivo e dá outras providên- cias.
+Concede abono provisório aos servidores civis e militares da Administração direta do Poder Executivo e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc1ono a segmnte Lei:
 
 **Art. 10** - Os artigos 16, 17 e 18 do Projeto de Lei nQ 92/89 do Poder Executivo ficam destacados e aprovados com a seguinte re dação:
 
-"Art. 16 - t concedido, em caráter especial, aos ser- vidores públicos - civis e militares - da Administração Direta do Poder Executivo, um abono de NCz$ 129,00 (cento e vinte e nove cruzados no- vos), à cada nível ou referência de vencimento, salário, soldo ou pro- vento, para o mês de setembro de 1989, não podendo resultar em remune- ração de valor inferior a NCz$ 250,00 (duzentos e cinquenta cruzados no vos).
+"Art. 16 - t concedido, em caráter especial, aos servidores públicos - civis e militares - da Administração Direta do Poder Executivo, um abono de NCz$ 129,00 (cento e vinte e nove cruzados novos), à cada nível ou referência de vencimento, salário, soldo ou provento, para o mês de setembro de 1989, não podendo resultar em remuneração de valor inferior a NCz$ 250,00 (duzentos e cinquenta cruzados no vos).
 
-**Art. 17** - O beneficio do artigo anterior será concedi- do aos servidores das autarquias, dos Órgãos de regime especial e das fundações instituídas ou mantidas pelo Estado, mediante Decreto do Che- fe do Poder Executivo.
+**Art. 17** - O beneficio do artigo anterior será concedido aos servidores das autarquias, dos Órgãos de regime especial e das fundações instituídas ou mantidas pelo Estado, mediante Decreto do Chefe do Poder Executivo.
 
-**Art. 18** - Fica o Poder Executivo autorizado a estender o benefício de que trata o artigo 16 àqueles que estiverem submetidos ao regime de trabalho "pró-tempere", aos emergenciados e aos pensionis- tas".
+**Art. 18** - Fica o Poder Executivo autorizado a estender o benefício de que trata o artigo 16 àqueles que estiverem submetidos ao regime de trabalho "pró-tempere", aos emergenciados e aos pensionistas".
 
 /nvs
 
@@ -71,9 +71,9 @@ li GOVERNO 00 ESTAOO OA PARAISA ( -3-
 
 t1J;,\_,,lfVv- Administração
 
-Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Plane- jamento e Ação Governamental
+Luiz Carlos Buriti Pereira Secretário Chefe do Gabinete do Planejamento e Ação Governamental
 
-Maria Nely Cavalcanti de Carvalho Secretária do Trabalho e Serviços So- ciais
+Maria Nely Cavalcanti de Carvalho Secretária do Trabalho e Serviços Sociais
 
 Jovani Paulo Neto Secretário da Indústria, Comércio e Turismo
 

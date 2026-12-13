@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santahelena.pr.leg.br/norma/707"
 fonte_texto: "https://sapl.santahelena.pr.leg.br/media/sapl/public/normajuridica/2007/707/lei_organica_-_alterada_pelas_emendas_001-2010_001-2014_e_01-2024.pdf"
 sha256_fonte: "526bdf822cd4b1b5e6a39624f8256de5980db2fc0c77cd62fedf5be77fd5ff05"
-sha256_texto: "7d96183a6233b3fe6c0920e171552163c7e97cf8abb7fafbb685ea63c5ea3f7d"
+sha256_texto: "5ef0dddbcd086b897d09b65a0ba84b28dd0c9a94d1c8bd7ce280f34e0b296069"
 baixado_em: "2026-10-15"
 ---
 
@@ -452,7 +452,7 @@ f) venda de materiais e equipamentos para outros órgãos ou entidades da admini
 
 **Art. 22.** É vedada a cessão a particulares, ou mesmo para serviços transitórios, de máquinas e equipamentos do Município, ressalvados os casos previstos em lei e programas.
 
-**Parágrafo único.** A violação do disposto neste artigo constitui infração político- administrativa.
+**Parágrafo único.** A violação do disposto neste artigo constitui infração político-administrativa.
 
 **Art. 23.** A denominação dos próprios e logradouros públicos municipais cabe ao Executivo, respeitados os princípios constitucionais pertinentes.
 
@@ -716,7 +716,7 @@ II – Por renúncia formalizada.
 
 **§ 2º** Convocado mais de um suplente, o retorno de qualquer vereador acarreta no afastamento do último convocado pertencente ao mesmo partido do titular.
 
-**§ 3º** Não havendo suplente e tratando-se de vaga, far-se-á a eleição para preenchê- la, se faltarem mais de quinze meses para o término do mandato.
+**§ 3º** Não havendo suplente e tratando-se de vaga, far-se-á a eleição para preenchê-la, se faltarem mais de quinze meses para o término do mandato.
 
 ##### SEÇÃO VI DAS COMISSÕES
 
@@ -1370,7 +1370,7 @@ III - enviá-lo a menor em relação à proporção fixada na Lei Orçamentária
 
 **§ 3º.** Os atos administrativos de competência do Prefeito devem ser expedidos nos termos da lei.
 
-**§ 4º** O não cumprimento do disposto neste artigo implicará em infração político- administrativa.
+**§ 4º** O não cumprimento do disposto neste artigo implicará em infração político-administrativa.
 
 **Art. 105.** Administração pública direta é aquela que compete a órgão de qualquer dos Poderes do Município.
 

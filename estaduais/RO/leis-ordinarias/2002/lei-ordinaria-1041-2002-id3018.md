@@ -185,7 +185,7 @@ II - 30% (trinta por cento) do vencimento de Delegado de Polícia de 2a Classe, 
 
 GOVE,RNADORIA
 
-**§ 8°** A devolução de que trata o parágrafo anterior, não será devida quando evidenciada a oco-rrência de força maior ou outro impedimento legal.
+**§ 8°** A devolução de que trata o parágrafo anterior, não será devida quando evidenciada a ocorrência de força maior ou outro impedimento legal.
 
 **§ 9°** O afastamento do Policial Civil das atividades normais para freqüência a curso de interesse da Instituição de que trata o presente artigo deverá dar-se sem prejuízo de sua remuneração, computado o tempo de afastamento para todos os fins de direito.
 

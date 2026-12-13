@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/127"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/127/127_texto_integral.pdf"
 sha256_fonte: "17103317eb82c97f7971aafd70cedb200950744350b0ad3241949ea1e438f79b"
-sha256_texto: "8bdaaff1a8db104037c4a390bfe030a3785ac9ec0f857235e45ae61fc833b245"
+sha256_texto: "b51eedf110eae4c0ff77cc120ba9f44bcc78a2647e341d8c67843b70cae25234"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,11 +19,11 @@ baixado_em: "2026-10-22"
 
 Publicada no Diário Oficial do Município de Campinas em 15/01/2002
 
-LEI Nº 11.128 DE 14 DE JANEIRO DE 2002 INSTITUI O DIA 20 DE NOVEMBRO  DIA DA CONSCIÊNCIA NEGRA  COMO FERIADO MUNICIPAL, NO MUNICÍPIO DE CAMPINAS.
+LEI Nº 11.128 DE 14 DE JANEIRO DE 2002 INSTITUI O DIA 20 DE NOVEMBRO — DIA DA CONSCIÊNCIA NEGRA — COMO FERIADO MUNICIPAL, NO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica instituído o dia 20 de novembro  Dia da Consciência Negra  como Feriado Municipal, no Município de Campinas.
+**Art. 1º** - Fica instituído o dia 20 de novembro — Dia da Consciência Negra — como Feriado Municipal, no Município de Campinas.
 
 **Art. 2°** - A Prefeitura Municipal de Campinas, através da Secretaria de Educação, promoverá, na rede pública de Educação, atividades referentes ao tema, fazendo-as constar da programação oficial anual da Semana da Consciência Negra.
 

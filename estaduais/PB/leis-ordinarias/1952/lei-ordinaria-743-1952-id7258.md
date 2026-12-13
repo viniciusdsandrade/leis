@@ -19,18 +19,18 @@ baixado_em: 2026-10-13
 
 LEI N° 743, de 19 de março de 1952 Altera limites no Município de Sumé.
 
-Paço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte lei:
+Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. 1l - Os limites do atual Nunicípio de Sumé, ao la do oeste, serão os seguintes: por uma lirha reto até è Fazenda Arei- al, por uma reta até o Serrote Verde, fazerdo ponto na confluên ci a do Rio Sucuriú com o Riacho Carirí, seguindo pelo divisor das águas no lugar "Cacimba de Baixo", pertercente aos Pombórios e, daí, em re ta, a tocar na "Pedra da Bicha", até o divisor de Pernambuco, na Fa- zenda Pocinhos que será incluida no Município de Sumé, bem assim, Fazenda Amparo, de propriedad: de João Reinaldo.
+Art. 1l - Os limites do atual Nunicípio de Sumé, ao la do oeste, serão os seguintes: por uma lirha reto até è Fazenda Areial, por uma reta até o Serrote Verde, fazerdo ponto na confluên ci a do Rio Sucuriú com o Riacho Carirí, seguindo pelo divisor das águas no lugar "Cacimba de Baixo", pertercente aos Pombórios e, daí, em re ta, a tocar na "Pedra da Bicha", até o divisor de Pernambuco, na Fazenda Pocinhos que será incluida no Município de Sumé, bem assim, Fazenda Amparo, de propriedad: de João Reinaldo.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 
-- 49 - Palácio do Governo do Estado da Paraíba, em João Pes- soa, 19 de março de 1952; 64º de Proclamação da República. JOSE AMERICO Osías Nacre Gomes (Publicado no "Diário Oficial" de 20.3.52). """"""""""".."
+- 49 - Palácio do Governo do Estado da Paraíba, em João Pessoa, 19 de março de 1952; 64º de Proclamação da República. JOSE AMERICO Osías Nacre Gomes (Publicado no "Diário Oficial" de 20.3.52). """"""""""".."
 
-LEI Nº 744 de 13 de junho de 1952. Autoriza a abertura do credito especial de Cr$ 200.000,00, destiraco 8 auxiliar a construçao do edificio furciora o Colegio da Imaculado Concei- çao, de Itabaiana.
+LEI Nº 744 de 13 de junho de 1952. Autoriza a abertura do credito especial de Cr$ 200.000,00, destiraco 8 auxiliar a construçao do edificio furciora o Colegio da Imaculado Conceiçao, de Itabaiana.
 
-Faço saber que o Poder Leginlativo decreta e eu san- ciono a seguinte Lei:
+Faço saber que o Poder Leginlativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a a - brir o crédito especial de 0$ 200.000,00 (duzentos mil cruzeiros), destinado a suriliar a construção do edifício onde furciora o co- légio de Imaculada Conceição, de Itabaiana.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a a - brir o crédito especial de 0$ 200.000,00 (duzentos mil cruzeiros), destinado a suriliar a construção do edifício onde furciora o colégio de Imaculada Conceição, de Itabaiana.
 
 **Art. 20** - Revogam-no as disposiçoes en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes son, 11 de junho de 1952; 640 ds Proclamação da República. JOSE AMERICO (Publicado no "Diário Oficial" de 14.6.52). 1 18 2t 99 11

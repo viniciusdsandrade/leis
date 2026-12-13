@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1966 abril
 
-LEI N. 3.422 , de 1º de autoriza a abertura de crédi- to especial para execução do programa "A- bastecimento D'Áqua da cidade de João Peg soa.
+LEI N. 3.422 , de 1º de autoriza a abertura de crédito especial para execução do programa "A- bastecimento D'Áqua da cidade de João Peg soa.
 
-O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : irt. 19 - Fica o Chefe do Executivo autorizado a abrir, pela Se cretaria da Viação e Obras Públicas, o crédito especial de G) 352.000.000 (trezen tos e cinquenta e dois milhões de cruzeiros), para cumprimento do convênio esta- belecido entre o Banco Interamericano do Desenvolvinento e a Diretoria do Depar- tamento de Águas e Esgôtos da Capital, para execução do proprana " Abastecimento D'Água da cidade de João Possoa "•
+O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : irt. 19 - Fica o Chefe do Executivo autorizado a abrir, pela Se cretaria da Viação e Obras Públicas, o crédito especial de G) 352.000.000 (trezen tos e cinquenta e dois milhões de cruzeiros), para cumprimento do convênio estabelecido entre o Banco Interamericano do Desenvolvinento e a Diretoria do Departamento de Águas e Esgôtos da Capital, para execução do proprana " Abastecimento D'Água da cidade de João Possoa "•
 
 **Art. 29** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário.
 

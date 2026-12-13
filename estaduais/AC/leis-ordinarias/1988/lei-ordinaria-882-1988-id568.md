@@ -431,9 +431,3 @@ CLASSE
 | 28 | 11.920 | 14.304 |  |  |  |
 | 29 | 12.392 | 14.870 |  |  |  |
 | 30 | 12.890 | 15.468 |  |  |  |
-
-SEITE \\\*Arabisch 16
-
-SEITE \\\*Arabisch 16
-
-SEITE \\\*Arabisch 16

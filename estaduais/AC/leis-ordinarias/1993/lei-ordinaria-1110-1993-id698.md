@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1110"
 data: 1993-12-30
-ementa: "\"AUTORIZA O PODER EXECUTIVO A FUNDAR O INSTITUTO ACREANO DE PESQUISA E ESTUDOS SÓCIO ECONÔMICOS - IAPES - FUNDAÇÃO VIS­CONDE DE RIO BRANCO E DÁ OUTRAS PROVI­DÊNCIAS.\""
+ementa: "\"AUTORIZA O PODER EXECUTIVO A FUNDAR O INSTITUTO ACREANO DE PESQUISA E ESTUDOS SÓCIO ECONÔMICOS - IAPES - FUNDAÇÃO VISCONDE DE RIO BRANCO E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/698"
@@ -126,5 +126,3 @@ baixado_em: 2026-10-13
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

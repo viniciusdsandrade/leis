@@ -17,7 +17,7 @@ baixado_em: 2026-11-28
 
 DESPACHO DO SECRETÁRIO-EXECUTIVO
 
-Em ­­19 de agosto de 2014
+Em --19 de agosto de 2014
 
 Publicado no DOU de 20.08.14
 

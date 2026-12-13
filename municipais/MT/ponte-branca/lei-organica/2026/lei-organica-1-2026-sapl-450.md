@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pontebranca.mt.leg.br/norma/450"
 fonte_texto: "https://sapl.pontebranca.mt.leg.br/media/sapl/public/normajuridica/2026/450/projeto_de_alteracao_da_lei_organica_municipal_ponte_branca_-_atualizado_versao_pronta._wanderley_assinadoo_assinado_assinado_assinado_assinado_assinado_assinado_assinado_28129_assinado.pdf"
 sha256_fonte: "15f62a8a0365728611e42a1d46a43c05b1df3d11c3299049edfa86d8967132d5"
-sha256_texto: "c43af8ba6783cb6d53da666a2ea6c4433477da1ee41a6d5814bcd15d152b95e4"
+sha256_texto: "522e2ef0d3e0af00dfec2f1dd1a9c310525ca8bed96b7463385030cd887ba1a1"
 baixado_em: "2026-10-15"
 ---
 
@@ -505,7 +505,7 @@ k) ao registro, ao acompanhamento e à fiscalização das concessões de pesquis
 
 l) ao estabelecimento e à implantação da política de educação para o trânsito;
 
-m) a cooperação com a União e o Estado, tendo em vista o equilíbrio do desenvolvimento e do bem- estar, atendidas as normas fixadas em lei complementar federal;
+m) a cooperação com a União e o Estado, tendo em vista o equilíbrio do desenvolvimento e do bem-estar, atendidas as normas fixadas em lei complementar federal;
 
 n) às políticas públicas do Município de um modo geral;
 
@@ -711,7 +711,7 @@ II – licenciado pela Câmara por motivo de doença ou para tratar, sem remuner
 
 **Art. 33** - O mandato da Mesa será de 02 (dois) anos, vedada a reeleição para o mesmo cargo, na eleição imediatamente subsequente.
 
-**Art. 34** - A eleição para escolha dos membros da Mesa Diretora para o biênio subsequente realizar- se-á, obrigatoriamente, na última sessão ordinária do ano legislativo, observado o disposto no Art. 32 desta Lei Orgânica.
+**Art. 34** - A eleição para escolha dos membros da Mesa Diretora para o biênio subsequente realizar-se-á, obrigatoriamente, na última sessão ordinária do ano legislativo, observado o disposto no Art. 32 desta Lei Orgânica.
 
 Parágrafo Único. A posse dos membros da Mesa Diretora eleitos na forma deste artigo deverá ocorrer na primeira sessão ordinária do ano legislativo.
 
@@ -825,7 +825,7 @@ I - Superintender e executar todos os trabalhos pertinentes à Tesouraria da Câ
 
 II - Processar os dados financeiros e demais documentos pertinentes à Tesouraria;
 
-III - Planejar, organizar, coordenar e executar as atividades de administração financeiro- orçamentário, compreendendo tesouraria, patrimônio, licitações, compras, almoxarifado, prestação de contas e sortimento de material;
+III - Planejar, organizar, coordenar e executar as atividades de administração financeiro-orçamentário, compreendendo tesouraria, patrimônio, licitações, compras, almoxarifado, prestação de contas e sortimento de material;
 
 IV - Promover a preparação dos elementos necessários ao pagamento de pessoal.
 

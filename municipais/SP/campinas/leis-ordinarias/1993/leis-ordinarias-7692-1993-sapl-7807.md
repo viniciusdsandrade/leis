@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7807"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7807/7807_texto_integral.pdf"
 sha256_fonte: "b5f2d0154044234e97ed60ae9f9b26685a82f7357c8a16e4fd47d9e7123a2070"
-sha256_texto: "4525b140722c26563995486a6661f6d8561eace2594b7b3992ab5c9e17195563"
+sha256_texto: "36936b9c2c7286330bb3dd38e4be581ec9192243e18758ef3d2c149ee62a299c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA MANOEL BATISTA PINTO, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­Fica denominada Rua Manoel Batista Pinto a Rua 26 do Jardim Florence, com início na Avenida Nelson Ferreira de Souza e término na Rua Dr. Luiz Henrique Giovanetti.
+**Artigo 1º** -Fica denominada Rua Manoel Batista Pinto a Rua 26 do Jardim Florence, com início na Avenida Nelson Ferreira de Souza e término na Rua Dr. Luiz Henrique Giovanetti.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 De Dezembro de 1993.
 

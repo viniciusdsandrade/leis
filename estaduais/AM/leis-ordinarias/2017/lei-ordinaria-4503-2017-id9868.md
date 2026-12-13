@@ -39,7 +39,7 @@ II - um (01) representante efetivo e um (01) suplente dos Notários e Registrado
 
 III - um (01) representante efetivo e um (01) suplente, dos Registradores de pessoas Naturais, indicados pela Associação dos Registradores de Pessoas Naturais - ARPEN/AM, com mandato de dois (02) anos, permitida uma recondução;
 
-IV - um (01) representante do Comitê Gestor Estadual para a erradicação do sub- registro e um (01) suplente, ou, na sua falta, da Secretaria Estadual de Assistência Social e Cidadania do Estado do Amazonas - SEAS.
+IV - um (01) representante do Comitê Gestor Estadual para a erradicação do sub-registro e um (01) suplente, ou, na sua falta, da Secretaria Estadual de Assistência Social e Cidadania do Estado do Amazonas - SEAS.
 
 **Parágrafo único.** Os membros efetivos e suplentes do conselho diretor do FARPAM não serão remunerados.
 
@@ -105,7 +105,7 @@ II - à complementação da receita bruta mínima das serventias deficitárias n
 
 **Art. 15.** A complementação da receita mínima das serventias deficitárias será efetuada pelo Conselho Diretor, baseada nas receitas previstas no artigo 8.º, do mês, observada a ordem de prioridade prevista no artigo 11.
 
-**Parágrafo único.** Se o saldo não for suficiente e inexistir superávit do mês anterior, a complementação da receita mínima das serventias deficitárias far- se-á mediante rateio.
+**Parágrafo único.** Se o saldo não for suficiente e inexistir superávit do mês anterior, a complementação da receita mínima das serventias deficitárias far-se-á mediante rateio.
 
 **Art. 16.** Não incidem sobre os atos praticados pelos Cartórios de Registro Civil de Pessoas Naturais do Estado do Amazonas as contribuições aos fundos criados pelas Leis n. 2.620, de 04.12.2000; 3.257, de 30.05.2008; e 3.698, de 26.12.2011 e outros que venham a ser criados no futuro.
 

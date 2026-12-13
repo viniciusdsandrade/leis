@@ -23,7 +23,7 @@ DECRETA:
 
 **Art. 1º** Esta Lei dispõe sobre os direitos dos estudantes matriculados em instituições do sistema estadual de ensino e que praticam o desporto escolar, seja de rendimento em modalidades olímpicas e paraolímpicas, individuais e coletivas ou integrarem delegações participantes de eventos esportivos oficiais, sem prejuízo da análise e deliberação acerca das demais modalidades, no âmbito do Estado do Amazonas.
 
-**Parágrafo único.** Para efeitos desta Lei, os estudantes a que se refere o caput configuram- se atletas ou futuros atletas na faixa etária de 14 (quatorze) a 17 (dezessete) anos.
+**Parágrafo único.** Para efeitos desta Lei, os estudantes a que se refere o caput configuram-se atletas ou futuros atletas na faixa etária de 14 (quatorze) a 17 (dezessete) anos.
 
 **Art. 2º** São direitos dos estudantes matriculados em instituições públicas do sistema estadual de ensino e que praticam o desporto escolar, seja de rendimento em modalidades olímpicas e paraolímpicas, individuais e coletivas ou integrarem delegações participantes de eventos esportivos oficiais:
 

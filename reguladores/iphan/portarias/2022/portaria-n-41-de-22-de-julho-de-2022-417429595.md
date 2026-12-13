@@ -151,7 +151,7 @@ Projeto: Monitoramento e Resgate Arqueológico - Avenida Presidente Vargas nº 1
 
 Arqueólogo Coordenador: Giovani Scaramella
 
-Apoio Institucional: Instituto dOrbigny
+Apoio Institucional: Instituto d’Orbigny
 
 Área de Abrangência: Município do Rio de Janeiro, estado do Rio de Janeiro
 

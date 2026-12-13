@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 495 de 20 de novembro de 19 50. Suspende descontos em folhas de vencimentos.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Ficam suspensos nos mêses de De zembro de 1950 e Janeiro de 1951, todos e quaisquer descon - tos feitos pelas Repartições Públicas do Estado em folhas de vencimentos dos Servidores Públicos destinados ao Montepio do Estado.
 

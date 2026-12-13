@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica concedida à "Casa do Pobre da Paróquia de São Pedro", de Caraúbas, Município de São João do Carirí, uma subvenção a - nual de sessenta mil cruzeiros (Cr$ 60.000).
 
-**Art. 2º** - Fica aberto, pela Secretaria das Finanças, crédi- to especial, para cumprimento desta Lei.
+**Art. 2º** - Fica aberto, pela Secretaria das Finanças, crédito especial, para cumprimento desta Lei.
 
 **Art. 3º** - Esta Lai entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Entado da Paraíba, em João Pessoa, 29 de março de 1865; ano 779 da Proclamação da República
 

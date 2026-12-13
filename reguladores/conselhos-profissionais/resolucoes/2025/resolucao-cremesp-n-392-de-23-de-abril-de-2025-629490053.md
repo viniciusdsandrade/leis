@@ -82,7 +82,7 @@ Campinas: Aguai, Águas da Prata, Águas de Lindóia, Amparo, Artur Nogueira, At
 
 Franca: Aramina, Batatais, Buritizal, Cristais Paulista, Franca, Guará, Igarapava, Itirapuã, Ituverava, Jeriquara, Miguelópolis, Patrocínio Paulista, Pedregulho, Restinga, Ribeirão Corrente, Rifaina e São José da Bela Vista.
 
-Grande ABC: Diadema, Mauá, Ribeirão Pires, Rio Grande da Serra, Santo André, São Bernar-do do Campo e São Caetano do Sul.
+Grande ABC: Diadema, Mauá, Ribeirão Pires, Rio Grande da Serra, Santo André, São Bernardo do Campo e São Caetano do Sul.
 
 Guarulhos: Arujá, Guarulhos, Mairiporã e Santa Isabel.
 
@@ -100,7 +100,7 @@ Piracicaba: Águas de São Pedro, Analândia, Brotas, Capivari, Cerquilho, Charq
 
 Presidente Prudente: Adamantina, Alfredo Marcondes, Álvares Machado, Anhumas, Caiabu, Caiuá, Dracena, Emilianópolis, Estrela do Norte, Euclides da Cunha Paulista, Flora Rica, Flóri-da Paulista, Iepê, Indiana, Inúbia Paulista, Irapuru, Junqueirópolis, Lucélia, Marabá Paulista, Mariápolis, Martinópolis, Mirante do Paranapanema, Monte Castelo, Nantes, Narandiba, Nova Guataporanga, Osvaldo Cruz, Ouro Verde, Pacaembu, Panorama, Paulicéia, Piquerobi, Pirapozinho, Pracinha, Presidente Bernardes, Presidente Epitácio, Presidente Prudente, Pre-sidente Venceslau, Rancharia, Regente Feijó, Ribeirão dos Índios, Rosana, Sagres, Salmourão, Sandovalina, Santa Mercedes, Santo Anastásio, Santo Expedito, São João do Pau D`Alho, Taciba, Tarabaí, Teodoro Sampaio e Tupi Paulista.
 
-Ribeirão Preto: Altinópolis, Barrinha, Brodowski, Cajuru, Cássia dos Coqueiros, Cravinhos, Dumont, Guariba, Guatapará, Ipuã, Jaboticabal, Jardinópolis, Luís Antônio, Monte Alto, Mor-ro Agudo, Nuporanga, Orlândia, Pitangueiras, Pontal, Pradópolis, Ribeirão Preto, Sales Oliveira, Santa Cruz da Esperança, Santa Rosa do Viterbo, Santo Antônio da Alegria, São Joaquim da Barra, São Simão, Serra Azul, Serrana, Sertãozinho e Taquaral.
+Ribeirão Preto: Altinópolis, Barrinha, Brodowski, Cajuru, Cássia dos Coqueiros, Cravinhos, Dumont, Guariba, Guatapará, Ipuã, Jaboticabal, Jardinópolis, Luís Antônio, Monte Alto, Morro Agudo, Nuporanga, Orlândia, Pitangueiras, Pontal, Pradópolis, Ribeirão Preto, Sales Oliveira, Santa Cruz da Esperança, Santa Rosa do Viterbo, Santo Antônio da Alegria, São Joaquim da Barra, São Simão, Serra Azul, Serrana, Sertãozinho e Taquaral.
 
 Santos: Bertioga, Cubatão, Guarujá, Itanhaém, Mongaguá, Peruíbe, Praia Grande, Santos e São Vicente.
 

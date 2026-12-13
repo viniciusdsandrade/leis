@@ -323,13 +323,3 @@ CLASSE
 | 37 | 79.707 | 119.561 |  |  |  |
 | 38 | 82.896 | 124.344 |  |  |  |
 | 39 | 86.192 | 129.288 |  |  |  |
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1
-
-SEITE \\\*Arabisch 1

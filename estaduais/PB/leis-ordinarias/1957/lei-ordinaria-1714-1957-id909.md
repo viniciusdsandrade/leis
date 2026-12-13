@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 1E7 SLO 1 : 1.O. 1 m GOVÊRNO DA PARAÍBA de 1957-
 
-LEI N. 1.714 de 23 de Abril Dispõe sôbre a conceitu- ação do preço de mercadorias para os efeitos de cobrança dos tributos estaduais.
+LEI N. 1.714 de 23 de Abril Dispõe sôbre a conceituação do preço de mercadorias para os efeitos de cobrança dos tributos estaduais.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - Conceitua-se como preço da mercadoria para todos os efeitos fiscais, o total apurado na transação, vindo às mãos do vendedor a qualquer título, nêle compreendidos os ágios, bonificações, sobretaxas e semelhantes, legais ou convencionals, ou ainda o obtido pela conversão da moeda estrangeira em seu equiva - lente nacional, quando for o caso.
 

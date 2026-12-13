@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/1472"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/1469/text"
 sha256_fonte: "bb11e765dba0724819ce6a1e6c4f7d95bf28afc22755cdc36e98619b655e9deb"
-sha256_texto: "8ae87de5effe86c2023d37324584356a4f76f1f9e20f58a48105094d09b79023"
+sha256_texto: "41994421c202bf23f5a823ea6d7aea2d978071c4611ba088255d93172b62b36b"
 capturado_em_fonte: "2026-10-27T21:44:22.767626-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -299,7 +299,7 @@ Para a implantação do Conselho serão adotadas as seguintes providências:
 
 I –
 
-O Poder Executivo Municipal, no prazo de até 5 (cinco) dias contados a partir da vigência da presente Lei, constituirá Grupo de Trabalho Paritário, formado por 06 (seis) membros representantes governamentais e não- governamentais, a seguir denominados:
+O Poder Executivo Municipal, no prazo de até 5 (cinco) dias contados a partir da vigência da presente Lei, constituirá Grupo de Trabalho Paritário, formado por 06 (seis) membros representantes governamentais e não-governamentais, a seguir denominados:
 
 
 a)

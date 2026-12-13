@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.210 , de 29 de dezembro de 1<Jl9
 
-Estima a Receita e fixa a despesa do Orçamento Programa do Estado para o exercí- cio financeiro de 1990.
+Estima a Receita e fixa a despesa do Orçamento Programa do Estado para o exercício financeiro de 1990.
 
 O GOVEI~NADOR DO ESTADO DA PARA1BA: Fa<;o saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 19** - O Orçamento Geral do Estado para o exercí- cio financeiro de 1990, composto pelas Receitas e Despesas do Te- souro Estadual e das Entidades da Administração Direta Descentra- lizada, Indireta e Fundações instituídas pelo Poder Público estima a Receita e fixa a Despesa em NCz$ 13.569.456.000,00 (Treze bi- lhões, quinhentos e sessenta e nove milhões, quatrocentos e cin- quenta e seis mil cruzados novos).
+**Art. 19** - O Orçamento Geral do Estado para o exercício financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Estadual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público estima a Receita e fixa a Despesa em NCz$ 13.569.456.000,00 (Treze bilhões, quinhentos e sessenta e nove milhões, quatrocentos e cinquenta e seis mil cruzados novos).
 
-**Art. 29** - A receita decorrerá da arrecadação de tri- butos e de outras receitas Correntes e de Capital, na forma da le- gislação vigente, discriminada no Anexo I, com o seguinte desdo- bramente: Em: NCz$ 1.000,00
+**Art. 29** - A receita decorrerá da arrecadação de tributos e de outras receitas Correntes e de Capital, na forma da legislação vigente, discriminada no Anexo I, com o seguinte desdo- bramente: Em: NCz$ 1.000,00
 
 1 - RECEITAS DO TESOURO 8.860.793 1.1 - RECEITAS CORRENTES 6.015.767 Receita Tributária 2.461.520 Receita de Contribuições 1 . 200 Receita Patrimonial 200.065 Transferências Correntes 3.196.887 Outras Receitas Correntes 156.095
 
@@ -37,7 +37,7 @@ i
 
 GOVERNO DO ESTADO DA PARAISA -2-
 
-2 - RECEITAS DE OUTRAS FONTES, DAS ENTIDADES DA ADMINIS- TRAÇÃO DIRETA DESCENTRALI- ZADA, INDIRETA E FUNDAÇÕES (EXCLUÍDAS AS TRANSFER~N
+2 - RECEITAS DE OUTRAS FONTES, DAS ENTIDADES DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EXCLUÍDAS AS TRANSFER~N
 
 CIAS DO TESOURO) , CONFORME
 
@@ -47,9 +47,9 @@ ANEXO III 4.708.663
 
 TOTAL GERAL 13.569.456
 
-**Art. 39** - A despesa fixada à conta de re- cursos do tesouro, observará a programação constante do Anexo II e apresenta, por Categorias Econômicas, Poder e õrgãos, a seguinte distribuição: Em: NCz$ 1.000,00
+**Art. 39** - A despesa fixada à conta de recursos do tesouro, observará a programação constante do Anexo II e apresenta, por Categorias Econômicas, Poder e õrgãos, a seguinte distribuição: Em: NCz$ 1.000,00
 
-1 - CATEGORIAS ECONÔMICAS 1.1 - RECURSOS DO TESOURO 8.860.793 DESPESAS CORRENTES 5.127.254 Pessoal e Encargos So- ciais 2.707.694 Juros e Encargos da Di- vida 915.600 Outras Despesas Corren- tes 1.503.960
+1 - CATEGORIAS ECONÔMICAS 1.1 - RECURSOS DO TESOURO 8.860.793 DESPESAS CORRENTES 5.127.254 Pessoal e Encargos Sociais 2.707.694 Juros e Encargos da Divida 915.600 Outras Despesas Correntes 1.503.960
 
 DESPESAS DE CAPITAL 3.722.586
 
@@ -57,11 +57,11 @@ Investimentos 383.929 Inversões Financeiras 27.310 Amortização da Divida 596.
 
 RESERVA DE CONTING~NCIA 10.953 Reserva de Contingência 10.953
 
-1.2 - RECURSOS PRÕPRIOS DAS EN- TIDADES DA AD!!INISTRAÇÂO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES
+1.2 - RECURSOS PRÕPRIOS DAS ENTIDADES DA AD!!INISTRAÇÂO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES
 
 -3- - GOV>RNO 00 ESTADO OA PARAIBA
 
-(EXCLUÍDAS AS TRANSFER~N­
+(EXCLUÍDAS AS TRANSFER~N-
 
 CIAS DO TESOURO) , CONFORME
 
@@ -81,13 +81,13 @@ Justiça Comum 143.714 Justiça Militar 14.831 Corregedoria Geral de Justiça 21
 
 PODER EXECUTIVO 5.894.013
 
-Auditoria Geral do Estado 6.487 Gabinete Civil 57.820 Gabinete Militar 13.700 Gabinete do Planejamento e Ação Governamenta l 89.502 Polícia Militar da Paraíba 283.864 Procuradoria Geral do Estado 11 . 284 Procuradoria Geral de Justiça 112.470 Procuradoria de Assistência Ju- 34.519 diciária Secretaria da Administraçã o 42.820 Secretaria das Finanças 130.064 Secretaria da Agricultura, Irri- gação e Abasteciment o 160.594 Secretaria de Educação e Cultura 1.100.983 Secretaria da Indústria, Coniá••\*• e Turismo 41 .000
+Auditoria Geral do Estado 6.487 Gabinete Civil 57.820 Gabinete Militar 13.700 Gabinete do Planejamento e Ação Governamenta l 89.502 Polícia Militar da Paraíba 283.864 Procuradoria Geral do Estado 11 . 284 Procuradoria Geral de Justiça 112.470 Procuradoria de Assistência Ju- 34.519 diciária Secretaria da Administraçã o 42.820 Secretaria das Finanças 130.064 Secretaria da Agricultura, Irrigação e Abasteciment o 160.594 Secretaria de Educação e Cultura 1.100.983 Secretaria da Indústria, Coniá••\*• e Turismo 41 .000
 
 Secretaria da Justiça 34.234
 
 - GOVERNO DO '8TADO OA PARAIBA -4-
 
-Secretaria da Saúde 532.042 Secretaria da Segurança Pública 111.474 Secretaria do Trabalho e Servi- ços Sociais 73. 161 Secretaria dos Transportes e Obras 990.006 Secretaria do Desenvolvime nto Urbano e Regional 1 .908.787 Fundo de Desenvolvime nto do Estado da Paraíba 132.800 Projeto Nordeste 26.402
+Secretaria da Saúde 532.042 Secretaria da Segurança Pública 111.474 Secretaria do Trabalho e Serviços Sociais 73. 161 Secretaria dos Transportes e Obras 990.006 Secretaria do Desenvolvime nto Urbano e Regional 1 .908.787 Fundo de Desenvolvime nto do Estado da Paraíba 132.800 Projeto Nordeste 26.402
 
 OUTROS ENCARGOS 2.470.453
 
@@ -97,15 +97,15 @@ RESERVA DE CONTINGeNCIA 10.953
 
 Reserva de Contingência 10.953
 
-2.2-PROGRAMAÇÂO A CONTA DE RECURSOS PRÓPRIOS DE ENTIDADES DA ADMI- NISTRAÇÃO DIRETA DESCENTRALIZA- DA, INDIRETA E FUNDAÇÕES (EX- CLUÍDAS AS TRANSFEReNCIAS DO TESOURO) CONFORME ANEXO III 4.708.663
+2.2-PROGRAMAÇÂO A CONTA DE RECURSOS PRÓPRIOS DE ENTIDADES DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EXCLUÍDAS AS TRANSFEReNCIAS DO TESOURO) CONFORME ANEXO III 4.708.663
 
 TOTAL GERAL 13.569.456
 
-**Art. 49** - Durante a execução orçamentária , fi ca o Poder Executivo autorizado a:
+**Art. 49** - Durante a execução orçamentária , fica o Poder Executivo autorizado a:
 
 I - Abrir créditos Suplementare s até o limite de 25% (vinte e cinco por cento), da despesa fixada nesta
 
-Lei para reforçar dotações que se tornarem insuficiente s, nas formas do § 49, do art. 166 e do Inciso III, do art. 170 da Constituição do Estado, excetuando-s e deste limite: a - Os créditos destinados ao paga- mento da Divida Pública Estadual e Precatórias Judiciais; b - A aplicação do produto de recei- tas vinculadas a celebração de convênios.
+Lei para reforçar dotações que se tornarem insuficiente s, nas formas do § 49, do art. 166 e do Inciso III, do art. 170 da Constituição do Estado, excetuando-s e deste limite: a - Os créditos destinados ao pagamento da Divida Pública Estadual e Precatórias Judiciais; b - A aplicação do produto de receitas vinculadas a celebração de convênios.
 
 II - Realizar Operações de Crédito por
 
@@ -113,13 +113,13 @@ II - Realizar Operações de Crédito por
 
 antecipação de receita até o limite de 25% (vinte e cinco por cento) das Receitas Correntes, conforme o art. 166, § 49 da Constituição do Estado e art. 165, § 89 da Constituição Federal;
 
-III - Contratar Operações de Crédito até o li- mite de NCz$ 2.592.623.000,00 (dois bilhões, quinhentos e noventa e dois milhões, seiscentos e vinte e três mil cruzados novos), desti- nados a financiar a execução de projetos e programas específicos pre- vistos nesta Lei, conforme disciplinado nos arts. 166, § 49, e 170, Inciso IV, da Constituição do Estado.
+III - Contratar Operações de Crédito até o limite de NCz$ 2.592.623.000,00 (dois bilhões, quinhentos e noventa e dois milhões, seiscentos e vinte e três mil cruzados novos), destinados a financiar a execução de projetos e programas específicos previstos nesta Lei, conforme disciplinado nos arts. 166, § 49, e 170, Inciso IV, da Constituição do Estado.
 
 **Art. 59** - Esta Lei entra em vigor a partir de 19 de janeiro de 1990.
 
-**Art. 69** - Revogam-se as disposições em con- trário.
+**Art. 69** - Revogam-se as disposições em contrário.
 
-PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1989; 1019 da Proclamação da Repúbli- ca.
+PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1989; 1019 da Proclamação da República.
 
 ,.... .J <t-~-\_\_\_\_\_,~ \_/JIL:;, G TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

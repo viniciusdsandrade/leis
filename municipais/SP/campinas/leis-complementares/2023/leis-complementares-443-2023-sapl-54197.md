@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54197"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54197/54197_texto_integral.pdf"
 sha256_fonte: "8d2e5e77ee97a93f69c8cb5b0781e56a300a9f94f2ab7f45c428494eff94ea75"
-sha256_texto: "2930dcf23ee146a722b85eb7256c5625e3e16e5c50f73f4f0e8d46cf51fdd534"
+sha256_texto: "993e21ffcd9ca3c65ac0ac1a25ce67bd4a1d62317ab21bc3b6a7f471419d99e3"
 baixado_em: "2026-10-21"
 ---
 
@@ -369,7 +369,7 @@ A Taxa de Licenciamento para Parcelamento, Ocupação e Uso do Solo Urbano – T
 
 Nota 1: Consideram-se, para fins de cálculo da Taxa de Análise, a área coberta da edificação e as áreas descobertas que venham a fazer parte do quadro de áreas (como piscina, por exemplo).
 
-Nota 2: Não haverá cobrança de taxa quando a área a ser transferida à Municipalidade estiver localiza- da em lote.
+Nota 2: Não haverá cobrança de taxa quando a área a ser transferida à Municipalidade estiver localizada em lote.
 
 Nota 3: A solicitação de renovação de Alvará de Eventos acarretará a cobrança do valor integral da Taxa de Análise e da Taxa de Fiscalização.
 

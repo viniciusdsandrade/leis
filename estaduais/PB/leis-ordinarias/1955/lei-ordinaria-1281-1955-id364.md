@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA de 19 55 setembro
 
 LEI N. 1.281, de 19 de Autoriza o Poder Executivo, a abrir, que especifica.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica o Poder Executivo autorizado a abrir, pela Secretaria de Educação e Saúde, o credito especial de ... C 500.000,00 (quinhentos mil cruzeiros), destinado às despesas de instalação da Universidade da Paraíba.
 

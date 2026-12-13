@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/506"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/506/506_texto_integral.pdf"
 sha256_fonte: "6422705e6e801ebb02df32cef59f7746f62e4833dbd8fd2cc8dfe5ce810ab7a0"
-sha256_texto: "6b22bca68abbefda30c334eac182eab618855563efc46f6ec64b5cddc4591f4a"
+sha256_texto: "a5a7cd9ed150a8467965c7a9e7273b27d5fad6bc125f010f13439d3958015050"
 baixado_em: "2026-10-22"
 ---
 
@@ -155,9 +155,9 @@ c) Por 1 ( um) um membro componente da sociedade civil.
 
 #### CAPÍTULO III DA CONVOCAÇÃO DO CONSELHO MUNICIPAL DE DEFESA DA VIDA E CONTRA A VIOLÊNCIA
 
-**Art. 14** - O Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas reunir- se-á em dependências que lhe forem destinadas, em reuniões ordinárias com periodicidade mensal, por convocação de sua Secretaria Executiva.
+**Art. 14** - O Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas reunir-se-á em dependências que lhe forem destinadas, em reuniões ordinárias com periodicidade mensal, por convocação de sua Secretaria Executiva.
 
-**Art. 15** - O Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas reunir- se-á extraordinariamente para tratar de matérias especiais ou urgentes, quando houver:
+**Art. 15** - O Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas reunir-se-á extraordinariamente para tratar de matérias especiais ou urgentes, quando houver:
 
 I - convocação formal de sua Secretaria Executiva;
 
@@ -165,7 +165,7 @@ II - convocação formal de 1/3 (um terço) de seus membros titulares;
 
 #### CAPÍTULO IV DAS REUNIÕES E DELIBERAÇÕES
 
-**Art. 16** - O Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas instalar- se-á e deliberará, no horário convocado, com a presença da maioria absoluta dos seus membros, considerando os suplentes que estiverem em exercício, podendo ser verificado o quorum em cada sessão e antes de cada votação.
+**Art. 16** - O Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas instalar-se-á e deliberará, no horário convocado, com a presença da maioria absoluta dos seus membros, considerando os suplentes que estiverem em exercício, podendo ser verificado o quorum em cada sessão e antes de cada votação.
 
 **Parágrafo único** - Não tendo sido atingido o quorum a que se refere o caput deste artigo, após 15 minutos será feita convocação, após a qual o Conselho Integrado de Segurança Pública e de Defesa da Vida em Campinas instalar-se-á e deliberará com quorum mínimo de 1/3 de seus membros.
 

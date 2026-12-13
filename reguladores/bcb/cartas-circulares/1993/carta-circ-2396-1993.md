@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002396
 
-DISPOE SOBRE A CONTABILIZACAO DA CON- VERSAO DE CRUZEIRO PARA CRUZEIRO REAL DAS DEMONSTRACOES DOS RECURSOS DE CON- SORCIO.
+DISPOE SOBRE A CONTABILIZACAO DA CON- VERSAO DE CRUZEIRO PARA CRUZEIRO REAL DAS DEMONSTRACOES DOS RECURSOS DE CONSORCIO.
 
 TENDO EM VISTA AS DISPOSICOES CONTIDAS NA MEDIDA PROVISORIA N. 336, DE 28.07.93, NA RESOLUCAO N. 2.010, DE 28.07.93, E COM BASE NO ITEM 4 DA CIRCULAR N. 1.540, DE 06.10.89, COMUNICAMOS QUE:
 
-ART. 1.. AS DEMONSTRACOES DOS RECURSOS DE CON- SORCIO DA DATA-BASE DE 31.07.93 DEVERAO SER ELABORADAS EM CRUZEIROS, cujos saldos devem ser convertidos para cruzeiros reais na corres- pondente reabertura em agosto.
+ART. 1.. AS DEMONSTRACOES DOS RECURSOS DE CONSORCIO DA DATA-BASE DE 31.07.93 DEVERAO SER ELABORADAS EM CRUZEIROS, cujos saldos devem ser convertidos para cruzeiros reais na correspondente reabertura em agosto.
 
 **Art. 2..** Ficam criados, no Plano Contabil das Instituicoes Financeiras do Sistema Financeiro Nacional - COSIF, sub- titulos contabeis com atributo "H" e com a funcao exclusiva de conta- bilizacao da conversao de cruzeiro para cruzeiro real, como segue:
 
@@ -32,11 +32,11 @@ ART. 1.. AS DEMONSTRACOES DOS RECURSOS DE CON- SORCIO DA DATA-BASE DE 31.07.93 D
 
 anexo, com a utilizacao de subtitulos de uso interno para controle.
 
-**Art. 4..** As administradoras que adotem em seus controles internos a contabilizacao por totais de volumes de opera- coes, modulos, lotes e formas assemelhadas poderao efetuar o proces- samento da conversao com base naqueles totais.
+**Art. 4..** As administradoras que adotem em seus controles internos a contabilizacao por totais de volumes de operacoes, modulos, lotes e formas assemelhadas poderao efetuar o processamento da conversao com base naqueles totais.
 
-Paragrafo unico. Processados os lancamentos des- critos no referido esquema, proceder-se-a a conversao de todos os saldos em cruzeiros para cruzeiros reais equivalentes.
+Paragrafo unico. Processados os lancamentos descritos no referido esquema, proceder-se-a a conversao de todos os saldos em cruzeiros para cruzeiros reais equivalentes.
 
-**Art. 5..** As demonstracoes financeiras serao ela- boradas, a partir de 01.08.93, com a expressao monetaria em cruzei- ros reais, incluindo os centavos, e publicadas em milhares de cruzei- ros reais.
+**Art. 5..** As demonstracoes financeiras serao elaboradas, a partir de 01.08.93, com a expressao monetaria em cruzeiros reais, incluindo os centavos, e publicadas em milhares de cruzeiros reais.
 
 Brasilia (DF), 11 de agosto de 1993 DEPARTAMENTO DE NORMAS DO SISTEMA FINANCEIRO
 
@@ -58,13 +58,13 @@ D - CONTAS PATRIMONIAIS PASSIVAS
 
 C - OUTROS DEBITOS
 
-3 - Transferencia simbolica da unidade e centavos de cruzeiro da con- ta CAIXA:
+3 - Transferencia simbolica da unidade e centavos de cruzeiro da conta CAIXA:
 
 D - OUTROS CREDITOS
 
 C - CAIXA
 
-4 - Eliminacao do somatorio das unidades e centavos de cruzeiro, con- ta a conta, ao menor nivel de desdobramento, das contas do Grupo de Compensacao:
+4 - Eliminacao do somatorio das unidades e centavos de cruzeiro, conta a conta, ao menor nivel de desdobramento, das contas do Grupo de Compensacao:
 
 D - CONTAS DE COMPENSACAO PASSIVAS
 
@@ -76,7 +76,7 @@ D - OUTROS DEBITOS
 
 C - OUTROS CREDITOS
 
-6 - Eliminacao, apos os procedimentos previstos nos itens anterio- res, dos saldos das contas em OUTROS CREDITOS ou OUTROS DEBITOS, conforme o caso:
+6 - Eliminacao, apos os procedimentos previstos nos itens anteriores, dos saldos das contas em OUTROS CREDITOS ou OUTROS DEBITOS, conforme o caso:
 
 I - no caso de saldo credor:
 

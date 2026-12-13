@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/38257"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38257/38257_texto_integral.pdf"
 sha256_fonte: "750cca2f1a1034e4e5cde30a8765381eb0fe8b7965b00a00147867c40eaf6457"
-sha256_texto: "4a0a601e5901f653d60caae9ef91f271d80184cfad4814d57c6eb2aa8aefc476"
+sha256_texto: "a088ab030f6c5a831cbbb20be7f66123f741d4f47838a491bb477e04b1c768cd"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DENOMINA PRAÇA ANIBIO PEREIRA DE SOUZA UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica denominada PRAÇA ANIBIO PEREIRA DE SOUZA, a Praça 02, com área de 2.657,58m² (Qt. 10.862; Código Cartográfi co 3431.1461.0311), pertencente ao loteamento RESIDENCIAL PARQUE DA FAZENDA, localizada entre a Área Verde 02 (APP), Avenida Giuseppe Caggiano (Av. 03) e Rua Lázaro Florêncio (Rua 29), todos no mesmo loteamento, e o Sistema de Recreio do loteamento Vila Perseu Leite de Barros.
+**Art. 1º** - Fica denominada PRAÇA ANIBIO PEREIRA DE SOUZA, a Praça 02, com área de 2.657,58m² (Qt. 10.862; Código Cartográfico 3431.1461.0311), pertencente ao loteamento RESIDENCIAL PARQUE DA FAZENDA, localizada entre a Área Verde 02 (APP), Avenida Giuseppe Caggiano (Av. 03) e Rua Lázaro Florêncio (Rua 29), todos no mesmo loteamento, e o Sistema de Recreio do loteamento Vila Perseu Leite de Barros.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

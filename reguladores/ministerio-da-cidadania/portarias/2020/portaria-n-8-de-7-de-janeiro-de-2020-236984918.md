@@ -635,7 +635,7 @@ Valor Aprovado: R$ 162.716,40
 
 Prazo de Captação: 08/01/2020 à 31/12/2020
 
-Resumo do Projeto: Este projeto visa a realização de mostras fotográﬁcas que evidenciem a beleza natural e cultural dos municípios dos Campos de Cima da Serra, trazendo informações relevantes sobre as culturas locais evidenciadas através de imagens. As exposições serão realizadas em local adequado as necessidades do evento e também com capacidades para circular nas prefeituras locais, ao ﬁnal de todas as exposições será realizado um evento de conclusão, evidenciando os aspectos e particularidades culturais de cada município envolvido.
+Resumo do Projeto: Este projeto visa a realização de mostras fotográficas que evidenciem a beleza natural e cultural dos municípios dos Campos de Cima da Serra, trazendo informações relevantes sobre as culturas locais evidenciadas através de imagens. As exposições serão realizadas em local adequado as necessidades do evento e também com capacidades para circular nas prefeituras locais, ao final de todas as exposições será realizado um evento de conclusão, evidenciando os aspectos e particularidades culturais de cada município envolvido.
 
 200043 - Exposição Lord Philip - Rio, memórias de um Lord
 

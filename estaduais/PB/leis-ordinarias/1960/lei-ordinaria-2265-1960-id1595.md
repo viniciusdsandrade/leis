@@ -21,7 +21,7 @@ LEI Nº2.265, de 12 de JULHO de 1960 Concede auxílio para a construção do Col
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido à Ordem dos Capuchinhos, um auxí - 1io da importância de Q$ 1.000.000,00 (hum milhão de cruzeiros), destina- do a continuação das obras de edificação do Colégio Apostólico "Estrela de Mar", em construção no planalto do Cabo Branco, do município desta Capital.
+**Art. 12** - Fica concedido à Ordem dos Capuchinhos, um auxí - 1io da importância de Q$ 1.000.000,00 (hum milhão de cruzeiros), destinado a continuação das obras de edificação do Colégio Apostólico "Estrela de Mar", em construção no planalto do Cabo Branco, do município desta Capital.
 
 **Art. 22** - Para a efetivação do auxílio objeto da presente lei, é aberto, pela Secretaria da Viação e Obras Públicas, com vigência em dois (2) exercícios, o crédito especial de igual importância.
 

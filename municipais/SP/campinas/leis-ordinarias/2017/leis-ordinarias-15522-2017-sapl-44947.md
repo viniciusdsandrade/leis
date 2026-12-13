@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/44947"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44947/44947_texto_integral.pdf"
 sha256_fonte: "6bd70da871573aaeaa94f166096d55212de5f9f1d06e15acc00fb6ed0cc13e69"
-sha256_texto: "93097f7111ed63176a01a37babafa217986b8a3c89daa91f782045fb6dccd459"
+sha256_texto: "aa9bcde84aa810602072321288775d12ea223bf1d67fcc7c0d6ff100e62a9cff"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,13 +19,13 @@ baixado_em: "2026-10-21"
 
 LEI Nº 15.522 DE 01 DE DEZEMBRO DE 2017
 
-Inclui no Calendário Ofi cial de Eventos do Município de Campinas o Hana Matsuri - Festival das Flores.
+Inclui no Calendário Oficial de Eventos do Município de Campinas o Hana Matsuri - Festival das Flores.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
 DECRETA:
 
-**Art. 1º** Fica incluído no Calendário Ofi cial do Município de Campinas o Hana Matsuri - Festival das Flores.
+**Art. 1º** Fica incluído no Calendário Oficial do Município de Campinas o Hana Matsuri - Festival das Flores.
 
 **Parágrafo único.** O evento será realizado anualmente no mês de abril, em fim de semana próximo ao dia 8, no templo budista Nambei Higashi Honganji de Campinas.
 

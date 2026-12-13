@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36663"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36663/36663_texto_integral.pdf"
 sha256_fonte: "54fc8a4a9f28774b7776868c0ed9824b431343dc4cd2665ef6f9030da33066d6"
-sha256_texto: "caccec4ec773e26784e027ad78e32088988dd5049894ead512951f3ad4ab1e45"
+sha256_texto: "6a9aabf2dca24e23c07a60b73c37217f3e19ca1502c1d696dc11f088933cdf92"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica acrescido ao Anexo de Prioridades e Metas da Lei de Diretrizes Orçamentárias de 2012, Lei nº 14.101, de 26 de julho de 2011, na Unidade Gestora nº 523000 - Serviços Técnicos Gerais - SETEC, 03 (três) novos Programas e 03 (três) novas Ações.
 
-**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 
@@ -47,9 +47,9 @@ Cód Ação Nome Ação C.Fun C.S-Fun Produto Unidade Meta 564 Melhoria do atend
 
 Programa : 017 - Reestruturação e Modernização Administrativa Objetivo : Reestruturar os serviços e modernizar os recursos humanos para melhorar e otimizar os trabalhos, tornando a unidade administrada mais ágil e menos burocratica atendendo de forma mais eficaz o cidadão
 
-244 Concurso público 04 122 Concurso Públ. Unidade 2 realizado Programa : 115 - Crematório Municipal Objetivo : Disponibilizar ao Munícipe alternativa para tratar o cadáver
+Cód Ação Nome Ação C.Fun C.S-Fun Produto Unidade Meta 244 Concurso público 04 122 Concurso Públ. Unidade 2 realizado Programa : 115 - Crematório Municipal Objetivo : Disponibilizar ao Munícipe alternativa para tratar o cadáver
 
-565 Construção Crematório 04 122 Construção Percentual 100% Municipal Realizada
+Cód Ação Nome Ação C.Fun C.S-Fun Produto Unidade Meta 565 Construção Crematório 04 122 Construção Percentual 100% Municipal Realizada
 
 LEI Nº 14.314 DE 03 DE JULHO DE 2012 ALTERA A LEI Nº 14.101, DE 26 DE JULHO DE 2011, QUE “DISPÕE SOBRE AS DIRETRIZES ORÇAMENTÁRIAS PARA O ANO DE 2012, E DÁ OUTRAS PROVIDÊNCIAS”.
 
@@ -57,7 +57,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica acrescido ao Anexo de Prioridades e Metas da Lei de Diretrizes Orçamentárias de 2012, Lei nº 14.101, de 26 de julho de 2011, na Unidade Gestora nº 523000 - Serviços Técnicos Gerais - SETEC, 03 (três) novos Programas e 03 (três) novas Ações.
 
-**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especiﬁcados no Anexo que integra esta Lei.
+**Art. 2º** Os Programas e as Ações citados no Art. 1º são os especificados no Anexo que integra esta Lei.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

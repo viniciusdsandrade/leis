@@ -29,11 +29,11 @@ PUDI O D. OFICIAL 01 : 1÷78 1: 01: SEC O GOVIRNO
 
 GOVERNO DO ESTADO DA PARAÍBA DO GOVEFNADOR GABINETE
 
-LEI N° 4.996, DE 23 DE DEZEMBRO DE 1987. DISPÕE SOBRE O IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTO- RES (IPVA) E DÁ OUTRAS PROVIDENCI AS
+LEI N° 4.996, DE 23 DE DEZEMBRO DE 1987. DISPÕE SOBRE O IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTORES (IPVA) E DÁ OUTRAS PROVIDENCI AS
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-**Art. 11.** O imposto devido resultará da aplica cação da aliquota correspondente, fixado no artigo anterior, so- bre a base de cálculo de que trata o art. 98 desta Lei.
+**Art. 11.** O imposto devido resultará da aplica cação da aliquota correspondente, fixado no artigo anterior, sobre a base de cálculo de que trata o art. 98 desta Lei.
 
 **Art. 13.** O imposto será pago em estabelecimen to bancário autorizado, na forma e prazos estabelecidos em regula mento, e precederá o registro inicial do veículo automotor ou a renovação da licença para trafegar, ou para ser utilizado segundo a destinação. FINI PUBLICADA NO DIÁRIO OFICIAL DE 30.12.1987. SECRE CAM!: Coordenador da maivasite da Joseri! REPUBLICADA POR INCORREÇÃO. Cod. 11.000.001
 

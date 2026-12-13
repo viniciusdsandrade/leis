@@ -304,5 +304,3 @@ Empresas – CODISACRE ...................................................... 9.
 **JOSÉ FERNANDES DO RÊGO**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 5

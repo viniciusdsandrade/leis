@@ -215,7 +215,7 @@ II - por meio de qualificação híbrida, parte à distância e parte presencial
 
 **§6º** Caberá às entidades executoras ofertantes da qualificação híbrida providenciar polos técnicos para a realização das aulas práticas, assim como os equipamentos e ferramentas necessários à oferta.
 
-**Art. 10.** Os cursos de Iniciação Profissional e ou de Aperfeiçoamento Profissional ministrados no âmbito dos projetos de Qualificação Social e Profissional deverão contemplar carga- horária mínima de 40 horas para conteúdos básicos compreendendo, os seguintes temas:
+**Art. 10.** Os cursos de Iniciação Profissional e ou de Aperfeiçoamento Profissional ministrados no âmbito dos projetos de Qualificação Social e Profissional deverão contemplar carga-horária mínima de 40 horas para conteúdos básicos compreendendo, os seguintes temas:
 
 I - comunicação oral e escrita, leitura e compreensão de textos;
 

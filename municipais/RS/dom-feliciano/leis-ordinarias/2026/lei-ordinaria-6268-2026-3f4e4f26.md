@@ -28,7 +28,7 @@ faz saber, que a Câmara Municipal aprovou e que, no uso das
 atribuições legais que lhe confere a Lei Orgânica do Município,
 sanciona e promulga a seguinte:
 LEI
-Art. 1º Ficam alterados a Ementa, os incisos I e III do art. 1, o caput
+Art. 1º Ficam alterados a Ementa, os incisos I e III do art. 1°, o caput
 do art. 3º e os seus §§ 1º e 2º, todos da Lei Municipal nº 5.933, de 21
 de outubro de 2024, que passam a vigorar com a seguinte redação:
 

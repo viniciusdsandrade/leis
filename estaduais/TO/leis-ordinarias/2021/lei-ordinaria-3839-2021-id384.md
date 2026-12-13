@@ -821,7 +821,7 @@ As metas fiscais previstas correspondentes ao período de 2022 a 2024, aplicada 
 
 A metodologia de cálculo aplicada pelo Estado do Tocantins ocorreu de forma diversa. No que concerne a previsões de receitas do Tesouro Estadual para este triênio, quanto ao ICMS, IPVA, TAXAS e Outras, utilizou-se a projeção pelo método da regressão linear simples, considerando os valores nominais efetivamente arrecadados no período de 2013 até junho de 2021, mensal e por atividade econômica. E para o ITCD, IRRF e IPVA-Dívida Ativa, a projeção foi realizada pela inflação através do Índice Geral de Preços – Disponibilidade Interna – IGP-DI. Além disso, as receitas provenientes de Outras Fontes de recurso tiveram seus valores projetados seguindo os critérios adotados pelos Órgãos e os índices disponibilizados na Tabela 1 - Parâmetros Macroeconômicos.
 
-As receitas do Estado do Tocantins para o exercício 2022 correspondem a um montante de R$ 11,453 bilhões. Dentre as receitas previstas, podem se destacar a Receita de Impostos, Taxas e Contribuições de Melhoria, em torno de R$ 3,300 bilhões e, desse, destaca- se o principal tributo estadual – o ICMS – com previsão de R$ 2,224 bilhões, cujo valor incluso está o ICMS do Fundo Estadual de Combate à Pobreza.
+As receitas do Estado do Tocantins para o exercício 2022 correspondem a um montante de R$ 11,453 bilhões. Dentre as receitas previstas, podem se destacar a Receita de Impostos, Taxas e Contribuições de Melhoria, em torno de R$ 3,300 bilhões e, desse, destaca-se o principal tributo estadual – o ICMS – com previsão de R$ 2,224 bilhões, cujo valor incluso está o ICMS do Fundo Estadual de Combate à Pobreza.
 
 Outra receita que merece destaque para esse período é a de Transferências Correntes, que totalizam um valor de R$ 5,024bilhões, das quais se sobressaem o Fundo de Participação dos Estados – FPE, do qual se estima alcançar uma arrecadação em torno de R$ 3,511 bilhões.
 
@@ -915,7 +915,7 @@ Resultados Acumulados: Compreende o saldo remanescente dos lucros ou prejuízos 
 
 As informações evidenciadas na tabela acima demonstram que, no período compreendido entre 2018 e 2020, a situação do Patrimônio Líquido do Estado do Tocantins manteve-se positiva.
 
-No que tange à Evolução do Patrimônio Líquido do Regime Previdenciário, observa- se um resultado positivo, saindo de R$ 4,265 bilhões, em 2018, retraindo para R$ 4,198 bilhões em 2019 e aumentando para R$ 5,317 bilhões em 2020.
+No que tange à Evolução do Patrimônio Líquido do Regime Previdenciário, observa-se um resultado positivo, saindo de R$ 4,265 bilhões, em 2018, retraindo para R$ 4,198 bilhões em 2019 e aumentando para R$ 5,317 bilhões em 2020.
 
 E) Origem e Aplicação dos Recursos obtidos com a Alienação de Ativos:
 

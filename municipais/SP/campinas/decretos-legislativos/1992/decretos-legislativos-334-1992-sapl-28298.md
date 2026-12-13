@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/28298"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/28298/28298_texto_integral.pdf"
 sha256_fonte: "1779e4628259816c23c876fea600342f2b74bb701792703e48790936e2d3e2bf"
-sha256_texto: "839612b47e1565d1f508734cb57daca91c8ef77b9c8cd37843e84ec10722238f"
+sha256_texto: "6b09e5c758520f12f68324c5db88a4578a6f7ce56c9cb9fa7843e75372345846"
 baixado_em: "2026-11-01"
 ---
 
@@ -21,6 +21,6 @@ baixado_em: "2026-11-01"
 
 Publicada no Diário Oficial do Município de Campinas em 13/06/1992
 
-DECRETO LEGISLATIVO N° 334 DE 12 DE JUNHO DE. 1.992. CONCEDE O TITULO DE "CIDADÃO CAMPINEIRO", AO EXCELEN- TÍSSIMO SENHOR JUIZ DE DIREITO DR. FRANCISCO FERNANDES DE ARAOJO.
+DECRETO LEGISLATIVO N° 334 DE 12 DE JUNHO DE. 1.992. CONCEDE O TITULO DE "CIDADÃO CAMPINEIRO", AO EXCELENTÍSSIMO SENHOR JUIZ DE DIREITO DR. FRANCISCO FERNANDES DE ARAOJO.
 
-A Mesa da Câmara Municipal aprovou e eu, seu Presiden- te, promulgo o seguinte Decreto Legislativo: Artigo 19 - Fica concedido o Título de "CIDADÃO CAMPI- NEIRO\* ao Excelentíssimo Senhor Juiz de Direito Dr. Francisco Fernan- des de Araújo, pelos relevantes serviços prestados a Campinas. Artigo 29 - Ao homenageado, será entregue um pergami- nho contendo a integra deste Decreto Legislativo. Artigo 39 - As despesas decorrentes do cumprimento des te Decreto Legislativo correrão por conta das verbas próprias da Secre taria da Câmara, consignadas no orçamento vigente. Artigo 49 - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 05 de junho de 1992. MARCO ABI CHEDID Presidente PUBLICADO NA SECRETÁRIA DA CÂMARA AOS 12 DE JUNHO DE 1.992. 13.06.92 DR. ROMEU SANTINI Secretário Geral
+A Mesa da Câmara Municipal aprovou e eu, seu Presidente, promulgo o seguinte Decreto Legislativo: Artigo 19 - Fica concedido o Título de "CIDADÃO CAMPINEIRO\* ao Excelentíssimo Senhor Juiz de Direito Dr. Francisco Fernandes de Araújo, pelos relevantes serviços prestados a Campinas. Artigo 29 - Ao homenageado, será entregue um pergaminho contendo a integra deste Decreto Legislativo. Artigo 39 - As despesas decorrentes do cumprimento des te Decreto Legislativo correrão por conta das verbas próprias da Secre taria da Câmara, consignadas no orçamento vigente. Artigo 49 - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 05 de junho de 1992. MARCO ABI CHEDID Presidente PUBLICADO NA SECRETÁRIA DA CÂMARA AOS 12 DE JUNHO DE 1.992. 13.06.92 DR. ROMEU SANTINI Secretário Geral

@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1943/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1943/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1943"
-sha256_texto: "358fecff68b568a68ca708b0cf02ad9fcce9c3a2f6ec369208828e678afbc42e"
+sha256_texto: "f5ee8a0d96b4286e093f5b70053560e4abe5ef71f5d813b309dec657afd59614"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório DPRF nº 48, de 10 de dezembro de 1990
 
-"Declara os valores que demonstram a decompo- sição do preço de venda a varejo dos cigarros."
+"Declara os valores que demonstram a decomposição do preço de venda a varejo dos cigarros."
 
 O DIRETOR DO DEPARTAMENTO DA RECEITA FEDERAL SUBSTITUTO, no uso de suas atribuições, tendo em vista o disposto no Decreto nº 99.681, de 8 de novembro de 1990 e na Portaria MEFP nº 730, de 03 de dezembro de 1990, DECLARA:
 

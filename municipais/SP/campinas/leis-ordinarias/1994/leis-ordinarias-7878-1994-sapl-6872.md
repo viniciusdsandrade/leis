@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REVOGOU A LEI 6409."
 fonte: "https://sapl.campinas.sp.leg.br/norma/6872"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6872/6872_texto_integral.pdf"
 sha256_fonte: "28e519b8e3ea902c7e938afd4ae7648f0a1093aea4f6606d438ada05496ec4d1"
-sha256_texto: "11403d94fd0804559e95602a3bbbddf0d538bb2400aa3fb34581af59bd3dfe94"
+sha256_texto: "9041c8340f17a0860a09930a256f9dd706dd28a8c15d756dacc45353db3db654"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ II - Parte da passagem de pedestres, localizada na quadra TT, quarteirão 3179 d
 
 **§ 2º** - Na hipótese de pagamento a prazo, o preço poderá ser parcelado em até 12 prestações mensais, iguais mensais, iguais e sucessivas, representadas por notas promissórias expressas em UFMC, devendo a primeira parcela ser satisfeita no ato da outorga da escritura, que será lavrada dentro do prazo de ate 30 (trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no mesmo dia dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-**§ 3º** - No caso de pagamento parcelado observar- se -á o seguinte:
+**§ 3º** - No caso de pagamento parcelado observar-se -á o seguinte:
 
 a ) O preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações;
 

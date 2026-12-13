@@ -27,10 +27,10 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - Os proventos da aposentadoria dos referidos serventuários, serão os constantes da Tabela inclusa.
 
-**Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de abr1l de 1954; 660 da Proclamação da Repúbli- ca. pois tumula de ling Cazia, heare fora
+**Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de abr1l de 1954; 660 da Proclamação da República. pois tumula de ling Cazia, heare fora
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 7-abr11-1954
 
-NSAIS DA APOSEITADORIA DOS SERVENTUÁRIOS 'OS TABELA DOS PROV DE JUSTIÇA DO ESTADO. Nas Comar- Nas Comar- Nas Comar- cas de 1$
+NSAIS DA APOSEITADORIA DOS SERVENTUÁRIOS 'OS TABELA DOS PROV DE JUSTIÇA DO ESTADO. Nas Comar- Nas Comar- Nas Comarcas de 1$
 
-cas de SERVENTUÁRICS cas de entrancia. entrancia. entrancia. 3.000,00 3.200,0ął 5.700,00 Tabelião e Escrivão.. Escrivão e Oficial do Registro 2.500,00 3.000,00 3.500,00 Civil.. 800,00ł 1.000,0ął 1.200,00 Escrevente Juramentado • . • 800,00 900,00 1.000,0ął Escrivão Distrital .. . . 1.000,00 1.200,00 1.500,00 Escrivão Distrital nas Vilas.. Distribuidor: Contador, Parti- dor, Depositário Púlico e Ava- 1.200,0cł 2.000,0ął 2.500,00 liador Privativo •.. 900,00 1.000,0ął 1.500,00 Porteiro dos Auditórios . ... 900,00 1.000,0ął 1.500,00 (ficial de Justiça, etc. ... =======X=======
+cas de SERVENTUÁRICS cas de entrancia. entrancia. entrancia. 3.000,00 3.200,0ął 5.700,00 Tabelião e Escrivão.. Escrivão e Oficial do Registro 2.500,00 3.000,00 3.500,00 Civil.. 800,00ł 1.000,0ął 1.200,00 Escrevente Juramentado • . • 800,00 900,00 1.000,0ął Escrivão Distrital .. . . 1.000,00 1.200,00 1.500,00 Escrivão Distrital nas Vilas.. Distribuidor: Contador, Partidor, Depositário Púlico e Ava- 1.200,0cł 2.000,0ął 2.500,00 liador Privativo •.. 900,00 1.000,0ął 1.500,00 Porteiro dos Auditórios . ... 900,00 1.000,0ął 1.500,00 (ficial de Justiça, etc. ... =======X=======

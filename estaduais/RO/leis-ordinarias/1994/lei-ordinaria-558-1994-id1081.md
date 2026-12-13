@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 558, DE 08 DE ABRIL DE 1994. Matéria vetada pelo Governador do Estado Assembléia Legislativa, do Projeto de Lei que mantida pela "Cria incentivos destinados ao acolhimento, sob forma de criança ou guarda, de adolescentes orfão, ou abandonado, e dá outras providências". A Assembléia Legislativa do Estado de Rondô- nia manteve e eu, Silvernani Santos, Presidente da Assem- bléia Legislativa, do $ 7º, do art. 42 da Cons- nos termos tuição Estdual, promulgo a seguinte Lei:
+LEI N° 558, DE 08 DE ABRIL DE 1994. Matéria vetada pelo Governador do Estado Assembléia Legislativa, do Projeto de Lei que mantida pela "Cria incentivos destinados ao acolhimento, sob forma de criança ou guarda, de adolescentes orfão, ou abandonado, e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, do $ 7º, do art. 42 da Cons- nos termos tuição Estdual, promulgo a seguinte Lei:
 
-**Art. 10** - O acolhimento de criança ou adoles- cente, órfão ou abandonado, sob forma de guarda, será esti- mulada através dos seguintes incentivos oferecidos pelo Es- tado de Rondônia:
+**Art. 10** - O acolhimento de criança ou adolescente, órfão ou abandonado, sob forma de guarda, será estimulada através dos seguintes incentivos oferecidos pelo Estado de Rondônia:
 
 I - assistência jurídica gratuita;
 
@@ -31,7 +31,7 @@ III - subsídios.
 
 **§ 2°** - A assistência jurídica gratuita isenta de pagamento de quaisquer ta- os responsaveis pela guarda, xas, honorários ou custas judiciais.
 
-**Art. 40** - Os incentivos fiscais serão regula- mentados pela Secretaria de Estado da Fazenda, com o obje- tivo de estimularem o acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado. - Os subsíáios, serão regulamentados
+**Art. 40** - Os incentivos fiscais serão regulamentados pela Secretaria de Estado da Fazenda, com o objetivo de estimularem o acolhimento, sob a forma de guarda, de criança ou adolescente órfão ou abandonado. - Os subsíáios, serão regulamentados
 
 Art. 5g Executivo, sendo disciplinados do Poder do Chefe por ato quando o interessado também os seu oferecimento casos do pela guarda for funcionario publico estadual.
 
@@ -41,4 +41,4 @@ D'ário Oficial 1º 3000 do dia 15/04/94 Pubicado no
 
 **Art. 7º** - Esta Lei entra em vigor, na data de sua publicação.
 
-**Art. 80** - Revogam-se as disposições em con- trário. ASSEMBLEIA LEGISTATIVA, 08 de abril de 1994.
+**Art. 80** - Revogam-se as disposições em contrário. ASSEMBLEIA LEGISTATIVA, 08 de abril de 1994.

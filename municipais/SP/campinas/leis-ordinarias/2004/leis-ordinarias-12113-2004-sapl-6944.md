@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6944"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6944/6944_texto_integral.pdf"
 sha256_fonte: "13d3283ae9c07a3abb9aae94651b0f4b1f1d3bd197ea9cfa2bffad1332306551"
-sha256_texto: "07cb9d337615922458761d6a91e4c104dbb59ae7e9404580139d976c7cdab564"
+sha256_texto: "e641f1f9b3c79a1d46a311d164755d9a8570d4576bfd4f8fef227fd5175aa9bd"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.113 DE 14 DE OUTUBRO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA M
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal o Lions Clube Campinas “Carlos Gomes”.
+**Art. 1º** - Fica declarado Órgão de Utilidade Pública Municipal o Lions Clube Campinas “Carlos Gomes”.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 14 de outubro de 2004 IZALENE TIENE Prefeita Municipal Autoria: Vereador Carlos Francisco Signorelli
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 14 de outubro de 2004 IZALENE TIENE Prefeita Municipal Autoria: Vereador Carlos Francisco Signorelli

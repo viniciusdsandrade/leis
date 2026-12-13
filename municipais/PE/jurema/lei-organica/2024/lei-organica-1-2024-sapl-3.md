@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jurema.pe.leg.br/norma/3"
 fonte_texto: "https://sapl.jurema.pe.leg.br/media/sapl/public/normajuridica/2024/3/lei_organica_2024.pdf"
 sha256_fonte: "6a65819861addcbdee32fc309e57fe2149c0a2c737c7729efb2379b810955691"
-sha256_texto: "fc1674a4541fe630a69889365e20b20cb7579706656244fd109615efce83cb25"
+sha256_texto: "5810ef26f974c94e65c9212ea2e31e46310bb15557d1e23cf2a1ed28e8b7eb24"
 baixado_em: "2026-10-15"
 ---
 
@@ -766,13 +766,13 @@ XXXII – conceder honrarias, dentre elas o Título de Cidadão Honorário ou a 
 
 Da Instalação e do Funcionamento da Legislatura
 
-**Art. 28.** A Câmara Municipal reunir-se-á no dia 1 de janeiro do primeiro ano da legislatura subsequente ao ano da eleição, para dar posse aos Vereadores, Prefeito, Vice- prefeito.
+**Art. 28.** A Câmara Municipal reunir-se-á no dia 1 de janeiro do primeiro ano da legislatura subsequente ao ano da eleição, para dar posse aos Vereadores, Prefeito, Vice-prefeito.
 
 **Art. 29.** Sob a presidência do Vereador mais votado na última eleição, os demais Vereadores prestarão compromisso e tomarão posse, cabendo ao Presidente, a seguinte leitura do compromisso: “Prometo manter, defender e cumprir a Constituição da República Federativa do Brasil e a deste Estado, respeitar as leis, promover o bem coletivo e exercer o meu cargo sob a inspiração das tradições de lealdade, bravura e patriotismo do povo pernambucano”.
 
 **§1º** Prestado o compromisso pelo Presidente da sessão, o Secretário que for designado para este fim, fará a chamada nominal de cada Vereador, que assim declarará: “Assim o Prometo”.
 
-**§2º** O Vereador que não tomar posse na sessão prevista para este fim, deverá fazê- lo no prazo improrrogável de 15 (quinze) dias, salvo motivo justo, aceito pela Câmara Municipal, pela maioria absoluta de seus membros.
+**§2º** O Vereador que não tomar posse na sessão prevista para este fim, deverá fazê-lo no prazo improrrogável de 15 (quinze) dias, salvo motivo justo, aceito pela Câmara Municipal, pela maioria absoluta de seus membros.
 
 **Art. 30.** No ato da posse, os Vereadores deverão desincompatibilizar-se e fazer declaração de seus bens, repetida quando do término do mandato, sendo ambas transcritas em livro próprio, resumidas em ata e divulgadas para conhecimento público.
 
@@ -780,7 +780,7 @@ Da Instalação e do Funcionamento da Legislatura
 
 votação aberta, vedada a reeleição para quaisquer dos cargos.
 
-§1 Inexistindo número legal para a eleição, o Vereador mais votado no último pleito permanecerá na presidência e convocará reuniões diárias, até que seja eleita a Mesa.
+§1° Inexistindo número legal para a eleição, o Vereador mais votado no último pleito permanecerá na presidência e convocará reuniões diárias, até que seja eleita a Mesa.
 
 **§2º** Os membros da Mesa Diretora eleitos na eleição de que trata o caput, tomarão posse imediatamente após a proclamação do resultado.
 
@@ -1598,7 +1598,7 @@ VI – deixar de apresentar à Câmara, no devido tempo, e em forma regular a pr
 
 VII – descumprir o orçamento aprovado para o exercício financeiro;
 
-VIII – praticar contra expressa disposição em lei, ato de sua competência ou omitir- se de sua prática;
+VIII – praticar contra expressa disposição em lei, ato de sua competência ou omitir-se de sua prática;
 
 IX – omitir-se ou negligenciar na defesa dos bens e rendas, direitos e interesses do Município, sujeitos à administração da Prefeitura;
 
@@ -2402,7 +2402,7 @@ DO PLANEJAMENTO
 
 **Art. 162.** As ações governamentais obedecerão a processo permanente de planejamento, com a finalidade de garantir a unidade de intenção e de atuação dos órgãos e entidades municipais vinculadas ao Município da Jurema, visando integrá-los às ações da União, do Estado de Pernambuco e de organismos regionais.
 
-**§ 1º** Para efeito de formulação, execução e avaliação permanente das políticas e do planejamento governamental, o Município da Jurema será dividido em regiões político- administrativas, na forma da lei.
+**§ 1º** Para efeito de formulação, execução e avaliação permanente das políticas e do planejamento governamental, o Município da Jurema será dividido em regiões político-administrativas, na forma da lei.
 
 **§ 2º** Na definição das regiões político-administrativas devem ser observadas as legislações pertinentes e assegurada à unidade histórico-cultural, demográfica, social e econômica do ambiente urbano.
 
@@ -3100,7 +3100,7 @@ visando o incentivo a participação na política e na gestão governamental.
 
 I - ampla participação das juventudes na vida política do País;
 
-II - liberdade e direito de manifestação, expressão, reunião, informação e auto- organização das mais diversas identidades culturais da sociedade civil;
+II - liberdade e direito de manifestação, expressão, reunião, informação e auto-organização das mais diversas identidades culturais da sociedade civil;
 
 III - inexistência de qualquer forma de discriminação ideológica, étnica, religiosa, de gênero ou de orientação sexual;
 
@@ -3118,7 +3118,7 @@ VII – estabelecimento de instrumentos legais e operacionais que assegurem ao j
 
 Das Políticas Voltadas ao Idosos
 
-**Art. 232.** A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida.
+**Art. 232.** A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida.
 
 **Parágrafo único.** Os programas de amparo aos idosos serão executados preferencialmente em seus lares.
 
@@ -3218,7 +3218,7 @@ XIII – a erradicação do analfabetismo incluindo programa especial de alfabet
 
 **§4º** O Governo Municipal apoiará material e moralmente todas as instituições empenhadas na alfabetização de adultos.
 
-**Art. 241.** O Município manterá o seu sistema de ensino em colaboração com a União e o Estado de Pernambuco, atuando, prioritariamente, no ensino fundamental e pré- escolar, observado o Plano Municipal de Educação.
+**Art. 241.** O Município manterá o seu sistema de ensino em colaboração com a União e o Estado de Pernambuco, atuando, prioritariamente, no ensino fundamental e pré-escolar, observado o Plano Municipal de Educação.
 
 **§1º** Os recursos para manutenção e desenvolvimento do ensino compreenderão:
 

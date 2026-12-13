@@ -25,7 +25,7 @@ Art. lQ - Fica reconh ecido como Cidadã o Paraib ano o Cel. Renato Macár io de
 
 Art. 2Q - Esta Lei entra rá em vigor na data da sua pu blicaç ão.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 19 de maio de 1992; 104Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 1992; 104Q da Procla mação da Repúb lica.
 
 Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
 

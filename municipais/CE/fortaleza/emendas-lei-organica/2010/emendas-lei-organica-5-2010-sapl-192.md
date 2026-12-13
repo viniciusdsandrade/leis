@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Emenda a Lei Orgânica 
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/192"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2010/192/192_texto_integral.pdf"
 sha256_fonte: "59f052c85de2cf6d19058f34131ea450801f05a1d43e582ba8ad5795ca829570"
-sha256_texto: "86f822d95f216b91b332566e02621edf30025aed1d3b3e53eccf71f9346091f7"
+sha256_texto: "57229d6badb3390f8084536ba29efc1e73ed8ec3f44e8fe0924c0d6dcb33ab3c"
 baixado_em: "2026-10-15"
 ---
 
@@ -37,7 +37,7 @@ Rua Dr. Thompson Bulcao, 830 - Fane (85) 3444.8300 - Bairro Luciano Cavalcante C
 
 DlARIO OFICIAL DO MUNiCiPIO FORTALEZA, 27 DE OUTUBRO DE 2010 QUARTA-FEIRA - PAGINA 27
 
-II - Revogar as disposi~6es em contrario. Cientifique-se, publique-se e cumpra-se. GABINETE DA PRESIDENCIA DA EMPRESA MU- NICIPAL DE L1MPEZA E URBANIZACAo - EMLURB, em 15 de outubro de 2010. Roberto Rodrigues Costa - PRESIDENTE DA EMLURB. VISTO: Vaumik Ribeiro da Silva - SECRETARIO ~';. ~~~~~ISTRAl;AO.
+II - Revogar as disposi~6es em contrario. Cientifique-se, publique-se e cumpra-se. GABINETE DA PRESIDENCIA DA EMPRESA MUNICIPAL DE L1MPEZA E URBANIZACAo - EMLURB, em 15 de outubro de 2010. Roberto Rodrigues Costa - PRESIDENTE DA EMLURB. VISTO: Vaumik Ribeiro da Silva - SECRETARIO ~';. ~~~~~ISTRAl;AO.
 
 PORTARIA N° 41312010 - 0 PRESIDENTE DA EMPRESA MUNICIPAL DE L1MPEZA E URBANIZACAO - EMLURB, no uso de suas alribui~6es legais. RESOLVE: I - Conceder a Gratifica~o peia Presta<;ao de Servi~s Extraordinarios, nos termos do artigo 59 da Consolida~ao das Leis Trabalhislas - CLT.
 
@@ -59,7 +59,7 @@ II - Revogar as disposi~6es em contrario. Cientifique-se, publique-se e cumpra-s
 
 com a seguinte reda<;ao: -Art. 177 § 8°.0 poder PODER LEGISLATIVO ExecutivQ Municipal e obrigado a executar, no minima, correspondente a 1% (um por cento) da receila prevista para 0 0 valor
 
-exercicio, das despesas aprovadas no or~amento participativo. § go \_ 0 Poder Executivo esta obrigado a executar, pelo menos 0,01% (zero virgula zero um por cento) do valor corresponden- te a receita estimada na lei on;amentaria anuBI do Municipio prevista para 0 exercicio, das emendas apresentadas par cada AcresCllnta os §§ 8° e go ao art. vereador ao projeto de lei or~amentaria anual. aprovadas pela 177 da Lei Organica do Muni- Camara Municipal, observados os §§ 2° e 3° deste artigo." Art. cipio de Fortaleza, na forma 2' Esta Emenda iI Lei Organica do Municipio entra em vigor na que indica. data de sua publica<;ao, revogadas as disposi~6es em contra- rio. PACO MUNICIPAL JOSE BARROS DE ALE NCAR. em 27
+exercicio, das despesas aprovadas no or~amento participativo. § go \_ 0 Poder Executivo esta obrigado a executar, pelo menos 0,01% (zero virgula zero um por cento) do valor correspondente a receita estimada na lei on;amentaria anuBI do Municipio prevista para 0 exercicio, das emendas apresentadas par cada AcresCllnta os §§ 8° e go ao art. vereador ao projeto de lei or~amentaria anual. aprovadas pela 177 da Lei Organica do Muni- Camara Municipal, observados os §§ 2° e 3° deste artigo." Art. cipio de Fortaleza, na forma 2' Esta Emenda iI Lei Organica do Municipio entra em vigor na que indica. data de sua publica<;ao, revogadas as disposi~6es em contrario. PACO MUNICIPAL JOSE BARROS DE ALE NCAR. em 27
 
 A MESA DIRETORA DA CAMARA MUNICIPAL de outubro de 2010. Joao Salmito Filho - PRESIDENTE. Jose DE FORTALEZA. no uso de suas atribui~6es. que Ihe sao do Carmo Gondim . 1° V1CE-PRESIDENTE. Mario Helio conferidas pelo art. 26, inciso IV da Lei organica do Municipio. Portela Reinaldo • 2° VICE·PRESIDENTE. Marcus Savius faz saber que 0 Plenario da Camara Municipal de Fortaleza Teixeira Souza - 1° SECRETARIO. Roberto Mesquita da S. aprovou e ela Prl"mulga a seguinte Emenda a Lei Organica do Junior - 2° SECRETA RIO. Jose Iraguassu Teixeira - 3° SE- Municipio de Fonaleza: Art. 1° Sao acrescentados ao art. 177 CRETARIO. da Lei da Lei OrgJnica do Municipio de Fortaleza os §§ 8° e go.
 

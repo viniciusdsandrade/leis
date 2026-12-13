@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 25051 , PLO 99
 fonte: "https://sapl.campinas.sp.leg.br/norma/14251"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14251/14251_texto_integral.pdf"
 sha256_fonte: "e5490f09fea8704d4dd58ecd0c0062a5677c64497afdcf504d2ab5d1851ed026"
-sha256_texto: "bdd4bba7f2e5b98e0f27cc48b9e2267ddca04ec515331d29af66215d5eefaf61"
+sha256_texto: "522cea5403eaf2fb35eead0256e84b12355701d0696bb16a0066cb1b265ffc83"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ b) – dos bares e congêneres que venderem bebidas alcoólicas a menores ou em 
 
 **Artigo 2º** - Vetado.
 
-**Artigo 3º** - A Prefeitura poderá tomar as medidas, de que trata o artigo 1º “ex- ofício” ou a requerimento de qualquer interessado.
+**Artigo 3º** - A Prefeitura poderá tomar as medidas, de que trata o artigo 1º “ex-ofício” ou a requerimento de qualquer interessado.
 
 **Artigo 4º** - Esta lei entrará em vigor na data de sua publicação revogadas as disposições em contrário.
 

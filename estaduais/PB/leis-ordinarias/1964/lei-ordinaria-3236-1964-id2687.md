@@ -21,8 +21,8 @@ LEI N.° 3.236 dezembro Autoriza o Govêrno do Estado a elevar pensão concedida
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar pa- ra Cr$ 35. 000, 00 (trinta e cinco mil cruzeiros) mensais, a pensao concedida em favor de Da. Noemi de Holanda Mariz, viúva do ex-Deputado Estadual e ex - -Interventor do Estado, José Marques da Silva Mariz.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 35. 000, 00 (trinta e cinco mil cruzeiros) mensais, a pensao concedida em favor de Da. Noemi de Holanda Mariz, viúva do ex-Deputado Estadual e ex - -Interventor do Estado, José Marques da Silva Mariz.
 
-**Art. 2º** - Para fazer face ao que dispõe o artigo anterior , fica o Governador do Estado autorizado a abrir, pela Secretaria das Finanças , no corrente exercício, o crédito especial de Cr$ 90.000, 00 (noventa mil cruzel- ros).
+**Art. 2º** - Para fazer face ao que dispõe o artigo anterior , fica o Governador do Estado autorizado a abrir, pela Secretaria das Finanças , no corrente exercício, o crédito especial de Cr$ 90.000, 00 (noventa mil cruzelros).
 
 **Art. 3º** - Esta Lei entrará em vigor, na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 11 de Dezembro de 1964; ano 769 da Proclamação da República.

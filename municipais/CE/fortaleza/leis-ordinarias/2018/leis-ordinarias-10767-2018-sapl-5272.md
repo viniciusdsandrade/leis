@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/5272"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/ta/384/text"
 sha256_fonte: "868768682a3d54a43a2f8bbc12834caf40df781d94e0c523fd8d79d19e61c434"
-sha256_texto: "a67308ce9dc324b79887ed6baefdccf80c632592bad5f0ed639895bab92978f5"
+sha256_texto: "91a213e7c81dc4079598dce4fd4ae3236cd95d941837b4c4532a40f485633a6c"
 baixado_em: "2026-10-20"
 revogada: null
 ---
@@ -27,7 +27,7 @@ Estabelece a Secretaria Municipal das Finanças e a Secretaria Municipal do Plan
 
 Art. 1º.
 
-Para fins exclusivos de execução e controle de programação financeira dos Encargos Gerais do Município, órgão destituído de estrutura própria, ficam estabelecidas a Secretaria Municipal das Finanças e a Secretaria Municipal do Planejamento, Orçamento e Gestão, respectivamente, como Unidades Gestoras ­­– UG, das seguintes unidades orçamentárias:
+Para fins exclusivos de execução e controle de programação financeira dos Encargos Gerais do Município, órgão destituído de estrutura própria, ficam estabelecidas a Secretaria Municipal das Finanças e a Secretaria Municipal do Planejamento, Orçamento e Gestão, respectivamente, como Unidades Gestoras – UG, das seguintes unidades orçamentárias:
 
 
 I –

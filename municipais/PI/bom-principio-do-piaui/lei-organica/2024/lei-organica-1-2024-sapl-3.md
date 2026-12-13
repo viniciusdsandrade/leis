@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bomprincipiodopiaui.pi.leg.br/norma/3"
 fonte_texto: "https://sapl.bomprincipiodopiaui.pi.leg.br/media/sapl/public/normajuridica/2024/3/lei_organica.pdf"
 sha256_fonte: "6dc7109c2f707123a10c0cbff4b6f8476455abcd419319af92ca9b6dcfd8641d"
-sha256_texto: "6a5192ebff6905d34af5e666c28cdf36dab9df32fde45d0c5c10374b8adcd959"
+sha256_texto: "4814f851453984fe872cc4a6fe31cdc2fb01253ebce516ef636a71b35949e3dd"
 baixado_em: "2026-10-15"
 ---
 
@@ -1124,7 +1124,7 @@ li - atendimento em seu próprio ambiente e modo d e vida ; Art. 148 - O Municí
 
 Ili - atendime nto e m período integral à c ria nça de O à 6 anos , com ê nfase para públicos de qualquer natureza . a nutrição, a saúde, o san eam e nto e a ed u cação;
 
-IV - aplicação de p e rcentu al de recursos d esti nados à saú de na assistência Art. 149 - As atividades municipais de defesa civil serão disciplinadas em lei e materno- infantil ; exercidas em articulação com o Estado e a Uniã o .
+IV - aplicação de p e rcentu al de recursos d esti nados à saú de na assistência Art. 149 - As atividades municipais de defesa civil serão disciplinadas em lei e materno-infantil ; exercidas em articulação com o Estado e a Uniã o .
 
 V - programas educacionais aos ca ren tes, favorecido o acesso do menor trabalhador a escola em turno compatível com o seu interesse ;
 
@@ -1142,7 +1142,7 @@ VIII - atend im e nto e acompa nha m e nto d e m e nore s que incorram n a prát
 
 **Art. 142** - N as ações de amparo ao idoso, o Município: se s ubmeterem a concurso para fin s d e efetivação, na forma da lei. 1 - dará preferência ao aten dim e nto aos idosos e m seus la res ; § 2 º - O dispos to no caput do presente artigo n ão se a plicam aos servidores
 
-li - assegurará incentivo à criação d e asilos de idosos e estabelecimentos que exerçam cargos, funções e empregos de confiança e/ou em comissão, nem os si milares. fi scalizando seu funcionamento; que a lei declarar de livre exoneração, cujo tempo não será computado para os fin s
+li - assegurará incentivo à criação d e asilos de idosos e estabelecimentos que exerçam cargos, funções e empregos de confiança e/ou em comissão, nem os si milares. fiscalizando seu funcionamento; que a lei declarar de livre exoneração, cujo tempo não será computado para os fin s
 
 Ili - prestará apoio técnico e financeiro às inic ia ti vas comunitárias d e estudo, deste artigo, exceto se tratar de servidor. pesquisa e div ulgação d a cau sa do idoso;
 

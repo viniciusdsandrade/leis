@@ -29,7 +29,7 @@ ANA CAROLINA MOREIRA MARINO ARAUJO
 
 Empresa: INDUSTRIA QUÍMICA DO ESTADO DE GOIÁS S/A IQUEGO - CNPJ: 01.541.283/0003-03
 
-Produto - (Lote): Medidor de Glicose sanguínea GlucoLeader Enhace(SÉRIE N. 003010533186, 003010508571 e 003010511494);
+Produto - (Lote): Medidor de Glicose sanguínea GlucoLeader™ Enhace(SÉRIE N. 003010533186, 003010508571 e 003010511494);
 
 Tipo de Produto: Produtos para diagnóstico de uso in vitro
 

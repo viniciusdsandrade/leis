@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 270/62 PROCESSO 164
 fonte: "https://sapl.campinas.sp.leg.br/norma/12521"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12521/12521_texto_integral.pdf"
 sha256_fonte: "a9c5b08d0f4f58b8f25b70cc9f825d32becc2abe8be0d246da1c518a019c7ee8"
-sha256_texto: "863cbabc1f055a9c1871ebaa9996d44bf723ae6c59b1a44ab8faed64f7641ea3"
+sha256_texto: "d6a4e086e99015400b1051c34026171aa41c12d466e8916f038e11d7c59fbb8b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE JOSÉ ELIAS JORGE A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada José Elias Jorge a Rua E do Jardim do Lago, que tem início na Rua D, e término na Avenida 6 do mesmo loteamento.
+**Artigo 1º** - Fica denominada José Elias Jorge a Rua E do Jardim do Lago, que tem início na Rua D, e término na Avenida 6 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicarão, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicarão, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 18 de fevereiro de 1963.
 

@@ -21,7 +21,7 @@ O Presidente da Asuembléia faz saber que o Poder Le gislativo do Estado decreta
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a ele var de 0$ 100,00 (cem cruzeiros) pare 0$ 200,00 (duzentos cruzeiros), a pensão anteriorminte concedida pelo Estado da Paraíba a Severina Da másio de Silva, viuva do soldado da Polícia Militar Luiz Damásio da Silva.
 
-**Art. 22** - Para atender ao aunento da despesa decor- rente desta Lei, no presente exercício, fice o Poder Executivo autori zado a abrir o crédito especial que se fizer necessário.
+**Art. 22** - Para atender ao aunento da despesa decorrente desta Lei, no presente exercício, fice o Poder Executivo autori zado a abrir o crédito especial que se fizer necessário.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogados as disposições en contrário. Paço de Assembléia Legiolativa do Estado da Paraí - be, 19 de Dezembro de 1952.
 
@@ -31,7 +31,7 @@ Fernando Paulo Carrilho milanês
 
 (Publicada no "Diário Oficial" de 23.12.52).
 
-LEI Nº 859, de 19 de dezembro de 1952. Autoriza a concessão de pensão a Cla- ra Guimaraes Coelho.
+LEI Nº 859, de 19 de dezembro de 1952. Autoriza a concessão de pensão a Clara Guimaraes Coelho.
 
 - 235 -
 

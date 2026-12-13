@@ -17,7 +17,7 @@ Poder Legislativo Assembleia Legislativa do Estado do Amazonas
 
 LEI N. 4.351 DE 05/07/2016
 
-INSTITUI, no âmbito do Estado do Amazonas, o pagamento de meia- entrada aos portadores de câncer em espetáculos teatrais e musicais, exposições de arte, exibições cinematográficas e demais manifestações culturais ou esportivas.
+INSTITUI, no âmbito do Estado do Amazonas, o pagamento de meia-entrada aos portadores de câncer em espetáculos teatrais e musicais, exposições de arte, exibições cinematográficas e demais manifestações culturais ou esportivas.
 
 **Art. 1.º** Fica instituído o pagamento, no âmbito do Estado do Amazonas, o pagamento da meia-entrada aos portadores de câncer em espetáculos teatrais e musicais, exposições de arte, exibições cinematográficas, eventos esportivos, de lazer, de entretenimento e demais manifestações culturais.
 

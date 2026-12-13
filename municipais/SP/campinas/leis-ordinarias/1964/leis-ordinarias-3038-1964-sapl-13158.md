@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 17/64 PROCESSO 1771
 fonte: "https://sapl.campinas.sp.leg.br/norma/13158"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13158/13158_texto_integral.pdf"
 sha256_fonte: "71de2ae9787508bedbb092a51198ddb6b272b81452f4753c65528487d979266a"
-sha256_texto: "f91a9f6f65527111394c4775f11fa1e617b8e7cc607f6142485df6da83e3cd07"
+sha256_texto: "b2aa1100e9729f2884d1e8f50436d2e336064a3ae2a9f1efaf2e40117019fbd1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE RACHID ELIAS ZAKIA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Rachid Elias Zakia, a Rua 3 do Jardim das Paineiras, que tem o seu início na Rua Hermínio H. Bertani.
+Artigo 1°- Fica denominada Rachid Elias Zakia, a Rua 3 do Jardim das Paineiras, que tem o seu início na Rua Hermínio H. Bertani.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 8 de maio de 1964
 

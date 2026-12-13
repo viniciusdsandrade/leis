@@ -21,8 +21,8 @@ LEI N° 3.764 , de 26 de novembro de 19 74 Concede Título de Cidadão Benemé r
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - E concedido ao escritor Celso Ma- riz, o Título de Cidadão Benemérito da Paraíba, por relevantes ser viços prestados ao Estado.
+**Art. 1º** - E concedido ao escritor Celso Mariz, o Título de Cidadão Benemérito da Paraíba, por relevantes ser viços prestados ao Estado.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de novembro de 1974; 86° da Proclamação da Repú- blica.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 26 de novembro de 1974; 86° da Proclamação da República.
 
 DHICIA NO0 ! DESTA DATA 1 174 indt :f.

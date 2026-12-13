@@ -19,7 +19,7 @@ ESTADO DA PARAIBA
 
 João Pessoa - Pb.
 
-LEI N° 4.452 , DE 06 de Janeiro de 1983 Reajusta os valores de vencimen tos dos cargos da Secrataria do Tribunal de Justiça e da Corre- gedoria Geral da Justiça e dã outras providências.
+LEI N° 4.452 , DE 06 de Janeiro de 1983 Reajusta os valores de vencimen tos dos cargos da Secrataria do Tribunal de Justiça e da Corregedoria Geral da Justiça e dã outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SE GUINTE LEI:
 

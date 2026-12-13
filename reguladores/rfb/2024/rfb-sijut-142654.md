@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142654
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142654/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142654"
-sha256_texto: "de53f5410970eb718aec7719744da048f18ac3df53d038190d55d7609d16ecd7"
+sha256_texto: "5f228e5452b9c07ff6fd5f722a560f663797ced1dea404841ae5eee120a198a8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98443, de 12 de dezembro de 2024
@@ -94,7 +94,7 @@ constituídos por misturas de produtos naturais), não especificados nem compree
 
 19. Para melhor entendimento da posição 38.17 recorre-se às Notas Explicativas do Sistema Harmonizado (Nesh), que constituem elemento subsidiário de caráter fundamental para a correta interpretação do conteúdo da posição, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, que trazem os seguintes esclarecimentos:
 
-Esta posição compreende as misturas de alquilbenzenos e as misturas de alquilnaftalenos, que se obtêm por alquilação do benzeno e do naftaleno. Possuem cadeias laterais relativamente extensas e não são produtos do tipo citado na segunda parte do texto da posição 27.07. As misturas de alquilbenzenos utilizam- se, entre outros, como solventes e na fabricação de agentes tensoativos, de lubrificantes ou de óleos isolantes. As misturas de alquilnaftalenos empregam-se, na maior parte das vezes, na fabricação dos ácidos alquilnaftalenos sulfônicos e respectivos sais.
+Esta posição compreende as misturas de alquilbenzenos e as misturas de alquilnaftalenos, que se obtêm por alquilação do benzeno e do naftaleno. Possuem cadeias laterais relativamente extensas e não são produtos do tipo citado na segunda parte do texto da posição 27.07. As misturas de alquilbenzenos utilizam-se, entre outros, como solventes e na fabricação de agentes tensoativos, de lubrificantes ou de óleos isolantes. As misturas de alquilnaftalenos empregam-se, na maior parte das vezes, na fabricação dos ácidos alquilnaftalenos sulfônicos e respectivos sais.
 
 20. A mercadoria sob consulta não contém alquilbenzenos ou alquilnaftalenos, assim, essa posição está excluída da análise. Logo, cabe analisarmos o texto da posição 27.07:
 

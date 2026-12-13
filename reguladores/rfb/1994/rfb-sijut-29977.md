@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/29977/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/29977/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "29977"
-sha256_texto: "63cd77f678ddcd4d032398fd8e442d24f84516fe886ed1afb2a51405b9f65355"
+sha256_texto: "105be7d7f0ae9d124fe245a6ffdf2d5bfa396da3abf994d80aebbe242351b88a"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1029, de 24 de fevereiro de 1994
@@ -25,8 +25,8 @@ O SECRETÁRIO DA RECEITA FEDERAL, tendo em visto o item II do art. 161 do Regime
 
 **Art. 1º** Determinar a instalação das unidades da Secretaria da Receita Federal abaixo relacionadas:
 
-Delegacia da Receita Federal em Marília-SP "D" Delegacia da Receita Federal em São Bernar- do do Campo-SP "C" Delegacia da Receita Federal em São José dos Campos-SP "D" Agência da Receita Federal em Jacareí-SP "C"  
-UNIDADE CLASSE Delegacia da Receita Federal em Marília-SP "D" Delegacia da Receita Federal em São Bernar- do do Campo-SP "C" Delegacia da Receita Federal em São José dos Campos-SP "D" Agência da Receita Federal em Jacareí-SP "C"
+Delegacia da Receita Federal em Marília-SP "D" Delegacia da Receita Federal em São Bernardo do Campo-SP "C" Delegacia da Receita Federal em São José dos Campos-SP "D" Agência da Receita Federal em Jacareí-SP "C"  
+UNIDADE CLASSE Delegacia da Receita Federal em Marília-SP "D" Delegacia da Receita Federal em São Bernardo do Campo-SP "C" Delegacia da Receita Federal em São José dos Campos-SP "D" Agência da Receita Federal em Jacareí-SP "C"
 
 **Art. 2º** Os dirigentes das respectivas unidades, em conjunto com a Coordenação-Geral de Progrmação e Logística adotarão as providências necessarias ao pleno funcionamento das referidas unidades.
 

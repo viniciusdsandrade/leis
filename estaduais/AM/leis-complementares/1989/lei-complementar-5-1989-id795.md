@@ -29,7 +29,7 @@ Texto:
 
 **Art. 4º** - Os cargos em comissão, funções gratificadas e de provimento efetivo da Procuradoria Geral da Justiça são os constantes dos Anexos II e III.
 
-Parágrafo Único - É permitido o aproveitamento de servidores estaduais efetivos ou estáveis que estiverem prestando ser-viço no Ministério Publico do Estado do Amazonas.
+Parágrafo Único - É permitido o aproveitamento de servidores estaduais efetivos ou estáveis que estiverem prestando serviço no Ministério Publico do Estado do Amazonas.
 
 **Art. 5º** - Esta Lei Complementar entrará em vigor na data de sua publicação.
 

@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002617
 
-Divulga inclusoes de codigos no Regula- mento sobre Contratos de Cambio e Clas- sificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
+Divulga inclusoes de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
 
-Levamos ao conhecimento dos interessados que, com base no disposto no artigo 4. da Circular n. 2.231, de 25.09.92, estamos incluindo no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), codigos de natureza de operacao referentes a Capitais Estrangeiros a Longo Prazo/Investimentos Diretos no Brasil/Fundos Mutuos de Investi- mento em Empresas Emergentes e Fundos de Investimento Imobiliario.
+Levamos ao conhecimento dos interessados que, com base no disposto no artigo 4. da Circular n. 2.231, de 25.09.92, estamos incluindo no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), codigos de natureza de operacao referentes a Capitais Estrangeiros a Longo Prazo/Investimentos Diretos no Brasil/Fundos Mutuos de Investimento em Empresas Emergentes e Fundos de Investimento Imobiliario.
 
 2. Encontram-se anexas as folhas necessarias a atualiza- cao do citado Regulamento.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 13 de fevereiro de 1996.
 

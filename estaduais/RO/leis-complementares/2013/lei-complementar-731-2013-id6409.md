@@ -209,7 +209,7 @@ III - auxílio-saúde, no. valor de R$ 600,00 (seiscentos reais).
 
 I - ao. cônjuge ou companheiro/a), ou na sua falta, aos filhos de qualquer condição, ou aos pais, nessa ordem, a título. de assistência à família do. ex-servidor;
 
-II - ao. terceiro. que, comprovadamente, tenha pago. as despesas do. funeral do. ex- servidor, até o.limite do. previsto. neste inciso;
+II - ao. terceiro. que, comprovadamente, tenha pago. as despesas do. funeral do. ex-servidor, até o.limite do. previsto. neste inciso;
 
 III - à empresa que prestou os serviços funerários, mediante a apresentação. da nota fiscal e da autorização de familiar para a realização. do. funeral.
 

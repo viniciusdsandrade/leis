@@ -33,7 +33,7 @@ b) Secretário do Colégio de Procurador de Justiça, do Conselho Superior do Mi
 
 c) Assessor Especial, Assessor Técnico, Assessor de Planejamento e Gestão Estratégica e Assessor da Corregedoria-Geral;
 
-d) coordenadores de grupos de atuação especial, de grupos de trabalho, forças- tarefa ou programas, do Gabinete de Segurança Institucional, gerenciamento de projetos estratégicos e integrantes da Comissão Permanente de Processo Administrativo Disciplinar; e
+d) coordenadores de grupos de atuação especial, de grupos de trabalho, forças-tarefa ou programas, do Gabinete de Segurança Institucional, gerenciamento de projetos estratégicos e integrantes da Comissão Permanente de Processo Administrativo Disciplinar; e
 
 e) pelo exercício cumulativo de atribuições ministeriais na segunda instância, na mesma entrância ou em entrância inferior, por acumulação.
 

@@ -21,7 +21,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 10** - A Assembléia Legislativa do Estado de Alagoas, pas sa a integrar, na condição de filiada, à UNALE - União Nacional dos Legislativos Estaduais.
 
-**Parágrafo único** - a autorização prevista no caput é extensi- va à realização de despesas referentes a adesão e as taxas previstas no estatuto da entidade.
+**Parágrafo único** - a autorização prevista no caput é extensiva à realização de despesas referentes a adesão e as taxas previstas no estatuto da entidade.
 
 **Art. 20** - A inscrição do Deputado a UNALE sera optativa.
 
@@ -31,6 +31,6 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 59** - As despesas decorrentes com a aplicação da presente Resolução, correrão por conta de dotação orçamentária própria.
 
-**Art. 69** - Esta Resolução entra em vigor na data de sua publi- cação.
+**Art. 69** - Esta Resolução entra em vigor na data de sua publicação.
 
-**Art. 70** - Revogam-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 16 de outubro de 1997. JOAO NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de outubro de 1997.
+**Art. 70** - Revogam-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de outubro de 1997. JOAO NETO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de outubro de 1997.

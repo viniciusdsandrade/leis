@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7690"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7690/7690_texto_integral.pdf"
 sha256_fonte: "2220ae97d54d37b01cbfd0bbee5d07a2ee08a72105eaaa617b9ced74cef807b2"
-sha256_texto: "5a889e67e231a029aec49bbd5bbea3a009f9e7991e230d67848ccd9d2a242200"
+sha256_texto: "ea8f9ae1e7e361155e947ad8d66b6e60e3fd0bf770efed491bf8d79592622db0"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,15 +25,15 @@ INSTITUI A OBRIGATORIEDADE DA EXISTÊNCIA DE QUADROS INFORMATIVOS SOBRE OS HORÁ
 
 A Câmara Municipal aprovou e eu, prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica instituída a obrigatoriedade da existência de quadros informativos sobre os horários das linhas nos ônibus coletivos urbanos.
+**Artigo 1º** - Fica instituída a obrigatoriedade da existência de quadros informativos sobre os horários das linhas nos ônibus coletivos urbanos.
 
-**Parágrafo único** ­ Cada coletivo deverá expor em local visível aos usuários o quadro instituído no “caput” desta lei, contendo os horários da linha respectiva.
+**Parágrafo único** - Cada coletivo deverá expor em local visível aos usuários o quadro instituído no “caput” desta lei, contendo os horários da linha respectiva.
 
-**Artigo 2º** ­ O não cumprimento desta Lei acarretará multa referente a 200 UFMC’s, revertida para a Prefeitura Municipal de Campinas.
+**Artigo 2º** - O não cumprimento desta Lei acarretará multa referente a 200 UFMC’s, revertida para a Prefeitura Municipal de Campinas.
 
-**Artigo 3º** ­ A Prefeitura Municipal de Campinas, tem prazo de 30 dias à partir da publicação desta lei, para regulamenta­lá.
+**Artigo 3º** - A Prefeitura Municipal de Campinas, tem prazo de 30 dias à partir da publicação desta lei, para regulamenta-lá.
 
-**Artigo 4º** ­ A presente lei entrará em vigor na data de sua publicação revogando­ se as disposições em contrário.
+**Artigo 4º** - A presente lei entrará em vigor na data de sua publicação revogando-se as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de agosto de 1993
 

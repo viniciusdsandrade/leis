@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.349 de 24 de novembro de 19 55 Autoriza o Govêrno do Eg tado a adquirir as terras do En- genho Mufumbo.
+LEI N. 1.349 de 24 de novembro de 19 55 Autoriza o Govêrno do Eg tado a adquirir as terras do Engenho Mufumbo.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei: Ar. 19 - Fica o Govêrno do Estado autorizado a adquirir as terras do Engenho Mufumbo, situado no município de Caiçara, onde se encontram os mananciais a serem aproveita dos para o abastecimento de água da cidade de Pirpirituba.
 

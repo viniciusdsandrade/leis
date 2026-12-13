@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 22 de
 
-LEI N.º 4.402 junho de 19 82 Dispõe sobre a revisão dos proventos de Serventuários da Justiça e dá outras provi- dências.
+LEI N.º 4.402 junho de 19 82 Dispõe sobre a revisão dos proventos de Serventuários da Justiça e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -47,9 +47,9 @@ c) Para a Classe 3: - 20 pontos, aos Serventuários de 3a. Entrância; - 15 pont
 
 **Art. 49** - A Secretaria de Administração do Esta do deverá proceder ao levantamento do pessoal beneficiado pela presente Lei, em colaboração con os Titulares de Cartório, a fim de que estejam sempre atualizados os dados referentes àqueles que vierem a se aposentar após a publicação deste Diploma.
 
-**Art. 5º** - Fica o Poder Executivo autorizado abrir, no corrente exercício, crédito suplementar até a importân- cia de CR$ 20.000.000,00 (vinte milhões de cruzeiros), para fazer face às despesas com o cumprimento da presente Lei.
+**Art. 5º** - Fica o Poder Executivo autorizado abrir, no corrente exercício, crédito suplementar até a importância de CR$ 20.000.000,00 (vinte milhões de cruzeiros), para fazer face às despesas com o cumprimento da presente Lei.
 
-**Art. 69** - Revogam-se as disposições em contrá- rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO Pessoa, 22 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR Алань звень рем, SECRETÁRIO DO INTERIOR E JUSTIÇA ( Osvaldo Trigueiro do Vale ) SECRETARIO DA ADMINISTRAÇÃO
+**Art. 69** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO Pessoa, 22 de junho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR Алань звень рем, SECRETÁRIO DO INTERIOR E JUSTIÇA ( Osvaldo Trigueiro do Vale ) SECRETARIO DA ADMINISTRAÇÃO
 
 3. ESTADO DA PARAIBA TABELA I (Tabeliães, Escrivães, Oficiais de Registro e CLASSE 1 Protestos, Distribuidor, Contador e Partidor.) ... CR$ 100.800,00 3a. Entrância 2a. Entrância 88.200,00 ...... la. Entrância 75.600,00 ......
 

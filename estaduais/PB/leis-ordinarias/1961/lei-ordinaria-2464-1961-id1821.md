@@ -21,7 +21,7 @@ LEI N. 2.464 de 12 de Outubro Abre o crédito especial de Fica. 000,00, para o f
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica aberto pela Secretaria de Saúde e Assig tância Social, o crédito especial de cem mil cruzeiros (C$....... 100.000,00), para atender, no corrente exercício, à despesa decor rente do Decreto n° 2.040, de 13 de Julho de 1960, que elevou pa- ra duzentos mil cruzeiros, (0$200.000,00), em virtude da Lei nº 2.263/60, a subvenção do "Asilo Deus e Caridade", de Campina Gran de •
+**Art. 12** - Fica aberto pela Secretaria de Saúde e Assig tância Social, o crédito especial de cem mil cruzeiros (C$....... 100.000,00), para atender, no corrente exercício, à despesa decor rente do Decreto n° 2.040, de 13 de Julho de 1960, que elevou para duzentos mil cruzeiros, (0$200.000,00), em virtude da Lei nº 2.263/60, a subvenção do "Asilo Deus e Caridade", de Campina Gran de •
 
 **Art. 22** - Ista Iei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 72ª da Proclamação da República. umbt
 

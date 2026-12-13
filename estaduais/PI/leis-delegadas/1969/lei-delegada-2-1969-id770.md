@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI-DELEGADA oz de o2 de janeiro de 19 69 Leix n. Reorganiza a Secretaria do Govêrno e cria a Casa Militar.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Censtituição do Estado, na Lei nº 2.888, de 22 de Julho de 1968 e na Re- solução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado , faz promulgar a seguinte Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Censtituição do Estado, na Lei nº 2.888, de 22 de Julho de 1968 e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado , faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
-**Art. 10** - A Secretaria do Govêrno tem a finalidade de coordenar as rela- ções do Chefe do Executivo e oferecer-lhe assistência pessoal e imediata, com- petindo-lhe:
+**Art. 10** - A Secretaria do Govêrno tem a finalidade de coordenar as relações do Chefe do Executivo e oferecer-lhe assistência pessoal e imediata, competindo-lhe:
 
 I - assistir direta e imediatamente o Governador;
 
@@ -39,15 +39,15 @@ VII - organizar o cerimonial;
 
 VIII - realizar auditagem contábil quando autorizada pelo Governador;
 
-IX - exercer outras competências necessárias ao cumprimento de suas fina- lidades.
+IX - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 LEI-DELEGADA oz de o2 de janeiro de 19 69 Leix n. Reorganiza a Secretaria do Govêrno e cria a Casa Militar.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Censtituição do Estado, na Lei nº 2.888, de 22 de Julho de 1968 e na Re- solução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado , faz promulgar a seguinte Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Censtituição do Estado, na Lei nº 2.888, de 22 de Julho de 1968 e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado , faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
-**Art. 10** - A Secretaria do Govêrno tem a finalidade de coordenar as rela- ções do Chefe do Executivo e oferecer-lhe assistência pessoal e imediata, com- petindo-lhe:
+**Art. 10** - A Secretaria do Govêrno tem a finalidade de coordenar as relações do Chefe do Executivo e oferecer-lhe assistência pessoal e imediata, competindo-lhe:
 
 I - assistir direta e imediatamente o Governador;
 
@@ -65,15 +65,15 @@ VII - organizar o cerimonial;
 
 VIII - realizar auditagem contábil quando autorizada pelo Governador;
 
-IX - exercer outras competências necessárias ao cumprimento de suas fina- lidades.
+IX - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 LEI-DELEGADA o2 de o2 de janeiro de 19 69 Reorganiza a Secretaria do Govérno e cria a Casa Militar.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Constituição do Estado, na Lei nº 2.888, de 22 de Julho de 1968 e na Re- solução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado , faz promulgar a seguinte Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da Constituição do Estado, na Lei nº 2.888, de 22 de Julho de 1968 e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado , faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
-**Art. 10** - A Secretaria do Govérno tem a finalidade de coordenar as rela- ções de Chefe do Executivo e oferecer-lhe assistência pessoal e imediata, com- petindo-lhe:
+**Art. 10** - A Secretaria do Govérno tem a finalidade de coordenar as relações de Chefe do Executivo e oferecer-lhe assistência pessoal e imediata, competindo-lhe:
 
 I - assistir direta e imediatamente o Governador;
 
@@ -91,7 +91,7 @@ VII - organizar o cerimonial;
 
 VIII - realizar auditagem contábil quando autorizada pelo Governador;
 
-IX - exercer outras competências necessárias ao cumprimento de suas fina- lidades.
+IX - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -117,9 +117,9 @@ I - Órgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Serviç
 
 II - Entidades de Administração Indireta: 1 - Companhia Editora do Piauí S/A (COMEPI);
 
-2 - Telefones do Piauí S/A (TELEPISA); 3 - Banco de Desenvolvimento do Estado do Piaui S/A (BANDEP). §, 10 - O Assessoramento Jurídico à Secretaria do Govêrno será prestado através do Departamento Jurídico do Estado, nos têrmos da legislação especi- fica.
+2 - Telefones do Piauí S/A (TELEPISA); 3 - Banco de Desenvolvimento do Estado do Piaui S/A (BANDEP). §, 10 - O Assessoramento Jurídico à Secretaria do Govêrno será prestado através do Departamento Jurídico do Estado, nos têrmos da legislação especifica.
 
-**§ 20** - É facultado ao Governador constituir Escritórios de Representaę ção em outras unidades da Federação, até o máximo de quatro, os quais se in- tegrarão na Secretaria ou especialmente requisitado de outras repartições.
+**§ 20** - É facultado ao Governador constituir Escritórios de Representaę ção em outras unidades da Federação, até o máximo de quatro, os quais se integrarão na Secretaria ou especialmente requisitado de outras repartições.
 
 **§ 39** - As atividades de programação e orçamento serão exercidas na for na definida no Regimento da Secretaria do Govêrno e segundo dispuser a legis lação específica.
 
@@ -141,11 +141,11 @@ V - coordenar as relações administrativas com os Podéres do Estado.
 
 ##### Seção II De Serviço de Administração Geral
 
-Art. 4a - Ao Serviço de Administração Geral, compete exercer as ativi- dades de Administração Geral nas áreas de pessoal, material, patrimônio serviços auxiliares na área da Secretaria, atendidas as disposições legais ' específicas•\_
+Art. 4a - Ao Serviço de Administração Geral, compete exercer as atividades de Administração Geral nas áreas de pessoal, material, patrimônio serviços auxiliares na área da Secretaria, atendidas as disposições legais ' específicas•\_
 
-2 - Telefones do Piauí S/A (TELEPISA); 3 - Banco de Desenvolvimento do Estado do Piauí S/A (BANDEP). §, 10 - O Assessoramento Jurídico à Secretaria do Govêrno será prestado através do Departamento Jurídico do Estado, nos têrmos da legislação especí- fica•
+2 - Telefones do Piauí S/A (TELEPISA); 3 - Banco de Desenvolvimento do Estado do Piauí S/A (BANDEP). §, 10 - O Assessoramento Jurídico à Secretaria do Govêrno será prestado através do Departamento Jurídico do Estado, nos têrmos da legislação específica•
 
-**§ 20** - É facultado ao Governador constituir Escritorios de Representag çãe em outras unidades da Federação, até o máximo de quatro, os quais se in- tegrarão na Secretaria ou especialmente requisitado de outras repartições.
+**§ 20** - É facultado ao Governador constituir Escritorios de Representag çãe em outras unidades da Federação, até o máximo de quatro, os quais se integrarão na Secretaria ou especialmente requisitado de outras repartições.
 
 **§ 3º** - As atividades de programação e orçamento serão exercidas na for ma definida no Regimento da Secretaria do Govérno e segunde dispuser a legis lação específica.
 
@@ -167,11 +167,11 @@ V - coordenar as relações administrativas com es Poderes do Estado.
 
 ##### Seção II De Serviço de Administração Geral
 
-**Art. 40** - Ao Serviço de Administração Geral, compete exercer as ativi- dades de Administração Geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área da Secretaria, atendidas as disposições legais ' específicas:\*
+**Art. 40** - Ao Serviço de Administração Geral, compete exercer as atividades de Administração Geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área da Secretaria, atendidas as disposições legais ' específicas:\*
 
-2 - Telefones de Piauí S/A (TELEPISA) ; 3 - Banco de Desenvolvimento do Estado do Piauí S/A (BANDEP). §, 10 - O Assessoramento Jurídico à Secretaria do Govêrno será prestado através de Departamento Jurídico do Estado, nos têrmos da legislação especí- fica.
+2 - Telefones de Piauí S/A (TELEPISA) ; 3 - Banco de Desenvolvimento do Estado do Piauí S/A (BANDEP). §, 10 - O Assessoramento Jurídico à Secretaria do Govêrno será prestado através de Departamento Jurídico do Estado, nos têrmos da legislação específica.
 
-**§ 20** - É facultado ao Governador constituir Escritórios de Representag ção em outras unidades da Federação, até o máximo de quatro, os quais se in- tegrarão na Secretaria ou especialmente requisitado de outras repartições.
+**§ 20** - É facultado ao Governador constituir Escritórios de Representag ção em outras unidades da Federação, até o máximo de quatro, os quais se integrarão na Secretaria ou especialmente requisitado de outras repartições.
 
 **§ 3º** - As atividades de programação e orçamento serão exercidas na for ma definida no Regimento da Secretaria do Govêrno e segundo dispuser a legis lação específica.
 
@@ -193,7 +193,7 @@ V - coordenar as relações administrativas com es Podêres do Estado.
 
 ##### Seção II De Serviço de Administração Geral
 
-Art. 4e - Ao Serviço de Administração Geral, compete exercer as ativi- dades de Administração Geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área da Secretaria, atendidas as disposições legais ' específicas•\*
+Art. 4e - Ao Serviço de Administração Geral, compete exercer as atividades de Administração Geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área da Secretaria, atendidas as disposições legais ' específicas•\*
 
 ##### Seção III Da Assessoria Especial
 
@@ -207,7 +207,7 @@ III - promover a divulgação das atividades governamentais e a expedição de i
 
 IV - exercer as funções de relações públicas com:
 
-a) os poderes da República, do Estado e demais unidades da Federa- ção;
+a) os poderes da República, do Estado e demais unidades da Federação;
 
 b) os órgãos e entidades da Administração Federal, do Estado, dos Municípios, e das unidades da Federação;
 
@@ -239,7 +239,7 @@ III - promover a divulgação das atividades governamentais e a expedição de i
 
 IV - exercer as funções de relações públicas com:
 
-a) os poderes da República, do Estado e demais unidades da Federa- ção;
+a) os poderes da República, do Estado e demais unidades da Federação;
 
 b) os órgãos e entidades da Administração Federal, do Estado, dos Municípios, e das unidades da Federação;
 
@@ -271,7 +271,7 @@ III - promover a divulgação das atividades governamentais e a expedição de i
 
 IV - exercer as funções de relações públicas com:
 
-a) os poderes da República, do Estado e demais unidades da Federa- ção;
+a) os poderes da República, do Estado e demais unidades da Federação;
 
 b) os órgãos e entidades da Administração Federal, do Estado, dos Municípios, e das unidades da Federação;
 
@@ -291,7 +291,7 @@ VIII - preparar • dirigir os programas de recepção dos visitantes ofici - ai
 
 IX - assistir pessoal e diretamente o Governador, em matéria de cerimo-
 
-- З nial e no relativo a suas relações com os visitantes oficiais e representan- tes do Corpo Diplomático.
+- З nial e no relativo a suas relações com os visitantes oficiais e representantes do Corpo Diplomático.
 
 ##### Seção IV Do Serviço de Expediente
 
@@ -307,9 +307,9 @@ III - promover a publicação oficial dos atos do Governador.
 
 **Art. 70** - À Auditoria Contábil, quando autorizada por ato governamen - tal, compete:
 
-I - executar serviços de auditagem em base contínua, visando a verifi- cação do exato cumprimento das normas contábeis estabelecidas;
+I - executar serviços de auditagem em base contínua, visando a verificação do exato cumprimento das normas contábeis estabelecidas;
 
-II - efetuar, em caráter especial, por indicação do Governador ou soli- citação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
+II - efetuar, em caráter especial, por indicação do Governador ou solicitação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
 
 III - examinar, por meio de amostragem estatística, ou em profundidade, a exatidão dos registros efetuados pelas diversas unidades administrativas;
 
@@ -319,13 +319,13 @@ V - fiscalizar as entidades que recebam subvenções do Estado;
 
 VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
 
-**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordi- nados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de soli- citação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
+**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
 
 **§ 20** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
 
-**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desem- penhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
+**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
 
-- З nial e no relativo a suas relações com os visitantes oficiais e representan- tes do Corpo Diplomático.
+- З nial e no relativo a suas relações com os visitantes oficiais e representantes do Corpo Diplomático.
 
 ##### Seção IV Do Serviço de Expediente
 
@@ -341,9 +341,9 @@ III - promover a publicação oficial dos atos do Governador.
 
 **Art. 70** - À Auditoria Contábil, quando autorizada por ato governamen - tal, compete:
 
-I - executar serviços de auditagem em base contínua, visando a verifi- cação do exato cumprimento das normas contábeis estabelecidas;
+I - executar serviços de auditagem em base contínua, visando a verificação do exato cumprimento das normas contábeis estabelecidas;
 
-II - efetuar, em caráter especial, por indicação do Governador ou soli- citação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
+II - efetuar, em caráter especial, por indicação do Governador ou solicitação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
 
 III - examinar, por meio de amostragem estatística, ou em profundidade, a exatidão dos registros efetuados pelas diversas unidades administrativas;
 
@@ -353,13 +353,13 @@ V - fiscalizar as entidades que recebam subvenções do Estado;
 
 VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
 
-**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordi- nados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de soli- citação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
+**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
 
 **§ 20** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
 
-**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desem- penhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
+**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
 
-- З nial e no relativo a suas relações com os visitantes oficiais e representan- tes do Corpo Diplomático.
+- З nial e no relativo a suas relações com os visitantes oficiais e representantes do Corpo Diplomático.
 
 ##### Seção IV Do Serviço de Expediente
 
@@ -375,9 +375,9 @@ III - promover a publicação oficial dos atos do Governador.
 
 **Art. 70** - À Auditoria Contábil, quando autorizada por ato governamen - tal, compete:
 
-I - executar serviços de auditagem em base contínua, visando a verifi- cação do exato cumprimento das normas contábeis estabelecidas;
+I - executar serviços de auditagem em base contínua, visando a verificação do exato cumprimento das normas contábeis estabelecidas;
 
-II - efetuar, em caráter especial, por indicação do Governador ou soli- citação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
+II - efetuar, em caráter especial, por indicação do Governador ou solicitação de Secretário de Estado ou dirigente de outro órgão àquele subordina do, auditagem em órgão ou entidade sob sua respectiva jurisdição;
 
 III - examinar, por meio de amostragem estatística, ou em profundidade, a exatidão dos registros efetuados pelas diversas unidades administrativas;
 
@@ -387,11 +387,11 @@ V - fiscalizar as entidades que recebam subvenções do Estado;
 
 VI - exercer outras atribuições necessárias ao cumprimento de suas fina lidades.
 
-**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordi- nados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de soli- citação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
+**§ 10** - Os Secretários de Estado e dirigentes de outros órgãos subordinados diretamente ao Governador poderão determinar a realização de sindicâne cias na área de suas respectivas juriddições, como ato preparatório de solicitação de auditagem, devendo comunicar os seus resultados à Auditoria Contá bil.
 
 **§ 20** - A Auditoria Contábil não terá subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a partici pação de consultores especiais.
 
-**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desem- penhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
+**§ 30** - As atividades técnicas da Auditória Contábil poderão ser desempenhadas por profissionais contratados ou emprêsas especializadas, sempre que se mostre insuficiente ou inadequado o pessoal a que se refere o parágrafo an terior.
 
 **§ 40** - A Auditoria Contábil exercerá as suas atividades com o fim de ye rificar e apurar:
 
@@ -483,13 +483,13 @@ Oficial de Gabinete 200,00
 
 -Ц—
 
-**Parágrafo único** - O mordomo contara com o pessoal necessario ao aten- dimento das competências que lhe foram atribuídas, o qual se vinculará, ad- ministrativamente, ao órgão de administração geral da Secretaria.
+**Parágrafo único** - O mordomo contara com o pessoal necessario ao atendimento das competências que lhe foram atribuídas, o qual se vinculará, administrativamente, ao órgão de administração geral da Secretaria.
 
 #### CAPÍTULO IV CASA MILITAR
 
 ##### Seção I Das Finalidades e Competências
 
-**Art. 99** - A Casa Militar do Governador é órgão diretamente subordina- de ao Chefe do Executivo, com a finalidade de zelar pela segurança pessoal de Governador e dos palácios e assistí-lo pessoalmente em assuntos relacio- nados com as atividades militares, competindo-lhe:
+**Art. 99** - A Casa Militar do Governador é órgão diretamente subordina- de ao Chefe do Executivo, com a finalidade de zelar pela segurança pessoal de Governador e dos palácios e assistí-lo pessoalmente em assuntos relacionados com as atividades militares, competindo-lhe:
 
 I - assistir direta e imediatamente ao Governador, no desempenho de suas atividades, particularmente na área militar;
 
@@ -499,7 +499,7 @@ III - efetuar contatos de natureza militar;
 
 IV - zelar pela segurança pessoal de Governador, de seus familiares e, quando em visita ou missão especial, dos Chefes de Estado e outras autorida des convidadas pelo Governador;
 
-V - manter a segurança dos palácios e de outros locais em que se en- contre o Governador.
+V - manter a segurança dos palácios e de outros locais em que se encontre o Governador.
 
 **Parágrafo único** - A Casa Militar exercerá suas atividades em coordena ção com a Secretaria de Govêrno naquilo em que as competências forem afins.
 
@@ -515,7 +515,7 @@ II - Serviço de Segurança.
 
 I - exercer as atividades de representação social e política do Gover nador em cerimonias especiais;
 
-II - promover pesquisas de opinião na area militar e nela obter infor- mes de interêsse do Govêrno;
+II - promover pesquisas de opinião na area militar e nela obter informes de interêsse do Govêrno;
 
 III - estudar problemas e papéis relacionados com interêsses militares ou de segurança pública, oferecendo sugestões;
 
@@ -527,15 +527,15 @@ IV - assistir pessoal e diretamente o Governador em suas decisões, quan do em j
 
 I - organizar a segurança pessoal do Governador, de seus familiares e dos visitantes oficiais;
 
-II - organizar a segurança dos palácios e dos locais onde esteja o Go- vernador;
+II - organizar a segurança dos palácios e dos locais onde esteja o Governador;
 
--Ц- Paragrafo único - O mordomo contara com o pessoal necessario ao aten- dimento das competências que lhe foram atribuídas, o qual se vinculara, ad- ministrativamente, ao órgão de administração geral da Secretaria.
+-Ц- Paragrafo único - O mordomo contara com o pessoal necessario ao atendimento das competências que lhe foram atribuídas, o qual se vinculara, administrativamente, ao órgão de administração geral da Secretaria.
 
 #### CAPÍTULO IV CASA MILITAR
 
 ##### Seção I Das Finalidades e Competências
 
-**Art. 99** - A Casa Militar do Governador é órgão diretamente subordina- de ao Chefe do Executivo, com a finalidade de zelar pela segurança pessoal de Governador e dos palácios e assistí-lo pessoalmente em assuntos relacio- nados com as atividades militares, competindo-lhe:
+**Art. 99** - A Casa Militar do Governador é órgão diretamente subordina- de ao Chefe do Executivo, com a finalidade de zelar pela segurança pessoal de Governador e dos palácios e assistí-lo pessoalmente em assuntos relacionados com as atividades militares, competindo-lhe:
 
 I - assistir direta e imediatamente ao Governador, no desempenho de suas atividades, particularmente na área militar;
 
@@ -545,7 +545,7 @@ III - efetuar contatos de natureza militar;
 
 IV - zelar pela segurança pessoal do Governador, de seus familiares e, quando em visita ou missao especial, dos Chefes de Estado e outras autorida des convidadas pelo Governador;
 
-V - manter a segurança dos palácios e de outros locais em que se en- contre o Governador.
+V - manter a segurança dos palácios e de outros locais em que se encontre o Governador.
 
 **Parágrafo único** - A Casa Militar exercerá suas atividades em coordena ção com a Secretaria de Govêrno naquilo em que as competências forem afins.
 
@@ -559,7 +559,7 @@ II - Serviço de Segurança. Seçao III
 
 I - exercer as atividades de representação social e política do Gover nador em cerimônias especiais;
 
-II - promover pesquisas de opinião na área militar e nela obter infor- mes de interêsse do Governo;
+II - promover pesquisas de opinião na área militar e nela obter informes de interêsse do Governo;
 
 III - estudar problemas e papéis relacionados com interêsses militares ou de segurança pública, oferecendo sugestões;
 
@@ -571,17 +571,17 @@ IV - assistir pessoal e diretamente o Governador em suas decisões, quan do em j
 
 I - organizar a segurança pessoal do Governador, de seus familiares e dos visitantes oficiais;
 
-II - organizar a segurança dos palácios e dos locais onde esteja o Go- vernador ;
+II - organizar a segurança dos palácios e dos locais onde esteja o Governador ;
 
 -Ц-
 
-**Parágrafo único** - O mordono contará com o pessoal necessário ao aten- dimente das competências que lhe foram atribuídas, o qual se vinculará, ad- ministrativamente, ao órgão de administração geral da Secretaria.
+**Parágrafo único** - O mordono contará com o pessoal necessário ao aten- dimente das competências que lhe foram atribuídas, o qual se vinculará, administrativamente, ao órgão de administração geral da Secretaria.
 
 #### CAPÍTULO IV CASA MILITAR
 
 ##### Seção I Das Finalidades e Competências
 
-**Art. 99** - A Casa Militar do Governador é orgão diretamente subordina- do ao Chefe do Executivo, com a finalidade de zelar pela segurança pessoal de Governador e dos palácios e assistí-lo pessoalmente em assuntos relacio- nados com as atividades militares, competindo-lhe:
+**Art. 99** - A Casa Militar do Governador é orgão diretamente subordinado ao Chefe do Executivo, com a finalidade de zelar pela segurança pessoal de Governador e dos palácios e assistí-lo pessoalmente em assuntos relacionados com as atividades militares, competindo-lhe:
 
 I - assistir direta e imediatamente ao Governador, no desempenho de suas atividades, particularmente na área militar;
 
@@ -591,7 +591,7 @@ III - efetuar contatos de natureza militar;
 
 IV - zelar pela segurança pessoal do Governador, de seus familiares e, quando em visita ou missão especial, dos Chefes de Estado e outras autorida des convidadas pelo Governador;
 
-V - manter a segurança dos palácios e de outros locais em que se en- contre o Governador.
+V - manter a segurança dos palácios e de outros locais em que se encontre o Governador.
 
 **Parágrafo único** - A Casa Militar exercerá suas atividades em coordena ção com a Secretaria de Govêrno naquilo em que as competências forem afins.
 
@@ -609,7 +609,7 @@ II - Serviço de Segurança.
 
 I - exercer as atividades de representação social e política do Gover nador em cerimônias especiais;
 
-II - promover pesquisas de opinião na área militar e nela obter infor- mes de interêsse do Govêrno;
+II - promover pesquisas de opinião na área militar e nela obter informes de interêsse do Govêrno;
 
 III - estudar problemas e papéis relacionados com interêsses militares ou de segurança pública, oferecendo sugestões;
 
@@ -621,7 +621,7 @@ IV - assistir pessoal e diretamente o Governador em suas decisões, qua do em j�
 
 I - organizar a segurança pessoal do Governador, de seus familiares e dos visitantes oficiais;
 
-II - organizar a segurança dos palácios e dos locais onde esteja o Go- vernador;
+II - organizar a segurança dos palácios e dos locais onde esteja o Governador;
 
 -5-
 
@@ -635,7 +635,7 @@ Seção V Das Direções e Chefias Att. 13 - A Casa Militar e os órgãos integr
 
 **Art. 14** - Ao Secretário Particular do Governador, compete atender a sua correspondência pessoal e desincumbir-se de tarefas especiais que por éle lhe sejam atribuídas.
 
-**Art. 15** - A implantação da nova estrutura ocorrerá gradativamente, só ' se considerando implantados os novos órgãos quando publicado o respectivo Re- gimento e nos têrmos nêle dispostos.
+**Art. 15** - A implantação da nova estrutura ocorrerá gradativamente, só ' se considerando implantados os novos órgãos quando publicado o respectivo Regimento e nos têrmos nêle dispostos.
 
 **Art. 16** - Ficam criados os cargos em comissão constantes do Anexo à pre sente Lei, com os valôres e símbolos nêle especificados.
 
@@ -643,31 +643,9 @@ Seção V Das Direções e Chefias Att. 13 - A Casa Militar e os órgãos integr
 
 **Art. 18** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria do Govêrno.
 
-**Art. 19** - Fica mantida a Unidade Orçamentária "Secretaria do Govêrno" e criada a unidade orçamentária "Casa Militar", integrantes do Sistena Orçamen- tário do Estado, para as quais serão redistribuídas por Decreto do Poder Exe- cutivo as dotações e créditos orçamentarios atribuídos no Orçamento do Estado para 1969 à antiga Secretaria do Govérno.
+**Art. 19** - Fica mantida a Unidade Orçamentária "Secretaria do Govêrno" e criada a unidade orçamentária "Casa Militar", integrantes do Sistena Orçamentário do Estado, para as quais serão redistribuídas por Decreto do Poder Executivo as dotações e créditos orçamentarios atribuídos no Orçamento do Estado para 1969 à antiga Secretaria do Govérno.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, re- vogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 02 de Janeiro de - 1969. Guid 65 hti Rich Peume Sea sendo pilmiros de co Carden kapantein Selada, numerada, sancionada e promulgada a presente Lei, na Secreta - ria de Estado do Govêrno, aos d'o 1 s diasdo mês de janeiro do ano de mil no- vecentos e sessenta e nove. urino Nunes Filho Secretario de Estado do Governo Sea
-
-III - operar e manter os serviços de rádio-comunicação dos palácios;
-
-IV - coordenar o sistema de transportes da Chefia do Executivo.
-
-Seção V Das Direções e Chefias Att. 13 - A Casa Militar e os órgãos integrantes de sua estrutura serão chefiados por oficiais superiores do Quadro de Armas da Polícia Militar do Es cado, competindo-lhe a supervisao, coordenaçao e orientaçao das atividades ne cessarias ao exercicio das competencias mencionadas nos artigos anteriores.
-
-#### CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS
-
-**Art. 14** - Ao Secretário Particular do Governador, compete atender a sua correspondência pessoal e desincumbir-se de tarefas especiais que por êle lhe sejam atribuídas.
-
-**Art. 15** - A implantação da nova estrutura ocorrerá gradativamente, só ' se considerando implantados os novos órgãos quando publicado o respectivo Re- gimento e nos têrmos nêle dispostos.
-
-**Art. 16** - Ficam criados os cargos em comissão constantes do Anexo à pre sente Lei, com os valôres e símbolos nêle especificados.
-
-**Art. 17** - Ficam extintos os cargos em comissão da Secretaria do vovêrno não constantes do Anexo referido no artigo anterior.
-
-**Art. 18** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria do Govêrno.
-
-**Art. 19** - Fica mantida a Unidade Orçamentária "Secretaria do Govêrno" e criada a unidade orçamentária "Casa Militar"', integrantes do Sistema Orçamen- tário do Estado, para as quais serão redistribuídas por Decreto do Poder Exe- cutivo as dotações e créditos orçamentários atribuídos no Orçamento do Estado para 1969 à antiga Secretaria do Govêrno.
-
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, re- vogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 02 de Janeiro de - 1969. Alidin 63 0 Нарід ніши вни вка tarsino de delo Chai esto filmiro de chad presente Lei, na Secreta - Selada, numerada, sancionada e promulgada a ria de Estado do Govêrno, aos d'o i s diasdo mês de janeiro do ano de mil no- vecentos e sessenta e nove. no Nunes Filh Secretário de Estado do Govêrno tea you
+**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 02 de Janeiro de - 1969. Guid 65 hti Rich Peume Sea sendo pilmiros de co Carden kapantein Selada, numerada, sancionada e promulgada a presente Lei, na Secreta - ria de Estado do Govêrno, aos d'o 1 s diasdo mês de janeiro do ano de mil novecentos e sessenta e nove. urino Nunes Filho Secretario de Estado do Governo Sea
 
 III - operar e manter os serviços de rádio-comunicação dos palácios;
 
@@ -679,7 +657,7 @@ Seção V Das Direções e Chefias Att. 13 - A Casa Militar e os órgãos integr
 
 **Art. 14** - Ao Secretário Particular do Governador, compete atender a sua correspondência pessoal e desincumbir-se de tarefas especiais que por êle lhe sejam atribuídas.
 
-**Art. 15** - A implantação da nova estrutura ocorrerá gradativamente, só ' se considerando implantados os novos órgãos quando publicado o respectivo Re- gimento e nos têrmos nêle dispostos.
+**Art. 15** - A implantação da nova estrutura ocorrerá gradativamente, só ' se considerando implantados os novos órgãos quando publicado o respectivo Regimento e nos têrmos nêle dispostos.
 
 **Art. 16** - Ficam criados os cargos em comissão constantes do Anexo à pre sente Lei, com os valôres e símbolos nêle especificados.
 
@@ -687,9 +665,31 @@ Seção V Das Direções e Chefias Att. 13 - A Casa Militar e os órgãos integr
 
 **Art. 18** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria do Govêrno.
 
-**Art. 19** - Fica mantida a Unidade Orçamentária "Secretaria do Govêrno" e criada a unidade orçamentária "Casa Militar"', integrantes do Sistema Orçamen- tário do Estado, para as quais serão redistribuídas por Decreto do Poder Exe- cutivo as dotações e créditos orçamentários atribuídos no Orçamento do Estado para 1969 à antiga Secretaria do Govêrno.
+**Art. 19** - Fica mantida a Unidade Orçamentária "Secretaria do Govêrno" e criada a unidade orçamentária "Casa Militar"', integrantes do Sistema Orçamentário do Estado, para as quais serão redistribuídas por Decreto do Poder Executivo as dotações e créditos orçamentários atribuídos no Orçamento do Estado para 1969 à antiga Secretaria do Govêrno.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, re- vogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 02 de Janeiro de - 1969. Alidin 63 0 Нарід ніши вни вка tarsino de delo Chai esto filmiro de chad presente Lei, na Secreta - Selada, numerada, sancionada e promulgada a ria de Estado do Govêrno, aos d'o i s diasdo mês de janeiro do ano de mil no- vecentos e sessenta e nove. no Nunes Filh Secretário de Estado do Govêrno tea you
+**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 02 de Janeiro de - 1969. Alidin 63 0 Нарід ніши вни вка tarsino de delo Chai esto filmiro de chad presente Lei, na Secreta - Selada, numerada, sancionada e promulgada a ria de Estado do Govêrno, aos d'o i s diasdo mês de janeiro do ano de mil novecentos e sessenta e nove. no Nunes Filh Secretário de Estado do Govêrno tea you
+
+III - operar e manter os serviços de rádio-comunicação dos palácios;
+
+IV - coordenar o sistema de transportes da Chefia do Executivo.
+
+Seção V Das Direções e Chefias Att. 13 - A Casa Militar e os órgãos integrantes de sua estrutura serão chefiados por oficiais superiores do Quadro de Armas da Polícia Militar do Es cado, competindo-lhe a supervisao, coordenaçao e orientaçao das atividades ne cessarias ao exercicio das competencias mencionadas nos artigos anteriores.
+
+#### CAPÍTULO V DISPOSIÇÕES FINAIS E TRANSITÓRIAS
+
+**Art. 14** - Ao Secretário Particular do Governador, compete atender a sua correspondência pessoal e desincumbir-se de tarefas especiais que por êle lhe sejam atribuídas.
+
+**Art. 15** - A implantação da nova estrutura ocorrerá gradativamente, só ' se considerando implantados os novos órgãos quando publicado o respectivo Regimento e nos têrmos nêle dispostos.
+
+**Art. 16** - Ficam criados os cargos em comissão constantes do Anexo à pre sente Lei, com os valôres e símbolos nêle especificados.
+
+**Art. 17** - Ficam extintos os cargos em comissão da Secretaria do vovêrno não constantes do Anexo referido no artigo anterior.
+
+**Art. 18** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria do Govêrno.
+
+**Art. 19** - Fica mantida a Unidade Orçamentária "Secretaria do Govêrno" e criada a unidade orçamentária "Casa Militar"', integrantes do Sistema Orçamentário do Estado, para as quais serão redistribuídas por Decreto do Poder Executivo as dotações e créditos orçamentários atribuídos no Orçamento do Estado para 1969 à antiga Secretaria do Govêrno.
+
+**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 02 de Janeiro de - 1969. Alidin 63 0 Нарід ніши вни вка tarsino de delo Chai esto filmiro de chad presente Lei, na Secreta - Selada, numerada, sancionada e promulgada a ria de Estado do Govêrno, aos d'o i s diasdo mês de janeiro do ano de mil novecentos e sessenta e nove. no Nunes Filh Secretário de Estado do Govêrno tea you
 
 o2 de janeiro de 19 69
 
@@ -727,7 +727,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ \*XXXXXXXXXXXXXXXXX No uso de suas atribuiçõe
 
 Art. 1l - A Secretaria da Agricultura tem por finalidade participar da for nulação e executar a política agrária, e de abastecimento do Estado, competindo- 1he :
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -735,9 +735,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -755,9 +755,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I FINALIDADE E COMPETENCIA
 
-**Art. 12** - A Secretaria da Agricultura tem por finalidade participar da for mulação e executar a política agrária, e de abastecimento do Estado, competindo- lhe:
+**Art. 12** - A Secretaria da Agricultura tem por finalidade participar da for mulação e executar a política agrária, e de abastecimento do Estado, competindo-lhe:
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -765,9 +765,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 

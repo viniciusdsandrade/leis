@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica concedido o título de Cidadão Paraibano ao industrial LADISLAU PAULO BRETT, pelos relevantes serviços prestados ao Estado na área econômica.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes - soa, 21 de novembro de 1985; 979 da proclamação da República WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça Pedro Adelson Guedes dos Santos Secretário das Finanças Francisco de Assis Benevides Gadelha Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretário da Segurança Pública
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes - soa, 21 de novembro de 1985; 979 da proclamação da República WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça Pedro Adelson Guedes dos Santos Secretário das Finanças Francisco de Assis Benevides Gadelha Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretário da Segurança Pública
 
 › D, OFICIAL / 1985
 

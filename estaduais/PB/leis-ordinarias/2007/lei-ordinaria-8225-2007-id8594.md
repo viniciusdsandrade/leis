@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.225, de 24 de maio de 2007
 
-, para os devidos ftns, Lp... 0 iJS-~2.­ LEj foi publicada no DOE, nesta Data .bt.fl I D fi Lfltx;Jf~ ~ ::: · t d Atos e - :·erência Executiva de Reg1s ro e ~ Pf1istacão da Casa Civil do Governador ESTADO DA PARAÍBA -
+, para os devidos ftns, Lp... 0 iJS-~2.- LEj foi publicada no DOE, nesta Data .bt.fl I D fi Lfltx;Jf~ ~ ::: · t d Atos e - :·erência Executiva de Reg1s ro e ~ Pf1istacão da Casa Civil do Governador ESTADO DA PARAÍBA -
 
 LEI N° 8.225 ,DE 24 DE MAIO DE 2007
 

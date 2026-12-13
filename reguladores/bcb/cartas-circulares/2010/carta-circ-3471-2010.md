@@ -66,7 +66,7 @@ b) sejam responsáveis por conglomerados financeiros ou consolidados econômico-
 
 c) sejam responsáveis por conglomerados financeiros ou consolidados econômico-financeiros integrados por quaisquer das seguintes instituições: sociedade corretora de câmbio, sociedade corretora de títulos e valores mobiliários e sociedade distribuidora de títulos e valores mobiliários e que apresentem, de forma consolidada, ativo total igual ou superior a R$ 100.000.000,00 (cem milhões de reais);
 
-II - a partir da data-base de março de 2009 e até a data- base de dezembro de 2010, às instituições referidas no grupo 05 do Anexo 1 (Tabela de Grupos de Instituições para Remessa de Documentos ao Banco Central do Brasil) da Circular nº 3.402, de 2008; e
+II - a partir da data-base de março de 2009 e até a data-base de dezembro de 2010, às instituições referidas no grupo 05 do Anexo 1 (Tabela de Grupos de Instituições para Remessa de Documentos ao Banco Central do Brasil) da Circular nº 3.402, de 2008; e
 
 III - a partir da data-base de janeiro de 2011, às cooperativas de crédito que efetuarem o cálculo do PRE na forma do estabelecido no artigo 2º da Resolução 3.490, de 29 de agosto de 2007.
 

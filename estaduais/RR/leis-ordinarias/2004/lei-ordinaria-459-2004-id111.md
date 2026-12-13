@@ -331,7 +331,7 @@ Palácio Senador Hélio Campos - Praça do Centro Cívico . Centro - Boa Vista -
 
 **Art. 24.** São vedados quaisquer procedimentos que viabilizem a execução de despesas pelos ordenadores destas, sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-§ Io A contabilidade registrará os atos e fatos relativos à gestão orçamentário- financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+§ Io A contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 **§ 2°** E vedada a realização de atos de gestão orçamentária, financeira e patrimonial no âmbito dos sistemas de orçamento, programação financeira e contabilidade, após o último dia útil do exercício, exceto para fins de apuração do resultado, os quais deverão ocorrer até o trigésimo dia de seu encerramento.
 

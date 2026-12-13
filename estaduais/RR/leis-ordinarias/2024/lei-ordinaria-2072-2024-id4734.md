@@ -29,7 +29,7 @@ $l' A proibição de que trata o caput se aplica a recintos fechados e ambientes
 
 $2' Não se encontraminseridos na proibição prevista no caput, os fogos de artifício ou artefatos pirotécnicos que produzem e:feitos visuais sem estampido, e similares que acarretam barulho de baixa intensidade.
 
-$3' Os documentos autorízadores;de eventos festivos públicos ou privados, expedidos pela Polícia Civil ou outros órgãos oficiais, deverão fa:aermenção expressa a proibiçãodo comércio,transpo-rte, manuseioe uso de fogos de artifício ou de qualqueroutro artefato pirotécnico que produza ruído de alta intensidade.
+$3' Os documentos autorízadores;de eventos festivos públicos ou privados, expedidos pela Polícia Civil ou outros órgãos oficiais, deverão fa:aermenção expressa a proibiçãodo comércio,transporte, manuseioe uso de fogos de artifício ou de qualqueroutro artefato pirotécnico que produza ruído de alta intensidade.
 
 Art. 2' Fica permitido o armazenamento, o transporte e a comercialização de fogos de a:rtifício de estampido e de outros artefatos pirotécnícos que produzam estampidos, desde que se destinem à exportação para outros países.
 

@@ -21,7 +21,7 @@ LEI N. 2051 Cria o cargo de Ascis tente de Administraçao e dá ou = tras provid
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Ficam criados, nas Secretarias das Fi- nanças e da Agricultura, Indústria e Comércio, e com lotação fixada nos respectivos Serviços Centrais de Administração, dois cargos isolados, de provimento efetivo, de Assistente de Admi - nistração, padrão "Q".
+**Art. 1º** - Ficam criados, nas Secretarias das Finanças e da Agricultura, Indústria e Comércio, e com lotação fixada nos respectivos Serviços Centrais de Administração, dois cargos isolados, de provimento efetivo, de Assistente de Admi - nistração, padrão "Q".
 
 **Art. 2º** - Para ocorrer às despesas desta Lei, no corrente exercício, fica o Poder Executivo autorizado a abrir o crédito especial de ($120.000,00 (cento e vinte mil cruzeiros).
 

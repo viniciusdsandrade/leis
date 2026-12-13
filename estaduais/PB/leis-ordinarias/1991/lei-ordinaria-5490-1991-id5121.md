@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 490 , de 31 de outubro de 19 91
 
-Reconhece de Utilidade Pública o Cen- tro Assistencial e Comunitário de Bo- queirão-PB., e dá outras providên- cias.
+Reconhece de Utilidade Pública o Centro Assistencial e Comunitário de Boqueirão-PB., e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecido de Utilidade Pública o Cen- tro Assistencial e Comunitário de Boqueirão, situado a Rua José Cor- deiro dos Santos, s/n na cidade de Boqueirão - PB.
+Art. lQ - Fica reconhecido de Utilidade Pública o Centro Assistencial e Comunitário de Boqueirão, situado a Rua José Cordeiro dos Santos, s/n na cidade de Boqueirão - PB.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, de de 1991; 103Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de de 1991; 103Q da Proclamação da República.
 
 ( 1,
 

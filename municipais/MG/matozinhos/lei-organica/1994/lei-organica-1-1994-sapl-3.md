@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.matozinhos.mg.leg.br/norma/3"
 fonte_texto: "https://sapl.matozinhos.mg.leg.br/media/sapl/public/normajuridica/1994/3/lei_organica_atual.pdf"
 sha256_fonte: "b88f829f62683a453f09744ba036adb9eca4a856879e7ca2a0fc81d38043dbfb"
-sha256_texto: "095423d3ad1849d0bd3d6f6f388e41bbb4cbbc62e21f51b4eed724d70476b336"
+sha256_texto: "0008d94a970217f922539bc80eea82de924d1604c6e7ec4e410ce6290a027312"
 baixado_em: "2026-10-15"
 ---
 
@@ -379,7 +379,7 @@ II – eleger a Mesa da Câmara, para mandato de dois anos, vedada a reconduçã
 
 **Art. 21** - Na mesma data e em seguida à reunião de que trata o artigo anterior, a Câmara realizará reunião solene, para os fins previstos no art. 14, § 2º, V, desta Lei Orgânica. (Redação dada pela Emenda de Revisão nº 1, de 31-10-2001).
 
-**Art. 22** – O Vereador que não tomar posse na reunião prevista no art. 20-A deverá fazê- lo dentro de 15 (quinze) dias, contados do início do funcionamento da Câmara, sob pena, salvo motivo justo aceito pela maioria absoluta dos membros da Casa, de perda do mandato.
+**Art. 22** – O Vereador que não tomar posse na reunião prevista no art. 20-A deverá fazê-lo dentro de 15 (quinze) dias, contados do início do funcionamento da Câmara, sob pena, salvo motivo justo aceito pela maioria absoluta dos membros da Casa, de perda do mandato.
 
 **Art. 23** – A eleição da Mesa dar-se-á com a presença de, no mínimo, a maioria absoluta dos Vereadores eleitos, prorrogando-se a reunião até a proclamação dos eleitos.
 
@@ -729,7 +729,7 @@ Lei Orgânica. (Redação dada pela Emenda de Revisão nº 1, de 31-10-2001).
 
 **§ 1º** - O suplente convocado deverá tomar posse no prazo de 15 (quinze) dias, contados da data da convocação, salvo justo motivo aceito pela Câmara, quando se prorrogará o prazo.
 
-**§ 2º** - Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular- se-á o quórum em função dos Vereadores remanescentes.
+**§ 2º** - Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-á o quórum em função dos Vereadores remanescentes.
 
 ##### Seção V DO PROCESSO LEGISLATIVO
 
@@ -913,7 +913,7 @@ IV – verificar a execução dos contratos.
 
 **Art. 61** – As contas do Município ficarão, durante sessenta dias, anualmente à
 
-disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar- lhes a legitimidade, nos termos da lei.
+disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
 
 #### CAPÍTULO II DO PODER EXECUTIVO
 
@@ -1053,7 +1053,7 @@ XXXIII – adotar providências para a conservação e salvaguarda do patrimôni
 
 XXXIV – publicar, até 30(trinta) dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária;
 
-XXXV – colocar as contas do Município, durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, que poderá questionar- lhes a legitimidade, nos termos da lei.
+XXXV – colocar as contas do Município, durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, que poderá questionar-lhes a legitimidade, nos termos da lei.
 
 XXXVI – fornecer certidões sobre qualquer assunto processado ou arquivado na Prefeitura, no prazo máximo de 15 (quinze) dias, sempre que requeridas para fins de direito ou de esclarecimento de situações, sob pena de responsabilidade;
 
@@ -1921,7 +1921,7 @@ XI – garantia e estímulo à organização autônoma dos alunos, no âmbito da
 
 **§ 3º** O não-oferecimento do ensino obrigatório pelo Município, ou sua oferta irregular, importa responsabilidade da autoridade competente.
 
-**§ 4º** - Compete ao Poder Público recensear os educandos no ensino fundamental, fazer- lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
+**§ 4º** - Compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 
 **§ 5º** - Compete, ainda, ao Poder Público, exigir a apresentação de comprovante de frequência à repartição pagadora para receber benefícios.
 

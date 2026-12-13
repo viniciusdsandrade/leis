@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.alpinopolis.mg.leg.br/norma/55"
 fonte_texto: "https://sapl.alpinopolis.mg.leg.br/media/sapl/public/normajuridica/2000/55/scan_20230320_172038972.pdf"
 sha256_fonte: "3882c989ff1a74b1182f263ad4615727b02f8d1cb01138c60700f005730cc36d"
-sha256_texto: "4d92d58d66c6f30cfe20e9bf6290103ee63f2be82189875e5085ad53ee54d651"
+sha256_texto: "adf3790f32511c22cc1bd81541f8c69bc039c8c146800ed122b4e17965219c3b"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ EMENDA À LEI ORGÂNICA N.º 021/2.000." "Dá nova redação ao § 1°, do art. 
 
 A Mesa da Câmara Municipal de Alpinópolis nos termos do inciso I, do art. 53 da Lei Orgânica do Município, promulga a seguinte emenda à LOM:
 
-**Art. 1°** - O § 1°, do art. 129 da Lei Orgânica do Municí- pio passa a vigorar com a seguinte redação: "O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa ou mediante procedi- mento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla de- fesa."
+**Art. 1°** - O § 1°, do art. 129 da Lei Orgânica do Município passa a vigorar com a seguinte redação: "O servidor público estável só perderá o cargo em virtude de sentença judicial transitada em julgado; mediante processo administrativo em que lhe seja assegurada ampla defesa ou mediante procedimento de avaliação periódica de desempenho, na forma de lei complementar, assegurada ampla defesa."
 
-**Art. 2°.** - Esta Emenda à Lei Orgânica do Município entrará em vigor na data de sua publicação, revogadas as disposi- ções em contrário. Sala das Sessões, em 17 de abril de 2.000. mito Cora Tanto Caio Seguenoso Viemo Randi N 10T
+**Art. 2°.** - Esta Emenda à Lei Orgânica do Município entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Sala das Sessões, em 17 de abril de 2.000. mito Cora Tanto Caio Seguenoso Viemo Randi N 10T
 

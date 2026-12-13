@@ -364,19 +364,19 @@ Through these and other means, the GOC therefore directs and controls virtually 
 
 96\. Ademais, a peticionária argumentou que empresas produtoras de ácido acrílico receberiam subsídios governamentais que reduziriam o custo e as despesas de produção do produto:
 
- Shandong Kaitai Petrochemical Co., Ltd.
+• Shandong Kaitai Petrochemical Co., Ltd.
 
 Constaria do Relatório Semestral de 2023 que a empresa teria recebido subsídios governamentais voltados para economia de energia; retenção, ampliação e treinamento de mão de obra; construção de infraestrutura; e compra de software (7.705.574,52 yuans).
 
- Shanghai Huayi Group Company
+• Shanghai Huayi Group Company
 
 A empresa se beneficiaria de diversos subsídios governamentais, conforme indicaria seu Relatório Anual de 2023, incluindo subsídios voltados para o desenvolvimento tecnológico e industrialização da empresa; desconto em terrenos; financiamentos especiais; descontos fiscais; compra de equipamentos; integração de sistemas de manufatura; entre outros. Em 2023, a empresa teria registrado o montante de 720.435.756,94 yuans (508.790.827,44 reais) a título de subsídios governamentais e 490.446.346,79 yuans (346.366.209,89 reais20) em passivos que envolveriam subsídios governamentais.
 
- Satellite Chemical Co.
+• Satellite Chemical Co.
 
 A empresa, que seria uma das maiores produtoras de ácido acrílico, haveria reportado o montante de 72.342.988,34 yuans (54.217.238,16 reais) recebidos em subsídios governamentais relacionados à receita e 25.337.604,76 yuans (18.989.192,78 reais22) relacionados a ativos, no ano de 2024.
 
- Shenyang Chemical Co.
+• Shenyang Chemical Co.
 
 De acordo com o Relatório da empresa, ela teria recebido o total de 17.864.031,92 yuans (12.616.052,85 reais) em subsídios governamentais em 2023.
 
@@ -388,21 +388,21 @@ Para fins de início, concluiu-se que a peticionária logrou êxito em demonstra
 
 99\. A peticionária ressaltou também a participação acionária do governo chinês nos produtores/exportadores chineses de ácido acrílico, tais como as empresas Shenyang Chemical Industry Co., Ltd. e Shanghai Huayi Acrylic Acid Co., Ltd., que possuiriam comitês dos PCC em suas próprias estruturas, conforme consta dos relatórios das referidas empresas:
 
- Shanghai Huayi Group Company (p. 10)
+• Shanghai Huayi Group Company (p. 10)
 
- Shenyang Chemical Co. (p. 16)
+• Shenyang Chemical Co. (p. 16)
 
 100\. A BASF indicou que a Comissão Europeia teria identificado que a influência do governo chinês também poderia ser verificada nas associações do setor de químicos, incluindo a China Petrochemical and Chemical Industry Federation ("CPCIF"), que "aceita a orientação profissional, supervisão e gestão pelas entidades responsáveis pelo registo e gestão, pelas entidades responsáveis pela construção do Partido, bem como pelos departamentos administrativos competentes responsáveis pela gestão da indústria", conforme constaria no artigo 3° de seu Contrato Social, e a China Chemical Enterprise Management Association ("CCEMA") que "estabelece uma organização do Partido Comunista da China, realiza atividades partidárias e fornece as condições necessárias para as atividades da organização partidária", conforme constaria no artigo 3 de seu Contrato Social.
 
 101\. Ainda, a BASF indicou os seguintes projetos industriais e iniciativas de inovação e restruturação industrial que estariam sendo concretizados pelo governo chinês para desenvolvimento do segmento de ácido acrílico, como sendo evidências da vinculação do setor produtivo do produto em questão às diretrizes e políticas estabelecidas pelos governos central e provinciais:
 
- Non-petroleum Route to Synthesize Acrylic Acid. Em 2022, foram iniciadas as operações na fábrica-piloto de produção de ácido acrílico à base de ácido acético formaldeído, criada pelo Instituto Southwest, que é controlado pela empresa estatal chinesa China National Chemical Corporation (Sinochem Holdings) e pela Celanese Corporation.
+• Non-petroleum Route to Synthesize Acrylic Acid. Em 2022, foram iniciadas as operações na fábrica-piloto de produção de ácido acrílico à base de ácido acético formaldeído, criada pelo Instituto Southwest, que é controlado pela empresa estatal chinesa China National Chemical Corporation (Sinochem Holdings) e pela Celanese Corporation.
 
- Shenghong Refining and Chemical Olefin Industry Chain Project: Em 2023, Shenghong Petrochemical Industry Group e o Distrito de Lianyungang Xuwei assinaram um contrato formalizando o Projeto da Cadeia Industrial de Olefinas Químicas e de Refinação de Shenghong, A área de planeamento do projeto é de cerca de 1033 um (aproximadamente 42 hectares), e incluirá uma fábrica de ácido acrílico e éster de 300.000 toneladas/ano. O investimento total do projeto reportado é de cerca de 67.7 bilhões de yuans.
+• Shenghong Refining and Chemical Olefin Industry Chain Project: Em 2023, Shenghong Petrochemical Industry Group e o Distrito de Lianyungang Xuwei assinaram um contrato formalizando o Projeto da Cadeia Industrial de Olefinas Químicas e de Refinação de Shenghong, A área de planeamento do projeto é de cerca de 1033 um (aproximadamente 42 hectares), e incluirá uma fábrica de ácido acrílico e éster de 300.000 toneladas/ano. O investimento total do projeto reportado é de cerca de 67.7 bilhões de yuans.
 
- Fujian Gulei Refining and Chemical Integration Project: Em 2024, foi iniciada a segunda fase do projeto de Integração química e de refinação de Fujian Gulei, que contou com um investimento total de 71.1 bilhões de yuan, aprovados pela Comissão Provincial de Desenvolvimento e Reforma de Fujian. Nessa fase do projeto, foi construída planta com capacidade de aproximadamente 160.000/190.000 toneladas/ano de ácido acrílico e éster.
+• Fujian Gulei Refining and Chemical Integration Project: Em 2024, foi iniciada a segunda fase do projeto de Integração química e de refinação de Fujian Gulei, que contou com um investimento total de 71.1 bilhões de yuan, aprovados pela Comissão Provincial de Desenvolvimento e Reforma de Fujian. Nessa fase do projeto, foi construída planta com capacidade de aproximadamente 160.000/190.000 toneladas/ano de ácido acrílico e éster.
 
- Maoming Acrylic Acid Industrial Park: Em 2024, foi iniciada a construção do Parque Industrial de Ácido Acrílico de Maoming. O projeto conta com um investimento total de 11.5 bilhões de yuan e estabelecerá uma nova cadeia industrial de "propano-ácido acrílico-resina superabsorvente". O Distrito de Maoming Binhai concluiu a aquisição de 630 mu de terra em 40 dias, atendendo à demanda inicial de terras, e concluiu todas as preliminares em apenas seis meses.
+• Maoming Acrylic Acid Industrial Park: Em 2024, foi iniciada a construção do Parque Industrial de Ácido Acrílico de Maoming. O projeto conta com um investimento total de 11.5 bilhões de yuan e estabelecerá uma nova cadeia industrial de "propano-ácido acrílico-resina superabsorvente". O Distrito de Maoming Binhai concluiu a aquisição de 630 mu de terra em 40 dias, atendendo à demanda inicial de terras, e concluiu todas as preliminares em apenas seis meses.
 
 4.1.1.3. Da análise do DECOM sobre o tratamento da China para apuração do valor normal na determinação do dumping para fins de início da investigação
 

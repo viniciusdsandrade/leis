@@ -687,7 +687,7 @@ V - dos restantes 75% (setenta e cinco por cento) das dotações relativas às a
 
 **Art. 44.** São vedados quaisquer procedimentos pelos ordenadores, de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário- financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo. ,
+**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo. ,
 
 **Art. 45.** Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que se refere o artigo 135, § 1º, da Constituição Estadual, será assegurado, à comissão responsável, o acesso irrestrito, para fins de consulta, ao SIAFEM.
 
@@ -899,15 +899,15 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1659, DE 8 DE AGOSTO DE 2006.
 
-Partes Vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Pro- jeto transformado na Lei n? 1659, de 8 de agosto de 2006, que "Dispõe sobre as diretrizes para a elabora- ção da lei orçamentária de 2007", nas partes referentes ao § 3° do art. 5°; inciso XXI, § 1° do art. 9°; § 2° do art. 15; § 4° do art. 28; §§ 1°, 2°, 3°, 4°, 5° e 6° e seus incisos, todos do art. 30; e art. 36:
+Partes Vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n? 1659, de 8 de agosto de 2006, que "Dispõe sobre as diretrizes para a elaboração da lei orçamentária de 2007", nas partes referentes ao § 3° do art. 5°; inciso XXI, § 1° do art. 9°; § 2° do art. 15; § 4° do art. 28; §§ 1°, 2°, 3°, 4°, 5° e 6° e seus incisos, todos do art. 30; e art. 36:
 
-A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Kaká Mendonça, 1° Vice Presiden- te no exercício da Presidência da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo as seguintes partes da Lei.
+A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Kaká Mendonça, 1° Vice Presidente no exercício da Presidência da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo as seguintes partes da Lei.
 
 "Art. 2° .
 
 ........................................................................................................................................................... \'
 
-**§ 3°.** A Reserva de Contingência, prevista no art. 23, será alo cada na unidade orçamentária "Recur- sos sob a Supervisão da SEPLAN" e identificada pelo dígito 8 (oito) no que se refere ao grupo de nature- za da despesa.
+**§ 3°.** A Reserva de Contingência, prevista no art. 23, será alo cada na unidade orçamentária "Recursos sob a Supervisão da SEPLAN" e identificada pelo dígito 8 (oito) no que se refere ao grupo de natureza da despesa.
 
 **Art. 90.** .
 
@@ -925,15 +925,15 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 **Art. 28** .
 
-**§ 4°.** Os déficits orçamentários dos Poderes Executivo, Legislativo e Judiciário, do Ministério Públi- co do Estado, do Tribunal de Contas e da Defensoria Pública, que venham ocorrer durante o exercício de 2007, serão suplementados com recursos da reserva de contingência e com os recursos previstos no § 1° do artigo 43 da Lei Federal 4.320, de 1964.
+**§ 4°.** Os déficits orçamentários dos Poderes Executivo, Legislativo e Judiciário, do Ministério Público do Estado, do Tribunal de Contas e da Defensoria Pública, que venham ocorrer durante o exercício de 2007, serão suplementados com recursos da reserva de contingência e com os recursos previstos no § 1° do artigo 43 da Lei Federal 4.320, de 1964.
 
 **Art. 30** . \'
 
-**§ 1°.** Para o atendimento de despesas com emendas parlamentares ao projeto de lei orçamentária, a- presentadas na forma dos §§ 2° e 3° do artigo 166 da Constituição Federal, o Poder Executivo disponibili- zará, dentro do Programa de Ações de Desenvolvimento Regional da unidade Recursos sob a Supervisão da SEPLAN, no grupo de despesa 44.50.41.00, o montante de R$ 48.000.000,00 (quarenta e oito milhões de reais).
+**§ 1°.** Para o atendimento de despesas com emendas parlamentares ao projeto de lei orçamentária, apresentadas na forma dos §§ 2° e 3° do artigo 166 da Constituição Federal, o Poder Executivo disponibilizará, dentro do Programa de Ações de Desenvolvimento Regional da unidade Recursos sob a Supervisão da SEPLAN, no grupo de despesa 44.50.41.00, o montante de R$ 48.000.000,00 (quarenta e oito milhões de reais).
 
-**§ 2°.** Nos termos do caput do artigo 136-A da Constituição Estadual, para o exercício de 2007, se- rão de execução obrigatória as emendas individuais de cada Deputado, até o valor de R$ 1.000.000,00 (um milhão de reais), como também o valor total de R$ 24.000.000,00 (vinte e quatro milhões de reais) em emendas de bancada ou bloco parlamentar.
+**§ 2°.** Nos termos do caput do artigo 136-A da Constituição Estadual, para o exercício de 2007, serão de execução obrigatória as emendas individuais de cada Deputado, até o valor de R$ 1.000.000,00 (um milhão de reais), como também o valor total de R$ 24.000.000,00 (vinte e quatro milhões de reais) em emendas de bancada ou bloco parlamentar.
 
-**§ 3°.** Os recursos destinados a subsidiar as atividades de assistência técnica e extensão rural no exer- cício de 2007 terão um acréscimo percentual de, no mínimo, 10% (dez por cento) em relação à dotação inicial do exercício de 2006.
+**§ 3°.** Os recursos destinados a subsidiar as atividades de assistência técnica e extensão rural no exercício de 2007 terão um acréscimo percentual de, no mínimo, 10% (dez por cento) em relação à dotação inicial do exercício de 2006.
 
 **§ 4°.** O orçamento de que trata o caput ainda conterá recursos suficientes para:
 
@@ -955,15 +955,15 @@ III - a implantação de Pelotões de Proteção Escolar da PM em todas as escol
 
 IV - instituição e implantação do Plano Diretor de Rodovias Estaduais;
 
-v - instituição de programas específicos para atendimento de jovens e adolescentes nas áreas de e- ducação, cultura, lazer, saúde e trabalho.
+v - instituição de programas específicos para atendimento de jovens e adolescentes nas áreas de educação, cultura, lazer, saúde e trabalho.
 
 **§ 5°.** Dos recursos orçamentários da Secretaria de Estado da Educação:
 
-I - 8% (oito por cento), no mínimo, serão destinados para construção, reforma e ampliação de uni- dades escolares; \
+I - 8% (oito por cento), no mínimo, serão destinados para construção, reforma e ampliação de unidades escolares; \
 
 II - 3% (três por cento), no mínimo, serão utilizados para implantação de laboratórios de informática e outros;
 
-Ill - será destinado o que for necessário para a implantação e manutenção de cursos preparatórios pré-vestibulares no último ano do ensino médio, em pelo menos 10% (dez por cento) das unidades escola- res;
+Ill - será destinado o que for necessário para a implantação e manutenção de cursos preparatórios pré-vestibulares no último ano do ensino médio, em pelo menos 10% (dez por cento) das unidades escolares;
 
 IV - será destinada dotação específica para a implantação ~ manutenção do ensino médio na zona rural. ,
 
@@ -971,17 +971,17 @@ IV - será destinada dotação específica para a implantação ~ manutenção d
 
 I - 0,5% (meio por cento), no mínimo, serão aplicados em construção de casas populares destinada exclusivamente para a população de baixa renda;
 
-11- 0,5% (meio por cento), no mínimo, serão aplicados em programas de apoio à inclusão e promo- ção social, excluídas as despesas com pessoal e encargos sociais;
+11- 0,5% (meio por cento), no mínimo, serão aplicados em programas de apoio à inclusão e promoção social, excluídas as despesas com pessoal e encargos sociais;
 
 fi - 0,5% (meio por cento), no mínimo, da dotação da SEAPES serão aplicados em programas de recuperação de pastagens.
 
-**Art. 36.** As despesas com pessoal ativo dos Poderes Legislativo, Executivo e Judiciário, do Ministé- rio Público do Estado e do Tribunal de Contas, no exercício financeiro de 2007, observarão os limítes es- tabelecidos na Lei Complementar Federal n" 101, de 2000, não excedendo o percentual de 60% (sessenta por cento) da Receita Corrente Liquida, ficando preservado os limites e dotações consi~os Poderes
+**Art. 36.** As despesas com pessoal ativo dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público do Estado e do Tribunal de Contas, no exercício financeiro de 2007, observarão os limítes estabelecidos na Lei Complementar Federal n" 101, de 2000, não excedendo o percentual de 60% (sessenta por cento) da Receita Corrente Liquida, ficando preservado os limites e dotações consi~os Poderes
 
 ~
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATlVA
 
-e órgãos constantes na redação original do projeto de lei orçamentária anual, nas suplementações e rema- nejamentos amparados por lei estadual."
+e órgãos constantes na redação original do projeto de lei orçamentária anual, nas suplementações e remanejamentos amparados por lei estadual."
 
 ASSEMBLÉIA LEGISLATIVA, 31 de outubro d~
 

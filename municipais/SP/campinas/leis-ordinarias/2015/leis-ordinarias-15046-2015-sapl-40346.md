@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/40346"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40346/40346_texto_integral.pdf"
 sha256_fonte: "cd0f0b2b27194d89b482681fecae5f726629b70d0f75fdf567f7cd7c2dba37cd"
-sha256_texto: "aab0cd6c67c09f395abd3172f9fc57a2230a4b4a48a7b1f687ce0dab6fd6082a"
+sha256_texto: "924821614601dc79b0972637cae49d4284ed7824f1112097d84c5932c500274d"
 baixado_em: "2026-10-21"
 ---
 
@@ -93,7 +93,7 @@ XIV - regulação do clima: manejo e preservação dos ecossistemas naturais, qu
 
 XV - gases de efeito estufa - GEE: constituintes gasosos da atmosfera, naturais ou resultantes de processos antrópicos, capazes de absorver e reemitir a radiação solar infravermelha, especialmente o vapor d’água, o dióxido de carbono, o metano e o óxido nitroso, além do hexafluoreto de enxofre, dos hidrofluorcarbonos e dos perfluorcarbonos;
 
-XVI - emissões: liberação de substâncias gasosas na atmosfera, considerando- se uma área específica e um período determinado.
+XVI - emissões: liberação de substâncias gasosas na atmosfera, considerando-se uma área específica e um período determinado.
 
 **Parágrafo único.** - São adotadas, para fins desta Lei e de seu decreto regulamentador, as definições estabelecidas pela Convenção-Quadro das Nações Unidas sobre Mudança do Clima (Painel Intergovernamental de Mudanças Climáticas - IPCC), pela Convenção de Biodiversidade (Plataforma Intergovernamental Científico-Política sobre Biodiversidade e Serviços Ambientais - IPBES), no texto e nas deliberações no âmbito da Convenção das Nações Unidas de Combate à Desertificação e da Convenção Relativa às Zonas Úmidas de Importância Internacional (Convenção de Ramsar), bem como as definições previstas na Lei Federal nº 12.187, de 29 de dezembro de 2009, que dispõe sobre a Política Nacional de Mudanças do Clima, e na Lei Estadual nº 13.798, de 9 de novembro de 2009, que dispõe sobre a Política Estadual de Mudanças do Clima, além de outras normas nacionais e internacionais que regulam o tema.
 
@@ -235,7 +235,7 @@ VII - os representantes, titulares e suplentes indicados conforme dispõe o arti
 
 **§ 2º** - Os requisitos gerais de elegibilidade do presente Título não excluem as obrigações legais vinculadas à propriedade.
 
-#### CAPÍTULO II - DO ENQUADRAMENTO AMBIENTAL DA ÁREA SUBME- TIDA AO PSA
+#### CAPÍTULO II - DO ENQUADRAMENTO AMBIENTAL DA ÁREA SUBMETIDA AO PSA
 
 **Art. 15.** - O enquadramento ambiental da área se dará por meio de apresentação de projeto no momento do cadastro.
 

@@ -376,7 +376,7 @@ Frasco ou material para coleta, armazenamento ou transporte de amostras biológi
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearBand Radial Artery Band
+ClearBand™ Radial Artery Band
 
 25351.094274/2026-40 /
 

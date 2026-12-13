@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/27643"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27643/27643_texto_integral.pdf"
 sha256_fonte: "7a367b446f7a85c82df090244811930b5bb62b380db558dff9c112a285039fff"
-sha256_texto: "0e7b7be87f739e4b3d67643527707cb6a6df2f50527c2c1d0cb2e7fb0f75f428"
+sha256_texto: "9a9726509664a1c7016d8911ba16c7181f282d03e92c259a695d91c3dbdda2c7"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Ficam estabelecidas diretrizes, denominadas de Programa Mãe Canguru, a serem observadas pelos hospitais e maternidades pertencentes à rede municipal de saúde de Campinas no atendimento ao recém-nascido pré-termo e/ou de baixo peso.
 
-**Art. 2º** - Para os fins no disposto na presente Lei, define-se o método Mãe Canguru como um tipo de assistência neonatal que implica em contato pele precoce, entre os pais e o recém- nascido pré-termo e/ou de baixo peso, de forma crescente e pelo tempo que ambos entenderem ser prazeroso e suficiente, permitindo dessa forma uma participação maior dos pais no cuidado ao seu recém-nascido.
+**Art. 2º** - Para os fins no disposto na presente Lei, define-se o método Mãe Canguru como um tipo de assistência neonatal que implica em contato pele precoce, entre os pais e o recém-nascido pré-termo e/ou de baixo peso, de forma crescente e pelo tempo que ambos entenderem ser prazeroso e suficiente, permitindo dessa forma uma participação maior dos pais no cuidado ao seu recém-nascido.
 
 **Parágrafo único** - A posição canguru consiste em manter o recém-nascido pré-termo e/ou de baixo peso, apenas de fralda, toucas e meias, em decúbito prono, na posição vertical contra o peito do adulto.
 

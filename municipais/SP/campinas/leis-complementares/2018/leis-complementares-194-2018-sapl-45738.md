@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/45738"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45738/45738_texto_integral.pdf"
 sha256_fonte: "2c135ced8f3d261470fb5bec69a4691130245fbe3448c5f2bd1d73842038874f"
-sha256_texto: "5dec0cbe64986014cb8e801ab994ac849403060d39ef444420aa0f4d447271a5"
+sha256_texto: "eedf426039863697881e74fbb269f2a52840521bf5ad5ab69d985e44a4de1fbf"
 baixado_em: "2026-10-21"
 ---
 
@@ -95,11 +95,11 @@ b) de um nível no emprego, por uma única vez, por ter concluído curso de ensi
 
 c) de dois níveis no emprego, por uma única vez, por ter concluído curso de graduação, desde que tal curso seja superior à escolaridade exigida para o emprego que o empregado ocupa;
 
-d) de três níveis no emprego, por uma única vez, por ter concluído curso de pós- graduação, em nível de especialização, correlato com o emprego do empregado;
+d) de três níveis no emprego, por uma única vez, por ter concluído curso de pós-graduação, em nível de especialização, correlato com o emprego do empregado;
 
-e) de quatro níveis no emprego, por uma única vez, por ter concluído curso de pós- graduação, em nível de mestrado, correlato com o emprego do empregado;
+e) de quatro níveis no emprego, por uma única vez, por ter concluído curso de pós-graduação, em nível de mestrado, correlato com o emprego do empregado;
 
-f) de cinco níveis no emprego, por uma única vez, por ter concluído curso de pós- graduação, em nível de doutorado, correlato com o emprego do empregado.
+f) de cinco níveis no emprego, por uma única vez, por ter concluído curso de pós-graduação, em nível de doutorado, correlato com o emprego do empregado.
 
 4.5 Para fazer a análise da correlação da titulação obtida com o emprego ocupado pelo empregado, quando for o caso, o Diretor Administrativo e Financeiro nomeará uma comissão de três empregados da Agência Reguladora PCJ, que terá um prazo máximo de 10 (dez) dias para emitir um parecer.
 

@@ -116,7 +116,7 @@ Dispositivo de Revascularização Solitaire X
 
 BIOSYS LTDA / 02.220.795/0001-79
 
-ichroma IGRA-TB Tube
+ichroma™ IGRA-TB Tube
 
 25351.367127/2024-32 / 10350840470
 
@@ -182,7 +182,7 @@ Sistemas Cirúrgicos Volk
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 LUBRIMAX GEL
 

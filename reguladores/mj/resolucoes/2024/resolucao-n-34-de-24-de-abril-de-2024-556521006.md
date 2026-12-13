@@ -275,7 +275,7 @@ CAPITULO IX
 
 DAS DISPOSIÇÕES GERAIS
 
-**Art. 21.** A suspensão do ingresso de representantes religiosos por decisão da administração penitenciária deverá ser comunicada com antecedência de 24 horas e só pode ocorrer por motivo justificado, devendo em qualquer caso ser fundamentada e registrada por escrito, dando- se ciência aos interessados.
+**Art. 21.** A suspensão do ingresso de representantes religiosos por decisão da administração penitenciária deverá ser comunicada com antecedência de 24 horas e só pode ocorrer por motivo justificado, devendo em qualquer caso ser fundamentada e registrada por escrito, dando-se ciência aos interessados.
 
 Parágrafo Único. Da suspensão de ingresso caberá requerimento para revisão da decisão dirigido ao Secretário de Administração Prisional.
 

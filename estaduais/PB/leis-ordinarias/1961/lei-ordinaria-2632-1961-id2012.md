@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA LEl Nº2.632, de 20 de Dezembro de 19 61. Altera dispositivo da
 
-Lei n° 2.280, de 1º de dezem - bro de 1960. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+Lei n° 2.280, de 1º de dezem - bro de 1960. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - 0 Art. 2º da Lei nº 2.280, de 18 de Dezembro de 1960, passa a ter à seguinte redação: "Os despachos serão cobra d os conforme a TABELA abaixo es- pecificada: TABELA = C = Despacho Via Terrestre COMISSÃO Valor da Fatura até R$ 10.000,00 Cr.# 100,00
+**Art. 19** - 0 Art. 2º da Lei nº 2.280, de 18 de Dezembro de 1960, passa a ter à seguinte redação: "Os despachos serão cobra d os conforme a TABELA abaixo especificada: TABELA = C = Despacho Via Terrestre COMISSÃO Valor da Fatura até R$ 10.000,00 Cr.# 100,00
 
 de 10.001,00 25.000,00 a Ce 120,00 25-001,00 " " de 75.000,00. 150,0ąźł 75.001,00 " " 150.000,00.. de 200,00 150.001,00 " " 300,000,00.. de 300,00 de ... 300.001,00 " " em diante... 400,00ł
 

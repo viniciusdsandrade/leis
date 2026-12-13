@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153765
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153765/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153765"
-sha256_texto: "02fd429836708ebd3fc54a256d2bc1d7479bc79178e3ec05c49eb49346020149"
+sha256_texto: "d01e74eb33371d9490e0a2f4a122df30766274bcaf81480936f0370df4960ea0"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -116,7 +116,7 @@ Participações societárias
 
 **§ 1º** Se a transferência não se fizer pelo valor constante na Declaração de Ajuste Anual, a diferença a maior é tributável como ganho de capital.
 
-**§ 2º** No caso de ações ou quotas recebidas em bonificação, em virtude de incorporação de lucros ou reservas ao capital social da pessoa jurídica, considera- se custo de aquisição da participação o valor do lucro ou reserva capitalizado que
+**§ 2º** No caso de ações ou quotas recebidas em bonificação, em virtude de incorporação de lucros ou reservas ao capital social da pessoa jurídica, considera-se custo de aquisição da participação o valor do lucro ou reserva capitalizado que
 
 corresponder ao acionista ou sócio, independentemente da forma de tributação adotada pela empresa.
 

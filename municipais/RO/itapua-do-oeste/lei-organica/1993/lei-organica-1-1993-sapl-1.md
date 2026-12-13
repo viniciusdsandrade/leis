@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itapuadooeste.ro.leg.br/norma/1"
 fonte_texto: "https://sapl.itapuadooeste.ro.leg.br/media/sapl/public/normajuridica/1993/1/lei_organica_do_municipio_de_itapua.pdf"
 sha256_fonte: "8d056360cef7845ea6d734c93235dc57e0c17bbbeee44f372fa9f69733254a68"
-sha256_texto: "ca64b589baf09921480a50c31d7b312fec8a3a301994fdb411a51b2f653c43e7"
+sha256_texto: "6e0991694a4383e698431b016592652eed9ce983d8748af6dbe3551f7048a9cc"
 baixado_em: "2026-10-16"
 ---
 
@@ -541,7 +541,7 @@ VII - quando o decretar a Justiça Eleitora, nos casos previstos em Lei;
 
 VIII - que sofre condenação criminal, em sentença definitiva e irrecorrível.
 
-PARÁGRAFO PRIMEIRO - Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar- se-á incompatível com o decoro parlamentar o abuso das prerrogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
+PARÁGRAFO PRIMEIRO - Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar-se-á incompatível com o decoro parlamentar o abuso das prerrogativas asseguradas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
 
 PARÁGRAFO SEGUNDO - Nos casos dos Incisos I e II deste Artigo, a perda do mandato será declarada pela Câmara por voto aberto de 2/3 (dois terços) de seus membros, mediante provocação da Mesa ou de partido político representado na Câmara, assegurada ampla defesa.
 
@@ -793,7 +793,7 @@ II - na eleição dos membros da Mesa e dos substitutos, bem como no preenchimen
 
 PARÁGRAFO PRIMEIRO - O controle externo da Câmara será exercido com o auxílio do Tribunal de Contas do Estado e compreenderá a apreciação das Contas do Prefeito e da Mesa da Câmara, o acompanhamento das atividades financeiras e orçamentárias do município, o desempenho das funções de auditoria financeira e orçamentária, bem como o julgamento das contas dos administradores e demais responsáveis por bens e valores públicos.
 
-PARÁGRAFO SEGUNDO - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, serão julgados pela Câmara dentro de 60 (sessenta) dias contados da data do recebimento do parecer prévio do Tribunal de Contas, considerando- se julgados nos termos das conclusões desse parecer se não houver deliberação dentro deste prazo.
+PARÁGRAFO SEGUNDO - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, serão julgados pela Câmara dentro de 60 (sessenta) dias contados da data do recebimento do parecer prévio do Tribunal de Contas, considerando-se julgados nos termos das conclusões desse parecer se não houver deliberação dentro deste prazo.
 
 PARÁGRAFO TERCEIRO - Somente por decisão de 2/3 (dois terços) dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas do Estado.
 
@@ -1889,7 +1889,7 @@ V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístic
 
 **Art. 184** - Fica criado o Conselho do Patrimônio Histórico, paisagístico, artístico, arqueológico, paleonlógico, ecológico e científico.
 
-**Art. 185** - Quaisquer danos causados ao patrimônio histórico- cultural do Município serão ressarcidos de acordo com os seus respectivos valores, atribuídos por uma comissão especialmente constituída paca tanto.
+**Art. 185** - Quaisquer danos causados ao patrimônio histórico-cultural do Município serão ressarcidos de acordo com os seus respectivos valores, atribuídos por uma comissão especialmente constituída paca tanto.
 
 ##### SEÇÃO IV
 
@@ -2019,7 +2019,7 @@ I - estabelecer, com base nas diretrizes do Plano Diretor, normas sobre saneamen
 
 II - buscar a integração com os municípios circunvizinhos visando a elaboração e adoção de medias conjuntas e a definição de parâmetros urbanísticos e ambientais de interesse da região;
 
-III - autorizar a instalação de indústrias, desde que apresentem instrumentos eficazes de controle de poluição e proteção do meio- ambiente;
+III - autorizar a instalação de indústrias, desde que apresentem instrumentos eficazes de controle de poluição e proteção do meio-ambiente;
 
 IV - as áreas definidas em projetos de loteamento como áreas verdes ou institucionais não poderão, em qualquer hipótese, ter sua destinação, fins e objetivos originalmente estabelecidos, alterados.
 
@@ -2071,7 +2071,7 @@ II - definir espaços territoriais e seus componentes a serem especialmente prot
 
 III - exigir, na forma da Lei, para instalação de obra ou atividade causadora de degradação do meio-ambiente, estudo prévio de impacto ambiental, a que se dará publicidade;
 
-IV - incentivar e auxiliar as associações de proteção do meio- ambiente constitucionais na forma da Lei, respeitando sua autonomia e independência de atuação;
+IV - incentivar e auxiliar as associações de proteção do meio-ambiente constitucionais na forma da Lei, respeitando sua autonomia e independência de atuação;
 
 V - proteção da fauna e flora, vedadas, na forma da Lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais à crueldade;
 

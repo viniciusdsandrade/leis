@@ -55,7 +55,7 @@ VIII - valores a partir de R$ 4.342,00 (quatro mil, trezentos e quarenta e dois 
 
 Lei n° 3.896 de 2016.
 
-**§ 3°.** A atualização monetária prevista neste artigo será calculada da data da concessão do parcelamento até o vencimento da respectiva parcela, desde que não haja deflação nesse período, adotando- se o Índice Nacional de Preços ao Consumidor (INPC) ou outro índice que venha a substituí-lo, incidindo conforme previsto no art. 42 da Lei n° 3.896 de 2016.
+**§ 3°.** A atualização monetária prevista neste artigo será calculada da data da concessão do parcelamento até o vencimento da respectiva parcela, desde que não haja deflação nesse período, adotando-se o Índice Nacional de Preços ao Consumidor (INPC) ou outro índice que venha a substituí-lo, incidindo conforme previsto no art. 42 da Lei n° 3.896 de 2016.
 
 **Art. 3°.** O parcelamento das custas processuais dos processos criminais poderá ocorrer no juízo da condenação, caso em que a fiscalização do pagamento ficará a cargo do juízo da execução.
 
@@ -73,9 +73,9 @@ Palácio do Governo do Estado de Rondônia, em 23 de março de 2020, 132° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 23/03/2020, às 18:53, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0010808713 e o código CRC 43CF6C66.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0010808713 e o código CRC 43CF6C66.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0014.537711/2019-02 SEI nº 0010808713
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13176"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13176/13176_texto_integral.pdf"
 sha256_fonte: "55cf9d895ac1589ab1fdcd47881abfeeea0ed5237c42a3db879110b83ca05492"
-sha256_texto: "3fe917f8246ccda18458ce25f8a44dc0f1859ed7901be8d3831f78e0b7d77276"
+sha256_texto: "5e0f61ae1ae5c65240fbfe33398a72315e29b86d804df7323c7da265027175f3"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE A DENOMINAÇÃO DE VIAS, PRÓPRIOS MUNICIPAIS E LOGRADOUROS PÚBLI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Para denominação de vias, próprios municipais e logradouros públicos, serão escolhidos nomes:
+**Artigo 1°** - Para denominação de vias, próprios municipais e logradouros públicos, serão escolhidos nomes:
 
 I – de pessoas, atendidos, obrigatoriamente, os seguintes requisitos:
 
@@ -41,7 +41,7 @@ III – que representem elementos da flora e fauna nacionais;
 
 IV – que representem elementos geográficos de destaque no território nacional.
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a lei n° 5618, de 1° de novembro de 1985.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em especial a lei n° 5618, de 1° de novembro de 1985.
 
 PAÇO MUNICIPAL, 14 de Dezembro de 1.990.
 

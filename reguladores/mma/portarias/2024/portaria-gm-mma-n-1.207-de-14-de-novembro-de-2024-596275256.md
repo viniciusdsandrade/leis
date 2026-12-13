@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 PORTARIA GM/MMA Nº 1.207, DE 14 DE NOVEMBRO DE 2024
 
-Prorroga o estado de emergência ambiental em risco de incêndios ﬂorestais nas seguintes épocas e regiões específicas com referência a Portaria Ibama nº 114, de 20 de Agosto de 2024.
+Prorroga o estado de emergência ambiental em risco de incêndios florestais nas seguintes épocas e regiões específicas com referência a Portaria Ibama nº 114, de 20 de Agosto de 2024.
 
 O MINISTRO DE ESTADO DO MEIO AMBIENTE E MUDANÇA DO CLIMA, SUBSTITUTO, no uso das atribuições que lhe confere o art. 87, parágrafo único, inciso II, da Constituição, tendo em vista o disposto no art. 2º, inciso IX, da Lei nº 8.745, de 9 de dezembro de 1993, e o que consta nos Processos Administrativos nº 02001.002447/2008-08, nº 02001.000665/2023-33 e nº 02000.001376/2022-81, resolve:
 

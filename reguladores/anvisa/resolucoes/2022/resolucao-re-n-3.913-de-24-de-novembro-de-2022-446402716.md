@@ -275,7 +275,7 @@ BD Multitest 6-Color TBNK with BD Trucount Tubes
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 4817002220
 
-BD Multitest 6-color TBNK
+BD Multitest™ 6-color TBNK
 
 25351.135180/2020-42 / 10033430814
 
@@ -1465,7 +1465,7 @@ Família ADVIA Centaur HBc Total 2 (HBcT2)
 
 SIRONA DENTAL COMÉRCIO DE PRODUTOS E SISTEMAS ODONTOLÓGICOS LTDA. / 12.483.930/0001-22
 
-Gutta-Percha Master Cone VDW.ROTATE
+Gutta-Percha Master Cone VDW.ROTATE™
 
 25351.308001/2022-64 / 80745409013
 
@@ -1635,7 +1635,7 @@ DISPOSITIVO PIEZOELÉTRICO ULTRASSÔNICO
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 4912903221
 
-Allplex GI-Virus Assay
+Allplex™ GI-Virus Assay
 
 25351.274254/2018-41 / 80102512147
 

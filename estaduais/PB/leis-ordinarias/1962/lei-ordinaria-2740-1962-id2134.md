@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOYÊRNO DA PARAIBA
 
-LEI N. 2.740 , de 2 de Janeiro de 19 62 Autoriza o Govêrno do Estado a elevar a subvençao da Escola Téc- nica de Comércio Monsenhor Constan- tino Vieira, da cidade de Cajazei - ras.
+LEI N. 2.740 , de 2 de Janeiro de 19 62 Autoriza o Govêrno do Estado a elevar a subvençao da Escola Técnica de Comércio Monsenhor Constantino Vieira, da cidade de Cajazei - ras.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Podar Legislativo, decreta e eu sanciono a seguinte Lei:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46111"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46111/46111_texto_integral.pdf"
 sha256_fonte: "a4a7e1ed000b5d198bbbadb828e138d9f2eb681d7cd20cb5b7052efc972574f4"
-sha256_texto: "c39503001ef8d9d2a95d60caa772b5371de116471a2b2d96ac29a7ac06b529c8"
+sha256_texto: "8a8ce824b30c8b605b6a7efdb72fa361a6f6c1cec933d924aa723183ad4574c6"
 baixado_em: "2026-10-30"
 ---
 
@@ -91,7 +91,7 @@ A e 102-C deste regimento, ou, em caso de indisponibilidade do sistema eletrôni
 
 "Art. 106. .....................................................
 
-**§ 1º** O(A) vereador(a) interessado(a) em discutir a matéria deverá inscrever- se na forma do § 1º do art. 104 deste regimento e terá 10 (dez) minutos para usar a palavra, podendo fazê-lo apenas uma vez.
+**§ 1º** O(A) vereador(a) interessado(a) em discutir a matéria deverá inscrever-se na forma do § 1º do art. 104 deste regimento e terá 10 (dez) minutos para usar a palavra, podendo fazê-lo apenas uma vez.
 
 ...................................................................." (NR)
 

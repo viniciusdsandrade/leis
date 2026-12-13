@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6170"
 data: 2000-07-31
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE CIÊNCIA, TECNOLOGIA E EDUCAÇÃO SUPERIOR &#8211; SECTES."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE CIÊNCIA, TECNOLOGIA E EDUCAÇÃO SUPERIOR – SECTES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/145"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/145/145
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.170, de 31 de julho de 2000
-
-EMBED PBrush
 
 **ESTADO DE ALAGOAS**
 
@@ -59,31 +57,31 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **a)** Gabinete do Secretário, integrado por:
 
-Chefia do Gabinete;
+1\. Chefia do Gabinete;
 
-Assessoria Técnica;
+2\. Assessoria Técnica;
 
-Assessoria de Planejamento e Orçamento;
+3\. Assessoria de Planejamento e Orçamento;
 
-Assessoria de Tecnologia de Informática e Informação;
+4\. Assessoria de Tecnologia de Informática e Informação;
 
-Secretaria Administrativa;
+5\. Secretaria Administrativa;
 
 **III -** Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças:
+a) Departamento de Administração e Finanças:
 
-Divisão de Recursos Humanos;
+1\. Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+2\. Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais;
+3\. Divisão de Serviços Gerais;
 
 **IV -** Órgãos de Execução:
 
 **a)** Coordenadoria de Desenvolvimento Científico e Tecnológico;
 
-Coordenadoria de Educação Superior e Ensino Profissionalizante.
+b) Coordenadoria de Educação Superior e Ensino Profissionalizante.
 
 **§ 1º** São vinculados à Secretaria de Estado de Ciência, Tecnologia e Educação Superior: UNCISAL, FAPEAL e FUNESA.
 
@@ -203,8 +201,6 @@ Governador
 
 (\*) Publicada no DOE de 01/08/2000.
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -215,17 +211,4 @@ EMBED PBrush
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **DENOMINAÇÃO** | **NÍVEL** | **QUANTITATIVO** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 01 | 6.000,00 |
-| Chefe de Gabinete | DS-2 | 01 | 1.517,00 |
-| Coordenador de Coordenadoria | DS-2 | 02 | 1.517,00 |
-| Diretor de Departamento | DS-2 | 01 | 1.517,00 |
-| Assessor Técnico | AS-2 | 04 | 1.008,00 |
-| Assessor Técnico | AS-4 | 01 | 509,00 |
-| Secretária Administrativa | DI-1 | 02 | 509,00 |
-| Chefe de Divisão | DI-1 | 03 | 509,00 |
-| Gerente de Programa | DS-3 | 01 | 1.008,00 |
-| Gerente de Projeto | DS-4 | 02 | 780,00 |
-| Função Gratificada | FG-1 | 05 | 271,00 |
-| Função Gratificada | FG-2 | 03 | 237,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>NÍVEL</strong></p>       </td>       <td>         <p><strong>QUANTITATIVO</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Coordenadoria</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-4</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretária Administrativa</p>       </td>       <td>         <p>DI-1</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>DI-1</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-2</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>237,00</p>       </td>     </tr>   </tbody> </table>

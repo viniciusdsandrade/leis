@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica o Poder Executivo autorizado a fazer doação, à Casa do Estudante da Paraíba, dos prédios n° 31, situado à ladeira Feliciano Coêlho e 567 à rua Barão da Passagem e respecti vos terrenos, medindo 70 m. de comprimento e 33 de largura, todo mu rado, destinados à construção do edifício séde da instituição.
 
-**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 19 de setembro de 1955; 672 da Proclamação da República. fore gm .
+**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de setembro de 1955; 672 da Proclamação da República. fore gm .
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL DE GOVERNADOR, 22-Setembro-1955

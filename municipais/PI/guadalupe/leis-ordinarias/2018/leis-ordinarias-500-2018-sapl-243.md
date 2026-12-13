@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/243"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/142/text"
 sha256_fonte: "5f020a683545868d6074ff10ed399d8657c2c3aa868be83fcafdf0d4c9e5eabe"
-sha256_texto: "aad4463a9296e95b9061d6b0e074d798995895ed85a0029df1922823842389c2"
+sha256_texto: "97a09bf8fc345386d6981465ae2c2dd5f2c7b2b0f6ea0826c4073d0aeeefa617"
 capturado_em_fonte: "2026-10-28T12:47:36.637055-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -29,7 +29,7 @@ A PREFEITA MUNICIPAL DE GUADALUPE, ESTADO DO PIAUÍ, no uso das atribuições co
 
 Art. 1º.
 
-Fica instituído o Conselho Municipal Antidrogas — COMAD de Guadalupe-PI, que, integrando-se ao esforço nacional de combate às drogas, dedicar- se-á ao pleno desenvolvimento de ações referentes à redução da demanda de drogas no âmbito do Município de Guadalupe, Estado do Piauí.
+Fica instituído o Conselho Municipal Antidrogas — COMAD de Guadalupe-PI, que, integrando-se ao esforço nacional de combate às drogas, dedicar-se-á ao pleno desenvolvimento de ações referentes à redução da demanda de drogas no âmbito do Município de Guadalupe, Estado do Piauí.
 
 
 Art. 2º.

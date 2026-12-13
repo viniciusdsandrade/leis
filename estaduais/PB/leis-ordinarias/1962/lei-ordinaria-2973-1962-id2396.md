@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Fica o Govêrno do Estado autorizado a construir um prédio para instalação do aludido educandário.
 
-**Art. 38** - O Chefe do Executivo, através da Secreta ria da Educação e Cultura providenciará tudo o que fôr necessá- rio para que o Ginásio Estadual de Teixeira entre em funciona - mento, dentro de sessenta (60) dias após a vigência, desta Lei.
+**Art. 38** - O Chefe do Executivo, através da Secreta ria da Educação e Cultura providenciará tudo o que fôr necessário para que o Ginásio Estadual de Teixeira entre em funciona - mento, dentro de sessenta (60) dias após a vigência, desta Lei.
 
 **Art. 42** - Ficam criados treze (13) cargos de Pro fessor .... (VETADO), com nível de vencimento do Padrão \*N" e correspondente às cadeiras das diversas séries.
 
@@ -37,10 +37,10 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 2/ 1I / 10 62
 
 - 2 - João Pessoa e de Campina Grande.
 
-**Art. 5º** - O corro administrativo compor-se-á de um Diretor, cargo em Comissão, Padrão "O"; de um Secretário, Pa- drão "I"; de um Bibliotecário-Arquivista, Padrão "K', cargos êstes de provimento efetivo. Os demais funcionários serão a- proveitados dos quadros do funcionalismo público estadual.
+**Art. 5º** - O corro administrativo compor-se-á de um Diretor, cargo em Comissão, Padrão "O"; de um Secretário, Padrão "I"; de um Bibliotecário-Arquivista, Padrão "K', cargos êstes de provimento efetivo. Os demais funcionários serão aproveitados dos quadros do funcionalismo público estadual.
 
-**Art. 6°** - O Ginásio Estadual de Teixeira ministra- rá o ensino inteiramente gratuito, não sendo permitida, inclusi ve, a cobrança de taxas de quaisquer natureza.
+**Art. 6°** - O Ginásio Estadual de Teixeira ministrará o ensino inteiramente gratuito, não sendo permitida, inclusi ve, a cobrança de taxas de quaisquer natureza.
 
-**Art. 78** - Fica o Govêrno do Estado autorizado a ad quirir o acêrvo do Ginásio Santa Maria Madalena, da cidade de Teixeira, bem assim a abrir o crédito especial necessário a o- correr com as despesas decorrentes da presente Lei.
+**Art. 78** - Fica o Govêrno do Estado autorizado a ad quirir o acêrvo do Ginásio Santa Maria Madalena, da cidade de Teixeira, bem assim a abrir o crédito especial necessário a ocorrer com as despesas decorrentes da presente Lei.
 
 **Art. 82** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Dezembro de 1962; 74% da Proclamação da Repúbli ca•

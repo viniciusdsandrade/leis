@@ -27,7 +27,7 @@ Lei Complementar Estadual nQ 01/90, de 30 de janeiro de 1990, faz saber que o Pl
 
 DECRETO LEGISLATIVO
 
-**Art. 12** - Fica o Tribunal Regional Eleitoral do Estado da Paraíba autorizado a realizar consulta plebiscitaria às populações dos Distritos e Po­ voados, nas áreas respectivas, constantes do anexo único deste Decreto Legisla­ tivo.
+**Art. 12** - Fica o Tribunal Regional Eleitoral do Estado da Paraíba autorizado a realizar consulta plebiscitaria às populações dos Distritos e Povoados, nas áreas respectivas, constantes do anexo único deste Decreto Legislativo.
 
 Art. 2Q - Este Decreto Legislativo entra em vigor na data de sua
 

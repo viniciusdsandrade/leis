@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4020"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4020/4020_texto_integral.pdf"
 sha256_fonte: "eebdb82b15741f115bf4c706eb2c978e3d5f01c9840c1d4cfe4363cd67951de4"
-sha256_texto: "f42021df30d1cd3778c820d2ef7c0cab054c3e9dcd4b178175b5751961474cfe"
+sha256_texto: "94d97d8193a9706f129d90102df410c6da9b58c9dc61b3380ff67e4b071f7912"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,10 +23,10 @@ LEI Nº. 11.911 DE 23 DE MARÇO DE 2004 RETIFICA AS DENOMINAÇÕES E LOCALIZAÇ�
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada “Praça Celly Campello” a praça pública localizada no loteamento Jardim Bela Vista 2, entre as Ruas Thomas Alva Edison, Padre João Francisco de Azevedo e Angatuba.
+**Art. 1º** - Fica denominada “Praça Celly Campello” a praça pública localizada no loteamento Jardim Bela Vista 2, entre as Ruas Thomas Alva Edison, Padre João Francisco de Azevedo e Angatuba.
 
-**Art. 2º** ­ Fica denominada “Praça Alexo Villani” a praça pública localizada no loteamento Bairro Taquaral, entre as Ruas São Salvador, Azarias de Mello e Avenida Nossa Senhora de Fátima.
+**Art. 2º** - Fica denominada “Praça Alexo Villani” a praça pública localizada no loteamento Bairro Taquaral, entre as Ruas São Salvador, Azarias de Mello e Avenida Nossa Senhora de Fátima.
 
-**Art. 3º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação.
 
-**Art. 4º** ­ Fica revogada a Lei nº. 11.553, de 16 de maio de 2003 e o Decreto nº. 4.888, de 20 de maio de 1976. Campinas, 23 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1083 Autoria: Prefeitura Municipal de Campinas
+**Art. 4º** - Fica revogada a Lei nº. 11.553, de 16 de maio de 2003 e o Decreto nº. 4.888, de 20 de maio de 1976. Campinas, 23 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1083 Autoria: Prefeitura Municipal de Campinas

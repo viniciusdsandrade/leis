@@ -25,12 +25,12 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 Lei n° 417, de 28 de abril de 1943, correspondente ao ano em curso.
 
-**Art. 2°** - A importância do "Prêmio Pedro amé- rico", a partir de 18 de janeiro de 1949, ficará elevada pa ra vinte e quatro mil cruzeiros ($ 24.000,00).
+**Art. 2°** - A importância do "Prêmio Pedro américo", a partir de 18 de janeiro de 1949, ficará elevada pa ra vinte e quatro mil cruzeiros ($ 24.000,00).
 
-**Art. 3°** - à partir do exercício financeiro de 1949, fica consignada na proposta orçamentaria da Secreta- ria de Educação e saúde, a quantia anual de vinte e quatro m1l cruzeiros (0$ 24.000,00), para atender às exigências do referido Decreto-Lei n° 417 e da presente Lei. PU -
+**Art. 3°** - à partir do exercício financeiro de 1949, fica consignada na proposta orçamentaria da Secretaria de Educação e saúde, a quantia anual de vinte e quatro m1l cruzeiros (0$ 24.000,00), para atender às exigências do referido Decreto-Lei n° 417 e da presente Lei. PU -
 
 Publicado no dia 5 de setembro corrente no DIÁRIO OFICIAL do Estado. Secretaria do Governo, 5 de setembro... de 1948
 
 - 2 -
 
-**Art. 4°** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraí ba em João Pessoa, 3 de setembro de 1948; 60° da Proclama- ção da República. onal do ligueis telengagarel Hario fuimarăes perna
+**Art. 4°** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraí ba em João Pessoa, 3 de setembro de 1948; 60° da Proclamação da República. onal do ligueis telengagarel Hario fuimarăes perna

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/101"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/259/text"
 sha256_fonte: "87f66e339941c7a2a5a027d161063e79d3b2bf5677b513da3b9843c38835987e"
-sha256_texto: "4db07ba0183afd70c92dc79aac7ed72e358c5a7f051b18ec3af42c418b2881df"
+sha256_texto: "cd20aa8f37531bba3b82fa4ed0d9dc33fdf44a316d1941146e5105266709e430"
 capturado_em_fonte: "2026-10-28T12:51:39.238723-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -279,7 +279,7 @@ Na data da posse, depois de eleito o presidente e o Vice, fica automaticamente d
 
 Art. 8º.
 
-A nomeação do Presidente e do vice- presidente deve ser feita através de Ato do Executivo Municipal.
+A nomeação do Presidente e do vice-presidente deve ser feita através de Ato do Executivo Municipal.
 
 
 Art. 9º.

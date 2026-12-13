@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 472 de 28 de de 19 50. abril Fixa o número de represen tantes a Assemblela Legislativa do Estado da Paraiba, na proxima legislatura.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É fixado em quarenta ( 40 ) número de representantes à Assembléia Legislativa do Esta- do da Paraíba para a próxima legislatura.
+**Art. 10** - É fixado em quarenta ( 40 ) número de representantes à Assembléia Legislativa do Estado da Paraíba para a próxima legislatura.
 
 **Art. 20** - Esta Lei entrará em vigor na de ta de sua publicação, revogadas as disposições em contra- I10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de abr1l de 1950; 620 da Proclamação da República. Fesopuerat

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arapongas.pr.leg.br/norma/4842"
 fonte_texto: "https://sapl.arapongas.pr.leg.br/media/sapl/public/normajuridica/2016/4842/3._emenda_lei_organica_02-16_-_art._91_alienacao_de_imoveis.pdf"
 sha256_fonte: "39c536f6f192b09f0bde3c3a476b26c2552c746b50fe1585e5104d2fcb62c789"
-sha256_texto: "5f42069cccd3bc1a195323ca7e3a90593ed723bb8ef0facb560e4faadb342ae3"
+sha256_texto: "9a9849787a3a008ebbcc66912a0c06148494297dac8193a85fd1c5075a22471a"
 baixado_em: "2026-10-16"
 ---
 
@@ -29,7 +29,7 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE ARAPONGAS, ESTADO DO PARANÁ, NOS TERMOS
 
 I - ................................................................ ....................................................................
 
-b) doação, permitida exclusivamente para outro órgão ou entidade da administração pública, de qualquer esfera de governo ou entidade de assistência social sem ﬁns lucrativos, declarada de utilidade pública, ou para ﬁns de assentamentos de caráter social, ressalvado o disposto na alínea "f" (NR);"
+b) doação, permitida exclusivamente para outro órgão ou entidade da administração pública, de qualquer esfera de governo ou entidade de assistência social sem fins lucrativos, declarada de utilidade pública, ou para fins de assentamentos de caráter social, ressalvado o disposto na alínea "f" (NR);"
 
 **Art. 2º.** Esta Emenda a Lei Orgânica entra em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
 

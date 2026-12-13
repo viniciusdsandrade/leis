@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/47829"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47829/47829_texto_integral.pdf"
 sha256_fonte: "86043be0dfab63fdde1af937e0eb2945519f75a12d494372b09b9c05aefc6cc7"
-sha256_texto: "58d8b97a86e9fddd346b0cd57afc9b95db642f2d665bdf31b829f1c0bd341713"
+sha256_texto: "1f00bf7ad1aa48b1e9c643e025f4e5e4f83678b5a1946641cb40351f223894a5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito “Zumbi dos Palmares” a Tiago de Camargo.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Tiago de Camargo por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Tiago de Camargo por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

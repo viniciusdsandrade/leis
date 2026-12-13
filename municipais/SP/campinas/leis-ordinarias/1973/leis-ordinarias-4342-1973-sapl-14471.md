@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14471"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1973/14471/14471_texto_integral.pdf"
 sha256_fonte: "52a4b7e17cbc00ebc699198ff6062fa67e2bb537321e73bc8252b437a48f8963"
-sha256_texto: "497c0abf734ef7c409362eaf7a13090f990c4a4ae3760aae0ceb844b698f4875"
+sha256_texto: "f21db2fa4ff1c647ab6637a9c70ca80963722f2e50a9e9b7b4e7878de186d812"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A CAMARA MUNICIPAL APROVOU E EU, PREFEITO DE CAMPINAS, DE ACORDO COM O DECRETO-L
 
 **Artigo 2°** - Os recursos destinados ao financiamento do Orçamento Plurianual de Investimentos são estimados em Cr$ 172.221.565 (CENTO E SETENTA E DOIS MILHÕES, DUZENTOS E VINTE E UM MIL, QUINHENTOS E SESSENTA E CINCO CRUZEIROS), que passam a ter a seguinte classificação:
 
-TOTAL 1973 1974 1975 Superávit do Orçamento – Corrente (Es- timado e Pre- Visto)........... 45.208.389 13.291.754 14.916.635 17.000,00
+TOTAL 1973 1974 1975 Superávit do Orçamento – Corrente (Estimado e Pre- Visto)........... 45.208.389 13.291.754 14.916.635 17.000,00
 
 RECEITAS DE CAPITAL Operações de Crédito......... 108.553.176 254.100.176 59.453.000 24.000.000 Alienação de Bens Móveis e Imóveis... 1.560.000 600.000 600.000 360.000 Transferências de Capital....... 16.900.000 5.505.000 5.895.000 5.500,000 TOTAL 172.221.565 44.496.930 80.864.635 46.860.000
 

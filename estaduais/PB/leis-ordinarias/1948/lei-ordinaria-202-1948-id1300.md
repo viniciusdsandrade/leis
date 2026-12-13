@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESBOA, P.B.
 
-LEI N° 202, DE 9 DE NOVEMBRO DE 1948 Altera o art. 18 do De- creto-lei n° 551, de 21 de Mar ço de 1944•
+LEI N° 202, DE 9 DE NOVEMBRO DE 1948 Altera o art. 18 do Decreto-lei n° 551, de 21 de Mar ço de 1944•
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - O art. 18 do Decreto-lei n° 551, de 21 de Março de 1944 terá a seguinte redação: Fica concedi- da a D. Maria Tereza da S1lva Monteiro, viúva de Inácio Eva- risto Monteiro, ex-tabelião público da comarca desta Capital, a pensão mensal de @$ 500,00 ( Quinhentos cruzeiros ).
+**Art. 18** - O art. 18 do Decreto-lei n° 551, de 21 de Março de 1944 terá a seguinte redação: Fica concedida a D. Maria Tereza da S1lva Monteiro, viúva de Inácio Evaristo Monteiro, ex-tabelião público da comarca desta Capital, a pensão mensal de @$ 500,00 ( Quinhentos cruzeiros ).
 
 **Art. 28** - Esta Lei entrara em vigor a partir de 18 de Janeiro de 1949, revogadas as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, em 9 de Novembro de 1948. PRESIDENTE parol grilema Farty Clarenata 28 SECRETARIO.
 

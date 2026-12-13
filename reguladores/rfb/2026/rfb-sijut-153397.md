@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153397
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153397/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153397"
-sha256_texto: "950aea9d71e4f3af424a050dae9d32983b779e26b9de95b12ef11257aec5f8d1"
+sha256_texto: "857956d2acd60753382cf865030e93b523f58d14f3b53521d6e8767cf1ed8f61"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -186,7 +186,7 @@ Ministério ou Agência responsável, de resolução autorizativa da alteração
 
 art. 4º, § 2º, art. 4º , § 2º, art. 5º, caput e art. 11, § 2º, com redação dada pela IN RFB nº 1.237, de 2012; Portaria Aneel nº 274, de 2013, art. 1º, § 1º, II, e art. 2º, § 4º; e Portaria SPDEMME nº 171, de 2012.
 
-18. Conforme já mencionado, nos termos do § 4º do art. 2º da Portaria Aneel nº 274, de 2013, alterações na titularidade do projeto não ensejam a publicação de nova portaria de aprovação, desde que as alterações sejam aprovadas pela Aneel ou pelo Ministério das Minas e Energia. A Autorização veio com a Resolução Autorizativa Aneel nº 4.775, de 29 de julho de 2014 (fl. 45). Nesta Resolução a Aneel autoriza a transferência à empresa Copel Geração e Transmissão S/A de 30% da participação da empresa Geração Céu Azul S/A, na concessão da UHE Baixo Iguaçu. 19. Vê-se, pois, que o enquadramento do projeto UHE Baixo Iguaçu ao Reidi pelo Ministério das Minas e Energia/Aneel encontra-se de acordo com as normas daquele Ministério, que é o responsável por este enquadramento. \*\*\* Despacho Decisório nº 51 /2020-FA-RFB/VROG6ª/BENFIS. REGIME ESPECIAL DE INCENTIVOS PARA O DESENVOLVIMENTO DA INFRA- ESTRUTURA-REIDI. HABILITAÇÃO
+18. Conforme já mencionado, nos termos do § 4º do art. 2º da Portaria Aneel nº 274, de 2013, alterações na titularidade do projeto não ensejam a publicação de nova portaria de aprovação, desde que as alterações sejam aprovadas pela Aneel ou pelo Ministério das Minas e Energia. A Autorização veio com a Resolução Autorizativa Aneel nº 4.775, de 29 de julho de 2014 (fl. 45). Nesta Resolução a Aneel autoriza a transferência à empresa Copel Geração e Transmissão S/A de 30% da participação da empresa Geração Céu Azul S/A, na concessão da UHE Baixo Iguaçu. 19. Vê-se, pois, que o enquadramento do projeto UHE Baixo Iguaçu ao Reidi pelo Ministério das Minas e Energia/Aneel encontra-se de acordo com as normas daquele Ministério, que é o responsável por este enquadramento. \*\*\* Despacho Decisório nº 51 /2020-FA-RFB/VROG6ª/BENFIS. REGIME ESPECIAL DE INCENTIVOS PARA O DESENVOLVIMENTO DA INFRA-ESTRUTURA-REIDI. HABILITAÇÃO
 
 Poderá habilitar-se ao REIDI a pessoa jurídica de direito privado, titular de projeto para implantação de obras de infra-estrutura nos setores de transportes, portos, energia, saneamento básico e irrigação. Solicitação Deferida.
 

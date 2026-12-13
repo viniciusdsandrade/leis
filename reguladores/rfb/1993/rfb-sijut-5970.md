@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5970/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5970/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5970"
-sha256_texto: "07c6d71a02c81c1037e86a0cbe648df3cdfe5fd2b474b51b3b812aaa40153c98"
+sha256_texto: "8fd0ab89609ebaed0f736c50d09b5689478128a07d9bfb4defe52da5e3816d0a"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Normativo Cosit nº 21, de 9 de junho de 1993
@@ -35,7 +35,7 @@ Contribuinte adquiriu imóvel em 02/01/89, tendo pago 10% de entrada e financiad
 
 Na declaração do exercício de 1993, ano-calendário de 1992, deverá ser consignado, nos campos correspondentes da declaração de bens e direitos, o seguinte:
 
-a) na coluna "ano de 1991": 10% de 100.000 UFIR ........................ 10.000 UFIR + 90% de 100.000 UFIR : 120 meses x 36 meses 27.000 UFIR \_\_\_\_\_\_\_\_\_\_\_ = valor de mercado, em 31/12/91, correspon- dente às parcelas pagas do valor do bem 37.000 UFIR Obs.: 120 meses = prazo total do financiamento; 36 meses = parcelas pagas ate 31/12/91. b) na coluna "ano de 1992", efetue o somatório dos seguintes valores: valor de mercado do bem em 31/12/91 ........ 37.000 UFIR + quantitativo de UFIR pago em 1992 ........ 12.000 UFIR \_\_\_\_\_\_\_\_\_\_\_ = valor da coluna "ano de 1992" ............ 49.000 UFIR
+a) na coluna "ano de 1991": 10% de 100.000 UFIR ........................ 10.000 UFIR + 90% de 100.000 UFIR : 120 meses x 36 meses 27.000 UFIR \_\_\_\_\_\_\_\_\_\_\_ = valor de mercado, em 31/12/91, correspondente às parcelas pagas do valor do bem 37.000 UFIR Obs.: 120 meses = prazo total do financiamento; 36 meses = parcelas pagas ate 31/12/91. b) na coluna "ano de 1992", efetue o somatório dos seguintes valores: valor de mercado do bem em 31/12/91 ........ 37.000 UFIR + quantitativo de UFIR pago em 1992 ........ 12.000 UFIR \_\_\_\_\_\_\_\_\_\_\_ = valor da coluna "ano de 1992" ............ 49.000 UFIR
 
 <table>  <tr>  <td>             a) na coluna "ano de 1991":  10% de 100.000 UFIR ........................ 10.000 UFIR  + 90% de 100.000 UFIR : 120 meses x 36 meses 27.000 UFIR                                              ___________  = valor de mercado, em 31/12/91,  correspon-    dente às parcelas pagas do valor do bem    37.000 UFIR         Obs.: 120 meses = prazo total do financiamento;                36 meses = parcelas pagas ate 31/12/91.            b) na coluna "ano de 1992", efetue o somatório dos  seguintes valores:  valor de mercado do bem em 31/12/91 ........ 37.000 UFIR  + quantitativo de UFIR pago em 1992 ........ 12.000 UFIR                                               ___________  = valor da coluna "ano de 1992" ............ 49.000 UFIR    </td>  </tr>  </table>
 

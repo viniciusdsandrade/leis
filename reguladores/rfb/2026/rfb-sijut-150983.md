@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150983
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150983/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150983"
-sha256_texto: "f90b597b504015b3dc4568486372d45ce4e7d5b866e58e6999216dd5f855ef5f"
+sha256_texto: "ec096947de15227389e5f2efd4715e113460fa7e4d740ede8aa887b853347ded"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98145, de 28 de abril de 2026
@@ -104,7 +104,7 @@ apenas são comparáveis subposições do mesmo nível. Na acepção da presente
 
 8421.29 -- Outros
 
-10. Embora seja um aparelho para filtrar carburantes, a mercadoria em questão não é concebida para instalação em motores, mas nas bombas de abastecimento, portanto, classifica- se na subposição de segundo nível 8421.29, que apresenta os seguintes itens:
+10. Embora seja um aparelho para filtrar carburantes, a mercadoria em questão não é concebida para instalação em motores, mas nas bombas de abastecimento, portanto, classifica-se na subposição de segundo nível 8421.29, que apresenta os seguintes itens:
 
 8421.29 -- Outros
 

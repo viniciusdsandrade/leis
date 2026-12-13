@@ -21,9 +21,9 @@ LEI N° 179, DE 5 DE NOVEMBRO DE 1948 Modifica o artigo 126 do
 
 Decreto-Lei n° 445, de 18 de Ju nho de 1943. Ạo Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta • promulga a seguinte Lei: "
 
-**Art. 18** - O artigo 126 do Decreto-Le1 n8 445, de 18 de Junho de 1943, ficará assim redigido: Os inativos e pensionistas, para e- feito de recebimento de ordenados e pen- sões, ficam dispensados da apresenta ção do atestado de vida, desde que compare - çam pessoalmente à Repartição pagadora.
+**Art. 18** - O artigo 126 do Decreto-Le1 n8 445, de 18 de Junho de 1943, ficará assim redigido: Os inativos e pensionistas, para efeito de recebimento de ordenados e pensões, ficam dispensados da apresenta ção do atestado de vida, desde que compare - çam pessoalmente à Repartição pagadora.
 
-Parágrafo Único - Só na hipótese do pagamen- to ser feito a procurador, será exigido atestado de vida se mestral.
+Parágrafo Único - Só na hipótese do pagamento ser feito a procurador, será exigido atestado de vida se mestral.
 
 **Art. 28** - Revogam-se as disposições em contrá rio. Paço da Assembleia Legislativa do Estado da Paraíba, en 5 de Novembro de 1948. Faria lidira banto PRESIDENTE sarik Grilherme trant / 18 SECRETARI Cavalcan воліву то
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1965
 
-LEI N. 3.261 , de 1 de fevereiro Cria o Distrito Judiciá- rio de Gado Bravo, no município de Aroeiras, e dá outras providên- cias.
+LEI N. 3.261 , de 1 de fevereiro Cria o Distrito Judiciário de Gado Bravo, no município de Aroeiras, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - O Distrito de Gado Bravo terá os se - guíntes limites: AO SUL, com o Rio Paraíba, no lugar denominado Tapuio, se guindo em direção à estrada denominada Pedra D'Água, até o Riacho da Itália ; AO NORTE, com o sítio Pedras Altas, passando pelas fronteiras com o Municí pio de Campina Grande, até alcançar os limites com o Município de Carnoió , passando pelo sítio Santana e seguindo em direção sul, até encontrar o Rio Pa - raíba.
 
-**Art. 2º** - Fica criado no Distrito de Gado Bravo um Cartó- rio do Registro Civil das Pessoas Naturais, o qual será regido pela Lei de Or - ganização Judiciária e demais legislações em vigor.
+**Art. 2º** - Fica criado no Distrito de Gado Bravo um Cartório do Registro Civil das Pessoas Naturais, o qual será regido pela Lei de Or - ganização Judiciária e demais legislações em vigor.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação,
 

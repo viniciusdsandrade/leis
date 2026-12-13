@@ -37,7 +37,7 @@ III – PRAÇA: policial militar que ocupa graduação situada na escala hierár
 
 IV – PRAÇA ESPECIAL: denominação atribuída aos alunos dos Cursos de Formação e aos Aspirantes-a-Oficial de Policial Militar;
 
-V – ESPECIALISTA: Policial Militar detentor de competência técnico- profissional, vinculado ao respectivo quadro, após ter logrado aprovação em concurso público específico;
+V – ESPECIALISTA: Policial Militar detentor de competência técnico-profissional, vinculado ao respectivo quadro, após ter logrado aprovação em concurso público específico;
 
 VI – INSCRIÇÃO: ato pelo qual o candidato é relacionado para se submeter a concurso público;
 

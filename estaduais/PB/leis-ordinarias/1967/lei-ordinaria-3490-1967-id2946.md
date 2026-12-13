@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.490 , de 2 de OUTUBRO de 19 67 Fixa símbolos e valores mensais de vencimentos de servidores e dã ou- tras providências.
+LEI N. 3.490 , de 2 de OUTUBRO de 19 67 Fixa símbolos e valores mensais de vencimentos de servidores e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os vencimentos, salários ou proventos dos ser vidoros que, antes da promulgação ủa Constituição do Estado de 1967, eram vin- culados ou equiparados aos vencimentos dos membros da hagistratura e Promoto- res públicos, passam a corresponder aos símolos e valores mensais constantes da tabela seguinte:
+**Art. 19** - Os vencimentos, salários ou proventos dos ser vidoros que, antes da promulgação ủa Constituição do Estado de 1967, eram vinculados ou equiparados aos vencimentos dos membros da hagistratura e Promotores públicos, passam a corresponder aos símolos e valores mensais constantes da tabela seguinte:
 
 (Vinculação ou equiparação) Valor Nor$ Símbolo
 

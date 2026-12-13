@@ -23,11 +23,11 @@ Conce de Título de Cidadã o Paraib ano ao Douto r EDMO SALVATORE.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica conce dido o Título de Cidadã o Paraib a- no ao DR. EDMO SALVATORE, Super intend ente da Políc ia Feder al da Pa- raíba.
+Art. lQ - Fica conce dido o Título de Cidadã o Paraib a- no ao DR. EDMO SALVATORE, Super intend ente da Políc ia Feder al da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaç ão.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pes- soa, 07 de julho de 1992; 104Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA. em João Pessoa, 07 de julho de 1992; 104Q da Procla mação da Repúb lica.
 
 Inaldo Rocha Leitão Cidad ania
 

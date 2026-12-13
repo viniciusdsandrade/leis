@@ -17,7 +17,7 @@ GOVÊR NO DA PARAIBA
 
 LEI N. 0 5.362 , de 18 de janeiro de 1991
 
-Revoga o Artigo 60 da Lei no 5.202, de 29 de novemb ro de 1989; res- taura a vigênc ia de dispos itivos da Le- gislaçã o Estadu al, e adota outras pro- vidênc ias.
+Revoga o Artigo 60 da Lei no 5.202, de 29 de novemb ro de 1989; restaura a vigênc ia de dispos itivos da Le- gislaçã o Estadu al, e adota outras pro- vidênc ias.
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -25,9 +25,9 @@ Art. lo - ~ revogad o o Artigo 60, da Lei no 5.202, de 29 de novemb ro de 1989.
 
 **Art. 20** - Fica restaur ada a vigênc ia e a eficác ia dos dispos itivos legais que se refiram a autoriz ações legisla tivas conced idas ao Govern o do Estado anterio rmente à data da publica ção da Lei no 5.202/8 9, para contra tação de operaç ões de crédito ou em- préstim os de qualqu er nature za - interno s ou extern os.
 
-Parágr afo Onico - A restaur ação de vigênc ia de que trata o "caput" deste artigo soment e aprove ita às autoriz ações que, até a data da publica ção da Lei no 5.202/8 9, não tenham sido utili- zadas pelas partes contra tantes.
+Parágr afo Onico - A restaur ação de vigênc ia de que trata o "caput" deste artigo soment e aprove ita às autoriz ações que, até a data da publica ção da Lei no 5.202/8 9, não tenham sido utilizadas pelas partes contra tantes.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicaçã o.
 
 **Art. 4o** - Revoga m-se as dispos ições em contrá rio.
 

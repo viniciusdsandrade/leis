@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 18** - Os titulares dos cargos de direção, efetivos ou comissionados, serão substituidos nas suas ausências, faltas ou impe- dimentos, por servidores designados por ato da Mesa Diretora.
+**Art. 18** - Os titulares dos cargos de direção, efetivos ou comissionados, serão substituidos nas suas ausências, faltas ou impedimentos, por servidores designados por ato da Mesa Diretora.
 
 **Art. 29** - Fica revogada a Resolução nº 246, de 03 de no - vembro de 1972.
 

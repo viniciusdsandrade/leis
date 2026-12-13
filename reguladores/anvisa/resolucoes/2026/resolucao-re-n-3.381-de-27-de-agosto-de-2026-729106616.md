@@ -212,7 +212,7 @@ ULTRA Dengue Ag
 
 ILIKIA NEXT LTDA / 48.744.363/0001-68
 
-Unidade Eletrocirúrgica de Alta Frequência e Estimulador Elétrico de Baixa Frequência Sunny Plus
+Unidade Eletrocirúrgica de Alta Frequência e Estimulador Elétrico de Baixa Frequência Sunny™ Plus
 
 25351.123047/2026-39 / 82649460001
 

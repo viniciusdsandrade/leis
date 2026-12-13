@@ -41,7 +41,7 @@ Parágrafo Único - Na execução dos dispêndios será observada também, a cla
 
 **Art. 4º** - O Poder Executivo, no curso da execução da despesa no que se relaciona aos Projetos e Atividades que integram este Orçamento, observara os seguintes destaques:
 
-I - Na verba consignada ao Projeto Código 07.40.183.3006, Im-plementação do Programa de Interiorização e Desenvolvimento - PID, priorizar os seguintes investimentos:
+I - Na verba consignada ao Projeto Código 07.40.183.3006, Implementação do Programa de Interiorização e Desenvolvimento - PID, priorizar os seguintes investimentos:
 
 a) Instalação de casas farinha nas comunidades rurais dos Municípios de: . Tabatinga CR$ 1.500.000,00 .Novo Aripuanã CR$ 1.000.000,00 .Tefé CR$ 1.000.000,00 .Presidente Figueiredo CR$ 1.000.000,00 .Boca do Acre CR$ 1.000.000,00 .Amaturá CR$ 3.055.000,00 .Santo Antônio do Iça CR$ 2.000.000,00 .São Paulo de Olivença CR$ 2.000.000,00
 
@@ -55,7 +55,7 @@ d) Aquisição de uma beneficiadora de arroz para: .Beruri CR$ 12.000.000,00 .Ca
 
 CR$ 57.675.000,00
 
-II - Na verba consignada ao Projeto 13.76.447.3039, Construção de Poços Tubulares que integra o Programa de Trabalho da Secretaria de Estado da Saú-de, destaque para os seguintes subprojetos e valores:
+II - Na verba consignada ao Projeto 13.76.447.3039, Construção de Poços Tubulares que integra o Programa de Trabalho da Secretaria de Estado da Saúde, destaque para os seguintes subprojetos e valores:
 
 a) Construção de um Poço Tabular no Municipio de Silves CR$ 4.000.000,00
 
@@ -67,9 +67,9 @@ d) Construção de 03 (três) Poços Tubulares no Município de Carauari CR$ 12.
 
 III - Na verba consignada ao Projeto 13.76.448.3040, Construção de Fossas Sanitárias que integram o Programa de Trabalho da Secretaria de Estado da Saúde, destaque para os seguintes subprojetos e valores:
 
-a) Construção de Fossas Sanitárias nas comunida-des do Município de Manaquiri CR$ 1.000.000,00
+a) Construção de Fossas Sanitárias nas comunidades do Município de Manaquiri CR$ 1.000.000,00
 
-b) Construção de Fossas Sanitárias nas comunida-des do Município de Labrea CR$ 1.000.000,00 CR$ 2.000.000.00
+b) Construção de Fossas Sanitárias nas comunidades do Município de Labrea CR$ 1.000.000,00 CR$ 2.000.000.00
 
 IV - Na verba reservada a execução do Projeto 13.75.428.3042, Construção, Ampliação e aparelhamento de Unidades de Saúde do Interior que integra o Pro-grama de Trabalho da Secretaria de Estado da Saúde, a priorizar os seguintes Pro-jetos:
 
@@ -91,7 +91,7 @@ h) Aquisição de Equipamentos medicos-hospitalares para reaparelhamento da Unid
 
 i) Aquisição de equipamentos medicos-hospitalares para reaparelhamento da Unidade Hospitalar de Nova Olinda do Norte CR$ 15.000.000,00
 
-j) Reforma e Ampliação da Unidade Mista Hospitalar de Boa Vista do Ramos CR$ 10.000.000,00 1) Reforma e Ampliação da Unidade Mista Hospita-lar de Manacapuru CR$ 15.000.000,00
+j) Reforma e Ampliação da Unidade Mista Hospitalar de Boa Vista do Ramos CR$ 10.000.000,00 1) Reforma e Ampliação da Unidade Mista Hospitalar de Manacapuru CR$ 15.000.000,00
 
 m) Recuperação e Aparelhamento das Unidades de Saúde dos Municípios de: .São Gabriel da Cachoeira CR$ 3.000.000,00 .Santa Izabel do Rio Negro CR$ 1.000.000,00 .Benjamin Constant CR$ 3.000.000,00 .Beruri CR$ 2.500.000,00 .Anori CR$ 1.000.000,00 .Jutai CR$ 1.000.000,00
 
@@ -109,7 +109,7 @@ V - Na verba consignada aos Projetos a cargo da Fundação de Hematologia e Hemo
 
 destacar o valor de CR$ 5.000.000,00, para implantação do Centro de Hemodiálise de Manaus.
 
-VI - Na verba atribuída ao Projeto 13.77.458.3043, Obra de Proteção e Controle Contra Enchentes que integra o Programa de Trabalho da Secretaria de Es-tado dos Transportes e Obras; priorizar os seguintes investimentos:
+VI - Na verba atribuída ao Projeto 13.77.458.3043, Obra de Proteção e Controle Contra Enchentes que integra o Programa de Trabalho da Secretaria de Estado dos Transportes e Obras; priorizar os seguintes investimentos:
 
 a) Obras de Proteção das Escolas no Município de Manicoré CR$ 4.000.000,00
 
@@ -125,11 +125,11 @@ a) Implantação do Sistema de Esgoto Sanitário no Município de Tabatinga CR$ 
 
 b) Instalação Sistema de Esgoto Sanitário no Município de Barcelos CR$ 5.000.000,00
 
-c) Obras de Saneamento Básico na sede do Muni-cípio do Careiro/Castanho CR$ 10.000.000,00 Obras de Saneamento Básico na sede do Muni-cípio do Careiro da Várzea CR$ 15.000.000,00
+c) Obras de Saneamento Básico na sede do Município do Careiro/Castanho CR$ 10.000.000,00 Obras de Saneamento Básico na sede do Município do Careiro da Várzea CR$ 15.000.000,00
 
 e) Obras de Saneamento Básico na sede do Município de Lábrea CR$ 20.000.000,00
 
-f) Obras de Saneamento Básico para sede do Mu-nicípio de Silves CR$ 5.000.000,00
+f) Obras de Saneamento Básico para sede do Município de Silves CR$ 5.000.000,00
 
 g) Obras de Saneamento Básico para a sede do Município de Eirunepé CR$ 10.000.000,00
 
@@ -143,9 +143,9 @@ m) Obras de Saneamento Básico para o Município de Novo Aripuanã CR$ 10.000.00
 
 n) Implantação do sistema de Esgoto Sanitário do Município de Coari CR$ 5.000.000,00 CR$ 120.000.000,00
 
-IX - Na verba destinaria ao Projeto 08.42.188.3056, Construção, Am-pliação, Recuperação e Reaparelhamento de Unidades Escolares que integra o Programa de Trabalho da Secretaria de Estado da Educação, Cultura e Desporto, destacam-se os seguinte subprojetos e valores:
+IX - Na verba destinaria ao Projeto 08.42.188.3056, Construção, Ampliação, Recuperação e Reaparelhamento de Unidades Escolares que integra o Programa de Trabalho da Secretaria de Estado da Educação, Cultura e Desporto, destacam-se os seguinte subprojetos e valores:
 
-a) Aparelhamento de Bibliotecas na Escolas Es-taduais: Márcio Nery, Eldah da Rocha, José Lindoso, Senador Petrônio Portela, Institu-to de Educação do Amazonas, Benjamin Constant, Dom João de Souza Lima, Dom Milton Corrêa, Colégio Brasileiro, Escola Estadual Gonçalves Dias e Unidade Educacional do Al-vorada CR$ 5.500.000,00
+a) Aparelhamento de Bibliotecas na Escolas Estaduais: Márcio Nery, Eldah da Rocha, José Lindoso, Senador Petrônio Portela, Instituto de Educação do Amazonas, Benjamin Constant, Dom João de Souza Lima, Dom Milton Corrêa, Colégio Brasileiro, Escola Estadual Gonçalves Dias e Unidade Educacional do Alvorada CR$ 5.500.000,00
 
 b) Reforma da Escola Estadual José Seffair em Manacapuru CR$ 3.000.000,00
 
@@ -161,9 +161,9 @@ g) Construção de uma Quadra Polivalente nos Municípios: .Manaquiri CR$ 20.000
 
 h) Conclusão das obras da Escola Agrícola do Município de Labrea CR$ 20.000.000,00
 
-i) Reforma e ampliação das Escolas: .Mendonça Furtado, Senador João Bosco, Centro Inter-escolar Osó-rio Fonseca e Vital Mendonça, Nossa Senhora do Rosário no Municí-pio de Itacoatiara CR$ 25.000.000,00
+i) Reforma e ampliação das Escolas: .Mendonça Furtado, Senador João Bosco, Centro Inter-escolar Osório Fonseca e Vital Mendonça, Nossa Senhora do Rosário no Município de Itacoatiara CR$ 25.000.000,00
 
-j) Reforma e Ampliação de Escolas Es-taduais nos Municípios: .Urucurituba CR$ 5.000.000,00 .Urucará CR$ 5.000.000,00 .Itapiranga CR$ 5.000.000,00 .Silves CR$ 5.000.000,00
+j) Reforma e Ampliação de Escolas Estaduais nos Municípios: .Urucurituba CR$ 5.000.000,00 .Urucará CR$ 5.000.000,00 .Itapiranga CR$ 5.000.000,00 .Silves CR$ 5.000.000,00
 
 .Presidente Figueiredo CR$ 5.000.000,00 .São Sebastião do Uatumã CR$ 5.000.000,00 .Nova Olinda do Norte CR$ 13.000.000,00 .Coari CR$ 5.000.000,00 .Manacapuru CR$ 5.000.000,00 .São Gabriel da Cachoeira CR$ 8.000.000,00 .Boa Vista do Ramos CR$ 5.000.000,00 .Tonantins CR$ 3.000.000,00 .Santo Antônio do Iça CR$ 3.000.000,00 .Amaturá CR$ 3.000.000,00 .Sao Paulo de Olivença CR$ 3.000.000,00 .Benjamin Constant CR$ 3.000.000,00 .Atalaia do Norte CR$ 3.000.000,00 .Humaitá CR$ 3.000.000,00 .Nhamundá CR$ 30.000.000,00 .Novo Airão CR$ 3.000.000,00
 
@@ -171,19 +171,19 @@ j) Reforma e Ampliação de Escolas Es-taduais nos Municípios: .Urucurituba CR$
 
 m) Reforma de Prédios Escolares do Estado conforme se especifica a seguir: .Ipixuna - 2 (duas) escolas CR$ 3.000.000,00 .Guajará - 2 (duas) escolas CR$ 3.000.000,00 .Coari - 2 (duas) escolas CR$ 3.000.000,00 .Anori - 2 (duas) escolas CR$ 3.000.000,00 .Jutaí - 2 (duas) escolas CR$ 3.000.000,00 .Beruri - 2 (duas) escolas CR$ 3.000.000,00 .Iranduba - 1 (uma) escola CR$ 1.000.000,00 .Fonte Boa -1 (uma) escola CR$ 5.000.000,00
 
-n) Construção de 1 (uma) escola para atender a demanda de 1º e 2º Graus de ensino fundamental na Comunidade do Lago do Sampaio no Mu-nicípio de Autazes CR$ 9.000.000,00
+n) Construção de 1 (uma) escola para atender a demanda de 1º e 2º Graus de ensino fundamental na Comunidade do Lago do Sampaio no Município de Autazes CR$ 9.000.000,00
 
-o) Ampliação e Restauração das Escolas Estadu-ais de 1º e 2º Graus com sede no Município de Santa Izabel do Rio
+o) Ampliação e Restauração das Escolas Estaduais de 1º e 2º Graus com sede no Município de Santa Izabel do Rio
 
 Negro CR$ 15.000.000,00
 
-p) Ampliação e Restauração das Escolas Esta-duais de 1º e 2º Graus localizadas no Muni-cípio de Borba CR$ 15.000.000,00
+p) Ampliação e Restauração das Escolas Estaduais de 1º e 2º Graus localizadas no Município de Borba CR$ 15.000.000,00
 
-q) Recuperação da Escola João Bosco no Municí-pio de Cacau Pirera CR$ 1.000.000,00
+q) Recuperação da Escola João Bosco no Município de Cacau Pirera CR$ 1.000.000,00
 
-r) Construção de 1 (uma) escola para atendimento da demanda de 1º e 2º Graus no Municí-pio de Tapauá CR$ 10.000.000,00
+r) Construção de 1 (uma) escola para atendimento da demanda de 1º e 2º Graus no Município de Tapauá CR$ 10.000.000,00
 
-s) Conservação das Escolas Estaduais dos Muni-cípios : . Parintins CR$ 10.000.000,00 . Nhamundá CR$ 10.000.000,00 . Boa Vista do Ramos CR$ 5.000.000,00
+s) Conservação das Escolas Estaduais dos Municípios : . Parintins CR$ 10.000.000,00 . Nhamundá CR$ 10.000.000,00 . Boa Vista do Ramos CR$ 5.000.000,00
 
 t) Ampliação da Escola Estadual Governador Gilberto Mestrinho no Município de Parintins CR$ 5.000.000,00 CR$ 365.500.000,00
 
@@ -193,13 +193,13 @@ Programa de Trabalho da Secretária de Estado da Produção Rural e Assuntos Fun
 
 a) Aquisição de insumos, implementos e equipamentos agrícolas destinados as Comunidades Rurais de: . Betânia (Stº Antônio do Içá) CR$ 1.000.000,00 . Juí (Stº Antônio do içá) CR$ 1.000.000,00 . São Paulo de Olivença CR$ 1.000.000,00 . Amaturá CR$ 1.000.000,00 . Anori CR$ 7.000.000,00 . Tonantins CR$ 1.000.000,00 . Caapiranga CR$ 2.000.000,00 . Ipixuna CR$ 6.000.000,00 . Guajará CR$ 2.000.000,00 . Iranduba CR$ 6.000.000,00 . Cacau Pirera CR$ 6.000.000,00 . Tabatinga CR$ 6.500.000,00 . Beruri CR$ 1.000.000,00 . Envira CR$ 3.000.000,00 . Nova Olinda do Norte CR$ 5.000.000,00 . Parintins CR$ 5.000.000,00
 
-b) Aquisição de equipamentos para irrigação e pulverização destinados as Comunidades Ru-rais de Autazes CR$ 2.800.000,00 CR$ 57.300.000,00
+b) Aquisição de equipamentos para irrigação e pulverização destinados as Comunidades Rurais de Autazes CR$ 2.800.000,00 CR$ 57.300.000,00
 
 XI - Na verba consignada ao Projeto, código 04.14.078.3073, Infra estruturação das comunidades Rurais integrante do Programa de Trabalho da Secretaria de Estado da Produção Rural e Assuntos Fundiários, destaque-se:
 
 a) Aquisição de um Grupo Gerador para as Comunidades Rurais: . Belo Monte CR$ 5.000.000,00 . Beruri CR$ 1.500.000,00 . São Gabriel da Cachoeira CR$ 6.000.000,00 . Barcelos CR$ 6.000.000,00 . Boa Vista CR$ 2.500.000,00 . Matupirizinho CR$ 2.500.000,00 . Bracinho CR$ 2.500.000,00 . Braço Grande CR$ 2.500.000,00 . Repartimento CR$ 2.500.000,00 . Amparo CR$ 2.500.000,00 . Delicia CR$ 3.000.000,00 CR$ 36.500.000,00
 
-XII - Na verba alocada ao Projeto 04.14.080.3075, Incentivos à Produção de Grãos e Olerícolas do programa da Secretaria de Estado da Produção Rural e Assuntos Fundiários, destinar recursos para instalação de silos para armazenamen-to e formação de estoques reguladores no Municípios de Apuí CR$ 5.000.000,00
+XII - Na verba alocada ao Projeto 04.14.080.3075, Incentivos à Produção de Grãos e Olerícolas do programa da Secretaria de Estado da Produção Rural e Assuntos Fundiários, destinar recursos para instalação de silos para armazenamento e formação de estoques reguladores no Municípios de Apuí CR$ 5.000.000,00
 
 XIII - Na verba preservada ao Projeto 04.18.112.3091, Exposição Feiras Agropecuárias no Estado do Amazonas, do programa da Secretária de Estado da Produção Rural e Assuntos Fundiários, destacar:
 
@@ -209,7 +209,7 @@ b) Exposição Agropecuária de Urucará CR$ 2.000.000,00
 
 c) Exposição Agropecuária de Itacoatiara CR$ 2.000.000,00 CR$ 8.000.000,00
 
-XIV - Na verba destinada ao Projeto 11.65.363.3109, Projetos a cargo da EMANTUR que integra o Programa de Trabalho da Secretaria de Estado da Eco-nomia, Fazenda e Turismo, Subprojeto 11.39.183.3339.000, Desenvolvimento Turístico do Interior ficam destacados os seguinte subprojetos e valores:
+XIV - Na verba destinada ao Projeto 11.65.363.3109, Projetos a cargo da EMANTUR que integra o Programa de Trabalho da Secretaria de Estado da Economia, Fazenda e Turismo, Subprojeto 11.39.183.3339.000, Desenvolvimento Turístico do Interior ficam destacados os seguinte subprojetos e valores:
 
 a) Realização do XII Festival universitário CR$ 2.000.000,00
 
@@ -241,9 +241,9 @@ CR$ 16.000.000,00
 
 XVII - Na verba consignada ao Projeto, código 16.88.537.3117 , Construção e ou Pavimentação de Rodovias do Programa da Secretaria de Transportes e Obras, priorizar recursos para o asfaltamento da Estrada que liga o Município de Novo Aripuanã ao Município de Apuí CR$ 7.500.000,00
 
-XVIII - Na verba destinada ao Projeto 16.87.523.3122, Construção Recuperação e ou Melhoramento de Pistas de Pouso, no Programa de Trabalho da Secre-taria de Estado dos Transportes e Obras, destacar recursos para os seguintes investimentos:
+XVIII - Na verba destinada ao Projeto 16.87.523.3122, Construção Recuperação e ou Melhoramento de Pistas de Pouso, no Programa de Trabalho da Secretaria de Estado dos Transportes e Obras, destacar recursos para os seguintes investimentos:
 
-a) Recuperação dos Aeroportos e Pistas de Pou-so das sedes Municipais de: . Barcelos CR$ 10.000.000,00 . Eirunepé CR$ 20.000.000,00 . Silves CR$ 10.000.000,00 . Tabatinga CR$ 2.000.000,00 . São Paulo de Olivença CR$ 2.000.000,00
+a) Recuperação dos Aeroportos e Pistas de Pouso das sedes Municipais de: . Barcelos CR$ 10.000.000,00 . Eirunepé CR$ 20.000.000,00 . Silves CR$ 10.000.000,00 . Tabatinga CR$ 2.000.000,00 . São Paulo de Olivença CR$ 2.000.000,00
 
 b) Ampliação das Obras do Aeroporto e construção de Estação de Passageiros na sede de Fonte Boa CR$ 15.000.000,00 CR$ 59.000.000,00
 
@@ -253,11 +253,11 @@ a) Construção, Restauração e/ou Melhoramento das vicinais, trechos: . Caraua
 
 . Barcelos - Caurés CR$ 11.500.000,00 . Comunidade Nova Vida - AM-10 (Itacoatiara) CR$ 20.000.000,00 . Lago Canaçari -AM-10 (Itacoatiara/Silves) CR$ 10.000.000,00 . São Geraldo - Santo Antônio (Itacoatiara) CR$ 10.000.000,00 . Labrea - Humaitá CR$ 40.000.000,00 . Nova Olinda do Norte - Curupira CR$ 1.500.000,00 . Nova Olinda do Norte - Uruná CR$ 1.500.000,00 . Nova Olinda do Norte - Uruçacanga CR$ 2.000.000,00 . Coari - Mamiá CR$ 2.500.000,00 . Fontenelle - Comunidade do Lago do Moura CR$ 3.000.000,00 . Manicoré - Rio Atininga CR$ 10.000.000,00
 
-b) Recuperação e Melhoramento das Estradas vi-cinais dos Municípios: . Urucará CR$ 15.000.000,00 . Sts Antônio do Içá CR$ 3.000.000,00 . Careiro da Várzea CR$ 14.000.000,00
+b) Recuperação e Melhoramento das Estradas vicinais dos Municípios: . Urucará CR$ 15.000.000,00 . Sts Antônio do Içá CR$ 3.000.000,00 . Careiro da Várzea CR$ 14.000.000,00
 
-c) Complementação e Recuperação das Estradas vicinais da BR-317 em Território do Amazo-nas CR$1.000.000.000,00 CR$ 1.157.000,000,00
+c) Complementação e Recuperação das Estradas vicinais da BR-317 em Território do Amazonas CR$1.000.000.000,00 CR$ 1.157.000,000,00
 
-XX - Na verba alocada para o Projeto 16.90.562.3125.000 - Construção, Ampliação e/ou Recuperação de Portos e Terminais Fluviais nos Municípios, prio-rizar:
+XX - Na verba alocada para o Projeto 16.90.562.3125.000 - Construção, Ampliação e/ou Recuperação de Portos e Terminais Fluviais nos Municípios, priorizar:
 
 a) Recuperação dos Portos de: . Silves CR$ 2.000.000,00 . Barcelos CR$ 2.000.000,00
 
@@ -281,9 +281,9 @@ d) Beruri CR$ 3.000.000,00
 
 e) Nova Olinda do Norte CR$ 15.000.000,00 CR$ 78.000.000,00
 
-XXII - Ainda na verba alocada para Projetos a Cargo do Departamento de Estradas de Rodagem do Amazonas, subprojeto, código 16.88.534.3358, Constru-ção de Estradas Vicinais, priorizar os investimentos:
+XXII - Ainda na verba alocada para Projetos a Cargo do Departamento de Estradas de Rodagem do Amazonas, subprojeto, código 16.88.534.3358, Construção de Estradas Vicinais, priorizar os investimentos:
 
-a) Construção de Estadas vicinais no Distri-to de Campinas
+a) Construção de Estadas vicinais no Distrito de Campinas
 
 do Norte em Manacapuru CR$ 5.000.000,00
 
@@ -303,7 +303,7 @@ XXIV - Na verba consignada ao Projeto código 16.91.575.3130, Melhoramento e Pav
 
 a) Pavimentação Urbana das sedes Municipais: . Itacoatiara CR$ 50.000.000,00 . Boa Vista do Ramos CR$ 20.000.000,00 . Eirunepé CR$ 30.000.000,00 . Tefé CR$ 10.000.000,00 . Barcelos CR$ 20.000.000,00 . Silves CR$ 10.000.000,00 . Novo Aripuanã CR$ 20.000.000,00 CR$ 160.000.000,00
 
-XXV - Verba consignada ao Projeto código 06.30.174.3142.000, Construção e Aparelhamento de Delegacias Distritais, destacar recursos para a implanta-ção da Delegacia do Meio Ambiente no Município de Manaus
+XXV - Verba consignada ao Projeto código 06.30.174.3142.000, Construção e Aparelhamento de Delegacias Distritais, destacar recursos para a implantação da Delegacia do Meio Ambiente no Município de Manaus
 
 CR$ 5.000.000,00
 
@@ -311,7 +311,7 @@ XXVI - Na verba alocada ao Projeto 15.41.185.3328, Construção e Aparelhamento 
 
 XXVII - Na mesma verba priorizar os investimentos:
 
-a) Reaparelhamento das Creches sediadas nas lo-calidades: . Tapauá CR$ 2.000.000,00 . Iranduba CR$ 1.500.000,00 CR$ 7.000.000,00
+a) Reaparelhamento das Creches sediadas nas localidades: . Tapauá CR$ 2.000.000,00 . Iranduba CR$ 1.500.000,00 CR$ 7.000.000,00
 
 XXVIII - Na verba consignada ao Projeto, 04.15.089.3333, Projeto de Apoio a Pesca que integra o Programa de Trabalho da Secretaria de Estado da Produção Rural e Assuntos Fundiários, destinar recursos para a instalação de um Terminal Pesqueiro em Iranduba CR$ 4.000.000,00
 
@@ -321,7 +321,7 @@ a) Construção de uma Escola de 1º e 2º Graus na sede de Manaquiri CR$ 20.000
 
 b) Recuperação de Escolas da Rede Estadual em Nova Olinda do Norte CR$ 1.500.000,00 CR$ 21.500.000,00
 
-XXX - Na verba reservada ao projeto, código 13.75.428.3370, Cons-trução, ampliação e/ou Recuperação de
+XXX - Na verba reservada ao projeto, código 13.75.428.3370, Construção, ampliação e/ou Recuperação de
 
 Unidades de Saúde, que integra o Programa de Trabalho da Secretaria de Estado dos Transportes e Obras, priorizar:
 
@@ -331,11 +331,11 @@ b) Construção de Posto Medico na Comunidade de Belo Monte, na Zona Rural do Mu
 
 c) Conclusão das Obras e Aparelhamento da Unidade Mista do Município de Anamã CR$ 74.000.000,00
 
-d) Instalação de dois Postos de Saúde nas Comu-nidades do Município de Manicoré: . Boa Vista CR$ 5.000.000,00 . Barreira do Matupiri CR$ 5.000.000,00 . Verdum CR$ 5.000.000,00 . Capanã Grande CR$ 8.000.000,00 . Capanãzinho CR$ 8.000.000,00
+d) Instalação de dois Postos de Saúde nas Comunidades do Município de Manicoré: . Boa Vista CR$ 5.000.000,00 . Barreira do Matupiri CR$ 5.000.000,00 . Verdum CR$ 5.000.000,00 . Capanã Grande CR$ 8.000.000,00 . Capanãzinho CR$ 8.000.000,00
 
 e) Reforma e Ampliação da Unidade Hospitalar de Nova Olinda do Norte CR$ 1.900.000,00
 
-f) Construção de dois Postos de Saúde nas Comu-nidades do Careiro da várzea CR$ 5.000.000,00
+f) Construção de dois Postos de Saúde nas Comunidades do Careiro da várzea CR$ 5.000.000,00
 
 CR$ 118.900.000,00
 
@@ -381,7 +381,7 @@ t) Construção de 4 (quatro) poços artesianos na Cidade de Manicoré CR$ 12.00
 
 u) Construção de poços artesianos no Municipio de Beruri, sendo: 3 (três) na Zona Rural e 4 (quatro) na Zona Urbana CR$ 22.000.000,00 CR$ 152.700.000,00
 
-XXXII - DA verba consignada ao Projeto, código 03.09.020.3382 , Realização de Eventos de Interesse do Desenvolvimento Econômico Social, destinar re- cursos para a realização da Feira de Cultura e Negócios dos Municípios do Estado do Amazonas CR$ 5.000.000,00
+XXXII - DA verba consignada ao Projeto, código 03.09.020.3382 , Realização de Eventos de Interesse do Desenvolvimento Econômico Social, destinar recursos para a realização da Feira de Cultura e Negócios dos Municípios do Estado do Amazonas CR$ 5.000.000,00
 
 XXXIII - Na verba destinada ao Projeto 04.16.096.3469, Construção de Feiras Cobertas no Estado do Amazonas, do Programa de Trabalho da SETRAN, priorizar a construção de uma Feira Coberta para uso dos Produtores Rurais de: . Manicoré CR$ 4.000.000,00 . Itacoatiara CR$ 2.000.000,00 . Silves CR$ 2.000.000,00 . Pauini CR$ 1.000.000,00 CR$ 9.000.000,00
 
@@ -397,15 +397,15 @@ c) Realização do Festival Estudantil da Cultura, com premiações de todas as 
 
 CR$ 5.500.000,00
 
-XXXVI - Na verba consignada à Atividade 08.46.228.4434, Manutenção de Desportos e Lazer para a Comunidade, que integra o Programa de Trabalho da Secretaria de Estado da Educação, Cultura e Desportos, destaque-se recurso para a rea-lização da Olimpíada Estudantil do Amazonas CR$ 1.000.000,00
+XXXVI - Na verba consignada à Atividade 08.46.228.4434, Manutenção de Desportos e Lazer para a Comunidade, que integra o Programa de Trabalho da Secretaria de Estado da Educação, Cultura e Desportos, destaque-se recurso para a realização da Olimpíada Estudantil do Amazonas CR$ 1.000.000,00
 
-**Art. 5º** - Remaneja recursos para o Projeto 04.14.078.3073, Infra estruturação das Comunidades Rurais, que integra o Programa de Trabalho da Secretaria de Estado da Produção Rural e Assuntos Fundiários, tendo como contrapartida o mesmo valor, fonte 21, anulado do Projeto 09.051.035.3017, Contribuição para Eletri-ficação no Interior do Estado CR$ 50.000.000,00
+**Art. 5º** - Remaneja recursos para o Projeto 04.14.078.3073, Infra estruturação das Comunidades Rurais, que integra o Programa de Trabalho da Secretaria de Estado da Produção Rural e Assuntos Fundiários, tendo como contrapartida o mesmo valor, fonte 21, anulado do Projeto 09.051.035.3017, Contribuição para Eletrificação no Interior do Estado CR$ 50.000.000,00
 
-**Art. 6º** - Reforça a verba alocada no Projeto 04.14.075.3072, Insumos e Implementos Agropecuários, que compõe o Programa de Trabalho da Secretaria de Estado da Produção Rural e Assuntos Fundiários, tendo como contrapartida o mesmo va-lor, fonte 21, anulado do Projeto 09.51.035.3017, Eletrificação do Interior do Estado C R $ 150.000.000,00
+**Art. 6º** - Reforça a verba alocada no Projeto 04.14.075.3072, Insumos e Implementos Agropecuários, que compõe o Programa de Trabalho da Secretaria de Estado da Produção Rural e Assuntos Fundiários, tendo como contrapartida o mesmo valor, fonte 21, anulado do Projeto 09.51.035.3017, Eletrificação do Interior do Estado C R $ 150.000.000,00
 
-**Art. 7º** - Suprima-se do Programa de Trabalho da Secretaria de Estado da Economia, Fazenda e Turismo, o Projeto 08.44.207.3479, Operacionalização do Projeto de Dinâmica das Políticas Econômicas e Sociais à Cargo do ISAE/FGV, remanejando-se a verba para reforço do Programa de Saúde a cargo da SESAU, no va-lor de C R $ 2.000.000,00
+**Art. 7º** - Suprima-se do Programa de Trabalho da Secretaria de Estado da Economia, Fazenda e Turismo, o Projeto 08.44.207.3479, Operacionalização do Projeto de Dinâmica das Políticas Econômicas e Sociais à Cargo do ISAE/FGV, remanejando-se a verba para reforço do Programa de Saúde a cargo da SESAU, no valor de C R $ 2.000.000,00
 
-**Art. 8º** - Reforça a verba alocada no Projeto 13.76.447.3371, Construção e/ou Recuperação de Poços Artesianos e Semi-Artesianos, tendo como con-trapartida, no mesmo valor, Fonte 21, alocada no Projeto 03.07.025.3116, Construção, Ampliação e/ou Recuperação de Prédios Públicos Estaduais CR$ 150.000.000,00
+**Art. 8º** - Reforça a verba alocada no Projeto 13.76.447.3371, Construção e/ou Recuperação de Poços Artesianos e Semi-Artesianos, tendo como contrapartida, no mesmo valor, Fonte 21, alocada no Projeto 03.07.025.3116, Construção, Ampliação e/ou Recuperação de Prédios Públicos Estaduais CR$ 150.000.000,00
 
 **Art. 9º** - No curso da execução orçamentária, fica o Poder Executivo autorizado:
 
@@ -423,7 +423,7 @@ II - a criar, através de Decretos, projetos e/ou atividades, elementos, subelem
 
 **§ 3º** - O pagamento de despesas com endividamento não poderão exceder, no exercício, o correspondente a 15% da receita tributária efetivamente realizada.
 
-**Art. 10** - Fica o Poder Executivo autorizado a corrigir por de-creto, o presente Orçamento com vista a manutenção do equilíbrio orçamentário e financeiro do mesmo deflacionando ou inflacionando as dotações, quando isso se fi-zer necessário.
+**Art. 10** - Fica o Poder Executivo autorizado a corrigir por decreto, o presente Orçamento com vista a manutenção do equilíbrio orçamentário e financeiro do mesmo deflacionando ou inflacionando as dotações, quando isso se fizer necessário.
 
 **Art. 11** - Os Orçamentos-Programas das Entidades da Administração Indireta, discriminarão as despesas que correrão à conta de seus recursos próprios, convênios e transferências do Tesouro Estadual, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado, contendo as discriminações por funções, programas,
 

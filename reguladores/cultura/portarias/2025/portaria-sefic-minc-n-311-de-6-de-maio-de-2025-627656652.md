@@ -702,7 +702,7 @@ Resumo do Projeto: O projeto refere-se manutenção das atividades do Instituto 
 
 ÁREA: 1 ARTES CêNICAS (Artigo 18 , § 1º )
 
-251780 - XVI Festival de Quadrilhas Juninas do Jardim AmÃ©rica
+251780 - XVI Festival de Quadrilhas Juninas do Jardim América
 
 ASSOCIACAO DE MORADORES E AMIGOS DO JARDIM AMERICA E BAIRROS VIZINHOS
 

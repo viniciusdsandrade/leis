@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2187"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2124/text"
 sha256_fonte: "af17008b74572bb5cffb9e8b4766d5e8d1353ad44efe564209f182a9fa2cd410"
-sha256_texto: "7260d0348e8297c7d8f43daaa428dc299102b2a543bfe5912e1bb29ab2d3dd95"
+sha256_texto: "ee7d3967b3496003a1c1a8ecd4525def74b9bc79f6de5bcade58759610d7b019"
 capturado_em_fonte: "2026-10-27T21:50:04.623712-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -26,7 +26,7 @@ DECLARA DE UTILIDADE PUBLICA O CONSELHO DE MORADORES DO ROSÁRIO, DESTE MUNICÍP
 
 Art. 1º.
 
-Fica declarado de utilidade publi­ca o Conselho de Maradores de Rosário, deste Município, com sede à Rua Armando José da Silva, no Loteamento Nossa Senhora do Rosário.
+Fica declarado de utilidade publica o Conselho de Maradores de Rosário, deste Município, com sede à Rua Armando José da Silva, no Loteamento Nossa Senhora do Rosário.
 
 
 Art. 2º.

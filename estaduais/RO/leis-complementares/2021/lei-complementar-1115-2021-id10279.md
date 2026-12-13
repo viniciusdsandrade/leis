@@ -121,7 +121,7 @@ VII - demais vantagens definidas em Lei.
 
 **Art. 11.** Os adicionais e vantagens adquiridas em razão do tempo de serviço comporão rubrica específica na remuneração, sendo reajustadas na mesma data.
 
-**Art. 12.** O adicional de qualificação profissional será concedido aos servidores ocupantes do cargo de Analista Contábil pertencentes ao Quadro de Pessoal da Contabilidade Geral do Estado, pós- graduação latu ou stricto sensu, com duração mínima de 360h (trezentos e sessenta horas), mestrado e doutorado, com percentuais incidentes sobre a referência salarial a que estiver alocado o servidor:
+**Art. 12.** O adicional de qualificação profissional será concedido aos servidores ocupantes do cargo de Analista Contábil pertencentes ao Quadro de Pessoal da Contabilidade Geral do Estado, pós-graduação latu ou stricto sensu, com duração mínima de 360h (trezentos e sessenta horas), mestrado e doutorado, com percentuais incidentes sobre a referência salarial a que estiver alocado o servidor:
 
 I - pós-graduação: 15% (quinze por cento) do vencimento da referência atual; https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=254752… 3/7
 

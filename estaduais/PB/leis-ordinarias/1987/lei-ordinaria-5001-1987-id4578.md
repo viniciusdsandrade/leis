@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - A renegociação das dívidas será processa da mediante financiamento junto ao Banco do Brasil S/A, nos termos dalei Federal n° 7.614, de 14 de julho de 1987 e do Voto n° 340/87, do Conse - lho Monetário Nacional.
 
-**Art. 29** - Para renegociação das dívidas de que trata o ar- tigo anterior, fica o Governo do Estado autorizado a oferecer como garan tia quotas do Fundo de Participação dos Estados - FPE e do Imposto sobre Circulação de Mercadorias - ICM.
+**Art. 29** - Para renegociação das dívidas de que trata o artigo anterior, fica o Governo do Estado autorizado a oferecer como garan tia quotas do Fundo de Participação dos Estados - FPE e do Imposto sobre Circulação de Mercadorias - ICM.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica- ção, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+**Art. 39** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 PUBLICADO NO D. OFICIAL 1 10 88 EmC
 

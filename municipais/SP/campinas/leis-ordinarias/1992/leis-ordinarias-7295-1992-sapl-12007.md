@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12007"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12007/12007_texto_integral.pdf"
 sha256_fonte: "4b4a951771168b40318ada6ff438f2979545754bf61670456de2de4bac830d19"
-sha256_texto: "86acb26d2ce78e2afc0a3cd08f9637cf88322f98fd15f946512b450c645109cf"
+sha256_texto: "9e106c20d04a82b299fb4f3fde685da86a676d5d429e584ee7ca47e00d5ba22c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA JOSÉ OCTAVIANO SOARES” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMP
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA JOSÉ OCTAVIANO SOARES” a Rua 08 do arruamento Recanto do Sol II, com início na Avenida Ruy Rodriguez e término na Rua 03 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA JOSÉ OCTAVIANO SOARES” a Rua 08 do arruamento Recanto do Sol II, com início na Avenida Ruy Rodriguez e término na Rua 03 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 24 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

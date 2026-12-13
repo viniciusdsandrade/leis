@@ -28,7 +28,7 @@ II - Cliente 2 de liquidante: a)residente, pessoa física - código 00.21; b)res
 
 III - Cliente 1 de não-liquidante: a)residente, pessoa física - código 00.31; b)residente, pessoa jurídica não-financeira com IR - código 00.32; c)residente, pessoa jurídica não-financeira sem IR - código 00.35; d)residente, fundo de investimento ou entidade assemelhada - código 00.66; e)residente, regime próprio de previdência social de servidor público - código 00.65; f)residente, vinculação/desvinculação de títulos de pessoa jurídica financeira - código 00.36; g)não-residente, pessoa física - código 00.34; h)não-residente, pessoa jurídica não-financeira - código 00.37; i)não-residente, pessoa jurídica financeira - código 00.38; j)não-residente, fundo de investimento ou entidade assemelhada - código 00.67; e k)não-residente, demais investidores institucionais, inclusive fundos de pensão - código 00.39.
 
-2. Nos termos da legislação, consideram-se investidores não- residentes as pessoas físicas ou jurídicas e os fundos ou outras entidades de investimento coletivo com residência, sede ou domicílio no exterior.
+2. Nos termos da legislação, consideram-se investidores não-residentes as pessoas físicas ou jurídicas e os fundos ou outras entidades de investimento coletivo com residência, sede ou domicílio no exterior.
 
 3. Nas contas de clientes - salvo as relativas ao Convênio DPVAT (Seguro Obrigatório de Danos Pessoais causados por Veículos Automotores de Vias Terrestres) - é vedada a custódia de títulos de propriedade de participante titular de conta individualizada no sistema e de entidade obrigada, por norma de órgão regulador, a ter conta individualizada no sistema.
 

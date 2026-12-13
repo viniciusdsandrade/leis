@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002625
 
-Divulga inclusoes de codigos no Regula- mento sobre Contratos de Cambio e Clas- sificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
+Divulga inclusoes de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
 
-Levamos ao conhecimento dos interessados que, com base no disposto no artigo 4. da Circular n. 2.231, de 25.09.92, estamos incluindo no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), co- digo de grupo para classificacao das operacoes de cambio de exporta- cao com pre-pagamento superior a 360 dias.
+Levamos ao conhecimento dos interessados que, com base no disposto no artigo 4. da Circular n. 2.231, de 25.09.92, estamos incluindo no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), codigo de grupo para classificacao das operacoes de cambio de exporta- cao com pre-pagamento superior a 360 dias.
 
 2. Encontram-se anexas as folhas necessarias a atualiza- cao do citado Regulamento.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 14 de fevereiro de 1996.
 
@@ -32,7 +32,7 @@ DEPARTAMENTO DE CAMBIO
 
 Jose Maria Ferreira de Carvalho Chefe
 
-Nota: As folhas de atualizacao a que se refere esta Carta-Circular serao encaminhadas aos assinantes da Consolidacao das Normas Cambiais - CNC. Publicam-se a seguir as partes alteradas do ma- nual.
+Nota: As folhas de atualizacao a que se refere esta Carta-Circular serao encaminhadas aos assinantes da Consolidacao das Normas Cambiais - CNC. Publicam-se a seguir as partes alteradas do manual.
 
 CONSOLIDACAO DAS NORMAS CAMBIAIS CAPITULO: Contrato de Cambio - 1 TITULO : Natureza da Operacao - 14
 

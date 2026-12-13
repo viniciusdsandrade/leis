@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/36386"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36386/36386_texto_integral.pdf"
 sha256_fonte: "7e61f45b14cb802e36a420ea1083d250dc658fbe47d3b8372da9c1bd80d25ac5"
-sha256_texto: "098d09fa97c045c46f1f6438b52b23c7c9b64d1777ad43e8fe0af67e544751a3"
+sha256_texto: "b92a6f45d9d9a52742d4a10c76034925ff70ae7a9ad0024c31b4df229569a0a1"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ DISPÕE DO REGISTRO SOBRE O SURGIMENTO DE DEFICIÊNCIAS ADQUIRIDAS OU CONGÊNITA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica instituído o registro sobre o surgimento de deﬁciências adquiridas ou congênitas, pelos hospitais, maternidades e outros órgãos de saúde, públicos e / ou privados, do Município de Campinas.
+**Art. 1º** - Fica instituído o registro sobre o surgimento de deficiências adquiridas ou congênitas, pelos hospitais, maternidades e outros órgãos de saúde, públicos e / ou privados, do Município de Campinas.
 
-**§ 1º** - As ﬁnalidades deﬁnidas no caput deste artigo serão arquivadas através da criação de um sistema informatizado, a ser desenvolvido e implantado para reunir as informações de identiﬁcação e localização do deﬁciente.
+**§ 1º** - As finalidades definidas no caput deste artigo serão arquivadas através da criação de um sistema informatizado, a ser desenvolvido e implantado para reunir as informações de identificação e localização do deficiente.
 
-**§ 2º** - Os dados levados a arquivo deverão ser colhidos e descritos pelo médico responsável do paciente, ao preencher formulário, com os seguintes campos mínimos obrigatórios acerca do deﬁciente:
+**§ 2º** - Os dados levados a arquivo deverão ser colhidos e descritos pelo médico responsável do paciente, ao preencher formulário, com os seguintes campos mínimos obrigatórios acerca do deficiente:
 
 a) nome completo;
 
@@ -41,13 +41,13 @@ e) e-mail;
 
 f) nomes dos responsáveis;
 
-g) origem da deﬁciência e se é permanente ou não;
+g) origem da deficiência e se é permanente ou não;
 
-h) identiﬁcar o código internacional de doenças - CID da deﬁciência;
+h) identificar o código internacional de doenças - CID da deficiência;
 
-i) nome completo do médico, respectivo CRM e endereço proﬁssional.
+i) nome completo do médico, respectivo CRM e endereço profissional.
 
-**§ 3º** - Outros dados de identiﬁ cação do paciente poderão ser identiﬁcados e somados aos das alíneas do artigo 1º, quando da regulamentação da presente lei.
+**§ 3º** - Outros dados de identificação do paciente poderão ser identificados e somados aos das alíneas do artigo 1º, quando da regulamentação da presente lei.
 
 **Art. 2º** - O Poder Executivo regulamentará a presente lei no prazo máximo de 180 (cento e oitenta) dias após a data de publicação.
 

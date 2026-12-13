@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:PREFEITURA MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/8029"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8029/8029_texto_integral.pdf"
 sha256_fonte: "0ac073512a4a6984978d320193e19bcdb4b92580c2d147f930ae0a974c848714"
-sha256_texto: "699980535cd0954ed47d718e0df0e83e000126077f9f4aae013e6248468f5ac3"
+sha256_texto: "192f26f9ad041bfe43f00b9fb57176ad6df36da51664ad2a0c120138bfaaac02"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI N°. 12.232 DE 12 DE ABRIL DE 2005 REVOGA AS LEIS QUE DENOMINAM VIAS PÚBLIC
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Ficam revogadas as seguintes leis que denominam vias públicas do loteamento Jardim Barcelona:
+**Art. 1º** - Ficam revogadas as seguintes leis que denominam vias públicas do loteamento Jardim Barcelona:
 
 I – Lei n° 10.007, de 19 de março de 1999, que denomina a Rua Hoberaldo Nivaldo Batuira Tournieux;
 

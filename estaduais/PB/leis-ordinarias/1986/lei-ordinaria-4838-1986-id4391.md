@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.838 , de 08 de de 1986 julho Reconhece de utilidade pú blica a Academia de Letras de Cam- pina Grande - Casa "Afonso Campos".
+LEI N.° 4.838 , de 08 de de 1986 julho Reconhece de utilidade pú blica a Academia de Letras de Campina Grande - Casa "Afonso Campos".
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

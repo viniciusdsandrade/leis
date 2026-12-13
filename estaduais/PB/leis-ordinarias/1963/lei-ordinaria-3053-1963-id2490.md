@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - É aberto à Secretaria das Finanças o crédito espe cial de sete milhões de cruzeiros (Cr$ 7.000.000,00), destinado a atender, no corrente exercício, a despesas vinculadas à subconsignação "Substituições", no Ministério Público, cuja dotação, no Orçamento vigente, se acha praticamente es gotada.
 
-**Art. 2º** - Esta Lei entrara em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75? da Proclamação da República.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75? da Proclamação da República.

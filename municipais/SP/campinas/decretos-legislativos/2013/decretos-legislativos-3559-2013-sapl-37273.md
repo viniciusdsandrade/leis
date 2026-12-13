@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARMO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37273"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37273/37273_texto_integral.pdf"
 sha256_fonte: "37711fff26c024ada156a93f78882bb7f38cb40191a06ada87f3c342078b3909"
-sha256_texto: "69fc5f85f73f9ed2065b921be7a4f5aff34f1fd57099a83680e370b6f0f0041c"
+sha256_texto: "e9de8382717834705ff3b9c01638460451d0f0aefa34a37857f0f34b7607289d"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedida ‘Medalha Arautos da Paz’ a Alício Rocha, por ter se destacado de forma exemplar no trabalho em defesa da vida e da paz.
 
-**Art. 2º** Ao homenageado será entregue medalha conforme especiﬁ cações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue medalha conforme especificações do art. 17 da Resolução n. 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

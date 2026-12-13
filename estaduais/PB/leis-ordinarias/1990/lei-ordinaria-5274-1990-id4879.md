@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública a Fundação Hospitala r "Pedro Viana da Costa",
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecid a de Utilidade Pública a Fun- dação Hospitala r "Pedro Viana da Costa", de Cuité-Pb.
+**Art. 19** - Fica reconhecid a de Utilidade Pública a Fundação Hospitala r "Pedro Viana da Costa", de Cuité-Pb.
 
 **Art. 20** - Revogam-s e as disposiçõ es em contrário .
 
-**Art. 39** - Esta Lei entrará em vigor na data da sua pu- blicação.
+**Art. 39** - Esta Lei entrará em vigor na data da sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 18 de maio de 1990; 1020 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de maio de 1990; 1020 da Proclamaç ão da República .
 
 · - - - - '~ !''--.>< "2·~ /)11 ~.·L TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

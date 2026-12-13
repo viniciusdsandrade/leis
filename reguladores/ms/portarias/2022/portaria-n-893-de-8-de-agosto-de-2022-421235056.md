@@ -29,7 +29,7 @@ CNPJ: 17.226.044/0001-37
 
 Município/UF: Belo Horizonte/MG .
 
-Título do projeto: Integração e qualificação da equipe para melhor atendimento aos pacientes do Hospital Paulo de Tarso
+Título do projeto: “Integração e qualificação da equipe para melhor atendimento aos pacientes do Hospital Paulo de Tarso”
 
 Órgão responsável pela análise: Secretaria de Gestão do Trabalho e da Educação na Saúde do Ministério da Saúde (SGTES/MS).
 

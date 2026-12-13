@@ -79,7 +79,7 @@ art. 65, inciso IX da Constituição Estadual. (+ RE nº 397/2018.)
 
 **Art. 3º** No primeiro ano de cada legislatura, os candidatos diplomados Deputados estaduais, reunir-se-ão em sessão preparatória, no dia 1º de fevereiro às 14 horas, no edifício sede da Assembleia.
 
-**§1º** Assumirá a direção dos trabalhos o último Presidente se reeleito Deputado e, na sua falta, sucessivamente, o que haja exercido mais recentemente e em caráter efetivo, a presidência, a vice- presidência ou as secretarias. Na falta de todos estes, a presidência será exercida pelo Deputado com maior número de legislaturas, persistindo, o mais idoso.
+**§1º** Assumirá a direção dos trabalhos o último Presidente se reeleito Deputado e, na sua falta, sucessivamente, o que haja exercido mais recentemente e em caráter efetivo, a presidência, a vice-presidência ou as secretarias. Na falta de todos estes, a presidência será exercida pelo Deputado com maior número de legislaturas, persistindo, o mais idoso.
 
 **§ 2º** Aberta a sessão, o Presidente convidará dois Deputados, de partidos diferentes, dentre as maiores bancadas, para servirem de Secretários, determinando a esses que procedam ao recolhimento dos diplomas e das declarações de bens e de nome parlamentar dos Deputados diplomados, findo o que, será suspenso a sessão pelo tempo necessário à organização das listas nominal, em ordem alfabética e por legenda.
 
@@ -139,7 +139,7 @@ XI - suspensão da sessão para lavratura da ata sucinta; e (+ RE nº 175/2010.)
 
 XII - reabertura da sessão com a leitura e aprovação da ata da sessão. (+ RE nº 175/2010.)
 
-**Art. 6º.** Para o segundo biênio da legislatura, a eleição da Mesa Diretora ocorrerá no ano anterior ao do tér- mino do mandato da Mesa Diretora do primeiro biênio, a partir do mês de outubro, em sessão específica, mediante convocação do Presidente em sessão ou por meio de expediente que comprove a sua regularidade, observadas as disposições pertinentes a esta seção. ( RE nº 594/2024)
+**Art. 6º.** Para o segundo biênio da legislatura, a eleição da Mesa Diretora ocorrerá no ano anterior ao do término do mandato da Mesa Diretora do primeiro biênio, a partir do mês de outubro, em sessão específica, mediante convocação do Presidente em sessão ou por meio de expediente que comprove a sua regularidade, observadas as disposições pertinentes a esta seção. ( RE nº 594/2024)
 
 **Art. 7º** De cada uma das sessões preparatórias será lavrada uma ata, contendo sucinta exposição das ocorrências, a qual será submetida à aprovação da Assembleia.
 
@@ -447,7 +447,7 @@ II - temporárias, as criadas para apreciar determinado assunto, que se extingue
 
 **Art.22.** A ALE-RO, depois de eleita a Mesa Diretora, organizará as Comissões Permanentes 5 (cinco) dias após o início da legislatura para o primeiro biênio e, para o segundo biênio, 5 (cinco) dias após a posse dos membros da Mesa Diretora. ( RE nº608/2025.)
 
-**Art. 23.** Os membros das Comissões serão nomeados por ato do Presidente da Assembleia, mediante indica- ção dos líderes de bancada ou bloco parlamentar, e publicado no Diário Oficial da Casa. ( RE nº 177/2011.)
+**Art. 23.** Os membros das Comissões serão nomeados por ato do Presidente da Assembleia, mediante indicação dos líderes de bancada ou bloco parlamentar, e publicado no Diário Oficial da Casa. ( RE nº 177/2011.)
 
 **§ 1º** Nas Comissões Permanentes e Temporárias em que participar, cada bancada ou bloco terá até dois suplentes, que serão classificados por numeração ordinal.
 
@@ -579,13 +579,13 @@ i) resolutividade. (+ RE nº 300/2015.)
 
 **§ 1º** À Comissão de Constituição e Justiça e de Redação compete: ( RE nº 205/2012.)
 
-I – analisar e emitir parecer quanto aos aspectos constitucionais, legais, regimentais e de técnica legis- lativa e redacional das matérias que lhe forem distribuídas, inclusive aquelas de competência privativa de
+I – analisar e emitir parecer quanto aos aspectos constitucionais, legais, regimentais e de técnica legislativa e redacional das matérias que lhe forem distribuídas, inclusive aquelas de competência privativa de
 
 outras comissões, concluindo por projeto quando cabível, não sendo permitida a emissão de pareceres e
 
 emendas sobre o mérito de projetos de natureza orçamentária, financeira e tributária. ( RE nº 492/2021.)
 
-II - opinar sobre o mérito de matéria que não integre especificamente a competência de outras Comis- sões; (RE nº 205/2012.)
+II - opinar sobre o mérito de matéria que não integre especificamente a competência de outras Comissões; (RE nº 205/2012.)
 
 III - analisar e opinar sobre todos os assuntos de competência privativa do Poder Legislativo; ( RE nº 205/2012.)
 
@@ -597,23 +597,23 @@ VI - opinar sobre recursos regimentais, bem como pedidos de audiência ou consul
 
 VII - ordenar e elaborar a redação final, sem modificar o sentido, de projetos emendados pelo Plenário, exceto os relativos ao plano plurianual, às diretrizes orçamentárias e ao orçamento anual. ( RE nº 205/2012.)
 
-**§ 2°** À Comissão de Finanças, Economia, Tributação, Orçamento e Organização Administrativa com- pete: ( RE nº 323/2015.)
+**§ 2°** À Comissão de Finanças, Economia, Tributação, Orçamento e Organização Administrativa compete: ( RE nº 323/2015.)
 
 I - analisar e emitir parecer aos projetos de leis do plano plurianual, das diretrizes orçamentárias, dos orçamentos anuais e de autorização para abertura de créditos adicionais; ( RE nº 323/2015.)
 
-II - opinar sobre o aspecto financeiro e orçamentário de todas as proposições, inclusive aquelas de competência privativa de outras comissões, desde que influam na despesa ou na receita pública, ou no pa- trimônio do Estado; ( RE nº 323/2015.)
+II - opinar sobre o aspecto financeiro e orçamentário de todas as proposições, inclusive aquelas de competência privativa de outras comissões, desde que influam na despesa ou na receita pública, ou no patrimônio do Estado; ( RE nº 323/2015.)
 
-III - analisar o mérito de matéria tributária e financeira, dívida pública, economia interna, emprésti- mos, acordos e convênios; ( RE nº 323/2015.)
+III - analisar o mérito de matéria tributária e financeira, dívida pública, economia interna, empréstimos, acordos e convênios; ( RE nº 323/2015.)
 
 IV - analisar a prestação de contas do Governo do Estado, elaborando sua redação final; ( RE nº 323/2015.)
 
 V - analisar as contas do Tribunal de Contas do Estado; ( RE nº 323/2015.)
 
-VI - ordenar e elaborar a redação final dos projetos de leis do plano plurianual, das diretrizes orçamen- tárias e dos orçamentos anuais; ( RE nº 323/2015.)
+VI - ordenar e elaborar a redação final dos projetos de leis do plano plurianual, das diretrizes orçamentárias e dos orçamentos anuais; ( RE nº 323/2015.)
 
 VII - elaborar o projeto de lei orçamentária, caso não seja enviado no prazo constitucional; ( RE nº 323/2015.)
 
-VIII - analisar e emitir parecer sobre proposições e assuntos relativos ao serviço público da adminis- tração pública direta e indireta; (+ RE nº 323/2015.)
+VIII - analisar e emitir parecer sobre proposições e assuntos relativos ao serviço público da administração pública direta e indireta; (+ RE nº 323/2015.)
 
 IX - proposições e assuntos pertinentes a regime jurídico, plano de carreira, política salarial, formação, capacitação e aperfeiçoamento dos servidores públicos estaduais; (+ RE nº 323/2015.)
 
@@ -633,11 +633,11 @@ XV - a execução de leis, planos e programas relativos às matérias de sua com
 
 I - opinar sobre os assuntos pertinentes à educação e cultura em geral, política e sistema educacional, em seus aspectos institucionais, estruturais, funcionais e legais; ( RE nº 205/2012.)
 
-II - o mérito de projetos que versem sobre educação, cultura, datas comemorativas e homenagens cívi- cas; ( RE nº 205/2012.)
+II - o mérito de projetos que versem sobre educação, cultura, datas comemorativas e homenagens cívicas; ( RE nº 205/2012.)
 
 III - auxiliar no desenvolvimento cultural, histórico, arqueológico e artístico do Estado; e ( RE nº 205/2012.)
 
-IV - acompanhar e fiscalizar a execução de leis, planos e programas relativos às matérias de sua com- petência. ( RE nº 205/2012.)
+IV - acompanhar e fiscalizar a execução de leis, planos e programas relativos às matérias de sua competência. ( RE nº 205/2012.)
 
 **§ 4º** À Comissão de Saúde, Previdência e Assistência Social compete opinar sobre: ( RE nº 205/2012.)
 
@@ -681,13 +681,13 @@ c) desenvolvimento das atividades extrativistas; ( RE nº 205/2012.)
 
 d) vigilância e defesa sanitária animal e vegetal; ( RE nº 205/2012.)
 
-II - analisar e emitir parecer sobre o mérito de projetos de lei relativos às atividades de agricultura, pe- cuária, pesca e defesa sanitária animal e vegetal; ( RE nº 205/2012.)
+II - analisar e emitir parecer sobre o mérito de projetos de lei relativos às atividades de agricultura, pecuária, pesca e defesa sanitária animal e vegetal; ( RE nº 205/2012.)
 
 III - o mérito de matérias relativas ao crédito rural e ao cooperativismo; ( RE nº 205/2012.)
 
 IV - opinar sobre assuntos pertinentes ao sistema de abastecimento; e ( RE nº 205/2012.)
 
-V - acompanhar e fiscalizar a execução de leis, planos e programas relativos às matérias de sua com- petência. ( RE nº 205/2012.)
+V - acompanhar e fiscalizar a execução de leis, planos e programas relativos às matérias de sua competência. ( RE nº 205/2012.)
 
 **§ 7º** À Comissão de Indústria, Comércio, Ciência e Tecnologia compete: ( RE nº 205/2012.)
 
@@ -699,7 +699,7 @@ b) desenvolvimento empresarial; ( RE nº 205/2012.)
 
 c) pesquisa e desenvolvimento científico e tecnológico; ( RE nº 205/2012.)
 
-II - opinar sobre o mérito de projetos de leis relativos às atividades industriais, comerciais e de presta- ção de serviços; (RE nº 205/2012.)
+II - opinar sobre o mérito de projetos de leis relativos às atividades industriais, comerciais e de prestação de serviços; (RE nº 205/2012.)
 
 III - analisar e emitir parecer sobre matérias pertinentes à política estadual de ciência e tecnologia; ( RE nº 205/2012.)
 
@@ -713,7 +713,7 @@ I - opinar sobre assuntos referentes a florestas, caça, pesca, fauna, conserva�
 
 II - acompanhar e propor adequações na execução da política estadual de meio ambiente e da política estadual de desenvolvimento econômico sustentável; ( RE nº 205/2012.)
 
-III - fiscalizar a exploração e manutenção dos recursos estaduais naturais renováveis: flora, fauna, so- lo, água e ar; ( RE nº 205/2012.)
+III - fiscalizar a exploração e manutenção dos recursos estaduais naturais renováveis: flora, fauna, solo, água e ar; ( RE nº 205/2012.)
 
 IV - propor normas que disciplinem a exploração ou plano de manejo sustentado de áreas florestadas ou objeto de reflorestamento para fins empresariais; ( RE nº 205/2012.)
 
@@ -733,17 +733,17 @@ a) preservar e restaurar os processos ecológicos essenciais e prover o manejo e
 
 b) preservar a diversidade e a integridade do patrimônio genético do Estado e fiscalizar as entidades dedicadas à pesquisa e manipulação de material genético; ( RE nº 205/2012.)
 
-c) proteger a fauna e a flora contra práticas que coloquem em risco sua função ecológica, ou provo- quem extinção de espécie ou submetam animais a tratamento cruel; ( RE nº 205/2012.)
+c) proteger a fauna e a flora contra práticas que coloquem em risco sua função ecológica, ou provoquem extinção de espécie ou submetam animais a tratamento cruel; ( RE nº 205/2012.)
 
 d) controlar a produção, a comercialização e o emprego de técnicas, métodos e substâncias que comportem risco para a vida, a qualidade de vida e o meio ambiente; ( RE nº 205/2012.)
 
 e) promover a conscientização pública para preservação do meio ambiente; e ( RE nº 205/2012.)
 
-XI - acompanhar e fiscalizar a execução de leis, planos e programas relativos às matérias de sua com- petência. ( RE nº 205/2012.)
+XI - acompanhar e fiscalizar a execução de leis, planos e programas relativos às matérias de sua competência. ( RE nº 205/2012.)
 
 **§ 9º** À Comissão de Transportes e Obras Públicas compete opinar sobre: ( RE nº 205/2012.)
 
-I - proposições relativas às obras públicas, transportes, sistema viário, infra-estrutura e saneamento bá- sico; (RE nº 205/2012.)
+I - proposições relativas às obras públicas, transportes, sistema viário, infra-estrutura e saneamento básico; (RE nº 205/2012.)
 
 II - os assuntos referentes ao sistema viário e ao sistema de transportes em geral; ( RE nº 205/2012.)
 
@@ -763,13 +763,13 @@ VIII - a execução de leis, planos e programas relativos às matérias de sua c
 
 **§ 11.** À Comissão de Defesa do Consumidor compete: ( RE nº 205/2012.)
 
-I - opinar sobre matérias referentes à economia popular, política de preços e proteção e defesa dos di- reitos do consumidor; ( RE nº 205/2012.)
+I - opinar sobre matérias referentes à economia popular, política de preços e proteção e defesa dos direitos do consumidor; ( RE nº 205/2012.)
 
 II - propor medidas de proteção e defesa dos direitos dos consumidores e repressão ao abuso do poder econômico; ( RE nº 205/2012.)
 
 III - manter intercâmbio com órgãos governamentais e organizações não governamentais que atuam na proteção e defesa dos direitos do consumidor; ( RE nº 205/2012.)
 
-IV - zelar pela defesa dos direitos do consumidor, acolhendo e investigando denúncias contra a eco- nomia popular, promovendo as providências que forem necessárias na proteção e defesa do consumidor; ( RE nº 205/2012.)
+IV - zelar pela defesa dos direitos do consumidor, acolhendo e investigando denúncias contra a economia popular, promovendo as providências que forem necessárias na proteção e defesa do consumidor; ( RE nº 205/2012.)
 
 V - atuar na orientação e educação do consumidor, visando melhorias das relações de consumo de produtos e serviços; ( RE nº 205/2012.)
 
@@ -777,21 +777,21 @@ VI - colaborar com a política estadual de proteção e defesa dos direitos do c
 
 VII - acompanhar e fiscalizar a execução de leis e programas relativos às matérias de sua competência.
 
-VIII - acolher e investigar denúncias sobre matéria a ela pertinente e receber a colaboração de entida- des e associações relacionadas à defesa do consumidor; (+ RE nº 302/2015.)
+VIII - acolher e investigar denúncias sobre matéria a ela pertinente e receber a colaboração de entidades e associações relacionadas à defesa do consumidor; (+ RE nº 302/2015.)
 
 IX - representar a título coletivo, judicialmente ou extrajudicialmente, os interesses e direitos previstos no Parágrafo único do art. 81, conforme autorização expressa no art. 82, III, todos da Lei Federal n° 8.078, de 11 de setembro de 1990; (+ RE nº 302/2015.)
 
-X - encaminhar as representações mencionadas no inciso IX deste parágrafo para publicação na ínte- gra no Diário Oficial da ALE/RO, assim como as desistências das representações feitas. (+ RE nº 302/2015.)
+X - encaminhar as representações mencionadas no inciso IX deste parágrafo para publicação na íntegra no Diário Oficial da ALE/RO, assim como as desistências das representações feitas. (+ RE nº 302/2015.)
 
 **§ 12.** À Comissão de Defesa dos Direitos Humanos e Cidadania compete: ( RE nº 205/2012.)
 
-I - opinar sobre proposições e questões ligadas aos direitos humanos e cidadania, com ênfase nos di- reitos das minorias e das comunidades indígenas; ( RE nº 205/2012.)
+I - opinar sobre proposições e questões ligadas aos direitos humanos e cidadania, com ênfase nos direitos das minorias e das comunidades indígenas; ( RE nº 205/2012.)
 
 II - propor e avaliar políticas de prevenção e combate à violência urbana e rural e discriminação racial, social, étnica ou quanto à orientação sexual; ( RE nº 205/2012.)
 
-III - receber, avaliar e investigar denúncias relativas à ameaça ou violação dos direitos humanos e ci- dadania; ( RE nº 205/2012.)
+III - receber, avaliar e investigar denúncias relativas à ameaça ou violação dos direitos humanos e cidadania; ( RE nº 205/2012.)
 
-IV - fiscalizar e acompanhar a execução de programas governamentais relativos à proteção dos direi- tos humanos e cidadania; ( RE nº 205/2012.)
+IV - fiscalizar e acompanhar a execução de programas governamentais relativos à proteção dos direitos humanos e cidadania; ( RE nº 205/2012.)
 
 V - realizar visitas e avaliações periódicas das condições de atendimento de asilos e casas de amparo a pessoas desfavorecidas; ( RE nº 205/2012.)
 
@@ -801,7 +801,7 @@ VII - atuar em conjunto com entidades governamentais e não governamentais que a
 
 **§ 13.** À Comissão de Segurança Pública compete: (+ RE nº 205/2012.)
 
-I - proposições e assuntos relativos à segurança pública, ao sistema penitenciário e aos seus órgãos ins- titucionais; (+ RE nº 205/2012.)
+I - proposições e assuntos relativos à segurança pública, ao sistema penitenciário e aos seus órgãos institucionais; (+ RE nº 205/2012.)
 
 II - colaborar com medidas na execução da política estadual de segurança pública e no funcionamento do sistema carcerário estadual; (+ RE nº 205/2012.)
 
@@ -809,23 +809,23 @@ III - propor medidas para resolução de conflitos que envolvam a segurança pú
 
 IV - realizar avaliações periódicas das condições das delegacias, penitenciárias, casas de detenção e de albergados, para garantir as condições de vida e dignidade humana dos apenados; (+ RE nº 205/2012.)
 
-V - zelar pelo funcionamento dos sistemas estaduais de segurança e carcerário, acolhendo e investi- gando denúncias de violência ou abuso de autoridade praticadas por policiais e agentes penitenciários; (+ RE nº 205/2012.)
+V - zelar pelo funcionamento dos sistemas estaduais de segurança e carcerário, acolhendo e investigando denúncias de violência ou abuso de autoridade praticadas por policiais e agentes penitenciários; (+ RE nº 205/2012.)
 
-VI - promover simpósios, conferências, seminários ou assemelhados com a sociedade, na busca de so- luções contra a violência; e (+ RE nº 205/2012.)
+VI - promover simpósios, conferências, seminários ou assemelhados com a sociedade, na busca de soluções contra a violência; e (+ RE nº 205/2012.)
 
-VII - fiscalizar e acompanhar a execução de leis, de programas e políticas estaduais de segurança pú- blica e sistema prisional. (+ RE nº 205/2012.)
+VII - fiscalizar e acompanhar a execução de leis, de programas e políticas estaduais de segurança pública e sistema prisional. (+ RE nº 205/2012.)
 
 **§ 14.** À Comissão de Defesa dos Direitos da Criança, do Adolescente, da Mulher e do Idoso compete: (+ RE nº 205/2012.)
 
-I - debater, orientar, apoiar e fiscalizar a atuação do poder público estadual no que se refere à elabora- ção e execução de políticas públicas para as crianças, adolescentes, mulheres e idosos; (+ RE nº 205/2012.)
+I - debater, orientar, apoiar e fiscalizar a atuação do poder público estadual no que se refere à elaboração e execução de políticas públicas para as crianças, adolescentes, mulheres e idosos; (+ RE nº 205/2012.)
 
-II - propor medidas visando o fortalecimento e a ampliação de programas destinados às crianças, ado- lescentes, mulheres e idosos; (+ RE nº 205/2012.)
+II - propor medidas visando o fortalecimento e a ampliação de programas destinados às crianças, adolescentes, mulheres e idosos; (+ RE nº 205/2012.)
 
 III - opinar sobre o mérito de proposições relativas aos interesses e direitos da criança, da mulher e do idoso, incluindo todas as matérias relacionadas às políticas públicas previstas no Estatuto da Criança e do Adolescente, na Lei Maria da Penha e no Estatuto do Idoso; (+ RE nº 205/2012.)
 
-IV - propor medidas para o fortalecimento e a ampliação de programas e casas de abrigo para o aten- dimento de mulheres vítimas de violência; (+ RE nº 205/2012.)
+IV - propor medidas para o fortalecimento e a ampliação de programas e casas de abrigo para o atendimento de mulheres vítimas de violência; (+ RE nº 205/2012.)
 
-V - colaborar na atualização da Política Estadual de Defesa dos Direitos das Mulheres, visando elimi- nar as discriminações que lhes são infligidas; (+ RE nº 205/2012.)
+V - colaborar na atualização da Política Estadual de Defesa dos Direitos das Mulheres, visando eliminar as discriminações que lhes são infligidas; (+ RE nº 205/2012.)
 
 VI - acompanhar e fiscalizar a execução de leis e programas relativos às matérias de sua competência;
 
@@ -835,19 +835,19 @@ VIII - designar profissionais da área de psicologia e assistência social; méd
 
 IX – a Procuradoria Especial da Mulher, será constituída por I (uma) Procuradoria Especial da Mulher e por 3 (três) Procuradorias Adjuntas, designadas pela Mesa Diretora da Assembleia, para o período de 2 (dois) anos, sendo permitida a recondução para o mesmo cargo na mesma legislatura, no início da Sessão Legislativa, podendo recair sobre Parlamentar ou profissional da Advocacia desta Casa Legislativa; (+ RE nº 424/2019.)
 
-X - a Procuradoria Especial da Mulher, absorverá as atividades realizadas pelo Centro Humanizado de Atendimento à Mulher do Estado de Rondônia - CHAMERON, cuja estrutura passa a fazer parte desta Pro- curadoria; (+ RE nº 424/2019.)
+X - a Procuradoria Especial da Mulher, absorverá as atividades realizadas pelo Centro Humanizado de Atendimento à Mulher do Estado de Rondônia - CHAMERON, cuja estrutura passa a fazer parte desta Procuradoria; (+ RE nº 424/2019.)
 
 XI - compete à Procuradoria Especial da Mulher incentivar a participação mais efetiva dos Deputados que compõem esta Casa Legislativa do Estado de Rondônia, nos órgãos de defesa da mulher e nas atividades do Poder Legislativo Estadual, e ainda: (+ RE nº 424/2019.)
 
-a) receber, examinar e encaminhar aos órgãos competentes denúncias de violência e discrimi- nação contra a mulher; (+ RE nº 424/2019.)
+a) receber, examinar e encaminhar aos órgãos competentes denúncias de violência e discriminação contra a mulher; (+ RE nº 424/2019.)
 
 b) fiscalizar e acompanhar a execução de programas do Governo Federal que vise má promoção da igualdade de gênero, assim como, a implementação de campanhas educativas e antidis- criminatórias de âmbito nacional; (+ RE nº 424/2019.)
 
-c) cooperar com organismos nacionais e internacionais, públicos e privados, voltados à imple- mentação de políticas para as mulheres vítimas de violência; e (+ RE nº 424/2019.)
+c) cooperar com organismos nacionais e internacionais, públicos e privados, voltados à implementação de políticas para as mulheres vítimas de violência; e (+ RE nº 424/2019.)
 
 d) promover pesquisas e estudos sobre violência e discriminação contra a mulher, bem como, acerca de seu déficit de representação na política, inclusive para fins de divulgação pública e fornecimento de subsídio às Comissões da Assembleia Legislativa. (+ RE nº 424/2019.)
 
-XII – a iniciativa provocada ou implementada pela Procuradoria Especial da Mulher terá ampla divul- gação pelo órgão de comunicação da Assembleia Legislativa do Estado de Rondônia. (+ RE nº 424/2019.)
+XII – a iniciativa provocada ou implementada pela Procuradoria Especial da Mulher terá ampla divulgação pelo órgão de comunicação da Assembleia Legislativa do Estado de Rondônia. (+ RE nº 424/2019.)
 
 **§ 15.** À Comissão de Habitação e Assuntos Municipais compete: (+ RE nº 205/2012.)
 
@@ -855,19 +855,19 @@ I - opinar sobre proposições relativas a planos e programas estaduais de habit
 
 II - promover estudos e levantamentos das áreas disponíveis ou próprias do Estado para atendimento da demanda de programas habitacionais urbanos e rurais; (+ RE nº 205/2012.)
 
-III - fiscalizar e garantir a elaboração criteriosa da lista de todos os beneficiários dos programas habi- tacionais; (+ RE nº 205/2012.)
+III - fiscalizar e garantir a elaboração criteriosa da lista de todos os beneficiários dos programas habitacionais; (+ RE nº 205/2012.)
 
-IV - opinar sobre desapropriação de área para fins sociais visando atender as necessidades de assenta- mentos urbanas e rurais, bem como a aquisição de lotes urbanizados para serem adquiridos por famílias ca- rentes; (+ RE nº 205/2012.)
+IV - opinar sobre desapropriação de área para fins sociais visando atender as necessidades de assentamentos urbanas e rurais, bem como a aquisição de lotes urbanizados para serem adquiridos por famílias carentes; (+ RE nº 205/2012.)
 
-V - verificar as condições e conhecer in loco a situação territorial em casos de criação, desmembra- mento, fusão, extinção, incorporação de área e retificação de limites de municípios; (+ RE nº 205/2012.)
+V - verificar as condições e conhecer in loco a situação territorial em casos de criação, desmembramento, fusão, extinção, incorporação de área e retificação de limites de municípios; (+ RE nº 205/2012.)
 
-VI - o mérito de proposições de criação, desmembramento, fusão, extinção, incorporação de área e re- tificação de limites de municípios; (+ RE nº 205/2012.)
+VI - o mérito de proposições de criação, desmembramento, fusão, extinção, incorporação de área e retificação de limites de municípios; (+ RE nº 205/2012.)
 
 VII - realizar estudos sobre problemas dos municípios, apresentando as possíveis soluções; (+ RE nº 205/2012.)
 
-VIII - opinar sobre assuntos relacionados às regiões metropolitanas, aglomerações urbanas e microrre- giões; e (+ RE nº 205/2012.)
+VIII - opinar sobre assuntos relacionados às regiões metropolitanas, aglomerações urbanas e microrregiões; e (+ RE nº 205/2012.)
 
-IX - fiscalizar os aspectos relacionados aos critérios de distribuição de verbas estaduais aos municí- pios. (+ RE nº 205/2012.)
+IX - fiscalizar os aspectos relacionados aos critérios de distribuição de verbas estaduais aos municípios. (+ RE nº 205/2012.)
 
 ##### SEÇÃO III DAS COMISSÕES TEMPORÁRIAS
 
@@ -1151,7 +1151,7 @@ III – (Revogado.) (- RE nº 632/2025)
 
 **Art. 57.** Quando algum membro da Comissão retiver em seu poder, após reclamação escrita de seu Presidente, de processos e documentos a ele atribuídos, será o fato comunicado ao Presidente da Assembleia.
 
-**§ 1º** O Presidente da Assembleia fará apelo a esse membro no sentido de atender à reclamação, fixando- lhe para isso, o prazo improrrogável de vinte e quatro horas.
+**§ 1º** O Presidente da Assembleia fará apelo a esse membro no sentido de atender à reclamação, fixando-lhe para isso, o prazo improrrogável de vinte e quatro horas.
 
 **§ 2º** Se vencido o prazo, não tiver sido atendido o apelo, o Presidente da Assembleia dará substituto, na Comissão, ao membro faltoso e mandará proceder à restauração dos autos.
 
@@ -1273,7 +1273,7 @@ III - quando justificada pelo Presidente da Assembleia, mediante requerimento su
 
 **§ 1°** Incluem-se no limite fixado no inciso III do caput as faltas que impossibilitaram a realização de sessão ordinária, em conformidade com o § 2º do artigo 123. (+ RE nº 195/2011.)
 
-**§ 2°** Dento do limite fixado no inciso III do caput, o Presidente da Assembleia poderá deferir reque- rimento de justificativa do Deputado de ausência em verificação de quorum. (+ RE nº 195/2011.)
+**§ 2°** Dento do limite fixado no inciso III do caput, o Presidente da Assembleia poderá deferir requerimento de justificativa do Deputado de ausência em verificação de quorum. (+ RE nº 195/2011.)
 
 ###### SUBSEÇÃO II DA LICENÇA
 
@@ -1307,7 +1307,7 @@ IV - investidura em qualquer dos cargos referidos no art. 35, I, da Constituiç�
 
 **§ 3º** (Revogado.) (- RE nº 133/2007.)
 
-**§ 4°** Será descontado do subsídio mensal do Deputado o equivalente a 1/30 (um e trinta avos) para cada au- sência injustificada à sessão ordinária. (+ RE nº 195/2011.)
+**§ 4°** Será descontado do subsídio mensal do Deputado o equivalente a 1/30 (um e trinta avos) para cada ausência injustificada à sessão ordinária. (+ RE nº 195/2011.)
 
 **§ 5°** Será atribuída falta ao Deputado ausente na segunda parte da ordem do dia da sessão, nos termos do artigo 129. ( RE nº 212/2012.)
 
@@ -1409,7 +1409,7 @@ d) em qualquer hipótese, prosseguir-se-á na forma dos incisos subseqüentes pa
 
 II - na Comissão de Constituição e Justiça será fornecida cópia do pedido de licença ao Deputado, que terá o prazo de quinze sessões para apresentar defesa escrita e indicar provas;
 
-III - se a defesa não for apresentada, o Presidente da Comissão nomeará defensor dativo para oferecê- la no mesmo prazo;
+III - se a defesa não for apresentada, o Presidente da Comissão nomeará defensor dativo para oferecê-la no mesmo prazo;
 
 IV - apresentada a defesa, a Comissão procederá às diligências e à instrução probatória que entender necessárias, findas as quais, proferirá parecer no prazo de dez sessões, concluindo pelo deferimento ou indeferimento do pedido de licença ou pela autorização, ou não, da formação de culpa, no caso de flagrante;
 
@@ -1551,7 +1551,7 @@ II - o assunto envolva matéria de competência do colegiado.
 
 I - preparatórias, as que precedem a inauguração dos trabalhos da Assembleia Legislativa na primeira e na terceira sessões legislativas de cada legislatura.
 
-II - ordinárias, as de qualquer sessão legislativa ordinária, realizadas em dias e horários pré- estabelecidos e apenas uma vez por dia; ( RE nº 177/2011.)
+II - ordinárias, as de qualquer sessão legislativa ordinária, realizadas em dias e horários pré-estabelecidos e apenas uma vez por dia; ( RE nº 177/2011.)
 
 III - extraordinárias, as realizadas em dias ou horários diversos dos pré-fixados para as ordinárias:
 
@@ -1567,7 +1567,7 @@ VI - itinerantes, as realizadas durante a sessão legislativa, em local diverso 
 
 **§ 3º** Em havendo segundo turno nas eleições e até o seu final, aplicar-se-à o disposto no parágrafo anterior, mesmo ultrapassando o prazo de 60 (sessenta) dias. (+ RE nº 402/2018.)
 
-**Art. 108.** As sessões ordinárias serão realizadas nas terças-feiras a partir das 15:00 horas, e nas quartas- feiras, a partir das 9:00 horas, e terão duração de 4 (quatro) horas, podendo ser prorrogadas pelo tempo necessário para apreciação da matéria constante da Ordem do Dia. ( RE nº 358/2016.)
+**Art. 108.** As sessões ordinárias serão realizadas nas terças-feiras a partir das 15:00 horas, e nas quartas-feiras, a partir das 9:00 horas, e terão duração de 4 (quatro) horas, podendo ser prorrogadas pelo tempo necessário para apreciação da matéria constante da Ordem do Dia. ( RE nº 358/2016.)
 
 **Parágrafo único.** Em caso de Estado de Calamidade Pública ou de outros casos de excepcionalidade, as sessões ordinárias poderão ocorrer somente às terças-feiras, conforme deliberação da Mesa Diretora. (+ RE nº 477/2021.)
 
@@ -1713,7 +1713,7 @@ o Presidente declarará que não pode haver sessão, determinando a atribuição
 
 **§ 3º** Não se achando o Presidente no recinto do Plenário, será ele substituído, sucessivamente e na série ordinal, pelos Vice-Presidentes e Secretários, ou, finalmente, pelo Deputado mais idoso, dentre os de maior número de legislaturas, procedendo-se da mesma forma quando tiver necessidade de deixar a sua cadeira. ( RE nº 49/1992.)
 
-**§ 4°** Caso não haja quorum para a abertura da sessão e não tenha comparecido nenhum Deputado, o ter- mo de ata declaratória lavrado será assinado pelo Presidente da Assembleia Legislativa. (+ RE nº 195/2011.)
+**§ 4°** Caso não haja quorum para a abertura da sessão e não tenha comparecido nenhum Deputado, o termo de ata declaratória lavrado será assinado pelo Presidente da Assembleia Legislativa. (+ RE nº 195/2011.)
 
 **Art. 124.** Abertos os trabalhos, o 2º Secretário fará a leitura da ata da sessão anterior, que o Presidente considerará aprovada, independentemente da votação.
 
@@ -1757,7 +1757,7 @@ II - a correspondência em geral, as petições e outros documentos recebidos pe
 
 **§ 9º** Em casos excepcionais, o disposto no § 8º deste artigo não será aplicado, desde que haja deliberação em plenário por maioria absoluta de votos em sentido contrário. (+ RE 632/2025)
 
-**Art. 127.** Havendo quorum regimental para deliberação das proposições constantes da Ordem do Dia, dar- se-á início à apreciação das matérias, na seguinte ordem:
+**Art. 127.** Havendo quorum regimental para deliberação das proposições constantes da Ordem do Dia, dar-se-á início à apreciação das matérias, na seguinte ordem:
 
 I - redação final;
 
@@ -2163,7 +2163,7 @@ III - dentro de cinco dias, os em regime de tramitação ordinária.
 
 **§ 3º** Revogado. (- RE nº 375/2017.)
 
-**Art. 161.** A Proposição será discutida e votada em 2 (dois) turnos e considerada aprovada quando obtiver, em ambas votações, 3/5 (três quintos) dos votos dos membros da Assembleia, em votação nominal, conside- rando-se prejudicada, caso não atinja o quórum exigido. ( RE nº 512/2022.) (Em Conformidade com a ADI 6453.)
+**Art. 161.** A Proposição será discutida e votada em 2 (dois) turnos e considerada aprovada quando obtiver, em ambas votações, 3/5 (três quintos) dos votos dos membros da Assembleia, em votação nominal, considerando-se prejudicada, caso não atinja o quórum exigido. ( RE nº 512/2022.) (Em Conformidade com a ADI 6453.)
 
 **Art. 162.** A redação final será elaborada pela Comissão, no prazo deste regimento, após a votação, desde que não haja recebido emendas quando em apreciação.
 
@@ -2233,7 +2233,7 @@ a) licença ao Governador e Vice-Governador.
 
 **§ 4º** Cada parlamentar poderá apresentar no máximo 60 (sessenta) proposituras de Títulos Honoríficos por Legislatura. ( RE nº 513/2022.)
 
-**§ 5º.** As concessões a que se refere este artigo, que não foram devidamente entregues, de autoria de ex- parlamentares, poderão fazê-lo em qualquer época, por meio de realização de Sessão Solene requerida por qualquer parlamentar, ficando assegurado o direito ao ex-parlamentar autor da comenda em proceder a entrega ao homenageado na ocasião, salvo se o autor não desejar fazê-lo, então poderá ser entregue pelo proponente da Sessão Solene. ( RE nº 407/2018.)
+**§ 5º.** As concessões a que se refere este artigo, que não foram devidamente entregues, de autoria de ex-parlamentares, poderão fazê-lo em qualquer época, por meio de realização de Sessão Solene requerida por qualquer parlamentar, ficando assegurado o direito ao ex-parlamentar autor da comenda em proceder a entrega ao homenageado na ocasião, salvo se o autor não desejar fazê-lo, então poderá ser entregue pelo proponente da Sessão Solene. ( RE nº 407/2018.)
 
 **§ 6º** Fica proibido o uso de fontes decorativas, estilizadas ou qualquer tipo de letra que possa comprometer a clareza e a legibilidade dos documentos oficiais que concedam os Títulos Honoríficos, Honra ao Mérito e Votos de Louvor. (+ RE nº621/2025)
 
@@ -2615,7 +2615,7 @@ V - a Deputado contrário à matéria em discussão;
 
 VI - a Deputado favorável à matéria em discussão.
 
-**§ 1º** Os Deputados, ao se inscreverem para discussão, deverão declarar-se favoráveis ou contrários à proposição em debate, para que, a um orador favorável suceda, sempre que possível, um contrário, e vice- versa.
+**§ 1º** Os Deputados, ao se inscreverem para discussão, deverão declarar-se favoráveis ou contrários à proposição em debate, para que, a um orador favorável suceda, sempre que possível, um contrário, e vice-versa.
 
 **§ 2º** Na hipótese de todos os Deputados inscritos para a discussão de determinada proposição, serem a favor dela ou contra ela, ser-lhes-á dada a palavra pela ordem de inscrição, sem prejuízo da precedência estabelecida nos incisos I e IV do caput deste artigo.
 

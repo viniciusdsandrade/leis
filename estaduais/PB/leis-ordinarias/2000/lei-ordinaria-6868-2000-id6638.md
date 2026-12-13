@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O imóvel referido no artigo precedente possui uma área construída de 600,24 metros quadrados (em dois pavimentos), erguido sobre terreno com 592,82 metros quadrados, limitando-se ao norte com a Rua Coronel João Carneiro, ao sul com a Rua Padre Amâncio Leite, ao leste com propriedade dos herdeiros de Joaquim Queiroga de Assis e a oeste com a Rua Tenente Aurélio Cavai cante (Praça Centenário).
 
-**Art. 3º** - O imóvel de que trata o artigo anterior, destina- se à instalação de uma Central de Comercialização voltada às micro e pequenas empresas do município.
+**Art. 3º** - O imóvel de que trata o artigo anterior, destina-se à instalação de uma Central de Comercialização voltada às micro e pequenas empresas do município.
 
 **Art. 4°** - O prédio urbano objeto desta Lei, retornará à posse do Estado, caso a entidade donatária, no prazo de 12 (doze) meses, a contar da promulgação desta, deixe de iniciar a reforma e efetiva implantação da Central de Comercialização especificada no artigo precedente.
 

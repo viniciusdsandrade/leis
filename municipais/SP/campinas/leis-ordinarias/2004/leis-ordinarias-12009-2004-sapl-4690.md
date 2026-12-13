@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4690"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4690/4690_texto_integral.pdf"
 sha256_fonte: "ab7ef8f70be9356a0fe79bca8081728513ba1491cd64be0d62a853aec6805990"
-sha256_texto: "9ab04c4643e45b061433154be3ab1169bd0a3de9351e269c6e59791b4eb31f95"
+sha256_texto: "633ceb731f91c82d8af0a11c2c649d39fe7ba3653e20b2eab31e557ed489cffd"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 12.009 DE 28 DE JUNHO DE 2004 ALTERA A REDAÇÃO DE DISPOSITIVO DA LEI 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica alterado o parágrafo único do artigo 1º da Lei nº. 10.442, de 16 de março de 2000, que passa a vigorar com a seguinte redação: “Art. 1º..........................................................................
+**Art. 1º** - Fica alterado o parágrafo único do artigo 1º da Lei nº. 10.442, de 16 de março de 2000, que passa a vigorar com a seguinte redação: “Art. 1º..........................................................................
 
 **Parágrafo único** – O programa referido no caput deste artigo consiste no oferecimento de estágio em órgãos e entidades da administração direta e indireta, para estudantes de estabelecimentos de ensino profissional, de nível médio ou superior e escolas de educação especial.” (NR)
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 28 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/10/591 Autoria: Prefeitura Municipal de Campinas.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 28 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/10/591 Autoria: Prefeitura Municipal de Campinas.

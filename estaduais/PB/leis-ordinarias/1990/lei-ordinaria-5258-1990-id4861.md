@@ -21,7 +21,7 @@ Reconh ece de Utilida de Públic a a Associ ação Comun itária dos Morado res 
 
 O GOVERNADOR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconh ecida de Utilida de Públic a a Asso- ciação Comun itária dos Morado res da Cidade de Bayeux .
+**Art. 19** - Fica reconh ecida de Utilida de Públic a a Associação Comun itária dos Morado res da Cidade de Bayeux .
 
 **Art. 29** - A presen te lei entrará em vigor na data de sua public ação, revoga das as dispos ições em contrá rio.
 

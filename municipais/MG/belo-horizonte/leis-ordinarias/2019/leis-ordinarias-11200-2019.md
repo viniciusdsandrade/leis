@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11200.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11200/2019"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766de97efb016e1729fe5c0047"
 sha256_fonte: "6a4117ff337f7cf6f4deb8556b8da75f0dc2a2088a83e890972cbf27a1c89fd1"
-sha256_texto: "925faa6bbb4040e047d1ef4d11fb4edd28f8410883e1e5da360dc0c777bca664"
+sha256_texto: "427605a81034c7f46018877f57916d2e0a160598b273a6460c74ae89bd814121"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o mapa do anexo"
 revogada: null
 ---
 
@@ -53,5 +54,4 @@ Prefeito de Belo Horizonte
 
 ANEXO ÚNICO
 
-INCLUDEPICTURE "http://portal6.pbh.gov.br/dom/Files/dom24102019-gp3\_html\_6e872442.jpg" \\\* MERGEFORMATINET
-
+[imagem não transcrita]

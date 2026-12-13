@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 15 de
 
-LEI N.° 4.202 dezembro de 1980 Reconhece de utilidade públi ca a Associação de Proteção à Mater- nidade e à Infância de Nazarezinho.
+LEI N.° 4.202 dezembro de 1980 Reconhece de utilidade públi ca a Associação de Proteção à Maternidade e à Infância de Nazarezinho.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

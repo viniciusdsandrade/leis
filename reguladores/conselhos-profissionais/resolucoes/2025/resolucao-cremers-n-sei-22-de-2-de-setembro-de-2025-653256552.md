@@ -21,13 +21,13 @@ Cria a Comissão Permanente de Docência e Preceptoria Médica
 
 O Conselho Regional de Medicina do Estado do Rio Grande do Sul - Cremers, no uso de suas atribuições que lhe confere a Lei 3.268, de 30 de setembro de 1957, regulamentada pelo Decreto 44.045, de 19 de julho de 1958, e
 
-CONSIDERANDO a Lei nº 3.268, de 30 de setembro de 1957, que em seu art. 2º dispõe que os Conselhos Federais e Regionais de Medicina são os órgãos supervisores da ética profissional em toda a República e, ao mesmo tempo, julgadores e disciplinadores da classe médica, cabendo- lhes zelar e trabalhar, por todos os meios ao seu alcance, pelo perfeito desempenho ético da medicina e pelo prestígio e bom conceito da profissão e dos que a exerçam legalmente, e que, em seu art. 15º, determina que os Conselhos Regionais tem, como parte de suas atribuições, deliberar sobre a inscrição e cancelamento no quadro do Conselho e fiscalizar o exercício da profissão de médico;
+CONSIDERANDO a Lei nº 3.268, de 30 de setembro de 1957, que em seu art. 2º dispõe que os Conselhos Federais e Regionais de Medicina são os órgãos supervisores da ética profissional em toda a República e, ao mesmo tempo, julgadores e disciplinadores da classe médica, cabendo-lhes zelar e trabalhar, por todos os meios ao seu alcance, pelo perfeito desempenho ético da medicina e pelo prestígio e bom conceito da profissão e dos que a exerçam legalmente, e que, em seu art. 15º, determina que os Conselhos Regionais tem, como parte de suas atribuições, deliberar sobre a inscrição e cancelamento no quadro do Conselho e fiscalizar o exercício da profissão de médico;
 
 CONSIDERANDO a Lei nº 12.842, de 10 de julho de 2013, artigo 5º, incisos III e IV, que define o ensino de disciplinas especificamente médicas e a coordenação dos cursos de graduação em Medicina como privativos de médicos;
 
 CONSIDERANDO a Resolução CFM nº 1.627/2001, a qual determina que as atividades de coordenação, direção, perícia, auditoria, supervisão e ensino dos procedimentos médicos privativos incluem-se entre os atos médicos e devem ser exercidos unicamente por médico;
 
-CONSIDERANDO a Resolução CFM nº 2.217/2018, Código de Ética Médica, artigo 19, segundo a qual é vedado ao médico deixar de assegurar, quando investido em cargo ou função de direção, os direitos dos médicos e as demais condições adequadas para o desempenho ético- profissional da medicina;
+CONSIDERANDO a Resolução CFM nº 2.217/2018, Código de Ética Médica, artigo 19, segundo a qual é vedado ao médico deixar de assegurar, quando investido em cargo ou função de direção, os direitos dos médicos e as demais condições adequadas para o desempenho ético-profissional da medicina;
 
 CONSIDERANDO o art. 2º do Código de Ética Médica, que veda ao médico delegar a outros profissionais atos ou atribuições exclusivos da profissão médica;
 

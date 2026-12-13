@@ -23,11 +23,11 @@ EMENDA CONSTITUCIONAL N° 50, de 02 de agosto de 2023 Altera a Constituição do
 
 III - que deixar de comparecer, em cada sessão legislativa, à terça parte das sessões ordinárias, salvo licença, inclusive licença maternidade, ou missão autorizada pela Assembleia Legislativa;
 
-**Art. 2°** É acrescentado o art. 39-A na Constituição do Estado do Tocantins, que passa a vigorar com a seguinte alteração: "Art. 39-A O Governador poderá licenciar-se por motivo de saúde, licença- maternidade, ou quando a serviço ou missão de representação, sem prejuízo do recebimento integral de seus subsídios."
+**Art. 2°** É acrescentado o art. 39-A na Constituição do Estado do Tocantins, que passa a vigorar com a seguinte alteração: "Art. 39-A O Governador poderá licenciar-se por motivo de saúde, licença-maternidade, ou quando a serviço ou missão de representação, sem prejuízo do recebimento integral de seus subsídios."
 
 **Art. 3°** É acrescentado o §4° ao art. 64 da Constituição do Estado do Tocantins, que passa a vigorar com a seguinte alteração: "Art. 64
 
-**§ 4°** O (a) prefeito (a) poderá licenciar-se por motivo de saúde, licença- maternidade, ou quando a serviço ou missão de representação."
+**§ 4°** O (a) prefeito (a) poderá licenciar-se por motivo de saúde, licença-maternidade, ou quando a serviço ou missão de representação."
 
 FIs.
 

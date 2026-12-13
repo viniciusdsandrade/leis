@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8410"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3546/text"
 sha256_fonte: "5cfa6bcdb74676aef3c85e4f61ec57e34a815a21055bca3e27653f4ed075552f"
-sha256_texto: "e5a1e7278b11ec3a87849e80024a1d781faef7cd012bdc461bdb580697d29913"
+sha256_texto: "111780ad9e64a0b418c5f224da991b84d6b93db2b5cabf430a9bac4c31294ff8"
 capturado_em_fonte: "2026-10-27T17:44:40.563371-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -270,7 +270,7 @@ Em caso de empate, será realizado sorteio público entre os candidatos.
 
 § 2º
 
-A ausência injustiﬁcada em 2 (duas) edições consecutivas da Feira, poderá ensejar suspensão temporária ou exclusão deﬁnitiva do participante, conforme regulamentação complementar.
+A ausência injustificada em 2 (duas) edições consecutivas da Feira, poderá ensejar suspensão temporária ou exclusão definitiva do participante, conforme regulamentação complementar.
 
 
 § 3º
@@ -285,7 +285,7 @@ Poderão se inscrever exclusivamente pessoas jurídicas, incluindo Microempreend
 
 Parágrafo único
 
-O interessado deverá comprovar regularidade jurídica, ﬁscal e sanitária, bem como apresentar os demais documentos exigidos no edital de chamamento.
+O interessado deverá comprovar regularidade jurídica, fiscal e sanitária, bem como apresentar os demais documentos exigidos no edital de chamamento.
 
 
 Art. 7º.
@@ -295,7 +295,7 @@ São obrigações dos expositores participantes da feira.
 
 I –
 
-Cumprir rigorosamente as normas sanitárias, ﬁscais e de segurança;
+Cumprir rigorosamente as normas sanitárias, fiscais e de segurança;
 
 
 II –
@@ -330,7 +330,7 @@ Manter conduta respeitosa e colaborativa com os organizadores da Feira e com os 
 
 Art. 8º.
 
-O uso do espaço público poderá ser gratuito ou condicionado ao pagamento mensal de taxa simbólica, cujo valor será ﬁxado por Decreto do Poder Executivo, com base no Código Tributário Municipal.
+O uso do espaço público poderá ser gratuito ou condicionado ao pagamento mensal de taxa simbólica, cujo valor será fixado por Decreto do Poder Executivo, com base no Código Tributário Municipal.
 
 
 Parágrafo único
@@ -355,12 +355,12 @@ Suspensão da participação por até 2 edições;
 
 III –
 
-Revogação deﬁnitiva da autorização, com exclusão do cadastro.
+Revogação definitiva da autorização, com exclusão do cadastro.
 
 
 Art. 10.
 
-Caberá à Secretaria Municipal de Cultura, Secretaria Municipal de Obras, Secretaria Municipal de Meio Ambiente e Secretaria Municipal de Tributos e Fiscalização o planejamento, execução, ﬁscalização, controle e avaliação da Feira, de forma coordenada e integrada, competindo-lhes, especialmente:
+Caberá à Secretaria Municipal de Cultura, Secretaria Municipal de Obras, Secretaria Municipal de Meio Ambiente e Secretaria Municipal de Tributos e Fiscalização o planejamento, execução, fiscalização, controle e avaliação da Feira, de forma coordenada e integrada, competindo-lhes, especialmente:
 
 
 I –
@@ -370,7 +370,7 @@ Elaborar e publicar os editais de chamamento público para seleção dos partici
 
 II –
 
-Coordenar e acompanhar a ﬁscalização da feira, em articulação com os órgãos competentes, especialmente a Vigilância Sanitária;
+Coordenar e acompanhar a fiscalização da feira, em articulação com os órgãos competentes, especialmente a Vigilância Sanitária;
 
 
 III –
@@ -395,12 +395,12 @@ Promover a interlocução com os feirantes e com os demais setores públicos e p
 
 Art. 11.
 
-Fica o Poder Executivo autorizado a celebrar parcerias com instituições públicas ou privadas, sem ﬁns lucrativos, para apoio à realização da Feira, capacitação dos feirantes e promoção de ações educativas e culturais.
+Fica o Poder Executivo autorizado a celebrar parcerias com instituições públicas ou privadas, sem fins lucrativos, para apoio à realização da Feira, capacitação dos feirantes e promoção de ações educativas e culturais.
 
 
 Art. 11-A.
 
-A – A Administração Municipal poderá ceder, na forma do regulamento, espaços destinados exclusivamente a entidades ﬁlantrópicas e organizações sociais sem ﬁns lucrativos, para ﬁns de arrecadação de recursos e manutenção de suas atividades essenciais. Incluem-se, entre outras: APAE; Recanto do Vovô; Polícia Mirim; Abrigo Vá Tereza; Comunidade Terapêutica; Bombeiro Mirim; Casa do Caminho Ave Cristo; Instituto Cadeirante; Apac; Instituto Religare, Desenvolvimento social, educacional e proﬁssional. Creches conveniadas; AGA; SAPIC; Raimundo Mariano Dias; Associações e projetos sociais oﬁcialmente cadastrados.
+A – A Administração Municipal poderá ceder, na forma do regulamento, espaços destinados exclusivamente a entidades filantrópicas e organizações sociais sem fins lucrativos, para fins de arrecadação de recursos e manutenção de suas atividades essenciais. Incluem-se, entre outras: APAE; Recanto do Vovô; Polícia Mirim; Abrigo Vá Tereza; Comunidade Terapêutica; Bombeiro Mirim; Casa do Caminho Ave Cristo; Instituto Cadeirante; Apac; Instituto Religare, Desenvolvimento social, educacional e profissional. Creches conveniadas; AGA; SAPIC; Raimundo Mariano Dias; Associações e projetos sociais oficialmente cadastrados.
 
 
 § 1º

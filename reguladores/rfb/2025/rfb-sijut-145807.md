@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145807
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145807/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145807"
-sha256_texto: "ca8b503d465d4d17392e2e89a9043f980fd233a3410a2229a1d144823fb2c3f2"
+sha256_texto: "7a01761be7491e207318cd558a990becdf7f3d23f4141caa4137acb2babe36df"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 149, de 18 de agosto de 2025
@@ -118,7 +118,7 @@ VI - demais contribuições instituídas pela União, inclusive as contribuiçõ
 
 subsidiariamente, às disposições da Lei nº 6.404, de 15 de dezembro de 1976, que prescreve a adoção do regime de competência – art. 187, § 1º). Assim, responde-se à consulente que os valores correspondentes às vendas pagas através de cartões de crédito ou de débito devem integrar a receita mensal à medida que forem efetivamente recebidos pela SAF, o que acontece geralmente mediante crédito em conta corrente bancária de sua titularidade. 7. Adiante, a consulente pergunta: “Considerando que a consulente recebe materiais esportivos, alimentos, dentre outros bens distintos de dinheiro/pecúnia, a título de patrocínio, tais bens são considerados ‘receitas recebidas pela Sociedade Anônima do Futebol’, nos termos do art. 32, §1º, da Lei 14.193/2021, devendo compor a base de cálculo sobre a qual será aplicada a alíquota de 5% do TEF no mês em que forem recebidos pela consulente?” 8. Tratando-se de uma entidade de prática desportiva, os valores recebidos a título de patrocínio pela SAF constituem fonte de recursos, conforme consta no inciso III do art. 56 da Lei nº 9.615, de 24 de março de 1998 (destacou-se):
 
-**Art. 56.** Os recursos necessários ao fomento das práticas desportivas formais e não- formais a que se refere o art. 217 da Constituição Federal serão assegurados em programas de trabalho específicos constantes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, além dos provenientes de: (...)
+**Art. 56.** Os recursos necessários ao fomento das práticas desportivas formais e não-formais a que se refere o art. 217 da Constituição Federal serão assegurados em programas de trabalho específicos constantes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, além dos provenientes de: (...)
 
 III - doações, patrocínios e legados; (...)
 

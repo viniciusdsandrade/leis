@@ -66,5 +66,3 @@ FONTE DE RECURSOS: RP (03) - (2) Excesso de Arrecadação
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

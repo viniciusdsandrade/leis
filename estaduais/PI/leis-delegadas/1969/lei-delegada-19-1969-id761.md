@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "19"
 data: 1969-05-08
-ementa: "DÁ NOVA REDAÇÃO AO PARÁGRAFO 5º, DO ART. 199, DA LEI Nº 2.843, DE 29.12.1967 &#8211; CÓDIGO TRIBUTÁRIO DO ESTADO."
+ementa: "DÁ NOVA REDAÇÃO AO PARÁGRAFO 5º, DO ART. 199, DA LEI Nº 2.843, DE 29.12.1967 – CÓDIGO TRIBUTÁRIO DO ESTADO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/761"

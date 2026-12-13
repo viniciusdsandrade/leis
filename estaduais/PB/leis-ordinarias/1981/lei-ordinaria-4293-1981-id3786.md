@@ -21,7 +21,7 @@ LEI N.° 4.293 de 19g1 , de 23 de outubro Reconhece de utilida de pública a Cru
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade pública a Cruza da Espírita Umbandista Afro Brasileira da Paraíba, com sede à Rua De- sembargador Novais - n° 579, em João Pessoa, e amparada pela Lei Esta- dual n° 3.443, de 06 de novembro de 1966.
+**Art. 1°** - Fica reconhecida de utilidade pública a Cruza da Espírita Umbandista Afro Brasileira da Paraíba, com sede à Rua Desembargador Novais - n° 579, em João Pessoa, e amparada pela Lei Estadual n° 3.443, de 06 de novembro de 1966.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de outubro de 1981; 93° da Proclamação da Republica. Farein M) ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

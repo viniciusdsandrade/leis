@@ -25,4 +25,4 @@ O Presidente da Assembléia Legislativa faz sa hef que o Poder Legislativo do Es
 
 **Art. 29** - O terreno mencionado será doado à Es cola Gratuita São José, anexa ao Ginásio de Nossa Senhora de Lourdes, desta Capital, para nele ser instalado o Clube Agri cola são José, ne 767, devidamente registrado no Servigo de Informação Agricola do Ministério da Agricultura, revertendo sua posse ao Estado, caso se extinga a Escola ou deixe, por qualquer modo, de preencher as duas finalidades.
 
-**Art. 38** - Revogam-se as disposições em contra- rio•
+**Art. 38** - Revogam-se as disposições em contrario•

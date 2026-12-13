@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; TABELAS EXPLICATIVAS PU
 fonte: "https://sapl.campinas.sp.leg.br/norma/38305"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38305/38305_texto_integral.pdf"
 sha256_fonte: "b302055fef2ce46170eb434ebe85e38cd9fecf780cde2ca9c83a78a2270c59a1"
-sha256_texto: "7e0046f6e72cd42cb6608264ffe07450d67feeecdc13e1bf0be2c2ef96a5abd9"
+sha256_texto: "7bef662bce8f299e224f0aadc88c1c306b9908092ea5d2e61f060136f0b97909"
 baixado_em: "2026-10-21"
 ---
 
@@ -175,7 +175,7 @@ IV - garantia do cumprimento dos princípios constitucionais, em especial no que
 
 **Art. 16.** As diretrizes da receita para o ano 2015 impõem o contínuo aperfeiçoamento da administração dos tributos municipais, com vistas ao incremento real das receitas próprias e ao contínuo acompanhamento dos repasses e adoção das medidas necessárias para seu aumento.
 
-**Parágrafo único.** As receitas municipais deverão possibilitar a prestação de serviços e execução de investimentos de qualidade no município, a fi m de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
+**Parágrafo único.** As receitas municipais deverão possibilitar a prestação de serviços e execução de investimentos de qualidade no município, a fim de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
 
 **Art. 17.** O projeto de lei orçamentária poderá computar, na receita:
 
@@ -517,7 +517,7 @@ IV - garantia do cumprimento dos princípios constitucionais, em especial no que
 
 **Art. 16.** As diretrizes da receita para o ano 2015 impõem o contínuo aperfeiçoamento da administração dos tributos municipais, com vistas ao incremento real das receitas próprias e ao contínuo acompanhamento dos repasses e adoção das medidas necessárias para seu aumento.
 
-**Parágrafo único.** As receitas municipais deverão possibilitar a prestação de serviços e execução de investimentos de qualidade no município, a fi m de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
+**Parágrafo único.** As receitas municipais deverão possibilitar a prestação de serviços e execução de investimentos de qualidade no município, a fim de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
 
 **Art. 17.** O projeto de lei orçamentária poderá computar, na receita:
 

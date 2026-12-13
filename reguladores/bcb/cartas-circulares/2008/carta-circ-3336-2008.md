@@ -24,7 +24,7 @@ O Departamento de Operações do Mercado Aberto (Demab), tendo em vista o dispos
 
 2. Para os fins do disposto neste normativo, consideram-se títulos públicos da carteira do Banco Central do Brasil os que se encontram:
 
-I - custodiados em contas de sua titularidade no Sistema Espe- cial de Liquidação e de Custódia (Selic), deduzidos os sob compromis- so de revenda; e
+I - custodiados em contas de sua titularidade no Sistema Especial de Liquidação e de Custódia (Selic), deduzidos os sob compromisso de revenda; e
 
 II - sob compromisso de recompra assumido pelo Banco Central do Brasil, compromisso este decorrente de operação de que trata este normativo.
 
@@ -46,7 +46,7 @@ PUrecompra\_i = preço unitário de recompra, pelo Banco Central do Brasil, do i
 
 9. As operações de venda e de compra, bem como os compromissos de recompra e de revenda, serão liquidadas pelos resultados compensados.
 
-10. A diferença entre os valores financeiros das operações compro- missadas de venda e de compra deve ser, necessariamente, positiva e inferior ao preço unitário do titulo objeto da compra pelo Banco Central do Brasil.
+10. A diferença entre os valores financeiros das operações compromissadas de venda e de compra deve ser, necessariamente, positiva e inferior ao preço unitário do titulo objeto da compra pelo Banco Central do Brasil.
 
 11. O preço unitário de revenda do j-ésimo título será calculado de acordo com a seguinte formula:
 
@@ -54,11 +54,11 @@ PUrecompra\_i = preço unitário de recompra, pelo Banco Central do Brasil, do i
 
 PUrevenda\_j = preço unitário de revenda, pelo Banco Central do Brasil, do j-ésimo título, truncado na sexta casa decimal; PUcompra\_j = preço unitário, aceito pelo Banco Central do Brasil em suas operações compromissadas e divulgado diariamente pelo Demab, de compra do j-ésimo titulo; e MTS = taxa definida no parágrafo cinco.
 
-12. As operações compromissadas de venda e de compra serão liquida- das no mesmo dia em que contratadas, e os respectivos compromissos de recompra e de revenda, no dia útil subseqüente.
+12. As operações compromissadas de venda e de compra serão liquidadas no mesmo dia em que contratadas, e os respectivos compromissos de recompra e de revenda, no dia útil subseqüente.
 
 13. Na data do compromisso, havendo pagamento de cupom de juros relativo ao título objeto de recompra pelo Banco Central do Brasil, o respectivo valor deverá ser-lhe creditado - por meio do Selic, operação código 1068 - antes da liquidação dos compromissos de revenda e de recompra assumidos pela instituição.
 
-14. A instituição que efetuar a liquidação dos compromissos mencio- nados no parágrafo doze após as 12 horas estará sujeita ao pagamento de valor correspondente a 0,0004% do valor do compromisso de revenda ao Banco Central do Brasil, observado que o referido pagamento:
+14. A instituição que efetuar a liquidação dos compromissos mencionados no parágrafo doze após as 12 horas estará sujeita ao pagamento de valor correspondente a 0,0004% do valor do compromisso de revenda ao Banco Central do Brasil, observado que o referido pagamento:
 
 I - não isenta a instituição da obrigatoriedade da liquidação dos compromissos até o horário de encerramento do Selic, previsto em seu Regulamento; e
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI Nº 690, de 24 de dezembro de 1951. Autoriza a abertura de crédito especial, para os fins que especifi ca.
+LEI Nº 690, de 24 de dezembro de 1951. Autoriza a abertura de crédito especial, para os fins que especifica.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autori- zado a abrir o crédito especial de 0$ 250 000,00 (duzentos e cinquenta m11 cruzeiros) para auxiliar com 0$ 100 000,00 (cem mil cruzeiros) as construções do Ginásio"Cristo Re1l; com œ$ 100 000,00 (cem mil cruzeiros), o Colégio Diocesano, ambos de Patos, e com " 50 000,00 (cinquenta mil cruzeiros), o "Co légio Francisca Mendes", de Catolé do Rocha.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 250 000,00 (duzentos e cinquenta m11 cruzeiros) para auxiliar com 0$ 100 000,00 (cem mil cruzeiros) as construções do Ginásio"Cristo Re1l; com œ$ 100 000,00 (cem mil cruzeiros), o Colégio Diocesano, ambos de Patos, e com " 50 000,00 (cinquenta mil cruzeiros), o "Co légio Francisca Mendes", de Catolé do Rocha.
 
 **Parágrafo único** - As quantias de que trata a presente Lei deverão ser entregues aos responsaveis pelas instituições beneficiadas, os quais ficarão obrigados à pres tação de contas a ser feita perante a Secretaria de Educação e Saúde.
 

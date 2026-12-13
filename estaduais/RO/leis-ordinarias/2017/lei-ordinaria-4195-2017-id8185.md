@@ -17,7 +17,7 @@ Autor i -.,.....~~::.!lL.-LL.~~nt6 D. O. nO ..Jcl.q dejQLLi'-~).-
 
 LEI N° 4.195, DE 29 DE NOVEMBRO DE 2017.
 
-Autoriza no âmbito do Estado de Rondônia o uso por instituições de ensino público ou priva- do de auditórios, salas de aulas, laboratórios, hospitais, clínicas, unidades básicas de saúde pertencentes à rede pública de ensino e saúde es- tadual ou conveniadas, para fim exclusivo edu- cacional de inclusão social por programas de ex- tensão universitária em disciplinas livres e mo- dulares semipresenciais com registro e autoriza- ção de seu funcionamento pelo Ministério da Educação - MEC.
+Autoriza no âmbito do Estado de Rondônia o uso por instituições de ensino público ou privado de auditórios, salas de aulas, laboratórios, hospitais, clínicas, unidades básicas de saúde pertencentes à rede pública de ensino e saúde estadual ou conveniadas, para fim exclusivo educacional de inclusão social por programas de extensão universitária em disciplinas livres e modulares semipresenciais com registro e autorização de seu funcionamento pelo Ministério da Educação - MEC.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
@@ -31,11 +31,11 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia-decretou, e eu, 
 
 **Art.4°.** Competem as instituições de ensino público ou privado que se utilizarem dos estabeleci s de ensino educacional e da saúde promoverem a limpeza dos espa-
 
-ços após a utilização dos recintos, bem como pagamento das despesas de energia elétrica e água tratada proporcionalmente consumi da, cabendo a direção das unidades de educa- ção e saúde acompanhar os referidos pagamentos.
+ços após a utilização dos recintos, bem como pagamento das despesas de energia elétrica e água tratada proporcionalmente consumi da, cabendo a direção das unidades de educação e saúde acompanhar os referidos pagamentos.
 
-**Art. 5°.** Responderá exclusivamente as instituições de ensino público ou privado que se utilizarem dos auditórios, salas de aulas, laboratórios, hospitais, clínicas, unidades básicas de saúde pertencentes à rede pública de ensino e/ou saúde estadual com a finali- dade exclusiva educacional de inclusão social por programas de extensão universitária em disciplinas livres/modular e por .quaisquer danos ocorridos ao patrimônio das unida- des de saúde e educação utilizadas.
+**Art. 5°.** Responderá exclusivamente as instituições de ensino público ou privado que se utilizarem dos auditórios, salas de aulas, laboratórios, hospitais, clínicas, unidades básicas de saúde pertencentes à rede pública de ensino e/ou saúde estadual com a finalidade exclusiva educacional de inclusão social por programas de extensão universitária em disciplinas livres/modular e por .quaisquer danos ocorridos ao patrimônio das unidades de saúde e educação utilizadas.
 
-**Art. 6°.** O valor das mensalidades dos cursos realizados pelas instituições de exten- são universitária em disciplinas livres e modulares, quando utilizada as estruturas do Go- verno do Estado de Rondônia somente poderá ser cobrado até 40% (quarenta por cento) do valor da mensalidade do curso das instituições de ensino presenciais já instaladas na região.
+**Art. 6°.** O valor das mensalidades dos cursos realizados pelas instituições de extensão universitária em disciplinas livres e modulares, quando utilizada as estruturas do Governo do Estado de Rondônia somente poderá ser cobrado até 40% (quarenta por cento) do valor da mensalidade do curso das instituições de ensino presenciais já instaladas na região.
 
 Art. 70• Esta Lei entra em vigor na data de sua publicação.
 

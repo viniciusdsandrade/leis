@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.064 , de 4 de Setembro de 1963 Autoriza Govêrno do Estado a conce- der auxílio à viúva e filhos menores de Apolônio Sales de Miranda.
+LEI N.° 3.064 , de 4 de Setembro de 1963 Autoriza Govêrno do Estado a conceder auxílio à viúva e filhos menores de Apolônio Sales de Miranda.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica concedida a pensão mensal de $ 700,00 (setecentos cruzeiros) a D. Zulmira Lima das MeI, cês, viúva do 22 senente da Polícia Militar do Estado, José Salviano das Mercês.
 
-**Art. 2º** - A pensão ora concedida será ex- tinta se a beneficiaria convolar novas núpcias ou passar a ter conduta desonesta.
+**Art. 2º** - A pensão ora concedida será extinta se a beneficiaria convolar novas núpcias ou passar a ter conduta desonesta.
 
 **Art. 30** - A pensão de que trata a presente
 

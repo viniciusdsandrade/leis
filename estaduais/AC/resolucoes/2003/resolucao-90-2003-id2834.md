@@ -25,4 +25,4 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atri
 
 **Art. 2°** - Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 6 de maio de 2003.
 
-**Art. 3°** Revogam- se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA" 6 de maio de 2003. Deputado Sérgio Oliveira Presidente Deputado Moisés Diniz Deputado Rohaid Polanco 2° Secretário 1° Secretário
+**Art. 3°** Revogam-se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA" 6 de maio de 2003. Deputado Sérgio Oliveira Presidente Deputado Moisés Diniz Deputado Rohaid Polanco 2° Secretário 1° Secretário

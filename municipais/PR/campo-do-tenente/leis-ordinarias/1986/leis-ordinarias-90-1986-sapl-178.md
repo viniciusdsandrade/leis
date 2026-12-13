@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/178"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/1986/178/lei_ordinaria_n_90_1986_-_projeto_13.pdf"
 sha256_fonte: "3357b4a6734e9d58093b9b4c8ce625def5eade76f9d9ad3671c71f512354242c"
-sha256_texto: "3886b5c35a71ecfb78b4f2f8ed83c52be7c195fe84cc6075ea9cb2bedeee058f"
+sha256_texto: "2922e4eb85d0c5d5ab8c6e8aec21e5ef30a1947ec437ea4be7df2a176e6e9abf"
 baixado_em: "2026-10-20"
 ---
 
@@ -61,7 +61,7 @@ Nível "A"....CZ$ 6.750,00 Nível "B".... CZ$ 9.000,00 Nível "C".... CZ$ 10.800
 
 **§ 2º** O adicional por tempo de serviço será concedido pelo Chefe do Poder Executivo, mediante requerimento do interessado, ao completar o quinquênio ou mais anos de serviços prestados.
 
-**Art. 6º** Aos integrantes do quadro, que designados para assumir função de chefia, ser- lhe-á devida em a gratificação de função, correspondente a 10% (dez por cento) dos seus vencimentos líquidos;
+**Art. 6º** Aos integrantes do quadro, que designados para assumir função de chefia, ser-lhe-á devida em a gratificação de função, correspondente a 10% (dez por cento) dos seus vencimentos líquidos;
 
 **Art. 7º** A elevação de nível será efetuada atualmente, mediante requerimento ao Chefe
 

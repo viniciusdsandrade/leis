@@ -53,7 +53,7 @@ Praça do Centro Cívico s/n" - CEP: 69.301-380 -Boa Vista-RR — Brasil Fone/Fa
 
 **Art. 5°** As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentárias próprias do Poder Executivo no orçamento da Po ida Civil.
 
-**Art. 6°** Esta Lei Complementar entra em vigor na i ata de sua publicação, revogando- se as disposições em contrário.
+**Art. 6°** Esta Lei Complementar entra em vigor na i ata de sua publicação, revogando-se as disposições em contrário.
 
 Palácio Senador Hélio Campos, 26 de julho de 201
 

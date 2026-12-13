@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12698"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12698/12698_texto_integral.pdf"
 sha256_fonte: "8014c36b42d9e5205d5b962d50915fe2d7e83d08513007d0de990d7f0fb20fcb"
-sha256_texto: "6bf2f7af2386718a50274fc970f37d7456d3ca34268423e64cce353aaa643f30"
+sha256_texto: "5cbbc7e55338abd3c6e0a2ad3d7d915465d1d83ed493e30f6c717a23f7eeaf32"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RAYMUNDO CAPELLINI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Raymundo Capellini”, a Rua 12 do Jardim Fernanda, com início na Rua 10 e término na Rua 09 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Raymundo Capellini”, a Rua 12 do Jardim Fernanda, com início na Rua 10 e término na Rua 09 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 DE JULHO DE 1992.
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica denominado HOSPITAL FRANCISCO BENTO CABRAL, o Hospital recém-construído na cidade de Aguiar-Pb.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 998 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 998 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 1201 08/1987 SECRETARIA DO GOVERNO

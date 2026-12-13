@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1992; 104Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de agosto de 1992; 104Q da Proclamação da República.
 
 Inald ~ Rocha Leitão Cidadania
 

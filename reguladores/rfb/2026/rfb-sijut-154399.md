@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154399
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154399/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154399"
-sha256_texto: "b241236f1f99f355b304e1719874e6ef5e0e4121fa4d7b03ba264977da6f0822"
+sha256_texto: "d584132438f53e9ea0c1a144e8f5da66833e1b564782b7bb30cde92f410bfd9a"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 213, de 3 de novembro de 2026
@@ -142,7 +142,7 @@ a) na prestação de serviços hospitalares e de auxílio diagnóstico e terapia
 
 [...]
 
-**§ 3º** Para fins de aplicação do disposto na alínea “a” do inciso II do § 1º, entende- se como atendimento às normas da Anvisa, entre outras, a prestação de serviços em ambientes desenvolvidos de acordo com o item 3 - Dimensionamento, Quantificação e Instalações Prediais dos Ambientes da Parte II - Programação Físico-Funcional dos Estabelecimentos Assistenciais de Saúde da Resolução RDC
+**§ 3º** Para fins de aplicação do disposto na alínea “a” do inciso II do § 1º, entende-se como atendimento às normas da Anvisa, entre outras, a prestação de serviços em ambientes desenvolvidos de acordo com o item 3 - Dimensionamento, Quantificação e Instalações Prediais dos Ambientes da Parte II - Programação Físico-Funcional dos Estabelecimentos Assistenciais de Saúde da Resolução RDC
 
 nº 50, de 21 de fevereiro de 2002, cuja comprovação deve ser feita mediante alvará da vigilância sanitária estadual ou municipal.
 
@@ -300,7 +300,7 @@ a) as atividades contempladas pelos percentuais de presunção de 8% para o IRPJ
 
 b) na hipótese de exercício de atividades diversificadas, deve ser aplicado o percentual de presunção correspondente a cada atividade;
 
-c) à luz da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012, consideram- se:
+c) à luz da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012, consideram-se:
 
 c.1) “serviços hospitalares” aqueles vinculados às atividades desenvolvidas por hospitais, voltados diretamente à promoção da saúde, prestados pelos
 
@@ -330,7 +330,7 @@ D O C UM E N TO V A L ID AD O 17. Em seu primeiro questionamento, a consulente i
 
 19. Superada a questão relativa ao local de prestação dos serviços, a solução da controvérsia demanda, ainda, a análise da qualificação material das atividades desenvolvidas, notadamente para verificar se podem ser enquadradas como “serviços hospitalares” ou “serviços de auxílio diagnóstico e terapia”, nos termos da RDC nº 50, de 2002, bem como a verificação da presença do “elemento de empresa” na organização da consulente.
 
-20. A RDC nº 50, de 2002, estabelece o Regulamento Técnico aplicável ao planejamento, à programação, à elaboração e à avaliação de projetos físicos de estabelecimentos assistenciais de saúde, delineando os parâmetros de organização do ambiente assistencial. Nesse contexto, impõe- se verificar se os serviços prestados, ainda que realizados em estabelecimentos de terceiros, encontram-se efetivamente inseridos em ambiente assistencial integrado, nos termos da referida norma.
+20. A RDC nº 50, de 2002, estabelece o Regulamento Técnico aplicável ao planejamento, à programação, à elaboração e à avaliação de projetos físicos de estabelecimentos assistenciais de saúde, delineando os parâmetros de organização do ambiente assistencial. Nesse contexto, impõe-se verificar se os serviços prestados, ainda que realizados em estabelecimentos de terceiros, encontram-se efetivamente inseridos em ambiente assistencial integrado, nos termos da referida norma.
 
 21. À luz dessas premissas, os serviços relativos a procedimentos cirúrgicos, exames,
 

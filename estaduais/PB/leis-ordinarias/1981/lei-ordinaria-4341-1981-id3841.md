@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.341 , de 17 de de 19g1 dezembro Concede o Título de Cidadão Parai- bano ao Jornalista Fernando Wallach dá outras providências.
+LEI N.° 4.341 , de 17 de de 19g1 dezembro Concede o Título de Cidadão Paraibano ao Jornalista Fernando Wallach dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedido o título de Cidadão Paraiba- no ao Jornalista Fernando Wallach, pelos seus serviços prestados Paraiba.
+**Art. 12** - Fica concedido o título de Cidadão Paraibano ao Jornalista Fernando Wallach, pelos seus serviços prestados Paraiba.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua - publicação, revogadas as disposições em contrário. sarivial (Tarcisio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

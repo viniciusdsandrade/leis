@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 I - Nas operações ou prestações internas ou naquelas que tenham se iniciado no exterior:
 
-a) 25% (vinte e cinco por cento) nas opera ções com as seguintes mercadorias ou bens: 1) armas e munições, suas partes e aces- sórios; 2) cervejas e bebidas alcóolicas; 3) perfumes e cosméticos; 4) cigarros, charutos e tabacos; 5) embarcações de esporte e recreação. % (nove por cento) nas operações com ouro e pedras preciosas; 12% (doze por cento) nas operações com c) as seguintes mercadorias: 1) animais vivos;
+a) 25% (vinte e cinco por cento) nas opera ções com as seguintes mercadorias ou bens: 1) armas e munições, suas partes e acessórios; 2) cervejas e bebidas alcóolicas; 3) perfumes e cosméticos; 4) cigarros, charutos e tabacos; 5) embarcações de esporte e recreação. % (nove por cento) nas operações com ouro e pedras preciosas; 12% (doze por cento) nas operações com c) as seguintes mercadorias: 1) animais vivos;
 
 DOn: 1844 DE25DE JULHODE/P89 n° 1827 do dia 30 / 06189 Pubicado no Diário Oficial ERRATA Лона
 
 . 2
 
-2) carnes e miúdos comestíveis frescos, res friados, temperados ou congelados, de bovino, suíno, caprino, ovino , coelho e ave; 3) peixes frescos, resfriados ou congela- dos; 4) arroz; 5) feijão 6) farinha de mandioca; 7) sal de cozinha; 8) produtos hortifrutigranjeiros em esta- do natural.
+2) carnes e miúdos comestíveis frescos, res friados, temperados ou congelados, de bovino, suíno, caprino, ovino , coelho e ave; 3) peixes frescos, resfriados ou congela- dos; 4) arroz; 5) feijão 6) farinha de mandioca; 7) sal de cozinha; 8) produtos hortifrutigranjeiros em estado natural.
 
 d) 17% (dezessete por cento) nos demais ca sos;
 
@@ -45,11 +45,11 @@ a) a máxima, se inferior à prevista nesse artigo;
 
 b) a mínima, se superior à prevista nesse artigo;
 
-II - as alíquotas estabelecidas em convê- nios pelos Estados e pelo Distrito Federal.
+II - as alíquotas estabelecidas em convênios pelos Estados e pelo Distrito Federal.
 
 **Art. 29** - atacadista
 
-I - o industrial, comerciante ou distribuidor, relativamente ao imposto devido pelas saídas subse- quentes, promovidas por qualquer estabelecimento localizado neste Esta do • as distribuidoras de energia elétrica,
+I - o industrial, comerciante ou distribuidor, relativamente ao imposto devido pelas saídas subsequentes, promovidas por qualquer estabelecimento localizado neste Esta do • as distribuidoras de energia elétrica,
 
 • 3 relativamente ao pagamento do imposto devido desde a produção ou im portação até a entrega ao consumidor final.
 
@@ -65,39 +65,39 @@ I - o industrial, comerciante ou distribuidor, relativamente ao imposto devido p
 
 § 2°
 
-**§ 3º** - Para efeito da incidência do impos to de que trata esta Lei, presumir-se-á operação tributável não re- gistrada, quando constatado:
+**§ 3º** - Para efeito da incidência do impos to de que trata esta Lei, presumir-se-á operação tributável não registrada, quando constatado:
 
-I - diferença apurada pelo cotejo entre as saídas registradas e o valor resultante das somas das saídas sem lucro e o lucro achado pela aplicação de percentual arbitrado atra- vés de Resolução do Secretário de Estado da Fazenda;
+I - diferença apurada pelo cotejo entre as saídas registradas e o valor resultante das somas das saídas sem lucro e o lucro achado pela aplicação de percentual arbitrado através de Resolução do Secretário de Estado da Fazenda;
 
 II - efetivação de despesas, pagas ou arbi tradas, em limite superior ao lucro bruto auferido pelo contribuinte;
 
-III - registro de saídas em montante infe- rior ao indicado pela aplicação de índices médios de rotação de esto que apurado no local em que estiver situado o estabelecimento do con tribuinte e atraves de dados coletados em estabelecimentos do mesmo ramo;
+III - registro de saídas em montante inferior ao indicado pela aplicação de índices médios de rotação de esto que apurado no local em que estiver situado o estabelecimento do con tribuinte e atraves de dados coletados em estabelecimentos do mesmo ramo;
 
-IV - diferença entre o movimento tributá- vel médio apurado em regime especial e o registrado nos 12 (doze) me ses imediatamente anteriores;
+IV - diferença entre o movimento tributável médio apurado em regime especial e o registrado nos 12 (doze) me ses imediatamente anteriores;
 
 • 4
 
 V - diferença apurada mediante controle físico dos bens, assim entendido o confronto entre o número de uni dades estocadas e o número de entradas e de saídas.
 
-**§ 4º** - Não perdurará a presunção menciona da nos incisos I, II e III do parágrafo anterior, quando em contrá- rio provarem os lançamentos regularmente efetuados em escrita comer- cial revestida das formalidades legais.
+**§ 4º** - Não perdurará a presunção menciona da nos incisos I, II e III do parágrafo anterior, quando em contrário provarem os lançamentos regularmente efetuados em escrita comercial revestida das formalidades legais.
 
 **§ 5º** - Não será considerada revestida das formalidades legais, para os efeitos do parágarfo anterior, a escri ta contabil, nos seguintes casos:
 
 I - quando contiver vícios ou irregulari dades que objetivem ou possibilitem a sonegação de tributos;
 
-II - quando a escrita ou documentos fis- cais emitidos e recebidos contiverem omissões ou vícios, ou quando se verifiquem com evidência que as quantidades, operações, prestações ou valores nestes últimos lançados, são inferiores aos reais;
+II - quando a escrita ou documentos fiscais emitidos e recebidos contiverem omissões ou vícios, ou quando se verifiquem com evidência que as quantidades, operações, prestações ou valores nestes últimos lançados, são inferiores aos reais;
 
-III - quando forem declarados extraviados os livros ou documentos fiscais, salvo se o contribuinte fizer com- provação das operações e que sobre as mesmas pagou o imposto devido;
+III - quando forem declarados extraviados os livros ou documentos fiscais, salvo se o contribuinte fizer comprovação das operações e que sobre as mesmas pagou o imposto devido;
 
-IV - quando o contribuinte, embora notifi cado, persistir no propósito de não exibir seus livros e documen- tos para exame.
+IV - quando o contribuinte, embora notificado, persistir no propósito de não exibir seus livros e documentos para exame.
 
-**§ 6º** - Qualquer acréscimo patrimonial não justificado pela declaração de rendimentos apresentada à Fazenda Fe- deral, para fins de pagamento do imposto sobre rendas e proventos de qualquer natureza, que integrar o patrimônio de pessoa física, titu- lar, sócio ou acionista de firma individual ou de pessoa jurídica contribuintes do imposto, será considerado, em relação aos últimos como relativo à operação ou prestação tributável não registrada. Art: 81 -
+**§ 6º** - Qualquer acréscimo patrimonial não justificado pela declaração de rendimentos apresentada à Fazenda Federal, para fins de pagamento do imposto sobre rendas e proventos de qualquer natureza, que integrar o patrimônio de pessoa física, titular, sócio ou acionista de firma individual ou de pessoa jurídica contribuintes do imposto, será considerado, em relação aos últimos como relativo à operação ou prestação tributável não registrada. Art: 81 -
 
 III -
 
 IV - deixar de pagar o imposto, no prazo
 
-. 5 regulamentar, quando relativo à operação ou prestação promovidas sem a emissão do documento fiscal próprio - multa de 150% (cento e cin- qüenta por cento);
+. 5 regulamentar, quando relativo à operação ou prestação promovidas sem a emissão do documento fiscal próprio - multa de 150% (cento e cinqüenta por cento);
 
 V -
 
@@ -115,7 +115,7 @@ XVII - promover as operações descritas no inciso X, com documento fiscal de op
 
 XVIII - executar serviços de transporte de comunicação sem a emissão do documento fiscal correspondente -mul ta de 150% (cento e cinquenta por cento);
 
-XIX - executar os serviços de transporte e comunicação com documento fiscal inidôneo - multa de 200% ( duzentos por cento); deixar de pagar ou contribuir para que o sujeito passivo deixe de pagar o imposto, nas hipóteses não compreendidas nos incisos anteriores - multa de 150% (cento e cin- quenta por cento).
+XIX - executar os serviços de transporte e comunicação com documento fiscal inidôneo - multa de 200% ( duzentos por cento); deixar de pagar ou contribuir para que o sujeito passivo deixe de pagar o imposto, nas hipóteses não compreendidas nos incisos anteriores - multa de 150% (cento e cinquenta por cento).
 
 **§ 1º** - Considerar-se-á inidôneo o documen to fiscal:
 
@@ -131,19 +131,19 @@ Art. 124
 
 **§ 1º** - Quando o Auto de Infração for rela tivo a procedimento fiscal do qual tenha decorrido a apreensão de mercadoria, o prazo para apresentação de defesa é de 30 dias.
 
-**Art. 162** - § lº - Tratando-se de mercadoria de fá- cil deterioração, com prazo certo de vencimento ou que tenha a sua comercialização proibida, tais circunstâncias deverão ser expressamen te mencionadas no Termo de Apreensão.
+**Art. 162** - § lº - Tratando-se de mercadoria de fácil deterioração, com prazo certo de vencimento ou que tenha a sua comercialização proibida, tais circunstâncias deverão ser expressamen te mencionadas no Termo de Apreensão.
 
 **§ 2º** -
 
-**§ 3º** - As mercadoria, com prazo certo de venci mento ou proibição de comercialização, poderão, a critério da auto- ridade competente, ser doadas a instituições de caridade ou de assis tência social ou destinadas a órgãos públicos mediante recibo.
+**§ 3º** - As mercadoria, com prazo certo de venci mento ou proibição de comercialização, poderão, a critério da autoridade competente, ser doadas a instituições de caridade ou de assis tência social ou destinadas a órgãos públicos mediante recibo.
 
-**Art. 175** - As disposições desta Lei con- cernentes ao Processo Administrativo Tributário, ao pedido de resti tuição de tributos, à constituição e atualização do crédito tribu- tário e à Certidão Negativa aplicam-se aos demais tributos da com- petência tributária do Estado.
+**Art. 175** - As disposições desta Lei concernentes ao Processo Administrativo Tributário, ao pedido de resti tuição de tributos, à constituição e atualização do crédito tributário e à Certidão Negativa aplicam-se aos demais tributos da competência tributária do Estado.
 
 **§ 1º** - A restituição de tributos será re gida pelas normas previstas na Lei nº 5.172, de 25 de outubro 1966, ou em Lei Complementar que venha substituí-la.
 
 **§ 2º** - Compete ao Secretário de Estado da Fazenda a autorização da restituição, que poderá ser feita em forma de crédito, para pagamento futuro de tributo, ou em espécie.
 
-**Art. 177** - Fica instiutída a Unidade Pa- drão Fiscal do Estado de Rondônia, a qual figurará, na legislação tributável, sob a forma abreviada da UPF/RO, no valor de NCz$ 23,00 (vinte e três cruzados novos).
+**Art. 177** - Fica instiutída a Unidade Padrão Fiscal do Estado de Rondônia, a qual figurará, na legislação tributável, sob a forma abreviada da UPF/RO, no valor de NCz$ 23,00 (vinte e três cruzados novos).
 
 . 7
 

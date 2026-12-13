@@ -215,7 +215,7 @@ baixado_em: 2026-10-13
 
 **VIII -** objetivos históricos, obras de artes, e etc. destinados à coleções, mediante prévia autorização do Governador; e
 
-**IX -** em casos excepcionais, quando autorizado pelo Governa-dor ou em virtude de expressa disposição em Lei, serão feitos adiantamentos de quantias à funcionários, por conta de dotações ou créditos relativo a material.
+**IX -** em casos excepcionais, quando autorizado pelo Governador ou em virtude de expressa disposição em Lei, serão feitos adiantamentos de quantias à funcionários, por conta de dotações ou créditos relativo a material.
 
 **Art. 25.** O prazo da aplicação dos adiantamentos recebidos por servidores públicos, não poderá ser superior a trinta dias, salvo se a Lei estabelecer maiores para determinados casos.
 
@@ -398,5 +398,3 @@ baixado_em: 2026-10-13
 **OMAR SABINO DE PAULA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 16

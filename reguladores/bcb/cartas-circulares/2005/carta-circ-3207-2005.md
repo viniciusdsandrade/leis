@@ -24,7 +24,7 @@ Os horários e os prazos previstos no Regulamento do Selic, aprovado pela Circul
 
 I - item 6-3-3-13: o horário de funcionamento do Selic é das 6h30 às 18h30;
 
-II - item 6-3-6-11, alínea "b": são transmitidos automaticamente pelo Selic, às 9h30, os comandos de compra e venda no dia da liquida- ção do correspondente termo;
+II - item 6-3-6-11, alínea "b": são transmitidos automaticamente pelo Selic, às 9h30, os comandos de compra e venda no dia da liquidação do correspondente termo;
 
 III - item 6-3-6-16: transmitido um comando, todos os demais requeridos para o registro e a liquidação da operação ou das operações associadas ou conjugadas devem ser transmitidos no prazo de 60 minutos;
 

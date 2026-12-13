@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002787
 
 Revoga os normativos que especifica.
 
-Ficam revogadas as Cartas-Circulares n.s 434, de 02.05.80, e 1.093, de 27.09.84, tendo em vista terem sido seus dispo- sitivos abrangidos por legislacao e regulamentacao posteriores.
+Ficam revogadas as Cartas-Circulares n.s 434, de 02.05.80, e 1.093, de 27.09.84, tendo em vista terem sido seus dispositivos abrangidos por legislacao e regulamentacao posteriores.
 
 Brasilia, 19 de fevereiro de 1998.
 

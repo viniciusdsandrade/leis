@@ -1,5 +1,5 @@
 ---
-titulo: "PORTARIA Nº 51, DE 25 DE MarÃ§o DE 2025"
+titulo: "PORTARIA Nº 51, DE 25 DE Março DE 2025"
 orgao: "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Acre"
 tipo: "Portaria"
 numero: "51"
@@ -12,9 +12,9 @@ edicao: "59"
 fonte: "https://www.in.gov.br/web/dou/-/portaria-n-51-de-25-de-marao-de-2025-620172612"
 baixado_em: 2026-10-15
 ---
-# PORTARIA Nº 51, DE 25 DE MarÃ§o DE 2025
+# PORTARIA Nº 51, DE 25 DE Março DE 2025
 
-PORTARIA Nº 51, DE 25 DE MarÃ§o DE 2025
+PORTARIA Nº 51, DE 25 DE Março DE 2025
 
 O Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Acre - Ifac, no uso de suas atribuições legais conferidas pelo artigo 12 da Lei nº 11.892, de 29 de dezembro de 2008, nomeado pelo Decreto Presidencial de 30 de setembro de 2024, publicado no Diário Oficial da União - DOU nº 190, seção 2, página 1, de 1º de outubro de 2024, resolve:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36227"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36227/36227_texto_integral.pdf"
 sha256_fonte: "fd05c9130396f50526308d6452afb5b22eb74945412cf8d6991b157b00bfc5d3"
-sha256_texto: "7799298f12174809a5a0498fc6d66ff3c50c864be6683fb64123515bc9f68c1b"
+sha256_texto: "37a1f8f8cf832c5d558394574b66fb7a2bc6e8af15549d6013c85e1fc6d44d3b"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,7 +39,7 @@ IV - VETADO
 
 **Art. 3º** - VETADO
 
-**Art. 4º** - Fica autorizado o Município de Campinas a ﬁrmar convênio com a Pastoral da Criança, com a ﬁnalidade de aprimoramento da produção e distribuição da multimistura.
+**Art. 4º** - Fica autorizado o Município de Campinas a firmar convênio com a Pastoral da Criança, com a finalidade de aprimoramento da produção e distribuição da multimistura.
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de dezembro de 2011
 
@@ -57,7 +57,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 "Art. 1º -......................
 
-**Parágrafo único** - Para a ﬁnalidade desta lei, entende-se como multimistura o composto alimentar com a seguinte composição:
+**Parágrafo único** - Para a finalidade desta lei, entende-se como multimistura o composto alimentar com a seguinte composição:
 
 I - 70% (setenta por cento) de farelo (de arroz ou trigo) tostado;
 

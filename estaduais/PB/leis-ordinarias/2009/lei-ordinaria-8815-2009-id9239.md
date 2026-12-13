@@ -27,7 +27,7 @@ Dispõe sobre parcelamento de débitos liscais, relacionados ao ICM e ao ICMS, n
 
 O PRESIDENTE DA ASSEMULÉIA LEGISLATIVA 00 ESTADO l>A PARAÍBA; Faço saber que o Governador do Estado da Paraíba adotou a Mcdid<1 Provisória n° 124 de 26 de maio de 2009; que a Assem bléia Legislativa apro vou, c cu, Arthur C unha Lima, Pt·csidcntr da !\Ilesa da Assembléia l .cgislativa. para os efeitos do disposto na Emenda Constitucional 11° 32 de 200 1 da Constituição Federal e do Art. 63 , § 3° da Constituição do Estado da Paraíba ele a Resolução n° 982/2005 da Assembléia Legis lati va, PROMULGO, a scg.uilltc l .ci:
 
-**Art. 1°** Fica instituído o programa de parcelamento inccnti vaJo, através elo qual os débitos fi scais relacionados com o ICM e ICMS. cujos fatos geradores tenham ocorrido até 30 de junho de 2008, constituídos ou não. inclusive os espontaneamente denunciados pelo contribuinte. inscritos ou não em dívida ativa. ainda que aj uizados, observadas as condições e os limites estabelecidos nesta L ei.
+**Art. 1°** Fica instituído o programa de parcelamento inccnti vaJo, através elo qual os débitos fiscais relacionados com o ICM e ICMS. cujos fatos geradores tenham ocorrido até 30 de junho de 2008, constituídos ou não. inclusive os espontaneamente denunciados pelo contribuinte. inscritos ou não em dívida ativa. ainda que aj uizados, observadas as condições e os limites estabelecidos nesta L ei.
 
 ~ I 0 Para os efe itos do " capul'', considera-se débito fiscal o imposto, adicionado de multas, juros de mora e demais acréscimos previstos na legis lação, atualizados monetariamen te.
 
@@ -43,7 +43,7 @@ I - aplica-se a dé bito fisca l objeto de parcelamento anterior, cancelado até
 
 li - poderá ser deferido, independentemente da ex istência de parcelamentos anteriormente concedidos; 111 - não autoriza a restituição ou compensação das importélncias já recolhidas;
 
-IV - nfío se aplica a débito fi scal:
+IV - nfío se aplica a débito fiscal:
 
 a) objeto de parcelamento em curso ~
 

@@ -25,11 +25,11 @@ sanciono a seguinte Lei:
 
 Art. lQ - Fica reconh ecida de utilida de públic a a As- sociaçã o dos Morado res do Sítio Santa Gertru des, com sede e foro na cidade de Patos, Estado da Paraíb a.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
 
 Art. 3Q - Revoga m-se as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 04 de novemb ro de 19931 105Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de novemb ro de 19931 105Q da Proclam ação da Repúbl ica.
 
 Ambien te
 

@@ -19,4 +19,4 @@ baixado_em: 2026-10-15
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Doder Legislativo decreta e promulga a seguinte resolução: Art. le - É delegada competência à Mesa Diretora para, nos períodos de recesso legislativo, aprovar as propostas de alteração dos Quadros de Detalhamento de Despesas - QDD do Diçamento do Esta do, oriundas da Chefia do Poder Executivo, independentemente da au diência das Comissões técnicas pertinentes.
 
-**Art. 2º** - Esta Resolução entrará em vigor na data de sua pu-' blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Mace ió, 15 de junho de 1988. Inelle Ninasio FRANCISCO MELLO Presidente Publicado na Şecretaria da Assembléia Legislativa Estadual, em Ma- ceió, 15 de junho de 1988. AROS CORREIA Diretor Geral
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua pu-' blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Mace ió, 15 de junho de 1988. Inelle Ninasio FRANCISCO MELLO Presidente Publicado na Şecretaria da Assembléia Legislativa Estadual, em Maceió, 15 de junho de 1988. AROS CORREIA Diretor Geral

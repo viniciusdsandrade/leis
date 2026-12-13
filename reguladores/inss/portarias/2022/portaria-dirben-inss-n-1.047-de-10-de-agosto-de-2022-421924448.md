@@ -23,7 +23,7 @@ O DIRETOR DE BENEFÍCIOS E RELACIONAMENTO COM O CIDADÃO DO INSTITUTO NACIONAL D
 
 **Art. 1º** Alterar a Portaria DIRBEN/INSS Nº 949, de 18 de novembro de 2021, que dispõe sobre as regras e os procedimentos para análise do direito ao Benefício de Auxílio-Inclusão à Pessoa com Deficiência, que passa vigorar com as seguintes alterações:
 
-Art. 7° ......................................................................................................................
+“Art. 7° ......................................................................................................................
 
 ..................................................................................................................................
 
@@ -41,15 +41,15 @@ III - 86 (SUSP. BPC EXERCE ATIVIDADE REMUNERADA), suspensão.
 
 **§ 2º** Na hipótese de benefício assistencial anterior com motivo de suspensão ou cessação diverso do definido no parágrafo 1º, quando possível, caberá a alteração para possibilitar o reconhecimento do direito ao auxílio-inclusão." (NR)
 
-Art. 8° Para fins do disposto no caput do art. 7º, a deficiência será presumida quando o requerente estiver com Benefício Assistencial à Pessoa com Deficiência (B-87) ativo, suspenso ou cessado em conformidade com o previsto nos §§ 1º e 2º do artigo 7º. (NR)
+“Art. 8° Para fins do disposto no caput do art. 7º, a deficiência será presumida quando o requerente estiver com Benefício Assistencial à Pessoa com Deficiência (B-87) ativo, suspenso ou cessado em conformidade com o previsto nos §§ 1º e 2º do artigo 7º.” (NR)
 
-Art. 10. ....................................................................................................................
+“Art. 10. ....................................................................................................................
 
 ...................................................................................................................................
 
 **§ 2°** A concessão do Auxílio-Inclusão à Pessoa com Deficiência (B-18), em decorrência de sua natureza assistencial, independe de carência, devendo o requerimento ser indeferido quando, na DER, não restarem comprovados a filiação ao RGPS ou RPPS, inclusive originário de vínculo militar, ou ainda, o exercício da atividade remunerada. (NR)
 
-Art. 11. ....................................................................................................................
+“Art. 11. ....................................................................................................................
 
 **§ 1°** O valor da remuneração considerado será o auferido à época da Data de Entrada do Requerimento - DER do Auxílio-Inclusão da Pessoa com Deficiência (B-18).
 
@@ -57,17 +57,17 @@ III - 86 (SUSP. BPC EXERCE ATIVIDADE REMUNERADA), suspensão.
 
 **§3°** Para o segurado especial sem contribuição facultativa, o valor de remuneração auferido a ser considerado será de 1 (um) salário-mínimo.
 
-**§4°** Para o segurado especial que contribui facultativamente não será exigida a continuidade das contribuições previdenciárias para manutenção do direito ao Auxílio-Inclusão, cabendo entretanto, a comprovação da continuidade do exercício da atividade remunerada no período de manutenção do Auxílio-Inclusão. (NR)
+**§4°** Para o segurado especial que contribui facultativamente não será exigida a continuidade das contribuições previdenciárias para manutenção do direito ao Auxílio-Inclusão, cabendo entretanto, a comprovação da continuidade do exercício da atividade remunerada no período de manutenção do Auxílio-Inclusão.” (NR)
 
-Art. 11-A. Para fins de análise do requerimento ao Auxílio-Inclusão à Pessoa com Deficiência (B-18), a data a ser considerada como sendo do início da atividade remunerada será:
+“Art. 11-A. Para fins de análise do requerimento ao Auxílio-Inclusão à Pessoa com Deficiência (B-18), a data a ser considerada como sendo do início da atividade remunerada será:
 
 **§ 1°** Para o segurado especial com ou sem contribuição facultativa, de acordo com a data da documentação apresentada visando a comprovação do exercício da atividade laborativa de natureza rural nos moldes da legislação previdenciária;
 
 **§ 2°** Para o trabalhador avulso, o primeiro dia da competência em que foi efetuada a primeira contribuição previdenciária sem que se verifique interrupção nos recolhimentos, anterior a DER do Auxílio-inclusão.
 
-**§ 3°** Caberá a devolução de valores recebidos a título de Benefício Assistencial à Pessoa com Deficiência (B-87) em concomitância com o exercício de atividade remunerada, observado o disposto nos § 1º e § 2º deste artigo. (NR)
+**§ 3°** Caberá a devolução de valores recebidos a título de Benefício Assistencial à Pessoa com Deficiência (B-87) em concomitância com o exercício de atividade remunerada, observado o disposto nos § 1º e § 2º deste artigo.” (NR)
 
-**Art. 2°.** Revoga-se a alínea b do § 5º do art. 10 da Portaria DIRBEN/INSS Nº 949, de 18 de novembro de 2021.
+**Art. 2°.** Revoga-se a alínea “b” do § 5º do art. 10 da Portaria DIRBEN/INSS Nº 949, de 18 de novembro de 2021.
 
 **Art. 3º.** Esta Portaria entra em vigor na data de sua publicação.
 

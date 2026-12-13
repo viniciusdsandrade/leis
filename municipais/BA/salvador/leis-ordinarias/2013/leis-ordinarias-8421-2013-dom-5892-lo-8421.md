@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "707565493d411b031a23d1a09e8f8c29acc948337cb0d80de073ff49cb9eb3c8"
-sha256_texto: "940b730a7560a86491ad48d431dd1a6821b4089ae45cf7a3914983a2e394fc27"
+sha256_texto: "469b04885471ce8869bb66bbf09c38b42d9c7d7631f527c633c316556d99c929"
 publicacao: "DOM nº 5892 de 16/07/2013"
 data_publicacao: 2013-07-16
 codigo_identificador: "DOM-5892-LO-8421"
@@ -1216,7 +1216,7 @@ IV - a descrição do fato que constitui a infração;
 
 V - a indicação expressa da disposição legal infringida e da penalidade aplicável;
 
-VI - a determinação da exigência e intimação ao notificado para cumpri- la ou impugnála, no prazo de 30 (trinta) dias;
+VI - a determinação da exigência e intimação ao notificado para cumpri-la ou impugnála, no prazo de 30 (trinta) dias;
 
 VII - a assinatura do notificante, ou certificação eletrônica, na forma desta Lei, e indicação de seu cargo ou função e registro funcional;
 

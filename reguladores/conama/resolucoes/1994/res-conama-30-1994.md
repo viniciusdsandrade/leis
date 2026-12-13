@@ -19,11 +19,11 @@ RESOLUÇÃO CONAMA nº 30, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Mato Grosso do Sul.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Mato Grosso do Sul.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199251, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, em cumprimento ao disposto no artigo 6º do Decreto nº 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 1º de outubro de 1993, e a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Mato Grosso do Sul, resolve:
 
-**Art. 1o** Considera-se vegetação primária aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos antrópicos mínimos, a ponto de não afetar signi- ficativamente suas características originais de estrutura e de espécies.
+**Art. 1o** Considera-se vegetação primária aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos antrópicos mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
 **Parágrafo único.** A vegetação de que trata este artigo é composta pelas formações florestais denominadas Floresta Estacional Decidual (Floresta das Terras Baixas, Floresta das Terras Baixas com dossel emergente, Floresta Submontana, Floresta Submontana com dossel emergente) e Floresta Estacional Semidecidual (Floresta Aluvial, Floresta Aluvial com dossel emergente, Floresta Submontana).
 
@@ -35,9 +35,9 @@ I - Estágio Inicial:
 
 a) fisionomia herbáceo/arbustiva, formando um estrato, variando de fechado a aberto, com a presença de espécies predominantemente heliófitas;
 
-b) as espécies lenhosas ocorrentes variam entre 01 a 10 espécies, apresentando am- plitude diamétrica e altura pequenas, podendo a altura das espécies lenhosas do dossel chegar até 10 m, com área basal (m²/ha) variando entre 7 a 20 m²/ha, com distribuição diamétrica variando até 15 cm, e média de amplitude do DAP 8,0 cm;
+b) as espécies lenhosas ocorrentes variam entre 01 a 10 espécies, apresentando amplitude diamétrica e altura pequenas, podendo a altura das espécies lenhosas do dossel chegar até 10 m, com área basal (m²/ha) variando entre 7 a 20 m²/ha, com distribuição diamétrica variando até 15 cm, e média de amplitude do DAP 8,0 cm;
 
-c) as epífitas são raras, as lianas herbáceas abundantes, e as lianas lenhosas apresen- tam-se ausentes. As espécies gramíneas são abundantes. A serapilheira, quando presente, pode ser contínua ou não, formando uma camada fina pouco decomposta;
+c) as epífitas são raras, as lianas herbáceas abundantes, e as lianas lenhosas apresentam-se ausentes. As espécies gramíneas são abundantes. A serapilheira, quando presente, pode ser contínua ou não, formando uma camada fina pouco decomposta;
 
 d) no subosque (sinúsias arbustivas) é comum a ocorrência de arbustos umbrófilos, principalmente de espécies de rubiáceas, mirtáceas e melastomatáceas;
 
@@ -65,9 +65,9 @@ a) fisionomia arbórea fechada, tendendo a ocorrer distribuição contígua de c
 
 b) grande número de estratos, com árvores, arbustos, ervas terrícolas, trepadeiras e epífitas, cuja abundância e número de espécies variam em função edafoclimática. As copas superiores em geral são horizontalmente amplas;
 
-c) as espécies lenhosas ocorrentes são superiores a 30 espécies, a amplitude de diâ- metro e altura das espécies lenhosas do dossel é superior a 18 m, com área basal (m²/ha) superior a 30 m²/ha, com distribuição diamétrica variando entre 20 a 50 cm, e média de amplitude do DAP de 30 cm;
+c) as espécies lenhosas ocorrentes são superiores a 30 espécies, a amplitude de diâmetro e altura das espécies lenhosas do dossel é superior a 18 m, com área basal (m²/ha) superior a 30 m²/ha, com distribuição diamétrica variando entre 20 a 50 cm, e média de amplitude do DAP de 30 cm;
 
-d) as epífitas são abundantes, as lianas herbáceas raras e as lianas lenhosas encontram- se presentes. As gramíneas são raras. A serapilheira está presente, variando em função do tempo e da localização, apresentando intensa decomposição;
+d) as epífitas são abundantes, as lianas herbáceas raras e as lianas lenhosas encontram-se presentes. As gramíneas são raras. A serapilheira está presente, variando em função do tempo e da localização, apresentando intensa decomposição;
 
 e) no subosque, os estratos arbustivos e herbáceos aparecem com maior ou menor freqüência, sendo os arbustivos aqueles que foram citados no estágio médio de regeneração (arbustos umbrófilos) e o herbáceo formado por bromeliáceas, aráceas, marantáceas e heliconiáceas, notadamente nas áreas mais úmidas; f ) as espécies mais comuns, indicadoras do estágio avançado de regeneração, são entre outras: a peroba (Aspidosperma sp), canafístula (Peltophorum dobium), jequitibá (Cariniana estrellensis), louro-preto (Cordia chamissoniana), figueira (Ficus sp), breu (Protium sp), bálsamo (Myrocarpus frondosus), canjerana (Cabralea sp), quebracho (Schinopsis spp), maria-preta (Diatenopterux sorbifolia), pau-ferro (Cacsalpinia ferrea), jatobá (Hymenea spp), pau-marfim (Balfourodendron riedelianum), paineira (Chrostia
 
@@ -85,9 +85,9 @@ IV - da localização geográfica; e
 
 V - da área e da configuração da formação analisada.
 
-**Parágrafo único.** A variação de tipologia de que tratam os artigos 1o e 2o desta Resolu- ção será analisada no exame dos casos submetidos à consideração do órgão ambiental competente.
+**Parágrafo único.** A variação de tipologia de que tratam os artigos 1o e 2o desta Resolução será analisada no exame dos casos submetidos à consideração do órgão ambiental competente.
 
-**Art. 4o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 4o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 HENRIQUE BRANDÃO CAVALCANTI - Presidente do Conselho ROBERTO SÉRGIO STUDART WIEMER - Secretário-Executivo Substituto
 

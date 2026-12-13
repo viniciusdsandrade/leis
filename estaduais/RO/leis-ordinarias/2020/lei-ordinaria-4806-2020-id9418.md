@@ -71,9 +71,9 @@ SERVIDORES DO PJRO
 
 TOTAL R$ 27.274.759,09
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/07/2020, às 14:31, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/07/2020, às 14:31, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012382185 e o código CRC BCB08EBD.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012382185 e o código CRC BCB08EBD.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.202500/2020-39 SEI nº 0012382185
 

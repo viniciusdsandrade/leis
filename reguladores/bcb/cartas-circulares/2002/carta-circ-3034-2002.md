@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003034
 
-Divulga procedimentos relativos ao cumprimento e à consulta à exigi- bilidade adicional sobre depósitos.
+Divulga procedimentos relativos ao cumprimento e à consulta à exigibilidade adicional sobre depósitos.
 
 Tendo em vista o disposto na Circular 3.144, de 14 de agosto de 2002, esclarecemos que, para fins de controle do cumprimento da exigibilidade adicional sobre depósitos, de que trata a mencionada circular, bem como para a movimentação de recursos e verificação da existência de eventuais custos financeiros por deficiência, as instituições financeiras titulares de conta Reservas Bancárias devem utilizar a Rede do Sistema Financeiro Nacional - RSFN, por intermédio das mensagens específicas do Grupo de Serviços Recolhimento Compulsório - RCO, constantes do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro, utilizando, no preenchimento do campo -CodRCO-, o domínio -10-, ora divulgado, cuja descrição é -Exigibilidade Adicional sobre Depósitos-.
 

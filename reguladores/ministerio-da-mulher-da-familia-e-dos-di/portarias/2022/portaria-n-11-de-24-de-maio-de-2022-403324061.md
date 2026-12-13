@@ -75,7 +75,7 @@ b) avaliação das políticas afirmativas vigentes, como as políticas de cotas 
 
 c) avaliação do impacto das pandemias sobre a população negra, os povos e comunidades tradicionais, e avaliação das estratégias adotadas pela gestão pública para o seu enfrentamento;
 
-d) avaliação sobre a implementação e recomendações para o aprimoramento do Sistema Nacional de Políticas de Promoção da Igualdade Racial  SINAPIR, incluindo o desenvolvimento de órgãos e conselhos de promoção da igualdade racial;
+d) avaliação sobre a implementação e recomendações para o aprimoramento do Sistema Nacional de Políticas de Promoção da Igualdade Racial — SINAPIR, incluindo o desenvolvimento de órgãos e conselhos de promoção da igualdade racial;
 
 e) avaliação e recomendações sobre a implementação da Agenda Social Quilombola - Decreto nº 6261/2007;
 

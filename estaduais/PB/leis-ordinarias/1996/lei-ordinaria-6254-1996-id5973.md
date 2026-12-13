@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica a Companhia de Água e Esgotos da Par&1ba - CAGEPA, empresa estadual de economia mista, autorizada a assumir, mediante convênios e contratos os compromissos necessários à participação estadual no Programa PRÓ- SANEAMENTO, com recursos do FGTS, geridos pelo Ministério do Planejamento e Orçamento, com interveniência da Caixa Econômica Federal, como Agente Financeiro.
+**Art. 1º** - Fica a Companhia de Água e Esgotos da Par&1ba - CAGEPA, empresa estadual de economia mista, autorizada a assumir, mediante convênios e contratos os compromissos necessários à participação estadual no Programa PRÓ-SANEAMENTO, com recursos do FGTS, geridos pelo Ministério do Planejamento e Orçamento, com interveniência da Caixa Econômica Federal, como Agente Financeiro.
 
 **Art. 2º** - Para o cumprimento desta Lei, a Companhia de Água e Esgotos da Panuba - CAGEPA, fica autorizada:
 
@@ -45,7 +45,7 @@ g - imputar ao município interessado, em caso de extinção do contrato de inco
 
 **Parágrafo único** - A Tarifa Temporariamente Acrescida, instituida por esta Lei, terá identificação e registros financeiros próprios e poderá ser reduzida à medida que o valor arrecadado ultrapasse o valor a ser amortizado.
 
-**Art. 3º** - Os empréstimos de que trata o artigo anterior, subordinar- se-ão às condições previstas nas normas operacionais do Ministério do Planejamento e Orçamento e do Agente Financeiro.
+**Art. 3º** - Os empréstimos de que trata o artigo anterior, subordinar-se-ão às condições previstas nas normas operacionais do Ministério do Planejamento e Orçamento e do Agente Financeiro.
 
 **Art. 4°** - O Poder Executivo Estadual fará incluir anualmente em contas do orçamento plurianual de investimentos e na proposta orçamentária, dotações globais para fazer face às despesas de concessão do subsídio necessário à complementação da amortização dos investimentos autorizados por esta Lei, através da Tarifa Temporariamente Acrescida Especial.
 

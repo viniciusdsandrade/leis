@@ -17,11 +17,11 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.º 5.377 , de 24 de janeiro de 1991
 
-Dispõe sobre denominação de es- trada e dá outras providências.
+Dispõe sobre denominação de estrada e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legi s 1ativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica denominada de "RODOVIA ANIZIO MARI- NHO" a estrada PB-233, que liga a Cidade de Santa· Luzia, passan- do por Várzea, até a fronteira do Rio Grande do Norte.
+**Art. 10** - Fica denominada de "RODOVIA ANIZIO MARINHO" a estrada PB-233, que liga a Cidade de Santa· Luzia, passando por Várzea, até a fronteira do Rio Grande do Norte.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

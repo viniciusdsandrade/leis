@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137162
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137162/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137162"
-sha256_texto: "7093b54f677fb35e942fd8bed9bede0d621a52e78825a82e7755a3d58d52e2e2"
+sha256_texto: "c1c082165b61ec224f356321178eede8059ad67a7f6114839eaa2177a31639a4"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 73, de 3 de abril de 2024
@@ -84,7 +84,7 @@ da Lei nº 10.637, de 2002, quanto à possibilidade ou não de remuneração de 
 
 10. Como se observa, o § 3º do art. 15 da Lei nº 9.532, de 1997, faz referência a dispositivos presentes no art. 12 da citada Lei como requisitos a serem cumpridos para a fruição da referida isenção, especificamente o § 2º, alíneas “a” a “e” e § 3º, além dos arts. 13 e 14. 11. O cerne das dúvidas apresentadas pela consulente advém, principalmente, do histórico de mudanças na redação da alínea “a” do § 2º do art. 12 da Lei nº 9.532, de 1997. Inicialmente a redação do citado dispositivo não permitia manter a isenção e remunerar, por qualquer forma, os dirigentes das entidades, pelos serviços prestados, ou seja, a vedação, inicialmente, era absoluta; no entanto, diversas alterações legais tornaram tal vedação menos restritiva, como se verá a seguir:
 
-**Art. 12.** Para efeito do disposto no art. 150, inciso VI, alínea "c", da Constituição, considera- se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos. (...)
+**Art. 12.** Para efeito do disposto no art. 150, inciso VI, alínea "c", da Constituição, considera-se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos. (...)
 
 **§ 2º** Para o gozo da imunidade, as instituições a que se refere este artigo, estão obrigadas a atender aos seguintes requisitos:
 
@@ -150,7 +150,7 @@ c) a remuneração da pessoa do dirigente estatutário ou diretor que, cumulativ
 
 ao permitir a manutenção da isenção no caso de associações, fundações ou organizações da sociedade civil, sem fins lucrativos, que cumpram os requisitos previstos nos arts. 3º e 16 da lei nº 9.790, de 1999, que remunerem seus dirigentes pelos serviços prestados, desde que atuem efetivamente na gestão executiva, até o limite máximo dos valores praticados pelo mercado na região correspondente à sua área de atuação, e que este valor seja fixado pelo órgão de deliberação superior da entidade, registrado em ata, com comunicação ao Ministério Público no caso das fundações.
 
-**Art. 12.** Para efeito do disposto no art. 150, inciso VI, alínea "c", da Constituição, considera- se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos. (...)
+**Art. 12.** Para efeito do disposto no art. 150, inciso VI, alínea "c", da Constituição, considera-se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos. (...)
 
 **§ 2º** Para o gozo da imunidade, as instituições a que se refere este artigo, estão obrigadas a atender aos seguintes requisitos:
 
@@ -220,7 +220,7 @@ Lei nº 10.637, 2002, inclusive sobre o comando de que o valor bruto de remunera
 
 Lei nº 9.532, de 1997:
 
-**Art. 12.** Para efeito do disposto no art. 150, inciso VI, alínea “c”, da Constituição, considera- se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos.
+**Art. 12.** Para efeito do disposto no art. 150, inciso VI, alínea “c”, da Constituição, considera-se imune a instituição de educação ou de assistência social que preste os serviços para os quais houver sido instituída e os coloque à disposição da população em geral, em caráter complementar às atividades do Estado, sem fins lucrativos.
 
 (...)
 

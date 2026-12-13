@@ -285,7 +285,7 @@ VI - amortização da dívida - 6.
 
 § 4o A Reserva do Regime Próprio de Previdência Social será alocada na Unidade Orçamentária Fundo Previdenciário Capitalizado do IPERON, e será classificada no Grupo de Natureza de Despesa 9.
 
-§ 5o. A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela Unidade detentora do crédito orçamentário, ou transferidos, ainda que na forma de descentralização, a outras esferas de Governo, Órgãos ou Entidades\* de acordo com a especificação estabelecida observando- se, no mínimo, o seguinte detalhamento:
+§ 5o. A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela Unidade detentora do crédito orçamentário, ou transferidos, ainda que na forma de descentralização, a outras esferas de Governo, Órgãos ou Entidades\* de acordo com a especificação estabelecida observando-se, no mínimo, o seguinte detalhamento:
 
 I - transferências à União - 20;
 
@@ -851,7 +851,7 @@ METAS FISCAIS RECEITAS E DESPESAS PREVIDENCIARIAS DO REGIME PRÓPRIO DE PREVIDÊ
 
 AMF- Demonstrativo VI (LRF, art.4°, § 2o, inciso IV, alínea "a") R$1,00 PLANO PREVIDENCIARIO RECEITAS 2014 2015 2016
 
-RECEITAS PREVIDENCIARIAS - RPPS (EXCETO INTRA- ORÇAMENTÁRIAS) (I) 433.726.543,90 464.244.157,20 534.769.769,47
+RECEITAS PREVIDENCIARIAS - RPPS (EXCETO INTRA-ORÇAMENTÁRIAS) (I) 433.726.543,90 464.244.157,20 534.769.769,47
 
 RECEITAS CORRENTES 433.726.543,90 464.244.157,20 534.769.769,47 Receita de Contribuições dos Segurados 268.204.806,40 271.877.473,16 279.917.874,66 Pessoal Civil 259.626.893,25 253.992.151,71 242.042.745,68 Ativo 259.140.931,10 250.005.913,86 236.307.369,20 Inativo 390.105,96 3.326.843,69 4.703.260,55 Pensionista 95.856,19 659.394,16 1.032.115,93 Pessoal Militar 8.577.913,15 17.885.321,45 37.875.128,98 Ativo 8.399.299,40 16.517.371,87 35.367.102,78
 
@@ -919,7 +919,7 @@ TOTAL DAS RECEITAS PREVIDENCIARIAS (III) = (I + II) 658.200.357,80 693.961.921,0
 
 DESPESAS 2.014 2.015 2.016
 
-DESPESAS PREVIDENCIARIAS - RPPS (EXCETO INTRA- ORÇAMENTÁRIAS) (IV) 334.203.637,84 381.091.970,20 438.845.767,63
+DESPESAS PREVIDENCIARIAS - RPPS (EXCETO INTRA-ORÇAMENTÁRIAS) (IV) 334.203.637,84 381.091.970,20 438.845.767,63
 
 ADMINISTRAÇÃO 19.569.099,44 19.127.905,36 21.581.489,79
 
@@ -935,7 +935,7 @@ Pensões 55.718.698,18 64.728.716,22 72.192.893,71
 
 outrosbeneficíi outrosbeneficíos Previdenciários 2.475.061,54 1.581.602,81 727.323,90 Pessoal Militar 81.652.456,08 80.910.244,71 99.145.310,98
 
-Reformas 71.702.960,12 71.511.512,93 88.398.770,49 Pensões 9.949.495,96 9.398.731,78 10.746.540,49 outrosbeneficíos Previdenciários 0,00 0,00 0,00 Outras Despesas Previdenciárias 0,00 0,00 138.439,20 Compensação Previdenciária do RPPS para o RGPS 0,00 0,00 Demais Despesas Previdenciárias 0,00 0,00 138.439,20 DESPESAS PREVIDENCIÁRIAS - RPPS (INTRA- ORÇAMENTÁRIAS) (V) 828.951,29 930.458,35 1.116.014,16
+Reformas 71.702.960,12 71.511.512,93 88.398.770,49 Pensões 9.949.495,96 9.398.731,78 10.746.540,49 outrosbeneficíos Previdenciários 0,00 0,00 0,00 Outras Despesas Previdenciárias 0,00 0,00 138.439,20 Compensação Previdenciária do RPPS para o RGPS 0,00 0,00 Demais Despesas Previdenciárias 0,00 0,00 138.439,20 DESPESAS PREVIDENCIÁRIAS - RPPS (INTRA-ORÇAMENTÁRIAS) (V) 828.951,29 930.458,35 1.116.014,16
 
 ADMINISTRAÇÃO 828.951,29 930.458,35 1.116.014,16
 

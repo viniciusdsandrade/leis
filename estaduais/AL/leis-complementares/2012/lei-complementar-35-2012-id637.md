@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Complementar"
 numero: "35"
 data: 2012-07-26
-ementa: "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DE CAETÉS &#8211; RMC, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DE CAETÉS &#8211; CRMC, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DA REGIÃO METROPOLITANA DE CAETÉS – RMC, CRIA O CONSELHO DE DESENVOLVIMENTO E INTEGRAÇÃO DA REGIÃO METROPOLITANA DE CAETÉS – CRMC, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/637"
@@ -47,7 +47,7 @@ III – supervisão, controle e avaliação da eficácia da ação pública metr
 
 I – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;
 
-II – na ordenação territorial de atividades, compreendendo o planejamento físico- territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;
+II – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;
 
 III – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;
 

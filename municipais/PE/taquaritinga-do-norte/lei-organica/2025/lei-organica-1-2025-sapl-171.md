@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.taquaritingadonorte.pe.leg.br/norma/171"
 fonte_texto: "https://sapl.taquaritingadonorte.pe.leg.br/media/sapl/public/normajuridica/2025/171/lei_organica_do_municipio_de_taq_compressed.pdf"
 sha256_fonte: "49e30b72872f448bc495628dabcb6538476fc31dd4a63a352a0f57e8a9321aec"
-sha256_texto: "0eb5e8b71d7f6575239f7c8fe9197c4cfa6c2bbb0eee1bae0d76324ea18e8f39"
+sha256_texto: "4ec2df3fb9963e69bc6666750f92f67c179347be262ce2bc41d009723f1e666a"
 baixado_em: "2026-10-15"
 ---
 
@@ -645,7 +645,7 @@ DONORTE.\*~~
 
 Vereadores prestarão o seguinte compromisso: "Prometo cumprir com dignidade o mandato a mim confiado pelo Povo, observando fielmente os preceitos da Constituição da República Federativa do Brasil, a Constituição do Estado de Pernambuco e a Lei Orgânica do Município, e trabalhar pelo engrandecimento de Taquaritinga do Norte." § i° Prestado Q compromisso pelo Presidente da sessão, o Secretário que for designado para este fim, fará a chamada nominal de cada Vereador, que assim declarará: "Assim o Prometo".
 
-**§ 2°** O Vereador que não tomar posse na sessão prevista para este fim, deverá fazê- lo no prazo de 15 (quinze) dias, salvo motivo justo, aceito pela Câmara Municipal, pela maioria absoluta de seus membros.
+**§ 2°** O Vereador que não tomar posse na sessão prevista para este fim, deverá fazê-lo no prazo de 15 (quinze) dias, salvo motivo justo, aceito pela Câmara Municipal, pela maioria absoluta de seus membros.
 
 **Art. 30.** No ato da posse, os Vereadores deverão desincompatibilizar-se efazer declaração de seus bens, repetida quando do término do mandato, sendo ambas transcritas em livro próprio, resumidas em ata e divulgadas para conhecimento público.
 
@@ -1111,7 +1111,7 @@ IV — as emendas ao projeto de lei de diretrizes orçamentárias não poderão 
 
 V — desde que guardada a pertinência temática.
 
-**Parágrafo único.** É vedada a inserção de emenda por aquele que anteriormente já havia emendado o referido projeto de lei, bem como aos membros componentes das comissões permanentes e temáticas pelas quais o projeto de lei já houver passado. Art. fio. Projeto de lei que receber parecer contrário da maioria das demais Comissões competentes para examiná-lo, será considerado prejudicado, determinando- se oseu arquivamento.
+**Parágrafo único.** É vedada a inserção de emenda por aquele que anteriormente já havia emendado o referido projeto de lei, bem como aos membros componentes das comissões permanentes e temáticas pelas quais o projeto de lei já houver passado. Art. fio. Projeto de lei que receber parecer contrário da maioria das demais Comissões competentes para examiná-lo, será considerado prejudicado, determinando-se oseu arquivamento.
 
 **Parágrafo único.** Será facultada a reapresentação do projeto mediante proposta da maioria absoluta dos Vereadores.
 
@@ -1451,7 +1451,7 @@ Art. 99• É vedado ao Prefeito assumir, por qualquer forma, compromissos finan
 
 **Parágrafo único.** A nomeação deverá ser realizada pelo Prefeito por sua indicação de 03 (três) membros e garantido ao sucessor a indicação de até 03 (três) membros.
 
-#### CAPÍTULO III - DAS .RESPONSABILIDADES DO PREFEITO E DO VICE- PREFEITO
+#### CAPÍTULO III - DAS .RESPONSABILIDADES DO PREFEITO E DO VICE-PREFEITO
 
 **Art. 101.** São crimes de responsabilidade do Prefeito e do Vice-Prefeito, os definidos em Lei Federal, em especial o disposto no art. 85 da Constituição Federal, os atos que atentem contra:
 
@@ -1947,7 +1947,7 @@ III — a disciplina da representação contra o exercício negligente ou abusiv
 
 I — no exercício de suas atribuições, os servidores públicos, investidos de poder de polícia, terão livre acesso a todos os serviços e instalações das empresas concessionárias ou permissionárias;
 
-II — estabelecimento de sanções em caso de descumprimento de obrigações trabalhistas e de normas de saúde, higiene e segurança no trabalho e de proteção ao meio- ambiente.
+II — estabelecimento de sanções em caso de descumprimento de obrigações trabalhistas e de normas de saúde, higiene e segurança no trabalho e de proteção ao meio-ambiente.
 
 **Art. 132.** Ao Município é vedado contratar ou formar parceria com empresa prestadora de serviços de qualquer natureza que se enquadram as seguintes situações:
 
@@ -2055,7 +2055,7 @@ c) voluntária, aos 62 (sessenta e dois) anos de idade, se mulher, e aos 65 (ses
 
 XXIV - revisão dos proventos da aposentadoria na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade, sendo também estendidos aos inativos quaisquer benefícios ou vantagens posteriormente concedidos aos servidores em atividade, inclusive quando decorrentes da transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, ressalvados os direitos e vantagens de caráter individual e as relativas a natureza ou a locação do trabalho
 
-XXV — os proventos de aposentadoria e as pensões, por ocasião de sua concessão, não poderão exceder à remuneração do respectivo servidor, no cargo efetivo em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, entendendo- se como remuneração o vencimento do cargo efetivo acrescido das vantagens pecuniárias permanentes estabelecidas em lei, os adicionais de caráter individual ou quaisquer outras 0 0~ vantagens, excluídas aquelas que possuem vedação legal, para integrar a base de cálculo w o da contribuição previdenciária; ~o) — pensão especial, na forma que a lei estabelecer, à sua família, se vier a em consequência de acidente em serviço ou de moléstia dele decorrente;
+XXV — os proventos de aposentadoria e as pensões, por ocasião de sua concessão, não poderão exceder à remuneração do respectivo servidor, no cargo efetivo em que se deu a aposentadoria ou que serviu de referência para a concessão da pensão, entendendo-se como remuneração o vencimento do cargo efetivo acrescido das vantagens pecuniárias permanentes estabelecidas em lei, os adicionais de caráter individual ou quaisquer outras 0 0~ vantagens, excluídas aquelas que possuem vedação legal, para integrar a base de cálculo w o da contribuição previdenciária; ~o) — pensão especial, na forma que a lei estabelecer, à sua família, se vier a em consequência de acidente em serviço ou de moléstia dele decorrente;
 
 I — participação de seus represen • ntes sindicais nos órgãos normativos e d\* previdência social;
 
@@ -2083,7 +2083,7 @@ XXXII — transferência para locais ou atividades compatíveis com sua situaç�
 
 **§ 40** É vedada a percepção simultânea de proventos de aposentadoria decorrentes do regime próprio dos servidores públicos com a remuneração de cargo, emprego ou função pública, ressalvados os cargos acumuláveis, os cargos eletivos e os cargos em comissão declarados em lei de livre nomeação e exoneração.
 
-**§ 5°** A concessão de aposentadoria ao servidor público vinculado a regime próprio de previdência social e de pensão por morte aos respectivos dependentes, bem como 0 cálculo e o reajuste desses beneficios, serão assegurados, a qualquer tempo, observando- se os critérios da legislação vigente na data em que foram atendidos os requisitos para a concessão da aposentadoria ou da pensão por morte.
+**§ 5°** A concessão de aposentadoria ao servidor público vinculado a regime próprio de previdência social e de pensão por morte aos respectivos dependentes, bem como 0 cálculo e o reajuste desses beneficios, serão assegurados, a qualquer tempo, observando-se os critérios da legislação vigente na data em que foram atendidos os requisitos para a concessão da aposentadoria ou da pensão por morte.
 
 **§6°** Para garantia do direito a livre associação profissional ou sindical do servidor municipal, na forma da legislação federal, deverá ser observado o seguinte:
 

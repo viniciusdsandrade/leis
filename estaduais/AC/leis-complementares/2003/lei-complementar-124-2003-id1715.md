@@ -6,6 +6,7 @@ numero: "124"
 data: 2003-12-29
 ementa: "“ESTABELECE A NOVA ESTRUTURA ORGANIZACIONAL DA FUNDAÇÃO DE TECNOLOGIA DO ESTADO DO ACRE - FUNTAC E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1715"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2003/1715/1715_texto_integral.doc"
@@ -204,10 +205,6 @@ baixado_em: 2026-10-13
 **Governador do Estado do Acre**
 
 **Estrutura Organizacional**
-
-PAGE
-
-PAGE 6
 
 **Chefia de Gabinete**
 

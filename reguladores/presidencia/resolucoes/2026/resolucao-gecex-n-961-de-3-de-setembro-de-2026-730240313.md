@@ -16,11 +16,11 @@ baixado_em: 2026-10-15
 
 RESOLUÇÃO GECEX Nº 961, DE 3 DE SETEMBRO DE 2026
 
-Dispõe sobre a apreciação do pedido de reconsideração apresentado pela Associação Brasileira das Indústrias de Vidro, em face da Resolução nº 833, de 22 de dezembro de 2025, que aplicou direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de vidros planos ﬂotados incolores, originárias da Malásia, do Paquistão e da Turquia.
+Dispõe sobre a apreciação do pedido de reconsideração apresentado pela Associação Brasileira das Indústrias de Vidro, em face da Resolução nº 833, de 22 de dezembro de 2025, que aplicou direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de vidros planos flotados incolores, originárias da Malásia, do Paquistão e da Turquia.
 
 **O COMITÊ-EXECUTIVO DE GESTÃO DA CÂMARA DE COMÉRCIO EXTERIOR**, no uso das atribuições que lhe confere o art. 6º, caput, inciso VI, do Decreto nº 11.428, de 2 de março de 2023; tendo em vista o disposto no art. 2º, inciso I, do Decreto nº 8.058, de 26 de julho de 2013; bem como considerando as informações, razões e fundamentos presentes na Nota Técnica SEI nº 2098/2026/MDIC e no Anexo Único da presente Resolução, e o deliberado em sua 240ª Reunião Ordinária, ocorrida no dia 27 de agosto de 2026, resolve:
 
-**Art. 1º** Indefere o pedido de reconsideração apresentado pela Associação Brasileira das Indústrias de Vidro - ABIVIDRO, em face da Resolução Gecex nº 833, de 22 de dezembro de 2025, que aplicou direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de vidros planos ﬂotados incolores, com espessuras de 1,8mm a 20,0mm, comumente classificadas no subitem 7005.29.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Malásia, do Paquistão e da Turquia.
+**Art. 1º** Indefere o pedido de reconsideração apresentado pela Associação Brasileira das Indústrias de Vidro - ABIVIDRO, em face da Resolução Gecex nº 833, de 22 de dezembro de 2025, que aplicou direito antidumping definitivo, por um prazo de até cinco anos, às importações brasileiras de vidros planos flotados incolores, com espessuras de 1,8mm a 20,0mm, comumente classificadas no subitem 7005.29.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Malásia, do Paquistão e da Turquia.
 
 **Art. 2º** Torna públicos os fatos que justificaram a decisão contida nesta Resolução, conforme consta do Anexo Único.
 
@@ -36,7 +36,7 @@ ANEXO ÚNICO
 
 1\. Trata-se de Nota Técnica que apresenta as considerações deste Departamento de Defesa Comercial (DECOM) sobre o recurso administrativo formulado pela Associação Brasileira das Indústrias de Vidro ("ABIVIDRO"), peticionária da investigação, protocolado em 30 de dezembro de 2025 no processo SEI nº 19971.001678/2025-17 (restrito), em face da Resolução do Comitê-Executivo de Gestão da Câmara de Comércio Exterior (GECEX) nº 833, de 22 de dezembro de 2025, publicada no Diário Oficial da União (DOU) de 23 de dezembro de 2025.
 
-2\. A referida resolução tornou pública a determinação final na investigação de prática de dumping nas exportações para o Brasil de vidros planos ﬂotados incolores, com espessuras de 1,8mm a 20,0mm, comumente classificadas no subitem 7005.29.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Malásia, do Paquistão e da Turquia, e de dano à indústria doméstica decorrente de tal prática, conforme recomendação contida no Parecer DECOM nº 1.778/2025/MDIC, de 11 de dezembro de 2025, constante dos autos dos processos SEI nº 19972.000621/2024-18 (restrito) e nº 19972.000620/2024-65 (confidencial).
+2\. A referida resolução tornou pública a determinação final na investigação de prática de dumping nas exportações para o Brasil de vidros planos flotados incolores, com espessuras de 1,8mm a 20,0mm, comumente classificadas no subitem 7005.29.00 da Nomenclatura Comum do Mercosul - NCM, originárias da Malásia, do Paquistão e da Turquia, e de dano à indústria doméstica decorrente de tal prática, conforme recomendação contida no Parecer DECOM nº 1.778/2025/MDIC, de 11 de dezembro de 2025, constante dos autos dos processos SEI nº 19972.000621/2024-18 (restrito) e nº 19972.000620/2024-65 (confidencial).
 
 3\. O referido parecer concluiu pela existência da prática de dumping e de dano à indústria doméstica, recomendando a aplicação de medida por até cinco anos, com a aplicação de alíquotas específicas conforme quadro abaixo:
 

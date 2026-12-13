@@ -40,5 +40,3 @@ baixado_em: 2026-10-13
 **Deputado GUILHERME ZAIRE**
 
 Presidente
-
-SEITE \\\*Arabisch 2

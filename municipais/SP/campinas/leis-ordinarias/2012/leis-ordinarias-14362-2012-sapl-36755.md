@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/36755"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36755/36755_texto_integral.pdf"
 sha256_fonte: "1d75d7a110774823aec17bfa7fecc422f9558a9a17078627aff7ca42cae57ae1"
-sha256_texto: "f687f73ec418f4bd8f3822d330af2bb99f37e81b4b5803956b85bead8003fd30"
+sha256_texto: "84dba096a414d3ab8863b794655c9ae69af0d55e56780325e8dc5206898150db"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** A área objeto da concessão autorizada no art. 1º desta Lei deverá ser utilizada exclusivamente para implementação da sede da concessionária para o desenvolvimento de atividades nas áreas de saúde, educação, pesquisa, meio ambiente, trabalho, luta contra o racismo, sexismo e outras formas de discriminação.
 
-**§ 1º** Fica vedada à concessionária do bem público objeto desta Lei, a cessão a terceiros a qualquer título, bem como o seu uso para ﬁns diversos do estabelecido.
+**§ 1º** Fica vedada à concessionária do bem público objeto desta Lei, a cessão a terceiros a qualquer título, bem como o seu uso para fins diversos do estabelecido.
 
 **§ 2º** Não poderá a concessionária utilizar o bem público objeto desta concessão, para exibir ou permitir propaganda de qualquer espécie, notadamente de cunho político, religioso ou comercial.
 
@@ -37,13 +37,13 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 4º** A formalização da concessão será feita pela Secretaria Municipal de Assuntos Jurídicos.
 
-**Art. 5º** A presente concessão será revogada caso a beneﬁciária não implemente as atividades propostas na área concedida no prazo de 5 (cinco) anos ou, a qualquer tempo, se ocorrer desvio de ﬁnalidade ou descumprimento das condições estabelecidas nesta Lei.
+**Art. 5º** A presente concessão será revogada caso a beneficiária não implemente as atividades propostas na área concedida no prazo de 5 (cinco) anos ou, a qualquer tempo, se ocorrer desvio de finalidade ou descumprimento das condições estabelecidas nesta Lei.
 
 **§ 1º** No caso de revogação da concessão, a concessionária deverá restituir ao Poder Público Municipal o bem concedido em prazo não superior a 60 (sessenta) dias, contados da data da revogação, obrigando-se, enquanto estiver sob sua guarda, a zelar pelo seu bom estado de conservação.
 
 **§ 2º** A revogação desta concessão não importa em direito da concessionária à indenização de qualquer natureza, inclusive por benfeitorias introduzidas no imóvel.
 
-**Art. 6º** As despesas decorrentes da presente Lei ﬁcarão a conta da concessionária.
+**Art. 6º** As despesas decorrentes da presente Lei ficarão a conta da concessionária.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARTUR
 fonte: "https://sapl.campinas.sp.leg.br/norma/37921"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/37921/37921_texto_integral.pdf"
 sha256_fonte: "4f6791047e9597a9e3e464f0333f9edde1a86bafbe004be658eabc9e7b17b6e2"
-sha256_texto: "5216037a9d6316209c4418543fabd46322780d6e1d9c11b22b1bfb79ba0f297f"
+sha256_texto: "f941efffd8b8f603bdb998a2d8dcd16d15afd0f3e0b525f2ee5533fa9a134083"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art. 1º- Fica instituído no âmbito Municipal de Campinas o Programa “Auxílio Creche”, às mães de crianças em vulnerabilidade socioeconômicas não matriculadas na rede pública de creches ou credenciadas pela Prefeitura.
 
-Art. 2º- A idade dos fi lhos compreenderá 0 (zero) a 3 (três anos).
+Art. 2º- A idade dos filhos compreenderá 0 (zero) a 3 (três anos).
 
 Art. 3º- A prioridade será das mães com crianças que aguardam atendimento nas filas de espera das creches Municipais ou conveniadas.
 

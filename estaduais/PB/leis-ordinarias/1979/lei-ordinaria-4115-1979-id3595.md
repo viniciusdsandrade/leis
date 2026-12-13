@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 4.115 , de 03 de dezembro de 19 79 Reconhece Sociedade Benefi cente de Utilidade Pública
+LEI N.º 4.115 , de 03 de dezembro de 19 79 Reconhece Sociedade Beneficente de Utilidade Pública
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

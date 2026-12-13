@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA de 1959 LEl N. 2.115 de 11 de Naio Reconhece de utilidade pública e subvenciona o Instituto Pax, de Campi- na Grande.
+GOVERNO DA PARAIBA de 1959 LEl N. 2.115 de 11 de Naio Reconhece de utilidade pública e subvenciona o Instituto Pax, de Campina Grande.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Leis
 
 **Art. 19** - Fica reconhecido de utilidade publica o Instituto Pax, de Campina Grande.
 
-**Art. 2º** - Autoriza o Poder Executivo a subvencionar o referi- do Instituto na importância de ($60.000,00 (sessenta mil cruzeiros) anuais, a começar de 1959.
+**Art. 2º** - Autoriza o Poder Executivo a subvencionar o referido Instituto na importância de ($60.000,00 (sessenta mil cruzeiros) anuais, a começar de 1959.
 
 **Art. 3º** - Fica, igualmente, autorizado o Poder Executivo a abrir, pela Secretaria competente, o crédito necessário para atendimento das despesas decorrentes da presente Leis
 

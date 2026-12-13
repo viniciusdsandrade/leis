@@ -53,7 +53,7 @@ VII – fomentar politicas de formação e sensibilização contínuas de profis
 
 VIII – mitigar os casos de negligência e violência neonatal; e
 
-IX – intensificar parcerias entre o setor público e privado para a proteção dos recém- nascidos.
+IX – intensificar parcerias entre o setor público e privado para a proteção dos recém-nascidos.
 
 **Art. 4º** São atividades a serem implementadas pelas Ações de Prevenção e Enfrentamento à violência neonatal:
 

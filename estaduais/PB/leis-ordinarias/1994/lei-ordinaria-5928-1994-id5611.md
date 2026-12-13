@@ -21,11 +21,11 @@ CRIA o MUNICíPIO DE ALGOD~O DE JANDAíRA E DETERMINA OUTRAS PROVIDtNCIAS.
 
 o GOVEImADOR DO ESTADO DA PARAIBA: fa ~: o sa ber que o Porler Legislativo decreta c eu r;a ll ciono <l seguinte Lei:
 
-Art. lQ - Fica criado o Município de Algodão de Jan- daíra, desmembrado do Município de Remígio, tendo por sede o povoa- do de igual nome elevado à categoria de cidade.
+Art. lQ - Fica criado o Município de Algodão de Jandaíra, desmembrado do Município de Remígio, tendo por sede o povoado de igual nome elevado à categoria de cidade.
 
 **Parágrafo único** - A área do Município de Jandaira tem a seguinte descrição:
 
-I - começa na trijunção dos limites intermunicipais Remígio/Arara/Areia, na localidade Malha de Dentro, daí segue pela Estrada Carroçavel Corredor-Malhada de Dentro até seu cruzamento com o Rio Cabaças; segue por este até a trijunção dos limites intermuni- cipais Rernígio/Esperança/Pocinhos, daí segue pelos limites intermuni cipais Remígio/Pocinhos/ até trijunção dos limites intermunicipais Remígio/Pocinhos/Barra de Santa Rosa, daí segue pelos limites inter- municipais Remígio/Barra de Santa Rosa até a trijunção dos limites intermunicipais Remigio/Barra de Santa Rosa/Solãnea, dai segue pelos limites intermunicipais Remigio/Solãnea até a trijunção dos limites intermunicipais Remígio/Solãnea/Arara, dai segue pelos limites inteE municipais Remígio/Arara até a trijuncão dos limites intermunicipais Remigio/Arara/Areia, na localidade denominada Malhada de Dentro, po~
+I - começa na trijunção dos limites intermunicipais Remígio/Arara/Areia, na localidade Malha de Dentro, daí segue pela Estrada Carroçavel Corredor-Malhada de Dentro até seu cruzamento com o Rio Cabaças; segue por este até a trijunção dos limites intermunicipais Rernígio/Esperança/Pocinhos, daí segue pelos limites intermuni cipais Remígio/Pocinhos/ até trijunção dos limites intermunicipais Remígio/Pocinhos/Barra de Santa Rosa, daí segue pelos limites intermunicipais Remígio/Barra de Santa Rosa até a trijunção dos limites intermunicipais Remigio/Barra de Santa Rosa/Solãnea, dai segue pelos limites intermunicipais Remigio/Solãnea até a trijunção dos limites intermunicipais Remígio/Solãnea/Arara, dai segue pelos limites inteE municipais Remígio/Arara até a trijuncão dos limites intermunicipais Remigio/Arara/Areia, na localidade denominada Malhada de Dentro, po~
 
 to de partida.
 
@@ -47,7 +47,7 @@ integrar a Comarca de Remígio.
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposições em con- trário.
+**Art. 50** - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAtBA, em João Pessoa,29 de abril de 1994; 1060 da Proclamação da República.
 

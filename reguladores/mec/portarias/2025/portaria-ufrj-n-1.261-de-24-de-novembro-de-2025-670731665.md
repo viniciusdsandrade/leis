@@ -21,7 +21,7 @@ Delega competência ao Diretor do Instituto Alberto Luiz Coimbra de Pós-Gradua�
 
 O REITOR DA UNIVERSIDADE FEDERAL DO RIO DE JANEIRO, nomeado pelo Decreto de 27 de junho de 2023, publicado no Diário Oficial da União nº 121, de 28 de junho de 2023, no uso de suas atribuições legais, estatutária e regimental, e, através do processo nº 23079.266463/2025-91, resolve:
 
-**Art. 1º** Delegar competências ao Diretor do Instituto Alberto Luiz Coimbra de Pós- graduação e Pesquisa em Engenharia da UFRJ - COPPE/UFRJ, para serem exercidas na forma da legislação vigente e exclusivamente no âmbito de atuação do Centro de Competência EMBRAPII/COPPE/UFRJ em Hidrogênio de baixa emissão de carbono, as seguintes atribuições:
+**Art. 1º** Delegar competências ao Diretor do Instituto Alberto Luiz Coimbra de Pós-graduação e Pesquisa em Engenharia da UFRJ - COPPE/UFRJ, para serem exercidas na forma da legislação vigente e exclusivamente no âmbito de atuação do Centro de Competência EMBRAPII/COPPE/UFRJ em Hidrogênio de baixa emissão de carbono, as seguintes atribuições:
 
 I - Assinar, aditar e rescindir termos de cooperação tecnológica com a Associação Brasileira de Pesquisa e Inovação Industrial- EMBRAPII;
 

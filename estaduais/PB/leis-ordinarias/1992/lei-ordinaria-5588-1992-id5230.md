@@ -17,17 +17,17 @@ GOVÊR NO DA P ARAIBA
 
 LEI N. 0 5. 588 , de 20 de maio de 19 92
 
-Denomi na de OLIVIA SARAIVA MAIA o Gru- po Estadu al do Distri to de São José, em Brejo do Cruz.
+Denomi na de OLIVIA SARAIVA MAIA o Grupo Estadu al do Distri to de São José, em Brejo do Cruz.
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica denomi nado de OLIVIA SARAIVA MAIA o Grupo Estadu al do Distri to de São José, no municí pio de Brejo do Cruz.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
 
 Art. 3Q - Revoga m-se as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 20 de maio de 1992; 104Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de maio de 1992; 104Q da Proclam ação da Repúbl ica.
 
 GOVERNADOR
 

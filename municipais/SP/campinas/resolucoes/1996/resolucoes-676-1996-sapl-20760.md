@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/20760"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/20760/20760_texto_integral.pdf"
 sha256_fonte: "ce25a1f2db2a09d2ec56483c760de6ac5d30c67ff35373ebd8ea3877c215216e"
-sha256_texto: "378828b743722faeef1ffbb861dc6bd5806c74aaf13c766ef96c2fd82903d158"
+sha256_texto: "c5690bebaee21dfb1c5a0d3eb91b9076f0c79bac63a80810ba18258deccc4b86"
 baixado_em: "2026-10-30"
 ---
 
@@ -49,7 +49,7 @@ c) solicitará dos vereadores que assinem o termo de posse em livro próprio, de
 
 Seção III Da Posse do Prefeito e do Vice-Prefeito: Artigo 12. - O Prefeito e o Vice-Prefeito tomarão posse perante a Câmara Municipal na mesma data e horário dos vereadores, em seguida a estes, se não forem outras as disposições constitucionais e da Lei Orgânica do Município pertinentes ao fato.
 
-**§ 1º.** - O Prefeito e o Vice-Prefeito prestarão compromisso tornado pela Presidência da Reunião Solene de Posse pronunciando, na oportunidade, a seguinte declaração: "PROMETO EXERCER COM DEDICAÇÃO E LEALDADE O CARGO DE PREFEITO (OU VICE- PREFEITO), RESPEITANDO A LEI E PROMOVENDO O BEM GERAL DO MUNICÍPIO".
+**§ 1º.** - O Prefeito e o Vice-Prefeito prestarão compromisso tornado pela Presidência da Reunião Solene de Posse pronunciando, na oportunidade, a seguinte declaração: "PROMETO EXERCER COM DEDICAÇÃO E LEALDADE O CARGO DE PREFEITO (OU VICE-PREFEITO), RESPEITANDO A LEI E PROMOVENDO O BEM GERAL DO MUNICÍPIO".
 
 **§ 2°.** - A Presidência convidará, a seguir, o Prefeito e o Vice-Prefeito a assinarem o termo de posse em livro própria e as declarará empossados. Artigo 13. - Na Reunião Solene de Posse, exceção feita ao Presidente da Mesa Diretora que fará pronunciamento na abertura, no encaminhamento dos atos típicos e no encerramento, o Prefeito e os demais Vereadores usarão da palavra pelo tempo de até cinco minutos.
 
@@ -123,7 +123,7 @@ I - Quanto às Reuniões Plenárias:
 
 a) presidir às reuniões, abrir, suspender levantar e encerrá-las;
 
-b) passar a presidência a outro Vereador, bem como o convidar qualquer deles para secretariá- la, na ausência de membros ou suplentes da Mesa;
+b) passar a presidência a outro Vereador, bem como o convidar qualquer deles para secretariá-la, na ausência de membros ou suplentes da Mesa;
 
 c) manter a ordem dos trabalhos, interpretar e fazer cumprir o Regimento Interno;
 
@@ -657,7 +657,7 @@ Seção IV Da Explicação Pessoal Artigo 95. - Não havendo mais matéria sujei
 
 **§ 1°.** - A Explicação Pessoal é destinada à manifestação de Vereadores sobre atitudes pessoais assumidas durante a reunião plenária, sendo permitido apartes.
 
-**§ 2°.** - Quando o Vereador for criticado por outro durante a Explicação Pessoal, poderá inscrever- se independentemente das normas previstas no presente artigo.
+**§ 2°.** - Quando o Vereador for criticado por outro durante a Explicação Pessoal, poderá inscrever-se independentemente das normas previstas no presente artigo.
 
 **§ 3°.** - A reunião não poderá ser prorrogada para uso da palavra em Explicação Pessoal. Artigo 96. - Encerrando os trabalhos, o Presidente anunciará a Ordem do Dia da reunião seguinte, que não mais poderá ser alterada, salvo as expressas exceções regimentais. Artigo 97. - A proposição só entrará na Ordem do Dia desde que em condições regimentais. Artigo 98. - O ementário da Ordem do Dia, assinalará obrigatoriamente, após o respectivo número:
 
@@ -965,7 +965,7 @@ VII - Demais atos que independam da sanção do Prefeito e como tais, definidos 
 
 VIII - Sustar os atos normativos do Poder Executivo que exorbitem o poder regulamentar, nos termos da Lei Orgânica do município.
 
-**§ 2°.** - Será de exclusiva competência da Mesa a apresentação dos projetos de decretos legislativos para os itens "IV" é "V'' do parágrafo anterior. Os demais poderão ser de iniciativa da Mesa, das Comissões e dos Vereadores. Artigo 136. - Projeto de Resolução é a proposição destinada a regular matéria político- administrativa da Câmara.
+**§ 2°.** - Será de exclusiva competência da Mesa a apresentação dos projetos de decretos legislativos para os itens "IV" é "V'' do parágrafo anterior. Os demais poderão ser de iniciativa da Mesa, das Comissões e dos Vereadores. Artigo 136. - Projeto de Resolução é a proposição destinada a regular matéria político-administrativa da Câmara.
 
 **§ 1°.** - Constitui matéria de projeto de Resolução entre outras:
 
@@ -1245,7 +1245,7 @@ Capítulo II Dos Recursos Artigo 202. - Os recursos contra atos do Presidente da
 
 **§ 2º.** - Os prazos estabelecidos neste artigo e parágrafos, serão fatais e correrão dia a dia.
 
-**§ 3°.** - O parecer da Comissão, sendo favorável ao acolhimento do recurso, concluirá com a apresentação de projeto de resolução determinando ó que de direito, e, em caso contrário enviá- lo-á ao arquivo, prevalecendo a decisão original do Presidente.
+**§ 3°.** - O parecer da Comissão, sendo favorável ao acolhimento do recurso, concluirá com a apresentação de projeto de resolução determinando ó que de direito, e, em caso contrário enviá-lo-á ao arquivo, prevalecendo a decisão original do Presidente.
 
 Capítulo III Da Reforma do Regimento Interno Artigo 203. - O projeto de resolução destinado a modificar, total ou parcialmente, o Regimento Interno, obedecerá aos ritos a que estão sujeitos os projetos de lei em regime de tramitação ordinária. § único - Compete à Comissão de Constituição, Legalidade e Redação, com exclusividade, dar parecer em todos os aspectos, sobre o referido projeto de resolução, e emendas, se houver.
 

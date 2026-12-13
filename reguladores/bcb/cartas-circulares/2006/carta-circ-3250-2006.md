@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 003250
 
 Divulga esclarecimentos acerca da remessa de informações relativas ao direcionamento obrigatório dos depósitos de poupança para financiamento imobiliário pelas entidades do Sistema Brasileiro de Poupança e Empréstimo - SBPE.
 
-Tendo em vista o disposto no art. 2º da Resolução 3.409, de 2 de setembro de 2006, informamos que os CodItens 6156 e 6725, di- vulgados pelo Comunicado 15.084, de 24 de novembro de 2006, entrarão em vigor, no ambiente de produção, no dia 1º de dezembro de 2006, e deverão compor o demonstrativo referente à posição de novembro de 2006, da seguinte forma:
+Tendo em vista o disposto no art. 2º da Resolução 3.409, de 2 de setembro de 2006, informamos que os CodItens 6156 e 6725, divulgados pelo Comunicado 15.084, de 24 de novembro de 2006, entrarão em vigor, no ambiente de produção, no dia 1º de dezembro de 2006, e deverão compor o demonstrativo referente à posição de novembro de 2006, da seguinte forma:
 
 I - 6156-SFH Finan.Taxas Prefixadas: informar os valores das operações computadas para atendimento da exigibilidade de aplicação no âmbito do Sistema Financeiro da Habitação - SFH, de que trata o art. 1º, inciso I, alínea "a", do Regulamento anexo à Resolução 3.347, de 2006, contratadas a taxas prefixadas; e
 

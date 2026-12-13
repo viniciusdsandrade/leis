@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a construir um prédio destinado à instalação do Posto de Higiene, na cidade de Cachoeira dos Indios.
 
-**Art. 22** - Para ocorrer às despesas decorrent e s desta Lei, fica o Govêrno do Estado, autorizado a abrir o cré- dito especial, pela Secretaria da Viação e Obras Públicas, até a importância de C$ 1.000.000,00 (hum milhão de cruzeiros), no corrente exercício.
+**Art. 22** - Para ocorrer às despesas decorrent e s desta Lei, fica o Govêrno do Estado, autorizado a abrir o crédito especial, pela Secretaria da Viação e Obras Públicas, até a importância de C$ 1.000.000,00 (hum milhão de cruzeiros), no corrente exercício.
 
 **Art. 31** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicaçao Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 748 da Próclamação da República.
 

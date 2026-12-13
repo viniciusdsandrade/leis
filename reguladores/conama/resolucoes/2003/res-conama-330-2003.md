@@ -20,11 +20,11 @@ RESOLUÇÃO CONAMA nº 330, de 25 de abril de 2003 Publicada no DOU no 82, de 30
 
 Correlações: · Art. 2o revogado pela Resolução CONAMA no 360/05 e 376/06
 
-Institui a Câmara Técnica de Saúde, Saneamento Am- biental e Gestão de Resíduos.
+Institui a Câmara Técnica de Saúde, Saneamento Ambiental e Gestão de Resíduos.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria no 499, de 18 de dezembro de 2002223, resolve:
 
-Art 1o Instituir a Câmara Técnica de Saúde, Saneamento Ambiental e Gestão de Resídu- os, com a finalidade de propor normas de tratamento de esgotos sanitários e de coleta e disposição de lixo, normas e padrões para o controle das atividades de saneamento básico e resíduos pós-consumo, bem como normas e critérios para o licenciamento ambiental de atividades potencial ou efetivamente poluidoras.
+Art 1o Instituir a Câmara Técnica de Saúde, Saneamento Ambiental e Gestão de Resíduos, com a finalidade de propor normas de tratamento de esgotos sanitários e de coleta e disposição de lixo, normas e padrões para o controle das atividades de saneamento básico e resíduos pós-consumo, bem como normas e critérios para o licenciamento ambiental de atividades potencial ou efetivamente poluidoras.
 
 **Art. 2o** A Câmara Técnica de Saúde, Saneamento Ambiental e Gestão de Resíduos será composta por um representante dos órgãos e entidades abaixo indicados: I - Governo Federal: a) Ministério das Cidades; II - Governos Estaduais: a) Estado de Minas Gerais;
 
@@ -32,7 +32,7 @@ b) Estado do Rio de Janeiro; III - Governos Municipais: a) Municípios da Regiã
 
 IV - Setor Empresarial: a) Confederação Nacional da Indústria-CNI, representada pela Associação Brasileira da Indústria Química/ABIQUIM; V - Entidades da Sociedade Civil
 
-a) Entidades Ambientalistas da Região Sul: 1 - Fundação Água Viva- Estado de Santa Ca- tarina; b) Associação Brasileira de Engenharia Sanitária e AmbientalABES. (revogado pela Resolução n°360/05 e 376/06)
+a) Entidades Ambientalistas da Região Sul: 1 - Fundação Água Viva- Estado de Santa Catarina; b) Associação Brasileira de Engenharia Sanitária e AmbientalABES. (revogado pela Resolução n°360/05 e 376/06)
 
 **Art. 3o** A Câmara Técnica de Saúde, Saneamento Ambiental e Gestão de Resíduos será permanente.
 

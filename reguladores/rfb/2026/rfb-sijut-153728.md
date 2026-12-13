@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153728
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153728/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153728"
-sha256_texto: "2fed43ece6c228cff586cb769f7392bf203f08f67cbf84a0753389d6e5ef6693"
+sha256_texto: "873a1d8277f131293039b63e954521c5ffb523b5cc5aae7ba68bde672d229eed"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -92,7 +92,7 @@ Conforme o modo de fixação, denominam-se dentes de pivô os que se fixam numa 
 
 3) Dentaduras, parciais ou completas, com base de borracha vulcanizada, plástico ou de metal, na qual se fixam os dentes artificiais.
 
-4) Outros artigos, tais como: coroas metálicas pré-fabricadas (de ouro, aço inoxidável, etc.), que se destinam a recobrir um dente natural para protegê- lo; peças de estanho fundido denominadas "barras pesadas", utilizadas para tornar mais pesadas as dentaduras e dar-lhes estabilidade; barras de aço inoxidável para reforçar dentaduras de borracha vulcanizada; enfim, diversos acessórios nitidamente reconhecíveis como artigos utilizados pelo técnico para fabricar coroas metálicas e dentaduras (suportes, anéis, pivôs, grampos, ilhoses, etc.).
+4) Outros artigos, tais como: coroas metálicas pré-fabricadas (de ouro, aço inoxidável, etc.), que se destinam a recobrir um dente natural para protegê-lo; peças de estanho fundido denominadas "barras pesadas", utilizadas para tornar mais pesadas as dentaduras e dar-lhes estabilidade; barras de aço inoxidável para reforçar dentaduras de borracha vulcanizada; enfim, diversos acessórios nitidamente reconhecíveis como artigos utilizados pelo técnico para fabricar coroas metálicas e dentaduras (suportes, anéis, pivôs, grampos, ilhoses, etc.).
 
 [...]
 

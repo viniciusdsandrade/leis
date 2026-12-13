@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154214
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154214/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154214"
-sha256_texto: "c1d43ea3b06665d6242591bcf27810b60603a9182f988d8b6a167c67a068e61e"
+sha256_texto: "04b5cafddfd6c39273db09f3785c4f42bd8595fb2b851eac50b14d503e2a71b8"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 98350, de 9 de outubro de 2026
@@ -110,7 +110,7 @@ CONCLUSÃO
 
 A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelo texto dessas subposições e das Notas de Subposição respectivas, assim como, mutatis mutandis, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Para os fins da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 ORDEM DE INTIMAÇÃO
 

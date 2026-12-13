@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - O parágrafo único do art. 14, da
 
-Lei n° 250, de 9 de dezembro de 1948, fica assim redigido: "Quando designados para presta- rem serviço em repartições que não as da Fazenda, os ocupantes dos cargos de Cole - tor, Fiscal de Rendas e Agente Fiscal, não terão direito à percentagem sôbre a arreca dação, percebendo, porém, os vencimentos in tegrais do padrão. O funcionário poderá , todavia, pedir dispensa do encergo, alegan do prejuizo na sua remuneração, o que será deferido pelo fovêrno".
+Lei n° 250, de 9 de dezembro de 1948, fica assim redigido: "Quando designados para prestarem serviço em repartições que não as da Fazenda, os ocupantes dos cargos de Cole - tor, Fiscal de Rendas e Agente Fiscal, não terão direito à percentagem sôbre a arreca dação, percebendo, porém, os vencimentos in tegrais do padrão. O funcionário poderá , todavia, pedir dispensa do encergo, alegan do prejuizo na sua remuneração, o que será deferido pelo fovêrno".
 
 **Art. 29** - Revogam-se as disposições em contra ri0. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 20 de março de 1957, 690 da Proclamação da Repú blica.
 

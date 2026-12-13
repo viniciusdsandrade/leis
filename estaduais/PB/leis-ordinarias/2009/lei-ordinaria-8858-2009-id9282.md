@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : ,
 
-**Art. 10** E vedado o fornecimento de cupom fi scal em única via de papel termossensivel para bens durávei s que contenham componentes eletrônicos. , Parágrafo Unico - Os estabelecimentos que possuem Impressora fiscal co m tecnológica ternlOssensível podem fornecê-lo, desde que acompanhado de cópia xerográfica, cujo ônus não se rá em nenhuma forma do consumidor.
+**Art. 10** E vedado o fornecimento de cupom fiscal em única via de papel termossensivel para bens durávei s que contenham componentes eletrônicos. , Parágrafo Unico - Os estabelecimentos que possuem Impressora fiscal co m tecnológica ternlOssensível podem fornecê-lo, desde que acompanhado de cópia xerográfica, cujo ônus não se rá em nenhuma forma do consumidor.
 
 **Art. 2** 0 Em caso de de scumprimento do artigo anterior, será devida a aplicação de multa, em tàvor do consumidor, à razão de 10% (dez por cento) do valor do bem adquirido, a ser deduz ida no ato da compra.
 

@@ -19,7 +19,7 @@ PORTARIA CGGMA/SUBLOP/CHELOG/EMCFA-MD Nº 247, DE 15 DE JANEIRO DE 2024
 
 O SUBCHEFE DE LOGÍSTICA OPERACIONAL DA CHEFIA DE LOGÍSTICA E MOBILIZAÇÃO DO ESTADO-MAIOR CONJUNTO DAS FORÇAS ARMADAS DO MINISTÉRIO DA DEFESA, no uso da competência que lhe foi delegada pelo inciso I do art. 1º da Portaria SEGMA/SUBILOG/CHELOG/EMCFA-MD nº 1.579, de 5 de abril de 2021, e o que consta no Processo NUP 60310.000014/2024-37, resolve:
 
-**Art. 1º** Conceder inscrição, junto ao Ministério da Defesa (MD), ao INSTITUTO BIM BRASIL, com sede social na Rua Paulo Afonso, 61 - Candeal, Salvador/BA, CEP: 40.296-340, inscrita no CNPJ sob o nº 45.655.239/0001-38, como entidade privada executante de aerolevantamento, Categoria A.
+**Art. 1º** Conceder inscrição, junto ao Ministério da Defesa (MD), ao INSTITUTO BIM BRASIL, com sede social na Rua Paulo Afonso, 61 - Candeal, Salvador/BA, CEP: 40.296-340, inscrita no CNPJ sob o nº 45.655.239/0001-38, como entidade privada executante de aerolevantamento, Categoria “A”.
 
 **Art. 2º** Considerar a inscrição válida a partir da data de sua publicação em Diário Oficial da União, até a data de 20 de janeiro de 2027.
 

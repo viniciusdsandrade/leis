@@ -21,7 +21,7 @@ LEI N. 1.081, de 19 de novembro de 1954 Reconhece dę utilidade pu blica o Centr
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam reconhecidos de utilidade pú- blica o "Centro Artístico Beneficente Areiense", da cidade de A - reia, e o "Instituto Nossa Senhora da Conceição", do distrito de Joffily, do município de Campina Grande.
+**Art. 18** - Ficam reconhecidos de utilidade pública o "Centro Artístico Beneficente Areiense", da cidade de A - reia, e o "Instituto Nossa Senhora da Conceição", do distrito de Joffily, do município de Campina Grande.
 
 **Art. 20** - A precente Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 19 de novembro de 1954. Oris ao freg
 

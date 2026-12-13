@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136388
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136388/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136388"
-sha256_texto: "5b9a067103e5746ab41e75be593f29060cfa463f652397b64d817d67aee8028f"
+sha256_texto: "b0fee49f69e3dc74810b7619d9e8181cac12efbf4446a22a6170d6db2da472a6"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4010, de 28 de fevereiro de 2024
@@ -148,7 +148,7 @@ Assinado digitalmente CARLOS FREDERICO ANTUNES NUNES Auditor-Fiscal da Receita F
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo esta Solução de Consulta e declaro a sua vinculação à Solução de Consulta Cosit no 36, de 2023, com fundamento no art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique- se na forma do art. 43 da referenciada instrução normativa. Dê-se ciência à consulente.
+Aprovo esta Solução de Consulta e declaro a sua vinculação à Solução de Consulta Cosit no 36, de 2023, com fundamento no art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique-se na forma do art. 43 da referenciada instrução normativa. Dê-se ciência à consulente.
 
 Assinado digitalmente FLÁVIO OSÓRIO DE BARROS Auditor-Fiscal da Receita Federal do Brasil Chefe da SRRF04/Disit
 

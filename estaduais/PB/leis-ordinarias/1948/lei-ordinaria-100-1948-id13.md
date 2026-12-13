@@ -21,9 +21,9 @@ LEI N. 100 de 25 de Revoga o artig o 8ª do Decreto-Lei n° 23, de 13 de Dezembr
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica revogado o artigo 88 do Decre- to-Le1 n° 23, de 13 de Dezembro de 1939.
+**Art. 18** - Fica revogado o artigo 88 do Decreto-Le1 n° 23, de 13 de Dezembro de 1939.
 
-**Art. 28** - à taxa de que trata o dispositivo Te vogado por esta Lei, não será cobrada a partir de 1e de Ju- lho de 1948.
+**Art. 28** - à taxa de que trata o dispositivo Te vogado por esta Lei, não será cobrada a partir de 1e de Julho de 1948.
 
 **Art. 3°** - Revogam-se as disposições em contra rio. Palacio do Govêrno do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da Republica. Darie Guiaras proposs ітинио в м -CCT-
 

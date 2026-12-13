@@ -74,5 +74,3 @@ baixado_em: 2026-10-13
 **Deputado JOSÉ BARROSO BESTENE**
 
 **Presidente da Assembléia Legislativa do Estado do Acre**
-
-SEITE \\\*Arabisch 2

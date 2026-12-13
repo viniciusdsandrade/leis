@@ -21,7 +21,7 @@ Lei n. 40,. de de 08 de maio de 1970 \* Organiza e fixa o ofetivo de Polí cia M
 
 Ici-Delegada:
 
-**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada den- tro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de ju- lho de 1969 que reorganiza as Polícias Militares e dá outras providências.
+**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada dentro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de julho de 1969 que reorganiza as Polícias Militares e dá outras providências.
 
 **Art. 28** - Fica criado no Grupamento Misto, mais un (1) Pelotão de Trânsito, com o seguinte efetivo: 1 - 19 Sargento de Trânsito 1 - 28 Sargonto de Trânsito 3 - 30 Sargentos de Trênsito 3 - Cabos de Trânsito 30 - Soldados de Trânsito 2 - Soldados Fletricistas 1 - Soldado Motorista
 
@@ -31,7 +31,7 @@ Lei n. 40,. de de 08 de maio de 1970 \* Organiza e fixa o ofetivo de Polí cia M
 
 Ici-Delegada:
 
-**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada den- tro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de ju- lho de 1969 que reorganiza as Polícias Militares e dá outras providências.
+**Art. 10** - A Polícia Militar do Piauí, para o exercício de 1970, terá o cfc- tivo constante dos quadros anexos à presente Ici e estruturada e organizada dentro do que preceitua o artigo 59, da Lei no 2350, de 03 de fevereiro de 1969(ES- tatutos da Polícia Militar do Piauí) e Decreto-Lei-Federal n° 667, de 02 de julho de 1969 que reorganiza as Polícias Militares e dá outras providências.
 
 **Art. 28** - Fica criado no Grupamento Misto, mais un (1) Pelotão de Trânsito, com o seguinte efetivo: 1 - 19 Sargento de Trânsito 1 - 28 Sargonto de Trânsito 3 - 30 Sargentos de Trênsito 3 - Cabos de Trânsito 30 - Soldados de Trânsito 2 - Soldados Fletricistas 1 - Soldado Motorista
 
@@ -43,7 +43,7 @@ Ici-Delegada:
 
 **Art. 62** - Fica criado o Serviço de Assistência Religiosa e Social (SARS) , chefiado pelo Capitão Capelão, tendo como auxiliares un (1) 38 Sargento e dois (2) Soldados.
 
-**Parágrafo único** - O Serviço ora criado sera regulanentado dentro de sessen- ta (60) dias após a publicação desta Lei-Delegada.
+**Parágrafo único** - O Serviço ora criado sera regulanentado dentro de sessenta (60) dias após a publicação desta Lei-Delegada.
 
 **Art. 70** - Ficam criadas na Oficina Mecânica as funções de Soldador Serra- 1 ....
 
@@ -55,6 +55,6 @@ Ici-Delegada:
 
 **Art. 60** - Fica criado o Serviço de Assistência Religiosa e Social (SARS) , chofiado pelo Capitão Capelão, tendo cono auxiliares un (1) 38 Sargento e dois (2) Soldados.
 
-**Parágrafo único** - O Serviço ora criado será regulanentado dentro de sessen- ta (60) dias após a publicação desta Loi-Delegada.
+**Parágrafo único** - O Serviço ora criado será regulanentado dentro de sessenta (60) dias após a publicação desta Loi-Delegada.
 
 **Art. 7** - Fican criadas na Oficina Mecânica as funções de Soldador Serra- '

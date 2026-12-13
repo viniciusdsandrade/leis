@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 2.286 de 5 de Dezembro de 1960 Autoriza concessão de au- xílio ao Clube Médico Campestre de Campi na Grande e dá outras providências.
+LEI N. 2.286 de 5 de Dezembro de 1960 Autoriza concessão de auxílio ao Clube Médico Campestre de Campi na Grande e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei.
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conce- der um auxílio de 0$ 500.000,00 (quinhentos mil cruzeiros) ao Clu be Médico Campestre de Campina Grande para construção de sua sé de social.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio de 0$ 500.000,00 (quinhentos mil cruzeiros) ao Clu be Médico Campestre de Campina Grande para construção de sua sé de social.
 
 **Art. 22** - Fica, igualmente, o Govêrno do Estado auto rizado a abrir, pela Secretaria de Viação e Obras Públicas, o cré dito especial necessário ao cumprimento desta Lei.
 
 **Art. 30** - Revogadas as disposições em contrário, esta
 
-Lei entrará em vigor na data de sua publicação Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 5 de Dezembro de 1960, 72ª da Proclamação da República. Pe temai a funa
+Lei entrará em vigor na data de sua publicação Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Dezembro de 1960, 72ª da Proclamação da República. Pe temai a funa
 
 E 120 :60

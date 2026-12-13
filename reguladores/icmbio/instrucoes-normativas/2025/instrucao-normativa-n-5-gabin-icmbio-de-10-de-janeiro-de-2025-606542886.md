@@ -404,7 +404,7 @@ VI - viagens para Proposto com prestação de contas pendentes.
 
 **Parágrafo único.** A concessão de diárias em programas ou projetos desenvolvidos com organismos internacionais ou com recursos de origem externa seguirão o disposto no caput.
 
-**Art. 49** Serão descontadas as importâncias percebidas pelo servidor como auxílio-transporte e auxílio- alimentação relativos aos dias úteis, inclusive o de retorno.
+**Art. 49** Serão descontadas as importâncias percebidas pelo servidor como auxílio-transporte e auxílio-alimentação relativos aos dias úteis, inclusive o de retorno.
 
 **Art. 50** A concessão de diárias para servidor ou colaborador eventual que acompanhar servidor com deficiência em deslocamento a serviço, seguirá o estabelecido no Decreto nº 5.992, de 19 de dezembro de 2006, e alterações.
 

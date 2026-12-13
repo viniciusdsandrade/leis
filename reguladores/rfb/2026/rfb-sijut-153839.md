@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153839
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153839/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153839"
-sha256_texto: "65c9aacb2633194bf24c12e90173f7f95addd16142a508adaa77a60b97e3938a"
+sha256_texto: "329df6d36f54e83434d501bcb91eed6ff585ae3c52f9b697ee294e427dacc191"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -259,7 +259,7 @@ pela concorrência de diversos profissionais e pela ausência de pessoalidade, n
 
 V.2.2 — Questionamento 4: CSRF sobre pintura predial
 
-46. No âmbito das CSRF, o art. 30 da Lei nº 10.833, de 29 de dezembro de 2003, alcança tanto os serviços de "conservação" quanto os de "manutenção". A pintura predial pode enquadrar- se em ambos os incisos do § 2º do art. 1º da Instrução Normativa SRF nº 459, de 2004: no inciso I, por destinar-se a manter a conservação e o aspecto visual do imóvel; no inciso II, por servir à manutenção da edificação em condições eficientes de uso.
+46. No âmbito das CSRF, o art. 30 da Lei nº 10.833, de 29 de dezembro de 2003, alcança tanto os serviços de "conservação" quanto os de "manutenção". A pintura predial pode enquadrar-se em ambos os incisos do § 2º do art. 1º da Instrução Normativa SRF nº 459, de 2004: no inciso I, por destinar-se a manter a conservação e o aspecto visual do imóvel; no inciso II, por servir à manutenção da edificação em condições eficientes de uso.
 
 47. Consoante o entendimento firmado pela Solução de Consulta Cosit nº 28, de 13 de novembro de 2013, reiterado pela Solução de Consulta Cosit nº 261, de 2024, a retenção é obrigatória quando os pagamentos decorrerem de contrato de conservação ou manutenção, com ou sem prazo determinado, ou quando os serviços, independentemente de contrato, forem prestados de forma sistemática, com regularidade e continuidade.
 

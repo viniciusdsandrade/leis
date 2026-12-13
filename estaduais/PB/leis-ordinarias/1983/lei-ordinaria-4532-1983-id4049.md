@@ -21,7 +21,7 @@ LEI N.° 4.532 novembro Reconhece de Utilidade Pu blica e dã outras providênci
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica reconhecida de Utilidade Pública a Fun dação Manoel Vitoriano de Freitas, da cidade de Catolé do Rocha, neste Es tado.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entrara em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, de 1983: 359 da proctampão de Repar/ca. 18 de novembro Luiz Silvio Ramalho Secretário do Interior e Justiça
 

@@ -47,9 +47,9 @@ de
 
 OUTRAS TRANSFERÊNCIAS DE 24181091 A 0216 1.573.100,00 CONVÊNIOS DA UNIÃO - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/05/2020, às 17:27, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 07/05/2020, às 17:27, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011424794 e o código CRC 3F81C4EC.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011424794 e o código CRC 3F81C4EC.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.074509/2020-43 SEI nº 0011424794
 

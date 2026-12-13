@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142655
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142655/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142655"
-sha256_texto: "0fa2142b7ba01ef10d2037fbdf54ed45d3248d27542b9dd83eaff97ef8a64d73"
+sha256_texto: "7130186916fdaf5e2b081ee71c89f9cc8a5b79636894efeddc95269810892a15"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98444, de 12 de dezembro de 2024
@@ -86,7 +86,7 @@ Resinas amínicas, resinas fenólicas e poliuretanos, em formas primárias. [Gri
 
 17. A Nota Legal nº 6 do Capítulo 39 estabelece o conceito de forma primária:
 
-6.- Na acepção das posições 39.01 a 39.14, a expressão "formas primárias" aplica- se unicamente às seguintes formas:
+6.- Na acepção das posições 39.01 a 39.14, a expressão "formas primárias" aplica-se unicamente às seguintes formas:
 
 a) Líquidos e pastas, incluindo as dispersões (emulsões e suspensões) e as soluções;
 

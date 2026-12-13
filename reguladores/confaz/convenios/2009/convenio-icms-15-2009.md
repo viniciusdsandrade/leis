@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "15"
 data: 2009-04-03
-ementa: "Altera o Convênio ICMS 147/08, que autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
+ementa: "Altera o Convênio ICMS 147/08, que autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
 revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicação no DOU de 08.04.09, pelo Despacho 58/09 ."
@@ -19,7 +19,7 @@ CONVÊNIO ICMS 15, DE 3 DE ABRIL DE 2009
 
 Publicação no DOU de 08.04.09, pelo Despacho 58/09 .
 
-Altera o Convênio ICMS 147/08, que autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
+Altera o Convênio ICMS 147/08, que autoriza os Estados do Acre, Alagoas, Amapá, Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima e Tocantins a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
 
 **O Conselho Nacional de Política Fazendária - CONFAZ** , na sua 133ª reunião ordinária, realizada em Teresina, PI, no dia 3 de abril de 2009, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.1.971 de 30 de 1959 de Janeiro Autoriza o Govêrno do Esta- do a conceder auxílio ao Colégio A- postólico "Stella Maris", desta Ca- pital.
+LEI N.1.971 de 30 de 1959 de Janeiro Autoriza o Govêrno do Estado a conceder auxílio ao Colégio A- postólico "Stella Maris", desta Capital.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Lerislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a auxili a r com a importância de cr$ 500.000,00 (quinhentos mil cruzeiros), o Colé- gio Apostólico "Stella Maris", em construção no Cabo Branco, nesta Capi tal.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a auxili a r com a importância de cr$ 500.000,00 (quinhentos mil cruzeiros), o Colégio Apostólico "Stella Maris", em construção no Cabo Branco, nesta Capi tal.
 
 **Art. 2º** - A importância a que se refere o artigo anterior, poderá ser dividida em cinco (5) prestações, no presente exercício.
 

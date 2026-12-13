@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:VEREADOR LUIZ R
 fonte: "https://sapl.campinas.sp.leg.br/norma/6913"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6913/6913_texto_integral.pdf"
 sha256_fonte: "dc7c90598dcdbd82e95dbb947d31c29660be689d9f8deb4885ea065c3d3da025"
-sha256_texto: "84ec1bfb51453d7e40cd702aea283a2d5b04b966510bcbe3c77590af7eddc32b"
+sha256_texto: "f35ed59ad7d44e0e6daf9a8192bfc126e2c615dda3277799273d0283b77496bb"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.104 DE 08 DE OUTUBRO DE 2004 DENOMINA PRAÇA MARIA CHRISTINA NASARET
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Maria Christina Nasareth, a Praça 03 do arruamento e loteamento Jardim Aurélia, contornada pelas duas vias da Avenida Brigadeiro Rafael Tobias de Aguiar.
+**Art. 1º** - Fica denominada Praça Maria Christina Nasareth, a Praça 03 do arruamento e loteamento Jardim Aurélia, contornada pelas duas vias da Avenida Brigadeiro Rafael Tobias de Aguiar.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas 08 de outubro de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/08/2293 Autoria: Vereador Luiz Riguetti
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas 08 de outubro de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/08/2293 Autoria: Vereador Luiz Riguetti

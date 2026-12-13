@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica instituída, no âmbito do Estado da Paraíba, Política Pública de Assistência às Parturientes cujos filhos recém- nascidos sejam portadores de deficiência, como parte do Plano de Desenvolvimento da Saúde.
+**Art. 1o** Fica instituída, no âmbito do Estado da Paraíba, Política Pública de Assistência às Parturientes cujos filhos recém-nascidos sejam portadores de deficiência, como parte do Plano de Desenvolvimento da Saúde.
 
 **Parágrafo único.** Os hospitais e maternidades públicas prestarão assistência, quando os recém-nascidos apresentarem qualquer tipo de deficiência ou patologia crônica que implique o tratamento continuado, constatado durante o período de internação para o parto.
 

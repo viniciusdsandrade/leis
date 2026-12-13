@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6356"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6356/6356_texto_integral.pdf"
 sha256_fonte: "95f97753ae757d107f330bd8c6ecb10561b9927dfec3f20cf8470fc9a23d897a"
-sha256_texto: "fe995957feb3820e44e42646cfacc5f77e5fa8e090d791b453b618cf1232e707"
+sha256_texto: "418051c3f9d77e2747e0bde923fb47f63d08ef04d49da8d8123886ba3649be5b"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ II – Parte da passagem de pedestres, localizada na quadra A, loteamento Jardim
 
 § 2o – Na hipótese de pagamento a prazo, o preço poderá ser parcelado em até 12 prestações mensais, iguais e sucessivas, representadas por notas promissórias expressas em UFMC, devendo a primeira parcela ser satisfeita no ato da outorga da escritura, que será lavrada dentro do prazo de 30 (trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no nos mesmos dias dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-§ 3o – No caso de pagamento parcelado observar­se­á o seguinte:
+§ 3o – No caso de pagamento parcelado observar-se-á o seguinte:
 
 a) o preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5290"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1997/5290/5290_texto_integral.pdf"
 sha256_fonte: "41f7651f13d4f6f5558efc700e3e7f9fab2c007bdeb8256a485a64180a6b40f0"
-sha256_texto: "b848e0bec1150466b2c8c91da14a80764e6233f798e86d797af504377443ea3b"
+sha256_texto: "a9170f315a3077641ac9518e3cb16d17f38909f50aa6e061806000b31264e1c8"
 baixado_em: "2026-10-30"
 ---
 
@@ -325,7 +325,7 @@ Decreto do Poder Executivo seus limites de alçadas de atribuições decisórias
 
 nos incisos I a III, originários da extinta Secretaria Municipal de Governo, e os previstos nos incisos V a IX, originários das extintas Secretarias de Ação Regional Norte, Sul, Leste e Oeste.
 
-**§ 5º** - No prazo de até 30 dias contados a partir da vigência desta lei, Decreto do Poder Executivo fixará os limites das circunscrições dos Departamentos Regionais de Operações Noroeste e Sudoeste, organizará ambos com idênticas atribuições e estruturas internas que os demais e identificará as unidades administrativo- operacionais descentralizadas que se vinculam a cada uma delas.
+**§ 5º** - No prazo de até 30 dias contados a partir da vigência desta lei, Decreto do Poder Executivo fixará os limites das circunscrições dos Departamentos Regionais de Operações Noroeste e Sudoeste, organizará ambos com idênticas atribuições e estruturas internas que os demais e identificará as unidades administrativo-operacionais descentralizadas que se vinculam a cada uma delas.
 
 X - Departamento de Auditoria: congregando atribuições para acompanhamento e verificação quanto ao cumprimento de prazos, alocação de recursos, pagamentos, cronograma de obras, entre outros, no tocante a execuções de obras com financiamento originários de organismos nacionais e internacionais, emitindo relatórios conclusivos acerca de suas constatações, destinados ao Prefeito Municipal.
 

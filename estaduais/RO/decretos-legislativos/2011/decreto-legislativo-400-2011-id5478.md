@@ -19,11 +19,11 @@ DECRETO LEGISLATIVO N° 400, DE 6 DE OUTUBRO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Pastor Lourival Ferreira Macêdo.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedido o Título Honorífico de/Cidadão do Estado de Rondônia ao A / \
 
-Pastor LOURIV AL FERREIRA MACEDO, pelos relevantes serviços prestados ao Es- tado de Rondônia. //
+Pastor LOURIV AL FERREIRA MACEDO, pelos relevantes serviços prestados ao Estado de Rondônia. //
 
 **Art. 2°.** Este Decreto Legislativo entra errrvigor- a ata de.sua publicação. '\- "- o 1/ ASSEMBLEIA LEGISLATIV A
 

@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 30 de maio de 2025.
 
-DECRETO LEGISLATIVO Nº 972 DE 28 DE MAIO DE 2025 Dispõe sobre a concessão do Título de Cidadão Honorário Piauiense ao senhor Wendel Marcos Alves​.
+DECRETO LEGISLATIVO Nº 972 DE 28 DE MAIO DE 2025 Dispõe sobre a concessão do Título de Cidadão Honorário Piauiense ao senhor Wendel Marcos Alves.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
 

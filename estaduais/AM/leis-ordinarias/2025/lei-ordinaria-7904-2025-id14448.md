@@ -29,7 +29,7 @@ II – sensibilizar a sociedade para a importância do diagnóstico precoce e da
 
 III – reduzir o estigma sobre o mieloma múltiplo e outras doenças oncológicas, esclarecendo mitos e verdades;
 
-IV – apoiar pacientes e suas famílias, promovendo recursos para o tratamento, bem- estar e suporte emocional;
+IV – apoiar pacientes e suas famílias, promovendo recursos para o tratamento, bem-estar e suporte emocional;
 
 V – incentivar a arrecadação de fundos para pesquisa e para programas de apoio aos pacientes, como a assistência médica, terapias e cuidados paliativos.
 

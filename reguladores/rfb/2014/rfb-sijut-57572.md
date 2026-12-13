@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/57572/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/57572/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "57572"
-sha256_texto: "7642e9e8aa3b88a1d6c0c651f1dce08a69d08b0dd3f82d0e2914219b8249713c"
+sha256_texto: "756732764987565d1a66cb4a28b0deee889113d316822aef3c97bcf6adb2f260"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/STL nº 22, de 23 de outubro de 2014
 
-Concede, à pessoa jurídica que menciona, co-habilitação para operar no Regime Especial de Incentivos para o Desenvolvi-mento da Infra-Estrutura (REIDI) de que trata a Instrução Normativa RFB nº 758, de 25 de julho de 2007.
+Concede, à pessoa jurídica que menciona, co-habilitação para operar no Regime Especial de Incentivos para o Desenvolvimento da Infra-Estrutura (REIDI) de que trata a Instrução Normativa RFB nº 758, de 25 de julho de 2007.
 
 O DELEGADO-ADJUNTO DA RECEITA FEDERAL DO BRASIL EM SETE LAGOAS, no uso das atribuições que lhe são conferidas pelo Art. 302, incisos VI, do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF nº 203, de 14 de maio de 2012, publicada no DOU de 17 de maio de 2012, e tendo em vista o disposto no art. 11, caput, da Instrução Normativa RFB nº 758, de 25 de julho de 2007, publicada no DOU de 27/07/2007, com suas alterações posteriores, e considerando o que consta no processo nº 15504.726129/2014-51, resolve:
 

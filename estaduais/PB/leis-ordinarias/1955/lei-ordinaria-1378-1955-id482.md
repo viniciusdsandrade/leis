@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder legislativo. decreta 
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($ 50.000,00 (cinquenta mil cruzeiros), destinado às despesas com a comemoração do Natal dos Pobres, no corrente ano.
 
-**Art. 2°** - Regogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de dezembro de 1955, 670 da Proclanação da Repú- blica.
+**Art. 2°** - Regogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de dezembro de 1955, 670 da Proclanação da República.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL PO GOVERNADOR, HIpdezembrO-1955, Ternal

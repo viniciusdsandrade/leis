@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1183, DE 28 DE FEVEREIRO DE 2003 Autoriza o Poder Executivo a abrir Crédito Adicional Su- plementar até o montante De R$ 123.779.123,13 (cento e vinte e três milhões, setecentos e setenta e nove mil, cento e vinte e três reais e treze centavos), e dá outras providências.
+LEI N° 1183, DE 28 DE FEVEREIRO DE 2003 Autoriza o Poder Executivo a abrir Crédito Adicional Suplementar até o montante De R$ 123.779.123,13 (cento e vinte e três milhões, setecentos e setenta e nove mil, cento e vinte e três reais e treze centavos), e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual. promulgo a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimen- to de despesas correntes e de capital, no exercício de 2002, até o montante de R$ 123.779.123.13 (Cento e vinte e três milhões, setecentos e setenta e nove mil, cento e vinte e três reais e treze centavos), indicados no anexo I.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimento de despesas correntes e de capital, no exercício de 2002, até o montante de R$ 123.779.123.13 (Cento e vinte e três milhões, setecentos e setenta e nove mil, cento e vinte e três reais e treze centavos), indicados no anexo I.
 
-**Art. 2º** Para cobertura ao crédito autorizado no artigo anterior, será utilizado o excesso de arreca- dação e a anulação parcial de dotações, indiçadas no anexo II desta Lei, em conformidade com os incisos II e III, do parágrafo 1°, do artigo 43 da Lei Federal n° 4.320, de 17 de março de 1964.
+**Art. 2º** Para cobertura ao crédito autorizado no artigo anterior, será utilizado o excesso de arrecadação e a anulação parcial de dotações, indiçadas no anexo II desta Lei, em conformidade com os incisos II e III, do parágrafo 1°, do artigo 43 da Lei Federal n° 4.320, de 17 de março de 1964.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 01 de julho de 2002. ASSEMBLEIA LEGISLATIVA, 28 de fevereiro de 2003. Deput Presidente
 
@@ -73,11 +73,11 @@ ANEXO II REDUZ
 
 VALOR
 
-Secretaria de Est. da Agricultura, Produ- ção e do Desenvolv. Econ. e Social Modernização Gerencial da SEAPES 1901.205731015.2223 4.500.00
+Secretaria de Est. da Agricultura, Produção e do Desenvolv. Econ. e Social Modernização Gerencial da SEAPES 1901.205731015.2223 4.500.00
 
 3390.390ł 10.000.00 4440.420ął Apoio as Famílias Rurais. 1901.206061013.2351ł
 
-Departamento de Viação e Obras Públi- cas do Estado de Rondônia Despesas de Exercícios anteriores 3190.9200 1920.041220000.0110 46.943.00ł
+Departamento de Viação e Obras Públicas do Estado de Rondônia Despesas de Exercícios anteriores 3190.9200 1920.041220000.0110 46.943.00ł
 
 1920.041221015.2338 1.238.00| Sociais
 
@@ -127,7 +127,7 @@ Procuradoria Geral do Estado 1103.041221015.2424 Pagamento de Pessoal e Encargos
 
 POE 136.000.00
 
-2.011.500.0oął Coordenadoria de Apoio a Governa- doria 1109.041221015.2400
+2.011.500.0oął Coordenadoria de Apoio a Governadoria 1109.041221015.2400
 
 4.564.126.00
 
@@ -181,7 +181,7 @@ Fundo Estadual de Saúde - FES Pagamento de pessoal e ações adminis- 1712.1012
 
 11.090.000.00
 
-2.900.000.00 13.990.000,00 Fundação de Hematologia e Hemotera- pia do Estado de Rondônia Pagamento de pessoal e encargos sociais 1732.103031086.2410
+2.900.000.00 13.990.000,00 Fundação de Hematologia e Hemoterapia do Estado de Rondônia Pagamento de pessoal e encargos sociais 1732.103031086.2410
 
 610.000.00
 
@@ -191,7 +191,7 @@ da FHEMERON
 
 VALOR. CODIGO ESPEÇIFICAÇÃO
 
-Fundação de Hematologia e Hemoterapia do Estado de Rondô- nia
+Fundação de Hematologia e Hemoterapia do Estado de Rondônia
 
 2.100.00 Encargos Sociais da FHEMERON 1732.103031086.2410 612.100.00 Secretaria de Estado do Desenv.. Ambiental - SEDAM 1801.041221015.2487
 

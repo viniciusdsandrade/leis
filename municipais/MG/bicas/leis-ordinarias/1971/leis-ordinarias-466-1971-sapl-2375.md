@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/2375"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/517/text"
 sha256_fonte: "d18ff8e96a0cec6a9c0c9e709ce5199580ce84dd81ce9d5a70c5ea7b0baafa51"
-sha256_texto: "3af88fbda5d06626d983a85a4c08fb673cb249b2b409259f69156b711c548598"
+sha256_texto: "e38aa389953733f75ba77a349580bd8045d6103d2f436f6640a65f1f0abc674b"
 capturado_em_fonte: "2026-10-27T17:24:44.565089-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -54,6 +54,6 @@ Revogadas as disposições em contrário, esta lei entrará em vigor na data de 
 
 Prefeitura Municipal de Bicas, 18 de janeiro de 1971.  
   
-  Prefeito Municipal   
+Prefeito Municipal
 Homero José M. de Souza
 

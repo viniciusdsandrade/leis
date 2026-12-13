@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legielativo decreta 
 
 **Parágrafo único** - Os créditos autorizados nêste artigo serão incluídos no orçamento do exercício de 1959.
 
-**Art. 2º** - Ista Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1959, 71º da Proclamação da Repútiýca. sedio prdule
+**Art. 2º** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1959, 71º da Proclamação da Repútiýca. sedio prdule
 
 PUBLICADO NO D. Q. "1 ГАТА et
 

@@ -71,11 +71,11 @@ c) Núcleo de Gestão do Índice ANEEL de Satisfação do Consumidor - NIA, resp
 
 3\. calcular os indicadores DER / FER e limites de tipicidade.
 
-II - Gerência de Solução de Conﬂitos - GESC, que reúne as atribuições das seguintes coordenações:
+II - Gerência de Solução de Conflitos - GESC, que reúne as atribuições das seguintes coordenações:
 
 a) Coordenação de Mediação Administrativa e Solução de Conflitos - CMASC, responsável por:
 
-6\. 1. promover a resolução de conﬂitos entre os agentes econômicos do setor elétrico e entre esses e seus consumidores, por meio da mediação, da conciliação ou do arbitramento;
+6\. 1. promover a resolução de conflitos entre os agentes econômicos do setor elétrico e entre esses e seus consumidores, por meio da mediação, da conciliação ou do arbitramento;
 
 2\. receber e avaliar a admissibilidade dos pedidos de realização de mediação administrativa demandados pela Diretoria da ANEEL, pelas unidades organizacionais ou pelas partes interessadas no processo de mediação;
 
@@ -97,7 +97,7 @@ a) Coordenação de Mediação Administrativa e Solução de Conflitos - CMASC, 
 
 11\. instruir processos administrativos de compartilhamento de infraestrutura entre os setores de energia elétrica, telecomunicações e petróleo;
 
-12\. promover a resolução de conﬂitos entre os agentes econômicos do setor elétrico e de telecomunicações, por meio da mediação, da conciliação ou do arbitramento; e
+12\. promover a resolução de conflitos entre os agentes econômicos do setor elétrico e de telecomunicações, por meio da mediação, da conciliação ou do arbitramento; e
 
 13\. acompanhar e propor ações de fiscalização e de melhorias na regulação do setor elétrico, no que diz respeito a assuntos afetos à coordenação.
 

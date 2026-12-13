@@ -61,7 +61,7 @@ II - em parcelas mensais, segundo cronograma de desembolso definido na regulamen
 
 **Art. 6°** Os pedidos de adesão ao Programa de Aposentadoria Incentivada serão classificados pelo recebimento cronológico, observada a apresentação da documentação pertinente e segundo listagem formada a partir de análise do órgão gerenciador, e nesta ordem decididos pelo Procurador-Geral de Justiça.
 
-**Art. 7°** Cabe ao Procurador-Geral de Justiça definir a margem dos recursos orçamentário- financeiros destinados ao custeio do Programa de Aposentadoria Incentivada instituído por esta Lei Complementar.
+**Art. 7°** Cabe ao Procurador-Geral de Justiça definir a margem dos recursos orçamentário-financeiros destinados ao custeio do Programa de Aposentadoria Incentivada instituído por esta Lei Complementar.
 
 **Art. 8°** As despesas decorrentes desta Lei Complementar correrão por conta das dotações orçamentárias do Ministério Público do Estado de Rondônia.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; COMISSÃO REVISORA DA L
 fonte: "https://sapl.santoantoniodosudoeste.pr.leg.br/norma/1"
 fonte_texto: "https://sapl.santoantoniodosudoeste.pr.leg.br/media/sapl/public/normajuridica/2011/1/lei-organica-municipal.pdf"
 sha256_fonte: "37d7127e3107b12c419e22a72e387273cd359722f97bfb0e6a6f3fda6ae36b16"
-sha256_texto: "f419a9d3d8eff1c1e20ac49bec32b0a594f17af564777fdd804d71b5c00360fa"
+sha256_texto: "939f07522a005a480f24de71fda13413f0ac64367bcca9c33c844405fc9740d4"
 baixado_em: "2026-10-15"
 ---
 
@@ -33,9 +33,9 @@ Nós, os Vereadores da Câmara Municipal de Santo Antônio do Sudoeste - Estado 
 
 I - a sede do Município e a cidade de Santo Antônio do Sudoeste;
 
-II - para fins administrativos, o Município, além da sua sede, subdivide- se nos Distritos de Marcianópolis, São Pedro do Florido, Nova Riqueza e KM 10 ;
+II - para fins administrativos, o Município, além da sua sede, subdivide-se nos Distritos de Marcianópolis, São Pedro do Florido, Nova Riqueza e KM 10 ;
 
-III - para criar, extinguir ou fundir Distritos administrativos, observar- se-á a legislação estadual vigente, mediante consulta plebiscitaria à população residente dentro dos limites da área pertencente ao Distrito interessado.
+III - para criar, extinguir ou fundir Distritos administrativos, observar-se-á a legislação estadual vigente, mediante consulta plebiscitaria à população residente dentro dos limites da área pertencente ao Distrito interessado.
 
 **§ 2º.** São requisitos para criação de Distrito:
 
@@ -155,7 +155,7 @@ precário, será outorgada por decreto, após edital de chamamento de interessad
 
 **Art. 5º.** Ao Município é vedado:
 
-I - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+I - estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
 
 II - recusar fé aos documentos públicos;
 
@@ -297,7 +297,7 @@ X - requerer informações ao Prefeito Municipal sobre fato relacionado com mat�
 
 XI - convocar os responsáveis por chefia de órgãos do Executivo para prestar informações sobre a matéria de sua competência;
 
-XII - deliberar, mediante resolução, sobre assuntos da sua economia interna e nos demais casos de sua competência privativa por meio de Decreto Le- gislativo; XIII - julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei;
+XII - deliberar, mediante resolução, sobre assuntos da sua economia interna e nos demais casos de sua competência privativa por meio de Decreto Legislativo; XIII - julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei;
 
 XIV - tomar e julgar as contas do Prefeito, após o recebimento do parecer prévio do Tribunal de Contas do Estado do Paraná
 
@@ -595,7 +595,7 @@ VICE-PREFEITO E PREFEITO
 
 **§ 1º.** Destinam-se os Decretos Legislativos a regular as matérias de exclusiva competência da Câmara, que tenham efeitos externo, tais como:
 
-I - concessão de licença ao Prefeito para afastar-se do cargo ou ausentar- se, por mais de quinze dias do Município;
+I - concessão de licença ao Prefeito para afastar-se do cargo ou ausentar-se, por mais de quinze dias do Município;
 
 II- aprovação ou rejeição do parecer prévio sobre as contas do município emitido pelo Tribunal de Contas do Estado;
 
@@ -795,7 +795,7 @@ II - vetar, no todo ou em parte, os projetos de lei;
 
 III - representar o Município em juízo e fora dele; 1V - ordenar ou autorizar as despesas de pagamentos na conformidade do orçamento e dos créditos abertos legalmente;
 
-V - abrir créditos extraordinários nos casos de calamidade pública, ad- referendum da Câmara;
+V - abrir créditos extraordinários nos casos de calamidade pública, ad-referendum da Câmara;
 
 VI - celebrar convênio com a União, Estados, Municípios ou entidades ad-referendum da Câmara, quando comprometer verbas não previstas no orçamento;
 
@@ -1295,7 +1295,7 @@ II - quando móveis, dependerá de autorização legislativa mediante lei e lici
 
 III - as ações serão vendidas em bolsas de valores, dependendo de autorização legislativa; se as ações não tiverem cotação em bolsa, serão alienadas através de concorrência ou leilão.
 
-**§ 1º.** O Município, preferentemente à venda ou doação de seus bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização le- gislativa e concorrência. A concorrência poderá ser dispensada por lei, quando o uso se destinar à concessionária de serviço público, a entidades assistenciais, ou quando houver realmente relevante interesse público, devidamente justificado.
+**§ 1º.** O Município, preferentemente à venda ou doação de seus bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização legislativa e concorrência. A concorrência poderá ser dispensada por lei, quando o uso se destinar à concessionária de serviço público, a entidades assistenciais, ou quando houver realmente relevante interesse público, devidamente justificado.
 
 **§ 2º.** A venda, garantida a preferência aos proprietários de imóveis lindeiros, de áreas remanescentes e aproveitáveis, resultantes de obra pública, dependerá de prévia avaliação e autorização legislativa. As áreas resultantes de modificações de alinhamento poderão ser alienadas, atendidas as mesmas formalidades.
 
@@ -1385,9 +1385,9 @@ III – Prestarão contas qualquer pessoa física ou jurídica, pública ou priv
 
 lei que autorize e fixe o montante das verbas que anualmente constarão do orçamento, durante todo o prazo de sua execução.
 
-**§ 4** º. Nenhum tributo terá sua arrecadação vinculada a determinado órgão, fundo ou despesa. A lei poderá, todavia, instituir tributos cuja arrecadação cons- titua a receita do orçamento de capital, vedada a sua aplicação no custeio de despesas correntes.
+**§ 4** º. Nenhum tributo terá sua arrecadação vinculada a determinado órgão, fundo ou despesa. A lei poderá, todavia, instituir tributos cuja arrecadação constitua a receita do orçamento de capital, vedada a sua aplicação no custeio de despesas correntes.
 
-**§ 5º.** Os créditos especiais e extraordinários não poderão ter vigência além do exercício em que forem autorizados, salvo se o ato de autorização for pro- mulgado, nos últimos quatro meses daquele exercício em que forem autorizados, caso em que reabertos nos limites dos seus saldos, poderão vigorar até o término do exercício subseqüente.
+**§ 5º.** Os créditos especiais e extraordinários não poderão ter vigência além do exercício em que forem autorizados, salvo se o ato de autorização for promulgado, nos últimos quatro meses daquele exercício em que forem autorizados, caso em que reabertos nos limites dos seus saldos, poderão vigorar até o término do exercício subseqüente.
 
 **Art. 83.** As despesas de pessoal do Município não poderão exceder aos limites que a lei complementar Federal estabelecer.
 
@@ -1433,13 +1433,13 @@ II - A administração municipal poderá ser auxiliada pelo Governo Federal e Es
 
 III – Poderá o Município, com a anuência e fiscalização da Câmara Municipal, associar-se a Município limítrofe e conceder ou delegar serviço público, para utilização conjunta, a qualquer entidade com personalidade jurídica própria, direção autônoma e finalidade específica.
 
-**Art. 91.** O município manterá, com a cooperação técnica e financeira da União e do Estado, programas de educação pré- escolar e de ensino fundamental, respeitado o disposto no art. 30, VI, da Constituição Federal.
+**Art. 91.** O município manterá, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar e de ensino fundamental, respeitado o disposto no art. 30, VI, da Constituição Federal.
 
 **Art. 92.** O município não poderá despender mais que sessenta por cento, da receita orçamentária, para cobertura de despesas de remuneração de pessoal.
 
 **Art. 93.** O município poderá constituir a guarda Municipal, através de lei, mediante projeto enviado à Câmara Municipal pelo Poder Executivo, regulamentado o efetivo e destinação entre outras atribuições.
 
-**Art. 94.** A lei dispensará tratamento jurídico diferenciado às empresas de pequeno porte e micro- empresas, visando incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditárias, ou pela eliminação ou redução destas.
+**Art. 94.** A lei dispensará tratamento jurídico diferenciado às empresas de pequeno porte e microempresas, visando incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditárias, ou pela eliminação ou redução destas.
 
 #### CAPÍTULO XVII DA ORDEM SOCIAL E ECONÔMICA
 
@@ -1635,7 +1635,7 @@ a) Município de Santo Antonio do Sudoeste destinará a Secretaria Municipal de 
 
 I - orientação técnica na prática de conservação do solo e reflorestamento;
 
-II - orientação técnica e comercial na compra de sementes e insumos e na venda da respectiva safra, inclusive dando apoio na formação de sistemas de cooperados para negócios em grupo, para obter melhores resultados financeiros aos a- gricultores;
+II - orientação técnica e comercial na compra de sementes e insumos e na venda da respectiva safra, inclusive dando apoio na formação de sistemas de cooperados para negócios em grupo, para obter melhores resultados financeiros aos agricultores;
 
 III - orientação jurídica na compra e venda de terras, nos financiamentos e nos contratos em geral;
 
@@ -1683,17 +1683,17 @@ I - conforme disposto no art. 109 e seus parágrafos 1º. e 2º. Desta Lei Orgâ
 
 **Art. 116.** O Município mediante programas e políticas próprias ou em convênio com o Estado, adotará medidas cabíveis:
 
-I - disciplinará, por lei, tudo que se referir a produtos destinados a uso agrícola que ofereçam risco à vida, à ﬂora, à fauna e ao meio ambiente;
+I - disciplinará, por lei, tudo que se referir a produtos destinados a uso agrícola que ofereçam risco à vida, à flora, à fauna e ao meio ambiente;
 
-II - inspecionará, classiﬁcará e estabelecerá padrões de qualidade e sanidade, para comercialização de produtos agropecuários e subprodutos de origem animal e vegetal;
+II - inspecionará, classificará e estabelecerá padrões de qualidade e sanidade, para comercialização de produtos agropecuários e subprodutos de origem animal e vegetal;
 
 III - adotará medidas de defesa sanitária animal e vegetal e serviço de erradicação e prevenção de doenças e pragas que afetem o setor agrossilvopastoril;
 
 IV - manterá serviço de assistência técnica e extensão rural, assegurando orientação prioritária ao micro e pequeno produtor sobre a produção agrossilvopastoril, sua organização, comercialização e preservação dos recursos naturais;
 
-V - promoverá ações que visem à proﬁssionalização no meio rural;
+V - promoverá ações que visem à profissionalização no meio rural;
 
-VI - criará, disciplinando-os em lei, fundos especíﬁcos para o desenvolvimento rural.
+VI - criará, disciplinando-os em lei, fundos específicos para o desenvolvimento rural.
 
 #### CAPÍTULO XX DA ORDEM SOCIAL
 
@@ -1771,7 +1771,7 @@ b) A representação dos usuários no Conselho de Saúde e Conferência será pa
 
 c) A Conferência de Saúde e o Conselho Municipal de Saúde terão sua organização e normas de funcionamento definidas em regimento próprio, aprovadas pelo respectivo Conselho.
 
-**§ 2º.** O Conselho Municipal de Saúde com objetivo de formular e controlar a execução da política Municipal de Saúde, inclusive nos aspectos econômico financeiros, (será) é composto por representantes do executivo Municipal, representantes de entidades prestadoras de serviços de saúde, segmentos sociais or- ganizados e trabalhadores do sistema único de saúde, devendo a lei dispor sobre a sua organização e funcionamento.
+**§ 2º.** O Conselho Municipal de Saúde com objetivo de formular e controlar a execução da política Municipal de Saúde, inclusive nos aspectos econômico financeiros, (será) é composto por representantes do executivo Municipal, representantes de entidades prestadoras de serviços de saúde, segmentos sociais organizados e trabalhadores do sistema único de saúde, devendo a lei dispor sobre a sua organização e funcionamento.
 
 **Art. 127** A. – O Conselho Municipal de Saúde, será composto por:
 
@@ -1851,7 +1851,7 @@ X - promoção de palestras e reuniões educativas, cursos de artesanatos, econo
 
 SEÇÃO A DA EDUCAÇÃO
 
-**Art. 135.** O Município manterá o seu sistema de ensino em colaboração com a União e o Estado, atuando, prioritariamente, no ensino fundamental e pré- escolar.
+**Art. 135.** O Município manterá o seu sistema de ensino em colaboração com a União e o Estado, atuando, prioritariamente, no ensino fundamental e pré-escolar.
 
 **Art. 136.** Os recursos para manutenção e desenvolvimento do ensino compreenderão:
 
@@ -2031,7 +2031,7 @@ III – O ato lesivo ao meio ambiente sujeitará o infrator, pessoa física ou j
 
 **Art. 157.** O Município criará, conforme dispuser a lei, um órgão encarregado de proteger, regenerar, amparar, recuperar e encaminhar a criança, assegurando-lhe saúde, assistência, educação, cultura, lazer, especialmente dignidade e respeito.
 
-**Art.158.** O Município criará, conforme dispuser a lei, órgão encarregado de proteger e amparar o idoso, especialmente abandonado, garantindo- lhe assistência e saúde.
+**Art.158.** O Município criará, conforme dispuser a lei, órgão encarregado de proteger e amparar o idoso, especialmente abandonado, garantindo-lhe assistência e saúde.
 
 **Art.159.** Ao idoso, com mais de sessenta anos de idade, é garantido a gratuidade no transporte coletivo urbano e pagamento de cinqüenta por cento do valor da tarifa nas linha com percurso de início, paradas intermediárias e final de linha dentro do território do município.
 
@@ -2253,7 +2253,7 @@ insalubres ou perigosas, terá reduzido o tempo de serviço e a idade para efeit
 
 **§ 3º.** Os proventos da aposentadoria serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração dos servidores em atividade; sendo também estendidos aos inativos quaisquer benefícios ou vantagens posteriormente estendidos aos servidores da ativa, inclusive quando decorrentes de transformação ou reclassificação do cargo ou da função em que se deu aposentadoria, na forma da lei.
 
-**§ 4º.** O benefício da pensão por morte corresponderá a totalidade dos vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei, obser- vado o disposto no parágrafo anterior.
+**§ 4º.** O benefício da pensão por morte corresponderá a totalidade dos vencimentos ou proventos do servidor falecido, até o limite estabelecido em lei, observado o disposto no parágrafo anterior.
 
 **§ 5º.** A lei disporá sobre a contagem de tempo prestado a entidades privadas, bem como a forma de aposentadoria mista.
 

@@ -17,13 +17,13 @@ til GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 773 , de 12 de julho de 1993
 
-Reconhece de Utilidade Pública a Asso- ciação Comunitária e Beneficente de Mo geiro-PB., e dá outras providências.
+Reconhece de Utilidade Pública a Associação Comunitária e Beneficente de Mo geiro-PB., e dá outras providências.
 
 O GOVEH.NADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
 Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária e Beneficente de Mogeiro-PB., e dá outras providências.
 
-Art. 2Q - Esta Lei entrará em vigor a partir da da- ta de sua publicação.
+Art. 2Q - Esta Lei entrará em vigor a partir da data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

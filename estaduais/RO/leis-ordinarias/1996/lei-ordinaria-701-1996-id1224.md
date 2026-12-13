@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de de- zembro de 1996, 108° da República. VALDIR RAPIDE MATOS Governador
+**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1996, 108° da República. VALDIR RAPIDE MATOS Governador
 
 Pubicado no D'ário Affctat # 3 663 do dia 271 12 19 6 ERRATA Publicado no Diário Offclai E 3722 do da 25/ 03/97
 
@@ -41,11 +41,11 @@ Laudos de exumação e necropsia, por vez 3,0 2.1.3 Laudos de lesão corporal pa
 
 2.1.7 3,0 Exames sexológicos, por vez 2.1.8 Exame de verificação de idade, por vez 3,0 2.1.9 2.1.10 Exame de sanidade mental, por vez
 
-3,0 Exame de outras naturezas, por vez 2.1.11 40,0 Taxa de embalsamento, por vez 2.2 20,0 Taxa de formalização, por vez 2.2.1 3,0 2.2.2 Exames radiológicos, por vez ATOS RELATIVOS AO INSTITUTO DE CRIMINALISTICA: 3.1 EXAMES EXTERNOS: 3,0 Acidentes de Trânsito na Capital, por vez 3.1.1 3,5 Acidente de Trânsito em outros municípios, por vez 3.1.2 2,0 Vistoria de constatação de danos, por vez 3.2 3,0 Vistoria de levantamento de questões possessórias, por vez 3.3 Vistoria de veículos transportadores de valores, por vez 3,0 3.4 3,0 Vistoria de numerações identificadores de veículos ou de outra natureza, por vez 3.5 Exames diversos e pareceres, exames de documentação contábeis, exames de Laboratório 3.6 3,5 em geral de jogos e de outras espécies, por vez OBS: Os exames e pareceres, bem como os serviços especiais que, pela natureza e com- plexidade, devam ultrapassar os limites estabelecidos neste item, serão objeto de orça- mento prévio a ser apresentado a parte interessada. FOTOGRAFIAS: 3.7
+3,0 Exame de outras naturezas, por vez 2.1.11 40,0 Taxa de embalsamento, por vez 2.2 20,0 Taxa de formalização, por vez 2.2.1 3,0 2.2.2 Exames radiológicos, por vez ATOS RELATIVOS AO INSTITUTO DE CRIMINALISTICA: 3.1 EXAMES EXTERNOS: 3,0 Acidentes de Trânsito na Capital, por vez 3.1.1 3,5 Acidente de Trânsito em outros municípios, por vez 3.1.2 2,0 Vistoria de constatação de danos, por vez 3.2 3,0 Vistoria de levantamento de questões possessórias, por vez 3.3 Vistoria de veículos transportadores de valores, por vez 3,0 3.4 3,0 Vistoria de numerações identificadores de veículos ou de outra natureza, por vez 3.5 Exames diversos e pareceres, exames de documentação contábeis, exames de Laboratório 3.6 3,5 em geral de jogos e de outras espécies, por vez OBS: Os exames e pareceres, bem como os serviços especiais que, pela natureza e complexidade, devam ultrapassar os limites estabelecidos neste item, serão objeto de orçamento prévio a ser apresentado a parte interessada. FOTOGRAFIAS: 3.7
 
 Legendas e autenticadas até o tamanho 18x24 (1ª via), por vez 3.7.1 0,25 Demais cópias por unidade 3.7.2
 
-Ampliações fotográficas até o tamanho 30x40 (1ª via), por vez 3.7.3 0,8 3.7.4 Demais cópias por unidade, por vez OBS: As ampliações que ultrapassem o tamanho 30x40, serão objeto de orçamento pré- vio, a ser apresentado à parte interessada CÓPIAS: 3.8
+Ampliações fotográficas até o tamanho 30x40 (1ª via), por vez 3.7.3 0,8 3.7.4 Demais cópias por unidade, por vez OBS: As ampliações que ultrapassem o tamanho 30x40, serão objeto de orçamento prévio, a ser apresentado à parte interessada CÓPIAS: 3.8
 
 Fotostáticas autenticadas de documentos, por folha ou exemplar, por vez 3.8.1
 

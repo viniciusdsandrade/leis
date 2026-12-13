@@ -21,7 +21,7 @@ Assegura aos estudantes o di reito ao pagamento de meia-en- trada em espetáculo
 
 0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO
 
-Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Ron- dônia^sancionou, e eu, Silvernani Santos, Presidente da As sembléia, nos termos do § 1Q do Art. 42 da Constituição Es tadual, promulgo a seguinte Lei:
+Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia^sancionou, e eu, Silvernani Santos, Presidente da As sembléia, nos termos do § 1Q do Art. 42 da Constituição Es tadual, promulgo a seguinte Lei:
 
 Art. 1Q - Fica assegurado aos estudantes re- gurlarmente matriculados em estabelecimentos de Ensino de 1Q 2Q e 3Q graus, existentes no Estado de Rondônia, o pagamento de meia-entrada do valor efetivamente cobrado para o in gresso em casas de diversões e de espetáculos teatrais, mu sicais e circenses, em casas de exibição cinematográficas, praças esportivas e similares das áreas de esportes, cultura e lazer do Estado, na conformidade da presente Lei.
 

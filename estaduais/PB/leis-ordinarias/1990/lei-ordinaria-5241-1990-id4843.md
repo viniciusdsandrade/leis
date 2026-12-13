@@ -39,7 +39,7 @@ e) Assessori a Técnica
 
 II - Administr ativos:
 
-a) Nível de Carência: Secretari a da Procurado ria Geral de Justi- ça
+a) Nível de Carência: Secretari a da Procurado ria Geral de Justiça
 
 b) Nível de Assessoram ento: 1. Assessori a do Colégio de Procurado res
 
@@ -49,11 +49,11 @@ l'VllLlCADO N8 D. OFICIA L DE.:,TA DATA Em.~/! O/ / 19\_.f? GillNET :'.' lV•[ 
 
 il GOVERNO 00 EOTAOO OA PARAISA -2-
 
-2. Assessoria do Conselho Supe- rior 3. Assessoria dos Procuradores de Justiça
+2. Assessoria do Conselho Superior 3. Assessoria dos Procuradores de Justiça
 
 c) Nível de atuação Instrumental:
 
-1. Secretaria Administrativa 1.1. Coordenadoria de Recursos Humanos 1.1.1. Chefia de Divisão de Controle de Pessoal 1.1.2. Divisão de Pagamento de Pessoal 1. 2 • Coordenadoria de Material e Pa- trimônio 1. 3 • Coordenadoria de Serviços Gerais 1.3.1. Divisão de Transportes e Veículos 1.3.2. Divisão de Vigilância e Serviços 1. 4 . Coordenadoria de Comunicação e Informação 1. 5. Coordenadoria de Arquivo e Micro- filmagem 2. Secretaria de Finanças 2 .1. Coordenadoria de Execução Orça- mentária 2.2. Tesouraria 3. Secretaria de Planejamento 3 .1. Coordenadoria de Organização e Métodos 3.2. Coordenadoria de Informática 3.3. Coordenadoria de Controle Orça- mentário 4. Secretaria de Apoio Funcional 4 .1. Coordenadoria de Controle de Pro- cessos e Pareceres 4.2. Coordenadoria de Biblioteca 5. Secretaria da Corregedoria Geral 5 .1. Coordenadoria de Controle Disci- plinar 5.2. Coordenadoria de Expedição e Co- municação.
+1. Secretaria Administrativa 1.1. Coordenadoria de Recursos Humanos 1.1.1. Chefia de Divisão de Controle de Pessoal 1.1.2. Divisão de Pagamento de Pessoal 1. 2 • Coordenadoria de Material e Patrimônio 1. 3 • Coordenadoria de Serviços Gerais 1.3.1. Divisão de Transportes e Veículos 1.3.2. Divisão de Vigilância e Serviços 1. 4 . Coordenadoria de Comunicação e Informação 1. 5. Coordenadoria de Arquivo e Microfilmagem 2. Secretaria de Finanças 2 .1. Coordenadoria de Execução Orçamentária 2.2. Tesouraria 3. Secretaria de Planejamento 3 .1. Coordenadoria de Organização e Métodos 3.2. Coordenadoria de Informática 3.3. Coordenadoria de Controle Orçamentário 4. Secretaria de Apoio Funcional 4 .1. Coordenadoria de Controle de Processos e Pareceres 4.2. Coordenadoria de Biblioteca 5. Secretaria da Corregedoria Geral 5 .1. Coordenadoria de Controle Disciplinar 5.2. Coordenadoria de Expedição e Comunicação.
 
 ti OOVERNO 00 ESTACO OA PARAIBA -J-
 
@@ -61,7 +61,7 @@ ti OOVERNO 00 ESTACO OA PARAIBA -J-
 
 **Art. 40** - Esta Lei entra em vigor a partir de lo de ianeiro de 1990.
 
-Art. SQ - Revogam-se as disposições em con- trário.
+Art. SQ - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 24 de janeiro de 1990: 1020 da Proclamação da Repúhlica.
 

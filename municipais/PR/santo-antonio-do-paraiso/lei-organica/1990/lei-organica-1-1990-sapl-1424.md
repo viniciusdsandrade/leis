@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santoantoniodoparaiso.pr.leg.br/norma/1424"
 fonte_texto: "https://sapl.santoantoniodoparaiso.pr.leg.br/media/sapl/public/normajuridica/1990/1424/lei_organica.pdf"
 sha256_fonte: "1fcbf7dbe9ed4eea777c9dc53de03134ebd47a92b80460bc7b789f9c1e76511b"
-sha256_texto: "c91f5fd09363b4098fe5785f28980fac60f364b9b7e80b13972b9fad9e8813db"
+sha256_texto: "bb5605d4954b60a2b20c846649ae98d5749603bc101b85c48bbf2f1e1e78735a"
 baixado_em: "2026-10-15"
 ---
 
@@ -102,7 +102,7 @@ XXVIII – dispor sobre os serviços funerários e de cemitérios;
 
 XXIX – regulamentar, licenciar, permitir, autorizar e fiscalizar a afixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de policia municipal;
 
-XXX – prestar assistência nas emergências médico-hospitalares de pronto- socorro, por seus próprios serviços ou mediante convenio com instituição especializada;
+XXX – prestar assistência nas emergências médico-hospitalares de pronto-socorro, por seus próprios serviços ou mediante convenio com instituição especializada;
 
 XXXI – organizar e manter os serviços de fiscalização necessários ao exercício do seu poder se policia administrativa;
 
@@ -340,7 +340,7 @@ livro de presença até o inicio da Ordem do Dia, participar dos trabalhos do Pl
 
 **§ 2º** - Na ausência dos membros da Mesa o Vereador mais idoso assumirá a Presidência.
 
-**§ 3º** - Qualquer componente da Mesa poderá ser destituído quando faltoso, omisso ou ineficiente no desempenho de suas atribuições regimentais, elegendo- se outro Vereador para a complementação do mandato.
+**§ 3º** - Qualquer componente da Mesa poderá ser destituído quando faltoso, omisso ou ineficiente no desempenho de suas atribuições regimentais, elegendo-se outro Vereador para a complementação do mandato.
 
 **Art. 21** – A Câmara terá comissões permanentes e especiais.
 
@@ -934,7 +934,7 @@ Parágrafo Único – O Prefeito será julgado, pela prática de, crime de respo
 
 **Art. 70** – São infrações político-administrativas do Prefeito as previstas em lei federal.
 
-Parágrafo Único – O Prefeito será julgado, pela prática de infrações político- administrativas, perante a Câmara.
+Parágrafo Único – O Prefeito será julgado, pela prática de infrações político-administrativas, perante a Câmara.
 
 **Art. 71** – Será declarado vago, pela Câmara Municipal, o cargo de prefeito quando:
 
@@ -1414,7 +1414,7 @@ III – o orçamento da seguridade social, abrangendo todas as entidades e órg�
 
 **Art. 126** – A Câmara não enviando, no prazo consignado na lei complementar federal, o projeto da lei orçamentária á sanção, será promulgada como lei, pelo Prefeito, o projeto originário do Executivo.
 
-**Art. 127** – Rejeitado pela Câmara o projeto de lei orçamentária anual, prevalecerá, para o ano seguinte, o orçamento do exercício em curso, aplicando- se-lhe a atualização dos valores.
+**Art. 127** – Rejeitado pela Câmara o projeto de lei orçamentária anual, prevalecerá, para o ano seguinte, o orçamento do exercício em curso, aplicando-se-lhe a atualização dos valores.
 
 **Art. 128** – Aplicam-se ao projeto de lei orçamentária, no que não contrariar o disposto nesta Seção, as regras do processo legislativo.
 
@@ -1472,7 +1472,7 @@ Parágrafo Único – A concessão de qualquer vantagem ou aumento de remuneraç
 
 **Art. 137** – O trabalho é obrigação social, garantindo a todos o direito do emprego e á justa remuneração, que proporcione existência digna na família e na sociedade.
 
-**Art. 138** – O Município considerará o capital não apenas como instrumento produtor de lucro, mas também como meio de expansão econômica e de bem- estar coletivo.
+**Art. 138** – O Município considerará o capital não apenas como instrumento produtor de lucro, mas também como meio de expansão econômica e de bem-estar coletivo.
 
 **Art. 139** – O Município assistirá os trabalhadores rurais e suas organizações legais, procurando proporcionar-lhes, entre outros benefícios, meios de produção e de trabalho, crédito fácil e preço justo, saúde e bem-estar social.
 

@@ -55,7 +55,7 @@ I - coordenar o Programa de Ajuste Fiscal do Estado;
 
 II - elaborar e publicar os relatórios da Gestão Fiscal;
 
-III - manter atualizado o Sistema de Coleta de Dados Contáveis dos Entes da Fede-ração - SISTN e os sistemas de transparência fiscal;
+III - manter atualizado o Sistema de Coleta de Dados Contáveis dos Entes da Federação - SISTN e os sistemas de transparência fiscal;
 
 IV - propor normas e instruções técnicas referentes à gestão contábil, bem como relativas à operacionalização do sistema contábil;
 

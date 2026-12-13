@@ -75,7 +75,7 @@ j) 1 (um) representante de Patrimônio (Colegiado de Patrimônio material e imat
 
 ....................................................................................................................................................” (NR)
 
-**Art. 2°** Onde se lê: “Secretaria de Estado dos Esportes, da Cultura e do Lazer - Secel”, leia- se: “Secretaria de Estado da Juventude, Cultura, Esporte e Lazer - Sejucel”, em todos os decretos e leis correlatas.
+**Art. 2°** Onde se lê: “Secretaria de Estado dos Esportes, da Cultura e do Lazer - Secel”, leia-se: “Secretaria de Estado da Juventude, Cultura, Esporte e Lazer - Sejucel”, em todos os decretos e leis correlatas.
 
 **Art. 3°** Ficam revogadas do art. 18 da Lei n° 2.746, de 18 de maio de 2012:
 

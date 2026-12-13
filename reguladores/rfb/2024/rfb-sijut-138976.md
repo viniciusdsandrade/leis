@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138976
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138976/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138976"
-sha256_texto: "f7ca7b78172b5341cc03aed4c280cd69fe2532b018d4bc38751833d5ef71a4b3"
+sha256_texto: "9e988adecea8f7cde1d4d17383609ed7f85b7e41615cdbce1c16a924cfba7c46"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 179, de 24 de junho de 2024
@@ -50,7 +50,7 @@ FUNDAMENTOS
 
 **Art. 8º** A base de cálculo do imposto devido no ano-calendário será a diferença entre as somas:
 
-I - de todos os rendimentos percebidos durante o ano-calendário, exceto os isentos, os não- tributáveis, os tributáveis exclusivamente na fonte e os sujeitos à tributação definitiva;
+I - de todos os rendimentos percebidos durante o ano-calendário, exceto os isentos, os não-tributáveis, os tributáveis exclusivamente na fonte e os sujeitos à tributação definitiva;
 
 II - das deduções relativas: (...)
 

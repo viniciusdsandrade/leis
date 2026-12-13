@@ -17,21 +17,21 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 306 , de 14 de setembro de 1930
 
-Modifica denominaç ão do Grupo Ocupa- cional Técnico de Nível Superior da SUDEMA, e dá outras providên cias.
+Modifica denominaç ão do Grupo Ocupacional Técnico de Nível Superior da SUDEMA, e dá outras providên cias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - O Grupo Ocupacio nal Técnico de Nivel Supe- rior, código TNS-400, integrant es do Quadro de Pessoal da Superinte n- dência de Administ ração do Meio Ambiente - SUDEMA, passa a denomina r- se Atividade s Técnicas de Nível Superior, designado pelo código ATNS- 1800.
+**Art. 10** - O Grupo Ocupacio nal Técnico de Nivel Superior, código TNS-400, integrant es do Quadro de Pessoal da Superinte n- dência de Administ ração do Meio Ambiente - SUDEMA, passa a denomina r- se Atividade s Técnicas de Nível Superior, designado pelo código ATNS- 1800.
 
 **Parágrafo único** - As categoria s funciona is e valor do respectiv o nível inicial de vencimen to do Grupo Ocupacio nal de que trata o "caput" deste artigo, são os constante s do Anexo Onico a esta lei.
 
-**Art. 20** - Aos ocupantes do cargo de Técnico de Plane- jamento Agrícola , do Quadro de Pessoal da Comissão Estadual de Plane- jamento Agrícola - CEPA, portadore s de diploma de curso superior de graduação , fica atribuído o piso salarial de que trata o artigo ante- rior.
+**Art. 20** - Aos ocupantes do cargo de Técnico de Planejamento Agrícola , do Quadro de Pessoal da Comissão Estadual de Planejamento Agrícola - CEPA, portadore s de diploma de curso superior de graduação , fica atribuído o piso salarial de que trata o artigo anterior.
 
 /nvs
 
 Art. 3Q - Esta lei entra em vigor na data de sua publicaç ão, retroagin do seus efeitos ao dia lQ de agosto de 1990.
 
-**Art. 40** - Revogam- se as disposiç ões em centrá- rio.
+**Art. 40** - Revogam-se as disposiç ões em centrá- rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de setembro de 1990; 102Q da Proclama ção da Repúblic a.
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153721
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153721/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153721"
-sha256_texto: "b750c286477a8d4490b69e263527431e03bda4790abd392f693593fbbd704a31"
+sha256_texto: "f16223ee29f59c5d7abc2eccb8d1f341f1069071b8238f426a57011a932c036d"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -111,7 +111,7 @@ NCM/SH e está acondicionado de maneira a ser vendido diretamente aos consumidor
 
 13. Quanto à exigência de que os artigos sejam apresentados em conjunto para a satisfação de uma necessidade específica ou para o exercício de uma atividade determinada, a consulente alegou, em suma, que tais artigos ajudam no processo de aprendizagem e serão manuseados com frequência durante o aprendizado, de “forma conjunta ou individual”, sendo necessários para acompanhamento, compreensão e rendimento satisfatório dos alunos e servindo para a realização de experimentos e análises que serão realizadas durante os cursos voltados ao estudo do equilíbrio dos corpos, ao estudo de associação de molas e Lei de Hooke, o estudo de movimentos e suas causas, identificação de centro de gravidade, entre outros.
 
-14. Assim sendo, observa-se que, conquanto os artigos em questão sejam apresentados em conjunto na maleta de transporte, eles não serão utilizados ao mesmo tempo no exercício de uma atividade determinada, pois a aprendizagem, por si só, é um conceito amplo e pode-se afirmar que tudo que é utilizado durante o curso nas atividades práticas e teóricas destina- se à aprendizagem do aluno. No caso em exame, é certo que cada atividade específica desenvolvida no curso não exigirá, necessariamente, a utilização de todos os artigos que compõem o conjunto acondicionado na maleta.
+14. Assim sendo, observa-se que, conquanto os artigos em questão sejam apresentados em conjunto na maleta de transporte, eles não serão utilizados ao mesmo tempo no exercício de uma atividade determinada, pois a aprendizagem, por si só, é um conceito amplo e pode-se afirmar que tudo que é utilizado durante o curso nas atividades práticas e teóricas destina-se à aprendizagem do aluno. No caso em exame, é certo que cada atividade específica desenvolvida no curso não exigirá, necessariamente, a utilização de todos os artigos que compõem o conjunto acondicionado na maleta.
 
 15. Ora, para a incidência das regras de classificação relativas a sortidos acondicionados para venda a retalho, todos os artigos que compõem o conjunto devem estar de tal forma relacionados que seja necessária a utilização de todos para a consecução de um específico propósito ou de uma determinada atividade e a aprendizagem é um conceito e não uma atividade.
 

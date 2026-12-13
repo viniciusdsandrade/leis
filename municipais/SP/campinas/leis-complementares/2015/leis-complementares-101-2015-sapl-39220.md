@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/39220"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39220/39220_texto_integral.pdf"
 sha256_fonte: "63d770ddb41c5d3f686d12e9f352bcf1882cd7cf70d150a4118c2fdf31c24e56"
-sha256_texto: "c3fe101e3f3505063c22ab25fdd9cf07c063559a1ee6cde0ef9f52814787f1d8"
+sha256_texto: "b59f00af7702158a94406f7de069814cc5ef5e7f79c18cc9559f49581d00cec5"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,7 +39,7 @@ a) natureza social de seus objetivos relativos à respectiva área de atuação;
 
 b) finalidade não lucrativa, com a obrigatoriedade de investimento de seus excedentes financeiros no desenvolvimento das próprias atividades;
 
-c) previsão expressa de ter a entidade, como órgãos de deliberação superior e de direção, um Conselho de Administração e uma Diretoria, defi nidos nos termos do Estatuto, assegurado àquele composição e atribuições normativas e de controle básicos previstos nesta Lei Complementar;
+c) previsão expressa de ter a entidade, como órgãos de deliberação superior e de direção, um Conselho de Administração e uma Diretoria, definidos nos termos do Estatuto, assegurado àquele composição e atribuições normativas e de controle básicos previstos nesta Lei Complementar;
 
 d) previsão de participação no órgão colegiado de deliberação superior de representantes do Poder Público e de membros da comunidade, com capacidade profissional e idoneidade moral;
 
@@ -109,7 +109,7 @@ X - fiscalizar o cumprimento das diretrizes e metas definidas e aprovar os demon
 
 ##### Seção III Do Contrato de Gestão
 
-**Art. 5º** - Para os efeitos desta Lei Complementar, entende-se por Contrato de Gestão o instrumento firmado entre o Poder Público e a entidade qualifi cada como Organização Social, com vistas à formação de parceria para fomento e execução de atividades relativas às áreas relacionadas no art. 1º desta Lei Complementar.
+**Art. 5º** - Para os efeitos desta Lei Complementar, entende-se por Contrato de Gestão o instrumento firmado entre o Poder Público e a entidade qualificada como Organização Social, com vistas à formação de parceria para fomento e execução de atividades relativas às áreas relacionadas no art. 1º desta Lei Complementar.
 
 **§ 1º** - É dispensável a licitação para a celebração dos contratos de que trata o caput deste artigo, nos termos do inciso XXIV do art. 24 da Lei Federal nº 8.666, de 21 de junho de 1993, com a redação dada pela Lei Federal nº 9.648, de 27 de maio de 1998.
 

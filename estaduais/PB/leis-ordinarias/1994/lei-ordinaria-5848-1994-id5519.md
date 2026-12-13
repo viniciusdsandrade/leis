@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - As remuneraç ões dos cargos a que se ref~ re a Lei no 5.750, de 11 de julho de 1993, ficam reajustad as em 41,18% (quarenta e um vírgula dezoito por cento) sobre os valores resultante s da aplicação da Lei nQ 5.822, de 22 de novembro de 1993.
 
-**Parágrafo único** - Para os cargos de Símbolo SE-2 e dirigente s máximos da categoria A, em autarquia s, órgãos de regi- me especial e fundações , o índice a que se refere o "caput" será de 70% (setenta por cento).
+**Parágrafo único** - Para os cargos de Símbolo SE-2 e dirigente s máximos da categoria A, em autarquia s, órgãos de regime especial e fundações , o índice a que se refere o "caput" será de 70% (setenta por cento).
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos a 10 de novembro de 1993.
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de janeiro de 1994; 1060 da Proclamaç ão da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de janeiro de 1994; 1060 da Proclamaç ão da República.
 
 f2.:.e-- c!cERO DE GOVERNADOR EM
 

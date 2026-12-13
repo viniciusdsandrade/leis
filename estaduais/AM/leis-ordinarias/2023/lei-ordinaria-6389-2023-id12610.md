@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI Nº 6.389, DE 23 DE AGOSTO DE 2023.
 
-ASSEGURA aos profissionais da saúde, do sistema público e privado de saúde do Amazonas, o direito à meia- entrada na aquisição de ingressos para eventos artísticos, culturais, cinematográficos e desportivos realizados no Amazonas.
+ASSEGURA aos profissionais da saúde, do sistema público e privado de saúde do Amazonas, o direito à meia-entrada na aquisição de ingressos para eventos artísticos, culturais, cinematográficos e desportivos realizados no Amazonas.
 
 O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma da alínea e, I, do artigo 17, da Resolução Legislativa nº 469, de 19 de março de 2010, Regimento Interno, faz saber a todos que a presente virem que promulga a seguinte
 

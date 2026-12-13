@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 83 , de 28 de
 
-LEI N.° 4.478 junho Dá denominação a trecho de Estrada de Rodagem, e dá ou- tras providências.
+LEI N.° 4.478 junho Dá denominação a trecho de Estrada de Rodagem, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

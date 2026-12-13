@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57211"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57211/lei_complementar_no_539_-_2025.pdf"
 sha256_fonte: "5eb26564aa368db150a38b69f825d0994f045610464cfa835df6dee7902fb3d1"
-sha256_texto: "3eee118f8b0060c10c919f93b2faa07eb8f7d1a304d1b41cdb64f2fae3308f7f"
+sha256_texto: "8fd0305e35bb66622e11d8cdca548380571d97253f8184a4997002fab3471a2d"
 baixado_em: "2026-10-21"
 ---
 
@@ -97,7 +97,7 @@ V - de 61 (sessenta e uma) a 96 (noventa e seis) parcelas: 8% (oito por cento) d
 
 **§ 2º** Tratando-se de agendamento de atendimento presencial dentro dos prazos previstos no art. 23 desta Lei Complementar, a protocolização dos requerimentos de que trata este artigo poderá ser realizada na data agendada.
 
-**§ 3º** Os requerimentos de que trata este artigo serão direcionados ao procurador- geral do Município.
+**§ 3º** Os requerimentos de que trata este artigo serão direcionados ao procurador-geral do Município.
 
 **§ 4º** Deferido o benefício de que trata o caput deste artigo, sua aplicação se dará quando da conclusão do pedido de transação, independentemente da data em que esta ocorra.
 

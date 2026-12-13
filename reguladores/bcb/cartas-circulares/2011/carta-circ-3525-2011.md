@@ -20,7 +20,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003525
 
-Esclarece sobre procedimentos para execução da rotina de otimização de liquidação no Sistema de Trans- ferência de Reservas (STR).
+Esclarece sobre procedimentos para execução da rotina de otimização de liquidação no Sistema de Transferência de Reservas (STR).
 
 Com base no art. 4º da Circular nº 3.100, de 28 de março de 2002, esclarecemos os procedimentos da rotina de otimização de liquidação de que trata o art. 37 do Regulamento do STR.
 

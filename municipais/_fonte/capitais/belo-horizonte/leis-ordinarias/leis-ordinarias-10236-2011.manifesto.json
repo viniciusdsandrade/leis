@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10236",
+  "data": "2011-08-01",
+  "data_publicacao": "2011-08-02",
+  "titulo": "Lei nº 10.236, de 1 de agosto de 2011",
+  "slug": "leis-ordinarias-10236-2011",
+  "arquivo_sil": "lei10236.doc",
+  "ementa_sil": "Dispõe sobre as diretrizes para a elaboração da Lei do Orçamento Anual de 2012 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10236/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763161c13801318f7025e40083",
+  "sil_id_doc_da_norma": "2c907f763161c13801318f7025e40083",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2011/leis-ordinarias-10236-2011.md",
+  "sha256": "d81c7f5d744fb9cb9523460917c663f06b426336b173cc9c2c788454b193bd83",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10236-2011.doc",
+  "sha256_fonte": "8198f4ff9d82cb57fc5b68f975c324ed16a2701095bc22735469cbba88c7e9dd",
+  "sha256_corpo": "e60b2334a09ca989b0147ac06105820fa5e7a5d915947c9e0ce9ea30cb2f9a39",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T07:53:47.236865",
+  "anexos": [
+    {
+      "nome": "lei10236_anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f763161c13801318f7063940085",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763161c13801318f7063940085",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10236-anexo.pdf",
+      "sha256_fonte": "5cf74c7d01aaebe3c5096ac54872adbc4641ea2acd72f3d151e648dd1f472bf1",
+      "bytes": 2823183
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

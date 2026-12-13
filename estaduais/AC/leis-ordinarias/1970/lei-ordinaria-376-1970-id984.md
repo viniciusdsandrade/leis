@@ -39,13 +39,13 @@ baixado_em: 2026-10-13
 
 **1.2 - AUDITORIA GERAL DE CONTAS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão ................ 3.146,00
 
@@ -59,13 +59,13 @@ TOTAL...........................................................................
 
 **1 – SECRETÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 14 - Gratificação pela Representação de Gabinete ......... 3.000,00
 
@@ -75,13 +75,13 @@ TOTAL....................................................................... 8.0
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 13 - Gratificação pela prestação de serviços extraordinários..... 1.000,00
 
@@ -89,7 +89,7 @@ TOTAL...........................................................................
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Divulgação e publicidade de atos e atividades governamentais...... 1.000,00
+3.1.3.5 - Divulgação e publicidade de atos e atividades governamentais...... 1.000,00
 
 TOTAL .................................................................................... 1.000,00
 
@@ -99,19 +99,19 @@ TOTAL ..........................................................................
 
 3.1.2.0 - MATERIAL DE CONSUMO
 
-Material escolar didático.................... 2.700,00
+3.1.2.15- Material escolar didático.................... 2.700,00
 
 TOTAL............................................. 2.700,00
 
 **4.3 - DIVISÃO DO ENSINO MÉDIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de Legislação Trabalhista...... 9.900,00
 
@@ -121,7 +121,7 @@ TOTAL...........................................................................
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-Máquina cinematográfica e de projeção..................... 18.000,00
+4.1.4.10- Máquina cinematográfica e de projeção..................... 18.000,00
 
 TOTAL................................................................... 18.000,00
 
@@ -143,13 +143,13 @@ TOTAL...........................................................................
 
 **1.2 - AUDITORIA GERAL DE CONTAS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 01 - Vencimentos dos cargos de provimento efetivo................. 5.000,00
 
@@ -171,7 +171,7 @@ TOTAL...........................................................................
 
 4.1.4.9 - Máquinas p/ escritório.............................. 3.000,00
 
-Mobiliário p/ escritório, iblioteca e museu...2.500,00
+4.1.4.14- Mobiliário p/ escritório, iblioteca e museu...2.500,00
 
 TOTAL................................................... 5.500,00
 
@@ -181,13 +181,13 @@ TOTAL PARCIAL....................................18.500,00
 
 **3 - DEPARTAMENTO DE PLANEJAMENTO E CONTROLE**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão.......... 3.800,00
 
@@ -195,13 +195,13 @@ TOTAL...........................................................................
 
 **4 - DEPARTAMENTO DE GEOGRAFIA E ESTATÍSTICA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão.................. 3.200,00
 
@@ -215,13 +215,13 @@ TOTAL PARCIAL...................................................................
 
 **6 - DEPARTAMENTO DE INDÚSTRIA E COMÉRCIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 16 - Gratificação pela participação em órgão de deliberação coletiva ....... 1.873,32
 
@@ -233,7 +233,7 @@ TOTAL PARCIAL...................................................................
 
 **3 - DIVISÃO DO ENSINO PRIMÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
@@ -248,5 +248,3 @@ TOTAL ............................................ 30.600,00
 TOTAL PARCIAL............................... 30.600,00
 
 TOTAL GERAL.................................. 60.973,32
-
-SEITE \\\*Arabisch 5

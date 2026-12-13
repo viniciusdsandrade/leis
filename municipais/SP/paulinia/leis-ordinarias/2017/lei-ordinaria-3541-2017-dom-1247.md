@@ -14,7 +14,7 @@ data_publicacao: "2017-05-11"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/338"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/9716b37cac91090acd315335041041222017.pdf"
 sha256_fonte: "003dddaa0eb0cf0c4c11de032c6151ac1ac031fae3f4495d3e95f63883d6cf77"
-sha256_texto: "b4f10e4af8c823a109c8b333c1140c18b45bce2b07323825d3db0efa7fd53674"
+sha256_texto: "53c7ec7ef3959be776b67aa71a6c460aa8a6fef28cb017b172885209334ce863"
 baixado_em: "2026-11-15"
 ---
 
@@ -74,4 +74,4 @@ Secretário Municipal da Secretaria dos Negócios Jurídicos
 
 REGINALDO ANTONIO VIEIRA
 
-Secretário Municipal da Cheﬁa do Gabinete
+Secretário Municipal da Chefia do Gabinete

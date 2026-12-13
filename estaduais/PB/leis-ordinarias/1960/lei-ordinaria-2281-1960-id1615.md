@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.281 de 2 de Dezembro de 1960 Abre pela Secretaria de Educa- ção e Cultura, o crédito suplementar de a$ 305.000,00.
+LEI N. 2.281 de 2 de Dezembro de 1960 Abre pela Secretaria de Educação e Cultura, o crédito suplementar de a$ 305.000,00.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 

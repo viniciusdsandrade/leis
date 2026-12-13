@@ -21,7 +21,7 @@ LEI N.° 4.635 de 19 84 , de 23 de outubro RECONHECE DE UTILIDADE PO BLICA A ASS
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a As- sociação dos Moradores da Comunidade Cristo Redentor, com séde provisó- ria a Rua Maria José Rique n° 245, João Pessoa, deste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Moradores da Comunidade Cristo Redentor, com séde provisória a Rua Maria José Rique n° 245, João Pessoa, deste Estado.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação.
 

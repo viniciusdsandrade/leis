@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141811
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141811/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141811"
-sha256_texto: "d2206285a6b98516c4d98b51d3c18388d799472fc5726a2b5c6bf85d66a095e4"
+sha256_texto: "0aa998f409caceff747e271d7041b938abf872760682f45bc1e6697e3ca42b81"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98391, de 31 de outubro de 2024
@@ -76,7 +76,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 8517.6 - Outros aparelhos para a transmissão ou recepção de voz, imagens ou outros dados, incluindo os aparelhos para comunicação em redes por fio ou redes sem fio (tal como uma rede local (LAN) ou uma rede de área estendida (alargada\*) (WAN)): 8517.61 -- Estações-base 8517.62 -- Aparelhos para recepção, conversão, transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento 8517.69.00 -- Outros
 
-13. Em razão da sua função essencial de comunicação de dados, o dispositivo enquadra- se expressamente na subposição de segundo nível 8517.62 (“Aparelhos para recepção, conversão, transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento”), que inclui os itens abaixo:
+13. Em razão da sua função essencial de comunicação de dados, o dispositivo enquadra-se expressamente na subposição de segundo nível 8517.62 (“Aparelhos para recepção, conversão, transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento”), que inclui os itens abaixo:
 
 8517.62 -- Aparelhos para recepção, conversão, emissão e transmissão ou regeneração de voz, imagens ou outros dados, incluindo os aparelhos de comutação e roteamento (encaminhamento\*) 8517.62.1 Concentradores de linhas de assinantes (terminais de central ou terminal remoto) e multiplexadores 8517.62.2 Aparelhos para comutação de linhas telefônicas 8517.62.3 Outros aparelhos para comutação 8517.62.4 Roteadores digitais, em redes mesmo com fio 8517.62.5 Outros aparelhos para recepção, transmissão ou regeneração de voz, imagens ou outros dados em rede com fio 8517.62.6 Aparelhos emissores com receptor incorporado de tecnologia celular ou por satélite 8517.62.7 Outros aparelhos emissores com receptor incorporado, digitais 8517.62.9 Outros
 

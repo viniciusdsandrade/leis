@@ -19,10 +19,10 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PEBSOA P. B.
 
 LEI N° 234, DE 1 DE DEZEMBRO DE 1948 Autoriza a abertura do crédito especial de @ 280.000,00 ( Duzentos e oitenta mil cru - zelros / para o fim que especi fica.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Govêrno do Estado autoriza de a abrir o crédito especial de @ 280.000,00 ( Duzentos e 01 - tenta mil cruzeiros ) para a construção de um Grupo Escolar na vila de Curimataú e outro na vila de Serra da Raiz, ambas do município de Caiçára.
 
-**Art. 28** - Revogam-se as disposições em contrá- rio. Paço da Assembléia Legislativa do Estado da PA raíba, en 1 de Dezembro de 1948. Haria Siling Jenk Frate
+**Art. 28** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da PA raíba, en 1 de Dezembro de 1948. Haria Siling Jenk Frate
 
 PUBLICADA NO DIÁRIO OFICIAL DESTA DATA. SECRETARIA DA ASSEMBIEIAȚLOISLATIVA, 2 de dezembro de 1948. -Ir secretário

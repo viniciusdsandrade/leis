@@ -863,7 +863,7 @@ baixado_em: 2026-10-13
 
 **dos Estagiários**
 
-**Art. 99.** O Procurador-Geral poderá designar, para servirem como estagiários, junto aos Agentes do Ministério Público, bacharéis recém- formados, desde que haja conveniência ao estágio e ao ensino.
+**Art. 99.** O Procurador-Geral poderá designar, para servirem como estagiários, junto aos Agentes do Ministério Público, bacharéis recém-formados, desde que haja conveniência ao estágio e ao ensino.
 
 **Art. 100.** A designação dos estagiários far-se-á por proposta dos Procuradores de Justiça, ou Promotores perante os quais devem servir e vigorar pelo prazo de um ano, podendo ser reconduzidos até duas vezes, sempre sem ônus para os cofres públicos.
 

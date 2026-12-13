@@ -641,7 +641,7 @@ extensão p/ drenagem externa mark med
 
 Medical Log Comercio de Produtos Medicos Ltda - EPP / 20.541.898/0001-12
 
-SONDA PARA ALIMENTAÇÃO ENTERAL DE BAIXO PERFIL COM BALÃO - AQUARIUS
+SONDA PARA ALIMENTAÇÃO ENTERAL DE BAIXO PERFIL COM BALÃO - AQUARIUS™
 
 25351.038722/2020-30 / 81325540001
 
@@ -827,7 +827,7 @@ beauticem veneer
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Amplatzer Piccolo Occluder
+Amplatzer Piccolo™ Occluder
 
 25351.731762/2019-11 / 10332340458
 

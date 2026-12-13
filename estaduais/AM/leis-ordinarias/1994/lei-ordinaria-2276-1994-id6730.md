@@ -25,9 +25,9 @@ DISPÕE sobre o Quadro de Pessoal da Secretaria de Estado para Assuntos Especiai
 
 **Art. 2º** - A Tabela de vencimento, níveis e referência obedecerá à Tabela Geral de Salários do Poder Executivo.
 
-**Art. 3º** - Os servidores estaduais de outros órgãos que se encontram prestando serviços na Secretaria de Estado Para Assuntos Especiais da Ação So-cial - SEAS, mediante opção do próprio servidor, serão enquadrados nos cargos que trata o artigo 1º desta Lei.
+**Art. 3º** - Os servidores estaduais de outros órgãos que se encontram prestando serviços na Secretaria de Estado Para Assuntos Especiais da Ação Social - SEAS, mediante opção do próprio servidor, serão enquadrados nos cargos que trata o artigo 1º desta Lei.
 
-**§ 1º** - O enquadramento obedecerá à escolaridade exigida para o de-sempenho das funções inerentes a cada cargo, às atividades desempenhadas pelo servidor no órgão e aos seguintes critérios:
+**§ 1º** - O enquadramento obedecerá à escolaridade exigida para o desempenho das funções inerentes a cada cargo, às atividades desempenhadas pelo servidor no órgão e aos seguintes critérios:
 
 I - na classe inicial o servidor com até 10 anos de serviços prestados ao Estado do Amazonas;
 
@@ -37,9 +37,9 @@ III - na classe final os servidores com mais de 20 anos de serviço público no 
 
 **§ 2º** - Os cargos de Assistência Direta - AD e as Funções de Confiança - GF são os estabelecidos no Decreto de estrutura da Secretaria de Estado Para Assuntos Especiais da Ação Social - SEAS.
 
-Parágrafo Único - Após o enquadramento de que trata este artigo, os cargos vagos serão preenchidos na forma do disposto na Lei nº 1.762 de 14 de no-vembro de 1986.
+Parágrafo Único - Após o enquadramento de que trata este artigo, os cargos vagos serão preenchidos na forma do disposto na Lei nº 1.762 de 14 de novembro de 1986.
 
-**Art. 4º** - As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias da Secretaria de Estado Para Assuntos Especiais da Ação So-cial - SEAS.
+**Art. 4º** - As despesas decorrentes desta Lei correrão à conta das dotações orçamentárias da Secretaria de Estado Para Assuntos Especiais da Ação Social - SEAS.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação.
 

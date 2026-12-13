@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DR. S
 fonte: "https://sapl.campinas.sp.leg.br/norma/36574"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36574/36574_texto_integral.pdf"
 sha256_fonte: "6694d2820da184bee0a239da3738107aa73f02dadcf4efe8d2ac1f173c90669a"
-sha256_texto: "80c71f92a440eda1c8ffd4ed652d54751a9e1bc04960823821625b9e1adca070"
+sha256_texto: "13d3ddb0c8b3e296d8d678abf07b198f0bc13c03a44294aa243ec7a8ddc8e75f"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,19 +29,19 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** Serão divulgadas, no espaço destinado à publicação de cada mapa, as seguintes informações complementares:
 
-a) número de identiﬁcação da linha;
+a) número de identificação da linha;
 
 b) número de veículos que atendem a linha;
 
-c) ponto inicial e ponto ﬁnal de cada linha;
+c) ponto inicial e ponto final de cada linha;
 
 d) número de pontos de embarque e desembarque de cada linha;
 
-e) horário de saída do ponto inicial e horário de chegada no ponto ﬁnal;
+e) horário de saída do ponto inicial e horário de chegada no ponto final;
 
 f) tempo de duração do itinerário.
 
-**Parágrafo único** Os mapas dos itinerários ﬁcarão disponíveis na internet (rede mundial de computadores) e conectados no portal oﬁ cial da Prefeitura Municipal de Campinas e serão atualizados toda vez que houver alguma mudança nos itinerários.
+**Parágrafo único** Os mapas dos itinerários ficarão disponíveis na internet (rede mundial de computadores) e conectados no portal oficial da Prefeitura Municipal de Campinas e serão atualizados toda vez que houver alguma mudança nos itinerários.
 
 **Art. 3º** O Poder Executivo regulamentará a presente lei no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 

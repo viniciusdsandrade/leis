@@ -43,7 +43,7 @@ II - área de apoio especial izado ; e 111- área adm inistrativa.
 
 § I" A área jucli ciária, de que traIa o IIl ciso I deste arti go. compreende os serviços de processamento de feitos , execução de mandados, ava li ação , análise e pe'iquisa de leg islação, doutrina e .iur'''prudê ncia, be m como elaboração de minutas dc decisões e pareceres j ur 1dicos. vi ncul ados diretam ente à pres tação jurisd ic ional.
 
-§ 2" A área de apo io especia l iz,ado , de que trata o i li !. '50 11 deste al'ligo, comp reende os serviços para a execução dos quais se e,'~ e dos titul ares o devido registro nl) órgão liscalizador do exercício da pn diss ão ou o domínio de hab ili dades específi cas.
+§ 2" A área de apo io especia l iz,ado , de que trata o i li !. '50 11 deste al'ligo, comp reende os serviços para a execução dos quais se e,'~ e dos titul ares o devido registro nl) órgão liscalizador do exercício da pn diss ão ou o domínio de hab ili dades específicas.
 
 § 3" A área ad mini strativa, de que trata o in ciso Til d (:~,l c élrtigo. comp reende os serv iços rela cionados a procedimentos adlll ini slralivos. recursos hum anos. malerial , patTi môni o, li ci tações , COII II<110s. orçamen to, finança s, contrCl le intern o, auditoria, tecno logia da ii1 fo rma ção, planejamento e outras al iv idad es co mpl ementares de apoi o ad 111 i n i slrali vo .
 
@@ -89,7 +89,7 @@ Scção I Da Progrcssiio I- IIncional
 
 ESTADO DA PARAíBA
 
-Art. 8" A progressão funcional é a mov imentação do s(T. idor de UIl1 padrão para o seguinte cio respectivo cargo, dentro de uma m e ~ ma classe, observado o interst ício de dois anos, obedecidos os critérios fi xados em resolução do Tribunal de Justiça.
+Art. 8" A progressão funcional é a mov imentação do s(T. idor de UIl1 padrão para o seguinte cio respectivo cargo, dentro de uma m e ~ ma classe, observado o interst ício de dois anos, obedecidos os critérios fixados em resolução do Tribunal de Justiça.
 
 Art. 9" Adquirida a estabilidade pelo decurso do estag io probatório, o período a ele relacionado serv irá para o cômputo da l}f(l%ressfio funciona l, dispensada nova ava li açfio.
 
@@ -133,7 +133,7 @@ ESTADO DA PARAíBA
 
 **Art. 17.** Os servidores, desde que preencham os req uisilos dispostos nos artigos das subseções segulIltes desta Lei , terão dir,~ ito as seguintes grati ficações:
 
-I - grati fi cação de produtividade; 11 - gratifi cação ele interi ori zação; 111- gratifi cação pe lo exercício em Gab inete
+I - gratificação de produtividade; 11 - gratificação ele interi ori zação; 111- gratificação pe lo exercício em Gab inete
 
 Subseçã o I Da Gratificação de Produtividade
 
@@ -151,7 +151,7 @@ A l"t. 19. A gratili cação de inter iorização será devida ao :;crvidor efet
 
 prov im ento, id entificada em resolu ção do Tribunal de .Justi ça, observado os Cl iiáios objetivos es tabe lec idos nos ir1Cisos UI a V[[ do arl. 304 da L ei Com pl ementar nO 96 , de 3 de dezembrl) de 2010 .
 
-Panígl'afo único. O va lor da gratifi cação de que trata o ,·aput deste arti go correspondení ,) dez · por cento do ven cimento do pad rão I da clas e em que estiver situado o servi dor.
+Panígl'afo único. O va lor da gratificação de que trata o ,·aput deste arti go correspondení ,) dez · por cento do ven cimento do pad rão I da clas e em que estiver situado o servi dor.
 
 SuhSCçiio 111 Da Gratifica ção de Gabinete
 
@@ -187,7 +187,7 @@ V - gr-ad uação em ní vel superi or.
 
 § I" Os cursos di scr imin ados nos in c isos I a V des te artigo, deverão ser reconhec id os pelo rVlini stério da Ed ucação.
 
-§ 2" O adic ional de qualifi cação será pago no percenlual de lrinta por cento ao tilu la r el e doutorado ; v inte e cinco por cento ao titu lar ele mes traelo ; v inle por ee nlo aos t itul ares de es peciali zação pr() llloviela pela ESf\/I A ou atra vés el e institui ção com ela co nveniada; qui qze por cenlo ao titular de curso ele preparação à ca rreira ela
+§ 2" O adic ional de qualificação será pago no percenlual de lrinta por cento ao tilu la r el e doutorado ; v inte e cinco por cento ao titu lar ele mes traelo ; v inle por ee nlo aos t itul ares de es peciali zação pr() llloviela pela ESf\/I A ou atra vés el e institui ção com ela co nveniada; qui qze por cenlo ao titular de curso ele preparação à ca rreira ela
 
 magistratura; dez por cento aos titulares de curso de especia li zação; e cii1 ( o pOI' ccnto aos gradw1dos de nível superior.
 

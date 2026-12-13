@@ -129,6 +129,6 @@ O veto ao inciso II, do art. 3° e aos seus parágrafos 2º, e 3° resulta de fi
 
 Uma vez afastadas as infrações inquinadas de inconstitucionais, logicamente, não há porque persistirem no corpo do Projeto as penalidades a elas referentes.
 
-Estas as razões que me levam a vetar os dispositivos, acima, aludidos e o faço com fundamento no art. 65, parágrafo 1º, da Constituição Estadual, por considerá- los inconstitucionais.
+Estas as razões que me levam a vetar os dispositivos, acima, aludidos e o faço com fundamento no art. 65, parágrafo 1º, da Constituição Estadual, por considerá-los inconstitucionais.
 
 /

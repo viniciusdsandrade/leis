@@ -61,4 +61,4 @@ e) Aos bolsistas que ineldiren em pena de suspen são. ren sandoladas Parágrafo
 
 art. 38 e seus parágrafos.
 
-**Art. 68** - Para faser fase és desperas decorren - tes desta La1, en 1954, fies o Poder Aracutivo autorizado a abrir o crédito especial de @$ 60.000,00 ( messenta al] cruseiros ). Pa- ra os demala anos, a partir de 1955, inelumivo, o exédito secansá rio será ineluido no Orçamento do Estado. Art. Ta ¿ ‚Revogando as disposições em contrário. Paço da Assembléla Iogielativa do Ratado de Paraí a em 13 de Abril de 1955. Remin tranque de Carra 14 PREST lebrigan Eduas Alanca Finan
+**Art. 68** - Para faser fase és desperas decorren - tes desta La1, en 1954, fies o Poder Aracutivo autorizado a abrir o crédito especial de @$ 60.000,00 ( messenta al] cruseiros ). Para os demala anos, a partir de 1955, inelumivo, o exédito secansá rio será ineluido no Orçamento do Estado. Art. Ta ¿ ‚Revogando as disposições em contrário. Paço da Assembléla Iogielativa do Ratado de Paraí a em 13 de Abril de 1955. Remin tranque de Carra 14 PREST lebrigan Eduas Alanca Finan

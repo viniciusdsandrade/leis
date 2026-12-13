@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIA ÇÃO DOS MUTUÁRIOS DE JOÃO PESSOA, com Sede na Rua das Trincheiras, nº 42, Centro, na cidade de João Pessoa, Estado da Paraíba.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua publi- cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 
 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos SECRETÁRIO DO INTERIOR E JUSTIÇA - aithan Luciaño Mariz Maia Secretario do Governo
 

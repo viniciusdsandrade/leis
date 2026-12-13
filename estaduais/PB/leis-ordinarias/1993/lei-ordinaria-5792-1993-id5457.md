@@ -17,7 +17,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 792 , de 03 de setembro de 1993
 
-Reconhece de Utilidade Pública o Cen- tro Social Canaã.
+Reconhece de Utilidade Pública o Centro Social Canaã.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -25,9 +25,9 @@ Reconhe ce de Utilidad e Pública a Associa - ção dos Morador es do Jardim Pla
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhe cida de Utilidad e Pública a Asso- ciação dos Morador es do Jardim Planalto , sociedad e civil sem fins lu- crativos , com sede e foro nesta Capital .
+Art. lO - Fica reconhe cida de Utilidad e Pública a Associação dos Morador es do Jardim Planalto , sociedad e civil sem fins lucrativos , com sede e foro nesta Capital .
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu- blicação .
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação .
 
 **Art. 30** - Ficam revogada s as disposiç ões em contrár io.
 

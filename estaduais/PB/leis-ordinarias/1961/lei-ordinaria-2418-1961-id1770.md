@@ -19,10 +19,10 @@ GOVÊRNO DA PARA BA
 
 LEI N.2.118, de 12 de Cutubro de 1961 Autoriza o Govêrno do Estado a ele var a pensao mensal de D. Vitória Castor Gouveia, viúva do ex-servidor do istodo, Joao Evangelista de Albuquerque.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. lº - Fica o Poder ixecutivo autorizado a elevar para Crl.500,00 a pensão mensal concedida a D. Vitória Castor Gou- veia, viúva do ex-servidor do Estado João avangelista de Albuquer- que Gouveie.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. lº - Fica o Poder ixecutivo autorizado a elevar para Crl.500,00 a pensão mensal concedida a D. Vitória Castor Gouveia, viúva do ex-servidor do Estado João avangelista de Albuquerque Gouveie.
 
 **Art. 22** - Para fazer face às despesas decorrentes do artico 1ª - Fica autorizado o Govêrno do Estedo a abrir o crédito especial necessário.
 
-**Art. 3º** - Es a lei entrará em vijor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do istado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 728 da Proclamação da Repúbzica. umbt
+**Art. 3º** - Es a lei entrará em vijor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do istado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 728 da Proclamação da Repúbzica. umbt
 
 PED Em15 - 601

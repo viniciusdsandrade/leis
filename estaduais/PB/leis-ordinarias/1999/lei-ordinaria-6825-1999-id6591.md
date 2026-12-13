@@ -1697,7 +1697,7 @@ Agreste Paraibano Curimataú Ocidental 72 !
 
 '
 
-72' -~8[\_\_ · ······~==-~1:l­ Borborema 48 48 192: -t-- ' Seridó Oriental Paraibano Total 120
+72' -~8[\_\_ · ······~==-~1:l- Borborema 48 48 192: -t-- ' Seridó Oriental Paraibano Total 120
 
 · · · -12or 48 120]
 
@@ -7561,7 +7561,7 @@ Produto: Beneficiar familias Unid. Medida: pessoa
 
 Curimataú Ocidental 175 175 Curimataú Oriental 900 900 Brejo Paraibano 200 200'
 
-Guarabira 400 1 4001 ,' Campina Grande 100 100 ·Itabaiana 150 1501 Borborema -- -1.7451 1.745 Seridó Oriental Paraibano 500' 500 Cariri Ocidental 460 460 Cariri Oriental 785 785, Mata Paraibana 3.5soT ]~\_\_\_\_ 3~55o Litoral Norte 100. 100 João Pessoa 3.450: 3.450; l\_~!~-~ P\_~r~i~a\_".~­ Catolé do Rocha 3.9o~[ \_\_\_\_\_ - \_\_j \_\_\_3.9\_o~I 450 450 Cajazeiras 475 475 Sousa 1 075 1.075 Patos 575 575, i Piancó 300 3001 -- ! ltaporanga 475 475 Serra do Teixeira
+Guarabira 400 1 4001 ,' Campina Grande 100 100 ·Itabaiana 150 1501 Borborema -- -1.7451 1.745 Seridó Oriental Paraibano 500' 500 Cariri Ocidental 460 460 Cariri Oriental 785 785, Mata Paraibana 3.5soT ]~\_\_\_\_ 3~55o Litoral Norte 100. 100 João Pessoa 3.450: 3.450; l\_~!~-~ P\_~r~i~a\_".~- Catolé do Rocha 3.9o~[ \_\_\_\_\_ - \_\_j \_\_\_3.9\_o~I 450 450 Cajazeiras 475 475 Sousa 1 075 1.075 Patos 575 575, i Piancó 300 3001 -- ! ltaporanga 475 475 Serra do Teixeira
 
 \_T()tal r==11.12~[\_\_--
 
@@ -8045,7 +8045,7 @@ João Pessoa 4; Total ]-- 1
 
 -1 l' -- 41 Produto: Implantar banco de dados Unid. Medida: unidade Regionalização das Metas Fisicas
 
-Mata Paraibana i 2 L- ----~--·--·-- \_2j \_ \_ \_ 21 [ \_\_\_ u2l\_ ~.i Litoral Norte 1 1 1 1' 4' Litoral Sul 1 1: 4 ----,-------- - --i\_ [\_-\_\_\_ \_\_\_ \_\_\_\_ ±L--\_\_ 2[ ----~­
+Mata Paraibana i 2 L- ----~--·--·-- \_2j \_ \_ \_ 21 [ \_\_\_ u2l\_ ~.i Litoral Norte 1 1 1 1' 4' Litoral Sul 1 1: 4 ----,-------- - --i\_ [\_-\_\_\_ \_\_\_ \_\_\_\_ ±L--\_\_ 2[ ----~-
 
 Total : - - \_\_\_\_\_2 J -~I Produto: Implantar banco de dados Unid. Medida: unidade Regionalização das Metas Fisicas
 

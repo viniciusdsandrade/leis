@@ -115,7 +115,7 @@ II - o sistema de cupons para troca por ingressos para eventos culturais e espor
 
 I - utilizar, a partir de 2017, podendo ser antecipado, de acordo com a possibilidade técnica da FEZAZ, os créditos para abater até 50% do valor do débito do Imposto sobre a Propriedade de Veículos Automotores - IPVA do exercício seguinte;
 
-II - utilizar os créditos para recarga de aparelhos de telefonia celular modalidade pré- pago, a partir de R$ 5,00 (cinco reais), a partir de 2017, podendo ser antecipado, de acordo com a possibilidade técnica da SEFAZ;
+II - utilizar os créditos para recarga de aparelhos de telefonia celular modalidade pré-pago, a partir de R$ 5,00 (cinco reais), a partir de 2017, podendo ser antecipado, de acordo com a possibilidade técnica da SEFAZ;
 
 III - solicitar depósito dos créditos em conta corrente ou poupança, mantida em instituição do Sistema Financeiro Nacional, a partir de 2017, podendo ser antecipado, de acordo com a possibilidade técnica da SEFAZ;
 
@@ -131,7 +131,7 @@ Praça do Centro Cívico s/n°- CEP: 69.301-380 - Boa Vista-RR - Brasil GOVERNO 
 
 solicitar o depósito de seus créditos para abater as dívidas causadoras da citada inadimplência, enquanto permanecer nessa situação.
 
-**§4°** Os créditos relativos às aquisições ocorridas nos meses de janeiro a junho poderão ser utilizados a partir de agosto do mesmo ano- calendário e os relativos às aquisições nos meses de julho a dezembro a partir de fevereiro do ano-calendário seguinte.
+**§4°** Os créditos relativos às aquisições ocorridas nos meses de janeiro a junho poderão ser utilizados a partir de agosto do mesmo ano-calendário e os relativos às aquisições nos meses de julho a dezembro a partir de fevereiro do ano-calendário seguinte.
 
 **§5°** A SEFAZ estabelecerá cronograma para a disponibilização, utilização, transferência ou depósito dos créditos previstos nesta Lei.
 

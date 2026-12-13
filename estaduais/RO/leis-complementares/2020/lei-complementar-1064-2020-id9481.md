@@ -361,9 +361,9 @@ TABELA DE ARRECADAÇÃO
 
 METRAGEM VALOR DA METRAGEM INICIAL FINAL ARRECADAÇÃO LOTES COM 1.001 M² ATÉ 1.500 M² 1 e 1/2 UPF/RO LOTES COM 1.501 M² ATÉ 2.000 M² 2 UPF/RO LOTES COM 2.001 M² ATÉ 2.500 M² 2 e 1/2 UPF/RO LOTES COM 2.501 M² ATÉ 3.000 M² 3 UPF/RO LOTES COM 3.001 M² ATÉ 3.500 M² 3 e 1/2 UPF/RO LOTES COM 3.501 M² ATÉ 4.000 M² 4 UPF/RO LOTES COM 4.001 M² ATÉ 4.500 M² 4 e 1/2 UPF/RO LOTES COM 4.501 M² ATÉ 5.000 M² 5 UPF/RO LOTES ACIMA DE 5.000 10 UPF/RO M²
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:45, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/08/2020, às 14:45, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013110165 e o código CRC 7CE4D331.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013110165 e o código CRC 7CE4D331.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº SEI nº 0013110165 0064.199392/2019-29
 

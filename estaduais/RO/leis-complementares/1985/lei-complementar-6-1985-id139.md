@@ -337,7 +337,7 @@ e) entregar-lhe as propostas de leis rela\_ cionadas com a Instituição para se
 
 2 - elaborar a proposta orçamentária do Minis\_ tério Público e aplicar as dotações, bem como prestar as respectivas contas do exer cício findo, ao Tribunal de Contas, até o dia 31 de março de cada ano;
 
-3 - promover, por ato próprio ou mediante so licitação do Conselho Superior, a verifi cação da incapacidade física, mental ou moral de membro do Ministério Público;
+3 - promover, por ato próprio ou mediante so licitação do Conselho Superior, a verificação da incapacidade física, mental ou moral de membro do Ministério Público;
 
 k - integrar, presidir e convocar o Colégio de Procuradores ou o seu Õrgão Especial, o Conselho Superior do Ministério Público e a Comissão de Concurso;
 
@@ -925,7 +925,7 @@ DO CONCURSO DE INGRESSO
 
 V.- .J
 
-**Art. 48** - A carreira do Ministério Público inicia- se no cargo de Promotor de Justiça Substituto de primeira entrâjn cia, provido mediante concurso público de provas e títulos, cuja realização far-se-á, a juízo do Procurador-Geral de Justiça e em época por ele determinada, de acordo com o regulamento aprovado pe\_ Io Conselho Superior.
+**Art. 48** - A carreira do Ministério Público inicia-se no cargo de Promotor de Justiça Substituto de primeira entrâjn cia, provido mediante concurso público de provas e títulos, cuja realização far-se-á, a juízo do Procurador-Geral de Justiça e em época por ele determinada, de acordo com o regulamento aprovado pe\_ Io Conselho Superior.
 
 **§ 19** - Havendo também vagas nas classes ou eji trâncias mais elevadas, os aprovados serão desde logo nomeados pa\_ ra os respectivos cargos, observada a ordem de classificação no concurso, de acordo com a hierarquia estabelecida no artigo 58.
 
@@ -1013,7 +1013,7 @@ Ar t. 55 - Nos dois primeiros anos de exercício no cargo, o membro do Ministér
 
 **§ 39** - Esgotado o prazo, com a defesa ou sem ela, e produzidas as provas deferidas, o interessado será ouvido pelo Conselho Superior, que, a seguir, decidirá pelo voto da maioria absoluta de seus membros. ^. .J
 
-§ k9 - Se a decisão for contrária ã confi rma ção, não comportará recurso, devendo o Procurador-Geral dar ciên cia imediata ao Governador do Estado, para fins de exoneração ou dem is s ão.
+§ k9 - Se a decisão for contrária ã confirma ção, não comportará recurso, devendo o Procurador-Geral dar ciên cia imediata ao Governador do Estado, para fins de exoneração ou dem is s ão.
 
 **Art. 57** - Transcorrido o biênio, ressalvadas as hj\_ póteses previstas nos parágrafos do artigo anterior, o Procurador- Geral fará publicar a resolução do Conselho Superior confirmando na carreira os membros do Ministério Público que concluíram o está gio de modo satisfatório; se não o fizer, a confirmação operar-se- á automaticamente.
 
@@ -1171,7 +1171,7 @@ V - a atuação em região inóspita ou em cornar ca que apresente singular difi
 
 V.. .J
 
-acarreta a promoção do respectivo Promotor de Justiça, mas fica- lhe assegurado o direito de perceber a diferença de vencimentos.
+acarreta a promoção do respectivo Promotor de Justiça, mas fica-lhe assegurado o direito de perceber a diferença de vencimentos.
 
 **§ 19** - Quando promovido, o Promotor de Justiça de comarca cuja entrância tiver sido elevada, poderá requerer ao Procurador-Geral , no prazo de dez dias, que sua promoção se efetj\_ ve onde já se encontre.
 
@@ -1865,7 +1865,7 @@ Art. 17^ - Autuadas a portaria, a sindicância e as peças informativas que a ac
 
 **§ 19** - 0 presidente mandará notificar o indicia do do teor da portaria inaugural e das deliberações da comissão, íntimando-o para comparecer â audiência preliminar.
 
-**§ 29** - Na audiência serão tomadas as declarações do denunciante e inquirir- se-á o indiciado.
+**§ 29** - Na audiência serão tomadas as declarações do denunciante e inquirir-se-á o indiciado.
 
 **Art. 175** - Após interrogatório, o indiciado terá três dias para apresentar defesa prévia, rol de testemunhas e re querer a produção de outras provas, que poderão ser indeferidas
 

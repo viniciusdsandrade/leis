@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 lt GOVERNO DA P ARA1BA
 
-LEI N. 0 5. 945 . de 22 de junho de 19 94 Denomina de OTÃVIO MONTEIRO FALCÃO a PB 025 que liga a BR 230 à cidade de Lucena, neste Esta- do e dá outras providências.
+LEI N. 0 5. 945 . de 22 de junho de 19 94 Denomina de OTÃVIO MONTEIRO FALCÃO a PB 025 que liga a BR 230 à cidade de Lucena, neste Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte LP-i:
 
 **Art. 19** - Fica denominado de OTÃVIO MONTEIRO FALCÃO, a PB 025 que liga a BR 230 à cidade de Lucena, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

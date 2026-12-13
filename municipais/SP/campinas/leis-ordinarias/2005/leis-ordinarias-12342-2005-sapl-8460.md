@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR NOEL 
 fonte: "https://sapl.campinas.sp.leg.br/norma/8460"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8460/8460_texto_integral.pdf"
 sha256_fonte: "4d5262b74ddcbaf500ae004920ba23de3701e98bf0bd183185bf21c3a702b280"
-sha256_texto: "c5925081525dd2396df67a561a3ebe699b99344ca4c36ea1a265a58e3fd6ce96"
+sha256_texto: "5b1780cf8ec1fbc88f2da83489a58fb31c79125557ec435c1080caab1a3434ee"
 baixado_em: "2026-10-22"
 ---
 
@@ -25,6 +25,6 @@ LEI Nº. 12.342 DE 25 DE AGOSTO DE 2005 DENOMINA RUA HOMERO JOAQUIM NUNES UMA VI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada RUA HOMERO JOAQUIM NUNES a Rua 05 do Arruamento e Loteamento Jd. São Cristóvão, com início na Rua Major Oswaldo Esteves e término na divisa do loteamento.
+**Art. 1º** - Fica denominada RUA HOMERO JOAQUIM NUNES a Rua 05 do Arruamento e Loteamento Jd. São Cristóvão, com início na Rua Major Oswaldo Esteves e término na divisa do loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Campinas, 25 de agosto de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Noel Cordeiro Teixeira Prot. 05/08/03950
+**Art. 2º** - Esta lei entra em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Campinas, 25 de agosto de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Noel Cordeiro Teixeira Prot. 05/08/03950

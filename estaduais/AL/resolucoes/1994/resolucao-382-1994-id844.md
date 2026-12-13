@@ -19,33 +19,33 @@ D. 0. 16- 12-94
 
 de dezembro de 1994. RESOLUÇÃO N.° 382 de
 
-ESTRUTURA CARGOS DA SECRETARIA DA ASSEM BLEIA LEGISLATIVA ESTADUAL E ADOTA PRO- VIDÊNCIAS CORRELATAS.
+ESTRUTURA CARGOS DA SECRETARIA DA ASSEM BLEIA LEGISLATIVA ESTADUAL E ADOTA PROVIDÊNCIAS CORRELATAS.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
 **Art. 1º** - A Secretaria da Assembléia Legislativa do Estado de Alagoas exercerá suas funções com pessoal integrante do Quadro Permanente e do Quadro Especial, com cargos de mesma nomenclatura e vencimentos iguais, e da Procuradoria Jurídica.
 
-**Art. 29** - O Quadro Permanente é composto de cargos isola- dos e de carreira, com nomenclatura e quantitativos do Anexo I esta Resolução que a integrará e será publicado com a relação nomi nal de seus ocupantes.
+**Art. 29** - O Quadro Permanente é composto de cargos isolados e de carreira, com nomenclatura e quantitativos do Anexo I esta Resolução que a integrará e será publicado com a relação nomi nal de seus ocupantes.
 
 **Art. 32** - O Quadro Especial será integrado pelos atuais fun cionários não enquadrados no Quadro Permanente e seus cargos são extintos quando vagarem.
 
 **Art. 4º** - Os ocupantes dos Quadros Permanente e Especial gozarão de todos os direitos e garantias constitucionais e legais que são comuns aos integrantes de ambos os Quadros, em especial ven cimentos e vantagens.
 
-**Art. 5º** - E vedada a criação de cargos no Quadro Permanen- te enquanto houver ccupantes no Quadro Especial.
+**Art. 5º** - E vedada a criação de cargos no Quadro Permanente enquanto houver ccupantes no Quadro Especial.
 
-**Art. 6º** - Em caso de vacância no Quadro Permanente somente proceder-se-á a concurso público se para seu preenchimento não hou ver funcionários habilitados no Quadro Especial,nos termos do art. 8º desta Resolução. Parágrafo Unico - Havendo mais de um habilitado, proceder- se-á a seleção qualificatória entre eles.
+**Art. 6º** - Em caso de vacância no Quadro Permanente somente proceder-se-á a concurso público se para seu preenchimento não hou ver funcionários habilitados no Quadro Especial,nos termos do art. 8º desta Resolução. Parágrafo Unico - Havendo mais de um habilitado, proceder-se-á a seleção qualificatória entre eles.
 
 **Art. 7º** - Após a publicação do Quadro Especial e seus res-
 
 respectivos ocupantes, fica vedada a criação de cargos ou a inclu são de funcionários no mesmo. Art..8º - É exigida a escolaridade correspondente ao 2º grau para ingresso e ocupação dos cargos catalogados nos Símbolos 1 a 25 e formação universitária para os elencados nos Símbolos ALS-l à ALS-8 e ATSL - Assessoria Técnica Superior Legislativa.
 
-**Art. 9º** - Aos funcionários inativos fica assegurada a evo- lução dos níveis para efeito do disposto no inciso VI do art. 47 da Constituição Estadual.
+**Art. 9º** - Aos funcionários inativos fica assegurada a evolução dos níveis para efeito do disposto no inciso VI do art. 47 da Constituição Estadual.
 
 **Art. 10** - A Procuradoria Geral da Assembléia Legislativa permanece com a estrutura atual, na forma do disposto no art. 3º da Resolução nº 346 de 30 de janeiro de 1991.
 
-**Art. 11** - Os vencimentos dos cargos dos Símbolos de 1 a 25, serão acrescidos de 1 ( hum ) inteiro e os vencimentos dos Símbo- los ATSL de 2 ( dois ) inteiros e SAEL o multiplicador de 3.15.
+**Art. 11** - Os vencimentos dos cargos dos Símbolos de 1 a 25, serão acrescidos de 1 ( hum ) inteiro e os vencimentos dos Símbolos ATSL de 2 ( dois ) inteiros e SAEL o multiplicador de 3.15.
 
-**Art. 12** - Os valores dos vencimentos dos cargos dos Qua- dros Permanente e Especial são os constantes do Anexo II a esta Resolução.
+**Art. 12** - Os valores dos vencimentos dos cargos dos Quadros Permanente e Especial são os constantes do Anexo II a esta Resolução.
 
 **Art. 13** - Esta Resolução entrará em vigor na data de sua publicação, revogadas às disposições em contrário e seus efeitos financeiros vigerão a partir de lº de dezembro de 1994. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 14 de dezembro de 1994. BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA DO DE ALAGOAS, em Maceió, 14 de dezembro de 1994. Dr. ENIO BARBOSA LIMA Diretor-Geral
 
@@ -91,7 +91,7 @@ ASSISTENTE AUXILIAR EM REDAÇAO DE PROJETOS. . 3 AUXILIAR EM PROJETO LEGISLATIVO
 
 ASSISTENTE SIMBOLO 24 . 3
 
-AUXILIAR NA REVISAO DE TEXTOS. ASSISTENTE ASSISTENTE AUXILIAR NA SUPERVISÃO DA ATIVIDADE LE- GISLATIVA.........•...•..... AUXILIAR DAS COMISSOES TECNICAS. ASSISTENTE ASSISTENTE AUXILIAR DA ADMINISTRAÇÃO FINANCEIRA.
+AUXILIAR NA REVISAO DE TEXTOS. ASSISTENTE ASSISTENTE AUXILIAR NA SUPERVISÃO DA ATIVIDADE LEGISLATIVA.........•...•..... AUXILIAR DAS COMISSOES TECNICAS. ASSISTENTE ASSISTENTE AUXILIAR DA ADMINISTRAÇÃO FINANCEIRA.
 
 SIMBOLO 25 ASSISTENTE AUXILIAR DE ADMINISTRAÇÃO GERAL SARD GERAL ASSISTENTE AUXILIAR DA COORDENAÇÃO GERAL.
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LEl N. 1.985 de 4 de Fevereiro de 1959 Autoriza o Govêrno do Es- tado a construir rêde elétrica, e dá outras providências.
+GOVÊRNO DA PARAÍBA LEl N. 1.985 de 4 de Fevereiro de 1959 Autoriza o Govêrno do Estado a construir rêde elétrica, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado autorizado a construi r uma rêde elétrica para fornecimento de energia às oficinas e hangar do Aéro Clube da Paraíba.
 

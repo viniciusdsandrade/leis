@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11327-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11327/2021"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7697c55bb50197e5c7cd8400f6"
 sha256_fonte: "e9cc1f062ee1dfe28eecf01af74ca8a1d711882d826ad28ae9e7a4991937b0cc"
-sha256_texto: "d407515dda0ec5a9c479fc58f317e0457b10a6467feddabd1635a79399034345"
+sha256_texto: "5cdf69a343fb04cf70deb99a35f6ffdf8fdbe6a62a09c70c996f940c68a5bc21"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -167,9 +167,9 @@ ANEXO ÚNICO
 
 TABELA DE SALÁRIO-BASE DOS EMPREGOS PÚBLICOS DE AGENTE COMUNITÁRIO DE SAÚDE - ACS, AGENTE DE COMBATE A ENDEMIAS - ACE - E AGENTE DE COMBATE A ENDEMIAS II
 
-<table>   <tbody>     <tr>       <td>         <p>TABELA SALÁRIO-BASE - 40 HORAS SEMANAIS</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td colspan="16">   <p>TABELA SALÁRIO-BASE - 40 HORAS SEMANAIS</p> </td> </tr> <tr> <td colspan="16">   <p>NÍVEL</p> </td> </tr> <tr> <td>   <p><br></p> </td> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> </tr> <tr> <td>   <p>AGENTE COMUNITÁRIO DE SAÚDE</p> </td> <td>   <p>1.550,00</p> </td> <td>   <p>1.627,50</p> </td> <td>   <p>1.708,88</p> </td> <td>   <p>1.794,32</p> </td> <td>   <p>1.884,03</p> </td> <td>   <p>1.978,24</p> </td> <td>   <p>2.077,15</p> </td> <td>   <p>2.181,01</p> </td> <td>   <p>2.290,06</p> </td> <td>   <p>2.404,56</p> </td> <td>   <p>2.524,79</p> </td> <td>   <p>2.651,03</p> </td> <td>   <p>2.783.58</p> </td> <td>   <p>2.922,76</p> </td> <td>   <p>3.068,89</p> </td> </tr> <tr> <td>   <p>AGENTE DE COMBATE A ENDEMIAS</p> </td> <td>   <p>1.550,00</p> </td> <td>   <p>1.627,50</p> </td> <td>   <p>1.708,88</p> </td> <td>   <p>1.794,32</p> </td> <td>   <p>1.884,03</p> </td> <td>   <p>1.978,24</p> </td> <td>   <p>2.077,15</p> </td> <td>   <p>2.181,01</p> </td> <td>   <p>2.290,06</p> </td> <td>   <p>2.404,56</p> </td> <td>   <p>2.524,79</p> </td> <td>   <p>2.651,03</p> </td> <td>   <p>2.783,58</p> </td> <td>   <p>2.922,76</p> </td> <td>   <p>3.068,89</p> </td> </tr> <tr> <td>   <p>AGENTE DE COMBATE A ENDEMIAS II</p> </td> <td>   <p>1.792,84</p> </td> <td>   <p>1.882,48</p> </td> <td>   <p>1.976,81</p> </td> <td>   <p>2.075,44</p> </td> <td>   <p>2.179,21</p> </td> <td>   <p>2.288,17</p> </td> <td>   <p>2.402,58</p> </td> <td>   <p>2.522,71</p> </td> <td>   <p>2.648,84</p> </td> <td>   <p>2.781,28</p> </td> <td>   <p>2.920,35</p> </td> <td>   <p>3.066,36</p> </td> <td>   <p>3.219,68</p> </td> <td>   <p>3.380,67</p> </td> <td>   <p>3.549,70</p> </td> </tr> </tbody> </table>
 
-1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | AGENTE COMUNITÁRIO DE SAÚDE | 1.550,00 | 1.627,50 | 1.708,88 | 1.794,32 | 1.884,03 | 1.978,24 | 2.077,15 | 2.181,01 | 2.290,06 | 2.404,56 | 2.524,79 | 2.651,03 | 2.783.58 | 2.922,76 | 3.068,89 | | AGENTE DE COMBATE A ENDEMIAS | 1.550,00 | 1.627,50 | 1.708,88 | 1.794,32 | 1.884,03 | 1.978,24 | 2.077,15 | 2.181,01 | 2.290,06 | 2.404,56 | 2.524,79 | 2.651,03 | 2.783,58 | 2.922,76 | 3.068,89 | | AGENTE DE COMBATE A ENDEMIAS II | 1.792,84 | 1.882,48 | 1.976,81 | 2.075,44 | 2.179,21 | 2.288,17 | 2.402,58 | 2.522,71 | 2.648,84 | 2.781,28 | 2.920,35 | 3.066,36 | 3.219,68 | 3.380,67 | 3.549,70 | | ”.
+”.
 
 ***Anexo único promulgado em 8/2/2022 e publicado em 9/2/2022***
 

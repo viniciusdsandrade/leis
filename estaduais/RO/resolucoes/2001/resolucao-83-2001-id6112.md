@@ -17,11 +17,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 83/01
 
-Transfere, eventualmente, a sede do Poder Legislati- vo para o fim que menciona.
+Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a seguinte Resolução:
 
-**Art. 1°.** Fica transferida, eventualmente, a sede da Assembléia Legislativa para as dependências do Tribunal de Contas, localizado na Avenida Presidente Dutra, 4229, nesta Capital, a fim de acompanhar a reunião ordinária da Comissão Parlamentar de Inquérito com a finalidade de averiguar as formalidades, a legalidade, os critérios e os cálculos dos pagamentos efetuados pelo Estado de Rondônia à Empresa Ribas Machado e Leal Ltda, que ouvirá o depoimento do Conselheiro Amadeu Guilherme Matzenbacher Ma- chado, em dia, hora e local, por ele designado, em conformidade com a disposição legal, para o dia 04 de outubro de 2001, às 16:30 horas, naquela Corte de Contas.
+**Art. 1°.** Fica transferida, eventualmente, a sede da Assembléia Legislativa para as dependências do Tribunal de Contas, localizado na Avenida Presidente Dutra, 4229, nesta Capital, a fim de acompanhar a reunião ordinária da Comissão Parlamentar de Inquérito com a finalidade de averiguar as formalidades, a legalidade, os critérios e os cálculos dos pagamentos efetuados pelo Estado de Rondônia à Empresa Ribas Machado e Leal Ltda, que ouvirá o depoimento do Conselheiro Amadeu Guilherme Matzenbacher Machado, em dia, hora e local, por ele designado, em conformidade com a disposição legal, para o dia 04 de outubro de 2001, às 16:30 horas, naquela Corte de Contas.
 
 **Art. 3°.** Esta Resolução entra em vigor na data de sua aprovação
 

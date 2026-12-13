@@ -674,5 +674,3 @@ baixado_em: 2026-10-13
 **Deputado CARLOS CÉSAR CORREIA DE MESSIAS**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 1

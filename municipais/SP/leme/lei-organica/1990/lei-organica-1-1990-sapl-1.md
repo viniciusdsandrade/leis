@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.leme.sp.leg.br/norma/1"
 fonte_texto: "https://sapl.leme.sp.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_do_municipio-lom-_de_10_de_novembro_de_2020.pdf"
 sha256_fonte: "56600e840a11e6a00314b37a9205f2385f2688380eb25bbeb65ecb85041a0727"
-sha256_texto: "669454ba25868b7846782b3d7150f74006b4ec7b7cca0b83ffb781cb4636eff5"
+sha256_texto: "c055c6c51f980f980eb9c1d26b5176409c7b6943d9d6bce52520316b3cfe7774"
 baixado_em: "2026-10-16"
 ---
 
@@ -473,7 +473,7 @@ III - apoiar o controle externo no exercício de sua missão institucional.
 
 **§ 1°** - Se, decorridos dez dias da data fixada para a posse, o Prefeito ou o Vice Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
 
-**§ 2°** - No ato da posse, o Prefeito e o Vice Prefeito deverão desincompatibilizar-se, devendo, nessa ocasião e ao término do mandato, fazer declaração pública de bens, que serão transcritas em livro próprio. Artigo 44 - O Vice Prefeito substituirá o Prefeito, no caso de impedimento, e suceder- lhe-á no de vaga ocorrida após a diplomação.
+**§ 2°** - No ato da posse, o Prefeito e o Vice Prefeito deverão desincompatibilizar-se, devendo, nessa ocasião e ao término do mandato, fazer declaração pública de bens, que serão transcritas em livro próprio. Artigo 44 - O Vice Prefeito substituirá o Prefeito, no caso de impedimento, e suceder-lhe-á no de vaga ocorrida após a diplomação.
 
 **§ 1°** - O Vice Prefeito, além de outras atribuições que lhe forem conferidas por lei, auxiliará o Prefeito, sempre que por ele convocado para missões especiais.
 
@@ -491,7 +491,7 @@ II - acumular remuneração de cargos públicos ou acumular mandatos públicos e
 
 III - patrocinar causas em que seja interessada qualquer das entidades referidas no inciso I;
 
-IV - ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público ou nela exercer função remunerada. (Emenda n° 36/17) Artigo 49 - O Prefeito e o Vice Prefeito não poderão ausentar-se do Município ou afastar- se do cargo sem licença da Câmara de Vereadores, por período superior a quinze dias, sob pena de perda do cargo ou do mandato. § único - Não farão jus à remuneração do cargo, quando licenciados para tratar de assuntos particulares. Artigo 50 - O Prefeito e o Vice Prefeito perceberão remuneração, fixada pela Câmara de Vereadores em cada legislatura, para a subsequente, sujeita à tributação prevista pela Constituição Federal.
+IV - ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato com pessoa jurídica de direito público ou nela exercer função remunerada. (Emenda n° 36/17) Artigo 49 - O Prefeito e o Vice Prefeito não poderão ausentar-se do Município ou afastar-se do cargo sem licença da Câmara de Vereadores, por período superior a quinze dias, sob pena de perda do cargo ou do mandato. § único - Não farão jus à remuneração do cargo, quando licenciados para tratar de assuntos particulares. Artigo 50 - O Prefeito e o Vice Prefeito perceberão remuneração, fixada pela Câmara de Vereadores em cada legislatura, para a subsequente, sujeita à tributação prevista pela Constituição Federal.
 
 **§ 1°** - A remuneração prevista por este artigo será fixada em URM - Unidade Remuneratória do Município, não podendo, a do Prefeito, ser fixada em valor inferior a quatro vezes o maior padrão ou referência de vencimento efetivamente pago a funcionário do Município, nem superior a dez vezes.
 
@@ -869,9 +869,9 @@ título, pelos órgãos e entidades da administração direta e indireta, inclus
 
 **§ 1°** - O Plano Diretor, aprovado pela Câmara de Vereadores, é o instrumento básico da política de desenvolvimento e de expansão urbana.
 
-**§ 2°** - É facultado ao Município, mediante lei específica, para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, sub- utilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente de: 1 - parcelamento ou edificação compulsórios; 2 - imposto sobre a propriedade predial e territorial urbana progressivo no tempo; 3 - desapropriação com pagamento mediante títulos da dívida pública, de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais. Artigo 102 - Ao estabelecer as diretrizes e normas relativas ao desenvolvimento urbano, quando da aprovação do Plano Diretor, o Município assegurará: (Emenda n° 7/93)
+**§ 2°** - É facultado ao Município, mediante lei específica, para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não edificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente de: 1 - parcelamento ou edificação compulsórios; 2 - imposto sobre a propriedade predial e territorial urbana progressivo no tempo; 3 - desapropriação com pagamento mediante títulos da dívida pública, de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real da indenização e os juros legais. Artigo 102 - Ao estabelecer as diretrizes e normas relativas ao desenvolvimento urbano, quando da aprovação do Plano Diretor, o Município assegurará: (Emenda n° 7/93)
 
-I - o pleno desenvolvimento das funções sociais da cidade e a garantia do bem- estar de seus habitantes;
+I - o pleno desenvolvimento das funções sociais da cidade e a garantia do bem-estar de seus habitantes;
 
 II - a participação das respectivas entidades comunitárias no estudo, encaminhamento e solução dos problemas, planos, programas e projetos que lhes sejam concernentes;
 
@@ -905,7 +905,7 @@ IV - orientar a utilização racional de recursos naturais de forma sustentada, 
 
 #### CAPÍTULO III DO MEIO AMBIENTE
 
-**Artigo 108** - Todos têm direito ao meio ambiente saudável e ecologicamente equilibrado, impondo-se a todos, e em especial ao Poder Municipal, o dever de defendê-lo e preservá- lo para benefício das gerações atuais e futuras. § único - O direito ao ambiente saudável estende-se ao ambiente de trabalho, devendo o Município zelar por sua preservação, defesa e recuperação. Artigo 109 - É dever do Poder Público, elaborar e implantar, através de lei, um plano municipal de meio ambiente e recursos naturais, que contemplará a necessidade do conhecimento das características e recursos dos meios físico e biológico, de diagnóstico de sua utilização, e definição de diretrizes para o seu melhor aproveitamento no processo de desenvolvimento econômico-social. Artigo 110 - O Município de Leme providenciará, com a participação da sociedade e entidades ligadas à preservação ambiental:
+**Artigo 108** - Todos têm direito ao meio ambiente saudável e ecologicamente equilibrado, impondo-se a todos, e em especial ao Poder Municipal, o dever de defendê-lo e preservá-lo para benefício das gerações atuais e futuras. § único - O direito ao ambiente saudável estende-se ao ambiente de trabalho, devendo o Município zelar por sua preservação, defesa e recuperação. Artigo 109 - É dever do Poder Público, elaborar e implantar, através de lei, um plano municipal de meio ambiente e recursos naturais, que contemplará a necessidade do conhecimento das características e recursos dos meios físico e biológico, de diagnóstico de sua utilização, e definição de diretrizes para o seu melhor aproveitamento no processo de desenvolvimento econômico-social. Artigo 110 - O Município de Leme providenciará, com a participação da sociedade e entidades ligadas à preservação ambiental:
 
 31 Lei Orgânica do Município de Leme
 

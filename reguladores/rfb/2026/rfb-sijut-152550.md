@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152550
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152550/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152550"
-sha256_texto: "b8b94f98e670bd75e72604e2c0229ea4fdaaee205654b6d3ecc46fb57da71975"
+sha256_texto: "c4f6c6dd42d13b111934bffebe2789abbe1defdf6ffff6eaada0dee3d8d44843"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -107,13 +107,13 @@ fornecimento do combustível, conforme o caso, sem prejuízo da retenção sobre
 
 **§ 6º** O disposto neste artigo aplica-se a quaisquer outros serviços ou bens adquiridos sob o sistema de tíquetes, vales ou créditos eletrônicos. (grifos e destaques não constam do original)
 
-18. Relativamente aos questionamentos referentes à emissão de notas fiscais, observa- se que a interessada não especifica dúvida quanto à interpretação da legislação tributária federal. A consulente não indicou os dispositivos da legislação tributária federal eventualmente relacionados à dúvida apresentada, e, consequentemente, não houve o apontamento de eventuais contradições, obscuridades ou dificuldades de entendimento contidos na legislação tributária que teriam ensejado a dúvida. Contudo, no âmbito do processo de consulta, as dúvidas devem se relacionar a incertezas atinentes à legislação e não a questões genéricas, práticas e/ou
+18. Relativamente aos questionamentos referentes à emissão de notas fiscais, observa-se que a interessada não especifica dúvida quanto à interpretação da legislação tributária federal. A consulente não indicou os dispositivos da legislação tributária federal eventualmente relacionados à dúvida apresentada, e, consequentemente, não houve o apontamento de eventuais contradições, obscuridades ou dificuldades de entendimento contidos na legislação tributária que teriam ensejado a dúvida. Contudo, no âmbito do processo de consulta, as dúvidas devem se relacionar a incertezas atinentes à legislação e não a questões genéricas, práticas e/ou
 
 procedimentais, que se constituem em solicitação de assessoria jurídica ou contábil-fiscal a esta RFB, incidindo nas hipóteses de ineficácia previstas nos incisos II e XIV do art. 27 da Instrução Normativa RFB nº 2.058, de 2021. 19. Não obstante, informa-se à consulente que os documentos fiscais emitidos precisam guardar correspondência com os termos estabelecidos no contrato de concessão e a realidade factual. Assim, neles, devem ser informados o valor do serviço de transporte de passageiros efetivamente pago pelo município e o do IRRF incidente sobre esse pagamento. No caso de aquisição de vales-transportes pelo Município, na hipótese de que trata o citado § 5º do art. 18 da Instrução Normativa RFB nº 1.234, de 2012, os documentos fiscais igualmente devem informar o valor pago por esses vales e o valor do IRRF incidente sobre o respectivo pagamento.
 
 CONCLUSÃO
 
-20. Com base no exposto, soluciona-se parcialmente a presente consulta, respondendo- se à consulente que:
+20. Com base no exposto, soluciona-se parcialmente a presente consulta, respondendo-se à consulente que:
 
 20.1. os órgãos da administração pública direta dos municípios estão obrigados a efetuar a retenção na fonte do Imposto sobre a Renda incidente sobre os pagamentos que efetuarem a pessoas jurídicas pelo fornecimento de bens ou prestação de serviços em geral; e
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146716
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146716/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146716"
-sha256_texto: "f7fafd801e2c2f7f86ba1692f7f1fc4dfccb4f317e7db2de141eaa11faf5eef4"
+sha256_texto: "cc341697b35f40830111c8a6332bd86e91d663b42b062097e440c9c5b0baa7d1"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 197, de 24 de setembro de 2025
@@ -102,9 +102,9 @@ art. 1º da Lei nº 10.925, de 2004, citados em sua consulta. 20. O art. 1º da 
 
 **Art. 1º** Ficam reduzidas a 0 (zero) as alíquotas da contribuição para o PIS/PASEP e da Contribuição para o Financiamento da Seguridade Social - COFINS incidentes na importação e sobre a receita bruta de venda no mercado interno de: (Vigência) (Vide Decreto nº 5.630, de 2005)
 
-I - adubos ou fertilizantes classificados no Capítulo 31, exceto os produtos de uso veterinário, da Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI, aprovada pelo Decreto nº 4.542, de 26 de dezembro de 2002, e suas matérias- primas;
+I - adubos ou fertilizantes classificados no Capítulo 31, exceto os produtos de uso veterinário, da Tabela de Incidência do Imposto sobre Produtos Industrializados - TIPI, aprovada pelo Decreto nº 4.542, de 26 de dezembro de 2002, e suas matérias-primas;
 
-II - defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias- primas;
+II - defensivos agropecuários classificados na posição 38.08 da TIPI e suas matérias-primas;
 
 III - sementes e mudas destinadas à semeadura e plantio, em conformidade com o disposto na Lei nº 10.711, de 5 de agosto de 2003, e produtos de natureza biológica utilizados em sua produção;
 

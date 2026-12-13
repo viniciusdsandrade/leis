@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12163"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12163/12163_texto_integral.pdf"
 sha256_fonte: "f34893f0757aeaa5cab1aa869960ac548c077ceaab8cddd7f229484e15f35788"
-sha256_texto: "7ec2e7fb83b9fbd6886d850dc2563aa69bce3cce1c5b42b275530801b874be2f"
+sha256_texto: "98dfd6360142b34729a890c4ab7efafadf8c0fff32825d86725a205fea6b5ca9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA HERIVELTO MARTINS UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Herivelto Martins, a Rua 06 do Jardim São Domingos, com início na Avenida 01 e término na Rua 03 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Herivelto Martins, a Rua 06 do Jardim São Domingos, com início na Avenida 01 e término na Rua 03 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 17 de dezembro de 1992
 

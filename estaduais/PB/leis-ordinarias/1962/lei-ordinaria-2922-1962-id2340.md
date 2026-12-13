@@ -21,6 +21,6 @@ LEI N. °2.922, DE
 
 DE AGOSTO DE 19 62. Autoriza o Ggverno do Betado i os cedores de proso pereira to
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arto 19 - Fica o Governo do Retado autorizado a concoder una peosão censa) de 08 3.000,00 (trba al] orusal - ros) ace filhoo nonoros de João Pereira leal, Joab Anohieta, Ma ria de Loaries o João soal. Arte 28 - Fios ainda o Governo de Retado auto rizado a abrir o orfaito appecial necesadrio para cumprimento- da presente lel.
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arto 19 - Fica o Governo do Retado autorizado a concoder una peosão censa) de 08 3.000,00 (trba al] orusal - ros) ace filhoo nonoros de João Pereira leal, Joab Anohieta, Ma ria de Loaries o João soal. Arte 28 - Fios ainda o Governo de Retado auto rizado a abrir o orfaito appecial necesadrio para cumprimento- da presente lel.
 
 **Art. 30** - Bota Lo1 entrará en vigor na data - de sua publicação, revogadas ae diaposiçõos en contrário. Pago de Assembléia Legialativa do Estado da ¡araíbo, on Jodo Pessoa, 20 de agosto de 1962. PRESIDENTY Deca Vivas a mindo! 2ª SPORETARTO

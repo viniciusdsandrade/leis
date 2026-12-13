@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.395 , de 02 de de 1982 junho Reconhece de Utilidade Pú blica a União dos Servidores em Ati- vidades Legislativas da Paraiba - -USAIP, sediada em Guarabira. e dá outras providências.
+LEI N.° 4.395 , de 02 de de 1982 junho Reconhece de Utilidade Pú blica a União dos Servidores em Atividades Legislativas da Paraiba - -USAIP, sediada em Guarabira. e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

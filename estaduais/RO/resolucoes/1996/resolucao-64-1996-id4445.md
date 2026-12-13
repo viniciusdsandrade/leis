@@ -19,9 +19,9 @@ ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 064
 
-Dá nova redação a dispositivo do Ar- tigo 14 do Regimento Interno.
+Dá nova redação a dispositivo do Artigo 14 do Regimento Interno.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, aprovou, e eu promulgo a seguinte Resolução:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou, e eu promulgo a seguinte Resolução:
 
 **Art. 10** - A alínea \_t\_do Artigo 14 do Regimento Interno, passa a vigorar com a seguinte redação:
 
@@ -31,6 +31,6 @@ I - quanto às ses - es da Assembléia:
 
 a) \ .
 
-que exigem "quorum" qualificado de 3 em escrutíneo secreto, contando- se a sua presença, em qualquer cas p a m".
+que exigem "quorum" qualificado de 3 em escrutíneo secreto, contando-se a sua presença, em qualquer cas p a m".
 
 eiro de 1996.

@@ -69,7 +69,7 @@ VIII - incentivar a transparência nas ações educacionais, fomentando a partic
 
 I - Nivelamento das Expectativas de Aprendizagem - metodologia utilizada para promover o desenvolvimento das habilidades básicas não consolidadas, essenciais para que os estudantes acompanhem e dominem o currículo do ano escolar em curso, com base nos resultados do Saero e nas avaliações diagnósticas e formativas;
 
-II - Formação Continuada em Serviço - destinada a qualificar os profissionais da Educação da rede estadual de ensino, fortalecendo competências pedagógicas e gerenciais, além de promover práticas educativas e procedimentos pedagógicos estruturantes eficientes para aprimorar os processos de ensino- aprendizagem e gestão escolar, abrangendo equipes gestoras, equipes escolares e profissionais das
+II - Formação Continuada em Serviço - destinada a qualificar os profissionais da Educação da rede estadual de ensino, fortalecendo competências pedagógicas e gerenciais, além de promover práticas educativas e procedimentos pedagógicos estruturantes eficientes para aprimorar os processos de ensino-aprendizagem e gestão escolar, abrangendo equipes gestoras, equipes escolares e profissionais das
 
 Lei N° 6.087, DE 21 DE JULHO DE 2025. (0061819267) SEI 0029.070144/2024-91 / pg. 2
 

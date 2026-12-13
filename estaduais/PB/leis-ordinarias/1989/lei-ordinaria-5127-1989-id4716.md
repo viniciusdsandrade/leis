@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 DA INCIDeNCIA
 
-**Art. 29** - As Taxas de Fiscalização e de Utilização de Ser- viços Públicos, cobradas pelo Estado, no ãmbito de suas atribuições, têm como fato gerador o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto a sua disposição na forma das TABELAS "A", "B", ''C'' e ''D'', anexas a esta Lei.
+**Art. 29** - As Taxas de Fiscalização e de Utilização de Serviços Públicos, cobradas pelo Estado, no ãmbito de suas atribuições, têm como fato gerador o exercício regular do poder de polícia ou a utilização, efetiva ou potencial, de serviço público específico e divisível, prestado ao contribuinte ou posto a sua disposição na forma das TABELAS "A", "B", ''C'' e ''D'', anexas a esta Lei.
 
-**§ 19** - Considera-se poder de polícia a atividade da Admi - nistração Pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de inte- resse público concernente à segurança, à higiene, a ordem, aos costumes, à disciplina de produção e do mercado, ao exercício de atividades econõmi cas dependentes de concessão ou autorização do Poder Público, à tranquill dade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
+**§ 19** - Considera-se poder de polícia a atividade da Admi - nistração Pública que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, a ordem, aos costumes, à disciplina de produção e do mercado, ao exercício de atividades econõmi cas dependentes de concessão ou autorização do Poder Público, à tranquill dade pública ou ao respeito à propriedade e aos direitos individuais ou coletivos.
 
 PCJJl f.lC\'' 0 NO D. OFICIAL ;\_,, "T,\ D,\TA
 
@@ -43,9 +43,9 @@ I - utilizados pelo contribuinte:
 
 a) efetivamente, quando por ele usufruídos a qualquer titulo;
 
-b) potencialmente, quando, sendo de utilização compulsória, sejam postos à sua disposição mediante atividade administrativa em efeti- vo funcionamento;
+b) potencialmente, quando, sendo de utilização compulsória, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento;
 
-II - específicos, quando possam ser destacados em unidades autônomas de intervenção, de u- tilidade ou de necessidade públicas;
+II - específicos, quando possam ser destacados em unidades autônomas de intervenção, de utilidade ou de necessidade públicas;
 
 III - divisíveis, quando suscetíveis de utiliza ção, separadamente, por parte de cada um dos seus usuários.
 
@@ -55,9 +55,9 @@ DA NÃO INCID~NCIA
 
 **Art. 39** - A taxa codificada 6.01.01. da TABELA "C" desta Lei não incidirã sobre:
 
-I - contrato de concessão; II pagamento de adiantamento de servidores pu- blicas;
+I - contrato de concessão; II pagamento de adiantamento de servidores publicas;
 
-III - pagamento inferior a 3 (três) Unidades Fis- cais de Referência do Estado da Paraíba (UFR-PB).
+III - pagamento inferior a 3 (três) Unidades Fiscais de Referência do Estado da Paraíba (UFR-PB).
 
 #### CAPÍTULO III DAS ISENÇÕES
 
@@ -79,7 +79,7 @@ VIII - à concessão de alvará para porte de arma soli citado por autoridade ou
 
 IX - às cooperativas de produção, consumo e agro pecuária, registradas no departamento compe tente da Secretaria da Agricultura e Abasteci menta;
 
-X - às empresas públicas estaduais; XI às sociedades de economia mista em que o Esta- do seja acionista majoritário, com direito a voto.
+X - às empresas públicas estaduais; XI às sociedades de economia mista em que o Estado seja acionista majoritário, com direito a voto.
 
 CAP!TULO IV DAS IMUNIDADES
 
@@ -87,7 +87,7 @@ CAP!TULO IV DAS IMUNIDADES
 
 l - o direito de petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder;
 
-Il - a obtenção de certidões em repartições pu- blicas, para defesa de direitos e esclarecimen tos de situações de interesse pessoal.
+Il - a obtenção de certidões em repartições publicas, para defesa de direitos e esclarecimen tos de situações de interesse pessoal.
 
 CAP!TULO V DAS ALÍQUOTAS E DA BASE DE CÃLCULO
 
@@ -103,15 +103,15 @@ valor da UFR-PB, vigente no roes da ocorrência do fato gerador.
 
 **Art. 79** - As Taxas de Fiscalização e de Utilização de Serviços Públicos serão recolhidas atravês de documento próprio, em agência do PARAIBAN ou, na ausência desta, em estabelecimento banéario credenciado ou repartição arrecadadora, a critêrio da Secre taria das Finanças.
 
-**§ 19** - Quando, na conformidade das tabelas ane- xas a esta Lei, o pagamento da taxa deva ser efetuado mensalmente, o contribuinte poderá optar pelo regime de recolhimento anual, com re- dução de 30% (trinta por cento), desde que faça o pagamento de uma so vez atê o último dia útil do mês anterior ao que se refira o tri- buto.
+**§ 19** - Quando, na conformidade das tabelas anexas a esta Lei, o pagamento da taxa deva ser efetuado mensalmente, o contribuinte poderá optar pelo regime de recolhimento anual, com redução de 30% (trinta por cento), desde que faça o pagamento de uma so vez atê o último dia útil do mês anterior ao que se refira o tributo.
 
-**§ 29** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 20% a 35% (vinte a trinta e cinco por cento), respectivamente, se optar pelo regime de recolhimento, mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do mês anterior ao que se refe- rir o tributo.
+**§ 29** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 20% a 35% (vinte a trinta e cinco por cento), respectivamente, se optar pelo regime de recolhimento, mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do mês anterior ao que se referir o tributo.
 
 DO PRAZO DE PAGAMENTO
 
 **Art. 89** - As taxas serao pagas antes da prestação do serviço ou da ocorrência do respectivo fato gerador.
 
-Parágrafo único, - O pagamento das taxas com ven- cimento mensal ou anual deverá ser feito até o último dia útil do mês ou do ano de referência.
+Parágrafo único, - O pagamento das taxas com vencimento mensal ou anual deverá ser feito até o último dia útil do mês ou do ano de referência.
 
 #### CAPÍTULO VIII DOS CONTRIBUINTES
 
@@ -121,29 +121,29 @@ Cód, 11000,001
 
 **Art. 99** - Contribuinte das Taxas de Fiscalização e de Utilização de Serviços Públicos é:
 
-I - toda pessoa fisica ou jurídica solici- tante da prestação do serviço ou do exercício do poder de polícia;
+I - toda pessoa fisica ou jurídica solicitante da prestação do serviço ou do exercício do poder de polícia;
 
 II - toda pessoa física ou jurídica benef i- ciária direta efetiva ou potencial do serviço ou da atividade.
 
 #### CAPÍTULO IX DA FISCALIZAÇÃO
 
-**Art. 10** - A fiscalização e a exigência das taxas compete aos funcionários da Fazenda Estadual, às autoridades judici- ais e às administrativas, bem como aos serventuários da justiça em geral.
+**Art. 10** - A fiscalização e a exigência das taxas compete aos funcionários da Fazenda Estadual, às autoridades judiciais e às administrativas, bem como aos serventuários da justiça em geral.
 
-Parágrafo Único - São obrigados a exibir à fisca- lização os documentos, papéis e livros relacionados com a cobrança do tributo, e a prestar-lhes as informações solicitadas, sob pena de multa igual a 5 (cinco) UFR-ps, .vigente no Estado:
+Parágrafo Único - São obrigados a exibir à fiscalização os documentos, papéis e livros relacionados com a cobrança do tributo, e a prestar-lhes as informações solicitadas, sob pena de multa igual a 5 (cinco) UFR-ps, .vigente no Estado:
 
 I os contribuintes;
 
 II os tabeliães e demais serventuários de ofício;
 
-III - os servidores públicos estaduais, inclu- sive autárquicos;
+III - os servidores públicos estaduais, inclusive autárquicos;
 
-IV - os que forem parte no ato sujeito à tri- butação, inclusive em razao de cargo, ofício, função, ministério,at~ vidade ou profissão.
+IV - os que forem parte no ato sujeito à tributação, inclusive em razao de cargo, ofício, função, ministério,at~ vidade ou profissão.
 
 #### CAPÍTULO X
 
 DAS PENALIDADES
 
-**Art. 11** - A taxa nao totalmente recolhida no de~ vido tempo sera paga com acréscimo de 10% (dez por cento) no primei- ro mês; 20% (vinte por cento no segundo e 50% (cinquenta por cento) a partir do terceiro, quando o recolhimento for espontâneo.
+**Art. 11** - A taxa nao totalmente recolhida no de~ vido tempo sera paga com acréscimo de 10% (dez por cento) no primeiro mês; 20% (vinte por cento no segundo e 50% (cinquenta por cento) a partir do terceiro, quando o recolhimento for espontâneo.
 
 C6d. 11000.00t
 
@@ -151,9 +151,9 @@ Ili GOVERNO DO EOTADO DA PARAIBA
 
 **§ 19** - Na hipótese em que o pagamento decorrer de processo fiscal, a multa será de 200% (duzentos por cento).
 
-**§ 29** - O pagamento efetuado apos o prazo esta- belecido no artigo 89 desta Lei, será acrescido de juros de mora de 1% (hum por cento) ao mês, a contar do prazo fixado para pagamento.
+**§ 29** - O pagamento efetuado apos o prazo estabelecido no artigo 89 desta Lei, será acrescido de juros de mora de 1% (hum por cento) ao mês, a contar do prazo fixado para pagamento.
 
-Art. 12- O servidor público, inclusive o serveg tuário de oficio, que realizar atividade ou formalizar o ato tribu- tável, sem o pagamento da taxa devida, responderá solidariamente com o sujeito passivo da obrigação tributária, inclusive pela multa, in- dependentemente e sem prejuízo de processo administrativo cabível.
+Art. 12- O servidor público, inclusive o serveg tuário de oficio, que realizar atividade ou formalizar o ato tributável, sem o pagamento da taxa devida, responderá solidariamente com o sujeito passivo da obrigação tributária, inclusive pela multa, independentemente e sem prejuízo de processo administrativo cabível.
 
 Art. 13- Poderá ser interditado o estabelecimen to ou cassada a atividade, quando não houver sido previamente exped~
 
@@ -161,9 +161,9 @@ do o alvará exigido ou realizada a vistoria.
 
 **Parágrafo único** - Na hipótese prevista neste artigo, a reabertura do estabelecimento ou o reinicio da atividade dependerá da real~zação de vistoria e do pagamento da taxa acrescida de multa correspondente a 150% (cento e cinquenta por cento) do valor.
 
-**Art. 14** A adulteração ou falsificação do docu- mento de arrecadação sujeita o infrator ao pagamento da multa de 10 (dez) vezes o valor da taxa devida, sem prejuízo da ação penal cabí- vel.
+**Art. 14** A adulteração ou falsificação do documento de arrecadação sujeita o infrator ao pagamento da multa de 10 (dez) vezes o valor da taxa devida, sem prejuízo da ação penal cabível.
 
-**Art. 15** - Os dêbitos decorrentes do nao recolhi- mento de taxas no prazo legal terão seu valor corrigido, após a incl~ são da multa prevista, em função da variação do poder aquisitivo da moeda, segundo coeficientes fixados pelo órgão competente.
+**Art. 15** - Os dêbitos decorrentes do nao recolhimento de taxas no prazo legal terão seu valor corrigido, após a incl~ são da multa prevista, em função da variação do poder aquisitivo da moeda, segundo coeficientes fixados pelo órgão competente.
 
 #### CAPÍTULO XI
 
@@ -445,7 +445,7 @@ Tl'IBELA· "O" TAXA DE UTILIZACAO OE SERVICOS PUBLICUS DAS~ DE CALCULO - UFR/PB
 
 COOIOO
 
-1 DlSCRlMlHACAO DO FATO GERADOR , ! fA.JORX 1 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ LlCl\_ 1 1 POR 1 POR 1 1 1 REO •. 1 DIA 1 1 1 1 UNJO. 1 COMPETENClA DA SECRETARIA DAS FIHAHCASI 7.00.00 EXPEDICAO DE DOCUMENTOS FISCAIS 1 ------------ ------------ ------- 1 7.01.01 Autorlzacao para l•preeaao de docu•en- tos fiscais 0,10 7.01.02 Avallacao de !Moveis para efeitos fis- cais 0,20 7.01.03 Certldao negativa de debitas (por pes- soa ou estabeleclMe nto) 0,10 7.01.04 Documento de Arrecadacao Estadual-DAR por conjunto de 12 DARs 0,20 1 J 11.05 Inscrlcao cadastral de contribuinte Ido ICM lla. via ou renovacao da ficha de Inscrlcaol 0.20
+1 DlSCRlMlHACAO DO FATO GERADOR , ! fA.JORX 1 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ LlCl\_ 1 1 POR 1 POR 1 1 1 REO •. 1 DIA 1 1 1 1 UNJO. 1 COMPETENClA DA SECRETARIA DAS FIHAHCASI 7.00.00 EXPEDICAO DE DOCUMENTOS FISCAIS 1 ------------ ------------ ------- 1 7.01.01 Autorlzacao para l•preeaao de docu•entos fiscais 0,10 7.01.02 Avallacao de !Moveis para efeitos fiscais 0,20 7.01.03 Certldao negativa de debitas (por pessoa ou estabeleclMe nto) 0,10 7.01.04 Documento de Arrecadacao Estadual-DAR por conjunto de 12 DARs 0,20 1 J 11.05 Inscrlcao cadastral de contribuinte Ido ICM lla. via ou renovacao da ficha de Inscrlcaol 0.20
 
 7.01.06 Suapensao teMPorarla de atividade 0,10 7.01.07 Reatlvacao da lnscrlcao eM funcao da suspensao de atividade 0,20 7.02.00 FORNECIMENTO DE 2a. VIA DE DOCUMENTOS --~---------------------------------- Flcha·de Inscrlcao Cadastral <FJC> 0,30 i'.02.02 EKpedlcao 4e atestado 0,10 7.02.03 Anot•cao pela transferencl a de firma ou alteracao na razao social· 0,10
 

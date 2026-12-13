@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.angulo.pr.leg.br/norma/2263"
 fonte_texto: "https://sapl.angulo.pr.leg.br/ta/1470/text"
 sha256_fonte: "9f412382a0638064afeda820b008bdfbacc75bb546f8fe874273bb4597540f95"
-sha256_texto: "8d3e77fef6a9f38be982f57868bebb3b330dac6b02ff8681f8fa6cc6f4eb5b85"
+sha256_texto: "89f30abfdf057dbfad278d096e675b38360cef6b32f7636b77ee2652c6e5fcf3"
 capturado_em_fonte: "2026-10-27T16:49:40.726973-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -249,7 +249,7 @@ promover o controle de resíduos e contaminantes em produtos de origem animal;
 
 XV –
 
-verificar os controles de rastreabilidade dos animais, das matérias- primas, dos insumos, dos ingredientes e dos produtos ao longo da cadeia produtiva, a partir de seu recebimento nos estabelecimentos;
+verificar os controles de rastreabilidade dos animais, das matérias-primas, dos insumos, dos ingredientes e dos produtos ao longo da cadeia produtiva, a partir de seu recebimento nos estabelecimentos;
 
 
 XVI –
@@ -424,7 +424,7 @@ multa, que varia entre 3 e 10 (UFM's), nos casos não compreendidos no inciso I;
 
 III –
 
-apreensão ou condenação das matérias-primas, produtos, subprodutos e derivados de origem animal, quando não apresentarem condições higiênico- sanitárias adequadas ao fim a que se destinam, ou forem adulterados;
+apreensão ou condenação das matérias-primas, produtos, subprodutos e derivados de origem animal, quando não apresentarem condições higiênico-sanitárias adequadas ao fim a que se destinam, ou forem adulterados;
 
 
 IV –

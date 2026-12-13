@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 Autor Wep. hebrou D. 0. n° 2421 de 17/03/2014 RONDONIA
 
-LEI N° 3.326, DE 17 DE MARÇO DE 2014. Obriga as Organizações Não Governamen- tais - ONGs a divulgarem suas ações e pres- tações de contas, na página da internet, quando receberem, a qualquer título, dinhei- ro, bens e valores públicos ou pela qual o Es- tado de Rondônia, ou que, em nome deste, assuma obrigações de natureza pecuniária.
+LEI N° 3.326, DE 17 DE MARÇO DE 2014. Obriga as Organizações Não Governamentais - ONGs a divulgarem suas ações e prestações de contas, na página da internet, quando receberem, a qualquer título, dinheiro, bens e valores públicos ou pela qual o Estado de Rondônia, ou que, em nome deste, assuma obrigações de natureza pecuniária.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** As pessoas jurídicas de direito privados sem fins lucrativos, qualificadas como Organizações da Sociedade Civil de Interesse Publico (Organizações Não Gover- namentais - ONGs), nos termos da Lei Federal n° 9.790/99, que utilizem, arrecadem, guardem, gerenciem ou administrem dinheiro, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste assuma obrigações de natureza pecuniária, ficam obrigadas, através de página na internet, a promover ampla divulgação de suas ações, in- clusive da prestação de contas encaminhada ao Tribunal de Contas do Estado.
+**Art. 1º.** As pessoas jurídicas de direito privados sem fins lucrativos, qualificadas como Organizações da Sociedade Civil de Interesse Publico (Organizações Não Governamentais - ONGs), nos termos da Lei Federal n° 9.790/99, que utilizem, arrecadem, guardem, gerenciem ou administrem dinheiro, bens e valores públicos ou pelos quais o Estado responda, ou que, em nome deste assuma obrigações de natureza pecuniária, ficam obrigadas, através de página na internet, a promover ampla divulgação de suas ações, inclusive da prestação de contas encaminhada ao Tribunal de Contas do Estado.
 
-**§ 1º.** Os prazos para divulgação dos atos serão definidos pelo Poder Executivo, atra- vés da regulamentação desta Lei.
+**§ 1º.** Os prazos para divulgação dos atos serão definidos pelo Poder Executivo, através da regulamentação desta Lei.
 
 **§ 2º.** As informações serão atualizadas mensalmente, conforme dispuser o decreto regulamentador.
 
-**Art. 2°.** O descumprimento do previsto no artigo 1° desta Lei, acarretará a impossibi- lidade da entidade receber subvenções, a qualquer título, do Estado de Rondônia pelo pra- zo de 5 (cinco) anos.
+**Art. 2°.** O descumprimento do previsto no artigo 1° desta Lei, acarretará a impossibilidade da entidade receber subvenções, a qualquer título, do Estado de Rondônia pelo prazo de 5 (cinco) anos.
 
 **Parágrafo único.** A punição prevista no caput deste artigo será imposta após regular procedimento administrativo na qual seja assegurada a ampla defesa e o contraditório.
 

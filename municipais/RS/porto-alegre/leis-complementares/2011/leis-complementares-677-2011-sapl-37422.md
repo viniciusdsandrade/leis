@@ -7,11 +7,11 @@ data: "2011-07-19"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1010040110/2011 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_677_20110719_1.html\" target=\"_blank\" >Norma_677_20110719_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1010040110/2011 Norma_677_20110719_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_677_20110719_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37422"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37422/lei_complementar_no_677.pdf"
 sha256_fonte: "42ae1d68d39d20a1836c933553ea4fb13d508432564a9b54b12040323e4fdaf1"
-sha256_texto: "fe976074775e0f7fe895aefa4b04cfc0fe6ddf26ec6be32dd48d9f60b8646908"
+sha256_texto: "957f4e5e2b57184cf3986fdcdaa783b0e2052b05fb38ca0b409056b7b800b5cb"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,13 +19,13 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 677, DE 19 DE JULHO DE 2011 .
 
-Altera os arts. 4º e 44 e o Anexo I e in cl ui arts. 36 -A, 37-A e 43-A na Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores, criando o grupo ESM – Es- pecialidade Médica e as classes d e cargos de provi mento efetivo de Médi co Espe ci a- lista e de Méd ico Clínico Geral, extin- guindo a classe d e cargos de provimen to efeti vo de Médico e dan do o utras provi- dências; altera o art. 37 da Lei Compl e- mentar nº 1 33, de 3 1 de dezembro de 1985, e altera ções p osteriores; revoga o
+Altera os arts. 4º e 44 e o Anexo I e in cl ui arts. 36 -A, 37-A e 43-A na Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores, criando o grupo ESM – Especialidade Médica e as classes d e cargos de provi mento efetivo de Médi co Espe ci a- lista e de Méd ico Clínico Geral, extinguindo a classe d e cargos de provimen to efeti vo de Médico e dan do o utras providências; altera o art. 37 da Lei Compl e- mentar nº 1 33, de 3 1 de dezembro de 1985, e altera ções p osteriores; revoga o
 
 art. 1º e altera o art. 2º da Lei nº 10.959, de 7 de outubro de 2010, e alterações po s- teriores; e dá outras providência s.
 
 O PREF EITO MUN ICIPAL DE PO RTO ALEGRE Faço sab er que a Câmara Municipa l aprovo u e eu, no uso das atribuições que me c onfere o inciso II do artigo 94 da Lei Or gâ nica d o Municíp io, sanc iono a se guinte Lei Comp lementar:
 
-**Art. 1º** No art. 4º da Lei nº 6.309, de 28 de dezembro de 1988, e al- terações posteriores, fica incluída express ão no caput, e fica incluído inc. X I no
+**Art. 1º** No art. 4º da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores, fica incluída express ão no caput, e fica incluído inc. X I no
 
 parágrafo único, conforme se gue :
 
@@ -65,7 +65,7 @@ Pará grafo ún ico. Para efeito do reenquadramento a q ue se refere o caput des
 
 ES – EXECUTIVO E ASSESSORAMENTO SUPERIO R NÚMERO DE DENOM INAÇÃ O DE CLASSE IDENT IF ICA ÇÃO CARGOS CÓD IGO REFERÊNCIAS Médico Clí nico Geral ES -1.24.EXMed A, B, C, D 300
 
-**§ 1º** As especificações da clas se dos cargos de Médico Clínico Ge- ral, constant es do Ane xo I desta Le i Complement ar, ficam incluíd as na letra b do Ane xo I da Le i nº 6.309, de 1988, e alt erações p osteriores.
+**§ 1º** As especificações da clas se dos cargos de Médico Clínico Geral, constant es do Ane xo I desta Le i Complement ar, ficam incluíd as na letra b do Ane xo I da Le i nº 6.309, de 1988, e alt erações p osteriores.
 
 **§ 2º** Fic a est abelecid o o va lor do venc ime nto básico da c lasse de cargos criada no capu t deste art igo em conformidade com o Ane xo II desta Lei Compleme ntar, o qual será re ajustado sempre que forem reajustados os ve nc i- me ntos, os salários e os proventos dos servidores públicos mun ic ipais.
 
@@ -87,7 +87,7 @@ c) suplementar ou complement ar, p ara int e grante do magistér io m u- nicip a
 
 **Art. 9º** O regime de trab alho d os detento res d e cargos e fet ivos das
 
-classes d e cargos de M édico Clí nico Geral e de Méd ico Esp ecialista re ger -se-á pela s disposiçõ es d est a Lei Compleme ntar e da Lei nº 6.3 09, de 1988, e alter a- ções posteriores.
+classes d e cargos de M édico Clí nico Geral e de Méd ico Esp ecialista re ger -se-á pela s disposiçõ es d est a Lei Compleme ntar e da Lei nº 6.3 09, de 1988, e alter ações posteriores.
 
 **Art. 10.** O regime norma l d e trabalho das c la ss es de car go s de M é- dico Clí nico Geral e de Méd ico Especialista de qu e trata e sta Le i C ompleme ntar é de 20 (vint e) horas sem anais, cumprido no exercício das atribuições próprias do cargo d e provimento efet ivo .
 
@@ -99,13 +99,13 @@ classes d e cargos de M édico Clí nico Geral e de Méd ico Esp ecialista re ge
 
 **Parágrafo único.** Os p lantõ es re fer idos no caput deste art igo pod e- rão ser rea lizad os co m 2 (do is) plantões semana is fixos de 12 (doze) horas e, como complementação mensa l d a jornad a, com p lantões d e 1 2 (doze) ho ras em finais de semana ou conforme a nece ss idad e da esca la do serviço.
 
-**Art. 13.** O ser vido r que tiver jornada d e 40 (quarenta) ho ras sem a- nais pod erá realizá- la com 3 (três) plantões sema nais fixos d e 12 (do ze) horas e, como complementação mensa l d a jornad a, com p lantões de 1 2 (doze) ho ras e m finais de semana ou conforme a nece ss idad e da esca la do se rviço.
+**Art. 13.** O ser vido r que tiver jornada d e 40 (quarenta) ho ras sem a- nais pod erá realizá-la com 3 (três) plantões sema nais fixos d e 12 (do ze) horas e, como complementação mensa l d a jornad a, com p lantões de 1 2 (doze) ho ras e m finais de semana ou conforme a nece ss idad e da esca la do se rviço.
 
 **Art. 14.** Em qu alquer caso, os plantõ es de 12 (do ze) ho ras poderão ser divid idos em plantões de 6 (seis) horas, co nforme a necessid ade ou o modelo da escala.
 
 **Art. 15.** Em qu alquer caso, a carga horária co ntratua l das classes de Médico Especialista e Méd ico Clí nic o Geral não computada nos plantões norma is d e trabalho e não e xcedente a 24 (vint e e quatro ) horas deverá ser real i- zada de acordo com a necessid ade de serviço.
 
-**Art. 16.** Fica incluído art. 36 -A na Lei nº 6.309, de 1988, e alter a- ções posteriores, co nforme segu e:
+**Art. 16.** Fica incluído art. 36 -A na Lei nº 6.309, de 1988, e alter ações posteriores, co nforme segu e:
 
 “Art. 36 -A. O regime especial de trabalho dos cargos d e Médico Esp ecia list a e de Méd ico Clínico Geral será:
 
@@ -115,7 +115,7 @@ II – de tempo integra l; ou
 
 III – de dedicação exclus iva.”
 
-**Art. 17.** Fica incluído art. 37 -A na Lei nº 6.309, de 1988, e alter a- ções posteriores, conforme segu e:
+**Art. 17.** Fica incluído art. 37 -A na Lei nº 6.309, de 1988, e alter ações posteriores, conforme segu e:
 
 “Art. 3 7-A. O regime espec ial de trabalho su plem entar é prest ad o em 30 (trinta) horas s emana is.”
 
@@ -129,7 +129,7 @@ II – 50% (cinqu enta p or cento), para o re gime e sp ecia l d e trabalho de t
 
 III – 100 % (cem po r cento), para o regime especial de trabalho de ded icação exc lusiva.” (N R)
 
-**Art. 19.** Fica a lterado o art. 4 4 da Lei nº 6.309, de 1988, e alter a- ções posteriores, co nforme segu e:
+**Art. 19.** Fica a lterado o art. 4 4 da Lei nº 6.309, de 1988, e alter ações posteriores, co nforme segu e:
 
 “Art. 44. A prestação de regime especial de trabalho supleme nt ar, de tempo integral ou de dedicaç ão exc lusiva é incompatíve l com o exercíc io cumulativo de ou tro s cargos, e xceto com os de magist ér io e os da área d a saúde com profissão regu lamentada, desd e que atend idas as co ndições de acumulação, o limite d e 60 (ses se nt a) horas semana is e, em especial, a compatibilidade hor á- ria.” (N R)
 
@@ -145,11 +145,11 @@ I – 45% (quarenta e c inco por cento) do ve ncimento básico, em caso de o ser
 
 II – 75% (setenta e cinco po r cento) do venc ime nto básico , em caso de o servid or ser co nvocado p ara prestar regim e especial de trabalho sup leme n- tar; ou
 
-III – 100% (cem por cento) do ve ncim ent o b ásico, em caso de o ser- vidor ser co nvocado para prestar regime esp ecia l d e trabalho de tempo inte gra l ou de dedicação exc lus iva.
+III – 100% (cem por cento) do ve ncim ent o b ásico, em caso de o servidor ser co nvocado para prestar regime esp ecia l d e trabalho de tempo inte gra l ou de dedicação exc lus iva.
 
 **Art. 22.** Fica ved ada a incid ênc ia de q uaisquer outras gr at ific ações ou va nt agens sobre a G IM, b em como a utilização dessa como base de c álculo para quaisquer outras grat ificações o u vant age ns.
 
-**Art. 23.** No cálculo da grat ificação natalina e do terço co nstitu cio- nal de férias, a GIM s erá paga proporcionalme nt e, de acordo com o nú mero de mese s de efet ivo exercí cio do servidor, sobre os valo res est abelecidos no art. 18 desta Le i Co mplementar.
+**Art. 23.** No cálculo da grat ificação natalina e do terço co nstitu cional de férias, a GIM s erá paga proporcionalme nt e, de acordo com o nú mero de mese s de efet ivo exercí cio do servidor, sobre os valo res est abelecidos no art. 18 desta Le i Co mplementar.
 
 **Art. 24.** A p ercepção da GIM é incompatí ve l com a percepção da Gratificação de Incent ivo Técnico (GIT), inst ituída pela Lei nº 7.690, de 31 de dezembro de 1995 , e alteraçõ es posteriores.
 
@@ -157,15 +157,15 @@ III – 100% (cem por cento) do ve ncim ent o b ásico, em caso de o ser- vidor 
 
 **Parágrafo único.** Para efeitos deste artigo, a grat ificação terá c o- mo b ase de cálculo a média d os percentuais previstos no art. 18 desta Lei Co m- plementar, dos 6 (seis) mese s a nt er iores ao afastam ento.
 
-**Art. 2** 6. A GIM ser á co ncedida ao s ser vidores inat ivos que co m- provarem ter exercido , a qualquer tempo, regime espec ial de trab alho de tempo int egra l ou de d edicaç ão exclus iva, ou a carga horár ia sema nal de trabalho esta- belecida para os c ar gos previstos nest a Lei Complement ar, p elo prazo de 5 (ci n- co) anos consecutivo s ou 10 (dez) anos intercalados.
+**Art. 2** 6. A GIM ser á co ncedida ao s ser vidores inat ivos que co m- provarem ter exercido , a qualquer tempo, regime espec ial de trab alho de tempo int egra l ou de d edicaç ão exclus iva, ou a carga horár ia sema nal de trabalho estabelecida para os c ar gos previstos nest a Lei Complement ar, p elo prazo de 5 (ci n- co) anos consecutivo s ou 10 (dez) anos intercalados.
 
 **Art. 27.** Para efeitos de incorporação da GIM, serão considerados int egra lmente os período s ant er iores de p ercepção da G IT, inst itu ída pela Lei nº 7.690, de 1995, e alterações p osteriores.
 
 **Art. 28.** Fica alterado o art. 2º da Le i nº 10.959, de 7 de outubro de 201 0, e alterações posteriores, co nforme s egue:
 
-“Art. 2 º O abo no sa lar ial inst ituído po r esta Lei Compleme ntar é exc lus ivo dos M édicos ser vido res públicos munic ipaliz ado s que, mediant e co n- vênio ou termo d e cessão firmad o entre o Governo Federa l ou o Go verno Est a- dual e o Município de Porto Alegr e, em virtude d a impla nt ação do Sistema Ú n i- co de S aúde, desempenham suas at ivid ades em ó rgãos da SMS, da Administr a- ção Centraliz ada.” (NR)
+“Art. 2 º O abo no sa lar ial inst ituído po r esta Lei Compleme ntar é exc lus ivo dos M édicos ser vido res públicos munic ipaliz ado s que, mediant e co n- vênio ou termo d e cessão firmad o entre o Governo Federa l ou o Go verno Est a- dual e o Município de Porto Alegr e, em virtude d a impla nt ação do Sistema Ú n i- co de S aúde, desempenham suas at ivid ades em ó rgãos da SMS, da Administr ação Centraliz ada.” (NR)
 
-**Art. 29.** Observad as as p eculiaridad es da Autarquia Previde nciária, aplicam-se ao s dete ntores de car gos d a cla sse de Médico do Quadro d e Cargos de Provimento Efet ivo do Departamento Munic ip al de Pre vidê ncia d os Servid o- res P úblicos do Município d e Porto ale gr e – PRE VIMPA –, que integr a os Ane- xos I e II da Lei nº 8.986, de 2 d e outu bro de 2002, e alt erações posteriores, t o- das as d isp osições que ver sam sobre matéria d e natu reza p ecuniár ia, maté r ia de natu reza p revide nciária, as sim como as qu e se referem à carga horár ia e a reg i- mes de trabalho estab elec idos por esta Le i Co mplementar.
+**Art. 29.** Observad as as p eculiaridad es da Autarquia Previde nciária, aplicam-se ao s dete ntores de car gos d a cla sse de Médico do Quadro d e Cargos de Provimento Efet ivo do Departamento Munic ip al de Pre vidê ncia d os Servid o- res P úblicos do Município d e Porto ale gr e – PRE VIMPA –, que integr a os Anexos I e II da Lei nº 8.986, de 2 d e outu bro de 2002, e alt erações posteriores, t o- das as d isp osições que ver sam sobre matéria d e natu reza p ecuniár ia, maté r ia de natu reza p revide nciária, as sim como as qu e se referem à carga horár ia e a reg i- mes de trabalho estab elec idos por esta Le i Co mplementar.
 
 **Art. 30.** As despesa s decorrentes d esta Lei Comp leme ntar co rrerão à conta das dotações orç amentária s próp rias d a SMS.
 
@@ -195,13 +195,13 @@ ATRIBUIÇÕES DO CARGO
 
 a) Descriç ão Sint ét ic a: p restar as sistência médico -cirú rgica e pre- vent iva, de acordo com a especia lidade méd ica; dia gnost icar e tratar das doe n- ças do corpo hu mano em ambu latórios, es cola s, hospit ais ou órgãos afins; faz er inspeção de saúde em ser vido res municip ais, b em como em candid atos a ingr e s- so no serviço público mu nicipa l;
 
-b) Descriç ão A nalít ica : d irigir eq uipes e prestar socorros urgentes ; efetu ar exames médicos, fazer dia gnóst icos, p rescrever e ministr ar tratamento para d ivers as d oenças, perturb ações e lesões do organismo huma no e aplicar os métodos da medicina preve nt iva; providenc iar ou realiz ar tratame nto especiali- zado; praticar intervenções c irúrgica s; ministrar aulas e participar de reuniões médica s, cursos e palestr as sob re medicina preve nt iva nas ent idades assiste n- cia is e comu nit ár ias; preencher e visar map as de prod ução e fichas méd icas c om diagnóst ico e tr atamento; trans fer ir, pess oalment e, a re sp ons abilidade do ate n- dime nto e do acomp anham ento aos titular es de plant ão ; atend er aos caso s urge n- tes d e pacient es int er nados, nos imp edim entos dos titulares de pla ntão ; pree n- cher os boletins de socorro urge nte, me smo os provisórios, com d iagnóst ico prová vel ou incomp leto dos doentes at end idos nas salas de primeiros soco rros; su pervis ionar e orie nt ar os trabalhos d os esta giár ios e inter nos, pree ncher as f i- chas do s do entes ate nd ido s a d o micí lio; preenc her relatórios comprobatórios de ate ndime nto; proceder ao registro do s perte nces do s do ente s ou acidentado s em estado de inconsc iê nc ia ou que ve nham a fa lecer; atend er a co nsultas méd icas em amb ulatórios, hospit ais ou outros estabelecime ntos púb licos mu nicipais; examinar funcionár ios para fins de lic enç a, read aptação, aposentado ria e re ve r- são; exa minar candidatos a au xí lios; fazer inspeção médica para fins de ingre s- so ; fazer vis itas d omiciliares p ara fins de conces são de lic enças a fu nc ionár ios, faze ndo diagnó st icos e recomenda ndo a terapêutica; prescre ver regimes d iet ét i- cos; prescrever e xam es laboratoriais; ince nt ivar a vac inação e indicar med idas de higiene pessoa l; emit ir laudos; resp onsabilizar -se por equipes au xiliares ne- cessár ias à execu ção d as at ividad es p róprias d o cargo ; e e xe cutar tarefa s afins, inclu sive as editadas no respect ivo regula mento da p ro fis são.
+b) Descriç ão A nalít ica : d irigir eq uipes e prestar socorros urgentes ; efetu ar exames médicos, fazer dia gnóst icos, p rescrever e ministr ar tratamento para d ivers as d oenças, perturb ações e lesões do organismo huma no e aplicar os métodos da medicina preve nt iva; providenc iar ou realiz ar tratame nto especializado; praticar intervenções c irúrgica s; ministrar aulas e participar de reuniões médica s, cursos e palestr as sob re medicina preve nt iva nas ent idades assiste n- cia is e comu nit ár ias; preencher e visar map as de prod ução e fichas méd icas c om diagnóst ico e tr atamento; trans fer ir, pess oalment e, a re sp ons abilidade do ate n- dime nto e do acomp anham ento aos titular es de plant ão ; atend er aos caso s urge n- tes d e pacient es int er nados, nos imp edim entos dos titulares de pla ntão ; pree n- cher os boletins de socorro urge nte, me smo os provisórios, com d iagnóst ico prová vel ou incomp leto dos doentes at end idos nas salas de primeiros soco rros; su pervis ionar e orie nt ar os trabalhos d os esta giár ios e inter nos, pree ncher as f i- chas do s do entes ate nd ido s a d o micí lio; preenc her relatórios comprobatórios de ate ndime nto; proceder ao registro do s perte nces do s do ente s ou acidentado s em estado de inconsc iê nc ia ou que ve nham a fa lecer; atend er a co nsultas méd icas em amb ulatórios, hospit ais ou outros estabelecime ntos púb licos mu nicipais; examinar funcionár ios para fins de lic enç a, read aptação, aposentado ria e re ve r- são; exa minar candidatos a au xí lios; fazer inspeção médica para fins de ingre s- so ; fazer vis itas d omiciliares p ara fins de conces são de lic enças a fu nc ionár ios, faze ndo diagnó st icos e recomenda ndo a terapêutica; prescre ver regimes d iet ét i- cos; prescrever e xam es laboratoriais; ince nt ivar a vac inação e indicar med idas de higiene pessoa l; emit ir laudos; resp onsabilizar -se por equipes au xiliares ne- cessár ias à execu ção d as at ividad es p róprias d o cargo ; e e xe cutar tarefa s afins, inclu sive as editadas no respect ivo regula mento da p ro fis são.
 
 CONDIÇÕES DE TRABALHO
 
 a) Gera l: car ga ho rária normal de trab alho de 2 0 (vinte) horas s e- ma nais, podendo ser cu mprida com 1 (um) plant ão fixo s ema nal de 12 (doze)
 
-horas e, como comp lementa ção mensal da jornada, com p la ntões de 12 (doze) horas em fina is de sema na ou conforme a ne cess id ade da esca la do serviço, nos órgão s de lotação dos servidores na Secretaria Munic ipal d e Sa úde. a.1) carga ho rária de 30 (trinta) ho ras s emana is, mediante convoc a- ção p ara regime espec ial de trabalho supleme ntar, podendo ser p restada sob o regim e de pla ntões, a serem rea l izad os na forma de 2 (dois) sem ana is fixos de 12 (doze) horas e, como complement ação me ns al da jornada, com plantões de 12 (doze) horas em fina is de sema na ou conforme a nece ss idade da esca la do ser v i- ço, nos órgãos de lotação dos servid ores na Secretaria Munic ipal de Sa ú de. a.2) carga horária de 40 (quarenta) horas sema nais, havend o convo- cação para regime de tempo int egra l ou de ded icação exclus iva, pod endo ser prestada so b o regime de plantões na forma de 3 (três) semana is fixos de 1 2 (d o- ze) ho ras e, como comp lementa ção mensal da jornada, com p lantõe s de 12 (d o- ze) ho ras em finais d e sema na ou conforme a neces s idade da esc ala do serviço, nos órgãos d e lotação dos servidores na Secretar ia Municipal de Saúde.
+horas e, como comp lementa ção mensal da jornada, com p la ntões de 12 (doze) horas em fina is de sema na ou conforme a ne cess id ade da esca la do serviço, nos órgão s de lotação dos servidores na Secretaria Munic ipal d e Sa úde. a.1) carga ho rária de 30 (trinta) ho ras s emana is, mediante convoc ação p ara regime espec ial de trabalho supleme ntar, podendo ser p restada sob o regim e de pla ntões, a serem rea l izad os na forma de 2 (dois) sem ana is fixos de 12 (doze) horas e, como complement ação me ns al da jornada, com plantões de 12 (doze) horas em fina is de sema na ou conforme a nece ss idade da esca la do ser v i- ço, nos órgãos de lotação dos servid ores na Secretaria Munic ipal de Sa ú de. a.2) carga horária de 40 (quarenta) horas sema nais, havend o convocação para regime de tempo int egra l ou de ded icação exclus iva, pod endo ser prestada so b o regime de plantões na forma de 3 (três) semana is fixos de 1 2 (d o- ze) ho ras e, como comp lementa ção mensal da jornada, com p lantõe s de 12 (d o- ze) ho ras em finais d e sema na ou conforme a neces s idade da esc ala do serviço, nos órgãos d e lotação dos servidores na Secretar ia Municipal de Saúde.
 
 RECRUTAMENTO
 
@@ -233,7 +233,7 @@ b) Descriç ão A nalít ica : d irigir eq uipes e prestar socorros urgentes ; e
 
 CONDIÇÕES DE TRABALHO
 
-a) Gera l: car ga ho rária normal de trab alho de 2 0 (vinte) horas s e- ma nais, podendo ser cu mprida com 1 (um) plant ão fixo sema nal de 12 (doze) horas e, como comp lementa ção mensal da jornada, com p la ntões de 12 (do ze) horas em fina is de sema na ou conforme a ne cess id ade da esca la do serviço, nos órgão s de lotação dos servidores na Secretaria Munic ipal d e Sa úde. a.1) carga ho rária de 30 (trinta) ho ras s emana is, mediante co nvoc a- ção p ara regime espec ial de trabalho supleme ntar, podendo ser p restada sob o regim e de pla ntões, a serem rea l izad os na forma de 2 (dois) pla ntõe s se ma nais fixos d e 12 (do ze) ho ras e, como complementação mensa l da jornada, com pla n- tões de 12 (doze) horas em finais de semana ou co nforme a neces sid a de da esca- la do serviço , nos órgãos de lotação dos servidores na S ecret aria Municipa l de Saú de. a.2) carga horária de 40 (quarenta) horas sema nais, havend o convo- cação para regime de tempo int egra l ou de ded icação exclus iva, pod endo ser
+a) Gera l: car ga ho rária normal de trab alho de 2 0 (vinte) horas s e- ma nais, podendo ser cu mprida com 1 (um) plant ão fixo sema nal de 12 (doze) horas e, como comp lementa ção mensal da jornada, com p la ntões de 12 (do ze) horas em fina is de sema na ou conforme a ne cess id ade da esca la do serviço, nos órgão s de lotação dos servidores na Secretaria Munic ipal d e Sa úde. a.1) carga ho rária de 30 (trinta) ho ras s emana is, mediante co nvoc ação p ara regime espec ial de trabalho supleme ntar, podendo ser p restada sob o regim e de pla ntões, a serem rea l izad os na forma de 2 (dois) pla ntõe s se ma nais fixos d e 12 (do ze) ho ras e, como complementação mensa l da jornada, com pla n- tões de 12 (doze) horas em finais de semana ou co nforme a neces sid a de da escala do serviço , nos órgãos de lotação dos servidores na S ecret aria Municipa l de Saú de. a.2) carga horária de 40 (quarenta) horas sema nais, havend o convocação para regime de tempo int egra l ou de ded icação exclus iva, pod endo ser
 
 prestada so b o regim e de plantões, na forma de 3 (três) pla ntões fixos de 1 2 (d o- ze) ho ras e, como comp lementa ção mensal da jornada, com p lantõe s de 12 (d o- ze) ho ras em finais d e sema na ou conforme a neces s idade da escala do serviço, nos órgãos d e lotação dos servidores na Secretar ia Municipal de Saúde.
 

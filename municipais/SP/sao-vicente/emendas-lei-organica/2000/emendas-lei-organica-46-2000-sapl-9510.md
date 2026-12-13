@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saovicente.sp.leg.br/norma/9510"
 fonte_texto: "https://sapl.saovicente.sp.leg.br/media/sapl/public/normajuridica/2000/9510/emenda_46.pdf"
 sha256_fonte: "ef1947eba52709ba74cea3e9b13e29a37e4859c85993fc7aca2854c86a0b1a49"
-sha256_texto: "311d4256ba022a4fa8e3f9a4da36928b0c0c1472eccb48ef3e23579a75fd017f"
+sha256_texto: "67c302e402831d5e7111026c030e2fa1ab80a2672ffc91a8bbb4c000a383f04c"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-15"
 
 Câmara Municopal de São Viconto
 
-A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUI- ÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
+A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
 
 EMENDA N.° 46 À LEI ORGÂNICA Altera a redação do art. 11 da Lei Orgânica do Municipio, que dispõe sobre a realização da sessão solene de posse. Autoria: Vereador Roberto Rocha • - Passa a ter a seguinte redação o art. 11 e parágrafos da Lei
 
@@ -31,7 +31,7 @@ EMENDA N.° 46 À LEI ORGÂNICA Altera a redação do art. 11 da Lei Orgânica d
 
 Camara Municipal de Sao Viconte
 
-**§ 2.°** - No ato da posse os Vereadores devem desincompa- tibilizar-se e, na mesma ocasião e ao término do mandato, fazer declaração de seus bens, a qual será transcrita em
+**§ 2.°** - No ato da posse os Vereadores devem desincompatibilizar-se e, na mesma ocasião e ao término do mandato, fazer declaração de seus bens, a qual será transcrita em
 
 livro próprioẠại
 

@@ -176,7 +176,7 @@ UTAS
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 Película Protetora sem Ardor - Derma Protect
 
@@ -894,7 +894,7 @@ LUVA DE PROCEDIMENTO NÃO CIRÚRGICO PURPLE NITRILE\* MAX
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0630398259
 
-Colli-Pee (FV-5000 series)
+Colli-Pee™ (FV-5000 series)
 
 25351.114023/2018-89 / 80102512072
 

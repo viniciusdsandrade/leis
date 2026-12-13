@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36712"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36712/36712_texto_integral.pdf"
 sha256_fonte: "bd29e5840eb939be3f60e2bd6d45908db807cc2d3f98214943d5102bc1a53389"
-sha256_texto: "b85a71a1a149355bd9b8a071df3ef6b7107bee2602a9f9eca5b06eb39a082b8c"
+sha256_texto: "e38a90bbf1094a99e6a2ffc2fbc7ccc12f78183ad2199471c9fe3ebe3720bbbe"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 “Art. 3º - ...............................................................................
 
-**§ 1º** Nos casos de lançamento do Imposto Sobre Serviços de Qualquer Natureza feitos por homologação, a partir da competência de junho/2008 a declaração dos valores não recolhidos, para ﬁ ns de parcelamento será feita, exclusivamente, via declaração mensal de serviço -DMS, conforme artigo 11 da Lei nº 13.208/2007, e, por meio do Sistema NFS- e Campinas, a partir da data de seu credenciamento, conforme prevê o artigo 6º da Instrução Normativa DRM/SMF nº 001, de 21 de fevereiro de 2011. (NR)
+**§ 1º** Nos casos de lançamento do Imposto Sobre Serviços de Qualquer Natureza feitos por homologação, a partir da competência de junho/2008 a declaração dos valores não recolhidos, para fins de parcelamento será feita, exclusivamente, via declaração mensal de serviço -DMS, conforme artigo 11 da Lei nº 13.208/2007, e, por meio do Sistema NFS- e Campinas, a partir da data de seu credenciamento, conforme prevê o artigo 6º da Instrução Normativa DRM/SMF nº 001, de 21 de fevereiro de 2011. (NR)
 
 **§ 2º** A obrigatoriedade prevista no § 1º deste artigo não se estende aos contribuintes estabelecidos fora do Município de Campinas, até a criação de normas regulamentadoras”. (NR) ...........................................................................................
 
@@ -33,7 +33,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 “Art. 9º - ................................................................................ ...............................................................................................
 
-**§ 3º** Nos parcelamentos entre 61 (sessenta e um) e 120 (cento e vinte) parcelas haverá incidência de encargos ﬁ nanceiros de 8% (oito por cento) de juros ao ano, além dos demais acréscimos”. (NR)
+**§ 3º** Nos parcelamentos entre 61 (sessenta e um) e 120 (cento e vinte) parcelas haverá incidência de encargos financeiros de 8% (oito por cento) de juros ao ano, além dos demais acréscimos”. (NR)
 
 **Art. 3º** Fica alterado o inciso II e revogado o inciso III do artigo 11 da Lei nº 12.838, de 10 de janeiro de 2007, que passa a vigorar com a seguinte redação:
 

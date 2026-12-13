@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "3",
+  "data": "1948-01-05",
+  "data_publicacao": "1948-01-05",
+  "titulo": "Lei nº 3, de 5 de janeiro de 1948",
+  "slug": "leis-ordinarias-3-1948",
+  "arquivo_sil": "lei3-1948-atual.doc",
+  "ementa_sil": "Fixa o subsídio e a representação mensais do Prefeito do Município de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/3/1948",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101529dd5296c12a4",
+  "sil_id_doc_da_norma": "2c907f76515d93b101529dd5296c12a4",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1948/leis-ordinarias-3-1948.md",
+  "sha256": "02f5fe23ef60577a77e62f9b5ed449297d9ddf876e739c8bd34fe61903e6e636",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-3-1948.doc",
+  "sha256_fonte": "178cf5600e02d463fd74bc64dc67b2f7b42572fde5eeffd824ed86cf9f89b5b1",
+  "sha256_corpo": "fd9e52091531fcedeaeb66abfd96926fa81b8ea028b70ff9a041a0749a8b72a3",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-09T17:01:45.942688",
+  "anexos": [
+    {
+      "nome": "lei0003 - promulgada.doc",
+      "sil_id_doc_da_norma": "2c907f761f7f02bf011f8424b5c10071",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761f7f02bf011f8424b5c10071",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei0003-promulgada.doc",
+      "sha256_fonte": "633f78478045271ea7915ec2f20214879de6873696f0ad65a82bd3bef0af9928",
+      "bytes": 20480
+    },
+    {
+      "nome": "lei0003 - sancionada.doc",
+      "sil_id_doc_da_norma": "2c907f761f7f02bf011f8424cca50073",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761f7f02bf011f8424cca50073",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei0003-sancionada.doc",
+      "sha256_fonte": "8ce414f17a48a36e3c11a762556c12d1105ff0a91b9e5b6e9de3e3bf530743d2",
+      "bytes": 20480
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

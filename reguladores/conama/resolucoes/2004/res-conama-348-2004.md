@@ -25,7 +25,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe s�
 
 **Art. 1o** O art. 3o, item IV, da Resolução CONAMA no 307, de 5 de julho de 2002, passa a vigorar com a seguinte redação: “Art. 3o..................................................................................
 
-IV - Classe “D”: são resíduos perigosos oriundos do processo de construção, tais como tintas, solventes, óleos e outros ou aqueles contaminados ou prejudiciais à saúde oriun- dos de demolições, reformas e reparos de clínicas radiológicas, instalações industriais e outros, bem como telhas e demais objetos e materiais que contenham amianto ou outros produtos nocivos à saúde”.
+IV - Classe “D”: são resíduos perigosos oriundos do processo de construção, tais como tintas, solventes, óleos e outros ou aqueles contaminados ou prejudiciais à saúde oriundos de demolições, reformas e reparos de clínicas radiológicas, instalações industriais e outros, bem como telhas e demais objetos e materiais que contenham amianto ou outros produtos nocivos à saúde”.
 
 **Art. 2o** Esta Resolução entra em vigor na data de sua publicação.
 

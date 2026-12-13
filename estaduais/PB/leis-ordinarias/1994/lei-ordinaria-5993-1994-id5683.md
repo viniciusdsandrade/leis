@@ -17,13 +17,13 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 993 , de 06 de dezembro de 1994
 
-Denomina de VOVOZÂO, o Ginásio Polies- portivo, localizado no município de Espe- rança-Pb, e dá outras providências .
+Denomina de VOVOZÂO, o Ginásio Poliesportivo, localizado no município de Esperança-Pb, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica denominado de "VOVOZÂO", o Ginásio Polies- portivo, localizado no município de Esperança-Pb , e dá outras pro- vidências.
+**Art. 19** - Fica denominado de "VOVOZÂO", o Ginásio Poliesportivo, localizado no município de Esperança-Pb , e dá outras providências.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se todas as disposições em contrário.
 

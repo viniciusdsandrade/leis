@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1709, DE 15 DE JANEIRO DE 2007. Estabelece os cargos de segunda chamada nos exa- mes e provas para os alunos de estabelecimentos de ensino fundamental e médio.
+LEI N° 1709, DE 15 DE JANEIRO DE 2007. Estabelece os cargos de segunda chamada nos exames e provas para os alunos de estabelecimentos de ensino fundamental e médio.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º.** Conceder-se-á segunda chamada de exames e provas, a alunos de estabelecimentos estadu- ais de ensino fundamental e médio, que, tendo faltado à primeira, a requeiram no prazo de 8 (oito) dias, contados da data do exame ou prova, mediante a comprovação de: 1 - doença;
+**Art. 1º.** Conceder-se-á segunda chamada de exames e provas, a alunos de estabelecimentos estaduais de ensino fundamental e médio, que, tendo faltado à primeira, a requeiram no prazo de 8 (oito) dias, contados da data do exame ou prova, mediante a comprovação de: 1 - doença;
 
 II - gala;
 

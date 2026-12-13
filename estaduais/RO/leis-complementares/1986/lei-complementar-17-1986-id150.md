@@ -189,7 +189,7 @@ Art. 13-0 Quadro do Magistério com põe-se de série de classe codificada nesta
 
 GOVERNADORIA
 
-são acessíveis a todos os brasileiros, respeitadas as exigências fi xadas em lei.
+são acessíveis a todos os brasileiros, respeitadas as exigências fixadas em lei.
 
 § l2 - SÓ pode ser promovido em cargos de magistério, quem satifazer os seguintes requisitos:
 

@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.199 , de 24 de novembro de 1989
 
-Reajusta vencimentos, representações,gra- tificações e proventos dos servidores do Quadro de Pessoal da Secretaria do Tribunal de Contas do Estado da Paraíba e dá outras providências.
+Reajusta vencimentos, representações,gratificações e proventos dos servidores do Quadro de Pessoal da Secretaria do Tribunal de Contas do Estado da Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os valores dos níveis iniciais de vencimentos e as representações dos cargos e funções, bem como as gratificações dos servidores do Quadro de Pessoal da Secretaria Geral do Tribunal de Con- tas do Estado da Paraíba são reajustados de acordo com os anexos de I a X da presente Lei.
+**Art. 10** - Os valores dos níveis iniciais de vencimentos e as representações dos cargos e funções, bem como as gratificações dos servidores do Quadro de Pessoal da Secretaria Geral do Tribunal de Contas do Estado da Paraíba são reajustados de acordo com os anexos de I a X da presente Lei.
 
-**Art. 20** - Os proventos dos funcionários aposentados são reajustados nos mesmos percentuais concedidos aos servidores em ativi- dades, respeitadas as disposições do Art. 34, parágrafo 30, da Consti- tuição do Estado.
+**Art. 20** - Os proventos dos funcionários aposentados são reajustados nos mesmos percentuais concedidos aos servidores em atividades, respeitadas as disposições do Art. 34, parágrafo 30, da Constituição do Estado.
 
 **Art. 30** - ~ fixado em NCz$ 38,00 (trinta e oito cruzados novos), o valor da cota correspondente ao auxílio família.
 
-**Art. 40** - Fica instituído, a partir de janeiro de 1990, o reajuste trimestral para os níveis de retribuição dos servidores,ati- vos e inativos, do Quadro Permanente da Secretaria Geral do Tribunal de Contas do Estado, em percentual correspondente a setenta por cento(70%) da variação acumulada do Indice de Preços ao Consumidor \IPC) apurado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE),ou outro que lhe venha substituir.
+**Art. 40** - Fica instituído, a partir de janeiro de 1990, o reajuste trimestral para os níveis de retribuição dos servidores,ativos e inativos, do Quadro Permanente da Secretaria Geral do Tribunal de Contas do Estado, em percentual correspondente a setenta por cento(70%) da variação acumulada do Indice de Preços ao Consumidor \IPC) apurado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE),ou outro que lhe venha substituir.
 
 /nvs
 
@@ -41,15 +41,15 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta 
 
 Art. 5Q - Será concedido, mensalmente, anteci- paçao dos reajustes trimestrais, em índice correspondente a setenta por cento (70%) do IPC do mês imediatamente anterior.
 
-Art. 6Q - Os mecanismos e processos de correção salarial aplicados em relação aos servidores da Secretaria Ge- ral do Tribunal de Contas do Estado, referidos nos Arts. 4º e 5Q, serao no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
+Art. 6Q - Os mecanismos e processos de correção salarial aplicados em relação aos servidores da Secretaria Geral do Tribunal de Contas do Estado, referidos nos Arts. 4º e 5Q, serao no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
 
-**Art. 7º** - As despesas decorrentes da aplicação desta Lei correrao a conta da dotação própria consignada no Or çamento do Estado ao Tribunal de Contas, ficando o Poder Exe- cutivo autorizado a abrir, no corrente exercício, os créditos suplementares que se fizerem necessários.
+**Art. 7º** - As despesas decorrentes da aplicação desta Lei correrao a conta da dotação própria consignada no Or çamento do Estado ao Tribunal de Contas, ficando o Poder Executivo autorizado a abrir, no corrente exercício, os créditos suplementares que se fizerem necessários.
 
 Art. 8Q - Esta Lei entrará em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de lQ de outubro do corrente ano.
 
 Art. 9Q - Fica revogada a Lei nQ 5.193, de 08 de novembro de 1989 e as demais disposições em contrário.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 24 de novembro de 1989; lOlQ da Proclamação da Repú- blica.
+PALÂCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pessoa, 24 de novembro de 1989; lOlQ da Proclamação da República.
 
 \_ç~~~.v TARC!SIO DE MIRANDA BURIJY GOVERNADOR
 

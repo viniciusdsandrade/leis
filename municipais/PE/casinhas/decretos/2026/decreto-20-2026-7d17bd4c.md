@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # DECRETO Nº 20, DE 16 DE ABRIL DE 2026
 
 DECRETO Nº 20, DE 16 DE ABRIL DE 2026
-Declara de utilidade pública para ﬁns de
+Declara de utilidade pública para fins de
 desapropriação um terreno situado no sítio Diogo,
 deste município, com perímetro de 75,215 m e área
 de 307,933m²; e dá outras providências.

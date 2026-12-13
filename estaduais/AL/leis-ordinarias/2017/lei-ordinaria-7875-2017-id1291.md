@@ -19,7 +19,7 @@ LEI Nº 7. 875, DE 05 DE ABRIL DE 2017. Autor: Deputado Tarcizo Sampaio Freire.
 
 INSTITUI A HABILITAÇÃO SOCIAL, PROGRAMA SOCIAL DE FORMAÇÃO, QUALIFICAÇÃO E HABILITAÇÃO PROFISSIONAL DE CONDUTORES DE VEÍCULOS AUTOMOTORES, E DÁ OUTRAS PROVIDÊNCIAS.
 
-**Art. 1º** - Fica instituído, no âmbito do Poder Executivo do Estado de Alagoas, a Habilitação Social, programa social de formação, qualificação e habilitação profissional de condutores de veículos automotores, cuja finalidade é possibilitar o acesso das pessoas de baixo poder aquisitivo, gratuitamente, à obtenção de Autorização para Condução de Ciclomotores - ACC e da primeira Carteira Nacional de Habilitação - CNH nas categorias A ou B, na hipótese de adição de categoria A ou B, bem como a mudança de categorias para C, D ou E, compreendendo- se:
+**Art. 1º** - Fica instituído, no âmbito do Poder Executivo do Estado de Alagoas, a Habilitação Social, programa social de formação, qualificação e habilitação profissional de condutores de veículos automotores, cuja finalidade é possibilitar o acesso das pessoas de baixo poder aquisitivo, gratuitamente, à obtenção de Autorização para Condução de Ciclomotores - ACC e da primeira Carteira Nacional de Habilitação - CNH nas categorias A ou B, na hipótese de adição de categoria A ou B, bem como a mudança de categorias para C, D ou E, compreendendo-se:
 
 I - dispensa do pagamento das taxas relativas aos exames de aptidão física e mental;
 

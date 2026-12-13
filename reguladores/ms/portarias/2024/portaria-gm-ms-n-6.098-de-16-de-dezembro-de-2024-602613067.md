@@ -131,7 +131,7 @@ I - evidenciar as práticas pedagógicas emancipadoras e comprometidas com os di
 
 II - incentivar debates sobre as atuais necessidades de reorientação curricular a partir de um processo formativo e de experiências curriculares inovadoras;
 
-III - possibilitar a atuação do docente pautada na integração entre ensino, serviço e comunidade, na diminuição das distâncias entre teoria e prática, no trabalho colaborativo, no estímulo à produção do conhecimento e no desenvolvimento de metodologias inovadoras no processo de ensino- aprendizagem;
+III - possibilitar a atuação do docente pautada na integração entre ensino, serviço e comunidade, na diminuição das distâncias entre teoria e prática, no trabalho colaborativo, no estímulo à produção do conhecimento e no desenvolvimento de metodologias inovadoras no processo de ensino-aprendizagem;
 
 IV - fortalecer a perspectiva teórico-político-metodológica da educação popular e da educação permanente em saúde, no âmbito da formação de profissionais da saúde e áreas afins; e
 
@@ -171,7 +171,7 @@ V - promover a produção técnico-científica, resultado da experiência de int
 
 VI - propor um plano de melhorias e inovação para os cenários de prática, produzindo evidências, que articulem a dimensão social, epidemiológica, de planejamento e gestão na sua unidade de origem e onde o intercâmbio se efetivará; e
 
-VII - contribuir para a formação multidisciplinar e interdisciplinar dos participantes, através da análise e elaboração de sínteses, com foco na compreensão da determinação social do processo saúde- doença-cuidado, da formação social brasileira, da identidade de gênero e sexualidade.
+VII - contribuir para a formação multidisciplinar e interdisciplinar dos participantes, através da análise e elaboração de sínteses, com foco na compreensão da determinação social do processo saúde-doença-cuidado, da formação social brasileira, da identidade de gênero e sexualidade.
 
 **Art. 10.** A modalidade trabalhador e gestor deverá observar os seguintes critérios:
 

@@ -111,15 +111,15 @@ Dep. Pompilio Evaristo 2° Vice-Presidente Dep. Wilson Martins 1° Secretário D
 
 Assembleia Legislativa
 
-EMENDA CONSTITUCIONAL N° 08, DE 15 DE DEZEMBRO DE 1997. Modifica o art. 147 da Constituição Es- tadual.
+EMENDA CONSTITUCIONAL N° 08, DE 15 DE DEZEMBRO DE 1997. Modifica o art. 147 da Constituição Estadual.
 
 A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do art. 74, §2º, da Constituição do Estado, promulga a seguin te emenda ao texto constitucional:
 
-**Art. 1º** - Passa a vigorar com a seguinte redação o art.147 da Constituição do Estado: "Art. 147 - O Ministério Público junto ao Tribunal de Con- tas do Estado será integrado por três Procuradores, nomeados dentre bacharéis em direito, com os mesmos vencimentos, direitos e deda- ções dos Procuradores de Justiça, mediante prévia aprovação em con- curso público de provas e títulos, realizado com a participação da Ordem dos Advogados do Brasil e observada a ordem de classificação.ồạii
+**Art. 1º** - Passa a vigorar com a seguinte redação o art.147 da Constituição do Estado: "Art. 147 - O Ministério Público junto ao Tribunal de Contas do Estado será integrado por três Procuradores, nomeados dentre bacharéis em direito, com os mesmos vencimentos, direitos e deda- ções dos Procuradores de Justiça, mediante prévia aprovação em concurso público de provas e títulos, realizado com a participação da Ordem dos Advogados do Brasil e observada a ordem de classificação.ồạii
 
-**Art. 2º** - Enquanto não ocorrer a investidura dos Procura- dores nomeados na forma desta Emenda, suas funções continuarão sendo exercidas por Procuradores de Justiça.
+**Art. 2º** - Enquanto não ocorrer a investidura dos Procuradores nomeados na forma desta Emenda, suas funções continuarão sendo exercidas por Procuradores de Justiça.
 
-**Art. 3º** - Esta Emenda entra em vigor na data de sua publi- cação.
+**Art. 3º** - Esta Emenda entra em vigor na data de sua publicação.
 
 Assembleia Legislativa
 

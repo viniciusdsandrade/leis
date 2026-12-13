@@ -42,7 +42,7 @@ TÍTULO : Natureza de Operação - 14 - - - -
 
 CÓDIGO NOME
 
-09 - Transferências financeiras intermercados de câmbio 20 - Contratos de Risco-Petróleo 30 - Drawback 35 - Drawback (com utilização de Linha de Crédito Banco do Brasil S.A./EXIMBANK-USA) 40 - Exportação em consignação 42 - Utilização de seguro de crédito à exportação 45 - Linha de Crédito Banco do Brasil S.A./EXIMBANK-USA (nas cobertu- ras específicas, parte financiada e juros, exclui drawback) 46 - Conversão de créditos 1/ 50 - Pagamento antecipado - Importador (Exportação/Importação) 51 - Pagamento antecipado - Terceiros (Exportação/Importação) 52 - Pagamento antecipado - Exportação - operações com prazo superior a 360 dias 53 - Pagamento à vista (Importação) 89 - Pagamento a prazo de até 60 dias, com apresentação de DI "a posteriori" 90 - Outros 97 - Exportação - ACC/ACE específico (NR)
+09 - Transferências financeiras intermercados de câmbio 20 - Contratos de Risco-Petróleo 30 - Drawback 35 - Drawback (com utilização de Linha de Crédito Banco do Brasil S.A./EXIMBANK-USA) 40 - Exportação em consignação 42 - Utilização de seguro de crédito à exportação 45 - Linha de Crédito Banco do Brasil S.A./EXIMBANK-USA (nas coberturas específicas, parte financiada e juros, exclui drawback) 46 - Conversão de créditos 1/ 50 - Pagamento antecipado - Importador (Exportação/Importação) 51 - Pagamento antecipado - Terceiros (Exportação/Importação) 52 - Pagamento antecipado - Exportação - operações com prazo superior a 360 dias 53 - Pagamento à vista (Importação) 89 - Pagamento a prazo de até 60 dias, com apresentação de DI "a posteriori" 90 - Outros 97 - Exportação - ACC/ACE específico (NR)
 
 Clube de Paris
 

@@ -47,7 +47,7 @@ PETIÇÃO(ÕES) / EXPEDIENTE(S)
 
 3M DO BRASIL LTDA / 45.985.371/0001-08
 
-Elipar DeepCure
+Elipar™ DeepCure
 
 25351.265573/2018-65 / 80284930369
 
@@ -167,7 +167,7 @@ Dispositivos Descartáveis de Nitinol Arthrex
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Dispositivo de Embolização Pipeline Vantage com Shield Technology
+Dispositivo de Embolização Pipeline™ Vantage com Shield Technology™
 
 25351.511299/2021-15 / 10349001284
 
@@ -1285,7 +1285,7 @@ Instrumentais Cirúrgicos para Placas de Extremidades em Inox - DM
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Sistema de EF EnSite X
+Sistema de EF EnSite™ X
 
 25351.875799/2021-74 / 10332349016
 

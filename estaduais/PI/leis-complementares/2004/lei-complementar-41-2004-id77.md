@@ -53,7 +53,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ. FAÇO saber que o Poder Legislativo decreta e 
 
 **§ 7º** - Não integram o salário de contribuição os valores percebidos a título de:
 
-I – diárias, ajuda de custo, indenização de transporte, vale transporte, auxílio alimentação e quaisquer outras vantagens de natureza indenizatória; II  salário-família;
+I – diárias, ajuda de custo, indenização de transporte, vale transporte, auxílio alimentação e quaisquer outras vantagens de natureza indenizatória; II - salário-família;
 
 III – parcelas remuneratórias pagas em decorrência de função de confiança ou de cargo em comissão, salvo opção prevista no art. 5°, § 6°, desta Lei.
 

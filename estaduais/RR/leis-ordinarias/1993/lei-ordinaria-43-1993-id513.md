@@ -17,7 +17,7 @@ DE JULHO
 
 DISPÕE SOBRE A REORGANIZAÇÃO DA COORDENA DORIA DE COMUNICAÇÃO SOCIAL, ALTERA ARTI GOS E INCISOS DA LEI NO 001 DE 26/01/91, E DÃ OUTRAS PROVIDENCIAS.
 
-O GOVERNADOR DO ESTADO DE RORAIMA, faço saber guel a Assem- bleia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA, faço saber guel a Assembleia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica a Coordenadoria de Comunicação Social trans ferida da subordinação ao Gabinete Civil, para a esfera de subordina ção direta ã Governadoria.
 

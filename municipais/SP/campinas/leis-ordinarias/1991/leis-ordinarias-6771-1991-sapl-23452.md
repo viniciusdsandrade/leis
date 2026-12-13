@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/23452"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/23452/23452_texto_integral.pdf"
 sha256_fonte: "6b0efa20c49605864a0f10cb63a23dbbed977fd544fd7e5b2b8cd3b1aac92d08"
-sha256_texto: "444f1160fad9d8299a983bb7661c2642b1db5be0b1207b7a0531fbd9214c814c"
+sha256_texto: "998e7a6e4e6a47780b16260d5161ed4a19aaac3c26ce68346e36eac0a929dd3e"
 baixado_em: "2026-11-01"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-11-01"
 
 58226 322/91
 
-LEI Nº 6771 DE 21 DE NOVEMBRO DE 1.991. DISPÕE SOBRE A TRANSFORMAÇÃO DE EMPREGOS EM CARGOS PO BLICOS NA SETEC - SERVIÇOS TÉCNICOS GERAIS E DA OUTRAS PROVIDÊNCIAS. A Câmara Municipal aprovou e eu, Prefeito do Muniei - pio de Campinas, sanciono e promulgo a seguinte lei: Artigo 19 - Os 149 (cento e quarenta e nove) empregos vagos e abaixo relacionados, constantes do quadro da Setec - Serviços Técnicos Gerais, fixados pela Resolução n° 06, de 27 de Junho de 1991, aprovada pelo Conselho Deliberativo da Autarquia nos termos do artigo 15, Inciso VIII e artigo 30 da Lei n° 4369, de 11 de fevereiro de 1974, ficam transformados em cargos públicos, igualmente denominados e remu- nerados, transpostas as atribuições, jornada, carreira e demais requi- sitos legais: - Família Operacional Jornada Semanal Vencimento padrão Quantidade Nomenclatura Auxiliar de S.V.o. (Serviço de Verifica 40 hs. 151.518,00
+LEI Nº 6771 DE 21 DE NOVEMBRO DE 1.991. DISPÕE SOBRE A TRANSFORMAÇÃO DE EMPREGOS EM CARGOS PO BLICOS NA SETEC - SERVIÇOS TÉCNICOS GERAIS E DA OUTRAS PROVIDÊNCIAS. A Câmara Municipal aprovou e eu, Prefeito do Muniei - pio de Campinas, sanciono e promulgo a seguinte lei: Artigo 19 - Os 149 (cento e quarenta e nove) empregos vagos e abaixo relacionados, constantes do quadro da Setec - Serviços Técnicos Gerais, fixados pela Resolução n° 06, de 27 de Junho de 1991, aprovada pelo Conselho Deliberativo da Autarquia nos termos do artigo 15, Inciso VIII e artigo 30 da Lei n° 4369, de 11 de fevereiro de 1974, ficam transformados em cargos públicos, igualmente denominados e remunerados, transpostas as atribuições, jornada, carreira e demais requisitos legais: - Família Operacional Jornada Semanal Vencimento padrão Quantidade Nomenclatura Auxiliar de S.V.o. (Serviço de Verifica 40 hs. 151.518,00
 
 ção de Obitol 40 hs. 98.729,00
 
@@ -123,5 +123,5 @@ Lider de Equipe
 
 Total
 
-Parágrafo Onico - Os valores dos vencimentos padrão correspondem ao inicial de cada cargo e referem-se ao mês de julho de 1991. Artigo 29 - Os cargos públicos iniciais de carreira serão providos mediante concurso público observadas as normas consti- tucionais e a Lei Orgânica do Município de Campinas, e o regime juri- dico para os servidores aprovados será o estatutário. Artigo 39 - Ficam criados 08 (oito) cargos de provi - mento em comissão, denominados Assessor Especial, de livre nomeação e exoneração da administração da SETEC, a serem exercidos, preferen - cialmente; por servidor municipal. Parágrafo Onico - A jornada de trabalho para o titu - lar do cargo criado neste artigo é de 40 horas semanais, e os níveis e vencimentos são os fixados na Lei n° 5767, de 16.01.87 e legislação Artigo 49 - Esta lei entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. PAÇO MUNICIPAL, 21 de Novembro de 1.991. JACO BITTAR Prefeito Municipal
+Parágrafo Onico - Os valores dos vencimentos padrão correspondem ao inicial de cada cargo e referem-se ao mês de julho de 1991. Artigo 29 - Os cargos públicos iniciais de carreira serão providos mediante concurso público observadas as normas constitucionais e a Lei Orgânica do Município de Campinas, e o regime juridico para os servidores aprovados será o estatutário. Artigo 39 - Ficam criados 08 (oito) cargos de provi - mento em comissão, denominados Assessor Especial, de livre nomeação e exoneração da administração da SETEC, a serem exercidos, preferen - cialmente; por servidor municipal. Parágrafo Onico - A jornada de trabalho para o titu - lar do cargo criado neste artigo é de 40 horas semanais, e os níveis e vencimentos são os fixados na Lei n° 5767, de 16.01.87 e legislação Artigo 49 - Esta lei entra em vigor na data de sua pu blicação, revogadas as disposições em contrário. PAÇO MUNICIPAL, 21 de Novembro de 1.991. JACO BITTAR Prefeito Municipal
 

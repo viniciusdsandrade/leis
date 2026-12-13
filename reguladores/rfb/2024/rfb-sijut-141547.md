@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141547
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141547/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141547"
-sha256_texto: "50573febd0213378303a378417375d8a00a50f12854021576d9b6516c946482a"
+sha256_texto: "76134445479d45a80fc891290a7f520618a8bcdca8a240cfaa8425f9ced07ddc"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98361, de 25 de outubro de 2024
@@ -34,7 +34,7 @@ INTERESSADO CLICAR PARA INSERIR O NOME
 
 CNPJ/CPF 00.000.000/0000-00
 
-Assunto: Classificação de Mercadorias Código NCM: 6810.91.00 Mercadoria: Placa pré-moldada treliçada formada por duas vigotas pré- moldadas de concreto, sendo que cada unidade possui comprimento de 1 m, largura de 12,5 cm, espessura de 3 cm e peso de 19,60 kg/m², e por duas
+Assunto: Classificação de Mercadorias Código NCM: 6810.91.00 Mercadoria: Placa pré-moldada treliçada formada por duas vigotas pré-moldadas de concreto, sendo que cada unidade possui comprimento de 1 m, largura de 12,5 cm, espessura de 3 cm e peso de 19,60 kg/m², e por duas
 
 placas de poliestireno expandido (EPS) de 1 m de comprimento, 40 cm de largura e 7,5 cm de altura cada placa. A laje pode suportar até 250 kg/m². A vigota é apresentada em pallet de madeira e a placa de EPS, em embalagem plástica. Dispositivos Legais: RGI 1, RGI 3b e RGI 6, da NCM/SH constante da TEC, aprovada pela Resolução Gecex nº 272/2021, e da Tipi, aprovada pelo
 
@@ -84,7 +84,7 @@ manualmente, e suas partes, de pedras naturais, de abrasivos naturais ou artific
 
 tubos), exceto os artigos das posições 68.06 e 68.08 em que o cimento desempenha apenas a função de aglutinante e os artigos de fibrocimento da posição 68.11. Por outro lado, esta posição também compreende os elementos pré-fabricados para a construção ou engenharia civil. (...) Entre as obras que se incluem nesta posição, devem citar-se os blocos, tijolos, ladrilhos, telhas, redes de fio de ferro com pequenas chapas de cimento para tetos, placas (lajes), vigas e elementos para construção, pilares, postes, marcos, meios-fios (lancis), degraus de escadarias, balaustradas, banheiras, pias, sanitários, gamelas, tinas, reservatórios, depósitos de chafariz, jazigos, mastros, colunas, travessas de estradas (caminhos) de ferro, elementos para vias de aerotrens (hovertrains), ornamentos de portas, de janelas e de lareiras, peitoris de janelas, soleiras de portas, frisos, cornijas, taças, vasos para flores, e outros ornamentos arquitetônicos ou para jardins, estátuas, estatuetas, figuras de animais e objetos de ornamentação. (...) Os artigos desta posição podem apresentar-se cinzelados, polidos, envernizados, bronzeados, esmaltados, revestidos de ardósia, emoldurados, ornamentados, corados na massa, providos de armadura metálica (concreto (betão) armado ou protendido (pré- esforçado)) ou de outra natureza, ou ainda guarnecidos de acessórios (gonzos, etc.), de diversas matérias. (...) (grifou-se)
 
-14. Diante disso, em consonância com a com a RGI 13, o produto em análise classifica- se na posição NCMSH 68.10, que se desdobra nas seguintes subposições de primeiro nível: 6810.1 Telhas, ladrilhos, placas (lajes), tijolos e artigos semelhantes: 6810.9 Outras obras:
+14. Diante disso, em consonância com a com a RGI 13, o produto em análise classifica-se na posição NCMSH 68.10, que se desdobra nas seguintes subposições de primeiro nível: 6810.1 Telhas, ladrilhos, placas (lajes), tijolos e artigos semelhantes: 6810.9 Outras obras:
 
 15. Observe-se que não há texto de subposição específico para a vigota de concreto armado. Destarte, por força da RGI 64, o produto em exame deve ser classificado na subposição de primeiro nível residual NCM/SH 6810.9. 16. A subposição de primeiro nível NCM/SH 6810.9 completa-se com o segundo nível, conforme códigos e textos a seguir: 6810.91.00 Elementos pré-fabricados para a construção ou engenharia civil 6810.99.00 Outras
 

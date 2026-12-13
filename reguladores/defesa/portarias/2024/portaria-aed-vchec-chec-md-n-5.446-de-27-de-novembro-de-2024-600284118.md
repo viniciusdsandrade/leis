@@ -79,7 +79,7 @@ II - edição de revista científica na área de Defesa;
 
 III - publicação de artigos em revistas científicas da área de Defesa pelos integrantes do Corpo Permanente da ESG;
 
-IV - produção de livros, periódicos, artigos de opinião, análises de conjuntura e reﬂexões sobre temas de interesse da Segurança Internacional, Defesa Nacional e Desenvolvimento Nacional, em proveito próprio ou de outras instituições;
+IV - produção de livros, periódicos, artigos de opinião, análises de conjuntura e reflexões sobre temas de interesse da Segurança Internacional, Defesa Nacional e Desenvolvimento Nacional, em proveito próprio ou de outras instituições;
 
 V - disponibilização do conhecimento obtido nos eventos organizados com pesquisadores nacionais e internacionais sobre temas de interesse da Segurança Internacional, da Defesa Nacional e do Desenvolvimento Nacional;
 
@@ -247,7 +247,7 @@ b) o Curso terá a duração de oito semanas, sendo realizado em São Paulo, e s
 
 V - Curso de Governança em Defesa - CGED:
 
-a) o objetivo do CGED é estimular os estagiários a fazerem reﬂexões críticas sobre uma das áreas mais significativas para a Defesa Nacional, a área de Governança, que engloba desafios complexos oriundos de demandas que surgem do mundo mais interconectado, das novas dimensões dos conﬂitos e, em especial, da sociedade;
+a) o objetivo do CGED é estimular os estagiários a fazerem reflexões críticas sobre uma das áreas mais significativas para a Defesa Nacional, a área de Governança, que engloba desafios complexos oriundos de demandas que surgem do mundo mais interconectado, das novas dimensões dos conflitos e, em especial, da sociedade;
 
 b) o Curso terá a duração de duas semanas e será desenvolvido na modalidade de ensino híbrido, sendo que a fase a distância terá a duração de uma semana e a fase presencial, também, de uma semana, com efetivo planejado de cinquenta estagiários; e
 
@@ -255,7 +255,7 @@ c) o curso é uma parceria da ESG com o Centro de Estudos Hemisféricos de Defes
 
 VI - Curso de Políticas e Estratégias frente às Ameaças Complexas - CPEAC:
 
-a) o objetivo do CPEAC é estimular os estagiários a fazerem reﬂexões críticas e explorar metodologias de elaboração de políticas e estratégias, diante de ameaças complexas ao estado moderno;
+a) o objetivo do CPEAC é estimular os estagiários a fazerem reflexões críticas e explorar metodologias de elaboração de políticas e estratégias, diante de ameaças complexas ao estado moderno;
 
 b) o Curso terá a duração de duas semanas e será desenvolvido na modalidade de ensino híbrido, sendo que a fase a distância terá a duração de uma semana com efetivo planejado de oitenta estagiários, enquanto a fase presencial será realizada em duas edições:
 
@@ -285,7 +285,7 @@ b) a atividade terá a duração definida em função da modalidade de ensino ac
 
 X - Programa de Extensão Cultural da Escola Superior de Guerra - PECESG:
 
-a) o objetivo do PECESG é proporcionar a interação entre a ESG e a comunidade, mediante o debate de temas sobre Defesa desenvolvidos no âmbito da Escola, sendo um programa de caráter ﬂexível, integrado por palestras, conferências, painéis e atividades de caráter cultural, social e informativo, atendendo ao interesse da ESG e de outras instituições, associações e organizações a ela relacionadas; e
+a) o objetivo do PECESG é proporcionar a interação entre a ESG e a comunidade, mediante o debate de temas sobre Defesa desenvolvidos no âmbito da Escola, sendo um programa de caráter flexível, integrado por palestras, conferências, painéis e atividades de caráter cultural, social e informativo, atendendo ao interesse da ESG e de outras instituições, associações e organizações a ela relacionadas; e
 
 b) o Programa terá até treze atividades, sendo desenvolvido, preferencialmente, na modalidade presencial com efetivo planejado de duzentos e setenta estagiários, podendo ser acompanhado na modalidade Ensino a Distância - EAD.
 
@@ -559,7 +559,7 @@ V - falta de cooperação nos trabalhos de grupo.
 
 **Parágrafo único.** As demandas de que trata o caput serão detalhadas em instrumento específico a ser definido no ano anterior, com a consequente previsão orçamentária.
 
-**Art. 44.** O ﬂuxo de documentos de responsabilidade da ESG, da CHEC-EMCFA e da administração central do Ministério da Defesa, previsto no item 7 do Anexo, conforme Instrução Normativa AED/VCHEC/CHEC-MD nº 1, de 8 de maio de 2024, deverá ser observado no encaminhamento das informações relativas às atividades de estudo.
+**Art. 44.** O fluxo de documentos de responsabilidade da ESG, da CHEC-EMCFA e da administração central do Ministério da Defesa, previsto no item 7 do Anexo, conforme Instrução Normativa AED/VCHEC/CHEC-MD nº 1, de 8 de maio de 2024, deverá ser observado no encaminhamento das informações relativas às atividades de estudo.
 
 **Parágrafo único.** As datas do cronograma de atividades dos cursos da ESG para o ano de 2025 previstas no Anexo poderão ser alteradas pela Escola, caso necessário, após aprovação da CHEC-EMCFA, sem prejuízo das medidas de planejamento adotadas a partir de 15 de setembro de 2024.
 

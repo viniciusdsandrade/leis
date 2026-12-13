@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA FARAIBA LEl N.° 2.743 , de 2 de Janeiro de 19 62 Autoriza construção de Cadeia Pú- blica.
+GOVÊRNO DA FARAIBA LEl N.° 2.743 , de 2 de Janeiro de 19 62 Autoriza construção de Cadeia Pública.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 

@@ -33,7 +33,7 @@ b) adquirir obras de arte sacra, tendo, para êsse fim, preferên cia na aquisi�
 
 c) recuperar as obras de arte sacra que adquirir ou guardar.
 
-**Parágrafo único** - A recuperação acina aludida só poderá ser fei- ta por perito credenciado pelo Serviço do Patrinônio Histórico Nacional.
+**Parágrafo único** - A recuperação acina aludida só poderá ser feita por perito credenciado pelo Serviço do Patrinônio Histórico Nacional.
 
 **Art. 49** - O Museu poderá receber donativos, subvenções, fundos ou contribuições de entidades públicas ou particulares, o que samente poderá ser empregado nas atividades a que se destina.
 
@@ -45,4 +45,4 @@ PUBLE 2O NO D. ORCIAL CESTA DATA Em 271 2 1968 Almerda
 
 **Art. 70** - O orçamento do Estado consignará, no anexo da Secre taria de Educação e Cultura, as dotações necessárias para o funcionamento e ma nutenção do Museu.
 
-**Art. 80** - É o Governador do Estado autorizado a abrir crédito especial até o valor de cinquenta mil cruzeiros novos (Ncr$ 50.000,00) para a- tender às despesas de execução da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968; 809 da Proclamação da República.
+**Art. 80** - É o Governador do Estado autorizado a abrir crédito especial até o valor de cinquenta mil cruzeiros novos (Ncr$ 50.000,00) para atender às despesas de execução da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968; 809 da Proclamação da República.

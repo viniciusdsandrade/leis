@@ -21,7 +21,7 @@ LEI N.° 4.774 , de 05 de de 19 85 dezembro Reconhece de utilidade pública a SO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade pública a SOCIEDADE EDUCACIONAL E ASSISTÊNCIA SOCIAL SÃO JOSÉ OPERARIO, com se- de no distrito de Santarém, município de Uiraúna-Pb.
+**Art. 18** - Fica reconhecida de utilidade pública a SOCIEDADE EDUCACIONAL E ASSISTÊNCIA SOCIAL SÃO JOSÉ OPERARIO, com sede no distrito de Santarém, município de Uiraúna-Pb.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de dezembro de 1985; 979 da Proclamação da República. Є ва ша JOSE CARLOS DA SILVA JÚNIOR GOVERNADOR EM EXERCICIO Sèverino Judivan Cabral de Souza Secretário do Interior e Justiça
 

@@ -909,7 +909,7 @@ Instrumental Charlotte
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0404259251
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA ANKLE
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA ANKLE
 
 25351.169014/2021-21 / 80005430721
 
@@ -991,7 +991,7 @@ Vit Kit - Freeze NX
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0984063251
 
-MULTIPURPOSE HANDLING MEDIUM - MHM
+MULTIPURPOSE HANDLING MEDIUM™ - MHM
 
 25351.491230/2013-19 / 10318390100
 

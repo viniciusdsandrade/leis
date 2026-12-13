@@ -23,6 +23,6 @@ O Presidente da Assembléia Legislativa faz saber que Go Poder Legislativo do Es
 
 Art. 1' - Fica denominada de "ESCOLA ESTADUAL DE 1° GRAU". D. ARLINDA PESSOA DA SILVA, da cidade de Jurú-Pb.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa, 30 de agosto de 1982. 10000 (FERNANDO PAULO resident (JOSÉ LACERI NETO) secrél ari ANDO SOcr
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa, 30 de agosto de 1982. 10000 (FERNANDO PAULO resident (JOSÉ LACERI NETO) secrél ari ANDO SOcr
 
 ¡ PUBLICADO NO D. OHCIAL DESTA DA A Em 07 / petern 1982 Allaia

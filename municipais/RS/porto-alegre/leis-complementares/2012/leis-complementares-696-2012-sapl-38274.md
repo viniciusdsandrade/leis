@@ -7,11 +7,11 @@ data: "2012-06-04"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1.023468.11.4\r\n<a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_696_20120604_1.html\" target=\"_blank\" >Norma_696_20120604_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1.023468.11.4 Norma_696_20120604_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_696_20120604_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38274"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2012/38274/lei_complementar_no_696.pdf"
 sha256_fonte: "9b1593770652274d082b2c5b9477a85b6c48265aec14ce57e3652a9066488c85"
-sha256_texto: "b6399843fc21c44e175b442f0384dfe3eb94bf951951d910bfa67d03d0b16f2d"
+sha256_texto: "bca9be8aa3ee3550fcf300dfe86985570f29cf2461a7444940078ada9b8fc6a5"
 baixado_em: "2026-10-28"
 ---
 
@@ -51,7 +51,7 @@ V – desenvolver e aperfeiçoar osinstrumentos de gestão, planejamento, admini
 
 VI – treinar e capacitar recursoshumanos para suas atividades afins;
 
-VII – desenvolver projetos de educaçãoe de conscientização sobre a importância da proteção e do bem- estar animal;
+VII – desenvolver projetos de educaçãoe de conscientização sobre a importância da proteção e do bem-estar animal;
 
 VIII – apoiar projetos e eventosligados à proteção animal e ao controle de zoonoses, por meio do repasse derecursos para entidades legalmente constituídas que atuem especificamentenestaárea; e
 
@@ -175,7 +175,7 @@ V – desenvolver e aperfeiçoar osinstrumentos de gestão, planejamento, admini
 
 VI – treinar e capacitar recursoshumanos para suas atividades afins;
 
-VII – desenvolver projetos de educaçãoe de conscientização sobre a importância da proteção e do bem- estar animal;
+VII – desenvolver projetos de educaçãoe de conscientização sobre a importância da proteção e do bem-estar animal;
 
 VIII – apoiar projetos e eventosligados à proteção animal e ao controle de zoonoses, por meio do repasse derecursos para entidades legalmente constituídas que atuem especificamentenestaárea; e
 
@@ -299,7 +299,7 @@ V – desenvolver e aperfeiçoar osinstrumentos de gestão, planejamento, admini
 
 VI – treinar e capacitar recursoshumanos para suas atividades afins;
 
-VII – desenvolver projetos de educaçãoe de conscientização sobre a importância da proteção e do bem- estar animal;
+VII – desenvolver projetos de educaçãoe de conscientização sobre a importância da proteção e do bem-estar animal;
 
 VIII – apoiar projetos e eventosligados à proteção animal e ao controle de zoonoses, por meio do repasse derecursos para entidades legalmente constituídas que atuem especificamentenestaárea; e
 

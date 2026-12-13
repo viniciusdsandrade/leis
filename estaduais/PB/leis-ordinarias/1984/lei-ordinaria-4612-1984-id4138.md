@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 84
 
-LEI N.° 4.612 , de 27 de junho Reconhece de utilidade pública e dá outras providên- cias.
+LEI N.° 4.612 , de 27 de junho Reconhece de utilidade pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

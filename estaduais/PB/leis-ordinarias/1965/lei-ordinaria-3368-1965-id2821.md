@@ -21,7 +21,7 @@ LEI N.° 3.368 , de 6 de dezembro de 19 65 Autoriza o Governo do Esta do e abrir
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. Il - É autorizado o Govêrno do Estado a abrir crédi to especia) até f: 25.000.000 (vinte e cinco milhões de cruzeiros), para atender la desresas decorrentes do Decreto no 3.826, de 15 de março dêste ano, que consi derou de utilidade pública, para efeito de desapropriação, a faixa de terreno en cravada na propriedade "Ribamar", ou "'ini Só", nesta Canita?, pertencento ao Ir. Tiro Cones de Silva, medindo oitenta (80) metros de frente e duzentos (200) ne tros de furdos, achin limitado: ao poento, con uma avenida projetada; ao nas - conte e no norte, con terras da nesua propriedade, e ao sul, con terras do Dr. ¡ borto San Juan.
 
-**Art. 28** - Uma vez realisada a acuisição do imóvel a que alude o artico anterior, e incorporado no patrimonto do Estado, fica iqualmente autorizado o Podor izecutivo a doá-lo no Instituto de Previdência e Assistância dos Servidores do istodo (IPAdo), para fina de construção de cen (100) cacas po- pulares destinadas a servidores federeis.
+**Art. 28** - Uma vez realisada a acuisição do imóvel a que alude o artico anterior, e incorporado no patrimonto do Estado, fica iqualmente autorizado o Podor izecutivo a doá-lo no Instituto de Previdência e Assistância dos Servidores do istodo (IPAdo), para fina de construção de cen (100) cacas populares destinadas a servidores federeis.
 
 **Art. 3º** - Referendados, con a discintinação introduzida pela precento dei, os Decretos Incutivo n$s. 3.226/63, 3.220/63, 3.530/64, 3.51/6:, 3.571/6:, 3.57/64, 3.608/61, 3.653/6/, 3.575/65, 3.634/65,
 

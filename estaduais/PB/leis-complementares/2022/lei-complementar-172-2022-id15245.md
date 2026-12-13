@@ -23,7 +23,7 @@ O PRESIDENTE DO TRIBUNAL DE JUSTIÇA DA PARAÍBA, no exercício do cargo de GOVE
 
 "Art. l 91 .............................................................................. .
 
-**§ 1°** O cartório será chefiado por um militar graduado (primeiro sargento ou subtenente) ou por um oficial até a patente de tenente- coronel, requisitado ao Comandante-Geral da Polícia Militar pelo Presidente do Tribunal de Justiça, por indicação do Juiz Competente."
+**§ 1°** O cartório será chefiado por um militar graduado (primeiro sargento ou subtenente) ou por um oficial até a patente de tenente-coronel, requisitado ao Comandante-Geral da Polícia Militar pelo Presidente do Tribunal de Justiça, por indicação do Juiz Competente."
 
 **Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

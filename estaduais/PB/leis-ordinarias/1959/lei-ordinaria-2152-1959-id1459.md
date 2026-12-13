@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI Nº2.152, de 10 de Setembro de 1959 Autoriza a abertura do crédito especial de QS .......... 7.000.000,00 para os fins que es- pecifica.
+LEI Nº2.152, de 10 de Setembro de 1959 Autoriza a abertura do crédito especial de QS .......... 7.000.000,00 para os fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial de Q$ 7.000.000,00 (sete milhões de cruzeiros), sendo 5.500.000,00 (cinco milhões e quinhentos mil cruzeiros) para atender aos encargos ordina- rios do Serviço de Saneamento de Campina Grande e 0$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) destinado à construção do prédio para instalação do seu escritório.
+**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial de Q$ 7.000.000,00 (sete milhões de cruzeiros), sendo 5.500.000,00 (cinco milhões e quinhentos mil cruzeiros) para atender aos encargos ordinarios do Serviço de Saneamento de Campina Grande e 0$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) destinado à construção do prédio para instalação do seu escritório.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Setembro de 1959, 71º da Proclamação da República.
 

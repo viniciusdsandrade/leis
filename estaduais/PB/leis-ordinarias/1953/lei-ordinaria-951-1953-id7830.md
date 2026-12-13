@@ -23,6 +23,6 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - É considerada de ut1l1dade pública a MUnião Beneficente dos Cheauffeursi do Estado da Paraíba.
 
-**Art. 2º** - A presente Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de novembro de 1953} 650 da proclanação da Repú- blica. Jas demandes de lima Opias Norepma
+**Art. 2º** - A presente Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de novembro de 1953} 650 da proclanação da República. Jas demandes de lima Opias Norepma
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 7-Novembro-1925

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18980"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1984/18980/18980_texto_integral.pdf"
 sha256_fonte: "68f26c8d10ef2c5c5b45bfb50f5202617b1d764b2d29c1318d04af6c04c9e078"
-sha256_texto: "6fe2ba278204ee2eb4bca8f6c492959f872e7e61699c514baf0e69a72dc75fb4"
+sha256_texto: "492bcf84b2aecbeb5352ddcbc184893b97de296a85db827ae420f7b852ace491"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 2º** - O "Parque Portugal" é formado pela totalidade da área de que atualmente é constituído e por outras que lhe possam vir a se; incorporadas, pelas edificações e equipamentos existentes e que venham a ser construídos ou adquiridos. ALT PELA LEI 6829.
 
-**Artigo 3º** - As áreas livres, as edificações e os equipamentos do "Parque Portugal" permanecem vinculados as Secretarias de Obras e Serviços Públicos e de Cultura, Esportes e Turismo, às quais se integram atual-mente, sendo que esta vinculação e a forma de utilização dos referidos bens serão regulamentadas por
+**Artigo 3º** - As áreas livres, as edificações e os equipamentos do "Parque Portugal" permanecem vinculados as Secretarias de Obras e Serviços Públicos e de Cultura, Esportes e Turismo, às quais se integram atualmente, sendo que esta vinculação e a forma de utilização dos referidos bens serão regulamentadas por
 
 decreto, no prazo de 90 (noventa) dias.
 

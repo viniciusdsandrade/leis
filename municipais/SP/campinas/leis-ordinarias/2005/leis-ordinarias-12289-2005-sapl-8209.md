@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8209"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8209/8209_texto_integral.pdf"
 sha256_fonte: "9ce41e07fe0ef241ae417833f11073a82152c4fcbc5cf996017fc1da67695591"
-sha256_texto: "2c92e7041370440b8fe8dcb38821b3e3913dff263ecfecb7dae9921569111802"
+sha256_texto: "0e16876485748b7a603ff6f2c573ef9cf1b6874f034be755511ed60d73a32984"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,10 +19,10 @@ baixado_em: "2026-10-22"
 
 Publicada no Diário Oficial do Município de Campinas em 07/06/2005
 
-LEI Nº. 12.289 DE 06 DE JUNHO DE 2005 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA À ONG RECICLA­LAR CORRENTE DO BEM
+LEI Nº. 12.289 DE 06 DE JUNHO DE 2005 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA À ONG RECICLA-LAR CORRENTE DO BEM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarada Órgão de Utilidade Pública Municipal a ONG Recicla­Lar Corrente do Bem.
+**Art. 1º** - Fica declarada Órgão de Utilidade Pública Municipal a ONG Recicla-Lar Corrente do Bem.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 06 de junho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/04457
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 06 de junho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/04457

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153046
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153046/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153046"
-sha256_texto: "9f67b445ecb391021bcb24dddb9fcea5fc09acd1ac00f83d1983d90b361c4b3d"
+sha256_texto: "b004e7f7a95e2cad7bf273859e6134eceb970022fc32f293e888d628d3079622"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -96,7 +96,7 @@ FUNDAMENTOS
 
 14. O crédito presumido do IPI mencionado pela consulente e a possibilidade de ressarcimento, nas hipóteses em que reste comprovada a impossibilidade de utilização do crédito presumido para compensar, na escrita fiscal, o próprio IPI devido nas vendas no mercado interno, estão disciplinadas pelos arts. 1º e 4º da Lei nº 9.363, de 13 de dezembro de 1996.
 
-**Art. 1º** A empresa produtora e exportadora de mercadorias nacionais fará jus a crédito presumido do Imposto sobre Produtos Industrializados, como ressarcimento das contribuições de que tratam as Leis Complementares nos 7, de 7 de setembro de 1970, 8, de 3 de dezembro de 1970, e 70, de 30 de dezembro de 1991, incidentes sobre as respectivas aquisições, no mercado interno, de matérias- primas, produtos intermediários e material de embalagem, para utilização no
+**Art. 1º** A empresa produtora e exportadora de mercadorias nacionais fará jus a crédito presumido do Imposto sobre Produtos Industrializados, como ressarcimento das contribuições de que tratam as Leis Complementares nos 7, de 7 de setembro de 1970, 8, de 3 de dezembro de 1970, e 70, de 30 de dezembro de 1991, incidentes sobre as respectivas aquisições, no mercado interno, de matérias-primas, produtos intermediários e material de embalagem, para utilização no
 
 processo produtivo.
 

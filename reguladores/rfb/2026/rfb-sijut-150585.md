@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150585
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150585/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150585"
-sha256_texto: "517cf6b7b97416c9bd9de6a1e6e1171bb7afa84ac3a36ad16f38f5cc7643f422"
+sha256_texto: "005abf5651ff064e8f7d290ebdff51d149c0b34aca0afb9729e00db32f9fe7ba"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 57, de 13 de abril de 2026
@@ -73,7 +73,7 @@ FUNDAMENTOS
 
 9. De início, cumpre destacar que a solução de consulta visa esclarecer dúvida sobre dispositivo da legislação tributária aplicável a fato determinado, esclarecendo ambiguidade ou obscuridade acaso existentes, e configura orientação oficial da RFB. Seu âmbito de aplicação é restrito à solução de questões acerca da legislação tributária federal que possuam natureza interpretativa.
 
-10. Desse modo, não se presta a confirmar ou infirmar determinada situação jurídico- tributária da consulente, ficando sob sua inteira responsabilidade a verificação do fato e a correta aplicação do entendimento proferido em solução da consulta. Tais ressalvas implicam a aceitação como verdadeiros os fatos informados na consulta, que serão confrontados com a legislação pertinente a fim de esclarecer os questionamentos formulados.
+10. Desse modo, não se presta a confirmar ou infirmar determinada situação jurídico-tributária da consulente, ficando sob sua inteira responsabilidade a verificação do fato e a correta aplicação do entendimento proferido em solução da consulta. Tais ressalvas implicam a aceitação como verdadeiros os fatos informados na consulta, que serão confrontados com a legislação pertinente a fim de esclarecer os questionamentos formulados.
 
 11. Quanto ao mérito, cabe inicialmente transcrever os critérios de obrigatoriedade e dispensa da Dmed, informados na IN RFB nº 2.074, de 2022:
 

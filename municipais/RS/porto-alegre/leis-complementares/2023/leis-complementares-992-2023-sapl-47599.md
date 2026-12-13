@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; 21.0.000105932-4"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47599"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47599/lei_complementar_992.docx"
 sha256_fonte: "1e89293a6cd45c03ea03c89b9be10c6b7761dbdc4c63aaffb803cbc45c17b069"
-sha256_texto: "f960e361b5450a5bba096ef05677058dc99af705a8fba49977cc5ec2a25c07cc"
+sha256_texto: "29c2e12458830da0150249dbcc321db844e8dada835c0924cccf3c7025ac193e"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 992, de 07 de novembro de 2023
 
-LEI COMPLEMENTAR Nº 992, DE 7 DE NOVEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 992, DE 7 DE NOVEMBRO DE 2023.**
 
 Estabelece normas gerais para o processo administrativo no âmbito da Administração Municipal Direta e da Administração Municipal Indireta e normas especiais para a constituição de crédito não tributário no Município de Porto Alegre e revoga a Lei Complementar nº 790, de 10 de fevereiro de 2016.
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-### TÍTULO I DAS DISPOSIÇÕES PRELIMINARES
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+### TÍTULO I — DAS DISPOSIÇÕES PRELIMINARES
 
 **Art. 1º** Ficam estabelecidas, nos termos desta Lei Complementar, normas gerais para o processo administrativo no âmbito da Administração Municipal Direta e da Administração Municipal Indireta e normas especiais para a constituição de créditos não tributários no Município de Porto Alegre, visando, em especial, à garantia dos direitos dos administrados e à persecução dos fins da Administração Pública.
 
@@ -31,9 +33,9 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **§ 2º** O processo administrativo municipal deve tramitar, sempre que possível, em formato eletrônico, admitindo-se a prática de atos processuais por meio de videoconferência ou outro recurso tecnológico de transmissão de sons e imagens em tempo real.
 
-### TÍTULO II DAS NORMAS GERAIS PARA O PROCESSO ADMINISTRATIVO NO ÂMBITO DA ADMINISTRAÇÃO MUNICIPAL DIRETA E DA ADMINISTRAÇÃO MUNICIPAL INDIRETA
+### TÍTULO II — DAS NORMAS GERAIS PARA O PROCESSO ADMINISTRATIVO NO ÂMBITO DA ADMINISTRAÇÃO MUNICIPAL DIRETA E DA ADMINISTRAÇÃO MUNICIPAL INDIRETA
 
-#### CAPÍTULO I DOS PRINCÍPIOS QUE REGEM O PROCESSO ADMINISTRATIVO
+#### CAPÍTULO I — DOS PRINCÍPIOS QUE REGEM O PROCESSO ADMINISTRATIVO
 
 **Art. 2º** A Administração Pública deve obedecer, dentre outros, aos princípios da legalidade, da finalidade, da motivação, da razoabilidade, da impessoalidade, da proporcionalidade, da moralidade, da ampla defesa, do contraditório, da segurança jurídica, do interesse público, da eficiência e da publicidade.
 
@@ -71,7 +73,7 @@ XV – promover, sempre que possível, a solução consensual dos conflitos; e
 
 XVI – a prestação digital dos serviços públicos deverá ocorrer por meio de tecnologias de amplo acesso pela população, sem prejuízo do direito do cidadão a atendimento presencial.
 
-#### CAPÍTULO II DOS DIREITOS E DEVERES DOS ADMINISTRADOS
+#### CAPÍTULO II — DOS DIREITOS E DEVERES DOS ADMINISTRADOS
 
 **Art. 3º** O administrado tem os seguintes direitos perante a Administração Pública, sem prejuízo de outros que lhe sejam assegurados:
 
@@ -115,13 +117,13 @@ III – usar do processo para conseguir objetivo ilegal; e
 
 IV – opor resistência injustificada ao andamento do processo.
 
-#### CAPÍTULO III DA COMPETÊNCIA
+#### CAPÍTULO III — DA COMPETÊNCIA
 
 **Art. 5º** A competência é irrenunciável e se exerce pelos órgãos administrativos a que foi atribuída como própria, salvo os casos de delegação e avocação legalmente admitidos.
 
 **Art. 6º** Os órgãos administrativos poderão, se não houver impedimento legal, desde que mediante justificativa expressa, delegar parte da sua competência a outros órgãos administrativos, ainda que estes não lhe sejam hierarquicamente subordinados, quando for conveniente.
 
-**Parágrafo único.** O disposto no caput deste artigo aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes.
+**Parágrafo único.** O disposto no *caput* deste artigo aplica-se à delegação de competência dos órgãos colegiados aos respectivos presidentes.
 
 **Art. 7º** Não podem ser objeto de delegação:
 
@@ -129,7 +131,7 @@ I – a edição de atos de caráter normativo; e
 
 II – as matérias de competência exclusiva do órgão ou da autoridade.
 
-**Art. 8º** O ato de delegação e sua revogação deverão ser publicizados por meio de divulgação no Diário Oficial Eletrônico de Porto Alegre (DOPA-e).
+**Art. 8º** O ato de delegação e sua revogação deverão ser publicizados por meio de divulgação no Diário Oficial Eletrônico de Porto Alegre (DOPA-*e*).
 
 **§ 1º** O ato de delegação especificará as matérias e os poderes transferidos, os limites da atuação do delegado, a duração e os objetivos da delegação e o recurso cabível, podendo conter ressalva de exercício da atribuição delegada.
 
@@ -141,7 +143,7 @@ II – as matérias de competência exclusiva do órgão ou da autoridade.
 
 **Art. 10.** Inexistindo competência legal específica, o processo administrativo deverá ser iniciado perante a autoridade de menor grau hierárquico para decidir.
 
-#### CAPÍTULO IV DOS INTERESSADOS
+#### CAPÍTULO IV — DOS INTERESSADOS
 
 **Art. 11.** São legitimados como interessados no processo administrativo:
 
@@ -159,7 +161,7 @@ IV – pessoas ou associações legalmente constituídas quanto a direitos ou in
 
 **Art. 12.** A capacidade, para fins de processo administrativo municipal, observará os termos da legislação civil.
 
-#### CAPÍTULO V DOS IMPEDIMENTOS E DA SUSPEIÇÃO
+#### CAPÍTULO V — DOS IMPEDIMENTOS E DA SUSPEIÇÃO
 
 **Art. 13.** Há impedimento de atuar em processo administrativo do servidor ou da autoridade que:
 
@@ -173,9 +175,9 @@ III – esteja litigando judicial ou administrativamente com o interessado ou o 
 
 **Art. 15.** Há suspeição de autoridade ou de servidor que tenha amizade íntima ou inimizade notória com algum dos interessados ou com os respectivos cônjuges, companheiros, parentes ou afins até o terceiro grau.
 
-**Parágrafo único.** O indeferimento de alegação de suspeição poderá ser objeto de recurso, sem efeito suspensivo.
+**Parágrafo único**. O indeferimento de alegação de suspeição poderá ser objeto de recurso, sem efeito suspensivo.
 
-#### CAPÍTULO VI DA FORMA E DO LUGAR DOS ATOS DO PROCESSO ADMINISTRATIVO
+#### CAPÍTULO VI — DA FORMA E DO LUGAR DOS ATOS DO PROCESSO ADMINISTRATIVO
 
 **Art. 16.** Os atos do processo administrativo não dependem de forma determinada, salvo quando a norma expressamente a exigir.
 
@@ -197,17 +199,17 @@ IV – apresentação de certidão de nascimento, que poderá ser substituída p
 
 **Art. 19.** A prática de atos do processo administrativo municipal eletrônico pode ocorrer em qualquer horário até as 24 (vinte e quatro) horas do último dia do prazo.
 
-**Parágrafo único.** No caso da prática de atos presenciais, estes poderão ser concluídos depois do horário normal de expediente, se já iniciados, quando o adiamento prejudique o curso regular do procedimento ou cause danos ao interessado ou à Administração Pública.
+**Parágrafo único**. No caso da prática de atos presenciais, estes poderão ser concluídos depois do horário normal de expediente, se já iniciados, quando o adiamento prejudique o curso regular do procedimento ou cause danos ao interessado ou à Administração Pública.
 
 **Art. 20.** Os atos do processo administrativo serão realizados, preferencialmente, de forma virtual ou, não sendo possível, na sede do órgão.
 
-#### CAPÍTULO VII DO INÍCIO DO PROCESSO ADMINISTRATIVO
+#### CAPÍTULO VII — DO INÍCIO DO PROCESSO ADMINISTRATIVO
 
-**Art. 21.** Todo assunto submetido ao conhecimento da Administração Pública será formalizado pela via de processo administrativo, preferencialmente no formato eletrônico.
+**Art. 21**. Todo assunto submetido ao conhecimento da Administração Pública será formalizado pela via de processo administrativo, preferencialmente no formato eletrônico.
 
 **Art. 22.** O processo administrativo poderá ser iniciado de ofício pela autoridade competente ou a requerimento do interessado.
 
-**Art. 23.** O requerimento inicial do interessado poderá ser efetuado por solicitação verbal reduzida a termo pela autoridade, por meio de preenchimento de formulário online, pelo preenchimento de formulário disponibilizado nos setores de atendimento ao público ou em petição própria, desde que legível.
+**Art. 23.** O requerimento inicial do interessado poderá ser efetuado por solicitação verbal reduzida a termo pela autoridade, por meio de preenchimento de formulário *online*, pelo preenchimento de formulário disponibilizado nos setores de atendimento ao público ou em petição própria, desde que legível.
 
 **§ 1º** Quando por escrito, o requerimento deverá ser legível e indicar, no mínimo:
 
@@ -229,19 +231,19 @@ VI – a data e a assinatura do requerente ou de seu representante.
 
 **§ 4º** O Executivo Municipal, bem como suas autarquias e suas fundações, disponibilizará formulário padronizado.
 
-**Art. 24.** Em caso de o pedido de uma pluralidade de interessados apresentar conteúdo e fundamentos idênticos, poderá ser formulado 1 (um) único requerimento, salvo preceito legal em contrário, ocasião em que será dispensado o uso do formulário padronizado.
+**Art. 24**. Em caso de o pedido de uma pluralidade de interessados apresentar conteúdo e fundamentos idênticos, poderá ser formulado 1 (um) único requerimento, salvo preceito legal em contrário, ocasião em que será dispensado o uso do formulário padronizado.
 
-**Art. 25.** Os órgãos administrativos, mesmo que o processo administrativo seja instaurado por iniciativa do interessado, podem proceder às diligências que considerem convenientes para a instrução.
+**Art. 25**. Os órgãos administrativos, mesmo que o processo administrativo seja instaurado por iniciativa do interessado, podem proceder às diligências que considerem convenientes para a instrução.
 
-#### CAPÍTULO VIII DA COMUNICAÇÃO DOS ATOS
+#### CAPÍTULO VIII — DA COMUNICAÇÃO DOS ATOS
 
-**Art. 26.** A comunicação dos atos processuais dar-se-á por meio de notificação, nas seguintes situações:
+**Art. 26**. A comunicação dos atos processuais dar-se-á por meio de notificação, nas seguintes situações:
 
 I – dos atos e termos do processo, para que faça ou deixe de fazer alguma coisa; e
 
 II – das decisões que defiram ou reconheçam direitos, bem como das que resultem na imposição de deveres, sanções, ônus ou restrições ao exercício de direitos.
 
-**Art. 27.** A notificação deverá conter, dentre outros elementos:
+**Art. 27**. A notificação deverá conter, dentre outros elementos:
 
 I – a identificação do notificado e o nome do órgão ou da entidade administrativa;
 
@@ -261,7 +263,7 @@ VI – a indicação dos dispositivos legais violados.
 
 **Art. 28.** A notificação realizar-se-á, sempre que possível, por correio eletrônico, por ferramenta de troca de mensagem instantânea, ou por qualquer outro meio eletrônico que permita a confirmação da identidade do destinatário.
 
-**Parágrafo único.** Quando a notificação for realizada por ferramenta de troca instantânea de mensagens e quando houver dúvida acerca da identificação do destinatário, poderá a Administração Pública exigir o envio:
+**Parágrafo único**. Quando a notificação for realizada por ferramenta de troca instantânea de mensagens e quando houver dúvida acerca da identificação do destinatário, poderá a Administração Pública exigir o envio:
 
 I – de registro do documento de identificação do administrado;
 
@@ -269,23 +271,23 @@ II – de termo de ciência do ato assinado de próprio punho; ou
 
 III – de qualquer outro documento que confirme a identidade do destinatário.
 
-**Art. 29.** Quando não realizadas por meio eletrônico, as notificações serão feitas aos interessados, aos seus representantes legais ou aos advogados constituídos, pelo correio, mediante aviso de recebimento, ou, se presentes na repartição, diretamente por servidor do órgão ou da entidade administrativa.
+**Art. 29**. Quando não realizadas por meio eletrônico, as notificações serão feitas aos interessados, aos seus representantes legais ou aos advogados constituídos, pelo correio, mediante aviso de recebimento, ou, se presentes na repartição, diretamente por servidor do órgão ou da entidade administrativa.
 
 **§ 1º** Presumem-se válidas as intimações dirigidas ao endereço constante dos autos ou obtidas em bancos de dados oficial, ainda que não recebidas pessoalmente pelo interessado.
 
 **§ 2º** Os prazos fluem a partir do recebimento da comunicação.
 
-**Art. 30.** No caso de o interessado estar em lugar incerto ou não sabido, a notificação deve ser efetuada por meio de edital publicado no DOPA-e.
+**Art. 30.** No caso de o interessado estar em lugar incerto ou não sabido, a notificação deve ser efetuada por meio de edital publicado no DOPA-*e*.
 
-**Parágrafo único.** Aplica-se o disposto no caput deste artigo quando a notificação for dirigida a interessados indeterminados, desconhecidos ou com domicílio indefinido.
+**Parágrafo único.** Aplica-se o disposto no *caput* deste artigo quando a notificação for dirigida a interessados indeterminados, desconhecidos ou com domicílio indefinido.
 
 **Art. 31.** A notificação deverá observar a antecedência mínima de 5 (cinco) dias quanto à data de comparecimento ou da obrigação de realizar ato, contados da data em que o administrado for considerado notificado.
 
 **Art. 32.** O desatendimento da comunicação não importa em confissão dos fatos, nem a renúncia a direito pelo administrado.
 
-**Parágrafo único.** No prosseguimento do processo, o interessado poderá intervir em qualquer fase, recebendo-o no estado em que se encontrar.
+**Parágrafo único**. No prosseguimento do processo, o interessado poderá intervir em qualquer fase, recebendo-o no estado em que se encontrar.
 
-#### CAPÍTULO IX DA INSTRUÇÃO DO PROCESSO ADMINISTRATIVO
+#### CAPÍTULO IX — DA INSTRUÇÃO DO PROCESSO ADMINISTRATIVO
 
 **Art. 33.** As atividades de instrução destinadas a averiguar e comprovar os dados necessários à tomada de decisão realizar-se-ão de ofício ou mediante impulsionamento do órgão responsável pelo processo administrativo, sem prejuízo do direito de os interessados proporem atuações probatórias.
 
@@ -295,7 +297,7 @@ III – de qualquer outro documento que confirme a identidade do destinatário.
 
 **Art. 34.** São inadmissíveis, no processo administrativo, as provas obtidas por meios ilícitos.
 
-**Parágrafo único.** Somente poderão ser recusadas, mediante decisão fundamentada, as provas propostas pelos interessados que forem ilícitas, impertinentes, desnecessárias ou protelatórias.
+**Parágrafo único**. Somente poderão ser recusadas, mediante decisão fundamentada, as provas propostas pelos interessados que forem ilícitas, impertinentes, desnecessárias ou protelatórias.
 
 **Art. 35.** Cabe ao interessado a prova dos fatos que tenha alegado, sem prejuízo do dever atribuído ao órgão competente para a instrução e do disposto no art. 36 desta Lei Complementar.
 
@@ -309,7 +311,7 @@ III – de qualquer outro documento que confirme a identidade do destinatário.
 
 **Art. 40.** Nos casos em que deva ser ouvido órgão consultivo, o seu parecer deverá ser emitido no prazo máximo de 90 (noventa) dias, salvo norma especial ou comprovada, motivadamente, necessidade de maior prazo.
 
-**Art. 41.** Nos casos em que, por disposição de ato normativo, devam ser obtidos, previamente, laudos técnicos de órgãos administrativos, e estes não cumprirem o encargo no prazo assinalado, o órgão responsável pela instrução deverá solicitar laudo técnico de outro órgão dotado de qualificação e capacidade técnica equivalentes.
+**Art. 41**. Nos casos em que, por disposição de ato normativo, devam ser obtidos, previamente, laudos técnicos de órgãos administrativos, e estes não cumprirem o encargo no prazo assinalado, o órgão responsável pela instrução deverá solicitar laudo técnico de outro órgão dotado de qualificação e capacidade técnica equivalentes.
 
 **Art. 42.** Quando houver a instrução probatória, o interessado será intimado para que, no prazo de 10 (dez) dias, contados da data da notificação, apresente suas razões finais.
 
@@ -317,9 +319,11 @@ III – de qualquer outro documento que confirme a identidade do destinatário.
 
 **Art. 44.** Os interessados têm direito à vista do processo administrativo e a obter certidões ou cópias digitalizadas, nos termos da Lei de Acesso à Informação (LAI) e da Lei Geral de Proteção de Dados (LGPD).
 
-**Parágrafo único.** Em havendo impossibilidade de digitalização, as cópias de processos administrativos serão pagas por meio de guia própria para este fim, o que deverá ficar registrado nos seus autos.
+**Parágrafo único**. Em havendo impossibilidade de digitalização, as cópias de processos administrativos serão pagas por meio de guia própria para este fim, o que deverá ficar registrado nos seus autos.
 
-#### CAPÍTULO X DA AUDIÊNCIA PÚBLICA, DA CONSULTA PÚBLICA E DE OUTROS MEIOS DE PARTICIPAÇÃO
+#### CAPÍTULO X — DA AUDIÊNCIA PÚBLICA, DA CONSULTA PÚBLICA E DE
+
+OUTROS MEIOS DE PARTICIPAÇÃO
 
 **Art. 45.** Em caso de a matéria do processo administrativo envolver assunto de interesse geral, o órgão competente poderá, mediante despacho motivado, abrir período de consulta pública para manifestação de terceiros, antes da decisão do pedido, se não houver prejuízo para a parte interessada.
 
@@ -343,7 +347,7 @@ III – de qualquer outro documento que confirme a identidade do destinatário.
 
 **§ 3º** A autoridade decisória não será obrigada a comentar ou considerar individualmente as manifestações apresentadas e poderá agrupar manifestações por conexão e eliminar aquelas repetitivas ou de conteúdo não conexo ou irrelevante para a matéria em apreciação.
 
-#### CAPÍTULO XI DO DEVER DE DECIDIR E DA RESPONSABILIDADE PELA NÃO DELIBERAÇÃO
+#### CAPÍTULO XI — DO DEVER DE DECIDIR E DA RESPONSABILIDADE PELA NÃO DELIBERAÇÃO
 
 **Art. 51.** A Administração Pública tem o dever de:
 
@@ -353,9 +357,9 @@ II – responder às solicitações; e
 
 III – notificar o interessado da decisão e das intimações de prova ou de manifestação.
 
-#### CAPÍTULO XII DA DECISÃO COORDENADA
+#### CAPÍTULO XII — DA DECISÃO COORDENADA
 
-**Art. 52.** As decisões administrativas que exijam a participação de 3 (três) ou mais setores, órgãos ou entidades poderão ser tomadas mediante decisão coordenada, sempre que:
+**Art. 52**. As decisões administrativas que exijam a participação de 3 (três) ou mais setores, órgãos ou entidades poderão ser tomadas mediante decisão coordenada, sempre que:
 
 I – for justificável pela relevância da matéria; ou
 
@@ -379,9 +383,9 @@ II – relacionados ao poder sancionador em processo administrativo disciplinar.
 
 **§ 2º** Os interessados deverão ser notificados para participar do ato mediante despacho nos autos.
 
-**Art. 54.** Cada órgão ou entidade participante é responsável pela elaboração de documento específico sobre o tema atinente à respectiva competência, a fim de subsidiar os trabalhos e integrar o processo da decisão coordenada.
+**Art. 54**. Cada órgão ou entidade participante é responsável pela elaboração de documento específico sobre o tema atinente à respectiva competência, a fim de subsidiar os trabalhos e integrar o processo da decisão coordenada.
 
-**Parágrafo único.** O documento previsto no caput deste artigo abordará a questão objeto da decisão coordenada e eventuais precedentes.
+**Parágrafo único.** O documento previsto no *caput* deste artigo abordará a questão objeto da decisão coordenada e eventuais precedentes.
 
 **Art. 55.** Eventual dissenso na solução do objeto da decisão coordenada deverá ser manifestado durante as reuniões, de forma fundamentada, acompanhado das propostas de solução e de alteração necessárias para a resolução da questão.
 
@@ -403,13 +407,13 @@ VI – decisão de cada órgão ou entidade relativa à matéria sujeita à sua 
 
 **§ 1º** Até a assinatura da ata, poderá ser complementada a fundamentação da decisão da autoridade ou do agente a respeito de matéria de competência do órgão ou da entidade representada.
 
-**§ 2º** O extrato da ata será publicado no DOPA-e, do qual deverão constar os dados identificadores da decisão coordenada, o órgão e o local em que se encontra a ata em seu inteiro teor, para conhecimento dos interessados, sem prejuízo da utilização de outros meios de publicidade.
+**§ 2º** O extrato da ata será publicado no DOPA-*e*, do qual deverão constar os dados identificadores da decisão coordenada, o órgão e o local em que se encontra a ata em seu inteiro teor, para conhecimento dos interessados, sem prejuízo da utilização de outros meios de publicidade.
 
-#### CAPÍTULO XIII DA MOTIVAÇÃO
+#### CAPÍTULO XIII — DA MOTIVAÇÃO
 
 **Art. 57.** Os atos administrativos, discricionários ou vinculados, deverão ser motivados, com indicação dos fatos e dos fundamentos jurídicos.
 
-#### CAPÍTULO XIV DA EXTINÇÃO DO PROCESSO ADMINISTRATIVO
+#### CAPÍTULO XIV — DA EXTINÇÃO DO PROCESSO ADMINISTRATIVO
 
 **Art. 58.** O interessado poderá, mediante manifestação escrita, desistir, total ou parcialmente, do pedido formulado ou renunciar a direitos disponíveis.
 
@@ -419,9 +423,9 @@ VI – decisão de cada órgão ou entidade relativa à matéria sujeita à sua 
 
 **Art. 59.** O órgão competente poderá declarar extinto o processo administrativo nos casos em que sua finalidade for exaurida ou o objeto da decisão se tornar impossível, inútil ou prejudicado por fato superveniente.
 
-**Parágrafo único.** O interessado deve ser notificado da decisão de extinção do processo administrativo.
+**Parágrafo único**. O interessado deve ser notificado da decisão de extinção do processo administrativo.
 
-#### CAPÍTULO XV DA ANULAÇÃO, DA REVOGAÇÃO E DA CONVALIDAÇÃO
+#### CAPÍTULO XV — DA ANULAÇÃO, DA REVOGAÇÃO E DA CONVALIDAÇÃO
 
 **Art. 60.** A Administração Pública deve anular seus próprios atos em caso de vício de legalidade e pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos.
 
@@ -431,15 +435,15 @@ VI – decisão de cada órgão ou entidade relativa à matéria sujeita à sua 
 
 **§ 2º** Considera-se exercício do direito anular qualquer medida de autoridade administrativa preparatória ou tendente à impugnação da validade do ato.
 
-**§ 3º** Enquanto o ato estiver submetido a órgão de controle externo, o prazo referido no caput deste artigo não fluirá.
+**§ 3º** Enquanto o ato estiver submetido a órgão de controle externo, o prazo referido no *caput* deste artigo não fluirá.
 
 **Art. 62.** Em caso de se evidenciarem, no processo administrativo, atos ou omissões que não acarretem lesão ao interesse público nem prejuízo a terceiros, esses poderão ser convalidados, motivadamente, pela Administração Pública.
 
-#### CAPÍTULO XVI DOS RECURSOS
+#### CAPÍTULO XVI — DOS RECURSOS
 
-##### Seção I Do Direito ao Recurso e da Competência para Decidir
+##### Seção I — Do Direito ao Recurso e da Competência para Decidir
 
-**Art. 63.** Das decisões administrativas, cabe recurso em face de razões de constitucionalidade, legalidade e mérito.
+**Art. 63**. Das decisões administrativas, cabe recurso em face de razões de constitucionalidade, legalidade e mérito.
 
 **Parágrafo único.** Em caso de norma legal não dispor de outro modo, será competente para conhecer do recurso:
 
@@ -447,7 +451,7 @@ I – na Administração Centralizada, o secretário municipal do órgão no qua
 
 II – na Administração Descentralizada, o dirigente superior da pessoa jurídica.
 
-**Art. 64.** Da petição de recurso deverá constar:
+**Art. 64**. Da petição de recurso deverá constar:
 
 I – a autoridade recorrida;
 
@@ -457,11 +461,11 @@ III – nome, qualificação, endereço residencial, endereço eletrônico, núm
 
 IV – a exposição das razões e dos fundamentos da inconformidade.
 
-**Art. 65.** O prazo para apresentação de recurso será de 30 (trinta) dias, contados da data de comunicação do ato.
+**Art. 65**. O prazo para apresentação de recurso será de 30 (trinta) dias, contados da data de comunicação do ato.
 
-**Art. 66.** Conhecer-se-á do recurso erroneamente designado quando de seu conteúdo resultar induvidosa a impugnação do ato.
+**Art. 66**. Conhecer-se-á do recurso erroneamente designado quando de seu conteúdo resultar induvidosa a impugnação do ato.
 
-##### Seção II Dos Efeitos dos Recursos
+##### Seção II — Dos Efeitos dos Recursos
 
 **Art. 67.** O recurso será recebido com efeito suspensivo, salvo quando:
 
@@ -469,11 +473,11 @@ I – houver previsão legal em contrário; e
 
 II – da inexecução da penalidade puder resultar a ineficácia da decisão final.
 
-**Parágrafo único.** Nos casos referidos nos incs. I e II do caput deste artigo, a autoridade administrativa declarará os efeitos do recebimento do recurso.
+**Parágrafo único.** Nos casos referidos nos incs. I e II do *caput* deste artigo, a autoridade administrativa declarará os efeitos do recebimento do recurso.
 
 **Art. 68.** A decisão de recurso não poderá, no mesmo procedimento, agravar a restrição produzida pelo ato ao interesse do recorrente.
 
-#### CAPÍTULO XVII DOS PRAZOS
+#### CAPÍTULO XVII — DOS PRAZOS
 
 **Art. 69.** Os prazos processuais começam a contar a partir da data da notificação, excluindo-se da contagem o dia do recebimento e incluindo-se o dia do vencimento.
 
@@ -489,7 +493,7 @@ II – da inexecução da penalidade puder resultar a ineficácia da decisão fi
 
 **Art. 72.** Incide a prescrição intercorrente no processo administrativo paralisado por mais de 3 (três) anos, pendente de julgamento ou despacho.
 
-#### CAPÍTULO XVIII DA TRAMITAÇÃO PRIORITÁRIA
+#### CAPÍTULO XVIII — DA TRAMITAÇÃO PRIORITÁRIA
 
 **Art. 73.** Terão prioridade na tramitação, em qualquer órgão ou instância, os processos administrativos em que figure como parte ou interessado:
 
@@ -503,13 +507,17 @@ III – pessoa com doença grave, com base em conclusão da medicina especializa
 
 **§ 2º** Deferida a prioridade, os autos receberão identificação própria que evidencie o regime de tramitação prioritária.
 
-### TÍTULO III DAS NORMAS ESPECIAIS PARA A CONSTITUIÇÃO DE CRÉDITOS NÃO TRIBUTÁRIOS NO MUNICÍPIO DE PORTO ALEGRE
+### TÍTULO III — DAS NORMAS ESPECIAIS PARA A CONSTITUIÇÃO DE CRÉDITOS NÃO TRIBUTÁRIOS NO MUNICÍPIO DE PORTO ALEGRE
 
-CAPÍTULO ÚNICO DISPOSIÇÕES ESPECIAIS PARA CONSTITUIÇÃO DE CRÉDITO NÃO TRIBUTÁRIO
+CAPÍTULO ÚNICO
 
-##### Seção I Das Espécies de Crédito Não Tributário
+DISPOSIÇÕES ESPECIAIS PARA CONSTITUIÇÃO DE
 
-**Art. 74.** Fica disciplinado, neste Capítulo, o processo administrativo para a constituição de crédito não tributário, ressalvados aqueles previstos em lei especial, decorrente de:
+CRÉDITO NÃO TRIBUTÁRIO
+
+##### Seção I — Das Espécies de Crédito Não Tributário
+
+**Art. 74**. Fica disciplinado, neste Capítulo, o processo administrativo para a constituição de crédito não tributário, ressalvados aqueles previstos em lei especial, decorrente de:
 
 I – aplicação de penalidades por infração a leis cuja competência fiscalizatória seja do Município de Porto Alegre;
 
@@ -517,9 +525,9 @@ II – pagamentos indevidos a servidores, ex-servidores, segurados ou terceiros;
 
 III – interpelação extrajudicial para os demais casos, inclusive os previstos no art. 39 da Lei Federal nº 4.320, de 17 de março de 1964, e alterações posteriores.
 
-##### Seção II Do Procedimento
+##### Seção II — Do Procedimento
 
-###### Subseção I Do Procedimento de Aplicação de Penalidades por Infração à Lei
+###### Subseção I — Do Procedimento de Aplicação de Penalidades por Infração à Lei
 
 **Art. 75.** O procedimento terá início com a emissão sucessiva de:
 
@@ -551,11 +559,11 @@ III – complexa, caso sua resolução exija prazo superior a 30 (trinta) dias o
 
 **§ 5º** Em situações emergenciais, as quais ocasionem distúrbio à comunidade local, a regularização deverá ser feita imediatamente.
 
-**Art. 77.** Responde pela infração quem, por ação ou omissão, lhe deu causa, concorreu para sua prática ou dela se beneficiou.
+**Art. 77**. Responde pela infração quem, por ação ou omissão, lhe deu causa, concorreu para sua prática ou dela se beneficiou.
 
 **Art. 78.** Auto de infração é o documento pelo qual o agente competente narra a infração à legislação.
 
-**Parágrafo único.** O auto de infração poderá ser preenchido de forma manuscrita ou eletrônica e sem entrelinhas, rasuras, emendas ou espaços em branco.
+**Parágrafo único**. O auto de infração poderá ser preenchido de forma manuscrita ou eletrônica e sem entrelinhas, rasuras, emendas ou espaços em branco.
 
 **Art. 79.** São elementos do auto de infração:
 
@@ -619,9 +627,9 @@ XIII – demolição de bens imóveis que estejam em desacordo com a legislaçã
 
 **Art. 81.** Na definição do valor das multas, o julgador deverá observar a gravidade da infração, o dano causado, a capacidade econômica do infrator, a reincidência, em caso de haver, e as circunstâncias agravantes ou atenuantes estabelecidas nesta Lei Complementar.
 
-**Art. 82.** Nos casos de iminente risco à saúde, à segurança das pessoas ou ao meio ambiente, será procedida, de modo sumário e cautelar, a apreensão de animal, produto ou coisa ou a interdição de equipamentos, atividade, estabelecimento ou obra, abrindo-se, posteriormente, prazo para a defesa e o contraditório.
+**Art. 82**. Nos casos de iminente risco à saúde, à segurança das pessoas ou ao meio ambiente, será procedida, de modo sumário e cautelar, a apreensão de animal, produto ou coisa ou a interdição de equipamentos, atividade, estabelecimento ou obra, abrindo-se, posteriormente, prazo para a defesa e o contraditório.
 
-**Parágrafo único.** Verificado pela fiscalização o descumprimento de medidas previstas no caput deste artigo, serão adotadas, isolada ou cumulativamente, de acordo com as peculiaridades do caso concreto, as seguintes medidas:
+**Parágrafo único.** Verificado pela fiscalização o descumprimento de medidas previstas no *caput* deste artigo, serão adotadas, isolada ou cumulativamente, de acordo com as peculiaridades do caso concreto, as seguintes medidas:
 
 I – nova autuação;
 
@@ -647,7 +655,7 @@ b) cometido a infração sob coação ou indução ou no cumprimento de ordem de
 
 V – o agente não ser reincidente na prática de infrações.
 
-**Art. 85.** São circunstâncias que agravam a aplicação das penalidades:
+**Art. 85**. São circunstâncias que agravam a aplicação das penalidades:
 
 I – infração cometida por:
 
@@ -677,7 +685,7 @@ d) prejudicado o meio ambiente; ou
 
 e) realizado a infração à noite.
 
-**Parágrafo único.** Para fins deste artigo, excluem-se do conceito de pessoa jurídica as micro e pequenas empresas.
+**Parágrafo único**. Para fins deste artigo, excluem-se do conceito de pessoa jurídica as micro e pequenas empresas.
 
 **Art. 86.** Verifica-se a reincidência quando o infrator comete nova infração administrativa depois de decisão definitiva que o tenha condenado por infração anterior.
 
@@ -685,15 +693,15 @@ e) realizado a infração à noite.
 
 **§ 2º** Para efeito de caracterização de reincidência, não prevalece a condenação anterior se, entre a data do cumprimento ou da extinção da penalidade e a data da infração posterior, houver decorrido período de tempo superior a 3 (três) anos.
 
-**Art. 87.** Prescreve em 5 (cinco) anos a ação punitiva da Administração Municipal, Direta e Indireta, no exercício do poder fiscalizatório, objetivando apurar infração à legislação em vigor, contados da prática do ato ou, no caso de infração permanente e continuada, do dia em que tiver cessado.
+**Art. 87**. Prescreve em 5 (cinco) anos a ação punitiva da Administração Municipal, Direta e Indireta, no exercício do poder fiscalizatório, objetivando apurar infração à legislação em vigor, contados da prática do ato ou, no caso de infração permanente e continuada, do dia em que tiver cessado.
 
-###### Subseção II Do Procedimento para Ressarcimento por Pagamentos Indevidos a Servidores, Ex-Servidores, Segurados ou Terceiros
+###### Subseção II — Do Procedimento para Ressarcimento por Pagamentos Indevidos a Servidores, Ex-Servidores, Segurados ou Terceiros
 
 **Art. 88.** Constatado o pagamento indevido a servidores, ex-servidores, segurados ou terceiros, por meio da prestação de remuneração, subsídios, proventos ou outros benefícios devidos pelo Município de Porto Alegre, será aberto processo administrativo.
 
-**Parágrafo único.** O processo administrativo será instruído com a memória de cálculo do pagamento feito a maior e com a notificação do administrado, em que deverá constar os fundamentos legais aplicáveis ao ressarcimento, prazo de impugnação e as condições para o pagamento, desconto em folha ou parcelamento.
+**Parágrafo único**. O processo administrativo será instruído com a memória de cálculo do pagamento feito a maior e com a notificação do administrado, em que deverá constar os fundamentos legais aplicáveis ao ressarcimento, prazo de impugnação e as condições para o pagamento, desconto em folha ou parcelamento.
 
-###### Subseção III Do Procedimento por Interpelação Extrajudicial
+###### Subseção III — Do Procedimento por Interpelação Extrajudicial
 
 **Art. 89.** A interpelação extrajudicial é o meio pelo qual a Administração Pública notifica o interpelado para que cumpra obrigação pecuniária não relacionada às Subseções I e II desta Seção.
 
@@ -709,9 +717,9 @@ IV – o valor líquido e atualizado do crédito a ser pago ou indenizado.
 
 **Parágrafo único.** Nos casos em que a obrigação pecuniária seja de valor atualizado inferior a 500 (quinhentas) UFMs, fica dispensado o processamento da interpelação.
 
-### TÍTULO IV DAS DISPOSIÇÕES COMUNS E FINAIS
+### TÍTULO IV — DAS DISPOSIÇÕES COMUNS E FINAIS
 
-**Art. 91.** São instâncias do processo administrativo para constituição do crédito não tributário:
+**Art. 91**. São instâncias do processo administrativo para constituição do crédito não tributário:
 
 I – os órgãos responsáveis pelo julgamento dos processos, previstos no art. 74 desta Lei Complementar; e
 
@@ -719,7 +727,7 @@ II – os titulares das secretarias, autarquias ou fundação, onde realizado o 
 
 **Parágrafo único.** A competência prevista no inc. II deste artigo poderá ser delegada a servidor ou a servidores por meio de portaria com prazo determinado.
 
-**Art. 92.** O prazo para o oferecimento de impugnação será de 30 (trinta) dias.
+**Art. 92**. O prazo para o oferecimento de impugnação será de 30 (trinta) dias.
 
 **Art. 93.** A impugnação deverá conter, no mínimo:
 
@@ -737,31 +745,31 @@ VI – as provas do interpelado, se já existentes, ou, em caso negativo, o pedi
 
 **Parágrafo único.** A falta de algum dos elementos dos incs. I a VI deste artigo não poderá servir de óbice ao exame da impugnação pelo órgão competente, se for compreensível.
 
-**Art. 94.** A análise e o julgamento do processo administrativo serão efetuados em manifestação que apreciará os requisitos de admissibilidade, as provas e a tese defensiva, quando houver.
+**Art. 94**. A análise e o julgamento do processo administrativo serão efetuados em manifestação que apreciará os requisitos de admissibilidade, as provas e a tese defensiva, quando houver.
 
 **Parágrafo único.** Caso verificada inconsistência ou lacuna de dados essenciais à decisão, o órgão decisor poderá solicitar diligências.
 
 **Art. 95.** A decisão prolatada por ocasião do exame de impugnação será comunicada ao interessado para que este possa exercer direito à apresentação de recurso.
 
-**Art. 96.** A decisão que anular o processo, reconhecer sua caducidade, revogar ato administrativo ou for, de qualquer forma, favorável ao interessado, será objeto de comunicação a este pela via menos onerosa ao ente público, e no DOPA-e.
+**Art. 96.** A decisão que anular o processo, reconhecer sua caducidade, revogar ato administrativo ou for, de qualquer forma, favorável ao interessado, será objeto de comunicação a este pela via menos onerosa ao ente público, e no DOPA-*e*.
 
-**Art. 97.** Apreciada a impugnação, o impugnante será notificado para, em sendo o caso, cumprir a decisão ou apresentar recurso.
+**Art. 97**. Apreciada a impugnação, o impugnante será notificado para, em sendo o caso, cumprir a decisão ou apresentar recurso.
 
 **Art. 98.** Da decisão cabe recurso no prazo de 30 (trinta) dias.
 
-**Art. 99.** O recurso será recebido com efeito suspensivo, salvo quando:
+**Art. 99**. O recurso será recebido com efeito suspensivo, salvo quando:
 
 I – houver previsão legal em contrário; e
 
 II – da inexecução da penalidade puder resultar a ineficácia da decisão final.
 
-**Parágrafo único.** Nos casos referidos nos incs. I e II do caput deste artigo, a autoridade administrativa declarará os efeitos do recebimento do recurso.
+**Parágrafo único.** Nos casos referidos nos incs. I e II do *caput* deste artigo, a autoridade administrativa declarará os efeitos do recebimento do recurso.
 
 **Art. 100.** Os recursos das decisões serão examinados pelos titulares das respectivas pastas, ressalvada a hipótese do parágrafo único do art. 91 desta Lei Complementar.
 
 **Art. 101.** O administrado será notificado da decisão que julgar o recurso.
 
-**Parágrafo único.** A notificação será acompanhada de Documento de Arrecadação Municipal (DAM) para pagamento no prazo de 30 (trinta) dias.
+**Parágrafo único**. A notificação será acompanhada de Documento de Arrecadação Municipal (DAM) para pagamento no prazo de 30 (trinta) dias.
 
 **Art. 102.** Poderá ser autorizado o parcelamento do valor devido a qualquer momento, na forma do regulamento, hipótese em que o processo ficará suspenso até a quitação integral.
 
@@ -803,11 +811,15 @@ IV – a Lei Federal nº 13.105, de 16 de março de 2015 – Código de Processo
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 7 de novembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 
 Publicado no DOPA de 08/11/2023.
 

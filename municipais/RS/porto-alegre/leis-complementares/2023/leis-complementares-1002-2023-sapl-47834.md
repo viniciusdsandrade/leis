@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; 23.10.000009009-5\r\nPL
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47834"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47834/1002_-_r1154-23_-_23.10.000009009-5-_plce_022-23_-_normas_hidrosanitaria....docx"
 sha256_fonte: "1a40da93ce8bd0739d640af40a8888d33d47254f7d237ec58f4ad4b2abfe052b"
-sha256_texto: "7bb5d3b3b34e3a8a6113c79953fbd01793ac7ae015378a7a702f8eb8dec5966c"
+sha256_texto: "853003a6ad3726c33d7bdf0233ba6deabfb173c83869cba77aa8f8edc105e85b"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.002, de 27 de dezembro de 2023
 
-LEI COMPLEMENTAR Nº 1002, DE 27 DE DEZEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 1002, DE 27 DE DEZEMBRO DE 2023.**
 
-Altera o § 5º do art. 12, o § 2º do art. 16, o caput e os §§ 1º e 2º do art. 35, o § 4º do art. 36, o caput, o inc. I e II no art. 37, o parágrafo único do art. 42, o caput e o § 1º do art. 43; inclui o § 1º no art. 34, o § 7º no art. 36, os §§ 1º, 2º e 3º no art. 37, o § 2º no art. 43; e renumera o parágrafo único para § 1º no art. 43, todos da Lei Complementar nº 170, de 31 de dezembro de 1987, que estabelece normas para instalações hidrossanitárias e serviços públicos de abastecimento de água e esgotamento sanitário prestados pelo Departamento Municipal de Água e Esgotos (DMAE); e revoga os arts. 3º e 4º da Lei Complementar nº 206, 28 de dezembro de 1989.
+**Altera o § 5º do art. 12, o § 2º do art. 16, o *caput* e os §§ 1º e 2º do art. 35, o § 4º do art. 36, o *caput *, o inc. I e II no art. 37, o parágrafo único do art. 42, o *caput* e o § 1º do art. 43; inclui o § 1º no art. 34, o § 7º no art. 36, os §§ 1º, 2º e 3º no art. 37, o § 2º no art. 43; e renumera o parágrafo único para § 1º no art. 43, todos da Lei Complementar nº 170, de 31 de dezembro de 1987, que estabelece normas para instalações hidrossanitárias e serviços públicos de abastecimento de água e esgotamento sanitário prestados pelo Departamento Municipal de Água e Esgotos (DMAE); e revoga os arts. 3º e 4º da Lei Complementar nº 206, 28 de dezembro de 1989.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica alterado o § 5º do art. 12 da Lei Complementar nº 170, de 31 de dezembro de 1987, e alterações posteriores, conforme segue:
 
@@ -45,9 +47,9 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 “Art. 34. ....................................................................................................................
 
-**Parágrafo único.** Em atendimento ao disposto no caput deste artigo, não será emitida conta com valor inferior àquele necessário para atender aos custos de manutenção dos serviços, no valor correspondente a 4m³ (quatro metros cúbicos).” (NR)
+**Parágrafo único.** Em atendimento ao disposto no *caput* deste artigo, não será emitida conta com valor inferior àquele necessário para atender aos custos de manutenção dos serviços, no valor correspondente a 4m³ (quatro metros cúbicos).” (NR)
 
-**Art. 4º** Ficam alterados o caput e os §§ 1º e 2º do art. 35 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
+**Art. 4º** Ficam alterados o *caput* e os §§ 1º e 2º do art. 35 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
 
 “Art. 35. As tarifas de água e esgotos incidirão sobre toda a economia predial ligada à rede pública distribuidora de água.
 
@@ -67,7 +69,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **§ 7º** Os índices de preços e os seus respectivos pesos aos quais se refere o § 6º deste artigo serão discriminados e publicados por decreto.” (NR)
 
-**Art. 6º** Ficam alterados o caput e os incs. I e II e incluídos os §§ 1º, 2º e 3º no art. 37 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
+**Art. 6º** Ficam alterados o *caput* e os incs. I e II e incluídos os §§ 1º, 2º e 3º no art. 37 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
 
 “Art. 37. A tarifa social a ser fixada para manutenção dos serviços, em valor igual ao custo definido no art. 34 desta Lei Complementar, corresponderá à tarifa dos seguintes consumidores, desde que seu consumo não seja superior a 10m³ (dez metros cúbicos):
 
@@ -77,11 +79,11 @@ II – habitação coletiva, ainda desprovida de medição individualizada, cons
 
 ....................................................................................................................................
 
-**§ 1º** O benefício que trata o inc. II deste artigo será concedido pelo prazo de 12 (doze) meses, podendo ser renovado ao final deste período, se atendido ao critério descrito no caput deste artigo, bem como o beneficiado estar adimplente, no período de recebimento do benefício.
+**§ 1º** O benefício que trata o inc. II deste artigo será concedido pelo prazo de 12 (doze) meses, podendo ser renovado ao final deste período, se atendido ao critério descrito no *caput* deste artigo, bem como o beneficiado estar adimplente, no período de recebimento do benefício.
 
 **§ 2º** A não comprovação do referido no § 1º deste artigo ensejará no cancelamento do benefício.
 
-**§ 3º** Beneficiários do Programa Bolsa Família que residirem em imóveis de habitação coletiva, ou ainda os referidos no inc. II do caput deste artigo, quando não dotados de medição individualizada, não farão jus ao benefício de Tarifa Social individualmente.” (NR)
+**§ 3º** Beneficiários do Programa Bolsa Família que residirem em imóveis de habitação coletiva, ou ainda os referidos no inc. II do *caput* deste artigo, quando não dotados de medição individualizada, não farão jus ao benefício de Tarifa Social individualmente.” (NR)
 
 **Art. 7º** Fica alterado o parágrafo único do art. 42 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
 
@@ -89,11 +91,11 @@ II – habitação coletiva, ainda desprovida de medição individualizada, cons
 
 **Parágrafo único.** Excetuam-se do disposto neste artigo as ligações de água e esgoto em economias residenciais unifamiliares, cadastradas como detentoras do benefício de Tarifa Social, que serão gratuitas.” (NR)
 
-**Art. 8º** Ficam alterados o caput e o parágrafo único, renumerando-o para § 1º, e fica incluído o § 2º no art. 43 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
+**Art. 8º** Ficam alterados o *caput* e o parágrafo único, renumerando-o para § 1º, e fica incluído o § 2º no art. 43 da Lei Complementar nº 170, de 1987, e alterações posteriores, conforme segue:
 
 “Art. 43. As tarifas de serviços complementares poderão ser fixadas tomando-se por base o preço do material, transporte, legislação social e mão-de-obra empregados, acrescidos de 15% (quinze por cento) de despesas de administração.
 
-**§ 1º** O ressarcimento das despesas com serviços complementares não definidos em regulamento poderá ser feito por apropriação de custos, na mesma base de cálculo referida no caput deste artigo.
+**§ 1º** O ressarcimento das despesas com serviços complementares não definidos em regulamento poderá ser feito por apropriação de custos, na mesma base de cálculo referida no *caput* deste artigo.
 
 **§ 2º** Quando não atualizados por apropriação de custos, a recomposição da inflação dos serviços complementares será realizada com a aplicação do mesmo índice de reajuste definido nos termos do art. 36, § 4º, desta Lei Complementar.” (NR)
 
@@ -103,9 +105,13 @@ II – habitação coletiva, ainda desprovida de medição individualizada, cons
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 27 de dezembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Nelson Nemo Franchini Marisco, Procurador-Geral do Município, em exercício.
+Nelson Nemo Franchini Marisco,
+
+Procurador-Geral do Município, em exercício.
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153278
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153278/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153278"
-sha256_texto: "3cc6bfd4db255e3b52398a29f1d0be1b9995fb5436a07dd00b2b8dda169ae9f1"
+sha256_texto: "04131d5fa35568c4be279024c521f6ee29001b03a93c1ffbaf0bf5a1374a38ca"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -102,7 +102,7 @@ comutação e roteamento Concentradores de linhas de assinantes (terminais de ce
 
 As Regras Gerais para Interpretação do Sistema Harmonizado aplicar-se-ão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-12. Por não se adequar aos textos dos itens 8517.62.1 a 8517.62.6, o repetidor classifica- se no item 8517.62.7 (“Outros aparelhos emissores com receptor incorporado, digitais”), que se divide nos seguintes subitens:
+12. Por não se adequar aos textos dos itens 8517.62.1 a 8517.62.6, o repetidor classifica-se no item 8517.62.7 (“Outros aparelhos emissores com receptor incorporado, digitais”), que se divide nos seguintes subitens:
 
 8517.62.7 Outros aparelhos emissores com receptor incorporado, digitais De frequência inferior a 15 GHz e de taxa de transmissão inferior ou 8517.62.72 igual a 34 Mbit/s, exceto os interfones 8517.62.73 Interfones 8517.62.77 Outros, de frequência inferior a 15 GHz De frequência igual ou superior a 15 GHz, mas inferior ou igual a 23 GHz 8517.62.78 e taxa de transmissão inferior ou igual a 8 Mbit/s 8517.62.79 Outros
 

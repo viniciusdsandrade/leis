@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137629
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137629"
-sha256_texto: "e90fed664675ad9e0a1ef729018d06195372bd4b64125d8e0adef10725749441"
+sha256_texto: "e2858670e5d70424ed41cf0a7dd7bd041836cfdb405de1a2ec5288b0e8967529"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 92, de 17 de abril de 2024
@@ -156,7 +156,7 @@ a.2) quando destinada a compensar danos emergentes, não se sujeita à incidênc
 
 b) não se caracteriza como indenização por dano patrimonial o valor deduzido como despesa e recuperado em qualquer época, devendo esse valor recuperado ser computado na apuração do IRPJ e da CSLL. 19. Já com relação à Contribuição para o PIS/Pasep e à Cofins, por terem como base de cálculo a receita e não o lucro, a questão do acréscimo patrimonial torna-se irrelevante, de modo
 
-que tanto na indenização por dano emergente, quanto na indenização por lucros cessantes, devem incidir tais contribuições. 20. No regime de apuração não cumulativa, ao qual a Consulente informa estar sujeita, as bases de cálculo da Contribuição para o PIS/Pasep e da Cofins estão previstas no art. 1º da Lei nº 10.637, de 2002, e no art. 1º da Lei nº 10.833, de 2003, que têm redações homólogas. Confira- se, pelos dois, o texto do art. 1º da Lei nº 10.637, de 2002:
+que tanto na indenização por dano emergente, quanto na indenização por lucros cessantes, devem incidir tais contribuições. 20. No regime de apuração não cumulativa, ao qual a Consulente informa estar sujeita, as bases de cálculo da Contribuição para o PIS/Pasep e da Cofins estão previstas no art. 1º da Lei nº 10.637, de 2002, e no art. 1º da Lei nº 10.833, de 2003, que têm redações homólogas. Confira-se, pelos dois, o texto do art. 1º da Lei nº 10.637, de 2002:
 
 Lei nº 10.637, de 30 de dezembro de 2002:
 
@@ -234,7 +234,7 @@ Assinatura digital Assinatura digital GUSTAVO SALTON ROTUNNO A. L. DA ROSA OTHON
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a presente Solução de Consulta, declarando-a parcialmente vinculada à Solução de Consulta Cosit nº 311, de 2019, e à Solução de Consulta Cosit nº 21, de 2018. Publique- se e divulgue-se, nos termos do artigo 43 da Instrução Normativa RFB nº 2.058, de 2021. Dê-se ciência à Interessada.
+Aprovo a presente Solução de Consulta, declarando-a parcialmente vinculada à Solução de Consulta Cosit nº 311, de 2019, e à Solução de Consulta Cosit nº 21, de 2018. Publique-se e divulgue-se, nos termos do artigo 43 da Instrução Normativa RFB nº 2.058, de 2021. Dê-se ciência à Interessada.
 
 Assinatura digital RODRIGO AUGUSTO VERLY DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Coordenador-Geral da Cosit
 

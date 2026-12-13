@@ -41,8 +41,8 @@ APOIAR O 1.878.352,39 19.001.20.608.2037.2021 DESENVOLVIMENTO DA 4420 0616 AGRIC
 
 TOTAL R$ 1.878.352,39
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, às 17:18, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6197567 e o código CRC 6AA9BB6D.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6197567 e o código CRC 6AA9BB6D.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.106400/2019-49 SEI nº 6197567

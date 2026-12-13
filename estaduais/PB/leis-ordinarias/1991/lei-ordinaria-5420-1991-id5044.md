@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 420 , de 08 de julho de 19 91
 
-Reconhece de Utilidade Pública a As- sociação dos Produtores Rurais do Bra vo, e dá outras providências.
+Reconhece de Utilidade Pública a Associação dos Produtores Rurais do Bra vo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu ~anc10no a seguinte Lei;
 

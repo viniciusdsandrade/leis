@@ -29,6 +29,6 @@ Publicado no DIARIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 31-32-1954
 
 **Parágrafo único** - Os demais ocupantes de car - gos cuja denominação não foi alterada por esta Lei, passarão a per ceber os vencimentos correspondentes à nova estruturação.
 
-**Art. 3º** - Fica extinto um (1) cargo de Escritu rario Classe "F" e criado um cargo de Bibliotecário-Arquivista Pa- drão "K", extinto um (1) cargo de Contínuo Classe "E"' e criado um (1) de Porteiro, Padrão "G".
+**Art. 3º** - Fica extinto um (1) cargo de Escritu rario Classe "F" e criado um cargo de Bibliotecário-Arquivista Padrão "K", extinto um (1) cargo de Contínuo Classe "E"' e criado um (1) de Porteiro, Padrão "G".
 
 **Art. 40** - Esta Lei entrará em vigor no dia 10 de janeiro de 1955, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 660 da Proclamação da Repúbl1 ca• Eis hafor

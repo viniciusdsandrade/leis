@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo Estadual 
 
 **Art. 1º** O art. 4º da Lei Estadual nº 7.158, de 17 de junho de 2010, passa a vigorar acrescido do parágrafo 5º, com a seguinte redação:
 
-“Art. 4º Compete ao Procurador Geral da Assembleia Legislativa dirigir os trabalhos da Procuradoria com autonomia e independência, cabendo-lhe distribuir os processos administrativos ou judiciais afeitos às competências da Procuradoria ou atuar pessoalmente e com soberania nestes processos, cabendo- lhe inclusive avocar para si a atuação em qualquer destes processos, competindo- lhe, inclusive, aprovar ou rejeitar parecer ofertado, sendo-lhe vedado, contudo, interferir na convicção jurídica manifestada pelos Procuradores em suas atuações institucionais.
+“Art. 4º Compete ao Procurador Geral da Assembleia Legislativa dirigir os trabalhos da Procuradoria com autonomia e independência, cabendo-lhe distribuir os processos administrativos ou judiciais afeitos às competências da Procuradoria ou atuar pessoalmente e com soberania nestes processos, cabendo-lhe inclusive avocar para si a atuação em qualquer destes processos, competindo-lhe, inclusive, aprovar ou rejeitar parecer ofertado, sendo-lhe vedado, contudo, interferir na convicção jurídica manifestada pelos Procuradores em suas atuações institucionais.
 
 (...)
 

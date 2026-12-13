@@ -122,7 +122,7 @@ c) o veículo seja novo e esteja beneficiado com a isenção do IPI, nos termos 
 
 II - ressalvados os casos excepcionais em que ocorra destruição completa do veículo ou seu desaparecimento, o benefício somente poderá ser utilizado uma única vez;
 
-III - quanto à manutenção dos créditos fiscais, pelos estabele-cimentos fabricantes, observar-se-á o disposto no inciso XIV do art. 101;
+III - quanto à manutenção dos créditos fiscais, pelos estabelecimentos fabricantes, observar-se-á o disposto no inciso XIV do art. 101;
 
 IV - o imposto incidirá, normalmente, sobre quaisquer acessórios opcionais, que não sejam equipamentos originais do veículo adquirido;
 
@@ -218,7 +218,7 @@ XIX - nas saídas internas de leite pasteurizado tipo especial, com 3,2% de gord
 
 XXIII - o inciso XXXIII do art. 71:
 
-XXXIII - nas operações com os veículos automotores relacionados no § 18, promovidas pelos estabelecimentos fabricantes, importa-dores ou empresas concessionárias, nos percentuais, períodos e condições previstos no referido parágrafo (Convs. ICMS 37/92, 71/92, 77/92, 132/92, 133/92, 86/93, 87/93 e 44/94);
+XXXIII - nas operações com os veículos automotores relacionados no § 18, promovidas pelos estabelecimentos fabricantes, importadores ou empresas concessionárias, nos percentuais, períodos e condições previstos no referido parágrafo (Convs. ICMS 37/92, 71/92, 77/92, 132/92, 133/92, 86/93, 87/93 e 44/94);
 
 XXIV - o inciso XLIV do art. 71, surtindo efeitos a partir de 01/04/94:
 
@@ -532,7 +532,7 @@ g) execução de música, individualmente ou por conjuntos.
 
 71 - ecauchutagem ou regeneração de pneus para o usuário final.
 
-72 - econdicionamento, acondicionamento, pintura, beneficiamen-to, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos não destinados a industrialização ou comercialização.
+72 - econdicionamento, acondicionamento, pintura, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, anodização, corte, recorte, polimento, plastificação e congêneres, de objetos não destinados a industrialização ou comercialização.
 
 73 - ustração de bens móveis, quando o serviço for prestado para usuário final do objeto lustrado.
 
@@ -556,7 +556,7 @@ g) execução de música, individualmente ou por conjuntos.
 
 83 - axidermia.
 
-84 - ecrutamento, agenciamento, seleção, colocação ou forneci-mento de mão-de-obra, mesmo em caráter temporário, inclusive por empregados do prestador de serviço ou por trabalhadores avulsos por ele contratados.
+84 - ecrutamento, agenciamento, seleção, colocação ou fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive por empregados do prestador de serviço ou por trabalhadores avulsos por ele contratados.
 
 85 - ropaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários (exceto sua impressão, reprodução ou fabricação).
 

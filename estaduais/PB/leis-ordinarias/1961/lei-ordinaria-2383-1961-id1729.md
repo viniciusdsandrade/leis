@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.383 de 23 de Setembro de 19 61 Autoriza a concessão de subvenção ao Centro de Serviço Social Rural Padre Jo- vino, de Santa Luzia.
+LEI N. 2.383 de 23 de Setembro de 19 61 Autoriza a concessão de subvenção ao Centro de Serviço Social Rural Padre Jovino, de Santa Luzia.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 

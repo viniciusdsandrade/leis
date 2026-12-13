@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4233"
 data: 2018-01-11
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS FERROVIÁRIOS DA ESTRADA DE FERRO MADEIRA MAMORÉ &#8211; ASFEMM, COM SEDE NO MUNICÍPIO DE PORTO VELHO."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS FERROVIÁRIOS DA ESTRADA DE FERRO MADEIRA MAMORÉ – ASFEMM, COM SEDE NO MUNICÍPIO DE PORTO VELHO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 07"
 fonte: "https://sapl.al.ro.leg.br/norma/8231"

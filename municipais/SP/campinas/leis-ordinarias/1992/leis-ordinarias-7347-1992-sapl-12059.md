@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12059"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12059/12059_texto_integral.pdf"
 sha256_fonte: "38787bd0cdf13949e760c5225aa99f2692377823a04cf0ffe6d9d58d0c556435"
-sha256_texto: "a23ae62ce86fa1f61d158628b56969748cb0f9a5b1a3a3cd98cd035c3900e24f"
+sha256_texto: "8d60cd94654e34b32e6d68e27745219d15ccc83cd07c9e0113a330fe4768e1ff"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA GERALDO ROBIM UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Geraldo Robim, a Rua 10 do Jardim Santa Rosa, com início na Rua Jandyr Salles e término na Rua 20 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Geraldo Robim, a Rua 10 do Jardim Santa Rosa, com início na Rua Jandyr Salles e término na Rua 20 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de dezembro de 1992 JACÓ BITTAR Prefeito Municipal
 

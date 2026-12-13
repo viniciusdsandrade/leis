@@ -21,11 +21,11 @@ LEI N.° 3.137 , de 7 de de 19 64 Janeiro Autoriza o Estado da Paraí ba a garan
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Estado da Paraíba, por intermédio do seu Govêrno, autorizado a garantir um empréstimo, até à importância de ......... Cr$ 50. 000. 000, 00 (cinquenta milhões de cruzeiros), a ser contraido pela Pre- feitura Municipal de Campina Grande na Caixa Econômica Federal ou em outro estabelecimento de crédito.
+**Art. 1º** - Fica o Estado da Paraíba, por intermédio do seu Govêrno, autorizado a garantir um empréstimo, até à importância de ......... Cr$ 50. 000. 000, 00 (cinquenta milhões de cruzeiros), a ser contraido pela Prefeitura Municipal de Campina Grande na Caixa Econômica Federal ou em outro estabelecimento de crédito.
 
 **Art. 2º** - O empréstimo destinar-se-á ao custeio dos ser - viços de extensão da linha condutora de energia elétrica da CHESF aos Distri - tos rurais de Boa Vista e Massaranduba, em Campina Grande e à sede do Muni cípio de Fagundes.
 
-**Art. 3º** - Caso venha o Estado, como fiador, a pagar algu- ma das prestações do empréstimo, ficará sub-rogado no recebimento da meta - de das quotas do Impôsto de Rendas que por Lei forem atribuidas à Prefeitura, até o completo ressarcimento da quantia dispendida.
+**Art. 3º** - Caso venha o Estado, como fiador, a pagar alguma das prestações do empréstimo, ficará sub-rogado no recebimento da meta - de das quotas do Impôsto de Rendas que por Lei forem atribuidas à Prefeitura, até o completo ressarcimento da quantia dispendida.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário.
 

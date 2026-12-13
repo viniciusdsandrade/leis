@@ -19,11 +19,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 2.319, DE 6 DE JULHO DE 2010. Determina a inclusão dos dados sanguí- neos na Carteira Nacional de Habilitação - CNH, emitida pelo Estado de Rondônia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7° do ar- tigo 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** A Carteira Nacional de Habilitação - CNH, incluindo a permissão para dirigir, emitida pelo Estado de Rondônia deve, obrigatoriamente, conter o tipo sanguíneo e o fato RH, no campo reservado para anotar os dados variáveis do habilitado.
 
-**Art. 2°.** A inclusão do tipo sanguíneo e fator RH na CNH indepente de requeri- mento do motorista, que deve fornecer o exame laboratorial contendo os dados juntamen- te com os documentos pessoais necessários para a emissão da primeira habilitação.
+**Art. 2°.** A inclusão do tipo sanguíneo e fator RH na CNH indepente de requerimento do motorista, que deve fornecer o exame laboratorial contendo os dados juntamente com os documentos pessoais necessários para a emissão da primeira habilitação.
 
 **Parágrafo único.** O exame descrito no caput será exigido quando da renovação de CNH que não contenha o tipo sanguíneo e fator RH do habilitado.
 

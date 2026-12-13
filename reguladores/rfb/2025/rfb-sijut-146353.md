@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146353
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146353/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146353"
-sha256_texto: "c082dce63b3d61c9dec448fa9aac3ebd92a3c097b8c9463c3e59f6a48864182e"
+sha256_texto: "940c75f16f3f49851b995bf5da729dd64c2e253a4bde841c55608cd404088862"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98225, de 28 de agosto de 2025
@@ -84,7 +84,7 @@ Esta posição compreende as preparações para iniciar ou acelerar certos proce
 
 b) As do segundo grupo são misturas à base de compostos cuja natureza e proporções variam consoante a reação química a catalisar. Estas preparações incluem: 1º) Os "catalisadores de radical livre" (por exemplo, soluções orgânicas de peróxidos orgânicos ou de compostos azoicos, misturas redox); (...) As preparações do segundo grupo são geralmente utilizadas no decurso da fabricação dos polímeros. (grifou-se)
 
-13. Destarte, o produto em apreço, sendo um iniciador de reação constituído por um peróxido orgânico, em mistura com um agente dessensibilizante, de utilização no decurso da fabricação de polímeros (especificamente na etapa de iniciação da polimerização radicalar), mostra- se condizente com o escopo da posição 38.15, a qual inclui os seguintes desdobramentos em subposições de primeiro nível:
+13. Destarte, o produto em apreço, sendo um iniciador de reação constituído por um peróxido orgânico, em mistura com um agente dessensibilizante, de utilização no decurso da fabricação de polímeros (especificamente na etapa de iniciação da polimerização radicalar), mostra-se condizente com o escopo da posição 38.15, a qual inclui os seguintes desdobramentos em subposições de primeiro nível:
 
 38.15 Iniciadores de reação, aceleradores de reação e preparações catalíticas, não especificados nem compreendidos noutras posições. 3815.1 - Catalisadores em suporte: 3815.90 - Outros
 

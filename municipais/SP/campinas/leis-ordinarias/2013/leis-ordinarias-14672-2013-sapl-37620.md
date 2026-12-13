@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/37620"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37620/37620_texto_integral.pdf"
 sha256_fonte: "c6f055f28b9dab26407da463a0fe73b1b7ca7d28e1f9a192b29a8078d9e62ba7"
-sha256_texto: "e11d55e0ceaaa5369c2e37a23fbc1b9cbbf5b6dd2b7ca2d706fcec496d659ece"
+sha256_texto: "04a30ba401f54fcf5fa6f22a2467c56564e2cacf3cd3429762e6170fb594964a"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ Art. 2º- A dimensão do cartaz ou placa, citados no artigo anterior, deverá te
 
 Art. 3º- O descumprimento dos dispositivos desta Lei acarretará nas seguintes sanções:
 
-I - Advertência por escrito, notiﬁcando-se o infrator para sanar a irregularidade, no prazo de 10 (dez) dias, contado da notiﬁcação, sob pena de multa.
+I - Advertência por escrito, notificando-se o infrator para sanar a irregularidade, no prazo de 10 (dez) dias, contado da notificação, sob pena de multa.
 
 II - Não sanada a irregularidade, será aplicada multa no valor de 300 (trezentas) UFIC's.
 
@@ -37,7 +37,7 @@ III - Em caso de reincidência, a multa prevista no inciso anterior será aplica
 
 IV - Persistindo a irregularidade, mesmo após a imposição de multa em dobro, será suspenso o alvará de licenciamento e funcionamento concedido à empresa, por até 30 (trinta) dias, devendo após o decurso desse prazo ser regularmente cassado pelo Poder Público Municipal, com a interdição e lacração do estabelecimento.
 
-**Parágrafo único** - A ﬁscalização do cumprimento dos dispositivos desta Lei ﬁcará a cargo do Poder Executivo, através do órgão competente.
+**Parágrafo único** - A fiscalização do cumprimento dos dispositivos desta Lei ficará a cargo do Poder Executivo, através do órgão competente.
 
 Art. 4º- Todos os recursos oriundos desta Lei serão destinados ao Fundo Municipal de Defesa dos Direitos da Criança e do Adolescente.
 

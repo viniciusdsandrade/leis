@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.850, de 25 de junho de 2009
 
-Certifico. para os devidos fi ns. que esta
+Certifico. para os devidos fins. que esta
 
 LEI fOI pu bl icada no DOE. nesta Data ?C I -= ( I r'! !6 J L\ )"' 0 (·' ; L~ Gl'rf. nna Execuliv8 de Registro de Atos e '"' L· · ' I ·~I ;.j çãrJ rla Casa Civil do G(Jvern<\dm
 

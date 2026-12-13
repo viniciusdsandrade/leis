@@ -75,11 +75,11 @@ CAPITULOll DOSEIXOSDEATUAÇÃO
 
 ##### Seção l Do Eixo Gestão e Economia
 
-Art. 6' As ações do Eixo Gestão e Economia têm como propósito a ges- tão integrada, eficiente, sustentável e transparente dos recursos do Estado, a Hlm de melho- rar o ambiente de negócios, induzir o desenvolvimento económico e promover o bem-estar dapopulação.
+Art. 6' As ações do Eixo Gestão e Economia têm como propósito a gestão integrada, eficiente, sustentável e transparente dos recursos do Estado, a Hlm de melhorar o ambiente de negócios, induzir o desenvolvimento económico e promover o bem-estar dapopulação.
 
 Art. 7' O Govemo do Estado buscara aprimorar a gestão administrativa e Êlscale a transparência das infomiações a Himde oferecer serviços públicos de qualidade.
 
-Art. 8' O Eixo Gestão e Economia será orientado pelos seguintes objeti- vos
+Art. 8' O Eixo Gestão e Economia será orientado pelos seguintes objetivos
 
 1 - modernizar a gestãopública; 11- promover o equilíbrio e a sustentabilidade fiscal; e 111- aprimorar a govemança pública
 
@@ -101,7 +101,7 @@ Assembleia Legislativa
 
 Art. 9' As açõesdo Eixo DesenvolvimentoSustentáveltêm comopro- pósito pensar o desenvolvimento de Roraima de fomla integrada e sustentável, favorecendo a melhoria do ambiente de negócios, a competitividade e a liberdade económica.
 
-**Art. 10.** 0 Estado buscarao desenvolvimentocom foco na qualidade de vida das pessoas,consolidando Roraima como modelo para Região Amazónica na concilia- ção de produção e sustentabilidade.
+**Art. 10.** 0 Estado buscarao desenvolvimentocom foco na qualidade de vida das pessoas,consolidando Roraima como modelo para Região Amazónica na conciliação de produção e sustentabilidade.
 
 **Art. 11.** 0 Eixo Desenvolvimento Sustentávelserá orientado pelos se guintes objetivos:
 
@@ -109,19 +109,19 @@ Art. 9' As açõesdo Eixo DesenvolvimentoSustentáveltêm comopro- pósito pensa
 
 111- construir e consolidar conexões com mercados globais $ 1' O impulsionamento do desenvolvimento económico-ambiental tem por premissa a manutenção de um ambiente favorável à implementação e ao fortalecimento de negócios no Estado, buscando ampliar a competitividade.
 
-$ 2' O fortalecimento dos setoresprodutivos estratégicosvisa a pemiitir, de maneira articulada e sustentável, o aproveitamento das vantagenscompetitivas e das ri- quezas do Estado.
+$ 2' O fortalecimento dos setoresprodutivos estratégicosvisa a pemiitir, de maneira articulada e sustentável, o aproveitamento das vantagenscompetitivas e das riquezas do Estado.
 
-$ 3' A construção e consolidação de conexões com mercados globais ob- jetiva proporcionar condições necessáriaspara favorecer e facilitar o acessode produtos e serviços roraimenses a mercados extemos.
+$ 3' A construção e consolidação de conexões com mercados globais objetiva proporcionar condições necessáriaspara favorecer e facilitar o acessode produtos e serviços roraimenses a mercados extemos.
 
 ##### Seção lll Do Eixo Saúde
 
-**Art. 12.** As ações do Eixo Saúde têm como propósito assegwar políticas públicas voltadas à promoção, à proteção e à recuperação da saúde, contribuindo com a me- lhoria da qualidade de vida da população.
+**Art. 12.** As ações do Eixo Saúde têm como propósito assegwar políticas públicas voltadas à promoção, à proteção e à recuperação da saúde, contribuindo com a melhoria da qualidade de vida da população.
 
 **Art. 13.** O Eixo Saúdeterá como foco a universalidade, a transpmência, a regionalização e a educaçãopermanente, buscando a qualidade e a eficiência do Sistema Estadual de Saúde.
 
 **Art. 14.** O Eixo Saúdeserá orientado pelos seguintes objetivos: 1- garantir a integralidade da assistência,com atendimento humanizado; 11- promover o planejamento regional integrado da saúde;e 111- implementar a educação permanente em saúde.
 
-$ 1' A integralidade da assistência com atendimento humanizado visa a implementar políticas públicas para a melhoria dos serviços prestados nas unidades de saú- de do Estado
+$ 1' A integralidade da assistência com atendimento humanizado visa a implementar políticas públicas para a melhoria dos serviços prestados nas unidades de saúde do Estado
 
 $ 2' O planeamento regional da saúde objetivo ofertar açõese serviços públicos enlcientes,resolutivos, estruturados e capilarizados, facilmente acessíveis a toda a população do Estado.
 
@@ -133,7 +133,7 @@ $ 3' A educação permanente em saúde será baseada na qualificação dos profi
 
 ##### Seção IV Do Eixo Bem-estar
 
-**Art. 15.** As ações do Eixo Bem-estar têm como propósito fomentar e for- talecer o empreendedorismosocial, comprometido com o desenvolvimento socioeconómico das íàmílias, indivíduos e grupos em situação de vulnerabilidade.
+**Art. 15.** As ações do Eixo Bem-estar têm como propósito fomentar e fortalecer o empreendedorismosocial, comprometido com o desenvolvimento socioeconómico das íàmílias, indivíduos e grupos em situação de vulnerabilidade.
 
 **Art. 16.** As ações do Eixo Bem-estar priorizarão: 1- a qualidade de vida;
 
@@ -145,13 +145,13 @@ V - a segurançaalimentar e nutricional
 
 **Art. 17.** O Eixo Bem-estar será orientado pelos seguintes objetivos: 1 - reduzir as desigualdadessociais, efetivando os direitos fundamentais e a cidadania;
 
-[[ - aperfeiçoar a gestão estratégica institucional, a govemança e a gestão daspolíticas intersetoriais, com foco na promoção do bem-estar; e 111- promover estratégiaspara acessoao emprego e à renda, contribuindo para a promoção da igualdade de direitos sociais e emancipação económica daspessoas. $ 1' Para a efetiva redução das desigualdadessociais, o Estado buscara a redução dos índices de pobreza e de desigualdade,bem como da vulnerabilidade social, promovendo a autonomia do indivíduo mediante serviços socioassistenciais $ 2' O objetivo descritono inciso ll do caput desteartigo buscarao au- mento do índice de reintegração às famílias de crianças e jovens vítimas de violação de di- reitos, com diminuição no tempo de abrigamento, buscando a redução do índice de violên- cia, abuso de drogas, doenças sexualmente transmissíveis e gravidez entre jovens vulnerá- veis, migrantes ou não, por meio de ações intersetoriais
+[[ - aperfeiçoar a gestão estratégica institucional, a govemança e a gestão daspolíticas intersetoriais, com foco na promoção do bem-estar; e 111- promover estratégiaspara acessoao emprego e à renda, contribuindo para a promoção da igualdade de direitos sociais e emancipação económica daspessoas. $ 1' Para a efetiva redução das desigualdadessociais, o Estado buscara a redução dos índices de pobreza e de desigualdade,bem como da vulnerabilidade social, promovendo a autonomia do indivíduo mediante serviços socioassistenciais $ 2' O objetivo descritono inciso ll do caput desteartigo buscarao aumento do índice de reintegração às famílias de crianças e jovens vítimas de violação de direitos, com diminuição no tempo de abrigamento, buscando a redução do índice de violência, abuso de drogas, doenças sexualmente transmissíveis e gravidez entre jovens vulneráveis, migrantes ou não, por meio de ações intersetoriais
 
 $ 3' A ampliação do acessoao emprego e à renda visará à promoção da igualdade de direitos sociais, favorecendo a emancipação económica e social de pessoas em situação de desproteção, risco e vulnerabilidade.
 
 ##### Seção V Do Eixo Educação
 
-**Art. 18.** As ações do Eixo Educação objetivam garantir que todas as cri- anças, adolescentes,jovens e adultos, especialmente os menos favorecidos e aqueles com deficiência, tenham acessoà escola e à educação,aprendendoem ambiente acolhedor, sau- dável e livre de qualquer fobia de violência.
+**Art. 18.** As ações do Eixo Educação objetivam garantir que todas as crianças, adolescentes,jovens e adultos, especialmente os menos favorecidos e aqueles com deficiência, tenham acessoà escola e à educação,aprendendoem ambiente acolhedor, saudável e livre de qualquer fobia de violência.
 
 Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 -- Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima -- Brasil -- ALE na Internet: ]3:]3:W:ê!:r!:!gg:!21.
 
@@ -159,11 +159,11 @@ Asnmbleia Leglslativ/a ; ll li$1$ig ASSEMBLEIA LEGiSL.Alva DO ESTADO DE RORAiMA
 
 **Art. 19.** O Eixo Educação abrange a educaçãobásica, a educaçãoprofis- sional e a educaçãosuperior, e será focado na valorização profissional e no reconhecimento do multiculturalismo do Estado de Roraima e da Amazânia.
 
-**Art. 20.** O Eixo Educação será orientado pelos seguintes objetivos: 1 - garantir o acessoe o desenvolvimento escolar para todos; 11- universalizar a educaçãoprofissional técnica integrada ao ensino mé- dio ou habi]itação proâssiona] técnica de nível médio e a educaçãosuperior; e 111- valorizar os profissionais da educação.
+**Art. 20.** O Eixo Educação será orientado pelos seguintes objetivos: 1 - garantir o acessoe o desenvolvimento escolar para todos; 11- universalizar a educaçãoprofissional técnica integrada ao ensino médio ou habi]itação proâssiona] técnica de nível médio e a educaçãosuperior; e 111- valorizar os profissionais da educação.
 
-$ 1' Para a garantia do desenvolvimento escolar para todos, o Estado bus- cara que toda criança, adolescente e jovem tenha garantido o acessoà escola, com condi- ções dignas de permanência e aprendizagem.
+$ 1' Para a garantia do desenvolvimento escolar para todos, o Estado bus- cara que toda criança, adolescente e jovem tenha garantido o acessoà escola, com condições dignas de permanência e aprendizagem.
 
-$ 2' A universalização da educação profissional técnica integrada ao ensi- no médio ou habilitação profissional técnica de nível médio e a educação superior em Ro- raima envolve ações de qualiülcação e de educaçãoadequadaao longo da vida do estudante, visando à sua inserção no mercado de trabalho
+$ 2' A universalização da educação profissional técnica integrada ao ensino médio ou habilitação profissional técnica de nível médio e a educação superior em Roraima envolve ações de qualiülcação e de educaçãoadequadaao longo da vida do estudante, visando à sua inserção no mercado de trabalho
 
 $ 3' A valorização dos proâssionais da educaçãotem como foco elevar a qualidade das etapas, modalidades e níveis da educaçãono Estado, por meio da fomlação continuada dos proâlssionais da Educação.
 
@@ -175,31 +175,31 @@ $ 3' A valorização dos proâssionais da educaçãotem como foco elevar a quali
 
 1 - oferecer segurançapública e defesa social de excelência, de forma de mocrática , cidadã e antirracista;
 
-11-- modernizaros órgãosde segurançapública, e consecutivamente, a valorização dos profissionais da segurançapública; e 111- garantir um sistema penitenciário humanizado, que propicie ao ree- ducando condições dignas de privação de liberdade visando à ressocialização deste. $ 1' A excelência na segurançapública será promovida mediante uma po- lítica prioritária de alocação de recursos públicos destinados a execução das ações íinalísti- cas dos órgãos, e numa gestão democrática, cidadã e antirracista, e mediante: 1- o incremento da sensaçãode segurança;e 11- a melhoria das condições de trabalho das forças policiais, de forma or- ganizada e planeada, por meio do desenvolvimento organizacional e funcional, da moder- nização constante da inâaestrutura flísica, do aparelhamento técnico e logístico e da capaci- tação profissional.
+11-- modernizaros órgãosde segurançapública, e consecutivamente, a valorização dos profissionais da segurançapública; e 111- garantir um sistema penitenciário humanizado, que propicie ao reeducando condições dignas de privação de liberdade visando à ressocialização deste. $ 1' A excelência na segurançapública será promovida mediante uma política prioritária de alocação de recursos públicos destinados a execução das ações íinalísti- cas dos órgãos, e numa gestão democrática, cidadã e antirracista, e mediante: 1- o incremento da sensaçãode segurança;e 11- a melhoria das condições de trabalho das forças policiais, de forma organizada e planeada, por meio do desenvolvimento organizacional e funcional, da modernização constante da inâaestrutura flísica, do aparelhamento técnico e logístico e da capacitação profissional.
 
 Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima -- Brasil ALE na Intemet: WWW:ê!:t!.:lçg,br
 
 $$ BLEIA LEGISLATIVA DO ESTADO DE RORAIMA n !!!.-------i8 o"'" '. "'
 
-$ 2' A modemização dos órgãos de segurançapública será realizada me- diante a otimização das condiçõesde trabalho dos profissionais da segurançapública, de forma organizada e planeada, mediante o desenvolvimento organizacional e a atualização constanteda inítaestrutura física e o aparelhamento técnico e logístico dos órgãos envolvi- dos; e consequentemente,a valorização dos seus pronlssionais através da melhoria das con- dições de trabalho, a formação e a capacidadeprofissional e ascensãofuncional. $ 3' Um sistema prisional cidadão que permita ao reeducando condições dignas de privação de liberdadecomo fomla de prevençãode distúrbios,promovendoa reintegração do indivíduo inâator à sociedade, com redução da taxa de reincidência crimi- nal
+$ 2' A modemização dos órgãos de segurançapública será realizada mediante a otimização das condiçõesde trabalho dos profissionais da segurançapública, de forma organizada e planeada, mediante o desenvolvimento organizacional e a atualização constanteda inítaestrutura física e o aparelhamento técnico e logístico dos órgãos envolvidos; e consequentemente,a valorização dos seus pronlssionais através da melhoria das condições de trabalho, a formação e a capacidadeprofissional e ascensãofuncional. $ 3' Um sistema prisional cidadão que permita ao reeducando condições dignas de privação de liberdadecomo fomla de prevençãode distúrbios,promovendoa reintegração do indivíduo inâator à sociedade, com redução da taxa de reincidência criminal
 
 ##### Seção Vll Do Eixo Infraestrutura
 
 **Art. 23.** As ações do Eixo Inâaestrutura visarão à criação de condições e bases para o desenvolvimento sustentável do Estado, favorecendo a qualidade de vida da população.
 
-**Art. 24.** O Eixo Inâaestrutura será orientado pelos seguintes objetivos: 1 - viabilizar a estruturação, a ampliação e o aprimoramento dos serviços de água e esgoto e da geração de energia elétrica limpa; 11- reestruturar e ampliar a malha viária do Estado, de fobia articulada com os transportes intemlodais; e 111- implementar em todo Estado uma inâaestrutura de rede híbrida de comunicaçãode dados em bandalarga(Intranet) com acessoà Intemet, interligando os ór- gãos do govemo, por meio da incorporação e da difusão das Tecnologias de Informação e Comunicação (TICs).
+**Art. 24.** O Eixo Inâaestrutura será orientado pelos seguintes objetivos: 1 - viabilizar a estruturação, a ampliação e o aprimoramento dos serviços de água e esgoto e da geração de energia elétrica limpa; 11- reestruturar e ampliar a malha viária do Estado, de fobia articulada com os transportes intemlodais; e 111- implementar em todo Estado uma inâaestrutura de rede híbrida de comunicaçãode dados em bandalarga(Intranet) com acessoà Intemet, interligando os órgãos do govemo, por meio da incorporação e da difusão das Tecnologias de Informação e Comunicação (TICs).
 
 $ 1' O objetivo disposto no inciso l do caput deste artigo será alcançado mediante ações que busquem:
 
 1 - a geração de energia em bases renováveis e seguras;
 
-11- o aumento da participação de energias alternativas na matriz energéti- ca;
+11- o aumento da participação de energias alternativas na matriz energética;
 
 111- a expansãoda rede de inâaestruturade energiaelétrica a todos os municípios e vilas do interior do Estado.
 
 IV - a melhoria da qualidade do serviço de fornecimento de água e roleta e tratamento de esgoto.
 
-$ 2' A reestruturação e a ampliação da infraestrutura viária buscara garan- tir a liberdade de locomoção das pessoas,o escoamento da produção do campo e o favore- cimento das atividades comerciais e de turismo, garantindo a segurança e trafegabilidade das rodovias estaduais; de forma integrar os diferentes modais de transportes, a âlm de am- pliar, melhorar e dinamizar a circulação nacional e intemacional de pessoase de cargas. $ 3' O objetivo dispostono inciso 111do caput destealugo seráalcançado lediantc ações que busquem: l o aumento da eHlciênciaadministrativa;
+$ 2' A reestruturação e a ampliação da infraestrutura viária buscara garantir a liberdade de locomoção das pessoas,o escoamento da produção do campo e o favorecimento das atividades comerciais e de turismo, garantindo a segurança e trafegabilidade das rodovias estaduais; de forma integrar os diferentes modais de transportes, a âlm de ampliar, melhorar e dinamizar a circulação nacional e intemacional de pessoase de cargas. $ 3' O objetivo dispostono inciso 111do caput destealugo seráalcançado lediantc ações que busquem: l o aumento da eHlciênciaadministrativa;
 
 Praçado CentroCívico, 202 -- Centro-- Fine (95) 3623-1395-- Telefax(95) 3224-7777 CEP 69309-380 Boa Vista -- Roraima -- Brasil -- ALE na Intemet: WWW:a!:!3.:!ea:tx
 
@@ -211,11 +211,11 @@ V -- a capacitaçãodos cidadãos para o acessoe uso dos bens e serviços de go 
 
 ##### Seção Vlll Da Ciência, Tecnologia e Inovação
 
-**Art. 25.** As ações do Eixo Ciência, Tecnologia e Inovação (CT&l) visa- rão à interação das Instituições de Ciência, Tecnologia e Inovação (ICT&ls) e entidades de gestãopública, os processose os instrumentosnecessáriosà promoçãoda inovação por meio do desenvolvimento da pesquisa científica e tecnológica; contribuindo eÊetivamente para o desenvolvimento equilibrado, justo e sustentável do Estado.
+**Art. 25.** As ações do Eixo Ciência, Tecnologia e Inovação (CT&l) visarão à interação das Instituições de Ciência, Tecnologia e Inovação (ICT&ls) e entidades de gestãopública, os processose os instrumentosnecessáriosà promoçãoda inovação por meio do desenvolvimento da pesquisa científica e tecnológica; contribuindo eÊetivamente para o desenvolvimento equilibrado, justo e sustentável do Estado.
 
 **Art. 26.** O Eixo Ciência, Tecnologia e Inovação (CT&l) será orientado pelos seguintes objetivos: 1- fomentar a pesquisa científica básica e tecnológica; 11- modernizar e ampliar a inâ'aestrutura de CT&l; e 111- formar e fixa os recursos humanos. $l' O objetivo disposto no inciso l do caput deste artigo será alcançado mediante ações que busquem: 1 -- o fortalecimento da pesquisa científica básica e tecnológica; 11- a implantação do Ambiente Virtual Multiusuários da Rede de Pesquisae Inovação Tecnológica(REDETEC); 111-- o incentivo à comercialização da pesquisa pública; e IV o estímulo à cooperação entre instituições líderes em áreasestratégicas. $2' O objetivo disposto no inciso ll do caput deste artigo será alcançado mediante ações que busquem: 1 -- a implantação de Centros e Laboratórios Estaduais Multiusuários em áreas estratégicas, inclusive em cooperação com centros globais de Pesquisa e Desenvolvimento (P&D); 11 o fortalecimento de programas de apoio à infraestrutura de pesquisa das ICT&ls;e 111-- a implantação e a expansãodas redes híbridas de comunicação em banda larga em todo Estado. $3' O objetivo disposto no inciso 111do caput deste artigo será alcançado mediante ações que busquem: 1 -- o fortalecimento do Programa de Formação de Recursos Humanos em Áreas Estratégicas (RHAE); 11-- o melhoramentode programasde cooperaçãointerinstitucionalpara a ,formação de recursos humanos de alto nível (Mestrado e Doutorado); e
 
-111-- o incentivo à fomiação e a âxação de talentos para atuação em Pesqui- sa, Desenvolvimento e Inovação (PD&l).
+111-- o incentivo à fomiação e a âxação de talentos para atuação em Pesquisa, Desenvolvimento e Inovação (PD&l).
 
 Praça do Centro Cívico, 202 -- Centro -- Fone (95) 3623-1395 Telefax (95) 3224-7777 CEP 69309-380 Boa Vista Roraima -- Brasil -- ALE na Internet: )ã:)ã(w:a!:r!.:!ga:br
 
@@ -223,7 +223,7 @@ Eiiili$$% ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAiMA M !!!-------lÇ '-''''
 
 CAPITULOIH DASDISPOSIÇÕESFINAIS
 
-**Art. 27.** As diretrizes estabelecidasno RORAIMA 2030 serão implemen- tadas diretamente por órgãos e entidades da Administração Pública estadual
+**Art. 27.** As diretrizes estabelecidasno RORAIMA 2030 serão implementadas diretamente por órgãos e entidades da Administração Pública estadual
 
 Paágrafo único. Para a consecuçãodos objetivos dispostos nestaLei, o Estado poderá ülrmar parcerias com a União, Estados, Distrito Federal e Municípios, bem como com a iniciativa privada, organizaçõesnão govemamentais,entidadesda sociedade civil organizada e demais entidades públicas ou privadas intemacionais, observadaem qualquer caso, a legislação estadual e federal vigente.
 
@@ -235,11 +235,11 @@ Art 29. O RORAIMA 2030 será periodicamente avaliado, confomie dis puser o Regul
 
 $ 1' A avaliaçãodo RORAIMA 2030 tem o objetivo de aferir o cumpri mento das metas estabelecidas para os indicadores dos planos e tem caráter meramente ge rencial e infomlativo.
 
-$ 2' Caberá à Secretaria Estadual de Planeamento e Orçamento -- SE- PLAN deânir a metodologia e realizar a avaliação do RORAIMA 2030, nos tempos do Re- gulamento a que se refere o caput desteartigo.
+$ 2' Caberá à Secretaria Estadual de Planeamento e Orçamento -- SEPLAN deânir a metodologia e realizar a avaliação do RORAIMA 2030, nos tempos do Regulamento a que se refere o caput desteartigo.
 
-**Art. 30.** O RORAIMA 2030 será revisado no ano de 2026, cabendo à Se- cretaria Estadual de Planejamento e Orçamento -- SEPLAN a coordenação do processo de revisão.
+**Art. 30.** O RORAIMA 2030 será revisado no ano de 2026, cabendo à Secretaria Estadual de Planejamento e Orçamento -- SEPLAN a coordenação do processo de revisão.
 
-**Art. 31.** O RORAIMA 2030 será atualizado e refomaulado, no que cou- ber, no ano de 2029, mediante o estabelecimento de objetivos, planos e metas para o ano de 2040 ou posterior.
+**Art. 31.** O RORAIMA 2030 será atualizado e refomaulado, no que couber, no ano de 2029, mediante o estabelecimento de objetivos, planos e metas para o ano de 2040 ou posterior.
 
 **Art. 32.** Os planos estabelecidospara a consecuçãodos objetivos de cada Eixo Estratégico serãodetalhadose divulgados pelo PoderExecutivo Estadual.
 

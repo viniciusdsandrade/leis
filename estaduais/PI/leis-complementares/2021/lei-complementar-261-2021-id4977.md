@@ -53,7 +53,7 @@ III - indenização de transporte;
 
 **Parágrafo único.** Os períodos de licença para capacitação não são acumuláveis e não poderão ser convertidos em pecúnia em hipótese alguma.” (NR)
 
-“Art. 97. Pelo nascimento ou adoção de filhos, o servidor terá direito à licença- paternidade de 20 (vinte) dias.” (NR)
+“Art. 97. Pelo nascimento ou adoção de filhos, o servidor terá direito à licença-paternidade de 20 (vinte) dias.” (NR)
 
 “Art. 114. Da decisão da autoridade julgadora, salvo se esta for Secretário de Estado ou dirigente máximo de órgão ou entidade, caberá recurso no prazo de 5 (cinco) dias.
 

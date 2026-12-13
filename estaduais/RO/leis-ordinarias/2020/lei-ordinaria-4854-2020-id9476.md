@@ -37,9 +37,9 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código Especificação Despesa Valor de Recurso SECRETARIA DE ESTADO DE SEGURANÇA, 3.756.181,63 DEFESA E CIDADANIA - SESDEC PROMOVER AÇÕES OPERACIONAIS DE 15.001.06.181.2075.2176 4490 0616 2.751.829,48 SEGURANÇA PÚBLICA 3390 0616 594.109,90 4490 1300 255.337,01 3390 1300 154.905,24 TOTAL R$ 3.756.181,63
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/09/2020, às 16:39, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013362530 e o código CRC 7774BDEE.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013362530 e o código CRC 7774BDEE.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=14961920&in… 1/2
 

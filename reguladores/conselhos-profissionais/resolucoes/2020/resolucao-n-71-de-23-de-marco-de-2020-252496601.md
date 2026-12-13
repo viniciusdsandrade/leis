@@ -19,7 +19,7 @@ RESOLUÇÃO Nº 71, DE 23 DE MARÇO DE 2020
 
 Dispõe sobre doações recebidas pelo CREFITO-8 de suprimentos de EPI´s e afins.
 
-O PLENÁRIO DO CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 8ª REGIÃO - CREFITO-8, no exercício de suas atribuições legais e regimentais e, no uso das prerrogativas que lhe são outorgadas pela Lei Federal n 6.316/75 e pela Resolução COFFITO n 182/97 - Regimento Interno do CREFITO-8, cumprindo o que foi deliberado em Reunião Plenária Extraordinária, Ata 214 , realizada em 21/03/2020, na sede situada na Rua Padre Germano Mayer, nº 2272, Bairro Hugo Lange, Curitiba-PR, institui por meio desta Resolução os regramentos para recebimentos de doações de suprimentos de EPI´s e afins, nos termos e ajustes a seguir descritos:
+O PLENÁRIO DO CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 8ª REGIÃO - CREFITO-8, no exercício de suas atribuições legais e regimentais e, no uso das prerrogativas que lhe são outorgadas pela Lei Federal n° 6.316/75 e pela Resolução COFFITO n° 182/97 - Regimento Interno do CREFITO-8, cumprindo o que foi deliberado em Reunião Plenária Extraordinária, Ata 214 , realizada em 21/03/2020, na sede situada na Rua Padre Germano Mayer, nº 2272, Bairro Hugo Lange, Curitiba-PR, institui por meio desta Resolução os regramentos para recebimentos de doações de suprimentos de EPI´s e afins, nos termos e ajustes a seguir descritos:
 
 CONSIDERANDO a Declaração de Emergência em Saúde Pública de Importância Internacional pela Organização Mundial da Saúde (OMS), de 30-1-2020, em decorrência da Infecção Humana pelo novo coronavírus (COVID-19);
 

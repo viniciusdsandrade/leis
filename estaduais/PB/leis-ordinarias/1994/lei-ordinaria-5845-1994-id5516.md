@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEI N. 0 5.845 , de 05 de janeiro de 1994
 
-Reajusta as Remunerações dos cargos em comissão dos Servidores Auxilia- res do Ministério Público.
+Reajusta as Remunerações dos cargos em comissão dos Servidores Auxiliares do Ministério Público.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
@@ -27,9 +27,9 @@ Art. 2Q - Esta Lei entra em vigor na data de sua publicação, produzindo seus e
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 106Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de janeiro de 1994; 106Q da Proclamação da República.
 
-.~-e.r-­ C!CERO DE GOVERNADOR EM
+.~-e.r- C!CERO DE GOVERNADOR EM
 
 CAE/nvs
 

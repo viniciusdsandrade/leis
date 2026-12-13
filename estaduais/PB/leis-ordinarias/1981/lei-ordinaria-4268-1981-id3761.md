@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - O Grupo Polícia e Justiça (PEJ) de que trata o inciso VI do Art. 2° da lei 3.900 de 28.06.1977 passa a denominar-se Polícia Civil e Justiça (PCJ) e observará as disposições desta Lei.
 
-**Art. 2°** - O Grupo Polícia Civil e Justiça designado pelo código PCJ 600 abrange categorias funcionais integradas de cargos de classe de provimento efeti- vo, a que são inerentes atividades de niveis de 1° e 2° graus e Superior, de natureza po- licial civil, de Polícia Judiciária e do Sistema Judiciário.
+**Art. 2°** - O Grupo Polícia Civil e Justiça designado pelo código PCJ 600 abrange categorias funcionais integradas de cargos de classe de provimento efetivo, a que são inerentes atividades de niveis de 1° e 2° graus e Superior, de natureza policial civil, de Polícia Judiciária e do Sistema Judiciário.
 
 **Art. 3°** - O Grupo Polícia Civil e Justiça (PCJ) compreende as ca tegorias funcionais e quantitativos dos cargos abaixo indicados: CODIGO DENOMINAÇÃO QUANTIDADE PCJ-601 Delegado de Polícia Civil
 
@@ -41,9 +41,9 @@ LEI N° 4.268, DE
 
 DE JULHO DE 1981
 
-**Art. 7°** - Os benefícios oriundos desta Lei vigorarão a partir da data da publicação do ato de deferimento do enquadramento do funciona rio no Grupo. Parágrafo Unico - As vantagens decorrentes desta Lei se- rão extensivas aos Oficiais de Justiça com exercício na Secretaria do Tribunal de Justiça do Estado.
+**Art. 7°** - Os benefícios oriundos desta Lei vigorarão a partir da data da publicação do ato de deferimento do enquadramento do funciona rio no Grupo. Parágrafo Unico - As vantagens decorrentes desta Lei serão extensivas aos Oficiais de Justiça com exercício na Secretaria do Tribunal de Justiça do Estado.
 
-**Art. 8°** - As despesas decorrentes da presente lei serão atendidas através de recursos orçamentários próprios consignados para o presen- te exercício.
+**Art. 8°** - As despesas decorrentes da presente lei serão atendidas através de recursos orçamentários próprios consignados para o presente exercício.
 
 **Art. 9°** - Esta Lei entrara em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de julho de 1981; 93º da Proclamação da República. Tara ( Tarcísio de Miranda Burity ) A GOVERNADOR Anaus Pordeis SECRETARIO DO INTERIOR E JUSTIÇA ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N° 661, de 7 de dezembro de 1951. Autoriza o Poder Brecutivo a -0 000,00 ca.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Govêrno do Estado autori zado a abrir o crédito especial de 0$ 20 000,00 [vinte m11 cruzel ros), para ocorrer a despesas com a delegação dêste Estado ao Congresso de Engenharia a realizar-se em Recife no corrente ano.
 

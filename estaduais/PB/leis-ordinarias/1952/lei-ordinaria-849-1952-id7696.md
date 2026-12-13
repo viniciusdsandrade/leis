@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Degislativo decreta e
 
 **Art. 1º** - O orçamento do Estado para o exerci - cio financeiro de 1953 é o constante dos anéxos 1 e 2, integran - tes desta lei, em que a Receita é estimada em duzentos e quarenta milhoes, seiscentos e oitenta mil cruzeiros e a Despesa fixada em duzentos e quarenta milhoes, seiscentos e oitenta mil cruzeiros.
 
-**Art. 2º** - A Receita será realizada mediante arrecadaçao das rendas e outras contribuiçoes ordinárias e extra- ordinárias, ra forma da legislaçao em vigor e das especificaçoes constantes do anexo n° 1, sob os seguintes grupos: 1. RECEITA ORDINÁRIA
+**Art. 2º** - A Receita será realizada mediante arrecadaçao das rendas e outras contribuiçoes ordinárias e extraordinárias, ra forma da legislaçao em vigor e das especificaçoes constantes do anexo n° 1, sob os seguintes grupos: 1. RECEITA ORDINÁRIA
 
 I - Receita Tributáris 198.860.000,00
 

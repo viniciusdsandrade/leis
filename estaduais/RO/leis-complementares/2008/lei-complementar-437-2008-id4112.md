@@ -139,11 +139,11 @@ LEI COMPLEMENTAR N° 437, DE 17 DE ABRIL DE 2008.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO:
 
-Faço saber que a Assembléia Legislativa rejeitou o veto parcial, e eu promulgo, nos termos do § 7° do artigo 42 da Constituição Estadual, as seguintes partes do projeto con- vertido na Lei Complementar n" 437, de 17 de abril de 2008, que Altera, suprime e acres- centa dispositivos da Lei Complementar n? 94, de 3 de novembro de 1993 - Código de Organização e Divisão Judiciária do Estado de Rondônia, e dá outras providências:
+Faço saber que a Assembléia Legislativa rejeitou o veto parcial, e eu promulgo, nos termos do § 7° do artigo 42 da Constituição Estadual, as seguintes partes do projeto convertido na Lei Complementar n" 437, de 17 de abril de 2008, que Altera, suprime e acrescenta dispositivos da Lei Complementar n? 94, de 3 de novembro de 1993 - Código de Organização e Divisão Judiciária do Estado de Rondônia, e dá outras providências:
 
-"Art. 107-A. Fica criado 1 (um) cargo de Juiz de Direito Titular de Terceira Entrân- cia para atender ao Juizado criado na Comarca de Ji-Paraná. (AC)
+"Art. 107-A. Fica criado 1 (um) cargo de Juiz de Direito Titular de Terceira Entrância para atender ao Juizado criado na Comarca de Ji-Paraná. (AC)
 
-**Art. 108-E.** Ficam criados 6 (seis) cargos de Juiz de Direito Titular de Segunda En- trância, para atender às Varas criadas nas Comarcas de Cacoal, Jaru, Ouro Preto D'Oeste e Vilhena. (NR)
+**Art. 108-E.** Ficam criados 6 (seis) cargos de Juiz de Direito Titular de Segunda Entrância, para atender às Varas criadas nas Comarcas de Cacoal, Jaru, Ouro Preto D'Oeste e Vilhena. (NR)
 
 **Art. 109-A.** Fica criado 1 (um) cargo de Juiz de Direito Titular de Segunda Entrância para atender à Vara criada na Comarca de Espigão D'Oeste, elevada à Segunda Entrância. (AC)
 

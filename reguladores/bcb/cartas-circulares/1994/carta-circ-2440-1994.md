@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002440
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas.
 
 Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no inciso IV do item inicial da Carta-Circular n. 2.435, de 27.01.94, comunicamos que:
 
-I - fica alterado o valor-limite dos cheques tro- cados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 44.999,99 (quarenta e quatro mil, novecentos e noventa e nove cruzeiros reais e noventa e nove centavos), que pas- sara a vigorar a partir de data a ser fixada pelo Executante;
+I - fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 44.999,99 (quarenta e quatro mil, novecentos e noventa e nove cruzeiros reais e noventa e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante;
 
 II - as faixas constantes da transacao PESP550 do SISBACEN serao ajustadas, a partir da data-base de 21.02.94, para os seguintes valores em CR!:
 
@@ -48,7 +48,7 @@ j) faixa 10: a partir de 81.000,00;
 
 III - esta Carta-Circular entra em vigor na data de sua publicacao;
 
-IV - fica revogado o inciso I do item inicial da Car- ta-Circular n. 2.435, de 27.01.94.
+IV - fica revogado o inciso I do item inicial da Carta-Circular n. 2.435, de 27.01.94.
 
 Brasilia, 17 de fevereiro de 1994.
 

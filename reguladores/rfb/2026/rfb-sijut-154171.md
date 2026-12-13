@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154171
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154171/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154171"
-sha256_texto: "f2f8628ab5407781633926e0def82ded6614564358462d34c0ace84735a4de43"
+sha256_texto: "47075ed74ef041d926cc8b86b5d69f58434d423c8d3c276eb931cc7a795d8487"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 203, de 19 de outubro de 2026
@@ -64,7 +64,7 @@ D O C UM E N TO V A L ID AD O 5. Convém anotar, inicialmente, que, consoante re
 
 7. Nesse diapasão, o art. 8º, caput, inciso II, alínea “f”, da Lei nº 9.250, de 26 de dezembro de 1995, prevê a dedução das importâncias pagas a título de pensão alimentícia em face
 
-das normas do Direito de Família na apuração da base de cálculo do imposto devido no ano- calendário (destacou-se):
+das normas do Direito de Família na apuração da base de cálculo do imposto devido no ano-calendário (destacou-se):
 
 **Art. 8º** A base de cálculo do imposto devido no ano-calendário será a diferença entre as somas:
 

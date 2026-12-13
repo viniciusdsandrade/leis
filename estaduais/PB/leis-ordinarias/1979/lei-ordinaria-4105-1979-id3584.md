@@ -31,4 +31,4 @@ c) Ao Sul - com o Município de Sousa;
 
 d) Ao Norte : com os sítios Ponta do Serra. Forquilha e Tigre.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Paço da Assembléia Legislativa Estado de Paraiba, 10A0 985060 30 de outubro de 1979. ... QUEIROZ PRESIDENTE SILVA EGIDIO SECRETÁRIO MÜCIO WANDERLEY SATYRO
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa Estado de Paraiba, 10A0 985060 30 de outubro de 1979. ... QUEIROZ PRESIDENTE SILVA EGIDIO SECRETÁRIO MÜCIO WANDERLEY SATYRO

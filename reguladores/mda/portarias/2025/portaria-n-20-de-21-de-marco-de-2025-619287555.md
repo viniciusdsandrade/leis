@@ -24,7 +24,7 @@ O MINISTRO DE ESTADO DO DESENVOLVIMENTO AGRÁRIO E AGRICULTURA FAMILIAR, no exer
 
 **Art. 1º** Ficam estabelecidas as condições e os procedimentos gerais para o ingresso na rede das entidades credenciadas para realizar inscrição no Cadastro Nacional da Agricultura Familiar (Rede CAF), na forma do disposto nesta Portaria e seus Anexos I, II, III, IV e V.
 
-**Art. 2º** Para os fins desta Portaria, considera- se:
+**Art. 2º** Para os fins desta Portaria, considera-se:
 
 I - Cadastro Nacional da Agricultura Familiar (CAF): instrumento utilizado para identificar e qualificar as Unidades Familiares de Produção Agrária, os Empreendimentos Familiares Rurais e as Formas Associativas de Organização da Agricultura Familiar
 

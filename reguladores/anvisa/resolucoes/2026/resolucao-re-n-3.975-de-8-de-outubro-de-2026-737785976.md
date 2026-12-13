@@ -158,7 +158,7 @@ FAMÍLIA DE ENDOSCÓPIOS RÍGIDOS PARA NASO OROFARINGE E LARINGE
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Cateter Insyte
+BD Cateter Insyte™
 
 25351.020945/00-44 / 10033430280
 
@@ -182,7 +182,7 @@ Família de Instrumentos BD FACSLyric Flow Cytometer
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0946447268
 
-BD BACTEC Plus Anaerobic/F Culture Vials
+BD BACTEC™ Plus Anaerobic/F Culture Vials
 
 25351.120402/2017-01 / 10033430737
 
@@ -320,7 +320,7 @@ Sistema de Mapeamento Opal HDx
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0945691262
 
-SISTEMA DE ENTREGA NAVIFLEX RX
+SISTEMA DE ENTREGA NAVIFLEX™ RX
 
 25351.325268/2011-47 / 10341350619
 

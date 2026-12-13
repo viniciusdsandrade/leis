@@ -85,7 +85,7 @@ I - os tabeliães, escrivães e demais ser ventuários de ofício, as empresas, 
 
 I - o lançamento será efetuado pela re partição fazendária da situação do imóvel;
 
-II - as informações relativas à identifi cação do imóvel, necessárias para o lançamento e para o controle do imposto, serão remetidas, no prazo e na forma indicados em Resolu ção:
+II - as informações relativas à identificação do imóvel, necessárias para o lançamento e para o controle do imposto, serão remetidas, no prazo e na forma indicados em Resolu ção:
 
 / íl a) pelo escrivão da Vara em que tra mite o proces.éo de inventário ou arrolamento, no prazo de 15 (quinze) dias, contado da data do ajuizamento do feito, ou da juntada do rol discrimina^ivo dos bens, se este não acompanhar a inicial;
 
@@ -137,7 +137,7 @@ II - tratando-se de bem móvel, títulos e créditos, no local onde se processar
 
 yq III - no domicilio do herdeiro, legatário
 
-ou donatarLó se,o "de cujus" possuía bens, era residente, domicilia- do ou teve o inventario processado no exterior, bem caro se o dcador lá tiver seu domicilio ou residência.
+ou donatarLó se,o "de cujus" possuía bens, era residente, domiciliado ou teve o inventario processado no exterior, bem caro se o dcador lá tiver seu domicilio ou residência.
 
 Art. 11-0 imposto e pago na época, prazo
 
@@ -171,7 +171,7 @@ lo ou da partilha amigável.
 
 **Parágrafo único** - Quando o debito total do im
 
-posto, nas transmissões "causa mortis", exceda a 100 (cem)UPF (Uni dade Padrão Fiscal), ou não excedendo essa quantia, se os benefi ciários foram menores, poderá o Secretario de Estado da Fazenda per
+posto, nas transmissões "causa mortis", exceda a 100 (cem)UPF (Uni dade Padrão Fiscal), ou não excedendo essa quantia, se os beneficiários foram menores, poderá o Secretario de Estado da Fazenda per
 
 mitir o recolhimento em prestações mensais de numero nunca superior
 

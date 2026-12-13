@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37077"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37077/37077_texto_integral.pdf"
 sha256_fonte: "6ace29feb82e01a4ca73f70194d8961371097c1da621bf6e7cb3b1ca5f1c7b9e"
-sha256_texto: "647e31a78cdfffbc5e94df7e8520a47f648d4ede9b8fbf0e8ab513aec56a98fc"
+sha256_texto: "2a034232e5c871ffa24bfff1d9597ac15aeccfac59f3a02d5a427518501b74ed"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,9 +29,9 @@ II - parte da passagem de pedestres entre os lotes 47 e 48 da quadra K do loteam
 
 **Art. 2º** Fica o Município autorizado a alienar, através de licitação, exclusivamente aos proprietários lindeiros, as áreas descritas no art. 1º desta Lei.
 
-**Parágrafo único** Se não houver interesse dos proprietários lindeiros à aquisição da parte da faixa da passagem de pedestres que faz divisa com suas propriedades, ﬁca vedada a alienação das áreas remanescentes descritas no art. 1º desta Lei.
+**Parágrafo único** Se não houver interesse dos proprietários lindeiros à aquisição da parte da faixa da passagem de pedestres que faz divisa com suas propriedades, fica vedada a alienação das áreas remanescentes descritas no art. 1º desta Lei.
 
-**Art. 3º** É vedada qualquer ediﬁcação nas áreas descritas no art. 1º desta Lei.
+**Art. 3º** É vedada qualquer edificação nas áreas descritas no art. 1º desta Lei.
 
 **Art. 4º** No processo de licitação e na alienação das áreas descritas no art. 1º desta Lei deverá constar cláusula de instituição de servidão administrativa de passagem de águas pluviais em favor da Prefeitura Municipal de Campinas e de servidão de viela sanitária em favor da Sociedade de abastecimento de Água e Saneamento S.A. - SANASA Campinas.
 
@@ -41,7 +41,7 @@ II - parte da passagem de pedestres entre os lotes 47 e 48 da quadra K do loteam
 
 **Art. 6º** O produto da venda das áreas objeto da presente lei será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos daLei Municipal nº 4.851, de 15 de dezembro de 1978.
 
-**Art. 7º** As despesas decorrentes da venda autorizada por esta Lei ﬁcarão a cargo dos compradores.
+**Art. 7º** As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo dos compradores.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 

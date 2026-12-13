@@ -21,9 +21,9 @@ Reconhece de Utilidade Públi o SINDICATO DOS POLICIAIS CIVIS DO ESTADO DA PARAI
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte 1 ei:
 
-Art. lQ - Fica Reconhecido de Utilidade Pública o SINDI CATO DOS POLICIAIS CIVIS DO ESTADO DA PARAIBA-SINPCEP-PB, com sede na cida- de de João Pessoa, Estado da Paraíba.
+Art. lQ - Fica Reconhecido de Utilidade Pública o SINDI CATO DOS POLICIAIS CIVIS DO ESTADO DA PARAIBA-SINPCEP-PB, com sede na cidade de João Pessoa, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi- cação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

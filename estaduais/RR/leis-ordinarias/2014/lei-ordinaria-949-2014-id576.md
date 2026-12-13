@@ -325,7 +325,7 @@ ESCOLARIDADE Curso em nível Superior, com registro profissional.
 
 CURSO ESPECIFICO Graduado em Ciências Econômicas ou Economia.
 
-Analisar o ambiente econômico; elaborar e executar projetos de pesquisa econômica, de mercado e de viabilidade econômica, dentre outros; participar do planejamento estratégico e de curto prazo; gerir programação econômico- financeira; atuar na mediação e arbitragem; realizar perícias. Assessorar nas atividades de ensino, pesquisa e extensão.
+Analisar o ambiente econômico; elaborar e executar projetos de pesquisa econômica, de mercado e de viabilidade econômica, dentre outros; participar do planejamento estratégico e de curto prazo; gerir programação econômico-financeira; atuar na mediação e arbitragem; realizar perícias. Assessorar nas atividades de ensino, pesquisa e extensão.
 
 CARGO ENGENHEIRO AGRÔNOMO PADRÃO/REF
 
@@ -351,7 +351,7 @@ Leandro.Bastos -09/01/2014 11:30
 
 "Amazônia: Patrimônio dos Brasileiros'
 
-CARGO FARMACÊUTICO- BIOQUÍMICO PADRÃO/REF
+CARGO FARMACÊUTICO-BIOQUÍMICO PADRÃO/REF
 
 NÍVEL SUPERIOR
 
@@ -507,7 +507,7 @@ ESCOLARIDADE Ensino Médio Completo.
 
 CURSO ESPECÍFICO Nível Médio.
 
-Auxiliar na identificação e levantamento das necessidades de insumos/materiais de uso no labora-tório; usar EPFs conforme as tarefas a serem realizadas e cobrar de colegas o uso desses equipamentos, quando observaratitudes inadequadas quanto à segurança pessoal e das instalações; zelar pela higiene e limpeza das instalações do laboratório, da área de manipulação, dos equipamentos usados nas amostragens e testes, bem como pela aparência pessoal, usando sempre o uniforme e o crachá; organizar e ordenar documentos da ISO, pertinentes ao Laboratório, ao processo produtivo; cumprir/seguir as orientações e diretrizes dos POP's pertinentes às atividades do Auxiliar de Laboratório.
+Auxiliar na identificação e levantamento das necessidades de insumos/materiais de uso no laboratório; usar EPFs conforme as tarefas a serem realizadas e cobrar de colegas o uso desses equipamentos, quando observaratitudes inadequadas quanto à segurança pessoal e das instalações; zelar pela higiene e limpeza das instalações do laboratório, da área de manipulação, dos equipamentos usados nas amostragens e testes, bem como pela aparência pessoal, usando sempre o uniforme e o crachá; organizar e ordenar documentos da ISO, pertinentes ao Laboratório, ao processo produtivo; cumprir/seguir as orientações e diretrizes dos POP's pertinentes às atividades do Auxiliar de Laboratório.
 
 J>
 

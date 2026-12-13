@@ -19,12 +19,12 @@ GOVÊRNO DA PARAIBA LEl N. 1.377, de 15 de dezembro de 19 55 Concede, Abono de N
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - É concedido um Abono de Natal na 1E portância de ($ 300,00 (trezentos cruzeiros) aos servidores públ1 cos civis e aos membros da Policia Militar do Estado, ativos e 1 nativos, que percebem vencimentos, remuneração, salários ou pro- ventos até ($ 3.000,00 (três mi1 cruzeiros), inclusive.
+**Art. 18** - É concedido um Abono de Natal na 1E portância de ($ 300,00 (trezentos cruzeiros) aos servidores públ1 cos civis e aos membros da Policia Militar do Estado, ativos e 1 nativos, que percebem vencimentos, remuneração, salários ou proventos até ($ 3.000,00 (três mi1 cruzeiros), inclusive.
 
-**Art. 20** - Dá-se às autarquias estaduais auto- rização para concederem aos seus servidores os benefícios da pre sente Lei.
+**Art. 20** - Dá-se às autarquias estaduais autorização para concederem aos seus servidores os benefícios da pre sente Lei.
 
 **Art. 30** - Fica o Govêrno do Estado autorizado a abrir o crédito especial até @$ 2.800.000,00 (dois milhões e o1 tocentos mil cruzeiros), para ocorrer às despesas resultante da execução desta Lei.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palfala de Ano de Estado da Paraíba, en Jo- ão Pessoa, 15 de dezembro de 1955, 670 da Prochamação da Repúbli- ca • NMas chee Prancho C
+**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palfala de Ano de Estado da Paraíba, en João Pessoa, 15 de dezembro de 1955, 670 da Prochamação da República • NMas chee Prancho C
 
 Publicado no DIÁRIO OFICIAL desta data. SEORSTARTO DO cortypo

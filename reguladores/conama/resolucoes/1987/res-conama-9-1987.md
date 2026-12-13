@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 RESOLUÇÃO CONAMA no 9, de 3 de dezembro de 1987 Publicada no DOU, de 5 de julho de 1990, Seção 1, página 12945
 
-Dispõe sobre a realização de Audiências Públicas no pro- cesso de licenciamento ambiental.
+Dispõe sobre a realização de Audiências Públicas no processo de licenciamento ambiental.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe conferem o Inciso II, do artigo 7o, do Decreto nº 88.351, de 1º de junho de 1983165, e tendo em vista o disposto na Resolução CONAMA nº 1, de 23 de janeiro de 1986, re- solve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe conferem o Inciso II, do artigo 7o, do Decreto nº 88.351, de 1º de junho de 1983165, e tendo em vista o disposto na Resolução CONAMA nº 1, de 23 de janeiro de 1986, resolve:
 
-**Art. 1o** A Audiência Pública referida na Resolução CONAMA nº 1/86, tem por finali- dade expor aos interessados o conteúdo do produto em análise e do seu referido RIMA, dirimindo dúvidas e recolhendo dos presentes as críticas e sugestões a respeito.
+**Art. 1o** A Audiência Pública referida na Resolução CONAMA nº 1/86, tem por finalidade expor aos interessados o conteúdo do produto em análise e do seu referido RIMA, dirimindo dúvidas e recolhendo dos presentes as críticas e sugestões a respeito.
 
 **Art. 2o** Sempre que julgar necessário, ou quando for solicitado por entidade civil, pelo Ministério Público, ou por 50 (cinqüenta) ou mais cidadãos, o Órgão de Meio Ambiente promoverá a realização de audiência pública.
 
@@ -30,11 +30,11 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 § 2o No caso de haver solicitação de audiência pública e na hipótese do Órgão Estadual não realizá-la, a licença concedida não terá validade.
 
-§ 3o Após este prazo, a convocação será feita pelo Órgão licenciador, através de corres- pondência registrada aos solicitantes e da divulgação em órgãos da imprensa local.
+§ 3o Após este prazo, a convocação será feita pelo Órgão licenciador, através de correspondência registrada aos solicitantes e da divulgação em órgãos da imprensa local.
 
 § 4o A audiência pública deverá ocorrer em local acessível aos interessados.
 
-§ 5o Em função da localização geográfica dos solicitantes, e da complexidade do tema, poderá haver mais de uma audiência pública sobre o mesmo projeto de respectivo Rela- tório de Impacto Ambiental - RIMA.
+§ 5o Em função da localização geográfica dos solicitantes, e da complexidade do tema, poderá haver mais de uma audiência pública sobre o mesmo projeto de respectivo Relatório de Impacto Ambiental - RIMA.
 
 **Art. 3o** A audiência pública será dirigida pelo representante do Órgão licenciador que, após a exposição objetiva do projeto e do seu respectivo RIMA, abrirá as discussões com os interessados presentes.
 
@@ -48,7 +48,7 @@ Art 4o Ao final de cada audiência pública será lavrada uma ata sucinta.
 
 JOSÉ A. LUTZENBERGER - Presidente do Conselho TÂNIA MARIA TONEL MUNHOZ - Secretária Executiva
 
-NOTA: Resolução aprovada na 15ª Reunião Ordinária do CONAMA, porém só foi re- ferendada pelo Presidente do Conselho por ocasião da 24ª Reunião realizada em 28 de junho de 1990.
+NOTA: Resolução aprovada na 15ª Reunião Ordinária do CONAMA, porém só foi referendada pelo Presidente do Conselho por ocasião da 24ª Reunião realizada em 28 de junho de 1990.
 
 Este texto não substitui o publicado no DOU, de 5 de julho de 1990.
 

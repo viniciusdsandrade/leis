@@ -29,11 +29,11 @@ Paragrafo unico — A comenda instituida neste artigo so po» dera ser conferida
 
 **Art. 29** -A Comenda Verde sera cunhada em prata e ouro e tra ✓
 
-ra em um dos seus versos o desenho em alto relevo de um Pau Brasil, es maltado em verde folha e no outro e nome do agraciado, a data do rece­ bimento, o numero do Decreto Legislativo, o nome do seu autor, e sera entregue em Sessão Solene acompanhado do seu respectivo Diploma.
+ra em um dos seus versos o desenho em alto relevo de um Pau Brasil, es maltado em verde folha e no outro e nome do agraciado, a data do recebimento, o numero do Decreto Legislativo, o nome do seu autor, e sera entregue em Sessão Solene acompanhado do seu respectivo Diploma.
 
-**Art. 39** - A Comenda de que se refere este Decreto Legisla­ tivo, por ocasiao do seu lançamento, poderá ser concedida ate 13 (tre ze) homenageados.
+**Art. 39** - A Comenda de que se refere este Decreto Legislativo, por ocasiao do seu lançamento, poderá ser concedida ate 13 (tre ze) homenageados.
 
-**Art. 49** — Este Decreto entra em vigor na data de sua publi­ cação \*
+**Art. 49** — Este Decreto entra em vigor na data de sua publicação \*
 
 **Art. 59** — Revogam—se as disposições em contrario
 

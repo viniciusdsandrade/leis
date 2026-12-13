@@ -398,5 +398,3 @@ Diretoria de Saúde (DS).
 **FLAVIANO FLÁVIO BAPTISTA DE MELO**
 
 **Governador do Estado do Acre**
-
-PAGE \\\*ARABIC 10

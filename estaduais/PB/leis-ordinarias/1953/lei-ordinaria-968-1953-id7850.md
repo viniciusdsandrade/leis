@@ -21,7 +21,7 @@ LEI N. 968, de 27 de novorbro de 19 53• Concede entorização para abrir créd
 
 O Governador do Estado da Paraíba, Paço saber que o Poder Legislativo decreta e eu sancione e se - quinte Iei:
 
-**Art. 18** -ạiica e Governador de Batedo autori- zado a ebrir o crédito espectal de 250.000,00 (anzentos e cin quento mil cruzeiros), destinado à cubscricão de eções emitidas polo Manco do lordeste doạỊiresil S/A.
+**Art. 18** -ạiica e Governador de Batedo autorizado a ebrir o crédito espectal de 250.000,00 (anzentos e cin quento mil cruzeiros), destinado à cubscricão de eções emitidas polo Manco do lordeste doạỊiresil S/A.
 
 **Art. 20** - A presento Lei entrerá em vipor a nortir de sue publiceção, reveredes es disnesteões en contrério. P-Lácio do Govêrno do Estado de Paraíba, em João Pessoa, 27 de novembro de 1953; 658 de Proclaração da Repú blica.
 

@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002491
 
-Cria titulos contabeis no COSIF, para regis- tro das participacoes societarias em admi- nistradoras de consorcio.
+Cria titulos contabeis no COSIF, para registro das participacoes societarias em administradoras de consorcio.
 
 Tendo em vista o disposto no art. 3. da Circular n. 2.467, de 17.08.94, e com fundamento no item 4 da Circular n. 1.540, de 06.10.89, comunicamos que ficam criados, no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, os seguintes subtitulos contabeis com atributo "UBDIFACTSERLMNHZ" e codigos ESTBAN e de publicacao:
 
 2.1.2.10.20-2 Administradoras de Consorcio - MEP - 200 - 312 2.1.2.10.50-1 Administradoras de Consorcio - 200 - 312 2.1.2.99.10-6 Administradoras de Consorcio - 200 - 319
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 8 de setembro de 1994
 

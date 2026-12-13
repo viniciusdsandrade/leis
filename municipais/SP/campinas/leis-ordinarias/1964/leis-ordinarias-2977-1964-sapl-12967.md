@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 114/63 PROCESSO 176
 fonte: "https://sapl.campinas.sp.leg.br/norma/12967"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/12967/12967_texto_integral.pdf"
 sha256_fonte: "7b2933e939dbedbd1a185e6d2f31331d82e79871b51eaf9496b80c44e31f4290"
-sha256_texto: "d38cceb7e9bbcfcc5126220141090fbcac9d5abacd25f7cf7dad8818617d74e8"
+sha256_texto: "62ad6f75d031185884b917f466610b1355746278d481800e17e2eb1c7e3bbeb9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA A SOCIEDADE BENEFICENTE CAMPINEIRA DO COM�
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica declarado órgão de utilidade pública municipal, a Sociedade Beneficente Campineira do Comércio e da Indústria ”Amiga dos Pobres”, com sede nesta cidade.
+**Artigo 1°** - Fica declarado órgão de utilidade pública municipal, a Sociedade Beneficente Campineira do Comércio e da Indústria ”Amiga dos Pobres”, com sede nesta cidade.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 3 de janeiro
 
 LUIZ G. DA SILVA LEITE. Diretor Interino do Departamento do Expediente.
 
-Números de Toques ­ 770
+Números de Toques - 770
 

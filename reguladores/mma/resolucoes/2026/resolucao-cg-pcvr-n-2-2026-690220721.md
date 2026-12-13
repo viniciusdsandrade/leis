@@ -82,17 +82,17 @@ O foco central é o monitoramento da presença do "verde" no território urbano.
 
 O aumento e a conservação da cobertura vegetal contribuem diretamente para a adaptação climática, áreas verdes e árvores urbanas ajudam a reduzir o efeito de ilha de calor, melhorar a qualidade do ar e gerenciar as águas pluviais, mitigando riscos associados a eventos climáticos extremos como inundações. A seguir, vejamos como a expansão da cobertura vegetal urbana se conecta e impulsiona as metas temáticas do PCVR:
 
- Aumentar a capacidade adaptativa em 35% dos municípios brasileiros até 2035 - porque a vegetação protege encostas, mitiga enchentes e fortalece a adaptação do território frente a desastres climáticos.
+• Aumentar a capacidade adaptativa em 35% dos municípios brasileiros até 2035 - porque a vegetação protege encostas, mitiga enchentes e fortalece a adaptação do território frente a desastres climáticos.
 
- Garantir que 57% da população urbana viva em ruas com três ou mais árvores até 2035 - porque o direito à sombra, ao ar limpo e ao conforto térmico deve ser universal.
+• Garantir que 57% da população urbana viva em ruas com três ou mais árvores até 2035 - porque o direito à sombra, ao ar limpo e ao conforto térmico deve ser universal.
 
- Alcançar o registro e a implementação de Soluções Baseadas na Natureza (SBN) em 17,5% dos municípios brasileiros até 2035 - porque precisamos substituir o cinza da engenharia convencional por soluções híbridas que aliam natureza e inovação.
+• Alcançar o registro e a implementação de Soluções Baseadas na Natureza (SBN) em 17,5% dos municípios brasileiros até 2035 - porque precisamos substituir o cinza da engenharia convencional por soluções híbridas que aliam natureza e inovação.
 
- Promover tecnologias de baixo carbono em 30% dos municípios brasileiros até 2035 - com construções de baixo carbono, sombreadas por árvores e pensadas para o equilíbrio ambiental.
+• Promover tecnologias de baixo carbono em 30% dos municípios brasileiros até 2035 - com construções de baixo carbono, sombreadas por árvores e pensadas para o equilíbrio ambiental.
 
- Chegar a 37% de deslocamentos feitos a pé ou de bicicleta até 2035 - em cidades onde caminhar entre árvores e pedalar por ciclovias arborizadas seja não só possível, mas prazeroso e seguro.
+• Chegar a 37% de deslocamentos feitos a pé ou de bicicleta até 2035 - em cidades onde caminhar entre árvores e pedalar por ciclovias arborizadas seja não só possível, mas prazeroso e seguro.
 
- Elevar a taxa de recuperação de resíduos recicláveis secos e orgânicos em relação à quantidade total coletada de resíduos sólidos urbanos para 34,5% até 2035 - criando ciclos regenerativos de matéria orgânica, compostagem urbana e reaproveitamento que alimentam o próprio verde urbano.
+• Elevar a taxa de recuperação de resíduos recicláveis secos e orgânicos em relação à quantidade total coletada de resíduos sólidos urbanos para 34,5% até 2035 - criando ciclos regenerativos de matéria orgânica, compostagem urbana e reaproveitamento que alimentam o próprio verde urbano.
 
 Em suma, a meta de aumentar a cobertura vegetal urbana em hectares até 2035 não é apenas uma métrica isolada; ela representa um investimento tangível e visível na infraestrutura natural das cidades, que funciona como um eixo estruturante e base para a resiliência. Todas as ações vinculadas ao PCVR podem direta ou indiretamente contribuir para esse objetivo. Portanto, ao focar no aumento do "verde", o PCVR estabelece uma meta que integra e catalisa os esforços em diversas áreas - da mobilidade à gestão de resíduos, do uso do solo às soluções tecnológicas. É uma meta que traduz a visão de transformar o ambiente urbano a partir da perspectiva dos seus moradores, construindo um futuro mais verde, resiliente, saudável e equitativo para todos. A expansão da cobertura vegetal simboliza o compromisso em sustentar a vida com dignidade e bem-estar em equilíbrio com os ecossistemas.
 

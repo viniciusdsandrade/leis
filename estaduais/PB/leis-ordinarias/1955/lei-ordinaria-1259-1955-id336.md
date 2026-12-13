@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 55 setembro
 
-LEI N. 1.259, de 15 de Autoriza a abertura de crédito especial para equipamento da Inspeto- ria da Policia Maritima e Aerea.
+LEI N. 1.259, de 15 de Autoriza a abertura de crédito especial para equipamento da Inspetoria da Policia Maritima e Aerea.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de M 36.000,00 (trinta e seis mil cru - zeiros), destinado a aquisição de material para a Inspetoria da Polícia Marítima e Aérea, instalada em Cabedêlo.
 
-**Art. 22** - Revogam-se as disposições em contra - rio. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 15 de setembro de 1955; 670 da Proclamação da Repúbl1 ca•
+**Art. 22** - Revogam-se as disposições em contra - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da Repúbl1 ca•
 
 Publicado no DIÁRIO OFICIAL de 18 do corpente. GABINGTE CIVIL DO GOVERNADOR 19-setembro-1955

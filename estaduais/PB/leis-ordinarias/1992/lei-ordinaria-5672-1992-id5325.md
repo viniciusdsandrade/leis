@@ -25,15 +25,15 @@ O GOVEl~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 DISPOSIÇÕES PRELIMINARES
 
-**Art. 10** - As custas pelos atos judiciais e os emo- lumentos pelos atos notariais e de registro, serão cobrados de acordo com este Regimento e suas tabelas anexas.
+**Art. 10** - As custas pelos atos judiciais e os emolumentos pelos atos notariais e de registro, serão cobrados de acordo com este Regimento e suas tabelas anexas.
 
-**Art. 20** - Os valores apurados nas tabelas deste Re- gimento são expressos em múltiplos da Unidade Fiscal de Referên- cia do Estado (UFR-PB), ou outro Índice que vier a substituí-lo, ali especificando-se sempre o seu limite máximo com base na mes- ma Unidade Fiscal de Referência (UFR-PB).
+**Art. 20** - Os valores apurados nas tabelas deste Regimento são expressos em múltiplos da Unidade Fiscal de Referência do Estado (UFR-PB), ou outro Índice que vier a substituí-lo, ali especificando-se sempre o seu limite máximo com base na mesma Unidade Fiscal de Referência (UFR-PB).
 
-Art. Jo - A Secretaria das Finanças fixará, mensal- mente, mediante portaria publicada no Diário Oficial do Estado e republicada no Diário da Justiça, o valor da UFR-PB.
+Art. Jo - A Secretaria das Finanças fixará, mensalmente, mediante portaria publicada no Diário Oficial do Estado e republicada no Diário da Justiça, o valor da UFR-PB.
 
-**Art. 40** - Todo servidor de justiça que receber cus- tas ou emolumentos é obrigado a fornecer ao interessado o compe- tente recibo, com especificação do ato praticado.
+**Art. 40** - Todo servidor de justiça que receber custas ou emolumentos é obrigado a fornecer ao interessado o competente recibo, com especificação do ato praticado.
 
-Parágrafo Onico - O servidor que descumprir o pre- ceituado neste artigo, fica sujeito à pena de multa não inferior a cinco salários mínimos, e, no caso de reinci~ência, à de suspe~
+Parágrafo Onico - O servidor que descumprir o preceituado neste artigo, fica sujeito à pena de multa não inferior a cinco salários mínimos, e, no caso de reinci~ência, à de suspe~
 
 são.
 
@@ -43,57 +43,57 @@ FU!,LICADO NO D. OFICIAL TJL:--::--l· ,-., 11.:\...i'A
 
 -2-
 
-Art. 5Q - Considera r-se-ão gratuitos os atos as- sim definidos em lei e os fixados na presente lei.
+Art. 5Q - Considera r-se-ão gratuitos os atos assim definidos em lei e os fixados na presente lei.
 
-Art. 6Q - As custas judiciais , distribuíd as na forma do item III, alíneas "A" a "F" da Tabela "B", serão reco- lhidos prévia e diretamen te pelo interessad o, em conta especial em nome de cada beneficiá rio ali enumerado , nas agências do Banco Oficial, na sede da Comarca ou na Agência mais próxima, cujos com provantes serão anexados .3: ')'.leti9ãà. ,inicial.
+Art. 6Q - As custas judiciais , distribuíd as na forma do item III, alíneas "A" a "F" da Tabela "B", serão recolhidos prévia e diretamen te pelo interessad o, em conta especial em nome de cada beneficiá rio ali enumerado , nas agências do Banco Oficial, na sede da Comarca ou na Agência mais próxima, cujos com provantes serão anexados .3: ')'.leti9ãà. ,inicial.
 
-§ lQ - Na falta de agência bancária definida nes te artigo, as custas judiciais serão pagas pelo interessad o dire- tamente ao Escrivão ao seu substituto legal, mediante recibo pas- sado em três vias, cuja segunda via será acostada e certificad a nos autos e a terceira mantida em poder do funcionár io receptor.
+§ lQ - Na falta de agência bancária definida nes te artigo, as custas judiciais serão pagas pelo interessad o diretamente ao Escrivão ao seu substituto legal, mediante recibo passado em três vias, cuja segunda via será acostada e certificad a nos autos e a terceira mantida em poder do funcionár io receptor.
 
 §2Q - As custas recebidas na forma do parágrafo anterior serão recolhida s pelo Escrivão, no dia útil seguinte, co mo definido neste artigo.
 
 Art. 7Q - A remessa de recurso à Superior Instá~ eia ficará condicion ada ao prévio pagamento , pelo recorrent e, das despesas judiciais apuradas nos autos, inclusive as do preparo e as correspon dentes com a extração da carta de sentença, mediante comprovaç ão nos autos.
 
-§ lQ - Na hipótese de irresignaç ão formulada pe- la parte vencedora , mesmo assim, a esta cabe a liquidação de que trata este artigo, ressalvan do-se-lhe o direito do oportuno res- sarciment o das mesmas despesas e custas processua is.
+§ lQ - Na hipótese de irresignaç ão formulada pela parte vencedora , mesmo assim, a esta cabe a liquidação de que trata este artigo, ressalvan do-se-lhe o direito do oportuno res- sarciment o das mesmas despesas e custas processua is.
 
-§2Q - Ocorrendo simultâne a irresignaç ão, o pa- gamento de que trata este artigo será feito por cada apelo e por cada recorrent e.
+§2Q - Ocorrendo simultâne a irresignaç ão, o pagamento de que trata este artigo será feito por cada apelo e por cada recorrent e.
 
-Art. 8Q - Os emolument os decorrent es de atos no- tariais e de registro, serão pagos diretamen te à serventia extra- judicial, sem prejuízo do disposto no artigo 4Q, e parágrafo úni- co, desta lei.
+Art. 8Q - Os emolument os decorrent es de atos notariais e de registro, serão pagos diretamen te à serventia extra-judicial, sem prejuízo do disposto no artigo 4Q, e parágrafo único, desta lei.
 
 § lQ - Dois por cento (2%) do valor dos emolumen tos decorrent es de atos notariais de que trata este artigo serão destinado s à Caixa de Assistênc ia dos Advogados da Paraíba.
 
--3- § 20 - Os valores correspon dentes ao percentua l referido no parágrafo anterior, serão recolhido s pelas serventia s imediatam ente após o recebimen to das importânc ias em conta espe- cial em nome da Caixa de Assistênc ia dos Advogados da Paraíba nas agências de banco oficial onde houver ou em outro estabeleci mento de crédito devidamen te credenciad o pela entidade beneficiá ria.
+-3- § 20 - Os valores correspon dentes ao percentua l referido no parágrafo anterior, serão recolhido s pelas serventia s imediatam ente após o recebimen to das importânc ias em conta especial em nome da Caixa de Assistênc ia dos Advogados da Paraíba nas agências de banco oficial onde houver ou em outro estabeleci mento de crédito devidamen te credenciad o pela entidade beneficiá ria.
 
-**Art. 90** - Nas certidões , alvarás, ofícios, car- tas de sentenças e outras peças extraídas dos autos, livros ou do cumentos, em que os emolument os são estabelec idos por folha ou pá gina, a primeira página deverá conter vinte e cinco linhas e as páginas seguintes trinta e cinco linhas.
+**Art. 90** - Nas certidões , alvarás, ofícios, cartas de sentenças e outras peças extraídas dos autos, livros ou do cumentos, em que os emolument os são estabelec idos por folha ou pá gina, a primeira página deverá conter vinte e cinco linhas e as páginas seguintes trinta e cinco linhas.
 
 CAP!TULO I I DA CONTAGEM DAS CUSTAS
 
 **Art. 10** - Na apuração da conta feita nos autos serão incluídas , além das custas judiciais , quando devidas, todas as despesas judiciais , inclusive as realizada s com serviço postal e telegráfic o, remoção, guarda e conservaç ão dos bens depositad os e taxa judiciária .
 
-**Art. 11** - Para os atos que houverem de se prati- car fora de serventia ou auditório , a parte que os requerer for- necera a condução aos juízes, promotore s e demais serventuá rios da justiça.
+**Art. 11** - Para os atos que houverem de se praticar fora de serventia ou auditório , a parte que os requerer for- necera a condução aos juízes, promotore s e demais serventuá rios da justiça.
 
 § lQ - Quando a diligênci a se realizar fora da sede da Comarca e se prolongar por mais de um dia, também serão pagas, desde que devidamen te comprovad as, as despesas de estada das pessoas integrante s do Juízo, que dela participar em.
 
-**§20** - Se não couber à parte fornecer a condu- ção, o Juiz poderá requisitá -la às autoridad es locais, sob pena de desobediê ncia.
+**§20** - Se não couber à parte fornecer a condução, o Juiz poderá requisitá -la às autoridad es locais, sob pena de desobediê ncia.
 
 **Art. 12** - Para o cumprimen to de diligênci as, até dois quilômetr os da sede do Forurn ou Comarca, o serventuá rio por ela encarregad o a cumprirá independe ntemente de ressarcim ento das respectiv as despesas, ressalvado o disposto no art. 13 desta Lei.
 
 lO - Além de dois (02) quilômetr os e até cinco § (05) quilômetr os, será depositad a a quantia correspon dente a urna •(01) UFR-PB.
 
--4- 2Q - Quando a diligência houver de ser cumpri- § da além de cinco (OS) quilômetros, será depositada, ainda, a im- portância corresponden te a três por cento (3%) da UFR-PB, por ca- da quilômetro excedente.
+-4- 2Q - Quando a diligência houver de ser cumpri- § da além de cinco (OS) quilômetros, será depositada, ainda, a importância corresponden te a três por cento (3%) da UFR-PB, por cada quilômetro excedente.
 
 3Q - A quilometragem a ser cumprida correspon- § derá ao percurso de ida-e-volta, tendo como referência a sede do Forum ou Comarca.
 
-**Art. 13** - Para a penhora com remoção, arresto, sequestro, busca e apreensão, despejo, arrombamento , manutenção, reintegração e emissão de posse e de outros atos análogos, inclu- sive depósito, o interessado, na oportunidade da diligência, além da importância destinada à condução do serventuário , depositará valor minimo de cinco UFR-PB.
+**Art. 13** - Para a penhora com remoção, arresto, sequestro, busca e apreensão, despejo, arrombamento , manutenção, reintegração e emissão de posse e de outros atos análogos, inclusive depósito, o interessado, na oportunidade da diligência, além da importância destinada à condução do serventuário , depositará valor minimo de cinco UFR-PB.
 
-**Art. 14** - Quando, na mesma localidade houver de efetuar-se seguidamente , mais de um ato ou diligência, relativa- mente a efeitos diversos, de interesse do mesmo litigante, o va- lor da condução, para isso, será depositado pelo mesmo com o acréscimo de vinte por cento (20%).
+**Art. 14** - Quando, na mesma localidade houver de efetuar-se seguidamente , mais de um ato ou diligência, relativamente a efeitos diversos, de interesse do mesmo litigante, o valor da condução, para isso, será depositado pelo mesmo com o acréscimo de vinte por cento (20%).
 
-**Art. 15** - Se a parte fornecer a condução para o cumprimento de qualquer ato processual, indicará, de comum acor- do com o servidor, local, dia e hora à efetivação da diligência.
+**Art. 15** - Se a parte fornecer a condução para o cumprimento de qualquer ato processual, indicará, de comum acordo com o servidor, local, dia e hora à efetivação da diligência.
 
-**Parágrafo único** - A recusa ao disposto neste ar- tigo sujeitará o serventuário a pena de multa nunca inferior a dois salários minimos.
+**Parágrafo único** - A recusa ao disposto neste artigo sujeitará o serventuário a pena de multa nunca inferior a dois salários minimos.
 
 #### CAPÍTULO III DO PAGAMENTO DAS CUSTAS E EMOLUMENTOS
 
-**Art. 16** - As custas judiciais, salvo disposição em contrário, serão pagas no ato do ajuizamento da ação, observa- do o disposto no art. 6Q, desta Lei.
+**Art. 16** - As custas judiciais, salvo disposição em contrário, serão pagas no ato do ajuizamento da ação, observado o disposto no art. 6Q, desta Lei.
 
 lQ - Nos arrolamentos , inventários, arrecada- § ção de herança jacente, bens de ausentes e vagos, as custas serão pagas logo após a avaliação dos respectivos bens, observada a TA-
 
@@ -147,9 +147,9 @@ a fisca lizaç ão dos valo res prev istos nesta lei.
 
 -7-
 
-**Art. 27** - O descumprimento ao artigo anterior se rã apurado em procedimento instaurado "ex-offício", a requerimen- to de interessado ou do Ministério Público, ouvido o reclamado no prazo de dez (10) dias.
+**Art. 27** - O descumprimento ao artigo anterior se rã apurado em procedimento instaurado "ex-offício", a requerimento de interessado ou do Ministério Público, ouvido o reclamado no prazo de dez (10) dias.
 
-**Parágrafo único** - Da decisão do Juiz cabe recur- so para o Corregedor Geral, no prazo de cinco (05) dias. Da deci- são deste, cabe recurso para o Conselho da Magistratura, em igual prazo.
+**Parágrafo único** - Da decisão do Juiz cabe recurso para o Corregedor Geral, no prazo de cinco (05) dias. Da decisão deste, cabe recurso para o Conselho da Magistratura, em igual prazo.
 
 #### CAPÍTULO VI DAS ISENÇÕES
 
@@ -157,15 +157,15 @@ a fisca lizaç ão dos valo res prev istos nesta lei.
 
 I - as reclamações, representações ou revisões, em qualquer instância, relativas a custas e emolumentos;
 
-II - o registro civil de nascimento, a certidão de óbito e a habilitação e a celebração do casamento, para os re- conhecidamente pobres, na forma da lei;
+II - o registro civil de nascimento, a certidão de óbito e a habilitação e a celebração do casamento, para os reconhecidamente pobres, na forma da lei;
 
 III - os atos e processos referentes a crianças e adolescentes infratores e abandonados;
 
 IV - os pedidos de alvará de levantamento de dep~ sitos em nome de órfãos ou interditos, de valor até vinte UFR;
 
-V - os arrolamentos, arrecadações de herança ja- cente, bens de ausentes ou vagas, de valor até vinte UFR;
+V - os arrolamentos, arrecadações de herança jacente, bens de ausentes ou vagas, de valor até vinte UFR;
 
-VI - os atos de autoridades, serventuários ou fug cionários da Justiça, e que importem no fornecimento ou autenti- cação de papel ou documento que deva instruir pedido ou processo de benefício de justiça gratuita, bem como aqueles assim também declarados na forma da Lei Federal ou Estadual, uma vez consigna- do no respectivo texto a fim a que se destina.
+VI - os atos de autoridades, serventuários ou fug cionários da Justiça, e que importem no fornecimento ou autenticação de papel ou documento que deva instruir pedido ou processo de benefício de justiça gratuita, bem como aqueles assim também declarados na forma da Lei Federal ou Estadual, uma vez consignado no respectivo texto a fim a que se destina.
 
 **Art. 29** - A Fazenda Pública, vencida, não está sujeita ao pagamento de custas, mais ressarcir o valor das despesas feitas pela parte vencedora.
 
@@ -175,19 +175,19 @@ VI - os atos de autoridades, serventuários ou fug cionários da Justiça, e que
 
 **Art. 30** - Na venda ou arrendamento de bens de in capazes, o valor da causa corresponder á ao do preço obtido em pr~ ça ou leilão.
 
-**Parágrafo único** - Se realizada a venda por ou- tros meios e a pedido do representant e legal do incapaz, o valor da causa corresponder á ao do preço indicado na petição ou alvará de licença.
+**Parágrafo único** - Se realizada a venda por outros meios e a pedido do representant e legal do incapaz, o valor da causa corresponder á ao do preço indicado na petição ou alvará de licença.
 
 **Art. 31** - Nos embargos de terceiro prevalece- rã o valor dos bens declarados no articulado.
 
 #### CAPÍTULO VIII DISPOSIÇÕES TRANSITÕRIAS
 
-**Art. 32** - No prazo de quinze (15) dias da publi- cação desta lei, as serventias judiciais e extra judiciais afixa- rão em seu recinto, em lugar visivel ao público, as tabelas de custas e emolumentos, sob pena de multa corresponden te a duzen- tas (200) UFR, sem prejuizo de procedimento disciplinar.
+**Art. 32** - No prazo de quinze (15) dias da publicação desta lei, as serventias judiciais e extra judiciais afixarão em seu recinto, em lugar visivel ao público, as tabelas de custas e emolumentos, sob pena de multa corresponden te a duzentas (200) UFR, sem prejuizo de procedimento disciplinar.
 
-**Art. 33** - A presente Lei não se aplicará aos pr~ cesses judiciais e aos atos extra judiciais em curso anteriormen- te à sua vigência.
+**Art. 33** - A presente Lei não se aplicará aos pr~ cesses judiciais e aos atos extra judiciais em curso anteriormente à sua vigência.
 
 **Art. 34** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA,em João Pessoa, 17 de novembro de 1992; 104Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA,em João Pessoa, 17 de novembro de 1992; 104Q da Proclamação da República.
 
 GCVE<.NADOR EM
 
@@ -237,15 +237,15 @@ VI ATOS DO PRESIDENTE E VICE-PRESIDE NTE:
 
 A) Assinatura: 1 - Carta de Sentença •....••••••• .....••••..•• .. 00, 50 UFR 2 - De qualquer ordem que expedir e termo não e~ pecificado . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 00,50 UFR 3 - De Alvará . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 00,50 UFR
 
-B) Despacho admitindo ou negando Recurso Extraordi- nário ou Recurso Especial ••••.....•••• •.•.•••••. 00,50 UFR
+B) Despacho admitindo ou negando Recurso Extraordinário ou Recurso Especial ••••.....•••• •.•.•••••. 00,50 UFR
 
 C) Distribuição .•••...•.••• •...••••••.. ...•••..•••• 00, 50 UFR
 
 -10-
 
-VII CERTIDÕES, EDITAIS E OUTROS ATOS, OS MESMOS VALORES PRE- VISTOS NO ITEM V DA TABELA "B"
+VII CERTIDÕES, EDITAIS E OUTROS ATOS, OS MESMOS VALORES PREVISTOS NO ITEM V DA TABELA "B"
 
-I As custas dos feitos cujo valor seja declarado na inicial ou passível de apuração até a sentença de primeira instân- cia, serão calculada s progressiv amente, de acordo com a se guinte tabela:
+I As custas dos feitos cujo valor seja declarado na inicial ou passível de apuração até a sentença de primeira instância, serão calculada s progressiv amente, de acordo com a se guinte tabela:
 
 A) Feitos de valor até 20,00 UFR •.••..... .......... 01,00 UFR
 
@@ -265,13 +265,13 @@ H) Acima de 300,00 UFR • ••••••••• ••••••••�
 
 II Nas causas cujo valor não pode ser estimado, prevalece rá o mínimo seguinte:
 
-A) Alvará, justificaç ão, averbação e retificaçã o do registro civil, cancelame nto de protesto, abertu ra de testament o, protesto judicial,a limentos em geral, interdição , anulação de casamento e qual- quer ação sobre o estado e capacidad e de pessoa, exceto separação e divórcio ••••...•• ••..••.... .. 05,00 UFR
+A) Alvará, justificaç ão, averbação e retificaçã o do registro civil, cancelame nto de protesto, abertu ra de testament o, protesto judicial,a limentos em geral, interdição , anulação de casamento e qualquer ação sobre o estado e capacidad e de pessoa, exceto separação e divórcio ••••...•• ••..••.... .. 05,00 UFR
 
 B) Separação e divórcio ..•••....• •••...••. .•..•.... 06,00 UFR
 
 C) Cominatór ia, declarató ria, venda e arremataç ão de bens, ratificaçã o de protestos marítimos , prQ cesso de naturaliza ção, atentados , interpelaç ão e medidas preventiv as .•••••...• ••••..••• ...•••.. 10, 00 UFR
 
-D) Mandados de segurança e ações possessór ias, nuli dades de patentes de invenção e marca de indús- tria ou comércio . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10,00 UFR
+D) Mandados de segurança e ações possessór ias, nuli dades de patentes de invenção e marca de indústria ou comércio . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10,00 UFR
 
 E) Medida Cautelar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 08,00 UFR
 
@@ -285,19 +285,19 @@ I) Arresto, sequestro e busca e apreensão ..••...••• 08,00 UFR
 
 J) Feitos não constante s nos itens anteriore s •••••• 08,00 UFR
 
-L) As precatóri as para avaliação de bens e venda em hasta pública, pagarão as custas previstas no item I desta Tabela, reduzidas a trinta por cen- to ( 3 O%) •
+L) As precatóri as para avaliação de bens e venda em hasta pública, pagarão as custas previstas no item I desta Tabela, reduzidas a trinta por cento ( 3 O%) •
 
 [i?.
 
 -11-
 
-M) As demais precatórias pagarão as custas previs- tas nos itens I e II da presente Tabela,conforme seja adequada ao tipo da ação da qual foi extraí da, reduzidas a vinte por cento (20%).
+M) As demais precatórias pagarão as custas previstas nos itens I e II da presente Tabela,conforme seja adequada ao tipo da ação da qual foi extraí da, reduzidas a vinte por cento (20%).
 
-N) Nas perícias, avaliações, etc., os honorários se rão fixados pelo Juiz e, logo em seguida, depo- sitados pelos interessados.
+N) Nas perícias, avaliações, etc., os honorários se rão fixados pelo Juiz e, logo em seguida, depositados pelos interessados.
 
 O) Havendo reconvençao, as custas serão fixadas em valor correspondente à trinta por cento (30%)das custas atribuídas à ação principal, observado o que determina o art. 62, desta Lei.
 
-III As custas calculadas de acordo com os itens I, II, V e VI, desta Tabela, serão atribuídas, na forma e proporção se- guintes:
+III As custas calculadas de acordo com os itens I, II, V e VI, desta Tabela, serão atribuídas, na forma e proporção seguintes:
 
 A) Fundo especial do Poder Judiciário ...•••........ 80%
 
@@ -323,7 +323,7 @@ II - Pela certidão de distribuição de Títulos para Protesto, o mesmo valor f
 
 V Certidões:
 
-Negativas por pessoa física ou jurídica, inclu- sive buscas:
+Negativas por pessoa física ou jurídica, inclusive buscas:
 
 1) Até cinco anos • •.•....•••.....•••• ....•••.•..••• 00,20 UFR 2) Até dez anos . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 00,40 UFR 3) Até vinte anos .••••.....••••.... •.••....••••.... 00,50 UFR 4) De mais de vinte anos • ...•••••....•••••. •...•••• 00,80 UFR 5) Certidão de inteiro teor . . . . . . . . . . . . . . . . . . . . . . . . 01,00 UFR
 
@@ -357,9 +357,9 @@ III Do registro de contrato, sem valor declarado ••.. 01,00 UFR
 
 IV Averbação :
 
-50% dos emolument os fixados nos itens anteriore s,desta ta- bela.
+50% dos emolument os fixados nos itens anteriore s,desta tabela.
 
-V Notificaç ão, inclusive certidão, averbação à margem do re- gistro e do documento e condução:
+V Notificaç ão, inclusive certidão, averbação à margem do registro e do documento e condução:
 
 A) Perímetro urbano •....•••• ...••••.. .••.•..... ••.. 02,00 UFR
 
@@ -373,9 +373,9 @@ II Matrícula de oficinas impressor as, jornais,p eri§ dices, empresas de rádi
 
 -13-
 
-III Inscriç ão de pessoa jurídic a de fins cienti fi- cos, cultur ais, benefi cente e religio sos, in- clusive todos os atos do proces so de registr o e arquiva mento ...•... ....•.• ..•..• •....• ...•... •.. 05,00 UFR
+III Inscriç ão de pessoa jurídic a de fins cienti ficos, cultur ais, beneficente e religio sos, inclusive todos os atos do proces so de registr o e arquiva mento ...•... ....•.• ..•..• •....• ...•... •.. 05,00 UFR
 
-IV Inscriç ão de pessoa jurídic a para fins econôm i- cos, inclusi ve para os atos do proces so, regis- tro e arquiva mento sobre capita l:
+IV Inscriç ão de pessoa jurídic a para fins econôm i- cos, inclusi ve para os atos do proces so, registro e arquiva mento sobre capita l:
 
 O mesmo fixado no item I desta Tabela .
 
@@ -459,7 +459,7 @@ blicação de edital pela imprensa •••••..••• ••••••
 
 B) Inscrição de casamento religioso em efeito civil , inclusive certidão ......••. ..•....... •......•. ... 01,00 UFR
 
-C) Casamento fora do cartório: 1 - Pela diligênci a e realização de casamento ci - vil fora do Cartório, excluídas as despesas de condução por conta do interessad o ..••••.••• •.• 10,00 UFR 2 - Realizaçã o de casamento civil após o expedien- te exluídas as despesas de condução por conta da parte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15,00 UFR
+C) Casamento fora do cartório: 1 - Pela diligênci a e realização de casamento ci - vil fora do Cartório, excluídas as despesas de condução por conta do interessad o ..••••.••• •.• 10,00 UFR 2 - Realizaçã o de casamento civil após o expediente exluídas as despesas de condução por conta da parte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15,00 UFR
 
 -15-
 
@@ -479,7 +479,7 @@ A) No prazo da lei NQ 6.015/73 •..••..• •••.••• •.••�
 
 B) Fora do prazo legal • • . • • • • • . . • • . . • • • . • . • • • . . • • . 02, 00 UFR
 
-C) Fora do prazo legal,su jeito à petição do Juiz . . . . . . . . . . . . . . . . . .. . . . . . . . . . .. . . . .. . . . . . . . . 02,50 UFR III - Do registro ou inscriçã o das sentença s de emancip ação, interdiç ão, tutela, curatela , opção de naciona lidade, separaçã o judicia l e divórcio , inclusiv e certidão .•.•••.. •••..••• •. 01,50 UFR IV - Da transcri ção de registro de nascime nto , casamen to ou óbito, verifica ção no estran- geiro, inclusiv e certidão . . . ... . . . . . . . . . . . . . . . . 02,50 UFR
+C) Fora do prazo legal,su jeito à petição do Juiz . . . . . . . . . . . . . . . . . .. . . . . . . . . . .. . . . .. . . . . . . . . 02,50 UFR III - Do registro ou inscriçã o das sentença s de emancip ação, interdiç ão, tutela, curatela , opção de naciona lidade, separaçã o judicia l e divórcio , inclusiv e certidão .•.•••.. •••..••• •. 01,50 UFR IV - Da transcri ção de registro de nascime nto , casamen to ou óbito, verifica ção no estrangeiro, inclusiv e certidão . . . ... . . . . . . . . . . . . . . . . 02,50 UFR
 
 A) Pela autuação e protoco lo dos documen tos ' apresent ados pelo interess ado ••••..•• ••••••. ..••. 00,50 UFR V Retifica ção ou erro de grafia ..•••.•• ••.•••• ..•• 00,50 UFR VI Por averbaçã o . . . . . . . . .. . . . . . .. . . . .. . . ... . . . . . . . . 00,50 UFR VII Certidõ es: 2ª via ou negativa :
 
@@ -517,7 +517,7 @@ iiJ! ............... 11) Valor até 21 O, UURUFR .. •••••• •••
 
 13) Valor até 280,00 UFR •••••••••••••••••• ••••••••• 9 , 8 O UFR 14) Valor até 300,00 UFR . . . . . • . . . . . • . . . . . . . . . • • . . . 11,20 UFR 15) Valor até 350,00 UFR • • . • . . . . . • • • . . . . . . . • • . . . . . 12,25 UFR 16) Valor até 400,00 UFR . . . . . . . • . . . . . . . . . . . . . • . . . . 14,00 UFR 17) Valor até 450,00 UFR . . . • . . . . . . . • . . . . . . • . • . . • . . 15, 75 UFR 18) Valor até 500,00 UFR ...••••••••..••••• •••.•.•• 1 7, 5 O UFR 19) Valor até 550,00 UFR . • • . . . . . . . . • . . . • . . . • . • . . • • 19,25 UFR 20) Valor até 600,00 UFR •••••••••.•••••••• •.•••••• 21, OO UFR 21) Valor até 650,00 UFR . . . . • . • . . . . . . • . . . . . . • . . . . . 2 2, 7 5 UFR 22) Valor até 700,00 UFR .....••••••.....••• ••••.. . 24,50 UFR 23) Valor até 740,00 UFR •.••••••••....•••• ••••..• • 25,90 UFR 24) Valor até 790,00 UFR ... . . • . . • . . • . . . . • . . • . • . . . . 27,65 UFR 25) Valor até 840,00 UFR • • . . . . . . . . . • . • • . . . . . . . . • • • 29,40 UFR 26) Valor até 880,00 UFR ..•.•..•.••.•.....• .•.••. • 30,08 UFR 27) Valor até 920,00 UFR •••••••••••..•.•••• ••••••. 3 2, 2 O UFR 28) Valor até 960,00 UFR ..••••••••.•...•••• ••••..• 3 3, 6 O UFR 29) Valor até 1000,00 UFR •••...•......•••..• .•.•. . 35,00 UFR 30)Acima de 1000,00 UFR, em emolumento máxima •.••• 50,00 UFR
 
-II - Averbação de pagamento, cancelamento ou anulação ' do protesto é gratuita e automaticamente processa- da após o pagamento do título. III - Certidões:
+II - Averbação de pagamento, cancelamento ou anulação ' do protesto é gratuita e automaticamente processada após o pagamento do título. III - Certidões:
 
 A) Negativa, pro nome . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 0,50 UFR
 

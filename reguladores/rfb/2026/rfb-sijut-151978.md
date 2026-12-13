@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151978
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151978"
-sha256_texto: "c5f1a4609eeb8c1b3b8d061a79feb7a4d41b7af3e72afaf27aabbd17c6a8d5a6"
+sha256_texto: "8482e99270d10a3bff81eebcb9377e5439f2d93b2b10cea4510252348c54c00d"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -95,7 +95,7 @@ título de prêmio não integram a remuneração do empregado, não se incorpora
 
 (...)
 
-**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao
+**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao
 
 contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário.
 

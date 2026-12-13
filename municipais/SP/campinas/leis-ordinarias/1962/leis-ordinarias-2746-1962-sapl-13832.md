@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 252/62, PROCESSO 12
 fonte: "https://sapl.campinas.sp.leg.br/norma/13832"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/13832/13832_texto_integral.pdf"
 sha256_fonte: "9f0f4be1228ca5bc525079c35080d7c3808a7b3989f182e10478c4939ceb5c63"
-sha256_texto: "7e43d8087db08a890e614a4cfc46e716c5b6498bf404069723ea8717e2ac90bc"
+sha256_texto: "e8bd754e582d7df41119ac9de7547c60ab37b1474e74905fb1e1f12841b97cc1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ REVOGA EM SEU INTEIRO TEOR A LEI Nº 1887, DE 6 DE JUNHO DE 1958 QUE CRIOU O SER
 
 A CAMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICIPIO DE CAMPINAS, PROMULGO Á SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica revogada em seu inteiro teor a Lei nº 1887, de 6 de junho de 1958, que criou o serviço de recreação infantil aos Escolares do Município.
+**Artigo 1º** - Fica revogada em seu inteiro teor a Lei nº 1887, de 6 de junho de 1958, que criou o serviço de recreação infantil aos Escolares do Município.
 
-Artigo 2º­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2º- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 12 de outubro de 1962. MIGUEL VICENTE CURY Prefeito Municipal
 

@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.652, DE 27 DE DEZEMBRO DE 1956. Autoriza a concessão de pensão a d. Joana Soares lary e aos seus filhos meno- res.
+ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.652, DE 27 DE DEZEMBRO DE 1956. Autoriza a concessão de pensão a d. Joana Soares lary e aos seus filhos menores.
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce- der uma pensão mensal de (: 800,00 (oitocentos cruzeiros), a d. Joana Soares Polary, viúva de Antônio Polary, ex-servidor público estadual.
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de (: 800,00 (oitocentos cruzeiros), a d. Joana Soares Polary, viúva de Antônio Polary, ex-servidor público estadual.
 
 **Art. 28** - Fica, 1gualmente, autorizado o Govêrno do Eg tado a abrir, no corrente exercício, o crédito especial de fi •...... 1.600,00 (mil e seiscentos cruzeiros) para fazer face à despesa ora criada.
 

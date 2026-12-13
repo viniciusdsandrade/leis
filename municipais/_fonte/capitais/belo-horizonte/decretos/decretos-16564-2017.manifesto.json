@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16564",
+  "data": "2017-01-27",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.564, de 27 de janeiro de 2017",
+  "slug": "decretos-16564-2017",
+  "arquivo_sil": "dec16564.doc",
+  "ementa_sil": "Dispõe sobre a programação orçamentária e financeira da Prefeitura de Belo Horizonte para o exercício de 2017 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16564/2017",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7659d230320159f028486500b2",
+  "sil_id_doc_da_norma": "2c907f7659d230320159f028486500b2",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2017/decretos-16564-2017.md",
+  "sha256": "cf0f5a7a6c128763f3a6edcc04227946b5edfd31e95b05f6f02b5129cb29f4b4",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16564-2017.doc",
+  "sha256_fonte": "efceedfbc92e8178974df52bfc2fb3ee1f77329514422f02c3b6be84bf2cfd13",
+  "sha256_corpo": "ee3dcdee223fb9fc3b79c6b3c6d8d9c17d4ce6cbc2d464ef746bf077e5d489e7",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:16:27.770777",
+  "anexos": [
+    {
+      "nome": "dec16564-anexos.pdf",
+      "sil_id_doc_da_norma": "2c907f7659d230320159ef39477100a9",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7659d230320159ef39477100a9",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16564-anexos.pdf",
+      "sha256_fonte": "b08e489375aa21e5c05e6c36be4753afd2d81ac9910246c851010392ebe63d6c",
+      "bytes": 222989
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

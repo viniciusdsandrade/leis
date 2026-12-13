@@ -7,11 +7,11 @@ data: "2010-12-07"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_656_20101207_1.html\" target=\"_blank\" >Norma_656_20101207_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Norma_656_20101207_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_656_20101207_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37037"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2010/37037/lei_complementar_no_656.docx"
 sha256_fonte: "2be827c8dce29b4874fa816b5218eb495441ff6ba4e723b4a5ba3b782166ba0d"
-sha256_texto: "52d670c1584b85e98b4bf315bb0d87ebdfa579ad2b8bd76553b1dca9117201ea"
+sha256_texto: "5b44935e7fe41af92337c3cf95e6df1c2cd61cccaf15145b2d2b799fdccba929"
 baixado_em: "2026-10-28"
 ---
 
@@ -185,13 +185,13 @@ VI – participar da elaboração do seu regimento junto ao Comjus.
 
 **§ 1º** Os organismos públicos e não governamentais integrantes do Comjus participarão dos CCJSs por iniciativa própria, a partir de demandas específicas ou a partir de solicitação do próprio CCJS.
 
-**§ 2º** Os CCJSs deverão cientifi car sua constituição ao respectivo FRJS, de acordo com as normas a serem estabelecidas em regimento.
+**§ 2º** Os CCJSs deverão cientificar sua constituição ao respectivo FRJS, de acordo com as normas a serem estabelecidas em regimento.
 
 #### CAPÍTULO III DISPOSIÇÕES FINAIS
 
 **Art. 10.** As diretrizes do Comjus e dos FRJSs considerarão as Reso luções das Conferências Municipais de Segurança Urbana.
 
-**Art. 11.** O Comjus e os FRJSs estão vinculados à SMDHSU, para fi ns de assessoramento técnico e suporte administrativo.
+**Art. 11.** O Comjus e os FRJSs estão vinculados à SMDHSU, para fins de assessoramento técnico e suporte administrativo.
 
 **Art. 12.** Esta Lei Complementar entra em vigor na data de sua publicação. de 2010.
 

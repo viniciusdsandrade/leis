@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CESAR
 fonte: "https://sapl.campinas.sp.leg.br/norma/6566"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6566/6566_texto_integral.pdf"
 sha256_fonte: "5dd2a24657dc1897836172e471df13b61cc8a81ea27d64843af8d024e8a3fa8b"
-sha256_texto: "3ebb82a1dff1342fabaaf11be9c2e358836dcfedf54692e8dc92c183a26fd246"
+sha256_texto: "03b7971fdf0df0da871315c331be4ada46a5b13e51af060e680508afcbd4358f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA LUIS GUSTAVO DE MORAES UMA PASSARELA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Luís Gustavo de Moraes a Passarela Municipal construída no km 112 da SP­332 (Rodovia Campinas­Paulínia).
+**Artigo 1º** - Fica denominada Luís Gustavo de Moraes a Passarela Municipal construída no km 112 da SP-332 (Rodovia Campinas-Paulínia).
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

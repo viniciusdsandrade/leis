@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a conceder um auxilio de dez mil cruzeiros (3 10.000,00) ao Círculo Operário, da cidade de Cajazeiras, para construção de sua séde social.
 
-Art. 2e - O auxílio de que trata o artigo an- terior terá a sua vigência para o exercício de 1949, em cu- Jo orçamento deverá figurar a respectiva dotação.
+Art. 2e - O auxílio de que trata o artigo anterior terá a sua vigência para o exercício de 1949, em cu- Jo orçamento deverá figurar a respectiva dotação.
 
 **Art. 3º** Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1948; 608 da Proclamação da República. =CCT=
 

@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s . 6 s6 , de 2s de setembro de 19 92
 
-Reconhece de Utilidade Pública o Sin- dica to dos Trabalhad ores Rurais de Ma manguape - Pb.
+Reconhece de Utilidade Pública o Sindica to dos Trabalhad ores Rurais de Ma manguape - Pb.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10nn a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entrará em vigor na data de sua publicaçã o.
 
 Art. JQ - Revogadas as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de setembro de 19921 104Q da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 25 de setembro de 19921 104Q da Proclamaç ão da República.
 
 (;J\_:.,z.\_.. CÍCERO LUCENA GOVERNADOR, EM
 

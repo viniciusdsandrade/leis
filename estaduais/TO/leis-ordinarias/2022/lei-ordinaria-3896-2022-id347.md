@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 3.896, DE 30 DE MARÇO DE 2022. Publicado no Diário Oficial nº 6.060, de 31/03/2022.
 
-Altera a Lei n‫ ڎ‬3.730, de 16 de dezembro de 2020, e a Lei nº 3.525, de 8 de agosto de 2019, que dispõem sobre os procedimentos para a convalidação dos registros imobiliários referentes a imóveis rurais no Estado do Tocantins.
+Altera a Lei n ڎ3.730, de 16 de dezembro de 2020, e a Lei nº 3.525, de 8 de agosto de 2019, que dispõem sobre os procedimentos para a convalidação dos registros imobiliários referentes a imóveis rurais no Estado do Tocantins.
 
 Faço saber que o Governador do Estado do Tocantins adotou a Medida Provisória n° 22, de 9 de dezembro de 2021, a Assembleia Legislativa do Estado do Tocantins aprovou e eu, Antônio Andrade, Presidente desta Casa de Leis, consoante o disposto no §3º, do art. 27 da Constituição Estadual, promulgo a seguinte Lei:
 

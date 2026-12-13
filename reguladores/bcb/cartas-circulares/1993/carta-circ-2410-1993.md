@@ -26,8 +26,8 @@ Promove modificacoes no Documento n. 24 do Manual de Credito Rural (MCR) e em su
 
 Brasilia (DF), 30 de setembro de 1993
 
-DEPARTAMENTO DE NORMAS DO SISTEMA FI- NANCEIRO
+DEPARTAMENTO DE NORMAS DO SISTEMA FINANCEIRO
 
 Sergio Darcy da Silva Alves CHEFE
 
-OBS.: o anexo de que trata esta Carta-Circular sera publicado no Dia- rio Oficial e encontra-se a disposicao dos interessados nas Delega- cias Regionais deste Banco Central.
+OBS.: o anexo de que trata esta Carta-Circular sera publicado no Diario Oficial e encontra-se a disposicao dos interessados nas Delegacias Regionais deste Banco Central.

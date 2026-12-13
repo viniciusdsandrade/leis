@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 161 , DE 27 DE DEZEMBRO DE 1996. Altera dispositivos da Lei Comple- mentar n° 058, de 07 de julho de 1992.
+LEI COMPLEMENTAR N° 161 , DE 27 DE DEZEMBRO DE 1996. Altera dispositivos da Lei Complementar n° 058, de 07 de julho de 1992.
 
-O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Com- plementar:
+O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
 **Art. 1°** - A Lei Complementar n° 058, de 07 de julho de 1992, passa a vigorar com as seguintes alterações: "Art. 49 -
 
@@ -43,7 +43,7 @@ P3663".271 121îșîŚ Pub Teato
 
 V - contribuição mensal, facultativa, de cada Policial Militar da inatividade, nos mesmos valores e condições estabelecidas nos incisos acima, no que se refere a remuneração percebida na inatividade;
 
-VI - contribuição mensal, facultativa, de cada pensionista, no valor proporcional a pensão recebida, nas mesmas condições estabelecidas nos inci- sos 1, II, III e V deste artigo;
+VI - contribuição mensal, facultativa, de cada pensionista, no valor proporcional a pensão recebida, nas mesmas condições estabelecidas nos incisos 1, II, III e V deste artigo;
 
 VII - recursos próprios do Fundo de Saúde;
 
@@ -59,7 +59,7 @@ II -
 
 **§ 1°** - O desconto através de contribuição para o Fundo , do inciso II, do pará- de Saúde da Polícia Militar, constante do n° 2, da alínea ibi grafo único, do art. 65, será facultativo para os policiais militares da inatividade e pensionistas, nos termos do art. 49.
 
-**§ 2º** - Para a suspensão do desconto de que trata o pará- grafo anterior o contribuinte deverá solicitar mediante requerimento à autoridade competente\_ằ
+**§ 2º** - Para a suspensão do desconto de que trata o parágrafo anterior o contribuinte deverá solicitar mediante requerimento à autoridade competente\_ằ
 
 **Art. 2°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

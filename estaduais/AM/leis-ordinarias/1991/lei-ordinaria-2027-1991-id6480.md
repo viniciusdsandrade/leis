@@ -25,7 +25,7 @@ Parágrafo Único - VETADO MLMF:.
 
 **Art. 2º** - O valor do Abono será fixado pelo Governador do Estado de acordo com a disponibilidade financeira do erário estadual no mês da concessão.
 
-**Art. 3º** - A concessão do Abono, obedecida a autorização e valores estabelecidos na forma doa artigos anteriores, será feita por de-creto do Governador Aos servidores civis e militares da Administração Direta, Autarquias e Fundações, aposentados e disponíveis, do Poder Executivo.
+**Art. 3º** - A concessão do Abono, obedecida a autorização e valores estabelecidos na forma doa artigos anteriores, será feita por decreto do Governador Aos servidores civis e militares da Administração Direta, Autarquias e Fundações, aposentados e disponíveis, do Poder Executivo.
 
 **Art. 4º** - O valor do Abono a ser concedido na forma desta Lei não será computado para o cálculo de quaisquer vantagens remuneratórias e nem será incorporado ao valor do vencimento, salário, soldo ou provento para quaisquer efeitos.
 

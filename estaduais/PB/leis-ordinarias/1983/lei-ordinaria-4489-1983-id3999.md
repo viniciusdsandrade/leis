@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 20 de julho de 19 83
 
-LEI N.° 4.489 Denomina MARCOLINO PEREI RA DINIZ o Grupo Escolar situ- ado na Vila de Irerê, no muni- cípio de Princesa Isabel e dá outras providências.
+LEI N.° 4.489 Denomina MARCOLINO PEREI RA DINIZ o Grupo Escolar situado na Vila de Irerê, no município de Princesa Isabel e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 1° - Fica denominado de MARCOLINO PEREIRA DINIZ, o Grupo Escolar situado na Vila de Irerê, município de Princesa Isabel.
 

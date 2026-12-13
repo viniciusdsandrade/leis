@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141927
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141927/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141927"
-sha256_texto: "aa83da2e0d17608bef83109ea56fdeb49885774e9732c0700cc5d65aff214d58"
+sha256_texto: "1fbc02ff1f77176413d6c7c11eec4fe97ad52b5e75a124b8bba07f43ab7963f4"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 288, de 29 de novembro de 2024
@@ -462,7 +462,7 @@ ORDEM DE INTIMAÇÃO
 
 Aprovo a Solução de Consulta. Declaro sua vinculação parcial à Solução de Consulta
 
-Cosit nº 84, de 8 de junho de 2016, e à Solução de Consulta Cosit nº 169, de 26 de setembro de 2018, com base no art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Divulgue-se e publique- se nos termos do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
+Cosit nº 84, de 8 de junho de 2016, e à Solução de Consulta Cosit nº 169, de 26 de setembro de 2018, com base no art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Divulgue-se e publique-se nos termos do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
 
 Assinatura digital RODRIGO AUGUSTO VERLY DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Coordenador-Geral da Cosit
 

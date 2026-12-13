@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/4464"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/2536/text"
 sha256_fonte: "0eebcdb9000005976d51e81b907534015059ab6ed3c670ccc476ec47e952a59f"
-sha256_texto: "ab9b2d73cf53f683853d707ad2af3997f72c45302e56819adf5dba73b30a43ed"
+sha256_texto: "bb27390d0be94fb7dd71bfb8474bcc7ab39a3a5c4df1fe0f6620ce6653aea060"
 capturado_em_fonte: "2026-10-27T22:51:18.092400-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -3371,7 +3371,7 @@ Não constitui fundamento para a revisão a simples alegação de injustiça da 
 
 Art. 217.
 
-Na inicial, o requerente pedirá dia e ho­ra para inquirição das testemunhas que arrolar.
+Na inicial, o requerente pedirá dia e hora para inquirição das testemunhas que arrolar.
 
 
 Art. 218.

@@ -21,7 +21,7 @@ LEI N.º2.379,d23 de Setembro de 19 61. um Panteon, soa, na Capital do Estado.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo, autorizado a conce- der, através da Secretaria de Viação e Obras Públicas, um crédito especial de ($ 1.000.000,00 (hum milhão de cruzeiros), destinado a construir um Panteon, para guardar os restos mor tais do Presidente João Pessoa, na cidade e praça de igual denominação.
+**Art. 18** - Fica o Poder Executivo, autorizado a conceder, através da Secretaria de Viação e Obras Públicas, um crédito especial de ($ 1.000.000,00 (hum milhão de cruzeiros), destinado a construir um Panteon, para guardar os restos mor tais do Presidente João Pessoa, na cidade e praça de igual denominação.
 
 **Art. 22** - O Govêrno do Estado abrirá o crédito espe - cial correspondente ao auxilio concedido.
 

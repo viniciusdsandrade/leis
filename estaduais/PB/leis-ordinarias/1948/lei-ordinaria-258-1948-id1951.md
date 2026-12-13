@@ -19,12 +19,12 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
 LEI N° 258, DE 10 DE DEZEMBRO DE 1948 Autoriza o Poder Executive a mandar construir um Grupo Escolar no distrito de Engenheiro Avidos, do mu nicipio de Cajazeiras.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a mandar construir um Grupo Escolar no distrito de Engenheiro Avídos, do município de Cajazeiras, em terreno a ser doado pe la respectiva Prefeitura.
 
-**Art. 28** - Para a objetivação da presente Lei,o Governador do Estado fica autorizado a abrir o credito espe- cial até a importância de duzentos mil cruzeiros (@$ 200.000,00)
+**Art. 28** - Para a objetivação da presente Lei,o Governador do Estado fica autorizado a abrir o credito especial até a importância de duzentos mil cruzeiros (@$ 200.000,00)
 
-**Art. 38** - Revogam-se as disposições em contrá- rio. Paço da Assembléia Legislativa do Estado da Pa- raíba, em 10 de Dezembro de 1948. por Fitheme Fant blouis zersabans УЕРМ/
+**Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. por Fitheme Fant blouis zersabans УЕРМ/
 
 Publicado no DIfaiO OFICIAL do dis 15 do de- sombro correrte. SI DE T 1 MI, 15-00- zumaro 9/18.

@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N .0 5 .855 , de 07 de janeiro de 1994.
 
-Recon hece de Utilid ade Públic a a Asso- ciação Comu nitária do Mutirã o Marav a- lha - ACOMUMAR, e dá outra s provid ên- cias.
+Recon hece de Utilid ade Públic a a Associação Comu nitária do Mutirã o Marav a- lha - ACOMUMAR, e dá outra s provid ências.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o P o d e r L e g i s 1a ti v o decreta e eu sanc10no a seguinte Lei :
 
-**Art. 10** - Fica reconh ecida de utilid ade públic a a As- sociaç ão Comu nitária do Mutirã o Marav alha - ACOMUMAR, com sede e foro na cidade de são Migue l de Taipú- PB.
+**Art. 10** - Fica reconh ecida de utilid ade públic a a Associaç ão Comu nitária do Mutirã o Marav alha - ACOMUMAR, com sede e foro na cidade de são Migue l de Taipú- PB.
 
 **Art. 20** - Esta Lei entrar á em vigor na data de sua public ação.
 
 Art. 3Q - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 07 de janeiro de 1994; 106Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de janeiro de 1994; 106Q da Procla mação da Repúb lica.
 
 J2\_-~
 

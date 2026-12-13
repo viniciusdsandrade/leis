@@ -21,7 +21,7 @@ DECRETO LEGISLATIVO N: 359 de 23 de de 1995. maio CRIA COMISSÃO PARLAMENTAR DE 
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 12** - Fica criada de acordo com § 3º, do artigo 83 da Cons tituição do Estado de Alagoas, combinado com com Art. 128 do Regi- mento Interno da Assembléia Legislativa, uma Comissão Parlamentar de Inquérito, composta de 05 (cinco) Senhores Deputados, para apu- rar, no prazo de cento e oitenta (180) dias, as causas do elevado e inaceitável índice de mortalidade infantil no município de Ibate guara, bem como apontar alternativas de soluções para o problema.
+**Art. 12** - Fica criada de acordo com § 3º, do artigo 83 da Cons tituição do Estado de Alagoas, combinado com com Art. 128 do Regimento Interno da Assembléia Legislativa, uma Comissão Parlamentar de Inquérito, composta de 05 (cinco) Senhores Deputados, para apurar, no prazo de cento e oitenta (180) dias, as causas do elevado e inaceitável índice de mortalidade infantil no município de Ibate guara, bem como apontar alternativas de soluções para o problema.
 
 **Art. 22** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLéIA LEGSILATVIA DO ESTADO DE ALA GOAS, em Maceió,
 

@@ -20,23 +20,23 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO RIO GRANDE
 
 **Art. 1º** DELEGAR COMPETÊNCIA aos Diretores dos Campi Avançados Natal-Zona Leste e Jucurutu, para, no âmbito da administração das respectivas Unidades, praticarem os atos nominados, além das competências previstas no Art. 238 do Regimento Geral do IFRN, as quais permanecem integrais e inalteradas, exceto quando objeto de delegação específica nesta Portaria:
 
- autorizar a realização de processos seletivos para ingresso de professores substitutos e/ou temporários, bem como de estudantes;
+• autorizar a realização de processos seletivos para ingresso de professores substitutos e/ou temporários, bem como de estudantes;
 
- autorizar a realização de licitações e homologá-las, bem como assinar documentação referente a processos licitatórios;
+• autorizar a realização de licitações e homologá-las, bem como assinar documentação referente a processos licitatórios;
 
- autorizar o pagamento da Gratificação por Encargo de Curso ou Concurso de que trata o Art. 76-A da Lei nº 8.112, de 11 de dezembro de 1990;
+• autorizar o pagamento da Gratificação por Encargo de Curso ou Concurso de que trata o Art. 76-A da Lei nº 8.112, de 11 de dezembro de 1990;
 
- autorizar o pagamento de substituição interina de chefia, referente à Função Gratificada (FG), à Função Comissionada de Coordenação de Curso (FCC) e a Cargo de Direção (CD), ficando expressamente vedado o pagamento em causa própria;
+• autorizar o pagamento de substituição interina de chefia, referente à Função Gratificada (FG), à Função Comissionada de Coordenação de Curso (FCC) e a Cargo de Direção (CD), ficando expressamente vedado o pagamento em causa própria;
 
- expedir portarias, conforme previsto no inciso VIII do Art. 238 do Regimento, exceto: admitir, demitir, autorizar afastamento do país, alterar lotação, aposentar, conceder pensão, integrar/designar/dispensar funções de apoio à gestão, nomear/exonerar cargos de direção, conceder licença para tratar de interesses particulares, redistribuir, conceder vacância, remover e autorizar a realização de concurso público e outros de competência ou atribuição de autoridade superior exercida pelo Reitor por delegação de competência;
+• expedir portarias, conforme previsto no inciso VIII do Art. 238 do Regimento, exceto: admitir, demitir, autorizar afastamento do país, alterar lotação, aposentar, conceder pensão, integrar/designar/dispensar funções de apoio à gestão, nomear/exonerar cargos de direção, conceder licença para tratar de interesses particulares, redistribuir, conceder vacância, remover e autorizar a realização de concurso público e outros de competência ou atribuição de autoridade superior exercida pelo Reitor por delegação de competência;
 
- assinar instrumentos contratuais, inerentes à área de Extensão: Convênio, Acordos de Cooperação Técnica e Termo de Convênio de Estágio;
+• assinar instrumentos contratuais, inerentes à área de Extensão: Convênio, Acordos de Cooperação Técnica e Termo de Convênio de Estágio;
 
- assinar instrumentos contratuais, inerentes a área de Administração: Contrato, Termo Aditivo, Termo de Apostilamento, e Termo de Rescisão Contratual;
+• assinar instrumentos contratuais, inerentes a área de Administração: Contrato, Termo Aditivo, Termo de Apostilamento, e Termo de Rescisão Contratual;
 
- assinar notificações e decisões de penalidades às empresas acerca de contratos executados em seu campus; e
+• assinar notificações e decisões de penalidades às empresas acerca de contratos executados em seu campus; e
 
- outros similares ou que, por sua natureza, sejam correlatos e/ou atribuídos regimentalmente.
+• outros similares ou que, por sua natureza, sejam correlatos e/ou atribuídos regimentalmente.
 
 **Art. 2º** ESTABELECER que, no exercício da competência ora delegada, deverão ser observados, rigorosamente, toda a legislação pertinente à matéria, bem como os procedimentos internos deste Instituto Federal.
 

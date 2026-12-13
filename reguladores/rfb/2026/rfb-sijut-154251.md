@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154251
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154251/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154251"
-sha256_texto: "46c91b2133d6a6103f537bbbf698c97ffd2f8e9d0f4b3f5e3618c01b737d2c4e"
+sha256_texto: "fe74b3936b9e3b460d8b58bcfb9a641484fd35e55ca31cee13c88262cc8230a2"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 207, de 22 de outubro de 2026
@@ -57,7 +57,7 @@ D O C UM E N TO V A L ID AD O 4. Ressalta que, nesse contexto, pode estar sujeit
 
 Comitê Gestor do Simples Nacional: Órgão Colegiado (composto por representantes da União, dos Estados, dos Municípios, do Serviço Brasileiro de Apoio às Micro e Pequenas Empresas - Sebrae e das confederações nacionais de representação do segmento de microempresas e empresas de pequeno porte) que define e regulamenta as normas tributárias do Simples Nacional.
 
-Embora tenha a consulente citado a Solução de Consulta Disit/SRRF02 nº 2013, de 2021, trata-se da Solução de Consulta Disit/SRRF02 nº 2013, de 2023, a qual por sua vez se encontra vinculada à Solução de Consulta Cosit nº 17, de 18 de março de 2021, cuja ementa é a seguinte: “Independentemente do regime adotado pela microempresa ou empresa de pequeno porte para apuração da base de cálculo mensal do Simples Nacional, no cálculo do fator “r” deve- se apurar o valor da folha de salários (FS12), incluídos os encargos, pelo regime de caixa”.
+Embora tenha a consulente citado a Solução de Consulta Disit/SRRF02 nº 2013, de 2021, trata-se da Solução de Consulta Disit/SRRF02 nº 2013, de 2023, a qual por sua vez se encontra vinculada à Solução de Consulta Cosit nº 17, de 18 de março de 2021, cuja ementa é a seguinte: “Independentemente do regime adotado pela microempresa ou empresa de pequeno porte para apuração da base de cálculo mensal do Simples Nacional, no cálculo do fator “r” deve-se apurar o valor da folha de salários (FS12), incluídos os encargos, pelo regime de caixa”.
 
 6. Argui que mesmo diante da referida definição, perdura incerteza: a) se deve ser utilizado o valor bruto das remunerações pagas aos empregados e prestadores de serviço autônomos, conforme informado na GFIP e no eSocial para fins previdenciários (base de cálculo da contribuição previdenciária a cargo da empresa), que observa o preceituado no art. 22, incisos I e III, da Lei nº 8.212, de 24 de julho de 1991, ou; b) se deve ser utilizado o valor líquido das remunerações, acrescido dos encargos retidos e recolhidos a posteriori, inclusive os encargos trabalhistas e previdenciários, como FGTS e INSS patronal, tendo em vista que “o valor líquido da holerite é pago em um mês, enquanto o recolhimento dos tributos (principalmente o IRRF) ocorre em outro período”.
 

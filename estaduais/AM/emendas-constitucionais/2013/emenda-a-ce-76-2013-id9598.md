@@ -109,4 +109,4 @@ c) servidores públicos e militares do Estado e seu regime jurídico;”
 
 **Parágrafo único.** A lei orgânica disporá sobre a destituição do Procurador-Geral pela Assembleia Legislativa, exigida sempre a maioria absoluta.”
 
-**Art. 14.** Esta Emenda Constitucional entra em vigor na data de sua promulgação, revogam- se as disposições em contrário.
+**Art. 14.** Esta Emenda Constitucional entra em vigor na data de sua promulgação, revogam-se as disposições em contrário.

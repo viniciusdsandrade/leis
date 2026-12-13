@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 2.993 , de 10 de Abril de 19 Autoriza o Govêrno do Es tado a criar Hospitais de Pronto So - côrro Odontológico, construir prédi- os para suas instalações, fazer acôr dos com as Prefeituras Municipais , instituições públicas em geral, parti culares, e da outras providências.
+LEI N.° 2.993 , de 10 de Abril de 19 Autoriza o Govêrno do Es tado a criar Hospitais de Pronto So - côrro Odontológico, construir prédios para suas instalações, fazer acôr dos com as Prefeituras Municipais , instituições públicas em geral, parti culares, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

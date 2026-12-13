@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLA
 fonte: "https://sapl.campinas.sp.leg.br/norma/8116"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8116/8116_texto_integral.pdf"
 sha256_fonte: "565b889c2314efad2a7ea1a8a4efeed0e75cfabf8008433664cd6894cefa9b20"
-sha256_texto: "838d5eb2ebeffa2a62cf887eb22117e86dde1f57e11a199be3454a9814501d0e"
+sha256_texto: "f279bbb3b9d4e103f54671cfa9a3df7a0225efcaabb46631ab42d98efef9259f"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.266 DE 19 DE MAIO DE 2005 DENOMINA “SALÃO VERMELHO – PAPA JOÃO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominado “Salão Vermelho – Papa João Paulo II”, o espaço instalado no térreo do Paço Municipal da cidade de Campinas, conhecido apenas como Salão Vermelho.
+**Art. 1º** - Fica denominado “Salão Vermelho – Papa João Paulo II”, o espaço instalado no térreo do Paço Municipal da cidade de Campinas, conhecido apenas como Salão Vermelho.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de maio de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Prot. 05/08/3990 Autoria: Vereador Carlão Chiminazzo
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 19 de maio de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Prot. 05/08/3990 Autoria: Vereador Carlão Chiminazzo

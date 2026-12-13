@@ -99,7 +99,7 @@ Parágrafo única - É vedada ao policial militar acumular funções, exceto se 
 
 Art. 34-
 
-§ 2- - 0 compromisso, como Oficial, terá os seguintes dizeres: "Perante a Bandeira do Brasil e pela minha honra, prometo cumprir os deveres de Oficial da Polícia Militar do Estada de Rondônia, e dedicar- me inteiramente ao serviço policial militar, à manutenção da ordem pública e a segurança da comunidade, mesmo com o risco da própria vida".
+§ 2- - 0 compromisso, como Oficial, terá os seguintes dizeres: "Perante a Bandeira do Brasil e pela minha honra, prometo cumprir os deveres de Oficial da Polícia Militar do Estada de Rondônia, e dedicar-me inteiramente ao serviço policial militar, à manutenção da ordem pública e a segurança da comunidade, mesmo com o risco da própria vida".
 
 Art. 42-
 

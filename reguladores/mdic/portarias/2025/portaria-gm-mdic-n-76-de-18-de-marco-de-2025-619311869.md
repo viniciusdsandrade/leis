@@ -98,13 +98,13 @@ A construção de estruturas físicas para o desenvolvimento industrial visa a c
 
 8\. RESULTADOS ESPERADOS
 
- Geração de novos empregos de qualidade;
+• Geração de novos empregos de qualidade;
 
- Identificar as futuras alterações na arrecadação municipal;
+• Identificar as futuras alterações na arrecadação municipal;
 
- Melhoria da infraestrutura industrial e;
+• Melhoria da infraestrutura industrial e;
 
- Aumento da competitividade das empresas locais.
+• Aumento da competitividade das empresas locais.
 
 9\. RELAÇÃO DAS AÇÕES QUE COMPÕEM O PROGRAMA- NOMENCLATURA E SUA FUNCIONAL PROGRAMÁTICA
 

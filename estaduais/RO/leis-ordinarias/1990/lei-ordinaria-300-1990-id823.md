@@ -37,7 +37,7 @@ I - corrigira os valores do projeto de
 
 lei segundo o índice de crescimento da arrecadação tributária, a va riação de preços prevista para o período compreendido entre os meses de agosto e dezembro de 19 90, explicitando os critérios adotados;
 
-II - estimará os valores da receita e f\_i xará os valores da despesa de-sacordo com a variação de preços previs ta para o exercício de 1991 o\\ com outro critério que estabeleça.
+II - estimará os valores da receita e f\_i xará os valores da despesa desacordo com a variação de preços previs ta para o exercício de 1991 o\\ com outro critério que estabeleça.
 
 ArtV 3Q - Não poderão ser incluídas des^ pesas com aquisição, ilnícià de obras para construção ou ampliação, no vas locações ou arrendamentos de imóveis, inclusive residenciais, pa ra a administração púbMca, ressalvadas as relacionadas com as priorjL
 
@@ -277,7 +277,7 @@ cursos oriundos dos orçamentos fiscal e da seguridade social, inclusi ve median
 
 DA POLÍTICA DE APLICAÇÃO DAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
-**Art. 32** - As agências financeiras ofi ciais de fomento, na concéssão/dê^^sfinanciamentos, observarão as se guintes políticas:
+**Art. 32** - As agências financeiras oficiais de fomento, na concéssão/dê^^sfinanciamentos, observarão as se guintes políticas:
 
 \ - redução das desigualdades intra e in ter-regionais; \ \ II -t defesa do meio ambiente;
 

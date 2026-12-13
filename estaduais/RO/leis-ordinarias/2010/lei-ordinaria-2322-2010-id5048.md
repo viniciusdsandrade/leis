@@ -19,7 +19,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 2.322, DE 6 DE JULHO DE 2010. Dá nova denominação à Escola de 1° grau Francisco Mignone do Município de Rio Crespo.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do arti- go 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** A Escola de 1° Grau Francisco Mignone do Município de Rio Crespo, passa a denominar-se Escola de 1° Grau Professora Ediane Maria Moreira Gaviole.
 

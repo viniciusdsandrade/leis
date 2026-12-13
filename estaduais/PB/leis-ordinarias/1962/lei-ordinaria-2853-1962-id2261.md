@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 28** - ... (VETADO).
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de junho de 1962; 748 da Proclamação da Re- publica.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de junho de 1962; 748 da Proclamação da Republica.
 
 PUBLICADO N : 60 Em 271 6 Вер. ст. 8.8.62
 

@@ -243,7 +243,7 @@ Resumo do Projeto: O Carnaval de Bela Vista de Minas 2026 propõe a realização
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-257428 - Fortalecimento do Carnaval de Rua  Bloco Unidos do São Benedito
+257428 - Fortalecimento do Carnaval de Rua – Bloco Unidos do São Benedito
 
 MSO PARCERIA & CONSULTORIA LTDA
 
@@ -1069,7 +1069,7 @@ Resumo do Projeto: VOZES PELA PROTEÇÃO- QUEBRANDO A INCONVENIÊNCIA- 1ª EDIÇ
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-257496 - PROJETO SLAM GOLD  VOZES DA PERIFERIA, DIVERSIDADE E INTERIOR
+257496 - PROJETO SLAM GOLD – VOZES DA PERIFERIA, DIVERSIDADE E INTERIOR
 
 ASSOCIACAO GRUPO ORGULHO LIBERDADE E DIGNIDADE-GOLD
 
@@ -2259,7 +2259,7 @@ Resumo do Projeto: O presente projeto pretende realizar uma série de 18 concert
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-257451 - Quermesse da Mary  Artesanato e Design de Minas
+257451 - Quermesse da Mary – Artesanato e Design de Minas
 
 36.007.582 MARY FIGUEIREDO ARANTES
 
@@ -2493,7 +2493,7 @@ Resumo do Projeto: O projeto A Roda das Cores propõe ações culturais integrad
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 
-257576 - Costura e Patrimônio  Tecendo Saberes e Histórias
+257576 - Costura e Patrimônio – Tecendo Saberes e Histórias
 
 THOMAZ EMPREENDIMENTOS, COMUNICACAO E EVENTOS LTDA
 
@@ -3339,7 +3339,7 @@ Resumo do Projeto: O Museu do Ecossistema Marinho é um museu de ciências origi
 
 ## ANEXO II — ÁREA: 3 Música (Artigo 26 , § 1º )
 
-257440 - Festival Shekinah 2025  Arte Sacra e Turismo Religioso em Brasília
+257440 - Festival Shekinah 2025 – Arte Sacra e Turismo Religioso em Brasília
 
 INSTITUTO SUSTENTA
 

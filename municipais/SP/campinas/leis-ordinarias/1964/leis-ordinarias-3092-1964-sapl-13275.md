@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 127/63 PROCESSO 176
 fonte: "https://sapl.campinas.sp.leg.br/norma/13275"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13275/13275_texto_integral.pdf"
 sha256_fonte: "7f8754581ba0b689046828ebccc72ff7383e9dd819e6b69e463f6c144ec1b164"
-sha256_texto: "3bb9f11b8109a77875f07092208586d06c014dd44c48cd7fdedc15582499cd7d"
+sha256_texto: "a1946ffba9ff3e0a0f3e5c56fb82c01b8b557ddd385465d2f78caf0dc76fa393"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO MENSAL A DA. JOANA PARUSSOLO VIRTI.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal autorizada a conceder a Da. Joana Parussolo Virti, viúva do ex­servidor municipal, Sr. José Virti Neto, uma pensão mensal, pessoal, intransferível e vitalícia, equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei nº 2.395, de 30 de dezembro de 1960.
+**Artigo 1º** - Fica a Prefeitura Municipal autorizada a conceder a Da. Joana Parussolo Virti, viúva do ex-servidor municipal, Sr. José Virti Neto, uma pensão mensal, pessoal, intransferível e vitalícia, equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei nº 2.395, de 30 de dezembro de 1960.
 
-§ Único ­ A beneficiária perderá o direito, se convolar novas núpcias ou der justa causa à perda do benefício.
+§ Único - A beneficiária perderá o direito, se convolar novas núpcias ou der justa causa à perda do benefício.
 
-**Artigo 2º** ­ As despesas decorrentes da execução desta Lei correrão por conta de verba própria, consignada no orçamento, suplementada se necessário.
+**Artigo 2º** - As despesas decorrentes da execução desta Lei correrão por conta de verba própria, consignada no orçamento, suplementada se necessário.
 
-**Artigo 3º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 17 de setembro de 1964.
 

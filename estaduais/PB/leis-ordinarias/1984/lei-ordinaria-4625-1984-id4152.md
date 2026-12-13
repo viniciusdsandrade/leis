@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.625 , de 31 de de 19 84 agosto Autoriza o Poder Executivo a con ceder aval e fiança ao Banco do Esta- do da Paraíba S/A e dá outras provi - dências.
+LEI N.° 4.625 , de 31 de de 19 84 agosto Autoriza o Poder Executivo a con ceder aval e fiança ao Banco do Estado da Paraíba S/A e dá outras provi - dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - Os recursos da operação de crédito mencionada no presente artigo, destinar-se-á à consolidação do endivida mento do Banco do Estado da Paraíba S. A.
 
-**Art. 2º** - Os prazos e formas de amortização e de ca- rência, taxas de juros, despesas de comissão e outros encargos relati - vos a operação prevista no artigo primeiro desta Lei, deverão atender aos limites estatuídos pelo Banco Central do Brasil.
+**Art. 2º** - Os prazos e formas de amortização e de carência, taxas de juros, despesas de comissão e outros encargos relati - vos a operação prevista no artigo primeiro desta Lei, deverão atender aos limites estatuídos pelo Banco Central do Brasil.
 
 **Art. 3º** - Para proporcionar o apoio a operação de que trata esta Lei, fica o Poder Executivo autorizado a oferecer como garan tia, até o limite dos compromissos a serem assumidos, cotas-partes do Imposto sobre Circulação de Mercadorias - ICM.
 
@@ -33,4 +33,4 @@ Parágrafo Único - Os recursos da operação de crédito mencionada no presente
 
 PUBLICADO NO D. OFICIAL DESTA DATA Era C1/ silento / 1984 Inteide
 
-E.P. GABINETE DO GOVERNADOR PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de agosto de 1984; 969 da Proclamação da Repú- blica. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Pedro Adelson Guedes dos Santos Secretário das Finanças Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+E.P. GABINETE DO GOVERNADOR PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 31 de agosto de 1984; 969 da Proclamação da República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Pedro Adelson Guedes dos Santos Secretário das Finanças Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral

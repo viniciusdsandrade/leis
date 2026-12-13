@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI H. 27 Serviço de Policia do Estado. Reforma listaso decreta e eu sancciono a lel A Assembléa Legislativa do seguinte:
 
-**Art. 1º** - O Serviço de Policia do Estado da Parahyba subordina- Secretario do Interior e Segurança Publica é imediatamente dirigi- do pelo Chere
+**Art. 1º** - O Serviço de Policia do Estado da Parahyba subordina- Secretario do Interior e Segurança Publica é imediatamente dirigido pelo Chere
 
 **Art. 2.°** - A Chefatura, comprehenderá as seguintes divisões, de ac- compreendendo a que superintende os serviços de Ordem Politica e Social. III) Instituto de Identificação e Medico Legal. IV) Inspectoris de Polleia Maritima. Inspectoria de Trafego Publico e da Guarda Civil. — Revogam-se as disposições em contrario. Palacio da Redempção, em Icão Pessôa, 19 de dezembro de 1935 47° da Proclamação da Republica. ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz

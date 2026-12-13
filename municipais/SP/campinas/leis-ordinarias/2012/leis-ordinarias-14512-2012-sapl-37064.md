@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES PAU
 fonte: "https://sapl.campinas.sp.leg.br/norma/37064"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37064/37064_texto_integral.pdf"
 sha256_fonte: "f239eaf28db6eac0dd9681f9bce007c92bac364aed9be8c7b89d7d0e323769f0"
-sha256_texto: "a102890d4412dfc672e7c599530ded8ff7cc54ad3a1393f6ed61964683e461df"
+sha256_texto: "bb7b1ed065058a1bba4ec6def956298b2fcc09e5a90d19daa4638a2d629ae9ec"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 1º** Fica facultada à pessoa idosa a vacinação em seu domicílio, durante as campanhas realizadas no Município de Campinas, sempre que houver a impossibilidade de seu deslocamento até um local de vacinação.
 
-**Parágrafo único** - Para os ﬁns desta Lei, entende-se por pessoa idosa aquela com idade igual ou superior a 60 (sessenta) anos.
+**Parágrafo único** - Para os fins desta Lei, entende-se por pessoa idosa aquela com idade igual ou superior a 60 (sessenta) anos.
 
 **Art. 2º** As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

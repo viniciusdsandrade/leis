@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147072
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147072/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147072"
-sha256_texto: "77d2397ac0d51ee05f2df25e0221c77df5d32beb2a07135513d21e4243da4351"
+sha256_texto: "16644b05229d76166772d28eecd07ee0ed7c55d129b1798d45d41785bd11f91e"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98331, de 10 de outubro de 2025
@@ -45,7 +45,7 @@ A Solução de Consulta Cosit nº 98.125, de 14 de junho de 2023, classificou a 
 
 novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022. Em dados constantes da petição acostada aos autos e no laudo laboratorial nº 6/2023, destacam-se as seguintes informações prestadas: [INFORMAÇÕES SIGILOSAS]
 
-2. Portanto, pelos Fundamentos a seguir, com base no disposto no §1º do art. 50 da Lei nº 9.430, de 27 de dezembro de 1996; no artigo 40 da Instrução Normativa RFB nº 2.057, de 9 de dezembro de 2021, e no artigo 13, inciso II, da Portaria RFB nº 1.921, de 13 de abril de 2017, trata- se agora da Reforma de Ofício da Solução de Consulta Cosit nº 98.125, de 14 de junho de 2023.
+2. Portanto, pelos Fundamentos a seguir, com base no disposto no §1º do art. 50 da Lei nº 9.430, de 27 de dezembro de 1996; no artigo 40 da Instrução Normativa RFB nº 2.057, de 9 de dezembro de 2021, e no artigo 13, inciso II, da Portaria RFB nº 1.921, de 13 de abril de 2017, trata-se agora da Reforma de Ofício da Solução de Consulta Cosit nº 98.125, de 14 de junho de 2023.
 
 FUNDAMENTOS
 

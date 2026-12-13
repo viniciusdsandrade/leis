@@ -17,7 +17,7 @@ GOVÊ RNO DA PARAIBA
 
 LEI N.º 6.oos , de 29 de dezemb ro de 19 94
 
-Cria a Funda ção de Meteo rologi a, Re- cursos Hídric os e Senso riamen to Remo- to Prof. Luis Almei da - FUMEP - e dá outras provid ências .
+Cria a Funda ção de Meteo rologi a, Recursos Hídric os e Senso riamen to Remoto Prof. Luis Almei da - FUMEP - e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sancion o a seg111nte l\_ei:
 
@@ -53,9 +53,9 @@ b) Diretoria Técnica
 
 - Departamento de Meteorologia; - Departamento de Recursos Hídricos; - Departamento de Sensoriamento Remoto; - Departamento de Informática.
 
-**Art. 30** - Ficam criados os cargos de provi- mento em comissão constantes do anexo a esta Lei, vinculados a FUMEP. § lO - Os servidores da FUMEP regem-se pe- las disposições do Estatuto dos Servidores Públicos Civis do Esta- do da Paraíba - Lei Complementar nQ 39, de 26 de dezembro de 1985, e demais normas atinentes aos Servidores Públicos em Geral.
+**Art. 30** - Ficam criados os cargos de provimento em comissão constantes do anexo a esta Lei, vinculados a FUMEP. § lO - Os servidores da FUMEP regem-se pelas disposições do Estatuto dos Servidores Públicos Civis do Estado da Paraíba - Lei Complementar nQ 39, de 26 de dezembro de 1985, e demais normas atinentes aos Servidores Públicos em Geral.
 
-**§ 20** - Os cargos de provimento efetivo ne- cessários ao desenvolvimento das atividades fins da FUMEP, serão criados por Lei específica de acordo com o plano de cargos geral do Poder Executivo.
+**§ 20** - Os cargos de provimento efetivo necessários ao desenvolvimento das atividades fins da FUMEP, serão criados por Lei específica de acordo com o plano de cargos geral do Poder Executivo.
 
 **Art. 40** - Para os efeitos de remuneração de seus dirigentes a FUMEP fica classificada na categoria A.
 
@@ -65,7 +65,7 @@ Art. so - Decreto do Governador do Estado apr~ vará o Regimento Administrativo 
 
 **Art. 70** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,29 de dezembro de 1994; 1060 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,29 de dezembro de 1994; 1060 da Proclamação da República.
 
 0~ C!CERO DE GOVERNADOR
 

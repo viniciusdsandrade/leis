@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7704"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7704/7704_texto_integral.pdf"
 sha256_fonte: "128615ac6c73f7f9ef145edaef7c279482152e7f39f533dbe6c1f360e809fc66"
-sha256_texto: "e18cef37b4a52b315dad9fce9db30dea3033874c02350be36f5c96e584bc9aa5"
+sha256_texto: "a03561187348b004289aa84262f07fc80e8abf545261616a8cefcdf84ee14e91"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA HUGO ZARPELON” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA HUGO ZARPELON” a Rua 06 do loteamento Real Parque no Distrito de Barão Geraldo, com início na Avenida Dr. Eduardo Pereira de Almeida e término na avenida 02 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA HUGO ZARPELON” a Rua 06 do loteamento Real Parque no Distrito de Barão Geraldo, com início na Avenida Dr. Eduardo Pereira de Almeida e término na avenida 02 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 8 de setembro de 1993
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4561"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4602/text"
 sha256_fonte: "6edd966c3e0814b92f2464e45e68d4666588ebbeac9b77544ee1254c614c9987"
-sha256_texto: "3fb1f7f6d8e27f268e8a48792f64659f9066af46da006f8a6c80abcb9a9e5e8b"
+sha256_texto: "cfdc7e11c72afed63a10209e5dfac6071146c824c39e187f81cfd8b50efc3814"
 capturado_em_fonte: "2026-10-27T22:01:13.737063-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,12 +24,12 @@ revogada: null
 DÁ NOME ÁS RUA FRANCISCO VELOSO DA SILVEIRA, A ATUAL RUA 25, INTEGRANTE DA VILA DR. MANOEL CLEMENTINO, NESTA CIDADE.
 
 
-O Prefeito do Município do Cabo, Estado de Pernambu­co, Sr. ELIAS GOMES DA SILVA, no uso de suas atribuições legais. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
+O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. ELIAS GOMES DA SILVA, no uso de suas atribuições legais. Faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:
 
 
 Art. 1º.
 
-Denomina-se de Rua Francisco Veloso da Sil­veira a atual Rua 25, integrante da Vila Dr. Manoel Clementino, nesta cidade.
+Denomina-se de Rua Francisco Veloso da Silveira a atual Rua 25, integrante da Vila Dr. Manoel Clementino, nesta cidade.
 
 
 Art. 2º.

@@ -19,13 +19,13 @@ LEI COMPLEMENTAR N° 776 DE 5 DE JUNHO DE 2014 Altera a Lei Complementar n° 731
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** O anexo III da Lei Complementar n° 731, de 30 de setembro de 2013, que Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da As- sembleia Legislativa do Estado de Rondônia, fica acrescido das tabelas constantes do
+**Art. 1°.** O anexo III da Lei Complementar n° 731, de 30 de setembro de 2013, que Reestrutura o Plano de Carreira, Cargos e Remuneração e o Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia, fica acrescido das tabelas constantes do
 
 Anexo Único desta Lei Complementar, referente aos cargos em extinção de Médicos 20 horas, Odontólogos 40 horas e Enfermeiros 30 horas
 
 **Art. 2°.** Acrescenta Parágrafo único ao artigo 47 da Lei Complementar n° 731, de 30 de setembro de 2013, com a seguinte redação:
 
-**Parágrafo único.** Os cargos em extinção de Médicos 20 horas, Odontólogos 40 ho- ras e Enfermeiros 30 horas, corresponde aos valores definidos nas tabelas acrescentadas ao anexo III, ressalvadas as alterações decorrentes de reajustes na data base, e são as se- guintes:
+**Parágrafo único.** Os cargos em extinção de Médicos 20 horas, Odontólogos 40 horas e Enfermeiros 30 horas, corresponde aos valores definidos nas tabelas acrescentadas ao anexo III, ressalvadas as alterações decorrentes de reajustes na data base, e são as seguintes:
 
 I - Tabela I-A, entre 1° de setembro de 2013 e 31 de agosto de 2014;
 
@@ -41,21 +41,21 @@ VI - Tabela VI-A, a partir de 1° de março de 2018i
 
 **Art. 3º.** Acrescenta inciso e parágrafo único ao artigo 14, e parágrafo ao artigo 46, da Lei Complementar n° 731, de 30 de setembro de 2013, com a seguinte redação: "Art. 14…
 
-IV - auxílio creche, no percentual de 15% (quinze por cento) sobre o valor da refe- rência I da tabela VI do cargo de Atividades de Apoio.
+IV - auxílio creche, no percentual de 15% (quinze por cento) sobre o valor da referência I da tabela VI do cargo de Atividades de Apoio.
 
-**Parágrafo único.** O auxílio de que trata o inciso III deste artigo, estende-se aos ser- vidores aposentados e será regulamentado por Ato da Mesa Diretora.
+**Parágrafo único.** O auxílio de que trata o inciso III deste artigo, estende-se aos servidores aposentados e será regulamentado por Ato da Mesa Diretora.
 
 Art. 46.
 
-**§ 4º.** Os servidores que ingressaram até a data da promulgação da segunda Constitu- ição do Estado de Rondônia, promulgada em 28 de setembro de 1989, terão o tempo de serviço público contado para fins de posicionamento e progressãoại
+**§ 4º.** Os servidores que ingressaram até a data da promulgação da segunda Constituição do Estado de Rondônia, promulgada em 28 de setembro de 1989, terão o tempo de serviço público contado para fins de posicionamento e progressãoại
 
-**Art. 3°.** Os artigos 15, 18 e 49 e o anexo V da Lei Complementar n° 731, de 30 de se- tembro de 2013, passam a vigorar com a seguinte redação: "Art. 15. Além dos auxílios mensais previstos no artigo 14, é devido o auxílio fune- ral, no valor correspondente ao vencimento básico da referência I do grupo "Atividades de Apoioằ do anexo III da tabela VI, que será pago por ocasião do evento, no prazo de 10 (dez) dias, mediante a apresentação da certidão de óbito.
+**Art. 3°.** Os artigos 15, 18 e 49 e o anexo V da Lei Complementar n° 731, de 30 de setembro de 2013, passam a vigorar com a seguinte redação: "Art. 15. Além dos auxílios mensais previstos no artigo 14, é devido o auxílio funeral, no valor correspondente ao vencimento básico da referência I do grupo "Atividades de Apoioằ do anexo III da tabela VI, que será pago por ocasião do evento, no prazo de 10 (dez) dias, mediante a apresentação da certidão de óbito.
 
-**Art. 18.** O adicional de periculosidade é devido ao servidor pelo efetivo exercício em atividades consideradas perigosas, na forma da legislação específica, no valor correspon- dente a 25% (vinte e cinco por cento) do vencimento básico da referência I da Tabela VI do grupo "Atividades de Apoio.
+**Art. 18.** O adicional de periculosidade é devido ao servidor pelo efetivo exercício em atividades consideradas perigosas, na forma da legislação específica, no valor correspondente a 25% (vinte e cinco por cento) do vencimento básico da referência I da Tabela VI do grupo "Atividades de Apoio.
 
-**Art. 49.** Eventual diferença salarial negativa no vencimento básico dos atuais servi- dores ativos decorrente da aplicação desta Lei Complementar será paga como comple- mentação salarialiẠạ
+**Art. 49.** Eventual diferença salarial negativa no vencimento básico dos atuais servidores ativos decorrente da aplicação desta Lei Complementar será paga como complementação salarialiẠạ
 
-**Parágrafo único.** O pagamento de complementação devida, não poderá sofrer absor- ção em futuros aumentos decorrentes de revisão geral.
+**Parágrafo único.** O pagamento de complementação devida, não poderá sofrer absorção em futuros aumentos decorrentes de revisão geral.
 
 ANEXO V CARGOS EM EXTINÇÃO Quantidade Nomenclatura
 

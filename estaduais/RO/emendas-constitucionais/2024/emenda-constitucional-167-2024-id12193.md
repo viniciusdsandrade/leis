@@ -39,11 +39,11 @@ ASSEMBLEIA LEGISLATIVA DE RONDÔNIA HARMONIA E DEFESA DO RONDONIENSE
 
 DIÁRIO OFICIAL ELETRÔNICO ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA DO-e-ALE/RO ANO XIII SUPLEMENTO - PORTO VELHO-RO, SEXTA-FEIRA, 19 DE JULHO DE 2024 N° 131 DEPARTAMENTO LEGISLATIVO
 
-Acrescenta o artigo 20-D e os §§ 1° e 2° à Cons- tituição do Estado de Rondônia.
+Acrescenta o artigo 20-D e os §§ 1° e 2° à Constituição do Estado de Rondônia.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 
-**Art. 1°** Ficam acrescentados à Constituição do estado de Rondônia o artigo 20-D e os §§ 1° e 2°, com a seguinte redação: "Art. 20-D Ao servidor público de quaisquer dos poderes no âmbito do estado de Rondônia, órgãos autôno- mos, Tribunal de Contas, Ministério Público e Defensoria Pública, é assegurada a licença para atividade política, a partir da data de desincompatibilização exigida pela legislação eleitoral até 15 (quinze) dias úteis após a realização da eleição, aplicando-se ao segundo turno onde houver.
+**Art. 1°** Ficam acrescentados à Constituição do estado de Rondônia o artigo 20-D e os §§ 1° e 2°, com a seguinte redação: "Art. 20-D Ao servidor público de quaisquer dos poderes no âmbito do estado de Rondônia, órgãos autônomos, Tribunal de Contas, Ministério Público e Defensoria Pública, é assegurada a licença para atividade política, a partir da data de desincompatibilização exigida pela legislação eleitoral até 15 (quinze) dias úteis após a realização da eleição, aplicando-se ao segundo turno onde houver.
 
 **§ 1º** Durante todo o período de licença, o servidor fará jus à percepção integral de sua remuneração, como se em efetivo exercicio estivesse.
 

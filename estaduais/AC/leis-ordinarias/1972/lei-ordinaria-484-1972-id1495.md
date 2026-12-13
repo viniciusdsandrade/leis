@@ -58,5 +58,3 @@ Nos exercícios seguintes, o orçamento consignará as verbas necessárias ao at
 **Deputado ENNIO AYRES FERREIRA**
 
 **Presidente da Assembléia Legislativa**
-
-SEITE \\\*Arabisch 3

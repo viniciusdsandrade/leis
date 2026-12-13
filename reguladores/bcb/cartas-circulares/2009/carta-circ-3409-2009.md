@@ -38,7 +38,7 @@ II - as operações de recarga de cartões pré-pagos devem ser informadas sob o
 
 5. Fica revogada a Carta-Circular nº 3.098, de 2003.
 
-6. Esta Carta-Circular entra em vigor na data de sua publica- ção.
+6. Esta Carta-Circular entra em vigor na data de sua publicação.
 
 Brasília, 12 de agosto de 2009.
 

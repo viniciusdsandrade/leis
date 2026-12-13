@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/39453"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39453/39453_texto_integral.pdf"
 sha256_fonte: "78e72a22e0bd1552b1be35acf7378a9ab8a7b9f98a1cc29ec76296725b7f2989"
-sha256_texto: "871cf7f09b9f9057de64c07f469f85c9d691846b135b6decd60f376569839302"
+sha256_texto: "80d70e0773849caca5a2bb890bc46b82096f36ce49ce13b6dcbff84ce56df9b9"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,7 +47,7 @@ VII - desenvolver atividades de promoção da saúde, de prevenção das doença
 
 I - realizar pesquisa larvária em imóveis para levantamento de índices e descobrimento de focos, conforme orientações técnicas;
 
-II - realizar busca ativa de casos suspeitos quando necessário, encaminhando- os às Unidades de Saúde, de acordo com as orientações da Secretaria Municipal de Saúde;
+II - realizar busca ativa de casos suspeitos quando necessário, encaminhando-os às Unidades de Saúde, de acordo com as orientações da Secretaria Municipal de Saúde;
 
 III - desenvolver outras atividades nas unidades básicas de saúde, desde que vinculadas às atribuições descritas no art. 2º desta Lei Complementar.
 

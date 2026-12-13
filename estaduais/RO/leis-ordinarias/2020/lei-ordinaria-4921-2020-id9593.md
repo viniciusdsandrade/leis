@@ -45,9 +45,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 Código Especificação Despesa Fonte de Valor Recurso FUNDO ESTADUAL DE SAÚDE - FES 37.461.103,00 CUSTEAR AÇÕES DE PREVENÇÃO, CONTENÇÃO, COMBATE E 17.012.10.302.2034.2446 MITIGAÇÃO A PANDEMIA DO 3390 0100 37.461.103,00 CORONAVÍRUS - COVID-19 (LEI COMPLEMENTAR Nº 173, DE 2020)
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015293426 e o código CRC 3B60A858.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293426 e o código CRC 3B60A858.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.495407/2020-68 SEI nº 0015293426
 

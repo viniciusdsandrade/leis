@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7961"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/7961/7961_texto_integral.pdf"
 sha256_fonte: "398ce533ea52d357d845358124aab01b0d862d6e712ff6fdedd05b808d86f7cc"
-sha256_texto: "97028b02e5a392f6292de8ea7bf5bad9dfdeb30ce94e32e04dd70cfa47403746"
+sha256_texto: "5aa5f4af990105e5e9d2913ec43f35cc79cec9203fb53d37d69096bd8296bf83"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ABELARDO PIRES DE ÁVILA, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Abelardo Pires de Àvila, a Rua 17 do Jardim Marisa, com início na Rua 15 e término na Rua 05 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Abelardo Pires de Àvila, a Rua 17 do Jardim Marisa, com início na Rua 15 e término na Rua 05 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 08 de Abril de 1.992.
 

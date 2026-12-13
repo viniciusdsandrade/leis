@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.622 , de 24 de agosto de 19 70 Reconhece de utilidade pública a Socie dade de Amicos do Bairro Bela Vista e dá ou- tras providências.
+LEI N.° 3.622 , de 24 de agosto de 19 70 Reconhece de utilidade pública a Socie dade de Amicos do Bairro Bela Vista e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

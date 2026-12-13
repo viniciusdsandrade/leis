@@ -463,7 +463,7 @@ II - comercializar agrotóxicos e afins sem a bula ou o folheto complementar dev
 
 III - comercializar agrotóxicos diretamente ao usuário que não esteja cadastrado na Agência IDARON: multa leve, de 10 (dez) UPFs/RO ou a que vier a substituí-la;
 
-IV - expor e/ou armazenar embalagens cheias de agrotóxicos ou embalagens vazias contaminadas fora de local cadastrado: multa média, de 50 (cinquenta) UPFs/RO ou a que vier a substituí- la;
+IV - expor e/ou armazenar embalagens cheias de agrotóxicos ou embalagens vazias contaminadas fora de local cadastrado: multa média, de 50 (cinquenta) UPFs/RO ou a que vier a substituí-la;
 
 V - comercializar agrotóxicos ou afins para empresa, distribuidora comercial, associação ou qualquer pessoa jurídica que não tenha registro no Estado ou que esteja com ele vencido: multa média, de 50 (cinquenta) UPFs/RO ou a que vier a substituí-la;
 
@@ -579,7 +579,7 @@ IX - deixar de encaminhar os relatórios e informações solicitadas pela IDARON
 
 X - armazenar ou expor embalagens vazias de agrotóxicos e afins em local não registrado para esse fim: multa leve, de 10 (dez) UPFs/RO ou a que vier a substituí-la;
 
-XI - comercializar ou dispor em estoque agrotóxicos com embalagens apresentando vazamentos, colapsadas ou com evaporações: multa leve, de 10 (dez) UPFs/RO ou a que vier a substituí- la;
+XI - comercializar ou dispor em estoque agrotóxicos com embalagens apresentando vazamentos, colapsadas ou com evaporações: multa leve, de 10 (dez) UPFs/RO ou a que vier a substituí-la;
 
 XII - falta de comunicação de alteração nos dados necessários ao registro da empresa no prazo estipulado: multa leve, de 15 (quinze) UPFs/RO ou a que vier a substituí-la;
 
@@ -715,7 +715,7 @@ XXX - fornecer por quaisquer meios, produtos e subprodutos com resíduo de agrot
 
 XXXI - descartar embalagens sem respeitar as orientações do receituário agronômico e/ou orientação do fabricante, seguindo as gradações abaixo:
 
-a) 1 (uma) a 10 (dez) embalagens: multa leve, de 1 (uma) UPF/RO ou a que vier a substituí- la;
+a) 1 (uma) a 10 (dez) embalagens: multa leve, de 1 (uma) UPF/RO ou a que vier a substituí-la;
 
 b) 11 (onze) a 20 (vinte) embalagens: multa leve, de 2 (duas) UPFs/RO ou a que vier a substituí-la;
 
@@ -733,7 +733,7 @@ h) mais de 300 (trezentas) embalagens: multa gravíssima, de 100 (cem) UPFs/RO o
 
 XXXII - deixar de devolver no prazo exigido por Lei, as embalagens vazias de agrotóxicos:
 
-a) 1 (uma) a 10 (dez) embalagens: multa leve, de 1 (uma) UPF/RO ou a que vier a substituí- la;
+a) 1 (uma) a 10 (dez) embalagens: multa leve, de 1 (uma) UPF/RO ou a que vier a substituí-la;
 
 b) 11 (onze) a 20 (vinte) embalagens: multa leve, de 2 (duas) UPFs/RO ou a que vier a substituí-la;
 
@@ -819,7 +819,7 @@ XXIV - possuir ou utilizar agrotóxicos contrabandeados: multa gravíssima, de 1
 
 XXV - deixar de devolver no prazo exigido por Lei ou dar destinação indevida às embalagens, restos e resíduos dos agrotóxicos e afins;
 
-a) 1 (uma) a 10 (dez) embalagens: multa leve, de 1 (uma) UPF/RO ou a que vier a substituí- la;
+a) 1 (uma) a 10 (dez) embalagens: multa leve, de 1 (uma) UPF/RO ou a que vier a substituí-la;
 
 b) 11 (onze) a 20 (vinte) embalagens: multa leve, de 2 (duas) UPFs/RO ou a que vier a substituí-la;
 
@@ -979,7 +979,7 @@ XXVIII - tiver em estoque, agrotóxicos ou afins com registro cancelado pelo MAP
 
 XXIX - fraudar, falsificar, adulterar, alterar ou apagar, de forma intencional, as informações do rótulo ou qualquer outra informação impressa nas embalagens de agrotóxicos e afins: multa gravíssima, de 90 (noventa) UPFs/RO ou a que vier a substituí-la;
 
-XXX - tiver em estoque, agrotóxicos e afins não registrados nos órgãos federais responsáveis pelo registro do produto: multa gravíssima, de 100 (cem) UPFs/RO ou a que vier a substituí- la;
+XXX - tiver em estoque, agrotóxicos e afins não registrados nos órgãos federais responsáveis pelo registro do produto: multa gravíssima, de 100 (cem) UPFs/RO ou a que vier a substituí-la;
 
 XXXI - comercializar, utilizar ou repassar, sob qualquer forma, agrotóxicos interditados ou apreendidos pela fiscalização que estejam sob sua responsabilidade: multa gravíssima, de 100 (cem) UPFs/RO ou a que vier a substituí-la;
 

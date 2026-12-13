@@ -23,7 +23,7 @@ ESTABELECE normas para a elaboração, sob a forma artesanal, de produtos comest
 
 **Art. 2.º** Entende-se por forma artesanal o processo utilizado na elaboração, em pequena escala, de produtos comestíveis de origem animal com características tradicionais ou regionais próprias.
 
-**Art. 3.º** São considerados passíveis de elabora-ção sob a forma artesanal, nos termos desta lei:
+**Art. 3.º** São considerados passíveis de elaboração sob a forma artesanal, nos termos desta lei:
 
 I - carnes;
 

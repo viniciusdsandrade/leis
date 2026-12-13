@@ -135,33 +135,33 @@ Instrumento com opção de venda é um instrumento financeiro que dá ao seu det
 
 12\. Os seguintes termos são definidos no Apêndice A do CPC 48 ou no item 9 do CPC 38 - Instrumentos Financeiros: Reconhecimento e Mensuração e são utilizados neste pronunciamento com os significados especificados no CPC 38 e no CPC 48:
 
- custo amortizado de ativo financeiro ou passivo financeiro
+• custo amortizado de ativo financeiro ou passivo financeiro
 
- desreconhecimento
+• desreconhecimento
 
- derivativo
+• derivativo
 
- método de juros efetivos
+• método de juros efetivos
 
- passivo financeiro mensurado pelo valor justo por meio do resultado
+• passivo financeiro mensurado pelo valor justo por meio do resultado
 
- contrato de garantia financeira
+• contrato de garantia financeira
 
- compromisso firme
+• compromisso firme
 
- transação prevista
+• transação prevista
 
- eficácia de hedge
+• eficácia de hedge
 
- instrumento de hedge
+• instrumento de hedge
 
- item objeto de hedge (posição protegida)
+• item objeto de hedge (posição protegida)
 
- mantido para negociação
+• mantido para negociação
 
- compra ou venda regular
+• compra ou venda regular
 
- custos de transação
+• custos de transação
 
 13\. Neste pronunciamento, "contrato" e "contratual" referem-se a um acordo entre duas ou mais partes que reconhecem claramente que elas têm pouco, ou nenhum, critério para evitar os efeitos econômicos desse acordo, porque, normalmente, o acordo é obrigatório nos termos da lei.
 

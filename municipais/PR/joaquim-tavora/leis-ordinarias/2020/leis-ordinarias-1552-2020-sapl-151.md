@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/151"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2020/151/lei_1.552-2020_altera_denominacao_da_escola_maria_aparecida_beruski.pdf"
 sha256_fonte: "6872bdbcfa50c3deb23ff844d89d25f4680637e2154649637e13e60981d2da04"
-sha256_texto: "8be99ff172807a1f80d002afa57805b4176b892a78de438f754d70430aba2b8a"
+sha256_texto: "7ee6a8acc550e393e3955b20813061af10b1ecc898d8a6cb368c791c4b75e257"
 baixado_em: "2026-10-20"
 ---
 
@@ -23,7 +23,7 @@ CNPJ nº 76.966.845/0001-06 Rua Miguel Dias, nº 226 CEP: 86455-000 Fone: (43) 3
 
 LEI Nº 1.552/2020
 
-Altera a denominação da Escola Municipal de Educação Infantil Professora Maria Aparecida Beruski, que passa a denominar- se Centro Municipal de Educação Infantil Professora Maria Aparecida Beruski
+Altera a denominação da Escola Municipal de Educação Infantil Professora Maria Aparecida Beruski, que passa a denominar-se Centro Municipal de Educação Infantil Professora Maria Aparecida Beruski
 
 O Prefeito do Município de Joaquim Távora, Estado do Paraná, no uso de suas atribuições legais;
 

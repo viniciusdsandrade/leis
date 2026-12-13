@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.peabiru.pr.leg.br/norma/1"
 fonte_texto: "https://sapl.peabiru.pr.leg.br/media/sapl/public/normajuridica/2016/1/lei-organica-1-2016-peabiru-pr-consolidada-22-11-2016.pdf"
 sha256_fonte: "da3130c35df02f4566d74b55e5c0844c56c058a009f652f7a8c389bc09c99429"
-sha256_texto: "4237d513a6c05e5bf6fb2e82b97bd261236aca52f274c3aa787d0f10194bbacb"
+sha256_texto: "1eb96841243f620857fede17616c03f5b871cc2190ec1b1ad0dade86a8c49049"
 baixado_em: "2026-10-15"
 ---
 
@@ -43,7 +43,7 @@ Art. 3ºSão poderes do Município, independentes e harmônicos entre si, o Legi
 
 **Parágrafo único.** Os poderes municipais serão exercidos pela prática da democracia representativa em consonância com a democracia participativa.
 
-**Art. 4º** Constituem objetivos fundamentais do Município de Peabiru como ente político- administrativo integrante da República Federativa do Brasil:
+**Art. 4º** Constituem objetivos fundamentais do Município de Peabiru como ente político-administrativo integrante da República Federativa do Brasil:
 
 I - garantir o seu desenvolvimento político, econômico e social;
 
@@ -69,7 +69,7 @@ Art. 7ºA sede do Município denomina-se Peabiru e tem a categoria de cidade, en
 
 **Parágrafo único.** Lei complementar fixará a divisão administrativa urbana e as formas de como promovê-la.
 
-**Art. 8º** A criação, instalação, organização, administração e a supressão de distritos, efetivar- se-ão por lei municipal, com base em legislação estadual, e dependerão de consulta plebiscitária, às populações diretamente interessadas, observado o disposto nesta Lei Orgânica.
+**Art. 8º** A criação, instalação, organização, administração e a supressão de distritos, efetivar-se-ão por lei municipal, com base em legislação estadual, e dependerão de consulta plebiscitária, às populações diretamente interessadas, observado o disposto nesta Lei Orgânica.
 
 #### CAPÍTULO III DA POLÍTICA DE DESENVOLVIMENTO MUNICIPAL
 
@@ -473,7 +473,7 @@ Tribunal de Justiça;
 
 VIII - sustar contratos impugnados pelo Tribunal de Contas do Estado, nos termos do § 1º do art. 71 da Constituição Federal combinado com o caput do seu art. 75;
 
-IX - eleger sua Mesa e as Comissões Permanentes e Temporárias, bem como destituí- las conforme dispuser o Regimento Interno;
+IX - eleger sua Mesa e as Comissões Permanentes e Temporárias, bem como destituí-las conforme dispuser o Regimento Interno;
 
 X - processar e julgar o Prefeito nos termos do inciso II e §§ do art. 78 desta
 
@@ -1151,7 +1151,7 @@ responsáveis pelos órgãos da administração direta e indireta.
 
 **Parágrafo único.** A eleição do Prefeito importará a do Vice-Prefeito com ele registrado.
 
-Art. 67.O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro do ano subsequente ao da eleição, em sessão solene da Câmara Municipal, ou se esta não estiver reunida, perante a autoridade judiciária competente, prestando individualmente o seguinte compromisso: "PROMETO, NO EXERCÍCIO DO MANDATO, LUTAR PARA ASSEGURAR A TODOS OS PEABIRUENSES OS DIREITOS SOCIAIS E INDIVIDUAIS, O DESENVOLVIMENTO, O BEM- ESTAR E A JUSTIÇA SOCIAL COMO VALORES SUPREMOS DE UMA SOCIEDADE FRATERNA, PLURALISTA E SEM PRECONCEITOS, CUMPRINDO E FAZENDO CUMPRIR A CONSTITUIÇÃO FEDERAL, A CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA DO MUNICÍPIO, NA OBSERVÂNCIA PERMANENTE DA PRÁTICA DA DEMOCRACIA".
+Art. 67.O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro do ano subsequente ao da eleição, em sessão solene da Câmara Municipal, ou se esta não estiver reunida, perante a autoridade judiciária competente, prestando individualmente o seguinte compromisso: "PROMETO, NO EXERCÍCIO DO MANDATO, LUTAR PARA ASSEGURAR A TODOS OS PEABIRUENSES OS DIREITOS SOCIAIS E INDIVIDUAIS, O DESENVOLVIMENTO, O BEM-ESTAR E A JUSTIÇA SOCIAL COMO VALORES SUPREMOS DE UMA SOCIEDADE FRATERNA, PLURALISTA E SEM PRECONCEITOS, CUMPRINDO E FAZENDO CUMPRIR A CONSTITUIÇÃO FEDERAL, A CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA DO MUNICÍPIO, NA OBSERVÂNCIA PERMANENTE DA PRÁTICA DA DEMOCRACIA".
 
 **§ 1º** Se até dez dias do mês de janeiro o Prefeito ou o Vice-Prefeito, salvo motivo de força maior, devidamente comprovado e aceito pela Câmara Municipal, não tiver assumido o cargo, este será declarado vago.
 
@@ -1435,7 +1435,7 @@ VIII - o denunciado deverá ser intimado de todos os atos do processo pessoalmen
 
 40/210
 
-na pessoa de seu procurador, com antecedência, pelo menos, de vinte e quatro horas, sendo- lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
+na pessoa de seu procurador, com antecedência, pelo menos, de vinte e quatro horas, sendo-lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
 
 IX - concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de cinco dias, e, após, a Comissão Processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara Municipal a convocação de sessão para julgamento.
 
@@ -2079,7 +2079,7 @@ anterior.
 
 Municipal, conforme diretrizes gerais estabelecidas na legislação federal, tem por
 
-objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes, mediante:
+objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes, mediante:
 
 I - acesso à moradia com a garantia de equipamentos urbanos;
 
@@ -3369,7 +3369,7 @@ Art. 184.O Município promoverá o bem-estar social e o aperfeiçoamento físico
 
 I - programas que visem à higiene, à segurança e à prevenção de acidentes nos locais de trabalho;
 
-II - cursos de aperfeiçoamento profissional, conferências e congressos, comprometendo- se o servidor municipal a:
+II - cursos de aperfeiçoamento profissional, conferências e congressos, comprometendo-se o servidor municipal a:
 
 a) permanecer no cargo até três anos após ter participado de curso de aperfeiçoamento;
 
@@ -3753,7 +3753,7 @@ Art. 3ºSão poderes do Município, independentes e harmônicos entre si, o Legi
 
 **Parágrafo único.** Os poderes municipais serão exercidos pela prática da democracia representativa em consonância com a democracia participativa.
 
-**Art. 4º** Constituem objetivos fundamentais do Município de Peabiru como ente político- administrativo integrante da República Federativa do Brasil:
+**Art. 4º** Constituem objetivos fundamentais do Município de Peabiru como ente político-administrativo integrante da República Federativa do Brasil:
 
 I - garantir o seu desenvolvimento político, econômico e social;
 
@@ -3777,7 +3777,7 @@ Art. 7º
 
 **Parágrafo único.** Lei complementar fixará a divisão administrativa urbana e as formas de como promovê-la.
 
-**Art. 8º** A criação, instalação, organização, administração e a supressão de distritos, efetivar- se-ão por lei municipal, com base em legislação estadual, e dependerão de consulta plebiscitária, às populações diretamente interessadas, observado o disposto nesta Lei Orgânica.
+**Art. 8º** A criação, instalação, organização, administração e a supressão de distritos, efetivar-se-ão por lei municipal, com base em legislação estadual, e dependerão de consulta plebiscitária, às populações diretamente interessadas, observado o disposto nesta Lei Orgânica.
 
 Capítulo DA POLÍTICA DE DESENVOLVIMENTO MUNICIPAL III
 
@@ -4171,7 +4171,7 @@ Tribunal de Justiça;
 
 VIII - sustar contratos impugnados pelo Tribunal de Contas do Estado, nos termos do § 1º do art. 71 da Constituição Federal combinado com o caput do seu art. 75;
 
-IX - eleger sua Mesa e as Comissões Permanentes e Temporárias, bem como destituí- las conforme dispuser o Regimento Interno;
+IX - eleger sua Mesa e as Comissões Permanentes e Temporárias, bem como destituí-las conforme dispuser o Regimento Interno;
 
 117/210
 
@@ -5109,7 +5109,7 @@ VII - se a Comissão ou o Plenário decidirem pelo prosseguimento, o Presidente
 
 designará, desde logo, o início da instrução, e determinará os atos, diligências e audiências que se fizerem necessários, para o depoimento do denunciado e inquirição das testemunhas;
 
-VIII - o denunciado deverá ser intimado de todos os atos do processo pessoalmente, ou na pessoa de seu procurador, com antecedência, pelo menos, de vinte e quatro horas, sendo- lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
+VIII - o denunciado deverá ser intimado de todos os atos do processo pessoalmente, ou na pessoa de seu procurador, com antecedência, pelo menos, de vinte e quatro horas, sendo-lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
 
 IX - concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de cinco dias, e, após, a Comissão Processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara Municipal a convocação de sessão para julgamento.
 
@@ -5731,7 +5731,7 @@ anterior.
 
 Municipal, conforme diretrizes gerais estabelecidas na legislação federal, tem por
 
-objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes, mediante:
+objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes, mediante:
 
 I - acesso à moradia com a garantia de equipamentos urbanos;
 
@@ -6989,7 +6989,7 @@ I - programas que visem à higiene, à segurança e à prevenção de acidentes 
 
 199/210
 
-II - cursos de aperfeiçoamento profissional, conferências e congressos, comprometendo- se o servidor municipal a:
+II - cursos de aperfeiçoamento profissional, conferências e congressos, comprometendo-se o servidor municipal a:
 
 a) permanecer no cargo até três anos após ter participado de curso de aperfeiçoamento;
 

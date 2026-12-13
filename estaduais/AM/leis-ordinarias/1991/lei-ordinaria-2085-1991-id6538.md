@@ -23,7 +23,7 @@ AUTORIZA as entidades da Administração Direta e Indireta a receber cruzados no
 
 **Art. 2º** - A autorização de que trata o artigo anterior não dispensa a manifestação das assembléias de acionistas ou órgãos equivalentes nos casos previstos no art. 9º da Medida Provisória nº 298, de 29 de Julho de 1991. MLMF:.
 
-**Art. 3º** - Esta Lei entra em vigor na data de sua publi-cação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário.
 

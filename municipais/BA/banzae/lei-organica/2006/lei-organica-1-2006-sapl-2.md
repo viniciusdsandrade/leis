@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.banzae.ba.leg.br/norma/2"
 fonte_texto: "https://sapl.banzae.ba.leg.br/media/sapl/public/normajuridica/2006/2/lei_organica_do_municipio_de_banzae.pdf"
 sha256_fonte: "202c74c4322dc4aa06bad905b4b2518721ff7526685d2b262a670c41169e450c"
-sha256_texto: "89c329c753cf58a327f6a37ef42911b3898f56fc443b53b8ac8804a0c47d886a"
+sha256_texto: "21a4b8d0de2cbb6f9ad0d622417f61bc767a37fd7fae5e7025314f0eb745e58f"
 baixado_em: "2026-10-15"
 ---
 
@@ -35,7 +35,7 @@ Lei Orgânica do Município de Banzaê:
 
 ##### Seção I- Disposições Gerais e tem a seguinte redação:
 
-**Art. 1º.** O Município de Banzaê, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político- administrativa da Republica Federativa do Brasil, no pleno uso de sua autonomia política, administrativa e financeira, reger-se-á por esta Lei Orgânica, votada e aprovada por sua Câmara Municipal.
+**Art. 1º.** O Município de Banzaê, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político-administrativa da Republica Federativa do Brasil, no pleno uso de sua autonomia política, administrativa e financeira, reger-se-á por esta Lei Orgânica, votada e aprovada por sua Câmara Municipal.
 
 **Art. 2º.** São poderes do Município, independentes e harmônicos entre si, o Legislativo e o Executivo.
 
@@ -161,7 +161,7 @@ XXXIII - dispor sobre os serviços funerais e de cemitérios, encarregando-se da
 
 XXXIV - regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios, bem como a utilização de qualquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
-XXXV - prestar assistência nas emergências médico- hospitalar de pronto socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXXV - prestar assistência nas emergências médico-hospitalar de pronto socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXXVI - organizar e manter os serviços de fiscalização necessários ao exercício do seu poder de polícia administrativa;
 
@@ -241,7 +241,7 @@ II - recusar fé aos documentos públicos;
 
 III - criar distinções entre brasileiros ou preferências entre si;
 
-IV - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto falante ou qualquer outro meio de comunicação, propaganda político- partidária, ou fins estranhos à administração;
+IV - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto falante ou qualquer outro meio de comunicação, propaganda político-partidária, ou fins estranhos à administração;
 
 V - manter a publicidade de atos, programas, obras, serviços e campanhas de órgãos públicos que não tenham caráter educativo, informativo ou de orientação social, assim como a publicidade da qual constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos;
 
@@ -459,7 +459,7 @@ administrativa do Prefeito ou de Vereador, observando-se os procedimentos e as d
 
 **§ 5º** Na formação das comissões, assegurar-se-á tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares existentes na Câmara.
 
-**Art. 26.** Os partidos políticos poderão ter líderes e vice- líderes na Câmara, que serão seus porta-vozes com prerrogativas constantes do Regimento Interno.
+**Art. 26.** Os partidos políticos poderão ter líderes e vice-líderes na Câmara, que serão seus porta-vozes com prerrogativas constantes do Regimento Interno.
 
 **§ 1º** A indicação dos líderes será feita em documento subscrito pelos membros das representações majoritárias, minoritárias, blocos parlamentares ou partidos políticos à Mesa nos cinco dias úteis seguintes à data da Posse dos Vereadores.
 
@@ -843,7 +843,7 @@ IV - verificar a execução dos contratos.
 
 **Art. 56.** O Poder Executivo Municipal é exercido pelo Prefeito, com funções políticas, executivas e administrativas, auxiliado pelos Secretários Municipais ou ocupantes de cargos da mesma natureza. Parágrafo Único - Aplicam-se as condições de elegibilidade para Prefeito e Vice-Prefeito o disposto no § 1º do art. 15 desta Lei Orgânica, e idade mínima de vinte e um anos.
 
-**Art. 57.** A eleição do Prefeito e do Vice-Prefeito realizar- se-á simultaneamente, nos termos estabelecidos no art. 29, incisos I e II da Constituição Federal.
+**Art. 57.** A eleição do Prefeito e do Vice-Prefeito realizar-se-á simultaneamente, nos termos estabelecidos no art. 29, incisos I e II da Constituição Federal.
 
 **§ 1º** A eleição do Prefeito importará na do Vice-Prefeito com ele registrado.
 
@@ -1213,7 +1213,7 @@ III – as peculiaridades dos cargos.
 
 **§ 3º** A lei disporá sobre o estatuto do servidor público municipal.
 
-**§ 4º** aplica- se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
+**§ 4º** aplica-se aos servidores ocupantes de cargo público o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
 **§ 5º** O membro de Poder, o detentor de mandato eletivo e os Secretários Municipais serão remunerados exclusivamente por subsídio fixado em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono, prêmio, verba de representação ou outra espécie remuneratória, obedecido, em
 
@@ -1233,7 +1233,7 @@ qualquer caso, o disposto no art. 81, X e XI, desta Lei Orgânica.
 
 **§ 1º** A lei complementar de criação da guarda Municipal, disporá sobre acesso, diretos, deveres, vantagens e regime de trabalho, com base na hierarquia e disciplina.
 
-**§ 2º** A investidura nos cargos de guarda municipal far- se-á mediante concurso público de provas ou de provas e
+**§ 2º** A investidura nos cargos de guarda municipal far-se-á mediante concurso público de provas ou de provas e
 
 títulos.
 
@@ -1695,7 +1695,7 @@ III - estímulo aos pais e às organizações para a formação moral, cívica, 
 
 IV - colaboração com as entidades assistências que visem o atendimento, a proteção e a educação da criança;
 
-V - amparo às pessoas da terceira idade, assegurando sua participação na comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida;
+V - amparo às pessoas da terceira idade, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida;
 
 VI - colaboração com a União, com o Estado e com outros Municípios para a solução do problema dos menores desamparados ou desajustados, através de processos adequados de permanente recuperação.
 
@@ -1749,7 +1749,7 @@ IV - acesso aos níveis mais elevados do ensino, da pesquisa e da criação art�
 
 V - oferta de ensino noturno regular, adequado às condições do educando;
 
-VI - atendimento ao educando, no ensino fundamental, através de programas suplementares de material didático- escolar, transporte, alimentação e assistência à saúde.
+VI - atendimento ao educando, no ensino fundamental, através de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde.
 
 **§ 1º** O acesso ao ensino fundamental, obrigatório e gratuito, constitui direito público subjetivo, podendo qualquer cidadão e o Ministério Público acionar o poder público para exigi-lo ou promover a competente ação judicial, quando for o caso.
 

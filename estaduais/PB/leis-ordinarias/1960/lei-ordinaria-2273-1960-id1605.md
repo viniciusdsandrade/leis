@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.273 de 19 de Novembro de 19 60 Autoriza o Estado da Para íba a garantir empréstino em fa vor da Prefeitura Municipal Joao Pessoa, e da outras provi- dencias.
+LEI N. 2.273 de 19 de Novembro de 19 60 Autoriza o Estado da Para íba a garantir empréstino em fa vor da Prefeitura Municipal Joao Pessoa, e da outras providencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Decislativo decreta e au san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Estado da Paraíba, por intermédio de seu Govêrno, autorizado a cerentir um empréstimo, até a im- portância de A$ 15.000.000,00 (quinze nilhões de cruzeiros), a ser contraído pela Prefeitura Municipal de João Pessoa junto à. Caixa Econômica Federal da Paraíba.
+**Art. 12** - Fica o Estado da Paraíba, por intermédio de seu Govêrno, autorizado a cerentir um empréstimo, até a importância de A$ 15.000.000,00 (quinze nilhões de cruzeiros), a ser contraído pela Prefeitura Municipal de João Pessoa junto à. Caixa Econômica Federal da Paraíba.
 
 **Art. 2º** - O empréstimo destinar-se-á a consolidar a dívida e enfrentar problemas instantes da Municipalidade.
 

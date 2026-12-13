@@ -75,4 +75,4 @@ VII - Outros recursos a ele destinados.
 
 **Art. 11** - O Poder Executivo, dentro do prazo de 60 (sessenta) dias, expedirá regulamento para a execução desta Lei.
 
-**Art. 12** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de novembro de 1977; 899 da Proclamação da Repú- blica. D- selane comuto tendent ou de refe,
+**Art. 12** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de novembro de 1977; 899 da Proclamação da República. D- selane comuto tendent ou de refe,

@@ -75,7 +75,7 @@ VI – apresentar relatório anual de gestão ao Tribunal de Justiça e ao Tribu
 
 VII – efetuar os controles dos recolhimentos do Imposto de Renda realizados pelos delegatários sobre os valores pagos a título de compensação por atos gratuitos e complementação de renda mínima, nos termos da legislação tributária vigente, suspendendo a participação daqueles que não comprovarem os pagamentos dos tributos na competência anterior;
 
-VIII – emitir e entregar aos beneficiários dos recursos, até o último dia útil do mês de fevereiro do ano subsequente, o informe de rendimentos contendo os valores pagos no ano- calendário anterior e os valores recolhidos de Imposto de Renda, conforme comprovantes entregues pelos delegatários para a entidade gestora do FIG-RCPN;
+VIII – emitir e entregar aos beneficiários dos recursos, até o último dia útil do mês de fevereiro do ano subsequente, o informe de rendimentos contendo os valores pagos no ano-calendário anterior e os valores recolhidos de Imposto de Renda, conforme comprovantes entregues pelos delegatários para a entidade gestora do FIG-RCPN;
 
 IX – prestar à Secretaria Especial da Receita Federal do Brasil as informações relativas aos pagamentos efetuados, quando for requerida pela fiscalização, na forma e prazo estabelecidos pela legislação tributária.
 

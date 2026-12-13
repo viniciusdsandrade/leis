@@ -1695,7 +1695,7 @@ Prazo de Captação: 25/06/2024 à 31/12/2024
 
 Resumo do Projeto: O projeto "Reforma da Igreja de Paracatu", liderado por Aryanne Ribeiro e o Instituto Gesto, visa revitalizar este patrimônio histórico mineiro, enfatizando a sustentabilidade, acessibilidade e a integração comunitária. Aryanne, com ampla experiência em cultura e preservação patrimonial, propõe um processo de reforma sensível que une tradição e inovação. O projeto inclui melhorias estruturais, sistemas modernos de energia, e promoção da cultura, prometendo impacto cultural duradouro e inclusão social.
 
-244847 - RAIZES DO BUMBA MEU BOI DA BAIXADA: INTERAÇÃOÂESTATÍSTICA DO BOI DE SANTA FÃ NAS COMUNIDADES MARANHENSES
+244847 - RAIZES DO BUMBA MEU BOI DA BAIXADA: INTERAÇÃO•ESTATÍSTICA DO BOI DE SANTA FÃ NAS COMUNIDADES MARANHENSES
 
 Associação Cultural do Bumba-meu-boi e Tambor de Criola "Unidas de Santa Fé"
 

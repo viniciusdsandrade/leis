@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/426"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/71/text"
 sha256_fonte: "6550823d0bac6896e1fbd6e7c965e0181d219677b9ae0f5a35065d7df7d8eb5e"
-sha256_texto: "115d6a187f316e257cce3d666862f504bfd2225140763e33484dc80011d0bc92"
+sha256_texto: "1caf2072008d796c2e17773abc554c34b3c9cb628d7d9f9b6673fa0cc7333920"
 capturado_em_fonte: "2026-10-27T20:42:31.104632-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -432,7 +432,7 @@ promover a abertura de conta bancária para a gestão do Fundo;
 
 II –
 
-promover anualmente, nos meses de dezembro, a reavaliação atuarial de suas reservas matemáticas, fundos e provisões, no sentido de garantir o equilíbrio econômico- financeiro de seu elenco de benefícios e o futuro cumprimento dos compromissos assumidos para com o seus contribuintes servidores;
+promover anualmente, nos meses de dezembro, a reavaliação atuarial de suas reservas matemáticas, fundos e provisões, no sentido de garantir o equilíbrio econômico-financeiro de seu elenco de benefícios e o futuro cumprimento dos compromissos assumidos para com o seus contribuintes servidores;
 
 
 III –

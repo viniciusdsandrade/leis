@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santoantoniodosudoeste.pr.leg.br/norma/602"
 fonte_texto: "https://sapl.santoantoniodosudoeste.pr.leg.br/media/sapl/public/normajuridica/2026/602/emenda_a_lei_organica_municipal_no_09_-_revisao_integral_da_lom.pdf"
 sha256_fonte: "1fdc8e745506193ca5562985baa64bca1cd15333a7514ae46a63bfd00dc375a3"
-sha256_texto: "bc3e67e9370017635c680ef05f10688ba3a7b9f748990ea05655cbaf014db389"
+sha256_texto: "f5b99e76102fe7ea0de48927490d9f110bbcb67478907a627192fc43ef6ca28a"
 baixado_em: "2026-10-15"
 ---
 
@@ -769,7 +769,7 @@ VI - decretos legislativos.
 
 **Art. 43.** O Prefeito poderá enviar à Câmara projetos de lei sobre qualquer matéria, os quais deverão ser apreciados dentro de quarenta e cinco dias a contar do recebimento.
 
-**§ 1º** O prazo constante no caput deste artigo poderá ser reduzido se houver a solicitação de regime de urgência, observado o disposto no artigo 44, considerando- se a data do recebimento desse pedido como seu termo inicial, devendo o processo legislativo ordinário obedecer ao seguinte rito:
+**§ 1º** O prazo constante no caput deste artigo poderá ser reduzido se houver a solicitação de regime de urgência, observado o disposto no artigo 44, considerando-se a data do recebimento desse pedido como seu termo inicial, devendo o processo legislativo ordinário obedecer ao seguinte rito:
 
 I - recebido o projeto pela Mesa, o Presidente o despachará às Comissões Permanentes competentes no prazo de 2 (dois) dias úteis;
 
@@ -2019,7 +2019,7 @@ XIX - somente por lei específica poderá ser criada autarquia e autorizada a in
 
 XX - depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação delas em empresas privadas;
 
-XXI - ressalvados os casos determinados na legislação, as obras, serviços, compras e alienações serão contratados mediante processos de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico- econômica indispensável à garantia do cumprimento das obrigações;
+XXI - ressalvados os casos determinados na legislação, as obras, serviços, compras e alienações serão contratados mediante processos de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações;
 
 XXII - é vedada a dispensa do servidor sindicalizado, a partir do registro da candidatura a cargo de direção ou representação sindical e, se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei.
 

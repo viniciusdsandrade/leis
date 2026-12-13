@@ -25,7 +25,7 @@ Lei n. de 13 de agôsto de 1969
 
 Altera artigos da Lei-Delegada nº 03, de 02 de janeiro de 1969. GOVERNADOR DO ESTADO DO PIAUI No uso das atribuições que lhe são conferidas pelo Ato Institucional ne 8, de 02 de abril de 1969, Lei n° 2888, de 22 de julho de 1968, e Resolução' nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz peomulgar a seguinte Lei-Delegada:
 
-**Art. 18** - O Art. 4ª da Seçao II, da Lei-Delegada nº 03, de 02.01.69, ' passa a ter a seguinte redação: "Art. 4e - À Assessoria de Programação e Orçamento compete a exe- cução das atividades relativas a programação e orçamento, organi zação e estatística administrativas, na area da Secretaria, aten didas as disposições legais específicas:
+**Art. 18** - O Art. 4ª da Seçao II, da Lei-Delegada nº 03, de 02.01.69, ' passa a ter a seguinte redação: "Art. 4e - À Assessoria de Programação e Orçamento compete a execução das atividades relativas a programação e orçamento, organi zação e estatística administrativas, na area da Secretaria, aten didas as disposições legais específicas:
 
 **Parágrafo único** - Além das competências previstas, à Assessoria de Programação e Orçamento, compete a execução das seguintes ati vidades específicas:
 
@@ -35,13 +35,13 @@ II - promover o levantamento de estatísticas complementares para as analises do
 
 VI - indicar a conveniência da contratação de serviços de ter ceiros, para a elaboração de programas e projetos para a Secreta ria da Agricultura;
 
-VII - efetuar estudos sobre preços de custo de produçao e mer- cados de produtos agricolas: Art. no pana e pilota on sabito de gerar a execução dos planos, VI passa a ter a seguinte denominação:
+VII - efetuar estudos sobre preços de custo de produçao e mercados de produtos agricolas: Art. no pana e pilota on sabito de gerar a execução dos planos, VI passa a ter a seguinte denominação:
 
-##### SEÇÃO VI - DO SERVIÇO DE COMERCIALIZAÇÃO, CLASSIFICAÇÃO, FISCALI- ZAÇÃO, EXPOSIÇÕES E REGISTROS (SECOM)".
+##### SEÇÃO VI - DO SERVIÇO DE COMERCIALIZAÇÃO, CLASSIFICAÇÃO, FISCALIZAÇÃO, EXPOSIÇÕES E REGISTROS (SECOM)".
 
-**Art. 30** - O Art. 89, da Seção VI, passa a ter a seguinte redação: "Art. 89 - Ao Serviço de Comercialização, Classificação, Fiscaliza- ção, Exposições e Registros compete:
+**Art. 30** - O Art. 89, da Seção VI, passa a ter a seguinte redação: "Art. 89 - Ao Serviço de Comercialização, Classificação, Fiscalização, Exposições e Registros compete:
 
-I - a inspeção sanitária dos produtos destinados à alimenta- ção humana e animal;.
+I - a inspeção sanitária dos produtos destinados à alimentação humana e animal;.
 
 II - a fiscalização sanitaria em estabelecimentos atacadistas e varegistas que negociem com produtos de origem animal ou vege-
 
@@ -49,13 +49,13 @@ tal;
 
 III - a colaboração com o Órgão próprio da Secretaria de Saú de, no sentido do cumprimento dos preceitos de higiene da alimen tação ;
 
-IV - promover e executar exposições, feiras e concursos a- gro-pecuários;
+IV - promover e executar exposições, feiras e concursos agro-pecuários;
 
 V - proceder ao registro geneológico sistemático de animais;
 
-VI - promover e incentivar a classificação dos produtos a- gro-pecuarios;
+VI - promover e incentivar a classificação dos produtos agro-pecuarios;
 
-VII - prover os centros produtores dos meios necessarios pa- ra um adequado beneficiamento e classificação dos produtos agro pecuários;
+VII - prover os centros produtores dos meios necessarios para um adequado beneficiamento e classificação dos produtos agro pecuários;
 
 VIII - promover estudos e efetuar a comercialização dos produ tos agro-pecuários, identificando seus pontos de estrangulamento;
 
@@ -65,13 +65,13 @@ IX - efetuar previsões de safras e excedentes."
 
 III - a colaboração com o Órgão próprio da Secretaria de Saú de, no sentido do cumprimento dos preceitos de higiene da alimen tação ;
 
-IV - promover e executar exposições, feiras e concursos a- gro-pecuarios;
+IV - promover e executar exposições, feiras e concursos agro-pecuarios;
 
 V - proceder ao registro geneológico sistemático de animais;
 
-VI - promover e incentivar a classificação dos produtos a- gro-pecuários;
+VI - promover e incentivar a classificação dos produtos agro-pecuários;
 
-VII - prover os centros produtores dos meios necessarios pa- ra um adequado beneficiamento e classificação dos produtos agro pecuários;
+VII - prover os centros produtores dos meios necessarios para um adequado beneficiamento e classificação dos produtos agro pecuários;
 
 VIII - promover estudos e efetuar a comercialização dos produ tos agro-pecuários, identificando seus pontos de estrangulamento;
 

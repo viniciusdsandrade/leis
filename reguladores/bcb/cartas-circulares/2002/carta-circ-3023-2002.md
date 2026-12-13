@@ -19,7 +19,7 @@ CARTA-CIRCULAR N. 003023
 
 Cria, exclui e altera subgrupo, desdobramento de subgrupo, títulos e subtítulos do Cosif e esclarece acerca de procedimentos para registro dos títulos e valores mobiliários e instrumentos financeiros derivativos.
 
-Tendo em vista o disposto nas Circulares 3.068, de 8 de novembro de 2001, 3.082, de 30 de janeiro de 2002, e 3.086, de 15 de fevereiro de 2002, e com base no item 4 da Circular 1.540, de 6 de outubro de 1989, ficam criados, a partir da data-base de abril de 2002, no Plano Contábil das Instituições do Sistema Financeiro Na- cional - Cosif, os seguintes subgrupo, desdobramento de subgrupo,
+Tendo em vista o disposto nas Circulares 3.068, de 8 de novembro de 2001, 3.082, de 30 de janeiro de 2002, e 3.086, de 15 de fevereiro de 2002, e com base no item 4 da Circular 1.540, de 6 de outubro de 1989, ficam criados, a partir da data-base de abril de 2002, no Plano Contábil das Instituições do Sistema Financeiro Nacional - Cosif, os seguintes subgrupo, desdobramento de subgrupo,
 
 títulos e subtítulos contábeis:
 
@@ -221,7 +221,7 @@ VII - o título contábil DESPESAS EM OPERAÇÕES COM DERIVATIVOS, código 8.1.5
 
 12. O título contábil TÍTULOS DISPONÍVEIS PARA VENDA, código 3.0.3.40.00-8, destina-se ao registro do valor de mercado dos títulos e valores mobiliários que não se enquadrem nas categorias títulos para negociação e títulos mantidos até o vencimento, sem prejuízo do adequado registro em contas patrimoniais, tendo como contrapartida o título TÍTULOS E VALORES MOBILIÁRIOS CLASSIFICADOS EM CATEGORIAS, código 9.0.3.20.00-6.
 
-13. O título contábil TÍTULOS MANTIDOS ATÉ O VENCIMENTO, código 3.0.3.50.00-5, destina-se ao registro do valor de custo acrescido dos rendimentos auferidos e deduzido das perdas de caráter permanente com títulos e valores mobiliários, exceto ações não resgatáveis, para os quais haja intenção e capacidade financeira da instituição de mantê- los em carteira até o vencimento, sem prejuízo do adequado registro em contas patrimoniais, tendo como contrapartida o título
+13. O título contábil TÍTULOS MANTIDOS ATÉ O VENCIMENTO, código 3.0.3.50.00-5, destina-se ao registro do valor de custo acrescido dos rendimentos auferidos e deduzido das perdas de caráter permanente com títulos e valores mobiliários, exceto ações não resgatáveis, para os quais haja intenção e capacidade financeira da instituição de mantê-los em carteira até o vencimento, sem prejuízo do adequado registro em contas patrimoniais, tendo como contrapartida o título
 
 TÍTULOS E VALORES MOBILIÁRIOS CLASSIFICADOS EM CATEGORIAS, código 9.0.3.20.00-6.
 

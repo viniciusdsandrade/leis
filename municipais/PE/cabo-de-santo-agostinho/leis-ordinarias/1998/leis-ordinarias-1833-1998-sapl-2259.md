@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2259"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2187/text"
 sha256_fonte: "93f2a29e3ef62c301040f95d756ee6144361bcf53573c361cbde9a05de3197d0"
-sha256_texto: "6593737d772adccc77d898af5517f4b1b933fa137b61fdfe94c0eb986c1f1ab1"
+sha256_texto: "990099faf4778a8c72537be3714abfff42f055d655435e1294df3ff9badae925"
 capturado_em_fonte: "2026-10-27T21:52:19.527050-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ O dia 28 de Maio como dia Municipal de luta pela saúde das mulheres e redução
 
 Art. 2º.
 
-Esta lei entra em vigor na data de sua publicação, revogan­do-se as disposições em contrário.
+Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 
 Palácio Conde da Boa Vista, 10 de novembro de 1998.

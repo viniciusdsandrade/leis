@@ -69,7 +69,7 @@ a) sobre projetos que requeiram decisão de instâncias superiores;
 
 b) a cada semestre sobre a execução orçamentária, juntando relatório das atividades executadas na região, por área de atuação, a ser enviado à Superintendência de Planejamento Participativo da Secretaria Estadual do Planejamento.
 
-**Art. 5º** O Conselho de Desenvolvimento Territorial Sustentável – CTDS, reunir- se-á ordinariamente em Assembléia, no mínimo a cada quatro meses, obedecendo ao rodízio de Municípios para a sua realização.
+**Art. 5º** O Conselho de Desenvolvimento Territorial Sustentável – CTDS, reunir-se-á ordinariamente em Assembléia, no mínimo a cada quatro meses, obedecendo ao rodízio de Municípios para a sua realização.
 
 **Art. 6º** O Conselho de Desenvolvimento Territorial Sustentável terá a seguinte composição:
 

@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.856, de 30 de junho de 2009
 
-i:,,~ '~III1I~-G fI,1r::l or. devidos fi ns, ljlot' es(C'.
+i:,,~ '~III1I~-G fI,1r::l or. devidos fins, ljlot' es(C'.
 
 W. EI In: publlca,l.} no DOE. neste Dala
 
@@ -25,11 +25,11 @@ o GOV E HNAI)OR 1>0 E8TAI)0 I)A PARAíBA : Façu saber qu e o Poder Legis lati v
 
 Arf. 1° Fi canl obri gados os estabe lec im e ntos comerCiaiS do btado da Para iba a utili za r para O aco ndic ioname nto de produtos e mercadori as em gera l emba lage ns pl ásti cas ox i-bi odegradávei s (OBP 's) qua nd o estas embalagens possuírem carac terísti cas de trans ito ri edade.
 
-I>arágrafo Único. En te nde-se por e m ba lage m plásti ca ox i- biodegradáve l aque la que aprese nte degradação ini cia l por oxidação acelerada por luz e calo r, e posteri or capac idade de ser biodegradada po r microorga nismos c que os resíduos fi nais não sejam eco-tóx icos.
+I>arágrafo Único. En te nde-se por e m ba lage m plásti ca ox i- biodegradáve l aque la que aprese nte degradação ini cia l por oxidação acelerada por luz e calo r, e posteri or capac idade de ser biodegradada po r microorga nismos c que os resíduos finais não sejam eco-tóx icos.
 
 A rL 2° As e lll ha lagc ns devem atender aos seguin tes re quisitos :
 
-I - degrada r ou des integrar por oxidação em /"ragme ntos em um período de te m po es peci fi cado; 11 - bi odegradar - tendo como resultado C02, água e b i omassa~ 111 - os prod utos resultantes da biodegradação não devem ser eco-tóxicos ou danosos ao meio amb iente;
+I - degrada r ou des integrar por oxidação em /"ragme ntos em um período de te m po es peci ficado; 11 - bi odegradar - tendo como resultado C02, água e b i omassa~ 111 - os prod utos resultantes da biodegradação não devem ser eco-tóxicos ou danosos ao meio amb iente;
 
 IV - plásti co, qu ando compostado não deve impactar negat ivamente a qua lidade do composto, bem com o do meio am biente.
 
@@ -45,7 +45,7 @@ Art. 6'1 O desc umprimento das disposições contidas nesta Lei, acarretará ao 
 
 Pantgrafu lJnico. Na re incidência, a multa será aplicada em dobro.
 
-Ar'- 7" O poder Executivo regulamentará esta Lei, especialmente quanto à atribuição de competência para fi scalizar seu cum primento e impor a penal idade prevista no art. 4°.
+Ar'- 7" O poder Executivo regulamentará esta Lei, especialmente quanto à atribuição de competência para fiscalizar seu cum primento e impor a penal idade prevista no art. 4°.
 
 Ar!. 8 As despesas decorrentes da execução desta Lei correrão por conta de dotação orçamentária própria, supl cmcntada se necessário.
 

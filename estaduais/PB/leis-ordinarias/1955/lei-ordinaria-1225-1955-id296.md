@@ -25,7 +25,7 @@ Art. 1e - Ao funcionário público estadual que participar da peregrinação à 
 
 **Art. 2°** - Fica assegurado ao funcionário que se utilizar das prerrogativas da presente Lei tôdas as garantias e vantagens de seu cargo, como se continuasse no exercício de suas funções.
 
-**Art. 39** - Para obter o favor desta Lei é pre- ciso, tão somente, o funcionário requerê-lo ao Chefe de sua re - partição mediante documentos de inscrição na peregrinação, firma dos pelo encarregado dêsse serviço.
+**Art. 39** - Para obter o favor desta Lei é preciso, tão somente, o funcionário requerê-lo ao Chefe de sua re - partição mediante documentos de inscrição na peregrinação, firma dos pelo encarregado dêsse serviço.
 
 **Art. 40** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de Julho de 1955, 678 da Proclamação da Repúbl1- ca•
 

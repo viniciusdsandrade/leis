@@ -103,7 +103,7 @@ V - outros recursos que lhe forem destinados.
 
 **Art. 7º** O Regulamento do FUNDESC elaborado pelo CEDCA e aprovado pela maioria absoluta de seus membros, será baixado por decreto do Chefe do Poder Executivo.
 
-**Art. 8º** O CEDCA prestará contas de sua gestão administrativo- financeira, junto ao Tribunal de Contas do Estado, na forma da legislação em vigor.
+**Art. 8º** O CEDCA prestará contas de sua gestão administrativo-financeira, junto ao Tribunal de Contas do Estado, na forma da legislação em vigor.
 
 **Art. 9º** O Regimento interno do CEDCA disporá sobre sua estrutura organizacional básica.
 

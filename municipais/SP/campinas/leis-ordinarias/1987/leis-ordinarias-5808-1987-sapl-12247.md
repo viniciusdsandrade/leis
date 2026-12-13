@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12247"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12247/12247_texto_integral.pdf"
 sha256_fonte: "2240dbcffb69bf8d85bf8c7e4771d447104fe156d97b6cfeaa44c0e12e30b56e"
-sha256_texto: "2eadb29028c82835cbba4fcf89ea52135549a186e0ea71dac6adb7b8bc614737"
+sha256_texto: "a96dfe216059e7a6886aaaa260f7ff6dc9dc81cec8603989098b79832313394a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL, O CENTRO COMUNITÁRIO DO JARDIM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal, o centro comunitário do Jardim Santa Lúcia, com sede nesta cidade.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal, o centro comunitário do Jardim Santa Lúcia, com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 26 de junho de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 
-Números de Toques ­ 543
+Números de Toques - 543
 

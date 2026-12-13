@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.558 , de 10 de de 19 68 dezembro Denomina o Laboratório Far- macêutico do Estado de "Professor Lauro Wanderley"e dã outras provi - dências.
+LEI N.° 3.558 , de 10 de de 19 68 dezembro Denomina o Laboratório Farmacêutico do Estado de "Professor Lauro Wanderley"e dã outras provi - dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de "Professor Lauro Wanderley" o La- boratório Farmacêutico do Estado.
+**Art. 19** - Fica denominado de "Professor Lauro Wanderley" o Laboratório Farmacêutico do Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Covêro do Estado da Paraíba, em João Pessoa, 10 de dezembro de 1968; 800 da Proclamação da República. predonge.
 

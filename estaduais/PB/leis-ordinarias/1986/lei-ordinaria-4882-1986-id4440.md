@@ -37,7 +37,7 @@ FLS. 02
 
 **Art. 50** - Os princípios e critérios estabele cidos nesta Lei são extensivos às entidades autárquicas que com põem a Administração Direta Descentralizada do Governo Estadual.
 
-**Art. 69** - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, para o corrente exercício fi nanceiro, Crédito Suplementar até o limite de CZ$ 262.000.000,00 (duzentos e sessenta e dois milhões de cruzados), destinado a brir os encargos financeiros decorrentes da aplicação desta Lei.
+**Art. 69** - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, para o corrente exercício financeiro, Crédito Suplementar até o limite de CZ$ 262.000.000,00 (duzentos e sessenta e dois milhões de cruzados), destinado a brir os encargos financeiros decorrentes da aplicação desta Lei.
 
 **Art. 79** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em de novembro de 1986; 989 da Proclamação da Repú João Pessoa, 07 blica. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiagos Secretário do Interior e Justiça Zélice Pereira de Morais Secretário das Finanças Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Pedro Belmont Filho secretario da Seguraça Publica José Loureiro Lopes Secretário da Educação
 

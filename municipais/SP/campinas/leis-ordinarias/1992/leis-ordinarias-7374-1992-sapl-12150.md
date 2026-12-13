@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12150"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12150/12150_texto_integral.pdf"
 sha256_fonte: "62b3e3a6a4bce0dae5216a07b56c73f22bc13a920d72ba936e10d6e4b5428b93"
-sha256_texto: "102d268517aeec935b2fa2b60383053057b357facf40f7c706cd49f9c0ff3e85"
+sha256_texto: "b47d916a1f5230fefa2bb60d560d92b449d6b0d50addaf16e55b62414f611272"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA JOÃO BATISTA GONÇALVES UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua João Batista Gonçalves a Rua 03 do Jardim Campineiro, com início na Avenida Marginal e término na Rua 16 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua João Batista Gonçalves a Rua 03 do Jardim Campineiro, com início na Avenida Marginal e término na Rua 16 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de dezembro de 1992
 

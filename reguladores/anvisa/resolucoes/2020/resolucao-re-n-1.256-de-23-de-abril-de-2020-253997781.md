@@ -377,7 +377,7 @@ LIQUIBAND FIX8®
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 0200904208
 
-Sistema ReDS Pro V2.7
+Sistema ReDS™ Pro V2.7
 
 25351.297544/2020-87 / 80102512466
 

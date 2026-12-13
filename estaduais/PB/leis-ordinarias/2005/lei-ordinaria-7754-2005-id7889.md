@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Parágrafo único.** A Campanha de que trata o "capuf' tem por objetivos:
 
-1 - combater toda e qualquer forma de violência contra crianças e adolescentes, no Estado, principalmente as relacionadas ao trabalho intàntil e à exploração sexual; 2 - planejar e adotar medidas efetivas de esclarecimento às crianças e adolescentes sobre os direitos estabelecidos no Estatuto da Criança e do Adolescente; 3 - inibir a cultura da violência, despertando, nas crianças e adolescentes do Estado, a consciência da importância da solidariedade bumana e do respeito aos direitos fundamentais da pessoa como pressupostos primordiais da vida em sociedade; 4 - promover atividades de caráter educativo e sócio- culturais, nas escolas da rede pública e particular de ensino oficial .do Estado, durante uma semana de cada ano, visando a concretizar o que dispõem os itens 1, 2 e 3 deste parágrafo único.
+1 - combater toda e qualquer forma de violência contra crianças e adolescentes, no Estado, principalmente as relacionadas ao trabalho intàntil e à exploração sexual; 2 - planejar e adotar medidas efetivas de esclarecimento às crianças e adolescentes sobre os direitos estabelecidos no Estatuto da Criança e do Adolescente; 3 - inibir a cultura da violência, despertando, nas crianças e adolescentes do Estado, a consciência da importância da solidariedade bumana e do respeito aos direitos fundamentais da pessoa como pressupostos primordiais da vida em sociedade; 4 - promover atividades de caráter educativo e sócio-culturais, nas escolas da rede pública e particular de ensino oficial .do Estado, durante uma semana de cada ano, visando a concretizar o que dispõem os itens 1, 2 e 3 deste parágrafo único.
 
 •
 

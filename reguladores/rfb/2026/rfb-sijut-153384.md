@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153384
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153384/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153384"
-sha256_texto: "913d6c4a52c93f87462f0255725f222c726c44c6ac05fac94bea73619ac45439"
+sha256_texto: "a567c3d78300a2ad6e340598895a7e1b9652d33568071fe866036dacdafe4ea2"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -80,7 +80,7 @@ Por conseguinte, da Solução de Consulta não decorrerão efeitos caso se const
 
 5. A matéria encontra-se disciplinada na Instrução Normativa SRF nº 83, de 11 de outubro de 2001 (destacou-se):
 
-**Art. 11.** Considera-se resultado da atividade rural a diferença entre os valores das receitas recebidas e das despesas de custeio e dos investimentos pagos no ano- calendário, correspondentes a todas as unidades rurais exploradas pela pessoa física.
+**Art. 11.** Considera-se resultado da atividade rural a diferença entre os valores das receitas recebidas e das despesas de custeio e dos investimentos pagos no ano-calendário, correspondentes a todas as unidades rurais exploradas pela pessoa física.
 
 (...)
 

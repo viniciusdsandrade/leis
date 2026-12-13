@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 59 de Abril
 
-LEI N. 2042 de 17 Autoriza a doação de ter- renos ao Ministério da Agricultu ra para instalaçao da Istaçao Me teorológica de Joao Pessoa, e da outras providências.
+LEI N. 2042 de 17 Autoriza a doação de terrenos ao Ministério da Agricultu ra para instalaçao da Istaçao Me teorológica de Joao Pessoa, e da outras providências.
 
 O Governador do Estado da Paraíba: raço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado transferir, por doação, ao Patrimônio da União, os terrenos re feridos no Decreto nº 1.355, de 28 de agosto de 1958, destina- dos à instalação da Estação Meteorológica de João Pessoa.
+**Art. 1º** - Fica o Poder Executivo autorizado transferir, por doação, ao Patrimônio da União, os terrenos re feridos no Decreto nº 1.355, de 28 de agosto de 1958, destinados à instalação da Estação Meteorológica de João Pessoa.
 
 **Art. 2º** - sta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Abril de 1959; 71º da Proclamação da Repú - blica.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150751
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150751/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150751"
-sha256_texto: "f901d7ff5dc88d78fcc15e84b035acc4277419ab73f549c4f0ab6bafa1410d7e"
+sha256_texto: "a5392b450a9c04922f7e50dadea3406712188ed3431c4451037c7ff3a40d93fe"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 65, de 23 de abril de 2026
@@ -123,7 +123,7 @@ contribuição social para o salário-educação.
 
 (...)
 
-6. Isso porque, na visão do STJ, o produtor rural pessoa física, que não esteja registrado no CNPJ, não se enquadra no conceito de empresa, de que trata o art. 15 da Lei nº 9.424, de 1996, para fins de incidência do salário- educação, enquanto o empregador rural pessoa física inscrito sujeita-se à exação.
+6. Isso porque, na visão do STJ, o produtor rural pessoa física, que não esteja registrado no CNPJ, não se enquadra no conceito de empresa, de que trata o art. 15 da Lei nº 9.424, de 1996, para fins de incidência do salário-educação, enquanto o empregador rural pessoa física inscrito sujeita-se à exação.
 
 (...)
 
@@ -167,7 +167,7 @@ Observação: a dispensa não se aplica aos casos em que existam indícios de fr
 
 CONCLUSÃO
 
-18. Pelo exposto, responde-se ao consulente que a contribuição social para o salário- educação:
+18. Pelo exposto, responde-se ao consulente que a contribuição social para o salário-educação:
 
 18.1. é devida pelo produtor rural pessoa física, conforme definição da alínea “a” do inciso I do art. 146 da Instrução Normativa RFB nº 2.110, de 17 de outubro de 2022, inscrito no CNPJ, que desenvolve suas atividades em caráter empresarial, nos termos do § 3º do art. 1º da
 

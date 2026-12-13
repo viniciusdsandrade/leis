@@ -47,7 +47,7 @@ PETIÇÃO(ÕES) / EXPEDIENTE(S)
 
 3M DO BRASIL LTDA / 45.985.371/0001-08
 
-Clarity Attachment Material
+Clarity™ Attachment Material
 
 25351.015755/2025-16 / 80284939140
 
@@ -309,7 +309,7 @@ Dispositivo de Estabilização Foley Statlock
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1148002251
 
-X-Force
+X-Force™
 
 25351.414366/2021-46 / 80689099008
 
@@ -431,7 +431,7 @@ Capio SLIM - Dispositivo de Captura de Suturas
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1128440253
 
-Cateter-balão para PTA com revestimento de paclitaxel Ranger Over-the-wire
+Cateter-balão para PTA com revestimento de paclitaxel Ranger™ Over-the-wire
 
 25351.509842/2020-25 / 10341350986
 
@@ -1925,7 +1925,7 @@ Disposable Nasal Biliary Drainage Tubes
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1134928254
 
-Womed Leaf
+Womed Leaf™
 
 25351.105623/2022-32 / 80102519156
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 25635 , PLO 4/
 fonte: "https://sapl.campinas.sp.leg.br/norma/14256"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14256/14256_texto_integral.pdf"
 sha256_fonte: "7dc43189802440dce0ecfc00c9c79c5e031b6d5ab194dfd14ef7b7ea75ee5540"
-sha256_texto: "9f277a2b29e9bb405b6628150015801d585dc65dcb44d307cf8c0b5f56b65280"
+sha256_texto: "23ae4fc1a6905480026465c4a5f7af069bcbb1ea73628f484c15ca9702088df6"
 baixado_em: "2026-10-30"
 ---
 
@@ -53,7 +53,7 @@ b) TABELA E Símbolos Vencimentos – NCr$ CC.4-1 ..............................
 
 17 – Oficial de Diligência .................................................................. 330,00 18 – Mecânico Sub-Chefe da Oficina Mecânica .............................. 360,00 19 – Assistente de Artes .................................................................. 420,00 20 – Químico Auxiliar ....................................................................... 456,00 21 – Chefe da Captação da Casa de Bombas de Atibaia ............... 576,00 22 – Chefe de Oficina Eletro-Mecânica ........................................... 576,00 23 – Chefe de Oficina de Hidrômetros ............................................ 576,00 24 – Assessor do Presidente da Junta de Alistamento Militar ........ 684,00 25 – Chefe do Serviço de Compras ................................................ 744,00 26 – Chefe Geral da Arrecadação da Dívida Ativa.......................... 744,00 27 – Assessor Administrativo........................................................... 744,00 28 – Químico .................................................................................. 1.080,00 29 – Contador.................................................................................. 1.080,00 30 – Auditor .................................................................................... 1.080,00 31 – Contador I .............................................................................. 1.260,00 32 – Auditor I .................................................................................. 1.260,00 33 – Sub-Diretor ............................................................................. 1.320,00 34 – Diretor da Junta de Recursos Fiscais .................................... 1.440,00
 
-**Artigo 4º** - Os proventos dos funcionários efetivos aposentados e dos ex- integrantes do extinto Corpo de Bombeiros Municipal ficam aumentados em vinte por cento (20%), a partir de 1º de fevereiro deste ano.
+**Artigo 4º** - Os proventos dos funcionários efetivos aposentados e dos ex-integrantes do extinto Corpo de Bombeiros Municipal ficam aumentados em vinte por cento (20%), a partir de 1º de fevereiro deste ano.
 
 **Artigo 5º** - As despesas com a execução desta lei, serão procedidas pelas dotações próprias, suplementadas se necessário, por anulação da verba nº 11-4- 1-3.2.6.0/09.
 

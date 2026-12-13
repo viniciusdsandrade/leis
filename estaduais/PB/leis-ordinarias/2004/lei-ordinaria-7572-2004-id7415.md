@@ -69,7 +69,7 @@ I - confissão irrevogável e irretratável dos débitos de licenciamento e aiá
 
 II - expressa renúncia a qualquer aetesa ou recurso administrativo ou Judicial, bem como desistência dos já interpostos.
 
-**§ 1º** - Com relação ao inciso II, o devedor obrigar- se-á a comprovar que deu entrada no pedido de desistência da ação, na esfera judicial, e o pagamento das despesas judiciais respectivas, se for o caso.
+**§ 1º** - Com relação ao inciso II, o devedor obrigar-se-á a comprovar que deu entrada no pedido de desistência da ação, na esfera judicial, e o pagamento das despesas judiciais respectivas, se for o caso.
 
 **§ 2°** - São requisitos indispensáveis à forrnalizaçao do pedido:
 

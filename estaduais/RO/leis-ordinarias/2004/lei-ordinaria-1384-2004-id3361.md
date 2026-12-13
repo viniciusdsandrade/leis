@@ -19,7 +19,7 @@ LEI N° 1384, DE 14 DE SETEMBRO DE 2004. Autoriza o Poder Executivo a abrir cré
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar para o atendimento de despe- sas correntes e de capital no presente exercício, até o montante de R$ 541.347,00 (quinhentos e quarenta e um mil, trezentos e quarenta e sete reais), em favor do Fundo Estadual de Saúde - FES, em conformidade com o Anexo I desta Lei.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar para o atendimento de despesas correntes e de capital no presente exercício, até o montante de R$ 541.347,00 (quinhentos e quarenta e um mil, trezentos e quarenta e sete reais), em favor do Fundo Estadual de Saúde - FES, em conformidade com o Anexo I desta Lei.
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial da dotação orçamentária, indicada no anexo Il desta Lei e nos montantes especificados.
 

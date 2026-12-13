@@ -17,4 +17,4 @@ baixado_em: 2026-10-13
 
 LEI N. 31 Considera de utilidade publica a Associação de Assistencia aos Lazaros da Purahyba e Defesa contra a Lepra. A Assembléa Legislativa do Estado decreta e eu sancciono a Lei seguinte:
 
-**Art. 1.°** - Fica considerada de utilidade publica a Associação de As- sistencia aos Lazaro revogam-se as disposições em contrar e Defêsa contra a Lepra, da Parahyba. em puro. Passõa 20 de dezembro de 1935. Palacio da Redempção, 17ª da Proclamação da Republica, ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz
+**Art. 1.°** - Fica considerada de utilidade publica a Associação de Assistencia aos Lazaro revogam-se as disposições em contrar e Defêsa contra a Lepra, da Parahyba. em puro. Passõa 20 de dezembro de 1935. Palacio da Redempção, 17ª da Proclamação da Republica, ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz

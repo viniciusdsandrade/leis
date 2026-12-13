@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para G$ 400,00 (quatrocentos cruzeiros) mensais, a pensão concedida a Eliza Xavier de Oliveira, viúva do soldado Severino Ia vier de Lima.
 
-**Art. 2º** - O Poder Executivo abrirá o crédito ne- cessário ao pagamento da diferença estabelecida na presente Lei , revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, 29 de Novembro de 1952.
+**Art. 2º** - O Poder Executivo abrirá o crédito necessário ao pagamento da diferença estabelecida na presente Lei , revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, 29 de Novembro de 1952.
 
 PRESIDENTE
 
@@ -45,7 +45,7 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 2% SECRETARIO (Publicada no "Diário Oficial" de 5.12.52).
 
-LEI Nº 848, de 2 de dezembro de 1952. os limites dos distritos de Boa Fixa Vista e Catolé, do município de Campina Gran- de.
+LEI Nº 848, de 2 de dezembro de 1952. os limites dos distritos de Boa Fixa Vista e Catolé, do município de Campina Grande.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

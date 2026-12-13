@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA Janeiro de 19 60
 
 LEI N. 2.212 de 27 de Incorpora aos vencimentos e salários dos servidores estaduais o abono concedido pe de Setembro de 1958, e de 15 la Lei n° 1.856, dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica incorporado aos vencimentos e salárí- os dos servidores estaduais o"Abôno Provisório" a que se refere a
 

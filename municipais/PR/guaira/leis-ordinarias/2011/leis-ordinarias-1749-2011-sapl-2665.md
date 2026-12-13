@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2665"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/1000/text"
 sha256_fonte: "acf2ae4e528e002d923b45bdee85587bd5ff4c5321d907f49447786e071375be"
-sha256_texto: "b9df9cdf1f261c75a76e8ca857831807fb2255323856d4d9bb420838a0289487"
+sha256_texto: "0b1687c38a5338a0478d504ba33bff6bfd34876bf4d787cc63d73173e326cc29"
 capturado_em_fonte: "2026-10-28T13:19:37.616362-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -278,7 +278,7 @@ TOTAL DE EXCESSO DE ARRECADAÇÃO A SUPLEMENTAR FONTE 1101 e 1102...............
 
 Art. 8º.
 
-Face abertura do Crédito Adicional Suplementar a que se refere o Art. 1º., com recursos de excesso de arrecadação no valor de R$ 636.176,88 (Seiscentos e trinta e seis mil, cento e setenta e seis reais e oitenta e oito centavos), as despesas e parte das metas físicas programadas para e exercício de 2011 na ação orçamentária estabelecida no ANEXO I da Lei de Diretrizes Orçamentárias (Lei Municipal 1687 de 06/07/2010 e 1705 de 07/12/2010), ficam re- programadas na forma abaixo descrita:
+Face abertura do Crédito Adicional Suplementar a que se refere o Art. 1º., com recursos de excesso de arrecadação no valor de R$ 636.176,88 (Seiscentos e trinta e seis mil, cento e setenta e seis reais e oitenta e oito centavos), as despesas e parte das metas físicas programadas para e exercício de 2011 na ação orçamentária estabelecida no ANEXO I da Lei de Diretrizes Orçamentárias (Lei Municipal 1687 de 06/07/2010 e 1705 de 07/12/2010), ficam reprogramadas na forma abaixo descrita:
 
 
 § 1º

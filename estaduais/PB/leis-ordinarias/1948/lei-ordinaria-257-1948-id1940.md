@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA P. B.
 
-LEI N° 257, DE 10 DE DEZEMBRO DE 1948 Abre crédito para a constru- çao de um Grupo Escolar na vila de camarazal, no municipio de Guara- bira.
+LEI N° 257, DE 10 DE DEZEMBRO DE 1948 Abre crédito para a construçao de um Grupo Escolar na vila de camarazal, no municipio de Guarabira.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta • promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta • promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govérno do Estado autorizado a abrir um crédito na 1mportância de @$ 150.000,00 (Cento • cinquenta m11 cruzeiros ) para a construção de um Grupo Es- colar na vila de Camarazal, do município de Guarabira.
+**Art. 18** - Fica o Govérno do Estado autorizado a abrir um crédito na 1mportância de @$ 150.000,00 (Cento • cinquenta m11 cruzeiros ) para a construção de um Grupo Escolar na vila de Camarazal, do município de Guarabira.
 
 **Art. 28** - Revogam-se as disposições em contra r10. Paço da Assembléia Legislativa do Estado da Pa raíba, en 10 de Dezembro de 1948. Desidia basto YEPM/
 

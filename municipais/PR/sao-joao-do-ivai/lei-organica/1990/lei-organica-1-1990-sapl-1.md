@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saojoaodoivai.pr.leg.br/norma/1"
 fonte_texto: "https://sapl.saojoaodoivai.pr.leg.br/media/sapl/public/normajuridica/1990/1/lob.pdf"
 sha256_fonte: "edcd5e94110df800e1c8c5e059d6b661dc41f2d3856b3342f9e7cc2f4d48e6b6"
-sha256_texto: "87ac558762a7deb9962fa25a5937a13c31eb92386f723cb43fec9e711f8babec"
+sha256_texto: "d0abf5c8a9428918001a2abcfa03693b5cd556d561a764a5bb7c9e2c263b4766"
 baixado_em: "2026-10-15"
 ---
 
@@ -491,7 +491,7 @@ XIII - autorizar suplementações;
 
 XIV - autorizar a alienação e doações de bens imóveis, precedidas de avaliação;; XV • estabelecer normas urbanísticas, particularmente as relativas a zoeamento e loteamento.
 
-##### SEÇÃO X Da Competência Privativa Art. :13 - Compete privativamente à Câmara Municipal exercer as seguintes atri-buições, dentre outras:
+##### SEÇÃO X Da Competência Privativa Art. :13 - Compete privativamente à Câmara Municipal exercer as seguintes atribuições, dentre outras:
 
 I - ele ger sua Mesa;
 
@@ -735,7 +735,7 @@ XIV - prover os serviços e obras da administração pública;
 
 XV - superintender a arrecadação do tríbutos bem como a guarda e aplicação da receita, autorizando as despesa e pagamentos dentro das disponibilidades orçamentárias ou dos critérios votados pela Câmara;
 
-XVI - aplicar multas previstas em leis e contratos, bem como revê- las quando impostas irregularmente;
+XVI - aplicar multas previstas em leis e contratos, bem como revê-las quando impostas irregularmente;
 
 XVII - resolver sobre os requerimentos, reclamações que lhe forem dirigidas;
 
@@ -1165,7 +1165,7 @@ Parágrafo Único - O Município atuará prioritariamente no ensino fundamental 
 
 **Art. 97** - O Município proverá e incentivará o turismo como fator de desenvolvimento social e econômico.
 
-**Art. 98** - O plano diretor, instituído por lei complementar, é o instrumento básico da política de desenvolvimento e de expansão urbana, e terá por objetivo ordenar o plano de desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes, observadas as diretrizes gerais fixadas na legislação federal.
+**Art. 98** - O plano diretor, instituído por lei complementar, é o instrumento básico da política de desenvolvimento e de expansão urbana, e terá por objetivo ordenar o plano de desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes, observadas as diretrizes gerais fixadas na legislação federal.
 
 **Art. 99** . O Município defenderá e preservará o meio ambiente, por todos os meios e instrumentos administrativos e normativos de sua alçada, respeitadas as ações e a legislação federal e estadual.
 

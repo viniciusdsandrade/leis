@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N° 1.634 DE 12 DE DEZEMBRO DE 1956 Autoriza aumento de pensão.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a elevar RA ra C; 2.000,00 (dois m11 cruzeiros) a pensão mensal instituída, nos têrmos da Ie1 n° 1.007, de 30 de dezembro de 1953, em favor de Anival Maria de Sousa Nóbrega e seus filhos Antônio, Elisabeth e Maria da Costa Nóbrega.
 

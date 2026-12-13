@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5,614 , de 30 de junho de 19 92
 
-Reconhece de Utilidade Pública a Asso- ciação Comunitária do São Gonçalo ACOSG, e dá outras providências.
+Reconhece de Utilidade Pública a Associação Comunitária do São Gonçalo ACOSG, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a As- sociação Comunitária do São Gonçalo - ACOSG, com sede e foro no Mu- nicípio de Santa Luzia, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública a Associação Comunitária do São Gonçalo - ACOSG, com sede e foro no Município de Santa Luzia, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 30 de junho de 1992; 104Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de junho de 1992; 104Q da Proclamação da República.
 
 R~CNHA~ GOVERNADOR
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - A Junta Comercial do Estado passa a subordi ner-se à Secretaria do Interior e Segurarça Pública.
 
-**Art. 2º** - O Quadro Énico de cargos e funções, consti- tuido na forma do disposto no art. 4º, parágrafo único, do Decreto -lei 140, de 30 de Dezembro de 1940, passa a denominar-se Quadro Permanente ( Q.P. ).
+**Art. 2º** - O Quadro Énico de cargos e funções, constituido na forma do disposto no art. 4º, parágrafo único, do Decreto -lei 140, de 30 de Dezembro de 1940, passa a denominar-se Quadro Permanente ( Q.P. ).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Pareíba, em João Pes- goa, 19 de junho de 1952; 648 da Proclamação da República. JOSÉ AMÉRICO Osías Nacre Gomes Joao Jurema Jose Fernandes de Lima Jose Medeiros (Publicado ro "Diário Oficial" de 21.6.5?). IEI N° 746 de 19 de junho de 1052 Autoriza o Goverro do Estado a ad-

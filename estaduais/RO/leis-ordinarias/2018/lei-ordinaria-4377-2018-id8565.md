@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 Autor Dep. Sé nou Benga D.O. n° 180 de28/09/2018 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 4.377, DE 24 DE SETEMBRO DE 2018. Declara de utilidade pública a Associação Comunitária Cultural Educadora de Radio- difusão de Parecis, com sede no Município de Parecis.
+LEI N° 4.377, DE 24 DE SETEMBRO DE 2018. Declara de utilidade pública a Associação Comunitária Cultural Educadora de Radiodifusão de Parecis, com sede no Município de Parecis.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica declarada de utilidade pública a Associação Comunitária Cultural Edu- cadora de Radiodifusão de Parecis, com sede no Município de Parecis.
+**Art. 1°.** Fica declarada de utilidade pública a Associação Comunitária Cultural Educadora de Radiodifusão de Parecis, com sede no Município de Parecis.
 
 **Art. 2º.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 24 de setembro de 2018. Deputado MAURÃO DE CARVALHO Presidente - ALE/RO DEPUTADOS Major Amarante 390 Arigolândia Porto Velho|RO. ESTADUAIS Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br Unidos com o Povo Assembleia Legislativa de Rondônia

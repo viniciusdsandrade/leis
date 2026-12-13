@@ -65,7 +65,7 @@ III - 4 (quatro) conceitos interpolados de desempenho insatisfatório em 10 (dez
 
 **Art. 9o.** O servidor avaliado será notificado do conceito anual que lhe for atribuído, cabendo pedido de reconsideração à comissão, no prazo máximo de 10(dez) dias. que decidirá em igual prazo.
 
-**Parágrafo único.** O pedido de reconsideração à comissão deverá ser acompanhado de uma auto- avaliação do servidor, e de uma avaliação realizada pelos demais servidores do setor.
+**Parágrafo único.** O pedido de reconsideração à comissão deverá ser acompanhado de uma auto-avaliação do servidor, e de uma avaliação realizada pelos demais servidores do setor.
 
 **Art. 10.** Contra a decisão relativa ao pedido de reconsideração, caberá, no prazo de 10 (dez) dias. recurso hierárquico com efeito suspensivo ao Conselho Superior de Administração do Tribunal de Contas do Estado de Rondônia, sendo relator nato o Presidente do Tribunal de Contas, que ojulgará, no prazo de 30 (trinta) dias. com base em parecer elaborado pelo Corregedor-Geral. e será, nessa matéria, a última instância administrativa.
 
@@ -111,7 +111,7 @@ II - 3 (três) conceitos interpolados de desempenho insatisfatório dentre as 6 
 
 **Art. 20.** O servidor em estágio probatório será notificado dos conceitos semestrais, e do conceito final, que lhe forem atribuídos, cabendo pedido de reconsideração à comissão, no prazo máximo de 10 (dez) dias, que decidirá em igual prazo.
 
-**Parágrafo único.** O pedido de reconsideração à comissão deverá ser acompanhado de uma auto- avaliação do servidor em estágio probatório, e de uma avaliação realizada pelos demais servidores do setor.
+**Parágrafo único.** O pedido de reconsideração à comissão deverá ser acompanhado de uma auto-avaliação do servidor em estágio probatório, e de uma avaliação realizada pelos demais servidores do setor.
 
 **Art. 21.** Contra a decisão relativa ao pedido de reconsideração, caberá, no prazo de 10 (dez) dias. recurso hierárquico com efeito suspensivo ao Conselho Superior de Administração do Tribunal de Contas do Estado de Rondônia, sendo relator nato o Presidente do Tribunal de Contas, que o julgará, no prazo de 30 (trinta) dias. com base em parecer elaborado pelo Corregedor-Geral. e será, nessa matéria, a última instância administrativa.
 

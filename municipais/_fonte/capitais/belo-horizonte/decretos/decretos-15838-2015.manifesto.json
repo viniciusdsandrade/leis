@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15838",
+  "data": "2015-01-06",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.838, de 6 de janeiro de 2015",
+  "slug": "decretos-15838-2015",
+  "arquivo_sil": "dec15838.doc",
+  "ementa_sil": "Dispõe sobre os limites da programação orçamentária e financeira da Prefeitura de Belo Horizonte para o exercício de 2015 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15838/2015",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7649f63e42014ac3fb2a850445",
+  "sil_id_doc_da_norma": "2c907f7649f63e42014ac3fb2a850445",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2015/decretos-15838-2015.md",
+  "sha256": "88cde4bd2a517034a45bab8b58829281211a12cf616a4bb9b35c086b77e27e24",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15838-2015.doc",
+  "sha256_fonte": "f972ba0c8b67962c9761a8de1d94a51b2f604959cd11a922246e6686e8a71130",
+  "sha256_corpo": "fd7f1d8f1686690408cc9162f96a60ab2edeae390ad65bee6b82ee71a84ea368",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T23:21:12.311475",
+  "anexos": [
+    {
+      "nome": "dec15838 - anexo.pdf",
+      "sil_id_doc_da_norma": "2c907f7649f63e42014ac3fb52440447",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7649f63e42014ac3fb52440447",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec15838-anexo.pdf",
+      "sha256_fonte": "0068f5df24c136215353f914afd9577baab26acb1d2bfa876a29d14945f8cf76",
+      "bytes": 53046
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

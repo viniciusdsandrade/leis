@@ -106,7 +106,7 @@ b) a partir do segundo dia util anterior a data pactuada para a liquidacao do co
 
 I - constituicao do deposito:
 
-a) o Banco Central/Departamento de Operacoes das Reservas Internacionais (BACEN/DEPIN) divulgara, no SISBACEN, boletim informativo diario indicando o banqueiro no exterior onde o deposito sera constituido, a taxa de remu- neracao do deposito e outras informacoes pertinentes;
+a) o Banco Central/Departamento de Operacoes das Reservas Internacionais (BACEN/DEPIN) divulgara, no SISBACEN, boletim informativo diario indicando o banqueiro no exterior onde o deposito sera constituido, a taxa de remuneracao do deposito e outras informacoes pertinentes;
 
 b) o BACEN/DEPIN informara ao banco o valor a ser depositado;
 

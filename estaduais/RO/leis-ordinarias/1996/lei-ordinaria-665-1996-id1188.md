@@ -29,7 +29,7 @@ Art. Io - O parágrafo único do art. 152 da Lei n° 223, 27 de janeiro de 1989,
 
 **Parágrafo único** -
 
-I - quando o infrator pagar o total do imposto a recolher, por ele declarado na Guia de Informação Mensal do Imposto sobre Operações Relativas à Circu lação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermu- nicipal e de Comunicação - ICMS, antes da inscrição em Dívida Ativa do Estado, a multa de que trata o inciso I, do artigo 81, será aplicada à razão de 0,25% (vinte e cinco centésimos percentuais) por dia de atraso, até o limite de 20% (vinte por cento).
+I - quando o infrator pagar o total do imposto a recolher, por ele declarado na Guia de Informação Mensal do Imposto sobre Operações Relativas à Circu lação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, antes da inscrição em Dívida Ativa do Estado, a multa de que trata o inciso I, do artigo 81, será aplicada à razão de 0,25% (vinte e cinco centésimos percentuais) por dia de atraso, até o limite de 20% (vinte por cento).
 
 II - expirado o prazo de pagamento sem a manifestação do sujeito passivo, a unidade administrativa do seu domicílio fiscal providenciará a notificação, visando o recolhimento do crédito tributário no prazo de 72 (setenta e duas) horas;
 

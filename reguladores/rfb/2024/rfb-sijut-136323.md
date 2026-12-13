@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136323
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136323/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136323"
-sha256_texto: "c66c351364318f9cf04dd995a468445d8f772a5d1a1474192fdc5f9a7e054fb3"
+sha256_texto: "72e15d9056c7c9c2169dfb4d533f07747306fbd2d5f8948640c4d9303a57012b"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98003, de 9 de fevereiro de 2024
@@ -100,7 +100,7 @@ Reagentes de diagnóstico ou de laboratório em qualquer suporte e reagentes de 
 
 A presente posição compreende os reagentes de diagnóstico ou de laboratório em qualquer suporte e reagentes de diagnóstico ou de laboratório preparados, mesmo num suporte, mesmo apresentados sob a forma de estojos, incluindo os reagentes destinados à determinação dos grupos ou dos fatores sanguíneos, exceto os reagentes de diagnóstico destinados a serem administrados a pacientes, da posição 30.06. Também compreende os materiais de referência certificados.
 
-Os reagentes de diagnóstico são utilizados para a avaliação de processos e estados físicos, biofísicos e bioquímicos nos humanos e nos animais. As suas funções baseiam- se numa modificação mensurável ou observável das suas substâncias constitutivas biológicas ou químicas. Os reagentes de diagnóstico preparados da presente posição podem ter uma função semelhante à dos reagentes destinados a serem administrados aos pacientes (subposição 3006.30), com exceção dos que são utilizados in vitro em vez de in vivo. Os reagentes de laboratório preparados incluem não apenas reagentes de diagnóstico, mas também outros reagentes de análise utilizados para fins diversos da detecção ou do diagnóstico. Os reagentes de laboratório e de diagnóstico preparados podem ser utilizados em laboratórios médicos, veterinários, científicos ou industriais, em hospitais, na indústria, no campo ou, em certos casos, no domicílio.
+Os reagentes de diagnóstico são utilizados para a avaliação de processos e estados físicos, biofísicos e bioquímicos nos humanos e nos animais. As suas funções baseiam-se numa modificação mensurável ou observável das suas substâncias constitutivas biológicas ou químicas. Os reagentes de diagnóstico preparados da presente posição podem ter uma função semelhante à dos reagentes destinados a serem administrados aos pacientes (subposição 3006.30), com exceção dos que são utilizados in vitro em vez de in vivo. Os reagentes de laboratório preparados incluem não apenas reagentes de diagnóstico, mas também outros reagentes de análise utilizados para fins diversos da detecção ou do diagnóstico. Os reagentes de laboratório e de diagnóstico preparados podem ser utilizados em laboratórios médicos, veterinários, científicos ou industriais, em hospitais, na indústria, no campo ou, em certos casos, no domicílio.
 
 Os reagentes da presente posição são apresentados quer num suporte, quer sob a forma de uma preparação e, neste último caso, são compostos de mais de um constituinte. Eles podem, por exemplo, ser compostos por uma mistura intencional de
 

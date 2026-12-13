@@ -16,7 +16,7 @@
     },
     {
       "path": "municipais/PR/arapongas/lei-organica/2016/lei-organica-2-2016-sapl-4842.md",
-      "sha256_md": "04a6c6c67d5f5fb8289f704dde728147359c9cef50724fba21ec77eeaa4a7b5e",
+      "sha256_md": "5855b36bd60a562883d3926d099804e8f96160cf10a6bafa22a331c967dc97cb",
       "estado": "tipo_divergente_confirmado",
       "motivo": "Epígrafe é Emenda à Lei Orgânica, não Lei Orgânica completa; tipo/rota exigem correção com controle de duplicatas.",
       "evidencia": {
@@ -28,7 +28,7 @@
     },
     {
       "path": "municipais/PR/santa-lucia/lei-organica/2014/lei-organica-1-2014-sapl-1313.md",
-      "sha256_md": "38aae1fc721dbffeea01d1d6d8eec65da1b92fa7cbc3bacf6e3fef60a4943dec",
+      "sha256_md": "d92c2ac5f6753f8e32aa49acfbc4db34f9aa717095096bbef370e3b8968ca1b0",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 245 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {

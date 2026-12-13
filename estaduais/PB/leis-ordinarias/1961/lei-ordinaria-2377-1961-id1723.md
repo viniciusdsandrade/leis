@@ -21,7 +21,7 @@ LEI N.2.377 de 23 de Setembro de 19 61 Abre o crédito especial 0280.000,00(oite
 
 o Governador do Estado da Paraiba: ‚Araújo" de Campina Grande. Pago saber que o Poder Legisletivo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica aberto à Secretaria de Saúde e Assistência Social o crédito copecial de 0$80.000,00 (oitenta mil cruzeiros) para atender, no corrente exercício, ao pagamento da subvenção concedida à Créche "Félix Araújo", de Campina Grande, pelo Decre to nº 1.746, de 16 de novembro de 1959, de ecôrão com a autori- zação constonte da Lei nº 2.166, de 13 de outubro de 1959.
+**Art. 1º** - Fica aberto à Secretaria de Saúde e Assistência Social o crédito copecial de 0$80.000,00 (oitenta mil cruzeiros) para atender, no corrente exercício, ao pagamento da subvenção concedida à Créche "Félix Araújo", de Campina Grande, pelo Decre to nº 1.746, de 16 de novembro de 1959, de ecôrão com a autorização constonte da Lei nº 2.166, de 13 de outubro de 1959.
 
 **Art. 29** - Hevogam-se as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, em João Pessoa, 23 de setembro de 1061; 72º da Proclamação da República.
 

@@ -33,4 +33,4 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de ju lho de 2007; 1190 da Proclamação da República.
 
-) 7 " eÁ~w;;u ~--r­ Governador .. A
+) 7 " eÁ~w;;u ~--r- Governador .. A

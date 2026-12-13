@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18532"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1966/18532/18532_texto_integral.pdf"
 sha256_fonte: "0c5e8f40c81229d10f71f1a1c1010c28709b4da7cd34c2fdbb431a9095d16ce9"
-sha256_texto: "a3cdd13aa85e66dab66239e76efa53b1570f34564bc987294c29558ae473c0de"
+sha256_texto: "55ad8cf9947034389baf975de62ada98d45a5f8f50660076488d49d7640bab62"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A MESA DA CÂMARA MUNICIPAL DE CAMPINAS, faz publicar a seguinte resolução: A 
 
 I - Por iniciativa da Presidência, quando houver tumulto grave ou for impossível a suspensão dos trabalhos;
 
-II - Em homenagem a memória dos que faleceram durante o exercício do mandato de presidente ou vice-presidente da República, presidente da Câmara Municipal ou do Senado, presidente do Supremo Tribunal Federal, governador ou vice-governador do Estado, prefeito ou vice-prefeito do Município, presidente ou vice-presidente da Assembléia Legislativa Estadual, presidente ou vice- presidente do Tribunal de Justiça e do Tribunal Regional Eleitoral, vereador;
+II - Em homenagem a memória dos que faleceram durante o exercício do mandato de presidente ou vice-presidente da República, presidente da Câmara Municipal ou do Senado, presidente do Supremo Tribunal Federal, governador ou vice-governador do Estado, prefeito ou vice-prefeito do Município, presidente ou vice-presidente da Assembléia Legislativa Estadual, presidente ou vice-presidente do Tribunal de Justiça e do Tribunal Regional Eleitoral, vereador;
 
 III - A requerimento verbal de qualquer vereador, ou por iniciativa da Presidência, quando não houver o "quorum" regimental para debates ou votação.
 

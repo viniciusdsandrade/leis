@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6363"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6363/6363_texto_integral.pdf"
 sha256_fonte: "00f16b8774ab2d41fc62676e6e6df45bb777fb54961ff831f8c2d3ac32d083fe"
-sha256_texto: "6c198619a09b5297e04ed227fed57b0c348c0bd9a7c862e0f713704150b22f0c"
+sha256_texto: "3424a25ab4406be56acc4a5d1695da4863fbcb50c40f3c7a03fea0f935bb32e1"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 § 2o – Na desobediência desta lei, a empresa infratora recolherá uma multa diária de 50 (cinqüenta) UFMCs, e na reincidência recolherá, diariamente, multa de 100 UFMCs.
 
-**Artigo 2o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal 19 de julho de 1995
 

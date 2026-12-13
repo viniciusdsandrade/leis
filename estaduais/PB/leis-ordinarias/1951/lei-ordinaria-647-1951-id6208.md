@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA
 
 LEI Nº 647, de 5 de dezembro de 1951. Autoriza a abertura do crédito à especial\_de @ 80 000,00 destinado preparação de tratoristas.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 1$ 80 000,00 (oitenta m11 cruze1 - ros) destinado a preparação de tratoristas, inclusive mediante a concessao de bolsas de estudos em outros Estados, e a admis- são de extranumerários para mecanização da lavoura.
+**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 1$ 80 000,00 (oitenta m11 cruze1 - ros) destinado a preparação de tratoristas, inclusive mediante a concessao de bolsas de estudos em outros Estados, e a admissão de extranumerários para mecanização da lavoura.
 
-**Art. 2°** - O crédito autorizado na presente Lei terá vigência em três exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 5 de dezembro de 1951; 630 da Proclamação da Repú- blica. me temana de su
+**Art. 2°** - O crédito autorizado na presente Lei terá vigência em três exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 630 da Proclamação da República. me temana de su
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO FOVERNO, 11-Dezembro-1951

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 39/60 PROCESSO 1290
 fonte: "https://sapl.campinas.sp.leg.br/norma/30031"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1961/30031/30031_texto_integral.pdf"
 sha256_fonte: "567424b5d282def02ca0d9431ec140242c3f647388aa75b970eedb52e6ccc6dc"
-sha256_texto: "38fce07abd916a66a0d4fbbad790346e5d9fb5fa5da96688deedf9c7c560802c"
+sha256_texto: "85240971e4fe843cc08b496d160df7bca65b7d9405dc1221d26c2c88ba671fef"
 baixado_em: "2026-10-30"
 ---
 
@@ -45,7 +45,7 @@ A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a
 
 **Artigo 7º** – A prova será sigilosa e no seu julgamento, cada examinador dará sua nota de zero a dez, sendo inabilitado o candidato que obtiver, na prova, média inferior a 5.
 
-**Artigo 8º** – Em caso de empate entre os alunos da mesma série, considerar- se-á vencedor o concorrente que melhor nota houver obtido em Português. Se ainda assim houver empate, dividir-se-ão entre os empatados os prêmios correspondentes.
+**Artigo 8º** – Em caso de empate entre os alunos da mesma série, considerar-se-á vencedor o concorrente que melhor nota houver obtido em Português. Se ainda assim houver empate, dividir-se-ão entre os empatados os prêmios correspondentes.
 
 **Artigo 9º** – O concurso realizar-se-á durante a Semana da Pátria de cada ano e as inscrições se farão de 20 a 30 de agosto, no Departamento de Ensino e Difusão Cultural.
 

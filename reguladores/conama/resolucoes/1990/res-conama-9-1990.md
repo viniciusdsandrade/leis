@@ -20,23 +20,23 @@ RESOLUÇÃO CONAMA nº 9, de 6 de dezembro de 1990 Publicada no DOU, de 28 de de
 
 Dispõe sobre normas específicas para o licenciamento ambiental de extração mineral, classes I, III a IX.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 7o, inciso II, do Decreto nº 99.274, de 6 de junho de 1990, para efetivo exercício das responsabilidades que lhe são atribuídas pelo artigo 17 do mesmo Decreto, e Considerando a necessidade de serem editadas normas específicas para o Licencia- mento Ambiental de Extração Mineral das classes I, III, IV, V, VI, VII, VIII e IX (Decreto-Lei nº 227, 28 de fevereiro de 1967)180, e tendo em vista o disposto no artigo 18, do Decreto nº 98.812, de 09/01/90, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 7o, inciso II, do Decreto nº 99.274, de 6 de junho de 1990, para efetivo exercício das responsabilidades que lhe são atribuídas pelo artigo 17 do mesmo Decreto, e Considerando a necessidade de serem editadas normas específicas para o Licenciamento Ambiental de Extração Mineral das classes I, III, IV, V, VI, VII, VIII e IX (Decreto-Lei nº 227, 28 de fevereiro de 1967)180, e tendo em vista o disposto no artigo 18, do Decreto nº 98.812, de 09/01/90, resolve:
 
-**Art. 1o** A realização da pesquisa mineral, quando envolver o emprego de guia de utili- zação, fica sujeita ao licenciamento ambiental pelo órgão competente.
+**Art. 1o** A realização da pesquisa mineral, quando envolver o emprego de guia de utilização, fica sujeita ao licenciamento ambiental pelo órgão competente.
 
 **Parágrafo único.** O empreendedor deverá requerer ao órgão ambiental competente a licença de operação para pesquisa mineral, nos casos previstos no caput deste artigo, apresentando o plano de pesquisa mineral, com a avaliação do impacto ambiental e as medidas mitigadoras a serem adotadas.
 
-**Art. 2o** Para o empreendedor exercer as atividades de lavra e/ou beneficiamento mi- neral das classes I, III, IV, V, VI, VII, VIII e IX, excetuado o regime de permissão de lavra garimpeira, deverá submeter seu pedido de licenciamento ambiental ao órgão estadual de meio ambiente ou ao IBAMA, quando couber, prestando todas as informações técnicas sobre o respectivo empreendimento, conforme prevê a legislação ambiental vigente, bem como atender ao disposto nesta Resolução.
+**Art. 2o** Para o empreendedor exercer as atividades de lavra e/ou beneficiamento mineral das classes I, III, IV, V, VI, VII, VIII e IX, excetuado o regime de permissão de lavra garimpeira, deverá submeter seu pedido de licenciamento ambiental ao órgão estadual de meio ambiente ou ao IBAMA, quando couber, prestando todas as informações técnicas sobre o respectivo empreendimento, conforme prevê a legislação ambiental vigente, bem como atender ao disposto nesta Resolução.
 
 § 1o O empreendedor, quando da apresentação do Relatório de Pesquisa Mineral ao DNPM, deverá orientar-se junto ao órgão ambiental competente sobre os procedimentos para habilitação ao licenciamento ambiental
 
 § 2o As solicitações da Licença Prévia - LP, da Licença de Instalação - LI e da Licença de Operação-LO deverão ser acompanhadas dos documentos relacionados nos anexos I, II e III desta Resolução, de acordo com a fase do empreendimento, salvo outras exigências complementares do órgão ambiental competente.
 
-**Art. 3o** Caso o empreendimento necessite ser licenciado por mais de um Estado, dada a sua localização ou abrangência de sua área de influência, os órgãos estaduais deverão manter entendimento prévio no sentido de, na medida do possível, uniformizar as exi- gências.
+**Art. 3o** Caso o empreendimento necessite ser licenciado por mais de um Estado, dada a sua localização ou abrangência de sua área de influência, os órgãos estaduais deverão manter entendimento prévio no sentido de, na medida do possível, uniformizar as exigências.
 
 **Parágrafo único.** O IBAMA será o coordenador entre os entendimentos previstos neste artigo.
 
-**Art. 4o** A Licença Prévia deverá ser requerida ao órgão ambiental competente, oca- sião em que o empreendedor deverá apresentar os Estudos de Impacto Ambiental com o respectivo Relatório de Impacto Ambiental, conforme Resolução CONAMA nº 1/86, e demais documentos necessários.
+**Art. 4o** A Licença Prévia deverá ser requerida ao órgão ambiental competente, ocasião em que o empreendedor deverá apresentar os Estudos de Impacto Ambiental com o respectivo Relatório de Impacto Ambiental, conforme Resolução CONAMA nº 1/86, e demais documentos necessários.
 
 **Parágrafo único.** O órgão ambiental competente, após a análise da documentação pertinente, decidirá sobre a concessão da LP.
 
@@ -66,7 +66,7 @@ PCA, que conterá os projetos executivos de minimização dos impactos ambientai
 
 Decretos nº 99.274, de 06/06/90 e no 98.812, de 09/01/90, e demais leis específicas.
 
-**Art. 10.** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 10.** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 JOSÉ A. LUTZENBERGER – Presidente do Conselho TÂNIA MARIA TONELLI MUNHOZ - Secretário-Executivo
 

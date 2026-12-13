@@ -21,7 +21,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 0 s. 237 , de 17 de janeiro de 1990
 
-Denomina Escola Estadual de lo grau do Dis- trito de Santa Luzia, município de Serra Branca e dá outras providências.
+Denomina Escola Estadual de lo grau do Distrito de Santa Luzia, município de Serra Branca e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

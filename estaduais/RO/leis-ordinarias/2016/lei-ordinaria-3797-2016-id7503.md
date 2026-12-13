@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 3.797, DE 9 DE MAIO DE 2016. Disciplina por resoluções concessões ine- rentes as atividades parlamentares e dá ou- tras providências.
+LEI N° 3.797, DE 9 DE MAIO DE 2016. Disciplina por resoluções concessões inerentes as atividades parlamentares e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

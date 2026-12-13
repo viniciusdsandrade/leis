@@ -19,7 +19,7 @@ PUBLIALO LO LA. 1.1124 27!
 
 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, PI› IBI N$ 1.792, DE 23 DE DEZEMBRO DE 1957. Autoriza a concessão de auxflio.
 
-o Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte lei;
+o Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei;
 
 **Art. 18** - Fica o Poder Executivo autorizado a conceder um auxilio de (" 30.000,00 (trinta mil cruzeiros) à "União Estadual dos Estudantes da Paraiba" (UEEP), destinado ao pagamento dos aluguela & trazados, da séde da referida entidade.
 

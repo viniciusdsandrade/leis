@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 1.910, de 17 de Dezembro de 19 58 autoriza a abertura do cre- dito espocial de x 2.500.000,00, des tinado a construçao, instalação e a p relhamento de repartiçoes subordi nadas a Secretaria das Finanças.
+LEI N. 1.910, de 17 de Dezembro de 19 58 autoriza a abertura do credito espocial de x 2.500.000,00, des tinado a construçao, instalação e a p relhamento de repartiçoes subordi nadas a Secretaria das Finanças.
 
 O Governador do Estado da Paralba: raço sabor que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -499,7 +499,7 @@ Parágrafo sexto. Eventuais diferenças referentes a juros de mora e correção 
 
 CLÁUSULA X. Paga a entrada, admite-se o pagamento de prestações mediante a conversão em renda de depósitos judiciais vinculados ao(s) crédito(s) objeto(s) da transação.
 
-Parágrafo primeiro. Na hipótese prevista nesta CLÁUSULA, considera- se como data do pagamento a data da realização da conversão em renda, independentemente das datas em que o DEVEDOR renunciou ao direito, nos termos da CLÁUSULA X.
+Parágrafo primeiro. Na hipótese prevista nesta CLÁUSULA, considera-se como data do pagamento a data da realização da conversão em renda, independentemente das datas em que o DEVEDOR renunciou ao direito, nos termos da CLÁUSULA X.
 
 Parágrafo segundo. Realizada a conversão em renda, conforme o montante recolhido, a CREDORA deverá dar quitação a parcelas, seguindo a ordem crescente dos prazos de vencimento.
 

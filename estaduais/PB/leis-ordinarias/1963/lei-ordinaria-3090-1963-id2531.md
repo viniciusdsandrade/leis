@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O cargo em comissão de Diretor de Ensino Normal F-26, lotado no Departamento de Educação, fica incluído entre os isolados de provimento efetivo, do Quadro Permanente do Estado.
 
-**Art. 3º** - Para atender à despesa de que trata o artigo pri - meiro, fica o Chefe do Executivo autorizado a abrir à Secretaria de Saúde e As- sistência Social crédito especial até a quantia de Cr$ 212. 000, 00 (duzentos e dô ze mil cruzeiros).
+**Art. 3º** - Para atender à despesa de que trata o artigo pri - meiro, fica o Chefe do Executivo autorizado a abrir à Secretaria de Saúde e Assistência Social crédito especial até a quantia de Cr$ 212. 000, 00 (duzentos e dô ze mil cruzeiros).
 
 **Art. 4º** - Esta Lei entrará em vigor an data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1963; 75? da Proclamação da República. carro
 

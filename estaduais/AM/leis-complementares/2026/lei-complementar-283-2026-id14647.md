@@ -49,7 +49,7 @@ d) no decurso de viagens em objeto de serviço, previstas em regulamentos ou aut
 
 e) no decurso de viagens impostas por motivo de movimentação em todas as suas modalidades;
 
-f) no deslocamento habitual entre a sua residência e a organização em que serve ou o local de trabalho, ou naquele em que sua missão deva ter início ou prosseguimento, e vice- versa;
+f) no deslocamento habitual entre a sua residência e a organização em que serve ou o local de trabalho, ou naquele em que sua missão deva ter início ou prosseguimento, e vice-versa;
 
 g) (VETADO);
 

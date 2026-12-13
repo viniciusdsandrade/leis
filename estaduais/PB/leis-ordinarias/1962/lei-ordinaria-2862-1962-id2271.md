@@ -21,7 +21,7 @@ LEI N.° 2.862 , de 25 de J U N H 0 Autoriza o Govêrno do Estado a conceder sub
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a con- ceder à Maternidade "Lídia Meira", de Sousa, uma subvenção até a im - port'ancia de r$ 600,000,00 (seiscentos mil cruzeiros) anuais, podendo a brir o crédito especial para êsse fim.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder à Maternidade "Lídia Meira", de Sousa, uma subvenção até a im - port'ancia de r$ 600,000,00 (seiscentos mil cruzeiros) anuais, podendo a brir o crédito especial para êsse fim.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 25 de Junho de 1962; 749 da Proclamação da República. con pra EAR
 

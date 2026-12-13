@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12361"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12361/12361_texto_integral.pdf"
 sha256_fonte: "bad48112156c5e09a92a8ea5c85b553b59bb9db31ee640dcfab2860e417fae22"
-sha256_texto: "48a5770dabb33ac3edc8c739e836e4cbf350de764be9604987ce1d11f2508dad"
+sha256_texto: "a4fb9e630361c10e7d3088a1d156dece5d75e2b918c678bb0901475b7d100149"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE A CONSTRUÇÃO DE PRESÍDIOS NO MUNICIPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica proibida a construção de presídios no perímetro urbano do Município de Campinas.
+**Artigo 1º** - Fica proibida a construção de presídios no perímetro urbano do Município de Campinas.
 
-**Artigo 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 04 de Dezembro de 1991 JACÓ BITTAR Prefeito Municipal
 

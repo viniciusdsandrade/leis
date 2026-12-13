@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12674"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12674/12674_texto_integral.pdf"
 sha256_fonte: "c068217ab7830c476622b4be7234f54b436230662aa48e88ffcc72ccec9b32eb"
-sha256_texto: "fc3cb5b1519e4ed8c539f32fbbc722689d17cfaad4f1ad66b2884c94966d0d4c"
+sha256_texto: "f7d112e45a6b188cda20a6f5d92b587cb9c1739246b005eb63b3c10e073f2660"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “DECIVAL RODRIGUES DE ARAUJO” VIAS PÚBLICAS DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas “Rua Decival Rodrigues de Araújo” as Ruas 41 do Jardim Campos Elíseos e 07 do Jardim Anchieta, com início na Rua Engº. Haroldo Paranhos e término na divisa sul do loteamento Jardim Anchieta.
+**Artigo 1º** - Ficam denominadas “Rua Decival Rodrigues de Araújo” as Ruas 41 do Jardim Campos Elíseos e 07 do Jardim Anchieta, com início na Rua Engº. Haroldo Paranhos e término na divisa sul do loteamento Jardim Anchieta.
 
-**Artigo 2º** ­ esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Junho de 1992
 

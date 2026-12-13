@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36569"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36569/36569_texto_integral.pdf"
 sha256_fonte: "e5c002d9271c060cf5546698c18beb55f64f7b84c89c5ee24a297e5974dc23ac"
-sha256_texto: "c5fe4dfafdd8358e484b5204eca6ad617894297cefcd3e336ed52f9870fc5d8e"
+sha256_texto: "ba4f53d12e2347af864a4b573de66c682cffac4abfbce0dd24faa1fe14206f14"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,7 +21,7 @@ LEI Nº 14.283 DE 06 DE JUNHO DE 2012 INCLUI NO CALENDÁRIO OFICIAL DO MUNICÍPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica incluída no calendário oﬁ cial do Município de Campinas a comemoração do feriado religioso de “CORPUS CHRISTI”, conforme Lei Municipal nº 3.902, de 25 de setembro de 1970.
+**Art. 1º** Fica incluída no calendário oficial do Município de Campinas a comemoração do feriado religioso de “CORPUS CHRISTI”, conforme Lei Municipal nº 3.902, de 25 de setembro de 1970.
 
 **Art. 2º** VETADO
 

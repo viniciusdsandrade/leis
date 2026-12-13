@@ -38,7 +38,7 @@ IV - do Demonstrativo de Limites Operacionais (DLO), tratado na Circular nº 3.3
 
 V - dos documentos relativos ao Sistema de Informações de Créditos (SCR), tratado na Circular nº 3.445, de 26 de março de 2009, e na Carta Circular nº 3.517, de 27 de julho de 2011;
 
-VI - de informações previstas em normas legais e regulamentares, na forma do disposto na Circular nº 3.504, de 6 de agosto de 2010, e na Carta Circular nº 3.464, de 6 de agos-to de 2010;
+VI - de informações previstas em normas legais e regulamentares, na forma do disposto na Circular nº 3.504, de 6 de agosto de 2010, e na Carta Circular nº 3.464, de 6 de agosto de 2010;
 
 VII - de informações acerca da supervisão e do cumprimento das normas e procedimentos de contabilidade e de auditoria previstos na regulamentação em vigor, tratado no art. 5º do Regulamento anexo à Resolução nº 3.198, de 27 de maio de 2004, no art. 5º do Regulamento
 

@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.065 Setembro , de 5 de de 19 63 Autoriza o Govêr- no do Estado a conceder subvenção ao Centro de Hidratação da Policlí nica Infantil de Cruz das Armas.
+LEI N.° 3.065 Setembro , de 5 de de 19 63 Autoriza o Govêrno do Estado a conceder subvenção ao Centro de Hidratação da Policlí nica Infantil de Cruz das Armas.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conceder ao " Centro de Hidratação da Policlínica Infantil de Cruz das Armas, nesta Capital, a subvenção mensal de Cr$ 100. 000, 00 (cem mil cruzeiros), podendo, ainda, a- brir crédito especial até o limite de Cr$ 1.000.000, 00 (hum milhão de cruzeiros) para atender ao cumprimento do disposto neste artigo.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder ao " Centro de Hidratação da Policlínica Infantil de Cruz das Armas, nesta Capital, a subvenção mensal de Cr$ 100. 000, 00 (cem mil cruzeiros), podendo, ainda, abrir crédito especial até o limite de Cr$ 1.000.000, 00 (hum milhão de cruzeiros) para atender ao cumprimento do disposto neste artigo.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de Setembro de 1963; 75° da Proclamação da República. Anobri jadelha
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de Setembro de 1963; 75° da Proclamação da República. Anobri jadelha
 
 PUBLICADO NO D. OFICIA DESTA DATA Em 619

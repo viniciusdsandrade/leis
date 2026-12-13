@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI N. 35 Autoriza o Poder Executivo a obrir o credit rirdordinario de trezentos contos de réis (300:0005000). A Assembléa Legislativa do Estado decreta e en sancciono a Le!' seguinte:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a abrir o credito ex- traordinario de trezentos contos de réis (300:000$000). para occorrer ás, des- pêsas dererrentes do ultimo movimento subversivo.
+**Art. 1°** - Fica o Poder Executivo autorizado a abrir o credito extraordinario de trezentos contos de réis (300:000$000). para occorrer ás, despêsas dererrentes do ultimo movimento subversivo.
 
 **Art. 2.°** - Revogain-se as disposições em contrario.. Palacio da Redempção, en João Pessôa, 21 de dezembro de 1935, 47° da Proclamaçã, da Republica, ARGEMIRO DE FIGUEIREDO Isidro Gomes da Silva

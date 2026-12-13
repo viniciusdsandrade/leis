@@ -45,13 +45,13 @@ Palácio do Governo do Estado de Rondônia, em 8 de dezembro de 2020, 133° da R
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 08/12/2020, às 18:15, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16740171&infra\_s… 1/2
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014944966 e o código CRC 5EBFBC75.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014944966 e o código CRC 5EBFBC75.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.465984/2020-82 SEI nº 0014944966
 

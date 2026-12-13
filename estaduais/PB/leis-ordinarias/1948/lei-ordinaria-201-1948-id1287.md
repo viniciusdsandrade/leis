@@ -21,7 +21,7 @@ LEI N° 201, DE 9 DE NOVEMBRO DE 1948 Autoriza o Govêrno de Estade a construir 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govérno do Estado autori- zado a construir um prédio em terreno doado pela Prefeitu ra, destinado à Cadeia Pública da cidade de Cuité.
+**Art. 18** - Fica o Govérno do Estado autorizado a construir um prédio em terreno doado pela Prefeitu ra, destinado à Cadeia Pública da cidade de Cuité.
 
 **Art. 28** - Para ocorrer às despesas com a presente Lei fica o Govêrno do Estado autorizado a abrir o crédito de cem n11 cruzeiros (@ 100.000,00 ).
 

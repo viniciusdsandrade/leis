@@ -23,13 +23,13 @@ O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decre
 
 Artigo lQ - Fica aprova do nos têrmos dos anexos I e II, desta Lei o reman ejamen to de dotaçõ es orçam entári as progra madas no orçam ento para o exerc ício financ eiro de 1990, confor me disci pli- na o artigo 170, inciso I, da Const ituiçã o do Estado .
 
-Artigo 2Q - Fica o Poder Execu tivo autori zado a pro- ceder o Reman ejamen to de Dotaç ões Orçam entári as com a finali dade de ajusta r a despe sa de pesso al dos Õrgão s da Admin istraçã o Direta e regul arizar o pagam ento do impos to sobre operaç ões financ eiras junto ao Banco do Brasi l no presen te exerc ício.
+Artigo 2Q - Fica o Poder Execu tivo autori zado a proceder o Reman ejamen to de Dotaç ões Orçam entári as com a finali dade de ajusta r a despe sa de pesso al dos Õrgão s da Admin istraçã o Direta e regul arizar o pagam ento do impos to sobre operaç ões financ eiras junto ao Banco do Brasi l no presen te exerc ício.
 
 Artigo 3Q - Esta Lei entra em vigor na data de sua public ação.
 
 Artigo 4Q - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 21 de dezem bro de 1990; 102Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 21 de dezem bro de 1990; 102Q da Procla mação da Repúb lica.
 
 ,,... s~~rn TARC! SIO DE MIRANDA BUR~~y GOVERNADOR Artur Gonça lves Ribei ro Secre tário da Justiç a /nvs
 
@@ -67,7 +67,7 @@ ANEXO I - SUPLEMENTAÇÃO - ADMINISTRAÇÃO DIRETA DESCENTRALIZADA CR$ 1,00
 
 E s p E c I F I c Aç Ão NATUREZA DA FONTE VALOR CÕDIGO DESPESA
 
-14.200 Gabinete do Planejamento e Ação Governamenta l - Entida- des supervisionad as 14.202 Superintendê ncia de Administração do Meio Ambiente 1377040-2.15 3 Supervisão e Coordenação da Política do Meio Ambiente 3111.01 00 19.178.051,00 3253.00 00 300.000,00
+14.200 Gabinete do Planejamento e Ação Governamenta l - Entidades supervisionad as 14.202 Superintendê ncia de Administração do Meio Ambiente 1377040-2.15 3 Supervisão e Coordenação da Política do Meio Ambiente 3111.01 00 19.178.051,00 3253.00 00 300.000,00
 
 19.200 Secretaria da Administraçã o-Entidades Supervisionad as 19.201 Instituto de Previdência do Estado da Paraíba 1582495-2.00 3 Encargos com Inativos e Pensionistas 3252.00 70 260.000.000,0 0 1582494-2.15 6 Supervisão e Coordenação da Política de Previdência do Estado 3253.00 70 2.100.000,00
 
@@ -83,7 +83,7 @@ E s p E c I F I c Aç Ão NATUREZA DA FONTE VALOR CÕDIGO DESPESA
 
 21.204 Companhia Integrada de Desenvolvime nto Agropecuário da Paraíba
 
-0407021-2.21 1 Supervisão e Coordenação da Política de Fomento à Agro- pecuária 3111.01 01 21.185 • 000 t 00 ~
+0407021-2.21 1 Supervisão e Coordenação da Política de Fomento à Agropecuária 3111.01 01 21.185 • 000 t 00 ~
 
 /
 
@@ -93,7 +93,7 @@ ANEXO I - SUPLEMENTAÇÃO - ADMINISTRAÇÃO DIRETA DESCENTRALIZADA CR$ 1,00 NATU
 
 21.206 Empresa Estadual de Pesquisa Agropecuário da Paraíba 0407021-2.216 Coordenação de Pesquisa Agropecuária 3111. 01 00 4.308.690,00
 
-22.200 Secretaria da Educação e Cultura-Entidades Supervisio- nadas 22.201 Fundação Espaço Cultural da Paraíba 0848247-2.112 Supervisão e Coordenação da Política Cultural 3111.01 01 17.706.733,00 3132.00 01 17.493.268,00
+22.200 Secretaria da Educação e Cultura-Entidades Supervisionadas 22.201 Fundação Espaço Cultural da Paraíba 0848247-2.112 Supervisão e Coordenação da Política Cultural 3111.01 01 17.706.733,00 3132.00 01 17.493.268,00
 
 22.202 Superintendência dos Estádios da Paraíba
 
@@ -113,7 +113,7 @@ ANEXO I - SUPLEMENTAÇÃO - ADMINISTRAÇÃO DIRETA DESCENTRALIZADA CR$ 1,00 NATU
 
 23.206 Companhia de Desenvolv imento de Recursos Minerais da Paraíba Estudos e Aproveitam ento de Recursos Minerais 3111. 01 01 7.700.000, 00 0910292-1 .050
 
-27.200 Secretaria do Trabalho e Serviços Sociais-En tidades Supervisio nadas 27.201 Fundação Estadual do Bem Estar do Menor "Alice de Almeida" Assistênc ia ao Menor 3111. 01 01 56.733.000 ,00 1581483-2 .164 28.200 Secretaria dos Transporte s e Obras-Ent idades Supervi- sionadas 28.201 Departame nto de Estradas de Rodagem Manutençã o e Segurança do Tráfego Rodoviário 3111. 01 00 165.500.00 0,00 1688535-2 .185 Encargos com Inativos e Pensionis tas 3251.00 00 29.000.000 ,00 1582495-2 .003 3252.00 00 4.500.000, 00 '\ /
+27.200 Secretaria do Trabalho e Serviços Sociais-En tidades Supervisio nadas 27.201 Fundação Estadual do Bem Estar do Menor "Alice de Almeida" Assistênc ia ao Menor 3111. 01 01 56.733.000 ,00 1581483-2 .164 28.200 Secretaria dos Transporte s e Obras-Ent idades Supervisionadas 28.201 Departame nto de Estradas de Rodagem Manutençã o e Segurança do Tráfego Rodoviário 3111. 01 00 165.500.00 0,00 1688535-2 .185 Encargos com Inativos e Pensionis tas 3251.00 00 29.000.000 ,00 1582495-2 .003 3252.00 00 4.500.000, 00 '\ /
 
 ANEXO I - SUPLEMENTAÇÃO - ADMINISTRAÇÃO DIRETA DESCENTRALIZADA CR$ 1,00 NATUREZA DA VALOR CÕDI GO E s p E c I F I c Aç Ão DESPESA FONTE
 
@@ -127,7 +127,7 @@ X
 
 ANEXO II - ANULAÇÃO - ADMINISTRAÇÃO DIRETA DESCENTRALIZADA CR$ 1,00 NATUREZA DA E s p E c I F I c Aç Ão DESPESA FONTE VALOR C Õ D I G O
 
-14.200 Gabinete do Planejamento e Ação Governamenta l - Entida- des Supervisionad as 14.202 Superintendê ncia de Administração do Meio Ambiente 1377040-2.15 3 Supervisão e Coordenação da Politica do Meio Ambiente 3111.02 00 500.000,00 3113.00 00 10.000.000,00 3120.00 00 2.000.000,00 3132.00 00 2.500.000,00 3192.00 00 2.500.000,00 4120.00 00 2.000.000,00
+14.200 Gabinete do Planejamento e Ação Governamenta l - Entidades Supervisionad as 14.202 Superintendê ncia de Administração do Meio Ambiente 1377040-2.15 3 Supervisão e Coordenação da Politica do Meio Ambiente 3111.02 00 500.000,00 3113.00 00 10.000.000,00 3120.00 00 2.000.000,00 3132.00 00 2.500.000,00 3192.00 00 2.500.000,00 4120.00 00 2.000.000,00
 
 19.200 Secretaria da Administraçã o-Entidades Supervisionad as 19.201 Instituto de Previdência do Estado da Paraiba 1507021-1. 002 Aquisição de Veiculos 4120.00 70 22.100.000,00
 
@@ -231,7 +231,7 @@ NATUREZA D.''· FONTE 7 A L 0 - C 0 D i G 0 E S P E C - ~ - ' A Ç Ã O \ DESPES
 
 0907021-1 .002 Aquisição de Veículos 4120.00 00 8. 721.000,00
 
-28.200 Secretaria dos Transporte s e Obras-Ent idades Su- pervisiona das 28.201 Departame nto de Estradas de Rodagem 1688537-1 .135 Implantaçã o de Rodovias 4110.00 00 199.000.00 0,00
+28.200 Secretaria dos Transporte s e Obras-Ent idades Supervisiona das 28.201 Departame nto de Estradas de Rodagem 1688537-1 .135 Implantaçã o de Rodovias 4110.00 00 199.000.00 0,00
 
 28.202 Superinten dência de Obras do Plano de Desenvolv i- mento do Estado 1058323-1 .264 Urbanizaçã o de Bairros e Favelas 4110.00 00 6.230.000, 00
 
@@ -259,15 +259,15 @@ NATURE Z;.. D~l.. CODIGO E s p E e I F ~ e A ç • o DESP=s\_:; FOK".'E
 
 14.000 Gabinete do Planejamento e Ação Governamental 14.200 Entidades Supervisionadas
 
-1377040-2.821 Atividades a Cargo da Superintendência de Admi- nistração do Meio Ambiente 3211. 01 00 19.478.051,00
+1377040-2.821 Atividades a Cargo da Superintendência de Administração do Meio Ambiente 3211. 01 00 19.478.051,00
 
-21.000 Secretaria da Agricultura, Irrigação e Abasteci- mento 21. 200 Entidades Supervisionadas
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21. 200 Entidades Supervisionadas
 
 0413066-1.807 Projetos a Cargo da Fundação de Colonização e Desenvolvimento Agrário do Estado da Paraíba 3211.01 01 61. 960. 000, 00
 
 0418111-1. 828 Projetos a Cargo da Empresa de Assistência Técni ca e Extensão Rural 3212.01 01 210.000.000,00
 
-0407021-2.829 Atividades a Cargo da Companhia Integrada de De- senvolvimento Agropecuário do Estado da Paraíba 3212.01 01 21.185.000,00
+0407021-2.829 Atividades a Cargo da Companhia Integrada de Desenvolvimento Agropecuário do Estado da Paraíba 3212.01 01 21.185.000,00
 
 0416096-2.830 Atividades a Cargo das Centrais de Abastecimento da Paraíba S/A 3212.01 00 2.590.000,00
 
@@ -277,9 +277,9 @@ ANEXO I - SUPLEMENTAÇÃO - ADMINISTRAÇÃO DIRETA CRS l,00 NATUREZA DA CÓDIGO 
 
 22.000 Secretaria da Educação e Cultura 22.200 Entidades Supervisionadas 0848247-2.822 Atividades a Cargo da Fundação Espaço Cultural da Paraíba 3211. 01 01 17.706.733,00 3211. 02 01 17.493.268,00
 
-0846228-2.824 Atividades a Cargo da Superintendência dos Está- dios da Paraíba 3211. 01 00 383.860,00
+0846228-2.824 Atividades a Cargo da Superintendência dos Estádios da Paraíba 3211. 01 00 383.860,00
 
-0848247-2.823 Atividades a Cargo da Fundação Casa de José Amé- rico 3211. 01. 00 3.784.000,00 3211. 02 00 204.000,00
+0848247-2.823 Atividades a Cargo da Fundação Casa de José Américo 3211. 01. 00 3.784.000,00 3211. 02 00 204.000,00
 
 0843196-2.811 Atividades a Cargo da Universidade Estadual da Paraíba 3211. 01 00 15.000.000,00 0844205-2.811 Atividades a Cargo da Universidade Estadual da Paraíba 3211. 01 00 190.000.000,00
 
@@ -303,15 +303,15 @@ TOTAL GERAL 999.852.930,00
 
 ANEXO II - ANULAÇÃO - ADMINISTRAÇÃO DIRETA CRS l,00 NATUREZA DA C Ô D I G O p E e I F I e A ç Ão DESPESA FONTE VALOR
 
-14.000 Gabinete do Planejamento e Ação Governamenta l 14.200 Entidades Supervisionad as 1377040-2.82 1 Atividades a Cargo da Superintendê ncia de Admi- nistração do Meio Ambiente 3211. 02 00 7.000.000,00 4311. 01 00 2.000.000,00
+14.000 Gabinete do Planejamento e Ação Governamenta l 14.200 Entidades Supervisionad as 1377040-2.82 1 Atividades a Cargo da Superintendê ncia de Administração do Meio Ambiente 3211. 02 00 7.000.000,00 4311. 01 00 2.000.000,00
 
-21.000 Secretaria da Agricultura, Irrigação e Abasteci- mento 21.101 Gabinete do Secretário
+21.000 Secretaria da Agricultura, Irrigação e Abastecimento 21.101 Gabinete do Secretário
 
 0409040-2.04 2 Supervisão e Coordenação da Política Agrícola 3111. 02 00 1.200.000,00 3120.00 00 700.000,00 4120.00 00 581. 000, 00
 
-0407021-2.21 9 Contribuição ao Fundo de Desenvolvime nto Agrope- cuário do Estado da Paraíba 3214.01 00 120.000,00 3214.02 00 1.662.000,00 4313.00 00 421. 000, 00
+0407021-2.21 9 Contribuição ao Fundo de Desenvolvime nto Agropecuário do Estado da Paraíba 3214.01 00 120.000,00 3214.02 00 1.662.000,00 4313.00 00 421. 000, 00
 
-0414077-2.21 9 Contribuição ao Fundo de Desenvolvime nto Agrope- cuário do Estado da Paraíba 3214.01 00 80.000,00 3214.02 00 1.270.000,00 4313.00 00 118.000,00
+0414077-2.21 9 Contribuição ao Fundo de Desenvolvime nto Agropecuário do Estado da Paraíba 3214.01 00 80.000,00 3214.02 00 1.270.000,00 4313.00 00 118.000,00
 
 ANEXO II - ANULAÇÃO - ADMINISTRAÇÃO DIRETA CR$ 1,00 NATUREZA DA C 0 D I G O E s p E c I F I c A ç Ã o DESPESA FONTE V A L O R
 
@@ -329,19 +329,19 @@ ANEXO II - ANULAÇÃO - ADMINISTRAÇÃO DIRETA CR$ 1,00 NATUREZA DA C 0 D I G O 
 
 ANEXO II - ANULAÇÃO - ADMINISTRAÇÃO DIRETA CR$ 1,00 NATUREZA DA C0DIG O E s p E c I F I c A ç Ão DESPESA FONTE V A L 0 R
 
-0416217 -2.219 Contribu ição ao Fundo de Desenvo lvimento Agrope- cuário do Estado da Paraiba 3214.02 00 174.000, 00
+0416217 -2.219 Contribu ição ao Fundo de Desenvo lvimento Agropecuário do Estado da Paraiba 3214.02 00 174.000, 00
 
-0418110 -2.219 Contribu ição ao Fundo de Desenvo lvimento Agrope- cuário do Estado da Paraiba 3214.01 00 40.000,0 0 3214.02 00 62.000,0 0
+0418110 -2.219 Contribu ição ao Fundo de Desenvo lvimento Agropecuário do Estado da Paraiba 3214.01 00 40.000,0 0 3214.02 00 62.000,0 0
 
-0454296 -2.219 Contribu içaõ ao Fundo de Desenvo lvimento Agrope- cuário do Estado da Paraiba 3214.02 00 295.000, 00
+0454296 -2.219 Contribu içaõ ao Fundo de Desenvo lvimento Agropecuário do Estado da Paraiba 3214.02 00 295.000, 00
 
-0481487 -2.219 Contribu ição ao Fundo de Desenvo lvimento Agrope- cuário do Estado da Paraiba 3214.02 00 550.000, 00 4313.00 00 100.000, 00
+0481487 -2.219 Contribu ição ao Fundo de Desenvo lvimento Agropecuário do Estado da Paraiba 3214.02 00 550.000, 00 4313.00 00 100.000, 00
 
 21.102 Coorden adoria de Abasteci mento 0416095 -1. 015 Confecçã o e Distribu ição de Silos Metálico s 3120.00 01 5.607.00 0,00 3132.00 01 109.330. 000,00
 
-21.200 Entidade s Supervis ionadas 0414078 -2.829 Atividad es a Cargo da Companh ia Integrad a de De- senvolvi mento Agropecu ário\_ da Paraiba 4311.01 00 4.963.00 0,00
+21.200 Entidade s Supervis ionadas 0414078 -2.829 Atividad es a Cargo da Companh ia Integrad a de Desenvolvi mento Agropecu ário\_ da Paraiba 4311.01 00 4.963.00 0,00
 
-0418353 -2.829 Atividad es a Cargo da Companh ia Integrad a de De- senvolvi mento Agropec uário da Paraiba 3212.02 00 23.844.0 00,00 4311.02 00 3.885.00 0,00
+0418353 -2.829 Atividad es a Cargo da Companh ia Integrad a de Desenvolvi mento Agropec uário da Paraiba 3212.02 00 23.844.0 00,00 4311.02 00 3.885.00 0,00
 
 'tffeJ
 
@@ -357,7 +357,7 @@ ANEXO II - ANULAÇÃO - ADMINISTRAÇÃO DIRETA CR$ 1,00 NATUREZA DA FONTE V A L 
 
 084319 6-2.811 Ativida des a Cargo da Univer sidade Estadu al da Paraíba 3211. 02 00 4.000.0 00,00 4311. 01 00 1.200.0 00,00
 
-084420 5-1. 811 Projeto s a Cargo da Univer sidade Estadu al da Pa- raíba 4311. 01 00 3.500.0 00,00 084420 5-2.811 Ativida des a Cargo da Univer sidade Estadu al da Paraíba 3211. 02 00 15.200 .000,00 4311. 01 00 4.800.0 00,00
+084420 5-1. 811 Projeto s a Cargo da Univer sidade Estadu al da Paraíba 4311. 01 00 3.500.0 00,00 084420 5-2.811 Ativida des a Cargo da Univer sidade Estadu al da Paraíba 3211. 02 00 15.200 .000,00 4311. 01 00 4.800.0 00,00
 
 158449 4-2.810 Ativida des a Cargo da Fundaçã o Casa do Estuda nte da Paraíba 3211. 02 00 5.607.0 00,00
 
@@ -379,7 +379,7 @@ Nl>.TUREZA DA CÔDIGO E s p E e I F I e A ç Ão '."JESPESA FONTE V.O..LOR
 
 0204013-1.820 Projetos a Cargo da Superintendência de Obras do Plano de Desenvolvimento do Estado 4311.01 00 40.015.000,00
 
-1582495-2.820 Atividades a Cargo da Superintendência de Obras do Plano de Desenvolvimento do Estado 3211. 01 00 10.000.000,00 31.000 Fundo de Desenvolvimento do Estado da Paraíba 31.101 Recursos sob a Supervisão do Gabinete do Planeja- mento e Ação Governamental
+1582495-2.820 Atividades a Cargo da Superintendência de Obras do Plano de Desenvolvimento do Estado 3211. 01 00 10.000.000,00 31.000 Fundo de Desenvolvimento do Estado da Paraíba 31.101 Recursos sob a Supervisão do Gabinete do Planejamento e Ação Governamental
 
 0709045-1.150 Projetos Especiais de Desenvolvimento Econômico Social 4311. 05 01 352.262.670,00
 

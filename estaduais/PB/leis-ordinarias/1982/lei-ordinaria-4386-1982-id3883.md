@@ -19,11 +19,11 @@ GOVERNO DA PARAIBA
 
 LEI N.° 4.350 , de 14 de de 19 82 maio Reajusta vencimentos, se lários e proventos dos servidores do Poder Fegislativo, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. la - Ficar reajustados, en duas etapas sucessi- vas, a prineira a partir de l2 de julho e a segunda a partir de le de novembro do corrente ano, os níveis de retribuição dos servidores ativos e inativos do Quadro Permanente e quadro Depecial da Secreta- ria do Poder Tecislativo do Estado, observados os critérios e valo- res nenseis estabelecidos nesta Tei e seus anexos: I, II, III, IV,V, VI, VII, VIII, IX.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. la - Ficar reajustados, en duas etapas sucessivas, a prineira a partir de l2 de julho e a segunda a partir de le de novembro do corrente ano, os níveis de retribuição dos servidores ativos e inativos do Quadro Permanente e quadro Depecial da Secretaria do Poder Tecislativo do Estado, observados os critérios e valores nenseis estabelecidos nesta Tei e seus anexos: I, II, III, IV,V, VI, VII, VIII, IX.
 
 **Art. 20** - As Punções Gratificadas, designadas pelos Simbolos PAC-1, FIC-?, TAC-3 e IGA- e FG-1 e FO-3, ficam reajusta das de acordo com os Anexos X e XI.
 
-**Art. 39** - Os proventos da inatividade serão corrigi- dos con base no que perceberem os servidores da ativa, levando-se em consideração a identidade de categoria e/ou a equivalência de fun- ções.
+**Art. 39** - Os proventos da inatividade serão corrigidos con base no que perceberem os servidores da ativa, levando-se em consideração a identidade de categoria e/ou a equivalência de funções.
 
 **Art. 46** - O valor do salário-família, por dependente, sera de Cr$ 504,00 (quinhentos e quatro cruzeiros), a partir de 19 de julho, elevando-se para CR$ 672,00 (seiscentos e setenta e dois cruzeiros), a partir de l2 de novembro.
 
@@ -33,9 +33,9 @@ PUBLICADO NO D. OFICIAL" DESTA DATA Em 12/ sencia / 1982 Sela R. 5,0-2
 
 2. ESTADO DA PARAIBA (cinquenta por cento) a partir de 19 de julho e en 50% (cinquente por cento), a partir de le de novembro do corrente ano.
 
-**Art. 62** - São respeitados todos os direitos e van tegens assegurados aos servidores do Poder Legislativo por Teis e Resoluções anteriores. Parágrafo Unico - Em nenhuma hipótese a remunera- ção dos servidores do Poder Legislativo poderá ultrapassar a que percebe os Deputados Estaduais, observando-se idêntico critério na escala hierárquica entre os cargos de Direção Superior e de servidores de qualquer categoria da Assembléia. decorrentes
+**Art. 62** - São respeitados todos os direitos e van tegens assegurados aos servidores do Poder Legislativo por Teis e Resoluções anteriores. Parágrafo Unico - Em nenhuma hipótese a remuneração dos servidores do Poder Legislativo poderá ultrapassar a que percebe os Deputados Estaduais, observando-se idêntico critério na escala hierárquica entre os cargos de Direção Superior e de servidores de qualquer categoria da Assembléia. decorrentes
 
-**Art. 79** - Para atender aos encargos desta Lei, no exercício en curso, fica o Governador do Estado au- torizado a abrir crédito suplementar de até CR$ 100.000.000,00 (cem milhões de cruzeiros).
+**Art. 79** - Para atender aos encargos desta Lei, no exercício en curso, fica o Governador do Estado autorizado a abrir crédito suplementar de até CR$ 100.000.000,00 (cem milhões de cruzeiros).
 
 **Art. 89** - Esta Foi entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de maio de 1982; 942 da Proclamação da Republica. .ILL ( Tarcísio de Hiranda Burity ) GOVERIADOR Secretário das Finanças
 
@@ -101,7 +101,7 @@ ANEXOS 95.160,00 71.370,00 95.160,00 71.370.00 II 89.600,00 67.200.00 67.200,00 
 
 MES CADIGO CLASSE PL- SAS -900
 
-PL- ANS-601
+PL-ANS-601
 
 76,152,đ0 100.612,00 88.382,00 114.842,00
 

@@ -176,7 +176,7 @@ PETULA PONCIANO NASCIMENTO
 
 **DECLARAÇÃO DE RESPONSABILIDADE DAS INFORMAÇÕES**
 
-Declaro, para os devidos fins, que as informações constantes deste Relatório de Execução Físico-Financeira foram produzidas por este Ministério e que os dados, os demonstrativos e os documentos nele consignados refletem, de forma fidedigna, a situação da execução físico- financeira das ações, dos projetos e das medidas sob sua responsabilidade.
+Declaro, para os devidos fins, que as informações constantes deste Relatório de Execução Físico-Financeira foram produzidas por este Ministério e que os dados, os demonstrativos e os documentos nele consignados refletem, de forma fidedigna, a situação da execução físico-financeira das ações, dos projetos e das medidas sob sua responsabilidade.
 
 Declaro, ainda, que:
 

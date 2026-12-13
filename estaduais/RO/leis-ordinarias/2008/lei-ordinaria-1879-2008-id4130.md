@@ -19,9 +19,9 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1.879, DE 14 DE ABRIL DE 2008. Disciplina a instalação de medidores diversos, na forma que menciona.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO: Faço saber que a Assembléia Legislativa decretou, e eu, nos termos do § 7° do arti- go 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO: Faço saber que a Assembléia Legislativa decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Os medidores de consumo de água, eletricidade e gás, deverão ser ou estar instalados em local visível e de fácil acesso aos consumidores, na parte interna da proprie- dade onde se realiza o consumo.
+**Art. 1°.** Os medidores de consumo de água, eletricidade e gás, deverão ser ou estar instalados em local visível e de fácil acesso aos consumidores, na parte interna da propriedade onde se realiza o consumo.
 
 **Art. 2°.** As concessionárias dos serviços constantes do artigo 1°, dispõem do prazo de 120 (cento e vinte) dias para a instalação, substituição ou transferência dos medidores de consumo instalados em desacordo com esta Lei.
 

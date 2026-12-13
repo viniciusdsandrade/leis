@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA de 19 59 Outubro
 
 LEI N. 2.176 de 19 de Autoriza a concessão de subvenção è Escola Profissio - nal "Pio XII", da cidade de Ser ra Branca, município de S.João do Cariri.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a con ceder à Escola Profissional "Pio XII", da cidade de Serra Branca, município de S. João do Cariri, neste Estado, uma subvenção anu- al na importância de 0$ 48.000,00 (quarenta e oito mil cruzeiros)
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a con ceder à Escola Profissional "Pio XII", da cidade de Serra Branca, município de S. João do Cariri, neste Estado, uma subvenção anual na importância de 0$ 48.000,00 (quarenta e oito mil cruzeiros)
 
 **Art. 22** - Para ocorrer às despesas decorrentes - desta Lei no presente exercício, fica, igualmente, o Poder Execu tivo autorizado a abrir o crédito especial da quantia de Cr$..... 48.000,00 (quarenta e oito mil cruzeiros).
 

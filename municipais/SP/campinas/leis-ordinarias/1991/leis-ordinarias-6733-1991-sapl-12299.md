@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12299"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12299/12299_texto_integral.pdf"
 sha256_fonte: "b9c135eac5998181f99c06f4e11d35a72493646a60e6bbf69a32350ed0b3d7c6"
-sha256_texto: "9371757641d1ac10d7e66feda5642f4805e335c011dc375992b9f8191e850a37"
+sha256_texto: "a588044a3aefbb3e16905781db5db8a01b90f422087b97c5a834285b8be0be30"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA TEN. JURANDIR DELMORE” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA TEN. JURANDIR DELMORE”, a Rua 05 do Jd Adhemar de Barros, com início na Rua 07 e término na Rua 12 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA TEN. JURANDIR DELMORE”, a Rua 05 do Jd Adhemar de Barros, com início na Rua 07 e término na Rua 12 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Novembro de 1991
 

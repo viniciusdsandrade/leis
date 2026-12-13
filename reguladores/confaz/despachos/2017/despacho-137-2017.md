@@ -274,7 +274,7 @@ Os exemplos apresentados a seguir ilustram possíveis arquivos XML montados a pa
 &lt;Valor>200,00&lt;/Valor>  
 &lt;ProdutosServicos>  
 &lt;Produto>  
-&lt;Descricao>GuaranÃ¡&lt;/Descricao>  
+&lt;Descricao>Guaraná&lt;/Descricao>  
 &lt;Codigo>1234&lt;/Codigo>  
 &lt;CodigoTipo>GTIN&lt;/CodigoTipo>  
 &lt;Quantidade>30,00&lt;/Quantidade>  

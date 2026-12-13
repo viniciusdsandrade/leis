@@ -22,7 +22,7 @@ a) no máximo, até 60 (sessenta) dias após o encerramento do semestre, para as
 
 b) no máximo, até 120 (cento e vinte) dias do encerramento do semestre, para as demonstrações levantadas em dezembro de cada ano, observado o disposto no parágrafo 3° do artigo 133 da Lei n° 6.404,de 15.12.76. 3. As instituições habilitadas a operar a preços fixos, na forma do regulamento
 
-anexo à Resolução n° 366, de 09.04.76, devem continuar observando o prazo previsto no artigo 18 do citado regulamento. 4. As disposições de que trata este normativo aplicam-se, também, às demonstra- ções relativas ao semestre encerrado em 30.06.80, excetuando-se somente a obrigatoriedade da publicação do parecer do auditor independente, para aquelas instituições que optaram pela revisão limitada das mencionadas demonstrações, na forma estabelecida pelo Instituto dos Auditores Independentes do Brasil, conforme seu Comunicado, de 27.06.80. D.O.U. 26.08.80 Brasília (DF), 22 de agosto de 1980 DEPARTAMENTO DO MERCADO DE CAPITAIS Iran Siqueira Lima —Chefe
+anexo à Resolução n° 366, de 09.04.76, devem continuar observando o prazo previsto no artigo 18 do citado regulamento. 4. As disposições de que trata este normativo aplicam-se, também, às demonstrações relativas ao semestre encerrado em 30.06.80, excetuando-se somente a obrigatoriedade da publicação do parecer do auditor independente, para aquelas instituições que optaram pela revisão limitada das mencionadas demonstrações, na forma estabelecida pelo Instituto dos Auditores Independentes do Brasil, conforme seu Comunicado, de 27.06.80. D.O.U. 26.08.80 Brasília (DF), 22 de agosto de 1980 DEPARTAMENTO DO MERCADO DE CAPITAIS Iran Siqueira Lima —Chefe
 
 Este texto não susbstitui o publicado no DOU e no Sisbacen.
 

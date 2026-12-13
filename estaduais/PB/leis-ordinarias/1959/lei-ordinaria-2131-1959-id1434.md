@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA de 19 59
 
 LEI N. 2.131, de 14 de Ma10 Concede auxílio e dá outras providências. Ó Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conce der um auxílio até (r$ 200.000,00 (duzentos mil cruzeiros) ao Comi tê Estudantil da Paraíba Pró VII Festival Mundial da Juventude , destinado ao custeio de despêsas da delegação estudantil paraiba- na àquele conclave artístico-cultural.
+**Art. 12** - Fica o Poder Executivo autorizado a conce der um auxílio até (r$ 200.000,00 (duzentos mil cruzeiros) ao Comi tê Estudantil da Paraíba Pró VII Festival Mundial da Juventude , destinado ao custeio de despêsas da delegação estudantil paraibana àquele conclave artístico-cultural.
 
-**Art. 2º** - Para ocorrer ao dispêndio decorrente des- ta lei, fica aberto, pela Secretaria de Educação e Cultura, o cré dito especial da importância referida no artigo lº.
+**Art. 2º** - Para ocorrer ao dispêndio decorrente desta lei, fica aberto, pela Secretaria de Educação e Cultura, o cré dito especial da importância referida no artigo lº.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíbar em João Peg soa, 14 de Maio de 1959; T12 da Proclamação da República. зони
 

@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/53281DBBB333BAEA032589D00046571E?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/53281DBBB333BAEA032589D00046571E?OpenDocument"
 sha256_fonte: "6769338bf17170f3c731e9b398e626c4f48844fbfa3060119522c47f989e1dbf"
-sha256_texto: "a9e3249460988072a0eb323731538e5567b913725ac892bc1369d7b83db29131"
+sha256_texto: "b58b7b676483db00a4bd992d67408449519d20bb84a26c86331545de00b6de04"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -45,7 +45,7 @@ IV - parceria com cooperativas de catadores ou organizações da sociedade civil
 
 **§ 3º** Tanto as intervenções como os atos previstos nesta Lei estarão condicionados à obtenção das devidas licenças ambientais junto aos órgãos competentes.
 
-**Art. 3º** Os recursos necessários para a implantação das ações elencadas nesta Lei deverão ser prioritariamente de origem de parceria público- privada.
+**Art. 3º** Os recursos necessários para a implantação das ações elencadas nesta Lei deverão ser prioritariamente de origem de parceria público-privada.
 
 **Art. 4º** O Poder Executivo regulamentará a presente Lei no que couber e for necessário à sua efetiva aplicação.
 

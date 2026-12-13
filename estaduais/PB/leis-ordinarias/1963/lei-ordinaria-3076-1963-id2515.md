@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.076 , de 19 de de 19 63 Setembro Autoriza o Govêrno do Estado a conceder pensão mensal é viúva do ex-soldado da Polícia Militar do Estado, Wal- demar Gonçalves Peres.
+LEI N.° 3.076 , de 19 de de 19 63 Setembro Autoriza o Govêrno do Estado a conceder pensão mensal é viúva do ex-soldado da Polícia Militar do Estado, Waldemar Gonçalves Peres.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conceder u ma pensão mensal de Cr $ 3.000, 00 (três mil cruzeiros) em favor da viúva Ma- ria do Socôrro Queiroz Gonçalves. Ar. t 29 - Fica, ainda, o Govêrno do Estado autorizado a a - brir o crédito especial para o cumprimento da presente Lei, no corrente exercí cio.
+**Art. 19** - Fica o Govêrno do Estado autorizado a conceder u ma pensão mensal de Cr $ 3.000, 00 (três mil cruzeiros) em favor da viúva Maria do Socôrro Queiroz Gonçalves. Ar. t 29 - Fica, ainda, o Govêrno do Estado autorizado a a - brir o crédito especial para o cumprimento da presente Lei, no corrente exercí cio.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,19 de Setembro de 1963; 75º da Proclamação da República.
+**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,19 de Setembro de 1963; 75º da Proclamação da República.

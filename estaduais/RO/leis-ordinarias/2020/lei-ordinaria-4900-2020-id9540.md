@@ -45,11 +45,11 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 REALIZAR 14.011.26.782.2106.1386 INFRAESTRUTURA DA 3390 0228 17.480.729,00 MALHA VIÁRIA 3390 0628 28.000.000,00 TOTAL R$ 45.480.729,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015039794 e o código CRC C8858C7F.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015039794 e o código CRC C8858C7F.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.392164/2020-15 SEI nº 0015039794
 

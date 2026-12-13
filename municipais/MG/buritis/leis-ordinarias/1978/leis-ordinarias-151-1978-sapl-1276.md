@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/1276"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/85/text"
 sha256_fonte: "80ce297e0d8b3b00c1ae27096945dd8d2a9a22115e12e4949f724a93de440be4"
-sha256_texto: "a0149da85c18b2dcd09f8ca17d09430e4c1bd333b8c1e969f6e2d2411a6daf7b"
+sha256_texto: "8a268c217f3f065125920a9a3b971947ba729fa040a43d57b444faee67b5f31b"
 capturado_em_fonte: "2026-10-27T20:51:34.088131-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica a Prefeitura Municipal de Buritis, autorizada a doar ao Estado de Minas Ger
 
 Art. 3º.
 
-Fica igualmente autorizado a fazer convenio com o Es- tado de Minas Gerais, para contrução dos Mini-Postos, podendo para tanto representar o Município em qualquer órgão necessário para Convênio.
+Fica igualmente autorizado a fazer convenio com o Estado de Minas Gerais, para contrução dos Mini-Postos, podendo para tanto representar o Município em qualquer órgão necessário para Convênio.
 
 
 Art. 3º.

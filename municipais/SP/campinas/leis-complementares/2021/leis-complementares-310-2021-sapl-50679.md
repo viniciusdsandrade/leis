@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50679"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50679/50679_texto_integral.pdf"
 sha256_fonte: "8d0b53a4bd863259a26a8e516219005ca709f8fb536f1d12b7f4174be66e5413"
-sha256_texto: "874f2428346ed39fa0ce580bc337574f002e9a5b7a9d02f40a7897b666739c04"
+sha256_texto: "4bcfb308beb6c7ce06e14b065c5446ca415546e8acc0469f8108d728dced4d07"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 6º** O não cumprimento do disposto nesta Lei Complementar sujeitará:
 
-I - a empresa concessionária ou permissionária de energia elétrica a multa de 100 (cem) Unidades Fiscais de Campinas - UFICs por notifi cação que deixar de realizar;
+I - a empresa concessionária ou permissionária de energia elétrica a multa de 100 (cem) Unidades Fiscais de Campinas - UFICs por notificação que deixar de realizar;
 
 II - a empresa que utiliza os postes da concessionária ou permissionária de energia elétrica para suporte de seus cabeamentos a multa de 150 (cento e cinquenta) UFICs, se, depois de notificada, não realizar a manutenção de seus fios, cabos e/ou petrechos.
 

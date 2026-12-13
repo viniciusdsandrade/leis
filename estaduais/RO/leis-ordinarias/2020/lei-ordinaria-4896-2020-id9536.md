@@ -39,11 +39,11 @@ Fonte Código Especificação Despesa de Valor Recurso FUNDO DE INVESTIMENTO 24.
 
 PECUÁRIA LEITEIRA DO ESTADO - FUNDO PROLEITE PROMOVER A CADEIA 19.017.20.608.2004.1087 PRODUTIVA DO 3390 0640 24.725,00 AGRONEGÓCIO LEITE TOTAL R$ 24.725,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 04/12/2020, às 13:46, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015023065 e o código CRC F18DF01E.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015023065 e o código CRC F18DF01E.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.421898/2020-19 SEI nº 0015023065
 

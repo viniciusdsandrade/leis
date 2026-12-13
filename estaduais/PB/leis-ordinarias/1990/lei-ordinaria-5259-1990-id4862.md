@@ -21,13 +21,13 @@ GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 259 , de l:6 de abril de 19 90
 
-Denomina de Dr. HUMBERTO NÓBREGA o atual Centro de Saúde de Cruz das Armas, e dá ou- tras providências .
+Denomina de Dr. HUMBERTO NÓBREGA o atual Centro de Saúde de Cruz das Armas, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica denominado de "Dr. HUMBERTO NÓBREGA" o atual Centro de Saúde de Cruz das Armas, nesta Capital.
 
-**Art. 29** - Esta lei entra em vigor na data de sua publi- cação, revogadas as disposições em contrário.
+**Art. 29** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 1990; 1029 da Proclamação da República.
 

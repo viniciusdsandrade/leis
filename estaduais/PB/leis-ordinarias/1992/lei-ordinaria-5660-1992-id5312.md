@@ -17,17 +17,17 @@ lt GOVERNO DA P ARA1BA
 
 LEI N. 0 5.660 , de 21 de outubro de 19 92
 
-Reconhece de Utilidade Pública a "Ca- sa do Menor DANIEL COMBONI" com sede e foro na cidade de Santa Rita, neste Estado e dá outras providências.
+Reconhece de Utilidade Pública a "Casa do Menor DANIEL COMBONI" com sede e foro na cidade de Santa Rita, neste Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Casa do Menor "DANIEL COMBONI", com sede e foro na cidade de San- ta Rita, no Estado da Paraíba.
+Art. lQ - Fica reconhecida de Utilidade Pública a Casa do Menor "DANIEL COMBONI", com sede e foro na cidade de Santa Rita, no Estado da Paraíba.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 27 de outubro de 1992; 104Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 27 de outubro de 1992; 104Q da Proclamação da República.
 
 GOVERNADOR
 

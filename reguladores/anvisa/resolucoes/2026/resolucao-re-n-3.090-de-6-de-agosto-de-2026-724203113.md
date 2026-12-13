@@ -924,7 +924,7 @@ EXPANSOR TEXTURIZADO COM VALVULA REMOTA REFERENCIA 207XX-XXX e 208XX-XXX
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Válvula Cardíaca Mecânica Masters Series Rotável Aórtica
+Válvula Cardíaca Mecânica Masters Series™ Rotável Aórtica
 
 25351.188216/2008-02 / 10332340230
 
@@ -954,7 +954,7 @@ Válvula Cardíaca Mecânica Masters Series Rotável Mitral
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 1563722259
 
-Válvula Cardíaca Mecânica Masters Series Rotável Aórtica
+Válvula Cardíaca Mecânica Masters Series™ Rotável Aórtica
 
 25351.188216/2008-02 / 10332340230
 
@@ -1086,13 +1086,13 @@ Sistema de Recuperação/ Aspiração Flowtriever
 
 80239 - MATERIAL - Alteração de registro - Aprovação requerida - Composição química/matéria-prima / 1617240257
 
-Kit Introdutor Brilliant Hidrofílico (completo)
+Kit Introdutor Brilliant™ Hidrofílico (completo)
 
 25351.105814/2026-28 / 80102519429
 
 80132 - MATERIAL - Retificação - Correção pela EMPRESA / 0767176260
 
-Kit Introdutor Brilliant Nitinol (completo)
+Kit Introdutor Brilliant™ Nitinol (completo)
 
 25351.105768/2026-67 / 80102519428
 
@@ -1104,7 +1104,7 @@ Máquina Coração-Pulmão Essenz
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 0384327265
 
-Kit Introdutor Brilliant Aço Inoxidável (completo)
+Kit Introdutor Brilliant™ Aço Inoxidável (completo)
 
 25351.105815/2026-72 / 80102519430
 

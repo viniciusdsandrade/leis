@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7555"
 data: 2013-10-24
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DOS DEFICIENTES FÍSICOS DE JOQUIM GOMES &#8211; ADEFIJOG, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO DOS DEFICIENTES FÍSICOS DE JOQUIM GOMES – ADEFIJOG, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/662"

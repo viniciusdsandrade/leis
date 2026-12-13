@@ -31,6 +31,6 @@ DESTA : A in 301 10 , 66
 
 - 2 - mente, pela Secretaria das Finanças e o Banco do Estado da Paraíba, res peitados os limites dos recursos provenientes, em cada caso, de fontes ex ternas, nacionais ou estrangeiras, e será executado depois de discutido e aprovado pelo Conselho do Secretariado.
 
-**Art. 39** - Nas operações à vista, observadas as nor mas bancárias em vigor, os órgãos e entidades de que trata a presente lei poderão emitir ordens de pagamento, respeitadas as disponibilidades de saque constantes do cronograma de desembolso estabelecido, por anteci- pação do processo de empenho.
+**Art. 39** - Nas operações à vista, observadas as nor mas bancárias em vigor, os órgãos e entidades de que trata a presente lei poderão emitir ordens de pagamento, respeitadas as disponibilidades de saque constantes do cronograma de desembolso estabelecido, por antecipação do processo de empenho.
 
-**Art. 49** - O Poder Executivo, no prazo de 60 (ses- senta) dias, regulamentará a presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Esado da Paraíba, em João de 1965; 788 da Proclamação da Repúbli Pessoa, 25 de outubro ca.
+**Art. 49** - O Poder Executivo, no prazo de 60 (sessenta) dias, regulamentará a presente lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Esado da Paraíba, em João de 1965; 788 da Proclamação da Repúbli Pessoa, 25 de outubro ca.

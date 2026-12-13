@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151949
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151949/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151949"
-sha256_texto: "e76832264102847ae58ae0c056d7b95a1a6b91bbc95a22ba4a943f7e0efe165b"
+sha256_texto: "de0044062922bc8cf770470bcedd0b3fb79ea30649e8988e81d91e1120b2893c"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -100,7 +100,7 @@ Decreto nº 7.574, de 29 de setembro de 2011, e no art. 19 da Instrução Normat
 
 legais, além do salário devido e pago diretamente pelo empregador, como contraprestação do serviço, as gorjetas que receber.
 
-§ 2o As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
+§ 2o As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017)
 
 Lei nº 8.212, de 24 de julho de 1991
 
@@ -122,7 +122,7 @@ III - para o contribuinte individual: a remuneração auferida em uma ou mais em
 
 V - as importâncias recebidas a título de:
 
-m) importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado o seu pagamento em dinheiro, e diárias para viagem; e (Redação dada pelo Decreto nº 10.410, de 2020) Instrução Normativa RFB nº 2.110, de 17 de outubro de 2022:
+m) importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado o seu pagamento em dinheiro, e diárias para viagem; e (Redação dada pelo Decreto nº 10.410, de 2020) Instrução Normativa RFB nº 2.110, de 17 de outubro de 2022:
 
 **Art. 3º** São segurados obrigatórios da Previdência Social as pessoas físicas que exercem atividade remunerada abrangida pelo RGPS na qualidade de:
 
@@ -144,7 +144,7 @@ empregado ou ao contribuinte individual, observado o disposto no art. 34. (CLT, 
 
 VIII - as diárias para viagens, observado o disposto no § 2º; (CLT, art. 457, § 2º; Lei nº 8.212, de 1991, art. 28, § 9º, alínea "h"; e Regulamento da Previdência Social, de 1999, art. 214, § 9º, inciso V, alínea "m")
 
-**§ 2º** Até 10 de novembro de 2017, deverá ser observado, em relação às parcelas a que se referem os incisos VII, VIII, XVI e XXX do caput, que a não incidência aplica- se apenas:
+**§ 2º** Até 10 de novembro de 2017, deverá ser observado, em relação às parcelas a que se referem os incisos VII, VIII, XVI e XXX do caput, que a não incidência aplica-se apenas:
 
 II - às diárias para viagens que não excederem a 50% (cinquenta por cento) da remuneração mensal do empregado, ressalvado o disposto no inciso XXVIII do caput; (Lei nº 8.212, de 1991, art. 28, § 9º, alínea "h", até alteração da CLT, art. 457,
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 07 de abril de
 
-DECRETO LEGISLATIVO Nº 945 DE 02 DE ABRIL DE 2025 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Sr. Márcio André Oliveira Brito​.
+DECRETO LEGISLATIVO Nº 945 DE 02 DE ABRIL DE 2025 Dispõe sobre a concessão de Título de Cidadão Piauiense ao Sr. Márcio André Oliveira Brito.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos do artigo 27, inciso V, alínea “g” do Regimento Interno, aprovou e eu, em obediência ao contido no art. 19, do mesmo Regimento, promulgo o seguinte:
 
@@ -45,7 +45,7 @@ Senhor Márcio André Oliveira Brito,
 
 Tenho a satisfação de comunicar a Vossa Senhoria, que acolhendo proposição do Deputado Oliveira Neto, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 945, de 02 de abril de 2025, em reconhecimento aos relevantes serviços prestados à comunidade piauiense, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

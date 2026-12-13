@@ -21,9 +21,9 @@ Dá novos valore s aos níveis de ven cimento das Catego rias Funcio nais do Gru
 
 O GOVER NADOR DO ESTADO DA PARAÍB A: Paço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte lei:
 
-Art. lQ - Os níveis de vencim ento das catego rias Fug cionai s do Grupo Serviço s de Saúde e Assist ência, código SSA-10 00,do Institu to de Previd ência do Estado da Paraíba -IPEP, autarq uia vincu- lada à Secret aria da Admin istraçã o, passam a ter, a partir de lQ de fevere iro de 1990, os valore s consta ntes do Anexo Onico, Tabela s l a 3, a esta lei.
+Art. lQ - Os níveis de vencim ento das catego rias Fug cionai s do Grupo Serviço s de Saúde e Assist ência, código SSA-10 00,do Institu to de Previd ência do Estado da Paraíba -IPEP, autarq uia vinculada à Secret aria da Admin istraçã o, passam a ter, a partir de lQ de fevere iro de 1990, os valore s consta ntes do Anexo Onico, Tabela s l a 3, a esta lei.
 
-Art. 2Q - Esta lei entra em vigor na data de sua pu- blicaçã o.
+Art. 2Q - Esta lei entra em vigor na data de sua publicaçã o.
 
 Art. 3Q - Revoga m-se as dispos ições em contrá rio.
 

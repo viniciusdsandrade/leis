@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36176"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36176/36176_texto_integral.pdf"
 sha256_fonte: "c590296b4fc7bf24d34c1938db1158bbfd03656d97d6c244c5ca5666c665fd1d"
-sha256_texto: "71bbdf67742cd4c6f42c0ec832ee5cc6c070f781ff77342f20e7f82501fdee3f"
+sha256_texto: "8c9b7b59fe7e69f37daee12b3ebc38ac27597f11cd32376dd174289f5c264168"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-30"
 
 - 30 / 11/2011 Pg 25
 
-DECRETO LEGISLATIVO N° 3390, DE 29 DE NOVEMBRO DE 2011. CONCEDE DIPLOMA DE MERITO HERBERT DE SOUZA. - 1 AMIC - AMIGOS DA CRIANCA - CENTRO ESPIRITA FE BANOR A Câmara Municipal aprovou e eu, Pedro Sernüm, sou Presidente, promulgo o seguin- te Decreto Legislativo:
+DECRETO LEGISLATIVO N° 3390, DE 29 DE NOVEMBRO DE 2011. CONCEDE DIPLOMA DE MERITO HERBERT DE SOUZA. - 1 AMIC - AMIGOS DA CRIANCA - CENTRO ESPIRITA FE BANOR A Câmara Municipal aprovou e eu, Pedro Sernüm, sou Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°** - Fica concedido Diploma de Mérito Herbert de Souza - Betinho -, a AMIC • Amigos da Criança - Centro Espirita Fé e Amor, pelos relevantes serviços prestados ao Município de Campinas na área do voluntariado. Art, 2ª - Ao Centro homenageado será entregue diploma, conforme especificações do rtigo 17 da Resolução n° 717, de 16 de dezembro de 1999 7.5 - As despesas decorrentes do cumprimento deste Decreto Legislativo correr r conta des verhas própries da Secretaria da Câmara Municipal, consignadas orçamento vigente, suplementadas se necessário.
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.196, de 26 de setembro de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -35,33 +33,33 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 2**o Para os efeitos desta Lei, entende-se por:
 
-PROFISSIONAIS DA EDUCAÇÃO: profissionais que exercem a docência e as atividades de suporte pedagógico direto à docência;
+I - PROFISSIONAIS DA EDUCAÇÃO: profissionais que exercem a docência e as atividades de suporte pedagógico direto à docência;
 
-REDE PÚBLICA ESTADUAL DE ENSINO: complexo de instituições e órgãos que, sob a orientação normativa da Administração Pública Estadual e a coordenação da Secretaria de Estado da Educação, realizem atividades educativas, integrantes de um processo construído através da participação da comunidade escolar, pais, outros agentes educacionais e representações da sociedade civil.
+II - REDE PÚBLICA ESTADUAL DE ENSINO: complexo de instituições e órgãos que, sob a orientação normativa da Administração Pública Estadual e a coordenação da Secretaria de Estado da Educação, realizem atividades educativas, integrantes de um processo construído através da participação da comunidade escolar, pais, outros agentes educacionais e representações da sociedade civil.
 
 #### CAPÍTULO I — DOS PRINCÍPIOS BÁSICOS
 
 **Art. 3**o São adotados, no Magistério Público Estadual, os seguintes princípios básicos:
 
-promoção da educação, visando ao pleno desenvolvimento da pessoa e seu preparo para o exercício da cidadania;
+I - promoção da educação, visando ao pleno desenvolvimento da pessoa e seu preparo para o exercício da cidadania;
 
-profissionalização, entendida como dedicação ao Magistério, consciência dos princípios morais, formação adequada e atualização constante;
+II - profissionalização, entendida como dedicação ao Magistério, consciência dos princípios morais, formação adequada e atualização constante;
 
-respeito à liberdade e apreço à tolerância;
+III - respeito à liberdade e apreço à tolerância;
 
-pluralismo de idéias e de concepções pedagógicas;
+IV - pluralismo de idéias e de concepções pedagógicas;
 
-valorização dos profissionais da educação, mediante instituição de Plano de Cargo e Carreira, e remuneração compatível com o grau de qualificação profissional;
+V - valorização dos profissionais da educação, mediante instituição de Plano de Cargo e Carreira, e remuneração compatível com o grau de qualificação profissional;
 
-participação na gestão democrática do sistema de ensino.
+VI - participação na gestão democrática do sistema de ensino.
 
 #### CAPÍTULO II — DA ESTRUTURA DO QUADRO DO MAGISTÉRIO
 
 **Art. 4o** O Quadro de Pessoal do Magistério Público Estadual é constituído de:
 
-cargo único de Professor, estruturado em sistema de carreira, segundo o nível de habilitação ou titulação;
+I - cargo único de Professor, estruturado em sistema de carreira, segundo o nível de habilitação ou titulação;
 
-funções gratificadas, correspondentes a encargos de direção, chefia ou outros que a lei determinar, atribuídos a servidor efetivo.
+II - funções gratificadas, correspondentes a encargos de direção, chefia ou outros que a lei determinar, atribuídos a servidor efetivo.
 
 **Art. 5**o Compõem ainda o Quadro de Pessoal do Magistério Público Estadual os cargos em extinção do Grupo de Cargos de Especialista em Educação.
 
@@ -99,27 +97,27 @@ funções gratificadas, correspondentes a encargos de direção, chefia ou outro
 
 **§ 3o** Do ato convocatório, obrigatoriamente, constarão:
 
-denominação do órgão responsável pelo concurso;
+I - denominação do órgão responsável pelo concurso;
 
-a denominação do cargo em concurso, os requisitos que o candidato deve preencher, o número de vagas por região de ensino, a jornada de trabalho e a remuneração mensal;
+II - a denominação do cargo em concurso, os requisitos que o candidato deve preencher, o número de vagas por região de ensino, a jornada de trabalho e a remuneração mensal;
 
-as datas de abertura e de encerramento das inscrições e o respectivo valor;
+III - as datas de abertura e de encerramento das inscrições e o respectivo valor;
 
-os locais de inscrição e de realização das provas;
+IV - os locais de inscrição e de realização das provas;
 
-relação dos documentos a serem apresentados no ato da inscrição e por ocasião da realização das provas;
+V - relação dos documentos a serem apresentados no ato da inscrição e por ocasião da realização das provas;
 
-os programas das matérias sobre as quais versarão as provas;
+VI - os programas das matérias sobre as quais versarão as provas;
 
-a indicação dos títulos que serão recebidos e avaliados;
+VII - a indicação dos títulos que serão recebidos e avaliados;
 
-a pontuação das provas e dos títulos;
+VIII - a pontuação das provas e dos títulos;
 
-a forma de avaliação do resultado final;
+IX - a forma de avaliação do resultado final;
 
-prazo para interpolação de recurso;
+X - prazo para interpolação de recurso;
 
-critérios para provimento do cargo.
+XI - critérios para provimento do cargo.
 
 **§ 4o** Não se abrirá novo concurso para áreas ou disciplinas, que apresentarem candidatos aprovados em concurso anterior, cujo prazo de validade não tenha expirado.
 
@@ -129,15 +127,15 @@ critérios para provimento do cargo.
 
 **Art. 15.** A vacância do cargo do Magistério Público Estadual decorrerá de:
 
-exoneração;
+I - exoneração;
 
-demissão;
+II - demissão;
 
-aposentadoria;
+III - aposentadoria;
 
-posse em outro cargo inacumulável;
+IV - posse em outro cargo inacumulável;
 
-falecimento.
+V - falecimento.
 
 **Art. 16.** A vacância ocorrerá na data do fato ou da publicação do ato previsto no artigo anterior.
 
@@ -157,15 +155,15 @@ falecimento.
 
 **Art. 18.** Os profissionais da educação, para o desempenho de suas atividades, serão movimentados e / ou distribuídos por:
 
-lotação;
+I - lotação;
 
-designação;
+II - designação;
 
-remoção;
+III - remoção;
 
-substituição;
+IV - substituição;
 
-cedência.
+V - cedência.
 
 **Art. 19.** Os profissionais da educação deverão ser, exclusivamente, lotados em unidades escolares ou em órgãos do sistema público estadual de educação.
 
@@ -211,11 +209,11 @@ V - remoção.
 
 **Art. 27.** A remoção pode ser feita:
 
-de ofício;
+I - de ofício;
 
-a pedido;
+II - a pedido;
 
-por permuta.
+III - por permuta.
 
 **Art. 28.** A remoção de ofício far-se-á tendo em vista a justificada conveniência da administração, por decisão do Secretário de Estado da Educação.
 
@@ -223,21 +221,21 @@ por permuta.
 
 **Art. 30.** No caso de remoção a pedido, quando o número de vagas for inferior ao de pleitos formulados, adotar-se-á a seguinte escala de prioridade:
 
-comprovar, mediante laudo da Perícia Médica do Estado:
+I - comprovar, mediante laudo da Perícia Médica do Estado:
 
 **a)** impossibilidade de permanecer na localidade em que estiver servindo;
 
 **b)** necessidade de acompanhar cônjuge ou companheiro(a) ou dependente enfermo, em tratamento de saúde prolongado, que só possa ser feito na localidade para onde requer a remoção;
 
-comprovar a necessidade de acompanhar o cônjuge ou companheiro(a) para outra localidade;
+II - comprovar a necessidade de acompanhar o cônjuge ou companheiro(a) para outra localidade;
 
-maior distância entre o local de residência e do trabalho;
+III - maior distância entre o local de residência e do trabalho;
 
-maior tempo de serviço no magistério estadual;
+IV - maior tempo de serviço no magistério estadual;
 
-mais de 2 (dois) anos de exercício em localidade de difícil lotação;
+V - mais de 2 (dois) anos de exercício em localidade de difícil lotação;
 
-maior idade cronológica.
+VI - maior idade cronológica.
 
 **Art. 31.** Poderá haver remoção por permuta, desde que ambos os interessados a tenham pleiteado por escrito e sejam possuidores da mesma habilitação e da mesma jornada de trabalho.
 
@@ -295,11 +293,11 @@ maior idade cronológica.
 
 **Art. 43.** O profissional da educação, lotado em unidade escolar considerada de difícil lotação, perceberá, sem prejuízo do subsídio do cargo de provimento efetivo, gratificação no valor de R$ 100,00 (cem reais), que será atribuída por ato do Secretário de Estado da Educação, na ocorrência de uma ou mais das seguintes hipóteses:
 
-inexistência de profissionais da educação que atendam às necessidades do sistema de ensino, na localidade onde está inserida a Escola, quando houver necessidade de deslocamento de recursos humanos, de um município para o outro;
+I - inexistência de profissionais da educação que atendam às necessidades do sistema de ensino, na localidade onde está inserida a Escola, quando houver necessidade de deslocamento de recursos humanos, de um município para o outro;
 
-escassez ou inexistência de transporte, principalmente no horário do início e término das aulas;
+II - escassez ou inexistência de transporte, principalmente no horário do início e término das aulas;
 
-distância considerável do perímetro urbano.
+III - distância considerável do perímetro urbano.
 
 **Parágrafo único. VETADO**
 
@@ -323,9 +321,9 @@ distância considerável do perímetro urbano.
 
 **Art. 47.** A Gestão Democrática do Ensino Público Estadual dar-se-á pela participação da comunidade nas decisões e encaminhamentos, fortalecendo a vigência da cidadania, garantindo-se:
 
-eleição direta para Conselhos Escolares, órgão máximo em nível da escola;
+I - eleição direta para Conselhos Escolares, órgão máximo em nível da escola;
 
-eleição direta para gestores escolares com a participação dos segmentos da comunidade escolar, conforme Lei Estadual.
+II - eleição direta para gestores escolares com a participação dos segmentos da comunidade escolar, conforme Lei Estadual.
 
 **§ 1o** Todos os segmentos existentes na comunidade escolar deverão estar representados no Conselho Escolar, assegurada a proporcionalidade de 50% (cinqüenta por cento) para pais e alunos e 50% (cinqüenta por cento) para membros do magistério e servidores.
 
@@ -339,33 +337,33 @@ eleição direta para gestores escolares com a participação dos segmentos da c
 
 **Art. 50.** São direitos dos profissionais da educação:
 
-piso salarial profissional na forma de subsídio, estabelecido em Lei;
+I - piso salarial profissional na forma de subsídio, estabelecido em Lei;
 
-remuneração, de acordo com o maior nível de habilitação ou titulação adquirida associada à jornada de trabalho, estabelecidos em Lei, independentemente do nível ou série em que atue;
+II - remuneração, de acordo com o maior nível de habilitação ou titulação adquirida associada à jornada de trabalho, estabelecidos em Lei, independentemente do nível ou série em que atue;
 
-participação em cursos para qualificação profissional;
+III - participação em cursos para qualificação profissional;
 
-igualdade de tratamento para efeitos didáticos, pedagógicos, de remuneração e proventos;
+IV - igualdade de tratamento para efeitos didáticos, pedagógicos, de remuneração e proventos;
 
 ##### Seção I — Dos Direitos Especiais
 
 **Art. 51.** São direitos especiais dos profissionais da educação:
 
-receber remuneração pecuniária por participação em comissões especialíssimas, incumbidas de tarefas específicas e por tempo determinado, reconhecida a necessidade e oficializada pelo Secretário de Estado de Educação;
+I - receber remuneração pecuniária por participação em comissões especialíssimas, incumbidas de tarefas específicas e por tempo determinado, reconhecida a necessidade e oficializada pelo Secretário de Estado de Educação;
 
-ministrar aulas remuneradas em cursos de atualização, aperfeiçoamento e especialização, propostos pela Secretaria de Estado da Educação, desde que sejam possuidores da habilitação/titulação devida;
+II - ministrar aulas remuneradas em cursos de atualização, aperfeiçoamento e especialização, propostos pela Secretaria de Estado da Educação, desde que sejam possuidores da habilitação/titulação devida;
 
-inadmissibilidade do cometimento de qualquer tarefa que não integre o elenco de atribuições do cargo ocupado;
+III - inadmissibilidade do cometimento de qualquer tarefa que não integre o elenco de atribuições do cargo ocupado;
 
-liberdade de associação sindical;
+IV - liberdade de associação sindical;
 
-participação nas decisões de políticas pedagógicas, de qualificação profissional e planejamento educacional;
+V - participação nas decisões de políticas pedagógicas, de qualificação profissional e planejamento educacional;
 
-condições de trabalho que permitam o desenvolvimento da tarefa pedagógica, garantindo padrão de qualidade;
+VI - condições de trabalho que permitam o desenvolvimento da tarefa pedagógica, garantindo padrão de qualidade;
 
-incentivos financeiros e de outra ordem, para a publicação de trabalhos de conteúdo técnico-pedagógico, considerados relevantes por órgãos do Sistema Estadual de Educação;
+VII - incentivos financeiros e de outra ordem, para a publicação de trabalhos de conteúdo técnico-pedagógico, considerados relevantes por órgãos do Sistema Estadual de Educação;
 
-participar dos organismos colegiados, construindo a Gestão Democrática da Educação em todos os níveis da Rede Estadual de Ensino.
+VIII - participar dos organismos colegiados, construindo a Gestão Democrática da Educação em todos os níveis da Rede Estadual de Ensino.
 
 **§ 1o** Somente poderão funcionar simultaneamente 03 (três) comissões especialíssimas, instituídas com prazo não superior a 03 (três ) meses, podendo ser prorrogado uma única vez, por igual período, constituídas no máximo por 06 (seis) integrantes, que perceberão 50% (cinqüenta por cento) sobre o subsídio correspondente à jornada de trabalho do profissional da educação durante o tempo de funcionamento da comissão.
 
@@ -411,13 +409,13 @@ participar dos organismos colegiados, construindo a Gestão Democrática da Educ
 
 **Art. 63.** A autorização especial de afastamento, respeitada a conveniência da Secretaria de Estado da Educação, será concedida ao profissional da educação efetivo e estável, nos seguintes casos:
 
-integrar comissão especial de trabalho, estudo e pesquisa, para desenvolvimento de projetos específicos do setor educacional, ou desempenhar atividades no campo da educação, por proposição fundamentada da autoridade competente;
+I - integrar comissão especial de trabalho, estudo e pesquisa, para desenvolvimento de projetos específicos do setor educacional, ou desempenhar atividades no campo da educação, por proposição fundamentada da autoridade competente;
 
-participar de congressos, simpósios ou outras promoções similares, desde que referentes à Educação e ao Magistério, e promovidas por instituições reconhecidas e credenciadas;
+II - participar de congressos, simpósios ou outras promoções similares, desde que referentes à Educação e ao Magistério, e promovidas por instituições reconhecidas e credenciadas;
 
-ministrar cursos que atendam à programação da Secretaria de Estado da Educação;
+III - ministrar cursos que atendam à programação da Secretaria de Estado da Educação;
 
-participar de cursos de aperfeiçoamento, habilitação, especialização, mestrado e doutorado, conquanto esses cursos se relacionem com a função de Magistério, atendam ao interesse do ensino oficial do Estado e sejam ministrados por instituições de ensino superior reconhecidas e credenciadas.
+IV - participar de cursos de aperfeiçoamento, habilitação, especialização, mestrado e doutorado, conquanto esses cursos se relacionem com a função de Magistério, atendam ao interesse do ensino oficial do Estado e sejam ministrados por instituições de ensino superior reconhecidas e credenciadas.
 
 **§ 1o** Os atos de autorização especial são de competência do Secretário de Estado da Educação, quando o evento ocorrer no próprio país, e neles deverão constar o objeto e o período de afastamento.
 
@@ -459,93 +457,93 @@ participar de cursos de aperfeiçoamento, habilitação, especialização, mestr
 
 **Art. 71.** São deveres dos profissionais da educação:
 
-observar as normas legais e regulamentares;
+I - observar as normas legais e regulamentares;
 
-manter conduta compatível com a moralidade administrativa;
+II - manter conduta compatível com a moralidade administrativa;
 
-exercer com zelo e dedicação as atribuições do cargo;
+III - exercer com zelo e dedicação as atribuições do cargo;
 
-ser assíduo e pontual ao serviço;
+IV - ser assíduo e pontual ao serviço;
 
-contribuir na elaboração e execução da proposta pedagógica;
+V - contribuir na elaboração e execução da proposta pedagógica;
 
-participar de cursos planejados e oferecidos pelo sistema de ensino, com vistas à capacitação profissional;
+VI - participar de cursos planejados e oferecidos pelo sistema de ensino, com vistas à capacitação profissional;
 
-contribuir para efetivação da Gestão Democrática da Educação, fortalecendo os instrumentos mediadores dessa política, com ênfase nos organismos colegiados em todos os níveis da rede pública de ensino;
+VII - contribuir para efetivação da Gestão Democrática da Educação, fortalecendo os instrumentos mediadores dessa política, com ênfase nos organismos colegiados em todos os níveis da rede pública de ensino;
 
-utilizar processos didático-pedagógicos que acompanhem o progresso científico da educação e sugerir medidas para o aperfeiçoamento dos serviços educacionais;
+VIII - utilizar processos didático-pedagógicos que acompanhem o progresso científico da educação e sugerir medidas para o aperfeiçoamento dos serviços educacionais;
 
-manifestar-se solidário, cooperando com a comunidade escolar e a da localidade, sempre que a situação o exigir.
+IX - manifestar-se solidário, cooperando com a comunidade escolar e a da localidade, sempre que a situação o exigir.
 
 ##### Seção II — Dos Preceitos Éticos Especiais
 
 **Art. 72.** Constituem-se em preceitos éticos próprios do Magistério:
 
-zelar pelo cumprimento dos princípios educacionais estabelecidos;
+I - zelar pelo cumprimento dos princípios educacionais estabelecidos;
 
-zelar pelo respeito à igualdade de direitos quanto às diferenças sócio-econômicas, de raça, sexo, credo religioso e convicção política ou filosófica;
+II - zelar pelo respeito à igualdade de direitos quanto às diferenças sócio-econômicas, de raça, sexo, credo religioso e convicção política ou filosófica;
 
-respeitar o pluralismo de idéias e concepções pedagógicas;
+III - respeitar o pluralismo de idéias e concepções pedagógicas;
 
-respeitar a dignidade do aluno e sua personalidade em formação;
+IV - respeitar a dignidade do aluno e sua personalidade em formação;
 
-guardar sigilo profissional;
+V - guardar sigilo profissional;
 
-zelar pela defesa dos direitos profissionais e pela dignidade da classe.
+VI - zelar pela defesa dos direitos profissionais e pela dignidade da classe.
 
 ##### Seção III — Das Proibições
 
 **Art. 73.** Ao profissional da educação é proibido:
 
-ausentar-se do serviço durante o expediente, sem prévia autorização do chefe imediato;
+I - ausentar-se do serviço durante o expediente, sem prévia autorização do chefe imediato;
 
-retirar, sem prévia anuência da autoridade competente, qualquer documento ou objeto da repartição;
+II - retirar, sem prévia anuência da autoridade competente, qualquer documento ou objeto da repartição;
 
-recusar fé a documentos públicos;
+III - recusar fé a documentos públicos;
 
-opor resistência injustificada ao andamento de documento e processo ou à execução de serviço;.
+IV - opor resistência injustificada ao andamento de documento e processo ou à execução de serviço;.
 
-promover manifestação de apreço ou desapreço no recinto da repartição;
+V - promover manifestação de apreço ou desapreço no recinto da repartição;
 
-cometer à pessoa estranha à repartição, fora dos casos previstos em Lei, o desempenho de atribuição que seja de sua responsabilidade ou de seu subordinado;
+VI - cometer à pessoa estranha à repartição, fora dos casos previstos em Lei, o desempenho de atribuição que seja de sua responsabilidade ou de seu subordinado;
 
-coagir ou aliciar subordinados no sentido de filiarem-se a associação, profissional ou sindical, ou a partido político;
+VII - coagir ou aliciar subordinados no sentido de filiarem-se a associação, profissional ou sindical, ou a partido político;
 
-valer-se do cargo para lograr proveito pessoal ou de outrem em detrimento da dignidade da função pública;
+VIII - valer-se do cargo para lograr proveito pessoal ou de outrem em detrimento da dignidade da função pública;
 
-participar de gerência ou administração de empresa privada, de sociedade civil, ou exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário;
+IX - participar de gerência ou administração de empresa privada, de sociedade civil, ou exercer o comércio, exceto na qualidade de acionista, cotista ou comanditário;
 
-atuar, como procurador ou intermediário, junto a repartições públicas, salvo quando se tratar de benefícios previdenciários ou assistenciais de parentes até o segundo grau e de cônjuge ou companheiro;
+X - atuar, como procurador ou intermediário, junto a repartições públicas, salvo quando se tratar de benefícios previdenciários ou assistenciais de parentes até o segundo grau e de cônjuge ou companheiro;
 
-receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições;
+XI - receber propina, comissão, presente ou vantagem de qualquer espécie, em razão de suas atribuições;
 
-aceitar comissão, emprego ou pensão de estado estrangeiro;
+XII - aceitar comissão, emprego ou pensão de estado estrangeiro;
 
-praticar usura sob qualquer de suas formas;
+XIII - praticar usura sob qualquer de suas formas;
 
-proceder de forma desidiosa;
+XIV - proceder de forma desidiosa;
 
-utilizar pessoal ou recursos materiais da repartição em serviço ou atividades particulares;
+XV - utilizar pessoal ou recursos materiais da repartição em serviço ou atividades particulares;
 
-cometer a outro servidor atribuições estranhas ao cargo que ocupa, exceto em situações de emergência e transitórias;
+XVI - cometer a outro servidor atribuições estranhas ao cargo que ocupa, exceto em situações de emergência e transitórias;
 
-exercer quaisquer atividades que sejam incompatíveis com o exercício do cargo ou função e com o horário de trabalho;
+XVII - exercer quaisquer atividades que sejam incompatíveis com o exercício do cargo ou função e com o horário de trabalho;
 
-recusar-se a atualizar seus dados cadastrais, quando solicitado.
+XVIII - recusar-se a atualizar seus dados cadastrais, quando solicitado.
 
 **Art. 74.** Não é permitido ao profissional da educação afastar-se da função de magistério, ressalvados os seguintes casos:
 
-afastamento da regência de classe por motivo de doença comprovada por Junta Medica Oficial;
+I - afastamento da regência de classe por motivo de doença comprovada por Junta Medica Oficial;
 
-nomeação para exercício de cargo em comissão ou designação para função de direção ou chefia;
+II - nomeação para exercício de cargo em comissão ou designação para função de direção ou chefia;
 
-freqüentar ou ministrar curso considerado de interesse para o ensino, assim considerado pela Secretaria de Estado da Educação;
+III - freqüentar ou ministrar curso considerado de interesse para o ensino, assim considerado pela Secretaria de Estado da Educação;
 
-participar de palestras, conferências e similares, de interesse da Instituição;
+IV - participar de palestras, conferências e similares, de interesse da Instituição;
 
-participar de grupos de trabalho e comissões com tarefas específicas e tempo determinado;
+V - participar de grupos de trabalho e comissões com tarefas específicas e tempo determinado;
 
-integrar diretoria de entidade de classe do magistério, se eleito regularmente.
+VI - integrar diretoria de entidade de classe do magistério, se eleito regularmente.
 
 **§ 1o** Nos casos especificados nos incisos anteriores, o profissional da educação será afastado sem prejuízo dos seus direitos e vantagens pessoais.
 
@@ -555,11 +553,11 @@ integrar diretoria de entidade de classe do magistério, se eleito regularmente.
 
 **Art. 75.** As faltas ao trabalho são caracterizadas por:
 
-dia letivo;
+I - dia letivo;
 
-hora-aula;
+II - hora-aula;
 
-hora-atividade.
+III - hora-atividade.
 
 **Art. 76.** O profissional da educação, que faltar ao serviço, perderá a remuneração correspondente ao tempo de ausência, salvo por motivo legal ou doença comprovada.
 
@@ -607,15 +605,15 @@ hora-atividade.
 
 **Art. 87.** São penalidades disciplinares:
 
-advertência;
+I - advertência;
 
-suspensão;
+II - suspensão;
 
-demissão;
+III - demissão;
 
-cassação de aposentadoria ou disponibilidade;
+IV - cassação de aposentadoria ou disponibilidade;
 
-destituição de função de confiança.
+V - destituição de função de confiança.
 
 **Art. 88.** Na aplicação das penalidades serão consideradas a natureza e a gravidade da infração cometida, os danos que dela provierem para o serviço público, as circunstâncias agravantes ou atenuantes e os antecedentes funcionais.
 
@@ -633,31 +631,31 @@ destituição de função de confiança.
 
 **Art. 92.** A demissão será aplicada nos seguintes casos:
 
-crime contra a administração pública;
+I - crime contra a administração pública;
 
-abandono de cargo;
+II - abandono de cargo;
 
-inassiduidade habitual;
+III - inassiduidade habitual;
 
-improbidade administrativa;
+IV - improbidade administrativa;
 
-incontinência pública e conduta escandalosa na repartição;
+V - incontinência pública e conduta escandalosa na repartição;
 
-insubordinação grave em serviço;
+VI - insubordinação grave em serviço;
 
-ofensa física, em serviço, a servidor ou a particular, salvo em legítima defesa própria ou de outrem;
+VII - ofensa física, em serviço, a servidor ou a particular, salvo em legítima defesa própria ou de outrem;
 
-aplicação irregular de dinheiro público;
+VIII - aplicação irregular de dinheiro público;
 
-revelação de segredo do qual se tomou ciência em razão do cargo;
+IX - revelação de segredo do qual se tomou ciência em razão do cargo;
 
-lesão aos cofres públicos e dilapidação do patrimônio estadual;
+X - lesão aos cofres públicos e dilapidação do patrimônio estadual;
 
-corrupção;
+XI - corrupção;
 
-acumulação ilegal de cargos, empregos ou funções públicas;
+XII - acumulação ilegal de cargos, empregos ou funções públicas;
 
-transgressão dos incisos VIII a XV do Art. 73.
+XIII - transgressão dos incisos VIII a XV do Art. 73.
 
 **Art. 93.** Verificada, em processo disciplinar, acumulação proibida e provada a boa fé, o profissional da educação optará por um dos cargos.
 
@@ -681,19 +679,19 @@ transgressão dos incisos VIII a XV do Art. 73.
 
 **Art. 100.** As penalidades disciplinares serão aplicadas:
 
-pela autoridade competente para proceder o provimento do cargo ocupado ou que tiver concedido a aposentadoria ou ordenado a disponibilidade;
+I - pela autoridade competente para proceder o provimento do cargo ocupado ou que tiver concedido a aposentadoria ou ordenado a disponibilidade;
 
-pelas autoridades administrativas de hierarquia imediatamente inferior àquela mencionada no inciso anterior, quando se tratar de suspensão superior a 30 (trinta) dias;
+II - pelas autoridades administrativas de hierarquia imediatamente inferior àquela mencionada no inciso anterior, quando se tratar de suspensão superior a 30 (trinta) dias;
 
-pelo chefe da repartição, ou outras autoridades, na forma dos respectivos regimentos ou regulamentos, nos casos de advertência ou de suspensão de até 30 (trinta) dias.
+III - pelo chefe da repartição, ou outras autoridades, na forma dos respectivos regimentos ou regulamentos, nos casos de advertência ou de suspensão de até 30 (trinta) dias.
 
 **Art. 101.** A ação disciplinar prescreverá:
 
-em 05 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade;
+I - em 05 (cinco) anos, quanto às infrações puníveis com demissão, cassação de aposentadoria ou disponibilidade;
 
-em 02 (dois) anos, quanto à suspensão;
+II - em 02 (dois) anos, quanto à suspensão;
 
-em 180 (cento e oitenta) dias, quanto à advertência.
+III - em 180 (cento e oitenta) dias, quanto à advertência.
 
 **§ 1o** O prazo de prescrição começa a correr da data em que se tomou conhecimento do fato.
 
@@ -733,17 +731,17 @@ em 180 (cento e oitenta) dias, quanto à advertência.
 
 **Art. 110.** Na realização da sindicância observar-se-á o seguinte procedimento:
 
-instalação da comissão;
+I - instalação da comissão;
 
-inquirição do autor da representação, havendo, e das testemunhas do fato;
+II - inquirição do autor da representação, havendo, e das testemunhas do fato;
 
-exame dos documentos que possam esclarecer a informação;
+III - exame dos documentos que possam esclarecer a informação;
 
-ouvida do indiciado;
+IV - ouvida do indiciado;
 
-oferecimento de prazo de O5 (cinco) dias ao indiciado para arrolar testemunhas e apresentar provas documentais;
+V - oferecimento de prazo de O5 (cinco) dias ao indiciado para arrolar testemunhas e apresentar provas documentais;
 
-remessa de relatório circunstanciado e conclusivo, à autoridade responsável pela instauração da sindicância.
+VI - remessa de relatório circunstanciado e conclusivo, à autoridade responsável pela instauração da sindicância.
 
 **Art. 111.** Instaurada a sindicância e indiciado o profissional da educação, este será chamado a acompanhar o procedimento, mediante notificação pessoal.
 
@@ -759,11 +757,11 @@ remessa de relatório circunstanciado e conclusivo, à autoridade responsável p
 
 **Art. 114.** Da sindicância poderá resultar:
 
-arquivamento do processo;
+I - arquivamento do processo;
 
-aplicação de penalidade e advertência ou a suspensão até 30 (trinta) dias;
+II - aplicação de penalidade e advertência ou a suspensão até 30 (trinta) dias;
 
-instauração de processo disciplinar.
+III - instauração de processo disciplinar.
 
 #### CAPÍTULO VII — DO PROCESSO DISCIPLINAR
 
@@ -781,11 +779,11 @@ instauração de processo disciplinar.
 
 **Art. 118.** O processo disciplinar compreenderá as fases a saber:
 
-instauração, com publicação do ato que constituir a comissão;
+I - instauração, com publicação do ato que constituir a comissão;
 
-inquérito administrativo, que compreende instrução, defesa e relatório final e conclusivo;
+II - inquérito administrativo, que compreende instrução, defesa e relatório final e conclusivo;
 
-julgamento.
+III - julgamento.
 
 **Art. 119.** O prazo para a conclusão do processo administrativo disciplinar não excederá 60 (sessenta) dias, contados da data da publicação do ato da instalação dos trabalhos da comissão, admitida a sua prorrogação, por igual prazo, quando as circunstâncias o exigirem.
 
@@ -887,9 +885,9 @@ julgamento.
 
 **Art. 140.** Serão assegurados transporte e diárias:
 
-ao profissional da educação convocado para prestar depoimento fora da sede de sua repartição, na condição de testemunha, denunciado ou indiciado;
+I - ao profissional da educação convocado para prestar depoimento fora da sede de sua repartição, na condição de testemunha, denunciado ou indiciado;
 
-aos membros da comissão e ao secretário, quando obrigados a se deslocarem da sede dos trabalhos para a realização de missão essencial ao esclarecimento dos fatos.
+II - aos membros da comissão e ao secretário, quando obrigados a se deslocarem da sede dos trabalhos para a realização de missão essencial ao esclarecimento dos fatos.
 
 ##### Seção III — Da Revisão do Processo
 
@@ -967,22 +965,12 @@ G o v e r n a d o r
 
 Publicada no DOE de 27/09/2000.
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
 
 **ANEXO ÚNICO À LEI N.º 6.196, DE 26 DE SETEMBRO DE 2000.**
 
-| **GRADE DE GRATIFICAÇÃO EDUCAÇÃO ESPECIAL – DOCÊNCIA** |  |  |
-| --- | --- | --- |
-| **JORNADA DE TRABALHO** |  |  |
-| **20 HORAS** |  | **40 HORAS** |
-| 80,00 |  | 160,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRADE DE GRATIFICAÇÃO</strong>                                                                                          <strong>EDUCAÇÃO ESPECIAL – DOCÊNCIA</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>JORNADA DE TRABALHO</strong></p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>20 HORAS</strong> </p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>40 HORAS</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>80,00</p>         <p><br></p>       </td>       <td>         <p><br></p>       </td>       <td>         <p><br></p>         <p>160,00</p>       </td>     </tr>   </tbody> </table>
 
-| **GRADE DE GRATIFICAÇÃO EDUCAÇÃO ESPECIAL – SUPORTE PEDAGÓGICO** |  |
-| --- | --- |
-| **JORNADA DE TRABALHO** |  |
-| **20 HORAS** | **40 HORAS** |
-| 60,00 | 120,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRADE DE GRATIFICAÇÃO</strong>                                                                                          <strong>EDUCAÇÃO ESPECIAL – SUPORTE PEDAGÓGICO</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>JORNADA DE TRABALHO</strong></p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>20 HORAS</strong> </p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>40 HORAS</strong> </p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>60,00</p>         <p><br></p>       </td>       <td>         <p>120,00</p>       </td>     </tr>   </tbody> </table>

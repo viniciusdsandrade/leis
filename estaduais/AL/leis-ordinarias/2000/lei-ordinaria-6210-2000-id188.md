@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.210, de 22 de dezembro de 2000
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -61,11 +59,11 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 I - Órgãos de Direção Superior:
 
-Gabinete do Secretário, integrado por:
+a) Gabinete do Secretário, integrado por:
 
-Subchefia;
+1\. Subchefia;
 
-Adjunto ao Secretário do Gabinete Militar;
+2\. Adjunto ao Secretário do Gabinete Militar;
 
 ► Art. 3º, caput, inciso I, alínea a), itens 1 e 2, com a redação dada pelo art. 1º da Lei Delegada nº 38, de 23 de abril de 2003.
 
@@ -153,7 +151,7 @@ Texto anterior: **“Da Chefia da Casa Militar”**
 
 ► Texto anterior: “O Subchefe da Casa Militar exerce atividades funcionais previstas para Subcomandantes de Organização Militar, com todos os direitos e deveres inerentes ao cargo.”
 
-**Art. 6°** O Adjunto ao Secretário do Gabinete Militar do Governador é o coordena-dor das atividades de relações públicas e de documentação do Secretário do Gabinete Militar do Governador.
+**Art. 6°** O Adjunto ao Secretário do Gabinete Militar do Governador é o coordenador das atividades de relações públicas e de documentação do Secretário do Gabinete Militar do Governador.
 
 ► Art. 6º, caput, com a redação dada pelo art. 1º da Lei Delegada nº 38, de 23 de abril de 2003.
 
@@ -245,8 +243,6 @@ Publicada no DOE de 26/12/00.
 
 Texto consolidado com as modificações introduzidas pela Lei Delegada nº 38, de 23 de abril de 2003.
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -259,13 +255,7 @@ EMBED PBrush
 
 **Quadro de cargos em comissão e funções gratificadas, previstos na Lei nº 6.210, de 22 de dezembro de 2000, redenominados ou não, que integram a estrutura do Gabinete Militar do Governador.**
 
-| **NOVA DENOMINAÇÃO** | **SÍMBOLO** | **DENOMINAÇÃO ANTERIOR** | **QUANT** | **VALOR** |
-| --- | --- | --- | --- | --- |
-| Secretário do Gabinete Militar do Governador | SE-1 | Chefe da Casa Militar | 01 | 6.000,00 |
-| Subchefe do Gabinete Militar do Governador | FG-1 | Subchefe da Casa Militar | 01 | 271,00 |
-| Adjunto ao Secretário do Gabinete Militar | FG-4 | Adjunto ao Chefe da Casa Militar | 01 | 169,00 |
-| Chefe de Seção | FG-3 |  | 04 | 203,00 |
-| Ajudante de Ordens do Governador | FG-4 |  | 02 | 169,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>NOVA DENOMINAÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>DENOMINAÇÃO ANTERIOR</strong></p>       </td>       <td>         <p><strong>QUANT</strong></p>       </td>       <td>         <p><strong>VALOR</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário do Gabinete Militar do Governador</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>Chefe da Casa Militar</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Subchefe do Gabinete Militar do Governador</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>Subchefe da Casa Militar</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Adjunto ao Secretário do Gabinete Militar</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>Adjunto ao Chefe da Casa Militar</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Ajudante de Ordens do Governador</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p><br></p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>
 
 **ANEXO II À LEI N.º 6.210, DE 22 DE DEZEMBRO DE 2000, ACRESCENTADO PELO ART. 3º DA LEI DELEGADA Nº 38, DE 23 DE ABRIL DE 2003.**
 
@@ -273,8 +263,4 @@ EMBED PBrush
 
 **Quadro de funções gratificadas criadas pela Lei Delegada nº 38, de 23 de abril de 2003**
 
-| **CARGO/FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Chefe de Seção | FG-3 | 01 | 203,00 |
-| Ajudante de Ordens do Governador | FG-4 | 01 | 169,00 |
-| Adjunto ao Chefe do Gabinete Militar | FG-4 | 01 | 169,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO/FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>     <tr>       <td>         <p>Ajudante de Ordens do Governador</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>     <tr>       <td>         <p>Adjunto ao Chefe do Gabinete Militar</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>

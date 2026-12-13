@@ -45,7 +45,7 @@ Senhora Adalgisa Carvalho de Moraes Souza,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la que, acolhendo proposição da Deputada Gracinha Mão Santa, a Assembleia Legislativa do Estado do Piauí aprovou com base na Resolução nº 386, de 14 de junho de 2006, atribuir-lhe a Medalha "Petrônio Portela”, materializada através do Decreto Legislativo nº 849, de 30 de abril de 2024, via original anexa, em razão dos relevantes serviços prestados à política, à democracia e ao povo piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

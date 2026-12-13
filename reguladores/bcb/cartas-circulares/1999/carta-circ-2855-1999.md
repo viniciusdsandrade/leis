@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002855
 
 Divulga alteracoes no Regulamento do Mercado de Cambio de Taxas Flutuantes, decorrentes da edicao da Circular n. 2.895, de 2 de junho de 1999.
 
-Levamos ao conhecimento dos interessados que, tendo em vista o disposto na Circular n. 2.895, de 2 de junho de 1999, e com base no art. 4. da Circular n. 1.936, de 15 de abril de 1991, estamos divulgando alteracao ocorrida no titulo 19 - Posicao de Cambio e Li- mite Operacional, do Regulamento do Mercado de Cambio de Taxas Flu- tuantes, instituido pela Resolucao n. 1.552, de 22 de dezembro de 1988.
+Levamos ao conhecimento dos interessados que, tendo em vista o disposto na Circular n. 2.895, de 2 de junho de 1999, e com base no art. 4. da Circular n. 1.936, de 15 de abril de 1991, estamos divulgando alteracao ocorrida no titulo 19 - Posicao de Cambio e Limite Operacional, do Regulamento do Mercado de Cambio de Taxas Flutuantes, instituido pela Resolucao n. 1.552, de 22 de dezembro de 1988.
 
 2. Encontram-se anexas as folhas necessarias a atualizacao do Regulamento do Mercado de Cambio de Taxas Flutuantes - capitulo 2, da Consolidacao das Normas Cambiais.
 

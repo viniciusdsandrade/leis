@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 1.267, de 15 de setembro de 1955• Da nova redaçao ao art. 1º da Lei nº 1.141.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O artigo 1ª da Lei n° 1.141, de 3 de Feve- reiro de 1955, passa a ter a seguinte redação: "Fica o Govêrno do Estado autorizado a doar à Com - panhia Hidro-Elétrica de São Francisco um terreno medindo 10.000 me tros quadrados, encravado no próprio do Estado denominado "Buraqui- nho", para instalação de uma sub-estação abaixadora de corrente elé tricaiẠại.
+**Art. 10** - O artigo 1ª da Lei n° 1.141, de 3 de Fevereiro de 1955, passa a ter a seguinte redação: "Fica o Govêrno do Estado autorizado a doar à Com - panhia Hidro-Elétrica de São Francisco um terreno medindo 10.000 me tros quadrados, encravado no próprio do Estado denominado "Buraqui- nho", para instalação de uma sub-estação abaixadora de corrente elé tricaiẠại.
 
 **Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraiba, em Joao Peg soa, 15 de setembro de 1955; 67º da Proclamação da República. Arå Jen
 

@@ -170,5 +170,3 @@ d) Desenvolvimento da suinocultura .... 1.260,00 ....... 4.410,00
 3.1.4.10 - Seleção e aperfeiçoamento de pessoal........1.924,00..... 4.924,00
 
 TOTAL GERAL ............................................................30.240,00
-
-SEITE \\\*Arabisch 3

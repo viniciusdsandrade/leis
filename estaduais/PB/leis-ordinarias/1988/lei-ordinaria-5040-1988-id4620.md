@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 5.040 , de 21 de de 1988 JUNHO Reconhece de Utilidade Pública a Asso- ciação Beneficente Araçagiense e dá outras providências.
+LEI N.° 5.040 , de 21 de de 1988 JUNHO Reconhece de Utilidade Pública a Associação Beneficente Araçagiense e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIA- ÇÃO BENEFICENTE ARAÇAGIENSE, com sede no Município de Araçagi.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO BENEFICENTE ARAÇAGIENSE, com sede no Município de Araçagi.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publica - ção.
 

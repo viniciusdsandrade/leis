@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/4333"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/1108/text"
 sha256_fonte: "61228c7feadd5be398585e1383b0703f94f9aa9d7621e7a95e9e0a864d4f8b0c"
-sha256_texto: "318abde6f3c4afcb89db018cc9d8b3cae52fd01ca7406e1c0e5b5a30a21b639b"
+sha256_texto: "9079bbfa33643c0cb0c3dfc1c6261d39e7a1180cb0807444898e6966cb05420d"
 capturado_em_fonte: "2026-10-27T22:41:01.109034-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei nº 127, de 20 de dezembro de 1976
 
-Concede abono salarial aos Funcioná­rios ativos e inativos da Prefeitura, da Camara Municipal de Porto Velho e do Departamento Rodoviário Municipal.
+Concede abono salarial aos Funcionários ativos e inativos da Prefeitura, da Camara Municipal de Porto Velho e do Departamento Rodoviário Municipal.
 
 
 O ENG° LUIZ GONZAGA FARIAS FERREIRA, Prefeito Municipal de Porto Velho,  

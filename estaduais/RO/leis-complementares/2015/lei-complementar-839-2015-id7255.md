@@ -57,9 +57,9 @@ AST- 01-30
 
 CORREGEDORIA
 
-ADMINISTRATIVA Presidente da Comissão Per- manente de Sindicância e Pro- DGS-5
+ADMINISTRATIVA Presidente da Comissão Permanente de Sindicância e Pro- DGS-5
 
-cesso Administrativo Discipli- nar Membro da Comissão Perma- nente de Sindicância e Proces-
+cesso Administrativo Disciplinar Membro da Comissão Permanente de Sindicância e Proces-
 
 DGS-6 so Administrativo Disciplinar
 

@@ -99,7 +99,7 @@ c) sua localização territorial, se perto de mananciais ou áreas de preservaç
 
 § 3o Do auto de infração caberá recurso como última administrativa o Conselho de Proteção Ambiental do Estado da Paraíba - COPAM.
 
-**Art. 8o** As. empresas terão um prazo de 120 (cento e vinte dias) para adequarem- se a presente Lei.
+**Art. 8o** As. empresas terão um prazo de 120 (cento e vinte dias) para adequarem-se a presente Lei.
 
 Art 9o Revogam-se as disposições em contrário, em especial a
 

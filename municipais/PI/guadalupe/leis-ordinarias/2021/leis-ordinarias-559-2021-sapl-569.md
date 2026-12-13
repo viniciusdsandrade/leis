@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/569"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/565/text"
 sha256_fonte: "ee0e5aa12d205a6fd34d7ae86e388f524a313aea3f3ac7729a8e8437b1f5e77a"
-sha256_texto: "6637576052566beadf04e695a00ff9ef4efc7ffb36f4b123b68027b8d8570038"
+sha256_texto: "c467c1a21bac50fb16c4a130ef1cb403e9e1168a098ed0f3746c8498f488f81c"
 capturado_em_fonte: "2026-10-28T12:45:40.197378-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -99,7 +99,7 @@ Os servidores demitidos no exercício de 2021, receberão o abono proporcional c
 
 Art. 6º.
 
-Os profissionais da Educação Básica que ingressaram no serviço público durante o ano civil de 2021, terão o abono distribuído proporcionalmente, considerando- se os dias/meses efetivamente trabalhados.
+Os profissionais da Educação Básica que ingressaram no serviço público durante o ano civil de 2021, terão o abono distribuído proporcionalmente, considerando-se os dias/meses efetivamente trabalhados.
 
 
 Art. 7º.

@@ -21,9 +21,9 @@ LEI N.° 3.007 , de 17 de Autoriza o Govêrno do Estado a elevar a subvenção d
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 200. 000, 00 (duzentos mil cruzeiros) anuais, a subvenção concedida ao Ins- tituto Pax, da cidade de Campina Grande.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 200. 000, 00 (duzentos mil cruzeiros) anuais, a subvenção concedida ao Instituto Pax, da cidade de Campina Grande.
 
-**Art. 2º** - Para atender às despesas decorrentes da Presen - te Lei, fica autorizado o Chefe do Executivo a abrir crédito especial, no corren te exercício, até a importância de Cr$ 140. 000, 00 (cento e quarenta mil cruzei- ros).
+**Art. 2º** - Para atender às despesas decorrentes da Presen - te Lei, fica autorizado o Chefe do Executivo a abrir crédito especial, no corren te exercício, até a importância de Cr$ 140. 000, 00 (cento e quarenta mil cruzeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publica - ção revogadas as disposições em contrário Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Abril de 1963 ; 75° da Proclamação da Repúblca. ea
 

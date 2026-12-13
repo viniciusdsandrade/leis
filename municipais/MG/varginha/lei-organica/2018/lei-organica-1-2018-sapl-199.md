@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.varginha.mg.leg.br/norma/199"
 fonte_texto: "https://sapl.varginha.mg.leg.br/media/sapl/public/normajuridica/2018/199/lei_organica_-_2018_-_emendalom05-2020.pdf"
 sha256_fonte: "df393ce47200b49b1a5a7e74c2c56db740bddc80efed65cd817a86378f119ab8"
-sha256_texto: "f0a74980cf68d75c58a1fbe1a6b2a3efc60d8b056ac45cc29e08ca7f18d8cbbe"
+sha256_texto: "4b1fb8a6000ee425b24796679374605d7853fba607400c378f05fec7a304a796"
 baixado_em: "2026-10-15"
 ---
 
@@ -305,7 +305,7 @@ I - a delegação recíproca de atribuições, salvo nos casos previstos nesta
 
 Lei Orgânica;
 
-II - estabelecer culto religioso ou igrejas, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou com seus representantes, relações de dependência ou de aliança, ressalvada, na forma da Lei, a colaboração de interesse público;
+II - estabelecer culto religioso ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou com seus representantes, relações de dependência ou de aliança, ressalvada, na forma da Lei, a colaboração de interesse público;
 
 III - recusar fé a documento público;
 
@@ -317,7 +317,7 @@ V - criar distinções entre brasileiros ou preferências entre si;
 
 VI - subvencionar ou auxiliar, de qualquer modo, com recursos
 
-pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante, quer por qualquer outro meio de comunicação, propaganda político- partidária;
+pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante, quer por qualquer outro meio de comunicação, propaganda político-partidária;
 
 VII - outorgar isenções e anistias fiscais, ou permitir a remissão de dívidas, sem lei específica;
 
@@ -375,7 +375,7 @@ d) livros, jornais periódicos e o papel destinado à sua impressão.
 
 **§ 1°** Sob a Presidência do Vereador que mais recentemente tenha exercido cargo na Mesa ou, na hipótese de inexistir tal situação, do mais votado entre os presentes, os demais vereadores prestarão compromisso e tomarão posse, cabendo ao Presidente prestar o seguinte juramento:
 
-"PROMETO CUMPRIR A CONSTITUIÇÃO FEDERAL, A CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA MUNICIPAL. OBSERVAR AS LEIS, DESEMPENHAR O MANDATO QUE ME FOI CONFIADO E TRABALHAR PELO PROGRESSO DO MUNICÍPIO E BEM- ESTAR DE SEU POVO"
+"PROMETO CUMPRIR A CONSTITUIÇÃO FEDERAL, A CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA MUNICIPAL. OBSERVAR AS LEIS, DESEMPENHAR O MANDATO QUE ME FOI CONFIADO E TRABALHAR PELO PROGRESSO DO MUNICÍPIO E BEM-ESTAR DE SEU POVO"
 
 **§ 2°** Prestado o juramento pelo Presidente, o Secretário que for designado para esse fim fará a chamada nominal de cada Vereador, que declarará:
 
@@ -2119,7 +2119,7 @@ V - Plano Plurianual.
 
 **Parágrafo único.** Os Projetos de que trata este artigo ficarão à disposição das associações durante 30 (trinta) dias, antes das datas fixadas para a sua remessa à Câmara Municipal.
 
-**Art. 163.** A convocação das entidades mencionadas neste capítulo, far- se-á por todos os meios à disposição do Governo Municipal.
+**Art. 163.** A convocação das entidades mencionadas neste capítulo, far-se-á por todos os meios à disposição do Governo Municipal.
 
 ### TÍTULO VI DA ORDEM SOCIAL
 
@@ -2413,7 +2413,7 @@ vigilância, tombamento, desapropriação e de outras formas de acautelamento e 
 
 **§ 2º** Cabe à Administração Pública, na forma da Lei, a gestão de documentação governamental e as providências para franquear sua consulta, a quantos dela necessitem.
 
-**§ 3º** A Lei estabelecerá incentivos para a produção e o conhecimento de bens e valores culturais, elaborando, inclusive, um calendário de eventos artístico- culturais.
+**§ 3º** A Lei estabelecerá incentivos para a produção e o conhecimento de bens e valores culturais, elaborando, inclusive, um calendário de eventos artístico-culturais.
 
 **§ 4º** Os danos e ameaças ao patrimônio cultural, serão punidos na forma da Lei.
 
@@ -2835,7 +2835,7 @@ preciosas e eventos culturais e artísticos.
 
 ### TÍTULO VII DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 1º** O Prefeito, o Presidente da Câmara e os Vereadores, na data de promulgação desta Lei Orgânica, prestarão o compromisso de mantê-la e cumpri- la.
+**Art. 1º** O Prefeito, o Presidente da Câmara e os Vereadores, na data de promulgação desta Lei Orgânica, prestarão o compromisso de mantê-la e cumpri-la.
 
 **Art. 2º** São considerados estáveis, os servidores municipais, que se enquadrarem no artigo 19 do Ato das Disposições Transitórias da Constituição da República.
 

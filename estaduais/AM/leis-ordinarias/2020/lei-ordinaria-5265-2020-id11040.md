@@ -73,7 +73,7 @@ o) arrecadação de ração e doação para animais vítimas de abandono e maus-
 
 p) cuidados com a saúde dos animais domésticos, a importância da vacinação e da castração; e
 
-q) importância da fauna silvestre e o esclarecimento quanto aos prejuízos socioambientais atrelados às questões da posse irresponsável, do comércio ilegal e dos maus- tratos aos animais.
+q) importância da fauna silvestre e o esclarecimento quanto aos prejuízos socioambientais atrelados às questões da posse irresponsável, do comércio ilegal e dos maus-tratos aos animais.
 
 **Parágrafo único.** Para os fins do disposto neste artigo, as escolas poderão estabelecer parceria com Organizações Não Governamentais (ONGs), grupos de proteção animal, Organizações da Sociedade Civil de Interesse Público (OSCIPs), Universidades e órgãos do governo das três esferas de Poder.
 

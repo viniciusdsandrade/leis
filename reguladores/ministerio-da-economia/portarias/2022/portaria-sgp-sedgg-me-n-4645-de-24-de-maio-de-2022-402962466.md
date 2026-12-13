@@ -693,7 +693,7 @@ d) para os benefícios encaminhados ao Tribunal de Contas da União, não apreci
 
 **§ 2º** Para os benefícios registrados pelo Tribunal de Contas da União, a Unidade de Gestão de Pessoas deverá enviar expediente informando sobre a necessidade de revisão do pagamento, no qual deverá conter, necessariamente:
 
-1\. os nomes e números dos CPFs do instituidor e dos beneficiários da pensão;
+1\. os nomes e números dos CPF’s do instituidor e dos beneficiários da pensão;
 
 2\. número de controle dos atos de pessoal nos sistemas e-Pessoal ou Sisac com necessidade de revisão;
 

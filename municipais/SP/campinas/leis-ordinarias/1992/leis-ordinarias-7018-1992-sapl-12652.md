@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12652"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12652/12652_texto_integral.pdf"
 sha256_fonte: "a1324e26d920a1b8bcb25d66401c90c433d506c8a072f2fb20c120d356d966c1"
-sha256_texto: "56cadbc15291236c389107d54af7c85524c0597cf99b10dcf8a7d40d5ea7274b"
+sha256_texto: "b23c52dca54e2d9f7522a5f50c410ac193537f4f11d82b1d3dcb4f87470e92c4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA AYRES BORGHI” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Ayres Borghi” a Rua I da Vila Palmeiras – continuação, com início na Rua A e término da Rua C do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Ayres Borghi” a Rua I da Vila Palmeiras – continuação, com início na Rua A e término da Rua C do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 05 de Junho de 1992
 

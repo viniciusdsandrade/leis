@@ -91,7 +91,7 @@ I - Minimiza\* da participação direta do Estado na economia, como agente produ
 
 II - racionalização, modernização e dinamização da administração pública;
 
-III - descentralização de ações governamentais para os Municípios, inclusive com transferência de recursos patrimoniais, financeiros e humanos, face à nova configuração político- administrativa produzida pela criação de Municípios, os quais deverão ser fortalecidos;
+III - descentralização de ações governamentais para os Municípios, inclusive com transferência de recursos patrimoniais, financeiros e humanos, face à nova configuração político-administrativa produzida pela criação de Municípios, os quais deverão ser fortalecidos;
 
 IV - fortalecimento do investimento público estadual, em particular os voltados para a infra-estrutura econômica básica e para o fomento das atividades produtivas;
 
@@ -245,7 +245,7 @@ c) à cooperação de crédito por antecipação de receita orçamentária.
 
 DISPOSIÇÕES FINAIS
 
-**Art. 26** - Na Lei Orçamentária Anual para 1997 a discriminação da despesa, para os Orçamentos Fiscal e da Seguridade Social, far-se-á por categoria de programação, indicando- se para cada uma:
+**Art. 26** - Na Lei Orçamentária Anual para 1997 a discriminação da despesa, para os Orçamentos Fiscal e da Seguridade Social, far-se-á por categoria de programação, indicando-se para cada uma:
 
 I - Natureza da Despesa, obedecendo a seguinte classificação:
 

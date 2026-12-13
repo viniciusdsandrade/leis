@@ -1778,7 +1778,7 @@ III - contranotificação de auditoria fiscal ou auto de infração emitidos pel
 
 I - as relativas aos benefícios por incapacidade temporária e permanente, parcial ou total, ao auxílio-acidente e ao benefício assistencial da pessoa com deficiência;
 
-II - sobre a análise de invalidez ou deficiência para fins de pensão por morte e auxílio- reclusão;
+II - sobre a análise de invalidez ou deficiência para fins de pensão por morte e auxílio-reclusão;
 
 III - os casos em que a manifestação médico-pericial em sede recursal corrobora a decisão do INSS que indeferiu ou cessou o benefício por incapacidade;
 

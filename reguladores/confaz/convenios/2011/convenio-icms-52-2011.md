@@ -23,7 +23,7 @@ Ratificação Nacional no DOU de 03.08.11, pelo Ato Declaratório 11/11.
 
 Autoriza o Estado de Rondônia não exigir os débitos fiscais decorrentes da anulação do benefício previsto no item 74 do Anexo I da Tabela I do Regulamento do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - RICMS/RO, pelo Decreto nº 15.858, de 26 de abril de 2011.
 
-**O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 142ª reunião ordinária, realizada em ­­Curitiba, PR, no dia 8 de julho de 2011, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+**O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 142ª reunião ordinária, realizada em --Curitiba, PR, no dia 8 de julho de 2011, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 
 C O N V Ê N I O
 

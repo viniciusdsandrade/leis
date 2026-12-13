@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 **Art. 1°.** O artigo 24 e o Anexo VI - Gratificação das Comissões Administrativas, da
 
-Lei Complementar n° 967, de 10 de janeiro de 2018, que "Estabelece a Estrutura Organi- zacional Administrativa e o Quadro Gerencial e de Assessoramento da Assembleia Legis- lativa do Estado e Rondônia", passam a ter as seguintes redações: "Art. 24. Ficam criadas as seguintes Comissões Administrativas, as quais serão re- muneradas através de gratificação específica conforme Anexo VI desta Lei Complemen- tar, nomeadas pelo Deputado Presidente, para realizar atividades específicas no âmbito da administração da Assembleia Legislativa:
+Lei Complementar n° 967, de 10 de janeiro de 2018, que "Estabelece a Estrutura Organizacional Administrativa e o Quadro Gerencial e de Assessoramento da Assembleia Legislativa do Estado e Rondônia", passam a ter as seguintes redações: "Art. 24. Ficam criadas as seguintes Comissões Administrativas, as quais serão remuneradas através de gratificação específica conforme Anexo VI desta Lei Complementar, nomeadas pelo Deputado Presidente, para realizar atividades específicas no âmbito da administração da Assembleia Legislativa:
 
 I - Comissão de Acompanhamento, Fiscalização e Recebimento de Engenharia;
 
@@ -31,17 +31,17 @@ II - Comissão de Recebimento de Materiais e Serviços;
 
 III - Comissão de Acompanhamento, Fiscalização e Recebimento de Publicidade;
 
-IV - Comissão de Acompanhamento, Fiscalização e Recebimento de Estágio e Me- nor Aprendiz; e
+IV - Comissão de Acompanhamento, Fiscalização e Recebimento de Estágio e Menor Aprendiz; e
 
 V - Comissão de Acompanhamento, Fiscalização e Recebimento de Informática.
 
-**§ 1º.** As Comissões do presente artigo serão compostas por três membros efetivos e dois suplentes, estes sem direito a gratificação, que somente atuarão na ausência ou im- pedimento daqueles. Major Amarante 390 Arigolândia Porto VelholRO.
+**§ 1º.** As Comissões do presente artigo serão compostas por três membros efetivos e dois suplentes, estes sem direito a gratificação, que somente atuarão na ausência ou impedimento daqueles. Major Amarante 390 Arigolândia Porto VelholRO.
 
 **§ 2º.** Fica vedado o acúmulo da gratificação que trata este artigo com outras de qualquer espécie que o servidor esteja recebendo.
 
-**§ 3º.** O Presidente da ALE/RO poderá nomear outras Comissões Administrativas, Temporárias, sem remuneração, conforme sua discricionariedade, conveniência e neces- sidade, após análise de cada caso concreto.
+**§ 3º.** O Presidente da ALE/RO poderá nomear outras Comissões Administrativas, Temporárias, sem remuneração, conforme sua discricionariedade, conveniência e necessidade, após análise de cada caso concreto.
 
-ANEXO VI GRATIFICAÇÃO DAS COMISSÕES ADMINSITRATIVAS Comissão Valor Comissão de Acompanhamento, Fiscalização e Recebimento de En- genharia: - Presidente R$ 1.000,00 - Membros Efetivos R$ 800,00 Comissão de Recebimento de Materiais e Serviços: - Presidente R$ 1.000,00 - Membros Efetivos.. 800,00 R$ Comissão de Acompanhamento, Fiscalização e Recebimento de Pu- blicidade: - Presidente.. R$ 1.000,00 - Membros Efetivos. R$ 800,00 Comissão de Acompanhamento, Fiscalização de Informática: - Presidente... R$ 700,00 - Membros Efetivos. R$ 400,00 Comissão de Acompanhamento, Fiscalização e Recebimento de Es- tágio e Menor Aprendiz: - Presidente.. R$ 700,00 - Membros Efetivos R$ 400,00
+ANEXO VI GRATIFICAÇÃO DAS COMISSÕES ADMINSITRATIVAS Comissão Valor Comissão de Acompanhamento, Fiscalização e Recebimento de Engenharia: - Presidente R$ 1.000,00 - Membros Efetivos R$ 800,00 Comissão de Recebimento de Materiais e Serviços: - Presidente R$ 1.000,00 - Membros Efetivos.. 800,00 R$ Comissão de Acompanhamento, Fiscalização e Recebimento de Publicidade: - Presidente.. R$ 1.000,00 - Membros Efetivos. R$ 800,00 Comissão de Acompanhamento, Fiscalização de Informática: - Presidente... R$ 700,00 - Membros Efetivos. R$ 400,00 Comissão de Acompanhamento, Fiscalização e Recebimento de Estágio e Menor Aprendiz: - Presidente.. R$ 700,00 - Membros Efetivos R$ 400,00
 
 **Art. 2°.** Os tópicos X.1, X.2, X.20, e X.21 do Anexo VII da Lei Complementar n° 967, de 2018 e dá outras providências, passam a vigorar com as seguintes redações:
 

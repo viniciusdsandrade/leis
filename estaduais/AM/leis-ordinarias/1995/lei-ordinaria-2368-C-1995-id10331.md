@@ -43,7 +43,7 @@ VII - difundir as políticas sociais básicas assistenciais em caráter supletiv
 
 VIII - dar o devido encaminhamento ás denúncias de violação dos direitos da criança e do adolescente que lhe forem formuladas, controlando e acompanhando e execução das medidas necessárias á sua apuração;
 
-IX - propor, incentivar e acompanhar programas de prevenção e atendimento bio- psico-social ás crianças e adolescentes, nos casos de vítimas de negligência, maus tratos, exploração sexual, tortura, pressão psicológica ou intoxicação por efeitos de entorpecentes e drogas afins;
+IX - propor, incentivar e acompanhar programas de prevenção e atendimento bio-psico-social ás crianças e adolescentes, nos casos de vítimas de negligência, maus tratos, exploração sexual, tortura, pressão psicológica ou intoxicação por efeitos de entorpecentes e drogas afins;
 
 X - oferecer subsídios para a elaboração de legislação atinente aos interesses da criança e do adolescente;
 
@@ -53,7 +53,7 @@ XII - definir a política de captação, administração, controle e a aplicaç�
 
 XIII - aprovar os programas de distribuição e consignações dos repasses administrativos do Fundo Estadual da Criança e do Adolescente, em favor das ações governamentais e não governamentais desenvolvidas no âmbito de suas finalidades;
 
-XIV - estabelecer normas para inscrição das entidades de atendimento, governamentais ou não, que planejam e executam programas de proteção e de cunho sócio- educativos destinados a crianças e adolescentes, mantendo registro das inscrições e de suas alterações;
+XIV - estabelecer normas para inscrição das entidades de atendimento, governamentais ou não, que planejam e executam programas de proteção e de cunho sócio-educativos destinados a crianças e adolescentes, mantendo registro das inscrições e de suas alterações;
 
 XV - aprovar ou alterar o seu Regimento Interno por deliberação de 2/3 (dois terços) de seus membros, no mínimo, cuja vigência e eficácia dependerá de homologação do Chefe do poder Executivo;
 

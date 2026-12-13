@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Fundação de Assistência ao Trabalho e Bem Estar Social " Fernando Barbosa de Melo", neste Estado, com sede e foro na comarca de Olive- dos.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,12 de junho de 1991; 103Q da Proclamação da República.
 

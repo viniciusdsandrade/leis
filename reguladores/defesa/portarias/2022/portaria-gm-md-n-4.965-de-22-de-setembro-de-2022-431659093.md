@@ -77,7 +77,7 @@ II - edição de revista científica na área de Defesa;
 
 III - publicação de artigos em revistas científicas da área de Defesa pelos integrantes do Corpo Permanente e pelos professores do Magistério superior da ESG;
 
-IV - produção de livros, artigos de opinião, análises de conjuntura e reﬂexões sobre temas de interesse da Segurança Internacional, Defesa Nacional e Desenvolvimento Nacional, em proveito próprio ou de outras instituições;
+IV - produção de livros, artigos de opinião, análises de conjuntura e reflexões sobre temas de interesse da Segurança Internacional, Defesa Nacional e Desenvolvimento Nacional, em proveito próprio ou de outras instituições;
 
 V - disponibilização do conhecimento obtido nos eventos organizados com pesquisadores nacionais e internacionais sobre temas de interesse da Segurança Internacional, da Defesa Nacional e do Desenvolvimento Nacional;
 
@@ -257,7 +257,7 @@ c) o Curso é uma parceria da Escola Superior de Guerra - ESG com o Centro de Es
 
 IX - Programa de Extensão Cultural da ESG:
 
-a) o objetivo do PECESG é proporcionar a interação entre a ESG e a comunidade mediante o debate de temas desenvolvidos no âmbito da Escola sobre Defesa, sendo um programa de caráter ﬂexível, integrado por palestras, conferências, painéis e atividades de caráter cultural, social e informativo, atendendo ao interesse da ESG e de outras instituições, associações e organizações a ela relacionadas; e
+a) o objetivo do PECESG é proporcionar a interação entre a ESG e a comunidade mediante o debate de temas desenvolvidos no âmbito da Escola sobre Defesa, sendo um programa de caráter flexível, integrado por palestras, conferências, painéis e atividades de caráter cultural, social e informativo, atendendo ao interesse da ESG e de outras instituições, associações e organizações a ela relacionadas; e
 
 b) o Programa terá até treze atividades, com efetivo planejado de até duzentos e cinquenta estagiários.
 
@@ -495,7 +495,7 @@ V - falta de cooperação nos trabalhos de grupo.
 
 **Parágrafo único.** As demandas de que trata o caput serão detalhadas em instrumento específico a ser definido no ano anterior, com a consequente previsão orçamentária.
 
-**Art. 43.** O ﬂuxo de documentos de responsabilidade da ESG, da Chefia de Educação e Cultura do Estado-Maior Conjunto das Forças e da Administração Central do Ministério da Defesa, previsto no Anexo, deverá ser observado no encaminhamento das informações relativas às atividades de estudo.
+**Art. 43.** O fluxo de documentos de responsabilidade da ESG, da Chefia de Educação e Cultura do Estado-Maior Conjunto das Forças e da Administração Central do Ministério da Defesa, previsto no Anexo, deverá ser observado no encaminhamento das informações relativas às atividades de estudo.
 
 **Art. 44.** A ESG deverá incrementar a cooperação com instituições congêneres, universidades e think tanks nacionais e de outros países e a participação de conferencistas internacionais nos cursos e simpósios por ela promovidos, com o intuito de produzir conhecimento em sua área de atuação, especialmente os relacionados à Segurança Internacional e à Defesa Nacional.
 

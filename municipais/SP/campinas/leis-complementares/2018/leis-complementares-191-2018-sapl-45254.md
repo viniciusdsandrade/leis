@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PARTES DECLARADAS INCON
 fonte: "https://sapl.campinas.sp.leg.br/norma/45254"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45254/45254_texto_integral.pdf"
 sha256_fonte: "16eb4e6efc8c1556e13487d52e1a9cc350ccaf95050890d26573ab01700c8e71"
-sha256_texto: "34354ba593c40de018e2f652c40acc095a2152c894d34a55ad002af66892ab35"
+sha256_texto: "be6b41e0499027e272cfd6cfdbd27a7cb6e82fe6a175321c8c2edb33dbeb7189"
 baixado_em: "2026-10-21"
 ---
 
@@ -247,7 +247,7 @@ DO REGIME DE TRABALHO HOSPITALAR
 
 **Parágrafo único.** Para fins de cálculo do valor devido a título de adicional emergencial e prêmio-produtividade, serão computadas as horas de trabalho efetivamente prestadas, independentemente de o trabalho ocorrer em regime de plantões ou horizontal, equiparando-se os valores devidos em decorrência do trabalho prestado em escala vertical ou horizontal.
 
-**Art. 33.** O médico que trabalhar exclusivamente como hospitalista seguirá as regras de trabalho administrativas, com prioridade de labor de segunda a sexta- feira e descanso remunerado aos finais de semana, fruindo folgas remuneradas por ocasião de feriados e pontos facultativos.
+**Art. 33.** O médico que trabalhar exclusivamente como hospitalista seguirá as regras de trabalho administrativas, com prioridade de labor de segunda a sexta-feira e descanso remunerado aos finais de semana, fruindo folgas remuneradas por ocasião de feriados e pontos facultativos.
 
 **Art. 34.** Os médicos que atuem exclusivamente como hospitalistas possuirão preferência para o desempenho de atividades educacionais tais como preceptoria de campo de estágio e coordenação de programa de residência médica.
 

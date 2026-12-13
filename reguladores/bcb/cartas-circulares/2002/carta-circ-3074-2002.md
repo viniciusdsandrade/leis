@@ -34,7 +34,7 @@ Tendo em vista o disposto na Resolução 3.059, de 20 de dezembro de 2002, e na 
 
 5. O título IMPOSTO DE RENDA, código 8.9.4.10.00-6, destina-se ao registro das parcelas necessárias à constituição de provisão para imposto de renda, bem como dos valores relativos à constituição e baixa de créditos tributários.
 
-6. O título CONTRIBUIÇÃO SOCIAL, código 8.9.4.20.00-3, destina- se ao registro das parcelas necessárias à constituição de provisão para contribuição social, bem como dos valores relativos à constituição e baixa de créditos tributários.
+6. O título CONTRIBUIÇÃO SOCIAL, código 8.9.4.20.00-3, destina-se ao registro das parcelas necessárias à constituição de provisão para contribuição social, bem como dos valores relativos à constituição e baixa de créditos tributários.
 
 7. Fica alterada a denominação do título PROVISÃO PARA IMPOSTO DE RENDA DIFERIDO, código 4.9.4.30.00-2, para PROVISÃO PARA IMPOSTOS E CONTRIBUIÇÕES DIFERIDOS, cuja função passa a ser a de registrar os valores relativos a impostos e contribuições somente pagáveis em períodos posteriores.
 

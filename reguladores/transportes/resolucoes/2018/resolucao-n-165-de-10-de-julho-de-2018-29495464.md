@@ -81,7 +81,7 @@ I. NORSKAN OFFSHORE LTDA (CNPJ nº 04.023.447/0001-37): alteração de estaleiro
 
 I. Resolução CDFMM nº 155, de 23 de março de 2017:
 
-a) CIANPORT CIA NORTE DE NAVEGAÇÃO E PORTOS: suplementação de recursos para a construção de 2 (duas) embarcações do tipo Empurrador Fluvial, com alteração da potência de 3.200 BHP para 4.000 BHP (art. 1º, inciso III), processo nº 50000.123760/2016­-38.
+a) CIANPORT CIA NORTE DE NAVEGAÇÃO E PORTOS: suplementação de recursos para a construção de 2 (duas) embarcações do tipo Empurrador Fluvial, com alteração da potência de 3.200 BHP para 4.000 BHP (art. 1º, inciso III), processo nº 50000.123760/2016-38.
 
 II. Resolução CDFMM nº 156, de 4 de maio de 2017:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/7297"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/7297/7297_texto_integral.pdf"
 sha256_fonte: "cd1d3a8a5e614fe85f66115f85d59a815bae4d3b14edaf993fb4c6604ef6e09d"
-sha256_texto: "d890f90255adf0bf864188907a0907f1875854a7dda7493cc64d552cae3b7a83"
+sha256_texto: "54a5c922f5c6608c81fa0c4680a468fb0f84a93b232bc0da444b747b3da7b52c"
 baixado_em: "2026-10-30"
 ---
 
@@ -55,7 +55,7 @@ IV – A adesão compulsória, aos projetos específicos de pavimentação ou sa
 
 V – A participação das comunidades beneficiadas através das Associações de Moradores e congêneres, no planejamento, controle, gestão e execução do PROMURB e nos projetos específicos no âmbito do PCP ou PCS;
 
-VI – A minimização de custos, através da utilização, sempre que possível, de mão- de-obra comunitária (mutirão).
+VI – A minimização de custos, através da utilização, sempre que possível, de mão-de-obra comunitária (mutirão).
 
 #### CAPÍTULO II – DO PLANEJAMENTO E CONTROLE
 

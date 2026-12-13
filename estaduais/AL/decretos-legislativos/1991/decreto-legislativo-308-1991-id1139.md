@@ -17,17 +17,17 @@ baixado_em: 2026-10-15
 
 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL de 27 de novembro de 1991.
 
-DECRETO LEGISLATIVO Nº 308 OS LIMITES DO FUTURO' DEFINE. MUNICIPIO DENOMINADO SENADOR ARNON AFFONSO DE FARIAS MEL- LO, ATUAL DISTRITO DE PIRA - NHAS.
+DECRETO LEGISLATIVO Nº 308 OS LIMITES DO FUTURO' DEFINE. MUNICIPIO DENOMINADO SENADOR ARNON AFFONSO DE FARIAS MELLO, ATUAL DISTRITO DE PIRA - NHAS.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - Para efeito de apuração dos critérios estabele- cidos nos incisos I,II, III e IV do artigo 2º, da Lei Complemen - tar nº 0l de 27 de março de 1990, ficam estabelecidos os seguin- tes limites e confrontações para áreas territorial e urbana do ' futuro Município denominado Senador Arnon Affonso de Farias Mel- lo, que será desmembrado do Município de Piranhas.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - Para efeito de apuração dos critérios estabelecidos nos incisos I,II, III e IV do artigo 2º, da Lei Complemen - tar nº 0l de 27 de março de 1990, ficam estabelecidos os seguintes limites e confrontações para áreas territorial e urbana do ' futuro Município denominado Senador Arnon Affonso de Farias Mello, que será desmembrado do Município de Piranhas.
 
 I - LIMITE TERRITORIAL
 
-a) AO NORTE: Alto do Facheiro (ponto extremo entre os mu- nicípios de Piranhas, Olho D'Agua do Casado e Inhapí); AO NORDESTE: Município de Inhapí; AO SUDESTE: Município de São José da Tapera (delimita- do pelo Rio Capiá); AO SUL: Município de Piranhas, tendo como ponto extre- mo a Ponte Urucu, na AL-220, da qual em linha reta tem uma distância de 23.8 Km, reflete-se 38º NE, para en - contrar a foz (riacho) Cipó/Capiá; AO SUDOESTE: Município de Olho D'Agua do Casado, tendo' como pontos extremos os acidentes geográficos denomina dos de Riacho do Urucu (em toda sua sinuosidade), Mor- ro Velho e Alto do Facheiro.
+a) AO NORTE: Alto do Facheiro (ponto extremo entre os municípios de Piranhas, Olho D'Agua do Casado e Inhapí); AO NORDESTE: Município de Inhapí; AO SUDESTE: Município de São José da Tapera (delimitado pelo Rio Capiá); AO SUL: Município de Piranhas, tendo como ponto extremo a Ponte Urucu, na AL-220, da qual em linha reta tem uma distância de 23.8 Km, reflete-se 38º NE, para en - contrar a foz (riacho) Cipó/Capiá; AO SUDOESTE: Município de Olho D'Agua do Casado, tendo' como pontos extremos os acidentes geográficos denomina dos de Riacho do Urucu (em toda sua sinuosidade), Morro Velho e Alto do Facheiro.
 
 II - LIMITE URBANO
 
-a) AO NORTE: Povoado Riacho das Pedras com 2.500 metros; AO NORDESTES Riacho das Panelas com 1.800 metros; AO SUL: Fazenda Fortuna com 2.260 metros; AO LESTE: Rio Capiá e o Município de São José da Tape- ra com 3.100 metros; AO OESTE: Riacho das Caraíbas e AL-140, estrada Piau x Inhapí, com 3.450 metros.
+a) AO NORTE: Povoado Riacho das Pedras com 2.500 metros; AO NORDESTES Riacho das Panelas com 1.800 metros; AO SUL: Fazenda Fortuna com 2.260 metros; AO LESTE: Rio Capiá e o Município de São José da Tapera com 3.100 metros; AO OESTE: Riacho das Caraíbas e AL-140, estrada Piau x Inhapí, com 3.450 metros.
 
 - 02-
 

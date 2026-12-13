@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145305
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145305/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145305"
-sha256_texto: "e325254e92b987ad88ab3e3af2f5b36d88ba183970553bdc41485f2a7283e8db"
+sha256_texto: "cdd93c3043fe00b30cdbd50d6c892fd63677199e11b93147f0e9649f885f4027"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98135, de 22 de maio de 2025
@@ -64,7 +64,7 @@ a) As juntas, com exceção das juntas de vedação mecânicas, ou das juntas me
 
 tecido1. 10. Uma vez que as fibras ficam completamente imersas na borracha vulcanizada, trata-se de borracha reforçada com fibras de aramida, não de falso tecido propriamente dito. 11. A Regra 3 b) rege, entre outras, a classificação de obras compostas de matérias diferentes: 3. Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
-b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam- se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação. 12. A junta de vedação é constituída por borracha vulcanizada não endurecida reforçada com fibras de aramida. A borracha é responsável pela vedação e as fibras de aramida aumentam a resistência da borracha. Considerando-se as RGI 1 e 3 b), a junta se classifica na posição 40.16 (“Outras obras de borracha vulcanizada não endurecida”), pela matéria que lhe confere a característica essencial: a borracha. 13. A posição 40.16 se divide em subposições de primeiro nível: 4016.10 - De borracha alveolar
+b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação. 12. A junta de vedação é constituída por borracha vulcanizada não endurecida reforçada com fibras de aramida. A borracha é responsável pela vedação e as fibras de aramida aumentam a resistência da borracha. Considerando-se as RGI 1 e 3 b), a junta se classifica na posição 40.16 (“Outras obras de borracha vulcanizada não endurecida”), pela matéria que lhe confere a característica essencial: a borracha. 13. A posição 40.16 se divide em subposições de primeiro nível: 4016.10 - De borracha alveolar
 
 As Nesh da posição 56.03, que abrange os falsos tecidos, explicam como é o seu processo produtivo:
 

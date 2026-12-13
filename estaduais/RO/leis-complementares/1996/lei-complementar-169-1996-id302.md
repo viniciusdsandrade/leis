@@ -19,13 +19,13 @@ LEI COMPLEMENTAR N° 169 , DE 27 DE DEZEMBRO DE 1996. Institui o Fundo de Modern
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** - Fica instituído na Secretaria de Estado da Fazen- da - SEFAZ, o Fundo de Modernização e Reaparelhamento da Administração Fazendá- ria - FUNRAFAZ, destinado ao atendimento de despesas com a modernização tecnológica, reaparelhamento e fortalecimento da capacidade normativa, gerencial e operacional de suas unidades administrativas.
+**Art. 1°** - Fica instituído na Secretaria de Estado da Fazenda - SEFAZ, o Fundo de Modernização e Reaparelhamento da Administração Fazendária - FUNRAFAZ, destinado ao atendimento de despesas com a modernização tecnológica, reaparelhamento e fortalecimento da capacidade normativa, gerencial e operacional de suas unidades administrativas.
 
-**Parágrafo único** - Para efeitos deste artigo, ficam vedadas a reali- zação de despesas com pessoal.
+**Parágrafo único** - Para efeitos deste artigo, ficam vedadas a realização de despesas com pessoal.
 
 **Art. 2°** - Constituem receitas ao FUNRAFAZ:
 
-I - 100% (cem por cento) dos valores arrecadados, a título de ta- xas, pela efetiva prestação ou disponibilização ao contribuinte, dos serviços próprios da Admi- nistração Fazendária;
+I - 100% (cem por cento) dos valores arrecadados, a título de taxas, pela efetiva prestação ou disponibilização ao contribuinte, dos serviços próprios da Administração Fazendária;
 
 II - transferência à conta no Orçamento do Estado;
 
@@ -43,22 +43,22 @@ V - outros recursos que lhe forem especificamente destinados.
 
 Oficia. Diário Pub'Icado no 1º3663 do dia 274 12 89 C
 
-odo, por Decreto do Poder Executivo, segundo justificada recomendação do Secretário de Es- tado da Fazenda.
+odo, por Decreto do Poder Executivo, segundo justificada recomendação do Secretário de Estado da Fazenda.
 
 **§ 1°** - Em caso de prorrogação, o FUNRAFAZ deverá apresentar, no final dos primeiros 04 (quatro) anos, relatório completo, inclusive os balancetes das receitas e despesas dos 04 (quatro) anos de funcionamento, discriminando todos os investimentos que foram realizados durante o período.
 
 **§ 2°** - Em caso de sua extinção, seus saldos financeiros, apurados nessa data, serão obrigatoriamente recolhidos ao tesouro do Estado, a título de "Receitas Di- versasẠỊ
 
-**Art. 4°** - Compete à Secretaria de Estado da Fazenda prestar su- porte técnico e administrativo ao FUNRAFAZ, sendo também a responsável pela gestão de seus recursos.
+**Art. 4°** - Compete à Secretaria de Estado da Fazenda prestar suporte técnico e administrativo ao FUNRAFAZ, sendo também a responsável pela gestão de seus recursos.
 
-**Art. 5°** - Fica o Poder Executivo autorizado a abrir crédito espe- cial à Secretaria de Estado da Fazenda à conta recursos de que trata o inciso I, do artigo 2° desta Lei Complementar, com vistas à implantação do Fundo.
+**Art. 5°** - Fica o Poder Executivo autorizado a abrir crédito especial à Secretaria de Estado da Fazenda à conta recursos de que trata o inciso I, do artigo 2° desta Lei Complementar, com vistas à implantação do Fundo.
 
-**Art. 6°** - Os recursos do FUNRAFAZ serão aplicados em inves- timento que possibilitem a otimização dos serviços de arrecadação e fiscalização dos tributos estaduais.
+**Art. 6°** - Os recursos do FUNRAFAZ serão aplicados em investimento que possibilitem a otimização dos serviços de arrecadação e fiscalização dos tributos estaduais.
 
-**Art. 7°** - O FUNRAFAZ será administrado por um Conselho De- liberativo, composto por cinco (05) membros, incluindo seu Presidente.
+**Art. 7°** - O FUNRAFAZ será administrado por um Conselho Deliberativo, composto por cinco (05) membros, incluindo seu Presidente.
 
 **Parágrafo único** - VETADO
 
 **Art. 8°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 9°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27, de dezem- bro de 1996, 108° da República. VALDE Covem dE MATOS
+**Art. 9°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27, de dezembro de 1996, 108° da República. VALDE Covem dE MATOS

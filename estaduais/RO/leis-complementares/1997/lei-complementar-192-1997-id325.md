@@ -103,7 +103,7 @@ Art. 11-0 Comandante Geral do Corpo de Bombeiros Militar será um oficial da ati
 
 **Parágrafo único** - Quando a escolha para o cargo de Comandante Geral não recair no oficial mais antigo, o escolhido terá precedência funcional sobre os demais oficiais.
 
-Art. 12-0 Comandante Geral disporá de um oficial ajudante- de-ordens.
+Art. 12-0 Comandante Geral disporá de um oficial ajudante-de-ordens.
 
 Art. 13-0 Estado-Maior Geral é o Órgão de Direção Geral, responsável pelo estudo, planejamento, coordenação, fiscalização e controle de todas as atividades da Corporação, funcionando, ainda, como Órgão Central do sistema de planejamento administrativo e programação orçamentária.
 

@@ -21,15 +21,15 @@ LEI N.° 4.445 , de 07 de de 19 82 dezembro Autoriza instituir a Fun, dação Es
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a insti- tuir a Fundação Estadual de Planejamento Agrícola da Paraiba - CEPA/Pb, vinculada à Secretaria da Agricultura e Abastecimento, a qual se regerá por esta Lei, pelos Estatutos a serem aprovados por Decreto do Governa- dor do Estado e pelas normas de direitos aplicáveis.
+**Art. 19** - Fica o Poder Executivo autorizado a instituir a Fundação Estadual de Planejamento Agrícola da Paraiba - CEPA/Pb, vinculada à Secretaria da Agricultura e Abastecimento, a qual se regerá por esta Lei, pelos Estatutos a serem aprovados por Decreto do Governador do Estado e pelas normas de direitos aplicáveis.
 
-**Art. 20** - A Fundação CEPA/Pb, terá sede e foro jurí- dico na cidade de João Pessoa, atuará en todo o território do Estado da Paraíba, podendo por deliberação da Presidência, estabelecer unidades administrativas de âmbitos regional e municipal.
+**Art. 20** - A Fundação CEPA/Pb, terá sede e foro jurídico na cidade de João Pessoa, atuará en todo o território do Estado da Paraíba, podendo por deliberação da Presidência, estabelecer unidades administrativas de âmbitos regional e municipal.
 
 **Art. 32** - A Fundação CEPA/Pb, gozará de autonomia ad ministrativa e financeira, terá duração por tempo indeterminado e extin guir-se-á nos casos previstos em Lei.
 
 **Art. 42** - Além do Governo do Estado, outros órgãos públicos e/ou privados participarão da instituição da Fundação CEPA/Pb.
 
-**Art. 52** - O objetivo da Fundação CEPA/Pb é exercer as funções de planejamento agricola e de coordenação do Programa de De- senvolvimento Rural Integrado do Estado da Paraíba - PRODERU, bem como aquelas previstas no parágrafo 1º do artigo 60 da Lei nº 3.863 de 29.10.76, competindo-lhe especialmente:
+**Art. 52** - O objetivo da Fundação CEPA/Pb é exercer as funções de planejamento agricola e de coordenação do Programa de Desenvolvimento Rural Integrado do Estado da Paraíba - PRODERU, bem como aquelas previstas no parágrafo 1º do artigo 60 da Lei nº 3.863 de 29.10.76, competindo-lhe especialmente:
 
 ¡ PUBLICADO NO D. OFICIAL DESTA DATA En 10 1 desama 1082 Kuleide
 
@@ -41,9 +41,9 @@ I - Elaborar planos, programas e projetos para o Setor Agrícola, consistente co
 
 II - Realizar diagnósticos integrais e especifi cos das atividades agropecuárias;
 
-III - Formular alternativas de politica, que ser- virão de base para a tomada de decisões pelos órgãos do Setor Pú- blico Agrícola Estadual no que concerne ao desenvolvimento rural;
+III - Formular alternativas de politica, que servirão de base para a tomada de decisões pelos órgãos do Setor Público Agrícola Estadual no que concerne ao desenvolvimento rural;
 
-IV - Realizar pesquisas sócio-econômicas de in- teresse do planejamento agrícola e do desenvolvimento rural inte- grado;
+IV - Realizar pesquisas sócio-econômicas de interesse do planejamento agrícola e do desenvolvimento rural integrado;
 
 V - Articular-se com os órgãos e entidades do Setor Público Agrícola, ou privado, com vista à compatibilização de seus programas e projetos com o planejamento do Estado;
 
@@ -63,17 +63,17 @@ DE 07 DE dezembro DE 1982 4.445
 
 LEI Nº
 
-**§ 19** - A Fundação CEPA/PB exercerá suas ativida des em consonância com as diretrizes do Sistema Estadual de Plane- jamento e conforme as orientações do Sistema Nacional de Planeja - mento Agrícola, coordenado pelo Ministério da Agricultura, com qual se vinculara sistematicamente.
+**§ 19** - A Fundação CEPA/PB exercerá suas ativida des em consonância com as diretrizes do Sistema Estadual de Planejamento e conforme as orientações do Sistema Nacional de Planeja - mento Agrícola, coordenado pelo Ministério da Agricultura, com qual se vinculara sistematicamente.
 
 **Art. 69** - O patrimônio da Fundação CEPA/PB será constituído de:
 
-I - Todo acervo físico, técnico e administrati- vo, bem como saldos financeiros remanescentes da Comissão Estadual de Planejamento Agrícola-CEPA/P3;
+I - Todo acervo físico, técnico e administrativo, bem como saldos financeiros remanescentes da Comissão Estadual de Planejamento Agrícola-CEPA/P3;
 
 II - Bens móveis e imóveis que lhe forem doados;
 
-III - Bens móveis e imóveis adquiridos com recur- sos próprios;
+III - Bens móveis e imóveis adquiridos com recursos próprios;
 
-IV - Doações de órgãos públicos ou privados, na- cionais e estrangeiros.
+IV - Doações de órgãos públicos ou privados, nacionais e estrangeiros.
 
 **§ 10** - O Chefe do Poder Executivo autorizará, no ato constitutivo da Fundação CEPA/PB, a doação dos bens móveis imóveis, que o Estado dará para constituição do seu patrimônio ini cial.
 
@@ -81,9 +81,9 @@ IV - Doações de órgãos públicos ou privados, na- cionais e estrangeiros.
 
 **Art. 7º** - A receita da Fundação CEPA/PB será constituído de:
 
-I - Dotações orçamentárias consignadas no Orça- mento do Estado, além de créditos especiais e suplementares aber - tos em seu favor;
+I - Dotações orçamentárias consignadas no Orçamento do Estado, além de créditos especiais e suplementares aber - tos em seu favor;
 
-II - Recursos provenientes de convênios, contra- tos ou ajustes com entidades de direito público ou privado;
+II - Recursos provenientes de convênios, contratos ou ajustes com entidades de direito público ou privado;
 
 4•
 
@@ -117,7 +117,7 @@ LEI Nº 4.445 DE dezembro DE 1982 DE
 
 **Art. 15** - O orçamento do Estado consignará, anualmente, subvenção destinada ao funcionamento da Fundação CEPA/ /PB.
 
-**Art. 16** - A Fundação CEPA/PB será represen- tada em juízo, ou fora dele, por seu Presidente.
+**Art. 16** - A Fundação CEPA/PB será representada em juízo, ou fora dele, por seu Presidente.
 
 **Art. 17** - A Fundação CEPA/PB submeterá, nualmente, à apreciação do Tribunal de Contas do Estado, balanço ' financeiro de suas atividades, de conformidade com a legislação vi gente e sujeitar-se-a ao controle interno previsto na Lei nº..... nº 3.654/71.
 

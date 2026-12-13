@@ -19,11 +19,11 @@ baixado_em: 2026-10-13
 
 (Publicada no "Diário Oficial" de 23.12.52). """"""""""""
 
-LEI Nº 851, de 9 de dezembro de 1952. Autoriza a abertura do crédito espe- cial de Cr$ 1.370.000,00.
+LEI Nº 851, de 9 de dezembro de 1952. Autoriza a abertura do crédito especial de Cr$ 1.370.000,00.
 
-- 228 - O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Foder Legislativo decreta e eu san- ciono a seguinte Lei:
+- 228 - O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Foder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - É o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 1.370.000,00 (um milhão, trezentos e setenta mil cruzeirco), destinado à aquisição de mobiliário e material didá- tico, para o Colégio Estadual de Campina Grande, assim como à dota - ção dos cargos de Dir tores e Secretários do referido estabelecimen- to.
+**Art. 1º** - É o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 1.370.000,00 (um milhão, trezentos e setenta mil cruzeirco), destinado à aquisição de mobiliário e material didático, para o Colégio Estadual de Campina Grande, assim como à dota - ção dos cargos de Dir tores e Secretários do referido estabelecimento.
 
 **Art. 2º** - O crédito autorizado por esta Lei poderá ter a sua vigência dilatada até o exercício de 1954, revogadas disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 9 de dezembro de 1952; 64% da Proclamaçao da República.
 

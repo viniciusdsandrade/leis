@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igarapava.sp.leg.br/norma/1494"
 fonte_texto: "https://sapl.igarapava.sp.leg.br/media/sapl/public/normajuridica/1990/1494/emenda_da_lei_organica_no_001.1990.pdf"
 sha256_fonte: "c7d071c25d7b0350206cebad2111e11f5344d8a4289ef46df32416e6b9831c22"
-sha256_texto: "9912bb598da109075686d9d5704f73884480883ef3f942f574d91d1097844d79"
+sha256_texto: "d12df040a2d66ee6bfe8546bd706abbd7454332ea6782797a3c596f80ae8240a"
 baixado_em: "2026-10-15"
 ---
 
@@ -18,7 +18,7 @@ baixado_em: "2026-10-15"
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Câmara Municipal de Igarapava LET N° 001/90 PRESIDENTE QUE EMENDA A LEI ORGÂNICA DO MUNICÍPIO DE IGARAPAVA, E DÁ OUTRAS PROVI- DENCIAS ®
+Câmara Municipal de Igarapava LET N° 001/90 PRESIDENTE QUE EMENDA A LEI ORGÂNICA DO MUNICÍPIO DE IGARAPAVA, E DÁ OUTRAS PROVIDENCIAS ®
 
 O Presidente da Câmara Municipal de Igarapava, Es tado de São Paulo, nos termos do artigo 38, $2° , da Lei Orgânica do Município de Igarapava, FAZ SA BER, que a Câmara Municipal APROVOU e eu Sanciono e Promulgo a seguinte Lei: ARTIGO 1º - O Parágrafo 5º do artigo 17, da Lei Orgânica do Município- de Igarapava, passa a vigorar com a seguinte redação: "Artigo 17 -
 

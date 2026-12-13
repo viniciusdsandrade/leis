@@ -40,5 +40,3 @@ Classe: 3 I B25L-11306
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 1

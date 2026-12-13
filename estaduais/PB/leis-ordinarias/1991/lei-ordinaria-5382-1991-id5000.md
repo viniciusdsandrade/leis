@@ -17,7 +17,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.0 5.382 , de 30 de janeiro de 1991
 
-Reconhece de Utilidade Pú- blica o CENTRO DE DESENVOLVIMENTO COMUNITÃRIO DO CONJUNTO TANCREDO NEVES, com sede em João Pessoa.
+Reconhece de Utilidade Pública o CENTRO DE DESENVOLVIMENTO COMUNITÃRIO DO CONJUNTO TANCREDO NEVES, com sede em João Pessoa.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanciono a segumte Lei:
 

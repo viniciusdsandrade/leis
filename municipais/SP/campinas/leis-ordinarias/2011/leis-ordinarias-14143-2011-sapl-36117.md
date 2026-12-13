@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/36117"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36117/36117_texto_integral.pdf"
 sha256_fonte: "d1fe6f4145e50e282064eb330d439ef90dfba5e5edb62a1d14334229aaf73510"
-sha256_texto: "26e570e9f2d3e50de71f909af4393df02a5cf0c3e42a8736f406f958e7869892"
+sha256_texto: "77959fe47ebc342b92cdaf9f97574cdbf33ac31f4ff15690383dd15b043c10b2"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,9 +29,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 § 1°- O endereço eletrônico e o telefone deverão ser divulgados de forma visíveis, próximo ao número do Cadastro Municipal de Condutores do Transporte Coletivo (COTAC) e perto das placas do veículo.
 
-**§ 2º** - O conteúdo deste artigo deverá ser ﬁ xado por intermédio de material adesivo.
+**§ 2º** - O conteúdo deste artigo deverá ser fixado por intermédio de material adesivo.
 
-Art. 2º- A confecção e a ﬁxação dos adesivos informativos no veículo, que dispõe o art.1º, serão de responsabilidade do transportador.
+Art. 2º- A confecção e a fixação dos adesivos informativos no veículo, que dispõe o art.1º, serão de responsabilidade do transportador.
 
 **Art. 3º** - Caberá ao Executivo regulamentar esta Lei em 60 (sessenta) dias.
 

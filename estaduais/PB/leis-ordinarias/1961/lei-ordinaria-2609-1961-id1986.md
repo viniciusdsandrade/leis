@@ -19,11 +19,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.609, de 5 de Dezembro de 1961 Cria na PenitenciCria Podelo do Detido, o e r¿o de de potao .
 
-O Governador do Estado da Paraíba: Pago sabor que o Podor resiolativo decreta e en sancio- no a seguinte Dei:
+O Governador do Estado da Paraíba: Pago sabor que o Podor resiolativo decreta e en sanciono a seguinte Dei:
 
 **Art. 18** - Fica criado no Quadro Perenente do Datado , incluindo entre os isolados de provimento efetivo, o cargo de Ja- pelão, clussificado no Padrão "p", lotado na Fonitonciária "odêlo do Estado.
 
-Art. 2e - É aberto, pola Scoretaria do Intorior e segu- rança Pública, o crédito empecial até d importância de d....... 228.000,00 (duzentos o vinte e oito mil crusciros), pera uten cr a despesa de que trata cota boi.
+Art. 2e - É aberto, pola Scoretaria do Intorior e segurança Pública, o crédito empecial até d importância de d....... 228.000,00 (duzentos o vinte e oito mil crusciros), pera uten cr a despesa de que trata cota boi.
 
 **Art. 32** - Revos das as disposições en contrário, a pre- publica sente hei entrara en vigor na data de sub Palácio do Givêrno do Patado da Paruiba en João Pessoa de Dezembro de 1901; 72) de Proclamação de
 

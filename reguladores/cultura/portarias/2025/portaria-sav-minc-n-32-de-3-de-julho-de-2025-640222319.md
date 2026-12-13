@@ -313,7 +313,7 @@ CNPJ/CPF: \*\*\*.063.176-\*\*
 
 Processo: 01400019749202547
 
-Cidade: TimÃ³teo - MG;
+Cidade: Timóteo - MG;
 
 Valor Aprovado: R$ 227.622,15
 

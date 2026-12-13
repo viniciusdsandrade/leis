@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.º 3.535 , de 18 de de 19 68. Junho Reconhece de utilida- de pública o Instituto "D. João da Ma taiại de Patos.
+LEI N.º 3.535 , de 18 de de 19 68. Junho Reconhece de utilidade pública o Instituto "D. João da Ma taiại de Patos.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

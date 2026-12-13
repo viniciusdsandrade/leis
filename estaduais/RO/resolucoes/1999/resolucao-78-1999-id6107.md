@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 78/99
 
-Denomina "Biraci Lourenço Freitas da Silva" a Sala de Imprensa da As- sembléia Legislativa do Estado de Rondônia.
+Denomina "Biraci Lourenço Freitas da Silva" a Sala de Imprensa da Assembléia Legislativa do Estado de Rondônia.
 
 A ASSKMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNL4, aprovou e eu promulgo a seguinte Resolução:
 

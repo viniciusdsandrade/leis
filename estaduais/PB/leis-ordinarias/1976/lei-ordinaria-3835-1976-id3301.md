@@ -21,7 +21,7 @@ LEI N.° 3.835 , de 14 de Janeiro de 1976 Concede o Fítulo de Cidadão Pa raiba
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-art. 19 - 2 concedido o Título de Cidadão Paraibano ao Sr. POSSO NUI RARID NACAD AL-MICURY, residento na Cidade de Campina Grande e Cônsul Geral da Hepública do Líbano para to- do o Nordeste Prasileiro.
+art. 19 - 2 concedido o Título de Cidadão Paraibano ao Sr. POSSO NUI RARID NACAD AL-MICURY, residento na Cidade de Campina Grande e Cônsul Geral da Hepública do Líbano para todo o Nordeste Prasileiro.
 
 art. 29 - levogadas as disposições eu contrário, es ta Loi entrara em vigor na data de sua publicação. Palácio do Govorno do Estro da Paraíua, em João Pessoa, 14 de janeiro de 1976; 809 da Frocinação da Repúdica.
 

@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - A Orquestra Sinfônica da Paraiba - OSPB, é um órgão vinculado diretamente ao Gabinete do Secretário da Educação e Cultura, com as atribuições que lhe são conferidas nesta lei e em seu regulamento.
 
-§ lQ - A direção da OSPB caberá ao Diretor Ad- ministrativo e ao Diretor Artistice, este também incumbido das atribuições de Regente Titular.
+§ lQ - A direção da OSPB caberá ao Diretor Administrativo e ao Diretor Artistice, este também incumbido das atribuições de Regente Titular.
 
-§ 2Q - Subordinada a OSPB, funcionará a Orques- tra Sinfônica Jovem, composta de no máximo setenta (70) estudan- tes de música, contratados, na forma do art. 3Q, por dois anos , renovável por igual periodo, na condição de estagiários.
+§ 2Q - Subordinada a OSPB, funcionará a Orquestra Sinfônica Jovem, composta de no máximo setenta (70) estudantes de música, contratados, na forma do art. 3Q, por dois anos , renovável por igual periodo, na condição de estagiários.
 
-Art. 2Q - Os servidores da OSPB pertencerão ao qu~ dro permanente do Estado, na forma do Plano de Cargos e Carrei- ras do Estado da Paraiba.
+Art. 2Q - Os servidores da OSPB pertencerão ao qu~ dro permanente do Estado, na forma do Plano de Cargos e Carreiras do Estado da Paraiba.
 
 § lQ - São servidores efetivos da Orquestra Sin fônica da Paraiba os atuais ocupantes dos cargos referidos no
 
@@ -47,11 +47,11 @@ Art. 3Q - Para fins do art. 37,IX da Cons titui o grupo ar- ção Fede ral, a co
 
 Parág rafo único - Os atos com funda mento neste ção. artig o serão de comp etênc ia do Secre tário da Admi nistra
 
-Art. 4Q - Os cargo s em comis são e as funçõ es de confi ança são os const antes do Anexo II.
+Art. 4Q - Os cargo s em comis são e as funçõ es de confiança são os const antes do Anexo II.
 
 § - A remun eraçã o do cargo comis siona do lQ repre senta - comp õe-se de venci mento , grati ficaç ão de exerc ício e ment e,do ção, estas nos valor es de um e dois intei ros, respe ctiva venci mento .
 
-§ - Para as funçõ es de confi ança somen - 2Q 00, corre s te serão desig nados servi dores efeti vos do Grupo ARS-3 cento (30% ) pende nte ao acrés cimo de sesse nta (60%) e trint a por e FC-1, res do venci mento básic o do servi dor, confo rme seja FC-2 pecti vame nte.
+§ - Para as funçõ es de confiança somen - 2Q 00, corre s te serão desig nados servi dores efeti vos do Grupo ARS-3 cento (30% ) pende nte ao acrés cimo de sesse nta (60%) e trint a por e FC-1, res do venci mento básic o do servi dor, confo rme seja FC-2 pecti vame nte.
 
 § - A desig nação na forma do parág rafo 3Q or Admi- anter ior será efeti vada por Porta ria Conju nta do Diret nistr ativo e do Diret or Artís tico.
 

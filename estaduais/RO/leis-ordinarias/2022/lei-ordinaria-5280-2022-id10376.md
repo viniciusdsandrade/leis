@@ -155,7 +155,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 IV - não se encontrem em trecho de corpo d’água que apresente floração recorrente de cianobactérias acima dos limites previstos na legislação de regência e que possa influenciar a qualidade da água bruta destinada ao abastecimento público;
 
-V - não estejam localizados em área de preservação permanente, área de reserva legal ou área de uso restrito; e​
+V - não estejam localizados em área de preservação permanente, área de reserva legal ou área de uso restrito; e
 
 VI - sua implantação não implique supressão de vegetação nativa.
 
@@ -173,7 +173,7 @@ VI - sua implantação não implique supressão de vegetação nativa.
 
 **Art. 13.** No licenciamento ambiental de empreendimentos aquícolas localizados no interior de Unidades de Conservação ou sua Zona de Amortecimento, serão observadas as condições e restrições estabelecidas no Plano de Manejo da respectiva unidade, bem como as demais normas previstas na legislação específica de regência.
 
-**Parágrafo único.** Enquanto não for aprovado o Plano de Manejo, caberá ao órgão ambiental licenciador definir os critérios específicos para o licenciamento ambiental de empreendimentos aquícolas localizados no interior de Unidades de Conservação ou sua Zona de Amortecimento.​
+**Parágrafo único.** Enquanto não for aprovado o Plano de Manejo, caberá ao órgão ambiental licenciador definir os critérios específicos para o licenciamento ambiental de empreendimentos aquícolas localizados no interior de Unidades de Conservação ou sua Zona de Amortecimento.
 
 ##### Seção III Do uso de formas jovens na aquicultura
 
@@ -185,7 +185,7 @@ II - quando extraídas de ambiente natural e autorizado na forma estabelecida na
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 5/12
 
-III - quando se tratar de moluscos bivalves obtidos por meio de fixação natural em coletores artificiais, devidamente autorizados pelos órgãos competentes.​
+III - quando se tratar de moluscos bivalves obtidos por meio de fixação natural em coletores artificiais, devidamente autorizados pelos órgãos competentes.
 
 **§ 1°** A hipótese prevista no inciso II somente será permitida quando se tratar de moluscos bivalves, algas macrófitas ou, quando excepcionalmente autorizados pelo órgão ambiental competente, de outros organismos.
 
@@ -199,7 +199,7 @@ III - quando se tratar de moluscos bivalves obtidos por meio de fixação natura
 
 **Art. 16.** Os empreendimentos de aquicultura, quando necessário, deverão implantar mecanismos de tratamento e controle de efluentes que garantam o atendimento aos padrões estabelecidos na legislação ambiental vigente.
 
-**Parágrafo único.** Os empreendimentos em que seja tecnicamente necessário qualquer mecanismo de tratamento ou controle de efluentes deverão apresentar ao órgão ambiental licenciador projeto compatível com o disposto no caput deste artigo.​
+**Parágrafo único.** Os empreendimentos em que seja tecnicamente necessário qualquer mecanismo de tratamento ou controle de efluentes deverão apresentar ao órgão ambiental licenciador projeto compatível com o disposto no caput deste artigo.
 
 **Art. 17.** O órgão ambiental licenciador exigirá do empreendedor a adoção de medidas econômica e tecnologicamente viáveis de prevenção e controle de fuga das espécies cultivadas, devendo estas medidas constarem obrigatoriamente como condicionantes das licenças emitidas.
 
@@ -317,7 +317,7 @@ MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
 ANEXO I CRITÉRIOS DE PORTE E DE POTENCIAL DE SEVERIDADE DAS ESPÉCIES PARA CLASSIFICAÇÃO DOS EMPREENDIMENTOS AQUÍCOLAS
 
-Tabela 1 - Porte do empreendimento aquícola​ Porte Unidade de Item Atividade Pequeno Médio Grande Taxa Medida (P) (M) (G) Carcinicultura de água doce ePiscicultura em Área 5a Anexo 1 <5,00 > 10,0 viveiros escavados (ha) 10,00 I Carcinicultura de água doce ePiscicultura em Volume 1.000 a Anexo 2 <1.000 > 5.000 tanques-rede ou tanque- revestido (m3) 5.000 I 3 Ranicultura e formas jovens Área(m2) <400 400 a >1.200 Anexo https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 9/12
+Tabela 1 - Porte do empreendimento aquícola Porte Unidade de Item Atividade Pequeno Médio Grande Taxa Medida (P) (M) (G) Carcinicultura de água doce ePiscicultura em Área 5a Anexo 1 <5,00 > 10,0 viveiros escavados (ha) 10,00 I Carcinicultura de água doce ePiscicultura em Volume 1.000 a Anexo 2 <1.000 > 5.000 tanques-rede ou tanque- revestido (m3) 5.000 I 3 Ranicultura e formas jovens Área(m2) <400 400 a >1.200 Anexo https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805&i… 9/12
 
 1.200 II
 
@@ -357,7 +357,7 @@ PB=pequeno porte com baixo potencial de severidade da espécie; PM=pequeno porte
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25817805… 10/12
 
-Anexo II Tabela de valores da TLP, TLI e TLO das atividades e empreendidos descritos nos itens 1 e 2 da Tabela 1 do Anexo​I
+Anexo II Tabela de valores da TLP, TLI e TLO das atividades e empreendidos descritos nos itens 1 e 2 da Tabela 1 do Anexo I
 
 Porte TLP (em UPFs) TLI (em UPFs) TLO (em UPF)
 
@@ -367,7 +367,7 @@ Médio 1,5 1,5 1,5
 
 Grande 2 2 2
 
-Anexo III Tabela de valores da TLP, TLI E TLO das atividades e empreendimentos descritos no item 3 da Tabela 1 do Anexo​I
+Anexo III Tabela de valores da TLP, TLI E TLO das atividades e empreendimentos descritos no item 3 da Tabela 1 do Anexo I
 
 Porte TLP (em UPFs) TLI (em UPFs) TLO (em UPF)
 
@@ -377,7 +377,7 @@ Médio 4 8 16
 
 Grande 8 16 32
 
-Anexo IV Tabela de valores da TLP, TLI E TLO das atividades e empreendimentos descritos nos itens 4 e 5 da Tabela 1 do Anexo​I
+Anexo IV Tabela de valores da TLP, TLI E TLO das atividades e empreendimentos descritos nos itens 4 e 5 da Tabela 1 do Anexo I
 
 Porte TLP (em UPFs) TLI (em UPFs) TLO (em UPF)
 
@@ -387,7 +387,7 @@ Médio 1,5 1,5 1,5
 
 Grande 2 2 2
 
-Anexo V Tabela de valores da taxa de análise de​EIA/RIMA
+Anexo V Tabela de valores da taxa de análise de EIA/RIMA
 
 Descrição da atividade Taxa (em UPFs)
 

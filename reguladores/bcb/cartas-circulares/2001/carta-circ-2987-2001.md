@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002987
 
-Esclarece sobre o funcionamento de dependencias de instituicoes financeiras e demais instituicoes au- torizadas a funcionar pelo Banco Central do Bra- sil.
+Esclarece sobre o funcionamento de dependencias de instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil.
 
-Para efeito das disposicoes relativas ao funcionamento de dependencias, de que trata o Regulamento Anexo III a Resolucao 2.099, de 17 de agosto de 1994, esclarecemos que, na ocorrencia de feriado em praca onde situada agencia ou sede de instituicao financeira ou demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil, nao ha obstaculo a que, em municipio diverso, postos de aten- dimento que lhes sejam subordinados funcionem normalmente, caso em que a movimentacao financeira do dia deve ser incorporada a contabi- lidade da respectiva agencia ou sede no dia util seguinte.
+Para efeito das disposicoes relativas ao funcionamento de dependencias, de que trata o Regulamento Anexo III a Resolucao 2.099, de 17 de agosto de 1994, esclarecemos que, na ocorrencia de feriado em praca onde situada agencia ou sede de instituicao financeira ou demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil, nao ha obstaculo a que, em municipio diverso, postos de atendimento que lhes sejam subordinados funcionem normalmente, caso em que a movimentacao financeira do dia deve ser incorporada a contabilidade da respectiva agencia ou sede no dia util seguinte.
 
-2. Esta carta-circular entra em vigor na data de sua publica- cao.
+2. Esta carta-circular entra em vigor na data de sua publicacao.
 
 Brasilia, 4 de dezembro de 2001.
 

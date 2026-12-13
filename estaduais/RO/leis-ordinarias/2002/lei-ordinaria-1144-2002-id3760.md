@@ -25,7 +25,7 @@ Art. Io Esta Lei, com fundamento na Lei Federal n° 9985 dejulho de 2000 e artig
 
 k Art. 2o Para os fins previstos nesta Lei, entende-se por: yfcf W\*
 
-I - unidade de conservação: espaço territorial e seus recursos ambientais, incluindo as águas jurisdi- cionais, com características naturais relevantes, legalmente instituído pelo Poder Público, com objetivos e limites definidos, sob regime especial de administração, com garantias adequadas de proteção;
+I - unidade de conservação: espaço territorial e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo Poder Público, com objetivos e limites definidos, sob regime especial de administração, com garantias adequadas de proteção;
 
 II - conservação da natureza: manejo do uso humano dos recursos ambientais, compreendendo a preservação, a manutenção, a utilização sustentável, a restauração e a recuperação do ambiente natural, para que possa produzir maior beneficio, em bases sustentáveis, às atuais gerações e às gerações futuras, garantindo a manutenção dos ecossistemas existentes e a sobrevivência dos seres vivos em geral;
 
@@ -99,7 +99,7 @@ IX - promover o desenvolvimento sustentável.
 
 **Art. 5o** O SEUC/RO será regido por diretrizes que:
 
-I - assegurem que no conjunto de unidades de conservação, estejam representadas amostras signifi cativas e ecologicamente viáveis de diferentes populações, habitais e ecossistemas do território estadual e das águas jurisdicionais, salvaguardando o patrimônio biológico existente;
+I - assegurem que no conjunto de unidades de conservação, estejam representadas amostras significativas e ecologicamente viáveis de diferentes populações, habitais e ecossistemas do território estadual e das águas jurisdicionais, salvaguardando o patrimônio biológico existente;
 
 II - assegurem a integridade física das unidades de conservação;
 
@@ -279,7 +279,7 @@ VI - Reserva Particular do Patrimônio Natural - RPPN.
 
 § 2o Respeitados os limites constitucionais, podem ser estabelecidas normas e restrições para a utili zação deuma propriedade privada localizada em uma Área de Relevante Interesse Ecológico.
 
-**Art. 20.** A Reserva Particular do Patrimônio Natural Estadual é uma área privada, gravada com per- petuidade, com objetivo de conservar a diversidade biológica.
+**Art. 20.** A Reserva Particular do Patrimônio Natural Estadual é uma área privada, gravada com perpetuidade, com objetivo de conservar a diversidade biológica.
 
 § Io O gravame de que trata este artigo constará de termo de compromisso assinado perante o órgão ambiental, que verificará a existência de interesse público e fiscalização do uso da área, e será averbado à margem da inscrição no Registro Público de4móveis.
 
@@ -293,7 +293,7 @@ II - a visitação pública com fins turísticos, recreativos e educacionais.
 
 **Art. 21.** As unidades de conservação estaduais são criadas por ato do Poder Público, obedecidas as prescrições desta Lei.
 
-§ Io A criação de uma unidade de conservação deve ser precedida de estudos técnicos, que justifi quem sua implantação e consulta pública, que permitam identificar a localização, a dimensão e os limites mais adequados para a unidade, conforme se dispuser em regulamento.
+§ Io A criação de uma unidade de conservação deve ser precedida de estudos técnicos, que justifiquem sua implantação e consulta pública, que permitam identificar a localização, a dimensão e os limites mais adequados para a unidade, conforme se dispuser em regulamento.
 
 § 2o No processo de consulta pública que trata o § Io, o Poder Público é obrigado a fornecer infor mações adequadas e inteligíveis à população local e outras partes interessadas.
 
@@ -301,7 +301,7 @@ II - a visitação pública com fins turísticos, recreativos e educacionais.
 
 § 4o A unidade de conservação do grupo de Uso Sustentável pode ser transformada total ou parci almente em unidades do grupo de Proteção Integral, por instrumento normativo do mesmo nível hierár quico ao que criou a unidade, desde que obedecidos os procedimentos de consulta estabelecidos no § Io deste artigo.
 
-§ 5o A ampliação dos limites de uma unidade de conservação, sem modificação dos seus limites o- riginais, exceto pelo acréscimo proposto, pode ser feita por instrumento normativo do mesmo nível hie rárquico ao que criou a unidade, desde que obedecidos os procedimentos de consulta estabelecidos no ^ § Io deste artigo.
+§ 5o A ampliação dos limites de uma unidade de conservação, sem modificação dos seus limites originais, exceto pelo acréscimo proposto, pode ser feita por instrumento normativo do mesmo nível hie rárquico ao que criou a unidade, desde que obedecidos os procedimentos de consulta estabelecidos no ^ § Io deste artigo.
 
 § 6o A desafetação ou redução dos limites de uma unidade de conservação só pode ser feita median te lei específica, e obrigatoriamente precedida de estudostécnicos que justifiquem o ato.
 
@@ -335,7 +335,7 @@ III - demais normas estabelecidas na legislação, no plano de manejo da unidade
 
 § 3o As unidades que têm outro tipo de instrumento de planejamento e ou normatização, os mesmos devem ser integrados ao plano de manejo da área.
 
-§ 4o O plano de desenvolvimento e plano de utilização das Reservas Extrativistas anteriormente e- laborados e aprovados deverão ser considerados e incorporados ao plano de manejo da unidade.
+§ 4o O plano de desenvolvimento e plano de utilização das Reservas Extrativistas anteriormente elaborados e aprovados deverão ser considerados e incorporados ao plano de manejo da unidade.
 
 § 5o O plano de manejo será elaborado no prazo de 5 (cinco) anos, a partir da data da sua criação, e revisado no máximo a cada 10 (dez) anos.
 
@@ -459,7 +459,7 @@ capítulo vn DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
 **Art. 46.** A pessoa jurídica, de/naturezà pública ou privada, responsável pelo abastecimento de água ou que exerça qualquer outra atividade comercial e/ou industrial, utilizando-se de recursos hídricos, bene-
 
-fíciário da proteção proporcionada às unidades de conservação, de qualquer espécie, deve contribuir fi nanceiramente para a implementação, administração e proteção da própria unidade a que se acha subme tido em razão de sua localização, em conformidade com as disposições contidas na Lei Complementar n° 255, de 25 de janeiro de 2002 e demais legislações específicas.
+fíciário da proteção proporcionada às unidades de conservação, de qualquer espécie, deve contribuir financeiramente para a implementação, administração e proteção da própria unidade a que se acha subme tido em razão de sua localização, em conformidade com as disposições contidas na Lei Complementar n° 255, de 25 de janeiro de 2002 e demais legislações específicas.
 
 **Art. 47.** A instalação de redes de abastecimento de água, esgoto, energia e infra-estrutura urbana em geral, em unidades de conservação onde estes equipamentos são admitidos, depende de prévia aprovação do órgão responsável por sua administração, sem prejuízo da necessidade de elaboração de estudos de impacto ambiental e outras exigências legais.
 

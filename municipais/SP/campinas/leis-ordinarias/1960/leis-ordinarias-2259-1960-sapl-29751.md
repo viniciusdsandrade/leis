@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 65/59, PROCESSO 115
 fonte: "https://sapl.campinas.sp.leg.br/norma/29751"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1960/29751/29751_texto_integral.pdf"
 sha256_fonte: "68cfdb738ff5c52af9fc6d0bd4b89f84b32e8d964d4b88e4f639032d9d3f2562"
-sha256_texto: "3324ff5be616c326839bb491dae882687a9d44cd51681f3d293279e8a5bb7fe0"
+sha256_texto: "a7b7e590c894a213def4c94a90b265a8d0c170143e0b588446b0e72ced090a41"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI Nº 2.259, DE 15 DE FEVEREIRO DE 1960
 
-Aumenta pensão às viúvas de ex- servidores municipais
+Aumenta pensão às viúvas de ex-servidores municipais
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 

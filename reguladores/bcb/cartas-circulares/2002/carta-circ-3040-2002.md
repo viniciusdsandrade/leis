@@ -18,11 +18,11 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR N. 003040
 
-Esclarece procedimentos para opera- ção de participante em regime de contingência no âmbito do Sistema de Pagamentos Brasileiro.
+Esclarece procedimentos para operação de participante em regime de contingência no âmbito do Sistema de Pagamentos Brasileiro.
 
 Com base no disposto no art. 4. da Circular 3.100, de 28 de março de 2002, informamos os procedimentos a serem adotados por instituição financeira titular de conta Reservas Bancárias e por câmara ou por prestador de serviço de compensação e de liquidação titular de Conta de Liquidação no Banco Central do Brasil, doravante denominada câmara, para operação no regime de contingência de que trata o art. 44 do regulamento anexo à mencionada circular.
 
-2. No caso de falha ou de dificuldade técnica que impossibi- lite a instituição financeira ou a câmara entregar corretamente suas mensagens no Gerenciador de Filas (MQ Series) do Banco Central do Brasil por meio da Rede do Sistema Financeiro Nacional - RSFN, o Banco Central do Brasil disponibilizará serviço de inserção de men- sagens em regime de contingência.
+2. No caso de falha ou de dificuldade técnica que impossibilite a instituição financeira ou a câmara entregar corretamente suas mensagens no Gerenciador de Filas (MQ Series) do Banco Central do Brasil por meio da Rede do Sistema Financeiro Nacional - RSFN, o Banco Central do Brasil disponibilizará serviço de inserção de mensagens em regime de contingência.
 
 3. As instituições financeiras e as câmaras deverão manter atualizado, junto ao Departamento de Operações Bancárias e de Sistema de Pagamentos - Deban, cadastro contendo os nomes, telefones (inclusive para contatos fora do horário de funcionamento normal da instituição), CPF e RG de, no mínimo, três responsáveis pelos procedimentos em regime de contingência. As informações deverão ser prestadas por meio de correio eletrônico, transação PMSG750 do Sistema de Informações Banco Central - Sisbacen, e deverão indicar a ordem de preferência entre os responsáveis.
 
@@ -66,7 +66,7 @@ m) RDC0007 - IF requisita Pagamento de redesconto.
 
 9. As tabelas RDLIST e VLOPER poderão ser substituídas, a qualquer momento, por iniciativa do Banco Central do Brasil ou a pedido da instituição ou da câmara. Para solicitar a substituição das tabelas, o participante deverá enviar correio eletrônico ao Deban, por meio da transação PMSG750 do Sisbacen, com assinatura de dois dos responsáveis por operações em contingência, indicados conforme o item 4 desta carta-circular.
 
-10. Sempre que houver geração de novas tabelas, o Banco Cen- tral envia a mensagem GEN0010 - "GEN informa Tabelas de contingência disponíveis", do Catálogo de Mensagens, e, a partir desse momento, perdem validade as tabelas antigas para efeito de cálculo da chave de segurança. As instituições financeiras e as câmaras deverão, obrigatoriamente após o recebimento dessa mensagem, obter as novas tabelas e validá-las por meio do envio da mensagem GEN0011 - "IF requisita Validação das tabelas de contingência".
+10. Sempre que houver geração de novas tabelas, o Banco Central envia a mensagem GEN0010 - "GEN informa Tabelas de contingência disponíveis", do Catálogo de Mensagens, e, a partir desse momento, perdem validade as tabelas antigas para efeito de cálculo da chave de segurança. As instituições financeiras e as câmaras deverão, obrigatoriamente após o recebimento dessa mensagem, obter as novas tabelas e validá-las por meio do envio da mensagem GEN0011 - "IF requisita Validação das tabelas de contingência".
 
 11. Durante o período de operação em regime de contingência:
 
@@ -90,6 +90,6 @@ e) a instituição contará com o suporte do Centro de Monitoramento do Deban du
 
 Brasília, 30 de agosto de 2002.
 
-Departamento de Operações Bancá- rias e de Sistema de Pagamentos
+Departamento de Operações Bancárias e de Sistema de Pagamentos
 
 José Antonio Marciano Chefe de Unidade

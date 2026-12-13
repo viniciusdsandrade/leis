@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2343"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2244/text"
 sha256_fonte: "acb5cc0d5f12556d6f114b57832d0651f07dec561f3e083bd82066d1a88e48c1"
-sha256_texto: "c4776e86014d11de7b980201b970dac598995eacec303f01e3492e32b015a356"
+sha256_texto: "21c1fbc2d1ba350fca63ce72e22d45aeb0045930c701df32fb9ff5327c801d91"
 capturado_em_fonte: "2026-10-27T21:55:20.103627-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -90,7 +90,7 @@ O orçamento do FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL integrará o orçamento d
 
 Art. 4º.
 
-Os recursos que compõem o Fundo Municipal de Assi­stência Social serão depositados em instituições oficiais, em conta especial, sob a denominação FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL.
+Os recursos que compõem o Fundo Municipal de Assistência Social serão depositados em instituições oficiais, em conta especial, sob a denominação FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL.
 
 
 #### CAPÍTULO III — DA GESTÃO
@@ -98,7 +98,7 @@ Os recursos que compõem o Fundo Municipal de Assi­stência Social serão depos
 
 Art. 5º.
 
-O Fundo Municipal de Assistência Social será gerido pela SECRETARIA DO BEM ESTAR SOCIAL, sob a orientação e con­trole do CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL.
+O Fundo Municipal de Assistência Social será gerido pela SECRETARIA DO BEM ESTAR SOCIAL, sob a orientação e controle do CONSELHO MUNICIPAL DE ASSISTÊNCIA SOCIAL.
 
 
 Art. 6º.

@@ -7,11 +7,11 @@ data: "2015-09-21"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal;  Processo 001.043330.05.3/ <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_772_20150921_1.html\" target=\"_blank\" >Norma_772_20150921_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 001.043330.05.3/ Norma_772_20150921_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_772_20150921_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40239"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%20Complementar%20772.pdf"
 sha256_fonte: "c6005a8d3aa8d9d9834f43784d16e62e2bd7113727da95149657e5010ed456d5"
-sha256_texto: "af08bf2cb0679aa0adb0fd5b41d3ccf0676f76795ebc0ef354efcbf99193cd97"
+sha256_texto: "10e15fc380da7d429f19d5933ccd1c7af4011f9e7553df7050c517230eae3140"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 772, DE 21 DE SETEMBRO DE 2015.
 
-Inclui inc. XVII no caput do art. 10 e altera o art. 11 da Lei Complementar nº 563, de 30 de janeiro de 2007 – que organiza, no âmbito da Adminis- tração Centralizada da Prefeitura Municipal de Porto Alegre, o Sistema Municipal de Proteção e Defesa dos Direitos do Consumidor (SMDC), ins- titui o Serviço de Proteção e Defesa dos Direitos do Consumidor (Procon/PMPA), o Conselho Municipal de Proteção e Defesa dos Direitos do Consumidor (Condecon) e o Fundo Municipal dos Direitos Difusos (FMDD), revoga as Leis nos 7.168, de 27 de outubro de 1992, e 7.481, de 2 de setembro de 1994, e a Lei Complementar nº 360, de 6 de dezembro de 1995, e dá outras providên- cias –, e alterações posteriores, dispondo sobre a composição do Condecon e a eleição de seu presi- dente, de seu vice-presidente e de seu secretário- -geral.
+Inclui inc. XVII no caput do art. 10 e altera o art. 11 da Lei Complementar nº 563, de 30 de janeiro de 2007 – que organiza, no âmbito da Administração Centralizada da Prefeitura Municipal de Porto Alegre, o Sistema Municipal de Proteção e Defesa dos Direitos do Consumidor (SMDC), institui o Serviço de Proteção e Defesa dos Direitos do Consumidor (Procon/PMPA), o Conselho Municipal de Proteção e Defesa dos Direitos do Consumidor (Condecon) e o Fundo Municipal dos Direitos Difusos (FMDD), revoga as Leis nos 7.168, de 27 de outubro de 1992, e 7.481, de 2 de setembro de 1994, e a Lei Complementar nº 360, de 6 de dezembro de 1995, e dá outras providências –, e alterações posteriores, dispondo sobre a composição do Condecon e a eleição de seu presidente, de seu vice-presidente e de seu secretário- -geral.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 

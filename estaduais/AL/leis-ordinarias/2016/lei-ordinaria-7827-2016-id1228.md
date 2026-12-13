@@ -47,7 +47,7 @@ Lei Federal nº 10.406, de 10 de janeiro de 2002, que tiver receita bruta anual 
 
 **§ 1º** O valor a ser recolhido a título de TCFAAL deve ser limitado a 60% (sessenta por cento) do valor devido ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA pela Taxa de Controle e Fiscalização Ambiental – TCFA, relativamente ao mesmo período.
 
-**§ 2º** O Poder Executivo, mediante decreto, atualizará anualmente os valores constantes do Anexo II desta Lei, utilizando o índice do IGPM ou outro que venha a substituí- lo.
+**§ 2º** O Poder Executivo, mediante decreto, atualizará anualmente os valores constantes do Anexo II desta Lei, utilizando o índice do IGPM ou outro que venha a substituí-lo.
 
 **§ 3º** O Potencial de Poluição – PP e o Grau de Utilização – GU de recursos ambientais das atividades sujeitas à fiscalização encontram-se definidos no Anexo I desta Lei.
 

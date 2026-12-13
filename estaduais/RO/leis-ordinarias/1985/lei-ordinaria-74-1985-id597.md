@@ -173,7 +173,7 @@ III - as disposições deste artigo.
 
 **§ 39** - A contabilidade patrimonial terã o objetivo de registrar os fatos e variações da ordem econômica, movi mentação de fundos, aquisição e alienação de bens patrimoniais e as depreciações.
 
-**§ 49** - A contabilidade de custos tem por fi nalidade determinar o custo dos programas e atividades realizadas.
+**§ 49** - A contabilidade de custos tem por finalidade determinar o custo dos programas e atividades realizadas.
 
 #### CAPÍTULO IV DO PESSOAL
 

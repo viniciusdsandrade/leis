@@ -42,91 +42,91 @@ Trecho 01 compreendido entre a captação no Rio Guaju e a Estação de Tratamen
 
 O trecho 01, do sistema Adutor do Agreste Potiguar constará das seguintes partes constitutivas:
 
- Captação com Tubulação Flutuante - Rio Guaju;
+• Captação com Tubulação Flutuante - Rio Guaju;
 
- Adutora de Água Bruta - AAB: extensão de 20.026,94 m, sendo o diâmetro de 800 mm, em PRFV;
+• Adutora de Água Bruta - AAB: extensão de 20.026,94 m, sendo o diâmetro de 800 mm, em PRFV;
 
- Estação de Tratamento de Água - ETA Dupla Filtração;
+• Estação de Tratamento de Água - ETA Dupla Filtração;
 
- Estação Elevatória de Água Tratada - EEAT-ETA;
+• Estação Elevatória de Água Tratada - EEAT-ETA;
 
- Descargas e Ventosas;
+• Descargas e Ventosas;
 
- Travessias MND e Uso da Faixa de Domínio em rodovias federais e estaduais.
+• Travessias MND e Uso da Faixa de Domínio em rodovias federais e estaduais.
 
 Trecho 02 compreendido entre a ETA Piquiri e o município de Montanhas:
 
- Estação Elevatória de Água Tratada - EEAT 01 Pedro Velho
+• Estação Elevatória de Água Tratada - EEAT 01 Pedro Velho
 
- Adutora de Água Tratada - Trecho 2.1: extensão de 9.648,12 m, diâmetro de 800 mm, em PRFV;
+• Adutora de Água Tratada - Trecho 2.1: extensão de 9.648,12 m, diâmetro de 800 mm, em PRFV;
 
- Estação Elevatória de Água Tratada - EEAT 02 Montanhas
+• Estação Elevatória de Água Tratada - EEAT 02 Montanhas
 
- Adutora de Água Tratada - Trecho 2.2: extensão de 10.679,06 m, sendo o diâmetro de 700 mm, em PRFV;
+• Adutora de Água Tratada - Trecho 2.2: extensão de 10.679,06 m, sendo o diâmetro de 700 mm, em PRFV;
 
-Descargas e Ventosas;
+•Descargas e Ventosas;
 
 Trecho 03 compreendido entre o município de Montanhas e o município de Nova Cruz:
 
- Adutora de Água Tratada - Trecho 3: extensão de 18.361,69 m, diâmetro de 700 mm, em PRFV.;
+• Adutora de Água Tratada - Trecho 3: extensão de 18.361,69 m, diâmetro de 700 mm, em PRFV.;
 
- Estação Elevatória de Água Tratada - EEAT 03 Nova Cruz
+• Estação Elevatória de Água Tratada - EEAT 03 Nova Cruz
 
- Descargas e Ventosas;
+• Descargas e Ventosas;
 
 Trecho 04 compreendido entre o município de Nova Cruz e o município de Santo Antônio e Serrinha:
 
- Adutora de Água Tratada - Trecho 4.1: extensão de 17.729,72 m, diâmetro de 400 mm, em PVC DEFoFo.;
+• Adutora de Água Tratada - Trecho 4.1: extensão de 17.729,72 m, diâmetro de 400 mm, em PVC DEFoFo.;
 
- Estação Elevatória de Água Tratada - EEAT 04 Santo Antônio;
+• Estação Elevatória de Água Tratada - EEAT 04 Santo Antônio;
 
- Adutora de Água Tratada - Trecho 4.2: extensão de 1.634,00 m, sendo o diâmetro de 400 mm, em PVC DEFoFo e 3.964,50 m, com diâmetro de 150 mm, em PVC DEFoFo;
+• Adutora de Água Tratada - Trecho 4.2: extensão de 1.634,00 m, sendo o diâmetro de 400 mm, em PVC DEFoFo e 3.964,50 m, com diâmetro de 150 mm, em PVC DEFoFo;
 
- Descargas e Ventosas;
+• Descargas e Ventosas;
 
- Travessias pelo MND e Uso da Faixa de Domínio em Rodovia Estadual;
+• Travessias pelo MND e Uso da Faixa de Domínio em Rodovia Estadual;
 
- Reservatórios de Serrinha e Santo Antônio: A subadutora de Santo Antônio possui 16,02 m, diâmetro de 400 mm e PVC DEFoFo, e a subadutora de Serrinha possui 214,43 m, diâmetro de 150 mm em PVC DEFoFo;
+• Reservatórios de Serrinha e Santo Antônio: A subadutora de Santo Antônio possui 16,02 m, diâmetro de 400 mm e PVC DEFoFo, e a subadutora de Serrinha possui 214,43 m, diâmetro de 150 mm em PVC DEFoFo;
 
 Trecho 05 compreendido entre o município de Nova Cruz e o município de Passa e Fica:
 
- Adutora de Água Tratada - Trecho 5.1: extensão de 10.146,97 m, diâmetro de 600 mm, em PRFV;
+• Adutora de Água Tratada - Trecho 5.1: extensão de 10.146,97 m, diâmetro de 600 mm, em PRFV;
 
- Estação Elevatória de Água Tratada - EEAT 05 Passa e Fica;
+• Estação Elevatória de Água Tratada - EEAT 05 Passa e Fica;
 
- Adutora de Água Tratada - Trecho 5.2: extensão de 17.296,23 m, sendo o diâmetro de 600 mm, em PRFV;
+• Adutora de Água Tratada - Trecho 5.2: extensão de 17.296,23 m, sendo o diâmetro de 600 mm, em PRFV;
 
- Descargas e Ventosas;
+• Descargas e Ventosas;
 
- Travessias pelo MND e Uso da Faixa de Domínio em Rodovia Estadual;
+• Travessias pelo MND e Uso da Faixa de Domínio em Rodovia Estadual;
 
- Reservatório de Passa e Fica: A subadutora de Passa e Fica possui 208,80 m, diâmetro de 250 mm em PVC DEFoFo.
+• Reservatório de Passa e Fica: A subadutora de Passa e Fica possui 208,80 m, diâmetro de 250 mm em PVC DEFoFo.
 
 Trecho 06 compreendido entre o município de Passa e Fica e o município São José do Campestre:
 
- Adutora de Água Tratada - Trecho 6: extensão de 14.077,37 m, diâmetro de 600 mm, em PRFV;
+• Adutora de Água Tratada - Trecho 6: extensão de 14.077,37 m, diâmetro de 600 mm, em PRFV;
 
- Estação Elevatória de Água Tratada - EEAT 06 Campestre
+• Estação Elevatória de Água Tratada - EEAT 06 Campestre
 
- Descargas e Ventosas;
+• Descargas e Ventosas;
 
- Travessias pelo MND e Uso da Faixa de Domínio em Rodovia Estadual;
+• Travessias pelo MND e Uso da Faixa de Domínio em Rodovia Estadual;
 
 Trecho 07 compreendido entre o município de São José do Campestre e o município de Tangará:
 
- Adutora de Água Tratada - Trecho 7: extensão de 16.195,34 m, diâmetro de 600 mm, aéreo em FoFo.;
+• Adutora de Água Tratada - Trecho 7: extensão de 16.195,34 m, diâmetro de 600 mm, aéreo em FoFo.;
 
- Estação Elevatória de Água Tratada - EEAT 07 Tangará
+• Estação Elevatória de Água Tratada - EEAT 07 Tangará
 
- Descargas e Ventosas;
+• Descargas e Ventosas;
 
- Reservatório de Tangará: 700m³. Subadutora de São José do Campestre, possui extensão de 527,40 m, diâmetro de 250 mm, aéreo em FoFo.;
+• Reservatório de Tangará: 700m³. Subadutora de São José do Campestre, possui extensão de 527,40 m, diâmetro de 250 mm, aéreo em FoFo.;
 
 Trecho 08 compreendido entre o município de Tangará e o município de Santa Cruz:
 
- Adutora de Água Tratada - Trecho 8: extensão total de 30.209,79 m, diâmetro de 600 mm, com trechos enterrados (2.287,22 m) e aéreos (27.922,57 m);
+• Adutora de Água Tratada - Trecho 8: extensão total de 30.209,79 m, diâmetro de 600 mm, com trechos enterrados (2.287,22 m) e aéreos (27.922,57 m);
 
- Descargas e Ventosas.
+• Descargas e Ventosas.
 
 Entidade Responsável pela Operação e Manutenção
 

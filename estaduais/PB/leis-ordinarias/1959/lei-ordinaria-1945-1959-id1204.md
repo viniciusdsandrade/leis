@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LEl N. 1.945, de 13 de Janeiro de 19 59 Autoriza o Govêrno do Estado a conceder uma pensão mensal de Cr$ 3.000,00 a Dona Otacília de Castro Im cena.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conce - der uma pensão mensal de ($ 3.000,00 (três mil cruzeiros), a Dona Otacília de Castro Lucena, viúva do Coletor Estadual aposentado , Adelson Barbosa de Lucena.
 

@@ -21,11 +21,11 @@ JEi N: 4.015 2.-
 
 **Art. 8°** - Osvencimentosdos integrantes do Grupo Servi - ços Juridicos, criado pela Lei n° 3.900/77 - Código SJ-300, são fixados de acordo com o Anexo X, Tabela Única.
 
-**Art. 98** - São fixados na forma do Anexo XI, Tabela Úni- ca, osvencimentodos Juizes e dos Desembargadores, a que se refere o art. 3° da LEI N° 3.793, de 15 de agosto de 1975 (Código de Direitos e Vanta - gens da Magistratura do Estado da Paraíba).
+**Art. 98** - São fixados na forma do Anexo XI, Tabela Única, osvencimentodos Juizes e dos Desembargadores, a que se refere o art. 3° da LEI N° 3.793, de 15 de agosto de 1975 (Código de Direitos e Vanta - gens da Magistratura do Estado da Paraíba).
 
 Art. 10.- Os padrões de vencimento dos Agentes Fiscais da Fazenda Estadual, dos Técnicos de Controle Interno, Auxiliar de Contro le Interno e dos Técnicos de Controle Externo e Auxiliar de Controle Exter no do Tribunal de Contas do Estado são os constantes do Anexo XII, Tabe - las 1, 2 e 3.
 
-**Art.11** . Osvalor do soldo dos policiais-militares - ati vos e reformados - são os constantes do Anexo XIII, Tabela Unica, observa- do o Escalonamento Vertical de que trata o art. 108 da Lei n° 3.940, de 29 de novembro de 1977.
+**Art.11** . Osvalor do soldo dos policiais-militares - ati vos e reformados - são os constantes do Anexo XIII, Tabela Unica, observado o Escalonamento Vertical de que trata o art. 108 da Lei n° 3.940, de 29 de novembro de 1977.
 
 **Art.12** - Os salários dos servidores da Administração Di reta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secreta ria do Tribunal de Contas, contratados pelo regime da Consolidação das Leis do Trabalho ( CLT ) ficam reajustados em 20% (vinte por cento).
 
@@ -43,9 +43,9 @@ Art. 10.- Os padrões de vencimento dos Agentes Fiscais da Fazenda Estadual, dos
 
 **Art. 16** - É fixado em CR$ 75,00 (setenta e cinco cruzei - ros), por dependente, o valor do Salário- Família, observado, para sua con - cessão, o regime juridico a que estiver sujeito o servidor.
 
-**Art. 17** - As pensões concedidas à conta do Tesouro do Es- tado são elevados em 42% (quarenta e dois por cento).
+**Art. 17** - As pensões concedidas à conta do Tesouro do Estado são elevados em 42% (quarenta e dois por cento).
 
-Parágrafo Único . Em nenhuma hipótese, os valores das pen- sões a que se refere o artigo não poderão ser inferiores a CR$ 890,00 (oito- centos e noventa cruzeiros).
+Parágrafo Único . Em nenhuma hipótese, os valores das pensões a que se refere o artigo não poderão ser inferiores a CR$ 890,00 (oitocentos e noventa cruzeiros).
 
 4.
 
@@ -55,11 +55,11 @@ Parágrafo Único . Em nenhuma hipótese, os valores das pen- sões a que se ref
 
 **Art. 20** - Os Agentes Fiscais que passaram para a inatividade, após o advento da Lei nº 3.600, de 14 de novembro de 1969, e antes da Lei 3.927, de 17 de outubro de 1977, terão seus proventos reajustados de acordo com os seguintes critérios:
 
-I - inclusão nos proventos da gratificação de produtividade resultante da média de pon- tos obtida nos últimos doze (12) meses de atividade, considerando-se, para cada pon to, o valor vigente na data da publicação desta lei;
+I - inclusão nos proventos da gratificação de produtividade resultante da média de pontos obtida nos últimos doze (12) meses de atividade, considerando-se, para cada pon to, o valor vigente na data da publicação desta lei;
 
-II - a média de que trata o inciso anterior não podera ser inferior a cinquenta (50) pon- tos.
+II - a média de que trata o inciso anterior não podera ser inferior a cinquenta (50) pontos.
 
-**Art. 21** - Nos cálculos para aplicação desta lei se- rão desprezadas as frações de cruzeiro.
+**Art. 21** - Nos cálculos para aplicação desta lei serão desprezadas as frações de cruzeiro.
 
 **Art. 22** - Os benefícios desta lei são devidos a par tir de 19 de outubro de 1978.
 
@@ -69,7 +69,7 @@ II - a média de que trata o inciso anterior não podera ser inferior a cinquent
 
 5. Pessoa, 10 de outubro de 1978; 900 da Proclamação da República. Sergink Tirairo, Neto ORGANAL TERCEIRO NET Adailton Coelho Costa Luiz Alberto Moreira Coutinho Humberto Manoel de Freitas Afrânio Neves de Melo João Maurício de Lima Neves José Carlos Dias de Freitas José Guilherme Marques Homero Leal Francisco Sales Cartaxo Rolim Maria Violetta de Britto Lyra Salviano Marcelo de Figueiredo Lopes
 
-VETO PARCIAL No uso da prerrogativa que me confere o art. 60, inciso IV, combinado com o art. 35 da Constituição do Estado, VETO parcialmente o artigo 19, do Projeto de Lei n° 53/78, que "Reajusta vencimentos e salários dos servidores civis e militares do Estado, e dã outras providências", razão por que é suprimida do texto a expressão "revogados os parágrafos 19 e 29 do artigo 78 da Lei n° 3.600, de 14 de novembro de 1969i. Admitir a redação sugerida na parte final do artigo 19 do Projeto, seria concordar com o restabelecimento que ficou expressamente proibido na Constituição de 1969, ou se- ja, a participação, a qualquer título, do servidor, no produto da arrecadação estadual, de tributos e multas, conforme redação do artigo 19 da Lei 3.600 acima invocada. Palácio do Governo do Estado da Paraíba, em João Pessoa, 10 de outubro de 1978; 90º da Proclamação da Repúbli ca • oravar GOVERNADOR
+VETO PARCIAL No uso da prerrogativa que me confere o art. 60, inciso IV, combinado com o art. 35 da Constituição do Estado, VETO parcialmente o artigo 19, do Projeto de Lei n° 53/78, que "Reajusta vencimentos e salários dos servidores civis e militares do Estado, e dã outras providências", razão por que é suprimida do texto a expressão "revogados os parágrafos 19 e 29 do artigo 78 da Lei n° 3.600, de 14 de novembro de 1969i. Admitir a redação sugerida na parte final do artigo 19 do Projeto, seria concordar com o restabelecimento que ficou expressamente proibido na Constituição de 1969, ou seja, a participação, a qualquer título, do servidor, no produto da arrecadação estadual, de tributos e multas, conforme redação do artigo 19 da Lei 3.600 acima invocada. Palácio do Governo do Estado da Paraíba, em João Pessoa, 10 de outubro de 1978; 90º da Proclamação da Repúbli ca • oravar GOVERNADOR
 
 1.
 
@@ -515,17 +515,17 @@ ANEXO XIV Tabela 3 SECRETARIA DO TRIBUNAL DE CONTAS DO ESTADO FUNÇÕES GRATIFIC
 
 GOVERNO DA PARAIBA
 
-LEI N. 4.015 , de 10 de de 19 78 outubro Reajusta vencimentos e sala rios dos servidores civis e milita- res do Estado e dã outras providên- cias.
+LEI N. 4.015 , de 10 de de 19 78 outubro Reajusta vencimentos e sala rios dos servidores civis e militares do Estado e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos níveis de vencimentos dos Quadros Permanentes do Serviço Civil de Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado passam a vigorar de acordo com as Tabe- las 1, 2 e 3, do Anexo I, a esta lei.
+**Art. 19** - Os valores dos níveis de vencimentos dos Quadros Permanentes do Serviço Civil de Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado passam a vigorar de acordo com as Tabelas 1, 2 e 3, do Anexo I, a esta lei.
 
 **Art. 29** - Os valores dos níveis de vencimentos dos Quadros Suplementar do Poder Executivo e da Secretaria do Tribunal de Justiça são reajustados de conformidade com a Tabela 4, do Anexo I.
 
-**Art. 39** - Os valores do vencimento e da gratificação de representação dos cargos de provimento em comissão do Serviço Ci- vil da Administração Direta e Direta Descentralizada do Poder Executi vo são os constantes das Tabelas 1, 2, 3 e 4, do Anexo II.
+**Art. 39** - Os valores do vencimento e da gratificação de representação dos cargos de provimento em comissão do Serviço Civil da Administração Direta e Direta Descentralizada do Poder Executi vo são os constantes das Tabelas 1, 2, 3 e 4, do Anexo II.
 
-**Art. 49** - O vencimento e a gratificação de representa ção dos cargos de provimento em comissão da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas terão os seus valores fi xados de acordo com o Anexo III, Tabelas 1 e 2.
+**Art. 49** - O vencimento e a gratificação de representa ção dos cargos de provimento em comissão da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas terão os seus valores fixados de acordo com o Anexo III, Tabelas 1 e 2.
 
 **Art. 59** - Os vencimentos dos cargos de Professor e dos Especialistas em Educação, de provimento efetivo, passam a ter os valo res constantes do Anexo IV, Tabelas 1 e 2.
 

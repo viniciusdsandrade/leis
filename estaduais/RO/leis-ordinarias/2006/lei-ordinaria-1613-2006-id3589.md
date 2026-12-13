@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1613, DE 24 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Institui o Exame Simulado do Ensino Médio do Estado - Simuladão, na rede pública esta- dual de ensino médioằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei: . Fica instituído o Exame Simulado do Ensino Médio do Estado - Simuladão, na rede pública
+LEI N° 1613, DE 24 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui o Exame Simulado do Ensino Médio do Estado - Simuladão, na rede pública estadual de ensino médioằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei: . Fica instituído o Exame Simulado do Ensino Médio do Estado - Simuladão, na rede pública
 
 **Art. 1°.** estadual de ensino médio.
 
@@ -25,7 +25,7 @@ LEI N° 1613, DE 24 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado 
 
 **§ 2º.** O Simuladão será aplicado de forma facultativa aos demais alunos do ensino médio da rede pública estadual e para os que já concluíram o ensino médio.
 
-**Art. 2°.** As provas do Exame Simulado do Ensino Médio do Estado - Simuladão deverão ser elabo- radas visando a preparação dos alunos da 3ª série para os concursos vestibulares, com ênfase dos conteú- dos exigidos nos vestibulares regionais.
+**Art. 2°.** As provas do Exame Simulado do Ensino Médio do Estado - Simuladão deverão ser elaboradas visando a preparação dos alunos da 3ª série para os concursos vestibulares, com ênfase dos conteúdos exigidos nos vestibulares regionais.
 
 **Art. 3°.** Caberá ao Poder Executivo regulamentar esta Lei no prazo de 90 (noventa) dias, a contar da sua publicação.
 

@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.225 , de 3 de dezembro de 1964 Autoriza a concessão de pen- são.
+LEI N.° 3.225 , de 3 de dezembro de 1964 Autoriza a concessão de pensão.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art: 19 - Fica o Chefe do Executivo autorizado a conceder a D. Maria Toscano de Carvalho, viúva do ex-tenente da Polícia Militar do Esta- do, João Félix de Carvalho, uma pensão mensal de Cr$ 10. 000, 00 (dez mil cru. zeiros).
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art: 19 - Fica o Chefe do Executivo autorizado a conceder a D. Maria Toscano de Carvalho, viúva do ex-tenente da Polícia Militar do Estado, João Félix de Carvalho, uma pensão mensal de Cr$ 10. 000, 00 (dez mil cru. zeiros).
 
 **Art. 29** - É aberto o crédito especial de Cr$ 40.000,00 (qua renta mil cruzeiros) no corrente exercício, para atender às despesas decorren tes da presente Lei.
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 27 de
 
-LEI N.° 4.167 de 19 80 agosto Reajusta vencimentos, salá- rios, soldos e proventos dos servidores es taduais, civis e militares e dã outras pro vidências.
+LEI N.° 4.167 de 19 80 agosto Reajusta vencimentos, salários, soldos e proventos dos servidores es taduais, civis e militares e dã outras pro vidências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Ficam reajustados, na forma das Tabelas 1, 2, 3 e 4 do Anexo I, os níveis de retribuição dos cargos efetivos integrantes dos Quadros Per manentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado.
 
-**Art. 2°** - Os vencimentos dos membros da Magistratura, do Minis- tério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribu nal de Contas do Estado, bem assim os dos integrantes do Grupo Serviços Juridicos passam a ter os valores fixados nas Tabelas Unicas dos Anexos II, III, IV, V, VI,VII e VIII.
+**Art. 2°** - Os vencimentos dos membros da Magistratura, do Ministério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribu nal de Contas do Estado, bem assim os dos integrantes do Grupo Serviços Juridicos passam a ter os valores fixados nas Tabelas Unicas dos Anexos II, III, IV, V, VI,VII e VIII.
 
 **Art. 3°** - O vencimento e a gratificação de representação dos cargos de provimento em comissão dos Quadros Permanentes do Serviço Civil da Adminis tração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secreta ria do Tribunal de Contas do Estado passam a vigorar de acordo com as Tabelas 1, 2, 3, 4, 5, 6 e 7 do Anexo IX.
 
@@ -35,29 +35,29 @@ Onde se lê: LEI N° 4.167, de 1° de setembro de 1980 Leia-se: LEI N° 4.167, d
 
 2.
 
-**Art. 59** - São fixados, de acordo com as Tabelas 1, 2 e 3 do Anexo XI, os valores de retribuição do Grupo Tributa- ção, Arrecadação e Fiscalização, os dos cargos de Técnico de Con- trole Externo e de Auxiliar de Controle Externo do Tribunal Contas do Estado, bem assim os de Técnico de Controle Interno Auxiliar de Controle Interno da Secretaria das Finanças.
+**Art. 59** - São fixados, de acordo com as Tabelas 1, 2 e 3 do Anexo XI, os valores de retribuição do Grupo Tributação, Arrecadação e Fiscalização, os dos cargos de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal Contas do Estado, bem assim os de Técnico de Controle Interno Auxiliar de Controle Interno da Secretaria das Finanças.
 
-**Art. 69** - Os cargos integrantes dos Grupos Ou- tras Atividades de Nível Superior (ANS) da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Se- cretaria do Tribunal de Contas do Estado passam a ter os níveis de retribuição reajustados na forma das Tabelas 1, 2 e 3 do Anexo XII.
+**Art. 69** - Os cargos integrantes dos Grupos Outras Atividades de Nível Superior (ANS) da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado passam a ter os níveis de retribuição reajustados na forma das Tabelas 1, 2 e 3 do Anexo XII.
 
-**Art. 70** - São reajustados, na forma das Tabelas 1, 2 e 3 do Anexo XIII, os valores de retribuição dos cargos inte grantes dos Quadros Suplementares da Administração Direta do Po- der Executivo e do Grupo Magistério.
+**Art. 70** - São reajustados, na forma das Tabelas 1, 2 e 3 do Anexo XIII, os valores de retribuição dos cargos inte grantes dos Quadros Suplementares da Administração Direta do Poder Executivo e do Grupo Magistério.
 
 **Art. 89** - Fica o subsídio Vitalício dos Ex-Gover nadores, a que se refere a Emenda Constitucional n° 19/80, reajus tado para o valor estabelecido no Anexo XIV.
 
-**Art. 99** - O soldo dos policiais-militares, ati- vos e reformados, fica reajustado de acordo com a Tabela Unica do
+**Art. 99** - O soldo dos policiais-militares, ativos e reformados, fica reajustado de acordo com a Tabela Unica do
 
 Anexo XV, observado o escalonamento vertical previsto no art. 108 da Lei n° 3.940, de 29 de novembro de 1977.
 
 **Art. 10** - Os servidores contratados pelo regime da Consolidação das Leis do Trabalho, ocupantes de funções para cujo ingresso e desempenho se exija diploma de curso superior, te rão os seus salários reajustados para o valor atribuído ao nível inicial das categorias funcionais do Grupo Outras Atividades de Nível Superior (ANS).
 
-**Art. 11** - O salário família passa a ser pago na importância de CR$ 150,00 (cento e cinquenta cruzeiros), por de- pendente, respeitado, para a sua concessão, o regime juridico a que esteja sujeito o servidor.
+**Art. 11** - O salário família passa a ser pago na importância de CR$ 150,00 (cento e cinquenta cruzeiros), por dependente, respeitado, para a sua concessão, o regime juridico a que esteja sujeito o servidor.
 
 **Art. 12** - Os salérios dos servidores da Adminis tração Direta do Poder Executivo, da Secretaria do Tribunal Justiça e da Secretaria do Tribunal de Contas do Estado, regidos pela C.L.T. ficam reajustados em 50% (cinquenta por cento) excluí do o abono provisório de que trata a Lei 4.135, de 17.04.1980.
 
 3 .
 
-**Art. 13** - Os proventos dos inativos, entendidos no seu valor global e excluído o abono provisório, são reajusta- dos em 50% (cinquenta por cento).
+**Art. 13** - Os proventos dos inativos, entendidos no seu valor global e excluído o abono provisório, são reajustados em 50% (cinquenta por cento).
 
-**Art. 14** - No caso dos arts. 12 e 13, procedido o reajuste, será acrescido ao resultado o valor do abono provisõ- rio, que passara a fazer parte integrante do salário e do proven- to .
+**Art. 14** - No caso dos arts. 12 e 13, procedido o reajuste, será acrescido ao resultado o valor do abono provisõ- rio, que passara a fazer parte integrante do salário e do provento .
 
 Parágrafo Único - Salvo a hipótese deste artigo, abono nenhum calculo de reajustamento podera tomar por base o provisório, que fica extinto.
 
@@ -67,7 +67,7 @@ Parágrafo Único - Salvo a hipótese deste artigo, abono nenhum calculo de reaj
 
 **Art. 17** - 0 valor da parcela, de que trata o art. 90 do Decreto n° 8.460, de 18 de abril de 1980, fica estabelecido em CR$ 694,00 (seiscentos e noventa e quatro cruzeiros). abaixo
 
-**Art. 18** - Ficam classificados, na forma indicada, os seguintes cargos de provimento em comissão, integran- tes do Grupo Direção e Assessoramento Superiores (DAS).
+**Art. 18** - Ficam classificados, na forma indicada, os seguintes cargos de provimento em comissão, integrantes do Grupo Direção e Assessoramento Superiores (DAS).
 
 I - no nível DAS-1; Diretor Geral de Secretaria;
 
@@ -75,17 +75,17 @@ II - no nível DAS-3;
 
 a) Coordenador de Controle de Pessoal;
 
-b) Coordenador de Assessoría Especial da Se- cretaria da Administração;
+b) Coordenador de Assessoría Especial da Secretaria da Administração;
 
 c) Diretor Adjunto de Manutenção;
 
-d) Coordenador da Unidade Setorial de Finan- ças do Gabinete Civil do Governador.
+d) Coordenador da Unidade Setorial de Finanças do Gabinete Civil do Governador.
 
 **Art. 19** - A disponibilidade consignada a cada Se cretaria de Estado pelo Decreto n° 7.933, de 26 de março de 1979,
 
 4 . para pagamento das gratificações de assessoria especial, é fixada em CR$ 195.000,00 (cento e noventa e cinco mil cruzeiros).
 
-**Art. 20** - Fica incluída no Grupo Outras Ativida des de Nível Superior, de que trata a Lei nº 4.021, de 30 de no- vembro de 1978, a categoria funcional Psicólogo, Cód. ANS. 916.
+**Art. 20** - Fica incluída no Grupo Outras Ativida des de Nível Superior, de que trata a Lei nº 4.021, de 30 de novembro de 1978, a categoria funcional Psicólogo, Cód. ANS. 916.
 
 **Art. 21** - É o Poder Executivo autorizado a abrir no corrente exercício, o crédito suplementar de, até CR$ ....... 630.000.000,00 (seiscentos e trinta milhões de cruzeiros), para fa zer face às despesas decorrentes da execução desta lei.
 

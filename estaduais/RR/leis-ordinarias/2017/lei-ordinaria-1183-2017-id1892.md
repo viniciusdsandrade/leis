@@ -165,7 +165,7 @@ III - Secretaria-Executiva.
 
 **Art. 9°** Para fins desta Lei considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza fisica, mental, intelectual ou sensorial, o qual, em interação com diversas barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdades de condições com as demais pessoas.
 
-**Art. 10** O atendimento dos direitos da pessoa com deficiência, no âmbito Estadual, far- se-á, por meio de:
+**Art. 10** O atendimento dos direitos da pessoa com deficiência, no âmbito Estadual, far-se-á, por meio de:
 
 I - políticas públicas voltadas às necessidades e direitos das pessoas com deficiência, que assegurem a sua inclusão em programas que visem o desenvolvimento pleno e que respeitem os direitos estabelecidos na legislação pátria;
 

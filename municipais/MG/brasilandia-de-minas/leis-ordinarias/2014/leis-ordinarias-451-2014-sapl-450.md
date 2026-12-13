@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/450"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/423/text"
 sha256_fonte: "06661190d09df8091f2b19e670bd2f2c6fe16c8152f7c68e340554c4800f7596"
-sha256_texto: "afdcc91148c9c436695a4d81d7c2a53ff464fc28b726c429d21110af4322c8a1"
+sha256_texto: "0bc3f08f752999d1f207a97947049ec30fc3e79d872b8103e60dfef25a1fc96b"
 capturado_em_fonte: "2026-10-27T19:49:00.258581-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -174,7 +174,7 @@ Os recursos administrativos provenientes das multas de que trata esta lei serão
 
 Art. 10.
 
-As despesas com a execução desta lei correrão pelas dotações orça- mentárias próprias, suplementadas se necessária.
+As despesas com a execução desta lei correrão pelas dotações orçamentárias próprias, suplementadas se necessária.
 
 
 Art. 11.

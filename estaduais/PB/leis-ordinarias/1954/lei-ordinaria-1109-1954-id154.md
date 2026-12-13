@@ -21,9 +21,9 @@ LEI H8 1.109, DE 15 DE DEZEMBRO DE 1954. Concede pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legi lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica Instituida a pensão mensal de ($ 900,00 ( novecentos cruzeiros) em favor de D. Raimunda Leônida da Silva de Doralice Maria do Espfrito Santo, viúva e filha, respectivamen- te, do ex-sub-tenente da Polícia M1l1tar do Estado - Manoel Gato da Silva.
+**Art. 10** - Fica Instituida a pensão mensal de ($ 900,00 ( novecentos cruzeiros) em favor de D. Raimunda Leônida da Silva de Doralice Maria do Espfrito Santo, viúva e filha, respectivamente, do ex-sub-tenente da Polícia M1l1tar do Estado - Manoel Gato da Silva.
 
-**Art. 28** - A pensão, ora instituida, será dividida duas quotas-partes de (3 450,00 (quatrocentos e cinquenta cruzeires) • terá vigência enquanto não se desatenderen os dispositivos cons- tantes da le1 129, de 23 de Setembro de 1948 ou lei que a modifi - que-
+**Art. 28** - A pensão, ora instituida, será dividida duas quotas-partes de (3 450,00 (quatrocentos e cinquenta cruzeires) • terá vigência enquanto não se desatenderen os dispositivos constantes da le1 129, de 23 de Setembro de 1948 ou lei que a modifi - que-
 
 **Art. 38** - Fica o Govêrno do Estado autorizado a abr1I » no corrente exercicio, o credito até a importância de A 5.400,00 ( cinco mil e quatrocentos cruzeiros) para cumprimento da presente la
 

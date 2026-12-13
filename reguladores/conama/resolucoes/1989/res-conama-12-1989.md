@@ -19,7 +19,7 @@ RESOLUÇÃO CONAMA nº 12, de 14 de setembro de 1989 Publicada no DOU, de 18 de 
 
 Correlações: · Revoga a Resolução no 2/88
 
-Dispõe sobre a proibição de atividades em Área de Rele- vante Interesse Ecológico que afetem o ecossistema.
+Dispõe sobre a proibição de atividades em Área de Relevante Interesse Ecológico que afetem o ecossistema.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o Inciso IX do artigo 17 do seu Regimento Interno, e Considerando o disposto nos artigos 215, 216 e 225 da Constituição Federal, bem como o art 9o, alínea VI da Lei no 7.804, de 18 de julho de 1989, o artigo 7o do Decreto no 88.351, de 1 de junho de 198314 e o art. 7o do Decreto nº 89.336, de 31 de janeiro de 1984; Considerando que a Resolução CONAMA nº 2, de 16 de março de 198815, precisa ser aperfeiçoada e adaptada à nova Constituição Federal, resolve:
 
@@ -31,11 +31,11 @@ II - a proteção especial a espécies de biota localmente raras;
 
 III - a harmonia da paisagem.
 
-**Art. 2o** Entre outras atividades não predatórias, é permitido o exercício do pastoreio equilibrado e a colheita limitada de produtos naturais, desde que devidamente contro- lados pelos órgãos supervisores e fiscalizadores.
+**Art. 2o** Entre outras atividades não predatórias, é permitido o exercício do pastoreio equilibrado e a colheita limitada de produtos naturais, desde que devidamente controlados pelos órgãos supervisores e fiscalizadores.
 
 **Art. 3o** O Poder Público Federal, Estadual ou Municipal que houver criado a ARIE, indicará o órgão supervisor e fiscalizador da mesma, e poderá estabelecer proibições ou restrições tendo em vista o disposto no artigo 1o.
 
-**Parágrafo único.** A fiscalização das ARIEs poderá ser delegada no todo ou em parte, mediante convênio, a outro público ou poder, através de acordo, ser executada em cola- boração com uma Fundação ou Associação Civil com objetivos conservacionistas e sem finalidade de lucro.
+**Parágrafo único.** A fiscalização das ARIEs poderá ser delegada no todo ou em parte, mediante convênio, a outro público ou poder, através de acordo, ser executada em colaboração com uma Fundação ou Associação Civil com objetivos conservacionistas e sem finalidade de lucro.
 
 Art 4o Fica revogada a Resolução CONAMA nº 2, de 13 de junho de198816.
 

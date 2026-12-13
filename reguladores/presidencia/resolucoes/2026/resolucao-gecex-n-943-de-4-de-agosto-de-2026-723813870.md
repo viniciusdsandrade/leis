@@ -4274,7 +4274,7 @@ Máquinas automáticas para personalização de cartões plásticos (padrão sma
 
 283
 
-Mesas de empilhamento de núcleo, dotadas de: sistema hi-dráulico com inclinação até 90graus e operação via comando elé-trico e CLP, com capacidade de carga de 200t, contruidas em aço de alta resistência com a função de empilhamento e verticalização de chapas de aço silicio para formação do núcleo a ser montado em transformadores elétricos.
+Mesas de empilhamento de núcleo, dotadas de: sistema hidráulico com inclinação até 90graus e operação via comando elétrico e CLP, com capacidade de carga de 200t, contruidas em aço de alta resistência com a função de empilhamento e verticalização de chapas de aço silicio para formação do núcleo a ser montado em transformadores elétricos.
 
 30/07/2028
 

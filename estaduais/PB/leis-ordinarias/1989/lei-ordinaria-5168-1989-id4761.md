@@ -31,7 +31,7 @@ D Pres iden te da Asse mblé ia Legi slati va prom ulga, nos term os do Art. 66,
 
 Ao Nort e, com o Mun icípi o de Cacim ba de Arei a.
 
-Ao Sul, com o Mun icípio de Dest erro inici ando -se no deno mina do "Mata Burro de Cíce ro Auré lio"1 e aí segu indo em fren - te marg eando a rodo via asfa ltada que dá acess o as cidad es Dest er- ro-T apero á até o. sítio denom inado "Gan cho" daí em dian te pross egue numa linha incli nada até atin gir b Riach o deno mina do "Ria chão • até sua embo cadur a no rio Dest erro, até os limi tes com o Mun icípi o de Tape roá,
+Ao Sul, com o Mun icípio de Dest erro inici ando -se no deno mina do "Mata Burro de Cíce ro Auré lio"1 e aí segu indo em fren - te marg eando a rodo via asfa ltada que dá acess o as cidad es Dest erro-T apero á até o. sítio denom inado "Gan cho" daí em dian te pross egue numa linha incli nada até atin gir b Riach o deno mina do "Ria chão • até sua embo cadur a no rio Dest erro, até os limi tes com o Mun icípi o de Tape roá,
 
 A leste , com o Mun icípi o de Tape roá.
 

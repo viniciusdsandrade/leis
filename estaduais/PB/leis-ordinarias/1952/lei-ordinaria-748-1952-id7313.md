@@ -17,21 +17,21 @@ baixado_em: 2026-10-13
 
 - 52 - construção de edificio na cidade de Campina Grande, na importân - cia de Cr$. 800.000,00. O GOVERADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sar- meguinte Lei: ciono a
 
-**Art. 11** - Fica o Govêrno do Estado autorizado a abrir o crédito de O$ 800.000,00 (oitocentos mil cruzeiros), para ocor- rer às despesas de construção de um edificio em Campina Grande , destinado à Delegacis de Polícia e à 3ª Circunscrição de Trânsito.
+**Art. 11** - Fica o Govêrno do Estado autorizado a abrir o crédito de O$ 800.000,00 (oitocentos mil cruzeiros), para ocorrer às despesas de construção de um edificio em Campina Grande , destinado à Delegacis de Polícia e à 3ª Circunscrição de Trânsito.
 
 Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogados as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joño Pen soa, 30 de junho de 1952; 649 de Proclamação da República. JOSE AMERICO Ogias Nacre Gomes
 
 (Publicado ro "Diário Oficial" de 5.7.52). "" " 1 " 0 " 1 " 19
 
-LEI Nº 748, de 28 de julho de 1952. Autoriza a abertura do crédito es- pecial de 0$ 60.000,00 para reparos e limpe- za de predio.
+LEI Nº 748, de 28 de julho de 1952. Autoriza a abertura do crédito especial de 0$ 60.000,00 para reparos e limpeza de predio.
 
 - 53 - Faço saber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a a - brir pela Secretaria de Educação e Saúde, o crédito espedial de Cr$ 60.000,00 (sessenta mil cruzeiros), destinado a reparos e con- sertos no Pavilhão para Tuberculosos "Adriano Brocos", anexo ao Hospital Regional de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a a - brir pela Secretaria de Educação e Saúde, o crédito espedial de Cr$ 60.000,00 (sessenta mil cruzeiros), destinado a reparos e consertos no Pavilhão para Tuberculosos "Adriano Brocos", anexo ao Hospital Regional de Cajazeiras.
 
 **Art. 21** - Constitue recursos financeiros para a aber tura do presente crédito o saldo existente no erário.
 
-**Art. 31** - O crédito autcrizado pela presente Lei te- rá a vigencia dilatada por dois exercícios, revogadas as disposi - gões em contrário. Palácio do Govêrno do Estado da Paraíba, em Joño Pes soa, 28 de julho de 1952; 640 da Proclamaçno de República. JOSÉ AMERICO Jose Medeiros
+**Art. 31** - O crédito autcrizado pela presente Lei terá a vigencia dilatada por dois exercícios, revogadas as disposi - gões em contrário. Palácio do Govêrno do Estado da Paraíba, em Joño Pes soa, 28 de julho de 1952; 640 da Proclamaçno de República. JOSÉ AMERICO Jose Medeiros
 
 (Publicado no "Diário Oficial" de 31.7.52). " " " " " " " " " "
 

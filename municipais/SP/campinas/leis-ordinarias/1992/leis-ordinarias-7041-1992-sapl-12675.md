@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12675"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12675/12675_texto_integral.pdf"
 sha256_fonte: "43c892fd4f86a048808679395d2a346248a72fd035ad399cf8d769d1de0bcf5a"
-sha256_texto: "3e6af2db9221601cdf457ca17d821caeeec20fa10e04931850487ca149063b24"
+sha256_texto: "497a21aff134dab4f184036c2652c9c3bab4c803f2620eda55f735b0b60495e0"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA SIDNEI PERIN” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas “Rua Sidnei Perin” a Rua 01 da Vila Mingone, com início na Rua Alfredo Octaviano Pompeu do Amaral e término na divisa da gleba de Feliciano Missio.
+**Artigo 1º** - Ficam denominadas “Rua Sidnei Perin” a Rua 01 da Vila Mingone, com início na Rua Alfredo Octaviano Pompeu do Amaral e término na divisa da gleba de Feliciano Missio.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de Junho de 1992
 

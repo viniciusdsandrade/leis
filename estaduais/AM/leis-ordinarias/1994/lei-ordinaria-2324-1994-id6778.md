@@ -19,11 +19,11 @@ LEI Nº 2324 de 29/12/1994
 
 AUTORIZA o Poder Executivo a contratar refinanciamento, com a União, para liquidação de dívidas contraídas por entidades da Administração indireta do Estado, junto a credores estrangeiros.
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contratar com a União Federal o refinanciamento de dívidas oriundas de operações de crédito externo, vencidas ou vincendas, contraídas por autarquias, fundações públicas, empresas públicas, sociedades de economia mista ou quaisquer outras entidades da administração indireta das quais o Estado detenha direta ou indiretamente o con-trole acionário. MLMF:.
+**Art. 1º** - Fica o Poder Executivo autorizado a contratar com a União Federal o refinanciamento de dívidas oriundas de operações de crédito externo, vencidas ou vincendas, contraídas por autarquias, fundações públicas, empresas públicas, sociedades de economia mista ou quaisquer outras entidades da administração indireta das quais o Estado detenha direta ou indiretamente o controle acionário. MLMF:.
 
-Parágrafo Único - Os refinanciamentos de que trata o "caput" deste artigo são limitados aos valores da dívida externa vencida e vencenda, devendo ser observadas as mesmas condições ob-tidas nos acordos de renegociação firmados pela União com os credores estrangeiros.
+Parágrafo Único - Os refinanciamentos de que trata o "caput" deste artigo são limitados aos valores da dívida externa vencida e vencenda, devendo ser observadas as mesmas condições obtidas nos acordos de renegociação firmados pela União com os credores estrangeiros.
 
-**Art. 2º** - As operações de refinanciamento autoriza-das por esta lei poderão ser garantida pela cessão de créditos relativos às quotas próprias do Estado, na forma do art. 159, inci-sos I, alínea "a", e II da Constituição Federal, bem como por outros bens ou direitos legalmente admitidos e, complementarmente, pelas receitas próprias das entidades referidas no artigo anterior.
+**Art. 2º** - As operações de refinanciamento autoriza-das por esta lei poderão ser garantida pela cessão de créditos relativos às quotas próprias do Estado, na forma do art. 159, incisos I, alínea "a", e II da Constituição Federal, bem como por outros bens ou direitos legalmente admitidos e, complementarmente, pelas receitas próprias das entidades referidas no artigo anterior.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 

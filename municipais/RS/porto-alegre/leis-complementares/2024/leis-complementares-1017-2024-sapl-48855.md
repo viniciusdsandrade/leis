@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; 24.0.000060169-8\r\n\r\
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48855"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48855/lc_1017.docx"
 sha256_fonte: "481e6aa9a5f255f14d75228bb531371feff0168f45d1f33984c338a88acaddb8"
-sha256_texto: "0b3128bd213a6320dc39c12b918d64b7dae0b650c04f2bd07e50dee353504c36"
+sha256_texto: "53f9503f78342388384c3607c02c07fe9368a0ddc455bc9e2d8adf2dd96a96b4"
 baixado_em: "2026-10-28"
 ---
 
@@ -23,21 +23,25 @@ Suspende a obrigatoriedade do cumprimento de obrigações tributárias acessóri
 
 de 1973; e inclui § 13 no art. 8º da Lei Complementar nº 197, de 21 de março de 1989.
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica suspensa por 60 (sessenta) dias a obrigatoriedade do cumprimento das obrigações tributárias acessórias pelo sujeito passivo.
 
-**§ 1º** Excetuam-se da suspensão prevista no caput deste artigo:
+**§ 1º** Excetuam-se da suspensão prevista no *caput* deste artigo:
 
-– emissão da Nota Fiscal de Serviços Eletrônica (NFS-e), prevista no inc. I do art. 32 da Lei Complementar nº 7, de 7 dezembro 1973;
+I – emissão da Nota Fiscal de Serviços Eletrônica (NFS-e), prevista no inc. I do art. 32 da Lei Complementar nº 7, de 7 dezembro 1973;
 
-– escrituração e apresentação da Declaração Mensal do Imposto sobre Serviços de Qualquer Natureza (DECWEB), previstas nos incs. II e IV do art. 32 da Lei Complementar nº 7, de 1973; e
+II – escrituração e apresentação da Declaração Mensal do Imposto sobre Serviços de Qualquer Natureza (DECWEB), previstas nos incs. II e IV do art. 32 da Lei Complementar nº 7, de 1973; e
 
-– apresentação do demonstrativo da receita operacional, prevista no § 4º do art. 6º da Lei Complementar nº 197, de 21 de março de 1989.
+III – apresentação do demonstrativo da receita operacional, prevista no § 4º do art.
 
-**§ 2º** As instituições financeiras de que trata a Lei Complementar nº 956, de 28 de setembro de 2022, não estão contempladas pela suspensão disposta no caput deste artigo.
+6º da Lei Complementar nº 197, de 21 de março de 1989.
 
-**Art. 2º** VETADO Art. 3º VETADO Art. 4º VETADO Art. 5º VETADO Art. 6º VETADO Art. 7º VETADO Art. 8º VETADO Art. 9º VETADO Art. 10. VETADO
+**§ 2º** As instituições financeiras de que trata a Lei Complementar nº 956, de 28 de setembro de 2022, não estão contempladas pela suspensão disposta no *caput* deste artigo.
+
+**Art. 2º** VETADO **Art. 3º** VETADO **Art. 4º** VETADO **Art. 5º** VETADO **Art. 6º** VETADO **Art. 7º** VETADO **Art. 8º** VETADO **Art. 9º** VETADO **Art. 10.** VETADO
 
 **Art. 11.** VETADO
 

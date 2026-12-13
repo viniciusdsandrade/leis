@@ -11,25 +11,27 @@ versao_texto: "texto integral anexado no SAPL municipal; 22.0.000052406-2"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/45428"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/45428/967_-_r0631-22_-_institui_incentivo_para_a_regularizacao_de_transacoes-_itbi_-_22.0.000052406-2.docx"
 sha256_fonte: "a98a5320f8e22028bd2e60af8f99ad370d856efcd428741d4fd85c9e5c3051c7"
-sha256_texto: "3f54f25a1e08c32e3d6c22ef8e3d64062307f4962534d0b80091e6b9018f1e53"
+sha256_texto: "438dc109ef41f9ba8648d360a8f3cdefe1c8c470f1f8d83736f1e83c4b621d98"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 967, de 28 de dezembro de 2022
 
-LEI COMPLEMENTAR Nº 967, DE 28 DE DEZEMBRO DE 2022.
+**LEI COMPLEMENTAR Nº 967, DE 28 DE DEZEMBRO DE 2022.**
 
 Institui incentivo para a regularização de transações de compra e venda, de permuta e de dação em pagamento, por meio da redução da alíquota do Imposto de Transmissão de Bens Imóveis (ITBI).
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica instituído incentivo, por meio da redução de alíquota do Imposto de Transmissão de Bens Imóveis (ITBI), para a regularização das transações de compra e venda, de permuta e de dação em pagamento.
 
-**Parágrafo único.** O incentivo referido no caput deste artigo é destinado aos contratos de promessa de compra e venda, de permuta e de dação em pagamento que estejam quitados ou não e que venham a ser formalizados por meio de escritura pública.
+**Parágrafo único.** O incentivo referido no *caput* deste artigo é destinado aos contratos de promessa de compra e venda, de permuta e de dação em pagamento que estejam quitados ou não e que venham a ser formalizados por meio de escritura pública.
 
 **Art. 2º** Fica estabelecida alíquota de 1,5% (um vírgula cinco por cento) para as transações de compra e venda, de permuta e de dação em pagamento realizadas até 31 de dezembro de 2021 que ainda não tenham sido formalizadas por escritura pública junto ao Tabelionato de Registro de Imóveis.
 
-**§ 1º** Para fins de enquadramento no incentivo de que trata esta Lei Complementar, o contribuinte deverá apresentar 1 (um) dos seguintes documentos comprobatórios de que a transação ocorreu no período especificado no caput deste artigo:
+**§ 1º** Para fins de enquadramento no incentivo de que trata esta Lei Complementar, o contribuinte deverá apresentar 1 (um) dos seguintes documentos comprobatórios de que a transação ocorreu no período especificado no *caput* deste artigo:
 
 I – contrato de promessa de compra e venda, de permuta ou de dação em pagamento realizado por instrumento público, na data da sua assinatura;
 
@@ -65,7 +67,7 @@ e) termo de quitação com firma reconhecida, assinatura eletrônica ou digital,
 
 **Art. 4º** As guias de ITBI serão objeto de exame por Auditor-Fiscal da Receita Municipal em até 10 (dez) dias úteis.
 
-**§ 1º** No caso de deferimento, a guia será estimada e liberada para impressão no prazo previsto no caput deste artigo.
+**§ 1º** No caso de deferimento, a guia será estimada e liberada para impressão no prazo previsto no *caput* deste artigo.
 
 **§ 2º** No caso de indeferimento, a guia será cancelada.
 
@@ -85,9 +87,13 @@ e) termo de quitação com firma reconhecida, assinatura eletrônica ou digital,
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 28 de dezembro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Nelson Nemo Franchini Marisco, Procurador-Geral do Município, em exercício.
+Nelson Nemo Franchini Marisco,
+
+Procurador-Geral do Município, em exercício.
 

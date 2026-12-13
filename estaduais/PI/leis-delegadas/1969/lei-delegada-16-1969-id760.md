@@ -37,7 +37,7 @@ VII - gerir os dinheiros e outros valôres do Estado;
 
 VIII - orientar os contribuintes no cumprimento de suas obrigações fisca
 
-IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas fi nalidades.
+IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 ESTADODO PRALY
 
@@ -63,7 +63,7 @@ VIII - orientar os contribuintes no cumrimento de suas obrigaçõos fisca
 
 IX - resolver questões oriundos da interpretagão e aplicação de leis e regulamentos fiscais e tributários, en nível aduinistrativo;
 
-X - exercer outras competências necessárias ao cumprimento de suas fi nalidades.
+X - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 ESTADODO FRALD
 
@@ -87,7 +87,7 @@ VII - gerir os dinheiros e outros valôres do Estado;
 
 VIII - orientar os contribuintes no cumprimento de suas obrigações fisca
 
-IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas fi nalidades.
+IX - resolver questões oriundas da interpretação e aplicação de leis e regulanentos fiscais e tributários, em nível aduinistrativo; . X - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -141,7 +141,7 @@ V - coordenar as relações adninistrativas com os Poderes do Es tado.
 
 Art. 4e - A Assessoria de Progranação e Orçamento, compete a execu - das atividades relativas à progranação e orçamento, organização e esta - tística administrativas na área da Secretaria, atendidas as disposições 1e- gais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -175,7 +175,7 @@ V - coordenar as relações adninistrativas con os Poderes do Es tado.
 
 **Art. 49** - A Assessoria de Progranação e Organento, compete a execu - ção das atividades relativas à progranação e organento, organização e esta - tística, administrativas na área da Secretaria, atendidas as disposições lc- gais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -209,7 +209,7 @@ V - coordenar as relações administrativas con os Poderes do Es tado.
 
 Art. 4a - A Assessoria de Programação e Orçamento, compete a execu - cão das atividades relativas à progranação e orçamento, organização e esta - tística administrativas na área da Secretaria, atendidas as disposições le- sais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -217,7 +217,7 @@ II - realizar estudos sôbre as repartições arrecadadoras e sô - bre fiscaliz
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 59** - Ao Serviço de Administragão Geral, compete exercer as ati- vidades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da secretaria, atendi- das as disposições legais específicas.
+**Art. 59** - Ao Serviço de Administragão Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Do Departamento da Fazenda
 
@@ -235,7 +235,7 @@ II - controlar a restituição e devolução de receitas;
 
 III - controlar a inscrição e cobrança da Dívida Ativa;
 
-IV - controlar os suprimentos e as Ordens de Pagamento is Agên- cias Arrecadadoras.
+IV - controlar os suprimentos e as Ordens de Pagamento is Agências Arrecadadoras.
 
 **Art. 80** - Às Estações Arrecadadoras, compete:
 
@@ -247,7 +247,7 @@ III - promover e organizar leilões públicos de mercadorias a-
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 59** - Ao Serviço de Administragão Geral, compete exercer as ati- vidades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da secretaria, atendi- das as disposições legais específicas.
+**Art. 59** - Ao Serviço de Administragão Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Do Departamento da Fazenda
 
@@ -265,7 +265,7 @@ II - controlar a restituição e devolução de receitas;
 
 III - controlar a inscrição e cobrança da Dívida Ativa;
 
-IV - controlar os suprimentos e as Ordens de Pagamento is Agên- cias Arrecadadoras.
+IV - controlar os suprimentos e as Ordens de Pagamento is Agências Arrecadadoras.
 
 **Art. 80** - Às Estações Arrecadadoras, compete:
 
@@ -277,7 +277,7 @@ III - promover e organizar leilões públicos de mercadorias a-
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 58** - Ao Serviço de Administragão Geral, compete exercer as ati- vidades de Administração Geral, nas áreas de pessoal, material, patrimônio ! móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendi- das as disposições legais específicas.
+**Art. 58** - Ao Serviço de Administragão Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ! móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### seção IV Do Departamento da Fazenda
 
@@ -295,7 +295,7 @@ II - controlar a restituição e devolução de receitas;
 
 III - controlar a inscrição e cobrança da Dívida Ativa;
 
-IV - controlar os suprimentos e as Ordens de Pagamento às Agên- cias Arrecadadoras.
+IV - controlar os suprimentos e as Ordens de Pagamento às Agências Arrecadadoras.
 
 **Art. 88** - Às Estações Arrecadadoras, compete:
 
@@ -307,7 +307,7 @@ III - promover e organizar leilões públicos de mercadorias a-
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 59** - Ao Serviço de Administração Geral, compete exercer as ati- vidades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendi- das as disposições legais específicas.
+**Art. 59** - Ao Serviço de Administração Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Do Departamento da Fazenda
 
@@ -325,7 +325,7 @@ II - controlar a restituição e devolução de receitas;
 
 III - controlar a inscrição e cobrança da Dívida Ativa;
 
-IV - controlar os suprimentos e as Ordens de Pagamento às Agên- cias Arrecadadoras.
+IV - controlar os suprimentos e as Ordens de Pagamento às Agências Arrecadadoras.
 
 **Art. 80** - Às Estações Arrecadadoras, compete:
 
@@ -361,7 +361,7 @@ III - instruir processos fiscais e de consulta de contribuintes;
 
 IV - controlar as isenções fiscais;
 
-V - organizar, proceder estudos e manter sistenas de contrôle indire- to da arrecadação;
+V - organizar, proceder estudos e manter sistenas de contrôle indireto da arrecadação;
 
 VI - elaborar normas para arrecadação, fiscalização e orientação dos ' contribuintes;
 
@@ -401,7 +401,7 @@ III - instruir processos fiscais e de consulta de contribuintes;
 
 IV - controlar as isenções fiscais;
 
-V - organizar, proceder estudos e manter sistenas de contrôle indire- to da arrecadação;
+V - organizar, proceder estudos e manter sistenas de contrôle indireto da arrecadação;
 
 VI - elaborar normas para arrecadação, fiscalização e orientação dos ' contribuintes;
 
@@ -449,7 +449,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -491,7 +491,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -523,7 +523,7 @@ III - instruir processos fiscais e de consulta de contribuintes;
 
 IV - controlar as isenções fiscais;
 
-V - organizar, proceder estudos e manter sistenas de contrôle indire- to da arrecadação;
+V - organizar, proceder estudos e manter sistenas de contrôle indireto da arrecadação;
 
 VI - elaborar normas para arrecadação, fiscalização e orientação dos ' contribuintes;
 
@@ -563,7 +563,7 @@ III - instruir processos fiscais e de consulta de contribuintes;
 
 IV - controlar as isenções fiscais;
 
-V - organizar, proceder estudos e manter sistenas de contrôle indire- to da arrecadação;
+V - organizar, proceder estudos e manter sistenas de contrôle indireto da arrecadação;
 
 VI - elaborar normas para arrecadação, fiscalização e orientação dos ' contribuintes;
 
@@ -603,7 +603,7 @@ III - instruir processos fiscais e de consulta de contribuintes;
 
 IV - controlar as isenções fiscais;
 
-V - organizar, proceder estudos e manter sistenas de contrôle indire- to da arrecadação;
+V - organizar, proceder estudos e manter sistenas de contrôle indireto da arrecadação;
 
 VI - elaborar normas para arrecadação, fiscalização e orientação dos ' contribuintes;
 
@@ -653,7 +653,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -695,7 +695,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -737,7 +737,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -779,7 +779,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -813,7 +813,7 @@ V - coordenar as relações adninistrativas con os Poderes do Es tado.
 
 **Art. 49** - A Assessoria de Progranação e Organento, compete a execu - ção das atividades relativas à progranação e organento, organização e esta - tística, administrativas na área da Secretaria, atendidas as disposições lc- gais específicas.
 
-**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específi cas:
+**Parágrafo único** - Além das competências previstas à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
 I - avaliar o comportamento da receita;
 
@@ -821,7 +821,7 @@ II - realizar estudos sôbre as repartições arrecadadoras e sô - bre fiscaliz
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 58** - Ao Serviço de Administragão Geral, compete exercer as ati- vidades de Administração Geral, nas áreas de pessoal, material, patrimônio ! móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendi- das as disposições legais específicas.
+**Art. 58** - Ao Serviço de Administragão Geral, compete exercer as atividades de Administração Geral, nas áreas de pessoal, material, patrimônio ! móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### seção IV Do Departamento da Fazenda
 
@@ -839,7 +839,7 @@ II - controlar a restituição e devolução de receitas;
 
 III - controlar a inscrição e cobrança da Dívida Ativa;
 
-IV - controlar os suprimentos e as Ordens de Pagamento às Agên- cias Arrecadadoras.
+IV - controlar os suprimentos e as Ordens de Pagamento às Agências Arrecadadoras.
 
 **Art. 88** - Às Estações Arrecadadoras, compete:
 
@@ -851,7 +851,7 @@ III - promover e organizar leilões públicos de mercadorias a-
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 59** - Ao Serviço de Adninistração Geral, compete exercer as ati- vidades de Administração Geral, nas areas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendi- das as disposições legais específicas.
+**Art. 59** - Ao Serviço de Adninistração Geral, compete exercer as atividades de Administração Geral, nas areas de pessoal, material, patrimônio ' móvel e serviços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Do Departamento da Fazenda
 
@@ -869,7 +869,7 @@ II - controlar a restituição e devolução de receitas;
 
 III - controlar a inscrição e cobrança da Dívida Ativa;
 
-IV - controlar os suprimentos e as Ordens de Pagamento às Agên- cias Arrecadadoras.
+IV - controlar os suprimentos e as Ordens de Pagamento às Agências Arrecadadoras.
 
 **Art. 89** - Às Estações Arrecadadoras, compete:
 
@@ -905,7 +905,7 @@ III - instruir processos fiscais e de consulta de contribuintes;
 
 IV - controlar as isenções fiscais;
 
-V - organizar, proceder estudos e manter sistenas de contrôle indire- to da arrecadação;
+V - organizar, proceder estudos e manter sistenas de contrôle indireto da arrecadação;
 
 VI - elaborar normas para arrecadação, fiscalização e orientação dos ' contribuintes;
 
@@ -955,7 +955,7 @@ XIII - elaborar normas contábeis.
 
 ##### Seção VIII Dos Órgãos Regionais de Finanças
 
-**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr dis- posto na legislação específica.
+**Art. 12** - Os Órgãos Regionais de Finanças reger-se-ão pelo que fôr disposto na legislação específica.
 
 #### CAPÍTULO IV ÓRGÃO COLEGIADO
 
@@ -1055,7 +1055,7 @@ Decretos anteriores da Secretaria de Finanças.
 
 Decretos anteriores da Secretaria de Finanças.
 
-**Art. 18** - As Unidades Organentárias da Secretoria de Finanças constantes da Lei nº 2.950, de 2 de dezembro de 1968 (Lei de Organento) fican substituídas, no exercício de 1969, pelas seguintes: Gabincte do Secretário, Assessoria de Progranação e Orgamento (APO), Serviço de Adninistregão Geral (SiG), Departanen to da Fazenda, Serviço de Contrôlo e Fiscalização e Contadoria Geral, Junta Co- mercial, Conselho de Contribuintes.
+**Art. 18** - As Unidades Organentárias da Secretoria de Finanças constantes da Lei nº 2.950, de 2 de dezembro de 1968 (Lei de Organento) fican substituídas, no exercício de 1969, pelas seguintes: Gabincte do Secretário, Assessoria de Progranação e Orgamento (APO), Serviço de Adninistregão Geral (SiG), Departanen to da Fazenda, Serviço de Contrôlo e Fiscalização e Contadoria Geral, Junta Comercial, Conselho de Contribuintes.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto no presente arti go o Poder Executivo promoverá a necessária redistribuição das dotações.
 
@@ -1079,7 +1079,7 @@ Decretos anteriores da Secretaria de Finanças.
 
 Decretos anteriores da Secretaria de Finanças.
 
-**Art. 18** - As Unidades Organentárias da Secretoria de Finanças constantes da Lei nº 2.950, de 2 de dezembro de 1968 (Lei de Organento) fican substituídas, no exercício de 1969, pelas seguintes: Gabincte do Secretário, Assessoria de Progranação e Orgamento (APO), Serviço de Adninistregão Geral (SiG), Departanen to da Fazenda, Serviço de Contrôlo e Fiscalização e Contadoria Geral, Junta Co- mercial, Conselho de Contribuintes.
+**Art. 18** - As Unidades Organentárias da Secretoria de Finanças constantes da Lei nº 2.950, de 2 de dezembro de 1968 (Lei de Organento) fican substituídas, no exercício de 1969, pelas seguintes: Gabincte do Secretário, Assessoria de Progranação e Orgamento (APO), Serviço de Adninistregão Geral (SiG), Departanen to da Fazenda, Serviço de Contrôlo e Fiscalização e Contadoria Geral, Junta Comercial, Conselho de Contribuintes.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto no presente arti go o Poder Executivo promoverá a necessária redistribuição das dotações.
 
@@ -1103,7 +1103,7 @@ Decretos anteriores da Secretaria de Finanças.
 
 Decretos anteriores da Secretaria de Finanças.
 
-**Art. 18** - As Unidades Organentárias da Secretoria de Finanças constantes da Lei nº 2.950, de 2 de dezembro de 1968 (Lei de Organento) fican substituídas, no exercício de 1969, pelas seguintes: Gabincte do Secretário, Assessoria de Progranação e Orgamento (APO), Serviço de Adninistregão Geral (SiG), Departanen to da Fazenda, Serviço de Contrôlo e Fiscalização e Contadoria Geral, Junta Co- mercial, Conselho de Contribuintes.
+**Art. 18** - As Unidades Organentárias da Secretoria de Finanças constantes da Lei nº 2.950, de 2 de dezembro de 1968 (Lei de Organento) fican substituídas, no exercício de 1969, pelas seguintes: Gabincte do Secretário, Assessoria de Progranação e Orgamento (APO), Serviço de Adninistregão Geral (SiG), Departanen to da Fazenda, Serviço de Contrôlo e Fiscalização e Contadoria Geral, Junta Comercial, Conselho de Contribuintes.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto no presente arti go o Poder Executivo promoverá a necessária redistribuição das dotações.
 

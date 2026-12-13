@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141230
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141230/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141230"
-sha256_texto: "f659b9a54bf2931427f85bf8955377c587c64ffd8d752e1c7da56a69e6e6b8f6"
+sha256_texto: "b9f81eacd2b452ae5e5fccfafe387e6806f3ebb9908abfefb9f3c7b68edac34d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4045, de 24 de outubro de 2024
@@ -154,7 +154,7 @@ Capítulos II e III;
 
 XI - sem a descrição precisa e completa do fato a que se referir ou sem os elementos necessários à sua solução, exceto se a inexatidão ou omissão for considerada escusável pela autoridade competente;
 
-19. Por fim, cabe observar que da ementa da Solução de Divergência Cosit n° 3, de 2019, que ora se adota como solução vinculante, consta o enunciado: “Aplica- se a presunção de 32% sobre a receita bruta decorrente da prestação de serviços de auxílio diagnóstico e terapia aos serviços prestados com a utilização de ambiente de terceiros”. Tal determinação, fundamentada no art. 33, § 4°, II, da Instrução Normativa RFB n° 1.700, de 2017, foi afastada pelo Parecer SEI 7689/2021/ME, que entendeu, com ressalva, ser a continuidade de sua aplicação incompatível com o acórdão proferido no REsp 1.116.399/BA. Fica, assim, em razão do disposto nos arts. 19 e 19-A da Lei n° 10.522, de 19 de julho de 2022, suprimida a vinculação dessa solução com essa parte do enunciado da ementa da Solução de Divergência Cosit n° 3, de 2019. CONCLUSÃO 20. À vista do exposto, responde-se à interessada que:
+19. Por fim, cabe observar que da ementa da Solução de Divergência Cosit n° 3, de 2019, que ora se adota como solução vinculante, consta o enunciado: “Aplica-se a presunção de 32% sobre a receita bruta decorrente da prestação de serviços de auxílio diagnóstico e terapia aos serviços prestados com a utilização de ambiente de terceiros”. Tal determinação, fundamentada no art. 33, § 4°, II, da Instrução Normativa RFB n° 1.700, de 2017, foi afastada pelo Parecer SEI 7689/2021/ME, que entendeu, com ressalva, ser a continuidade de sua aplicação incompatível com o acórdão proferido no REsp 1.116.399/BA. Fica, assim, em razão do disposto nos arts. 19 e 19-A da Lei n° 10.522, de 19 de julho de 2022, suprimida a vinculação dessa solução com essa parte do enunciado da ementa da Solução de Divergência Cosit n° 3, de 2019. CONCLUSÃO 20. À vista do exposto, responde-se à interessada que:
 
 a) Aplica-se a presunção de 32% sobre a receita bruta dos serviços
 

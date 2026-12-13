@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 2.705, de 7 de novembro de 1955 Blovo a retinierção, por sessão a qro comprocrraro dos nerros deli borantos do Conselho Fenitenciariodo Estado e de outree providencias.
 
-O Governador do Estado da Paralba: Taco sa' er que o Poder Legislativo decreta e peiore a seminte Lei: . Art. 18 - Fica elevada nora 150,00 (cento e cinmente cruzeizos), por sessão a que comaroceren, a gratifi- cação dos membros deltherentes do Consêlho Fenitenciário do Es- tado, concodida pelo Decroto-Lei n° 92l, de 31 de dezembro de 1940, a qual atingirá, no máximo, ai 600,00 (soiscontos cruzei ros) ronsais.
+O Governador do Estado da Paralba: Taco sa' er que o Poder Legislativo decreta e peiore a seminte Lei: . Art. 18 - Fica elevada nora 150,00 (cento e cinmente cruzeizos), por sessão a que comaroceren, a gratificação dos membros deltherentes do Consêlho Fenitenciário do Estado, concodida pelo Decroto-Lei n° 92l, de 31 de dezembro de 1940, a qual atingirá, no máximo, ai 600,00 (soiscontos cruzei ros) ronsais.
 
 **Art. 28** - Para ocorror à despêsa prevista no artico entorior, será fixada en e 62.000,00 (sessenta e doismil cruzeiros) a dolação consignada no Orçamente do Estado, constan te de título respectivo, no capítulo do Poder Judiciário.
 

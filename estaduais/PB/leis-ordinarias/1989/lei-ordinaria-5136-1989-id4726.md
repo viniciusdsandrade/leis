@@ -21,13 +21,13 @@ Dispõe sobre os venciment os dos Conselhei ros do Tribunal de Contas e dá outr
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - O valor dos venciment os dos Conselhei ros do Tri- bunal de Contas passa a ser o constante do anexo a esta Lei.
+**Art. 19** - O valor dos venciment os dos Conselhei ros do Tribunal de Contas passa a ser o constante do anexo a esta Lei.
 
-**Art. 29** - A representa ção mensal a que fazem jús os Conse- lheiros do Tribunal de Contas equivaler á a 2.ú (dois inteiros) do valor do respectivo venciment o.
+**Art. 29** - A representa ção mensal a que fazem jús os Conselheiros do Tribunal de Contas equivaler á a 2.ú (dois inteiros) do valor do respectivo venciment o.
 
-**Art. 39** - O adicional por tempo de serviço devido aos mem- bros Conselhei ros do Tribunal de Contas do Estado será calculado à razão de 1% (hum por cento), por ano de serviço, até o máximo de 35% (trinta e cinco por cento) , tomando-s e por base o valor do venciment o e da repre- sentação, não se aplicando os critérios estabelec idos no art. 19 do De- creto Lei n9 2.019, de 26 de março de 1983.
+**Art. 39** - O adicional por tempo de serviço devido aos membros Conselhei ros do Tribunal de Contas do Estado será calculado à razão de 1% (hum por cento), por ano de serviço, até o máximo de 35% (trinta e cinco por cento) , tomando-s e por base o valor do venciment o e da representação, não se aplicando os critérios estabelec idos no art. 19 do Decreto Lei n9 2.019, de 26 de março de 1983.
 
-**Art. 49** - Não se aplica aos membros Conselhei ros do Tribu- nal de Contas do Estado o disposto no art. 89, da Lei n9 5.072, de 23 de agosto de 1988.
+**Art. 49** - Não se aplica aos membros Conselhei ros do Tribunal de Contas do Estado o disposto no art. 89, da Lei n9 5.072, de 23 de agosto de 1988.
 
 D1? 1c/i'9 NO D. OFICIAL MS:f A .. ..d&" /\_Q \_\_\_\_\_ j C<'IMNETE c:O'iL DO GOV LRNA fuR
 
@@ -39,7 +39,7 @@ li GOVERNO DO <STAOO OA PARAIBA
 
 **Art. 79** - Revogam-se as disposições em centrá- rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de abril de 1989;1019 da Proclamação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de abril de 1989;1019 da Proclamação da República.
 
 .S~/r TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

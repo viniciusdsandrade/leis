@@ -191,7 +191,7 @@ VI - atualização das demais informações constantes do prospecto referido no 
 
 I - "O registro da presente oferta pública de distribuição não implica, por parte da CVM, garantia de veracidade das informações prestadas ou julgamento sobre a qualidade da operação urbana consorciada, bem como sobre os CEPAC a serem distribuídos"; e
 
-II - "Os investidores devem ler a seção fatores de risco, nas páginas [] a []".
+II - "Os investidores devem ler a seção fatores de risco, nas páginas [•] a [•]".
 
 **§ 2º** O custo das obras integrantes da operação é o definido nos editais de licitação, devendo ser ajustado o suplemento quando for firmado o contrato com o responsável pela realização das obras.
 

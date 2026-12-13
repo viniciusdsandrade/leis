@@ -15,24 +15,24 @@ baixado_em: 2026-10-13
 
 LEIN° 8.379 ,DE 09 DE ~OVEMBRO DE 2007
 
-Autoriza a transferência de um imó- vel do domínio do Estado da Paraíba, por doação, ao Município de Ma- manguape e dá outras providências.
+Autoriza a transferência de um imóvel do domínio do Estado da Paraíba, por doação, ao Município de Mamanguape e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 
-Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1o** Fica o Poder Executivo autorizado a doar ao Município de Mamanguape o imóvel localizado no Bairro Areial, perten- cente ao patrimônio do Estado da Paraíba, o qual se limita, ao norte, com a PB 057; ao sul, com a Rua do Arame; a leste, com a Rua do Arame e quin- tais de Oficinas Mecânicas, e, a oeste, com a Construtora Rolim Braga Lt- da., bem como com propri€dade pertencente à Usina Monte Alegre, totali- zando uma área de 34,7882 hectares.
+**Art. 1o** Fica o Poder Executivo autorizado a doar ao Município de Mamanguape o imóvel localizado no Bairro Areial, pertencente ao patrimônio do Estado da Paraíba, o qual se limita, ao norte, com a PB 057; ao sul, com a Rua do Arame; a leste, com a Rua do Arame e quintais de Oficinas Mecânicas, e, a oeste, com a Construtora Rolim Braga Ltda., bem como com propri€dade pertencente à Usina Monte Alegre, totalizando uma área de 34,7882 hectares.
 
-**Art. 2°** O imóvel de que trata o artigo anterior destina- se à con~trução de casas populares e de obras de caráter social.
+**Art. 2°** O imóvel de que trata o artigo anterior destina-se à con~trução de casas populares e de obras de caráter social.
 
-**Art. 3°** O imóvel objeto desta Lei retomará à posse do Estado doador, caso o ente donatário, no prazo de 24 (vinte e quatro) meses, a contar da promulgação desta Lei, não conclua a construção das obras a- pontadas no artigo precedente.
+**Art. 3°** O imóvel objeto desta Lei retomará à posse do Estado doador, caso o ente donatário, no prazo de 24 (vinte e quatro) meses, a contar da promulgação desta Lei, não conclua a construção das obras apontadas no artigo precedente.
 
-**Art. 4°** Esta Lei entrará em vigor na data de sua publi- cação.
+**Art. 4°** Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 5°** Revogam-se as disposições em contrário. ~
 
 \* • ESTADO DA PARAÍBA
 
-l PALÁCIO DO GOVERNO DO ESTADO DA PA- RAÍBA, em João Pessoa, 09 der ·mov- ro de 2007; 11~ da Pro- clamação da República. ,
+l PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 der ·mov- ro de 2007; 11~ da Proclamação da República. ,
 
 Governador

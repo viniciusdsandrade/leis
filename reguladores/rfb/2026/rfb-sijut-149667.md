@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149667
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149667/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149667"
-sha256_texto: "122341a284a5a34db6e23780f21f866ae598fdb11d692dc831e7ab366442aeb1"
+sha256_texto: "a7d22286a89275b1fa60c60fe91fb5f18dc60016e61f591e4a662b5974f5a039"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98070, de 26 de fevereiro de 2026
@@ -62,7 +62,7 @@ Classificação fiscal
 
 Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes:
 
-5. O equipamento sob consulta, por se tratar de um receptor de sinais GNSS, classifica- se como aparelho de radionavegação, na posição 85.26:
+5. O equipamento sob consulta, por se tratar de um receptor de sinais GNSS, classifica-se como aparelho de radionavegação, na posição 85.26:
 
 Aparelhos de radiodetecção e de radiossondagem (radar), aparelhos de radionavegação e aparelhos de radiotelecomando.
 

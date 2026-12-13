@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "11005",
+  "data": "2016-12-15",
+  "data_publicacao": "2016-12-16",
+  "titulo": "Lei nº 11.005, de 15 de dezembro de 2016",
+  "slug": "leis-ordinarias-11005-2016",
+  "arquivo_sil": "lei11005.doc",
+  "ementa_sil": "Institui a Operação Urbana Simplificada do Tribunal de Contas do Estado de Minas Gerais.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11005/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b0590159078f16dc00f9",
+  "sil_id_doc_da_norma": "2c907f7658b6b0590159078f16dc00f9",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2016/leis-ordinarias-11005-2016.md",
+  "sha256": "7d0db8deda42503cea2e369e07ff5a1c0342f76ebd290b83fb2f1380b95ee929",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-11005-2016.doc",
+  "sha256_fonte": "8f2840b165e908126276cbe09491f5ef48fc9d7852592c1306446d6baa196642",
+  "sha256_corpo": "767e964fd348a33809ca98f406994290fb02512b3292c88297774f2dcb38fb97",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T05:44:46.213112",
+  "anexos": [
+    {
+      "nome": "lei11005-anexo-I.pdf",
+      "sil_id_doc_da_norma": "2c907f7658b6b0590159078b888b00f7",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b0590159078b888b00f7",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei11005-anexo-i.pdf",
+      "sha256_fonte": "779f22fb078381ec1e4789b938f41f963699f50941fa9e80e89ff37e4b5c82dd",
+      "bytes": 445425
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

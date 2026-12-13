@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEIN. 0 5.828 , de 26 de novembro de 19 93
 
-Reconhece de Utilidade Pública a As- sociação Nacional dos Funcionários da Polícia Federal - ANSEF, e dá outras providências .
+Reconhece de Utilidade Pública a Associação Nacional dos Funcionários da Polícia Federal - ANSEF, e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

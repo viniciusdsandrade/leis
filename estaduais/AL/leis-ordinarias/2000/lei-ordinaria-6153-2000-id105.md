@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6153"
 data: 2000-05-11
-ementa: "CRIA NO ÂMBITO DA REDE ESTADUAL E PARTICULAR DE ENSINO DE 1º E 2º GRAUS DO ESTADO O PROGRAMA &#8220;LEITURA DE JORNAIS E/OU PERIÓDICOS EM SALAS DE AULA&#8221; E DÁ OUTRAS PROVIDÊNCIAS"
+ementa: "CRIA NO ÂMBITO DA REDE ESTADUAL E PARTICULAR DE ENSINO DE 1º E 2º GRAUS DO ESTADO O PROGRAMA “LEITURA DE JORNAIS E/OU PERIÓDICOS EM SALAS DE AULA” E DÁ OUTRAS PROVIDÊNCIAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/105"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/105/105
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.153, de 11 de maio de 2000
-
-EMBED Word.Picture.8
 
 **ESTADO DE ALAGOAS**
 

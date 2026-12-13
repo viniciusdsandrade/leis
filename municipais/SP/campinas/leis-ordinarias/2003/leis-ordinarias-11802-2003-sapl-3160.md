@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3160"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3160/3160_texto_integral.pdf"
 sha256_fonte: "956761e6efde1cd87a313c735c3af6bd0232f0552878b6a8673fc3d120cf48f8"
-sha256_texto: "df66a29a12faf95be3a63af1d937ec69a785058fcbfacc2df3bbca0bff301dba"
+sha256_texto: "26f569d237ffcff821624c712cb12c46b633c1920c4d440d9296a758ac1241d9"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.802 DE 03 DE DEZEMBRO DE 2003 DENOMINA RUA ARTHUR NAZARENO PEREIRA V
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Arthur Nazareno Pereira Villagelin Neto, a Rua 20 do loteamento e arruamento Terras do Barão, com início na Rua 01 e término na Rua 13 do mesmo loteamento.
+**Art. 1º** - Fica denominada Rua Arthur Nazareno Pereira Villagelin Neto, a Rua 20 do loteamento e arruamento Terras do Barão, com início na Rua 01 e término na Rua 13 do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 18744/00 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 18744/00 Autoria: Vereador Romeu Santini

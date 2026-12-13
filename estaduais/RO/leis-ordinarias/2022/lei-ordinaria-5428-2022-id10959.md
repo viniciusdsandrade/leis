@@ -107,7 +107,7 @@ XX - coordenar a execução dos processos de gestão de Tecnologia da Informaç�
 
 XXI - acompanhar prazos e qualidade de serviços correlatos à área de atuação, avaliando e testando a execução adequada; e
 
-XXII - executar outras atividades administrativas, aﬁns e correlatas, previstas na legislação em vigor ou por determinação superior.
+XXII - executar outras atividades administrativas, afins e correlatas, previstas na legislação em vigor ou por determinação superior.
 
 ## ANEXO II
 

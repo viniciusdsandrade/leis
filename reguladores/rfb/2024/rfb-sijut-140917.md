@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140917
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140917/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140917"
-sha256_texto: "7a0f1e88c69dba3a90423aa1d295a777955632d8e91eac9787eeec842debaa87"
+sha256_texto: "a94a266e8ebdd8b71e11a05034f23b53a0abe691228dedb47c81ab25d3d4d78c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98313, de 17 de setembro de 2024
@@ -48,7 +48,7 @@ Identificação da mercadoria: 2. A análise das informações prestadas e docum
 
 orgânico de constituição química definida com grau de pureza da ordem de 98% ou superior, apresentado isoladamente na forma de um pó de cor creme, podendo conter impureza advinda de matéria-prima não convertida, próprio para uso como lubrificante (agente deslizante para polímeros), acondicionado em saco de 25 kg. Classificação da mercadoria: 3. A classificação fiscal de mercadorias fundamenta-se, conforme o caso, nas Regras Gerais para a Interpretação do Sistema Harmonizado (RGI) da Convenção Internacional sobre o Sistema Harmonizado de Designação e de Codificação de Mercadorias, nas Regras Gerais Complementares do Mercosul (RGC/NCM), nas Regras Gerais Complementares da Tipi (RGC/Tipi), nos pareceres de classificação do Comitê do Sistema Harmonizado da Organização Mundial das Aduanas (OMA) e nos ditames do Mercosul, e, subsidiariamente, nas Notas Explicativas do Sistema Harmonizado (Nesh). 4. A RGI 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI 2 a 5).
 
-5. A mercadoria sob análise consiste em cis-13-docosenoamida (conhecido como erucamida), uma amida obtida a partir do óleo de colza, apresentando cadeia de 22 carbonos. Trata- se de um composto orgânico de constituição química definida, apresentado em nível de pureza da ordem de 98% ou superior. O produto tem aplicação como lubrificante (aditivo deslizante) para polímeros, por diminuir o coeficiente de atrito de tais materiais. 6. Faz-se mister a análise do composto à luz da Nota Legal 1 do Capítulo 29, a qual estabelece: 1.- Ressalvadas as disposições em contrário, as posições do presente Capítulo apenas compreendem:
+5. A mercadoria sob análise consiste em cis-13-docosenoamida (conhecido como erucamida), uma amida obtida a partir do óleo de colza, apresentando cadeia de 22 carbonos. Trata-se de um composto orgânico de constituição química definida, apresentado em nível de pureza da ordem de 98% ou superior. O produto tem aplicação como lubrificante (aditivo deslizante) para polímeros, por diminuir o coeficiente de atrito de tais materiais. 6. Faz-se mister a análise do composto à luz da Nota Legal 1 do Capítulo 29, a qual estabelece: 1.- Ressalvadas as disposições em contrário, as posições do presente Capítulo apenas compreendem:
 
 a) Os compostos orgânicos de constituição química definida apresentados isoladamente, mesmo que contenham impurezas; (...) (grifou-se) 7. As Notas Explicativas do mesmo Capítulo tecem as seguintes considerações quanto à supracitada Nota Legal:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141555
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141555/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141555"
-sha256_texto: "eecc0a264f5a8ac1d21025e4e20d297e216a81f23ca25ad795b87a555811c37f"
+sha256_texto: "6dd224d7ba5a52671f35d096773996807bd5910b64d16cb47e0d01506852385a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98372, de 28 de outubro de 2024
@@ -54,7 +54,7 @@ d) Os aparelhos para projetar, dispersar ou pulverizar líquidos e os aparelhos 
 
 10. A bomba a ser classificada não é concebida para conter dispositivos medidores, não é de uso manual e não é própria para uso em motores de ignição por centelha ou por compressão, portanto, sendo do tipo bomba volumétrica alternativa, classifica-se, com o uso da RGI 6, na subposição de primeiro nível 8413.50, que não tendo aberturas em subposições de segundo nível apresenta os seguintes desdobramentos em itens:
 
-8413.50 - Outras bombas volumétricas alternativas 8413.50.10 De potência superior a 3,73 kW (5 HP), mas não superior a 447,42 kW (600 HP), excluídas as para oxigênio líquido 8413.50.90 Outras 11. Para definição do item e subitem, a RGC 1 estabelece que: As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível. 12. Por ter uma potência inferior a 5 HP (5,069 cv), a mercadoria em questão classifica- se no item 8413.50.90, que não apresenta aberturas em subitens, sendo assim seu código na NCM.
+8413.50 - Outras bombas volumétricas alternativas 8413.50.10 De potência superior a 3,73 kW (5 HP), mas não superior a 447,42 kW (600 HP), excluídas as para oxigênio líquido 8413.50.90 Outras 11. Para definição do item e subitem, a RGC 1 estabelece que: As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível. 12. Por ter uma potência inferior a 5 HP (5,069 cv), a mercadoria em questão classifica-se no item 8413.50.90, que não apresenta aberturas em subitens, sendo assim seu código na NCM.
 
 CONCLUSÃO
 

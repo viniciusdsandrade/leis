@@ -7,11 +7,11 @@ data: "1995-04-04"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 2080/1994 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_9_19950404_1.html\" target=\"_blank\" >Norma_9_19950404_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 2080/1994 Norma_9_19950404_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_9_19950404_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28032"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2009.pdf"
 sha256_fonte: "87273fc2d9e62743d73df33b0d7465fc66e34ab55bbe25a0b1d3578f870764b1"
-sha256_texto: "d4d188347f811d90084954d2dd51ab0df2b0c2a684a58c5f7edfee908acc7ccf"
+sha256_texto: "13051e42cce2eac4be00962fbba4236255048a48f2199d6b9b81a05a0b4ce20f"
 baixado_em: "2026-10-28"
 ---
 
@@ -43,9 +43,9 @@ Lei Organica do Município de Porto Alegre, com a seguinte redação: -
 
 Paragrafo unico.
 
-IV - promover a realização de censos quinquenais da população de bai- xa renda do Município de Porto Alegre, devendo, ate 30 de dezembro de 1996, se- rem divulgados os dados do primeiro recenseamento, relativos as características dos indivíduos, famílias, domicílios, perfil socio-econômico e origem desta po- pulação.”
+IV - promover a realização de censos quinquenais da população de baixa renda do Município de Porto Alegre, devendo, ate 30 de dezembro de 1996, serem divulgados os dados do primeiro recenseamento, relativos as características dos indivíduos, famílias, domicílios, perfil socio-econômico e origem desta população.”
 
-**Art. 2º.** Esta Emenda à Lei Organica entra em vigor na data de sua pu- blicação.
+**Art. 2º.** Esta Emenda à Lei Organica entra em vigor na data de sua publicação.
 
 **Art. 3º.** Revogam-se as disposições em contrário.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37896"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37896/37896_texto_integral.pdf"
 sha256_fonte: "7326f6c94c77c0aa74f88ad1e47971b522a23bed6d53d834d78e1ca6ad4ef50a"
-sha256_texto: "35fcfac63ee56acbc4bd39611c85e76379846b4576f6a29946762c0b5856a067"
+sha256_texto: "fd3bd069ea360835fe18ac5a7472ded660a0a9c053cc9d4a28a05f9e2bc30bb6"
 baixado_em: "2026-10-21"
 ---
 
@@ -49,7 +49,7 @@ c) empresa de médio porte: a pessoa jurídica ou a firma individual que tiver r
 
 d) empresas de grande porte: a pessoa jurídica ou a firma individual que tiver receita bruta anual superior a R$ 12.000.000,00 (doze milhões de reais).
 
-**§3º** O potencial de poluição (PP) e o grau de utilização (GU) de recursos naturais de cada uma das atividades sujeitas à fi scalização encontram-se defi nidos no Anexo I desta Lei.
+**§3º** O potencial de poluição (PP) e o grau de utilização (GU) de recursos naturais de cada uma das atividades sujeitas à fiscalização encontram-se definidos no Anexo I desta Lei.
 
 **§4º** Quando exercidas mais de uma atividade sujeita à fiscalização, a TCFA será paga de forma correspondente à de maior valor.
 

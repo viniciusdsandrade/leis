@@ -535,7 +535,7 @@ IV - tratando-se de serviços prestados ou iniciados no exterior, o do estabelec
 
 **§ 3º** As mercadorias destinadas a outra Unidade da Federação somente poderão sair do Território do Estado, se a Nota Fiscal relativa a saída for previamente desembaraçada na repartição fiscal competente, sob pena de apreensão, e aplicação de multa equivalente a 5%(cinco por cento) do valor corrente da mercadoria.
 
-**Art. 90.** A fiscalização do imposto compete à Secretaria da Fazenda, através de seus agentes fiscais, e será exercida sobre todas as pessoas físicas ou jurídicas, contribuintes ou não, que estiverem obrigadas ao cumprimento de disposição da legislação do ICMS, bem como em relação aos que gozarem de não- incidência ou isenção.
+**Art. 90.** A fiscalização do imposto compete à Secretaria da Fazenda, através de seus agentes fiscais, e será exercida sobre todas as pessoas físicas ou jurídicas, contribuintes ou não, que estiverem obrigadas ao cumprimento de disposição da legislação do ICMS, bem como em relação aos que gozarem de não-incidência ou isenção.
 
 **Art. 99.** ...............................................................................................................
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6513"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6513/6513_texto_integral.pdf"
 sha256_fonte: "c8ef46dc932204f7670ec30417f8305c053932762ff1778e4c8864f4bff2adc5"
-sha256_texto: "84133488a8d84b3698b7af77aa18d7947d96ff6cdff3b6517e8ea98ae18baa0e"
+sha256_texto: "40108a89bc78678c4e5046195fa728896f918a2b1cdd4f6ae70f3b113f63b8c3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA LOURENÇO MOREIRA LIMA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Lourenço Moreira Lima, a Rua 19 do Conjunto Habitacional DIC V, com início na Rua Laércio Leite de Godoy e término na Rua Elias Mattieli Filho.
+**Artigo 1º** - Fica denominada Rua Lourenço Moreira Lima, a Rua 19 do Conjunto Habitacional DIC V, com início na Rua Laércio Leite de Godoy e término na Rua Elias Mattieli Filho.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de novembro de 1995
 

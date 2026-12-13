@@ -1149,13 +1149,13 @@ Ulthera System
 
 MICROPORT SCIENTIFIC VASCULAR BRASIL LTDA / 29.182.018/0001-33
 
-Cateter de Ablação com Irrigação 3D FireMagic
+Cateter de Ablação com Irrigação 3D FireMagic™
 
 25351.692608/2018-35 / 81667100000
 
 80226 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração do nome comercial e/ou denominação nome/código (part number) do modelo comercial, componente, parte ou acessório; ou da identidade visual do software / 1190778254
 
-Cateter de Ablação Cardíaca por Radiofrequência FireMagic
+Cateter de Ablação Cardíaca por Radiofrequência FireMagic™
 
 25351.694968/2018-71 / 81667100013
 

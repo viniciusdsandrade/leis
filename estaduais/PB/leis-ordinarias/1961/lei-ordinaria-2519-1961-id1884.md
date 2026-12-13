@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 2ª - Para ocorrer à despesa de que trata o artigo anterior, fica o Chefe do Executivo autorizado a abrir à Secre taria de Educação e Cultura, o crédito especial de C$90.000,00 (noventa mil cruzeiros).
 
-**Art. 3º** - Esta lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- da República. de outubro de 1961; 72ª da Proclamaçao soa, 24
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- da República. de outubro de 1961; 72ª da Proclamaçao soa, 24
 
 ІВД /АД 26: Х 1061

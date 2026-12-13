@@ -12,20 +12,20 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11938.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11938/2025"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769aeb8689019b98710c61041c"
 sha256_fonte: "3d52499a2013cfc5bbc77096e9ce5f2d448e3fd0dc4a32d03dab7b8a2d796404"
-sha256_texto: "99deef1c8525a61f9e2747330b5a802d98ab75723c03e063ee761eacbffdbf38"
+sha256_texto: "5ed8020021ca8345735a36e573a423585b75a2640c2dbd1017416bcb2a72f0b2"
 baixado_em: "2026-10-28"
 revogada: null
 ---
 
 # Lei nº 11.938, de 29 de dezembro de 2025
 
-LEI Nº 11.938, DE 29 DE DEZEMBRO DE 2025
+**LEI Nº 11.938, DE 29 DE DEZEMBRO DE 2025**
 
-Dispõe sobre o Plano Plurianual de Ação Governamental - PPAG - para o quadriênio 2026-2029.
+**Dispõe sobre o Plano Plurianual de Ação Governamental - PPAG - para o quadriênio 2026-2029.**
 
 O povo do município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-#### CAPÍTULO I DA ESTRUTURA E DA ORGANIZAÇÃO DO PLANO
+#### CAPÍTULO I — DA ESTRUTURA E DA ORGANIZAÇÃO DO PLANO
 
 **Art. 1º** - Esta lei institui o Plano Plurianual de Ação Governamental - PPAG - para o quadriênio 2026-2029, em cumprimento ao disposto no §1º do art. 165 da Constituição Federal e nos arts. 108, 125 e 126 da Lei Orgânica do Município de Belo Horizonte - LOMBH.
 
@@ -41,535 +41,1433 @@ O povo do município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **§ 2º** - As Leis Orçamentárias Anuais para o período de 2026 a 2029 devem ser compatíveis com os programas e as metas constantes desta lei, podendo criar, alterar ou excluir ações orçamentárias para o ano de sua vigência.
 
-**§ 3º** - As metas físicas referidas no caput norteiam as ações da administração pública municipal e correspondem a quantidades e valores estimados, não constituindo limites para o cumprimento dos objetivos do plano de que trata esta lei.
+**§ 3º** - As metas físicas referidas no *caput* norteiam as ações da administração pública municipal e correspondem a quantidades e valores estimados, não constituindo limites para o cumprimento dos objetivos do plano de que trata esta lei.
 
 **Art. 5º** - O Executivo compatibilizará o Anexo Único desta lei às seguintes alterações no Demonstrativo Físico e Financeiro de Programa por Área de Resultado e no Relatório Analítico de Programas por Área de Resultado e Eixo:
 
-1) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0123 - GESTÃO DA POLÍTICA DE ASSITÊNCIA SOCIAL E DIREITOS HUMANOS Ação: 2856 - PASSE LIVRE ESTUDANTIL | |2026 |2027 |2028 |2029 | |R$ |32.000,00 |33.600,00 |35.281,00 |37.045,00 |
+1) ACRÉSCIMO:
 
-Subação: CONCESSÃO DO BENEFÍCIO PARA ESTUDANTES MUNICIPAIS DO ENSINO SUPERIOR |2026 |2027 |2028 |2029 | |16.000 |16.000 |16.000 |16.000 |
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
 
-Produto: ALUNO BENEFICIADO Unidade de medida: PESSOA Unidade orçamentária: 3705 - FUNDO MUNICIPAL DO AUXÍLIO DE TRANSPORTE ESCOLAR DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE | |2026 |2027 |2028 |2029 | |R$ |32.000,00 |33.600,00 |35.281,00 |37.045,00 |
+Programa: 0123 - GESTÃO DA POLÍTICA DE ASSITÊNCIA SOCIAL E DIREITOS HUMANOS
 
-2) ACRÉSCIMO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2837 - GERENCIAMENTO DA MOBILIDADE URBANA MUNICIPAL
+Ação: 2856 - PASSE LIVRE ESTUDANTIL
 
-| |2026 |2027 |2028 |2029 | |R$ |400.000,00 |400.000,00 |400.000,00 |400.000,00 |
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>32.000,00</p>       </td>       <td>         <p>33.600,00</p>       </td>       <td>         <p>35.281,00</p>       </td>       <td>         <p>37.045,00</p>       </td>     </tr>   </tbody> </table>
+
+Subação: CONCESSÃO DO BENEFÍCIO PARA ESTUDANTES MUNICIPAIS DO ENSINO SUPERIOR
+
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>16.000</p>       </td>       <td>         <p>16.000</p>       </td>       <td>         <p>16.000</p>       </td>       <td>         <p>16.000</p>       </td>     </tr>   </tbody> </table>
+
+Produto: ALUNO BENEFICIADO
+
+Unidade de medida: PESSOA
+
+Unidade orçamentária: 3705 - FUNDO MUNICIPAL DO AUXÍLIO DE TRANSPORTE ESCOLAR
+
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>32.000,00</p>       </td>       <td>         <p>33.600,00</p>       </td>       <td>         <p>35.281,00</p>       </td>       <td>         <p>37.045,00</p>       </td>     </tr>   </tbody> </table>
+
+2) ACRÉSCIMO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2837 - GERENCIAMENTO DA MOBILIDADE URBANA MUNICIPAL
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: IMPLANTAÇÃO DE FAIXA PREFERENCIAL PARA MOTOS
 
-|2026 |2027 |2028 |2029 | |15 |20 |20 |20 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>15</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>     </tr>   </tbody> </table>
 
-Produto: FAIXA IMPLEMENTADA Unidade de medida: QUILÔMETRO Unidade orçamentária: 3502 - FUNDO MUNICIPAL DE MOBILIDADE URBANA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+Produto: FAIXA IMPLEMENTADA
 
-| |2026 |2027 |2028 |2029 | |R$ |400.000,00 |400.000,00 |400.000,00 |400.000,00 |
+Unidade de medida: QUILÔMETRO
 
-3) ACRÉSCIMO: Área de resultado: 04 - SEGURANÇA Programa: 0242 - PREVENÇÃO SOCIAL À CRIMINALIDADE Ação: 2881 - AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE
+Unidade orçamentária: 3502 - FUNDO MUNICIPAL DE MOBILIDADE URBANA
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>     </tr>   </tbody> </table>
+
+3) ACRÉSCIMO:
+
+Área de resultado: 04 - SEGURANÇA
+
+Programa: 0242 - PREVENÇÃO SOCIAL À CRIMINALIDADE
+
+Ação: 2881 - AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: PREVENÇÃO À CRIMINALIDADE NO COMÉRCIO
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PLANO DE PREVENÇÃO Unidade de medida: UNIDADE Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: PLANO DE PREVENÇÃO
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+Unidade de medida: UNIDADE
 
-4) ACRÉSCIMO: Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO Programa: 0217 - FOMENTO AO DESENVOLVIMENTO ECONÔMICO Ação: 2853 - PROMOÇÃO E ATRAÇÃO DE INVESTIMENTOS E EMPREENDEDORISMO | |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO
+
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+4) ACRÉSCIMO:
+
+Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO
+
+Programa: 0217 - FOMENTO AO DESENVOLVIMENTO ECONÔMICO
+
+Ação: 2853 - PROMOÇÃO E ATRAÇÃO DE INVESTIMENTOS E EMPREENDEDORISMO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: FOMENTO E PROMOÇÃO DO EMPREENDEDORISMO FEMININO
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: SERVIÇOS ADMINISTRATIVOS Unidade de medida: METAS ADMINISTRATIVAS Unidade orçamentária: 2800 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RELAÇÕES INTERNACIONAIS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: SERVIÇOS ADMINISTRATIVOS
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+Unidade de medida: METAS ADMINISTRATIVAS
 
-5) ACRÉSCIMO: Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO Programa: 0217 - FOMENTO AO DESENVOLVIMENTO ECONÔMICO Ação: 2853 - PROMOÇÃO E ATRAÇÃO DE INVESTIMENTOS E EMPREENDEDORISMO
+Unidade orçamentária: 2800 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RELAÇÕES INTERNACIONAIS
 
-| |2026 |2027 |2028 |2029 | |R$ |200.000,00 |200.000,00 |200.000,00 |200.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
+
+5) ACRÉSCIMO:
+
+Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO
+
+Programa: 0217 - FOMENTO AO DESENVOLVIMENTO ECONÔMICO
+
+Ação: 2853 - PROMOÇÃO E ATRAÇÃO DE INVESTIMENTOS E EMPREENDEDORISMO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: CONSOLIDAÇÃO DE DADOS PÚBLICOS E INDICADORES ECONÔMICOS
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: SERVIÇOS ADMINISTRATIVOS Unidade de medida: METAS ADMINISTRATIVAS Unidade orçamentária: 2800 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RELAÇÕES INTERNACIONAIS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+Produto: SERVIÇOS ADMINISTRATIVOS
 
-| |2026 |2027 |2028 |2029 | |R$ |200.000,00 |200.000,00 |200.000,00 |200.000,00 |
+Unidade de medida: METAS ADMINISTRATIVAS
 
-6) ACRÉSCIMO: Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO Programa: 0217 - FOMENTO AO DESENVOLVIMENTO ECONÔMICO Ação: 2853 - PROMOÇÃO E ATRAÇÃO DE INVESTIMENTOS E EMPREENDEDORISMO
+Unidade orçamentária: 2800 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RELAÇÕES INTERNACIONAIS
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>   </tbody> </table>
+
+6) ACRÉSCIMO:
+
+Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO
+
+Programa: 0217 - FOMENTO AO DESENVOLVIMENTO ECONÔMICO
+
+Ação: 2853 - PROMOÇÃO E ATRAÇÃO DE INVESTIMENTOS E EMPREENDEDORISMO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: PROMOÇÃO DE HACKATHONS PARA STARTUPS
 
-|2026 |2027 |2028 |2029 | |5 |5 |5 |5 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>5</p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>5</p>       </td>     </tr>   </tbody> </table>
 
-Produto: EDITAL COM DESAFIOS PÚBLICOS DE INOVAÇÃO Unidade de medida: UNIDADE Unidade orçamentária: 2800 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RELAÇÕES INTERNACIONAIS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+Produto: EDITAL COM DESAFIOS PÚBLICOS DE INOVAÇÃO
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+Unidade de medida: UNIDADE
 
-7) ACRÉSCIMO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2837 - GERENCIAMENTO DA MOBILIDADE URBANA MUNICIPAL
+Unidade orçamentária: 2800 - SECRETARIA MUNICIPAL DE DESENVOLVIMENTO ECONÔMICO, TRABALHO E RELAÇÕES INTERNACIONAIS
 
-| |2026 |2027 |2028 |2029 | |R$ |800.000,00 |800.000,00 |800.000,00 |800.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
+
+7) ACRÉSCIMO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2837 - GERENCIAMENTO DA MOBILIDADE URBANA MUNICIPAL
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: IMPLEMENTAR PAGAMENTO POR APROXIMAÇÃO NO TRANSPORTE PÚBLICO
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: SERVIÇOS ADMINISTRATIVOS Unidade de medida: METAS ADMINISTRATIVAS Unidade orçamentária: 3502 - FUNDO MUNICIPAL DE MOBILIDADE URBANA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+Produto: SERVIÇOS ADMINISTRATIVOS
 
-| |2026 |2027 |2028 |2029 | |R$ |800.000,00 |800.000,00 |800.000,00 |800.000,00 |
+Unidade de medida: METAS ADMINISTRATIVAS
 
-8) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0059 - COORDENAÇÃO DA POLÍTICA URBANA Ação: 2571 - REGULAÇÃO E CONTROLE URBANO
+Unidade orçamentária: 3502 - FUNDO MUNICIPAL DE MOBILIDADE URBANA
 
-| |2026 |2027 |2028 |2029 | |R$ |200.000,00 |200.000,00 |200.000,00 |200.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0105 - GESTÃO DA POLÍTICA FISCAL MUNICIPAL
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 0800 - SECRETARIA MUNICIPAL DE FAZENDA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>     </tr>   </tbody> </table>
+
+8) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0059 - COORDENAÇÃO DA POLÍTICA URBANA
+
+Ação: 2571 - REGULAÇÃO E CONTROLE URBANO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: CAPACITAÇÃO DOS SERVIDORES DA FISCALIZAÇÃO EM LIBERDADE ECONÔMICA
 
-|2026 |2027 |2028 |2029 | |20 |20 |20 |20 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>     </tr>   </tbody> </table>
 
-Produto: SERVIDORES CAPACITADOS Unidade de medida: PESSOAS Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: SERVIDORES CAPACITADOS
 
-| |2026 |2027 |2028 |2029 | |R$ |200.000,00 |200.000,00 |200.000,00 |200.000,00 |
+Unidade de medida: PESSOAS
 
-9) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0309 - PROTEÇÃO À POPULAÇÃO EM SITUAÇÃO DE RUA - TRANSFORMADOR Ação: 2960 - PROTEÇÃO À SAÚDE DA POPULAÇÃO EM SITUAÇÃO DE RUA
+Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA
 
-| |2026 |2027 |2028 |2029 | |R$ |400.000,00 |400.000,00 |400.000,00 |400.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>   </tbody> </table>
+
+9) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0309 - PROTEÇÃO À POPULAÇÃO EM SITUAÇÃO DE RUA - TRANSFORMADOR
+
+Ação: 2960 - PROTEÇÃO À SAÚDE DA POPULAÇÃO EM SITUAÇÃO DE RUA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: CANAL TELEFÔNICO PARA ATENDIMENTOS DE URGÊNCIA EM SAÚDE DA POPULAÇÃO EM SITUAÇÃO DE RUA
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: CANAL DE ATENDIMENTO ESPECIALIZADO Unidade de medida: UNIDADE Unidade orçamentária: 2302 - FUNDO MUNICIPAL DE SAÚDE DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: CANAL DE ATENDIMENTO ESPECIALIZADO
 
-| |2026 |2027 |2028 |2029 | |R$ |400.000,00 |400.000,00 |400.000,00 |400.000,00 |
+Unidade de medida: UNIDADE
 
-10) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0123 - GESTÃO DA POLÍTICA DE ASSITÊNCIA SOCIAL E DIREITOS HUMANOS
+Unidade orçamentária: 2302 - FUNDO MUNICIPAL DE SAÚDE
+
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>       <td>         <p>400.000,00</p>       </td>     </tr>   </tbody> </table>
+
+10) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0123 - GESTÃO DA POLÍTICA DE ASSITÊNCIA SOCIAL E DIREITOS HUMANOS
 
 Ação: 2958 - PROMOÇÃO DA POLÍTICA DE CUIDADOS
 
-| |2026 |2027 |2028 |2029 | |R$ |10.000,00 |10.000,00 |10.000,00 |10.000,00 |
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - IMPLEMENTAÇÃO DA POLÍTICA DO CUIDADO
 
-|2026 |2027 |2028 |2029 | |0 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: POLÍTICA IMPLEMENTADA Unidade de medida: UNIDADE Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0148 - COORDENAÇÃO ESTRATÉGICA DO PLANEJAMENTO, ORÇAMENTO E GESTÃO Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
+Produto: POLÍTICA IMPLEMENTADA
 
-| |2026 |2027 |2028 |2029 | |R$ |10.000,00 |10.000,00 |10.000,00 |10.000,00 |
+Unidade de medida: UNIDADE
 
-11) ACRÉSCIMO: Área de resultado: 04 - SEGURANÇA Programa: 0242 - PREVENÇÃO SOCIAL À CRIMINALIDADE Ação: 2881 - AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE
+Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+DEDUÇÃO:
 
-Subação: 0005 - ATIVIDADES DE PREVENÇÃO À VIOLÊNCIA DE GÊNERO, DOMÉSTICA E SEXUAL |2026 |2027 |2028 |2029 | |100 |100 |100 |100 |
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
 
-Produto: ADOLESCENTE/MULHER ATENDIDA Unidade de medida: PESSOA Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO
+Programa: 0148 - COORDENAÇÃO ESTRATÉGICA DO PLANEJAMENTO, ORÇAMENTO E GESTÃO
 
-DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
 
-12) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS Ação: 2840 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DAS MULHERES
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>     </tr>   </tbody> </table>
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |1.000.000,00 |1.000.000,00 |1.000.000,00 |
+11) ACRÉSCIMO:
+
+Área de resultado: 04 - SEGURANÇA
+
+Programa: 0242 - PREVENÇÃO SOCIAL À CRIMINALIDADE
+
+Ação: 2881 - AÇÕES DE PREVENÇÃO SOCIAL À CRIMINALIDADE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
+
+Subação: 0005 - ATIVIDADES DE PREVENÇÃO À VIOLÊNCIA DE GÊNERO, DOMÉSTICA E SEXUAL
+
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>100</p>       </td>       <td>         <p>100</p>       </td>       <td>         <p>100</p>       </td>       <td>         <p>100</p>       </td>     </tr>   </tbody> </table>
+
+Produto: ADOLESCENTE/MULHER ATENDIDA
+
+Unidade de medida: PESSOA
+
+Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO
+
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
+
+12) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS
+
+Ação: 2840 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DAS MULHERES
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0004 - ATENDIMENTO NO CENTRO ESPECIALIZADO DE ATENDIMENTO À MULHER - BENVINDA
 
-|2026 |2027 |2028 |2029 | |3.400 |3.400 |3.400 |3.400 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>3.400</p>       </td>       <td>         <p>3.400</p>       </td>       <td>         <p>3.400</p>       </td>       <td>         <p>3.400</p>       </td>     </tr>   </tbody> </table>
 
-Produto: ATENDIMENTO REALIZADO Unidade de medida: UNIDADE Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: ATENDIMENTO REALIZADO
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |1.000.000,00 |1.000.000,00 |1.000.000,00 |
+Unidade de medida: UNIDADE
 
-13) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS Ação: 2928 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DA POPULAÇÃO LGBT
+Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>     </tr>   </tbody> </table>
+
+13) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS
+
+Ação: 2928 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DA POPULAÇÃO LGBT
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0013 - CASA DE ACOLHIMENTO LGBT
 
-|2026 |2027 |2028 |2029 | |30 |30 |30 |30 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>30</p>       </td>       <td>         <p>30</p>       </td>       <td>         <p>30</p>       </td>       <td>         <p>30</p>       </td>     </tr>   </tbody> </table>
 
-Produto: VAGA DISPONIBILIZADA Unidade de medida: UNIDADE Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: VAGA DISPONIBILIZADA
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+Unidade de medida: UNIDADE
 
-14) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS Ação: 2928 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DA POPULAÇÃO LGBT
+Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS
 
-| |2026 |2027 |2028 |2029 | |R$ |100.000,00 |100.000,00 |100.000,00 |100.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+14) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS
+
+Ação: 2928 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DA POPULAÇÃO LGBT
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0003 - ATENDIMENTO PSICOSSOCIAL À POPULAÇÃO LGBT - CRLGBT
 
-|2026 |2027 |2028 |2029 | |500 |500 |500 |500 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>500</p>       </td>       <td>         <p>500</p>       </td>       <td>         <p>500</p>       </td>       <td>         <p>500</p>       </td>     </tr>   </tbody> </table>
 
-Produto: ATENDIMENTO REALIZADO Unidade de medida: UNIDADE Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: ATENDIMENTO REALIZADO
 
-| |2026 |2027 |2028 |2029 | |R$ |100.000,00 |100.000,00 |100.000,00 |100.000,00 |
+Unidade de medida: UNIDADE
 
-15) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS Ação: 2335 - GESTÃO DA POLÍTICA DE DIREITOS HUMANOS
+Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS
 
-| |2026 |2027 |2028 |2029 | |R$ |200.000,00 |200.000,00 |200.000,00 |200.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>     </tr>   </tbody> </table>
+
+15) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS
+
+Ação: 2335 - GESTÃO DA POLÍTICA DE DIREITOS HUMANOS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0005 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS HUMANOS E CIDADANIA
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: SERVIÇOS ADMINISTRATIVOS Unidade de medida: METAS ADMINISTRATIVAS Unidade orçamentária: 3704 - FUNDO MUNICIPAL DE PROTEÇÃO E DEFESA DAS MINORIAS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: SERVIÇOS ADMINISTRATIVOS
 
-| |2026 |2027 |2028 |2029 | |R$ |200.000,00 |200.000,00 |200.000,00 |200.000,00 |
+Unidade de medida: METAS ADMINISTRATIVAS
 
-16) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS Ação: 2928 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DA POPULAÇÃO LGBT
+Unidade orçamentária: 3704 - FUNDO MUNICIPAL DE PROTEÇÃO E DEFESA DAS MINORIAS
 
-| |2026 |2027 |2028 |2029 | |R$ |10.000,00 |10.000,00 |10.000,00 |10.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>200.000,00</p>       </td>     </tr>   </tbody> </table>
+
+16) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0127 - PROMOÇÃO E DEFESA DE DIREITOS HUMANOS
+
+Ação: 2928 - PROMOÇÃO, PROTEÇÃO E DEFESA DE DIREITOS DA POPULAÇÃO LGBT
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0018 - REALIZAÇÃO DE CAMPANHA DE PROMOÇÃO E CONSCIENTIZAÇÃO SOBRE A POLÍTICA DE PROMOÇÃO E DEFESA DOS DIREITOS DA POPULAÇÃO LGBT
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: CAMPANHA REALIZADA Unidade de medida: UNIDADE Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0004 - GESTÃO DO PLANEJAMENTO E ORÇAMENTO Ação: 2518 - GESTÃO DO PROCESSO DE PLANEJAMENTO E ORÇAMENTO Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO | |2026 |2027 |2028 |2029 | |R$ |10.000,00 |10.000,00 |10.000,00 |10.000,00 |
+Produto: CAMPANHA REALIZADA
 
-17) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0245 - COMIDA EM AÇÃO: QUALIFICAÇÃO, NUTRIÇÃO E RENDA Ação: 2923 - CRESAN: PROMOÇÃO DA EDUCAÇÃO ALIMENTAR SAUDÁVEL E DA GASTRONOMIA VINCULADA À AGROECOLOGIA
+Unidade de medida: UNIDADE
 
-| |2026 |2027 |2028 |2029 | |R$ |100.000,00 |100.000,00 |100.000,00 |100.000,00 |
+Unidade orçamentária: 3700 - SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL E DIREITOS HUMANOS
+
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0004 - GESTÃO DO PLANEJAMENTO E ORÇAMENTO
+
+Ação: 2518 - GESTÃO DO PROCESSO DE PLANEJAMENTO E ORÇAMENTO
+
+Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>       <td>         <p>10.000,00</p>       </td>     </tr>   </tbody> </table>
+
+17) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0245 - COMIDA EM AÇÃO: QUALIFICAÇÃO, NUTRIÇÃO E RENDA
+
+Ação: 2923 - CRESAN: PROMOÇÃO DA EDUCAÇÃO ALIMENTAR SAUDÁVEL E DA GASTRONOMIA VINCULADA À AGROECOLOGIA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0013 - FOMENTO A EMPREGABILIDADE GASTRONÔMICA - ENCAMINHAMENTO DE PESSOAS CAPACITADAS NO CRESAN PARA ENTREVISTAS DE EMPREGO
 
-|2026 |2027 |2028 |2029 | |90 |75 |60 |45 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>90</p>       </td>       <td>         <p>75</p>       </td>       <td>         <p>60</p>       </td>       <td>         <p>45</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PESSOA ENCAMINHADA Unidade de medida: PESSOA Unidade orçamentária: 3802 - FUNDO MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: PESSOA ENCAMINHADA
 
-| |2026 |2027 |2028 |2029 | |R$ |100.000,00 |100.000,00 |100.000,00 |100.000,00 |
+Unidade de medida: PESSOA
 
-18) ACRÉSCIMO: Área de resultado: 01 - SAÚDE Programa: 0157 - ATENÇÃO PRIMÁRIA À SAÚDE Ação: 2690 - FORTALECIMENTO DA ATENÇÃO PRIMÁRIA À SAÚDE
+Unidade orçamentária: 3802 - FUNDO MUNICIPAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |1.000.000,00 |1.000.000,00 |1.000.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>     </tr>   </tbody> </table>
+
+18) ACRÉSCIMO:
+
+Área de resultado: 01 - SAÚDE
+
+Programa: 0157 - ATENÇÃO PRIMÁRIA À SAÚDE
+
+Ação: 2690 - FORTALECIMENTO DA ATENÇÃO PRIMÁRIA À SAÚDE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - ATENDIMENTOS NA ATENÇÃO PRIMÁRIA À SAÚDE
 
-|2026 |2027 |2028 |2029 | |500.000 |500.000 |500.000 |500.000 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>500.000</p>       </td>       <td>         <p>500.000</p>       </td>       <td>         <p>500.000</p>       </td>       <td>         <p>500.000</p>       </td>     </tr>   </tbody> </table>
 
-Produto: ATENDIMENTO REALIZADO Unidade de medida: UNIDADE Unidade orçamentária: 2302 - FUNDO MUNICIPAL DE SAÚDE DEDUÇÃO: Área de resultado: 05 - CULTURA Programa: 0154 - PROMOÇÃO E ACESSO ÀS ARTES E À CULTURA Ação: 2371 - DEMOCRATIZAÇÃO DAS ARTES E DA CULTURA Unidade orçamentária: 3103 - FUNDAÇÃO MUNICIPAL DE CULTURA
+Produto: ATENDIMENTO REALIZADO
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |1.000.000,00 |1.000.000,00 |1.000.000,00 |
+Unidade de medida: UNIDADE
 
-19) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 2811 - SERVIÇOS DE MANUTENÇÃO DE PRAÇAS, JARDINS E ARBORIZAÇÃO DA CIDADE
+Unidade orçamentária: 2302 - FUNDO MUNICIPAL DE SAÚDE
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |1.500.000,00 |2.000.000,00 |2.500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 05 - CULTURA
+
+Programa: 0154 - PROMOÇÃO E ACESSO ÀS ARTES E À CULTURA
+
+Ação: 2371 - DEMOCRATIZAÇÃO DAS ARTES E DA CULTURA
+
+Unidade orçamentária: 3103 - FUNDAÇÃO MUNICIPAL DE CULTURA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.000.000,00</p>       </td>     </tr>   </tbody> </table>
+
+19) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 2811 - SERVIÇOS DE MANUTENÇÃO DE PRAÇAS, JARDINS E ARBORIZAÇÃO DA CIDADE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.500.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0002 - MANUTENÇÃO DE PRAÇAS E JARDINS
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: SERVIÇOS ADMINISTRATIVOS Unidade de medida: METAS ADMINISTRATIVAS Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO Programa: 0086 - FOMENTO AO TURISMO DE LAZER, EVENTOS E NEGÓCIOS Ação: 2629 - DESENVOLVIMENTO E PROMOÇÃO DO TURISMO Unidade orçamentária: 2805 - EMPRESA MUNICIPAL DE TURISMO DE BELO HORIZONTE S/A
+Produto: SERVIÇOS ADMINISTRATIVOS
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |1.500.000,00 |2.000.000,00 |2.500.000,00 |
+Unidade de medida: METAS ADMINISTRATIVAS
 
-20) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 1202 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |0,00 |200.000,00 |0,00 |0,00 |
+DEDUÇÃO:
+
+Área de resultado: 06 - DESENVOLVIMENTO ECONÔMICO E TURISMO
+
+Programa: 0086 - FOMENTO AO TURISMO DE LAZER, EVENTOS E NEGÓCIOS
+
+Ação: 2629 - DESENVOLVIMENTO E PROMOÇÃO DO TURISMO
+
+Unidade orçamentária: 2805 - EMPRESA MUNICIPAL DE TURISMO DE BELO HORIZONTE S/A
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>1.500.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+20) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 1202 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
 
-|2026 |2027 |2028 |2029 | |0 |1 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PRAÇA/CANTEIRO EXECUTADO Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 1202 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
+Produto: PRAÇA/CANTEIRO EXECUTADO
 
-| |2026 |2027 |2028 |2029 | |R$ |0,00 |200.000,00 |0,00 |0,00 |
+Unidade de medida: UNIDADE
 
-21) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0101 - PROMOÇÃO E DEMOCRATIZAÇÃO DAS PRÁTICAS DE ESPORTES E DE LAZER Ação: 2534 - IMPLANTAÇÃO, MANUTENÇÃO E RECUPERAÇÃO DE INFRAESTRUTURA ESPORTIVA E DE LAZER
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |0,00 |500.000,00 |500.000,00 |0,00 |
+DEDUÇÃO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 1202 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
+
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>200.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
+
+21) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0101 - PROMOÇÃO E DEMOCRATIZAÇÃO DAS PRÁTICAS DE ESPORTES E DE LAZER
+
+Ação: 2534 - IMPLANTAÇÃO, MANUTENÇÃO E RECUPERAÇÃO DE INFRAESTRUTURA ESPORTIVA E DE LAZER
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - CUSTEIO DE INFRAESTRUTURA ESPORTIVA
 
-|2026 |2027 |2028 |2029 | |0 |1 |1 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: EQUIPAMENTO PÚBLICO MANTIDO Unidade de medida: UNIDADE Unidade orçamentária: 3000 - SECRETARIA MUNICIPAL DE ESPORTES E LAZER DEDUÇÃO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0101 - PROMOÇÃO E DEMOCRATIZAÇÃO DAS PRÁTICAS DE ESPORTES E DE LAZER Ação: 2534 - IMPLANTAÇÃO, MANUTENÇÃO E RECUPERAÇÃO DE INFRAESTRUTURA ESPORTIVA E DE LAZER Unidade orçamentária: 3000 - SECRETARIA MUNICIPAL DE ESPORTES E LAZER
+Produto: EQUIPAMENTO PÚBLICO MANTIDO
 
-| |2026 |2027 |2028 |2029 | |R$ |0,00 |500.000,00 |500.000,00 |0,00 |
+Unidade de medida: UNIDADE
 
-22) ACRÉSCIMO: Área de resultado: 01 - SAÚDE Programa: 0157 - ATENÇÃO PRIMÁRIA À SAÚDE Ação: 2690 - FORTALECIMENTO DA ATENÇÃO PRIMÁRIA À SAÚDE
+Unidade orçamentária: 3000 - SECRETARIA MUNICIPAL DE ESPORTES E LAZER
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0101 - PROMOÇÃO E DEMOCRATIZAÇÃO DAS PRÁTICAS DE ESPORTES E DE LAZER
+
+Ação: 2534 - IMPLANTAÇÃO, MANUTENÇÃO E RECUPERAÇÃO DE INFRAESTRUTURA ESPORTIVA E DE LAZER
+
+Unidade orçamentária: 3000 - SECRETARIA MUNICIPAL DE ESPORTES E LAZER
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
+
+22) ACRÉSCIMO:
+
+Área de resultado: 01 - SAÚDE
+
+Programa: 0157 - ATENÇÃO PRIMÁRIA À SAÚDE
+
+Ação: 2690 - FORTALECIMENTO DA ATENÇÃO PRIMÁRIA À SAÚDE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: PROGRAMA ARTE DA SAÚDE: ATELIÊ DA CIDADANIA
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PROGRAMA Unidade de medida: UNIDADE Unidade orçamentária: 2302 - FUNDO MUNICIPAL DE SAÚDE DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: PROGRAMA
 
-| |2026 |2027 |2028 |2029 | |R$ |300.000,00 |300.000,00 |300.000,00 |300.000,00 |
+Unidade de medida: UNIDADE
 
-23) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 1396 - INFRAESTRUTURA URBANA
+Unidade orçamentária: 2302 - FUNDO MUNICIPAL DE SAÚDE
 
-| |2026 |2027 |2028 |2029 | |R$ |0,00 |300.000,00 |0,00 |0,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>300.000,00</p>       </td>     </tr>   </tbody> </table>
+
+23) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 1396 - INFRAESTRUTURA URBANA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0008 - REFORMA E MANUTENÇÃO DE ELEMENTOS ESTRUTURAIS EM VIADUTOS, TÚNEIS E PASSARELAS
 
-|2026 |2027 |2028 |2029 | |0 |1 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: ESTRUTURA RECUPERADA Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 1396 - INFRAESTRUTURA URBANA Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
+Produto: ESTRUTURA RECUPERADA
 
-| |2026 |2027 |2028 |2029 | |R$ |0,00 |300.000,00 |0,00 |0,00 |
+Unidade de medida: UNIDADE
 
-24) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0020 - PROTEÇÃO SOCIAL ESPECIAL Ação: 2403 - SERVIÇO DE PROTEÇÃO SOCIAL ESPECIAL DE ALTA COMPLEXIDADE
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 1396 - INFRAESTRUTURA URBANA
+
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>300.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
+
+24) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0020 - PROTEÇÃO SOCIAL ESPECIAL
+
+Ação: 2403 - SERVIÇO DE PROTEÇÃO SOCIAL ESPECIAL DE ALTA COMPLEXIDADE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: CAPACITAÇÃO CONTINUADA DE PROFISSIONAIS DAS UNIDADES DE ACOLHIMENTO INSTITUCIONAL E FAMILIAR
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: CAPACITAÇÃO Unidade de medida: UNIDADE Unidade orçamentária: 3701 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: CAPACITAÇÃO
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+Unidade de medida: UNIDADE
 
-25) ACRÉSCIMO: Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES Programa: 0020 - PROTEÇÃO SOCIAL ESPECIAL Ação: 2403 - SERVIÇO DE PROTEÇÃO SOCIAL ESPECIAL DE ALTA COMPLEXIDADE
+Unidade orçamentária: 3701 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+25) ACRÉSCIMO:
+
+Área de resultado: 03 - PROTEÇÃO SOCIAL, SEGURANÇA ALIMENTAR E ESPORTES
+
+Programa: 0020 - PROTEÇÃO SOCIAL ESPECIAL
+
+Ação: 2403 - SERVIÇO DE PROTEÇÃO SOCIAL ESPECIAL DE ALTA COMPLEXIDADE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: CAPACITAÇÃO CONTINUADA DOS ATORES DO SISTEMA DE GARANTIAS PARA ATENDIMENTO DE REVELAÇÃO ESPONTÂNEA
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: CAPACITAÇÃO Unidade de medida: UNIDADE Unidade orçamentária: 3701 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: CAPACITAÇÃO
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+Unidade de medida: UNIDADE
 
-26) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 1202 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
+Unidade orçamentária: 3701 - FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL
 
-| |2026 |2027 |2028 |2029 | |R$ |2.500.000,00 |2.500.000,00 |2.500.000,00 |2.500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+26) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 1202 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS E CANTEIROS
 
-|2026 |2027 |2028 |2029 | |4 |4 |4 |4 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PRAÇA/CANTEIRO EXECUTADO Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: PRAÇA/CANTEIRO EXECUTADO
 
-| |2026 |2027 |2028 |2029 | |R$ |2.500.000,00 |2.500.000,00 |2.500.000,00 |2.500.000,00 |
+Unidade de medida: UNIDADE
 
-27) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0059 - COORDENAÇÃO DA POLÍTICA URBANA Ação: 2566 - PLANEJAMENTO E DESENVOLVIMENTO URBANO
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |800.000,00 |800.000,00 |800.000,00 |800.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+27) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0059 - COORDENAÇÃO DA POLÍTICA URBANA
+
+Ação: 2566 - PLANEJAMENTO E DESENVOLVIMENTO URBANO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0011 - JARDINS DE CHUVA
 
-|2026 |2027 |2028 |2029 | |40 |40 |40 |40 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>40</p>       </td>       <td>         <p>40</p>       </td>       <td>         <p>40</p>       </td>       <td>         <p>40</p>       </td>     </tr>   </tbody> </table>
 
-Produto: JARDIM DE CHUVA IMPLANTADO Unidade de medida: UNIDADE Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: JARDIM DE CHUVA IMPLANTADO
 
-| |2026 |2027 |2028 |2029 | |R$ |800.000,00 |800.000,00 |800.000,00 |800.000,00 |
+Unidade de medida: UNIDADE
 
-28) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0066 - SANEAMENTO E TRATAMENTO DE FUNDOS DE VALE Ação: 1400 - GESTÃO DO RISCO DE INUNDAÇÕES E DRENAGEM URBANA
+Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA
 
-| |2026 |2027 |2028 |2029 | |R$ |3.000.000,00 |3.000.000,00 |3.000.000,00 |3.000.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>800.000,00</p>       </td>     </tr>   </tbody> </table>
+
+28) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0066 - SANEAMENTO E TRATAMENTO DE FUNDOS DE VALE
+
+Ação: 1400 - GESTÃO DO RISCO DE INUNDAÇÕES E DRENAGEM URBANA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: IMPLANTAÇÃO DE BUEIROS INTELIGENTES
 
-|2026 |2027 |2028 |2029 | |5.000 |5.000 |5.000 |5.000 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>5.000</p>       </td>       <td>         <p>5.000</p>       </td>       <td>         <p>5.000</p>       </td>       <td>         <p>5.000</p>       </td>     </tr>   </tbody> </table>
 
-Produto: BUEIROS INTELIGENTES IMPLANTADOS Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: BUEIROS INTELIGENTES IMPLANTADOS
 
-| |2026 |2027 |2028 |2029 | |R$ |3.000.000,00 |3.000.000,00 |3.000.000,00 |3.000.000,00 |
+Unidade de medida: UNIDADE
 
-29) ACRÉSCIMO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0062 - GESTÃO DO SISTEMA VIÁRIO MUNICIPAL Ação: 1230 - IMPLANTAÇÃO E RECONSTRUÇÃO DE VIAS PÚBLICAS
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |3.000.000,00 |3.000.000,00 |3.000.000,00 |3.000.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>     </tr>   </tbody> </table>
+
+29) ACRÉSCIMO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0062 - GESTÃO DO SISTEMA VIÁRIO MUNICIPAL
+
+Ação: 1230 - IMPLANTAÇÃO E RECONSTRUÇÃO DE VIAS PÚBLICAS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: IMPLANTAÇÃO DE ASFALTO PERMEÁVEL
 
-|2026 |2027 |2028 |2029 | |10 |10 |10 |10 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>10</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>10</p>       </td>     </tr>   </tbody> </table>
 
-Produto: KM IMPLANTADO Unidade de medida: QUILÔMETRO Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: KM IMPLANTADO
 
-| |2026 |2027 |2028 |2029 | |R$ |3.000.000,00 |3.000.000,00 |3.000.000,00 |3.000.000,00 |
+Unidade de medida: QUILÔMETRO
 
-30) ACRÉSCIMO: Área de resultado: 04 - SEGURANÇA Programa: 0109 - OPERACIONALIZAÇÃO DOS SERVIÇOS DE SEGURANÇA Ação: 2803 - OPERACIONALIZAÇÃO DA GUARDA MUNICIPAL DE BELO HORIZONTE
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |2.800.000,00 |2.800.000,00 |2.800.000,00 |2.800.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>       <td>         <p>3.000.000,00</p>       </td>     </tr>   </tbody> </table>
+
+30) ACRÉSCIMO:
+
+Área de resultado: 04 - SEGURANÇA
+
+Programa: 0109 - OPERACIONALIZAÇÃO DOS SERVIÇOS DE SEGURANÇA
+
+Ação: 2803 - OPERACIONALIZAÇÃO DA GUARDA MUNICIPAL DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.800.000,00</p>       </td>       <td>         <p>2.800.000,00</p>       </td>       <td>         <p>2.800.000,00</p>       </td>       <td>         <p>2.800.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: IMPLANTAÇÃO DE BASES MÓVEIS DA GUARDA CIVIL MUNICIPAL DE BELO HORIZONTE - GCMBH
 
-|2026 |2027 |2028 |2029 | |4 |4 |4 |4 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>       <td>         <p>4</p>       </td>     </tr>   </tbody> </table>
 
-Produto: BASES IMPLANTADAS Unidade de medida: UNIDADE Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: BASES IMPLANTADAS
 
-| |2026 |2027 |2028 |2029 | |R$ |2.800.000,00 |2.800.000,00 |2.800.000,00 |2.800.000,00 |
+Unidade de medida: UNIDADE
 
-31) ACRÉSCIMO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0044 - QUALIFICAÇÃO DOS PRÓPRIOS MUNICIPAIS Ação: 1219 - AQUISIÇÃO, CONSTRUÇÃO, REFORMA E READAPTAÇÃO DE IMÓVEIS
+Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO
 
-| |2026 |2027 |2028 |2029 | |R$ |800.000,00 |0,00 |0,00 |0,00 |
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.800.000,00</p>       </td>       <td>         <p>2.800.000,00</p>       </td>       <td>         <p>2.800.000,00</p>       </td>       <td>         <p>2.800.000,00</p>       </td>     </tr>   </tbody> </table>
+
+31) ACRÉSCIMO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0044 - QUALIFICAÇÃO DOS PRÓPRIOS MUNICIPAIS
+
+Ação: 1219 - AQUISIÇÃO, CONSTRUÇÃO, REFORMA E READAPTAÇÃO DE IMÓVEIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: CONSTRUÇÃO DO REFEITÓRIO DO CENTRO INTEGRADO DE OPERAÇÕES DE BELO HORIZONTE - COP-BH
 
-|2026 |2027 |2028 |2029 | |1 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: REFEITÓRIO CONSTRUÍDO Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: REFEITÓRIO CONSTRUÍDO
 
-| |2026 |2027 |2028 |2029 | |R$ |800.000,00 |0,00 |0,00 |0,00 |
+Unidade de medida: UNIDADE
 
-32) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 1219 - AQUISIÇÃO, CONSTRUÇÃO, REFORMA E READAPTAÇÃO DE IMÓVEIS
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |2.500.000,00 |2.500.000,00 |2.500.000,00 |2.500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>800.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
+
+32) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 1219 - AQUISIÇÃO, CONSTRUÇÃO, REFORMA E READAPTAÇÃO DE IMÓVEIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: IMPLANTAÇÃO E REFORMA DE PISTAS DE SKATE
 
-|2026 |2027 |2028 |2029 | |5 |5 |5 |5 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>5</p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>5</p>       </td>       <td>         <p>5</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PISTAS DE SKATE REFORMADAS E IMPLANTADAS Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 07 - MOBILIDADE URBANA Programa: 0060 - GESTÃO DA MOBILIDADE URBANA Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+Produto: PISTAS DE SKATE REFORMADAS E IMPLANTADAS
 
-| |2026 |2027 |2028 |2029 | |R$ |2.500.000,00 |2.500.000,00 |2.500.000,00 |2.500.000,00 |
+Unidade de medida: UNIDADE
 
-33) ACRÉSCIMO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
+
+DEDUÇÃO:
+
+Área de resultado: 07 - MOBILIDADE URBANA
+
+Programa: 0060 - GESTÃO DA MOBILIDADE URBANA
+
+Ação: 2910 - QUALIDADE NO TRANSPORTE COLETIVO
+
+Unidade orçamentária: 3501 - SUPERINTENDÊNCIA DE MOBILIDADE DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>       <td>         <p>2.500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+33) ACRÉSCIMO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO
 
 Ação: 2124 - GESTÃO ADMINISTRATIVA E PATRIMONIAL
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |0,00 |0,00 |0,00 |
+<table>   <tbody>     <tr>       <td>         <p>         </p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: OPERAÇÃO E MANUTENÇÃO DE BANHEIROS ABERTOS AO PÚBLICO NA GALERIA DA PRAÇA SETE E NO BAIXIO DO VIADUTO SANTA TEREZA.
 
-|2026 |2027 |2028 |2029 | |2 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>2</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: BANHEIROS Unidade de medida: UNIDADE Unidade orçamentária: 3400 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO LOGÍSTICA E PATRIMONIAL DEDUÇÃO: Área de resultado: 04 - SEGURANÇA Programa: 0109 - OPERACIONALIZAÇÃO DOS SERVIÇOS DE SEGURANÇA Ação: 2803 - OPERACIONALIZAÇÃO DA GUARDA MUNICIPAL DE BELO HORIZONTE Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO
+Produto: BANHEIROS
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |0,00 |0,00 |0,00 |
+Unidade de medida: UNIDADE
 
-34) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 1396 - INFRAESTRUTURA URBANA
+Unidade orçamentária: 3400 - SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO LOGÍSTICA E PATRIMONIAL
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |0,00 |0,00 |0,00 |
+DEDUÇÃO:
+
+Área de resultado: 04 - SEGURANÇA
+
+Programa: 0109 - OPERACIONALIZAÇÃO DOS SERVIÇOS DE SEGURANÇA
+
+Ação: 2803 - OPERACIONALIZAÇÃO DA GUARDA MUNICIPAL DE BELO HORIZONTE
+
+Unidade orçamentária: 2100 - SECRETARIA MUNICIPAL DE SEGURANÇA E PREVENÇÃO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
+
+34) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 1396 - INFRAESTRUTURA URBANA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0056 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS, PARQUES E CANTEIROS
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PRAÇA/PARQUE/CANTEIRO EXECUTADO Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: PRAÇA/PARQUE/CANTEIRO EXECUTADO
 
-| |2026 |2027 |2028 |2029 | |R$ |1.000.000,00 |0,00 |0,00 |0,00 |
+Unidade de medida: UNIDADE
 
-35) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 2581 - PRESERVAÇÃO E CONSERVAÇÃO DO ACERVO FLORÍSTICO
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |366.779,00 |366.779,00 |366.779,00 |366.779,00 |
+DEDUÇÃO:
 
-Subação: 0004 - PROJETOS DE CONSERVAÇÃO E PESQUISA DE ESPÉCIES DA FLORA |2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
 
-Produto: PROJETO REALIZADO Unidade de medida: UNIDADE Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0085 - GESTÃO DA POLÍTICA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 0604 - EMPRESA DE INFORMÁTICA E INFORMAÇÃO DO MUNICÍPIO DE BELO HORIZONTE
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
 
-| |2026 |2027 |2028 |2029 | |R$ |366.779,00 |366.779,00 |366.779,00 |366.779,00 |
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
 
-36) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 2812 - GESTÃO OPERACIONAL DOS PARQUES MUNICIPAIS
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
 
-| |2026 |2027 |2028 |2029 | |R$ |649.744,00 |649.744,00 |649.744,00 |649.744,00 |
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.000.000,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>       <td>         <p>0,00</p>       </td>     </tr>   </tbody> </table>
+
+35) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 2581 - PRESERVAÇÃO E CONSERVAÇÃO DO ACERVO FLORÍSTICO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>366.779,00</p>       </td>       <td>         <p>366.779,00</p>       </td>       <td>         <p>366.779,00</p>       </td>       <td>         <p>366.779,00</p>       </td>     </tr>   </tbody> </table>
+
+Subação: 0004 - PROJETOS DE CONSERVAÇÃO E PESQUISA DE ESPÉCIES DA FLORA
+
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
+
+Produto: PROJETO REALIZADO
+
+Unidade de medida: UNIDADE
+
+Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA
+
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0085 - GESTÃO DA POLÍTICA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 0604 - EMPRESA DE INFORMÁTICA E INFORMAÇÃO DO MUNICÍPIO DE BELO HORIZONTE
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>366.779,00</p>       </td>       <td>         <p>366.779,00</p>       </td>       <td>         <p>366.779,00</p>       </td>       <td>         <p>366.779,00</p>       </td>     </tr>   </tbody> </table>
+
+36) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 2812 - GESTÃO OPERACIONAL DOS PARQUES MUNICIPAIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>649.744,00</p>       </td>       <td>         <p>649.744,00</p>       </td>       <td>         <p>649.744,00</p>       </td>       <td>         <p>649.744,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - MANUTENÇÃO E RECUPERAÇÃO EM PARQUES E CEVAE'S
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: UNIDADE RECUPERADA/MANTIDA Unidade de medida: UNIDADE Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0014 - GESTÃO DOS RECURSOS HUMANOS Ação: 2809 - GESTÃO DE RECURSOS HUMANOS Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
+Produto: UNIDADE RECUPERADA/MANTIDA
 
-| |2026 |2027 |2028 |2029 | |R$ |649.744,00 |649.744,00 |649.744,00 |649.744,00 |
+Unidade de medida: UNIDADE
 
-37) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 2812 - GESTÃO OPERACIONAL DOS PARQUES MUNICIPAIS
+Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA
 
-| |2026 |2027 |2028 |2029 | |R$ |5.000.000,00 |5.000.000,00 |5.000.000,00 |5.000.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0014 - GESTÃO DOS RECURSOS HUMANOS
+
+Ação: 2809 - GESTÃO DE RECURSOS HUMANOS
+
+Unidade orçamentária: 0600 - SECRETARIA MUNICIPAL DE PLANEJAMENTO, ORÇAMENTO E GESTÃO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>649.744,00</p>       </td>       <td>         <p>649.744,00</p>       </td>       <td>         <p>649.744,00</p>       </td>       <td>         <p>649.744,00</p>       </td>     </tr>   </tbody> </table>
+
+37) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 2812 - GESTÃO OPERACIONAL DOS PARQUES MUNICIPAIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>5.000.000,00</p>       </td>       <td>         <p>5.000.000,00</p>       </td>       <td>         <p>5.000.000,00</p>       </td>       <td>         <p>5.000.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - MANUTENÇÃO E RECUPERAÇÃO EM PARQUES E CEVAE'S
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: UNIDADE RECUPERADA/MANTIDA Unidade de medida: UNIDADE Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: UNIDADE RECUPERADA/MANTIDA
 
-| |2026 |2027 |2028 |2029 | |R$ |5.000.000,00 |5.000.000,00 |5.000.000,00 |5.000.000,00 |
+Unidade de medida: UNIDADE
 
-38) ACRÉSCIMO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0302 - CIDADE INTELIGENTE - TRANSFORMADOR Ação: 2938 - INCLUSÃO, EMPREENDEDORISMO E INOVAÇÃO DIGITAL
+Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA
 
-| |2026 |2027 |2028 |2029 | |R$ |1.134.000,00 |1.134.000,00 |1.134.000,00 |1.134.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>5.000.000,00</p>       </td>       <td>         <p>5.000.000,00</p>       </td>       <td>         <p>5.000.000,00</p>       </td>       <td>         <p>5.000.000,00</p>       </td>     </tr>   </tbody> </table>
+
+38) ACRÉSCIMO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0302 - CIDADE INTELIGENTE - TRANSFORMADOR
+
+Ação: 2938 - INCLUSÃO, EMPREENDEDORISMO E INOVAÇÃO DIGITAL
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.134.000,00</p>       </td>       <td>         <p>1.134.000,00</p>       </td>       <td>         <p>1.134.000,00</p>       </td>       <td>         <p>1.134.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0009 - AMPLIAÇÃO DA CONECTIVIDADE - PONTOS DE WI-FI DISPONIBILIZADOS AO CIDADÃO
 
-|2026 |2027 |2028 |2029 | |81 |81 |81 |81 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>81</p>       </td>       <td>         <p>81</p>       </td>       <td>         <p>81</p>       </td>       <td>         <p>81</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PONTO DISPONIBILIZADO Unidade de medida: UNIDADE Unidade orçamentária: 0604 - EMPRESA DE INFORMÁTICA E INFORMAÇÃO DO MUNICÍPIO DE BELO HORIZONTE DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 3600 - SECRETARIA MUNICIPAL DE RELAÇÕES INSTITUCIONAIS
+Produto: PONTO DISPONIBILIZADO
 
-| |2026 |2027 |2028 |2029 | |R$ |1.134.000,00 |1.134.000,00 |1.134.000,00 |1.134.000,00 |
+Unidade de medida: UNIDADE
 
-39) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 1219 - AQUISIÇÃO, CONSTRUÇÃO, REFORMA E READAPTAÇÃO DE IMÓVEIS
+Unidade orçamentária: 0604 - EMPRESA DE INFORMÁTICA E INFORMAÇÃO DO MUNICÍPIO DE BELO HORIZONTE
 
-| |2026 |2027 |2028 |2029 | |R$ |520.000,00 |520.000,00 |520.000,00 |520.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 3600 - SECRETARIA MUNICIPAL DE RELAÇÕES INSTITUCIONAIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>1.134.000,00</p>       </td>       <td>         <p>1.134.000,00</p>       </td>       <td>         <p>1.134.000,00</p>       </td>       <td>         <p>1.134.000,00</p>       </td>     </tr>   </tbody> </table>
+
+39) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 1219 - AQUISIÇÃO, CONSTRUÇÃO, REFORMA E READAPTAÇÃO DE IMÓVEIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>520.000,00</p>       </td>       <td>         <p>520.000,00</p>       </td>       <td>         <p>520.000,00</p>       </td>       <td>         <p>520.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0032 - AQUISIÇÃO, CONSTRUÇÃO, AMPLIAÇÃO, REFORMA E READAPTAÇÃO DE UNIDADES DA CULTURA
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: INTERVENÇÃO CONCLUÍDA/EXECUTADA Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: INTERVENÇÃO CONCLUÍDA/EXECUTADA
 
-| |2026 |2027 |2028 |2029 | |R$ |520.000,00 |520.000,00 |520.000,00 |520.000,00 |
+Unidade de medida: UNIDADE
 
-40) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0233 - MANUTENÇÃO DA CIDADE Ação: 1396 - INFRAESTRUTURA URBANA
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>520.000,00</p>       </td>       <td>         <p>520.000,00</p>       </td>       <td>         <p>520.000,00</p>       </td>       <td>         <p>520.000,00</p>       </td>     </tr>   </tbody> </table>
+
+40) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0233 - MANUTENÇÃO DA CIDADE
+
+Ação: 1396 - INFRAESTRUTURA URBANA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0056 - CONSTRUÇÃO, AMPLIAÇÃO E REFORMA DE PRAÇAS, PARQUES E CANTEIROS
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PRAÇA/PARQUE/CANTEIRO EXECUTADO Unidade de medida: UNIDADE Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: PRAÇA/PARQUE/CANTEIRO EXECUTADO
 
-| |2026 |2027 |2028 |2029 | |R$ |500.000,00 |500.000,00 |500.000,00 |500.000,00 |
+Unidade de medida: UNIDADE
 
-41) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0307 - SUSTENTABILIDADE, EDUCAÇÃO AMBIENTAL E MODERNIZAÇÃO DA GESTÃO AMBIENTAL Ação: 2912 - PRESERVAÇÃO AMBIENTAL E DESENVOLVIMENTO SUSTENTÁVEL
+Unidade orçamentária: 2700 - SECRETARIA MUNICIPAL DE OBRAS E INFRAESTRUTURA
 
-| |2026 |2027 |2028 |2029 | |R$ |330.000,00 |330.000,00 |330.000,00 |330.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>       <td>         <p>500.000,00</p>       </td>     </tr>   </tbody> </table>
+
+41) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0307 - SUSTENTABILIDADE, EDUCAÇÃO AMBIENTAL E MODERNIZAÇÃO DA GESTÃO AMBIENTAL
+
+Ação: 2912 - PRESERVAÇÃO AMBIENTAL E DESENVOLVIMENTO SUSTENTÁVEL
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>330.000,00</p>       </td>       <td>         <p>330.000,00</p>       </td>       <td>         <p>330.000,00</p>       </td>       <td>         <p>330.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0004 - REALIZAÇÃO DE PLANTIOS NA CIDADE
 
-|2026 |2027 |2028 |2029 | |100.000 |100.000 |100.000 |100.000 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>100.000</p>       </td>       <td>         <p>100.000</p>       </td>       <td>         <p>100.000</p>       </td>       <td>         <p>100.000</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PLANTIO REALIZADO Unidade de medida: UNIDADE Unidade orçamentária: 2500 - SECRETARIA MUNICIPAL DE MEIO AMBIENTE DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 3600 - SECRETARIA MUNICIPAL DE RELAÇÕES INSTITUCIONAIS
+Produto: PLANTIO REALIZADO
 
-| |2026 |2027 |2028 |2029 | |R$ |330.000,00 |330.000,00 |330.000,00 |330.000,00 |
+Unidade de medida: UNIDADE
 
-42) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 2812 - GESTÃO OPERACIONAL DOS PARQUES MUNICIPAIS
+Unidade orçamentária: 2500 - SECRETARIA MUNICIPAL DE MEIO AMBIENTE
 
-| |2026 |2027 |2028 |2029 | |R$ |100.000,00 |100.000,00 |100.000,00 |100.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 3600 - SECRETARIA MUNICIPAL DE RELAÇÕES INSTITUCIONAIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>330.000,00</p>       </td>       <td>         <p>330.000,00</p>       </td>       <td>         <p>330.000,00</p>       </td>       <td>         <p>330.000,00</p>       </td>     </tr>   </tbody> </table>
+
+42) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 2812 - GESTÃO OPERACIONAL DOS PARQUES MUNICIPAIS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0001 - MANUTENÇÃO E RECUPERAÇÃO EM PARQUES E CEVAE'S
 
-|2026 |2027 |2028 |2029 | |0 |0 |0 |0 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>       <td>         <p>0</p>       </td>     </tr>   </tbody> </table>
 
-Produto: UNIDADE RECUPERADA/MANTIDA Unidade de medida: UNIDADE Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+Produto: UNIDADE RECUPERADA/MANTIDA
 
-| |2026 |2027 |2028 |2029 | |R$ |100.000,00 |100.000,00 |100.000,00 |100.000,00 |
+Unidade de medida: UNIDADE
 
-43) ACRÉSCIMO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Ação: 2817 - EDUCAÇÃO AMBIENTAL E PROMOÇÃO DE EVENTOS
+Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA
 
-| |2026 |2027 |2028 |2029 | |R$ |2.000.000,00 |2.000.000,00 |2.000.000,00 |2.000.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0015 - DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Ação: 2007 - SERVIÇOS DE DIVULGAÇÃO INSTITUCIONAL DO MUNICÍPIO
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>       <td>         <p>100.000,00</p>       </td>     </tr>   </tbody> </table>
+
+43) ACRÉSCIMO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E DA FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Ação: 2817 - EDUCAÇÃO AMBIENTAL E PROMOÇÃO DE EVENTOS
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0004 - EVENTOS, CAMPANHAS EDUCATIVAS, CULTURAIS E DE LAZER
 
-|2026 |2027 |2028 |2029 | |1 |1 |1 |1 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>       <td>         <p>1</p>       </td>     </tr>   </tbody> </table>
 
-Produto: PÚBLICO ATENDIDO Unidade de medida: PESSOA Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA DEDUÇÃO: Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0046 - OPERACIONALIZAÇÃO E MODERNIZAÇÃO DA LIMPEZA PÚBLICA Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS Unidade orçamentária: 2708 - SUPERINTENDÊNCIA DE LIMPEZA URBANA
+Produto: PÚBLICO ATENDIDO
 
-| |2026 |2027 |2028 |2029 | |R$ |2.000.000,00 |2.000.000,00 |2.000.000,00 |2.000.000,00 |
+Unidade de medida: PESSOA
 
-44) ACRÉSCIMO: Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO Programa: 0059 - COORDENAÇÃO DA POLÍTICA URBANA Ação: 2566 - PLANEJAMENTO E DESENVOLVIMENTO URBANO
+Unidade orçamentária: 2505 - FUNDAÇÃO DE PARQUES MUNICIPAIS E ZOOBOTÂNICA
 
-| |2026 |2027 |2028 |2029 | |R$ |780.000,00 |780.000,00 |780.000,00 |780.000,00 |
+DEDUÇÃO:
+
+Área de resultado: 08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0046 - OPERACIONALIZAÇÃO E MODERNIZAÇÃO DA LIMPEZA PÚBLICA
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 2708 - SUPERINTENDÊNCIA DE LIMPEZA URBANA
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>       <td>         <p>2.000.000,00</p>       </td>     </tr>   </tbody> </table>
+
+44) ACRÉSCIMO:
+
+Área de resultado: 09 - HABITAÇÃO, URBANIZAÇÃO, REGULAÇÃO E AMBIENTE URBANO
+
+Programa: 0059 - COORDENAÇÃO DA POLÍTICA URBANA
+
+Ação: 2566 - PLANEJAMENTO E DESENVOLVIMENTO URBANO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>780.000,00</p>       </td>       <td>         <p>780.000,00</p>       </td>       <td>         <p>780.000,00</p>       </td>       <td>         <p>780.000,00</p>       </td>     </tr>   </tbody> </table>
 
 Subação: 0011 - JARDINS DE CHUVA
 
-|2026 |2027 |2028 |2029 | |20 |20 |20 |20 |
+<table>   <tbody>     <tr>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>20</p>       </td>     </tr>   </tbody> </table>
 
-Produto: JARDIM DE CHUVA IMPLANTADO Unidade de medida: UNIDADE Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA DEDUÇÃO: Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+Produto: JARDIM DE CHUVA IMPLANTADO
 
-Unidade orçamentária: 0201 - GABINETE DO PREFEITO | |2026 |2027 |2028 |2029 | |R$ |780.000,00 |780.000,00 |780.000,00 |780.000,00 |
+Unidade de medida: UNIDADE
 
-45) Relatório Analítico de Programas por Área de Resultado e Eixo [...] 08 - SUSTENTABILIDADE AMBIENTAL Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO Objetivo: 1 - Promover o uso público associado à conservação ambiental nos parques municipais, mediante a realização de atividades de manejo, educação ambiental e caracterização ambiental, para garantir melhor organização e eficiência dos serviços prestados. 2 - Proporcionar e integrar às atividades associadas uma política de bem-estar animal que garanta a dignidade e a proteção das espécies de fauna e de flora presentes nos parques municipais, no Jardim Zoológico e no Jardim Botânico de Belo Horizonte. 3 - Alcançar padrões elevados de qualidade técnica e de transparência na manutenção, na exibição, na conservação e na gestão das coleções de flora e fauna silvestres, em conformidade com a legislação ambiental vigente, e promover o desenvolvimento de programas educativos, de pesquisa e de conservação. 4 - Oferecer ao público visitante a oportunidade de conhecer novas espécies de animais e de plantas presentes nesses espaços, por meio de ambientes planejados com responsabilidade ecológica e segurança, proporcionando uma experiência educativa pautada em uma educação ambiental consciente e em uma abordagem animalista ética que incentive o público a refletir sobre a necessidade de proteção e de conservação da natureza. 5 - Ampliar o conhecimento científico sobre a flora e a fauna silvestres, principalmente as espécies brasileiras ameaçadas de extinção; promover o intercâmbio com instituições de ensino e de pesquisa afins e divulgar os resultados por meio de publicações em eventos específicos.
+Unidade orçamentária: 3300 - SECRETARIA MUNICIPAL DE POLÍTICA URBANA
 
-#### CAPÍTULO II DA GESTÃO DO PLANO
+DEDUÇÃO:
 
-##### Seção I Disposições Gerais
+Área de resultado: 10 - ATENDIMENTO AO CIDADÃO E MELHORIA DA GESTÃO PÚBLICA
+
+Programa: 0007 - APOIO ADMINISTRATIVO E FINANCEIRO
+
+Ação: 2900 - SERVIÇOS ADMINISTRATIVOS E FINANCEIROS
+
+Unidade orçamentária: 0201 - GABINETE DO PREFEITO
+
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>2026</p>       </td>       <td>         <p>2027</p>       </td>       <td>         <p>2028</p>       </td>       <td>         <p>2029</p>       </td>     </tr>     <tr>       <td>         <p>R$</p>       </td>       <td>         <p>780.000,00</p>       </td>       <td>         <p>780.000,00</p>       </td>       <td>         <p>780.000,00</p>       </td>       <td>         <p>780.000,00</p>       </td>     </tr>   </tbody> </table>
+
+45) Relatório Analítico de Programas por Área de Resultado e Eixo
+
+[...]
+
+08 - SUSTENTABILIDADE AMBIENTAL
+
+Programa: 0073 - PRESERVAÇÃO E CONSERVAÇÃO DA FAUNA E FLORA EM PARQUES, JARDIM ZOOLÓGICO E JARDIM BOTÂNICO
+
+Objetivo:
+
+1 - Promover o uso público associado à conservação ambiental nos parques municipais, mediante a realização de atividades de manejo, educação ambiental e caracterização ambiental, para garantir melhor organização e eficiência dos serviços prestados. 2 - Proporcionar e integrar às atividades associadas uma política de bem-estar animal que garanta a dignidade e a proteção das espécies de fauna e de flora presentes nos parques municipais, no Jardim Zoológico e no Jardim Botânico de Belo Horizonte. 3 - Alcançar padrões elevados de qualidade técnica e de transparência na manutenção, na exibição, na conservação e na gestão das coleções de flora e fauna silvestres, em conformidade com a legislação ambiental vigente, e promover o desenvolvimento de programas educativos, de pesquisa e de conservação. 4 - Oferecer ao público visitante a oportunidade de conhecer novas espécies de animais e de plantas presentes nesses espaços, por meio de ambientes planejados com responsabilidade ecológica e segurança, proporcionando uma experiência educativa pautada em uma educação ambiental consciente e em uma abordagem animalista ética que incentive o público a refletir sobre a necessidade de proteção e de conservação da natureza. 5 - Ampliar o conhecimento científico sobre a flora e a fauna silvestres, principalmente as espécies brasileiras ameaçadas de extinção; promover o intercâmbio com instituições de ensino e de pesquisa afins e divulgar os resultados por meio de publicações em eventos específicos.
+
+#### CAPÍTULO II — DA GESTÃO DO PLANO
+
+##### Seção I — Disposições Gerais
 
 **Art. 6º** - A gestão do PPAG observará os princípios da publicidade, da eficiência, da impessoalidade, da economicidade e da efetividade e compreenderá a implementação, o monitoramento, a avaliação e a revisão dos programas e das ações constantes no PPAG.
 
@@ -577,7 +1475,7 @@ Unidade orçamentária: 0201 - GABINETE DO PREFEITO | |2026 |2027 |2028 |2029 | 
 
 **Art. 8º** - A governança do PPAG visa alcançar os objetivos e as metas estabelecidas, sobretudo para a garantia de acesso equitativo e inclusivo às políticas públicas e de sua fruição pela sociedade.
 
-**Parágrafo único** - A governança a que se refere o caput deste artigo busca aperfeiçoar:
+**Parágrafo único** - A governança a que se refere o *caput* deste artigo busca aperfeiçoar:
 
 I - os mecanismos de implementação e integração de políticas públicas;
 
@@ -587,7 +1485,7 @@ III - os mecanismos de monitoramento, avaliação e revisão do PPAG;
 
 IV - os processos de participação social no PPAG.
 
-##### Seção II Do Monitoramento e da Avaliação do PPAG
+##### Seção II — Do Monitoramento e da Avaliação do PPAG
 
 **Art. 9º** - O PPAG será monitorado e avaliado sob a coordenação da Secretaria Municipal de Planejamento, Orçamento e Gestão - SMPOG, à qual compete definir diretrizes e orientações técnicas para a operacionalização do monitoramento e da avaliação do plano de que trata esta lei.
 
@@ -599,7 +1497,7 @@ IV - os processos de participação social no PPAG.
 
 **Art. 12** - Conforme disposto no inciso XI do art. 108 da LOMBH, o Executivo enviará à Câmara Municipal de Belo Horizonte - CMBH, em até 60 (sessenta) dias da abertura da sessão legislativa ordinária, o relatório de avaliação dos programas e ações do exercício anterior, constantes no PPAG, abrangendo os principais resultados alcançados, a apuração dos indicadores e a execução das ações, para prestação de contas.
 
-##### Seção III Das Revisões e Alterações do PPAG
+##### Seção III — Das Revisões e Alterações do PPAG
 
 **Art. 13** - O Executivo enviará à CMBH, concomitantemente às propostas de leis orçamentárias anuais, o projeto de lei de revisão do PPAG, que conterá:
 
@@ -609,7 +1507,7 @@ II - demonstrativo de programas e ações incluídos e excluídos, com a exposi�
 
 **Parágrafo único** - A exclusão, a inclusão ou a alteração de programas e ações constantes nesta lei serão propostas pelo Executivo, por meio de projeto de lei de revisão anual do PPAG, de projetos de lei específica ou de créditos especiais.
 
-#### CAPÍTULO III DISPOSIÇÕES FINAIS
+#### CAPÍTULO III — DISPOSIÇÕES FINAIS
 
 **Art. 14** - O Executivo divulgará, pela internet:
 
@@ -625,7 +1523,9 @@ IV - as leis de revisão do PPAG, com as respectivas alterações na programaç�
 
 Belo Horizonte, 29 de dezembro de 2025.
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 547/25, de autoria do Executivo)
+Prefeito de Belo Horizonte
+
+*(Originária do Projeto de Lei nº 547/25, de autoria do Executivo)*
 

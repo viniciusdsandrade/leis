@@ -35,6 +35,6 @@ III - Técnico em Contabilidade Assistente Técnico em Contabilidade classe A T�
 
 gras adotadas pelas demais Secretarias de Estado.
 
-**§ 4º** - Ficam enquadrados na classe inicial da carreira imedia tamente superior, ou no cargo afim, os atuais ocupantes de cargos adminis- trativos, mantida a natureza de seu enquadramento anterior, e nos proprios cargos os que neles estejam desempenhando as funções.
+**§ 4º** - Ficam enquadrados na classe inicial da carreira imedia tamente superior, ou no cargo afim, os atuais ocupantes de cargos administrativos, mantida a natureza de seu enquadramento anterior, e nos proprios cargos os que neles estejam desempenhando as funções.
 
 **Art. 2º** - Revogadas as disposições em contrário a presente Lei-Delegada entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, O 9 de agosto de 1974. let

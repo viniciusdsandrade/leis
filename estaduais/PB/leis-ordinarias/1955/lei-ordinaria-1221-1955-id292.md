@@ -23,6 +23,6 @@ O Presidente de Assembléia fas saber que o Poder 1a glalativo do Estado decreta
 
 **Art. 10** - $ concedido ao Centro dos Motoriatas Campina Grando, o auxilio de l$ 100,000,00 (com all eraseirena, d1 vidido on prestações iguala, a serem paças nos exerejeios de 1955 • 1956.
 
-**Art. 28** - Fios o Govêrno do Estado autorisado a a- brir o crédito necessário para ocorrer à despesa desta lai.
+**Art. 28** - Fios o Govêrno do Estado autorisado a abrir o crédito necessário para ocorrer à despesa desta lai.
 
-**Art. 30** - revogen-no ao disposições em contrário. Paço de Assembléia Legislativa do Batado da Parai- ba, Em 11 de Julho de 1955. PRESIDENT 15 SECHEZÁRIO Adund Planea 28 SECHETINTO (Publicado no DIÁRIO LEGISLATIVO de 15-julho-1955)
+**Art. 30** - revogen-no ao disposições em contrário. Paço de Assembléia Legislativa do Batado da Paraiba, Em 11 de Julho de 1955. PRESIDENT 15 SECHEZÁRIO Adund Planea 28 SECHETINTO (Publicado no DIÁRIO LEGISLATIVO de 15-julho-1955)

@@ -61,7 +61,7 @@ $ 2e O reconhecimento da acumulação de acervo processual, procedimental ou adm
 
 aplicação desta licença, o servidor efetivo investido nos cargos de chefia, direção ou assessoramento e que realize julgamento em segunda instância administrativada Fazenda estadual, inclusive nos afastam.3ntos previstos em lei $ 6e O servidor efetivo, investido em função relevante
 
-optar pela remuneraçãodo cargo de chefia, direção ou assessoramento ou pelo acúmulo clo acervo, sendo limitada a conversão em pecúnia ao val-or da remuneração do cargo comissionado.
+optar pela remuneraçãodo cargo de chefia, direção ou assessoramento ou pelo acúmulo clo acervo, sendo limitada a conversão em pecúnia ao valor da remuneração do cargo comissionado.
 
 **Art. 32-A.** A fruição das licenças comper\satórias, apuradas
 

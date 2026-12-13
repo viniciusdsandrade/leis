@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA
 
-LEI PỌ 3.479, DE 17 DE AGÔSTO DE 1967 Dispõe sôbre a inatividade de servido res militares do Istado e dã outras provi- dências.
+LEI PỌ 3.479, DE 17 DE AGÔSTO DE 1967 Dispõe sôbre a inatividade de servido res militares do Istado e dã outras providências.
 
 O Governador do Estado da Paraíba,: raço saber que, nos têros do art. 54, inciso II, com - binado con o art. 27, $ 19, da Constituição do Estado, promulgo a seguinte Lei:
 

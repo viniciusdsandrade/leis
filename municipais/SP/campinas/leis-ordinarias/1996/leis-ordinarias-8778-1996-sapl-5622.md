@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/5622"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/5622/5622_texto_integral.pdf"
 sha256_fonte: "9fb51ad311e97c26bc4f7d74890bc4b114f711aa8b0b5046cdcf7bbab156ee07"
-sha256_texto: "4ef0dd34706cdefd8fd45c82e92bc98d46c9cba15fa43c517fd3e679d2fea761"
+sha256_texto: "6a52de866baff2784cc42b275e5d88bca2ae4b61459a63ec5e79bc5b5b2ea556"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ I - de ensino em geral;
 
 II - hotéis, restaurantes, lanchonetes, padarias, bares e similares;
 
-III - hospitais, clínicas, sanatórios, casas de saúde, casas de repouso, prontos- socorros e similares;
+III - hospitais, clínicas, sanatórios, casas de saúde, casas de repouso, prontos-socorros e similares;
 
 IV - quartéis militares e batalhões da Polícia Militar;
 

@@ -21,9 +21,9 @@ LEI N. 2.808 , de 14 de de 19 62 fevereiro Reconhece de utilidade pública e aut
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica reconhecida de utilidade pública à Sociedade Brasileira de Cultura Inglêsa, da Paraíba, com se- de em Joao Pessoa.
+**Art. 18** - Fica reconhecida de utilidade pública à Sociedade Brasileira de Cultura Inglêsa, da Paraíba, com sede em Joao Pessoa.
 
-**Art. 22** - E o Chefe do Executivo Estadual autori- zado a subvencionar com G$100.000,00(cem mil cruzeiros) anu- ais, a referida entidade, efetuando-se o pagamento em duas prestações.
+**Art. 22** - E o Chefe do Executivo Estadual autorizado a subvencionar com G$100.000,00(cem mil cruzeiros) anuais, a referida entidade, efetuando-se o pagamento em duas prestações.
 
 **Art. 38** - Para o exercício de 1960, fica o Govêrno do Estado autorizado a abrir o crédito especial corresponden te ao pagamento da presente subvençao.
 

@@ -43,7 +43,7 @@ Valor Aprovado: R$ 115.830,00
 
 Prazo de Captação: 16/09/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto Trilha Caipira \_ Rotas do Interior propõe ações de educação patrimonial voltadas à valorização dos saberes, práticas e memórias de comunidades rurais e periféricas do interior paulista, tendo como ponto de partida o mapeamento cultural participativo de capelinhas e outros marcos simbólicos locais. A proposta promove oficinas intergeracionais e a produção de conteúdos culturais gratuitos site educativo, aplicativo com rotas georreferenciadas, cartilhas e documentário  que registram tradições orais, religiosidade popular, espiritualidade, práticas de cuidado e gastronomia regional. Com foco no protagonismo feminino e na ativação da economia criativa nos territórios mapeados, o projeto articula cultura, memória e pertencimento, incentivando a apropriação simbólica do território e o fortalecimento da identidade local.
+Resumo do Projeto: O projeto Trilha Caipira \_ Rotas do Interior propõe ações de educação patrimonial voltadas à valorização dos saberes, práticas e memórias de comunidades rurais e periféricas do interior paulista, tendo como ponto de partida o mapeamento cultural participativo de capelinhas e outros marcos simbólicos locais. A proposta promove oficinas intergeracionais e a produção de conteúdos culturais gratuitos site educativo, aplicativo com rotas georreferenciadas, cartilhas e documentário — que registram tradições orais, religiosidade popular, espiritualidade, práticas de cuidado e gastronomia regional. Com foco no protagonismo feminino e na ativação da economia criativa nos territórios mapeados, o projeto articula cultura, memória e pertencimento, incentivando a apropriação simbólica do território e o fortalecimento da identidade local.
 
 ÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )
 
@@ -667,7 +667,7 @@ CNPJ/CPF: 03.457.780/0001-91
 
 Processo: 01400027511202595
 
-Cidade: GoiÃ¢nia - GO;
+Cidade: Goiânia - GO;
 
 Valor Aprovado: R$ 199.907,40
 
@@ -2203,7 +2203,7 @@ Valor Aprovado: R$ 771.017,50
 
 Prazo de Captação: 16/09/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto Caixinha de Emoções \_ Ka aguasu Atyha busca ampliar o acesso à leitura, fortalecer a identidade cultural brasileira e incentivar a formação de novos leitores por meio de ações integradas. Será desenvolvido em 5 estados, com implantação de 4 bibliotecas comunitárias por estado e realização de sessões de contação de histórias em 4 escolas públicas de cada localidade (duas sessões por escola). Ao todo, serão distribuídos 6.000 livros  1.200 por estado  incluindo 100 exemplares de Dentro de Mim, 100 de Ser Humano e 1.000 títulos infantis diversos, priorizando obras que valorizem a diversidade cultural e linguística. A iniciativa visa democratizar o acesso à leitura, estimular a expressão emocional e fortalecer o vínculo sociocultural das comunidades atendidas, contribuindo para o desenvolvimento educacional e cultural das crianças.
+Resumo do Projeto: O projeto Caixinha de Emoções \_ Ka aguasu Atyha busca ampliar o acesso à leitura, fortalecer a identidade cultural brasileira e incentivar a formação de novos leitores por meio de ações integradas. Será desenvolvido em 5 estados, com implantação de 4 bibliotecas comunitárias por estado e realização de sessões de contação de histórias em 4 escolas públicas de cada localidade (duas sessões por escola). Ao todo, serão distribuídos 6.000 livros — 1.200 por estado — incluindo 100 exemplares de Dentro de Mim, 100 de Ser Humano e 1.000 títulos infantis diversos, priorizando obras que valorizem a diversidade cultural e linguística. A iniciativa visa democratizar o acesso à leitura, estimular a expressão emocional e fortalecer o vínculo sociocultural das comunidades atendidas, contribuindo para o desenvolvimento educacional e cultural das crianças.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2383,7 +2383,7 @@ Valor Aprovado: R$ 309.564,94
 
 Prazo de Captação: 16/09/2025 à 31/12/2025
 
-Resumo do Projeto: ""Do Aço à Arte \_ Exposição de Esculturas Metálicas de Jonas Kleine e Carlos Prando" é uma mostra gratuita que convida o público a vivenciar, no interior paulista, a potência estética e simbólica das esculturas metálicas contemporâneas. Com obras autorais produzidas entre São Paulo (capital) e Mirandópolis, os artistas trazem ao município de Andradina/SP um conjunto selecionado de peças de pequeno e médio porte  algumas das obras desses artistas já reconhecidas nacionalmente  agora acessíveis à comunidade local para apreciação e aproximação com a arte. Além da contemplação das obras, o público contará com uma experiência interativa, por meio de uma escultura especialmente projetada para interação tátil, permitindo que crianças e visitantes deficientes visuais explorem a obra de forma sensorial.
+Resumo do Projeto: ""Do Aço à Arte \_ Exposição de Esculturas Metálicas de Jonas Kleine e Carlos Prando" é uma mostra gratuita que convida o público a vivenciar, no interior paulista, a potência estética e simbólica das esculturas metálicas contemporâneas. Com obras autorais produzidas entre São Paulo (capital) e Mirandópolis, os artistas trazem ao município de Andradina/SP um conjunto selecionado de peças de pequeno e médio porte — algumas das obras desses artistas já reconhecidas nacionalmente — agora acessíveis à comunidade local para apreciação e aproximação com a arte. Além da contemplação das obras, o público contará com uma experiência interativa, por meio de uma escultura especialmente projetada para interação tátil, permitindo que crianças e visitantes deficientes visuais explorem a obra de forma sensorial.
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 

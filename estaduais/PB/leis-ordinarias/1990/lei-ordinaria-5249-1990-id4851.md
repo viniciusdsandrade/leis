@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.249 , de 03 de abril de 1990
 
-Dispõe sobre o Quadro de Pessoal da Fun- dação Espaço Cultural da Paraíba-FUNESC, e dá outras providências.
+Dispõe sobre o Quadro de Pessoal da Fundação Espaço Cultural da Paraíba-FUNESC, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - O Quadro Permanente de Pessoal da Fundação Espaço Cultural da Paraíba FUNESC, constituído de cargos de provi- mento efetivo e em comissão, é estruturado de acordo com as disposi- cões estabelecidas nesta Lei e seus anexos.
+Art. lo - O Quadro Permanente de Pessoal da Fundação Espaço Cultural da Paraíba FUNESC, constituído de cargos de provimento efetivo e em comissão, é estruturado de acordo com as disposicões estabelecidas nesta Lei e seus anexos.
 
 **Art. 20** - Os cargos que integram o Quadro de Pessoal da FUNESC situam-se nos seguintes Grupos Ocupacionais:
 
@@ -39,7 +39,7 @@ VI - Serviços Auxiliares (SEAU);
 
 VII - Funções Gratificadas (FG).
 
-**Art. 30** - Segundo a correlação e afinidades com a natu- reza do trabalho ou o nível de conhecimento aplicados, os Grupos Ocu- pacionais e as Categorias Funcionais que os integram têm as seguintes características:
+**Art. 30** - Segundo a correlação e afinidades com a natureza do trabalho ou o nível de conhecimento aplicados, os Grupos Ocupacionais e as Categorias Funcionais que os integram têm as seguintes características:
 
 /nvs
 
@@ -47,29 +47,29 @@ VII - Funções Gratificadas (FG).
 
 ti GOVER NO DO ESTADO OA PARAIS A -2-
 
-I - DIREÇÃO ESPEC IAL, design ado pelo código DEP-1 00, destin ado a abriga r os admin is- trador es do mais alto grau hierár quico da Funda ção, escolh idos na forma presc rita em seu Estatu to, e integr ado pelos titu- lares dos cargos de Presid ente e Vice-P re siden te, de acordo com o Anexo I:
+I - DIREÇÃO ESPEC IAL, design ado pelo código DEP-1 00, destin ado a abriga r os admin is- trador es do mais alto grau hierár quico da Funda ção, escolh idos na forma presc rita em seu Estatu to, e integr ado pelos titulares dos cargos de Presid ente e Vice-P re siden te, de acordo com o Anexo I:
 
 II - DIREÇÃO, ASSESSORAMENTO E ASSIST~NCIA, de signad o pelo código DAA-2 00, compr eenden - do os cargos de provim ento em comis são a que são ineren tes as ativid ades espec ífi- cas de direçã o, assess orame nto e assis - tência da Funda ção, em todos os níveis de atuaçã o, de acordo com o Anexo II:
 
-III - ATIVIDADES T~CNICO-CIENT!FICAS, design ado pelo código ATC-3 00, compr eenden do um elenco de Categ orias Funci onais desdo bra- das em classe s compo stas de cargos de na- tureza perma nente, a que são ineren tes ativid ades ligada s à tecno logia e às ci- ências exata s, human as, socia is, letras e artes , para cujo desem penho é exigid o di- ploma de curso super ior de ensino ou ha- bilita ção equiv alente , de acordo com o
+III - ATIVIDADES T~CNICO-CIENT!FICAS, design ado pelo código ATC-3 00, compr eenden do um elenco de Categ orias Funci onais desdo bra- das em classe s compo stas de cargos de natureza perma nente, a que são ineren tes ativid ades ligada s à tecno logia e às ciências exata s, human as, socia is, letras e artes , para cujo desem penho é exigid o diploma de curso super ior de ensino ou habilita ção equiv alente , de acordo com o
 
 Anexo III:
 
-IV - ATIVIDADES T~CNICAS DE N!VEL INTERMEDIÃ- RIO, design ado pelo código ATI-4 00, com- preend endo um elenco de Categ orias Fun- ciona is desdo bradas em classe s compo stas de cargos de nature za perma nente, a que são ineren tes ativid ades técnic as de ní- vel médio , nos divers os campo s funcio nais para cujo desem penho é exigid o o diplom a de conclu são de Curso Profis siona lizant e de 2Q Grau, na forma da Lei Feder al no 5.692 /71, de acordo com o Anexo IV;
+IV - ATIVIDADES T~CNICAS DE N!VEL INTERMEDIÃ- RIO, design ado pelo código ATI-4 00, com- preend endo um elenco de Categ orias Funciona is desdo bradas em classe s compo stas de cargos de nature za perma nente, a que são ineren tes ativid ades técnic as de nível médio , nos divers os campo s funcio nais para cujo desem penho é exigid o o diplom a de conclu são de Curso Profis siona lizant e de 2Q Grau, na forma da Lei Feder al no 5.692 /71, de acordo com o Anexo IV;
 
 - GOV ERN O 00 EST ACO OA PAR AIBA
 
 -3-
 
-v - ATIVIDADES AUXILIARES DE NÍV EL MtD IO, de- sign ado pel o cód igo ATM -500 , com pree nde n- do um ele nco de Cat ego rias Fun cio nai s de nat ure za per man ente , a que são ine ren tes ativ ida des aux ilia res de nív el méd io nos div ers os cam pos fun cio nai s par a cuj o de- sem pen ho é exi gid o cer tifi cad o de con clu - são de cur so de 20 Gra u, ou o 10 Gra u com ple to mai s 02 (do is) ano s de exp eriê nci a com prov ada na áre a de atu açã o, de aco rdo com o Ane xo V;
+v - ATIVIDADES AUXILIARES DE NÍV EL MtD IO, design ado pel o cód igo ATM -500 , com pree nde n- do um ele nco de Cat ego rias Fun cio nai s de nat ure za per man ente , a que são ine ren tes ativ ida des aux ilia res de nív el méd io nos div ers os cam pos fun cio nai s par a cuj o de- sem pen ho é exi gid o cer tifi cad o de con clu - são de cur so de 20 Gra u, ou o 10 Gra u com ple to mai s 02 (do is) ano s de exp eriê nci a com prov ada na áre a de atu açã o, de aco rdo com o Ane xo V;
 
-VI - SERVIÇOS AUX ILIA RES , des ign ado pel o cód i- go SEA U-6 00, com pree nde ndo um ele nco de Cat ego rias Fun cio nai s com pos tas de car gos de nat ure za per man ente , a que são ine ren - tes ativ ida des rel ativ as aos enc arg os de por tar ia, vig ilân cia , lim pez a e con ser va- ção das ins tala çõe s e ben s exi ste nte s nos pró prio s da FUNESC, par a cuj o des em- pen ho não se exi ja os nív eis de esc ola ri- dad e ref erid os nos iten s ant eri ore s, de aco rdo com o Ane xo VI.
+VI - SERVIÇOS AUX ILIA RES , des ign ado pel o cód i- go SEA U-6 00, com pree nde ndo um ele nco de Cat ego rias Fun cio nai s com pos tas de car gos de nat ure za per man ente , a que são ine ren - tes ativ ida des rel ativ as aos enc arg os de por tar ia, vig ilân cia , lim pez a e con ser vação das ins tala çõe s e ben s exi ste nte s nos pró prio s da FUNESC, par a cuj o des em- pen ho não se exi ja os nív eis de esc ola ri- dad e ref erid os nos iten s ant eri ore s, de aco rdo com o Ane xo VI.
 
 Art . 40 - As Fun çõe s Gra tifi cad as nec ess á- ria s aos enc arg os de sec reta riad o, apo io e ass istê nci a ime - dia tos aos órg ãos col egi ado s e aos gab ine tes dos adm inis tra- dor es são as con stan tes no Ane xo VII .
 
 Art . 50 - Os car gos em com issã o inte gra nte s do Gru po Dir eçã o, Ass esso ram ento e Ass istê nci a - DAA -200 , e as fun çõe s gra tifi cad as pre vis tas no art igo ant eri or (An exo s II e VII ) ser ão pro vid os med ian te ato pró prio e ind ele gáv el do Pre sid ent e da FUNESC.
 
-§lo - Pod erá ser exi gid a pel a adm inis traç ão da FUNESC a pre staG ão de ser viç o em reg ime de 02 (do is) ex- ped ien tes aos ocu pan tes de car gos em com issã o, imp lica ndo uma car ga de trab alh o não inf eri or a 08 (oit o) hor as por dia .
+§lo - Pod erá ser exi gid a pel a adm inis traç ão da FUNESC a pre staG ão de ser viç o em reg ime de 02 (do is) exped ien tes aos ocu pan tes de car gos em com issã o, imp lica ndo uma car ga de trab alh o não inf eri or a 08 (oit o) hor as por dia .
 
 til GOVE RNO DO ESTAD O DA PARA IBA -4-
 
@@ -81,9 +81,9 @@ til GOVE RNO DO ESTAD O DA PARA IBA -4-
 
 Art. So - Os memb ros do Cons elho Dire tor e do Cons elho Cura dor farão jus a urna grat ifica ção de prese nça por reun ião a que comp rovad amen te comp arece rem, em valo r COE respo nden te a 60% (sess enta por cento ) da Refe rênc ia inic ial do Quad ro Perm anen te do Serv iço Civi l da Adm inist ração Dire - ta do Pode r Exec utivo , não pode ndo ultra pass ar a 04 (qua tro) o núme ro de reun iões remu nerad as por mês.
 
-**Art. 90** - A subs titui ção de ocup antes de car- gos de prov imen to em comi ssão e de funçõ es grat ifica das, nos seus afast amen tos e impe dime ntos lega is, será disc iplin ada, inclu sive quan to à hipó tese de remu neraç ão, no Regim ento In- terno da FUNESC.
+**Art. 90** - A subs titui ção de ocup antes de cargos de prov imen to em comi ssão e de funçõ es grat ifica das, nos seus afast amen tos e impe dime ntos lega is, será disc iplin ada, inclu sive quan to à hipó tese de remu neraç ão, no Regim ento Interno da FUNESC.
 
-**Art. 10** - Deve rão efetu ar requ erim ento ao Pre siden te da Fund ação Espa ço Cult ural da Para íba - FUNESC, den tro de 05 (cinc o) dias da publ icaçã o desta Lei, os serv ido- res orig inár ios de outro s órgã os que estiv erem à sua disp o- sição e dese jarem ingr essa r no seu Quad ro Perm anen te de Pes- soal verif icad a a exis tênc ia de vaga e a habi litaç ão exig i- da.
+**Art. 10** - Deve rão efetu ar requ erim ento ao Pre siden te da Fund ação Espa ço Cult ural da Para íba - FUNESC, den tro de 05 (cinc o) dias da publ icaçã o desta Lei, os serv idores orig inár ios de outro s órgã os que estiv erem à sua disp o- sição e dese jarem ingr essa r no seu Quad ro Perm anen te de Pessoal verif icad a a exis tênc ia de vaga e a habi litaç ão exig i- da.
 
 - GOVE RNO 00 ESTA DO OA PARA ISA -5-
 
@@ -103,9 +103,9 @@ III - tempo de serv iço pres tado ao Esta do, à Uniã o ou ao Mun icípi o.
 
 **Art. 14** - O ingre sso no Quad ro ocor rerá no níve l inic ial dos resp ectiv os carg os, comp utand o-se, para efeit o de prog ressã o func iona l, o temp o de serv iço públ ico.
 
-**Art. 15** - O serv idor enqu adrad o terá gara nti- do, para efei to de apos enta doria , esta bilid ade, prog ressã o func iona l e dema is dire itos e vanta gens alusi vos à cond ição temp oral, cons agrad os pela Lei Comp lemen tar no 39, de 26 de dezem bro de 1985 , o temp o de serv iço pres tado a qual quer en- tidad e da admi nistr ação públ ica fede ral, estad ual ou muni ci- ]Jal.
+**Art. 15** - O serv idor enqu adrad o terá gara nti- do, para efei to de apos enta doria , esta bilid ade, prog ressã o func iona l e dema is dire itos e vanta gens alusi vos à cond ição temp oral, cons agrad os pela Lei Comp lemen tar no 39, de 26 de dezem bro de 1985 , o temp o de serv iço pres tado a qual quer entidad e da admi nistr ação públ ica fede ral, estad ual ou muni ci- ]Jal.
 
-**Art. 16** - No caso de subs istire m vaga s, após a efeti vaçã o do enqu adram ento, o preen chim ento dar- se-á me- dian te Conc urso Públ ico, na forma pres crita pela Con stitu i- ção Esta dual .
+**Art. 16** - No caso de subs istire m vaga s, após a efeti vaçã o do enqu adram ento, o preen chim ento dar-se-á median te Conc urso Públ ico, na forma pres crita pela Con stitu i- ção Esta dual .
 
 Ili GOVE RNO 00 EST AOO OA PARA IBA -6-
 
@@ -115,9 +115,9 @@ I - GRUPO OCUPACIONAL ATIVIDADES TtCN ICO- CIEN T!FIC AS-A TC-3 00.
 
 a) na class e "A" aque les que poss uirem Dipl o- ma de Curso Supe rior;
 
-b) na class e "B" aque les que poss uirem Dipl o- ma de Curso Supe rior e conta rem mais de 10 (dez) anos de serv iço públ ico, ou que te- nham exer cido cargo em comis~ão ou funçã o grat ifica da por temp o igua l ou supe rior a 03 (três ) anos cons ecuti vos ou não;
+b) na class e "B" aque les que poss uirem Dipl o- ma de Curso Supe rior e conta rem mais de 10 (dez) anos de serv iço públ ico, ou que tenham exer cido cargo em comis~ão ou funçã o grat ifica da por temp o igua l ou supe rior a 03 (três ) anos cons ecuti vos ou não;
 
-c) na class e "C" aque les que poss uirem Dipl o- ma de Curso Supe rior e conta rem mais de 20 (vint e) anos de serv iço públ ico ou que te- nham exer cido cargo em comi ssão ou funçã o grat ifica da por temp o igua l ou supe rior a 06 (seis ) anos cons ecuti vos ou não, ou,a ig da, possu irem títul os de pós-g radu ação de mest rado ou dout orad o.
+c) na class e "C" aque les que poss uirem Dipl o- ma de Curso Supe rior e conta rem mais de 20 (vint e) anos de serv iço públ ico ou que tenham exer cido cargo em comi ssão ou funçã o grat ifica da por temp o igua l ou supe rior a 06 (seis ) anos cons ecuti vos ou não, ou,a ig da, possu irem títul os de pós-g radu ação de mest rado ou dout orad o.
 
 II - GRUPO OCUPACIONAL ATIVIDADES TtCN ICAS DE N!VEL INTERMEDIÃRIO - ATI- 400.
 
@@ -125,7 +125,7 @@ a) na class e "A" aque les que poss uirem Dipl o- ma de Níve l Médi o Prof iss
 
 b) na class e "B" aque les que poss uirem requ i- sito estab eleci do na letra "A" e conta rem mais de 10 (dez) anos de serv iço públ ico;
 
-c) na class e "C" aque les que poss uirem requ i- sitos estab eleci dos na letra "A" e cont a- rem mais de 20 (vint e) anos de serv iço pú- blico .
+c) na class e "C" aque les que poss uirem requ i- sitos estab eleci dos na letra "A" e cont a- rem mais de 20 (vint e) anos de serv iço público .
 
 III - GRUPO OCUPACIONAL ATIVIDADES AUXILIARES DE N!VEL MtDIO - ATM- 500.
 
@@ -133,9 +133,9 @@ a) na class e "A" aque les que poss uirem o 20 Grau comp leto e certi ficad o de
 
 ~m GOVERNO DO ESTADO DA PARAISA -?-
 
-~ b) na classe "B" os que possuirem os requisi- tos estabelecidos na letra "A" e contarem mais de 10 (dez) anos de serviço público;
+~ b) na classe "B" os que possuirem os requisitos estabelecidos na letra "A" e contarem mais de 10 (dez) anos de serviço público;
 
-c) na classe "C" os que possuirem os requisi- tos estabelecidos na letra "A" e que tive- rem mais de 20 (vinte) anos de serviço pú- blico.
+c) na classe "C" os que possuirem os requisitos estabelecidos na letra "A" e que tiverem mais de 20 (vinte) anos de serviço público.
 
 IV - GRUPO OCUPACIONAL SERVIÇOS AUXILIARES- SEAU-600.
 
@@ -143,9 +143,9 @@ a) na classe "A" aqueles que possuirem a 1ª fase do 10 Grau completo;
 
 b) na classe "B" os que possuirem a 1ª fase do 10 Grau completo e mais de 10 (dez)anos de serviço público;
 
-c) na classe "C" os que possuirem o requisi- to da classe "A" e contarem com mais de 20 (vinte) anos de serviço público.
+c) na classe "C" os que possuirem o requisito da classe "A" e contarem com mais de 20 (vinte) anos de serviço público.
 
-**Art. 18** - Os casos omissos quanto a interpre- tação desta Lei serão dirimidos pelo Conselho Diretor da FUNF.SC, através de Resolução.
+**Art. 18** - Os casos omissos quanto a interpretação desta Lei serão dirimidos pelo Conselho Diretor da FUNF.SC, através de Resolução.
 
 **Art. 19** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, em es pecial o Decreto no 9.462, de 05 de maio de 1982 e o de no 10.646, de 25 de abril de 1985.
 

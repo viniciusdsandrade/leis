@@ -35,7 +35,7 @@ V -Permissão para dirigir A ou B;
 
 VI - realização dos cursos teórico-técnicos e de prática de direção veicular.
 
-. Par~graf~ UDlCO. O Programa a que se refere o caput fica :mcul~d~ à Secretaria de Estado da Segurança e Defesa Social, por mtermedlO do Departamento Estadual de Trânsito da Paraiba - DETRAN- PB.
+. Par~graf~ UDlCO. O Programa a que se refere o caput fica :mcul~d~ à Secretaria de Estado da Segurança e Defesa Social, por mtermedlO do Departamento Estadual de Trânsito da Paraiba - DETRAN-PB.
 
 **Art. 2** 0 Serão beneficiários do Programa de que trata a presente
 

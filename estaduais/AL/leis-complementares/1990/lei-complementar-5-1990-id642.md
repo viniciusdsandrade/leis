@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Complementar"
 numero: "5"
 data: 1990-09-27
-ementa: "DISPÕE SOBRE A CRIAÇÃO DA &#8220;FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS&#8221;, E DÁ PROVIDÊNCIAS CORRELATAS."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DA “FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS”, E DÁ PROVIDÊNCIAS CORRELATAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/642"
@@ -21,13 +21,13 @@ LEI COMPLEMENTAR N° 05 DE 27 SETEMBRO DE 1990. DISPOE SOBRE A CRIAÇÃO DA "FUN
 
 #### CAPÍTULO II DAS FINALIDADES
 
-**Art. 2º** - É finalidade da Fundação, o amparo à pesquisa cientí fica e tecnológica no Estado de Alagoas, cumprindo-lhe especificamen- te:
+**Art. 2º** - É finalidade da Fundação, o amparo à pesquisa cientí fica e tecnológica no Estado de Alagoas, cumprindo-lhe especificamente:
 
 I - conceder bolsas de estudos, auxílio financeiro e apoio especializado visando à realização de projetos, estudos e pes - quisas, individuais ou institucionais;
 
-II - promover o intercâmbio e a formação de pesquisadores' através da concessão ou complementação de auxílios, de bolsas de es- tudos ou pesquisa, no País ou no exterior;
+II - promover o intercâmbio e a formação de pesquisadores' através da concessão ou complementação de auxílios, de bolsas de estudos ou pesquisa, no País ou no exterior;
 
-IlI- fiscalizar a aplicação dos auxílios que fornecer, ve- lando para que se proceda na mais estrita conformidade do projeto
+IlI- fiscalizar a aplicação dos auxílios que fornecer, velando para que se proceda na mais estrita conformidade do projeto
 
 - 2-
 
@@ -35,7 +35,7 @@ aprovado.
 
 IV - manter um cadastro das pesquisas sob seu amparo, bem como das outras existentes no Estado;
 
-V - promover, periodicamente, estudos sobre o estado ge- ral da pesquisa em Alagoas e no Brasil, identificando os campos que ' devam eventualmente receber prioridade de fomento.
+V - promover, periodicamente, estudos sobre o estado geral da pesquisa em Alagoas e no Brasil, identificando os campos que ' devam eventualmente receber prioridade de fomento.
 
 VI - manter um cadastro das pesquisas sob seu amparo, bem como das outras existentes no Estado;
 
@@ -49,7 +49,7 @@ I - criar órgãos próprios de pesquisa;
 
 II - assumir encargos externos permanentes de qualquer na tureza;
 
-III- auxiliar atividades administrativas de outras insti- tuições.
+III- auxiliar atividades administrativas de outras instituições.
 
 #### CAPÍTULO III DA ORGANIZAÇÃO E DA COMPETENCIA
 
@@ -79,7 +79,7 @@ Art. 5°.
 
 **Art. 8°** - 0 Conselho Superior compor-se- de 9 (nove) mem- ' bros, nomeados pelo Governador do Estado.
 
-**§ 1º** - Três membros, de livre designação do Governador do Es- tado serão escolhidos dentre servidores estaduais envolvidos em ati- vidades de pesquisa assim especificados: - Educação, Saúde e Meio Ambiente; - 1 (um) membro.
+**§ 1º** - Três membros, de livre designação do Governador do Estado serão escolhidos dentre servidores estaduais envolvidos em atividades de pesquisa assim especificados: - Educação, Saúde e Meio Ambiente; - 1 (um) membro.
 
 II - Desenvolvimento Econômico; - 1 (um) membro;
 
@@ -95,9 +95,9 @@ III- Ciência e Tecnologia; 1 (um) membro.
 
 **§ 1º** - A cada 2 (dois) anos será o Conselho renovado em 1/3 ' (um terço) de cada classe dos seus componentes na forma do artigo ante rior.
 
-**§ 2°** - A falta, justificada ou não, a 2 (duas! reuniões ordiná- rias em um mesmo ano ou ao total de 12 (doze) reuniões ao longo do man dato, implicará na perda automática do mesmo, salvo o presidente e o ' vice-presidente.
+**§ 2°** - A falta, justificada ou não, a 2 (duas! reuniões ordinárias em um mesmo ano ou ao total de 12 (doze) reuniões ao longo do man dato, implicará na perda automática do mesmo, salvo o presidente e o ' vice-presidente.
 
-**§ 3º** - Vagando-se a função de qualquer membro do Conselho Supe- rior, o Governador nomeará, dentro de 30 (trinta) dias, o seu substity to, de acordo com as determinações do artigo 80 e seus parágrafos, pa- ra concluir o mandato.
+**§ 3º** - Vagando-se a função de qualquer membro do Conselho Superior, o Governador nomeará, dentro de 30 (trinta) dias, o seu substity to, de acordo com as determinações do artigo 80 e seus parágrafos, para concluir o mandato.
 
 **§ 4º** - A função de Conselheiro não será remunerada.
 
@@ -109,15 +109,15 @@ III- Ciência e Tecnologia; 1 (um) membro.
 
 II- elaborar e modificar o Regimento Interno, bem como re solver os casos omissos;
 
-lll-aprovar os planos anuais de atividades, inclusive pro posta orçamentária, elaborados pelo Conselho Administrativo e Cientí- fico;
+lll-aprovar os planos anuais de atividades, inclusive pro posta orçamentária, elaborados pelo Conselho Administrativo e Científico;
 
 IV- julgar, em fevereiro de cada ano, as contas do ano an terior e apreciar os relatórios apresentados pelo Conselho Administra tivo e Científico;
 
-V - orientar a política patrimonial e financeira da Funda ção; VI: deliberar sobre o provimento e a remuneração dos car- gos administrativos da Fundação;
+V - orientar a política patrimonial e financeira da Funda ção; VI: deliberar sobre o provimento e a remuneração dos cargos administrativos da Fundação;
 
 VII-fixar o número de Assessores Técnico-Científicos. § le - O Conselho Superior reunir-se-à em caráter ordinário, trimestralmente e em caráter extraordinário, tantas vezes quantas jul gadas necessárias.
 
-**§ 2°** - Os membros do Conselho Administrativo e Científico pode rão ser convocados para participar das reuniões do Conselhor Supe- rior, sem direito a voto.
+**§ 2°** - Os membros do Conselho Administrativo e Científico pode rão ser convocados para participar das reuniões do Conselhor Superior, sem direito a voto.
 
 ##### Seção IV Do Conselho Administrativo e Científico
 
@@ -139,9 +139,9 @@ título de Doutor ou equivalente..
 
 **§ 70** - Ao Diretor Científico compete escolher os membros da Assessoria Técnico-Científica.
 
-**§ 8º** - O Diretor Científico é membro nato da Assessoria Técni- co-Científica.
+**§ 8º** - O Diretor Científico é membro nato da Assessoria Técnico-Científica.
 
-**Art. 12** - São atribuições do Conselho Administrativo e Cientí- fico:
+**Art. 12** - São atribuições do Conselho Administrativo e Científico:
 
 I - definir a estrutura administrativa da Fundação, fi - xando regime de trabalho e atribuições do pessoal, em regimento intei no que será submetido à apreciação e aprovação do Conselhor Superior;
 
@@ -211,11 +211,11 @@ V - as parcelas que lhe forem contratualmente atribuídas dos lucros decorrentes
 
 **Art. 19** - O Governo do Estado, dentro do prazo de 90 (noven - ta) dias, promoverá a instituição da Fundação.
 
-Parágrafo Único - O fundo inicial será constituido pelos re - cursos financeiros que, na vigente lei de meios, encontram-se desti- nados à Fundação.
+Parágrafo Único - O fundo inicial será constituido pelos re - cursos financeiros que, na vigente lei de meios, encontram-se destinados à Fundação.
 
-**Art. 20** - O Governador designará uma comissão diretiva provi- sória à qual cumpre, no prazo de sessenta (60) dias, improrrogavel - mente, providenciar a apresentação das listas destinadas à composi - ção do primeiro Conselho Superior. 21 - Para atender o disposto nos artigos 8ª e 9º desta' Art. Lei, o primeiro Conselho Superior nomeado pelo Governador será com - posto por 3 (três) grupos, com mandatos de respectivamente 2 (dois), 4 (quatro) e 6 (seis) anos.
+**Art. 20** - O Governador designará uma comissão diretiva provisória à qual cumpre, no prazo de sessenta (60) dias, improrrogavel - mente, providenciar a apresentação das listas destinadas à composi - ção do primeiro Conselho Superior. 21 - Para atender o disposto nos artigos 8ª e 9º desta' Art. Lei, o primeiro Conselho Superior nomeado pelo Governador será com - posto por 3 (três) grupos, com mandatos de respectivamente 2 (dois), 4 (quatro) e 6 (seis) anos.
 
-Parágrafo Único - O Diretor Administrativo e demais funcioná- rios administrativos só serão admitidos após a formação do Conselho' Superior. - Esta Lei entrará em vigor na data de sua publica- ' Art
+Parágrafo Único - O Diretor Administrativo e demais funcionários administrativos só serão admitidos após a formação do Conselho' Superior. - Esta Lei entrará em vigor na data de sua publica- ' Art
 
 - 10-
 

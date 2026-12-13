@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 3.589 . de 16 de de 19 69 maio Concede título de cidadão paraibano ao DI. JERÔNIMO DIX-HUIT ROSADO MAIA, Presi- dente do Instituto Nacional do Desenvolvimen to Agrário (INDA).
+LEI N.º 3.589 . de 16 de de 19 69 maio Concede título de cidadão paraibano ao DI. JERÔNIMO DIX-HUIT ROSADO MAIA, Presidente do Instituto Nacional do Desenvolvimen to Agrário (INDA).
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica conferido o título de cidadão paraibano ao Pre- sidente do Instituto Nacional do Desenvolvimento Agrário (INDA), Dr. JERÔNIMO DIX-HUIT ROSADO MAIA, que lhe será entregue em sessão solene.
+**Art. 1º** - Fica conferido o título de cidadão paraibano ao Presidente do Instituto Nacional do Desenvolvimento Agrário (INDA), Dr. JERÔNIMO DIX-HUIT ROSADO MAIA, que lhe será entregue em sessão solene.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de maio de 1969; 819 da Proclamação da República. род, надар noit
 

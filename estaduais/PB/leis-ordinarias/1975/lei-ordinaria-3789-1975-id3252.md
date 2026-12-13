@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb,
 
-LEI N.° 3.789, DE DE 1975 28 DE JULHO Dieciplina critério para inau- guração de obras púbticas e dá outras providências.
+LEI N.° 3.789, DE DE 1975 28 DE JULHO Dieciplina critério para inauguração de obras púbticas e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei;
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei;
 
 **Art. 1º** - As obras públicas construídas pelo Governo do Estado da Paraba, somente poderão ser inauguradas após cumpridas to das etapas do projoto que as motivaram.
 

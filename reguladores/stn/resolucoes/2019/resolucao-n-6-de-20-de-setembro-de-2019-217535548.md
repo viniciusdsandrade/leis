@@ -91,7 +91,7 @@ X - prestar, em nome do Conselho Diretor, todas as informações requeridas pela
 
 XI - submeter anualmente ao Conselho Diretor para aprovação, a proposta de Orçamento do Fundo PIS-PASEP e sua reformulação;
 
-XII - encaminhar anualmente a prestação de contas do Fundo PIS- PASEP ao órgão de controle;
+XII - encaminhar anualmente a prestação de contas do Fundo PIS-PASEP ao órgão de controle;
 
 XIII- indicar e designar o Secretário-Executivo do Conselho Diretor, bem como o respectivo substituto;
 

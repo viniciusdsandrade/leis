@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA , de 06 de
 
 LEI N.° 4.976 de 19 87 outubro Altera a composição do Grupo Ocupacional Divulgação e Promoção, fixa valores iniciais de vencimentos , cria cargos de provimento em comissão, e dá outras providências.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, no exer- cício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, no exercício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - O Grupo Ocupacional Divulgação e Promoção, Códi go, DPS-1600, a que se refere a Lei n° 4.385, de 14 de maio de 1982, se rá composto das seguintes categorias funcionais: CÓDIGO CATEGORIAS FUNCIONAIS DPS-1601 Redator DPS-1602 Redator-Publicitário DPS-1603 Publicitário DPS-1604 Repórter DPS-1605 Repórter-Cinematográfico DPS-1606 Repórter-Fotográfico DPS-1607 Locutor-Entrevistador DPS-1608 Locutor-Apresentador DPS-1609 Diagramador DPS-1610 Operador de Audio DPS-1611 Laboratorista DPS-1612 Arquivista-Pesquisador DPS-1613 Ilustrador DPS-1614 Revisor
 
@@ -27,7 +27,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA im 16/10 / 1987 SECRETARIA DO GOVERNO
 
 **Art. 29** - As categorias funcionais do Grupo Di vulgação e Promoção serão desdobradas em 03 (três) classes, sendo os valores dos níveis iniciais de vencimento os constantes do Ane xo Tabela Única.
 
-**Art. 38** - As especificações das categorias fun- cionais do Grupo Divulgação e Promoção, bem como os critérios para ingresso, enquadramento e ascensão funcional de seus integrantes se rão estabelecidos em Decreto do Poder Executivo.
+**Art. 38** - As especificações das categorias funcionais do Grupo Divulgação e Promoção, bem como os critérios para ingresso, enquadramento e ascensão funcional de seus integrantes se rão estabelecidos em Decreto do Poder Executivo.
 
 Parágrafo Único - ... (VETADO).
 
@@ -35,7 +35,7 @@ Parágrafo Único - ... (VETADO).
 
 Anexo II.
 
-**Art. 59** - Os efeitos financeiros desta Lei se- rão devidos a partir de 10 de setembro de 1987.
+**Art. 59** - Os efeitos financeiros desta Lei serão devidos a partir de 10 de setembro de 1987.
 
 **Art. 69** - Revogam-se as disposições em contrá rio.
 

@@ -25,9 +25,9 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 I - @$ 2.000.000,00, como refôrço do crédito a berto para a construção do edifício da Assembléia Legislativa do Estado;
 
-II - @$ 3.000.000,00, para pavimentação de ave- nidas de acesso aos bairros da Tôrre e Jaguaribe.
+II - @$ 3.000.000,00, para pavimentação de avenidas de acesso aos bairros da Tôrre e Jaguaribe.
 
-**Parágrafo único** - A importância referida nes- ta Lei será reposta com o produto da receita a que se refere a lei n° 891, de 3 de março de 1953.
+**Parágrafo único** - A importância referida nesta Lei será reposta com o produto da receita a que se refere a lei n° 891, de 3 de março de 1953.
 
 **Art. 29** - Fica o Govêrno do Estado autorizado a depositar no Banco do Estado, em conta especial, para movimenta ção pelo Secretário da Agricultura, Viação e Obras Públicas, a 1m portância indicada no inciso I, do art. 1º desta Le1.
 

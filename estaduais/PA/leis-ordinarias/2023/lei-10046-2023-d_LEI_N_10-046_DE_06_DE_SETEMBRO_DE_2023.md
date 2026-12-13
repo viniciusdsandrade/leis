@@ -50,7 +50,7 @@ I - quanto aos professores e especialistas em educação:
 
 a) para professores que são indígenas:
 
-1. possuir: diploma de curso de formação de professores indígenas, em nível médio; ou matriculado no ensino superior e ter obtido certificado em curso de aperfeiçoamento para docência, promovido por órgão oficial competente; ou licenciatura plena; ou ter diploma de bacharelado, com complementação pedagógica, reconhecido por órgão oficial competente; e, em todos os casos, com habilidades técnico-pedagógicas em sua área de especialidade, aptos à elaboração, execução e avaliação do projeto político- pedagógico das escolas indígenas; e/ou
+1. possuir: diploma de curso de formação de professores indígenas, em nível médio; ou matriculado no ensino superior e ter obtido certificado em curso de aperfeiçoamento para docência, promovido por órgão oficial competente; ou licenciatura plena; ou ter diploma de bacharelado, com complementação pedagógica, reconhecido por órgão oficial competente; e, em todos os casos, com habilidades técnico-pedagógicas em sua área de especialidade, aptos à elaboração, execução e avaliação do projeto político-pedagógico das escolas indígenas; e/ou
 
 2. sejam mestres indígenas do notório saber ou os “mais velhos”; e
 

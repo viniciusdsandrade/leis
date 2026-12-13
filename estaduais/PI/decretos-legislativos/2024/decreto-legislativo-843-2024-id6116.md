@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 24 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 843 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Senhor José Faustino Paiva​.
+DECRETO LEGISLATIVO Nº 843 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão do Título de Cidadania Piauiense ao Senhor José Faustino Paiva.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 
@@ -55,7 +55,7 @@ Senhor José Faustino Paiva,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Franzé Silva, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 843, de 23 de abril de 2024, desta Casa Legislativa, via original anexa, em reconhecimento aos relevantes serviços prestados à comunidade piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

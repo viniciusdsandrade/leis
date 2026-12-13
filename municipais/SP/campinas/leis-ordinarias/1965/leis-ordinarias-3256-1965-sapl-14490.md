@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 18983;PLO 73/6
 fonte: "https://sapl.campinas.sp.leg.br/norma/14490"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1965/14490/14490_texto_integral.pdf"
 sha256_fonte: "1e23d4f01be85d2bda506e2d7da4e29016d1d75229871e377fb0b4e51887f354"
-sha256_texto: "fbaedb304f9aa9b2d91270b96d6bc597a6fbb3a667a522f30816d5d5f710d61b"
+sha256_texto: "002d3d208e7ce707b0136fa1d8f594cf9d3f06adbab2c9a57845514e83119806"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE PRAÇA DA FRATERNIDADE A UMA PRAÇA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça da Fraternidade a Praça 5 da Vila Joaquim Inácio, situada no cruzamento da Avenida Jorge Tibiriçá e Rua Engº Antonio Francisco de Paula Souza.
+**Artigo 1º** - Fica denominada Praça da Fraternidade a Praça 5 da Vila Joaquim Inácio, situada no cruzamento da Avenida Jorge Tibiriçá e Rua Engº Antonio Francisco de Paula Souza.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 19 de maio de 1.965.
 

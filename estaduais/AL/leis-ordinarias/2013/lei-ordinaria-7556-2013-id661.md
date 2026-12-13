@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7556"
 data: 2013-10-24
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO BENEFICENTE E RELIGIOSA SÃO JOÃO BATISTA &#8211; ABESJOBA."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO BENEFICENTE E RELIGIOSA SÃO JOÃO BATISTA – ABESJOBA."
 observacao_fonte: "A fonte dá a data 2013-12-24; a epígrafe e o fecho do texto dão 2013-10-24."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"

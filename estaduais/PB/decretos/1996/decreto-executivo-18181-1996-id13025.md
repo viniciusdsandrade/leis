@@ -37,7 +37,7 @@ IV - promover a modernização e a racionalização do planejamento e gestão de
 
 V - propiciar a implantação de experiências inovadoras que visem a melhoria do desempenho das atividades funcionais nos campos administrativo e didático-pedagógico.
 
-**Art. 2°** - Os Centros Paraibanos de Educação Solidária - CEPES serão dotados de recursos humanos, técnicos e financeiros suficientes e adequados ao oferecimento de novas realidades, experimentos e vivências didático- pedagógicas.
+**Art. 2°** - Os Centros Paraibanos de Educação Solidária - CEPES serão dotados de recursos humanos, técnicos e financeiros suficientes e adequados ao oferecimento de novas realidades, experimentos e vivências didático-pedagógicas.
 
 **Art. 3°** - Os CEPES, em virtude de seu caráter experimental, serão implantados por etapas, sendo na primeira em municípios com população superior a cem mil habitantes, na segunda em municípios-sede de Centros Regionais de Educação e Cultura. CEPES.DOC
 

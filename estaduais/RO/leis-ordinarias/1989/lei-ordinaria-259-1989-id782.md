@@ -77,7 +77,7 @@ Art. 4^ - Durante a execução orçamenta - ria, fica o Poder Executivo autoriza
 
 créditos suplementares à Reserva de Contingência definidos no Deere to-Lei n^ 1763, de 16 de janeiro de 1980 não se incluem no limite do artigo 42 dada sua obrigatoriedade.
 
-**Art. 62** - Durante o Exercício Financeiro de 1990 o Poder Executivo poderá abrir Créditos Suplementares para cobrir despesas com Pessoal e Encargos sempre que os Créditos con signados sejam insuficientes ou se faça necessário para cumprir o- brigações legais ou constitucionais.
+**Art. 62** - Durante o Exercício Financeiro de 1990 o Poder Executivo poderá abrir Créditos Suplementares para cobrir despesas com Pessoal e Encargos sempre que os Créditos con signados sejam insuficientes ou se faça necessário para cumprir obrigações legais ou constitucionais.
 
 **Art. 75** - Os créditos relativos às trans ferencias dos Municípios previstos no artigo 158 da Constituição Fe deral deverão ser suplementados pelo Poder Executivo visando manter seus repasses dentro dos prazos legais e não se vincularão a nenhu ma das limitações orçamentarias por se constituírem recursos vincu
 

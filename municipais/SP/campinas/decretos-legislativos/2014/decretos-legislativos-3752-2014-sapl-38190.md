@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR GUSTA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38190"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38190/38190_texto_integral.pdf"
 sha256_fonte: "285602cae40c2938b228e8bc4fc7b054c0ee6c01fb2a6d5bfc5d7a409a8f78b8"
-sha256_texto: "190c36ca8be1bc89f25de0bbbdcf82a0f947705d8d8efb751bc1975b6f47a88f"
+sha256_texto: "6f5e616b6b32296004bfdaa41640feb4d337fa027a9e937fe1d51a164c017496"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Esportivo 'Sérgio José Salvucci' a José Domingos Gigli, pelos relevantes serviços esportivos prestados à cidade de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

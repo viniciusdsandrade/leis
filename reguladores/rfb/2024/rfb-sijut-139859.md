@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139859
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139859/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139859"
-sha256_texto: "6f31efb735ea53885ef3b87b1e03a64db362aa55c393159dcc57b0eb533c4188"
+sha256_texto: "1f2d864d09ad44dd45b626ce5f04d72e45fec26af0040a182207bce4c753aa87"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98214, de 25 de julho de 2024
@@ -58,7 +58,7 @@ a) A posição mais específica prevalece sobre as mais genéricas. Todavia, qua
 
 b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
 
-c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica- se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração.
+c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração.
 
 [Os grifos são nossos]
 

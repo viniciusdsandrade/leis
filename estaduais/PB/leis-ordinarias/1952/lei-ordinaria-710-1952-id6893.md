@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto à Secretaria das Fi- nanças, Verba 5 - Assistência e Previdência Social - 8954 - 53 - Pensões - o crédito especial de 0$ 890,00 (oitocentos e noven ta cruzeiros) para ocorrer à despesa decorrente da Lei n° 561, de 2 de outubro de 1951, que concede pensão ao antigo servidor, José Norberto da Silva.
+**Art. 18** - Fica aberto à Secretaria das Finanças, Verba 5 - Assistência e Previdência Social - 8954 - 53 - Pensões - o crédito especial de 0$ 890,00 (oitocentos e noven ta cruzeiros) para ocorrer à despesa decorrente da Lei n° 561, de 2 de outubro de 1951, que concede pensão ao antigo servidor, José Norberto da Silva.
 
-**Art. 2º** - Esta Lei entrara em vigor na da- ta de sua publicaçao, ficando revogadas as disposições em contra rio.
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicaçao, ficando revogadas as disposições em contra rio.
 
 Jogo Pessoa, 3 de janeiro de 1952; 649 da Proclamação da Repúbli ca.
 
@@ -29,7 +29,7 @@ João Jurema (Publicado no "Diário Oficial" de 8.1.52). """"""""""""""
 
 LEI Nº 710 de 3 de Janeiro 9 1952 Autoriza o Govêrno do Estado a
 
-- 7 - fazer doaçao de próprios estadu- ais aos Municipios de Bananeiras, Catole do Rocha e Sousa. O GOVERMADOR DO ESTADO DA PARAIBA, faço saber que o Poder Legialativo decreta e eu sarciono a seguinte Lei:
+- 7 - fazer doaçao de próprios estaduais aos Municipios de Bananeiras, Catole do Rocha e Sousa. O GOVERMADOR DO ESTADO DA PARAIBA, faço saber que o Poder Legialativo decreta e eu sarciono a seguinte Lei:
 
 **Art. 1º** - Fica autorizado o Poder Executivoa doar ao Município de Bananeiras o imóvel ocupado pela Prefeitura ( vetada a parte "e bem assim, aos de Catolé do Rocha e Sousa, res - pectivamente, os prédios em que furcionam os Grunos Escolares de sua séde, logo que sejam instalados em novos edifícios").
 
@@ -43,4 +43,4 @@ Joao Jurema VETO PARCIAL A doaçao ao Município de Bananeiras de um imóvel est
 
 LEI N° 711, de 3 de janeiro de 1952 Concede isenção de impostos. O GOVERLADOR DO ESTADO DA PARAIBA, Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica sonoodido trenção de imposto es- taduais à firma Irmãos Vilarin heiro, Itde., de Campina Grorde, pelo prazo de meis (6) aron, para a sua indústria de saltos de calçado.
+**Art. 1º** - Fica sonoodido trenção de imposto estaduais à firma Irmãos Vilarin heiro, Itde., de Campina Grorde, pelo prazo de meis (6) aron, para a sua indústria de saltos de calçado.

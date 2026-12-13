@@ -23,6 +23,6 @@ O Presidente da Assembléia fas saber que o Poder Ia gislativo do Estado decreta
 
 **Art. 18** - Fica conoodide a Maria das Dôres Mendonça, Jogo Florentino Mendonça Filho e Odete Florentino Mendonça uma per são de li 300,00 (tresentos cruseiros), nensais.
 
-**Art. 28** - Fica o Govêrno do Estado autorizado a a- brir o necessário créalto.
+**Art. 28** - Fica o Govêrno do Estado autorizado a abrir o necessário créalto.
 
 **Art. 38** - A presente le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 10 de Abril de 195. Jenkiann Len pa Certas Frite PRESIDENTE 18 SECRETÁRIO AlirC. 29 SECRETÁRIO (Publicada no DIÁRIO DA ASSSEMBLÉIA LEGISLATIVA de 13-Abr11-1954)

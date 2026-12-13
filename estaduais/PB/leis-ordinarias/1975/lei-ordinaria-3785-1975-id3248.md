@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 75 julho , de 11 de
 
-LEI N. 3.785 Reconhece de Utilidade Pú- blica e dá outras providências.
+LEI N. 3.785 Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

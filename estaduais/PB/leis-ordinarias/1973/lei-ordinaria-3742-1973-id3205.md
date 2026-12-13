@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.742 , de 26 de de 1973 dezembro Substitud as Tabelas ane- xas à Lei n° 3.515, de 28 de de zembro de 1967 e da outras pro- vidências.
+LEI N.° 3.742 , de 26 de de 1973 dezembro Substitud as Tabelas anexas à Lei n° 3.515, de 28 de de zembro de 1967 e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -39,7 +39,7 @@ b) de caça ..... 0,20 .........
 
 II - Fabrico ou importação de armas, mu nições, explosivos, inflamáveis , produtos químicos, agressivos ou corrosivos e fogos de artifícios..
 
-III - Comércio ou conserto de armas, 1n- clusive faca peixeira e comércio de munições, explosivos, inflama- veis, produtos químicos ou corrosi vos e fogos de artifício:
+III - Comércio ou conserto de armas, 1n- clusive faca peixeira e comércio de munições, explosivos, inflamaveis, produtos químicos ou corrosi vos e fogos de artifício:
 
 a) estabelecimento, por ano ..
 
@@ -71,7 +71,7 @@ VI - Funcionamento de casas balneárias, termas, saunas e similares, por mês: l
 
 2a. Categoria 0,05 3a. Categoria
 
-VII - Jogos carteados permitidos em clu- bes, associações ou sociedades re - creativas e outros que também te- nham finalidades recreativas, por mês e segundo a classificação abai- xO:
+VII - Jogos carteados permitidos em clubes, associações ou sociedades re - creativas e outros que também tenham finalidades recreativas, por mês e segundo a classificação abaixO:
 
 a) Na Capital e em Campina Grande: la. Categoria • 2,00 2a. Categoria .
 
@@ -121,7 +121,7 @@ X - Funcionamento de circos e parques de diver gões por dia: 0,05 la. Classe ..
 
 3a. Classe ...
 
-XI - Agência de Loteria e similares, por unida- de e por mêsa
+XI - Agência de Loteria e similares, por unidade e por mêsa
 
 a) Na Capital e em Campina Grande: 2,00 la. Categoria.
 
@@ -207,17 +207,17 @@ b) nos demais Municípios .
 
 - 6 -
 
-II - Agência de Câmbio, ou de Corretagem e ti tulos, valores, empresas de construção civil, agência de publicidade, seguros ou capitalização, por ano e por estabeleci- mento:
+II - Agência de Câmbio, ou de Corretagem e ti tulos, valores, empresas de construção civil, agência de publicidade, seguros ou capitalização, por ano e por estabelecimento:
 
 a) na Capital e em Campina Grande .... 5,00
 
-b) nos demais Municípios............. 2,50 Competência da Secretaria das Finanças Embarque de mercadorias, pela conferência, por 6. 10,00 carregamento de 10 toneladas ou fração ...... Competência da Secretaria de Saúde Produção ou acondicionamento de drogas ou ou- tros produtos destinados ao tratamento ou pre venção de enfermidade, por estabelecimento 1,50 por ano ....•.. .... Comercialização de drogas ou outros produtos destinados ao tratamento ou prevenção de en - 0,80 fermidades, por estabelecimento e por ano ... NOTA: Entende-se, também, como comercialização ou a- condicionamento, a distribuição ou a simples representação. Funcionamento de hospitais, clínicas, ambula- 9. tórios, consultórios, laboratórios de análise, oficina de prótese ou de equipamentos e mate riais de uso médico ou odontológico, clínicas de recuperação, reabilitação ou repouso e si- milares, inclusive veterinários, por estabele cimento e por ano:
+b) nos demais Municípios............. 2,50 Competência da Secretaria das Finanças Embarque de mercadorias, pela conferência, por 6. 10,00 carregamento de 10 toneladas ou fração ...... Competência da Secretaria de Saúde Produção ou acondicionamento de drogas ou outros produtos destinados ao tratamento ou pre venção de enfermidade, por estabelecimento 1,50 por ano ....•.. .... Comercialização de drogas ou outros produtos destinados ao tratamento ou prevenção de en - 0,80 fermidades, por estabelecimento e por ano ... NOTA: Entende-se, também, como comercialização ou acondicionamento, a distribuição ou a simples representação. Funcionamento de hospitais, clínicas, ambula- 9. tórios, consultórios, laboratórios de análise, oficina de prótese ou de equipamentos e mate riais de uso médico ou odontológico, clínicas de recuperação, reabilitação ou repouso e similares, inclusive veterinários, por estabele cimento e por ano:
 
 I - Na Capital e em Campina Grande ..
 
-II - Nas demais localidades ......... Produção, beneficiamento ou acondicionamento 10. de alimentos, bebidas, excluídas as alcoóli - cas, artigos de higiene, dietéticos ou de tou- cador, por estabelecimento e por ano...... 1,50
+II - Nas demais localidades ......... Produção, beneficiamento ou acondicionamento 10. de alimentos, bebidas, excluídas as alcoóli - cas, artigos de higiene, dietéticos ou de toucador, por estabelecimento e por ano...... 1,50
 
-- 7- Comercialização de alimentos, bebidas, ex- 11. cluídas as alcoólicas, artigos de higiene, dietéticos ou de toucador, por estabelecimen to e por ano.......................... 0,80 ..... 12. Produção ou acondicionamento de bebidas alco ólicas, por estabelecimento e por ano ..... 2,00 13• Funcionamento de Institutos de beleza, bar- bearias e similares, por estabelecimento e por ano:
+- 7- Comercialização de alimentos, bebidas, ex- 11. cluídas as alcoólicas, artigos de higiene, dietéticos ou de toucador, por estabelecimen to e por ano.......................... 0,80 ..... 12. Produção ou acondicionamento de bebidas alco ólicas, por estabelecimento e por ano ..... 2,00 13• Funcionamento de Institutos de beleza, barbearias e similares, por estabelecimento e por ano:
 
 I - la. Categoria ..
 
@@ -239,7 +239,7 @@ Certidão de Prontuario: 4.
 
 a) Amador ....
 
-b) Profissional 0,01 Certificado de Registro de Propriedade de vei 5- culos motorizados, quando não incluída na Ta- xa Rodoviária Única:
+b) Profissional 0,01 Certificado de Registro de Propriedade de vei 5- culos motorizados, quando não incluída na Taxa Rodoviária Única:
 
 I - Pela expedição:
 
@@ -259,7 +259,7 @@ b) motocicletas, bicicletas e similares 0,05 NOTAS: la. - A taxa será reduzida 
 
 a) na substituição de certificado que não impli que na transferência de propriedade do veícu 10;
 
-b) na substituição decorrente da extinção da cláusula de "reserva de domínio" desde que a taxa tenha sido recolhida aos cofres do Es tado, na expedição de certificado originário. 3a. - Fica sujeita à multa de 20% por mês, calculada sobre o valor do tributo devi- do, a transferência de propriedade de veículo motorizado não providenciada pe- 1o interessado dentro de 15 dias da data da aquisição. 4a. - Sem prejuízo do disposto na nota ante- rior, a taxa será acrescida de multa 1- gual ao seu valor e apreendido o veículo para pagamento do tributo, quando o reci bo ou declaração de venda apresentar 1r- regularidade indicativa de omissão ou al teração de data, nome do adquirente ou de outros elementos característicos do documento. Exame s :
+b) na substituição decorrente da extinção da cláusula de "reserva de domínio" desde que a taxa tenha sido recolhida aos cofres do Es tado, na expedição de certificado originário. 3a. - Fica sujeita à multa de 20% por mês, calculada sobre o valor do tributo devido, a transferência de propriedade de veículo motorizado não providenciada pe- 1o interessado dentro de 15 dias da data da aquisição. 4a. - Sem prejuízo do disposto na nota anterior, a taxa será acrescida de multa 1- gual ao seu valor e apreendido o veículo para pagamento do tributo, quando o reci bo ou declaração de venda apresentar 1r- regularidade indicativa de omissão ou al teração de data, nome do adquirente ou de outros elementos característicos do documento. Exame s :
 
 I - Prática de direção:
 
@@ -343,7 +343,7 @@ V -"Não especificadas"sobre o valor real ou arbitrado, por salário mínimo ou 
 
 VI - Acidente de trânsito:
 
-a) João Pessoa e Campina Grande (períme- tro urbano) .. 0,20
+a) João Pessoa e Campina Grande (perímetro urbano) .. 0,20
 
 b) Demais localidades (perímetro urbano) 0,15
 
@@ -353,7 +353,7 @@ I - Negativa de multas, por documento
 
 Competência do Corpo de Bombeiros Prevenção e Extinção de Incêndio, por m2 de 14. área construída e por ano:
 
-I - Estabelecimentos industriais e comerci- ais, inclusive depósito, agência ouaqui- valente:
+I - Estabelecimentos industriais e comerciais, inclusive depósito, agência ouaqui- valente:
 
 a) até 50 m2 .... 0,000îźš
 

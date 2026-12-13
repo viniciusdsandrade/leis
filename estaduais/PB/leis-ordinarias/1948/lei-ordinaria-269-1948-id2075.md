@@ -21,7 +21,7 @@ LEI N° 269, DE 15 DE DEZEMBRO DE 1948 lar na vila de Jacarau, do município de 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a a- brir un crédito de @$ 150.000,00 ( Cento e cinquenta nil cruzei ros ), para a construção de um Grupo Escolar na vila de Jaca - raú, do município de Mamanguape.
+**Art. 18** - Fica o Poder Executivo autorizado a abrir un crédito de @$ 150.000,00 ( Cento e cinquenta nil cruzei ros ), para a construção de um Grupo Escolar na vila de Jaca - raú, do município de Mamanguape.
 
 **Art. 28** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, em 15 de Dezembro de 1948. Deve dialente gala pete Clemiserenabanli YEPM/
 

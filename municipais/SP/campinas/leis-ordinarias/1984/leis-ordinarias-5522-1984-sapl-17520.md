@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17520"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1984/17520/17520_texto_integral.pdf"
 sha256_fonte: "970917c4c1e1f1dd175ef658d880db59a23b277395fd1d63b35342649924f988"
-sha256_texto: "034dd5c5dc3f06b6edbae367b26938f35629fdb20d0310781faeca47a4e1f953"
+sha256_texto: "5b32a78b87280b67215719972445f66ac43fcde0bb83e36fc3985453730f5a7e"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ II – Parte da Passagem de pedestres, quadra XX, quarteirão 3856 do Cadastro M
 
 **Artigo 3º** - Para a aquisição das passagens de pedestres, os preços mínimos serão constantes do protocolado nº 37.025, de 9 de dezembro de 1.975, em nome de Pedro Santos Silva , que serão atualizados até o dia anterior ao da publicação do edital de concorrência.
 
-**Artigo 4º** - O pagamento dos preços referidos no artigo anterior poderá ser feito até 10 (dez) parcelas mensais iguais e sucessivas, devendo iniciar- se no prazo de 30 (trinta) dias, contados da data de homologação da concorrência, outorgando as escrituras mediante pacto comissório, nos termos do artigo 1163 do Código Civil.
+**Artigo 4º** - O pagamento dos preços referidos no artigo anterior poderá ser feito até 10 (dez) parcelas mensais iguais e sucessivas, devendo iniciar-se no prazo de 30 (trinta) dias, contados da data de homologação da concorrência, outorgando as escrituras mediante pacto comissório, nos termos do artigo 1163 do Código Civil.
 
 Parágrafo Único - O Poder Executivo poderá determinar a anulação da concorrência ou a reavaliação dos imóveis, para a atualização dos respectivos preços, quando o seu pagamento não for efetuado no prazo previsto neste artigo.
 

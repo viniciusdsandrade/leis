@@ -505,7 +505,7 @@ II - realizará ou dará continuidade à viagem dos usuário que assim desejarem
 
 **Parágrafo único.** É vedado o transporte ferroviário de passageiros de que trata o caput, sem prévia e expressa autorização da ANTT.
 
-##### Seção I — Do serviço de transporte ferroviário de passageiros com finalidade turística e histórico- cultural
+##### Seção I — Do serviço de transporte ferroviário de passageiros com finalidade turística e histórico-cultural
 
 **Art. 61.** O transporte ferroviário de passageiros com finalidade turística e histórico-cultural poderá se caracterizar pela implantação de museu estático e dinâmico, com o fim de contribuir para a preservação do patrimônio histórico e memória das ferrovias.
 

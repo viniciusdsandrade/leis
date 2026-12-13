@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 242/62 PROCESSO 163
 fonte: "https://sapl.campinas.sp.leg.br/norma/12512"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12512/12512_texto_integral.pdf"
 sha256_fonte: "eb8581e9439452dcc8efec7745c0478f52514f20fa50a0b6f7495c6570923f03"
-sha256_texto: "7b2735294dab9d19b75a836b96d69e98f7cb366bef8b193974ed1d3267b933f6"
+sha256_texto: "b445bbf172ac2a4472a18d9dc57c8d88fcb4f4d3fd6521885ca41cb1896ec819"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE DR. CASTRO MENESES A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Dr. Castro Meneses a rua 13 da Vila Nogueira, que tem início na rua 11 e término na rua 12 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Dr. Castro Meneses a rua 13 da Vila Nogueira, que tem início na rua 11 e término na rua 12 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 07 de Janeiro de 1963.
 

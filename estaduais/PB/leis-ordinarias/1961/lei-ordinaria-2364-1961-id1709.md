@@ -25,7 +25,7 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 Lei nº 644, de 3 de Dezembro de 1951.
 
-**Art. 2º** - Fica igualmente autorizado o Govêrno do Estado a abrir, no corrente exercício, o crédito especial de C$ 7.500,00 (sete mil e quinhentos cruzeiros) pelo órgão compe- tente.
+**Art. 2º** - Fica igualmente autorizado o Govêrno do Estado a abrir, no corrente exercício, o crédito especial de C$ 7.500,00 (sete mil e quinhentos cruzeiros) pelo órgão competente.
 
 **Art. 3º** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. do Estado da Paraiba Sem Jhão Pes alácio do dovêąłą nọ soa 23 de 3 tombro de 1961;729 pea.
 

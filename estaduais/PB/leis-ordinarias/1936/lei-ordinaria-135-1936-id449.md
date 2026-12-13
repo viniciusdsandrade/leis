@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 135 Municipal Antoriza a Camara de Brejo do Cruz a conceder ao Pre- feito do mesmo municipio permissão para contranir o emprestino de vin- te contos de réis (20:0005000). A Assembléa Legislativa do Estudo decreta e eu sancciono a lei seguinte:
+LEI N. 135 Municipal Antoriza a Camara de Brejo do Cruz a conceder ao Prefeito do mesmo municipio permissão para contranir o emprestino de vinte contos de réis (20:0005000). A Assembléa Legislativa do Estudo decreta e eu sancciono a lei seguinte:
 
 **Art. 1º** - Fica a Camara Municipal de Brejo do Cruz com poderes para conceder ao prefeito municipal autorização para contrahir o empresti. mo de vinte contos de reis (20:0005000). Revogam-se as disposições em contrario.
 

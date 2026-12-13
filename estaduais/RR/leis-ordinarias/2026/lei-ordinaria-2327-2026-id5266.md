@@ -93,7 +93,7 @@ Assembleia Legislativa
 
 Assembleia Legislativa prestação do serviço deverá ocorrer de forma individual, mediante solicitação direta do passageiro, sem itinerários fixos e sem caracterizar transporte coletivo ou por lotação, respeitando as diretrizes da Lei n. 12.587, de 3 de janeiro de 2012.
 
-**Parágrafo único.** Os veículos autorizados para a prestação do serviço de táxi individual intermunicipal sob demanda deverão portar selo de identificação padronizado, aprovado pelo Conselho Rodoviário Estadual - CRE/RR, afixado em local visível no para- brisa dianteiro, sem que tal identificação implique padronização visual do veículo, preservadas as características próprias do serviço de táxi, nos termos da legislação municipal e federal aplicável.
+**Parágrafo único.** Os veículos autorizados para a prestação do serviço de táxi individual intermunicipal sob demanda deverão portar selo de identificação padronizado, aprovado pelo Conselho Rodoviário Estadual - CRE/RR, afixado em local visível no para-brisa dianteiro, sem que tal identificação implique padronização visual do veículo, preservadas as características próprias do serviço de táxi, nos termos da legislação municipal e federal aplicável.
 
 **Art. 13.** Para garantir segurança jurídica, qualidade na prestação do serviço e responsabilidade civil no transporte individual intermunicipal de passageiros, os taxistas deverão, preferencialmente, operar por meio de cooperativas, que deverão estar devidamente registradas e regulares nos órgãos competentes.
 

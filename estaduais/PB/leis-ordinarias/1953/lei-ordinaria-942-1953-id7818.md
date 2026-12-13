@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba Faço saber que o poder Legislativo decreta e
 
 **Art. 19** - São consideradas de ut1l1dade públ1 ca a Sociedade Médica de Campina Grande e a Associação Médica Pa raibana.
 
-**Art. 20** - A presente Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953; 658 da Proclamação da Repú- blica. Joan Temends de lung Dias Macresmes
+**Art. 20** - A presente Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953; 658 da Proclamação da República. Joan Temends de lung Dias Macresmes
 
 Publicada no DIÁRIO OFICIAL de 1e do corrente. SECRETARÍA DO GOVÊRNO, 3-Novembro-1953 SECRETÁRIO

@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002504
 
-Divulga Demonstrativo do Saldo Exigivel - Operacoes de Adiantamento, Empresti- mo, Financiamento e de Credito - Circu- lar n. 2.499, de 20.10.94.
+Divulga Demonstrativo do Saldo Exigivel - Operacoes de Adiantamento, Emprestimo, Financiamento e de Credito - Circular n. 2.499, de 20.10.94.
 
-As instituicoes financeiras discriminadas no Art. 1. da Circular n. 2.499, de 20.10.94, para fins do recolhimento compul- sorio/encaixe obrigatorio ali instituido, deverao preencher o "De- monstrativo do Saldo Exigivel - Operacoes de Adiantamento, Empresti- mo, Financiamento e de Credito", conforme modelo anexo, cuja codifi- cacao no Catalogo de Documentos (CADOC) e a seguinte:
+As instituicoes financeiras discriminadas no Art. 1. da Circular n. 2.499, de 20.10.94, para fins do recolhimento compul- sorio/encaixe obrigatorio ali instituido, deverao preencher o "Demonstrativo do Saldo Exigivel - Operacoes de Adiantamento, Emprestimo, Financiamento e de Credito", conforme modelo anexo, cuja codifi- cacao no Catalogo de Documentos (CADOC) e a seguinte:
 
 SEGMENTO
 
 Bancos Comerciais ............................. 20.1.1.062-6 Bancos Multiplos .............................. 26.1.1.402-8 Bancos de Desenvolvimento ..................... 22.1.1.072-7 Bancos de Investimento ........................ 24.1.1.402-0 Caixas Economicas Estaduais ................... 36.1.1.072-0 Caixa Economica Federal ....................... 38.0.1.072-5 Sociedades de Credito Imobiliario ............. 83.1.1.060-1 Associacoes de Poupanca e Emprestimo .......... 12.1.1.011-5 Sociedades de Credito Financ. e Investimento .. 81.1.1.402-5
 
-2. A reclassificacao dos saldos inscritos nos subtitulos 4.9.2.36.10-3 e 4.9.2.48.10-8 - Exportacao - Letras a Entregar, para os subtitulos 4.9.2.36.20-6 e 4.9.2.48.20-1 - Exportacao - Letras En- tregues, relativos aos adiantamentos sobre contratos de cambio con- tratados ate 20.10.94, nao implica a incorporacao dos respectivos saldos a base de incidencia do recolhimento compulsorio/encaixe obri- gatorio de que se trata.
+2. A reclassificacao dos saldos inscritos nos subtitulos 4.9.2.36.10-3 e 4.9.2.48.10-8 - Exportacao - Letras a Entregar, para os subtitulos 4.9.2.36.20-6 e 4.9.2.48.20-1 - Exportacao - Letras Entregues, relativos aos adiantamentos sobre contratos de cambio contratados ate 20.10.94, nao implica a incorporacao dos respectivos saldos a base de incidencia do recolhimento compulsorio/encaixe obrigatorio de que se trata.
 
 Brasilia, 21 de outubro de 1994
 
@@ -80,25 +80,25 @@ QUADRO - POSICAO
 
 Campo 03 - Preencher com a data do primeiro dia util do periodo de calculo.
 
-Campo 04 - Preencher com a data do ultimo dia util do periodo de cal- culo. As datas devem ser expressas numericamente em dia, mes e ano.
+Campo 04 - Preencher com a data do ultimo dia util do periodo de calculo. As datas devem ser expressas numericamente em dia, mes e ano.
 
 QUADRO - IDENTIFICACAO DA INSTITUICAO
 
 Campo 05 - Nome completo da instituicao.
 
-Campo 06 - Preencher com o numero de inscricao da instituicao no Ca- dastro Geral de Contribuintes do Ministerio da Economia, Fazenda e Planejamento.
+Campo 06 - Preencher com o numero de inscricao da instituicao no Cadastro Geral de Contribuintes do Ministerio da Economia, Fazenda e Planejamento.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO - I
 
-Campo 07 - Preencher com os saldos inscritos nas rubricas discrimina- das, no ultimo dia do periodo de calculo, relativos as operacoes contratadas ate o dia 20.10.94, esclarecido que devera ser deduzido da rubrica 1.6.0.00.00-1 - OPERACOES DE CREDITO o subtotal relativo as contas de adiantamentos a depositantes, saldos devedores em conta garantida, che- ques especiais e similares, alem das deducoes previstas no artigo 3. da Circular n. 2.499, de 20.10.94.
+Campo 07 - Preencher com os saldos inscritos nas rubricas discriminadas, no ultimo dia do periodo de calculo, relativos as operacoes contratadas ate o dia 20.10.94, esclarecido que devera ser deduzido da rubrica 1.6.0.00.00-1 - OPERACOES DE CREDITO o subtotal relativo as contas de adiantamentos a depositantes, saldos devedores em conta garantida, cheques especiais e similares, alem das deducoes previstas no artigo 3. da Circular n. 2.499, de 20.10.94.
 
-Campo 08 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas, relativas as operacoes contratadas a partir de 21.10.94, esclarecido que devera ser deduzido da rubrica 1.6.0.00.00-1 - OPERACOES DE CREDITO o subtotal informado no campo 37, alem das deducoes previstas no ar- tigo 3. da Circular n. 2.499, de 20.10.94.
+Campo 08 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas, relativas as operacoes contratadas a partir de 21.10.94, esclarecido que devera ser deduzido da rubrica 1.6.0.00.00-1 - OPERACOES DE CREDITO o subtotal informado no campo 37, alem das deducoes previstas no artigo 3. da Circular n. 2.499, de 20.10.94.
 
 Campo 09 - Preencher com o somatorio dos valores do campo 07.
 
 Campo 10 - Preencher com o somatorio dos valores do campo 08
 
-Campo 11 - Preencher com os saldos inscritos nas rubricas discrimina- das, no ultimo dia do periodo de calculo, relativos as operacoes contratadas ate o dia 20.10.94.
+Campo 11 - Preencher com os saldos inscritos nas rubricas discriminadas, no ultimo dia do periodo de calculo, relativos as operacoes contratadas ate o dia 20.10.94.
 
 Campo 12 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas, relativas as operacoes contratadas a partir de 21.10.94.
 
@@ -106,7 +106,7 @@ Campo 13 - Preencher com o somatorio dos valores do campo 11.
 
 Campo 14 - Preencher com o somatorio dos valores do campo 12.
 
-Campo 15 - Preencher com os saldos inscritos nas rubricas discrimina- das, no ultimo dia do periodo de calculo, relativos as operacoes contratadas ate o dia 20.10.94.
+Campo 15 - Preencher com os saldos inscritos nas rubricas discriminadas, no ultimo dia do periodo de calculo, relativos as operacoes contratadas ate o dia 20.10.94.
 
 Campo 16 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas, relativas as operacoes contratadas a partir do dia 21.10.94.
 
@@ -120,7 +120,7 @@ Campo 20 - Preencher com o somatorio dos valores dos campos 10, 14 e 18.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO - II
 
-Campo 21 - Preencher com o saldo, em 20.10.94, das rubricas discrimi- nadas.
+Campo 21 - Preencher com o saldo, em 20.10.94, das rubricas discriminadas.
 
 Campo 22 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas.
 
@@ -132,7 +132,7 @@ Campo 25 - Preencher com o somatorio dos valores do campo 22.
 
 Campo 26 - Preencher com o somatorio dos valores do campo 23.
 
-Campo 27 - Preencher com o saldo, em 20.10.94, das rubricas discrimi- nadas.
+Campo 27 - Preencher com o saldo, em 20.10.94, das rubricas discriminadas.
 
 Campo 28 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas.
 
@@ -144,7 +144,7 @@ Campo 31 - Preencher com o somatorio dos valores do campo 28.
 
 Campo 32 - Preencher com o somatorio dos valores do campo 29.
 
-Campo 33 - Preencher com o saldo, em 20.10.94, das rubricas discrimi- nadas.
+Campo 33 - Preencher com o saldo, em 20.10.94, das rubricas discriminadas.
 
 Campo 34 - Preencher com o valor da media, no periodo de calculo, das rubricas discriminadas.
 
@@ -164,7 +164,7 @@ Campo 41 - Preencher com o somatorio dos valores dos campos 26, 32 e 38.
 
 Campo 42 - Aplicar a aliquota de 15% sobre a soma dos campos 20 e 41.
 
-Campos 43 a 46 - Indicar os nomes, cargos e CPF dos responsaveis pe- las informacoes e apor as respectivas assinaturas.
+Campos 43 a 46 - Indicar os nomes, cargos e CPF dos responsaveis pelas informacoes e apor as respectivas assinaturas.
 
 Campo 47 - Registrar local e data de emissao do documento.
 

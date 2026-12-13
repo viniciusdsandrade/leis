@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 058/2007
 
-Revoga o parágrafo único do artigo 249 da Constituição do Estado e o artigo 44 e seus pa- rágrafos das Disposições Constitucionais Tran- sitórias da Constituição Estadual.
+Revoga o parágrafo único do artigo 249 da Constituição do Estado e o artigo 44 e seus parágrafos das Disposições Constitucionais Transitórias da Constituição Estadual.
 
 'A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, nos termos do § 3° do artigo 38 da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucional.
 

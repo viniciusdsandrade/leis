@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139856
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139856/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139856"
-sha256_texto: "dd32b3d6447125d41fd1253c39351a7bcb70c1ae803396b7775378ddb4c1f471"
+sha256_texto: "2353bfc2d6d1e715409c20a2b1bf9b29ff97c473e3c720cdc778eb2b8fc4230c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98209, de 18 de julho de 2024
@@ -72,7 +72,7 @@ CONCLUSÃO
 
 11. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (Nota 2 da
 
-Seção VI e texto da posição 30.05), RGI 6 (texto da subposição 3005.90) e na Regra Geral Complementar do Mercosul RGC 1 (texto do item 3005.90.20) da Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022; e subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e pela IN RFB nº 2.169, de 2023, e alterações posteriores, a mercadoria classifica- se no código NCM 3005.90.20.
+Seção VI e texto da posição 30.05), RGI 6 (texto da subposição 3005.90) e na Regra Geral Complementar do Mercosul RGC 1 (texto do item 3005.90.20) da Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022; e subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e pela IN RFB nº 2.169, de 2023, e alterações posteriores, a mercadoria classifica-se no código NCM 3005.90.20.
 
 ORDEM DE INTIMAÇÃO
 

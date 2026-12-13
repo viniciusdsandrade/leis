@@ -21,13 +21,13 @@ REAJUSTA VENCIMENTOS E GRATIFICAÇÕES DOS CARGOS EFETIVOS, COMISSIONADOS E FUN�
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Os vencimentos dos cargos efetivos e co- missionados, bem como as gratificações das funções de confiança, dos Quadros da Secretaria do Tribunal de Justiça e das Serventias Judiciais são reajustados em nove vírgula doze por cento (9,12%),a partir de lo de janeiro de 1995.
+Art. lo - Os vencimentos dos cargos efetivos e comissionados, bem como as gratificações das funções de confiança, dos Quadros da Secretaria do Tribunal de Justiça e das Serventias Judiciais são reajustados em nove vírgula doze por cento (9,12%),a partir de lo de janeiro de 1995.
 
 lQ - A diferença referente ao reajuste do § mês de janeiro de 1995 será paga em duas parcelas iguais, nos meses de fevereiro e março do corrente. 20 - Fica excluído dos contracheques dos servi- § dores a que se refere esta Lei o valor referente ao item "parcela a compensar".
 
-Art. 2Q - O disposto nesta Lei aplica-se aos proven- tos e pensões
+Art. 2Q - O disposto nesta Lei aplica-se aos proventos e pensões
 
-Art. 3Q - Esta Lei entra em vigor na data de sua pu- blicação, retroagindo seus efeitos ao dia lQ de janeiro de 1995.
+Art. 3Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia lQ de janeiro de 1995.
 
 Art. 4Q - Revogam-se as disposições em contrário.
 

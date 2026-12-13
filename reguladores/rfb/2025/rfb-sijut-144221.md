@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144221
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144221/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144221"
-sha256_texto: "c5dd6790badb4e3dd1f1a025886eb414e8c48d8146cabb1337ff9bd19e3f442f"
+sha256_texto: "a67296573de48934544b0d0df7ad3e4ae08c743df31c7469bcba84682e6159fc"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4017, de 12 de maio de 2025
@@ -182,7 +182,7 @@ aplicação das alíquotas concentradas que incidiram em alguma fase da cadeia p
 
 CONCLUSÃO
 
-19. Diante do exposto, cumpre genufletir perante a orientação firmada pela Solução de Consulta Cosit n° 16, de 2024, ao abrigo do art. 34 da Instrução Normativa RFB n° 2.058, de 2021, concluindo- se, pois, que o produtor de álcool (etanol), inclusive para fins carburantes, sujeito ao regime de incidência não cumulativa da Contribuição para o PIS/Pasep e da Cofins, pode apurar e descontar créditos relativos aos valores das aquisições de bens submetidos a tributação concentrada (monofásica) e utilizados como insumo na sua produção, nos termos e condições do Parecer Normativo Cosit/RFB n° 5, de 2018, e dos arts. 175 a 178 da Instrução Normativa RFB n° 2.121, de
+19. Diante do exposto, cumpre genufletir perante a orientação firmada pela Solução de Consulta Cosit n° 16, de 2024, ao abrigo do art. 34 da Instrução Normativa RFB n° 2.058, de 2021, concluindo-se, pois, que o produtor de álcool (etanol), inclusive para fins carburantes, sujeito ao regime de incidência não cumulativa da Contribuição para o PIS/Pasep e da Cofins, pode apurar e descontar créditos relativos aos valores das aquisições de bens submetidos a tributação concentrada (monofásica) e utilizados como insumo na sua produção, nos termos e condições do Parecer Normativo Cosit/RFB n° 5, de 2018, e dos arts. 175 a 178 da Instrução Normativa RFB n° 2.121, de
 
 2022, mediante a aplicação dos percentuais gerais de 1,65% (um inteiro e sessenta e cinco centésimos por cento) e 7,6% (sete inteiros e seis décimos por cento), respectivamente, sendo-lhe, porém, vedado, na apuração dos referidos créditos, utilizar a alíquota concentrada que incidiu em determinada etapa da cadeia produtiva ou de comercialização de tais insumos, por ausência de previsão legal específica neste sentido. Encaminhe-se ao Senhor Titular da Disit04, para procedimento próprio.
 

@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 EMENDA CONSTITUCIONAL N° 090/2014
 
-Altera e revoga dispositivos da Constitui- ção Estadual.
+Altera e revoga dispositivos da Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado.. promulga. a seguinte Emenda ao texto Constitucional:
 
-**Art. 1°.** O caput do artigo 105, os §§ 1° e 2° e o inciso IX do artigo 3° da Constitui- ção Estadual, passam a vigorar com as seguintes alterações:
+**Art. 1°.** O caput do artigo 105, os §§ 1° e 2° e o inciso IX do artigo 3° da Constituição Estadual, passam a vigorar com as seguintes alterações:
 
 "Art. 105 - A Defensoria Pública do Estado é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, como expressão e instrumento do regime democrático, fundamentalmente, a orientação jurídica, a promoção dos direitos humanos e a defesa, em todos os graus, judicial e extrajudicial, dos direitos individuais e coletivos, de forma integral e gratuita, aos necessitados, na forma do inciso LXXIV do artigo 5° da Constituição Federal.
 
-**§ 1°.** São princípios institucionais da Defensoria Pública a unidade, a indivi- sibilidade e a independência funcional, aplicando-se, também, no que couber, o disposto no artigo 93 e inciso II do artigo 96 da Constituição Federal.
+**§ 1°.** São princípios institucionais da Defensoria Pública a unidade, a indivisibilidade e a independência funcional, aplicando-se, também, no que couber, o disposto no artigo 93 e inciso II do artigo 96 da Constituição Federal.
 
-**§ 2°.** A Defensoria Pública do Estado tem por chefe o Defensor Público-Geral, no- meado pelo Governador do Estado, dentre os membros estáveis na carreira e maiores de 3 5 (trinta e cinco) anos de idade, escolhidos em lista tríplice formada pelo voto direto, secreto e plurinominal e obrigatório de seus membros, na forma prevista na Lei Comple- mentar, para o mandato de 2 (dois) anos, permitida uma recondução.
+**§ 2°.** A Defensoria Pública do Estado tem por chefe o Defensor Público-Geral, nomeado pelo Governador do Estado, dentre os membros estáveis na carreira e maiores de 3 5 (trinta e cinco) anos de idade, escolhidos em lista tríplice formada pelo voto direto, secreto e plurinominal e obrigatório de seus membros, na forma prevista na Lei Complementar, para o mandato de 2 (dois) anos, permitida uma recondução.
 
 **§ 3°** .
 
@@ -41,9 +41,9 @@ IX - elaborar sua proposta orçamentária dentro dos limites estabelecidos na le
 
 **§ 1** No prazo de 8 (oito) anos o Estado de Rondônia deverá contar com defensores 0.
 
-públicos em todas as unidades jurisdicionais, observado o disposto no caput deste arti- go.
+públicos em todas as unidades jurisdicionais, observado o disposto no caput deste artigo.
 
-**§ 2°.** Durante o decurso previsto para o cumprimento do parágrafo primeiro, a lota- ção dos Defensores Públicos ocorrerá, prioritariamente, atendendo as regiões com maiores índices com exclusão social e adensamento populacional»
+**§ 2°.** Durante o decurso previsto para o cumprimento do parágrafo primeiro, a lotação dos Defensores Públicos ocorrerá, prioritariamente, atendendo as regiões com maiores índices com exclusão social e adensamento populacional»
 
 **Art. 3°.** Ficam revogadas, a alínea "e" do inciso 11do Artigo 10S-A, e a alínea "c" do inciso XXIV do artigo 29 da Constituição Estadual.
 

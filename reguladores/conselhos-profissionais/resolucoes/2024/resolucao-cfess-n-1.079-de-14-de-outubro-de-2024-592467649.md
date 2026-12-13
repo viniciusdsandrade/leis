@@ -121,7 +121,7 @@ Parágrafo 2º No ato da convocação, constará sempre da pauta, a data, local 
 
 Parágrafo 1º O Conselho Fiscal reunir-se-á ordinariamente na primeira quinzena de cada mês e, extraordinariamente, sempre que necessário.
 
-Parágrafo 2º O Conselho Fiscal deliberará por maioria de votos, assegurando- se, sempre, o direito de declaração de voto.
+Parágrafo 2º O Conselho Fiscal deliberará por maioria de votos, assegurando-se, sempre, o direito de declaração de voto.
 
 **Art. 16** O Encontro CRESS/Seccionais compõe-se dos membros efetivos e suplentes do CRESS ACRE, e das Seccionais sob a sua jurisdição.
 

@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. ISI N° 1.614, DE 29 
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce- der a D. Clarinda da Cânara Torros, viúra do ex-funcionário Gustavo Olavo Torres, a pensão mensal de l 1.500,00 (hum m1l • quinhentos - cruzeiros).
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder a D. Clarinda da Cânara Torros, viúra do ex-funcionário Gustavo Olavo Torres, a pensão mensal de l 1.500,00 (hum m1l • quinhentos - cruzeiros).
 
 **Art. 28** - Fica o Govêrno do Estado autorizado a abrir, no presente exercício, o crédito de $ 9.000,00 (nove n1l cruzeiros) para atendimento da respectiva despesa.
 

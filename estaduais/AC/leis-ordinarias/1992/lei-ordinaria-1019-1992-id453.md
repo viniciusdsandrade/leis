@@ -218,5 +218,3 @@ Revitalizados: os desativados há mais de seis meses e que voltem a funcionar co
 **EDMUNDO PINTO DE ALMEIDA NETO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 6

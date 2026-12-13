@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1697"
 data: 2006-01-16
-ementa: "&#8220;AUTORIZA O PODER EXECUTIVO A ALIENAR E CEDER OS IMÓVEIS ADQUIRIDOS PELO ESTADO DO ACRE DO BANCO DO ESTADO DO ACRE S/A - BANACRE.&#8221;"
+ementa: "“AUTORIZA O PODER EXECUTIVO A ALIENAR E CEDER OS IMÓVEIS ADQUIRIDOS PELO ESTADO DO ACRE DO BANCO DO ESTADO DO ACRE S/A - BANACRE.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1896"
@@ -82,9 +82,3 @@ baixado_em: 2026-10-13
 | 37 | Brasília -DF | Box de Garagem n. 08, 3º Subsolo - Edifício Palácio do Comércio, edificado no lote n. 22- Setor Comercial Sul. | 6906 |
 | 38 | Brasília - DF | Box de Garagem n. 09, 3º Subsolo - Edifício Palácio do Comércio, edificado no lote n. 22- Setor Comercial Sul. | 6907 |
 | 39 | Brasília - DF | Box de Garagem n. 10, 3º Subsolo - Edifício Palácio do Comércio, edificado no lote n. 22- Setor Comercial Sul. | 6908 |
-
-PAGE
-
-PAGE 2
-
-.

@@ -1875,7 +1875,7 @@ VIII - coordenar e desenvolver ações integradas que proporcionem ao cidadão a
 
 IX - promover, em parceria com os diversos Órgãos da Administração Pública e da Sociedade Civil Organizada, a humanização das áreas periféricas dos grandes centros urbanos do Estado, por meio do planejamento e da execução de programas de infraestrutura física e social e de acesso à melhoria das condições da qualidade de vida e habitabilidade;
 
-X - promover, emparceria com os diversos Órgãos da Administração Pública Estadual e da Sociedade Civil Organizada, o desenvolvimento comunitário baseado em projetos e programas que propiciem e estimulem a autossustentação das populações carentes dos diversos municípios, por intermédio do planejamento participativo, associativo e cooperativo que consistam em iniciativas de melhoria do bem- estar econômico e social em nível local e regional;
+X - promover, emparceria com os diversos Órgãos da Administração Pública Estadual e da Sociedade Civil Organizada, o desenvolvimento comunitário baseado em projetos e programas que propiciem e estimulem a autossustentação das populações carentes dos diversos municípios, por intermédio do planejamento participativo, associativo e cooperativo que consistam em iniciativas de melhoria do bem-estar econômico e social em nível local e regional;
 
 XI - atender diretamente ou por parcerias os jovens e adolescentes privados das condições essenciais à sua subsistência como alimentação, habitação, instrução fundamental e formação profissional, atuando por meio de programas e projetos culturais;
 

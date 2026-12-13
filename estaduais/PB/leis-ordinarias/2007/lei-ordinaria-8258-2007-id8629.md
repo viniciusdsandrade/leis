@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.258, de 25 de junho de 2007
 
-berthicv, para os devidos t"in~. ~..:-~-= e~­
+berthicv, para os devidos t"in~. ~..:-~-= e~-
 
 LEI foi publicada no DOE, nesta Data ,Jb I 06 I o 9- kb&?- GerênciiExecutiva de Registro de Atós r.. I r~; c::':->~""'..-~., Casa Civil do Govemado1
 

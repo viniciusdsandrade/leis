@@ -17,4 +17,4 @@ baixado_em: 2026-10-13
 
 LE N. 100 Constera de milidade pablica o Cen- Iro Benchente Parsinhenoi "Centra Pro- Ietario Alberto de Rrilfoi e "Cremio Artisti- o Correae. A Assembléa Legislativa do Estado derreia e cu sancciono a lei
 
-**Art. 1°** — Ficam considerados de utilidade publica o "Contro Be- neficente Porahybano", "Centro Proletario Alberto de Britto" e Gremio Artistico Cajazeirens com sed» na chade de Cajazeiras. 2° -- Retogam-se us dispadções em contrario. PALACIO DA REDEMPÇÃO, em João Pessia, 23 de cezmbro de 1936. 48Ạạda Prodamação da Repablica. ARGEMIRO DE FIGUETIREDO José Marques do Silva Marie
+**Art. 1°** — Ficam considerados de utilidade publica o "Contro Beneficente Porahybano", "Centro Proletario Alberto de Britto" e Gremio Artistico Cajazeirens com sed» na chade de Cajazeiras. 2° -- Retogam-se us dispadções em contrario. PALACIO DA REDEMPÇÃO, em João Pessia, 23 de cezmbro de 1936. 48Ạạda Prodamação da Repablica. ARGEMIRO DE FIGUETIREDO José Marques do Silva Marie

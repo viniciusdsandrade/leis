@@ -19,7 +19,7 @@ DELEGADA de
 
 Lei n. 20 de maio de 19 69
 
-Altera dispositivo da Lei nº 1.484, de 07.12.56 (Código de Venci - mentos e Vantagens do Pessoal da Po- lícia Militar do Estedo.
+Altera dispositivo da Lei nº 1.484, de 07.12.56 (Código de Venci - mentos e Vantagens do Pessoal da Polícia Militar do Estedo.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no Ato Institucional ne 8, de 2.4.69 e Resolução nº 90, de 2.9.68, da Assembléia Legislativa do Estado, faz pronulgar a seguinte Lei-Delegada:
 
@@ -27,4 +27,4 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 "Art. 73 - O valor da diária de que trata éste capítulo será es tabelecido por decreto do Chefe do Poder Executivo".
 
-**Art. 20** - Revogadas as disposições em contrario, a presente Lei-Delegada entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 20 de naio de 1969. SULE 20- não dataria Selada, numerada, sancionada e pronulga a seguinte dei-Delegada, na Se- cretaria do Govêrno, aos vinte dias do nês de maio do mo de mil novecentos e sessenta e nove. Nuno AURINO NUNES FILHO SECRETARIO DE ESTADO ) GOVÊRNO
+**Art. 20** - Revogadas as disposições em contrario, a presente Lei-Delegada entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 20 de naio de 1969. SULE 20- não dataria Selada, numerada, sancionada e pronulga a seguinte dei-Delegada, na Secretaria do Govêrno, aos vinte dias do nês de maio do mo de mil novecentos e sessenta e nove. Nuno AURINO NUNES FILHO SECRETARIO DE ESTADO ) GOVÊRNO

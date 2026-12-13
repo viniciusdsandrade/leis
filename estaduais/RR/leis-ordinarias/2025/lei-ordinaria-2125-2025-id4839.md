@@ -63,7 +63,7 @@ PalácioSenador HélioCampos/RR, 7 de março de 2025
 
 Documento assinado eletronicamente por Antonio i#gi! Denarium, Governador do Estado de Roraima, em 07Jr03/2025, às 16:48, conforme Art. 5e, Xlll, ''b'', do Decreto Ne 27.971-E/2019.
 
-W A autenticidade do documento pode ser conferida no endereço informando o códi-go verificador 16430809 e o código CRC ADEC99AF.
+W A autenticidade do documento pode ser conferida no endereço informando o código verificador 16430809 e o código CRC ADEC99AF.
 
 13101.0000366/2025.02 16583865v2
 

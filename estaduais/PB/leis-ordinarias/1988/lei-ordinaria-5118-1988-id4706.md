@@ -61,7 +61,7 @@ PODER DE POLICIA TAXA DE F1SCAL1iACAO BASE DE CALCULO UFIUPB ~----------------- 
 
 TAXA üE FISCALIZACAO BASE OE CALCULü urR/P B --------·- lGü --------------------------------------------------------------·-------+ DISCRIMlNACAO DO FATO GERADOR rATlJf( X urH/f'LJ LICEllLA\_~ POR r o" Í' ü ;, -·---·- ---···- · ····- --· -·--- ----- - ............... ------ · ................ HEG ME. S ANü \_... \_ -·-· -·-···-· "' - - - -- -- ... ---·-· -- ·-- ·····•·······•· ···-. ·•· ··+ 3.07 roRTE DE ARMA OE FOGO P/ DEFESA PESSOAL
 
-3.0B PORTE DE ARMA DE FOGO PARA DEFESA DE EN- TIDADES DE SEGURANCA CPOR UNIDADE! 1. 00
+3.0B PORTE DE ARMA DE FOGO PARA DEFESA DE ENTIDADES DE SEGURANCA CPOR UNIDADE! 1. 00
 
 3.09 fORTE DE ARMA DE FOGO PARA DEFESA DE EN- ;IDAD[~ DE SEGURANCA 1 • oo <POR UNIDADE> 3. 1 o PORTE CJ E AkMA DE FOGO PARA C.:ACA 1. o()
 

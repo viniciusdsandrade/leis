@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151559
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151559/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151559"
-sha256_texto: "2f5504e2a8a31ac7ac4be6f0121079b34e91c689c7757b97e4eb40b143f3f161"
+sha256_texto: "39c249670dc9913b6c70e4a522291327d05412297a5a7e40fe2c1d725909eadf"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -84,7 +84,7 @@ a) da Nota 2, acima, cujo texto é transcrito abaixo: Parafusos, pinos ou pernos
 
 8. Consequentemente, é considerado uma parte de uso geral nos termos das Notas 2 e 3 da
 
-Seção XV e não pode ser classificado como parte ou acessório de motocicleta da posição 87.14, conforme determina a Nota 2 da Seção XVII. 9. As Nesh da posição 73.18 esclarecem: [...] Os pinos ou pernos e os parafusos para metais têm forma cilíndrica e rosca apertada e pouco inclinada; podem ser de cabeça não fendida (facetada) - fixando- se com uma chave - ou de cabeça fendida ou chanfrada. Os pinos ou pernos caracterizam-se, em geral, por não terem a haste roscada em toda a sua extensão e por penetrarem num orifício não previamente roscado, o que não acontece com os parafusos para metais; além disso, fixam-se com uma porca, o que raramente ocorre com os parafusos para metais. Incluem-se nesta posição os pinos ou pernos e parafusos para metais, de qualquer tipo e qualquer que seja a sua forma e uso, incluindo os pinos ou pernos em U, os pinos ou pernos sem cabeça, constituídos por hastes cilíndricas roscadas numa extremidade ou em toda a sua extensão, e os de hastes curtas roscadas em ambas as extremidades. [...]
+Seção XV e não pode ser classificado como parte ou acessório de motocicleta da posição 87.14, conforme determina a Nota 2 da Seção XVII. 9. As Nesh da posição 73.18 esclarecem: [...] Os pinos ou pernos e os parafusos para metais têm forma cilíndrica e rosca apertada e pouco inclinada; podem ser de cabeça não fendida (facetada) - fixando-se com uma chave - ou de cabeça fendida ou chanfrada. Os pinos ou pernos caracterizam-se, em geral, por não terem a haste roscada em toda a sua extensão e por penetrarem num orifício não previamente roscado, o que não acontece com os parafusos para metais; além disso, fixam-se com uma porca, o que raramente ocorre com os parafusos para metais. Incluem-se nesta posição os pinos ou pernos e parafusos para metais, de qualquer tipo e qualquer que seja a sua forma e uso, incluindo os pinos ou pernos em U, os pinos ou pernos sem cabeça, constituídos por hastes cilíndricas roscadas numa extremidade ou em toda a sua extensão, e os de hastes curtas roscadas em ambas as extremidades. [...]
 
 Cabem também neste grupo os esboços de pinos ou pernos e de porcas que consistem geralmente em artigos não roscados. [...]
 

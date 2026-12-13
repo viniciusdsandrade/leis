@@ -499,7 +499,7 @@ XXXV - cargo de Coordenador do Núcleo de Práticas Jurídicas - CNES ll; (AC)
 
 **Art. 47.** Ficam extintos,na estruturaorgânicada UERR, 01 (um) cargo em comissãode Diretor de Campus - CNES 111,05 (cinco) cargos em comissão de Coordenador de Programas e Projetos - CNES IV e 07 (sete) cargos em comissão de Coordenador Acadêmico de Campus - CNES IV.
 
-**Art. 48.** Para os efeitos desta Lei, qualquer curso de graduação em nível superior ou tecnólogo, pós- graduação, mestrado ou doutorado, já utilizado para efeito de evolução na carteira, por titulação, sob a vigência da legislação anterior, não poderá ser apresentado para efeito da concessão de Adicional de QualiHlcação.
+**Art. 48.** Para os efeitos desta Lei, qualquer curso de graduação em nível superior ou tecnólogo, pós-graduação, mestrado ou doutorado, já utilizado para efeito de evolução na carteira, por titulação, sob a vigência da legislação anterior, não poderá ser apresentado para efeito da concessão de Adicional de QualiHlcação.
 
 **Art. 49.** São Anexos desta Lei
 

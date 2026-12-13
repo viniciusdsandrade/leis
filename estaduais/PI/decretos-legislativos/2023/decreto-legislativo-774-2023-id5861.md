@@ -45,7 +45,7 @@ Senhor Marcelo Castro Aguiar,
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo de que, acolhendo proposição do Deputado B. SÁ, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadão Piauiense, materializado através do Decreto Legislativo nº 774, de 09 de outubro de 2023, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

@@ -71,7 +71,7 @@ Novel Coronavirus (2019-nCoV) RT-PCR Detection Kit
 
 BLAU FARMACÊUTICA S.A. / 58.430.828/0001-60
 
-Kit careGENE N-CoV RT-PCR
+Kit careGENE™ N-CoV RT-PCR
 
 25351.292728/2020-51 / 80146940028
 

@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "15117",
+  "data": "2013-01-10",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 15.117, de 10 de janeiro de 2013",
+  "slug": "decretos-15117-2013",
+  "arquivo_sil": "dec15117.doc",
+  "ementa_sil": "Divulga os componentes das despesas aprovadas para o exercício de 2013.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/15117/2013",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763ed822eb013ee70734f00026",
+  "sil_id_doc_da_norma": "2c907f763ed822eb013ee70734f00026",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2013/decretos-15117-2013.md",
+  "sha256": "5f6efd55d1d3996132764c22685ddb64cf0b0d15a604928cd57df3dda4a890b2",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15117-2013.doc",
+  "sha256_fonte": "f479ca8bd5c4fec0c8d3f69ad6094fe0be9e16f0c52c63dc796aeabe447924cf",
+  "sha256_corpo": "d731537cb0150b8184e1a8213bb5542dc253db4afde12bc78ab9c5d77f0833ba",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T01:21:42.803856",
+  "anexos": [
+    {
+      "nome": "Anexo único.pdf",
+      "sil_id_doc_da_norma": "2c907f763ed822eb013ee7096db80028",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763ed822eb013ee7096db80028",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-15117-2013-anexo-unico.pdf",
+      "sha256_fonte": "c4428acc9a8ca7b6ae924644656a5c4466e62f65fa3158aa23a96662e0a9226e",
+      "bytes": 1446912
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

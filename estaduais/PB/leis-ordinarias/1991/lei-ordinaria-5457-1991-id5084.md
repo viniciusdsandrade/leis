@@ -21,7 +21,7 @@ Dispõe sobre aumento de venciment os dos Funcionár ios do Poder Judiciário e 
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Os venciment os e gratificaç ões dos ocupantes de cargos efetivos, cargos em comissão e funções gratificad as do Po- der Judiciário serão majorados , cumulativ amente, em dez por cento (10%) nos meses de outubro, novembro e dezembro do corrente ano.
+**Art. 19** - Os venciment os e gratificaç ões dos ocupantes de cargos efetivos, cargos em comissão e funções gratificad as do Poder Judiciário serão majorados , cumulativ amente, em dez por cento (10%) nos meses de outubro, novembro e dezembro do corrente ano.
 
 **Art. 29** - A quota de auxílio família sera reajustad a nos prazos e condições estabelec idos no artigo anterior.
 
@@ -39,6 +39,6 @@ CAE/nvs
 
 **Art. 69** - Esta Lei entr ará em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pess oa, 1 O de setem bro de 1991 ; 1039 da Procl amaç ão da Repú bli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pess oa, 1 O de setem bro de 1991 ; 1039 da Procl amaç ão da Repú blica.
 
 NAZ CUNH A OVERNADOR ,!)4 '

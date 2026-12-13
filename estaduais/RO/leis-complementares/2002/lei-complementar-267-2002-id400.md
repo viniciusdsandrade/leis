@@ -47,7 +47,7 @@ IV - 02 (dois) membros titulares, representantes de pais de alunos, indicados pe
 
 V - 01 (um) membro titular, representante do Conselho Tutelar; e
 
-VI - 01 (um) membro titular, representante do Conselho Estadual de Acompanhamento e Contro- le Social do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério - FUNDEF.
+VI - 01 (um) membro titular, representante do Conselho Estadual de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento do Ensino Fundamental e de Valorização do Magistério - FUNDEF.
 
 **§ 1°** Para cada membro titular acima representado, será nomeado um suplente da mesma categoria.
 
@@ -55,17 +55,17 @@ VI - 01 (um) membro titular, representante do Conselho Estadual de Acompanhament
 
 **§ 3º** O Presidente e o Vice-Presidente serão eleitos ou destituídos - mediante falta grave cometida (entendidas, no que couber, àquelas descritas no artigo 170, da Lei Complementar n° 68, de 9 de dezembro de 1992), pelo voto de 2/3 (dois terços) dos Conselheiros do CEPROAFI/RO, presentes em Assembleia, especialmente convocada para essa deliberação.
 
-**§ 4º** Os representantes, titulares e suplentes, de que trata este artigo, serão oficiados junto à SEDUC por suas entidades representativas, que os indicará ao Chefe do Poder Executivo Esta- dual, para o ato de nomeação.
+**§ 4º** Os representantes, titulares e suplentes, de que trata este artigo, serão oficiados junto à SEDUC por suas entidades representativas, que os indicará ao Chefe do Poder Executivo Estadual, para o ato de nomeação.
 
-**§ 5º** Ocorrendo a vacância do titular representante, o suplente será nomeado para completar o res- tante do mandato, devendo a entidade representada indicar novo suplente, observado o parágrafo anteri- or.
+**§ 5º** Ocorrendo a vacância do titular representante, o suplente será nomeado para completar o restante do mandato, devendo a entidade representada indicar novo suplente, observado o parágrafo anterior.
 
 **§ 6º** Será declarado extinto o mandato do membro títular que deixar de comparecer sem jus- Conselho ou a 04 (quatro) alternadas. tificativa plausível, a 02 (duas) reuniões consecutivas do
 
-**§ 7°** Extinto o mandato, na forma acima descrita, o Presidente do Conselho oficiará ao Gover- nador do Estado para que se proceda ao preenchimento da vaga, observado o § 5º deste artigo.
+**§ 7°** Extinto o mandato, na forma acima descrita, o Presidente do Conselho oficiará ao Governador do Estado para que se proceda ao preenchimento da vaga, observado o § 5º deste artigo.
 
 **§ 8º** O CEPROAFI/RO reunir-se-á, ordinariamente, com a presença de pelo menos metade de seus membros, uma vez no mês e, extraordinariamente, quando convocado pelo seu Presidente, pelo titular da pasta da Secretaria de Estado da Educação, pelo Governador do Estado ou por convocação de, pelo menos 1/3 (um terço) de seus membros efetivos.
 
-**Art. 3°** No exercício do mandato, considerado como de serviço público relevante, os membros do CEPROAFI/RO não perceberão qualquer espécie de remuneração pela participação no colegia- do, quer pelas reuniões ordinária ou extraordinária.
+**Art. 3°** No exercício do mandato, considerado como de serviço público relevante, os membros do CEPROAFI/RO não perceberão qualquer espécie de remuneração pela participação no colegiado, quer pelas reuniões ordinária ou extraordinária.
 
 **Parágrafo único.** O CEPROAFI/RO, não terá estrutura administrativa própria.
 
@@ -73,12 +73,12 @@ VI - 01 (um) membro titular, representante do Conselho Estadual de Acompanhament
 
 **Art. 5°** Caberá à Secretaria de Estado da Educação, as seguintes atribuições:
 
-I - garantir ao CEPROAFI/RO, como órgão deliberativo de fiscalização e de assessoramento, a infra-estrutura necessária para a plena execução das atividades de sua competência, assegurando local apropriado com condições mínimas de funcionamento para as reuniões do Conselho, bem como disponi- bilizar transporte para deslocamento dos membros aos locais pertinentes ao exercício de suas atividades;
+I - garantir ao CEPROAFI/RO, como órgão deliberativo de fiscalização e de assessoramento, a infra-estrutura necessária para a plena execução das atividades de sua competência, assegurando local apropriado com condições mínimas de funcionamento para as reuniões do Conselho, bem como disponibilizar transporte para deslocamento dos membros aos locais pertinentes ao exercício de suas atividades;
 
-II - fornecer ao CEPROAFIRO, sempre que solicitada e no menor prazo de tempo possível, to- dos os documentos e informações referentes à execução do PROAFI em todas as suas etapas, tais como: extratos bancários, conciliação bancária e demais documentos necessários ao cumprimento de sua competência; e
+II - fornecer ao CEPROAFIRO, sempre que solicitada e no menor prazo de tempo possível, todos os documentos e informações referentes à execução do PROAFI em todas as suas etapas, tais como: extratos bancários, conciliação bancária e demais documentos necessários ao cumprimento de sua competência; e
 
 III - disponibilizar servidores técnico-administrativo em número suficiente para o desenvolvimento e execução das atividades inerentes ao CEPROAFI/RO.
 
-**Art. 6º** No prazo de 90 (noventa) dias, a contar da data da nomeação dos Conselheiros, seus membros deverão elaborar o Regulamento Interno, que deverá ser aprovado por ato do Governa- dor do Estado.
+**Art. 6º** No prazo de 90 (noventa) dias, a contar da data da nomeação dos Conselheiros, seus membros deverão elaborar o Regulamento Interno, que deverá ser aprovado por ato do Governador do Estado.
 
 **Art. 7°** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia em 29 de julho de 2002, 114° da República DE ABREU BIANCO Governador

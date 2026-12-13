@@ -568,7 +568,7 @@ V - organizações não governamentais.
 
 **§ 1**º - Os empregos comissionados serão ocupados por servidores cedidos, empregados públicos ou pessoas exclusivamente comissionadas.
 
-**§ 2º ­**- As competências e remuneração dos empregos comissionados serão definidas no estatuto do Consórcio.
+**§ 2º **- As competências e remuneração dos empregos comissionados serão definidas no estatuto do Consórcio.
 
 **CLÁUSULA 31** - **DA REMUNERAÇÃO DOS EMPREGADOS COMISSIONADOS -** A remuneração dos empregados comissionados observará o limite previsto no artigo 37, inciso XI, da Constituição.
 

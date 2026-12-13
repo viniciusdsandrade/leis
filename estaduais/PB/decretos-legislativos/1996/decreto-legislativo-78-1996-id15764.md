@@ -19,16 +19,16 @@ Assembléia Legislativa
 
 DECRETO LEGISLATIVO N 2 78/96
 
-Aprova a indicação do Senhor ARLINDO BONIFÁCIO, para o cargo de Diretor Administra­ tivo do Banco do Estado da Paraíba S/A- PARAIBAN.
+Aprova a indicação do Senhor ARLINDO BONIFÁCIO, para o cargo de Diretor Administrativo do Banco do Estado da Paraíba S/A- PARAIBAN.
 
 0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DA PARAÍBA, no uso de suas atribuições, PROMULGA o seguinte
 
 DECRETO LEGISLATIVO
 
-**Art. 1** 2 - Fica aprovada a indicaçao do Sr. AR­ LINDO BONIFÁCIO, pelo Senhor Governador do Estado, para Diretor Administrativo do Banco do Estado da Paraíba S/A- PARAIBAN.
+**Art. 1** 2 - Fica aprovada a indicaçao do Sr. ARLINDO BONIFÁCIO, pelo Senhor Governador do Estado, para Diretor Administrativo do Banco do Estado da Paraíba S/A- PARAIBAN.
 
 **Art. 22** - Este Decreto Legislativo entra em vigor na data de publicação.
 
-**Art. 3** 2 \_ Revogam-se as disposições em contra­ rio.
+**Art. 3** 2 \_ Revogam-se as disposições em contrario.
 
 Paço da Assembléia Legislativa do Estado da Paraíba, em Joao Pessoa, 24 de julho de 1996.

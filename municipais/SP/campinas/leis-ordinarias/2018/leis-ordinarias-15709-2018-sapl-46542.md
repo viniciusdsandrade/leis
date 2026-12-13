@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46542"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46542/46542_texto_integral.pdf"
 sha256_fonte: "9a364fbb0fa385e6a884a8abb261bccd1bfb9750a0abbf0f2667ba7b6d0b3336"
-sha256_texto: "debe0e0b2bfde377c21ef83ec71bc5c0081298330a77c4aca349f19e7e7d8bed"
+sha256_texto: "a8660c271302b91624138fa449e6ec98e1950fecea68d72d8c09d4b1e19d9caa"
 baixado_em: "2026-10-21"
 ---
 
@@ -71,7 +71,7 @@ III - criação de núcleos e cátedras de promoção de cultura de paz;
 
 IV - estímulo à criação de câmaras temáticas regionais;
 
-V - programas e/ou projetos de mediação de confl itos e justiça restaurativa.
+V - programas e/ou projetos de mediação de conflitos e justiça restaurativa.
 
 ##### Seção II Das Iniciativas Educacionais
 
@@ -87,7 +87,7 @@ III - fundamentados na escolha de materiais didáticos que proporcionem ao educa
 
 I - promoção de estudos e execução de ações, projetos e programas de estratégias de resolução pacífica de conflitos que contenham iniciativas de promoção de uma cultura de paz, conforme os princípios constantes do art. 2º desta Lei;
 
-II - abertura, pelas universidades, de linhas de pesquisa em programas de pós- graduação que tratem especificamente de questões relativas ao respeito aos direitos humanos e à promoção da cultura de paz.
+II - abertura, pelas universidades, de linhas de pesquisa em programas de pós-graduação que tratem especificamente de questões relativas ao respeito aos direitos humanos e à promoção da cultura de paz.
 
 ##### Seção III Das Iniciativas Destinadas a Promover a Comunicação Participativa e a Livre Circulação de Informações e Conhecimentos
 

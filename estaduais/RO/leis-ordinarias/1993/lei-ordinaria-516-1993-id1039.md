@@ -25,7 +25,7 @@ Art. 1Q - Fica o Poder Executivo autorizado a criar o Programa Estadual de subs�
 
 **Art. 29** - O Programa de que trata esta Lei será financiado'com recursos destinados ã Assistência Social do Estado de Rondônia, executado por õrgão indicado pelo Governador e Supervisionado, em cada Município, pelo respectivo Conselho Municipal dos Direitos da Criança e do Adolescente.
 
-**Parágrafo único** - A execução financeira dar- se-á mediante a celeração de convênios para repasse dos re cursos, a serem firmados entre o Governo do Estado e o Tri bunal de Justiça de Rondônia.
+**Parágrafo único** - A execução financeira dar-se-á mediante a celeração de convênios para repasse dos re cursos, a serem firmados entre o Governo do Estado e o Tri bunal de Justiça de Rondônia.
 
 **Art. 3°** - O Poder Executivo, no prazo de 60 (sessenta) dias, regulamentará a presente Lei.
 

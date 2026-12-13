@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/5479"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1997/5479/5479_texto_integral.pdf"
 sha256_fonte: "3a230c8c4e1d14ad7512ff1153d22228d50a396cbfa93faa5a05352678868695"
-sha256_texto: "ee1fb600e9505de874c56dab9ffc154de05b0ce26603c23128f61c89f8afa48d"
+sha256_texto: "4403350f8b2541af1474cee976754bd55f39f7490417519ace57b1d605688994"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 4º** - Caberá à Prefeitura Municipal oferecer a infra-estrutura necessária para a realização do evento, pessoal de apoio, transporte, banheiro móvel, equipe médica, palanque e garantir o acesso das pessoas com segurança.
 
-Parágrafo Único - Paralelamente ao evento, organizado pela Secretaria Municipal de Cultura e Turismo e os candomblés, será realizada feira de produtos afro- brasileiros. Uma porcentagem dos produtos afro-brasileiros comercializados deverá ser destinada às entidades organizadoras.
+Parágrafo Único - Paralelamente ao evento, organizado pela Secretaria Municipal de Cultura e Turismo e os candomblés, será realizada feira de produtos afro-brasileiros. Uma porcentagem dos produtos afro-brasileiros comercializados deverá ser destinada às entidades organizadoras.
 
 **Artigo 5º** - Caberá à Prefeitura Municipal de Campinas, através de sua Secretaria de Cultura e Turismo, divulgar o evento e torná-lo parte integrante do calendário turístico da cidade.
 

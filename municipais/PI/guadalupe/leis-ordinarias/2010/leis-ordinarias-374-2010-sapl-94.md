@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/94"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/264/text"
 sha256_fonte: "c72fafca5f4f5f84b957ff38e323b25b30c0c970cac8e96c41977a6b6647d547"
-sha256_texto: "a95f6fd76e58bb8125821bcbb318324e28d3ff7b0803ab9b96e973576ce08f8c"
+sha256_texto: "a7b20c2ee3c06c2a4a6e681878b9b6ae403e9b80181d051c3c99fca5ad785189"
 capturado_em_fonte: "2026-10-28T12:51:51.456630-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -282,7 +282,7 @@ fornecendo os meios para progredir no trabalho e em estudos posteriores.
 
 Art. 14.
 
-Tendo como base o interesse à qualidade do processo de ensino- aprendizagem, o Sistema Municipal de Ensino poderá organizar-se:
+Tendo como base o interesse à qualidade do processo de ensino-aprendizagem, o Sistema Municipal de Ensino poderá organizar-se:
 
 
 I –
@@ -1280,7 +1280,7 @@ formação de quadros especiais para a administração pública seja militar ou 
 
 IV –
 
-programas suplementares de alimentação, assistência médico- odontológica, farmacêutica e psicológica, e outras fonnas de assistência social;
+programas suplementares de alimentação, assistência médico-odontológica, farmacêutica e psicológica, e outras fonnas de assistência social;
 
 
 V –

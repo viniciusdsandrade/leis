@@ -21,9 +21,9 @@ LEI N.° 4.156 , de 20 de Cria no Município de Junco do Seridó, o Distrito de 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Eca criado o Distrito de "Bom Jesus" no Muni cípio de "Junco do Seridó", com sede na atual povoação do mesmo nome, ele- vada à categoria de Distrito.
+**Art. 10** - Eca criado o Distrito de "Bom Jesus" no Muni cípio de "Junco do Seridó", com sede na atual povoação do mesmo nome, elevada à categoria de Distrito.
 
-**Art. 29** - O Distrito de "Bom Jesus" constituído pelo territorio do povoado do mesmo nome, passara a ter os seguintes limites:Ao Norte com os Municípios de Junco do Seridó e Santa Luzia; ao Sul com o Mu- nicípio de Salgadinho; ao Leste com Junco do Serido e ao Oeste com o Muni- cípio de Santa Luzia.
+**Art. 29** - O Distrito de "Bom Jesus" constituído pelo territorio do povoado do mesmo nome, passara a ter os seguintes limites:Ao Norte com os Municípios de Junco do Seridó e Santa Luzia; ao Sul com o Município de Salgadinho; ao Leste com Junco do Serido e ao Oeste com o Município de Santa Luzia.
 
 **Art. 39** - Fica o Poder Executivo autorizado a criar no mencionado Dístrito um Cartório e uma Sub-Delegacia de Polícia.
 

@@ -23,11 +23,11 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 Anexo Unico desta Resolução:
 
-**Art. 2º** - Os efeitos desta Resolução são extensivos aos ser- vidores inativos.
+**Art. 2º** - Os efeitos desta Resolução são extensivos aos servidores inativos.
 
 **Art. 3º** - As despesas decorrentes da execução desta Resolu - ção correrão à conta de recursos próprios consignados na Lei Orça - mentária.
 
-**Art. 4º** - Esta Resolução entrará em vigor na data de sua pu- blicação revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ' ALAGOAS, em Maceió, 10 de junho de 1992. en OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa Estadu - al, em Maceió, 10 de junho de 1992 нии GILBERTO VILLAR TORRES Diretor Geral
+**Art. 4º** - Esta Resolução entrará em vigor na data de sua publicação revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ' ALAGOAS, em Maceió, 10 de junho de 1992. en OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa Estadu - al, em Maceió, 10 de junho de 1992 нии GILBERTO VILLAR TORRES Diretor Geral
 
 ASSEMBLÉIA LEGISLATIVA ESTADUAL
 

@@ -329,7 +329,7 @@ Expect Slimline (SL) Flexible - Agulha de Aspiração para Ecografia Endoscópic
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0878993240
 
-Acquire Dispositivo de Biopsia (FNB) para Ecografia Endoscópica
+Acquire™ Dispositivo de Biopsia (FNB) para Ecografia Endoscópica
 
 25351.351176/2017-56 / 10341350930
 
@@ -503,7 +503,7 @@ Provox Life LaryButton
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 iceprotection membrana anticongelante
 

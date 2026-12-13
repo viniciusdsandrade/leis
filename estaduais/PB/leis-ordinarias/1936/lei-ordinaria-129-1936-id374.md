@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 (\*) LEI N." 129 Regulariza o livre transito pelo animaes Eslado das mercadorias de outra procedencia e da outras pro. videncias. A Assembléa Legislotiva do Estado decrela e en saucciono a lel
 
-**Art. 17** — E livre o transito pelo territorio deste Estado, de mer- cadorias du animaes, de producção de outros Estados. Para que os productos possam gozar de isenção transiten aconpanhados de postos é essencialmente necessario on conhecimento de exporiação, expedido pela repartição fiscal do Bstada revestidos das formalidades exigidas pelos decretos numeros 1 — São ainda considerados em outros Estados, que entrarem neste para serem beneficiados, desde que:
+**Art. 17** — E livre o transito pelo territorio deste Estado, de mercadorias du animaes, de producção de outros Estados. Para que os productos possam gozar de isenção transiten aconpanhados de postos é essencialmente necessario on conhecimento de exporiação, expedido pela repartição fiscal do Bstada revestidos das formalidades exigidas pelos decretos numeros 1 — São ainda considerados em outros Estados, que entrarem neste para serem beneficiados, desde que:
 
 a) Não percam sua qualidade ou especie primava transformação industrial; No conhecimento ou guia de exportação, além das condições previstas) Não tecorram mais de sessenta (60) dias contados de sua en..
 

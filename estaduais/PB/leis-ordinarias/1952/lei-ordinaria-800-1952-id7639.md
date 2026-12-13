@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Volta a denominar-se São José de Pira- nhas, o municipic de Jatobá, dêste Estado.
+**Art. 1º** - Volta a denominar-se São José de Piranhas, o municipic de Jatobá, dêste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário.
 

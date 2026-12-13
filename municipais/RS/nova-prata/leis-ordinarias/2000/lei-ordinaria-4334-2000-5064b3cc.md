@@ -33,8 +33,8 @@ Faço saber que a Câmara Municipal de Vereadores aprovou e eu
 sanciono e promulgo a seguinte Lei:
 
 Art. 1.º - Fica o Poder Executivo Municipal autorizado a ceder 210m
-(duzentos e dez metros) de tubos DN60  (diâmetro) 50 mm (milímetros), 36 anéis
-DN60 e 01 curva 60  50mmm para rede de água na comunidade de Retiro em Nova
+(duzentos e dez metros) de tubos DN60 ∅ (diâmetro) 50 mm (milímetros), 36 anéis
+DN60 e 01 curva 60 ∅ 50mmm para rede de água na comunidade de Retiro em Nova
 prata, não devendo ultrapassar o valor máximo de R$ 1.150,00.
 
 Art. 2.º - Fica igualmente autorizado, o Poder Executivo a ceder os tubos

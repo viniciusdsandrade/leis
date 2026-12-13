@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12119"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12119/12119_texto_integral.pdf"
 sha256_fonte: "b408a66016d22dd8771c9a64da28d6d8599fb954650f3df7aca0d92d51fab267"
-sha256_texto: "362d207f27a479c7503a1f539bb4f3fae8e6fc03b7f1460b2b0ca8c362ab27cb"
+sha256_texto: "1ccdb16e1d1a9a49bf87df4ff4499df41c3e6b07d31d12698cc75d275313072e"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ ESTIMA A RECEITA E FIXA A DESPESA DO MUNICÍPIO DE CAMPINAS PARA O EXERCÍCIO FI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O Orçamento­Programa Geral do Município de Campinas, para o exercício financeiro de 1980, discriminado pelos anexos integrantes desta lei, estima a RECEITA e fixa a DESPESA em Cr$ 2.459.417.000,00(dois bilhões, quatrocentos e cinqüenta e nove milhões, quatrocentos e dezessete mil cruzeiros).
+**Artigo 1º** - O Orçamento-Programa Geral do Município de Campinas, para o exercício financeiro de 1980, discriminado pelos anexos integrantes desta lei, estima a RECEITA e fixa a DESPESA em Cr$ 2.459.417.000,00(dois bilhões, quatrocentos e cinqüenta e nove milhões, quatrocentos e dezessete mil cruzeiros).
 
-**Artigo 2º** ­ A Receita será realizada mediante a arrecadação dos tributos e outras contribuições correntes e de capital, na forma da legislação vigente e das especificações constantes do Anexo nº 2 e de acordo com o seguinte desdobramento:
+**Artigo 2º** - A Receita será realizada mediante a arrecadação dos tributos e outras contribuições correntes e de capital, na forma da legislação vigente e das especificações constantes do Anexo nº 2 e de acordo com o seguinte desdobramento:
 
 ADMINISTRAÇÃO DIRETA RECEITAS CORRENTES RECEITA TRIBUTÁRIA
 
@@ -47,7 +47,7 @@ TOTAL...........................................................................
 
 TOTAL GERAL DA RECEITA.............................................................................................................Cr$ 2. 459.417.000,00
 
-**Artigo 3º** ­ A Despesa será realizada na forma dos quadros analíticos e de acordo com o seguinte desdobramento:
+**Artigo 3º** - A Despesa será realizada na forma dos quadros analíticos e de acordo com o seguinte desdobramento:
 
 DESPESA POR ÓRGÃO DE GOVERNO
 
@@ -71,15 +71,15 @@ ADMINISTRACAO INDIRETA
 
 TOTAL GERAL DA DESPESA POR FUNÇÃO DE GOVERNO........................................................Cr$ 2.459.417.000,00
 
-**Artigo 4º** ­ Fica o Poder Executivo autorizado a:
+**Artigo 4º** - Fica o Poder Executivo autorizado a:
 
 A) Realizar Operações de Crédito por antecipação da receita, até o limite de 25% (vinte e cinco por cento) da Receita estimada, nos termos do artigo 67, da Emenda Constitucional nº1/69;
 
 B) Abrir Créditos Adicionais Suplementares, até o limite de 60% (sessenta por cento) do total da Despesa fixada, nos termos do artigo 7º da Lei nº 4320/64.
 
-**Artigo 5º** ­ Ficam aprovados e fazendo parte integrante desta Lei, o anexo correspondente à Discriminação da Receita e os anexos referentes ao Programa de Trabalho e Natureza de Despesa, de acordo, com o que determina a legislação especifica vigente.
+**Artigo 5º** - Ficam aprovados e fazendo parte integrante desta Lei, o anexo correspondente à Discriminação da Receita e os anexos referentes ao Programa de Trabalho e Natureza de Despesa, de acordo, com o que determina a legislação especifica vigente.
 
-**Artigo 6º** ­ Esta Lei entrará em vigor em 1º de janeiro de 1980, revogadas as disposições em contrário.
+**Artigo 6º** - Esta Lei entrará em vigor em 1º de janeiro de 1980, revogadas as disposições em contrário.
 
 Paço Municipal, 03 de dezembro de 1979.
 
@@ -87,5 +87,5 @@ Dr. JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal em Exercício
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe do Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe do Gabinete do Prefeito
 

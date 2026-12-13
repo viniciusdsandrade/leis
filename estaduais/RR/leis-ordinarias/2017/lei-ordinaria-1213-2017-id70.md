@@ -29,7 +29,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 
 Anexos desta Lei, poderão ser objeto de execução indireta, conforme vier a ser disposto em regulamento por ato do Procurador-Geral de Justiça.
 
-**Art. 3º** O Procurador-Geral de Justiça, ouvido o Colégio de Procuradores, fica autorizado a transformar, sem aumento de despesa, as funções de confiança do quadro de pessoal do Miniscio Público do Estado de Roraima, vedada a transformação de confiança em cargos em comissão e vice- versa. 24-NOV-2017
+**Art. 3º** O Procurador-Geral de Justiça, ouvido o Colégio de Procuradores, fica autorizado a transformar, sem aumento de despesa, as funções de confiança do quadro de pessoal do Miniscio Público do Estado de Roraima, vedada a transformação de confiança em cargos em comissão e vice-versa. 24-NOV-2017
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação. I LEG PROTOCOLO
 

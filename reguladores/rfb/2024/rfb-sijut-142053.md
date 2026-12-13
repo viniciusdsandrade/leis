@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142053
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142053/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142053"
-sha256_texto: "466808652270df668f79936b88027d3f385bd4e3ddaa0e3a2d53f8bee7dd9691"
+sha256_texto: "ba65bfeb434819b96efa5e892bd374db51dc91787ed092a1afd1b970e8e6bca5"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98419, de 26 de novembro de 2024
@@ -85,7 +85,7 @@ Ex 01 - Forma para fabricação de calçados Ex 02 - Máscara de proteção Ex 0
 
 15. Note-se que nenhum dos textos acima contempla o produto de que aqui se cuida.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 CONCLUSÃO
 

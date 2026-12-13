@@ -19,6 +19,6 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. DE 19 65
 
 LEI N.° 3336, DE 15 de Junho Autoriza y concessão de pensão eu favor de viúva e filhos meno res de ex-servidor do Batado.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Mica o Chefo do Poder Brecutivo auto risado e concoder a D. Maria das Hovos silva, viuva do ex-fanelg nário apocentado do Jornal "A União", dêste Estado, Augusto Anti nio da Silva, • sos seus filhos menores (Carlos Angasto de 31lve • Maria das Graças 91lva), uma possão de 0$ 20,000 (des nil era seiros) mensais. Art, 28 - Para a concessão dessa panado à viá- va colma roferida, fica o Govêmo de Fetado, Iguelmente suboriag do e abrir o crédito especial. Art, 39 - Beta loi entrará eu vigor na deté dé ena publiangão, corraçadas на подоми Paço de Assembléla Lastalativa do Datado de Fg raíba, en João persoa, 75 de junho de 1965. Waldindine PRESID Vindo ditareis 13nk 21 SECRETÁRIO

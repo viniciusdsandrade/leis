@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 11376 , PLO   
 fonte: "https://sapl.campinas.sp.leg.br/norma/32024"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/32024/32024_texto_integral.pdf"
 sha256_fonte: "f4cb928227c82a7b6890360b290c9f69a4cfc582bd56e8638ab65705f4c3113d"
-sha256_texto: "db1e7f8bfff5ef21cea10cd8de7d22424ca0d2afe325c67fea476bd6b483e64e"
+sha256_texto: "b49f8c015f167dc0300924b2e9fe421218966e9d19da4bfff43047e0a4c3a2a1"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,5 +19,5 @@ baixado_em: "2026-10-30"
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N.o 3965, DE 17 DE MARÇO DE 1971 Revoga a Lei Municipal N.o 2062, de 9 de Junho de 1959, que autorizou a receber doação de áreas de terreno do arrua- mento e loteamento de terrenos de propriedade do Sr. Ra- fael Bonavita e outros. A CAMARA MUNICIPAL DECRETA E EU, PREFEITO DO MU- NICIPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI: Artigo 1.o - Fica revogada em seu inteiro teor a lei munici- pal n: 2062, de 9 de junho de 1959, que autorizou a Prefeitura Munici- pal a receber, em doação pura e simples, áreas de terreno do arruamen- to e loteamento de propriedade do sr. RAFAEL BONAVITA e outros, que constituem ruas, avenidas, praças, passagens de pedestres, vielas sa- nitárias e quaisquer outros logradouros. Artigo 2.0 — Esta lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Paço Municipal de Campinas, aos 17 de Março de 1971. DR. ORESTES QUERCIA PREFEITO MUNICIPAL Publicada no Departamento do Expediente do Gabinete do Pre- feito, na data supra. GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
+LEI N.o 3965, DE 17 DE MARÇO DE 1971 Revoga a Lei Municipal N.o 2062, de 9 de Junho de 1959, que autorizou a receber doação de áreas de terreno do arruamento e loteamento de terrenos de propriedade do Sr. Rafael Bonavita e outros. A CAMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICIPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI: Artigo 1.o - Fica revogada em seu inteiro teor a lei municipal n: 2062, de 9 de junho de 1959, que autorizou a Prefeitura Municipal a receber, em doação pura e simples, áreas de terreno do arruamento e loteamento de propriedade do sr. RAFAEL BONAVITA e outros, que constituem ruas, avenidas, praças, passagens de pedestres, vielas sanitárias e quaisquer outros logradouros. Artigo 2.0 — Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço Municipal de Campinas, aos 17 de Março de 1971. DR. ORESTES QUERCIA PREFEITO MUNICIPAL Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra. GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
 

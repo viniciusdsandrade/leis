@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.conde.pb.leg.br/norma/1169"
 fonte_texto: "https://sapl.conde.pb.leg.br/media/sapl/public/normajuridica/2005/1169/emenda_a_lei_organica_conde-pb_-_0001-2005.pdf"
 sha256_fonte: "597609ed7b12acd58257f784651ade8d8598a70f522af821730043617e96df29"
-sha256_texto: "2e977025503efa3d680dfbfd895923bc1d95e1f7ceb0e0f637289c13dc0645ee"
+sha256_texto: "16b7ffa1bb95cc71be04cdccfbcc32cd5ee82166095297a63a9194349eb8a158"
 baixado_em: "2026-10-15"
 ---
 
@@ -53,9 +53,9 @@ A MESA DA CÂMARA MUNICIPAL DE CONDE, nos termos do artigo 29, II da Lei Orgâni
 
 **Artigo 1º.** – A Lei Orgânica Municipal passa a vigorar com a seguinte alteração:
 
-“Artigo 164...
+“Artigo 164[...]
 
-§1º...
+§1º[...]
 
 b – nas áreas já urbanizadas ou loteadas, obedecer-se-á a um escalonamento de gabaritos a partir de doze metros e noventa centímetros, compreendendo pilotis e três andares, podendo atingir trinta e cinco metros de altura, no limite da faixa mencionada neste artigo;”
 

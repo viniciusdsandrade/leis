@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153786
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153786/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153786"
-sha256_texto: "a2163c47116f40f0fc09d13097090dabe737e0803de8e46cf3e64955d027f52d"
+sha256_texto: "90522725b9ecb8bd56194ff731a379b83c26e2779a7d6b4ad51f539cdf4eba60"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -179,7 +179,7 @@ Aqui se classificam, por exemplo, os serviços de: - Gerenciamento de depósitos
 
 outras, as atividades de escolha da área, elaboração do projeto, gerenciamento do projeto de engenharia, licenciamentos ambientais, limpeza do terreno, obras de terraplenagem, acessos, impermeabilização, utilizando material geossintético, drenagem, bem como outras obras de construção civil.
 
-9.4.1. Neste sentido, um contrato para implantação e construção de aterro sanitário, que obrigue o contratado à realização de obras e ações, como as acima exemplificadas, não pode deixar de ser visto como um contrato por empreitada de obra de construção civil. Se a pessoa jurídica contratada para essa operação tem, entre as suas obrigações, a realização daquelas obras, com o fornecimento dos materiais necessários às coberturas, impermeabilizações, drenagens, etc, entende- se que o contrato seja de empreitada com emprego de materiais fornecidos pelo contratado, aplicando-se, na apuração da base de cálculo do IRPJ, o percentual de 8% (oito por cento) sobre a receita bruta, segundo determinado pelo caput do artigo 15 da Lei n.º 9.249, de 1995, na interpretação dada pelo Ato Declaratório
+9.4.1. Neste sentido, um contrato para implantação e construção de aterro sanitário, que obrigue o contratado à realização de obras e ações, como as acima exemplificadas, não pode deixar de ser visto como um contrato por empreitada de obra de construção civil. Se a pessoa jurídica contratada para essa operação tem, entre as suas obrigações, a realização daquelas obras, com o fornecimento dos materiais necessários às coberturas, impermeabilizações, drenagens, etc, entende-se que o contrato seja de empreitada com emprego de materiais fornecidos pelo contratado, aplicando-se, na apuração da base de cálculo do IRPJ, o percentual de 8% (oito por cento) sobre a receita bruta, segundo determinado pelo caput do artigo 15 da Lei n.º 9.249, de 1995, na interpretação dada pelo Ato Declaratório
 
 Normativo COSIT n.º 6, de 13 de janeiro de 1997, que assim dispôs, in verbis:
 

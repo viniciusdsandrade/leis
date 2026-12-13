@@ -21,15 +21,15 @@ Dá denomin ação a Escola Estadua l de 10 e 20 Graus e adota outras providê n
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - Fica denomin ada Escola Estadua l de 10 e 20 Graus PREFEITO VIRG!LIO DA SILVA a Escola Estadua l do Municíp io de Ja- caraú que funciona na respecti va sede.
+**Art. 10** - Fica denomin ada Escola Estadua l de 10 e 20 Graus PREFEITO VIRG!LIO DA SILVA a Escola Estadua l do Municíp io de Jacaraú que funciona na respecti va sede.
 
-**Art. 20** - A adminis tração Municip al fará abrir no frontisp ício do prédio menciona do legenda contendo o nome do homena- geado.
+**Art. 20** - A adminis tração Municip al fará abrir no frontisp ício do prédio menciona do legenda contendo o nome do homenageado.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicação .
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação .
 
 **Art. 40** - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 27 de julho de 1989; 1010 da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 27 de julho de 1989; 1010 da Proclama ção da Repúbli ca.
 
 \_[~.L·~ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

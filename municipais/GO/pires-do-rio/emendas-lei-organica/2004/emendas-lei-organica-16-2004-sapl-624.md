@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.piresdorio.go.leg.br/norma/624"
 fonte_texto: "https://sapl.piresdorio.go.leg.br/media/sapl/public/normajuridica/2004/624/emenda_n_016.pdf"
 sha256_fonte: "3d9c636ef3cf2b690ddc686dd08912837c417a29b20915e9f5952414e9f2ec20"
-sha256_texto: "7007e1e4f11e907b06a5379deac5478d6f200bf416f7651d8b09cf87c64dc9e8"
+sha256_texto: "fad216ea6f3dc7b584831308f04df8137bec15d9600ceccc6613ebee853e4eaf"
 baixado_em: "2026-10-15"
 ---
 
@@ -455,7 +455,7 @@ ESTADO DE GOIAS
 
 **Art. 113** - Em caso de impedimento do Prefeito e do Vice- Prefeito ou vacância dos respectivos cargos. será chamado ao exercício da Chefia do Poder Executivo, o Presidente da Câmara Municipal. observando-se o seguinte:
 
-**§ 1°** - à vacância nos três primeiros anos de mandato. far- se-a a eleição noventa dias após a sua abertura, cabendo aos eleitos completarem o período de seus antecessores: "CONHEÇA E DIVULGUE A ARTE E A CULTURA DE GOIÁS"
+**§ 1°** - à vacância nos três primeiros anos de mandato. far-se-a a eleição noventa dias após a sua abertura, cabendo aos eleitos completarem o período de seus antecessores: "CONHEÇA E DIVULGUE A ARTE E A CULTURA DE GOIÁS"
 
 Telefax: (64) 461-16W) e 461-5418
 
@@ -811,7 +811,7 @@ CÂMARA MUNICIPAL DE PIRES DO RIO
 
 **Art. 92-A** - A iniciativa popular poderá ser exercida pela apresentação à Câmara Municipal de projetos de lei subscrito por. no mínimo, cinco por cento dos eleitores do Municipio.
 
-**§ 1°** - A proposta popular deverá ser articulada, exigindo- se, para seu recebimento, a identificação dos assinantes. mediante indicação do número do respectivo título eleitoral.
+**§ 1°** - A proposta popular deverá ser articulada, exigindo-se, para seu recebimento, a identificação dos assinantes. mediante indicação do número do respectivo título eleitoral.
 
 **§ 2°** - A tramitação dos projetos de lei, de iniciativa popular, obedecerá às normas relativas ao processo legislativo estabelecidas no Regimento Interno.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/54210"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54210/54210_texto_integral.pdf"
 sha256_fonte: "042aed9df39941c6da9ec68215ffa6f680e0cf97397a7dc700bd56b1d44a225a"
-sha256_texto: "6e6f71a516d7bc3837e6c30ca8cfc21ad7d6f730291702efadc424f87c249956"
+sha256_texto: "3b832e6117bca90f12d41e42d8b4f456bab1a3776b55463e64ba7ba9f1c79e0b"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI Nº 16.503, DE 19 DE DEZEMBRO DE 2023
 
-Fixa os subsídios do prefeito, vice- prefeito e secretários municipais para a legislatura de 2025 a 2028.
+Fixa os subsídios do prefeito, vice-prefeito e secretários municipais para a legislatura de 2025 a 2028.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

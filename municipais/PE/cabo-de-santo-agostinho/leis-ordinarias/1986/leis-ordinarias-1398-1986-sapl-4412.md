@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4412"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4453/text"
 sha256_fonte: "61fa1449d629574a097e73dbd2f3f5a6e56beac8b53e6745da7932cc5bc40312"
-sha256_texto: "4571eb610689715950b1b77288690b8a25f489f95518e1d4d659574b65899836"
+sha256_texto: "b4c197a1ba6e9a7d4ddfaf83af9a381878fb0c4330c1cd97ff08eb0206d9924f"
 capturado_em_fonte: "2026-10-27T22:04:05.911970-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. ELIAS GOMES DA SILVA
 
 Art. 1º.
 
-Fica denominada de Rua JOSEFA BATISTA DE ME­DEIROS, a atual Rua 59, da Vila da COHAB, nesta cidade.
+Fica denominada de Rua JOSEFA BATISTA DE MEDEIROS, a atual Rua 59, da Vila da COHAB, nesta cidade.
 
 
 Art. 2º.

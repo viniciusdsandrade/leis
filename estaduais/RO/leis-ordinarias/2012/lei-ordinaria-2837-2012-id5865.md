@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2837"
 data: 2012-08-28
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PRODUTORES RURAIS DA LINHA 21 &#8211; ASPRULIN, COM SEDE NO MUNICÍPIO DE CACOAL"
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PRODUTORES RURAIS DA LINHA 21 – ASPRULIN, COM SEDE NO MUNICÍPIO DE CACOAL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 2046"
 fonte: "https://sapl.al.ro.leg.br/norma/5865"

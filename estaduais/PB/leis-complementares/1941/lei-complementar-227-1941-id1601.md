@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 227 de 31 de dezembro de 1941 REDUZ DOTAÇÕES ORÇAMENTÁRIAS NO TOTAL DE..• 800: 800$000 E ABRE CRÉDITO SUPLEMENTAR NO TOTAL DE 724:000$000. O Interventor Federal :NO ES- TADO DA PARAIBA, usando das atribuições que lhe confere o art° 6° 1n• ciso IV, do Decreto-lei federal n° 1.202, de 8 de abril de 1939, e com aprovução do Departamento idministrativo do estado, DECRETA: Art: 1°-Fican reduzidas as seguintes dotações orçamentárias: 5-SECRITARIA DA FAZENDA
+Decreto-Lei n. 227 de 31 de dezembro de 1941 REDUZ DOTAÇÕES ORÇAMENTÁRIAS NO TOTAL DE..• 800: 800$000 E ABRE CRÉDITO SUPLEMENTAR NO TOTAL DE 724:000$000. O Interventor Federal :NO ESTADO DA PARAIBA, usando das atribuições que lhe confere o art° 6° 1n• ciso IV, do Decreto-lei federal n° 1.202, de 8 de abril de 1939, e com aprovução do Departamento idministrativo do estado, DECRETA: Art: 1°-Fican reduzidas as seguintes dotações orçamentárias: 5-SECRITARIA DA FAZENDA
 
 VII-Inspetoria Geral de Vendas e Consignações 8120-Pessoal Fixo 1-Agente Fiscal classe "Mr 10:800$000 6- ENCARGOS DIVERSOS
 
 IV-Reposições e Restituições 8924-Importancia calculada 11:000$000
 
-V-DIVIDA POBLICA 8734-Amort1zação de empréstimo 600:0009000źŚś 8744-Juros de empréstimo 150:000$000 8784-Exercícios Findos 29:000$000 800:800$000 Art: 2°-Fica aberto o crédito suplementar de setecentos e vin te e quatro contos e oitocentos mil reis (724;800$000), assim distri- buido: 5-SECRETARIA DA FAZENDA
+V-DIVIDA POBLICA 8734-Amort1zação de empréstimo 600:0009000źŚś 8744-Juros de empréstimo 150:000$000 8784-Exercícios Findos 29:000$000 800:800$000 Art: 2°-Fica aberto o crédito suplementar de setecentos e vin te e quatro contos e oitocentos mil reis (724;800$000), assim distribuido: 5-SECRETARIA DA FAZENDA
 
 VI-Repartições Fiscais do Interior 5-Percentagem sôbre a arrecadação 170:000$000 6- ENCARGOS DIVERSOS -# Boomômica 8774- Juros a pagar 14:800$000
 

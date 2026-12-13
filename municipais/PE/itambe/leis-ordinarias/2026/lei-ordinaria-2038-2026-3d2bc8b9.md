@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 LEI Nº 2.038/2026 - DISPÕE SOBRE A DENOMINAÇÃO DE
 LOGRADOURO PÚBLICO.
 LEI Nº 2.038/2026.
-Dispõe sobre a denominação de logradouro pú-blico,
+Dispõe sobre a denominação de logradouro público,
 e dá outras providências.
 
 Dispõe sobre a denominação de logradouro público, e

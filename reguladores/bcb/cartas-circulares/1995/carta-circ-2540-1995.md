@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002540
 
-Presta esclarecimentos sobre enquadra- mento de operacoes no PROAGRO.
+Presta esclarecimentos sobre enquadramento de operacoes no PROAGRO.
 
-Com vistas a dirimir duvidas, esclarecemos que o en- quadramento de operacoes no Programa de Garantia da Atividade Agrope- cuaria (PROAGRO), de conformidade com o regulamento aprovado pela Re- solucao n. 2.103, de 31.08.94, deve ser efetuado considerando-se o valor nominal total do orcamento analitico do empreendimento, mesmo que o credito de custeio agricola seja concedido tomando-se como pa- rametro o valor basico de custeio (VBC).
+Com vistas a dirimir duvidas, esclarecemos que o enquadramento de operacoes no Programa de Garantia da Atividade Agropecuaria (PROAGRO), de conformidade com o regulamento aprovado pela Resolucao n. 2.103, de 31.08.94, deve ser efetuado considerando-se o valor nominal total do orcamento analitico do empreendimento, mesmo que o credito de custeio agricola seja concedido tomando-se como pa- rametro o valor basico de custeio (VBC).
 
-2. Em qualquer hipotese, o enquadramento de custeio agri- cola ou pecuario no PROAGRO esta condicionado a estrita observancia da viabilidade economica da operacao e dos principios de oportunida- de, suficiencia e adequacao dos recursos.
+2. Em qualquer hipotese, o enquadramento de custeio agricola ou pecuario no PROAGRO esta condicionado a estrita observancia da viabilidade economica da operacao e dos principios de oportunidade, suficiencia e adequacao dos recursos.
 
-3. Nos termos da regulamentacao em vigor, o descumprimen- to dos preceitos indicados no item anterior implica indeferimento su- mario de eventual pedido de cobertura do PROAGRO, sem prejuizo da aplicacao de outras sancoes cabiveis.
+3. Nos termos da regulamentacao em vigor, o descumprimento dos preceitos indicados no item anterior implica indeferimento su- mario de eventual pedido de cobertura do PROAGRO, sem prejuizo da aplicacao de outras sancoes cabiveis.
 
 Brasilia, 04 de maio de 1995
 

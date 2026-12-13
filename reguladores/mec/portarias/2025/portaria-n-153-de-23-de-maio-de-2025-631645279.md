@@ -20,7 +20,7 @@ O DIRETOR-GERAL DO CAMPUS PIÚMA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E 
 
 **Art. 1º** Homologar o resultado do Processo Seletivo Simplificado destinado à contratação de Professor Substituto de Engenharia de Pesca, referente ao Edital nº 19/2025 do Ifes - Campus Piúma, conforme relação abaixo:
 
-| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classifi- cação |
+| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classificação |
 | --- | --- | --- | --- | --- | --- |
 | PIENGPE192025017 | Vanessa Martins da Rocha | 48,00 | 87,00 | 71,40 | 1º |
 | PIENGPE192025010 | Edson Bortoletto Garciov Filho | 34,00 | 92,00 | 68,80 | 2º |

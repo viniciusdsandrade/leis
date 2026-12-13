@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.alvoradadonorte.go.leg.br/norma/69"
 fonte_texto: "https://sapl.alvoradadonorte.go.leg.br/ta/23/text"
 sha256_fonte: "29a35a8680507839622493c2797b633ce1a29a73da2b67fd78eab3fc5f278671"
-sha256_texto: "178267cc506dc6d10f52306fed94a629a765416729d8a07709a64b8af5dfe070"
+sha256_texto: "4b2574b660fee9fc71bdf2019ae7e1bda92c72546fffa136a8e0621f8368960e"
 capturado_em_fonte: "2026-10-21T05:37:29.973276-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -2031,7 +2031,7 @@ licença para tratar de interesses particulares;
 
 II –
 
-licença para funcionaria casada para acompanhar o marido mandado servir, “ex- ofício”, em qualquer ponto do território nacional;
+licença para funcionaria casada para acompanhar o marido mandado servir, “ex-ofício”, em qualquer ponto do território nacional;
 
 
 III –
@@ -2069,7 +2069,7 @@ O período de exercício de mandato eletivo federal ou estadual, será contado c
 
 Art. 139.
 
-O funcionário municipal, quando no exercício do mandato de Prefeito, afastar- se-á de seu cargo, por todo o período do mandato, podendo optar pelos vencimentos de seu cargo, sem prejuízo da verba de representação.
+O funcionário municipal, quando no exercício do mandato de Prefeito, afastar-se-á de seu cargo, por todo o período do mandato, podendo optar pelos vencimentos de seu cargo, sem prejuízo da verba de representação.
 
 
 Parágrafo único

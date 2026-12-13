@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 8924 , PLO 183
 fonte: "https://sapl.campinas.sp.leg.br/norma/15158"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1956/15158/15158_texto_integral.pdf"
 sha256_fonte: "5ff64ef08a35552fa8831beebdf72d7ea546bc9c4147dd282eb41bafe7d2bc73"
-sha256_texto: "381e64f8e3fa34baafefb6f29e4045298d2085da3e1f64e9ef67474fc6724790"
+sha256_texto: "1e1dc0d21122483b10e3f80f8f759cdc75a70c5ea3376b8c86bf8f2d6615f7df"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,7 +41,7 @@ V - Um terreno de forma irregular situado à Rua Dr. Moraes Sales, com 203,30m2 
 
 b) - IMÓVEL DE PROPRIEDADE DA IRMANDADE DE MISERICÓRDIA DE CAMPINAS (SANTA CASA).
 
-I - Uma gleba de terra com 18.328,00m2 (dezoito mil, trezentos e vinte e oito metros quadrados) aproximadamente, com as seguintes confrontações: limita- se com a Avenida Anchieta na extensão de 146,97m (cento e quarenta e seis metros e noventa c sete centímetros) com a Rua Benjamin Constant, por uma linha quebrada com respectivamente 59,08m (cinqüenta e nove metros e oito centímetros), 4,80m (quatro metros e oitenta centímetros) e 74,93m (setenta e quatro metros e noventa e três centímetros), com o prolongamento da Rua Padre Vieira, numa extensão de 144,54m (cento e quarenta e quatro metros e cinqüenta e quatro centímetros) e, finalmente; com a Rua Barreto Leme, na extensão de 122,67m (cento e vinte e dois metros e sessenta e sete centímetros).
+I - Uma gleba de terra com 18.328,00m2 (dezoito mil, trezentos e vinte e oito metros quadrados) aproximadamente, com as seguintes confrontações: limita-se com a Avenida Anchieta na extensão de 146,97m (cento e quarenta e seis metros e noventa c sete centímetros) com a Rua Benjamin Constant, por uma linha quebrada com respectivamente 59,08m (cinqüenta e nove metros e oito centímetros), 4,80m (quatro metros e oitenta centímetros) e 74,93m (setenta e quatro metros e noventa e três centímetros), com o prolongamento da Rua Padre Vieira, numa extensão de 144,54m (cento e quarenta e quatro metros e cinqüenta e quatro centímetros) e, finalmente; com a Rua Barreto Leme, na extensão de 122,67m (cento e vinte e dois metros e sessenta e sete centímetros).
 
 **Artigo 2º** - A permuta será efetuada na base das avaliações respectivas, devendo a diferença apurada em favor da Irmandade de Misericórdia de Campinas, de Cr$ 10.000.000,00 (dez milhões de cruzeiros) a ser paga na
 

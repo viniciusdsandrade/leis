@@ -33,13 +33,13 @@ blocos parlamentares, de acôrdo com o artigo 3º, da Lei Federal nº . 6.767, d
 
 **Art. 4º** Fica mantida a atual composição das Comissões: ' Técnicas até a constituição dosblocos parlamentares e seu registro ' perante a Mesa Diretora.
 
-**§1°** - A designação, substituição ou preenchimento de va- gas nas Comissões Técnicas somente poderá ocorrer através da indica- ção do líder do bloco parlamentar respectivo.
+**§1°** - A designação, substituição ou preenchimento de vagas nas Comissões Técnicas somente poderá ocorrer através da indicação do líder do bloco parlamentar respectivo.
 
 **§ 2º** - As eleições para Presidentes e Vice Presidentes das Comissões Técnicas serão realizadas após a constituição e registro ' dos blocos parlamentares.
 
 **§ 38** - O disposto no parágrafo anterior não se aplica às Co missões Parlamentares de Inquérito.
 
-**Art. 5°** - Aplicam-se aos blocos parlamentares as normas re- gimentais referentes aos Partidos Políticos. Art. §2 - Ocorrendo vaga ou licença, será convocado o suplen te da mesma legenda a que pertencia o titular, o qual exercerá o seu mandato sob a legenda do bloco correspondente ao partido poli tico a que se filiar.
+**Art. 5°** - Aplicam-se aos blocos parlamentares as normas regimentais referentes aos Partidos Políticos. Art. §2 - Ocorrendo vaga ou licença, será convocado o suplen te da mesma legenda a que pertencia o titular, o qual exercerá o seu mandato sob a legenda do bloco correspondente ao partido poli tico a que se filiar.
 
 **Art. 79** - o prédio da Assembléia Legislativa Esfadual de | Alagoas, suas dependências e anexos, não poderão ser utilizados para o funcionamento de Partidos Políticos, salvo nos casos de se minários, conferências e/ou outros atos solenes, a critério da Me sa Diretora. Art, 82 - Nos casos omissos, aplicar-se-á subsidiariamente, o que dispuser a respeito a regulamentação baixada pela Câmara ! dos Deputados.
 
@@ -49,4 +49,4 @@ Maceió, 25 de março de 1980. JOSÉ TAVARES PRESIDENTE Publicado na Secretaria 
 
 ASSEMBLEIA LEGISLATIVA ESTADUAL
 
-ANEXO ÚNICO Tabela de Afastamento -(Art. 2º) Período de Afastamento Percentual de diária a ser paga Até 15 dias 100% (Cem por cento) De 15 a 30 dias 70% (Setenta por cento) Alem de 30 dias 50% (Cinquenta por cento) Referência 1 Vencimento base = CR$ 2.101,00 - ) Art. 5º) plo de cálculo: Grupo II - Valor da referência 1 (CR$ 2.101,00) x Indice ( 1.10) - Valor da diária=CR$ 2.311,00 INDICE PARA CÁLCULO DE DIÁRIA - (Art. 2° e 69) CATEGORIAS INDICES Deslocamento no Estado Fora do Estado - Deputado, Dire I tor Geral, Con- sultor Jurídi- co e Assistente Jurídico O (Zero) 1,45 (um inteiro e quarenta e cin co centésimos) rupo II - Ocupantes de car gos de Provimento em Comissão O (Zero) 1,10 (um inteiro e dez centésimos). rupo III- Demais Categori 0,4 (quatro dé as cimos) 0,90 (noventa centési- mos)
+ANEXO ÚNICO Tabela de Afastamento -(Art. 2º) Período de Afastamento Percentual de diária a ser paga Até 15 dias 100% (Cem por cento) De 15 a 30 dias 70% (Setenta por cento) Alem de 30 dias 50% (Cinquenta por cento) Referência 1 Vencimento base = CR$ 2.101,00 - ) Art. 5º) plo de cálculo: Grupo II - Valor da referência 1 (CR$ 2.101,00) x Indice ( 1.10) - Valor da diária=CR$ 2.311,00 INDICE PARA CÁLCULO DE DIÁRIA - (Art. 2° e 69) CATEGORIAS INDICES Deslocamento no Estado Fora do Estado - Deputado, Dire I tor Geral, Consultor Jurídico e Assistente Jurídico O (Zero) 1,45 (um inteiro e quarenta e cin co centésimos) rupo II - Ocupantes de car gos de Provimento em Comissão O (Zero) 1,10 (um inteiro e dez centésimos). rupo III- Demais Categori 0,4 (quatro dé as cimos) 0,90 (noventa centésimos)

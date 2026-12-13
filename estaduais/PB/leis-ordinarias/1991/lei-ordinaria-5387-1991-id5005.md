@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - A TABELA "A" a que se refere o art. 20 da
 
-Lei no 5.127, de 27 de janeiro de 1989, pertinente às taxas de Fis- calização e de Utilização de Serviços Públicos, passa a vigorar em conformidade com a Tabela anexa à presente Lei.
+Lei no 5.127, de 27 de janeiro de 1989, pertinente às taxas de Fiscalização e de Utilização de Serviços Públicos, passa a vigorar em conformidade com a Tabela anexa à presente Lei.
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua pu- blicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 07 de fevereiro de 1991; 1030 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de fevereiro de 1991; 1030 da Proclamação da República.
 
 r- L· ..\_\_ 1~' TARC!SIO DE MIRANDA BURITY GOVERNADOR
 
@@ -123,7 +123,7 @@ i.10 .. 02 81;;~ MUS I Cl'1L TIPO B 1 , ~\'.1
 
 4,00 . 1 14.02 CINEMA DE SEGUNDA CLASSE 0,20 1 . 14.03 CINEMA DE TERCEIR A CLASSE 2,00
 
-1.15.0 0 DRIVE- IN [)[: PRlMEll~A Ct-ASSE 6~00 i,00 i.i5.0 i DRI~ 1 E--lN
+1.15.0 0 DRIVE-IN [)[: PRlMEll~A Ct-ASSE 6~00 i,00 i.i5.0 i DRI~ 1 E--lN
 
 1.1~.02 DRIVE IN DE SEGUNDA CLASSE 4,00
 
@@ -311,7 +311,7 @@ y ·
 
 · \.:. ' '... (
 
-~~.04.02 F:L..·T:Li: :~c..!~;Ct;(' f)[. t'1'.:;;:;::::i·-.:·1(·d"'i:J< ..·(· [::\_'.': 1""t,c.·~-­ l<'.i l ••·.• ( ·, MU~!~NC:r, [)E:: [f;"l"AD0 c:1v1L. 8. '~1.l} ~ (':~: í-~E.-I rr· i.Ci"IC(\ 1:1 DC: r.~:;bt::r-lTf'.:.M[i'.'.·:· ·~.i L.f": ,.. (1C~: Li::: ~JUt;11f-·1[:;ACA0 ~JUDICIAL
+~~.04.02 F:L..·T:Li: :~c..!~;Ct;(' f)[. t'1'.:;;:;::::i·-.:·1(·d"'i:J< ..·(· [::\_'.': 1""t,c.·~- l<'.i l ••·.• ( ·, MU~!~NC:r, [)E:: [f;"l"AD0 c:1v1L. 8. '~1.l} ~ (':~: í-~E.-I rr· i.Ci"IC(\ 1:1 DC: r.~:;bt::r-lTf'.:.M[i'.'.·:· ·~.i L.f": ,.. (1C~: Li::: ~JUt;11f-·1[:;ACA0 ~JUDICIAL
 
 3.0~.00 IDENTIFICACAO DE PESSOA EM RESIDENCIA
 

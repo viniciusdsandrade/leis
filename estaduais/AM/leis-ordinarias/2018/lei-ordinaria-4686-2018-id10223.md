@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4686"
 data: 2018-11-07
-ementa: "PROÍBE NO ÂMBITO DO ESTADO DO AMAZONAS A COMERCIALIZAÇÃO DA SUBSTÂNCIA TÓXICA (RATICIDA/VENENO) CONHECIDA COMO &#8220;CHUMBINHO&#8221;."
+ementa: "PROÍBE NO ÂMBITO DO ESTADO DO AMAZONAS A COMERCIALIZAÇÃO DA SUBSTÂNCIA TÓXICA (RATICIDA/VENENO) CONHECIDA COMO “CHUMBINHO”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.878"
 fonte: "https://sapl.al.am.leg.br/norma/10223"

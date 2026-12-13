@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14463"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1973/14463/14463_texto_integral.pdf"
 sha256_fonte: "698c8903bc18e4009e533009f56bc526bec03de37a3bc6ee0e6c3329bfe85c3b"
-sha256_texto: "d0d6e7de0eeaee1b17211a638361629d10fc7c3d2bc41123196a193deba7190d"
+sha256_texto: "5555e4e3fab5270d590f4a69256b358ce32d975afa0d997f21b65f45c127dfad"
 baixado_em: "2026-10-30"
 ---
 
@@ -89,7 +89,7 @@ VIII) examinar e aprovar as prestações de contas do Presidente;
 
 IX) elaborar o seu regimento interno.
 
-**Parágrafo único** – Fica o Presidente autorizado a despender mensalmente, sem autorização do Conselho, até a importância equivalente a 20 (vinte) salários- mínimos vigentes na região.
+**Parágrafo único** – Fica o Presidente autorizado a despender mensalmente, sem autorização do Conselho, até a importância equivalente a 20 (vinte) salários-mínimos vigentes na região.
 
 **Artigo 8°** - Fica criada a Secretaria do Fundo de Assistência ao Desporto Amador.
 

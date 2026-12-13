@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA novembro de 1951.
 
-LEI N. 601 de 7 de Eleva para 530,00 mensais subvençao concedida ao Instituto Da tilografico "Antenor Navarro", des- ta Capital.
+LEI N. 601 de 7 de Eleva para 530,00 mensais subvençao concedida ao Instituto Da tilografico "Antenor Navarro", desta Capital.
 
 O Governador do Estado da Paralba, Paço saber que o Poder Legislativo decreta e ou sanciono a seguinte Lei:
 
-**Art. 12** - Fica elevada para' 530,00 (qui- nhentos e trinta cruzeiros) mensais, a subvenção concedida , pelo Estado da Paraíba, 20 Instituto Datilográfico "Antenor lavarro", desta Carital.
+**Art. 12** - Fica elevada para' 530,00 (quinhentos e trinta cruzeiros) mensais, a subvenção concedida , pelo Estado da Paraíba, 20 Instituto Datilográfico "Antenor lavarro", desta Carital.
 
-**Art. 20** - Fica o Poder Decutivo autoriza- do a abrie o crédito necessário, para ocorrer a despesa de - corpenta desta foi, no corrente exercício.
+**Art. 20** - Fica o Poder Decutivo autorizado a abrie o crédito necessário, para ocorrer a despesa de - corpenta desta foi, no corrente exercício.
 
 art. 39 - A presente Lei entrará em vigor na data de sua malienção, revoradas as disposições em con - trário. Palácio do Govêrno do Estado da Paraíha, em João Persor, 7 de novonino de 1951; 632 da Proclamação torfb? ica.
 

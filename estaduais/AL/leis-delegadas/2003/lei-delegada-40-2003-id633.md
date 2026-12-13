@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "40"
 data: 2003-04-23
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA EXECUTIVA DE JUSTIÇA E CIDADANIA &#8211; SEJUC, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA EXECUTIVA DE JUSTIÇA E CIDADANIA – SEJUC, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/633"

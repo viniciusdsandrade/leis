@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 68/63 PROCESSO 1631
 fonte: "https://sapl.campinas.sp.leg.br/norma/12894"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12894/12894_texto_integral.pdf"
 sha256_fonte: "83deb386d51db8bdb62f5396873183a3fe77d994cd3bbb364c0f2247ea094f74"
-sha256_texto: "6069cb2222809c5c0afe88f18ebdcdbbc943eda1fc6a541a0a1fcb1a7689e330"
+sha256_texto: "8b171613b87d6b062e9da1fe6edfc160ca27b13f6e957d06e3e98342611a5ccb"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE OSWALDO NOGUEIRA GERIN A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Oswaldo Nogueira Gerin a Rua 34 do Parque Taquaral, que tem início na Rua 9 e término na Rua 10 desse parque.
+**Artigo 1°** - Fica denominada Oswaldo Nogueira Gerin a Rua 34 do Parque Taquaral, que tem início na Rua 9 e término na Rua 10 desse parque.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 26 de setembro de 1963.
 

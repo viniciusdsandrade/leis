@@ -21,7 +21,7 @@ LEI N. 1.169, de 28 de março de 1955 Abre, peja Secretaria das Finanças, o cre
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É aberto, pela Secretaria das Finan ças, o crédito especial de @$ 2.392.027,40 (dois milhões, trezen- tos e noventa e dois mil, vinte e sete cruzeiros e quarenta cen- tavos), destinado à liquidação de débito do Departamento dos Ser viços Eletricos da Capital, proveniente do fornecimento de mate- rial por diversas firmas comerciais, em varios exercícios.
+**Art. 10** - É aberto, pela Secretaria das Finan ças, o crédito especial de @$ 2.392.027,40 (dois milhões, trezentos e noventa e dois mil, vinte e sete cruzeiros e quarenta centavos), destinado à liquidação de débito do Departamento dos Ser viços Eletricos da Capital, proveniente do fornecimento de material por diversas firmas comerciais, em varios exercícios.
 
 **Art. 2°** - Revogan-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de março de 1955, 679 da Proclamação da Repúbl1- ca•
 

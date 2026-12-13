@@ -33,7 +33,7 @@ $ 1' O Poder Executivo tomará todas as providências necessáriasao fiel cumpri
 
 11 promover um trabalho de educaçãoambiental nas escolas públicas e privadas, em todos os níveis de ensino, visando ao respeito à vida e ao combate aos maus-tratos aos animais;
 
-111-- prestar aos membros das sociedades protetoras dos animais, pessoas físicas ou jurídicas, a oração necessáriapara organização e elaboração de projetos, iniciativas que induzam o bem- estar dos animais;
+111-- prestar aos membros das sociedades protetoras dos animais, pessoas físicas ou jurídicas, a oração necessáriapara organização e elaboração de projetos, iniciativas que induzam o bem-estar dos animais;
 
 IV -- adotar campanhas mediáticas semestrais que conscientizem o público da necessidade de esterilização, de vacinação periódica e de quc o abandono, pelo padecimento infligido ao animal, configura, em tese, prática de crime ambiental, maus-tratos por omissão;
 
@@ -289,7 +289,7 @@ Vlll -- manter animais em local desprovido de asseio, alimentação ou que lhes 
 
 X -- manter ou transportar animais com diagnóstico positivo de doenças transmissíveis e de notiHlcaçãocompulsória, à revelia da autoridade sanitária, sem a devida supervisão, autorização e laudo do médico veterinário correspondente;
 
-XI -- conduzir animais presos a veículos motorizados ou não, excito os veículos de tração animal adequada à espécie e nos casos devidamente permitidos por esta lei; Xll qualquer forma de divulgação e propaganda que estimule ou sugira qualquer prática de maus- tratos ou crueldade contra os animais; Xll] -- realizar espetáculose exibições de animais exóticos ou silvestres e quaisquer animais perigosos nas vias públicas, enceta para Rins educativos, desde que autorizados pelo órgão competente e mediante a presença de responsável técnico;
+XI -- conduzir animais presos a veículos motorizados ou não, excito os veículos de tração animal adequada à espécie e nos casos devidamente permitidos por esta lei; Xll qualquer forma de divulgação e propaganda que estimule ou sugira qualquer prática de maus-tratos ou crueldade contra os animais; Xll] -- realizar espetáculose exibições de animais exóticos ou silvestres e quaisquer animais perigosos nas vias públicas, enceta para Rins educativos, desde que autorizados pelo órgão competente e mediante a presença de responsável técnico;
 
 XIV deixar de ministrar cuidados indispensáveis à manutenção da vida saudável do animal, inclusive assistênciamédica veterinária; XV impor violência ao animal por qualquer meio, independentemente de Ihe ocasionardor, sofrimento, lesão ou estresse; XV] -- exercer a venda ambulante de animais vivos; XVll realizar ou promover lutas entre animais da mesma espécie ou de espécies diferentes;
 

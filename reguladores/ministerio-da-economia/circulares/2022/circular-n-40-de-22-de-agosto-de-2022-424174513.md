@@ -605,7 +605,7 @@ e) o preço médio das importações de laminados de alumínio originárias da C
 
 181\. De forma semelhante, a Texbros mencionou a imposição de licença não automática como barreira não tarifária. Ademais, reiterou que o processo de homologação do produto seria longo e custoso.
 
-182\. Em seu questionário de interesse público, a ABAL informou que as folhas HHF, quando apresentadas em dimensões adequadas para o uso do consumidor (rolinho) pronto, precisariam respeitar internamente a ABNT NBR 14761/2019 "Folhas de alumínio e suas ligas em bobinas para uso doméstico e institucional  Requisitos".
+182\. Em seu questionário de interesse público, a ABAL informou que as folhas HHF, quando apresentadas em dimensões adequadas para o uso do consumidor (rolinho) pronto, precisariam respeitar internamente a ABNT NBR 14761/2019 "Folhas de alumínio e suas ligas em bobinas para uso doméstico e institucional — Requisitos".
 
 183\. A Alutech, a IBM, a Atomex e a CFF afirmaram que a importação do produto em questão exigiria licenciamento não automático da Subsecretaria de Operações de Comércio Exterior (Suext), além de inspeção no porto pelo MAPA. Além disso, o material importado demoraria cerca de [CONFIDENCIAL] dias para entrega, contra [CONFIDENCIAL] dias no mercado nacional.
 

@@ -45,9 +45,9 @@ IV - interagir com as demais áreas afins que contribuem na proteção dos povos
 
 Palácio do Governo do Estado de Rondônia, em 6 de agosto de 2018, 130º da República. DANIEL PEREIRA Governador https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2935267&infr… 1/2
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 06/08/2018, às 12:00, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 06/08/2018, às 12:00, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2540018 e o código CRC D63C15CC.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2540018 e o código CRC D63C15CC.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0032.123704/2018-10 SEI nº 2540018
 

@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. 1" Fica o Poder Executivo autorizado a doar ao Município de Olho D'Água um imóvel integrante do acervo patrimonial imobiliário do Estado da Paraíba, com 417,22 m2 de área construída, sobre terreno com 232,20 m2 de dimensão, localizado na Rua Fausto de Almeida Costa, s/n, no Centro do Município de Olho D'Água.
 
-Art. 2" O imóvel de que trata o artigo anterior destina- se à instalação da sede da Prefeitura Municipal.
+Art. 2" O imóvel de que trata o artigo anterior destina-se à instalação da sede da Prefeitura Municipal.
 
 Art. 3" O imóvel objeto desta Lei retomará à posse do Estado doador, caso o ente donatário, no prazo de 03 (três) meses, a contar da publicação desta Lei, deixe de assumi-lo com o fim especificado no artigo precedente.
 

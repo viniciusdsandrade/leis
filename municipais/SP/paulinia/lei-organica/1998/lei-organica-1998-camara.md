@@ -10,7 +10,7 @@ codigo_ibge: "3536505"
 versao_texto: "texto compilado pela Câmara Municipal de Paulínia (PDF do site da Câmara), atualizado até a Emenda nº 21, de 4 de julho de 2023, conforme o próprio arquivo"
 fonte: "https://www.camarapaulinia.sp.gov.br/wp-content/uploads/2023/11/Lei-Organica.pdf"
 sha256_fonte: "a60e64afd4df9a84f8765dc7cb7324ffdef9ac193635eb00630d974fd28ac842"
-sha256_texto: "9b6a70daaa1998620d33da59321bca9df871aff0f8bcf2bfe5c44ef3a359fdbd"
+sha256_texto: "34b2796a6562d919ceffaa2f56f066c14b4d01b0535b973c622f7b9c1c5c329a"
 baixado_em: "2026-11-15"
 ---
 
@@ -50,7 +50,7 @@ Dos Princípios Fundamentais
 
 diretamente, nos termos desta Lei Orgânica, da Constituição Estadual e da Constituição Federal.
 
-**Parágrafo único.** A ação municipal desenvolve-se em todo o seu território, reduzindo as desigualdades sociais, promovendo o bem- estar de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
+**Parágrafo único.** A ação municipal desenvolve-se em todo o seu território, reduzindo as desigualdades sociais, promovendo o bem-estar de todos, sem preconceitos de origem, raça, sexo, cor, idade e quaisquer outras formas de discriminação.
 
 **Art. 2º.** São poderes do Município, independentes e harmônicos entre si, o Legislativo e o Executivo.
 
@@ -434,7 +434,7 @@ II - nos projetos sobre a organização da Secretaria da Câmara Municipal, e os
 
 **Art. 29.** O Prefeito poderá solicitar urgência e votação em um só turno para apreciação dos projetos de sua iniciativa.
 
-**§1º** Se a Câmara não se manifestar, em até quarenta e cinco dias, sobre a proposição, será esta incluída na ordem do dia, sobrestando- se a deliberação quanto aos demais assuntos, para que se ultime a votação, excetuados os casos do Art. 27, do Art. 30, §4º e do Art. 67, que são preferenciais na ordem enumerada.
+**§1º** Se a Câmara não se manifestar, em até quarenta e cinco dias, sobre a proposição, será esta incluída na ordem do dia, sobrestando-se a deliberação quanto aos demais assuntos, para que se ultime a votação, excetuados os casos do Art. 27, do Art. 30, §4º e do Art. 67, que são preferenciais na ordem enumerada.
 
 **§2º** O prazo previsto no parágrafo anterior não corre nos períodos de recesso nem se aplica aos projetos de código.
 

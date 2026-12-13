@@ -19,6 +19,6 @@ D.0 08-14YS ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
 
 DECRETO LEGISLATIVO N: 331 de 07 de outubro de 19 93. AUTORIZA AO GOVERNADOR DO ESTADO A AUSEN TAR-SE DO PAIS.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. le - Fica concedida ao Governador do Estado de Alagoas, Dou tor Geraldo Bulhões Barros, licença para ausentar-se do País, no pe- ríodo compreendido entre 10 e 30 do mês de outubro do corrente ano.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. le - Fica concedida ao Governador do Estado de Alagoas, Dou tor Geraldo Bulhões Barros, licença para ausentar-se do País, no período compreendido entre 10 e 30 do mês de outubro do corrente ano.
 
 **Art. 22** - Este Decreto Legislativo entrará em vigor na data de ' sua publicação. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 07 de Outubro de 1993. BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ' ALAGOAS, em Maceió, 07 de Outubro de 1993. Dr. ENIO BARBOSA LIMA Diretor-Geral

@@ -17,7 +17,7 @@ J9ftlffico para 05 devidos fins, que esta
 
 LEI COMPLEMENTA~ fo i publicada no OOE
 
-ESTADO DA PARAÍBA !>4es!~ oay,Ja.-f-~­ VsQJ.ili\_. . ~~ ~ -G-e..;;ré-n-cicl Exe<.:utiv3 de Registro de Atos Legislacào da casa Civil do Governadoc. COMPLEMENTAR N9 03/90 07 de maio de 1990
+ESTADO DA PARAÍBA !>4es!~ oay,Ja.-f-~- VsQJ.ili\_. . ~~ ~ -G-e..;;ré-n-cicl Exe<.:utiv3 de Registro de Atos Legislacào da casa Civil do Governadoc. COMPLEMENTAR N9 03/90 07 de maio de 1990
 
 Mo di fica , suprime e acrescenta dis p o - sitivos à Lei Complementar n9 28 , de 06 de julho de 1 982 ( Lei Orgânica do Ministéri o PÚ blico ) e dá outras providências .
 
@@ -39,13 +39,13 @@ Art . 27 - Encer r adas as inscrições para o concurso de :....:.\_gr es so , a
 
 I - Como Curador do Meio Ambiente , do -~~7""~· do r, do Patrimônio Público, dos bens e direitos de valor ar r estético, histórico, turístico e paisagístico e também da - ~zaç ão social , costumes, crenças e tradições das populações
 
-a) instaurar , mediante portaria, o in- quérito civ il ;
+a) instaurar , mediante portaria, o inquérito civ il ;
 
-b) requisitar funcionários e instrumen- tos necessários à elaboração do in- quérito civi l ;
+b) requisitar funcionários e instrumentos necessários à elaboração do inquérito civi l ;
 
 c) requisita r, de quaisquer orgaos ou . entidades , informações e documentos necessários à instrução do inquérito civil ;
 
-d) ter participação efetiva nos Conse- lhos dos órgãos e entidades destina - das a defender os objetivos das Cu- radorias de que fala este inciso.
+d) ter participação efetiva nos Conselhos dos órgãos e entidades destina - das a defender os objetivos das Curadorias de que fala este inciso.
 
 XII - exercer o controle externo da ati - \_2 - e p ol icial, mediante requisição de relatório mensal dos tra- s da policia judiciária € conhecimento imediato de qualquer por ela efetuada , além da obtenção me~sal da escala de ser- -o pessoal das Delegacias.
 
@@ -65,9 +65,9 @@ Art . 49 - Deferidas as inscrições, o Conselho s:-J:p e rior do Ministério Pi
 
 Art. 51
 
-§ 4? - A prova de tribuna constará de sus- =entação oral 1 com duração de 15 (q uinze ) minutos, sobre tema de ~ r eito Penal ou Direito Processual Penal , adequada tal sustenta- ção às peculiaridades do Jiiri Popular .
+§ 4? - A prova de tribuna constará de sus- =entação oral 1 com duração de 15 (q uinze ) minutos, sobre tema de ~ r eito Penal ou Direito Processual Penal , adequada tal sustentação às peculiaridades do Jiiri Popular .
 
-**Art. 54** - Apreciada a regularidade do concur- so , o Conselho Superior do Ministério Piiblico o homologará.
+**Art. 54** - Apreciada a regularidade do concurso , o Conselho Superior do Ministério Piiblico o homologará.
 
 **Art. 55** - O prazo de validade do concurso e e 02 (dois) anos 1 contados de sua homologação pelo Conselho Supe- ~i or do Ministério Piiblico 1 prorrogável por um ano, a critério do \_ r o curador Geral de Justiça .
 
@@ -75,7 +75,7 @@ Art. 51
 
 § 1? - A escolha para promoçao , remoçao e - e sso por merecimento é feita em sessao e escrutínio secretos , com ~ p resença de dois terços (2/3) dos membros do Conselho Superior -:.o Ministério Público, em lista triplice , obedecendo nesta a elas =~f icação dos candidatos pela ordem decrescente de votos.
 
-**§ 29** - Para cada vaga destinada ao preen- promoçao ou remoção , publicar- se-á edital de vacan- no Diário da Justiça, com o prazo de 10 (dez) dias 1 a contar ~~i.mei ra publicação.
+**§ 29** - Para cada vaga destinada ao preen- promoçao ou remoção , publicar-se-á edital de vacan- no Diário da Justiça, com o prazo de 10 (dez) dias 1 a contar ~~i.mei ra publicação.
 
 **§ 59** - Sob pena de nulidade do respectivo somente pode ser indicado por merecimento o membro do Minis- PÚb lico que , comprovadamente , residir na sede da Comarca , autorização do Procurador Geral de Justiça ou a con- d e estar exercendo funções não estranhas a seus misteres .
 

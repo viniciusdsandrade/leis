@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º 5 .119 , de 14 de dezemb ro de 19 88
 
-ESTIMA A RECEITA E FIXA A DESPESA DO OR ÇAMENTO PROGRAMA DO ESTADO PARA O EXER- CICIO FINANCEIRO DE 1989.
+ESTIMA A RECEITA E FIXA A DESPESA DO OR ÇAMENTO PROGRAMA DO ESTADO PARA O EXERCICIO FINANCEIRO DE 1989.
 
 O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Orçame nto Geral do Estado para o exerci cio fi- nancei ro de 1989, compos to pelas Receit as e Despes as do Tesour o Estadu al e das Entida des da Admin istraçã o Direta Descen traliza da, Indire ta e Fund~ ções institu idas pelo Poder Público estima a Receita em CZ$ ....... •..... 974.15 5.300.0 00,00 (novec entos e setenta e quatro bilhõe s, cento e cin - quenta e cinco milhõe s e trezen tos mil cruzad os), e fixa a Despes a em igual valor.
+**Art. 19** - O Orçame nto Geral do Estado para o exerci cio financei ro de 1989, compos to pelas Receit as e Despes as do Tesour o Estadu al e das Entida des da Admin istraçã o Direta Descen traliza da, Indire ta e Fund~ ções institu idas pelo Poder Público estima a Receita em CZ$ ....... •..... 974.15 5.300.0 00,00 (novec entos e setenta e quatro bilhõe s, cento e cin - quenta e cinco milhõe s e trezen tos mil cruzad os), e fixa a Despes a em igual valor.
 
 **Art. 29** - A Receita será realiza da median te a Arreca dação dos Tribut os e de Outras Receit as Corren tes e de Capita l, na forma da Le- gislaçã o vigent e, discrim inada no Anexo I, com o seguin te desdob rament o:
 
@@ -43,13 +43,13 @@ KJILICADó NO D. OFICIAL Df'~T:\ DAT A l!m 4f"" .L4i\_\_/ i9"'. n'
 
 Operações de Crédito Internas 121.561.300 Operações de Crédito Externas 40.627.000 Alienação de Bens 224.200
 
-1.2 - RECEITA DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EX- CLUÍDAS AS TRANSFER~NCIAS DO TESOURO)
+1.2 - RECEITA DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EXCLUÍDAS AS TRANSFER~NCIAS DO TESOURO)
 
 RECEITAS CORRENTES 162.091.900 RECEITAS DE CAPITAL 427.751.400 589.843.300
 
 TOTAL GERAL 974.155.300
 
-**Art. 39** - A despesa será realizada observando o se- guinte desdobramento por Categorias Econômicas, Poder e órgãos.
+**Art. 39** - A despesa será realizada observando o seguinte desdobramento por Categorias Econômicas, Poder e órgãos.
 
 1. DESPESA Em: Cz$ 1.000
 
@@ -57,7 +57,7 @@ TOTAL GERAL 974.155.300
 
 (a) RECURSOS DO TESOURO 384.312.000 DESPESAS CORRENTES 172.027.538 DESPESAS DE CAPITAL 203.539.200 RESERVA DE CONTIG-ENCIA 8.745.262
 
-(b) RECURSOS PRÓPRIOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRA- LIZADA, INDIRETA E FUNDAÇÕES (EXCLUIDAS AS TRANSFER~NCIAS DO TESOURO) 589.843.300
+(b) RECURSOS PRÓPRIOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EXCLUIDAS AS TRANSFER~NCIAS DO TESOURO) 589.843.300
 
 TOTAL GERAL 974.155.300
 
@@ -73,7 +73,7 @@ Assembléia Legislativa 6.452.415 Tribunal de Contas 4.032.759
 
 1.2.3 PODER EXECUTIVO 295.175.999
 
-Auditoria Geral do Estado 254.400 Gabinete Civil 2.202.400 Gabinete Militar 62.000 Gabinete do Planejamento e Ação Governamental 1.124.200 Policia Militar da Paraiba 12.126.000 Procuradoria Geral do Estado 754.200 Procuradoria Geral da Justiça 4.032.759 Procuradoria de Assistência Judiciária 1.200.400 Secretaria da Administração 1.943.200 Secretaria das Finanças 7.556.600 Secretaria da Agricultura, Irrigação e Abastecimento 9.176.200 Secretaria de Educação e Cultura 34.294.600 Secretaria da Industria e Comércio e Turismo 1.659.000 Secretaria da Justiça 1.477.200 Secretaria da Saúde 28.367.400 Secretaria da Segurança Pública 3.947.040 Secretaria do Trabalho e Serviços Sociais 1.818.900 Secretaria dos Transwortes e Obras 89.187.800 Secretaria do Desenvolvimen- to Urbano e Regional 82.835.300 Fundo de Desenvolvimento do Estado 6.593.500 Projeto Nordeste 4. 562.900
+Auditoria Geral do Estado 254.400 Gabinete Civil 2.202.400 Gabinete Militar 62.000 Gabinete do Planejamento e Ação Governamental 1.124.200 Policia Militar da Paraiba 12.126.000 Procuradoria Geral do Estado 754.200 Procuradoria Geral da Justiça 4.032.759 Procuradoria de Assistência Judiciária 1.200.400 Secretaria da Administração 1.943.200 Secretaria das Finanças 7.556.600 Secretaria da Agricultura, Irrigação e Abastecimento 9.176.200 Secretaria de Educação e Cultura 34.294.600 Secretaria da Industria e Comércio e Turismo 1.659.000 Secretaria da Justiça 1.477.200 Secretaria da Saúde 28.367.400 Secretaria da Segurança Pública 3.947.040 Secretaria do Trabalho e Serviços Sociais 1.818.900 Secretaria dos Transwortes e Obras 89.187.800 Secretaria do Desenvolvimento Urbano e Regional 82.835.300 Fundo de Desenvolvimento do Estado 6.593.500 Projeto Nordeste 4. 562.900
 
 1.2.4 - OUTROS ENCARGOS 63.453.150
 
@@ -87,7 +87,7 @@ Reserva de Contigência 8.745.262
 
 TOTAL 384.312.000
 
-1.3 - PROGRAMAÇÃO Â CONTA DE RECURSOS PRÓPRIOS DOS ÓRGÃOS DA ADMINIS- TRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EXCLUÍDAS AS TRANSFER~NCIAS DO TESOURO) 589.843.300
+1.3 - PROGRAMAÇÃO Â CONTA DE RECURSOS PRÓPRIOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA, INDIRETA E FUNDAÇÕES (EXCLUÍDAS AS TRANSFER~NCIAS DO TESOURO) 589.843.300
 
 TOTAL 974.155.300
 
@@ -95,7 +95,7 @@ TOTAL 974.155.300
 
 **Art. 49** - Durante a execuçao orçamentária ,fica o Poder Executivo autorizado a abrir créditos suplementare s até o limite de 25% (vinte e cinco por cento) da Despesa fixada nesta Lei para reforçar dotações que se tornarem insuficiente s.
 
-**§ 19** - Serão suplementado s pelo valor do excesso de arrecadação , conforme definido no § 39, do artigo 43, da Lei Fe- deral n9 4.320, de 17 de março de 1964, as dotações que correspondem à aplicação do produto de receitas vinculadas, derivadas de Transfe- rências, contribuiçõe s Federais e outras da mesma natureza, não one- rando estas suplementaçõ es o limite fixado neste artigo.
+**§ 19** - Serão suplementado s pelo valor do excesso de arrecadação , conforme definido no § 39, do artigo 43, da Lei Federal n9 4.320, de 17 de março de 1964, as dotações que correspondem à aplicação do produto de receitas vinculadas, derivadas de Transferências, contribuiçõe s Federais e outras da mesma natureza, não onerando estas suplementaçõ es o limite fixado neste artigo.
 
 **§ 29** -Também nao oneram o limite fixado neste artigo, créditos adicionais, destinados a suprir insuficiência s das dotações referentes a despesa com o pagamento da dívida pública estadual e as referentes a precatórias Judiciais.
 
@@ -107,7 +107,7 @@ I - Designar órgãos centrais para movimenta r dotações atribuida s às unida
 
 II - Realizar operações de Crédito por antecipaç ão da Receita até o limite de 25% (vinte e cinco por cento) da Receita total estimada nesta Lei, conforme o artigo 46, da Constituiç ão do Estado;
 
-III - Remanejar , redimensi onar ou reprogram ar a dis- tribuição de recursos previstos , em função de alteraçõe s estrutura is decorrent es de reorganiza ção, reforma ou moderniza ção administr ativa, desde que não haja aumento da despesa fixada nesta Lei.
+III - Remanejar , redimensi onar ou reprogram ar a distribuição de recursos previstos , em função de alteraçõe s estrutura is decorrent es de reorganiza ção, reforma ou moderniza ção administr ativa, desde que não haja aumento da despesa fixada nesta Lei.
 
 IV - Promover as medidas necessári as para ajustar os dispéndio s ao efetivo comportam ento da Receita.
 

@@ -45,7 +45,7 @@ Saude do servidor. desde ofertado por operadora devidamente regi strada junto à
 
 **§3°** O auxílio-saúde ser<Í devido aos beneficiários a partir do mês de s"I,'mbro de 2010, corrend o os dispêndios daí decorrentes à conta de dotação orçamentária ri ,aela no orçamelllo do Tribuna l de Contas do Estado para o exercício em curso.
 
-ArL 6° A nualmente. o Tribunal fará constar na proposta de or,amento que ell,':lminhar ao órgão responsável pela consol idação do O rçamento Geral do Estado. d"lilçães orçamentárias em montante sufi ciente para cobertura das verbas indenizatórias jJ' ç':istas nesta Lei.
+ArL 6° A nualmente. o Tribunal fará constar na proposta de or,amento que ell,':lminhar ao órgão responsável pela consol idação do O rçamento Geral do Estado. d"lilçães orçamentárias em montante suficiente para cobertura das verbas indenizatórias jJ' ç':istas nesta Lei.
 
 ArL 7" Enquanto não editadas as Resoluções referidas no art. 3". os atos 1l"l"I nativos atualmente vigentes no âmbi to do Tribunal de Contas do Estado da Paraíha. n :1crentes ao pagamento de verbas indenizatórias. têm plena eficácia. revogando-sc as chl'osições em contrário.
 

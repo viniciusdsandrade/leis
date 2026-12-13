@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Estabelece a Lei Orgân
 fonte: "https://sapl.saomigueldoiguacu.pr.leg.br/norma/4"
 fonte_texto: "https://sapl.saomigueldoiguacu.pr.leg.br/media/sapl/public/normajuridica/2010/4/lei_organica_municipal.pdf"
 sha256_fonte: "c0991a9abf47820144f176a59878a8d50392d8db14082d4d8474b59dd8bdc085"
-sha256_texto: "2215b74e64a801436403d7184d8d5e0a66ec3bfe10169cc4420e53144d1b72ef"
+sha256_texto: "8bf5a3a874f734ffbad04d8dafb003c1f6b8d00fad66d83af02b07bab21d2c17"
 baixado_em: "2026-10-15"
 ---
 
@@ -138,7 +138,7 @@ XV - quanto aos estabelecimentos industriais, comerciais e de prestação de ser
 
 a) conceder ou renovar a licença para sua abertura e funcionamento;
 
-b) revogar a licença daqueles cujas atividades se tornarem prejudiciais à saúde, higiene, e ao bem- estar, recreação, sossego público e aos bons costumes;
+b) revogar a licença daqueles cujas atividades se tornarem prejudiciais à saúde, higiene, e ao bem-estar, recreação, sossego público e aos bons costumes;
 
 c) promover o fechamento daqueles que funcionarem sem licença, ou depois de sua revogação;
 
@@ -1066,7 +1066,7 @@ Lei de iniciativa de Câmara Municipal, em uma legislatura para vigorar na subse
 
 **§ 1º** Ao prestar compromisso, a cada início de ano e ao deixar o cargo, o Prefeito apresentará declaração dos seus bens à Câmara Municipal.
 
-**§ 2º** Na Sessão Especial de Posse, perante a Câmara, o Prefeito prestará o seguinte compromisso: PROMETO DEFENDER E CUMPRIR A CONSTITUIÇÃO DA REPUBLICA FEDERATIVA DO BRASIL, A CONSTITUIÇÃO DO ESTADO DO PARANÁ E A LEI ORGÂNICA
+**§ 2º** Na Sessão Especial de Posse, perante a Câmara, o Prefeito prestará o seguinte compromisso: "PROMETO DEFENDER E CUMPRIR A CONSTITUIÇÃO DA REPUBLICA FEDERATIVA DO BRASIL, A CONSTITUIÇÃO DO ESTADO DO PARANÁ E A LEI ORGÂNICA
 
 MUNICIPAL, OBSERVAR AS LEIS, PROMOVER O BEM GERAL DO MUNICÍPIO DE SÃO MIGUEL DO IGUAÇU E DESEMPENHAR COM LEALDADE E PATRIOTISMO, AS FUNÇÕES DO MEU CARGO”.
 
@@ -1078,7 +1078,7 @@ MUNICIPAL, OBSERVAR AS LEIS, PROMOVER O BEM GERAL DO MUNICÍPIO DE SÃO MIGUEL D
 
 **Art. 82.** O foro para julgamento do Prefeito será o Tribunal de Justiça.
 
-**Art. 83.** Quando ocorrer a vacância dos cargos de Prefeito e Vice-Prefeito, na forma da Lei, proceder- se-á a eleição, salvo quando faltarem menos de quinze meses para o término do mandato, hipótese que assumirá a chefia do Executivo, o Presidente da Câmara Municipal ou sucessor na forma da Lei.
+**Art. 83.** Quando ocorrer a vacância dos cargos de Prefeito e Vice-Prefeito, na forma da Lei, proceder-se-á a eleição, salvo quando faltarem menos de quinze meses para o término do mandato, hipótese que assumirá a chefia do Executivo, o Presidente da Câmara Municipal ou sucessor na forma da Lei.
 
 **Art. 84.** O Prefeito e o Vice-Prefeito, sem autorização legislativa, e sob pena de perda do cargo, não poderão se afastar:
 
@@ -2246,7 +2246,7 @@ III – o projeto de lei que trata da Lei Orçamentária Anual será encaminhado
 
 **Art. 212.** O município estimulará e apoiará o desenvolvimento de programas voltados ao esclarecimento sobre os malefícios das substâncias capazes de gerar dependências físicas ou psíquicas ao organismo humano.
 
-**Art. 213.** Os recursos recebidos pelo município, a título de compensação financeira, serão aplicados para investimentos em obras de saneamento básico, reflorestamento, conservação e recuperação de meio- ambiente, agroindustrialização comunitária, desenvolvimento turístico urbano e rural, educação, cultura, desporto, saúde e assistência social e na recomposição de ligações rodoviárias destruídas por braços do reservatório da ITAIPU-BINACIONAL.
+**Art. 213.** Os recursos recebidos pelo município, a título de compensação financeira, serão aplicados para investimentos em obras de saneamento básico, reflorestamento, conservação e recuperação de meio-ambiente, agroindustrialização comunitária, desenvolvimento turístico urbano e rural, educação, cultura, desporto, saúde e assistência social e na recomposição de ligações rodoviárias destruídas por braços do reservatório da ITAIPU-BINACIONAL.
 
 **§ 1º** O Município preferencialmente aplicará, de forma setorizada, os recursos mencionados neste artigo, nas comunidades diretamente atingidas pelo reservatório da ITAIPU-BINACIONAL, e nas comunidades indígenas existentes no município.
 

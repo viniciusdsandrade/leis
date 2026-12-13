@@ -7,11 +7,11 @@ data: "1992-02-17"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 2691/1991 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_1_19920217_1.html\" target=\"_blank\" >Norma_1_19920217_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 2691/1991 Norma_1_19920217_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_1_19920217_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26346"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2001.pdf"
 sha256_fonte: "e45b936213706f45624faead92e3089252d47caa1a4358de17ed9c501472e552"
-sha256_texto: "da5b79d133b22051152b43cef7bd934ed26019ccbb5af5009e1385e7f04ea576"
+sha256_texto: "cf86183f2fce8acb30f33231da19bb9979ba5b29c0b2c9cdcfd04e758f68dd27"
 baixado_em: "2026-10-28"
 ---
 
@@ -39,11 +39,11 @@ DIA... -
 
 A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o paragrafo 2º do artigo 73 da Lei Orga-
 
-nica do Município de Porto Alegre, promulga a seguinte Emenda à Lei Or- ganica:
+nica do Município de Porto Alegre, promulga a seguinte Emenda à Lei Organica:
 
 EMENDA À LEI ORGÂNICA Nº 01
 
-**Art. 1º.** Modifica o Art. 121, 5 6º, inciso III, da Lei Orga- nica do Município, relativo ao Projeto de Lei de Diretrizes Orçament à- rias, que passa a ter a seguinte redação:
+**Art. 1º.** Modifica o Art. 121, 5 6º, inciso III, da Lei Organica do Município, relativo ao Projeto de Lei de Diretrizes Orçament à- rias, que passa a ter a seguinte redação:
 
 "Art. 121. ... 5 6º. “eo
 
@@ -51,7 +51,7 @@ III - O Projeto de Lei de Diretrizes Orçamentárias ate 1º de junho de cada an
 
 $7º. ... HI - O Projeto de Lei de Diretrizes Orçamentárias atê 75
 
-(setenta e cinco) dias corridos apos a data de seu encaminhamento à Ca- mara Municipal."
+(setenta e cinco) dias corridos apos a data de seu encaminhamento à Camara Municipal."
 
 **Art. 2º.** Esta Emenda à Lei Organica entra em vigor na data de sua publicação.
 

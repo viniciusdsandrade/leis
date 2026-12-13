@@ -17,21 +17,21 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-LEI COMPLEMENTAR N° 25, DE 1° dezembro DE 1981 Institui o regime jurídico dos servidores em caráter temporário e dá ou- tras providências.
+LEI COMPLEMENTAR N° 25, DE 1° dezembro DE 1981 Institui o regime jurídico dos servidores em caráter temporário e dá outras providências.
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo Decreta e eu sanciono a seguinte Lei: CAPITULO I Disposições Preliminares
 
-**Art. 1°** - A partir da vigência desta lei, e na forme do disposto no art. 67, § 1º da Constituição do Estado, o Serviço Ci- vil da Administração Direta Centralizada do Poder Executivo compreen- dera os seguintes Quadros:
+**Art. 1°** - A partir da vigência desta lei, e na forme do disposto no art. 67, § 1º da Constituição do Estado, o Serviço Civil da Administração Direta Centralizada do Poder Executivo compreendera os seguintes Quadros:
 
-I - PERMANENTE, regido pelo Estatuto dos Funcionários Públicos Civis do Estado e constituído dos atuais cargos de provimen- to efetivo e em comissão;
+I - PERMANENTE, regido pelo Estatuto dos Funcionários Públicos Civis do Estado e constituído dos atuais cargos de provimento efetivo e em comissão;
 
-II - ESPECIAL, regido pelas disposições desta lei e constituído por funções de natureza permanente, transitória e especi- alizada.
+II - ESPECIAL, regido pelas disposições desta lei e constituído por funções de natureza permanente, transitória e especializada.
 
 **Art. 2°** - Integrarão o Quadro Permanente os atuais ser vidores nomeados em caráter efetivo ou em comissão e os que tenham ad quirido estabilidade por disposição constitucional ou em virtude de
 
 lei especial.
 
-**Art. 3º** - O Quadro Especial será integrado pelos ser- vidores admitidos na forma desta 1e1 hil
+**Art. 3º** - O Quadro Especial será integrado pelos servidores admitidos na forma desta 1e1 hil
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 30/ 12 / 1981 Aguedes FALAÇADO NO I OFICIAL DESTA DATA 1061 0/ / 1982 Apredes
 
@@ -41,17 +41,17 @@ f1.2.
 
 **Art. 5º** - Por função de natureza transitória, en tende-se aquela que visa a atender a execução de determinada obra, serviços de campo ou trabalhos rurais.
 
-**Art. 6º** - Função especializada é a que corres- ponde ao desempenho de atividade de assessoramento superior. CAPITULO II Da Admissão
+**Art. 6º** - Função especializada é a que corresponde ao desempenho de atividade de assessoramento superior. CAPITULO II Da Admissão
 
-**Art. 7º** - A admissão de servidores para as fun- ções do Quadro Especial será feita por contrato administrativo ou trabalhista, assinado pelo Chefe do Poder Executivo, mediante pro posta, devidamente justificada, do Secretário de Estado. em cuja área a admissão se faça indispensável, o qual também referendará o ato. Parágrafo Onico - Da proposta constarão, neces- sariamente, nome do candidato, função em que será admitido e mi- nuta do contrato que, depois de assinado, será remetido à Secre- taria da Administração, para efeito de publicação e posse.
+**Art. 7º** - A admissão de servidores para as funções do Quadro Especial será feita por contrato administrativo ou trabalhista, assinado pelo Chefe do Poder Executivo, mediante pro posta, devidamente justificada, do Secretário de Estado. em cuja área a admissão se faça indispensável, o qual também referendará o ato. Parágrafo Onico - Da proposta constarão, necessariamente, nome do candidato, função em que será admitido e minuta do contrato que, depois de assinado, será remetido à Secretaria da Administração, para efeito de publicação e posse.
 
-**Art. 8°** - É vedada a admissão para funções pre vistas nesta lei, quando houver cargo vago correspondente à fun- ção e candidatos aprovados em concurso com prazo de validade não extinto.
+**Art. 8°** - É vedada a admissão para funções pre vistas nesta lei, quando houver cargo vago correspondente à função e candidatos aprovados em concurso com prazo de validade não extinto.
 
 **Art. 98** - Para a admissão, que só poderá Ser feita com a existência de recursos orçamentários próprios, serão exigidos os seguintes documentos:
 
 I - prova de nacionalidade brasileira;
 
-II - prova de estar em dia com as obrigações re- lativas ao serviço militar;
+II - prova de estar em dia com as obrigações relativas ao serviço militar;
 
 III - prova de estar em gozo dos direitos políticos;
 
@@ -59,7 +59,7 @@ f1.3.
 
 IV - prova de boa conduta;
 
-V - títulos específicos ou profissionais que comprovem a habilitação para o desempenho de função técnica, re conhecidamente especializada. Parágrafo Unico - Quando se tratar de contra- to de estrangeiro, serão dispensados os requisitos constantes dos incisos I a III, se o estrangeiro for residente no País, e os dos incisos I a V, se não residente. CAPITULO III Do Exercício
+V - títulos específicos ou profissionais que comprovem a habilitação para o desempenho de função técnica, re conhecidamente especializada. Parágrafo Unico - Quando se tratar de contrato de estrangeiro, serão dispensados os requisitos constantes dos incisos I a III, se o estrangeiro for residente no País, e os dos incisos I a V, se não residente. CAPITULO III Do Exercício
 
 **Art. 10** - O servidor admitido deverá assumir o exercício no prazo improrrogável de trinta (30) dias.
 
@@ -69,7 +69,7 @@ V - títulos específicos ou profissionais que comprovem a habilitação para o 
 
 **Art. 11** - Ao assumir o exercício, o servidor deverá apresentar certificado de sanidade e capacidade física fornecido por órgão médico oficial.
 
-**Art. 12** - Aplicam-se aos servidores regidos por esta lei as disposições vigentes para os funcionários pú- blicos civis do Estado, relativas a horário e ponto, salvo cláu sula contratual, no caso de servidores admitidos para função de que trata o art. 6º. CAPITULO IV Dos Direitos e Vantagens em Geral pers
+**Art. 12** - Aplicam-se aos servidores regidos por esta lei as disposições vigentes para os funcionários públicos civis do Estado, relativas a horário e ponto, salvo cláu sula contratual, no caso de servidores admitidos para função de que trata o art. 6º. CAPITULO IV Dos Direitos e Vantagens em Geral pers
 
 ##### SEÇÃO I
 
@@ -81,15 +81,15 @@ Do Salário e Vantagens de Ordem Pecuniaria
 
 **Art. 14** - O servidor perdera o salário do dia quando não comparecer ao serviço, salvo o caso de faltas abona das •
 
-**§ 1º** - Poderão ser abonadas, atê o máximo de seis (6), por ano, não excedendo a uma, por mês, as faltas mo- tivadas por moléstia comprovada mediante apresentação de ates- tado médico, no primeiro dia em que comparecer ao serviço.
+**§ 1º** - Poderão ser abonadas, atê o máximo de seis (6), por ano, não excedendo a uma, por mês, as faltas motivadas por moléstia comprovada mediante apresentação de atestado médico, no primeiro dia em que comparecer ao serviço.
 
-**§ 2°** - No caso de faltas sucessivas, justifi- cadas ou injustificadas, os dias intercalados - domingos, fe- riados e aqueles em que não haja expediente - serão computados, exclusivamente, para efeito de desconto do salário.
+**§ 2°** - No caso de faltas sucessivas, justificadas ou injustificadas, os dias intercalados - domingos, feriados e aqueles em que não haja expediente - serão computados, exclusivamente, para efeito de desconto do salário.
 
-**Art. 15** - O servidor perderá um terço (1/3) do salario do dia quando comparecer ao serviço dentro da hora se- guinte à marcada para o início do expediente ou quando dele se retirar dentro da última hora.
+**Art. 15** - O servidor perderá um terço (1/3) do salario do dia quando comparecer ao serviço dentro da hora seguinte à marcada para o início do expediente ou quando dele se retirar dentro da última hora.
 
-**Art. 16** - Aplicam-se aos servidores regidos por esta lei as disposições vigentes para os funcionários pú- blicos civis do Estado, relativas a adicional por tempo de ser viço extraordinário, representação, participação em órgão de deliberação coletiva, diárias, ajudas de custo, salário-família e auxilio funeral. Parágrafo Onico - Ao servidor que pagar ou re ceber em moeda corrente poderá ser concedida gratificação, nas mesmas bases e condições da atribuída aos funcionários públicos.
+**Art. 16** - Aplicam-se aos servidores regidos por esta lei as disposições vigentes para os funcionários públicos civis do Estado, relativas a adicional por tempo de ser viço extraordinário, representação, participação em órgão de deliberação coletiva, diárias, ajudas de custo, salário-família e auxilio funeral. Parágrafo Onico - Ao servidor que pagar ou re ceber em moeda corrente poderá ser concedida gratificação, nas mesmas bases e condições da atribuída aos funcionários públicos.
 
-**Art. 17** - O Estado assegurará ao servidor o direito ao pleno ressarcimento de danos e prejuizos, decorren- tes de acidentes no trabalho, do exercício de determinadas zo- nas ou locais e da execução de trabalho especial, com risco de - vida ou saude.
+**Art. 17** - O Estado assegurará ao servidor o direito ao pleno ressarcimento de danos e prejuizos, decorrentes de acidentes no trabalho, do exercício de determinadas zonas ou locais e da execução de trabalho especial, com risco de - vida ou saude.
 
 fl.5.
 
@@ -111,7 +111,7 @@ V - compulsoriamente, como medida profilatica;
 
 VI - para a servidora gestante.
 
-**Art. 20** - Aplicam-se às licenças a que se refe- re o artigo anterior as normas a elas pertinentes contidas na legislação em vigor para os funcionarios públicos estaduais.
+**Art. 20** - Aplicam-se às licenças a que se refere o artigo anterior as normas a elas pertinentes contidas na legislação em vigor para os funcionarios públicos estaduais.
 
 ##### SEÇÃO III Da Aposentadoria
 
@@ -133,13 +133,13 @@ rio, com proventos integrais.
 
 **Art. 24** - A aposentadoria prevista no inciso II do art. 22 só será concedida após a comprovação da invalidez do servidor, mediante inspeção de saúde realizada por junta médica oficial.
 
-**Art. 25** - Aposentado o servidor, os proventos se rão integrais no caso da aposentadoria voluntária ou por invali dez comprovada e proporcional, no caso da aposentadoria compulsó ria. Parágrafo Onico - Na aposentadoria compulsória, os proventos serão calculados nas mesmas bases e proporções vi- gentes para os funcionários públicos.
+**Art. 25** - Aposentado o servidor, os proventos se rão integrais no caso da aposentadoria voluntária ou por invali dez comprovada e proporcional, no caso da aposentadoria compulsó ria. Parágrafo Onico - Na aposentadoria compulsória, os proventos serão calculados nas mesmas bases e proporções vigentes para os funcionários públicos.
 
 **Art. 26** - Para efeito de aposentadoria compulsó ria, sera contado o tempo de licença para tratamento de saúde.
 
 ##### SEÇÃO IV Da Reversão
 
-**Art. 27** - Dar-se-a reversão do servidor aposen- tado por invalidez, quando insubsistentes os motivos determinan tes da aposentadoria.
+**Art. 27** - Dar-se-a reversão do servidor aposentado por invalidez, quando insubsistentes os motivos determinan tes da aposentadoria.
 
 **§ 1º** - A reversão só poderá efetivar-se quando, em inspeção médica, ficar comprovada a capacidade para o exerci cio da função.
 
@@ -155,23 +155,23 @@ I - a pedido;
 
 II - no caso da criação do cargo correspondente, a partir da data do exercício do seu titular;
 
-III - quando o servidor não corresponder ou in- correr em responsabilidade disciplinar.
+III - quando o servidor não corresponder ou incorrer em responsabilidade disciplinar.
 
-**§ 1º** - Aplicar-se-á ao servidor a dispensa, a bem do serviço público, nos mesmos casos em que, ao funcioná- rio, seja aplicada a demissão agravada.
+**§ 1º** - Aplicar-se-á ao servidor a dispensa, a bem do serviço público, nos mesmos casos em que, ao funcionário, seja aplicada a demissão agravada.
 
 **§ 2º** - A dispensa de caráter disciplinar será sempre motivada.
 
 **Art. 29** - Será aplicada a pena de dispensa:
 
-I - por abandono de função, quando o servidor ausentar-se do serviço por mais de quinze (15) dias consecuti- vos ;
+I - por abandono de função, quando o servidor ausentar-se do serviço por mais de quinze (15) dias consecutivos ;
 
-II - quando o servidor faltar, sem causa justi- ficável, por mais de trinta (30) dias interpolados, durante o ano.
+II - quando o servidor faltar, sem causa justificável, por mais de trinta (30) dias interpolados, durante o ano.
 
-**Art. 30** - Compete ao Governador do Estado dis- pensar o servidor, podendo, no caso do inciso I do art. 28, de legar essa atribuição a outra autoridade.
+**Art. 30** - Compete ao Governador do Estado dispensar o servidor, podendo, no caso do inciso I do art. 28, de legar essa atribuição a outra autoridade.
 
-**Art. 31** - A dispensa, nos casos previstos no inciso III do art. 28, será precedida de notificação ao servi- dor, para que se defenda no prazo de dez (10) dias.
+**Art. 31** - A dispensa, nos casos previstos no inciso III do art. 28, será precedida de notificação ao servidor, para que se defenda no prazo de dez (10) dias.
 
-**§ 1º** - A competência para proceder à notifica- ção é da autoridade responsável pelo órgão, de ofício ou em fa ce de proposta do chefe imediato do servidor.
+**§ 1º** - A competência para proceder à notificação é da autoridade responsável pelo órgão, de ofício ou em fa ce de proposta do chefe imediato do servidor.
 
 **§ 2º** - Não sendo encontrado o servidor, a noti ficação de que trata este artigo será feita mediante edital pu
 
@@ -181,13 +181,13 @@ f1.8. blicado, por três (03) vezes, no órgão oficial.
 
 **§ 1°** - Quando, em consequência das alegações do servidor, se fizerem necessárias novas diligências para o esclarecimento dos fatos, a autoridade competente determinará a sua realização, fixando o respectivo prazo e designando um funcionário para se desincumbir daquela tarefa.
 
-**§ 2°** - Na hipótese do parágrafo anterior, a autoridade competente mandará dar vista do processo ao servi- dor, a fim de que, dentro do prazo de (10) dias, se manifeste sobre os novos elementos coligidos.
+**§ 2°** - Na hipótese do parágrafo anterior, a autoridade competente mandará dar vista do processo ao servidor, a fim de que, dentro do prazo de (10) dias, se manifeste sobre os novos elementos coligidos.
 
 **§ 3°** - A autoridade competente, à vista dos elementos constantes do processo, fará relatório do ocorrido, submetendo os autos ao Secretário de Estado, para julgamento.
 
 **Art. 33** - No caso de abandono de função, a de fesa cingir-se-á aos motivos de força maior ou a coação ilegal.
 
-**Art. 34** - Quando ao servidor se imputa crime ou contravenção penal, praticado na esfera administrativa, o fato sera comunicado à autoridade policial para que se instau re, simultaneamente, o competente inquérito. Parágrafo Onico - Quando se tratar de crime ou contravenção penal praticado fora da esfera administrativa, a autoridade policial dará ciência dele à autoridade adminis- trativa. CAPITULO VI Disposições Finais
+**Art. 34** - Quando ao servidor se imputa crime ou contravenção penal, praticado na esfera administrativa, o fato sera comunicado à autoridade policial para que se instau re, simultaneamente, o competente inquérito. Parágrafo Onico - Quando se tratar de crime ou contravenção penal praticado fora da esfera administrativa, a autoridade policial dará ciência dele à autoridade administrativa. CAPITULO VI Disposições Finais
 
 **Art. 35** - Os servidores regidos por esta Lei, serão contribuintes obrigatórios do Instituto de Previdência do Estado da Paraíba (IPEP), nas mesmas bases e condições que estão sujeitos os funcionários públicos, fazendo jus a idênticos benefícios a estes concedidos.
 
@@ -197,15 +197,15 @@ f1.8. blicado, por três (03) vezes, no órgão oficial.
 
 mesmos deveres e às mesmas proibições, assim como ao regime de responsabilidade e às mesmas penas disciplinares de repreensão, suspensão e multa, vigentes para o funcionário público civil do Estado.
 
-**Art. 37** - O servidor deverá exercer as atribui ções pertinentes às funções para as quais foi admitido, ficando proibido de desempenhar tarefas que se constituem em desvio de função, responsabilizado o funcionário que der causa a tal ir- regularidade.
+**Art. 37** - O servidor deverá exercer as atribui ções pertinentes às funções para as quais foi admitido, ficando proibido de desempenhar tarefas que se constituem em desvio de função, responsabilizado o funcionário que der causa a tal irregularidade.
 
-**Art. 38** - Ficam excluídos do regime desta lei os servidores da Administração Direta admitidos pela Consolida- ção das Leis do Trabalho, salvo em relação à aposentadoria pe- los cofres do Estado, para os contribuintes do Instituto de Pre vidência do Estado da Paraíba (IPEP).
+**Art. 38** - Ficam excluídos do regime desta lei os servidores da Administração Direta admitidos pela Consolidação das Leis do Trabalho, salvo em relação à aposentadoria pelos cofres do Estado, para os contribuintes do Instituto de Pre vidência do Estado da Paraíba (IPEP).
 
-**Art. 39** - Para os servidores admitidos em fun- ções de natureza permanente, de que trata o art. 4° - conside - rar-se-á, entre outros, como título, quando do concurso para pro vimento dos cargos correspondentes, na forma que dispuser o re- gulamento, a experiência de trabalho adquirida em decorrência do tempo de serviço prestado anteriormente ao Estado.
+**Art. 39** - Para os servidores admitidos em funções de natureza permanente, de que trata o art. 4° - conside - rar-se-á, entre outros, como título, quando do concurso para pro vimento dos cargos correspondentes, na forma que dispuser o regulamento, a experiência de trabalho adquirida em decorrência do tempo de serviço prestado anteriormente ao Estado.
 
-**Art. 40** - No caso de nomeação para cargo públi- co, o tempo de serviço prestado pelos servidores regidos por es ta Lei será computado de acordo com a legislação pertinente ao funcionário.
+**Art. 40** - No caso de nomeação para cargo público, o tempo de serviço prestado pelos servidores regidos por es ta Lei será computado de acordo com a legislação pertinente ao funcionário.
 
-**Art. 41** - Ficam automaticamente incluidos no Qua dro Especial, mediante simples apostila, os servidores admiti- dos, ate a data da vigência desta Lei, não absorvidos pelo Qua- dro Permanente de que trata o art. 1º.
+**Art. 41** - Ficam automaticamente incluidos no Qua dro Especial, mediante simples apostila, os servidores admitidos, ate a data da vigência desta Lei, não absorvidos pelo Quadro Permanente de que trata o art. 1º.
 
 **Art. 42** - As despesas decorrentes da execução desta lei correrão a conta de créditos orçamentários próprios.
 

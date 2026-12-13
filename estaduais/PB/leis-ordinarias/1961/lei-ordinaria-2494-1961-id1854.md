@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão de Cr$ 3.000,00 (três mi1 cruzeiros) mensais a Dª Sa turnina Francisca da Silva, viúva do ex-soldado da Polícia Mili tar do Estado, José Antônio da Silva.
 
-**Art. 2º** - Para ocorrer as despesas provenientes da pre- sente Lei, no corrente exercicio, fica, igualmente, o Chefe do Foder Executivo autorizado a abrir o crédito especial necessá - rio.
+**Art. 2º** - Para ocorrer as despesas provenientes da presente Lei, no corrente exercicio, fica, igualmente, o Chefe do Foder Executivo autorizado a abrir o crédito especial necessá - rio.
 
 **Art. 38** - Constará dos futuros orçamentos, dotação pró - pria para o atendimento das despesas previstas no artigo lº.
 

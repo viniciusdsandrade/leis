@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA
 
 LEI N.°2.932, DE 26 DE OUTUBRO DE 19 62. Di nova cadação de 100ics T, do ast100 2101g53, caativada pela 1a1 do Lei n° 952, de 5 2o r2 Pablo do 2785. 30 23 do dosombro do 1957 e crosconta indicon es citado cri1(0.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Ast. 16 \ Inol00 IV, do ret130 210, de 101 952, do 5 de so-- vonbro de 1953, iod1floada pola to1 1705, de 23 de doconbro de 1957, passa o tor e cominto medagnos rAi. 210 - O funotonário 200 conter trinta - (30) e0o de corviço oura afoccatolior"
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Ast. 16 \ Inol00 IV, do ret130 210, de 101 952, do 5 de so-- vonbro de 1953, iod1floada pola to1 1705, de 23 de doconbro de 1957, passa o tor e cominto medagnos rAi. 210 - O funotonário 200 conter trinta - (30) e0o de corviço oura afoccatolior"
 
 IV - con ao vontageno de dericaño ou Punção- cratafio0do, decio cue tonho osc201co una ou outra, por nede da olnoo (5) enco concceuti - von ou não necro que, ao apocantirce, o fun- clonário já octăje fora doquelo oxeroício. do nele do us respo ou canção terba esaroldo, corão atribuldco co vantagono do rutor padrão. TI - 1o vantrene da Gondoção eu Puação de - que trata a precento lei, e acco de deamon - basento de repartições, por fôrga da oriação do coros mandeinios ou por negocaidade de sor viço páliou, porão calminho pola do nator- condimento, ao suno onário quo toni exoroido a Cederar or Arero, maios da seu leocantea nonto.
 

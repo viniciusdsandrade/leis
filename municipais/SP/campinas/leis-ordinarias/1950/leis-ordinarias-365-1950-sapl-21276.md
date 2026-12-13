@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 1724 , PLO 71/
 fonte: "https://sapl.campinas.sp.leg.br/norma/21276"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1950/21276/21276_texto_integral.pdf"
 sha256_fonte: "e99d259fdd1715f3e391e8ac2b33a5668738b0af3f13c21541dd0232c378f477"
-sha256_texto: "98bc7d3fc30456035a5c607d5f642b0d5a4566a160d5c3d6990ea40d9a3b605d"
+sha256_texto: "6841ccb9b9ae7a46c2479ec7d77d9fce248e4e321fa1ab4f5c31625f274de1d3"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI Nº. 365 DE 21 DE AGOSTO DE 1950 APROVA PLANOS DE ARRUAMENTO E LOTEAMENTO DOS TERRENOS DA “CHÁCARA DA BARRA”
 
-A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei: Artigo 1º. - Ficam aprovados os planos de arruamento e loteamento dos terrenos pertencentes aos srs. Francisco Luiz da Cunha Bueno, D. Maria C. Coutinho da Cunha Bueno e Clotário Corrêa de Mello, denominados "Chácara da Barra", situados nesta cidade, à margem direita do córrego Proença e entre terrenos de Francisco Bento ou sucessores, Waldemar Podolsky, Dr. Nelson Noronha Gustavo Ficho, D. Prissila Abreu Soares Gomes Pinto, Francisco Luiz da Cunha Bueno e outros, Cerâmica Chaara da Barra de Adelino Lobo e outros, Francisco da Cunha Bueno e outros, e terrenos do Instituto de Aposentadoria e Pensões dos Comerciá- rios, na conformidade dos projetos apresentados e das plantas e informações juntos ao processo nº. 1.566/50 e protocolado nº. 16.692, de 05 de outubro de 1949. Artigo 2º. - A Diretoria de Obras e Viação procederá efetiva fiscalização dos serviços indicados no artigo anterior, fazendo observar, em tudo, o Código de Construções, baixado com o Decreto nº. 76, de 16-03-1934 e a legislação posterior sobre a matéria, até a presente data. Artigo 3º. - O arruamento é considerado exclusivamente residencial.
+A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei: Artigo 1º. - Ficam aprovados os planos de arruamento e loteamento dos terrenos pertencentes aos srs. Francisco Luiz da Cunha Bueno, D. Maria C. Coutinho da Cunha Bueno e Clotário Corrêa de Mello, denominados "Chácara da Barra", situados nesta cidade, à margem direita do córrego Proença e entre terrenos de Francisco Bento ou sucessores, Waldemar Podolsky, Dr. Nelson Noronha Gustavo Ficho, D. Prissila Abreu Soares Gomes Pinto, Francisco Luiz da Cunha Bueno e outros, Cerâmica Chaara da Barra de Adelino Lobo e outros, Francisco da Cunha Bueno e outros, e terrenos do Instituto de Aposentadoria e Pensões dos Comerciários, na conformidade dos projetos apresentados e das plantas e informações juntos ao processo nº. 1.566/50 e protocolado nº. 16.692, de 05 de outubro de 1949. Artigo 2º. - A Diretoria de Obras e Viação procederá efetiva fiscalização dos serviços indicados no artigo anterior, fazendo observar, em tudo, o Código de Construções, baixado com o Decreto nº. 76, de 16-03-1934 e a legislação posterior sobre a matéria, até a presente data. Artigo 3º. - O arruamento é considerado exclusivamente residencial.
 
 **Parágrafo único** - Fica, entretanto, reservada como núcleo comercial, parte da Quadra 14, situada entre as ruas 6, 16, 18 e a linha de transmissão da Companhia Campineira de Tração, Luz e Força. Artigo 4º. - Os lotes não poderão ser subdivididos nem conter mais que uma habitação e esta não poderá abranger área superior à estabelecida no Artigo 44, letra "b", do Código de Construções.
 

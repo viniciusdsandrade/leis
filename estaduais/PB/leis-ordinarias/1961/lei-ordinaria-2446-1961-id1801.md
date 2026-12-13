@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a clevar para C$ 300.000,00 (trezentos mil cruzeiros) a subvenção concedida ao Ginásio Diocesano de Esperança.
 
-**Art. 2º** - Para ocorrer às despesas co a elevação prevista no artigo anterior, fica, igualmente, o Govêrno do Estado autorizado a a- brir o crédito especial necessário.
+**Art. 2º** - Para ocorrer às despesas co a elevação prevista no artigo anterior, fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito especial necessário.
 
-**Art. 3º** - Constará dos futuros Orçamentos, dotação para o a- tendimento em vigor da presente lei.
+**Art. 3º** - Constará dos futuros Orçamentos, dotação para o atendimento em vigor da presente lei.
 
-**Art. 4º** - Revogadas as disposições em contrário, esta lei en- trará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Foão Pessoa, 12 de Cutubro de 1961; 72º da Proclamação de República.
+**Art. 4º** - Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Foão Pessoa, 12 de Cutubro de 1961; 72º da Proclamação de República.
 
 PUBLICADO LA DESTA LANA 1:m 171 / 0/19 61 es

@@ -842,7 +842,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-254568 - Auto Natalino dos PerequetÃ©s
+254568 - Auto Natalino dos Perequetés
 
 NUCLEO DE PRODUCAO TEORIA DAS ARTES
 
@@ -12194,7 +12194,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-258786 - ESCOLA POPULAR - TEATRO NA BAIXADA: PEDAGOGIAS E TROCAS PERIFÃRICAS 2026
+258786 - ESCOLA POPULAR - TEATRO NA BAIXADA: PEDAGOGIAS E TROCAS PERIFÉRICAS 2026
 
 INSTITUTO CULTURAL CERNE
 
@@ -15950,7 +15950,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-2512387 - FESTIVIDADES CULTURAIS DA LINHA TEMERÃRIA
+2512387 - FESTIVIDADES CULTURAIS DA LINHA TEMERÁRIA
 
 ASSOCIACAO ESPORTIVA, CULTURAL E RECREATIVA JUVENIL
 
@@ -16562,7 +16562,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-254454 - MPF 2027 Â- Miguel Pereira Folia
+254454 - MPF 2027 - Miguel Pereira Folia
 
 BLOCO CARNAVALESCO CATA CORNO
 
@@ -16778,7 +16778,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-254512 - Temporada Cultural Villa Santo InÃ¡cio
+254512 - Temporada Cultural Villa Santo Inácio
 
 MAGIS CULTURAL LTDA
 
@@ -16862,7 +16862,7 @@ Prazo de Captação: 01/01/2026 à 27/11/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-254535 - MAP Cultural - Academias de MÃºsica - Ano 2026
+254535 - MAP Cultural - Academias de Música - Ano 2026
 
 ASSOCIACAO MOVIMENTO ABAETEENSE PRO CIDADANIA - MAP
 
@@ -17054,7 +17054,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-254619 - XXXII CAVALGADA Ã€ PEDRA DO REINO
+254619 - XXXII CAVALGADA À PEDRA DO REINO
 
 ASSOCIACAO CULTURAL PEDRA DO REINO
 
@@ -17090,7 +17090,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-254630 - FESTIVAL VIVA GONZAGÃO 2025 - 113 ANOS DE LUIZ GONZAGA
+254630 - FESTIVAL VIVA GONZAGÃO 2025 - 113 ANOS DE LUIZ GONZAGA
 
 ASSOCIACAO SERRA CULTURAL - ASC
 
@@ -23942,7 +23942,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-257347 - REDE DE CORAIS TERAPÃUTICOS DE SOROCABA 2026
+257347 - REDE DE CORAIS TERAPÊUTICOS DE SOROCABA 2026
 
 ASSOCIACAO DE EVENTOS CULTURAIS - ASSEC
 
@@ -25538,7 +25538,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-257985 - MUSICÃMARA 2026
+257985 - MUSICÂMARA 2026
 
 PRESTO PRODUCOES LTDA.
 
@@ -25778,7 +25778,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-258028 - PRIMEIRA TARDE CULTURAL GOSPEL DE TRÃS MARIAS MG.
+258028 - PRIMEIRA TARDE CULTURAL GOSPEL DE TRÊS MARIAS MG.
 
 RONALDO OSORIO DA COSTA
 
@@ -26234,7 +26234,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-258214 - ECOÂ² JAZZ FESTIVAL - Música e Ecologia
+258214 - ECO² JAZZ FESTIVAL - Música e Ecologia
 
 SITAWI
 
@@ -40502,7 +40502,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-254655 - IV CINEDEIA: Festival Cearense Internacional de Economia Criativa de Diversidade, Equidade, InclusÃ£o e Acessibilidade
+254655 - IV CINEDEIA: Festival Cearense Internacional de Economia Criativa de Diversidade, Equidade, Inclusão e Acessibilidade
 
 LUCAS FREITAS PEIXOTO PAZ
 
@@ -48458,7 +48458,7 @@ Prazo de Captação: 01/01/2026 à 31/12/2026
 
 ÁREA: 3 Música (Artigo 26 , § 1º )
 
-254449 - VERÃO LUZ, SOM E VIBRAÃÃO
+254449 - VERÃO LUZ, SOM E VIBRAÇÃO
 
 FROM LIGHT PRODUCOES ARTISTICAS LTDA
 

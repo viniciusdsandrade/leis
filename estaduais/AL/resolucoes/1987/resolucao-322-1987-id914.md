@@ -47,4 +47,4 @@ Art. 5ª - A entrega dos prêmios dar«se-á em Sessão Solene durant mês de ma
 
 do Orçamento para 1988 e anos subsequentes.
 
-Art. 7ª - Rata Resolução entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 17 de novembro de 1987. Лаки. FRANCISCO MELLO Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 17 de novembro de 1987. JOSE BARROS CORREIA Diretor Geral \*mes\*
+Art. 7ª - Rata Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 17 de novembro de 1987. Лаки. FRANCISCO MELLO Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 17 de novembro de 1987. JOSE BARROS CORREIA Diretor Geral \*mes\*

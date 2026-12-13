@@ -45,7 +45,7 @@ Art. 29, incisos I, II e III e parágrafos Io, 2o e 3o da Lei Federal n° 6.383,
 
 **Art. 3o** - Os órgãos estaduais de pesquisa, extensão e fomento, deverão ter suas ações priorizadas e voltadas para o manejo conservacionista do solo, o uso alternativo deste, com consórcios, aquicultura, manejo florestal, reflorestamento, ou qual quer outra forma de exploração considerada ambientalmente menos degradante e/ou impac- tante.
 
-**Art. 4o** - O Consórcio de Empresas Tecnosolo/DHV Consul- tantes, contratado pelo Estado (Contrato n° 005/96-PGE), objetivando a elaboração do Dia gnóstico Sócio-Econômico-Ecológico do Estado de Rondônia, visando a formulação da 2a Aproximação do Zoneamento Sócio-Econômico-Ecológico - ZSEE, priorizarão suas ações, em primeiro plano, nas áreas discriminadas nos incisos I e II do Art Io desta Lei Comple mentar, tornando-se tais estudos, pré-requisito básico para eventuais propostas de mudança de categoria zonal.
+**Art. 4o** - O Consórcio de Empresas Tecnosolo/DHV Consultantes, contratado pelo Estado (Contrato n° 005/96-PGE), objetivando a elaboração do Dia gnóstico Sócio-Econômico-Ecológico do Estado de Rondônia, visando a formulação da 2a Aproximação do Zoneamento Sócio-Econômico-Ecológico - ZSEE, priorizarão suas ações, em primeiro plano, nas áreas discriminadas nos incisos I e II do Art Io desta Lei Comple mentar, tornando-se tais estudos, pré-requisito básico para eventuais propostas de mudança de categoria zonal.
 
 **Art. 5o** - O Poder Executivo regulamentará esta Lei no prazo máximo de sessenta dias.
 

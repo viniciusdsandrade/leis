@@ -102,7 +102,7 @@ Bluem Gel
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Sistema de Acesso Watchman TruSeal - Double Curve
+Sistema de Acesso Watchman™ TruSeal - Double Curve
 
 25351.574666/2020-01 / 10341350983
 
@@ -120,7 +120,7 @@ Sistemas Cirúrgicos Volk
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 LUBRIMAX GEL
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36508"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36508/36508_texto_integral.pdf"
 sha256_fonte: "0bed55faf7ac2e63874ba8fa7db2bfa8c087d27a425793931549208fbd411ea5"
-sha256_texto: "65399ba960e83ba73599a175169ea221194016e11bb1ee63f38983836b3a09c5"
+sha256_texto: "3f935e660317633172a53ad884550e42373875f505e3925caf52ed886e96f745"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,13 +23,13 @@ LEI Nº 14.255 DE 09 DE MAIO DE 2012 DISPÕE SOBRE A NOTIFICAÇÃO OBRIGATÓRIA 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Os médicos que atuam no Município de Campinas, seja na rede pública de saúde ou nas unidades privadas de saúde, são obrigados a notiﬁ car a Coordenadoria da Vigilância em Saúde (CoVISA) sempre que notarem a ocorrência de efeitos colaterais,não previstos nas bulas, decorrentes do uso de qualquer medicamento.
+**Art. 1º** Os médicos que atuam no Município de Campinas, seja na rede pública de saúde ou nas unidades privadas de saúde, são obrigados a notificar a Coordenadoria da Vigilância em Saúde (CoVISA) sempre que notarem a ocorrência de efeitos colaterais,não previstos nas bulas, decorrentes do uso de qualquer medicamento.
 
 **Parágrafo único** Os usuários de determinado medicamento também podem fazer notificação sobre os efeitos colaterais do medicamento, encaminhados à Coordenadoria da Vigilância em Saúde (CoVISA).
 
 Art 2º VETADO
 
-**Parágrafo único** A CoVISA manterá, acessível a todo usuário, em seu portal na rede mundial de computadores (internet), informações sobre a possibilidade de notiﬁcações de efeitos colaterais.
+**Parágrafo único** A CoVISA manterá, acessível a todo usuário, em seu portal na rede mundial de computadores (internet), informações sobre a possibilidade de notificações de efeitos colaterais.
 
 **Art. 3º** VETADO
 

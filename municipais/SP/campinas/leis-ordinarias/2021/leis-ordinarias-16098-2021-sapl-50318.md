@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; tabelas e anexos public
 fonte: "https://sapl.campinas.sp.leg.br/norma/50318"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50318/50318_texto_integral.pdf"
 sha256_fonte: "c178b18ee249e36e8aeda9a99ac8a1543664f6d04d0ed1126f6d148fa77d6789"
-sha256_texto: "463c3131bf527dd34ca9431e0af0d456d7819f1a81731a6e0037b0416959a5c8"
+sha256_texto: "876b9f097b00acca0b6afeee756cf8a980dbc89e54f42098884c9c15b3913510"
 baixado_em: "2026-10-21"
 ---
 
@@ -309,7 +309,7 @@ c) ao custeio dos benefícios previdenciários do Regime Próprio de Previdênci
 
 **§ 2º** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas.
 
-**§ 3º** Entender-se-á como receita não sufi ciente para comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais constante desta Lei a diferença maior ou igual a 2,0% (dois por cento), hipótese em que fi ca determinada a limitação de empenhos e de movimentação financeira a que se refere o caput deste artigo.
+**§ 3º** Entender-se-á como receita não suficiente para comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais constante desta Lei a diferença maior ou igual a 2,0% (dois por cento), hipótese em que fica determinada a limitação de empenhos e de movimentação financeira a que se refere o caput deste artigo.
 
 **§ 4º** Na hipótese de a diferença entre a receita estimada e a arrecadada ser inferior a 2% (dois por cento), será ela acrescida, na mesma proporção, à meta de arrecadação estimada para o bimestre seguinte, aplicando-se então os critérios constantes da parte final do § 3º deste artigo.
 

@@ -69,7 +69,7 @@ ABNT NBR IEC 60601-1-10:2010 + Emenda 1:2017 - Equipamento eletromédicos - Part
 
 ABNT NBR IEC 60601-1-11:2021 - Equipamento eletromédicos - Parte 1-11: Requisitos gerais para a segurança básica e o desempenho essencial - Norma Colateral: Requisitos para equipamentos eletromédicos e sistemas eletromédicos utilizados em ambientes domésticos de cuidado à saúde
 
-ABNT NBR IEC 60601-1-12:2020 - Equipamento eletromédicos - Parte 1-12: Requisitos gerais para segurança básica e desempenho essencial  Norma Colateral: Requisitos para equipamentos eletromédicos e sistemas eletromédicos destinados à utilização em ambientes de serviços de emergência médica
+ABNT NBR IEC 60601-1-12:2020 - Equipamento eletromédicos - Parte 1-12: Requisitos gerais para segurança básica e desempenho essencial — Norma Colateral: Requisitos para equipamentos eletromédicos e sistemas eletromédicos destinados à utilização em ambientes de serviços de emergência médica
 
 OBS: As normas ABNT NBR IEC 60601-1-6:2011 + Emenda 1:2020 e ABNT NBR IEC 60601-1-9:2010 + Emenda 1:2014 serão avaliadas pelo OCP, através de documentação de projeto e documentos relacionados do fabricante.
 
@@ -177,7 +177,7 @@ ABNT NBR ISO 80601-2-72:2018 - Equipamento eletromédicos - Parte 2-72: Requisit
 
 ABNT NBR ISO 80601-2-74:2020 - Equipamento eletromédicos - Parte 2-74: Requisitos particulares para segurança básica e desempenho essencial de equipamentos de umidificação respiratória
 
-ISO 80601-2-84:2020 - Medical electrical equipment  Part 2-84: Particular requirements for the basic safety and essential performance of ventilators for the emergency medical services environment
+ISO 80601-2-84:2020 - Medical electrical equipment — Part 2-84: Particular requirements for the basic safety and essential performance of ventilators for the emergency medical services environment
 
 4\. As normas técnicas listadas a seguir, serão compulsórias a todos os equipamentos sob regime de Vigilância Sanitária que estejam dentro dos seus respectivos campos de aplicação:
 
@@ -211,7 +211,7 @@ ABNT NBR ISO 7176-21:2019 - Cadeiras de rodas - Parte 21: Requisitos e métodos 
 
 ISO 7176-25:2013 - Wheelchairs - Part 25: Batteries and chargers for powered wheelchairs
 
-ISO 10535:2006 - Hoists for the transfer of disabled persons  Requirements and test methods
+ISO 10535:2006 - Hoists for the transfer of disabled persons — Requirements and test methods
 
 ## ANEXO II
 

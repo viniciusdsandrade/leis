@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.203 , de 15 de de 1980 de zembro Reconhece de Utilidade Pública • "SINDICATO DOS EMPREGADOS EM EMPRE- SAS DE ENERGIA HIDRELÉTRICA DO ESTADO DA PARAÍBAỊồ
+LEI N.° 4.203 , de 15 de de 1980 de zembro Reconhece de Utilidade Pública • "SINDICATO DOS EMPREGADOS EM EMPRESAS DE ENERGIA HIDRELÉTRICA DO ESTADO DA PARAÍBAỊồ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecido de Utilidade Pública o SIN- DICATO DOS EMPREGADOS EM EMPRESAS DE ENERGIA HIDRELÉTRICA DO ESTADO DA PARAIBA.
+**Art. 1°** - Fica reconhecido de Utilidade Pública o SINDICATO DOS EMPREGADOS EM EMPRESAS DE ENERGIA HIDRELÉTRICA DO ESTADO DA PARAIBA.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 15 de dezembro de 1980; 92° da Proclamação da República. (Clóvis Bezerra Cavalcanti) GOVERNADOR EM EXERCICIO SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. (Clóvis Bezerra Cavalcanti) GOVERNADOR EM EXERCICIO SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 NO D. OFICIAL ESTA DATA

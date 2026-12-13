@@ -190,7 +190,7 @@ ACUITY PRO - CATETER GUIA DE 9FR
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0499780256
 
-ANGIOJET AVX
+ANGIOJET™ AVX™
 
 25351.119925/2016-19 / 10341350867
 
@@ -202,7 +202,7 @@ ANGIOJET SOLENT
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1742745245
 
-AngioJet ZelanteDVT
+AngioJet™ ZelanteDVT™
 
 25351.047929/2016-18 / 10341350860
 

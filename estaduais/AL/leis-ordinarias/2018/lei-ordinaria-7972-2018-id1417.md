@@ -173,7 +173,7 @@ III – entre os níveis III e IV: 8% (oito por cento) do menor valor da remuner
 
 ##### Seção III Da Avaliação de Desempenho
 
-**Art. 21.** A CGE realizará Avaliações de Desempenho dos seus servidores, as quais serão encaminhadas ao setor de Gestão de Recursos Humanos para fins de registro, atribuindo- lhes conceito que será considerado nas concessões de Progressão Horizontal, observados os critérios e pesos estabelecidos no Anexo IV desta Lei.
+**Art. 21.** A CGE realizará Avaliações de Desempenho dos seus servidores, as quais serão encaminhadas ao setor de Gestão de Recursos Humanos para fins de registro, atribuindo-lhes conceito que será considerado nas concessões de Progressão Horizontal, observados os critérios e pesos estabelecidos no Anexo IV desta Lei.
 
 **§ 1º** O ciclo de Avaliação de Desempenho é de 12 (doze) meses para todas as atividades, inclusive para aqueles servidores que estejam em exercício de cargo em comissão, no Poder Executivo Estadual ou fora dele, devendo a apuração e a homologação dos resultados ocorrerem dentro dos 60 (sessenta) dias posteriores ao término do correspondente período avaliado.
 

@@ -152,7 +152,7 @@ OBSERVACOES
 
 1/ Inclui Performance Bond e Bid Bond, quando vinculados a operacoes amparadas em registro no BACEN/FIRCE.
 
-2/ Para utilização conforme sistemática prevista no título 4 do capi- tulo 17.
+2/ Para utilização conforme sistemática prevista no título 4 do capitulo 17.
 
 3/ Registra os adiantamentos por conta de empréstimos de longo prazo.
 

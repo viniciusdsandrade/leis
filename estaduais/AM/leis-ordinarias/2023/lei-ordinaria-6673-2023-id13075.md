@@ -133,7 +133,7 @@ XXXV – abusar de animais: quaisquer condutas culposas ou dolosas infligidas po
 
 XXXVI – responsável técnico: é o profissional habilitado na forma da lei que regulamenta sua profissão, ao qual é conferida a atribuição de exercer a responsabilidade técnica de estabelecimentos que utilizem animais para quaisquer fins, tendo o dever de trabalhar para a preservação da saúde, da segurança e do bem-estar da população e dos próprios animais.
 
-**§ 2º** Para efeitos desta Lei, é vedado em todo território do Estado do Amazonas e entende- se como maus-tratos aos animais:
+**§ 2º** Para efeitos desta Lei, é vedado em todo território do Estado do Amazonas e entende-se como maus-tratos aos animais:
 
 I – manter animais em lugares anti-higiênicos ou que lhes impeçam a respiração, o movimento ou o descanso ou, ainda, os privem-nos de ar, luz, levando-se sempre em conta a sua espécie e/ou o seu porte, ocasionando-lhes desconforto físico e/ou mental;
 
@@ -231,7 +231,7 @@ XI – desenvolvimento de processos de informação, comunicação e educação 
 
 XII – difusão de tecnologias alternativas à exploração e ao sacrifício de animais e divulgação de dados e informações relativas às experimentações realizadas no território estadual; e
 
-XIII – fiscalização e aplicação de sanções pelo descumprimento da legislação protetiva ao bem- estar dos animais, sem prejuízo da obrigação de indenizar os danos causados.
+XIII – fiscalização e aplicação de sanções pelo descumprimento da legislação protetiva ao bem-estar dos animais, sem prejuízo da obrigação de indenizar os danos causados.
 
 ### TÍTULO II DOS ANIMAIS EM ESPÉCIE
 
@@ -553,7 +553,7 @@ I – tenham condições ambientais que preservem a integridade e bem-estar dos 
 
 II – sejam previamente autorizados pelos órgãos competentes.
 
-**Art. 57.** É permitida a realização de eventos de adoção de cães e gatos em estabelecimentos privados devidamente legalizados que possuem ambiente adequado para preservar a saúde e bem- estar dos animais, e estejam autorizados pelos órgãos competentes para a realização.
+**Art. 57.** É permitida a realização de eventos de adoção de cães e gatos em estabelecimentos privados devidamente legalizados que possuem ambiente adequado para preservar a saúde e bem-estar dos animais, e estejam autorizados pelos órgãos competentes para a realização.
 
 **Parágrafo único.** Os animais expostos para doação devem estar devidamente esterilizados e submetidos a controle de endo e ectoparasitas, bem como submetidos ao esquema de vacinação contra a raiva e doenças virais, conforme respectiva faixa etária, mediante atestados.
 

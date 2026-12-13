@@ -45,7 +45,7 @@ VIII - as disposições finais.
 
 **Parágrafo único** - Os orçamentos de que trata o "caput" deste artigo, bem como suas alterações, serão elaborados através do Sistema ORCAM ou outro que venha substituí-lo, sob a responsabilidade da Secretaria de Estado do Planejamento, Coordenação Geral e Administração - SEPLAD .
 
-**Art. 3°** - O Poder Público terá como prioridades básicas a elevação da qualidade de vida e a redução das desigualdades sociais e intra- regionais no Estado, através de ações que visem:
+**Art. 3°** - O Poder Público terá como prioridades básicas a elevação da qualidade de vida e a redução das desigualdades sociais e intra-regionais no Estado, através de ações que visem:
 
 I - redirecionar o crescimento econômico estadual, buscando a internalização dos seus efeitos e o equilíbrio com o meio ambiente;
 

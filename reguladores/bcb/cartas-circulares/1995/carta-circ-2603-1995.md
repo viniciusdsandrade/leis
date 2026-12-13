@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002603
 
-Altera datas para a expansao da compen- sacao eletronica de bloquetos de co- branca e para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica.
+Altera datas para a expansao da compensacao eletronica de bloquetos de co- branca e para o inicio da compensacao eletronica de cheques de valor acima do valor limite definido para as sessoes de troca especifica.
 
 Comunicamos, tendo em conta o disposto no art. 3. do Regulamento anexo a Circular n. 2.398, de 29.12.93, que as alineas "a" e "b" do inciso IV e o inciso VI do item inicial da Carta-Circu- lar n. 2.560, de 06.07.95, passam a vigorar com a seguinte redacao:
 
-"a) a partir de 12.01.96, todas as fichas de compensa- cao de bloquetos de cobranca confeccionadas segundo o modelo CADOC 24044-4, acolhidas pela rede bancaria, deverao ser processadas via compensacao eletronica, por todos os bancos presentes ou representa- dos naqueles sistemas, mediante transmissao dos dados para o Rio de Janeiro (RJ) e Sao Paulo (SP);"
+"a) a partir de 12.01.96, todas as fichas de compensacao de bloquetos de cobranca confeccionadas segundo o modelo CADOC 24044-4, acolhidas pela rede bancaria, deverao ser processadas via compensacao eletronica, por todos os bancos presentes ou representados naqueles sistemas, mediante transmissao dos dados para o Rio de Janeiro (RJ) e Sao Paulo (SP);"
 
 "b) deverao ser atingidos, consoante cronograma abaixo, os seguintes percentuais minimos do movimento "sua remessa" da co- branca eletronica de cada participante:
 
@@ -44,7 +44,7 @@ d) 26.04.96 - Curitiba (PR) e Belo Horizonte (MG);
 
 e) 10.05.96 - Ribeirao Preto (SP) e Brasilia (DF);"
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 29 de novembro de 1995.
 

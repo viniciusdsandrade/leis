@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADA POR CONTER 
 fonte: "https://sapl.campinas.sp.leg.br/norma/48703"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48703/48703_texto_integral.pdf"
 sha256_fonte: "6545b4c2d7bfc28407a517f893a783af303546d0895e2d8ec62ceafb25281611"
-sha256_texto: "1b8fb4e721fc8988120848cbd8ae6082799b6689269f749adea7450b9c5c271a"
+sha256_texto: "b63973fc33099e6d3df0dc8c592521d2e0fa11a1b80a258a0cf52ade0eff5d20"
 baixado_em: "2026-10-21"
 ---
 
@@ -173,7 +173,7 @@ IV - garantia do cumprimento dos princípios constitucionais, em especial no que
 
 **Art. 16.** As diretrizes da receita para o ano de 2021 impõem o contínuo aperfeiçoamento da administração dos tributos municipais, com vistas ao incremento real das receitas próprias e ao contínuo acompanhamento dos repasses e adoção das medidas necessárias para seu aumento.
 
-**Parágrafo único.** As receitas municipais deverão possibilitar a prestação de serviços e a execução de investimentos de qualidade no município, a fi m de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
+**Parágrafo único.** As receitas municipais deverão possibilitar a prestação de serviços e a execução de investimentos de qualidade no município, a fim de permitir e influenciar o desenvolvimento econômico local, seguindo princípios de justiça tributária.
 
 **Art. 17.** O projeto de lei orçamentária anual poderá computar na receita:
 
@@ -253,7 +253,7 @@ V - execução na modalidade de aplicação 50 - transferências a entidades pri
 
 **Art. 30.** Os órgãos concessores deverão disciplinar pública e expressamente as regras da prestação de contas, nos termos do parágrafo único do art. 70 da Constituição Federal, obedecendo às exigências, prazos, forma de apresentação e documentos da legislação específica do repasse, bem como das Instruções nº 2 de 2016 do Tribunal de Contas do Estado de São Paulo.
 
-**§ 1º** Os recursos transferidos devem ser utilizados exclusivamente para os fi ns aos quais foram destinados.
+**§ 1º** Os recursos transferidos devem ser utilizados exclusivamente para os fins aos quais foram destinados.
 
 **§ 2º** A utilização dos recursos pelo beneficiário deverá observar os princípios da legalidade, impessoalidade, moralidade, publicidade, eficiência e economicidade.
 
@@ -307,7 +307,7 @@ c) ao custeio dos benefícios previdenciários do Regime Próprio de Previdênci
 
 **§ 2º** No caso de restabelecimento da receita prevista, ainda que parcial, a recomposição das dotações cujos empenhos foram limitados dar-se-á de forma proporcional às reduções efetivadas.
 
-**§ 3º** Entender-se-á como receita não sufi ciente para comportar o cumprimento das metas de resultado primário ou nominal, estabelecidas no Anexo de Metas Fiscais constante desta Lei, a diferença maior ou igual a 2,0% (dois por cento), hipótese em que fica determinada a limitação de empenhos e de movimentação financeira a que se refere o caput deste artigo.
+**§ 3º** Entender-se-á como receita não suficiente para comportar o cumprimento das metas de resultado primário ou nominal, estabelecidas no Anexo de Metas Fiscais constante desta Lei, a diferença maior ou igual a 2,0% (dois por cento), hipótese em que fica determinada a limitação de empenhos e de movimentação financeira a que se refere o caput deste artigo.
 
 **§ 4º** Na hipótese de a diferença entre a receita estimada e a arrecadada ser inferior a 2% (dois por cento), será ela acrescida, na mesma proporção, à meta de arrecadação estimada para o bimestre seguinte, aplicando-se então os critérios constantes da parte final do § 3º deste artigo.
 
@@ -325,7 +325,7 @@ II - despesa compromissada apenas o montante cujo pagamento deva se verificar no
 
 **Art. 41.** Se o projeto de lei orçamentária anual não for sancionado pelo prefeito até o primeiro dia útil de janeiro de 2021, a programação constante desse projeto encaminhado pelo Poder Executivo poderá ser executada em cada mês até o limite de 1/12 (um doze avos) do total de cada dotação, enquanto não se completar o ato sancionatório.
 
-**Art. 42.** Para efeito do disposto no § 3º do art. 16 da Lei Complementar Federal nº 101, de 2000, consideram- se irrelevantes, desde que consignadas no orçamento, as despesas cujos valores não ultrapassem o limite estabelecido para a dispensa de licitação de outros serviços e compras a que se refere o inciso II do art. 24 da Lei Federal nº 8.666, de 1993.
+**Art. 42.** Para efeito do disposto no § 3º do art. 16 da Lei Complementar Federal nº 101, de 2000, consideram-se irrelevantes, desde que consignadas no orçamento, as despesas cujos valores não ultrapassem o limite estabelecido para a dispensa de licitação de outros serviços e compras a que se refere o inciso II do art. 24 da Lei Federal nº 8.666, de 1993.
 
 **Art. 43.** No projeto de lei orçamentária referente ao exercício de 2021, as receitas e despesas serão orçadas segundo os preços vigentes em junho de 2020, atualizados com base na projeção do Índice Nacional de Preços ao Consumidor Amplo - IPCA e do crescimento do Produto Interno Bruto - PIB do estado de São Paulo.
 

@@ -76,7 +76,7 @@ Gerador de RF para Desnervação Renal
 
 80165 - EQUIPAMENTO - Retificação - Correção pela EMPRESA / 0211675253
 
-Cateter-Guia de Acesso Radial Rist
+Cateter-Guia de Acesso Radial Rist™
 
 25351.301264/2022-42 / 10349001293
 
@@ -146,7 +146,7 @@ Lente Eyecryl Plus
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 

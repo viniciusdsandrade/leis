@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1780"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/527/text"
 sha256_fonte: "2a259ffca6b1fe8a7c88e99388e078f842695d9f3484347f236ecdf883f10036"
-sha256_texto: "6acbb849f00957ba92e7a2df310204b8a6d1183ab5b7ac0df36e0570db20bf45"
+sha256_texto: "00240c771b38564ab511d69729f063d2f65662d58e3bb62d4a6d6525ae29c23e"
 capturado_em_fonte: "2026-10-27T17:24:26.607657-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,8 +42,8 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 17 de novembro de 1971.   
+Prefeitura Municipal de Bicas, 17 de novembro de 1971.
   
-O Prefeito Municipal   
+O Prefeito Municipal
 Homero José Mattos de Souza.
 

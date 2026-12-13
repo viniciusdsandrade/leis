@@ -47,7 +47,7 @@ O ADVOGADO-GERAL DA UNIÃO, no uso das atribuições que lhe confere o art. 4º,
 
 **§ 3º** A aplicação dos §§ 1º e 2º não desobriga o oferecimento de resposta e a arguição de matérias processuais, prescrição, decadência, matérias do art. 301 do Código de Processo Civil e outras de ordem pública.
 
-**Art. 7º** Os atuais "Enunciados da Súmula da Advocacia-Geral da União" passam a denominar-se Súmulas da Advocacia-Geral da União, mantidas inalteradas sua numeração e redação.
+**Art. 7º** Os atuais "Enunciados da Súmula da Advocacia-Geral da União" passam a denominar-se “Súmulas da Advocacia-Geral da União”, mantidas inalteradas sua numeração e redação.
 
 **Art. 8º** O disposto nesta Portaria Normativa aplica-se, inclusive, às Súmulas da AGU vigentes na data da sua publicação, observada a regra do art. 7º.
 

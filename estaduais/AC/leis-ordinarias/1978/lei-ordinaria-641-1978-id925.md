@@ -48,5 +48,3 @@ baixado_em: 2026-10-13
 **GERALDO GURGEL DE MESQUITA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

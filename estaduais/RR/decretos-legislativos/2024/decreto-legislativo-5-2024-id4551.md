@@ -24,7 +24,7 @@ Declara de utilidade pública a Federação dos Pescadores Artesanais do Estado 
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 
-Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1 993, e sua alteração, a Federação dos Pescladores Artesanais do Estado de Rorai- ma -- FEPE-RR, inscrita no CNPJ n. 33.65 1 .582/0001 -25.
+Art. I' Fica declarada de utilidade pública, nos termos da Lei Estadual n. 050, de 12 de novembro de 1 993, e sua alteração, a Federação dos Pescladores Artesanais do Estado de Roraima -- FEPE-RR, inscrita no CNPJ n. 33.65 1 .582/0001 -25.
 
 **Parágrafo único.** A entidade a que se refere o caput deste artigo são assegurados os di rectos e vantagens da legislação vigente.
 

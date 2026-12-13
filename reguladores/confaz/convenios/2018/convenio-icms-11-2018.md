@@ -23,7 +23,7 @@ Ratificação Nacional no DOU de 12.03.18, pelo Ato Declaratório 5/18.
 
 Altera o Convênio ICMS 38/12, que concede isenção do ICMS nas saídas de veículos destinados a pessoas portadoras de deficiência física, visual, mental ou autista.
 
-**O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 297ª­­­ Reunião Extraordinária, realizada em Brasília, DF, no dia 20 de fevereiro de 2018, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
+**O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 297ª--- Reunião Extraordinária, realizada em Brasília, DF, no dia 20 de fevereiro de 2018, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 
 C O N V Ê N I O
 

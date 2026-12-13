@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/7580"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7580/7580_texto_integral.pdf"
 sha256_fonte: "950b193aa127a4cfee731396b5abb9a1a20523d5c55526c381a754ad393dbb56"
-sha256_texto: "ccd0b879d2165c8a7665126025c27d1d25158d11e3d64c1b592242f2e574f9b7"
+sha256_texto: "f5d3066aa8004ba50646b31efa2073b667a89aa21b41a001896f3fcbf13c641b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.179 DE 27 DE DEZEMBRO DE 2004 REVOGA A LEI Nº. 6.698, DE 30 DE OUTU
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte
 
-**Art. 1º** ­ Fica revogada a Lei nº. 6.698, de 30 de outubro de 1991.
+**Art. 1º** - Fica revogada a Lei nº. 6.698, de 30 de outubro de 1991.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
 Campinas, 27 de dezembro de 2004 IZALENE TIENE
 

@@ -21,12 +21,12 @@ LEI N. 2.529, dz 25 Autoriza a instalaçao do serviço de Rádio Patrulha nas ci
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a insta- lar, com equipamento moderno e necessário, um serviço de Rádio Patrulha nas cidades de Campina Grande e Patos, neste Estado.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a instalar, com equipamento moderno e necessário, um serviço de Rádio Patrulha nas cidades de Campina Grande e Patos, neste Estado.
 
 **Art. 28** - ... (VETADO).
 
-**Art. 3º** - Revogadas as disposições em contrário, a pre sente Lei entrará em vigor na data de sua publieação. Palácio do Govêrno do Estado da Paraíba, en João Pes -. soa? 5 de Outubro de 1961; 72ª da Proçlamação da Repú- blica.
+**Art. 3º** - Revogadas as disposições em contrário, a pre sente Lei entrará em vigor na data de sua publieação. Palácio do Govêrno do Estado da Paraíba, en João Pes -. soa? 5 de Outubro de 1961; 72ª da Proçlamação da República.
 
 3/ 10
 
-VEIO PARCIAL E vetado o art. 2° por inconstitucional. Com e- feito, o art. 40, da Carta Magna do Estado. veda expressamente "a concessão de créditos ilimitadosiạ O Poder Executivo nao quer e nem deve utilizar-se de faculdades outorgadas com ofensa à Consti tuiçao. As despêsaspoderao ser atendidas orçamentariamente de a - côrdo com previsoes futuras ou através de crédito especial se ole gislador pretende reparar o equívoco. Por estas razões, aponho o meu VETO ao art. 28, do Decreto Legislativo ne 263, que autoriza a ipstalação do Servi ço de Rádio Patrulha nas cidades de Campina Grande e Patos, utili zando-me da prerrogativa que me confere o artigo 33, § 12, da Core tituiçao do Estado. Palácio do Govêrno doEstado da Paraíba, em Joao Pessoa, 25 de outubro de 1961 Pedro GOVERNADOR
+VEIO PARCIAL E vetado o art. 2° por inconstitucional. Com efeito, o art. 40, da Carta Magna do Estado. veda expressamente "a concessão de créditos ilimitadosiạ O Poder Executivo nao quer e nem deve utilizar-se de faculdades outorgadas com ofensa à Consti tuiçao. As despêsaspoderao ser atendidas orçamentariamente de a - côrdo com previsoes futuras ou através de crédito especial se ole gislador pretende reparar o equívoco. Por estas razões, aponho o meu VETO ao art. 28, do Decreto Legislativo ne 263, que autoriza a ipstalação do Servi ço de Rádio Patrulha nas cidades de Campina Grande e Patos, utili zando-me da prerrogativa que me confere o artigo 33, § 12, da Core tituiçao do Estado. Palácio do Govêrno doEstado da Paraíba, em Joao Pessoa, 25 de outubro de 1961 Pedro GOVERNADOR

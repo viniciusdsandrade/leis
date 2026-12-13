@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI Nº 681, de 21 de dezembro de 1951. Concede auxílio è "Escola Nor- mal Padre Diniz".
+LEI Nº 681, de 21 de dezembro de 1951. Concede auxílio è "Escola Normal Padre Diniz".
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

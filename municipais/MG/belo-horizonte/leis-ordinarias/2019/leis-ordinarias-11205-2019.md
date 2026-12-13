@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11205-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11205/2019"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a3c100ea40150"
 sha256_fonte: "05821045f4821e62697c2518a5bf9f8830d338c929041a9d2d405ec4aa95f293"
-sha256_texto: "997cc463fae43d3081f9d89830395f68c957f572c70d936cee8a8be8e95b618b"
+sha256_texto: "d10375c58fc4875843478ba8b4d2e8be962fb47f122ea828752625f27db721fa"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -357,9 +357,7 @@ Prefeito de Belo Horizonte
 
 Tabela de vencimentos e salários-base do cargo público de Advogado Público Autárquico
 
-<table>   <tbody>     <tr>       <td>         <p>JORNADA DE 30 HORAS SEMANAIS – Valores em R$</p>       </td>     </tr>   </tbody> </table>
-
-NÍVEIS | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | INICIAL | 6.301,29 | 6.616,35 | 6.947,17 | 7.294,53 | 7.659,26 | 8.042,22 | 8.444,33 | 8.866,55 | 9.309,88 | 9.775,37 | 10.264,14 | 10.777,34 | 11.316,21 | 11.882,02 | 12.476,12
+<table> <tbody> <tr> <td colspan="16">   <p>JORNADA DE 30 HORAS SEMANAIS – Valores em R$</p> </td> </tr> <tr> <td>   <p>NÍVEIS</p> </td> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> </tr> <tr> <td>   <p>INICIAL</p> </td> <td>   <p>6.301,29</p> </td> <td>   <p>6.616,35</p> </td> <td>   <p>6.947,17</p> </td> <td>   <p>7.294,53</p> </td> <td>   <p>7.659,26</p> </td> <td>   <p>8.042,22</p> </td> <td>   <p>8.444,33</p> </td> <td>   <p>8.866,55</p> </td> <td>   <p>9.309,88</p> </td> <td>   <p>9.775,37</p> </td> <td>   <p>10.264,14</p> </td> <td>   <p>10.777,34</p> </td> <td>   <p>11.316,21</p> </td> <td>   <p>11.882,02</p> </td> <td>   <p>12.476,12</p> </td> </tr> </tbody> </table>
 
 ## ANEXO I
 
@@ -367,9 +365,9 @@ NÍVEIS | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | | IN
 
 Tabela de vencimentos e salários-base do cargo público de Advogado Público Autárquico
 
-<table>   <tbody>     <tr>       <td rowspan="2">         <p>CARGOS</p>       </td>       <td>         <p>TABELA DE VENCIMENTOS E SALÁRIOS-BASE - 30 HORAS SEMANAIS (Valores em R$)</p>       </td>     </tr>     <tr>       <td>         <p>NÍVEL</p>       </td>     </tr>   </tbody> </table>
+<table> <tbody> <tr> <td rowspan="3">   <p>CARGOS</p> </td> <td colspan="16">   <p>TABELA DE VENCIMENTOS E SALÁRIOS-BASE - 30 HORAS SEMANAIS (Valores em R$)</p> </td> </tr> <tr> <td colspan="16">   <p>NÍVEL</p> </td> </tr> <tr> <td>   <p>1</p> </td> <td>   <p>2</p> </td> <td>   <p>3</p> </td> <td>   <p>4</p> </td> <td>   <p>5</p> </td> <td>   <p>6</p> </td> <td>   <p>7</p> </td> <td>   <p>8</p> </td> <td>   <p>9</p> </td> <td>   <p>10</p> </td> <td>   <p>11</p> </td> <td>   <p>12</p> </td> <td>   <p>13</p> </td> <td>   <p>14</p> </td> <td>   <p>15</p> </td> <td>   <p>16</p> </td> </tr> <tr> <td>   <p>ADVOGADO PÚBLICO AUTÁRQUICO</p> </td> <td>   <p>9.937,74</p> </td> <td>   <p>10.434,62</p> </td> <td>   <p>10.956,35</p> </td> <td>   <p>11.504,17</p> </td> <td>   <p>12.079,38</p> </td> <td>   <p>12.683,35</p> </td> <td>   <p>13.317,52</p> </td> <td>   <p>13.983,39</p> </td> <td>   <p>14.682,56</p> </td> <td>   <p>15.416,69</p> </td> <td>   <p>16.187,53</p> </td> <td>   <p>16.996,90</p> </td> <td>   <p>17.846,75</p> </td> <td>   <p>18.739,08</p> </td> <td>   <p>19.676,04</p> </td> <td>   <p>20.659,84</p> </td> </tr> </tbody> </table>
 
-1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | | ADVOGADO PÚBLICO AUTÁRQUICO | 9.937,74 | 10.434,62 | 10.956,35 | 11.504,17 | 12.079,38 | 12.683,35 | 13.317,52 | 13.983,39 | 14.682,56 | 15.416,69 | 16.187,53 | 16.996,90 | 17.846,75 | 18.739,08 | 19.676,04 | 20.659,84 | | ***Anexo I com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 68 com vigência no art. 124)***
+***Anexo I com redação dada pela Lei nº 11.914, de 30/10/2025 (Art. 68 com vigência no art. 124)***
 
 ## ANEXO II
 

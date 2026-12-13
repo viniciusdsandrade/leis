@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA
 
-Decreto hei 802 de 28 de Outubro de 19 41 ESTATUTO DOS FUNCIONARIOS CIVIS DO ESTADO DA PARAÍBA. O Interventor Federal: no Estado da Paraíba, usando da atribuição que lhe confere o artigo 181 da Constituição da República, e nos termos do De- creto-lei n. 3 070, de 20 de fevereiro do corrente ano, DECK TA o seguinte ESTATURO DOS FUMOICHÁRIOS POBLICOS CIVIS DO ESTADO DA PARAIBA: Disposições preliminares
+Decreto hei 802 de 28 de Outubro de 19 41 ESTATUTO DOS FUNCIONARIOS CIVIS DO ESTADO DA PARAÍBA. O Interventor Federal: no Estado da Paraíba, usando da atribuição que lhe confere o artigo 181 da Constituição da República, e nos termos do Decreto-lei n. 3 070, de 20 de fevereiro do corrente ano, DECK TA o seguinte ESTATURO DOS FUMOICHÁRIOS POBLICOS CIVIS DO ESTADO DA PARAIBA: Disposições preliminares
 
 **Art. 18** - Este Estatuto regula o provinento e a vacância dos cargos públicos estaduais, os direitos e as vantagens e os deveres e as responsabilidades dos funciona - rios civís do Estado.
 
-**Parágrafo único** - As suas disposições aplicam- se ao ministério Publico, ao Lagistério e, no que não colidi rem com os preceitos constitucionais, à hagistratura, e aos funcionários de Justiça e de Secretaria da Assembléia Legis- lativa.
+**Parágrafo único** - As suas disposições aplicam-se ao ministério Publico, ao Lagistério e, no que não colidi rem com os preceitos constitucionais, à hagistratura, e aos funcionários de Justiça e de Secretaria da Assembléia Legislativa.
 
-Art. 2e - Funcionário público é a pessoa le- galmente investida en cargo público.
+Art. 2e - Funcionário público é a pessoa legalmente investida en cargo público.
 
 Art. 3e - Cargo público, para os efeitos déste Estatuto, é o creado por lei, em numero certo, con denonina- ção própria e pago pelos cofres do istado. Parágrafo Unico - Os vencirentos dos cargos pú blicos obedecerao a padrões préviamente fixados en lei.
 
@@ -31,11 +31,11 @@ Art. 3e - Cargo público, para os efeitos déste Estatuto, é o creado por lei, 
 
 **Art. 58** - Classe é un agrupamento de cargos da mesma profissão e de igual padrão de vencimento.
 
-**Art. 68** - Carreira é u conjunto de classes da resna profissão, escalonadan segundo os padrões de vencimen- to.
+**Art. 68** - Carreira é u conjunto de classes da resna profissão, escalonadan segundo os padrões de vencimento.
 
-**Art. 78** - as atribuições de cada carceira se- rão definidas em regulamento. Parágraro Unico - Respeitada essa regulanenta- ção, as atribuiçoes ine entes a una carteira podem ser cone- tidas, indistintarente, aos funcionários de suas diferentes classes art. Bº - quadro é us conjunto de carreiras, de cargos isolados e do funções gratificadas.
+**Art. 78** - as atribuições de cada carceira serão definidas em regulamento. Parágraro Unico - Respeitada essa regulanenta- ção, as atribuiçoes ine entes a una carteira podem ser cone- tidas, indistintarente, aos funcionários de suas diferentes classes art. Bº - quadro é us conjunto de carreiras, de cargos isolados e do funções gratificadas.
 
-**Art. 9º** - Não haverá equivalência ontre as di- ferentes carreiras, neu entre cargos isolados ou funções pra tificadas.
+**Art. 9º** - Não haverá equivalência ontre as diferentes carreiras, neu entre cargos isolados ou funções pra tificadas.
 
 art. 10% - Os cargos públicos são acessíveis a todos os brasileiros, observadas as condições de capacidade prescritas nas leis, rejulamentos e instruções baixadas pe-
 
@@ -79,17 +79,17 @@ VI - Gozar de boa saúde;
 
 VII - Possuir aptidão para o exercício da fun ção;
 
-VIII - Ter atendido às condições especiais pres critas para determinados cargos ou car- reiras. CAPITULO II Das noneações
+VIII - Ter atendido às condições especiais pres critas para determinados cargos ou carreiras. CAPITULO II Das noneações
 
 **Art. 15** - As noreações serao feitas:
 
-I - Em comissão, quando se tratar de car6o que, er virtude de lei, assin deva ser provido; II. - Para estágio probatório, quando se tra- tar de cargo de provinento efetivo, de carreira ou isolado, ainda que prenchido por concurso, salvo o disposto no item se guinte;
+I - Em comissão, quando se tratar de car6o que, er virtude de lei, assin deva ser provido; II. - Para estágio probatório, quando se tratar de cargo de provinento efetivo, de carreira ou isolado, ainda que prenchido por concurso, salvo o disposto no item se guinte;
 
-III - Em caráter efetivo, quando se tratar de cargo de provinento efetivo e o candida- to for ocupante de cargo público, com es tágio probatório completo;
+III - Em caráter efetivo, quando se tratar de cargo de provinento efetivo e o candidato for ocupante de cargo público, com es tágio probatório completo;
 
 IV - Interinamente, para cargo vago, isolado ou de classe inicial de carroira, quando não houver candidato que satisfaça as con dições para noneação efetiva ou estági o probatório;
 
-V - Im substituição, para cargo isolado, a funcionário afastado legal e temporaria- mente.
+V - Im substituição, para cargo isolado, a funcionário afastado legal e temporariamente.
 
 -5 -
 
@@ -99,7 +99,7 @@ V - Im substituição, para cargo isolado, a funcionário afastado legal e tempo
 
 § 2\* - Poderão ser aproveitados candidatos habi litados en concursos renlizados pelo Governo Federal, ou por outros Estados ou hunicípios.
 
-**Art. 17** - Estágio probatório é o período de se- tecentos e trinta dias de exercício do funcionário, durante o qual é apurada a conveniência ou não de sua confirração, mè- diante a verificação dos reguintes requisitos:
+**Art. 17** - Estágio probatório é o período de setecentos e trinta dias de exercício do funcionário, durante o qual é apurada a conveniência ou não de sua confirração, mè- diante a verificação dos reguintes requisitos:
 
 I - Idoneidade moral;
 
@@ -113,33 +113,33 @@ V - Dedicação ao serviço;
 
 VI - Eficiência.
 
-**§ 1º** - Sem prejuizo da renessa periódica do bo- letin de nerecimento, os chefes da repartição ou serviço em que sirvan funcionários sujeitos ao estágio probatório, qua- tro reses antes da terminação dêste, infornarão reservadamen- te ao Departamento do Serviço Píblico sôbre ésses funcionários, terdo en vista os requisitos enumerados nos itens I a VI dês- te artigo.
+**§ 1º** - Sem prejuizo da renessa periódica do bo- letin de nerecimento, os chefes da repartição ou serviço em que sirvan funcionários sujeitos ao estágio probatório, quatro reses antes da terminação dêste, infornarão reservadamente ao Departamento do Serviço Píblico sôbre ésses funcionários, terdo en vista os requisitos enumerados nos itens I a VI dêste artigo.
 
 **§ 2°** - Dessa inforração, si contrária a confir- nação, será dada vista ao estágiário pelo prazo de cinco dias.
 
-**§ 3º** - Julgando a informação e a defesa, o De- partamento do Serviço rublico, si considerar aconselhavel a
+**§ 3º** - Julgando a informação e a defesa, o Departamento do Serviço rublico, si considerar aconselhavel a
 
 - 6- a exoneração do funcionário, encaminhará ao Chefe do loder Exe cutivo o respectivo decreto.
 
-**§ 4º** - Si o jul amento for favorável a permanên- cia do funciorário, a confirmação não dependerá de qualquer no vo ato.
+**§ 4º** - Si o jul amento for favorável a permanência do funciorário, a confirmação não dependerá de qualquer no vo ato.
 
-**§ 5°** - A apuração dos requisitos de que trata ês te artigo deverá processar-se de modo que a exoneração do fun- cionário possa ser feita antes de findo o período do estágio.
+**§ 5°** - A apuração dos requisitos de que trata ês te artigo deverá processar-se de modo que a exoneração do funcionário possa ser feita antes de findo o período do estágio.
 
 **Art. 18** - A conclusão do estágio importará a efe tivação autonática do funciorário.
 
-**Art. 19** - Para efeito do estágio será contada a interinidade no nespo carto, ou o terpo de serviço prestado em outros cargos de provinento efetivo, desde que não tenha havi- do solução de continuidade.
+**Art. 19** - Para efeito do estágio será contada a interinidade no nespo carto, ou o terpo de serviço prestado em outros cargos de provinento efetivo, desde que não tenha havido solução de continuidade.
 
-**Art. 20** - O funcionário ocupante de cargo isola- do ou de carreira não poderá ser provido internamente em qual quer outro cargo de provinento efetivo.
+**Art. 20** - O funcionário ocupante de cargo isolado ou de carreira não poderá ser provido internamente em qual quer outro cargo de provinento efetivo.
 
 **Art. 21** - 0 exercício interino de cargos cujo provimento dependa de concurso não isenta dessa exigência o reg pectivo ocupante, para noneação efotiva, ou para estágio proba tório, qualquer que soja o tempo de serviço.
 
-**§ 18** - Todo aquele que ocupar interinamente car- go cujo provimento efetivo dependa de concurso será inscrito, ex-officio, no prineiro que se realizar.
+**§ 18** - Todo aquele que ocupar interinamente cargo cujo provimento efetivo dependa de concurso será inscrito, ex-officio, no prineiro que se realizar.
 
-**§ 2º** - A aprovação da inscrição dependerá da sa- tisfação, por parte do interino, des exigências estabelecidas para o concurso.
+**§ 2º** - A aprovação da inscrição dependerá da satisfação, por parte do interino, des exigências estabelecidas para o concurso.
 
 **§ 3º** - Aprovadas as inscrições, serão exonerados
 
--7- exonerados os interinos que tiverem deixado de cumprir o dis- posto no parágrafo anterior.
+-7- exonerados os interinos que tiverem deixado de cumprir o disposto no parágrafo anterior.
 
 **§ 4°** - Honologado o resultado do concurso, serão exonerados os interinos inhabilitados.
 
@@ -147,13 +147,13 @@ VI - Eficiência.
 
 **Art. 23** - Os concursos serão de provas ou de tí tulos ou de provas e títulos, na conformidade das leis regula rentos, ou, na falta déstes, de acôrdo con as instruções expe didas pelo órgão competente.
 
-**§ 1º** - O concurso, exclusivamente de títulos, se rá limitado aos cargos cujo provimento dependa de conclusão de cursos especializados. P'este caso, considerar-se-á títu- lo preponderante a prova de conclusão do curso, levando-se em conta a respectiva classificação.
+**§ 1º** - O concurso, exclusivamente de títulos, se rá limitado aos cargos cujo provimento dependa de conclusão de cursos especializados. P'este caso, considerar-se-á título preponderante a prova de conclusão do curso, levando-se em conta a respectiva classificação.
 
 § 2\* - A classificação dos concorrentes ser á feita nediante a atribuição de pontos, devendo ser revista sempre que novos concorrentes, por conclusão do curso, vieren aurentar o número dos existentes.
 
 **§ 30** - Considerar-se-á curso, para efeito dêste artigo, somente o que for legalmente instituido.
 
-**Art. 24** - A realização dos concursos será cen- tralizada no Departamento do Serviço Público.
+**Art. 24** - A realização dos concursos será centralizada no Departamento do Serviço Público.
 
 **Art. 25** - Os regulamentos determinarão:
 
@@ -161,29 +161,29 @@ a) - as carreiras em que o ingresso dependa de
 
 -8- de curso de especialização;
 
-b) - aquelas em que o ingresso se deva proces- sar rédiante concurso entre funcionári os de carreiras de nivel inferior;
+b) - aquelas em que o ingresso se deva processar rédiante concurso entre funcionári os de carreiras de nivel inferior;
 
-c) - aquelas cujas funções, alén de outras exi gências legais ou regulamentares, sòmente possam ser exercidas pelos portadores de certificados de conclusão do curso secun- dário fundamental ou complementar, e diplo mas de conclusão do curso superior ou pro fissional, expedidos por institutos de en sino oficiais ou oficialmente reconheci - dos ;
+c) - aquelas cujas funções, alén de outras exi gências legais ou regulamentares, sòmente possam ser exercidas pelos portadores de certificados de conclusão do curso secundário fundamental ou complementar, e diplo mas de conclusão do curso superior ou pro fissional, expedidos por institutos de en sino oficiais ou oficialmente reconheci - dos ;
 
 d) - as condições que, em cada caso, devem ser preenchidas para o provimento dos cargos isolados.
 
-**Art. 26** - Os linites de idade para a inscrição en concurso e o prazo de validade deste serão fizados, de a- côrdo con a natureza das atribuições da carreira ou cargo , nas instruções respectivas.
+**Art. 26** - Os linites de idade para a inscrição en concurso e o prazo de validade deste serão fizados, de acôrdo con a natureza das atribuições da carreira ou cargo , nas instruções respectivas.
 
-**Art. 27** - Não ficarão sujeitos a limite de ida de, para inscrição em concurso e nomeação, os ocupantes efe- tivos de cargos públicos estaduais,
+**Art. 27** - Não ficarão sujeitos a limite de ida de, para inscrição em concurso e nomeação, os ocupantes efetivos de cargos públicos estaduais,
 
-**Parágrafo único** - Este favor poderá ser conce- dido aos ocupantes de cargos providos em comissão, aos fun - cionários interinos e aos extranumerários que contem, pelo me nos, três anos de ef tivo exercício.
+**Parágrafo único** - Este favor poderá ser concedido aos ocupantes de cargos providos em comissão, aos fun - cionários interinos e aos extranumerários que contem, pelo me nos, três anos de ef tivo exercício.
 
 -9 -
 
-**Art. 28** - Realizado o concurso, será expedido, pelo Departanento do Serviço Público, o certificado de habi- litação. CAPITULO IV Da posse
+**Art. 28** - Realizado o concurso, será expedido, pelo Departanento do Serviço Público, o certificado de habilitação. CAPITULO IV Da posse
 
 **Art. 29** - Posse é o ato que investe o cidadão em cargo ou em função gratificada. Parágrafo Unico - Não haverá posse nos ça s o s de pronoção e de designação para o desempenho de função não cratificada.
 
 **Art. 30** - São competentes para dar posse:
 
-I - O Chefe do Poder Executivo, aos Secretá- rios e dirigentes de repartições ou ser- viços que lhes sejam diretanente subordi nados;
+I - O Chefe do Poder Executivo, aos Secretários e dirigentes de repartições ou serviços que lhes sejam diretanente subordi nados;
 
-II - Os Secretários de istado, aos diretores de repartições ou serviços que lhes se- jam subordinados;
+II - Os Secretários de istado, aos diretores de repartições ou serviços que lhes sejam subordinados;
 
 III - O Diretor Geral do Departanento do Servi ço Público, nos demais casos. Parágrafo Unico - A posse aos membros do Poder Judiciário e do linistério Público verificar-se-á na confor- nidade da lei de Organização Judiciária do Estado.
 
@@ -193,15 +193,15 @@ Parágrafo Único - O termo, também assinado pe-
 
 -10 - pela autoridade que der posse, será arquivado, depois dos ne cessários resistros, no órgão competente.
 
-**Art. 32** - A posse poderá ser tonada por procu- ração, quando se tratar de funcionário ausente do listado, em comissão do Govérno, ou, em casos especiais a critério da au toridade competente.
+**Art. 32** - A posse poderá ser tonada por procuração, quando se tratar de funcionário ausente do listado, em comissão do Govérno, ou, em casos especiais a critério da au toridade competente.
 
 **Art. 33** - A autoridade que der posse deverá ve rificar, sob pena de ser responsabilizada, si forem satisfei tas as condições estabelecidas, em lei ou regulamento, para a investidura no cargo ou na furção.
 
 **Art. 34** - A posse deverá verificar-se no prazo de trinta dias, contados da data da publicação do decreto no órgao oficial.
 
-§ 1¼ - iste prazo poderá ser prorrogado, at é sessenta dias, por solicitação escrita do interessado e mè - diante ato fu damentado da autoridade competente. 3 2' - O prazo inicial para o funcionário em férias, ou licenciado, exceto no caso de licença para tratar de interesses particulares, será co tado da data en que vol- tar ao serviço.
+§ 1¼ - iste prazo poderá ser prorrogado, at é sessenta dias, por solicitação escrita do interessado e mè - diante ato fu damentado da autoridade competente. 3 2' - O prazo inicial para o funcionário em férias, ou licenciado, exceto no caso de licença para tratar de interesses particulares, será co tado da data en que voltar ao serviço.
 
-**§ 3º** - Se a posse não se der dentro do prazo i nicial e da prorrogação, será tornada sem efeito, por decre- to, a nomeação. CAPITULO V Da fiança
+**§ 3º** - Se a posse não se der dentro do prazo i nicial e da prorrogação, será tornada sem efeito, por decreto, a nomeação. CAPITULO V Da fiança
 
 **Art. 35** - Aquele que for nomeado para cargo cujo provinento, por prescrição legal ou regulanentar, exija prestação de finaça, não poderá entrar en exercício sem ter satisfeito previamente essa exigência.
 
@@ -213,9 +213,9 @@ I - in dinheiro;
 
 II - En títulos da Divida Pública da União ou do Estado;
 
-III - In apólices de seguro de fidelidade fun- cional, emitidas por institutos oficiais ou companhias legalmente autorizadas.
+III - In apólices de seguro de fidelidade funcional, emitidas por institutos oficiais ou companhias legalmente autorizadas.
 
-**§ 28** - lão poderá ser autorizado o levantamen- to da fiança antes de toradas as contas do funcionário.
+**§ 28** - lão poderá ser autorizado o levantamento da fiança antes de toradas as contas do funcionário.
 
 **§ 3°** - O responsável por alcance ou desvio de material não ficará isento da ação administrativa e criminal que couber, ainda que o valor da fiança seja superior ao pre juizo verificado. CAPITULO VI Do exercicio
 
@@ -231,7 +231,7 @@ I - Da data da posse;
 
 II - Da data da publicação oficial do ato, no caso de remoção.
 
-§ 1e - Os prazos pruvistos neste artiso pod e- rão ser prorrogados, por solicitação do interessado e a jui- zo da autoridade competente, desde que a prorrogação não exce da a trinta dias.
+§ 1e - Os prazos pruvistos neste artiso pod e- rão ser prorrogados, por solicitação do interessado e a juizo da autoridade competente, desde que a prorrogação não exce da a trinta dias.
 
 **§ 28** - ro caso de remoção, o prazo inicial pa ra o funcionário em férias ou licenciado, exceto no caso de licença para tratar de interesses particulares, será contado da data en que voltar ao serviço.
 
@@ -239,7 +239,7 @@ II - Da data da publicação oficial do ato, no caso de remoção.
 
 Parágrafo Único - O funcionário promovido pode rá continuar en exercício na repartição en que estiver ser - vindo.
 
-**Art. 40** - lienhum funcionário poderá ter exercí cio en serviço ou repartição diferente daquela em que ésti - ver lotado, salvo os casos previstos neste Estatuto ou pré- via autorização do Chefe do Poder Rxecutivo. Parágrafo Unico - Nesta última hipótese, o a- fastanento do funcionário só será permitido para fin determi nado e por prazo certo.
+**Art. 40** - lienhum funcionário poderá ter exercí cio en serviço ou repartição diferente daquela em que ésti - ver lotado, salvo os casos previstos neste Estatuto ou prévia autorização do Chefe do Poder Rxecutivo. Parágrafo Unico - Nesta última hipótese, o a- fastanento do funcionário só será permitido para fin determi nado e por prazo certo.
 
 **Art. 41** - Intende-se por lotação o número de funcionário de cada carreira e de cargos isolados que devam ter exercício em cada repartição ou serviço.
 
@@ -247,17 +247,17 @@ Parágrafo Único - O funcionário promovido pode rá continuar en exercício na
 
 - 13- abertura do assentanento individual.
 
-**Art. 43** - O funcionário que não entrar em ex- ercício dentro do prazo será exonerado do cargo ou dispensa do da função.
+**Art. 43** - O funcionário que não entrar em exercício dentro do prazo será exonerado do cargo ou dispensa do da função.
 
-**Art. 44** - Salvo os casos previstos no presen- te istatuto, o funcionário que interromper o exercício por trinta dias consecutivos será demitido por abandono do car- 80•
+**Art. 44** - Salvo os casos previstos no presente istatuto, o funcionário que interromper o exercício por trinta dias consecutivos será demitido por abandono do car- 80•
 
 **Art. 45** - O número de dias que o funcionar i o gastar em viagen para entrar em exercício será considerado, para todos os efeitos, cono de efetivo exercício.
 
 Parágrafo Único - Esse período de trânsito se rá contado da data do desligamento do funcionario.
 
-**Art. 46** - henhum funcionário podera ausentar- se do nstado, para estudo ou missão de qualquer naturez a , con ou sen onus para os corres públicos, sem autorização ou designação expressa do Chete do Poder Executivo.
+**Art. 46** - henhum funcionário podera ausentar-se do nstado, para estudo ou missão de qualquer naturez a , con ou sen onus para os corres públicos, sem autorização ou designação expressa do Chete do Poder Executivo.
 
-**Art. 47** - Salvo caso de absoluta conveniência a juizo do Chere do Poder axecutivo, nenhum funcionario po- derá pernanecer por mais de quatro anos em missão fora do Estado, nen exercer outra, sinão depois de decorridos qua - tro anos de serviço efetivo no Istado, contados da data do regresso.
+**Art. 47** - Salvo caso de absoluta conveniência a juizo do Chere do Poder axecutivo, nenhum funcionario poderá pernanecer por mais de quatro anos em missão fora do Estado, nen exercer outra, sinão depois de decorridos qua - tro anos de serviço efetivo no Istado, contados da data do regresso.
 
 **Art. 48** - O funcionário prêso preventivamente, pronunciado por crime comum ou funcional, ou condenado por crime inafiançavel em processo no qual não haja pronúncia, será considerado afastado do exercício, até condenação ou a bsolvição, pastada em julgado.
 
@@ -265,13 +265,13 @@ Parágrafo Único - Esse período de trânsito se rá contado da data do desliga
 
 - 14- direito à diferença, si for, afinal, absolvido.
 
-**§ 28** - lo caso de condenção, e si esta não for de natureza que determine a denissão do funcionário, continuará o mesmo afastaco do exercício na forma de ste artigo, até o currinento total da pena, com direito, a- penas, a um terço do vencimento ou renuneração. CAPITULO VII Da pronoção
+**§ 28** - lo caso de condenção, e si esta não for de natureza que determine a denissão do funcionário, continuará o mesmo afastaco do exercício na forma de ste artigo, até o currinento total da pena, com direito, apenas, a um terço do vencimento ou renuneração. CAPITULO VII Da pronoção
 
-**Art. 49** - As promoções obedecerão ao crité- rio de antiguidade de classe e ao de merecimento, alterna danente, de acôrdo com o regulamento de promoções, salvo quanto à classe final de carreira. leste caso, serão fei tas sonente pelo critério de rerecimento. Parágrafo Unico - O critério a que obedecer a promoção deverá vir expresso no decreto respectivo.
+**Art. 49** - As promoções obedecerão ao critério de antiguidade de classe e ao de merecimento, alterna danente, de acôrdo com o regulamento de promoções, salvo quanto à classe final de carreira. leste caso, serão fei tas sonente pelo critério de rerecimento. Parágrafo Unico - O critério a que obedecer a promoção deverá vir expresso no decreto respectivo.
 
-**Art. 50** - A promoção por antiguidade recai- rá no fundonario nais antico na classe.
+**Art. 50** - A promoção por antiguidade recairá no fundonario nais antico na classe.
 
-**Art. 51** - A procoção por merecinento recai- rá no funcionário escolhido pelo Chefe do Poder Axecutivo dentre os que figuren em lista que for organizada na for- ma do regulamento.
+**Art. 51** - A procoção por merecinento recairá no funcionário escolhido pelo Chefe do Poder Axecutivo dentre os que figuren em lista que for organizada na forma do regulamento.
 
 **Art. 52** - Não poderá ser promovido, inclusive à classe final de carreira que não tenha o interstício d e setecentos e trinta dias de efetivo exercício na classe.
 
@@ -283,11 +283,11 @@ art. 54 - O merecimento será apurado, objeti- vanente, segundo o preenchimento 
 
 § 1\* - O nerecinento é adquirido na classe; pronovido o funcionário, reconeçará a apuração do merecimen to a contar do ingresso na nova classe.
 
-§ 2\* - 0 funcionário transferido para carrei- ra da mesma denoninação levara o merecinento apurado no car go a que pertencia.
+§ 2\* - 0 funcionário transferido para carreira da mesma denoninação levara o merecinento apurado no car go a que pertencia.
 
 **Art. 55** - A antiguidade de classe será deter- ninada pelo tempo de efetivo exercício do funcionário na classe a que pertencer. l'arágrafo Unico - Será contado na antiguidade de classe o tempo de eretivo exercício com o interino, des de que entre éste e o provimento efetivo não tenha havia o interrupção.
 
-**Art. 56** - A antiguidade de classe, no caso de transferência, a pedido, será contada da data en que o fun- cionário entrar en exercício na nova classe.
+**Art. 56** - A antiguidade de classe, no caso de transferência, a pedido, será contada da data en que o funcionário entrar en exercício na nova classe.
 
 Parágrafo Único - Si a transferência ocorrer ex-officio, no interesse da adninistração, será levado em conta o tempo de efetivo exercício na classe a que perten - cia.
 
@@ -301,11 +301,11 @@ c) - o solteiro que tiver filhos reconhecidos;
 
 -16-
 
-d) - o que tiver maior tempo de serviço públi- co estadual;
+d) - o que tiver maior tempo de serviço público estadual;
 
 e) - o mais idoso.
 
-§ 1\* - Im igualdade de condições de merecimen- to, o desempate será feito de acordo com o critério estabele cido neste artigo.
+§ 1\* - Im igualdade de condições de merecimento, o desempate será feito de acordo com o critério estabele cido neste artigo.
 
 **§ 20** - Não serão considerados, para efeito dês te artigo, os filhos maiores e os que exerçam qualquer ativi dade renunerada.
 
@@ -313,11 +313,11 @@ e) - o mais idoso.
 
 **Art. 58** - C tempo de exercício para verifica - ção da antiguidade de classe será apurado somente em dias.
 
-**Art. 59** - Não poderá ser promovido o funcioná- rio que estiver suspenso disciplinar ou preventivanente.
+**Art. 59** - Não poderá ser promovido o funcionário que estiver suspenso disciplinar ou preventivanente.
 
 **§ 1º** - Ho caso de promoção por antiquidade, a vaga será preenchida pelo funcionário que se lhe seguir na classificação.
 
-§ 2\* - Si da averiguação dos fatos que deterni narem a suspensão preventiva não resultar punição, ou si es- ta consistir na pena de advertência ou repreensão, o funcio- nário impedido por êste fato de ser promovido por antiguida- de terá a sua pronoção na primeira vaga que se deva preencher por éste critério.
+§ 2\* - Si da averiguação dos fatos que deterni narem a suspensão preventiva não resultar punição, ou si esta consistir na pena de advertência ou repreensão, o funcionário impedido por êste fato de ser promovido por antiguidade terá a sua pronoção na primeira vaga que se deva preencher por éste critério.
 
 **Art. 60** - Berá declarado sem efeito, em benefí cio daquele a quen cabia, de direito, a propoção, o ato que pronover indevidamente o runcionário.
 
@@ -329,7 +329,7 @@ e) - o mais idoso.
 
 **Art. 61** - Os funcionários que demonstrarer parcialidade no julgamento do merecimento serão punidos dis ciplinarmente pela autoridade a que estiverem subordinados.
 
-**Art. 62** - A pronoção do funcionário em exer- cício de nandato legislativo só se poderá fazer por antigui cade.
+**Art. 62** - A pronoção do funcionário em exercício de nandato legislativo só se poderá fazer por antigui cade.
 
 **Art. 63** - l'ão poderá ser pronovido, por anti cuidade ou rerecimento, o funcionário que não possuir diplo na exigido em lei para o exercício da profissão a que cor - responderen as atribuições da carreira.
 
@@ -343,17 +343,17 @@ e) - o mais idoso.
 
 I - De uma para outra carreira;
 
-II - De um cargo isolado, de provinento efe- tivo, para outro, de carreira; 1II - De un cargo de carreira para outro iso- lado, de provinento efetivo;
+II - De um cargo isolado, de provinento efetivo, para outro, de carreira; 1II - De un cargo de carreira para outro isolado, de provinento efetivo;
 
-IV - De um cargo isolado, de provimento efe- tivo, para outro da mesma natureza.
+IV - De um cargo isolado, de provimento efetivo, para outro da mesma natureza.
 
 **Art. 67** - São condições indispensáveis para a transferencia:
 
-a) - para os casos dos itens I e II do art.66, o parecer do Departamento do Serviço Pú- blico e a satisfação de condições de habi litação determinadas pelo mesmo Departa - rento.
+a) - para os casos dos itens I e II do art.66, o parecer do Departamento do Serviço Público e a satisfação de condições de habi litação determinadas pelo mesmo Departa - rento.
 
 b) - para os casos previstos nos itens 111 e IV, a satisfação dos requisitos exigido s para o provimento no cargo pretendido.
 
-art. 63 - As transferências, de qualquer natu- reza, serão feitas a pedido do funcionário, atendida a conve- niência do serviço, ou ex-officio, respeitada sempre a habili tação profissional. Parágrafo Unico - A transferência a pedido pa- ra cargo de carreira só poderá ser feita para vaga que tenha de ser provida nediante promoção por merecimento.
+art. 63 - As transferências, de qualquer natureza, serão feitas a pedido do funcionário, atendida a conveniência do serviço, ou ex-officio, respeitada sempre a habili tação profissional. Parágrafo Unico - A transferência a pedido para cargo de carreira só poderá ser feita para vaga que tenha de ser provida nediante promoção por merecimento.
 
 **Art. 69** - A transferência só poderá ser feita para cargo do mesmo padrão de vencinento ou igual remuneração. CAPITULO IX
 
@@ -365,29 +365,29 @@ art. 63 - As transferências, de qualquer natu- reza, serão feitas a pedido do 
 
 **Art. 72** - 4 renoção, que se processará a pe- cido do funcionário ou ex-offício, só poderá ser feita:
 
-I - De una para outra repartição ou servi- go;
+I - De una para outra repartição ou servigo;
 
 II - De um para outro órgão de repartição ou serviço. Parágrafo Unico - A remoção só podera s e r feita respeitada a lotação de cada repartição.
 
 **Art. 73** - A remoção prevista no item I do ar tigo anterior sera feita nediante decreto do Chefe do Poder Executivo; a prevista no item II, mediante ato do Chefe da repartição ou serviço. CAPITULO XI permuta Da
 
-**Art. 74** - A transferência e a renoção por per ruta serão processadas a pedido escrito de ambos os interes- sados e de acôrdo con o prescrito nos Capítulos VIII e X.
+**Art. 74** - A transferência e a renoção por per ruta serão processadas a pedido escrito de ambos os interessados e de acôrdo con o prescrito nos Capítulos VIII e X.
 
 -20 - CAPITULO XII Da reintegração
 
-**Art. 75** - A reintegração decorrerá de decisão administrativo ou judiciária passada em julgado e determina- rá o ressarcinento de prejuizos decorrentes do afastamento.
+**Art. 75** - A reintegração decorrerá de decisão administrativo ou judiciária passada em julgado e determinará o ressarcinento de prejuizos decorrentes do afastamento.
 
-**§ 1º** - A reintegração será feita no cargo an- teriormente ocupado; si éste houver sido transformado, no cargo resultante da transformação; e, si extinto, em cargo de vencimento ou rerureração equivalente, respeitada a habi- litação profissional.
+**§ 1º** - A reintegração será feita no cargo anteriormente ocupado; si éste houver sido transformado, no cargo resultante da transformação; e, si extinto, em cargo de vencimento ou rerureração equivalente, respeitada a habilitação profissional.
 
 **§ 20** - lão sendo possivel fazer a reintegra - ção pela forma prescrita no parágrafo anterior, será o ex - funcionário posto en disponibilidade, no cargo que exercia, con provento igual ao vencimento ou renuneração que percebia na data do afastanento.
 
-**§ 3º** - O funcionário reintegrado será submeti do a inspeção médica. Verificada a ircapacidade para o ex- ercício da fução, se á aposentado no cargo em que houver si do reintegrado. CAPITULO XIII Da readnissão
+**§ 3º** - O funcionário reintegrado será submeti do a inspeção médica. Verificada a ircapacidade para o exercício da fução, se á aposentado no cargo em que houver si do reintegrado. CAPITULO XIII Da readnissão
 
-**Art. 76** - Readmissão é o ato pelo qual o fun- cionário, demitido ou exonerado, reingressa no serviço públi co, sen direito a ressarcimento de prejuizos, assegurada, a- penas, a contagen de tenro de serviço em cargos anteriores, para efeito de aposentadoria.
+**Art. 76** - Readmissão é o ato pelo qual o funcionário, demitido ou exonerado, reingressa no serviço públi co, sen direito a ressarcimento de prejuizos, assegurada, apenas, a contagen de tenro de serviço em cargos anteriores, para efeito de aposentadoria.
 
 -21 -
 
-**Art. 77** - A readmissão será feita, de prefe- rência, no cargo anteriormente exercido pelo ex-funcionário. Poderá entretanto ser feita en outro, respeitada a habilita ção profissional. Farágrafo Unico - En qualquer caso, a readmis são dependerá da existência de vaga que deva ser preenchida mediante promoção por nerecinento, quando se tratar de car Eo de carreira.
+**Art. 77** - A readmissão será feita, de preferência, no cargo anteriormente exercido pelo ex-funcionário. Poderá entretanto ser feita en outro, respeitada a habilita ção profissional. Farágrafo Unico - En qualquer caso, a readmis são dependerá da existência de vaga que deva ser preenchida mediante promoção por nerecinento, quando se tratar de car Eo de carreira.
 
 **Art. 78** - A readrissão dependerá sempre de inspeção médica, que prove a capacidade para o exercício da fur ção. CAPITULO XIV Da reversão
 
@@ -395,7 +395,7 @@ II - De um para outro órgão de repartição ou serviço. Parágrafo Unico - A 
 
 § 1\* - A reversão far-se-á a pedido ou ex-of fício.
 
-**§ 2º** - O aposentado não poderá reverter a a- tividade si contar mais de sessenta o oito anos de idade.
+**§ 2º** - O aposentado não poderá reverter a atividade si contar mais de sessenta o oito anos de idade.
 
 § 3e - In nenhun caso poderá efetuar-se a re versão, sem que, mediante inspeção nédica, fique provada a capacidade para o exercício da função.
 
@@ -403,33 +403,33 @@ II - De um para outro órgão de repartição ou serviço. Parágrafo Unico - A 
 
 -22- exercício dentro dos prazos legais.
 
-**Art. 80** - A reversão far-se-á, de preferên- cia, ao mesmo cargo.
+**Art. 80** - A reversão far-se-á, de preferência, ao mesmo cargo.
 
-**§ 18** - In casos especiais, a juizo do Govêr no, e respeitada a habilitação profissional, poderá o apo- sentado reverter ao serviço en outro cargo.
+**§ 18** - In casos especiais, a juizo do Govêr no, e respeitada a habilitação profissional, poderá o aposentado reverter ao serviço en outro cargo.
 
 § 2\* - A revorsão ex-offício não poderá ter lugar em cargo de vencimento ou renuneração inferior ao pro vento da inatividade.
 
 **§ 3º** - A reversão a pedido a cargo de car - reira dependera da existencia de vaga que deva ser preen - chida mediante promoção por merecimento.
 
-**Art. 81** - A reversão dará direito, para no- va aposentadoria, a contagem do tempo em que o funcionário esteve aposentado. CATITULO XV Do aproveitamento
+**Art. 81** - A reversão dará direito, para nova aposentadoria, a contagem do tempo em que o funcionário esteve aposentado. CATITULO XV Do aproveitamento
 
 **Art. 82** - vs funcionários em disponibilida de terão preferência para o preenchimento das vagas que se verificarem no quadro do funcionalismo.
 
 **§ 1º** - O aproveitamento far-se-á a pedido ou ex-officio, respeitada sempre a habilitação profissional.
 
-**§ 28** - O aproveitamento dar¿se-á, tanto quan to possível, en cargo equivalente, por sua natureza e ven- cimento, ao que o funcionário ocupava quando foi posto em disponibilidade.
+**§ 28** - O aproveitamento dar¿se-á, tanto quan to possível, en cargo equivalente, por sua natureza e vencimento, ao que o funcionário ocupava quando foi posto em disponibilidade.
 
 -23-
 
-**§ 30** - Si o aproveitanento se der en cargo de vencimento ou remuneração inferior ao provento da disponibi- lidade, terá o funcionário direito à diferença.
+**§ 30** - Si o aproveitanento se der en cargo de vencimento ou remuneração inferior ao provento da disponibilidade, terá o funcionário direito à diferença.
 
-**§ 42** - En nenhum caso poderá efetuar-se o a- proveitamento sem que, mediante inspeção médica, fique prova da a capacidade para o exercício da função.
+**§ 42** - En nenhum caso poderá efetuar-se o aproveitamento sem que, mediante inspeção médica, fique prova da a capacidade para o exercício da função.
 
-§ 5\* - Si dentro dos prazos legais, o funcio- nário não tonar posse e entrar em exercício no cargo em que houver sido aproveitado, será tornado sem efeito o aproveita mento e cassada a disponibilidade, com perda de todos os di- eitos de sua anterior situação.
+§ 5\* - Si dentro dos prazos legais, o funcionário não tonar posse e entrar em exercício no cargo em que houver sido aproveitado, será tornado sem efeito o aproveita mento e cassada a disponibilidade, com perda de todos os di- eitos de sua anterior situação.
 
-**§ 6º** - Será aposentado no cargo anteriormente ocupado, o funcionario em disponibilidade que for julgado in- capaz, en inspeção médica. Para o cálculo da aposentadoria, será levado en conta o período da disponibilidade.
+**§ 6º** - Será aposentado no cargo anteriormente ocupado, o funcionario em disponibilidade que for julgado incapaz, en inspeção médica. Para o cálculo da aposentadoria, será levado en conta o período da disponibilidade.
 
-**Art. 33** - O funcionário posto em disponibili dade na forma do item I do art. 184 deste Estatuto só pode- rá ser novamente aproveitado após verificação de teren cessa do os motivos determinantes da medida. CAPITULO XVI Da função gratificada
+**Art. 33** - O funcionário posto em disponibili dade na forma do item I do art. 184 deste Estatuto só poderá ser novamente aproveitado após verificação de teren cessa do os motivos determinantes da medida. CAPITULO XVI Da função gratificada
 
 **Art. 84** - Função gratificada é a instituida em lei para atender a encargos de chefia e outros que não jus tifiquen a creação de cargo.
 
@@ -445,11 +445,11 @@ II - De um para outro órgão de repartição ou serviço. Parágrafo Unico - A 
 
 **Art. 89** - A substituição remunerada dependerá da expedição de ato da autoridade competente para nomear ou designar e só se efetuará quando imprescindível, em face das necessidades do serviço.
 
-**§ 1º** : o substituto, funcionário ou não, ex- ercerá o cargo ou a função, enquanto durar o impedimento do respectivo ocupante, sem que nenhun direito ihe caiba de ser provido efetivamente no cargo.
+**§ 1º** : o substituto, funcionário ou não, exercerá o cargo ou a função, enquanto durar o impedimento do respectivo ocupante, sem que nenhun direito ihe caiba de ser provido efetivamente no cargo.
 
-**§ 28** - O substituto, durante o tempo que exer cer o cargo ou a função, terá direito a perceber o vencimen- to ou a gratificação respectiva.
+**§ 28** - O substituto, durante o tempo que exer cer o cargo ou a função, terá direito a perceber o vencimento ou a gratificação respectiva.
 
-**§ 38** - O substituto, si for funcionário, per- dera, durante o tempo da substituição, o vencimento ou renu- neração do cargo de que é ocupante efetivo, si pelo mesmo
+**§ 38** - O substituto, si for funcionário, perdera, durante o tempo da substituição, o vencimento ou renu- neração do cargo de que é ocupante efetivo, si pelo mesmo
 
 25 - mesmo não optar. No caso de função gratificada, percebe-lo-á, cunulativamente, com a gratificação respectiva.
 
@@ -457,7 +457,7 @@ II - De um para outro órgão de repartição ou serviço. Parágrafo Unico - A 
 
 Parágrafo Único - Feita a indicação, por escri to, ao chefe do serviço ou da repartição, éste providenciará para a empedição do decreto de nomeação, ficando assegurado ao substituto o vencinento ou remuneração do cargo a partir da da ta en que assumir as respectivas furções.
 
-**Art. 91** - quando o ocupante de cargo isolad o ou de função gratificada estiver afastado por medida discipli nar ou inquérito adninistrativo, será substituido por funcio- nario noneado ou designado para prover o cargo ou a função. Parágrafo Unico - O substituto receberá o ven- cimento ou remuneração do cargo ou a gratificação da função, na forma do § 38 do art. 89. CAPITULO XVIII Da Vacañcia
+**Art. 91** - quando o ocupante de cargo isolad o ou de função gratificada estiver afastado por medida discipli nar ou inquérito adninistrativo, será substituido por funcionario noneado ou designado para prover o cargo ou a função. Parágrafo Unico - O substituto receberá o vencimento ou remuneração do cargo ou a gratificação da função, na forma do § 38 do art. 89. CAPITULO XVIII Da Vacañcia
 
 **Art. 92** - A vacância do cargo decorrera de:
 
@@ -485,9 +485,9 @@ b) - a critério do Govêrno, quando se tratar de ocupante de cargo en conissão
 
 c) - quando o funcionário não satisfizer as condições do estágio probatório; d/ - quando o funcionário interino em cargo de carreira ou isolado, de provimento e fetivo, não satisfizer as exigências pa ra a inscrição em concurso;
 
-e) - quando o funcionário interino for inha- bilitado en concurso para provimento no cargo que ocupa; e f' - quando o funcionário não entrar em exer cício dentro do prazo legal.
+e) - quando o funcionário interino for inhabilitado en concurso para provimento no cargo que ocupa; e f' - quando o funcionário não entrar em exer cício dentro do prazo legal.
 
-§ 2\* - A demissão será aplicada cono penali- dade.
+§ 2\* - A demissão será aplicada cono penalidade.
 
 **Art. 93** - A vacáncia da função decorrerá de:
 
@@ -505,7 +505,7 @@ d) - destituição na forna do art. 226. CAPITULO XIX
 
 **§ 1º** - Jerão computados os dias de efetivo ex ercício, à vista do r cisto de frequência ou da folha de pa samento.
 
-**§ 2º** - 0 número de dias será convertido em anos, considerados sempre estes como de trezentos e sessen- ta e cinco dias.
+**§ 2º** - 0 número de dias será convertido em anos, considerados sempre estes como de trezentos e sessenta e cinco dias.
 
 § 3e - Feita a conversão de que trata o para grafo anterior, os dias restantes até cento e oitenta e dois, não serão computados, arredondando-se para un ano, quando ex cederen esse núnero.
 
@@ -515,7 +515,7 @@ I - Férias;
 
 II - Casanento, até oito dias;
 
-III - Luto pelo falecimento de cônjuge, fi- lho, pai, nãe e irmão, até oito dias;
+III - Luto pelo falecimento de cônjuge, filho, pai, nãe e irmão, até oito dias;
 
 IV - Exercício de outro cargo estadual, de provimento em comissão;
 
@@ -525,7 +525,7 @@ VI - Juri e outros serviços obri atórios por lei;
 
 -28-
 
-VII - Exercício de furções de govêrno ou ad ministração en qualquer parte do ter- ritório estadual, por noncação do Che fe do Poder Executivo;
+VII - Exercício de furções de govêrno ou ad ministração en qualquer parte do território estadual, por noncação do Che fe do Poder Executivo;
 
 VIII - Exercício de funções de govêrno ou ad ministração, en qualquer parte do ter ritório nacional, por nomeação do Pre sidente da República;
 
@@ -539,9 +539,9 @@ XII - Holóstia devidamente comprovada, até três dias por mes;
 
 XIII - Hissão ou estudo noutros pontos do ter ritório nacional, ou no estrangeiro, quando o afastamento houver sido ex - pressamente autorizado pelo Chefe do Poder Executivo.
 
-**Art. 96** - Na contagem de tempo, para efeitos de aposentadoria e disponibilidade, computar-se-á, a inte- gralmente:
+**Art. 96** - Na contagem de tempo, para efeitos de aposentadoria e disponibilidade, computar-se-á, a integralmente:
 
-a) - o tempo de serviço em outro cargo ou fun ção pública estadual, antoriormente ex- ercido pelo funcionário;
+a) - o tempo de serviço em outro cargo ou fun ção pública estadual, antoriormente exercido pelo funcionário;
 
 -29-
 
@@ -585,13 +585,13 @@ II - Quando faltarem até 8 dias consecuti - vos, por motivo de seu casamento ou
 
 III - Quando licenciados para tratamento de própria saúde, pelo prazo determinado neste istatuto;
 
-IV - Quando acidentados ou vítinas de agres- são não provocada, no exercício de suas atribuiçoes ,e quando atacados de doença profissioral;
+IV - Quando acidentados ou vítinas de agressão não provocada, no exercício de suas atribuiçoes ,e quando atacados de doença profissioral;
 
 V - Quando atacados de tuberculose ativa , alienação mental, neoplasia malínga, ce queira, lepra ou paralisia;
 
 VI - Quando convocados para serviço mili - tar e outros obrigatórios por lei, sal vo si percoberen algura retribuição por enre serviço, caso em que se fará a re dução correspondente.
 
--32- Parágrafo Unico - Henhua desconto correrá, tam bén, a funcionária pestante, até o linite de tres deses de a- fastamento.
+-32- Parágrafo Unico - Henhua desconto correrá, tam bén, a funcionária pestante, até o linite de tres deses de afastamento.
 
 **Art. 109** - O funcionário perderá:
 
@@ -599,7 +599,7 @@ I - O rescimento ou a remuneração do dia, quan do não comparecer ao serviço,
 
 II - Un terço do venci ento ou da renuneração diária, quando comparecer ao serviço den tro da hora seguinte à marcadapara o iní cio dos trabalhos ou quando se retirar antes de findo o período do trabalho.
 
-**§ 11** - ho caso de faltas sucessivas serãocompu tados, para efeito de desconto, os domiagos e foriados inter- calados. J ,2e - O funcionário, ue por focaga não puder comparecer ao serviço, fica obricado a fazer pronta comunica- ção de seu estado ao dele inediato, para o necemário exane rédico e atestado.
+**§ 11** - ho caso de faltas sucessivas serãocompu tados, para efeito de desconto, os domiagos e foriados intercalados. J ,2e - O funcionário, ue por focaga não puder comparecer ao serviço, fica obricado a fazer pronta comunicação de seu estado ao dele inediato, para o necemário exane rédico e atestado.
 
 § 3\* - Si no atestado subrorito pelo nédico que examinar o funcionário, estiver expressamente de darada a in- porri ilidade do comparecimento ao serviço, não perderá êle o vencinento ou a remuneração, desde que as faltas nao crcedam a trés durante o rês.
 
@@ -615,13 +615,13 @@ II - Un terço do venci ento ou da renuneração diária, quando comparecer ao s
 
 **§ 3º** - Salvo nos casos expressamente provis - tos neste estatuto, é vedado dispensar o funcionário de re- cistro de ponto e abo ar faltas ao serviço.
 
-**§ 4º** - à infração do disposto no parãgrafo an terior determinará a responsabilidade da autoridade que ti- ver expodido a orden, sen projuizo da ação disciplinar qu e for cabível.
+**§ 4º** - à infração do disposto no parãgrafo an terior determinará a responsabilidade da autoridade que tiver expodido a orden, sen projuizo da ação disciplinar qu e for cabível.
 
 **Art. 111** - 0 Govêrno determinará:
 
 I - Para a repartição, o período de traba - lho diário; 1I - lara cada função, o núrero de horas diá rias de trabalho; IIJ - Para uma ou outra, o regine de trabalho em turnos consecutivos, quando for acon selhavel, indicando o núnero certo de horas de trabalho exigíveis por mês;
 
-IV - Quais os funcionários que, em virtud e das atribuições que desempenhan, não es tão obrigados a ponto. Art.-112 112 - O período de travalho, nos caso s de comprovada necessidade, poderá ser antecipado ou prorroga do pelos chefes de remartição ou serviço. Parágrado Unico - Ho caso de antecipação ou prorrogação desse período, sora renunerado o trabalho extra- ordinário, na forma estabelecida no Capitulo III deste Títu-
+IV - Quais os funcionários que, em virtud e das atribuições que desempenhan, não es tão obrigados a ponto. Art.-112 112 - O período de travalho, nos caso s de comprovada necessidade, poderá ser antecipado ou prorroga do pelos chefes de remartição ou serviço. Parágrado Unico - Ho caso de antecipação ou prorrogação desse período, sora renunerado o trabalho extraordinário, na forma estabelecida no Capitulo III deste Títu-
 
 04- Titulo.
 
@@ -633,7 +633,7 @@ I - Pelo ponto;
 
 II - Pela forna determinada, quanto aos fun - cionários rão sujeitos a ponto.
 
-**Art. 115** - As reposições devidas pelo funcioná rio e as indenizações por prejuizos que causar à Fazenda Pú- blica Istadual serão descontadas do vencimento ou da remunera ção, não podendo o desconto excede: à quinta parte da sua in- portância líquida.
+**Art. 115** - As reposições devidas pelo funcioná rio e as indenizações por prejuizos que causar à Fazenda Pública Istadual serão descontadas do vencimento ou da remunera ção, não podendo o desconto excede: à quinta parte da sua in- portância líquida.
 
 **Art. 116** - O vencimento ou a renureração dos funcionários não poderão ser objeto de arresto, sequestro ou penhora, salvo quando se tratar:
 
@@ -645,7 +645,7 @@ II - De dívidas por impostos e taxas para com a Fazenda Pública, em fase de co
 
 **Art. 117** - A partir da data da publicação do
 
-decreto que o pronover, ao funcionário, licenciado ou não , ficarão assegurados os direitos e o vencinento ou a remunera- ção decorrentes da pronoção. CAPITULO III Das gratificações
+decreto que o pronover, ao funcionário, licenciado ou não , ficarão assegurados os direitos e o vencinento ou a remuneração decorrentes da pronoção. CAPITULO III Das gratificações
 
 **Art. 118** - Poderão ser concedida gratificaç ão
 
@@ -659,13 +659,13 @@ II - Pela execução de trabalho de natureza es pecial, con risco da vida ou da 
 
 IV - Pela elaboração ou execução de trabalho técnico ou científico;
 
-V - A título de representação, quando en ser viço ou estudo fora do listado, ou quan- do designaão, polo Chefe do Poder Execu tivo, para fazer parte de órgao leg al de deliberação coletiva ou para função da sua confiança.
+V - A título de representação, quando en ser viço ou estudo fora do listado, ou quando designaão, polo Chefe do Poder Execu tivo, para fazer parte de órgao leg al de deliberação coletiva ou para função da sua confiança.
 
 **Art. 119** - A gratificação pelo exercício en de- terninadas zonas ou locais e pela execução de trabalhos de natureza especial, con risco da vida ou da saúde, será deter minada em lei.
 
 **Art. 120** - A gratificação pela prestação de ser viço extraordinário será:
 
-a) - previamente arbitrada pelo chefe da repar- tição ou serviço;
+a) - previamente arbitrada pelo chefe da repartição ou serviço;
 
 b) - paga por hora de trabalho prorrogado ou an tecipado.
 
@@ -673,7 +673,7 @@ b) - paga por hora de trabalho prorrogado ou an tecipado.
 
 -36-
 
-**§ 2º** - l'o caso da alínea h a gratificação se- rá paga por hora de traballo antecipado ou prorrogado, na mesna razão percebida pelo funcionário, em cada hora do pé- riodo normal, desco tada, porén, a prineira hora de prorro- cação ou antecipação, que não será renunerada en caso algum. $ 3º - ista gratificação não poderá exceder a uri terço do vencinento de un dia.
+**§ 2º** - l'o caso da alínea h a gratificação será paga por hora de traballo antecipado ou prorrogado, na mesna razão percebida pelo funcionário, em cada hora do pé- riodo normal, desco tada, porén, a prineira hora de prorro- cação ou antecipação, que não será renunerada en caso algum. $ 3º - ista gratificação não poderá exceder a uri terço do vencinento de un dia.
 
 **§ 4º** - No caso de renuneração o cálculo se r á feito na base do padrão de vencimento.
 
@@ -693,31 +693,31 @@ Parágrafo Único - O funcionario que receber im portancia relativa a serviço e
 
 I - Que atestar falsamente a prestação de ser viço extraordi: ário;
 
-II - lue se recusar, sem justo notivo, pres- tação de serviço extraordinário.
+II - lue se recusar, sem justo notivo, prestação de serviço extraordinário.
 
-**Art. 126** - O funcionário que exercer cargo de direção ou função gratificada não poderá perceber gratifica- ção por serviços ertraordinários. CAPITO IV Das diárias
+**Art. 126** - O funcionário que exercer cargo de direção ou função gratificada não poderá perceber gratificação por serviços ertraordinários. CAPITO IV Das diárias
 
-**Art. 127** - Ao funcionário que se deslocar tem- porariamente da r spectiva sede, no desemenho de suas atri- buições, poderá ser concedida, alén do transporte, uma diá - ria a título de indenização das despesas de alinen ação e pou sada.
+**Art. 127** - Ao funcionário que se deslocar temporariamente da r spectiva sede, no desemenho de suas atribuições, poderá ser concedida, alén do transporte, uma diá - ria a título de indenização das despesas de alinen ação e pou sada.
 
 **§ 1º** - Não será concedida diária ao funcionário rem vido ou transferido durante o período de trânsito.
 
-§ 2\* - lião caberá a concessão da diária quan do o deslocamento do funcionário constituir exigência permanen- te do cargo ou furção.
+§ 2\* - lião caberá a concessão da diária quan do o deslocamento do funcionário constituir exigência permanente do cargo ou furção.
 
 § 3· - Intende-se por sede a cidade, vila ou 10 calidade onde o funcionário tem evercício.
 
 § 4e - Lão se aplica o disposto neste artigo ao funcionario que se deslocar para fora do natado.
 
-**Art. 128** - A tabela de diárias bem como as auto ridades que as concederão deverão constar de regulamento ex- pedido pelo Che e do Poder Ixecutivo.
+**Art. 128** - A tabela de diárias bem como as auto ridades que as concederão deverão constar de regulamento expedido pelo Che e do Poder Ixecutivo.
 
 **Art. 129** - No caso de remuneração, o calculo das diárias será feito na base do padrão de vencinento do cargo.
 
 -38-
 
-**Art. 130** - O funcionário que indevidamente rece- ber diária será obrigado a restituir, de una só vez, a impor - tância recebida, ficando ainda sujeito a punição disciplinar.
+**Art. 130** - O funcionário que indevidamente receber diária será obrigado a restituir, de una só vez, a impor - tância recebida, ficando ainda sujeito a punição disciplinar.
 
-**Art. 131** - Será punido com pena de suspensão e , na reincidência, cor a de demissão a bem do serviço public o, o funcionário que, indobitarente, conceder diárias, con o ob- jetivo de remunerar outros serviços ou encargos. CAPITULO V custo Das ajudas de
+**Art. 131** - Será punido com pena de suspensão e , na reincidência, cor a de demissão a bem do serviço public o, o funcionário que, indobitarente, conceder diárias, con o objetivo de remunerar outros serviços ou encargos. CAPITULO V custo Das ajudas de
 
-**Art. 132** - A juizo da Administração, será conce- dida ajuda de custo ao funcionário que, en virtude de transfe rencia, remoção, noneação para cargo em comissão ou designa - ção para fu ção gratificada, serviço ou estudo no estrangei- ro, passar a ter exercício em nova sede.
+**Art. 132** - A juizo da Administração, será concedida ajuda de custo ao funcionário que, en virtude de transfe rencia, remoção, noneação para cargo em comissão ou designa - ção para fu ção gratificada, serviço ou estudo no estrangeiro, passar a ter exercício em nova sede.
 
 § 1\* -A ajuda de custo dentira-se a indenizar o funcionário das despesas de viagen e de nova instalação.
 
@@ -733,15 +733,15 @@ II - lue se recusar, sem justo notivo, pres- tação de serviço extraordinário
 
 **Art. 134** - lião se á concedida ajuda de custo:
 
-I - Ao funcionário que se afastar da sede ou a ela voltar, en virtude de randato ele- tivo;
+I - Ao funcionário que se afastar da sede ou a ela voltar, en virtude de randato eletivo;
 
 II - Ao que for posto à disposição do govêrno federal, estadual ou municipal;
 
-III - Ao que for transferido ou removido a pe- dido, ou por permuta. Paragrafo Unico - Dentro do período de dois a nos, o funcionário obrigado a mudar de sede poderá receber, apenas, um terço da ajuda de custo que lhe caberia.
+III - Ao que for transferido ou removido a pedido, ou por permuta. Paragrafo Unico - Dentro do período de dois a nos, o funcionário obrigado a mudar de sede poderá receber, apenas, um terço da ajuda de custo que lhe caberia.
 
 **Art. 135** - Quando o funcionário for incumbido de serviço que o obrigue a permanecer iora da sede por mais de tri ta dias, poderá receber ajuda de custo, sem prejuízo das diárias que lhe couberer, Parágrafo Unico - A importância dessa ajuda de custo cerá fixada na forra do art. 103, não podendo exceder a quantja relativa a un més de vencimento ou remuneração.
 
-**Art. 136** - Restituirá a ajuda de custo que ti- ver recebido:
+**Art. 136** - Restituirá a ajuda de custo que tiver recebido:
 
 I - O funcionário que não seguir para a nova sede dentro dos prazos fixados, salvo no tivo independente de sua vontade, devida rente comprovado;
 
@@ -751,9 +751,9 @@ II - O funcionário que, antes de terminado o desempenho da incumbência que lhe
 
 -40 - parceladamente, a juizo da autoridade que houver concedido a ajuda de custo, salvo no caso de recebinento indevido, em que a importância por devolver será descontada integralmente d o vencimento ou remuneração, sem que se deixe de aplicar a pe- ra disciplinar.
 
-**§ 2°** - A responsabilidade pela restituição de que trata éste artigo atinge exclusivanente a pessoa do fun- cionario.
+**§ 2°** - A responsabilidade pela restituição de que trata éste artigo atinge exclusivanente a pessoa do funcionario.
 
-§ 3\* - Si o regresso do funcionário for determi nado pela autoridade competente, ou por motivo de força mai- or devidamente comprovado, não ficará ele obrigado a resti - tuir a ajuda de custo.
+§ 3\* - Si o regresso do funcionário for determi nado pela autoridade competente, ou por motivo de força maior devidamente comprovado, não ficará ele obrigado a resti - tuir a ajuda de custo.
 
 **Art. 137** - Compete ao Chefe do Foder Executiv o arbitrar a ajuda de custo que será paga ao funcionario desig nado para serviço ou estudo no estrangeiro. CAPITULO VI Das férias
 
@@ -765,7 +765,7 @@ II - O funcionário que, antes de terminado o desempenho da incumbência que lhe
 
 **Art. 139** - Durante as férias o funcionário terá direito a todas as vantajens, cono si estivesse em exercício.
 
-**Art. 140** - Caberá ao chefe da repartição ou do serviço organizar, no nés de dezembro, a escla de férias pa- ra o ano seguinte, que poderá alterar de acórdo con as conve
+**Art. 140** - Caberá ao chefe da repartição ou do serviço organizar, no nés de dezembro, a escla de férias para o ano seguinte, que poderá alterar de acórdo con as conve
 
 niências do serviço.
 
@@ -783,7 +783,7 @@ niências do serviço.
 
 I - Para tratanento de sua saúde;
 
-II - Quando acidentado no exercício de suas a - tribuições ou atacado de doença profissio- nal;
+II - Quando acidentado no exercício de suas a - tribuições ou atacado de doença profissional;
 
 III - Quando acometido das doenças especificadas no artigo 160;
 
@@ -807,17 +807,17 @@ VIII - Ho caso previsto no artigo 172.
 
 **Art. 148** - Finda a licença, o funcionário deve rá reassumir, inediatanente, o exercício do cargo, salvo prorrogação. Parágrafo Unico - A intração deste artigo im - portará na perda total do vencimento ou remuneração e,si a ausência exceder a trinta dias, na demissão por abandono do cargo.
 
-**Art. 149** - A licença poderá ser prorrogada ex- offício, ou mediante solicitação do funcionário.
+**Art. 149** - A licença poderá ser prorrogada ex-offício, ou mediante solicitação do funcionário.
 
-Parágrafo Único - O pedido de prorrogação deve rá ser apresentado antes de findo o prazo da licença; si in deferido, contar-se-á como de licença o período compreendi- do entre a data da terminação desta e a do conhecimento ofi cial do despacho denegatório.
+Parágrafo Único - O pedido de prorrogação deve rá ser apresentado antes de findo o prazo da licença; si in deferido, contar-se-á como de licença o período compreendido entre a data da terminação desta e a do conhecimento oficial do despacho denegatório.
 
 -43-
 
-**Art. 180** - As licenças concedidas dentro de ses senta dias contados da terninação da anterior serão conside- rados como prorrogação.
+**Art. 180** - As licenças concedidas dentro de ses senta dias contados da terninação da anterior serão considerados como prorrogação.
 
 **Art. 151** - O funcionário não poderá permanec er en licença por prazo superior a vinte e quatro meses.
 
-**Art. 152** - Decorrido o prazo estabelecido no ar tiço anterior, o funcionário será sumetido à inspeção médi- ca e aposentado, si for considerado definitivamente inválido para o serviço público em geral.
+**Art. 152** - Decorrido o prazo estabelecido no ar tiço anterior, o funcionário será sumetido à inspeção médica e aposentado, si for considerado definitivamente inválido para o serviço público em geral.
 
 **Art. 153** - Im gôzo de licença, o funcionário não contará tempo para nenhum efeito, exceto quando se tratar de licença concedida a cestante, a funcionário acidentado em ser viço ou atacado de doença profissional.
 
@@ -837,9 +837,9 @@ b) - ex-offício.
 
 § 3\* - As licenças superiores a trinta dias só poderão sor concedidas nediante inspeção por junta nédica. Excepcionalmente, a juizo da adninistração, si não for conve niente a ida de junta médica à localidade de residência do funcionário, a prova de doença poderá ser feita mediante ato tado rédico, reservando-se a adninis ração a faculdade de ex isir a inspeção por outro médico ou junta nédica.
 
-**§ 4º** - 0 atestado médico e o laudo da junta de- verão indicar minuciosa e claramente a natureza e a sede do ral de que está atacado o funcionário.
+**§ 4º** - 0 atestado médico e o laudo da junta deverão indicar minuciosa e claramente a natureza e a sede do ral de que está atacado o funcionário.
 
-§ 5\* - Verificando-se, em qualquer tempo, ter s1 do fracioso o atestado ou o laudo da junta, o Departarentodo Serviço público pronoverá a demissão, a ber do serviço públi co, do funcionário que aproveitar a fraude. Igual penalida- de será aplicada aos médicos, quando estes foren funcionários.
+§ 5\* - Verificando-se, em qualquer tempo, ter s1 do fracioso o atestado ou o laudo da junta, o Departarentodo Serviço público pronoverá a demissão, a ber do serviço públi co, do funcionário que aproveitar a fraude. Igual penalidade será aplicada aos médicos, quando estes foren funcionários.
 
 **§ 68** - O funcionário licenciado para tratamento da saúde não poderá dedicar-se a qualquer atividade renunera da, sob pena de ter cassada a licença e de ser denitido por abandono do carco.
 
@@ -851,7 +851,7 @@ b) - ex-offício.
 
 -45 - profissional, terá direito a licença co: vencinento ou renu- neração.
 
-**§ 18** - Intende-se por doença profissional a que se deva atribuir, cono relação de efeito e causa, às condi- ções inerentes ao serviço ou a fatos nele ocorridos.
+**§ 18** - Intende-se por doença profissional a que se deva atribuir, cono relação de efeito e causa, às condições inerentes ao serviço ou a fatos nele ocorridos.
 
 **§ 29** - Acidente é o evento danoso que tenho co- no causa, mediata ou imediata, o erercício das atribuições i nerentes ao cargo.
 
@@ -865,13 +865,13 @@ b) - ex-offício.
 
 **Art. 160** - 0 funcionário atacado de tuberculose ativa, alienação rental, neoplasia malígna, cegueira, lepra ou paralisia, será compulsoriamente licenciado, con vencinen to ou renuneração.
 
-**Art. 161** - O funcionario, durante a licença, fi cará obrigado a seguir rigorosanente o tratarento médico ade
+**Art. 161** - O funcionario, durante a licença, ficará obrigado a seguir rigorosanente o tratarento médico ade
 
 -46 atequado à doença, sob pena de lhe ser suspenso o pa janento do vencinento ou remuneração. Parágraro Unico - A repartição competente fisca lizará a observância do disposto neste Artigo.
 
-**Art. 162** - A licença será convertida em aposen- tadoria, na forra do artigo 152, e antes do prazo aí estabe- lecido, quanûo assin opinar a junta nédica, por considerar de finitiva, para o serviço público en geral, a invalidez do fun cionario. Licorra à funcionária sestante
+**Art. 162** - A licença será convertida em aposentadoria, na forra do artigo 152, e antes do prazo aí estabelecido, quanûo assin opinar a junta nédica, por considerar de finitiva, para o serviço público en geral, a invalidez do fun cionario. Licorra à funcionária sestante
 
-**Art. 163** - A' funciorária gestante será concedi- da, nediante inspeção médica, licença, por três neses, com vencimento ou remuneração. SECÇÃO V Licença por motivo de doença en pessoa da família
+**Art. 163** - A' funciorária gestante será concedida, nediante inspeção médica, licença, por três neses, com vencimento ou remuneração. SECÇÃO V Licença por motivo de doença en pessoa da família
 
 **Art. 164** - Ao funcionário poderá ser concedida licença, por notivo de doença en pessoa de sua familia, cujo none conste de seu assentamento individual.
 
@@ -893,9 +893,9 @@ III - Sem vencimento ou remuneração, si exceder
 
 **§ 20** - O funcionário desincorporado reassumirá, inediatanente, o exercício, sob pena de perda do venciment o ou remureração e, si a ausência exceder a trinta dias, de de missão, por abandono do cargo.
 
-**§ 3º** - Quando a desincorporação se verificar em lugar diverso do da sede, os prazos para a apresentação se- rão os rarcados no art. 38.
+**§ 3º** - Quando a desincorporação se verificar em lugar diverso do da sede, os prazos para a apresentação serão os rarcados no art. 38.
 
-**Art. 166** - Ao funcionário que houver feito cur- so para ser adnitido coro oficial da reserva das forças arra das, será tarben o rcedida licenta con vencimento ou remune- ração, durante os estágios prescritos pelos regularentos mi- litæres. SECÇÃO VII Licença para tratar de interesses particulares
+**Art. 166** - Ao funcionário que houver feito curso para ser adnitido coro oficial da reserva das forças arra das, será tarben o rcedida licenta con vencimento ou remuneração, durante os estágios prescritos pelos regularentos mi- litæres. SECÇÃO VII Licença para tratar de interesses particulares
 
 **Art. 167** - Depois de dois anos de exercício, o funcionário poderá obter licença, sem vencimento ou remunera ção, para tratar de interesses particulares.
 
@@ -907,7 +907,7 @@ III - Sem vencimento ou remuneração, si exceder
 
 **Art. 163** - Não será concedida licença para tra tar de interesses particulares ao funcionário noneado, remo vido ou transferido, antes de assumir o exercício.
 
-**Art. 169** - Só poderá ser concedida nova licen- ça depois de decorridos dois anos da terminação da anterior
+**Art. 169** - Só poderá ser concedida nova licença depois de decorridos dois anos da terminação da anterior
 
 **Art. 170** - O funcionário poderá, a qualquer tempo, reassunir o exercício, desistindo da licença.
 
@@ -929,7 +929,7 @@ III - Sem vencimento ou remuneração, si exceder
 
 **Art. 176** - As casas de propriedade do Estado que não foren necessárias aos serviços públicos, poderão ser cedi das, por aluguel, aos funcionarios, na forna das disposiçõe s vigentes.
 
-**Art. 177** - Ao cônjuge ou, na falta deste, a pes soa que provar ter feito despesas em virtude do falecinentodo funcionário, será concedida, a título de fureral, a importan- cia correspondente a um mês de vencimento ou remuneração.
+**Art. 177** - Ao cônjuge ou, na falta deste, a pes soa que provar ter feito despesas em virtude do falecinentodo funcionário, será concedida, a título de fureral, a importancia correspondente a um mês de vencimento ou remuneração.
 
 **§ 1º** - A despesa correrá pela dotação própria do cargo, não poderdo por esse motivo o novo ocupante entrar em exercício entes do transcurso de trinta dias.
 
@@ -943,7 +943,7 @@ III - Sem vencimento ou remuneração, si exceder
 
 **Art. 180** - O vencimento, a rennoração ou o pro vento do funcionário não poderão sofrer outros desco tos que não foren os origatórios e os autorizados previstos en lei.
 
-**Art. 181** - do funcionário estudante, na ricula- do em estabelecinento de ensino e que for removido ou trans- ferido, será assegurada matrícula en estabelecinento congêne re no local de sede da nova repartição ou serviço, eu qual - quer época e independentenente da existência da vaga. Parágrafo Unico - Assa concessão é extensiva às pessoas da fanília do funcionário removido ou transferido , cuja subsistência esteja a seu cargo. CARTULO IX da es abilidade
+**Art. 181** - do funcionário estudante, na ricula- do em estabelecinento de ensino e que for removido ou transferido, será assegurada matrícula en estabelecinento congêne re no local de sede da nova repartição ou serviço, eu qual - quer época e independentenente da existência da vaga. Parágrafo Unico - Assa concessão é extensiva às pessoas da fanília do funcionário removido ou transferido , cuja subsistência esteja a seu cargo. CARTULO IX da es abilidade
 
 **Art. 182** - O funcionário, ocupante de carço de provimento orativo, aduirirá estabilidade:
 
@@ -973,25 +973,25 @@ II - O cargo for huprimido por lei e não se tor nar possível o seu aproveitane
 
 **Art. 187** - O funcionário, ocupante de cargo de provinento efetivo, será aposentado, compulsoriamente:
 
-I - quando atingir a idade de 68 anos ou ou- tra, inferior, que a lei estabelecer pa- ra deterninados cargos ou carpiras, ten do em vista a natureza especial de suas atribuições;
+I - quando atingir a idade de 68 anos ou outra, inferior, que a lei estabelecer para deterninados cargos ou carpiras, ten do em vista a natureza especial de suas atribuições;
 
 II - Quando verificada a sua invalidez para o serviço publico;
 
 III - Quando invalidade em consequência de aci dente ou agrescão não provocada, no exer cício de suas atribuições, ou de doença prorissional;
 
-IV - l ando atacado de tuberculose ativa, alie nação men'al, neoplasia nalígna, ceguei- ra, lepra ou paralisia que o impeça de lo comover-se;
+IV - l ando atacado de tuberculose ativa, alie nação men'al, neoplasia nalígna, cegueira, lepra ou paralisia que o impeça de lo comover-se;
 
-V - Quando o seu afastanento se impuser no in teresse do serviço público ou por conve- niência do r gine;
+V - Quando o seu afastanento se impuser no in teresse do serviço público ou por conveniência do r gine;
 
-VI - Quando depois de haver gozado licença pa ra o tratamento de saúde, pelo prazo má- xino admitido neste Estatuto, for verifi cado não estar em condições de reassunir o exercício do cargo.
+VI - Quando depois de haver gozado licença pa ra o tratamento de saúde, pelo prazo má- xino admitido neste Estatuto, for verificado não estar em condições de reassunir o exercício do cargo.
 
 -53-
 
 § 1\* - A aposentadoria dependente de inspeção nédica só será decretada depois de verificada a impossibi lidade da readaptação do funcionário.
 
-**§ 28** - O laudo da junta médica deverá mencio- nar a natureza e a sede da doença oulesão, declarando si o funcionário se encontra inválido para o exercício da fun ção ou para o serviço público em geral.
+**§ 28** - O laudo da junta médica deverá mencionar a natureza e a sede da doença oulesão, declarando si o funcionário se encontra inválido para o exercício da fun ção ou para o serviço público em geral.
 
-**Art. 188** - loderá ser aposentado, independen- temente de inspeção de saúde, a pedido ou ex-offício, o funcionário, ocupante de cargo de provimento cretivo, que contar mais de 35 anos de efetivo exercício e for julgado merecedor desse prênio, polos bons e leais serviços pres- tados à adrinistração pública.
+**Art. 188** - loderá ser aposentado, independentemente de inspeção de saúde, a pedido ou ex-offício, o funcionário, ocupante de cargo de provimento cretivo, que contar mais de 35 anos de efetivo exercício e for julgado merecedor desse prênio, polos bons e leais serviços prestados à adrinistração pública.
 
 **Art. 139** - O provento la aposentadoria será:
 
@@ -999,21 +999,21 @@ I - igual ao vencimento ou remuneração da a tividade, nos casos do artigo ante
 
 II - troporcional ao tempo de serviço, na re zão de um trinta avos por ano, sôbre o vencimento ou renuneração da atividade, nos denais casos.
 
-§ 1e - A lei poderá permitir a aposontadoria, con provento igual ao vencinento ou remuneração da ativi- dade, antes de 30 anos de efetivo exercício, para os fun- cionários de deterrinados cargos e carreiras, teido envis ta a natureza especial de suas atribuições.
+§ 1e - A lei poderá permitir a aposontadoria, con provento igual ao vencinento ou remuneração da atividade, antes de 30 anos de efetivo exercício, para os funcionários de deterrinados cargos e carreiras, teido envis ta a natureza especial de suas atribuições.
 
 § 2\* - 0 provento da aposentadoria não poderá ser superior ao vencimento ou renuneração da atividade, nen incerin a um terço.
 
-**Art. 190** - As disposies relativas à aposenta- doria aplican-se ao funcionário en comissão, que contar
+**Art. 190** - As disposies relativas à aposentadoria aplican-se ao funcionário en comissão, que contar
 
--54- contar mais de 15 anos de exercício efotivo e ininterrupto em cargo de provinento dessa natureza, seja ou não ocupan- te de cargo de provimento efetivo.
+-54- contar mais de 15 anos de exercício efotivo e ininterrupto em cargo de provinento dessa natureza, seja ou não ocupante de cargo de provimento efetivo.
 
 **Art. 191** - O funcionário interino não poderá ser aposentado.
 
-**Art. 192** - Durante o período do estágio proba- tório o funcionário só terá direito à aposentadoria, nos ca sos dos itens III e IV do art. 187.
+**Art. 192** - Durante o período do estágio probatório o funcionário só terá direito à aposentadoria, nos ca sos dos itens III e IV do art. 187.
 
 **Art. 193** - A' aposentadoria nos casos dos itens III e IV do art. 187, precederá, sempre, a licença para tra tamento de saúdo.
 
-**Art. 194** - O furcionário deverá aguardar en ex- ercício a inspeção de saúde, salvo si estiver licenciado. Parágrafo Unico - Si a junta médica declarar que o funcionário se acha en condições de ser aposentado, se rá ele afastado do exercício do cargo, a partir da data do res pectivo laudo.
+**Art. 194** - O furcionário deverá aguardar en exercício a inspeção de saúde, salvo si estiver licenciado. Parágrafo Unico - Si a junta médica declarar que o funcionário se acha en condições de ser aposentado, se rá ele afastado do exercício do cargo, a partir da data do res pectivo laudo.
 
 **Art. 195** - C funcionário que se recusar a inspe ção médica, quando julgada necessária, será punido com pena de suspensão. Parágrafo Unico - A suspensão cessará no dia em que se realizar a inspeção.
 
@@ -1025,7 +1025,7 @@ I - A acunulação de cargos ou funções, ben co mo as de cargos e funções, d
 
 - 55- os da União ou Lunicipios e com os das entidades que exercem função delegada de poder público, ou são por êste man tidas ou administradas;
 
-II - A acurulação de disponibilidade e apo- sentadoria, bem cono a de una ou outra con cargo ou função.
+II - A acurulação de disponibilidade e aposentadoria, bem cono a de una ou outra con cargo ou função.
 
 **Art. 193** - Não se compreendem na proibição de acumular, desde que tenhan correspondência com a fun - ção princival:
 
@@ -1059,21 +1059,21 @@ II - Adicionais por tempo de serviço.
 
 **Art. 200** - I' vedado o exercício gratuito de função ou cargo renunerado.
 
-**Art. 201** - O funcionário ocupante de cargo erg tivo, aposentado ou em disponibilidade, poderá ser nonead o para cargo em comissão, perdendo, durante o exercício des- se cargo, o vencinento ou remuneração do cargo el tivo, ou o provento da inatividade, salvo si optar pelo nesto.
+**Art. 201** - O funcionário ocupante de cargo erg tivo, aposentado ou em disponibilidade, poderá ser nonead o para cargo em comissão, perdendo, durante o exercício desse cargo, o vencinento ou remuneração do cargo el tivo, ou o provento da inatividade, salvo si optar pelo nesto.
 
 **Art. 202** - + oderão, tamen, optar pelo venci - rento ou renur ração do respectivo cargo, ou pelo provento da inatividade:
 
-a) - o funcionário ocupante de cargo efetivo, posentado ou em disponibilidade, que, por nomeação do fresidente da Repíblica, exer cer outras funções de governo ou adminis- tração, em qualquer parte do território na cional;
+a) - o funcionário ocupante de cargo efetivo, posentado ou em disponibilidade, que, por nomeação do fresidente da Repíblica, exer cer outras funções de governo ou administração, em qualquer parte do território na cional;
 
-b) - o funcionário ocupante de cargo efetivo , aposentado ou em disponibilidade, que, por nomeação do Chefe do Foder Axecutivo, ex- ercer outras funções de covérno ou adminis tração en qualquer ponto do Detado.
+b) - o funcionário ocupante de cargo efetivo , aposentado ou em disponibilidade, que, por nomeação do Chefe do Foder Axecutivo, exercer outras funções de covérno ou adminis tração en qualquer ponto do Detado.
 
-**Art. 203** - Ressalvado o disposto no artico an- terior, nenhum funcionário ocupante de cargo efetivo, apo - sentado ou em disponibilidade, poderá exercer, en conissão, outro cargo ou função sem prévia e expressa autorização do Chefe do Poder Ixecutivo.
+**Art. 203** - Ressalvado o disposto no artico anterior, nenhum funcionário ocupante de cargo efetivo, apo - sentado ou em disponibilidade, poderá exercer, en conissão, outro cargo ou função sem prévia e expressa autorização do Chefe do Poder Ixecutivo.
 
-§ 1\* - Si o cargo ou a função for de chefia ou direção, o furcionario perderá- apenas, durante o exercício do nesno, o vencinento ou a remuneração, e si for aposenta- do ou em disponibilidade, o respectivo provento.
+§ 1\* - Si o cargo ou a função for de chefia ou direção, o furcionario perderá- apenas, durante o exercício do nesno, o vencinento ou a remuneração, e si for aposentado ou em disponibilidade, o respectivo provento.
 
 -57 -
 
-**§ 2º** - Si o cargo não for de chefia ou direção, o funcionário perderá o vencinento ou a remuneração, e si for aposentado ou en disponilidade, o respectivo provento, con- tando o tomo, aponas, para efeito de disponibilidade ou apo sentadoria.
+**§ 2º** - Si o cargo não for de chefia ou direção, o funcionário perderá o vencinento ou a remuneração, e si for aposentado ou en disponilidade, o respectivo provento, contando o tomo, aponas, para efeito de disponibilidade ou apo sentadoria.
 
 **Art. 204** - O fucionário aposentado ou em dispo nibilidade, quando designado para órgão lojal de deliberação coletiva, poderá perceber a gratificação respectiva, além do provento da inatividade.
 
@@ -1081,13 +1081,13 @@ b) - o funcionário ocupante de cargo efetivo , aposentado ou em disponibilidade
 
 **§ 10** - Provada a boa fé, o funcionário será man tido no cargo ou função que exercer há nais tempo.
 
-§ 2\* - En caso contrário, o funcionário demiti- do ficará ainda inhabi itado, pelo prazo de cico anos, para o exercício de fu ção ou cargo público, inclusive en entida- des que erercem fução delo ada de poder público, ou são por éste rantidas ou altinistradas.
+§ 2\* - En caso contrário, o funcionário demiti- do ficará ainda inhabi itado, pelo prazo de cico anos, para o exercício de fu ção ou cargo público, inclusive en entidades que erercem fução delo ada de poder público, ou são por éste rantidas ou altinistradas.
 
-**Art. 206** - As autoridades civís e os cheres de serviço, ben cono os diretores ou responnáveis pelas entida- des ror ridas no § 2× do art. anterior, e os riscais ou re - presentantes dos poderes públicos junto às nestas, que tive- rer conhecirento de que qualquer dos seus subordinados ou qualquer empregado de empresa sujeita à fiscalização está no gozo de acurulação proibida, farao a devida conunicação ao órgão cometente, para os fins indicados no artico anterior. Paragraro único - qualquer cidadão poderá denun ciar a eristência de acumulação.
+**Art. 206** - As autoridades civís e os cheres de serviço, ben cono os diretores ou responnáveis pelas entidades ror ridas no § 2× do art. anterior, e os riscais ou re - presentantes dos poderes públicos junto às nestas, que tive- rer conhecirento de que qualquer dos seus subordinados ou qualquer empregado de empresa sujeita à fiscalização está no gozo de acurulação proibida, farao a devida conunicação ao órgão cometente, para os fins indicados no artico anterior. Paragraro único - qualquer cidadão poderá denun ciar a eristência de acumulação.
 
 ~58- САЛЕЛО ХІІ Da ascistencia ao funcionário
 
-**Art. 207** - O Governo Astadual pronoverá o ben es- tar e o aperfeiçoamento físico, intelectual e noral dos funcio nários e de suas farílias. Parágrafo Unico - Con essa finalidade serão orga- nizados:
+**Art. 207** - O Governo Astadual pronoverá o ben estar e o aperfeiçoamento físico, intelectual e noral dos funcio nários e de suas farílias. Parágrafo Unico - Con essa finalidade serão organizados:
 
 I - Um plano de assistência, que compreenderá a previdência, seguro, assistencia médico-den taria e hospitalar, sanatórios, colônias de férias e cooperativisno;
 
@@ -1097,13 +1097,13 @@ III - Curso de aperfeiçoamento e ospecialização profissional;
 
 IV - Cursos de extensão, conferencias, congres - sos, publicações e trabalhos referentes ao serviço publico.
 
-V - Centros de educação física e cultural para recreio e aperfeiçoarento noral e intelectu al dos funcionarios e de suas fanílias, fó- ra das horas de trabalho;
+V - Centros de educação física e cultural para recreio e aperfeiçoarento noral e intelectu al dos funcionarios e de suas fanílias, fóra das horas de trabalho;
 
 VI - Viagens de estudos e visitas a serviços de utilidade pública, para especialização e a- porfeiçoamento.
 
 **Art. 208** - Os funcionários poderão fundar associa gões para fins berericentes, recreativos e de econonia ou coo- perativiso.
 
-Parágrafo Único - n' proibida, no entanto, a fun- dação de sindicatos de funcionários.
+Parágrafo Único - n' proibida, no entanto, a fundação de sindicatos de funcionários.
 
 - 59- CAPITULO XIV Do direito de petição
 
@@ -1111,13 +1111,13 @@ Parágrafo Único - n' proibida, no entanto, a fun- dação de sindicatos de fun
 
 I - Nenhuma solicitação, qualquer que seja a a sua forma, poderá ser: a' - dirigida à antoridade inco petente para de cidi-la, e
 
-b) - encaminhada, sinão nor intermédio da auto- ridade a que estiver direta e imediatamente subordinado o funcionário.
+b) - encaminhada, sinão nor intermédio da autoridade a que estiver direta e imediatamente subordinado o funcionário.
 
 II - O pedido de reconsideração só será cabi - vel quando contiver novos argumentos e se rá sempre dirigido a autoridade que tiver expedido o ato ou prorerido a decisão.
 
 III - benhur pedido de reconsideração poderá ser renovado.
 
-IV - O pedido de reconsideração deverá ser de- cidido no prazo máximo de oito dias.
+IV - O pedido de reconsideração deverá ser decidido no prazo máximo de oito dias.
 
 V - Só caberá recurso quando houver pedido de reconsideração desatendido, ou não decidi do no prazo leçal.
 
@@ -1129,29 +1129,29 @@ VII - lenhum recurso poderá ser encaminhado mais de una vez à mesra autoridade
 
 **§ 1º** - 4 decisão firal dos recursos, a que se refe re este artigo, deverá ser dada dentro co prazo náximo de no venta dias, contados la data do recebimento na repartição, e una vez proferida, será inediatarente publicada sob pena de responsabilidade do funcionário infrator.
 
-**§ 28** - Os pedidos de reconsideração e os recursos não ten efeito suspensivo; os que foren providos, porén, da- rão lugar às retificações necessárias, retroagindo os seus efeitos à data do ato inpugnado, desce que outra providência não determine a autoridade, quanto aos efeitos relativos ao passado.
+**§ 28** - Os pedidos de reconsideração e os recursos não ten efeito suspensivo; os que foren providos, porén, darão lugar às retificações necessárias, retroagindo os seus efeitos à data do ato inpugnado, desce que outra providência não determine a autoridade, quanto aos efeitos relativos ao passado.
 
 **Art. 210** - C direito de pleitear, na esfera admi - nistrativa, prescreve a partir da data da publicação no órgao oficial do ato inpugnado, ou, quando éste for de natureza re servada, da data em que dele tiver conhecinento o funcioná - rio:
 
-I - In cinco anos, quanto aos atos de que decor- reram a deniscão, aposentadoria ou disponibi lidade do funcionário, e 1l - ar cento e vinte dias, nos denais casos. Parágrafo Unico - Os recursos ou pedidos de recon- sideração, quando cabíveis, e apresentados dentro dos prazos de que trata este artigo, interrompem a prescrição, até duas vezes no raziro, deterninando a contagen de novos prazos a partir da data em que houve a publicação oficial do despacho denegatório ou restritivo do pedido.
+I - In cinco anos, quanto aos atos de que decorreram a deniscão, aposentadoria ou disponibi lidade do funcionário, e 1l - ar cento e vinte dias, nos denais casos. Parágrafo Unico - Os recursos ou pedidos de reconsideração, quando cabíveis, e apresentados dentro dos prazos de que trata este artigo, interrompem a prescrição, até duas vezes no raziro, deterninando a contagen de novos prazos a partir da data em que houve a publicação oficial do despacho denegatório ou restritivo do pedido.
 
-**Art. 211** - O funcionário só poderá recorrer ao Po- der Judiciário depois de esgotados todos os recursos da esfe ra administrotiva, ou após a expiração do prazo a que se re- fere o § 1× do artigo 209. Parágrafo Inico - 0 funcionário que recorrer ao Pg der Judiciário ficara obrigado a comunicar essa iniciativa ao seu chefe inediato, para que este providencie a remes-
+**Art. 211** - O funcionário só poderá recorrer ao Poder Judiciário depois de esgotados todos os recursos da esfe ra administrotiva, ou após a expiração do prazo a que se refere o § 1× do artigo 209. Parágrafo Inico - 0 funcionário que recorrer ao Pg der Judiciário ficara obrigado a comunicar essa iniciativa ao seu chefe inediato, para que este providencie a remes-
 
 -61- renessa do processo ao juiz cometente, cono peça instrutiva da ação judicial. CIPLO III Dos deveres e da ação disciplinar
 
 **Art. 212** - São deveres do funcionerio:
 
-I - Comarocer na repartição às horas do tra- balho oráinário e às do estraordinário , quando convocado, execntando os serviço s que lhe competirem;
+I - Comarocer na repartição às horas do trabalho oráinário e às do estraordinário , quando convocado, execntando os serviço s que lhe competirem;
 
 II - Cumprir as ordens dos superiores, repre - sentando quando forer manifestamente ile- cais;
 
-III - Deserpenhar con zélo e presteza os traba- lhos de que for in umbido;
+III - Deserpenhar con zélo e presteza os trabalhos de que for in umbido;
 
-IV - Guardar sigilo sobre os assuntos da repar tição e sobre despachos, decisões ou pro- vidências;
+IV - Guardar sigilo sobre os assuntos da repar tição e sobre despachos, decisões ou providências;
 
-V - Representar aos seus chefes imedintos so- pre todas as irro ulariaades que de tiver conhecimento e que ocorrerem na reparti - ção em que servir, ou às autoridades supe riores, por intermédio dos respectivos che fes, mando estes não tonaron eu conside- ração suas reprosentações;
+V - Representar aos seus chefes imedintos so- pre todas as irro ulariaades que de tiver conhecimento e que ocorrerem na reparti - ção em que servir, ou às autoridades supe riores, por intermédio dos respectivos che fes, mando estes não tonaron eu consideração suas reprosentações;
 
-VI - Tratar cor: urbanidade as partes, atenden- do-as sem preferencias pessoais;
+VI - Tratar cor: urbanidade as partes, atendendo-as sem preferencias pessoais;
 
 VII -Residir n. local onde oxerce o cargo ou nè diante autorização, em localidade vizinha, si não houver inconveniente para o serviço;
 
@@ -1163,7 +1163,7 @@ IX - Providenciar para que esteja sempre em ór der, no assentamento individual,
 
 X - l'anter espírito de cooperação e solidarie dade com os companheiros de trabalho;
 
-XI - Amparar a f'amília, tendo em vista os prin cípios constitucionais, instituindo, ain- da, pensão que lhe assegure ben estar fu- turo;
+XI - Amparar a f'amília, tendo em vista os prin cípios constitucionais, instituindo, ainda, pensão que lhe assegure ben estar futuro;
 
 XII - frazer em dia a sua coleção de leis, regu lanentos, reginentos, instruções e ordens de serviço;
 
@@ -1171,9 +1171,9 @@ XIII - 'Velar pela econonia do naterial do Estado e pela conservação do que co
 
 XIV - Apresentar-se convenientemente trajado em serviço ou con o uniforne que for determi nado para cada caso;
 
-XV - Comparecer às comemorações civicas; X VI - Apresentar relatório ou resumos de suas a tividades, nas hipóteses e prazos previs- tos em lei, regulamento ou regimento;
+XV - Comparecer às comemorações civicas; X VI - Apresentar relatório ou resumos de suas a tividades, nas hipóteses e prazos previstos em lei, regulamento ou regimento;
 
-XVII - Atender prontamente, com preferência sobre qu lquer outro serviço, às requisições de papéis, documentos, informações ou provi- dências que lhe foren feitas pelas autori dades judiciarias, para defesa do Istado, em juízo;
+XVII - Atender prontamente, com preferência sobre qu lquer outro serviço, às requisições de papéis, documentos, informações ou providências que lhe foren feitas pelas autori dades judiciarias, para defesa do Istado, em juízo;
 
 XVIII - Sugerir providências tendentes à melhoria dos serviços.
 
@@ -1185,17 +1185,17 @@ I - Censurar, pela imprensa ou outro qualquer meio; as autoridades constituidas,
 
 II - Retirar, sen prévia permissão da autorida de competente, qualquer documento ou obje to existente na repartição;
 
-III - Entreter se, durante as horas de trabalho, en palestras, leituras ou outras ativida- des estranhas ao serviço;
+III - Entreter se, durante as horas de trabalho, en palestras, leituras ou outras atividades estranhas ao serviço;
 
 IV - Deixar de co parecer ao serviço sen causa justificável;
 
 V - Atender a pessoas na repartição, para tra tar de assuntos particulares;
 
-VI - Promover manifentações de aprêço ou desa- preço dentro da repartição, ou tornar -se solidário com elas;
+VI - Promover manifentações de aprêço ou desapreço dentro da repartição, ou tornar -se solidário com elas;
 
 VII - Exercer comércio entre os companheiros de serviço, promover ou subscrever listas de donativos, dentro da repartição;
 
-VIII - Deixar de representar sôbre ato cujo cum- primento lhe caiba, quando manifesta sua ilegalidade;
+VIII - Deixar de representar sôbre ato cujo cumprimento lhe caiba, quando manifesta sua ilegalidade;
 
 I - Supregar material do serviço público en serviço particular.
 
@@ -1207,7 +1207,7 @@ I - Tazer contratos de natureza comercial e in
 
 II- Exercer funções de direção ou gerência de empresas bancárias ou industriais, ou de sociedades conerciais, subvencionadas ou não pelo Govêrno;
 
-III- Requerer ou promover a concessao de pri- vilégios, garantias de juros ou outro s favores semelhantes, federais, estaduais ou municipais, exceto privilégio de inven ção própria;
+III- Requerer ou promover a concessao de privilégios, garantias de juros ou outro s favores semelhantes, federais, estaduais ou municipais, exceto privilégio de inven ção própria;
 
 IV- axercer, nesno fora das horas de traña - lho, emprêgo o função em empresas, esta belecimentos ou instituições que tenham relações com o Govêrno, em matéria que se relacione con a finalidade da repartição ou serviço em que esteja lotado;
 
@@ -1219,17 +1219,17 @@ VII- Incitar greves ou a elas aderir, ou prati car atos de sabotagem contra o re
 
 VIII- Praticar a usura;
 
-L- Constituir-se procurador de purtes ou ser vir de intermediário perante qualquer re- partição publica, exceto quando se tra - tar de interesses de parênte até o segun- do grau;
+L- Constituir-se procurador de purtes ou ser vir de intermediário perante qualquer repartição publica, exceto quando se tra - tar de interesses de parênte até o segundo grau;
 
 -65-
 
 X - Receber estipêndios de firmas fornecedo ras, ou de entidades fiscalizadas, no paiz ou no estrangeiro, mesmo quando es tiver en n'asão rei rente à compra de raterial ou fiscalizacão de qualquer na tureza;
 
-XI - Valer-se de sua qualidade de funcioná- rio, para desemenhar atividade estra - nha às funções ou para lograr, dire t a ou indiretamente, qualquer proveito. Paragrafo Unico - Não está compreendida na proibição dos itens II e VI deste artiso a participação do furcionario na direção ou gerência de cooperativas e asso- ciações de clasre, ou cono seu sócio. CAPITILO II Das responsabilidades
+XI - Valer-se de sua qualidade de funcionário, para desemenhar atividade estra - nha às funções ou para lograr, dire t a ou indiretamente, qualquer proveito. Paragrafo Unico - Não está compreendida na proibição dos itens II e VI deste artiso a participação do furcionario na direção ou gerência de cooperativas e associações de clasre, ou cono seu sócio. CAPITILO II Das responsabilidades
 
 **Art. 215** - O funcionário é responsável por to dos os prejuízos que causar à Fazenca istadual, por dolo , ignorância, fromidão, indolência, negligência ou omissão. Farágrafo Unico - Caracteriza-se especialnen- te a responsabilidade:
 
-I - l'ela sonega-ão de valores e objetos con fiados à sua guarda ou responsabilidade, ou por não prestar contas, ou por não as torar, na forma e no prazo estabelecidos nas leis, regulamentos, regimentos, ins- truções e ordens de serviço;
+I - l'ela sonega-ão de valores e objetos con fiados à sua guarda ou responsabilidade, ou por não prestar contas, ou por não as torar, na forma e no prazo estabelecidos nas leis, regulamentos, regimentos, instruções e ordens de serviço;
 
 II - relas faltas, danos, avarias e quaisquer prejuizos que sofrerem os bens e os mate
 
@@ -1239,9 +1239,9 @@ III - Pela falta, ou inexatidão, das necessá - rias averbações nas n tas de 
 
 IV - Por qualquer êrro de cálculo ou redução contra a Pazenda Estadual.
 
-**Art. 216** - l'os casos de indenização a Fazenda Es tadual, o funcionário será obrigado a repor, de uma só vez,a inportáncia do prejuizo causado, en virtude de alcance, des- falque, renissão ou omissão en efetuar recolhimentos ou entra das nos prazos legais.
+**Art. 216** - l'os casos de indenização a Fazenda Es tadual, o funcionário será obrigado a repor, de uma só vez,a inportáncia do prejuizo causado, en virtude de alcance, desfalque, renissão ou omissão en efetuar recolhimentos ou entra das nos prazos legais.
 
-**Art. 217** - ''ora dos casos incluidos no artigo a terior, a importancia da indenização poderá ser descontada do vencimento ou renuneração, nao excedendo o desconto à quinta pa te da sua importância líquida. Parágrafo Unico - Ho caso do item IV do parágra fo único do artigo 215, nao tendo havido ná ré, será aplica- da a pena de repreensão, e, na reincidência, a de suspensão.
+**Art. 217** - ''ora dos casos incluidos no artigo a terior, a importancia da indenização poderá ser descontada do vencimento ou renuneração, nao excedendo o desconto à quinta pa te da sua importância líquida. Parágrafo Unico - Ho caso do item IV do parágra fo único do artigo 215, nao tendo havido ná ré, será aplicada a pena de repreensão, e, na reincidência, a de suspensão.
 
 **Art. 218** - Será igualmente responsabilizado o funcionário que, fora dos casos exprossamento previstos nas leis, regulamentos ou reginentos, coreter a pessoas estrarhas às repartições, o desempenho de encargos que lhe competirem ou aos seus subordinados.
 
@@ -1271,7 +1271,7 @@ VIII - Demissão a bem do serviço público.
 
 art. 222 - 4 pena de re reensão será aplica da por escrito n s casos de falta de curprinento dos deveres.
 
-**Art. 223** - Havendo dolo ou má fé, a falta de cu prinento de deveres será punida con a pena de suspensão. faragrato inico - ista penalidade, que não ex- cedera de noventa dias, aplica-se, igua mente, à violação das proibições on signadas neste batuto, bem coro à rein- cidência en falta já punida con a repreensão.
+**Art. 223** - Havendo dolo ou má fé, a falta de cu prinento de deveres será punida con a pena de suspensão. faragrato inico - ista penalidade, que não excedera de noventa dias, aplica-se, igua mente, à violação das proibições on signadas neste batuto, bem coro à reincidência en falta já punida con a repreensão.
 
 **Art. 224** - O funcionário suspenso perderá to - das as vantagens e direitos decorrentes do exercício do car 50. Parágrado Unico - Quando houver conveniência para o serviço, a pena de suspensão poderá ser convertida em nulta, obrigando-se, neste caso, o funciorário a permanecer
 
@@ -1285,7 +1285,7 @@ I - Quando se verificar a falta de exação no seu desenpenho; e
 
 II - Quando se verificar que, por negligência ou benevolência, o funcionário contribuiu para que se não apurasse, no devido tempo, a falta de outrem.
 
-**Art. 227** - A pena de disponibilidade será apli- cada ao funcionárdo en fôzo de estabilidade, quando a conve- niência do serviço público aconselhar o seu afastarento.
+**Art. 227** - A pena de disponibilidade será aplicada ao funcionárdo en fôzo de estabilidade, quando a conveniência do serviço público aconselhar o seu afastarento.
 
 **Art. 228** - Será aplicada a pena de denissão nos casos de:
 
@@ -1299,7 +1299,7 @@ IV - Ineficiência ou falta de aptidão para o serviço;
 
 V - Aplicação indevida de dinheiros públicos;
 
-VI - Ausência ao serviço, sem causa justifica- vel, nos mais de sessenta dias, interpola damente, durante o ano.
+VI - Ausência ao serviço, sem causa justificavel, nos mais de sessenta dias, interpola damente, durante o ano.
 
 § 1\* - Considerar-se-á abandoro do cargo o não co parecirento do funcionário por nais de trinta dias conse-
 
@@ -1311,9 +1311,9 @@ VI - Ausência ao serviço, sem causa justifica- vel, nos mais de sessenta dias,
 
 I - Por convencido de incontinência pública e escandalosa, de vício de jogos proibi dos, de embriaguês habitual;
 
-II - Iraticar crine contra a boa orden e ad- ministração publica, a fé pública eara zenda Antadual, ou previsto nas leis re lativas à seguran a e à defesa nacional;
+II - Iraticar crine contra a boa orden e administração publica, a fé pública eara zenda Antadual, ou previsto nas leis re lativas à seguran a e à defesa nacional;
 
-III - Revelar segredos de que venha conheci - rento em razão do cargo ou função, des- de que o faça dolosamente e com prejui- zo para o istado ou particulares;
+III - Revelar segredos de que venha conheci - rento em razão do cargo ou função, desde que o faça dolosamente e com prejuizo para o istado ou particulares;
 
 IV - Praticar insubordinação grave;
 
@@ -1321,9 +1321,9 @@ V - Praticar, em serviço, ofensas físicas, contra encionários ou particulares
 
 VI - Lesar os cofres públicos ou delapidar o patrinônio da Nação;
 
-VII - Receber ou solicitar propinas, comissões, presentes ou vantagens de qualquer espé- cie;
+VII - Receber ou solicitar propinas, comissões, presentes ou vantagens de qualquer espécie;
 
-VIII - Pedir, por empréstico, dinheiro ou quais quer valores a pensoas que traten de in- teresses ou o tenhan na repartição, ou es
+VIII - Pedir, por empréstico, dinheiro ou quais quer valores a pensoas que traten de interesses ou o tenhan na repartição, ou es
 
 -70- estejan sujeitos à sua fiscalização;
 
@@ -1347,15 +1347,15 @@ IV - Os chefes de serviço, quando subordinaaos aos de rorartição, nos casos d
 
 -71-
 
-**Art. 234** - Deverão constar do assentarento in- dividual todas as penas impostas ao funcionário, inclusive as decorrentes da falta de comparecinento as sessões do jú- ri para que cor sorteado. Parágrafo Unico - Além da pena judicial que couber, serao considerados cono de suspensão os dias en que o funcionário deixar de atender às convocações do juiz.
+**Art. 234** - Deverão constar do assentarento individual todas as penas impostas ao funcionário, inclusive as decorrentes da falta de comparecinento as sessões do júri para que cor sorteado. Parágrafo Unico - Além da pena judicial que couber, serao considerados cono de suspensão os dias en que o funcionário deixar de atender às convocações do juiz.
 
-**Art. 235** - Será cassada, por decreto do hefe do loder executivo, a aposentadoria ou a disponibilidade, si ficar provado, en processo, que o aposentado ou o funcioná- rio em disponibilidade.
+**Art. 235** - Será cassada, por decreto do hefe do loder executivo, a aposentadoria ou a disponibilidade, si ficar provado, en processo, que o aposentado ou o funcionário em disponibilidade.
 
-I - Praticou ato que o torne in curso nas leis relativas à segurança nac onal ou à defe- sa do Estado;
+I - Praticou ato que o torne in curso nas leis relativas à segurança nac onal ou à defesa do Estado;
 
-II - Praticou , quando en atividade, qualquer dos atos para os quais é cominada nest e Estatuto a pena de demissão, ou de demis- são a bem do serviço público;
+II - Praticou , quando en atividade, qualquer dos atos para os quais é cominada nest e Estatuto a pena de demissão, ou de demissão a bem do serviço público;
 
-III - Foi condenado por crine cuja pena importa ria en demissão, si estivesse na ativida- de;
+III - Foi condenado por crine cuja pena importa ria en demissão, si estivesse na atividade;
 
 IV - Exerceu cargo ou função publica, con inob serváncia das fornalidades legais;
 
@@ -1365,7 +1365,7 @@ VI - Aceitou representação de Estedo estrangei ro, sen prévia autorização d
 
 VII - Tratica a usura.
 
--72- Parágrafo Unico - las hipóteses previstas neste artigo, ao ato de cassação da aposentadoria ou da disponibi- lidade, seguir-se-á o de demissão, ou de demissão a bem do serviço público. CAPITULO IV Do processo administrativo
+-72- Parágrafo Unico - las hipóteses previstas neste artigo, ao ato de cassação da aposentadoria ou da disponibilidade, seguir-se-á o de demissão, ou de demissão a bem do serviço público. CAPITULO IV Do processo administrativo
 
 **Art. 236** - 4 autoridade que tiver ciência ou no tícia da ocorrência de irregularidades no serviço público é obrigada a pronover a sua apuração imediata, por meios suná- rios ou nediante processo adninistrativo.
 
@@ -1379,7 +1379,7 @@ Parágrafo Único - O processo administrativo pre cederá sempre a demissão do 
 
 § 2\* - O presidente da comissão designará um funcionário para secretariá-la.
 
-**Art. 239** - Os membros da comissão e seu secretá- rio dedicarão todo o seu tempo aos trabalhos da nesna, fican do, por isso, autonaticamento dispensados do serviço de sua repartição durante a real zação do inquérito.
+**Art. 239** - Os membros da comissão e seu secretário dedicarão todo o seu tempo aos trabalhos da nesna, fican do, por isso, autonaticamento dispensados do serviço de sua repartição durante a real zação do inquérito.
 
 -73-
 
@@ -1387,9 +1387,9 @@ Parágrafo Único - O processo administrativo pre cederá sempre a demissão do 
 
 **Art. 241** - A conissão procederá a todas as di ligencias que julgar convenientes, ouvindo, quando julgar necessário, a opinião de técnicos ou peritos.
 
-**Art. 242** - Ultimado o inquérito, a comissão nandará, 'ontro do quarenta e oito horas, ostar o acusado para, no prazo de dez dias, apresentar defesa. Parágrafo Unico - Achando-se o acusado em lu- gar incerto, a citação sera feita por edital publicado no órgão oficial, durante oito dias consecutivos. Leste caso, o prazo de dez dias para apresentação da defesa será contado ũa cata da últira publicação do edital.
+**Art. 242** - Ultimado o inquérito, a comissão nandará, 'ontro do quarenta e oito horas, ostar o acusado para, no prazo de dez dias, apresentar defesa. Parágrafo Unico - Achando-se o acusado em lugar incerto, a citação sera feita por edital publicado no órgão oficial, durante oito dias consecutivos. Leste caso, o prazo de dez dias para apresentação da defesa será contado ũa cata da últira publicação do edital.
 
-**Art. 243** - No caso de revelia, será designado, ex-officio, pelo presidente da comissão, un funcionário pa- ra se incumbir da defesa.
+**Art. 243** - No caso de revelia, será designado, ex-officio, pelo presidente da comissão, un funcionário para se incumbir da defesa.
 
 **Art. 244** - dsgotado o prazo reltrido no artigo 242, a coniscão apreciará a defesa produzida, e, então, apre sentará o seu relatório, dentro do prazo de dez dias.
 
@@ -1399,11 +1399,11 @@ Parágrafo Único - O processo administrativo pre cederá sempre a demissão do 
 
 § 2\* - Deverá, tarbem, a comissão, en seu rela tório, sugerir quaisque outras providências que lhe pareçam de intererne do serviço múblico.
 
-**Art. 245** - apresentado o rolatório, a comissão ficará à dispos ção da autoridade que houver mandado instau rar o inquérito, para a prostação de qualeuer esclarecimen- to julgado necessário, dissolvendo-se dez dias após a data em que cor proferido o julgamento.
+**Art. 245** - apresentado o rolatório, a comissão ficará à dispos ção da autoridade que houver mandado instau rar o inquérito, para a prostação de qualeuer esclarecimento julgado necessário, dissolvendo-se dez dias após a data em que cor proferido o julgamento.
 
-**Art. 246** - Entregue o relatório da comissão, a companhado do processo, autoridade que houver determinad o a sua instauração, essa autoridade deveráproferir o julga - nento dentro co prazo improrrogável de vi te cias, sob pena de resporsabilidade. larágraño inico - Si o pro esso não for julga- do no prazo indiendo neste artico, o indiciado reassunirá , autonaticanente, o exercicio de neu cargo ou função, e a- quardará er exercício o julgarento, salvo o caso de prisão adminietrativa que ainda perdure.
+**Art. 246** - Entregue o relatório da comissão, a companhado do processo, autoridade que houver determinad o a sua instauração, essa autoridade deveráproferir o julga - nento dentro co prazo improrrogável de vi te cias, sob pena de resporsabilidade. larágraño inico - Si o pro esso não for julgado no prazo indiendo neste artico, o indiciado reassunirá , autonaticanente, o exercicio de neu cargo ou função, e a- quardará er exercício o julgarento, salvo o caso de prisão adminietrativa que ainda perdure.
 
-art. 247 - Quando escaparen à cua alçada as pe nalidades e providências que lhe parecere: cabíveis, a auto ričade que deterninou a instauração do processo administra- tivo, propo-las-á, dentro do prazo marcado para julgamento, à autoridade corpetente.
+art. 247 - Quando escaparen à cua alçada as pe nalidades e providências que lhe parecere: cabíveis, a auto ričade que deterninou a instauração do processo administrativo, propo-las-á, dentro do prazo marcado para julgamento, à autoridade corpetente.
 
 **§ 1º** - Na hipótese deste artigo, o prazo para Jul anento final sorá de quinze dias, improrrogavel. - A autoridade julgadora pronoverá, ai da,
 
@@ -1413,17 +1413,17 @@ art. 247 - Quando escaparen à cua alçada as pe nalidades e providências que l
 
 **Art. 248** - as decisões serão sempre publicadas no órgão oficial, dentro do prazo de oito dias.
 
-**Art. 249** - luando ao funcionário se imputar cri Le, praticado na esfera alinistrativa, à autoridade que de- terlinar a insta ração do processo adninistrativo providenci ará pa a que se instaure, sinultanearente, o inquérito poli- cial. Parágrafo Inico - Idêntico procedinento compete à autoridade policial quanão se tratar de crime praticidado fora da esfera adninistrativa.
+**Art. 249** - luando ao funcionário se imputar cri Le, praticado na esfera alinistrativa, à autoridade que de- terlinar a insta ração do processo adninistrativo providenci ará pa a que se instaure, sinultanearente, o inquérito policial. Parágrafo Inico - Idêntico procedinento compete à autoridade policial quanão se tratar de crime praticidado fora da esfera adninistrativa.
 
-**Art. 250** - Al autoridades administrativas e po- liciais se auxiliarão para que ambos os inquéritos se con - cluam dentro dos prazos fixados no prosonte distatuto.
+**Art. 250** - Al autoridades administrativas e policiais se auxiliarão para que ambos os inquéritos se con - cluam dentro dos prazos fixados no prosonte distatuto.
 
 **Art. 251** - luando o ato atribuido ao funcionário for considerado criminoso, será o processo reetido à autori dade copetente.
 
-**Art. 252** - Ho caso de abandono do cargo ou fun- ção, o chefe da repartição ou serviço onde tenha exercício o funcionário pronoverá a publicação, no órgão oficial, de edi tais de chanamento, pelo prazo de vi; te dias. Parágrafo Unico - Findo o prazo fixado neste ar tigo e não tendo sido feita a prova da existência de força maior ou de coação ilegal, o chefe da repartição ou serviço proporá a expedição do decreto de demissão, na conformidade do art. 41. CAPITULO V
+**Art. 252** - Ho caso de abandono do cargo ou função, o chefe da repartição ou serviço onde tenha exercício o funcionário pronoverá a publicação, no órgão oficial, de edi tais de chanamento, pelo prazo de vi; te dias. Parágrafo Unico - Findo o prazo fixado neste ar tigo e não tendo sido feita a prova da existência de força maior ou de coação ilegal, o chefe da repartição ou serviço proporá a expedição do decreto de demissão, na conformidade do art. 41. CAPITULO V
 
 -76- CAPITULO V Da prisão e da suspensão preventiva
 
-**Art. 253** - Cabe, dentro das respectivas compe- tências, aos Secretários de atado ordenar a prisão adninis trativa de todo ou qualquer resporável pelos dinheiros e valores pertencentes à Pazenda Estadual ou que se acharem sob a quarda desta, nos vagos de alcance, recissão ou onis- são er efetuar as entradas nos devidos prazos.
+**Art. 253** - Cabe, dentro das respectivas competências, aos Secretários de atado ordenar a prisão adninis trativa de todo ou qualquer resporável pelos dinheiros e valores pertencentes à Pazenda Estadual ou que se acharem sob a quarda desta, nos vagos de alcance, recissão ou onis- são er efetuar as entradas nos devidos prazos.
 
 **§ 18** - A autoridade que ordenar a prisão conu- nicará o fato inediatanente à autoridade judiciária cometen te, para os devidos efeitos.
 
@@ -1431,7 +1431,7 @@ art. 247 - Quando escaparen à cua alçada as pe nalidades e providências que l
 
 § 3\* - A prisão administrativa não poderá exce der a noventa dias.
 
-**Art. 254** - Poderá ser ordenada, pelo chefe da repartição, a suspensão preventiva do funcionário, até trin- ta dias, desde que o seu afastanento seja necessário para a averiguação de faltas conetidas, cabendo ao respectivo Se - cretário de Istado prorrogá-la até noventa dias, findo os quais cescarão os cfeitos da suspensão, ainda que o proces- so administrativo não esteja concluido.
+**Art. 254** - Poderá ser ordenada, pelo chefe da repartição, a suspensão preventiva do funcionário, até trinta dias, desde que o seu afastanento seja necessário para a averiguação de faltas conetidas, cabendo ao respectivo Se - cretário de Istado prorrogá-la até noventa dias, findo os quais cescarão os cfeitos da suspensão, ainda que o processo administrativo não esteja concluido.
 
 **Art. 255** - Dirante o período da prisão ou da suspensão preventiva o funcionário perderá un terço do ven- cinento ou renuneração.
 
@@ -1439,17 +1439,17 @@ art. 247 - Quando escaparen à cua alçada as pe nalidades e providências que l
 
 I - A' direrença de vencimento ou remunera-
 
--77- remuneração e à contagem do tempo de ser- viço relativo ao período da prisão ou da suspensão, quando do processo não resul - tar punição, ou esta se limitar às penas de advertência, multa ou repreensão;
+-77- remuneração e à contagem do tempo de serviço relativo ao período da prisão ou da suspensão, quando do processo não resul - tar punição, ou esta se limitar às penas de advertência, multa ou repreensão;
 
 II - A' diferença de vencinento ou remuneração e à contagen do termo de se viço corres - pondente ao período de afartamento exce - dente do prazo da suspensão efotivament e aplicada. DISPOSIÇÕES FINAIS
 
 **Art. 257** - 0 dia 28 de outubro será consagrado ao "Funcionario Público Estadual".
 
-**Art. 258** - I' vedado ao funcionário trabalhar sob as ordens de parentes, até segundo fráu, salvo quando se tra - tar de função de inediata confiança e de livre escolha, não po- dendo exceder a dois o número de auxiliares nessas condições.
+**Art. 258** - I' vedado ao funcionário trabalhar sob as ordens de parentes, até segundo fráu, salvo quando se tra - tar de função de inediata confiança e de livre escolha, não podendo exceder a dois o número de auxiliares nessas condições.
 
 **Art. 259** - Poderá ser estabelecido o regime do tempo integral para os cargos ou funções que a lei determinar. Parágrafo Unico - O funcionário ocupante de cargo sujeito ao regine de tempo integral não poderá exercer qualquer outra ativicade pública, ou particular, sob pena de demissão.
 
-**Art. 260** - - Departamento do Serviço Público for- necerá ao funcionário una caderneta de que constarão os elemen tos de sua identificação e onde se registrarão os atos e fatos da sua vida funcional. Assa caderneta valerá cono prova de i-
+**Art. 260** - - Departamento do Serviço Público fornecerá ao funcionário una caderneta de que constarão os elemen tos de sua identificação e onde se registrarão os atos e fatos da sua vida funcional. Assa caderneta valerá cono prova de i-
 
 -78 - identidade, na a todos os efeitos, e será gratuita.
 
@@ -1469,11 +1469,11 @@ VI - Os avós.
 
 **Art. 262** - Os prazos previstos neste dstatuto serão, todos, contados por dias convidos.
 
-**Art. 263** - I' vedado ao funcionário exercer a- tribuições diversas das inerentos à carreira a que perten- cor ou do cargo isolado que ocupar, ressalv das as funções de cheria e as conissões legais.
+**Art. 263** - I' vedado ao funcionário exercer atribuições diversas das inerentos à carreira a que perten- cor ou do cargo isolado que ocupar, ressalv das as funções de cheria e as conissões legais.
 
-**Art. 264** - O provinento nos cargos e a trans- ferencia, a substituição e as férias dos nembros do magisté rio e do ministério público continuam a ser reguladas pelas respectivas leis especiais, aplicadas subsidiariamente as disposições deste Estatuto.
+**Art. 264** - O provinento nos cargos e a transferencia, a substituição e as férias dos nembros do magisté rio e do ministério público continuam a ser reguladas pelas respectivas leis especiais, aplicadas subsidiariamente as disposições deste Estatuto.
 
-**Art. 265** - Nenhum imposto ou taxa gravará ven- cimento, remuneração, ou gratilicação do funcionário e o sa lário do estranumerárto, bem como os atos ou títulos refe - rentes à sua vida funcional.
+**Art. 265** - Nenhum imposto ou taxa gravará vencimento, remuneração, ou gratilicação do funcionário e o sa lário do estranumerárto, bem como os atos ou títulos refe - rentes à sua vida funcional.
 
 - 79-
 
@@ -1483,7 +1483,7 @@ VI - Os avós.
 
 **§ 3º** - A isenção nao compreende os requerinen- tos ou recursos, nem as certidões fornecidas para qualquer fin.
 
-**Art. 266** - de funcionários públicos no exercí- cio de suas atribuições, nao estão sujeitos a ação penal por ofensa irrogada en informações, mereceros ou quaisquer ou- tros escritos de natureza administrativa, que, para éssefim são equiparaños às alegações produzidas em juizo. Parágrafo Unico - Ao chefe inediato do funcio- nário cabe mandar piscar, a requerinento do interessado, as injúrias ou calúnias porventura encontradas.
+**Art. 266** - de funcionários públicos no exercício de suas atribuições, nao estão sujeitos a ação penal por ofensa irrogada en informações, mereceros ou quaisquer outros escritos de natureza administrativa, que, para éssefim são equiparaños às alegações produzidas em juizo. Parágrafo Unico - Ao chefe inediato do funcionário cabe mandar piscar, a requerinento do interessado, as injúrias ou calúnias porventura encontradas.
 
 **Art. 267** - Salvo o caso expressamente previsto na segunda parto da alínea 1 do art. 96, não será contado tempo em dôbro.
 

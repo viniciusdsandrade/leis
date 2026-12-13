@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002430
 
-Divulga o encerramento, a partir de 03.01.94, do Convenio de Pagamentos en- tre o Banco Central do Brasil e o Banco de Comercio Exterior da Bulgaria.
+Divulga o encerramento, a partir de 03.01.94, do Convenio de Pagamentos entre o Banco Central do Brasil e o Banco de Comercio Exterior da Bulgaria.
 
-Tendo em vista o disposto nos termos dos artigos IV-2 e XII-2 do Acordo sobre Comercio e Cooperacao Economica entre o Go- verno da Republica Federativa do Brasil e o Governo da Republica da Bulgaria, levamos ao conhecimento dos interessados que:
+Tendo em vista o disposto nos termos dos artigos IV-2 e XII-2 do Acordo sobre Comercio e Cooperacao Economica entre o Governo da Republica Federativa do Brasil e o Governo da Republica da Bulgaria, levamos ao conhecimento dos interessados que:
 
-I - a partir de 03.01.94 os pagamentos decorrentes de transacoes comerciais e financeiras entre os dois paises serao reali- zadas exclusivamente em moedas de livre conversibilidade, observadas as disposicoes em vigor que lhes sao aplicaveis;
+I - a partir de 03.01.94 os pagamentos decorrentes de transacoes comerciais e financeiras entre os dois paises serao realizadas exclusivamente em moedas de livre conversibilidade, observadas as disposicoes em vigor que lhes sao aplicaveis;
 
 II - Esta Carta-Circular entra em vigor na data de sua publicacao.
 

@@ -73,8 +73,8 @@ IMPLANTAR USINA FOTOVOLTAICA 03.011.02.122.2065.1616 NO PODER JUDICIÁRIO DE 339
 
 TOTAL R$ 10.600.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/04/2019, às 14:07, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 5682515 e o código CRC 044FD91B.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5682515 e o código CRC 044FD91B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.146957/2019-12 SEI nº 5682515

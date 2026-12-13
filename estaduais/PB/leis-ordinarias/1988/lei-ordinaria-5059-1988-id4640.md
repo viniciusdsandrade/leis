@@ -21,9 +21,9 @@ LEI N.° 5.05ęł de julho Reconhece de Utilidade Pública a ASSOCIAÇÃO DE AMI
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública, a ASSO- CIAÇÃO DE AMIGOS E MORADORES DO BAIRRO DE SÃO VICENTE, localizada na Ci- dade de Bayeux.
+**Art. 19** - Fica reconhecida de Utilidade Pública, a ASSOCIAÇÃO DE AMIGOS E MORADORES DO BAIRRO DE SÃO VICENTE, localizada na Cidade de Bayeux.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de julho de 1988; 1000 da Proclamação da República.
 

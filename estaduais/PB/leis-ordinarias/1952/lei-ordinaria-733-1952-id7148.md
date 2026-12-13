@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 eu sancioro a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autoriza- do a abrir o crédito especial de Cr$ 1.000.000,00 (hum milhão de cruzei ros) ou a realizar empréstimo até a mesma importância, para ocorrer a despesas com a corstrução de casa populares que serão vendidas, a lon- go prazo, aos servidores do Estado de condição mais humilde.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 1.000.000,00 (hum milhão de cruzei ros) ou a realizar empréstimo até a mesma importância, para ocorrer a despesas com a corstrução de casa populares que serão vendidas, a longo prazo, aos servidores do Estado de condição mais humilde.
 
 **Art. 28** - Para a execução do plaro de cons - truçao e venda de casan populares de que trata o artico anterior bai - xorá o Govêrno as recessárias instruções dentro do prazo de 120 dias a contar da data da publicação desta Lei.
 

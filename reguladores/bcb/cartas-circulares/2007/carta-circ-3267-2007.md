@@ -258,7 +258,7 @@ f) foram registradas no Sistema de Informações sobre Entidades de Interesse do
 
 g) estão devidamente registrados no sistema Unicad os nomes dos diretores responsáveis pelas áreas técnicas regulamentadas pelo Banco Central do Brasil, aplicáveis a esta administradora;
 
-h) conforme consulta realizada em (data: formato dd/mm/aaaa), no sistema de cadastro ...., nenhum dos eleitos ou nomeado(s) encontra- se inscrito no Cadastro de Emitentes de Cheques sem Fundos - CCF.
+h) conforme consulta realizada em (data: formato dd/mm/aaaa), no sistema de cadastro ...., nenhum dos eleitos ou nomeado(s) encontra-se inscrito no Cadastro de Emitentes de Cheques sem Fundos - CCF.
 
 3.3 - Outras informações/observações:
 

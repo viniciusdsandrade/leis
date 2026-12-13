@@ -115,7 +115,7 @@ XV - Outras atividades imprescindíveis à realização dos objetivos previstos 
 
 **Art. 8º** Para os efeitos desta Lei, considera-se microcrédito o crédito . concedido para o atendimento das necessidades financeiras de microempreendedores populares, utilizando metodologia baseada no relacionamento direto com os empreendedores no local onde é executada a atividade econômica, devendo ser considerado, ainda, que:
 
-I - o atendimento ao tomador final dos recursos deve ser feito por pessoas treinadas para efetuar o levantamento sócio- econômico e prestar orientação educativa sobre o planejamento do negócio, para definição das necessidades de crédito e de gestão voltadas para o desenvolvimento do empreendimento;
+I - o atendimento ao tomador final dos recursos deve ser feito por pessoas treinadas para efetuar o levantamento sócio-econômico e prestar orientação educativa sobre o planejamento do negócio, para definição das necessidades de crédito e de gestão voltadas para o desenvolvimento do empreendimento;
 
 II - o contato como tomador final dos recursos deve ser mantido durante o período do contrato, para acompanhamento e orientação, visando ao seu melhor aproveitamento e aplicação, bem como ao crescimento e sustentabilidade da atividade econômica;
 

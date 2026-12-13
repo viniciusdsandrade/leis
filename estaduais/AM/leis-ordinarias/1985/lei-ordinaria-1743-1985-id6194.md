@@ -35,13 +35,13 @@ INSTITUI o imposto sobre a propriedade de veículos automotores.
 
 **§ 3º** - a base de cálculo de que trata este artigo, constará de tabela a ser fixada pela Secretaria da Fazenda, nos termos previstos em Regulamento.
 
-**§ 4º** - O Poder Executivo poderá reduzir a base de cálculo do imposto quando a situação de ordem tecnológica, estratégi-ca ou política assim recomendar.
+**§ 4º** - O Poder Executivo poderá reduzir a base de cálculo do imposto quando a situação de ordem tecnológica, estratégica ou política assim recomendar.
 
 **Art. 3º** - As alíquotas máximas do imposto sobre a propriedade de veículos automotores são:
 
 I - 7% (sete por cento) para veículos de passeio, comerciais leves e de esportes ou corrida;
 
-II - 5% (cinco por cento) para veículos de transpor-te de carga;
+II - 5% (cinco por cento) para veículos de transporte de carga;
 
 III - 3% (três por cento) para veículos de transporte coletivo, biciclos e triciclos e demais veículos,
 
@@ -63,7 +63,7 @@ na ocasião do pagamento.
 
 **Art. 6º** - Compete a Secretaria da Fazenda a fiscalização e a arrecadação do imposto ora instituído, sem prejuízo da competência delegada a outros órgãos públicos.
 
-**Art. 7º** - O pagamento do imposto sobre a propriedade de veículos automotores exclui a incidência de taxa que grave a utiliza-ção do veículo.
+**Art. 7º** - O pagamento do imposto sobre a propriedade de veículos automotores exclui a incidência de taxa que grave a utilização do veículo.
 
 **Parágrafo único** - O disposto neste artigo não se aplica às multas ou sanções previstas no Regulamento do Código Nacional de Trânsito.
 

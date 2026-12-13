@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139376
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139376"
-sha256_texto: "15422160aecd6034829586d4a76dda1426bbef0958306eb9ce0cb10716c9c88d"
+sha256_texto: "78da4d073806c3614b890bab6fed88e94f76bccc189984c3af729dd81b48f9e7"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 210, de 16 de julho de 2024
@@ -46,7 +46,7 @@ RELATÓRIO
 
 Trata-se de consulta sobre interpretação da legislação tributária, apresentada pela pessoa jurídica acima identificada, relativa ao Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional), nos termos da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021. 2. A consulente é uma prestadora de serviços médicos que tem como objeto social a atividade de “prestação pessoalmente pelos sócios de serviços inerentes a atividades médicas” e
 
-informa ser “filiada a uma cooperativa de trabalho médico, mediante integralização de uma cota- parte do capital social”. 3. Por fim, apresenta os seguintes questionamentos: 1) A Consulente ser filiada a uma Cooperativa de Crédito é motivo impeditivo à opção pelo regime tributário do Simples Nacional? 2) A consulente ser filiada a uma Cooperativa de Trabalho Médico (que tem por objetivo social a defesa econômica e organização do trabalho de seus cooperados) é motivo impeditivo de adesão ao Estatuto da Micro e Pequena Empresa e consequentemente de opção ao regime tributário do Simples Nacional?
+informa ser “filiada a uma cooperativa de trabalho médico, mediante integralização de uma cota-parte do capital social”. 3. Por fim, apresenta os seguintes questionamentos: 1) A Consulente ser filiada a uma Cooperativa de Crédito é motivo impeditivo à opção pelo regime tributário do Simples Nacional? 2) A consulente ser filiada a uma Cooperativa de Trabalho Médico (que tem por objetivo social a defesa econômica e organização do trabalho de seus cooperados) é motivo impeditivo de adesão ao Estatuto da Micro e Pequena Empresa e consequentemente de opção ao regime tributário do Simples Nacional?
 
 FUNDAMENTOS
 

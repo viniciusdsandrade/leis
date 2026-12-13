@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/44841"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44841/44841_texto_integral.pdf"
 sha256_fonte: "bd0931871981bcd516594b9deab4d78054b401667ffde865d74a140643af17be"
-sha256_texto: "b10033da4ef15e1929210fe6f0a80b388065dfdd9a6d7d36d8c73446f67447a0"
+sha256_texto: "df918b760253b4df435cf9e6f4c48169b77e08b0f41d856cf0ae13b042b184c7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Mylene Pereira Ramos.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Mylene Pereira Ramos por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Mylene Pereira Ramos por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

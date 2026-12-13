@@ -49,9 +49,9 @@ HABITAÇÃO DE INTERESSE SOCIAL
 
 TOTAL R$ 670.408,25
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011637467 e o código CRC 1CF6E1C8.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011637467 e o código CRC 1CF6E1C8.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.147673/2020-87 SEI nº 0011637467
 

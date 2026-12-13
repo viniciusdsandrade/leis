@@ -11,13 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EX-VEREADOR PA
 fonte: "https://sapl.campinas.sp.leg.br/norma/25333"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25333/25333_texto_integral.pdf"
 sha256_fonte: "f3728d57361dc981428df82bd97971615d89ccebe405c0f52be3412e6b626bad"
-sha256_texto: "a22acb7391519f7ad000d83bc7a023d7d55162f638955e66ab01e1d400f4bfdd"
+sha256_texto: "51148282379a0db1a3a0cffa58244c290056e31ff4c7647a7732ebfac70875e0"
 baixado_em: "2026-10-22"
 ---
 
 # Lei nº 13.535, de 11 de março de 2009
 
-LEI Nº 13.535, DE 11 DE MARÇO DE 2009 ASSEGURA ÀS PESSOAS PORTADORAS DE DEFI CIÊNCIA AUDITIVA O DIREITO DE SEREM ATENDIDAS NAS REPARTIÇÕES PÚBLICAS MUNICIPAIS POR MEIO DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS - E DÁ OUTRAS PROVIDÊNCIAS.
+LEI Nº 13.535, DE 11 DE MARÇO DE 2009 ASSEGURA ÀS PESSOAS PORTADORAS DE DEFICIÊNCIA AUDITIVA O DIREITO DE SEREM ATENDIDAS NAS REPARTIÇÕES PÚBLICAS MUNICIPAIS POR MEIO DA LÍNGUA BRASILEIRA DE SINAIS - LIBRAS - E DÁ OUTRAS PROVIDÊNCIAS.
 
 A Câmara Municipal aprovou e eu, seu Presidente, Aurélio Cláudio, promulgo nos termos do § 5º do Art. 51 da Lei Orgânica do Município a seguinte Lei:
 

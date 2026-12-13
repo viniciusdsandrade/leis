@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 1.269, de 15 de de 19 55• setembro Abre, ‚pela Secretaria de Educação e Saúde, o credito especial de ($ 100.000,60, para fins que especifica.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica o Poder Executivo autorizado a abrir, pela Secretaria de Educação e Saúde, o crédito especial de ..... $ 100.000,00 (cem mil cruzeiros), destinado à realização do "programa de Merenda Escolarại no Estado, em colaboração com o Ministério da Educação e Cultura.
 

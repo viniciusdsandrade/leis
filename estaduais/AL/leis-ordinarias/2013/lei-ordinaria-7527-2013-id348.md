@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7527"
 data: 2013-07-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O GRUPO GAY DE MACEIÓ &#8211; GGM."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O GRUPO GAY DE MACEIÓ – GGM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/348"

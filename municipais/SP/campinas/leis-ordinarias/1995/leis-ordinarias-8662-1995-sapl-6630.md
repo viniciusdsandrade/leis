@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6630"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6630/6630_texto_integral.pdf"
 sha256_fonte: "ce0b0db43fbc136e74988740bed7a13df763c9ba7bf747f9d56457152bc0d2e3"
-sha256_texto: "fde9e09cc8c5fbf04d90d179f730c222e1561feae05dfcd105eb8966e3f4006f"
+sha256_texto: "4ee4badc2a252b5d87026b947140b8807e44207aacb6cad674b6d8c105e9377b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ MODIFICA A LEI Nº 6813, DE 10 DE DEZEMBRO DE 1991
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 1º da Lei n° 6.813, de 10 de dezembro de 1991, passa a ter a seguinte redação:
+**Artigo 1º** - O artigo 1º da Lei n° 6.813, de 10 de dezembro de 1991, passa a ter a seguinte redação:
 
-"Artigo 1o ­ Fica denominada "Rua Maria Alfredo Said Daher" a Rua 11 do Imperial Parque, no distrito de Sousas, com início na Rua 13 (futuro prolongamento da Rua Miguel Abrahão Keiralla) e término na divisa do mesmo loteamento.
+"Artigo 1o - Fica denominada "Rua Maria Alfredo Said Daher" a Rua 11 do Imperial Parque, no distrito de Sousas, com início na Rua 13 (futuro prolongamento da Rua Miguel Abrahão Keiralla) e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 19 de dezembro de 1995
 

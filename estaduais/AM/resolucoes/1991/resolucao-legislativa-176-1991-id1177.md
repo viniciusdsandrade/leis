@@ -23,9 +23,9 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - Fica concedido Abono aos funcionários do Poder Legis-lativo, ativos e inativos, cuja remuneração mensal não ultrapasse a Cr$ 100.000, 00 (Cem mil cruzeiros)
+**Art. 1º** - Fica concedido Abono aos funcionários do Poder Legislativo, ativos e inativos, cuja remuneração mensal não ultrapasse a Cr$ 100.000, 00 (Cem mil cruzeiros)
 
-Parágrafo Único - Os funcionários do Poder Legislativo que percebem mais de Cr$ 100.000,00 terão um abono, cujo valor servira para complemen-tar seu salário, tornando-o igual ao valor total percebido por aqueles que tem o salário de Cr$ 100.000,00 ".
+Parágrafo Único - Os funcionários do Poder Legislativo que percebem mais de Cr$ 100.000,00 terão um abono, cujo valor servira para complementar seu salário, tornando-o igual ao valor total percebido por aqueles que tem o salário de Cr$ 100.000,00 ".
 
 **Art. 2º** - O valor do Abono será igual ao fixado pelo Governador do Estado no mês da concessão.
 

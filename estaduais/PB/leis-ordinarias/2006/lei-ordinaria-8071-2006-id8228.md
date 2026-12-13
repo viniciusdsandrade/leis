@@ -53,7 +53,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 lei poderá ultrapassar o valor correspondente a novecentas (900) UFR' s nem será inferior ao valor de uma ( 1) UFRm
 
-· ~~~ .. >• - f j;·· .- .... ·.~­ ~~-\_..~ - ........,.., ....... ' .
+· ~~~ .. >• - f j;·· .- .... ·.~- ~~-\_..~ - ........,.., ....... ' .
 
 **Art. 4°** Os itens especificados das tabelas anexas à
 

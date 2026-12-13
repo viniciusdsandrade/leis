@@ -43,7 +43,7 @@ V - "Alimento e seu preparo"
 
 VI - "Enfermagem elementar"
 
-Art. 42- Além do comparecimento regular às aulas teo ricas dessas disciplinas, os alunos serao obrigados a estágios em Hospitais, compreendendo rodízio em enfermarias de clínica médica geral, de clínica cirúrgica geral, sala de operações, centro ci- rúrgico, berçário e cozinha geral.
+Art. 42- Além do comparecimento regular às aulas teo ricas dessas disciplinas, os alunos serao obrigados a estágios em Hospitais, compreendendo rodízio em enfermarias de clínica médica geral, de clínica cirúrgica geral, sala de operações, centro cirúrgico, berçário e cozinha geral.
 
 **§ 12** - Durante o Curso, o estágio noturno é obrigató rio, não superior a quinze noites.
 
@@ -75,9 +75,9 @@ V - Certificado de conclusão do curso primário em estabelecimento oficial ou d
 
 **Art. 99** - Os portadores de Diploma de Auxiliar de Enfermagem ficam dispensados das exigências dos ítens "a" e "p" do § 18 do Art. 58, da Lei nº 721, de janeiro de 1952.
 
-**Art. 10** - Para funcionamento do Curso de Auxili ar de Enfermagem ficam criados, no Quadro Permanente do Esta- do, os seguintes cargos: 1 Diretor, padrão "p' 1 Secretário, padrão "o" 6 Professores, padrão "s" 2 Auxiliares de Escritório, classe "B"
+**Art. 10** - Para funcionamento do Curso de Auxili ar de Enfermagem ficam criados, no Quadro Permanente do Estado, os seguintes cargos: 1 Diretor, padrão "p' 1 Secretário, padrão "o" 6 Professores, padrão "s" 2 Auxiliares de Escritório, classe "B"
 
-**Art. 11** - O cargo de Diretor será provido por médico ou enfermeiro portador de diploma de curso de especia- lização e os Professores serao sempre enfermeiro que, prefe - rencialmente, tenham os seus titulos registrados na Diretoria do Ensino Superior.
+**Art. 11** - O cargo de Diretor será provido por médico ou enfermeiro portador de diploma de curso de especialização e os Professores serao sempre enfermeiro que, prefe - rencialmente, tenham os seus titulos registrados na Diretoria do Ensino Superior.
 
 **Art. 12** - ... (VETADO).
 
@@ -87,7 +87,7 @@ V - Certificado de conclusão do curso primário em estabelecimento oficial ou d
 
 **Parágrafo único** - A primeira turma da E.R.A.E,C. G. não excederá ao limite máximo de sessenta alunos.
 
-**Art. 14** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria competente, o crédito especial até a importância de r$ 2.500.000,00(dois milhões e quinhentos mil cruzeiros) para instalação e manutenção da Escola, no exerci- cio financeiro do corrente ano.
+**Art. 14** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria competente, o crédito especial até a importância de r$ 2.500.000,00(dois milhões e quinhentos mil cruzeiros) para instalação e manutenção da Escola, no exercicio financeiro do corrente ano.
 
 **Parágrafo único** - Os próximos Orçamentos do Esta do consignarão verbas próprias pars a E.R.A.E.C.G.
 
@@ -95,6 +95,6 @@ V - Certificado de conclusão do curso primário em estabelecimento oficial ou d
 
 **Art. 16** - Esta Lei entrará em vigor da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 6 de Junho de 1962; 74º da Proclamação da República.
 
-VETO PARCIAL Usando de prerregativa que ne é assegurada pela Constitui ção do Estado, sanciono, parcialmente, o Decreto Legislativo nº 685 / 62 (oriundo de Trojeto de lei nº 553/61, cuo autoriza o Poder Executivo a criar a Seccia Regional de Maxilior de Enfermgen de Compina Grando, ja que, dentro de nelhor laspiroção e atendendo sos justos anscios daquele denso açlaperado de cgrático, contribirá paro a formação profissional e o adestramento de pessoal copas de amiliar os serviços de enfermagem, es tes, a seu turno, considerados como auxiliares dos serviços médicos. Entretanto, não pesso dor acolhida ao que se contém no pa rágrafo único, do ort. 79, de nencicedo Ato, visto cono o disposto n e inciso V, de nesno artico, exigo, poro atricula iniciol, certificado de conclusão de curso eritrio en cetabelecimente oficial, ou de aproveçã o en exane de adhisño à princira série do Curso Ginesial ou Básico - exi- gência caso, único cabível, legienente, no caso. Con efeito, a ebrigato riedade conente de prestação de exene de admiasão so Curso de tuxiliarde Enfermagen, nes moldes estabelecides no citado porógrafo, constituirio un privilégio que, en verdado, siturir es beneficiados eu chocnte destanl dade de trotemento en reloçãe nos que poscuan o currículo escolar comple to (art. 79, V), quer disco, portaderce de indic ensóvel ferreção cultu- ral disciplinda. Veto, iqualmente, per inese uivel, e art. 12 de Decret o en anéliso, uno ves que e deta ali cereses (10 de agêsto do corrente a- no) perdeu, já a esta alturo, sentido prático, en foce de emplezo de de- meradas providencias, a seren tendos, en precceso repler, para ser con codida a respectiva autorização de funcionamento por parte do Govêrno Fe
+VETO PARCIAL Usando de prerregativa que ne é assegurada pela Constitui ção do Estado, sanciono, parcialmente, o Decreto Legislativo nº 685 / 62 (oriundo de Trojeto de lei nº 553/61, cuo autoriza o Poder Executivo a criar a Seccia Regional de Maxilior de Enfermgen de Compina Grando, ja que, dentro de nelhor laspiroção e atendendo sos justos anscios daquele denso açlaperado de cgrático, contribirá paro a formação profissional e o adestramento de pessoal copas de amiliar os serviços de enfermagem, es tes, a seu turno, considerados como auxiliares dos serviços médicos. Entretanto, não pesso dor acolhida ao que se contém no pa rágrafo único, do ort. 79, de nencicedo Ato, visto cono o disposto n e inciso V, de nesno artico, exigo, poro atricula iniciol, certificado de conclusão de curso eritrio en cetabelecimente oficial, ou de aproveçã o en exane de adhisño à princira série do Curso Ginesial ou Básico - exigência caso, único cabível, legienente, no caso. Con efeito, a ebrigato riedade conente de prestação de exene de admiasão so Curso de tuxiliarde Enfermagen, nes moldes estabelecides no citado porógrafo, constituirio un privilégio que, en verdado, siturir es beneficiados eu chocnte destanl dade de trotemento en reloçãe nos que poscuan o currículo escolar comple to (art. 79, V), quer disco, portaderce de indic ensóvel ferreção cultural disciplinda. Veto, iqualmente, per inese uivel, e art. 12 de Decret o en anéliso, uno ves que e deta ali cereses (10 de agêsto do corrente a- no) perdeu, já a esta alturo, sentido prático, en foce de emplezo de de- meradas providencias, a seren tendos, en precceso repler, para ser con codida a respectiva autorização de funcionamento por parte do Govêrno Fe
 
 - 2 - deral. Veto, afinal, no ort. 13, (em decorrência de restrição fei ta no art. 12) o advérbio "einda", pois, con o sua pernência, ficaria prejudicoda a inteligência do texto. Con estas razões, devolva-se no Poder Legislativo, para es fine previntos na Carto Estadual. Palfeio do Govêrno de Estado da Paraíba, em João Pessoa, 6 de Junho de 1962; 74º de Proclonação de Repíblica. \_ !

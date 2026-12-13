@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.721 , de 2 de Janeiro de 1962 Reconhece de utilidade pú- blica a "Escola Comercial Padre I nácio" e dá outras providências.
+LEI N. 2.721 , de 2 de Janeiro de 1962 Reconhece de utilidade pública a "Escola Comercial Padre I nácio" e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecida de utilidade públi- ca a "Escola Comercial Padre Inácio", no município de Boquei- rão, dêste Estado.
+**Art. 18** - Fica reconhecida de utilidade pública a "Escola Comercial Padre Inácio", no município de Boqueirão, dêste Estado.
 
 Art. 2ª - Fica o Poder Executivo autorizado a conceder uma subvenção, à referida Escola, até a importância de trinta mil cruzeiros mensais, com autorizaçao, ainda, para abrir o crédito especial necessário, no corrente exercício, pa ra ocorrer, ao cumprimento desta Lei.
 
-**Art. 38** - Revogadas as disposições em contrá - rio, esta Lei entrará em vigor a partir da data de sua publi- cação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Janeiro de 1962; 73º da Proclamaçao da República. Jean
+**Art. 38** - Revogadas as disposições em contrá - rio, esta Lei entrará em vigor a partir da data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Janeiro de 1962; 73º da Proclamaçao da República. Jean

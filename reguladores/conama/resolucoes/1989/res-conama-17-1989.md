@@ -19,7 +19,7 @@ RESOLUÇÃO CONAMA nº 17, de 7 de dezembro de 1989 Publicada no DOU, de 24 de j
 
 Dispõe sobre a destinação de produtos e subprodutos não comestíveis de animais silvestres apreendidos pelo IBAMA.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso I, do § 2o, do art. 8o do seu Regimento Interno e, Considerando que a viabilização deste assunto por meios comerciais poderá consti- tuir-se em precedentes que prejudicarão os criadouros já existentes; Considerando a inexistência de um sistema congregador de estudo, monitoramento, manejo e fiscalização educativa - conscientizadora da população; Considerando a impossibilidade de se avaliar os estoques da fauna potencial, pelos estudos da dinâmica e do monitoramento dos ambientes e das espécies, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso I, do § 2o, do art. 8o do seu Regimento Interno e, Considerando que a viabilização deste assunto por meios comerciais poderá constituir-se em precedentes que prejudicarão os criadouros já existentes; Considerando a inexistência de um sistema congregador de estudo, monitoramento, manejo e fiscalização educativa - conscientizadora da população; Considerando a impossibilidade de se avaliar os estoques da fauna potencial, pelos estudos da dinâmica e do monitoramento dos ambientes e das espécies, resolve:
 
 **Art. 1o** Determinar a incineração dos produtos e subprodutos não comestíveis, oriundos da Fauna Silvestre, apreendidos e depositados, até a presente data pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA.
 

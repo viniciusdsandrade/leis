@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.981 , de 06 de dezembro de 19 94
 
-Reconhece de Utilidade Pública a Asso- ciação de Pediatria de Campina Grande "Candido de Melo Leitão", e dá outras providências .
+Reconhece de Utilidade Pública a Associação de Pediatria de Campina Grande "Candido de Melo Leitão", e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ Art. lQ - Fica reconhecida de utilidade pública, a Associação de Pediatria de
 
 Art. 2Q Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da República.
 
 k2.-. --e-. C!CERO DE
 

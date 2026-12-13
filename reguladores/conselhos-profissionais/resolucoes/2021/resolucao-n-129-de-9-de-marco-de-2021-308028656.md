@@ -21,13 +21,13 @@ Dispõe sobre procedimentos orçamentários, contábeis e de prestação de cont
 
 O PRESIDENTE DO CONSELHO FEDERAL DOS TÉCNICOS INDUSTRIAIS, no uso das atribuições que lhe confere a Lei n° 13.639 de 26 de março de 2018, bem como o Regimento Interno do CFT, faz saber que o Plenário do Conselho Federal dos Técnicos Industriais deliberou em sua Sessão Plenária Ordinária nº 17, nos dias 24 a 26 de fevereiro de 2021, e
 
-Considerando que compete ao Conselho Federal dos Técnicos Industriais - CFT zelar para que as atividades do CFT e dos CRTs sejam exercidas com rigorosa observância aos princípios da legalidade, impessoalidade, moralidade, publicidade, economicidade, eficiência e transparência;
+Considerando que compete ao Conselho Federal dos Técnicos Industriais - CFT zelar para que as atividades do CFT e dos CRT’s sejam exercidas com rigorosa observância aos princípios da legalidade, impessoalidade, moralidade, publicidade, economicidade, eficiência e transparência;
 
 Considerando que os artigos 70 e 71, inciso II, da Constituição Federal, tratam de procedimentos para prestação de contas devida à fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União e das entidades da administração direta e indireta;
 
 Considerando que a Lei n° 8.730, de 10 de novembro de 1993, estabelece a obrigatoriedade da apresentação da declaração de bens e rendas para o exercício de cargos, empregos e funções nos poderes Executivo, Legislativo e Judiciário;
 
-Considerando a necessidade de estabelecer prazos para remessa dos documentos contábeis pelos Conselhos Regionais dos Técnicos Industriais - CRTs ao Conselho Federal dos Técnicos Industriais - CFT;
+Considerando a necessidade de estabelecer prazos para remessa dos documentos contábeis pelos Conselhos Regionais dos Técnicos Industriais - CRT’s ao Conselho Federal dos Técnicos Industriais - CFT;
 
 Considerando o acórdão do Tribunal de Contas da União nº 2666/2012, que define que a reinclusão dos Conselhos de Fiscalização Profissional na sistemática de prestação de contas, a partir do exercício de 2013;
 
@@ -39,21 +39,21 @@ Considerando a Instrução Normativa do Tribunal de Contas da União nº 84/2020
 
 Considerando Decisão Normativa do Tribunal de Contas da União editada anualmente, que divulga a relação das Unidades Prestadoras de Contas - UPC, na forma do disposto no art. 9º, §§ 1º e 2º, da Instrução Normativa-TCU nº 84, de 22 de abril de 2020, estabelece os elementos de conteúdo do relatório de gestão e define os prazos de atualização das informações que integram a prestação de contas da administração pública federal, nos termos do art. 5º, § 1º e art. 6º; art. 8º, inciso III e § 3º; e art. 9°, § 3º da Instrução Normativa-TCU nº 84, de 22 de abril de 2020, resolve:
 
-**Art. 1º** - Estabelecer normas e procedimentos no âmbito do Sistema CFT/CRTs, na elaboração das Propostas Orçamentárias, das Reformulações Orçamentárias, das Prestações de Contas ao CFT, e Relatório de Gestão Anual da Administração Pública Federal.
+**Art. 1º** - Estabelecer normas e procedimentos no âmbito do Sistema CFT/CRT’s, na elaboração das Propostas Orçamentárias, das Reformulações Orçamentárias, das Prestações de Contas ao CFT, e Relatório de Gestão Anual da Administração Pública Federal.
 
-**Art. 2º** - O Presidente do Conselho Federal dos Técnicos Industriais - CFT os presidentes dos Conselhos Regionais dos Técnicos Industriais - CRTs, como Ordenadores de Despesas e gestores responsáveis legais pelos respectivos Conselhos, prestarão suas contas do exercício financeiro perante seu Plenário de jurisdição. As prestações de contas dos Conselhos Regionais dos Técnicos Industriais - CRT´s, serão homologadas pelo Plenário do Conselho Federal dos Técnicos Industriais - CFT.
+**Art. 2º** - O Presidente do Conselho Federal dos Técnicos Industriais - CFT os presidentes dos Conselhos Regionais dos Técnicos Industriais - CRT’s, como Ordenadores de Despesas e gestores responsáveis legais pelos respectivos Conselhos, prestarão suas contas do exercício financeiro perante seu Plenário de jurisdição. As prestações de contas dos Conselhos Regionais dos Técnicos Industriais - CRT´s, serão homologadas pelo Plenário do Conselho Federal dos Técnicos Industriais - CFT.
 
 **Parágrafo único** - O Conselho Federal dos Técnicos Industriais e os Conselhos Regionais dos Técnicos Industriais, deverão publicar as prestações de contas do exercício financeiro, exclusivamente por meio do sítio oficial do Conselho em seção específica com chamada na página inicial sob o título "Transparência e Prestação de Contas", devendo o Conselho Federal organizar e verificar a devida publicação dos links de acesso às respectivas contas de cada Conselho Regional e, ainda, assegurar que essas contas lá permaneçam disponíveis por um período mínimo de cinco anos a contar do encerramento do exercício financeiro a que se refere, conforme art.9º da IN-TCU nº 84/2020.
 
 #### CAPÍTULO I — DO PLANO DE AÇÃO
 
-**Art. 3°** - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRTs elaborarão seus Planos de Ação e Orçamento Anuais, por projeto e atividade, observando o Planejamento Estratégico aprovado pelo Plenário do CFT, e as Diretrizes para Elaboração do Plano de Ação e Orçamento na forma aprovada pela Diretoria Executiva do Conselho Federal.
+**Art. 3°** - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRT’s elaborarão seus Planos de Ação e Orçamento Anuais, por projeto e atividade, observando o Planejamento Estratégico aprovado pelo Plenário do CFT, e as Diretrizes para Elaboração do Plano de Ação e Orçamento na forma aprovada pela Diretoria Executiva do Conselho Federal.
 
-**Art. 4°** - O Plenário do CFT homologará os planos de ação e orçamento anuais elaborados pelos CRTs, e aprovará a proposta de planos de ação e orçamento anual do CFT.
+**Art. 4°** - O Plenário do CFT homologará os planos de ação e orçamento anuais elaborados pelos CRT’s, e aprovará a proposta de planos de ação e orçamento anual do CFT.
 
-#### CAPÍTULO II — DAS PROPOSTAS ORÇAMENTÁRIAS DO CFT E DOS CRTs
+#### CAPÍTULO II — DAS PROPOSTAS ORÇAMENTÁRIAS DO CFT E DOS CRT’s
 
-**Art. 5º** - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRTs elaborarão suas Propostas Orçamentárias anuais contendo as seguintes peças:
+**Art. 5º** - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRT’s elaborarão suas Propostas Orçamentárias anuais contendo as seguintes peças:
 
 I - Desdobramento das diretrizes nacionais, no planejamento de âmbito estadual;
 
@@ -65,15 +65,15 @@ IV - Parecer da comissão de tomada de contas ou correlata do respectivo CRT e C
 
 V - Aprovação da proposta orçamentária pelo plenário do CRT e do CFT.
 
-Parágrafo primeiro - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos técnicos Industriais - CRTs, elaborarão suas propostas orçamentárias para o exercício subsequente aplicando o limite máximo de reajuste de 10% (dez por cento) sobre o orçamento do exercício em andamento.
+Parágrafo primeiro - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos técnicos Industriais - CRT’s, elaborarão suas propostas orçamentárias para o exercício subsequente aplicando o limite máximo de reajuste de 10% (dez por cento) sobre o orçamento do exercício em andamento.
 
 Parágrafo segundo - O Conselho Federal dos Técnicos Industriais - CFT elaborará sua proposta orçamentária, com base na sua arrecadação dos últimos exercícios, e a submeterá a sua Comissão de Tomada de Contas e ao seu Plenário para aprovação na última Sessão Plenária do exercício findo.
 
-Parágrafo terceiro - As propostas orçamentárias do exercício subsequente serão disponibilizadas pelos CRTs por meio eletrônico, através do Sistema de Auditoria, e protocolados no CFT, conforme prazo estabelecido no Capítulo VI dessa resolução para análise e homologação pelo Conselho Federal.
+Parágrafo terceiro - As propostas orçamentárias do exercício subsequente serão disponibilizadas pelos CRT’s por meio eletrônico, através do Sistema de Auditoria, e protocolados no CFT, conforme prazo estabelecido no Capítulo VI dessa resolução para análise e homologação pelo Conselho Federal.
 
-Parágrafo quarto - Observado o disposto no art. 4°, as propostas orçamentárias dos CRTs serão submetidas ao Plenário do Conselho Federal dos Técnicos Industriais - CFT para homologação, acompanhadas de análise circunstanciada, realizada pelo órgão de assessoramento contábil e, apreciação pela Comissão de Tomada de Contas do CFT.
+Parágrafo quarto - Observado o disposto no art. 4°, as propostas orçamentárias dos CRT’s serão submetidas ao Plenário do Conselho Federal dos Técnicos Industriais - CFT para homologação, acompanhadas de análise circunstanciada, realizada pelo órgão de assessoramento contábil e, apreciação pela Comissão de Tomada de Contas do CFT.
 
-Parágrafo quinto - O Conselho Federal dos Técnicos Industriais - CFT publicará no Diário Oficial da União as propostas orçamentárias do Sistema CFT/CRTs, anualmente, conforme prazo estabelecido no Capítulo VI dessa resolução.
+Parágrafo quinto - O Conselho Federal dos Técnicos Industriais - CFT publicará no Diário Oficial da União as propostas orçamentárias do Sistema CFT/CRT’s, anualmente, conforme prazo estabelecido no Capítulo VI dessa resolução.
 
 #### CAPÍTULO III — DAS REFORMULAÇÕES ORÇAMENTÁRIAS
 
@@ -101,25 +101,25 @@ V - Extrato da ata da sessão plenária que aprovou a reformulação orçamentá
 
 Parágrafo primeiro - A despesa objeto da transposição de recursos orçamentários da categoria econômica de despesa (correntes) para despesa (capital), somente poderá ser executada após a aprovação da reformulação orçamentária pelo Plenário do seu Conselho.
 
-Parágrafo segundo - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRTs poderão fazer a transposição de dotação orçamentária dentro dos grupos de despesas correntes ou de capital, sem a necessidade de se proceder a reformulação orçamentária.
+Parágrafo segundo - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRT’s poderão fazer a transposição de dotação orçamentária dentro dos grupos de despesas correntes ou de capital, sem a necessidade de se proceder a reformulação orçamentária.
 
 Parágrafo terceiro - As transposições de recursos orçamentários no âmbito da mesma categoria econômica de despesa deverão ser, para cada movimentação, formalizadas internamente, cujo documento oficial será extraído mensalmente do sistema de contabilidade (siscont.net) para compor o processo mensal de balancete de verificação.
 
-**Art. 9º** - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRTs, poderão fazer até 3 (três) reformulações orçamentárias anuais.
+**Art. 9º** - O Conselho Federal dos Técnicos Industriais - CFT e os Conselhos Regionais dos Técnicos Industriais - CRT’s, poderão fazer até 3 (três) reformulações orçamentárias anuais.
 
-**Art. 10** - As reformulações orçamentárias dos Conselhos Federal - CFT e dos Conselhos Regionais - CRTs deverão ser examinadas pela Comissão de Tomada de Contas do seu Conselho e aprovadas pelo seu respectivo Plenário antes da execução da despesa.
+**Art. 10** - As reformulações orçamentárias dos Conselhos Federal - CFT e dos Conselhos Regionais - CRT’s deverão ser examinadas pela Comissão de Tomada de Contas do seu Conselho e aprovadas pelo seu respectivo Plenário antes da execução da despesa.
 
 Parágrafo primeiro - A última reformulação deverá ser apresentada até o dia 16 (dezesseis) de novembro do ano de sua execução.
 
 Parágrafo segundo - A reformulação orçamentária que for apresentada após a data estipulada no Parágrafo anterior, sem justificativa devidamente fundamentada, não será objeto de análise, ficando, o ordenador de despesas, solidário com o tesoureiro nas responsabilidades por irregularidades que decorram da não aprovação da reformulação.
 
-Parágrafo terceiro - As propostas de reformulação orçamentária serão disponibilizadas formalmente pelos Conselhos Regionais dos Técnicos Industriais - CRTs, por meio eletrônico, através do Sistema de Auditoria, para análise e emissão de relatório pela Assessoria Contábil do CFT para homologação pelo plenário do Conselho Federal dos Técnicos Industriais, acompanhadas pelos documentos mencionados no Art. 7, incisos I a V.
+Parágrafo terceiro - As propostas de reformulação orçamentária serão disponibilizadas formalmente pelos Conselhos Regionais dos Técnicos Industriais - CRT’s, por meio eletrônico, através do Sistema de Auditoria, para análise e emissão de relatório pela Assessoria Contábil do CFT para homologação pelo plenário do Conselho Federal dos Técnicos Industriais, acompanhadas pelos documentos mencionados no Art. 7, incisos I a V.
 
-**Art. 11** - O Conselho Federal dos Técnicos Industriais - CFT, publicará no Diário Oficial da União as reformulações orçamentárias dos CRTs após homologação pelo Plenário do CFT, e as reformulações orçamentárias do CFT após a aprovação pelo Plenário do CFT.
+**Art. 11** - O Conselho Federal dos Técnicos Industriais - CFT, publicará no Diário Oficial da União as reformulações orçamentárias dos CRT’s após homologação pelo Plenário do CFT, e as reformulações orçamentárias do CFT após a aprovação pelo Plenário do CFT.
 
 #### CAPÍTULO IV — DA PRESTAÇÃO DE CONTAS AO CFT
 
-**Art. 12** - As Prestações de Contas dos Conselhos Regionais dos Técnicos Industriais - CRTs, serão compostas das seguintes peças:
+**Art. 12** - As Prestações de Contas dos Conselhos Regionais dos Técnicos Industriais - CRT’s, serão compostas das seguintes peças:
 
 I - Análise do órgão de assessoramento contábil;
 
@@ -133,19 +133,19 @@ V - Demonstrativo de cota-parte devida ao Conselho Federal de Técnicos Industri
 
 VI - As informações de que trata o art.8º, inciso I, alíneas "a" a "e" da IN-TCU nº 84/2020.
 
-Parágrafo primeiro - Os documentos relativos aos incisos I a VI deverão ser formalmente remetidos pelos Conselhos Regionais dos Técnicos Industriais - CRTs ao Conselho Federal dos Técnicos Industriais - CFT, por meio eletrônico, através do Sistema de Auditoria, para análise e homologação pelo CFT.
+Parágrafo primeiro - Os documentos relativos aos incisos I a VI deverão ser formalmente remetidos pelos Conselhos Regionais dos Técnicos Industriais - CRT’s ao Conselho Federal dos Técnicos Industriais - CFT, por meio eletrônico, através do Sistema de Auditoria, para análise e homologação pelo CFT.
 
-Parágrafo segundo - Em atendimento aos prazos constantes na normativa DN-TCU nº 187/2020 e a Lei nº 12.527, de 18 de novembro de 2011 de Acesso à Informação, as prestações de contas mensais do Conselho Federal dos Técnicos Industriais - CFT e dos Conselhos Regionais dos Técnicos Industriais - CRTs serão publicadas e posteriormente, deverão ser apreciadas pela Comissão de Tomada de Contas e aprovadas pelo Plenário do seu Conselho.
+Parágrafo segundo - Em atendimento aos prazos constantes na normativa DN-TCU nº 187/2020 e a Lei nº 12.527, de 18 de novembro de 2011 de Acesso à Informação, as prestações de contas mensais do Conselho Federal dos Técnicos Industriais - CFT e dos Conselhos Regionais dos Técnicos Industriais - CRT’s serão publicadas e posteriormente, deverão ser apreciadas pela Comissão de Tomada de Contas e aprovadas pelo Plenário do seu Conselho.
 
-Parágrafo terceiro - Os Conselhos Regionais dos Técnicos Industriais - CRTs deverão encaminhar as prestações de contas aprovadas pelo seu Plenário ao Conselho Federal dos Técnicos Industriais - CFT, para análise pelo órgão de assessoramento contábil e pela Comissão de Tomada de Contas do CFT, e conclusivamente para posterior exame, julgamento, verificação e homologação pelo Plenário Deliberativo do Conselho Federal dos Técnicos Industriais - CFT.
+Parágrafo terceiro - Os Conselhos Regionais dos Técnicos Industriais - CRT’s deverão encaminhar as prestações de contas aprovadas pelo seu Plenário ao Conselho Federal dos Técnicos Industriais - CFT, para análise pelo órgão de assessoramento contábil e pela Comissão de Tomada de Contas do CFT, e conclusivamente para posterior exame, julgamento, verificação e homologação pelo Plenário Deliberativo do Conselho Federal dos Técnicos Industriais - CFT.
 
 Parágrafo quarto - Os prazos para apresentação, homologação e publicação das prestações de contas estão demonstrados no Quadro I do Capítulo VI dessa Resolução.
 
-**Art. 13** - As prestações de contas deverão ser disponibilizadas pelo Conselho Federal dos Técnicos Industriais - CFT e pelos Conselhos Regionais dos Técnicos Industriais - CRTs no sítio do respectivo Conselho em seção específica com chamada na página inicial sob o título "Transparência e Prestação de Contas".
+**Art. 13** - As prestações de contas deverão ser disponibilizadas pelo Conselho Federal dos Técnicos Industriais - CFT e pelos Conselhos Regionais dos Técnicos Industriais - CRT’s no sítio do respectivo Conselho em seção específica com chamada na página inicial sob o título "Transparência e Prestação de Contas".
 
 #### CAPÍTULO V — DA PRESTAÇÃO DE CONTAS E RELATÓRIO DE GESTÃO ANUAL DA ADMINISTRAÇÃO PÚBLICA FEDERAL
 
-**Art. 14** - As Prestações de Contas e o Relatório Anual de Gestão em forma de Relato Integrado do Conselho Federal dos Técnicos Industriais - CFT e dos Conselhos Regionais dos Técnicos Industriais - CRTs deverão ser elaborados observando as seguintes legislações:
+**Art. 14** - As Prestações de Contas e o Relatório Anual de Gestão em forma de Relato Integrado do Conselho Federal dos Técnicos Industriais - CFT e dos Conselhos Regionais dos Técnicos Industriais - CRT’s deverão ser elaborados observando as seguintes legislações:
 
 I - Decisão Normativa do Tribunal de Contas da União, editada anualmente;
 
@@ -169,7 +169,7 @@ IV - Conciliações e extratos bancários do mês de dezembro;
 
 V - Declaração expressa da respectiva unidade de pessoal de que os responsáveis pela entidade, dentre os quais o presidente e os conselheiros, estão em dia com as exigências da Lei nº 8.730, de 10 de novembro de 1993, relativas à declaração de bens e rendas.
 
-Parágrafo primeiro - Anualmente, as contas do CFT e dos CRTs serão auditadas por auditoria independente especialmente contratada para esta finalidade, conforme Lei nº 13.639 de 26 de março de 2018.
+Parágrafo primeiro - Anualmente, as contas do CFT e dos CRT’s serão auditadas por auditoria independente especialmente contratada para esta finalidade, conforme Lei nº 13.639 de 26 de março de 2018.
 
 Parágrafo segundo - A Auditoria Independente emitirá um parecer de aprovação das contas de acordo com o art. 16 da Lei nº 8.443 de 16 de julho de 1992 sendo:
 
@@ -191,7 +191,7 @@ d) desfalque ou desvio de dinheiros, bens ou valores públicos.
 
 Parágrafo terceiro - Nos casos elencados no inciso III, o CFT deverá instaurar processo de Tomada de Contas Especial - TCE, com fulcro na Instrução Normativa TCU nº 71/2012.
 
-**Art.16** - O Conselho Federal dos Técnicos Industriais - CFT, após a homologação do Relatório de Gestão pelo Plenário, comunicará sobre esta homologação aos respectivos Conselhos Regionais dos Técnicos Industriais - CRTs.
+**Art.16** - O Conselho Federal dos Técnicos Industriais - CFT, após a homologação do Relatório de Gestão pelo Plenário, comunicará sobre esta homologação aos respectivos Conselhos Regionais dos Técnicos Industriais - CRT’s.
 
 #### CAPÍTULO VI — DOS PRAZOS
 
@@ -205,7 +205,7 @@ Quadro I - Prazos para apresentação e publicação de Documentos
 
 #### CAPÍTULO VII — DAS DISPOSIÇÕES GERAIS
 
-**Art. 18** - Os CRTs deverão disponibilizar ao CFT acesso para consulta a todos os módulos informatizados, que envolvam os processos de contabilidade, de compras, contratos, licitações, patrimônio, almoxarifado e demais utilizados pelo Sistema CFT/CRTs.
+**Art. 18** - Os CRT’s deverão disponibilizar ao CFT acesso para consulta a todos os módulos informatizados, que envolvam os processos de contabilidade, de compras, contratos, licitações, patrimônio, almoxarifado e demais utilizados pelo Sistema CFT/CRT’s.
 
 **Art. 19** - O atendimento ao disposto nesta Resolução não desobriga os responsáveis ao cumprimento das demais normas reguladoras da gestão de recursos públicos.
 
@@ -257,7 +257,7 @@ O PRESIDENTE do Conselho Federal dos Técnicos Industriais, no uso das atribuiç
 
 Considerando a Lei nº 12.514 de 28 de outubro de 2011, que dispõe, dentre outras matérias, acerca das contribuições devidas aos conselhos profissionais;
 
-Considerando que em decorrência do período de transição do registro dos profissionais para o Sistema CFT/CRTs, ocorreram interrupções de registros de profissionais;
+Considerando que em decorrência do período de transição do registro dos profissionais para o Sistema CFT/CRT’s, ocorreram interrupções de registros de profissionais;
 
 Considerando a necessidade de se instituir normativo que permita o parcelamento de valores em débito dos profissionais com registro interrompido;
 

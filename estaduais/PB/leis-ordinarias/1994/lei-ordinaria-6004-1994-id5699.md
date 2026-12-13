@@ -17,17 +17,17 @@ li GOVERNO DA PARi\lBA
 
 LEI N. 0 6.004 , de 29 de dezembro de 1994
 
-Cria o Grupo Ocupacional Serviço de Transporte Aéreo no Quadro Permanente do serviço civil do Poder Executivo e dá outras pro- vidências.
+Cria o Grupo Ocupacional Serviço de Transporte Aéreo no Quadro Permanente do serviço civil do Poder Executivo e dá outras providências.
 
 O GOVERNADO R DO ESTADO DA PA!~AÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - ! criado o grupo ocupacional Serviço de Transporte Aéreo, símbolo STA-4000, no Quadro Permanente do ser- viço civil do Poder Executivo.
+Art. lO - ! criado o grupo ocupacional Serviço de Transporte Aéreo, símbolo STA-4000, no Quadro Permanente do serviço civil do Poder Executivo.
 
 **Parágrafo único** - O grupo STA-4000, encarregar-s e-á das atividades de pilotagem e manutenção das aeronaves oficiais do Estado da Paraíba.
 
 **Art. 20** - O grupo ocupacional STA-4000, é composto das seguintes classes e respetivos cargos:
 
-I - Classe Superior, símbolo STA-4001. encar- regada dos serviços de condução e pilotagem das aeronaves, compos ta dos seguintes cargos:
+I - Classe Superior, símbolo STA-4001. encarregada dos serviços de condução e pilotagem das aeronaves, compos ta dos seguintes cargos:
 
 a) Comandante de Aeronave, simbolo STA-4001.1, dois cargos;
 
@@ -57,17 +57,17 @@ c) Técnico de Manutenção de Aeronave, simbolo STA-4002.3, cinco cargos;
 
 S 20 - Haverá diferença de 20% (vinte por cento) entre os cargos de uma classe.
 
-**Art.3o** - Os servidores do STA-4000, subme- tem-se as normas estabelecidas no Estatuto dos Servidores do Es tado da Paraíba, sem prejuízo das vantagens definidas em legis- lação própria.
+**Art.3o** - Os servidores do STA-4000, submetem-se as normas estabelecidas no Estatuto dos Servidores do Es tado da Paraíba, sem prejuízo das vantagens definidas em legislação própria.
 
 **Art.40** - Os cargos iniciais de cada classe serão providos por concurso público na forma constitucional.
 
 § lo - Os atuais servidores em serviço de aeronave e de apoio ao transporte aéreo, alcançados pela Lei no 5.391, de 22 de fevereiro de 1991, que tiverem seus empregos transformados em cargos, passam a integrar o STA-4000.
 
-S 20 - Os cargos originários da transfor- mação dos empregos ex vi da lei 5.391, são considerados extintos.
+S 20 - Os cargos originários da transformação dos empregos ex vi da lei 5.391, são considerados extintos.
 
 **Art.50** - Os vencimentos básicos das classes superior STA-4001, e técnico STA-4002, são fixados em R$ 313,62 (trezentos e treze reais e sessenta e dois centavos) e R$ 180,00 (cento e oitenta reais), respectivamente.
 
-**Art.60** - ~ o Governador do Estado auto- rizado a regulamentar a presente lei para sua fiel execução.
+**Art.60** - ~ o Governador do Estado autorizado a regulamentar a presente lei para sua fiel execução.
 
 Fl.0 3 • GOV ERN O DO ESTADO DA PARAIBA
 
@@ -83,11 +83,11 @@ li GOVERNO DA PAEA1 BA
 
 LEI N.º 6.004 , de 29 de dezemb ro de 1994
 
-Cria o Grupo Ocupa cional Serviç o de Trans porte Aéreo no Quadro Perma nente do serviç o civil do Poder Execu tivo e dá outras pro- vidên cias.
+Cria o Grupo Ocupa cional Serviç o de Trans porte Aéreo no Quadro Perma nente do serviç o civil do Poder Execu tivo e dá outras providên cias.
 
 O GOVEH.NADOR DO ESTAD O DA PAl~AÍBA: Fa\'O saber que o Poder Legislativo decreta e eu sancio no a seguin te Lei:
 
-Art. lo - ~ criado o grupo ocupa cional Serviç o de Trans porte Aéreo , símbo lo STA-4 000, no Quadro Perma nente do ser- viço civil do Poder Execu tivo.
+Art. lo - ~ criado o grupo ocupa cional Serviç o de Trans porte Aéreo , símbo lo STA-4 000, no Quadro Perma nente do serviço civil do Poder Execu tivo.
 
 Parág rafo único - O grupo STA-4 000, encar regar- se-á das ativid ades de pilota gem e manut enção das aerona ves oficia is do Estado da Paraíb a.
 

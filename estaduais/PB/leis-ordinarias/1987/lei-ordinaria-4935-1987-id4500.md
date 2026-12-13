@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Parágrafo Único - As despesas de custeio a que se refere este artigo, destinar-se-ão exclusivamente às atividades vinculadas às operações policiais e manutenção de veículos".
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica- ção, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1987; 999 da Proclamação da República. Sa TARCÍSIO DE MIRANDA BURITY COVERNADOR кам Antoni Flavio Toscano Fe Moura Secretário da Segurança Pública Luciano reir Mariz Maia Secretário do Governo
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1987; 999 da Proclamação da República. Sa TARCÍSIO DE MIRANDA BURITY COVERNADOR кам Antoni Flavio Toscano Fe Moura Secretário da Segurança Pública Luciano reir Mariz Maia Secretário do Governo
 
 PUBLICADO NO D. OFICIAL DESTA DATA EmOf1 07/1987 SECRETARIA DO GOVERNO

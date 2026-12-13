@@ -43,7 +43,7 @@ IV - remuneração mensal, a soma das importân cias recebidas em espécie, a qu
 
 **Art. 3º** - O vencimento basico dos Secretários de Estado é fixado em Cr$ 171.405,94 (Cento e setenta um mil, quatrocentos e cinco cruzeiros e noventa e qua tro centavos), acrescido de 222% (Duzentos e vinte dois por cento) à título de gratificação de representa ção, que servirá como limite para a remuneração dos ser vidores do Poder Executivo.
 
-**§ 1º** - Aos servidores que, na data de vigên cia desta Lei Complementar percebam retribuição supe rior ao limite fixado, fica assegurada a percepção da diferença, como vantagem pessoal, expressa em valor fi xo, nominalmente identificável a ser absorvida pelos aumentos e reajustes, inclusive automáticos, superve nientes a esta Lei Complementar.
+**§ 1º** - Aos servidores que, na data de vigên cia desta Lei Complementar percebam retribuição supe rior ao limite fixado, fica assegurada a percepção da diferença, como vantagem pessoal, expressa em valor fixo, nominalmente identificável a ser absorvida pelos aumentos e reajustes, inclusive automáticos, superve nientes a esta Lei Complementar.
 
 **§ 29** - Nas hipóteses de acumulação constitu cionalmente admitida, o limite estabelecido neste arti go será observado em relação a cada cargo, emprego função.
 
@@ -95,7 +95,7 @@ Art. 10\* - A gratificaçao de cargo devida aos Chefes dos Poderes do Estado, do
 
 **Art. 11** - A inobservância do disposto nesta
 
-Lei Complementar configura falta grave, punível com a pena de demissão, destituição de função ou rescisão de contrato de trabalho, sem prejuízo da responsabilida- de civil ou penal que couber.
+Lei Complementar configura falta grave, punível com a pena de demissão, destituição de função ou rescisão de contrato de trabalho, sem prejuízo da responsabilidade civil ou penal que couber.
 
 **Art. 12** - Aos órgãos integrantes do sistema de controle interno dos Poderes do Estado e ao Tribunal de Contas do Estado incumbem a fiscalização de medidas previstas nesta Lei Complementar, promovendo a apura - ção da responsabilidade.
 
@@ -107,6 +107,6 @@ Lei Complementar configura falta grave, punível com a pena de demissão, destit
 
 07.
 
-**Art. 17** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos fi nanceiros a partir de 1º de junho de 1990.
+**Art. 17** - Esta Lei Complementar entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros a partir de 1º de junho de 1990.
 
 **Art. 18** - Revogam-se as disposições em contrá rio. Palácio do Governo do Estado de Rondônia, em 20 de julho de 1990, 102º da República. JERÔNIMO GARCÍA DE SANTANA Governador

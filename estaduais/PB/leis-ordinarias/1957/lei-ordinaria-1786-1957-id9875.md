@@ -15,10 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAÍBA 27 12 ASSEMBLEIA LEGISLATIVA João Pessoa, Ph IEI N° 1.786, DE 23 DE DEZEMBRO DE 1951. Cria cargo no Quadro Perma nente do Estado e funçao de ex- tranumerario#-mensalista com lo tação na Secretaria de Educação e Cultura.
+ESTADO DA PARAÍBA 27 12 ASSEMBLEIA LEGISLATIVA João Pessoa, Ph IEI N° 1.786, DE 23 DE DEZEMBRO DE 1951. Cria cargo no Quadro Perma nente do Estado e funçao de extranumerario#-mensalista com lo tação na Secretaria de Educação e Cultura.
 
-O Presidente da Assembleia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Ficam criados, no Quadro Permanente do Estado , o cargo de Auxiliar Técnico, Padrão "I", isolado, de provimento efe- tivo e, na Tebela Numérica de Mensalista, a função de Assistente Tég nico, referência X, com lotação Pixada na Secretaria de Educação Cuatura.
+**Art. 10** - Ficam criados, no Quadro Permanente do Estado , o cargo de Auxiliar Técnico, Padrão "I", isolado, de provimento efetivo e, na Tebela Numérica de Mensalista, a função de Assistente Tég nico, referência X, com lotação Pixada na Secretaria de Educação Cuatura.
 
 **Art. 28** - Abre-se o crédito especial de l, 35.400,00 (trin ta e cinco mil e quatrocentos cruzeiros), destinado a ocorrer às des posas decorrentes da presente lei, Paço da Assembléia Legislativa do Estado da Paralva, 23 de Dezembro de 1957. PRESIDENTE 18 SECRETÁRIO cuu 20 SECRETÁRIO

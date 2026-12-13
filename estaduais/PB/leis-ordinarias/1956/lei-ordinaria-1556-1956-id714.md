@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ficam criadas nas Inspetorias Regio nais de Rendas, três (3) funções de Motoristas, referência 13, da Tabela Numérica de Diaristas.
 
-art. 28 - Para ocorrer às despêsas da presente lei, no corrente exercício, fica aberto à secretaria das Finan sus, o crédito especial de dezoito mil cruzeiros ( 18.000,00). irt: 3° - levogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em Jo ao Fessoa, 14 de outubro de 1956. Tars Autiỳ sinei nela leand
+art. 28 - Para ocorrer às despêsas da presente lei, no corrente exercício, fica aberto à secretaria das Finan sus, o crédito especial de dezoito mil cruzeiros ( 18.000,00). irt: 3° - levogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Fessoa, 14 de outubro de 1956. Tars Autiỳ sinei nela leand
 
 PUBLICADA NO DIARIO OFICIAL DE "23-10-1956. GABINETE CIVIL, 23-OUTUBRO-1956. - (Joacil de Brito Pereira) SECRETARIO DO GOVÊRNO

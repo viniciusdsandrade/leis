@@ -616,7 +616,7 @@ UrgoClean Ag
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearGWire - Guide Wire
+ClearGWire™ - Guide Wire
 
 25351.094284/2026-85 / 80898209027
 
@@ -912,7 +912,7 @@ Amplatzer - Septal Occluder ASD-MF
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 0280813261
 
-Amplatzer Talisman PFO Occluder
+Amplatzer™ Talisman™ PFO Occluder
 
 25351.065704/2022-92 / 10332340487
 
@@ -966,19 +966,19 @@ SISTEMA INTRODUTOR AMPLATZER TORQVUE LP
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 0310425263
 
-Amplatzer Talisman Delivery Sheath
+Amplatzer™ Talisman™ Delivery Sheath
 
 25351.391644/2022-61 / 10332340495
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 0310348269
 
-AMPLATZER SIZING BALLOON II
+AMPLATZER™ SIZING BALLOON II
 
 25351.788698/2014-04 / 10332340378
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 0310423261
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 
@@ -1096,7 +1096,7 @@ CURATIVO METALLINE
 
 8032 - MATERIAL - Revalidação de Registro de Família / 0537092269
 
-Kit Introdutor Brilliant Aço Inoxidável (com agulha introdutora )
+Kit Introdutor Brilliant™ Aço Inoxidável (com agulha introdutora )
 
 25351.108767/2026-74 / 80102519432
 

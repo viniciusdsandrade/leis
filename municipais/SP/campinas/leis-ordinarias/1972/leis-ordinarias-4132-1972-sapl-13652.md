@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27953 , PLO 45
 fonte: "https://sapl.campinas.sp.leg.br/norma/13652"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13652/13652_texto_integral.pdf"
 sha256_fonte: "0c1ee3fdb1ad0bb22ecf7b99a5f2a17d9a606b7f31c79896502aaa126b1225a9"
-sha256_texto: "54561818c01029af52286ff7e8033142b2f6c9ba848b5551c7ae0531e48bcb99"
+sha256_texto: "4d118db458e42e0ab256093ad2665aca0ec35dc7ad92c63a98e97cf080706dea"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,11 +25,11 @@ DISPÕE SOBRE A ABERTURA DE UM CRÉDITO ESPECIAL NO VALOR DE CR$ 300.000,00 (TRE
 
 NO ARTIGO 1º ONDE SE LÊ: pagamento do 13º salário aos servidores regidos pela G.L.T. da Prefeitura Municipal e correspondente ao exercício de 1971.
 
-LEIA­SE ­ pagamento do 13º salário aos servidores regidos pela C.L.T. da Prefeitura Municipal e correspondente ao exercício de 1971.
+LEIA-SE - pagamento do 13º salário aos servidores regidos pela C.L.T. da Prefeitura Municipal e correspondente ao exercício de 1971.
 
 Publicado novamente por Ter saído com incorreções.
 
 GERALDO CESAR BASSOLI CEZARE CHEFE DO GABINETE
 
-Número de toques ­ 502
+Número de toques - 502
 

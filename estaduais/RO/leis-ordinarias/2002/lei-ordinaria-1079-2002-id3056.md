@@ -19,10 +19,10 @@ ESTADO DE RONDÓNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1079, DE 24 DE JUNHO DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Proíbe exigência de experiência para ingresso em emprego público". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva Presidente da As sembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica proibido exigir experiência no processo de seleção para ingresso em emprego público, in- clusive em cargos que exijam qualificação técnica.
+**Art. 1°.** Fica proibido exigir experiência no processo de seleção para ingresso em emprego público, inclusive em cargos que exijam qualificação técnica.
 
-**Parágrafo único.** A autoridade que infringir o disposto nesta Lei incorrerá nas penalidades previs- tas em regulamento.
+**Parágrafo único.** A autoridade que infringir o disposto nesta Lei incorrerá nas penalidades previstas em regulamento.
 
-**Art. 2°.** O Poder Executivo regulamentará esta Lerno prazo de 60 (sessenta) dias da sua publica- ção.
+**Art. 2°.** O Poder Executivo regulamentará esta Lerno prazo de 60 (sessenta) dias da sua publicação.
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 24 de junho de 2002 Deptado Mętadel Silva Presidente

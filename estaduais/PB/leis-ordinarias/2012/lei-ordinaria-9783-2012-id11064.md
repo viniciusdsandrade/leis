@@ -25,7 +25,7 @@ Art. I U Fica instit1Jída a Scmana de Preservação e Conservação dos Bens P�
 
 AI't. 2° Na Semana de Preservação e Conservação dos Bens Públicos serão desenvolvidas !las escolas, campanhas educativas, palestras e aditividades didáticas e práticas, com o objetivo ele escl arecer, orientar e alertar sobre a importância da proteção e preservação do patrimônio público escolar, sem prejuízo das tarefas escolares.
 
-Art. 3" Ficará a cargo da Secretaria de Estado da Educaçào, coordenar e fi scalizar a execução do disposto nesta Lei.
+Art. 3" Ficará a cargo da Secretaria de Estado da Educaçào, coordenar e fiscalizar a execução do disposto nesta Lei.
 
 IV
 

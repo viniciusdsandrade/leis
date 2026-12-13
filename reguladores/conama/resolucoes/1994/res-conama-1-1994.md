@@ -19,15 +19,15 @@ RESOLUÇÃO CONAMA nº 1, de 31 de janeiro de 1994 Publicada no DOU no 24, de 3 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios pioneiro, inicial e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licen- ciamento de exploração da vegetação nativa no Estado de São Paulo.
+Define vegetação primária e secundária nos estágios pioneiro, inicial e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado de São Paulo.
 
 Biomas
 
-O PRESIDENTE DO CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, ad referendum do Plenário, no uso de suas atribuições e tendo em vista o disposto no art. 9o, do Decreto nº 99.274, de 6 de junho de 1990; Considerando ação conjunta entre o Secretário do Meio Ambiente do Estado de São Paulo, no uso das atribuições que lhe são conferidas pelo artigo 94 do Decreto Estadual nº 30.555, de 3 de outubro de 1989, e o Superintendente do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA em São Paulo, no uso das atribui- ções que lhe são conferidas pelo artigo 68 do Regimento Interno aprovado pela Portaria Ministerial nº 445, de 16 de agosto de 1989; Considerando o disposto no artigo 23, incisos VI e VII da Constituição Federal e a necessidade de se definir vegetação primária e secundária nos estágios pioneiro inicial, médio e avançado de regeneração de Mata Atlântica em cumprimento ao disposto no artigo 6o, do Decreto nº 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 10 de outubro de 1993, e a fim de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado de São Paulo, resolve:
+O PRESIDENTE DO CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, ad referendum do Plenário, no uso de suas atribuições e tendo em vista o disposto no art. 9o, do Decreto nº 99.274, de 6 de junho de 1990; Considerando ação conjunta entre o Secretário do Meio Ambiente do Estado de São Paulo, no uso das atribuições que lhe são conferidas pelo artigo 94 do Decreto Estadual nº 30.555, de 3 de outubro de 1989, e o Superintendente do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA em São Paulo, no uso das atribuições que lhe são conferidas pelo artigo 68 do Regimento Interno aprovado pela Portaria Ministerial nº 445, de 16 de agosto de 1989; Considerando o disposto no artigo 23, incisos VI e VII da Constituição Federal e a necessidade de se definir vegetação primária e secundária nos estágios pioneiro inicial, médio e avançado de regeneração de Mata Atlântica em cumprimento ao disposto no artigo 6o, do Decreto nº 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 10 de outubro de 1993, e a fim de orientar os procedimentos de licenciamento de exploração da vegetação nativa no Estado de São Paulo, resolve:
 
 **Art. 1o** Considera-se vegetação primária aquela vegetação de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécie.
 
-**Art. 2o** São características da vegetação secundária das Florestas Ombrófilas Estacio- nais:
+**Art. 2o** São características da vegetação secundária das Florestas Ombrófilas Estacionais:
 
 § 1o Em estágio inicial de regeneração:
 
@@ -77,7 +77,7 @@ sempre superior a 20cm. A distribuição diamétrica tem grande amplitude, forne
 
 d) epífitas estão presentes em grande número de espécies e com grande abundância, principalmente na Floresta Ombrófila;
 
-e) trepadeiras são geralmente lenhosas (leguminosas, bignoniáceas, compostas, mal- piguiáceas e sapocindáceas, principalmente), sendo mais abundantes e mais ricas em espécies na Floresta Estacional; f ) a serapilheira está presente, variando em função do tempo e da localização, apre- sentando intensa decomposição;
+e) trepadeiras são geralmente lenhosas (leguminosas, bignoniáceas, compostas, mal- piguiáceas e sapocindáceas, principalmente), sendo mais abundantes e mais ricas em espécies na Floresta Estacional; f ) a serapilheira está presente, variando em função do tempo e da localização, apresentando intensa decomposição;
 
 g) no sub-bosque os estratos arbustivos e herbáceos aparecem com maior ou menor freqüência, sendo os arbustivos predominantemente aqueles já citados para o estágio anterior (arbustos umbrófilos) e o herbáceo formado predominantemente por bromeli- áceas, aráceas, marantáceas e heliconiáceas, notadamente nas áreas mais úmidas;
 
@@ -87,7 +87,7 @@ Biomas
 
 i) além das espécies já citadas para os estágios anteriores e de espécies da mata madura, é comum a ocorrência de: jequitibás (Cariniana spp.), jatobás (Hymenaea spp.), pau- marfim (Balfourodendron riedelianum), caviúna (Machaerium spp.), paineira (Chorisia speciosa), guarantã (Esenbeckia leiocarpa), imbúia (Ocotea porosa), figueira (Ficus spp.), maçaranduba (Manilkara spp. e Persea spp.), suiná ou mulungú (Erythryna spp.), guanan- di (Calophyllum brasiliensis), pixiricas (Miconia spp.), pau-d’alho (Gallesia integrifolia), perobas e guatambus (Aspidosperma spp.), jacarandás (Dalbergia spp.), entre outras;
 
-§ 4o Considera-se vegetação secundária em estágio pioneiro de regeneração aquela cuja fisionomia, geralmente campestre, tem inicialmente o predomínio de estratos herbáceos, podendo haver estratos arbustivos e ocorrer predomínio de um ou outro. O estrato arbus- tivo pode ser aberto ou fechado, com tendência a apresentar altura dos indivíduos das espécies dominantes uniforme, geralmente até 2 m. Os arbustos apresentam ao redor de 3 cm como diâmetro do caule ao nível do solo e não geram produto lenhoso. Não ocorrem epífitas. Trepadeiras podem ou não estar presentes e, se presentes, são geralmente her- báceas. A camada de serapilheira, se presente, é descontínua e/ou incipiente. As espécies vegetais mais abundantes são tipicamente heliófilas, incluindo forrageiras, espécies exóti- cas e invasoras de culturas, sendo comum ocorrência de: vassoura ou alecrim (Baccharis spp.), assa-peixe (Vernonia spp.), cambará (Gochnatia polymorpha), leiteiro (Peschieria fuchsiaefolia), maria-mole (Guapira spp.), mamona (Ricinus communis), arranha-gato (Acacia spp.), samambaias (Gleichenia spp., Pteridium sp., etc.), lobeira e joá (Solanum spp.). A diversidade biológica é baixa, com poucas espécies dominantes.
+§ 4o Considera-se vegetação secundária em estágio pioneiro de regeneração aquela cuja fisionomia, geralmente campestre, tem inicialmente o predomínio de estratos herbáceos, podendo haver estratos arbustivos e ocorrer predomínio de um ou outro. O estrato arbus- tivo pode ser aberto ou fechado, com tendência a apresentar altura dos indivíduos das espécies dominantes uniforme, geralmente até 2 m. Os arbustos apresentam ao redor de 3 cm como diâmetro do caule ao nível do solo e não geram produto lenhoso. Não ocorrem epífitas. Trepadeiras podem ou não estar presentes e, se presentes, são geralmente her- báceas. A camada de serapilheira, se presente, é descontínua e/ou incipiente. As espécies vegetais mais abundantes são tipicamente heliófilas, incluindo forrageiras, espécies exóticas e invasoras de culturas, sendo comum ocorrência de: vassoura ou alecrim (Baccharis spp.), assa-peixe (Vernonia spp.), cambará (Gochnatia polymorpha), leiteiro (Peschieria fuchsiaefolia), maria-mole (Guapira spp.), mamona (Ricinus communis), arranha-gato (Acacia spp.), samambaias (Gleichenia spp., Pteridium sp., etc.), lobeira e joá (Solanum spp.). A diversidade biológica é baixa, com poucas espécies dominantes.
 
 **Art. 3o** Os parâmetros definidos no artigo 2o para tipificar os diferentes estágios de regeneração da vegetação secundária podem variar, de uma região geográfica para outra, dependendo:
 
@@ -101,9 +101,9 @@ IV - da localização geográfica; e
 
 V - da área e da configuração da formação analisada.
 
-**Parágrafo único.** A variação de tipologia de que trata este artigo será analisada e con- siderada no exame dos casos submetidos à consideração da autoridade competente.
+**Parágrafo único.** A variação de tipologia de que trata este artigo será analisada e considerada no exame dos casos submetidos à consideração da autoridade competente.
 
-**Art. 4o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 4o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 RUBENS RICUPERO – Presidente do Conselho
 

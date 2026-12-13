@@ -87,7 +87,7 @@ SEÇÃO: Depósito de Poupança – Caderneta–Vinculada – 6
 
 1 – As caixas econômicas ficam autorizadas a acolher depósitos de poupança de pessoas físicas, na modalidade de caderneta–vinculada, observadas as disposições contidas nesta
 
-seção. (Res. 1.298–I) 2 – Os depósitos de poupança, na modalidade de caderneta–vinculada, destinam- se à concessão de crédito habitacional para aquisição de imóvel novo ou usado bem como para construção de casa em terreno próprio. (Res. 1.298–II) 3 – O crédito habitacional de que trata o item anterior será concedido ao depositante, sob a forma de carta de crédito, tendo por base os limites mínimos de depósitos fixados por este Banco Central a saber: (Res. 1.298–III; .Circ. 1.177–1)
+seção. (Res. 1.298–I) 2 – Os depósitos de poupança, na modalidade de caderneta–vinculada, destinam-se à concessão de crédito habitacional para aquisição de imóvel novo ou usado bem como para construção de casa em terreno próprio. (Res. 1.298–II) 3 – O crédito habitacional de que trata o item anterior será concedido ao depositante, sob a forma de carta de crédito, tendo por base os limites mínimos de depósitos fixados por este Banco Central a saber: (Res. 1.298–III; .Circ. 1.177–1)
 
 VALOR DO FINANCIAMENTO DEPÓSITO MÍNIMO (EM OTN) EXIGIDO
 

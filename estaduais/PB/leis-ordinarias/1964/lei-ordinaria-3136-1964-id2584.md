@@ -21,7 +21,7 @@ LEI N.° 3.136 , de 7 de Janeiro de 19 64 Eleva gratificações dos Operadores d
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica elevada para Cr$ 6.000,00 (seis mil cruzei ros) a gratificação mensal concedida aos operadores das Estações de Rádio Te- legrafia, da Polícia Militar do Estado.
+**Art. 1º** - Fica elevada para Cr$ 6.000,00 (seis mil cruzei ros) a gratificação mensal concedida aos operadores das Estações de Rádio Telegrafia, da Polícia Militar do Estado.
 
 **Art. 2º** - Esta Lei netrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 7 de Janeiro de 1964; 769 da Proclamação da República.
 

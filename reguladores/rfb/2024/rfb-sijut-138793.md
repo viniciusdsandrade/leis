@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138793
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138793/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138793"
-sha256_texto: "bccb85583d9e9170369ba9089f54670143d17013f79fadc517b4ab172afe60dc"
+sha256_texto: "e78addfee8ac431c3f8a44cc5845fe8c2eb63c15e9e204494cc91dda4bf72e16"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 164, de 18 de junho de 2024
@@ -111,7 +111,7 @@ IV - a que importe em alterar a apresentação do produto, pela colocação da e
 
 **Art. 2°** Para os fins deste Regulamento, considera-se:
 
-I - estabelecimento de bebida: o espaço delimitado que compreende o local e a área que o circunda, onde se efetiva conjunto de operações e processos, que tem como finalidade a obtenção de bebida, assim como o armazenamento e transporte desta e suas matérias- primas;
+I - estabelecimento de bebida: o espaço delimitado que compreende o local e a área que o circunda, onde se efetiva conjunto de operações e processos, que tem como finalidade a obtenção de bebida, assim como o armazenamento e transporte desta e suas matérias-primas;
 
 **Art. 4º** A classificação geral dos estabelecimentos, de acordo com suas atividades, isoladas ou em conjunto, é a seguinte:
 

@@ -183,7 +183,7 @@ IV - chefia imediata: servidor ocupante de cargo em comissão ou função comiss
 
 **§ 1º** O regime de teletrabalho não deve obstruir o convívio social e laboral, a cooperação e a integração do servidor, incluída a pessoa com deficiência, nem embaraçar o direito ao intervalo interjornada e ao descanso semanal remunerado.
 
-**§ 2º** Durante o regime de teletrabalho, o servidor não fará jus ao pagamento de benefício de auxílio- transporte.
+**§ 2º** Durante o regime de teletrabalho, o servidor não fará jus ao pagamento de benefício de auxílio-transporte.
 
 **§ 3º** A solicitação a que se refere o caput será avaliada pelo chefe imediato e posteriormente encaminhada ao superintendente.
 
@@ -521,7 +521,7 @@ V - responsabilidade.
 
 **§ 2º** Em caso de afastamento considerado de efetivo exercício, sem prejuízo da respectiva remuneração, o servidor receberá a mesma nota obtida na última avaliação de desempenho, até que seja processada a sua primeira avaliação após o retorno.
 
-**§ 3º** ​Durante o exercício de cargo em comissão ou função de confiança, quando cedido, o servidor será avaliado pela chefia imediatamente superior à do cargo ou função que ocupa, que deverá observar as regras constantes desta lei.
+**§ 3º** Durante o exercício de cargo em comissão ou função de confiança, quando cedido, o servidor será avaliado pela chefia imediatamente superior à do cargo ou função que ocupa, que deverá observar as regras constantes desta lei.
 
 **§ 4º** O exercício de cargo de provimento em comissão ou função prevista no parágrafo anterior não suspende o estágio probatório nem a contagem do tempo para progressão na carreira.
 
@@ -695,11 +695,11 @@ V - cinco dirigentes, caso a entidade exceda oitocentos filiados.
 
 **§ 3º** O servidor beneficiado pelos afastamentos previstos neste artigo terá que permanecer no exercício de suas funções após o seu retorno por um período igual ao do afastamento concedido.
 
-**§ 4º** O período dos afastamentos previstos neste artigo será de, no máximo, dois anos para mestrado e pós- doutorado e quatro anos para doutorado.
+**§ 4º** O período dos afastamentos previstos neste artigo será de, no máximo, dois anos para mestrado e pós-doutorado e quatro anos para doutorado.
 
 **§ 5º** Caso o servidor venha a solicitar exoneração do cargo ou aposentadoria, antes de cumprido o período de permanência previsto no § 3º deste artigo, deverá ressarcir a ALERR os gastos com seu aperfeiçoamento.
 
-**§ 6º** Caso o servidor não obtenha, no período previsto, o título ou grau que justificou seu afastamento, aplicar- se-á o disposto no § 5º deste artigo, salvo na hipótese comprovada de força maior ou de caso fortuito.
+**§ 6º** Caso o servidor não obtenha, no período previsto, o título ou grau que justificou seu afastamento, aplicar-se-á o disposto no § 5º deste artigo, salvo na hipótese comprovada de força maior ou de caso fortuito.
 
 **§ 7º** Quando o período de afastamento coincidir com período de gozo de férias, não será concedido gozo posterior de férias ao servidor afastado, devendo este informar à SGP o respectivo período de férias apenas para concessão do adicional e anotações em sua pasta funcional.
 
@@ -1081,7 +1081,7 @@ ESPECIALIDADE: PROGRAMADOR CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DE
 
 ESPECIALIDADE: TAQUÍGRAFO CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Planejar, coordenar e executar atividades relativas ao apanhamento, registro, transcrição, revisão, supervisão e redação final de notas taquigráficas; fazer transcrição de áudio das sessões plenárias e reuniões de comissões; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional. REQUISITO PARA O PROVIMENTO: Certificado devidamente registrado de conclusão do ensino médio profissionalizante na respectiva área ou de conclusão do ensino médio acrescido de certificado devidamente reconhecido de conclusão de curso técnico em Taquigrafia.
 
-ESPECIALIDADE: TÉCNICO EM ENFERMAGEM CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Auxiliar médicos e enfermeiros no atendimento de servidores e parlamentares da ALE- RR; realizar serviços de higienização ou preparação dos pacientes para exames; zelar pela limpeza, conservação e assepsia do material e instrumental destinado ao uso médico; prestar aos enfermos cuidados de enfermagem e de higiene, criando-lhes condições de conforto e de tranquilidade; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.
+ESPECIALIDADE: TÉCNICO EM ENFERMAGEM CÓDIGO: ALE/TLE NÍVEL MÉDIO TÉCNICO PADRÃO: I DESCRIÇÃO SUMÁRIA DAS ATIVIDADES: Auxiliar médicos e enfermeiros no atendimento de servidores e parlamentares da ALERR; realizar serviços de higienização ou preparação dos pacientes para exames; zelar pela limpeza, conservação e assepsia do material e instrumental destinado ao uso médico; prestar aos enfermos cuidados de enfermagem e de higiene, criando-lhes condições de conforto e de tranquilidade; executar outras tarefas de mesma natureza e nível de complexidade associadas ao ambiente organizacional.
 
 https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=12437135&infra\_sist… 30/38
 

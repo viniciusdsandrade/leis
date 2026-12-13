@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/54045"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54045/54045_texto_integral.pdf"
 sha256_fonte: "a0b42899d4f9b04aa848ce25b1f5407294e4d710ffdba3ad1bff74dc1617fffc"
-sha256_texto: "f42c55611db6291482853baf8e898a169276034f9baccb76e8653956b3cf6156"
+sha256_texto: "32074bd4fef59da13cf9eeec60af557087998da34376a4c3b04935463970b3c2"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 Lei nº 16.477, DE 16 DE NOVEMBRO DE 2023
 
-Denomina Rua Luiz Masiésque uma via pública do município de Campi- nas.
+Denomina Rua Luiz Masiésque uma via pública do município de Campinas.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - O § 20, do art. 9%, da Lei no 864, de 30 de dezembro de 1952, passa a ter a seguinte redação: "as disciplinas do turmo da noite serão fe- gidas titulares de cadeiras do turno do diai. por professores que nao
 
-**Parágrafo único** - Fica, porém, ressalvada a s1- tuação dos professores do turno do dia que, na data da publica- ção desta Lei, estejam regendo cadeiras do turno da noite, nos Colégios Estaduais de João Pessoa e Campina Grande.
+**Parágrafo único** - Fica, porém, ressalvada a s1- tuação dos professores do turno do dia que, na data da publicação desta Lei, estejam regendo cadeiras do turno da noite, nos Colégios Estaduais de João Pessoa e Campina Grande.
 
 **Art. 20** - à presente Lei entrará em vigor na de ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1956, 682 da Proclamação da República. Hario diturs
 

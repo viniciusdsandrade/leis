@@ -140,7 +140,7 @@ INION BIORESTORE
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-TECNIS Odyssey Toric II IOL with TECNIS SIMPLICITY Delivery System
+TECNIS Odyssey™ Toric II IOL with TECNIS SIMPLICITY™ Delivery System
 
 25351.363555/2024-96 / 80147060198
 
@@ -284,7 +284,7 @@ Sistema de Placas e Parafusos Minitek/Microtek
 
 80097 - MATERIAL ORTOPEDIA - Registro de Sistema de Material Implantável em Ortopedia / 0188620249
 
-Fio-guia Super Stiff ZoeTrack
+Fio-guia Super Stiff ZoeTrack™
 
 25351.346066/2024-70 / 80102513407
 

@@ -116,25 +116,25 @@ Família Etest
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Acuity Pro - Cateter Guia de 9 Fr
+Acuity™ Pro - Cateter Guia de 9 Fr
 
 25351.023663/2015-50 / 10341350808
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0589299255
 
-Acuity Pro - Cateter de 9 Fr
+Acuity™ Pro - Cateter de 9 Fr
 
 25351.023773/2015-86 / 10341350809
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0581854250
 
-Acuity Pro - Cateter Guia de 9 Fr
+Acuity™ Pro - Cateter Guia de 9 Fr
 
 25351.023663/2015-50 / 10341350808
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0589314254
 
-Acuity Pro - Cateter de 9 Fr
+Acuity™ Pro - Cateter de 9 Fr
 
 25351.023773/2015-86 / 10341350809
 
@@ -234,7 +234,7 @@ EASYPULSE TAIMIN
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 DERMILON PLUS
 
@@ -298,7 +298,7 @@ Analisador de Gases e Eletrólitos Sanguíneos
 
 FIRST MEDICAL SERVICE LTDA / 02.629.588/0001-72
 
-Alça a Frio de Nitinol Rotativa LesionHunter
+Alça a Frio de Nitinol Rotativa LesionHunter™
 
 25351.200380/2024-15 / 81245769012
 

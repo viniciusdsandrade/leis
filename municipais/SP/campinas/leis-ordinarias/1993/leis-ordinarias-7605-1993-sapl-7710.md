@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7710"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7710/7710_texto_integral.pdf"
 sha256_fonte: "070658821677b62dd0650c8ec096f29fa3d9b91c9a4bf88ac05a2ae70cde5200"
-sha256_texto: "c8ed8dd642d9c5d80cdff7aecd2f667ce870c3d2d0bb2609cecdb3b065154327"
+sha256_texto: "8e782a1cbbf5a78d0c95b163916246b73b30d37fa5b8a2ce4905afabdd44cc1d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DISPÕE SOBRE A INSTALAÇÃO DE PORTA DE SEGURANÇA COM DISPOSITIVO DE ALARME DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ No caso de identificação destinada a estabelecimento bancário, instalar­se­á, na entrada, porta de segurança com dispositivo de alarme detector de metais.
+**Artigo 1º** - No caso de identificação destinada a estabelecimento bancário, instalar-se-á, na entrada, porta de segurança com dispositivo de alarme detector de metais.
 
-**Artigo 2º** ­ O estabelecimento já em funcionamento na data desta lei cumpri­lo­á no prazo de cento e oitenta dias, sob pena das sanções previstas no Código de Obras do Município.
+**Artigo 2º** - O estabelecimento já em funcionamento na data desta lei cumpri-lo-á no prazo de cento e oitenta dias, sob pena das sanções previstas no Código de Obras do Município.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 09 de setembro de 1993
 

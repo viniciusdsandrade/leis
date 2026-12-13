@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/52161/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/52161/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "52161"
-sha256_texto: "7832880d800d386e872078ae97615daff986709036dc83e8b5ea10113fe47eaf"
+sha256_texto: "dc5c82cdf9e318f3f65e61abd701d7d150b3ce94bd500578e7a114fa249b6330"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 104, de 30 de abril de 2014
@@ -23,7 +23,7 @@ Habilita a pessoa jurídica que menciona a operar no REGIME ESPECIAL DE INCENTIV
 
 O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribuições que lhe confere o Regimento Interno da Secretaria da Receita Federal do Brasil – SRF, aprovado pela Portaria MF nº 203, de 14 de maio de 2012, publicado no DOU de 17.5.2012, e considerando o disposto na Lei nº 11.488, de 15/06/2007, no Decreto nº 6.144, de 03/07/2007, e na Instrução Normativa RFB nº 758, de 25/07/2007, declara:
 
-**Art. 1º.** HABILITADA a operar como beneficiária do Regime Especial de Incentivo para o Desenvolvimento da Infra-Estrutura (REIDI), a empresa COMPANHIA HIDRO ELÉTRICA DO SÃO FRANCISCO, CNPJ nº 33.541.368/0001-16, sita à Rua Delmiro Gouveia, 333 – San Martin – Recife/PE - CEP 50761-901, na forma da Instrução Normativa RFB nº 758, de 25/07/2007, conforme Portaria nº 89, de 13 de março de 2014, do Ministério de Minas e Energia, e, ainda, pelo que consta do processo administrativo fiscal nº 10480.723316/2014-85.Art. 2º. O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contado da data da habilitação da pessoa jurídica, titular do projeto de infra- estrutura. (Lei nº 11.488/2007, art. 5º).
+**Art. 1º.** HABILITADA a operar como beneficiária do Regime Especial de Incentivo para o Desenvolvimento da Infra-Estrutura (REIDI), a empresa COMPANHIA HIDRO ELÉTRICA DO SÃO FRANCISCO, CNPJ nº 33.541.368/0001-16, sita à Rua Delmiro Gouveia, 333 – San Martin – Recife/PE - CEP 50761-901, na forma da Instrução Normativa RFB nº 758, de 25/07/2007, conforme Portaria nº 89, de 13 de março de 2014, do Ministério de Minas e Energia, e, ainda, pelo que consta do processo administrativo fiscal nº 10480.723316/2014-85.Art. 2º. O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contado da data da habilitação da pessoa jurídica, titular do projeto de infra-estrutura. (Lei nº 11.488/2007, art. 5º).
 
 **Art. 3º.** A referida habilitação é específica para Projeto de Reforços em Instalação de Transmissão de Energia Elétrica, na Subestação Milagres (CE), com prazo estimado para execução da obra de 24 (vinte e quatro) meses. Outros detalhes especificados no Anexo da Portaria nº 89, de 13/03/2014.
 

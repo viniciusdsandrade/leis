@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA de 19 59 LIl N. 1.950 de 15 de Janeiro Altera padrões de ven- cimentos e dá outras provi - dências.
+GOVERNO DA PARAIBA de 19 59 LIl N. 1.950 de 15 de Janeiro Altera padrões de vencimentos e dá outras provi - dências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Ficam classificados no padrão Z-7 os vencimen- tos dos cargos de Secretários de Estado, Secretário do Govêrno e Reitor da Universidade.
+**Art. 12** - Ficam classificados no padrão Z-7 os vencimentos dos cargos de Secretários de Estado, Secretário do Govêrno e Reitor da Universidade.
 
 **Art. 2º** - Os ocupantes dos cargos atingidos por esta Lei não terão direito ao abono provisório instituido pela Lei nº ... 1.856, de 15 de Setembro de 1958.
 

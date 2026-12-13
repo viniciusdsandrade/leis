@@ -465,7 +465,7 @@ r°iu —3cr
 
 GOVERNO DE RORAIMA “Amazônia: Patrimônio dos Brasileiros”
 
-**Art. 70.** As multas aplicadas, em virtude de descumprimento desta Lei, deverão ser recolhidas ao Fundo Especial do Poder Judiciário de Roraima — FUNDEJURR, através de guia própria, mencionando- se, na natureza da causa, tratar-se de multa prevista nesta Lei.
+**Art. 70.** As multas aplicadas, em virtude de descumprimento desta Lei, deverão ser recolhidas ao Fundo Especial do Poder Judiciário de Roraima — FUNDEJURR, através de guia própria, mencionando-se, na natureza da causa, tratar-se de multa prevista nesta Lei.
 
 **Art. 71.** Compete a Corregedoria Geral de Justiça a expedição de atos normativos e notas explicativas, com vistas a uniformização de interpretação ou supressão de eventual omissão da presente Lei.
 

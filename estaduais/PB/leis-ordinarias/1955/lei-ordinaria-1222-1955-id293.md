@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica modificado o disposto no § 30 do art. 80 da Lei n° 250, de 12 de dezembro de 1948, na forma do artigo seguinte desta Lei.
 
-**Art. 2°** - Para efeito de classificação e cal- culo da parte variável das funções gratificadas dos respectivos fun cionários, computam-se como pertencentes à Estação Fiscal de Alhen dra, integrante da Recebedoria de João Pessoa, as rendas arrecada das pelos Postos Fiscais de Caaporã e Cupissura, localizados no município de Cruz do Espírito Santo e compreendidos no âmbito da quela Estação Fiscal.
+**Art. 2°** - Para efeito de classificação e calculo da parte variável das funções gratificadas dos respectivos fun cionários, computam-se como pertencentes à Estação Fiscal de Alhen dra, integrante da Recebedoria de João Pessoa, as rendas arrecada das pelos Postos Fiscais de Caaporã e Cupissura, localizados no município de Cruz do Espírito Santo e compreendidos no âmbito da quela Estação Fiscal.
 
 **Art. 30** - As disposições desta Lei vigorarão a partir do mês em que fôr a mesma publicada.
 

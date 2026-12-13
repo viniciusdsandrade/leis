@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 38** - (... VETADO).
 
-**Art. 40** - Para ocorrer is despesas com o referi- do pagamento, o Executivo fica autorizado a abrir o crédito extraordinário da importância respectiva, até a quantia de Cr$. 700.000,00 (setecentos mil cruzeiros).
+**Art. 40** - Para ocorrer is despesas com o referido pagamento, o Executivo fica autorizado a abrir o crédito extraordinário da importância respectiva, até a quantia de Cr$. 700.000,00 (setecentos mil cruzeiros).
 
 **Art. 52** - Esta Lei entra em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João
 

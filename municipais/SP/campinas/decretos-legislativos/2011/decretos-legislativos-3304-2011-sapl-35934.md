@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/35934"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/35934/35934_texto_integral.pdf"
 sha256_fonte: "7fddb62a7f9dd7aaa2ba686f3d95423b0241ffdf929ac1510e043a3da5fb5401"
-sha256_texto: "f6e4d182d3aedef998c752a35a1863c085316095e02d232b3279bec9fe31e37a"
+sha256_texto: "89525e57d6b85058495b50d7dee97627dda3858b7f3d079f81e1037528d7906f"
 baixado_em: "2026-11-01"
 ---
 
@@ -27,7 +27,7 @@ DECRETO LEGISLATIVO N° 3304, DE 04 DE JULHO DE 2011. CONCEDE TITULO DE CIDADÃO
 
 **Art. 2°** + Ao homenageado será entregue pergaminho contendo um resumo deste De-
 
-**Art. 3°** - As despesas decorrentes do curoprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no or- camento, suplementadas, se necessário.
+**Art. 3°** - As despesas decorrentes do curoprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orcamento, suplementadas, se necessário.
 
 **Art. 4°** - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas Campinas, 04 de julho de 2011 PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMFLAS 40501 DE JULHO DEIIII. ISRAEL MAZZO DIRETOR GERAL
 

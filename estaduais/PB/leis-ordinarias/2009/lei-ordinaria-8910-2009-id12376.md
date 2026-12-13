@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.910, de 02 de outubro de 2009
 
-é1ertifico , para os dev;dos fi ns, t! I ... lo L.EI foi publicada no DOE, nesta Data lo .1-123.. . 0 :3 { Uio. 16'-1 ;5 o( Cj
+é1ertifico , para os dev;dos fins, t! I ... lo L.EI foi publicada no DOE, nesta Data lo .1-123.. . 0 :3 { Uio. 16'-1 ;5 o( Cj
 
 G erên cia Executiva de Registro de At(, . . f: I p(!I<; I;'.H";~q r!::l Casa Civillio Govpr!l;:! dl]
 

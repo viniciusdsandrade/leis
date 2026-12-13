@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR TICO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37849"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37849/37849_texto_integral.pdf"
 sha256_fonte: "4136ea360c46a6a574d35f58ddcf4eb1a67bc6ef0864dd038875d090fbf32d67"
-sha256_texto: "980dac164773a94bb4f6af793454bca1904fa9bc2ec671fee47c64ea12b1ac23"
+sha256_texto: "b5ed7020b6793e920eb98a9e09c1c35db6895b85fc9100e782f7396533ef54b4"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Maria Aparecida Bispo dos Santos, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro- brasileira.
+**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Maria Aparecida Bispo dos Santos, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro-brasileira.
 
 **Art. 2º** - À homenageada será entregue diploma em conformidade com o disposto no artigo 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

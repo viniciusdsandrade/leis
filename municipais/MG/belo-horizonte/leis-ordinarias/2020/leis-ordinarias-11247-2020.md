@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11247.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11247/2020"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f767378fa0d01740709436200f7"
 sha256_fonte: "b63e0cd7916e431398976ea231add318fda2254c6be895ed0ad3c61c70295880"
-sha256_texto: "ecc9b921cf7f9dad1193e4e4a949b1e84159ed52f7cd0c1b877822fc1e95dc5a"
+sha256_texto: "4aef80d32960e2543b74d59f59028d70c9cca7f90f4a6abcb15d5bd132630ae8"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "2 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: os mapas dos anexos"
 revogada: null
 ---
 
@@ -91,9 +92,13 @@ Prefeito de Belo Horizonte
 
 (a que se refere esta lei)
 
+[imagem não transcrita]
+
 ## ANEXO II
 
 (a que se refere esta lei)
+
+[imagem não transcrita]
 
 ANEXO III - PARÂMETROS URBANÍSTICOS
 
@@ -106,4 +111,3 @@ ANEXO IV - CONTRAPARTIDA
 (a que se refere esta lei)
 
 <table>   <tbody>     <tr>       <td>         <p>Renda fundiária adicional - RFA</p>       </td>       <td>         <p>R$7.527.625,94</p>       </td>     </tr>     <tr>       <td>         <p>Cálculo da contrapartida</p>       </td>       <td>         <p>RFA/2</p>       </td>     </tr>     <tr>       <td>         <p>Valor da contrapartida</p>       </td>       <td>         <p>R$3.763.812,97</p>       </td>     </tr>   </tbody> </table>
-

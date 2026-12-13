@@ -137,7 +137,7 @@ subsequentes ao registro da microempresa, os quais nao poderão exce der, na dat
 
 **Art. 10** - Fica suspenso o pagamento do Imposto sobre Opera ções Relativas à Circulação de Mercadorias e sobre Prestações de Ser viços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS, nas saídas de mercadorias destinadas à comercialização ou à produção industrial posterior, remetidas às micro e pequenas empresas com sede no Estado de Roraima, promovidas por contribuintes não cadas, trados como microempresas, nas seguintes operações:
 
-I - remessa para fins de industrialização, beneficiamen- to, lavagem, secagem, tingimento, galvanoplastia, acondiciònamento , confecção, pintura, lustração e operações similares, bem como para demonstração, consertos e restauração de máquinas e aparelhos e recon dicionamento de motores, desde que deva haver devolução para o esta belecimento de origem;
+I - remessa para fins de industrialização, beneficiamento, lavagem, secagem, tingimento, galvanoplastia, acondiciònamento , confecção, pintura, lustração e operações similares, bem como para demonstração, consertos e restauração de máquinas e aparelhos e recon dicionamento de motores, desde que deva haver devolução para o esta belecimento de origem;
 
 II - devolução de mercadorias de que trata o inciso ante rior.
 
@@ -147,7 +147,7 @@ art. 92, inciso I, desta Lei.
 
 **§ 22** - a suspensão do pagamento do Imposto somente ocorre rá quando observadas as disposições desta Lei, de regulamentos e dos atos baixados pela Secretaria da Fazenda.
 
-**§ 32** - Quando não forem atendidos a destinação da mercado ria e os demais requisitos que condicionam a suspensão, o imposto, cujo pagamento tinha sido suspenso, tornar-se-á imediatamente exigí- vel do remetente da mercadoria e, no caso de destinação diferente da que condicionou a suspensão, tornar-se-á exigível solidariainente do recebedor.
+**§ 32** - Quando não forem atendidos a destinação da mercado ria e os demais requisitos que condicionam a suspensão, o imposto, cujo pagamento tinha sido suspenso, tornar-se-á imediatamente exigível do remetente da mercadoria e, no caso de destinação diferente da que condicionou a suspensão, tornar-se-á exigível solidariainente do recebedor.
 
 **Art. 11** - As isenções de que tratam os artigos 92 e 10 des. ta Lei abrangem a dispensa do cumprimento de obrigações tributárias acessórias, exceto as seguintes, conforme se dispuser em regulamen to: !
 
@@ -193,7 +193,7 @@ I - à multa de 40% (quarenta por cento) do valer das mer cadorias, independente
 
 II - ao cancelamento, de ofício, de seu registro no Cadas tro de Contribuintes do ICMS como microempresa, nas seguintes hipó teses:
 
-a) emissão de documento fiscal com numeração ou seria- ção em duplicata;
+a) emissão de documento fiscal com numeração ou seriação em duplicata;
 
 b) emissão de documento fiscal consignando valores dife rentes nas respectivas vias ou valores inferiores aos devidos;
 
@@ -237,7 +237,7 @@ Art. 23-0 Poder Executivo, em conjunto com o Serviço de Apoio à Micro e Pequen
 
 #### CAPÍTULO IX DO AGENTE AUTÔNOMO
 
-**Art. 24** - É reconhecida, para os fins desta Lei, a figu- ra do AGENTE AUTÔNOMO.
+**Art. 24** - É reconhecida, para os fins desta Lei, a figura do AGENTE AUTÔNOMO.
 
 § l2 - Considera-se Agente Autônomo a pessoa física que exerça qualquer atividade econômica , comercial, industriai ou prestação de serviços, sem estar registrada nos órgãos competentes.
 
@@ -301,7 +301,7 @@ LEI NQ 25 DE 21 DE DEZEMBRO DE 1992.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido crédito fiscal presumido do ICMS às mercadorias adquiridas em outras Unidades da Federação, por contribuintes localizados nas Ãreas de Livre Comércio de Bonfim e Pa- caraima.
+**Art. 10** - Fica concedido crédito fiscal presumido do ICMS às mercadorias adquiridas em outras Unidades da Federação, por contribuintes localizados nas Ãreas de Livre Comércio de Bonfim e Pacaraima.
 
 § lo - O crédito presumido de que trata este artigo será igual ao valor obtido pela aplicação da alíquota interestadual ca bível sobre o valor efetivamente pago pela mercadoria.
 

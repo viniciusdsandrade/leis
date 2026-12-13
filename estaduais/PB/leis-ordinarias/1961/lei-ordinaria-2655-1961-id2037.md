@@ -21,11 +21,11 @@ Cria o Munioíoio de Diamante e dá outras providênciãs.
 
 o Governador do Estado da Para(ba: Faço saber ~U8 o Poder Legislativo decreta e eu saneio no a seguinte Lei:
 
-Art . 12 - ~ criado o município de Diamante, com sede na atual Vila de igual nome, ~ue fica elevada à categoria de Ci- dade.
+Art . 12 - ~ criado o município de Diamante, com sede na atual Vila de igual nome, ~ue fica elevada à categoria de Cidade.
 
-**Art. 22** - O município de Di amante tem os limites deter minado s pela Lei que fixa a atual Divisão Administrativa e Judi- ciária do Estado .
+**Art. 22** - O município de Di amante tem os limites deter minado s pela Lei que fixa a atual Divisão Administrativa e Judiciária do Estado .
 
-**Art. 3** 2 - As eleições para Prefeito, Vice-Prefeito e Ver eadores realizar-se-ão em data dc~i6na d a pel o Tribunal Regio- nal Eleito r al, de acôrdo com a Leg iSlação em vigor.
+**Art. 3** 2 - As eleições para Prefeito, Vice-Prefeito e Ver eadores realizar-se-ão em data dc~i6na d a pel o Tribunal Regional Eleito r al, de acôrdo com a Leg iSlação em vigor.
 
 Parágrafo l1nico - Será. de sete (7.1 o número de VerSado res do município.
 
@@ -51,7 +51,7 @@ i~,t;1:'-1"I1r.:/.1:.i~ ,I ': :,.\_.\_~ \_\_\_\_ ", ,\_\_\_\_." \_,,~"" \_...--1
 
 antigo d istri to e c ri ado o Comissariado de Po l íc i a do mun i c í p i o de D i ~ante, com os r espectivos suplentes , n a forma da leg i s l a - ção v i gente .
 
-Art . 9 2 - Para ocorrer ~s despesas com a exe cu - çao àa presente Le i , fica o Poder Execu tivo autori zad o a abr ir o crédito espec i al até a importância de Cr$ 200 . 000 , 00 , (du zen- tos mil cruze i ros).
+Art . 9 2 - Para ocorrer ~s despesas com a exe cu - çao àa presente Le i , fica o Poder Execu tivo autori zad o a abr ir o crédito espec i al até a importância de Cr$ 200 . 000 , 00 , (du zentos mil cruze i ros).
 
 Art . l0 2 - Esta Lei entrará em v i go r na data de sua pub l icação , revogadas as disposiç ~es em contrário .
 

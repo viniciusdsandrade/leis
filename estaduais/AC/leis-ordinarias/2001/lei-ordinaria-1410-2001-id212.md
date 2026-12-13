@@ -25,13 +25,13 @@ baixado_em: 2026-10-13
 
 **Parágrafo único**. O completo atendimento ginecológico mencionado no caput deste artigo engloba os profissionais da área ginecológica e os seguintes exames:
 
-exame preventivo de câncer do colo uterino P.C.C.U;
+\- exame preventivo de câncer do colo uterino P.C.C.U;
 
-exame de mamografia computadorizada;
+\- exame de mamografia computadorizada;
 
-exame de dosagem hormonal para o climatério; e
+\- exame de dosagem hormonal para o climatério; e
 
-exame de ultra-sonografia endovaginal.
+\- exame de ultra-sonografia endovaginal.
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação.
 

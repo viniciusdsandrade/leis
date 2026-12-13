@@ -65,7 +65,7 @@ III – para os postos de major, tenente-coronel e coronel, uma vaga por antigui
 
 **Art. 7º** O concluinte do Curso de Adaptação de Oficiais ou equivalente, da PMAL e CBMAL, aprovado e melhor classificado será promovido ao posto de primeiro-tenente, por antiguidade, resultante da ordem de classificação final no curso referido neste artigo, desde que sua média seja igual ou superior a oito, haja vaga e não exista segundo-tenente do respectivo quadro e especialidade habilitado à promoção.
 
-**Parágrafo único.** Os demais concluintes aprovados serão promovidos a segundo- tenente do respectivo quadro e especialidade.
+**Parágrafo único.** Os demais concluintes aprovados serão promovidos a segundo-tenente do respectivo quadro e especialidade.
 
 **Art. 8º** A declaração de aspirante a oficial e as promoções das praças ocorrerão do seguinte modo:
 
@@ -173,7 +173,7 @@ XVII – pontuação por avaliação de desempenho profissional, consoante § 4�
 
 **§ 1º** A pontuação auferida na carreira de praça não migrará para a carreira de Oficial.
 
-**§ 2º** Apenas à promoção ao posto de oficial intermediário e a graduação de segundo- sargento será também computada a pontuação adquirida nos postos e graduações que antecederem àquele do militar concorrente.
+**§ 2º** Apenas à promoção ao posto de oficial intermediário e a graduação de segundo-sargento será também computada a pontuação adquirida nos postos e graduações que antecederem àquele do militar concorrente.
 
 **§ 3º** O cômputo de pontos de que trata o inciso III deste artigo, desde que o interessado requeira antes da incidência da prescrição quinquenal, será limitado a partir do posto de segundo-tenente, no caso de oficial, e de soldado no caso de segundo-sargento.
 
@@ -549,7 +549,7 @@ b) no Corpo de Bombeiros Militar:
 
 **§ 1º** A vedação de que se refere o caput deste artigo limita-se às deliberações de assuntos referentes ao posto ou graduação a que concorre o consanguíneo, afim ou colateral.
 
-**§ 2º** Ao membro enquadrado na situação prevista no § 1°, deste artigo, cabe declarar- se suspeito e solicitar a imediata convocação de suplente.
+**§ 2º** Ao membro enquadrado na situação prevista no § 1°, deste artigo, cabe declarar-se suspeito e solicitar a imediata convocação de suplente.
 
 **§ 3º** Quando conhecida a consanguinidade, e não havendo a espontânea declaração de suspeição pelo membro, o presidente da CPOP a fará de ofício e procederá à convocação de suplente para a realização dos trabalhos.
 

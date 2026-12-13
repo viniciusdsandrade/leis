@@ -1301,7 +1301,7 @@ Alteração feita pelo Art. 1º. - Emenda à Constituição nº 4, de 02 de julh
 
 § 4º
 
-No 1° (primeiro) ano da Legislatura, a Assembléia Legislativa se reunirá em sessões preparatórias no dia 1º (primeiro) de janeiro para a posse do Governador e do Vice­ Governador, e em 15 (quinze) de fevereiro para posse de seus membros e eleição da Mesa Diretora, com mandato de 02 (dois) anos, permitida sua recondução.
+No 1° (primeiro) ano da Legislatura, a Assembléia Legislativa se reunirá em sessões preparatórias no dia 1º (primeiro) de janeiro para a posse do Governador e do Vice-Governador, e em 15 (quinze) de fevereiro para posse de seus membros e eleição da Mesa Diretora, com mandato de 02 (dois) anos, permitida sua recondução.
 
 Alteração feita pelo Art. 1º. - Emenda à Constituição nº 16, de 16 de outubro de 2005.
 
@@ -6441,7 +6441,7 @@ O Estado elaborará uma política para o setor pesqueiro, sobre a qual disporá 
 
 Art. 131.
 
-A Lei disporá sobre a participação do Estado nos recursos resultantes da exploração das riquezas minerais e potenciais de energia hidráulica, com vistas ao aproveitamento racional, consideradas as peculiaridades e necessidades econômico- sociais locais e a autonomia político-administrativa do Estado.
+A Lei disporá sobre a participação do Estado nos recursos resultantes da exploração das riquezas minerais e potenciais de energia hidráulica, com vistas ao aproveitamento racional, consideradas as peculiaridades e necessidades econômico-sociais locais e a autonomia político-administrativa do Estado.
 
 Parágrafo único
 

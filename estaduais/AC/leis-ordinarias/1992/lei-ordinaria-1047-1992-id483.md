@@ -225,5 +225,3 @@ Total da Seguridade
 | --- | --- | --- | --- | --- |
 | **CÓDIGO** | **ESPECIFICAÇÃO** | **DESPESAS CORRENTES** | **DESPESAS DE CAPITAL** | **TOTAL** |
 | 1450.03070212.282 2310.03070202.290 | Manutenção das Atividades de Pessoal da Secretaria de Estado de Apoio aos Municípios Assessoramento Superior TOTAL DA FONTE TOTAL GERAL | 112.320.061 92.525.800 204.845.861 204.845.861 | 48.413.000 48.413.000 48.413.000 | 112.320.061 140.938.800 253.258.861 253.258.861 |
-
-SEITE \\\*Arabisch 14

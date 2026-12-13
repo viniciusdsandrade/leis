@@ -17,13 +17,13 @@ Estado de Roraima "Amazônia: patrimônio dos brasileiros"
 
 LEI Nº 2.107, DE 28 DE JANEIRO DE 2025.
 
-Estima a Receita e ﬁxa a Despesa do Estado para o exercício financeiro de 2025.
+Estima a Receita e fixa a Despesa do Estado para o exercício financeiro de 2025.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** Esta Lei estima a receita e ﬁxa a despesa do Estado para o exercício ﬁnanceiro de 2025, nos termos do art. 112, da Constituição Estadual e da
+**Art. 1º** Esta Lei estima a receita e fixa a despesa do Estado para o exercício financeiro de 2025, nos termos do art. 112, da Constituição Estadual e da
 
 Lei Complementar nº 066, de 23 de abril de 2003, compreendendo:
 
@@ -57,7 +57,7 @@ Transferências Fundo a Fundo de Recursos do Fundo de Amparo ao 1.714 0000 760.7
 
 ##### Seção II Da fixação da despesa
 
-**Art. 3º** A Despesa Orçamentária está ﬁxada no montante de R$ 8.811.011.914,00 (oito bilhões, oitocentos e onze milhões, onze mil, novecentos e quatorze reais), já considerado o valor de R$ 648.850.743 (seiscentos e quarenta e oito milhões, oitocentos e cinquenta mil, setecentos e quarenta e três reais) destinados a contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, e distribui-se entre os órgãos orçamentários, conforme Quadro III - Distribuição da Despesa por Poder e Unidade Orçamentária, desdobrada nos seguintes agregados:
+**Art. 3º** A Despesa Orçamentária está fixada no montante de R$ 8.811.011.914,00 (oito bilhões, oitocentos e onze milhões, onze mil, novecentos e quatorze reais), já considerado o valor de R$ 648.850.743 (seiscentos e quarenta e oito milhões, oitocentos e cinquenta mil, setecentos e quarenta e três reais) destinados a contribuições ao Instituto de Previdência do Estado e seus respectivos fundos, e distribui-se entre os órgãos orçamentários, conforme Quadro III - Distribuição da Despesa por Poder e Unidade Orçamentária, desdobrada nos seguintes agregados:
 
 I - Orçamento Fiscal, em R$ 6.497.946.556,00 (seis bilhões, quatrocentos e noventa e sete milhões, novecentos e quarenta e seis mil, quinhentos e cinquenta e cinco reais); e
 
@@ -79,9 +79,9 @@ Secretaria de Estado das Cidades, Desenvolvimento Urbano e Gestão de Convênios
 
 **Art. 4º** Fica o Poder Executivo autorizado a:
 
-I - abrir créditos suplementares, com a ﬁnalidade de atender a insuﬁciência de dotações orçamentárias, até o limite de 30% (trinta por cento) da despesa orçamentária ﬁxada no art. 3º desta Lei, mediante a utilização de recursos provenientes:
+I - abrir créditos suplementares, com a finalidade de atender a insuficiência de dotações orçamentárias, até o limite de 30% (trinta por cento) da despesa orçamentária fixada no art. 3º desta Lei, mediante a utilização de recursos provenientes:
 
-a) do superávit ﬁnanceiro do Estado, apurado no balanço patrimonial do exercício de 2024, nos termos do art. 43, § 2º, da Lei nº 4.320, de 17 de março de 1964;
+a) do superávit financeiro do Estado, apurado no balanço patrimonial do exercício de 2024, nos termos do art. 43, § 2º, da Lei nº 4.320, de 17 de março de 1964;
 
 b) do excesso de arrecadação, nos termos do art. 43, § 3º, da Lei nº 4.320, de 17 de março de 1964;
 
@@ -121,13 +121,13 @@ XI - recursos de operações de crédito autorizadas.
 
 #### CAPÍTULO IV DA AUTORIZAÇÃO PARA CONTRATAÇÃO DE OPERAÇÕES DE CRÉDITO
 
-**Art. 5º** Em cumprimento ao disposto no art. 32, § 1°, I, da Lei de Responsabilidade Fiscal, ﬁca autorizada a contratação de operações de crédito, até o limite das despesas de capital.
+**Art. 5º** Em cumprimento ao disposto no art. 32, § 1°, I, da Lei de Responsabilidade Fiscal, fica autorizada a contratação de operações de crédito, até o limite das despesas de capital.
 
 #### CAPÍTULO V DAS DISPOSIÇÕES FINAIS
 
 **Art. 6º** Fica o Poder Executivo autorizado a adotar medidas necessárias para ajustar a programação das despesas durante a execução orçamentária, dentro dos limites constitucionais e legais.
 
-**Art. 7º** As modiﬁcações promovidas na Lei Orçamentária Anual referente ao exercício de 2025 e em seus créditos adicionais são consideradas realizadas na programação constante do Plano Plurianual – 2024/2027.
+**Art. 7º** As modificações promovidas na Lei Orçamentária Anual referente ao exercício de 2025 e em seus créditos adicionais são consideradas realizadas na programação constante do Plano Plurianual – 2024/2027.
 
 **Art. 8º** A inclusão ou acréscimo de dotações constantes da programação orçamentária em decorrência de emendas parlamentares poderá ser efetivada em quaisquer grupos de natureza da despesa, ressalvados os impedimentos constitucionais e legais.
 
@@ -427,7 +427,7 @@ TOTAL 100.000,00 TOTAL 100.000,00
 
 META: Para atender despesas de custeio da Unidade de Oncologia de Roraima - UNACON, Serviço de Cabeça e Pescoço, Setor de Fonoaudiologia do Estado de Roraima.
 
-Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra- estrutura adequada para atender a demanda dos serviços da área de .oncologia, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra-estrutura adequada para atender a demanda dos serviços da área de .oncologia, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
 DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
 
@@ -2687,7 +2687,7 @@ TOTAL 240.000,00 TOTAL 240.000,00
 
 META: Desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da .população e vacinação de .animais domésticos no município de Caracaraí
 
-Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade deﬁnida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Cons tuição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando o desenvolvimento e execução de ações de vigilância e saúde, com foco na promoção e proteção da saúde humana, voltadas para o controle da população s de animais domésticos no município de Caracaraí, através de Emenda Parlamentar Individual Impositiva, com execução na modalidade de .transferência com finalidade definida de acordo com o previsto no art. 113-A, § 4º, Inciso II, da Cons tuição do Estado de Roraima
 
 SAMPAIO:683SANTOS SAMPAIO:68371764200
 
@@ -7567,7 +7567,7 @@ Reserva de Contingência 9999 Promoção da Educação Ambiental 2305
 
 TOTAL 5.000.000,00 TOTAL 5.000.000,00
 
-META: .Destinação de recursos para restauração de ecossistemas, por meio de Sistemas Agroﬂorestais (SAFs), para agricultura familiar no Estado de Roraima
+META: .Destinação de recursos para restauração de ecossistemas, por meio de Sistemas Agroflorestais (SAFs), para agricultura familiar no Estado de Roraima
 
 Justificativa: Disponibilizar recursos objetivando criar política pública ambiental na implementação de modelos de recuperação de áreas degradadas por meio da implantação de Sistemas Agroflorestais (SAFs), com foco na recuperação ambiental, para famílias de agricultores familiares no Estado de Roraima , através de Emenda Parlamentar .Coletiva
 

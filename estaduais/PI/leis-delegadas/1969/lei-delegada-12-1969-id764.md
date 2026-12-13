@@ -61,4 +61,4 @@ a seguinte Iei Delegada:
 
 aerar ua vusuiças
 
-**Art. 20** - Revogadas as disposições em contrário a presente Lei Delega- da entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 08 de março de 1969 Selada, numerada, sancionada e promulgada a presente Iei na Secretaria de Govêrno, aos oito (8) dias do mês de março do ano de hum mil novecentos e sessenta e nove (1969). нимо AURINO NUNES FILHO SECRBTARIO DE ESTADO DO GOVERNO ou
+**Art. 20** - Revogadas as disposições em contrário a presente Lei Delegada entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 08 de março de 1969 Selada, numerada, sancionada e promulgada a presente Iei na Secretaria de Govêrno, aos oito (8) dias do mês de março do ano de hum mil novecentos e sessenta e nove (1969). нимо AURINO NUNES FILHO SECRBTARIO DE ESTADO DO GOVERNO ou

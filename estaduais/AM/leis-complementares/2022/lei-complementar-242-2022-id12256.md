@@ -58,7 +58,7 @@ b) o caput do § 3º: “§ 3º Quando as operações de aquisição forem reali
 
 VI – o inciso I do caput do artigo 25-C:
 
-I – o ICMS referente às operações subsequentes, adotando- se como base de cálculo o valor da operação de entrada, acrescido do valor da prestação do serviço de transporte contratado pelo adquirente da mercadoria e da margem de valor agregado prevista em Lei, observado o disposto nos §§ 1º, 2ºe 6º do artigo 26;”;
+I – o ICMS referente às operações subsequentes, adotando-se como base de cálculo o valor da operação de entrada, acrescido do valor da prestação do serviço de transporte contratado pelo adquirente da mercadoria e da margem de valor agregado prevista em Lei, observado o disposto nos §§ 1º, 2ºe 6º do artigo 26;”;
 
 VII – o caput do artigo 25-D: “Art. 25-D. Considera-se ocorrido o fato gerador do imposto exigido por antecipação, conforme artigos. 25-B e 25-C, na entrada da mercadoria no território do Estado. ”;
 

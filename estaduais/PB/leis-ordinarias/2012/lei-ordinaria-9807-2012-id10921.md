@@ -27,7 +27,7 @@ O PR ES IDENTE DA ASSEIV1I3Lf.:IA LEGISLATIVA DO fo:STADO DA PARAíBA Faz saber 
 
 **Art. 1°** F ica m os cartóri os sed iados no Es tado ela P araíba, obri gados a incluir nas escrituras púb licas a serem lav radas, o nome e o nú mero do CRECI da pessoa fí sica ou jurídica respo nsáve l pe la inte rm ed iação de ncgócios imobili ários .
 
-**Art. 2°** Caso não tenha ha vido intermediação de pessoa fi sica ou jurídica, este fato deve co nsta r na lav ratura da escritura rúbl ica.
+**Art. 2°** Caso não tenha ha vido intermediação de pessoa fisica ou jurídica, este fato deve co nsta r na lav ratura da escritura rúbl ica.
 
 AI·t. 3° Em caso de desc umprim ento a prese nte Le i, ficam os ca rtórios obrigado s a paga r multa no va lor de 1.000 (um mil) UFR-PB (Uni dade Fi scal de ReI"e rênc ia da Paraiba).
 

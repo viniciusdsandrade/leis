@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N.º2.155, de 12 de Setembro de 19 59 Altera dispositivos da Lei n° 250, de 9 de Dezembro de 1940, modifi cada pela de n° 1.532, de 15 de Seten bro de 1956.
+LEI N.º2.155, de 12 de Setembro de 19 59 Altera dispositivos da Lei n° 250, de 9 de Dezembro de 1940, modificada pela de n° 1.532, de 15 de Seten bro de 1956.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

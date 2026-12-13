@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "691"
 data: 2018-12-27
-ementa: "ALTERA O ART. 70, DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 &#8211; REGIMENTO INTERNO. (CESSÃO DE TEMPO NO GRANDE EXPEDIENTE)"
+ementa: "ALTERA O ART. 70, DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 – REGIMENTO INTERNO. (CESSÃO DE TEMPO NO GRANDE EXPEDIENTE)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM, N. 1.239"
 fonte: "https://sapl.al.am.leg.br/norma/10291"

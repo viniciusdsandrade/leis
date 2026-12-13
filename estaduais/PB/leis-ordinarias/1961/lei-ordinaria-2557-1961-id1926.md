@@ -21,8 +21,8 @@ LEI N. 2.557 da 8 de Novembro de 19 61 Autoriza o Govêrno do Estado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica autorizado o Govêrno do Estado a conce- der a pensão mensal de 0$ 1.500,00 (hum mil e quinhentos cru - zeiros) a Dª Juraci Ferreira da Silva, viúva de Luiz Paulo da
+**Art. 1º** - Fica autorizado o Govêrno do Estado a conceder a pensão mensal de 0$ 1.500,00 (hum mil e quinhentos cru - zeiros) a Dª Juraci Ferreira da Silva, viúva de Luiz Paulo da
 
 **§11** va, ex-ocupante do cargo de Enfermeiro, Padrão "A", do Qua dro Permanente do Estado.
 
-**Art. 22** - Fica autorizado, ainda, o Governador do Esta do a abrir, no corrente exercício, o crédito necessário ao cum primento da presente Lei que entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Pargiba, en João Pes- soa, 8 de Novembro de 1961; 72º da Proclamação da República. Ar
+**Art. 22** - Fica autorizado, ainda, o Governador do Esta do a abrir, no corrente exercício, o crédito necessário ao cum primento da presente Lei que entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Pargiba, en João Pessoa, 8 de Novembro de 1961; 72º da Proclamação da República. Ar

@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.319 da 15 de JULHO de 19 61 Autoriza o Govêrno do Estado a abrir crédito especial construçao de toria Estadual de Prata.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica autorizado o Govêrno do Estado a abrir un crédito especial de ($ 500.000,00 (quinhentos mil cruzeiros), des- tinado à construção de um prédio para a Coletoria Estadual de Pra- ta.
+**Art. 12** - Fica autorizado o Govêrno do Estado a abrir un crédito especial de ($ 500.000,00 (quinhentos mil cruzeiros), destinado à construção de um prédio para a Coletoria Estadual de Prata.
 
 Art. 2ª - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de Julho de 1961; 722 da Proclamação da República.
 

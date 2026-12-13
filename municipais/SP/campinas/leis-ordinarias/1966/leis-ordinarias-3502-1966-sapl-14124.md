@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 20935 - PLO 32
 fonte: "https://sapl.campinas.sp.leg.br/norma/14124"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1966/14124/14124_texto_integral.pdf"
 sha256_fonte: "afad0683eb41d08e08d28557602d50213b0ff99698a2ba62d6af1a23c97363e7"
-sha256_texto: "a9666f520ba3e7786fb7e003f94ffd19de8a5c79fdb207608cbf645791379fa7"
+sha256_texto: "a9586ccfb1b8e89fdec9a8ee55e1bbf6b30e4a23f21d37791b64257b3e528386"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A
 
 **Artigo 3º** - (VETADO)
 
-**Artigo 4º** - A aplicação das penalidades previstas na presente lei decorrerá de processo instaurado pela Prefeitura, a requerimento da parte interessada, admitindo- se todas as provas permitidas em direito.
+**Artigo 4º** - A aplicação das penalidades previstas na presente lei decorrerá de processo instaurado pela Prefeitura, a requerimento da parte interessada, admitindo-se todas as provas permitidas em direito.
 
 **Artigo 5º** - Quando houver inquérito policial instaurado, a Prefeitura Municipal providenciará, para os efeitos desta lei abertura de processo “ex-ofício”.
 

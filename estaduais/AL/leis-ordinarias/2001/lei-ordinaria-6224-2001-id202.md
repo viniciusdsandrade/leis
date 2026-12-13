@@ -273,15 +273,4 @@ G o v e r n a d o r
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Diretor - Presidente | SE-3 | 01 | 3.000,00 |
-| Chefe de Gabinete | DS-2 | 01 | 1.517,00 |
-| Diretor de Departamento de Administração e Finanças | DS-2 | 01 | 1.517,00 |
-| Diretor de Diretoria | DS-2 | 06 | 1.517,00 |
-| Assessor Técnico | AS-2 | 01 | 1.008,00 |
-| Assessor Técnico | AS-3 | 01 | 780,00 |
-| Chefe de Divisão | DI | 03 | 509,00 |
-| Função Gratificada | FG-4 | 07 | 169,00 |
-
-PAGE
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Diretor - Presidente</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Departamento de Administração e Finanças</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Diretoria</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-4</p>       </td>       <td>         <p>07</p>       </td>       <td>         <p>169,00</p>       </td>     </tr>   </tbody> </table>

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6174"
 data: 2000-07-31
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO E SERVIÇOS &#8211; SEICS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO E SERVIÇOS – SEICS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/151"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/151/151
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.174, de 31 de julho de 2000
-
-EMBED PBrush
 
 **ESTADO DE ALAGOAS**
 
@@ -61,41 +59,41 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **I -** Órgão de Direção Superior:
 
-Gabinete do Secretário integrado por:
+a) Gabinete do Secretário integrado por:
 
-Secretário Adjunto;
+1\. Secretário Adjunto;
 
-Chefia do Gabinete;
+2\. Chefia do Gabinete;
 
-Assessoria Técnica;
+3\. Assessoria Técnica;
 
-Assessoria de Planejamento e Orçamento;
+4\. Assessoria de Planejamento e Orçamento;
 
-Assessoria de Tecnologia de Informática e Informação;
+5\. Assessoria de Tecnologia de Informática e Informação;
 
-Assessoria de Comunicação;
+6\. Assessoria de Comunicação;
 
-Secretaria Administrativa;
+7\. Secretaria Administrativa;
 
 **II -** Órgãos de Apoio Administrativo:
 
-Departamento de Administração e Finanças:
+a) Departamento de Administração e Finanças:
 
-Divisão de Recursos Humanos;
+1\. Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+2\. Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais;
+3\. Divisão de Serviços Gerais;
 
 **III -** Órgãos de Execução:
 
 **a)** Diretoria de Desenvolvimento e Promoção;
 
-Diretoria de Recursos Minerais;
+b) Diretoria de Recursos Minerais;
 
-Diretoria de Oportunidades de Investimentos;
+c) Diretoria de Oportunidades de Investimentos;
 
-Junta Comercial do Estado de Alagoas.
+d) Junta Comercial do Estado de Alagoas.
 
 **Art. 4º** A Secretaria será dotada de 05 (cinco) programas estruturantes e 05 (cinco) projetos estratégicos, para a composição da rede matricial de planejamento, gestão e execução dos órgãos e entidades do Poder Executivo.
 
@@ -211,8 +209,6 @@ Governador
 
 (\*) Publicada no DOE de 01/08/2000.
 
-EMBED PBrush
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -223,17 +219,4 @@ EMBED PBrush
 
 **Quadro de Cargos e Funções de Confiança**
 
-| **CARGO / FUNÇÃO** | **SÍMBOLO** | **QUANT.** | **VALOR UNITÁRIO** |
-| --- | --- | --- | --- |
-| Secretário de Estado | SE-1 | 01 | 6.000,00 |
-| Secretário Adjunto | SE-3 | 01 | 3.000,00 |
-| Chefe do Gabinete | DS-2 | 01 | 1517,00 |
-| Assessor Técnico | AS-1 | 01 | 1.149,00 |
-| Assessor Técnico | AS-2 | 08 | 1008,00 |
-| Assessor Técnico | AS-3 | 03 | 780,00 |
-| Diretor | DS-2 | 04 | 1.517,00 |
-| Diretor de Divisão | DI | 03 | 509,00 |
-| Gerente de Programa | DS-3 | 05 | 1.008,00 |
-| Gerente de Projeto | DS-4 | 05 | 780,00 |
-| Função Gratificada | FG-1 | 02 | 271,00 |
-| Função Gratificada | FG-3 | 07 | 203,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO / FUNÇÃO</strong></p>         <p><br></p>       </td>       <td>         <p><strong>SÍMBOLO</strong></p>       </td>       <td>         <p><strong>QUANT.</strong></p>       </td>       <td>         <p><strong>VALOR UNITÁRIO</strong></p>       </td>     </tr>     <tr>       <td>         <p>Secretário de Estado</p>       </td>       <td>         <p>SE-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>6.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Secretário Adjunto</p>       </td>       <td>         <p>SE-3</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>3.000,00</p>       </td>     </tr>     <tr>       <td>         <p>Chefe do Gabinete</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1517,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-1</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>1.149,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-2</p>       </td>       <td>         <p>08</p>       </td>       <td>         <p>1008,00</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>       <td>         <p>AS-3</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor</p>       </td>       <td>         <p>DS-2</p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>1.517,00</p>       </td>     </tr>     <tr>       <td>         <p>Diretor de Divisão</p>       </td>       <td>         <p>DI</p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>509,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Programa</p>       </td>       <td>         <p>DS-3</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>1.008,00</p>       </td>     </tr>     <tr>       <td>         <p>Gerente de Projeto</p>       </td>       <td>         <p>DS-4</p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>780,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-1</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>271,00</p>       </td>     </tr>     <tr>       <td>         <p>Função Gratificada</p>       </td>       <td>         <p>FG-3</p>       </td>       <td>         <p>07</p>       </td>       <td>         <p>203,00</p>       </td>     </tr>   </tbody> </table>

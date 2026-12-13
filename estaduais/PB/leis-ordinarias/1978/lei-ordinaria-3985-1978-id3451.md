@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 78 maio
 
-LEI N.° 3.985 , de 29 de Autorizar criar uma Esco- la de 19 Grau e dã outras provi dências.
+LEI N.° 3.985 , de 29 de Autorizar criar uma Escola de 19 Grau e dã outras provi dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13179"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13179/13179_texto_integral.pdf"
 sha256_fonte: "7559e0e7577a5edbe21fe7228db0bc8064dbb952d15e7f21261ae3c1a5233076"
-sha256_texto: "dab6c909dfca95f4cb675c023e24484bf2c6f7c809b5760862ade6e5f9699b13"
+sha256_texto: "3373a86cebeba4c76744ca988febf77e1e349361ea00f04a9996dc67fcd3afad"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ALTERA REDAÇÃO DO ARTIGO 7° E SEU INCISO I, DA LEI N° 6.253 DE 17 DE JULHO D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ O artigo 7° e seu inciso I, da Lei n° 6253, de 17 de julho de 1990, passam a vigorar com a seguinte redação. “Artigo 7° ­ Os 7 (sete) dias não trabalhados pelos servidores, no período de paralisação ocorrida no último mês de maio, deverão ser compensados a partir de 1° de outubro de 1990, com no mínimo 1 (uma) hora e no máximo 2 (duas) horas a mais de trabalho diário.
+**Artigo 1°** - O artigo 7° e seu inciso I, da Lei n° 6253, de 17 de julho de 1990, passam a vigorar com a seguinte redação. “Artigo 7° - Os 7 (sete) dias não trabalhados pelos servidores, no período de paralisação ocorrida no último mês de maio, deverão ser compensados a partir de 1° de outubro de 1990, com no mínimo 1 (uma) hora e no máximo 2 (duas) horas a mais de trabalho diário.
 
 I – Será permitida a utilização das ausências previstas no artigo 5° da Lei Municipal n° 6.058, de 06 de Juno de 1989, para o fim de compensação de que trata este artigo.”
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 21 de Dezembro de 1.990.
 

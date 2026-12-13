@@ -25,4 +25,4 @@ O Presidente da Assembléia faz saber que o Poder Legia lativo do Istado decreta
 
 **Art. 20** - É abarto, na Secrotaria das Finanças, o crédi to especial de a 4.000,CO (quatro c1l criotros), para ocorrer , no presente oxarcício, a despesa ore criada.
 
-**Art. 30** - Esta lei entrara em vigor na data de sua pu- blicação, rovocadas as disposições en contrário. Paço da Assembléia Iegislativa do Listado da Paraíba, 73 de Janeiro: de 1958. Amia ternas e inal PRESIDENTE 18 SECRETÁRIO Edna enane 20 SECRETÁRIO
+**Art. 30** - Esta lei entrara em vigor na data de sua publicação, rovocadas as disposições en contrário. Paço da Assembléia Iegislativa do Listado da Paraíba, 73 de Janeiro: de 1958. Amia ternas e inal PRESIDENTE 18 SECRETÁRIO Edna enane 20 SECRETÁRIO

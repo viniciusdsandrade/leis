@@ -19,14 +19,14 @@ GOVERNO DA PARAÍBA
 
 LEI N. 2.484 de 23 de outubro de 19 61 Reconhece de utilidade pública\_e autoriza a subvencinar a "Associaçao Campinense Pro-Arte".
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Dei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Dei:
 
 **Art. 18** - É reconhecida de utilidade pública a "Asso ciação Campinense Pró-Arte".
 
-Art. 2ª - Fica autorizado o Govêrno do Estado a con- ceder à referida Associação uma subvenção anual de quinhentos mil cruzeis (G$500.000,00).
+Art. 2ª - Fica autorizado o Govêrno do Estado a conceder à referida Associação uma subvenção anual de quinhentos mil cruzeis (G$500.000,00).
 
 **Art. 32** - Para ocorrer às despesas decorrentes da pre sente Lei, o Govêro do Estado fica autorizado a abrir o crédito especial necessário.
 
-**Art. 49** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da paraíba, em João Pes- soa, 23 de outubro de 1961; 728 àe Proclamação da República.
+**Art. 49** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da paraíba, em João Pessoa, 23 de outubro de 1961; 728 àe Proclamação da República.
 
 ALO NO DU POL 198/ 10 /161

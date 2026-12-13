@@ -17,7 +17,7 @@ ESTADO DA. PARAÍBA.
 
 LEI N.º 6.849 , DE 28 DE JANEIRO DE 2000
 
-Cria o programa educativo de combate ao alcoolismo infanto- juvenil nas escolas públicas estaduais da Paraíba e dá outras providências.
+Cria o programa educativo de combate ao alcoolismo infanto-juvenil nas escolas públicas estaduais da Paraíba e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço sab,er que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 

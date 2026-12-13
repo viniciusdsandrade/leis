@@ -23,7 +23,7 @@ Reconhece de Utilidade Pública a Associaçã o Comunitár ia do Alto da Boa Vis
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecid a de utilidade pública a Asso- ciação Comunitár ia do Alto da Boa Vista - Bayeux - Pb.
+**Art. 19** - Fica reconhecid a de utilidade pública a Associação Comunitár ia do Alto da Boa Vista - Bayeux - Pb.
 
 **Art. 29** - Revogam-s e as disposiçõ es em contrário .
 

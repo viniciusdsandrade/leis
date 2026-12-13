@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 I - Curso superior de Formação de Oficiais: mínimo de 2.400h/a (duas e quatrocentas horas-aulas);
 
-II - Curso de Formação de Praças: mínimo de 600h/a (seiscentas horas- aulas).
+II - Curso de Formação de Praças: mínimo de 600h/a (seiscentas horas-aulas).
 
 **§ 1°** A matrícula do candidato no curso de formação para ingresso no quadro de praças ficará condicionada:
 
@@ -47,7 +47,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 I - Curso superior de Formação de Oficiais: mínimo de 2.400h/a (duas e quatrocentas horas-aulas);
 
-II - Curso de Formação de Praças: mínimo de 600h/a (seiscentas horas- aulas).
+II - Curso de Formação de Praças: mínimo de 600h/a (seiscentas horas-aulas).
 
 **§ 1°** A matrícula do candidato no curso de formação para ingresso no quadro de praças ficará condicionada:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147221
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147221/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147221"
-sha256_texto: "d855f592608d5f07fcf21b7c0d77f030273ade80d822d575ee21116d10de4076"
+sha256_texto: "bb07bb1edd6090869a139da497ae6bef79b3379699c62da9441f71705e4e2c14"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 223, de 17 de outubro de 2025
@@ -104,7 +104,7 @@ Lei nº 10.637, de 2002, e do art. 1º, § 3º, inciso IX, da Lei nº 10.833, de
 
 CONCLUSÃO
 
-17. Diante dos fundamentos expostos, soluciona-se a presente consulta, respondendo- se à consulente que: 17.1. Para fins dos tributos federais, a partir de 1º de janeiro de 2024, as subvenções governamentais para investimento estão regidas pela Lei nº 14.789, de 2023. 17.2. Para os fatos geradores ocorridos a partir de 1º de janeiro de 2024, ante a ausência de previsão legal, não é mais autorizada: 17.2.1. A exclusão do lucro real e do resultado ajustado das receitas decorrentes de subvenções governamentais para investimento, inclusive as decorrentes de incentivo fiscal de ICMS outorgado na modalidade de crédito presumido.
+17. Diante dos fundamentos expostos, soluciona-se a presente consulta, respondendo-se à consulente que: 17.1. Para fins dos tributos federais, a partir de 1º de janeiro de 2024, as subvenções governamentais para investimento estão regidas pela Lei nº 14.789, de 2023. 17.2. Para os fatos geradores ocorridos a partir de 1º de janeiro de 2024, ante a ausência de previsão legal, não é mais autorizada: 17.2.1. A exclusão do lucro real e do resultado ajustado das receitas decorrentes de subvenções governamentais para investimento, inclusive as decorrentes de incentivo fiscal de ICMS outorgado na modalidade de crédito presumido.
 
 17.2.2. A exclusão das bases de cálculo da Contribuição para o PIS/Pasep e da Cofins, no regime não cumulativo, das receitas decorrentes de subvenções governamentais para investimento, inclusive as decorrentes de incentivo fiscal de ICMS outorgado na modalidade de crédito presumido.
 

@@ -21,7 +21,7 @@ LEI N. 1.007, de 30 de dezembro de 1953. Concede pensão.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a se - guinte Lei:
 
-**Art. 1º** - Fica instituida a pensão mensal de 03 1.200,00 (mil e duzentos cruzeiros) em favor de D. Amável Ma - ria de Sousa Nobrega - viúva do ex-magistrado dr. Antônio, Rodri- gues de Sousa Nóbrega - e de seus f1lhos Antônio, Bl1zabeth e Ma ria do Carmo da Costa Nóbrega.
+**Art. 1º** - Fica instituida a pensão mensal de 03 1.200,00 (mil e duzentos cruzeiros) em favor de D. Amável Ma - ria de Sousa Nobrega - viúva do ex-magistrado dr. Antônio, Rodrigues de Sousa Nóbrega - e de seus f1lhos Antônio, Bl1zabeth e Ma ria do Carmo da Costa Nóbrega.
 
 **Art. 2º** - A pensão ora criada será dividida em quatro quotas partes: uma - de $ 600,00 (seiscentos cruzeiros) - atribuida a d. Amável Maria de Sousa Nóbrega; três - de ($ 200,00 (duzentos cruzeiros) - destinadas a seus f1lhos Antônio, Elizabe • Maria do Carmo da Costa Nóbrega. th
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12793"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12793/12793_texto_integral.pdf"
 sha256_fonte: "d335506bc7c25c40a6d0fb07e06db672b4b9ec31b9e7ad2d5241f5bd2eb7423d"
-sha256_texto: "57e052271acb2d0cdf604b40e864b7bf7be9ba1e50c27618261f7b7fa57f4ca7"
+sha256_texto: "0c3302108efebef8c9819cfa570cd686e745f26066eeb242f840b666ecad4254"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE A DENOMINAÇÃO DE VIA PÚBLICA DO MUNÍCIPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada "RUA AUREA SCARAMELLI BOLOGNESI" a rua 9 do Parque das Industrias, com inicio na rua 1 e término na rua 3 do mesmo loteamento.
+**Artigo 1º** - Fica denominada "RUA AUREA SCARAMELLI BOLOGNESI" a rua 9 do Parque das Industrias, com inicio na rua 1 e término na rua 3 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de Agosto de 1990
 

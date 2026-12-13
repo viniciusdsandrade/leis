@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N: de de deger
 
-abril xX DISPÕE SOBRE A APROVAÇÃO DO NOME DO SENHOR OTÁVIO LESSA DE GERALDO SANTOS PARA O CAR- GO DE CONSELHEIRO DO TRIBUNAL DE CONTAS DO ESTADO DE ALAGOAS.
+abril xX DISPÕE SOBRE A APROVAÇÃO DO NOME DO SENHOR OTÁVIO LESSA DE GERALDO SANTOS PARA O CARGO DE CONSELHEIRO DO TRIBUNAL DE CONTAS DO ESTADO DE ALAGOAS.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Fica aprovado a escolha do Senhor OTÁVIO LESSA DE GERALDO SANTOS para o cargo de Conselheiro do Tribunal de Contas do Estado de Alagoas, em consonância com o disposto nos pará- grafos 10 e 30, do art. 95 da Constituição do Satado de Alagoas e no
+**Art. 19** - Fica aprovado a escolha do Senhor OTÁVIO LESSA DE GERALDO SANTOS para o cargo de Conselheiro do Tribunal de Contas do Estado de Alagoas, em consonância com o disposto nos parágrafos 10 e 30, do art. 95 da Constituição do Satado de Alagoas e no
 
 art. 12 do Ato das Disposições Constitucionais Transitórias.
 

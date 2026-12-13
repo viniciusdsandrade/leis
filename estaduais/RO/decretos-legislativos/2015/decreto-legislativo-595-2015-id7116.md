@@ -19,8 +19,8 @@ Autor Nep. Hermínio Coelo D. O.N° J07 de 03 107 12015 Assembléia Legislativa 
 
 DECRETO LEGISLATIVO N° 595, DE 1° DE JULHO DE 2015. Susta a execução da Portaria n° 2120/GAB/DETRAN-RO de 19 de maio de 2015.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, promulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1º.** Fica sustada, nos termos do inciso XIX do artigo 29 da Constituição Esta- dual, a execução da Portaria n° 2120/GAB/DETRAN-RO de 19 de maio de 2015, que credencia, em caráter precário e temporário, até o dia 31 de dezembro de 2015, a Empre- sa A.L. de Andrade Sinalização e Tecnologia LTDA - EPP.
+**Art. 1º.** Fica sustada, nos termos do inciso XIX do artigo 29 da Constituição Estadual, a execução da Portaria n° 2120/GAB/DETRAN-RO de 19 de maio de 2015, que credencia, em caráter precário e temporário, até o dia 31 de dezembro de 2015, a Empresa A.L. de Andrade Sinalização e Tecnologia LTDA - EPP.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 1° de julho de 2015. Deputado MAURAO DE CARVALHO Presidente - ALE/RO Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76801-911 - Fones: (69) 3216-2800 / 3216-2824 - site: www.ale.ro.gov.br

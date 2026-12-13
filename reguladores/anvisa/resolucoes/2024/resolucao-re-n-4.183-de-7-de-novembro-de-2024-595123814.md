@@ -457,7 +457,7 @@ INSTRUMENTAIS CIRÚRGICOS ENGIMPLAN
 
 ESSITY SOLUCOES MEDICAS DO BRASIL COMERCIO E DISTRIBUICAO LTDA. / 54.858.014/0001-70
 
-Meia JOBST® UlcerCARE (com fecho)
+Meia JOBST® UlcerCARE™ (com fecho)
 
 25351.357883/2015-20 / 10224000127
 
@@ -953,7 +953,7 @@ INSTRUMENTAL MIS PARA ARTROPLASTIA DE JOELHO
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1315628244
 
-Superfície de apoio de gel IsoTour
+Superfície de apoio de gel IsoTour™
 
 25351.773216/2021-71 / 80005430735
 
@@ -1053,7 +1053,7 @@ Anticorpo Anti-tireoglobulina (Imunoensaio de Eletroquimioluminescência)
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 1190142244
 
-Kit Kaira Detecção Vírus Monkeypox
+Kit Kaira™ Detecção Vírus Monkeypox
 
 25351.613131/2022-16 / 80102512986
 

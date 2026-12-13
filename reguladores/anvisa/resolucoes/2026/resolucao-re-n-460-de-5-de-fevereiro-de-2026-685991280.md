@@ -274,7 +274,7 @@ Cânula Trigger-Multi Portal
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Fio-Guia Hidrofílico Blackeel
+Fio-Guia Hidrofílico Blackeel™
 
 25351.457868/2024-12 / 80102513626
 

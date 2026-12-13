@@ -33,4 +33,4 @@ RESOLUÇÃO N° 4/7\_ \_\_/2003 ANTONIO BISSAT DOURADO - Serviço de Impressão 
 
 **Art. 2°** - Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 6 de março de 2003.
 
-**Art. 3°** Revogam- se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA" 13 d a de 2003 Deputado Sérgio Oliveira Presidente ии Deputado Ronald Polanco Deputado Moisés Diniz 1° Secretário 2° Secretário
+**Art. 3°** Revogam-se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA" 13 d a de 2003 Deputado Sérgio Oliveira Presidente ии Deputado Ronald Polanco Deputado Moisés Diniz 1° Secretário 2° Secretário

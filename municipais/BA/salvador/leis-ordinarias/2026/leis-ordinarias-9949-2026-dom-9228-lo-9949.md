@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "5547c053fbab25e834ba3a3c9f09d582e6144d1e12fb5fa366cb50db207a4d48"
-sha256_texto: "e1e835096e37fd8a5d33d45521c3e4076a30e556c131458cabf404925097a459"
+sha256_texto: "71292ad3fb7b5b949b408415c388b02007b5dac4ff09d1e54d661dc3bb3966e7"
 publicacao: "DOM nº 9228 de 13/03/2026"
 data_publicacao: 2026-03-13
 codigo_identificador: "DOM-9228-LO-9949"
@@ -54,7 +54,7 @@ LEI Nº 9.949/2026 Dispõe sobre o reajuste dos vencimentos dos servidores ativo
 
 **Art. 11.** Os reajustes de vencimentos concedidos aos servidores públicos municipais efetivos deverão ser estendidos aos contratados sob o Regime Especial de Direito Administrativo que tenham correlação com os cargos efetivos de que trata o artigo 4º desta Lei, observados os respectivos percentuais.
 
-**Art. 12.** Ficam reajustados no percentual de 4,26% (quatro vírgula vinte e seis por cento) os valores das funções temporárias previstos no Anexo I da Lei Complementar nº 65, de 4 de abril de 2017, alterado pela Lei Complementar nº 66, de 17 de maio de 2017, na forma do Anexo X desta Lei. ﻿
+**Art. 12.** Ficam reajustados no percentual de 4,26% (quatro vírgula vinte e seis por cento) os valores das funções temporárias previstos no Anexo I da Lei Complementar nº 65, de 4 de abril de 2017, alterado pela Lei Complementar nº 66, de 17 de maio de 2017, na forma do Anexo X desta Lei. 
 
 **Art. 13.** Os valores da Bolsa de Complementação Educacional do estágio não obrigatório ficam reajustados no percentual de 4,26% (quatro vírgula vinte e seis por cento).
 

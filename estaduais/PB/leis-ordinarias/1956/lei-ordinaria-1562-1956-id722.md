@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.56:2 de 19 de outubro de 1956. Abre o crédito especial de 01 200.000,00, para fins que espe- cifica.
+LEI N. 1.56:2 de 19 de outubro de 1956. Abre o crédito especial de 01 200.000,00, para fins que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto à Secretaria do Interi- or e Segurança Pública o crédito especial de duzentos mil cru- zeiros ($ 200.000,00), para atender às despesas com o conserto e conservação de três veículos a serviço do Departamento da Po lícia Civil.
+**Art. 18** - Fica aberto à Secretaria do Interior e Segurança Pública o crédito especial de duzentos mil cruzeiros ($ 200.000,00), para atender às despesas com o conserto e conservação de três veículos a serviço do Departamento da Po lícia Civil.
 
-**Art. 2°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de outubro de 1956, 68º da Proclamação da Re- pública. Hario Aituina
+**Art. 2°** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de outubro de 1956, 68º da Proclamação da República. Hario Aituina
 
 PUBLICADA NO DIARIO OFICIAL DE 24-10-1956. GABINETE CIVIL, 2h-OUTIERO-1956. - (Joacil ge

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.engenheiropaulodefrontin.rj.leg.br/norma/1517"
 fonte_texto: "https://sapl.engenheiropaulodefrontin.rj.leg.br/ta/2051/text"
 sha256_fonte: "5744bf890826991aeabb332f91ee050295aa33ec3e1e9157db53561c44646352"
-sha256_texto: "a41f4bb4f812d1d5a77169d33b902e7c1a90cb7c67cb8446b51a24c7e9de27cf"
+sha256_texto: "8e88867786eaae82a33baddb212bc3e4b714dc6d9a78abaf817385c692fa012e"
 capturado_em_fonte: "2026-10-28T10:55:56.994050-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -24,7 +24,7 @@ revogada: null
 O Prefeito do município de Engenheiro Paulo de Frontin, no uso das atribuições que lhe confere a legislação em vigor.
 
 
-CONSIDERANDO que o Município de Engenheiro Paulo de Frontin detém o dever de zelar pela saúde pública local e salvaguardar o bem- estar e dignidade da pessoa humana de seus Munícipes, e observando as medidas impostas nos Decretos Municipais nº 386/2020, 387/2020, 389/2020, e 406/2020; CONSIDERANDO a situação de calamidade pública declarada pelo Decreto Municipal n° 391/2020, em virtude do crescente número de casos de contaminação pelo COVID-19 e pelas limitações do Município em executar medidas de resposta na sua rede de saúde pública local, reconhecida pela Assembléia Legislativa do Estado do Rio de Janeiro através do Decreto Legislativo nº 05/2020; CONSIDERANDO a Nota Informativa n° 3/2020- CGGAP/DESF/SAPS/MS do Ministério da Saúde, segundo a qual se recomendou a priorização do uso máscaras cirúrgicas e N95/PFF2 para os profissionais de saúde, bem como a utilização de máscaras caseiras pelos demais cidadãos como método para impedir “a disseminação de gotículas expelidas do nariz ou da boca do usuário no ambiente, garantindo uma barreira física que vem auxiliando na mudança de comportamento da população e diminuição de casos”; DECRETA:
+CONSIDERANDO que o Município de Engenheiro Paulo de Frontin detém o dever de zelar pela saúde pública local e salvaguardar o bem-estar e dignidade da pessoa humana de seus Munícipes, e observando as medidas impostas nos Decretos Municipais nº 386/2020, 387/2020, 389/2020, e 406/2020; CONSIDERANDO a situação de calamidade pública declarada pelo Decreto Municipal n° 391/2020, em virtude do crescente número de casos de contaminação pelo COVID-19 e pelas limitações do Município em executar medidas de resposta na sua rede de saúde pública local, reconhecida pela Assembléia Legislativa do Estado do Rio de Janeiro através do Decreto Legislativo nº 05/2020; CONSIDERANDO a Nota Informativa n° 3/2020- CGGAP/DESF/SAPS/MS do Ministério da Saúde, segundo a qual se recomendou a priorização do uso máscaras cirúrgicas e N95/PFF2 para os profissionais de saúde, bem como a utilização de máscaras caseiras pelos demais cidadãos como método para impedir “a disseminação de gotículas expelidas do nariz ou da boca do usuário no ambiente, garantindo uma barreira física que vem auxiliando na mudança de comportamento da população e diminuição de casos”; DECRETA:
 
 
 Art. 1º.

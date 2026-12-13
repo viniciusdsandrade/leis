@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12682"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12682/12682_texto_integral.pdf"
 sha256_fonte: "91a61d3894e1936cfd1f1b8413859568ef39678a9d42eff96413f040600e17ec"
-sha256_texto: "406a700ddb90149854c1b048e10bbae1ee08f49e916890d45a71d46da0862b11"
+sha256_texto: "c88fc5b9973adf354a0ef7b0154aa327e1b13c2524ac82063a8b4cc2b431c746"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA SANTO SEPULCRO, UMA PRAÇA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça Santo Sepulcro, a Praça S/D do Jardim Palmeiras, localizada entre as Ruas Lúmen Christ e Jaime Torres.
+**Artigo 1º** - Fica denominada Praça Santo Sepulcro, a Praça S/D do Jardim Palmeiras, localizada entre as Ruas Lúmen Christ e Jaime Torres.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 03 de Julho de 1992
 

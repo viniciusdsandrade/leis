@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27001 , PLO 39
 fonte: "https://sapl.campinas.sp.leg.br/norma/13521"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13521/13521_texto_integral.pdf"
 sha256_fonte: "a5ea44c1c40ab3fe0cc324c7e461c2fbd8a825d34638a90c507184106d40d069"
-sha256_texto: "abb9cb045a5e573f884a72b533694dc5740c164435aa5127b02fab586593f842"
+sha256_texto: "755c00eeec17fed14e69b0df9337064491c9cce1a3853315fba37100bd4342ef"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DÁ NOVA REDAÇÃO AO ÍTEM III E SUAS LETRAS “A” E “C”, DA LEI Nº 3.94
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ O item III, da alteração 9ª da lei nº 3.945, de 28 de dezembro de 1970, passa a vigorar com a seguinte redação:
+**Artigo 1º** - O item III, da alteração 9ª da lei nº 3.945, de 28 de dezembro de 1970, passa a vigorar com a seguinte redação:
 
 “III – Da taxa de Exame, Expediente e Licença para arruamento, loteamento, ou qualquer modificação em terrenos particulares”.
 
@@ -33,7 +33,7 @@ C – Exame de plantas de subdivisão, anexação, ou qualquer outra modificaç�
 
 Taxa de Exame............................10% do salário mínimo Taxa de Expediente......................2% do salário mínimo Taxa de Licença............................3% do salário mínimo.”
 
-**Artigo 2º** ­ Esta lei entrará em vigor a partir de 1º de janeiro de 1972, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor a partir de 1º de janeiro de 1972, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 9 de julho de 1.971
 

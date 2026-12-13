@@ -31,7 +31,7 @@ DECRETA:
 
 **§ 3º** A relação de medicamentos de que trata o caput do art. 1º desta Lei deverá ser atualizada no prazo não superior a cada três meses.
 
-**§ 4º** A obrigação imposta por essa Lei não se aplica a hospitais, unidades de pronto- atendimento, centro médicos e congêneres.
+**§ 4º** A obrigação imposta por essa Lei não se aplica a hospitais, unidades de pronto-atendimento, centro médicos e congêneres.
 
 **Art. 2º** No caso de descumprimento do estabelecido nesta Lei, serão impostas às pessoas jurídicas de direito privado as penalidades previstas no Código de Defesa do Consumidor, Lei Federal nº 8.078, de 11 de setembro de 1990.
 

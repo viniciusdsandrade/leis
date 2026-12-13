@@ -17,7 +17,7 @@ GOVÊRN O DA PARAÍBA
 
 LFI N. 0 5.525 , de 26 de dezembro de 1991
 
-Reconhe ce de .Utilida de Pública o Cen- tro Assiste ncial de Riacho de Santo An tonio.
+Reconhe ce de .Utilida de Pública o Centro Assiste ncial de Riacho de Santo An tonio.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei:
 

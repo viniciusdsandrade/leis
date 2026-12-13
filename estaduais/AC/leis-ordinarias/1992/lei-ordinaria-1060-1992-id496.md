@@ -62,5 +62,3 @@ Começa no ponto em que o Ramal do Bengala chega a BR-364, daí por uma linha de
 **ROMILDO MAGALHÃES DA SILVA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

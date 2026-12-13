@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/876"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/207/text"
 sha256_fonte: "231a2d08180409587ff30b89e935c86572bdca11a29be4b2e4b02e7479adcb2a"
-sha256_texto: "14c6ab5d2006e4e76c2746151304f497b5ec72c12bcee5ee7c17fc96118f398e"
+sha256_texto: "2200b9182f9789149878e0a22dd83b6244e69eb63d855b7e904d23911f54fffa"
 capturado_em_fonte: "2026-10-27T22:51:01.888973-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -31,7 +31,7 @@ LEI:
 
 Art. 1º.
 
-Fica o Chefe do Poder Executivo autorizado a promover baixa do patrimônio público municipal local de bens inservíveis para uso no serviço público, porquanto, em face de seu precário estado de conservação, encontram- se sucateados e considerados economicamente irrecuperáveis, assim tornando-se sem qualquer utilidade.
+Fica o Chefe do Poder Executivo autorizado a promover baixa do patrimônio público municipal local de bens inservíveis para uso no serviço público, porquanto, em face de seu precário estado de conservação, encontram-se sucateados e considerados economicamente irrecuperáveis, assim tornando-se sem qualquer utilidade.
 
 
 Parágrafo único

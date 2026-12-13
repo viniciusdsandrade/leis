@@ -23,7 +23,7 @@ A PRESIDENTE DA COORDENAÇÃO DE APERFEIÇOAMENTO DE PESSOAL DE NÍVEL SUPERIOR-
 
 **Art. 1º.** A Portaria Capes nº 141, de 29 de julho de 2022, passa a vigorar acrescida da seguinte redação:
 
-Art. 3º A. O PGD/Capes poderá ser adotado nas seguintes modalidades:
+“Art. 3º A. O PGD/Capes poderá ser adotado nas seguintes modalidades:
 
 I - presencial; ou
 

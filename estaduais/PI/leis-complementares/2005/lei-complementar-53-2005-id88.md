@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "53"
 data: 2005-09-29
-ementa: "DISPÕE SOBRE A CRIAÇÃO DO QUADRO DE PESSOAL EFETIVO DA SECRETARIA DE ASSISTÊNCIA SOCIAL E CIDADANIA - SASC E DÁ OUTRAS PROVIDÊNCIAS&#8221;."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DO QUADRO DE PESSOAL EFETIVO DA SECRETARIA DE ASSISTÊNCIA SOCIAL E CIDADANIA - SASC E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 186"
 fonte: "https://sapl.al.pi.leg.br/norma/88"

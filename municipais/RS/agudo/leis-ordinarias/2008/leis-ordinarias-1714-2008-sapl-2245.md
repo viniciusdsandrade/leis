@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.agudo.rs.leg.br/norma/2245"
 fonte_texto: "https://sapl.agudo.rs.leg.br/ta/683/text"
 sha256_fonte: "5d7366da57a86324ed466cc85b6235eaa7ab8c15a8a2a6408ddf35217e97107f"
-sha256_texto: "f7917f07f6c8225bc03a297406e4aa88a15d879f56f53bed08d9a2aeefe3f1e8"
+sha256_texto: "3958cf02e142d20d9f5d285f5d2eb3753741eaa9f72b80474762e50c089bb5ff"
 capturado_em_fonte: "2026-10-27T20:35:32.889789-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -43,7 +43,7 @@ ARI ALVES DA ANUNCIAÇÃO
 
 Prefeito Municipal
 
-Registre­se e publique­se.
+Registre-se e publique-se.
 
 ROMEU ANTÔNIO UNFER
 

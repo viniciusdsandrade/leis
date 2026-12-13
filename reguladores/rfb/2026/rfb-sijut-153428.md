@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153428
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153428/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153428"
-sha256_texto: "a79680566b00ccfc2e8efa6af3924072f8d4c95b0bfd29defa4b657b6fd07b7c"
+sha256_texto: "b3aec8aee6347154c9486c5f78db1dfaf92d92e104d67d3f401854b277254b4e"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -107,7 +107,7 @@ portanto, no conceito de “prêmio por desempenho superior”, previsto no § 4
 
 (...)
 
-**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário.
+**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário.
 
 (...)
 

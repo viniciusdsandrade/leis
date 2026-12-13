@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOTA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/3210"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3210/3210_texto_integral.pdf"
 sha256_fonte: "65c443d3ff1d540cdfc333661fd7d80b357c331a581eff2c72d3abfdd78a1431"
-sha256_texto: "f9fd7eab0f70c3e8b3e0891f313039eafb0bae02fc49efffce7660001d36104d"
+sha256_texto: "caf28c7ece34cf23907c0317ee4a6e440fdd85ca9f3a0f7e324777e958c28a70"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.815 DE 09 DE DEZEMBRO DE 2003 DENOMINA PRAÇA JOSÉ ROBERTO FREDERIC
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça José Roberto Frederice, a Praça 05 do arruamento e loteamento Jd. Nossa Sra. de Lourdes, perimetrada pelas: Rodovia Lix da Cunha e Av. Valentina de Mello e Silva.
+**Art. 1º** - Fica denominada Praça José Roberto Frederice, a Praça 05 do arruamento e loteamento Jd. Nossa Sra. de Lourdes, perimetrada pelas: Rodovia Lix da Cunha e Av. Valentina de Mello e Silva.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4062 Autoria: Vereador Jota Silva
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 09 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/4062 Autoria: Vereador Jota Silva

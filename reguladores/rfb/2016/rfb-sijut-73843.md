@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73843/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73843"
-sha256_texto: "139ae58a867910cce9fc358520cb5f279cffd42c3f74074b13970df652cd5b46"
+sha256_texto: "63c6a195297abaee4ace9ec2a8c9360b84c28626abf39305d2c1d44abd9e5d49"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/SAE nº 15, de 22 de abril de 2016
@@ -29,7 +29,7 @@ Art. 2~~º~~ Este regime aplica-se, exclusivamente, aos produtos abaixo relacion
 
 a
 
-<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do produto</p>  		</td>  		<td>  			<p>  			Código  			TIPI</p>  		</td>  		<td>  			<p>  			Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Polímeros  			de propileno ou de outras olefinas, em formas pri- márias</p>  		</td>  		<td>  			<p>  			39.02</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Polipropileno</p>  		</td>  		<td>  			<p>  			3902.10</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Com  			carga</p>  		</td>  		<td>  			<p>  			3902.10.10</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sem  			carga</p>  		</td>  		<td>  			<p>  			3902.10.20</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Copolímeros de  propileno</p>  		</td>  		<td>  			<p>  			3902.30.00</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Outros</p>  		</td>  		<td>  			<p>  			3902.90.00</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  </table>
+<table>  	<col>  	<col>  	<col>  	<tr>  		<td>  			<p>Descrição  			do produto</p>  		</td>  		<td>  			<p>  			Código  			TIPI</p>  		</td>  		<td>  			<p>  			Alíquota</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Polímeros  			de propileno ou de outras olefinas, em formas primárias</p>  		</td>  		<td>  			<p>  			39.02</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Polipropileno</p>  		</td>  		<td>  			<p>  			3902.10</p>  		</td>  		<td>  			<p><br>   			</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Com  			carga</p>  		</td>  		<td>  			<p>  			3902.10.10</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>Sem  			carga</p>  		</td>  		<td>  			<p>  			3902.10.20</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Copolímeros de  propileno</p>  		</td>  		<td>  			<p>  			3902.30.00</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  	<tr>  		<td>  			<p>-  			Outros</p>  		</td>  		<td>  			<p>  			3902.90.00</p>  		</td>  		<td>  			<p>  			5%</p>  		</td>  	</tr>  </table>
 
 § 1~~º~~ Os produtos recebidos pelo substituto com suspensão de IPI não poderão ter outra destinação que não seja a prevista no presente regime.
 

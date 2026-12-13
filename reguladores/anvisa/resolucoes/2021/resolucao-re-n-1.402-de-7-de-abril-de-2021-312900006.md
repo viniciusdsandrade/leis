@@ -583,7 +583,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.473769/2017-41 / 1169125</p>
   <p class="dou-paragraph" >7155 - AFE - ALTERAÇÃO - MEDICAMENTOS E INSUMOS FARMACÊUTICOS - DISTRIBUIDORA - ENDEREÇO MATRIZ / 1149001216</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >BIOCOM&nbsp;COMERCIO&nbsp;E&nbsp;REPRESENTACAO&nbsp;­&nbsp;EIRELI&nbsp;­&nbsp;EPP / 24.845.502/0001-81</p>
+  <p class="dou-paragraph" >BIOCOM&nbsp;COMERCIO&nbsp;E&nbsp;REPRESENTACAO&nbsp;&nbsp;EIRELI&nbsp;&nbsp;EPP / 24.845.502/0001-81</p>
   <p class="dou-paragraph" >25351.557755/2019-41 / 3092173</p>
   <p class="dou-paragraph" >714 - AFE - ALTERAÇÃO - SANEANTES DOMISSANITÁRIOS - ENDEREÇO MATRIZ / 4240484201</p>
   <p class="dou-paragraph" >--------------------------------------</p>

@@ -19,7 +19,7 @@ LEI Nº 2.036, DE 19 DE AGOSTO DE 2024.
 
 Dispõe sobre as diretrizes para a elaboração e execução da
 
-Lei Orçamentária Anual para o exercício ﬁnanceiro de 2025 e dá outras providências.
+Lei Orçamentária Anual para o exercício financeiro de 2025 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
@@ -29,13 +29,13 @@ I - as prioridades e metas da administração pública estadual;
 
 II - a organização e estrutura dos orçamentos;
 
-III - as diretrizes para a elaboração e execução dos orçamentos ﬁscal, da seguridade social e de investimento;
+III - as diretrizes para a elaboração e execução dos orçamentos fiscal, da seguridade social e de investimento;
 
 IV - as disposições relativas às transferências;
 
 V - as disposições relativas às despesas do estado com pessoal e encargos sociais;
 
-VI - a política de aplicação de recursos da Agência Financeira Oﬁcial de Fomento;
+VI - a política de aplicação de recursos da Agência Financeira Oficial de Fomento;
 
 VII - as disposições sobre alterações na legislação tributária estadual;
 
@@ -59,13 +59,13 @@ II - serão ressalvadas, sempre que possível, as programações associadas ao P
 
 **§ 2º** As prioridades e metas constantes no Anexo I serão consideradas, em caráter indicativo, durante a elaboração, a aprovação e a execução do orçamento.
 
-**Art. 4º** As metas ﬁscais para o exercício de 2025 constantes do Anexo II desta lei poderão ser ajustadas, se veriﬁcadas alterações da conjuntura nacional e estadual que afetem os parâmetros macroeconômicos utilizados, se a realização da receita não comportar o seu cumprimento, ou ainda exista modificações na legislação que venham a afetar esses parâmetros.
+**Art. 4º** As metas fiscais para o exercício de 2025 constantes do Anexo II desta lei poderão ser ajustadas, se verificadas alterações da conjuntura nacional e estadual que afetem os parâmetros macroeconômicos utilizados, se a realização da receita não comportar o seu cumprimento, ou ainda exista modificações na legislação que venham a afetar esses parâmetros.
 
-**Parágrafo único.** O ajuste das metas ﬁscais de que trata o caput deste artigo, se necessário, será feito mediante Projeto de Lei de alteração da Lei de Diretrizes Orçamentárias.
+**Parágrafo único.** O ajuste das metas fiscais de que trata o caput deste artigo, se necessário, será feito mediante Projeto de Lei de alteração da Lei de Diretrizes Orçamentárias.
 
-**Art. 5º** O anexo de riscos ﬁscais, constantes no Anexo III desta lei, apresenta a avaliação dos passivos contingentes e outros riscos capazes de afetar as contas públicas e as providências a serem tomadas, caso se concretizem.
+**Art. 5º** O anexo de riscos fiscais, constantes no Anexo III desta lei, apresenta a avaliação dos passivos contingentes e outros riscos capazes de afetar as contas públicas e as providências a serem tomadas, caso se concretizem.
 
-**§ 1º** Os órgãos e entidades da administração pública estadual deverão manter atualizados registros dos cadastros dos processos administrativos e judiciais passíveis de futuro desembolso ﬁnanceiro no Sistema Integrado de Planejamento, Contabilidade e Finanças do Estado de Roraima (Fiplan), bem como dados relativos aos precatórios judiciários existentes na unidade respectiva.
+**§ 1º** Os órgãos e entidades da administração pública estadual deverão manter atualizados registros dos cadastros dos processos administrativos e judiciais passíveis de futuro desembolso financeiro no Sistema Integrado de Planejamento, Contabilidade e Finanças do Estado de Roraima (Fiplan), bem como dados relativos aos precatórios judiciários existentes na unidade respectiva.
 
 **§ 2º** A Procuradoria-Geral do Estado deverá manter relação das
 
@@ -81,7 +81,7 @@ I - texto da lei;
 
 II - quadros orçamentários consolidados;
 
-III - discriminação da receita e da despesa para os orçamentos ﬁscal e da seguridade social, na forma definida nesta lei;
+III - discriminação da receita e da despesa para os orçamentos fiscal e da seguridade social, na forma definida nesta lei;
 
 IV - discriminação do orçamento de investimentos das empresas em que o estado, direta ou indiretamente, detenha a maioria do capital, com direito a voto;
 
@@ -89,7 +89,7 @@ V - discriminação da legislação da receita e da despesa, referente aos orça
 
 VI - demonstrativos e informações complementares.
 
-**§ 1º** Os orçamentos ﬁscal e da seguridade social serão compostos de quadros ou demonstrativos com dados consolidados, inclusive dos referenciados no
+**§ 1º** Os orçamentos fiscal e da seguridade social serão compostos de quadros ou demonstrativos com dados consolidados, inclusive dos referenciados no
 
 art. 22 da Lei n. 4.320, de 17 de março de 1964, observadas as alterações posteriores.
 
@@ -97,25 +97,25 @@ art. 22 da Lei n. 4.320, de 17 de março de 1964, observadas as alterações pos
 
 **Art. 7º** A receita será detalhada na Proposta e na Lei Orçamentária Anual, por sua natureza e fontes, segundo o detalhamento constante da Portaria Conjunta STN/SOF/ME n. 103, de 5 de outubro de 2021, observadas suas alterações posteriores e demais normas complementares pertinentes.
 
-**Art. 8º** Para ﬁns de integração do planejamento e orçamento, assim como de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especiﬁcada mediante a identiﬁcação do tipo de orçamento, das classiﬁcações institucional e funcional, da natureza da despesa, da estrutura programática discriminada em programa e projeto, atividade ou operação especial, de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos e das metas governamentais correspondentes.
+**Art. 8º** Para fins de integração do planejamento e orçamento, assim como de elaboração e execução dos orçamentos e dos seus créditos adicionais, a despesa orçamentária será especificada mediante a identificação do tipo de orçamento, das classificações institucional e funcional, da natureza da despesa, da estrutura programática discriminada em programa e projeto, atividade ou operação especial, de forma a dar transparência aos recursos alocados e aplicados para consecução dos objetivos e das metas governamentais correspondentes.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 3
 
 **Art. 9º** Considera-se Unidade Orçamentária (UO) o órgão, entidade ou fundo da administração pública estadual direta e indireta, a que serão consignadas dotações na Lei Orçamentária Anual ou em seus créditos adicionais para a execução das ações integrantes do Programa de Trabalho aprovado pelos referidos atos.
 
-**Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da administração pública estadual que não sejam especíﬁcos de determinado órgão ou secretaria ou cuja gestão e controle centralizados e que atendam ao interesse da Administração, com vistas à sua melhor gestão ﬁnanceira e patrimonial, serão alocadas na Unidade Orçamentária 22102 - Operações Especiais, sob gestão da Secretaria de Estado da Fazenda.
+**Parágrafo único.** As dotações destinadas ao atendimento de despesas ou encargos da administração pública estadual que não sejam específicos de determinado órgão ou secretaria ou cuja gestão e controle centralizados e que atendam ao interesse da Administração, com vistas à sua melhor gestão financeira e patrimonial, serão alocadas na Unidade Orçamentária 22102 - Operações Especiais, sob gestão da Secretaria de Estado da Fazenda.
 
-**Art. 10.** A despesa orçamentária, com relação à classiﬁcação funcional e estrutura programática, será detalhada segundo a discriminação dada pela Portaria n. 42, de 14 de abril de 1999, do Ministério de Estado do Orçamento e Gestão, observadas suas alterações posteriores.
+**Art. 10.** A despesa orçamentária, com relação à classificação funcional e estrutura programática, será detalhada segundo a discriminação dada pela Portaria n. 42, de 14 de abril de 1999, do Ministério de Estado do Orçamento e Gestão, observadas suas alterações posteriores.
 
-**§ 1º** Para ﬁns de planejamento e orçamento, considera-se categoria de programação a denominação genérica que engloba programa, atividade, projeto e operação especial; e o termo ação, a que engloba as três últimas categorias.
+**§ 1º** Para fins de planejamento e orçamento, considera-se categoria de programação a denominação genérica que engloba programa, atividade, projeto e operação especial; e o termo ação, a que engloba as três últimas categorias.
 
-**§ 2º** Os programas da administração pública estadual, com sua identiﬁcação e composição em objetivos, ações, metas e recursos ﬁnanceiros, serão instituídos no Plano Plurianual ou mediante lei que autorize a inclusão de novos programas.
+**§ 2º** Os programas da administração pública estadual, com sua identificação e composição em objetivos, ações, metas e recursos financeiros, serão instituídos no Plano Plurianual ou mediante lei que autorize a inclusão de novos programas.
 
-**Art. 11.** Na Lei Orçamentária, a classiﬁcação da despesa, segundo sua natureza, observará o detalhamento constante na Portaria Interministerial n. 163, de 4 de maio de 2001, e suas alterações, dos Ministérios da Fazenda e do Planejamento e Orçamento e no Manual Técnico do Orçamento, com suas alterações posteriores, compondo-se, no mínimo, por categoria econômica, Grupo de Natureza da Despesa (GND) e modalidade de aplicação.
+**Art. 11.** Na Lei Orçamentária, a classificação da despesa, segundo sua natureza, observará o detalhamento constante na Portaria Interministerial n. 163, de 4 de maio de 2001, e suas alterações, dos Ministérios da Fazenda e do Planejamento e Orçamento e no Manual Técnico do Orçamento, com suas alterações posteriores, compondo-se, no mínimo, por categoria econômica, Grupo de Natureza da Despesa (GND) e modalidade de aplicação.
 
 **§ 1º** As categorias econômicas são Despesas Correntes e Despesas de Capital, identificadas, respectivamente, pelos códigos 3 e 4.
 
-**§ 2º** Os Grupos de Natureza da Despesa, que agrupam os elementos com as mesmas características quanto ao objeto de gasto, são identiﬁcados pelos seguintes títulos e códigos:
+**§ 2º** Os Grupos de Natureza da Despesa, que agrupam os elementos com as mesmas características quanto ao objeto de gasto, são identificados pelos seguintes títulos e códigos:
 
 I - GND 1 - Pessoal e Encargos Sociais;
 
@@ -129,23 +129,23 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / p
 
 IV - GND 4 - Investimentos;
 
-V - GND 5 - Inversões ﬁnanceiras, incluídas quaisquer despesas referentes à constituição ou aumento de capital de empresas;
+V - GND 5 - Inversões financeiras, incluídas quaisquer despesas referentes à constituição ou aumento de capital de empresas;
 
 VI - GND 6 - Amortização da Dívida.
 
 **§ 3º** A Reserva de Contingência será classificada no GND 9.
 
-**§ 4º** A modalidade de aplicação constitui-se numa informação gerencial, com a ﬁnalidade de indicar se os recursos orçamentários que serão aplicados diretamente pelos órgãos e entidades da administração pública estadual ou mediante transferência por órgãos e entidades de outras esferas de governo ou por instituições privadas, sendo identiﬁcada na Lei Orçamentária e em seus créditos adicionais, consoante especifica a Portaria n. 163, de 4 de maio de 2001.
+**§ 4º** A modalidade de aplicação constitui-se numa informação gerencial, com a finalidade de indicar se os recursos orçamentários que serão aplicados diretamente pelos órgãos e entidades da administração pública estadual ou mediante transferência por órgãos e entidades de outras esferas de governo ou por instituições privadas, sendo identificada na Lei Orçamentária e em seus créditos adicionais, consoante especifica a Portaria n. 163, de 4 de maio de 2001.
 
-**§ 5º** O elemento de despesa tem por ﬁnalidade identiﬁcar os objetos de gastos, mediante o desdobramento da despesa com pessoal, material, serviços, obras e outros meios utilizados pela administração pública para consecução dos seus fins.
+**§ 5º** O elemento de despesa tem por finalidade identificar os objetos de gastos, mediante o desdobramento da despesa com pessoal, material, serviços, obras e outros meios utilizados pela administração pública para consecução dos seus fins.
 
-**§ 6º** Quando da elaboração da Proposta Orçamentária para o exercício de 2025, os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas poderão detalhar a programação até o nível de Modalidade de Aplicação para ﬁns de consolidação e alimentação do Plano Anual de Trabalho (PAT), no sistema Fiplan.
+**§ 6º** Quando da elaboração da Proposta Orçamentária para o exercício de 2025, os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas poderão detalhar a programação até o nível de Modalidade de Aplicação para fins de consolidação e alimentação do Plano Anual de Trabalho (PAT), no sistema Fiplan.
 
-**§ 7º** O detalhamento da programação orçamentária deﬁnida no § 6º ﬁca condicionado ao cumprimento dos requisitos de tecnologia de informação indispensáveis à adequação do sistema Fiplan à sistemática de operacionalização orçamentária proposta.
+**§ 7º** O detalhamento da programação orçamentária definida no § 6º fica condicionado ao cumprimento dos requisitos de tecnologia de informação indispensáveis à adequação do sistema Fiplan à sistemática de operacionalização orçamentária proposta.
 
 **§ 8º** Na hipótese de não ser possível a adequação do sistema Fiplan para o cumprimento do previsto no § 6º deste artigo, adotar-se-á o detalhamento até o nível de elemento.
 
-**§ 9º** A execução, registro, avaliação e controle orçamentário e ﬁnanceiro da despesa pública deverão ser efetivados até o nível de elementos de despesa, ﬁcando facultado o seu desdobramento suplementar pelos órgãos centrais de Planejamento, Finanças e de Contabilidade do Estado.
+**§ 9º** A execução, registro, avaliação e controle orçamentário e financeiro da despesa pública deverão ser efetivados até o nível de elementos de despesa, ficando facultado o seu desdobramento suplementar pelos órgãos centrais de Planejamento, Finanças e de Contabilidade do Estado.
 
 #### CAPÍTULO IV DAS DIRETRIZES, ORIENTAÇÕES E CRITÉRIOS PARA A ELABORAÇÃO E EXECUÇÃO DOS ORÇAMENTOS FISCAIS, DA SEGURIDADE SOCIAL E DE INVESTIMENTO DAS ESTATAIS
 
@@ -159,7 +159,7 @@ observância às diretrizes estabelecidas nesta lei, à Constituição do Estado
 
 **Art. 13.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos Poderes Legislativo e Judiciário, Ministério Público, Defensoria Pública, Tribunal de Contas e Ministério Público de Contas, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos.
 
-**§ 1º** Nos termos do art. 168, § 1º, da Constituição da República, é vedada a transferência, a fundos, de recursos ﬁnanceiros oriundos de repasses duodecimais.
+**§ 1º** Nos termos do art. 168, § 1º, da Constituição da República, é vedada a transferência, a fundos, de recursos financeiros oriundos de repasses duodecimais.
 
 **§ 2°** O saldo financeiro, referente ao exercício de 2024, decorrente dos recursos entregues na forma do caput deste artigo, deve ser restituído ao caixa único do Tesouro Estadual, ou terá seu valor deduzido das primeiras parcelas duodecimais do exercício de 2025.
 
@@ -179,11 +179,11 @@ VI - outras despesas administrativas, investimentos e inversões financeiras.
 
 **Parágrafo único.** Os recursos oriundos de contratos, convênios ou outros ajustes serão programados de acordo com o estabelecido nos respectivos termos, independentemente da ordem de prioridade prevista neste artigo.
 
-**Art. 15.** A programação das ações de investimento e ﬁnalísticas da administração pública direta e indireta, na Lei Orçamentária e em seus créditos adicionais, além do atendimento às prioridades e metas estabelecidas nesta lei,
+**Art. 15.** A programação das ações de investimento e finalísticas da administração pública direta e indireta, na Lei Orçamentária e em seus créditos adicionais, além do atendimento às prioridades e metas estabelecidas nesta lei,
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 6
 
-deverá considerar aquelas deﬁnidas na Lei do Plano Plurianual, devendo, ainda, observar o disposto na Lei Complementar n. 101, de 4 de maio de 2000, quanto às seguintes regras:
+deverá considerar aquelas definidas na Lei do Plano Plurianual, devendo, ainda, observar o disposto na Lei Complementar n. 101, de 4 de maio de 2000, quanto às seguintes regras:
 
 I - não será consignada dotação para investimento com duração superior a um Exercício Financeiro que não esteja previsto no Plano Plurianual ou em
 
@@ -191,9 +191,9 @@ lei que autorize a sua inclusão, conforme disposto no § 1º do art. 167 da Con
 
 II - observado o inciso anterior, a inclusão de novos projetos somente será admitida depois de atendidos adequadamente os projetos em andamento e contempladas as despesas de conservação do patrimônio público, conforme disposto no art. 45 da Lei Complementar n. 101, de 4 de maio de 2000;
 
-III - os recursos alocados deverão ser suﬁcientes para a conclusão de uma ou mais unidades de execução do projeto ou de uma de suas etapas, caso a sua duração exceda um exercício.
+III - os recursos alocados deverão ser suficientes para a conclusão de uma ou mais unidades de execução do projeto ou de uma de suas etapas, caso a sua duração exceda um exercício.
 
-**§ 1º** Entende-se como projeto em andamento, para ﬁns do previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realização física prevista até o ﬁnal do exercício de 2024 seja de, no mínimo, 25% (vinte e cinco por cento) do total programado, independentemente da execução ﬁnanceira, excluindo-se dessa regra os projetos, inclusive suas ações ou etapas, que sejam atendidos com recursos oriundos de operações de crédito ou convênios.
+**§ 1º** Entende-se como projeto em andamento, para fins do previsto neste artigo, aquela ação, inclusive uma das suas unidades de execução ou etapas de investimento programado, cuja realização física prevista até o final do exercício de 2024 seja de, no mínimo, 25% (vinte e cinco por cento) do total programado, independentemente da execução financeira, excluindo-se dessa regra os projetos, inclusive suas ações ou etapas, que sejam atendidos com recursos oriundos de operações de crédito ou convênios.
 
 **§ 2º** Os investimentos em obras públicas serão discriminados por região ou município, observada a regionalização estabelecida no Plano Plurianual.
 
@@ -221,11 +221,11 @@ com recursos do Tesouro Estadual, deverá ser compensado com a alocação de rec
 
 **Art. 17.** É vedada a inclusão, na Lei Orçamentária Anual e em seus créditos adicionais, de dotações para atender despesas com pagamento, a qualquer
 
-título, a servidor da administração pública estadual direta ou indireta por serviços de consultoria ou assistência técnica custeados com recursos provenientes de convênios ou outros instrumentos congêneres ﬁrmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
+título, a servidor da administração pública estadual direta ou indireta por serviços de consultoria ou assistência técnica custeados com recursos provenientes de convênios ou outros instrumentos congêneres firmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em que estiver eventualmente em exercício.
 
 **Parágrafo único.** Não se aplica o disposto neste artigo a pesquisadores de instituições de pesquisas e a instrutores de programas de treinamento de recursos humanos.
 
-**Art. 18.** A Lei Orçamentária e seus créditos adicionais discriminarão, em categoria de programação especíﬁca da Unidade Orçamentária competente dos Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, seus órgãos e entidades vinculadas, inclusive as empresas estatais dependentes, as dotações destinadas ao atendimento de:
+**Art. 18.** A Lei Orçamentária e seus créditos adicionais discriminarão, em categoria de programação específica da Unidade Orçamentária competente dos Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, seus órgãos e entidades vinculadas, inclusive as empresas estatais dependentes, as dotações destinadas ao atendimento de:
 
 I - despesas com a admissão de pessoal sob regime especial de contratação, nos termos do inciso IX do art. 37 da Constituição da República;
 
@@ -237,31 +237,31 @@ b) assistência pré-escolar;
 
 c) assistência médica e odontológica.
 
-III - gastos com propaganda, promoção e divulgação institucional, excetuando-se aqueles que, por razões de ﬁnanciamento ou vinculação programática, sejam alocados em projetos ou ações finalísticas próprias;
+III - gastos com propaganda, promoção e divulgação institucional, excetuando-se aqueles que, por razões de financiamento ou vinculação programática, sejam alocados em projetos ou ações finalísticas próprias;
 
 IV - sentenças judiciais transitadas em julgado constantes de precatórios judiciários.
 
-**Art. 19.** A Lei Orçamentária Anual para o exercício ﬁnanceiro de 2025 poderá ﬁxar a despesa em valor superior à receita estimada, estabelecendo meta de déﬁcit primário para o exercício de 2025 e ﬁxando, em caráter indicativo, as metas para os exercícios de 2026 e 2027, conforme demonstrado nos Anexos II e III desta
+**Art. 19.** A Lei Orçamentária Anual para o exercício financeiro de 2025 poderá fixar a despesa em valor superior à receita estimada, estabelecendo meta de déficit primário para o exercício de 2025 e fixando, em caráter indicativo, as metas para os exercícios de 2026 e 2027, conforme demonstrado nos Anexos II e III desta
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 8
 
 lei.
 
-**§ 1º** Fica o Poder Executivo autorizado a adotar medidas com vistas a eliminar o déﬁcit projetado, ao buscar redução do crescimento das despesas obrigatórias, revisão e aperfeiçoamento dos programas estaduais de benefícios tributários, bem como promover processo de revisão sistemática de gastos e avaliar oportunidades e mecanismos alternativos de financiamentos das despesas públicas.
+**§ 1º** Fica o Poder Executivo autorizado a adotar medidas com vistas a eliminar o déficit projetado, ao buscar redução do crescimento das despesas obrigatórias, revisão e aperfeiçoamento dos programas estaduais de benefícios tributários, bem como promover processo de revisão sistemática de gastos e avaliar oportunidades e mecanismos alternativos de financiamentos das despesas públicas.
 
-**§ 2º** Até a aprovação do Projeto de Lei Orçamentária pelo Poder Legislativo, os valores projetados de receita e despesa poderão ser revistos em razão de alterações na situação orçamentária e ﬁnanceira do estado ou na conjuntura econômica que impactem a deﬁnição dos parâmetros macroeconômicos utilizados em sua programação, bem como em razão de edição de normas que impactem a elaboração ou a execução da Lei Orçamentária de 2025.
+**§ 2º** Até a aprovação do Projeto de Lei Orçamentária pelo Poder Legislativo, os valores projetados de receita e despesa poderão ser revistos em razão de alterações na situação orçamentária e financeira do estado ou na conjuntura econômica que impactem a definição dos parâmetros macroeconômicos utilizados em sua programação, bem como em razão de edição de normas que impactem a elaboração ou a execução da Lei Orçamentária de 2025.
 
 **Art. 20.** No Projeto de Lei Orçamentária de 2025, somente poderão ser incluídas dotações relativas às operações de crédito contratadas, ou cujo pedido de autorização para a sua realização tenha sido encaminhado até 30 de agosto do mesmo exercício em que o referido projeto seja elaborado, ao Poder Legislativo, ressalvadas aquelas relacionadas com as operações a serem contratadas junto aos organismos multilaterais de crédito, destinadas a apoiar programas de ajustes setoriais.
 
-**Art. 21.** No Projeto de Lei Orçamentária de 2025, as receitas e as despesas serão estimadas e ﬁxadas, respectivamente, com observância das normas técnicas e legais, considerando o comportamento da arrecadação, os efeitos das alterações na legislação, da inﬂação projetada, aferida pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), outros parâmetros econômicos e circunstâncias estruturais e conjunturais capazes de afetar as projeções.
+**Art. 21.** No Projeto de Lei Orçamentária de 2025, as receitas e as despesas serão estimadas e fixadas, respectivamente, com observância das normas técnicas e legais, considerando o comportamento da arrecadação, os efeitos das alterações na legislação, da inflação projetada, aferida pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA), outros parâmetros econômicos e circunstâncias estruturais e conjunturais capazes de afetar as projeções.
 
-**Art. 22.** As despesas orçamentárias deverão, sempre que possível, ser regionalizadas, identiﬁcando sua localização, quando da elaboração da Lei Orçamentária Anual 2025, visando tornar transparente a interiorização dos gastos e reduzir as desigualdades.
+**Art. 22.** As despesas orçamentárias deverão, sempre que possível, ser regionalizadas, identificando sua localização, quando da elaboração da Lei Orçamentária Anual 2025, visando tornar transparente a interiorização dos gastos e reduzir as desigualdades.
 
-**Art. 23.** Os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas terão como parâmetros para ﬁns de elaboração de suas propostas orçamentárias, no exercício de 2025, o montante de créditos estabelecidos na Lei Orçamentária Anual de 2024 (Lei n. 1.915, de 18 de janeiro de 2024) e corrigidas pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) acumulado no período de julho/2023 a junho/2024.
+**Art. 23.** Os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas terão como parâmetros para fins de elaboração de suas propostas orçamentárias, no exercício de 2025, o montante de créditos estabelecidos na Lei Orçamentária Anual de 2024 (Lei n. 1.915, de 18 de janeiro de 2024) e corrigidas pelo Índice Nacional de Preços ao Consumidor Amplo (IPCA) acumulado no período de julho/2023 a junho/2024.
 
 **§ 1º** VETADO.
 
-**§ 2º** Para ﬁns de consolidação e encaminhamento da Proposta Orçamentária do Estado à Assembleia Legislativa, observadas as disposições desta lei, os Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas deverão:
+**§ 2º** Para fins de consolidação e encaminhamento da Proposta Orçamentária do Estado à Assembleia Legislativa, observadas as disposições desta lei, os Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas deverão:
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 9
 
@@ -269,11 +269,11 @@ I- adotar os procedimentos de elaboração dos orçamentos estabelecidos para a 
 
 II - encaminhar, por meio do Sistema Integrado de Planejamento, Contabilidade e Finanças (Fiplan), até o dia 15 de setembro de 2024, ao Órgão Central do Sistema de Planejamento o Plano Anual de Trabalho (PAT) da Unidade Orçamentária (UO).
 
-**Art. 24.** A Secretaria de Estado de Planejamento e Orçamento (Seplan), órgão central do sistema estadual de Planejamento e Orçamento, com base na estimativa da receita deﬁnida em conjunto com a Secretaria de Estado da Fazenda (Sefaz) e tendo em vista o equilíbrio ﬁscal do estado, estabelecerá o limite global máximo para a elaboração da proposta orçamentária de cada órgão ou entidade da Administração Direta e Indireta do Poder Executivo e os fundos a eles vinculados.
+**Art. 24.** A Secretaria de Estado de Planejamento e Orçamento (Seplan), órgão central do sistema estadual de Planejamento e Orçamento, com base na estimativa da receita definida em conjunto com a Secretaria de Estado da Fazenda (Sefaz) e tendo em vista o equilíbrio fiscal do estado, estabelecerá o limite global máximo para a elaboração da proposta orçamentária de cada órgão ou entidade da Administração Direta e Indireta do Poder Executivo e os fundos a eles vinculados.
 
-**Art. 25.** A alocação dos créditos orçamentários na Lei Orçamentária Anual será feita diretamente à Unidade Orçamentária (UO) responsável pela execução das ações correspondentes, ﬁcando proibida a consignação de recursos, a título de transferência, para Unidades integrantes dos orçamentos ﬁscal e da seguridade social.
+**Art. 25.** A alocação dos créditos orçamentários na Lei Orçamentária Anual será feita diretamente à Unidade Orçamentária (UO) responsável pela execução das ações correspondentes, ficando proibida a consignação de recursos, a título de transferência, para Unidades integrantes dos orçamentos fiscal e da seguridade social.
 
-**Art. 26.** A Lei Orçamentária conterá dotação global denominada Reserva de Contingência, constituída exclusivamente dos recursos do orçamento ﬁscal em montante equivalente a até 3% (três por cento) da sua receita corrente líquida, para atendimento ao disposto no inciso III do art. 5º da Lei Complementar n. 101, de 4 de maio de 2000.
+**Art. 26.** A Lei Orçamentária conterá dotação global denominada Reserva de Contingência, constituída exclusivamente dos recursos do orçamento fiscal em montante equivalente a até 3% (três por cento) da sua receita corrente líquida, para atendimento ao disposto no inciso III do art. 5º da Lei Complementar n. 101, de 4 de maio de 2000.
 
 **Art. 27.** O Projeto de Lei Orçamentária de 2025 conterá reservas específicas para atender a:
 
@@ -281,7 +281,7 @@ I - emendas parlamentares individuais, em montante correspondente ao previsto no
 
 II - emendas parlamentares coletivas de execução obrigatória, em montante correspondente ao previsto no § 6º do art. 113 da Constituição Estadual.
 
-**Art. 28.** Em cumprimento ao art. 4º, inciso I, alínea “e”, da Lei Complementar n. 101, de 4 de maio de 2000, a avaliação anual dos programas de governo ﬁnanciados com recursos do orçamento dos Poderes Executivo, Legislativo, Judiciário, do Tribunal de Contas, do Ministério Público Estadual, da Defensoria Pública e do Ministério Público de Contas, denominado Relatório da Ação Governamental, será entregue pelo chefe do Poder Executivo à Assembleia Legislativa e ao Tribunal de Contas do Estado até o dia 15 de abril do ano subsequente.
+**Art. 28.** Em cumprimento ao art. 4º, inciso I, alínea “e”, da Lei Complementar n. 101, de 4 de maio de 2000, a avaliação anual dos programas de governo financiados com recursos do orçamento dos Poderes Executivo, Legislativo, Judiciário, do Tribunal de Contas, do Ministério Público Estadual, da Defensoria Pública e do Ministério Público de Contas, denominado Relatório da Ação Governamental, será entregue pelo chefe do Poder Executivo à Assembleia Legislativa e ao Tribunal de Contas do Estado até o dia 15 de abril do ano subsequente.
 
 ###### Subseção I Das Emendas ao Projeto de Lei Orçamentária
 
@@ -311,9 +311,9 @@ b) com os dispositivos de texto do Projeto de Lei.
 
 **§ 1º** As alterações nas programações constantes das emendas parlamentares somente poderão ocorrer mediante manifestação expressa do autor, no exercício do mandato.
 
-**§ 2º** Na hipótese de o autor da emenda não se encontrar no exercício do mandato parlamentar, em caráter temporário ou deﬁnitivo, caberá à Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle da Assembleia Legislativa deliberar sobre a possibilidade de alteração das programações originais constantes das emendas individuais a que se refere o art. 113, § 3º, da Constituição Estadual, comunicando a decisão, em cada caso, ao chefe do Poder Executivo.
+**§ 2º** Na hipótese de o autor da emenda não se encontrar no exercício do mandato parlamentar, em caráter temporário ou definitivo, caberá à Comissão Mista de Orçamento, Fiscalização Financeira, Tributação e Controle da Assembleia Legislativa deliberar sobre a possibilidade de alteração das programações originais constantes das emendas individuais a que se refere o art. 113, § 3º, da Constituição Estadual, comunicando a decisão, em cada caso, ao chefe do Poder Executivo.
 
-**Art. 31.** Fica obrigatória a execução orçamentária e ﬁnanceira, de forma equitativa, da programação referente às emendas parlamentares impositivas aprovadas e dispostas na Lei Orçamentária Anual de 2025.
+**Art. 31.** Fica obrigatória a execução orçamentária e financeira, de forma equitativa, da programação referente às emendas parlamentares impositivas aprovadas e dispostas na Lei Orçamentária Anual de 2025.
 
 **Parágrafo único.** Considera-se equitativa a execução das programações de caráter obrigatório que observe critérios objetivos e imparciais e que atenda de forma igualitária e impessoal às emendas apresentadas, independentemente da autoria.
 
@@ -327,7 +327,7 @@ obrigatória nos casos de impedimentos de ordem técnica.
 
 I - a não indicação do beneficiário e do valor da emenda;
 
-II - a incompatibilidade do objeto proposto com a ﬁnalidade da ação orçamentária;
+II - a incompatibilidade do objeto proposto com a finalidade da ação orçamentária;
 
 III - a incompatibilidade entre o objeto proposto com o programa do órgão ou unidade orçamentária executora;
 
@@ -339,11 +339,11 @@ VI - a não observância do limite do valor total por parlamentar; e
 
 VII - outras razões de ordem técnica, devidamente justificadas.
 
-**§ 2º** Para ﬁns de execução das emendas parlamentares impositivas, os órgãos e entidades responsáveis pela execução das emendas deverão analisar e identiﬁcar aquelas que contenham impedimentos de ordem técnica e, com as devidas justiﬁcativas, no prazo de 30 dias após a publicação da Lei Orçamentária Anual 2025, deverão informar à Secretaria de Estado de Planejamento e Orçamento (Seplan) e ao autor da emenda para possíveis adequações técnicas.
+**§ 2º** Para fins de execução das emendas parlamentares impositivas, os órgãos e entidades responsáveis pela execução das emendas deverão analisar e identificar aquelas que contenham impedimentos de ordem técnica e, com as devidas justificativas, no prazo de 30 dias após a publicação da Lei Orçamentária Anual 2025, deverão informar à Secretaria de Estado de Planejamento e Orçamento (Seplan) e ao autor da emenda para possíveis adequações técnicas.
 
-**Art. 33.** As programações das emendas parlamentares coletivas ao Projeto de Lei Orçamentária Anual, quando versarem sobre o início de investimento com duração de mais de um exercício ﬁnanceiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda parlamentar coletiva a cada exercício, até a conclusão da obra ou empreendimento.
+**Art. 33.** As programações das emendas parlamentares coletivas ao Projeto de Lei Orçamentária Anual, quando versarem sobre o início de investimento com duração de mais de um exercício financeiro ou cuja execução já tenha sido iniciada, deverão ser objeto de emenda parlamentar coletiva a cada exercício, até a conclusão da obra ou empreendimento.
 
-**Art. 34.** As emendas parlamentares aprovadas pelo Poder Legislativo Estadual à programação das despesas constarão de anexo especíﬁco da Lei Orçamentária Anual.
+**Art. 34.** As emendas parlamentares aprovadas pelo Poder Legislativo Estadual à programação das despesas constarão de anexo específico da Lei Orçamentária Anual.
 
 **Art. 35.** As dotações destinadas ao atendimento das emendas parlamentares individuais classificadas como Transferências Especiais, nos termos do
 
@@ -353,15 +353,15 @@ I - Unidade Orçamentária 20601 – Fundo Estadual de Saúde, no caso das emend
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 12
 
-II - Unidade Orçamentária 22102 - Operações Especiais, nos demais casos de emendas individuais impositivas não classiﬁcadas no inciso I do caput deste artigo.
+II - Unidade Orçamentária 22102 - Operações Especiais, nos demais casos de emendas individuais impositivas não classificadas no inciso I do caput deste artigo.
 
 **Art. 36.** Na hipótese de emendas individuais alocadas na forma do inciso I do art. 35, a transferência dos recursos dar-se-á mediante transferência fundo a fundo, sendo creditada diretamente no respectivo Fundo Municipal de Saúde.
 
-**Art. 37.** Quando a transferência obrigatória do estado para a execução da programação das emendas parlamentares impositivas for a municípios, independerá da adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente líquida para ﬁns de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169 da Constituição da República.
+**Art. 37.** Quando a transferência obrigatória do estado para a execução da programação das emendas parlamentares impositivas for a municípios, independerá da adimplência do ente federativo destinatário e não integrará a base de cálculo da receita corrente líquida para fins de aplicação dos limites de despesa de pessoal de que trata o caput do art. 169 da Constituição da República.
 
-**Art. 38.** As liberações ﬁnanceiras referentes às emendas parlamentares individuais impositivas e emendas parlamentares coletivas impositivas, aprovadas sem impedimento de ordem técnica, deverão ocorrer no período de janeiro a agosto do exercício de 2025.
+**Art. 38.** As liberações financeiras referentes às emendas parlamentares individuais impositivas e emendas parlamentares coletivas impositivas, aprovadas sem impedimento de ordem técnica, deverão ocorrer no período de janeiro a agosto do exercício de 2025.
 
-**Art. 39.** As justiﬁcativas para a inexecução das programações orçamentárias decorrentes de emendas parlamentares impositivas serão elaboradas pelos gestores responsáveis pela respectiva execução e comporão os relatórios de prestação de contas anual dos Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas.
+**Art. 39.** As justificativas para a inexecução das programações orçamentárias decorrentes de emendas parlamentares impositivas serão elaboradas pelos gestores responsáveis pela respectiva execução e comporão os relatórios de prestação de contas anual dos Poderes Executivo, Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas.
 
 **Art. 40.** O Poder Executivo inscreverá em restos a pagar os valores dos saldos orçamentários referentes às emendas parlamentares empenhadas na forma da legislação vigente.
 
@@ -371,7 +371,7 @@ II - Unidade Orçamentária 22102 - Operações Especiais, nos demais casos de e
 
 I - início de construção, ampliação, reforma, aquisição e locações ou arrendamentos de imóveis residenciais;
 
-II - aquisição de mobiliário e equipamento para unidades residenciais de representação funcional, exceto para as ocupadas pelo governador e pelo vice- governador do estado, e dos titulares dos demais Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
+II - aquisição de mobiliário e equipamento para unidades residenciais de representação funcional, exceto para as ocupadas pelo governador e pelo vice-governador do estado, e dos titulares dos demais Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
 
 III - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar, bem como as entidades de utilidade pública estadual com finalidade voltada ao amparo dos trabalhadores da defesa social;
 
@@ -383,7 +383,7 @@ V - celebração, renovação e prorrogação do contrato de locação e arrenda
 
 **Art. 42.** Nas programações da despesa, não poderão ser:
 
-I - ﬁxadas despesas sem que estejam deﬁnidas as respectivas fontes de recursos e legalmente constituídas as unidades executoras;
+I - fixadas despesas sem que estejam definidas as respectivas fontes de recursos e legalmente constituídas as unidades executoras;
 
 II - incluídos projetos com a mesma finalidade em mais de uma Unidade Orçamentária.
 
@@ -393,17 +393,17 @@ I - projetos em fase de execução terão precedência sobre novos projetos;
 
 II - não poderão ser programados projetos:
 
-a) que não tenham viabilidade técnica, econômica e ﬁnanceira previamente comprovada;
+a) que não tenham viabilidade técnica, econômica e financeira previamente comprovada;
 
 b) à custa de anulação de dotações destinadas a projetos em andamento.
 
-**Art. 44.** A criação, a expansão ou o aperfeiçoamento de ação governamental que acarrete aumento da despesa ﬁcam condicionados ao que estabelecem os arts. 15, 16 e 17 da Lei Complementar n. 101, de 4 de maio de 2000.
+**Art. 44.** A criação, a expansão ou o aperfeiçoamento de ação governamental que acarrete aumento da despesa ficam condicionados ao que estabelecem os arts. 15, 16 e 17 da Lei Complementar n. 101, de 4 de maio de 2000.
 
-**Art. 45.** Os recursos para compor a contrapartida estadual de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas ﬁnanceiros das respectivas operações, não poderão ter destinação diversa das referidas ﬁnalidades, exceto se por meio da abertura de créditos adicionais com autorização específica.
+**Art. 45.** Os recursos para compor a contrapartida estadual de empréstimos internos e externos e para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se por meio da abertura de créditos adicionais com autorização específica.
 
-**Art. 46.** São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suﬁciente disponibilidade de dotação orçamentária.
+**Art. 46.** São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentária ﬁnanceira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentária financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 14
 
@@ -435,87 +435,87 @@ II - número do precatório;
 
 III - data da expedição do precatório;
 
-IV - nome do beneﬁciário e o número de sua inscrição no Cadastro de Pessoas Físicas (CPF) ou Cadastro Nacional de Pessoas Jurídicas (CNPJ) do Ministério da Fazenda;
+IV - nome do beneficiário e o número de sua inscrição no Cadastro de Pessoas Físicas (CPF) ou Cadastro Nacional de Pessoas Jurídicas (CNPJ) do Ministério da Fazenda;
 
 V - valor do precatório a ser pago.
 
-**§ 1º** Os órgãos e entidades devedores referidos no caput deste artigo comunicarão à Secretaria de Estado de Planejamento e Orçamento, no prazo máximo de 5 (cinco) dias, contados do recebimento da relação dos débitos eventuais, divergências veriﬁcadas entre a relação e os processos que originaram os precatórios recebidos.
+**§ 1º** Os órgãos e entidades devedores referidos no caput deste artigo comunicarão à Secretaria de Estado de Planejamento e Orçamento, no prazo máximo de 5 (cinco) dias, contados do recebimento da relação dos débitos eventuais, divergências verificadas entre a relação e os processos que originaram os precatórios recebidos.
 
 **§ 2º** A falta de comunicação a que se refere o § 1º pressupõe a inexistência de divergências entre a relação recebida e os processos que originaram os precatórios, sendo a omissão, quando existir divergência, de responsabilidade solidária do órgão ou da entidade devedora e de seu titular ou dirigente.
 
-**§ 3º** Os precatórios judiciários que foram incluídos durante a execução do orçamento, porém não liquidados, integram a dívida consolidada para ﬁns de aplicação dos limites.
+**§ 3º** Os precatórios judiciários que foram incluídos durante a execução do orçamento, porém não liquidados, integram a dívida consolidada para fins de aplicação dos limites.
 
 ###### Subseção IV Das Transferências para o Setor Público
 
-**Art. 50.** As transferências voluntárias de recursos correntes ou de capital do estado, consignadas na Lei Orçamentária e seus créditos adicionais para os municípios, a título de cooperação, auxílio ou assistência ﬁnanceira, dependerão da comprovação, por parte da Unidade beneﬁciada, no ato da assinatura do instrumento original, de que se encontra em conformidade com o disposto no art. 25 da Lei Complementar n. 101, de 4 de maio de 2000, do art. 184 da Lei n. 14.133, de 1º de abril de 2021, e nas demais disposições regulamentares aplicáveis.
+**Art. 50.** As transferências voluntárias de recursos correntes ou de capital do estado, consignadas na Lei Orçamentária e seus créditos adicionais para os municípios, a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação, por parte da Unidade beneficiada, no ato da assinatura do instrumento original, de que se encontra em conformidade com o disposto no art. 25 da Lei Complementar n. 101, de 4 de maio de 2000, do art. 184 da Lei n. 14.133, de 1º de abril de 2021, e nas demais disposições regulamentares aplicáveis.
 
-**§ 1º** Sem prejuízo dos requisitos previstos na Lei Complementar n. 101, 4 de maio de 2000, os entes beneﬁciados pelas transferências de que trata o caput deste artigo deverão observar as normas relativas à aquisição de bens e à contratação de serviços e obras.
+**§ 1º** Sem prejuízo dos requisitos previstos na Lei Complementar n. 101, 4 de maio de 2000, os entes beneficiados pelas transferências de que trata o caput deste artigo deverão observar as normas relativas à aquisição de bens e à contratação de serviços e obras.
 
 **§ 2º** O ente municipal deverá comprovar a existência de previsão na Lei Orçamentária da contrapartida para recebimento de transferência voluntária do estado.
 
-**§ 3º** A contrapartida do município deverá ser exclusivamente ﬁnanceira e será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, tendo como limite mínimo 2% (dois por cento) do valor total a ser pactuado.
+**§ 3º** A contrapartida do município deverá ser exclusivamente financeira e será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, tendo como limite mínimo 2% (dois por cento) do valor total a ser pactuado.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 16
 
-**Art. 51.** O ato de entrega dos recursos a outro ente federativo a título de transferência voluntária é caracterizado no momento da assinatura do convênio ou instrumento congênere e dos aditamentos que impliquem aumento dos valores a serem transferidos, e não se confunde com as efetivas liberações ﬁnanceiras, que devem obedecer ao respectivo cronograma de desembolso.
+**Art. 51.** O ato de entrega dos recursos a outro ente federativo a título de transferência voluntária é caracterizado no momento da assinatura do convênio ou instrumento congênere e dos aditamentos que impliquem aumento dos valores a serem transferidos, e não se confunde com as efetivas liberações financeiras, que devem obedecer ao respectivo cronograma de desembolso.
 
 **§ 1º** A regularidade do ente federativo beneficiário deverá ser verificada quando da assinatura dos instrumentos a que se refere o caput deste artigo.
 
 **§ 2º** Caberá ao órgão ou entidade concedente da transferência dos recursos:
 
-I - veriﬁcar a implementação das condições previstas neste artigo, mediante a apresentação pelo município, de declaração que ateste o cumprimento dessas disposições, acompanhada dos balanços contábeis de 2024, da Lei Orçamentária de 2025 e dos correspondentes documentos comprobatórios;
+I - verificar a implementação das condições previstas neste artigo, mediante a apresentação pelo município, de declaração que ateste o cumprimento dessas disposições, acompanhada dos balanços contábeis de 2024, da Lei Orçamentária de 2025 e dos correspondentes documentos comprobatórios;
 
 II - proceder, quando necessário, ao bloqueio das dotações pertinentes, bem como ao empenho e registros contábeis correspondentes no Fiplan;
 
 III - acompanhar e controlar a execução das ações desenvolvidas com os recursos transferidos.
 
-**§ 3º** São vedadas as transferências voluntárias de recursos dos orçamentos do Estado, inclusive sob a forma de mútuo, para os municípios, a ﬁm de custear pagamento de servidores municipais, ativos e inativos e de pensionistas, nos termos do inciso X do art. 167 da Constituição da República.
+**§ 3º** São vedadas as transferências voluntárias de recursos dos orçamentos do Estado, inclusive sob a forma de mútuo, para os municípios, a fim de custear pagamento de servidores municipais, ativos e inativos e de pensionistas, nos termos do inciso X do art. 167 da Constituição da República.
 
-**§ 4º** A emissão de nota de empenho, a realização das transferências de recursos e a assinatura dos instrumentos a que se refere o caput deste artigo, bem como a doação de bens, materiais e insumos, não dependerão da situação de adimplência do município de até 50.000 (cinquenta mil) habitantes, identiﬁcada em cadastros ou sistemas de informações financeiras, contábeis e fiscais.
+**§ 4º** A emissão de nota de empenho, a realização das transferências de recursos e a assinatura dos instrumentos a que se refere o caput deste artigo, bem como a doação de bens, materiais e insumos, não dependerão da situação de adimplência do município de até 50.000 (cinquenta mil) habitantes, identificada em cadastros ou sistemas de informações financeiras, contábeis e fiscais.
 
 **Art. 52.** As transferências voluntárias ou decorrentes de programação incluída na Lei Orçamentária de 2025 por emendas parlamentares poderão ser destinadas para pagamentos relativos à elaboração de estudos de viabilidade técnica, econômica e ambiental, anteprojetos, projetos básicos e executivos, além das despesas necessárias ao licenciamento ambiental, limitado a 5% (cinco por cento) do valor global das transferências.
 
 ###### Subseção V Das Transferências para o Setor Privado
 
-**Art. 53.** A destinação de recursos orçamentários às entidades privadas sem ﬁns lucrativos a título de subvenções sociais, contribuições ou auxílios, que estejam consignados na Lei Orçamentária e em seus créditos adicionais, deverá observar a Lei Federal n. 13.019, de 31 de julho de 2014 e suas alterações,
+**Art. 53.** A destinação de recursos orçamentários às entidades privadas sem fins lucrativos a título de subvenções sociais, contribuições ou auxílios, que estejam consignados na Lei Orçamentária e em seus créditos adicionais, deverá observar a Lei Federal n. 13.019, de 31 de julho de 2014 e suas alterações,
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 17
 
 regulamentada pelo Decreto Estadual n. 32.112 de 26 de abril de 2022, que dispõe sobre o regime jurídico das parcerias entre a administração pública e as Organizações da Sociedade Civil.
 
-**Parágrafo único.** Para ﬁns do disposto no caput deste artigo, entende- se por:
+**Parágrafo único.** Para fins do disposto no caput deste artigo, entende-se por:
 
-I - subvenções sociais: nos termos do art. 16 da Lei n. 4.320, de 1964, atenderá as entidades privadas sem ﬁns lucrativos que exerçam atividades de natureza continuada nas áreas de assistência social, saúde ou educação, observado o disposto no artigo 26 da Lei Complementar Federal n. 101, de 2000;
+I - subvenções sociais: nos termos do art. 16 da Lei n. 4.320, de 1964, atenderá as entidades privadas sem fins lucrativos que exerçam atividades de natureza continuada nas áreas de assistência social, saúde ou educação, observado o disposto no artigo 26 da Lei Complementar Federal n. 101, de 2000;
 
-II - contribuições: transferências a entidades sem ﬁns lucrativos que não atuem nas áreas de que trata o inciso I do parágrafo único deste artigo, às quais não corresponda contraprestação direta em bens e serviços e não sejam reembolsáveis pelo recebedor, inclusive aquelas destinadas a atender despesas de manutenção de outras entidades de direito público ou privado, observado o disposto na legislação vigente;
+II - contribuições: transferências a entidades sem fins lucrativos que não atuem nas áreas de que trata o inciso I do parágrafo único deste artigo, às quais não corresponda contraprestação direta em bens e serviços e não sejam reembolsáveis pelo recebedor, inclusive aquelas destinadas a atender despesas de manutenção de outras entidades de direito público ou privado, observado o disposto na legislação vigente;
 
 III - auxílios: despesas orçamentárias previstas no § 6º do art. 12 da
 
-Lei n. 4.320, de 17 de março de 1964, destinadas a atender investimentos e inversões ﬁnanceiras, somente podendo ser realizada para entidades privadas sem fins lucrativos que prestem atendimento direto ao público.
+Lei n. 4.320, de 17 de março de 1964, destinadas a atender investimentos e inversões financeiras, somente podendo ser realizada para entidades privadas sem fins lucrativos que prestem atendimento direto ao público.
 
 **Art. 54.** As Organizações da Sociedade Civil, nos termos do disposto no inciso II do art. 2º do Decreto Estadual n. 32.112 de 26 de abril de 2022 poderão receber recursos oriundos de transferências previstas na Lei n. 4.320, de 1964, por meio dos seguintes instrumentos:
 
 I - termo de fomento ou de colaboração.
 
-**§ 1º** Não será exigida contrapartida ﬁnanceira da Organização da Sociedade Civil como requisito para as transferências previstas neste artigo.
+**§ 1º** Não será exigida contrapartida financeira da Organização da Sociedade Civil como requisito para as transferências previstas neste artigo.
 
-**§ 2º** É facultada a exigência justiﬁcada de contrapartida em bens e serviços, observado o disposto no §1º do art. 35 da Lei n. 13.019, de 31 de julho de 2014, cuja expressão monetária será identiﬁcada no termo de fomento ou de colaboração, não podendo ser exigido o depósito do valor correspondente.
+**§ 2º** É facultada a exigência justificada de contrapartida em bens e serviços, observado o disposto no §1º do art. 35 da Lei n. 13.019, de 31 de julho de 2014, cuja expressão monetária será identificada no termo de fomento ou de colaboração, não podendo ser exigido o depósito do valor correspondente.
 
-**§ 3º** A destinação de recursos à entidade privada não será permitida nos casos em que o agente político dos Poderes Executivo, Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, tanto quanto dirigente de órgão ou entidade da Administração pública, de qualquer esfera governamental, ou seu cônjuge ou companheiro, bem como parente em linha reta, colateral ou por aﬁnidade, até o segundo grau, seja integrante de seu quadro dirigente, ressalvados os casos em que a nomeação decorra de previsão legal.
+**§ 3º** A destinação de recursos à entidade privada não será permitida nos casos em que o agente político dos Poderes Executivo, Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, tanto quanto dirigente de órgão ou entidade da Administração pública, de qualquer esfera governamental, ou seu cônjuge ou companheiro, bem como parente em linha reta, colateral ou por afinidade, até o segundo grau, seja integrante de seu quadro dirigente, ressalvados os casos em que a nomeação decorra de previsão legal.
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 18
 
-**Art. 55.** É facultado ao estado ﬁrmar instrumentos de cooperação com órgãos e entidades públicas e com entidades privadas, com ou sem transferência de recursos, visando ao incentivo do desenvolvimento cientíﬁco, da pesquisa, da capacitação cientíﬁca e tecnológica e da inovação, nos termos dos arts. 218 a 219-B da Constituição da República.
+**Art. 55.** É facultado ao estado firmar instrumentos de cooperação com órgãos e entidades públicas e com entidades privadas, com ou sem transferência de recursos, visando ao incentivo do desenvolvimento científico, da pesquisa, da capacitação científica e tecnológica e da inovação, nos termos dos arts. 218 a 219-B da Constituição da República.
 
 ##### Seção II Das Diretrizes dos Orçamentos Fiscal e da Seguridade Social
 
-**Art. 56.** Os orçamentos ﬁscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Tribunal de Contas, do Ministério Público do Estado, da Defensoria Pública e do Ministério Público de Contas, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como das empresas públicas, das sociedades de economia mista e das demais entidades em que o estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
+**Art. 56.** Os orçamentos fiscal e da seguridade social compreenderão as receitas e as despesas dos Poderes, do Tribunal de Contas, do Ministério Público do Estado, da Defensoria Pública e do Ministério Público de Contas, seus órgãos, fundos, autarquias e fundações, instituídas e mantidas pelo Poder Público, bem como das empresas públicas, das sociedades de economia mista e das demais entidades em que o estado, direta ou indiretamente, detenha a maioria do capital social, com direito a voto, e que dele recebam recursos do Tesouro Estadual.
 
-**§ 1º** Para ﬁns desta lei e nos termos do art. 2º, inciso III, da Lei Complementar n. 101, de 4 de maio de 2000, serão consideradas empresas estatais dependentes as empresas controladas referidas no caput deste artigo, cujos recursos recebidos do Tesouro Estadual sejam destinados ao pagamento de despesas com pessoal ou de custeio em geral ou de capital, devendo a respectiva execução orçamentária e ﬁnanceira do total das receitas e despesas ser registrada no Sistema Integrado de Planejamento, Contabilidade e Finanças (Fiplan).
+**§ 1º** Para fins desta lei e nos termos do art. 2º, inciso III, da Lei Complementar n. 101, de 4 de maio de 2000, serão consideradas empresas estatais dependentes as empresas controladas referidas no caput deste artigo, cujos recursos recebidos do Tesouro Estadual sejam destinados ao pagamento de despesas com pessoal ou de custeio em geral ou de capital, devendo a respectiva execução orçamentária e financeira do total das receitas e despesas ser registrada no Sistema Integrado de Planejamento, Contabilidade e Finanças (Fiplan).
 
-**§ 2º** A proposta do orçamento ﬁscal incluirá os recursos necessários à aplicação mínima na manutenção e desenvolvimento do ensino, para cumprimento do disposto no art. 212 da Constituição da República.
+**§ 2º** A proposta do orçamento fiscal incluirá os recursos necessários à aplicação mínima na manutenção e desenvolvimento do ensino, para cumprimento do disposto no art. 212 da Constituição da República.
 
-**Art. 57.** O orçamento da seguridade social abrangerá os recursos e dotações destinadas aos órgãos e entidades da Administração Direta e Indireta do estado, inclusive seus fundos e fundações, para atender às ações de saúde, previdência e assistência social, compreendendo inclusive aquelas relativas à concessão de benefícios previdenciários aos segurados dos Poderes do estado, seus órgãos e entidades da Administração Direta e Indireta, que serão consignadas ao fundo previdenciário dos servidores admitidos a partir da publicação da Lei Complementar n. 79, de 18 de outubro de 2004, e ao fundo ﬁnanceiro dos servidores admitidos até a data da publicação da referida lei, vinculados ao Instituto de Previdência dos Servidores Públicos do Estado de Roraima (Iper), integrante do Orçamento da Seguridade Social.
+**Art. 57.** O orçamento da seguridade social abrangerá os recursos e dotações destinadas aos órgãos e entidades da Administração Direta e Indireta do estado, inclusive seus fundos e fundações, para atender às ações de saúde, previdência e assistência social, compreendendo inclusive aquelas relativas à concessão de benefícios previdenciários aos segurados dos Poderes do estado, seus órgãos e entidades da Administração Direta e Indireta, que serão consignadas ao fundo previdenciário dos servidores admitidos a partir da publicação da Lei Complementar n. 79, de 18 de outubro de 2004, e ao fundo financeiro dos servidores admitidos até a data da publicação da referida lei, vinculados ao Instituto de Previdência dos Servidores Públicos do Estado de Roraima (Iper), integrante do Orçamento da Seguridade Social.
 
 **Parágrafo único.** A proposta do orçamento da seguridade social contemplará recursos necessários à aplicação mínima para atender às despesas anuais com o Sistema Estadual de Saúde, conforme estabelecem o art. 198, § 3º, inciso I, da Constituição da República e o art. 6º da Lei Complementar n. 141, de 13 de janeiro de 2012.
 
@@ -531,29 +531,29 @@ I - participação acionária;
 
 II - pagamento pelo fornecimento de bens e pela prestação de serviços;
 
-III - integração de recursos ﬁnanceiros a fundo de investimento gerido por Agência Financeira Oficial de Fomento.
+III - integração de recursos financeiros a fundo de investimento gerido por Agência Financeira Oficial de Fomento.
 
-**§ 1º** O orçamento de investimento detalhará, por empresa, as fontes de ﬁnanciamento, de modo a evidenciar a origem dos recursos e a despesa, segundo a classiﬁcação funcional, as categorias programáticas até seu menor nível, a categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
+**§ 1º** O orçamento de investimento detalhará, por empresa, as fontes de financiamento, de modo a evidenciar a origem dos recursos e a despesa, segundo a classificação funcional, as categorias programáticas até seu menor nível, a categoria econômica e o grupo de despesa, nos quais serão aplicados os recursos.
 
-**§ 2º** As empresas estatais, cuja receita e despesa constem integralmente no orçamento ﬁscal, de acordo com o disposto nesta lei, não comporão o orçamento de que trata este artigo.
+**§ 2º** As empresas estatais, cuja receita e despesa constem integralmente no orçamento fiscal, de acordo com o disposto nesta lei, não comporão o orçamento de que trata este artigo.
 
-**Art. 59.** As empresas integrantes do orçamento de investimento, para ﬁns de prestação de contas, respeitarão, no que couber, as normas gerais estabelecidas na Lei n. 4.320, de 17 de março de 1964, e na Lei n. 6.404, de 15 de dezembro de 1976.
+**Art. 59.** As empresas integrantes do orçamento de investimento, para fins de prestação de contas, respeitarão, no que couber, as normas gerais estabelecidas na Lei n. 4.320, de 17 de março de 1964, e na Lei n. 6.404, de 15 de dezembro de 1976.
 
 ##### Seção IV Das disposições sobre a Programação e Execução Orçamentária e Financeira e sua Limitação
 
-**Art. 60.** O Poder Executivo deverá elaborar e publicar, até 30 (trinta) dias após a publicação da Lei Orçamentária de 2025, a programação ﬁnanceira e o cronograma mensal de desembolso, contemplando os limites, por órgão, nos termos do art. 8º da Lei Complementar n. 101, de 4 de maio de 2000.
+**Art. 60.** O Poder Executivo deverá elaborar e publicar, até 30 (trinta) dias após a publicação da Lei Orçamentária de 2025, a programação financeira e o cronograma mensal de desembolso, contemplando os limites, por órgão, nos termos do art. 8º da Lei Complementar n. 101, de 4 de maio de 2000.
 
 **Parágrafo único.** O Poder Executivo, no ato de que trata este artigo, publicará, ainda, as metas bimestrais de realização de receitas, desdobradas por categoria econômica e fontes.
 
-**Art. 61.** Se veriﬁcado, ao ﬁnal de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas do Estado promoverão, por ato próprio e nos montantes necessários, nos trinta dias subsequentes, limitação de empenho e movimentação ﬁnanceira, de forma proporcional à queda de arrecadação estimada.
+**Art. 61.** Se verificado, ao final de um bimestre, que a realização da receita poderá não comportar o cumprimento das metas de resultado primário ou nominal estabelecidas no Anexo de Metas Fiscais, os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas do Estado promoverão, por ato próprio e nos montantes necessários, nos trinta dias subsequentes, limitação de empenho e movimentação financeira, de forma proporcional à queda de arrecadação estimada.
 
-**§ 1º** Na hipótese prevista no caput deste artigo, o Poder Executivo comunicará aos demais Poderes e Órgãos o montante que corresponder a cada um na limitação de empenho e movimentação ﬁnanceira, acompanhado de memória de
+**§ 1º** Na hipótese prevista no caput deste artigo, o Poder Executivo comunicará aos demais Poderes e Órgãos o montante que corresponder a cada um na limitação de empenho e movimentação financeira, acompanhado de memória de
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 20
 
 cálculo e da justificação do ato, explicitando os riscos fiscais envolvidos.
 
-**§ 2º** Os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas publicarão ato estabelecendo os montantes que, calculados na forma deﬁnida no caput deste artigo, caberão aos respectivos órgãos na limitação de empenho e de movimentação ﬁnanceira, discriminados por ação orçamentária.
+**§ 2º** Os Poderes, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas publicarão ato estabelecendo os montantes que, calculados na forma definida no caput deste artigo, caberão aos respectivos órgãos na limitação de empenho e de movimentação financeira, discriminados por ação orçamentária.
 
 **§ 3º** Caso ocorra a recuperação da receita prevista, total ou parcialmente, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
@@ -563,15 +563,15 @@ cálculo e da justificação do ato, explicitando os riscos fiscais envolvidos.
 
 **Art. 63.** Fica o Poder Executivo autorizado, por meio de portaria do secretário de Estado de Planejamento e Orçamento, a realizar as seguintes alterações:
 
-I - as inclusões ou modiﬁcações de fontes de recursos na Lei Orçamentária, desde que observadas os limites legais e constitucionais;
+I - as inclusões ou modificações de fontes de recursos na Lei Orçamentária, desde que observadas os limites legais e constitucionais;
 
 II - os identificadores de uso;
 
 III - as esferas orçamentárias;
 
-IV - as denominações das classiﬁcações orçamentárias, desde que constatado erro de ordem técnica ou legal; e
+IV - as denominações das classificações orçamentárias, desde que constatado erro de ordem técnica ou legal; e
 
-V - ajustes na codiﬁcação orçamentária, decorrentes da necessidade de adequação à classiﬁcação vigente, desde que não impliquem mudança de valores e de finalidade da programação.
+V - ajustes na codificação orçamentária, decorrentes da necessidade de adequação à classificação vigente, desde que não impliquem mudança de valores e de finalidade da programação.
 
 **Parágrafo único.** As alterações a que se refere este artigo também poderão ocorrer quando da abertura de créditos suplementares autorizados na Lei Orçamentária.
 
@@ -583,7 +583,7 @@ títulos, descritores, metas e objetivos, detalhamento por esfera orçamentária
 
 **Art. 65.** O chefe do Poder Executivo poderá delegar, total ou parcialmente, ao secretário de Estado de Planejamento e Orçamento, as alterações orçamentárias referentes à transposição, o remanejamento ou à transferência de recursos a que se refere o § 5º do art. 167 da Constituição da República, vedada a subdelegação.
 
-**Art. 66.** Para ﬁns de transposição, remanejamento ou transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, ﬁca autorizada a abertura de elementos de despesa à Lei Orçamentária Anual quando se fizer necessário.
+**Art. 66.** Para fins de transposição, remanejamento ou transferência de recursos de uma categoria de programação para outra, ou de um órgão para outro, fica autorizada a abertura de elementos de despesa à Lei Orçamentária Anual quando se fizer necessário.
 
 ###### Subseção II Dos Créditos Adicionais
 
@@ -591,7 +591,7 @@ títulos, descritores, metas e objetivos, detalhamento por esfera orçamentária
 
 **§ 1º** Acompanharão os projetos de lei relativos a créditos adicionais exposições de motivos que os justifiquem.
 
-**§ 2º** Cada projeto de lei deverá restringir-se a um único tipo de crédito adicional, conforme deﬁnido no art. 41, incisos I e II, da Lei n. 4.320, de 17 de março de 1964.
+**§ 2º** Cada projeto de lei deverá restringir-se a um único tipo de crédito adicional, conforme definido no art. 41, incisos I e II, da Lei n. 4.320, de 17 de março de 1964.
 
 **§ 3º** Os créditos adicionais aprovados pela Assembleia Legislativa serão abertos por decreto governamental.
 
@@ -599,7 +599,7 @@ títulos, descritores, metas e objetivos, detalhamento por esfera orçamentária
 
 decreto governamental.
 
-**Art. 69.** A Lei Orçamentária Anual poderá conter autorização para abertura de créditos suplementares, com a ﬁnalidade de atender à insuﬁciência de dotações orçamentárias.
+**Art. 69.** A Lei Orçamentária Anual poderá conter autorização para abertura de créditos suplementares, com a finalidade de atender à insuficiência de dotações orçamentárias.
 
 **§ 1º** VETADO.
 
@@ -619,15 +619,15 @@ Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da De
 
 **Art. 71.** Ficam autorizadas a revisão geral das remunerações, subsídios, proventos e pensões dos servidores ativos, inativos e pensionistas dos Poderes Executivo, Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, cujo índice será definido em lei específica, observado o prescrito no art. 70 desta lei.
 
-**Art. 72.** Para ﬁns de atendimento ao disposto no art. 169, § 1º, inciso II, da Constituição da República, as concessões de quaisquer vantagens, progressões, promoções e enquadramentos; a criação de cargos, empregos e funções; as alterações de estruturas de carreiras que impliquem aumento de despesa; os aumentos de remuneração; bem como as admissões ou contratações de pessoal, a qualquer título, pelos órgãos e entidades da Administração Direta ou Indireta, inclusive fundações instituídas e mantidas pelo Poder Executivo, observadas as demais normas aplicáveis e o disposto na Lei Complementar Federal n. 101, de 4 de maio de 2000, somente serão efetivados se:
+**Art. 72.** Para fins de atendimento ao disposto no art. 169, § 1º, inciso II, da Constituição da República, as concessões de quaisquer vantagens, progressões, promoções e enquadramentos; a criação de cargos, empregos e funções; as alterações de estruturas de carreiras que impliquem aumento de despesa; os aumentos de remuneração; bem como as admissões ou contratações de pessoal, a qualquer título, pelos órgãos e entidades da Administração Direta ou Indireta, inclusive fundações instituídas e mantidas pelo Poder Executivo, observadas as demais normas aplicáveis e o disposto na Lei Complementar Federal n. 101, de 4 de maio de 2000, somente serão efetivados se:
 
 I - estiverem em conformidade com o disposto nesta lei;
 
-II - houver dotação orçamentária suﬁciente para atender às despesas correspondentes à medida no referido exercício financeiro.
+II - houver dotação orçamentária suficiente para atender às despesas correspondentes à medida no referido exercício financeiro.
 
 **Parágrafo único.** Os projetos de lei de que trata este artigo não poderão conter dispositivos com efeitos em exercícios financeiros retroativos.
 
-**Art. 73.** As despesas decorrentes de contratos de terceirização de mão de obra que se referem à substituição de servidores e empregados, de acordo com o § 1º do art. 18 da Lei Complementar n. 101, de 4 de maio de 2000, e aquelas referentes a ressarcimento de despesa de pessoal requisitado, serão classiﬁcadas em dotação especíﬁca e computadas no cálculo do limite da despesa total com pessoal.
+**Art. 73.** As despesas decorrentes de contratos de terceirização de mão de obra que se referem à substituição de servidores e empregados, de acordo com o § 1º do art. 18 da Lei Complementar n. 101, de 4 de maio de 2000, e aquelas referentes a ressarcimento de despesa de pessoal requisitado, serão classificadas em dotação específica e computadas no cálculo do limite da despesa total com pessoal.
 
 **§ 1º** Não se considera como substituição de servidores e empregados públicos, para efeito do caput deste artigo, os contratos de terceirização que tenham por objeto a execução indireta de atividades que, não representando relação direta de emprego, preencham simultaneamente as seguintes condições:
 
@@ -637,25 +637,25 @@ I - sejam acessórias, instrumentais ou complementares aos assuntos que constitu
 
 II - não sejam inerentes às categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em contrário, ou quando se tratar de cargo ou categoria em extinção.
 
-**§ 2º** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão de obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais especíﬁcas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
+**§ 2º** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão de obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
 
 **Art. 74.** Nos termos do art. 30 da Lei n. 499, de 1º de julho de 2005, à Secretaria de Estado da Gestão Estratégica e Administração (Segad) , como órgão central do Sistema de Recursos Humanos, de Recursos Logísticos e Modernização Administrativa, compete gerar as informações relativas à política de pessoal e de recursos humanos da Administração Direta e Indireta do Poder Executivo estadual necessárias à elaboração dos instrumentos de planejamento e das leis a que se refere o art. 165 da Constituição da República.
 
 **§ 1º** A Secretaria de Estado da Gestão Estratégica e Administração (Segad) deverá manter controle mensal de despesa com pessoal dos órgãos e entidades da Administração Direta e Indireta do Poder Executivo estadual.
 
-**§ 2º** Para ﬁns do disposto no parágrafo anterior, os órgãos e entidades da Administração Direta e Indireta do Poder Executivo deverão encaminhar mensalmente à Secretaria de Estado da Gestão Estratégica e Administração (Segad) informações relativas à sua despesa de pessoal, destacando especiﬁcamente a eventual ocorrência de alterações normativas ou de atos administrativos que impactem a despesa de pessoal no exercício corrente ou nos exercícios subsequentes.
+**§ 2º** Para fins do disposto no parágrafo anterior, os órgãos e entidades da Administração Direta e Indireta do Poder Executivo deverão encaminhar mensalmente à Secretaria de Estado da Gestão Estratégica e Administração (Segad) informações relativas à sua despesa de pessoal, destacando especificamente a eventual ocorrência de alterações normativas ou de atos administrativos que impactem a despesa de pessoal no exercício corrente ou nos exercícios subsequentes.
 
-**§ 3º** As minutas de projeto de lei, os atos de gestão e as decisões judiciais, que, de forma coletiva, acarretem aumento da despesa de pessoal, deverão ser analisados pela Secretaria de Estado da Gestão Estratégica e Administração (Segad), para ﬁns de veriﬁcação da adequação da matéria e estimativa do seu impacto financeiro.
+**§ 3º** As minutas de projeto de lei, os atos de gestão e as decisões judiciais, que, de forma coletiva, acarretem aumento da despesa de pessoal, deverão ser analisados pela Secretaria de Estado da Gestão Estratégica e Administração (Segad), para fins de verificação da adequação da matéria e estimativa do seu impacto financeiro.
 
 #### CAPÍTULO VI DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
-**Art. 75.** A concessão de crédito, mediante ﬁnanciamento e prestação de garantias, ﬁanças ou avais, por Agência Financeira Oﬁcial de Fomento do Estado, além da sua compatibilização com as diretrizes do Plano Plurianual, observará as seguintes linhas de aplicações:
+**Art. 75.** A concessão de crédito, mediante financiamento e prestação de garantias, fianças ou avais, por Agência Financeira Oficial de Fomento do Estado, além da sua compatibilização com as diretrizes do Plano Plurianual, observará as seguintes linhas de aplicações:
 
 Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / pg. 24
 
 I - fomento ao microcrédito, para pessoas físicas e/ou pessoas jurídicas, mediante a ampliação da oferta de crédito produtivo, possibilitando a manutenção e ampliação das alternativas de trabalho para a população com dificuldade de acesso a créditos junto a instituições financeiras;
 
-II - fomento às microempresas e empresas de pequeno e médio porte com capital de giro, estimulando a criação de empregos e a adesão ao Regime Simpliﬁcado de Apuração e Pagamento do Imposto sobre Circulação de Mercadorias e Serviços (ICMS);
+II - fomento às microempresas e empresas de pequeno e médio porte com capital de giro, estimulando a criação de empregos e a adesão ao Regime Simplificado de Apuração e Pagamento do Imposto sobre Circulação de Mercadorias e Serviços (ICMS);
 
 III - fomento à economia solidária para inclusão socioprodutiva por meio de ações integradas, agregando esforços e recursos para a organização e criação de empreendimentos solidários, visando promover o desenvolvimento econômico e social do estado;
 
@@ -663,9 +663,9 @@ IV - fomento a programas e projetos que visem a estimular, em padrões competiti
 
 V - fomento à atividade de turismo local, com valorização de artesãos, bem como às atividades econômicas sustentáveis, com papel relevante na geração de empregos e divisas, proporcionando a inclusão social;
 
-VI - fortalecimento da agricultura familiar e agricultura familiar indígena, por meio do ﬁnanciamento das atividades agropecuárias e outras exploradas pelo emprego direto da força de trabalho do produtor rural e da sua família;
+VI - fortalecimento da agricultura familiar e agricultura familiar indígena, por meio do financiamento das atividades agropecuárias e outras exploradas pelo emprego direto da força de trabalho do produtor rural e da sua família;
 
-VII - apoio à fruticultura roraimense, mediante ﬁnanciamento de investimentos relacionados com a implantação ou melhoramento das espécies de frutas;
+VII - apoio à fruticultura roraimense, mediante financiamento de investimentos relacionados com a implantação ou melhoramento das espécies de frutas;
 
 VIII - apoio a projetos de implantação, expansão, modernização ou relocalização de empresas, inclusive a aquisição de máquinas e equipamentos novos, de fabricação nacional e capital de giro associado;
 
@@ -681,7 +681,7 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / p
 
 I - adaptação e ajustamentos da legislação tributária às alterações da correspondente legislação federal e demais recomendações oriundas da União;
 
-II - revisões e simpliﬁcações da legislação tributária e das contribuições sociais da sua competência;
+II - revisões e simplificações da legislação tributária e das contribuições sociais da sua competência;
 
 III - aperfeiçoamento dos instrumentos de proteção dos créditos tributários;
 
@@ -689,7 +689,7 @@ IV - geração de receita própria pelas entidades da Administração Indireta, 
 
 **Parágrafo único.** Os recursos eventualmente decorrentes das alterações previstas neste artigo serão incorporados aos orçamentos do estado mediante a abertura de créditos adicionais, no decorrer do exercício, e daquelas propostas através de projeto de lei somente após a devida aprovação legislativa.
 
-**Art. 77.** Os projetos de lei que concedam ou ampliem benefícios tributários deverão estar acompanhados de avaliação quanto ao mérito e objetivos pretendidos, bem como da estimativa do impacto orçamentário e ﬁnanceiro, e de sua compensação, de acordo com as condições previstas no art. 14 da Lei Complementar n. 101, de 4 de maio de 2000.
+**Art. 77.** Os projetos de lei que concedam ou ampliem benefícios tributários deverão estar acompanhados de avaliação quanto ao mérito e objetivos pretendidos, bem como da estimativa do impacto orçamentário e financeiro, e de sua compensação, de acordo com as condições previstas no art. 14 da Lei Complementar n. 101, de 4 de maio de 2000.
 
 **Parágrafo único.** Considera-se atendida a compensação a que se refere o caput nas seguintes situações:
 
@@ -711,15 +711,15 @@ DAS DISPOSIÇÕES FINAIS
 
 I - contraída a obrigação no momento da formalização do contrato administrativo ou outro instrumento congênere;
 
-II - compromissadas, no caso de despesas relativas à prestação de serviços já existentes e destinados à manutenção da administração pública, apenas as prestações cujo pagamento deva se veriﬁcar no exercício ﬁnanceiro, observado o cronograma pactuado.
+II - compromissadas, no caso de despesas relativas à prestação de serviços já existentes e destinados à manutenção da administração pública, apenas as prestações cujo pagamento deva se verificar no exercício financeiro, observado o cronograma pactuado.
 
-**Art. 79.** As normas e os prazos relativos ao encerramento da execução orçamentária, ﬁnanceira e patrimonial do exercício serão regulamentadas por ato do Poder Executivo, os quais serão aplicáveis, no que couber, aos órgãos e entidade dos Poderes Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, sem prejuízo da competência e autonomia constitucional destes.
+**Art. 79.** As normas e os prazos relativos ao encerramento da execução orçamentária, financeira e patrimonial do exercício serão regulamentadas por ato do Poder Executivo, os quais serão aplicáveis, no que couber, aos órgãos e entidade dos Poderes Legislativo e Judiciário, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas, sem prejuízo da competência e autonomia constitucional destes.
 
-**§ 1º** Caberá aos órgãos e entidades da administração pública direta e indireta do Poder Executivo, inclusive seus fundos, movimentar seus recursos ﬁnanceiros do Sistema de Contabilidade e Finanças do Estado, de acordo com as deliberações da Secretaria de Estado da Fazenda (Sefaz).
+**§ 1º** Caberá aos órgãos e entidades da administração pública direta e indireta do Poder Executivo, inclusive seus fundos, movimentar seus recursos financeiros do Sistema de Contabilidade e Finanças do Estado, de acordo com as deliberações da Secretaria de Estado da Fazenda (Sefaz).
 
-**§ 2º** De forma a assegurar aperfeiçoamento da gestão ﬁnanceira do estado, poderão os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas aderir à sistemática definida no § 1º deste artigo.
+**§ 2º** De forma a assegurar aperfeiçoamento da gestão financeira do estado, poderão os Poderes Legislativo e Judiciário, o Tribunal de Contas, o Ministério Público, a Defensoria Pública e o Ministério Público de Contas aderir à sistemática definida no § 1º deste artigo.
 
-**Art. 80.** As propostas de anteprojetos de ato normativo, no âmbito do Poder Executivo, que impliquem na criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento da despesa, de acordo com as condições previstas no art. 16 e no art. 17 da LRF terão seu encaminhamento condicionado à emissão de Notas Técnicas expedidas pela Secretaria de Estado de Gestão Estratégica e Administração (Segad), Secretaria de Estado de Planejamento e Orçamento (Seplan) e Secretaria de Estado da Fazenda (Sefaz) declarando a propriedade da matéria, ﬁcando a manifestação restrita à sua área de competência, bem como, a emissão de parecer pela Procuradoria-Geral do Estado atestando a constitucionalidade e legalidade da matéria.
+**Art. 80.** As propostas de anteprojetos de ato normativo, no âmbito do Poder Executivo, que impliquem na criação, expansão ou aperfeiçoamento de ação governamental que acarrete aumento da despesa, de acordo com as condições previstas no art. 16 e no art. 17 da LRF terão seu encaminhamento condicionado à emissão de Notas Técnicas expedidas pela Secretaria de Estado de Gestão Estratégica e Administração (Segad), Secretaria de Estado de Planejamento e Orçamento (Seplan) e Secretaria de Estado da Fazenda (Sefaz) declarando a propriedade da matéria, ficando a manifestação restrita à sua área de competência, bem como, a emissão de parecer pela Procuradoria-Geral do Estado atestando a constitucionalidade e legalidade da matéria.
 
 **Art. 81.** Caso o Projeto de Lei Orçamentária de 2025 não seja aprovado até 31 de dezembro de 2024, a programação dele constante poderá ser executada até a publicação da respectiva Lei Orçamentária, até o limite de 1/12 (um doze avos) do total de cada dotação orçamentária, a cada mês.
 
@@ -747,19 +747,19 @@ Governo do Estado de Roraima Casa Civil do Estado de Roraima "Amazônia: patrim�
 
 ANEXO I PRIORIDADES DA ADMINISTRAÇÃO PÚBLICA ESTADUAL 2025
 
-As prioridades para o exercício de 2025, em atendimento ao que se estabelece o §20 do art. 165 da Constituição Federal, foram deﬁnidas consoante ao que estabelece o Plano Plurianual 2024-2027, observada a eficiência no gasto público, a transparência na gestão ﬁscal e as orientações estratégicas do Plano de Desenvolvimento Sustentável do Estado de Roraima (Roraima 2030), que estabelecem:
+As prioridades para o exercício de 2025, em atendimento ao que se estabelece o §20 do art. 165 da Constituição Federal, foram definidas consoante ao que estabelece o Plano Plurianual 2024-2027, observada a eficiência no gasto público, a transparência na gestão fiscal e as orientações estratégicas do Plano de Desenvolvimento Sustentável do Estado de Roraima (Roraima 2030), que estabelecem:
 
-a) para o Eixo Desenvolvimento Sustentável, pensar o desenvolvimento para gerar qualidade de vida às pessoas, tornando Roraima um modelo para a região Amazônica na conciliação de produção e sustentabilidade, com segurança jurídica para todos, criando assim um ambiente de negócios favorável por meio de cadeias produtivas deﬁnidas de forma estratégica para trabalhar com valor agregado;
+a) para o Eixo Desenvolvimento Sustentável, pensar o desenvolvimento para gerar qualidade de vida às pessoas, tornando Roraima um modelo para a região Amazônica na conciliação de produção e sustentabilidade, com segurança jurídica para todos, criando assim um ambiente de negócios favorável por meio de cadeias produtivas definidas de forma estratégica para trabalhar com valor agregado;
 
 b) para o Eixo Educação, a qualidade inclusiva e com equidade social, consolidada nos princípios inovador e transformador das práticas de ensino, capaz de promover o desenvolvimento integral da criança, do adolescente e do jovem;
 
 c) para o Eixo Segurança, promover a segurança pública de excelência e aumentar a sensação de segurança;
 
-d) para o Eixo Saúde, garantir o acesso igualitário à atenção integral à saúde, que priorize o aprimoramento da eﬁciência e da resolutividade, frente às diferentes situações e demandas dos usuários;
+d) para o Eixo Saúde, garantir o acesso igualitário à atenção integral à saúde, que priorize o aprimoramento da eficiência e da resolutividade, frente às diferentes situações e demandas dos usuários;
 
 e) para o Eixo Bem Estar, fortalecimento da autonomia e da função protetiva da família, do indivíduo e de grupos sociais em situação de vulnerabilidade social e econômica;
 
-f) para o Eixo Infraestrutura, ser uma base sólida para superar os desaﬁos e obstáculos que limitam o pleno desenvolvimento, com as condições estruturantes de itens de primeira grandeza como estradas, energia, comunicação e saneamento básico;
+f) para o Eixo Infraestrutura, ser uma base sólida para superar os desafios e obstáculos que limitam o pleno desenvolvimento, com as condições estruturantes de itens de primeira grandeza como estradas, energia, comunicação e saneamento básico;
 
 g) para o Eixo Ciência, Tecnologia e Inovação, que a cultura empreendedora de inovação e a construção de uma cultura de formação tecnológica formam os novos pilares para a transformação da matriz econômica do estado, voltada para a transformação da produção agropecuária e biodiversidade em produtos de valor agregado, garantindo a qualidade e sustentabilidade. Que a inovação seja a mola propulsora do desenvolvimento econômico, transformação digital e geração de qualidade de vida de forma sustentável; e
 
@@ -799,13 +799,13 @@ ANEXO II - METAS FISCAIS
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 34
 
-NOTA EXPLICATIVA (Anexos II-A, II-B e II-C) 2025 O Anexo de Metas Fiscais da Lei de Diretrizes Orçamentárias para o exercício de 2025 compõem-se do Anexo II.A – Metas Anuais, do Anexo II.B – Avaliação do Cumprimento de Metas do Exercício Anterior e do Anexo II.C – Metas Fiscais Atuais comparadas com as ﬁxadas nos Três Exercícios Anteriores e foram consolidados a partir de dados e informações da Secretaria de Estado de Planejamento e Orçamento (Seplan), Secretaria de Estado da Fazenda (Sefaz) e Controladoria Geral do Estado (Coger).
+NOTA EXPLICATIVA (Anexos II-A, II-B e II-C) 2025 O Anexo de Metas Fiscais da Lei de Diretrizes Orçamentárias para o exercício de 2025 compõem-se do Anexo II.A – Metas Anuais, do Anexo II.B – Avaliação do Cumprimento de Metas do Exercício Anterior e do Anexo II.C – Metas Fiscais Atuais comparadas com as fixadas nos Três Exercícios Anteriores e foram consolidados a partir de dados e informações da Secretaria de Estado de Planejamento e Orçamento (Seplan), Secretaria de Estado da Fazenda (Sefaz) e Controladoria Geral do Estado (Coger).
 
 A base legal desta disposição é a Lei Complementar n. 101, de 04 de maio de 2000, Lei de Responsabilidade Fiscal (LRF), que dispõe no § 1° do art. 4º: “integrará o projeto de Lei de Diretrizes Orçamentárias Anexo de Metas Fiscais, em que serão estabelecidas metas anuais, em valores correntes e constantes, relativas a receitas, despesas, resultados nominal e primária e montante da dívida pública, para o exercício a que se referirem e para os dois seguintes”.
 
 A seguir são apresentadas informações complementares sobre aspectos referentes aos Anexos II-A, II-B e II-C, tendo por base, especialmente, informações fornecidas pela Coordenação-Geral de Estudos Econômicos e Sociais CGEES/SEPLAN e pela Controladoria-Geral do Estado de Roraima.
 
-1. AVALIAÇÃO QUANTO AO CUMPRIMENTO DAS METAS FISCAIS ESTABELECIDAS PARA O EXERCÍCIO DE 2023 O estabelecimento de metas anuais e o esforço em atingi-las tem sido um instrumento norteador da sustentação ﬁscal e ﬁnanceira do estado em bases permanentes. Desta forma, a intensidade de ajustes na gestão ﬁscal tem como principal fundamento a deﬁnição de estratégias e ações especíﬁcas, direcionadas para a obtenção de resultados primários suﬁcientes para, em conjunto com as demais fontes de ﬁnanciamento, possibilitar a cobertura do serviço da dívida, sem acúmulo de atrasos/deficiências.
+1. AVALIAÇÃO QUANTO AO CUMPRIMENTO DAS METAS FISCAIS ESTABELECIDAS PARA O EXERCÍCIO DE 2023 O estabelecimento de metas anuais e o esforço em atingi-las tem sido um instrumento norteador da sustentação fiscal e financeira do estado em bases permanentes. Desta forma, a intensidade de ajustes na gestão fiscal tem como principal fundamento a definição de estratégias e ações específicas, direcionadas para a obtenção de resultados primários suficientes para, em conjunto com as demais fontes de financiamento, possibilitar a cobertura do serviço da dívida, sem acúmulo de atrasos/deficiências.
 
 As despesas com pessoal e encargos do estado de Roraima no exercício de 2023, um dos principais componentes do gasto público estadual correspondeu o equivalente a 58,28% da Receita Corrente Líquida. Portanto, o limite estabelecido na Lei de Responsabilidade Fiscal foi cumprido.
 
@@ -815,9 +815,9 @@ As despesas com pessoal e encargos do estado de Roraima no exercício de 2023, u
 
 Os principais parceiros comerciais do estado foram: Venezuela, China, Guiana, Países Baixos (Holanda) e Turquia.
 
-1.1.2 Exportação Em relação ao valor total exportado comparado com 2022, apresentou queda, porém, considerando o impacto negativo da variação de preços em 2023, ao analisar a quantidade exportada em quilograma líquido é possível veriﬁcar um crescimento de 15%. Em 2022 foram exportados 401 milhões em quilograma líquido, e, em 2023, superamos 460 milhões, o que comprova a evolução do estado. Em 2023, o principal produto exportado foi soja e seus derivados, representando 52% das exportações do ano.
+1.1.2 Exportação Em relação ao valor total exportado comparado com 2022, apresentou queda, porém, considerando o impacto negativo da variação de preços em 2023, ao analisar a quantidade exportada em quilograma líquido é possível verificar um crescimento de 15%. Em 2022 foram exportados 401 milhões em quilograma líquido, e, em 2023, superamos 460 milhões, o que comprova a evolução do estado. Em 2023, o principal produto exportado foi soja e seus derivados, representando 52% das exportações do ano.
 
-1.1.2.1 Exportação de Soja e Derivados Em 2023, Roraima exportou US$ 190,2 milhões de soja e derivados, 27% maior do que o ano anterior. Quando analisamos por quilograma líquido, é possível veriﬁcar um aumento ainda mais favorável, as exportações de soja e derivados foram 49% maior do que o ano anterior, saindo de 224 milhões, para 334 milhões em 2023, o maior impacto no aumento é na exportação de derivados.
+1.1.2.1 Exportação de Soja e Derivados Em 2023, Roraima exportou US$ 190,2 milhões de soja e derivados, 27% maior do que o ano anterior. Quando analisamos por quilograma líquido, é possível verificar um aumento ainda mais favorável, as exportações de soja e derivados foram 49% maior do que o ano anterior, saindo de 224 milhões, para 334 milhões em 2023, o maior impacto no aumento é na exportação de derivados.
 
 1.1.3 Importação As importações em 2023 totalizaram US$ 31,1 milhões para 37 países distintos relacionados a 168 produtos. Com destaque para adubos (fertilizantes).
 
@@ -827,7 +827,7 @@ Os principais parceiros comerciais do estado foram: Venezuela, China, Guiana, Pa
 
 Nesse contexto, o Projeto de Lei Orçamentária Anual (PLOA), elaborado pelo Poder Executivo, é encaminhado à apreciação do Poder Legislativo até o dia 30 de setembro e devolvido para sanção governamental até 30 de dezembro do ano anterior ao de sua vigência (Lei Complementar Estadual n. 66/2003).
 
-A Lei Orçamentária Anual (LOA) conterá a estimativa das receitas e a ﬁxação das despesas do estado para o exercício ﬁnanceiro a que se refere, de modo a compreender o orçamento ﬁscal, orçamento de investimento e o orçamento da
+A Lei Orçamentária Anual (LOA) conterá a estimativa das receitas e a fixação das despesas do estado para o exercício financeiro a que se refere, de modo a compreender o orçamento fiscal, orçamento de investimento e o orçamento da
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 35
 
@@ -837,37 +837,37 @@ seguridade social.
 
 A receita realizada representa quanto de fato foi recebido pelo governo após o efetivo pagamento ou recolhimento do valor, é a arrecadação de fato do valor, que torna o recurso disponível nos cofres públicos para uso pelo Governo (CGU, 2023).
 
-Já a execução orçamentária da despesa se divide em três estágios: empenho, liquidação e pagamento. O empenho é a etapa em que o governo reserva o dinheiro que será pago quando o bem for entregue ou o serviço concluído. A liquidação é quando se veriﬁca que o governo recebeu o serviço ou aquilo que comprou. Por ﬁm, se estiver tudo certo com as fases anteriores, o governo pode fazer o pagamento, repassando o valor ao vendedor ou prestador de serviço contratado (CGU, 2023).
+Já a execução orçamentária da despesa se divide em três estágios: empenho, liquidação e pagamento. O empenho é a etapa em que o governo reserva o dinheiro que será pago quando o bem for entregue ou o serviço concluído. A liquidação é quando se verifica que o governo recebeu o serviço ou aquilo que comprou. Por fim, se estiver tudo certo com as fases anteriores, o governo pode fazer o pagamento, repassando o valor ao vendedor ou prestador de serviço contratado (CGU, 2023).
 
 1.2.2.1 Receitas Orçamentárias O orçamento do estado de Roraima em 2023 teve como previsão inicial de receita o valor de R$ 6.877.422.882,00, composto em sua maioria por receitas correntes. Quando da execução orçamentária, foram arrecadados R$ 7.618.529.158,86, apresentando um acréscimo de 10,78% em relação a previsão inicial (Tabela 1).
 
-Tabela 1 – Receitas orçamentárias - 2023 RECEITAS PREVISÃO PREVISÃO RECEITAS REALIZADAS ORÇAMENTÁRIAS INICIAL ATUALIZADA (ARRECADADAS) Receitas correntes 6.544.275.327,00 6.563.195.327,00 7.149.611.367,87 Receitas de capital 143.843.528,00 143.843.528,00 190.769.172,19 Receitas intra- 189.304.027,00 189.304.027,00 278.148.618,80 orçamentárias TOTAL 6.877.422.882,00 6.896.342.882,00 7.618.529.158,86 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64. Em termos de relevância, as receitas correntes corresponderam a 93,85% do total das receitas arrecadadas, as Receitas de Capital, 2,50% e as Intra- Orçamentárias 3,65%.
+Tabela 1 – Receitas orçamentárias - 2023 RECEITAS PREVISÃO PREVISÃO RECEITAS REALIZADAS ORÇAMENTÁRIAS INICIAL ATUALIZADA (ARRECADADAS) Receitas correntes 6.544.275.327,00 6.563.195.327,00 7.149.611.367,87 Receitas de capital 143.843.528,00 143.843.528,00 190.769.172,19 Receitas intra- 189.304.027,00 189.304.027,00 278.148.618,80 orçamentárias TOTAL 6.877.422.882,00 6.896.342.882,00 7.618.529.158,86 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64. Em termos de relevância, as receitas correntes corresponderam a 93,85% do total das receitas arrecadadas, as Receitas de Capital, 2,50% e as Intra- Orçamentárias 3,65%.
 
 1.2.2.1.1 Receitas Correntes Das receitas correntes arrecadadas em 2023, conforme detalhado na Tabela 2, a maior parte correspondeu a recursos de Transferências Correntes (68,70%) e 22,68% foram oriundos de Impostos, Taxas e Contribuições de Melhoria.
 
-Tabela 2: Receitas correntes - 2023 RECEITAS PREVISÃO PREVISÃO RECEITAS CORRENTES REALIZADAS INICIAL ATUALIZADA (ARRECADADAS) Impostos, taxas e 1.547.875.422,00 1.551.875.422,00 1.621.598.369,16 contribuições de melhoria Contribuições 311.452.768,00 311.452.768,00 232.164.390,77 Patrimonial 18.115.662,00 33.035.662,00 262.284.132,08 Serviços 30.193.707,00 30.193.707,00 6.024.166,30 Transferências correntes 4.612.915.735,00 4.612.915.735,00 4.911.687.973,26 Outras receitas correntes 23.722.033,00 23.722.033,00 115.852.336,30 TOTAL 6.544.275.327,00 6.563.195.327,00 7.149.611.367,87 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
+Tabela 2: Receitas correntes - 2023 RECEITAS PREVISÃO PREVISÃO RECEITAS CORRENTES REALIZADAS INICIAL ATUALIZADA (ARRECADADAS) Impostos, taxas e 1.547.875.422,00 1.551.875.422,00 1.621.598.369,16 contribuições de melhoria Contribuições 311.452.768,00 311.452.768,00 232.164.390,77 Patrimonial 18.115.662,00 33.035.662,00 262.284.132,08 Serviços 30.193.707,00 30.193.707,00 6.024.166,30 Transferências correntes 4.612.915.735,00 4.612.915.735,00 4.911.687.973,26 Outras receitas correntes 23.722.033,00 23.722.033,00 115.852.336,30 TOTAL 6.544.275.327,00 6.563.195.327,00 7.149.611.367,87 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
 
 1.2.2.1.2 Receitas de Capital Das receitas de capital arrecadadas no período, 81,71% referem-se à Transferências de Capital e 16,29% à Alienação de Bens, vide Tabela 3.
 
-Tabela 3: Receitas de Capital - 2023 RECEITAS DE PREVISÃO PREVISÃO RECEITAS REALIZADAS CAPITAL INICIAL ATUALIZADA (ARRECADADAS) Alienação de bens 237.485,00 237.485,00 31.073.047,78 Amortizações de 799.534,00 799.534,00 3.813.648,24 empréstimos Transferências de 142.806.509,00 142.806.509,00 155.882.476,17 capital TOTAL 143.843.528,00 143.843.528,00 190.769.172,19 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
+Tabela 3: Receitas de Capital - 2023 RECEITAS DE PREVISÃO PREVISÃO RECEITAS REALIZADAS CAPITAL INICIAL ATUALIZADA (ARRECADADAS) Alienação de bens 237.485,00 237.485,00 31.073.047,78 Amortizações de 799.534,00 799.534,00 3.813.648,24 empréstimos Transferências de 142.806.509,00 142.806.509,00 155.882.476,17 capital TOTAL 143.843.528,00 143.843.528,00 190.769.172,19 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
 
-1.2.2.2 Despesas Orçamentárias A dotação inicial para as despesas foi de R$ 6.859.422.882,00, sendo atualizada para R$ 9.217.005.400,57. Deste montante, R$ 7.618.529.158,86 foram empenhados no transcurso do exercício ﬁnanceiro, conforme demonstrado na Tabela 4.
+1.2.2.2 Despesas Orçamentárias A dotação inicial para as despesas foi de R$ 6.859.422.882,00, sendo atualizada para R$ 9.217.005.400,57. Deste montante, R$ 7.618.529.158,86 foram empenhados no transcurso do exercício financeiro, conforme demonstrado na Tabela 4.
 
 Tabela 4: Despesas Orçamentárias - 2023 DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS ORÇAMENTÁRIAS INICIAL ATUALIZADA LIQUIDADAS PAGAS (REALIZADAS)\* Despesas 5.649.417.193,38 6.939.447.486,44 6.547.545.400,81 6.425.773.452,67 6.325.796.005,04 correntes Despesas de 577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 36
 
-577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71 capital Reserva de 310.476.814,00 220.899.403,00 contingência Despesas intra- 322.458.338,04 316.861.686,24 283.808.896,33 280.160.632,78 277.687.908,25 rçamentárias Subtotal das 6.859.422.882,00 9.217.005.400,57 7.473.220.866,93 7.164.906.347,36 7.041.467.293,00 despesas Superávit 145.308.291,93 TOTAL 6.859.422.882,00 9.217.005.400,57 7.618.529.158,86 7.164.906.347,36 7.041.467.293,00 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64. \*Obs.: Sob o aspecto orçamentário, considera-se realizada no exercício ﬁnanceiro as despesas nele legalmente empenhadas (Lei n. 4.320/1964).
+577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71 capital Reserva de 310.476.814,00 220.899.403,00 contingência Despesas intra- 322.458.338,04 316.861.686,24 283.808.896,33 280.160.632,78 277.687.908,25 rçamentárias Subtotal das 6.859.422.882,00 9.217.005.400,57 7.473.220.866,93 7.164.906.347,36 7.041.467.293,00 despesas Superávit 145.308.291,93 TOTAL 6.859.422.882,00 9.217.005.400,57 7.618.529.158,86 7.164.906.347,36 7.041.467.293,00 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64. \*Obs.: Sob o aspecto orçamentário, considera-se realizada no exercício financeiro as despesas nele legalmente empenhadas (Lei n. 4.320/1964).
 
-1.2.2.2.1 Despesas Correntes A Tabela 5 especiﬁca o montante das despesas correntes empenhadas: 61,80% equivaleram ao grupo despesas com Pessoal e Encargos Sociais; 0,98% foram com Juros e Encargos da Dívida e 37,22% com o grupo Outras Despesas Correntes.
+1.2.2.2.1 Despesas Correntes A Tabela 5 especifica o montante das despesas correntes empenhadas: 61,80% equivaleram ao grupo despesas com Pessoal e Encargos Sociais; 0,98% foram com Juros e Encargos da Dívida e 37,22% com o grupo Outras Despesas Correntes.
 
-Tabela 5: Despesas Correntes – 2023 DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS CORRENTES INICIAL ATUALIZADA LIQUIDADAS PAGAS (REALIZADAS)\* Pessoal e encargos 3.673.119.285,96 4.149.093.015,70 4.046.650.002,24 4.019.813.108,60 3.973.480.257,22 sociais Juros e encargos da 73.359.891,00 66.009.848,75 63.984.310,38 63.984.310,38 63.984.310,38 dívida Outras despesas 1.902.938.016,42 2.724.344.621,99 2.436.911.088,19 2.341.976.033,69 2.288.331.437,44 correntes TOTAL 5.649.417.193,38 6.939.447.486,44 6.547.545.400,81 6.425.773.452,67 6.325.796.005,04 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário) republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
+Tabela 5: Despesas Correntes – 2023 DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS CORRENTES INICIAL ATUALIZADA LIQUIDADAS PAGAS (REALIZADAS)\* Pessoal e encargos 3.673.119.285,96 4.149.093.015,70 4.046.650.002,24 4.019.813.108,60 3.973.480.257,22 sociais Juros e encargos da 73.359.891,00 66.009.848,75 63.984.310,38 63.984.310,38 63.984.310,38 dívida Outras despesas 1.902.938.016,42 2.724.344.621,99 2.436.911.088,19 2.341.976.033,69 2.288.331.437,44 correntes TOTAL 5.649.417.193,38 6.939.447.486,44 6.547.545.400,81 6.425.773.452,67 6.325.796.005,04 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário) republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
 
 1.2.2.2.2 Despesas de Capital As despesas de capital representaram 8,43% da despesa total realizada no exercício, sendo que 77,79% equivaleram ao grupo Investimento; 2,70% foram com Inversões Financeiras e 19,52% com o grupo Amortização da Dívida.
 
 O detalhamento das despesas de capital está apresentado na Tabela 6, a seguir: Tabela 6: Despesas de Capital – 2023
 
-DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS CORRENTES INICIAL ATUALIZADA LIQUIDADAS PAGAS (REALIZADAS)\* Investimentos 422.833.909,58 1.589.345.304,05 499.283.750,19 316.410.149,24 295.421.267,04 Inversões 1.441.803,00 21.123.212,37 17.307.551,18 17.286.844,25 17.286.844,25 financeiras Amortização 152.794.824,00 129.328.308,47 125.275.268,42 125.275.268,42 125.275.268,42 da Dívida TOTAL 577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
+DESPESAS DESPESAS DOTAÇÃO DOTAÇÃO DESPESAS DESPESAS EMPENHADAS CORRENTES INICIAL ATUALIZADA LIQUIDADAS PAGAS (REALIZADAS)\* Investimentos 422.833.909,58 1.589.345.304,05 499.283.750,19 316.410.149,24 295.421.267,04 Inversões 1.441.803,00 21.123.212,37 17.307.551,18 17.286.844,25 17.286.844,25 financeiras Amortização 152.794.824,00 129.328.308,47 125.275.268,42 125.275.268,42 125.275.268,42 da Dívida TOTAL 577.070.536,58 1.739.796.824,89 641.866.569,79 458.972.261,91 437.983.379,71 Valores em Reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de 2023, período de referência: 6º bimestre (Anexo 01 / Tabela 1.1 - Balanço Orçamentário), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 64.
 
 1.2.2.2.3 Despesas Classificadas por Função Das áreas de atuação governamental, as despesas com Educação, Saúde e Segurança Pública equivaleram juntos a um percentual de 49,55% das despesas realizadas.
 
@@ -877,7 +877,7 @@ Tabela 7: Despesas Orçamentárias - 2023 (Classificadas por Função) DOTAÇÃO
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 37
 
-1.982.663.362,00 2.239.473.902,17 1.597.915.101,13 despesas TOTAL 6.859.422.882,00 9.217.005.400,57 7.473.220.866,93 Valores em reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício ﬁnanceiro de 2023, período de referência: 6º bimestre (Anexo 02 / Tabela 2.0 - Demonstrativo da Execução das Despesas por Função/Subfunção), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 65.
+1.982.663.362,00 2.239.473.902,17 1.597.915.101,13 despesas TOTAL 6.859.422.882,00 9.217.005.400,57 7.473.220.866,93 Valores em reais (R$) Fonte: Relatório Resumido da Execução Orçamentária (RREO) do governo do estado de Roraima para o exercício financeiro de 2023, período de referência: 6º bimestre (Anexo 02 / Tabela 2.0 - Demonstrativo da Execução das Despesas por Função/Subfunção), republicado através do DOE n. 4657 de 11 de abril de 2024, pág. 65.
 
 1.2.3 Fundo de Participação dos Estados - FPE No ano de 2023 as transferências do FPE para Roraima somaram em valores brutos aproximadamente R$ 4,513 bilhões, o que representa um acréscimo de aproximadamente 1,26%, em comparação com 2022, cujo valor foi de R$ 4,457 bilhões.
 
@@ -889,7 +889,7 @@ Fonte: Anexo X da Lei n. 4.320/64 e FIP 729 - Demonstrativo da Receita Orçada e
 
 O estado de Roraima, despendeu recursos financeiros na ordem de R$ 1,740 bilhões, representando 27,07% da receita resultante de impostos, compreendida a proveniente de Transferências na Manutenção e Desenvolvimento do Ensino, em comparação com 2022, quando despendeu recursos na ordem de R$ 1,540 bilhões.
 
-1.2.5 Receitas e Despesas com ações e Serviços Públicos de Saúde Veriﬁca-se que o estado de Roraima, com base nos dados apresentados no Relatório Resumido da Execução Orçamentária (RREO) – Anexo 12 (LC 141/2012, art. 35), republicado no DOE N. 4657 em 11 de abril de 2024, aplicou valores no montante de R$ 1,134 bilhões em Despesas com Ações e Serviços Públicos de Saúde, correspondendo ao percentual de 17,64%.
+1.2.5 Receitas e Despesas com ações e Serviços Públicos de Saúde Verifica-se que o estado de Roraima, com base nos dados apresentados no Relatório Resumido da Execução Orçamentária (RREO) – Anexo 12 (LC 141/2012, art. 35), republicado no DOE N. 4657 em 11 de abril de 2024, aplicou valores no montante de R$ 1,134 bilhões em Despesas com Ações e Serviços Públicos de Saúde, correspondendo ao percentual de 17,64%.
 
 1.2.6 Receitas Próprias Segundo dados da Secretaria de Estado da Fazenda de Roraima (Sefaz/RR), em 2023 foram arrecadados R$ 2,331 bilhões de receitas próprias estaduais, representando um acréscimo de aproximadamente R$ 209 milhões na comparação com 2022. Em termos relativos representa um acréscimo de 9,85%.
 
@@ -903,9 +903,9 @@ Já o Imposto sobre Transmissão Causa Mortis e Doação (ITCD) apresentou um ac
 
 Fonte: FIP 729 - Demonstrativo da Receita Orçada e Arrecadada /Fiplan.
 
-2. CONJUNTURA ECONÔMICA, POPULACIONAL E DE DESENVOLVIMENTO DO ESTADO DE RORAIMA Roraima é o estado mais ao norte do Brasil, sendo a única unidade federativa que possui a capital localizada totalmente no hemisfério norte. Possui a segunda maior fronteira internacional do Brasil, 1.907 Km, tendo como vizinhas a Venezuela e a Guiana, países que passam por enormes transformações econômico- sociais, motivando, nos últimos anos, importantes modiﬁcações na relação com o estado de Roraima.
+2. CONJUNTURA ECONÔMICA, POPULACIONAL E DE DESENVOLVIMENTO DO ESTADO DE RORAIMA Roraima é o estado mais ao norte do Brasil, sendo a única unidade federativa que possui a capital localizada totalmente no hemisfério norte. Possui a segunda maior fronteira internacional do Brasil, 1.907 Km, tendo como vizinhas a Venezuela e a Guiana, países que passam por enormes transformações econômico-sociais, motivando, nos últimos anos, importantes modificações na relação com o estado de Roraima.
 
-Por um lado, a Venezuela passa por um processo de crise humanitária, em setembro de 2023 a ACNUR (2023) estimou que mais de 7,7 milhões de refugiados e migrantes fugiram do seu país natal e estão espalhados pelo mundo, sendo o Brasil, e mais especiﬁcamente o estado de Roraima, um dos principais destinos dessa população. Por outro lado, a Guiana, ao encontrar petróleo em seu território, se tornou o país com maior taxa de crescimento econômico do mundo nos últimos anos. As taxas de crescimento desse país foram de 43,5% em 2020, 20,1% em 2021 e 63,4% em 2022, o que corresponde a um crescimento acumulado de 181,4%, de acordo com o Banco Mundial (2023). Para se ter a magnitude correta desse número, a Irlanda é a segunda nação que mais cresceu no acumulado do período e sua taxa de crescimento foi de 34,3%.
+Por um lado, a Venezuela passa por um processo de crise humanitária, em setembro de 2023 a ACNUR (2023) estimou que mais de 7,7 milhões de refugiados e migrantes fugiram do seu país natal e estão espalhados pelo mundo, sendo o Brasil, e mais especificamente o estado de Roraima, um dos principais destinos dessa população. Por outro lado, a Guiana, ao encontrar petróleo em seu território, se tornou o país com maior taxa de crescimento econômico do mundo nos últimos anos. As taxas de crescimento desse país foram de 43,5% em 2020, 20,1% em 2021 e 63,4% em 2022, o que corresponde a um crescimento acumulado de 181,4%, de acordo com o Banco Mundial (2023). Para se ter a magnitude correta desse número, a Irlanda é a segunda nação que mais cresceu no acumulado do período e sua taxa de crescimento foi de 34,3%.
 
 No primeiro caso, o crescente contingente migratório de venezuelanos faz com que exista uma pressão de adequação das políticas públicas no estado de
 
@@ -913,23 +913,23 @@ Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 38
 
 Roraima, que continua em processo. Entretanto, a introdução dessas novas pessoas no cenário econômico do estado ajudou a estreitar laços entre empresas roraimenses e venezuelanas. Além disso, a crescente demanda por alimentos do país vizinho, fez com que as exportações, principalmente de alimentos, de Roraima para a Venezuela, atingissem patamares recordes desde 2017 quando o processo migratório se intensificou.
 
-Em convergência, mas por motivos ligados ao crescimento econômico do país vizinho, as exportações do estado de Roraima para a Guiana também cresceram nos últimos anos e essa relação comercial pode se intensiﬁcar ainda mais nos próximos períodos se a estrada que liga Lethem (cidade de fronteira com o Brasil) a Georgetown (capital do país) for concluída. Essa estrada proporcionará uma saída para as exportações do estado de Roraima pelo mar do Caribe, podendo gerar uma redução do custo de transporte em relação a rota atual, ajudando no escoamento das commodities do agronegócio que são exportadas atualmente pelo porto de Itacoatiara, no estado do Amazonas. Além disso, a saída para o mar poderá proporcionar um aumento do comércio com a Ásia (via canal do Panamá), o que pode gerar mudanças consideráveis na estrutura produtiva do estado. Essa nova dinâmica econômica poderá criar incentivos favoráveis para um desenvolvimento mais robusto nos próximos anos.
+Em convergência, mas por motivos ligados ao crescimento econômico do país vizinho, as exportações do estado de Roraima para a Guiana também cresceram nos últimos anos e essa relação comercial pode se intensificar ainda mais nos próximos períodos se a estrada que liga Lethem (cidade de fronteira com o Brasil) a Georgetown (capital do país) for concluída. Essa estrada proporcionará uma saída para as exportações do estado de Roraima pelo mar do Caribe, podendo gerar uma redução do custo de transporte em relação a rota atual, ajudando no escoamento das commodities do agronegócio que são exportadas atualmente pelo porto de Itacoatiara, no estado do Amazonas. Além disso, a saída para o mar poderá proporcionar um aumento do comércio com a Ásia (via canal do Panamá), o que pode gerar mudanças consideráveis na estrutura produtiva do estado. Essa nova dinâmica econômica poderá criar incentivos favoráveis para um desenvolvimento mais robusto nos próximos anos.
 
-Esse texto se propõe a realizar uma análise de conjuntura econômica, populacional e de desenvolvimento do estado de Roraima. Para isso, será dividido em duas partes principais. Na primeira, serão discutidos e analisados os principais aspectos econômicos como a evolução da produção, comércio interacional, utilização das terras, infraestrutura e aspectos relacionados as ﬁnanças públicas do estado. Na segunda parte, o texto irá se concentrar nos aspectos populacionais e de desenvolvimento do estado, com temas relacionados a população, indicadores de desenvolvimento e, por ﬁm, discutirá os principais impactos da migração para o estado de Roraima.
+Esse texto se propõe a realizar uma análise de conjuntura econômica, populacional e de desenvolvimento do estado de Roraima. Para isso, será dividido em duas partes principais. Na primeira, serão discutidos e analisados os principais aspectos econômicos como a evolução da produção, comércio interacional, utilização das terras, infraestrutura e aspectos relacionados as finanças públicas do estado. Na segunda parte, o texto irá se concentrar nos aspectos populacionais e de desenvolvimento do estado, com temas relacionados a população, indicadores de desenvolvimento e, por fim, discutirá os principais impactos da migração para o estado de Roraima.
 
-3. CONJUNTURA ECONÔMICA DO ESTADO DE RORAIMA 3.1. Evolução da produção do estado de Roraima e dos seus municípios. De acordo com os dados das Contas Regionais do Instituto Brasileiro de Geograﬁa e Estatística (IBGE), dispostos na Tabela 1, o Produto Interno Bruto (PIB) do estado de Roraima atingiu o valor de R$ 18,2 bilhões em 2021, o que representa um crescimento real de 8,4% em relação ao ano anterior. Como pode ser visto na Tabela 2, todos os setores da atividade econômica apresentaram crescimento real positivo, com destaque para a agropecuária que atingiu uma taxa de crescimento real de 24,8%, após ter crescido 11% em 2020, ano mais crítico da pandemia, chegando a um crescimento real acumulado entre 2019 e 2021 de 45,3%. Além disso, a indústria e os serviços também cresceram a taxas signiﬁcativas em 2021, 10,8% e 6,4%, respectivamente.
+3. CONJUNTURA ECONÔMICA DO ESTADO DE RORAIMA 3.1. Evolução da produção do estado de Roraima e dos seus municípios. De acordo com os dados das Contas Regionais do Instituto Brasileiro de Geografia e Estatística (IBGE), dispostos na Tabela 1, o Produto Interno Bruto (PIB) do estado de Roraima atingiu o valor de R$ 18,2 bilhões em 2021, o que representa um crescimento real de 8,4% em relação ao ano anterior. Como pode ser visto na Tabela 2, todos os setores da atividade econômica apresentaram crescimento real positivo, com destaque para a agropecuária que atingiu uma taxa de crescimento real de 24,8%, após ter crescido 11% em 2020, ano mais crítico da pandemia, chegando a um crescimento real acumulado entre 2019 e 2021 de 45,3%. Além disso, a indústria e os serviços também cresceram a taxas significativas em 2021, 10,8% e 6,4%, respectivamente.
 
 Tabela 1 – Composição do PIB de Roraima nos anos de 2019-2021 (em milhões de reais). Valor Adicionado Bruto (VAB) Composição VAB Impostos PIB Agropecuária Indústria Serviços 2019 718,02 1.009,37 11.269,17 12.996,57 1.295,66 14.292,23 2020 1.000,91 1.706,51 11.816,82 14.524,24 1.500,04 16.024,28 2021 1.234,39 1.535,73 13.539,58 16.309,70 1.892,88 18.202,58 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
 Tabela 2 – Taxa de crescimento real (em %). Agropecuária Indústria Serviços PIB 2019 4,9 3,4 3,6 3,8 2020 11,0 2,5 -0,3 0,1 2021 24,8 10,8 6,4 8,4 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
-Com relação ao PIB per capita, em 2021, o estado de Roraima alcançou o montante de R$ 27.887,57, tendo um crescimento real de 4,8%. Sendo importante constatar que entre 2019 e 2021, o estado obteve um crescimento sustentável do PIB per capita, mesmo com o crescente ﬂuxo migratório venezuelano, como pode ser observado no Gráfico 1.
+Com relação ao PIB per capita, em 2021, o estado de Roraima alcançou o montante de R$ 27.887,57, tendo um crescimento real de 4,8%. Sendo importante constatar que entre 2019 e 2021, o estado obteve um crescimento sustentável do PIB per capita, mesmo com o crescente fluxo migratório venezuelano, como pode ser observado no Gráfico 1.
 
 Gráfico 1 – PIB per capita de Roraima (em reais).
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
-Quando consideramos o cenário nacional, o PIB per capita de Roraima é o 16º colocado, sendo o 5º maior na escala Norte-Nordeste, ﬁcando à frente de estados economicamente mais consolidados como Bahia, Pernambuco e Ceará.
+Quando consideramos o cenário nacional, o PIB per capita de Roraima é o 16º colocado, sendo o 5º maior na escala Norte-Nordeste, ficando à frente de estados economicamente mais consolidados como Bahia, Pernambuco e Ceará.
 
 Quando observada a participação relativa dos grandes setores da economia no valor adicionado bruto (VAB) da produção, o setor de serviços foi responsável pela maior parcela do VAB do estado de Roraima, chegando a 83%. Por outro lado, a indústria contribuiu com 9,4% do VAB e a agropecuária, que foi a atividade com maior taxa de crescimento real, como visto anteriormente, contribuiu com 7,6%, como pode ser observado no Gráfico 4.
 
@@ -943,7 +943,7 @@ Gráfico 3 – Participação relativa dos setores da economia no VAB de 2021.
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
-Além disso, podemos visualizar na Figura 1 que a atividade econômica com maior participação no VAB do estado foi a administração pública (44%), seguido pelo comércio e reparação de veículos automotores e motocicletas (15,4%) e pelas atividades imobiliárias (7,8%). No setor da agropecuária, o destaque foi a agricultura, responsável por 4,4% do VAB. Por ﬁm, no setor industrial, a construção é a atividade mais representativa (4,3%).
+Além disso, podemos visualizar na Figura 1 que a atividade econômica com maior participação no VAB do estado foi a administração pública (44%), seguido pelo comércio e reparação de veículos automotores e motocicletas (15,4%) e pelas atividades imobiliárias (7,8%). No setor da agropecuária, o destaque foi a agricultura, responsável por 4,4% do VAB. Por fim, no setor industrial, a construção é a atividade mais representativa (4,3%).
 
 Figura 1 – Participação relativa das atividades econômicas no VAB de 2021.
 
@@ -957,9 +957,9 @@ Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 40
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
-Esse signiﬁcativo crescimento na agropecuária foi alavancado pela agricultura, em especial o agronegócio vinculado à produção da soja. Em 2021, a agricultura foi responsável por 58,6% do VAB da agropecuária, obtendo uma taxa de crescimento real de 41,7% e no acumulado entre 2019 e 2021 de 72,8%, a maior do Brasil.
+Esse significativo crescimento na agropecuária foi alavancado pela agricultura, em especial o agronegócio vinculado à produção da soja. Em 2021, a agricultura foi responsável por 58,6% do VAB da agropecuária, obtendo uma taxa de crescimento real de 41,7% e no acumulado entre 2019 e 2021 de 72,8%, a maior do Brasil.
 
-Por ﬁm, para deixar ainda mais claro o dinamismo econômico do estado de Roraima no período, consideramos as taxas de crescimento do PIB real do estado com as demais Unidades da Federação, na Figura 4, e com os agregados da região Norte e do Brasil, na Figura 5. Em 2021, a taxa de crescimento do estado (8,4%) foi mais de três pontos percentuais superior às taxas da região Norte (5,2%) e do Brasil (4,8%). Além disso, no acumulado do período (2019-2021), Roraima (12,7%) cresceu de forma real três vezes mais que a região Norte (4,0%) e quase cinco vezes mais que o Brasil (2,6%).
+Por fim, para deixar ainda mais claro o dinamismo econômico do estado de Roraima no período, consideramos as taxas de crescimento do PIB real do estado com as demais Unidades da Federação, na Figura 4, e com os agregados da região Norte e do Brasil, na Figura 5. Em 2021, a taxa de crescimento do estado (8,4%) foi mais de três pontos percentuais superior às taxas da região Norte (5,2%) e do Brasil (4,8%). Além disso, no acumulado do período (2019-2021), Roraima (12,7%) cresceu de forma real três vezes mais que a região Norte (4,0%) e quase cinco vezes mais que o Brasil (2,6%).
 
 Figura 3 – Comparativo da taxa de crescimento acumulada da agricultura (2019 e 2021).
 
@@ -975,7 +975,7 @@ Figura 5 – Comparativo do crescimento do PIB real de Roraima, região Norte e 
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
-Com relação ao PIB dos municípios do estado de Roraima, os destaques são Bonﬁm e São João da Baliza que apresentaram uma variação nominal de mais de 20% na comparação entre os anos de 2020 e 2021. Além deles, também se destacaram com taxas de crescimento muito elevadas os municípios de: Amajarí (18,2%), Rorainópolis (12,9%), Iracema (11,4%), e Mucajaí (11,2%). O único município com taxa de crescimento nominal negativa foi Alto Alegre (-5,1%). Isso complementa os números agregados, apresentados anteriormente, e mostra que o estado de Roraima vem atravessando um período de forte crescimento econômico e que esse crescimento não é concentrado em apenas uma região.
+Com relação ao PIB dos municípios do estado de Roraima, os destaques são Bonfim e São João da Baliza que apresentaram uma variação nominal de mais de 20% na comparação entre os anos de 2020 e 2021. Além deles, também se destacaram com taxas de crescimento muito elevadas os municípios de: Amajarí (18,2%), Rorainópolis (12,9%), Iracema (11,4%), e Mucajaí (11,2%). O único município com taxa de crescimento nominal negativa foi Alto Alegre (-5,1%). Isso complementa os números agregados, apresentados anteriormente, e mostra que o estado de Roraima vem atravessando um período de forte crescimento econômico e que esse crescimento não é concentrado em apenas uma região.
 
 Figura 6 – Comparativo do PIB dos municípios de Roraima (2021).
 
@@ -983,13 +983,13 @@ Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 42
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieaf.
 
-Com relação ao PIB per capita municipal, os destaques são os municípios de Bonﬁm, São João da Baliza e Boa Vista, que são os três municípios com rendas per capita maiores que o agregado do estado. Por ﬁm, o Gráﬁco 4 apresenta as projeções para o PIB de Roraima para os anos de 2022 a 2027, utilizando expectativa do PIB fornecida pelo Boletim Focus do Banco Central.
+Com relação ao PIB per capita municipal, os destaques são os municípios de Bonfim, São João da Baliza e Boa Vista, que são os três municípios com rendas per capita maiores que o agregado do estado. Por fim, o Gráfico 4 apresenta as projeções para o PIB de Roraima para os anos de 2022 a 2027, utilizando expectativa do PIB fornecida pelo Boletim Focus do Banco Central.
 
 Gráfico 4 – Projeções do PIB de Roraima para os anos de 2022 a 2027 (em milhões de reais).
 
 Fonte: Boletim Focus, Bacen (2024). Elaboração: Seplan/CGEES/Dieaf.
 
-A taxa de crescimento apresentada no Gráﬁco 5, referente ao período 2021-2022 replica a taxa de crescimento do Brasil apresentada nas contas nacionais. No período 2024-2027, foi utilizada a expectativa da taxa de crescimento do PIB fornecida pelo Boletim Focus do Banco Central.
+A taxa de crescimento apresentada no Gráfico 5, referente ao período 2021-2022 replica a taxa de crescimento do Brasil apresentada nas contas nacionais. No período 2024-2027, foi utilizada a expectativa da taxa de crescimento do PIB fornecida pelo Boletim Focus do Banco Central.
 
 Gráfico 5 - Taxa de crescimento real do PIB de Roraima para os anos 2021 a 2027.
 
@@ -997,7 +997,7 @@ Gráfico 5 - Taxa de crescimento real do PIB de Roraima para os anos 2021 a 2027
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 43
 
-signiﬁcativa dessa produção é exportada para outros países, fazendo com que a balança comercial do estado tenha se mantido constantemente superavitária e que as exportações tenham batido recordes entre os anos de 2019 e 2022, de acordo com os dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), divulgados por meio do Portal Comex Stat, como pode ser visto no Gráﬁco 5 a seguir.
+significativa dessa produção é exportada para outros países, fazendo com que a balança comercial do estado tenha se mantido constantemente superavitária e que as exportações tenham batido recordes entre os anos de 2019 e 2022, de acordo com os dados do Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), divulgados por meio do Portal Comex Stat, como pode ser visto no Gráfico 5 a seguir.
 
 Gráfico 5 – Exportações do estado de Roraima (em milhões de US$).
 
@@ -1005,7 +1005,7 @@ Fonte: Comex Stat, MDIC (2023). Elaboração: Seplan/CGEES/Dieaf.
 
 Em 2023, apesar das exportações terem sofrido uma queda, em relação ao ano anterior, a balança comercial roraimense continuou superavitária, tendo um saldo bastante robusto de US$ 337,6 milhões, já que as importações foram de apenas US$ 31,1 milhões.
 
-Porém, essa queda nas exportações é um efeito exclusivamente dos preços das commodities exportadas, pois, ao se observar os números da quantidade exportada em quilograma líquido, é possível veriﬁcar um crescimento de 15%. Mais especiﬁcamente, como pode ser visualizado no Gráﬁco 6, em 2022 foram exportados 401 milhões de quilograma líquido, e, em 2023, as exportações superaram 460 milhões, o que comprova a evolução do estado.
+Porém, essa queda nas exportações é um efeito exclusivamente dos preços das commodities exportadas, pois, ao se observar os números da quantidade exportada em quilograma líquido, é possível verificar um crescimento de 15%. Mais especificamente, como pode ser visualizado no Gráfico 6, em 2022 foram exportados 401 milhões de quilograma líquido, e, em 2023, as exportações superaram 460 milhões, o que comprova a evolução do estado.
 
 Gráfico 6 – Exportações do estado de Roraima (em milhões de Kg líquido).
 
@@ -1015,9 +1015,9 @@ Figura 7 – Exportações de soja e derivados de Roraima em 2022 e 2023.
 
 Fonte: Contas Regionais, IBGE (2023). Elaboração: Seplan/CGEES/Dieco.
 
-O principal produto exportado foi a soja e seus derivados, representando 52% das exportações do ano, sendo 27% maior do que o ano anterior (em US$). Quando analisamos por quilograma líquido, é possível veriﬁcar um aumento ainda mais favorável, as exportações de soja e derivados foram 49% maior do que o ano anterior, saindo de 224 milhões para 334 milhões em 2023, em que o maior impacto foi na exportação de derivados da soja.
+O principal produto exportado foi a soja e seus derivados, representando 52% das exportações do ano, sendo 27% maior do que o ano anterior (em US$). Quando analisamos por quilograma líquido, é possível verificar um aumento ainda mais favorável, as exportações de soja e derivados foram 49% maior do que o ano anterior, saindo de 224 milhões para 334 milhões em 2023, em que o maior impacto foi na exportação de derivados da soja.
 
-Os cinco principais produtos exportados em 2023 foram a soja (33,6%), os extratos de malte (11,9%), a margarina (11,8%), resíduos de óleo de soja (9,6%) e óleo de soja (8,3%). E os principais parceiros comerciais foram Venezuela, China e Guiana, como pode ser visto no Gráﬁco 7 abaixo. Mostrando que as transformações econômico, político e sociais nos dois países fronteiriços estão impactando positivamente no comércio internacional do estado de Roraima.
+Os cinco principais produtos exportados em 2023 foram a soja (33,6%), os extratos de malte (11,9%), a margarina (11,8%), resíduos de óleo de soja (9,6%) e óleo de soja (8,3%). E os principais parceiros comerciais foram Venezuela, China e Guiana, como pode ser visto no Gráfico 7 abaixo. Mostrando que as transformações econômico, político e sociais nos dois países fronteiriços estão impactando positivamente no comércio internacional do estado de Roraima.
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 44
 
@@ -1027,7 +1027,7 @@ Fonte: Comex Stat, MDIC (2023). Elaboração: Seplan/CGEES/Dieco.
 
 3.3. Utilização da terra e aspectos fundiários O estado de Roraima possui cerca de 31% de áreas livres agricultáveis, que seria a área total do estado menos as áreas protegidas (contabilizando áreas militares e faixa de fronteira). Entretanto, como ainda temos que excluir as zonas urbanas dessa conta, as áreas agricultáveis tenderiam a ser menores que esse valor. Por outro lado, parte dessas áreas protegidas são constituídas de reservas indígenas, que também são produtoras de alimentos (agricultura familiar), o que faria com que as áreas agricultáveis fossem maiores que o valor considerado. Para adotar uma metodologia consistente, nessa análise serão considerados apenas a área livre, de acordo com o explicitado na Tabela 3. Com isso, pode-se constatar que as áreas livres (não protegidas) de alguns municípios são proporcionalmente bem maiores que a de outros. Existem municípios como São Luiz, Cantá e Boa Vista, que possuem menos de 75% de área protegida, enquanto os municípios de Uiramutã, Pacaraima e Normandia, por exemplo, são compostos por mais de 95% de área protegida. Por esse motivo, esses últimos três municípios possuem o maior percentual de área efetivamente cultivada em relação a sua área livre.
 
-Quando nos concentramos nas principais atividades agrícolas desses municípios, ﬁca claro que o estado hoje detém uma forte característica vinculada ao agronegócio, em que a soja é a principal cultura de seis dos quinze municípios do estado e, por esse motivo, é a principal atividade do setor em Roraima, representando mais de 52% da área efetivamente cultivada do estado. Além disso, os dados do Censo Agropecuário (2021) demonstram que os municípios de Alto Alegre, Boa Vista e Bonﬁm são responsáveis por mais 78% da área efetivamente cultivada do estado e que a soja é responsável por 84,6% dessa área em Alto Alegre, de 64% em Boa Vista e 48,7% em Bonfim.
+Quando nos concentramos nas principais atividades agrícolas desses municípios, fica claro que o estado hoje detém uma forte característica vinculada ao agronegócio, em que a soja é a principal cultura de seis dos quinze municípios do estado e, por esse motivo, é a principal atividade do setor em Roraima, representando mais de 52% da área efetivamente cultivada do estado. Além disso, os dados do Censo Agropecuário (2021) demonstram que os municípios de Alto Alegre, Boa Vista e Bonfim são responsáveis por mais 78% da área efetivamente cultivada do estado e que a soja é responsável por 84,6% dessa área em Alto Alegre, de 64% em Boa Vista e 48,7% em Bonfim.
 
 Tabela 3 – Caracterização produtivo-fundiária do setor agrícola. Área Área Área Áreas Principal Municípios Área Total (ha) Livre Cultivada Cultivada (% Protegidas (ha) Atividade (%) (ha) da livre) Alto Alegre 2.580.048,55 2.106.459,30 18,36 29.556 6,24 Soja Amajarí 2.843.271,73 1.809.395,55 36,36 1.920 0,19 Arroz Boa Vista 567.896,10 141.171,94 75,14 10.620 2,49 Soja Bonfim 2.843.271,73 1.809.395,55 36,36 804 0,08 Soja Cantá 766.680,70 55.183,87 92,80 45.199 6,35 Soja Caracaraí 4.737.259,55 3.481.977,04 26,50 3.775 0,30 Mandioca Caroebe 1.209.809,02 657.900,29 45,62 4.095 0,74 Banana Iracema 1.425.831,24 1.058.171,25 25,79 394 0,11 Soja Mucajaí 1.241.462,53 738.577,83 40,51 1.868 0,37 Soja Normandia 696.846,06 673.154,37 3,40 3.409 14,39 Arroz Pacaraima 803.005,00 789.214,97 1,72 1.665 12,07 Mandioca Rorainópolis 3.359.371,43 2.474.777,31 26,33 2.205 0,25 Laranja São João da 429.243,39 205.781,24 52,06 1.720 0,77 Dendê Baliza São Luiz 153.569,29 0 100,00 1.403 0,91 Banana Uiramutã 814.271,50 812.091,62 0,27 740 33,95 Mandioca Roraima 24.471.837,82 16.813.252,13 31,30 109.373 1,43 Soja Nota: Área cultivada é a soma das áreas destinadas a produção das lavouras permanentes e temporárias. Fonte: ZEE-RR e Censo Agropecuário (2021). Elaboração: Seplan/CGEES/Dieaf.
 
@@ -1041,7 +1041,7 @@ Títulos rurais 33 20 51 346
 
 Títulos urbanos - - - 57 Total de títulos expedidos 403 Fonte: Iteraima-RR. Elaboração: Seplan/CGEES/Dieaf.
 
-Por outro lado, com relação a gestão territorial, o estado de Roraima possui um Zoneamento Ecológico-Econômico (ZEE), elaborado em conformidade com a legislação federal e estadual, que é um importante instrumento de planejamento e ordenamento do território. A construção dessa ferramenta levou em consideração diversos estudos para deﬁnir uma organização de uso do solo que considerasse critérios ambientais, econômicos e sociais.
+Por outro lado, com relação a gestão territorial, o estado de Roraima possui um Zoneamento Ecológico-Econômico (ZEE), elaborado em conformidade com a legislação federal e estadual, que é um importante instrumento de planejamento e ordenamento do território. A construção dessa ferramenta levou em consideração diversos estudos para definir uma organização de uso do solo que considerasse critérios ambientais, econômicos e sociais.
 
 Figura 8 – Mapa resumo do Zoneamento Ecológico-Econômico (ZEE) de Roraima.
 
@@ -1049,7 +1049,7 @@ Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 45
 
 Fonte: ZEE-RR.
 
-O ZEE busca identiﬁcar as potencialidades e limitações do território, estabelecendo diretrizes para a ocupação e o desenvolvimento sustentável de uma determinada região. O território foi dividido em três áreas, as zonas urbanas, as zonas de uso especial (Terras Indígenas, unidades de conservação, áreas militares e áreas inalienáveis) e a zona de uso produtivo, onde foram deﬁnidas subzonas com características próximas relativas à fertilidade e vulnerabilidade do solo, aptidão agrícola, características predominantes dos recursos naturais. Essas unidades de planejamento possuem um mapa das principais vocações naturais do local, da atual estrutura de conservação dos ecossistemas, das áreas de proteção dos recursos naturais e das atividades econômicas compatíveis. Um resumo dessa estratégia de organização territorial pode ser visualizado na Figura 8.
+O ZEE busca identificar as potencialidades e limitações do território, estabelecendo diretrizes para a ocupação e o desenvolvimento sustentável de uma determinada região. O território foi dividido em três áreas, as zonas urbanas, as zonas de uso especial (Terras Indígenas, unidades de conservação, áreas militares e áreas inalienáveis) e a zona de uso produtivo, onde foram definidas subzonas com características próximas relativas à fertilidade e vulnerabilidade do solo, aptidão agrícola, características predominantes dos recursos naturais. Essas unidades de planejamento possuem um mapa das principais vocações naturais do local, da atual estrutura de conservação dos ecossistemas, das áreas de proteção dos recursos naturais e das atividades econômicas compatíveis. Um resumo dessa estratégia de organização territorial pode ser visualizado na Figura 8.
 
 3.4. Infraestrutura. 3.4.1. Logística. Atualmente o modal rodoviário é o principal caminho do comércio do estado com o restante do país e com os vizinhos, Venezuela e Guiana. Duas rodovias federais interligam Roraima com aos seus parceiros comerciais, as BRs 174 e 401, como pode ser visualizado na Figura 9. A BR-174, tem dupla função, uma vez que, ao norte, conecta Roraima à fronteira com a Venezuela, o principal parceiro no comercial internacional, e ao sul, conecta o estado ao Amazonas, por onde é realizada grande parte da conexão comercial com o restante do Brasil e por onde, atualmente, é escoada as commodities agrícolas do estado, que são exportadas para Europa e Ásia, pelo porto de Itacoatiara. Neste sentido, essa rodovia pode ser considerada a principal estrutura logística comercial de Roraima atualmente, desempenhando um papel fundamental tanto no escoamento de produtos para fora do estado, como na entrada de insumos e mercadorias necessários para as empresas e famílias roraimenses.
 
@@ -1057,17 +1057,17 @@ Figura 9 – Infraestrutura logística do estado de Roraima
 
 Fonte: Seplan/RR.
 
-Por outro lado, a BR-401, que interliga Roraima a Guiana, atualmente só é pavimentada até Bonﬁm/Lethem, cidades na fronteira entre os dois países. Essa é outra rodovia de extrema importância para o estado, uma vez que, com o início das obras de pavimentação entre Lethem e Georgetown, ela pode se tornar a principal rota do comércio internacional de Roraima, já que dará ao estado uma saída para os oceanos Atlântico e Pacíﬁco (via canal do Panamá) muito mais próxima que o
+Por outro lado, a BR-401, que interliga Roraima a Guiana, atualmente só é pavimentada até Bonfim/Lethem, cidades na fronteira entre os dois países. Essa é outra rodovia de extrema importância para o estado, uma vez que, com o início das obras de pavimentação entre Lethem e Georgetown, ela pode se tornar a principal rota do comércio internacional de Roraima, já que dará ao estado uma saída para os oceanos Atlântico e Pacífico (via canal do Panamá) muito mais próxima que o
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 46
 
-caminho venezuelano. Além disso, a ligação terrestre entre os dois países facilitaria o comércio e o transporte de pessoas e mercadorias entre a capital guianense e o estado de Roraima. No entanto, é importante ressaltar que esse é um cenário futuro, uma vez que parte signiﬁcativa dessa rodovia ainda não está completamente pavimentada, existindo trechos que são de estrada de terra, o que pode diﬁcultar o tráfego, especialmente durante a estação chuvosa. Portanto, a execução dessa obra de pavimentação é fundamental para melhorar a relação comercial entre os dois países e criar uma nova rota de desenvolvimento para Roraima.
+caminho venezuelano. Além disso, a ligação terrestre entre os dois países facilitaria o comércio e o transporte de pessoas e mercadorias entre a capital guianense e o estado de Roraima. No entanto, é importante ressaltar que esse é um cenário futuro, uma vez que parte significativa dessa rodovia ainda não está completamente pavimentada, existindo trechos que são de estrada de terra, o que pode dificultar o tráfego, especialmente durante a estação chuvosa. Portanto, a execução dessa obra de pavimentação é fundamental para melhorar a relação comercial entre os dois países e criar uma nova rota de desenvolvimento para Roraima.
 
-O governo do estado de Roraima em parceria com o governo federal tem se esforçado para melhorar a logística e facilitar o transporte de mercadorias e produtos nessas importantes vias, mas as condições climáticas adversas, naturais na região, exigem constantes reparos, fazendo com que, em alguns períodos do ano, a pavimentação seja daniﬁcada, o que pode diﬁcultar o tráfego e encarecer o transporte das cargas e de passageiros. Além disso, parte signiﬁcativa do problema está fora da competência estadual, como é o caso da pavimentação Lethem- Georgetown, de parte da BR-174 de competência do governo amazonense e das rodovias venezuelanas.
+O governo do estado de Roraima em parceria com o governo federal tem se esforçado para melhorar a logística e facilitar o transporte de mercadorias e produtos nessas importantes vias, mas as condições climáticas adversas, naturais na região, exigem constantes reparos, fazendo com que, em alguns períodos do ano, a pavimentação seja danificada, o que pode dificultar o tráfego e encarecer o transporte das cargas e de passageiros. Além disso, parte significativa do problema está fora da competência estadual, como é o caso da pavimentação Lethem- Georgetown, de parte da BR-174 de competência do governo amazonense e das rodovias venezuelanas.
 
 Os modais aéreo e um trecho do hidroviário, também contam como possibilidades para Roraima, permitindo o transporte de cargas e sendo pontos de conexão do estado com outras regiões do Brasil e com os países vizinhos.
 
-3.4.2 - Energia O estado de Roraima enfrenta um gargalo signiﬁcativo no fornecimento de energia elétrica, uma vez que é o único estado brasileiro que não está interligado ao Sistema Integrado Nacional (SIN) de transmissão de energia. Atualmente, o estado dependente de usinas termelétricas movidas a óleo diesel, gás e biomassa, o que resulta em custos elevados de energia.
+3.4.2 - Energia O estado de Roraima enfrenta um gargalo significativo no fornecimento de energia elétrica, uma vez que é o único estado brasileiro que não está interligado ao Sistema Integrado Nacional (SIN) de transmissão de energia. Atualmente, o estado dependente de usinas termelétricas movidas a óleo diesel, gás e biomassa, o que resulta em custos elevados de energia.
 
 A conclusão da Linha de Transmissão de Tucuruí, via Manaus-Boa Vista, interligando o estado ao SIN de energia terá um impacto transformador na infraestrutura energética de Roraima, proporcionando maior estabilidade e confiabilidade no fornecimento de energia, diversificando nossa matriz energética.
 
@@ -1075,7 +1075,7 @@ Outro aspecto importante é o aumento da capacidade de transmissão, o que é de
 
 3.5. Finanças públicas do estado de Roraima O resultado orçamentário do ano de 2023 fechou com saldo superavitário acumulado de R$ 1.370,6 milhões, como pode ser visto no Gráfico 8.
 
-Pelo lado da receita, os dados mostram que o estado de Roraima é bastante dependente das transferências correntes, que corresponderam a 71,3% das receitas orçamentárias totais, sendo o Fundo de Participação dos Estados (FPE) sozinho responsável por 55,1% dessas receitas. Por outro lado, as receitas provenientes de arrecadação própria do estado correspondem a apenas 28,7%, sendo a arrecadação de ICMS responsável por 20,8% das receitas estaduais no acumulado do ano de 2023, como pode ser visto no Gráﬁco 9, sendo a fabricação de combustíveis e o comércio (varejista e atacadista) responsáveis por 67,6% de toda a arrecadação do tributo no ano, como pode ser visto no Gráfico 10.
+Pelo lado da receita, os dados mostram que o estado de Roraima é bastante dependente das transferências correntes, que corresponderam a 71,3% das receitas orçamentárias totais, sendo o Fundo de Participação dos Estados (FPE) sozinho responsável por 55,1% dessas receitas. Por outro lado, as receitas provenientes de arrecadação própria do estado correspondem a apenas 28,7%, sendo a arrecadação de ICMS responsável por 20,8% das receitas estaduais no acumulado do ano de 2023, como pode ser visto no Gráfico 9, sendo a fabricação de combustíveis e o comércio (varejista e atacadista) responsáveis por 67,6% de toda a arrecadação do tributo no ano, como pode ser visto no Gráfico 10.
 
 Gráfico 8 – Resultado orçamentário do estado de Roraima (em milhões de R$).
 
@@ -1091,23 +1091,23 @@ Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 47
 
 Fonte: Fiplan-RR. Elaboração: Seplan/CGEES/Dieaf.
 
-Pelo lado das despesas, no acumulado de 2023, as funções do estado de Roraima com maior volume de dispêndio foram educação, saúde e segurança pública, que juntas representaram 53,7% das despesas totais do estado, como pode ser visto no Gráﬁco 11. Além disso, foram repassados aos municípios o valor de R$ 486,2 milhões em transferências, tendo a capital Boa Vista recebido 59,2% deste montante.
+Pelo lado das despesas, no acumulado de 2023, as funções do estado de Roraima com maior volume de dispêndio foram educação, saúde e segurança pública, que juntas representaram 53,7% das despesas totais do estado, como pode ser visto no Gráfico 11. Além disso, foram repassados aos municípios o valor de R$ 486,2 milhões em transferências, tendo a capital Boa Vista recebido 59,2% deste montante.
 
 Gráfico 11 – Despesas por função do estado de Roraima em 2023.
 
 Fonte: Fiplan-RR. Elaboração: Seplan/CGEES/Dieaf.
 
-4. CONJUNTURA POPULACIONAL E DE DESENVOLVIMENTO DE RORAIMA 4.1. População De acordo com os dados do Censo de 2022 (IBGE, 2023), Roraima foi o estado com a maior variação populacional entre 2010 e 2022, com 41,25%, seguido de Santa Catarina com 21,78%. O estado apresentou uma taxa de crescimento maior que a média do Brasil (8,92%) e da região Norte (12,42%). Mesmo com a queda nas projeções populacionais, realizadas pelo IBGE para os próximos anos, o que pode não se conﬁrmar, já que o ﬂuxo migratório de venezuelanos ainda continua intenso, a população do estado continuará crescendo quase três vezem mais que o Brasil, como pode ser visto na Tabela 11 a seguir.
+4. CONJUNTURA POPULACIONAL E DE DESENVOLVIMENTO DE RORAIMA 4.1. População De acordo com os dados do Censo de 2022 (IBGE, 2023), Roraima foi o estado com a maior variação populacional entre 2010 e 2022, com 41,25%, seguido de Santa Catarina com 21,78%. O estado apresentou uma taxa de crescimento maior que a média do Brasil (8,92%) e da região Norte (12,42%). Mesmo com a queda nas projeções populacionais, realizadas pelo IBGE para os próximos anos, o que pode não se confirmar, já que o fluxo migratório de venezuelanos ainda continua intenso, a população do estado continuará crescendo quase três vezem mais que o Brasil, como pode ser visto na Tabela 11 a seguir.
 
 Tabela 11 - População residente em Roraima, Região Norte e Brasil em 2010 e 2022 2010 2022 Variação Roraima 450.479 636.303 41,25% Região Norte 15.864.454 17.834.762 12,42% Brasil 190.755.799 207.750.291 8,92%
 
 Fonte: Censo - IBGE (2022). Elaboração: Seplan/CGEES/Dieaf.
 
-O ﬂuxo migratório intensiﬁcou o processo de crescimento populacional do estado, os dados do IBGE indicam uma taxa de crescimento acumulada no período entre 2015 e 2022 de mais de 30,5%, sendo grande parte desse contingente populacional, migrantes venezuelanos que buscam melhores qualidades de vida no nosso país.
+O fluxo migratório intensificou o processo de crescimento populacional do estado, os dados do IBGE indicam uma taxa de crescimento acumulada no período entre 2015 e 2022 de mais de 30,5%, sendo grande parte desse contingente populacional, migrantes venezuelanos que buscam melhores qualidades de vida no nosso país.
 
-Com relação a caracterização demográﬁca, as estimativas do IBGE para 2021 mostram que uma parcela signiﬁcativa da população se encontra em idade ativa, podendo contribuir de forma direta para o crescimento econômico do estado. Os dados mostram que os jovens e adultos representavam pouco mais de 63% da população, enquanto apenas 13,55% da população é de pessoas idosas.
+Com relação a caracterização demográfica, as estimativas do IBGE para 2021 mostram que uma parcela significativa da população se encontra em idade ativa, podendo contribuir de forma direta para o crescimento econômico do estado. Os dados mostram que os jovens e adultos representavam pouco mais de 63% da população, enquanto apenas 13,55% da população é de pessoas idosas.
 
-Com relação a população dos municípios, os impactos relativos ao processo migratório mais importantes são nos municípios de Pacaraima e Amajarí, cidades que cresceram mais de 80% no período intercensitário. Pacaraima foi a cidade que recebeu os maiores ﬂuxos de migrantes, por ser a cidade de fronteira com a Venezuela. Também chamaram atenção as cidades de Normandia e Uiramutã que tiveram crescimentos expressivos, mas vinculados às populações indígenas. A capital Boa Vista também obteve uma taxa de crescimento bastante elevada, que também é proveniente do processo migratório.
+Com relação a população dos municípios, os impactos relativos ao processo migratório mais importantes são nos municípios de Pacaraima e Amajarí, cidades que cresceram mais de 80% no período intercensitário. Pacaraima foi a cidade que recebeu os maiores fluxos de migrantes, por ser a cidade de fronteira com a Venezuela. Também chamaram atenção as cidades de Normandia e Uiramutã que tiveram crescimentos expressivos, mas vinculados às populações indígenas. A capital Boa Vista também obteve uma taxa de crescimento bastante elevada, que também é proveniente do processo migratório.
 
 Tabela 3 - População residente dos municípios do estado de Roraima. 2010 2022 Variação Amajarí 9.327 16.994 82,20% Alto Alegre 16.448 23.582 43,37% Boa Vista 284.313 408.157 43,56% Bonfim 10.943 16.169 47,76% Cantá 13.902 18.030 29,69% Caracaraí 18.398 20.780 12,95% Caroebe 8.114 10.555 30,08% Iracema 8.696 11.000 26,49% Mucajaí 14.792 17.058 15,32% Normandia 8.940 15.264 70,74% Pacaraima 10.433 19.317 85,15% Rorainópolis 24.279 29.932 23,28% São João da Baliza 6.769 8.011 18,35% São Luiz 6.750 6.192 -8,27% Uiramutã 8.375 13.764 64,35% Fonte: Censo - IBGE (2022). Elaboração: Seplan/CGEES/Dieaf.
 
@@ -1115,17 +1115,17 @@ De acordo com os censos de 2010 e 2022, Pacaraima e Boa Vista
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 48
 
-tiveram um crescimento populacional de aproximadamente 85,15% e 43,56%, respectivamente. A Tabela 12 mostra a população para os 15 municípios do estado nos anos de 2010 e 2022 e mostra a taxa de variação da população de cada município entre os dois períodos analisados. Além disso, os dados deixam claro a característica concentrada da população na capital Boa Vista, que representava aproximadamente 63,11% da população de Roraima em 2010 e passou a representar 64,30% em 2022. Os municípios de Rorainópolis, Alto Alegre, Caracaraí e Pacaraima compõem as quatro maiores populações, excluindo Boa Vista, representando em conjunto, 14,75% da população do estado em 2022. Por ﬁm, a Tabela 4 apresenta a projeção da população do estado de Roraima, de acordo com os dados do IBGE:
+tiveram um crescimento populacional de aproximadamente 85,15% e 43,56%, respectivamente. A Tabela 12 mostra a população para os 15 municípios do estado nos anos de 2010 e 2022 e mostra a taxa de variação da população de cada município entre os dois períodos analisados. Além disso, os dados deixam claro a característica concentrada da população na capital Boa Vista, que representava aproximadamente 63,11% da população de Roraima em 2010 e passou a representar 64,30% em 2022. Os municípios de Rorainópolis, Alto Alegre, Caracaraí e Pacaraima compõem as quatro maiores populações, excluindo Boa Vista, representando em conjunto, 14,75% da população do estado em 2022. Por fim, a Tabela 4 apresenta a projeção da população do estado de Roraima, de acordo com os dados do IBGE:
 
 Tabela 4 – Projeção da população de Roraima para os anos de 2022 a 2027. 2022 2023 2024 2025 2026 2027 Projeção da população 670.267 683.769 695.116 706.235 717.117 727.762 Fonte: IBGE (2022). Elaboração: Seplan/CGEES/Dieaf.
 
-4.2. Processo de desenvolvimento humano Com relação aos aspectos relacionados ao desenvolvimento econômico e bem-estar da população, Roraima vem avançando consideravelmente. Na Figura 10, são demonstrados os dados do Índice de Desenvolvimento Humano (IDH) do estado de Roraima em comparação com o IDH médio dos estados da região Norte, calculados usando informações de pesquisas populacionais amostrais, como a Pesquisa Nacional por Amostra de Domicílios (Pnad), do IBGE. No início da série, podemos perceber que Roraima possuía um IDH signiﬁcativamente maior que o IDH médio da região Norte, sendo a curva de crescimento desta um pouco mais inclinada, o que reduziu marginalmente a diferença do IDH entre as duas localidades entre os anos de 2012 e 2020. Especiﬁcamente em 2017, período que o estado passou por uma crise econômico/política, sofrendo intervenção do governo federal, o IDH do estado sofre um revés, enquanto o da região Norte continuou subindo com uma inclinação próxima do período anterior.
+4.2. Processo de desenvolvimento humano Com relação aos aspectos relacionados ao desenvolvimento econômico e bem-estar da população, Roraima vem avançando consideravelmente. Na Figura 10, são demonstrados os dados do Índice de Desenvolvimento Humano (IDH) do estado de Roraima em comparação com o IDH médio dos estados da região Norte, calculados usando informações de pesquisas populacionais amostrais, como a Pesquisa Nacional por Amostra de Domicílios (Pnad), do IBGE. No início da série, podemos perceber que Roraima possuía um IDH significativamente maior que o IDH médio da região Norte, sendo a curva de crescimento desta um pouco mais inclinada, o que reduziu marginalmente a diferença do IDH entre as duas localidades entre os anos de 2012 e 2020. Especificamente em 2017, período que o estado passou por uma crise econômico/política, sofrendo intervenção do governo federal, o IDH do estado sofre um revés, enquanto o da região Norte continuou subindo com uma inclinação próxima do período anterior.
 
 Figura 10 – IDH médio da Região Norte e de Roraima entre 2012 e 2021
 
 Fonte: IBGE. Elaboração: Seplan/CGEES/Dieaf.
 
-Em 2018, existiu uma recuperação, possivelmente, relacionada às ações do novo governo, que iniciou um período de recuperação econômica e de aumento da conﬁança dos empresários locais. Com isso, a curva do estado de Roraima teve uma inclinação mais íngreme do que a curva do IDH médio da região Norte nesses anos, especiﬁcamente. Entretanto, essa recuperação foi interrompida com a pandemia da Covid-19, tendo o estado sentido os impactos, com relação ao IDH, de forma mais intensa que a média da região Norte, fazendo com que no ano de 2021, pela primeira vez na série histórica analisada, o IDH médio da região Norte superasse o IDH do estado de Roraima.
+Em 2018, existiu uma recuperação, possivelmente, relacionada às ações do novo governo, que iniciou um período de recuperação econômica e de aumento da confiança dos empresários locais. Com isso, a curva do estado de Roraima teve uma inclinação mais íngreme do que a curva do IDH médio da região Norte nesses anos, especificamente. Entretanto, essa recuperação foi interrompida com a pandemia da Covid-19, tendo o estado sentido os impactos, com relação ao IDH, de forma mais intensa que a média da região Norte, fazendo com que no ano de 2021, pela primeira vez na série histórica analisada, o IDH médio da região Norte superasse o IDH do estado de Roraima.
 
 4.3. Impactos da migração no estado de Roraima O aprofundamento do bolivarianismo-chavista, após o início do governo de Nicolás Maduro na Venezuela, trouxe à tona uma crise humanitária complexa, com aspectos sociais, econômicos e políticos no país. A partir de 2013, deu-se início a uma diáspora de venezuelanos pelo mundo, chegando a mais de 7,7 milhões de pessoas que fugiram ou desistiram do país até setembro de 2023. Destes, mais de 6,5 milhões tiveram como destino países da América Latina ou Caribe (R4F, 2023).
 
@@ -1133,13 +1133,13 @@ O Brasil, por sua vez, foi o quarto país da região que mais recebeu venezuelan
 
 O processo migratório foi tão intenso em Roraima que o estado obteve uma taxa de crescimento populacional anual média de 2,9%, no período intercensitário, passando de 450.479, em 2010, para 636.303 em 2022, média muito maior que a do Brasil que foi apenas de 0,5% no mesmo período. O estado de Roraima cresceu 41,25% nesses 12 anos enquanto o Brasil como um todo cresceu apenas 8,92% (IBGE, Censo, 2010, 2022).
 
-Para se ter uma estimativa adequada do estoque de migrantes no estado de Roraima no período posterior a 2015, tem-se que considerar que antes de 2018 o controle de entrada dos migrantes venezuelanos no Brasil era muito incipiente. A fronteira não tinha nem de perto o controle que existe nos dias de hoje e o ﬂuxo de entrada e saída era intenso, mas estava vinculado ao comércio entre a população das cidades fronteiriças de Pacaraima (Brasil) e Santa Elena de Uairén (Venezuela). Após 2017, quando o ﬂuxo migratório se intensiﬁca, as autoridades passam a controlar e contabilizar com maior segurança estatística as entradas de venezuelanos no Brasil, que agora não tinham mais planos de voltar, mas sim de estabelecer moradia no nosso país, principalmente no estado de Roraima.
+Para se ter uma estimativa adequada do estoque de migrantes no estado de Roraima no período posterior a 2015, tem-se que considerar que antes de 2018 o controle de entrada dos migrantes venezuelanos no Brasil era muito incipiente. A fronteira não tinha nem de perto o controle que existe nos dias de hoje e o fluxo de entrada e saída era intenso, mas estava vinculado ao comércio entre a população das cidades fronteiriças de Pacaraima (Brasil) e Santa Elena de Uairén (Venezuela). Após 2017, quando o fluxo migratório se intensifica, as autoridades passam a controlar e contabilizar com maior segurança estatística as entradas de venezuelanos no Brasil, que agora não tinham mais planos de voltar, mas sim de estabelecer moradia no nosso país, principalmente no estado de Roraima.
 
-Desta forma, para realizar uma estimativa mais conﬁável do estoque de migrantes venezuelanos no estado de Roraima, foi considerado os registros de migrantes do Sistema de Registro Nacional Migratório (SisMigra) da Polícia Federal do
+Desta forma, para realizar uma estimativa mais confiável do estoque de migrantes venezuelanos no estado de Roraima, foi considerado os registros de migrantes do Sistema de Registro Nacional Migratório (SisMigra) da Polícia Federal do
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 49
 
-Brasil entre os anos de 2018-2022 e, para os anos de 2016-2017, foi realizada uma interpolação linear entre os anos de 2018 e 2015, considerando que em 2015 tiveram zero registros de entrada no estado (escolha do menor valor possível por precaução) e considerando que 2018 é o primeiro ano da série com dados mais conﬁáveis. No Gráﬁco 12, pode-se visualizar a estimativa do estoque de migrantes no estado de Roraima entre os anos de 2016 e 2022.
+Brasil entre os anos de 2018-2022 e, para os anos de 2016-2017, foi realizada uma interpolação linear entre os anos de 2018 e 2015, considerando que em 2015 tiveram zero registros de entrada no estado (escolha do menor valor possível por precaução) e considerando que 2018 é o primeiro ano da série com dados mais confiáveis. No Gráfico 12, pode-se visualizar a estimativa do estoque de migrantes no estado de Roraima entre os anos de 2016 e 2022.
 
 Durante o período analisado, o percentual de venezuelanos na população do estado de Roraima aumentou de 2,46% em 2016, para 21,63% em 2019 e chegou a impressionantes 29,42% em 2022, considerando uma interpolação linear entre os censos de 2010 e de 2022.
 
@@ -1147,57 +1147,57 @@ Gráfico 12 – Estoque de migrantes venezuelanos no estado de Roraima
 
 Fonte: SISMIGRA. Elaboração: Seplan/CGEES/Dieaf.
 
-Em conjunto com essa pressão populacional, existiu uma pressão por adequação das políticas públicas, principalmente nas áreas de educação, saúde e segurança pública, o que se tornou um enorme desafio para um estado tão pequeno. Sendo importante lembrar que, durante esse período de readequação orçamentária, o estado de Roraima não obteve uma contrapartida especíﬁca do governo federal para cobrir os gastos que não são apenas do estado de Roraima, mas sim de toda a nação brasileira. Neste sentido, o estado de Roraima arcou com grande parte das despesas ligadas ao acolhimento do povo venezuelano e teve que realizar uma enorme readequação de políticas públicas, sofrendo alterações signiﬁcativas no seu quantitativo de pessoal, o que foi de extrema necessidade para cumprir a força tarefa necessária à continuação da oferta de serviços públicos.
+Em conjunto com essa pressão populacional, existiu uma pressão por adequação das políticas públicas, principalmente nas áreas de educação, saúde e segurança pública, o que se tornou um enorme desafio para um estado tão pequeno. Sendo importante lembrar que, durante esse período de readequação orçamentária, o estado de Roraima não obteve uma contrapartida específica do governo federal para cobrir os gastos que não são apenas do estado de Roraima, mas sim de toda a nação brasileira. Neste sentido, o estado de Roraima arcou com grande parte das despesas ligadas ao acolhimento do povo venezuelano e teve que realizar uma enorme readequação de políticas públicas, sofrendo alterações significativas no seu quantitativo de pessoal, o que foi de extrema necessidade para cumprir a força tarefa necessária à continuação da oferta de serviços públicos.
 
-Além da população que se ﬁxou em Roraima, um contingente extremamente elevado de venezuelanos esteve em trânsito no estado, utilizando, muitas vezes, mesmo que por curtos períodos, a rede estadual de saúde, educação, o sistema prisional, e os serviços de segurança pública, custeados com recursos estaduais.
+Além da população que se fixou em Roraima, um contingente extremamente elevado de venezuelanos esteve em trânsito no estado, utilizando, muitas vezes, mesmo que por curtos períodos, a rede estadual de saúde, educação, o sistema prisional, e os serviços de segurança pública, custeados com recursos estaduais.
 
 5. ADENDO - ATUAÇÃO DA AGÊNCIA DE FOMENTO DO ESTADO DE RORAIMA Em referência ao que estabelece o art. 78 do Projeto de Lei de Diretrizes Orçamentárias para o exercício 2025, detalha-se a seguir tópicos esclarecedores acerca da atuação da Agência de Fomento do Estado de Roraima (Desenvolve Roraima), como adendo a este anexo, considerando os dados e informações do Ofício n. 8/2024/DESENVOLVERR/DIRAF.
 
 5.1 Política de Aplicação de Recursos da Agência de Fomento do Estado de Roraima A Agência de Fomento do Estado de Roraima (Desenvolve Roraima) participa do programa Desenvolvimento dos Setores Produtivos, executando a ação: Fomento ao Desenvolvimento Sustentável dos Setores Produtivos. Em consonância com as propostas governamentais, estimula o protagonismo dos agentes locais na construção do seu próprio processo de crescimento e contribui para com o desenvolvimento sustentável do estado, redução de desigualdades de renda, criação de empregos e modernização das estruturas produtivas.
 
-A Desenvolve Roraima, como Instituição Financeira, serve ao estado de Roraima como instrumento de desenvolvimento e deve atuar de forma a minimizar as incompletudes dos sistemas ﬁnanceiros, canalizando capital para projetos de investimento, focando em setores estratégicos ou que apresentem externalidades positivas. Pode contribuir como agente repassador dos desembolsos dos bancos federais, principalmente dos que contam com baixa capilaridade.
+A Desenvolve Roraima, como Instituição Financeira, serve ao estado de Roraima como instrumento de desenvolvimento e deve atuar de forma a minimizar as incompletudes dos sistemas financeiros, canalizando capital para projetos de investimento, focando em setores estratégicos ou que apresentem externalidades positivas. Pode contribuir como agente repassador dos desembolsos dos bancos federais, principalmente dos que contam com baixa capilaridade.
 
-As Agências de Fomento são instituições ﬁnanceiras especialíssimas, dado que seu propósito é o desenvolvimento, e não primariamente o lucro ﬁnanceiro. Enfrentam o desaﬁo de se legitimarem frente às demandas do governo e às expectativas das populações governadas e da sociedade de um modo geral. Segundo estudos da ABDE (Agência Brasileira de Desenvolvimento), a Desenvolve Roraima faz parte dos cerca de 60% (sessenta por cento) das agências de fomento consideradas de menor porte e que se encontram ainda em estágio inicial de desenvolvimento.
+As Agências de Fomento são instituições financeiras especialíssimas, dado que seu propósito é o desenvolvimento, e não primariamente o lucro financeiro. Enfrentam o desafio de se legitimarem frente às demandas do governo e às expectativas das populações governadas e da sociedade de um modo geral. Segundo estudos da ABDE (Agência Brasileira de Desenvolvimento), a Desenvolve Roraima faz parte dos cerca de 60% (sessenta por cento) das agências de fomento consideradas de menor porte e que se encontram ainda em estágio inicial de desenvolvimento.
 
-Essas instituições operam menos de 50 milhões de reais por ano, dispõem de capitalização inferior a 100 milhões de reais, contam com um quadro de colaboradores inferior a 100 proﬁssionais, operam um conjunto limitado de produtos de crédito, com capital próprio e em geral têm pouca margem para captar e repassar recursos de terceiros.
+Essas instituições operam menos de 50 milhões de reais por ano, dispõem de capitalização inferior a 100 milhões de reais, contam com um quadro de colaboradores inferior a 100 profissionais, operam um conjunto limitado de produtos de crédito, com capital próprio e em geral têm pouca margem para captar e repassar recursos de terceiros.
 
-Precisariam, portanto, segundo a ABDE, implementar medidas estratégicas que as adequem, as tornem mais modernas e eﬁcientes em relação ao seu papel de fomento nos ambientes de negócios nos estados. Precisam ainda implementar um novo conceito de administração, otimizando o uso dos recursos públicos, com foco no desempenho organizacional e melhoria dos serviços prestados, a partir da utilização de novas ferramentas de gestão.
+Precisariam, portanto, segundo a ABDE, implementar medidas estratégicas que as adequem, as tornem mais modernas e eficientes em relação ao seu papel de fomento nos ambientes de negócios nos estados. Precisam ainda implementar um novo conceito de administração, otimizando o uso dos recursos públicos, com foco no desempenho organizacional e melhoria dos serviços prestados, a partir da utilização de novas ferramentas de gestão.
 
-Dentre os objetivos da Desenvolve Roraima, encontram-se o apoio a programas, projetos de desenvolvimento econômico e social no estado de Roraima, mediante a concessão de ﬁnanciamentos de capital ﬁxo, semiﬁxo e de giro associado, através de recursos próprios e/ou fundos constitucionais, estaduais, municipais, e de organismos nacionais e internacionais de desenvolvimento, entre outros.
+Dentre os objetivos da Desenvolve Roraima, encontram-se o apoio a programas, projetos de desenvolvimento econômico e social no estado de Roraima, mediante a concessão de financiamentos de capital fixo, semifixo e de giro associado, através de recursos próprios e/ou fundos constitucionais, estaduais, municipais, e de organismos nacionais e internacionais de desenvolvimento, entre outros.
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 50
 
-As ações deﬁnidas no planejamento estratégico da Desenvolve Roraima têm sido norteadas a partir do plano de desenvolvimento sustentável de longo prazo do governo do estado de Roraima, o Roraima 2030.
+As ações definidas no planejamento estratégico da Desenvolve Roraima têm sido norteadas a partir do plano de desenvolvimento sustentável de longo prazo do governo do estado de Roraima, o Roraima 2030.
 
-5.2 A deﬁnição das prioridades setoriais para a concessão de créditos, ﬁnanciamentos e outros decorrentes das autorizações e condições de concessão pela Agência A Desenvolve Roraima tem trabalhado com linhas de crédito voltadas para pessoas físicas e jurídicas (autônomos, microempreendedor individual, microempresas optantes pelo Simples Nacional e empresas de pequeno porte), além de pequenos e médios produtores rurais, buscando promover a economia por meio da oferta de recursos para aqueles que empreendam atividades que incentivem a promoção do desenvolvimento do estado de Roraima.
+5.2 A definição das prioridades setoriais para a concessão de créditos, financiamentos e outros decorrentes das autorizações e condições de concessão pela Agência A Desenvolve Roraima tem trabalhado com linhas de crédito voltadas para pessoas físicas e jurídicas (autônomos, microempreendedor individual, microempresas optantes pelo Simples Nacional e empresas de pequeno porte), além de pequenos e médios produtores rurais, buscando promover a economia por meio da oferta de recursos para aqueles que empreendam atividades que incentivem a promoção do desenvolvimento do estado de Roraima.
 
-Continua vigente o termo de cooperação entre a Desenvolve Roraima e o Sebrae, com o intuito de potencializar o acesso aos pequenos negócios à ﬁnanciamentos e empréstimos com a utilização de aval complementar através do Fundo de Aval para Micro e Pequenas Empresas (Fampe) como garantia adicional para os casos em que seja necessária a complementação daquelas apresentadas pelos solicitantes do crédito.
+Continua vigente o termo de cooperação entre a Desenvolve Roraima e o Sebrae, com o intuito de potencializar o acesso aos pequenos negócios à financiamentos e empréstimos com a utilização de aval complementar através do Fundo de Aval para Micro e Pequenas Empresas (Fampe) como garantia adicional para os casos em que seja necessária a complementação daquelas apresentadas pelos solicitantes do crédito.
 
 A Desenvolve Roraima participa ativamente do Programa Governo Presente, oferecendo atendimento e orientação do microcrédito a empreendedores a todos os municípios do estado.
 
 Além de seus próprios recursos, a Desenvolve Roraima participa da gestão e do controle das operações de crédito provenientes do Fundo de Desenvolvimento Econômico e Social do Estado de Roraima (Funder), do Fundo de Desenvolvimento Industrial do Estado de Roraima (FDI) e do Fundo Estadual de Aval. Cada um destes fundos busca, de diferentes formas, desenvolver a economia e fomentar o desenvolvimento e o progresso do estado de Roraima.
 
-A Desenvolve Roraima está inserida no eixo de desenvolvimento sustentável e está envolvida no processo de elaboração da Política Estadual de Impulsionamento do Desenvolvimento Econômico-Ambiental de Baixas Emissões de Roraima, e, ainda, do Sistema Jurisdicional de Redução das Emissões por Desmatamento e Degradação (REDD+) e Pagamento por Serviços Ambientais (PSA), visando implementar uma política de valorização dos ativos ﬂorestais do estado, como forma de conciliar desenvolvimento produtivo com conservação dos recursos naturais.
+A Desenvolve Roraima está inserida no eixo de desenvolvimento sustentável e está envolvida no processo de elaboração da Política Estadual de Impulsionamento do Desenvolvimento Econômico-Ambiental de Baixas Emissões de Roraima, e, ainda, do Sistema Jurisdicional de Redução das Emissões por Desmatamento e Degradação (REDD+) e Pagamento por Serviços Ambientais (PSA), visando implementar uma política de valorização dos ativos florestais do estado, como forma de conciliar desenvolvimento produtivo com conservação dos recursos naturais.
 
-O governo de Roraima para fortalecer o empreendedorismo feminino instituiu o projeto Potencializando Mulheres, realizado em parceria com a Secretaria do Trabalho e Bem-estar Social (Setrabes) e ﬁnanciado pela Desenvolve Roraima, que custeia microempreendedoras com até R$ 5 mil. O projeto prevê ﬁnanciamento principalmente para os ramos da beleza, artesanato e alimentação.
+O governo de Roraima para fortalecer o empreendedorismo feminino instituiu o projeto Potencializando Mulheres, realizado em parceria com a Secretaria do Trabalho e Bem-estar Social (Setrabes) e financiado pela Desenvolve Roraima, que custeia microempreendedoras com até R$ 5 mil. O projeto prevê financiamento principalmente para os ramos da beleza, artesanato e alimentação.
 
 O governo do estado, com ações integradas pela Seadi, Iteraima, Femarh, Aderr, Iater e Desenvolve Roraima, por intermédio do Agro em Campo, com seus quatro pilares fundamentais (regularização fundiária, licenciamento ambiental, assistência técnica e crédito), busca fortalecer o agronegócio roraimense em todo o estado, por meio da agricultura familiar e indígena, disponibilizando, por meio do Funder, crédito assistido aos produtores rurais. Esses recursos continuarão permitindo executar projetos como: irrigação, casas de farinhas, apicultura, fruticultura, a aquisição de implementos agrícolas, dentre outros.
 
-Um outro programa prioritário do governo estadual que a Desenvolve Roraima está inserida é o de incentivos para agricultura familiar, denominado Agro Sustentável, com a ﬁnalidade de aumentar os níveis de produção, produtividade, preservação ambiental e rendimento econômico das atividades do setor primário, com ênfase no preparo e/ou recuperação de áreas alteradas, custeio agropecuário, aquisição insumos, semoventes, máquinas e equipamentos agrícolas e produtos extrativos, visando o aumento dos níveis de produção, produtividade e rendimento econômico das atividades produtivas do setor primário e extrativista.
+Um outro programa prioritário do governo estadual que a Desenvolve Roraima está inserida é o de incentivos para agricultura familiar, denominado Agro Sustentável, com a finalidade de aumentar os níveis de produção, produtividade, preservação ambiental e rendimento econômico das atividades do setor primário, com ênfase no preparo e/ou recuperação de áreas alteradas, custeio agropecuário, aquisição insumos, semoventes, máquinas e equipamentos agrícolas e produtos extrativos, visando o aumento dos níveis de produção, produtividade e rendimento econômico das atividades produtivas do setor primário e extrativista.
 
-Os recursos do Funder são aplicados com interveniência da Desenvolve Roraima e destinam-se a ﬁnanciar, primordialmente, investimentos e/ou custeio aos produtores rurais, especialmente para atender a agricultura e a pecuária familiar, indígena e extrativista, incluindo suas cooperativas e associações. A execução das prestações de serviços de assistência técnica é da competência do órgão de Assistência Técnica oﬁcial do estado de Roraima, o Iater (Instituto de Assistência Técnica e Extensão Rural), que mapeia, por meio das Casas do Produtor Rural, potenciais negócios que podem ser ﬁnanciados. O ﬁnanciamento será usado para compra de mercadoria, matéria-prima ou bens produtivos, como insumos agrícolas para irrigação, calcário, máquinas e equipamentos tecnológicos.
+Os recursos do Funder são aplicados com interveniência da Desenvolve Roraima e destinam-se a financiar, primordialmente, investimentos e/ou custeio aos produtores rurais, especialmente para atender a agricultura e a pecuária familiar, indígena e extrativista, incluindo suas cooperativas e associações. A execução das prestações de serviços de assistência técnica é da competência do órgão de Assistência Técnica oficial do estado de Roraima, o Iater (Instituto de Assistência Técnica e Extensão Rural), que mapeia, por meio das Casas do Produtor Rural, potenciais negócios que podem ser financiados. O financiamento será usado para compra de mercadoria, matéria-prima ou bens produtivos, como insumos agrícolas para irrigação, calcário, máquinas e equipamentos tecnológicos.
 
-5.3 A estimativa do volume de recursos destinados a ﬁnanciar empreendimentos diversos no exercício ﬁnanceiro de 2025, distribuída consoante a natureza das atividades beneficiadas Com o objetivo de possibilitar à Desenvolve Roraima cumprir com o seu papel de Instituição Financeira de Desenvolvimento do Estado e contribuir para a retomada da economia estadual, visando a incentivar a geração de emprego e renda, solicitamos ao governo do estado de Roraima, na condição de acionista majoritário, que disponibilize o valor de R$50.000.000,00 (cinquenta milhões de reais) para aumento de capital da agência.
+5.3 A estimativa do volume de recursos destinados a financiar empreendimentos diversos no exercício financeiro de 2025, distribuída consoante a natureza das atividades beneficiadas Com o objetivo de possibilitar à Desenvolve Roraima cumprir com o seu papel de Instituição Financeira de Desenvolvimento do Estado e contribuir para a retomada da economia estadual, visando a incentivar a geração de emprego e renda, solicitamos ao governo do estado de Roraima, na condição de acionista majoritário, que disponibilize o valor de R$50.000.000,00 (cinquenta milhões de reais) para aumento de capital da agência.
 
-Dessa forma, a Desenvolve Roraima disponibilizará esse valor de recursos próprios, advindos de aporte do acionista majoritário, e estima que serão disponibilizados para o Funder o mesmo valor, R$ 50.000.000,00 (cinquenta milhões de reais), de forma que possamos ﬁnanciar empreendimentos diversos, com linhas de crédito voltadas para pessoas físicas e jurídicas (autônomos, microempreendedor individual, microempresas optantes pelo Simples Nacional e empresas de pequeno porte), além de pequenos e médios produtores rurais da agricultura familiar, indígena e extrativista, buscando promover a economia por meio da oferta de recursos para aqueles que empreendam atividades que incentivem a promoção do desenvolvimento do estado de Roraima.
+Dessa forma, a Desenvolve Roraima disponibilizará esse valor de recursos próprios, advindos de aporte do acionista majoritário, e estima que serão disponibilizados para o Funder o mesmo valor, R$ 50.000.000,00 (cinquenta milhões de reais), de forma que possamos financiar empreendimentos diversos, com linhas de crédito voltadas para pessoas físicas e jurídicas (autônomos, microempreendedor individual, microempresas optantes pelo Simples Nacional e empresas de pequeno porte), além de pequenos e médios produtores rurais da agricultura familiar, indígena e extrativista, buscando promover a economia por meio da oferta de recursos para aqueles que empreendam atividades que incentivem a promoção do desenvolvimento do estado de Roraima.
 
 5.4 Demais informações sobre os assuntos e competências da Agência de Fomento do Estado de Roraima A Desenvolve Roraima, portanto, continuará adotando, como prática
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 51
 
-de gestão, regras de governança corporativa, de transparência e de estruturas voltadas para o gerenciamento de riscos e controles internos, em consonância com as disposições regulamentadas por lei, ou por normas editadas pelo Conselho Monetário Nacional, por resoluções do Banco Central do Brasil e quaisquer recomendações dos órgãos ﬁscalizadores. Permanecerá em busca do aprimoramento constante de processos e de normas que afetam diretamente o desempenho da agência.
+de gestão, regras de governança corporativa, de transparência e de estruturas voltadas para o gerenciamento de riscos e controles internos, em consonância com as disposições regulamentadas por lei, ou por normas editadas pelo Conselho Monetário Nacional, por resoluções do Banco Central do Brasil e quaisquer recomendações dos órgãos fiscalizadores. Permanecerá em busca do aprimoramento constante de processos e de normas que afetam diretamente o desempenho da agência.
 
-A alta administração da Desenvolve Roraima ratiﬁca que o governo do estado, na condição de acionista majoritário, vem enviando esforços para o viabilizar a sustentabilidade e continuidade dessa instituição e para permitir sua atuação em consonância com sua missão e com seus valores institucionais, de forma a oferecer soluções ﬁnanceiras e técnicas para o desenvolvimento do estado, com ética, transparência e imparcialidade para o atendimento ao interesse coletivo da sociedade roraimense.
+A alta administração da Desenvolve Roraima ratifica que o governo do estado, na condição de acionista majoritário, vem enviando esforços para o viabilizar a sustentabilidade e continuidade dessa instituição e para permitir sua atuação em consonância com sua missão e com seus valores institucionais, de forma a oferecer soluções financeiras e técnicas para o desenvolvimento do estado, com ética, transparência e imparcialidade para o atendimento ao interesse coletivo da sociedade roraimense.
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14026054 SEI 16101.000640/2024.05 / pg. 52
 
@@ -3707,7 +3707,7 @@ Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 177
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
-Através da experiência verificada, ano a ano, e das consequentes constatações tomar- se-ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
+Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se-ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
 
 A presente Avaliação tomou por base os dados cadastrais e outras informações fornecidas pela administração técnica do Instituto objeto desta avaliação.
 
@@ -4161,7 +4161,7 @@ DEMAIS RISCOS FISCAIS PASSIVOS PROVIDÊNCIAS Descrição Valor (R$ 1,00) Descri�
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 200
 
-FONTE: SEI 12664425, PROCURADORIA-GERAL DO ESTADO DE RORAIMA, Data da emissão 30/04/2024 e hora de emissão 12:29; SEI 12778242, SECRETARIA DE ESTADO DA FAZENDA, Data de emissão 30/04/2024 e hora de emissão12:29. NOTA: A Procuradoria-Geral do Estado de Roraima apresentou informações quanto às potenciais condenações judiciais e acordos judiciais e extrajudiciais capazes de afetar as contas públicas de modo imprevisto. Da consolidação das informações repassadas (Ofício n. 6/2024/PGE/GAB/ASSEP-SEI 12664425) destacam-se: \* Procuradoria Trabalhista: “de acordo com o levantamento feito pela chefe do setor, as possíveis condenações do estado podem chegar à cifra de R$ 4.347.000,00 (quatro milhões trezentos e quarenta e sete mil reais) somando-se o valor das causas e das sentenças já proferidas nas ações com valor da causa mais significativo.”; \* Contencioso Fiscal: os procuradores do estado apresentam relatório de possíveis condenações do estado em embargos à execução ﬁscal - vide documento 12447150, no valor total de R$ 230.107.825,98; \* Procuradoria Imobiliária: “De acordo com as informações levantadas pelo chefe do setor, as potenciais condenações do estado somam o montante de R$ 19.000,000,00 (dezenove milhões) - vide Memorando 37- 12231412 e Memorando 39 - 12233451” Ressalta-se que algumas especializadas como a Procuradoria de Pessoal e a Procuradoria Judicial Comum apresentaram apenas o volume de processos ativos, sem mensurar os possíveis riscos fiscais para 2025: \* Procuradoria de Pessoal: “não foi possível realizar o levantamento das possíveis condenações do Estado no prazo avençado, em razão do enorme volume de processos desta especializada (mais de 4.000 processos), uma vez que a análise deverá ser feita manualmente”; \* Procuradoria Judicial Comum: “De acordo com as informações prestadas pelo Procurador do Estado, Dr Temair Carlos de Siqueira, por meio do Memorando 35 - 8319088, em razão da ausência de uma ferramenta tecnológica que contemple informação segura acerca de potenciais condenações judiciais, o que se pode informar é que existem centenas de ações vinculadas ao tema SAÚDE PÚBLICA, que constituem o chamado fenômeno da Judicialização da Saúde. E que, segundo o relatório do Comitê Estadual de Saúde de Roraima – Núcleo de Apoio Técnico do Judiciário, o valor médio por processo em 2022 foi de R$ 58.566,69 (cinquenta e oito mil, quinhentos e sessenta e seis reais e sessenta e nove centavos). Ao ﬁnal, informa sobre a existência da ação popular em que se discute os efeitos da Lei estadual n. 1.687/2022 e os atos administrativos dela decorrentes, mais especiﬁcamente o repasse ﬁnanceiro no valor de R$ 69,8 milhões aos 12 municípios do interior do Estado que decretaram situação de emergência/calamidade em decorrência dos efeitos causados pelas fortes chuvas que assolam municípios. (Processo n. 0823088-22.2022.8.23.0010).”
+FONTE: SEI 12664425, PROCURADORIA-GERAL DO ESTADO DE RORAIMA, Data da emissão 30/04/2024 e hora de emissão 12:29; SEI 12778242, SECRETARIA DE ESTADO DA FAZENDA, Data de emissão 30/04/2024 e hora de emissão12:29. NOTA: A Procuradoria-Geral do Estado de Roraima apresentou informações quanto às potenciais condenações judiciais e acordos judiciais e extrajudiciais capazes de afetar as contas públicas de modo imprevisto. Da consolidação das informações repassadas (Ofício n. 6/2024/PGE/GAB/ASSEP-SEI 12664425) destacam-se: \* Procuradoria Trabalhista: “de acordo com o levantamento feito pela chefe do setor, as possíveis condenações do estado podem chegar à cifra de R$ 4.347.000,00 (quatro milhões trezentos e quarenta e sete mil reais) somando-se o valor das causas e das sentenças já proferidas nas ações com valor da causa mais significativo.”; \* Contencioso Fiscal: os procuradores do estado apresentam relatório de possíveis condenações do estado em embargos à execução fiscal - vide documento 12447150, no valor total de R$ 230.107.825,98; \* Procuradoria Imobiliária: “De acordo com as informações levantadas pelo chefe do setor, as potenciais condenações do estado somam o montante de R$ 19.000,000,00 (dezenove milhões) - vide Memorando 37- 12231412 e Memorando 39 - 12233451” Ressalta-se que algumas especializadas como a Procuradoria de Pessoal e a Procuradoria Judicial Comum apresentaram apenas o volume de processos ativos, sem mensurar os possíveis riscos fiscais para 2025: \* Procuradoria de Pessoal: “não foi possível realizar o levantamento das possíveis condenações do Estado no prazo avençado, em razão do enorme volume de processos desta especializada (mais de 4.000 processos), uma vez que a análise deverá ser feita manualmente”; \* Procuradoria Judicial Comum: “De acordo com as informações prestadas pelo Procurador do Estado, Dr Temair Carlos de Siqueira, por meio do Memorando 35 - 8319088, em razão da ausência de uma ferramenta tecnológica que contemple informação segura acerca de potenciais condenações judiciais, o que se pode informar é que existem centenas de ações vinculadas ao tema SAÚDE PÚBLICA, que constituem o chamado fenômeno da Judicialização da Saúde. E que, segundo o relatório do Comitê Estadual de Saúde de Roraima – Núcleo de Apoio Técnico do Judiciário, o valor médio por processo em 2022 foi de R$ 58.566,69 (cinquenta e oito mil, quinhentos e sessenta e seis reais e sessenta e nove centavos). Ao final, informa sobre a existência da ação popular em que se discute os efeitos da Lei estadual n. 1.687/2022 e os atos administrativos dela decorrentes, mais especificamente o repasse financeiro no valor de R$ 69,8 milhões aos 12 municípios do interior do Estado que decretaram situação de emergência/calamidade em decorrência dos efeitos causados pelas fortes chuvas que assolam municípios. (Processo n. 0823088-22.2022.8.23.0010).”
 
 ANEXO III - DEMONSTRATIVO DE RISCOS FISCAIS E PROVIDÊNCIAS 2025
 
@@ -4169,19 +4169,19 @@ O Anexo de Riscos Fiscais da Lei de Diretrizes Orçamentárias para o exercício
 
 A base legal desta disposição é o art. 4º, § 3º da Lei de Responsabilidade Fiscal (Lei Complementar n. 101/2000) que estabelece: “A Lei de Diretrizes Orçamentárias conterá Anexo de Riscos Fiscais, onde serão avaliados os passivos contingentes e outros riscos capazes de afetar as contas públicas, informando as providências a serem tomadas, caso se concretizem”.
 
-As informações consolidadas sobre o tema estão dispostas a seguir: O objetivo maior do estado é promover o bem estar da população. Para tanto, deve exercer de forma eﬁciente e eﬁcaz a atividade ﬁnanceira que lhe compete, captando e gerindo a aplicação dos recursos. Assim, atividade ﬁnanceira exercida pelo estado abarca tanto as receitas quanto as despesas públicas. As obrigações ﬁnanceiras estaduais apresentam-se como um ramo da atividade ﬁnanceira do estado, englobando os compromissos governamentais destinados ao funcionamento da Administração pública. O Manual de Demonstrativos Fiscais (MDF), elaborado pela Secretaria do Tesouro Nacional deﬁne os Riscos Fiscais da seguinte forma: “Riscos Fiscais podem ser conceituados como a possibilidade da ocorrência de eventos que venham impactar negativamente as contas públicas, eventos estes resultantes da realização das ações previstas no programa de trabalho para o exercício ou decorrentes das metas de resultado, correspondendo, assim, aos riscos provenientes das obrigações financeiras do governo”.
+As informações consolidadas sobre o tema estão dispostas a seguir: O objetivo maior do estado é promover o bem estar da população. Para tanto, deve exercer de forma eficiente e eficaz a atividade financeira que lhe compete, captando e gerindo a aplicação dos recursos. Assim, atividade financeira exercida pelo estado abarca tanto as receitas quanto as despesas públicas. As obrigações financeiras estaduais apresentam-se como um ramo da atividade financeira do estado, englobando os compromissos governamentais destinados ao funcionamento da Administração pública. O Manual de Demonstrativos Fiscais (MDF), elaborado pela Secretaria do Tesouro Nacional define os Riscos Fiscais da seguinte forma: “Riscos Fiscais podem ser conceituados como a possibilidade da ocorrência de eventos que venham impactar negativamente as contas públicas, eventos estes resultantes da realização das ações previstas no programa de trabalho para o exercício ou decorrentes das metas de resultado, correspondendo, assim, aos riscos provenientes das obrigações financeiras do governo”.
 
-Além da deﬁnição de Risco Fiscal, o MDF evidencia a classiﬁcação das obrigações financeiras do governo, conforme demonstrado abaixo: Quanto à Transparência: Explícitas – estabelecidas por lei ou contrato; Implícitas – obrigação moral ou esperada do governo, devido a expectativas do público, pressão política ou à histórica intervenção do Estado na economia.
+Além da definição de Risco Fiscal, o MDF evidencia a classificação das obrigações financeiras do governo, conforme demonstrado abaixo: Quanto à Transparência: Explícitas – estabelecidas por lei ou contrato; Implícitas – obrigação moral ou esperada do governo, devido a expectativas do público, pressão política ou à histórica intervenção do Estado na economia.
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 201
 
 Quanto à possibilidade de ocorrência: Direta – de ocorrência certa, previsíveis e baseadas em algum fator bem conhecido; Contingentes – associadas à ocorrência de algum evento particular, que pode ou não acontecer, e cuja probabilidade de ocorrência e magnitude são difíceis de prever; em outras palavras, as obrigações contingentes podem ou não se transformar em dívida, dependendo da concretização de determinado evento.
 
-As obrigações explícitas, cuja probabilidade de ocorrência é direta, devem constar na Lei Orçamentária Anual por serem de ocorrência certa, não se classiﬁcando como riscos ﬁscais. Contudo, eventos que modiﬁquem tais obrigações de forma a alterar negativamente o equilíbrio das contas são entendidos como um tipo de risco ﬁscal, denominados riscos orçamentários. Alguns exemplos de riscos orçamentários: frustração na arrecadação da receita; restituição de tributos realizada a maior do que a prevista; discrepância entre as projeções e os valores observados do nível de atividade econômica, taxa de inﬂação, taxa de câmbio, afetando a quantia arrecadada; discrepância entre as projeções e os valores observados da taxa de juros e taxa de câmbio incidente sobre títulos vincendos; e ocorrência de situação de calamidade pública que demandem do estado ações emergenciais, com o consequente aumento de despesas.
+As obrigações explícitas, cuja probabilidade de ocorrência é direta, devem constar na Lei Orçamentária Anual por serem de ocorrência certa, não se classificando como riscos fiscais. Contudo, eventos que modifiquem tais obrigações de forma a alterar negativamente o equilíbrio das contas são entendidos como um tipo de risco fiscal, denominados riscos orçamentários. Alguns exemplos de riscos orçamentários: frustração na arrecadação da receita; restituição de tributos realizada a maior do que a prevista; discrepância entre as projeções e os valores observados do nível de atividade econômica, taxa de inflação, taxa de câmbio, afetando a quantia arrecadada; discrepância entre as projeções e os valores observados da taxa de juros e taxa de câmbio incidente sobre títulos vincendos; e ocorrência de situação de calamidade pública que demandem do estado ações emergenciais, com o consequente aumento de despesas.
 
 Como exemplo das obrigações implícitas diretas, decorrentes da expectativa da sociedade em relação à postura do governo, podem-se citar os serviços de assistência e seguridade social ainda não previstos, enquanto como exemplos de obrigações implícitas contingentes podem-se citar a assistência a catástrofes, bem como, a assunção de passivos de entidades privatizadas.
 
-As obrigações explícitas contingentes, também denominadas passivos contingentes, são aquelas decorrentes de compromissos ﬁrmados pelo ente e que só gerarão compromisso de pagamento depois da materialização de determinado evento. Também podem ser uma obrigação presente que surge devido a eventos passados, mas não é reconhecida, ou porque a probabilidade de pagamento pelo estado é baixa, ou porque o valor da obrigação não pode ser estimado com segurança.
+As obrigações explícitas contingentes, também denominadas passivos contingentes, são aquelas decorrentes de compromissos firmados pelo ente e que só gerarão compromisso de pagamento depois da materialização de determinado evento. Também podem ser uma obrigação presente que surge devido a eventos passados, mas não é reconhecida, ou porque a probabilidade de pagamento pelo estado é baixa, ou porque o valor da obrigação não pode ser estimado com segurança.
 
 Contudo, a estimativa dos passivos contingentes depende de fatores externos, tornando de difícil precisão a sua mensuração.
 
@@ -4189,9 +4189,9 @@ Os exemplos mais comuns de passivos contingentes são: demandas judiciais contra
 
 A Lei de Responsabilidade Fiscal estabeleceu que a Lei de Diretrizes Orçamentárias deverá conter o Anexo de Riscos Fiscais, onde serão avaliados os riscos capazes de afetar as contas públicas, informando as providências a serem tomadas, caso se concretizem.
 
-DEMANDAS JUDICIAIS Foram prestadas informações pela Procuradoria-Geral do Estado (PGE/RR) por meio do Sistema Eletrônico de Informações (SEI), Processo n. 16101.000427/2024-95, que apresentam potenciais riscos ﬁnanceiros em resposta à solicitação da Seplan mediante OFÍCIO N. 513/2024/SEPLAN/GAB (12161118), o qual solicita informações para subsidiar a elaboração do Projeto de Lei de Diretrizes Orçamentárias para o exercício de 2025.
+DEMANDAS JUDICIAIS Foram prestadas informações pela Procuradoria-Geral do Estado (PGE/RR) por meio do Sistema Eletrônico de Informações (SEI), Processo n. 16101.000427/2024-95, que apresentam potenciais riscos financeiros em resposta à solicitação da Seplan mediante OFÍCIO N. 513/2024/SEPLAN/GAB (12161118), o qual solicita informações para subsidiar a elaboração do Projeto de Lei de Diretrizes Orçamentárias para o exercício de 2025.
 
-DA RECEITA E DESPESA Os riscos orçamentários se constituem dos desvios entre as projeções das receitas e despesas durante a elaboração do orçamento e os seus valores efetivamente realizados durante a execução orçamentária, assim como as variáveis e coeﬁcientes que se relacionam diretamente aos valores estimados. Os desvios podem ocorrer em razão de alterações no cenário econômico e índices observados de inﬂação, e ainda, em função de modiﬁcações constitucionais e legais que introduzam novas obrigações para o estado.
+DA RECEITA E DESPESA Os riscos orçamentários se constituem dos desvios entre as projeções das receitas e despesas durante a elaboração do orçamento e os seus valores efetivamente realizados durante a execução orçamentária, assim como as variáveis e coeficientes que se relacionam diretamente aos valores estimados. Os desvios podem ocorrer em razão de alterações no cenário econômico e índices observados de inflação, e ainda, em função de modificações constitucionais e legais que introduzam novas obrigações para o estado.
 
 A projeção de receita do estado de Roraima para o período de 2021/2024 tem como base a estimativa de receita do Tesouro Estadual e a Lei Orçamentária Anual de 2023, adotando como parâmetros de projeção que as receitas e despesas serão orçadas a valor corrente de 2023, considerando-se ainda,
 
@@ -4201,19 +4201,19 @@ o cenário apresentado nos meses anteriores ao seu encaminhamento, quanto a real
 
 Deve-se ressaltar que o estado de Roraima depende dos recursos de transferências da União (em torno de 64,37% do total das Receitas Orçamentárias), sendo o Fundo de Participação do Estado (FPE) a Fonte de Recursos mais importantes das receitas disponíveis. FPE Previsão de Previsão Arrecadado Variação Previsão Variação FONTE Arrecadação 2023 2023 % LOA 2024 % 2024 FPE (valor em R$ 4,583 4,513 -1,53% 4,846 5,506 13,62% bilhões) Fonte: FIP 729 - Demonstrativo da Receita Orçada e Arrecadada /FIPLAN Projeção de Arrecadação — exercício 2024 — Tesouro Estadual — (12663018)
 
-Para o exercício de 2023, temos observado uma tendência de déﬁcit na arrecadação do FPE em relação à previsão inicial, conforme demonstrado.
+Para o exercício de 2023, temos observado uma tendência de déficit na arrecadação do FPE em relação à previsão inicial, conforme demonstrado.
 
-O estado de Roraima como ferramenta de política econômica da atual gestão, vem buscando o equilíbrio fiscal, adotando as seguintes medidas: \* Restrição do gasto público para sanar compromissos ﬁnanceiros da dívida fundada e flutuante; \* Aumento das receitas próprias por meio de melhorias nos mecanismos de inteligência ﬁscal, eﬁciência e qualidade da tributação, atração de investimentos privados, objetivando aumento da base tributária; \* Contingenciamento de recursos e normatização da execução orçamentária.
+O estado de Roraima como ferramenta de política econômica da atual gestão, vem buscando o equilíbrio fiscal, adotando as seguintes medidas: \* Restrição do gasto público para sanar compromissos financeiros da dívida fundada e flutuante; \* Aumento das receitas próprias por meio de melhorias nos mecanismos de inteligência fiscal, eficiência e qualidade da tributação, atração de investimentos privados, objetivando aumento da base tributária; \* Contingenciamento de recursos e normatização da execução orçamentária.
 
-Paralelamente a essas ações, o estado, em parceria com o governo federal via Secretaria do Tesouro Nacional do Ministério da Economia vem implementando o Programa de Reestruturação e Ajuste Fiscal com revisão de metas ﬁscais, visando assegurar o equilíbrio das contas e eﬁciência na gestão pública com o propósito de garantir melhores níveis de investimentos.
+Paralelamente a essas ações, o estado, em parceria com o governo federal via Secretaria do Tesouro Nacional do Ministério da Economia vem implementando o Programa de Reestruturação e Ajuste Fiscal com revisão de metas fiscais, visando assegurar o equilíbrio das contas e eficiência na gestão pública com o propósito de garantir melhores níveis de investimentos.
 
 Desta forma, o governo estadual priorizará a otimização na aplicação dos recursos em programas e serviços públicos essenciais prestados à sociedade.
 
 DOS RISCOS DA DÍVIDA Os riscos da dívida pública estadual são decorrentes de variações das taxas de juros e de câmbio, afetando o volume de recursos necessários ao pagamento do serviço e do estoque da dívida, podendo gerar ou não despesa primária. Os riscos da dívida são especialmente relevantes porque afetam a relação entre dívida e PIB, que é considerada o indicador mais importante de solvência do setor público.
 
-O esforço para atingir o equilíbrio ﬁnanceiro é inﬂuenciado pela conjuntura econômica nacional e pelas próprias características da economia local.
+O esforço para atingir o equilíbrio financeiro é influenciado pela conjuntura econômica nacional e pelas próprias características da economia local.
 
-A dívida estadual tem inﬂuência fundamental na realização das despesas correntes e de capital, no sentido de que os recursos devem ser canalizados para suprir os débitos anteriores e atuais. Por outro lado, o controle deve ser rigoroso, de forma que o estado adote uma visão de vanguarda, em relação à evolução das dívidas, buscando resultados primários futuros maiores que aqueles inicialmente estimados, de forma a manter a trajetória da razão dívida/PIB em nível desejado.
+A dívida estadual tem influência fundamental na realização das despesas correntes e de capital, no sentido de que os recursos devem ser canalizados para suprir os débitos anteriores e atuais. Por outro lado, o controle deve ser rigoroso, de forma que o estado adote uma visão de vanguarda, em relação à evolução das dívidas, buscando resultados primários futuros maiores que aqueles inicialmente estimados, de forma a manter a trajetória da razão dívida/PIB em nível desejado.
 
 Nos últimos anos houve uma redução no estoque da dívida, não comprometendo a capacidade de investimentos do estado.
 
@@ -4225,15 +4225,15 @@ Fonte: SEFAZ/TESOURO Todavia, no que tange ao atingimento de metas, quanto à D�
 
 RECEITA PRÓPRIA
 
-As receitas do estado, projetadas com base nas estimativas da STN, do Tesouro Estadual e a composição inﬂacionária para os anos de 2024 – 2026, poderão sofrer impactos de mudanças de acordo com o cenário econômico nacional e, assim, ocorrer frustração ou excesso de arrecadação. No caso de frustração, as metas deverão ser reavaliadas e o estado adotará as medidas necessárias em termos de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o superávit primário estabelecido, garantindo desta forma sua sustentação fiscal e financeira em bases permanentes.
+As receitas do estado, projetadas com base nas estimativas da STN, do Tesouro Estadual e a composição inflacionária para os anos de 2024 – 2026, poderão sofrer impactos de mudanças de acordo com o cenário econômico nacional e, assim, ocorrer frustração ou excesso de arrecadação. No caso de frustração, as metas deverão ser reavaliadas e o estado adotará as medidas necessárias em termos de aumento de outras receitas e/ou diminuição de despesas, de forma a alcançar o superávit primário estabelecido, garantindo desta forma sua sustentação fiscal e financeira em bases permanentes.
 
-A renúncia de receitas é outro fator que afeta as receitas do Tesouro, visto que o estado deixa de arrecadar devido à concessão de algum benefício ﬁscal a certos setores e empresas. Todavia, espera-se que o benefício social em termos de geração de emprego e renda compense a parcela de receita que não se arrecada.
+A renúncia de receitas é outro fator que afeta as receitas do Tesouro, visto que o estado deixa de arrecadar devido à concessão de algum benefício fiscal a certos setores e empresas. Todavia, espera-se que o benefício social em termos de geração de emprego e renda compense a parcela de receita que não se arrecada.
 
 Considerando as arrecadações das receitas próprias efetivadas no exercício de 2023, o estado alcançou o total de R$ 2,331 bilhão.
 
 Receitas de Arrecadação Própria Prevista Realizada 2,287 2,331 Fonte: FIP 729 - Demonstrativo da Receita Orçada e Arrecadada /Seplan
 
-Com o planejamento e controle do Departamento de Receita/Sefaz, especiﬁcamente nas Divisões de Fiscalização e Mercadoria em Trânsito, os esforços foram suficientes para alcançar um resultado previsto.
+Com o planejamento e controle do Departamento de Receita/Sefaz, especificamente nas Divisões de Fiscalização e Mercadoria em Trânsito, os esforços foram suficientes para alcançar um resultado previsto.
 
 O estado busca uma política de expansão da receita própria por incremento do esforço de arrecadação e do crescimento econômico. Para efetivação da meta, vem implementando as seguintes ações:
 
@@ -4255,7 +4255,7 @@ Mediação Tributária – em executadas fases administrativa e extrajudicial (d
 
 Fiscais via Concurso Público assim como geração de fiscalização ostensiva em áreas fronteiriças Nomeação de Técnicos Realização de atividades meio afim de auxiliarem a autoridade tributária competente para 15 de Tributos Estaduais via lançamento de tributo Concurso Público
 
-Em suma, as metas ﬁscais podem ser afetadas por vários fatores e no momento evidenciam-se as mais coerentes. As metas ﬁxadas conﬁrmam o comprometimento do governo estadual com a responsabilidade ﬁscal, contribuindo para a estabilidade e transparência das contas públicas, com o objetivo de assegurar um atendimento adequado das demandas da população, propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social.
+Em suma, as metas fiscais podem ser afetadas por vários fatores e no momento evidenciam-se as mais coerentes. As metas fixadas confirmam o comprometimento do governo estadual com a responsabilidade fiscal, contribuindo para a estabilidade e transparência das contas públicas, com o objetivo de assegurar um atendimento adequado das demandas da população, propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social.
 
 NOTAS EM COMPLEMENTO AO ANEXO III
 
@@ -4319,7 +4319,7 @@ No mais, temos uma condenação ao pagamento de R$ 2.198.723,75 (dois milhões, 
 
 “Senhor Procurador-Geral, Sirvo-me do presente expediente para apresentar o Relatório de Riscos Financeiros-2024, relativamente aos processos que tramitam nesta Coordenadoria Fiscal (doc.
 
-anexo). Atendendo à orientação deste Gabinete (PGE) e do Secretário Adjunto da SEPLAN fornecidas no último exercício ﬁnanceiro (2023), foram arrolados todos os processos com valor de causa superiores a R$ 1.000.000,00 (um milhão de reais). Na oportunidade, registro que não foi possível alimentar o relatório com qualquer outra informação qualitativa de risco ﬁnanceiro, em razão de a PGE não contar até o presente com um sistema de gestão processual. Na esteira do acima alegado, tem-se que o levantamento de todo o acervo processual para os ﬁns de elaboração do presente relatório foi feito manualmente, tal como se fosse há 20 anos. Vale consignar, inclusive, que todos os demais atores da Justiça (Justiça Estadual, Justiça Federal, DPE, MPE, MPF, etc.), para além de contarem com instalações físicas dignas, staﬀ de apoio, estrutura de hardware adequada e softwares de gestão processual poderosos, vêm estes incorporando ferramentas de Inteligência Artiﬁcial (IA) e de ‘Business Intelligence’ (BI) em seus sistemas. Enquanto isso, a despeito dos valiosos esforços deste Gabinete, esta Procuradoria ‘conta’ com uma estrutura obsoleta de software e de TI, para além de outras sérias deﬁciências nas instalações físicas e falta de pessoal de apoio qualificado e condignamente remunerado. Por consequência disso, a atuação deste órgão consultoria jurídica e de contencioso judicial do Estado resta obstaculizada e, por vezes, inviabilizada, em situação de ﬂagrante ‘disparidade de armas’ em relação aos demais órgãos que integram o sistema de Justiça Estadual e Federal. Consigno, por ﬁm, que não se trata o presente expediente de crítica dirigida à atual gestão do Gabinete desta PGE, que, a todo custo, faz o possível com os poucos recursos de que dispõe para atender à premente demanda por melhorias na estrutura do órgão. O problema, em verdade, é de ordem orçamentário-ﬁnanceira e reclama pronto atendimento. Sendo o que havia para informar, reitero os votos de estima e mais elevada consideração”.
+anexo). Atendendo à orientação deste Gabinete (PGE) e do Secretário Adjunto da SEPLAN fornecidas no último exercício financeiro (2023), foram arrolados todos os processos com valor de causa superiores a R$ 1.000.000,00 (um milhão de reais). Na oportunidade, registro que não foi possível alimentar o relatório com qualquer outra informação qualitativa de risco financeiro, em razão de a PGE não contar até o presente com um sistema de gestão processual. Na esteira do acima alegado, tem-se que o levantamento de todo o acervo processual para os fins de elaboração do presente relatório foi feito manualmente, tal como se fosse há 20 anos. Vale consignar, inclusive, que todos os demais atores da Justiça (Justiça Estadual, Justiça Federal, DPE, MPE, MPF, etc.), para além de contarem com instalações físicas dignas, staff de apoio, estrutura de hardware adequada e softwares de gestão processual poderosos, vêm estes incorporando ferramentas de Inteligência Artificial (IA) e de ‘Business Intelligence’ (BI) em seus sistemas. Enquanto isso, a despeito dos valiosos esforços deste Gabinete, esta Procuradoria ‘conta’ com uma estrutura obsoleta de software e de TI, para além de outras sérias deficiências nas instalações físicas e falta de pessoal de apoio qualificado e condignamente remunerado. Por consequência disso, a atuação deste órgão consultoria jurídica e de contencioso judicial do Estado resta obstaculizada e, por vezes, inviabilizada, em situação de flagrante ‘disparidade de armas’ em relação aos demais órgãos que integram o sistema de Justiça Estadual e Federal. Consigno, por fim, que não se trata o presente expediente de crítica dirigida à atual gestão do Gabinete desta PGE, que, a todo custo, faz o possível com os poucos recursos de que dispõe para atender à premente demanda por melhorias na estrutura do órgão. O problema, em verdade, é de ordem orçamentário-financeira e reclama pronto atendimento. Sendo o que havia para informar, reitero os votos de estima e mais elevada consideração”.
 
 2.4.1 Dados extraídos do Contencioso Fiscal através do MEMORANDO N. 30/2024/PGE/GAB/ADJ/CF/1PCF, assinado em 12/04/2024 (12446920), tendo como Anexo o Relatório (12447150) que apresenta possíveis condenações do estado em embargos à execução fiscal:
 
@@ -4333,7 +4333,7 @@ J. EST. Embargos à Execução Fiscal 0814502- 35.2018.8.23.0010 VIVO - TELEFÔN
 
 2.4.2 - Dados extraídos do MEMORANDO N. 24/2024/PGE/GAB/ADJ/CP/PPRE, assinado em 26/04/2024 (12634721):
 
-“Senhor Procurador Geral do Estado, Ao cumprimentá-lo, sirvo-me do presente para, em atenção ao Memorando-Circular 1 (8135048) de V. Exa., informar que, não obstante a relevância da informação requerida pela SEPLAN/RR para o planejamento ﬁscal do Estado nos próximos anos, esta Procuradoria Previdenciária não possui nenhum tipo de sistema de banco de dados, ferramenta tecnológica ou andamento processual interno de processos judiciais ou administrativos em trâmite na PGE que permita, tecnicamente, projetar eventuais e/ou potenciais condenações judiciais de forma célere e precisa, o que é absolutamente necessário. Contudo, ao realizarmos um levantamento manual dentro do acervo de processos desta especializada chegou-se ao seguinte resultado:
+“Senhor Procurador Geral do Estado, Ao cumprimentá-lo, sirvo-me do presente para, em atenção ao Memorando-Circular 1 (8135048) de V. Exa., informar que, não obstante a relevância da informação requerida pela SEPLAN/RR para o planejamento fiscal do Estado nos próximos anos, esta Procuradoria Previdenciária não possui nenhum tipo de sistema de banco de dados, ferramenta tecnológica ou andamento processual interno de processos judiciais ou administrativos em trâmite na PGE que permita, tecnicamente, projetar eventuais e/ou potenciais condenações judiciais de forma célere e precisa, o que é absolutamente necessário. Contudo, ao realizarmos um levantamento manual dentro do acervo de processos desta especializada chegou-se ao seguinte resultado:
 
 VALOR DA FASE ATUAL DO PROCESSO AUTOR VARA RESUMO DA SENTENÇA CAUSA PROCESSO ‘Condeno, ainda, o requerido, no pagamento das diferenças apuradas dos valores pagos a menor ao autor, corrigidos monetariamente e com juros de mora, desde a data em que os valores deveriam ter sido pagos. Condeno, ainda, pelas razões acima explicitadas, considerando a importância de prevenir novas lides como a Aguardando o FERNANDO 2ª Vara da presente (efeito educativo e preventivo) e o 0702184- julgamento do ARAUJO Fazenda R$ 240.780,00 efeito reparador (suprir a dor da espera pela 56.2011.8.23.0010 recurso de MACEDO Pública revisão por mais de dez anos) o requerido Apelação ao pagamento de indenização por dano moral na importância de R$ 30.000,00 (trinta mil reais). Os valores de atualização e de diferenças, bem como relativo ao dano moral – corrigido desde a data da sentença - , deverão ser rateados entre os beneficiários
 
@@ -4361,15 +4361,15 @@ cinco centavos) concernente ao valor principal e R$ 5.557,75 (cinco mil, quinhen
 
 título de honorários sucumbenciais, mormente em razão da determinação da sentença transitada em julgado. No montante de R$ 27.788,75 (vinte e sete mil, setecentos e oitenta e oito reais e sessenta e cinco centavos) concernente ao valor principal, expedir Requisição de Pequeno Valor em favor do(a) de Josinara Pinho dos Reis’. ‘Diante de todo o exposto, julgo PARCIALMENTE PROCEDENTE a presente ação, com resolução do mérito, nos termos do art. 269, I do CPC para reconhecer que é devida à parte autora a atualização monetária da pensão desde sua concessão 2ª Vara da até a presente data, sendo devido ainda, o TANIA MARA Fazenda – 0907423- pagamento das atualizações não pagas, Cumprimento de DA COSTA Execução e R$ 484.334,77 57.2011.8.23.0010 observando, entretanto, a exclusão das Sentença HADDAD cumprimento parcelas atingidas pela prescrição, ou seja, de sentença qualquer valor anterior a 03.05.2006. Custas na forma da lei. Considerando a sucumbência recíproca, honorários em R$ 2.000,00 (dois mil reais), a ser rateado na proporção de 50% para a autora e 50% para o réu.’
 
-Ademais, ressalta-se que os valores das condenações acima ainda podem sofrer reajustes, não sendo, portanto, o valor final da condenação. Oportunamente, como bem pontuado pelos demais Procuradores, as informações sobre o impacto ﬁnanceiro no orçamento do estado em face das condenações sofridas pelo ente público são precárias diante da vastidão de processos em que o Estado de Roraima ﬁgura como parte Ré e da inexistência de um sistema do qual possam ser extraídas informações precisas”.
+Ademais, ressalta-se que os valores das condenações acima ainda podem sofrer reajustes, não sendo, portanto, o valor final da condenação. Oportunamente, como bem pontuado pelos demais Procuradores, as informações sobre o impacto financeiro no orçamento do estado em face das condenações sofridas pelo ente público são precárias diante da vastidão de processos em que o Estado de Roraima figura como parte Ré e da inexistência de um sistema do qual possam ser extraídas informações precisas”.
 
 2.4.3 - Dados extraídos do MEMORANDO N. 36/2024/PGE/GAB/ADJ/CP/1PP, assinado em 26/04/2024 (12639709):
 
-“ ( . . . ) Assunto: Estimativa de Valor em Potenciais Condenações Judiciais e Acordos Judiciais e Extrajudiciais. Senhor Procurador-Geral e Coordenador de Pessoal, Ao cumprimentá-los, sirvo-me do presente para, em atenção ao MEMORANDO-CIRCULAR N. 7/2024/PGE/GAB/ADJ/CP (12216672), expor o que se segue. Informa-se que o acervo da Procuradoria de Pessoal, composta por 8 Procuradorias, possui diversos processos judiciais em trâmite, sendo impossível mensurar valores de potenciais condenações, dada a inexistência de um sistema de gestão processual nesses setores, de maneira que cada setor atua, em média, em mais de 300 ações judiciais. A título de exemplo, esta Procuradoria está atuando na ação coletiva n. 0832888-40.2023.8.23.0010, que versa sobre a Gratiﬁcação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE), cuja sentença foi desfavorável ao Estado nos seguintes termos: ‘Ante ao exposto, acolho os pedidos iniciais, motivo pelo qual condeno o Estado de Roraima à obrigação de fazer consistente na implementação do pagamento mensal da Gratiﬁcação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) em favor de todos os professores que atuem, executem,
+“ ( . . . ) Assunto: Estimativa de Valor em Potenciais Condenações Judiciais e Acordos Judiciais e Extrajudiciais. Senhor Procurador-Geral e Coordenador de Pessoal, Ao cumprimentá-los, sirvo-me do presente para, em atenção ao MEMORANDO-CIRCULAR N. 7/2024/PGE/GAB/ADJ/CP (12216672), expor o que se segue. Informa-se que o acervo da Procuradoria de Pessoal, composta por 8 Procuradorias, possui diversos processos judiciais em trâmite, sendo impossível mensurar valores de potenciais condenações, dada a inexistência de um sistema de gestão processual nesses setores, de maneira que cada setor atua, em média, em mais de 300 ações judiciais. A título de exemplo, esta Procuradoria está atuando na ação coletiva n. 0832888-40.2023.8.23.0010, que versa sobre a Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE), cuja sentença foi desfavorável ao Estado nos seguintes termos: ‘Ante ao exposto, acolho os pedidos iniciais, motivo pelo qual condeno o Estado de Roraima à obrigação de fazer consistente na implementação do pagamento mensal da Gratificação de Incentivo à Docência pelo Atendimento Educacional Especializado (GIDAE) em favor de todos os professores que atuem, executem,
 
 Anexo CASA CIVIL/DATL/LEGISLATIVO 14044442 SEI 16101.000640/2024.05 / pg. 215
 
-favor de todos os professores que atuem, executem, prestem atendimento, acompanhamento de alunos especiais com deﬁciência, conforme as atribuições descritas no Anexo IX da Lei n. 892/2013, e preencham os requisitos legais. Consequentemente, condeno o Estado requerido ao pagamento das parcelas vencidas (últimos cinco anos anteriores ao ajuizamento da ação) e vincendas (até efetiva implementação) a todos os professores que ﬁzerem jus à GIDAE, acrescidas de juros e correção monetária’. Logo, em razão da condenação implicar em obrigação de fazer e pagamento de valores retroativos de centenas de professores, resta impossível mensurar o valor exato da condenação. Além disso, informo que não participei de realização de acordos judiciais ou extrajudiciais que imponham obrigações pecuniárias à Administração Direta e Indireta do Poder Executivo. Por ﬁm, como bem colocado pelos demais Procuradores, informo que a unidade que poderia fornecer informações sobre o impacto ﬁnanceiro no orçamento do estado em face das condenações sofridas pelo ente público, seria o Núcleo de Execuções - NUEX, contudo, como sabemos, a referida unidade, assim como a Procuradoria Geral do Estado como um todo, não dispõe de um sistema do qual possam ser extraídas informações precisas (...)”.
+favor de todos os professores que atuem, executem, prestem atendimento, acompanhamento de alunos especiais com deficiência, conforme as atribuições descritas no Anexo IX da Lei n. 892/2013, e preencham os requisitos legais. Consequentemente, condeno o Estado requerido ao pagamento das parcelas vencidas (últimos cinco anos anteriores ao ajuizamento da ação) e vincendas (até efetiva implementação) a todos os professores que fizerem jus à GIDAE, acrescidas de juros e correção monetária’. Logo, em razão da condenação implicar em obrigação de fazer e pagamento de valores retroativos de centenas de professores, resta impossível mensurar o valor exato da condenação. Além disso, informo que não participei de realização de acordos judiciais ou extrajudiciais que imponham obrigações pecuniárias à Administração Direta e Indireta do Poder Executivo. Por fim, como bem colocado pelos demais Procuradores, informo que a unidade que poderia fornecer informações sobre o impacto financeiro no orçamento do estado em face das condenações sofridas pelo ente público, seria o Núcleo de Execuções - NUEX, contudo, como sabemos, a referida unidade, assim como a Procuradoria Geral do Estado como um todo, não dispõe de um sistema do qual possam ser extraídas informações precisas (...)”.
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 19/08/2024, às 17:47, conforme Art. 5º, XIII, "b", do Decreto Nº 27.971-E/2019.
 

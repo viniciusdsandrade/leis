@@ -23,7 +23,7 @@ O Conselho Regional de Medicina do Estado do Amazonas, CONSIDERANDO as atribuiç
 
 **Art. 2º.** Esclarecer que os profissionais, ao assistir a qualquer paciente, devem, obrigatoriamente, medir os riscos do uso dos medicamentos e informá-lo sobre o diagnóstico, o prognóstico, os riscos e os objetivos do tratamento.
 
-**Art. 3º.** Recomendar que as prescrições de medicamento à base de cloroquina ou hidroxicloroquina sejam feitas em receita espe-cial de duas vias, conforme regra prescrita pela ANVISA na RDC 351/2020, que inclui esses medicamentos na lista de substân-cias controladas.
+**Art. 3º.** Recomendar que as prescrições de medicamento à base de cloroquina ou hidroxicloroquina sejam feitas em receita especial de duas vias, conforme regra prescrita pela ANVISA na RDC 351/2020, que inclui esses medicamentos na lista de substâncias controladas.
 
 **Art. 4º.** Esta Resolução entrará em vigor na data de sua publicação.
 

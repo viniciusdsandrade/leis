@@ -21,11 +21,11 @@ LEI N. 4,377 de 19 62 Reajusta vencimentos, salá rios, soldos e proventos dos s
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fican reajustados, em duas etapas sucessi vas, a primeira a partir de 12 de julho e a segunda a partir de 10 novembro do corrente ano, os niveis de retribuição dos servidores ci- vis e militares do Estado, ativos e inativos, observados os critérios e valores mensais estabelecidos nesta lei e seus anexos, abrangendo:
+**Art. 19** - Fican reajustados, em duas etapas sucessi vas, a primeira a partir de 12 de julho e a segunda a partir de 10 novembro do corrente ano, os niveis de retribuição dos servidores civis e militares do Estado, ativos e inativos, observados os critérios e valores mensais estabelecidos nesta lei e seus anexos, abrangendo:
 
 I - o vencinento dos cargos efetivos integrantes dos Quadros Permanentes do Serviço Civil da Administração Direta do Foder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado (Tabelas 1, 2, 3 e 4 do Anexo I);
 
-II - o vencimento dos membros da Magistratura, do Mi nistério Publico, dos Conselheiros, Auditores, Procuradores e Procura dor Geral do Tribunal de Contas do Estado, bem assin o dos integran- tes do Grupo Serviços Jurídicos (Tabelas Únicas dos Anexos II, III, IV, V, VI, VII e VIII);
+II - o vencimento dos membros da Magistratura, do Mi nistério Publico, dos Conselheiros, Auditores, Procuradores e Procura dor Geral do Tribunal de Contas do Estado, bem assin o dos integrantes do Grupo Serviços Jurídicos (Tabelas Únicas dos Anexos II, III, IV, V, VI, VII e VIII);
 
 III - o vencimento e a gratificação de representação dos cargos de provimento em comissão dos Quadros Permanentes do Servi go Civil da Administração Direta do Foder Executivo da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado (Tabelas 1, 2, 3, 4, 5, 6 e 7 do Anexo IX);
 
@@ -41,29 +41,29 @@ VI - o vencinento dos cargos integrantes dos Gru pos Cutras Atividades de Nivel 
 
 VII - a retribuição dos integrantes dos Quadros Suplementares da Administração Direta do Poder Executivo e do Grupo Hagistério (Tabelas 1, 2 e 3 do Anexo XIII);
 
-**Art. 20** - O subsídio vitalício dos Ex-Governado - res, previsto na Emenda Constitucional nº 19/80, fica reajusta- do de conformidade con a Tabela Única do Anexo XIV.
+**Art. 20** - O subsídio vitalício dos Ex-Governado - res, previsto na Emenda Constitucional nº 19/80, fica reajustado de conformidade con a Tabela Única do Anexo XIV.
 
-**Art. 32** - O soldo dos policiais militares, ativos ou reformados, fica reajustado na forma da Tabela Única do Ane- xo AV, observado o escalonamento vertical previsto no art. 108 da Dei nº 3.940, de 29 de novembro de 1977.
+**Art. 32** - O soldo dos policiais militares, ativos ou reformados, fica reajustado na forma da Tabela Única do Anexo AV, observado o escalonamento vertical previsto no art. 108 da Dei nº 3.940, de 29 de novembro de 1977.
 
 **Art. 40** - O valor do salário fanília, por depen - dente, será de Cr$ 504,00 (quinhentos e quatro cruzeiros), a par tir de lº de julho, elevando-se para Cr$ 672,00 (seiscentos e setenta e dois cruzeiros), a partir de 19 de novembro.
 
-**Art. 59** - Os salários dos servidores da Adminis - tração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado, regi - dos pela Consolidação das Leis do Trabalho, ficam reajustados em 50% (cinquenta por cento), a partir de 19 de julho, e em 50% (cinquenta por cento), a partir de l2 de novembro, calcula- dos ambos os percentuais sobre o valor do salário vigente à da-
+**Art. 59** - Os salários dos servidores da Adminis - tração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado, regi - dos pela Consolidação das Leis do Trabalho, ficam reajustados em 50% (cinquenta por cento), a partir de 19 de julho, e em 50% (cinquenta por cento), a partir de l2 de novembro, calculados ambos os percentuais sobre o valor do salário vigente à da-
 
 ta desta lei.
 
 **Art. 62** - Os proventos da inatividade serão cor rigidos com base no que perceberer os servidores na ativa, levan do-se em consideração a identidade de categoria e/ou a equiva - lência de funções.
 
-**Art. 79** - Até que se opere a correção de que trata o artigo anterior, que será devida a partir do enquadra- mento a ser procedido pela Secretaria da Administração, os pro- ventos dos servidores inativos, civis e militares, ficam reajus tados en 50% (cinquenta por cento), a partir de 12 de julho, e em 50% (cinquenta por cento), a partir de 19 de novembro, toman do-se, para base de cálculo desses percentuais, o valor atual do provento.
+**Art. 79** - Até que se opere a correção de que trata o artigo anterior, que será devida a partir do enquadramento a ser procedido pela Secretaria da Administração, os proventos dos servidores inativos, civis e militares, ficam reajus tados en 50% (cinquenta por cento), a partir de 12 de julho, e em 50% (cinquenta por cento), a partir de 19 de novembro, toman do-se, para base de cálculo desses percentuais, o valor atual do provento.
 
-**Art. 80** - As pensões pagas è conta do Estado fi car reajustadas em 50% (cinquenta por cento), a partir de 19 de julho, e en 50% (cinquenta por cento), a partir de 12 de novem- bro, calculados sobre o valor atual da pensão.
+**Art. 80** - As pensões pagas è conta do Estado ficar reajustadas em 50% (cinquenta por cento), a partir de 19 de julho, e en 50% (cinquenta por cento), a partir de 12 de novembro, calculados sobre o valor atual da pensão.
 
-**Art. 90** - A gratificação de produtividade, ins- tituida pelo art. 42 da Lei nº 3.500, de 14 de novembro de 1969, será atribuída mediante o sistena de pontos, até o limite de 50 (cinquenta), correspondendo, cada un, a 0,02 (dois centésimos) do vencinento do cargo de Agente Fiscal da Fazenda Estadual, có dico TAF-501.1, nivel I.
+**Art. 90** - A gratificação de produtividade, instituida pelo art. 42 da Lei nº 3.500, de 14 de novembro de 1969, será atribuída mediante o sistena de pontos, até o limite de 50 (cinquenta), correspondendo, cada un, a 0,02 (dois centésimos) do vencinento do cargo de Agente Fiscal da Fazenda Estadual, có dico TAF-501.1, nivel I.
 
-**Art. 10** - Ao policial-militar designado pelo Co nandante Geral da Polícia Militar do Estado para o exercício de atividade de instrutor e monitor, em disciplinas de cursos ou estágios promovidos pelos estabelecimentos de ensino da Corpora ção, será atribuída uma gratificação de magistério, equivalente a 45% (quarenta e cinco por cento) do soldo do posto ou gradua- ção de que, efetivarente, seja detentor o policial-militar. Art. ll - As gratificações de funções de asses- soria especial ficam reajustadas em 50% (cinquenta por cento), a partir de 12 de julho, e em 50% (cinquenta por cento), a par- tir de lo de novembro, calculados ambos os percentuais sobre o valor vigente d Sei.
+**Art. 10** - Ao policial-militar designado pelo Co nandante Geral da Polícia Militar do Estado para o exercício de atividade de instrutor e monitor, em disciplinas de cursos ou estágios promovidos pelos estabelecimentos de ensino da Corpora ção, será atribuída uma gratificação de magistério, equivalente a 45% (quarenta e cinco por cento) do soldo do posto ou graduação de que, efetivarente, seja detentor o policial-militar. Art. ll - As gratificações de funções de assessoria especial ficam reajustadas em 50% (cinquenta por cento), a partir de 12 de julho, e em 50% (cinquenta por cento), a partir de lo de novembro, calculados ambos os percentuais sobre o valor vigente d Sei.
 
 4•
 
-**Art. 12** - As gratificações pela representação de Gabinete do Serviço Civil da Administração Direta do Poder Ixe- cutivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado fican reajustadas em 50% (cinquenta por cento), a partio de 19 de julho, e en 50% (cinquenta por cen- to), a partir da le de novembro, observado, para efeito de cál- culo, o valor da gratificação atualmente en vigor. At. l5 - Ce servidores celetistas da Administra- ção Direta do Poder Executivo, da Secretaria do Tribunal de Justi ça e da Secretaria do Tribunal de Contas do Istado que exerçam funções idênticas aos cargos do Grupo Cutras Atividades de Nível Superior (ANS), terão os respectivos salários reajustados para o valor do nivel inicial da categoria correspondente.
+**Art. 12** - As gratificações pela representação de Gabinete do Serviço Civil da Administração Direta do Poder Ixecutivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado fican reajustadas em 50% (cinquenta por cento), a partio de 19 de julho, e en 50% (cinquenta por cento), a partir da le de novembro, observado, para efeito de cálculo, o valor da gratificação atualmente en vigor. At. l5 - Ce servidores celetistas da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justi ça e da Secretaria do Tribunal de Contas do Istado que exerçam funções idênticas aos cargos do Grupo Cutras Atividades de Nível Superior (ANS), terão os respectivos salários reajustados para o valor do nivel inicial da categoria correspondente.
 
 **Art. 14** - Fica o Poder Executivo autorizado a abrin, no corrente exercício, o crédito Suplementar de, ate CE$ 4.000.000.000,00 (quatro bilhões de cruzeiros) para cobertura das despesas decorrentes da execução desta Lei.
 

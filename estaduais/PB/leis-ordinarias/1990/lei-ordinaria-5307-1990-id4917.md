@@ -27,7 +27,7 @@ Lei nQ 4.410, de 12 de agosto de 1982.
 
 Art. 2Q - O adicio nal por tempo de serviço será pago, a partir de lQ de agosto de 1990, na forma previs ta nos artigo s 19 e 20, da Lei nQ 4.410, de 12 de agosto de 1982.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publi- cação.
+Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 4Q - Revoga m-se as dispos ições em contrá rio.
 

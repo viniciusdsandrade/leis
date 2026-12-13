@@ -112,7 +112,7 @@ Alça de Polipectomia
 
 8052 - EQUIPAMENTO - Registro de Família de Equipamentos para Saúde, de Médio e Pequeno Porte / 0682496243
 
-S.T.A.R Dispositivo descartável de clipe hemostático
+S.T.A.R™ Dispositivo descartável de clipe hemostático
 
 25351.331201/2024-82 / 81245760012
 

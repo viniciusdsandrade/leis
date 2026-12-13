@@ -21,7 +21,7 @@ LEI N.° 3.629 Reconhece de utilidade pública, o "Centro Social do angelim", da
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica roconhocido de utilidado publica o "Con- tro Social do angolimi, con sédo na cidado de Souza, no bairro do nosno nomo , fundado no uno de 1967, com sous ostatutos publicados no Diário Oficial do .... 28/12/68, conforme Cortidão anexa, devidamento registrado às páginas 10 a 11 do
+**Art. 18** - Fica roconhocido de utilidado publica o "Contro Social do angolimi, con sédo na cidado de Souza, no bairro do nosno nomo , fundado no uno de 1967, com sous ostatutos publicados no Diário Oficial do .... 28/12/68, conforme Cortidão anexa, devidamento registrado às páginas 10 a 11 do
 
 livro de Registro Civil de Possoas Jurídicas do 18 Cartório daquala Comarca. árt. 28 - Feta loi entrará ou vigor na data de sua pu - blicação, rovogadas as disposições en contrário. Palúcio do Govárno do Tetado da Paramba, em João Passoa, 09 de sotembro de 1970; 820 da Proclamação da Republica.
 

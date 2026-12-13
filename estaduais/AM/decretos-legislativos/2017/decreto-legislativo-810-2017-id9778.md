@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "810"
 data: 2017-05-03
-ementa: "APROVA O NOME DA SRA. FRANCELY THOMÉ DA COSTA, PARA COMPOR O CONSELHO ESTADUAL DE ASSISTÊNCIA SOCIAL E CIDADANIA &#8211; CEAS"
+ementa: "APROVA O NOME DA SRA. FRANCELY THOMÉ DA COSTA, PARA COMPOR O CONSELHO ESTADUAL DE ASSISTÊNCIA SOCIAL E CIDADANIA – CEAS"
 publicacao: "e-DOALEAM n. 929"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/9778"

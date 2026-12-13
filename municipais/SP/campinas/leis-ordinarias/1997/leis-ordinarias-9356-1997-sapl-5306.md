@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/5306"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1997/5306/5306_texto_integral.pdf"
 sha256_fonte: "cf6ed53dee8548ff355f721f1f1aca22829020de8cb0e2111e183ba8d01fc47b"
-sha256_texto: "0353334a48a46fdd4e957f268b39d46183923d33fa197c7a2b6dd4ad28ec7898"
+sha256_texto: "ccd886bb677a67daf72731b60050f312ef91f71eb0d5b067d4d6fe9aeebf61dc"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ ALTERA A REDAÇÃO E ACRESCENTA PARÁGRAFOS AO ARTIGO 3.1.03.03 DA LEI Nº 7.413
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - O artigo 3.1.03.03 da Lei nº 7.413/92, passa a vigorar com a seguinte redação: “Artigo 3.1.03.03 - A critério do Prefeito Municipal, após manifestação do órgão técnico responsável pela aprovação de projetos, as construções clandestinas ou irregulares que não se enquadrarem nas disposições desta lei e das LUOS, poderão ser aprovadas desde que seus proprietários paguem multa correspondente a 35% (trinta e cinco por cento) do custo das mesmas, adotando- se o custo do m² da construção publicada através de revista especializada”.
+**Artigo 1º** - O artigo 3.1.03.03 da Lei nº 7.413/92, passa a vigorar com a seguinte redação: “Artigo 3.1.03.03 - A critério do Prefeito Municipal, após manifestação do órgão técnico responsável pela aprovação de projetos, as construções clandestinas ou irregulares que não se enquadrarem nas disposições desta lei e das LUOS, poderão ser aprovadas desde que seus proprietários paguem multa correspondente a 35% (trinta e cinco por cento) do custo das mesmas, adotando-se o custo do m² da construção publicada através de revista especializada”.
 
 Parágrafo Único - Ficam excluídas da necessidade referida no “caput” deste artigo as construções aprovadas anteriormente à Lei nº 6.031/88 que, na reforma e mudança de uso, invadam recuos e afastamentos do novo tipo de ocupação prevista pela legislação vigente.”
 

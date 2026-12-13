@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/5050"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/2402/text"
 sha256_fonte: "39d210f66358cfa5f4c15c970577cf29ef2ddfd936adb573287c17df80184aa1"
-sha256_texto: "1238d5765b013156fca3e4db5179ce28e7b3bfea0c24de85ee9096a18f0852a6"
+sha256_texto: "21573abc923de804a5a43e131c5986d17a53e6ede319cedcd91e7ce31cfae1d9"
 capturado_em_fonte: "2026-10-27T18:32:07.589258-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -87,7 +87,7 @@ Desenvolver outras atividades compatíveis com suas finalidades.
 
 Parágrafo único
 
-Para a consecução de seus objetivos, o Departamento de Proteção e Defesa do Consumidor poderá solicitar o concurso de órgãos e entidades de notória especialização técnico- científica.
+Para a consecução de seus objetivos, o Departamento de Proteção e Defesa do Consumidor poderá solicitar o concurso de órgãos e entidades de notória especialização técnico-científica.
 
 
 Art. 2º.

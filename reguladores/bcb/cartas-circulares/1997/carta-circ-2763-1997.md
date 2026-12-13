@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002763
 
-Dispoe sobre cumprimento de exigibili- dade de aplicacao em credito rural, na forma prevista no art. 1., 5., do Decreto n. 1.947, de 28.06.96.
+Dispoe sobre cumprimento de exigibilidade de aplicacao em credito rural, na forma prevista no art. 1., 5., do Decreto n. 1.947, de 28.06.96.
 
-Tendo em vista o disposto no art. 1., 5., do Decre- to n. 1.947, de 28.06.96, comunicamos que o valor da media mensal dos saldos diarios dos titulos emitidos pelo Tesouro Nacional, para o pagamento de dividas do Programa de Garantia da Atividade Agropecua- ria (PROAGRO), deixara de ser computado para efeito de cumprimento da exigibilidade de aplicacao em credito rural das respectivas fontes de recursos que lastrearam as operacoes, observado o seguinte cronogra- ma:
+Tendo em vista o disposto no art. 1., 5., do Decreto n. 1.947, de 28.06.96, comunicamos que o valor da media mensal dos saldos diarios dos titulos emitidos pelo Tesouro Nacional, para o pagamento de dividas do Programa de Garantia da Atividade Agropecuaria (PROAGRO), deixara de ser computado para efeito de cumprimento da exigibilidade de aplicacao em credito rural das respectivas fontes de recursos que lastrearam as operacoes, observado o seguinte cronograma:
 
 I - 50% (cinquenta por cento), em 01.09.97;
 
 II - o valor remanescente, em 01.10.97.
 
-2. No caso de a instituicao financeira nao ter recebido referidos titulos ate 01.09.97, o valor da media mensal de que trata o item anterior devera ser excluido do computo das respectivas exigi- bilidades no primeiro dia do mes seguinte ao de recebimento daqueles ativos.
+2. No caso de a instituicao financeira nao ter recebido referidos titulos ate 01.09.97, o valor da media mensal de que trata o item anterior devera ser excluido do computo das respectivas exigibilidades no primeiro dia do mes seguinte ao de recebimento daqueles ativos.
 
 Brasilia, 2 de setembro de 1997.
 

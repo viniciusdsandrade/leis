@@ -51,7 +51,7 @@ Excelentíssimo Senhor João Batista Moreira,
 
 Tenho a satisfação de dirigir-me a Vossa Excelência para informá-lo, que acolhendo proposição do Deputado Henrique Pires, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou na forma do disposto no art. 27, inciso V, alínea “g”, do Regimento Interno desta Casa Legislativa, conceder ao nobre Desembargador o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 895, de 25 de junho de 2024, via original anexa, em reconhecimento aos relevantes serviços prestados à comunidade piauiense.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

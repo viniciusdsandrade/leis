@@ -49,9 +49,9 @@ TRABALHO DO SISTEMA 23.012.08.244.2114.2074 3390 0622 675.194,82 ÚNICO DE ASSIS
 
 TOTAL R$ 1.215.648,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Chefe de Unidade, em 12/08/2020, às 13:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012909964 e o código CRC 3D7FB322.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012909964 e o código CRC 3D7FB322.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.224170/2020-32 SEI nº 0012909964
 

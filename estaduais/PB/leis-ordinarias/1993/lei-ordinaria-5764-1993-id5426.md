@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 764 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública a Asso- ciação Comunitária Rural DOMINGOS MO- REIRA, e dá outras providências.
+Reconhece de Utilidade Pública a Associação Comunitária Rural DOMINGOS MOREIRA, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

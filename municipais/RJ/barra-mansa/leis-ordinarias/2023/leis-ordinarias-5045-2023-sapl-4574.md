@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4574"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/540/text"
 sha256_fonte: "cc0a244774ee087c06385ca9f7f53485bdff4de4d4779f63b58d12dc669f7175"
-sha256_texto: "38be580647ad9fbcd05656c12b6729a2a9fd057c00225610b90f35cfef847252"
+sha256_texto: "2fe98f3c4afcb0637144c6185f69e24511264edb893ae969a9df27b63e11ed6e"
 capturado_em_fonte: "2026-10-27T17:23:25.122504-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -319,7 +319,7 @@ Na área da Saúde:
 
 a)
 
-Estabelecer um protocolo de controle para referência e contra- referência de ações e serviços para o atendimento integral da pessoa idosa.
+Estabelecer um protocolo de controle para referência e contra-referência de ações e serviços para o atendimento integral da pessoa idosa.
 
 
 b)

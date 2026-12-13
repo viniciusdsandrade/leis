@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - A Secretaria de Estado da Administração Ce ral é o órgão central do Poder Executivo para a sistematização, coordenação e controle das atividades institucionais, competindo-lhe:
 
-I - Promover o aperfeiçoamento dos sistemas de planeja- mento administrativo;
+I - Promover o aperfeiçoamento dos sistemas de planejamento administrativo;
 
-II - Propor modificações na estrutura e métodos de traba- lho dos órgãas do Poder Executivo;
+II - Propor modificações na estrutura e métodos de trabalho dos órgãas do Poder Executivo;
 
 III - Centralizar a execução de qualquer das atividades ins titucionais da administração direta, sempre que isso concorra para a eficiência dos serviços públicos;
 
@@ -51,7 +51,7 @@ V - Departamento Central do Patrimônio;
 
 VI - Departamento Central de Documentação;
 
-VII - Departamento de Administraçao. $19 - Os Departamentos Centrais referidos no artigo ab - sorvem, com a distribuição inticada na presente Lei, as atribuições do Depar- tamento do Serviço Publico que fica extinto. E a êles se transferem as do Fun- do Especial de Manutenção e Aquisição de Veículos não ressalvadas nesta Lei.
+VII - Departamento de Administraçao. $19 - Os Departamentos Centrais referidos no artigo ab - sorvem, com a distribuição inticada na presente Lei, as atribuições do Departamento do Serviço Publico que fica extinto. E a êles se transferem as do Fundo Especial de Manutenção e Aquisição de Veículos não ressalvadas nesta Lei.
 
 **§29** - As atividades de administração patrimonial da Pro curadoria do Domínio do Estado passam a ser exercidas pelo Departamento Cen tral do Patrimônio instituido no artigo.
 
@@ -77,7 +77,7 @@ I - Estudar a estrutura dos órgãos do Poder Executivo e pro - pôr medidas com
 
 II - Dar parecer sôbre projetos que afetem a estrutura dos gaos do Poder Executivo;
 
-III - Analisar os métodos de trabalho dos órgãos do Poder Execu- tivo e propôr alterações nos mesmos;
+III - Analisar os métodos de trabalho dos órgãos do Poder Executivo e propôr alterações nos mesmos;
 
 IV - Elaborar, fazer imprimir e distribuir formulários e outros papeis de uso geral no Poder Executivo;
 
@@ -109,11 +109,11 @@ III - Estabelecer normas para a administração de pessoal do Es - tado e velar 
 
 IV - Dar orientação técnica aos órgãos setoriais de pessoal;
 
-V - Examinar processos relativos a direitos e deveres dos servi dores do Estado e, na forma do regulamento, dar-lhes despacho final ou enca- minhá-los a consideração superior;
+V - Examinar processos relativos a direitos e deveres dos servi dores do Estado e, na forma do regulamento, dar-lhes despacho final ou encaminhá-los a consideração superior;
 
 VI - Processar os expedientes relativos a ingresso no serviço ci vil do Poder Executivo, à movimentação e desligamento de pessoal;
 
-VII - Manter um sistema central de assentamentos sôbre o pesso- al civil do Poder Executivo;
+VII - Manter um sistema central de assentamentos sôbre o pessoal civil do Poder Executivo;
 
 VIII - Recrutar e selecionar candidatos a ingresso no serviço civil do Poder Executivo;
 
@@ -125,7 +125,7 @@ X - Realizar estudos sóbre os deveres e responsabilidades ine - rentes aos carg
 
 XI - Preparar especificações de classe, instruções e outros atos necessários à execução de plano de classificação de cargos e funções;
 
-XII - Fazer o enquadramento dos servidores no plano de classifi- cação de cargos e funções;
+XII - Fazer o enquadramento dos servidores no plano de classificação de cargos e funções;
 
 XIII - Fazer estudos de interêsse para a administração salarial d Estado;
 
@@ -155,7 +155,7 @@ III - Divisão de Seleção e Aperfeiçoamento.
 
 #### CAPÍTULO VI Do Departamento Central de Material
 
-**Art. 99** - O Departamento Central de Material é órgão de planejamento e execução, ou contrôle, das atividades de padronização, com pra, guarda, distribuição e utilização de materiais e equipamentos, competin- do-lhe, especificamente:
+**Art. 99** - O Departamento Central de Material é órgão de planejamento e execução, ou contrôle, das atividades de padronização, com pra, guarda, distribuição e utilização de materiais e equipamentos, competindo-lhe, especificamente:
 
 I - Promover o aperfeiçoamento dos sistemas e processos d a administração de material e equipamento do Poder Executivo;
 
@@ -163,7 +163,7 @@ II - Estabelecer padrões para o material e equipamento utiliza - dos nos servi�
 
 III - Elaborar normas para a administração de material e equipa mento e velar por sua observância;
 
-IV - Orientar os órgãos da administração no cálculo de quantida- des de materiais necessários a seus serviços;
+IV - Orientar os órgãos da administração no cálculo de quantidades de materiais necessários a seus serviços;
 
 V - Promover campanhas educativas para o desenvolvimento de hábitos de utilização econômica do material e equípamento;
 
@@ -177,9 +177,9 @@ VIII - Estabelecer normas para a condução das compras de materi al e equipamen
 
 IX - Realizar concorrências e comprar o material e equipamento de utilização geral;
 
-X - Receber, conferir, guardar e distribuir o material e equipa- mento de utilização geral;
+X - Receber, conferir, guardar e distribuir o material e equipamento de utilização geral;
 
-XI - Manter um cadastro dos móveis, equipamentos, máquinas e veículos de propriedade do Estado, éstes, porém, confiados, na sua manuten - ção e conservação, ao Fundo Especial de Manutenção e Aquisição de Veículos do Estado, e orientar a transferência ou empréstimo dos mesmos de um a ou- tro serviço;
+XI - Manter um cadastro dos móveis, equipamentos, máquinas e veículos de propriedade do Estado, éstes, porém, confiados, na sua manuten - ção e conservação, ao Fundo Especial de Manutenção e Aquisição de Veículos do Estado, e orientar a transferência ou empréstimo dos mesmos de um a outro serviço;
 
 XII - Manter um serviço central para a conservação, recuperação ou disposição de móveis, máquinas de escritórios, outros equipamentos leves de utilização geral e veículos, êstes, contudo, em secção à parte dirigida pelo Secretário Executivo do F.E.M.A. V.E.
 
@@ -205,7 +205,7 @@ III - Colaborar com a Procuradoria do Domínio na defesa do pa - trimônio do Es
 
 IV - Velar no sentido de que os espaços dos edifícios utilizados pelos serviços públicos sejam devidamente iluminados, arejados e ofereçam o dições de confôrto para os funcionários e o público em geral;
 
-V - Dar parecer sôbre projetos de construção e reforma de edi- fícios públicos, visando à utilização racional do espaço;
+V - Dar parecer sôbre projetos de construção e reforma de edifícios públicos, visando à utilização racional do espaço;
 
 VI - Aprovar contratos de locação do espaço destinado a servi - ços do Poder Executivo;
 
@@ -215,17 +215,17 @@ VIII - Aprovar contratos de adjudicação de serviços de limpeza dos edifícios
 
 **Parágrafo único** - Para o exercício de suas atribuições, o Departamento Central do Patrimônio coordenar-se-á, no que se refere a as
 
-- 9 - suntos de arquitetura e construção, com a Secretaria de Viação e Obras Públi cas, no que tange à defesa do patrimônio imóvel, com a Secretaria das Finan- ças.
+- 9 - suntos de arquitetura e construção, com a Secretaria de Viação e Obras Públi cas, no que tange à defesa do patrimônio imóvel, com a Secretaria das Finanças.
 
 **Art. 12** - O Departamento Central do Patrimônio com - põe-se dos seguintes órgãos:
 
 I - Divisão de Cadastro do Patrimônio Imobiliário;
 
-II - Divisão de Padronização, Conservação e Segurança dos Edi- fícios Publicos.
+II - Divisão de Padronização, Conservação e Segurança dos Edifícios Publicos.
 
 #### CAPÍTULO VIII Do Departamento Central de Documentação
 
-**Art. 13** - O Departamento Central de Documentação é o órgão ao qual incumbe reunir, classificar, guardar, conservar e distribuir a documentação do Poder Executivo, assim como orientar os sistemas de arqui- vo do mesmo, competindo-lhe, especificamente:
+**Art. 13** - O Departamento Central de Documentação é o órgão ao qual incumbe reunir, classificar, guardar, conservar e distribuir a documentação do Poder Executivo, assim como orientar os sistemas de arquivo do mesmo, competindo-lhe, especificamente:
 
 I - Fazer pesquisas no campo da documentação;
 
@@ -243,7 +243,7 @@ VII - Dar redação final a relatórios, folhetos, anuários e outros,
 
 - 10 - documentos que devam ser publicados pelo Poder Executivo;
 
-VIII- Providenciar a impressão de relatórios, folhetos, anuários e outros documentos do Poder Executivo, guardar as edições e controlar sua dis- tribuição;
+VIII- Providenciar a impressão de relatórios, folhetos, anuários e outros documentos do Poder Executivo, guardar as edições e controlar sua distribuição;
 
 IX - Organizar e manter um serviço central de referência sóbre leis, regulamentos, regimentos e normas da administraçao publica do Estado e do País, em geral;
 
@@ -263,7 +263,7 @@ III - Arquivo Público do Estado.
 
 #### CAPÍTULO IX Do Departamento de Administração
 
-**Art. 15** - Ao Departamento de Administração cabem as atividades executivas de orçamento, pessoal, material, documentação, comuni caçãos, conservação e segurança de instalações, e outras atividades institucio- nais, relativas à própria Secretaria.
+**Art. 15** - Ao Departamento de Administração cabem as atividades executivas de orçamento, pessoal, material, documentação, comuni caçãos, conservação e segurança de instalações, e outras atividades institucionais, relativas à própria Secretaria.
 
 **Art. 16** - O Departamento de Administração compõe-se dos seguintes órgãos:
 
@@ -289,6 +289,6 @@ II - Divisão de Serviços Gerais.
 
 - 12 - blico, assim como os do crédito consignado na Lei n° 2.986, de 19 de março de 1963, que criou a Secretaria de Estado dos Negócios da Administração.
 
-**Parágrafo único** - Fica o Governador do Estado, autori- zado igualmente, a abrir o crédito especial de Cr$ 5.000.000, 00 (cinco mi- lhões de cruzeiros), para atender às despesas referidas no artigo, durante os exercícios de 1963 e 1964.
+**Parágrafo único** - Fica o Governador do Estado, autorizado igualmente, a abrir o crédito especial de Cr$ 5.000.000, 00 (cinco milhões de cruzeiros), para atender às despesas referidas no artigo, durante os exercícios de 1963 e 1964.
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua pu - blicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 10 de Setembro de 1964; ano 76º da Proclamação da República.

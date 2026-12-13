@@ -18,9 +18,9 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR N° 433
 
-Às Instituições Financeiras do Sistema Nacio-nal de Crédito Rural
+Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 
-MCR 10-1 — COLHEITADEIRAS AUTOMOTRIZES — Para fins do que dis- põe o MCR 10-1-7, comunicamos que, conforme ―Certificado Aditivo de Fabricação‖ apresenta- do a este Banco Central, foi prorrogado para 31.12.80 o prazo de validade do registro de fabrica- ção da colheitadeira modelo SM-1600, produzida pela CIA. INDUSTRIAL SANTA MATILDE.
+MCR 10-1 — COLHEITADEIRAS AUTOMOTRIZES — Para fins do que dispõe o MCR 10-1-7, comunicamos que, conforme ―Certificado Aditivo de Fabricação‖ apresentado a este Banco Central, foi prorrogado para 31.12.80 o prazo de validade do registro de fabricação da colheitadeira modelo SM-1600, produzida pela CIA. INDUSTRIAL SANTA MATILDE.
 
 2. Em conseqüência, encontra-se anexa a folha necessária à atualização do Documento n° 1 do MCR 10.
 

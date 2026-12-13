@@ -17,7 +17,7 @@ GOVÊR NO DA PARAIBA
 
 LEI N. 0 5.250 , de 03 de abril de 1990
 
-Dispos ição sobre a compos ição e os valore s dos níveis inicia is de venci- mento do Grupo Ocupac ional Divulg ação e Promoç ão, e dá outras provid ências .
+Dispos ição sobre a compos ição e os valore s dos níveis inicia is de vencimento do Grupo Ocupac ional Divulg ação e Promoç ão, e dá outras provid ências .
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

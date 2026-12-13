@@ -53,7 +53,7 @@ VI – oferta de bolsa-formação para profissionais da educação que atuarão 
 
 **§ 3º** Caberá à SEDUC regulamentar o uso dos resultados de que trata o caput deste artigo e a emissão dos documentos necessários para certificação de escolaridade.
 
-**Art. 5º** Fica autorizado ao Poder Executivo Estadual a possibilidade de instituir bolsa- formação aos profissionais da educação que atuarão na pesquisa, busca ativa, cursos preparatórios, mediação tecnológica e aplicação do Exame Estadual de Avaliação e Certificação na modalidade da EJA, de acordo com a previsão de recursos orçamentários destinados ao Programa.
+**Art. 5º** Fica autorizado ao Poder Executivo Estadual a possibilidade de instituir bolsa-formação aos profissionais da educação que atuarão na pesquisa, busca ativa, cursos preparatórios, mediação tecnológica e aplicação do Exame Estadual de Avaliação e Certificação na modalidade da EJA, de acordo com a previsão de recursos orçamentários destinados ao Programa.
 
 **Parágrafo único.** Os critérios para a concessão da bolsa-formação tratada no caput deste artigo serão definidos pela SEDUC, por meio de ato publicado no Diário Oficial do Estado de Alagoas – DOE/AL.
 

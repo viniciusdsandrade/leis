@@ -19,29 +19,29 @@ DELEGADA ESTADO DO PRAŁY 23 de agôsto de 19 69 de
 
 Lei n.
 
-Fixa os Quadros de Pessoal das Secre- tarias de OBRAS PÚBLICAS e SAÚDE e dos Departa- mentos JURÍDICO e ESTATÍSTICA e dá outras provi dências. GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuições legais, com fundamento no Ato Institucional ne 8, de 02 de abril de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
+Fixa os Quadros de Pessoal das Secretarias de OBRAS PÚBLICAS e SAÚDE e dos Departamentos JURÍDICO e ESTATÍSTICA e dá outras provi dências. GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuições legais, com fundamento no Ato Institucional ne 8, de 02 de abril de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 **Art. 19** - Ficam aprovados os Quadros de Pessoal das Secretarias de OBRAS e SAÚDE e dos Departamentos JURÍDICO e ESTATÍSTICA, nos têrmos dos anexos.
 
-**Art. 2°** - O Chefe do Executivo, por intermédio do Departamento de Adminis- tração Geral, através de Decreto, promoverá o enquadramento do Pessoal naquelas repartições.
+**Art. 2°** - O Chefe do Executivo, por intermédio do Departamento de Administração Geral, através de Decreto, promoverá o enquadramento do Pessoal naquelas repartições.
 
-**Art. 30** - O Departamento de Administração Geral (DAG), para efeito do en- quadramento dos funcionários das Secretarias e órgãos diretamente subordinados ao Governador, adotará os padrões de vencimentos básicos já fixados em leis an- teriores, até a aprovação do Plano Salarial do Estado.
+**Art. 30** - O Departamento de Administração Geral (DAG), para efeito do enquadramento dos funcionários das Secretarias e órgãos diretamente subordinados ao Governador, adotará os padrões de vencimentos básicos já fixados em leis anteriores, até a aprovação do Plano Salarial do Estado.
 
-**Art. 40** - Fica o Departamento de Administração Geral autorizado a fazer, den tro dos princípios da Reforma Administrativa do Estado, o Plano de Classifica - ção dos Cargos, constantes dos anexos à presente Lei, que será aprovado por De- creto do Poder Executivo.
+**Art. 40** - Fica o Departamento de Administração Geral autorizado a fazer, den tro dos princípios da Reforma Administrativa do Estado, o Plano de Classifica - ção dos Cargos, constantes dos anexos à presente Lei, que será aprovado por Decreto do Poder Executivo.
 
 DELEGADA ESTADODO PRALY de
 
 Lei n. 23 de agôsto de 19 69
 
-Fixa os Quadros de Pessoal das Secre- tarias de OBRAS PÚBLICAS e SAÚDE e dos Departa- mentos JURÍDICO e ESTATÍSTICA e dá outras provi dências. GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
+Fixa os Quadros de Pessoal das Secretarias de OBRAS PÚBLICAS e SAÚDE e dos Departamentos JURÍDICO e ESTATÍSTICA e dá outras provi dências. GOVERNADOR DO ESTADO DO PIAUI No uso das suas atribuições legais, com fundamento no Ato Institucional nº 8, de 02 de abril de 1969, e Resolução nº 90, de 02 de setembro de 1968, da Assem bléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 **Art. 19** - Ficam aprovados os Quadros de Pessoal das Secretarias de OBRAS e SAÚDE e dos Departamentos JURÍDICO e ESTATÍSTICA, nos têrmos dos anexos.
 
-**Art. 29** - O Chefe do Executivo, por intermédio do Departamento de Adminis- tração Geral, através de Decreto, promoverá o enquadramento do Pessoal naquelas repartições.
+**Art. 29** - O Chefe do Executivo, por intermédio do Departamento de Administração Geral, através de Decreto, promoverá o enquadramento do Pessoal naquelas repartições.
 
-**Art. 30** - O Departamento de Administração Geral (DAG), para efeito do en- quadramento dos funcionários das Secretarias e órgãos diretamente subordinados ao Governador, adotará os padrões de vencimentos básicos já fixados em leis an- teriores, até a aprovação do Plano Salarial do Estado.
+**Art. 30** - O Departamento de Administração Geral (DAG), para efeito do enquadramento dos funcionários das Secretarias e órgãos diretamente subordinados ao Governador, adotará os padrões de vencimentos básicos já fixados em leis anteriores, até a aprovação do Plano Salarial do Estado.
 
-**Art. 40** - Fica o Departamento de Administração Geral autorizado a fazer, den tro dos princípios da Reforma Administrativa do Estado, o Plano de Classifica - ção dos Cargos, constantes dos anexos à presente Lei, que será aprovado por De- creto do Poder Executivo.
+**Art. 40** - Fica o Departamento de Administração Geral autorizado a fazer, den tro dos princípios da Reforma Administrativa do Estado, o Plano de Classifica - ção dos Cargos, constantes dos anexos à presente Lei, que será aprovado por Decreto do Poder Executivo.
 
 100010
 

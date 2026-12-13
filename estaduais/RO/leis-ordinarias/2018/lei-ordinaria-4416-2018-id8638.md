@@ -59,9 +59,9 @@ Palácio do Governo do Estado de Rondônia, em 19 de novembro de 2018, 131º da 
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/11/2018, às 10:38, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3722463 e o código CRC 87589866.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3722463 e o código CRC 87589866.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.413418/2018-71 SEI nº 3722463
 

@@ -19,13 +19,13 @@ ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO Nº 056
 
-Altera o Art. 109, da Resolu- ção nº 32, de 21 de agosto de 1990.
+Altera o Art. 109, da Resolução nº 32, de 21 de agosto de 1990.
 
 A ASSEMBL~IA LEGISLATIVA DO ESTADO DE ROND6- NIA, aprovou e eu promulgo a seguinte Resolução:
 
 **Art. 1º** - O Art. 109 da Resolução nº 32, passa a vigorar com a seguinte redação:
 
-"Art. 109 - As Sessões Ordinãrias terão inicio às 9:00 horas, e prolongar-se-ão, salvo em casos excepcio- nais, por um periodo de 04 (quatro) horas, podendo ser pror- rogadas por mais 30 (trinta) minutos, de oficio, pelo Presi- dente ou por decisão do Plenãrio, a requerimento de qualquer Deputado."
+"Art. 109 - As Sessões Ordinãrias terão inicio às 9:00 horas, e prolongar-se-ão, salvo em casos excepcionais, por um periodo de 04 (quatro) horas, podendo ser prorrogadas por mais 30 (trinta) minutos, de oficio, pelo Presidente ou por decisão do Plenãrio, a requerimento de qualquer Deputado."
 
 **Art. 2º** - Esta Resolução entra em vigor na data de sua aprovaçao.
 

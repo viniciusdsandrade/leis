@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.321 de 19 81 , de 07 de dezembro Faz doação de um terreno en cravado na propriedade Mangabeira à Associação dos Procuradores e Asses sores Jurídicos do Estado da Paraí- ba (ASPAS) e dá outras providências.
+LEI N.° 4.321 de 19 81 , de 07 de dezembro Faz doação de um terreno en cravado na propriedade Mangabeira à Associação dos Procuradores e Asses sores Jurídicos do Estado da Paraíba (ASPAS) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3°** - A área ora doada se destina à construção da sede própria da Associação dos Procuradores e Assessores Jurídicos do Estado da Paraíba (ASPAS), que se obriga a preservar a faixa verde existente no terreno.
 
-**Art. 4°** - Caso não seja iniciada a construção no pra- zo de dois (2) anos, o imóvel retorna, automaticamente, ao patrimô- nio do doador, independentemente de qualquer procedimento legal.
+**Art. 4°** - Caso não seja iniciada a construção no prazo de dois (2) anos, o imóvel retorna, automaticamente, ao patrimônio do doador, independentemente de qualquer procedimento legal.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 21/22/ 128/
 

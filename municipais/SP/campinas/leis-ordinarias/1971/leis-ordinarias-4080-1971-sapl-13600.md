@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27535 , PLO 15
 fonte: "https://sapl.campinas.sp.leg.br/norma/13600"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13600/13600_texto_integral.pdf"
 sha256_fonte: "6f55638e391cfa3bee00e87d495d6fa180754bba86c1db87394334efe38479da"
-sha256_texto: "1192d09eda2e4ff7043e647807c1cfaf0e709b9f27614bb8ce41e496750c4d51"
+sha256_texto: "501825b9b58fc158a85c3a61c6b8cf283a4c8bb4a9dd9cb7e042d73dfb42e707"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,13 +21,13 @@ LEI Nº 4080 DE 28 DE DEZEMBRO DE 1971
 
 ALTERA A REDAÇÃO DA LETRA “E”, DO ARTIGO 163, DA LEI Nº 3.838, DE 30 DE DEZEMBRO DE 1969 (CÓDIGO TRIBUTÁRIO DO MUNICÍPIO DE CAMPINAS).
 
-A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DE CAMPINAS, DE ACORDO COM O DECRETO­LEI ESTADUAL COMPLEMENTAR Nº9, DE 31 DE DEZEMBRO DE 1969, ARTIGO 30, COMBINADO COM O ARTIGO 39, ITEM II, SANCIONO E PROMULGO A SEGUINTE LEI:
+A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DE CAMPINAS, DE ACORDO COM O DECRETO-LEI ESTADUAL COMPLEMENTAR Nº9, DE 31 DE DEZEMBRO DE 1969, ARTIGO 30, COMBINADO COM O ARTIGO 39, ITEM II, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ A letra “e”, do artigo 163, da lei nº 3.838, de 30 de dezembro de 1969, passa a Ter a seguinte redação:
+Artigo 1º- A letra “e”, do artigo 163, da lei nº 3.838, de 30 de dezembro de 1969, passa a Ter a seguinte redação:
 
 “e) as associações esportivas, culturais, recreativas e colônias de férias, em razão do cumprimento d suas finalidades estatutárias, desde que os seus diretores não sejam remunerados”.
 
-Artigo 2º­ Esta lei entrará em vigor a partir de 1ºde janeiro de 1972, revogadas as disposições em contrário.
+Artigo 2º- Esta lei entrará em vigor a partir de 1ºde janeiro de 1972, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 28 de dezembro de 1.971
 

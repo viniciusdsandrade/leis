@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138607
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138607/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138607"
-sha256_texto: "114c59374b031c1cf647e92443921d67c72de423aac7b1b58b40013e26e4d40e"
+sha256_texto: "010de21dde7433f5bcdbda91de8612be8c814eb6b7cbe837385c8df1e91202c3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Divergência Cosit nº 98004, de 29 de maio de 2024
@@ -79,7 +79,7 @@ d) subprodutos. No entanto, convém referir que essas substâncias não são sem
 
 deixadas no produto para torná-lo particularmente apto para usos específicos de preferência à sua aplicação geral, não são consideradas impurezas admissíveis. Assim exclui-se o produto constituído por uma mistura de acetato de metila com o metanol, deliberadamente deixado para torná-lo apto a ser utilizado como solvente (posição 38.14). Relativamente a alguns produtos (por exemplo, etano, benzeno, fenol e piridina), há critérios específicos de pureza que são indicados nas Notas Explicativas das posições 29.01, 29.02, 29.07 e 29.33. Os compostos de constituição química definida, apresentados isoladamente, classificados no presente Capítulo, podem apresentar-se em solução aquosa. Com as mesmas reservas que as indicadas nas Considerações Gerais do Capítulo 28, o presente Capítulo também compreende as soluções não aquosas e os compostos, ou respectivas soluções, adicionados de um estabilizante (por exemplo, para-tert-butilcatecol com estireno da posição 29.02), de substâncias antipoeiras ou de corantes. As disposições relativas à adição de estabilizantes, de substâncias antipoeiras ou de corantes, que constam das Considerações Gerais do Capítulo 28, aplicam-se, mutatis mutandis, aos compostos químicos incluídos no presente Capítulo. Além disso, aos produtos deste Capítulo podem, nas mesmas condições e com as mesmas reservas previstas quanto aos corantes, adicionar-se substâncias odoríferas (por exemplo, bromometano da posição 29.03 adicionado de pequena quantidade de cloropicrina) ou de um emético. Nesh das Considerações Gerais do Capítulo 28 Permanecem incluídos no Capítulo 28 os compostos de constituição química definida que contenham impurezas e os mesmos compostos em solução aquosa. (...)
 
-Os elementos químicos isolados e os compostos que, conforme as regras precedentes, se considerem compostos de constituição química definida, podem conter um estabilizante, desde que este seja indispensável à sua conservação ou transporte (por exemplo, o peróxido de hidrogênio estabilizado com ácido bórico inclui-se na posição 28.47, mas o peróxido de sódio, associado a catalisadores e destinado à produção de peróxido de hidrogênio, exclui- se do Capítulo 28 e classifica-se na posição 38.24).
+Os elementos químicos isolados e os compostos que, conforme as regras precedentes, se considerem compostos de constituição química definida, podem conter um estabilizante, desde que este seja indispensável à sua conservação ou transporte (por exemplo, o peróxido de hidrogênio estabilizado com ácido bórico inclui-se na posição 28.47, mas o peróxido de sódio, associado a catalisadores e destinado à produção de peróxido de hidrogênio, exclui-se do Capítulo 28 e classifica-se na posição 38.24).
 
 Também se consideram como estabilizantes as substâncias que se adicionam a determinados produtos químicos no intuito de os manter no seu estado físico inicial, desde
 

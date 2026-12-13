@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA , de 27 de
 
-LEI N.° 4.616 de 19 84 junho Que reconhece de utiliaa de pública a FILARMÔNICA DAS ESPI- NHARAS, órgão da Fundação Educati- va-Cultural "Miguel Motta", e dá outras providências.
+LEI N.° 4.616 de 19 84 junho Que reconhece de utiliaa de pública a FILARMÔNICA DAS ESPINHARAS, órgão da Fundação Educativa-Cultural "Miguel Motta", e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12304"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12304/12304_texto_integral.pdf"
 sha256_fonte: "1ad8670bec612082c564fc930df216085b74ff30c2c55f8f675ccd2165ef02d4"
-sha256_texto: "25c923b4352e0a3cffd29e1da5b5d2617761995b2b0bac1d6715b9fe2291c5a0"
+sha256_texto: "f3cb662b8f1bfd447873ea25e53aba78f33142755fccff43b9b036aa5d7f569b"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ ACRESCENTA INCISO AO ARTIGO 1º DA LEI Nº 6.044, DE 11 DE ABRIL DE 1989, MODIFI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica acrescido ao artigo 1º da Lei nº 6.044, de 11 de abril de 1989, modificada pela Lei nº 6.242, de 22 de junho de 1990 e pela Lei nº 6.524, de 13 de Junho de 1991, o seguinte inciso VII:
+**Artigo 1º** - Fica acrescido ao artigo 1º da Lei nº 6.044, de 11 de abril de 1989, modificada pela Lei nº 6.242, de 22 de junho de 1990 e pela Lei nº 6.524, de 13 de Junho de 1991, o seguinte inciso VII:
 
-**Artigo 1º** ........... I ­ .....................
+**Artigo 1º** ........... I - .....................
 
 II – ...................
 
@@ -41,7 +41,7 @@ VI – ..................
 
 VII – os Agentes de Segurança de Presídios, devidamente credenciados.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Novembro de 1991
 

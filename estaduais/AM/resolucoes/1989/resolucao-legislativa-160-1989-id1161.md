@@ -23,7 +23,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabel
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - Ficam criados os Cargos Temporários constantes do Anexo desta Resolução, os quais serão extintos na data da promul-gação da nova Constituição Estadual.
+**Art. 1º** - Ficam criados os Cargos Temporários constantes do Anexo desta Resolução, os quais serão extintos na data da promulgação da nova Constituição Estadual.
 
 **Art. 2º** - As despesas decorrentes da execução desta Resolução correrão à conta de dotação orçamentária própria prevista no orçamento da Assembléia Legislativa do Estado do Amazonas para o corrente exercício.
 

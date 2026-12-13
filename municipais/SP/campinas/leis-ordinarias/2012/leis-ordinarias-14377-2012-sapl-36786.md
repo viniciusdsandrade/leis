@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36786"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36786/36786_texto_integral.pdf"
 sha256_fonte: "046096faf6bc652a71f9aff4be6657afb24ada8b49136795829ee279a8bd7f4e"
-sha256_texto: "ccb5531caa8dcb5396c4cd09a86291222e04d38b13041d967b26519f0bb59ce2"
+sha256_texto: "fe041ac539ca263de7432f3311dba08cbb30b6b3a215fb0e8d1331ca08e98536"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,7 +21,7 @@ LEI Nº 14.377 DE 04 DE SETEMBRO DE 2012 INSTITUI O SISTEMA DE COMBATE A OBESIDA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituído o Sistema de Combate a Obesidade e ao Sobrepeso no Município de Campinas, denominado “Campinas Light”, com a ﬁnalidade de implementar ações eficazes para a redução de peso, combate a obesidade, adulta e infantil, e a obesidade mórbida da população campineira.
+**Art. 1º** Fica instituído o Sistema de Combate a Obesidade e ao Sobrepeso no Município de Campinas, denominado “Campinas Light”, com a finalidade de implementar ações eficazes para a redução de peso, combate a obesidade, adulta e infantil, e a obesidade mórbida da população campineira.
 
 **Art. 2º** Constituem diretrizes da política “Campinas Light”:
 

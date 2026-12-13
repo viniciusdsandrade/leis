@@ -27,9 +27,9 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe s�
 
 § 1o Os Planos Estaduais de Conservação e Uso referidos no caput serão elaborados por ecossistemas e contemplarão, no mínimo, os seguintes aspectos:
 
-I - diagnóstico dos remanescentes florestais dos ecossistemas, contemplando priorita- riamente as espécies ameaçadas de extinção e endêmicas da flora e fauna;
+I - diagnóstico dos remanescentes florestais dos ecossistemas, contemplando prioritariamente as espécies ameaçadas de extinção e endêmicas da flora e fauna;
 
-II - caracterização tipológica das formações florestais, considerando as espécies amea- çadas de extinção;
+II - caracterização tipológica das formações florestais, considerando as espécies ameaçadas de extinção;
 
 III - identificação de áreas prioritárias para conservação;
 
@@ -39,13 +39,13 @@ V - critérios e normas por espécies para conservação, conversão e explotaç
 
 a) estoque mínimo necessário à conservação das espécies previstas para exploração, baseado em critérios ecológicos e genéticos;
 
-b) limite máximo de área modular para a execução de Planos de Manejo Florestal Sus- tentável, quando for o caso, cuja análise, deliberação e monitoramento deverá ser efetuada mediante Câmara Técnica do órgão ambiental competente, criada exclusivamente para esta finalidade.
+b) limite máximo de área modular para a execução de Planos de Manejo Florestal Sustentável, quando for o caso, cuja análise, deliberação e monitoramento deverá ser efetuada mediante Câmara Técnica do órgão ambiental competente, criada exclusivamente para esta finalidade.
 
-c) mitigação do impacto ambiental em áreas manejadas, por meio de técnicas de explo- ração de baixo impacto e da ecologia da paisagem.
+c) mitigação do impacto ambiental em áreas manejadas, por meio de técnicas de exploração de baixo impacto e da ecologia da paisagem.
 
 VI - estudos sócio-econômicos regionalizados.
 
-§ 2o Os Planos Estaduais de Conservação e Uso, deverão, consideradas as peculiaridades estaduais e regionais e os respectivos estágios dos estudos, possuir articulação e congruência entre si, de forma a garantir o estabelecimento, entre os órgãos ambientais ou florestais compe- tentes, de um Sistema de Conservação e Uso do Bioma Mata Atlântica e seus ecossistemas.
+§ 2o Os Planos Estaduais de Conservação e Uso, deverão, consideradas as peculiaridades estaduais e regionais e os respectivos estágios dos estudos, possuir articulação e congruência entre si, de forma a garantir o estabelecimento, entre os órgãos ambientais ou florestais competentes, de um Sistema de Conservação e Uso do Bioma Mata Atlântica e seus ecossistemas.
 
 § 3o Os Planos Estaduais de Conservação e Uso, previstos no caput do presente artigo, devem ser elaborados pelos órgãos ambientais ou florestais competentes e aprovados pelos Conselhos Estaduais de Meio Ambiente, deliberativos, informados ao CONAMA.
 

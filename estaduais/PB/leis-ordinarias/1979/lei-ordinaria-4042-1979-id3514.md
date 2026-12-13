@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA DE 1979
 
-LEI N° 4.042 DE 03 DE janeiro Autoriza operação financeira do Poder Executivo junto à Caixa Econô- mica Federal com recursos da CEF/FAS.
+LEI N° 4.042 DE 03 DE janeiro Autoriza operação financeira do Poder Executivo junto à Caixa Econômica Federal com recursos da CEF/FAS.
 
 O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 39 da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 
 
 **Parágrafo único** - Os recursos de que trata o presente artigo destinam-se à conclusão das obras de construção do Cen tro Social Urbano de Mandacaru, nesta Capital.
 
-**Art. 20** - Revogam-se as disposições em con- trario.
+**Art. 20** - Revogam-se as disposições em contrario.
 
 João Pessoa, 03 de janeiro de 1979; 919 da Proclamação da República. terceiro Neto
 
@@ -37,7 +37,7 @@ LEI COMPLEVENTAR N° 16, de 03 de de 1979 janeiro Acrescenta o § 59 ao artigo 5
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ao Artigo 51, da Lei Complementar n° 2,de 17 de fevereiro de 1971, fica acrescido o § 59. "Os subsídios fixados neste artigo serão atuali zados, automaticamente, para a mesma legislatura, quando o- correr fixação ou majoração de subsídios dos Deputados Esta duaisại.
+**Art. 19** - Ao Artigo 51, da Lei Complementar n° 2,de 17 de fevereiro de 1971, fica acrescido o § 59. "Os subsídios fixados neste artigo serão atuali zados, automaticamente, para a mesma legislatura, quando ocorrer fixação ou majoração de subsídios dos Deputados Esta duaisại.
 
 **Art. 29** - A presente Lei entrara em vigor na data de sua publicação, ficando revogadas as disposições em contrário.
 

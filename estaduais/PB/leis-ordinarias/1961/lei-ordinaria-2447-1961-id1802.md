@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.2.447 de 12 de Outubro de 19 61 Autoriza o Governo do Estado a conceder subvençao a Sociedade de Am- paro aos Pobres e Inválidos, da cidade de Pombal.
+LEI N.2.447 de 12 de Outubro de 19 61 Autoriza o Governo do Estado a conceder subvençao a Sociedade de Amparo aos Pobres e Inválidos, da cidade de Pombal.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legialativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce- der à Sociedade de Amparo aos Pobres e Inválidos, da cidade de Pom bal, a subvenção anual de 0$48.000,00 (quarenta e oito mil cruzei - ros), pagáveis em quotas duodécimais ao Diretor da referida insti- tuição, mediante a apresentação de documentos exigidos por Lei.
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder à Sociedade de Amparo aos Pobres e Inválidos, da cidade de Pom bal, a subvenção anual de 0$48.000,00 (quarenta e oito mil cruzei - ros), pagáveis em quotas duodécimais ao Diretor da referida instituição, mediante a apresentação de documentos exigidos por Lei.
 
 **Art. 28** - A presente lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 72ª da Proclamação da República. umb t
 

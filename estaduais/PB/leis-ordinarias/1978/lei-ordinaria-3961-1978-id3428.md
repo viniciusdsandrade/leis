@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. DE 19 78
 
 LEI N.° 3.961 , DE 16 DE JANEIRO Cria o Distrito de Olho D'Agua do Frade no Município de Nazarezinho e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** . Fica criado o Distrito Administrativo e Judi ciário denominado Olho D'Agua do Frade, no Município de Nazarezinho, com se de no povoado de igual nome, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
 

@@ -75,7 +75,7 @@ As curvas de Kc, conforme modelo conceitual FAO - 56, foram geradas para valores
 
 IV. Temperatura:
 
-Foi considerado o risco de geada foi estimado pela análise da frequência de ocorrência de temperaturas do ar igual ou menor a 1,0 C, com base na temperatura do ar em abrigo meteorológico. O diagnóstico de risco de geada foi considerado em dois decêndios (20 dias) ao redor do espigamento, incluindo o decêndio imediatamente anterior (n-1) e no decêndio do espigamento (n).
+Foi considerado o risco de geada foi estimado pela análise da frequência de ocorrência de temperaturas do ar igual ou menor a 1,0 °C, com base na temperatura do ar em abrigo meteorológico. O diagnóstico de risco de geada foi considerado em dois decêndios (20 dias) ao redor do espigamento, incluindo o decêndio imediatamente anterior (n-1) e no decêndio do espigamento (n).
 
 V. Ciclo e Fases fenológicas:
 
@@ -109,7 +109,7 @@ Adicionalmente, como estratégia para melhor posicionamento da cultura, adotou-s
 
 Os ambientes, considerados com aptidão para o cultivo de trigo sequeiro, foram definidos pelo critério de altitude preferencialmente acima de 500 m.
 
-Considerou-se apto para o cultivo do trigo os municípios que apresentaram, em no mínimo 20 de sua área, com condições climáticas dentro dos critérios considerados.
+Considerou-se apto para o cultivo do trigo os municípios que apresentaram, em no mínimo 20% de sua área, com condições climáticas dentro dos critérios considerados.
 
 Notas:
 

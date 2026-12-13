@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141808
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141808/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141808"
-sha256_texto: "6fe94ec5f7cd492c170ab71d9416a66558c6a02e4142c9c0c87043261d42acd2"
+sha256_texto: "02cd345fcb4a7221ad721740446ad236882958e4d452bc70ca9ad33c01592117"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98377, de 29 de outubro de 2024
@@ -58,7 +58,7 @@ Instrumentos e aparelhos para análises físicas ou químicas (por exemplo, pola
 
 1 2. (. . .) b) Qualquer referência a uma matéria em determinada posição diz respeito a essa matéria, quer em estado puro, quer
 
-misturada ou associada a outras matérias. Da mesma forma, qualquer referência a obras de uma matéria determinada abrange as obras constituídas inteira ou parcialmente por essa matéria. A classificação destes produtos misturados ou artigos compostos efetua- se conforme os princípios enunciados na Regra 3. 2 3 b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as
+misturada ou associada a outras matérias. Da mesma forma, qualquer referência a obras de uma matéria determinada abrange as obras constituídas inteira ou parcialmente por essa matéria. A classificação destes produtos misturados ou artigos compostos efetua-se conforme os princípios enunciados na Regra 3. 2 3 b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as
 
 mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
 

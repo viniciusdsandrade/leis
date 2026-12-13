@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4721"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4796/text"
 sha256_fonte: "6860a5e6d92d32605d6576b3ffc9662d1e68eff83fd73001bd1e6964fd6681df"
-sha256_texto: "ca672abb911d69905b30f32ed7af9db89766f6489275a2a13c4bd958a5a63073"
+sha256_texto: "9ae15784aa6ed6e05c442803cc6f673d917c12a7fb7a4c15b5d4f44b186f9b0b"
 capturado_em_fonte: "2026-10-27T21:59:36.484426-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ O Imposto sobre Combustíveis Líquidos e Gasosos - IVVC, tem como fato gerador 
 
 § 1º
 
-Considera-se a varejo, as vendas de qualquer quanti­dade, efetuadas ao consumidor.
+Considera-se a varejo, as vendas de qualquer quantidade, efetuadas ao consumidor.
 
 
 § 2º
@@ -94,12 +94,12 @@ Considera-se local da operação aquele onde se encontrar o produto no momento d
 
 Art. 4º.
 
-Contribuinte do Imposto é o estabelecimento comercial ou industrial que realizar as vendas descritas no arti­go 1º.
+Contribuinte do Imposto é o estabelecimento comercial ou industrial que realizar as vendas descritas no artigo 1º.
 
 
 § 1º
 
-Considera-se estabelecimento o local construído ou não, onde o contribuinte exerce sua atividade em caráter permanen­te ou temporário de comercialização a varejo dos combustíveis su­jeitos ao Imposto.
+Considera-se estabelecimento o local construído ou não, onde o contribuinte exerce sua atividade em caráter permanente ou temporário de comercialização a varejo dos combustíveis sujeitos ao Imposto.
 
 
 § 2º
@@ -124,17 +124,17 @@ Os estabelecimentos de sociedades civis de fins não econômicos, inclusive coop
 
 II –
 
-O estabelecimento de órgão da Administração pública direta, da autarquia ou de empresas públicas Federal, Estadual ou Municipal que venda a varejo produtos sujeitos ao imposto, ainda que, a compradores de determinada ca­tegoria profissional ou funcional.
+O estabelecimento de órgão da Administração pública direta, da autarquia ou de empresas públicas Federal, Estadual ou Municipal que venda a varejo produtos sujeitos ao imposto, ainda que, a compradores de determinada categoria profissional ou funcional.
 
 
 Art. 6º.
 
-São responsáveis, solidariamente, pelo pagamen­to do Imposto devido:
+São responsáveis, solidariamente, pelo pagamento do Imposto devido:
 
 
 I –
 
-O Transportador, em relação a produtos trans­portados e comercializados no varejo durante o transporte;
+O Transportador, em relação a produtos transportados e comercializados no varejo durante o transporte;
 
 
 II –
@@ -219,7 +219,7 @@ Transportar, receber ou manter um estoque ou depósito de produtos sujeitos ao i
 
 Art. 13.
 
-O Poder Executivo estabelecerá o modelo do li­vro e documentos fiscais referentes ao Imposto sobre Vendas a Varejo de Combustíveis Líquidos e Gasosos - IVVC, bem como a forma, os prazos e as condições para a sua escrituração.
+O Poder Executivo estabelecerá o modelo do livro e documentos fiscais referentes ao Imposto sobre Vendas a Varejo de Combustíveis Líquidos e Gasosos - IVVC, bem como a forma, os prazos e as condições para a sua escrituração.
 
 
 Parágrafo único

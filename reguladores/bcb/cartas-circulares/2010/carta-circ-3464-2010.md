@@ -20,7 +20,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003464
 
-Divulga procedimentos necessários ao registro, no Sistema de In- formações sobre Entidades de In- teresse do Banco Central (Unicad), da designação do diretor responsá- vel de que trata a Circular nº 3.504, de 6 de agosto de 2010.
+Divulga procedimentos necessários ao registro, no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), da designação do diretor responsável de que trata a Circular nº 3.504, de 6 de agosto de 2010.
 
 Nos termos do art. 1º da Circular nº 3.504, de 6 de agosto de 2010, o registro do diretor responsável pelo fornecimento de informações deve ser efetuado no Sistema de Informações sobre Entidades de Interesse do Banco Central (Unicad), Módulo "Vínculos - Inclusão", Campo "Diretor Responsável por área de Atuação", mediante a inclusão do número do Cadastro de Pessoa Física (CPF), da área de responsabilidade e da data de início da ocorrência.
 

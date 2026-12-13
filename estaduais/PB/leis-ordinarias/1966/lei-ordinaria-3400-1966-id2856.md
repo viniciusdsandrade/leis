@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA janeiro
 
-LEI N. 3.400 , de 17 de de 19 66 Dispõe sobre isenção, in cidência do impôsto de vendas e con- signações e dá outras providências.
+LEI N. 3.400 , de 17 de de 19 66 Dispõe sobre isenção, in cidência do impôsto de vendas e consignações e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - É concedida isenção do imposto de vendas e con signações aos produtos agrícolas, constantes de pauta do Conselho do Desenvol- vimento Econômico, que constituam matéria prima para indústria sediada em território do Estado.
+**Art. 1º** - É concedida isenção do imposto de vendas e con signações aos produtos agrícolas, constantes de pauta do Conselho do Desenvolvimento Econômico, que constituam matéria prima para indústria sediada em território do Estado.
 
-**§ 19** - O Conselho do Desenvolvimento Econômico organi- zará pauta dos produtos agrícolas, mediante proposta do Governador do Estado.
+**§ 19** - O Conselho do Desenvolvimento Econômico organizará pauta dos produtos agrícolas, mediante proposta do Governador do Estado.
 
 **§ 29** - Os produtos incluidos em pauta terão permanência mínima assegurada de dois anos.
 
@@ -39,6 +39,6 @@ DA PARAIBA GOVERNO - 2- em dôbro do valor da alíquota estabelecida para uma op
 
 **Art. 3º** - É o Poder Executivo autorizado a isentar de to dos os tributos estaduais as operações de venda para o exterior, efetuadas a - través do Pôrto de Cabedelo ou outro, em casos excepcionais.
 
-**§ 19** - Os produtos a que se refere êste artigo, para fins de concessão da isenção, deverão figurar em pauta do Conselho do Desenvolvi- mento Econômico, mediante proposta do Governador do Estado, que vigorará à partir da data de sua publicação. 1 29 - O pedido de isenção de que trata êste artigo deve- rá ser dirigido ao Governador do Estado, instruido com documentos comproba tórios da transação para o exterior.
+**§ 19** - Os produtos a que se refere êste artigo, para fins de concessão da isenção, deverão figurar em pauta do Conselho do Desenvolvimento Econômico, mediante proposta do Governador do Estado, que vigorará à partir da data de sua publicação. 1 29 - O pedido de isenção de que trata êste artigo deverá ser dirigido ao Governador do Estado, instruido com documentos comproba tórios da transação para o exterior.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de janeiro de 1966; ano 78º da Proclamação da República. edia Lazara

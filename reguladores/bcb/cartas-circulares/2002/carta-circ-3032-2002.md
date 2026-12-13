@@ -60,13 +60,13 @@ Carlos Eduardo Sampaio Lofrano Chefe
 
 A N E X O
 
-GRUPO - 1 SUBGRUPO - 1A: 1 - número de referência do Banco Central do Brasil; 2 - safra; 3 - denominação da instituição financeira agente do Proagro; 4 - Cadastro Nacional de Pessoa Jurídica (CNPJ) da instituição finan- ceira agente do Proagro; 5 - denominação da agência operadora; 6 - CNPJ da agência operadora; 7 - denominação do município e a respectiva Unidade da Federação onde localizada a agência operadora; 8 - código do município onde localizada a agência operadora; 9 - data do Laudo de Vistoria Prévia; 10 - espécie/cultivares; 11 - número de plantas por ha; 12 - idade da lavoura; 13 - estado fitossanitário da lavoura; 14 - estado fisiológico das plantas.
+GRUPO - 1 SUBGRUPO - 1A: 1 - número de referência do Banco Central do Brasil; 2 - safra; 3 - denominação da instituição financeira agente do Proagro; 4 - Cadastro Nacional de Pessoa Jurídica (CNPJ) da instituição financeira agente do Proagro; 5 - denominação da agência operadora; 6 - CNPJ da agência operadora; 7 - denominação do município e a respectiva Unidade da Federação onde localizada a agência operadora; 8 - código do município onde localizada a agência operadora; 9 - data do Laudo de Vistoria Prévia; 10 - espécie/cultivares; 11 - número de plantas por ha; 12 - idade da lavoura; 13 - estado fitossanitário da lavoura; 14 - estado fisiológico das plantas.
 
 SUBGRUPO - 1B: 1 - data de registro dos dados do "Grupo 1"; 2 - número da operação enquadrada no Proagro; 3 - data de emissão do instrumento de crédito; 4 - denominação do município e a respectiva Unidade da Federação onde localizado o empreendimento; 5 - código do município onde localizado o empreendimento; 6 - código do empreendimento enquadrado no Proagro; 7 - área objeto de enquadramento no Proagro (ha); 8 - valor enquadrado no Proagro; 9 - produção esperada (kg).
 
 GRUPO - 2
 
-1 - data de registro dos dados do "Grupo 2"; 2 - data inicial da semeadura; 3 - data final da semeadura; 4 - percentual de emergência em relação à área total do empreendimen- to enquadrado; 5 - plantio direto; 6 - código do solo onde implantada a cultura; 7 - ciclo do cultivar utilizado no plantio; 8 - mês(es) previsto(s) para colheita; 9 - ano(s) previsto(s) para colheita.
+1 - data de registro dos dados do "Grupo 2"; 2 - data inicial da semeadura; 3 - data final da semeadura; 4 - percentual de emergência em relação à área total do empreendimento enquadrado; 5 - plantio direto; 6 - código do solo onde implantada a cultura; 7 - ciclo do cultivar utilizado no plantio; 8 - mês(es) previsto(s) para colheita; 9 - ano(s) previsto(s) para colheita.
 
 GRUPO - 3
 

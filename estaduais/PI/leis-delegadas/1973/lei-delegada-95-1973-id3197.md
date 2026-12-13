@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 De leggada ESTADOBO PLAŁY
 
-Lei n. 95 de 20 de funho de 1973 Altera disposições da Lei-Delega- da n° 63, de 30.08.71, que reorganiza a Secretaria da Fazenda e dá outras pro- videncias. GOVERNADOR DO ESTADO DO PIAUI \*\*XXX\*\*\*\*\* No uso de suas atribuições legais, com fundamento no Ato Institucional, n° 8, de 02.04.69, e Resolução n° 118, de 23.03.$3 da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
+Lei n. 95 de 20 de funho de 1973 Altera disposições da Lei-Delega- da n° 63, de 30.08.71, que reorganiza a Secretaria da Fazenda e dá outras providencias. GOVERNADOR DO ESTADO DO PIAUI \*\*XXX\*\*\*\*\* No uso de suas atribuições legais, com fundamento no Ato Institucional, n° 8, de 02.04.69, e Resolução n° 118, de 23.03.$3 da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
 
 **Art. 1º** - A Secretaria da Fazenda é órgão da Administração Estadual Direta que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
 
@@ -33,7 +33,7 @@ VI - Assuntos Crediticios
 
 delegada ESTADO DO PLALY
 
-Lei n. 95 de 20 de funho de 1973 Altera disposições da Lei-Delega- da n° 63, de 30.08.71, que reorganiza a Secretaria da Fazenda e dá outras pro- vidências. GOVERNADOR DO ESTADO DO PIAUI \*\*\*\*\* No uso de suas atribuições legais, com fundamento no Ato Institucional, n° 8, de 02.04.69, e Resolução n° 118, de 23.03.$3 da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
+Lei n. 95 de 20 de funho de 1973 Altera disposições da Lei-Delega- da n° 63, de 30.08.71, que reorganiza a Secretaria da Fazenda e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI \*\*\*\*\* No uso de suas atribuições legais, com fundamento no Ato Institucional, n° 8, de 02.04.69, e Resolução n° 118, de 23.03.$3 da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada: TITULO I DAS FINALIDADES E COMPETÊNCIAS
 
 **Art. 19** - A Secretaria da Fazenda é órgão daồiAdministração Estadual Direta que tem a seu cargo a gestão da política financeira, creditícia, patrimonial e contábil do Estado.
 
@@ -67,7 +67,7 @@ II - ÓRGÃOS VINCULADOS 1. Banco do Estado do Piaui 2. Conselho de Contribuinte
 
 ##### SEÇÃO I DO GABINETE DO SECRETÁRIO
 
-**Art. 4º** - À chefia do Gabinete do Secretário, compete: i. Prestar assistência ao titular da pasta em suas tarefas administrativas; 2. Coordenar a representação social e política do Secretá- rio; 3. Preparar e encaminhar o expediente do Secretário; 4. Coordenar as relações administrativas com os Poderes do Estado.
+**Art. 4º** - À chefia do Gabinete do Secretário, compete: i. Prestar assistência ao titular da pasta em suas tarefas administrativas; 2. Coordenar a representação social e política do Secretário; 3. Preparar e encaminhar o expediente do Secretário; 4. Coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DA ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO PLANEJAMENTO E AVALIAÇÃO - AGEPA
 
@@ -79,7 +79,7 @@ II - ÓRGÃOS VINCULADOS 1. Banco do Estado do Piaui 2. Conselho de Contribuinte
 
 ##### SEÇÃO I DO GABINETE DO SECRETÁRIO
 
-**Art. 4º** - À chefia do Gabinete do Secretário, compete: 1. Prestar assistência ao titular da pasta em suas tarefas administrativas; 2. Coordenar a representação social e política do Secretá- rio; 3. Preparar e encaminhar o expediente do Secretário; 4. Coordenar as relações administrativas com os Poderes do Estado.
+**Art. 4º** - À chefia do Gabinete do Secretário, compete: 1. Prestar assistência ao titular da pasta em suas tarefas administrativas; 2. Coordenar a representação social e política do Secretário; 3. Preparar e encaminhar o expediente do Secretário; 4. Coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DA ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO PLANEJAMENTO E AVALIAÇÃO - AGEPA
 
@@ -87,25 +87,25 @@ Art. 5ª - À AGEPA compete a execução das tarefas de planejamento , avaliaç�
 
 ##### SEÇÃO III SERVIÇO DE ADMINISTRAÇÃO GERAL
 
-**Art. 6º** - Ao Serviço de Administração Geral, compete exercer as ati- vidades de administração geral nas áreas de: 1. Pessoal 2. Material e patrimônio Móvel 3. Serviços auxiliares
+**Art. 6º** - Ao Serviço de Administração Geral, compete exercer as atividades de administração geral nas áreas de: 1. Pessoal 2. Material e patrimônio Móvel 3. Serviços auxiliares
 
 ##### SEÇÃO IV DA DIRETORIA GERAL DA FAZENDA
 
-**Art. 7º** - A Diretoria Geral da fazenda tem a finalidade de supervisi- onar, orientar, coordenar e controlar as atividades de arrecadação, fisca lização, tributação e informações econômico-fiscais, tendo a seguinte composição: 1. Divisão de Arrecadação 2. Divisão de Fiscalização 3. Divisão, de Tributação
+**Art. 7º** - A Diretoria Geral da fazenda tem a finalidade de supervisionar, orientar, coordenar e controlar as atividades de arrecadação, fisca lização, tributação e informações econômico-fiscais, tendo a seguinte composição: 1. Divisão de Arrecadação 2. Divisão de Fiscalização 3. Divisão, de Tributação
 
 ##### SEÇÃO III SERVIÇO DE ADMINISTRAÇÃO GERAL
 
-**Art. 6º** - Ao Serviço de Administração Geral, compete exercer as ati- vidades de administração geral nas áreas de: 1. Pessoal 2. Material e patrimônio Móvel 3. Serviços auxiliares
+**Art. 6º** - Ao Serviço de Administração Geral, compete exercer as atividades de administração geral nas áreas de: 1. Pessoal 2. Material e patrimônio Móvel 3. Serviços auxiliares
 
 ##### SEÇÃO IV DA DIRETORIA GERAL DA FAZENDA
 
-**Art. 7º** - A Diretoria Geral da Fazenda tem a finalidade de supervisi- onar, orientar, coordenar e controlar as atividades de arrecadação, fisca lização, tributação e informações econômico-fiscais, tendo a seguinte composição: 1. Divisão de Arrecadação 2. Divisão de Fiscalização 3. Divisão, de Tributação
+**Art. 7º** - A Diretoria Geral da Fazenda tem a finalidade de supervisionar, orientar, coordenar e controlar as atividades de arrecadação, fisca lização, tributação e informações econômico-fiscais, tendo a seguinte composição: 1. Divisão de Arrecadação 2. Divisão de Fiscalização 3. Divisão, de Tributação
 
 4. Divisão de Informações Fazendárias 5. Divisão de Controle de Mercadorias em Trânsito, Postos e Fronteiras 6. Diretorias Regionais da Fazenda 6.1 - Centro Tributário Estadual 6.2 - Agência Tributária Estadual 6.3 - Núcleo de Arrecadação Estadual 6.4 - Postos Fiscais
 
 ##### SEÇÃO V DA CONTADORIA GERAL
 
-**Art. 8º** - A Contadoria Geral, tem a finalidade de sistematizar, exe- cutar e controlar as atividades de: 1. Contabilidade 2. Controle interno da despesa pública 3. Tesouraria
+**Art. 8º** - A Contadoria Geral, tem a finalidade de sistematizar, executar e controlar as atividades de: 1. Contabilidade 2. Controle interno da despesa pública 3. Tesouraria
 
 ##### SEÇÃO VI DO CENTRO DE TREINAMENTO FAZENDÁRIO
 
@@ -117,7 +117,7 @@ Art. 9ª - À Coordenação do Centro de Treinamento Fazendário compete: Promov
 
 ##### SEÇÃO V DA CONTADORIA GERAL
 
-**Art. 8º** - A Contadoria Geral, tem a finalidade de sistematizar, exe- cutar e controlar as atividades de: 1. Contabilidade 2. Controle interno da despesa pública 3. Tesouraria
+**Art. 8º** - A Contadoria Geral, tem a finalidade de sistematizar, executar e controlar as atividades de: 1. Contabilidade 2. Controle interno da despesa pública 3. Tesouraria
 
 ##### SEÇÃO VI DO CENTRO DE TREINAMENTO FAZENDÁRIO
 
@@ -127,9 +127,9 @@ Art. 9ª - À Coordenação do Centro de Treinamento Fazendário compete: Promov
 
 **Art. 10** - O Banco do Estado do Piauí S/A tem a finalidade e competên cia regulada na forma do seu Estatuto.
 
-##### SEÇÃO II DO CONSELHO DE CONTRIBUINTES Art. ll - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
+##### SEÇÃO II DO CONSELHO DE CONTRIBUINTES Art. ll - O Conselho de Contribuintes tem por finalidade o julgamento, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 
@@ -145,9 +145,9 @@ Art. 9ª - À Coordenação do Centro de Treinamento Fazendário compete: Promov
 
 ##### SEÇÃO II DO CONSELHO DE CONTRIBUINTES
 
-Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
+Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamento, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competência fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competência fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 
@@ -163,9 +163,9 @@ Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. 
 
 DO CONSELHO DE CONTRIBUINTES
 
-**Art. 11** - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
+**Art. 11** - O Conselho de Contribuintes tem por finalidade o julgamento, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competencia fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 
@@ -181,9 +181,9 @@ DO CONSELHO DE CONTRIBUINTES
 
 **Art. 17** - Os órgãos locais da Secretaria da Fazenda passam a ter a nomenclatura constantes dos sub-itens 6.1, 6.2, 6.3 e 6.4, do art. 7º desta Lei Delegada e extintos os demais.
 
-**Parágrafo único** - A localização, classificação e estrutura dos ór- gãos constantes deste artigo será definida no Regimento.
+**Parágrafo único** - A localização, classificação e estrutura dos órgãos constantes deste artigo será definida no Regimento.
 
-**Art. 18** - As unidades orçamentárias da Secretaria da Fazenda, cons tantes da. Lei Velegada n° 16, de 28.04.69, ficam substituidas pelas: GABINETE DO SECRETARIO, ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO, PLA- NEJAMENTO E AVALIAÇÃO, SERVIÇO DE ADMINISTRAÇÃO GERAL, DIRETORIA GERAL DA FAZENDA, CONTADORIA GERAL DO ESTADO, CENTRO DE TREINAMENTO FAZENDÁ- RIO, JUNTA COMERCIAL DO ESTADO, CONSELHO DE CONTRIBUINTES, DIRETORIAS REGIONAIS DA FAZENDA.
+**Art. 18** - As unidades orçamentárias da Secretaria da Fazenda, cons tantes da. Lei Velegada n° 16, de 28.04.69, ficam substituidas pelas: GABINETE DO SECRETARIO, ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO, PLANEJAMENTO E AVALIAÇÃO, SERVIÇO DE ADMINISTRAÇÃO GERAL, DIRETORIA GERAL DA FAZENDA, CONTADORIA GERAL DO ESTADO, CENTRO DE TREINAMENTO FAZENDÁRIO, JUNTA COMERCIAL DO ESTADO, CONSELHO DE CONTRIBUINTES, DIRETORIAS REGIONAIS DA FAZENDA.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto nesta
 
@@ -193,9 +193,9 @@ Lei Delegada, o Poder Executivo promoverá a necessária redistribuição das do
 
 **Art. 17** - Os órgãos locais da Secretaria da Fazenda passam a ter a nomenclatura constantes dos sub-itens 6.1, 6.2, 6.3 e 6.4, do art. 7º desta Lei Delegada e extintos os demais.
 
-**Parágrafo único** - A localização, classificação e estrutura dos ór- gãos constantes deste artigo será definida no Regimento.
+**Parágrafo único** - A localização, classificação e estrutura dos órgãos constantes deste artigo será definida no Regimento.
 
-**Art. 18** - As unidades orçamentárias da Secretaria da Fazenda, cong tantes da Lei Velegada n° 16, de 28.04.69, ficam substituidas pelas: GABINETE DO SECRETARIO, ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO, PLA- NEJAMENTO E AVALIAÇÃO, SERVIÇO DE ADMINISTRAÇÃO GERAL, DIRETORIA GERAL DA FAZENDA, CONTADORIA GERAL DO ESTADO, CENTRO DE TREINAMENTO FAZENDA- RIO, JUNTA COMERCIAL DO ESTADO, CONSELHO DE CONTRIBUINTES, DIRETORIAS REGIONAIS DA FAZENDA.
+**Art. 18** - As unidades orçamentárias da Secretaria da Fazenda, cong tantes da Lei Velegada n° 16, de 28.04.69, ficam substituidas pelas: GABINETE DO SECRETARIO, ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO, PLANEJAMENTO E AVALIAÇÃO, SERVIÇO DE ADMINISTRAÇÃO GERAL, DIRETORIA GERAL DA FAZENDA, CONTADORIA GERAL DO ESTADO, CENTRO DE TREINAMENTO FAZENDA- RIO, JUNTA COMERCIAL DO ESTADO, CONSELHO DE CONTRIBUINTES, DIRETORIAS REGIONAIS DA FAZENDA.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto nesta
 
@@ -205,9 +205,9 @@ Lei Delegada, o Poder Executivo promoverá a necessária redistribuição das do
 
 **Art. 17** - Os órgãos locais da Secretaria da Fazenda passam a ter a nomenclatura constantes dos sub-itens 6.1, 6.2, 6.3 e 6.4, do art. 7º desta Lei Delegada e extintos os demais.
 
-**Parágrafo único** - A localização, classificação e estrutura dos ór- gãos constantes deste artigo será definida no Regimento.
+**Parágrafo único** - A localização, classificação e estrutura dos órgãos constantes deste artigo será definida no Regimento.
 
-**Art. 18** - As unidades orçamentarias da Secretaria da Fazenda, cons tantes da Lei Delegada n° 16, de 28.04.69, ficam substituidas pelas: GABINETE DO SECRETARIO, ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO, PLA- NEJAMENTO E AVALIAÇÃO, SERVIÇO DE ADMINISTRAÇÃO GERAL, DIRETORIA GERAL DA FAZENDA, CONTADORIA GERAL DO ESTADO, CENTRO DE TREINAMENTO FAZENDA- RIO, JUNTA COMERCIAL DO ESTADO, CONSELHO DE CONTRIBUINTES, DIRETORIAS REGIONAIS DA FAZENDA.
+**Art. 18** - As unidades orçamentarias da Secretaria da Fazenda, cons tantes da Lei Delegada n° 16, de 28.04.69, ficam substituidas pelas: GABINETE DO SECRETARIO, ASSESSORIA GERAL DE ESTUDOS, PROGRAMAÇÃO, PLANEJAMENTO E AVALIAÇÃO, SERVIÇO DE ADMINISTRAÇÃO GERAL, DIRETORIA GERAL DA FAZENDA, CONTADORIA GERAL DO ESTADO, CENTRO DE TREINAMENTO FAZENDA- RIO, JUNTA COMERCIAL DO ESTADO, CONSELHO DE CONTRIBUINTES, DIRETORIAS REGIONAIS DA FAZENDA.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto nesta
 
@@ -277,9 +277,9 @@ Oficial de Gabinete
 
 ##### SEÇÃO II DO CONSELHO DE CONTRIBUINTES
 
-Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamen- to, em 2a. instância, dos processos fiscais.
+Art. 1l - O Conselho de Contribuintes tem por finalidade o julgamento, em 2a. instância, dos processos fiscais.
 
-**Parágrafo único** - O Conselho de Contribuintes tem sua competência fi xada em Lei especial.
+**Parágrafo único** - O Conselho de Contribuintes tem sua competência fixada em Lei especial.
 
 ##### SEÇÃO III DO SERVIÇO DE LOTERIA ESTADUAL
 

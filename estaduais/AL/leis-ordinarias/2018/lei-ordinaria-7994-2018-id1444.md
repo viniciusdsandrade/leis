@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7994"
 data: 2018-03-08
-ementa: "AUTORIZA O PODER JUDICIÁRIO DE ALAGOAS A DOAR IMÓVEL DO SEU PATRIMÔNIO AO MUNICÍPIO DE OLHO D&#180;ÁGUA DAS FLORES."
+ementa: "AUTORIZA O PODER JUDICIÁRIO DE ALAGOAS A DOAR IMÓVEL DO SEU PATRIMÔNIO AO MUNICÍPIO DE OLHO D´ÁGUA DAS FLORES."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE-AL"
 fonte: "https://sapl.al.al.leg.br/norma/1444"

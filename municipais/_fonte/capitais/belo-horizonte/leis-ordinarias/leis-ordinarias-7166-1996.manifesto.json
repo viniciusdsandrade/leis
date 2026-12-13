@@ -1,0 +1,164 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "7166",
+  "data": "1996-08-27",
+  "data_publicacao": "1996-08-28",
+  "titulo": "Lei nº 7.166, de 27 de agosto de 1996",
+  "slug": "leis-ordinarias-7166-1996",
+  "arquivo_sil": "lei7166-atual.doc",
+  "ementa_sil": "Estabelece normas e condições para parcelamento, ocupação e uso do solo urbano do Município.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7166/1996",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695fc525501963fd88edd0150",
+  "sil_id_doc_da_norma": "2c907f7695fc525501963fd88edd0150",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1996/leis-ordinarias-7166-1996.md",
+  "sha256": "70b0b05104c2c7c374c263626dd418c8444fe5cd1ede54395dbc1c0bbcf1a311",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-7166-1996.doc",
+  "sha256_fonte": "3c866b0f7cd2eed24b3907697b14e0e35ab4306ddcaf1440ff2f2a3ad5094f86",
+  "sha256_corpo": "93708ac04e33d8c0d75003c4d179b315ef058b01f58422608317be28beeb2986",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T16:29:20.110405",
+  "anexos": [
+    {
+      "nome": "lei7166 - ANEXO I  -  GLOSSÁRIO - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763b1f820106",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763b1f820106",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-i-glossario-atual.doc",
+      "sha256_fonte": "5b01b07d93a2bf38af95b4e4f0f3af3ad2738982a6fa87eb0625b4b9687b659b",
+      "bytes": 38912
+    },
+    {
+      "nome": "lei7166 - ANEXO II -  MAPA DE ZONEAMENTO - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763b38ad0108",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763b38ad0108",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-ii-mapa-de-zoneamento-atual.doc",
+      "sha256_fonte": "8a165e580c37fb9ebe6595e9bb0dc3236fe5bcd69395904aea48f2466ee16947",
+      "bytes": 28672
+    },
+    {
+      "nome": "lei7166 - ANEXO III - CARACTERÍSTICAS GEOMÉTRICAS DAS VIAS.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763b53a8010a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763b53a8010a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-iii-caracteristicas-geometricas-das-vias.doc",
+      "sha256_fonte": "280c979d7943c68661d9dbe934d556c6f8238ec245eb7b2000d023488644887b",
+      "bytes": 46080
+    },
+    {
+      "nome": "lei7166 - ANEXO IV - MAPA DE HIERARQUIZAÇÃO DO SISTEMA VIÁRIO -  atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763b70d5010c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763b70d5010c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-iv-mapa-de-hierarquizacao-do-sistema-viario-atual.doc",
+      "sha256_fonte": "c85a7bc4c1b58d436112f67f883340ddbf87f4359e6296da2ec0caf6605ba158",
+      "bytes": 29696
+    },
+    {
+      "nome": "lei7166 - ANEXO V  -  TABELA DAS VIAS COM PREVISÃO DE RECUO DE ALINHAMENTO - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763b9413010e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763b9413010e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-v-tabela-das-vias-com-previsao-de-recuo-de-alinhamento-atual.doc",
+      "sha256_fonte": "3af39e4b4aecc333ae6a8fd595112ba22d3f8890db23baad6996f4d23206ea16",
+      "bytes": 587776
+    },
+    {
+      "nome": "lei7166 - ANEXO VI - PARÂMETROS URBANÍSTICOS - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763bb1b30110",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763bb1b30110",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-vi-parametros-urbanisticos-atual.doc",
+      "sha256_fonte": "e9a5fc33b4856429998249ce48e85fad19741dfa49edd4ed270632e51caff292",
+      "bytes": 71680
+    },
+    {
+      "nome": "lei7166-ANEXO VI-A - PARÂMETROS URBANÍSTICOS DAS ZEs - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763d672a0126",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763d672a0126",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-vi-a-parametros-urbanisticos-das-zes-atual.doc",
+      "sha256_fonte": "ed6ca22a8a3f7c4a9c9674fb84e43b1a12d5c2dbf1884c8ecc72ae225ca7737d",
+      "bytes": 46080
+    },
+    {
+      "nome": "lei7166 - ANEXO VII - AFASTAMENTOS MÍNIMOS LATERAIS E DE FUNDO -  atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763bc9ef0112",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763bc9ef0112",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-vii-afastamentos-minimos-laterais-e-de-fundo-atual.doc",
+      "sha256_fonte": "a24c4dd0086a2b7b0786741db4889e0a8efbff347145d38c9c4b46aeb3333157",
+      "bytes": 34816
+    },
+    {
+      "nome": "lei7166 - ANEXO VIII - NÚMERO MÍNIMO DE VAGAS PARA VEÍCULOS - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763be3080114",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763be3080114",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-viii-numero-minimo-de-vagas-para-veiculos-atual.doc",
+      "sha256_fonte": "22a4dc856ebbeb42a061b52fc4b6f7cb61982365e118fd2284a8d58b2404e49b",
+      "bytes": 58368
+    },
+    {
+      "nome": "lei7166 - ANEXO IX - FAIXA DE ACUMULAÇÃO DE VEÍCULOS.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763c07060116",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763c07060116",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-ix-faixa-de-acumulacao-de-veiculos.doc",
+      "sha256_fonte": "b7bd62e2ccb49e9e139c74c7126e6104c5334e8eeafbeb053c429b42707998bd",
+      "bytes": 28672
+    },
+    {
+      "nome": "lei7166 - ANEXO X - CLASSIFICAÇÃO DOS USOS-atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763c2eb20118",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763c2eb20118",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-x-classificacao-dos-usos-atual.doc",
+      "sha256_fonte": "37ca1fe8faf949c7c9d8b0186634b4d02518d59a95fc81fc35a873672a53553a",
+      "bytes": 151552
+    },
+    {
+      "nome": "lei7166 - ANEXO XI - LOCALIZAÇÃO DOS USOS - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763c4f22011a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763c4f22011a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-xi-localizacao-dos-usos-atual.doc",
+      "sha256_fonte": "852053e904275c2863b751b12f8c6475627abdeb1bc14c80d3bec490cf67bcc4",
+      "bytes": 41984
+    },
+    {
+      "nome": "lei7166 - ANEXO XII - MAPA DAS ÁREAS DE DIRETRIZES ESPECIAIS - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763c692c011c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763c692c011c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-xii-mapa-das-areas-de-diretrizes-especiais-atual.doc",
+      "sha256_fonte": "3d42af63af7f89f467b3e7dbb0e381697f6a0af156dca125dccc0ebcbd4b6a3c",
+      "bytes": 27648
+    },
+    {
+      "nome": "lei7166 - ANEXO XII-A - MAPA DA ADE SERRA DO CURRAL - atual.pdf",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763c8002011e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763c8002011e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-xii-a-mapa-da-ade-serra-do-curral-atual.pdf",
+      "sha256_fonte": "91f9538ed452dabb9e35e322cf9d424a76ee800171f405ab957de7298ccf1d71",
+      "bytes": 1348608
+    },
+    {
+      "nome": "lei7166 - ANEXO XIII - MAPA DE ÁREAS DE ESPECIAL INTERESSE SOCIAL - AEIS - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763c98920120",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763c98920120",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-xiii-mapa-de-areas-de-especial-interesse-social-aeis-atual.doc",
+      "sha256_fonte": "294b9b07455d2dec70f91e9102048a9cf8f82d2a30e71c674079fd3ee47b930e",
+      "bytes": 27648
+    },
+    {
+      "nome": "lei7166-Anexo XIV - LISTAGEM DE TERRENOS CLASSIFICADOS COMO AEIS - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763cd7480122",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763cd7480122",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-xiv-listagem-de-terrenos-classificados-como-aeis-atual.doc",
+      "sha256_fonte": "585568e3da0239ae40c11c17e2a4002d1269c321d7c2414422c190628529b362",
+      "bytes": 47104
+    },
+    {
+      "nome": "lei7166 - ANEXO XV - ATIVIDADES ADMITIDAS NAS ADEs BELVEDERE - atual.doc",
+      "sil_id_doc_da_norma": "2c907f766c440a9f016c763d06440124",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766c440a9f016c763d06440124",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei7166-anexo-xv-atividades-admitidas-nas-ades-belvedere-atual.doc",
+      "sha256_fonte": "efd43b3104ffacb787d7d1de33aa855414a4174beca3dca43271461dca2a1394",
+      "bytes": 102400
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública a Fundação Universitária da Paraíba e dá ou
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a FUNDAÇÃO UNIVERSITÃRIA DA PARAÍBA, com sede na Cidade de João Pes- soa, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública a FUNDAÇÃO UNIVERSITÃRIA DA PARAÍBA, com sede na Cidade de João Pessoa, neste Estado.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 

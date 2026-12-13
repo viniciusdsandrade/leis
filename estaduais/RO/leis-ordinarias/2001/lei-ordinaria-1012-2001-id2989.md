@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 1012, DE 01 DE OUTUBRO DE 2001. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Acrescenta parágrafo ao artigo 3° da Lei n° 749, de 04 de novembro de 1997". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da As- sembléia Legislativa, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1012, DE 01 DE OUTUBRO DE 2001. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Acrescenta parágrafo ao artigo 3° da Lei n° 749, de 04 de novembro de 1997". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica acrescido o § 4° ao artigo 3° da Lei n° 749, de 04 de novembro de 1997, com a seguir- te redação: "Art. 3°
 
-**§ 4º.** Os concursos públicos de provas ou provas e títulos, bem como a aplicação de exames correla- tos, no âmbito estadual, deverão ser realizados de segunda a sexta-feirai
+**§ 4º.** Os concursos públicos de provas ou provas e títulos, bem como a aplicação de exames correlatos, no âmbito estadual, deverão ser realizados de segunda a sexta-feirai
 
 **Art. 2°.** Esta Lei entra em vigor 60 (sessenta) dias após a sua publicação. ASSEMBLÉIA LEGISLATIVA, 01 de outubro de 2001. Deputado Natanael Silva Presidente
 

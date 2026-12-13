@@ -15,17 +15,17 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-JULHO DE 2003. LEIN° 1208, DE 29 DE Autoriza o Poder Executivo a abrir crédito adicional suplementar, criação de elementos de despesas e fontes de recursos até o montante de R$ 10.027.518,00 (dez milhões, vinte e sete mil, qui- nhentos e dezoito reais) em favor do Executivo, no exercício corrente.
+JULHO DE 2003. LEIN° 1208, DE 29 DE Autoriza o Poder Executivo a abrir crédito adicional suplementar, criação de elementos de despesas e fontes de recursos até o montante de R$ 10.027.518,00 (dez milhões, vinte e sete mil, quinhentos e dezoito reais) em favor do Executivo, no exercício corrente.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para atender despe- sas correntes e de capital no presente exercício no montante de R$ 10.027.518,00 (dez milhões, vinte e sete mil, quinhentos e dezoito reais), em favor das unidades: Fundo Estadual de Assistência Social, Fundo Estadual dos Direitos da Criança e do Adolescente, Fundação de Assistência Social do Estado de Rondô- nia, Departamento Estadual de Trânsito, Secretaria de Estado de Desenvolvimento Ambiental, Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social e Ministério Público, des- tinada à cobertura de despesas com criação de elementos de despesas e fontes de recursos.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para atender despesas correntes e de capital no presente exercício no montante de R$ 10.027.518,00 (dez milhões, vinte e sete mil, quinhentos e dezoito reais), em favor das unidades: Fundo Estadual de Assistência Social, Fundo Estadual dos Direitos da Criança e do Adolescente, Fundação de Assistência Social do Estado de Rondônia, Departamento Estadual de Trânsito, Secretaria de Estado de Desenvolvimento Ambiental, Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social e Ministério Público, destinada à cobertura de despesas com criação de elementos de despesas e fontes de recursos.
 
 **Art. 2º** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias, indicadas no Anexo II e nos montantes especificados no Anexo I desta Lei.
 
 **Art. 3°** Fica o Poder Executivo autorizado a efetuar, através de decreto, as correções necessárias e devidas para adequação de emendas parlamentares ao orçamento de 2003 que se encontram com a classificação de seus elementos de despesas incompatíveis com seus objetivos.
 
-**Parágrafo único.** O decreto que efetuar as correções indicadas no caput deverá especificar os núme- ros das emendas que estão sofrendo as devidas adequações, sendo que estas não poderão modificar o objetivo da respectiva emenda.
+**Parágrafo único.** O decreto que efetuar as correções indicadas no caput deverá especificar os números das emendas que estão sofrendo as devidas adequações, sendo que estas não poderão modificar o objetivo da respectiva emenda.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 29 de JUlhO de 2003, 115° da República. IVO MARÇO CASSOL. Governador
 
@@ -39,9 +39,9 @@ Apoiar ações relacionadas à assistência 1112.082431024.2342ł 4450.4300 80.0
 
 1112.082421024.2343 Apoiar ações relacionadas à assist. ao 20.000,00 4450.430ął port. de necessidades especiais.
 
-Fundo Estadual dos Direitos da Cri- ança e do Adolescente. 1113.082431025.2328 Apoio c/ recursos financ. aos munic. e ONG's que realizam atmto. ao adolesc. 4450.4300 80.000,00
+Fundo Estadual dos Direitos da Criança e do Adolescente. 1113.082431025.2328 Apoio c/ recursos financ. aos munic. e ONG's que realizam atmto. ao adolesc. 4450.4300 80.000,00
 
-Fundação de Assistência Social do Estado de Rondônia. 1130.082441022.1102źł Distribuição de cestas básicas às famí- lias carentes. 35.000,0łł 3350.4300
+Fundação de Assistência Social do Estado de Rondônia. 1130.082441022.1102źł Distribuição de cestas básicas às famílias carentes. 35.000,0łł 3350.4300
 
 3390.300ął 100.000,00
 
@@ -63,7 +63,7 @@ Remuneração de pessoal ativo e encargos 1520.061221015.2284 sociais. 50.000,00
 
 1520.061221015.2285 3390.3900 Ações de informática. 200.000,00
 
-Secretaria de Est. de Desenvol. Ambien- tal - SEDAM. 1801.185411055.1072 Programa Nacional de Recursos Naturais - PNMA.
+Secretaria de Est. de Desenvol. Ambiental - SEDAM. 1801.185411055.1072 Programa Nacional de Recursos Naturais - PNMA.
 
 3390.3000 18.000,0ołźł 4490.5200
 
@@ -105,7 +105,7 @@ Fundo Estadual de Assistência Social. 1112.082441024.2340 Apoiar ações relaci
 
 Fundo Estadual dos Direitos da Criança e do Adolescente. 1113.082431025.2328 Apoio c/ recursos financeiros aos Munic. e 4450.420łął 80.000,00 ONG's que realizam Atmto. ao Adolesc.
 
-Fundação de Assistência Social do Esta- do de Rondônia 1130.082441022.1102 Distribuição de cestas básicas às famílias 135.000,0ł 3390.3200
+Fundação de Assistência Social do Estado de Rondônia 1130.082441022.1102 Distribuição de cestas básicas às famílias 135.000,0ł 3390.3200
 
 carentes. Departamento Estadual de Trânsito. 1520.061811002.2272 Capacitação de agentes para o proc. de 50.000,00 3390.3600
 
@@ -113,7 +113,7 @@ habilitação de condutores. 1520.061221015.2283 3390.3900 760.000.00 Manutenç�
 
 1520.061221015.2284 Remuneração de pessoal ativo e encargos 3190.1600 50.000,0ął sociais.
 
-Secretaria de Est. de Desenvol. Ambien- tal - SEDAM. 1801.185411055.1072 Programa Nacional de Recursos Naturais - PNMA. 3390.3900 46.118,00
+Secretaria de Est. de Desenvol. Ambiental - SEDAM. 1801.185411055.1072 Programa Nacional de Recursos Naturais - PNMA. 3390.3900 46.118,00
 
 TOTAL 2.309.118,00
 

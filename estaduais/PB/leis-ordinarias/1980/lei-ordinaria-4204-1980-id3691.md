@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.204 , de 15 de de 19 80 dezembro Reconhece de utilidade pú- blica a SOCIEDADE DOS CAMPONESES da Cidade de Boqueirão dos Cochos, nes te Estado e dá outras providências.
+LEI N.° 4.204 , de 15 de de 19 80 dezembro Reconhece de utilidade pública a SOCIEDADE DOS CAMPONESES da Cidade de Boqueirão dos Cochos, nes te Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica reconhecida de utilidade pública a SOCIE DADE DOS CAMPONESES da Cidade de Boqueirão dos Cochos, neste Estado.
 
-**Art. 2°** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR EM EXERCICIO radelk SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR EM EXERCICIO radelk SECRETÁRIO DO INTERIOR E JUSTIÇA

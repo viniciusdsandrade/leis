@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "c56bbc5d1ddc88dad43fc42311a6a0ddb31ce9d6cf1ef1f1a1022293d0b1efcf"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "3a9237d8e7227a9a633f91e6e220a072911658732fc547ecace0e83e8b3d625b"
-sha256_texto: "cbdf14c8f0a4c2911b50bcde0778846d16f830e1b7b53c2b194287b12a473562"
+sha256_texto: "575770bf356cb57777c5667484590e4cb6848b8ffa3219a39f99fdefc0e855e1"
 publicacao: "DOM nº 7884 de 30/12/2020"
 data_publicacao: 2020-12-30
 codigo_identificador: "DOM-7884-LC-76"
@@ -66,7 +66,7 @@ Lei Federal nº 13.303, de 30 de junho de 2016, e interagir, à luz da legislaç
 
 ###### Subseção I Da Sociedade de Economia Mista
 
-**Art. 13.** A Companhia de Governança Eletrônica do Salvador - COGEL, atualmente vinculada à Secretaria Municipal de Gestão - SEMGE, passa a vincular- se à Secretaria Municipal de Inovação e Tecnologia - SEMIT.
+**Art. 13.** A Companhia de Governança Eletrônica do Salvador - COGEL, atualmente vinculada à Secretaria Municipal de Gestão - SEMGE, passa a vincular-se à Secretaria Municipal de Inovação e Tecnologia - SEMIT.
 
 ###### Subseção II Dos Órgãos Colegiados e Fundos
 

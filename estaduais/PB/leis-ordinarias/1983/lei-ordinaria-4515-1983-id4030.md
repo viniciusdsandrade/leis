@@ -21,7 +21,7 @@ LEI N.° 4.515 outubro Reconhece de Utilidade publi ca a Sociedade de Assistênc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Publica a Sociedade de Assistência a Infancia de Mamanguape: (SAIM) entida- de de direito privado com os seus estatutos registrados, Livro A nọ 1 - fls. 39, registro no 17, Pessoas Jurídicas, l0 Cartório da cidade de Mamanguape, e publicados no Diário Oficial do Estado, da tado de 7 de Maio de 1983.
+**Art. 10** - Fica reconhecida de Utilidade Publica a Sociedade de Assistência a Infancia de Mamanguape: (SAIM) entidade de direito privado com os seus estatutos registrados, Livro A nọ 1 - fls. 39, registro no 17, Pessoas Jurídicas, l0 Cartório da cidade de Mamanguape, e publicados no Diário Oficial do Estado, da tado de 7 de Maio de 1983.
 
 **Art. 29** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de outubro de 1983; 959 da Proclamação da República. стакань JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Luis Sílvio Ramalho Secretário do Interior e Justiça
 

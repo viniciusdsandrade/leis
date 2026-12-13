@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA de 1981
 
-LEI N.° 4.304 , de 17 de novembro Reconhece de utiliaa de pública a Casa da Amiza de das Senhoras dos Rotari anos da Cidade de Guarabi- ra e da outras providências.
+LEI N.° 4.304 , de 17 de novembro Reconhece de utiliaa de pública a Casa da Amiza de das Senhoras dos Rotari anos da Cidade de Guarabira e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

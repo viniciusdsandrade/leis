@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 56 abril
 
-LEI N. 1.468, de 11 de Autoriza a abertura do crédito de @$ 300.000,00 pa- ra pagamento de terreno de- sapropriado.
+LEI N. 1.468, de 11 de Autoriza a abertura do crédito de @$ 300.000,00 para pagamento de terreno desapropriado.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a abrir o crédito especial de @ 300.000,00 (trezentos m11 cruze1 - ros), destinado ao pagamento do terreno desapropriado para cons- trução do Hospital de Tuberculosos, de propriedade do Orfanato D. Ulrico e do Instituto de Proteção e Assistência à Maternidade e à Infância.
+**Art. 1°** - Fica o Poder Executivo autorizado a abrir o crédito especial de @ 300.000,00 (trezentos m11 cruze1 - ros), destinado ao pagamento do terreno desapropriado para construção do Hospital de Tuberculosos, de propriedade do Orfanato D. Ulrico e do Instituto de Proteção e Assistência à Maternidade e à Infância.
 
 **Art. 20** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de abril de 1956, 680 da Proclamação da Repúbl1- ca• turio lidiiva Mari Jargins
 

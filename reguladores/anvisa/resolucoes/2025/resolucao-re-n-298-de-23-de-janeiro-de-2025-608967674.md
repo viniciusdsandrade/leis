@@ -418,31 +418,31 @@ TL DUO
 
 SETTY ASSESSORIA E CONSULTORIA EM ASSUNTOS REGULATORIOS LTDA / 26.406.496/0001-91
 
-Família Teste FlashDetect LyocartD Strep A
+Família Teste FlashDetect™ LyocartD Strep A
 
 25351.149992/2024-07 / 81552290020
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1736864246
 
-Teste FlashDetect LyocartD SARS-CoV-2&Flu A&Flu B
+Teste FlashDetect™ LyocartD SARS-CoV-2&Flu A&Flu B
 
 25351.149971/2024-83 / 81552290021
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1736845241
 
-Família Teste FlashDetect LyocartD HSV-1&HSV-2
+Família Teste FlashDetect™ LyocartD HSV-1&HSV-2
 
 25351.149979/2024-40 / 81552290017
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1736849247
 
-Família Teste FlashDetect LyocartD MG&TV&MH
+Família Teste FlashDetect™ LyocartD MG&TV&MH
 
 25351.149982/2024-63 / 81552290018
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 1736851241
 
-Família Teste FlashDetect LyocartD CT&NG&UU
+Família Teste FlashDetect™ LyocartD CT&NG&UU
 
 25351.149987/2024-96 / 81552290019
 

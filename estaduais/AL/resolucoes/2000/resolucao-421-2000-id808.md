@@ -21,6 +21,6 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta
 
 **Art. 19** - O art. 89 da Resolução 369 de 11 de janeiro de 1993, (Regimento Interno), passará a vigorar com a seguinte redação:
 
-**Art. 8º** - A primeira sessão preparatória para eleição Mesa Diretora, correspondente ao segundo biênio, iniciar- se-á às 9 (nove) horas do dia 30 de novembro, na, vigência da segunda sessão legislativa, e a posse dos eleitos dar- se-ã às 15 (quinze) horas do dia 19 de fevereiro do ter- ceiro ano de cada legislatura.
+**Art. 8º** - A primeira sessão preparatória para eleição Mesa Diretora, correspondente ao segundo biênio, iniciar-se-á às 9 (nove) horas do dia 30 de novembro, na, vigência da segunda sessão legislativa, e a posse dos eleitos dar-se-ã às 15 (quinze) horas do dia 19 de fevereiro do terceiro ano de cada legislatura.
 
 **Art. 29** - Esta Resolução entrará em vigor na data de sua publicação. SALA DAS COMISSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 27 de novembro de 2000. ZIANE COSTA Presidente LUIZ HENRIQUE AMORIM ROCHA Diretor Geral.

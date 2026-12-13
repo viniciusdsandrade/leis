@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 
 D.l- 27-01-95 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 387 de de Janeiro de 1995.
 
-REAJUSTA VENCIMENTOS E GRATIFICAÇOES DOS CAR- GOS DE PROVIMENTO EM COMISSÃO E DAS FUNÇÕES GRATIFICADAS DA ASSEMBLEIA LEGISLATIVA DO ES- TADO DE ALAGOAS E DA PROVIDÊNCIAS CORRELATAS.
+REAJUSTA VENCIMENTOS E GRATIFICAÇOES DOS CARGOS DE PROVIMENTO EM COMISSÃO E DAS FUNÇÕES GRATIFICADAS DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS E DA PROVIDÊNCIAS CORRELATAS.
 
-O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - Os valores dos vencimentos e gratificações de re- presentação dos cargos de provimento em comissão do Quadro de Pes- soal da Secretaria da Assembléia Legislativa do Estado de Alagoas, a partir de lº de janeiro de 1995, lº de fevereiro de 1995 e 1º de mar ço de 1995, serão os constantes dos Anexos I, II e III desta Resolu- ção .
+O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - Os valores dos vencimentos e gratificações de representação dos cargos de provimento em comissão do Quadro de Pessoal da Secretaria da Assembléia Legislativa do Estado de Alagoas, a partir de lº de janeiro de 1995, lº de fevereiro de 1995 e 1º de mar ço de 1995, serão os constantes dos Anexos I, II e III desta Resolução .
 
 **Art. 2º** - As funções Gratificadas do Quadro de Pessoal da Secretaria da Assembléia Legislativa terão os seus valores fixados, a partir de lº de janeiro de 1995, 1º de fevereiro de 1995 e 1º de março de 1995, de acordo com o anexo IVe desta Resolução.
 
@@ -27,7 +27,7 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 4º** - O disposto nesta Resolução aplica-se aos referi dos servidores, quando na inatividade, na forma do Art. 40 §§ 4º e 5º da Constituição Federal.
 
-**Art. 5º** - As despesas decorrentes da execução desta Resolu ção correrão à conta de recursos próprios consignados na Lei Orça- mentária.
+**Art. 5º** - As despesas decorrentes da execução desta Resolu ção correrão à conta de recursos próprios consignados na Lei Orçamentária.
 
 **Art. 62** - Esta Resolução entrará em vigor na data de sua publicação, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
 

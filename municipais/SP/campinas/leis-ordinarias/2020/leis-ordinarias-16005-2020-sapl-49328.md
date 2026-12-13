@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/49328"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49328/49328_texto_integral.pdf"
 sha256_fonte: "27288862efd7b82a40ea9cd7022aef0a052d7f5ab3104213c4d4ee7b8d02754a"
-sha256_texto: "511a7b1b71df494581be69ca0a4667e751c4becd04803a5cbc9000b4093a3d5b"
+sha256_texto: "866ad00bc980c687ff9d3aa3c13adca1e5d6cc4514307330ffb3b25d1518fd3f"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI Nº 16.005, DE 22 DE OUTUBRO DE 2020
 
-Institui o Dia Branco e Vermelho, no âmbito do município de Campinas, para a conscientização sobre a surdo- cegueira
+Institui o Dia Branco e Vermelho, no âmbito do município de Campinas, para a conscientização sobre a surdo-cegueira
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

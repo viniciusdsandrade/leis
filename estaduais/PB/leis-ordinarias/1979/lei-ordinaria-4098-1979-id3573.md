@@ -41,15 +41,15 @@ h) 700.001
 
 ESTADO DA PARAIBA 2.
 
-**§ 19** - Respeitada a sistemática de distribui ção a ser estabelecida pelo Poder Executivo, o valor da partici pação de que trata este artigo, apurado na época do efetivo re- colhimento, serã rateado entre os Servidores e Serventuários da Justiça que tiverem funcionado no feito, obedecidos os seguin- tes percentuais:
+**§ 19** - Respeitada a sistemática de distribui ção a ser estabelecida pelo Poder Executivo, o valor da partici pação de que trata este artigo, apurado na época do efetivo recolhimento, serã rateado entre os Servidores e Serventuários da Justiça que tiverem funcionado no feito, obedecidos os seguintes percentuais:
 
 I - 20% (vinte por cento) para o escrivão;
 
 II - 20% (vinte por cento) para os oficiais de justiça;
 
-III - 7,5% (sete e meio por cento) para o ava- liador judicial;
+III - 7,5% (sete e meio por cento) para o avaliador judicial;
 
-IV - 2,5% (dois e meio por cento) para os au- xiliares de cartório;
+IV - 2,5% (dois e meio por cento) para os auxiliares de cartório;
 
 V - 50% (cinquenta por cento) para ocorrer às despesas acrescidas na forma do artigo 20.
 
@@ -57,7 +57,7 @@ V - 50% (cinquenta por cento) para ocorrer às despesas acrescidas na forma do a
 
 **§ 19** - A apuração do cumprimento de prazos, para os fins de que trata este artigo, far-se-á por ocasião do recolhimento do débito respectivo.
 
-**§ 29** - Em relação aos processos em curso para os efeitos da percepção da vantagem prevista neste artigo não serão considerados os atos praticados antes da vigência des- ta lei.
+**§ 29** - Em relação aos processos em curso para os efeitos da percepção da vantagem prevista neste artigo não serão considerados os atos praticados antes da vigência desta lei.
 
 **Art. 39** - 0 saldo que porventura remanescer a pós a distribuição da vantagem de que trata esta lei revertera ao Tesouro do Estado.
 
@@ -67,7 +67,7 @@ ESTADO DA PARAÍBA 3,
 
 **Art. 59** - A Procuradoria Geral do Estado fisca lizarã e atestarã o cumprimento dos prazos legais, para o fim espe cífico de fixação da vantagem instituída nesta lei.
 
-**Art. 69** - Os honorarios devidos ao Estado em razão do princípio da sucumbência, serão atribuidos aos Procurado- res e Assistentes Jurídicos integrantes da Procuradoria Geral do Estado e outros representantes da Fazenda Estadual, nos limites e na forma previstos em regulamento,
+**Art. 69** - Os honorarios devidos ao Estado em razão do princípio da sucumbência, serão atribuidos aos Procuradores e Assistentes Jurídicos integrantes da Procuradoria Geral do Estado e outros representantes da Fazenda Estadual, nos limites e na forma previstos em regulamento,
 
 **Art.79** - Fica o Poder Executivo autorizado
 
@@ -75,4 +75,4 @@ abrir crédito suplementar, na Procuradoria Geral do Estado, até o limite de Cr
 
 **Art. 80** - Esta lei sera regulamentada pelo Pe- der Executivo dentro do prazo de 60 (sessenta) dias.
 
-**Art. 99** - A presente lei entrarã em vigor na data de sua publicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 25 de setembro de 1979; 919 da Proclamação da Repú- blica. TARCÍSIO DE IRANDA BURIT Ruamar. Ananias Pordeus Gade, Marcos ueiro do Vale Osvaldo Trig
+**Art. 99** - A presente lei entrarã em vigor na data de sua publicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 25 de setembro de 1979; 919 da Proclamação da República. TARCÍSIO DE IRANDA BURIT Ruamar. Ananias Pordeus Gade, Marcos ueiro do Vale Osvaldo Trig

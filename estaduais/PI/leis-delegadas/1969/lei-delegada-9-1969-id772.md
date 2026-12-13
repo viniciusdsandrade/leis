@@ -15,25 +15,25 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI-DELEGADA ESTADODo PALA \* \_ de o2 de 19.69 Leixn. 09 de 07 Organiza o Sistema de Planejamento nas áreas de Programação, Orçamento, Orga nização Administrativa e Treinamento, re- organiza a Comissão de Desenvolvimento E- conômico, denominando-a Coordenação do De senvolvimento do Estado, e dá outras pro- vidências.
+LEI-DELEGADA ESTADODo PALA \* \_ de o2 de 19.69 Leixn. 09 de 07 Organiza o Sistema de Planejamento nas áreas de Programação, Orçamento, Orga nização Administrativa e Treinamento, reorganiza a Comissão de Desenvolvimento E- conômico, denominando-a Coordenação do De senvolvimento do Estado, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuiçoes legais, con fundamento no art. 21 da Constitui ção do Estado, na Lei nº 2388 de 22 de julho de 1968 e na Resolução nº 90 de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin- te Lei-Delegada:
-
-#### CAPÍTULO I ESTRUTURA E FINALIDADES DO SISTEMA DE PLANEJAMENTO
-
-**Art. 19** - Ficam organizadas sob a forma de sistena nos térmos da presente Lei-Delegada, as atividades de planejamento, programação, orçamento, organização adninistrativa e treinamento referidas no artigo 30 da Lei n° 2888, de 22 de ju- lho de 1968.
-
-LEI-DELEGADA ESTADODo PALA \* \_ de o2 de 19.69 Leixn. 09 de 07 Organiza o Sistema de Planejamento nas áreas de Programação, Orçamento, Orga nização Administrativa e Treinamento, re- organiza a Comissão de Desenvolvimento E- conômico, denominando-a Coordenação do De senvolvimento do Estado, e dá outras pro- vidências.
-
-O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuiçoes legais, con fundamento no art. 21 da Constitui ção do Estado, na Lei nº 2388 de 22 de julho de 1968 e na Resolução nº 90 de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin- te Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuiçoes legais, con fundamento no art. 21 da Constitui ção do Estado, na Lei nº 2388 de 22 de julho de 1968 e na Resolução nº 90 de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I ESTRUTURA E FINALIDADES DO SISTEMA DE PLANEJAMENTO
 
-**Art. 19** - Ficam organizadas sob a forma de sistena nos térmos da presente Lei-Delegada, as atividades de planejamento, programação, orçamento, organização adninistrativa e treinamento referidas no artigo 30 da Lei n° 2888, de 22 de ju- lho de 1968.
+**Art. 19** - Ficam organizadas sob a forma de sistena nos térmos da presente Lei-Delegada, as atividades de planejamento, programação, orçamento, organização adninistrativa e treinamento referidas no artigo 30 da Lei n° 2888, de 22 de julho de 1968.
 
-LEI-DELEGADA STADO Do PALP de 07 de 02 de 1960 жекхп. 09. Organiza o Sistema de Planejamento nas áreas de Programação, Orgamento, Orga nização Administrativa e Treinamento, re- organiza a Comissão de Desenvolvimento E- conômico, denominando-a Coordenação do De senvolvimento do Estado, e dá outras pro- vidências.
+LEI-DELEGADA ESTADODo PALA \* \_ de o2 de 19.69 Leixn. 09 de 07 Organiza o Sistema de Planejamento nas áreas de Programação, Orçamento, Orga nização Administrativa e Treinamento, reorganiza a Comissão de Desenvolvimento E- conômico, denominando-a Coordenação do De senvolvimento do Estado, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições legais, con fundamento no art. 21 da Constitui ção do Estado, na Lei nº 2388 de 22 de julho de 1968 e na Resolução nº 90 de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin- te Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuiçoes legais, con fundamento no art. 21 da Constitui ção do Estado, na Lei nº 2388 de 22 de julho de 1968 e na Resolução nº 90 de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
+
+#### CAPÍTULO I ESTRUTURA E FINALIDADES DO SISTEMA DE PLANEJAMENTO
+
+**Art. 19** - Ficam organizadas sob a forma de sistena nos térmos da presente Lei-Delegada, as atividades de planejamento, programação, orçamento, organização adninistrativa e treinamento referidas no artigo 30 da Lei n° 2888, de 22 de julho de 1968.
+
+LEI-DELEGADA STADO Do PALP de 07 de 02 de 1960 жекхп. 09. Organiza o Sistema de Planejamento nas áreas de Programação, Orgamento, Orga nização Administrativa e Treinamento, reorganiza a Comissão de Desenvolvimento E- conômico, denominando-a Coordenação do De senvolvimento do Estado, e dá outras providências.
+
+O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições legais, con fundamento no art. 21 da Constitui ção do Estado, na Lei nº 2388 de 22 de julho de 1968 e na Resolução nº 90 de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I ESTRUTURA E FINALIDADES DO SISTEMA DE PLANEJAMENTO
 
@@ -77,7 +77,7 @@ III - Órgãos Regionais - Assessorias Fegionais de Progranação e Crganento (A
 
 ##### Seção I ESTRUTURA DO SISTEMA DE PLANEJAMENTO
 
-**Art. 20** - Compõem o Sistema de Planejamento de que trata o artigo anteri- or :
+**Art. 20** - Compõem o Sistema de Planejamento de que trata o artigo anterior :
 
 I - Órgão Central - Coordenação do Desenvolvimento do Estado (CODESE); I1 - Órgãos Setoriais - Assessorias de Programação e Orçamento (APO'S);
 
@@ -93,11 +93,11 @@ III - Órgãos Regionais - Assessorias Fegionais de Programação e Crganento (A
 
 - 2-
 
-**Art. 4º** - O Sistema de Planejamento tem por finalidade assessorar o Go- vêrno nas fornulações das diretrizes do desenvolvimento econômico e social, pro movendo a execução dessas diretrizes de modo coordenado e integrado, na forma do que preceituam os artigos 12 e 13 da Lei nº 2.888, de 22 de julho de 1968.
+**Art. 4º** - O Sistema de Planejamento tem por finalidade assessorar o Govêrno nas fornulações das diretrizes do desenvolvimento econômico e social, pro movendo a execução dessas diretrizes de modo coordenado e integrado, na forma do que preceituam os artigos 12 e 13 da Lei nº 2.888, de 22 de julho de 1968.
 
 #### CAPÍTULO II FINALIDADE E COMPETÊNCIA DA COORDENAÇÃO DO DESENVOLVIMNTO DO ESTADO (CODESE)
 
-Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por fi nalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
+Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por finalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
 
 I - elaborar planos, programas e projetos de desenvolvimento;
 
@@ -113,7 +113,7 @@ VII - coordenar e executar estudos e pesquisas dos recursos minerais do Es tado 
 
 VIII - emitir normas e instruções sôbre o funcionamento das atividades de planejamento, programação, orçamento e organização administrativa;
 
-IX - coordenar, orientar e controlar as atividades de competência dos ór- gãos setoriais e regionais que integram o Sistema de Planejamento;
+IX - coordenar, orientar e controlar as atividades de competência dos órgãos setoriais e regionais que integram o Sistema de Planejamento;
 
 X - constituir-se em centro de docunentação para sistenatizar e divulgar conhecimentos científicos relativos ao seu campo de atividades;
 
@@ -125,19 +125,19 @@ XIII - coordenar as entidades da administração indireta com a finalidade de co
 
 XIV - promover a integração e manter permanentenente o fluxo de infornações entre os sistemas de planejamento e estatística;
 
-IV - realizar, diretamente ou por meio de acôrdos, convênios ou contratos, levantamento, pesquisas, e estudos necessários ao cumprimento de sua finalida- de ;
+IV - realizar, diretamente ou por meio de acôrdos, convênios ou contratos, levantamento, pesquisas, e estudos necessários ao cumprimento de sua finalidade ;
 
 XVI - assessorar diretamente o Governador em assuntos que digam respeito à área de sua competência;
 
-XVII - exercer outras atividades necessarias au cumprimento de suas finali- dades •
+XVII - exercer outras atividades necessarias au cumprimento de suas finalidades •
 
 - 2-
 
-**Art. 4º** - O Sistema de Planejamento tem por finalidade assessorar o Go- vêrno nas fornulações das diretrizes do desenvolvimento econômico e social, pro movendo a execução dessas diretrizes de modo coordenado e integrado, na forma do que preceituam os artigos 12 e 13 da Lei nº 2.888, de 22 de julho de 1968.
+**Art. 4º** - O Sistema de Planejamento tem por finalidade assessorar o Govêrno nas fornulações das diretrizes do desenvolvimento econômico e social, pro movendo a execução dessas diretrizes de modo coordenado e integrado, na forma do que preceituam os artigos 12 e 13 da Lei nº 2.888, de 22 de julho de 1968.
 
 #### CAPÍTULO II FINALIDADE E COMPETÊNCIA DA COORDENAÇÃO DO DESENVOLVIMNTO DO ESTADO (CODESE)
 
-Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por fi nalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
+Art. 5e - A Coordenação do Desenvolvimento do Estado (CODESE) tem por finalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
 
 I - elaborar planos, programas e projetos de desenvolvimento;
 
@@ -153,7 +153,7 @@ VII - coordenar e executar estudos e pesquisas dos recursos minerais do Es tado 
 
 VIII - emitir normas e instruções sôbre o funcionamento das atividades de planejamento, programação, orçamento e organização administrativa;
 
-IX - coordenar, orientar e controlar as atividades de competência dos ór- gãos setoriais e regionais que integram o Sistema de Planejamento;
+IX - coordenar, orientar e controlar as atividades de competência dos órgãos setoriais e regionais que integram o Sistema de Planejamento;
 
 X - constituir-se em centro de docunentação para sistenatizar e divulgar conhecimentos científicos relativos ao seu campo de atividades;
 
@@ -165,17 +165,17 @@ XIII - coordenar as entidades da administração indireta com a finalidade de co
 
 XIV - promover a integração e manter permanentenente o fluxo de infornações entre os sistemas de planejamento e estatística;
 
-IV - realizar, diretamente ou por meio de acôrdos, convênios ou contratos, levantamento, pesquisas, e estudos necessários ao cumprimento de sua finalida- de ;
+IV - realizar, diretamente ou por meio de acôrdos, convênios ou contratos, levantamento, pesquisas, e estudos necessários ao cumprimento de sua finalidade ;
 
 XVI - assessorar diretamente o Governador em assuntos que digam respeito à área de sua competência;
 
-XVII - exercer outras atividades necessarias au cumprimento de suas finali- dades •
+XVII - exercer outras atividades necessarias au cumprimento de suas finalidades •
 
-**Art. 4º** - O Sistena de Planejamento tem por finalidade assessorar o Go- vêrno nas fornulações das diretrizes do desenvolvimento económico e social, pro movendo a execução dessas diretrizes de modo coordenado e integrado, na forma do que preceituam os artigos 12 e 13 da Lei nº 2.888, de 22 de julho de 1968.
+**Art. 4º** - O Sistena de Planejamento tem por finalidade assessorar o Govêrno nas fornulações das diretrizes do desenvolvimento económico e social, pro movendo a execução dessas diretrizes de modo coordenado e integrado, na forma do que preceituam os artigos 12 e 13 da Lei nº 2.888, de 22 de julho de 1968.
 
 #### CAPÍTULO II FINALIDADE E COMPETÊNCIA DA COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO (CODESE)
 
-**Art. 50** - A Coordenação do Desenvolvimento do Estado (CODESE) tem por fi nalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
+**Art. 50** - A Coordenação do Desenvolvimento do Estado (CODESE) tem por finalidade coordenar, participar da formulação da política de desenvolvimento do Estado e supervisionar sua execução, competindo-lhe:
 
 I - elaborar planos, programas e projetos de desenvolvimento;
 
@@ -191,7 +191,7 @@ VII - coordenar e executar estudos e pesquisas dos recursos minerais do Es tado 
 
 VIII - emitir normas e instruções sôbre o funcionomento das atividades de planejamento, programaçao, orçamento e organizaçao administrativa;
 
-IX - coordenar, orientar e controlar as atividades de competência dos ór- gãos setoriais e regionais que integram o Sistema de Planejanento;
+IX - coordenar, orientar e controlar as atividades de competência dos órgãos setoriais e regionais que integram o Sistema de Planejanento;
 
 X - constituir-se em centro de documentação para sistenatizar e divulgar conhecimentos científicos relativos ao seu campo de atividades;
 
@@ -203,11 +203,11 @@ XIII - coordenar as entidades da administração indireta com a finalidade de co
 
 XIV - promover a integração e manter permanentemente o fluxo de informações entre os sistemas de planejamento e estatística;
 
-XV - realizar, diretamente ou por meio de acôrdos, convênios ou contratos, levantamento, pesquisas, e estudos necessários ao cumprimento de sua finalida- de ;
+XV - realizar, diretamente ou por meio de acôrdos, convênios ou contratos, levantamento, pesquisas, e estudos necessários ao cumprimento de sua finalidade ;
 
 XVI - assessorar diretamente o Governador em assuntos que digam respeito à área de sua competência;
 
-XVII - exercer outras atividades necessárias au cumprimento de suas finali- dades.
+XVII - exercer outras atividades necessárias au cumprimento de suas finalidades.
 
 #### CAPÍTULO III ESTRUTURA BÁSICA DA COORDENAÇÃO DO DESENVOLVIMENTO DO ESTADO (CODESE)
 
@@ -283,7 +283,7 @@ V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### Seção II Do Serviço de Administração Geral (SAG)
 
-**Art. 82** - Ao Serviço de Administração Geral (SAG) compete exercer as ativi dades de administração geral nas áreas de pessoal, patrimônio e serviços auxi- liares, necessários aos trabalhos da Coordenação, integrando o Sistema de Adni nistração Geral do Estado e atendidas as disposições legais e específicas.
+**Art. 82** - Ao Serviço de Administração Geral (SAG) compete exercer as ativi dades de administração geral nas áreas de pessoal, patrimônio e serviços auxiliares, necessários aos trabalhos da Coordenação, integrando o Sistema de Adni nistração Geral do Estado e atendidas as disposições legais e específicas.
 
 **Parágrafo único** - Para atendimento ao que dispõe o art. 58 inciso X desta lei, o Serviço de Administração Geral (SAG) terá un Setor de Documentação.
 
@@ -303,7 +303,7 @@ V - manter cadastro de informações sôbre mercado de trabalho e mão de o- pra
 
 VI - realizar estudos específicos sôbre o mercado regional;
 
-VII - realizar estudos e pesquisas básicas para a elaboração do Plano de Go- vêrno ;
+VII - realizar estudos e pesquisas básicas para a elaboração do Plano de Govêrno ;
 
 VIII - promover estudos visando a integração do sistema viários do Estado.
 
@@ -327,7 +327,7 @@ V - coordenar as relações adninistrativas com os Poderes do Estado.
 
 ##### Seção II Do Serviço de Administração Geral (SAG)
 
-**Art. 82** - Ao Serviço de Administração Geral (SAG) compete exercer as ativi dades de administração geral nas áreas de pessoal, patrimônio e serviços auxi- liares, necessários aos trabalhos da Coordenação, integrando o Sistema de Adni nistração Geral do Estado e atendidas as disposições legais e específicas.
+**Art. 82** - Ao Serviço de Administração Geral (SAG) compete exercer as ativi dades de administração geral nas áreas de pessoal, patrimônio e serviços auxiliares, necessários aos trabalhos da Coordenação, integrando o Sistema de Adni nistração Geral do Estado e atendidas as disposições legais e específicas.
 
 **Parágrafo único** - Para atendimento ao que dispõe o art. 58 inciso X desta lei, o Serviço de Administração Geral (SAG) terá un Setor de Documentação.
 
@@ -343,11 +343,11 @@ III - promover o levantamento, coleta e análise dos dados relativos aos recu so
 
 IV - levantar a disponibilidade de mão de obra no Estado;
 
-V - manter cadastro de informações sôbre mercado de trabalho e mão de o- bra;
+V - manter cadastro de informações sôbre mercado de trabalho e mão de obra;
 
 VI - realizar estudos específicos sóbre o mercado regional;
 
-VII - realizar estudos e pesquisas básicas para a elaboração do Plano de Go- verno;
+VII - realizar estudos e pesquisas básicas para a elaboração do Plano de Governo;
 
 VIII - promover estudos visando a integração do sistema viários do Estado.
 
@@ -371,7 +371,7 @@ V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### Seção II Do Serviço de Administração Geral (SAG)
 
-**Art. 82** - Ao Serviço de Administração Geral (SAG) compete exercer as ativi dades de administração geral nas áreas de pessoal, patrimônio e serviços auxi- liares, necessários aos trabalhos da Coordenação, integrando o Sistema de Adni nistreção Geral do Estado e atendidas as disposições legais e específicas.
+**Art. 82** - Ao Serviço de Administração Geral (SAG) compete exercer as ativi dades de administração geral nas áreas de pessoal, patrimônio e serviços auxiliares, necessários aos trabalhos da Coordenação, integrando o Sistema de Adni nistreção Geral do Estado e atendidas as disposições legais e específicas.
 
 **Parágrafo único** - Para atendimento ao que dispõe o art. 58 inciso X desta lei, o Serviço de Administração Geral (SAG) terá um Setor de Documentação.
 
@@ -387,11 +387,11 @@ III - promover o levantamento, coleta e análise dos dados relativos aos recur s
 
 IV - levantar a disponibilidade de mão de obra no Estado;
 
-V - manter cadastro de informações sôbre mercado de trabalho e mão de o- bra;
+V - manter cadastro de informações sôbre mercado de trabalho e mão de obra;
 
 VI - realizar estudos específicos sôbre o mercado regional;
 
-VII - realizar estudos e pesquisas básicas para a elaboração do Plano de Go- vêrno ;
+VII - realizar estudos e pesquisas básicas para a elaboração do Plano de Govêrno ;
 
 VIII - promover estudos visando a integração do sistema viários do Estado.
 
@@ -405,9 +405,9 @@ III - sugerir ao Coordenador as alternativas para elaboração dos planos e pro 
 
 IV - estudar e propor as correções dos programas en execução;
 
-V - coordenar os estudos para a estinativa da receita estadual; VI = coordenar os estudos para obtenção de recursos destinados ao financia- mento do Plano de "ovêrno;
+V - coordenar os estudos para a estinativa da receita estadual; VI = coordenar os estudos para obtenção de recursos destinados ao financiamento do Plano de "ovêrno;
 
-VII - manter estreito contacto com as Secretarias de Estado, atraves das As- sessorias de Programação e Orçamento, fornecendo-lhes pessoal técnico e elemen tos necessários à execução das tarefas de planejamento, programação e orçamen- to;
+VII - manter estreito contacto com as Secretarias de Estado, atraves das Assessorias de Programação e Orçamento, fornecendo-lhes pessoal técnico e elemen tos necessários à execução das tarefas de planejamento, programação e orçamento;
 
 VIII - rever, analisar e avaliar as propostas parciais de orçamento-programa dos órgãos da administração direta e entidades da administração indireta do Es tado, eelaborar a proposta geral de Orçamento-Programa, com base no Plano de Govérno;
 
@@ -425,9 +425,9 @@ III - sugerir ao Coordenador as alternativas para elaboração dos planos e pro 
 
 IV - estudar e propor as correções dos programas en execução;
 
-V - coordenar os estudos para a estinativa da receita estadual; VI = coordenar os estudos para obtenção de recursos destinados ao financia- mento do Plano de "ovêrno;
+V - coordenar os estudos para a estinativa da receita estadual; VI = coordenar os estudos para obtenção de recursos destinados ao financiamento do Plano de "ovêrno;
 
-VII - manter estreito contacto com as Secretarias de Estado, atraves das As- sessorias de Programação e Orçamento, fornecendo-lhes pessoal técnico e elemen tos necessários à execução das tarefas de planejamento, programação e orçamen- to;
+VII - manter estreito contacto com as Secretarias de Estado, atraves das Assessorias de Programação e Orçamento, fornecendo-lhes pessoal técnico e elemen tos necessários à execução das tarefas de planejamento, programação e orçamento;
 
 VIII - rever, analisar e avaliar as propostas parciais de orçamento-programa dos órgãos da administração direta e entidades da administração indireta do Es tado, eelaborar a proposta geral de Orçamento-Programa, com base no Plano de Govérno;
 
@@ -445,9 +445,9 @@ II - coordenar a elaboração do orçamento-prograna do Estado; II1 - sugerir ao
 
 IV - estudâr e propor as correções dos programas em execução;
 
-V - coordenar os estudos para a estimativa da receita estadual; VI = coordenar os estudos para obtenção de recursos destinados ao financia- mento do Plano de "ovêrno;
+V - coordenar os estudos para a estimativa da receita estadual; VI = coordenar os estudos para obtenção de recursos destinados ao financiamento do Plano de "ovêrno;
 
-VII - manter estreito contacto con as Secretarias de Estado, atraves das As- sessorias de Programação e Orgamento, fornecendo-lhes pessoal técnico e elemen tos necessários à execução das tarefas de planejamento, progranação e organen- to;
+VII - manter estreito contacto con as Secretarias de Estado, atraves das Assessorias de Programação e Orgamento, fornecendo-lhes pessoal técnico e elemen tos necessários à execução das tarefas de planejamento, progranação e organen- to;
 
 VIII - rever, analisar e avaliar as propostas parciais de orçamento-programa dos órgãos da administração direta e entidades da administração indireta do Es tado, eelaborar a proposta geral do Orçamento-Programa, com base no Plano de Govêrno;
 
@@ -481,7 +481,7 @@ V - opinar a respeito de projetos de lei que versem sôbre matéria nunici- pal;
 
 VI - manter cadastro atualizado de tôdas as obras federais ou estaduais en execução nos municípios;
 
-VII - realizar estudos visando a fixação de padrões mínimos de desenvolvi- mento social, econônico e social, econônico e cultural da população, tendo em ista as características das diversas regiões do Estado;
+VII - realizar estudos visando a fixação de padrões mínimos de desenvolvimento social, econônico e social, econônico e cultural da população, tendo em ista as características das diversas regiões do Estado;
 
 VIII - prestar assistência técnica aos municípios nas áreas de administra - ção geral, finanças e contabilidade;
 
@@ -515,7 +515,7 @@ V - opinar a respeito de projetos de lei que versem sôbre matéria nunici- pal;
 
 VI - manter cadastro atualizado de tôdas as obras federais ou estaduais en execução nos municípios;
 
-VII - realizar estudos visando a fixação de padrões mínimos de desenvolvi- mento social, econônico e social, econônico e cultural da população, tendo em ista as características das diversas regiões do Estado;
+VII - realizar estudos visando a fixação de padrões mínimos de desenvolvimento social, econônico e social, econônico e cultural da população, tendo em ista as características das diversas regiões do Estado;
 
 VIII - prestar assistência técnica aos municípios nas áreas de administra - ção geral, finanças e contabilidade;
 
@@ -549,7 +549,7 @@ V - opinar a respeito de projetos de lei que versem sôbre matéria nunici- pal;
 
 VI - manter cadastro atualizado de tôdas as obras federais ou estaduais en execução nos municípios;
 
-VII - realizar estudos visando a fixação de padrões mínimos de desenvolvi- mento social, econônico e social, econônico e cultural da população, tendo em ista as características das diversas regiões do Estado;
+VII - realizar estudos visando a fixação de padrões mínimos de desenvolvimento social, econônico e social, econônico e cultural da população, tendo em ista as características das diversas regiões do Estado;
 
 VIII - prestar assistência técnica aos municípios nas áreas de administra - ção geral, finanças e contabilidade;
 
@@ -561,7 +561,7 @@ I - fiscalizar o cumprimento, pelos municípios, das condições estabeleci das 
 
 **Art. 12** - A Divisão de Geologia compete:
 
-I - promover e fomentar a exploração, o aproveitamento e a conservação - dos recursos minerais, na esfera de competência do ‚Estado, cabendo-lhe ainda velar pela aplicação das normas do Código de Minas e Leís Federais e Estadua- is pertinentes;
+I - promover e fomentar a exploração, o aproveitamento e a conservação - dos recursos minerais, na esfera de competência do ‚Estado, cabendo-lhe ainda velar pela aplicação das normas do Código de Minas e Leís Federais e Estaduais pertinentes;
 
 II - coordenar pesquisas e estudos de jazidas;
 
@@ -571,7 +571,7 @@ IV - opinar sôbre convênios com entidades afins em matéria de sua compe - tê
 
 V - promover o levantamento e tombamento dos recursos minerais do Estado;
 
-VI - constituir e manter atualizado cadastro dos recursos minerais do Es- tado;
+VI - constituir e manter atualizado cadastro dos recursos minerais do Estado;
 
 VII - examinar e classificar jazidas minerais em areas de propriedade posse do Estado;
 
@@ -579,7 +579,7 @@ VIII - controlar, orientar, e fiscalizar as atividades de fiscalizaçao e garim 
 
 IX - opinar, no que couber, sôbre importação e exportação de bens minerais do Estado;
 
-X - fornecer aos orgãos competentes dados relatívos à mineração para e- feito de cobrança de "royalties" e impostos;
+X - fornecer aos orgãos competentes dados relatívos à mineração para efeito de cobrança de "royalties" e impostos;
 
 XI - orientar processos de autorização de pesquisa e lavra e opinar sóbre os respectivos pedidos, segundo a legislação federal.
 
@@ -589,7 +589,7 @@ XI - orientar processos de autorização de pesquisa e lavra e opinar sóbre os 
 
 **Art. 12** - À Divisão de Geologia compete:
 
-I - promover e fomentar a exploração, o aproveitamento e a conservação - dos recursos minerais, na esfera de competência do ‚Estado, cabendo-lhe ainda velar pela aplicação das normas do Código de Minas e Leis Federais e Estadua- is pertinentes;
+I - promover e fomentar a exploração, o aproveitamento e a conservação - dos recursos minerais, na esfera de competência do ‚Estado, cabendo-lhe ainda velar pela aplicação das normas do Código de Minas e Leis Federais e Estaduais pertinentes;
 
 II - coordenar pesquisas e estudos de jazidas;
 
@@ -599,7 +599,7 @@ IV - opinar sóbre convênios com entidades afins em matéria de sua compe - ten
 
 V - promover o levantamento e tombamento dos recursos minerais do Estado;
 
-VI - constituir e manter atualizado cadastro dos recursos minerais do Es- tado;
+VI - constituir e manter atualizado cadastro dos recursos minerais do Estado;
 
 VII - examinar e classificar jazidas minerais em áreas de propriedade e posse do Estado;
 
@@ -607,7 +607,7 @@ VIII - controlar, orientar, e fiscalizar as atividades de fiscalização e garim
 
 IX - opinar, no que couber, sôbre importação e exportação de bens minerais do Estaão;
 
-X - fornecer aos órgãos competentes dados relatívos à mineração para e- feito de cobrança de "royalties" e impostos;
+X - fornecer aos órgãos competentes dados relatívos à mineração para efeito de cobrança de "royalties" e impostos;
 
 XI - orientar processos de autorização de pesquisa e lavra e opinar sôbre os respectivos pedidos, segundo a legislação federal.
 
@@ -617,7 +617,7 @@ XI - orientar processos de autorização de pesquisa e lavra e opinar sôbre os 
 
 **Art. 12** - À Divisão de Geologia compete:
 
-I - promover e fomentar a exploração, o aproveitamento e a conservação - dos recursos minerais, na esfera de competência do, Estado, cabendo-lhe ainda velar pela aplicação das normas do Código de Minas e Leis Federais e Estadua- is pertinentes;
+I - promover e fomentar a exploração, o aproveitamento e a conservação - dos recursos minerais, na esfera de competência do, Estado, cabendo-lhe ainda velar pela aplicação das normas do Código de Minas e Leis Federais e Estaduais pertinentes;
 
 II - coordenar pesquisas e estudos de jazidas;
 
@@ -627,7 +627,7 @@ IV - opinar sôbre convênios com entidades afins em matéria de sua compe - tê
 
 V - promover o levantamento e tombamento dos recursos minerais do Estado;
 
-VI - constituir e manter atualizado cadastro dos recursos minerais do Es- tado ;
+VI - constituir e manter atualizado cadastro dos recursos minerais do Estado ;
 
 VII - examinar e classificar jazidas minerais em áreas de propriedade e posse do Estado;
 
@@ -635,7 +635,7 @@ VIII - controlar, orientar, e fiscalizar as atividades de fiscalização e garim
 
 IX - opinar, no que couber, sôbre importação e exportação de bens minerais do Estado;
 
-X - fornecer aos órgãos competentes dados relatívos à mineração para e- feito de cobrança de "royalties" e impostos;
+X - fornecer aos órgãos competentes dados relatívos à mineração para efeito de cobrança de "royalties" e impostos;
 
 XI - orientar processos de autorização de pesquisa e lavra e opinar sôbre os respectivos pedidos, segundo a legislação federal.
 
@@ -643,7 +643,7 @@ XI - orientar processos de autorização de pesquisa e lavra e opinar sôbre os 
 
 **Art. 13** - As Assessorias de Progranação e Orçamento (APO'S) das Secretari as de Estado e de outros órgãos subordinados ao Governador têm por competência geral executar as atividades de programação, orgamento, organização adninistra tiva e treinanento em nível setorial, sob a coordenação, orientação técnica e controle da Coordenaçao do Desenvolvimento do Estado, competindo-lhes:
 
-I - assessorar permanentemente o Dirigente do órgão em matéria de progra- mação, organento, organização administrativa e treinamento;
+I - assessorar permanentemente o Dirigente do órgão em matéria de programação, organento, organização administrativa e treinamento;
 
 II - propor diretrizes de programação, das atividades do órgão;
 
@@ -661,13 +661,13 @@ VIII - propor ao Dirigente do órgão a revisão e correção dos progranas en e
 
 IX - propor ao Dirigente do órgão pedidos de créditos adictonais;
 
-X - submeter à apreciação do Dirigente do órgão estudos relativos à fixa- ção dos limites máxinos de despesa de pessoal e de administração geral, inclu- sive os níveis máximos de remuneração do pessal das entidades de administração indireta vinculadas ao órgão;
+X - submeter à apreciação do Dirigente do órgão estudos relativos à fixação dos limites máxinos de despesa de pessoal e de administração geral, inclusive os níveis máximos de remuneração do pessal das entidades de administração indireta vinculadas ao órgão;
 
 XI - propor ao Dirigente do órgão nornas de funcionamento das suas unida - des ;
 
 **Art. 13** - As Assessorias de Progranação e Orçamento (APO'S) das Secretari as de Estado e de outros órgãos subordinados ao Governador têm por competência geral executar as atividades de programação, orgamento, organização adninistra tiva e treinanento em nível setorial, sob a coordenação, orientação técnica e controle da Coordenaçao do Desenvolvimento do Estado, competindo-lhes:
 
-I - assessorar permanentemente o Dirigente do órgão em matéria de progra- mação, organento, organização administrativa e treinamento;
+I - assessorar permanentemente o Dirigente do órgão em matéria de programação, organento, organização administrativa e treinamento;
 
 II - propor diretrizes de programação, das atividades do órgão;
 
@@ -685,13 +685,13 @@ VIII - propor ao Dirigente do órgão a revisão e correção dos progranas en e
 
 IX - propor ao Dirigente do órgão pedidos de créditos adictonais;
 
-X - submeter à apreciação do Dirigente do órgão estudos relativos à fixa- ção dos limites máxinos de despesa de pessoal e de administração geral, inclu- sive os níveis máximos de remuneração do pessal das entidades de administração indireta vinculadas ao órgão;
+X - submeter à apreciação do Dirigente do órgão estudos relativos à fixação dos limites máxinos de despesa de pessoal e de administração geral, inclusive os níveis máximos de remuneração do pessal das entidades de administração indireta vinculadas ao órgão;
 
 XI - propor ao Dirigente do órgão nornas de funcionamento das suas unida - des ;
 
 **Art. 13** - As Assessorias de Progranação e Orçamento (APO'S) das Secretari as de Estado e de outros órgãos subordinados ao Governador têm por competência geral executar as atividades de programação, orgamento, organização adninistra tiva e treinanento em nível setorial, sob a coordenação, orientação técnica e controle da Coordenaçao do Desenvolvimento do Estado, competindo-lhes:
 
-I - assessorar permanentemente o Dirigente do órgão em matéria de progra- mação, organento, organização administrativa e treinamento;
+I - assessorar permanentemente o Dirigente do órgão em matéria de programação, organento, organização administrativa e treinamento;
 
 II - propor diretrizes de programação, das atividades do órgão;
 
@@ -709,69 +709,69 @@ VIII - propor ao Dirigente do órgão a revisão e correção dos progranas en e
 
 IX - propor ao Dirigente do órgão pedidos de créditos adictonais;
 
-X - submeter à apreciação do Dirigente do órgão estudos relativos à fixa- ção dos limites máxinos de despesa de pessoal e de administração geral, inclu- sive os níveis máximos de remuneração do pessal das entidades de administração indireta vinculadas ao órgão;
+X - submeter à apreciação do Dirigente do órgão estudos relativos à fixação dos limites máxinos de despesa de pessoal e de administração geral, inclusive os níveis máximos de remuneração do pessal das entidades de administração indireta vinculadas ao órgão;
 
 XI - propor ao Dirigente do órgão nornas de funcionamento das suas unida - des ;
 
 XII - propor ao Dirigente do órgão modificações de estrutura e simplifica - ções de métodos de trabalho que forem necessários;
 
-XIII - identificar necessidades de treinamento e propor ao Dirigente do ór- gão o seu atendimento.
+XIII - identificar necessidades de treinamento e propor ao Dirigente do órgão o seu atendimento.
 
 **Art. 14** - A implantação da estrutura do Sistema de Planejamento ocorrerá gradativamente, só se considerando implantados os novos órgãos de que trata es ta Lei-Delegada a partir da publicação dos regimentos que regulem suas ativida des •
 
 **Art. 15** - A antiga Comissão de Desenvolvimento Econônico (CODESE) passa a denominar-se Coordenação de Desenvolvimento do Estado (CODESE).
 
-**Art. 16** - Fica extinto o cargo de Secretário Executivo da Comissão de De- senvolvimento Econômico.
+**Art. 16** - Fica extinto o cargo de Secretário Executivo da Comissão de Desenvolvimento Econômico.
 
-**Art. 17** - Fica criado o cargo de Coordenador Geral da Coordenação de De- senvolvimento do Estado (CODESE).
+**Art. 17** - Fica criado o cargo de Coordenador Geral da Coordenação de Desenvolvimento do Estado (CODESE).
 
-**Art. 18** - O dirigente da Coordenação de Desenvolvimento do Estado (CODESE) coordenará a compatibilização dos programas de trabalho das entidades de admi- nistração indireta com o Plano de Govêrno.
+**Art. 18** - O dirigente da Coordenação de Desenvolvimento do Estado (CODESE) coordenará a compatibilização dos programas de trabalho das entidades de administração indireta com o Plano de Govêrno.
 
 **Art. 19** - O Coordenador Geral será assessorado por dois 42) Técnicos espe cializados nas áreas de Organização e Métodos e Treinamento, respectivamente , que exercerão a orientação técnica, mediante normas e instruções das ativida - des exercidas, pelos órgãos setoriais e regionais do Pistema de Planejamento , em suas áreas de competência.
 
 **Art. 20** - Os Assessores tanto na Coordenação de Desenvolvimento do Estado como nas Assessorias de Programação e Orçamento serão escolhidos dentre profis sionais especializados em una das seguintes áreas: planejamento, progranação , orçamento, organização administrativa, treinamento e atividades relacionadas ' com os progranas específicos do govêrno.
 
-**Art. 21** - As Assessorias de Programação e Orçamento não terão subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, in- clusive com a participação de consultores espediais.
+**Art. 21** - As Assessorias de Programação e Orçamento não terão subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a participação de consultores espediais.
 
 XII - propor ao Dirigente do órgão modificações de estrutura e simplifica - ções de métodos de trabalho que forem necessários;
 
-XIII - identificar necessidades de treinamento e propor ao Dirigente do ór- gão o seu atendimento.
+XIII - identificar necessidades de treinamento e propor ao Dirigente do órgão o seu atendimento.
 
 **Art. 14** - A implantação da estrutura do Sistema de Planejamento ocorrerá gradativamente, só se considerando implantados os novos órgãos de que trata es ta Lei-Delegada a partir da publicação dos regimentos que regulem suas ativida des •
 
 **Art. 15** - A antiga Comissão de Desenvolvimento Econônico (CODESE) passa a denominar-se Coordenação de Desenvolvimento do Estado (CODESE).
 
-**Art. 16** - Fica extinto o cargo de Secretário Executivo da Comissão de De- senvolvimento Econômico.
+**Art. 16** - Fica extinto o cargo de Secretário Executivo da Comissão de Desenvolvimento Econômico.
 
-**Art. 17** - Fica criado o cargo de Coordenador Geral da Coordenação de De- senvolvimento do Estado (CODESE).
+**Art. 17** - Fica criado o cargo de Coordenador Geral da Coordenação de Desenvolvimento do Estado (CODESE).
 
-**Art. 18** - O dirigente da Coordenação de Desenvolvimento do Estado (CODESE) coordenará a compatibilização dos programas de trabalho das entidades de admi- nistração indireta com o Plano de Govêrno.
+**Art. 18** - O dirigente da Coordenação de Desenvolvimento do Estado (CODESE) coordenará a compatibilização dos programas de trabalho das entidades de administração indireta com o Plano de Govêrno.
 
 **Art. 19** - O Coordenador Geral será assessorado por dois 42) Técnicos espe cializados nas áreas de Organização e Métodos e Treinamento, respectivamente , que exercerão a orientação técnica, mediante normas e instruções das ativida - des exercidas, pelos órgãos setoriais e regionais do Pistema de Planejamento , em suas áreas de competência.
 
 **Art. 20** - Os Assessores tanto na Coordenação de Desenvolvimento do Estado como nas Assessorias de Programação e Orçamento serão escolhidos dentre profis sionais especializados em una das seguintes áreas: planejamento, progranação , orçamento, organização administrativa, treinamento e atividades relacionadas ' com os progranas específicos do govêrno.
 
-**Art. 21** - As Assessorias de Programação e Orçamento não terão subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, in- clusive com a participação de consultores espediais.
+**Art. 21** - As Assessorias de Programação e Orçamento não terão subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a participação de consultores espediais.
 
 XII - propor ao Dirigente do órgão modificações de estrutura e simplifica - ções de métodos de trabalho que forem necessários;
 
-XIII - identificar necessidades de treinamento e propor ao Dirigente do ór- gão o seu atendimento.
+XIII - identificar necessidades de treinamento e propor ao Dirigente do órgão o seu atendimento.
 
 **Art. 14** - A implantação da estrutura do Sistema de Planejamento ocorrerá gradativamente, só se considerando implantados os novos órgãos de que trata es ta Lei-Delegada a partir da publicação dos regimentos que regulem suas ativida des •
 
 **Art. 15** - A antiga Comissão de Desenvolvimento Econônico (CODESE) passa a denominar-se Coordenação de Desenvolvimento do Estado (CODESE).
 
-**Art. 16** - Fica extinto o cargo de Secretário Executivo da Comissão de De- senvolvimento Econômico.
+**Art. 16** - Fica extinto o cargo de Secretário Executivo da Comissão de Desenvolvimento Econômico.
 
-**Art. 17** - Fica criado o cargo de Coordenador Geral da Coordenação de De- senvolvimento do Estado (CODESE).
+**Art. 17** - Fica criado o cargo de Coordenador Geral da Coordenação de Desenvolvimento do Estado (CODESE).
 
-**Art. 18** - O dirigente da Coordenação de Desenvolvimento do Estado (CODESE) coordenará a compatibilização dos programas de trabalho das entidades de admi- nistração indireta com o Plano de Govêrno.
+**Art. 18** - O dirigente da Coordenação de Desenvolvimento do Estado (CODESE) coordenará a compatibilização dos programas de trabalho das entidades de administração indireta com o Plano de Govêrno.
 
 **Art. 19** - O Coordenador Geral será assessorado por dois 42) Técnicos espe cializados nas áreas de Organização e Métodos e Treinamento, respectivamente , que exercerão a orientação técnica, mediante normas e instruções das ativida - des exercidas, pelos órgãos setoriais e regionais do Pistema de Planejamento , em suas áreas de competência.
 
 **Art. 20** - Os Assessores tanto na Coordenação de Desenvolvimento do Estado como nas Assessorias de Programação e Orçamento serão escolhidos dentre profis sionais especializados em una das seguintes áreas: planejamento, progranação , orçamento, organização administrativa, treinamento e atividades relacionadas ' com os progranas específicos do govêrno.
 
-**Art. 21** - As Assessorias de Programação e Orçamento não terão subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, in- clusive com a participação de consultores espediais.
+**Art. 21** - As Assessorias de Programação e Orçamento não terão subdivisões estruturais, podendo constituir grupos de trabalho de caráter temporário, inclusive com a participação de consultores espediais.
 
 ESTADO DO PIAUÍ COORDENAÇÃO DE DESENVOLVIMENTO DO ESTADO (CODESE) QUADRO DE CARGOS EM COMISSÃO QUANTIDADE CARGO SIMBOLO VALOR Coordenador Geral 1C 1.200,00
 
@@ -789,7 +789,7 @@ art. 22 - A Coordenação de Desenvolvimento do Estado, admitirá os seus ser vi
 
 **Art. 25** - Fica vinculado, técnicamente, a Coordenação do Desenvolvimento ' do Estado, o Departamento Estadual de Estatística.
 
-**Art. 26** - A presente Lei entrará en vigor na data de sua publicação, revo- gadas as disposições en contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 07 de fevereiro de 1969. — de rito pin. Casanta Lei, na Secretaria de Selada, numerada, sancionada e promulgada a presente ano de mil novecentos e Estado do Govêrno, aos sete dias do mês de fevereiro sessenta e nove. нило Aurino Nunes Filho • Estado do "ovêrno Secretário de
+**Art. 26** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 07 de fevereiro de 1969. — de rito pin. Casanta Lei, na Secretaria de Selada, numerada, sancionada e promulgada a presente ano de mil novecentos e Estado do Govêrno, aos sete dias do mês de fevereiro sessenta e nove. нило Aurino Nunes Filho • Estado do "ovêrno Secretário de
 
 **Parágrafo único** - As Assessorias referidas neste artigo disporão dos servi ços de apóio e secretaria que se fizerem necessários.
 
@@ -801,7 +801,7 @@ art. 22 - A Coordenação de Desenvolvimento do Estado, admitirá os seus ser vi
 
 **Art. 25** - Fica vinculado, tecnicamente, à Coordenação do Desenvolvimento ' do Estado, o Departamento Estadual de Estatistica.
 
-**Art. 26** - A presente Lei entrará en vigor na data de sua publicação, revo- gadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 07 de fevereiro de 1969. Mater Sepico pe calente Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de ano de Estado do Govêrno, aos sete dias do mês de fevereiro mil novecentos e Alto sessenta e nove. нило Aurino Nunes Filho Secretario d
+**Art. 26** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 07 de fevereiro de 1969. Mater Sepico pe calente Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de ano de Estado do Govêrno, aos sete dias do mês de fevereiro mil novecentos e Alto sessenta e nove. нило Aurino Nunes Filho Secretario d
 
 - 6-
 
@@ -815,4 +815,4 @@ art. 22 - A Coordenação de Desenvolvimento do Estado, admitirá os seus ser vi
 
 **Art. 25** - Fica vinculado, tècnicamente, à Coordenação do Desenvolvimento ' do Estado, o Departamento Estadual de Estatística.
 
-**Art. 26** - A presente Lei entrará en vigor na data de sua publicação, revo- gadas as disposições en contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 07 de fevereiro de 1969. ~ de S63:2 p Коваля / Lei, na Secretaria de selada, numerada, sancionada e promulgada a presente Estado do Govêrno, aos sete dias do mês de fevereiro /ano de mil novecentos e При бова sessenta e nove. Luiso unes Aurino Nunes Filho • Estado do "ovêrno Secretario de vee
+**Art. 26** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 07 de fevereiro de 1969. ~ de S63:2 p Коваля / Lei, na Secretaria de selada, numerada, sancionada e promulgada a presente Estado do Govêrno, aos sete dias do mês de fevereiro /ano de mil novecentos e При бова sessenta e nove. Luiso unes Aurino Nunes Filho • Estado do "ovêrno Secretario de vee

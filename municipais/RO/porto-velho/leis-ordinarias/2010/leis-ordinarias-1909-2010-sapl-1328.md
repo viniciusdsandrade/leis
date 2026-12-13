@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/1328"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/3029/text"
 sha256_fonte: "d8bea3e9d16f02818254781daf8c4a67eb404b5b98b22dabb7b4ccdfc016c5e5"
-sha256_texto: "20ed1c169a7db0aab671f3b9fcf20b40814da7241144f56ebe8fbc46e4dc7981"
+sha256_texto: "c525a46b14190edea79f97f5deea8ae48384bfedff0b443056197be85daffd0f"
 capturado_em_fonte: "2026-10-27T21:15:47.108781-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -153,7 +153,7 @@ Os veículos autorizados que tenham mais de 12 anos, que estejam em condições 
 
 Art. 9º.
 
-Na hipótese de ausência de interesse do Autorizado em permanecer com a concessão esta deverá ser devolvida à SEMTRAN, sendolhe facultado indicar pessoa interessada em adquiri-la, a qual terá prioridade desde que atenda às exigências previstas nesta Lei e na norma reguladora.
+Na hipótese de ausência de interesse do Autorizado em permanecer com a concessão esta deverá ser devolvida à SEMTRAN, sendo-lhe facultado indicar pessoa interessada em adquiri-la, a qual terá prioridade desde que atenda às exigências previstas nesta Lei e na norma reguladora.
 
 
 Art. 10.

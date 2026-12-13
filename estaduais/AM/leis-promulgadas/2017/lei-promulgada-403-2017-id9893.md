@@ -73,7 +73,7 @@ II - formação dos educadores e demais profissionais com atuação na educaçã
 
 III - organização da rede física das escolas com educação especial;
 
-IV - inclusão de temas específicos relacionados com educação especial no projeto político- pedagógico da escola.
+IV - inclusão de temas específicos relacionados com educação especial no projeto político-pedagógico da escola.
 
 **Art. 8.º** A duração das etapas da educação especial obedecerá às necessidades do educando, não se vinculando ao tempo escolar previsto para o ensino regular.
 

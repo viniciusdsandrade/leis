@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.779 , de 05 de de 19 85 dezembro Regulamenta a licença de funcionamento dos postos de medi- camentos.
+LEI N.° 4.779 , de 05 de de 19 85 dezembro Regulamenta a licença de funcionamento dos postos de medicamentos.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os estabelecimentos farmacêuticos existen- tes e em funcionamento nas localidades e municípios de pequena e média densidade populacional, em suas zonas urbanas, onde, comprovadamente não resida profissional habilitado ou, se residindo, não queira ou não pos - sa assumir a responsabilidade técnica pelo estabelecimento, serão licen ciados pelo Órgão Sanitário Estadual como "Postos de Medicamentos".
+**Art. 1º** - Os estabelecimentos farmacêuticos existentes e em funcionamento nas localidades e municípios de pequena e média densidade populacional, em suas zonas urbanas, onde, comprovadamente não resida profissional habilitado ou, se residindo, não queira ou não pos - sa assumir a responsabilidade técnica pelo estabelecimento, serão licen ciados pelo Órgão Sanitário Estadual como "Postos de Medicamentos".
 
 **Art. 2º** - Os Postos de Medicamentos serão licenciados na proporção de um estabelecimento para cada três mil habitantes, visan do, unicamente, garantir um rápido e fácil acesso à população, para a obtenção dos medicamentos industrializados, de acordo com as normas baixa das pelo Serviço Nacional de Vigilância Sanitária.
 
@@ -47,7 +47,7 @@ Parágrafo Único - No caso previsto neste art.a san ção será imposta em deco
 
 **Art. 6º** - O Posto de Medicamento que deixar de fun cionar, por mais de 30 (trinta) dias, terá sua licença cancelada.
 
-**Art. 78** - Não será permitida a mudança de estabele cimento para local diverso do previsto na licença inicial, salvo se condicionada a prévia aprovação do Departamento de Fiscalização, observando o estatuído na legislação vigente e em normas supleti- vas que foram baixadas.
+**Art. 78** - Não será permitida a mudança de estabele cimento para local diverso do previsto na licença inicial, salvo se condicionada a prévia aprovação do Departamento de Fiscalização, observando o estatuído na legislação vigente e em normas supletivas que foram baixadas.
 
 **Art. 89** - A presente Lei entrara em vigor na data de sua publicação.
 

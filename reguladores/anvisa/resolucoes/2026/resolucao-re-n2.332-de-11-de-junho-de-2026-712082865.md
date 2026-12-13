@@ -1048,7 +1048,7 @@ AMA-M2 Assay Kit (Fluorescence Immunoassay)
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearFold Manifold
+ClearFold™ Manifold
 
 25351.099918/2026-96 / 80898209024
 
@@ -1500,13 +1500,13 @@ ADESIVO HOT POWER CURAPAD
 
 PHAREBEE DIAGNOSTICOS COMERCIO IMPORTACAO E EXPORTACAO DE PRODUTOS LTDA / 64.128.853/0001-96
 
-ScheBo®  Calprotectin Smart ELISA Stool Test
+ScheBo® • Calprotectin Smart™ ELISA Stool Test
 
 25351.086654/2026-19 / 80213250750
 
 80133 - IVD - Notificação de produto Classe II / 0478562268
 
-ScheBo®  Pancreatic Elastase 1 Serum Test
+ScheBo® • Pancreatic Elastase 1 Serum Test
 
 25351.086632/2026-41 / 80213250749
 
@@ -1650,13 +1650,13 @@ KIT CÂNULA SPINEEDLE BIOEXTRACT
 
 REVVITY DO BRASIL LTDA / 00.351.210/0001-24
 
-Kit chemagic Pathogen NA gDNA
+Kit chemagic™ Pathogen NA gDNA
 
 25351.093783/2026-55 / 10298910185
 
 80197 - IVD - Notificação de produto Classe I / 0522255264
 
-Kit chemagic Viral DNA/RNA 300 K H96 PN IVD-1033-S
+Kit chemagic™ Viral DNA/RNA 300 K H96 PN IVD-1033-S
 
 25351.093786/2026-99 / 10298910186
 

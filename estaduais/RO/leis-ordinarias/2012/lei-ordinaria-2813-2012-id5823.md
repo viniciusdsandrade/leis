@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2813"
 data: 2012-08-08
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PRODUTORES RURAIS DA LINHA 114 KM 18 LADO SUL &#8211; ASPROJA NO MUNICÍPIO DE SÃO MIGUEL DO GUAPORÉ"
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PRODUTORES RURAIS DA LINHA 114 KM 18 LADO SUL – ASPROJA NO MUNICÍPIO DE SÃO MIGUEL DO GUAPORÉ"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 2032"
 fonte: "https://sapl.al.ro.leg.br/norma/5823"

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.051 , de 27 de de 19 63 Junho Reconhece de uti- lidade pública a "Associação de Proteção e Assistência à Mater nidade e à Infância do Municí - pio de Cabaceiras.
+LEI N.° 3.051 , de 27 de de 19 63 Junho Reconhece de utilidade pública a "Associação de Proteção e Assistência à Mater nidade e à Infância do Municí - pio de Cabaceiras.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 1º** - Fica reconhecida de utilidade pública aẠồAssocia ção de Proteção e Assistência à Maternidade e à Infância", do Município de Ca baceiras, com sede na cidade do mesmo nome.
 
-**Art. 2º** - Poderá o Govêrno do Estado subvencionar a As- sociação ora reconhecida com a importância de Cr$ 60.000, 00 (sessenta mil cruzeiros) anuais.
+**Art. 2º** - Poderá o Govêrno do Estado subvencionar a Associação ora reconhecida com a importância de Cr$ 60.000, 00 (sessenta mil cruzeiros) anuais.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75º da Proclamação da República.
 

@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.748 , de 13 de novembro de 1985 Reconhece de Utilidade Publica a SOCIEDADE DESPORTIVA NÁPOLIS, com se de nesta Capital e da outras providên- cias.
+LEI N.° 4.748 , de 13 de novembro de 1985 Reconhece de Utilidade Publica a SOCIEDADE DESPORTIVA NÁPOLIS, com se de nesta Capital e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a SO CIEDADE DESPORTIVA NÁPOLIS, com sede no Conjunto José Américo, nesta Capi- tal e da outras providências.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a SO CIEDADE DESPORTIVA NÁPOLIS, com sede no Conjunto José Américo, nesta Capital e da outras providências.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 13 de novembro de 1985; 979 da Proclamação da Repúbliça. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 13 de novembro de 1985; 979 da Proclamação da Repúbliça. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça

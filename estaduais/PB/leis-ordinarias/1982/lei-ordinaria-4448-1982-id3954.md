@@ -21,7 +21,7 @@ LEI N.° 4.448 , de 09 de dezembro de 19 82 Reconhece de Utilidade Públi ca a S
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade pública, a So- ciedade de Proteção aos Favelados do Baleado, com sede na cidade de João Pessoa.
+**Art. 1°** - Fica reconhecida de utilidade pública, a Sociedade de Proteção aos Favelados do Baleado, com sede na cidade de João Pessoa.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de dezembro de 1982; 94° da Proclamação da Republica. blacci \_a CLÓVIS BEZERRA CAVALCANTI GOVERNADOR ANANIAS PORDEUS GADELHA SECRETÁRIO DO INTERIOR E JUSTIÇA ADAILTON COELHO COSTA SECRETÁRIO DO TRABALHO E SERVIÇOS SOCIAIS
 

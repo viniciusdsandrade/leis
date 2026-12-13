@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.perdizes.mg.leg.br/norma/459"
 fonte_texto: "https://sapl.perdizes.mg.leg.br/media/sapl/public/normajuridica/1990/459/459_texto_integral.pdf"
 sha256_fonte: "5841e0f785fa10552c329825a7300b9aec019e6e1f873eb1942c82c0ae476e59"
-sha256_texto: "16941e254d18f50465d9d0ffb0ef0a78d6beeead613bcd49c1941c7cfc75a9e4"
+sha256_texto: "b9ed7a7daf49a340551e4099ab82ea5c6b9fe1eaa1090acea6dda1f6f2eb9561"
 baixado_em: "2026-10-15"
 ---
 
@@ -550,7 +550,7 @@ art. 37, XI, da Constituição Federal e observado, ainda, o disposto nos arts. 
 
 **§ 2º** O Vereador que deixar de comparecer, sem justificativa, a um terço das reuniões ordinárias mensais, terá sua remuneração reduzida em cinquenta por cento.
 
-**§ 3º** Caso não haja aprovação da resolução fixadora da remuneração dos Vereadores, até trinta dias antes das eleições, a matéria será incluída na ordem do dia, sobrestando- se a deliberação sobre os demais assuntos, até que seja concluída a votação.
+**§ 3º** Caso não haja aprovação da resolução fixadora da remuneração dos Vereadores, até trinta dias antes das eleições, a matéria será incluída na ordem do dia, sobrestando-se a deliberação sobre os demais assuntos, até que seja concluída a votação.
 
 **§ 4º** Na hipótese de a Câmara deixar de exercer a competência de que trata este artigo, ficarão mantidos, na legislação subsequente, os valores de remuneração vigentes em dezembro do último exercício da legislatura anterior, admitida apenas a sua atualização.
 
@@ -634,7 +634,7 @@ IX - autorizar o Prefeito ou o Vice-Prefeito a ausentar-se do Município ou da P
 
 X - autorizar a alienação de bens públicos municipais, nos termos desta lei;
 
-XI - processar e julgar o Vereador, o Prefeito e o Vice-Prefeito, por infração político- administrativa;
+XI - processar e julgar o Vereador, o Prefeito e o Vice-Prefeito, por infração político-administrativa;
 
 XII - tomar e julgar as contas da Mesa Diretora e as do Prefeito, com base em parecer prévio do Tribunal de Contas do Estado, no prazo de sessenta dias de seu recebimento;
 
@@ -840,7 +840,7 @@ q) solicitação de intervenção no Município;
 
 r) anistia ou remissão que envolva matéria tributária ou previdenciária;
 
-s) condenação do Prefeito, Vice-Prefeito e Vereador por infração político- administrativa;
+s) condenação do Prefeito, Vice-Prefeito e Vereador por infração político-administrativa;
 
 t) criação de empresa para execução de obras municipais.
 
@@ -952,7 +952,7 @@ IV - apoiar o controle externo, no exercício de sua missão institucional.
 
 **Art. 62.** O Poder Executivo é exercido pelo Prefeito Municipal e os auxiliares diretos.
 
-**Art. 63.** A eleição do Prefeito e do Vice-Prefeito, para mandato de quatro anos, realizar- se-á até noventa dias antes do término do mandato de seus antecessores, e a posse ocorrerá no dia primeiro de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 da Constituição Federal e art. 26, desta lei.
+**Art. 63.** A eleição do Prefeito e do Vice-Prefeito, para mandato de quatro anos, realizar-se-á até noventa dias antes do término do mandato de seus antecessores, e a posse ocorrerá no dia primeiro de janeiro do ano subsequente, observado, quanto ao mais, o disposto no art. 77 da Constituição Federal e art. 26, desta lei.
 
 **Parágrafo único.** Sujeita-se o Prefeito às vedações arroladas no art. 33.
 
@@ -1448,11 +1448,11 @@ III - a de dois cargos ou empregos privativos de profissionais de saúde, com pr
 
 **Parágrafo único.** A proibição de acumular se estende a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações públicas.
 
-**Art. 113.** Ao servidor público municipal em exercício de mandato eletivo aplicam- se as seguintes disposições:
+**Art. 113.** Ao servidor público municipal em exercício de mandato eletivo aplicam-se as seguintes disposições:
 
 I - tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado do cargo, emprego ou função;
 
-II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado optar por sua remuneração;
+II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar por sua remuneração;
 
 III - investido no mandato de Vereador, se houver compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, se não houver, será aplicada a norma do inciso anterior;
 
@@ -2618,7 +2618,7 @@ V - a instalação de indústrias ou outros meios de produção que provoquem po
 
 VI - o lançamento, nos cursos de água, de efluentes de qualquer espécie sem o devido tratamento;
 
-VII - a emissão de sons, ruídos e vibrações que prejudiquem a saúde, o sossego e o bem- estar públicos;
+VII - a emissão de sons, ruídos e vibrações que prejudiquem a saúde, o sossego e o bem-estar públicos;
 
 VIII - a submissão de animais a práticas cruéis;
 

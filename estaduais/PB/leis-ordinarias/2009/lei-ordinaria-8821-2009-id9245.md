@@ -51,7 +51,7 @@ I) crédito presumido;
 
 **Art. 4** .. Os centros de prestação de serviços c as indústrias a 411e rciCrem os incisos I c 11 do art. 2° terão entre outras atribuiçõt:s:
 
-priorizar o aproveitamento da mão-de-obra locaL gerando trahalho c renda: 11 propiciar às Regiões Administrativas uma melhor qualidade de vida nos âmbitos ambiental c econômico; 111 estimular que cada Região Administrativa implemente programa de coleta seletiva de lixo: IV estimular a organização de cooperativas de trabalhadores voltadas para a coleta seletiva de lixo; V colaborar com iniciativas e campanhas sócio- educativas. relacionadas à temática ambiental.
+priorizar o aproveitamento da mão-de-obra locaL gerando trahalho c renda: 11 propiciar às Regiões Administrativas uma melhor qualidade de vida nos âmbitos ambiental c econômico; 111 estimular que cada Região Administrativa implemente programa de coleta seletiva de lixo: IV estimular a organização de cooperativas de trabalhadores voltadas para a coleta seletiva de lixo; V colaborar com iniciativas e campanhas sócio-educativas. relacionadas à temática ambiental.
 
 Art. 5" Esta Lei entra em vigor na data de sua publicação, reH1gadas as disposi,:tJL•s em contrário.
 

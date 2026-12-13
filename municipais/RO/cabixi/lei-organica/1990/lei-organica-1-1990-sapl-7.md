@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cabixi.ro.leg.br/norma/7"
 fonte_texto: "https://sapl.cabixi.ro.leg.br/media/sapl/public/normajuridica/1990/7/lei_organica_do_municipio_de_cabixi-ro.pdf"
 sha256_fonte: "f3dce2c37bb14310ab4ca58d45fb38c62aa96ee9dc02af808cb665b5fade6be0"
-sha256_texto: "fc13ca18df67bd1fc9b702932e10bcdd0b674d145438b10e06cdc784c98cc5f1"
+sha256_texto: "f999835a0635bc60570429dcd92379b711c995712fb4d0bc1f10f4214495ff88"
 baixado_em: "2026-10-15"
 ---
 
@@ -117,7 +117,7 @@ XIII – Elaborar e executar a política de desenvolvimento urbano com objetivo 
 
 XIV – Elaborar e executar o plano diretor como instrumento básico da política de desenvolvimento e de expansão urbana;
 
-XV – Exigir do proprietário do solo urbano não edificado, sub- utilizado ou não utilizado, que promova seu adequado aproveitamento na forma do plano diretor, sob pena, sucessivamente, de parcelamento ou edificações compulsórios, imposto sobre a propriedade urbana progressiva no tempo e desapropriação com pagamentos mediantes títulos da dívida pública Municipal, com prazo de resgate até 02 anos, em parcelas anuais e sucessivas assegurados o valor real da indenização e os juros legais;
+XV – Exigir do proprietário do solo urbano não edificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento na forma do plano diretor, sob pena, sucessivamente, de parcelamento ou edificações compulsórios, imposto sobre a propriedade urbana progressiva no tempo e desapropriação com pagamentos mediantes títulos da dívida pública Municipal, com prazo de resgate até 02 anos, em parcelas anuais e sucessivas assegurados o valor real da indenização e os juros legais;
 
 XVI – Criar e prover guarda Municipal destinada à proteção de seus bens, serviços e instalações, conforme dispuser a Lei;
 
@@ -407,7 +407,7 @@ mediante provocação da Mesa, de partido político representado na casa a suple
 
 ##### Seção VIII Da Eleição da Mesa
 
-**Art. 33º** - Imediatamente após a posse, os Vereadores reunir- se-ão sob a Presidência do Vereador que mais recentemente tenha exercido carga na Mesa, ou, na hipótese de inexistir tal situação do mais votado entre os presentes e havendo maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa que ficarão automaticamente empossados.
+**Art. 33º** - Imediatamente após a posse, os Vereadores reunir-se-ão sob a Presidência do Vereador que mais recentemente tenha exercido carga na Mesa, ou, na hipótese de inexistir tal situação do mais votado entre os presentes e havendo maioria absoluta dos membros da Câmara, elegerão os componentes da Mesa que ficarão automaticamente empossados.
 
 **§ 1º** - O mandato da mesa será de 02 (dois) anos, vedado a recondução para o mesmo cargo na mesma Legislatura.
 
@@ -681,7 +681,7 @@ estiver ausente do Município, a notificação far-se-á por edital publicado du
 
 V – Concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de 05 dias, e após a Comissão processante emitirá parecer final, pela procedência ou improcedência de acusação, e solicitará ao Presidente da Câmara a convocação de Seção para julgamento; na Sessão de julgamento, o processo será lido integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar-se verbalmente pelo tempo máximo de 15 minutos casa um, e, no final, o denunciado, ou seu procurador terá o prazo máximo de 02 horas para produzir sua defesa oral;
 
-VI – Concluída a defesa, proceder-se-á tantas votações nominais, quantas forem às infrações articulada na denuncia e considerar- se-á afastado definitivamente, do cargo, o denunciado que for declarado pelo voto de dois terços, pelo menos, dos membros da Câmara, incurso em qualquer das infrações especificadas na denuncia. Concluído o julgamento, o Presidente da Câmara proclamará imediatamente o resultado e fará lavrar ata que consigne a votação nominal sobre cada infração, e, se houver condenação expedirá o competente Decreto Legislativo de cassação do mandato do Prefeito. Se o resultado da votação for absolutário, o Presidente determinará o arquivamento do Processo. Em qualquer dos casos o Presidente da Câmara comunicará à justiça Eleitoral o resultado.
+VI – Concluída a defesa, proceder-se-á tantas votações nominais, quantas forem às infrações articulada na denuncia e considerar-se-á afastado definitivamente, do cargo, o denunciado que for declarado pelo voto de dois terços, pelo menos, dos membros da Câmara, incurso em qualquer das infrações especificadas na denuncia. Concluído o julgamento, o Presidente da Câmara proclamará imediatamente o resultado e fará lavrar ata que consigne a votação nominal sobre cada infração, e, se houver condenação expedirá o competente Decreto Legislativo de cassação do mandato do Prefeito. Se o resultado da votação for absolutário, o Presidente determinará o arquivamento do Processo. Em qualquer dos casos o Presidente da Câmara comunicará à justiça Eleitoral o resultado.
 
 VII – O Processo, a que se refere este artigo deverá estar concluído dentro de noventa dias, contados da data em que se efetivar a notificação do acusado. Transcorrido o prazo sem o julgamento, o processo será arquivado, se, prejuízo de nova denuncia, ainda que sobre os mesmos fatos.
 
@@ -765,7 +765,7 @@ V – Os auxiliares diretos do Prefeito Municipal deverão fazer declaração de
 
 **§ 3º** - O Procurador Geral do Município poderá ser destituído pela maioria absoluta da Câmara Municipal na forma da Lei Complementar respectiva.
 
-**Art. 66º** - O ingresso na carreira de procurador Municipal far- se-á mediante concurso público de provada e títulos, assegura a participação da subseção de Colorado do Oeste da Ordem dos Advogados do Brasil em sua realização, inclusive na elaboração do programam e quesitos das provas, observadas, nas nomeações, a ordem de classificação.
+**Art. 66º** - O ingresso na carreira de procurador Municipal far-se-á mediante concurso público de provada e títulos, assegura a participação da subseção de Colorado do Oeste da Ordem dos Advogados do Brasil em sua realização, inclusive na elaboração do programam e quesitos das provas, observadas, nas nomeações, a ordem de classificação.
 
 ##### Seção VI Da Guarda Municipal
 
@@ -1271,7 +1271,7 @@ VI – Proteger a flora e a fauna, vedadas, na forma da Lei as práticas que col
 
 **Art. 119º** - Planejamento do desenvolvimento rural do Município será materializado, através de plano programas e projetos, com período programáticos, plurianual e anualmente, abrangendo os seguinte pontos além de outros:
 
-I – A participação efetiva dos seguimentos contemplado deve- se fazer presente em todas as fases do planejamento, respeitando os interesses e anseios da família rural;
+I – A participação efetiva dos seguimentos contemplado deve-se fazer presente em todas as fases do planejamento, respeitando os interesses e anseios da família rural;
 
 II – O planejamento deve ter com base programática e comunidade rural;
 

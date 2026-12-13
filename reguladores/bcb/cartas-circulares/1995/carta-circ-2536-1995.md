@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002536
 
 Esclarece acerca da diversificacao dos ativos integrantes das carteiras dos fundos de investimento.
 
-Tendo em vista duvidas suscitadas pelo mercado relati- vamente a diversificacao dos ativos integrantes das carteiras dos fundos de investimento subordinados a acao regulamentadora do Banco Central, esclarecemos que o somatorio dos titulos e valores mobilia- rios de emissao de uma instituicao financeira, dos titulos e valores mobiliarios em que essa mesma instituicao figure como coobrigada e dos titulos e valores mobiliarios de emissao de seu controlador, de sociedades por ela direta ou indiretamente controladas e de suas co- ligadas sob controle comum nao podera exceder o limite estabelecido na regulamentacao em vigor.
+Tendo em vista duvidas suscitadas pelo mercado relativamente a diversificacao dos ativos integrantes das carteiras dos fundos de investimento subordinados a acao regulamentadora do Banco Central, esclarecemos que o somatorio dos titulos e valores mobiliarios de emissao de uma instituicao financeira, dos titulos e valores mobiliarios em que essa mesma instituicao figure como coobrigada e dos titulos e valores mobiliarios de emissao de seu controlador, de sociedades por ela direta ou indiretamente controladas e de suas coligadas sob controle comum nao podera exceder o limite estabelecido na regulamentacao em vigor.
 
 Brasilia, 20 de abril de 1995
 

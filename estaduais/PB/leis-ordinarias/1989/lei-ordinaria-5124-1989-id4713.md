@@ -29,7 +29,7 @@ Art. 2Q - A Contribuição de Melhoria a ser cobrada pelo Estado tem como fato g
 
 I - construção, pavimentação e melhoramento de estra das de rodagemi
 
-II - construção de sistema de tratamento e de abaste- cimento de água e de esgotei
+II - construção de sistema de tratamento e de abastecimento de água e de esgotei
 
 III - instalações de redes elétricas, telefônicas e de gási
 
@@ -43,11 +43,11 @@ Fw ;tf ? . ··º· t
 
 #### CAPÍTULO II DA BASE DE CÃLCULO
 
-Art. 3Q - A base de cálculo da Contribui ção de Me- lhoria é a valorizaçã o imobiliár ia decorrent e de obra pública, de- terminada pela diferença entre o valor do imóvel antes da obra e seu valor posterior à obra.
+Art. 3Q - A base de cálculo da Contribui ção de Melhoria é a valorizaçã o imobiliár ia decorrent e de obra pública, determinada pela diferença entre o valor do imóvel antes da obra e seu valor posterior à obra.
 
 § O valor anterior à obra será igual àquele lQ que tiver servido de base para o lançamento do Imposto Predial e Territori al Urbano e do Imposto Territori al Rural,atu alizado mone tariament e na data do lançamento da Contribui ção de Melhoria, ou valor que resultar de avaliação efetuada por comissão nomeada pelo Chefe do Poder Executivo .
 
-§ 2QO valor posterior à obra será o que resul- tar de avaliação efetuada por comissão constituíd a na forma previs- ta no parágrafo anterior.
+§ 2QO valor posterior à obra será o que resultar de avaliação efetuada por comissão constituíd a na forma prevista no parágrafo anterior.
 
 Art. 4Q - O custo final da obra será o limite para a cobrança da Contribui ção de Melhoria e nele serão incluídas as des pesas de estudos, projetos, administra ção, desapropr iação,fina ncia- mentos e execução.
 
@@ -71,7 +71,7 @@ GOVERN O 00 ESTAOO DA PARAISA J -
 
 lhador es, de institu ições de educaç ão e assistê ncia social , sem fins lucrati vos;
 
-b) quando reside nciais , de servid ores ati - vos e inativo s da União, Estado s e Muni- cípios , de suas viúvas que não tenham contra ído segund as núpcia s, de titular es de oficio da justiça , serven tuários da justiça , ex-com batente s óa Força Expedi - cionár ia Brasil eira, compro vada a condi- ção com declara ção do órgão compet ente ou por outro meio idôneo de prova;
+b) quando reside nciais , de servid ores ati - vos e inativo s da União, Estado s e Municípios , de suas viúvas que não tenham contra ído segund as núpcia s, de titular es de oficio da justiça , serven tuários da justiça , ex-com batente s óa Força Expedi - cionár ia Brasil eira, compro vada a condição com declara ção do órgão compet ente ou por outro meio idôneo de prova;
 
 c) os imóvei s cujo valor venal não ultrapa~ se a 100 (cem) vezes o salário mínimo re gional , ao tempo do seu lançam ento.
 
@@ -107,7 +107,7 @@ VI - identificação do órgão responsável pela obra.
 
 **Art. 89** - Os proprietário s de imóveis situa dos nas zonas beneficiadas pelas obras publicas terão o prazo de 30 (trinta) dias, a começar da data do edital referido no ar tigo 79, para impugnação de qualquer dos elementos dele cons - tantes, cabendo ao impugnante o ônus da prova.
 
-**Parágrafo único** - A impugnação deverá ser dirigida ao órgão a que se refere o inciso VI do artigo 79, a- través de petição, que servirá para o inicio do processo admi - nistrativo, cuja instrução, tramitação e julgamento serão disci plinados em regulamento.
+**Parágrafo único** - A impugnação deverá ser dirigida ao órgão a que se refere o inciso VI do artigo 79, através de petição, que servirá para o inicio do processo admi - nistrativo, cuja instrução, tramitação e julgamento serão disci plinados em regulamento.
 
 **Art. 99** - Executada a obra, na sua totalid~ de ou em parte, suficiente para beneficiar determinados imóveis, de modo a justificar o início da cobrança da Contribuição de M~ lhoria, proceder-se- á ao lançamento referente a esses imóveis.
 
@@ -129,7 +129,7 @@ III - o valor da contribuição de Melhoria;
 
 IV - o numero de prestações.
 
-**Art. 11** - Os procedimentos relativos ao lan çamento da Contribuição de Melhoria, que será de ofício, reger- -se-ão pela legislação deste Estado que regula o processo admi- nistrativo fiscal.
+**Art. 11** - Os procedimentos relativos ao lan çamento da Contribuição de Melhoria, que será de ofício, reger- -se-ão pela legislação deste Estado que regula o processo administrativo fiscal.
 
 **Art. 12** - O pagamento da Contribuição de M~ lhoria efetuado fora do prazo fixado na notificação de lançame\_!! to sujeita o contribuinte ou o responsável, além da cobrança da correção monetária do débito, à multa de mora de 10% (dez por cento).
 
@@ -141,7 +141,7 @@ DISPOSIÇÕES FINAIS
 
 **Art. 14** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 19 de março de 1989.
 
-**Art. 15** - Revogam-se as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 27 de janeiro de 1989; 1019da Proclamação da Repú- blica.
+**Art. 15** - Revogam-se as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 27 de janeiro de 1989; 1019da Proclamação da República.
 
 \-~ ~ m-------7- T~CISIO DE MIRANDA,BURITY GOVERNADOR
 

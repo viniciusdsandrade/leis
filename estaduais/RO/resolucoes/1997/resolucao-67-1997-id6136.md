@@ -17,9 +17,9 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 67/97
 
-Aprova o Relatório Final da Comis- são Parlamentar de Inquérito que menciona.
+Aprova o Relatório Final da Comissão Parlamentar de Inquérito que menciona.
 
-A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte resolução:
+A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte resolução:
 
 **Art. 10** - Fica aprovado o Relatório Final da Comissão Parlamentar de Inquérito, que apurou irregularidades os contratos de fornecimento de passagens aéreas, bem como comprovantes de requisiç e pagamento destas, no período de O1 de fevereiro de 1991 à 31 de janeiro de 1 5, da sembléia Legislativa, instituída pelo Ato n° P/541195 de 07 de março de 1995
 

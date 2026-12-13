@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1952; 64º da Proclamação da República. JOSÉ AMERICO Osías Nacre Gomes (Publicada no "Diário Oficial" de 16.10.52).
 
-LEI Nº 802, de 16 de outubro de 1952. Cria cargos de Professor, Diretor Secretário da Faculdade de Filosofia da Pa- raíba.
+LEI Nº 802, de 16 de outubro de 1952. Cria cargos de Professor, Diretor Secretário da Faculdade de Filosofia da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -33,11 +33,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 123 - distribuidos por cadeiras, correspondentes aos cursos ministrados nas diversas séries, serao providos por concursos realizados em 9 bediência aos programas vigentes e subordinados as normas fixadas pelo orgão competente do Ministério de Educaçao e Saúde.
 
-**Art. 32** - Enquanto não houver professores habi- litados em concurso, os cargos de Professor criados por esta Le 1 poderão ser providos interinamente.
+**Art. 32** - Enquanto não houver professores habilitados em concurso, os cargos de Professor criados por esta Le 1 poderão ser providos interinamente.
 
 **Art. 49** - Para os cursos de língua e literatura estrangeira e outros, poderao ser contratados professores fora do Estado ou do País, mediente retribuiçao que for convencionada.
 
-**Art. 5º** - Ficam criados um cargo de Diretor, pa- drao "O", e um cargo de Secretário, padrão "L", incluidos entre os isolados de provimento em comissao, do Quadro Permanente, lotados na Faculdade de Filosofia da Paraíba.
+**Art. 5º** - Ficam criados um cargo de Diretor, padrao "O", e um cargo de Secretário, padrão "L", incluidos entre os isolados de provimento em comissao, do Quadro Permanente, lotados na Faculdade de Filosofia da Paraíba.
 
 Art. 6l - A dotação dos cargos criados por esta Lei, necessários ao funcionamento da Faculdade no corrente ano , correrá por conta da verba 7, Capítulo 44, do Orçamento vigente.
 

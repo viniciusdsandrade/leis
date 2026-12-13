@@ -15,25 +15,25 @@ baixado_em: 2026-10-13
 
 LEI N!! 5.273 DE 31 DE MAIO DE 1990.
 
-Concede isenção do Imposto sobre Circulaçã o de Mercadori as e Ser- viços - ICMS - na aquisição d~
+Concede isenção do Imposto sobre Circulaçã o de Mercadori as e Serviços - ICMS - na aquisição d~
 
 autom~veis e dá outras providên-
 
 cias.
 
-Faço saber que o Poder Legislativ o decreta e eu pro- mulgo, nos termos do Art. 65 parágrafo 72 da Constitui ção Estadual, a seguinte Lei: Art. l!! - Ficam isentos do Imposto sobre Circulaçã o de Mercador• as e Serviços - ICMS - os autom~veis de passageir os de at~ 100 HP de potência bruta (SAE), quando adquirido por:
+Faço saber que o Poder Legislativ o decreta e eu promulgo, nos termos do Art. 65 parágrafo 72 da Constitui ção Estadual, a seguinte Lei: Art. l!! - Ficam isentos do Imposto sobre Circulaçã o de Mercador• as e Serviços - ICMS - os autom~veis de passageir os de at~ 100 HP de potência bruta (SAE), quando adquirido por:
 
-I - Motorista s profissio nais que, na data da public~ ção desta LE~ exerçam, comprovad amente, em veículo de sua propried~ de, a atividade de condutor autônomo de passageir os, na condição de titular de autorizaç ão do poder cencedent e, e desde que destinem o autom~vel à utilizaçã o nessa atividade ,na categoria de aluguel (ta- xi);
+I - Motorista s profissio nais que, na data da public~ ção desta LE~ exerçam, comprovad amente, em veículo de sua propried~ de, a atividade de condutor autônomo de passageir os, na condição de titular de autorizaç ão do poder cencedent e, e desde que destinem o autom~vel à utilizaçã o nessa atividade ,na categoria de aluguel (taxi);
 
-II - Motorista s profissio nais autônomos titulares de permissão ou cencessão para exploraçã o do serviço de transport e in- dividual de passageir os ( Taxi), impedidos de continuar exercendo essa atividade em virtude de destruiçã o completa, furto ou roubo do do veículo;
+II - Motorista s profissio nais autônomos titulares de permissão ou cencessão para exploraçã o do serviço de transport e individual de passageir os ( Taxi), impedidos de continuar exercendo essa atividade em virtude de destruiçã o completa, furto ou roubo do do veículo;
 
-III - Cooperati vas de trabalho que sejam permissio - nárias ou concessio nárias de transport es p~blicos de passageir os, , na categoria de aluguel (Taxi ), e desde que se destinem tais vei- culos à autorizaç ão nessa atividade .
+III - Cooperati vas de trabalho que sejam permissio - nárias ou concessio nárias de transport es p~blicos de passageir os, , na categoria de aluguel (Taxi ), e desde que se destinem tais veiculos à autorizaç ão nessa atividade .
 
 JIF.JCA I/. ) ;). OFICIAL DF::.: .).,TA 1-\_t?r r ,(/b\_ \_\_\_ j 19"'° QAJIINJ'.'i . ADOR
 
 t•l11Jo Ja '/Jtr•lb11 Assembldia eeg1slalioa Casa de .fp;/dcio Pessoa
 
-**Art. 22** - A isenç ão de que trata o artig o anter ior e exten siva aos moto ristas profi ssion ais de trans porte s indiv iduai s de passa geiro s (Taxi ) que, na data da publi cação desta lei, exerç am comp rovad amen te, ativi dade em veicu lo de terce iros, desde que a aquis ição se desti ne ~quela final idade e que o inter essad o obten ha a autor izaçã o do poder conce dente .
+**Art. 22** - A isenç ão de que trata o artig o anter ior e exten siva aos moto ristas profission ais de trans porte s indiv iduai s de passa geiro s (Taxi ) que, na data da publi cação desta lei, exerç am comp rovad amen te, ativi dade em veicu lo de terce iros, desde que a aquis ição se desti ne ~quela final idade e que o inter essad o obten ha a autor izaçã o do poder conce dente .
 
 **Art. 32** - Ficam igual ment e isent os do ICMS, os veicu los autom otore s que se desti narem ao uso exclu sivo de parap légic os ou de pesso as porta doras de defei tos fÍsic os que as impo ssibi litem r de utili zar os veicu los comu ns, desde que tenha m renda mens al nao - supe rior ao valor de três mil BÔnus do Tesou ro Nacio nal = BTN - ou suced âneo.
 

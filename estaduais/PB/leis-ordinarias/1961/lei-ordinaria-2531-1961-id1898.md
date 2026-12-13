@@ -21,7 +21,7 @@ LEI N. 2.531 de 8 de de 19 61 Autoriza abertura de cré dito para fim que especi
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 12** - Para construção e instalação de uma Ca - deia Pública, no município de São Bento, fica o Govêro do Esta- do autorizado a abrir o crédito especial até r$ 800.000,00 (oito centos mil cruzeiros).
+**Art. 12** - Para construção e instalação de uma Ca - deia Pública, no município de São Bento, fica o Govêro do Estado autorizado a abrir o crédito especial até r$ 800.000,00 (oito centos mil cruzeiros).
 
 **Art. 22** - O crédito de que trata o artigo anterior, a ser aberto pela Secretaria da Viação e Obras Públicas, terá vigência neste e no próximo exercício, revogadas as disposições em contrário.
 

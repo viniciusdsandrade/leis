@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.107 de 8 de Maio de 1959 Cria, na Secretaria de Saúde e Assistência Social, o Departamen- to de Assistência Hospitalar e outras providências. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
+LEI N. 2.107 de 8 de Maio de 1959 Cria, na Secretaria de Saúde e Assistência Social, o Departamento de Assistência Hospitalar e outras providências. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
 **Art. 19** - Fica criado, na Secretaria de Saúde e Assig tência Social e subordinado diretamente ao respectivo Secretário, o Departamento de Assistência Hospitalar, com a finalidade de orientar, coordenar, superintender e fiscalizar as atividades dos estabeleci - mentos hospitalares mantidos pelo Estado.
 
@@ -29,6 +29,6 @@ LEI N. 2.107 de 8 de Maio de 1959 Cria, na Secretaria de Saúde e Assistência S
 
 PUBLICADO NO D. O NESTA CATA / 19.09
 
-**Art. 5º** - As despesas decorrentes da execução dos ta Lei, no corrente exercício, correrão à custa das verbas orça- mentárias atribuidas aos respectivos serviços do extinto Departa mento de Psiquiatria e Higiene Mental e da Divisão de Assistên - cia Hospitalar.
+**Art. 5º** - As despesas decorrentes da execução dos ta Lei, no corrente exercício, correrão à custa das verbas orçamentárias atribuidas aos respectivos serviços do extinto Departa mento de Psiquiatria e Higiene Mental e da Divisão de Assistên - cia Hospitalar.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de Maio de 1959; 712 da Proclamação da República. ea.

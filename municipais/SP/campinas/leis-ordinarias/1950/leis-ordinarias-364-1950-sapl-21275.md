@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 866 ,PLO 94/49
 fonte: "https://sapl.campinas.sp.leg.br/norma/21275"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1950/21275/21275_texto_integral.pdf"
 sha256_fonte: "24cf5753c285b7975abcc408494b72ad0e0688964a562e53a5a73c9dc5116dac"
-sha256_texto: "c1da9accf6253d494efcc0ce7fb17b015069fe2ec572013f9162736287cdde73"
+sha256_texto: "49edf1bf6e4e28cc3a3e8e99a8f1e41a52614af2b032bd4eed69ce8974a3dd55"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,7 +41,7 @@ f) encargos de família. Artigo 3º. - Somente uma vez por ano, durante o mês d
 
 **Parágrafo único** - Na organização das listas, obedecer-se-á, rigorosamente, à ordem decrescente da classificação pelo grau de promoção. Artigo 10 - Sempre que das listas de promoção constar número de funcionários superior ao de vagas, o Prefeito escolhera os que devam ser promovidos. Artigo 11 - Será promovido, obrigatoriamente, o funcionário que, pela segunda vez, na mesma classe, participar da lista de promoção, em ordem de classificação dentro do número de vagas.
 
-CAPÍTULO II DA AVALIAÇÃO DAS CONDIÇÕES DE PROMOÇÃO Artigo 12 - As condições de promoção serão avaliadas por uma Comissão de Promoções composta de um membro de cada Diretoria em número de cinco (5) e de um (1) Secretario, a qual coligira os dados e elementos necessários ao julgamento das promoções, apresentando- lhe as listas de que trata o Artigo 8º.
+CAPÍTULO II DA AVALIAÇÃO DAS CONDIÇÕES DE PROMOÇÃO Artigo 12 - As condições de promoção serão avaliadas por uma Comissão de Promoções composta de um membro de cada Diretoria em número de cinco (5) e de um (1) Secretario, a qual coligira os dados e elementos necessários ao julgamento das promoções, apresentando-lhe as listas de que trata o Artigo 8º.
 
 **§ 1º.** - O Presidente da Comissão será escolhido pelos seus membros e terá voto de desempate.
 

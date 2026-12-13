@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campestre.mg.leg.br/norma/558"
 fonte_texto: "https://sapl.campestre.mg.leg.br/media/sapl/public/normajuridica/2026/558/lei_organica_atualizada_09-09-2026.pdf"
 sha256_fonte: "2d3ef265d43af9c16db8ae24e6f1f94208702b5eb5c12b39fb7bcaca8149f87a"
-sha256_texto: "6ef56ba7a435a702591dbb2fab9cc4957ac047f7af70e44566fc5ad48f72538c"
+sha256_texto: "c291bb9279d70f71b2cf3c7de4794db776fb66019a3d72b6689234a6716cbeac"
 baixado_em: "2026-10-15"
 ---
 
@@ -117,7 +117,7 @@ Parágrafo Único – As divisas distritais serão descritas trecho a trecho, sa
 
 ##### SEÇÃO I COMPETÊNCIA PRIVATIVA
 
-**Art. 13** - Ao Município de Campestre compete prover a tudo o quanto diga respeito ao seu peculiar interesse e ao bem-estar de sua população, cabendo- lhe, privativamente, dentre outras, as seguintes atribuições:
+**Art. 13** - Ao Município de Campestre compete prover a tudo o quanto diga respeito ao seu peculiar interesse e ao bem-estar de sua população, cabendo-lhe, privativamente, dentre outras, as seguintes atribuições:
 
 I – legislar sobre assunto de interesse local;
 
@@ -293,7 +293,7 @@ II – recusar fé aos documentos públicos;
 
 III – criar distinções entre brasileiros ou preferências entre si;
 
-IV – subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, seja pela imprensa, rádio, televisão, serviço de alto- falantes, seja por qualquer meio de comunicação, propaganda político-partidária ou atividades estranhas à administração;
+IV – subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, seja pela imprensa, rádio, televisão, serviço de alto-falantes, seja por qualquer meio de comunicação, propaganda político-partidária ou atividades estranhas à administração;
 
 V – manter a publicidade de atos, programas, obras, serviços em campanha de órgãos públicos que não tenham caráter educativo, informativo ou de orientação social, assim como a publicidade da qual constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos;
 
@@ -371,9 +371,9 @@ VII - ser alfabetizado.
 
 **Art. 20** – A Câmara Municipal reunir-se-á anualmente, na sede da Câmara Municipal de Campestre, de 15 de fevereiro a 30 de junho e de 01 de agosto a 15 de dezembro. A Câmara Municipal reunir-se-á anualmente, na sede da
 
-Câmara Municipal de Campestre, de 15 de fevereiro a 15 de dezembro. A Câmara Municipal reunir-se-á anualmente, na sede da Câmara Municipal de Campestre, de 01 de fevereiro a 15 de dezembro. A Câmara Municipal reunir- se-á anualmente, na sede da Câmara Municipal de Campestre, de 01 de fevereiro a 15 de dezembro. (Incluído pela Emenda nº 024, de 2023)
+Câmara Municipal de Campestre, de 15 de fevereiro a 15 de dezembro. A Câmara Municipal reunir-se-á anualmente, na sede da Câmara Municipal de Campestre, de 01 de fevereiro a 15 de dezembro. A Câmara Municipal reunir-se-á anualmente, na sede da Câmara Municipal de Campestre, de 01 de fevereiro a 15 de dezembro. (Incluído pela Emenda nº 024, de 2023)
 
-**§ 1º** - As reuniões ordinárias serão realizadas duas vezes por mês nos dias 15 e 30 de cada mês e serão transferidas para o primeiro dia útil subsequente, quando recaírem em sábados, domingos ou feriados. As reuniões ordinárias serão realizadas às segundas-feiras, com início às 19h00min, salvo em situações extraordinárias, com a devida autorização do Plenário, ou quando as segundas-feiras caírem em feriados, dias santos ou recessos, quando serão transferidas para o primeiro dia útil subsequente. As reuniões ordinárias serão realizadas às quartas-feiras, com início às 19h, salvo em situações extraordinárias, com a devida autorização do Plenário, e quando as quartas- feiras caírem em feriados, dias santos ou recessos, as sessões serão transferidas para o primeiro dia útil subsequente. (Incluído pela Emenda nº 025, de 2023) As reuniões ordinárias serão realizadas às segundas-feiras, às 19h, exceto em situações extraordinárias autorizadas pelo Plenário ou quando recaírem em feriados, dias santos e recessos, casos em que serão transferidas para o primeiro dia útil subsequente. (Incluído pela Emenda nº 030 de 2026)
+**§ 1º** - As reuniões ordinárias serão realizadas duas vezes por mês nos dias 15 e 30 de cada mês e serão transferidas para o primeiro dia útil subsequente, quando recaírem em sábados, domingos ou feriados. As reuniões ordinárias serão realizadas às segundas-feiras, com início às 19h00min, salvo em situações extraordinárias, com a devida autorização do Plenário, ou quando as segundas-feiras caírem em feriados, dias santos ou recessos, quando serão transferidas para o primeiro dia útil subsequente. As reuniões ordinárias serão realizadas às quartas-feiras, com início às 19h, salvo em situações extraordinárias, com a devida autorização do Plenário, e quando as quartas-feiras caírem em feriados, dias santos ou recessos, as sessões serão transferidas para o primeiro dia útil subsequente. (Incluído pela Emenda nº 025, de 2023) As reuniões ordinárias serão realizadas às segundas-feiras, às 19h, exceto em situações extraordinárias autorizadas pelo Plenário ou quando recaírem em feriados, dias santos e recessos, casos em que serão transferidas para o primeiro dia útil subsequente. (Incluído pela Emenda nº 030 de 2026)
 
 **§ 2º** - A Câmara se reunirá em sessões ordinárias, extraordinárias ou solenes, conforme dispuser o seu Regimento Interno.
 
@@ -1237,7 +1237,7 @@ II – os requisitos para a investidura;
 
 III – as peculiaridades dos cargos;
 
-IV – o pagamento de vencimentos, vantagens e demais parcelas que compõem a remuneração do funcionalismo público municipal, dos ativos, inativos e pensionistas da administração direta e indireta, autárquica e fundacional, dar- se-á em parcela única até o 5º (quinto) dia útil do mês subsequente ao que se referir. (Incluído pela Emenda nº 001, de 2019)
+IV – o pagamento de vencimentos, vantagens e demais parcelas que compõem a remuneração do funcionalismo público municipal, dos ativos, inativos e pensionistas da administração direta e indireta, autárquica e fundacional, dar-se-á em parcela única até o 5º (quinto) dia útil do mês subsequente ao que se referir. (Incluído pela Emenda nº 001, de 2019)
 
 **§ 2º** - Aplicam-se aos servidores, ocupantes de cargo público o disposto no artigo 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII, XXX da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo exigir.
 
@@ -1731,7 +1731,7 @@ Parágrafo Único – A concessão de qualquer vantagem ou aumento de remuneraç
 
 ##### SEÇÃO I DISPOSIÇÕES GERAIS
 
-**Art. 145** – O Governo Municipal manterá processo permanente de planejamento, visando a promover o desenvolvimento do Município, o bem- estar da população e a melhoria da prestação dos serviços públicos municipais.
+**Art. 145** – O Governo Municipal manterá processo permanente de planejamento, visando a promover o desenvolvimento do Município, o bem-estar da população e a melhoria da prestação dos serviços públicos municipais.
 
 Parágrafo Único – O desenvolvimento do Município terá por objetivo a realização plena de seu potencial econômico e a redução da desigualdade social no acesso aos bens e serviços, respeitadas as vocações, as peculiaridades e a cultura local, preservando-se o patrimônio ambiental, natural e construído.
 
@@ -2371,7 +2371,7 @@ IX – supervisão educacional em todos os níveis e modalidades de ensino nas e
 
 **Art. 210** A – O vencimento inicial das carreiras dos profissionais do Magistério da Educação Básica Municipal sofrerá reajustes anuais, obrigatórios e consecutivos, de acordo com o aumento do repasse efetuado pelo Governo Federal para o FUNDEB, calculado dos meses de fevereiro do ano anterior até janeiro do ano em que ocorrer o aumento, até que se atinja o valor integral do Piso Salarial Profissional Nacional dos Profissionais do Magistério Público da Educação Básica, previsto no Inciso VIII do caput do Art. 206 da Constituição da República Federativa do Brasil.
 
-**§ 1º** - Considera-se como jornada de trabalho, para fins de percepção integral do Piso Salarial a que se refere o caput, a jornada de 24 (vinte e quatro) horas- aula semanais.
+**§ 1º** - Considera-se como jornada de trabalho, para fins de percepção integral do Piso Salarial a que se refere o caput, a jornada de 24 (vinte e quatro) horas-aula semanais.
 
 **§ 2º** - Serão reajustadas na mesma periodicidade e no mesmo percentual adotados para a atualização do Piso Salarial a que se refere o caput, os valores das carreiras de Professor de Educação Básica, Supervisor e Coordenador Pedagógico, Auxiliar de Secretaria, Secretário Escolar, Auxiliar de Serviços Escolares, Fonoaudiólogo, Psicólogo, Assistente Social, Cuidador e Professor Mediador do Conhecimento. (Incluído pela Emenda nº 020, de 2018)
 
@@ -2465,7 +2465,7 @@ Parágrafo Único – Fundado nos princípios da dignidade humana e da paternida
 
 Parágrafo Único – Serão proporcionadas aos interessados todas as facilidades para a celebração do casamento.
 
-**Art. 225** – É dever da família, da sociedade e do Poder Público, o fiel cumprimento do Estatuto da Criança e do Adolescente, assegurando à criança e ao adolescente, com absoluta prioridade, o direto à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá- los a salvo de toda a forma de negligência, discriminação, exploração, violência, crueldade e opressão.
+**Art. 225** – É dever da família, da sociedade e do Poder Público, o fiel cumprimento do Estatuto da Criança e do Adolescente, assegurando à criança e ao adolescente, com absoluta prioridade, o direto à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, além de colocá-los a salvo de toda a forma de negligência, discriminação, exploração, violência, crueldade e opressão.
 
 Parágrafo Único - A garantia de absoluta prioridade compreende:
 

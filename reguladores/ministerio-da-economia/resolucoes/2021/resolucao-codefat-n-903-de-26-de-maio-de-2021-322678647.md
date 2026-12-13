@@ -21,7 +21,7 @@ Revoga expressamente Resoluções do CODEFAT cuja eficácia ou validade encontra
 
 O Conselho Deliberativo do Fundo de Amparo ao Trabalhador - CODEFAT, no uso das atribuições que lhe confere o inciso XVII do art. 19 da Lei nº 7.998, de 11 de janeiro de 1990; e tendo em vista o disposto no Decreto nº 10.139, de 28 de novembro de 2019, que dispõe sobre a revisão e a consolidação dos atos normativos inferiores a decreto, resolve:
 
-**Art. 1º** Revogar expressamente Resoluções do CODEFAT cuja eficácia ou validade encontram- se prejudicadas, por terem se exaurido no tempo, nos termos do Decreto nº 10.139, de 28 de novembro de 2019.
+**Art. 1º** Revogar expressamente Resoluções do CODEFAT cuja eficácia ou validade encontram-se prejudicadas, por terem se exaurido no tempo, nos termos do Decreto nº 10.139, de 28 de novembro de 2019.
 
 **Art. 2º** Ficam expressamente revogadas as seguintes Resoluções:
 

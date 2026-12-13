@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saobentodotrairi.rn.leg.br/norma/8"
 fonte_texto: "https://sapl.saobentodotrairi.rn.leg.br/media/sapl/public/normajuridica/2026/8/lei_no_305-2026_-_dispoe_sobre_o_valor_do_salario_minimo_a_vigorar_no_municipio_de_sao_bento_do_trairi_a_partir_de_1o_de_janeiro_.pdf"
 sha256_fonte: "c7da7e773dacf61d56552b0c7f07b9d20e4f858b4592298a82aed22a3a290bb0"
-sha256_texto: "86730ec1187e2c033793913989f0df035e6840dd447a12cc5a03b76d9a35a694"
+sha256_texto: "f223527f4b3d731f174b114e9f9f9f386e54f09c622a8d686a3c92530d3a4cf7"
 baixado_em: "2026-10-16"
 ---
 
@@ -41,7 +41,7 @@ Art. 6ºÉ vedada a utilização do salário mínimo como base de cálculo para 
 
 Art. 7ºAs despesas decorrentes desta Lei correrão por conta das doações orçamentárias próprias, complementadas se necessário.
 
-Art. 8ºEsta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de janeiro de 2026, revogando- se as disposições em contrário.
+Art. 8ºEsta Lei entra em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de janeiro de 2026, revogando-se as disposições em contrário.
 
 Gabinete do Prefeito Municipal de São Bento do Trairi/RN, em 04 de Fevereiro de 2026.
 

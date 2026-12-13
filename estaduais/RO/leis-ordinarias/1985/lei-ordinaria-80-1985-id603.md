@@ -51,7 +51,7 @@ r GOVERNADORIA "^
 
 **Art. 39** - Para os casos de Raiva dos
 
-animais herbívoros, Febre Aftosa, Tuberculose e Brucelose, identifi cados os focos, cabe ao órgão do Governo responsável pela Defesa Sa nitãria Animal, o seu controle até a sua extinção.
+animais herbívoros, Febre Aftosa, Tuberculose e Brucelose, identificados os focos, cabe ao órgão do Governo responsável pela Defesa Sa nitãria Animal, o seu controle até a sua extinção.
 
 **Parágrafo único** - Todo proprietário que tiver em seu poder animais suscetíveis e se omitir de comunicar ao órgão competente de Defesa Sanitária Animal, a ocorrência de focos destas enfermidades, responderá na forma capitulada na legislação pe nal.
 
@@ -83,13 +83,13 @@ r GOVERNADORIA "^
 
 **§ 29** - 0 Certificado de Vacinação contra Brucelose poderá ser substituído, no caso de animais adultos (fêmeas), por atestado negativo do exame laboratorial desta enfermidade.
 
-**§ 39** - 0 produtor apresentará o Certifi cado de Vacinação contra Raiva, emitido pelo órgão e/ou autoridade sanitária, responsável pela área onde está localizada a sua proprie dade .
+**§ 39** - 0 produtor apresentará o Certificado de Vacinação contra Raiva, emitido pelo órgão e/ou autoridade sanitária, responsável pela área onde está localizada a sua proprie dade .
 
 **§ 49** - Os animais destinados â exploração leiteira deverão apresentar resultados negativos ã prova intradérmi ca para diagnostico de Tuberculose.
 
 **Art. 89** - Os estabelecimentos que aba tem animais ficam obrigados a exigir dos proprietários destes o Cer tificado de Vacinação contra a Febre Aftosa.
 
-**Art. 99** - As usinas e postos de benefi ciamento de leite ficam obrigados a exigir de seus fornecedores:
+**Art. 99** - As usinas e postos de beneficiamento de leite ficam obrigados a exigir de seus fornecedores:
 
 0 Certificado válido de vaci nação contra a Febre Aftosa;
 

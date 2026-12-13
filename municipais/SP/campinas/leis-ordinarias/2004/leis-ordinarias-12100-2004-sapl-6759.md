@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VERADOR PAULO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6759"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6759/6759_texto_integral.pdf"
 sha256_fonte: "e7a1984e9b69e4c41e3c5b36ca6ef8b10b1215f7bb76c8a2220d540ec2133fa3"
-sha256_texto: "33ab0217c959f5303c04b9500b198a20004aea5b43a4e325f2c49c0906bcbbc5"
+sha256_texto: "6068275e6ade8f73c8c669d73b6b9c007b50998a57b9ef70e1563634f28d2718"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº 12.100 DE 01 DE OUTUBRO DE 2004 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MU
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica declarado órgão de Utilidade Pública Municipal o Instituto Jerusalém do Brasil.
+**Art. 1º** - Fica declarado órgão de Utilidade Pública Municipal o Instituto Jerusalém do Brasil.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 01 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3761 Autoria: Vereador Paulo Bufalo.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 01 de outubro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3761 Autoria: Vereador Paulo Bufalo.

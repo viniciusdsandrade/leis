@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA. P. B
 
-LEI N° 475, DE 4 DE MAIO DE 1950. Concede pensão a D. A11 ne Cunha Bezerra Cavalcanti e aos filhos do Dr. Odon Bezer- ra Cavalcanti.
+LEI N° 475, DE 4 DE MAIO DE 1950. Concede pensão a D. A11 ne Cunha Bezerra Cavalcanti e aos filhos do Dr. Odon Bezerra Cavalcanti.
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Artigo 18 - Fica concedida a D. Aline Cunha Bezerra Ca valcanti, viúva por falecimento do Dr. Odon Bezerra Cavalcanti, e aos seus filhos menores, a pensão mensal de C$ 2.000,00 (Dois mil cruzei - ros). Artigo 28 - A pensão mencionada no artigo 18 será paga à viuva do referido Dr. Odon Bezerra Cavalcanti e será distribuída da maneira seguinte: @ 1.000,00 (M11 cruzeiros), para a viuva e ($ ...... 1.000,00 (Mil cruzeiros) para os filhos do casal, divididos em partes iguais.
 

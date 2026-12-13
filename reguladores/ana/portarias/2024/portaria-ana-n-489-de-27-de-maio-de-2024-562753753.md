@@ -187,7 +187,7 @@ Prazo estimado: julho/2024;
 
 b) Registro e sistematização das marcas de cheia; e
 
-UORGs envolvidas: SGH (líder)  Instituições envolvidas: SGB.
+UORGs envolvidas: SGH (líder) • Instituições envolvidas: SGB.
 
 Produto: relatório e banco de dados caracterizando as marcas de cheia próximas às estações fluviométricas e, como segunda prioridade, em áreas urbanas selecionadas:
 

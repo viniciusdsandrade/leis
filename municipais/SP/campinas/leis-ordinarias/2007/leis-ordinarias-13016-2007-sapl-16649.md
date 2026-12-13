@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/16649"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/16649/16649_texto_integral.pdf"
 sha256_fonte: "0a350ac75f7c80e65d70c6761e8ca63cc819e1291a17780b836636e8e80851a5"
-sha256_texto: "8e4188e9686856752808454335ff9ae585931955126f7557d334db2df3d6a358"
+sha256_texto: "c66a7e6379b5507384196f6a2a541bdf0fac2e0cf8be0453a8104dfdd63bf8ce"
 baixado_em: "2026-10-22"
 ---
 
@@ -83,9 +83,11 @@ III - a exigibilidade imediata da totalidade do crédito confessado e ainda não
 
 I - em parcela única, com vencimento até 30 (trinta) dias da adesão, com dedução de 100% da multa se for moratória ou de 50% se a multa for punitiva, e de 100% dos juros moratórios, para ambos os casos;
 
-II - em até 03 (três) parcelas mensais e sucessivas, com dedução de 80% da multa, se for moratória ou de 40%, se a multa for punitiva, e dedução de 80% dos juros moratórios, para
+II - em até 03 (três) parcelas mensais e sucessivas, com dedução de 80% da multa, se for moratória ou de 40%, se a multa for punitiva, e dedução de 80% dos juros moratórios, para ambos os casos;
 
-III - em até 06 (seis) parcelas mensais e sucessivas, com dedução de 70% da multa se for moratória ou de 30% se a multa for punitiva, e dedução de 80% dos juros moratórios, para IV - em até 09 (nove) parcelas mensais e sucessivas, com dedução de 60% da multa se for moratória ou de 15% se a multa for punitiva e dedução de 70% dos juros moratórios, para
+III - em até 06 (seis) parcelas mensais e sucessivas, com dedução de 70% da multa se for moratória ou de 30% se a multa for punitiva, e dedução de 80% dos juros moratórios, para ambos os casos;
+
+IV - em até 09 (nove) parcelas mensais e sucessivas, com dedução de 60% da multa se for moratória ou de 15% se a multa for punitiva e dedução de 70% dos juros moratórios, para ambos os casos;
 
 V - em até 12 (doze) parcelas mensais e sucessivas, com dedução de 50% da multa se for moratória e de 60% dos juros moratórios;
 

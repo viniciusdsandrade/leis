@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para ocorrer às despesas com a execução da presente Lei, no exercício en curso, fica, igualnente, o Govêr no do Estado autorizado a abrir o crédito especial necessário.
 
-**Art. 30** - Figurará nos futuros orçamentos do Estado, a partir do próxino exercício, as despesas provenientes da eleva- ção da subvenção constante da presente Lei.
+**Art. 30** - Figurará nos futuros orçamentos do Estado, a partir do próxino exercício, as despesas provenientes da elevação da subvenção constante da presente Lei.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba), em João Pessoa, 27 de lovembro de 1963; 758 da Proclamação da República.
 

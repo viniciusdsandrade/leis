@@ -51,9 +51,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 CONTRIBUIÇÃO PENSIONISTA MILITAR 12180531 A 0257 456.414,12 - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013975011 e o código CRC AEFC2781.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013975011 e o código CRC AEFC2781.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.337943/2020-40 SEI nº 0013975011
 

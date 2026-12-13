@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - Fica o Govêrno do Estado autorizado a construir em cada estação, além do prédio do Hotel, estabelecimentos para Colônias de Férias, consultório médico, auditório para conferên - cias, balneários para estações de cura, apartamentos populares.
 
-**Art. 39** - Os lucros decorrentes da exploração da fon + • hidro-mineral reverterão em benefício do seu equipamento, inclu- sive a parte desportiva, social e científica.
+**Art. 39** - Os lucros decorrentes da exploração da fon + • hidro-mineral reverterão em benefício do seu equipamento, inclusive a parte desportiva, social e científica.
 
 **Art. 48** - .... (VETADO)
 

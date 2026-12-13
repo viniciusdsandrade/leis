@@ -111,7 +111,7 @@ IV - os demais servidores em efetivo exercício na escola.
 
 § Io Para organizar e dirigir o pleito eleitoral será constituída uma Comissão Eleitoral com pelo menos um representante de cada segmento existente na Unidade Escolar, eleito em Assembléia Geral da Escola, amplamente convocada.
 
-§ 2o A eleição realizar-se-á na segunda quinzena do mês de maio e a posse dos eleitos dar- se-á no prazo de 15 (quinze) dias a contar da publicação do resultado da eleição.
+§ 2o A eleição realizar-se-á na segunda quinzena do mês de maio e a posse dos eleitos dar-se-á no prazo de 15 (quinze) dias a contar da publicação do resultado da eleição.
 
 § 3o Os membros da Comissão Eleitoral não poderão a concorrer ao pleito.
 
@@ -133,7 +133,7 @@ Art. T Cada Conselho Escolar terá o seu Regimento próprio, aprovado por seus m
 
 **Art. 10.** A eleição dos representantes dos segmentos da comunidade escolar que integrarão o Conselho Escolar, bem como, de seus suplentes, realizar-se-á na respectiva unidade escolar, por votação direta e secreta, em voto uninominal, na mesma data, observado o disposto no Regimento Interno do Conselho e o estabelecido nesta Lei.
 
-**Art. 11.** A inclusão dos membros que poderão participar das eleições para conselheiro dar- se-áno ato de matrícula do aluno, na composição do quadro de funcionários da escola e na associação da comunidade local.
+**Art. 11.** A inclusão dos membros que poderão participar das eleições para conselheiro dar-se-áno ato de matrícula do aluno, na composição do quadro de funcionários da escola e na associação da comunidade local.
 
 **Art. 12.** A exclusão dos membros conselheiros eleitos dar-se-á com a saída do aluno da escola, por transferência de professores ou funcionários e/ou em caso de infração funcional na associação da comunidade local.
 

@@ -15,10 +15,10 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL de 19619R RESOLUÇÃO n. 245 de 06 de Novembro CONCEDE LICENÇA A DEPUTADO PARA AU- SENTAR-SE DO PAÍS.
+ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL de 19619R RESOLUÇÃO n. 245 de 06 de Novembro CONCEDE LICENÇA A DEPUTADO PARA AUSENTAR-SE DO PAÍS.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
 **Art. 19** - Fica concedida ao Deputado Nelson Cos ta licença para ausentar-se do Pais em missão cultural, durante o perío do de 12 de outubro a 25 de novembro, de acordo com o ítem I, do artigo 78 combinado com o art. 85, da Resolução nº 237, de 15 de Junho de 1971.
 
-Art. 2? - Esta Resolução entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. SAIA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ESTA DUAL, em Maceió, 06 de Novembro de 1972. ARBOS. Presidente Publicado na Secretaria da Assembléia Legisla- tiva Estadual, em Maceió, 06 de novembro de 1 972. MSS
+Art. 2? - Esta Resolução entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. SAIA DAS SESSÕES DA ASSEMBLÉIA LEGISIATIVA ESTA DUAL, em Maceió, 06 de Novembro de 1972. ARBOS. Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 06 de novembro de 1 972. MSS

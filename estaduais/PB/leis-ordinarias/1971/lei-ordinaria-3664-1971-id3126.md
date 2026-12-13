@@ -29,7 +29,7 @@ a) - a revenda de: Insunos destinados à agricultura; máquinas e implementos ag
 
 b) - a prestação de serviços de mecanização agrícola e engenharia rural;
 
-c) - a armazenagem e a comercialização de produtos a gro-pecuários, inclusive prestando assistência às Cooperativas, no sentido de proporcionar in- centivos e condições para a coleta, padroniza - ção, transporte, classificação, embalagem e in- formações de mercado de produtos agrícolas re - gionais.
+c) - a armazenagem e a comercialização de produtos a gro-pecuários, inclusive prestando assistência às Cooperativas, no sentido de proporcionar incentivos e condições para a coleta, padroniza - ção, transporte, classificação, embalagem e informações de mercado de produtos agrícolas re - gionais.
 
 **Art. 39** - A CIDAGRO terá o capital inicial de Cr$ ..
 
@@ -41,21 +41,21 @@ c) - a armazenagem e a comercialização de produtos a gro-pecuários, inclusive
 
 **§ 20** - E defeso ao Estado vender ou transferir, sem autorização expressa da Assembléia Legislativa as ações que subscre ver do capital da CIDAGRO.
 
-**§ 3º** - Nos atos constitutivos e nas assembléias ge- rais da sociedade, o Estado será representado pelo Secretário da A- gricultura, Indústria e Comércio.
+**§ 3º** - Nos atos constitutivos e nas assembléias gerais da sociedade, o Estado será representado pelo Secretário da A- gricultura, Indústria e Comércio.
 
-**Art. 49** - A participação inicial do Estado no capi- tal da Sociedade será constituída:
+**Art. 49** - A participação inicial do Estado no capital da Sociedade será constituída:
 
 a) - de recursos orçamentários;
 
 b) - de máquinas e implementos agrícolas utilizados pela SAIC;
 
-c) - do acervo de bens do serviço de contrôle e re- venda de material agro-pecuário (COMAP);
+c) - do acervo de bens do serviço de contrôle e revenda de material agro-pecuário (COMAP);
 
-d) - de armazéns e silos utilizados pela SAIC, e ou tros imóveis a ela vinculadas, que, por Decre- to do Poder Executivo, sejam considerados ne - cessários ao funcionamento da companhia. Parágrafo Unico - A incorporação a patrimônio d a sociedade, dos recursos e bens discriminados neste artigo, poderá ser feita de uma só vez ou progressivamente, de acôrdo com as dispo nibilidades financeiras do Estado e na medida de sua conveniência.
+d) - de armazéns e silos utilizados pela SAIC, e ou tros imóveis a ela vinculadas, que, por Decreto do Poder Executivo, sejam considerados ne - cessários ao funcionamento da companhia. Parágrafo Unico - A incorporação a patrimônio d a sociedade, dos recursos e bens discriminados neste artigo, poderá ser feita de uma só vez ou progressivamente, de acôrdo com as dispo nibilidades financeiras do Estado e na medida de sua conveniência.
 
 **Art. 5º** - Fica o Poder Executivo autorizado:
 
-a) - a elaborar os estatutos da empresa, com obser- vância do disposto nesta lei e na competente legislação federal;
+a) - a elaborar os estatutos da empresa, com observância do disposto nesta lei e na competente legislação federal;
 
 b) - a subscrever, sempre que necessário, as ações correspondentes a aumentos do capital social , obedecidas as exigências da legislação em vi - gor;
 
@@ -63,23 +63,23 @@ c) - a abrir, neste e nos futuros exercícios,
 
 - 3 - créditos necessários à integralização das a - ções subscritas pelo Estado;
 
-d) - a reogarnizar a Secretaria da Agricultura, In dústria e Comércio (SAIC), em função das modi ficações estruturais introduzidas por esta lei, mediante criação ou transformação de ór- gão e serviços, inclusive promovendo a extin- ção daqueles que desempenham atividades in - cluidas na competência da CIDAGRO.
+d) - a reogarnizar a Secretaria da Agricultura, In dústria e Comércio (SAIC), em função das modi ficações estruturais introduzidas por esta lei, mediante criação ou transformação de órgão e serviços, inclusive promovendo a extinção daqueles que desempenham atividades in - cluidas na competência da CIDAGRO.
 
 **Art. 69** - A Diretoria da CIDAGRO com atribuições fixadas nos respectivos estatutos, será constituida de três mem - bros, eleitos em Assembléia Geral, com mandato de três anos, permi tida a reeleição. Parágrafo Unico - Os membros da diretoria daCIAGO trabalharão em regime de tempo integral, ressalvado o exercício do Magistério.
 
 **Art. 7º** - 0 sistema de remuneração dos empregados da sociedade, bem como os honorários da Diretoria serão propostos pelo representante do Estado, nas assembléias gerais da empresa, de pois de aprovados pelo Governador do Estado.
 
-**Art. 82** - Os servidores dos órgãos ou serviços ex- tintos, nos termos do artigo 52, letra "¿", desta lei, poderão ser aproveitados nos quairos da sociedade, de acordo com a respectiva habilitação e se satisfizerem as condições estabelecidas para ad - missão do pessoal contratado sob o regime da CLT. Parágrafo Unico - Os servidores da SAIC, requisita dos nos têrmos dêste artigo, serão postos à disposição da socieda- de por prazo certo, com ônus ou sem ônus para a administração cen- tralizaúa, a critério do Governador do Estado.
+**Art. 82** - Os servidores dos órgãos ou serviços extintos, nos termos do artigo 52, letra "¿", desta lei, poderão ser aproveitados nos quairos da sociedade, de acordo com a respectiva habilitação e se satisfizerem as condições estabelecidas para ad - missão do pessoal contratado sob o regime da CLT. Parágrafo Unico - Os servidores da SAIC, requisita dos nos têrmos dêste artigo, serão postos à disposição da sociedade por prazo certo, com ônus ou sem ônus para a administração cen- tralizaúa, a critério do Governador do Estado.
 
-**Art. 99** - A assembléia geral da sociedade sòmente poderá atribuir gratificação a diretores e empregados, nos exercí- cios em que os lucros operacionais líquidos forem superiores a 10 (dez por cento) do capital social integralizado.
+**Art. 99** - A assembléia geral da sociedade sòmente poderá atribuir gratificação a diretores e empregados, nos exercícios em que os lucros operacionais líquidos forem superiores a 10 (dez por cento) do capital social integralizado.
 
-**Art. 10** - A sociedade é declarada de utilidade pú- blica e gozará dos favores de desapropriação por utilidade públi - ca, na forma da lei.
+**Art. 10** - A sociedade é declarada de utilidade pública e gozará dos favores de desapropriação por utilidade públi - ca, na forma da lei.
 
 **§ 1º** - Por decreto do Poder Executivo, poderão ser
 
-- 4 - concedidas isenções de tributos estaduais incidentes sôbre os atos constitutivos ou modificativos da sociedade, bem como sôbre suas re ceitas, serviços, bens, direitos e operações comerciais, respeita- das as restrições estabelecidas pela Legislação Federal pertinen - te •
+- 4 - concedidas isenções de tributos estaduais incidentes sôbre os atos constitutivos ou modificativos da sociedade, bem como sôbre suas re ceitas, serviços, bens, direitos e operações comerciais, respeitadas as restrições estabelecidas pela Legislação Federal pertinen - te •
 
-**§ 2º** - As custas e emolumentos de qualquer nature- za a que estiver sujeita a sociedade, em qualquer repartição do Es tado, inclusive as subordinadas ao Poder Judiciário, serão pagos com a redução de 50% (cinquenta por cento).
+**§ 2º** - As custas e emolumentos de qualquer natureza a que estiver sujeita a sociedade, em qualquer repartição do Es tado, inclusive as subordinadas ao Poder Judiciário, serão pagos com a redução de 50% (cinquenta por cento).
 
 **§ 3º** - As isenções concedidas com fundamento no § 1º dêste artigo não poderão ultrapassar prazo superior a cinco (5) anos, contados da constituição da sociedade.
 

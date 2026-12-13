@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/2394"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/2394/2394_texto_integral.pdf"
 sha256_fonte: "04495f4dba35213bc163206f78feab13bb028b72349836b37b0282f9c75388d4"
-sha256_texto: "c93d24695f6bc8161afcfdf481ad9f45917d5de5eb74b56ee3368270f5d85a91"
+sha256_texto: "8d23d3b510267c9935c2a52e6972336e672b623e66664dd75d2a3cb8b10b8323"
 baixado_em: "2026-10-22"
 ---
 
@@ -109,7 +109,7 @@ III – articular, compatibilizar, fiscalizar e apoiar a atuação das entidades
 
 I – prioridade para programas e projetos habitacionais que contemplem a melhoria da qualidade de vida da população de menor renda e que contribuam para a geração de empregos;
 
-II – integração dos projetos habitacionais com os investimentos em saneamento, infra- estrutura urbana e equipamentos urbanos relacionados à habitação;
+II – integração dos projetos habitacionais com os investimentos em saneamento, infra-estrutura urbana e equipamentos urbanos relacionados à habitação;
 
 III – implantação de políticas de acesso à terra urbana, necessárias aos programas habitacionais, de acordo com o pleno desenvolvimento das funções sociais da cidade e da propriedade;
 

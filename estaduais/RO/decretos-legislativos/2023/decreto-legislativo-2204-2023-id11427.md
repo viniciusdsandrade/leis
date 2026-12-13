@@ -29,11 +29,11 @@ Presidente -ALE/RO ASSEMBLETA LEGISLATIVA DE RONDONIA Av. Farquar n° 2562, Bair
 
 DO-e-ALE/RO ANO XII - N° 94 31/05/2023 DEPARTAMENTO LEGISLATIVO ATO N° 004/2023-MD/ALE Decreta luto oficial na Assembleia Legislativa, pelo período de 3 (três) dias, em memória do Pastor Joel Holder.
 
-A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, no uso suas atri- buições legais e regimentais, RESOLVE:
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, no uso suas atribuições legais e regimentais, RESOLVE:
 
 **Art. 1°** Fica decretado luto oficial, no âmbito da Assembleia Legislativa, pelo período de 3 (três) dias, em memória do Pastor Joel Holder.
 
-**Parágrafo único.** A bandeira da Assembleia Legislativa será hasteada a meio mastro enquanto durar o pe- ríodo do luto.
+**Parágrafo único.** A bandeira da Assembleia Legislativa será hasteada a meio mastro enquanto durar o período do luto.
 
 **Art. 2°** Ficam proibidas celebrações, comemorações ou festividades, no âmbito da Assembleia Legislativa, enquanto durar o luto oficial previsto no artigo 1° deste Ato.
 
@@ -49,7 +49,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao time de futebol PORTO VELHO ESPORTE CLU- BE, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao time de futebol PORTO VELHO ESPORTE CLUBE, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

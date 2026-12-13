@@ -93,4 +93,4 @@ Art 11. Todos têm direito a receber informações de seu interesse particular c
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 22 de dezembro de 2004; 116° da Proclamação da República.
 
-) ~~s~s~1o~~ul­ Governador
+) ~~s~s~1o~~ul- Governador

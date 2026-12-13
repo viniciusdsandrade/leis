@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12769"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12769/12769_texto_integral.pdf"
 sha256_fonte: "e8a455470ed0ae0d301cd6183dc0342783f3af66e0c0e56e2d582282b18bdfce"
-sha256_texto: "bcf7432e7377b7d7cf6797f1fcf6a2fa989e6fef5266bc954163451397cb71eb"
+sha256_texto: "a77e79dbf6460facb0bc167c55fdc1ebddf56fb2fb9bed8a3bff9d861f8f0bd6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PAULO DEL ÁLAMO JÚNIOR UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Antigo 1º ­ Fica denominada "Rua Paulo DeI Álamo Júnior", a Rua 7 do Bosque de Barão Geraldo, com inicio na Rua 3 e término na Rua 1 (um) do mesmo loteamento.
+Antigo 1º - Fica denominada "Rua Paulo DeI Álamo Júnior", a Rua 7 do Bosque de Barão Geraldo, com inicio na Rua 3 e término na Rua 1 (um) do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 18 de junho de 1990
 

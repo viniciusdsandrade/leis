@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2.945 , de 29 de nover o de 19 62 Autoriza o Govêr no do Estado a conceder pensão a De Ana Babelo Pessoa da Cos- ta, viúva do ex-funcionario a- posentado, Pedro Lopes Pessoa da Custa.
+LEI N.° 2.945 , de 29 de nover o de 19 62 Autoriza o Govêr no do Estado a conceder pensão a De Ana Babelo Pessoa da Costa, viúva do ex-funcionario aposentado, Pedro Lopes Pessoa da Custa.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 0º** - Para o atendinento da despesa prevista no artigo anterior, fica igmlnente, o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário.
 
-**Art. 3º** - Esta Lei entrará en vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, en João Pessoa, 29 de de 1962; 74º da Froclanação do Republica. novenize
+**Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, en João Pessoa, 29 de de 1962; 74º da Froclanação do Republica. novenize
 
 PUBLICAD Di. - / 12.62
 

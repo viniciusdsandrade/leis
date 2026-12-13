@@ -179,6 +179,6 @@ e, transferirá aos
 
 , em João Pessoa PAL ÁCIO DO GOV ERN O DO ESTA DO DA PAR AÍBA blica. (PB), 29 de dezembro de 1994, 106~ da Proclamação da Repú
 
-~-:..::­ CÍCE RO DE LU'l..~L'l.iy~u...: Governador do,'t!ílado
+~-:..::- CÍCE RO DE LU'l..~L'l.iy~u...: Governador do,'t!ílado
 
 OS EM SUPLEMENTO OBS: OS ANEXOS A ESTA LEI SER!.O PUBLICAD DESTA EDIÇ.ltO. PROJ1.00C Pag. 7f7

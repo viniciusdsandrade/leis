@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Autor DEp. 19ebras D.O. n° 186 de 10/10/221/8 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 4.393, DE 3 DE OUTUBRO DE 2018. Dispõe sobre a permissão para os deficien- tes físicos utilizarem automóvel adaptado, para prestarem a prova prática exigida pelo DETRAN/RO, na obtenção da CNH e dá outras providências.
+LEI N° 4.393, DE 3 DE OUTUBRO DE 2018. Dispõe sobre a permissão para os deficientes físicos utilizarem automóvel adaptado, para prestarem a prova prática exigida pelo DETRAN/RO, na obtenção da CNH e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

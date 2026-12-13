@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.448, , de 13 de dezembro de 1966 Dispoe sobre a,extinçao do Depa] tamento dos Serviços Eletricos da Capital (DSEC), autoriza a transierencia do seu acervo a SOCIEDADE ANONIMA DE ELETRIFICA- ÇÃO DA PARAÍBA (SAEI,PA) e dá outras pro- vidências.
+LEI N.° 3.448, , de 13 de dezembro de 1966 Dispoe sobre a,extinçao do Depa] tamento dos Serviços Eletricos da Capital (DSEC), autoriza a transierencia do seu acervo a SOCIEDADE ANONIMA DE ELETRIFICAÇÃO DA PARAÍBA (SAEI,PA) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica extinto o Departamento dos Serviços E- létricos da Capital (DSEC), entidade autárquica criada pela Lei n° 625, de 28 de novembro de 1951, subordinada à Secretaria de Viação e Obras Públicas. Art, 29 - O acêrvo do Departamento dos Serviços E- létricos da Capital (DSEC), será transferido à SOCIEDADE ANONIMA DE ELETRIFICA ÇÃO DA PARAÍBA (SAFIPA), mediante a subscrição, pelo Estado, de ações ordiná- rias da mesma Companhia, em valor correspondente ao da sua avaliação.
+**Art. 1º** - Fica extinto o Departamento dos Serviços E- létricos da Capital (DSEC), entidade autárquica criada pela Lei n° 625, de 28 de novembro de 1951, subordinada à Secretaria de Viação e Obras Públicas. Art, 29 - O acêrvo do Departamento dos Serviços E- létricos da Capital (DSEC), será transferido à SOCIEDADE ANONIMA DE ELETRIFICA ÇÃO DA PARAÍBA (SAFIPA), mediante a subscrição, pelo Estado, de ações ordinárias da mesma Companhia, em valor correspondente ao da sua avaliação.
 
 **Art. 30** - O inventário e a avaliação dos bens gerão procedidos por uma Comissão composta de un representante do Consêlho Estadual de Aguas e Energia Elétrica (CEAFE), que a presidirá, um representante do DSEC, ambos de livre escolha do Chefe do Executivo, e outro indicado pela SAFLPA, po dendo ainda participar da mesna um representante do Ministério das Minas e Energia.
 
-**Art. 4º** - O valor da avaliação prevista no artigo an- terior servirá de base a proposta de aumento de capital da SAFLPA, procedendo- se no demais, de conformidade com o disposto na Lei das Sociedades por Ações.
+**Art. 4º** - O valor da avaliação prevista no artigo anterior servirá de base a proposta de aumento de capital da SAFLPA, procedendo-se no demais, de conformidade com o disposto na Lei das Sociedades por Ações.
 
 ORCIAL CADO NO D. DESTA DAT
 
@@ -39,7 +39,7 @@ En/E1 -12
 
 **§ 18** - Optando pela condição de servidor autárquico caberá à SAFIPA exclusivamente o pagamento dos seus vencimentos.
 
-**§ 2º** - Optando pelo regime da CLI os servidores terão direito à contagen de tempo do serviço autárquico anterior, até o máximo de cinco (5) anos, para o efeito de estabilidade e indenização, no caso de des- pedida.
+**§ 2º** - Optando pelo regime da CLI os servidores terão direito à contagen de tempo do serviço autárquico anterior, até o máximo de cinco (5) anos, para o efeito de estabilidade e indenização, no caso de despedida.
 
 **§ 32** - A qualquer tempo a SAELPA poderá devolver ao serviço público estadual o servidor que optar pelo regime autarquico.
 
@@ -47,6 +47,6 @@ En/E1 -12
 
 **Art. 78** - A SAEIPA será sucessora das obrigações do DSEC para con o pessoal por êste admitido sob o regime da Legislação do Traba lho e que passar a prestar-lhe serviços na forna prevista na presente lei.
 
-**Art. 88** - O regime disciplinar do pessoal, que optar pela condição autárquica será o da legislação estadual, sendo a SAELPA delega- da da Secretaria de Viação e Obras Públicas.
+**Art. 88** - O regime disciplinar do pessoal, que optar pela condição autárquica será o da legislação estadual, sendo a SAELPA delegada da Secretaria de Viação e Obras Públicas.
 
 **Art. 92** - Esta Lei entrará en vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba/ em João Pessoa, 13 do dezembro de 1966; ano 738 da Proclamação da República. va

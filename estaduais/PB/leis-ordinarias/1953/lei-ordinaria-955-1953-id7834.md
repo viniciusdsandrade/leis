@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 53. IF1 N. 955, de 12 de novembro Concede pensão a Eulina de Farias Raros, viuva do servi dor Heronides da Silva Ramos.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin- te Lei :
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica concedida a Fulina de Farias Ramos , viúva do servidor Heronides da Silva Ramos, uma pensão de valor 1- gual a diferença entre a importância da pensão deixada pelo extin- to no l'ontepio, e a média dos vencimentos que percebia no último exercício.
+**Art. 19** - Fica concedida a Fulina de Farias Ramos , viúva do servidor Heronides da Silva Ramos, uma pensão de valor 1- gual a diferença entre a importância da pensão deixada pelo extinto no l'ontepio, e a média dos vencimentos que percebia no último exercício.
 
 **Parágrafo único** - A referida pensão entrará em vi - gor a partir da data do faleci: ento do extinto.
 

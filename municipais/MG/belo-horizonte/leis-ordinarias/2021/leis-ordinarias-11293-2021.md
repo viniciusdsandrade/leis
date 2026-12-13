@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11293-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11293/2021"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689994ddc0189b1b6d2a80084"
 sha256_fonte: "e459d2dc631dc4614fd5a45e2b51c92f6009d0d7d3c48f0b7a1cdf8416ec319c"
-sha256_texto: "dc05feb789784da5e497e2d35a6a73feddcfd767f07f0716c5a933a0c6e62467"
+sha256_texto: "c108ee9216385b4a9ecf6d810f885242b7960efa2f60abe879d52a70dc0433e1"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o desenho da bandeira do Município"
 revogada: null
 ---
 
@@ -143,3 +144,4 @@ Prefeito de Belo Horizonte
 
 ***Anexo I com vigência condicionada à realização de referendo, nos termos da Lei nº 11.559, de 31/7/2023 (art. 2º)***
 
+[imagem não transcrita]

@@ -704,7 +704,7 @@ Orthophos SL
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 

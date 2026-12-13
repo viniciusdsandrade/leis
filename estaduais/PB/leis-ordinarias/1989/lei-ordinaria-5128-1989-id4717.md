@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço ·saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Socie- dade Espirita Beneficente "Francisco de Assis", localizada na rua São Gabriel n9 322 - João Pessoa - Pb.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Sociedade Espirita Beneficente "Francisco de Assis", localizada na rua São Gabriel n9 322 - João Pessoa - Pb.
 
 **Art. 29** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -21,7 +21,7 @@ LEI N° 333, de 18 DE OUTUBRO DE 1991. Dispõe sobre reajuste de venci mentos, s
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RON DÔNIA, Faço saber que a Assembléia Legislativa do Estado de Ron dônia decretou, o Governador do Estado de Rondônia sancionou, e eu, Silver nani Santos, Presidente da Assembléia, nos termos do § 79 do Art. 42 da Constituiçao Estadual, promulgo a seguinte Lei:
 
-**Art. 19** - Os valores de vencimentos, salários, cargos em comissão, funções de confiança, funçoes gratificadas, soldos, proventos e pensoes dos servidores civis e militares da Administração Direta do Poder Executivo e Associação de Assistência Técnica e Extensao Rural-EMATER, fi cam reajustados em 15% (quinze por cento), a contar de 12 de agosto de 1991.
+**Art. 19** - Os valores de vencimentos, salários, cargos em comissão, funções de confiança, funçoes gratificadas, soldos, proventos e pensoes dos servidores civis e militares da Administração Direta do Poder Executivo e Associação de Assistência Técnica e Extensao Rural-EMATER, ficam reajustados em 15% (quinze por cento), a contar de 12 de agosto de 1991.
 
 **Parágrafo único** - O benefício desta Lei estende-se servidores dos Poderes Legislativo e Judiciário, do Tribunal de Contas, aos do Ministério Público e das autarquias.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/5713"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/5713/5713_texto_integral.pdf"
 sha256_fonte: "22d6c581446ff9ced2683414760cafe981face9cc8e781b75cdbf94678f44576"
-sha256_texto: "ca9b48a5d7f9f1f855c7b9a661ada57d9a9b0a0d895611fbe171c8774b3aa015"
+sha256_texto: "96dea0278e9df02d65263474ba2d989a184ed4a094418918c9c5fc39903957d1"
 baixado_em: "2026-10-22"
 ---
 
@@ -25,6 +25,6 @@ LEI Nº. 12.042 DE 19 DE AGOSTO DE 2004 DISPÕE SOBRE A DENOMINAÇÃO DA ESCOLA 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Escola Municipal de Ensino Fundamental “Oziel Alves Pereira”, a Escola Municipal do Parque Oziel.
+**Art. 1º** - Fica denominada Escola Municipal de Ensino Fundamental “Oziel Alves Pereira”, a Escola Municipal do Parque Oziel.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 19 de Agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/10/19750 Autoria: Executivo Municipal
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 19 de Agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/10/19750 Autoria: Executivo Municipal

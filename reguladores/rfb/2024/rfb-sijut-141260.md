@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141260
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141260/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141260"
-sha256_texto: "f2ec6158b30260964aec15c3f943db3754e45cc9afb934c0e402d3af22d58559"
+sha256_texto: "817f9229c333f86d1abb4b03936034864e975ccfad1334ed67fe60cb19963237"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98355, de 17 de outubro de 2024
@@ -45,7 +45,7 @@ RELATÓRIO
 
 FUNDAMENTOS
 
-Identificação da mercadoria: 2. A análise das informações prestadas e dos documentos apresentados evidencia que a mercadoria sob consulta é uma câmera corporal com dimensões de 95 x 60 x 29 mm, sensor CMOS de 1/3", resolução Full HD (1080p), tela TFT LCD de 2,4", além de módulo GPS, microfone e alto- falante integrados; acompanhada de bateria, fonte de carregamento, cabo e clipe ajustável; capaz
+Identificação da mercadoria: 2. A análise das informações prestadas e dos documentos apresentados evidencia que a mercadoria sob consulta é uma câmera corporal com dimensões de 95 x 60 x 29 mm, sensor CMOS de 1/3", resolução Full HD (1080p), tela TFT LCD de 2,4", além de módulo GPS, microfone e alto-falante integrados; acompanhada de bateria, fonte de carregamento, cabo e clipe ajustável; capaz
 
 de transmitir as imagens captadas via 4G ou Wi-Fi para visualização remota, assim como de armazená-las internamente num chip de 32 GB; tipicamente usada por agentes da lei para gravar suas interações com o público e coletar evidências de vídeo em cenas de crime; comercialmente denominada “body camera”.
 

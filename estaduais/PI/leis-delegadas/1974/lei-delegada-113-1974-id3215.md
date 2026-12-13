@@ -85,7 +85,7 @@ grau, desde que contem todos estes funcionários mais de dois anos de ex ercíci
 
 d) na classe de Assistente, os demais funcionários.
 
-**§ 19** - O enquadramento provisório submete o funcionário à ins- crição "ex-officio" no primeiro concurso que se realizar para provimento do cargo ocupado pelo mesmo.
+**§ 19** - O enquadramento provisório submete o funcionário à inscrição "ex-officio" no primeiro concurso que se realizar para provimento do cargo ocupado pelo mesmo.
 
 **§ 29** - Aprovado no concurso, após a sua nomeação para cargo da classe inicial, será o funcionário automaticamente promovido para cargo' da classe em que foi provisoriamente enquadradopor esta Lei Delegada.
 
@@ -95,7 +95,7 @@ d) na classe de Assistente, os demais funcionários.
 
 a) Técnico em Produção Vecetal - os portedores de diploma engenheiro-agrônomo, economista, geólogo, fito-sanitarista, e outras es pecializações equivalentes;
 
-b) Técnico em Produção Animal - os portadores de diploma médico-veterinário, sanitarista, zootecnista, bio-químico e outras espe- cializações equivalentes;
+b) Técnico em Produção Animal - os portadores de diploma médico-veterinário, sanitarista, zootecnista, bio-químico e outras especializações equivalentes;
 
 c) Técnico em Desenvolvimento Agro-Pecuário - os portadores de diploma de Técnico em Desenvolvimento Economico, contabilista, técnico '
 
@@ -105,7 +105,7 @@ d) Técnico em Engenharia Rural - os portadores de diploma de E Engenheiro Civil
 
 **Art. 79** - As séries de classes de que trata o artigo anterior, são formadas de quatro classes, a saber:la.) Assistente; 2a.) Classe a ; 3a.) Classe 3; e, 4a.) Classe C.
 
-**Art. 89** - Serão enquadrados em caráter provisório, se admiti - dos sem concurso, e em caráter definitivo, se admitidos mediante concur- so, nas respectivas classes iniciais, os atuais ocupantes de carços de - Técnico de Nível Superior, qualquer que seja a natureza de seu vínculo , obrigados os primeiros à prestação de concurso público.
+**Art. 89** - Serão enquadrados em caráter provisório, se admiti - dos sem concurso, e em caráter definitivo, se admitidos mediante concurso, nas respectivas classes iniciais, os atuais ocupantes de carços de - Técnico de Nível Superior, qualquer que seja a natureza de seu vínculo , obrigados os primeiros à prestação de concurso público.
 
 **Art. 99** - Os enquadrados em caráter definitivo e os enquadra - dos em caráter provisório, após aprovação em concurso público, serão au tomáticamente promovidos:
 
@@ -115,17 +115,17 @@ b) para a classe B, os que tenham pelo menos quatro anos de exerčicio no cargo,
 
 c) para a classe C, os que tenham pelo menos seis anos de exer cício no cargo, emprego ou função.
 
-**Art. 10** - A promoção de que trata o artigo anterior, será pro cessada pelo S.A.G, e formalizada por Portaria do Secretaria da Agricul- tura.
+**Art. 10** - A promoção de que trata o artigo anterior, será pro cessada pelo S.A.G, e formalizada por Portaria do Secretaria da Agricultura.
 
-**Art. 11** - Excetuados os casos transitórios definidos nesta Lei Delegada as promoções serão feitas alternadamente pelos critérios de an- tiguidade e merecimento, adotada para este último, a lista tríplice enca minhada pelo Secretârio da Agricultura ao Governador do Estado.
+**Art. 11** - Excetuados os casos transitórios definidos nesta Lei Delegada as promoções serão feitas alternadamente pelos critérios de antiguidade e merecimento, adotada para este último, a lista tríplice enca minhada pelo Secretârio da Agricultura ao Governador do Estado.
 
-**Parágrafo único** - Para apuração do merecimento a Secretaria a dotará critérios de avaliação da assiduidade, tempo de serviço, eficiên- cia e conduta funcional.
+**Parágrafo único** - Para apuração do merecimento a Secretaria a dotará critérios de avaliação da assiduidade, tempo de serviço, eficiência e conduta funcional.
 
 **Art. 12** - O concurso público para provimento dos cargos de que trata esta Lei Delegada, será realizado dentro de 60 (sessenta) dias con tados da data de sua publicação, pelo Departamento de Administração ral - D.A.G. . Parágrafo único - Observar-se-ão, quanto ao concurso as seguin tes regras mínimas:
 
 a) O concurso será de provas e de títulos, computando-se 50% (cinquenta por cento) da nota de avaliação, para cada modalidade;
 
-b) O concurso de provas obedecerá programa previamente divulga do, específico para cada série de classes, e, quando não for isto possí- vel, para cada categoria profissional;
+b) O concurso de provas obedecerá programa previamente divulga do, específico para cada série de classes, e, quando não for isto possível, para cada categoria profissional;
 
 c) O concurso de títulos levará em conta a habilitação profiss sional, a especialização, os conhecimentos gerais e a experiência profis sional e científica do concursando, na forma que o D.A.G. estabelecer no Edital;
 

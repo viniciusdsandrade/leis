@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1295 , DE 29 DE DEZEMBRO DE 2003. Acrescenta dispositivos na Lei n° 1226, de 29 de se- tembro de 2003, que "Institui o Programa de Recu- peração de Créditos da Fazenda Pública Estadual - REFAZiỊ
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1295 , DE 29 DE DEZEMBRO DE 2003. Acrescenta dispositivos na Lei n° 1226, de 29 de setembro de 2003, que "Institui o Programa de Recuperação de Créditos da Fazenda Pública Estadual - REFAZiỊ
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica acrescido o artigo 14-A, na Lei n° 1226, de 29 de setembro de 2003, que "Institui o Programa de Recuperação de Crédito da Fazenda Pública Estadual - REFAZỊạị com a seguinte redação: "Art. 14-A. Ficam extintos os créditos tributários do Imposto sobre Propriedade de Veículos Auto- motores - IPVA, lançados até 31 de dezembro de 1999, inscritos em dívida ativa ou não, inclusive os de- correntes de saldo de parcelamento, cujo valor correspondente ao imposto, atualizado monetariamente até a data da publicação desta Lei, seja igual ou inferior a 30 (trinta) UPF's/RO.
+**Art. 1°** Fica acrescido o artigo 14-A, na Lei n° 1226, de 29 de setembro de 2003, que "Institui o Programa de Recuperação de Crédito da Fazenda Pública Estadual - REFAZỊạị com a seguinte redação: "Art. 14-A. Ficam extintos os créditos tributários do Imposto sobre Propriedade de Veículos Automotores - IPVA, lançados até 31 de dezembro de 1999, inscritos em dívida ativa ou não, inclusive os decorrentes de saldo de parcelamento, cujo valor correspondente ao imposto, atualizado monetariamente até a data da publicação desta Lei, seja igual ou inferior a 30 (trinta) UPF's/RO.
 
 **Parágrafo único.** A extinção prevista neste artigo:
 

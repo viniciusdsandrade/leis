@@ -23,9 +23,9 @@ LEI N° 712, DE 23 DE MAIO DE 1997. Matéria vetada pelo Governador do Estado e 
 
 **Art. 1°** - Fica o Poder Executivo autorizado a criar, no âmbito da Rede Pública Estadual de Ensino, a nível de 1° e 2° grau, o curso básico de informática.
 
-**Art. 2°** - O curso básico de informática será gratuito e apli- cado aos alunos que estiverem cursando da 8ª série do 1° grau ao 3° ano do 2° grau.
+**Art. 2°** - O curso básico de informática será gratuito e aplicado aos alunos que estiverem cursando da 8ª série do 1° grau ao 3° ano do 2° grau.
 
-**Art. 3°** - A implantação, organização e fiscalização do cur- so básico de informática, ficará sob a responsabilidade da Secretaria Estadual de Educação - SEDUC.
+**Art. 3°** - A implantação, organização e fiscalização do curso básico de informática, ficará sob a responsabilidade da Secretaria Estadual de Educação - SEDUC.
 
 **Art. 4°** - O Poder Executivo regulamentará a presente Lei, 60 (sessenta) dias após a sua publicação.
 

@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 1 8 6 de28 de Agosto de 1941. "CRIA A COMISSÃO DE ABASTECIMENTO". • Interventor Federal: Interino no Estado da Paraiba, de acordo com o estabelecido no arte 6°, item IV, do Decreto-lei n° 1.202, de 8 de abril de 1939 e com aprovação do Departamento Administrativo do Istado. CONSIDERANDO a necessidade de assegurar á popu- lação do Estado o suprimento regular de gêneros de primeira ne- cessidade de maneira que fique garantida a sua manutenção; CONSIDERANDO que cumpre ao poder publico reprimir a ganancia de intermediários que, através expedientes menos, lfoi- tos, perturban o mercado dos gêneros de consumo, DECRETA :
+Decreto-Lei n. 1 8 6 de28 de Agosto de 1941. "CRIA A COMISSÃO DE ABASTECIMENTO". • Interventor Federal: Interino no Estado da Paraiba, de acordo com o estabelecido no arte 6°, item IV, do Decreto-lei n° 1.202, de 8 de abril de 1939 e com aprovação do Departamento Administrativo do Istado. CONSIDERANDO a necessidade de assegurar á população do Estado o suprimento regular de gêneros de primeira necessidade de maneira que fique garantida a sua manutenção; CONSIDERANDO que cumpre ao poder publico reprimir a ganancia de intermediários que, através expedientes menos, lfoi- tos, perturban o mercado dos gêneros de consumo, DECRETA :
 
-**Art. 10** - Fica criada a Comissão de Abastecimento, incumbida de regular a distribuição e o preço de gêneros de pri- meira necessidade.
+**Art. 10** - Fica criada a Comissão de Abastecimento, incumbida de regular a distribuição e o preço de gêneros de primeira necessidade.
 
-Art. 2e - A Comissão será constituida de um repre- sentante da Prefeitura da Capital, outro da Associação Comercial desta Capital, outro das Classes Armadas, e mais dois membros, to- dos de livre escolha do Chefe do Poder Executivo Estadual, que den- tre êles designará o Presidente.
+Art. 2e - A Comissão será constituida de um representante da Prefeitura da Capital, outro da Associação Comercial desta Capital, outro das Classes Armadas, e mais dois membros, todos de livre escolha do Chefe do Poder Executivo Estadual, que dentre êles designará o Presidente.
 
 **Art. 30** - A ação da Comissão se exercerá em todo o
 
-- GABINETE DO INTERVENTOR territorio estadual, seja por meio de Delegados especiais, seja atravez das Administrações Municipais com ela articuladas. Art.- 49 - A Comissão terá a seu serviço um cor- po de fiscais incumbidos de fazer cumprir as instruções bai- xadas pelo presente Decreto-Lei.
+- GABINETE DO INTERVENTOR territorio estadual, seja por meio de Delegados especiais, seja atravez das Administrações Municipais com ela articuladas. Art.- 49 - A Comissão terá a seu serviço um corpo de fiscais incumbidos de fazer cumprir as instruções baixadas pelo presente Decreto-Lei.
 
 **Art. 5°** - Compéte á Comissão:
 
@@ -41,7 +41,7 @@ b) fixar preços maximos da venda de mercadorias, no comercio em grosso e a vare
 
 **Art. 92** - A Prefeitura da Capital providenciará os meios para a sua instalação e funcionamento regular.
 
-**Art. 10** - Será considerado serviço publico relevante o prestado pelos membros da Comissão de Abastecimento, salvo renun- cia do posto sem motivo justificado a juizo do Governo do Estado.
+**Art. 10** - Será considerado serviço publico relevante o prestado pelos membros da Comissão de Abastecimento, salvo renuncia do posto sem motivo justificado a juizo do Governo do Estado.
 
 Art. 1l - A comissão organizará as instruções pelas quais se deva reger, submetendo-as á aprovação do Governo, para efeito da obrigatoriedade de sua execução.
 
@@ -49,4 +49,4 @@ Art. 1l - A comissão organizará as instruções pelas quais se deva reger, sub
 
 G. P. GABINETE DO INTERVENTOR tras vantagens além dos proprios vencimentos.
 
-**Art. 13** - Revogam-se as disposições em contrario. João Pessõa, 28 de Agosto de 1941, 53º da Proclama- ção da Republica. пізня числіне PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. SECRETARIA DE INTERVATORIA, 3O ABOBO-1842
+**Art. 13** - Revogam-se as disposições em contrario. João Pessõa, 28 de Agosto de 1941, 53º da Proclamação da Republica. пізня числіне PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. SECRETARIA DE INTERVATORIA, 3O ABOBO-1842

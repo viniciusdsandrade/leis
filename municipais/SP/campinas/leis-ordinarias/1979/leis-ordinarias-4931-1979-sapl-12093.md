@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12093"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12093/12093_texto_integral.pdf"
 sha256_fonte: "6e13c24260bb0cef4b2701a461aa568de1c719cf283aada37f82f7b663621faa"
-sha256_texto: "a73aeac970ae45c21a5e1e91ff1936a057ab214b32b9c13d91578fb05a8b77af"
+sha256_texto: "8fe7219d58138d710b05edd71ffaba9b14eb77c9862e9ec952083a0843821a7e"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O CENTRO ASSISTENCIAL “CRISTO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada órgão de utilidade pública municipal, o Centro Assistencial “Cristo te Ama” com sede nesta cidade.
+**Artigo 1º** - Fica declarada órgão de utilidade pública municipal, o Centro Assistencial “Cristo te Ama” com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de outubro de 1979.
 
@@ -33,5 +33,5 @@ Dr. FRANCISCO AMARAL Prefeito Municipal
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe de Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe de Gabinete do Prefeito
 

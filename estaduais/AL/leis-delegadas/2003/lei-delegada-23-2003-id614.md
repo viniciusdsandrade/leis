@@ -445,7 +445,7 @@ III – a irredutibilidade de vencimentos.
 
 **Art. 53.** São prerrogativas do Defensor Público:
 
-I – receber intimação pessoal em qualquer processo e grau de jurisdição, contando- se-lhe em dobro todos os prazos;
+I – receber intimação pessoal em qualquer processo e grau de jurisdição, contando-se-lhe em dobro todos os prazos;
 
 II – não ser preso, senão por ordem judicial escrita, salvo em flagrante delito, caso em que a autoridade fará imediata comunicação ao Defensor Público-Geral;
 

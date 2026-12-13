@@ -67,7 +67,7 @@ d) menor sob guarda ou tutela até 21 (vinte e um) anos de idade ou, se estudant
 
 III - terceira ordem de prioridade, o irmão órfão, até 21 (vinte e um) anos de idade ou, se estudante, até 24 (vinte e quatro) anos de idade, e o inválido, enquanto durar a invalidez, comprovada a dependência econômica do Militar.
 
-**§ 3°** A quota destinada ao ex-cônjuge separado, inclusive de fato, ou divorciado, e o ex- companheiro a que se refere a alínea “b” do inciso I do caput do art. 19, corresponderá ao percentual fixado judicialmente ou por escritura pública de separação consensual, divórcio consensual ou dissolução de união estável, enquanto permanecer a condição.
+**§ 3°** A quota destinada ao ex-cônjuge separado, inclusive de fato, ou divorciado, e o ex-companheiro a que se refere a alínea “b” do inciso I do caput do art. 19, corresponderá ao percentual fixado judicialmente ou por escritura pública de separação consensual, divórcio consensual ou dissolução de união estável, enquanto permanecer a condição.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=32788210&in… 2/7
 

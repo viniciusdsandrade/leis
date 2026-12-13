@@ -41,7 +41,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 I - os princípios comuns a todas as instituições de ensino da rede pública estadual;
 
-II - a gestão escolar de excelência nas áreas administrativa, educacional, didático- pedagógica, baseada nos padrões de ensino adotados pelos colégios militares;
+II - a gestão escolar de excelência nas áreas administrativa, educacional, didático-pedagógica, baseada nos padrões de ensino adotados pelos colégios militares;
 
 III - o atingimento das metas educacionais estabelecidas no Plano Nacional de Educação - PNE e no Plano Estadual de Educação de Rondônia - PEE/RO;
 
@@ -147,7 +147,7 @@ e) ofertar formação continuada aos profissionais que atuam na ECIM;
 
 f) definir metodologia, contratações, projetos, uso de solução de tecnologia digital educacional que tragam inovações para sala de aula ou fora dela, que colaborem para a aplicação das diretrizes na ECIM, com a promoção de boas práticas pedagógicas, com o monitoramento e a avaliação da aplicação do modelo de gestão escolar, possibilitando a certificação de excelência educacional e o alcance de melhoria no Índice de Desenvolvimento da Educação Básica - IDEB;
 
-g) elaborar, cumprir e fazer cumprir as diretrizes do programa estadual das escolas cívico- militares;
+g) elaborar, cumprir e fazer cumprir as diretrizes do programa estadual das escolas cívico-militares;
 
 h) elaborar e disponibilizar material pedagógico, contendo normas de Conduta para estudantes da ECIM, considerando as especificidades do modelo;
 
@@ -219,11 +219,11 @@ I - ter nível superior em qualquer área; e
 
 II - ter especialização lato sensu e/ou stricto sensu nas áreas de educação, gestão de pessoas, administração, psicologia, assistência social ou equivalente nos cursos militares.
 
-**Parágrafo único.** Os militares atuantes no PEECIM atenderão às diretrizes das escolas cívico- militares, aos objetivos do Programa estabelecidos no Termo de Cooperação Técnica entre a SEDUC e a SESDEC, às orientações técnicas emanadas pelas Secretarias parceiras, bem como à legislação educacional vigente, no que couber.
+**Parágrafo único.** Os militares atuantes no PEECIM atenderão às diretrizes das escolas cívico-militares, aos objetivos do Programa estabelecidos no Termo de Cooperação Técnica entre a SEDUC e a SESDEC, às orientações técnicas emanadas pelas Secretarias parceiras, bem como à legislação educacional vigente, no que couber.
 
 **Art. 14.** São atribuições do militar na função de Oficial de Gestão Educacional do PEECIM:
 
-I - assessorar o Diretor escolar, em assuntos educacionais na implantação e implementação do modelo na ECIM, visando atender aos objetivos da gestão na dimensão administrativa, didático- pedagógica e educacional do PEECIM;
+I - assessorar o Diretor escolar, em assuntos educacionais na implantação e implementação do modelo na ECIM, visando atender aos objetivos da gestão na dimensão administrativa, didático-pedagógica e educacional do PEECIM;
 
 II - responder pelo Programa na escola no que tange as atribuições dos militares para o alcance dos objetivos do PEECIM, perante à SEDUC, SESDEC e demais órgãos;
 

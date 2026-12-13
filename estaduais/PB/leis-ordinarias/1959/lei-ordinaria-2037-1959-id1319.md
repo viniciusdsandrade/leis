@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARA BA
 
-LEI N. 2037 de 11 de Abril de 19 59 Cria a Taxa de Re cuperação Econômica e dá ou- tras providências.
+LEI N. 2037 de 11 de Abril de 19 59 Cria a Taxa de Re cuperação Econômica e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criada a Taxa de Recuperação E conômica, à base de 3,50% (três e cinquenta centésimos por cen to), a ser cobrada nas transações de qualquer natureza reali- zadas no Estado da Paraíba, na forma da presente Lei.
+**Art. 1º** - Fica criada a Taxa de Recuperação E conômica, à base de 3,50% (três e cinquenta centésimos por cen to), a ser cobrada nas transações de qualquer natureza realizadas no Estado da Paraíba, na forma da presente Lei.
 
-**§ 19** - O produto da taxa ora criada terá apli cação na execução do programa de Recuperação Econômica da Pa- raíba, dentro das diretrizes gerais da OPENO (Operação Mordes te) sob controle e fiscalização da Chefia do Executivo atra - vés do Conselho Estadual do Desenvolvimento.
+**§ 19** - O produto da taxa ora criada terá apli cação na execução do programa de Recuperação Econômica da Paraíba, dentro das diretrizes gerais da OPENO (Operação Mordes te) sob controle e fiscalização da Chefia do Executivo atra - vés do Conselho Estadual do Desenvolvimento.
 
 § 2ª - O Poder Executivo depositara o produto líquido da arrecadação em estabelecimento oficial de crédito local, em conta especial, à disposição do programa mencionado no parágrafo anterior.
 
@@ -39,7 +39,7 @@ b) - as operações bancárias;
 
 c) - as operações imobiliárias já sujeitas ao impôsto de transmissão "Inter-vivos" e "causa-mortis";
 
-d) - as indústrias instaladas ou a se instala rem no Estado que gozem ou venham a gozar da isenção específi ca, durante a vigência da respectiva isenção;
+d) - as indústrias instaladas ou a se instala rem no Estado que gozem ou venham a gozar da isenção específica, durante a vigência da respectiva isenção;
 
 e) - os transportes de carga e passageiros , exceto, quanto a êstes, os relativos à emigração;
 
@@ -57,10 +57,10 @@ k) - o retôrno do vasilhame vazio e a devolu ção da mercadoria, dentro dos pr
 
 m) - as operações realizadas pelas Associa - ções Rurais.
 
-**Art. 3º** - A taxa de que trata esta Lei será - exigida no momento da operação ou mensalmente, quando se tra- tar de comerciante estabelecido.
+**Art. 3º** - A taxa de que trata esta Lei será - exigida no momento da operação ou mensalmente, quando se tratar de comerciante estabelecido.
 
 **Art. 49** - Fica o Govêrno do Estado autorizado a realizar operações de crédito até o limite da receita orça-
 
-- 3 - mentária prevista para a Taxa de Recuperação Econômica, dan- do em garantia o respectivo produto.
+- 3 - mentária prevista para a Taxa de Recuperação Econômica, dando em garantia o respectivo produto.
 
 **Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Abril de 1959; 712 da Proclamação da Re pública. traue

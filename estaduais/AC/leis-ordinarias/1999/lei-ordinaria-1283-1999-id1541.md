@@ -286,5 +286,3 @@ FONTE DE RECURSOS: CONVÊNIO - (22)
 **JORGE VIANA**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 5

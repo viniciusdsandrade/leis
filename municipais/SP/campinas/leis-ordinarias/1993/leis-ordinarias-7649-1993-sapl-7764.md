@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7764"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7764/7764_texto_integral.pdf"
 sha256_fonte: "2f63efe1b3d1edbe93224bcaa3035e7ac913751871ee6dfee2eafacd8aec81d6"
-sha256_texto: "ec2943f04012f00227b7eae68ac8e8f3dd34fa3fd6aa178efb29aab0e1c72ef2"
+sha256_texto: "234a43ed4fc05555d548b69834db467d8d2ce32f7a9671d86530c56572a75fac"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PRAÇA JOSÉ BENELLI UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça José Benelli a praça 3 da Vila Georgina – continuação, contornada pela Avenida Eng.o, Antonio Francisco de Paula Souza e Rua Joaquim Rafael da Rocha Sobrinho.
+**Artigo 1º** - Fica denominada Praça José Benelli a praça 3 da Vila Georgina – continuação, contornada pela Avenida Eng.o, Antonio Francisco de Paula Souza e Rua Joaquim Rafael da Rocha Sobrinho.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 13 de outubro de 1993
 

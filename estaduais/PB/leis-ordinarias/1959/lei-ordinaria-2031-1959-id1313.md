@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2031 de 8 de Abril de 1959 Cria o Fundo de Desenvolvi- mento Agricola e Industrial (FAGRIN) e dá outras providências.
+LEI N. 2031 de 8 de Abril de 1959 Cria o Fundo de Desenvolvimento Agricola e Industrial (FAGRIN) e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - É criado o Fundo de Desenvolvimento Agrícola e Industrial (FAGRIN), autarquia estadual, com séde nesta Capital, regendo-se por esta Lei.
 
-**Art. 2º** - o Fundo é destinado a permitir a in tervenção do Estado no processo produtivo, mediante colabora- ção com pessoas de direito público e pessoas jurídicas e físi cas de direito privado, para a realização de programas de de- senvolvimento da economia agro-pecuaria, extrativa e industri al do Estado.
+**Art. 2º** - o Fundo é destinado a permitir a in tervenção do Estado no processo produtivo, mediante colaboração com pessoas de direito público e pessoas jurídicas e físi cas de direito privado, para a realização de programas de desenvolvimento da economia agro-pecuaria, extrativa e industri al do Estado.
 
 **Parágrafo único** - Poderá o FAGRIN tomar a ini ciativa da execução dos programas a que se refere éste artigo, desde que previsto no planejamento econômico do Estado.
 
@@ -33,49 +33,49 @@ PUBLICACO Im 12 / 1057
 
 - 2 -
 
-**Parágrafo único** - No caso de cooperativas, a cola- boração poderá ser feita sob forma de financiamento.
+**Parágrafo único** - No caso de cooperativas, a colaboração poderá ser feita sob forma de financiamento.
 
 **Art. 42** - A colaboração financeira do FAGRIN dar - se-á no limite indispensável ao financiamento da emprêsa ou e - xecução do programa considerado de interêsse para a economia ge ral do Estado, de uma determinada zona ou região, e nao poderá ser superior a cinquenta por cento (50%) do capital social - - quando em ações, ou ao montante do capital — quando sob a forma de financiamento de outra natureza.
 
-**Parágrafo único** - A participação do FAGRIN nos pro gramas de armazenagem a frio, matadouros industriais, frigorífi cos e entrepostos de leite poderá atingir setenta por cento (70%) do capital em ações.
+**Parágrafo único** - A participação do FAGRIN nos pro gramas de armazenagem a frio, matadouros industriais, frigoríficos e entrepostos de leite poderá atingir setenta por cento (70%) do capital em ações.
 
-**Art. 58** - A participação do FAGRIN, na forma pre- vista no art. 49, em emprêsas pertencentes a pessoas jurídicas e físicas de direito privado, não excederá de vinte por cento (20%) do capital efetivamente realizado, salvo expressa autori- zação do Governador, em cada caso, mediante decreto executivo.
+**Art. 58** - A participação do FAGRIN, na forma prevista no art. 49, em emprêsas pertencentes a pessoas jurídicas e físicas de direito privado, não excederá de vinte por cento (20%) do capital efetivamente realizado, salvo expressa autorização do Governador, em cada caso, mediante decreto executivo.
 
-**Art. 6º** - Poderá o FAGRIN renunciar à remuneração sôbre o capital investido em ações nas Sociedades de que parti- cipar, até que caiba ao restante do capital uma remuneração de dez por cento (10%) em média, no triênio, incluido o exercício encerrado, exceto se, à vista dos resultados de balanço, houver distribuição de gratificações aos Diretores ou Sócios, ou a for mação de provisões especiais, além das legais ou estatutárias.
+**Art. 6º** - Poderá o FAGRIN renunciar à remuneração sôbre o capital investido em ações nas Sociedades de que participar, até que caiba ao restante do capital uma remuneração de dez por cento (10%) em média, no triênio, incluido o exercício encerrado, exceto se, à vista dos resultados de balanço, houver distribuição de gratificações aos Diretores ou Sócios, ou a for mação de provisões especiais, além das legais ou estatutárias.
 
-**Art. 7º** - Passarão ao patrimônio do FAGRIN os ca - pitais do Estado já aplicados através de ações ou quotas em em- preendimentos de natureza idêntica aos a que se refere o art. 2ª •
+**Art. 7º** - Passarão ao patrimônio do FAGRIN os ca - pitais do Estado já aplicados através de ações ou quotas em empreendimentos de natureza idêntica aos a que se refere o art. 2ª •
 
 **Parágrafo único** - Poderao ser incorporados ao pa-
 
-- 3 - trimônio do FAGRIN outros bens do Estado, aplicados em empreen- dimentos semelhantes, por ato do Poder Executivo, mediante auto rização da Assembléia Legislativa.
+- 3 - trimônio do FAGRIN outros bens do Estado, aplicados em empreendimentos semelhantes, por ato do Poder Executivo, mediante auto rização da Assembléia Legislativa.
 
 **Art. 82** - Serão destinados ao FAGRIN, a partir do exercício de 1959:
 
 a) o produto do imposto territorial que excederá a arrecadação verificada no exercício de 1958;
 
-b) o excesso de arrecadação dos impostos sôbre ven- das e consignações e sôbre a exportaçao, uma vez atingida a pre visao de receita do Estado, até o limite de um quarto (1/4) do produto do primeiro e de metade do produto do último;
+b) o excesso de arrecadação dos impostos sôbre vendas e consignações e sôbre a exportaçao, uma vez atingida a pre visao de receita do Estado, até o limite de um quarto (1/4) do produto do primeiro e de metade do produto do último;
 
 c) cinquenta por cento (50%) do produto da taxa de recuperação econômica;
 
 d) outras contribuiçoes orçamentárias ou de crédi - tos adicionais;
 
-e) o rendimento das aplicaçoes do FAGRIN nas emprê- sas mencionadas nos artigos 42 e 7º, e o produto das alienaçoes a que se refere o artigo 9º.
+e) o rendimento das aplicaçoes do FAGRIN nas emprêsas mencionadas nos artigos 42 e 7º, e o produto das alienaçoes a que se refere o artigo 9º.
 
 **§ 10** - O recolhimento ao FAGRIN das receitas previs tas neste artigo será feito, automaticamente, pela Secretaria das Finanças, logo que se verifique o excesso de arrecadação pre visto.
 
-**§ 2º** - No presente exercício, o Govêrno poderá a- brir crédito especial até o limite de G$ 50.000.000,00 (cinquen ta milhoes de cruzeiros) em favor do FAGRIN, com recursos prove nientes da anulação de dotações orçamentárias da despesa a seu critério, ressalvadas as dotações que decorrem de leis próprias e as relativas a auxílios em geral.
+**§ 2º** - No presente exercício, o Govêrno poderá abrir crédito especial até o limite de G$ 50.000.000,00 (cinquen ta milhoes de cruzeiros) em favor do FAGRIN, com recursos prove nientes da anulação de dotações orçamentárias da despesa a seu critério, ressalvadas as dotações que decorrem de leis próprias e as relativas a auxílios em geral.
 
-**Art. 9º** - Fica o FAGRIN autorizado a alienar a par- ticipação do Estado nas emprêsas a que se refere esta Lei, bem
+**Art. 9º** - Fica o FAGRIN autorizado a alienar a participação do Estado nas emprêsas a que se refere esta Lei, bem
 
 - 4 - como outros bens e direitos a que alude o art. 7º, desde que con veniente ao interêsse público e não proibido no Regulamento.
 
 **Parágrafo único** - Salvo autorização legislativa só poderá ser feita a alienação:
 
-a) de ações e obrigações mediante cotação em bolsa, dando o Estado preferência a outras entidades publicas ou entida des reconhecidas como de utilidade públicas, por prazo nunca in- ferior a quinze (15) dias;
+a) de ações e obrigações mediante cotação em bolsa, dando o Estado preferência a outras entidades publicas ou entida des reconhecidas como de utilidade públicas, por prazo nunca inferior a quinze (15) dias;
 
 b) de outros bens, mediante concorrência pública.
 
-Art. 10°- O FAGRIN será dirigido por un Conselho Ad ministrativo composto do Secretário das Finanças - que o presi- dirá — do Secretário da Agricultura e do Secretário da Viação , do Presidente do Banco do Fomento do Estado, do Secretário Ge- ral do Conselho do Desenvolvimento, dos Presidentes da Federação das Indústrias e das Associações Rurais e de mais um membro escolhido pelo Governador, com nandato de três (3) anos, em lis- ta tríplice apresentada pelos órgãos representativos do comércio.
+Art. 10°- O FAGRIN será dirigido por un Conselho Ad ministrativo composto do Secretário das Finanças - que o presidirá — do Secretário da Agricultura e do Secretário da Viação , do Presidente do Banco do Fomento do Estado, do Secretário Geral do Conselho do Desenvolvimento, dos Presidentes da Federação das Indústrias e das Associações Rurais e de mais um membro escolhido pelo Governador, com nandato de três (3) anos, em lista tríplice apresentada pelos órgãos representativos do comércio.
 
 Art. 1l - Os serviços administrativos, financeiros e técnicos do FAGRIN, serão contratados com o Banco de Fomento do Estado, no qual se depositarão os seus recursos, e com a Comis - são de Planejamento e Projetos.
 
@@ -87,17 +87,17 @@ b) fazer empréstimos ou financiamentos a favor de emprêsas individuais pertenc
 
 **Parágrafo único** - A Lei de autorização a que se re-
 
-- 5 - fere êste artigo terá, na Assembléia, discussão única, depen- dendo sua aprovação da maioria absoluta dos seus membros.
+- 5 - fere êste artigo terá, na Assembléia, discussão única, dependendo sua aprovação da maioria absoluta dos seus membros.
 
-**Art. 13** - Os serviços pessoais que apesar do ar- tigo ll, forem indispensáveis ao FAGRIN serão subordinados ao regime de contrato.
+**Art. 13** - Os serviços pessoais que apesar do artigo ll, forem indispensáveis ao FAGRIN serão subordinados ao regime de contrato.
 
 **Art. 14** - Poderá o FAGRIN:
 
 a) tomar empréstimos mediante emissão de títulos especiais ou outros instrumentos de débito, com a garantia dos
 
-títulos e outros elementos do seu ativo, bem como das recei - tas a que se refere o art. 8º. Tais empréstimos deverão ser aprovados pelo Governador - que poderá deferir-lhes a garan- tia adicional do Tesouro do Estado;
+títulos e outros elementos do seu ativo, bem como das recei - tas a que se refere o art. 8º. Tais empréstimos deverão ser aprovados pelo Governador - que poderá deferir-lhes a garantia adicional do Tesouro do Estado;
 
-b) dar sua garantia a financiamentos obtidos pe- las organizações financiáveis de acôrdo com esta lei, median- te os requisitos estabelecidos na alínea anterior.
+b) dar sua garantia a financiamentos obtidos pelas organizações financiáveis de acôrdo com esta lei, mediante os requisitos estabelecidos na alínea anterior.
 
 **Art. 15** - As decisões do Conselho Administrativo de subscrever ações ou tomar obrigações e de aliená-las, na forma dos artigos anteriores, deverao ser tomadas diante de estudos técnicos da Comissão de Planejamento e Projetos.
 
@@ -109,7 +109,7 @@ b) dar sua garantia a financiamentos obtidos pe- las organizações financiávei
 
 **Art. 18** - Poder-se-á destinar até dez por cento (10%) das receitas tributarias recolhidas ao FAGRIN, de acôrdo com es ta Lei, para implantação de emprêsas consideradas pioneiras ou organizadas em setor econômico que careça de estímulo do poder público, sob a administração do Conselho.
 
-**§ 1º** - As emprêsas implantadas na forma dêste artigo serao transferidas à iniciativa privada dentro do prazo de cin- co (5) anos a contar da instalação, pela venda de suas ações, me diante cotação em bolsa.
+**§ 1º** - As emprêsas implantadas na forma dêste artigo serao transferidas à iniciativa privada dentro do prazo de cinco (5) anos a contar da instalação, pela venda de suas ações, me diante cotação em bolsa.
 
 **§ 2º** - As emprêsas a que se refere o parágrafo anteri or nao distribuirao dividendos, dentro do prazo de carência de cinco (5) anos, cumprindo ao Conselho Administrativo fixar a re muneração dos seus diretores.
 
@@ -119,4 +119,4 @@ b) dar sua garantia a financiamentos obtidos pe- las organizações financiávei
 
 **Parágrafo único** - A importância equivalente ao valor da isenção será escriturada pelas emprêsas em conta de reserva especial.
 
-**Art. 21** - Esta Lei estará regulamentada no prazo de trinta (30) dias, ficando revogada a Lei n° 1.700, de 9 de A- bril de 1957, que instituiu o Fundo de Fomento da Produção, e demais disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 8 de Abril de 1959, 71º da Proclamação da República.
+**Art. 21** - Esta Lei estará regulamentada no prazo de trinta (30) dias, ficando revogada a Lei n° 1.700, de 9 de A- bril de 1957, que instituiu o Fundo de Fomento da Produção, e demais disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de Abril de 1959, 71º da Proclamação da República.

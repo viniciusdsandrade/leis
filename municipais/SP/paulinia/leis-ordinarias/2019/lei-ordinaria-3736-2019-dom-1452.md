@@ -14,7 +14,7 @@ data_publicacao: "2019-12-26"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/444"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/ce0ef4de963f759423deffe3f954b6d12019.pdf"
 sha256_fonte: "71fa34c2c3b79ff0c864af84da2505b2a7a30fd38dbad3fd5c43be09742f8d3b"
-sha256_texto: "b8427ce59318d084093490f7a03bdf19b2a376e5ab2647d2d6d6d6eae660d602"
+sha256_texto: "f87f05dfd3c9a52fc196d8b4db4e95f550625306ebd95b1c383f8e892bfbd9a1"
 baixado_em: "2026-11-15"
 ---
 
@@ -94,7 +94,7 @@ III- Subscrever o quadro de aplicações de recursos de acordo com Plano Anual d
 
 IV- Submeter ao Conselho Municipal dos Direitos da Mulher de Paulínia - CMDM, a aplicação a cargo do Fundo Municipal dos Direitos da Mulher – FMDM, em consonância com o Plano Anual de Ação dos Direitos da Mulher de Paulínia;
 
-V- Encaminhar ao Conselho Municipal dos Direitos da Mulher de Paulínia - CMDM, as demonstrações quadrimestrais de receita e despesas do fundo, o balanço físico- financeiro das entidades atendidas pelo mesmo e outros demonstrativos;
+V- Encaminhar ao Conselho Municipal dos Direitos da Mulher de Paulínia - CMDM, as demonstrações quadrimestrais de receita e despesas do fundo, o balanço físico-financeiro das entidades atendidas pelo mesmo e outros demonstrativos;
 
 VI- Encaminhar à contabilidade geral do Município, as demonstrações mencionadas no inciso anterior, após aprovação do Conselho Municipal dos Direitos da Mulher de Paulínia - CMDM;
 

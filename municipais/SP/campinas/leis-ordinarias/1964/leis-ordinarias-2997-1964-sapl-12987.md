@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 248/63 PROCESSO 177
 fonte: "https://sapl.campinas.sp.leg.br/norma/12987"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/12987/12987_texto_integral.pdf"
 sha256_fonte: "1df980b14e1b4e2b10d8d603a5ebf0a2452e688d3d7e823809eb2720dd62e67a"
-sha256_texto: "92c3c39272c6098deebfe29701c5ef996c0049c42b702edbd1fa6b939ae785e6"
+sha256_texto: "66e8308757f34c071c86def05963a1daa302395a0b010af9326d07832aae6d97"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE GUILHERME SEVERINO GARGANTINI A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada GUILHERME SEVERINO GARGANTINI, a Rua 9 do Jardim IV Centenário, que tem início na Rua 7 e término na Rua 11 do mesmo loteamento.
+**Artigo 1°** - Fica denominada GUILHERME SEVERINO GARGANTINI, a Rua 9 do Jardim IV Centenário, que tem início na Rua 7 e término na Rua 11 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 3 de janeiro
 
 LUIZ G. DA SILVA LEITE. Respondendo pelo cargo de Diretor do Departamento do Expediente.
 
-Números de Toques ­ 721
+Números de Toques - 721
 

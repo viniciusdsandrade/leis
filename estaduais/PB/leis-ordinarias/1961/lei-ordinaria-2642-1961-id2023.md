@@ -21,9 +21,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica criado, no município de Serra da Raiz, o distrito de Sertaozinho, com séde no povoado de igual nome, que é elevado a categoria de vila, com os limites seguintes:
 
-a) ao norte, com o distrito de Duas Estradas, a partir do quilômetro 271, da R.F.N., em Camaratuba, seguindo pela estra da de Sertaozinho até Antônio de Sena, daí pela antiga estradade Serra da Raiz a Lagôa de Baixo, seguindo ate Guabiraba, proprie- dade de Julio Nogueira, que fica pertencendo a Sertaozinho, se - que ainda até encontrar a estrada de rodagem que vem de Istaca - da, onde limita-se com o município de Araçagi;
+a) ao norte, com o distrito de Duas Estradas, a partir do quilômetro 271, da R.F.N., em Camaratuba, seguindo pela estra da de Sertaozinho até Antônio de Sena, daí pela antiga estradade Serra da Raiz a Lagôa de Baixo, seguindo ate Guabiraba, propriedade de Julio Nogueira, que fica pertencendo a Sertaozinho, se - que ainda até encontrar a estrada de rodagem que vem de Istaca - da, onde limita-se com o município de Araçagi;
 
-b) ao nascente, com os municípios de Araçagi, Guarabi- ra e Pirpirituba, pela estrada de rodagem de Estocada e Sertao - zindo;
+b) ao nascente, com os municípios de Araçagi, Guarabira e Pirpirituba, pela estrada de rodagem de Estocada e Sertao - zindo;
 
 c) ao Sul, com o município de Belém, até a propriedade de Boa Ventura dos Liras;
 
@@ -89,7 +89,7 @@ GOVÊRNO DA PA Cartorio de Registro Civil de Pessoas Na hei em vigor.
 
 - 6 złą rem, as funções isoladas ou as integrantes de Séries Funcio - naia da Tabela Numérica de Mensalistas, bem assim as funções vinculadas à escala de extranumerário-diarista.
 
-**Art. 78** - O art. 12 da Lei n° 1.074, de 12 de no- vembro de 1954, passará a ter a seguinte redação: "o funcionário que permanecer - na atividade após atingir o limite legal da aposentadoria facultativa, perceberá um adi- cional de 20% (vinte por cento) sôbre seus vencimentos, perdendo, entretanto, aposentar-se, o direito às vantagens concedi das pelos incisos I, II e III, do art. 210 , da Lei n° 952, de 5 de novembro de 1953. "Parágrafo único - E assegurado aos funcionários que, na data da publicação da presente lei, tenham atingido o limite da aposentadoria, o direito àquelas vantagens."
+**Art. 78** - O art. 12 da Lei n° 1.074, de 12 de novembro de 1954, passará a ter a seguinte redação: "o funcionário que permanecer - na atividade após atingir o limite legal da aposentadoria facultativa, perceberá um adicional de 20% (vinte por cento) sôbre seus vencimentos, perdendo, entretanto, aposentar-se, o direito às vantagens concedi das pelos incisos I, II e III, do art. 210 , da Lei n° 952, de 5 de novembro de 1953. "Parágrafo único - E assegurado aos funcionários que, na data da publicação da presente lei, tenham atingido o limite da aposentadoria, o direito àquelas vantagens."
 
 **Art. 88** - Para ocorrer às despesas com a execução da presente Lei, no próximo exercício, fica o Chefe do Poder Executivo autorizado a abrir crédito especial até à importân - cia de Cr$ 610.000.000 (seiscentos e dez milhões de cruzei ros).
 

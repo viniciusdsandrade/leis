@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8152"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8152/8152_texto_integral.pdf"
 sha256_fonte: "b38e0a94b976b759995dcfdf89765f3d10bda1f13eb8cb353068bdf0fccf6f45"
-sha256_texto: "9047b719816ea54842511e3bbf1edbd74da2e107999044127ccfc1fb9eb9dd0c"
+sha256_texto: "a4dda4a8e6426d0d602e1d5a9ac448df26b51a89416f5a063126218684b092f9"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.280 DE 23 DE MAIO DE 2005 DENOMINA RUA DILERMANDO MANOEL DOS SANTOS,
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada RUA DILERMANDO MANOEL DOS SANTOS, a Rua 11 do Arruamento e Loteamento Morada das Nascentes no Distrito de Joaquim Egídio, com início na Rua Antonio Reolon e término na Rua 09.
+**Art. 1º** - Fica denominada RUA DILERMANDO MANOEL DOS SANTOS, a Rua 11 do Arruamento e Loteamento Morada das Nascentes no Distrito de Joaquim Egídio, com início na Rua Antonio Reolon e término na Rua 09.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogada em seu inteiro teor a Lei nº. 11. 365 de 25 de setembro de 2002. Campinas, 23 de maio de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Prot. 05/08/04440 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogada em seu inteiro teor a Lei nº. 11. 365 de 25 de setembro de 2002. Campinas, 23 de maio de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Prot. 05/08/04440 Autoria: Vereador Dário Saadi

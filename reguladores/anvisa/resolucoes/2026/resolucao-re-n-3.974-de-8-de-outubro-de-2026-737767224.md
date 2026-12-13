@@ -256,31 +256,31 @@ Luva de Exame Descartável de Nitrila LUMED
 
 DOC MED COMERCIO IMPORTACAO E EXPORTACAO LTDA / 66.877.184/0001-80
 
-Maira Avental Cirúrgico SSMMS e Laminado Respirável
+Maira™ Avental Cirúrgico SSMMS e Laminado Respirável
 
 25351.178989/2026-54 / 10360810090
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 1050350260
 
-Maira Avental Cirúrgico SSMMS
+Maira™ Avental Cirúrgico SSMMS
 
 25351.179158/2026-08 / 10360810094
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 1051654262
 
-Maira Avental Cirúrgico BVB
+Maira™ Avental Cirúrgico BVB
 
 25351.179072/2026-77 / 10360810093
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 1050594266
 
-Maira Avental Cirúrgico SMS
+Maira™ Avental Cirúrgico SMS
 
 25351.178994/2026-67 / 10360810091
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 1050396260
 
-Maira Avental Cirúrgico SMS-F-SMS
+Maira™ Avental Cirúrgico SMS-F-SMS
 
 25351.179047/2026-93 / 10360810092
 
@@ -472,7 +472,7 @@ Cadeiras para exame/tratamento odontológico
 
 GRIFOLS BRASIL LTDA / 02.513.899/0001-71
 
-Luminex® 200
+Luminex® 200™
 
 25351.165197/2026-10 / 80134860325
 
@@ -646,7 +646,7 @@ PRP FAST
 
 LIFE TECHNOLOGIES BRASIL COMERCIO E INDUSTRIA DE PRODUTOS PARA BIOTECNOLOGIA LTDA / 63.067.904/0001-54
 
-Família de Incubadoras de CO2 Heracell
+Família de Incubadoras de CO2 Heracell™
 
 25351.166049/2026-12 / 10358949008
 

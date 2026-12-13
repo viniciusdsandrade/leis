@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 CINE GOVÊRNO DA PARAIBA
 
-LEI N.º 2.725 , de 2 JANEIRO de de 19 62 Autoriza o Govêrno do Estado a abrir crédito para fim que especifi ca .
+LEI N.º 2.725 , de 2 JANEIRO de de 19 62 Autoriza o Govêrno do Estado a abrir crédito para fim que especifica .
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Autoriza o Govêrno do Estado a abrir un crédito especial de G$700.000,00(setecentos mil cruzei - ros), destinado à construção de un prédio para a Coletoria Estadual de Teixeira.
 
-**Art. 22** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposiçoes en contrá- rio. Palácio do Govêrno do Estado da Paraíba, am João Pessoa, 2. de janeiro de 1962; 73º da Proclama - ção da República.
+**Art. 22** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposiçoes en contrário. Palácio do Govêrno do Estado da Paraíba, am João Pessoa, 2. de janeiro de 1962; 73º da Proclama - ção da República.

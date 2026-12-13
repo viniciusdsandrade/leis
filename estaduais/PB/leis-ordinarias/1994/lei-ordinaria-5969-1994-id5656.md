@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.969 ' de 25 de novembro de 19 94
 
-Dispõe sobre a Estrutura Organizacio- nal básica do Instituto de Terras e Planejamento Agrícola do Estado da Pa- raíba - INTERPA-PB, e dá outras provi- dências.
+Dispõe sobre a Estrutura Organizacional básica do Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 12** - A estrutura organizacional básica do Ins- tituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, criado pela Lei 5.517, de 28 de novembro de 1991, au- tarquia estadual, vinculada à Secretaria de Agricultura, Irrigação e Abastecimento, é a definida com esta Lei e pelo Regimento Inter- no a ser aprovado por Decreto do Chefe do Poder Executivo.
+**Art. 12** - A estrutura organizacional básica do Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB, criado pela Lei 5.517, de 28 de novembro de 1991, autarquia estadual, vinculada à Secretaria de Agricultura, Irrigação e Abastecimento, é a definida com esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
 
 **Art. 22** - A Administração do INTERPA-PB compõe-se de:
 
@@ -75,7 +75,7 @@ e) Núcleo de Recursos Fundiár ios (NUREF)
 
 f) Núcleo de Cartogr afia e Agrimen sura (NCART)
 
-g) Núcleo Juridico (NUJUR) g.1.) Setor de Discrim inação e Regular iza- ção (SEDIR) g.2.) Setor de Titulacã o (SETIT)
+g) Núcleo Juridico (NUJUR) g.1.) Setor de Discrim inação e Regular ização (SEDIR) g.2.) Setor de Titulacã o (SETIT)
 
 h) Núcleo de Adminis tração (NUCAD) h.1.) Setor de Pessoal (SEPES) h. 2.) Setor de Recursos Humanos (SERHU) h. 3.) Setor de Serviços Gerais e Transpo rte (SEGET) h. 4.) Setor de Materia l e Patrimôn io(SEMA P) h.5.) Setor de Revisão e Reprogra fia(SETR E)
 
@@ -87,11 +87,11 @@ j) Núcleos Regiona is (NUREG)
 
 I - O Secretá rio da Agricul tura, Irrigaçã o e Abas- tecimen to, que exercerá a Presidên cia;
 
-II - O Diretor Presiden te do INTERPA -PB que exerce- rá a Secreta ria Executiv a;
+II - O Diretor Presiden te do INTERPA -PB que exercerá a Secreta ria Executiv a;
 
 \* GOVERNO DO ESTADO DA PARAIBA -3-
 
-III - O Superi ntende nte Region al do Institu to Nacio- nal de Coloni zação e Reform a Agrári a (INCRA) ;
+III - O Superi ntende nte Region al do Institu to Nacional de Coloni zação e Reform a Agrári a (INCRA) ;
 
 IV - O Presid ente da Federa ção dos Trabal hadore s na Agricu ltura do Estado da Paraíb a (FETAG );
 
@@ -99,19 +99,19 @@ V - O Presid ente da Federa ção da Agricu ltura do Estado da Paraíb a (FAEPA 
 
 VI - O Presid ente da Empres a Estadu al de Pesqui sa A gropec uária da Paraíb a (EMEPA -PB);
 
-VII - O Presid ente da Empres a Paraiba na de Abaste ci- mento e Serviço s Agríco las (EMPASA);
+VII - O Presid ente da Empres a Paraiba na de Abaste cimento e Serviço s Agríco las (EMPASA);
 
 VIII - O Presid ente do Sindic ato dos Funcio nários do INTERP A-PB.
 
 Art. 4Q - As atribui ções e compet ências dos órgãos que integra m a estrutu ra, objeto desta lei serão definid as no Regime g to Interno INTERPA, a ser baixad o por decreto govern amenta l.
 
-Art. SQ - O quadro de direção do INTERPA é o cons- tante do anexo único a esta lei, cujos cargos perceb erão os venci- mentes e vantag ens atribuí das aos cargos de igual simbol ogia da Admi nistraç ão Direta do Estado .
+Art. SQ - O quadro de direção do INTERPA é o constante do anexo único a esta lei, cujos cargos perceb erão os venci- mentes e vantag ens atribuí das aos cargos de igual simbol ogia da Admi nistraç ão Direta do Estado .
 
 Art. 6Q - Ficam conval idados os atos técnico s e admin istrativ os executa dos desde a criação do Institu to, e necess á- rio ao seu funcion amento .
 
 Art. 7Q - Esta lei entra em vigor na data de sua publica ção, revoga ndo-se as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 25 de novembro de 1994; 1060 da Proclam ação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 25 de novembro de 1994; 1060 da Proclam ação da República.
 
 â GO VER NO DO ESTADO DA PAOAIBA -4-
 

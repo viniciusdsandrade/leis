@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade públi ca a Associação do Magistério Público do Estado da Paraíba (AMPEP), sociedade civil, fundada em 24 de março de 1974, com sede e foro jurídico, na cidade de João Pessoa.
 
-**Art. 2º** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 14 de novembro de 1975; 87º da Proclamação da Re- pública.
+**Art. 2º** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 14 de novembro de 1975; 87º da Proclamação da República.

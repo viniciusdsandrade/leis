@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 “Art. 22. ..............................................................................................................
 
-VI - organizar e ministrar cursos voltados à qualiﬁcação e ao aprimoramento de servidores públicos da Administração Direta e Indireta do Estado;
+VI - organizar e ministrar cursos voltados à qualificação e ao aprimoramento de servidores públicos da Administração Direta e Indireta do Estado;
 
 VII - auxiliar e substituir o Chefe da ESPGE em suas ausências e impedimentos, bem como desempenhar outras atribuições discriminadas no Regimento Interno da Procuradoria-Geral do Estado ou da ESPGE.
 
@@ -35,13 +35,13 @@ VII - auxiliar e substituir o Chefe da ESPGE em suas ausências e impedimentos, 
 
 III - organizar os cursos de treinamento e aperfeiçoamento, extensão e demais atividades culturais, estabelecendo o programa de estudos e as respectivas atividades; ..................................................................................................................................
 
-V - desenvolver atividades de pesquisa e de difusão do conhecimento jurídico com observância ao enfoque multidisciplinar, ao princípio da autonomia didático-cientíﬁca e aos problemas da comunidade, podendo:
+V - desenvolver atividades de pesquisa e de difusão do conhecimento jurídico com observância ao enfoque multidisciplinar, ao princípio da autonomia didático-científica e aos problemas da comunidade, podendo:
 
 a) promover congressos e simpósios com vistas ao debate de temas relacionados às atribuições funcionais da Procuradoria-Geral do Estado;
 
 b) realizar cursos e seminários direcionados aos Procuradores e servidores da Procuradoria-Geral do Estado;
 
-c) organizar e ministrar cursos voltados à qualiﬁcação e ao aprimoramento de servidores públicos da Administração Direta e Indireta do Estado;
+c) organizar e ministrar cursos voltados à qualificação e ao aprimoramento de servidores públicos da Administração Direta e Indireta do Estado;
 
 d) patrocinar a edição de periódicos, livros e outras publicações;
 
@@ -103,11 +103,11 @@ V - Corpo Residente.
 
 “Art. 24-A. Fica instituído, no âmbito da Procuradoria-Geral do Estado, o Programa de Residência Jurídica, programa de treinamento em serviço abrangendo atividades de ensino, pesquisa e extensão, geridas pela Escola Superior da Procuradoria-Geral do Estado, com os seguintes objetivos:
 
-I - promoção e continuidade dos processos de formação e capacitação cientíﬁca e tecnológica dos profissionais da área jurídica;
+I - promoção e continuidade dos processos de formação e capacitação científica e tecnológica dos profissionais da área jurídica;
 
 LEI COMPLEMENTAR 287 (9826494) SEI 00003.004461/2023-26 / pg. 2
 
-II - promoção e continuidade dos processos de desenvolvimento cientíﬁco, tecnológico e de inovação, com o fomento da pesquisa básica ou aplicada de caráter cientíﬁco na área jurídica e de políticas públicas;
+II - promoção e continuidade dos processos de desenvolvimento científico, tecnológico e de inovação, com o fomento da pesquisa básica ou aplicada de caráter científico na área jurídica e de políticas públicas;
 
 III - o desenvolvimento de novos serviços e processos de trabalho na área jurídica e de políticas públicas.
 
@@ -117,11 +117,11 @@ III - o desenvolvimento de novos serviços e processos de trabalho na área jur�
 
 **§ 1º** Os Alunos-Residentes assistirão a aulas, palestras, além de outras atividades organizadas pela ESPGE, receberão orientações teóricas e práticas sobre o exercício da advocacia pública por meio de atividades de apoio aos Procuradores do Estado, tais como pesquisas de legislação, de doutrina e de jurisprudência, preparação de minutas de ofícios, pareceres, relatórios, boletins, promoções, despachos e demais peças jurídicas, podendo contar com um preceptor.
 
-**§ 2º** O Programa de Residência Jurídica será organizado, ﬁscalizado e acompanhado pela Escola Superior da PGE, a quem caberá:
+**§ 2º** O Programa de Residência Jurídica será organizado, fiscalizado e acompanhado pela Escola Superior da PGE, a quem caberá:
 
-I - deﬁnir os programas de aperfeiçoamento proﬁssional em conformidade com as áreas de atuação da PGE;
+I - definir os programas de aperfeiçoamento profissional em conformidade com as áreas de atuação da PGE;
 
-II - identiﬁcar as instituições de ensino com potencialidade para a formalização de parcerias;
+II - identificar as instituições de ensino com potencialidade para a formalização de parcerias;
 
 III - definir as áreas de atuação dos residentes jurídicos nas rotinas de trabalho da PGE;
 
@@ -167,13 +167,13 @@ IV - outras hipóteses previstas em regulamento.
 
 **§ 2º** O Residente Jurídico que solicitar o seu desligamento sem aviso prévio deverá devolver o valor correspondente a 1 (uma) bolsa recebida.
 
-**§ 3º** O Residente Jurídico deve entregar, bianualmente, artigo cientíﬁco ou trabalho de pesquisa acadêmica, ﬁcando autorizada a sua publicação na Revista da PGE ou da Residência Jurídica, após a devida aprovação pela ESPGE.
+**§ 3º** O Residente Jurídico deve entregar, bianualmente, artigo científico ou trabalho de pesquisa acadêmica, ficando autorizada a sua publicação na Revista da PGE ou da Residência Jurídica, após a devida aprovação pela ESPGE.
 
-**§ 4º** Ao ﬁnal da Residência, o Residente Jurídico receberá certiﬁcado de conclusão, conforme definido pela ESPGE.
+**§ 4º** Ao final da Residência, o Residente Jurídico receberá certificado de conclusão, conforme definido pela ESPGE.
 
-**§ 5º** O certiﬁcado de conclusão no Programa de Residência Jurídica poderá ser considerado como critério classiﬁcatório ou de desempate em concursos públicos para cargo efetivo da Administração Pública estadual, conforme regras deﬁnidas em edital.” (NR)
+**§ 5º** O certificado de conclusão no Programa de Residência Jurídica poderá ser considerado como critério classificatório ou de desempate em concursos públicos para cargo efetivo da Administração Pública estadual, conforme regras definidas em edital.” (NR)
 
-“Art. 25. A Procuradoria-Geral do Estado ﬁca autorizada a utilizar os recursos do Fundo de Modernização da Procuradoria para o desenvolvimento das atividades da Escola Superior da Procuradoria Geral do Estado.” (NR)
+“Art. 25. A Procuradoria-Geral do Estado fica autorizada a utilizar os recursos do Fundo de Modernização da Procuradoria para o desenvolvimento das atividades da Escola Superior da Procuradoria Geral do Estado.” (NR)
 
 “Art. 26. ...............................................................................................................
 

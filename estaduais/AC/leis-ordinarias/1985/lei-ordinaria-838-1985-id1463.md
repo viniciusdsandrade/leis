@@ -108,5 +108,3 @@ baixado_em: 2026-10-13
 **Governador do Estado do Acre**
 
 **OBS:** Referidos anexos estão à disposição na Subsecretaria de Atividades Legislativas.
-
-SEITE \\\*Arabisch 3

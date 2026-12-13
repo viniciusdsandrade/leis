@@ -21,6 +21,6 @@ O Presidente da Assembléia faz saber que o Poder Legig lativo do Estado decreta
 
 Art. 1e - Fica concedida à Organização das Voluntárias; Núcleo de João Pessos, e à Federação das Bandeirantes do Bra - s11, Distrito de João Pessoa, uma subvenção mensal de ( ...... 10.000,00 ( dez mil cruzeiros ), distribuida en partes 1guais para cada organização.
 
-Art. 2ª - Para ocorrer com as despesas decorrentes deg ta Lei no presente exercício, fica o Poder Executivo autoriza- do a abrir un crédito especial de (9 h0.000,00 ( quarenta m11 cruzeiros ).
+Art. 2ª - Para ocorrer com as despesas decorrentes deg ta Lei no presente exercício, fica o Poder Executivo autorizado a abrir un crédito especial de (9 h0.000,00 ( quarenta m11 cruzeiros ).
 
 **Art. 39** - A presente Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 22 de Fevereiro de 1956. PRESIDENTE вівена вла 10 SECRETARIO mando it но ла 2ª SECRETARIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 28-FEVERETRO-1956.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6426"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6426/6426_texto_integral.pdf"
 sha256_fonte: "4d417730913ffeed1033516fc991ffc7ccbb4401cd0e595007bdf25729903d76"
-sha256_texto: "05da3f9c65648b19df5ed8ae4dec41cf4661208e2b11b84f1a0b282e24949e63"
+sha256_texto: "60de753b7c090c464a59b0494c12e6f6f88a63cff5b55f596ed767d241d175b2"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA DR. PAULO ROBERTO DE SOUZA MARQUES UMA VIA PÚBLICA DO MUNICÍPIO D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Paulo Roberto de Souza Marques as Ruas 8 Jardim Campo Belo, 2ª Gleba e H do Jardim Campo Belo, com início na Rua 9 e término na avenida sem designação do segundo.
+**Artigo 1º** - Fica denominada Rua Paulo Roberto de Souza Marques as Ruas 8 Jardim Campo Belo, 2ª Gleba e H do Jardim Campo Belo, com início na Rua 9 e término na avenida sem designação do segundo.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 02 de outubro de 1995
 

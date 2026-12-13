@@ -34,17 +34,3 @@ Faço saber que o Poder Legislativo Estadual decreta e eu promulgo a seguinte Le
 Governador
 
 Publicada no DOE do dia 26/12/2018.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-**\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_**
-
-**PALÁCIO REPÚBLICA DOS PALMARES**
-
-Rua Cincinato Pinto s/n – Centro – Maceió/AL – CEP 57020-050
-
-Tel: 0\*\* 82 3315-2004 – FAX : 0\*\* 82 3315-2002
-
-YNR 1101-4223/2018

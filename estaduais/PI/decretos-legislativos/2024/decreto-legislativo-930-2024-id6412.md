@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 05 de dezembro de 2024.
 
-DECRETO LEGISLATIVO Nº 930 DE 26 DE NOVEMBRO DE 2024 Dispõe sobre a concessão da "Medalha do Mérito Legislativo Dr. Dirceu Arcoverde" ao Dr. Charlles Anderson Bonﬁm Veloso, por relevantes serviços prestados à saúde no estado do Piauí.
+DECRETO LEGISLATIVO Nº 930 DE 26 DE NOVEMBRO DE 2024 Dispõe sobre a concessão da "Medalha do Mérito Legislativo Dr. Dirceu Arcoverde" ao Dr. Charlles Anderson Bonfim Veloso, por relevantes serviços prestados à saúde no estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos da Resolução nº 175, de 04 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
 
@@ -53,7 +53,7 @@ Senhor Charlles Anderson Bonfim Veloso,
 
 Tenho a satisfação de comunicar a Vossa Senhoria, que acolhendo proposição do Deputado Marden Menezes, a Assembleia Legislativa do Estado do Piauí aprovou, com base na Resolução nº 384, de 14 de junho de 2006, e em consonância com o Regimento Interno desta Casa Legislativa, conceder ao nobre Médico, em reconhecimento aos relevantes serviços prestados à saúde no Estado do Piauí, a Medalha do Mérito Legislativo "Dr. Dirceu Arcoverde" , materializada através do Decreto Legislativo nº 930, de 26 de novembro de 2024, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

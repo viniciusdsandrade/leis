@@ -27,7 +27,7 @@ o GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Ar!. 3° Esta Lei entra em vigor na data de sua publicação.
 
-Ar!. 4° Revogam- se as disposições em contrário .
+Ar!. 4° Revogam-se as disposições em contrário .
 
 PALÁClO DO GOVERNO DO ESTADO DA PARAÍBA. em Joiio Pessoa, 10 de junho , de 2010; 122" da Proclamação du República.
 

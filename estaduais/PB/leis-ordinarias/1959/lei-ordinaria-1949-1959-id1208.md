@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.949, de 14 de Janeiro de 19 59 Autoriza o Govêrno do Estado a firmar protocolo com Instituto Brasileiro de Geogra - fia e Estatística. • Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a fir- mar com o Instituto Brasileiro de Geografia e Estatística, u m protocolo adicional à Convençao Nacional de Estatística, assina- da em l1 de Agôsto de 1936, com o objetivo de promover a transfe rência do Departamento Estadual de Estatística à administração daquele Instituto.
+LEI N. 1.949, de 14 de Janeiro de 19 59 Autoriza o Govêrno do Estado a firmar protocolo com Instituto Brasileiro de Geogra - fia e Estatística. • Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a firmar com o Instituto Brasileiro de Geografia e Estatística, u m protocolo adicional à Convençao Nacional de Estatística, assinada em l1 de Agôsto de 1936, com o objetivo de promover a transfe rência do Departamento Estadual de Estatística à administração daquele Instituto.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 14 de Janeiro de 1959, 71º da Proclamação da República,
 

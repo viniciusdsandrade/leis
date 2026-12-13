@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002358
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas.
 
 Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no paragrafo unico do artigo 2. da Carta-Circular n. 2.172, de 22.05.91, comunicamos que:
 
-**Art. 1..** Fica alterado o valor-limite dos che- ques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para Cr! 2.999.999,99 (dois milhoes, novecen- tos e noventa e nove mil, novecentos e noventa e nove cruzeiros e no- venta e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante.
+**Art. 1..** Fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para Cr! 2.999.999,99 (dois milhoes, novecentos e noventa e nove mil, novecentos e noventa e nove cruzeiros e noventa e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante.
 
 **Art. 2..** As faixas constantes da transacao PESP550 do SISBACEN serao ajustadas, a partir da data-base de 12.04.93, para os seguintes valores em Cr!:
 

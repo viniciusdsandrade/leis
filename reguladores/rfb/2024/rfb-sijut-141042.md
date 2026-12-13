@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141042
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141042/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141042"
-sha256_texto: "a9d270d0f66e11d884abdf6fd6f32579c45b9e3c3a3766fa074b05854ed7dc06"
+sha256_texto: "046e32dfe22f111f7341a4059f6ca96acbefc54370861538ded0c104e56506ae"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98325, de 27 de setembro de 2024
@@ -104,7 +104,7 @@ Aprovada a Solução de Consulta, nos termos do art. 48 da Lei nº 9.430, de 27 
 
 (Assinado Digitalmente) (Assinado Digitalmente) Adriana Kindermann Speck Juliana Cordeiro Coutinho Auditora-Fiscal da Receita Federal do Brasil Auditora-Fiscal da Receita Federal do Brasil Membro Membro
 
-4 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+4 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 (Assinado Digitalmente) (Assinado Digitalmente) Sílvia de Brito Oliveira Marli Gomes Barbosa Auditora-Fiscal da Receita Federal do Brasil Auditora-Fiscal da Receita Federal do Brasil Relatora Ad Hoc Membro Ad Hoc
 

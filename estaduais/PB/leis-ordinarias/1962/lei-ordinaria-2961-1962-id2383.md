@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e
 
 **Art. 1º** - Fica criada a Escola Normal Estadual de Sapé, destinada à fomação de professoras primárias, através do curso pedagogico (Ensino Morael do 2ª Ciclo).
 
-**Art. 2º** - A Escolo Normal Estadual de Sapé ninistrará o curso pedagógico an três (3) series anuais, devendo observar todos os pre- ceitos constantes de legislação do ensino em vigor e seguir a orientação e- nonada da Divisão do Ensino Normal de Deportonento de Educação.
+**Art. 2º** - A Escolo Normal Estadual de Sapé ninistrará o curso pedagógico an três (3) series anuais, devendo observar todos os preceitos constantes de legislação do ensino em vigor e seguir a orientação e- nonada da Divisão do Ensino Normal de Deportonento de Educação.
 
 **Art. 3º** - Para constar do corpo adinistrativo e docen te da Escola Normal Estadual de Sapé, ficam criados os seguintes cargos: 1 Diretor..................... Padrão "" 1 Secretário.................... 20 Professores Catedraticos ......ạ "g" 1 Dibliotecóriafrmivista...... " "G" 2 Escriturários Datilógrafos ..... " "" 1 1º - Os cargos de Diretor e de Secretário são de pro- vinento em coniscão. : 29 - Ce denis corgos do corpo adhinistretivo serão de previnento efetivo.
 
@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e
 
 Art. 6e - Fica autorizado o Govêrno do Estado a constru ir o prédio pora instolação da Escola Horal Estodual de Sapé, podendo fazer acôrdos con o Govêrno Federal, através do INEP, con a Prefeitura Hunicipal de Sané e ainda com as Instituições Públicas e Porticulares do Lunicípio, para construção do prédio, instalação e funcionanento da Escola referida.
 
-**Art. 7º** - Fica igualmente nutorizado o Governo do Esta- do a abrir o crédito especial até a import ncia de 0$ 20.000.000,00 ( vinte milhões de cruseiros ), para construção do prédio da Escola Normal Estadual de Sapé.
+**Art. 7º** - Fica igualmente nutorizado o Governo do Estado a abrir o crédito especial até a import ncia de 0$ 20.000.000,00 ( vinte milhões de cruseiros ), para construção do prédio da Escola Normal Estadual de Sapé.
 
 **Art. 3º** - A serinção das disciplinas ministradas no cur so pedagógico na Escolo lernal Estadual de Sapé, será a adotada no Instituto de Cducação do Astado.
 

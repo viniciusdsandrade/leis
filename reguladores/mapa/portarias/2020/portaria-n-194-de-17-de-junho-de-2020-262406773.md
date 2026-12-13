@@ -111,7 +111,7 @@ d) das Superintendências Federais de Agricultura, Pecuária e Abastecimento, ob
 
 **Parágrafo único.** A competência de que trata o caput deste artigo poderá ser subdelegada pelos titulares das unidades administrativas e entidades vinculadas conforme o disposto no inciso I deste artigo, observado o disposto no § 3º do art. 3º do Decreto nº 10.193, de 2019.
 
-**Art. 4º** A delegação de competência de que trata o caput do art. 3º desta Portaria estende- se, nas mesmas hipóteses e instâncias de governança:
+**Art. 4º** A delegação de competência de que trata o caput do art. 3º desta Portaria estende-se, nas mesmas hipóteses e instâncias de governança:
 
 I - aos contratos cuja natureza de despesa seja investimento; e
 

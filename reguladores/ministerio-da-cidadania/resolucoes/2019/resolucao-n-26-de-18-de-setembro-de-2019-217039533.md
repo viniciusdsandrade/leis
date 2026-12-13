@@ -43,7 +43,7 @@ Assistência Social - CMAS e o Conselho de Assistência Social do Distrito Feder
 
 II - apoiar os CEAS, os CMAS e o CAS/DF para a estruturação das suas secretarias executivas;
 
-III - acompanhar a implementação do sistema uniﬁcado de inscrições das ofertas e entidades/organizações de assistência social nos Conselhos de Assistência Social - CAS;
+III - acompanhar a implementação do sistema unificado de inscrições das ofertas e entidades/organizações de assistência social nos Conselhos de Assistência Social - CAS;
 
 IV - monitorar os CEAS, os CMAS e o CAS/DF nos aspectos de estruturação, organização e funcionamento e apoiá-los, conforme dispõe o art. 122 da Norma Operacional Básica do Sistema Único de Assistência Social - NOB/SUAS;
 
@@ -51,7 +51,7 @@ V - orientar os CEAS, os CMAS e o CAS/DF sobre o controle social na apreciação
 
 VI - orientar os CEAS, os CMAS e o CAS/DF no acompanhamento da implementação dos instrumentos de planejamento da assistência social; e
 
-VII - identiﬁcar experiências exitosas de atuação conjunta e coordenada de conselhos setoriais com os CAS.
+VII - identificar experiências exitosas de atuação conjunta e coordenada de conselhos setoriais com os CAS.
 
 #### CAPÍTULO II — DA ORGANIZAÇÃO DA COMISSÃO
 
@@ -59,7 +59,7 @@ VII - identiﬁcar experiências exitosas de atuação conjunta e coordenada de 
 
 **Art. 4º** A composição da Comissão de Acompanhamento aos Conselhos de Assistência Social será de 8 (oito) Conselheiros, dentre titulares e suplentes do CNAS.
 
-**Parágrafo único.** A composição será paritária e deﬁnida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
+**Parágrafo único.** A composição será paritária e definida por meio de Resolução do CNAS, que será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
 
 ##### Seção II — Do Funcionamento
 
@@ -99,7 +99,7 @@ VII - identiﬁcar experiências exitosas de atuação conjunta e coordenada de 
 
 **Art. 14.** A cada reunião, a Comissão de Acompanhamento aos Conselhos de Assistência Social apresentará relato das discussões dos assuntos afetos à sua temática, que será apresentado no Plenário do CNAS, para deliberação.
 
-**Parágrafo único.** O relatório ﬁnal das atividades da Comissão de Acompanhamento aos Conselhos de Assistência Social será encaminhado ao Plenário do CNAS, para conhecimento e deliberação.
+**Parágrafo único.** O relatório final das atividades da Comissão de Acompanhamento aos Conselhos de Assistência Social será encaminhado ao Plenário do CNAS, para conhecimento e deliberação.
 
 #### CAPÍTULO III — DISPOSIÇÕES FINAIS
 

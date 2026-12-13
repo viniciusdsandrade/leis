@@ -50,7 +50,7 @@ Anexo à Circular
 
 2 - Campos "agência" ou "dependência": informar o código de compensação da agência, se a instituição for banco, ou da dependência, no caso das demais instituições.
 
-3 - Campo "conta de depósito": informar o número da conta de de- pósito ou de poupança, se for o caso.
+3 - Campo "conta de depósito": informar o número da conta de depósito ou de poupança, se for o caso.
 
 4 - Campo "data da abertura": informar a data da abertura da conta de depósito no formato ddmmaaaa.
 

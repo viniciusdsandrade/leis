@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saolourencodooeste.sc.leg.br/norma/1247"
 fonte_texto: "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/2013/1247/emenda_n._14-2013.pdf"
 sha256_fonte: "5d448db244278329562473164cd946523355575752b50685066c2c291a376c01"
-sha256_texto: "7911f61a001805a9172de9843094aab7e74eb6663f87681693749d9e67350261"
+sha256_texto: "0a19fab452b2ec883f92ce350106d084201d1fd8671417516e528fbec13907a2"
 baixado_em: "2026-10-15"
 ---
 
@@ -39,7 +39,7 @@ IV - de Vereador.
 
 **§ 2°** Considera-se parente, para fins do § 1º, o(a) cônjuge, o companheiro(a) ou qualquer outro parente em linha reta, colateral ou por afinidade, até o terceiro grau, inclusive.
 
-**§ 3º.** Ressalvadas as nomeações para os cargos de provimento efetivo, com prévia aprovação em concurso público, e aqueles decorrentes de mandato eletivo, incluem- se na proibição do § 1°, tanto os cargos de natureza administrativa, quantos os de Presidente, Vice-presidentes e Diretores de Autarquias e Fundações Públicas Municipais.
+**§ 3º.** Ressalvadas as nomeações para os cargos de provimento efetivo, com prévia aprovação em concurso público, e aqueles decorrentes de mandato eletivo, incluem-se na proibição do § 1°, tanto os cargos de natureza administrativa, quantos os de Presidente, Vice-presidentes e Diretores de Autarquias e Fundações Públicas Municipais.
 
 **§ 4º** Considera-se ainda nepotismo para todos os efeitos: 1 - as designações recíprocas efetuadas (nepotismo cruzado):
 

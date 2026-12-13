@@ -1,0 +1,84 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "4034",
+  "data": "1985-03-25",
+  "data_publicacao": "1985-03-26",
+  "titulo": "Lei nº 4.034, de 25 de março de 1985",
+  "slug": "leis-ordinarias-4034-1985",
+  "arquivo_sil": "lei4034-atual.doc",
+  "ementa_sil": "Dispõe sobre o uso e a ocupação do solo urbano do Município de Belo Horizonte e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/4034/1985",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76554ae876015582131c330119",
+  "sil_id_doc_da_norma": "2c907f76554ae876015582131c330119",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/1985/leis-ordinarias-4034-1985.md",
+  "sha256": "085886076ef9a2a6f9c0ed94d1c72dad4752e38ebbba64448be7bfcbeb5ce81d",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-4034-1985.doc",
+  "sha256_fonte": "4a96fba2e17d1dcaa7c2f7a86da0c2a8405c4fc0fd359b81e4f60ae4209647f5",
+  "sha256_corpo": "9c7180da3374f35db1bd4ac4bfb79b620ff5734f3637ffc64945eead2df17357",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-08T01:13:07.676656",
+  "anexos": [
+    {
+      "nome": "Anexo 1-atual.doc",
+      "sil_id_doc_da_norma": "2c907f762d524303012debd1ee6e03aa",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762d524303012debd1ee6e03aa",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-1-atual.doc",
+      "sha256_fonte": "f2c09b88d2942d5f56094e390bc71594c25c76bf9332ae432e84b37a69015d43",
+      "bytes": 320000
+    },
+    {
+      "nome": "Anexo 2.doc",
+      "sil_id_doc_da_norma": "2c907f762df11329012df156d8ac0006",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762df11329012df156d8ac0006",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-2.doc",
+      "sha256_fonte": "baeba3dc6388e5247d2df6e99afeb3e6d3fa1ee40320083ca58948756c38162f",
+      "bytes": 259584
+    },
+    {
+      "nome": "Anexo 3.doc",
+      "sil_id_doc_da_norma": "2c907f762df11329012df15725640008",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762df11329012df15725640008",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-3.doc",
+      "sha256_fonte": "ecc0d9a390c4697a6ef4e0370a4e70526ee587a0976c2658116e493c45765e1c",
+      "bytes": 225280
+    },
+    {
+      "nome": "Anexo 5.doc",
+      "sil_id_doc_da_norma": "2c907f762df11329012df157a3db000a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762df11329012df157a3db000a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-5.doc",
+      "sha256_fonte": "ec6b771b2baf70e01e74d33b7fb5b4eb5857420fb2838ea84cdffd529537824e",
+      "bytes": 1591296
+    },
+    {
+      "nome": "Anexo 6-atual.doc",
+      "sil_id_doc_da_norma": "2c907f762d524303012deb8ede9f0368",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762d524303012deb8ede9f0368",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-6-atual.doc",
+      "sha256_fonte": "d21fa510d8b073fd94051596a2ca30de5004d67309d2eb323d408386068e989e",
+      "bytes": 239104
+    },
+    {
+      "nome": "Anexo 7.doc",
+      "sil_id_doc_da_norma": "2c907f762df11329012df1640cf0000c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762df11329012df1640cf0000c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-7.doc",
+      "sha256_fonte": "27bceee62db02b00185a9e563cb351ed156806afa2636e487de51ebd991c0f83",
+      "bytes": 822272
+    },
+    {
+      "nome": "Anexo 8.doc",
+      "sil_id_doc_da_norma": "2c907f762df11329012df1642f08000e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f762df11329012df1642f08000e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/anexo-8.doc",
+      "sha256_fonte": "f47453b212d73c350b9128913443e9ebd0b6e38be311f9ff1c7deb385d41b87e",
+      "bytes": 228864
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

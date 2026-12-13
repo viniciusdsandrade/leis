@@ -17,19 +17,19 @@ GOV ÊRNO DA PARAIBA
 
 LEI N. 0 5.573 , de 29 de abri l de 19 92
 
-Esta belec e o Quad ro de Pess oal e o Pla- no de Carr eira do Foro Judi cial do Esta do da Para íba, e dá outr as prov idên - cias .
+Esta belec e o Quad ro de Pess oal e o Plano de Carr eira do Foro Judi cial do Esta do da Para íba, e dá outr as prov idên - cias .
 
 O GOV ERNA DOR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
 CAP!TULO I Disp osiçõ es Preli mina res
 
-Art. lQ - O Quad ro de Pess oal do Foro Judi cial do Esta - do da Para íba, que comp reend e uma carr eira únic a, dese nvol ve um con- junto harm õnico de atrib uiçõ es e enca rgos é o estab eleci do nest a Lei.
+Art. lQ - O Quad ro de Pess oal do Foro Judi cial do Esta - do da Para íba, que comp reend e uma carr eira únic a, dese nvol ve um conjunto harm õnico de atrib uiçõ es e enca rgos é o estab eleci do nest a Lei.
 
 CAP!TULO II Dos Carg os e Funç ões
 
 Art. 2Q - O Quad ro de Pess oal do Foro Judi cial comp reeg de:
 
-I - Carg os Efet ivos , de prov imen to ampl o medi ante con- curso de prov as e títul os, resp eitad o o preen chim ento para efei to de carreira~
+I - Carg os Efet ivos , de prov imen to ampl o medi ante concurso de prov as e títul os, resp eitad o o preen chim ento para efei to de carreira~
 
 II - Funç ões de Conf iança , de prov imen to excl usiv o entre ocup antes de cargo efeti vo de carr eira .
 
@@ -39,21 +39,21 @@ te ll .I C A D O N O D . OFICIAL r )F v·f\_~ ' ~ • -.~ DA4A . .
 
 . . 3º' --·· .1 o / 19qµ ··------ 6U IN F. TE C1v'IL - - -
 
--02- Art. JQ - Os carg os efet ivo s, orga niza dos no Grup o Serv idor es do Foro Jud icia l, Sím bolo PJ-S FJ-1 00, ao qua l com pete dese nvo lver ativ idad es de níve is sup erio r, secu ndá rio e pri- már io capa zes de prov iden ciar os serv iços de serv enti a do foro ju- dic ial, com pree nde, para efei to de carr eira , os segu inte s carg os:
+-02- Art. JQ - Os carg os efet ivo s, orga niza dos no Grup o Serv idor es do Foro Jud icia l, Sím bolo PJ-S FJ-1 00, ao qua l com pete dese nvo lver ativ idad es de níve is sup erio r, secu ndá rio e pri- már io capa zes de prov iden ciar os serv iços de serv enti a do foro judic ial, com pree nde, para efei to de carr eira , os segu inte s carg os:
 
-I - Esc rivã o, Sím bolo PJ-S FJ-1 01, priv ativ o de poss uido res de Bac hare lado em Dir eito , a quem com pete dis tri- buir os serv iços , rev isar os proc esso s, e orga nizá -los para a au- diên cia: dati log rafa r os term os de aud iênc ia de asse ntad a, os man - dado s, cart as e outr os atos proc essu ais; com pare cer com ante cedê n- cia às aud iênc ias e acom panh ar o Juiz nas dili gên cias de seu ofí- cio; exe cuta r as intim açõe s na form a da lei; elab orar , na Com arca da Cap ital , a nota de exp edie nte a ser pub lica da no Diá rio da Jus- tiça e afix ar cóp ia no Car tóri o; zela r pela arre cada ção dos imp os- tos e taxa s nos proc esso s em que func iona r; coo rden ar a guar da dos auto s, livr os e docu men tos a seu carg o; sist ema tiza r, em orde m cro noló gica , os auto s livr os e docu men tos em sua guar da; entr ega r os auto s con clus os a quem de dire ito e resp ons abil izar -se pelo s pra- zos de devo luçã o dos mesm os; con fecc iona r map as do mov imen to fo- rens e, men salm ente ; dar cert idõe s nos lim ites de sua com petê ncia ; con feri r e con sert ar tras lade s de auto s para fins de recu rso; au- tent icar cóp ias de qua isqu er peça s ou de docu men tos do proc esso , a lém de outr as iner ente s a seu carg o em virt ude de disp osiç ão lega l ou enco men dada pela auto rida de sup erio r.
+I - Esc rivã o, Sím bolo PJ-S FJ-1 01, priv ativ o de poss uido res de Bac hare lado em Dir eito , a quem com pete dis tri- buir os serv iços , rev isar os proc esso s, e orga nizá -los para a au- diên cia: dati log rafa r os term os de aud iênc ia de asse ntad a, os man - dado s, cart as e outr os atos proc essu ais; com pare cer com ante cedê n- cia às aud iênc ias e acom panh ar o Juiz nas dili gên cias de seu ofício; exe cuta r as intim açõe s na form a da lei; elab orar , na Com arca da Cap ital , a nota de exp edie nte a ser pub lica da no Diá rio da Justiça e afix ar cóp ia no Car tóri o; zela r pela arre cada ção dos imp os- tos e taxa s nos proc esso s em que func iona r; coo rden ar a guar da dos auto s, livr os e docu men tos a seu carg o; sist ema tiza r, em orde m cro noló gica , os auto s livr os e docu men tos em sua guar da; entr ega r os auto s con clus os a quem de dire ito e resp ons abil izar -se pelo s prazos de devo luçã o dos mesm os; con fecc iona r map as do mov imen to fo- rens e, men salm ente ; dar cert idõe s nos lim ites de sua com petê ncia ; con feri r e con sert ar tras lade s de auto s para fins de recu rso; au- tent icar cóp ias de qua isqu er peça s ou de docu men tos do proc esso , a lém de outr as iner ente s a seu carg o em virt ude de disp osiç ão lega l ou enco men dada pela auto rida de sup erio r.
 
-II - Ofi cial de Jus tiça , Sím bolo PJ-S FJ-1 02, priv ativ o de poss uido res de curs o com plet o de 2Q grau , a quem com - pete efet uar cita çõe s, intim açõe s, pris ões , pen hora s, arre stes , se que stro s e dem ais dili gên cias orde nada s pelo Juiz , lavr and o os co~ pete ntes auto s, term os e cert idõe s, na form a da lei; esta r pres en- te às aud iênc ias e exe cuta r as orde ns da auto rida de jud icia l; com - pare cer diar iam ente aos aud itór ios e ao exp edie nte do foro , salv o quan do em dili gên cia; dev olve r ao cart ório os man dado s no praz o fi xado em lei ou pelo juiz ; rea liza r os serv iços de rece bim ento e en treg a dos auto s na resi dên cia do Juiz e mem bros do Min isté rio Pú- blic o; serv ir nas corr eiçÕ es e cum prir as orde ns dita das pelo Cor - rege dor; exe rcer , quan do desi gna do, as funç ões de Com issá rio de Vi gilâ ncia ; soli cita r à auto rida de pol icia l forç a púb lica nec essá ria para efet ivaç ão de dili gên cia; perm anec er no edif ício do aud itór io dura nte o exp edie nte do foro ; apre goa r as part es e faze r a cham ada de teste mun has; faze r preg ões nas aud iênc ias, nas arre mat açõe s e outr os atos jud icia is, assi nan do-o s; afix ar e des afix ar
+II - Oficial de Jus tiça , Sím bolo PJ-S FJ-1 02, priv ativ o de poss uido res de curs o com plet o de 2Q grau , a quem com - pete efet uar cita çõe s, intim açõe s, pris ões , pen hora s, arre stes , se que stro s e dem ais dili gên cias orde nada s pelo Juiz , lavr and o os co~ pete ntes auto s, term os e cert idõe s, na form a da lei; esta r pres ente às aud iênc ias e exe cuta r as orde ns da auto rida de jud icia l; com - pare cer diar iam ente aos aud itór ios e ao exp edie nte do foro , salv o quan do em dili gên cia; dev olve r ao cart ório os man dado s no praz o fixado em lei ou pelo juiz ; rea liza r os serv iços de rece bim ento e en treg a dos auto s na resi dên cia do Juiz e mem bros do Min isté rio Públic o; serv ir nas corr eiçÕ es e cum prir as orde ns dita das pelo Cor - rege dor; exe rcer , quan do desi gna do, as funç ões de Com issá rio de Vi gilâ ncia ; soli cita r à auto rida de pol icia l forç a púb lica nec essá ria para efet ivaç ão de dili gên cia; perm anec er no edif ício do aud itór io dura nte o exp edie nte do foro ; apre goa r as part es e faze r a cham ada de teste mun has; faze r preg ões nas aud iênc ias, nas arre mat açõe s e outr os atos jud icia is, assi nan do-o s; afix ar e des afix ar
 
 -03-
 
 prover os serviços dos auditórios, funcionando como porteiro de au ditório e zelando pelas salas das sessões e audiências; realizar avaliações nos processos em que funcionar; funcionar como porteiro do Tribunal do Juri.
 
-III - Escrevente, Símbolo PJ-SFJ-103, privativo de possuidores de curso de 20 grau, a quem compete datilografar os termos de audiência de assentada, mandados, cartas e outros atos processuais; comparecer com antecedência às audiências e acompa- nhar o Juiz nas diligências; lavrar, por designação da autoridade superior, documentos; funcionar nos feitos cíveis e criminais, em cartório ou fora dele; substituir o Escrivão nos impedimentos, sus peições e outros afastamentos; e executar outras atividades seme- lhantes encomendadas pela autoridade superior;
+III - Escrevente, Símbolo PJ-SFJ-103, privativo de possuidores de curso de 20 grau, a quem compete datilografar os termos de audiência de assentada, mandados, cartas e outros atos processuais; comparecer com antecedência às audiências e acompanhar o Juiz nas diligências; lavrar, por designação da autoridade superior, documentos; funcionar nos feitos cíveis e criminais, em cartório ou fora dele; substituir o Escrivão nos impedimentos, sus peições e outros afastamentos; e executar outras atividades semelhantes encomendadas pela autoridade superior;
 
-IV - Oficial de Serventia, Símbolo PJ-SFJ-104, privativo de detentores de curso de nível médio, a quem compete distribuir, obrigatória e alternadamente, todos os processos entre Juízes e Escrivães; contar as custas e emolumentos nos processos e atos judiciais, de acordo com o Regimento; proceder à contagem de rendimento, juros e cálculos que se fizerem necessários; fazer as contas, cálculos ou verificação determinadas pelo Juiz; registrar em livro próprio, aberto, numerado e rubricado pelo Juiz, as con- tas das custas; proceder às partilhas judiciais; e além de outras correlatas cometidas pela autoridade superior.
+IV - Oficial de Serventia, Símbolo PJ-SFJ-104, privativo de detentores de curso de nível médio, a quem compete distribuir, obrigatória e alternadamente, todos os processos entre Juízes e Escrivães; contar as custas e emolumentos nos processos e atos judiciais, de acordo com o Regimento; proceder à contagem de rendimento, juros e cálculos que se fizerem necessários; fazer as contas, cálculos ou verificação determinadas pelo Juiz; registrar em livro próprio, aberto, numerado e rubricado pelo Juiz, as contas das custas; proceder às partilhas judiciais; e além de outras correlatas cometidas pela autoridade superior.
 
-**§ 10** - Os cargos efetivos compreendem uma sé- rie de trinta e cinco referências horizontais, correspondendo cada uma ao acréscimo de um por cento (1%) sobre o vencimento imediata- mente anterior, iniciando no segundo ano de efetivo exercício até o trigésimo quinto, de forma automática, considerado como adicio- nal por tempo de serviço.
+**§ 10** - Os cargos efetivos compreendem uma série de trinta e cinco referências horizontais, correspondendo cada uma ao acréscimo de um por cento (1%) sobre o vencimento imediatamente anterior, iniciando no segundo ano de efetivo exercício até o trigésimo quinto, de forma automática, considerado como adicional por tempo de serviço.
 
 **§ 20** - Os cargos desdobram-se em três (03) categorias, progressivamente de 1ª a 3ª, com quantidade definida em cada uma, equivalendo à entrância judicial respectiva, podendo, nas 2ª e 3ª entrâncias, serem preenchidos, na forma desta Lei, con siderando-se:
 
@@ -69,17 +69,17 @@ II - merecim ento, onde sejam conside radas a assiduid ade, a pontuali dade, e a
 
 § so - Poderá haver acesso a cargo diverso ,na mesma entrânc ia, dentro do Grupo Ocupaci onal definido nesta Lei, quando não houver optante à promoçã o, observad a a existên cia de vaga e titulaçã o apropria da.
 
-**§ 60** - Para efeito do parágraf o anterio r o Tribuna l de Justiça publica rá edital com o número de cargos e va- gas no Quadro para promoçã o.
+**§ 60** - Para efeito do parágraf o anterio r o Tribuna l de Justiça publica rá edital com o número de cargos e vagas no Quadro para promoçã o.
 
-**§ 70** - Quando o numero de candida tos for su- perior ao número de vagas procede r-se-á a concurso de acesso, res- peitado , no que couber, o estabele cido no parágraf o 20, deste ar- tigo.
+**§ 70** - Quando o numero de candida tos for superior ao número de vagas procede r-se-á a concurso de acesso, respeitado , no que couber, o estabele cido no parágraf o 20, deste artigo.
 
-**§ 80** - Cada cargo compreen de três níveis ver- ticais, em cada entrânc ia, na ordem crescen te de A a C, dando-se a ascensão de urna a outra por ato do Presiden te do Tribuna l de Jus- tiça, após requerim ento do interess ado, observan do-se:
+**§ 80** - Cada cargo compreen de três níveis verticais, em cada entrânc ia, na ordem crescen te de A a C, dando-se a ascensão de urna a outra por ato do Presiden te do Tribuna l de Justiça, após requerim ento do interess ado, observan do-se:
 
 I - Para a Classe A, aqueles que preenche rem os requisit os para o provime nto inicial;
 
 I - Para a Classe B, os que contem com:
 
-a) curso de aperfeiç oamento em institui ção oficial ou reconhe cida, ministra do pelo Tribuna l de Justiça ou a sua ordem; treiname nto, curso específi co; ou
+a) curso de aperfeiç oamento em institui ção oficial ou reconhe cida, ministra do pelo Tribuna l de Justiça ou a sua ordem; treiname nto, curso específico; ou
 
 b) escolari dade de nível superio r não com- preendid a na exigênc ia para o provime nto inicial do cargo; ou
 
@@ -95,7 +95,7 @@ CAP!TULO III Das Funçõe s de Confia nça
 
 Art. 4Q - Ficam criada s as seguin tes funçõe s de Confia nça:
 
-I - Depos itário Públic o, Símbol o PJ-FC- 1, pri vativo de detent ores de curso de 2Q grau, a quem compet e recebe r, guarda r, conser var e admini strar os bens que lhe forem judici al- mente confiad os e entreg á-los a quem de direito median te determ i- nação do Juiz; arrecad ar os frutos ou rendim entos dos bens sob sua guarda ; comuni car ao Juiz, sob pena de respon sabilid ade, da neces- sidade de venda em praça ou leilão dos bens deposi tados sujeito s a deterio ração ou de excess ivo custo de manute nção; escritu rar os produt os das vendas e de todas as despes as realiza das com a con- servaçã o e admini stração dos bens, em livro especi al, aberto , nume rado e rubrica do pelo Juiz do Foro; levant ar o balanc ete mensal da escritu ração e submet ê-lo, acompa nhados dos docume ntos respec ti- vos, ao exame e aprova ção do Direto r do Foro; recolh er aos estabe - lecime ntos de crédito públic os e, na falta destes , a qualqu er ou- tro designa do pelo Juiz, as import âncias em dinhei ro cujo levant a- mento ou utiliza ção dependa m de autoriz ação judici al; além de ou- tras pertine ntes que lhe sejam cometi das pela autorid ade superi or.
+I - Depos itário Públic o, Símbol o PJ-FC- 1, pri vativo de detent ores de curso de 2Q grau, a quem compet e recebe r, guarda r, conser var e admini strar os bens que lhe forem judici al- mente confiad os e entreg á-los a quem de direito median te determ i- nação do Juiz; arrecad ar os frutos ou rendim entos dos bens sob sua guarda ; comuni car ao Juiz, sob pena de respon sabilid ade, da necessidade de venda em praça ou leilão dos bens deposi tados sujeito s a deterio ração ou de excess ivo custo de manute nção; escritu rar os produt os das vendas e de todas as despes as realiza das com a con- servaçã o e admini stração dos bens, em livro especi al, aberto , nume rado e rubrica do pelo Juiz do Foro; levant ar o balanc ete mensal da escritu ração e submet ê-lo, acompa nhados dos docume ntos respec tivos, ao exame e aprova ção do Direto r do Foro; recolh er aos estabe - lecime ntos de crédito públic os e, na falta destes , a qualqu er outro designa do pelo Juiz, as import âncias em dinhei ro cujo levant a- mento ou utiliza ção dependa m de autoriz ação judici al; além de outras pertine ntes que lhe sejam cometi das pela autorid ade superi or.
 
 II - Coorde nador de Serven tia, Símbol o PJ-FC- 2, a quem compet e coorde nar e superv isionar o desemp enho das atri- buiçõe s própri as do Oficia l de Serven tia, e do Escrev ente, quando os serviço s demand arem trabalh o conjun to.
 
@@ -105,7 +105,7 @@ II - Coorde nador de Serven tia, Símbol o PJ-FC- 2, a quem compet e coorde nar 
 
 Depo sitári o Públi co, I - prefe renci alme nte, nas Coma rcas de 3g Entrâ ncia, e nas dema is onde exista m depó sito públi co;
 
-II -Coord enado r de Serve ntia entre as Coma r- cas de 2g e 3g Entrâ ncias , onde os servi ços deman dem traba lho con- junto .
+II -Coord enado r de Serve ntia entre as Coma r- cas de 2g e 3g Entrâ ncias , onde os servi ços deman dem traba lho conjunto .
 
 CAPITULO IV Dispo siçõe s Gerai s e Tran sitór ias
 
@@ -113,7 +113,7 @@ CAPITULO IV Dispo siçõe s Gerai s e Tran sitór ias
 
 Anexo Onico desta Lei, distr ibuíd as pelas Coma rcas, por decis ão do Tribu nal de Justi ça.
 
-**Art. 60** - Os encar gos e atrib uiçõe s dos car- gos defin idos nesta Lei serão exerc idas sem preju ízo daque las pre- vista s na Lei de Organ izaçã o Judic iária .
+**Art. 60** - Os encar gos e atrib uiçõe s dos cargos defin idos nesta Lei serão exerc idas sem preju ízo daque las prevista s na Lei de Organ izaçã o Judic iária .
 
 **Art. 70** - Os atuai s cargo s serão trans form a- dos da segui nte forma :
 
@@ -127,25 +127,25 @@ IV - De Distr ibuid or, PJ-ST J-103 , para O 'eia! de Serve ntia, Símbo lo PJ-S
 
 -07- Art. SQ - Fica o Tribun al de Justiça autori - zado a fixar proced imento s para o cumprim ento desta Lei.
 
-Parágr afo Onico - Os servido res que tiveram seus cargos transfo rmados ou extinto s deverã o aprese ntar-se na Se- cretar ia do Tribun al de Justiç a, no prazo de sessen ta (60) dias da publica ção desta Lei.
+Parágr afo Onico - Os servido res que tiveram seus cargos transfo rmados ou extinto s deverã o aprese ntar-se na Secretar ia do Tribun al de Justiç a, no prazo de sessen ta (60) dias da publica ção desta Lei.
 
 **Art. 90** - Os cargos referid os no artigo 30 serão distrib uídos pelas diversa s entrãn cias na forma estabe lecida pelo Tribun al de Justiç a.
 
-**Art. 10** - Ficam extinta s as gratifi cações e represe ntaçõe s perceb idas por servido res do Quadro estabe lecido na
+**Art. 10** - Ficam extinta s as gratificações e represe ntaçõe s perceb idas por servido res do Quadro estabe lecido na
 
 Lei no 5.201, de 24 de novemb ro de 1989.
 
 Parágr afo Onico - O dispos to no caput deste artigo não se aplica aos servido res nomead os a titulo precár io,até que sejam provid os seus cargos , por concur so públic o.
 
-**Art. 11** - Aos servido res da carrei ra insti- tuida por esta Lei aplica -se, subsid iariam ente, o dispos to no Re- gulame nto Admin istrativ o do Tribun al de Justiç a.
+**Art. 11** - Aos servido res da carrei ra instituida por esta Lei aplica -se, subsid iariam ente, o dispos to no Re- gulame nto Admin istrativ o do Tribun al de Justiç a.
 
-**Art. 12** - As despes as decorr entes desta Lei correrã o a conta de recurso s orçame ntários próprio s do Poder Judi- ciário .
+**Art. 12** - As despes as decorr entes desta Lei correrã o a conta de recurso s orçame ntários próprio s do Poder Judiciário .
 
 **Art. 13** - Esta Lei entra em vigor na data de sua publica ção, retroag indo seus efeito s financ eiros a lQ de março de 1992.
 
-**Art. 14** - Revoga m-se as dispos ições em con- trário .
+**Art. 14** - Revoga m-se as dispos ições em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de abril de 1992; 1040 da Proclam ação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de abril de 1992; 1040 da Proclam ação da República.
 
 -I-
 

@@ -21,7 +21,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 Presidente - ALE/RO RECEBIDO NA DITEL Em 2( / l2/ 16 Horas 11 : 16 Рог: Lenni DELTTADOS
 
-LEI N° 3.954, DE 21 DE DEZEMBRO DE 2016 Declara de utilidade pública a Associação dos Taxistas de Costa Marques, com sede no Mu- nicípio de Costas Marques.
+LEI N° 3.954, DE 21 DE DEZEMBRO DE 2016 Declara de utilidade pública a Associação dos Taxistas de Costa Marques, com sede no Município de Costas Marques.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

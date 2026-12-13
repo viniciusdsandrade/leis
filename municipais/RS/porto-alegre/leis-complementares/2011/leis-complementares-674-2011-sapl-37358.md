@@ -7,11 +7,11 @@ data: "2011-06-16"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1035466103/2010 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_674_20110616_1.html\" target=\"_blank\" >Norma_674_20110616_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1035466103/2010 Norma_674_20110616_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_674_20110616_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37358"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37358/lei_complementar_no_674.pdf"
 sha256_fonte: "9e531c58ef50742f01b6d1622406c9c4220e94841b8c008dcc7e416e186975d7"
-sha256_texto: "cecc13017f9c24e2449dec4b0dfeefd5cae5e81192b69afaf9e14fc3fce6713c"
+sha256_texto: "bf70017add50e4174f88c6a74feea7ef41c67ebf37b10484a82926868db943f0"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 67 4, DE 16 DE JUNHO DE 2011 .
 
-Altera o art. 2 9 e o § 3º do art. 30 e revo- ga o § 7º do art. 6º, todos da Lei Co m- plementar nº 197, de 21 d e março de 1989 – que institui e disciplina o Imposto s o- bre a transmi s são "inter -vi vos", po r ato oneroso, de bens i móvei s e de direitos r e- ais a eles rela tivos –, e altera ções post e- riores, dispon do so bre instrumentos de impugna ção à estimativa e à reestimativa fisca is.
+Altera o art. 2 9 e o § 3º do art. 30 e revoga o § 7º do art. 6º, todos da Lei Co m- plementar nº 197, de 21 d e março de 1989 – que institui e disciplina o Imposto s o- bre a transmi s são "inter -vi vos", po r ato oneroso, de bens i móvei s e de direitos r e- ais a eles rela tivos –, e altera ções post e- riores, dispon do so bre instrumentos de impugna ção à estimativa e à reestimativa fisca is.
 
 O PREF EITO MUN ICIPAL DE PO RTO ALEGRE Faço sab er que a Câmara Municipa l aprovo u e eu , no uso das atribuições que me confere o inciso II do artigo 94 da Lei Or gâ nica d o Municíp io, sanc iono a se guinte Lei Comp lementar:
 

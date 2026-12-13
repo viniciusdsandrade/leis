@@ -1,0 +1,52 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "14623",
+  "data": "2011-11-01",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 14.623, de 1 de novembro de 2011",
+  "slug": "decretos-14623-2011",
+  "arquivo_sil": "dec14623-atual.doc",
+  "ementa_sil": "Regulamenta a Gratificação de Incentivo Técnico de Engenharia e Arquitetura - GITEA - e a Gratificação por Superação das Metas de Otimização dos Serviços Públicos de Engenharia e Arquitetura - GSMEA - no âmbito da Superintendência de Limpeza Urbana de Belo Horizonte - SLU - e da Superintendência de Desenvolvimento da Capital - SUDECAP.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/14623/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101528d42554f112b",
+  "sil_id_doc_da_norma": "2c907f76515d93b101528d42554f112b",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2011/decretos-14623-2011.md",
+  "sha256": "5ba5f607fa61f84db0522cf78ff7cda3f8a931b21736efeb6a035763065cec23",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-14623-2011.doc",
+  "sha256_fonte": "d1537cd787d0315eff091a3c794e53075fe2d09fa6d5bdcfa0e28c602159258a",
+  "sha256_corpo": "92de717cea8256aba6c18e950fd7f7ca6c5c8fce992a5b6b7c67a7c1d8ebc74d",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T02:44:23.717088",
+  "anexos": [
+    {
+      "nome": "dec14623-rep-Anexo IB(2).xls",
+      "sil_id_doc_da_norma": "2c907f76515d93b101528e9d02a411ab",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101528e9d02a411ab",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14623-rep-anexo-ib-2.xls",
+      "sha256_fonte": "574eea48520d5e08ff48ee1455dae7798cd978394f20765b47afc1d7768ed769",
+      "bytes": 83456
+    },
+    {
+      "nome": "dec14623-rep-anexo I.pdf",
+      "sil_id_doc_da_norma": "2c907f76333aa83f01336e5802b00133",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76333aa83f01336e5802b00133",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14623-rep-anexo-i.pdf",
+      "sha256_fonte": "67fadb258e55066e8cff9d0057bcd8984ef7093919a971e65a1ba1b297f1d6c4",
+      "bytes": 125952
+    },
+    {
+      "nome": "dec14623-rep-anexo IA-IB-II-IIA e IIB.doc",
+      "sil_id_doc_da_norma": "2c907f76333aa83f01336e584dec0135",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76333aa83f01336e584dec0135",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14623-rep-anexo-ia-ib-ii-iia-e-iib.doc",
+      "sha256_fonte": "fddba680c35f6dc792c47e0fb400a2d0736319c13b5dddf313ab46aef75cd763",
+      "bytes": 685056
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

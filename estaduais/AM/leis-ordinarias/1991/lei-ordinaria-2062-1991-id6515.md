@@ -93,7 +93,7 @@ II - a destinação de recursos do Estado, inclusive receitas próprias de entid
 
 III - destinar recursos para aquisição, construção ou locação de imóveis residências de representação, bem como aquelas destinadas à compra ou aluguel de mobiliários ou equipamentos para idêntica finalidades.
 
-IV - destinar recursos para execução de projetos e atividades típicas da administração federal, municipal ou de âmbito priva-do, ressalvados os casos já autorizados ou previstos em Lei.
+IV - destinar recursos para execução de projetos e atividades típicas da administração federal, municipal ou de âmbito privado, ressalvados os casos já autorizados ou previstos em Lei.
 
 **§ 1º** Excetuam-se do inciso I as receitas geradas em órgãos da estrutura do setor público, seja da administração direta, indireta ou fundacional que integrem a receita do Tesouro Estadual ou concorram para a constituição de
 
@@ -195,7 +195,7 @@ I - Recursos do Tesouro Estadual comprometidos com o funcionamento e atuação d
 
 II - Recursos do Fundo Estadual de Saúde de que trata o artigo 184 da Constituição do Estado do Amazonas;
 
-III - Transferências de recursos a qualquer título para os órgãos ou programas compreendidos pela Segurida-de Social;
+III - Transferências de recursos a qualquer título para os órgãos ou programas compreendidos pela Seguridade Social;
 
 IV - Outros fundos vinculados às Atividades da Seguridade Social;
 
@@ -235,7 +235,7 @@ V - Emissão de títulos com vistas ao financiamento de capital ou dívidas.
 
 **Art. 30** - As informações relativas ao Orçamento da Seguridade Social poderão constar simultaneamente de outros orçamentos.
 
-**Art. 31** - Fica estipulado o prazo até 30 de dezembro, para o encaminhamento do Orçamento da Seguridade Social, pelo Poder Executivo à Assembléia Legislati-va do Estado do Amazonas.
+**Art. 31** - Fica estipulado o prazo até 30 de dezembro, para o encaminhamento do Orçamento da Seguridade Social, pelo Poder Executivo à Assembléia Legislativa do Estado do Amazonas.
 
 #### CAPÍTULO IV DO ORÇAMENTO DA ADMINISTRAÇÃO INDIRETA
 
@@ -257,7 +257,7 @@ artigo 12, desta Lei.
 
 **Art. 38** - O Orçamento de que trata o artigo anterior incluirá os investimentos em projetos e atividades de outras Unidades Administrativas do Poder Público que, por suas características, atendam à função de Ciência e Tecnologia.
 
-**Art. 39** - Os dispêndios com a formação, capacitação ou treinamen-to de pessoal, inclusive estágio remunerado, serão tidos como atividades de Ciência e Tecnologia.
+**Art. 39** - Os dispêndios com a formação, capacitação ou treinamento de pessoal, inclusive estágio remunerado, serão tidos como atividades de Ciência e Tecnologia.
 
 **Art. 40** - Constituirão receitas da Ciência e Tecnologia:
 
@@ -289,9 +289,9 @@ DO ORÇAMENTO DE INVESTIMENTOS DAS EMPRESAS PÚBLICAS, FUNDAÇÕES E SOCIEDADES 
 
 **Art. 45** - Integrarão o Orçamento de que trata este Capítulo, as Empresas Públicas, as Fundações Públicas ou privadas da qual o Estado participe, as Sociedades de Economia Mista em que o Governo Estadual detenha a maioria do capital social com direito ao voto, compreendendo as receitas próprias, as transferências, empréstimos e suas aplicações.
 
-**Art. 46** - O Orçamento de que trata o artigo anterior observa-rá, para sua elaboração, as diretrizes estabelecidas por esta Lei a que se ajustem bem como as prioridades e metas constantes do Plano Plurianual de Governo período 1991 - 1995.
+**Art. 46** - O Orçamento de que trata o artigo anterior observará, para sua elaboração, as diretrizes estabelecidas por esta Lei a que se ajustem bem como as prioridades e metas constantes do Plano Plurianual de Governo período 1991 - 1995.
 
-**Art. 47** - A proposta orçamentária relativas aos investimentos, aqui em pauta, terá sua elaboração sob a responsabilidade da Secretaria do Planejamento e Articulação com Municípios - SEPLAM, estando as institui-ções constantes do anexo desta Lei, obrigadas a fornecer à Secretaria as informações necessárias à sua elaboração;
+**Art. 47** - A proposta orçamentária relativas aos investimentos, aqui em pauta, terá sua elaboração sob a responsabilidade da Secretaria do Planejamento e Articulação com Municípios - SEPLAM, estando as instituições constantes do anexo desta Lei, obrigadas a fornecer à Secretaria as informações necessárias à sua elaboração;
 
 Parágrafo Único - A proposta orçamentária de que trata este artigo, observará, ainda naquilo que lhe for concernente, as diretrizes objeto do Título V da Constituição do Estado do Amazonas.
 
@@ -319,7 +319,7 @@ VI - A Legislação referente à receita;
 
 VII - Dados consolidados sobre a despesa realizada no exercício imediatamente anterior; VIII - A execução provável de despesa fixadas para o exercício em que se elabora a proposta, também demonstrada de forma sintética;
 
-IX - A despesas fixada para o exercício a que se refere a propos-ta;
+IX - A despesas fixada para o exercício a que se refere a proposta;
 
 X - Estudo referente à política de financiamento dos gastos nos últimos três anos, evidenciado déficit ou superávit verificados nesses exercícios;
 
@@ -343,7 +343,7 @@ II - Evitando-se a elevação de custos por falta de pagamento de compromissos, 
 
 III - Evitando-se a pressão sobre o mercado de bens e serviços escassos;
 
-IV - Compatibilizando-se o comportamento da despesa com o da receita, evitando-se as necessidades de operações de cré-dito; e
+IV - Compatibilizando-se o comportamento da despesa com o da receita, evitando-se as necessidades de operações de crédito; e
 
 V - Estabelecendo-se como base e acompanhamento físico-financeiro e a gerencia da receita e da despesa.
 
@@ -381,7 +381,7 @@ Parágrafo Único - Consideram-se para efeito de atendimento do que trata a alí
 
 **Art. 58** - Lei Orçamentária reajustará os valores orçamentários a medida que isso se torne necessário.
 
-Parágrafo Único - O não atendimento dos níveis de receita previstos nesta Lei, ou em casos de previsões a quem a realidade inflacionária, implicará no comprometimento do Poder Executivo, de garantir o funcionamen-to das Instituições que integram os Poderes Legislativo e Judiciário nos montantes necessários ao pagamento de pessoal,
+Parágrafo Único - O não atendimento dos níveis de receita previstos nesta Lei, ou em casos de previsões a quem a realidade inflacionária, implicará no comprometimento do Poder Executivo, de garantir o funcionamento das Instituições que integram os Poderes Legislativo e Judiciário nos montantes necessários ao pagamento de pessoal,
 
 obrigações patronais e outras despesas de custeio, absolutamente, essenciais.
 
@@ -403,9 +403,9 @@ Adequação de técnicas e conhecimentos, às reais necessidades dos habitantes 
 
 da população alvo e adequadas às condições contextuais do meio amazônico. JUSTIÇA E SEGURANÇA Estudos e pesquisas que conduzam a eliminação dos fatores que motivam a violência em todas as suas formas de manifestações, especialmente, à violência urbana. TRABALHO Difusão e/ou adequação de tecnologias simplificadas que possibilitem a ampliação do mercado de trabalho, permitido o ingresso da população marginalizada ou em sub utilização de sua potencialidade produtiva; Aperfeiçoamento de técnicas que contribuam para a eliminação de riscos de acidentes e de ocorrências de doenças ocupacionais, principalmente e prioritariamente as relacionadas ao desenvolvimento de atividades interioranas, características da economia amazônica; Difusão de conhecimento sobre sistema de trabalho associado e/ou cooperado como opção de produção, formação de capital e distribuição mais justa de renda; RECURSOS AMBIENTAIS Desenvolvimento de pesquisas voltadas para o conhecimento do ecossistema amazônico de modo a permitir a utilização racional dos recursos ambientais, prevenindo as situações de agressões e desastres ecológicos na região; Desenvolvimento de técnicas de manejo e reflorestamento apropriadas à floresta amazônica. AGROPECUÁRIA/PESCA Desenvolvimento de pesquisas, objetivando o aumento da produção de alimentos com ênfase para o aproveitamento das várzeas; Desenvolvimento de tecnologias acessíveis aos pequenos produtores rurais; Desenvolvimento de técnicas de propagação de pesca e manejo de pescado, ensejando a introdução de novas espécies no mercado. INDÚSTRIA
 
-Integração entre centros de pesquisas e Universidade como formas de solução para entraves de caráter tecnológico do setor industrial; Estimulo aos pequenos produtores, como forma de ampliar as oportunidades de negócios, fortalecendo a capacidade de geração, obsorção e principalmente adequação de tecnologias no âmbito da micro, pequena e média empresa. RECURSOS MINERAIS Aproveitamento dos recursos minerais, com possibilidades de utilização no setor habitacional, como matéria-prima e, no setor agrícola, na forma de adubos naturais; Desenvolvimento de pesquisas com vista ao potencial hídrico do Estado; Estímulo e apoio à utilização de fontes energéticas alternativas; TURISMO Absorção de técnicas de laser e entretenimento que valorizem o patrimô-nio turístico do Estado, possibilitando, consequentemente melhores con-dições de atratividade para o setor. TRANSPORTE Aperfeiçoamento da tecnologia local de construção de pequenas embarcações. SANEAMENTO
+Integração entre centros de pesquisas e Universidade como formas de solução para entraves de caráter tecnológico do setor industrial; Estimulo aos pequenos produtores, como forma de ampliar as oportunidades de negócios, fortalecendo a capacidade de geração, obsorção e principalmente adequação de tecnologias no âmbito da micro, pequena e média empresa. RECURSOS MINERAIS Aproveitamento dos recursos minerais, com possibilidades de utilização no setor habitacional, como matéria-prima e, no setor agrícola, na forma de adubos naturais; Desenvolvimento de pesquisas com vista ao potencial hídrico do Estado; Estímulo e apoio à utilização de fontes energéticas alternativas; TURISMO Absorção de técnicas de laser e entretenimento que valorizem o patrimônio turístico do Estado, possibilitando, consequentemente melhores condições de atratividade para o setor. TRANSPORTE Aperfeiçoamento da tecnologia local de construção de pequenas embarcações. SANEAMENTO
 
-Absorção, adaptação e difusão de técnicas hidrosanitárias de baixo custo, adequadas as características das comunidades lnterioranas; Adoção e aperfeiçoamento de medidas de caráter tecnológico para equacionamento de problemas de erosão. COMUNICAÇÃO Implantação e/ ou expansão de infra-estrutura de comunicações em zonas interioranas, especialmente no que concerne a radio difusão e telecomu-nicação como forma de romper o isolamento cultural e estabelecer as condições para o desenvolvimento sócio-econômico das populações que tem nossas áreas, e o seu habitat. DESENVOLVIMENTO URBANO - REGIONAL Promoção de estudos e pesquisas, com a indicação de opções que conduzam a eliminação dos bolsões de pobreza urbana; Identificação de alternativas de equacionamento dos problemas advindos do processo descontrolado de migração; Adoção de práticas de zoneamento sócio-econômico-ecológico como instrumento indicativo do planejamento e de utilização racional dos recur-sos ambientais.
+Absorção, adaptação e difusão de técnicas hidrosanitárias de baixo custo, adequadas as características das comunidades lnterioranas; Adoção e aperfeiçoamento de medidas de caráter tecnológico para equacionamento de problemas de erosão. COMUNICAÇÃO Implantação e/ ou expansão de infra-estrutura de comunicações em zonas interioranas, especialmente no que concerne a radio difusão e telecomunicação como forma de romper o isolamento cultural e estabelecer as condições para o desenvolvimento sócio-econômico das populações que tem nossas áreas, e o seu habitat. DESENVOLVIMENTO URBANO - REGIONAL Promoção de estudos e pesquisas, com a indicação de opções que conduzam a eliminação dos bolsões de pobreza urbana; Identificação de alternativas de equacionamento dos problemas advindos do processo descontrolado de migração; Adoção de práticas de zoneamento sócio-econômico-ecológico como instrumento indicativo do planejamento e de utilização racional dos recursos ambientais.
 
 ## ANEXO II
 
@@ -415,7 +415,7 @@ ENTIDADE ATIVIDADE BÁSICA NO SENTIDO DE CIÊNCIA E TECNOLOGIA BANCO DO ESTADO D
 
 CENTRAIS ELÉTRICAS DO AMAZONAS S/A CEAM Desenvolvimento experimental no campo de energia
 
-CENTRO DE DESENVOLVIMENTO, PESQUISA E INFORMAÇÃO DO ESTADO DO AMAZONAS Secretaria do CONCITEC Gerencia Técnica-processual do FUNCITEC Pesquisa Sócio-Econômica Informação Capacitação de R.H. COMPANHIA DE DESENVOLVIMENTO AGROPECUÁRIO DO AMAZONAS - CODEAGRO Atividades subsidiárias ao desenvolvimento Agropecuário. CONSELHO ESTADUAL DE MEIO AMBIENTE, CIÊNCIA E TECNOLOGIA - CONCITEC Definições de Políticas Gerencia Deliberativa do FUNCITEC COMPANHIA DE SANEAMENTO DO AMAZONAS COSAMA Monitoramento de água e de solo pesquisa prospectiva restrita à área de atuação DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ES-TADO DO AMAZONAS-DER/AM Monitoramento de água e solo Tecno-logia aplicada Pesquisa prospectiva restrita à área de atuação EMPRESA AMAZONENSE DE DENDÊ Geração de Tecnologia EMPRESA DE ASSISTÊNCIA TÉCNICA E EXTENÇAO RURAL DO ESTADO DO AMAZONAS - EMATER/AM Assistência Técnica e Extensão Rural
+CENTRO DE DESENVOLVIMENTO, PESQUISA E INFORMAÇÃO DO ESTADO DO AMAZONAS Secretaria do CONCITEC Gerencia Técnica-processual do FUNCITEC Pesquisa Sócio-Econômica Informação Capacitação de R.H. COMPANHIA DE DESENVOLVIMENTO AGROPECUÁRIO DO AMAZONAS - CODEAGRO Atividades subsidiárias ao desenvolvimento Agropecuário. CONSELHO ESTADUAL DE MEIO AMBIENTE, CIÊNCIA E TECNOLOGIA - CONCITEC Definições de Políticas Gerencia Deliberativa do FUNCITEC COMPANHIA DE SANEAMENTO DO AMAZONAS COSAMA Monitoramento de água e de solo pesquisa prospectiva restrita à área de atuação DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ES-TADO DO AMAZONAS-DER/AM Monitoramento de água e solo Tecnologia aplicada Pesquisa prospectiva restrita à área de atuação EMPRESA AMAZONENSE DE DENDÊ Geração de Tecnologia EMPRESA DE ASSISTÊNCIA TÉCNICA E EXTENÇAO RURAL DO ESTADO DO AMAZONAS - EMATER/AM Assistência Técnica e Extensão Rural
 
 FUNDAÇÃO PARA ESTUDOS AVANÇADOS NO TRÓPICO ÚMIDO - UNITROP Pesquisa Aplicada Extensão Desenvolvimento Experimental FUNDAÇÃO CENTRO DE CONTROLE DE ONCOLOGIA Pesquisa Aplicada Desenvolvimento Experimental
 

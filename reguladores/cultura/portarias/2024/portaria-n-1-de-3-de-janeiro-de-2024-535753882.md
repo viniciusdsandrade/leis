@@ -29,7 +29,7 @@ JOELMA OLIVEIRA GONZAGA
 
 180173 - Humor Azul
 
-MEDIALAB CRIACAO, PRODUCOES CINEMATOGRAFICAS E SOFTWARE Â- ME
+MEDIALAB CRIACAO, PRODUCOES CINEMATOGRAFICAS E SOFTWARE - ME
 
 CNPJ/CPF: 20.282.507/0001-92
 
@@ -157,7 +157,7 @@ Cidade: - RS;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-192449 - CINE CIRCULAR BRASIL Â- segunda edição
+192449 - CINE CIRCULAR BRASIL - segunda edição
 
 BOUGANVILLE PRODUCOES ARTISTICAS EIRELI ME
 
@@ -267,7 +267,7 @@ Cidade: Natal - RN;
 
 Prazo de Captação: 01/01/2024 à 31/10/2024
 
-201938 - 3 MARIAS Â- CATADOR DE ARANHAS
+201938 - 3 MARIAS - CATADOR DE ARANHAS
 
 RICARDO FERNANDES RODRIGUES
 
@@ -287,7 +287,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 28/06/2024
 
-203527 - Â"O Tubarão Martelo e os Habitantes do Fundo do MarÂ" - Animação
+203527 - "O Tubarão Martelo e os Habitantes do Fundo do Mar" - Animação
 
 luz comunicação Eireli - ME
 
@@ -517,7 +517,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-205149 - Moda Brasileira II Â- 2005 Â- 2020
+205149 - Moda Brasileira II - 2005 - 2020
 
 Ruth Slinger
 
@@ -827,7 +827,7 @@ Cidade: Fortaleza - CE;
 
 Prazo de Captação: 01/01/2024 à 04/05/2024
 
-210704 - Luccas do Bem Â- Turminha do Bem
+210704 - Luccas do Bem - Turminha do Bem
 
 LUCAS AZEVEDO MELLO
 
@@ -837,7 +837,7 @@ Cidade: Curitiba - PR;
 
 Prazo de Captação: 01/01/2024 à 01/03/2024
 
-210705 - Watermelon Pie - Â"Na trilha do BluesÂ"
+210705 - Watermelon Pie - "Na trilha do Blues"
 
 PAULO ROBERTO DE MIGUEL
 
@@ -917,7 +917,7 @@ Cidade: Indaiatuba - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-211097 - PROJETO ZERO ENERGY Â- CONSTRUÇÕES 100% SUSTENTÁVEIS
+211097 - PROJETO ZERO ENERGY - CONSTRUÇÕES 100% SUSTENTÁVEIS
 
 TOCHA PRODUCOES ARTISTICAS LTDA. - EPP
 
@@ -1215,7 +1215,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 07/07/2024
 
-211680 - STOP MOTION Â- CINEMA EM MINIATURA.
+211680 - STOP MOTION - CINEMA EM MINIATURA.
 
 RICARDO FERNANDES RODRIGUES
 
@@ -1355,7 +1355,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/07/2024
 
-212414 - Documentário: Â"Ernst Mahle e a Escola de Música de PiracicabaÂ"
+212414 - Documentário: "Ernst Mahle e a Escola de Música de Piracicaba"
 
 TV PIRACICABA EM DESTAQUE LTDA
 
@@ -1395,7 +1395,7 @@ Cidade: Paulínia - SP;
 
 Prazo de Captação: 01/01/2024 à 31/03/2024
 
-212424 - Curta-metragem animado Â"A Pequena Jangadeira e o Príncipe do MarÂ"
+212424 - Curta-metragem animado "A Pequena Jangadeira e o Príncipe do Mar"
 
 LUNART S/S LTDA - ME
 
@@ -1475,7 +1475,7 @@ Cidade: Pomerode - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-212908 - Luz, Câmera, Jovens em Ação Â- DOCUMENTARIANDO
+212908 - Luz, Câmera, Jovens em Ação - DOCUMENTARIANDO
 
 SOCIEDADE DE AMPARO FRATERNO CASA DO CAMINHO
 
@@ -2185,7 +2185,7 @@ Cidade: Maringá - PR;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-222092 - GUARDIÃÂS DO FUTURO - AS MULHERES QUE LUTAM PELO MEIO AMBIENTE
+222092 - GUARDIÃS DO FUTURO - AS MULHERES QUE LUTAM PELO MEIO AMBIENTE
 
 AzMina
 
@@ -2235,7 +2235,7 @@ Cidade: Vitória - ES;
 
 Prazo de Captação: 01/01/2024 à 30/06/2024
 
-222175 - Nordeste Ã© coisa de Cinema
+222175 - Nordeste é coisa de Cinema
 
 Marcelo Paes de Carvalho
 
@@ -2315,7 +2315,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 31/10/2024
 
-222957 - RibeirÃ£o Preto Feshion Week
+222957 - Ribeirão Preto Feshion Week
 
 GLEICE BORGES PEREIRA CARVALHO
 
@@ -2325,7 +2325,7 @@ Cidade: Ribeirão Preto - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-223585 - TeÃ³filo Ottoni, o amado do Povo
+223585 - Teófilo Ottoni, o amado do Povo
 
 CAFEÍNA PRDUÇÕES
 
@@ -2345,7 +2345,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 31/05/2024
 
-223590 - Rock de GalpÃ£o - Pachamama Soul
+223590 - Rock de Galpão - Pachamama Soul
 
 TIAGO JOSE FERRAZ DE CAMPOS LTDA
 
@@ -3055,7 +3055,7 @@ Cidade: Recife - PE;
 
 Prazo de Captação: 01/01/2024 à 14/11/2024
 
-2316735 - Média-Documentário Â"A vida secreta do PalhaçoÂ"
+2316735 - Média-Documentário "A vida secreta do Palhaço"
 
 CASSIANO MATHEUS PREARO MOCO
 
@@ -3115,7 +3115,7 @@ Cidade: Recife - PE;
 
 Prazo de Captação: 01/01/2024 à 29/02/2024
 
-231690 - DocumentÃ¡rio - Por dentro do Desafio Solar Brasil
+231690 - Documentário - Por dentro do Desafio Solar Brasil
 
 SAGRE AGÊNCIA DE PROJETOS INCENTIVADOS E EVENTOS LTDA
 
@@ -3185,7 +3185,7 @@ Cidade: São Paulo - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317142 - DOCUMENTÁRIO MÉDIA-METRAGEM Â- LGBTQIAPN+: PRA DIZER E SE CALA
+2317142 - DOCUMENTÁRIO MÉDIA-METRAGEM - LGBTQIAPN+: PRA DIZER E SE CALA
 
 BIANCHINI CONSULTORIA E PROJETOS LTDA
 
@@ -3265,7 +3265,7 @@ Cidade: Feira de Santana - BA;
 
 Prazo de Captação: 01/01/2024 à 08/09/2024
 
-2317333 - Â"Preservadores no Brasil - PantanalÂ"
+2317333 - "Preservadores no Brasil - Pantanal"
 
 GARAGEM FILMES LTDA - ME
 
@@ -3673,7 +3673,7 @@ Cidade: Urussanga - SC;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-2317449 - BdF Entrevista Â- Cinema de direitos humanos
+2317449 - BdF Entrevista - Cinema de direitos humanos
 
 CENTRO POPULAR DE MIDIAS CPMIDIAS
 
@@ -3853,7 +3853,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 03/06/2024
 
-231972 - Samurai: O InÃcio
+231972 - Samurai: O Início
 
 CNPJ/CPF: 48.761.949/0001-30
 
@@ -3861,7 +3861,7 @@ Cidade: Maracanaú - CE;
 
 Prazo de Captação: 01/01/2024 à 23/02/2024
 
-231974 - RECriando MemÃ³rias.
+231974 - RECriando Memórias.
 
 CAMILA MENEZES FIGUEREDO 00771901577
 
@@ -3901,7 +3901,7 @@ Cidade: Rio de Janeiro - RJ;
 
 Prazo de Captação: 01/01/2024 à 19/11/2024
 
-232029 - Estúdio Escola de Animação Â- Ano XII
+232029 - Estúdio Escola de Animação - Ano XII
 
 Baluarte Agência de Projetos Culturais Ltda
 
@@ -4461,7 +4461,7 @@ Cidade: São Luís - MA;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-232830 - Olhares Cariocas Â- Oficinas Audiovisuais
+232830 - Olhares Cariocas - Oficinas Audiovisuais
 
 Aloha Consultoria e Eventos Eireli
 
@@ -5063,7 +5063,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 234151 - Fragmento Pernambucano
 
-Taunay Kligerman Produções Artísticas LTDA- ME
+Taunay Kligerman Produções Artísticas LTDA-ME
 
 CNPJ/CPF: 13.461.910/0001-13
 
@@ -6191,7 +6191,7 @@ Cidade: Aracaju - SE;
 
 Prazo de Captação: 01/01/2024 à 30/12/2024
 
-237828 - Liana decide viajar para o CanadÃ¡
+237828 - Liana decide viajar para o Canadá
 
 DIALECTICA CINEMATOGRAFICA LTDA - ME
 
@@ -6449,7 +6449,7 @@ Cidade: Campinas - SP;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-239539 - NEW SCHOOL Â- DOCUMENTÁRIO CAPTAÇÃO DE RECURSOS E VENDAS
+239539 - NEW SCHOOL - DOCUMENTÁRIO CAPTAÇÃO DE RECURSOS E VENDAS
 
 NEW SCHOOL SERVICOS DIGITAIS LTDA
 
@@ -7019,7 +7019,7 @@ Cidade: Contagem - MG;
 
 Prazo de Captação: 01/01/2024 à 31/12/2024
 
-232636 - AlÃ©m da Muralha - Chinacast e Chinaflix
+232636 - Além da Muralha - Chinacast e Chinaflix
 
 Centro Popular de Cultura 8 de Março
 
@@ -7039,7 +7039,7 @@ Cidade: Florianópolis - SC;
 
 Prazo de Captação: 01/01/2024 à 01/10/2024
 
-233385 - Sim, diabÃ©tico Adolescente!
+233385 - Sim, diabético Adolescente!
 
 WELLINGTON ISAIAS FRANCA BUENO
 

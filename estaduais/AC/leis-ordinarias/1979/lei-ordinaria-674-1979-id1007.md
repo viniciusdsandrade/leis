@@ -110,5 +110,3 @@ a) Central de Medicamentos Básicos-CEME.................................... 500
 **JOSÉ FERNANDES DO RÊGO**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 2

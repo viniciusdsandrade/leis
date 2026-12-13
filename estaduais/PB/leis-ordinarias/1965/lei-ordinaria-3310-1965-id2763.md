@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.310 , de 14 de de 19 65 maio Autoriza o Govêrno do Es- tado a conceder pensão e dá ou tras providências.
+LEI N.° 3.310 , de 14 de de 19 65 maio Autoriza o Govêrno do Estado a conceder pensão e dá ou tras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

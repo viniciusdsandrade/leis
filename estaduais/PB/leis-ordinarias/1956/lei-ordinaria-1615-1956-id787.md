@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba: Faço saber que o Peder Legislativo decreta 
 
 **Art. 1°** - Fica o Poder Executivo autorizado a doar ao Instituto de Aposentadoria e Pensões dos Bancarios, para construção de sua sede, o terreno em que está edificado o prédio da Escola de Música "Antenor Navarro", situado entre as ruas Gene ral Osório, peregrino de Carvalho e Areia, nesta Capital.
 
-**Art. 2°** - O Instituto de Aposentadoria e Pen- sões dos Bancários se obriga a reservar no edifício a ser constry ido, à disposição do Estado e como locação gratuita pelo prazo de dez (10) anos, uma dependência destinada à instalação da menciona da Escola de Musica.
+**Art. 2°** - O Instituto de Aposentadoria e Pensões dos Bancários se obriga a reservar no edifício a ser constry ido, à disposição do Estado e como locação gratuita pelo prazo de dez (10) anos, uma dependência destinada à instalação da menciona da Escola de Musica.
 
-Art. 3e - Na hipótese de não ser providencia- da a construção a que se refere o art. 1°, no prazo de um (1) ano, reverterá o imovel doado ao patrimonio estadual.
+Art. 3e - Na hipótese de não ser providenciada a construção a que se refere o art. 1°, no prazo de um (1) ano, reverterá o imovel doado ao patrimonio estadual.
 
 Art. 4ª Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Jo ão Pessoa, 29 de novembro de 1956, 68% da Proclamação da República.
 

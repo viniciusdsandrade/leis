@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.trindade.pe.leg.br/norma/1291"
 fonte_texto: "https://sapl.trindade.pe.leg.br/media/sapl/public/normajuridica/2025/1291/emenda_modif._no_002-2025-p.e._no_038-2025.pdf"
 sha256_fonte: "d27a81f9cb9bb6c91323ef7a26794a6e29bd65f44e27a35727cfbea41c8bfd75"
-sha256_texto: "343ee77fd3d531f48eef2ea8111e691e7e99da5714a63db0caa548d56a72f3a1"
+sha256_texto: "2969e89a47dbf97d90fb464cda61c213ecc6103b8705a95fc33919c9852323ea"
 baixado_em: "2026-10-15"
 ---
 
@@ -95,11 +95,11 @@ Conta de Desenvolvimento Energético (CDE): criada pelo art. 13 da Lei nº 10.43
 
 o Sua finalidade é financiar programas de desenvolvimento energético, como:
 
- universalização do serviço de energia elétrica;
+▪ universalização do serviço de energia elétrica;
 
- descontos para consumidores de baixa renda;
+▪ descontos para consumidores de baixa renda;
 
- custeio da geração em sistemas isolados.
+▪ custeio da geração em sistemas isolados.
 
 o Os recursos da CDE são obtidos por meio de encargos tarifários e outras fontes, sendo repassados diretamente aos consumidores do setor elétrico.
 

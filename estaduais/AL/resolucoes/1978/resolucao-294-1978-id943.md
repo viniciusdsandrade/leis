@@ -21,4 +21,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - Fica aprovada a prestação de Contas da Mesa Diretora da Assembléia Legislativa, referente ao Exercício Finan ceiro de 1977.
 
-**Art. 2º** - Esta Resolução entrará em vigor na data de' sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL • em Maceió, 07 de junho de 1978. PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Es- tadual, em Maceió, 07 de junho de 1978. MEIRA Diretor Geral 'mes\*
+**Art. 2º** - Esta Resolução entrará em vigor na data de' sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL • em Maceió, 07 de junho de 1978. PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 07 de junho de 1978. MEIRA Diretor Geral 'mes\*

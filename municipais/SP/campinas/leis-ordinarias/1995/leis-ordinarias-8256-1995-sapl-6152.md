@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6152"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6152/6152_texto_integral.pdf"
 sha256_fonte: "61b13110545315e9e67a870403544379f7cf6202853e3d2e4f875b9600e7a000"
-sha256_texto: "07ced5761905afc92766ec2da91d289b92b8f1b799484154eb12419872e1a9c9"
+sha256_texto: "13bbfa238fc39dc5f86c763e4f1ccb546b81be5e3261ddb104e29b479a056a48"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ IV – Definição de direitos, garantias e obrigações da Prefeitura Municipal
 
 alteração e expansão dos serviços e conseqüente modernização, aperfeiçoamento e ampliação dos equipamentos e das instalações;
 
-V – Conformação com estudo prévio de viabilidade técnica e econômico- financeira, bem como de impacto ambiental, a ser obtido pela Prefeitura Municipal para embasar o empreendimento e orientar o edital do certame licitatório.
+V – Conformação com estudo prévio de viabilidade técnica e econômico-financeira, bem como de impacto ambiental, a ser obtido pela Prefeitura Municipal para embasar o empreendimento e orientar o edital do certame licitatório.
 
 Parágrafo Único - VETADO
 

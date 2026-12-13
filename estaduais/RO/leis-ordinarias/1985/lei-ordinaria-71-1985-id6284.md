@@ -73,13 +73,13 @@ t
 
 r GOVERNADORIA "^
 
-centes a pessoa natural ou ã pessoa jurídica do direito privado far- se-á voluntária ou compulsoriamente.
+centes a pessoa natural ou ã pessoa jurídica do direito privado far-se-á voluntária ou compulsoriamente.
 
 **Art. 6°** - Proceder-se-ã ao tombamento voluntário, a pedido do proprietário, e por escrito, devendo os bens se revestirem dos requisitos necessários para constituirem-se parte integrante do Patrimônio Histórico e Artístico do Estado,a juízo do Conselho Estadual de Cultura, cuja inscrição deverá ser feita em qualquer Livro de Tombo.
 
 **Art. 1°** - Proceder-se-ã ao tombamento compulsório quando o proprietário se recusar a anuir ã inscrição dos bens, no prazo de 15 (quinze) dias, contados da entrega da notifica ção, ou quando, no mesmo prazo, apresentar impugnação dos bens a se rem tombados.
 
-**Art. 89** - Havendo impugnação dentro do prazo mencionado no artigo anterior, far-se-á vistas da mesma, no prazo de 15 (quinze) dias, ao órgão que procedeu ao tombamento, quan do então será ouvido novemente o Conselho Estadual de Cultura que de\_ verá manifestar-se em igual prazo, após o que, deverá o processo ser submetido ã consideração do Chefe do Poder Executivo para decisão fi nal, no prazo de 30 (trinta) dias, não cabendo mais recursos.
+**Art. 89** - Havendo impugnação dentro do prazo mencionado no artigo anterior, far-se-á vistas da mesma, no prazo de 15 (quinze) dias, ao órgão que procedeu ao tombamento, quan do então será ouvido novemente o Conselho Estadual de Cultura que de\_ verá manifestar-se em igual prazo, após o que, deverá o processo ser submetido ã consideração do Chefe do Poder Executivo para decisão final, no prazo de 30 (trinta) dias, não cabendo mais recursos.
 
 **Art. 99** - Se a decisão for desfavorável ã inscrição, o processo será arquivado; caso contrário, lavrar-se-ã o ato, assinado pelo Chefe do Poder Executivo, determinando a efeti vação do tombamento.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7749"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7749/7749_texto_integral.pdf"
 sha256_fonte: "312c590e8727b36f4afb722c654bd2e6546a9e390e6af3e9c5faa7b13f49f9f6"
-sha256_texto: "696cea4b4fbe97ceb9f33652a7e37649f9b3b2418865dafecec07276d8b9bf87"
+sha256_texto: "926dd119a376315bc0db2d21154b3c55da385aedbf4e198829a7fe6c889e1879"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA LÍDIO LEONE UMA VIA PÚBLICA DO MUNICÍPIO DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA LÍDIO LEONE” a Rua 03 do loteamento Morada das Nascentes, com início na Rua 02 e término na Rua 01 do mesmo loteamento, no Distrito de Joaquim Egídio.
+**Artigo 1º** - Fica denominada “RUA LÍDIO LEONE” a Rua 03 do loteamento Morada das Nascentes, com início na Rua 02 e término na Rua 01 do mesmo loteamento, no Distrito de Joaquim Egídio.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 04 de outubro de 1993
 

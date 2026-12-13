@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36460"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36460/36460_texto_integral.pdf"
 sha256_fonte: "0e77549e80cd92ee0457596ec47de05a71cd19312ca9ac23ae5cd7df69e5e3a5"
-sha256_texto: "a83d6993a42e89f77eda7c8f826a46fa2e48c2fe3c8e29cb52531e67bbf6e4f2"
+sha256_texto: "0a12c3038500a1226770cc96cc0f3e6d982658a3e86d6d63f525b42755e3c9aa"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.254 DE 04 DE MAIO DE 2012 DETERMINA A RESERVA DE VAGAS PARA ESTACIONA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Os estabelecimentos comerciais, como super e hipermercados, centros de compras, terminais rodoviários e aeroportuários, deverão reservar, no mínimo, uma vaga de estacionamento para viaturas oﬁ ciais de ﬁ scalização, dos órgãos das esferas administrativas da União, Estado ou Município.
+**Art. 1º** Os estabelecimentos comerciais, como super e hipermercados, centros de compras, terminais rodoviários e aeroportuários, deverão reservar, no mínimo, uma vaga de estacionamento para viaturas oficiais de fiscalização, dos órgãos das esferas administrativas da União, Estado ou Município.
 
 **Parágrafo único** O uso da vaga é isento de qualquer pagamento e período de estada.
 

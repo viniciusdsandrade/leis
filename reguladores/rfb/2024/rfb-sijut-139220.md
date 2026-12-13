@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139220
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139220/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139220"
-sha256_texto: "fd3b42bfe7f3ecd2334680e60eb54776ccff83b364ff4abe492d3db2c86f9b22"
+sha256_texto: "6d2ea837f1c42145591ce5912881a8d8e73769baa5efc2e096c13bc16821b5ca"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98175, de 27 de junho de 2024
@@ -48,7 +48,7 @@ pareceres de classificação do Comitê do Sistema Harmonizado da Organização 
 
 C.- PROJETORES Os projetores permitem projetar numa superfície externa a imagem normalmente recebida na tela (ecrã\*) de um receptor de televisão ou de um monitor. Estes projetores podem basear-se na tecnologia de tubo catódico (CRT) ou de telas (ecrãs\*) planas (por exemplo, dispositivos digitais por microespelhos (DMD), telas (ecrãs\*) de cristais líquidos (LCD) ou de plasma). (grifou-se)
 
-7. Tratando-se de um aparelho projetor de imagens que não incorpora um receptor de sinais de televisão e que emprega a tecnologia de telas planas (LCD), a mercadoria consultada coaduna-se perfeitamente com o texto da posição 85.28 e suas respectivas Nesh, devendo classificar- se nessa posição por força da RGI 1. 8. Vale mencionar que a função de reprodução de som executada pela mercadoria (posição 85.19) tem importância claramente secundária na sua concepção e não é capaz de gerar dúvida sobre a sua classificação. 9. A posição 85.28 desdobra-se nas subposições de primeiro nível a seguir:
+7. Tratando-se de um aparelho projetor de imagens que não incorpora um receptor de sinais de televisão e que emprega a tecnologia de telas planas (LCD), a mercadoria consultada coaduna-se perfeitamente com o texto da posição 85.28 e suas respectivas Nesh, devendo classificar-se nessa posição por força da RGI 1. 8. Vale mencionar que a função de reprodução de som executada pela mercadoria (posição 85.19) tem importância claramente secundária na sua concepção e não é capaz de gerar dúvida sobre a sua classificação. 9. A posição 85.28 desdobra-se nas subposições de primeiro nível a seguir:
 
 85.28 Monitores e projetores, que não incorporem aparelho receptor de televisão; aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou de reprodução de som ou de imagens. 8528.4 - Monitores com tubo de raios catódicos 8528.5 - Outros monitores 8528.6 - Projetores 8528.7 - Aparelhos receptores de televisão, mesmo que incorporem um aparelho receptor de radiodifusão ou um aparelho de gravação ou de reprodução de som ou de imagens
 

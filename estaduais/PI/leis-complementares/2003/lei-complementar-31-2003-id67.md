@@ -89,7 +89,7 @@ III – outros bens que vier a lhe destinar o Estado, a União ou os Municípios
 
 **Art. 6o.** Constituem receitas da Fundação Cultural do Piauí:
 
-I – as dotações orçamentárias ou concedidas em créditos adicionais ou extra- orçamentários que vier a lhe consignar o Estado;
+I – as dotações orçamentárias ou concedidas em créditos adicionais ou extra-orçamentários que vier a lhe consignar o Estado;
 
 II – doações e subvenções que receba de pessoa física ou jurídica, de direito público ou privado, nacional ou estrangeira;
 

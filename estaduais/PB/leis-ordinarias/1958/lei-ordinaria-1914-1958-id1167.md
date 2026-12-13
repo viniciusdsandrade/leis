@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Paço sabor que o Poder ho islativo decreta 
 
 **Art. 1º** - Fica o coverno do estado autorizado a conceder wa subvençao anual de C 12.000,00 (doze mil craseiros) ao núcleo da "oranização das Volantarias", da cidade de nada - suape.
 
-**Art. 2º** - É o Covêrro do Netado autorizado a a- prir ua crédito especial ed igual importância, no corrente exer- cicio.
+**Art. 2º** - É o Covêrro do Netado autorizado a a- prir ua crédito especial ed igual importância, no corrente exercicio.
 
 **Art. 54** - A subvenção en upreço, constará arual- monte da hei Organentária do estado a partir de 1959, revogañas es disposiçõos en contrario. Foucio do Govêrno do testaño da Paraíba, em João Pessoa, 17 de Deverbro de 1958, 70% la Froclanação da República. ани
 

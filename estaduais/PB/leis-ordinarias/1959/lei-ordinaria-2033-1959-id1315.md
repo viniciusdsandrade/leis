@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 2033 de 8 de Abril de 19 59 Autoriza construção de prédio pú blico.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo Estadual autorizado a contruir um prédio para um Posto de Saúde na vila de Boa Vista, município de Campina Grande.
 

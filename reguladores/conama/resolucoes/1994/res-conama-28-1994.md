@@ -19,11 +19,11 @@ RESOLUÇÃO CONAMA nº 28, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Alagoas.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Alagoas.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199248, e tendo em vista o disposto em seu Regimento Interno, e Considerando o que preceitua o artigo 6o do Decreto Federal nº 750, de 10 de fevereiro de 1993, na Resolução CONAMA no 10, de 1o de outubro de 199349, em face da necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica e para efeito de orientar os procedimentos de licenciamento de exploração de recursos florestais no Estado de Alagoas, resolve:
 
-**Art. 1o** Vegetação primária: vegetação caracterizada como de máxima expressão lo- cal, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
+**Art. 1o** Vegetação primária: vegetação caracterizada como de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
 **Art. 2o** Vegetação secundária ou em regeneração: vegetação resultante de processos naturais de sucessão, após supressão total ou parcial de vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes de vegetação primária.
 
@@ -47,7 +47,7 @@ h) espécies indicadoras: h.1) floresta ombrófila: Cecropia sp. (imbaúba); Str
 
 48 Lei revogada pela Lei nº 9.649, de 27 de maio de 1998 49 Correção da data da Resolução por ter saído com erro no texto publicado em 30 de dezembro de 1994.
 
-bracteatus (banana-de-papagaio); Sapium sp. (leiteiro); Thyrsodium schomburgkianum (cabotã-de-leite); Cocoloba sp. (cabaçu); Croton sp. (marmeleiro); Hortia sp. (laranjinha); h.2) floresta estacional semidecidual: Stryphnodendron sp. (canzenze); Hortia arborea Engl. (laranjinha); Xilopia sp. (pindaíba); Eschweileira sp. (embiriba); Mimosa sp. (espi- nheiro); Bowdhchia sp. (sucupira); Cupania sp. (Cabotão-de-rego); Pithecolobium sp. (barbatimão); Cocoloba sp. (cabaçu); Pouteira sp. (leiteiro-branco).
+bracteatus (banana-de-papagaio); Sapium sp. (leiteiro); Thyrsodium schomburgkianum (cabotã-de-leite); Cocoloba sp. (cabaçu); Croton sp. (marmeleiro); Hortia sp. (laranjinha); h.2) floresta estacional semidecidual: Stryphnodendron sp. (canzenze); Hortia arborea Engl. (laranjinha); Xilopia sp. (pindaíba); Eschweileira sp. (embiriba); Mimosa sp. (espinheiro); Bowdhchia sp. (sucupira); Cupania sp. (Cabotão-de-rego); Pithecolobium sp. (barbatimão); Cocoloba sp. (cabaçu); Pouteira sp. (leiteiro-branco).
 
 II - Estágio médio de regeneração:
 
@@ -67,11 +67,11 @@ g) diversidade biológica significativa;
 
 h) subosque presente;
 
-i) espécies indicadoras: i.1) floresta ombrófila: Himatanthus bracteatus (banana-de-papagaio); Byrsonima sp. (murici); Manilkara sp. (maçaranduba); Bombax sp. (munguba); Attalea sp. (catolé); Ditymopanax morototoni (sambaquim); Lecythys sp. (sapucaia); Thyrsodium schombur- gkianum (cabotã-de-leite); Eschweilera sp. (embiriba); Cecropia sp. (embaúba); Tapirira guianensis (cupiuba); Stryphnodendron sp. (barbatimão); i.2) floresta estacional semidecidual: Stryphnodendron sp. (canzenze); Syagrus coronata (ouricuri); Cupania sp. (cabotã-de-rego); Mimosa sp. (espinheiro); Hortia arborea (laran- jinha); Bowdichia sp. (sucupira); Pisonia sp. (piranha); Cocoloba sp. (cabaçu); Byrsonima sp. (murici); Stryphnodentron sp. (favinha); Anacardium sp. (cajueiro-bravo); Cecrópia sp. (embaúba); Couepia sp. (carrapeta).
+i) espécies indicadoras: i.1) floresta ombrófila: Himatanthus bracteatus (banana-de-papagaio); Byrsonima sp. (murici); Manilkara sp. (maçaranduba); Bombax sp. (munguba); Attalea sp. (catolé); Ditymopanax morototoni (sambaquim); Lecythys sp. (sapucaia); Thyrsodium schombur- gkianum (cabotã-de-leite); Eschweilera sp. (embiriba); Cecropia sp. (embaúba); Tapirira guianensis (cupiuba); Stryphnodendron sp. (barbatimão); i.2) floresta estacional semidecidual: Stryphnodendron sp. (canzenze); Syagrus coronata (ouricuri); Cupania sp. (cabotã-de-rego); Mimosa sp. (espinheiro); Hortia arborea (laranjinha); Bowdichia sp. (sucupira); Pisonia sp. (piranha); Cocoloba sp. (cabaçu); Byrsonima sp. (murici); Stryphnodentron sp. (favinha); Anacardium sp. (cajueiro-bravo); Cecrópia sp. (embaúba); Couepia sp. (carrapeta).
 
 III - Estágio avançado de regeneração:
 
-a) fisionomia arbórea, dominante sobre as demais, formando um dossel fechado e relativamente uniforme no porte, podendo apresentar árvores emergentes, apresentando altura média superior a 15 m para as florestas ombrófilas e superior a 9 m para a esta- cional semidecidual;
+a) fisionomia arbórea, dominante sobre as demais, formando um dossel fechado e relativamente uniforme no porte, podendo apresentar árvores emergentes, apresentando altura média superior a 15 m para as florestas ombrófilas e superior a 9 m para a estacional semidecidual;
 
 b) espécies emergentes, ocorrendo com diferentes graus de intensidade;
 
@@ -95,13 +95,13 @@ m) dependendo da formação florestal, pode haver espécies dominantes;
 
 n) espécies indicadoras:
 
-n.1) floresta ombrófila: Attalea sp. (palmeira pindoba); Didymopanax sp. (sambaquim); Taipirira guimensys (pau-pombo); Bombax sp. (munguba); Hortia sp. (laranjinha); Parkia sp. (visgueiro); Lecythis sp. (sapucaia); Cassia sp. (coração-de-negro); Copaifera sp. (pau- d’óleo); Eschweilera sp. (embiriba); Byrsonima sp. (murici); Luehea divaricata (açoita- cavalo); Himatamthus bracteatus (banana-de-papagaio); Simaruba sp. (praíba); n.2) floresta estacional semidecidual: Bowdichia sp. (sucupira); Bombax sp. (munguba); Eschweilera sp. (imbiriba); Pouteira sp. (leiteiro-branco); Trysodium sp. (cabotã-de-leite); Byrsonima sp. (murici); Pouteira sp. (leiteiro); Terminalia sp. (mirinduba); Tapyrira guia- nensis (cupiúba); Stryphnodendron sp. (canzenze); Syagrus sp. (coco-ouricuri); Didymo- panax sp. (sambaquim); Byrsonima sp. (murici); Simaruba (praíba).
+n.1) floresta ombrófila: Attalea sp. (palmeira pindoba); Didymopanax sp. (sambaquim); Taipirira guimensys (pau-pombo); Bombax sp. (munguba); Hortia sp. (laranjinha); Parkia sp. (visgueiro); Lecythis sp. (sapucaia); Cassia sp. (coração-de-negro); Copaifera sp. (pau-d’óleo); Eschweilera sp. (embiriba); Byrsonima sp. (murici); Luehea divaricata (açoita- cavalo); Himatamthus bracteatus (banana-de-papagaio); Simaruba sp. (praíba); n.2) floresta estacional semidecidual: Bowdichia sp. (sucupira); Bombax sp. (munguba); Eschweilera sp. (imbiriba); Pouteira sp. (leiteiro-branco); Trysodium sp. (cabotã-de-leite); Byrsonima sp. (murici); Pouteira sp. (leiteiro); Terminalia sp. (mirinduba); Tapyrira guia- nensis (cupiúba); Stryphnodendron sp. (canzenze); Syagrus sp. (coco-ouricuri); Didymo- panax sp. (sambaquim); Byrsonima sp. (murici); Simaruba (praíba).
 
 **Art. 4o** A caracterização dos estágios de regeneração da vegetação definidos no artigo 3 desta Resolução não é aplicável para manguezais e restingas. o
 
 **Art. 5o** Os parâmetros de altura média e DAP médio definidos estão válidos para todas as formações florestais existentes no território do Estado de Alagoas na área de domínio da Mata Atlântica estabelecida pelo Mapa de Vegetação do Brasil IBGE - 1988, prevista no Decreto no 750/93. Os demais parâmetros podem apresentar variações dependendo das condições de relevo, de clima e solos locais, histórico de uso da terra e localização geográfica.
 
-**Art. 6o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 6o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 HENRIQUE BRANDÃO CAVALCANTI - Presidente do Conselho ROBERTO SÉRGIO STUDART WIEMER - Secretário-Executivo Substituto
 

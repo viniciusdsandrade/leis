@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4379"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4379/4379_texto_integral.pdf"
 sha256_fonte: "0a765f0e2c3b992ec70695cf82ec68199bfcb0e5d8512a2973f8c154c123c5e1"
-sha256_texto: "b6749d0e68a3495dec268db45c20c04f31cf48f9fdf2c71eaf2787db35682add"
+sha256_texto: "a6fc2f6c65c2f0355d697d9c2010c1fb42d38763c6f651c9c5454c041faf79b5"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.953 DE 29 DE ABRIL DE 2004 DISPÕE SOBRE DENOMINAÇÃO DA PRAÇA 06 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Padre Mansur Rodrigues Mansur, a Praça 06 da Vila Aurocan, localizada entre as Avenidas Cecília Samia Zarur, Giovani Ruzeni e Rua Lucas Pereira de Castro.
+**Art. 1º** - Fica denominada Praça Padre Mansur Rodrigues Mansur, a Praça 06 da Vila Aurocan, localizada entre as Avenidas Cecília Samia Zarur, Giovani Ruzeni e Rua Lucas Pereira de Castro.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1624 Autoria: Vereador Carlos Francisco Signorelli.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1624 Autoria: Vereador Carlos Francisco Signorelli.

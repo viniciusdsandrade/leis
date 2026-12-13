@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA. P. B.
 
-LEI N° 459, DE 16 DE MARÇO DE 1950. concede pensao a D. Maria das Dores Vasconce- los.
+LEI N° 459, DE 16 DE MARÇO DE 1950. concede pensao a D. Maria das Dores Vasconcelos.
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Artigo 18 - É concedida a D. Maria das Dores Vasconcelos, viuva de Gabriel de Vasconcelos, a pensão mensal de ($ 200,00 (Du - zentos cruzeiros), ficando o Govêrno do Estado autorizado a abrir o respectivo crédito, para atender à despesa acima especificada. Artigo 28 - A pensão referida no artigo anterior passará a ser recebida pelos filhos da beneficiaria Maria das Dores Vas - concelos, no caso de falecimento desta, e enquanto não atingirem a maioridade, com exceção das filhas que receberão enquanto soltei - ras • procederem honestamente. Artigo 38 - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, • n 16 de Março de 1950. Youo final, de himen PRESIDENTE 19 SECREFÁRIO 28 SEÇRETÁRIO ( Publicada no DIÁRIO OFICIAL de 17 de março de 1950)

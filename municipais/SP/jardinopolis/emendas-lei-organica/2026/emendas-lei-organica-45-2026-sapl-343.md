@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; JORNAL OFICIAL - MUNIC�
 fonte: "https://sapl.jardinopolis.sp.leg.br/norma/343"
 fonte_texto: "https://sapl.jardinopolis.sp.leg.br/media/sapl/public/normajuridica/2026/343/emenda_constitucional_45_de_28-04-26_-_pec_002-26-leg_-_publicacao.pdf"
 sha256_fonte: "12fdd5de310c052e8324cd60942444dc9b1bcb569f962befebaf6697011baeac"
-sha256_texto: "eaffba9e73129a2b88a574d4c6cd0e7e9f3f40523be7a4a7830f74a7efcd77e7"
+sha256_texto: "797b49d34caf1994aceaf3f413dc584831e345526dfdf8686fd505e70e8fbf90"
 baixado_em: "2026-10-15"
 ---
 
@@ -50,5 +50,5 @@ DALVA CRISTINA SIQUEIRA DOS SANTOS 1ª Secretária Câmara Municipal de Jardinó
 
 Powered by TCPDF (www.tcpdf.org)
 
-Município de Jardinópolis - SP Diário Oﬁcial assinado digitalmente conforme MP nº 2.200-2, de 2001, e Lei 14.063, de 2020, garantindo autenticidade, validade jurídica e integridade.
+Município de Jardinópolis - SP Diário Oficial assinado digitalmente conforme MP nº 2.200-2, de 2001, e Lei 14.063, de 2020, garantindo autenticidade, validade jurídica e integridade.
 

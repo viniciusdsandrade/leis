@@ -21,7 +21,7 @@ Recon hece de utilid ade públic a a Assoc iação Evang élica Benef icien- te 
 
 O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-Art. lQ - Fica reconh ecida de utilid ade públic a a Assoc iação Evang élica Benef icient e da Paraíb a - AEBP desta cida- de, entida de esta com sede na lª Igreja Batis ta, centro .
+Art. lQ - Fica reconh ecida de utilid ade públic a a Assoc iação Evang élica Benef icient e da Paraíb a - AEBP desta cidade, entida de esta com sede na lª Igreja Batis ta, centro .
 
 Art. 2Q - Esta Lei entrar á em vigor na data de sua public ação.
 

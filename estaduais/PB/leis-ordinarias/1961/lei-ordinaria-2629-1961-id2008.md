@@ -21,15 +21,15 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica, neste Estado, criado o Ginásio Estadu al de Souza, situado na cidade do mesmo nome.
 
-**Art. 2º** - Fica autorizado o Govêrno do Estado a constru- ir o edifício para a sua instalação.
+**Art. 2º** - Fica autorizado o Govêrno do Estado a construir o edifício para a sua instalação.
 
-**Parágrafo único** - Enquanto não dispõe de instalação pró- pria, poderá o Ginásio Estadual de Souza, funcionar em imóvel pú - blico ou privado, cedido, ou alugado.
+**Parágrafo único** - Enquanto não dispõe de instalação própria, poderá o Ginásio Estadual de Souza, funcionar em imóvel pú - blico ou privado, cedido, ou alugado.
 
 Art. 3e - O Govêrno do Estado providenciará os meios ne cessários a que o educandário entre em pleno funcionamento,... (VE TADO).
 
-**Art. 49** - Ficam criados vinte (20) cargos de Catedrático, Padrão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezem- bro de 1955, e correspondentes às diversas cadeiras, devendo tais- nomeações serem feitas à medida que as mesmas funcionem.
+**Art. 49** - Ficam criados vinte (20) cargos de Catedrático, Padrão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, e correspondentes às diversas cadeiras, devendo tais- nomeações serem feitas à medida que as mesmas funcionem.
 
-**§ 19** - Para o ato da nomeação, serão exigidos dos candi- datos os requesitos da Lei orgânica do Ensino Secundário e legisla ção complementar.
+**§ 19** - Para o ato da nomeação, serão exigidos dos candidatos os requesitos da Lei orgânica do Ensino Secundário e legisla ção complementar.
 
 **§ 28** - O Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas consoantes faz e m os estabelecimentos estaduais de ensino secundário.
 
@@ -39,7 +39,7 @@ PUBLICADO NO DO. in f71 2
 
 **§ 32** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores... (VETADO).
 
-**Art. 58** - O corpo administrativo compor-ge-á de um Di- retor, cargo em comissão, Padrão "T", de um Secretário, Padrão "P" e de um Bibliotecário Arquivista, Padrão "M", cargos 1sola - dos de provimento efetivo.
+**Art. 58** - O corpo administrativo compor-ge-á de um Diretor, cargo em comissão, Padrão "T", de um Secretário, Padrão "P" e de um Bibliotecário Arquivista, Padrão "M", cargos 1sola - dos de provimento efetivo.
 
 **§ 1º** - As nomeações em caráter interino dependerão das condições específicas dos candidatos.
 
@@ -49,7 +49,7 @@ PUBLICADO NO DO. in f71 2
 
 **Art. 72** - Está o Govêrno do Estado autorizado a abrir- o crédito especial até a importância de Cr 30.000.000,00 (trinta. milhões de cruzeiros) necessários às despesas decorrentes da exe cução da presente Lei, e relativas à construção e manutenção.
 
-**Art. 82** - Para melhor alcançar o objetivo contido na presente Lei, o Govêrno do Estado poderá assinar acôrdos e convê nios com Repartições Públicas Federais e Municipais, com autar - quias, ou com entidades privadas, mas, principalmente, com a Di- retoria do Ensino Secundário e com Instituto Nacional de Estudos Pedagógicos.
+**Art. 82** - Para melhor alcançar o objetivo contido na presente Lei, o Govêrno do Estado poderá assinar acôrdos e convê nios com Repartições Públicas Federais e Municipais, com autar - quias, ou com entidades privadas, mas, principalmente, com a Diretoria do Ensino Secundário e com Instituto Nacional de Estudos Pedagógicos.
 
 **Art. 9º** - Funcionarão anexos ao Ginásio Estadual de Souza, cursos prinários e de admissão, permanentes, para os quais poderão ser aproveitados professôres diplomados ou docentes,.... (VETADO) •
 

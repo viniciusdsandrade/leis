@@ -21,8 +21,8 @@ LEI N.° 4.405 , de 1º de julho de 19 82 Autoriza conceder pensão mensal espec
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica autorizada a concessão de uma pensão mensal especial a D. JULIA ROMUALDO DE FREITAS, viúva do ex-Procura dor Jurídico do Departamento de Estradas de Rodagem do Estado da Pa- raíba, ANTÔNIO DIAS DE FREITAS, no valor de três salários mínimos regionais.
+**Art. 1º** - Fica autorizada a concessão de uma pensão mensal especial a D. JULIA ROMUALDO DE FREITAS, viúva do ex-Procura dor Jurídico do Departamento de Estradas de Rodagem do Estado da Paraíba, ANTÔNIO DIAS DE FREITAS, no valor de três salários mínimos regionais.
 
-**Art. 2º** - Os efeitos desta Lei retroagirão ao mês de janeiro de 1982, cuja despesa correrá à conta de dotação no orça- mento vigente do DER/PB. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de julho de 1982; 942 da Proclamação da República. elaißgenat ( Clóvis Bezerra Cavalcanti ) GOVERNADOR SECRETÁRIO DAS FINANÇAS
+**Art. 2º** - Os efeitos desta Lei retroagirão ao mês de janeiro de 1982, cuja despesa correrá à conta de dotação no orçamento vigente do DER/PB. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de julho de 1982; 942 da Proclamação da República. elaißgenat ( Clóvis Bezerra Cavalcanti ) GOVERNADOR SECRETÁRIO DAS FINANÇAS
 
 Ellara

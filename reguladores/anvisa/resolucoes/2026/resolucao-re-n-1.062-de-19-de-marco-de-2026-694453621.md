@@ -156,13 +156,13 @@ GUIAS CIRÚRGICOS PERSONALIZADOS POR MANUFATURA ADITIVA Ti-6Al-4V ELI ARTFIX
 
 ESTABLISHMENT LABS BRASIL PRODUTOS PARA SAUDE LTDA / 08.290.164/0001-02
 
-Implantes Mamários Anatomical TrueFixation without QID
+Implantes Mamários Anatomical TrueFixation™ without QID™
 
 25351.844636/2020-69 / 80588390011
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0245860266
 
-Implantes Mamários Anatomical TrueFixation with QID
+Implantes Mamários Anatomical TrueFixation™ with QID™
 
 25351.529460/2017-12 / 80588390008
 

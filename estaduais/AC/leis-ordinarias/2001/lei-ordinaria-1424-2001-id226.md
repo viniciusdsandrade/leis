@@ -27,27 +27,13 @@ baixado_em: 2026-10-13
 
 **I - ...**
 
-nos Quadros de Oficiais Policiais Militares
+a) nos Quadros de Oficiais Policiais Militares
 
-| **POSTO** | **IDADE** |  |
-| --- | --- | --- |
-|  | **Masculino** | **Feminino** |
-| 1) Coronel PM | 59 anos | 55 anos |
-| 2) Tenente Coronel PM | 57 anos | 55 anos |
-| 3) Major PM | 56 anos | 54 anos |
-| 4) Capitão PM | 55 anos | 53 anos |
-| 5) Oficial Subalterno | 54 anos | 51 anos |
+<table>   <tbody>     <tr>       <td>         <p><strong>POSTO</strong></p>       </td>       <td>         <p><strong>IDADE</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Masculino</strong></p>       </td>       <td>         <p><strong>Feminino</strong></p>       </td>     </tr>     <tr>       <td>         <p>1) Coronel PM</p>       </td>       <td>         <p>59 anos</p>       </td>       <td>         <p>55 anos</p>       </td>     </tr>     <tr>       <td>         <p>2) Tenente Coronel PM</p>       </td>       <td>         <p>57 anos</p>       </td>       <td>         <p>55 anos</p>       </td>     </tr>     <tr>       <td>         <p>3) Major PM</p>       </td>       <td>         <p>56 anos</p>       </td>       <td>         <p>54 anos</p>       </td>     </tr>     <tr>       <td>         <p>4) Capitão PM	</p>       </td>       <td>         <p>55 anos</p>       </td>       <td>         <p>53 anos</p>       </td>     </tr>     <tr>       <td>         <p>5) Oficial Subalterno</p>       </td>       <td>         <p>54 anos</p>       </td>       <td>         <p>51 anos</p>       </td>     </tr>   </tbody> </table>
 
-nos Quadros de Praças Policiais Militares
+b) nos Quadros de Praças Policiais Militares
 
-| **GRADUAÇÃO** | **IDADE** |  |
-| --- | --- | --- |
-|  | **Masculino** | **Feminino** |
-| 1) Subtenente PM | 57 anos | 55 anos |
-| 2) 1º Sargento PM | 56 anos | 54 anos |
-| 3) 2º Sargento PM | 55 anos | 53 anos |
-| 4) 3º Sargento PM | 54 anos | 52 anos |
-| 5) Cabo e Soldado PM | 53 anos | 51 anos |
+<table>   <tbody>     <tr>       <td>         <p><strong>GRADUAÇÃO</strong></p>       </td>       <td>         <p><strong>IDADE</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Masculino</strong></p>       </td>       <td>         <p><strong>Feminino</strong></p>       </td>     </tr>     <tr>       <td>         <p>1) Subtenente PM	</p>       </td>       <td>         <p>57 anos</p>       </td>       <td>         <p>55 anos</p>       </td>     </tr>     <tr>       <td>         <p>2) 1º Sargento PM	</p>       </td>       <td>         <p>56 anos</p>       </td>       <td>         <p>54 anos</p>       </td>     </tr>     <tr>       <td>         <p>3) 2º Sargento PM	</p>       </td>       <td>         <p>55 anos</p>       </td>       <td>         <p>53 anos</p>       </td>     </tr>     <tr>       <td>         <p>4) 3º Sargento PM	</p>       </td>       <td>         <p>54 anos</p>       </td>       <td>         <p>52 anos</p>       </td>     </tr>     <tr>       <td>         <p>5) Cabo e Soldado PM	</p>       </td>       <td>         <p>53 anos</p>       </td>       <td>         <p>51 anos</p>       </td>     </tr>   </tbody> </table>
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação, com efeitos retroativos a janeiro de 2001.
 

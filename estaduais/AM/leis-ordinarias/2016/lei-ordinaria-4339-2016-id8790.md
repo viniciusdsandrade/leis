@@ -57,7 +57,7 @@ III - a impossibilidade de investidura em cargo de provimento em comissão na De
 
 **Art. 5.º** O pagamento das indenizações previstas neste ato terá início no mês subsequente ao da publicação do ato de aposentação do membro ou servidor.
 
-**Art. 6.º** As despesas inerentes à indenização pela adesão ao Programa de Aposentadoria Incen-tivada correm à conta das dotações orçamentárias próprias da Defensoria Pública do Estado do Amazonas.
+**Art. 6.º** As despesas inerentes à indenização pela adesão ao Programa de Aposentadoria Incentivada correm à conta das dotações orçamentárias próprias da Defensoria Pública do Estado do Amazonas.
 
 **Art. 7.º** Os incentivos previstos nesta Lei não interferem no cálculo dos proventos de aposentadoria a que tiver direito o aderente, na forma da legislação.
 

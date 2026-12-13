@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1354, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa, em favor do Fundo Estadual de Saúde - FES e do Fundo Es- tadual de Assistência Social - FEAS, no corrente exercício.
+LEI N° 1354, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa, em favor do Fundo Estadual de Saúde - FES e do Fundo Estadual de Assistência Social - FEAS, no corrente exercício.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar e criar elemento de despesa para o atendimento de despesas correntes e de capital no presente exercício, até o montante de R3 1.760.000,00 (um milhão, setecentos e sessenta mil reais), em favor do Fundo Estadual de Saúde - FES, de acordo com o Anexo II desta Lei.
 
-**Art. 2°.** Os recursos necessários à cobertura do crédito autorizado no artigo anterior decorrerão de anulação parcial das dotações orçamentárias, indicadas no Anexo I desta Lei, nos montantes especifica- dos.
+**Art. 2°.** Os recursos necessários à cobertura do crédito autorizado no artigo anterior decorrerão de anulação parcial das dotações orçamentárias, indicadas no Anexo I desta Lei, nos montantes especificados.
 
 **Art. 3°.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R3 1.020.000,00 (hum milhão e vinte mil reais), para o atendimento das despesas abaixo discriminadas: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTÁRIA FT P/A DE DESPESA SUPLEMENTAR 2748 33.50.43.00
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 120.000,00 1.020.000,00
 
-**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a pro- cessar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 VALOR A ELEMENTO N° DA UNIDADE ORÇAMENTÁRIA FT P/A
+**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 VALOR A ELEMENTO N° DA UNIDADE ORÇAMENTÁRIA FT P/A
 
 EMENDA
 

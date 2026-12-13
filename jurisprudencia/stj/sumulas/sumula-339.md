@@ -237,7 +237,7 @@ na ordem de entrada dos precatórios (Const, art. 100; CPC, art. 730):
 ela não teria como atender ao mandado de pagamento, pagando no prazo e
 independentemente de precatório. Mas o pagamento nessa fase não é
 pagamento por força de condenação: é satisfação voluntária, tanto quanto
-o que se faz em atendimento a uma cobrança, acrescendo- se ainda que,
+o que se faz em atendimento a uma cobrança, acrescendo-se ainda que,
 pagando, o demandado fica isento de arcar com os honorários do advogado
 do credor (art. 1.102c, § 1o). Se não pagar nem opuser embargos, ou se
 forem rejeitados os que opuser, então expedir-se-á precatório e

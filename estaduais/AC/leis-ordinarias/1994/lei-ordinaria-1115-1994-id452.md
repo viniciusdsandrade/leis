@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1115"
 data: 1994-01-12
-ementa: "\"DISPÕE SOBRE AS ATIVIDADES DO CON­SELHO DIRETOR DO FUNDO DE ASSISTÊN­CIA PREVIDENCIÁRIA.\""
+ementa: "\"DISPÕE SOBRE AS ATIVIDADES DO CONSELHO DIRETOR DO FUNDO DE ASSISTÊNCIA PREVIDENCIÁRIA.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/452"
@@ -44,5 +44,3 @@ baixado_em: 2026-10-13
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

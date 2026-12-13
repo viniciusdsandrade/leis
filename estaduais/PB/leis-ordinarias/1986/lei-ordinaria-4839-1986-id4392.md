@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.839 , de 08 de de 1986 julho Que reconhece de Utilidade Pú blica a Associação dos Moradores do Conjunto Residencial "TANCREDO NEVES" do Município de João Pessoa e dá ou- tras providências.
+LEI N.° 4.839 , de 08 de de 1986 julho Que reconhece de Utilidade Pú blica a Associação dos Moradores do Conjunto Residencial "TANCREDO NEVES" do Município de João Pessoa e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

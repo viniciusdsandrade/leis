@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I Do caráter e da competência
 
-**Art. 19** - A Administração do Pôrto de Cabedêlo é uma Autarquia estadual, com personalidade Jurídica de Direito Público Interno, autonomia administrativa e financeira, sob a tutela admi- nistrativa da Secretaria de Viação e Obras Públicas, e reger-se-á pela presente Lei.
+**Art. 19** - A Administração do Pôrto de Cabedêlo é uma Autarquia estadual, com personalidade Jurídica de Direito Público Interno, autonomia administrativa e financeira, sob a tutela administrativa da Secretaria de Viação e Obras Públicas, e reger-se-á pela presente Lei.
 
 **Parágrafo único** - A autarquia poderá ser designada pelas iniciais "APC".
 
@@ -35,13 +35,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 - instalações portuárias de Cabedêlo; a) instalações portuárias de João Pessoa; b) outras instalações portuárias ao longo do Rio Pa- c) raíba;
 
-**Art. 38** - Subsistirão as responsabilidades do Governo do Estado da Paraíba para com o Govêrno Federal e terceiros, no ca- so de inadimplemento, por parte da APC, das obrigações previstas no contrato de concessão ou no caso de extinção da mesma.
+**Art. 38** - Subsistirão as responsabilidades do Governo do Estado da Paraíba para com o Govêrno Federal e terceiros, no caso de inadimplemento, por parte da APC, das obrigações previstas no contrato de concessão ou no caso de extinção da mesma.
 
 Art. 4e - As atividades da APC estão sujeitas à fisca l1zação legal, técnica e contábil do Govêrno Federal, nos têrmos do contrato de concessão, da renovação dêstes, e da legislação federal.
 
-**Art. 52** - Compete à APC: explorar, comercial e industrialmente, o Pôrto de a) Cabedêlo e o de João Pessoa, e outros que venham a ser organizados ao longo do rio Paraíba; conservar e melhorar as obras internas e externas, b) o aparelhamento e as instalações dos Portos a que se refere a alínea anterior; estudar, projetar e executar, ou fazer executar, c) as obras necessárias ao aparelhamento de novos por tos ou à ampliação dos já existentes; encaminhar à apreciação do Departamento Nacional d) de Portos e Vias Navegáveis os projetos e orçamen tos das obras a serem realizadas ou das instala - ções a serem feitas; propôr modificações nas tarifas portuárias; e) propôr modificações na legislação portuária; f) coligir, coordenar e interpretar dados estatísti- cos de interêsse para a administração portuária; prestar, permanentemente, informações ao público h) sôbre as condições de operação dos portos sob sua jurisdição, respectivas, tarifas e horários d e
+**Art. 52** - Compete à APC: explorar, comercial e industrialmente, o Pôrto de a) Cabedêlo e o de João Pessoa, e outros que venham a ser organizados ao longo do rio Paraíba; conservar e melhorar as obras internas e externas, b) o aparelhamento e as instalações dos Portos a que se refere a alínea anterior; estudar, projetar e executar, ou fazer executar, c) as obras necessárias ao aparelhamento de novos por tos ou à ampliação dos já existentes; encaminhar à apreciação do Departamento Nacional d) de Portos e Vias Navegáveis os projetos e orçamen tos das obras a serem realizadas ou das instala - ções a serem feitas; propôr modificações nas tarifas portuárias; e) propôr modificações na legislação portuária; f) coligir, coordenar e interpretar dados estatísticos de interêsse para a administração portuária; prestar, permanentemente, informações ao público h) sôbre as condições de operação dos portos sob sua jurisdição, respectivas, tarifas e horários d e
 
-- 3 - chegada e partida de embarcações; representar o Governo do Estado em congressos i) reuniões sôbre administração e engenharia portuá- ria; zelar pelo cumprimento da legislação portuária; j) manter entendimentos e colaborar com o Departamen 1) to Nacional de Portos e Vias Navegáveis e outros órgãos congêneres.
+- 3 - chegada e partida de embarcações; representar o Governo do Estado em congressos i) reuniões sôbre administração e engenharia portuária; zelar pelo cumprimento da legislação portuária; j) manter entendimentos e colaborar com o Departamen 1) to Nacional de Portos e Vias Navegáveis e outros órgãos congêneres.
 
 #### CAPÍTULO II Da organização básica
 
@@ -69,11 +69,11 @@ f) um representante da Federação das Indústrias da Paraíba;
 
 g) o Superintendente da APC.
 
-**§ 12** - Os membros do Conselho Portuário serão brasi- leiros e de idoneidade e competência reconhecida.
+**§ 12** - Os membros do Conselho Portuário serão brasileiros e de idoneidade e competência reconhecida.
 
-**§ 20** - O presidente será engenheiro, estranho aos qua dros do Pôrto de Cabedêlo, e de livre escolha do Governador do Es- tado.
+**§ 20** - O presidente será engenheiro, estranho aos qua dros do Pôrto de Cabedêlo, e de livre escolha do Governador do Estado.
 
-**§ 30** - Os demais membros serão também designados pe- 10 Governador do Estado, para um mandato de 3 (três) anos, median- te indicação, em listas trinômines das entidades representadas.
+**§ 30** - Os demais membros serão também designados pe- 10 Governador do Estado, para um mandato de 3 (três) anos, mediante indicação, em listas trinômines das entidades representadas.
 
 **§ 40** - 0 Conselho Portuário elaborará seu regimento Interno, que será aprovado pelo Governador do Estado.
 
@@ -83,21 +83,21 @@ g) o Superintendente da APC.
 
 a) a regulamentação da lei orgânica da APC;
 
-b) as dúvidas decorrentes de interpretação ou omis- são da lei orgânica da APC; c) os anteprojetos de leis ou regulamentos referen- tes à administração portuária; os níveis de vencimentos e tabelas de funções gra d) tificadas;
+b) as dúvidas decorrentes de interpretação ou omissão da lei orgânica da APC; c) os anteprojetos de leis ou regulamentos referentes à administração portuária; os níveis de vencimentos e tabelas de funções gra d) tificadas;
 
 - 5 - o regulamento do pessoal da APC; e) as propostas de revisão das tarifas portuárias; £) o programa anual de trabalho, e respectivo orça- g) mento da APC; os pedidos de suplementação de verbas orçamentá- h) rias ou aberturas de créditos especiais; as propostas de realização de operação de crédi- 1) to; os balancetes mensais da Contabilidade; 1) o relatório e o balanço anual da APC;
 
-m) as providências sugeridas pelo Consêlho de Admi- nistração ou pela Junta de Tomada de Contas quan to a atos do Superintendente; os recursos sôbre concorrências públicas; n)
+m) as providências sugeridas pelo Consêlho de Administração ou pela Junta de Tomada de Contas quan to a atos do Superintendente; os recursos sôbre concorrências públicas; n)
 
 o) seu regimento interno;
 
 **§ 12** - Compete, igualmente, ao Conselho Portuário, co nhecer as atas da Junta de Tomada de Contas.
 
-**§ 20** - As deliberações concernentes aos assuntos re- feridos nas alíneas 1 e n dêste artigo, serão finais.
+**§ 20** - As deliberações concernentes aos assuntos referidos nas alíneas 1 e n dêste artigo, serão finais.
 
 **§ 3º** - As deliberações relativas aos demais assuntos referidos nêste artigo serão encaminhados ao Secretário de Viação e Obras Públicas, que as submeterá, com parecer, à homologação do Governador do Estado.
 
-**§ 40** - O Conselho Portuário deliberará com a presen- ça de metade mais um de seus membros, pelo menos, e o Presidente terá além do voto comum, o de qualidade.
+**§ 40** - O Conselho Portuário deliberará com a presença de metade mais um de seus membros, pelo menos, e o Presidente terá além do voto comum, o de qualidade.
 
 **§ 50** - O Superintendente não terá direito a voto nas reuniões do Consêlho.
 
@@ -105,7 +105,7 @@ o) seu regimento interno;
 
 - 6 -
 
-**§ 10** - Nos casos de impedimento do Presidente, o Su- perintendente da APC, poderá convocar extraordinàriamente o Conse- lho.
+**§ 10** - Nos casos de impedimento do Presidente, o Superintendente da APC, poderá convocar extraordinàriamente o Conselho.
 
 **§ 20** - Será eleito um presidente ad-hoc para a reuni ão do Conselho, caso ausente o Presidente.
 
@@ -113,9 +113,9 @@ o) seu regimento interno;
 
 § 4e - Será lavrada ata, em 11vro próprio, das ses - sões do Conselho Portuário.
 
-**Art. 11** - Aos membros do Conselho Portuário será pa- ga uma gratificação por sessão a que comparecerem, até o máximo de quatro (4) por mês.
+**Art. 11** - Aos membros do Conselho Portuário será paga uma gratificação por sessão a que comparecerem, até o máximo de quatro (4) por mês.
 
-**Parágrafo único** - A gratificação a que se refere és- te artigo será consignada no orçamento da APC.
+**Parágrafo único** - A gratificação a que se refere éste artigo será consignada no orçamento da APC.
 
 #### CAPÍTULO IV Do Conselho de Administração
 
@@ -127,7 +127,7 @@ c) Chefes de Serviço;
 
 d) Procurador Jurídico.
 
-**§ 1º** - O Superintendente é o presidente nato do Con- selho de Administração.
+**§ 1º** - O Superintendente é o presidente nato do Conselho de Administração.
 
 **§ 20** - Os trabalhos do Conselho de Administração se-
 
@@ -151,7 +151,7 @@ f) julgar as concorrências para efeito de alienação de bens patrimoniais; aut
 
 #### CAPÍTULO V Do Superintendente
 
-**Art. 14** - O cargo de Superintendente da APC será pro- vido, em comissão, por engenheiro civil, de reconhecida competência e idoneidade, e por livre escolha do Governador do Estado.
+**Art. 14** - O cargo de Superintendente da APC será provido, em comissão, por engenheiro civil, de reconhecida competência e idoneidade, e por livre escolha do Governador do Estado.
 
 **Art. 15** - Ao Superintendente compete:
 
@@ -159,19 +159,19 @@ a) dirigir as atividades dos órgãos executivos d a APC;
 
 b) presidir ao Conselho de Administração e partici - par do Conselho Portuário;
 
-c) observar e fazer observar as cláusulas de contra- to da Comissão e a legislação federal e estadual pertinentes à administração portuária; d) encaminhar o programa anual de trabalho e a pro - posta orçamentária aos órgãos competentes;
+c) observar e fazer observar as cláusulas de contrato da Comissão e a legislação federal e estadual pertinentes à administração portuária; d) encaminhar o programa anual de trabalho e a pro - posta orçamentária aos órgãos competentes;
 
-e) admitir, dispensar o pessoal da APC, mediante ex- pressa autorização do Chefe do Govêrno, e prati - car outros atos inerentes a pessoal, observada a legislação em vigor; propôr novos níveis de vencimentos e valores das f) funções gratificadas; submeter ao Conselho Portuário, Conselho de Admi- g) nistração e Junta de Tomada de Contas, e às auto- ridades do Govêrno Federal e Govêrno Estadual, as matérias de suas respectivas competências; apresentar ao Conselho Portuário, o balanço e h) relatório anuais da APC;
+e) admitir, dispensar o pessoal da APC, mediante expressa autorização do Chefe do Govêrno, e prati - car outros atos inerentes a pessoal, observada a legislação em vigor; propôr novos níveis de vencimentos e valores das f) funções gratificadas; submeter ao Conselho Portuário, Conselho de Admi- g) nistração e Junta de Tomada de Contas, e às autoridades do Govêrno Federal e Govêrno Estadual, as matérias de suas respectivas competências; apresentar ao Conselho Portuário, o balanço e h) relatório anuais da APC;
 
 i) representar a APC em suas relações com terceiros ou em Juízo, podendo constituir mandatário;
 
 j) determinar a instauração de inquéritos administra tivos;
 
-- 9- 1) ordenar pagamentos e autorizar suprimentos e adi- antamentos; m) movimentar as contas da Autarquia nos estabeleci- mentos de crédito; assinar contratos em que a APC fôr parte ou inter n) veniente; o) autorizar a aquisição dos materiais necessários à APC;
+- 9- 1) ordenar pagamentos e autorizar suprimentos e adiantamentos; m) movimentar as contas da Autarquia nos estabelecimentos de crédito; assinar contratos em que a APC fôr parte ou inter n) veniente; o) autorizar a aquisição dos materiais necessários à APC;
 
 p) propôr modificações nas tarifas do Pôrto;
 
-q) entender-se com entidades ou autoridades, ofici- ais ou privadas;
+q) entender-se com entidades ou autoridades, oficiais ou privadas;
 
 r) propôr a alienação de bens da APC;
 
@@ -181,7 +181,7 @@ s) propôr a realização de operações de crédito; t) fornecer, no prazo cont
 
 #### CAPÍTULO VI Da Junta de Tomada de Contas
 
-**Art. 17** - A Junta de Tomada de Contas, organizada na forma prevista no decreto-lei federal nº 17.788, de 8 de feverei- ro de 1945, será composta de:
+**Art. 17** - A Junta de Tomada de Contas, organizada na forma prevista no decreto-lei federal nº 17.788, de 8 de fevereiro de 1945, será composta de:
 
 a) o engenheiro-chefe do Oitavo Distrito do Departa - mento Nacional de Portos e Vias Navegáveis;
 
@@ -203,7 +203,7 @@ b) um representante do Tribunal de Contas da União; um representante do Governo
 
 a) taxas previstas no regulamento de tarifas próprio, fixado pelo Govêrno Federal;
 
-b) o produto do adicional de 6% (seis por cento) sô- bre as taxas aduaneiras recolhidas pela Alfândega de João Pessoa;
+b) o produto do adicional de 6% (seis por cento) sôbre as taxas aduaneiras recolhidas pela Alfândega de João Pessoa;
 
 c) o produto da venda ou do arrendamento das sobras de terreno do Pôrto de Cabedélo;
 
@@ -221,13 +221,13 @@ h) do produto da venda do material inservível ou da
 
 a) no pagamento das despesas de custeio do tráfego, considerando-se como tais tôdas as despêsas ordi nárias, extraordinárias, ou eventuais que o Esta do concessionário realiza com a administração e execução dos serviços de exploração do tráfego , bem como as de conservação, reparação e renova - ção das obras e do aparelhamento abrangidos na concessão; na constituição dos fundos de compensação previs b) tos na cláusula XXVI do contrato de concessão;
 
-c) na remuneração do capital suprido pelo concessio nário, e como tal reconhecido pelo Governo Fede- ral, até o máximo de 8% (oito por cento); em obras novas, inclusive aquisição de áreas de ₫) terrenos para sua execução.
+c) na remuneração do capital suprido pelo concessio nário, e como tal reconhecido pelo Governo Federal, até o máximo de 8% (oito por cento); em obras novas, inclusive aquisição de áreas de ₫) terrenos para sua execução.
 
 **Parágrafo único** - Será creditada ao fundo de obras novas a receita decorrente da venda ou arrendamento de sobras de terrenos do Pôrto.
 
-**Art. 21** - A APC terá um serviço de contabilidade que registrará todo o movimento financeiro, orçamentário, industrial e patrimonial, e cuja organização obedecerá às normas geraís em vi- gor no Estado e às exigências do contrato de concessão e da legis- lação federal específica.
+**Art. 21** - A APC terá um serviço de contabilidade que registrará todo o movimento financeiro, orçamentário, industrial e patrimonial, e cuja organização obedecerá às normas geraís em vigor no Estado e às exigências do contrato de concessão e da legislação federal específica.
 
-**Art. 22** - Os balanços anuais da APC, depois de apro- vados pelo Conselho Portuário e pelo Governador do Estado, serão
+**Art. 22** - Os balanços anuais da APC, depois de aprovados pelo Conselho Portuário e pelo Governador do Estado, serão
 
 - 12 - publicados no Diário Oficial do Estado.
 
@@ -243,13 +243,13 @@ c) na remuneração do capital suprido pelo concessio nário, e como tal reconhe
 
 **§ 4º** - Os contratos a que se refere o parágrafo ante rior terão a vigência máxima de dois anos, não sendo permitida a sua renovação.
 
-**Art. 24** - Os horários de trabalhos da APC serão fixa dos pela Superintendência, mediante aprovação do Conselho de Admi- nistração, ficando os funcionários sujeitos à prova de frequência, à vista do registro diário do ponto.
+**Art. 24** - Os horários de trabalhos da APC serão fixa dos pela Superintendência, mediante aprovação do Conselho de Administração, ficando os funcionários sujeitos à prova de frequência, à vista do registro diário do ponto.
 
 - 13 -
 
-**Art. 25** - Não obstante a sua condição de Autárquicos, os integrantes do Quadro a que se refere o artigo 23, são considera dos, para todos os efeitos, funcionários públicos estaduais, apli - cando-se-lhes tôdas as leis básicas do Estado concernentes a direi- tos, vantagens e deveres.
+**Art. 25** - Não obstante a sua condição de Autárquicos, os integrantes do Quadro a que se refere o artigo 23, são considera dos, para todos os efeitos, funcionários públicos estaduais, apli - cando-se-lhes tôdas as leis básicas do Estado concernentes a direitos, vantagens e deveres.
 
-**Parágrafo único** - Ficam assegurados aos integrantes do quadro Permanente da APC, todos os direitos e vantagens adquiri- dos durante o exercício ininterrupto de outras funções públicas no Estado.
+**Parágrafo único** - Ficam assegurados aos integrantes do quadro Permanente da APC, todos os direitos e vantagens adquiridos durante o exercício ininterrupto de outras funções públicas no Estado.
 
 **Art. 26** - Sem prejuízo dos direitos ou vantagens ad - quiridos como contribuintes obrigatórios do Instituto de Aposenta - doria e Pensão dos Marítimos, os funcionários da APC serão aposenta dos de acôrdo com o que estabelece a Lei ne 2.932, de 26 de outubro de 1952, cujo encargo será transferido ao Govêrno Estadual, caso ve nha éste a renunciar da condição de Concessionário do Pôrto de Cabe dèlo, na forma prevista na Novação de Contrato, aprovada pelo De - creto-Lei 3.197, de 14 de março de 1941.
 
@@ -261,13 +261,13 @@ c) na remuneração do capital suprido pelo concessio nário, e como tal reconhe
 
 - 14 -
 
-**Art. 29** - Quando ocorrerem fatos de tamanha gravidade que comprometam o perfeito funcionamento da Autarquia ou as suas fi nalidades, o contrôle extraordinário terá o caráter substitutivo , importando em intervenção.
+**Art. 29** - Quando ocorrerem fatos de tamanha gravidade que comprometam o perfeito funcionamento da Autarquia ou as suas finalidades, o contrôle extraordinário terá o caráter substitutivo , importando em intervenção.
 
-§ 1l - A intervenção será feita por tempo determinado e dependerá da cxpedição de decreto executivo devidamente fundamen- tado.
+§ 1l - A intervenção será feita por tempo determinado e dependerá da cxpedição de decreto executivo devidamente fundamentado.
 
-**§ 28** - Enquanto perdurar êsse contrôle, a autoridade interventora, que deverá ser titular de cargo de direção ou funcio- nário de categoria superior, substituirá aquela a que couber a dire ção administrativa da Autarquia, devendo praticar os atos que coube rem inclusive os de natureza disciplinar.
+**§ 28** - Enquanto perdurar êsse contrôle, a autoridade interventora, que deverá ser titular de cargo de direção ou funcionário de categoria superior, substituirá aquela a que couber a dire ção administrativa da Autarquia, devendo praticar os atos que coube rem inclusive os de natureza disciplinar.
 
-**§ 30** - No decurso da intervenção, fica suspenso qual- quer outro contrôle sôbre a Autarquia.
+**§ 30** - No decurso da intervenção, fica suspenso qualquer outro contrôle sôbre a Autarquia.
 
 **§ 4º** - A autoridade interventora ficará diretamente subordinada ao Chefe do Governo.
 
@@ -283,6 +283,6 @@ a) apresentar relatórios parciais e o final de sua gestão, sugerindo as medida
 
 **Art. 31** - Para as causas judiciais em que fôr parte a APC, será competente o fôro dos Peitos da Pazenda do Estado.
 
-**Art. 32** - A APC goza, como representante do Istado da Paraíba, na qualidade de concessionário, da isenção de quais- quer impostos ou taxas, inclusive de direitos aduaneiros, sobre as instalações, materiais, equipamentos e serviços abrangidos pela concessão, de acôrdo com o artigo 31 da Constituição Federal e com o decreto-lei federal nº 3.197, de 14 de abril de 1941.
+**Art. 32** - A APC goza, como representante do Istado da Paraíba, na qualidade de concessionário, da isenção de quaisquer impostos ou taxas, inclusive de direitos aduaneiros, sobre as instalações, materiais, equipamentos e serviços abrangidos pela concessão, de acôrdo com o artigo 31 da Constituição Federal e com o decreto-lei federal nº 3.197, de 14 de abril de 1941.
 
 **Art. 33** - levogadas a lei estadual nº 53, de 3 de dezembro de 1947 e as demais disposições em contrário, esta lei en trará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 22 de outubro de 1954; 760 da Proclamação da República.

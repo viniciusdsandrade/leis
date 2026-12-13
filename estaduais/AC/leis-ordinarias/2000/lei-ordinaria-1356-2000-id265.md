@@ -31,11 +31,11 @@ baixado_em: 2026-10-13
 
 **III -** O efetivo do Quadro de Oficiais de Administração do Corpo de Bombeiros Militar – QOABM, será de vinte e cinco por cento do efetivo previsto para o Quadro de Oficiais do Corpo de Bombeiros - QOBM, devendo ser organizado da seguinte forma:
 
-Capitão QOABM, equivalente a vinte e cinco por cento do efetivo de Capitães, previsto em lei do QOBM;
+a) Capitão QOABM, equivalente a vinte e cinco por cento do efetivo de Capitães, previsto em lei do QOBM;
 
-1º Tenente QOABM, equivalente a vinte e cinco por cento do efetivo de 1ºs Tenentes, previsto em lei do QOBM;
+b) 1º Tenente QOABM, equivalente a vinte e cinco por cento do efetivo de 1ºs Tenentes, previsto em lei do QOBM;
 
-2º Tenente QOABM, equivalente a vinte e cinco por cento do efetivo de 2ºs Tenentes, previsto em lei do QOBM;
+c) 2º Tenente QOABM, equivalente a vinte e cinco por cento do efetivo de 2ºs Tenentes, previsto em lei do QOBM;
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

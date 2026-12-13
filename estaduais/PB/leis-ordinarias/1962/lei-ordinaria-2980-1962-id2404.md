@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para d$ 20.000,00 (vinte mil cruzeiros) mensais, a sub - venção da Sociedade Médica de Campina Grande, concedida pela Lei nº 1.867, de 30 de setembro de 1958.
 
-**Art. 2º** - E ainda o Govêrno do Estado autori- 2ado a abrir um crédito especial de 0$ 180.000,00 (cento e oiten- ta mil cruzeiros) para fazer face às despesas da presente Lei, no próximo exercício.
+**Art. 2º** - E ainda o Govêrno do Estado autori- 2ado a abrir um crédito especial de 0$ 180.000,00 (cento e oitenta mil cruzeiros) para fazer face às despesas da presente Lei, no próximo exercício.
 
 **Art. 3º** - Esta Lei entrará em vigor a partir de 1º de joneiro de 1963, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Parníba, em João еззоа, 23 de dezembro de 1962; 74º da Proclamação da Repúbli ca • cotiam
 

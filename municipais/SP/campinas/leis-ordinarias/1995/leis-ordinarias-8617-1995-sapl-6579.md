@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6579"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6579/6579_texto_integral.pdf"
 sha256_fonte: "53f7ab187bebc000cb85dad8cc4b99c62abcab01ed39b0fbd152516eb124fcdd"
-sha256_texto: "34c9540a0eb9a65e4542003b1dfc28c85e03dd8220f22eaaf6e56f3516ca66ca"
+sha256_texto: "2219a6687aff05a9e96899e1fa80f93241dec2b9530c08350d51e062ddc45c96"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DISPÕE SOBRE O CANCELAMENTO DA INSCRIÇÃO DO ISS JUNTO AO CADASTRO MOBILIÁRIO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Artigo 1º­ A pessoa inscrita no cadastro mobiliário da Secretaria Municipal de Finanças como contribuinte do Imposto Sobre Serviço de Qualquer Natureza ­ ISS, poderá requerer o cancelamento da inscrição, por ocasião do encerramento da atividade, independentemente de débitos fiscais existentes.
+Artigo 1º- A pessoa inscrita no cadastro mobiliário da Secretaria Municipal de Finanças como contribuinte do Imposto Sobre Serviço de Qualquer Natureza - ISS, poderá requerer o cancelamento da inscrição, por ocasião do encerramento da atividade, independentemente de débitos fiscais existentes.
 
-**Parágrafo único** ­ Verificada a existência de débitos fiscais, os mesmos, mediante acordo podem ser recolhidos parceladamente, em conformidade com o artigo 72 da Lei nº 8.230/94 e legislação específica.
+**Parágrafo único** - Verificada a existência de débitos fiscais, os mesmos, mediante acordo podem ser recolhidos parceladamente, em conformidade com o artigo 72 da Lei nº 8.230/94 e legislação específica.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro 1995
 

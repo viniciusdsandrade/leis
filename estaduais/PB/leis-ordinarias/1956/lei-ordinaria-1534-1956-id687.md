@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - Não cabe direito de restituição aos que, em data anterior à desta lei, satisfizeram o pagamento dos seus débitos.
 
-**Art. 3º** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de setembro de 1956, 680 da Proclamação da Re- publica. Harip Ay elebaello fal
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de setembro de 1956, 680 da Proclamação da Republica. Harip Ay elebaello fal
 
 PUBLICADA NO DIATIO OFICIAL DESTA DATA. GABINETE CIVIL, 22-setembro-1956.

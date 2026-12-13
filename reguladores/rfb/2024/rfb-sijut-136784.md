@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136784
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136784/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136784"
-sha256_texto: "fb63baf6459158f43d0abb2e3c3c16e9b006b2096b3497ad53a820f1c350442e"
+sha256_texto: "cda70a8928c481825b90fbb9d76bd18b7479d1daf7c3c69c86385b99ef375f65"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98006, de 27 de fevereiro de 2024
@@ -84,7 +84,7 @@ B.- PRODUTOS QUÍMICOS E PREPARAÇÕES (QUÍMICAS OU DE OUTRA NATUREZA) Salvo ap
 
 desses alimentos, quer para melhorar-lhes algumas das suas características (por exemplo, beneficiadores de panificação, pastelaria ou da indústria de bolachas e biscoitos), desde que o valor dessas misturas ou substâncias se baseie no seu próprio conteúdo nutritivo. Estes produtos classificam-se, geralmente, na posição 21.06. (Ver as Considerações Gerais do Capítulo 38). A presente posição não compreende igualmente os compostos de mercúrio (posição 28.52). Desde que não contrariem as disposições acima, podem citar-se entre os produtos químicos e preparações compreendidos nesta posição: [...] 3) Os aditivos preparados para cimentos, argamassas ou concretos (betões), por exemplo, as preparações antiácidas à base de silicatos de sódio ou de potássio e de fluorossilicatos de sódio ou de potássio, e as preparações destinadas a adicionarem-se aos cimentos para os impermeabilizar (mesmo que contenham sabão), por exemplo, as preparações à base de óxido de cálcio, ácidos graxos (gordos), etc. [...] [Grifo nosso]
 
-18. Logo, em razão da mercadoria sob consulta ser um aditivo preparado para argamassas e concretos que não está especificamente enquadrado em outra posição da NCM, conclui-se, portanto, que se classifica na posição de caráter residual 38.24, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição. Essa posição desdobra- se em sete subposições de primeiro nível.
+18. Logo, em razão da mercadoria sob consulta ser um aditivo preparado para argamassas e concretos que não está especificamente enquadrado em outra posição da NCM, conclui-se, portanto, que se classifica na posição de caráter residual 38.24, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição. Essa posição desdobra-se em sete subposições de primeiro nível.
 
 3824.10.00 - Aglutinantes preparados para moldes ou para núcleos de fundição 3824.30.00 - Carbonetos metálicos não aglomerados, misturados entre si ou com aglutinantes metálicos 3824.40.00 - Aditivos preparados para cimentos, argamassas ou concretos (betões) 3824.50.00 - Argamassas e concretos (betões), não refratários 3824.60.00 - Sorbitol, exceto o da subposição 2905.44 3824.8 - Mercadorias mencionadas na Nota de subposições 3 do presente
 

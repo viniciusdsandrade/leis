@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142263
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142263/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142263"
-sha256_texto: "b0028098ad4a2695dd5f1d44866dc131a6a56cf35f97e02ca5f879cbf4143594"
+sha256_texto: "64e1d66ec30cc023be90e97f3c51113c493f52714a47746b54a53e33aef0f240"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98447, de 20 de dezembro de 2024
@@ -63,7 +63,7 @@ Capítulo 38, o produto classifica-se na subposição residual de primeiro níve
 
 3808.9 - Outros: 3808.91 -- Inseticidas 3808.92 -- Fungicidas 3808.93 -- Herbicidas, inibidores de germinação e reguladores de crescimento para plantas 3808.94 -- Desinfetantes 3808.99 -- Outros
 
-11. O produto é um agente antimicrobiano, do tipo desinfetante, empregado como conservante na produção de formulações cosméticas e produtos de cuidados pessoais e, dessa forma, amolda- se ao texto da subposição de segundo nível 3808.94, que apresenta as seguintes aberturas regionais em itens: 3808.94 -- Desinfetantes 3808.94.1 Apresentados em formas ou embalagens exclusivamente para uso direto em
+11. O produto é um agente antimicrobiano, do tipo desinfetante, empregado como conservante na produção de formulações cosméticas e produtos de cuidados pessoais e, dessa forma, amolda-se ao texto da subposição de segundo nível 3808.94, que apresenta as seguintes aberturas regionais em itens: 3808.94 -- Desinfetantes 3808.94.1 Apresentados em formas ou embalagens exclusivamente para uso direto em
 
 aplicações domissanitárias 3808.94.2 Apresentados de outro modo
 

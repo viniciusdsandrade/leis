@@ -80,8 +80,8 @@ baixado_em: 2026-10-13
 | Cargos de Natureza Especial Secretário de Estado Assessor-Chefe Chefe do Gab. Civil Chefe do Gab. Militar | 84.388 84.388 84.388 84.388 | 55% 55% 55% 55% |  |  |
 | Procuradoria Geral do Estado Procurador Geral do Estado | 84.388 | 55% |  |  |
 |  | **50%** | **Representação Mensal** | **Gratificação de Atividades** |  |
-| Direção e Assesso-ramento Superiores | LT-DAS-4 LT-DAS-3 LT-DAS-2 LT-DAS-1 | 65.943 62.806 59.809 56.964 | 15% 15% 15% 15% |  |
-| Direção e Assesso-ramento Superiores | AL-DAS-4 AL-DAS-3 AL-DAS-2 AL-DAS-1 | 65.943 62.806 59.809 56.964 | 15% 15% 15% 15% |  |
+| Direção e Assessoramento Superiores | LT-DAS-4 LT-DAS-3 LT-DAS-2 LT-DAS-1 | 65.943 62.806 59.809 56.964 | 15% 15% 15% 15% |  |
+| Direção e Assessoramento Superiores | AL-DAS-4 AL-DAS-3 AL-DAS-2 AL-DAS-1 | 65.943 62.806 59.809 56.964 | 15% 15% 15% 15% |  |
 | Direção e Assesso-ramentoSuperiores | PJ-DAS-4 PJ-DAS-3 PJ-DAS-2 PJ-DAS-1 | 65.943 62.806 59.809 56.964 | 15% 15% 15% 15% |  |
 
 ## ANEXO III

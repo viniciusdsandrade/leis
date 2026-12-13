@@ -61,7 +61,7 @@ I - o valor econômico da transação ou do negócio jurídico declarado pelas p
 
 II - o valor tributário do imóvel, estabelecido no último lançamento efetuado pelo Município, para efeito de cobrança de imposto sobre a propriedade predial e territorial urbana - IPTU, ou o valor da avaliação do imóvel rural aceito pelo órgão federal competente, considerando o valor da terra nua, as acessões e as benfeitorias;
 
-III - o valor atribuído ao imóvel para fins de recolhimento do Imposto de Trans-missão Inter Vivos ou Causa Mortis.
+III - o valor atribuído ao imóvel para fins de recolhimento do Imposto de Transmissão Inter Vivos ou Causa Mortis.
 
 **Parágrafo único.** Para os fins do disposto no caput, serão considerados como base de cálculo os valores decorrentes de avaliação judicial ou fiscal, quando dispuser a lei. Da Isenção, Da Não Incidência e da Gratuidade
 
@@ -85,7 +85,7 @@ III - os atos praticados em cumprimento de mandados judiciais expedidos em favor
 
 **Art. 12.** O valor referente aos emolumentos, custas e selos por atos praticados por notário ou registrador deverá ser pago por quem os requereu ou apresentou, no ato do requerimento ou da apresentação.
 
-**Art. 13.** Os atos extrajudiciais serão pagos diretamente ao delegatário ou responsável, competindo- lhe o recolhimento de custas ao Fundo de Informatização, Edificação e Aperfeiçoamento dos Serviços Judiciários - FUJU, fixadas em 20% (vinte por cento) do valor dos emolumentos, que serão acrescidos aos valores a ser pagos.
+**Art. 13.** Os atos extrajudiciais serão pagos diretamente ao delegatário ou responsável, competindo-lhe o recolhimento de custas ao Fundo de Informatização, Edificação e Aperfeiçoamento dos Serviços Judiciários - FUJU, fixadas em 20% (vinte por cento) do valor dos emolumentos, que serão acrescidos aos valores a ser pagos.
 
 **Art. 14.** Constará, obrigatoriamente, ao final do ato praticado, o valor dos emolumentos, das custas e do selo e a soma dos mesmos.
 

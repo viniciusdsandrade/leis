@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA de 1967
 
 LEI N.º 3.501, , de 23. de noveiro Foconhece de ntilidade po dica o Contro Paropial de Panintencia rocial, e dá outro providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Irt. 10 - Fica recontociro de utilicato publice o centro taro vial de basistência rocial (OPEn) co sede e foro na cicado de Tagua fa- ce, nerto Tutaño.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Irt. 10 - Fica recontociro de utilicato publice o centro taro vial de basistência rocial (OPEn) co sede e foro na cicado de Tagua face, nerto Tutaño.
 
 **Art. 20** - Davogan-se as Cimosiços eu contrário, entran do esta lei en vinor na data do sua puilicação. talacio Co Cevêmo Co Estalo da Paraíba, em João Pessoa, de nover ro de 1967; 700 da proclamação da tepi lica.
 

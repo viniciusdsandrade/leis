@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.977 de 31 de Janeiro de 1959 Autoriza a concessão de auxí- lio•
+LEI N. 1.977 de 31 de Janeiro de 1959 Autoriza a concessão de auxílio•
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seminte Lei: Art. lº - Fica o Chefe do Executivo autorizado a conce- der ao "Ginásio Santa Rita", da cidade de Areia, o auxílio de Cr$ ..... 300.000,00 (trezentos mil cruzeiros).
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seminte Lei: Art. lº - Fica o Chefe do Executivo autorizado a conceder ao "Ginásio Santa Rita", da cidade de Areia, o auxílio de Cr$ ..... 300.000,00 (trezentos mil cruzeiros).
 
-**Art. 2º** - É aberto o crédito especial até a importância de cr$ 300.000,00 (trezentos mil cruzeiros) destinado a ocorrer às des- pesas decorrentes da presente Lei.
+**Art. 2º** - É aberto o crédito especial até a importância de cr$ 300.000,00 (trezentos mil cruzeiros) destinado a ocorrer às despesas decorrentes da presente Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1959; 719 da Proclamação da Repúbiíca. 31 de Janeiro Searts dun
 

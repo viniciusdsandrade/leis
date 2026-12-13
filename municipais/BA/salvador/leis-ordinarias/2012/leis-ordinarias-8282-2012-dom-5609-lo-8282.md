@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "f03accc8f6642d689689789edd8a76c1827b8f09f2dd03c22d328fc4ebc0581d"
-sha256_texto: "61a5f43a4e63d8663bcabdd00c8607f76adf287e90076844dcb0e113f24937d1"
+sha256_texto: "e1329adf1125cc91fe53c04e7f44937ed7db85d4f0f4acf500a1eb903dc61702"
 publicacao: "DOM nº 5609 de 11/05/2012"
 data_publicacao: 2012-05-11
 codigo_identificador: "DOM-5609-LO-8282"
@@ -124,7 +124,7 @@ DECRETO N' 22.860 de 10 de maio de 2012 Aprova o Plano de Aplicação Bimestral 
 
 ANEXO AO DECRETO N•22 .860 I lOll PLANO DE APLICAÇÃO BIMESTRAL (PAB) J• BIMESTRE • 2012 ORGÃO: 31- Secretui.a Munidp~~l de Serviços Públicos e Preveaçlo AViolfaeia- SESP (R$ 1.00) PROGRAMAÇÃO f---,r----, , 1 APROVADO u.o I CÓDIGO IDENOMINAÇÃO FOST'l: 316102 1061221)452001 IMan~UenÇ~odosServiçosTécrneoseAdmunstralii'OS- 000-Tesouro ISusPREv 76000 TOTAL DO ORGAO 76.000
 
-DECRETO N' 22.861 de lO de maio de 2012 Altera o Plano de Apllcaçlo Bimestral- PABda Superintendência de Controle e Ordenamento do Uso do Solo do Município - SUCOM- indicada e di outras providências. O PRF:ff:ITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, no uso de suas atribuiç-ões. com fundamento no art. 99 da Lei n° 2.184, de 07 de janeiro de 1969 e art. 8" da Lei Complementar R IOI, de 04 de maio de 2000. combinado com o
+DECRETO N' 22.861 de lO de maio de 2012 Altera o Plano de Apllcaçlo Bimestral- PABda Superintendência de Controle e Ordenamento do Uso do Solo do Município - SUCOM- indicada e di outras providências. O PRF:ff:ITO MUNICIPAL DO SALVADOR, CAPITAL DO ESTADO DA BAHIA, no uso de suas atribuições. com fundamento no art. 99 da Lei n° 2.184, de 07 de janeiro de 1969 e art. 8" da Lei Complementar R IOI, de 04 de maio de 2000. combinado com o
 
 Decreto n" 22.832 de 04 de maio de 2012, DF.CRETA:
 

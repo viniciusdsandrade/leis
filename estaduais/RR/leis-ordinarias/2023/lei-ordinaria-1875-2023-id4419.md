@@ -35,7 +35,7 @@ CAPI'FULOV DOS VENCIMENTOS EVANTAGENS
 
 IV - 20% (vinte por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, pós-graduação em nível de mestrado,comprovadopor meio de título ou certificado devidamente reconhecido pelo Ministério da Educação; NR)
 
-V - 25% (vinte e cinco por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.(NR) $ 1e Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo. (NR) $ 2e SÓserá contado como título, para efeito do Adicional de Qualificação- AQ a que se refere este artigo, o diploma ou certificadode conclusãode curso de graduação,pós- graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação. [lU KI
+V - 25% (vinte e cinco por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.(NR) $ 1e Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo. (NR) $ 2e SÓserá contado como título, para efeito do Adicional de Qualificação- AQ a que se refere este artigo, o diploma ou certificadode conclusãode curso de graduação,pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação. [lU KI
 
 $ 3g O Adicional de Qualificação- AQ será requerido pelo servidor no setor de FRecursosHumanos do órgão no qual esteja lotado, com apresentação de diploma, certificado ou
 

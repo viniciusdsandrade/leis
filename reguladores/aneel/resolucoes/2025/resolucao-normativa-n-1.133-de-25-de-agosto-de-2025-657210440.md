@@ -289,7 +289,7 @@ II - a deliberação de um assunto interferir diretamente na deliberação de ou
 
 III - recursos administrativos forem interpostos contra o mesmo ato administrativo; ou
 
-IV - possam gerar risco de prolação de decisões conﬂitantes ou contraditórias caso decididos separadamente, conforme apontado pelas unidades organizacionais.
+IV - possam gerar risco de prolação de decisões conflitantes ou contraditórias caso decididos separadamente, conforme apontado pelas unidades organizacionais.
 
 **§ 1º** A distribuição por conexão poderá acontecer na mesma sessão de distribuição ou em sessões subsequentes.
 
@@ -777,7 +777,7 @@ VIII - no caso de perda de objeto do pedido.
 
 **§ 1º** O não conhecimento do recurso não impede a Agência de rever de oficio o ato ilegal, desde que não ocorrida preclusão administrativa.
 
-**§ 2º** Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo- lhe devolvido o prazo para recurso.
+**§ 2º** Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.
 
 **§ 3º** As petições apresentadas contra decisões de última instância da Diretoria serão dirigidas ao último Diretor-Relator.
 

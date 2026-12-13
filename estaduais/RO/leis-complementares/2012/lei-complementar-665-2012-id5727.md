@@ -45,7 +45,7 @@ Anexo 1 desta Lei Complementar.
 
 PUBLICADO NO DIÁRIO OFICIAL Nº 1979 do dia21/05/2012
 
-I - Gestão da Defesa Agropecuária: composta pelas carreiras que prestam suporte técnico- administrativo e suporte técnico-especializado às atividades de defesa agropecuária; e
+I - Gestão da Defesa Agropecuária: composta pelas carreiras que prestam suporte técnico-administrativo e suporte técnico-especializado às atividades de defesa agropecuária; e
 
 II - Fiscalização da Defesa Agropecuária: composta pelas carreiras que desempenham diretamente as atividades inerentes à defesa agropecuária e demais atribuições finalísticas da instituição, inclusive condução de veículos terrestres, aéreos e aquáticos.
 
@@ -267,7 +267,7 @@ II - para os servidores que ingressarem no Quadro de Pessoal Efetivo da IDARON a
 
 ##### SEÇÃO II DA ASCENSÃO FUNCIONAL
 
-**Art. 25.** O desenvolvimento do servidor nas carreiras disciplinadas por esta Lei Complementar dar- se-á mediante progressão e promoção.
+**Art. 25.** O desenvolvimento do servidor nas carreiras disciplinadas por esta Lei Complementar dar-se-á mediante progressão e promoção.
 
 **§ 1º.** Progressão é a passagem do servidor do grau em que se encontra para o grau imediatamente subsequente no mesmo nível da carreira a que pertence.
 

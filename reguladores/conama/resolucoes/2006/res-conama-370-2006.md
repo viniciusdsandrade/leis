@@ -22,9 +22,9 @@ Correlações: · Altera a Resolução no 357/05 (prorroga o prazo previsto no a
 
 Prorroga o prazo para complementação das condições e padrões de lançamento de efluentes, previsto no art. 44 da Resolução no 357, de 17 de março de 2005.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso de suas compe- tências e tendo em vista o disposto em seu Regimento Interno, Anexo à Portaria no 168, de 13 de junho de 2005, e Considerando o disposto no art. 44 da Resolução do Conselho Nacional do Meio Ambiente-CONAMA no 357, de 17 de março de 2005, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso de suas competências e tendo em vista o disposto em seu Regimento Interno, Anexo à Portaria no 168, de 13 de junho de 2005, e Considerando o disposto no art. 44 da Resolução do Conselho Nacional do Meio Ambiente-CONAMA no 357, de 17 de março de 2005, resolve:
 
-**Art. 1o** Prorrogar o prazo para complementação das condições e padrões de lança- mentos de efluentes, previsto no art. 44 da Resolução do Conselho Nacional do Meio Ambiente-CONAMA no 357, de 2005, até 18 de março de 2007.
+**Art. 1o** Prorrogar o prazo para complementação das condições e padrões de lançamentos de efluentes, previsto no art. 44 da Resolução do Conselho Nacional do Meio Ambiente-CONAMA no 357, de 2005, até 18 de março de 2007.
 
 **Art. 2o** Esta Resolução entra em vigor na data de sua publicação.
 

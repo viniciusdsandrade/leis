@@ -44,9 +44,9 @@ d) aos dados complementares de clientes, por meio do documento de código 3026 -
 
 III - pelas instituições mencionadas nos incisos II a VIII, X, XIII, XV a XVII do art. 4º da Resolução nº 3.658, de 2008, relativamente a informações de natureza específica de operações de crédito realizadas, por meio do documento de código 3050 - Estatísticas Agregadas de Crédito e de Arrendamento Mercantil.
 
-**§ 1º** O documento de código 2211 deve ser remetido diariamente até o quinto dia útil seguinte ao da respectiva data- base.
+**§ 1º** O documento de código 2211 deve ser remetido diariamente até o quinto dia útil seguinte ao da respectiva data-base.
 
-**§ 2º** Os documentos de códigos 3020 e 3030, cujas datas-base correspondam ao último dia do mês, devem ser remetidos mensalmente até o 10º (décimo) dia útil do mês seguinte ao da respectiva data- base.
+**§ 2º** Os documentos de códigos 3020 e 3030, cujas datas-base correspondam ao último dia do mês, devem ser remetidos mensalmente até o 10º (décimo) dia útil do mês seguinte ao da respectiva data-base.
 
 **§ 3º** O documento de código 3026, cuja data-base corresponde ao último dia do ano, deve ser remetido anualmente até o dia 30 de junho do ano seguinte ao da respectiva data-base.
 
@@ -216,9 +216,9 @@ II - a data-base a partir da qual a instituição não realizará exclusivamente
 
 **Art. 23.** Ficam as instituições financeiras e as demais instituições para as quais tenha sido decretado o regime de liquidação extrajudicial dispensadas do envio do documento de código 3050.
 
-**Parágrafo único.** A dispensa referida neste artigo aplica- se aos documentos relativos às datas-base ocorridas a partir de 3 de setembro de 2010 ou da data de decretação da liquidação extrajudicial da instituição, quando esta for posterior.
+**Parágrafo único.** A dispensa referida neste artigo aplica-se aos documentos relativos às datas-base ocorridas a partir de 3 de setembro de 2010 ou da data de decretação da liquidação extrajudicial da instituição, quando esta for posterior.
 
-**Art. 24.** Eventuais dúvidas devem ser encaminhadas, via e- mail, para o endereço eletrônico scr.gestao@bcb.gov.br, preenchendo o campo assunto com a expressão "SCR - Informações Detalhadas, Agregadas e Complementares sobre Crédito", quando relacionadas à remessa dos documentos de códigos 3020, 3026, 3030, 3040, 3045, 3046, 3081 e 3082, ou com a expressão -Estatísticas Agregadas de Crédito e de Arrendamento Mercantil-, quando relacionadas à remessa dos documentos de códigos 2211 e 3050.
+**Art. 24.** Eventuais dúvidas devem ser encaminhadas, via email, para o endereço eletrônico scr.gestao@bcb.gov.br, preenchendo o campo assunto com a expressão "SCR - Informações Detalhadas, Agregadas e Complementares sobre Crédito", quando relacionadas à remessa dos documentos de códigos 3020, 3026, 3030, 3040, 3045, 3046, 3081 e 3082, ou com a expressão -Estatísticas Agregadas de Crédito e de Arrendamento Mercantil-, quando relacionadas à remessa dos documentos de códigos 2211 e 3050.
 
 **Art. 25.** Esta Carta Circular entra em vigor na data de sua publicação.
 

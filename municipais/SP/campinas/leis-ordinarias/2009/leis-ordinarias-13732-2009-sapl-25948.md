@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES LEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/25948"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25948/25948_texto_integral.pdf"
 sha256_fonte: "12f77faefab399f37ae69b4e4211fc9359abb3db803a0b08ea087e1256911374"
-sha256_texto: "cd6fce207f0ce832f2178e269abef2b6d7ac71ecc009b3ace86f6e7a85832aa2"
+sha256_texto: "bcfec55f055ba1ebaf913e62ecd97384afc7e8878ac33f2d0928e903c3c1c9f4"
 baixado_em: "2026-10-22"
 ---
 
@@ -39,7 +39,7 @@ III – divulgação dos equipamentos de apoio e amparo às mulheres vítimas de
 
 IV – divulgação dos principais fatores que ensejam os crimes de violência praticados contra a mulher e das formas de minimizá-los;
 
-V – conscientização da população a ﬁm de que denuncie os crimes de violência praticados contra a mulher na Delegacia da Mulher, CEAMO – Centro de Apoio à Mulher Operosa e outros órgãos de defesa da mulher.
+V – conscientização da população a fim de que denuncie os crimes de violência praticados contra a mulher na Delegacia da Mulher, CEAMO – Centro de Apoio à Mulher Operosa e outros órgãos de defesa da mulher.
 
 Art 4° As despesas decorrentes da aplicação desta lei correrão à conta de dotações orçamentárias próprias, suplementadas, se necessário.
 

@@ -27,7 +27,7 @@ CONSIDERANDO o constante dos processos nº 23038.009542/2019-34, nº 23038.00423
 
 CONSIDERANDO os termos da Nota Técnica nº 51/2019, de 04 de setembro de 2019, resolve:
 
-**Art. 1º** Esta Portaria dispõe sobre a criação do Núcleo de Gestão do Programa de Cooperação Acadêmica em Defesa Nacional (PROCAD-DEFESA), deﬁne suas competências, composição, regras de funcionamento e deliberação, bem como sua duração e objetivos.
+**Art. 1º** Esta Portaria dispõe sobre a criação do Núcleo de Gestão do Programa de Cooperação Acadêmica em Defesa Nacional (PROCAD-DEFESA), define suas competências, composição, regras de funcionamento e deliberação, bem como sua duração e objetivos.
 
 **Art. 2º** O Núcleo de Gestão será criado, na forma do art. 3º do Decreto nº 9.759, de 2019, e passa a reger-se pelas disposições deste ato.
 

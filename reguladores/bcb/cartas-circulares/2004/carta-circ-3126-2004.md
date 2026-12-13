@@ -22,11 +22,11 @@ Divulga a disponibilização de consulta às informações de clientes da própr
 
 Comunicamos que está disponível a funcionalidade de consulta do Sistema de Informações de Crédito - SCR, referente à posição dos clientes no SFN, em caráter de teste.
 
-2. Tal funcionalidade foi disponibilizada exclusivamente com o objetivo de acelerar a adequação dos sistemas internos das institui- ções ao novo sistema, encontrando-se o sistema na sua fase final de preparação para completa utilização.
+2. Tal funcionalidade foi disponibilizada exclusivamente com o objetivo de acelerar a adequação dos sistemas internos das instituições ao novo sistema, encontrando-se o sistema na sua fase final de preparação para completa utilização.
 
 3. As consultas ao SCR devem ser realizadas observando-se o teor da legislação em vigor, particularmente no que se refere à existência de autorização expressa do cliente para que se efetue a consulta a seus dados no sistema.
 
-4. Cumpre às instituições limitar o uso das informações disponí- veis no SCR exclusivamente aos propósitos de teste e adequação da ferramenta a seus processos internos, ficando vedada sua utiliza- ção com propósitos afins à avaliação do risco de crédito de seus to- madores ou proponentes.
+4. Cumpre às instituições limitar o uso das informações disponíveis no SCR exclusivamente aos propósitos de teste e adequação da ferramenta a seus processos internos, ficando vedada sua utilização com propósitos afins à avaliação do risco de crédito de seus tomadores ou proponentes.
 
 Brasília (DF), 19 de março de 2004.
 

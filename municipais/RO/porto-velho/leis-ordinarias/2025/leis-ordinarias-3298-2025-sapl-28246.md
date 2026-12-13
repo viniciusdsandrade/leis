@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/28246"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/7262/text"
 sha256_fonte: "3123cbdc53eb6da320d1c584be53ac24c310cd3f849b9d555aab952643be9482"
-sha256_texto: "64ee7bc3af7a5d9f6789859a8d08628fd6d467a8c8720b6337feb8e05ffc2ee8"
+sha256_texto: "28ea04397b23916f6e2ad711188f3bc4c62136099ff29facdfc8f0f0ff589d6e"
 capturado_em_fonte: "2026-10-20T23:34:25.487874"
 fuso_dia_captura: "não informado no timestamp original; dia literal preservado"
 baixado_em: "2026-10-20"
@@ -41,7 +41,7 @@ O § 8º do art. 17 da Lei nº 2.505, de 04 de abril de 2018, passa a vigorar co
 
 Art. 2º.
 
-Acrescenta- se o § 16º ao art. 17 da Lei nº 2.505, com a seguinte redação:
+Acrescenta-se o § 16º ao art. 17 da Lei nº 2.505, com a seguinte redação:
 
 
 “§ 16º Aplica-se o disposto no § 8º deste artigo aos veículos utilizados no serviço de transporte remunerado privado individual de passageiros por meio de aplicativos, desde que atendam ás exigências de segurança e conservação estabelecidas pela SEMTRAN. ”

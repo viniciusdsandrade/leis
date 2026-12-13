@@ -202,13 +202,13 @@ FIO GUIA ZEBRA
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0084554266
 
-Kit Uromax Ultra com Encore 26
+Kit Uromax Ultra com Encore 26™
 
 25351.196513/2004-90 / 10341350384
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0085049263
 
-LithoVue Sistema para Ureteroscopia flexível digital
+LithoVue™ Sistema para Ureteroscopia flexível digital
 
 25351.926415/2016-01 / 10341350851
 
@@ -844,7 +844,7 @@ Sistema de Laser Nd:YAG Reepot
 
 MERCK S/A / 33.069.212/0001-84
 
-Easypod
+Easypod™
 
 25351.618565/2008-54 / 80141300385
 
@@ -1082,7 +1082,7 @@ Foco/Luminária Cirúrgica
 
 80224 - EQUIPAMENTO - Alteração de notificação classe I - Implementação imediata / 0170468267
 
-Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure
+Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure™
 
 25351.120513/2021-10 / 80102512655
 

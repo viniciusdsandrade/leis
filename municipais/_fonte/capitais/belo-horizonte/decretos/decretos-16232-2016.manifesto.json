@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16232",
+  "data": "2016-02-18",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.232, de 18 de fevereiro de 2016",
+  "slug": "decretos-16232-2016",
+  "arquivo_sil": "dec16232.doc",
+  "ementa_sil": "Redefine os limites da programação orçamentária e financeira da Prefeitura de Belo Horizonte para o exercício de 2016 e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16232/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7652ac75830152f9a6c30e0204",
+  "sil_id_doc_da_norma": "2c907f7652ac75830152f9a6c30e0204",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16232-2016.md",
+  "sha256": "8d748fefdefb2bba24a0f8ebb37932793748851c129b08b2a54fd091e88fff7d",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16232-2016.doc",
+  "sha256_fonte": "feaf9caaaa7da9cd3ce48db41b87a5ec3302c689d404a63cb5fdf22cf33cc639",
+  "sha256_corpo": "5c26f89a454d1046f950106d719b37ffb8421ed2cb8039fa68e94f6d99c3e6e8",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T22:11:57.754338",
+  "anexos": [
+    {
+      "nome": "dec16232 - ANEXOS.doc",
+      "sil_id_doc_da_norma": "2c907f7652ac75830152f970f9db01fb",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7652ac75830152f970f9db01fb",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16232-anexos.doc",
+      "sha256_fonte": "27b4c05671638f06784f535e84f3416d2aedf2a0db6340cca800a4cf34f1d4ff",
+      "bytes": 61952
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

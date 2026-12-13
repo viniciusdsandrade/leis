@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Lei Ordinária"
 numero: "1161"
 data: 2017-01-04
-ementa: "Dispõe sobre a prestação de assistência especial a parturientes cujos filhos recém- nascidos sejam portadores de deficiências ou patologias.”"
+ementa: "Dispõe sobre a prestação de assistência especial a parturientes cujos filhos recém-nascidos sejam portadores de deficiências ou patologias.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.rr.leg.br/norma/1776"
@@ -19,7 +19,7 @@ GOVERNO DE RORAIMA “Mnazônia: Patri,nônio dos Brasileiros”
 
 LEIN° l.161DE4 DEJANEIRODE2OI7
 
-“Dispõe sobre a prestaçilo de assistência especial a parturientes cujos filhos recém- nascidos sejam portadores de deficiências ou patologias.”
+“Dispõe sobre a prestaçilo de assistência especial a parturientes cujos filhos recém-nascidos sejam portadores de deficiências ou patologias.”
 
 A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faz saber que a Assembleia Legislativa aprovou e ela sancionou a seguinte Lei:
 

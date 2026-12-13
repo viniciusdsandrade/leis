@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1972"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/1992/1972/elo_004.1992.pdf"
 sha256_fonte: "9c9b79431f2cf6187c50fcf2c2b87f7ae66b5a2945210945d4c813f0c0f367a4"
-sha256_texto: "2db56000415344b5aacc969272801e47d9743f47529b3876818ad917a43472b9"
+sha256_texto: "301ba99866a32e9b4261570fcdd465e0938b4e31693eaf8a6dcbcbe435d430e0"
 baixado_em: "2026-10-15"
 ---
 
@@ -29,5 +29,5 @@ O Presidente da Câmara Municipal de Currais Novos, Esta do do Rio Grande do Nor
 
 **Art. 12** - " Exclui-se, para fins do que dispõe o art. 14 desta Lei, a utilização da residência oficial pelo Pre feito até 28 de dezembro de 1992, cuja destinação do imóvel a par tir da data referida sera a que estiver definida ou vier a ser e finida em Lei especifica, na forma disposta no art. 48, desta, Lei,
 
-**Art. 2º** - Esta Emenda entra em vigor na data de sua provação, revogadas as disposições em contrário. Câmara Municipal de Currais Novos - RN, em 02 de dezem- bro de 1992. Os Vereadores:
+**Art. 2º** - Esta Emenda entra em vigor na data de sua provação, revogadas as disposições em contrário. Câmara Municipal de Currais Novos - RN, em 02 de dezembro de 1992. Os Vereadores:
 

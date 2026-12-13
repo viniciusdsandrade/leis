@@ -93,7 +93,7 @@ Sena Madureira.
 
 4.1.1.3 - Prosseguimento e conclusão de Obras.............................200.000
 
-\- Execução de Obras de melhoria nas Pistas de Pouso de Tarauacá e Feijó.
+2.14.03.13.07.1.54 - Execução de Obras de melhoria nas Pistas de Pouso de Tarauacá e Feijó.
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
@@ -128,5 +128,3 @@ b) para a pista de pouso de Feijó.....................................100.000
 4.1.1.3 - Prosseguimento e conclusão de Obras.......... ......... 1.600.000
 
 TOTAL ............................................................................ 3.762.000
-
-SEITE \\\*Arabisch 1

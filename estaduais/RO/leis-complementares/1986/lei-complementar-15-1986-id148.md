@@ -251,7 +251,7 @@ III - aos demais cargos efetivos das ca tegorias funcionais do Grupo Polícia Ci
 
 endendo, na primeira investidura, o compromisso policial, a assina tura do respectivo termo e a entrega da insígnia e identidade fun cionais.
 
-§ 1- - 0 termo de posse será assina do pelo nomeado, perante a autoridade competente que presidir à formalidade, após prestado o seguinte compromisso policial : "Pro meto observar e fazer rigorosa obediência a Constituição, às leis e regulamentos do país, desempenhar minhas funções com lealdade e exação, com desprendimento e correção, com dignidade e honestidade e considerar como inerente à minha pessoa, a reputação e a honora- bilidade do organismo policial que passo agora a servir".
+§ 1- - 0 termo de posse será assina do pelo nomeado, perante a autoridade competente que presidir à formalidade, após prestado o seguinte compromisso policial : "Pro meto observar e fazer rigorosa obediência a Constituição, às leis e regulamentos do país, desempenhar minhas funções com lealdade e exação, com desprendimento e correção, com dignidade e honestidade e considerar como inerente à minha pessoa, a reputação e a honorabilidade do organismo policial que passo agora a servir".
 
 **§ 22** - No ato da posse, será apresen tada pelo servidor policial civil empossado, declaração de bens e valores que constituem o patrimônio individual ou conjugai.
 

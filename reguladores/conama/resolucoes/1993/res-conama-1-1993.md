@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 RESOLUÇÃO CONAMA nº 1, de 11 de fevereiro de 1993 Publicada no DOU no 31, de 15 de fevereiro de 1993, Seção 1, páginas 2037-2040
 
-Correlações: · Alterada pela Resolução n° 8/93 (altera art. 1o e §§ e tabela 1) · Alterada pela Resolução no 17/95 (altera o anexo 1) no caso o veículo seja produzi do a partir de um chassi para ônibus ou plataforma rodante para ônibus, fornecido por terceiros · Complementada pela Resolução n° 242/98 para veículos com características espe- ciais para uso fora de estradas (tabela 1) · Alterada pela Resolução n° 272/00 (altera o art. 2o e os §§ 2o e 3o do art. 7o) e novos limites estabelecidos para veículos construídos a partir janeiro de 2001 (tabela 1)
+Correlações: · Alterada pela Resolução n° 8/93 (altera art. 1o e §§ e tabela 1) · Alterada pela Resolução no 17/95 (altera o anexo 1) no caso o veículo seja produzi do a partir de um chassi para ônibus ou plataforma rodante para ônibus, fornecido por terceiros · Complementada pela Resolução n° 242/98 para veículos com características especiais para uso fora de estradas (tabela 1) · Alterada pela Resolução n° 272/00 (altera o art. 2o e os §§ 2o e 3o do art. 7o) e novos limites estabelecidos para veículos construídos a partir janeiro de 2001 (tabela 1)
 
-Dispõe sobre os limites máximos de ruídos, com o veículo em aceleração e na condição parado, para veículos auto- motores nacionais e importados, excetuando-se motoci- cletas, motonetas, triciclos, ciclomotores e bicicletas com motor auxiliar e veículos assemelhados. O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso de suas atribui- ções e competências que lhe são conferidas pelas Leis nos 6.938, de 31 de agosto de 1981, 8.028, de 12 de abril de 1990, 8.490, de 19 de novembro de 199281, pelo Decreto n° 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno e, Considerando que o ruído excessivo causa prejuízo à saúde física e mental e afeta particularmente a audição; Considerando a necessidade de se reduzir a poluição Sonora nos centros urbanos; Considerando que os veículos rodoviários automotores são as principais fontes de ruído no meio ambiente; Considerando que a utilização de tecnologias adequadas e conhecidas, permite atender às necessidades de controle da poluição sonora; Considerando os objetivos do Programa Nacional de Educação e Controle da Poluição Sonora “SILÊNCIO”, resolve:
+Dispõe sobre os limites máximos de ruídos, com o veículo em aceleração e na condição parado, para veículos automotores nacionais e importados, excetuando-se motocicletas, motonetas, triciclos, ciclomotores e bicicletas com motor auxiliar e veículos assemelhados. O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso de suas atribuições e competências que lhe são conferidas pelas Leis nos 6.938, de 31 de agosto de 1981, 8.028, de 12 de abril de 1990, 8.490, de 19 de novembro de 199281, pelo Decreto n° 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno e, Considerando que o ruído excessivo causa prejuízo à saúde física e mental e afeta particularmente a audição; Considerando a necessidade de se reduzir a poluição Sonora nos centros urbanos; Considerando que os veículos rodoviários automotores são as principais fontes de ruído no meio ambiente; Considerando que a utilização de tecnologias adequadas e conhecidas, permite atender às necessidades de controle da poluição sonora; Considerando os objetivos do Programa Nacional de Educação e Controle da Poluição Sonora “SILÊNCIO”, resolve:
 
-**Art. 1o** Estabelecer, para os veículos automotores nacionais e importados, exceto moto- cicletas, motonetas, ciclomotores, bicicletas com motor auxiliar e veículos assemelhados, limites máximos de ruído com o veículo em aceleração e na condição parado.
+**Art. 1o** Estabelecer, para os veículos automotores nacionais e importados, exceto motocicletas, motonetas, ciclomotores, bicicletas com motor auxiliar e veículos assemelhados, limites máximos de ruído com o veículo em aceleração e na condição parado.
 
-§ 1o Para os veículos nacionais produzidos para o mercado interno, entram em vigor os limites máximos de ruído, com os veículos em aceleração, definidos na tabela 1, con- forme o cronograma abaixo, por marca de fabricante:
+§ 1o Para os veículos nacionais produzidos para o mercado interno, entram em vigor os limites máximos de ruído, com os veículos em aceleração, definidos na tabela 1, conforme o cronograma abaixo, por marca de fabricante:
 
 a) veículos automotores do ciclo Otto, exceto os das categorias <<c>> e <<d>>: a.1) no mínimo 20% dos veículos produzidos a partir de 1° de janeiro de 1994; a.2) no mínimo 50 % dos veículos produzidos a partir de 1° de janeiro de 1995; a.3) 100 % dos veículos produzidos a partir de 1° de janeiro de 1997;
 
@@ -40,7 +40,7 @@ b) todos os veículos automotores do ciclo Diesel e os veículos automotores do 
 
 b.1) no mínimo 40 % dos veículos produzidos a partir de 1° de janeiro de 1996; b.2) 100% dos veículos do ciclo Otto produzidos a partir de 1° de janeiro de 1997; b.3) 100% dos veículos produzidos a partir de 1° de janeiro de 1998. (nova redação dada pela Resolução no 8/93)
 
-Tabela 1A - Limites máximos de ruído emitidos por Veículo em aceleração, confor- me NBR–8433 Categoria Nível de Ruído Nível dB(A) Otto Diesel Descrição Injeção Injeção Direta Indireta Veículos de passageiros até nove lugares e veícu- A 77 78 77 lo de uso misto derivado de automóvel Veículo de passageiros com mais de nove luga- PTB até 2.000 kg 78 79 78 res, veículo de carga ou B de tração, veículo de uso misto não derivado de PTB acima de 2000 kg 79 80 79 automóvel e até 3.500 kg
+Tabela 1A - Limites máximos de ruído emitidos por Veículo em aceleração, conforme NBR–8433 Categoria Nível de Ruído Nível dB(A) Otto Diesel Descrição Injeção Injeção Direta Indireta Veículos de passageiros até nove lugares e veícu- A 77 78 77 lo de uso misto derivado de automóvel Veículo de passageiros com mais de nove luga- PTB até 2.000 kg 78 79 78 res, veículo de carga ou B de tração, veículo de uso misto não derivado de PTB acima de 2000 kg 79 80 79 automóvel e até 3.500 kg
 
 Potência máxima Veículo de passageiro ou abaixo de 150 kW 80 80 80 C de uso misto com PTB (204 CV) maior que 3.500 kg Potência máxima igual ou superior a 83 83 83 150 kW (204 CV)
 
@@ -64,17 +64,17 @@ para os quais os limites máximos de ruído com veículo em aceleração estabel
 
 § 4o Eventuais impossibilidades do atendimento aos percentuais (%) estabelecidos no cronograma, serão avaliados pelo IBAMA.
 
-§ 5o O nível de ruído do veículo na condição parado é o valor de referência do veícu- lo novo no processo de verificação. Este valor, acrescido de 3 (três) dB(A), será o limite máximo de ruído para fiscalização do veículo em circulação.
+§ 5o O nível de ruído do veículo na condição parado é o valor de referência do veículo novo no processo de verificação. Este valor, acrescido de 3 (três) dB(A), será o limite máximo de ruído para fiscalização do veículo em circulação.
 
 § 6o A partir de 1° de janeiro de 1994, deve ser fornecido ao IBAMA, em duas vias, o nível de ruído na condição parado, medido nas proximidades do escapamento, de acordo com NBR-9714, de todos os modelos de veículos produzidos, para fins de fiscalização de veículos em circulação.
 
 § 6o A partir de 1° de março de 1994, deve ser fornecido ao IBAMA, em duas vias, o nível de ruído na condição parado, medido nas proximidades do escapamento, de acordo com NBR-9714, de todos os modelos de veículos produzidos, para fins de fiscalização de veículos em circulação. (nova redação dada pela Resolução n° 8/93)
 
-**Art. 2°.** Os ensaios para medição dos níveis de ruído para fins desta Resolução, deve- rão ser feitos de acordo com as normas brasileiras NBR-8433 -Ruído emitido de veículos automotores em aceleração -Método de ensaio e NBR-97l4 -Ruído emitido de veículos automotores na condição parado -Método de ensaio, no que se refere à medição de ruído nas proximidades do escapamento.
+**Art. 2°.** Os ensaios para medição dos níveis de ruído para fins desta Resolução, deverão ser feitos de acordo com as normas brasileiras NBR-8433 -Ruído emitido de veículos automotores em aceleração -Método de ensaio e NBR-97l4 -Ruído emitido de veículos automotores na condição parado -Método de ensaio, no que se refere à medição de ruído nas proximidades do escapamento.
 
-**Art. 2o** Os ensaios para medição dos níveis de ruído, para fins desta Resolução, de- verão ser realizados de acordo com as normas brasileiras NBR-8433 (1995) - Veículos rodoviários automotores em aceleração - Determinação do nível de ruído; e NBR-9714 (1999) - Veículos rodoviários automotores - Ruído emitido na condição parado, no que se refere à medição de ruído nas proximidades do escapamento. Os equipamentos para realizar os ensaios de medição de níveis de ruído devem ser calibrados pelo INMETRO ou laboratório credenciado pertencente à Rede Brasileira de Calibração-RBC e o local do ensaio deve ser verificado pelo IBAMA para a obtenção da Declaração de Verificação de Conformidade. (nova redação dada pela Resolução n° 272/00)
+**Art. 2o** Os ensaios para medição dos níveis de ruído, para fins desta Resolução, deverão ser realizados de acordo com as normas brasileiras NBR-8433 (1995) - Veículos rodoviários automotores em aceleração - Determinação do nível de ruído; e NBR-9714 (1999) - Veículos rodoviários automotores - Ruído emitido na condição parado, no que se refere à medição de ruído nas proximidades do escapamento. Os equipamentos para realizar os ensaios de medição de níveis de ruído devem ser calibrados pelo INMETRO ou laboratório credenciado pertencente à Rede Brasileira de Calibração-RBC e o local do ensaio deve ser verificado pelo IBAMA para a obtenção da Declaração de Verificação de Conformidade. (nova redação dada pela Resolução n° 272/00)
 
-**Parágrafo único.** O posicionamento do microfone para medição do ruído nas pro- ximidades do escapamento, de acordo com NBR-9714, deve ser realizado mediante a utilização de gabarito, conforme descrito no anexo D.
+**Parágrafo único.** O posicionamento do microfone para medição do ruído nas proximidades do escapamento, de acordo com NBR-9714, deve ser realizado mediante a utilização de gabarito, conforme descrito no anexo D.
 
 **Art. 3o** O sistema de escapamento deve ser projetado, fabricado, montado e instalado no veículo, de modo a resistir adequadamente às ações da vibração e corrosão a que o veículo está exposto normalmente e possibilitar o pleno atendimento das prescrições desta Resolução em condições normais de uso. Em caso de utilização de materiais fibrosos nos sistemas de escapamento, estes não devem conter amianto. Devem ainda ser adotadas as seguintes medidas para garantia do pleno atendimento aos limites máximos de ruído estabelecidos nesta Resolução:
 
@@ -84,23 +84,23 @@ b) em caso de contato direto dos gases de exaustão com os materiais fibrosos, o
 
 normais de uso, conforme anexo C, ou pela simples remoção dos materiais fibrosos do silencioso.
 
-**Art. 4o** Os principais componentes do sistema de escapamento devem possuir marca- ções indeléveis, identificando o fabricante, através de sua marca comercial.
+**Art. 4o** Os principais componentes do sistema de escapamento devem possuir marcações indeléveis, identificando o fabricante, através de sua marca comercial.
 
 **Art. 5o** O fabricante do veículo ou seu representante legal ou o(s) importador(es) devem realizar a verificação de protótipo representativo da produção previamente ao início da produção ou importação dos veículos.
 
-§ 1o O responsável pela verificação de protótipo deve possuir equipe técnica habi- litada e especializada, que deve manter arquivo permanentemente atualizado, de toda a documentação de verificações realizadas e em fase de realização. O nome e endereço completo do responsável pela verificação de protótipo e de seus substitutos, devem ser notificados ao IBAMA e, sempre que houver alterações, devem ser atualizados.
+§ 1o O responsável pela verificação de protótipo deve possuir equipe técnica habilitada e especializada, que deve manter arquivo permanentemente atualizado, de toda a documentação de verificações realizadas e em fase de realização. O nome e endereço completo do responsável pela verificação de protótipo e de seus substitutos, devem ser notificados ao IBAMA e, sempre que houver alterações, devem ser atualizados.
 
-§ 2o Para a determinação dos níveis de ruídos de veículos pertencentes a uma mes- ma família, os ensaios poderão ser realizados em apenas um veículo, considerado como configuração mestre de família, de acordo com os critérios técnicos a serem detalhados no anexo A.
+§ 2o Para a determinação dos níveis de ruídos de veículos pertencentes a uma mesma família, os ensaios poderão ser realizados em apenas um veículo, considerado como configuração mestre de família, de acordo com os critérios técnicos a serem detalhados no anexo A.
 
-§ 3o Os relatórios de verificação de protótipo de todas as famílias e respectivas confi- gurações mestre devem conter o anexo A desta Resolução e ser enviados ao IBAMA, antes da data de início de produção e/ou vigência dos respectivos limites máximos de ruído.
+§ 3o Os relatórios de verificação de protótipo de todas as famílias e respectivas configurações mestre devem conter o anexo A desta Resolução e ser enviados ao IBAMA, antes da data de início de produção e/ou vigência dos respectivos limites máximos de ruído.
 
 § 4o Em caso de comprovada impossibilidade de execução dos ensaios de verificação de protótipo no país, poderão ser aceitos, a critério do IBAMA, relatórios de ensaios realizados no exterior.
 
-**Art.6o** A verificação de protótipos tem validade apenas para o ano-modelo indicado. Entretanto, para os veículos de configurações iguais às verificadas anteriormente, carac- terizadas pelos respectivos anexos e que permanecerem sujeitas às mesmas exigências, é permitida a utilização dos mesmos resultados e informações, sendo que o fabricante do veículo, seu representante legal ou o(s) importador(es) assumem plena responsabilidade pela continuidade das especificações já aprovadas dos veículos.
+**Art.6o** A verificação de protótipos tem validade apenas para o ano-modelo indicado. Entretanto, para os veículos de configurações iguais às verificadas anteriormente, caracterizadas pelos respectivos anexos e que permanecerem sujeitas às mesmas exigências, é permitida a utilização dos mesmos resultados e informações, sendo que o fabricante do veículo, seu representante legal ou o(s) importador(es) assumem plena responsabilidade pela continuidade das especificações já aprovadas dos veículos.
 
-**Art. 7o** Para fins de verificação da conformidade de veículos de produção com as exigências desta Resolução, o responsável por esta verificação poderá selecionar, para a realização de ensaios, amostras de veículos escolhidos aleatoriamente na linha de mon- tagem ou nos estoques para comercialização.
+**Art. 7o** Para fins de verificação da conformidade de veículos de produção com as exigências desta Resolução, o responsável por esta verificação poderá selecionar, para a realização de ensaios, amostras de veículos escolhidos aleatoriamente na linha de montagem ou nos estoques para comercialização.
 
-§ 1o Caracteriza-se como amostra, um veículo ensaiado segundo as normas estabele- cidas no art. 2o desta Resolução.
+§ 1o Caracteriza-se como amostra, um veículo ensaiado segundo as normas estabelecidas no art. 2o desta Resolução.
 
 § 2o. Se o veículo inicialmente ensaiado não atender os limites de emissão de ruído, deve-se efetuar medições numa amostra de maior número de veículos, estabelecido de comum acordo entre o produtor e o IBAMA, limitada entre cinco e trinta unidades da mesma configuração, incluindo-se nessa amostragem o veículo inicialmente escolhido.
 
@@ -122,9 +122,9 @@ n 11 12 13 14 15 16 17 18 19 k 0,265 0,253 0,242 0,233 0,224 0,216 0,210 0,203 0
 
 0.860 Nota : Se n t 20 , K n
 
-**Art. 8o** O fabricante de veículos ou seu representante legal ou importador(es) devem fornecer para cada configuração mestre de família, um relatório estatístico de acom- panhamento da produção. O relatório deve ser emitido até o quinto mês após o início da comercialização ou importação e depois anualmente, indicando os níveis de ruído conforme NBR-8433 e/ou NBR-9714, a critério do fabricante, em veículos escolhidos ao acaso e distribuídos uniformemente ao longo do período relatado correspondente. Os dados devem ser mantidos em arquivo por dois anos à disposição do IBAMA.
+**Art. 8o** O fabricante de veículos ou seu representante legal ou importador(es) devem fornecer para cada configuração mestre de família, um relatório estatístico de acompanhamento da produção. O relatório deve ser emitido até o quinto mês após o início da comercialização ou importação e depois anualmente, indicando os níveis de ruído conforme NBR-8433 e/ou NBR-9714, a critério do fabricante, em veículos escolhidos ao acaso e distribuídos uniformemente ao longo do período relatado correspondente. Os dados devem ser mantidos em arquivo por dois anos à disposição do IBAMA.
 
-**Parágrafo único.** O fabricante poderá empregar outro método alternativo para compro- vação da qualidade da produção, desde que seja comprovada ao IBAMA sua correlação com o nível de ruído emitido pelo veículo.
+**Parágrafo único.** O fabricante poderá empregar outro método alternativo para comprovação da qualidade da produção, desde que seja comprovada ao IBAMA sua correlação com o nível de ruído emitido pelo veículo.
 
 **Art. 9o** O fabricante de veículos ou o seu representante legal ou o(s) importador(es) que constatarem e corrigirem espontaneamente a desconformidade de produção dos veículos comercializados, deverão comunicar e encaminhar ao IBAMA as medidas corretivas adotadas.
 
@@ -132,29 +132,29 @@ n 11 12 13 14 15 16 17 18 19 k 0,265 0,253 0,242 0,233 0,224 0,216 0,210 0,203 0
 
 **Parágrafo único.** Devem ser postos à disposição do IBAMA os meios necessários para a realização de ensaios, conforme o art. 2o desta Resolução, incluindo-se instrumentos de medição calibrados e seus acessórios, campo de provas e veículos a serem ensaiados.
 
-**Art. 11.** Em caso de constatação de irregularidades nos processos de verificação de protótipo ou de conformidade de produção, o IBAMA poderá emitir à empresa respon- sável uma Ordem de Suspensão da Comercialização, para as configurações de veículos envolvidas.
+**Art. 11.** Em caso de constatação de irregularidades nos processos de verificação de protótipo ou de conformidade de produção, o IBAMA poderá emitir à empresa responsável uma Ordem de Suspensão da Comercialização, para as configurações de veículos envolvidas.
 
-§ 1o A Ordem de Suspensão da Comercialização implica no atendimento imediato da empresa aos seus termos, até que sejam esclarecidas e corrigidas as causas que origina- ram a infração.
+§ 1o A Ordem de Suspensão da Comercialização implica no atendimento imediato da empresa aos seus termos, até que sejam esclarecidas e corrigidas as causas que originaram a infração.
 
 § 2o O retorno à comercialização só poderá ser efetuado após pleno atendimento às exigências desta Resolução.
 
-**Art. 12.** Em caso de não conformidade do produto, o fabricante do veículo, seu repre- sentante legal ou importador deve, num prazo de 180 dias, contados a partir da data da sua constatação, sanar os problemas geradores da desconformidade de produção, assim como recolher e reparar todos os veículos da configuração e série envolvida.
+**Art. 12.** Em caso de não conformidade do produto, o fabricante do veículo, seu representante legal ou importador deve, num prazo de 180 dias, contados a partir da data da sua constatação, sanar os problemas geradores da desconformidade de produção, assim como recolher e reparar todos os veículos da configuração e série envolvida.
 
 § 1o Os reparos devem ser realizados por serviços de assistência técnica credenciados pelo fabricante, seu representante legal ou importador, sob a orientação e responsabilidade dos mesmos.
 
-§ 2o As correções da produção e o reparo dos veículos já recolhidos devem ser compro- vados junto ao IBAMA, através de documentação que descreva claramente as providências tomadas, a eficácia das mesmas e o número de veículos envolvidos.
+§ 2o As correções da produção e o reparo dos veículos já recolhidos devem ser comprovados junto ao IBAMA, através de documentação que descreva claramente as providências tomadas, a eficácia das mesmas e o número de veículos envolvidos.
 
-§ 3o Em caso de não atendimento às disposições deste artigo, fica impedida a comer- cialização da(s) configuração(ões) dos veículos em questão ou, no caso da mesma já ter sido suspensa, o responsável fica sujeito a sanções administrativas e legais.
+§ 3o Em caso de não atendimento às disposições deste artigo, fica impedida a comercialização da(s) configuração(ões) dos veículos em questão ou, no caso da mesma já ter sido suspensa, o responsável fica sujeito a sanções administrativas e legais.
 
-**Art. 13.** A partir de 1° de janeiro de 1994, todas as peças e componentes não originais dos modelos já em conformidade com esta Resolução, que forem parte integrante do sistema de escapamento e produzidas para o mercado de reposição, somente poderão ser comercializadas após o cumprimento das mesmas exigências de verificação pe- rante o IBAMA pelo fabricante ou importador de sistemas de escapamento, quanto ao atendimento às prescrições desta Resolução para os produtos utilizados nos veículos novos. O máximo nível de ruído do sistema de escapamento de reposição na condição parado deve ser o valor declarado no processo de verificação de protótipo do modelo original correspondente.
+**Art. 13.** A partir de 1° de janeiro de 1994, todas as peças e componentes não originais dos modelos já em conformidade com esta Resolução, que forem parte integrante do sistema de escapamento e produzidas para o mercado de reposição, somente poderão ser comercializadas após o cumprimento das mesmas exigências de verificação perante o IBAMA pelo fabricante ou importador de sistemas de escapamento, quanto ao atendimento às prescrições desta Resolução para os produtos utilizados nos veículos novos. O máximo nível de ruído do sistema de escapamento de reposição na condição parado deve ser o valor declarado no processo de verificação de protótipo do modelo original correspondente.
 
 § 1o O valor da contrapressão obtida, conforme anexo E, não deve ser superior ao especificado no anexo A, para as peças e componentes originais.
 
-§ 2o Para fins de comprovação de conformidade do produto com as exigências des- ta Resolução, o IBAMA poderá selecionar, para a realização de ensaios, amostras de sistemas de escapamento escolhidas aleatoriamente na linha de montagem e/ou nos estoques do fabricante. O processo deverá seguir os mesmos procedimentos prescritos para a verificação da conformidade de produção dos veículos novos, observados os demais parágrafos deste artigo.
+§ 2o Para fins de comprovação de conformidade do produto com as exigências desta Resolução, o IBAMA poderá selecionar, para a realização de ensaios, amostras de sistemas de escapamento escolhidas aleatoriamente na linha de montagem e/ou nos estoques do fabricante. O processo deverá seguir os mesmos procedimentos prescritos para a verificação da conformidade de produção dos veículos novos, observados os demais parágrafos deste artigo.
 
-§ 3o Em caso do não atendimento às disposições deste artigo, o fabricante ou re- presentante legal ou o(s) importador(es) não poderão comercializar os sistemas de escapamento, até que as devidas modificações sejam feitas e comprovadas conforme as exigências desta Resolução.
+§ 3o Em caso do não atendimento às disposições deste artigo, o fabricante ou representante legal ou o(s) importador(es) não poderão comercializar os sistemas de escapamento, até que as devidas modificações sejam feitas e comprovadas conforme as exigências desta Resolução.
 
-**Art. 14.** A partir de 10 de janeiro de 1994, para os veículos que já estejam em con- formidade com esta Resolução, o manual do proprietário do veículo deverá conter as seguintes informações:
+**Art. 14.** A partir de 10 de janeiro de 1994, para os veículos que já estejam em conformidade com esta Resolução, o manual do proprietário do veículo deverá conter as seguintes informações:
 
 a) este veículo está em conformidade com a legislação vigente de controle da poluição sonora para veículos automotores;
 
@@ -168,7 +168,7 @@ c) procedimento de manutenção do sistema de escapamento (se aplicável).
 
 **Art. 17.** Para fins desta Resolução, ficam estabelecidas as definições do anexo E.
 
-**Art. 18.** O IBAMA poderá estabelecer convênios, contratos e atividades afins com órgãos e entidades que, direta ou indiretamente, possam contribuir para o desenvol- vimento deste programa, como também, delegar a outros órgãos atribuições previstas nesta Resolução.
+**Art. 18.** O IBAMA poderá estabelecer convênios, contratos e atividades afins com órgãos e entidades que, direta ou indiretamente, possam contribuir para o desenvolvimento deste programa, como também, delegar a outros órgãos atribuições previstas nesta Resolução.
 
 **Art. 19.** As infrações ao disposto nesta Resolução, serão aplicadas as penalidades previstas na Lei n° 6.938, de 31/08/81, com redação dada pela Lei n° 7.804, de 18/07/89, sem prejuízo das demais penalidades previstas em legislação federal, bem como das sanções de caráter penal e civil.
 
@@ -184,7 +184,7 @@ Nota: No caso de veículos produzidos a partir de chassi de ônibus ou plataform
 
 1. Marca do veículo:
 
-2. Modelo do Veículo/ano de fabricação/modelo: 2.1 - Lista das configurações representadas: 2.2 - Peso bruto total: (kg) - (exceto para automóveis e veículos de uso misto derivados de automóveis) 2.3 - Critérios técnicos para definição de configuração mestre e configuração repre- sentadas.
+2. Modelo do Veículo/ano de fabricação/modelo: 2.1 - Lista das configurações representadas: 2.2 - Peso bruto total: (kg) - (exceto para automóveis e veículos de uso misto derivados de automóveis) 2.3 - Critérios técnicos para definição de configuração mestre e configuração representadas.
 
 3. Nome e endereço do fabricante do chassi:
 
@@ -194,7 +194,7 @@ Nota: No caso de veículos produzidos a partir de chassi de ônibus ou plataform
 
 6. Motor; 6.1 - Fabricante: 6.2 - Tipo: 6.2.1 -Otto/ Diesel: 6.2.2 -Ciclos: 2/3 tempos 6.3 - Modelo: 6.4 - Potência máxima: ,(kW) a (l/min) (rpm) 6.5 - Cilindradas: (cm3) (1)
 
-7. Transmissão: 7.1 - Caixa de mudanças: mecânica/automática 7.2 - Número total de marchas (exceto marcha ré), inclusive as relações de transmis- são.
+7. Transmissão: 7.1 - Caixa de mudanças: mecânica/automática 7.2 - Número total de marchas (exceto marcha ré), inclusive as relações de transmissão.
 
 8. Equipamentos/Materiais: 8.1 - Sistema de escapamento (esquema).
 
@@ -216,11 +216,11 @@ anexo E): ( kPa) ( mmHg). 9.4 - Valor medido de contrapressão do sistema de esc
 
 ANEXO B DEFINIÇÕES:
 
-01. Categoria de veículo: definições conforme NBR-6067; 02. Cilindrada motor: volume dos cilindros do motor compreendido entre o ponto morto superior e inferior dos êmbolos em cm3 ou em litros; 03. Componentes e peças originais: são aqueles que compõem o veículo de produção e os definidos como tal pelo fabricante do veículo para uso na reposição; 04. Configuração: veículos caracterizados por motores de mesma cilindrada, sistema de alimentação, tipo e relação da transmissão e sistemas de escapamento equivalentes; 05. Configuração mestre: configuração que representa as características construtivas e operacionais da família de veículos em produção, de tal modo que nenhum outro veículo da mesma família apresente emissão de ruído superior à sua; 06. C V (cavalo vapor): unidade de potência; 07. dB (A): unidade do nível de pressão sonora em decibéis, ponderada pela curva de resposta em freqüência A, para quantificação de nível de ruído; 08. Famílias: conjunto de configurações de veículos semelhantes, de modo que a confi- guração mestre da família apresente resultados que comprovem o atendimento dos níveis máximos de ruído estabelecidos para as demais configurações que compõem a mesma; 09. kW (kilowatts): unidade de potência; 10. Limite máximo de ruído para fiscalização do veículo em circulação: nível de ruído na condição parado, acrescido de 3,0 (três) dB (A); 11. Materiais fibrosos: materiais compostos por fibras metálicas, cerâmicas ou minerais, usadas na fabricação de silenciosos; 12. Mercado de reposição: mercado de sistemas, peças e componentes para veículos em uso; 13. Motor de dois tempos: motor cujo ciclo de funcionamento compreende duas fases (combustão-exaustão e admissão-compressão) ; 14. Motor de quatro tempos: motor cujo ciclo de funcionamento compreende quatro fases (admissão, compressão, combustão e exaustão); 15. Peso Bruto Total (PBT): peso indicado pelo fabricante para condições específicas de operação, baseado em considerações sobre resistência dos materiais, capacidade de carga dos pneus, etc., conforme NBR-6070; 16. Potência máxima: potência efetiva líquida máxima conforme NBR-5484; 17. Reparação: recuperação de sistemas, peças ou componentes defeituosos ou degradados, com ou sem a sua substituição; 18. Silencioso: componente veicular, destinado a reduzir o ruído provocado pelo choque dos gases com o meio ambiente, cuja velocidade e intensidade são gradualmente reduzidas pela vazão dos gases em seu interior, podendo ser desdobrado em mais de um componente por veículo; 19. Sistema de escapamento: conjunto de componentes compreendendo o cole- tor de escapamento, tubo de escapamento, tudo de descarga, câmara(s) de expansão, silencioso(s) e conversor(es) catalítico(s), quando aplicável; 20. Veículos assemelhados: são veículos de duas, três ou mais rodas, cujas caracterís- ticas construtivas e de propulsão se originam das motocicletas, motonetas, ciclomotores ou bicicletas com motor auxiliar ou se assemelham a elas. São exemplos de veículos assemelhados os patinetes motorizados, motocicletas com carro lateral ou caçamba para carga, motonetas com habitáculo de passageiros e/ou caçamba para carga, etc; 21. Verificação da conformidade da produção: confirmação de atendimento dos veí- culos, ou dos sistemas de escapamento do mercado de reposição produzidos em série ou não, aos limites máximos de ruído estabelecidos e outras exigências desta Resolução; 22. Verificação de protótipo: verificação de veículo de pré-produção comercial, caracterizado pelo fabricante como configuração mestre, com os limites máximos de ruídos estabelecidos e outras exigências desta Resolução.
+01. Categoria de veículo: definições conforme NBR-6067; 02. Cilindrada motor: volume dos cilindros do motor compreendido entre o ponto morto superior e inferior dos êmbolos em cm3 ou em litros; 03. Componentes e peças originais: são aqueles que compõem o veículo de produção e os definidos como tal pelo fabricante do veículo para uso na reposição; 04. Configuração: veículos caracterizados por motores de mesma cilindrada, sistema de alimentação, tipo e relação da transmissão e sistemas de escapamento equivalentes; 05. Configuração mestre: configuração que representa as características construtivas e operacionais da família de veículos em produção, de tal modo que nenhum outro veículo da mesma família apresente emissão de ruído superior à sua; 06. C V (cavalo vapor): unidade de potência; 07. dB (A): unidade do nível de pressão sonora em decibéis, ponderada pela curva de resposta em freqüência A, para quantificação de nível de ruído; 08. Famílias: conjunto de configurações de veículos semelhantes, de modo que a configuração mestre da família apresente resultados que comprovem o atendimento dos níveis máximos de ruído estabelecidos para as demais configurações que compõem a mesma; 09. kW (kilowatts): unidade de potência; 10. Limite máximo de ruído para fiscalização do veículo em circulação: nível de ruído na condição parado, acrescido de 3,0 (três) dB (A); 11. Materiais fibrosos: materiais compostos por fibras metálicas, cerâmicas ou minerais, usadas na fabricação de silenciosos; 12. Mercado de reposição: mercado de sistemas, peças e componentes para veículos em uso; 13. Motor de dois tempos: motor cujo ciclo de funcionamento compreende duas fases (combustão-exaustão e admissão-compressão) ; 14. Motor de quatro tempos: motor cujo ciclo de funcionamento compreende quatro fases (admissão, compressão, combustão e exaustão); 15. Peso Bruto Total (PBT): peso indicado pelo fabricante para condições específicas de operação, baseado em considerações sobre resistência dos materiais, capacidade de carga dos pneus, etc., conforme NBR-6070; 16. Potência máxima: potência efetiva líquida máxima conforme NBR-5484; 17. Reparação: recuperação de sistemas, peças ou componentes defeituosos ou degradados, com ou sem a sua substituição; 18. Silencioso: componente veicular, destinado a reduzir o ruído provocado pelo choque dos gases com o meio ambiente, cuja velocidade e intensidade são gradualmente reduzidas pela vazão dos gases em seu interior, podendo ser desdobrado em mais de um componente por veículo; 19. Sistema de escapamento: conjunto de componentes compreendendo o coletor de escapamento, tubo de escapamento, tudo de descarga, câmara(s) de expansão, silencioso(s) e conversor(es) catalítico(s), quando aplicável; 20. Veículos assemelhados: são veículos de duas, três ou mais rodas, cujas características construtivas e de propulsão se originam das motocicletas, motonetas, ciclomotores ou bicicletas com motor auxiliar ou se assemelham a elas. São exemplos de veículos assemelhados os patinetes motorizados, motocicletas com carro lateral ou caçamba para carga, motonetas com habitáculo de passageiros e/ou caçamba para carga, etc; 21. Verificação da conformidade da produção: confirmação de atendimento dos veículos, ou dos sistemas de escapamento do mercado de reposição produzidos em série ou não, aos limites máximos de ruído estabelecidos e outras exigências desta Resolução; 22. Verificação de protótipo: verificação de veículo de pré-produção comercial, caracterizado pelo fabricante como configuração mestre, com os limites máximos de ruídos estabelecidos e outras exigências desta Resolução.
 
 ## ANEXO C
 
-A simulação de condições normais de uso pode ser realizada através de um dos três en- saios descritos a seguir ou pela simples remoção dos materiais fibrosos do silencioso;
+A simulação de condições normais de uso pode ser realizada através de um dos três ensaios descritos a seguir ou pela simples remoção dos materiais fibrosos do silencioso;
 
 a) condicionamento em campo por 10.000 km; a.1) metade dos ensaios devem consistir de condicionamento urbano e a outra metade em estrada em altas velocidades: o condicionamento contínuo pode ser substituído por um programa de ensaio em pista de provas; a.2) os dois regimes de tráfego devem ser alternados por diversas vezes; a.3) o programa de ensaio completo deve incluir um mínimo de dez paradas de pelo menos três horas de duração, de modo a reproduzir os efeitos de resfriamento e eventuais condensações que possam ocorrer;
 
@@ -234,7 +234,7 @@ ESQUEMA DE INSTALAÇÃO PARA CONDICIONAMENTO POR PULSAÇÃO
 
 ANEXO D INSTRUÇÕES PARA USO DO GABARITO
 
-1. O gabarito para medição de ruído é um dispositivo auxiliar para possibilitar o po- sicionamento preciso do microfone, conforme a NBR-9714. Consiste em um triângulo com dois encostos (1), um para posicionamento junto ao escapamento e outro para o posicionamento do microfone. O terceiro vértice possui uma mira para balizamento (5). O dispositivo possui também dois níveis de bolha (3). 2. Dependendo do posicionamento do sistema de escapamento (lado esquerdo ou direito) um dos encostos (1) deverá ser posicionado junto ao orifício de saída dos gases de escapamento. Deve-se verificar através dos níveis (3) o correto nivelamento do dis- positivo.
+1. O gabarito para medição de ruído é um dispositivo auxiliar para possibilitar o posicionamento preciso do microfone, conforme a NBR-9714. Consiste em um triângulo com dois encostos (1), um para posicionamento junto ao escapamento e outro para o posicionamento do microfone. O terceiro vértice possui uma mira para balizamento (5). O dispositivo possui também dois níveis de bolha (3). 2. Dependendo do posicionamento do sistema de escapamento (lado esquerdo ou direito) um dos encostos (1) deverá ser posicionado junto ao orifício de saída dos gases de escapamento. Deve-se verificar através dos níveis (3) o correto nivelamento do dispositivo.
 
 3. Através da mira (5) procura-se, visualmente, o alinhamento correto do encosto (1)
 
@@ -246,6 +246,6 @@ ANEXO E PONTOS DE MEDIÇÃO DA CONTRAPRESSÃO
 
 (1) – Se não for possível, usar Figura 3
 
-Nota: Tabela 1A retificada no DOU nº 201, de 21/10/93, e logo alterada pela republi- cação da Resolução no 8/93
+Nota: Tabela 1A retificada no DOU nº 201, de 21/10/93, e logo alterada pela republicação da Resolução no 8/93
 
 Este texto não substitui o publicado no DOU, de 15 de fevereiro de 1993.

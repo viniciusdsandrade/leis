@@ -14,7 +14,7 @@ data_publicacao: "2023-12-08"
 fonte: "https://www.valinhos.sp.gov.br/portal/diario-oficial/ver/1791"
 fonte_texto: "https://www.valinhos.sp.gov.br/uploads/2564_08043658.pdf"
 sha256_fonte: "e11f6866ddf3bc43e5d9577c483b56943cc18c4b0be8dafb7c279021bd3d740e"
-sha256_texto: "468ab9144f7b12bf54877f4ea94f362545f7411ac42c2d7e756daed8ee8277b1"
+sha256_texto: "91e670d328f7d6ce4e0f70422b27d713dd8903ae53a4140d229673f213c12bae"
 baixado_em: "2026-11-19"
 ---
 
@@ -42,7 +42,7 @@ IV - Serviço de Ambulância – 192;
 
 V - Disque Denúncia – 181;
 
-VI - Delegacia de Defesa da Mulher ­– (19) 3869-3786.
+VI - Delegacia de Defesa da Mulher – (19) 3869-3786.
 
 **Art. 3º** As despesas com a execução da presente Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

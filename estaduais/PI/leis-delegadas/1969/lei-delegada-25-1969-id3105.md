@@ -23,7 +23,7 @@ Fixa novos valores para compras, Obras e Serviços e dá outras providências GO
 
 **Art. 10** - Fica fazendo parte integrante da Lei Delegada n° 11, de 01.03.69 como Anexo - A 2, o Quadro anexo a esta Lei.
 
-**Art. 20** - O Departamento de Administração Geral-DAG, encamirhará ao Che- fe do Poder Executivo, expediente propondo a atualização dos novos valôres para compras, Obras e Serviços, na forma da Lei-Delegada nº 11, de 01.03.69.
+**Art. 20** - O Departamento de Administração Geral-DAG, encamirhará ao Chefe do Poder Executivo, expediente propondo a atualização dos novos valôres para compras, Obras e Serviços, na forma da Lei-Delegada nº 11, de 01.03.69.
 
 Parágrafo Único - A atualização a que se refere êste Artigo, será aprova do por Decreto Executivo.
 

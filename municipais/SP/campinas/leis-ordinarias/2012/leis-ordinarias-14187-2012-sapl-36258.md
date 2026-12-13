@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ARL
 fonte: "https://sapl.campinas.sp.leg.br/norma/36258"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36258/36258_texto_integral.pdf"
 sha256_fonte: "3d279739819019e829b9de95b830b15d8ce020d3af8c83e4d8c414f6c578c02d"
-sha256_texto: "843a659656e234005852fdd4887f01fcb780b1180f622e2e5b5dbf738d74fbce"
+sha256_texto: "6ba9101647a98f795fc9d94ff4185ed363c5d970bc73eb51955cba978e39184a"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 3º** - As despesas decorrentes da presente lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário, que constarão no orçamento anual.
 
-**Art. 4º** - A ﬁm de minimizar ou cobrir os gastos com a campanha, ﬁca autorizada a realização de parcerias com entidades privadas e não governamentais.
+**Art. 4º** - A fim de minimizar ou cobrir os gastos com a campanha, fica autorizada a realização de parcerias com entidades privadas e não governamentais.
 
 **Art. 5º** - O Poder Executivo, através de seu órgão competente, regulamentará esta Lei, no prazo de 90 (noventa) dias, contados da data da sua publicação.
 

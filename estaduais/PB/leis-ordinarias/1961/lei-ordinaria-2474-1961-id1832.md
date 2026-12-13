@@ -19,12 +19,12 @@ GOVERNO DA PARAÍBA
 
 LEI N. 2.474, de 21 de Outubro de 19 61 Autoriza o Poder Executivo a elevar a pensao de D. Laura Eulália Correia.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar para Cr$2.000, 00(dois mil cruzeiros) mensais a pensão concedida pe la Lei n° 1.286, de 26 de setembro de 1955, a D. Jaura Eulália Cor reia, viúva do ex-servidor público João Alves Correia.
 
-**Art. 28** - Fara atender às despesas com a execução da presente lei, fica o Govêrno do Estado autorizado a abrir o crédi to especial de ($10.000,00 (dez mil cruzeiros), no corrente exer- cício.
+**Art. 28** - Fara atender às despesas com a execução da presente lei, fica o Govêrno do Estado autorizado a abrir o crédi to especial de ($10.000,00 (dez mil cruzeiros), no corrente exercício.
 
-**Art. 38** - Esta lei entrará em vigor na data de publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 21 de outubro de 1961; 72ª da Proclamação da República.
+**Art. 38** - Esta lei entrará em vigor na data de publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de outubro de 1961; 72ª da Proclamação da República.
 
 PUSLICADO AO I.(. DESTA LA:A E 241Х 1061 Unas

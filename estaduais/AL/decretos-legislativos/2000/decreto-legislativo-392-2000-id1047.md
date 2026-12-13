@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 
 D.O. 07/12/00 ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIVA ESTADUAL de 27 de novembro
 
-DECRETO LEGISLATIVO N: 392 de 2000. APROVA AS CONTAS DA ASSEMBLEIA LEGISLATIVA RELATIVAS AO EXERCI- DO ESTADO DE ALAGOAS CIO DE 1997.
+DECRETO LEGISLATIVO N: 392 de 2000. APROVA AS CONTAS DA ASSEMBLEIA LEGISLATIVA RELATIVAS AO EXERCIDO ESTADO DE ALAGOAS CIO DE 1997.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
 **Art. 19** - Ficam aprovadas as Contas da Assembléia Legislativa do Estado de Alagoas, relativas ao exercício de 1997.
 
-**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Ma- ceió, 27 de novembro de 2000. Deputada ZIANE COSTA Presidente оня. Amorim Rocha Diretor Geral
+**Art. 29** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 27 de novembro de 2000. Deputada ZIANE COSTA Presidente оня. Amorim Rocha Diretor Geral

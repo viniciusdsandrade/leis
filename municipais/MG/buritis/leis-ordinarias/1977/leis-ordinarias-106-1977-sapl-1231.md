@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/1231"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/73/text"
 sha256_fonte: "4b31049f3bddde0f33a1f807503ccc1272c3dc7c0334f857fb8b1b5aaa3f956a"
-sha256_texto: "37395a19d75edc2af45c9005aa0bc73ffa45a049427947a57b9d295d0a07fda3"
+sha256_texto: "503b6498aeb80b5b607a2ba552ae0528d3a15950a5cf8373493179639558c1f6"
 capturado_em_fonte: "2026-10-27T20:53:26.689913-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,12 +24,12 @@ revogada: null
 DISPOE SOBRE APOSENTADORIA DE FUNCIONARIO E DA OUTRAS PROVIDENCIAS.
 
 
-A Camara Municipal de Buritis, por seus represen-tantes decreta e eu Prefeito Municipal sanciono a seguinte Lei.
+A Camara Municipal de Buritis, por seus representantes decreta e eu Prefeito Municipal sanciono a seguinte Lei.
 
 
 Art. 1º.
 
-Fica o Poder Executivo Municipal autorizade a aposen-tar os servidores publicos Municipal, com base no artigo nº 104 e seus itens, da Lei de Municipio nº 07/67 de 20.05.67, dos Estatu-tos dos funcionários público Municipal, combinade com a Lei Comple mentar nº 03 de 28.12.72, Lei de Organização Municipal.
+Fica o Poder Executivo Municipal autorizade a aposentar os servidores publicos Municipal, com base no artigo nº 104 e seus itens, da Lei de Municipio nº 07/67 de 20.05.67, dos Estatutos dos funcionários público Municipal, combinade com a Lei Comple mentar nº 03 de 28.12.72, Lei de Organização Municipal.
 
 
 Art. 2º.
@@ -39,7 +39,7 @@ A aposentadoria que se refere no artigo anterior, será para os servidores Munic
 
 Art. 3º.
 
-Os servidores serão aposentados com todas as vantagens do Cargo, que lhes for de direito, devendo ao requerer a aposenta-doria apresentar os dependentes de acordo com a Lei.
+Os servidores serão aposentados com todas as vantagens do Cargo, que lhes for de direito, devendo ao requerer a aposentadoria apresentar os dependentes de acordo com a Lei.
 
 
 Art. 4º.

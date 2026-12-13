@@ -28,7 +28,7 @@ E, por fim, considerando o que consta dos autos do Processo Administrativo n.º 
 
 **§1º** Os limites e confrontações do território quilombola de Pedro Cubas de Cima são: Norte: Fazenda Colônia Nova Trieste; Nordeste: Fazenda Val Ribeira; Leste: Fazenda Val Ribeira; Fazenda Pai Romão; Sudeste: Fazenda Pai Romão, Quilombo Pedro Cubas; Sul: Quilombo Pedro Cubas; Sudoeste: Quilombo Pedro Cubas, Quilombo São Pedro; Noroeste: Parque Estadual Intervales; Oeste: Quilombo São Pedro, Parque Estadual Intervales.
 
-§ 2⁠º A planta e o memorial descritivo encontram-se disponíveis no processo administrativo n.º 54190.003184/2004-31 e no acervo fundiário do INCRA pelo endereço eletrônico http://acervofundiario.incra.gov.br.
+§ 2º A planta e o memorial descritivo encontram-se disponíveis no processo administrativo n.º 54190.003184/2004-31 e no acervo fundiário do INCRA pelo endereço eletrônico http://acervofundiario.incra.gov.br.
 
 **Art. 2º** Esta Portaria entra em vigor 7 (sete) dias após a data de sua publicação.
 

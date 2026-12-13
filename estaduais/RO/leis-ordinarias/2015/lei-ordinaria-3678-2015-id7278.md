@@ -131,7 +131,7 @@ I - VETADO.
 
 **Art. 6º.** A alocação de recursos públicos estaduais destinados às ações culturais nos Municípios deverá observar as diretrizes e metas estabelecidas nesta Lei. Parágrato único. Os recursos do Fundo Estadual de Desenvolvimento Cultural - FEDEC/RO, transferidos aos Municípios, deverão ser aplicados por meio de Fundo Municipal de Cultura, que será acompanhado e fiscalizado pelos Conselhos de Cultura, na forma do regulamento.
 
-**Art. 7°.** O Órgão Gestor Estadual de Cultura e o Conselho Estadual de Política Cul-tural - CEPC, na condição de coordenadores executivos do Plano Estadual de Cultura, deverão estimular a diversificação dos mecanismos de financiamento para a cultura, de forma a atender os objetivos desta Lei e elevar o total de recursos destinados ao setor para garantir o seu cumprimento.
+**Art. 7°.** O Órgão Gestor Estadual de Cultura e o Conselho Estadual de Política Cultural - CEPC, na condição de coordenadores executivos do Plano Estadual de Cultura, deverão estimular a diversificação dos mecanismos de financiamento para a cultura, de forma a atender os objetivos desta Lei e elevar o total de recursos destinados ao setor para garantir o seu cumprimento.
 
 #### CAPÍTULO IV DO SISTEMA DE MONITORAMENTO E AVALIAÇÃO
 
@@ -139,9 +139,9 @@ I - VETADO.
 
 **Parágrafo único.** O processo de monitoramento e avaliação do Plano Estadual de Cultura poderá contar com a participação e o apoio de especialistas, técnicos e agentes culturais, de institutos de
 
-pesquisa, de Instituições de Ensino Superior - IES, de institui-ções culturais, de organizações e redes socioculturais, além do apoio de outros órgãos colegiados de caráter consultivo, na forma do regulamento.
+pesquisa, de Instituições de Ensino Superior - IES, de instituições culturais, de organizações e redes socioculturais, além do apoio de outros órgãos colegiados de caráter consultivo, na forma do regulamento.
 
-**Art. 9°.** O Estado deverá cooperar com a gestão do Sistema Nacional de Informa-ções e Indicadores Culturais - SNIIC. CAPITULO V DISPOSIÇÕES FINAIS
+**Art. 9°.** O Estado deverá cooperar com a gestão do Sistema Nacional de Informações e Indicadores Culturais - SNIIC. CAPITULO V DISPOSIÇÕES FINAIS
 
 **Art. 10.** O Plano Estadual de Cultura será revisto periodicamente, tendo como objetivo a atualização e o aperfeiçoamento de suas diretrizes e metas.
 
@@ -149,7 +149,7 @@ pesquisa, de Instituições de Ensino Superior - IES, de institui-ções cultura
 
 **Art. 11.** O processo de revisão das diretrizes e do estabelecimento de metas para o Plano Estadual de Cultura será desenvolvido pelo Conselho Estadual de Política Cultural - CEPC/RO, submetido à aprovação na Conferência Estadual de Cultura.
 
-**Art. 12.** A Conferência Estadual de Cultura e as Conferências Setoriais serão reali-zadas pelo Orgão Gestor Estadual de Cultura.
+**Art. 12.** A Conferência Estadual de Cultura e as Conferências Setoriais serão realizadas pelo Orgão Gestor Estadual de Cultura.
 
 **Parágrafo único.** Fica sob a responsabilidade dos Órgãos Gestores Municipais de Cultura a realização das conferências municipais e setoriais para debater as políticas públicas para a cultura.
 

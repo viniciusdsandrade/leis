@@ -22,7 +22,7 @@ Correlações: · Altera a Resolução no 23/96 (exclui item do anexo 10)
 
 Exclui item do anexo 10 da Resolução CONAMA no 23, de 12 de dezembro de 1996
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA no uso das atribuições que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, tendo em vista o disposto em seu Regimento Interno, e Considerando que os lignossulfonatos são substâncias químicas estáveis, com compo- sição química definida, e apresentam baixa toxicidade ao meio ambiente e à saúde, não se caracterizando, portanto, como resíduos, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA no uso das atribuições que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, tendo em vista o disposto em seu Regimento Interno, e Considerando que os lignossulfonatos são substâncias químicas estáveis, com composição química definida, e apresentam baixa toxicidade ao meio ambiente e à saúde, não se caracterizando, portanto, como resíduos, resolve:
 
 **Art. 1o** Excluir do anexo 10 da Resolução CONAMA nº 23, de 12 de dezembro de 1996, o seguinte item:
 

@@ -59,6 +59,162 @@ class CabecalhosERodapesBorda(unittest.TestCase):
         corpo = texto_pdf_para_md(f"{texto_pag}\n\f{texto_pag}\n")
         self.assertEqual(corpo.count("Dotação orçamentária 01.02.03"), 2)
 
+    def test_timbre_de_duas_linhas_e_rodape_com_contador_de_pagina_saem(self):
+        pagina = ("{n}\nCÂMARA MUNICIPAL DE MANAUS\nDIRETORIA LEGISLATIVA\nArt. {n}º Texto do artigo {n}.\n"
+                  "Rua Padre Agostinho, 850 – São Raimundo\nPágina {n} de 3\n")
+        corpo = texto_pdf_para_md("\f".join(pagina.format(n=n) for n in (1, 2, 3)))
+        for sobra in ("CÂMARA MUNICIPAL", "DIRETORIA LEGISLATIVA", "Rua Padre Agostinho"):
+            self.assertNotIn(sobra, corpo)
+        self.assertEqual([corpo.count(f"Texto do artigo {n}.") for n in (1, 2, 3)], [1, 1, 1])
+
+
+class LinhaRepetidaQueECorpo(unittest.TestCase):
+    """A linha que se repete na borda de mais da metade das páginas só é cabeçalho ou rodapé quando está colada à ponta
+    da página. Os casos vêm de leis de Porto Alegre e de Manaus em que a regra antiga tirava texto do ato."""
+
+    def test_reticencias_e_fecho_nr_da_lei_que_altera_ficam(self):
+        # Lei Complementar 922/2021 de Porto Alegre: a linha só de pontos fecha a página 1 e abre a 2 e a 3
+        pontos = "." * 110
+        texto = "\f".join([
+            "LEI COMPLEMENTAR Nº 922, DE 29 DE NOVEMBRO DE 2021.\nAltera a Lei Complementar nº 7, de 1973.\n"
+            "Art. 1º Fica alterado o art. 3º, conforme segue:\n“Art. 3º " + pontos + "\nb) texto novo da alínea.” (NR)\n"
+            "Art. 2º Fica alterado o § 5º do art. 20, conforme segue:\n“Art. 20. " + pontos + "\n" + pontos + "\n",
+            pontos + "\n§ 5º Texto novo do parágrafo.” (NR)\nArt. 3º Fica incluído o § 3º no art. 21, conforme segue:\n"
+            "“Art. 21. " + pontos + "\n" + pontos + "\n",
+            pontos + "\n§ 3º Texto novo do parágrafo terceiro.” (NR)\nArt. 4º Esta Lei Complementar entra em vigor na data "
+            "de sua publicação.\nPREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de novembro de 2021.\n",
+        ])
+        corpo = texto_pdf_para_md(texto)
+        self.assertEqual(corpo.count(pontos), 7)
+        self.assertEqual(corpo.count("(NR)"), 3)
+
+    def test_frase_repetida_perto_do_pe_fica(self):
+        # "alterações posteriores, conforme segue:" é a penúltima linha de duas das três páginas
+        paginas = []
+        for n in (1, 2, 3):
+            paginas.append(f"Art. {n}º Fica alterado o art. {n}0 da Lei Complementar nº 7, de 1973, e\n"
+                           "alterações posteriores, conforme segue:\n" + (f"“Art. {n}0. Texto novo do artigo {n}0.”\n" if n < 3
+                                                                           else "“Art. 30. Texto.”\nMais uma linha.\n"))
+        corpo = texto_pdf_para_md("\f".join(paginas))
+        self.assertEqual(corpo.count("alterações posteriores, conforme segue:"), 3)
+
+    def test_ementa_do_ato_que_vem_duas_vezes_no_pdf_fica(self):
+        # Lei 2.612/2020 de Manaus: a página 1 traz o texto compilado e a 2, o fac-símile do diário; a primeira linha da
+        # ementa é a quinta linha das duas
+        texto = ("CÂMARA MUNICIPAL DE MANAUS\nDIRETORIA LEGISLATIVA\nLEI N. 2.612, DE 05 DE JUNHO DE 2020\n"
+                 "(DOM 05.06.2020 – N. 4856, ANO XXI)\nDISPÕE sobre a obrigatoriedade de\nsupermercados fornecerem álcool.\n"
+                 "Art. 1.º Os supermercados fornecerão álcool em gel.\n\f"
+                 "Manaus, sexta-feira, 05 de junho de 2020. Ano XXI, Edição 4856\nPoder Executivo\n"
+                 "LEI Nº 2.612, DE 05 DE JUNHO DE 2020\nFAÇO SABER que o Poder Legislativo decretou\n"
+                 "DISPÕE sobre a obrigatoriedade de\nsupermercados fornecerem álcool líquido.\n")
+        corpo = texto_pdf_para_md(texto)
+        self.assertEqual(corpo.count("DISPÕE sobre a obrigatoriedade de"), 2)
+
+    def test_inciso_no_topo_de_uma_pagina_e_no_meio_de_outra_fica(self):
+        meio = [f"Linha {i} do fac-símile." for i in range(3)] + ["I – Batalhão de Policiamento Ambiental;"]
+        texto = ("LEI N. 1, DE 2 DE JANEIRO DE 2020\nArt. 1º São órgãos:\n\f"
+                 "I – Batalhão de Policiamento Ambiental;\nII – Centro de Controle de Zoonoses.\n\f" + "\n".join(meio) + "\n")
+        corpo = texto_pdf_para_md(texto)
+        self.assertEqual(corpo.count("I – Batalhão de Policiamento Ambiental;"), 2)
+
+    def test_local_e_data_no_pe_de_duas_paginas_fica_com_as_assinaturas(self):
+        # Lei 2.650/2020 de Manaus: o fecho é a última linha do texto compilado e do fac-símile
+        texto = ("CÂMARA MUNICIPAL DE MANAUS\nLEI N. 2.650, DE 10 DE AGOSTO DE 2020\nArt. 5.° Esta Lei entra em vigor na data "
+                 "da sua publicação.\nManaus, 10 de agosto de 2020.\nARTHUR VIRGÍLIO NETO\nPrefeito de Manaus\n\f"
+                 "CÂMARA MUNICIPAL DE MANAUS\nEste texto não substitui o publicado no DOM.\n\f"
+                 "Poder Executivo\nLEI Nº 2.650, DE 10 DE AGOSTO DE 2020\nArt. 5.° Esta Lei entra em vigor.\n"
+                 "Manaus, 10 de agosto de 2020.\nARTHUR VIRGÍLIO NETO\nPrefeito de Manaus\n")
+        corpo = texto_pdf_para_md(texto)
+        for linha in ("Manaus, 10 de agosto de 2020.", "ARTHUR VIRGÍLIO NETO", "Prefeito de Manaus"):
+            self.assertEqual(corpo.count(linha), 2, linha)
+        self.assertNotIn("CÂMARA MUNICIPAL", corpo)
+
+    def test_ementa_abaixo_da_epigrafe_repetida_fica(self):
+        pagina = "LEI Nº 10.680, DE 13 DE NOVEMBRO DE 2000\nDenomina Praça da Paz o logradouro que especifica.\nArt. 1º {}.\n"
+        corpo = texto_pdf_para_md(pagina.format("A") + "\f" + pagina.format("B"))
+        self.assertEqual(corpo.count("LEI Nº 10.680"), 1)
+        self.assertEqual(corpo.count("Denomina Praça da Paz"), 2)
+
+    def test_rodape_sai_tambem_da_pagina_que_traz_o_fecho(self):
+        # Decreto Legislativo 1.128/1998 de Campinas: o endereço da Câmara fecha as duas páginas; na primeira, abaixo
+        # do local e data e do número da página
+        rodape = "Avenida da Saudade, nº 1.004 – Ponte Preta – Campinas – SP"
+        texto = ("CÂMARA MUNICIPAL DE CAMPINAS\nDECRETO LEGISLATIVO Nº 1.128, DE 24 DE AGOSTO DE 1998\n"
+                 "Artigo 5º Este Decreto Legislativo entra em vigor na data de sua publicação.\n"
+                 f"Campinas, 24 de agosto de 1998\n1\n{rodape}\n\f"
+                 f"CÂMARA MUNICIPAL DE CAMPINAS\nFrancisco Sellin\nPresidente\n2\n{rodape}\n")
+        corpo = texto_pdf_para_md(texto)
+        self.assertNotIn("Avenida da Saudade", corpo)
+        self.assertIn("Campinas, 24 de agosto de 1998", corpo)
+        self.assertIn("Francisco Sellin", corpo)
+
+    def test_carimbo_no_pe_de_toda_pagina_sai(self):
+        # Decreto 10.600/1991 de Campinas: o carimbo fecha as três páginas, e duas trazem uma data perto do pé
+        texto = ("DECRETO Nº 10.600 DE 31 DE OUTUBRO DE 1991\nArtigo 1º Texto.\nNUMERO DE TOQUES: 2675\n\f"
+                 "Artigo 9º Este Decreto entra em vigor.\nCampinas, 31 de outubro de 1991\nNUMERO DE TOQUES: 2675\n\f"
+                 "JACÓ BITTAR\nPrefeito Municipal\nGabinete do Prefeito, em 31 de outubro de 1991.\n"
+                 "NUMERO DE TOQUES: 2675\n")
+        corpo = texto_pdf_para_md(texto)
+        self.assertNotIn("TOQUES", corpo)
+        self.assertIn("Campinas, 31 de outubro de 1991", corpo)
+
+    def test_carimbo_abaixo_de_assinaturas_que_nao_se_repetem_sai(self):
+        # Decreto 7.124/1982 de Campinas: as duas páginas trazem uma data perto do pé, e o carimbo fecha as duas,
+        # abaixo de assinaturas diferentes
+        texto = ("DECRETO Nº 7.124, DE 10 DE MAIO DE 1982\nArtigo 1º Texto.\nCampinas, 10 de maio de 1982\n"
+                 "DR. FRANCISCO AMARAL\nPrefeito Municipal\nNUMERO DE TOQUES: 1682\n\f"
+                 "DR. CARLOS SOARES JÚNIOR\nSecretário dos Negócios Jurídicos\n"
+                 "Departamento de Expediente do Gabinete do Prefeito, em 10 de maio de 1982.\n"
+                 "DR. RUY DE ALMEIDA BARBOSA\nSecretário-Chefe do Gabinete do Prefeito\nNUMERO DE TOQUES: 1682\n")
+        corpo = texto_pdf_para_md(texto)
+        self.assertNotIn("TOQUES", corpo)
+        for fica in ("Campinas, 10 de maio de 1982", "DR. FRANCISCO AMARAL", "Prefeito Municipal",
+                     "DR. RUY DE ALMEIDA BARBOSA", "Secretário-Chefe do Gabinete do Prefeito"):
+            self.assertIn(fica, corpo)
+
+    def test_data_sem_ponto_no_pe_nao_deixa_o_bloco_subir(self):
+        # o ato duas vezes no PDF, com o fecho sem ponto final: a linha acima dele também se repete, e fica
+        ato = ("LEI Nº 2.650, DE 10 DE AGOSTO DE 2020\nArt. 1º Texto do artigo.\n"
+               "revogadas as disposições em contrário.\nManaus, 10 de agosto de 2020\nDAVID ALMEIDA\n"
+               "Prefeito de Manaus\n")
+        corpo = texto_pdf_para_md(ato + "\f" + ato + "\fANEXO ÚNICO\nTabela de valores\n")
+        self.assertEqual(corpo.count("revogadas as disposições em contrário."), 2)
+        self.assertEqual(corpo.count("DAVID ALMEIDA"), 2)
+        self.assertEqual(corpo.count("Manaus, 10 de agosto de 2020"), 2)
+
+    def test_linha_do_timbre_com_o_contador_de_pagina_nao_interrompe_o_bloco(self):
+        # Lei 10.845/2001 de Campinas: a primeira linha de cada página traz o contador, e a nota vem abaixo dela
+        nota = "Publicada no Diário Oficial do Município de Campinas em 25/05/2001"
+        texto = (f"CÂMARA MUNICIPAL DE CAMPINAS 1/2\n{nota}\nLEI Nº 10.845, DE 24 DE MAIO DE 2001.\nArt. 1º Texto.\n\f"
+                 f"CÂMARA MUNICIPAL DE CAMPINAS 2/2\n{nota}\nArt. 7º Mais texto.\n")
+        corpo = texto_pdf_para_md(texto)
+        self.assertNotIn("Publicada no Diário Oficial", corpo)
+        self.assertEqual(corpo.count("CÂMARA MUNICIPAL DE CAMPINAS"), 2)
+        from comum import CONTADOR_NA_PONTA
+        for linha, resto in (("CÂMARA MUNICIPAL DE CAMPINAS 1/2", "CÂMARA MUNICIPAL DE CAMPINAS"),
+                             ("ESTADO DO RIO GRANDE DO NORTE 2", "ESTADO DO RIO GRANDE DO NORTE"),
+                             ("Diário Oficial Página 3 de 10", "Diário Oficial")):
+            self.assertEqual(CONTADOR_NA_PONTA.sub("", linha), resto)
+        for linha in ("Manaus, 15 de julho de 2020.", "Lei 8.666", "FGS-1 2.345,00", "12"):
+            self.assertIsNone(CONTADOR_NA_PONTA.search(linha), linha)
+
+    def test_cabecalho_do_diario_com_dia_da_semana_nao_e_fecho(self):
+        from comum import LOCAL_E_DATA
+        for fecho in ("Manaus, 10 de agosto de 2020.", "PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de novembro de 2021.",
+                      "Palácio Felipe Camarão, em Natal, 20 de janeiro de 2017.", "CAMPINAS, 3 DE MAIO DE 1999"):
+            self.assertTrue(LOCAL_E_DATA.fullmatch(fecho), fecho)
+        for outra in ("Manaus, segunda-feira, 10 de agosto de 2020", "LEI Nº 10.680, DE 13 DE NOVEMBRO DE 2000",
+                      "Lei Complementar nº 7, de 7 de dezembro de 1973,", "Esta Lei entra em vigor em 1º de janeiro de 2025."):
+            self.assertFalse(LOCAL_E_DATA.fullmatch(outra), outra)
+
+    def test_posicoes_do_bloco_colado_a_ponta(self):
+        from comum import cabecalhos_e_rodapes
+        paginas = [["", "TIMBRE", "2", "SUBTIMBRE", "Corpo da página 1.", "SUBTIMBRE", "Rodapé", ""],
+                   ["TIMBRE", "__________", "SUBTIMBRE", "Corpo da página 2.", "Rodapé", "Página 2 de 2"]]
+        # o "SUBTIMBRE" depois do corpo da página 1 não está colado a nenhuma ponta
+        self.assertEqual(cabecalhos_e_rodapes(paginas), {(0, 1), (0, 3), (0, 6), (1, 0), (1, 2), (1, 4)})
+        self.assertEqual(cabecalhos_e_rodapes(paginas[:1]), set())
+
 
 class RotacaoDasPaginas(unittest.TestCase):
     """Scanner em paisagem grava a página com /Rotate 90: o OCR tem que ler a página girada como o leitor a vê."""

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CIDAO
 fonte: "https://sapl.campinas.sp.leg.br/norma/25563"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25563/25563_texto_integral.pdf"
 sha256_fonte: "eb4f19c9feac0866b173028398c20f0c962368138c97e82a821fd6238624d55c"
-sha256_texto: "4b7585c1d56b8592c87c7cb1ffdf3925c4303afcfa3e0c342877a9306d9c60db"
+sha256_texto: "37faf93cc5a1c5c2a8f633c9b602aa0e10afbeffdca469ed1fb9422579f2155e"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 Publicada no Diário Oficial do Município de Campinas em 26/06/2009
 
-LEI Nº 13.611, DE 25 DE JUNHO DE 2009 CRIA O PROGRAMA DE CADASTRO DE PROFI SSIONAIS PORTADORES DE NECESSIDADES ESPECIAIS, NO ÂMBITO DA PREFEITURA DO MUNICÍPIO DE CAMPINAS, PARA FINS QUE ESPECIFI CA E DÁ OUTRAS PROVIDÊNCIAS
+LEI Nº 13.611, DE 25 DE JUNHO DE 2009 CRIA O PROGRAMA DE CADASTRO DE PROFISSIONAIS PORTADORES DE NECESSIDADES ESPECIAIS, NO ÂMBITO DA PREFEITURA DO MUNICÍPIO DE CAMPINAS, PARA FINS QUE ESPECIFICA E DÁ OUTRAS PROVIDÊNCIAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 

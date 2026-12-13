@@ -21,13 +21,13 @@ Concede Título de Cidadão Paraibano ao General de Divisão ARBI ILGO RECH e d�
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faç'o saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica concedido o Título de Cidadão Pa- raibano ao ExmQ Senhor General de Divisão, ARBI ILGO RECH.
+Art. lQ - Fica concedido o Título de Cidadão Paraibano ao ExmQ Senhor General de Divisão, ARBI ILGO RECH.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da República.
 
 .a..-- ctCERO
 

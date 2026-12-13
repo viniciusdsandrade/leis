@@ -20,4 +20,4 @@ Na Portaria SEDEC/MIDR n° 1856, de 01 de junho de 2026, publicada no Diário Of
 
 PORTARIA Nº 1.856, DE 1 DE junho DE 2026.
 
-Leia- se: PORTARIA Nº 1.857, de 1 DE junho DE 2026.
+Leia-se: PORTARIA Nº 1.857, de 1 DE junho DE 2026.

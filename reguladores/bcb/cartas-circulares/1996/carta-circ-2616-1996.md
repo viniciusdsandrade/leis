@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002616
 
-Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.815, de 08.02.96 e na Portaria n. 28, de 08.02.96, do Minis- tro de Estado da Fazenda.
+Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.815, de 08.02.96 e na Portaria n. 28, de 08.02.96, do Ministro de Estado da Fazenda.
 
-Levamos ao conhecimento dos interessados que o imposto de que trata o Decreto n. 1.815, de 08.02.96, aplica-se as operacoes de compra de moeda estrangeira celebradas pelas instituicoes autori- zadas ou credenciadas a operar no mercado de cambio de taxas livres ou de taxas flutuantes, classificaveis sob as seguintes naturezas de operacao:
+Levamos ao conhecimento dos interessados que o imposto de que trata o Decreto n. 1.815, de 08.02.96, aplica-se as operacoes de compra de moeda estrangeira celebradas pelas instituicoes autorizadas ou credenciadas a operar no mercado de cambio de taxas livres ou de taxas flutuantes, classificaveis sob as seguintes naturezas de operacao:
 
 I - no mercado de cambio de taxas livres:
 
@@ -34,13 +34,13 @@ a) CAPITAIS ESTRANGEIROS A CURTO PRAZO:
 
 b) CAPITAIS ESTRANGEIROS A LONGO PRAZO:
 
-1. 70009 Emprestimos a Residentes no Brasil - Resolu- cao 63; 2. 70016 Emprestimos a Residentes no Brasil - Outros;
+1. 70009 Emprestimos a Residentes no Brasil - Resolucao 63; 2. 70016 Emprestimos a Residentes no Brasil - Outros;
 
 3. 70023 Emprestimos a Residentes no Brasil - Para Repasse ao Setor Imobiliario, exceto nas operacoes decorrentes de li- beracao de deposito classificadas com codigo de grupo "75";
 
 4. 70315 Fundos de Privatizacao - Recursos Novos - (Res. 1.806/Circ. 1.998)
 
-5. 70322 Investimentos Diretos no Brasil - Para Apli- cacao no Mercado de Capitais (Resolucao n. 1.289, anexos I a IV);
+5. 70322 Investimentos Diretos no Brasil - Para Aplicacao no Mercado de Capitais (Resolucao n. 1.289, anexos I a IV);
 
 6. 70607 "Commercial Papers";
 
@@ -72,7 +72,7 @@ b) OPERACOES ENTRE INSTITUICOES:
 
 93031 - Operacoes com Instituicoes no Exterior.
 
-2. Para os fins do disposto na Portaria n. 28, de 08.02.96, do Ministro de Estado da Fazenda, os organismos internacio- nais, agencias governamentais e entidades internacionais sao os paga- dores no exterior classificaveis sob os codigos:
+2. Para os fins do disposto na Portaria n. 28, de 08.02.96, do Ministro de Estado da Fazenda, os organismos internacionais, agencias governamentais e entidades internacionais sao os pagadores no exterior classificaveis sob os codigos:
 
 I - no mercado de cambio de taxas livres:
 
@@ -80,7 +80,7 @@ a) previstos na Consolidacao das Normas Cambiais - CNC, Capitulo 1, Titulo 14, S
 
 b) 94 - Outras Entidades Oficiais Estrangeiras (CNC 1-14-IV-2).
 
-II - no mercado de cambio de taxas flutuantes: 94 - Outras Entidades Oficiais Estrangeiras (CNC 2-22-II-8). 3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+II - no mercado de cambio de taxas flutuantes: 94 - Outras Entidades Oficiais Estrangeiras (CNC 2-22-II-8). 3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 4. Fica revogada a Carta-Circular n. 2.578, de 08.09.95.
 

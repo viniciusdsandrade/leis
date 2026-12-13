@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a ele var para ( 100.000 (cem mil cruzeiros) a subvenção mensal concedi da à Sociedade Artística Educadora de Conceição.
 
-**Art. 2º** - O Chefe do Executivo fica autorizado a a- brir pela Secretaria de Educação e Cultura, o crédito especial ne cessário ao cumprimento desta Lei, neste e no próximo exercício.
+**Art. 2º** - O Chefe do Executivo fica autorizado a abrir pela Secretaria de Educação e Cultura, o crédito especial ne cessário ao cumprimento desta Lei, neste e no próximo exercício.
 
 **Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 13 de Abril de 1965; 772 da Proclamação da Repúbli
 

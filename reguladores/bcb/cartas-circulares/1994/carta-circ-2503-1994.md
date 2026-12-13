@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002503
 
-Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.071, de 02.03.94 e na Portaria n. 534, de 19.10.94, do Minis- tro de Estado da Fazenda.
+Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.071, de 02.03.94 e na Portaria n. 534, de 19.10.94, do Ministro de Estado da Fazenda.
 
 Em face do disposto no Decreto n. 1.071, de 02.03.94, esclarecemos que as operacoes de cambio de compra de que se trata sao aquelas classificaveis sob as seguintes naturezas de operacao:
 
@@ -34,11 +34,11 @@ d) 63205 Aplicacoes em Renda Fixa - MERCOSUL;
 
 II - CAPITAIS ESTRANGEIROS A LONGO PRAZO:
 
-a) 70009 Emprestimos a Residentes no Brasil - Resolu- cao 63;
+a) 70009 Emprestimos a Residentes no Brasil - Resolucao 63;
 
 b) 70016 Emprestimos a Residentes no Brasil - Outros;
 
-c) 70322 Investimentos Diretos no Brasil - Para Apli- cacao no Mercado de Capitais (Resolucao n. 1.289, anexos I a IV);
+c) 70322 Investimentos Diretos no Brasil - Para Aplicacao no Mercado de Capitais (Resolucao n. 1.289, anexos I a IV);
 
 d) 70607 "Commercial Papers";
 
@@ -56,9 +56,9 @@ j) 70449 Titulos Mobiliarios Brasileiros - Titulos da Divida Externa Brasileira;
 
 l) 70432 Titulos Mobiliarios Brasileiros - Outros;
 
-2. Para os fins do disposto na Portaria n. 534, de 19.10.94, do Ministro de Estado da Fazenda, os organismos internacio- nais, agencias governamentais e entidades internacionais sao os paga- dores no exterior classificaveis sob os codigos previstos na Consoli- dacao das Normas Cambiais - CNC, Capitulo 1, Titulo 14, Secao IV, item 1.
+2. Para os fins do disposto na Portaria n. 534, de 19.10.94, do Ministro de Estado da Fazenda, os organismos internacionais, agencias governamentais e entidades internacionais sao os pagadores no exterior classificaveis sob os codigos previstos na Consoli- dacao das Normas Cambiais - CNC, Capitulo 1, Titulo 14, Secao IV, item 1.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 4. Fica revogada a Carta-Circular n. 2.420, de 26.11.93.
 

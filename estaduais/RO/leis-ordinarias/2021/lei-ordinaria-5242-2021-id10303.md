@@ -4841,7 +4841,7 @@ IV - Modernização da Gestão Pública Rafael Figueiredo Martins Dias
 
 Público Alvo
 
-Parlamentares, Servidores e Sociedade Objetivo: Aperfeiçoar a gestão e a governança a fim de promover mais organização, eficiência e transparência no exercício do Poder Legislativo, por meio da potencialização do uso da tecnologia da informação e comunicação; otimização dos recursos orçamentários- financeiros, estruturais e humanos; alinhamento, padronização e regulamentação de processos e rotinas operacionais. Ação: 01.001.01.122.1006.1379 - REALIZAR CONCURSO PÚBLICO PARA PREENCHIMENTO DO QUADRO FUNCIONAL
+Parlamentares, Servidores e Sociedade Objetivo: Aperfeiçoar a gestão e a governança a fim de promover mais organização, eficiência e transparência no exercício do Poder Legislativo, por meio da potencialização do uso da tecnologia da informação e comunicação; otimização dos recursos orçamentários-financeiros, estruturais e humanos; alinhamento, padronização e regulamentação de processos e rotinas operacionais. Ação: 01.001.01.122.1006.1379 - REALIZAR CONCURSO PÚBLICO PARA PREENCHIMENTO DO QUADRO FUNCIONAL
 
 Preencher o quadro de pessoal permanente da Assembleia Legislativa por meio da realização de concurso público, nos termos da legislação vigente.
 
@@ -5369,7 +5369,7 @@ Público Alvo
 
 Administração pública em geral Objetivo: Assegurar o desenvolvimento institucional, o aperfeiçoamento de instrumento de gestão e a disseminação de metodologias desenvolvidas pelo TCE-RO. Ação: 02.011.01.122.1220.2640 - CAPACITAR OS SERVIDORES DO TRIBUNAL DE CONTAS E JURISDICIONADOS
 
-Criar condições técnicas e materiais que promovam o aperfeiçoamento e a capacitação do corpo funcional do TCE-RO e dos jurisdicionados, utilizando- se de metodologias e formas de aprimoramento das práticas administrativas. Tendo por objetivo treinar e capacitar no horizonte 2020 a 2023.
+Criar condições técnicas e materiais que promovam o aperfeiçoamento e a capacitação do corpo funcional do TCE-RO e dos jurisdicionados, utilizando-se de metodologias e formas de aprimoramento das práticas administrativas. Tendo por objetivo treinar e capacitar no horizonte 2020 a 2023.
 
 Realizar cursos de capacitação profissional ao corpo funcional e seus jurisdicionados, preparar técnicos instrutores do TCE-RO.
 
@@ -13091,7 +13091,7 @@ Ação: 16.001.12.122.1015.2367 - MANTER CONSELHOS
 
 Apoiar as ações desenvolvidas pelos Conselhos vinculados a Secretaria de Estado da Educação com a aquisição de bens e/ou serviços que contribuam para a manutenção e desenvolvimento do ensino na Educação Básica Pública.
 
-Por meio de realização direta de aquisições de bens e/ou serviços e demais despesas oriundas das atividades de manutenção, apoio técnico- pedagógico, inspeção, fiscalização e regularização aos seguintes conselhos, como: diárias, passagens, serviços de terceiros, aquisição de material permanente e de consumo.
+Por meio de realização direta de aquisições de bens e/ou serviços e demais despesas oriundas das atividades de manutenção, apoio técnico-pedagógico, inspeção, fiscalização e regularização aos seguintes conselhos, como: diárias, passagens, serviços de terceiros, aquisição de material permanente e de consumo.
 
 . Conselho Estadual de Educação - CEE. . Conselho de Alimentação Escolar de Rondônia - CAERO . Conselho de Acompanhamento e Controle Social do Fundeb - CACS Fundeb.
 
@@ -13119,7 +13119,7 @@ Região I 76,00 76,00 76,00 76,00 76,00 Região II 2,00 2,00 2,00 2,00 2,00 Regi
 
 Ação: 16.001.12.368.1015.2432 - ATENDER MILITARES RECONVOCADOS COM AUXÍLIOS
 
-Realizar pagamentos de auxílios a militares convocados da reserva remunerada, que desenvolverão atividades de apoio pedagógico, técnico- administrativo e/ou na gestão escolar das escolas modelo CTPM - Escolas Militares ou Cívico-Militar.
+Realizar pagamentos de auxílios a militares convocados da reserva remunerada, que desenvolverão atividades de apoio pedagógico, técnico-administrativo e/ou na gestão escolar das escolas modelo CTPM - Escolas Militares ou Cívico-Militar.
 
 Manutenção do atendimento a servidores convocados do corpo voluntário de militares do Estado de Rondônia da reserva remunerada, que envolve o pagamento de auxílio alimentação e auxílio fardamento.
 
@@ -13175,7 +13175,7 @@ Seduc/Folha de Pagamento de julho de 2019. Índice 2020 2021 2022 2023 Esperado 
 
 Qualificar e aperfeiçoar servidores estaduais, estabelecendo formalmente políticas de formação.
 
-Por meio de estudos específicos, desenvolver proposta de oferta de cursos, de forma presencial e à distância, de graduação e extensão, pós- graduação em lato e stricto sensu, que contemplem as áreas do conhecimento e/ou as lotações específicas dos servidores, chegando aos lugares mais remotos, de modo a contemplar aqueles que necessitam de qualificação profissional, considerando a realidade dos setores produtivos do estado.
+Por meio de estudos específicos, desenvolver proposta de oferta de cursos, de forma presencial e à distância, de graduação e extensão, pós-graduação em lato e stricto sensu, que contemplem as áreas do conhecimento e/ou as lotações específicas dos servidores, chegando aos lugares mais remotos, de modo a contemplar aqueles que necessitam de qualificação profissional, considerando a realidade dos setores produtivos do estado.
 
 Projeto de aperfeiçoamento e qualificação implantado. Un
 

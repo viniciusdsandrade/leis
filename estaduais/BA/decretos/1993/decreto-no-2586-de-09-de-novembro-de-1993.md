@@ -444,7 +444,7 @@ II - data da saída efetiva das mercadorias do estabelecimento emitente: dia, m�
 
 III - nome, endereço e números de inscrição, estadual e no CGC, do estabelecimento destinatário, ou sua qualificação, se não inscrito como contribuinte;
 
-IV - natureza da operação de que decorrer a saída: venda (a vista ou a prazo), transferência, devolução, consignação, remessa (para beneficiamento, exposição, demonstração, conserto, industrializa-ção, etc.) ou outra qualquer;
+IV - natureza da operação de que decorrer a saída: venda (a vista ou a prazo), transferência, devolução, consignação, remessa (para beneficiamento, exposição, demonstração, conserto, industrialização, etc.) ou outra qualquer;
 
 V - discriminação das mercadorias, quantidade, unidade, espécie, qualidade, marca, tipo e demais elementos que permitam sua perfeita identificação;
 

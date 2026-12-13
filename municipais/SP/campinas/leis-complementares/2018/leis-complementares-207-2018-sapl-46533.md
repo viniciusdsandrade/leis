@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46533"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46533/lei_complementar_no_207_-_2018.pdf"
 sha256_fonte: "7e3060c58fd40eb55abd0dae6adc79169e9da2bb849835c16b3f3d743d6b1529"
-sha256_texto: "abc00e8f8db148a1723b8d85b17545e4f0009f54f54c68e6a446d358a5647515"
+sha256_texto: "6122332b1fdae5f0258601da394b7d3ef7d51b0f2388928acaa8c1d3ccf1e7f7"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,11 +29,11 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **§ 1º** O território do município de Campinas compreende a Macrozona Macrometropolitana, a Macrozona de Estruturação Urbana, a Macrozona de Desenvolvimento Ordenado e a Macrozona de Relevância Ambiental, nos termos do Plano Diretor Estratégico do município.
 
-**§ 2º** Observado o estatuído no art. 42-B da Lei Federal nº 10.257, de 2001, parte da Macrozona de Desenvolvimento Ordenado fi ca incluída no perímetro urbano, e fica instituída na parte remanescente a Zona de Expansão Urbana, nos termos dos arts. 2º e 3º desta Lei Complementar.
+**§ 2º** Observado o estatuído no art. 42-B da Lei Federal nº 10.257, de 2001, parte da Macrozona de Desenvolvimento Ordenado fica incluída no perímetro urbano, e fica instituída na parte remanescente a Zona de Expansão Urbana, nos termos dos arts. 2º e 3º desta Lei Complementar.
 
 #### CAPÍTULO II DA DEMARCAÇÃO DO PERÍMETRO URBANO
 
-**Art. 2º** O perímetro urbano do município de Campinas fi ca acrescido das seguintes áreas, nos termos do inciso II do art. 18 da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico do município:
+**Art. 2º** O perímetro urbano do município de Campinas fica acrescido das seguintes áreas, nos termos do inciso II do art. 18 da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico do município:
 
 I - área compreendida entre a Avenida John Boyd Dunlop, Rodovia dos Bandeirantes, Jardim Rossin, Cidade Satélite Íris, Chácara Cruzeiro do Sul e Jardim Santa Rosa;
 
@@ -117,7 +117,7 @@ III - preservação ambiental e hidrologia; IV - declividade igual ou superior a
 
 **§ 1º** Além das hipóteses previstas nos incisos do caput deste artigo, também são circunstâncias que restringem a urbanização e o parcelamento do solo:
 
-I - terrenos nos quais as condições geológicas não aconselhem a edifi cação;
+I - terrenos nos quais as condições geológicas não aconselhem a edificação;
 
 II - áreas em que a poluição impeça condições sanitárias suportáveis, até sua correção;
 
@@ -173,21 +173,21 @@ V - Sobrezoneamento 5 - S5: receberá o Zoneamento de Atividade Econômica - ZAE
 
 VI - Sobrezoneamento 6 - S6: receberá o Zoneamento de Atividade Econômica - ZAEB da Lei de Parcelamento, Ocupação e Uso do Solo vigente.
 
-**Parágrafo único.** Entende-se por sobrezoneamento o zoneamento defi nido na Lei de Parcelamento, Ocupação e Uso do Solo, cuja incidência se dará no ato de cadastramento das glebas passíveis de urbanização e que atendam aos requisitos desta Lei Complementar. Seção IV Das Áreas de Habitação de Interesse Social
+**Parágrafo único.** Entende-se por sobrezoneamento o zoneamento definido na Lei de Parcelamento, Ocupação e Uso do Solo, cuja incidência se dará no ato de cadastramento das glebas passíveis de urbanização e que atendam aos requisitos desta Lei Complementar. Seção IV Das Áreas de Habitação de Interesse Social
 
 **Art. 11.** O Empreendimento Habitacional de Interesse Social - EHIS poderá ser implantado nas áreas cujo zoneamento permita o uso habitacional, respeitadas, quanto à verticalização, as características da zona onde se localiza, nos exatos termos do art. 58 da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico do município.
 
-**§ 1º** O EHIS desfrutará de parâmetros urbanísticos específi cos, nos termos da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico, da Lei de Parcelamento, Ocupação e Uso do Solo - LPOUS, da Lei Complementar nº 184, de 1º de novembro de 2017, e da legislação especial aplicável.
+**§ 1º** O EHIS desfrutará de parâmetros urbanísticos específicos, nos termos da Lei Complementar nº 189, de 2018 - Plano Diretor Estratégico, da Lei de Parcelamento, Ocupação e Uso do Solo - LPOUS, da Lei Complementar nº 184, de 1º de novembro de 2017, e da legislação especial aplicável.
 
 **§ 2º** Nos projetos de EHIS, deverão ser estabelecidos usos não residenciais. Seção V Das Diretrizes para Proteção do Meio Ambiente e do Patrimônio Histórico e Cultural
 
 **Art. 12.** A identificação das áreas de proteção do meio ambiente e do patrimônio histórico e cultural encontra-se nos Anexos 10, 14 e 15 desta Lei Complementar.
 
-**Parágrafo único.** O Município, quando do cadastramento das glebas e emissão das respectivas Diretrizes Urbanísticas, poderá identifi car e determinar novas restrições complementares.
+**Parágrafo único.** O Município, quando do cadastramento das glebas e emissão das respectivas Diretrizes Urbanísticas, poderá identificar e determinar novas restrições complementares.
 
 **Art. 13.** Para a análise da viabilidade de parcelamento do solo ou de empreendimento nas S1, S2, S3, S4, S5 e S6, os interessados deverão apresentar, no ato do pedido de cadastramento de gleba, laudo técnico e sua respectiva anotação de responsabilidade técnica à Secretaria Municipal de Planejamento e Urbanismo, comprovando a existência de bens do patrimônio material e imaterial de âmbitos local e regional.
 
-**Parágrafo único.** A Administração municipal deverá diligenciar no local a fi m de verificar a existência ou não de edifi cação com potencial de relevância histórica e, uma vez constatada a existência, comunicá-la à Secretaria Municipal de Cultura para avaliação e adoção das medidas cabíveis.
+**Parágrafo único.** A Administração municipal deverá diligenciar no local a fim de verificar a existência ou não de edificação com potencial de relevância histórica e, uma vez constatada a existência, comunicá-la à Secretaria Municipal de Cultura para avaliação e adoção das medidas cabíveis.
 
 ##### Seção VI Da Justa Distribuição de Ônus e Benefícios Oriundos do Processo de Urbanização
 
@@ -215,13 +215,13 @@ rt. 16. O Município deverá outorgar onerosamente a alteração do uso do solo 
 
 I - no caso de parcelamento do solo, até o prazo final fixado no cronograma de obras;
 
-II - no caso de construção de empreendimento que independa de parcelamento, até a expedição do Certifi cado de Conclusão de Obra.
+II - no caso de construção de empreendimento que independa de parcelamento, até a expedição do Certificado de Conclusão de Obra.
 
-**§ 1º** No caso de loteamento em etapas, o pagamento deverá ser feito proporcionalmente e até o prazo fi nal fi xado no cronograma de obras de cada etapa.
+**§ 1º** No caso de loteamento em etapas, o pagamento deverá ser feito proporcionalmente e até o prazo final fixado no cronograma de obras de cada etapa.
 
 **§ 2º** Para garantir o pagamento da outorga onerosa, nos termos dos incisos I e II deste artigo, o proprietário deverá apresentar, para viabilizar o cadastramento do imóvel, garantia hipotecária no valor correspondente à outorga, nos termos da Lei de Parcelamento, Ocupação e Uso do Solo do Município de Campinas.
 
-**Art. 17.** A contrapartida do benefi ciário referente à Outorga Onerosa de Alteração de Uso do Solo será aquela de menor valor entre os seguintes critérios:
+**Art. 17.** A contrapartida do beneficiário referente à Outorga Onerosa de Alteração de Uso do Solo será aquela de menor valor entre os seguintes critérios:
 
 I - 2 (duas) Unidades Fiscais de Campinas - UFICs por metro quadrado sobre a área bruta constante da matrícula da gleba;
 
@@ -255,7 +255,7 @@ f) equipamentos públicos urbanos, ainda que explorados por concessionários ou 
 
 g) as áreas destinadas à instalação de estabelecimentos de comércio e serviço, quais sejam:
 
-1. postos internos de abastecimento de combustível, ofi cinas mecânicas, garagens e similares;
+1. postos internos de abastecimento de combustível, oficinas mecânicas, garagens e similares;
 
 2. lojas, armazéns, restaurantes, hotéis e similares;
 

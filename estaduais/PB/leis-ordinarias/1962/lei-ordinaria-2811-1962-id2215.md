@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 15 de fevereiro de 19 62
 
-LEI N.° 2,811 Autoriza o Governo do Estado a ele- var a subvençao do Ginásio "Padre Rolim" , da cidade de Cajazeiras.
+LEI N.° 2,811 Autoriza o Governo do Estado a elevar a subvençao do Ginásio "Padre Rolim" , da cidade de Cajazeiras.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

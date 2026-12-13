@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.795 , de 21 de de 1975 agosto Reconhece de Utilidade Pública a Fundação Educacional Santa Terezi- nha.
+LEI N. 3.795 , de 21 de de 1975 agosto Reconhece de Utilidade Pública a Fundação Educacional Santa Terezinha.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Públ1 ca a j'undação Educacional Santa Terezinha, da cidade de igual de- nominação.
+**Art. 1º** - Fica reconhecida de Utilidade Públ1 ca a j'undação Educacional Santa Terezinha, da cidade de igual denominação.
 
 **Art. 28** - usta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVARNO DO ESTADO DA PARAIBA, em João Pessoa, 21 de de 1975; 87º da Proclamação da Re- agosto pública. → Balam Ser

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36930"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36930/36930_texto_integral.pdf"
 sha256_fonte: "e8ee775675cf38c6e7c46117619242131f5c4aede168c677c553f40c35b621fe"
-sha256_texto: "a8aaf4bd6c983a67593ad06717b60d5b8fa83454eae440258bb72ee627a58f9a"
+sha256_texto: "8354459e4b1d6c22a4981abefa5b32800bd47114b4191d03a29ff9faae8536ab"
 baixado_em: "2026-10-21"
 ---
 
@@ -35,7 +35,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 5º** A alienação autorizada por esta Lei será formalizada por escritura a ser lavrada naSecretaria Municipal de Assuntos Jurídicos.
 
-**Art. 6º** As despesas decorrentes da venda autorizada por esta Lei ﬁ carão a cargo do comprador.
+**Art. 6º** As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo do comprador.
 
 **Art. 7º** Esta Lei entra em vigor na data de sua publicação.
 

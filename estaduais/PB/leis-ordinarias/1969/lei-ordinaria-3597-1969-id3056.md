@@ -21,7 +21,7 @@ LEI N. 3.597 , de 11 de de 1969 novembro Reconhece de utilidade pública o Centr
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública o Centro Bene ficente dos Oficiais Reformados da Polícia Militar da Paraíba, com séde na ca- pital do Estado.
+**Art. 19** - Fica reconhecida de utilidade pública o Centro Bene ficente dos Oficiais Reformados da Polícia Militar da Paraíba, com séde na capital do Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de novembro de 1969; 819 da Proclamação da República.
 

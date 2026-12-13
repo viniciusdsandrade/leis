@@ -25,11 +25,11 @@ Art. lQ - Fica acrescentado ao art. 5Q da Lei nQ 5.122/89, o inciso X, com a seg
 
 "Art. 5Q - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-X - de saída ou fornecimento de programas para compu- tador (software), personalizados ou não, exceto em relação ao valor dos suportes informáticos, "mouse", eprons", placas e materiais si- milares."
+X - de saída ou fornecimento de programas para computador (software), personalizados ou não, exceto em relação ao valor dos suportes informáticos, "mouse", eprons", placas e materiais similares."
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 09 de novembro de 1992; 104Q da Proclamação da República •
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1992; 104Q da Proclamação da República •
 
 ..t2.\_-<e- ctcERO LUCENA GOVERNADOR EM
 

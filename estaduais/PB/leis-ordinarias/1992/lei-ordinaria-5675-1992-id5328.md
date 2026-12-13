@@ -41,7 +41,7 @@ VI - manguez ais;
 
 VII - dunas;
 
-VIII - Floresta s ou vegetaçã o de preserva ção perma- nentes;
+VIII - Floresta s ou vegetaçã o de preserva ção permanentes;
 
 IX - estações ecológi cas.
 

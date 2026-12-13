@@ -93,7 +93,7 @@ XVII - Cooperar com as autoridades federais no controle do uso indevido e do tr�
 
 XVIII - Manter o controle de fatores do ambiente que exerçam ou possam exercer efeitos deletérios sobre o bem-estar físico, mental ou social do homem, tais como água dos sistemas públicos de abastecimento; coleta, transporte, tratamento e destino final de resíduos sólidos e líquidos; poluição da água, do ar, do solo, e outras formas que possam afetar a saúde do homem.
 
-XIX - Executar outras medidas consideradas essenci-ais à conquista e manutenção de melhores níveis de saúde da população.
+XIX - Executar outras medidas consideradas essenciais à conquista e manutenção de melhores níveis de saúde da população.
 
 TITULO III Dos Municípios no Sistema de Saúde do Estado
 
@@ -159,13 +159,13 @@ biológica e socialmente mais vulneráveis.
 
 **Art. 15** - A assistência médico-hospitalar e médico-social serão orientadas no sentido de proporcionar ao indivíduo sua recuperação e reintegração na comunidade.
 
-**Art. 16** - Para os efeitos desta Lei entende-se por serviços de saúde, em níveis de maior comple-xidade, o conjunto de meios diretos e específicos destina-dos a colocar ao alcance do indivíduo e de seus familiares, os recursos de prevenção, diagnóstico precoce, tratamento oportuno, reabilitação e promoção da saúde.
+**Art. 16** - Para os efeitos desta Lei entende-se por serviços de saúde, em níveis de maior complexidade, o conjunto de meios diretos e específicos destina-dos a colocar ao alcance do indivíduo e de seus familiares, os recursos de prevenção, diagnóstico precoce, tratamento oportuno, reabilitação e promoção da saúde.
 
 **Art. 17** - Fica vedada a celebração de contratos, convênios ou outros ajustes pelos órgãos ou entidades do Estado com entidades estrangeiras ou multinacionais tendo por objeto qualquer tipo de prestação de serviços de saúde.
 
 CAPITULO III Da Saúde Materna, da Criança e do Adolescente
 
-**Art. 18** - A Secretaria de Saúde coorde-nará a execução a nível estadual, das iniciativas no campo da saúde que visem proteger a maternidade, a criança e o adolescente, através da rede de serviços oficiais, estimulando a criação e o desenvolvimento de instituições privadas, de finalidade filantrópica, que, desinteressadamente, se proponham a
+**Art. 18** - A Secretaria de Saúde coordenará a execução a nível estadual, das iniciativas no campo da saúde que visem proteger a maternidade, a criança e o adolescente, através da rede de serviços oficiais, estimulando a criação e o desenvolvimento de instituições privadas, de finalidade filantrópica, que, desinteressadamente, se proponham a
 
 atuar nessa área.
 
@@ -251,7 +251,7 @@ g) orientar a população em geral, selecionar e utilizar mais adequadamente os 
 
 h) combater as carências nutricionais de maior disseminação e mais graves conseqüências sobre a saúde pública e o desenvolvimento econômico-social;
 
-i) incrementar a produção de alimentos essenciais, principalmente os de maior valor protéico-calórico, cuja demanda deverá ser identi-ficada;
+i) incrementar a produção de alimentos essenciais, principalmente os de maior valor protéico-calórico, cuja demanda deverá ser identificada;
 
 j) desenvolver a tecnologia de processamento de alimentos de elevado valor nutritivo e incentivar sua industrialização com o propósito de aumentar as suas disponibilidades, reduzir os custos respectivos e atender às necessidades nutricionais da população.
 
@@ -285,7 +285,7 @@ CAPITULO I Do Saneamento do Meio
 
 **Art. 38** - As empresas a se instalarem no território do Estado do Amazonas ficam obrigadas a submeter à Secretaria de Saúde para prévio conhecimento e aprovação o plano completo do lançamento de resíduos líquidos, sólidos ou gasosos, visando evitar os inconvenientes ou prejuízos da poluição e da contaminação de águas receptoras, de águas territoriais e da atmosfera.
 
-**Parágrafo único** - Para fins deste artigo as empresas deverão apresentar esquema detalhado das suas li-nhas de produção e das fases de transformação das matérias primas, indicar quais os produtos, subprodutos e resíduos resultantes em cada fase e suas quantidades, qualidades, natureza e composição, bem como o consumo de água previsto para todo processo produtivo.
+**Parágrafo único** - Para fins deste artigo as empresas deverão apresentar esquema detalhado das suas linhas de produção e das fases de transformação das matérias primas, indicar quais os produtos, subprodutos e resíduos resultantes em cada fase e suas quantidades, qualidades, natureza e composição, bem como o consumo de água previsto para todo processo produtivo.
 
 ##### SEÇÃO II Das Águas e Seus Usos, do Padrão de Potabilidade, da Fluoretaçao
 
@@ -335,7 +335,7 @@ Estado, o projeto, a instalação, operação e manutenção de sistema de fluor
 
 **Art. 54** - É obrigatória a existência de esgotos sanitários nos edifícios e residências, mormente das localizadas nas zonas urbanas, e a sua ligação à rede pública de coletores de esgoto. Parágrafo unido. Quando não existir a rede coletora de esgotos, a autoridade sanitária competente determinará as medidas adequadas e fiscalizará a sua execução.
 
-**Art. 55** - Nas zonas rurais deverão ser instalados sistemas de fossas ou privadas, segundo modelos apro-vados, objetivando evitar a contaminação do meio pelos dejetos humanos, promover a educação sanitária e a criação de hábitos higiênicos.
+**Art. 55** - Nas zonas rurais deverão ser instalados sistemas de fossas ou privadas, segundo modelos aprovados, objetivando evitar a contaminação do meio pelos dejetos humanos, promover a educação sanitária e a criação de hábitos higiênicos.
 
 **Art. 56** - A coleta, o transporte e o destino do lixo, processar-se-ão em condições que não tragam malefícios ou inconvenientes à saúde, ao bem-estar público e a estética.
 
@@ -453,15 +453,15 @@ CAPITULO IV Da Proteção Sanitária Internacional
 
 CAPITULO I Das Disposições Gerais
 
-**Art. 73** - Para permitir o diagnóstico, trata-mento e controle de doenças transmissíveis, o Estado manterá serviços de vigilância epidemiológica, laboratórios de saúde pública e outros serviços, observando e fazendo observar as normas legais, regulamentares e técnicas, internas e internacionais, sobre o assunto.
+**Art. 73** - Para permitir o diagnóstico, tratamento e controle de doenças transmissíveis, o Estado manterá serviços de vigilância epidemiológica, laboratórios de saúde pública e outros serviços, observando e fazendo observar as normas legais, regulamentares e técnicas, internas e internacionais, sobre o assunto.
 
 **Art. 74** - Para efeito desta Lei, entende-se por doença transmissível aquela que é causada por agentes animados, ou por seus produtos tóxicos, suscetíveis de serem transferidos, direta ou indiretamente, de pessoas, animais, vegetais.
 
 ar, solo ou água, para o organismo de outro indivíduo ou animal.
 
-**Art. 75** - Constitui obrigação da autori-dade sanitária executar e fazer executar as medidas que visem a prevenção e impeçam a disseminação das doenças transmissíveis.
+**Art. 75** - Constitui obrigação da autoridade sanitária executar e fazer executar as medidas que visem a prevenção e impeçam a disseminação das doenças transmissíveis.
 
-**Art. 76** - Atendendo ao risco, que representam as doenças transmissíveis, para a coletividade, constituído pelos indivíduos ou animais infectados, a autorida-de sanitária promoverá a adoção de uma ou mais, das seguintes medidas, a fim de interromper ou dificultar a sua propagação e proteger convenientemente os grupos humanos mais suscetíveis:
+**Art. 76** - Atendendo ao risco, que representam as doenças transmissíveis, para a coletividade, constituído pelos indivíduos ou animais infectados, a autoridade sanitária promoverá a adoção de uma ou mais, das seguintes medidas, a fim de interromper ou dificultar a sua propagação e proteger convenientemente os grupos humanos mais suscetíveis:
 
 a) notificação obrigatória;
 
@@ -483,13 +483,13 @@ i) saneamento;
 
 j) assistência médico-hospitalar.
 
-**Art. 77** - Sempre que necessário, a autoridade sanitária competente adotará medidas de quimio-profilaxia, visan-do prevenir e impedir a propagação de doenças.
+**Art. 77** - Sempre que necessário, a autoridade sanitária competente adotará medidas de quimio-profilaxia, visando prevenir e impedir a propagação de doenças.
 
-**Art. 78** - O isolamento e a quarentena estão sujeitos à vigilância direta da autoridade sanitária, a fim de garantir a execução das medidas profiláticas e o tratamento ne-cessário.
+**Art. 78** - O isolamento e a quarentena estão sujeitos à vigilância direta da autoridade sanitária, a fim de garantir a execução das medidas profiláticas e o tratamento necessário.
 
 **§ 1º** - Em caso de isolamento, o tratamento clínico poderá ficar a cargo de médico de livre escolha do doente, sem prejuízo do disposto no corpo deste artigo.
 
-**§ 2º** - O isolamento deverá ser efetuado, pre-ferencialmente, em hospitais públicos, podendo ser feito em hospitais priva-dos ou em domicílios, desde que preen-chidos os requisitos estabelecidos em Regulamento e ouvida a autoridade sanitária competente.
+**§ 2º** - O isolamento deverá ser efetuado, pre-ferencialmente, em hospitais públicos, podendo ser feito em hospitais privados ou em domicílios, desde que preenchidos os requisitos estabelecidos em Regulamento e ouvida a autoridade sanitária competente.
 
 **§ 3º** - É proibido o isolamento em hotéis, pensões e estabelecimento similares.
 
@@ -521,7 +521,7 @@ CAPITULO II Da Tuberculose
 
 **Art. 90** - A Secretaria de Saúde se empenhará no desenvolvimento de atividades de sua competência, a nível regional e local, executando e coordenando a execução das ações correspondentes relacionadas com a procura, diagnóstico, tratamento e controle de casos de tuberculose em todo o Estado.
 
-**Parágrafo único** - Para fiel cumprimento do disposto neste artigo a Secretaria de Saúde adotará as Normas Técnicas e Operacionais pertinentes, procurando integrar as ações de diagnóstico, prevenção, tratamento e controle da doença aos serviços de saúde estaduais e municipais, estimulando a participação da comunidade, com o objetivo de reduzir a morbidade e a mortalidade, e mediante emprego dos conheci-mentos técnicos e científicos e dos recursos disponíveis e mobilizáveis.
+**Parágrafo único** - Para fiel cumprimento do disposto neste artigo a Secretaria de Saúde adotará as Normas Técnicas e Operacionais pertinentes, procurando integrar as ações de diagnóstico, prevenção, tratamento e controle da doença aos serviços de saúde estaduais e municipais, estimulando a participação da comunidade, com o objetivo de reduzir a morbidade e a mortalidade, e mediante emprego dos conhecimentos técnicos e científicos e dos recursos disponíveis e mobilizáveis.
 
 #### CAPÍTULO III Da Hanseníase
 
@@ -539,17 +539,17 @@ CAPITULO IV Das Doenças Sexualmente Transmitidas
 
 **Art. 94** - A Secretaria de Saúde assegurará, no âmbito do Estado, a execução e coordenação das atividades de prevenção, diagnóstico, tratamento e controle de doenças sexualmente transmitidas, compreendendo a sífilis, gonorréia, cancro-mole e linfogranuloma venéreo.
 
-**Parágrafo único** - O programa a que se refere este artigo incluirá, também, dado o seu interesse para a saú-de pública, quando transmitidas por contato sexual, as uretrites não gonocócicas, herpes simples genital, condiloma acuminado e donovanose.
+**Parágrafo único** - O programa a que se refere este artigo incluirá, também, dado o seu interesse para a saúde pública, quando transmitidas por contato sexual, as uretrites não gonocócicas, herpes simples genital, condiloma acuminado e donovanose.
 
 **Art. 95** - A Secretaria de Saúde adotará as Normas Técnicas e Operacionais pertinentes e estabelecerá medidas de vigilância epidemiológica dos doentes suspeitos, com o objetivo de evitar a propagação de doenças sexualmente transmitidas.
 
-**Art. 96** - O tratamento de doenças sexualmen-te transmitidas é obrigatório e a transmissão intencional da doença constitui delito contra a saúde pública previsto no Có-digo Penal.
+**Art. 96** - O tratamento de doenças sexualmen-te transmitidas é obrigatório e a transmissão intencional da doença constitui delito contra a saúde pública previsto no Código Penal.
 
-**Art. 97** - A Secretaria de Saúde deverá promover amplas campanhas de esclarecimento junto à população acer-ca das medidas profiláticas e terapêuticas das doenças sexual-mente transmitidas.
+**Art. 97** - A Secretaria de Saúde deverá promover amplas campanhas de esclarecimento junto à população acerca das medidas profiláticas e terapêuticas das doenças sexual-mente transmitidas.
 
 CAPITULO V Da Vigilância Epidemiológica e da Notificação Compulsória de Doenças
 
-**Art. 98** - A ação de vigilância epidemiológi-ca inclui, principalmente, a elaboração de informação, pesqui-sas, inquéritos, investigações, levantamentos e estudos neces-sários à programação e avaliação, das medidas de controle de doenças e de situações que ameacem a saúde pública.
+**Art. 98** - A ação de vigilância epidemiológica inclui, principalmente, a elaboração de informação, pesquisas, inquéritos, investigações, levantamentos e estudos necessários à programação e avaliação, das medidas de controle de doenças e de situações que ameacem a saúde pública.
 
 **Art. 99** - E da responsabilidade da Secretaria de Saúde definir as Unidades de Vigilância Epidemiológica, integrantes da rede de serviços de saúde da sua estrutura, que executará as ações de vigilância epidemiológica, abrangendo todo o território de Estado do Amazonas.
 
@@ -565,7 +565,7 @@ d) proposição e execução de medidas pertinentes;
 
 e) criação de mecanismos de tratamento e utilização adequada de informações e a sua divulgação, dentro e fora do sistema de saúde.
 
-**Art. 100** - É dever de todo cidadão comunicar à autoridade sanitária local a ocorrência de fato, comprovado ou presumível, de caso de doença transmissível, sendo obrigatória à médicos e outros profissionais de saúde, no exercício da profis-são, bem como aos responsáveis por organização e estabelecimentos públicos e particulares de saúde, ensino e trabalho, e esta-belecimentos destinados à hospedagem de pessoas, a notificação de casos suspeitos ou confirmados das doenças relacionadas na Lista de Notificação Obrigatória no Estado.
+**Art. 100** - É dever de todo cidadão comunicar à autoridade sanitária local a ocorrência de fato, comprovado ou presumível, de caso de doença transmissível, sendo obrigatória à médicos e outros profissionais de saúde, no exercício da profissão, bem como aos responsáveis por organização e estabelecimentos públicos e particulares de saúde, ensino e trabalho, e estabelecimentos destinados à hospedagem de pessoas, a notificação de casos suspeitos ou confirmados das doenças relacionadas na Lista de Notificação Obrigatória no Estado.
 
 **Art. 101** - Notificado um caso de doença trans-missível ou observada, de qualquer modo, a necessidade de uma investigação epidemiológica, compete à autoridade sanitária a adoção das medidas adequadas.
 
@@ -573,45 +573,45 @@ e) criação de mecanismos de tratamento e utilização adequada de informaçõe
 
 **§ 1º** - Serão emitidas, periodicamente, Normas Técnicas Especiais contendo-o nome das doenças de notificação compulsória.
 
-**§ 2º** - De acordo com as condições epidemiológi-cas, a Secretaria de Saúde poderá exigir a notificação de quaisquer infecções ou infestações, constantes nas Normas Técnicas Especiais, de indivíduos que estejam eliminando o agente etiológico para o meio ambiente, mesmo que não apresentem, no momento, sintomatologia clínica algu-ma.
+**§ 2º** - De acordo com as condições epidemiológi-cas, a Secretaria de Saúde poderá exigir a notificação de quaisquer infecções ou infestações, constantes nas Normas Técnicas Especiais, de indivíduos que estejam eliminando o agente etiológico para o meio ambiente, mesmo que não apresentem, no momento, sintomatologia clínica alguma.
 
-**Art. 103** - A notificação deve ser feita à au-toridade sanitária, face à simples suspeita e o mais precocemente possível, pessoalmente, por telex, par telefone, por telegrama, por carta ou outro meio, devendo ser dada preferência ao meio mais rápido possível.
+**Art. 103** - A notificação deve ser feita à autoridade sanitária, face à simples suspeita e o mais precocemente possível, pessoalmente, por telex, par telefone, por telegrama, por carta ou outro meio, devendo ser dada preferência ao meio mais rápido possível.
 
-**Art. 104** - Recebida a notificação, a autoridade sanitária é obrigada a proceder à investigarão epidemiológi-ca pertinente para elucidação do diagnóstico e averiguações so-bre a doença e sua disseminação entre a população em risco.
+**Art. 104** - Recebida a notificação, a autoridade sanitária é obrigada a proceder à investigarão epidemiológica pertinente para elucidação do diagnóstico e averiguações sobre a doença e sua disseminação entre a população em risco.
 
 **Parágrafo único** - A autoridade poderá exigir e executar investigações, inquéritos e levantamentos epidemiológicos, junto de indivíduos de grupos populacionais determinados, sempre que julgar necessário, visando à proteção da saúde pública.
 
 **Art. 105** - A autoridade sanitária facilitará o processo de operacionalização da notificação compulsória.
 
-**Parágrafo único** - Nos óbitos por doenças constantes nas Normas Técnicas Especiais, o Cartório que registrar o óbito deverá comunicar o fato à autoridade sanitária dentro de 24 (vinte e quatro) horas, a qual verificará se o caso foi notificado nos termos desta Lei, tomando as devidas providênci-as em caso negativo.
+**Parágrafo único** - Nos óbitos por doenças constantes nas Normas Técnicas Especiais, o Cartório que registrar o óbito deverá comunicar o fato à autoridade sanitária dentro de 24 (vinte e quatro) horas, a qual verificará se o caso foi notificado nos termos desta Lei, tomando as devidas providências em caso negativo.
 
-**Art. 106** - As notificações recebidas pela au-toridade sanitária local serão comunicadas aos órgãos competen-tes da Secretaria de Saúde de acordo com o estabelecido nas Normas Técnicas Especiais.
+**Art. 106** - As notificações recebidas pela autoridade sanitária local serão comunicadas aos órgãos competentes da Secretaria de Saúde de acordo com o estabelecido nas Normas Técnicas Especiais.
 
-**Art. 107** - A Secretaria de Saúde deverá par-ticipar imediatamente ao Ministério da Saúde, a ocorrência no Estado de casos de doenças sujeitas comunicação, conforme modelos aprovados pelo órgão federal competente.
+**Art. 107** - A Secretaria de Saúde deverá participar imediatamente ao Ministério da Saúde, a ocorrência no Estado de casos de doenças sujeitas comunicação, conforme modelos aprovados pelo órgão federal competente.
 
 CAPITULO VI Das Vacinações Obrigatórias
 
-**Art. 108** - Secretaria de Saúde, observadas as normas e recomendações pertinentes, fará executar no Estado do Amazonas as vacinações de caráter obrigatório definidas no Programa Nacional de Imunizações, coordenando e controlando o desenvol-vimento das ações correspondentes.
+**Art. 108** - Secretaria de Saúde, observadas as normas e recomendações pertinentes, fará executar no Estado do Amazonas as vacinações de caráter obrigatório definidas no Programa Nacional de Imunizações, coordenando e controlando o desenvolvimento das ações correspondentes.
 
 **Parágrafo único** - Sempre que condições epidemio-lógicas de caráter extraordinário, em situações especiais, o indicarem, a Secretaria de Saúde poderá desenvolver medidas profiláticas, inclusive executando as imunizações que considerar necessárias para impedir ou eliminar a propagação da doença à população sob risco.
 
-**Art. 109** - A vacinação obrigatória será da res-ponsabilidade imediata da rede de serviços de saúde definida pela Secretaria de Saúde com atuação junto à população residente ou em trânsito em áreas geográficas, contínuas ou contíguas, de modo a assegurar cobertura vacinal indicada.
+**Art. 109** - A vacinação obrigatória será da responsabilidade imediata da rede de serviços de saúde definida pela Secretaria de Saúde com atuação junto à população residente ou em trânsito em áreas geográficas, contínuas ou contíguas, de modo a assegurar cobertura vacinal indicada.
 
 **Art. 110** - É dever de todo cidadão submeter-se e aos menores, dos quais tenha a guarda e responsabilidade, à vacinação obrigatória.
 
-**Parágrafo único** - Só será dispensada da vacina-ção obrigatória a pessoa que apresentar atestado médico de contra-indicação explícita da aplicação da vacina.
+**Parágrafo único** - Só será dispensada da vacinação obrigatória a pessoa que apresentar atestado médico de contra-indicação explícita da aplicação da vacina.
 
 **Art. 111** - As vacinas obrigatórias e seus respectivos atestados serão gratuitos, inclusive quando executadas por profissionais em suas clínicas ou consultórios, ou por estabelecimentos privados de prestação de serviços de saúde.
 
 **Art. 112** - Os atestados de vacinação obrigatória não podarão ser retidos, em qualquer hipótese, por pessoa natural ou jurídica.
 
-**Art. 113** - O Governo do Estado, por proposta da Secretaria de Saúde, ouvido o Ministério da Saúde, poderá propor medidas legislativas complementares visando o cumprimen-to das vacinações obrigatórias por parte da população no âmbito do seu território.
+**Art. 113** - O Governo do Estado, por proposta da Secretaria de Saúde, ouvido o Ministério da Saúde, poderá propor medidas legislativas complementares visando o cumprimento das vacinações obrigatórias por parte da população no âmbito do seu território.
 
 TITULO VII Das Doenças Cronico-Degenerativas e Outras não Transmissíveis
 
 CAPITULO I Das Disposições Preliminares
 
-**Art. 114** - Será estimulado pelo Estado, o de-senvolvimento de atividades de saúde pública, paralelamente ao progresso da ciência e da técnica sanitárias, visando a preven-ção e o controle das doenças crônico-degenerativas e das doenças não transmissíveis, que por sua elevada incidência constituam graves problemas de interesse coletivo.
+**Art. 114** - Será estimulado pelo Estado, o desenvolvimento de atividades de saúde pública, paralelamente ao progresso da ciência e da técnica sanitárias, visando a prevenção e o controle das doenças crônico-degenerativas e das doenças não transmissíveis, que por sua elevada incidência constituam graves problemas de interesse coletivo.
 
 **Art. 115** - Para os fins do disposto no artigo anterior a Secretaria de Saúde promoverá estudos, investigações e pesquisas, visando determinar as taxas de incidência, mortalidade e morbidade, dentre a população do Estado, das doenças crônico-degenerativas e das doenças não transmissíveis.
 
@@ -625,11 +625,11 @@ CAPITULO II Dos Acidentes
 
 **Art. 117** - A Secretaria de Saúde promoverá estudos e investigações epidemiológicas com o objetivo de contribuir para a identificação das causas e fatores determinantes dos acidentes, circunstâncias de suas ocorrências e as suas consequências para a saúde e a integridade física e mental dos habitantes do Estado do Amazonas.
 
-**Art. 118** - Serão desenvolvidas atividades de educação sanitária voltadas para os grupos altamente expostos, de acordo com os tipos de acidentes a prevenir, visando a redu-ção da mortalidade e morbidade por acidentes.
+**Art. 118** - Serão desenvolvidas atividades de educação sanitária voltadas para os grupos altamente expostos, de acordo com os tipos de acidentes a prevenir, visando a redução da mortalidade e morbidade por acidentes.
 
 **Art. 119** Deverão ser desenvolvidas ações de informação e educação do público, quanto à adoção de medidas de segurança apropriadas aos tipos mais frequentes de acidentes, e às condições perigosas típicas, que predisponham o indivíduo a acidentes domésticos, mediante recurso dos demais meios de comunicação social e outros.
 
-**Art. 120** - Serão estabelecidas normas que vi-sem a prevenir os acidentes de trânsito provocados por desvios de comportamento, alterações físicas ou mentais, particularmen-te neuroses, psicoses e intoxicações por álcool ou drogas.
+**Art. 120** - Serão estabelecidas normas que vi-sem a prevenir os acidentes de trânsito provocados por desvios de comportamento, alterações físicas ou mentais, particularmente neuroses, psicoses e intoxicações por álcool ou drogas.
 
 **Art. 121** - A Secretaria de Saúde e as suas congêneres municipais coordenarão a execução de planos e atividades que visem a prestação de serviços médicos de urgência, particularmente aos politraumatizados e à reabilitação dos aci-dentados.
 
@@ -639,35 +639,35 @@ CAPITULO I Das Disposições Preliminares
 
 **Art. 122** - O Estado, através dos órgãos competentes da Secretaria de Saúde do Amazonas, exercerá ações de vigilância sanitária sobre prédios, instalações, equipamentos, produtos naturais ou industrializados, locais e atividades que, direta ou indiretamente, possam produzir casos de agravos à saúde pública individual.
 
-**Art. 123** - No desempenho das ações previstas artigo anterior serão empregados todos os meios e recursos disponíveis, e adotados os processos e métodos científicos e tecnológicos adequados, as normas e padrões aprovados pelo Governo Federal, bem como aplicados os preceitos legais e regu-lamentares aprovados, visando obter maior eficiência e eficá-cia no controle e fiscalização em matéria de saúde.
+**Art. 123** - No desempenho das ações previstas artigo anterior serão empregados todos os meios e recursos disponíveis, e adotados os processos e métodos científicos e tecnológicos adequados, as normas e padrões aprovados pelo Governo Federal, bem como aplicados os preceitos legais e regulamentares aprovados, visando obter maior eficiência e eficácia no controle e fiscalização em matéria de saúde.
 
-**Art. 124** – O Estado dedicará especial aten-ção ao aperfeiçoamento e modernização dos órgãos e entidades da sua estrutura, voltados para as tarefas de vigilância sanitária, bem como para a capacitação de recursos humanos, simplificação e padronização de rotinas e métodos operacionais.
+**Art. 124** – O Estado dedicará especial atenção ao aperfeiçoamento e modernização dos órgãos e entidades da sua estrutura, voltados para as tarefas de vigilância sanitária, bem como para a capacitação de recursos humanos, simplificação e padronização de rotinas e métodos operacionais.
 
 **Art. 125** - Os serviços de vigilância sanitária deverão manter estreito entrosamento com os serviços de vigilância epidemiológica e farmacológica, bem como apoiar-se na rede de laboratórios de saúde pública, a fim de permitir uma ação coordenadora e objetiva na solução e acompanhamento dos casos sob controle.
 
 CAPITULO II Da Vigilância Sanitária de Alimentos Destinados ao Consumo Humano
 
-**Art. 126** - Todo alimento destinado ao consumo humano, qualquer que seja a sua origem, estado ou procedência, produzidos ou expostos à venda em todo o Estado, serão objeto de ação fiscalizadora exercida pelos órgãos e entidades de vigilância sanitária competentes, estaduais ou munici-pais, nos termos desta Lei e da legislação federal pertinente. .
+**Art. 126** - Todo alimento destinado ao consumo humano, qualquer que seja a sua origem, estado ou procedência, produzidos ou expostos à venda em todo o Estado, serão objeto de ação fiscalizadora exercida pelos órgãos e entidades de vigilância sanitária competentes, estaduais ou municipais, nos termos desta Lei e da legislação federal pertinente. .
 
-**Parágrafo único** - A autoridade sanitária terá livre acesso a qualquer local onde haja fábrico, manipula-ção, beneficiamento, acondicionamento, conservação, transporte, depósito, distribuição ou venda de alimentos.
+**Parágrafo único** - A autoridade sanitária terá livre acesso a qualquer local onde haja fábrico, manipulação, beneficiamento, acondicionamento, conservação, transporte, depósito, distribuição ou venda de alimentos.
 
-**Art. 127** - Serão executadas rotineiramente, pelos laboratórios de saúde pública, análises fiscais dos alimen-tos quando entregues ao consumo, a fim de verificar a sua conformidade com o respectivo padrão de identidade e qualidade.
+**Art. 127** - Serão executadas rotineiramente, pelos laboratórios de saúde pública, análises fiscais dos alimentos quando entregues ao consumo, a fim de verificar a sua conformidade com o respectivo padrão de identidade e qualidade.
 
 **Parágrafo único** - Entende-se por padrão de identidade e qualidade o estabelecido pelo órgão competente do Ministério da Saúde, dispondo sobre a denominação, definição e composição de alimentos, matérias primas alimentares, alimentos in natura e aditivos intencionais, fixando ainda requisitos de higiene, normas de envasamento e rotulagem, métodos de amostra-gem e de análise.
 
-**Art. 128** - Os métodos e normas estabelecidos pelo Ministério da Saúde serão observados pelo Estado e pelos Municípios para efeito da realização da análise fiscal. Em caso de análise condenatória do produto, a autoridade sanitária competente procederá de imediato à interdição e inutilização, se for o caso, do produto, comunicando o resultado da análise condenatória ao órgão central de vigilância sanitária do Ministério da Saúde, em se tratando de alimentos oriundos de outra unidade da federação e que implique na apreensão dos mesmos em todo o território nacional, cancelamento ou cassação de regis-tro e da autorização da empresa responsável.
+**Art. 128** - Os métodos e normas estabelecidos pelo Ministério da Saúde serão observados pelo Estado e pelos Municípios para efeito da realização da análise fiscal. Em caso de análise condenatória do produto, a autoridade sanitária competente procederá de imediato à interdição e inutilização, se for o caso, do produto, comunicando o resultado da análise condenatória ao órgão central de vigilância sanitária do Ministério da Saúde, em se tratando de alimentos oriundos de outra unidade da federação e que implique na apreensão dos mesmos em todo o território nacional, cancelamento ou cassação de registro e da autorização da empresa responsável.
 
 **§ 1º** - Em tratando de faltas graves ligadas à higiene e segurança sanitária ou ao processo de fabricação, independentemente da interdição e inutilização do produto, poderá ser determinada inter-dição temporária ou definitiva ou, ainda, cassada a licença do estabelecimento responsável pela fabricação ou comercialização do produto condenado definitivamente, sem prejuízo das sanções pecuniárias previstas nesta Lei.
 
-**§ 2º** - O processo administrativo a ser ins-taurado pela autoridade competente, estadual ou municipal, obedecerá ao rito estabelecido no Capítulo II do Título X desta Lei.
+**§ 2º** - O processo administrativo a ser instaurado pela autoridade competente, estadual ou municipal, obedecerá ao rito estabelecido no Capítulo II do Título X desta Lei.
 
-**§ 3º** - No caso de constatação de falhas, er-ros ou irregularidades sanáveis, e sendo o alimento considerado próprio para o consumo, deverá o interessado ser notificado da ocorrência, concedendo-se o prazo necessário à sua correção, decorrido o qual proceder-se-á a nova análise fiscal. Persistindo as falhas será o alimento inutili-zado, lavrando-se o respectivo Termo.
+**§ 3º** - No caso de constatação de falhas, erros ou irregularidades sanáveis, e sendo o alimento considerado próprio para o consumo, deverá o interessado ser notificado da ocorrência, concedendo-se o prazo necessário à sua correção, decorrido o qual proceder-se-á a nova análise fiscal. Persistindo as falhas será o alimento inutili-zado, lavrando-se o respectivo Termo.
 
 **Art. 129** - Os alimentos destinados ao consumo imediato, tenham ou não sofrido processo de cocção, só poderão ser expostos à venda devidamente protegidos.
 
 **Art. 130** - Os estabelecimentos industriais ou comerciais, onde se fabrique, prepare, beneficie, acondicione, transporte, venda ou armazene alimentos, ficam submetidos às exigências desta Lei, e o funcionamento dos mesmos dependerá de licença da autoridade sanitária estadual ou municipal.
 
-**Art. 131** - Nos estabelecimentos a que se refe-re o artigo anterior não será permitida a guarda ou a venda de substâncias que possam servir à corrupção, alteração, adultera-ção ou falsificação dos alimentos.
+**Art. 131** - Nos estabelecimentos a que se refere o artigo anterior não será permitida a guarda ou a venda de substâncias que possam servir à corrupção, alteração, adultera-ção ou falsificação dos alimentos.
 
 **Parágrafo único** - Só será permitido nos estabelecimentos de consumo ou venda de alimentos, o comércio de saneantes, desinfetantes, agrotóxicos ou produtos fitossanitários e produtos similares, quando o estabelecimento interessado possuir local apropriado e separado, devidamente aprovado pela autoridade competente.
 
@@ -677,19 +677,19 @@ CAPITULO II Da Vigilância Sanitária de Alimentos Destinados ao Consumo Humano
 
 **Art. 133** - O controle sanitário da qualidade das águas minerais e das águas naturais de fonte, bem como a fiscalização sanitária dos locais e equipamentos relacionados com a industrialização e comercialização do produto são da competência do Ministério da Saúde e da Secretaria de Saúde, no âmbito do território do Estado do Amazonas.
 
-**Parágrafo único** - As definições, classificação, composição e fatores essenciais de qualidade, normas de higiene, características microbiológicas, índices de contami-nantes, normas sobre rotulagem, métodos de amostragem e de análise sobre águas minerais, são aqueles constantes de nor-mas aprovadas pelo Ministério da Saúde.
+**Parágrafo único** - As definições, classificação, composição e fatores essenciais de qualidade, normas de higiene, características microbiológicas, índices de contami-nantes, normas sobre rotulagem, métodos de amostragem e de análise sobre águas minerais, são aqueles constantes de normas aprovadas pelo Ministério da Saúde.
 
-**Art. 134** - Compete ainda à Secretaria de Saú-de, a execução de análises fiscais das águas minerais expos-tas à venda ou entregues ao consumo no Estado do Amazonas, bem como instaurar processo administrativo e aplicar as penalida-des de sua alçada, no caso de constatação de falhas ou irregularidades relacionadas com a qualidade do produto ou inobser-vância das normas sanitárias pertinentes às diversas fases de processamento, acondicionamento e distribuição das águas minerais e das águas naturais de fonte.
+**Art. 134** - Compete ainda à Secretaria de Saúde, a execução de análises fiscais das águas minerais expos-tas à venda ou entregues ao consumo no Estado do Amazonas, bem como instaurar processo administrativo e aplicar as penalidades de sua alçada, no caso de constatação de falhas ou irregularidades relacionadas com a qualidade do produto ou inobservância das normas sanitárias pertinentes às diversas fases de processamento, acondicionamento e distribuição das águas minerais e das águas naturais de fonte.
 
 CAPITULO IV Da Vigilância Sanitária de Drogas, Medicamentos, Insumos Farmacêuticos, Saneantes Domissanitários e Outros Bens de Interesse da Saúde Pública.
 
-**Art. 135** - Os medicamentos, insumos farmacêu-ticos, drogas, correlatas, cosméticos, produtos de higiene, perfumes e similares, saneantes domissanitários, produtos destinados à correção estética, produtos odontológicos e os de-mais submetidos ao regime de vigilância sanitária serão objeto de ação fiscalizadora exercida pelos órgãos e entidades de vigilância sanitária competentes do Estado, nos termos desta Lei, da legislação federal específica, e dos seus regulamentos e normas técnicas pertinentes.
+**Art. 135** - Os medicamentos, insumos farmacêuticos, drogas, correlatas, cosméticos, produtos de higiene, perfumes e similares, saneantes domissanitários, produtos destinados à correção estética, produtos odontológicos e os de-mais submetidos ao regime de vigilância sanitária serão objeto de ação fiscalizadora exercida pelos órgãos e entidades de vigilância sanitária competentes do Estado, nos termos desta Lei, da legislação federal específica, e dos seus regulamentos e normas técnicas pertinentes.
 
-**Parágrafo único** - A autoridade sanitária es-tadual competente terá livre acesso a qualquer local onde haja fábrico, manipulação, beneficiamento, acondicionamento, transporte, depósito, distribuição, embalagem, reembalagem ou venda dos produtos referidos neste artigo.
+**Parágrafo único** - A autoridade sanitária estadual competente terá livre acesso a qualquer local onde haja fábrico, manipulação, beneficiamento, acondicionamento, transporte, depósito, distribuição, embalagem, reembalagem ou venda dos produtos referidos neste artigo.
 
 **Art. 136** - Os agentes a serviço da vigilância sanitária são competentes para:
 
-I - Colher as amostras necessárias às análises, fiscal, ou de controle, quando ha-ja delegação do Ministério da
+I - Colher as amostras necessárias às análises, fiscal, ou de controle, quando haja delegação do Ministério da
 
 Saúde, lavrando o respectivo termo de apreensão.
 
@@ -699,17 +699,17 @@ III - Verificar a observância das condições de saúde e higiene pessoal exigi
 
 IV - Verificar a procedência e condições dos produtos quando expostos à venda.
 
-V - Interditar, lavrando o respectivo termo, parcial ou totalmente, os estabelecimentos em que se desenvolva atividade de comércio e indústria dos produtos, seja por inobservância da legislação federal pertinente ou por força de evento natu-ral ou sinistro que tenha modificado as condições organoléticas do produto ou as de sua pureza e eficácia.
+V - Interditar, lavrando o respectivo termo, parcial ou totalmente, os estabelecimentos em que se desenvolva atividade de comércio e indústria dos produtos, seja por inobservância da legislação federal pertinente ou por força de evento natural ou sinistro que tenha modificado as condições organoléticas do produto ou as de sua pureza e eficácia.
 
-VI - Proceder a imediata inutilização da unidade do produto cuja alteração ou deterioração seja flagrante, e à apre-ensão e interdição do restante do lote ou partida para análise fiscal.
+VI - Proceder a imediata inutilização da unidade do produto cuja alteração ou deterioração seja flagrante, e à apreensão e interdição do restante do lote ou partida para análise fiscal.
 
 VII - Lavrar auto de infração para início do processo administrativo.
 
-**Parágrafo único** - O processo administrativo, a ser instaurado pela autoridade competente estadual, obedece-rá ao rito estabelecido na legislação federal respectiva.
+**Parágrafo único** - O processo administrativo, a ser instaurado pela autoridade competente estadual, obedecerá ao rito estabelecido na legislação federal respectiva.
 
 **Art. 137** - Será executada, rotineiramente, pelo laboratório oficial competente do Estado, a análise fiscal dos produtos de que trata este Capítulo, quando da sua entrega ao consumo, transportados nas estradas e vias fluviais ou lacustres, ou industrializados no território do Estado do Amazonas.
 
-**Parágrafo único** - A competência prevista neste artigo compreende, também, a fiscalização dos estabelecimen-tos, instalações e equipamentos de indústrias e do comércio.
+**Parágrafo único** - A competência prevista neste artigo compreende, também, a fiscalização dos estabelecimentos, instalações e equipamentos de indústrias e do comércio.
 
 **Art. 138** - Os métodos e normas estabelecidos pelo Ministério da Saúde serão observados pelo Estado para efeito da realização da análise fiscal.
 
@@ -729,15 +729,15 @@ estabelecimento, devendo possuir instalações e equipamentos adequados.
 
 **Art. 144** - Será obrigatória a existência nas farmácias e drogarias de um exemplar, atualizado, da Farrnacopéia Brasileira.
 
-**Art. 145** - É permitido às farmácias e drogarias exercer o comércio de determinados correlatos, tais como: aparelhos e acessórios usados para fins terapêuticos ou de correção estética; produtos utilizados para fins diagnósticos e analíticos; produtos de higiene pessoal ou do ambiente; cosméticos e perfumes; produtos dietéticos; produtos óticos, de acústica médica, odontológicos, veterinários e outros, desde que observada a legislação federal específica e a supletiva estadu-al pertinente.
+**Art. 145** - É permitido às farmácias e drogarias exercer o comércio de determinados correlatos, tais como: aparelhos e acessórios usados para fins terapêuticos ou de correção estética; produtos utilizados para fins diagnósticos e analíticos; produtos de higiene pessoal ou do ambiente; cosméticos e perfumes; produtos dietéticos; produtos óticos, de acústica médica, odontológicos, veterinários e outros, desde que observada a legislação federal específica e a supletiva estadual pertinente.
 
 **§ 1º** - Para os fins deste artigo as farmácias e drogarias deverão manter seções separadas de acordo com a natureza dos correlatos e a juízo da autoridade sanitária competente.
 
-**§ 2º** - É vedada a aplicação nos próprios esta-belecimentos de qualquer tipo de aparelhos mencionados neste artigo.
+**§ 2º** - É vedada a aplicação nos próprios estabelecimentos de qualquer tipo de aparelhos mencionados neste artigo.
 
 **Art. 146** - As ervanarias somente poderão efetuar a dispensação de plantas e ervas medicinais, excluídas as entorpecentes.
 
-**§ 1º** - Os estabelecimentos a que se refere este artigo, somente poderão funcionar, após obterem licença do órgão sanitário competente, e sob a responsabilidade de téc-nico legalmente habilitado.
+**§ 1º** - Os estabelecimentos a que se refere este artigo, somente poderão funcionar, após obterem licença do órgão sanitário competente, e sob a responsabilidade de técnico legalmente habilitado.
 
 **§ 2º** - É proibido às ervanarias negociar com objetos de cera, colares, fetiches e outros que se relacionem com práticas de fetichismo e curandeirismo.
 
@@ -747,17 +747,17 @@ estabelecimento, devendo possuir instalações e equipamentos adequados.
 
 **Art. 147** - Nas zonas com características subur-banas ou rurais onde, em um raio de mais de seis quilômetros não houver farmácia ou drogaria licenciada, poderá, a juízo da autoridade sanitária competente, ser concedida licença, a
 
-título precário, para instalação de posto de medicamentos, sob a responsabilidade de pessoa idônea, com capacidade necessária para proceder a dispensação dos produtos farmacêuticos, atestada por dois farmacêuticos inscritos no Conselho Regional de Farmácia do Es-tado do Amazonas.
+título precário, para instalação de posto de medicamentos, sob a responsabilidade de pessoa idônea, com capacidade necessária para proceder a dispensação dos produtos farmacêuticos, atestada por dois farmacêuticos inscritos no Conselho Regional de Farmácia do Estado do Amazonas.
 
 **Parágrafo único** - A licença não será renovada desde que se instale, legalmente, farmácia ou drogaria dentro da área mencionada neste artigo.
 
-**Art. 148** - Poderão ser licenciadas, a títu-lo precário, pela autoridade sanitária competente, unidades volantes para o atendimento de regiões onde, num raio de três quilômetros, não houver farmácia, drogaria ou posto de medicamentos.
+**Art. 148** - Poderão ser licenciadas, a título precário, pela autoridade sanitária competente, unidades volantes para o atendimento de regiões onde, num raio de três quilômetros, não houver farmácia, drogaria ou posto de medicamentos.
 
-**§ 1º** - A permissão concedida pelo órgão sa-nitário competente fixará a região a ser percorrida pela unidade volante.
+**§ 1º** - A permissão concedida pelo órgão sanitário competente fixará a região a ser percorrida pela unidade volante.
 
 **§ 2º** - A licença será cancelada para as re-giões onde se instalarem legalmente farmácia, drogaria ou posto de
 
-medi-camentos.
+medicamentos.
 
 **Art. 149** - As unidades volantes, a juízo da autoridade sanitária competente, poderão funcionar sob a responsabilidade de pessoa idônea, com a capacidade necessária para proceder à dispensação de produtos farmacêuticos, inscritos no Conselho Regional de Farmácia do Estado do Amazonas.
 
@@ -767,21 +767,21 @@ CAPITULO VI DAS EMPRESAS APLICADORAS DE SANEANTES
 
 **Art. 151** - As empresas aplicadoras de saneantes domissanitários somente poderão funcionar no Estado, depois de licenciadas, e tendo em sua direção técnica um responsável legalmente habilitado, com termo de responsabilidade assinado perante a autoridade sanitária competente.
 
-**Parágrafo único** - A licença de que trata este artigo será válida para o ano em que for concedida e deve-rá ser renovada até 31 de março de cada ano.
+**Parágrafo único** - A licença de que trata este artigo será válida para o ano em que for concedida e deverá ser renovada até 31 de março de cada ano.
 
-**Art. 152** - As empresas a que se refere o artigo anterior deverão possuir equipamentos e instalações adequados e somente poderão utilizar produtos devidamente registrados pe-lo Ministério da Saúde, segundo as instruções aprovadas e cons-tantes das embalagens dos produtos.
+**Art. 152** - As empresas a que se refere o artigo anterior deverão possuir equipamentos e instalações adequados e somente poderão utilizar produtos devidamente registrados pe-lo Ministério da Saúde, segundo as instruções aprovadas e constantes das embalagens dos produtos.
 
 **Parágrafo único** - Após a aplicação do produto a empresa fica obrigada a fornecer certificado visado pela autoridade sanitária, assinado pelo responsável técnico, do qual conste a composição qualitativa do produto ou associação usada as proporções e a quantidade total empregada por área, bem como as instruções para a prevenção ou primeiros socorros no caso de acidente.
 
 CAPITULO VII Dos Laboratórios de Análises Clinicas ou De Patologia Clinica, de Hematologia, de Anatomia Patológica, de Citologia, de Líquido Cefalo-Raquidiano, de Radiosotopologia, Radiologia e Congêneres
 
-**Art. 153** Os laboratórios de análises clínicas ou de patologia clínica, de hematologia clínica, de anatomia patológica, de citologia, de líquido céfalo-raquidiano, de radiosotopologia "in vitro" e "in vivo", radiologia e congêneres, somente poderão funcionar no Estado, depois de licenciados, com suas especializações definidas, sob a responsabilida-de de profissionais legalmente habilitados para cada área de serviços, com termo de responsabilidade assinado perante a autoridade sanitária competente, e com pessoal técnico habili-tado.
+**Art. 153** Os laboratórios de análises clínicas ou de patologia clínica, de hematologia clínica, de anatomia patológica, de citologia, de líquido céfalo-raquidiano, de radiosotopologia "in vitro" e "in vivo", radiologia e congêneres, somente poderão funcionar no Estado, depois de licenciados, com suas especializações definidas, sob a responsabilidade de profissionais legalmente habilitados para cada área de serviços, com termo de responsabilidade assinado perante a autoridade sanitária competente, e com pessoal técnico habilitado.
 
-**§ 1º** - A presença do responsável técnico ou do seu substituto, será obrigatória durante todo o horário de funcio-namento.
+**§ 1º** - A presença do responsável técnico ou do seu substituto, será obrigatória durante todo o horário de funcionamento.
 
 **§ 2º** - Os estabelecimentos a que se refere este artigo poderão funcionar com mais de uma especialização, desde
 
-que conte com pessoal legalmente habili-tado para cada uma delas, disponha de equipamentos apropriados e mantenha controles e desempenhos compatíveis com as suas finalidades institucionais.
+que conte com pessoal legalmente habilitado para cada uma delas, disponha de equipamentos apropriados e mantenha controles e desempenhos compatíveis com as suas finalidades institucionais.
 
 **Art. 154** - Os laboratórios congêneres satis-farão os requisitos mínimos quanto aos equipamentos, controle e desempenho, de acordo com as exigências para os laboratórios referidos no "caput" do artigo anterior, a critério da autoridade competente.
 
@@ -793,13 +793,13 @@ que conte com pessoal legalmente habili-tado para cada uma delas, disponha de eq
 
 **Parágrafo único** - Para os fins deste artigo, entende-se por atividades hemoterápicas a obtenção, coleta, controle, armazenamento, seleção e aplicação de sangue em transfu-são, fornecimento, preparação ou seleção de derivados de sangue não industrializados.
 
-**Art. 157** - Os estabelecimentos a que se refere o artigo 156 deverão possuir instalações, equipamentos e recur-sos humanos adequados às suas finalidades institucionais, observando as normas e os padrões estabelecidos pelos órgãos competentes.
+**Art. 157** - Os estabelecimentos a que se refere o artigo 156 deverão possuir instalações, equipamentos e recursos humanos adequados às suas finalidades institucionais, observando as normas e os padrões estabelecidos pelos órgãos competentes.
 
 CAPITULO IX Dos Estabelecimentos de Assistência Odontológica
 
-**Art. 158** - Os estabelecimentos de assistência odontológica, tais como: clínicas dentárias; clínicas dentárias especializadas e policlínicas dentárias, populares; pronto-socorros-odontológicos; institutos-odontológicos e congêneres, so-mente poderão funcionar depois de licenciados, sob a responsa-bilidade de cirurgião-dentista, legalmente habilitado, com termo de responsabilidade assinado perante a autoridade sanitária competente, além de contarem com pessoal técnico, também habilitado.
+**Art. 158** - Os estabelecimentos de assistência odontológica, tais como: clínicas dentárias; clínicas dentárias especializadas e policlínicas dentárias, populares; pronto-socorros-odontológicos; institutos-odontológicos e congêneres, somente poderão funcionar depois de licenciados, sob a responsabilidade de cirurgião-dentista, legalmente habilitado, com termo de responsabilidade assinado perante a autoridade sanitária competente, além de contarem com pessoal técnico, também habilitado.
 
-**Parágrafo único** - É obrigatória a presença do profissional responsável ou de seu substituto legalmente habi-litado, durante todo o horário de funcionamento do estabeleci-mento.
+**Parágrafo único** - É obrigatória a presença do profissional responsável ou de seu substituto legalmente habilitado, durante todo o horário de funcionamento do estabelecimento.
 
 **Art. 159** - Os estabelecimentos de que trata este Capítulo deverão ser providos de instalações e aparelhagem adequadas, mantidos em perfeitas condições de higiene, e adotadas em relação àqueles últimos, especialmente os de raios-x, todas as normas de operação e segurança aprovadas pelos órgãos competentes.
 
@@ -809,25 +809,25 @@ CAPITULO X Dos Laboratórios e Oficinas De Prótese Odontológica
 
 **Art. 161** - Os laboratórios e oficinas de prótese odontológica somente poderão funcionar depois de licenciados, sob a responsabilidade de profissional habilitado, com termo de responsabilidade assinado perante o órgão sanitário competente.
 
-**Parágrafo único** - É obrigatória a presença do profissional responsável ou de seu substituto legalmente habilitado, durante todo o horário de funcionamento do estabelecimen-to.
+**Parágrafo único** - É obrigatória a presença do profissional responsável ou de seu substituto legalmente habilitado, durante todo o horário de funcionamento do estabelecimento.
 
 **Art. 162** - Os estabelecimentos de que trata este Capítulo deverão ser providos de instalações e aparelhagem adequadas e mantidas em perfeitas condições de higiene.
 
 **Art. 163** - É vedado aos profissionais dos laboratórios e oficinas de prótese odontológica provarem ou aplicarem diretamente quaisquer dos aparelhos ou peças por eles produzidos.
 
-**Art. 164** - Os estabelecimentos a que se referem os artigos anteriores deste Capítulo deverão possuir livro próprio ao registro de todas as operações por eles realizadas, con-tendo, obrigatoriamente, todas as informações exigidas pelas au-toridades sanitárias.
+**Art. 164** - Os estabelecimentos a que se referem os artigos anteriores deste Capítulo deverão possuir livro próprio ao registro de todas as operações por eles realizadas, con-tendo, obrigatoriamente, todas as informações exigidas pelas autoridades sanitárias.
 
-**Art. 165** - A mudança de local dependerá de no-va licença prévia do órgão sanitário competente,observadas as mesmas condições exigidas para o ato anterior.
+**Art. 165** - A mudança de local dependerá de nova licença prévia do órgão sanitário competente,observadas as mesmas condições exigidas para o ato anterior.
 
 #### CAPÍTULO XI Dos Institutos ou Clinicas de Fisioterapia
 
-**Art. 166** - Os institutos ou clínicas de fisioterapia, assim entendidos os estabelecimentos nos quais são utilizados agentes físicos com finalidade terapêutica, mediante prescrição do médico, somente poderão funcionar após licenciados, sob a direção e responsabilidade de profissional habilita-do, com termo de responsabilidade assinado perante o órgão sanitário competente, devendo o tratamento prescrito ser executado por pessoal técnico, legalmente habilitado.
+**Art. 166** - Os institutos ou clínicas de fisioterapia, assim entendidos os estabelecimentos nos quais são utilizados agentes físicos com finalidade terapêutica, mediante prescrição do médico, somente poderão funcionar após licenciados, sob a direção e responsabilidade de profissional habilitado, com termo de responsabilidade assinado perante o órgão sanitário competente, devendo o tratamento prescrito ser executado por pessoal técnico, legalmente habilitado.
 
-**Art. 167** - É expressamente proibido o uso da expressão "Fisioterapia" na denominação de qualquer estabeleci-mento que não satisfaça as condições do artigo anterior.
+**Art. 167** - É expressamente proibido o uso da expressão "Fisioterapia" na denominação de qualquer estabelecimento que não satisfaça as condições do artigo anterior.
 
 **Art. 168** - Os estabelecimentos de que trata este Capítulo deverão ser providos de instalações e aparelhagem adequadas, mantidas em perfeita condições de higiene, e adota-dos em relação àquela última, todas as normas de operação e segurança aprovadas pelos órgãos competentes.
 
-**Art. 169** - Os institutos e clínicas de fi-sioterapia deverão possuir livro próprio ao registro de seus atendimentos, conforme as normas estabelecidas pelos órgão sa-nitários competentes.
+**Art. 169** - Os institutos e clínicas de fisioterapia deverão possuir livro próprio ao registro de seus atendimentos, conforme as normas estabelecidas pelos órgão sanitários competentes.
 
 **Art. 170** - A mudança de local dependerá de nova licença prévia, observadas as mesmas condições exigidas para o ato anterior.
 
@@ -837,21 +837,21 @@ completo do profissional, sua habilitação e número de inscrição no respecti
 
 CAPITULO XII Dos Institutos e Clinicas de Beleza Sob Responsabilidade Medica
 
-**Art. 172** - Os institutos e as clínicas de beleza, sob responsabilidade médica, são estabelecimentos que se destinam exclusivamente a tratamento com a finalidade estética, envolvendo atividades que só podem ser exercidas por profissio-nal habilitado.
+**Art. 172** - Os institutos e as clínicas de beleza, sob responsabilidade médica, são estabelecimentos que se destinam exclusivamente a tratamento com a finalidade estética, envolvendo atividades que só podem ser exercidas por profissional habilitado.
 
 **Art. 173** - É obrigatória a presença do médico responsável, legalmente habilitado, ou de seu substituo legal, com termo de responsabilidade assinado perante o órgão sanitário competente, durante todo o horário de funcionamento do estabelecimento.
 
 **Art. 174** - Os estabelecimentos de que trata este Capítulo deverão possuir instalações e aparelhagem adequadas, observando as normas sobre operação e segurança dos mesmos, e apresentarem perfeitas condições de higiene.
 
-**Art. 175** - A mudança de local dependerá de licença prévia do órgão sanitário competente, satisfeitas as mes-mas condições exigidas para o ato anterior.
+**Art. 175** - A mudança de local dependerá de licença prévia do órgão sanitário competente, satisfeitas as mesmas condições exigidas para o ato anterior.
 
 **Art. 176** - Em todas as placas indicativas, anúncios ou formas de propaganda dos institutos ou clínicas de beleza, deverá ser mencionada, em destaque, a expressão "SOB RESPONSABILIDADE MÉDICA", seguida do nome do médico responsável e do seu número de registro no Conselho Regional de Medicina.
 
 CAPITULO XIII Dos Estabelecimentos de Saúde
 
-**Art. 177** - Os hospitais, casas de saúde, maternidades, clínicas médicas e outros estabelecimentos de saúde congêneres que prestem serviços de saúde em regime de inter-nação ou ambulatorial, somente poderão funcionar depois de li-cenciados, sob a direção e responsabilidade de profissional ha-bilitado na forma da lei, com termo de responsabilidade assina-do perante o órgão sanitário competente.
+**Art. 177** - Os hospitais, casas de saúde, maternidades, clínicas médicas e outros estabelecimentos de saúde congêneres que prestem serviços de saúde em regime de inter-nação ou ambulatorial, somente poderão funcionar depois de licenciados, sob a direção e responsabilidade de profissional habilitado na forma da lei, com termo de responsabilidade assinado perante o órgão sanitário competente.
 
-**Art. 178** - Para fins de licenciamento e fun-cionamento as unidades de saúde de que trata o artigo anterior deverão preencher os requisitos e condições, normas e padrões aprovados pelo Ministério da Saúde e, supletivamente, pela Secretaria de Saúde.
+**Art. 178** - Para fins de licenciamento e funcionamento as unidades de saúde de que trata o artigo anterior deverão preencher os requisitos e condições, normas e padrões aprovados pelo Ministério da Saúde e, supletivamente, pela Secretaria de Saúde.
 
 CAPITULO XIV Dos Estabelecimentos Industriais, Comerciais e de Ensino
 
@@ -859,7 +859,7 @@ CAPITULO XIV Dos Estabelecimentos Industriais, Comerciais e de Ensino
 
 **Art. 180** - Para fins de licenciamento e funcionamento os estabelecimentos a que se refere o artigo anterior deverão preencher os requisitos e condições, normas e padrões aprovados pelos órgãos federais competentes e pela
 
-Secretaria de Saúde em caráter supletivo, abrangendo aspectos de saúde, higie-ne e segurança do trabalho.
+Secretaria de Saúde em caráter supletivo, abrangendo aspectos de saúde, higiene e segurança do trabalho.
 
 CAPITULO XV Das Casas de Artigos Cirúrgicos, Ortopédicos, Fisioterápicos e Odontológicos
 
@@ -867,7 +867,7 @@ CAPITULO XV Das Casas de Artigos Cirúrgicos, Ortopédicos, Fisioterápicos e Od
 
 **Art. 182** - Os estabelecimentos de que trata este Capítulo deverão possuir instalações adequadas, a critério da autoridade sanitária competente, e serem mantidos em perfeitas condições de higiene.
 
-**Art. 183** - A mudança de local dependerá de li-cença prévia do órgão sanitário competente, satisfeitas para es-se fim as mesmas condições exigidas para o ato anterior.
+**Art. 183** - A mudança de local dependerá de licença prévia do órgão sanitário competente, satisfeitas para es-se fim as mesmas condições exigidas para o ato anterior.
 
 CAPITULO XVI Dos Bancos de Olhos
 
@@ -875,7 +875,7 @@ CAPITULO XVI Dos Bancos de Olhos
 
 **Art. 185** - Os estabelecimentos de que trata este artigo contarão com a presença obrigatória do médico responsável ou do seu substituto igualmente habilitado, durante todo o horário de funcionamento.
 
-**Art. 186** - Os Bancos de Olhos serão consti-tuídos, exclusivamente, sob a forma de sociedades civis filantrópicas ou públicas, competindo-lhes:
+**Art. 186** - Os Bancos de Olhos serão constituídos, exclusivamente, sob a forma de sociedades civis filantrópicas ou públicas, competindo-lhes:
 
 I - Realizar a necessária divulgação e promoção para obter doadores de olhos.
 
@@ -885,9 +885,9 @@ III - Preservar os olhos doados.
 
 IV - Ceder os olhos doados para transplantes ou pesquisas.
 
-**§ 1º** - Nas localidades onde não houver Bancos de Olhos, as funções a que se re-ferem os itens I, II e III, deste artigo, poderão ser desempenhadas por médicos locais, legalmente habili-tados, com autorização expressa, orientação e responsabilidade dos Bancos de Olhos mais próximos, para os quais serão remetidos os olhos removidos.
+**§ 1º** - Nas localidades onde não houver Bancos de Olhos, as funções a que se re-ferem os itens I, II e III, deste artigo, poderão ser desempenhadas por médicos locais, legalmente habilitados, com autorização expressa, orientação e responsabilidade dos Bancos de Olhos mais próximos, para os quais serão remetidos os olhos removidos.
 
-**§ 2º** - A autorização para o funcionamento dos Bancos de Olhos será solicitada à autoridade competente, pelo médico respon-sável, em requerimento acompanhado do Estatuto ou Regimento da entidade.
+**§ 2º** - A autorização para o funcionamento dos Bancos de Olhos será solicitada à autoridade competente, pelo médico responsável, em requerimento acompanhado do Estatuto ou Regimento da entidade.
 
 **Art. 187** - Os Bancos de Olhos deverão estar providos e preparados 24 horas por dia, com os meios necessários, unidade para a extração dos órgãos doados e o seu transporte pa-ra o Banco, devendo dispor ainda de recursos humanos qualificados e dos equipamentos, instalações e aparelhagem exigidos pe-los órgãos sanitários competentes.
 
@@ -895,17 +895,17 @@ IV - Ceder os olhos doados para transplantes ou pesquisas.
 
 legalmente habilitados e qualificados, obedecida ordem cronológica dos pedidos.
 
-**Art. 189** - A mudança de local dependerá de li-cença prévia do órgão sanitário competente, satisfeitas todas as exigências formuladas para o ato anterior.
+**Art. 189** - A mudança de local dependerá de licença prévia do órgão sanitário competente, satisfeitas todas as exigências formuladas para o ato anterior.
 
 #### CAPÍTULO XVII Dos Bancos de Leite Humano
 
 **Art. 190** - Os Bancos de Leite Humano são estabelecimentos de tipo ambulatorial, independentes, e que se destinam à coleta e distribuição do leite humano.
 
-**Art. 191** - Os estabelecimentos a que se refere o artigo anterior somente poderão funcionar após obterem li-cença do órgão de vigilância sanitária competente, devendo contar com a direção técnica de médico ou enfermeiro, habilitados, os quais firmarão termo perante a autoridade competente.
+**Art. 191** - Os estabelecimentos a que se refere o artigo anterior somente poderão funcionar após obterem licença do órgão de vigilância sanitária competente, devendo contar com a direção técnica de médico ou enfermeiro, habilitados, os quais firmarão termo perante a autoridade competente.
 
-**Art. 192** - Os estabelecimentos deverão ser providos de instalações e equipamentos adequados, recursos hu-manos qualificados e apresentarem perfeitas condições de higie-ne, inclusive para os casos de coleta domiciliar.
+**Art. 192** - Os estabelecimentos deverão ser providos de instalações e equipamentos adequados, recursos humanos qualificados e apresentarem perfeitas condições de higiene, inclusive para os casos de coleta domiciliar.
 
-**Art. 193** As nutrizes admitidas à doação de-verão ser submetidas a exames clínicos gerais periódicos.
+**Art. 193** As nutrizes admitidas à doação deverão ser submetidas a exames clínicos gerais periódicos.
 
 **Art. 194** - A mudança de local dependerá de prévia licença do órgão sanitário competente e.do cumprimento das mesmas exigências formuladas para o ato anterior.
 
@@ -913,7 +913,7 @@ legalmente habilitados e qualificados, obedecida ordem cronológica dos pedidos.
 
 CAPITULO XVIII Dos Estabelecimentos que Industrializem ou Comercializem Lentes Oftalmológicas
 
-**Art. 196** - Os estabelecimentos que industria-lizem ou comercializem lentes oftalmológicas somente poderão funcionar, depois de devidamente licenciados e sob a responsa-bilidade de um ótico, legalmente habilitado e especializado, quando se tratar de lentes de contato.
+**Art. 196** - Os estabelecimentos que industria-lizem ou comercializem lentes oftalmológicas somente poderão funcionar, depois de devidamente licenciados e sob a responsabilidade de um ótico, legalmente habilitado e especializado, quando se tratar de lentes de contato.
 
 **Art. 197** - Os estabelecimentos a que se refere este Capítulo deverão contar durante todo o horário do funcionamento com a presença do responsável técnico ou de seu substituto legal.
 
@@ -923,15 +923,15 @@ CAPITULO XVIII Dos Estabelecimentos que Industrializem ou Comercializem Lentes O
 
 #### CAPÍTULO XIX Dos Estabelecimentos de Industrialização E Comercialização de Produtos Químicos Utilizados Em Atividades Agrícolas
 
-**Art. 200** - Todo estabelecimento de industrialização e comercialização de produtos químicos, destinados às atividades agrícolas, dependerá, para o seu funcionamento no Estado do Amazonas, de licença do órgão de vigilância sanitária competente da Secretaria de Saúde e de responsabilidade técni-ca de profissional habilitado na forma da lei, sujeitando-se ainda à fiscalização específica daquele mesmo órgão.
+**Art. 200** - Todo estabelecimento de industrialização e comercialização de produtos químicos, destinados às atividades agrícolas, dependerá, para o seu funcionamento no Estado do Amazonas, de licença do órgão de vigilância sanitária competente da Secretaria de Saúde e de responsabilidade técnica de profissional habilitado na forma da lei, sujeitando-se ainda à fiscalização específica daquele mesmo órgão.
 
 TITULO IX Da Fiscalização Sanitária das Condições de Exercício de Profissões e Ocupações, Técnicas E Auxiliares, Relacionadas Diretamente com a Saúde
 
 **Art. 201** - As autoridades sanitárias do órgão de fiscalização da Secretaria de Saúde exercerão vigilância sobre as condições de exercício de profissões e ocupações, técnicas e auxiliares, relacionadas diretamente com a saúde.
 
-**Art. 202** - Para o cumprimento do disposto no ar-tigo anterior as autoridades sanitárias verificarão, nas suas visitas e inspeções, os seguintes aspectos:
+**Art. 202** - Para o cumprimento do disposto no artigo anterior as autoridades sanitárias verificarão, nas suas visitas e inspeções, os seguintes aspectos:
 
-I - Capacidade legal do agente, através do exame dos documentos de habilitação ine-rentes ao âmbito profissional ou ocupacional, compreendendo formalidades in-trínsecas e extrínsecas do diploma ou certificado respectivo, tais como: re-gistro, expedição do ato habilitador pe-los estabelecimentos de ensino que funcionem oficialmente de acordo com as normas legais e regulamentares vigentes no País, e inscrição dos seus titulares, quando for o caso, nos Conselhos Regionais pertinentes, ou em outros órgãos competentes previstos na legislação federal básica de ensino.
+I - Capacidade legal do agente, através do exame dos documentos de habilitação inerentes ao âmbito profissional ou ocupacional, compreendendo formalidades in-trínsecas e extrínsecas do diploma ou certificado respectivo, tais como: re-gistro, expedição do ato habilitador pe-los estabelecimentos de ensino que funcionem oficialmente de acordo com as normas legais e regulamentares vigentes no País, e inscrição dos seus titulares, quando for o caso, nos Conselhos Regionais pertinentes, ou em outros órgãos competentes previstos na legislação federal básica de ensino.
 
 II - Adequação das condições do ambiente, onde esteja sendo desenvolvida a atividade profissional, para prática das ações que visem à promoção, pro-teção e recuperação da saúde.
 
@@ -939,9 +939,9 @@ III - Existência de instalações, equipamentos e aparelhagem indispensáveis e
 
 IV - Meios de proteção capazes de evitar efeitos nocivos à saúde dos agentes, clientes, pacientes, e dos circunstantes.
 
-V - Métodos ou processos de tratamento dos pacientes, de acordo com cri-térios científicos e não vedados por lei, e técnicas de utilização dos equipamentos.
+V - Métodos ou processos de tratamento dos pacientes, de acordo com critérios científicos e não vedados por lei, e técnicas de utilização dos equipamentos.
 
-**Art. 203** - As autoridades sanitárias competen-tes deverão abster-se de outras exigências que impliquem na re-petição, ainda que para efeito de controle, de procedimentos não especificados neste Título ou que se constituam em atribuições privativas de outros órgãos públicos.
+**Art. 203** - As autoridades sanitárias competentes deverão abster-se de outras exigências que impliquem na re-petição, ainda que para efeito de controle, de procedimentos não especificados neste Título ou que se constituam em atribuições privativas de outros órgãos públicos.
 
 TITULO X Das Atividades Técnicas de Apoio
 
@@ -949,13 +949,13 @@ TITULO X Das Atividades Técnicas de Apoio
 
 Do Sistema de Estatísticas Vitais para Saúde
 
-**Art. 204** - Deverão ser elaboradas de modo sistemático e obrigatório, estatísticas de interesse para a saúde com base na coleta, apuração, análise e avaliação dos dados vitais, demográficos, de morbidade, assistenciais e de prestação de serviços de saúde às pessoas, de indicadores sócio-econômicos, bem como daqueles concernentes aos recursos humanos, ma-teriais e financeiros, de modo a servirem de instrumento para inferir e diagnosticar o comportamento futuro de certos fenômenos, e direcionar os programas de saúde no Estado e permitir o planejamento das ações necessárias.
+**Art. 204** - Deverão ser elaboradas de modo sistemático e obrigatório, estatísticas de interesse para a saúde com base na coleta, apuração, análise e avaliação dos dados vitais, demográficos, de morbidade, assistenciais e de prestação de serviços de saúde às pessoas, de indicadores sócio-econômicos, bem como daqueles concernentes aos recursos humanos, materiais e financeiros, de modo a servirem de instrumento para inferir e diagnosticar o comportamento futuro de certos fenômenos, e direcionar os programas de saúde no Estado e permitir o planejamento das ações necessárias.
 
-**Art. 205** - Os órgãos competentes do Estado fornecerão com presteza e exatidão todos os dados e informações sobre saúde que lhes forem solicitados pelas repartições fede-rais.
+**Art. 205** - Os órgãos competentes do Estado fornecerão com presteza e exatidão todos os dados e informações sobre saúde que lhes forem solicitados pelas repartições federais.
 
-**Art. 206** - Os hospitais, casas de saúde, e demais instituições congêneres, ficam obrigados a remeter à Secretaria de Saúde Pública os dados e as informações necessá-rias à elaboração de estatísticas de acordo com o determinado pelo órgão competente.
+**Art. 206** - Os hospitais, casas de saúde, e demais instituições congêneres, ficam obrigados a remeter à Secretaria de Saúde Pública os dados e as informações necessárias à elaboração de estatísticas de acordo com o determinado pelo órgão competente.
 
-**Art. 207** - Os Cartórios de Registro Civil fi-cam obrigados a remeter à Secretaria de Saúde Pública, nos prazos por ela determinados, cópia das declarações de óbitos e de nascidos vivos ocorridos no Estado do Amazonas.
+**Art. 207** - Os Cartórios de Registro Civil ficam obrigados a remeter à Secretaria de Saúde Pública, nos prazos por ela determinados, cópia das declarações de óbitos e de nascidos vivos ocorridos no Estado do Amazonas.
 
 CAPITULO II Dos Laboratórios de Saúde Pública
 
@@ -969,13 +969,13 @@ a) proceder a inquéritos e levantamentos em trabalhos de campo em apoio às aç
 
 b) executar investigações de interesse epidemiológico;
 
-c) realizar exames para o diagnósti-co de doenças transmissíveis;
+c) realizar exames para o diagnóstico de doenças transmissíveis;
 
 d) realizar exames para o controle sanitário da água, de iodetação do sal, dos alimentos, medicamentos e outros.
 
 CAPITULO III Das Pesquisas e Investigação
 
-**Art. 209** - O Estado estimulará o desenvolvimento de pesquisas científicas fundamentais e aplicadas, objetivando, prioritariamente, o estudo e a solução dos problemas de saúde pública, inclusive sobre o meio ambiente, ai compreendi-das as interrelações da fauna e da flora, que de algum modo possam produzir agravos à saúde.
+**Art. 209** - O Estado estimulará o desenvolvimento de pesquisas científicas fundamentais e aplicadas, objetivando, prioritariamente, o estudo e a solução dos problemas de saúde pública, inclusive sobre o meio ambiente, ai compreendidas as interrelações da fauna e da flora, que de algum modo possam produzir agravos à saúde.
 
 #### CAPÍTULO IV
 
@@ -983,15 +983,15 @@ Dos Recursos Humanos
 
 **Art. 210** - O Estado desenvolverá planos e programas de capacitação de recursos humanos, a diversos níveis, visando aumentar a eficiência e eficácia das atividades próprias do Setor Saúde.
 
-**Parágrafo único** - Para efeito do dispos-to neste artigo, o Estado dará ênfase à formação e aperfeiçoa-mento de profissionais da área de saúde pública.
+**Parágrafo único** - Para efeito do disposto neste artigo, o Estado dará ênfase à formação e aperfeiçoamento de profissionais da área de saúde pública.
 
 ### TÍTULO XI Das Infrações à Legislação Sanitária Estadual e Respectivas Sanções
 
 #### CAPÍTULO I Das Infrações e Penalidades
 
-**Art. 211** - As infrações à legislação sanitá-ria estadual, são as configuradas na presente Lei.
+**Art. 211** - As infrações à legislação sanitária estadual, são as configuradas na presente Lei.
 
-**Art. 212** - Sem prejuízo das sanções de natu-reza civil ou penal cabíveis, as infrações sanitárias serão punidas, isoladas ou cumulativamente, com as seguintes penalidades:
+**Art. 212** - Sem prejuízo das sanções de natureza civil ou penal cabíveis, as infrações sanitárias serão punidas, isoladas ou cumulativamente, com as seguintes penalidades:
 
 I - Advertência por escrito
 
@@ -1057,7 +1057,7 @@ V - Ser o infrator primário, e a falta cometida de natureza leve.
 
 I - Ser o infrator reincidente.
 
-II - Ter o infrator cometido a infração para obter vantagem pecuniária decorrente do consumo pelo público do produto elabora-do em contrário ao disposto na legislação sanitária.
+II - Ter o infrator cometido a infração para obter vantagem pecuniária decorrente do consumo pelo público do produto elaborado em contrário ao disposto na legislação sanitária.
 
 III - O infrator coagir outrem para a execução material da infração.
 
@@ -1067,77 +1067,77 @@ V - Se, tendo conhecimento do ato lesivo à saúde pública o infrator deixar de
 
 VI - Ter o infrator agido com dolo, ainda que eventual, fraude ou má-fé.
 
-**Parágrafo único** - A reincidência específica torna o infrator passível de enquadramento na penalidade máxi-ma e caracteriza a infração como gravíssima.
+**Parágrafo único** - A reincidência específica torna o infrator passível de enquadramento na penalidade máxima e caracteriza a infração como gravíssima.
 
 **Art. 219** - Havendo concurso de circunstâncias atenuantes e agravantes, a pena será cominada em razão das que sejam pendentes.
 
 **Art. 220** - São infrações sanitárias:
 
-I - Construir, instalar ou fazer funcionar, em qualquer parte do território do Estado, estabelecimentos submetidos ao regime desta Lei, sem licença do órgão sanitário competente, ou contrariando as normas legais e regulamentares pertinentes. Pena - Advertência, interdição do esta-belecimento, cassação da licença, e/ou multa.
+I - Construir, instalar ou fazer funcionar, em qualquer parte do território do Estado, estabelecimentos submetidos ao regime desta Lei, sem licença do órgão sanitário competente, ou contrariando as normas legais e regulamentares pertinentes. Pena - Advertência, interdição do estabelecimento, cassação da licença, e/ou multa.
 
-II - Exercer com inobservância das normas legais, regulamentares e técnicas, perti-nentes, profissões ou ocupações, técni-cas e auxiliares, relacionadas com a promoção, proteção ou recuperação da saúde. Pena - Advertência e/ou multa.
+II - Exercer com inobservância das normas legais, regulamentares e técnicas, pertinentes, profissões ou ocupações, técnicas e auxiliares, relacionadas com a promoção, proteção ou recuperação da saúde. Pena - Advertência e/ou multa.
 
-III - Praticar atos de comércio e indústria , ou assemelhados, compreendendo substân-cias, produtos e artigos de interesse para a saúde pública individual ou cole-tiva, sem a necessária licença ou autorizações do órgão sanitário competente ou contrariando o disposto nesta Lei e nas demais normas legais e regulamentares pertinentes. Pena - Advertência, interdição do estabelecimento, cassação da licença e/ou mul-ta.
+III - Praticar atos de comércio e indústria , ou assemelhados, compreendendo substâncias, produtos e artigos de interesse para a saúde pública individual ou coletiva, sem a necessária licença ou autorizações do órgão sanitário competente ou contrariando o disposto nesta Lei e nas demais normas legais e regulamentares pertinentes. Pena - Advertência, interdição do estabelecimento, cassação da licença e/ou multa.
 
-IV - Impedir ou dificultar a aplicação de medidas sanitárias relativas a doenças transmissíveis e ao sacrifício de ani-mais domésticos considerados nocivos pelas autoridades sanitárias. Pena - Advertência, e/ou multa.
+IV - Impedir ou dificultar a aplicação de medidas sanitárias relativas a doenças transmissíveis e ao sacrifício de animais domésticos considerados nocivos pelas autoridades sanitárias. Pena - Advertência, e/ou multa.
 
 V - Reter atestado de vacinação obrigatória, deixar de executar, dificultar ou opor-se à execução de medidas sanitárias que visem à prevenção das doenças transmissíveis e sua disseminação, à preservação e à manutenção da saúde. Pena - Advertência, interdição do estabelecimento, cassação da licença e/ou multa.
 
 VI - Deixar, aquele que tiver o dever legal de fazê-lo, de notificar doença ou zoonose transmissível ao homem, de acordo com o disposto nas normas técnicas aprovadas. Pena - Advertência, e/ou multa.
 
-VII - Opor-se à exigência de provas imunológicas ou à sua execução pelas au-toridades sanitárias. Pena - Advertência, e/ou multa.
+VII - Opor-se à exigência de provas imunológicas ou à sua execução pelas autoridades sanitárias. Pena - Advertência, e/ou multa.
 
-VIII - Obstar a ação das autoridades sani-tárias competentes no exercício re-gular de suas funções. Pena - Advertência, interdição do estabelecimento, cassação da licença e/ou multa.
+VIII - Obstar a ação das autoridades sanitárias competentes no exercício re-gular de suas funções. Pena - Advertência, interdição do estabelecimento, cassação da licença e/ou multa.
 
 IX - Aviar receita em desacordo com prescrições do médico e do cirurgião-dentista, ou das normas legais e regulamentares pertinentes. Pena - Advertência, interdição do estabelecimento, cassação da licença e/ou multa.
 
-X - Retirar ou aplicar sangue, proceder a operações de plasmaferese, ou de-senvolver outras atividades hemoterapicas, contrariando normas legais e regulamentares. Pena - Advertência, interdição do estabelecimento e/ou do pro-duto, inutilização do produ-to, cassação da licença e / ou multa.
+X - Retirar ou aplicar sangue, proceder a operações de plasmaferese, ou desenvolver outras atividades hemoterapicas, contrariando normas legais e regulamentares. Pena - Advertência, interdição do estabelecimento e/ou do pro-duto, inutilização do produto, cassação da licença e / ou multa.
 
-XI - Utilizar sangue e seus derivados, placentas, órgãos, glândulas ou hormôni-os, bem como quaisquer partes do cor-po humano, contrariando as disposições legais e regulamentares. Pena - Advertência, interdição ou inutilização do produto, interdi-ção do estabelecimento, cassação da licença e/ou multa.
+XI - Utilizar sangue e seus derivados, placentas, órgãos, glândulas ou hormôni-os, bem como quaisquer partes do corpo humano, contrariando as disposições legais e regulamentares. Pena - Advertência, interdição ou inutilização do produto, interdição do estabelecimento, cassação da licença e/ou multa.
 
-XII - Reaproveitar vasilhames de saneantes, seus congêneres e de outros produtos capazes de produzir danos a saúde, para o envasilhamento de alimentos, bebidas, medicamentos, drogas, insumos farmacêuticos, produtos dietéticos, de higiene, cosméticos e perfumes. Pena - Advertência, apreensão e/ou inutilização do produto, interdição do produto e/ou do esta-belecimento, cassação da licença, e/ou multa.
+XII - Reaproveitar vasilhames de saneantes, seus congêneres e de outros produtos capazes de produzir danos a saúde, para o envasilhamento de alimentos, bebidas, medicamentos, drogas, insumos farmacêuticos, produtos dietéticos, de higiene, cosméticos e perfumes. Pena - Advertência, apreensão e/ou inutilização do produto, interdição do produto e/ou do estabelecimento, cassação da licença, e/ou multa.
 
 XIII - Reaproveitar material descartável de uso oral e parental que possa por em risco a saúde. Pena - Advertência, apreensão e/ou inutilização do produto, interdição no estabelecimento, cassação da licença, e/ou multa.
 
-XIV - Aplicar pesticidas, fungicidas, inseticidas, defensivos agrícolas e ou-tros produtos congêneres, pondo em risco a saúde individual ou coletiva, em virtude de uso inadequado, com inobservância das normas legais, regulamentares e técnicas, aprovadas pelos órgãos pertinentes. Pena - Advertência, apreensão e/ou inutilização do produto, interdição do produto ou do estabelecimento, cassação da licença, e/ou multa.
+XIV - Aplicar pesticidas, fungicidas, inseticidas, defensivos agrícolas e outros produtos congêneres, pondo em risco a saúde individual ou coletiva, em virtude de uso inadequado, com inobservância das normas legais, regulamentares e técnicas, aprovadas pelos órgãos pertinentes. Pena - Advertência, apreensão e/ou inutilização do produto, interdição do produto ou do estabelecimento, cassação da licença, e/ou multa.
 
 XV - Descumprimento de normas legais e regulamentares, medidas, formalidades e outras exigências sanitárias
 
-pelas empresas de transportes, seus agentes e consignatários, comandantes, responsáveis diretos por embarcações, aerona-ves, trens, veículos terrestres, na-cionais e estrangeiros. Pena - Advertência, interdição e/ou multa.
+pelas empresas de transportes, seus agentes e consignatários, comandantes, responsáveis diretos por embarcações, aeronaves, trens, veículos terrestres, nacionais e estrangeiros. Pena - Advertência, interdição e/ou multa.
 
-XVI - Inobservância das exigências sanitá-rias relativas a imóveis pelos seus proprietários, ou por quem detenha a sua posse. Pena - Advertência, interdição e/ou multa.
+XVI - Inobservância das exigências sanitárias relativas a imóveis pelos seus proprietários, ou por quem detenha a sua posse. Pena - Advertência, interdição e/ou multa.
 
 XVII - Proceder à cremação ou sepultamento de cadáveres, ou utilizá-los contrarian-do as normas sanitárias pertinentes. Pena - Advertência, interdição do estabelecimento, e/ou multa.
 
-XVIII - Fraudar, falsificar ou adulterar alimentos, inclusive bebidas, medicamentos , drogas, insumos farmacêuticos, correlatos, cosméticos, produtos de higiene, dietéticos, saneantes e outros que interessem à saúde pública. Pena - Advertência, apreensão, inutilização e/ou interdição do produto, suspensão de venda e/ou de fabri-cação do produto, interdição do estabelecimento, cassação da li-cença e/ou multa.
+XVIII - Fraudar, falsificar ou adulterar alimentos, inclusive bebidas, medicamentos , drogas, insumos farmacêuticos, correlatos, cosméticos, produtos de higiene, dietéticos, saneantes e outros que interessem à saúde pública. Pena - Advertência, apreensão, inutilização e/ou interdição do produto, suspensão de venda e/ou de fabricação do produto, interdição do estabelecimento, cassação da licença e/ou multa.
 
-XIX - Entregar ao consumo os produtos a que se refere o inciso XVIII, com prazos de vali-dade ultrapassados, quando for legalmente exigida tal indicação nas embalagens e/ ou rotulagens.
+XIX - Entregar ao consumo os produtos a que se refere o inciso XVIII, com prazos de validade ultrapassados, quando for legalmente exigida tal indicação nas embalagens e/ ou rotulagens.
 
-XX - Expor à venda ou entregar ao consumo, sal, refinado ou moído, que não contenha iodo na proporção fixada pelas normas le-gais ou regulamentares. Pena - Advertência, apreensão e/ou inuti-lização do produto, cassação da licença e/ou multa.
+XX - Expor à venda ou entregar ao consumo, sal, refinado ou moído, que não contenha iodo na proporção fixada pelas normas legais ou regulamentares. Pena - Advertência, apreensão e/ou inutilização do produto, cassação da licença e/ou multa.
 
-XXI - Descumprir atos emanados da autoridade sanitária competente visando a aplicação da legislação pertinente. Pena - Advertência, apreensão, inutilização e/ou interdição do produto, suspensão de venda e/ou de fabricação do produto, interdição do estabele-cimento; cassação da licença.
+XXI - Descumprir atos emanados da autoridade sanitária competente visando a aplicação da legislação pertinente. Pena - Advertência, apreensão, inutilização e/ou interdição do produto, suspensão de venda e/ou de fabricação do produto, interdição do estabelecimento; cassação da licença.
 
 XXII - Contribuir para que a poluição da água e do ar atinja a níveis ou categorias de qualidade inferior aos previstos em ato oficial. Pena - Multa de 10 (dez) a 1.000 (mil) ORTN.
 
 XXIII - Emitir ou despejar efluentes ou resíduos sólidos, líquidos ou gasosos, causadores de degradação ambiental, em desacordo com o estabelecido em ato oficial. Pena - Multa de 10 (dez) a 1.000 (mil) ORTN.
 
-XXIV -Exercer atividades potencialmente degradadoras do meio ambiente, sem licença do ór-gão sanitário estadual ou em desacordo com a mesma. Pena - Multa de 10 (dez) a 1.000 (mil) ORTN.
+XXIV -Exercer atividades potencialmente degradadoras do meio ambiente, sem licença do órgão sanitário estadual ou em desacordo com a mesma. Pena - Multa de 10 (dez) a 1.000 (mil) ORTN.
 
 XXV - Causar poluição hídrica que torne necessária a interrupção do abastecimento público de água de uma comunidade. Pena - Muita de 10 (dez) a 1.000 (mil) ORTN.
 
 XXVI - Causar poluição atmosférica que provoque a retirada, ainda que momentâ-nea, dos habitantes de um quarteirão urbano ou localidade equivalente. Pena - Multa de 100 (cem) a 1.000 (mil) ORTN.
 
-XXVII - Desrespeitar interdições de uso, de passagens e outras estabelecidas ad-ministrativamente para a proteção contra a degradação ambiental ou, nes-ses casos,impedir ou dificultar a atuação de agentes do Poder Público.
+XXVII - Desrespeitar interdições de uso, de passagens e outras estabelecidas administrativamente para a proteção contra a degradação ambiental ou, nesses casos,impedir ou dificultar a atuação de agentes do Poder Público.
 
 Pena - Multa de 10 (dez) a 1.000 (mil) ORTN.
 
 XXVIII - Causar poluição do solo, que torne uma área, urbana ou rural, imprópria para ocupação. Pena - Multa de 100 (cem) a 1.000 (mil) ORTN.
 
-XXIX - Utilizar ou aplicar defensivos agrí-colas ou agrotóxicos, contrariando as restrições constantes do registro do produto e de normas regulamentares emanadas dos órgãos federais e estadual competente. Pena - Multa de 100 (cem) a 1.000 (mil) ORTN.
+XXIX - Utilizar ou aplicar defensivos agrícolas ou agrotóxicos, contrariando as restrições constantes do registro do produto e de normas regulamentares emanadas dos órgãos federais e estadual competente. Pena - Multa de 100 (cem) a 1.000 (mil) ORTN.
 
-XXX - Desobedecer ou inobservar outras normas legais ou regulamentares, padrões e parâmetros, federais ou estaduais, relacionados com o con-trole do meio ambiente em virtude de práticas que possam acarretar danos à saúde, ameaçar o bem estar do homem, através da degradação am-biental, ou que de maneira efetiva ou potencial traga prejuízo ou destruição dos elementos da biota. Pena - Multa de 100 (cem) a 1.000 (mil) ORTN.
+XXX - Desobedecer ou inobservar outras normas legais ou regulamentares, padrões e parâmetros, federais ou estaduais, relacionados com o controle do meio ambiente em virtude de práticas que possam acarretar danos à saúde, ameaçar o bem estar do homem, através da degradação ambiental, ou que de maneira efetiva ou potencial traga prejuízo ou destruição dos elementos da biota. Pena - Multa de 100 (cem) a 1.000 (mil) ORTN.
 
-**Parágrafo único** - Conforme a natureza e a gravidade da infração e sem prejuízo da responsabilidade ci-vil e criminal, independentemente da aplicação da penalidade de multa prevista nos casos dos itens XXII a XXX deste artigo, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental, sujeitará os infratores:
+**Parágrafo único** - Conforme a natureza e a gravidade da infração e sem prejuízo da responsabilidade civil e criminal, independentemente da aplicação da penalidade de multa prevista nos casos dos itens XXII a XXX deste artigo, o não cumprimento das medidas necessárias à preservação ou correção dos inconvenientes e danos causados pela degradação da qualidade ambiental, sujeitará os infratores:
 
 I - À perda ou restrição de incentivos e benefícios fiscais concedidos pelo Poder Público Estadual.
 
@@ -1149,11 +1149,11 @@ IV - À embargo das iniciativas irregulares.
 
 V - À medida cautelar de apreensão do material e das máquinas usadas na atividade causadora do dano.
 
-**Art. 221** - Independem de licença para funcionamento os estabelecimentos integrantes da Administração Pública, ou por ela instituídas, ficando porém sujeitos às exigências pertinentes às instalações, equipamentos, aparelhagem e assistên-cia, responsabilidade e direção técnicas.
+**Art. 221** - Independem de licença para funcionamento os estabelecimentos integrantes da Administração Pública, ou por ela instituídas, ficando porém sujeitos às exigências pertinentes às instalações, equipamentos, aparelhagem e assistência, responsabilidade e direção técnicas.
 
 **Art. 222** - Quando a infração sanitária implicar na condenação definitiva de produto oriundo de outra unidade da federação, após a aplicação das penalidades cabíveis, será o processo respectivo remetido ao órgão competente do Ministério da Saúde para as providências cabíveis da sua alçada.
 
-**Art. 223** - Quando a autoridade sanitária esta-dual entender que, além das penalidades da sua alçada, a falta cometida enseja a aplicação de outras da competência do Minis-tério da Saúde e não delegada, procederá como na forma do artigo anterior, in fine.
+**Art. 223** - Quando a autoridade sanitária estadual entender que, além das penalidades da sua alçada, a falta cometida enseja a aplicação de outras da competência do Ministério da Saúde e não delegada, procederá como na forma do artigo anterior, in fine.
 
 CAPITULO II Do Processo
 
@@ -1161,7 +1161,7 @@ CAPITULO II Do Processo
 
 **Art. 225** - O auto de infração será lavrado na sede da repartição competente ou no local em que for verificada a infração, pela autoridade sanitária que a houver constatado, devendo conter:
 
-I - Nome do infrator, seu domicílio e residência, bem como os demais elemen-tos necessários à sua qualificação e identificação civil.
+I - Nome do infrator, seu domicílio e residência, bem como os demais elementos necessários à sua qualificação e identificação civil.
 
 II - Local, data e hora do fato onde a infração foi verificada.
 
@@ -1185,7 +1185,7 @@ II - Pelo correio ou via postal.
 
 III - Por edital, se estiver em lugar incerto ou não sabido.
 
-**§ 1º** - Se o infrator for notificado pessoal-mente e recusar-se a exarar ciência, deverá essa circunstância ser mencio-nada, expressamente, pela autoridade que efetuou a notificação.
+**§ 1º** - Se o infrator for notificado pessoalmente e recusar-se a exarar ciência, deverá essa circunstância ser mencionada, expressamente, pela autoridade que efetuou a notificação.
 
 **§ 2º** - O edital referido no inciso III deste artigo será publicado uma única vez, na imprensa oficial, considerando-se efetivada a notificação, 5 (cinco) dias após a publicação.
 
@@ -1193,19 +1193,19 @@ III - Por edital, se estiver em lugar incerto ou não sabido.
 
 **§ 1º** - O prazo para o cumprimento da obrigação subsistente poderá ser reduzido ou aumentado, em casos excepcionais, por motivos de interesse público, mediante despacho fundamentado.
 
-**§ 2º** - A desobediência à determinação con-tida no edital, aludida no parágra-fo anterior, além de sua execu-ção forçada, acarretará a imposição de multa diária, arbitrada de acor-do com os valores correspondentes à classificação da infração, até o exato cumprimento da obrigação, sem prejuízo de outras penalidades pre-vistas na legislação vigente.
+**§ 2º** - A desobediência à determinação contida no edital, aludida no parágrafo anterior, além de sua execução forçada, acarretará a imposição de multa diária, arbitrada de acordo com os valores correspondentes à classificação da infração, até o exato cumprimento da obrigação, sem prejuízo de outras penalidades pre-vistas na legislação vigente.
 
 **Art. 228** - O infrator poderá oferecer defesa ou impugnação do auto de infração no prazo de 15 (quinze) dias contados da sua notificação.
 
 **§ 1º** - Antes do julgamento da defesa ou da impugnação a que se refere este artigo, deverá a autoridade julgadora ouvir o servidor autuante, que terá o prazo de 10 (dez) dias para se pronunciar a respeito.
 
-**§ 2º** - Apresentada ou não a defesa ou im-pugnação, o auto de infração será julgado pela autoridade competen-te da Secretaria de Saúde.
+**§ 2º** - Apresentada ou não a defesa ou impugnação, o auto de infração será julgado pela autoridade competente da Secretaria de Saúde.
 
 **Art. 229** - A autoridade que determinar a lavratura de auto de infração ordenará, por despacho em pro-cesso, que o servidor autuante proceda à previa verificação da matéria de fato.
 
 **Art. 230** - Os servidores ficam responsáveis pelas declarações que fizerem nos autos de infração, sendo passíveis de punição, por falta grave, em casos de falsidade ou omissão dolosa.
 
-**Art. 231** - A apuração do ilícito, em se tratando de alimentos, produtos alimentícios, medicamentos, drogas, insumos farmacêuticos, produtos dietéticos, de higie-ne, cosméticos, correlatos, embalagens, saneantes, defensivos
+**Art. 231** - A apuração do ilícito, em se tratando de alimentos, produtos alimentícios, medicamentos, drogas, insumos farmacêuticos, produtos dietéticos, de higiene, cosméticos, correlatos, embalagens, saneantes, defensivos
 
 agrícolas e congêneres, utensílios e aparelhos de interesse à saúde pública ou individual, far-se-á mediante apreensão de amostras para a realização de análise fiscal e de interdição, se for o caso.
 
@@ -1213,45 +1213,45 @@ agrícolas e congêneres, utensílios e aparelhos de interesse à saúde públic
 
 **§ 2º** - Excetuam-se do disposto no parágrafo anterior, os casos em que sejam fla-grantes os indícios de alteração ou adulteração do produto, hipótese em que a interdição terá caráter preventivo ou de medida cautelar.
 
-**§ 3º** - A interdição do produto será obriga-tória quando resultarem provadas, em análises laboratoriais ou no exame de processos, ações fraudulentas que impliquem em falsificação ou adulte-ração.
+**§ 3º** - A interdição do produto será obrigatória quando resultarem provadas, em análises laboratoriais ou no exame de processos, ações fraudulentas que impliquem em falsificação ou adulte-ração.
 
-**§ 4º** - A interdição do produto e do estabe-lecimento, como medida cautelar, du-rará o tempo necessário à realização de testes, provas, análises ou ou-tras providências requeridas, não podendo, em qualquer caso, exceder o prazo de 90 (noventa) dias, findo o qual o produto ou o estabelecimento será automaticamente liberado.
+**§ 4º** - A interdição do produto e do estabelecimento, como medida cautelar, du-rará o tempo necessário à realização de testes, provas, análises ou outras providências requeridas, não podendo, em qualquer caso, exceder o prazo de 90 (noventa) dias, findo o qual o produto ou o estabelecimento será automaticamente liberado.
 
 **Art. 232** - Na hipótese de interdição do pro-duto, prevista no § 2º do artigo anterior, a autoridade sanitária lavrará o termo respectivo, cuja primeira via será entregue juntamente com o auto de infração ao infrator ou ao seu representante legal, obedecidos os mesmos requisitos daquele, quanto à aposição do ciente.
 
 **Art. 233** - Se a interdição for imposta como resultado de laudo laboratorial, a autoridade sanitária competente fará constar do processo o despacho respectivo e lavrará o termo de interdição, inclusive do estabelecimento, quando for o caso.
 
-**Art. 234** - O termo de apreensão e de interdi-ção especificará a natureza, quantidade, nome e/ou marca, pro-cedência, nome e endereço da empresa e do detentor do produto.
+**Art. 234** - O termo de apreensão e de interdição especificará a natureza, quantidade, nome e/ou marca, pro-cedência, nome e endereço da empresa e do detentor do produto.
 
-**Art. 235** - A apreensão do produto ou substân-cia consistirá na colheita de amostra representativa do estoque existente, a qual, dividida em três partes, será tornada inviolável, para que se assegurem as características de con-servação e autenticidade, sendo uma delas entregue ao deten-tor ou responsável, a fim de servir como contraprova, e as duas outras, imediatamente encaminhadas ao laboratório ofi-cial para realização das análises indispensáveis.
+**Art. 235** - A apreensão do produto ou substância consistirá na colheita de amostra representativa do estoque existente, a qual, dividida em três partes, será tornada inviolável, para que se assegurem as características de conservação e autenticidade, sendo uma delas entregue ao detentor ou responsável, a fim de servir como contraprova, e as duas outras, imediatamente encaminhadas ao laboratório oficial para realização das análises indispensáveis.
 
-**§ 1º** - Se a quantidade ou natureza não permitir a colheita de amostras, o produto ou sustância será encaminha do ao laboratório oficial, para realização da análise fiscal, na presença do seu detentor ou repre-sentante legal da empresa e do perito pela mesma indicado.
+**§ 1º** - Se a quantidade ou natureza não permitir a colheita de amostras, o produto ou sustância será encaminha do ao laboratório oficial, para realização da análise fiscal, na presença do seu detentor ou representante legal da empresa e do perito pela mesma indicado.
 
 **§ 2º** - Na hipótese prevista no §1º deste artigo, se ausentes as pessoas mencionadas, serão convocadas duas testemunhas para presenciar a análise.
 
-**§ 3º** - Será lavrado laudo minucioso e conclusivo da análise fiscal, o qual será arquivado no laboratório ofi-cial, e extraídas cópias, uma para integrar o processo e as demais pa-ra serem entregues ao detentor ou responsável pelo produto ou substância e à empresa fabricante.
+**§ 3º** - Será lavrado laudo minucioso e conclusivo da análise fiscal, o qual será arquivado no laboratório oficial, e extraídas cópias, uma para integrar o processo e as demais pa-ra serem entregues ao detentor ou responsável pelo produto ou substância e à empresa fabricante.
 
-**§ 4º** - O infrator, discordando do resulta-do condenatório da análise, poderá, em separado ou juntamente com o pedi-do de revisão da decisão recorrida, requerer perícia de contraprova, apresentando a amostra em seu poder e in-dicando seu próprio perito.
+**§ 4º** - O infrator, discordando do resultado condenatório da análise, poderá, em separado ou juntamente com o pedido de revisão da decisão recorrida, requerer perícia de contraprova, apresentando a amostra em seu poder e indicando seu próprio perito.
 
-**§ 5º** - Da perícia de contraprova será lavra-da ata circunstanciada, datada e assinada por todos os participantes, cuja primeira via integrará o proces-so, e conterá todos os requisitos formulados pelos peritos.
+**§ 5º** - Da perícia de contraprova será lavra-da ata circunstanciada, datada e assinada por todos os participantes, cuja primeira via integrará o processo, e conterá todos os requisitos formulados pelos peritos.
 
 **§ 6º** - A perícia de contraprova não será efetuada se houver indícios de violação de amostra em poder do infrator e, nessa hipótese, prevalecerá como definitivo o laudo condenatório.
 
-**§ 7º** - Aplicar-se-á na perícia de contrapro-va o mesmo método de análise emprega-do na análise fiscal condenatória, salvo se houver concordância dos peritos quanto à adoção de outro.
+**§ 7º** - Aplicar-se-á na perícia de contrapro-va o mesmo método de análise empregado na análise fiscal condenatória, salvo se houver concordância dos peritos quanto à adoção de outro.
 
 **§ 8º** - A discordância entre os resultados da análise fiscal condenatória e da perícia de contraprova ensejará recurso à autoridade superior no prazo de 10 (dez) dias, o qual determinará novo exame pericial, a ser realizado na segunda amostra em poder do laboratório oficial.
 
 **Art. 236** - Não sendo comprovada, através de análise fiscal, ou da perícia de contraprova, a infração objeto de apuração, e sendo considerado o produto próprio para o consumo, a autoridade competente lavrará despacho liberando-o e determinando o arquivamento do processo.
 
-**Art. 237** - Nas transgressões, que independam de análise ou perícias, inclusive por desacato à autoridade sanitária, o processo obedecerá a rito sumaríssimo e será consi-derado concluso caso o infrator não apresente recurso no prazo de 15 (quinze) dias.
+**Art. 237** - Nas transgressões, que independam de análise ou perícias, inclusive por desacato à autoridade sanitária, o processo obedecerá a rito sumaríssimo e será considerado concluso caso o infrator não apresente recurso no prazo de 15 (quinze) dias.
 
 **Art. 238** - Das decisões condenatórias poderá o infrator recorrer, dentro de igual prazo ao fixado para a defesa, inclusive quando se tratar de multa.
 
-**Parágrafo único** - Mantida a decisão condenatória, caberá recurso para a autoridade superior, dentro da esfera governamental sob cuja jurisdição se haja instaurado o processo, no prazo de 20 (vinte) dias de sua ciência ou publi-cação.
+**Parágrafo único** - Mantida a decisão condenatória, caberá recurso para a autoridade superior, dentro da esfera governamental sob cuja jurisdição se haja instaurado o processo, no prazo de 20 (vinte) dias de sua ciência ou publicação.
 
-**Art. 239** - Não caberá recurso na hipótese de condenação definitiva do produto em razão de laudo laboratori-al confirmado em perícia de contraprova, ou nos casos de fraude, falsificação ou adulteração.
+**Art. 239** - Não caberá recurso na hipótese de condenação definitiva do produto em razão de laudo laboratorial confirmado em perícia de contraprova, ou nos casos de fraude, falsificação ou adulteração.
 
-**Art. 240** - Os recursos interpostos das de-cisões não definitivas somente terão efeito suspensivo relati-vamente ao pagamento da penalidade pecuniária, não impedindo a imediata exigibilidade do cumprimento da obrigação subsistente na forma do disposto no artigo 227.
+**Art. 240** - Os recursos interpostos das decisões não definitivas somente terão efeito suspensivo relativamente ao pagamento da penalidade pecuniária, não impedindo a imediata exigibilidade do cumprimento da obrigação subsistente na forma do disposto no artigo 227.
 
 **Parágrafo único** - O recurso previsto no § 8º do artigo 235 será decidido no prazo de 10 (dez) dias.
 
@@ -1261,7 +1261,7 @@ agrícolas e congêneres, utensílios e aparelhos de interesse à saúde públic
 
 **§ 2º** - O não recolhimento da multa, dentro do prazo fixado neste artigo, implicará na sua inscrição para cobrança judicial, na forma da legislação pertinente.
 
-**Art. 242** - Decorrido o prazo mencionado no parágrafo único do artigo 238 sem que seja recorrida a deci-são condenatória, ou requerida a perícia de contraprova, o laudo de análise condenatório será considerado definitivo e o processo, desde que não instaurado pelo órgão de vigilância sanitária federal, ser-lhe-á transmitido para ser declarado o cancelamento do registro e determinada a apreensão e inutilização do produto, em todo o território nacional, independentemente de outras penalidades cabíveis, quando for o caso.
+**Art. 242** - Decorrido o prazo mencionado no parágrafo único do artigo 238 sem que seja recorrida a decisão condenatória, ou requerida a perícia de contraprova, o laudo de análise condenatório será considerado definitivo e o processo, desde que não instaurado pelo órgão de vigilância sanitária federal, ser-lhe-á transmitido para ser declarado o cancelamento do registro e determinada a apreensão e inutilização do produto, em todo o território nacional, independentemente de outras penalidades cabíveis, quando for o caso.
 
 **Art. 243** - A inutilização dos produtos e a cassação do registro e da autorização para o funcionamento da empresa e da licença dos estabelecimentos somente ocorrerão após a publicação, na imprensa oficial, de decisão irrecorrível.
 

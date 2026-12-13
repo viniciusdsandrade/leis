@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 5.046 , de 21 de junho de 19 88 Autoriza a doação de imóvel per tencente ao Estado da Paraíba e deter- mina outras providências.
+LEI N.° 5.046 , de 21 de junho de 19 88 Autoriza a doação de imóvel per tencente ao Estado da Paraíba e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - O imóvel ora doado destina-se à instalação funcionamento da sede e armazéns da Cooperativa de que trata o artigo an terior.
 
-**Art. 39** - A cessão do imóvel ora doado, com a transferên- cia definitiva do domínio, uso e posse, efetivar-se-a mediante escritura pública e registro de doação, tornando-se nula de pleno direito se o ob jetivo a que se reserva vier a ser desvirtuado, conforme preceitua
+**Art. 39** - A cessão do imóvel ora doado, com a transferência definitiva do domínio, uso e posse, efetivar-se-a mediante escritura pública e registro de doação, tornando-se nula de pleno direito se o ob jetivo a que se reserva vier a ser desvirtuado, conforme preceitua
 
 art. 20 desta Lei.
 

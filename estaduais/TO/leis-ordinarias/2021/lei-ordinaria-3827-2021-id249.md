@@ -47,7 +47,7 @@ X- um representante das escolas quilombolas.
 
 **Parágrafo único.** Para cada membro titular deverá ser indicado e designado um suplente, representante da mesma categoria ou segmento social, que substituirá o titular em seus impedimentos temporários, provisórios e em seus afastamentos definitivos, ocorridos antes do fim do mandato atribuído ao Conselheiro.
 
-**Art. 4º** A forma e os procedimentos de indicação, incluindo-se as respectivas vedações, bem assim os critérios de composição, as regras de investidura e destituição de membros, as orientações de funcionamento do CACS-FUNDEB/TO e de atuação de seus membros regem- se pelos comandos expressos na Lei Federal nº 14.113/2020, especialmente na Seção II de seu
+**Art. 4º** A forma e os procedimentos de indicação, incluindo-se as respectivas vedações, bem assim os critérios de composição, as regras de investidura e destituição de membros, as orientações de funcionamento do CACS-FUNDEB/TO e de atuação de seus membros regem-se pelos comandos expressos na Lei Federal nº 14.113/2020, especialmente na Seção II de seu
 
 #### Capítulo VI, complementados por Regimento Interno.
 

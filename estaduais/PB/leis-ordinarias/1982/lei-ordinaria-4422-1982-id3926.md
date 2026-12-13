@@ -23,7 +23,7 @@ O Presidente da Assembléia Legislativa faz saber que Poder Legislativo do Estad
 
 **Art. 1º** - Fica reconhecida de utilidade pública aẠạASSO- CIAÇÃO DOS POLICIAIS CIVIS DO ESTADA DA PARAIBA, (APCEP), da C1 dade de João Pessoa deste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publi- cação.
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3' - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, em João Pessoa, 30 de agosto de 1982. 1.00 CARRILHO MIL (FERNANDO PAUL Presidente (JOSE LACERDA METO) tar: secr Secreta
 

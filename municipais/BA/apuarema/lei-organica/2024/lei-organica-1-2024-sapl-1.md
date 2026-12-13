@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.apuarema.ba.leg.br/norma/1"
 fonte_texto: "https://sapl.apuarema.ba.leg.br/media/sapl/public/normajuridica/2024/1/lei_organica_e_regimento_interno.pdf"
 sha256_fonte: "7dcd846d43800397005ac9340de80235e18b6b8407d6177cd44090bbee35fc50"
-sha256_texto: "dcd1a709b6b799f7dc5336b1ddd1a6d004cca7913b577f83d65c2b9d23be6099"
+sha256_texto: "ee88bdca34064c94cff384cfd6502aaf48e7e63e2546a4f13748066e117ec7fc"
 baixado_em: "2026-10-15"
 ---
 
@@ -160,7 +160,7 @@ XXI – Conceder licença para:
 
 a) Localização, instalação e funcionamento de estabelecimentos industriais, comerciais e de serviços;
 
-b) A fixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto- falante para fins de publicidade e propaganda;
+b) A fixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto-falante para fins de publicidade e propaganda;
 
 c) Exercício de comércio eventual ou ambulante;
 
@@ -510,7 +510,7 @@ Art. 32- Imediatamente após a posse, havendo maioria absoluta dos membro da Câ
 
 §2º- A eleição da Mesa Diretora da Câmara Municipal de APUAREMA para o primeiro e o segundo biênio, observará as normas estatuídas no Regimento Interno do Poder Legislativo do Município de APUAREMA.
 
-§3º- A eleição da Mesa da Câmara, para o segundo biênio, far- se-á até a última Sessão Ordinária da segunda sessão legislativa da legislatura em curso, respeitando o prazo de 1 (uma) sessão ordinária para o lançamento do edital de convocação, considerando-se automaticamente empossados no dia 1º de janeiro da terceira sessão legislativa da legislatura.
+§3º- A eleição da Mesa da Câmara, para o segundo biênio, far-se-á até a última Sessão Ordinária da segunda sessão legislativa da legislatura em curso, respeitando o prazo de 1 (uma) sessão ordinária para o lançamento do edital de convocação, considerando-se automaticamente empossados no dia 1º de janeiro da terceira sessão legislativa da legislatura.
 
 §4º- O Regimento Interno da Câmara disporá sobre o processo de destituição e sobre a substituição do membro destituído, quando qualquer componente da Mesa for considerado faltoso, omisso ou ineficiente no exercício de suas atribuições, desde que observada a votação de dois terços dos Vereadores.
 
@@ -1082,7 +1082,7 @@ Câmara, impedido este, o Procurador Jurídico Municipal, responderá pelo exped
 
 44 - Ano XVI - Nº 602
 
-I. Ocorrendo a vacância dos três primeiros anos do mandato dar- se-á eleição noventa dias após a sua abertura, cabendo aos eleitos completar o período dos seus antecessores. II. Ocorrendo a vacância no último ano do mandato, assumirá o Presidente da Câmara que completará o período.
+I. Ocorrendo a vacância dos três primeiros anos do mandato dar-se-á eleição noventa dias após a sua abertura, cabendo aos eleitos completar o período dos seus antecessores. II. Ocorrendo a vacância no último ano do mandato, assumirá o Presidente da Câmara que completará o período.
 
 ##### Seção II
 
@@ -1148,7 +1148,7 @@ XVI- Arrecadar tributos municipais, como também a guarda e aplicação da recei
 
 XVII- Colocar à disposição da Câmara, dentro de dez dias de sua requisição, as quantias que devam ser despendidas de uma só vez e, até o dia vinte de cada mês os recursos correspondentes às suas dotações orçamentárias, compreendendo os créditos suplementares e especiais.
 
-XVIII- Aplicar multas previstas em leis e contratos, bem como revê- las quando impostas irregularmente.
+XVIII- Aplicar multas previstas em leis e contratos, bem como revê-las quando impostas irregularmente.
 
 XIX- Aplicar multas àqueles que abandonarem veículos de qualquer natureza e animais de grande porte nas vias públicas, por mais de 30 (trinta dias), após notificação para retirada imediata.
 
@@ -1322,7 +1322,7 @@ Art. 98- Os subsídios dos Secretários Municipais serão fixados por lei de ini
 
 **Parágrafo único** -Os Secretários Municipais terão férias anuais de trinta dias, sem prejuízo dos subsídios.
 
-Art. 99- A Lei poderá instituir a Procuradoria do Município para representá-lo, em juízo e extrajudicialmente, nos termos e competências ali fixados, equiparando- se o salário do Procurador ao dos demais Secretários Municipais.
+Art. 99- A Lei poderá instituir a Procuradoria do Município para representá-lo, em juízo e extrajudicialmente, nos termos e competências ali fixados, equiparando-se o salário do Procurador ao dos demais Secretários Municipais.
 
 Art. 100- A Lei Municipal determinará a forma, condições e estruturação do Corpo de Bombeiros Voluntários, que atuará nos casos de sinistro, defesa civil e salvamento, inclusive contra incêndios, em coordenação com outras esferas de governo.
 
@@ -1634,7 +1634,7 @@ Art. 120- A alienação de bens municipais far-se-á na conformidade da legisla�
 
 Art. 121- O Município, preferencialmente, a venda ou a doação de bens imóveis, concederá direito real de uso, mediante concorrência.
 
-Parágrafo único- A concorrência poderá ser dispensada quando o uso se destinar à permissão de serviço público, a entidades assistenciais, ou verificar- se relevante interesse público na permissão devidamente justificada, na lei e com prévia autorização da maioria absoluta dos membros da Câmara Municipal.
+Parágrafo único- A concorrência poderá ser dispensada quando o uso se destinar à permissão de serviço público, a entidades assistenciais, ou verificar-se relevante interesse público na permissão devidamente justificada, na lei e com prévia autorização da maioria absoluta dos membros da Câmara Municipal.
 
 67 - Ano XVI - Nº 602
 
@@ -2692,7 +2692,7 @@ EMENTA: Atualiza e sedimenta a reforma geral do Regimento Interno da Câmara Mun
 
 **§2º.** As funções de fiscalização serão exercidas através do acompanhamento direto dos atos de gestão administrativa, patrimonial e financeira do Poder Executivo, da administração indireta, da Câmara Municipal e da execução do controle interno de ambos os Poderes, bem como, com o auxílio do Tribunal de Contas, o julgamento das contas apresentadas pelos gestores locais.
 
-**§3º.** As funções de controle externo da Câmara implicam na fiscalização dos negócios do Executivo em geral, sob os prismas da legalidade, impessoalidade, moralidade, publicidade, eficiência e da ética político- administrativa, com a tomada das medidas saneadoras ou punitivas que se fizer necessária.
+**§3º.** As funções de controle externo da Câmara implicam na fiscalização dos negócios do Executivo em geral, sob os prismas da legalidade, impessoalidade, moralidade, publicidade, eficiência e da ética político-administrativa, com a tomada das medidas saneadoras ou punitivas que se fizer necessária.
 
 **§4º.** As funções de assessoramento ao Executivo consistem em sugerir medidas de interesse público mediante a apresentação de indicações.
 
@@ -2730,7 +2730,7 @@ IV - que tenha exercido o cargo de Vereador na legislatura anterior.
 
 124 - Ano XVI - Nº 602
 
-CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA MUNICIPAL, OBSERVAR AS LEIS, DESEMPENHAR O MANDATO QUE ME FOI CONFIADO E TRABALHAR PELO PROGRESSO DO MUNICÍPIO DE APUAREMA E PELO BEM- ESTAR DO SEU POVO”.
+CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA MUNICIPAL, OBSERVAR AS LEIS, DESEMPENHAR O MANDATO QUE ME FOI CONFIADO E TRABALHAR PELO PROGRESSO DO MUNICÍPIO DE APUAREMA E PELO BEM-ESTAR DO SEU POVO”.
 
 **Art. 7º** - Prestado compromisso pelo Presidente, o Secretário ad hoc fará a chamada nominal de cada Vereador, que declarará:
 
@@ -2758,7 +2758,7 @@ Parágrafo único: O registro da chapa para concorrer à eleição da Mesa, deve
 
 ##### SEÇÃO I DA FORMAÇÃO DA MESA E DE SUAS MODIFICAÇÕES
 
-**Art. 13** - A Mesa da Câmara é composta dos cargos de Presidente, Vice- Presidente, 1º e 2º Secretário, com mandato de 2 (dois) anos, não admitindo- se a recondução.
+**Art. 13** - A Mesa da Câmara é composta dos cargos de Presidente, Vice- Presidente, 1º e 2º Secretário, com mandato de 2 (dois) anos, não admitindo-se a recondução.
 
 **Art. 14** - Imediatamente após a posse, havendo maioria absoluta dos membros da Câmara, os Vereadores elegerão os componentes da Mesa que ficarão automaticamente empossados.
 
@@ -2776,7 +2776,7 @@ Parágrafo único: O registro da chapa para concorrer à eleição da Mesa, deve
 
 **§6º.** Em caso de empate na eleição para composição da Mesa, será declarada vencedora a chapa que tiver dentre seus integrantes:; integrante da Mesa precedente de maior hierarquia; membro com maior número de mandatos; membro com maior votação no pleito ou não havendo, será considerada eleita a chapa que for encabeçada pelo candidato mais idoso.
 
-**Art. 16** - A eleição da Mesa da Câmara, para o segundo biênio, far- se- á até a última Sessão Ordinária da segunda sessão legislativa da
+**Art. 16** - A eleição da Mesa da Câmara, para o segundo biênio, far-se- á até a última Sessão Ordinária da segunda sessão legislativa da
 
 126 - Ano XVI - Nº 602
 
@@ -3620,13 +3620,13 @@ I - ordinariamente, uma vez por semana, em dia e hora por ela designados;
 
 II - extraordinariamente, sempre que necessário, mediante convocação por escrito, deliberando a matéria que deva ser apreciada.
 
-**§1º.** Quando a Câmara estiver em recesso, as Comissões só poderão reunir- se em caráter extraordinário para tratar de assunto relevante e inadiável.
+**§1º.** Quando a Câmara estiver em recesso, as Comissões só poderão reunir-se em caráter extraordinário para tratar de assunto relevante e inadiável.
 
 **§2º.** As Comissões não poderão reunir-se durante o transcorrer de Sessões Ordinárias ressalvadas as exceções expressamente previstas neste Regimento.
 
 **Art. 90** - As Comissões Permanentes devem reunir-se na Sede da Câmara Municipal, nas salas destinadas a esse fim e com a presença da maioria de seus membros.
 
-Parágrafo Único - Quando, por qualquer motivo, a reunião tiver de realizar- se em outro local, é indispensável a comunicação por escrito e com antecedência de horas 24 (vinte e quatro horas) a todos os membros da Comissão.
+Parágrafo Único - Quando, por qualquer motivo, a reunião tiver de realizar-se em outro local, é indispensável a comunicação por escrito e com antecedência de horas 24 (vinte e quatro horas) a todos os membros da Comissão.
 
 **Art. 91** - As reuniões das Comissões Permanentes serão públicas, salvo deliberação em contrário da maioria de seus membros.
 
@@ -4258,7 +4258,7 @@ VIII - convocação de Secretário Municipal, Diretor e/ou equivalente para pres
 
 **§1°.** O recurso será interposto dentro do prazo de 10 (dez) dias, contados da data da ciência do fato, por simples petição, o qual será distribuído à Comissão de Constituição, Justiça e Redação Final para emitir parecer, que será apresentado ao Plenário na sessão subsequente.
 
-**§2°.** O Plenário em face do parecer decidirá o caso concreto, considerando- se a deliberação como prejulgado, através de resolução elaborada pela Comissão de Constituição, Justiça e Redação Final.
+**§2°.** O Plenário em face do parecer decidirá o caso concreto, considerando-se a deliberação como prejulgado, através de resolução elaborada pela Comissão de Constituição, Justiça e Redação Final.
 
 **§3°.** O recurso interposto por, no mínimo 1/3 (um terço) dos membros da Câmara, provocará a imediata suspensão dos efeitos do ato até a deliberação do Plenário nos termos do parágrafo anterior.
 
@@ -4472,7 +4472,7 @@ III - por requerimento da maioria absoluta dos membros da Câmara.
 
 **Art. 187** - A Câmara poderá realizar sessão solene para comemorações especiais ou recepção de altas personalidades, a juízo do Presidente ou por deliberação do Plenário a qualquer dia e hora, não havendo prefixação de sua duração.
 
-**Parágrafo único** - As sessões solenes serão convocadas pelo Presidente, mediante edital, no qual constará a finalidade da reunião, podendo realizar- se em qualquer local, desde que, seguro e acessível, a critério do Plenário, atendendo-se aos seguintes preceitos:
+**Parágrafo único** - As sessões solenes serão convocadas pelo Presidente, mediante edital, no qual constará a finalidade da reunião, podendo realizar-se em qualquer local, desde que, seguro e acessível, a critério do Plenário, atendendo-se aos seguintes preceitos:
 
 I - em sessão solene, poderão ser admitidos convidados à Mesa do Plenário;
 
@@ -5332,7 +5332,7 @@ I - pela Mesa, as Emendas à Lei Orgânica, com os respectivos números de ordem
 
 II - pelo Presidente, os Decretos legislativos e as Resoluções.
 
-**Art. 309** - Os originais de emendas à Lei Orgânica, de Leis, de Decretos Legislativos e de Resolução serão registrados em livros próprios, rubricados pelo Presidente da Câmara e arquivados na Secretaria da Câmara, enviando- se ao Chefe do Executivo, para os fins legais, cópia autêntica dos autógrafos e, quando for o caso, dos Decretos Legislativos devidamente assinados pelo Presidente.
+**Art. 309** - Os originais de emendas à Lei Orgânica, de Leis, de Decretos Legislativos e de Resolução serão registrados em livros próprios, rubricados pelo Presidente da Câmara e arquivados na Secretaria da Câmara, enviando-se ao Chefe do Executivo, para os fins legais, cópia autêntica dos autógrafos e, quando for o caso, dos Decretos Legislativos devidamente assinados pelo Presidente.
 
 ### TÍTULO XII DOS SERVIÇOS INTERNOS DA CÂMARA
 
@@ -5448,7 +5448,7 @@ Parágrafo Único - Na sessão para esse fim convocada, o Chefe do Executivo far
 
 **Art. 330** - De posse dos pareceres do Tribunal de Contas e da Comissão de Planejamento, Finanças, Orçamento e Desenvolvimento Econômico, o Presidente da Câmara remeterá cópias dos mesmos ao gestor responsável pelas contas, para que este, querendo, apresente defesa escrita no prazo improrrogável de 10 (dez) dias, contados do recebimento dos pareceres.
 
-Parágrafo Único - Além da defesa assegurada no caput deste artigo,poderá o gestor apresentar defesa oral pelo tempo de 30 (trinta) minutos, prorrogado por igual período, que será produzida na sessão em que ocorrer a votação das contas, após o final da discussão, inclusive, podendo utilizar- se de procurador devidamente constituído.
+Parágrafo Único - Além da defesa assegurada no caput deste artigo,poderá o gestor apresentar defesa oral pelo tempo de 30 (trinta) minutos, prorrogado por igual período, que será produzida na sessão em que ocorrer a votação das contas, após o final da discussão, inclusive, podendo utilizar-se de procurador devidamente constituído.
 
 **Art. 331** - O julgamento das contas deverá ocorrer dentro de prazo razoável seguindo as disposições seguintes.
 
@@ -5462,7 +5462,7 @@ Parágrafo Único - Além da defesa assegurada no caput deste artigo,poderá o g
 
 **Art. 332** - Nos crimes comuns, o Prefeito será processado e julgado pelo Tribunal de Justiça do Estado, nos termos e legislação aplicável.
 
-**Art. 333** - O Prefeito, o Vice-Prefeito e os Vereadores serão processados e julgados pela Câmara Municipal pela prática de infrações político- administrativas definidas na Lei Orgânica do Município e na legislação vigente, assegurados dentre outros requisitos de validade, o contraditório, a publicidade, e a ampla defesa, com os meios e recursos a ela inerentes, e a decisão motivada, que se limitará a decretar a cassação do mandato dos agentes políticos.
+**Art. 333** - O Prefeito, o Vice-Prefeito e os Vereadores serão processados e julgados pela Câmara Municipal pela prática de infrações político-administrativas definidas na Lei Orgânica do Município e na legislação vigente, assegurados dentre outros requisitos de validade, o contraditório, a publicidade, e a ampla defesa, com os meios e recursos a ela inerentes, e a decisão motivada, que se limitará a decretar a cassação do mandato dos agentes políticos.
 
 **§1º.** A denúncia escrita será feita por qualquer eleitor, com a exposição dos fatos e a indicação das provas. Se o denunciante for Vereador, ficará impedido de votar sobre a denúncia e de integrar a Comissão processante, podendo, todavia, praticar todos os atos de acusação. Se o denunciante for
 
@@ -5510,7 +5510,7 @@ SESSÃO ÚNICA DO PROCESSO DE DESTITUIÇÃO DE MEMBRO DA MESA
 
 210 - Ano XVI - Nº 602
 
-**§5º.** Na sessão, o relator que se assessorará de servidor da Câmara, inquirirá as testemunhas perante o Plenário, podendo qualquer Vereador formular- lhes perguntas do que se lavrará assentada.
+**§5º.** Na sessão, o relator que se assessorará de servidor da Câmara, inquirirá as testemunhas perante o Plenário, podendo qualquer Vereador formular-lhes perguntas do que se lavrará assentada.
 
 **§6º.** Finda a inquirição, o Presidente da Câmara concederá 30 (trinta)minutos para se manifestarem sucessivamente, o representante, o acusado eo relator, seguindo-se a votação da matéria pelo Plenário.
 

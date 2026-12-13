@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4460"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/862/text"
 sha256_fonte: "2bb04ab1df67adc750d427d2c954ba6d39717bea3c61e697c00b6ec71ab1e7a0"
-sha256_texto: "b3d5127b57984ab7e3588b7a6f0f83b1a3793931ca5420e1a83ab4536d660dff"
+sha256_texto: "5afbb95d584d147533874510b90de63b235beb586639aac7a816317e2572404e"
 capturado_em_fonte: "2026-10-27T17:39:28.026617-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -82,7 +82,7 @@ a identificação do local de residência;
 
 III –
 
-outros dados que componham um diagnóstico do perfil sócio- econômico da família do pleiteante à vaga.
+outros dados que componham um diagnóstico do perfil sócio-econômico da família do pleiteante à vaga.
 
 
 Parágrafo único

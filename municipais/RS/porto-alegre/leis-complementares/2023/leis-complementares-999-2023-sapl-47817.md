@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 032-23\r\n23.14.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47817"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47817/999_-_r1322-23_-_plce_032-23_-_autoriza_executivo_e_demhab_a_dora_imoveis__-_23.14.000005926-0.docx"
 sha256_fonte: "365c5ec1f511a96b74b7f0c57efc0abe29a3c83549c5d0f921dff76b13b87d1e"
-sha256_texto: "7f790b2de32d9aebb6cb464eb57fc6c6d263ae760a466a9241088d338c0cbdf0"
+sha256_texto: "2c6e4b76e271dc56227f05c29031e1deae71ac03d57f691bd7b4ebf860ee142f"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 999, de 22 de dezembro de 2023
 
-LEI COMPLEMENTAR Nº 999, DE 22 DE DEZEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 999, DE 22 DE DEZEMBRO DE 2023.**
 
-Autoriza o Poder Executivo e o Departamento Municipal de Habitação (Demhab) a doar imóveis ao Fundo de Arrendamento Residencial (FAR), da Caixa Econômica Federal (CEF), e ao Fundo de Desenvolvimento Social (FDS), para fins de construção de unidades habitacionais para famílias de baixa renda, no âmbito do Programa Minha Casa, Minha Vida; e revoga a al. a do inc. III do art. 1º, e al. a com seus itens 1 a 12 no inc. IV do art. 1º, todos da Lei nº 11.599, de 23 de abril de 2014.
+**Autoriza o Poder Executivo e o Departamento Municipal de Habitação (Demhab) a doar imóveis ao Fundo de Arrendamento Residencial (FAR), da Caixa Econômica Federal (CEF), e ao Fundo de Desenvolvimento Social (FDS), para fins de construção de unidades habitacionais para famílias de baixa renda, no âmbito do Programa Minha Casa, Minha Vida; e revoga a al. *a* do inc. III do art. 1º, e al. *a* com seus itens 1 a 12 no inc. IV do art. 1º, todos da Lei nº 11.599, de 23 de abril de 2014.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** Fica o Poder Executivo autorizado a doar os seguintes imóveis ao Fundo de Arrendamento Residencial (FAR), da Caixa Econômica Federal (CEF), regido pela Lei Federal nº 10.188, de 12 de fevereiro de 2001, e alterações posteriores, para fins de construção de unidades habitacionais para famílias de baixa renda, no âmbito do Programa Minha Casa, Minha Vida, previsto na Lei Federal nº 14.620, de 13 de julho de 2023:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Fica o Poder Executivo autorizado a doar os seguintes imóveis ao Fundo de Arrendamento Residencial (FAR), da Caixa Econômica Federal (CEF), regido pela Lei Federal nº 10.188, de 12 de fevereiro de 2001, e alterações posteriores, para fins de construção de unidades habitacionais para famílias de baixa renda, no âmbito do Programa Minha Casa, Minha Vida, previsto na Lei Federal nº 14.620, de 13 de julho de 2023:
 
 I – o imóvel consistente em um terreno de forma irregular situado no Bairro Gloria, no quarteirão formado pelas Ruas Jonathas Borges Fortes, São Miguel, Intendente Alfredo Azevedo e Dona Vera, no lado par da Rua São Miguel, distante 55,20m da esquina formada com a Rua General Jonathas Borges Fortes, lado par, tendo uma área superficial de 13.855,99m², correspondendo aos nºs 488, 498, 504, 516, 522, 528, 536 e 542 da Rua São Miguel nº 710 da Rua General Jonathas Borges Fortes e nº 1077 da Rua Intendente Alfredo Azevedo, sendo que o terreno possui um chalé de madeira e uma casa com suas dependências, benfeitorias e instalações e mede 65,00m ao Oeste de frente para a Rua São Miguel; por 196,08m ao Norte em linha quebrada, constituída de três segmentos de reta, a saber: o primeiro partindo do alinhamento da Rua São Miguel, segue na direção Oeste Leste na extensão de 116,68m e limita-se com propriedade que é ou foi de Malvina de Almeida Nunes e outros ou de Graciliano de Faria Ortiz e de Thereza Nunes dos Santos Menezes; e onde após, o segundo, em seguimento ao primeiro, inflete na direção Sul Norte na extensão de 55,00m e limita-se com imóvel que é ou foi de Thereza Nunes dos Santos Menezes; indo daí finalmente, o terceiro, em seguimento ao segundo, inflete na direção Oeste Leste, de frente para a Rua Intendente Alfredo Azevedo nº 1077, na extensão de 24,40m, ao Leste por 210,10m em linha quebrada, constituída de sete segmentos de reta, a saber: o primeiro partindo do alinhamento da Rua Intendente Alfredo Azevedo, segue na direção Norte Sul na extensão de 55,00m; onde após, o segundo, em seguimento ao primeiro, inflete na direção Oeste Leste na extensão de 6,40m; o primeiro e o segundo segmentos limitam-se com propriedade que é ou foi de Marcos Tauber; o terceiro, em seguimento ao segundo, inflete na direção Norte Sul na extensão de 11,00m; o quarto, em seguimento ao terceiro, inflete na direção Oeste Leste na extensão de 6,52m, o terceiro e o quarto segmentos limitam-se com propriedade que é ou foi de Thereza Nunes dos Santos Menezes e Carlos Mario Leal de Souza; o quinto, em seguimento ao quarto, inflete na direção Norte Sul na extensão de 22,20m; o sexto, em seguimento ao quinto, inflete na direção Oeste Leste na extensão de 20,98m; o quinto e o sexto seguimentos limitam-se com propriedade que é ou foi de Helio Magno e Vitor Pinto Pereira; indo daí finalmente, o sétimo, em seguimento ao sexto, inflete na direção Norte Sul na extensão de 88,00m e limita-se com imóvel que é ou foi de Doutor Nunes, onde encontra a Rua General Jonathas Borges Fortes; ao Sul de frente para a Rua General Jonathas Borges Fortes; ao Sul de frente para a Rua General Jonathas Borges Fortes nº 710, em linha quebrada constituída de cinco segmentos de reta, a saber: o primeiro segue na direção Leste Oeste de frente para a Rua General Jonathas Borges Fortes na extensão de 22,00m; o segundo, em seguimento ao primeiro, inflete na direção Sul Norte na extensão de 0,20m; o terceiro, em seguimento ao segundo, inflete na direção Leste Oeste, de frente para a Rua General Jonathas Borges Fortes, na extensão de 10,78m; o quarto, em seguimento ao terceiro, inflete na direção Sul Norte de 55,00m e limita-se com propriedade que é ou foi de Elizabeth Dreher; e indo daí finalmente, o quinto, em seguimento ao quarto, inflete na direção Leste Oeste na extensão de 142,20m, limitando-se com a propriedade que é ou foi de Caetano Gomes Fonseca e Elizabeth Dreher, onde encontra a Rua São Miguel, fechando o perímetro, registrado sob matrícula nº 180.973, do Livro nº 02 do Registro de Imóveis da 3ª Zona de Porto Alegre;
 
@@ -71,7 +73,7 @@ III – a donatária fizer uso dos imóveis doados para fins distintos do estabe
 
 **Art. 7º** Os imóveis de que tratam os art. 1º e 2º desta Lei Complementar ficam desafetados de sua finalidade original específica.
 
-**Art. 8º** A concessão de isenção para os casos previstos nesta Lei Complementar, especialmente quanto ao imposto “inter-vivos”, por ato oneroso de bens imóveis e de direitos reais a eles relativos, nos termos do art. 8º, inc. I, al. c, da Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores, fica condicionada à observância da legislação tributária municipal.
+**Art. 8º** A concessão de isenção para os casos previstos nesta Lei Complementar, especialmente quanto ao imposto “inter-vivos”, por ato oneroso de bens imóveis e de direitos reais a eles relativos, nos termos do art. 8º, inc. I, al. *c*, da Lei Complementar nº 197, de 21 de março de 1989, e alterações posteriores, fica condicionada à observância da legislação tributária municipal.
 
 **Art. 9º** As doações de que trata esta Lei Complementar dar-se-ão em estrita observância à legislação pertinente, sendo dispensada a licitação, nos termos do art. 17, inc. I, da Lei Federal nº 8.666, de 21 de junho de 1993, e do art. 76, inc. I, da Lei Federal nº 14.133, de 1º de abril de 2021, devendo ser formalizada mediante escritura pública.
 
@@ -79,15 +81,19 @@ III – a donatária fizer uso dos imóveis doados para fins distintos do estabe
 
 **Art. 11.** Ficam revogados os seguintes dispositivos da Lei nº 11.599, de 23 de abril de 2014:
 
-I – a al. a do inc. III do art. 1º; e
+I – a al. *a* do inc. III do art. 1º; e
 
-II – a al. a com seus itens 1 a 12 no inc. IV do art. 1º.
+II – a al. *a* com seus itens 1 a 12 no inc. IV do art. 1º.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 22 de dezembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Nelson Nemo Franchini Marisco, Procurador-Geral do Município, em exercício.
+Nelson Nemo Franchini Marisco,
+
+Procurador-Geral do Município, em exercício.
 

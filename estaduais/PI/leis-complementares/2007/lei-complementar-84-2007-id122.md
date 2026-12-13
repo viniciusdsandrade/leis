@@ -193,7 +193,7 @@ b) por motivo de saúde do servidor, cônjuge, companheiro ou dependente que viv
 
 **§ 2º** O servidor ocupante de cargo efetivo federal, estadual ou municipal, nomeado para cargo em comissão poderá fazer opção pelo vencimento de seu cargo efetivo, acrescido da gratificação de representação do cargo em comissão, para o qual foi nomeado.
 
-**§ 3º** Não compõem a remuneração, para efeito do cálculo de qualquer outra vantagem ou para a concessão de licença ou afastamento, as verbas de natureza indenizatória, tais como diária, ajuda de custo, ajuda de transporte, auxílio- alimentação, vale-transporte, o adicional noturno, a gratificação pela prestação de serviço extraordinário ou qualquer outra vantagem condicionada a efetiva prestação do serviço.” (NR).
+**§ 3º** Não compõem a remuneração, para efeito do cálculo de qualquer outra vantagem ou para a concessão de licença ou afastamento, as verbas de natureza indenizatória, tais como diária, ajuda de custo, ajuda de transporte, auxílio-alimentação, vale-transporte, o adicional noturno, a gratificação pela prestação de serviço extraordinário ou qualquer outra vantagem condicionada a efetiva prestação do serviço.” (NR).
 
 “Art. 42. ….……......…………………................................................................. ...............................................................................................................................
 
@@ -325,7 +325,7 @@ II – disposição é o afastamento do servidor público para ter exercício em
 
 **§ 2º** A cessão ou disposição será sempre com ônus remuneratório para o órgão ou entidade cessionária.
 
-**§ 3º** No pagamento de remuneração pelo órgão ou entidade de origem, ao servidor cedido ou posto a disposição não serão pagas vantagens de natureza indenizatórias, tais como diária, ajuda de custo, ajuda de transporte, auxílio- alimentação, vale-transporte, adicional noturno, gratificação pela prestação de serviço extraordinário ou qualquer outra vantagem cuja percepção dependa da prestação de serviço efetivo.
+**§ 3º** No pagamento de remuneração pelo órgão ou entidade de origem, ao servidor cedido ou posto a disposição não serão pagas vantagens de natureza indenizatórias, tais como diária, ajuda de custo, ajuda de transporte, auxílio-alimentação, vale-transporte, adicional noturno, gratificação pela prestação de serviço extraordinário ou qualquer outra vantagem cuja percepção dependa da prestação de serviço efetivo.
 
 **§ 4º** Em qualquer caso, o servidor cedido ou posto a disposição de outro órgão ou entidade deve optar pelo vencimento do cargo efetivo ou do cargo em comissão.
 
@@ -497,7 +497,7 @@ VI – compatibilidade entre as atribuições do cargo e as finalidades instituc
 
 “Art. 170-A. A sindicância investigatória ou punitiva poderá ser conduzida por um servidor estável, que deverá ser ocupante de cargo efetivo superior ou de mesmo nível, ou ter nível de escolaridade igual ou superior ao do indiciado, designado pela autoridade competente, observado o disposto no § 1º do art. 164.
 
-**Parágrafo único.** Ao servidor ou comissão designado na forma do caput aplica- se no que couber as prerrogativas, atribuições e deveres da comissão de processo administrativo disciplinar composta segundo o art. 170.”
+**Parágrafo único.** Ao servidor ou comissão designado na forma do caput aplica-se no que couber as prerrogativas, atribuições e deveres da comissão de processo administrativo disciplinar composta segundo o art. 170.”
 
 “Art. 172-A. Na impossibilidade de prosseguimento do processo administrativo disciplinar ou da sindicância punitiva em relação a um dos imputados, cessará a unidade do processo, que prosseguirá em relação aos demais.
 
@@ -537,7 +537,7 @@ art. 95 da Lei Complementar nº 13, de 03 de janeiro de 1994, por entidade de cl
 
 **Art. 16.** Fica mantida a aplicação dos incisos III e IV do art. 7º da Lei nº 4.640, de 22 de Novembro de 1993 aos servidores egressos da Empresa de Assistência Técnica e Extensão Rural do Estado do Piauí - EMATER/PI, beneficiados por decisão judicial enquanto esta for mantida.
 
-**Art. 17.** Fica assegurada a promoção em condições especiais, na forma que dispõe a redação originária do art. 90 e seus parágrafos da Lei 3.808, de 16 de Julho de 1981 e artigos 2º e 3º da Lei Complementar nº 17, de 08 de janeiro de 1996, aos atuais tenentes- coronéis e subtenentes da ativa da Policia Militar e Corpo Bombeiros Militar do Estado do Piauí, que tenham sido promovidos até a data de vigência desta lei.
+**Art. 17.** Fica assegurada a promoção em condições especiais, na forma que dispõe a redação originária do art. 90 e seus parágrafos da Lei 3.808, de 16 de Julho de 1981 e artigos 2º e 3º da Lei Complementar nº 17, de 08 de janeiro de 1996, aos atuais tenentes-coronéis e subtenentes da ativa da Policia Militar e Corpo Bombeiros Militar do Estado do Piauí, que tenham sido promovidos até a data de vigência desta lei.
 
 **Art. 18.** Ficam revogados o inciso III do art. 9º, o § 3º do art. 13, os arts. 15, 16; os §§ 1º e 2º do art. 21, os arts. 23, 24, 26, 27; o inciso IV do art. 33; o inciso III do
 

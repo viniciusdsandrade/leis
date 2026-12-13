@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6365"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6365/6365_texto_integral.pdf"
 sha256_fonte: "126724ad4abee4531420f1a041639a64f34b94f7f39d7c996178f013fb99e8c5"
-sha256_texto: "df5d33eafc86251cefb245dca48ace7fdae9d2a7451dfc99015431e402be55c9"
+sha256_texto: "e09ad53c97ddec9e26e04833311cddf380bf478933610d0b9e5ef3b4bda58ee6"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,10 +23,10 @@ LEI Nº. 12.071 DE 13 DE SETEMBRO DE 2004 DISPÕE SOBRE O PROGRAMA DE APOIO AOS 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica criado no Município de Campinas o Programa de Apoio aos Portadores de Psoríase e Artrite Psoriática.
+**Art. 1º** - Fica criado no Município de Campinas o Programa de Apoio aos Portadores de Psoríase e Artrite Psoriática.
 
-**Art. 2º** ­ O Programa ora instituído, visa garantir o exame diagnóstico de Psoríase e Artrite Psoriática, em todas as unidades da rede pública municipal de saúde e os endereços das unidades de atendimento e o Programa ora instituído deverão ser divulgados através dos meios de ampla difusão e circulação.
+**Art. 2º** - O Programa ora instituído, visa garantir o exame diagnóstico de Psoríase e Artrite Psoriática, em todas as unidades da rede pública municipal de saúde e os endereços das unidades de atendimento e o Programa ora instituído deverão ser divulgados através dos meios de ampla difusão e circulação.
 
-**Art. 3º** ­ A Prefeitura Municipal garantirá, sempre que possível, a medicação necessária ao tratamento, que não poderá sofrer interrupção.
+**Art. 3º** - A Prefeitura Municipal garantirá, sempre que possível, a medicação necessária ao tratamento, que não poderá sofrer interrupção.
 
-**Art. 4º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 13 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3430 Autoria: Vereador Romeu Santini
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação. Campinas, 13 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3430 Autoria: Vereador Romeu Santini

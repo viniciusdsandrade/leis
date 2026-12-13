@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/38134"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38134/38134_texto_integral.pdf"
 sha256_fonte: "3e8506929e68ec01f8721f988a264125d4c877549fd0aa615ddec41f7a125d35"
-sha256_texto: "a0cbaaf3e83aa24ee017cc5819e35a160ffbd2154cce7e6a0c4efad192e9727c"
+sha256_texto: "6c2471ca1d563525b55aeff758c93574b35f41d9e581ae662372531213ed2e79"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Jornalístico 'Bráulio Mendes Nogueira' a Fernanda Ramalho, pelos relevantes serviços prestados a Campinas na área da imprensa.
 
-**Art. 2º** - À homenageada será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - À homenageada será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

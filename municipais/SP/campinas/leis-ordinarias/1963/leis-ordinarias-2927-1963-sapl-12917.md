@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 129/63 PROCESSO 171
 fonte: "https://sapl.campinas.sp.leg.br/norma/12917"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12917/12917_texto_integral.pdf"
 sha256_fonte: "521265f2b3ed45cd28fcfca9298d5d8d73310b61dc6dfd7e63a1685ad7e4523f"
-sha256_texto: "83b35d789f477899429640438dc1adbd566e57aec31413437d4cb3ad74a8b1ca"
+sha256_texto: "e739655ceb4e5c66f913388f2dc8441ede709fc3ee3f1c7a8f113c1f76de1c6c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE ANTÔNIO FARIA DE TASSARA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Antônio Faria de Tassara a Rua 30 da Vila Nogueira, que tem início na Rua 31 e término na Rua Da. Luíza de Gusmão.
+Artigo 1°- Fica denominada Antônio Faria de Tassara a Rua 30 da Vila Nogueira, que tem início na Rua 31 e término na Rua Da. Luíza de Gusmão.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 5 de novembro de 1963.
 

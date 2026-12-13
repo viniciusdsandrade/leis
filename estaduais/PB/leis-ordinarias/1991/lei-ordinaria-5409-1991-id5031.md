@@ -17,7 +17,7 @@ GOV~RNO DA PARAISA
 
 LEI N. 0 5.409 , de 29 de maio de 1991
 
-Reconhece de utilidade pública a Fundação Antonio Ananias do Nascimen- to.
+Reconhece de utilidade pública a Fundação Antonio Ananias do Nascimento.
 
 O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 39** - Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 29 de maio de 1991; 1039 da Proclamação da . ,.,..,, R ·blica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de maio de 1991; 1039 da Proclamação da . ,.,..,, R ·blica .
 
 /~BA~ GOVERNADOR
 

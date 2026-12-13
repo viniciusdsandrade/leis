@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3161, DE 22 DE ABETI DE 184 Prorroga relidade de monourso.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fios prorrogade por meio um são a va lidade do concureo realizado em 9 de março de 1962, nosta Gajd- tal, para preenchimento de vagas no Ministéric Público do detes 80 -
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12092"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12092/12092_texto_integral.pdf"
 sha256_fonte: "48cde3939a73cc9d18f4d5f6d0d08fde037f33a2ae217d7a6342352cd0949ec9"
-sha256_texto: "2b1830dcae1efc56a8f2c9af89af3eff185e8e610d0e9399f4f7d26b38fc2576"
+sha256_texto: "71c0b2e170ee097637f4b8f9684df3f360f8b2a9c3b2293c107662d7abed27d7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ PROIBE A INSTALAÇÃO E FUNCIONAMENTO DE INDÚSTRIAS POLUIDORAS NO DISTRITO DE B
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica proibida a instalação de quaisquer indústrias poluidoras no Distrito de Barão Geraldo.
+**Artigo 1º** - Fica proibida a instalação de quaisquer indústrias poluidoras no Distrito de Barão Geraldo.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 01 de outubro de 1979.
 
@@ -33,5 +33,5 @@ Dr. FRANCISCO AMARAL Prefeito Municipal
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe do Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe do Gabinete do Prefeito
 

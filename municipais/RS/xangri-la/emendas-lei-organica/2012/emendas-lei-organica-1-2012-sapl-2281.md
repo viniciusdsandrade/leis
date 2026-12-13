@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.xangrila.rs.leg.br/norma/2281"
 fonte_texto: "https://sapl.xangrila.rs.leg.br/media/sapl/public/normajuridica/2012/2281/emenda_lei_organica_001_2012.pdf"
 sha256_fonte: "49a5d5c882820a5b788258c19e96fa4bc11ea538d16ffd88ccd6ce2145a0fe55"
-sha256_texto: "92e7dd220495f9df4e244990970503e75f74e9d70644b0bb7490c149bb74af52"
+sha256_texto: "bc407b6c44fc03a0795f97fb98f1fb399d78f7659bf427490ca09667e8680952"
 baixado_em: "2026-10-16"
 ---
 
@@ -465,7 +465,7 @@ II - assegurem a destinação de seu patrimônio a outra escola comunitária, fi
 
 **§ 1º** - O não-oferecimento do ensino obrigatório pelo Poder Público, ou sua oferta irregular, importa responsabilidade da autoridade competente.
 
-**§2º** - Compete ao Poder Público recensear os educandos no ensino fundamental, fazer- lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência à escola.
+**§2º** - Compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência à escola.
 
 **Art. 98-D** O Município organizará em regime de colaboração seu sistema de ensino.
 

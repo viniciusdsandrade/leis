@@ -21,7 +21,7 @@ DECRETO LEGISLATIVO N° 463, DE 16 DE ABRIL DE 2013
 
 Revoga o Decreto Legislativo n° 460, de 10 de abril de 2013.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica revogado o Decreto Legislativo n° 460, de 10 de abril de 2013.
 

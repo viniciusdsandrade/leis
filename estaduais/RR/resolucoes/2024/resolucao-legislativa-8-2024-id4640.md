@@ -689,7 +689,7 @@ VI - demais documentaçõesque se fizerem necessáriasà formalização do TCE
 
 111- existênciade servidorque atendaaos requisitosdispostosno $ 3' do artigo 43 desta resolução.
 
-**Art. 56.** O estágio obrigatório será realizado sem a concessãode bolsa-estai;io e de auxílio- transporte, sendo indispensável a contratação de seguro contra acidentes pessoais para o deferimento do estágio.
+**Art. 56.** O estágio obrigatório será realizado sem a concessãode bolsa-estai;io e de auxílio-transporte, sendo indispensável a contratação de seguro contra acidentes pessoais para o deferimento do estágio.
 
 **Parágrafo único.** A responsabilidade pela contratação do seguro de que trata o caput deste artigo deverá ser assumida pela instituição de ensino.
 

@@ -309,7 +309,7 @@ a garantia de tratamento domiciliar de saúde à pessoa com deficiência grave n
 
 IV - o desenvolvimento de programas de saúde voltados para as pessoascom deHlciência, desenvolvidos com a participação da sociedadee da família, para a efetivação da suaint-3graçãosociall a criação de rede de serviços regionalizados, descentralizadose hierarquizados em crescentes níveis de complexidade, voltada ao atendimento à saúde e à reabilitação da pessoa com deficiência, articulada com os serviços sociais, educacionais e com o trabalho;
 
-VI - o fomecimento gratuito àqueles que necessitarem dos medicamen-tos, próteses e outros recursos relativos ao tratamento, habilitação ou reabilitação, confomie as nonnas vigentes;
+VI - o fomecimento gratuito àqueles que necessitarem dos medicamentos, próteses e outros recursos relativos ao tratamento, habilitação ou reabilitação, confomie as nonnas vigentes;
 
 Vll - o papel estratégico da atuação dos agentes comunitários de saúde e das equipes de saúdeda família na disseminação das práticas e estratégiasde reabilitação baseadana comunidade;
 

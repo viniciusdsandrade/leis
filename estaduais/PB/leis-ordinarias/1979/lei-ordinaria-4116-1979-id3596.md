@@ -21,7 +21,7 @@ LEI N.° 4.116 , de 04 de dezembro de 1979 Reconhece Associação de Ut1l1- dade
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.1°** - Fica reconhecida de utilidade pú- blica, a Associação dos Moradores do Conjunto Castelo Branco, desta Capital.
+**Art.1°** - Fica reconhecida de utilidade pública, a Associação dos Moradores do Conjunto Castelo Branco, desta Capital.
 
 **Art.2º** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em con trario Palacio do Governo do Estado da Paraíba, em J•pessoa, 04 de dezembro de 1979,91° da Proclamação da Re pública.
 

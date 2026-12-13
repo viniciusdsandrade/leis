@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 Autor Ministério Préblico D.O. Nº2454 de 09/05/2014
 
-LEI COMPLEMENTAR N° 771, DE 9 DE MAIO DE 2014 Dispõe sobre a revisão geral dos vencimentos dos servidores do Ministério Público do Esta- do de Rondônia.
+LEI COMPLEMENTAR N° 771, DE 9 DE MAIO DE 2014 Dispõe sobre a revisão geral dos vencimentos dos servidores do Ministério Público do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei complementar:
 
-**Art. 1°.** Ficam reajustados em 5,87% (cinco vírgula oitenta e sete por cento) os vencimentos dos servidores efetivos e comissionados do Ministério Público do Estado de Rondônia, com efeitos financeiros a partir do mês de abril do ano de 2014, ficando alte- rados os anexos III e IV da Lei Complementar n° 303, de 26 de julho de 2004, conforme os Anexos 1 e II, respectivamente, da presente Lei Complementar.
+**Art. 1°.** Ficam reajustados em 5,87% (cinco vírgula oitenta e sete por cento) os vencimentos dos servidores efetivos e comissionados do Ministério Público do Estado de Rondônia, com efeitos financeiros a partir do mês de abril do ano de 2014, ficando alterados os anexos III e IV da Lei Complementar n° 303, de 26 de julho de 2004, conforme os Anexos 1 e II, respectivamente, da presente Lei Complementar.
 
-**Art. 2º.** As despesas resultantes da execução desta Lei Complementar correrão à conta das dotações orçamentárias consignadas ao Ministério Público Estadual, suplemen- tadas, se necessário.
+**Art. 2º.** As despesas resultantes da execução desta Lei Complementar correrão à conta das dotações orçamentárias consignadas ao Ministério Público Estadual, suplementadas, se necessário.
 
-**Art. 3º.** O reajuste previsto nesta Lei Complementar será abatido, se inferior, ao do índice de revisão geral anual eventualmente concedido, em 2014, pelo Executivo, estabe- lecido na forma do artigo 37, inciso X, da Constituição Federal.
+**Art. 3º.** O reajuste previsto nesta Lei Complementar será abatido, se inferior, ao do índice de revisão geral anual eventualmente concedido, em 2014, pelo Executivo, estabelecido na forma do artigo 37, inciso X, da Constituição Federal.
 
-**Art. 4°.** Esta Lei Complementar entra em vigor na data da sua publicação, com efei- tos financeiros conforme estabelecido no artigo 1°. ASSEMBLEIA LEGISLATIVA, 9 de maio de 2014. D Deputado HERMINTO COELHO ALE/RO Presidente
+**Art. 4°.** Esta Lei Complementar entra em vigor na data da sua publicação, com efeitos financeiros conforme estabelecido no artigo 1°. ASSEMBLEIA LEGISLATIVA, 9 de maio de 2014. D Deputado HERMINTO COELHO ALE/RO Presidente
 
 ANEXO 1 "ANEXO III TABELA DE VENCIMENTO BÁSICO PARTE I
 
@@ -47,7 +47,7 @@ VENCIMENTO BÁSICO MP-NI-01 2.498,06 MP-NI-02 2.560,51 MP-NI-03 2.624,52 2.690,1
 
 Atividades de Nível Auxiliar"
 
-VENCIMENTO BÁSI- cO MP-NA-01 1.665,38 1.707,01 MP-NA-02 1.749,68 MP-NA-03 MP-NA-04 1.793,42 MP-NA-05 1.838,25 1.884,22 MP-NA-06 MP-NA-07 1.931,32 MP-NA-08 1.979,60 MP-NA-09 2.029,09 2.079,82 MP-NA-10 2.131,83 MP-NA-11 MP-NA-12 2.185,11 MP-NA-13 2.239,75 MP-NA-14 2.295,73 2.353,13 MP-NA-15 2.411,95 MP-NA-16 MP-NA-17 2.472,24 2.534,05 MP-NA-18 MP-NA-19 2.597,41 2.662,33 MP-NA-20 MP-NA-21 2.728,89 MP-NA-22 2.797,13 MP-NA-23 2.867,04 MP-NA-24 2.938,71 MP-NA-25 3.012,1łł 3.087,50 MP-NA-26 MP-NA-27 3.164,67 MP-NA-28 3.243,78 MP-NA-29 3.324,8ą MP-NA-30 3.408,00
+VENCIMENTO BÁSIcO MP-NA-01 1.665,38 1.707,01 MP-NA-02 1.749,68 MP-NA-03 MP-NA-04 1.793,42 MP-NA-05 1.838,25 1.884,22 MP-NA-06 MP-NA-07 1.931,32 MP-NA-08 1.979,60 MP-NA-09 2.029,09 2.079,82 MP-NA-10 2.131,83 MP-NA-11 MP-NA-12 2.185,11 MP-NA-13 2.239,75 MP-NA-14 2.295,73 2.353,13 MP-NA-15 2.411,95 MP-NA-16 MP-NA-17 2.472,24 2.534,05 MP-NA-18 MP-NA-19 2.597,41 2.662,33 MP-NA-20 MP-NA-21 2.728,89 MP-NA-22 2.797,13 MP-NA-23 2.867,04 MP-NA-24 2.938,71 MP-NA-25 3.012,1łł 3.087,50 MP-NA-26 MP-NA-27 3.164,67 MP-NA-28 3.243,78 MP-NA-29 3.324,8ą MP-NA-30 3.408,00
 
 ANEXO II "ANEXO IV TABELAS DE VENCIMENTO DOS CARGOS EM COMISSÃO E DE GRATIFICAÇÃO DAS FUNÇÕES DE CONFIANÇA PARTE I Atividades de Direção e Assessoramento Superior
 

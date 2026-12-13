@@ -91,7 +91,7 @@ II - matéria estranha: limites de acidez ou alcalinidade;
 
 III - matéria estranha: limites para metais extraíveis;
 
-IV - lubriﬁcante;
+IV - lubrificante;
 
 V - tolerâncias na capacidade graduada;
 
@@ -111,7 +111,7 @@ I - matéria estranha: geral;
 
 II - matéria estranha: limites para metais extraíveis e limites para acidez ou alcalinidade;
 
-III - lubriﬁcação;
+III - lubrificação;
 
 IV - tamanhos de seringas e escalas graduadas: geral;
 
@@ -123,7 +123,7 @@ VII - tamanhos de seringas e escalas graduadas: numeração da escala;
 
 VIII - tamanhos de seringas e escalas graduadas: comprimento mínimo da escala;
 
-IX - dimensões: cilindro e ﬂange;
+IX - dimensões: cilindro e flange;
 
 X - haste/êmbolo;
 

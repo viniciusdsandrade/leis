@@ -22,7 +22,7 @@ Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MNI N�
 
 d) no mês seguinte ao do vencimento, os títulos vencidos e não liquidados devem ser transferidos para a faixa de recursos próprios livres.
 
-Item excluído 12 — O estabelecimento bancário deve remeter ao Banco Central/Departamento do Crédito Rural, em via única, até o dia 20 do mês seguinte, discriminação dos créditos de co- mercialização de bovinos para abate (Documentos n° 3 e 4 — MCR 18), consignando, conforme o caso:
+Item excluído 12 — O estabelecimento bancário deve remeter ao Banco Central/Departamento do Crédito Rural, em via única, até o dia 20 do mês seguinte, discriminação dos créditos de comercialização de bovinos para abate (Documentos n° 3 e 4 — MCR 18), consignando, conforme o caso:
 
 a) os saldos das aplicações no último dia útil do mês anterior, relacionados por agências operadoras;
 

@@ -108,7 +108,7 @@ SUPREMA
 
 JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA / 54.516.661/0001-01
 
-Cateter THERMOCOOL SMARTTOUCH SF Dual Energy
+Cateter THERMOCOOL SMARTTOUCH™ SF Dual Energy
 
 25351.165873/2025-74 / 80145901997
 
@@ -154,19 +154,19 @@ Prime Sensor Card CCS Comp
 
 8433 - IVD - Registro de produto / 1313636258
 
-Stat Profile Prime Plus® MicroSensor Card BUN, Creatinine
+Stat Profile Prime Plus® MicroSensor Card™ BUN, Creatinine
 
 25351.178014/2025-45 / 81175310123
 
 8433 - IVD - Registro de produto / 1313487252
 
-Stat Profile Prime Plus® MicroSensor Card with COOX
+Stat Profile Prime Plus® MicroSensor Card™ with COOX
 
 25351.177924/2025-19 / 81175310121
 
 8433 - IVD - Registro de produto / 1313278254
 
-Stat Profile Prime Plus® MicroSensor Card
+Stat Profile Prime Plus® MicroSensor Card™
 
 25351.177972/2025-07 / 81175310122
 

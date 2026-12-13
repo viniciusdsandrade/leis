@@ -20,4 +20,4 @@ Na Portaria SEDEC/MIDR n° 1338, de 24 de abril de 2026, publicada no Diário Of
 
 **Art. 1º** Prorrogar o prazo de execução das ações de Proteção e Defesa Civil no Município de Teófilo Otoni - MG até 24/10/2026.
 
-Leia- se: Art. 1º Renovar o prazo de execução das ações de Proteção e Defesa Civil no Município de Teófilo Otoni - MG até 20/10/2026.
+Leia-se: Art. 1º Renovar o prazo de execução das ações de Proteção e Defesa Civil no Município de Teófilo Otoni - MG até 20/10/2026.

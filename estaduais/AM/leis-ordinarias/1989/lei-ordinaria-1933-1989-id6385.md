@@ -19,7 +19,7 @@ LEI Nº 1933 de 20/12/1989
 
 AUTORIZA o Poder Executivo a realizar concessão de Direito Real de uso de Imóvel que menciona ao Sindicato dos Jornalistas Profissionais do Estado do Amazonas. ( 2º Edição )
 
-**Art. 1º** - Fica o Poder Executivo autorizado a fir-mar com o SINDICATO DOS JORNALISTAS PROFISSIONAIS DO ESTADO DO AMAZONAS termo de Concessão de Direito Real de Uso, referente ao imóvel pertencente ao patrimônio publico estadual, constituído de um prédio de alvenaria, situado na Praça Santos Dumont s/n, devidamente registrado no Cartório de Registro de Imóveis doMLMF:. 2º Ofício, da Comarca de Manaus, sob o número de ordem 549, às fls. 120, do Livro 3-A.
+**Art. 1º** - Fica o Poder Executivo autorizado a firmar com o SINDICATO DOS JORNALISTAS PROFISSIONAIS DO ESTADO DO AMAZONAS termo de Concessão de Direito Real de Uso, referente ao imóvel pertencente ao patrimônio publico estadual, constituído de um prédio de alvenaria, situado na Praça Santos Dumont s/n, devidamente registrado no Cartório de Registro de Imóveis doMLMF:. 2º Ofício, da Comarca de Manaus, sob o número de ordem 549, às fls. 120, do Livro 3-A.
 
 **§ 1º** - A concessão do imóvel descrito neste artigo destina-se, única e exclusivamente, à instalação e funcionamento da sede do Sindicato dos Jornalistas Profissionais do Estado do Amazonas, não podendo ser objeto de qualquer outra destinação.
 
@@ -27,13 +27,13 @@ AUTORIZA o Poder Executivo a realizar concessão de Direito Real de uso de Imóv
 
 **Art. 2º** - O imóvel concedido reverterá, automaticamente, ao patrimônio do Estado do Amazonas, se no prazo de 02 (dois) anos, a contar da data da vigência desta lei, a entidade concessionária não lhe houver dado a destinação legal prevista.
 
-**Art. 3º** - É terminantemente defeso à entidade conces-sionária dispor do imóvel para outro fim, mediante cessão do todo ou em parte a terceiros, hipótese geradora de perda automáti-ca da concessão.
+**Art. 3º** - É terminantemente defeso à entidade concessionária dispor do imóvel para outro fim, mediante cessão do todo ou em parte a terceiros, hipótese geradora de perda automática da concessão.
 
 **Art. 4º** - A concessão de que se trata terá vigência de 10 (dez) anos, a contar da data desta lei, podendo ser prorrogada ou ensejar definitiva doação, a critério do Poder Executivo.
 
-Parágrafo Único - Consumada a efetiva destinação e ocupação do imóvel, na forma desta lei, e havendo interesse do Po-der Executivo Estadual em doá-lo à entidade concessionária, fica autorizado a fazê-lo, após o período da concessão, nos moldes da legislação em vigor.
+Parágrafo Único - Consumada a efetiva destinação e ocupação do imóvel, na forma desta lei, e havendo interesse do Poder Executivo Estadual em doá-lo à entidade concessionária, fica autorizado a fazê-lo, após o período da concessão, nos moldes da legislação em vigor.
 
-**Art. 5º** - Fica a Procuradoria Geral do Estado autori-zada a adotar as providências necessárias à efetivação da concessão.
+**Art. 5º** - Fica a Procuradoria Geral do Estado autorizada a adotar as providências necessárias à efetivação da concessão.
 
 **Art. 6º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

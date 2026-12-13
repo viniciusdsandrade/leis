@@ -221,7 +221,7 @@ Lei Orgânica. $ 5e As indenizaçõessão parcelaseventuaispagas ao Procurador d
 
 - por desempenho de função de gestão ou exercício de chefia ou assessoramento, nos percentuais previstos nos $$ 1e a 4e do artigo 31 desta lei
 
-IV - auxílio- alimentação: pago em pecúnia, limitado a 10% Idez por cento) do subsídio do Procurador do Estado Substituto, regulamentado por ato do Conselho de Procuradores, na forma do $4g do artigo 6Qdesta Lei."
+IV - auxílio-alimentação: pago em pecúnia, limitado a 10% Idez por cento) do subsídio do Procurador do Estado Substituto, regulamentado por ato do Conselho de Procuradores, na forma do $4g do artigo 6Qdesta Lei."
 
 **Art. 22.** Ficam criados. no âmbito da Procuradoria Geral do Estado, as seguintes funções e cargos:
 

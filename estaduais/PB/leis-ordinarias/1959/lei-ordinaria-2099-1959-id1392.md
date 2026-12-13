@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.099 de 8 de Maio de 19 59 Autoriza o Govêrno do Estado a construir ur Gruro Is- c: lar no município de Joazeiri- nito •
 
-O Governador do Estado da Paraíba: Pago saber que o Poder Logislativo decret. e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Pago saber que o Poder Logislativo decret. e eu sanciono a seguinte Lei:
 
 **Art. 18** - Pica o Govêrno do Istado autorizado a cong truir un Grupo Tocolar, no lugar Tenório, distrito de Fosseirinho, nes te Istado. irt. 2º - Ã aberto un crédito especial de C$ ...... 250.000,00 (duzentos e cinquenta mil cruzeiros), para fazer fuce de - desrêsas reteminados no art. anterior.
 

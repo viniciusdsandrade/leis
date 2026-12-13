@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apro
 
 **Art. 1º** Fica instituído o Dia Estadual do Comunicador, que será comemorado anualmente em todo o estado de Roraima, no dia 4 de janeiro, data de fundação da Rádio Roraima, emissora pioneira na comunicação do estado.
 
-**Parágrafo único.** Consideram-se comunicadores os proﬁssionais das áreas de jornalismo, publicidade e propaganda, relações públicas, radialistas, proﬁssionais de marketing, assessoria de comunicação organizacional, repórter e apresentador de rádio e TV, social mídia, youtubers e influenciadores digitais.
+**Parágrafo único.** Consideram-se comunicadores os profissionais das áreas de jornalismo, publicidade e propaganda, relações públicas, radialistas, profissionais de marketing, assessoria de comunicação organizacional, repórter e apresentador de rádio e TV, social mídia, youtubers e influenciadores digitais.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ABSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 4,084, DE 30 DE JULHO DE 19 79. Cria o Distrito de Melancias no Município de Santa Helena e dá outras ' providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica criado no município de Santa Helena o Dis trito Judiciário e Administrativo denominado Melancias com sede no povoado de igual nome, que é elevado à categoria de Vila.
 
@@ -29,7 +29,7 @@ a) Ao Norte, limita-se com os municípios de Antenor Navar ro e Triunfo;
 
 b) Ao Sul, com o Distrito de Várzea da Ema no mmicípio ' de Santa Helena;
 
-c) A Oeste, com os limites naturais do Município de San- ta Helena;
+c) A Oeste, com os limites naturais do Município de Santa Helena;
 
 d) A Leste, com o município de Antenor Navarro, fil
 

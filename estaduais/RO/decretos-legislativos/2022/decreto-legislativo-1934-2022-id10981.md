@@ -45,11 +45,11 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 Decretos Legislativos n° 627, de 30 de março de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao Senhor RODRIGO JACON JACOB, pelos rele- vantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Legislativo ao Senhor RODRIGO JACON JACOB, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-DECRETO LEGISLATIVO N° 1.935, DE 7 DE NOVEMBRO DE 2022. Concede o Título Honorífico de Cidadão do Esta- do de Rondônia ao 1° TEM PM Ronald Lázaro Borges Ribeiro.
+DECRETO LEGISLATIVO N° 1.935, DE 7 DE NOVEMBRO DE 2022. Concede o Título Honorífico de Cidadão do Estado de Rondônia ao 1° TEM PM Ronald Lázaro Borges Ribeiro.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 

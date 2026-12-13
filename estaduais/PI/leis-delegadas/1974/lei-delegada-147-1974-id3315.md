@@ -21,7 +21,7 @@ Lei n. J47 Dispõe sobre os cargos de técni cos em educação, e dá outras pro
 
 **Art. 19** - São excluidos e extintos, pela presente Lei- Delegada, do Quadro Suplementar constante da Lei nº3.278, de 10 de junho de 1974, os cargos de técnico em educação.
 
-**Art. 2º** - Os atuais ocupantes dos cargos extintos pela presen- te Lei-Delegada serão enquadrados nas carreiras de Programador e Técnico ' Auxiliar, respectivamente, os que sejam portadores de diplomas de nível' superior e de nível médio.
+**Art. 2º** - Os atuais ocupantes dos cargos extintos pela presente Lei-Delegada serão enquadrados nas carreiras de Programador e Técnico ' Auxiliar, respectivamente, os que sejam portadores de diplomas de nível' superior e de nível médio.
 
 **Art. 3º** - O enquadramento de que trata o artigo anterior se dará nas classes de Assistente, A, B e C, desde que o funcionério conte com até dois anos, quatro, seis e mais de seis anos de exercício no cargo extinto' respectivamente, mantida a natureza do seu enquadramento.
 

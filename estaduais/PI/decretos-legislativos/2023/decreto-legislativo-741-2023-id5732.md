@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Po
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** Fica atribuído o título de cidadã honorária piauiense a Verônica Acioly de Vasconcelos, atual Subdefensora Pública Geral do Piauí, natural do Estado de Pernambuco, e com a atuação proﬁssional na Defensoria Pública e no Núcleo de Defesa da Mulher em Situação de Violência, no Estado do Piauí.
+**Art. 1º** Fica atribuído o título de cidadã honorária piauiense a Verônica Acioly de Vasconcelos, atual Subdefensora Pública Geral do Piauí, natural do Estado de Pernambuco, e com a atuação profissional na Defensoria Pública e no Núcleo de Defesa da Mulher em Situação de Violência, no Estado do Piauí.
 
 **Art. 2º** A entrega da honraria será feita em Sessão Solene na Assembleia Legislativa do Estado do Piauí.
 
@@ -53,7 +53,7 @@ Senhora Verônica Acioly de Vasconcelos,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-la de que, acolhendo proposição do Deputado Fábio Novo, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir-lhe o Título de Cidadã Piauiense, materializado através do Decreto Legislativo nº 741, de 21 de julho de 2023, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

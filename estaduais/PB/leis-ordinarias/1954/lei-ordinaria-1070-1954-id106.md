@@ -23,11 +23,11 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 #### CAPÍTULO I Ra Universidade e seus fins
 
-**Art. 10** - É criada a Universidade da Paraiba, com sede na cidade de João Pessoa, capital do Estado, instituição de ensino superior e de alta pesquisa, com personalidade jurídica, dotada de autonomia administrativa, financeira, didática e disci- plinar, nos têrmos da legislação federal e dos Estatutos que a re gulamentarão.
+**Art. 10** - É criada a Universidade da Paraiba, com sede na cidade de João Pessoa, capital do Estado, instituição de ensino superior e de alta pesquisa, com personalidade jurídica, dotada de autonomia administrativa, financeira, didática e disciplinar, nos têrmos da legislação federal e dos Estatutos que a re gulamentarão.
 
 **Art. 29** - A Universidade da Paraíba tem por finalidades:
 
-a) ministrar, manter, desenvolver e aperfei - çoar o ensino superior nos institutos que a compõem, bem como ou tras modalidades de ensino necessárias à realização de seus obje- tivos;
+a) ministrar, manter, desenvolver e aperfei - çoar o ensino superior nos institutos que a compõem, bem como ou tras modalidades de ensino necessárias à realização de seus objetivos;
 
 b) promover e estimular, pela pesquisa e al - tos estudos, o progresso e aperfeiçoamento da cultura filosófica, científica, literária e artística;
 
@@ -39,7 +39,7 @@ Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL, 2-outubro-1954
 
 a) incentivar a difusão e vulgarização dos conhecimentos f1losóficos, científicos, literários e artísticos, concorrendo para a elevação e engrandecimento material e espiritual da Nação;
 
-e) facilitar a educação física dos estudantes e aperfei- çoar-lhes a formação moral e cívica;
+e) facilitar a educação física dos estudantes e aperfeiçoar-lhes a formação moral e cívica;
 
 f) contribuir para o desenvolvimento da solidariedade hu mana, especialmente no campo social e cultural, em defesa da civil1- zação.
 
@@ -55,11 +55,11 @@ f) contribuir para o desenvolvimento da solidariedade hu mana, especialmente no 
 
 - 3 -
 
-Art. 5e - Por deliberação do Conselho Universitário, e na forma da legislação em vigor, a Universidade da Paraíba poderá promo - ver a criação e 6 funcionamento de novos cursos ou institutos; a in - corporação de cursos ou institutos já existentes; a fusão ou o desdo- bramento de qualquer deles.
+Art. 5e - Por deliberação do Conselho Universitário, e na forma da legislação em vigor, a Universidade da Paraíba poderá promo - ver a criação e 6 funcionamento de novos cursos ou institutos; a in - corporação de cursos ou institutos já existentes; a fusão ou o desdobramento de qualquer deles.
 
 **Parágrafo único** - Poderá fazer parte da Universidade da Paraíba a Escola Superior de Agronomia do Nordeste, localizada no muni cípio de Areia, dependendo a incorporação de autorização do Govêrno Fg deral.
 
-**Art. 60** - Será disciplinado em Regulamento o funcionamen- to dos cursos de caráter propedêutico, técnico ou de aplicação de gráu médio, anexo a estabelecimentos integrantes da Universidade e aos mes- mos subordinados didatica e administrativamente.
+**Art. 60** - Será disciplinado em Regulamento o funcionamento dos cursos de caráter propedêutico, técnico ou de aplicação de gráu médio, anexo a estabelecimentos integrantes da Universidade e aos mesmos subordinados didatica e administrativamente.
 
 **Art. 78** - O estabelecimento de ensino superior para incor poração à Universidade deverá provar:
 
@@ -71,7 +71,7 @@ c) - que está devidamente reconhecido pelo Govêrno Fede - ral.
 
 **§ 10** - Não sera permitida a incorporação de estabelecimen to de ensino ou instituto superior de que haja congênere na Universida de •
 
-**§ 20** - Independentemente de incorporação, quaisquer 1nst1 tuições públicas ou privadas poderão colaborar com a Universidade, me- diante acôrdos especiais firmados entre as mesmas e o Reitor da Univer sidade, quando autorizado pelo Consolhe-Timeitário.
+**§ 20** - Independentemente de incorporação, quaisquer 1nst1 tuições públicas ou privadas poderão colaborar com a Universidade, mediante acôrdos especiais firmados entre as mesmas e o Reitor da Univer sidade, quando autorizado pelo Consolhe-Timeitário.
 
 - 4 -
 
@@ -89,7 +89,7 @@ c) Reitoria.
 
 **Art. 10** - Compete à Assembléia Universitária:
 
-a) tomar conhecimento do plano anual de trabalhos da Uni- versidade;
+a) tomar conhecimento do plano anual de trabalhos da Universidade;
 
 b) tomar conhecimento do relatório das atividades e del1- berações do ano anterior;
 
@@ -101,7 +101,7 @@ a) do Reitor, como presidente;
 
 b) dos Diretores de estabelecimentos de ensino superior in tegrantes da Universidade;
 
-c) de um representante de cada congregação désses estabe- lecimentos eleito por voto secreto pela Congregação respectiva;
+c) de um representante de cada congregação désses estabelecimentos eleito por voto secreto pela Congregação respectiva;
 
 d) do Presidente do Diretório Univefeitario dos Estudan - tes•
 
@@ -123,7 +123,7 @@ c) aprovar os regimentos organizados por cada uma das escolas congregadas e enca
 
 d) aprovar as propostas dos orçamentos anuais das esco las congregadas mantidas ou subvencionadas pelo Estado;
 
-e) resolver sôbre os mandatos universitários e os cur- sos e conferências de extenção;
+e) resolver sôbre os mandatos universitários e os cursos e conferências de extenção;
 
 f) deliberar sôbre assuntos didáticos de ordem geral;
 
@@ -135,19 +135,19 @@ J) deliberar sôbre questões omissas dos Estatutos e Rg gimentos Internos;
 
 - 6 -
 
-k) deliberar sôbre a concessão de títulos honoríficos da Universidade e instituir prêmios como recompensa de atividades escola- res; 1) propor ao Ministério da Educação a incorporação a Uni versidade de novos institutos de pesquisas técnicas ou científicas ou de ensino superior, bem como a criação, fusão, desdobramento ou supreg são de cadeira;
+k) deliberar sôbre a concessão de títulos honoríficos da Universidade e instituir prêmios como recompensa de atividades escolares; 1) propor ao Ministério da Educação a incorporação a Uni versidade de novos institutos de pesquisas técnicas ou científicas ou de ensino superior, bem como a criação, fusão, desdobramento ou supreg são de cadeira;
 
 m) exercer quaisquer outras atribuições constantes dos Estatutos da Universidade não especificadas nesta Le1.
 
-**Parágrafo único** - O Regimento Interno do Conselho dispo- rá sôbre a ordem dos seus trabalhos, composição e funcionamento de suas comissões permanentes.
+**Parágrafo único** - O Regimento Interno do Conselho disporá sôbre a ordem dos seus trabalhos, composição e funcionamento de suas comissões permanentes.
 
-**Art. 14** - A Reitoria, representada na pessoa do Reitor, é o órgão executivo central que coordena, fiscaliza e superintende tô das as atividades universitárias. É exercida pelo Reitor e abrange y na secretaria geral, com os necessários serviços de administração, e outros departamentos, na conformidade do que fôr estipulado pelos Es- tatutos da Universidade.
+**Art. 14** - A Reitoria, representada na pessoa do Reitor, é o órgão executivo central que coordena, fiscaliza e superintende tô das as atividades universitárias. É exercida pelo Reitor e abrange y na secretaria geral, com os necessários serviços de administração, e outros departamentos, na conformidade do que fôr estipulado pelos Estatutos da Universidade.
 
 **Art. 15** - O Reitor será nomeado pelo Govêrno do Estado , devendo a escolha recair em nome constante de uma lista triplice, or ganizada em votação uninominal pelo Conselho Universitário.
 
 **Parágrafo único** - O Reitor será nomeado em comissão pelo prazo de três anos, podendo ser reconduzido, desde que seja novamente incluido na lista tríplice.
 
-**Art. 16** - A reitoria será exercida, nas faltas e impedi- mentos do Reitor, pelo Vice-Reitor, eleitos pelo Conselho Universita- r1o, na forma prescrita pelos Estatutos.
+**Art. 16** - A reitoria será exercida, nas faltas e impedimentos do Reitor, pelo Vice-Reitor, eleitos pelo Conselho Universita- r1o, na forma prescrita pelos Estatutos.
 
 **Art. 17** - São atribuições do Reitor:
 
@@ -181,19 +181,19 @@ o) apresentar anualmente às autoridades estaduais um rela tório minucioso sôb
 
 p) admitir professores interinos nos impedimentos dos ca tedráticos, por prazo 1gual ou inferior a trinta (30) dias}
 
-q) submeter ao Conselho Universitário, até 31 de Janeiro e ao Ministério da Educação até 30 de abr11, minucioso relatório sô- bre as atividades da Universidade}
+q) submeter ao Conselho Universitário, até 31 de Janeiro e ao Ministério da Educação até 30 de abr11, minucioso relatório sôbre as atividades da Universidade}
 
 r) desempenhar as demais atribuições não especificadas na presente le1, mas inerentes à função de Reitor e que deverão ser estabelecidas pelos Estatutos.
 
-**Art. 18** - O Reitor poderá vetar as resoluções do Conse- lho Universitário até três (3) dias úteis depois da sessão em que te nham sldo tomadas. Vetada uma resolução, o Reitor convocará imedia- tamente o Conselho Universitário para em sessão a ser realizada den- tro de dez (10) dias, tomar conhecimento das razões do veto. A re - Jeição do veto pelo voto da maioria absoluta, dos membros do Conse - lho Universitário, importará na aprovação definitiva da resolução.
+**Art. 18** - O Reitor poderá vetar as resoluções do Conselho Universitário até três (3) dias úteis depois da sessão em que te nham sldo tomadas. Vetada uma resolução, o Reitor convocará imediatamente o Conselho Universitário para em sessão a ser realizada dentro de dez (10) dias, tomar conhecimento das razões do veto. A re - Jeição do veto pelo voto da maioria absoluta, dos membros do Conse - lho Universitário, importará na aprovação definitiva da resolução.
 
 **Art. 19** - O Reitor usará nas solenidades universitárias de vestes talares com o distintivo de suas altas funções, estabeleci do pelo Regimento Interno da Universidade.
 
-**Art. 20** - O cargo de Reitor não pode ser exercido cumu- lativamente com o de Diretor de qualquer das unidades congregadas, e o seu titular é dispensado do exercício da cátedra.
+**Art. 20** - O cargo de Reitor não pode ser exercido cumulativamente com o de Diretor de qualquer das unidades congregadas, e o seu titular é dispensado do exercício da cátedra.
 
 #### CAPÍTULO IV Do patrimônio, dos recursos e do regime financeiro
 
-**Art. 21** - O patrimônio da Universidade será administra- do pelo Reitor com observância das condições legais e regulamentares, e é constituido:
+**Art. 21** - O patrimônio da Universidade será administrado pelo Reitor com observância das condições legais e regulamentares, e é constituido:
 
 a) pelos bens móveis e imóveis, instalações, títulos e outros bens que lhe forem cedidos pelos Poderes Publicos, destinados a sua administração e ao seu funcionamento;
 
@@ -227,7 +227,7 @@ d) taxas, emolumentos e rendas eventuais.
 
 **Art. 27** - O regime financeiro da Universidade coincidira com o ano civil e obedecerá aos seguintes preceitos:
 
-a) o orçamento embora unitário, discriminara a receita e despesa das diversas escolas congregadas tendo em vista as normas es- tatuárias a respeito e a situação financeira peculiar a cada uma de - las;
+a) o orçamento embora unitário, discriminara a receita e despesa das diversas escolas congregadas tendo em vista as normas estatuárias a respeito e a situação financeira peculiar a cada uma de - las;
 
 b) a proposta orçamentária será acompanhada de Justifica ção com a indicação dos planos de trabalho correspondente;
 
@@ -235,7 +235,7 @@ c) os saldos de cada exercício serão lançados no fundo patrimonial ou em fund
 
 d) durante o exercício financeiro poderão ser abertos cré ditos adicionals, desde que as necessidades do serviço o exijam e ha Ja recursos disponíveis.
 
-**Art. 28** - Para a realização de planos cuja execução pos- sa exceder a um exercício, as despesas previstas serão aprovadas glo- balmente, consignando-se nos orçamentos seguintes as respectivas doa- ções.
+**Art. 28** - Para a realização de planos cuja execução possa exceder a um exercício, as despesas previstas serão aprovadas globalmente, consignando-se nos orçamentos seguintes as respectivas doações.
 
 **Art. 29** - A prestação anual de contas será feita até 31 de março e contará além de outros os seguintes elementos:
 
@@ -249,9 +249,9 @@ d) quadro comparativo entre a despesa fixada e a despesa realizada.
 
 - 11 -
 
-**Art. 30** - A lei que frizar anualmente a despesa do Esta do da Paraíba consignara a subvenção necessaria ao pagamento de todo o pessoal permanente e extraordinário da Reitoria e ao custeio dos seus programas de atividades como o total de subvenções a serem dis- tribuidas pela Reitoria às escolas congregadas na Universidade e ain da, a verba necessária ao material indispensável, encargos e servi - ços, obras e equipamentos da Reitoria e das Escolas subvencionadas.
+**Art. 30** - A lei que frizar anualmente a despesa do Esta do da Paraíba consignara a subvenção necessaria ao pagamento de todo o pessoal permanente e extraordinário da Reitoria e ao custeio dos seus programas de atividades como o total de subvenções a serem distribuidas pela Reitoria às escolas congregadas na Universidade e ain da, a verba necessária ao material indispensável, encargos e servi - ços, obras e equipamentos da Reitoria e das Escolas subvencionadas.
 
-**§ 10** - As doações referentes ao pessoal docente e admi- nistrativo serão pagas pela Secretaria das Finanças, segundo as fo - lhas de exercício expedidas mensalmente pela Reitoria.
+**§ 10** - As doações referentes ao pessoal docente e administrativo serão pagas pela Secretaria das Finanças, segundo as fo - lhas de exercício expedidas mensalmente pela Reitoria.
 
 **§ 2°** - As doações destinadas a subvenções entre as di versas escolas congregadas, bem como as que se destinam ao material, encargos e serviços, obras e equipamentos serão depositadas no iní - cio de cada ano financeiro em estabelecimento bancario a disposição do Reitor da Universidade, o qual movimentara a dita conta por meio de cheques, à medida das necessidades.
 
@@ -259,7 +259,7 @@ d) quadro comparativo entre a despesa fixada e a despesa realizada.
 
 #### CAPÍTULO I Disposições Gerais
 
-**Art. 32** - OsEstatutos da Universidade da Paraíba, que de verão ser aprovados pelo Govêrno Federal, reger-se-ão pelas normas traçadas pela legislação federal e disporão sôbre a organização e o- rientação geral dos trabalhos didáticos e administrativos, admissão de professores e alunos, seus direitos e deveres, regime disciplinar, admissão de pessoal indispensável à administração, atribuições dos diversos órgãos universitários não previstos na presente lei.
+**Art. 32** - OsEstatutos da Universidade da Paraíba, que de verão ser aprovados pelo Govêrno Federal, reger-se-ão pelas normas traçadas pela legislação federal e disporão sôbre a organização e orientação geral dos trabalhos didáticos e administrativos, admissão de professores e alunos, seus direitos e deveres, regime disciplinar, admissão de pessoal indispensável à administração, atribuições dos diversos órgãos universitários não previstos na presente lei.
 
 - 12 -
 
@@ -267,15 +267,15 @@ d) quadro comparativo entre a despesa fixada e a despesa realizada.
 
 **Art. 34** - O regime didático obedecerá aos padrões míninoseg tabelecidos na legislação federal.
 
-**Art. 35** - As condições gerais da nomeação, licenciamento, de missão, dispensa e aposentadoria dos servidores públicos lotados na Uni- versidade são as estabelecidas na legislação Estadual.
+**Art. 35** - As condições gerais da nomeação, licenciamento, de missão, dispensa e aposentadoria dos servidores públicos lotados na Universidade são as estabelecidas na legislação Estadual.
 
-**Parágrafo único** - Para a nomeação ou admissão de professo - res a Universidade cumprira o que fôr estabelecido na legislação especi- al que rege o assunto, respeitados, porém, os direitos adquiridos pelos fundadores das entidades incorporadas.
+**Parágrafo único** - Para a nomeação ou admissão de professo - res a Universidade cumprira o que fôr estabelecido na legislação especial que rege o assunto, respeitados, porém, os direitos adquiridos pelos fundadores das entidades incorporadas.
 
-**Art. 36** - As disposições dos Bstatutos da Universidade ou dos Regimentos Internos das escolas congregadas, que direta ou indireta- mente acarretam para o Estado obrigações não definidas em lei serão con- sideradas insubsistentes enquanto não forem aprovadas pelo Covêrno Fede- ral.
+**Art. 36** - As disposições dos Bstatutos da Universidade ou dos Regimentos Internos das escolas congregadas, que direta ou indiretamente acarretam para o Estado obrigações não definidas em lei serão consideradas insubsistentes enquanto não forem aprovadas pelo Covêrno Federal.
 
-**Art. 37** - Ficam assegurados todos os direitos em cujo gôso não se acham os membros do corpo docente e demais servidores administra tivos e técnicos lotados nas escolas particulares que são ou venham a ser incorporados à Universidade da Paraíba, nos têrmos da legislação em vigor não adquirindo, porém, a qualidade de funcionários públicos esta- duais.
+**Art. 37** - Ficam assegurados todos os direitos em cujo gôso não se acham os membros do corpo docente e demais servidores administra tivos e técnicos lotados nas escolas particulares que são ou venham a ser incorporados à Universidade da Paraíba, nos têrmos da legislação em vigor não adquirindo, porém, a qualidade de funcionários públicos estaduais.
 
-**Art. 38** - A Universidade da Paraíba procurará estabelecer articulação com as demais universidades brasileiras e com as estrangei- ras, para intercâmbio de professores, de alunos ou de qualquer elemento de ensino.
+**Art. 38** - A Universidade da Paraíba procurará estabelecer articulação com as demais universidades brasileiras e com as estrangeiras, para intercâmbio de professores, de alunos ou de qualquer elemento de ensino.
 
 **Art. 39** - Dentro do prazo de cento e vinte (120) dias, con tados da sanção desta Le1, será instalada a Universidade da Paraíba, u- ma vez congregadas unidades escolares em numero e padrões definidos em
 
@@ -285,7 +285,7 @@ lei federal.
 
 - 13 - da entidade particular deliberará sôbre a sua incorporação à Universi dade, fazendo imediata comunicação ao Chefe do Govêrno.
 
-**Art. 40** - A primeira reunião das Congregações dos estabe lecimentos oficiais e unidades congregadas será presidida pelo Gover- nador do Estado, que após declarar instalada a Universidade passará a direção dos trabalhos ao membro da assembléia que fôr eleito, na mes- ma ocasião, para dirigir os trabalhos subsequentes.
+**Art. 40** - A primeira reunião das Congregações dos estabe lecimentos oficiais e unidades congregadas será presidida pelo Governador do Estado, que após declarar instalada a Universidade passará a direção dos trabalhos ao membro da assembléia que fôr eleito, na mesma ocasião, para dirigir os trabalhos subsequentes.
 
 **Parágrafo único** - O professor eleito na forma dêste arti go dirigirá os trabalhos da Universidade até a eleição e posse do Rel tor, reguladas na forma dos Estatutos e serem aprovados pela Assem - bléia.
 

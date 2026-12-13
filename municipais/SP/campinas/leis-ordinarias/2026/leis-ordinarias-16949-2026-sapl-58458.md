@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/58458"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58458/lei_no_16.949-2026.pdf"
 sha256_fonte: "dd3c0659da81092d5c8b7ad83e5fd5be51c707d9ff160eb6a3bd8d7672de35d7"
-sha256_texto: "b4205c8b1e73817a897630ebed94f8b22c15922c6afb94079ca7f64a0256f422"
+sha256_texto: "edd057eb5f108fb878c0f2ca402318f9561b4d087b21a7a74437dfdd022e50bf"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 LEI Nº 16.949, DE 14 JULHO DE 2026
 
-Autoriza o Poder Executivo a repassar recursos oriundos do Fundo Municipal para a Defesa da Criança e do Adolescente - FMDCA para financia- mento de projetos aprovados por deliberação do Conselho Municipal dos Direitos da Criança e do Adolescente.
+Autoriza o Poder Executivo a repassar recursos oriundos do Fundo Municipal para a Defesa da Criança e do Adolescente - FMDCA para financiamento de projetos aprovados por deliberação do Conselho Municipal dos Direitos da Criança e do Adolescente.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

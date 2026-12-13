@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 **Parágrafo único.** A vaga ímpar destinada ao quinto constitucional será preenchida por membro proveniente da Ordem dos Advogados do Brasil obedecendo ao que alude o art. 94 da Constituição Federal, devendo obedecer a alternância necessária com o Ministério Público na vacância da próxima vaga reservada ao quinto constitucional." (AC)
 
-**Art. 2º** Havendo previsão orçamentária e disponibilidade ﬁnanceira, os cargos criados por esta Lei devem ser providos no prazo máximo de 1 (um) ano.
+**Art. 2º** Havendo previsão orçamentária e disponibilidade financeira, os cargos criados por esta Lei devem ser providos no prazo máximo de 1 (um) ano.
 
-**Art. 3º** Os efeitos ﬁnanceiros desta Lei Complementar ﬁcam condicionados à existência de recursos na dotação orçamentária do Poder Judiciário, bem como ao atendimento dos requisitos previstos na Lei Complementar nº 101, de 4 de maio de 2000 – Lei de Responsabilidade Fiscal.
+**Art. 3º** Os efeitos financeiros desta Lei Complementar ficam condicionados à existência de recursos na dotação orçamentária do Poder Judiciário, bem como ao atendimento dos requisitos previstos na Lei Complementar nº 101, de 4 de maio de 2000 – Lei de Responsabilidade Fiscal.
 
 **Art. 4º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

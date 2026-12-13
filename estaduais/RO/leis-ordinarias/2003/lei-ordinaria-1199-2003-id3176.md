@@ -21,7 +21,7 @@ Autoriza o Poder Executivo a abrir no Orçamento- Programa Anual do Estado de Ro
 
 A GOVERNADORA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretae eu sanciono a seguinte Lei:
 
-Art. Io Fica o Poder Executivo autorizado a abrir no Orçamento-Programa Anual do Estado de Ron dônia, em favor das unidades: Secretaria de Estado do Planejamento, Coordenação Geral e Administração - SEPLAD, Fundo Especial de Proteção Ambiental - FEPRAM e Agência de Defesa Sanitária Agrosilvo- pastoril do Estado de Rondônia - 1DARON, Crédito Adicional Suplementar até o valor de R$ 1.308.636,00 (um milhão, trezentos e oito mil, seiscentos e trinta e seis reais), indicadas no Anexo 1- Suplementa e Anexo I - Excesso, desta Lei.
+Art. Io Fica o Poder Executivo autorizado a abrir no Orçamento-Programa Anual do Estado de Ron dônia, em favor das unidades: Secretaria de Estado do Planejamento, Coordenação Geral e Administração - SEPLAD, Fundo Especial de Proteção Ambiental - FEPRAM e Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - 1DARON, Crédito Adicional Suplementar até o valor de R$ 1.308.636,00 (um milhão, trezentos e oito mil, seiscentos e trinta e seis reais), indicadas no Anexo 1- Suplementa e Anexo I - Excesso, desta Lei.
 
 **Art. 2o** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial de dotações orçamentárias, indicadas no Anexo II desta Lei e nos montantes especificados e de superávit financeiro do exercício de 2002.
 

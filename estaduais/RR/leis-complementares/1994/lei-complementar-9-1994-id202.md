@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 IA! NV 099 DE 30 DE DEZEMBRO DE 1994.
 
-"ALTERA ìk LE1 COMPLEMENTAR N0 002 DE 22 DE SETEMBRO DE 1993 - NUE INSTITUIU O CÔNICO DE ORGANIZAÇAO JUDICIÁRIA NO ES- TADO DE RORAIMA E DA OUTRAS movIunm - CIAS".
+"ALTERA ìk LE1 COMPLEMENTAR N0 002 DE 22 DE SETEMBRO DE 1993 - NUE INSTITUIU O CÔNICO DE ORGANIZAÇAO JUDICIÁRIA NO ESTADO DE RORAIMA E DA OUTRAS movIunm - CIAS".
 
 Art. 1Q - Os dinpos I s a seguir, de Lei Complementar Estadual nO 002, de 22 de selem 3, quc instituiu o Caadi go de Organização judiciaria de x:l..d,z de Poraima, passam a vige rar colo a seguinte redaçao, "Art.. 27 - "I - Cs:sar2a Vista, que conv os Municípios de Sors Msysj ] sgre;
 
@@ -39,11 +39,11 @@ b) „ .............
 
 111 ,...-- ...... .. ........ ....... ..... ....
 
-"Art. 42 - A' da 3a e 4a Vara Crir- ual. rompe- te processar e julgar todos os demais tear,- eximi nais não Cximpreendtdos na competãncia da 10 e 20 Varas." "Art.109 - ........ ............ . Parãgrafe Umlup - Fm oase de morte de mag do é assegurado aua seus dependerdes, o imanefIcita de pensão cortespoude fotalleade de sua remu- neração autorizada, na mesma data n proporção rios vencimentos dos magistrados em atividade. ua forma previste. no s e. Prortdãneia do ES1/10."
+"Art. 42 - A' da 3a e 4a Vara Crir- ual. rompe- te processar e julgar todos os demais tear,- eximi nais não Cximpreendtdos na competãncia da 10 e 20 Varas." "Art.109 - ........ ............ . Parãgrafe Umlup - Fm oase de morte de mag do é assegurado aua seus dependerdes, o imanefIcita de pensão cortespoude fotalleade de sua remuneração autorizada, na mesma data n proporção rios vencimentos dos magistrados em atividade. ua forma previste. no s e. Prortdãneia do ES1/10."
 
 1 - regras-as Weisle e vinte e eia eo por enrtid, abre o roneimente bãsi- CO¡
 
-"Art.113 -r c Poder Judiciário o pagamen- to de ajuda o das despesas da água, lua, Hotrumn e domais encargos das resi- dãncias dos Magig)rades, bem como o pagamento de combust1velapar uno em viaturas paticulares nos mesmos." ( ) 1 / "Art.114 -1)0 Pre sidente do flilbunal de Justiça, o
+"Art.113 -r c Poder Judiciário o pagamento de ajuda o das despesas da água, lua, Hotrumn e domais encargos das resi- dãncias dos Magig)rades, bem como o pagamento de combust1velapar uno em viaturas paticulares nos mesmos." ( ) 1 / "Art.114 -1)0 Pre sidente do flilbunal de Justiça, o
 
 k Vice-Presi dute, e Corregedor-Gerai de JUstiça e o
 
@@ -61,19 +61,19 @@ V e
 
 Vi
 
-"Art. 42 - Ao juin da 34 e 4a Vara Crir I compe- te processar e julgar todos os cismais t:eito^ crimi riais não compreendidos na competiThcia da ia e Varas."
+"Art. 42 - Ao juin da 34 e 4a Vara Crir I compete processar e julgar todos os cismais t:eito^ crimi riais não compreendidos na competiThcia da ia e Varas."
 
 "Axt.109 - .... 0.•f. a • • • • • ■■■ ■ • •
 
-**Parágrafo único** - rm cario de morte do magirada do é assegurado aos seus dependerá es, o beneficio de pensão correspondente à totalidade de sua remu- neração autorizada, na mesma data e proporção dos vencimentos dos magistrados em atividade, na forma prevista nu sistema de Previdência do Estado." "Art.112 ...... ....... ...... 1 -serent:3.ç:io de 125% (cento e vinte e chi co por cento), incidentes, sobre e nencimento bási- co:"
+**Parágrafo único** - rm cario de morte do magirada do é assegurado aos seus dependerá es, o beneficio de pensão correspondente à totalidade de sua remuneração autorizada, na mesma data e proporção dos vencimentos dos magistrados em atividade, na forma prevista nu sistema de Previdência do Estado." "Art.112 ...... ....... ...... 1 -serent:3.ç:io de 125% (cento e vinte e chi co por cento), incidentes, sobre e nencimento básico:"
 
-"Axt.113 - E defeso aa Poder dudiciãri.o o pagamen- to de ajuda de custo para moradia e das despesas de água, luz, telefone e demais encargos das resi- dências doe Magic,Lradco, bem como o pagamento de combustível nnIp uso em viaturas particulares d(n mesmos:" • "Art.114 -\0 litoideute do .:ibunal de justiça, o Vice-Pres\*pte, c Corregedor-Gerai de Justiça e o
+"Axt.113 - E defeso aa Poder dudiciãri.o o pagamento de ajuda de custo para moradia e das despesas de água, luz, telefone e demais encargos das residências doe Magic,Lradco, bem como o pagamento de combustível nnIp uso em viaturas particulares d(n mesmos:" • "Art.114 -\0 litoideute do .:ibunal de justiça, o Vice-Pres\*pte, c Corregedor-Gerai de Justiça e o
 
 1.111(111Ni I 1 H ' 1.131 ui 01( IIOIL1N.14
 
 Diretor do Reto perceberãO pe9 o exereleio de suas fanares, .rcentual de 30% (trinta por
 
-cento). 21% ( cismo por conto), 20% (vin- te por cento) (dez por cento), respectiva- mente, incidentes snbre os seus vencimentos".
+cento). 21% ( cismo por conto), 20% (vinte por cento) (dez por cento), respectivamente, incidentes snbre os seus vencimentos".
 
 "Art.123 - (/) consertes. 1/3 (um natt int perieuo Eãrias coieli em ai 0 selvie(ta com pelo iU:j11L1 a I) eC3insid-
 
@@ -83,7 +83,7 @@ T.
 
 s) tsbeliFiss de neta Civil, Protestos e Registro Cdvii de Te turais e jurídicas. Titulares dos Cartb 14 e 24 Ofícios."
 
-t'Art. 250 Ne n se .cniços de tieg1site de. 111%te de Notas, Raoistre Pt )teste 9 Ret.istre de Peesoan Naturais e .1uni:finas, remem, serão cria- dos e Isstdis3çbs seves Cartf.Tio4 / sa Comarca de Eoa Vistes .1 quando a população da Comar c a ultrapassar a 240.400 (044entas r uai:mons mil) habitantes
+t'Art. 250 Ne n se .cniços de tieg1site de. 111%te de Notas, Raoistre Pt )teste 9 Ret.istre de Peesoan Naturais e .1uni:finas, remem, serão criados e Isstdis3çbs seves Cartf.Tio4 / sa Comarca de Eoa Vistes .1 quando a população da Comar c a ultrapassar a 240.400 (044entas r uai:mons mil) habitantes
 
 voin- taaps0(13nts 1E0.400 (Cento e s ou nova.. Tração 41(u11 o)) (3113tx.sni(dei 004 t 1101) 41(1) rn mais habitant s().
 

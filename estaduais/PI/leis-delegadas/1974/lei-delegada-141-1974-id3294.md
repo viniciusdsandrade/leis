@@ -29,7 +29,7 @@ II - Representá-lo social e politicamente, inclusive em suas rela ções com os
 
 III - Coordenar suas relações sociais e políticas;
 
-IV - preparar e encaminhar o expediente adninistrativo do Governa- dor;
+IV - preparar e encaminhar o expediente adninistrativo do Governador;
 
 ESTADOs de 10 de agosto de 1974 Lei
 
@@ -45,7 +45,7 @@ II - Representá-lo social e politicamente, inclusive em suas rela ções com os
 
 III - Coordenar suas relações sociais e políticas;
 
-IV - preparar e encaminhar o expediente adninistrativo do Governa- dor;
+IV - preparar e encaminhar o expediente adninistrativo do Governador;
 
 V - preparar a agenda diária de despachos e audiências do Governa dor;
 
@@ -109,7 +109,7 @@ XII - Exercer outras competências necessárias ao cumprimento de suas finalidad
 
 1.1 - Gabinete do SEcretário 1.2 - Assessoria Especial 1.3 - Serviço de Exeedientes Lex6018tivos 1.4 - Assessoria de Programação e Orçamento 125 - Serviço de Expediente 2. ÓRGÃO DE ADMINISTRAÇÃO ESPECIFICA 2.1 - Serv. de Retr. e Rep. de Sinal de TV 3. ÓRGÃOS DE ADMINISTRAÇÃO DIRETA 3.1 - Serviço de Administração Geral - SAG 3.1.1 - Seção de Pessoal 3.1.2 - Seção de Material 3.1.3 - $edão de Protocolo 3.1.4 - Seção de Serviços Auxiliares - Serviço de Controle Financeiro 3.2 4. ÓRGÃOS DE ADMINISTRAÇÃO INDIRETA 4.1 - Inst. de Assist. Prev. do Estado do Piauí - IAPEP 4.2 - Departamento Estadual de Estatística - DEE
 
-**§ 19** - A Assessoria Jurídica à Secretaria do Governo será exer cida através da Procuradoria Geral do Estado, nos termos da legislação espe- cifica.
+**§ 19** - A Assessoria Jurídica à Secretaria do Governo será exer cida através da Procuradoria Geral do Estado, nos termos da legislação especifica.
 
 **§ 29** - As atividades de programação e orçamento serão exerci - das pela APO na forma definida no Regimento da Secretaria do Governo e segun do dispuser a legislação específica.
 
@@ -185,11 +185,11 @@ II - manter sob sua guarda e responsabilidade um completo e sempre atualizado fi
 
 III - preparar, de ordem do Secretário, as mensagens e os respect tivos projetos de lei a serem encaminhados ao Poder Legislativo;
 
-IV - preparar as leis e decretos executivos, bem assim os decre tos administrativos, providneciando sua respectiva publicação no Diário Ofi- cial do Estado;
+IV - preparar as leis e decretos executivos, bem assim os decre tos administrativos, providneciando sua respectiva publicação no Diário Oficial do Estado;
 
 V - providenciar o encaminhamento das Leis Delegadas, Convênios e outros atos sujeitos ao referendum do Poder Legislativo;
 
-VI - diligenciar, junto à COMEPI, no sentido de que as matérias' de interesse da Secretaria e do Governo do Estado sejam publicadas com a bre- vidade possível;
+VI - diligenciar, junto à COMEPI, no sentido de que as matérias' de interesse da Secretaria e do Governo do Estado sejam publicadas com a brevidade possível;
 
 VII - manter sempre atualizada a coleção de Diário Oficial do ES tado, organizando registro, por ordem alfabética e cronólogica, de toda a ma téria legislativa ali publicada;
 
@@ -199,7 +199,7 @@ VIII - exercer outras atribuições pertinentes a sua atividade.
 
 **Art. 69** - Ao Serviço de Expediente:
 
-I - preparar o expediente da Secretaria, inclusive a correspon- dência oficial do Secretârio;
+I - preparar o expediente da Secretaria, inclusive a correspondência oficial do Secretârio;
 
 II - processar e registrar os papéis que tenham curso pela Secre taria;
 
@@ -253,7 +253,7 @@ a) Técnico Auxiliar Assistente 595,00 .Cr$ Classe A 737,00 Cr$ Classe B 922,00 
 
 **Parágrafo único** - O Quadro de Técnico de nível médio da Secreta ria do Governo, é o constante do Anexo, integrante desta Lei Delegada.
 
-**Art. 11** - Mantida a natureza co seu enquadramento anterior, de finitivo ou provisório, os atuais ocupantes dos carços técnicos constan- tes do art. 10, desta Lei Delegada, ficam automaticamente enquadrados na classe inicial das respectivas carreiras, os que tenham até dois anos ' de exercício no cargo; na Classe A, os que tenham mais de dois anos menos de quatro de exercício no cargo, na Classe B, os que tenham mais de quatro e menos de seis anos de exercício no cargo, na Classe C, os que te nham mais de seis anos de exercício no cargo.
+**Art. 11** - Mantida a natureza co seu enquadramento anterior, de finitivo ou provisório, os atuais ocupantes dos carços técnicos constantes do art. 10, desta Lei Delegada, ficam automaticamente enquadrados na classe inicial das respectivas carreiras, os que tenham até dois anos ' de exercício no cargo; na Classe A, os que tenham mais de dois anos menos de quatro de exercício no cargo, na Classe B, os que tenham mais de quatro e menos de seis anos de exercício no cargo, na Classe C, os que te nham mais de seis anos de exercício no cargo.
 
 **Parágrafo único** - O provimento das fclasses seguintes será feito por promoção, conforme dispuser o Regulamento.
 
@@ -261,7 +261,7 @@ a) Técnico Auxiliar Assistente 595,00 .Cr$ Classe A 737,00 Cr$ Classe B 922,00 
 
 I - O acesso exigirã provas de títulos e de suficiência.
 
-II - Terão direito a acesso os funcionários componentes da Secreta- ria do Governo, com mais de 2 (dois anos, no cargo que ocupar.)
+II - Terão direito a acesso os funcionários componentes da Secretaria do Governo, com mais de 2 (dois anos, no cargo que ocupar.)
 
 **Art. 13** - Para efeito do que trata o artigo anterior, ficam esta belecidas as seguintes afinidades:
 
@@ -269,13 +269,13 @@ I - SERVENTE CONTINUO CONTINUO PORTEIRO
 
 II - DATILÓGRAFO ESCRITURÁRIO ESCRITURARIO OF. ADMINISTRAÇÃO OF. ADMINISRRAÇÃO TÉCNICO AUXILIAR
 
-**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Ofi cial e Eletricista Operador, respectivamente, com o nível 13.
+**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Oficial e Eletricista Operador, respectivamente, com o nível 13.
 
 **Art. 14** - Faz parte integrante desta Lei Delegada os Anexos cons tantes do Quadro de Pessoal da Secretaria do Governo.
 
 **Parágrafo único** - O Quadro de Técnico de nível médio da Secreta ria do Governo, é o constante do Anexo, integrante desta Lei Delegada.
 
-**Art. 11** - Mantida a natureza co seu enquadramento anterior, de finitivo ou provisório, os atuais ocupantes dos cargos técnicos constan- tes do art. 10, desta Lei Delegada, ficam automaticamente enquadrados na classe inicial das respectivas carreiras, os que tenham até dois anos ' de exercício no cargo; na Classe A, os que tenham mais de dois anos menos de quatro de exercício no cargo, na Classe B, os que tenham mais de quatro e menos de seis anos de exercício no cargo, na Classe C, os que te nham mais de seis anos de exercício no cargo.
+**Art. 11** - Mantida a natureza co seu enquadramento anterior, de finitivo ou provisório, os atuais ocupantes dos cargos técnicos constantes do art. 10, desta Lei Delegada, ficam automaticamente enquadrados na classe inicial das respectivas carreiras, os que tenham até dois anos ' de exercício no cargo; na Classe A, os que tenham mais de dois anos menos de quatro de exercício no cargo, na Classe B, os que tenham mais de quatro e menos de seis anos de exercício no cargo, na Classe C, os que te nham mais de seis anos de exercício no cargo.
 
 **Parágrafo único** - O provimento das 1classes seguintes será feito por promoção, conforme dispuser o Regulamento.
 
@@ -283,7 +283,7 @@ II - DATILÓGRAFO ESCRITURÁRIO ESCRITURARIO OF. ADMINISTRAÇÃO OF. ADMINISRRA�
 
 I - O acesso exigirá provas de títulos e de suficiência.
 
-II - Terão direito a acesso os funcionários componentes da Secreta- ria do Governo, com mais de 2 (dois anos, no cargo que ocupar.)
+II - Terão direito a acesso os funcionários componentes da Secretaria do Governo, com mais de 2 (dois anos, no cargo que ocupar.)
 
 **Art. 13** - Para efeito do que trata o artigo anterior, ficam esta belecidas as sequintes afinidades:
 
@@ -291,7 +291,7 @@ I - SERVENTE CONTINUO CONTINUO PORTEIRO
 
 II - DATILÓGRAFO ESCRITURARIO ESCRITURARIO OF. ADMINISTRAÇÃO OF. ADMINISRRAÇÃO TÉCNICO AUXILIAR
 
-**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Ofi cial e Eletricista Operador, respectivamente, com o nível 13.
+**Art. 13** - Os atuais cargos de Motorista e Eletricista da Secreta ria do Governo ficam transformados, passando a denominar-se Motorista Oficial e Eletricista Operador, respectivamente, com o nível 13.
 
 **Art. 14** - Faz parte integrante desta Lei Delegada os Anexos cons tantes do Quadro de Pessoal da Secretaria do Governo.
 

@@ -25,7 +25,7 @@ INSTITUI a Penitenciária Feminina de Manaus.
 
 **Art. 2º** - Ficam criados os cargos comissionados da Penitenciária Feminina de Manaus, constantes do anexo desta Lei.
 
-**Art. 3º** - As despesas decorrentes da execução desta Lei correrão à conta dos recursos orçamentários próprios da Secreta-ria de Estado da Justiça.
+**Art. 3º** - As despesas decorrentes da execução desta Lei correrão à conta dos recursos orçamentários próprios da Secretaria de Estado da Justiça.
 
 **Art. 4º** - Revogadas as disposições em contrário esta Lei entrará em vigor na data de sua publicação.
 

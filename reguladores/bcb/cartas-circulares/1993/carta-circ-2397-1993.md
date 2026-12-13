@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002397
 
 Cria codigo para registro de taxas de juros das obrigacoes registradas no Banco Central do Brasil.
 
-Levamos ao conhecimento dos interessados que, doravan- te, as informacoes constantes dos formularios de contratos de cambio "TIPO 04", celebrados em pagamento de juros devidos por obrigacoes registradas no Banco Central do Brasil, deverao ser desdobradas -- no campo "Outras especificacoes" -- de forma a caracterizar perfeitamen- te, com relacao a cada parcela de pagamento efetuado:
+Levamos ao conhecimento dos interessados que, doravante, as informacoes constantes dos formularios de contratos de cambio "TIPO 04", celebrados em pagamento de juros devidos por obrigacoes registradas no Banco Central do Brasil, deverao ser desdobradas -- no campo "Outras especificacoes" -- de forma a caracterizar perfeitamente, com relacao a cada parcela de pagamento efetuado:
 
 a - a taxa base de juros utilizada (nome e codigo);
 
@@ -32,7 +32,7 @@ c - o valor da margem ou "spread" aplicado (percentual ao ano, com ate seis alga
 
 3. Fica revogado o Comunicado DECAM n. 992, de 20.02.87.
 
-4. Esta Carta-Circular entra em vigor na data da sua pu- blicacao.
+4. Esta Carta-Circular entra em vigor na data da sua publicacao.
 
 Brasilia (DF), 17 de agosto de 1993
 

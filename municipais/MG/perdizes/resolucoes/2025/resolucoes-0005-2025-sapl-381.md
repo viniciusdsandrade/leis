@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.perdizes.mg.leg.br/norma/381"
 fonte_texto: "https://sapl.perdizes.mg.leg.br/media/sapl/public/normajuridica/2025/381/381_texto_integral.pdf"
 sha256_fonte: "0dcc98e637c08645f7add1683118743e9cc220356f423154779efdc54950dd9f"
-sha256_texto: "95a3d05fe0435f071276e0c95596a632c1186e3cf2562efefbf13303ada05de5"
+sha256_texto: "dc0397e7477321ab09891bb05a79db788c192d5b8f38a35ecd0451c899fb9aea"
 baixado_em: "2026-10-16"
 ---
 
@@ -91,7 +91,7 @@ V - estabelecer, no início de cada legislatura, cursos de ambientação e capac
 
 Das Atividades Desenvolvidas
 
-**Art. 6º.** A Escola do Legislativo desenvolverá suas atividades por meio de cursos, treinamentos, palestras, projetos de pesquisa, grupos de estudos, intercâmbios, seminários, visitas técnicas e poderá também implementar qualquer outra modalidade de ensino- aprendizagem vinculada aos seus fins pedagógicos e sociais.
+**Art. 6º.** A Escola do Legislativo desenvolverá suas atividades por meio de cursos, treinamentos, palestras, projetos de pesquisa, grupos de estudos, intercâmbios, seminários, visitas técnicas e poderá também implementar qualquer outra modalidade de ensino-aprendizagem vinculada aos seus fins pedagógicos e sociais.
 
 **Art. 7º.** A Mesa Diretora, os Vereadores e o corpo funcional da Câmara Municipal de Perdizes prestarão a devida colaboração à Escola do Legislativo para a realização de seus programas e atividades.
 

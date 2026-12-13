@@ -15,12 +15,12 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA de 19 59 LEl N. 2.081 de 5 de Maio Autoriza a construção de um Gruro Iscolar na vila - do Conde, do município de Ca- pital.
+GOVERNO DA PARAIBA de 19 59 LEl N. 2.081 de 5 de Maio Autoriza a construção de um Gruro Iscolar na vila - do Conde, do município de Capital.
 
-O Governador do Estado da Paraíba: Caço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. lº - Fica o Chefe do Executivo autorizado a cona truir un Grupo Escolar na vila do Conde, do município da Capital.
+O Governador do Estado da Paraíba: Caço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Executivo autorizado a cona truir un Grupo Escolar na vila do Conde, do município da Capital.
 
-**Art. 28** - Tetá ainda autorizado o Governador do Esta- do n abrir, paro dois (2) exercícios, o crédito especial de (rô.. 500.000,00 (quinhentos mil cruzeiros) a fim de custear de despe- eas decorrentes da presente lei.
+**Art. 28** - Tetá ainda autorizado o Governador do Estado n abrir, paro dois (2) exercícios, o crédito especial de (rô.. 500.000,00 (quinhentos mil cruzeiros) a fim de custear de despe- eas decorrentes da presente lei.
 
-**Art. 3º** - Ista Lei entrer en vigor na data de su pu- blicação, revogados as disposições em contrerio. Talácio do Govêrno do Estado de Partiba, em João Pes- soa, 5 de Maio de 1959; 718 de Proclanação da República.
+**Art. 3º** - Ista Lei entrer en vigor na data de su publicação, revogados as disposições em contrerio. Talácio do Govêrno do Estado de Partiba, em João Pessoa, 5 de Maio de 1959; 718 de Proclanação da República.
 
 АГО NO D.O.

@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.129, de 12 de Cutubro de 19 61 Autoriza a construção de um Grupo Escolar na vila de Camalau, muni- cipio de Monteiro.
+LEI N. 2.129, de 12 de Cutubro de 19 61 Autoriza a construção de um Grupo Escolar na vila de Camalau, municipio de Monteiro.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a construir um Grupo Escolar, na vila de Camalaú, do município de Monteiro.
 

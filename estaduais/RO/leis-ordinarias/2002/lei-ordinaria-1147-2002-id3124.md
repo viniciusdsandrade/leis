@@ -143,7 +143,7 @@ X - declaração do empregador, quando empregado, de que o candidato não recebe
 
 **Art. 8º** Sempre que a documentação apresentada não for aprovada, após a análise da Comissão de Seleção e Acompanhamento do Programa, deverá ser convocado o candidato pré-selecionado subseqüente, observando-se o índice de classificação, conforme o disposto no artigo 4° desta Lei.
 
-**§ 1º** A Comissão de Seleção e Acompanhamento do Programa convocará candidatos pré- selecionados, observando, rigorosamente, a ordem de classificação, até o prazo de 120 (cento e vinte) dias, para a concessão de bolsas universitárias em substituição a acadêmicos que se encontrarem nas situações previstas no artigo 11 desta Lei.
+**§ 1º** A Comissão de Seleção e Acompanhamento do Programa convocará candidatos pré-selecionados, observando, rigorosamente, a ordem de classificação, até o prazo de 120 (cento e vinte) dias, para a concessão de bolsas universitárias em substituição a acadêmicos que se encontrarem nas situações previstas no artigo 11 desta Lei.
 
 **§ 2º** Passado o prazo estabelecido no parágrafo anterior, será considerado concluído o processo de concessão de bolsas universitárias do processo seletivo, respectivo.
 

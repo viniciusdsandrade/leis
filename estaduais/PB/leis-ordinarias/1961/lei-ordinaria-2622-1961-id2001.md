@@ -35,7 +35,7 @@ da justiça, na conformidade da LegislaQào Estadual em Vigor e com jurisdição
 
 **Art. 4** 2 - Fica fazendo parte da comarca e a ela perten - cendo, respeitados os direitos do atual serventuário, o Cartório
 
-do Registro Civil das Pes s oas Naturais do extinto distrito de Queimadas e fioa criado, na nova Comaroa, um Cartório do Tabeli- ão Público e de Notas, Ofioial do Re.; istro de Imóveis, Registro Facultativo de Títulos e Documentos, de Protestos de Letras e Escrivao do Cível, Órfaos e seus anexos, do Crime e Exeouçoes
+do Registro Civil das Pes s oas Naturais do extinto distrito de Queimadas e fioa criado, na nova Comaroa, um Cartório do Tabelião Público e de Notas, Ofioial do Re.; istro de Imóveis, Registro Facultativo de Títulos e Documentos, de Protestos de Letras e Escrivao do Cível, Órfaos e seus anexos, do Crime e Exeouçoes
 
 Criminais.
 
@@ -59,13 +59,13 @@ Vereadores, realizar- s e- ã o em da ta designada pelo Tribunal Regi onal Eleit
 
 Art. 8Q - Fica o Poder Executivo autorizado a abrir
 
-um cr édito especial de até ~500.00 0 ,OO (quinhentos mil cru z ei- ros) para imediata insta laça o e manutençao, no exercício finan- ceiro de 1962, de uma Un i dade Sani tária, integrada de Gabinetas Médic o e Dentário e de um Lactário, no município de Queimadas • ..
+um cr édito especial de até ~500.00 0 ,OO (quinhentos mil cru z eiros) para imediata insta laça o e manutençao, no exercício financeiro de 1962, de uma Un i dade Sani tária, integrada de Gabinetas Médic o e Dentário e de um Lactário, no município de Queimadas • ..
 
 **Art. 9** Q - Para ocorrer à s despesas com a exec~çao da pres .- n >, e Lei, fica o Govêrno do Esta do autorizado a abrir o credito e ,;pecial ate a importãncia de Cr$lOO.OOO,OO(cem mil cru-
 
 zeiroa).
 
-**Art. 10** - Esta Lei entrará em vigor no dia 30 de De- zembro de 1961. m)E'd \* pÉ ~wrar a instalação do novo muni o!
+**Art. 10** - Esta Lei entrará em vigor no dia 30 de Dezembro de 1961. m)E'd \* pÉ ~wrar a instalação do novo muni o!
 
 pio e da comarca, revogadas as di s posiçoes em contrário.
 

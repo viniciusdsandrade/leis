@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/36627"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36627/36627_texto_integral.pdf"
 sha256_fonte: "ff0bc159e4fba64e4b9edc652f4e96fee4dd9a77dcf420bebe9e8dee8a28bd67"
-sha256_texto: "807d3007341e994071caf8eca3eca0250785ae55f2c6b209493f695d468c8c7a"
+sha256_texto: "4f280675892746cc5d5f030ea35a31cdfaf4b8e743fdc07c71617707d94cc920"
 baixado_em: "2026-11-01"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-11-01"
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-DECRETO LEGISLATIVO N° 3488, DE 25 DE JUNHO DE 2012 CONCEDE MEDALHA "CARLOS GOMES" A PERGY GRASSI. A Câmara Municipal aprovou e eu, Thiago Ferrari, seu Presidente, promulgo o seguin- te Decreto Legislativo:
+DECRETO LEGISLATIVO N° 3488, DE 25 DE JUNHO DE 2012 CONCEDE MEDALHA "CARLOS GOMES" A PERGY GRASSI. A Câmara Municipal aprovou e eu, Thiago Ferrari, seu Presidente, promulgo o seguinte Decreto Legislativo:
 
 Art. 1°- Fica concedida Medalha 'Carlos Gomes' a Pergy Grassi, pelos relevantes serviços prestados ao Município de Campinas.
 

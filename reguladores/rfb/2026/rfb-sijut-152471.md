@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152471
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152471/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152471"
-sha256_texto: "0aad8a857d305a4ce2084ea61a81d4da8e5a2f11fe48c4d6a26efb995aae75c6"
+sha256_texto: "204b7f2d3e369d6c19cda8d14f7223d14bd35ac0b7016c50bf7462ef67400d60"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -56,7 +56,7 @@ Tema nº 328: A imunidade assegurada pelo art. 150, VI, ‘c’, da Constituiç�
 
 Decreto nº 6.306, de 14 de dezembro de 2007, e o art. 9º da Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional, para, a seguir, ressaltar que, acerca do assunto em questão, a Procuradoria-Geral da Fazenda Nacional emitiu o Parecer SEI nº 8.643/2021/ME, de forma que, antes mesmo da resolução da repercussão geral em apreço pelo STF, a Fazenda Nacional não investia mais contra as decisões judiciais que reconhecessem que a imunidade tributária do art. 150, VI, alínea “c”, da Constituição Federal assegura a todos os sujeitos nele elencados o direito à imunidade do IOF em suas operações financeiras relacionadas às suas finalidades essenciais, desde que atendidos os requisitos constitucionais e legais.
 
-6. Ressalta que a Procuradoria-Geral da Fazenda Nacional concluiu tal Parecer recomendando a atualização de hipótese de dispensa de impugnação judicial, com o fim de adequá- la completamente ao precedente cravado no Tema nº 328, conforme se depreende no trecho abaixo transcrito (grifos do original):
+6. Ressalta que a Procuradoria-Geral da Fazenda Nacional concluiu tal Parecer recomendando a atualização de hipótese de dispensa de impugnação judicial, com o fim de adequá-la completamente ao precedente cravado no Tema nº 328, conforme se depreende no trecho abaixo transcrito (grifos do original):
 
 26. Considerando que a dispensa de impugnação judicial em vigor restringe a imunidade do IOF às operações financeiras e a tese enunciada no julgamento em questão estendeu-a para todas as materialidades dessa exação e que se faz necessário esclarecer que a vinculação do benefício às finalidades essenciais das entidades é presumida, propõe-se, com fundamento no art. 19, VI, “a”, da Lei nº 10.522, de2002, reformular o teor do tema nº 1.23, “b” da lista de dispensa de contestar e de recorrer, a fim de amoldá-lo ao que restou decidido pelo STF. Por conseguinte, sugere-se que a dispensa em questão passe a ter a seguinte redação:
 
@@ -96,7 +96,7 @@ da Consulta e que diferencia os institutos da isenção, imunidade e não incid�
 
 11. Todavia, registra, ainda, que, não obstante o reconhecimento da imunidade nos termos aqui tratados, em pesquisa ao Sistema de Normas da Receita Federal, verificou-se posicionamento a respeito da retenção de impostos no caso de entidades imunes na Solução de Consulta DISIT/SRRF06 nº 39, de 28 de março de 2013, que não inclui o IOF nas hipóteses de dispensa, colacionando o teor da referida Solução de Consulta.
 
-12. Assim, informa que, amparado na omissão do Decreto nº 6.306, de 14 de dezembro de 2007, sobre a dispensa de retenção de entidades imunes e na interpretação da Solução de Consulta DISIT/SRRF06 nº 39, de 28 de março de 2013, o Consulente mantém a cobrança do IOF nas aplicações financeiras de tais entidades, sofrendo reiterados questionamentos e insatisfação por parte dos clientes do Banco, uma vez que há fundamentos para compreensão em sentido contrário, considerando que, diante de imunidade tributária, há o esvaziamento da própria relação jurídico- tributária, consequentemente afastando a retenção.
+12. Assim, informa que, amparado na omissão do Decreto nº 6.306, de 14 de dezembro de 2007, sobre a dispensa de retenção de entidades imunes e na interpretação da Solução de Consulta DISIT/SRRF06 nº 39, de 28 de março de 2013, o Consulente mantém a cobrança do IOF nas aplicações financeiras de tais entidades, sofrendo reiterados questionamentos e insatisfação por parte dos clientes do Banco, uma vez que há fundamentos para compreensão em sentido contrário, considerando que, diante de imunidade tributária, há o esvaziamento da própria relação jurídico-tributária, consequentemente afastando a retenção.
 
 13. Argumenta que, a priori, é defensável a tese de que a imunidade tributária emana da Constituição Federal de 1988 e, portanto, não necessitaria de norma infraconstitucional para produzir seus efeitos. Isso explica o fato de a imunidade não ser citada expressamente no art. 45 do
 

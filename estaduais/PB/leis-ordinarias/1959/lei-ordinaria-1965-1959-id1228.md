@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA LEl N. 1.965, de 26 de Janeiro de 19 59 Cria e restrutura car gos de engenheiro civil, químico e agrônomo.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. lº - Fica criado mais um cargo de engenheiro ci- vil no Quadro Permanente do Estado, isolado e de provimento efetivo, e classificado no padrão Z-3, com lotação na Secretaria de Viação e Obras Publicas
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. lº - Fica criado mais um cargo de engenheiro civil no Quadro Permanente do Estado, isolado e de provimento efetivo, e classificado no padrão Z-3, com lotação na Secretaria de Viação e Obras Publicas
 
 **Art. 2º** - Os atuais cargos de engenheiro civil, inte - grantes do Quadro Permanente do Estado, passam a ser classificados no - padrão Z-3 e o de químico, no padrão 4-1.
 
@@ -29,6 +29,6 @@ Art. 4ª - Os ocupantes dos cargos atingidos pela pre - sente lad não terão di
 
 PUBLICADO NO 1.O. TESTA LA Q 1259 Fm 29/ 1
 
-**Art. 52** - Fica aberto o crédito de C$ 3.500.000,00 (três milhões e quinhentos mil cruzeiros) para fazer face à despe- sa decorrente desta Lei.
+**Art. 52** - Fica aberto o crédito de C$ 3.500.000,00 (três milhões e quinhentos mil cruzeiros) para fazer face à despesa decorrente desta Lei.
 
 **Art. 6º** - A presente Lei entrará em vigor na data- de sua publicação, revogadas asdisposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João - Pessoa, 26 de janeiro de 1959; 71º da Proclamação da República. Tedio trame ..... ENM huntenentt

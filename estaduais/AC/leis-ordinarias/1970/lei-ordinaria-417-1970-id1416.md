@@ -54,5 +54,3 @@ baixado_em: 2026-10-13
 | **CARGOS EM COMISSÃO** | **VENCIMENTOS CR$** |
 | --- | --- |
 | Procurador Geral de carreira Promotor Público de 2ª Entrância Promotor Público de 1ª Entrância Promotor Substituto Defensor Público | 2.640,00 2.040,00 1.820,00 1.560,00 1.092,00 |
-
-SEITE \\\*Arabisch 3

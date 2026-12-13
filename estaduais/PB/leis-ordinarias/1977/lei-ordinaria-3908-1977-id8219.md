@@ -19,7 +19,7 @@ Gova.RNO DA PARA.ISA
 
 LEI N .' 3.9118 julho
 
-Dispõe sobre os critéri os e a s condiç ões que asseguram aos oficiais da ativa da PM do Es- tado o acesso na hierarquia policial-militar , m! diante promoção, de fo r ma seletiva, gradual e 5.!::!\_ cessiva e dá outras providências .
+Dispõe sobre os critéri os e a s condiç ões que asseguram aos oficiais da ativa da PM do Estado o acesso na hierarquia policial-militar , m! diante promoção, de fo r ma seletiva, gradual e 5.!::!\_ cessiva e dá outras providências .
 
 O GOVERNAO O R 00 ESTADO DA PAA A IBA1
 
@@ -31,7 +31,7 @@ GENERALIDADES
 
 Art . 1 9 - Esta Lei estabelece os critérios e as condições que asseguram aos oficiais da ativa da Polícia Militar do Estado acesso na hierar - Quia policial-militar, mediante promoção de forma seletiva, gradual e sucessiva ,
 
-Art. 2'i' - A promoção é um ato administrativo e tem como fina- lidade básica o preenchimento seletivo das vagas pertinentes ao grau hierárquico superior, com base nos efetivos fixados em Lei para os diferentes quadros .
+Art. 2'i' - A promoção é um ato administrativo e tem como finalidade básica o preenchimento seletivo das vagas pertinentes ao grau hierárquico superior, com base nos efetivos fixados em Lei para os diferentes quadros .
 
 **Art. 39** - A forma gradual e sucessiva resultará de um planej~ menta para a carreira dos oficiais PM, organizado na PolÍcia Militar do Estado ,
 
@@ -61,7 +61,7 @@ Art . 6 9 - Promoção par merecimento é aquela que se baseia no conjunto de at
 
 **Art. 7** 9 - A promoção por bravura é aquela que resulta de ato ou atos não comuns de coragem e audácia que , ultrapassando os limites nonnais do cumprimento do dever, representam feitos indispensáveis ou úteis às opera - ções policiais-militares, pelos resultados alcançados ou pelo exemplo positivo deles emanados .
 
-**Art. 8** 9 - Promoção "post-mortem" é aquela que visa expressar o reconhecimento do Estado ao oficial PM falecido no cumprimento do dever ou em conseq~ência disto , ou a reconhecer o direito do oficial PM a quem cabia a pro- moção , não efetivada por motivo de Óbito.
+**Art. 8** 9 - Promoção "post-mortem" é aquela que visa expressar o reconhecimento do Estado ao oficial PM falecido no cumprimento do dever ou em conseq~ência disto , ou a reconhecer o direito do oficial PM a quem cabia a promoção , não efetivada por motivo de Óbito.
 
 Art . 9 9 - Promoção em ressarcimento de preterição é aquela feita após ser reconhecido ao oficial PM preterido o direito à promoção que lhe caberia. Parágrafo Onico - A promoção efetuada segundo os critérios de antiguidade ou de merecimento, recebendo o oficial PM o número que lhe comp\_! tia na escala hierárquica, como se houvesse sido promovido na época devida.
 
@@ -85,9 +85,9 @@ DAS CDNOIÇ(IES 8ASICAS
 
 Art . 11 - O ingresso na carreira de oficial PM ã feito nos postos iniciais assim considerados na legislação específico de cada Quadro , sa tisfei tas as exigências legais .
 
-f 19 - A ordem hierárquica de colocação dos oficiais PM nos postos iniciais resulta da ordem de classificação em curso. concurso ou está - gio . f 29 - No caso da formação de oficiais ter sido real izeda no mesmo ena letivo, em mais de uma corporeção , com datas diferenhrn d~ decla- ração de aspirante-a-oficial PM, será fixedo pelo Comandante Geral da Corpora- çêo uma data comum para nomeação e inclusão de todos os aspirantes-a-oficie! PM, que constituirão uma turma de formação Única; a classificação na turma o- bedecerá aos graus absolutos obtidos na conclusão dos cursos .
+f 19 - A ordem hierárquica de colocação dos oficiais PM nos postos iniciais resulta da ordem de classificação em curso. concurso ou está - gio . f 29 - No caso da formação de oficiais ter sido real izeda no mesmo ena letivo, em mais de uma corporeção , com datas diferenhrn d~ declaração de aspirante-a-oficial PM, será fixedo pelo Comandante Geral da Corpora- çêo uma data comum para nomeação e inclusão de todos os aspirantes-a-oficie! PM, que constituirão uma turma de formação Única; a classificação na turma obedecerá aos graus absolutos obtidos na conclusão dos cursos .
 
-f 39 - O aluno-oficial classificado em primeiro lugar den- tre todos os que, da Polícia Militar da Paraíba, concluíram o curso de forma - çào de oficiais num mesmo ano , será promovido ao posto de 2 9 Tenente PM, na d~ ta fixada na conformidade do parágrafo anterior .
+f 39 - O aluno-oficial classificado em primeiro lugar dentre todos os que, da Polícia Militar da Paraíba, concluíram o curso de forma - çào de oficiais num mesmo ano , será promovido ao posto de 2 9 Tenente PM, na d~ ta fixada na conformidade do parágrafo anterior .
 
 Art . 12 - Não há prorroção de Oficial PM por ocasião de sua transferência para a reserva remunerada ou reforma .
 
@@ -109,9 +109,9 @@ Art . 15 - O Oficial PM agregado, quando no desempenho de corgo policia l -mili 
 
 Art . 16 - O Oficial PM que se julgar prejudicado em seu di - reito de promoção , em conseq~ência de composição de Quadro de Acesso , poderá i!!!\_ pstrar recurso ao Comandante-Geral da Policia Militar.
 
-f } 9 - Para a ap r ese ntaç ão do recurso . o Oficial PM terá o prazo de 15 {quinze) dias corridos, a contar do r ecab imento da comunicação ofi- cial do ato que ju l ga prejudicá-lo. ou do r:on hecimento, na OPM em que serve, da publicação oficial a respeito .
+f } 9 - Para a ap r ese ntaç ão do recurso . o Oficial PM terá o prazo de 15 {quinze) dias corridos, a contar do r ecab imento da comunicação oficial do ato que ju l ga prejudicá-lo. ou do r:on hecimento, na OPM em que serve, da publicação oficial a respeito .
 
-f 2i - O recurso referent e ã compos ição do Ouadro de Acesso e à promoção deverá se r julgado no prazo máximo de 60 ( sessenta ) dias contados a partir da data de seu recebimento. Dessa decisão, poder,; o prejudicado , por escrito e no prazo d e 10 (dez) dias , por intennédio do Comandante Geral da Po- licia Militar , recorrer ao Governador do Esta do , que decidirá em Última instân - cia na esfe ra administrativa .
+f 2i - O recurso referent e ã compos ição do Ouadro de Acesso e à promoção deverá se r julgado no prazo máximo de 60 ( sessenta ) dias contados a partir da data de seu recebimento. Dessa decisão, poder,; o prejudicado , por escrito e no prazo d e 10 (dez) dias , por intennédio do Comandante Geral da Policia Militar , recorrer ao Governador do Esta do , que decidirá em Última instân - cia na esfe ra administrativa .
 
 **Art. 17** - O Oficia l PM será ressarcido da preterição , desde 't ~ que seja reconhecido o seu direito à promoção , quando :
 
@@ -129,11 +129,11 @@ DO PROCESSAMENTO DAS PROMOÇÕES
 
 Art . 18 - A promoção é consubstanciada em ato do Gover nador do Estado,
 
-j l9 - O ato da nomeação pera o posto inicial da carreira e os atos de promoção daquele posto e ao primeiro de oficial superior . acarre- tam expedição de cartas patentes, pe l o Governo do Estado .
+j l9 - O ato da nomeação pera o posto inicial da carreira e os atos de promoção daquele posto e ao primeiro de oficial superior . acarretam expedição de cartas patentes, pe l o Governo do Estado .
 
 i 29 - A promoção aos demais postos é apostilada à última carta patente expedida .
 
-Art • 19 - Nos diferentes quadros , as vagas a se r em conside- radas para promoção serão provenientes de:
+Art • 19 - Nos diferentes quadros , as vagas a se r em consideradas para promoção serão provenientes de:
 
 a) promoção ao posto superior:
 
@@ -161,11 +161,11 @@ s 49 - Não preenche vaga o oficial PM que , estando agrega- i:. do, venh r •s
 
 ~:~i Q - 6 -
 
-guidade ou merecimento, nos dias 21 de abril , 25 de agosto e 25 de dezembro para 95 vagas abertas 8 publicadas oficialmente até o dia }9 de abril , 19 de ago st0 8 5 de dezembro, respectivamente, bem coma as decorrentes de premo ções. Parágrafo Onico - A antiguidade no posto é contada a par- tir da data do a t o de promoção, ressalvados os casos de desconto de tempo não computáveis de acordo com o Estatuto dos Policieis-Militares e de promo- ção "post-mortem", por bravura e em ressarcimento de preterição, quando p□d,! rã ser estabelecida outra data,
+guidade ou merecimento, nos dias 21 de abril , 25 de agosto e 25 de dezembro para 95 vagas abertas 8 publicadas oficialmente até o dia }9 de abril , 19 de ago st0 8 5 de dezembro, respectivamente, bem coma as decorrentes de premo ções. Parágrafo Onico - A antiguidade no posto é contada a partir da data do a t o de promoção, ressalvados os casos de desconto de tempo não computáveis de acordo com o Estatuto dos Policieis-Militares e de promoção "post-mortem", por bravura e em ressarcimento de preterição, quando p□d,! rã ser estabelecida outra data,
 
 Art . 21 - A promoção por antiguidade, em qualquer Quadro é feita nB seqüência do respectivo Quadro de Acesso por antiguidade , Art • 22 - A promoção por merecimento é feite com base no Quadro de Acesso por merecimento, de acordo com a regulamenteçõo desta Lei.
 
-Art . 23 - A Comissão de Promoções de Oficiais PM (CPOPM) é a Órgão de processamento das promoções . Parágrafo IJnico - Os trabalhos desse Órgão , que envolvam avaliação de mérito de oficial PM e a respectiva documentação, terão classi- ficação sigilosa .
+Art . 23 - A Comissão de Promoções de Oficiais PM (CPOPM) é a Órgão de processamento das promoções . Parágrafo IJnico - Os trabalhos desse Órgão , que envolvam avaliação de mérito de oficial PM e a respectiva documentação, terão classificação sigilosa .
 
 **Art. 24** - A Comissão de Promoção de Oficiais PM ( CPOPM l tem ceráter permanente, é co nstituída por membros natos e membros efetivos e é presidida pelo Comandante-Geral da Corporação . § 19 - São membras natos a Chefe do Estado-Maior e o Che-
 
@@ -189,9 +189,9 @@ Art . 26 - A promoção "post-mortem", é efetivada quendo oficiel falecer em um
 
 a) em ação de manutenção da ordem pública,
 
-b) em conseqüência de ferimento recebido na menutenção da ordem pública. ou doença, moléstia ou enfermidade contraídas nesta situação, ou que nelas tenham sua causa eficiente: e e l em acidente de serviço definido pelo Governador do Est!! do ou em conseQuância de doença, moléstia ou enfennidade que nele tenham causa eficiente. § 1 9 - O oficial será também promovido se , eo felecer, sa- tisfazia as condições de acesso e integrava a faixa dos que concorrem à pro1n\_2\_ ção pelos critérios de antiguidade ou merecimento.
+b) em conseqüência de ferimento recebido na menutenção da ordem pública. ou doença, moléstia ou enfermidade contraídas nesta situação, ou que nelas tenham sua causa eficiente: e e l em acidente de serviço definido pelo Governador do Est!! do ou em conseQuância de doença, moléstia ou enfennidade que nele tenham causa eficiente. § 1 9 - O oficial será também promovido se , eo felecer, satisfazia as condições de acesso e integrava a faixa dos que concorrem à pro1n\_2\_ ção pelos critérios de antiguidade ou merecimento.
 
-**§ 29** - A promoção que resultar de qualquer das situações estabelecidas nas letras "a", "b'" e "c" independerá daquela prevista no pari grafo anterior. f 39 - Os casos de morte em conseqüência de doença, molés- tia ou enfermidade referidos neste artigo, serão comprovados por atestado de or:Cge'l'I, inquérito sanitário de origem, sendo os termos de acidente. baixa ao hospital. papeletas de tratamento nas enfermarias e hospitais, e os registros de baixa, utilizados como meios subsidiários pare esclarecer a situação.
+**§ 29** - A promoção que resultar de qualquer das situações estabelecidas nas letras "a", "b'" e "c" independerá daquela prevista no pari grafo anterior. f 39 - Os casos de morte em conseqüência de doença, moléstia ou enfermidade referidos neste artigo, serão comprovados por atestado de or:Cge'l'I, inquérito sanitário de origem, sendo os termos de acidente. baixa ao hospital. papeletas de tratamento nas enfermarias e hospitais, e os registros de baixa, utilizados como meios subsidiários pare esclarecer a situação.
 
 í 49 - No caso de falecimento do oficial, a promoção por bravura exclui a promoção "post-mortem'". que resultaria dae conseq~ências do ato de bravura .
 
@@ -207,9 +207,9 @@ cimento (OAM), previstos nos artigos 5 ., 9 9.
 
 J - O Ouadro de Acesso por Antiguidade é a relação dos oficiais habilitados ao acesso e co l ocados em ordem decrescente de antiguida ~- -
 
-J - O Ouadro de Acesso por Me r ecimento é a relação dos oficiais habilita dos ao acesso e resultante da apreciação do mérito e quali - dõder:, exigidas pa r a a pr omoção , que devem considerar , além de out r os requisi- tos:
+J - O Ouadro de Acesso por Me r ecimento é a relação dos oficiais habilita dos ao acesso e resultante da apreciação do mérito e quali - dõder:, exigidas pa r a a pr omoção , que devem considerar , além de out r os requisitos:
 
-ol a eficiênci a revalada no desempenho de cargos e comis- sões e não a natureza intrínseca destes e nem O tempo de exercício nos mes- mos:
+ol a eficiênci a revalada no desempenho de cargos e comissões e não a natureza intrínseca destes e nem O tempo de exercício nos mesmos:
 
 b) a potencialidade para o desempenho de cargos mais ele - vados;
 
@@ -219,7 +219,7 @@ d) os resultados dos cursos regulamentares realizados; e
 
 e) o roalce do oficial entre seus pares.
 
-J 3 9 - Os Quadros de Acesso par Antiguidade e Merecimento são organizados para cada data de promoção, na ranna estabe l ecida na regula- mentação da presente Lei.
+J 3 9 - Os Quadros de Acesso par Antiguidade e Merecimento são organizados para cada data de promoção, na ranna estabe l ecida na regulamentação da presente Lei.
 
 Art . 26 - Apenas os oficiais que satisfaçam as condições de acesso e estejam compreendidos nos limites quantitativos de aritiguidade fixados r,a regulamentação deste Lei , serão relncioril'ldos pela Comissão de Pr~ 111Jção dP Oficiais PM (CPOPM), para estudo destinado à inclusão rios Quadros de Acesso por Antiguidade e Merecimento .
 
@@ -233,19 +233,19 @@ Art . 29 - O oficial não podará constar de qualquer Quadro de Acesso. quando :
 
 """ e ~e" do Art. 14 1
 
-e) for preso preventivamente, em flagrante delito , enquan- to a prisão não for revogada ,
+e) for preso preventivamente, em flagrante delito , enquanto a prisão não for revogada ,
 
 d) for denunciado em processo-crime, enquanto a sentença final não transitar em julgado ;
 
-e) estiver submetido a conselho de justificação , instaura- do "ex-officio'';
+e) estiver submetido a conselho de justificação , instaurado "ex-officio'';
 
-f] for preso , preventivamente, em virtude de Inquérito Po- licial Militar instaurado;
+f] for preso , preventivamente, em virtude de Inquérito Policial Militar instaurado;
 
 g) for condenado, enquanto durar o cumprimento da pena, i!!\_ clusive no caso de suspensão condicional da pena, não se computando o tempo ~ crescido à pena original para fins de sua suspensão condicional :
 
 h) for licenciado para tratar de interesse particular;
 
-1) for condenado à pena de suspensão do exercício do posto, cargo ou função prevista no Código Penal Militar, durante o prazo de sua sus- pensão :
+1) for condenado à pena de suspensão do exercício do posto, cargo ou função prevista no Código Penal Militar, durante o prazo de sua suspensão :
 
 j) for considerado desaparecido ;
 
@@ -271,11 +271,11 @@ d) passar ã inatividade .
 
 - 10
 
-Art . 3 o - Será excluído do Quadro de Acesso por Merecimen- to, já organizado , ou dele não pcderá constar , o oficial que agregar ou esti- ver agregado: a ) por motivo de gozo de l i cença par a tratamento de saúde em pessni:, da família , por prazo superior a 06 (sei s ) meses contí nuos ;
+Art . 3 o - Será excluído do Quadro de Acesso por Merecimento, já organizado , ou dele não pcderá constar , o oficial que agregar ou estiver agregado: a ) por motivo de gozo de l i cença par a tratamento de saúde em pessni:, da família , por prazo superior a 06 (sei s ) meses contí nuos ;
 
 b) em virtude de encontrar-se no exercício de cargo pÚbli- Co civil temporário , não efetivo, inclusive da Administração indireta ; ou
 
-e) por ter passado à disposição de órgão do Governo Fede - ral, do Governo Estadual. de Território ou de Distrito federal. para exerce r função de natureza civil . Parágrafo Onico - Para poder ser incl uído ou reinclu í do no Quadro de Acesso por Merecimento , o oficial abrangido pelo disposto neste ar- tigo deve reverter à Corporação. pelo menos 30 (trinta) dias antes da data da promoção. Art . 31 - O oficial que, no posto, deixar de figurar, por 03 (três) vezes , consecutivas ou não , em Quadro de Acesso por Merecimento, se em cada um deles participou oficial mais moderno , é considerado inabilitado para a promoção ao posto imediato pelo c r itério de merecimento .
+e) por ter passado à disposição de órgão do Governo Fede - ral, do Governo Estadual. de Território ou de Distrito federal. para exerce r função de natureza civil . Parágrafo Onico - Para poder ser incl uído ou reinclu í do no Quadro de Acesso por Merecimento , o oficial abrangido pelo disposto neste artigo deve reverter à Corporação. pelo menos 30 (trinta) dias antes da data da promoção. Art . 31 - O oficial que, no posto, deixar de figurar, por 03 (três) vezes , consecutivas ou não , em Quadro de Acesso por Merecimento, se em cada um deles participou oficial mais moderno , é considerado inabilitado para a promoção ao posto imediato pelo c r itério de merecimento .
 
 Art . 32 - Considera-se o oficial não habilitado para o a-
 
@@ -299,11 +299,11 @@ sitivos desta Lei. no que lhes for pertinente . Art . 35 - Poderão ser aproveit
 
 11 -
 
-M, oficiais da reserva das Forças Armadas, de acordo com o contido no art. 13 , do Decreto n 9 66 , 862 , de 08 de julho de 1970 (Regulamento para as Polícias Mi- litares e Corpos de Bombeiros Militares-R . 2001 desde que freq~entem, pelo me- nos, os dois Úl Umas anos do Curso de Formação de Oficiais da Polícia Militar da Paraíba, com as mesmas exigãncias atribuídas aos demais alunos-oficiais ,
+M, oficiais da reserva das Forças Armadas, de acordo com o contido no art. 13 , do Decreto n 9 66 , 862 , de 08 de julho de 1970 (Regulamento para as Polícias Militares e Corpos de Bombeiros Militares-R . 2001 desde que freq~entem, pelo menos, os dois Úl Umas anos do Curso de Formação de Oficiais da Polícia Militar da Paraíba, com as mesmas exigãncias atribuídas aos demais alunos-oficiais ,
 
 Art . 36 - Fica o Poder Executivo autorizado a regulamentar
 
-6 presente Lei , no prazo de 60 (sessenta) dias . a contar da data de sua publi- cação . Art . 37 - Revogadas as disposições em contrário esta Lei
+6 presente Lei , no prazo de 60 (sessenta) dias . a contar da data de sua publicação . Art . 37 - Revogadas as disposições em contrário esta Lei
 
 entrará em vigor na data de sua publicação . PALACIO 00 GOVERNO 00 ESTADO DA PARA!BA , em João Pessoa , 14
 

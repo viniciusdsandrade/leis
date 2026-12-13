@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI ~.º 5.638 , de 17 de agosto de 19 92
 
-Reconhece de Utilidade Pública a As- sociação dos Irrigantes e Plantado- res de Arroz de Riacho dos Cavalos.
+Reconhece de Utilidade Pública a Associação dos Irrigantes e Plantadores de Arroz de Riacho dos Cavalos.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. lO - Fica reconhecida de utilidade pública a Associação dos Irrigantes e
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

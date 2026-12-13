@@ -11,13 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mercedes.pr.leg.br/norma/1430"
 fonte_texto: "https://sapl.mercedes.pr.leg.br/media/sapl/public/normajuridica/2014/1430/resolucao_0003_2014.pdf"
 sha256_fonte: "f50f1ed9bd02ee737f6b758b279e7c97b5b588848fe247e22d001462e88c141a"
-sha256_texto: "edb521ae4635b7f8148cdce3876b293affc9fd4bb8d9331529415d46d9a43761"
+sha256_texto: "6b531499304c365cb8e7bad4fcbd1ee6496fb63be35e81dea2865836b79207fa"
 baixado_em: "2026-10-16"
 ---
 
 # Resolução nº 3, de 23 de abril de 2014
 
-Resolução nº003/2014 Ementa: Regulamenta a concessão de diárias no Poder Legisla- tivo de Mercedes.
+Resolução nº003/2014 Ementa: Regulamenta a concessão de diárias no Poder Legislativo de Mercedes.
 
 Faço saber, que a Câmara Municipal de Mercedes, Estado do Paraná, com fundamento na Lei Municipal nº 791/2008, modificada pela Lei Municipal nº 1275/2014, aprovou a seguinte Resolução:
 

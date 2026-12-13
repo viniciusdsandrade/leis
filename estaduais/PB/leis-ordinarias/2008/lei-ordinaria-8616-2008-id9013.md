@@ -67,7 +67,7 @@ permanecer na APC.
 
 III - o servidor inscrito no plano que cessar o vinculo com a Assembléia Legislativa.
 
-**Art. 8°** Somente poderão inscrever-se na APC os Deputados Estaduais com exercício de mandato a partir da 14ª (décima- quarta) Legislatura, retroagindo a contagem do seu tempo, para fins de concessão de beneficias, a quando passou a exercer mandato eletivo, limitado à data da extinção da CPP - Caixa de Previdência Parlamentar.
+**Art. 8°** Somente poderão inscrever-se na APC os Deputados Estaduais com exercício de mandato a partir da 14ª (décima-quarta) Legislatura, retroagindo a contagem do seu tempo, para fins de concessão de beneficias, a quando passou a exercer mandato eletivo, limitado à data da extinção da CPP - Caixa de Previdência Parlamentar.
 
 **Art. 9º** Deferida a inscrição pela Diretoria Administrativa e Financeira da Associação, na forma do Regulamento, o início do recolhimento das contribuições dos participantes será imediato.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/455"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2019/455/res_2_2019.pdf"
 sha256_fonte: "6b7439bc433d7b8b120387a54a862a3a251bcf7898e1e893fa6905e03594cf15"
-sha256_texto: "2a32f752e3eacaa3edb802547cafdb71cbca4b70a82f220dafc27db991742410"
+sha256_texto: "4e2cf535cafe8c598922ca3110d3fce66bdf8c3b526b17a239be670c99e7a902"
 baixado_em: "2026-11-19"
 ---
 
@@ -443,7 +443,7 @@ II - extraordinariamente, quando o Presidente ou três de seus membros convocar 
 
 **Art. 27** A eleição dos membros da Mesa Diretora, presentes a maioria absoluta dos Vereadores, far-se-á por voto aberto, realizando-se a escolha por chapas, assegurando-se, tanto quanto possível, a representação proporcional de partidos ou blocos parlamentares com assento na Câmara.
 
-**Art. 28** A eleição da Mesa Diretora, para o primeiro ano da Legislatura, far- se-á na Sessão de Instalação da Legislatura e Posse, observadas as formalidades previstas neste artigo e no art. 9º deste Regimento Interno.
+**Art. 28** A eleição da Mesa Diretora, para o primeiro ano da Legislatura, far-se-á na Sessão de Instalação da Legislatura e Posse, observadas as formalidades previstas neste artigo e no art. 9º deste Regimento Interno.
 
 **Parágrafo único.** Na hipótese de inexistência de número legal, o Vereador mais votado, dentre os presentes, permanecerá na presidência e convocará Sessões Plenárias diárias, até que seja eleita a nova Mesa Diretora.
 
@@ -1109,7 +1109,7 @@ c) assinatura, com indicação expressa de discordância do voto do Relator.
 
 **§ 7º** Se o voto do Relator obtiver:
 
-I - o acompanhamento da maioria dos membros da Comissão, transformar- se-á em Parecer;
+I - o acompanhamento da maioria dos membros da Comissão, transformar-se-á em Parecer;
 
 II - a discordância da maioria dos membros, caberá ao Presidente de Comissão designar novo Relator.
 

@@ -43,7 +43,7 @@ KA\* oraòwl
 
 **Art. 4o** - As despesas decorrentes da execução desta Lei correrão à conta das dotações orçamentárias próprias, suplementadas, se necessário.
 
-**Art. 5o** - Esta Lei en sua publicação, retroagin- do seus efeitos financeiros a Io de junho\i<
+**Art. 5o** - Esta Lei en sua publicação, retroagindo seus efeitos financeiros a Io de junho\i<
 
 contrario.
 

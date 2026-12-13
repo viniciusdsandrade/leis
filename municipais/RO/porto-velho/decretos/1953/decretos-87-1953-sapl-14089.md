@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/14089"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/4880/text"
 sha256_fonte: "a70c01eb2ef85e00d15a577e2f3433745d98acc234559d929fc4d456cb16f61d"
-sha256_texto: "a7848532cededa63337f5c8cdf964f09c6245995ce1b427c9376cf48303eeebc"
+sha256_texto: "2be55b3f3878feb8d21ca9ab8d8269cd275a028592ef76e209596ffe71e2f2a3"
 capturado_em_fonte: "2026-10-27T23:03:23.149938-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -25,7 +25,7 @@ Declara em comisso e incorpora ao Patrimônio Municipal o lote de terra n° 4 da
 
 
 O PREFEITO MUNICIPAL DE PORTO VELHO,  
-CONSIDERANDO que o foreiro de terras do Patrimônio Municipal é obrigado, de acordo com o artigo 3° da lei n° 13, de 27 de novembro de 1915, a ‘‘tornar útil o terreno aforado, cercando-o no prazo de seis meses, da data da concessão, edificando-o em todo ou em parte, como for conveniente, fazendo- lhe qualquer outra sorte de benfeitorias, de modo a torná-lo proveitoso no prazo de um ano";
+CONSIDERANDO que o foreiro de terras do Patrimônio Municipal é obrigado, de acordo com o artigo 3° da lei n° 13, de 27 de novembro de 1915, a ‘‘tornar útil o terreno aforado, cercando-o no prazo de seis meses, da data da concessão, edificando-o em todo ou em parte, como for conveniente, fazendo-lhe qualquer outra sorte de benfeitorias, de modo a torná-lo proveitoso no prazo de um ano";
 
 CONSIDERANDO que o não cumprimento dessas obrigações sujeita o enfiteuta às penas de comisso e devolução, à Prefeitura, do terreno aforado:  
 CONSIDERANDO que o foreiro do lote de terras n° 4 da quadra urbana n° 61, até esta data não o beneficiou de acordo com o que determina o artigo 3° da lei n° 13, de 21 de novembro de 1915, já tendo decorrido mais de dois (2) anos, e  

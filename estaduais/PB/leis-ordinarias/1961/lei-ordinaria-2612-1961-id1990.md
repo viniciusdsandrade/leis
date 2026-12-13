@@ -17,7 +17,7 @@ GOV e. R N O D A PARA / SI\,
 
 LU N. 2 . 6 12 , d. 11 de De ?cmbro de de 19 6 1
 
-Cria o mu n jcípi o de Car~ e ­ pute il'a e dá outr8s previdências.
+Cria o mu n jcípi o de Car~ e - pute il'a e dá outr8s previdências.
 
 o Governador do Est a do da Para(ba : Faço saber que o Poder Legislativo decreta e eu s3nci~
 
@@ -37,7 +37,7 @@ d e Eetado , o qu a l a lim da s atribui çoee def eri das em Lei, poderá 2 l a
 
 ma r.a Munici pal.
 
-**Art. 3** Q - As e leiç oes paJ~ Pref eit o , Vice-Prereit o e Ve reador e s do Município , realizar- se- ao em data designada p elo
+**Art. 3** Q - As e leiç oes paJ~ Pref eit o , Vice-Prereit o e Ve reador e s do Município , realizar-se- ao em data designada p elo
 
 T:"'"".bunal Regional El eitoral de acordo com a Legi slaçao vi g ente .
 

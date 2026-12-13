@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PROFE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36011"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/36011/36011_texto_integral.pdf"
 sha256_fonte: "0e147351b9298303e7f977de8019219cb8624451af64ca7150b3117c16824ee7"
-sha256_texto: "1289530c9e6945033ec0ae5ab85bf448dd0fd2043605ed34048837631d637eaf"
+sha256_texto: "0237250799802a7dfde20a5bb8815919d357f5c11b1d2259892ec231225abb10"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI N. 14.112 DE 02 DE SETEMBRO DE 2011
 
-DÁ OUTRAS PROVIDÊNCIAS
+DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA PASSEIO CULTURAL DESTINADO AOS ALUNOS DAS ESCOLAS PÚBLICAS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
@@ -61,7 +61,7 @@ Publicação de parte vetada, D.O.M de 14/10/2011, p.41
 
 LEI N.14.112 DE 02 DE SETEMBRO DE 2011
 
-DÁ OUTRAS PROVIDÊNCIAS.
+DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA PASSEIO CULTURAL DESTINADO AOS ALUNOS DAS ESCOLAS PÚBLICAS MUNICIPAIS E DÁ OUTRAS PROVIDÊNCIAS.
 
 A Câmara Municipal aprovou e eu, seu Presidente, Pedro Serafim, promulgo nos termos do §5º do Art. 51 da Lei Orgânica do Município o inciso II do art.3º da Lei 14.112, de 02 de setembro de 2011: “.................................
 

@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 5.073 , de 23 de de 1938 agosto Reajusta vencimentos, grati ficações e proventos dos funcio- nários do Quadro Permanente da Secretaria do Poder Legislativo e adota outras providências.
+LEI N.° 5.073 , de 23 de de 1938 agosto Reajusta vencimentos, grati ficações e proventos dos funcionários do Quadro Permanente da Secretaria do Poder Legislativo e adota outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os valores salariais básicos dos funcioná- rios do Quadro Permanente da Secretaria da Assembléia Legislativa do Estado da Paraiba, vigente a partir de 10 de agosto de 1988, serão fixa dos de acordo com os critérios estabelecidos nesta Lei, constante dos
+**Art. 1º** - Os valores salariais básicos dos funcionários do Quadro Permanente da Secretaria da Assembléia Legislativa do Estado da Paraiba, vigente a partir de 10 de agosto de 1988, serão fixa dos de acordo com os critérios estabelecidos nesta Lei, constante dos
 
 ANEXOS enumerados de I a XI.
 
-**Art. 29** - O reajustamento sera feito sempre adotando- se como base de calculo os coeficientes fixados pelo Governo Estadual para o reajusto geral concedido ao pessoal da administração direta Poder Executivo com vigência a partir de 19 de agosto de 1988, inclusi- ve quanto ao abono concedido.
+**Art. 29** - O reajustamento sera feito sempre adotando-se como base de calculo os coeficientes fixados pelo Governo Estadual para o reajusto geral concedido ao pessoal da administração direta Poder Executivo com vigência a partir de 19 de agosto de 1988, inclusive quanto ao abono concedido.
 
 Parágrafo Único - Esses coeficientes serão aplicados, segundo as condições de igualdade ou assemelhação, aos valores atuais do Quadro Permanente da Secretaria desta Assembléia, estratificado nos seguintes Grupos Ocupacionais:
 
@@ -53,13 +53,13 @@ X - Serviços Auxiliares - (GSA)
 
 XI - Outros Serviços Técnicos-Científicos
 
-**Art. 39** - O disposto no art. 15, parte final, da Lei nº 4.988, de 11.12.1987, estender-se-a aos Grupos Ocu- pacionais mencionados nos ítens IV, V, VI, VII, VIII e XI, do Parágrafo Unico, do artigo anterior.
+**Art. 39** - O disposto no art. 15, parte final, da Lei nº 4.988, de 11.12.1987, estender-se-a aos Grupos Ocupacionais mencionados nos ítens IV, V, VI, VII, VIII e XI, do Parágrafo Unico, do artigo anterior.
 
-**Art. 40** - A Gratificação de Funções de Asses soramento e Assistência (FAA), cuja incorporação foi autori- zada pelo art. 14, da referida Lei nº 4.988, será absorvida e extinta nos valores atuais, pelo reajustamento definido
+**Art. 40** - A Gratificação de Funções de Asses soramento e Assistência (FAA), cuja incorporação foi autorizada pelo art. 14, da referida Lei nº 4.988, será absorvida e extinta nos valores atuais, pelo reajustamento definido
 
 art. 10 desta Lei.
 
-**Art. 50** - O abono que integra as tabelas ane xas a esta Lei não se adicionam ao vencimento, salário, pro- vento ou pensão para nenhum efeito, nem servirá de base-de-cál culo para a concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
+**Art. 50** - O abono que integra as tabelas ane xas a esta Lei não se adicionam ao vencimento, salário, provento ou pensão para nenhum efeito, nem servirá de base-de-cál culo para a concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
 
 **Art. 69** - O cargo de Procurador-Chefe, símbo lo PL-DAE-1, será transformado em Procurador Geral, símbolo SPL-1, criado, ainda, o cargo de Procurador-Adjunto, símbolo SPL-2.
 

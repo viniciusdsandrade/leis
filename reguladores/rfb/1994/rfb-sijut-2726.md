@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2726/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2726/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2726"
-sha256_texto: "ce456a83d8cb27d5d9f1a7c29fdeeee93e7bc60fe34eba945f15565b6a7c2d3f"
+sha256_texto: "dedc4fa732f89669e5f7f654542ee69aaa1fbca3e75af52532bf64a2d9c356bf"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 125, de 25 de novembro de 1994
@@ -25,7 +25,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso da delegação de competência conferid
 
 Declara que ficam acrescidos à Tabela II anexa ao Ato Declaratório nº 84, de 16 de junho de 1994, os seguintes itens:
 
-CÓDIGO TIPI DESCRIÇÃO IPI-R$ UNIDADE 2202.10 Refrigerantes e refrescos III -Garrafa de plástico, re- tornável De 1.101 a 1.300 ml 1,20 12 IV - Garrafa de plástico, não retornável De 361 a 660 ml 1,08 24
+CÓDIGO TIPI DESCRIÇÃO IPI-R$ UNIDADE 2202.10 Refrigerantes e refrescos III -Garrafa de plástico, retornável De 1.101 a 1.300 ml 1,20 12 IV - Garrafa de plástico, não retornável De 361 a 660 ml 1,08 24
 
 <table>    <tbody>      <tr>        <td>          <div>             CÓDIGO TIPI             DESCRIÇÃO          IPI-R$  UNIDADE    2202.10     Refrigerantes e refrescos                III -Garrafa de plástico, re-                     tornável De 1.101     a                     1.300 ml                  1,20     12                IV - Garrafa de plástico, não                     retornável De 361 a  660                     ml                        1,08     24          </div>        </td>      </tr>    </tbody>  </table>
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.buritis.mg.leg.br/norma/2361"
 fonte_texto: "https://sapl.buritis.mg.leg.br/ta/2022/text"
 sha256_fonte: "dd2069d1fd4a42c67b67d70f1544e8b5310a82dfe54790a501a3a9c5b8c6a679"
-sha256_texto: "026cf34d536f06dcb95f4cc50a67b5ce400bdca5bdd8c312a5fc3ba4d31f0106"
+sha256_texto: "a8bdc75e4cf6807939279bc610e5af7a30ff445651f85e5eabc469c3ba6bafcf"
 capturado_em_fonte: "2026-10-27T19:41:24.310639-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -353,7 +353,7 @@ Cronograma de implantação e funcionamento.
 
 § 1º
 
-Outros documentos considerados necessários pela Administração Municipal poderão ser exigidos, desde que seja fundamentado em ato administrativo expedido pelo Secretário de Fazenda ou pelo Prefeito, desde que tais exigências sejam compatíveis com a realidade eco-nômica e técnica da empresa.
+Outros documentos considerados necessários pela Administração Municipal poderão ser exigidos, desde que seja fundamentado em ato administrativo expedido pelo Secretário de Fazenda ou pelo Prefeito, desde que tais exigências sejam compatíveis com a realidade econômica e técnica da empresa.
 
 
 § 2º

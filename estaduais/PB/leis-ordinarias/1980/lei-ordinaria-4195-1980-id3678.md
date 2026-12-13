@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 80 , de 10 de dezembro
 
-LEI N.º 4,195 Autoriza o Poder Executivo a institu- ir a FUNDAÇÃO CASA DE JOSE AMERICO e dá outras providências.
+LEI N.º 4,195 Autoriza o Poder Executivo a instituir a FUNDAÇÃO CASA DE JOSE AMERICO e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - E o Poder Executivo autorizado a instituir a FUNDAÇÃO CASA DE JOSE AMERICO, vinculada à Secretaria da Educação e Cultura, com patrimônio, fina- lidade e organização previstos nesta Lei e nos respectivos estatutos, a serem aprovados por Decreto do Governador do Estado.
+**Art. 1°** - E o Poder Executivo autorizado a instituir a FUNDAÇÃO CASA DE JOSE AMERICO, vinculada à Secretaria da Educação e Cultura, com patrimônio, finalidade e organização previstos nesta Lei e nos respectivos estatutos, a serem aprovados por Decreto do Governador do Estado.
 
-**Art. 2°** - A FUNDAÇÃO CASA DE JOSE AMERICO, instituição cultural destinada à pesquisa e à divulgação científica e literária, com personalidade jurídica própria e autonomia administrativa, técnica e financeira, terá sede e foro na Cidade de João Pessoa, Capital do Estado da Paraíba. Parágrafo Unico - Nos atos de instituição da FUNDAÇÃO CASA DE JOSÉ AMERICO, a partir da inscrição de seus atos constitutivos no Registro Civil das Pes- soas Jurídicas, o Estado da Paraíba será representado pelo Secretário da Educação e Cultu ra.
+**Art. 2°** - A FUNDAÇÃO CASA DE JOSE AMERICO, instituição cultural destinada à pesquisa e à divulgação científica e literária, com personalidade jurídica própria e autonomia administrativa, técnica e financeira, terá sede e foro na Cidade de João Pessoa, Capital do Estado da Paraíba. Parágrafo Unico - Nos atos de instituição da FUNDAÇÃO CASA DE JOSÉ AMERICO, a partir da inscrição de seus atos constitutivos no Registro Civil das Pessoas Jurídicas, o Estado da Paraíba será representado pelo Secretário da Educação e Cultu ra.
 
 **Art. 3°** - A FUNDAÇÃO CASA DE JOSE AMÉRICO terá como finalidade o desenvolvimento da cultura, da pesquisa e do ensino, cumprindo-lhe, especialmente, a di vulgação e o culto da obra e vida de JOSE AMERICO, devendo, além de outras atividades:
 
-a) promover a publicação sistemática da obra de José Américo e de sua crítica e interpretação, assim como de estudos científicos, artísticos e literá- rios;
+a) promover a publicação sistemática da obra de José Américo e de sua crítica e interpretação, assim como de estudos científicos, artísticos e literários;
 
 b) manter o museu e a biblioteca José Américo acessíveis ao uso e consulta públicos; amiões ou prêmios que vi-
 
@@ -45,9 +45,9 @@ f) colaborar, quando solicitada, com o Govero da União, dos Estados ou dos Muni
 
 **§ 1°** - Mediante convênio com o Governo Estadual, a FUNDAÇÃO CASA DE JOSE AMERICO, poderá incumbir-se da publicação oficial da coletânea de Leis ou Decretos estaduais e outras coletâneas de documentos parlamentares.
 
-**§ 2°** - A Empresa Gráfica A UNIÃO, do Estado, dara prioridade à publicação dos trabalhos elaborados pela Fundação, inclusive fixando preços es- peciais para as suas edições.
+**§ 2°** - A Empresa Gráfica A UNIÃO, do Estado, dara prioridade à publicação dos trabalhos elaborados pela Fundação, inclusive fixando preços especiais para as suas edições.
 
-**Art. 4°** - Fica o Governo do Estado autorizado a efetuar a a- quisição da casa situada na Praia de Cabo Branco, que serviu de residencia ao Mi - nistro José Américo de Almeida, equipada com a biblioteca e todos os pertences ne- la existentes, que passarão a constituir o patrimônio inicial da FUNDAÇÃO CASA DE JOSE AMERICO.
+**Art. 4°** - Fica o Governo do Estado autorizado a efetuar a aquisição da casa situada na Praia de Cabo Branco, que serviu de residencia ao Mi - nistro José Américo de Almeida, equipada com a biblioteca e todos os pertences nela existentes, que passarão a constituir o patrimônio inicial da FUNDAÇÃO CASA DE JOSE AMERICO.
 
 **Art. 5°** - O patrimônio da Fundação, além dos bens enumerados no artigo anterior, constituir-se-á:
 
@@ -73,9 +73,9 @@ e) de um representante da Associação Paraibana de Imprensa;
 
 f) de um representante do Conselho Estadual de Cultura.
 
-**Art. 7°** - A Fundação reger-se-á pelos seus Estatutos, que serão aprovados mediante Decreto do Goverador do Estado. Parágrafo Unico - O Governador do Estado designara uma Co- missão de 05 (cinco) membros para, no prazo máximo de 90 (noventa) dias, elabo- rar os Estatutos da Fundação e promover os atos necessários a sua Constituição e Registro, na forma da Lei Civil, cabendo à Secretaria da Educação e Cultura representar o Governo do Estado.
+**Art. 7°** - A Fundação reger-se-á pelos seus Estatutos, que serão aprovados mediante Decreto do Goverador do Estado. Parágrafo Unico - O Governador do Estado designara uma Comissão de 05 (cinco) membros para, no prazo máximo de 90 (noventa) dias, elaborar os Estatutos da Fundação e promover os atos necessários a sua Constituição e Registro, na forma da Lei Civil, cabendo à Secretaria da Educação e Cultura representar o Governo do Estado.
 
-**Art. 8°** - O regime jurídico do pessoal da Fundação será o da legislação trabalhista e os atos a ele referentes são da competência do res- pectivo Presidente, na forma que for determinada nos Estatutos.
+**Art. 8°** - O regime jurídico do pessoal da Fundação será o da legislação trabalhista e os atos a ele referentes são da competência do respectivo Presidente, na forma que for determinada nos Estatutos.
 
 Parágrafo Único - Face aos altos objetivos da Fundação, o Governo do Estado poderá permitir que servidores públicos sejam postos à sua disposição, com os encargos, direitos e vantagens dos respectivos cargos.
 
@@ -83,7 +83,7 @@ Parágrafo Único - Face aos altos objetivos da Fundação, o Governo do Estado 
 
 a) de subvenções e auxílios de pessoas físicas ou jurídi - cas, de direito público ou privado;
 
-b) da renda dos direitos autorais das obras de José Améri- co de Almeida;
+b) da renda dos direitos autorais das obras de José Américo de Almeida;
 
 c) do saldo da venda de suas publicações;
 
@@ -97,4 +97,4 @@ d) da renda de qualquer de suas atividades.
 
 - 4 - presente Lei.
 
-**Art. 13** - Esta Lei entra em vigor na data de sua publica- ção, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de outubro de 1980; 92° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR fielda Vararrosutra ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA
+**Art. 13** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de outubro de 1980; 92° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR fielda Vararrosutra ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA

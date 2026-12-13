@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/1295"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/626/text"
 sha256_fonte: "5741276140d22da1ba944b6cc857ea59de3d7d4b5a570145f74b8cced4cac751"
-sha256_texto: "2159ea15eec73cf7b90088dff368bdd21c63fb614bf4e10480f49f3dd94ad78a"
+sha256_texto: "042e54c0593816cd4ca3513042ec68f89e6c0bb9f524a229dd12827b1b0109c9"
 capturado_em_fonte: "2026-10-27T23:04:33.413907-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 "Dispõe sobre a equiparação salarial de cargos do Quadro Geral de Pessoal da Prefeitura Municipal local e dá outras providências.”
 
 
-JUSCELINO BATISTA BORGES, Prefeito Municipal de Claraval, Esta- do de Minas Gerais, em pleno exercício do seu cargo e usando das atribuições que lhe são conferidas por lei, FAZ SABER que a Câmara Municipal local APROVOU e ele, em seu nome, SANCIONA e PROMULGA a seguinte Lei:
+JUSCELINO BATISTA BORGES, Prefeito Municipal de Claraval, Estado de Minas Gerais, em pleno exercício do seu cargo e usando das atribuições que lhe são conferidas por lei, FAZ SABER que a Câmara Municipal local APROVOU e ele, em seu nome, SANCIONA e PROMULGA a seguinte Lei:
 
 
 Art. 1º.

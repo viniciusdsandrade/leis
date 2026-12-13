@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136851
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136851"
-sha256_texto: "e8799685a97890691bbe3b12108d8eb94343bfeadf8ac4a648993bdfd1938f0f"
+sha256_texto: "e08154a346a1f5af9f717b0af2d367b2d35eab4627f9d78859addf2207f442f5"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 305, de 17 de dezembro de 2019
@@ -75,7 +75,7 @@ os Fiéis de Outros Ritos, Paróquias, Institutos de Vida Consagrada e Sociedade
 
 **§ 1º.** A Igreja Católica pode livremente criar, modificar ou extinguir todas as Instituições Eclesiásticas mencionadas no caput deste artigo.
 
-**§ 2º.** A personalidade jurídica das Instituições Eclesiásticas será reconhecida pela República Federativa do Brasil mediante a inscrição no respectivo registro do ato de criação, nos termos da legislação brasileira, vedado ao poder público negar- lhes reconhecimento ou registro do ato de criação, devendo também ser averbadas todas as alterações por que passar o ato.”
+**§ 2º.** A personalidade jurídica das Instituições Eclesiásticas será reconhecida pela República Federativa do Brasil mediante a inscrição no respectivo registro do ato de criação, nos termos da legislação brasileira, vedado ao poder público negar-lhes reconhecimento ou registro do ato de criação, devendo também ser averbadas todas as alterações por que passar o ato.”
 
 9. O outro dispositivo legal citado pela consulente se refere ao art. 3º da IN RFB nº 1.863, de 2018, que trata das entidades obrigadas à inscrição no CNPJ:
 

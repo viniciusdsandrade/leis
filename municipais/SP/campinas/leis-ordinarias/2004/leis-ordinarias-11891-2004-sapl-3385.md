@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3385"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3385/3385_texto_integral.pdf"
 sha256_fonte: "7b2439bf28c971ec722704033a0dcf7a98a3aa30f9d097ec4d1d041ac1afc783"
-sha256_texto: "9ef7ea60d763eef1e70a74cf4d03106970450a957eec5f1470d22ab5805b58e1"
+sha256_texto: "877f2d6f37d09af55bb2d5ad6bc302e1a5e611588453eb6885b50ce94444a43f"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 11.891 DE 14 DE JANEIRO DE 2004 REVOGA DISPOSITIVO DA LEI Nº 7.960, DE
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica revogado, em seu inteiro teor, o artigo 1º da Lei nº. 7.960, de 1º de julho de 1994.
+**Art. 1º** - Fica revogado, em seu inteiro teor, o artigo 1º da Lei nº. 7.960, de 1º de julho de 1994.
 
-**Art. 2º** ­ Com o disposto no artigo anterior, volta a vigorar o disposto no artigo 1º da Lei 3.969, de 19 de março de 1971.
+**Art. 2º** - Com o disposto no artigo anterior, volta a vigorar o disposto no artigo 1º da Lei 3.969, de 19 de março de 1971.
 
-**Art. 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 14 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em Exercício Prot. 03/08/5389 Autoria: Vereador Carlos Francisco Signorelli
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 14 de janeiro de 2004 CARLOS FRANCISCO SIGNORELLI Prefeito Municipal em Exercício Prot. 03/08/5389 Autoria: Vereador Carlos Francisco Signorelli

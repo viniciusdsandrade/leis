@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO TOCANTINS,
 
 Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** O subsídio dos Conselheiros e Procuradores de Contas do Tribunal de Contas do Estado do Tocantins - TCE/TO, fica ratificado, a partir de 1‫ ٹ‬de abril de 2023, no valor nominal correspondente a R$ 37.589,96 (trinta e sete mil, quinhentos e oitenta e nove reais e noventa e seis centavos) sendo que:
+**Art. 1°** O subsídio dos Conselheiros e Procuradores de Contas do Tribunal de Contas do Estado do Tocantins - TCE/TO, fica ratificado, a partir de 1 ٹde abril de 2023, no valor nominal correspondente a R$ 37.589,96 (trinta e sete mil, quinhentos e oitenta e nove reais e noventa e seis centavos) sendo que:
 
 I - a partir de 1º de fevereiro de 2024, corresponderá a R$ 39.717,69 (trinta e nove mil setecentos e dezessete reais e sessenta e nove centavos);
 

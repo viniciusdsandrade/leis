@@ -21,6 +21,6 @@ LEI N.° 3513 , de 28 de DEZEMBRO de 1967 Lutoriza o Poder Executivo a coar terr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: ¡rt. 19 - E o Poder Ixscutivo autorizado a doar terrenos a mião Federal.
 
-**Parágrafo único** - os terrenos aludidos neste artigo des- tirar-se-ão à instalação de unicades do mercito neste dstado. irt. 20 - Para ocorrer às despesas resultantes da execu- ção desta dei, é o roder ixecutivo autorizado a abrir à secretaria da Viação e pres núblicas, crédito na importância de :C2$500.000,00 (quinhentos mil cruzei- ros novos). irt. 30 - reta dei ontrara en vigor na data de sua proli cação, revogadas as disposições em contrário. Palácio de rovêro do Petado te Parañoa, em João Pessoa, 28 de Cozeniro de 1067; 700 da Proclanação da repúli
+**Parágrafo único** - os terrenos aludidos neste artigo des- tirar-se-ão à instalação de unicades do mercito neste dstado. irt. 20 - Para ocorrer às despesas resultantes da execução desta dei, é o roder ixecutivo autorizado a abrir à secretaria da Viação e pres núblicas, crédito na importância de :C2$500.000,00 (quinhentos mil cruzeiros novos). irt. 30 - reta dei ontrara en vigor na data de sua proli cação, revogadas as disposições em contrário. Palácio de rovêro do Petado te Parañoa, em João Pessoa, 28 de Cozeniro de 1067; 700 da Proclanação da repúli
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 3// 12/ 1967

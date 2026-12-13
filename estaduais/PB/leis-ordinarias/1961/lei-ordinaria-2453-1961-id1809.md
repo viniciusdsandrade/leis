@@ -21,10 +21,10 @@ LEI N. 2.453 de 12 de Outubro de 19 61 Autoriza o Govêrno do Estado a conceder 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Iegislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica o Chefe do Executivo autorizado a conce- der um auxílio até a importância de Gr$ 500.000,00 (quinhentos mil cruzeiros) ao Ginásio Diocesano de Pombal, com séde na cidade de te nome, para conclusão do prédio destinado ao funcionamento de quele educandário.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a conceder um auxílio até a importância de Gr$ 500.000,00 (quinhentos mil cruzeiros) ao Ginásio Diocesano de Pombal, com séde na cidade de te nome, para conclusão do prédio destinado ao funcionamento de quele educandário.
 
 **Art. 2°** - A presente autorização terá vigência en dois exercícios, podendo o Govêro abrir créditos especiais sucessi - vos até o montante da despesa consignada nesta Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, нерібн Ша вовання (вод
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, нерібн Ша вовання (вод
 
 PUBLICADO 1O L LESTA LAMA Em 17/ 10/106/

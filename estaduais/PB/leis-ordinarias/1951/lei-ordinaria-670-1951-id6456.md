@@ -27,7 +27,7 @@ c) Salários de mais de ($ 750,00 €$ 400,00 $ 1.000,00 mensais ..
 
 d) Salarios de mais de ($ 1.000,00 até ... €$ 350,00 C$ 1.500,00 mensais ..
 
-**Art. 20** - Para ocorrer às despesas decorrentes da presente Le1, fica aberto à Secretaría das Finanças o créd1 - to especial de @ 1.503.200,00 (um milhão, quinhentos e três mil e duzentos cruzeiros), que ocorrerá por conta do exceden- te da arrecadação verificada na receita estadual.
+**Art. 20** - Para ocorrer às despesas decorrentes da presente Le1, fica aberto à Secretaría das Finanças o créd1 - to especial de @ 1.503.200,00 (um milhão, quinhentos e três mil e duzentos cruzeiros), que ocorrerá por conta do excedente da arrecadação verificada na receita estadual.
 
 **Art. 30** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1 951; 630 da Proclamação da Repú -
 

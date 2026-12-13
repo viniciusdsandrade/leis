@@ -21,12 +21,12 @@ DECRETO LEGISLA TIVO N° 139, DE 03 DE JULHO DE 1998.
 
 Concede o Título Honorifico de Honra ao Mérito ao Sr. Cel. PM Walnir Ferro de Souza.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea 'j" do inciso I do Art. 166 do Regimento Interno, e eu, Marcos Donadon, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea 'j" do inciso I do Art. 166 do Regimento Interno, e eu, Marcos Donadon, promulgo o seguinte Decreto Legislativo:
 
 **Art. 10** - Fica concedido título honorifico de Honra ao Mérito ao Sr. Coronel PM Walnir Ferro de Sou' a.
 
-tivo em vigor na data de sua publi- cação.
+tivo em vigor na data de sua publicação.
 
 de julho de 1998.

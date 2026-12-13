@@ -49,7 +49,7 @@ X – Contribuição: aporte financeiro para custear o Plano de Benefícios;
 
 XI – Regulamento do Plano de Benefícios: conjunto de regras que definem as condições, direitos e obrigações do participante, do patrocinador ou instituidor do Plano de Benefícios;
 
-XII – Saldo de Conta: o valor acumulado em nome do participante, com o resultado das contribuições vertidas pelo participante e pelo patrocinador, acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma ﬁxada pelo regulamento do Plano de Benefícios e demais despesas previstas no plano de custeio; e
+XII – Saldo de Conta: o valor acumulado em nome do participante, com o resultado das contribuições vertidas pelo participante e pelo patrocinador, acrescido dos resultados dos investimentos e deduzidos os custos dos benefícios não programados, as despesas administrativas, na forma fixada pelo regulamento do Plano de Benefícios e demais despesas previstas no plano de custeio; e
 
 XIII – Órgão Gestor do RPPS: órgão da Administração Pública responsável por administrar, gerenciar e operacionalizar o RPPS, nos termos da legislação própria.
 
@@ -89,23 +89,23 @@ III – sejam oriundos do serviço público em outro ente da Federação e ali e
 
 ##### Seção I Das Condições Gerais dos Planos de Benefícios
 
-**Art. 6º** Os planos de benefícios do Regime de Previdência Complementar de que trata esta Lei devem ser estruturados na modalidade de contribuição deﬁnida, nos termos em que dispuser o órgão regulador das entidades fechadas de previdência complementar, e ﬁnanciado de acordo com os planos de custeio deﬁnidos nos termos do art. 18 da Lei Complementar Federal nº 109, de 29 de maio de 2001, observadas, ainda, as disposições da Lei Complementar Federal nº 108, de 29 de maio de 2001.
+**Art. 6º** Os planos de benefícios do Regime de Previdência Complementar de que trata esta Lei devem ser estruturados na modalidade de contribuição definida, nos termos em que dispuser o órgão regulador das entidades fechadas de previdência complementar, e financiado de acordo com os planos de custeio definidos nos termos do art. 18 da Lei Complementar Federal nº 109, de 29 de maio de 2001, observadas, ainda, as disposições da Lei Complementar Federal nº 108, de 29 de maio de 2001.
 
 **§ 1º** A distribuição das contribuições nos Planos de Benefícios e nos planos de custeio deve ser revista sempre que necessário à manutenção do permanente equilíbrio dos Planos de Benefícios.
 
 **§ 2º** Sem prejuízo do disposto no § 3º do art. 18 da Lei Complementar Federal nº 109, de 2001, o valor do benefício programado deve ser calculado de acordo com o montante do saldo da conta acumulado pelo participante, assegurando-se que o valor do benefício esteja permanentemente ajustado ao referido saldo.
 
-**§ 3º** Os benefícios não programados devem ser deﬁnidos nos respectivos Regulamentos dos Planos de Benefícios, assegurando-se, no mínimo, os benefícios decorrentes dos eventos de invalidez e de morte, que podem ser contratados externamente ou assegurados pelos próprios Planos de Benefícios.
+**§ 3º** Os benefícios não programados devem ser definidos nos respectivos Regulamentos dos Planos de Benefícios, assegurando-se, no mínimo, os benefícios decorrentes dos eventos de invalidez e de morte, que podem ser contratados externamente ou assegurados pelos próprios Planos de Benefícios.
 
 **§ 4º** A concessão de benefício do Regime de Previdência Complementar é condicionada à prévia ou concomitante concessão de benefício pelo RPPS.
 
 **Art. 7º** Os requisitos para aquisição, manutenção e perda da qualidade de participante, assim como os requisitos de elegibilidade, forma de concessão, cálculo e pagamento dos benefícios devem constar dos Regulamentos dos Planos de Benefícios, observadas as disposições da Lei Complementar Federal nº 108, de 2001, e da Lei Complementar Federal nº 109, de 2001, e as normas expedidas pelo órgão regulador das entidades fechadas de previdência complementar.
 
-**Art. 8º** O servidor titular de cargo efetivo cuja remuneração seja inferior ao limite máximo estabelecido para os benefícios do RGPS poderá aderir aos Planos de Benefícios do Regime de Previdência Complementar de que trata esta Lei, cuja base de cálculo deve ser deﬁnida no regulamento, estando, porém, o patrocinador desobrigado de realizar qualquer contribuição ou aporte.
+**Art. 8º** O servidor titular de cargo efetivo cuja remuneração seja inferior ao limite máximo estabelecido para os benefícios do RGPS poderá aderir aos Planos de Benefícios do Regime de Previdência Complementar de que trata esta Lei, cuja base de cálculo deve ser definida no regulamento, estando, porém, o patrocinador desobrigado de realizar qualquer contribuição ou aporte.
 
 **Parágrafo único.** Na hipótese prevista no caput deste artigo, é expressamente vedado ao patrocinador realizar qualquer contrapartida ou aporte em favor do Plano de Benefícios do Regime de Previdência Complementar do participante.
 
-**Art. 9º** Pode permanecer ﬁliado ao Plano de Benefícios a que tenha aderido o participante:
+**Art. 9º** Pode permanecer filiado ao Plano de Benefícios a que tenha aderido o participante:
 
 I – cedido a outro Ente, Órgão ou Poder da União, dos Estados, do Distrito Federal ou dos Municípios, inclusive suas empresas públicas e sociedades de economia mista;
 
@@ -117,7 +117,7 @@ III – que optar pelo benefício proporcional diferido ou autopatrocínio, na f
 
 **§ 2º** A contribuição deve ser arcada pelo patrocinador apenas na hipótese em que o participante tiver sido cedido, afastado ou licenciado do cargo efetivo com o ônus para o Ente, Órgão ou Poder a que for vinculado.
 
-**§ 3º** Havendo cessão com ônus para o cessionário, a este compete o recolhimento da contribuição ao Plano de Benefícios do Regime de Previdência Complementar, nos mesmos níveis e condições que seria devida pelo patrocinador, na forma deﬁnida no Regulamento do Plano de Benefícios.
+**§ 3º** Havendo cessão com ônus para o cessionário, a este compete o recolhimento da contribuição ao Plano de Benefícios do Regime de Previdência Complementar, nos mesmos níveis e condições que seria devida pelo patrocinador, na forma definida no Regulamento do Plano de Benefícios.
 
 **Art. 10.** Os Planos de Benefícios não poderão receber contribuições ou aportes do patrocinador a título de serviço passado.
 
@@ -125,11 +125,11 @@ III – que optar pelo benefício proporcional diferido ou autopatrocínio, na f
 
 **Art. 11.** As contribuições do patrocinador e do participante devem incidir sobre a parcela da base de cálculo da contribuição que exceder o limite máximo estabelecido para os benefícios do RGPS, observado, quanto ao patrocinador, o disposto no inciso XI do art. 37 da Constituição Federal.
 
-**§ 1º** Para efeitos desta Lei, considera-se base de cálculo da contribuição aquela deﬁnida no art. 33 da Lei Estadual nº 7.751, de 9 de novembro de 2015.
+**§ 1º** Para efeitos desta Lei, considera-se base de cálculo da contribuição aquela definida no art. 33 da Lei Estadual nº 7.751, de 9 de novembro de 2015.
 
-**§ 2º** Pode o participante optar pela inclusão de parcelas remuneratórias percebidas em decorrência do exercício de cargo em comissão ou função de conﬁança, hipótese em que não haverá contribuição do patrocinador sobre estas parcelas.
+**§ 2º** Pode o participante optar pela inclusão de parcelas remuneratórias percebidas em decorrência do exercício de cargo em comissão ou função de confiança, hipótese em que não haverá contribuição do patrocinador sobre estas parcelas.
 
-**§ 3º** A alíquota da contribuição a cargo do participante deve ser por ele deﬁnida anualmente, observando-se o disposto no Regulamento dos Planos de Benefícios.
+**§ 3º** A alíquota da contribuição a cargo do participante deve ser por ele definida anualmente, observando-se o disposto no Regulamento dos Planos de Benefícios.
 
 **§ 4º** A alíquota da contribuição do patrocinador deve ser igual a do participante, observado o disposto no Regulamento dos Planos de Benefícios, não podendo exceder o percentual de 8,5% (oito e meio por cento).
 

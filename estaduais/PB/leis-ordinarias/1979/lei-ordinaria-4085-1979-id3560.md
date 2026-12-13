@@ -19,15 +19,15 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 4.085, DE 30 DE JULHO DE 19 79. Cria o Distrito de Divinópoles no Município de Cajazeiras e da outras pro vidências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 1°** - Fica criado o Distrito Administrativo e Judi- ciário denominado Divinópoles, no Município de Cajazeiras, com sede no povoa- do de igual nome, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
+**Art. 1°** - Fica criado o Distrito Administrativo e Judiciário denominado Divinópoles, no Município de Cajazeiras, com sede no povoado de igual nome, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
 
 a) Ao Norte, com os limites do Distrito de Catolé dos Gon çalves no Município de Cajazeiras;
 
 b) Ao Sul, com os limites do Distrito de Engenheiro Ávidos do Município de Cajazeiras;
 
-c) A Leste, com os limites do Distrito de Gravatá do Muni- cipio de Antenor Navarro;
+c) A Leste, com os limites do Distrito de Gravatá do Municipio de Antenor Navarro;
 
 d) A Oeste, com os limites do Distrito de Catolé dos Gon - çalves, Município de Cajazeiras, ponte do Riacho Santo Antonio, seguindo seu leito até encontrar o riacho da Arara até a PB-393 - Cajazeiras a antenor Navar ro.
 

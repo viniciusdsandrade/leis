@@ -87,7 +87,7 @@ IV - a promoção da saúde pública de toda a população residente nos municí
 
 ##### Seção III Das Diretrizes
 
-**Art. 4°** A Microrregião tem por propósito viabilizar a cooperação interfederativa e o exercício concentrado das funções públicas de interesse comum previstas no art. 3° desta Lei Complementar, cabendo- lhe orientar as suas ações e deliberações em prol do atendimento às seguintes diretrizes:
+**Art. 4°** A Microrregião tem por propósito viabilizar a cooperação interfederativa e o exercício concentrado das funções públicas de interesse comum previstas no art. 3° desta Lei Complementar, cabendo-lhe orientar as suas ações e deliberações em prol do atendimento às seguintes diretrizes:
 
 I - a instituição e manutenção de mecanismos que garantam a prestação isonômica dos serviços, observadas as peculiaridades locais, conferindo-se especial cuidado aos usuários e localidades dotados dos piores indicadores de renda e de acesso a serviços de saneamento;
 

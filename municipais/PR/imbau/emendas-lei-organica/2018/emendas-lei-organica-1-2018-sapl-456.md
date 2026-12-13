@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.imbau.pr.leg.br/norma/456"
 fonte_texto: "https://sapl.imbau.pr.leg.br/media/sapl/public/normajuridica/2018/456/1_lei_organica_do_municipio_de_imbau.pdf"
 sha256_fonte: "3f13eb0c3acc19cc597fc8caf146066f72847b8b07858cadcaa3d3f60217d723"
-sha256_texto: "25259cb3e393ac2e567f205798454eda94d4cd366bcbf74e368a0f228924de1f"
+sha256_texto: "11d7fe94f86d65e18c80ba74538c953c019db9a1d388e815d07420657b9b2c6c"
 baixado_em: "2026-10-15"
 ---
 
@@ -327,9 +327,9 @@ III - consideram-se bens dominicais aqueles que constituem o patrimônio do Muni
 
 **§ 2º** – O Município, preferencialmente, na venda ou doação de bens imóveis, outorgará a concessão de direito real de uso.
 
-**Art. 12** – O uso de bens municipais por terceiros, inclusive cessão de uso gratuito e o empréstimo em regime de comodato de imóvel público municipal a entidade beneﬁcente, sem ﬁns lucrativos, reconhecida como de utilidade pública municipal, poderá ser feito mediante concessão, permissão ou autorização, conforme o caso, sempre dependendo de interesse público devidamente justiﬁcado, observada a legislação federal pertinente.
+**Art. 12** – O uso de bens municipais por terceiros, inclusive cessão de uso gratuito e o empréstimo em regime de comodato de imóvel público municipal a entidade beneficente, sem fins lucrativos, reconhecida como de utilidade pública municipal, poderá ser feito mediante concessão, permissão ou autorização, conforme o caso, sempre dependendo de interesse público devidamente justificado, observada a legislação federal pertinente.
 
-**§ 1º** – A concessão de uso dos bens públicos dominiais e de uso especial dependerá de lei e de licitação, dispensada está nos casos especiﬁcados na lei federal de licitações, e far-se-á mediante contrato, sob pena de nulidade do ato.
+**§ 1º** – A concessão de uso dos bens públicos dominiais e de uso especial dependerá de lei e de licitação, dispensada está nos casos especificados na lei federal de licitações, e far-se-á mediante contrato, sob pena de nulidade do ato.
 
 **§ 2º** – A concessão de uso de bens públicos de uso comum somente será outorgada mediante autorização legislativa.
 
@@ -651,9 +651,9 @@ XXIV - decidir sobre a perda de mandato de Prefeito, Vice-Prefeito e Vereador, p
 
 **§ 1º** - A renúncia de Prefeito ou de Vice-Prefeito submetido a processo de cassação de mandato terá seus efeitos suspensos até as deliberações finais do referido processo.
 
-**§ 2º** - Independentemente da convocação a que se refere o inciso XIII, poderá qualquer autoridade municipal prestar esclarecimentos ou solicitar providências legislativas em hora e dia designados pela Câmara para ouvi- la.
+**§ 2º** - Independentemente da convocação a que se refere o inciso XIII, poderá qualquer autoridade municipal prestar esclarecimentos ou solicitar providências legislativas em hora e dia designados pela Câmara para ouvi-la.
 
-**§ 3º** - É fixado em quinze dias, prorrogável por igual período, desde que solicitado e devidamente justiﬁcado, o prazo para que os pedidos de informação de que trata o inciso XIV deste artigo sejam atendidos, importando em infração político-administrativa do Prefeito a informação falsa, a recusa ou o não-cumprimento do prazo.
+**§ 3º** - É fixado em quinze dias, prorrogável por igual período, desde que solicitado e devidamente justificado, o prazo para que os pedidos de informação de que trata o inciso XIV deste artigo sejam atendidos, importando em infração político-administrativa do Prefeito a informação falsa, a recusa ou o não-cumprimento do prazo.
 
 **§ 4º** - Havendo alteração do número de habitantes, apurada por órgão federal competente, após a fixação dos subsídios de que trata o inciso XVII deste artigo, poderá, por iniciativa da Mesa Executiva da Câmara e mediante lei ordinária, ser alterado o valor dos subsídios dos Vereadores de acordo com os limites estabelecidos no artigo 29, VI, da Constituição Federal, e atendidos os demais dispositivos constitucionais.
 
@@ -903,7 +903,7 @@ f) netos, bisnetos e avós.
 
 **§ 4º** – O suplente também será convocado nos casos de afastamento de Vereador por determinação do Poder Judiciário e permanecerá no cargo enquanto perdurar o afastamento.
 
-**§ 5º** – Para ﬁns de remuneração, considerar-se-á como em exercício o Vereador licenciado nos termos do inciso I.
+**§ 5º** – Para fins de remuneração, considerar-se-á como em exercício o Vereador licenciado nos termos do inciso I.
 
 **§ 6º** – Nos casos dos incisos IV e V, o Vereador licenciado comunicará previamente a Câmara Municipal a data em que reassumirá o seu mandato.
 
@@ -1211,7 +1211,7 @@ II - inquérito, que compreende Instrução, Defesa e Parecer Final;
 
 III – julgamento final.
 
-**Art. 57-C** - O julgamento das contas, acompanhadas do parecer prévio do Tribunal de Contas do Estado, far- se-á no prazo máximo de 120 (cento e vinte) dias, a contar do recebimento do parecer pelo Presidente da Câmara, não correndo este prazo durante o recesso da Câmara. (AC)
+**Art. 57-C** - O julgamento das contas, acompanhadas do parecer prévio do Tribunal de Contas do Estado, far-se-á no prazo máximo de 120 (cento e vinte) dias, a contar do recebimento do parecer pelo Presidente da Câmara, não correndo este prazo durante o recesso da Câmara. (AC)
 
 **Art. 57-D** - É nulo o julgamento das contas do Prefeito Municipal pela Câmara Municipal, quando o Tribunal de Contas não haja exarado parecer prévio. (AC)
 
@@ -1677,7 +1677,7 @@ I – somente por lei específica poderá ser criada autarquia e autorizada a in
 
 II – dependerão de autorização legislativa a transformação, fusão, cisão, incorporação, extinção e privatização e, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
 
-III – ressalvados os casos especiﬁcados na legislação pertinente, as obras, os serviços, as compras e as alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações;
+III – ressalvados os casos especificados na legislação pertinente, as obras, os serviços, as compras e as alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações;
 
 IV – os cargos, empregos e funções públicas são acessíveis aos brasileiros que preencham os requisitos estabelecidos em lei, assim como aos estrangeiros, na forma da lei;
 
@@ -1703,7 +1703,7 @@ XIII – os vencimentos dos cargos do Poder Legislativo não poderão ser superi
 
 XIV – é vedada a vinculação ou equiparação de vencimentos de quaisquer espécies remuneratórias para o efeito de remuneração de pessoal do serviço público;
 
-XV – os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para ﬁns de concessão de acréscimos ulteriores;
+XV – os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores;
 
 XVI – o subsídio e os vencimentos dos ocupantes de cargos e empregos públicos são irredutíveis, ressalvado o disposto nos artigos 37, XI, XIV, 39, § 4º, 150, II, 153, III e 153, § 2º, I, da Constituição Federal;
 
@@ -1717,7 +1717,7 @@ c) a de dois cargos privativos de profissionais de saúde, com profissões regul
 
 XVIII – a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias e sociedades controladas, direta ou indiretamente, pelo poder público;
 
-XIX – os vencimentos dos servidores municipais devem ser pagos até o último dia do mês vencido, corrigindo- se os seus valores se tal prazo for ultrapassado;
+XIX – os vencimentos dos servidores municipais devem ser pagos até o último dia do mês vencido, corrigindo-se os seus valores se tal prazo for ultrapassado;
 
 XX – somente a lei poderá instituir vantagens de qualquer natureza aos servidores públicos municipais;
 
@@ -1961,7 +1961,7 @@ IV - entidades privadas de educação especial.
 
 **§ 2º** – Os programas mencionados no parágrafo anterior terão caráter permanente, onde o Município poderá manter convênios e parcerias com instituições especializadas. (NR)
 
-**Art. 108** – Os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para ﬁns de concessão de acréscimos ulteriores sob o mesmo título ou idêntico fundamento.
+**Art. 108** – Os acréscimos pecuniários percebidos por servidor público não serão computados nem acumulados para fins de concessão de acréscimos ulteriores sob o mesmo título ou idêntico fundamento.
 
 **Art. 109** – O servidor municipal será responsável civil, criminal e administrativamente pelos atos que praticar no exercício de cargo ou função. (NR)
 
@@ -2173,7 +2173,7 @@ a) patrimônio, renda ou serviços da União e do Estado;
 
 b) templos de qualquer culto; Rua Francisco Siqueira Kortz, nº 473 – São Cristóvão – Fone/Fax (\*\*42)2781232 – CEP. 84.250-000 42
 
-c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores e das instituições de educação e de assistência social sem ﬁns lucrativos, atendidos os requisitos da lei;
+c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas fundações, das entidades sindicais dos trabalhadores e das instituições de educação e de assistência social sem fins lucrativos, atendidos os requisitos da lei;
 
 d) livros, jornais, periódicos e papel destinado a sua impressão.
 
@@ -2219,7 +2219,7 @@ II – até 1/4 (um quarto), de acordo com o que dispuser lei estadual. Rua Fran
 
 **§ 2º** – Cabe a lei complementar federal:
 
-I – definir valor adicionado para ﬁns do disposto no § 1º, inciso I, deste artigo;
+I – definir valor adicionado para fins do disposto no § 1º, inciso I, deste artigo;
 
 II – dispor sobre o acompanhamento, pelo Município, do cálculo das quotas e da liberação das participações previstas no “caput” deste artigo.
 
@@ -2407,7 +2407,7 @@ lei complementar federal.
 
 **Art. 152** – Suprimido.
 
-**Art. 153** – Para ﬁns de execução da política urbana, o Poder Executivo exigirá do proprietário adoção de medidas que visem a direcionar o aproveitamento da propriedade, de forma a assegurar:
+**Art. 153** – Para fins de execução da política urbana, o Poder Executivo exigirá do proprietário adoção de medidas que visem a direcionar o aproveitamento da propriedade, de forma a assegurar:
 
 I – acesso de todos à moradia;
 
@@ -2699,13 +2699,13 @@ III - aprovar a instalação e o funcionamento de novos serviços públicos ou p
 
 **§ 2º** – O Município aplicará, anualmente, em ações e serviços públicos de saúde, no mínimo, 15% (quinze por cento) do produto da sua arrecadação, obedecendo sempre o que dispõe a Constituição Federal e Lei de Responsabilidade Fiscal.
 
-**Art. 177** – As instituições privadas poderão participar de forma complementar do Sistema Único de Saúde, segundo diretrizes deste e mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem ﬁns lucrativos.
+**Art. 177** – As instituições privadas poderão participar de forma complementar do Sistema Único de Saúde, segundo diretrizes deste e mediante contrato de direito público ou convênio, tendo preferência as entidades filantrópicas e as sem fins lucrativos.
 
-**Parágrafo único.** É vedada a destinação de recursos públicos para auxílio ou subvenção às instituições privadas com ﬁns lucrativos.
+**Parágrafo único.** É vedada a destinação de recursos públicos para auxílio ou subvenção às instituições privadas com fins lucrativos.
 
 **Art. 178** – Para atendimento às necessidades coletivas, urgentes e transitórias, decorrentes de situações de perigo iminente, de calamidade pública ou de irrupção de epidemias, a autoridade competente da esfera administrativa correspondente poderá requisitar bens e serviços, assim de pessoas naturais como jurídicas, assegurada a estas justa indenização.
 
-**Art. 179** – É vedada qualquer cobrança, ao usuário, pela prestação de serviços mantidos pelo Poder Público ou contratados com terceiros - incluídas as entidades filantrópicas e as sem ﬁns lucrativos, referentes às condições explícitas dos referidos contratos, convênios ou parcerias. (NR)
+**Art. 179** – É vedada qualquer cobrança, ao usuário, pela prestação de serviços mantidos pelo Poder Público ou contratados com terceiros - incluídas as entidades filantrópicas e as sem fins lucrativos, referentes às condições explícitas dos referidos contratos, convênios ou parcerias. (NR)
 
 **Art. 180** – Ao Sistema Único de Saúde no Município, compete:
 
@@ -2749,7 +2749,7 @@ X – o planejamento, a formulação e a execução de ações de controle do am
 
 XI – a celebração de consórcios intermunicipais para a formação do Sistema de Saúde quando houver indicação técnica e consenso das partes;
 
-XII – a garantia do cumprimento das normas legais que dispuserem sobre as condições e requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para ﬁns de transplante – intensificando programas de conscientização sobre a importância da doação de órgãos, pesquisa ou tratamento, bem como a coleta, o processamento e a transformação de sangue e de seus derivados, vedado todo tipo de comercialização;
+XII – a garantia do cumprimento das normas legais que dispuserem sobre as condições e requisitos que facilitem a remoção de órgãos, tecidos e substâncias humanas para fins de transplante – intensificando programas de conscientização sobre a importância da doação de órgãos, pesquisa ou tratamento, bem como a coleta, o processamento e a transformação de sangue e de seus derivados, vedado todo tipo de comercialização;
 
 XIII – a normatização e a execução, no âmbito municipal, da política nacional de insumos e equipamentos para a saúde;
 
@@ -3133,9 +3133,9 @@ Rua Francisco Siqueira Kortz, nº 473 – São Cristóvão – Fone/Fax (\*\*42)
 
 III – realização de cursos, palestras e outras atividades afins para orientação programática e pedagógica, especialmente em campanhas antitóxicos.
 
-**Art. 224** – O Município incentivará as entidades privadas sem ﬁns lucrativos, atuantes na política do bem estar da criança, do adolescente, da pessoa com deficiência e do idoso, devidamente registradas nos órgãos competentes, subvencionando-as com auxílio financeiro e amparo técnico.
+**Art. 224** – O Município incentivará as entidades privadas sem fins lucrativos, atuantes na política do bem estar da criança, do adolescente, da pessoa com deficiência e do idoso, devidamente registradas nos órgãos competentes, subvencionando-as com auxílio financeiro e amparo técnico.
 
-**§ 1°** – O Município promoverá o apoio necessário aos idosos e pessoas com deficiência física para ﬁns de recebimento do salário mínimo mensal, previsto no artigo 203, inciso V. da Constituição Federal;
+**§ 1°** – O Município promoverá o apoio necessário aos idosos e pessoas com deficiência física para fins de recebimento do salário mínimo mensal, previsto no artigo 203, inciso V. da Constituição Federal;
 
 **§2°** – Os programas de amparo aos idosos serão executados preferencialmente em seus lares.
 

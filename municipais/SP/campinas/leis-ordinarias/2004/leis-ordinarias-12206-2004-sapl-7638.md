@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7638"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7638/7638_texto_integral.pdf"
 sha256_fonte: "6262f851403a451dc9a4d1dbecf0f0e30b752d0e7f35874935297c80a7c58cac"
-sha256_texto: "bc704690a87620ce972f8c905b8ca76dce7d73da402b5784f9b1df98d02daa44"
+sha256_texto: "81fde514ee7ef0f632caa166e0e6b4e567dbedde056c0739103fe7b7a6bc7661"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,12 +23,12 @@ LEI Nº. 12.206 DE 30 DE SETEMBRO DE 2004 INSTITUI COMO “CIDADES IRMÃS” AS 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica oficialmente reconhecido o título de “Cidades Irmãs”, instituído entre Auroville, na Índia e Campinas, no Brasil visando estabelecer relações de cooperação e intercâmbio de conhecimentos e experiências.
+**Art. 1º** - Fica oficialmente reconhecido o título de “Cidades Irmãs”, instituído entre Auroville, na Índia e Campinas, no Brasil visando estabelecer relações de cooperação e intercâmbio de conhecimentos e experiências.
 
-**Art. 2º** ­ A cooperação e intercâmbio ocorrerão a qualquer tempo para viabilizar projetos em áreas de interesse mútuo entre as cidades.
+**Art. 2º** - A cooperação e intercâmbio ocorrerão a qualquer tempo para viabilizar projetos em áreas de interesse mútuo entre as cidades.
 
-**Art. 3º** ­ Reconhecido oficialmente o título pela cidade de Auroville na Índia, a Prefeitura de Campinas promoverá, através de seus órgãos competentes, as medidas previstas para efetivação do artigo anterior e firmará o termo de cooperação.
+**Art. 3º** - Reconhecido oficialmente o título pela cidade de Auroville na Índia, a Prefeitura de Campinas promoverá, através de seus órgãos competentes, as medidas previstas para efetivação do artigo anterior e firmará o termo de cooperação.
 
 Parágrafo Único – As relações com a cidade de Auroville na Índia, ocorrerão através da Associação Internacional de Auroville no Brasil e da Associação Plantando Paz na Terra.
 
-**Art. 4º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 30 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4725 Autoria: Vereador Paulo Búfalo
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação. Campinas, 30 de dezembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/4725 Autoria: Vereador Paulo Búfalo

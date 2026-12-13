@@ -75,7 +75,7 @@ V - os demonstrativos regionalizados da realização das metas.
 
 § 2" O re latório anual deverá de forma destacada apresentar os gastos autorizados e os efetivamente realizados, aqui entendido como sendo despesas liquidadas, das prioridades fixadas por processo de consulta popular.
 
-**§ 3°** Quando no caso do parágrafo anterior o gasto efetivamente realizado for inferior ao inicialmente consignado e o orçamento em execução não dispor de dotação suficiente para a conclusão da prioridade definida por mcio de co nsulta à popul ação, caberá ao Poder Executivo garantir dotação orçamentária sufi ciente para a sua conclusão.
+**§ 3°** Quando no caso do parágrafo anterior o gasto efetivamente realizado for inferior ao inicialmente consignado e o orçamento em execução não dispor de dotação suficiente para a conclusão da prioridade definida por mcio de co nsulta à popul ação, caberá ao Poder Executivo garantir dotação orçamentária suficiente para a sua conclusão.
 
 **§ 4°** A comissão da Assembléia Legislativa encarregada de examinar as leis orçamentárias, promoverá audiência pública para a apresentação do relatório de que trata este artigo.
 

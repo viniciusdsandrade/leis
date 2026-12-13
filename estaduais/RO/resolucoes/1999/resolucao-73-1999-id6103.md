@@ -19,7 +19,7 @@ RESOLUÇÃO N° 073/99
 
 Denomina Setores do Prédio da Assembléia Legislativa do Estado de Rondônia.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte Resolução:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 
 **Art. 10** - Os Setores citados do prédio da Assembléia Legislativa passam a ter a seguinte denominação:
 
@@ -33,7 +33,7 @@ IV - Setor Deputado Agmar Piau, o atual setor 3;
 
 v - Setor Deputado Jô Sato, o atual setor 4; .VI - Salão Nobre Deputado Amaldo Martins, o Salão Nobre da Casa;
 
-VII - Plenário das Deliberações Senador Ronaldo Aragão, o Ple- nário desta Casa.
+VII - Plenário das Deliberações Senador Ronaldo Aragão, o Plenário desta Casa.
 
 **Art. 2°** - Esta Resolução entra em vigor na data de sua publicação.
 

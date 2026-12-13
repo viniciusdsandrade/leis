@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.847 , de 11 de de 19 86 julho Denomina de Escola Esta dual de 19 e 29 Graus FRANCISCO CABRAL DE OLIVEIRA a Escola Es- tadual de 19 e 28 Graus do Junco do Seridó.
+LEI N.° 4.847 , de 11 de de 19 86 julho Denomina de Escola Esta dual de 19 e 29 Graus FRANCISCO CABRAL DE OLIVEIRA a Escola Estadual de 19 e 28 Graus do Junco do Seridó.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

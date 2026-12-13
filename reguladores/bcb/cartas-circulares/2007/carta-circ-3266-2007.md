@@ -22,7 +22,7 @@ CARTA-CIRCULAR N. 003266
 
 Divulga os documentos "Proagro - Tradicional - Súmula de Julgamento do Pedido de Cobertura" e "Proagro Mais - Súmula de Julgamento do Pedido de Cobertura".
 
-Tendo em vista as disposições previstas no art. 5º da Reso- lução nº 3.388, de 27 de julho de 2006, e no MCR 16-1-3, 16-5-28, 16- 7-15 e 16-10-16 divulgamos os documentos 20 "Proagro Tradicional - Súmula de Julgamento do Pedido de Cobertura" e 20-1 "Proagro Mais - Súmula de Julgamento do Pedido de Cobertura", conforme modelos ane- xos, em substituição aos documentos existentes.
+Tendo em vista as disposições previstas no art. 5º da Resolução nº 3.388, de 27 de julho de 2006, e no MCR 16-1-3, 16-5-28, 16- 7-15 e 16-10-16 divulgamos os documentos 20 "Proagro Tradicional - Súmula de Julgamento do Pedido de Cobertura" e 20-1 "Proagro Mais - Súmula de Julgamento do Pedido de Cobertura", conforme modelos anexos, em substituição aos documentos existentes.
 
 2. Fica revogada a Carta-Circular nº 3.183, de 15 de abril de 2005.
 

@@ -23,9 +23,9 @@ A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a segui
 
 **Art. 1°** Fica instituído o Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS, que será executado na modalidade de livre escolha do Plano de Saúde, mediante ressarcimento parcial, mensal, através da folha de pagamento.
 
-**Art. 2°** O valor a ser despendido com o ressarcimento será estabelecido anualmente, pela Mesa Di- retora, através de Ato, de acordo com dotação consignada na Lei Orçamentária anual.
+**Art. 2°** O valor a ser despendido com o ressarcimento será estabelecido anualmente, pela Mesa Diretora, através de Ato, de acordo com dotação consignada na Lei Orçamentária anual.
 
-§ JO O valor a ser ressarcido inicialmente ao servidor, será de, no mínimo, R$ 30,00 (trinta reais) por membro da família, constante do contrato de adesão ao Plano de Saúde, desde que atendidas as exi- gências contidas nesta Resolução.
+§ JO O valor a ser ressarcido inicialmente ao servidor, será de, no mínimo, R$ 30,00 (trinta reais) por membro da família, constante do contrato de adesão ao Plano de Saúde, desde que atendidas as exigências contidas nesta Resolução.
 
 **§ 2°** O valor mensal do ressarcimento fica limitado ao valor mensal do Plano de Saúde.
 
@@ -45,7 +45,7 @@ IV - dependentes dos empregados ou servidores, na forma desta Resolução.
 
 **Parágrafo único** - Nenhum beneficiário poderá usufruir de mais de um Plano de Saúde custeado parcialmente pela ALE-RO.
 
-**Art. 6°** - São considerados dependentes, para efeito do Programa de Assistência à Saúde dos Servi- dores da Assembléia Legislativa do Estado de Rondônia - PAS, desde que constem como tal no contrato de adesão do servidor e tenham sido atendidas as exigências contidas nesta Resolução:
+**Art. 6°** - São considerados dependentes, para efeito do Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS, desde que constem como tal no contrato de adesão do servidor e tenham sido atendidas as exigências contidas nesta Resolução:
 
 I - filhos:
 
@@ -65,9 +65,9 @@ IV - cônjuge ou companheiro(a) estável, na forma da lei, mesmo sendo este(a) s
 
 v - pais.
 
-**Parágrafo único** - Caso algum dependente não conste dos assentamentos do servidor, deverá regula- rizar esta situação junto à unidade de Recursos Humanos da ALE-RO.
+**Parágrafo único** - Caso algum dependente não conste dos assentamentos do servidor, deverá regularizar esta situação junto à unidade de Recursos Humanos da ALE-RO.
 
-**Art. 7°** - Perderão a condição de beneficiários do Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS os servidores e respectivos dependentes, em caso de afastamento de qualquer natureza, sem ônus para a ALE-RO ou desligamento do quadro de pes- soal.
+**Art. 7°** - Perderão a condição de beneficiários do Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS os servidores e respectivos dependentes, em caso de afastamento de qualquer natureza, sem ônus para a ALE-RO ou desligamento do quadro de pessoal.
 
 **Art. 8°** - São de exclusiva responsabilidade do servidor:
 
@@ -95,13 +95,13 @@ c) cessação da condição de dependência de seus dependentes.
 
 res da Assembléia Legislativa do Estado de Rondônia - PAS, o servidor deverá apresentar à unidade de Recursos Humanos da ALE-RO, em original e fotocópia, o comprovante original de adesão ao Plano de Saúde, contendo os elementos exigidos para a sua adequada caracterização, sem rasuras ou emendas.
 
-**Parágrafo único.** Tendo dependentes, no ato de adesão ao Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS, o servidor deverá apresentar à uni- dade de Recursos Humanos, em original e fotocópia, conforme cada caso de dependência, os documentos discriminados a seguir:
+**Parágrafo único.** Tendo dependentes, no ato de adesão ao Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS, o servidor deverá apresentar à unidade de Recursos Humanos, em original e fotocópia, conforme cada caso de dependência, os documentos discriminados a seguir:
 
-I - comprovante original de adesão ao Plano de Saúde, contendo os nomes dos dependentes e de- mais elementos exigidos para a sua adequada caracterização, sem rasuras ou emendas;
+I - comprovante original de adesão ao Plano de Saúde, contendo os nomes dos dependentes e demais elementos exigidos para a sua adequada caracterização, sem rasuras ou emendas;
 
 II - certidão de nascimento dos filhos;
 
-III - certidão de nascimento com averbação do título de adoção ou escritura pública de adoção, de- vidamente averbada no registro civil;
+III - certidão de nascimento com averbação do título de adoção ou escritura pública de adoção, devidamente averbada no registro civil;
 
 IV - termo tutelar;
 
@@ -111,7 +111,7 @@ VI - registro geral do pai;
 
 VII - registro geral da mãe.
 
-**Art. 10** É de responsabilidade da unidade de Recursos Humanos da ALE-RO, coordenar, acompa- nhar, controlar e avaliar a execução do Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS.
+**Art. 10** É de responsabilidade da unidade de Recursos Humanos da ALE-RO, coordenar, acompanhar, controlar e avaliar a execução do Programa de Assistência à Saúde dos Servidores da Assembléia Legislativa do Estado de Rondônia - PAS.
 
 **Art. 11** Esta Resolução entra em vigor na data de sua publicaçã e' s seus efeitos retroagirão a 01 de dezembro de 2001. ~
 

@@ -43,17 +43,17 @@ baixado_em: 2026-10-13
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.2 - Acondicionamento de encomendas e cargas 2.000,00 2.000,00
 
 **7 - DEPARTAMENTO DE SEGURANÇA PÚBLICA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
@@ -67,27 +67,27 @@ Total Parcial..................................... 5.000,00
 
 **4.3 - DIVISÃO DO ENSINO MÉDIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da administração..... 2.350,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da administração..... 2.350,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.12 - Bolsas de estudo ............ 34.860,00 ....... 37.210,00
 
 **4.2 - DIVISÃO DO ENSINO PRIMÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 06 - Retribuição de contratados sob o regime de locação de serviço...... 1.554,00
 
@@ -99,11 +99,11 @@ Total Parcial..................................... 5.000,00
 
 18 – Diárias........................ ............................. 2.900,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- MATERIAL PERMANENTE
+4.1.3.0 - MATERIAL PERMANENTE
 
 4.1.3.9 - Máquinas p/ escritório 1.200,00 18.454,00
 
@@ -137,11 +137,11 @@ TOTAL GERAL........................................................... 53.000,00
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 – Vencimentos dos cargos de provimento em comissão.... 5.000,00 ..... 5.000,00
 
@@ -151,44 +151,42 @@ TOTAL GERAL........................................................... 53.000,00
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão....... 1.008,00......1.008,00
 
 **4 - DEPARTAMENTO DE EDUCAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão 5.296,00 5.296,00
 
 **4.3 - DIVISÃO DO ENSINO MÉDIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista... 12.800,00...12.800,00
 
 **6 - DEPARTAMENTO DE CULTURA**
 
-\- MATERIAL DECONSUMO
+3.1.2.0 - MATERIAL DECONSUMO
 
 3.1.2.8 - Animais para laboratório 500,00 500,00
 
 TOTAL GERAL 24.604,00
-
-SEITE \\\*Arabisch 5

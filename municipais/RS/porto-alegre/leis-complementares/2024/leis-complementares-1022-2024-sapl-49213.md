@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 11\r\n24.0.0000689
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49213"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49213/1.022_-_r0464-24_plce_11_-dispoe_sobre_as_acoes_de_cunho_urbanistico_para_o_fomento_extraordinario_e_temporario_-24.0.000068907-2.docx"
 sha256_fonte: "94fc7f2aaa52cf8b5be17458da2b51bd267b3c52995a3bf5a0851754439cab84"
-sha256_texto: "a265d13bd57a40528bb62d69a18556cf7a5e546978bf3b3b94f6c719d45edc14"
+sha256_texto: "61c0ed56e63ac75869dc15c776c8d01c82350710092a3995f23469d795b3712e"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.022, de 11 de setembro de 2024
 
-LEI COMPLEMENTAR Nº 1.022, 11 DE SETEMBRO DE 2024.
+**LEI COMPLEMENTAR Nº 1.022, 11 DE SETEMBRO DE 2024.**
 
-Dispõe sobre as ações de cunho urbanístico para o fomento extraordinário e temporário da produção de Habitações de Interesse Social e da recomposição urbanística dos bairros afetados pelas enchentes de maio de 2024.
+**Dispõe sobre as ações de cunho urbanístico para o fomento extraordinário e temporário da produção de Habitações de Interesse Social e da recomposição urbanística dos bairros afetados pelas enchentes de maio de 2024.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Esta Lei Complementar dispõe sobre as ações de cunho urbanístico para o fomento extraordinário e temporário da produção de Habitações de Interesse Social e da recomposição urbanística dos bairros afetados pelas enchentes de maio de 2024.
 
@@ -49,7 +51,7 @@ II – Faixa III: 10% (dez por cento), a ser convertido em unidades habitacionai
 
 **Art. 4º** Todos os projetos de parcelamento do solo e projetos arquitetônicos de Habitação de Interesse Social de que trata esta Lei Complementar terão tramitação de Projeto Especial de Impacto Urbano de 1º Grau e serão gerenciados e aprovados por comissão específica, a ser criada pelo Executivo Municipal.
 
-**§ 1º** Ato do Executivo Municipal instituirá a comissão prevista no caput deste artigo e disciplinará o procedimento de aprovação dos projetos.
+**§ 1º** Ato do Executivo Municipal instituirá a comissão prevista no *caput* deste artigo e disciplinará o procedimento de aprovação dos projetos.
 
 **§ 2º** Observadas as restrições ambientais, o procedimento de aprovação será estruturado de maneira a garantir a rápida produção de Habitações de Interesse Social, ficando autorizada a aglutinação de etapas de aprovação para que tramitem paralelamente e a transferência de condicionantes para a etapa de Habite-se.
 
@@ -61,9 +63,13 @@ II – Faixa III: 10% (dez por cento), a ser convertido em unidades habitacionai
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 11 de setembro de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

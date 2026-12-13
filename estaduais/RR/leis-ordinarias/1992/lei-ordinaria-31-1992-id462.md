@@ -21,7 +21,7 @@ LEI N2 051/92 DE 28 DE dezembro DE 1992
 
 0 GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-Art. I9 -Fica instituido na Secretaria do Trabalho e Bem-Estar Social - SETRABES, através da Coordenação dos Serviços Sociais, o registro de entidades de promoção sócio-cultural e de saúde interessadas em participar de programas de assistência sócio- cultural e de saúde com a cooperação técnica e financeira do Estado.
+Art. I9 -Fica instituido na Secretaria do Trabalho e Bem-Estar Social - SETRABES, através da Coordenação dos Serviços Sociais, o registro de entidades de promoção sócio-cultural e de saúde interessadas em participar de programas de assistência sócio-cultural e de saúde com a cooperação técnica e financeira do Estado.
 
 **Parágrafo único.** Entende-se como entidades deproroção Sócio-Cultural e de saúde aquelas não religiosas, que organizadas por iniciativa comunitária, sem fins lucrativos, objetivem prevenir, minorar ou solucionar problemas sociais e de saúde, ou promoção cul tural.
 
@@ -47,7 +47,7 @@ a) que se destinem ao atendimento das fjnalida des previstas nesta Lei;
 
 b) que dispõe do patrimônio ou de renda regular; \* •
 
-c) que nao dispõe dos recursos próprios \ sufi cientes à manutenção ou ampliação dos seus serviços; e j
+c) que nao dispõe dos recursos próprios \ suficientes à manutenção ou ampliação dos seus serviços; e j
 
 d) que prestam serviços não remunerados a pei oas ou famílias necessitadas com real utilidade.
 
@@ -89,7 +89,7 @@ b) extraordinária, quando concedida em caráter eventual, sem prejuizo da ordin
 
 **Art. 89** - É vedada a cooperação financeira pa|ra a fundação, organização ou instalação de entidades.
 
-**Parágrafo único** - Não se dará, ainda, cooperação fi nanceira as entidades que: i
+**Parágrafo único** - Não se dará, ainda, cooperação financeira as entidades que: i
 
 a) dispuseram de recursos suficientes à manuten ção e ampliação das suas atividades;
 

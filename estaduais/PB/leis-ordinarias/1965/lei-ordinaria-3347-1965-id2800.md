@@ -21,7 +21,7 @@ LEI N.' 3.347 , de 21 de junho de 19 65 Institui escala especial de símbolos e 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os cargos integrantes do Quadro Permanente do Estado, para cujo ingresso ou desempenho seja exigido diploma de curso supe- rior, passam a ficar vinculados à seguinte escala especial de símbolos pró prios e valores mensais: Símbolos Vencimentos (Cr$) UN-1 280. 000 UN -2 300. 000 UN -3 320.000 UN-4 340.000 UIN -5 360.000
+**Art. 1º** - Os cargos integrantes do Quadro Permanente do Estado, para cujo ingresso ou desempenho seja exigido diploma de curso superior, passam a ficar vinculados à seguinte escala especial de símbolos pró prios e valores mensais: Símbolos Vencimentos (Cr$) UN-1 280. 000 UN -2 300. 000 UN -3 320.000 UN-4 340.000 UIN -5 360.000
 
 **§ 19** - Incluem-se na escala de que trata êste artigo, os car gos técnico-cientificos (de carreira e isolado), ora existentes, ou que venham a ser criados, pertinentes aos seguintes grupos ocupacionais: Medicina, Direi-
 
@@ -29,17 +29,17 @@ PUBLICADO NO D. OFICIAL DESTA DAJA
 
 1796> Em 221.
 
-- 2 - to, Engenharia e Arquitetura, Química, Odontologia, Agronomia, Veteriná- ria, Economia e Finanças, Serviço Social e Enfermagem (de alto padrao), Filosofia, Ciúncias e Letras, e Educação Física.
+- 2 - to, Engenharia e Arquitetura, Química, Odontologia, Agronomia, Veterinária, Economia e Finanças, Serviço Social e Enfermagem (de alto padrao), Filosofia, Ciúncias e Letras, e Educação Física.
 
-**§ 29** - Excluem-se, todavia, da escala aqui instituida os cargos da Magistratura, Ministério Público, Justiça Militar e os a eles e - quiparados por lei, os quais continuarão vinculados ao símbolo PJ, nos têr- mos do art. 1°, da Lei nº 2.934, de 19 de novembro de 1962, alterado pe lo art. 12, da Lei n° 3. 218, de 24 de novembro de 1964.
+**§ 29** - Excluem-se, todavia, da escala aqui instituida os cargos da Magistratura, Ministério Público, Justiça Militar e os a eles e - quiparados por lei, os quais continuarão vinculados ao símbolo PJ, nos têrmos do art. 1°, da Lei nº 2.934, de 19 de novembro de 1962, alterado pe lo art. 12, da Lei n° 3. 218, de 24 de novembro de 1964.
 
 **§ 3º** - Excluem-se, também, da escala mencionada, os funcionários que, embora portadores de diploma de curso superior, ocupem cargos para cujo provimento não é exigido, taxativamente, curso de nível universitário.
 
-**Art. 2º** - Para os efeitos desta Lei, e em consonância com o preceituado no artigo anterior, cargo técnico-científico é aquele pa- ra cujo exercício ou desempenho seja indispensável e predominante a aplica çao de conhecimentos técnicos, científicos ou artísticos, por parte dos por- tadores dos respectivos títulos de nível superior de ensino.
+**Art. 2º** - Para os efeitos desta Lei, e em consonância com o preceituado no artigo anterior, cargo técnico-científico é aquele para cujo exercício ou desempenho seja indispensável e predominante a aplica çao de conhecimentos técnicos, científicos ou artísticos, por parte dos portadores dos respectivos títulos de nível superior de ensino.
 
 **§ 1º** - Considera-se, também, como técnico ou científi - co o cargo para cujo exeracio seja exigida habilitação em curso legalmente classificado como técnico, de grau ou de nível superior de ensino.
 
-**§ 29** - Em face da conceituação aqui estabelecida, a sim ples denominação de 'técnico" ou "científico" não caracteriza como tal o cargo que não satisfizer, rigorosamente, às condiçoes dêste e do artigo an- terior.
+**§ 29** - Em face da conceituação aqui estabelecida, a sim ples denominação de 'técnico" ou "científico" não caracteriza como tal o cargo que não satisfizer, rigorosamente, às condiçoes dêste e do artigo anterior.
 
 **Art. 3º** - É fixado o seguinte critério geral de reajusta -
 
@@ -63,7 +63,7 @@ c) símbolo UN-4, para os de curso universitario de duraçao i - gual ou superio
 
 - 4 - CIRURGIÃO -DENTISTA 25 cargos, símbolo UN-4 60 cargos, símbolo UN-3 135 cargos, símbolo UN-2 ENGENHEIRO-AGRONOMO 8 cargos, símbolo UN-4 10 cargos, símbolo UN-3 17 cargos, símbolo UN-2 ECONOMISTA 2 cargos, símbolo UN-4 4 cargos, símbolo UN-3 6 cargos, símbolo UN-2
 
-**Art. 6º** - Os cargos isolados, de provimento efetivo, de nível universitário, de Engenheiro, Químico, Farmacéutico, Veterinário , Assistente Social, Enfermeiro (de alto padrao), Professor (licenciado de E\_ ducação Física) e Professor (licenciado de Filosofia, Ciências e Letras), se rão enquadrados de acôrdo com o critério estabelecido no art. 4º, dêste di- ploma.
+**Art. 6º** - Os cargos isolados, de provimento efetivo, de nível universitário, de Engenheiro, Químico, Farmacéutico, Veterinário , Assistente Social, Enfermeiro (de alto padrao), Professor (licenciado de E\_ ducação Física) e Professor (licenciado de Filosofia, Ciências e Letras), se rão enquadrados de acôrdo com o critério estabelecido no art. 4º, dêste diploma.
 
 **§ 19** - Para o enquadramento no cargo de Professor é in dispensável o respectivo registro prévio, como tal, no órgão competente do Ministério da Educação e Cultura, de conformidade com os têrmos da Le - gislaçao federal em vigor.
 
@@ -79,7 +79,7 @@ c) símbolo UN-4, para os de curso universitario de duraçao i - gual ou superio
 
 **Art. 9º** - Exige-se, obrigatoriamente, para todos os efei tos desta Lei, inclusive para fins de enquadramento, o regime da prestação mínima de seis (6) horas diárias de trabalho, por parte dos atuais ou futu - ros ocupantes de cargo de nível universitário.
 
-**Art. 10** - Após o enquadramento definitivo referido nos arts. 89 e 99, serão nomeados para os cargos iniciais das carreiras de Mé- dico, Cirurgião-Dentista, Engenheiro-Agrônomo e Economista, mediante ha bilitação em concurso de títulos a ser aberto, na conformidade da legislaçao de pessoal em vigor, os atuais profissionais contratados e os admitidos em
+**Art. 10** - Após o enquadramento definitivo referido nos arts. 89 e 99, serão nomeados para os cargos iniciais das carreiras de Médico, Cirurgião-Dentista, Engenheiro-Agrônomo e Economista, mediante ha bilitação em concurso de títulos a ser aberto, na conformidade da legislaçao de pessoal em vigor, os atuais profissionais contratados e os admitidos em
 
 - 6 - regime de "pro labore"'.
 
@@ -91,7 +91,7 @@ b) de Médico, para os de Diretor de Departamento de Saúde, Di retor do Departa
 
 c) de Engenheiro, para os de Diretor do Departamento deObras Públicas, Diretor do Departamento de Obras e Saneamento do Estado (DOSE), e Diretor do Departamento de Águas Rurais;
 
-d) de Engenheiro-Agrônomo, para o de Diretor do Departamen- to da Produçao;
+d) de Engenheiro-Agrônomo, para o de Diretor do Departamento da Produçao;
 
 e) de Veterinário, para o de Chefe do Serviço Estadual de Defe sa Sanitaria Animal;
 
@@ -103,10 +103,10 @@ g) de Assistente Social para o de Diretor do Departamento de Serviço Social.
 
 - 7 -
 
-**Art. 13** - Os seguintes cargos integrantes do grupo técni co-profissional, para cujo preenchimento e desempenho não se exige, taxa- tivamente, diploma de curso superior, após o enquadramento geral dos car gos técnico-científicos, passarão a ter os seus vencimentos corresponden - tes a dois terços (2/3) do valor do símbolo inicial (UN-1), da escala fixada no art. 19, desta Lei: Técnico Agrícola, Auxiliar de Engenharia, Técnico de Orçamento, Assessor Técnico de Estatística, Assessor Técnico de Coopera tivas e Prático de Farmácia.
+**Art. 13** - Os seguintes cargos integrantes do grupo técni co-profissional, para cujo preenchimento e desempenho não se exige, taxativamente, diploma de curso superior, após o enquadramento geral dos car gos técnico-científicos, passarão a ter os seus vencimentos corresponden - tes a dois terços (2/3) do valor do símbolo inicial (UN-1), da escala fixada no art. 19, desta Lei: Técnico Agrícola, Auxiliar de Engenharia, Técnico de Orçamento, Assessor Técnico de Estatística, Assessor Técnico de Coopera tivas e Prático de Farmácia.
 
 **Art. 14** - As disposições desta Lei aplicam-se, igualmen te, aos funcionários que já se encontram na inatividade, por fôrça da Lei nº 1.851, de 10 de setembro de 1958.
 
 **Art. 15** - Para atender aos encargos decorrentes desta Lei, é o Poder Executivo autorizado a abrir o crédito especial até à impor tância de Cr$ 1.000.000.000 (hum bilhão de cruzeiros).
 
-**Art. 16** - A presente Lei entrará em vigor, no que se re fere às normas e critérios gerais nela estabelecidos, a partir de sua publi- cação, salvo quanto ao gôzo efetivo dos benefícios constantes, que serao de vidos a contar de 19 de janeiro de 1966. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de junho de 1965; ano 779 da Proclamação da República.
+**Art. 16** - A presente Lei entrará em vigor, no que se re fere às normas e critérios gerais nela estabelecidos, a partir de sua publicação, salvo quanto ao gôzo efetivo dos benefícios constantes, que serao de vidos a contar de 19 de janeiro de 1966. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de junho de 1965; ano 779 da Proclamação da República.

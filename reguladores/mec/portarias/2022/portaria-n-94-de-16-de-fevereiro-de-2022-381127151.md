@@ -267,7 +267,7 @@ IV - organizar a redação do relatório de visita.
 
 **Art. 21.** A acreditação obtida terá validade de seis anos, a contar da emissão da Resolução de Acreditação pelo Inep.
 
-**§ 1º** No último ano de validade, caso deseje prorrogação por mais seis anos, o curso deverá submeter- se novamente ao processo de acreditação.
+**§ 1º** No último ano de validade, caso deseje prorrogação por mais seis anos, o curso deverá submeter-se novamente ao processo de acreditação.
 
 **§ 2º** Em caso de inexistência de nova chamada pública no período de inscrição para a reacreditação, a validade do ato será automaticamente expandida até que haja novo edital, pelo período máximo de três anos.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/11992"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/11992/11992_texto_integral.pdf"
 sha256_fonte: "5e7ad19689123c491e7a351e2090972dd1dc30a0b9300dd23dee7538dbd32a73"
-sha256_texto: "767d4107be1ab40f587093fcbc68a1ec3908e1fd5880bef065deda62c1ac406a"
+sha256_texto: "01abe21384c70f3c0ffc05587e8ce603c50eee2c1c83b7cf79b5e7a7c1142730"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DÁ DENOMINAÇÃO A VÁRIAS VIAS PÚBLICAS DO MUNICÍPIO.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Ficam denominadas as seguintes vias públicas do Município de Campinas:
+**Artigo 1º** - Ficam denominadas as seguintes vias públicas do Município de Campinas:
 
 I – Rua ALAÍDE MACEDO DA SILVA, a Rua 21 do loteamento Jardim Nova América, que tem início na divisa deste e término na Rua 35 do mesmo loteamento;
 
@@ -51,7 +51,7 @@ XII – Rua BENEDICTO APPARECIDO BECKER DA ROZA, a Rua 32 do loteamento Jardim N
 
 XIII – Rua GALDÊNCIO VIANA DOS PASSOS, a Rua 33 do loteamento Jardim Nova América, que tem início na Rua 35 e término na Rua 36, ambas do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação.
 
 PAÇO MUNICIPAL, 23 de novembro de 1992.
 

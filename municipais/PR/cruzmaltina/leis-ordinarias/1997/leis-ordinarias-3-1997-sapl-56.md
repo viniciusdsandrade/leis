@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cruzmaltina.pr.leg.br/norma/56"
 fonte_texto: "https://sapl.cruzmaltina.pr.leg.br/ta/3/text"
 sha256_fonte: "5ce2fd2dbdde4db06d10f6bf2eca38b1aa981c1cfd3254c8da415ace54ea92d0"
-sha256_texto: "0d5851b0f4f25c530cff58d8cb6b3f5b2c2e467ee48a6b422a5ac69a3f3cedc1"
+sha256_texto: "31692cf3f57b8945b16c7269951b83db4e9416f0c758814eaefb03ed1d5943fd"
 capturado_em_fonte: "2026-10-28T09:33:47.834675-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -23,12 +23,12 @@ revogada: null
 
 Dispõe sobre a implantação do Quadro de RecursosHumanos do Município de Cruzmaltina, Estado do Paraná e dá outras providências.  
   
-A CÂMARA MUNICIPAL DE CRUZMALTINA, ESTADO DO PARANA,APRO­VOU , E EU, PREFEITO MUNICIPAL SANCIONO A SEGUINTE LEI
+A CÂMARA MUNICIPAL DE CRUZMALTINA, ESTADO DO PARANA,APROVOU , E EU, PREFEITO MUNICIPAL SANCIONO A SEGUINTE LEI
 
 
 Art. 1º.
 
-Fica Implantado o Quadro de Recursos Humanos (Pessoal) da Pre­feitura Municipal de Cruzmaltina, Estado do Paraná, assim composto:
+Fica Implantado o Quadro de Recursos Humanos (Pessoal) da Prefeitura Municipal de Cruzmaltina, Estado do Paraná, assim composto:
 
 
 1

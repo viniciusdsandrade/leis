@@ -65,7 +65,7 @@ IV – ovos e seus derivados; e
 
 V – produtos de abelhas e seus derivados.
 
-**Art. 5º** A fiscalização e a inspeção de produtos de origem animal têm por objetivos garantir a proteção da saúde da população, a identidade, qualidade e segurança higiênico- sanitária dos produtos de origem animal destinados aos consumidores.
+**Art. 5º** A fiscalização e a inspeção de produtos de origem animal têm por objetivos garantir a proteção da saúde da população, a identidade, qualidade e segurança higiênico-sanitária dos produtos de origem animal destinados aos consumidores.
 
 **Art. 6º** Na aplicação desta Lei devem ser observados:
 
@@ -179,7 +179,7 @@ III – apreensão, inutilização e/ ou condenação das matérias-primas, prod
 
 IV – suspensão de atividade que cause risco ou ameaça de natureza higiênico-sanitária; e
 
-V – interdição parcial ou total do estabelecimento quando a infração consistir na adulteração ou falsificação habitual do produto e/ou inexistência de condições higiênico- sanitárias adequadas.
+V – interdição parcial ou total do estabelecimento quando a infração consistir na adulteração ou falsificação habitual do produto e/ou inexistência de condições higiênico-sanitárias adequadas.
 
 **§ 1º** As multas previstas neste artigo serão agravadas até o grau máximo nos casos de artifício, ardil, simulação, desacato, embaraço ou resistência à ação fiscal, levando-se em conta a situação econômico-financeira do infrator e os meios ao seu alcance para cumprir esta Lei.
 

@@ -23,17 +23,17 @@ CONVERTE os valores do Subsídio e da Representação do Governador e do Vice-Go
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere o artigo 20, ítem I, alínea "b”, da Resolu-ção Legislativa nº 181/91 - REGIMENTO INTERNO - e, o artigo 21 e seus §§ da Constituição do Amazonas, levando em consideração a determinação contida no artigo 21 seus incisos e §§ e artigo 22, da Medida Provisória nº 434, de 28 de fevereiro de 1994, faz saber aos que o presente virem, que promulga o se-guinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere o artigo 20, ítem I, alínea "b”, da Resolução Legislativa nº 181/91 - REGIMENTO INTERNO - e, o artigo 21 e seus §§ da Constituição do Amazonas, levando em consideração a determinação contida no artigo 21 seus incisos e §§ e artigo 22, da Medida Provisória nº 434, de 28 de fevereiro de 1994, faz saber aos que o presente virem, que promulga o seguinte
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - O Subsídio e a Representação do Go-vernador e do Vice-Governador do Estado do Amazonas ficam convertidos em URV, a partir de 01.03.94, de acordo com o inciso I, do artigo 21, da Medida Pro-visória nº 434, de 28.02.94, conforme Tabela anexa.
+**Art. 1º** - O Subsídio e a Representação do Governador e do Vice-Governador do Estado do Amazonas ficam convertidos em URV, a partir de 01.03.94, de acordo com o inciso I, do artigo 21, da Medida Pro-visória nº 434, de 28.02.94, conforme Tabela anexa.
 
-Parágrafo Único - O setor competente, deverá providenciar a preparação dos demonstrativos de pa-gamento expressos em URV, que serão convertidas em cruzeiros reais no último dia do mês.
+Parágrafo Único - O setor competente, deverá providenciar a preparação dos demonstrativos de pagamento expressos em URV, que serão convertidas em cruzeiros reais no último dia do mês.
 
 **Art. 2º** - As despesas decorrentes da execução deste Decreto Legislativo correrão à conta da dotação orçamentária própria do Gabinete do Governador.
 
-**Art. 3º** - Revogadas as disposições em contrá-rio, este Decreto Legislativo, entrará em vigor na data de sua publicação, com efeitos financeiros a contar de 01.03.94.
+**Art. 3º** - Revogadas as disposições em contrário, este Decreto Legislativo, entrará em vigor na data de sua publicação, com efeitos financeiros a contar de 01.03.94.
 
 TABELA
 

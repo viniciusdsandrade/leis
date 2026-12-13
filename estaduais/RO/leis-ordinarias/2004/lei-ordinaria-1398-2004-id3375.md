@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1398, DE 16 DE SETEMBRO DE 2004.
 
-Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Autoriza o Poder Executivo a instituir Curso Profissionalizante de Manicure e Pedicure".
+Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a instituir Curso Profissionalizante de Manicure e Pedicure".
 
 A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7o do Art. 42 da Constituição Estadual, promulgo a seguinte Lei: Art. Io. Fica o Poder Executivo autorizado a instituir o Curso Profissionalizante de Manicure e Pe dicure no âmbito do Estado de Rondônia. >|^/
 

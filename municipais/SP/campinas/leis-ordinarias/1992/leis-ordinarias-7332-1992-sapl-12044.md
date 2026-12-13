@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12044"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12044/12044_texto_integral.pdf"
 sha256_fonte: "56f301d8efad0525fb043ea51961dc9a0241dcdea7c2f8ded8a6bab79ca2cc53"
-sha256_texto: "00fc03c2cab8a0fa66aac8ac29510745a9f62fd98dd55d747102f37c4e5e3b3f"
+sha256_texto: "4396b5d7207a61c6fdb394981c7f9209cf60b6b9d773f7ff5bc7889999a333af"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA MARCILIO DE OLIVEIRA” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA MARCILIO DE OLIVEIRA” a Rua 17 do Jardim Florence, com início na Avenida Nelson Ferreira de Souza e término na Rua 15.
+**Artigo 1º** - Fica denominada “RUA MARCILIO DE OLIVEIRA” a Rua 17 do Jardim Florence, com início na Avenida Nelson Ferreira de Souza e término na Rua 15.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

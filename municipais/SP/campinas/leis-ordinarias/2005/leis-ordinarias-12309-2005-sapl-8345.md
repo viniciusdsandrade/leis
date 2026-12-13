@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8345"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8345/8345_texto_integral.pdf"
 sha256_fonte: "fa189bf587e3dc5b90f774765d83ec8c5bfb0f0b42fd416ecbe2ae143a031ea1"
-sha256_texto: "9900ded7e76ff212f5889a8cbaede3b645e866ce7c7afe54b775247fa593f9cf"
+sha256_texto: "6b9c5f85a7fe10cd0c005ff861b336d8ef68f932556a391ea7aaa6746997c8a9"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.309 DE 06 DE JULHO DE 2005 DECLARA ÓRGÃO DE UTILIDADE PÚBLICA O M
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1°** ­ Fica declarado órgão de utilidade pública municipal o M.V.M. – Movimento Vida Melhor.
+**Art. 1°** - Fica declarado órgão de utilidade pública municipal o M.V.M. – Movimento Vida Melhor.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 06 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/6154
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 06 de julho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Dário Saadi Prot. 05/08/6154

@@ -1046,5 +1046,3 @@ baixado_em: 2026-10-13
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 32

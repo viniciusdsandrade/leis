@@ -197,7 +197,7 @@ OPTIFLO CATETER PARA HEMOSTASIA
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0438507201
 
-Precision Novi
+Precision Novi™
 
 25351.177763/2016-64 / 10341350869
 
@@ -209,7 +209,7 @@ SISTEMA PRECISION SPECTRA
 
 80022 - EQUIPAMENTO - Alteração/inclusão de componentes em sistema / 0804712200
 
-Precision Montage MRI
+Precision Montage™ MRI
 
 25351.030152/2017-01 / 10341350915
 
@@ -501,7 +501,7 @@ PROMONITOR RTX
 
 Halma Saúde e Ótica do Brasil Importação Exportação e Distribuição Ltda / 13.640.053/0001-19
 
-Oscar 2
+Oscar 2™
 
 25351.214046/2017-45 / 80891620038
 
@@ -1279,7 +1279,7 @@ Dispositivo odontológico eletrônico
 
 8088 - EQUIPAMENTO - Alteração de informações de cadastro / 0760817209
 
-NEBULIZADOR COM MÁSCARA PEDIÁTRICA E TUBO DE OXIGÊNIO AIRLIFEBRAND MISTY MAX 10
+NEBULIZADOR COM MÁSCARA PEDIÁTRICA E TUBO DE OXIGÊNIO AIRLIFE™BRAND MISTY MAX 10™
 
 25351.226584/2012-81 / 80102511060
 
@@ -1291,7 +1291,7 @@ Sistema de Laser Dermatológico
 
 80014 - EQUIPAMENTO - Alteração da razão social da empresa estrangeira fabricante / 0803156208
 
-Umidificador condensador higroscópico AirLife
+Umidificador condensador higroscópico AirLife™
 
 25351.329259/2012-11 / 80102511066
 
@@ -1327,7 +1327,7 @@ Dispositivo odontológico eletrônico
 
 8088 - EQUIPAMENTO - Alteração de informações de cadastro / 0753718202
 
-Nebulizador com máscara pediátrica AirLife Brand Misty 10
+Nebulizador com máscara pediátrica AirLife™ Brand Misty 10™
 
 25351.200009/2012-45 / 80102511055
 

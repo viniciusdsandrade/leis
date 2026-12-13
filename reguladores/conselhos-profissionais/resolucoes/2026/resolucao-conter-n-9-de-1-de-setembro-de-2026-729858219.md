@@ -600,7 +600,7 @@ Eu, [NOME DO EMPREGADO], [CARGO], lotado na unidade [SEDE / DELEGACIA REGIONAL D
 
 [Nome e Assinatura do Empregado Designado]
 
-## ANEXO VII —  Guia do "E-mail Focal" e Fluxograma Visual de Atendimento
+## ANEXO VII — • Guia do "E-mail Focal" e Fluxograma Visual de Atendimento
 
 Para garantir a segurança em unidades pequenas (de 1 a 10 empregados), a gestão do e-mail exige os seguintes parâmetros normativos:
 
@@ -614,6 +614,6 @@ Para garantir a segurança em unidades pequenas (de 1 a 10 empregados), a gestã
 
 | TIPO DE UNIDADE | MODELO OBRIGATÓRIO (Lei 14.457/22 e NR-5) | CANAL DE RECEBIMENTO DE DENÚNCIAS |
 | --- | --- | --- |
-| Sede do Regional (Mais de 10 empregados) |  CIPA+A Eleita  Comissão Permanente (3 a 5 membros) | E-mail Focal Local ou Formulário no Portal do Regional |
-| Sede do Regional (De 5 a 10 empregados) |  2 Designados CIPA+A ou Pontos Focais Local (Nomeados por Portaria) | E-mail Focal sob gestão direta da Diretoria / Ouvidoria da Sede |
-| Sede do Regional (Até 5 empregados) |  1 Ponto Focal Local (Designado para ações educativas) | E-mail Focal Centralizado na Sede do Regional |
+| Sede do Regional (Mais de 10 empregados) | • CIPA+A Eleita • Comissão Permanente (3 a 5 membros) | E-mail Focal Local ou Formulário no Portal do Regional |
+| Sede do Regional (De 5 a 10 empregados) | • 2 Designados CIPA+A ou Pontos Focais Local (Nomeados por Portaria) | E-mail Focal sob gestão direta da Diretoria / Ouvidoria da Sede |
+| Sede do Regional (Até 5 empregados) | • 1 Ponto Focal Local (Designado para ações educativas) | E-mail Focal Centralizado na Sede do Regional |

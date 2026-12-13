@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 LEI N. 1.718 de 30 de de 19 57 abril Abre o crédito especial de ... € 150.000,00 para a construçao de tacipe de Disperto de Montada, do mu- • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica aberto à Secretaria de Viação e Obras Pú- blicas o crédito especial de cento e cinquenta mil cruzeiros ...... ($ 150.000,00), destinado a ocorrer às despesas com a construção, no corrente exercício, de um tanque para serventia publica no Distrito e de Montada, do município de Esperança.
+**Art. 1º** - Fica aberto à Secretaria de Viação e Obras Públicas o crédito especial de cento e cinquenta mil cruzeiros ...... ($ 150.000,00), destinado a ocorrer às despesas com a construção, no corrente exercício, de um tanque para serventia publica no Distrito e de Montada, do município de Esperança.
 
 **Art. 2** - Esta le1 entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de abril de 1957, 69 da Proclamação da República. Horas dilair

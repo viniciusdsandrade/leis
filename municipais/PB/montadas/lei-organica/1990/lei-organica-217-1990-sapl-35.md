@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.montadas.pb.leg.br/norma/35"
 fonte_texto: "https://sapl.montadas.pb.leg.br/media/sapl/public/normajuridica/1990/35/lei_organica.pdf"
 sha256_fonte: "11191bd829f7e072df5b1a38f343757b81dc1ba987c2422fbc6cd9c6acfd481f"
-sha256_texto: "1139cd5ec3a74e31ea6c860586a905d2643543227bd14d1cbd9f8cea5fe19c6d"
+sha256_texto: "e52aafa38070001d000d3e61572ce95bef0b928ac2e2e168990f42dff1cd042c"
 baixado_em: "2026-10-15"
 ---
 
@@ -193,7 +193,7 @@ Site: www.camaramontadas.pb.gov. br AVSS Página 5 de 64
 
 TÍTULO 1 DISPOSIÇÕES PRELIMINARES
 
-**Art. 1** º O município de Montadas, Estado da Paraíba, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político­ administrativa da República Federativa do Brasil, dotada de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
+**Art. 1** º O município de Montadas, Estado da Paraíba, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político-administrativa da República Federativa do Brasil, dotada de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
 
 **Art. 2** º O município integra a divisão administrativa do Estado.
 
@@ -521,7 +521,7 @@ Emenda nº 04, de 30 de novembro de 2020)
 
 **§ 3** º /\ eleição para renovação da Mesa realizar se á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando se os eleitos em 1 º de janeiro.
 
-**§3°** As eleições para composição e renovação da Mesa Diretora realizar­ se-á em 1º de janeiro após a posse dos vereadores eleitos. (Redação dada pela Emenda nº 04, de 30 de novembro de 2020)
+**§3°** As eleições para composição e renovação da Mesa Diretora realizar-se-á em 1º de janeiro após a posse dos vereadores eleitos. (Redação dada pela Emenda nº 04, de 30 de novembro de 2020)
 
 **§ 4** º Caberá ao Regimento Interno da Câmara Municipal dispor sobre a composição da Mesa Diretora e, subsidiariamente, sobre a sua eleição.
 
@@ -927,7 +927,7 @@ Seção 1 Do Prefeito Municipal
 
 **§ 1** º Se até o dia 1 O (dez) de janeiro o Prefeito ou vice-prefeito, salvo motivo de força maior devidamente comprovado e aceito pela Câmara Municipal, não tiver assumido o cargo, esse será declarado vago.
 
-**§ 2** º Enquanto não ocorrer à posse do Prefeito, assumirá o cargo o vice­ prefeito, e, na falta ou impedimento deste, o Presidente da Câmara Municipal.
+**§ 2** º Enquanto não ocorrer à posse do Prefeito, assumirá o cargo o vice-prefeito, e, na falta ou impedimento deste, o Presidente da Câmara Municipal.
 
 **§ 3** º No ato de posse e ao término do mandato, o Prefeito e o vice-prefeito farão declaração pública de seus bens, a qual será transcrita em livro próprio, resumidas em atas e divulgadas para o conhecimento público.
 

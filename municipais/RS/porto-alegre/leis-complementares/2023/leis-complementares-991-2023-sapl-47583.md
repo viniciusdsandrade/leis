@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; 19.0.000124433-0"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47583"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47583/991_-_r0838-23_-_autoriza_o_demhab_a_alienar_os_imoveis_ocupados_-_19.0.....docx"
 sha256_fonte: "5a9b1502f7448adceb30c3f2e0503369e0dd56192fe7bb396b920f9b7cd3dd5e"
-sha256_texto: "271197181fd924731204ccbd31fdbe48b6d2fa5c5add7a7d3a42b311a2a7df26"
+sha256_texto: "dc7e71489534bdb39e5ca0a4cce173fe0e1a16796978a21614be2658f7b01cba"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 991, de 01 de novembro de 2023
 
-LEI COMPLEMENTAR Nº 991, DE 1º DE NOVEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 991, DE 1º DE NOVEMBRO DE 2023.**
 
-Autoriza o Departamento Municipal de Habitação (Demhab) a alienar os imóveis ocupados de forma consolidada por núcleos urbanos informais para fins de habitação e regularização fundiária para as cooperativas ou associações de moradores que estejam legalmente constituídas.
+**Autoriza o Departamento Municipal de Habitação (Demhab) a alienar os imóveis ocupados de forma consolidada por núcleos urbanos informais para fins de habitação e regularização fundiária para as cooperativas ou associações de moradores que estejam legalmente constituídas.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Departamento Municipal de Habitação (Demhab) autorizado a alienar os seguintes imóveis ocupados de forma consolidada por núcleo urbano informal, para fins de habitação de interesse social e regularização fundiária, para cooperativa ou associação de moradores ocupantes que esteja legalmente constituída, conforme segue:
 
@@ -55,7 +57,7 @@ VI – Quadra O, Lote 3, Lot. 5ª Unidade Vicinal Vila Restinga – matrícula 1
 
 **Art. 4º** Nos termos do § 2º do art. 33 da Lei Federal nº 13.465, de 11 de julho de 2017, as alienações ficam condicionadas à firmatura de termo de compromisso pela cooperativa ou associações para promoção da Regularização Fundiária Urbana (REURB).
 
-**Art. 5º** Fica aplicada a dispensa de licitação prevista na al. f do inc. I do art. 17 da Lei Federal nº 8.666, de 21 de junho de 1993, e alterações posteriores, e na al. f do inc. I do art. 76 da Lei Federal nº 14.133, de 1º de abril de 2021, para a alienação de que trata esta Lei Complementar.
+**Art. 5º** Fica aplicada a dispensa de licitação prevista na al. *f* do inc. I do art. 17 da Lei Federal nº 8.666, de 21 de junho de 1993, e alterações posteriores, e na al. *f* do inc. I do art. 76 da Lei Federal nº 14.133, de 1º de abril de 2021, para a alienação de que trata esta Lei Complementar.
 
 **Art. 6º** As despesas decorrentes do instrumento de transmissão como tributos, custas cartoriais e registrais ficarão a cargo da parte adquirente.
 
@@ -65,9 +67,13 @@ VI – Quadra O, Lote 3, Lot. 5ª Unidade Vicinal Vila Restinga – matrícula 1
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 1º de novembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

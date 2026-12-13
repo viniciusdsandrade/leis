@@ -21,11 +21,11 @@ LEI N. 310, de 31 de DEZEMBRO de 1948 Isenta do pagamento de ser los e emolument
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei;
 
-**Art. 12** - As certidões e documentos destina - dos à instrução do pedido de abono de fanfiia dos funcionári- os públicos estaduais e municipais são isentos do pagamentode selos e emolumentos.
+**Art. 12** - As certidões e documentos destina - dos à instrução do pedido de abono de fanfiia dos funcionários públicos estaduais e municipais são isentos do pagamentode selos e emolumentos.
 
 **Parágrafo único** - As custas e emolumentos dos cartórios do registro civil serão pagas pela metade,
 
-**Art. 2°** - As repartições estaduais e munici - pais fornecerão os documentos nedessários mediante solicita - ção dos chefes dos serviços a que estejam subordinados os fug cionarios beneficiados, salvo os referidos no paragrafo unico do artigo anterior, que serão apresentados pelas partes inte- ressadas.
+**Art. 2°** - As repartições estaduais e munici - pais fornecerão os documentos nedessários mediante solicita - ção dos chefes dos serviços a que estejam subordinados os fug cionarios beneficiados, salvo os referidos no paragrafo unico do artigo anterior, que serão apresentados pelas partes interessadas.
 
 **Art. 30** - Revogam-se as disposições em contr rio. Palacio de Govêrno do Estado de Paraíba, João Pessos, de dezenbro de 608 ₫ da República. Courede 703іg на О.
 

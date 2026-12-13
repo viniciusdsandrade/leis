@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa João PeRsos
 
 LEI Nº 4.008, DE 15 DE AGOSTO DE 1978. Reconhece de utilidade pública o Clube de Mães Nos sa Senhora de Fátima da Ci dade de Solânea e da tras providências.
 
-O Presidente da Assembleia faz saber que o Poder Legislati- vo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1º** - Fica reconhecido de utilidade publica, o Clube de Mães Nossa Senhora de Fátima, da Cidade de Solânea, Estado da Paraiba.
 

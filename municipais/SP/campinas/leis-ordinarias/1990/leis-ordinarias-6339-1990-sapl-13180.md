@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13180"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13180/13180_texto_integral.pdf"
 sha256_fonte: "f4c4c67d348d938646a60c2983c01574c9c5f2bbc5d3e5a3277aeac20c5ecba4"
-sha256_texto: "890790d239ed663e1ac6986e34834398789c8acad8c30e95de490891a9e2190d"
+sha256_texto: "afba960f424f2802f2816fbd91812baad5b308790fa38879f4fc09bc8722a7c3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DISPÕE SOBRE A TRANSFORMAÇÃO DE EMPREGOS EM CARGOS PÚBLICOS E DÁ OUTRAS PRO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Os 773 (setecentos e setenta e três) empregos vagos e abaixo relacionados, criados pela Lei n° 5.767, de 16 de janeiro de 1987, ficam transformados em cargos públicos, igualmente denominados e remunerados, transpostas as atribuições, jornada, carreira e demais requisitos legais:
+**Artigo 1°** - Os 773 (setecentos e setenta e três) empregos vagos e abaixo relacionados, criados pela Lei n° 5.767, de 16 de janeiro de 1987, ficam transformados em cargos públicos, igualmente denominados e remunerados, transpostas as atribuições, jornada, carreira e demais requisitos legais:
 
 I – Família Ocupacional Operacional:
 
@@ -103,9 +103,9 @@ IV – Família Ocupacional Ensino:
 
 Professor em Professor Efetivo 82 Subtotal 82 Total Geral 773
 
-**Artigo 2°** ­ Os cargos públicos relacionados no artigo anterior serão providos mediante concurso, observadas as normas constitucionais e da Lei Orgânica do Município, e o regime jurídico dos servidores aprovados será o estatutário.
+**Artigo 2°** - Os cargos públicos relacionados no artigo anterior serão providos mediante concurso, observadas as normas constitucionais e da Lei Orgânica do Município, e o regime jurídico dos servidores aprovados será o estatutário.
 
-**Artigo 3°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 21 de Dezembro de 1.990.
 

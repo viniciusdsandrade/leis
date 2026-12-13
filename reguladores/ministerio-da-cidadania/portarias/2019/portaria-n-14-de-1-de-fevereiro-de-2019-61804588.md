@@ -77,7 +77,7 @@ Cidade: Vitória - ES;
 
 Prazo de Captação: 01/01/2019 à 31/12/2019
 
-184075 - Cinema Itinerante em 3D  Segunda Edição
+184075 - Cinema Itinerante em 3D – Segunda Edição
 
 CNPJ/CPF: 120.834.188-08
 

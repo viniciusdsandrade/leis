@@ -27,7 +27,7 @@ RONDONIA:
 
 Faço saber que a Assembleia Legislativa decretou, nos termos do artigo 166 e do artigo 167 do Regimento Interno, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadã do Estado de Rondônia a Desembargadora ZELITE ANDRADE CARNEIRO, pelos relevantes serviços presta- dos ao Estado de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadã do Estado de Rondônia a Desembargadora ZELITE ANDRADE CARNEIRO, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

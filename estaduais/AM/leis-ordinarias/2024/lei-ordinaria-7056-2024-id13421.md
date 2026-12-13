@@ -55,7 +55,7 @@ IV – as dotações ou créditos específicos consignados no Orçamento do Pode
 
 #### CAPÍTULO IV DOS MILITARES
 
-**Art. 6º** Os Oficiais e Praças integrantes do quadro de pessoal da Defesa Civil do Amazonas serão designados dentre os membros do Corpo de Bombeiros Militar do Estado do Amazonas, por ato do Governador do Estado, sendo considerados no exercício de função de natureza bombeiro- militar ou de interesse bombeiro militar, os militares da ativa e da reserva nomeados ou designados para a Defesa Civil do Amazonas.
+**Art. 6º** Os Oficiais e Praças integrantes do quadro de pessoal da Defesa Civil do Amazonas serão designados dentre os membros do Corpo de Bombeiros Militar do Estado do Amazonas, por ato do Governador do Estado, sendo considerados no exercício de função de natureza bombeiro-militar ou de interesse bombeiro militar, os militares da ativa e da reserva nomeados ou designados para a Defesa Civil do Amazonas.
 
 **§ 1º** O quadro de pessoal militar da Defesa Civil do Amazonas será exercido privativamente por Oficiais e Praças do Corpo de Bombeiro Militar do Estado do Amazonas, nos termos do artigo 144, § 5º, da Constituição Federal.
 

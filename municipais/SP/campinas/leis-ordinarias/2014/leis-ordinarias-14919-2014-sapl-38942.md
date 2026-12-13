@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/38942"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38942/38942_texto_integral.pdf"
 sha256_fonte: "c9aac37fcfc77c19de2ccb98bfb9054feeceb12aeb6e1671b1493c6e05bb72df"
-sha256_texto: "2699b7f0658b0ab82137369b4e586ab33101b7b641626df56274879d2215fe56"
+sha256_texto: "1553f26b94a44be622e9916e1f63daae19e2f6262e6e4c5e6cb83eda860f8602"
 baixado_em: "2026-10-21"
 ---
 
@@ -79,7 +79,7 @@ VI - de 61 (sessenta e uma) a 96 (noventa e seis) parcelas: 50% (cinquenta por c
 
 **Art. 5º** - Como incentivo ao desenvolvimento da política de esportes do Município, o sujeito passivo que aderir ao REFIS/CLUBES gozará de desconto de 85% (oitenta e cinco por cento) no Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU incidente sobre seus imóveis, nos exercícios 2015 e seguintes, enquanto neles exercer as atividades de Clube Esportivo no município de Campinas, estiver assim cadastrado junto à Secretaria de Esporte e Lazer do município de Campinas e contribuir para o desenvolvimento do esporte.
 
-**Parágrafo único.** - Até o dia 30 de novembro de cada ano, para fi ns de manutenção do desconto previsto no caput para o exercício subsequente, deverá a Secretaria de Esporte e Lazer do município de Campinas enviar à Secretaria de Finanças do município de Campinas a listagem das entidades sócio-esportivo-culturais que se encontram devidamente cadastradas como Clube e tenham contribuído com o desenvolvimento do esporte no exercício corrente.
+**Parágrafo único.** - Até o dia 30 de novembro de cada ano, para fins de manutenção do desconto previsto no caput para o exercício subsequente, deverá a Secretaria de Esporte e Lazer do município de Campinas enviar à Secretaria de Finanças do município de Campinas a listagem das entidades sócio-esportivo-culturais que se encontram devidamente cadastradas como Clube e tenham contribuído com o desenvolvimento do esporte no exercício corrente.
 
 DOS EFEITOS REFIS/CLUBES
 
@@ -97,7 +97,7 @@ a) juntar cópia do protocolo e desistência da ação judicial, contendo expres
 
 b) juntar o comprovante de pagamento dos honorários advocatícios, dos emolumentos e das custas, quando for o caso.
 
-**§1º** - Na existência de mais de uma ação judicial sobre o mesmo crédito fi scal, será devido apenas um honorário advocatício, calculado na forma do §2º deste artigo.
+**§1º** - Na existência de mais de uma ação judicial sobre o mesmo crédito fiscal, será devido apenas um honorário advocatício, calculado na forma do §2º deste artigo.
 
 **§2º** - O valor dos honorários será de 10% (dez por cento) e terá como base de cálculo o valor do crédito fiscal apurado, subtraídos os descontos previstos nesta Lei.
 
@@ -139,7 +139,7 @@ II - perda de todos os benefícios concedidos por esta Lei;
 
 III - exigibilidade imediata do saldo remanescente, correspondente à diferença entre o valor pago e o valor total do Saldo Consolidado de Acordo de Parcelamento;
 
-IV - inscrição em Dívida Ativa do saldo remanescente, caso ainda não inscrita, para cobrança judicial ou prosseguimento da ação de execução fi scal, conforme o caso;
+IV - inscrição em Dívida Ativa do saldo remanescente, caso ainda não inscrita, para cobrança judicial ou prosseguimento da ação de execução fiscal, conforme o caso;
 
 V - demais medidas de cobrança.
 

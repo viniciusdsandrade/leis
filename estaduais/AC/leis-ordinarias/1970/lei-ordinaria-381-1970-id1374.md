@@ -41,11 +41,11 @@ baixado_em: 2026-10-13
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 14 - Gratificação pela Representação de Gabinete..................... 6.934,00
 
@@ -55,7 +55,7 @@ baixado_em: 2026-10-13
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Divulgação e publicação de atos e atividades governamentais.... 10.000,00
+3.1.3.5 - Divulgação e publicação de atos e atividades governamentais.... 10.000,00
 
 3.1.3.8 - Alimentação e hospedagem ....................................................12.000,00
 
@@ -67,13 +67,13 @@ baixado_em: 2026-10-13
 
 **2.15 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 14 - Gratificação pela Representação de Gabinete............ 10.000,00
 
@@ -103,17 +103,17 @@ TOTAL...........................................................................
 
 **2.4 - SECRETARIA PARA ASSUNTOS DE GABINETE**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 12 - Gratificação de função ......... 934,00 ........ 934,00
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.9 - Combustíveis e lubrificantes ...... 5.000,00 ..... 5.000,00
 
@@ -121,31 +121,31 @@ TOTAL...........................................................................
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-Reparos, adaptações e conservação de bens imóveis.... 35.000,00 ..... 35.000,00
+3.1.3.12- Reparos, adaptações e conservação de bens imóveis.... 35.000,00 ..... 35.000,00
 
 **2.15 - SECRETARIA DE OBRAS E SERVIÇOS PÚBLICOS**
 
 **2 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista....... 20.413,00
 
 **03 - DEPARTAMENTO DE OBRAS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista......1.836,00
 
@@ -153,16 +153,14 @@ Reparos, adaptações e conservação de bens imóveis.... 35.000,00 ..... 35.00
 
 **04 - DIVISÃO DO SERVIÇO INDUSTRIAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 13 - Gratificação pela prestação de serviços extraordinários...... 4.600,00.... 32.435,00
 
 TOTAL................................................................................................... 73.369,00
-
-SEITE \\\*Arabisch 3

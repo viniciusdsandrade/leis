@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de Dezembro de 1061.
 
-LEI Nº2.641, de20 Cria distrito judiciário no municí- pio de Catolé do Rocha e dá outras provi dencias.
+LEI Nº2.641, de20 Cria distrito judiciário no município de Catolé do Rocha e dá outras provi dencias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado no município de Catolé do Rooha , o distrito judiciário de Brejo dos Santos, com séde no povoado de igual denominação que terá os seguintes limites: Ao sul, com o município de Jericó; ao norte, pela antiga estrada carroçável , que vai de Brejinho às fronteiras do Rio Grande do Norte, no lu - gar Balanço; a oeste, com os limites do Estado do Rio Grande do Norte; a leste com o distrito de Catolé do Rocha, partindo do sí- tio Brejinho, marginando o riacho do Pilar, pelo lado esquerdo, a té a ponte, na estrada Catolé do Rocha-Alexandria, no lugar Pilar, e sôbre o mesmo riacho; daí em linha reta para o Sul, até a casa principal da fazenda Pitombeira, nos limites Catolé-Jericó.
+**Art. 12** - Fica criado no município de Catolé do Rooha , o distrito judiciário de Brejo dos Santos, com séde no povoado de igual denominação que terá os seguintes limites: Ao sul, com o município de Jericó; ao norte, pela antiga estrada carroçável , que vai de Brejinho às fronteiras do Rio Grande do Norte, no lu - gar Balanço; a oeste, com os limites do Estado do Rio Grande do Norte; a leste com o distrito de Catolé do Rocha, partindo do sítio Brejinho, marginando o riacho do Pilar, pelo lado esquerdo, a té a ponte, na estrada Catolé do Rocha-Alexandria, no lugar Pilar, e sôbre o mesmo riacho; daí em linha reta para o Sul, até a casa principal da fazenda Pitombeira, nos limites Catolé-Jericó.
 
-Art. 2ª - Cria-se igualmente o Cartório do Registro Ci- vil de Pessoas Naturais a instalar-se na séde do distrito de Bre- jo dos Santos.
+Art. 2ª - Cria-se igualmente o Cartório do Registro Civil de Pessoas Naturais a instalar-se na séde do distrito de Brejo dos Santos.
 
 **Art. 39** - Revogadas as disposições em contrário, esta
 

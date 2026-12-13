@@ -45,7 +45,7 @@ Il - Intimação nos demais casos.
 
 §2" Em lOdos os processos, a citação realizar-se-á por via postal com Aviso de Recebimento e a intimação, observado o disposto no Regimento Interno, por publicação no Diário Oficial Eletrônico, com comunicação ainda, concomitantemente, mediante "e-mai!" aos jurisdicionais, seus contadores e advogados credenciados.
 
-**§3°** Frustada a citação pela via postal, far- se-á citação por edital publicado no Diário Oficial Eletrônico, na forma do Regimento Interno.
+**§3°** Frustada a citação pela via postal, far-se-á citação por edital publicado no Diário Oficial Eletrônico, na forma do Regimento Interno.
 
 §4~ Na hipótese de problemas técnicos na edição ou publicação do Diário Oficial Eletrônico do Tribunal de Contas aplica-se o disposto no art. 59-C desta Lei.
 

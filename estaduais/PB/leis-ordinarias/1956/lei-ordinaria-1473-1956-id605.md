@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N.1.473, de 11 de de 1956 abril Reestrutura o Quadro da Se cretaria do Fribunal de Justi- ça do Estado.
+LEI N.1.473, de 11 de de 1956 abril Reestrutura o Quadro da Se cretaria do Fribunal de Justiça do Estado.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

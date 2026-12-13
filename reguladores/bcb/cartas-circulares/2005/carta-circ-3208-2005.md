@@ -48,7 +48,7 @@ V - os depósitos interfinanceiros imobiliários captados nos meses de julho e a
 
 VI - os depósitos interfinanceiros imobiliários captados nos meses de julho e agosto de 2005 com lastro em financiamentos imobiliários concedidos antes de 1º de abril de 2005.
 
-5. As informações discriminadas a seguir, expressas em reais, devem ser informadas ao Denor, via internet, por intermédio do e- mail denor@bcb.gov.br, indicando como assunto o título "DII - meta 50% - setembro 2005":
+5. As informações discriminadas a seguir, expressas em reais, devem ser informadas ao Denor, via internet, por intermédio do email denor@bcb.gov.br, indicando como assunto o título "DII - meta 50% - setembro 2005":
 
 I - aplicações em depósitos interfinanceiros imobiliários efetuadas nos meses de julho, agosto e setembro de 2005, computadas para efeito de cumprimento do percentual de 50% (cinqüenta por cento) previsto no art. 1º da Resolução 3.304, de 2005, com lastro em financiamentos concedidos nos meses de julho, agosto e setembro de 2005;
 

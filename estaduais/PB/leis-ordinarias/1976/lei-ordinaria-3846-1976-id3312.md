@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 18 de de 19 76
 
-LEI N.° 3.846ś junho Cria a Insígnia do Gover nador do Estado da Paraíba e dã ou- tras providências.
+LEI N.° 3.846ś junho Cria a Insígnia do Gover nador do Estado da Paraíba e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

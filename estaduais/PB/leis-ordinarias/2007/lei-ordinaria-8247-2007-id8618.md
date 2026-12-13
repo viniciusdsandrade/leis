@@ -49,7 +49,7 @@ li - nas operações internas entre não contribuintes e nas operações interes
 
 \l-
 
-b) aos que, sujeitos a escrita fiscal, não lançarem as notas fiscais correspondentes às mercadorias recebidas ou às prestações efetuadas nos \lvros fi scais próprios, por docutnento;
+b) aos que, sujeitos a escrita fiscal, não lançarem as notas fiscais correspondentes às mercadorias recebidas ou às prestações efetuadas nos \lvros fiscais próprios, por docutnento;
 
 lV-
 

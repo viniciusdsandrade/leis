@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI Nº DE DE MAIO DE 1989.
 
-Concede reajuste de vencimentos, salários, gratificações e proven- tos do Poder Judiciario do Estado de Rondônia e dá outras providên- cias.
+Concede reajuste de vencimentos, salários, gratificações e proventos do Poder Judiciario do Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedido aos membros e servido- res do Poder Judiciário do Estado de Rondônia, reajuste salarial de 30% (trinta por cento) sobre o vencimento básico, a contar de 1º de abril de 1989.
+**Art. 1º** - Fica concedido aos membros e servidores do Poder Judiciário do Estado de Rondônia, reajuste salarial de 30% (trinta por cento) sobre o vencimento básico, a contar de 1º de abril de 1989.
 
-**Parágrafo único** - Para efeito do cálculo de vencimento básico constante no "caput" deste artigo, fica incor- porado o abono especial de que trata o artigo 1º do Decreto 4057 de 30 de dezembro de 1988.
+**Parágrafo único** - Para efeito do cálculo de vencimento básico constante no "caput" deste artigo, fica incorporado o abono especial de que trata o artigo 1º do Decreto 4057 de 30 de dezembro de 1988.
 
 **Art. 2º** - Os vencimentos do pessoal do Poder Judiciário do Estado de Rondônia são os constantes dos anexos I, II e III.
 
-**Art. 3º** - Fica assegurado aos membros e ser- vidores do Poder Judiciário do Estado de Rondônia um reajuste sa- larial de 10% (dez por cento), a partir de 1º de maio de 1989, e outro, também de 10% (dez por cento), a partir de 1º de agosto de 1989.
+**Art. 3º** - Fica assegurado aos membros e servidores do Poder Judiciário do Estado de Rondônia um reajuste salarial de 10% (dez por cento), a partir de 1º de maio de 1989, e outro, também de 10% (dez por cento), a partir de 1º de agosto de 1989.
 
 **Art. 4º** - As despesas decorrentes da execução da presente Lei correrão à conta dos recursos próprios do vigente suplementados se necessário. orgamento
 
@@ -37,7 +37,7 @@ GOVERNO DO ESTADO DE RONDONIA
 
 **Art. 5º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 6º** - Revogam-se as disposições em contrá- rio. Palácio do Governo do Estado de Rondônia, 1989, 101º da República. maio 10 de de JERÔNIMO GARCÍA DE SANTANA Governador
+**Art. 6º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, 1989, 101º da República. maio 10 de de JERÔNIMO GARCÍA DE SANTANA Governador
 
 TRIBUNAL DE JUSTIÇA TABELA DE SALÁRIO DOS MAGISTRADOS ABRIL/ 89 SALÁRIO-BASE CARGO % VALOR Desor. Presidente 2.199,46
 
@@ -53,7 +53,7 @@ Juiz de 2ª Entrância 1.985,00
 
 1ª Entrância Juiz de 1.885,74
 
-QBS.: Os Magistrados fazem jus à Gratificação de Representa- çao prevista em Lei.
+QBS.: Os Magistrados fazem jus à Gratificação de Representaçao prevista em Lei.
 
 TRIBUNAL DE JUSTIÇA DIREÇÃO E ASSESSORAMENTO SUPERIORES - D.A.S GRATIFICAÇÕES SALÁRIO-BASE SÍMBOLO REF . TOTAL JUDICIÁRIO REPRESENTAÇÃO ABRIL-1989 % %
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.equador.rn.leg.br/norma/422"
 fonte_texto: "https://sapl.equador.rn.leg.br/media/sapl/public/normajuridica/1990/422/lei_organica_municipal__1990_0000001.pdf"
 sha256_fonte: "7c7f3021116b8d506e2dec1c763eaae8e247ae8c16c37149d1668b74cf7be5c1"
-sha256_texto: "95949e674721b1b07ad627923693544ead24b75af9cfeb150f6d2e4abfa674fe"
+sha256_texto: "fe60be8cb8951b0f4b8a5d82e67536dc1339299588547ee125abae394bac4e6c"
 baixado_em: "2026-10-15"
 ---
 
@@ -83,7 +83,7 @@ Art. 2• - São poderes do unicipio rndcpendcntes e hann nicos entre · . o Lcg
 
 l - Promover o bem·est de todos, em preconceito de origem, raça. cxo, cor, idade e ideologia poUtiea e seligiosa ou quaisquer outras fonn e discriminação.
 
-ll - arantir o desenvolvimento Municipal com parti .. ipaçã po- pular.
+ll - arantir o desenvolvimento Municipal com parti .. ipaçã popular.
 
 TITULO li
 
@@ -99,9 +99,9 @@ CAPITUL 1
 
 Da Divi o Adail·111·1tratin do Manicipio
 
-Art. s• -O MLlnicfpio poderá dividir•se, para fins administr.tivos , em distritos a aercm criados, organizados . suprimidos ou fundidos por lei após coniulta plebiscitária população diretamente interessada, observada a Legislaç • Estadual e o atendimento aos reqwsit0! estabe- lecido no art. 9º desta Lei Orgânica. t l • - A criaç ·o do Dístrito poderi efetuar-se mediante fusão de dois ou mais di tritos , que serio suprimidos, sendo dispens da,
+Art. s• -O MLlnicfpio poderá dividir•se, para fins administr.tivos , em distritos a aercm criados, organizados . suprimidos ou fundidos por lei após coniulta plebiscitária população diretamente interessada, observada a Legislaç • Estadual e o atendimento aos reqwsit0! estabelecido no art. 9º desta Lei Orgânica. t l • - A criaç ·o do Dístrito poderi efetuar-se mediante fusão de dois ou mais di tritos , que serio suprimidos, sendo dispens da,
 
-nessa hipótese. ~ - doo ~q j i t f! d o aft. . 9 • desta Lei Or- gânica. 1 Z- - A cxtinç- do Distrito somen ,e efetuará mediante co ulta plebiscitári pop~laç • a int~tt.SSada.
+nessa hipótese. ~ - doo ~q j i t f! d o aft. . 9 • desta Lei Orgânica. 1 Z- - A cxtinç- do Distrito somen ,e efetuará mediante co ulta plebiscitári pop~laç • a int~tt.SSada.
 
 Art. 9• - s- o rcqui11ito1 pan c riação do distrito;
 
@@ -113,7 +113,7 @@ b) C.Crtidio emitida pelo TRE. certificando o número de elciton:1;
 
 e) Certidão. emitida pelo atente unicipal de estatística ou pda repartiçio fiseil do Município, certificando o número de moradiu;
 
-d) Certidão emitida pela Prefeitura ou pelas Scc1Ctarias de Educa- ção, de saúde e do Segurança Públiça do Estado . cettiticando a ellistén· eia da escola públic e os po,tos de saúde, policial e telefônico oa povoação-sede.
+d) Certidão emitida pela Prefeitura ou pelas Scc1Ctarias de Educação, de saúde e do Segurança Públiça do Estado . cettiticando a ellistén· eia da escola públic e os po,tos de saúde, policial e telefônico oa povoação-sede.
 
 Art. 10• - Na fi.x ção du "vi distritais sctio obtervadu a seguintes normas:
 
@@ -127,7 +127,7 @@ CAPfrULO ll O. Co t~nc· do Mn.ieípio
 
 Art. 13• - Compete o Munic p·o prover a tudo quanto diga respeito seu interesse local e o bem es ar d~ seu, habitantes. cabc.ndo--Jbe, pTivativam ott: , <knU~ outru , as seguintes atribui ões: J - Elaborar o orçamen o. prevendo receita, fix do a despes , com base cm planejamento adequado;
 
-Il - Suplement a legisl ção Fede ea taduDI no q couber; UI - Manter, com coopem.ção técn.ie.1 e financei União e do Estado, progn.m ~ edu çio pré-escolar e de ensino fun- damental ;
+Il - Suplement a legisl ção Fede ea taduDI no q couber; UI - Manter, com coopem.ção técn.ie.1 e financei União e do Estado, progn.m ~ edu çio pré-escolar e de ensino fundamental ;
 
 IV - Instituir e arrecadar ributos , bem como aplicar a& suas rendas ;
 
@@ -135,9 +135,9 @@ V - Fixar. fiscalizar e cobrar tarifaa ou preços públicos;
 
 VI - Dispor sobre organiiaçio, admin1 tração e execução dos serviços locai ;
 
-Vll - Organizar o quadro e estabelecer o regime de seus ser- vidores · VW - Dispor sobre administrar;.áo, utilização e alienaç~o dor bens públicos; •• , (X - Planejar o uso e a ocupação do lo em seu território , especialmente em sua zona urbana.
+Vll - Organizar o quadro e estabelecer o regime de seus servidores · VW - Dispor sobre administrar;.áo, utilização e alienaç~o dor bens públicos; •• , (X - Planejar o uso e a ocupação do lo em seu território , especialmente em sua zona urbana.
 
-X - Estabelecer normas de cdi6c ção, de loteamento, de anua· mcnto e de zoneamento wbano e rur:a.l , bem como as limitações urbanía· ticas convenientes a orden.ação do seu território. observada a lei fe- deral ;
+X - Estabelecer normas de cdi6c ção, de loteamento, de anua· mcnto e de zoneamento wbano e rur:a.l , bem como as limitações urbanía· ticas convenientes a orden.ação do seu território. observada a lei federal ;
 
 XI - Cassar a licença que houver concedido ao estabclecuneoto que se toma prejudicial à saúde, à blgiene. ao osseg~ • .a segurança e ao bon\_s costumes, fucndo ccuar a tividade, ou dctenninando o fechamento do C$tabclecimento;
 
@@ -147,7 +147,7 @@ Xill - Adquirir bens. inclusive mediante desapropriação ;
 
 XIV - Regulamc\_ntar a utilização dos logradouro, públicos e , especialmente no perímetro urbano, determinu o itinerário e o ponto de parada dos transportes coletivos;
 
-XV - Fixar os locais de esta.ciooamcntos de táxis e demai veí- culos;
+XV - Fixar os locais de esta.ciooamcntos de táxis e demai veículos;
 
 VI - Tomar obrigatório a utili:r.a ·o da esta -o rodoviári XVU - Smalizar as vias urbanas e as estradas Municipais . bem como regulamentar t fiscalizar sua utili2 ·o; XVUI - Prover ob~ a limpeza das vias e logradouros públicos. rtmoção e destino do lix,o domiciliar e de outros ~íduos de qualquer natureza.
 
@@ -157,7 +157,7 @@ X - Participar de entidade que congregue out Municípios tntcgrados a mesma n:gi
 
 XXI - Integrar con - ·o e m outros Município pata soh1ção de problem comuns; XXU - Ordenar as &.ividades u!i> , fi.undo cuudiçõcs e botá- nos para funcioname.oio de es~Jecimentos industriai•. comerciai e de setviçoa. obsenadas u orm s federai1 pcninentes, XXW - Dispor so serviços funerarim e de cemitério•;
 
-XXIV - Regular. utorizar e filcalizar • fixação de cartaus e anúncios, bem como a utilização de quaisquer outro meio de publici- dade e propaganda noa locai, aujeitoa ao poder de pollcia municipal;
+XXIV - Regular. utorizar e filcalizar • fixação de cartaus e anúncios, bem como a utilização de quaisquer outro meio de publicidade e propaganda noa locai, aujeitoa ao poder de pollcia municipal;
 
 XXV - Dilpor sobre o dep6tito e 11endu de animais e mercadorias apreendidas em deco~ncia de tnlnsgressão da Legislação Municipal; XXVJ - Dispor sobte regi.mo , vacinação e captura de animais, com a finalidaêSe prccfpua de erradicr-r nwl~tiu de que possam \_., ser portadote, ou trmtm.issoru; xxvn - Regulu os GCIVÍÇOS de carro de aluguel; XXVID -V Promover OI segointc:a aerviços: 1) Me-n;ados, feiru- e matadouro,
 
@@ -167,13 +167,13 @@ e) Transportes coletivo• municipais
 
 d) Dwnina.ção púf>lica.
 
-XXIX - A.ls.egurar a expedição de certidões tr..qucri u reparti· ções administrativas municipais, para defesa de direitos e esclareci- mento de situações; no prazo de cinco di , podendo o pruo ser renovado com esclarecimento ju1to; f 1• - Aa normas de loteamento e armamento a que se f~ o inciso deste artigo devetio exigir reaenas de á!cu de1tioadas a:
+XXIX - A.ls.egurar a expedição de certidões tr..qucri u reparti· ções administrativas municipais, para defesa de direitos e esclarecimento de situações; no prazo de cinco di , podendo o pruo ser renovado com esclarecimento ju1to; f 1• - Aa normas de loteamento e armamento a que se f~ o inciso deste artigo devetio exigir reaenas de á!cu de1tioadas a:
 
 a) 2.ooas verdes e demais logradouro, públicos.
 
 b) Vias de t.dfego 6 de pasugem de canaliz çóes públicas, de e gotos e de 6gu pluviai1:
 
-e) PuSJlge.m de canaliuçõe1 públicas de esgotos e de aguas plu- viais com largura múúroa de dois mctrol o fundos rle lotes , cujo desnível seja superior a um metro de ftentc ao fundo .
+e) PuSJlge.m de canaliuçõe1 públicas de esgotos e de aguas pluviais com largura múúroa de dois mctrol o fundos rle lotes , cujo desnível seja superior a um metro de ftentc ao fundo .
 
 SEÇÃO 1
 
@@ -203,11 +203,11 @@ CAPÍTULO ID Dai Ve daçóc1 Art . 16' - Ao Município 6 vedado:
 
 I - Recusar fé ao documento públicos; D - Criar di tinçôes entre brasileiro ou preferência entre eles;
 
-llI - ubvcnc,onar ou auxiliar, de qualquer modo, com recunos pertencentes aos cofres públicos, quer pela imprensa, rádio,televis·o, crviços de alto-falante ou qualquer outro meio de comunicação, propa- ganda po!ítico-partidária ou fins estranhos à admini tração;
+llI - ubvcnc,onar ou auxiliar, de qualquer modo, com recunos pertencentes aos cofres públicos, quer pela imprensa, rádio,televis·o, crviços de alto-falante ou qualquer outro meio de comunicação, propaganda po!ítico-partidária ou fins estranhos à admini tração;
 
 IV - Manter a publicidade de atos. programas , obras, serviços e campanha de órgãos públicos que não tenham caráter educauvo, infonnativo ou de orieot ção soaal , assim como a publicidade da qual constem nomes . símbolos ou imagen q uc caracterizem promoção pessoal de autoridade ou .servidores públicos ; V. - Outorgar isenções e anistias fiscais , ou pennitir a remis ão de dívid~ . sem Ulteres e público ju ti6cado , sob pena de nuhdadc do to:
 
-VI - ln liluir tratamento desigual entre contribuintes que en- contrem cm ituaçõ equivalente, proibida qualquer d' tmção em mio de ocupação profissional ou funç- por eles eu·rcida, independen· temente de denominação jurídica do tendimentos, utul~ e direitos; VD - Estabelecer diferença tributária en~ bens e serviços d qualquer naturcz.a, cm ra • o de sua proccdênci ou destino; VIU - Estabelecer tributos com deito de confsco.
+VI - ln liluir tratamento desigual entre contribuintes que encontrem cm ituaçõ equivalente, proibida qualquer d' tmção em mio de ocupação profissional ou funç- por eles eu·rcida, independen· temente de denominação jurídica do tendimentos, utul~ e direitos; VD - Estabelecer diferença tributária en~ bens e serviços d qualquer naturcz.a, cm ra • o de sua proccdênci ou destino; VIU - Estabelecer tributos com deito de confsco.
 
 TITULO Ili Da Orp · io doa PodcRI ·· CAPITULO l Do Poder Lcgia''ltiwo SE ÃO 1 .; Da âmara M•o.icipa 1 An. 17• - O poder Ugislativo ~ exercido pela Câmara Municipal composta de Vcreadore , repre cotantes do povo, eleitos no Município em pleito dueto. pelo sistema proporcioo l, para wn mandato de quatro anos. An. 18• - O número d vcrc dores sera propofcional a popula • do Município, observad os limites cstabelecídos no art 29. IV na onsti tuiçio Federal.
 
@@ -227,7 +227,7 @@ Art . 21 • - As deliberações da amara e de s u com is.sões serão lomadas p
 
 SfÇÃO 11 Do Faacioaaacato da aan
 
-Art. 22• - A Câmara reunir c-i cm sessões preparat6riu, a partir de 1• de JIDCUO, no próximo ano da legisla\_tun, para a posse de seus membros e eleição da mesa. i 1• - A posse ocorrerá cm sessão solene, que se realizará indepen- dente de número, sob a presidência do vereador maiJ votado ou outro • indicado dentre 01 presentes; · f 2• - O vereador que nio tomar posse na ses.são prevista '"óo parágrafo antcnor deverá fazê-lo dentro do prazo de IS dias do início do funcionamento normal da Cimara, sob pena de perda do mandato, salvo motivo justo, aceito pela m.aiona absoluta dos membros da Câ- mara~
+Art. 22• - A Câmara reunir c-i cm sessões preparat6riu, a partir de 1• de JIDCUO, no próximo ano da legisla\_tun, para a posse de seus membros e eleição da mesa. i 1• - A posse ocorrerá cm sessão solene, que se realizará independente de número, sob a presidência do vereador maiJ votado ou outro • indicado dentre 01 presentes; · f 2• - O vereador que nio tomar posse na ses.são prevista '"óo parágrafo antcnor deverá fazê-lo dentro do prazo de IS dias do início do funcionamento normal da Cimara, sob pena de perda do mandato, salvo motivo justo, aceito pela m.aiona absoluta dos membros da Câmara~
 
 § 3• - Imediatamente apóa a po se, 01 vereadores mmir-se-ão sob a presidência do mais votado dentre os presentei e, havendo maioria absol"ta dos membros da Cimua. clegerio os componentes da mesa, que serio mtomaticamente empossados ;
 
@@ -235,7 +235,7 @@ Art. 22• - A Câmara reunir c-i cm sessões preparat6riu, a partir de 1• de 
 
 a mesa, § s• - A eleição da mesa da Câmara, para o seguJldo biênio, far-sc·í no dia 1S de fevereiro do 3• ano de cada legislatura conaide· nado-se automaticamente empossados os eleitos. Art , 23• - O mandato da mesa será de dois anos, ~dado a recondução para o mesmo cargo na eleiçio imedia.tamente subsequente.
 
-**Art. 24º** - A mesa da Câmara se compõe do Presidente, Vice•pre- sidente, Primearo-secret'-rio e do Segundo-secretano , os quais se sublti· tu:rão nesta ordem. § l' - Na constituição da mesa e segurada, tanto quanto possí- vel, a rep~sentação proporcional dos partidos ou dos blocos parlamen- tare que parucipam da cau; t 2• - a ausência dos membros da mesa, o vereador mais ado o, dentre os presentes, a umirá a Prcsideocia;
+**Art. 24º** - A mesa da Câmara se compõe do Presidente, Vice•presidente, Primearo-secret'-rio e do Segundo-secretano , os quais se sublti· tu:rão nesta ordem. § l' - Na constituição da mesa e segurada, tanto quanto possível, a rep~sentação proporcional dos partidos ou dos blocos parlamen- tare que parucipam da cau; t 2• - a ausência dos membros da mesa, o vereador mais ado o, dentre os presentes, a umirá a Prcsideocia;
 
 § 3• - Qualquer componente da mesa poderá ser dest1twdo da mesma, peJo voto de 213 dos membro da Câmm, quando faltoso, omi o ou ineficiente no desempenho de suas atribuições regimentais . elegendo-se outro vereador para a complementação do mandato.
 
@@ -261,15 +261,15 @@ IV - Número d~ reuniô~ mensais
 
 V - Comissões;
 
-Vl - Sessões; vn - Deliberações ; vm - Todo e qualquer unto de soa adminiatraçáo intemaA Art . 29• - Por deliberação d maioria de seus membros, a Cfimam ~ poderá coovocar Secretário Municipal ou Diretor cqui valente pm. pessoalmente, pteatar infonnaçõcs acerca de assllDtoa previamente esta· belecidos. Parigmfo Único - A falta de compuecimento de Secretário Muni- cipal ou Diretor equivalente, sem ju tificativa razoável, será considera• do desacato à Câman., e, ae o Secretário ou Diretor for Vereador lic.eociado, o não compuccimento nu condições mcocionadas caracte- rizan procedimento incompatível com I dignidade da Cimara. para instaurações do respe.ctivo processo, na forma da lei federal , e con e- qüente cusação do mandato. Art. JO• - O Secretário Municipal ou Duetor equivalente, a eu pedido, podcr4 comparecer perante o Plenário ou qualquer comissão da Câman para expor as wtto e discutir projeto de lei ou qualquer outro ato oonnativo relacionado com o seu serviço admin.isuativo. Art . 3t• - A Mesa da Câmara podem encaminhar pedidosOKritos de infonnações aos Secretário Mun.icipai, ou Díretorea equivalente, , impoltaDdo crimes de r:esponubilidade a rccllSa ou não atendimento no prazo de trinta dias. bem como a prestação de informação falsa. Art . 32• - Meaa. dentn, outras atribuições, compete:
+Vl - Sessões; vn - Deliberações ; vm - Todo e qualquer unto de soa adminiatraçáo intemaA Art . 29• - Por deliberação d maioria de seus membros, a Cfimam ~ poderá coovocar Secretário Municipal ou Diretor cqui valente pm. pessoalmente, pteatar infonnaçõcs acerca de assllDtoa previamente esta· belecidos. Parigmfo Único - A falta de compuecimento de Secretário Municipal ou Diretor equivalente, sem ju tificativa razoável, será considera• do desacato à Câman., e, ae o Secretário ou Diretor for Vereador lic.eociado, o não compuccimento nu condições mcocionadas caracte- rizan procedimento incompatível com I dignidade da Cimara. para instaurações do respe.ctivo processo, na forma da lei federal , e con e- qüente cusação do mandato. Art. JO• - O Secretário Municipal ou Duetor equivalente, a eu pedido, podcr4 comparecer perante o Plenário ou qualquer comissão da Câman para expor as wtto e discutir projeto de lei ou qualquer outro ato oonnativo relacionado com o seu serviço admin.isuativo. Art . 3t• - A Mesa da Câmara podem encaminhar pedidosOKritos de infonnações aos Secretário Mun.icipai, ou Díretorea equivalente, , impoltaDdo crimes de r:esponubilidade a rccllSa ou não atendimento no prazo de trinta dias. bem como a prestação de informação falsa. Art . 32• - Meaa. dentn, outras atribuições, compete:
 
-l - Tomar todas as medidas ncceuárias a regularidade dos traba- lhos legislativos;
+l - Tomar todas as medidas ncceuárias a regularidade dos trabalhos legislativos;
 
 ll - Propor projetoe que criem ou estingam cargo no serviços da Câmara e fixem rc pectivo vencimentos; m - Apresentar projetos de lei di pondo sobre abertura de cr6cfi- lo suplementares ou t1peciaís, através de aproveitamento total ou parcial das eonsign ções orçamentária da Cam.ara;
 
 IV - Pmmulgat a Lei Orgânica e au cmend ;
 
-V - Repl'CSCOtar. junto ao Executivo , sotnc ~(e!sidades de eco- nomia int.ema;
+V - Repl'CSCOtar. junto ao Executivo , sotnc ~(e!sidades de economia int.ema;
 
 VI - Contrat , n fo da lei, or tempo determinado, para atender I ecc ssidade emporári d e ccpd onal ioten.ose público.
 
@@ -319,11 +319,11 @@ V - Cooeedcr licença o Prefeito, ao Vice·Prefi ito e a.os Ve• readores ;
 
 VI - Autorizar o Prefeito a auscntar·se do Município, por mais de quinze di • por ncc:essidade do serviço~
 
-Vll - Tomar e julgar as contai do Prefeito, deliberando sobre o pa«cer do Tribunal de Contas do Estado no pruo múimo de sessenta (60) diu de seu rec~bimrnto, observados os seguintes pre- ceito ;
+Vll - Tomar e julgar as contai do Prefeito, deliberando sobre o pa«cer do Tribunal de Contas do Estado no pruo múimo de sessenta (60) diu de seu rec~bimrnto, observados os seguintes preceito ;
 
 a) O puecer do Tribunal omcntc deixará de p~valccorpor deciaio de do·s terços (2/3) dos membros da Câmara;
 
-b) Decolrido o prazo de e senta dias (60), sem deliberação pda Cimara, as coutas serão conside das provadas ou rcjcitadu, de acor- do com a conclusão do parece do TribUDa.l de Contas;
+b) Decolrido o prazo de e senta dias (60), sem deliberação pda Cimara, as coutas serão conside das provadas ou rcjcitadu, de acordo com a conclusão do parece do TribUDa.l de Contas;
 
 e) Rejeitadas u co.nt seri<J estas, imediatamente, remetidas i:
 
@@ -337,7 +337,7 @@ XIV -Ocliberu sobre o diameoto e a suspensão de suas reuniões;
 
 XV - Criucomiuão parlamentar de inquérito sobre fato detenni- nado e prazo certo, mediiote requerimento de um te.rço de seus mero- bros;
 
-XVI - Conceder ti.tu.lo de cidadão honorário ou conferir homena- gem a pessoas que recoàhccidamentc tcoham prestado relevt.ntes ervi- c;os ao Município ou nele e de tacado pela atuação exempÍu na vida publica e particular mediante proposta pelo voto de dois te\_rços (2/3) dos membros da Câmara; XVU - olicitar a intervenção do Estado no Mu:nk{pio;
+XVI - Conceder ti.tu.lo de cidadão honorário ou conferir homenagem a pessoas que recoàhccidamentc tcoham prestado relevt.ntes ervi- c;os ao Município ou nele e de tacado pela atuação exempÍu na vida publica e particular mediante proposta pelo voto de dois te\_rços (2/3) dos membros da Câmara; XVU - olicitar a intervenção do Estado no Mu:nk{pio;
 
 VIII - Julgar o Prefeito, o Vice-Prefeito e os Vereadores. nos casos prcvistos cm lei federal ;
 
@@ -375,11 +375,11 @@ I - que infringir qualquer du proibisões est&bdecidu no artigo 1terior;
 
 D - cujo procedimento for declarado incompatível com o decoro p.tamcntar 011 a.tentat6rio instirniçõcs vigentes; m - que utilizar-te do mandato para a prátic~ '1e atos de comapção• ou de improbídade admini trativa;
 
-IV - que deixar de comparecer, em cada uão legi l1tiv1 anual, a terça parte das sessões o-n:tin'-riu da 1man, alvo doença compro- vada, liceaça ou mi.Jsáo autorizada pela edilidade;
+IV - que deixar de comparecer, em cada uão legi l1tiv1 anual, a terça parte das sessões o-n:tin'-riu da 1man, alvo doença comprovada, liceaça ou mi.Jsáo autorizada pela edilidade;
 
 V - que fixar reai<Uncia fora do Município;
 
-VI - que perder ou tiver uspeo10s os Gircito, poUticos. l 1• - Além de outros casos definidos no Regimento Interno da Câmara MWlicipal, considerar-se-á incompatível com o de.coro parla· meotat O" abuso du prerrogativas a.sseguradu 10 Vereador ou a percep- ção de vanta,eoa illci tu ou imorai ; ., . 1 2• - Nos casos dos incisos I e n a perda do mandato será declarada pela Chara por voto secreto e maioria absoluta, mediante provocação da Meaa ou de Partido Político representado na Câmara, assegurada ampl defesa;" 1 3• - Noa casos previsto$ nos inciso m a VI, a perda scní declarada pela Mesa da Câmara, de oficio ou provocação de qualquer de teu, membros ou de Partido Político n:presentado na Casa, a segu- nda ampla defesa.
+VI - que perder ou tiver uspeo10s os Gircito, poUticos. l 1• - Além de outros casos definidos no Regimento Interno da Câmara MWlicipal, considerar-se-á incompatível com o de.coro parla· meotat O" abuso du prerrogativas a.sseguradu 10 Vereador ou a percepção de vanta,eoa illci tu ou imorai ; ., . 1 2• - Nos casos dos incisos I e n a perda do mandato será declarada pela Chara por voto secreto e maioria absoluta, mediante provocação da Meaa ou de Partido Político representado na Câmara, assegurada ampl defesa;" 1 3• - Noa casos previsto$ nos inciso m a VI, a perda scní declarada pela Mesa da Câmara, de oficio ou provocação de qualquer de teu, membros ou de Partido Político n:presentado na Casa, a segunda ampla defesa.
 
 Art. 40• - O Vereador poderi licenciar-se:
 
@@ -395,7 +395,7 @@ f 1• - O Suplente convocado deverá tomar posse ao prazo de quinze dias (15). 
 
 Do Proçcao Legislatho:
 
-Art. 42• - O processo legislativo municipal cooiprcende a elabora- ção de:
+Art. 42• - O processo legislativo municipal cooiprcende a elaboração de:
 
 l - cmendu à Lei Orgânica Municipal ; n - leis compJcmenwes ; m - leís ordioáriu ;
 
@@ -405,17 +405,17 @@ V - ruoluções ; e
 
 VI - decretos legislativos
 
-Art. 43• - A Lei Orgânica Municipal poderá ser emendada me- diante proposta: 1- de um terço. no mínimo. dos membros da Câmara Municipal ; n - do Prefeito Municipal; m - da população ubsc.rita por 5% do eleitorado do município. da cidade, do bairro ou comunidade, confonne intercs,e ou abnngioci a da proposta .
+Art. 43• - A Lei Orgânica Municipal poderá ser emendada mediante proposta: 1- de um terço. no mínimo. dos membros da Câmara Municipal ; n - do Prefeito Municipal; m - da população ubsc.rita por 5% do eleitorado do município. da cidade, do bairro ou comunidade, confonne intercs,e ou abnngioci a da proposta .
 
 § 1• - A proposta 1eri votada em do.is turnos com interstício mínimo de dez diu. e. aprovada por dois tcJÇOs do.s membros da Câm.ra Municipal; f 2• - A emenda à Lei Orgin.ica Municipal será promulgada pela Mesa da Câmara com o ~spectivo número de ordem; 1 3• - A Lei Orgânica nio poderá er emenda.da na vigência de estado de sítio ou de intervenção no Município. Att . 44• - A iniciativa das leis cabe I qualquer Vereador , ao Prefeito e ao elcitondo que a exercerá sob a foDDa de moção articulada, sub crita, no mínimo, por cinco por cento do total do número de eleitores do murucipio.
 
-Art. •s• - ~ leis complementatc$ somente serio aprovadu , ao obdve:rem maioria absoluta do voto dos membros da C1mua Municipal, observados os demais texmos de votaçio du leis oJdináriu. Padgrafo Único - Serio lels complementarei, dmtre outtu pre- vistas nesta Lei Orginica: 1 - Código Tributúio do MuJlidpio;
+Art. •s• - ~ leis complementatc$ somente serio aprovadu , ao obdve:rem maioria absoluta do voto dos membros da C1mua Municipal, observados os demais texmos de votaçio du leis oJdináriu. Padgrafo Único - Serio lels complementarei, dmtre outtu previstas nesta Lei Orginica: 1 - Código Tributúio do MuJlidpio;
 
 II - Código de Obru; m - PI.ano Di.Rtor de De.seovolvimeoto Integrado;
 
 IV - Código de Posturas;
 
-V - lei instituidora do regime jurídico único doa aervidores mu- nicipais;
+V - lei instituidora do regime jurídico único doa aervidores municipais;
 
 VI-~ lei otginica instituidora da guuda municipal;
 
@@ -429,7 +429,7 @@ IV - matéria orçamentária, e• que autorize a abertun de cr6dito1 ou conceda
 
 Parágrafo Único - Não seci admitido au~nto da despesa prevista nos projetos de iniciativa exclUIÍva do Prefeito.Municipal# ressalvado o disp01to no incilO IV. primeira parte .
 
-Art. 47• - Ê da competência eJtch11iva da mesa da Cl.mara a iniciativa das leis que disponham so~: 1 - autorização para abertura de créditos uplcmentarea ou espe- ciais, atravis do aproveitamento total ou parcial das consignações orçamcntáriu da Câmara; n -organização dos etviços administrativos da Ciman, criação, tnnsfonnação ou e~tinção de seu cargos, empregos e fw>çõca e fixa?O da respectiva temuneração.
+Art. 47• - Ê da competência eJtch11iva da mesa da Cl.mara a iniciativa das leis que disponham so~: 1 - autorização para abertura de créditos uplcmentarea ou especiais, atravis do aproveitamento total ou parcial das consignações orçamcntáriu da Câmara; n -organização dos etviços administrativos da Ciman, criação, tnnsfonnação ou e~tinção de seu cargos, empregos e fw>çõca e fixa?O da respectiva temuneração.
 
 Parágrafo Único - Nos projetos de competência exclusiva da Mesa da Câmara não crio admitidas emendas que a\_umentcm a despes• prcvísta. ressalvado o disposto na parte final do inci50 ll deste artigo. ae winada pela metade dos Ven:adorcs. Art . 48• - O Pn,feito poderá solicitar urgência para apm;iação de projeto de ua iniciativa.
 
@@ -463,7 +463,7 @@ Art. 52• - A matéria con Lante de projeto de lei rejeitado, omente poderá co
 
 SEÇÃ VI • ---- Da Fixàliz.açio Con1,bil. Financeira e ~ • mcatária
 
-Art 53• -: A fiscalização contàbal, financeira e or amentária do 1umcipio cni eiitercid!t pela Câmara 1unicipal. mediante controle e~tcmu. e pelo ,;1stema.s de controle interno do Execuuvo, in tituido cm te, ~ J• - O controle externo da Câmara era exercido colll o auxílio do Tribunal de ContilS do E tado ou órgão e taduaJ a que for atribuída e a incumbência, e compreenderá i1 aprcci ção da Cont do Prefeito e d~ Mesa cJa Câmara, o acompanhamento das atividades finan eira e orçame.nt:inas do Murúcipo, o desempenho das fun õc de nuditorfa financeira e orçamentária, bem como o julgamento das cont do ndnunutradorc e demai resp n tivci por bcn e valore públicos: !lo 2• - s Contas do Prefeito e da Câmar:i lun1c1pai. prc tad anualmente, crão Julsada pela Camara dentro de 60 ( e enta) dias após o recebimento do parecer prévio do Tribunal de Conta • ou órgão rstadual a que for atribuída es a incumbên ia, cons1dcrando· e Jul~adas no termo das conclusõe desse parecer . e não houver dclíbc· ração dentro de e prazo; J• - omente pqr decisão de dui tcn,o do men,bro dii Cõmara \1unic1pal dehs.ará'dc prevalecer o p recer enutido pelo Tnbunal Je Contas do E lado ou órgão c~taduaJ in umbido des a mis ão; 4• - s contas relativas a aplic ão do recurso transferidos pela União e E tado serio prestada na fonna da legislação federal e e tadual em vigor, podendo o Murucipio supkmcntar e as conta . cm preJui10 de ua inclu ão n prc ta ão anuaJ de conta An . 54• - O Exccuuvo manterá i tem de controle interno . fim de: 1 - criar condiçõe indi pen · vc1 para a egurar e.fie ºeia ao con- trole e temo e reeul ridadc à reahz ão da receita e dcsre~a;
+Art 53• -: A fiscalização contàbal, financeira e or amentária do 1umcipio cni eiitercid!t pela Câmara 1unicipal. mediante controle e~tcmu. e pelo ,;1stema.s de controle interno do Execuuvo, in tituido cm te, ~ J• - O controle externo da Câmara era exercido colll o auxílio do Tribunal de ContilS do E tado ou órgão e taduaJ a que for atribuída e a incumbência, e compreenderá i1 aprcci ção da Cont do Prefeito e d~ Mesa cJa Câmara, o acompanhamento das atividades finan eira e orçame.nt:inas do Murúcipo, o desempenho das fun õc de nuditorfa financeira e orçamentária, bem como o julgamento das cont do ndnunutradorc e demai resp n tivci por bcn e valore públicos: !lo 2• - s Contas do Prefeito e da Câmar:i lun1c1pai. prc tad anualmente, crão Julsada pela Camara dentro de 60 ( e enta) dias após o recebimento do parecer prévio do Tribunal de Conta • ou órgão rstadual a que for atribuída es a incumbên ia, cons1dcrando· e Jul~adas no termo das conclusõe desse parecer . e não houver dclíbc· ração dentro de e prazo; J• - omente pqr decisão de dui tcn,o do men,bro dii Cõmara \1unic1pal dehs.ará'dc prevalecer o p recer enutido pelo Tnbunal Je Contas do E lado ou órgão c~taduaJ in umbido des a mis ão; 4• - s contas relativas a aplic ão do recurso transferidos pela União e E tado serio prestada na fonna da legislação federal e e tadual em vigor, podendo o Murucipio supkmcntar e as conta . cm preJui10 de ua inclu ão n prc ta ão anuaJ de conta An . 54• - O Exccuuvo manterá i tem de controle interno . fim de: 1 - criar condiçõe indi pen · vc1 para a egurar e.fie ºeia ao controle e temo e reeul ridadc à reahz ão da receita e dcsre~a;
 
 ll - acompanhar as execuções de programas de trabalho e do orçamento~
 
@@ -471,9 +471,9 @@ lll - avaliar os resultado alcançados pelos adnunistradore ; (V - verificar a e
 
 CA PIT ULOU Do Poder E1.cc11tivo ,.. An. 56• - O poder Executivo Municipal é exercido pelo Pre lcho . auxiliado pelos secretá.nos municipais e os re5ponsó.vc1\ pelos órgão da adminístração direta e andircta.
 
-Parágrafo Único - É assegurad a partir.ipar;âo popular na5 deci- sões do Poder Ex.ccutivo
+Parágrafo Único - É assegurad a partir.ipar;âo popular na5 decisões do Poder Ex.ccutivo
 
-Art. 57• - O Prefeito e o Vrcc-Prefeito tomarno posse cm ses ão da Câmara Municipal. pre tando o com(lromisso de cumpnr a Lei Orgânica do Munic1pio, a Con t1tuição E tac.JuaJ e Federal. promover o bem geral dos munícipes e exercer o cargo sob a inspiração da democracia, da legitimidade e da legalidade . Parágrafo Unico - e decomdos t.lez dias da d:ita fixada para a pos e, o Prefeito ou o Vice-Prefeito , salvo motivo de força maior, não tiver as umido o cargo, este será declarado vago. pelo poder tegislativo mumcipal . Art . 58• - ubstituirâ o Prefeito no caso de 1mpcd1mcnto e succder-Jhe-á, no de vaga. o Vicc-Pre fen o. § t • - O Vice-Prefeito não poJer.1 recusar a substituir o Prefei to. ob pena de extinção do mnndato ; ~ 2• - O Vice-Prefeito além de 011tras atribuiçõec; que lhe forem conferidas por lei. auxiliará o Prefeito . emprc que por ele for convoca- do pa\_ra missões espcc1a1s .
+Art. 57• - O Prefeito e o Vrcc-Prefeito tomarno posse cm ses ão da Câmara Municipal. pre tando o com(lromisso de cumpnr a Lei Orgânica do Munic1pio, a Con t1tuição E tac.JuaJ e Federal. promover o bem geral dos munícipes e exercer o cargo sob a inspiração da democracia, da legitimidade e da legalidade . Parágrafo Unico - e decomdos t.lez dias da d:ita fixada para a pos e, o Prefeito ou o Vice-Prefeito , salvo motivo de força maior, não tiver as umido o cargo, este será declarado vago. pelo poder tegislativo mumcipal . Art . 58• - ubstituirâ o Prefeito no caso de 1mpcd1mcnto e succder-Jhe-á, no de vaga. o Vicc-Pre fen o. § t • - O Vice-Prefeito não poJer.1 recusar a substituir o Prefei to. ob pena de extinção do mnndato ; ~ 2• - O Vice-Prefeito além de 011tras atribuiçõec; que lhe forem conferidas por lei. auxiliará o Prefeito . emprc que por ele for convocado pa\_ra missões espcc1a1s .
 
 Art. 9• - Em caso de impedimento do Prefeito e do Vice- Prc- fci lo, ou vacância do cargo as '-lmm1 a administração mumc1paJ o Presidente da Câmara.
 
@@ -523,7 +523,7 @@ XX - aphcar multa~ prevista em lei e contratos. bem como revê•la.s quando 1mp
 
 XXl - resoh·er obre o requerimentos , reclamações que lhe forem dirigidas, xxn - oticialit.ar' obcdecid as nonnas urhaní~tica aphcáveLS' as vias e logradouros público , mediante dcnornin çio aprovada pela Câmara;
 
-XIll - a,nvocar cxtraordlllariamcnte a Cãmara quando o inte- resse da administração O exigir.
+XIll - a,nvocar cxtraordlllariamcnte a Cãmara quando o interesse da administração O exigir.
 
 XXIV - aprovar projeto de edificação e pia.no de loteamento. arruamento e zonomento urb81lo ou pan fin1 urbanos :
 
@@ -555,7 +555,7 @@ Art. 68• - São infraçôe$ polftica...dmínistrativa do Prefeito a previstas 
 
 Art. 69• - Será declarado va1:o, pela Câmar Municipal . o cargo de Prefeito quando;
 
-I - ocorrer falecimento, renún,;ia ou condena - por cnmc funcio- nal ou eleitoral;
+I - ocorrer falecimento, renún,;ia ou condena - por cnmc funcional ou eleitoral;
 
 U - deixar de tomar posse. cm motivo Justo aceito pela Câmara dentro do prazo d 1O (dez) dias;
 
@@ -623,7 +623,7 @@ XIV - a proibição de acumular esteodc-se a empregos e funçõe.s e abrange aut
 
 XV - a administração faieodária e seus servidores fiscais terio, dentro de suas áreu de competência e jurisdição, p~dência soba,,' os demais setores adm.irústrativos. na fonna da lei; •
 
-XVI - s.omente por lei especifica poderão ser criadas empresa pública. sociedade de economia nústa, autuquia ou função pública~ XVU - ressalvados os casos especificados na lcgi Jaçio, u obras. serviços, compras e alienações serio contrat.ado mediante processo de licitação pública que assegure igualdade de condições e todos os conconentes, com cláu$ulu que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta. nos termos da lei, exigin- do\*sc a qualificação téçnica econômica , indispensável à garantia do cumprimento das obrigações, · t 1• - A publicidade dos atos. programas, obras, serviços e campanhas dos órgãos púbhcos deverá ter caráter educativo, informa· dvo. ou de orientação social, dela não podendo constar nomes , simbo• los ou imagens que caractenz.em promoção pessoal de autoridade ou servidores públicos;
+XVI - s.omente por lei especifica poderão ser criadas empresa pública. sociedade de economia nústa, autuquia ou função pública~ XVU - ressalvados os casos especificados na lcgi Jaçio, u obras. serviços, compras e alienações serio contrat.ado mediante processo de licitação pública que assegure igualdade de condições e todos os conconentes, com cláu$ulu que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta. nos termos da lei, exigindo\*sc a qualificação téçnica econômica , indispensável à garantia do cumprimento das obrigações, · t 1• - A publicidade dos atos. programas, obras, serviços e campanhas dos órgãos púbhcos deverá ter caráter educativo, informa· dvo. ou de orientação social, dela não podendo constar nomes , simbo• los ou imagens que caractenz.em promoção pessoal de autoridade ou servidores públicos;
 
 § 2• - A não observância do di posto no parágrafo anterior. im!)licará a nulidade do ato e a punição dai autoridade responsável . nos termos da lei ; § J• - As f!Cclamações relativu à pre tação de servi os públicos serio disciplinadas cm lei;
 
@@ -633,7 +633,7 @@ XVI - s.omente por lei especifica poderão ser criadas empresa pública. socieda
 
 Art. 78• - Ao ervidoT público com exercício de m.3ndato eletivo plicam-se as cguiotes dispo içóe$: 1 - tratando-se de mandato eletivo federai , ou estadual, ficari afastado de seu cargo, emprego ou funç ão t
 
-ll - mve tido no mandato de Prefeito , e.rã afastado do cargo emprego ou função , endo-lhe facuJtado optar pela sua remuneração. m - investido oo mandato de vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem preJwz.o da remuneração do cargo eletivo. e, nio b vendo compati- bilidade, acri aplicada a norma do inciso anteriotj
+ll - mve tido no mandato de Prefeito , e.rã afastado do cargo emprego ou função , endo-lhe facuJtado optar pela sua remuneração. m - investido oo mandato de vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem preJwz.o da remuneração do cargo eletivo. e, nio b vendo compatibilidade, acri aplicada a norma do inciso anteriotj
 
 IV - em qualquer caso que exija o afastamento para o exercício de mandato eletivo, seu tempo de erviço erá contado para todos os efeitos legais, exceto para promoção \_".Of merecimento;
 
@@ -641,7 +641,7 @@ V - para ~leito de beneficio previdenciário, no caso de af ta· mento, os valor
 
 ,.\_SEÇÃO V Da Participação Populu na Admiautnçáo ,
 
-Art. 79• - Toda entidade da sociedade civil. devidamcrrte consti- tuída , poderá fazer pedido de infonnação sobre ato ou projeto da admi.nistraçio, que deverá responder no prazo de quinze dias ou Justifi- car a impossibili\_dade da resposta. Parign.fo Unico - Caso a resposta oio satisfaça, o requerente poderi reiterar o pedido especificando uu demandas pua o qual a autoridade ~ucrida terá o mesmo pIUo para resposta. Att . 80• - Qualquer entidade civil do imbito Municipal poderá teque~ ao Prefeito ou outra autond de do Município a realização de audiência pública para que esclareça d terminado ato ou projeto da administração. J - A audiência deverá ser concedida no prazo de 30 dias. ou em caso subjamcnte Justificado, de 00 dias . ficando desde o requeri- mento a dispo ição da entidade requerente, a documentação atinente ao tema. D - não cabe a mesma entidade o direito de n::querer mais de duas audiências por ano ; W - da audiência pública poderão panicipar, além da entidade reque1Cnte, cidadão ou entidade intcre adas que terão direito a voz.. Art. 1• - O Eiecutivo procederá mediante, audiência públlca, para propor: J - projeto de liceoc1amento que envolv imposto ambiental;
+Art. 79• - Toda entidade da sociedade civil. devidamcrrte constituída , poderá fazer pedido de infonnação sobre ato ou projeto da admi.nistraçio, que deverá responder no prazo de quinze dias ou Justificar a impossibili\_dade da resposta. Parign.fo Unico - Caso a resposta oio satisfaça, o requerente poderi reiterar o pedido especificando uu demandas pua o qual a autoridade ~ucrida terá o mesmo pIUo para resposta. Att . 80• - Qualquer entidade civil do imbito Municipal poderá teque~ ao Prefeito ou outra autond de do Município a realização de audiência pública para que esclareça d terminado ato ou projeto da administração. J - A audiência deverá ser concedida no prazo de 30 dias. ou em caso subjamcnte Justificado, de 00 dias . ficando desde o requerimento a dispo ição da entidade requerente, a documentação atinente ao tema. D - não cabe a mesma entidade o direito de n::querer mais de duas audiências por ano ; W - da audiência pública poderão panicipar, além da entidade reque1Cnte, cidadão ou entidade intcre adas que terão direito a voz.. Art. 1• - O Eiecutivo procederá mediante, audiência públlca, para propor: J - projeto de liceoc1amento que envolv imposto ambiental;
 
 ll - atos que envolvam conservação e modificação do patnmônio arqw tctônico, h.istôrico , artístico ou cuhura.l do MuruCipio; rn - realização de obra que comprometa mais de .5% do orçamento Municipal . An . 82• - Da audicncia prevista no artigo antenor deverá ocorrer ampla divulgação com antecedência mínima de 1() dias. Art . 83• - dcscumpnmento das nonnas prevtstu na presente
 
@@ -657,7 +657,7 @@ Art 8.S• - A aposentadoria do funcionâ.rio Público Municipal cri regido por 
 
 Art. 86• - São estáveis, após dois ano de efetivo exercício os servidores nomeados em virtude de concurso público . i t • - O servidor público estável 50 perderá o cargo cm virtude de sentença judicial transitada em julgado ou mediante proccs o adma· nistrativo em que lhe ja assegurada ampla defe a:
 
-§ 2• - lnvalidade por sentença judicial • dcmis • o do servidor e tável. erá ele reintegrado, e o eventual ocupan.te da vaga recondu- zido 110 cargo de origem, um direito a indenização, aprovciudo em outro cargo ou posto em di pooibilidadc; f 3• - Exll.nto o cargo ou declarada sua de ncce idade. o servidor estável fi.:ará em disponibilidade remunerada. tê cu adequado apro· veitamcnto em outro cargo.
+§ 2• - lnvalidade por sentença judicial • dcmis • o do servidor e tável. erá ele reintegrado, e o eventual ocupan.te da vaga reconduzido 110 cargo de origem, um direito a indenização, aprovciudo em outro cargo ou posto em di pooibilidadc; f 3• - Exll.nto o cargo ou declarada sua de ncce idade. o servidor estável fi.:ará em disponibilidade remunerada. tê cu adequado apro· veitamcnto em outro cargo.
 
 EÇÃO Vll Da Segurança Pública Art: 87• - O Município ,lOderá con tituir guarda municipal . força auxiliar de tinada proteção de cu~ bens , serva o · e in talaçócs, nos termos da lei complemenw.
 
@@ -689,7 +689,7 @@ l - Decreto, numerado cm ordem crooo16gica, 001 seguintes casos:
 
 a) regulamenta, io de lei;
 
-b) in tituiçâo, modificação ou extinção de atribuiçõc, não cons- tante, de lei ;
+b) in tituiçâo, modificação ou extinção de atribuiçõc, não constante, de lei ;
 
 e) regulamentação interna dos órgãos que forem criados na admin11tn1Ção murucipaJ;
 
@@ -745,7 +745,7 @@ II - quando móveis, dependerá apeou de concorrência públi« dispensada esta 
 
 § 1• - A concorrência podem ser dispensada. por lei, quando o uso se. destinar a concessionária de serviço público, devidamente justificado;
 
-§ 2.• - A venda aos proprietúios de imóveis lindciros de áreas urbanas ~manesccntes e inaproveitáveis para edificações. de obras púbUcas, depcnded apenas de prévia avaliação e aatotização legislati- va, di pensada a licitação. As áreas resultantes de modificações de alinhamento serio alienadas nas mesmas condições qu.cr sejam aprovei· taveis ou nio.
+§ 2.• - A venda aos proprietúios de imóveis lindciros de áreas urbanas ~manesccntes e inaproveitáveis para edificações. de obras púbUcas, depcnded apenas de prévia avaliação e aatotização legislativa, di pensada a licitação. As áreas resultantes de modificações de alinhamento serio alienadas nas mesmas condições qu.cr sejam aprovei· taveis ou nio.
 
 **Art. 101** • - A aquisição de bens imóveis, por compra ou perma- ta, dependerá de previa avaliação e autoriução legislativa. An. 102• - É proibida a doação, venda ou cooccssão dt uso de q"'alqucr fração do parques, praças, jardins ou largo públicos . An. 103• - O uso de bens municipa.is . por terceiros, só poderá ser feito mediante concessão. ou pennissão a título precário e por tempo determinado, confonne o interesse publico o exigir.
 
@@ -773,7 +773,7 @@ IV - os prazos para o seu inicio e conclusão, acompanhado da rcspcctiv• justi
 
 § 2.• - Os serviços pennitido ou concedido 6.cario sempre sujeitos l regulamentação e fiscalização do Município, incumbido, aos qoe os executem, ua pennanente atualiuçio e adequa.dação às necessidades dos usuário •
 
-i J• - 1unic ípio poderá retornar , sem indcniuçâo. os servi• ço permitido ou concedidos , desde que cxccutad01 cm desconfor- midade. c-0m o ato ou contrato, bem como aqueles que revelarem insuficientes para o atendimento dos usuários: 1 4• - As concorrioci para a concessão de serviço público deverão ser prccedid de ampla publicidade cm ,ornais e ridios locais , inclusive cm orgão da impreosa da capital do Estado, mediante edital ou comunicado resumido.
+i J• - 1unic ípio poderá retornar , sem indcniuçâo. os servi• ço permitido ou concedidos , desde que cxccutad01 cm desconformidade. c-0m o ato ou contrato, bem como aqueles que revelarem insuficientes para o atendimento dos usuários: 1 4• - As concorrioci para a concessão de serviço público deverão ser prccedid de ampla publicidade cm ,ornais e ridios locais , inclusive cm orgão da impreosa da capital do Estado, mediante edital ou comunicado resumido.
 
 Art. 108• - AJ tarifas do serviços públic~ deveria i1cr fixadas pelo Ex\_ecutivo, tendo-se cm vista a j usta ~muncraçâo. Art . 109• - Nos serviços, ob e concessões do Município, bem como nas compras e alienações, será adotada a licitação , nos tennos da lei .
 
@@ -783,7 +783,7 @@ CAPtrULO V Da Admiaiatnçio Tribatúia e Finaaccira
 
 SEÇÃO 1 Doa Tributo• Maaicip&i1
 
-Art . l J t • - crio tributos municipai os imposto • as taxas e as contribui ões de mel hona, decorrentes de obru públicu. instituí- dos por l~ municipal , at endid01 os princípios e&tabclecidos na Coo ti- tuição Federal e nas nonnas gerais de direito tribut úio. Art . 112· - ão de competência do Município o impostos brc:
+Art . l J t • - crio tributos municipai os imposto • as taxas e as contribui ões de mel hona, decorrentes de obru públicu. instituídos por l~ municipal , at endid01 os princípios e&tabclecidos na Coo tituição Federal e nas nonnas gerais de direito tribut úio. Art . 112· - ão de competência do Município o impostos brc:
 
 I - propnedadc predial e territorial urbana;
 
@@ -797,13 +797,13 @@ l 2.• - O impo to previsto no inci o O não incide sobre a uu-unissio de bens 
 
 Art. 11-t• - A contrlbuíçáo de melhoria poderá ser cobrada dos proprietirios de imóveis \l'llorizados por obras públicas municipais; tendo como limite total a 11cspcsa realizada e como limite individual o actéscimo de valor que d obra resultar da imóvel beoefiçh1do.
 
-Art. 1ts• - Sempre que possível os imposto terão caráter pessoal e serio gmduad~ segundo I e pacidade econômica ~ contri- buinte, facultado a administração municipal. esP"ialmente púa confe- rir efetividade a esses objetivos. identificar, rcspci tados os direitos individuais e oo termos da lei, o patrimônio. os L"Cndimentos e a atividades económicas do contribuinte. Parigr-afo Único - As taxas não poderio ter base de cálculo própria de impostos.
+Art. 1ts• - Sempre que possível os imposto terão caráter pessoal e serio gmduad~ segundo I e pacidade econômica ~ contribuinte, facultado a administração municipal. esP"ialmente púa conferir efetividade a esses objetivos. identificar, rcspci tados os direitos individuais e oo termos da lei, o patrimônio. os L"Cndimentos e a atividades económicas do contribuinte. Parigr-afo Único - As taxas não poderio ter base de cálculo própria de impostos.
 
 Art. 116• - O Município poderá instituir contribuiçi\_o, cobrada : de seus setvidores, pua o cu teio. em benefício destes, de sistema de ptevidlocia e usiat.ência social.
 
 SEÇÃO D Dia Receita e da Despesa
 
-Art. 117• - A receita municipal constituir-se· da anuada~ão dos tributos municipais. da participação em tributo da UnUo e do Estado, doe recursos resultantes do Fundo de Participação do Municí- pio e da utiliz.açio de seus bens, serviço , atiV1dadcs e de outro íngressos.
+Art. 117• - A receita municipal constituir-se· da anuada~ão dos tributos municipais. da participação em tributo da UnUo e do Estado, doe recursos resultantes do Fundo de Participação do Município e da utiliz.açio de seus bens, serviço , atiV1dadcs e de outro íngressos.
 
 Art 118• - Pertencem o Município:
 
@@ -817,7 +817,7 @@ Art. 120• - Nenhum contribuinte será obrigado ao pa\_gamento de qualquer trib
 
 § 2• - Do lançamento do tributo cabe recurso ao Prefeito, asscgu• rado para UA interposição o prazo de 1S (quinze) dias., contados d notificação.
 
-**Art. 121** • - A despesa pública atenderá aos princípio estabele- cido na Constituiçâo Federal e u nomas de din:ho finaocciro.
+**Art. 121** • - A despesa pública atenderá aos princípio estabelecido na Constituiçâo Federal e u nomas de din:ho finaocciro.
 
 Art. 122• - Nenhuma despesa será ordenada ou satisfeita sem que exista recurso disponível e ctédíto votado pela Câmara, salvo a que corrc1' por conta de crédito extraordinário.
 
@@ -833,7 +833,7 @@ Parágrafo Único - O Poder E,;ccutivo publicará, até trinta dia5 p6s o cncem\
 
 Art. 126• - O proJetos de lei relativos o plano plurianual, e ao ocçamento anual e os ciéditos adicionais serão a.n~iados pela Comissão Pennane:nte de rçamento e Finanças à qual caberi: 1 - examinar e emitir parecer sobre os projetos e as contas aprescn• ta.das anualmente pelo Prefeito Municipal ,
 
-Il - examinar e emitir parecer sobre os pl nos e programas de investimentos e exercer o acompanhamento e fiscalização orçamentária, sem prejuízo de atuação du dcmai Comissô~ da Câman. 1 t • - As cmcndu serio apresentadas na comissão, que sobre elas emitirá parecer, e apreciadas na fonna regimental, i .2• - A emendas ao proJeto de lei do orçamento anual ou aos projetos qllc. o modifiquem somente podem ser aprovados cuo: J - sejam compatíveis com plano plurianual; 11 - indiqbem os recursos neoeHários . dmitidos apenas os prove- nientes de anulação de despes.a. excluídas as que incidam sobre:
+Il - examinar e emitir parecer sobre os pl nos e programas de investimentos e exercer o acompanhamento e fiscalização orçamentária, sem prejuízo de atuação du dcmai Comissô~ da Câman. 1 t • - As cmcndu serio apresentadas na comissão, que sobre elas emitirá parecer, e apreciadas na fonna regimental, i .2• - A emendas ao proJeto de lei do orçamento anual ou aos projetos qllc. o modifiquem somente podem ser aprovados cuo: J - sejam compatíveis com plano plurianual; 11 - indiqbem os recursos neoeHários . dmitidos apenas os provenientes de anulação de despes.a. excluídas as que incidam sobre:
 
 a) dotações para pes1oaJ e seus encargos;
 
@@ -871,9 +871,9 @@ Art 133• - O orçamento seri u.no, incorporando-se, obrigatoria· mente, na re
 
 Art. 134• - O orçamento não conlerá dispositivo csttanho à prcvi1io da receita, nem à fi\_xa.çáo da despeu anteriormente autorizada. Não se incluem nesta proibição a; 1 - autorização pan abertura de créditos uplement~s;
 
-ll - contratação de operações de créditos, ainda que por antecipa- ção de receita. nos tennos da lei. Art. l 35• - São ved dos: J - o início de programas ou projetos não incluídos na lei orçamen· tári anual ~
+ll - contratação de operações de créditos, ainda que por antecipação de receita. nos tennos da lei. Art. l 35• - São ved dos: J - o início de programas ou projetos não incluídos na lei orçamen· tári anual ~
 
-II - a realização de despesas ou a sunção de obrigações diretas que excedem os créditos orçamentários ou adicion · ; W - a realização de operaçõe& de crêdit llllC ~xccdam o montan· te das despesas de capítal. ressalvada as autoriud mediante créditos uplemenl$\J"CS ou especiai com finalidade precisa. aprovados pela Cá- mara por maioria absoluta; tV - a vinculação de receita de impostos a órgãos , fundo ou despesa, ressalvadas a repartição do produto de arrecadação dos impos- to a qu.e se referem o arts. 158 e 159 da Coo titui ão Federal, a destinação de recLu1os para manutenção e dcscnvol vimento do cn mo , coroo determinado pelo art . 159 desta Lc1 Orgânica e a pre lação de gftranttas s operações de créditos por antecipa ão d receita, previ • ta no art. 134, desta Lei Orgânica~
+II - a realização de despesas ou a sunção de obrigações diretas que excedem os créditos orçamentários ou adicion · ; W - a realização de operaçõe& de crêdit llllC ~xccdam o montan· te das despesas de capítal. ressalvada as autoriud mediante créditos uplemenl$\J"CS ou especiai com finalidade precisa. aprovados pela Cá- mara por maioria absoluta; tV - a vinculação de receita de impostos a órgãos , fundo ou despesa, ressalvadas a repartição do produto de arrecadação dos imposto a qu.e se referem o arts. 158 e 159 da Coo titui ão Federal, a destinação de recLu1os para manutenção e dcscnvol vimento do cn mo , coroo determinado pelo art . 159 desta Lc1 Orgânica e a pre lação de gftranttas s operações de créditos por antecipa ão d receita, previ • ta no art. 134, desta Lei Orgânica~
 
 V - a abertura de crédito suplementar ou espcci, 1 sem r,revaa autorização legislativa e sem indic c;ão dos rccunos corr!'spondentcs ;
 
@@ -883,7 +883,7 @@ Vll - a concessão ou uúli.:ação de créditos ilimitado ; VUJ - a utilizaçã
 
 lX - a instituição de fundos de qualquer naturez.a, sem prévia autorização legi lativa. f 1• - Nenhum invcsttmcnw cuJa e:. ;:cução ultrapa~sa um exerci· ~o financeiro ppdcra ser anic,ado c-.cm prévia inclusão no plano pluria· nual. ou sem lei que autoria a in:lu.são. \Ob pena de crime de rc pon- sabilidadc;
 
-§ 2• - O créditos ~ pe<:1ais e extraordinários terão vigcncia no exercício financeiro em que forem utorizados, salvo se o ato da autoriza ão for promulgado nos íltimos quatro meses daquele exercí- cio. e soem que. reaberto nos limite d eu s Ido), serão incorpo· rados ao orçamento do excrc1c10 finan ciro ubscquentc: § )• - A abertura de crédito C(traordinário ~omente ra dmitida para atender a de pcs imprevi sívd5 e urgentes, e mo as decorrcn tcs de calamidade pública . . rt. 136• - Os recursos corr:spondente as dotaçõc.~ on; men· tária , compreendido o credi to uplemcntares e e peciai . destinados ã Câmara Municipal. r·lhes·âo entregue ate " dia 20 de cada mê . An. 137• - A despe com pessoal ativo e inativo do Município não poderá exceder os limit~ cstabelecid s em lei complementar.
+§ 2• - O créditos ~ pe<:1ais e extraordinários terão vigcncia no exercício financeiro em que forem utorizados, salvo se o ato da autoriza ão for promulgado nos íltimos quatro meses daquele exercício. e soem que. reaberto nos limite d eu s Ido), serão incorpo· rados ao orçamento do excrc1c10 finan ciro ubscquentc: § )• - A abertura de crédito C(traordinário ~omente ra dmitida para atender a de pcs imprevi sívd5 e urgentes, e mo as decorrcn tcs de calamidade pública . . rt. 136• - Os recursos corr:spondente as dotaçõc.~ on; men· tária , compreendido o credi to uplemcntares e e peciai . destinados ã Câmara Municipal. r·lhes·âo entregue ate " dia 20 de cada mê . An. 137• - A despe com pessoal ativo e inativo do Município não poderá exceder os limit~ cstabelecid s em lei complementar.
 
 Parágrafo Único - A coocessáo de qualquer vantagem ou aumento de remuneração, a criação de car .o ou alteração de estrutura de carreiras, bem como a admi ão de pe aJ , a qu· lquer título. pelo órgão e entidades da dmin1 tfcl\á•J dtrct ou indireta. e.ó poderão ser feit e houver prévia dot <;ão orçamentán uficicnte para atender projeçõc de de pc a de pc oal e ao acréscimos dei decorrente .
 
@@ -891,7 +891,7 @@ TITULO V Da Ordem &:ooômica e ocial CAPIT LO l Dispo1içóe1 Gcnis
 
 Art. 138• - O 1unicípio. dentro de ua ompctcncia, organizará a ordem econômica e o ial. conciliando liberdade de iniciativa com os superiorc in tcre:.ses da coletividadi:
 
-Arl. 139ª - O Municípfo man~ed órgãos espccialiLado~ 1ncumb1- dos de exercei am p[a fiscaliz a ão dos serviços pubhcos por cl, concedi- do e da revisão de sua~ tarifas. Parágrafo Ú nico - A fiscahur;ão úe que trata este artigo com· prccnde o exame contábil e as pencu1.~ necc«isárias à apuração das inversões de capital e do~ lucros auferidos pelas empresas conces- ~ionária . An . 140• - O tunicipio dispensará a mie mpresa e a empresa de pequeno porte . a sim definidos em lei federal. lratamenlo Jundico diferenciado, visando a incentivá-las pela simplificação de uas obnga- ções administrativas, tributárias. previdcnc1anos e creditícios ou peta eliminação ou redução destas . por meio de lea . ·' APITU O II Da Prc vidê11eia e Assistéacia Social
+Arl. 139ª - O Municípfo man~ed órgãos espccialiLado~ 1ncumb1- dos de exercei am p[a fiscaliz a ão dos serviços pubhcos por cl, concedido e da revisão de sua~ tarifas. Parágrafo Ú nico - A fiscahur;ão úe que trata este artigo com· prccnde o exame contábil e as pencu1.~ necc«isárias à apuração das inversões de capital e do~ lucros auferidos pelas empresas conces- ~ionária . An . 140• - O tunicipio dispensará a mie mpresa e a empresa de pequeno porte . a sim definidos em lei federal. lratamenlo Jundico diferenciado, visando a incentivá-las pela simplificação de uas obnga- ções administrativas, tributárias. previdcnc1anos e creditícios ou peta eliminação ou redução destas . por meio de lea . ·' APITU O II Da Prc vidê11eia e Assistéacia Social
 
 rt . 141• - 0 Município, dentro de sua compeLência, regulará o erviço social, favorecendo e c~ordenando as iniciati va.s particulares que vi cm a este obJetivo. 1• - Caberá ao Municip10 promover e executar ~ obras que por sua natureLa e C;tlensão, não po sam cr atendidas petas inst1tu11jÕCS e caráter privado, 2· - C plano de ssistcncia social do Município no:; ,ennoo que a lei estnbelccer, terá por objetivo a correção dos dcsequ1I brios do sistema social e a recuper ção dos elementos desaJust dos, visando a um desenvolvimento social hannônico. con~oancc previsto no art . 203 da Constitui ão Federal .
 
@@ -905,15 +905,15 @@ li - serviços hospitalares e d1~pensános. coopt!rando com a naâo e o Estado, 
 
 V - .~ rvi os de ssistência ã maternidade e 5 infãncia.
 
-Parágrafo Úruco - Comprte o Municipil> uplementar. iC neoes• sário, a legislação federal e a estadual qur; dt ponham suhre a regula- menta ão, fiscaliza ção e controle das ações e servi os de ,,aude que constituem um sistema ümco. · rt. 144• - A in~pe<;âo médica, nos estabelecimentos de ensino municipal terá caráter obrigatôno. Parágrafo Umco - Co11statuirã exigência 1nd1:;pensávcl a aprescn- lit\ão, no alo de matncula, de alest do de vacin contra moléstias in fecto-contagrnsêU.
+Parágrafo Úruco - Comprte o Municipil> uplementar. iC neoes• sário, a legislação federal e a estadual qur; dt ponham suhre a regulamenta ão, fiscaliza ção e controle das ações e servi os de ,,aude que constituem um sistema ümco. · rt. 144• - A in~pe<;âo médica, nos estabelecimentos de ensino municipal terá caráter obrigatôno. Parágrafo Umco - Co11statuirã exigência 1nd1:;pensávcl a aprescn- lit\ão, no alo de matncula, de alest do de vacin contra moléstias in fecto-contagrnsêU.
 
 Art. 145• - O Município cuidará. do desenvolvimento das obras e scrvi~s relata vos ao saneamento e urbanismo, com a assistência da União e do E,tado. sob condições estabelecidas na lei complementar fedcr-cd.
 
 CAPITULO IV Da Familia. Educação, Ca.ltun e Eaporte ~
 
-Art. 14.S - O \1unicípio 1.hspensarâ prott:\,.lO especial ao casa- mento e assegurará condiçõc morais, físicas e sociais mdisp:nsáveis ao de envolvimento, sej.urança e e tab1l1dadc da famfüa . · 1• - Serão proporcionadas aru interessados to<la5 as -f c1bdadc.s para a cclebra<iáo do casamento ,
+Art. 14.S - O \1unicípio 1.hspensarâ prott:\,.lO especial ao casamento e assegurará condiçõc morais, físicas e sociais mdisp:nsáveis ao de envolvimento, sej.urança e e tab1l1dadc da famfüa . · 1• - Serão proporcionadas aru interessados to<la5 as -f c1bdadc.s para a cclebra<iáo do casamento ,
 
-§ 2• - Compele o Município suplementar a lc.gislalr ·o federal e a estadual dispondo obre a proteção à infância, à JUvc11tude e às pe soas portadora~ de deficiência. garantido-fhc o ai:csC'o ;1 logra- douros. cdific.:ios púbf.icos e veículos de troo porte coletivo; § )• - Para a execução do previsto ncc;tc artigo, serão adotadas, entre ou tn1s. s t:gumtes mer..hdas:
+§ 2• - Compele o Município suplementar a lc.gislalr ·o federal e a estadual dispondo obre a proteção à infância, à JUvc11tude e às pe soas portadora~ de deficiência. garantido-fhc o ai:csC'o ;1 logradouros. cdific.:ios púbf.icos e veículos de troo porte coletivo; § )• - Para a execução do previsto ncc;tc artigo, serão adotadas, entre ou tn1s. s t:gumtes mer..hdas:
 
 l - amparo às familia numerosas e sem recursos,
 
@@ -939,15 +939,15 @@ V - oferta de ensino notumo regular, adequado às condições dó educando;
 
 VI - atendimento ao educando, no ensino fundamental atrav~ de progmmu suplementan=s de material didítico~scolar, tnnsponc, alimcn taçio e assistência à saúde.
 
-§ 1• - O acesso ao ensino obrigatório e gratuito é direto público subjetivo. acion,vel mediante mandado de inju\_nção; f 2• - O o.io-ofeiecimento do enlino obrigatório pelo Município ou sua oferta irrcguJar, importa reaponsabilldadc da autoridade com- petente: t J• - Compete ao poder público censea.r os educandos anual- meote no ensino fundamental , í.azel"lhea a chamada e zetu, junto aos pais ou respoosaveia, pela freqoêncía a escola.
+§ 1• - O acesso ao ensino obrigatório e gratuito é direto público subjetivo. acion,vel mediante mandado de inju\_nção; f 2• - O o.io-ofeiecimento do enlino obrigatório pelo Município ou sua oferta irrcguJar, importa reaponsabilldadc da autoridade competente: t J• - Compete ao poder público censea.r os educandos anual- meote no ensino fundamental , í.azel"lhea a chamada e zetu, junto aos pais ou respoosaveia, pela freqoêncía a escola.
 
 Art. 149• - O cn ino oficial do Município ri gntuito em tod01 o, graus e atuara prioritariamente no ensino fundamental e pré-escolar. 1 t • - O cnsíno religioso 1erá ministrado de acordo çom • confi.s.- io 11Cbgiosa do aluno, manifestada por ele, se for capu ou for seu mpre,entante legal ou n:sponaável; l 2• - O Munic1pio orientará e estimulará, por todos os meio . t ed11eaçío física. que sera obrigatória nos eatabeledmcoto municipail de ensino e nos partlcuJ~ que reccbe-m xflio do Município.
 
 Art. 150• - O ensino é livre 1 iniciativ privada atendid aeguintet condições; 1 - comprimento das oonnas gerais d~ cduca.ç · o nacioual;
 
-ll - utorfaaçio e naliaçio de qualidade pelos órgãos compe- tentes. An. 151• - Os recursos do Município serio dcstinad011 ls escolu públicaa, podendo ,cr diritpdoa a escolas comwlitárias , coofissionais ou filantrópicas, dcfinidu em lei federal , que:
+ll - utorfaaçio e naliaçio de qualidade pelos órgãos competentes. An. 151• - Os recursos do Município serio dcstinad011 ls escolu públicaa, podendo ,cr diritpdoa a escolas comwlitárias , coofissionais ou filantrópicas, dcfinidu em lei federal , que:
 
-I - comprovem finalidade nio-lucntiva e apliquem seus exceden- tes finaocci.ro1 cm educaçã.>; D - assegurem a dcs tio ação de u pa:rim nio a outn escola comunitária, filantrópica ou confeaionaJ ou ao Município no caso de cuccmmento do sua.a atnvidades. t t• - Os n=cumoa ele que trata este artigo serão destinados a bolsa.a de eatudos para o ensino fundamental , na fonna da lei para oa que dem0DJtruem insoficiêocia de n:icuno , quando houver falta c4c v ~ e cursos da re,k pública na localidade de re1idênc:ia do educando, ficando o Muolcípio obngado a investir priontariamente na expando de 1ua rede na localidade.
+I - comprovem finalidade nio-lucntiva e apliquem seus excedentes finaocci.ro1 cm educaçã.>; D - assegurem a dcs tio ação de u pa:rim nio a outn escola comunitária, filantrópica ou confeaionaJ ou ao Município no caso de cuccmmento do sua.a atnvidades. t t• - Os n=cumoa ele que trata este artigo serão destinados a bolsa.a de eatudos para o ensino fundamental , na fonna da lei para oa que dem0DJtruem insoficiêocia de n:icuno , quando houver falta c4c v ~ e cursos da re,k pública na localidade de re1idênc:ia do educando, ficando o Muolcípio obngado a investir priontariamente na expando de 1ua rede na localidade.
 
 Art. 152• - O MWÚcípio auxiliará, pelo.a meios ao seu alcao~ u organizaçõea beucficenm . culturai1 e amadoóstas, nos tennos da lei, sendo que u am•dçrist.111 e as colegiais terão ptioridadc no uso de estádios, campos e initalnções de propriedades do Mun~pio
 
@@ -969,7 +969,7 @@ II - imposto sobre propriedade predial e territorial urbana progr - siva no temp
 
 § 2• - esse direito n-o será reconhecido ao mesmo possuidor mais de urn.1 vez. An. 161 • - erá ist.nto de imposto so~ propricd de ptediaJ e territorial urbana o prédio ou terreno destinado à mo~dia do proprie• tário de pequenos recursos. que n • o pos ua outro imóvel. no tcnnos ou no limite do valor que a lei fixar Art . 162• - O município. atrave de lei complementar determinara or-i limites urbanos, a quem dos quais não poderá ser in,Lalados pocilgas. vacaria • matadouros. cerâmicas e cortumes.
 
-VI uni Art, 163• - , Mu11icípio cri · uma Secrewia Rwal, para disci- plinar elaboração, execução e acompanhamento do planeJamcnto grícola Municipal .
+VI uni Art, 163• - , Mu11icípio cri · uma Secrewia Rwal, para disciplinar elaboração, execução e acompanhamento do planeJamcnto grícola Municipal .
 
 l - A Lei criari e disciplinará o CONSELHO MUNICIPAL DE DESENVOLVIMENT RURAL. que dará apoio . principalmente, os pequenos produtoRs;
 
@@ -983,15 +983,15 @@ Art. 165• - É dever <lo Poder públi~o elaborar e implantar atnvês de lei, u
 
 Art. 166• - C be o Poder Público, através de seus órgãos de administnçi direta , indimta e fundamental : 1 - preservar e restaurar os processos ecológicos essenciais d espécies e dos ecossistema,;
 
-Il - CÃigir. na fonna da lei. para instalação de obra ou atividades potencialm~nte causadora de · gni fie tiv degradação do meio ambien- te, estudo privio de imp2cto ambicn ai, a que se dâ pubhc1dade , garantida a participa(jão de representantes da comunidade. W - gan.ntir a educação ambiental em tod s os naveis de cnsinn e consdentizaçâo pública para a preservação e conscientiz ç- o pública do mcio-ambien te;
+Il - CÃigir. na fonna da lei. para instalação de obra ou atividades potencialm~nte causadora de · gni fie tiv degradação do meio ambiente, estudo privio de imp2cto ambicn ai, a que se dâ pubhc1dade , garantida a participa(jão de representantes da comunidade. W - gan.ntir a educação ambiental em tod s os naveis de cnsinn e consdentizaçâo pública para a preservação e conscientiz ç- o pública do mcio-ambien te;
 
 IV - proteger a f.aun;t e a Oora , vedadas, na fonna da lei , u práticas que coloquem cm sua função ecol6gic , provoquem a extinção de e pédes ou submetam animru'S a crueldades.
 
-V - registrar. acompanhar e fiscalizar concessões de direito .. p uisa e exploração de recuno hídrico e mincm1 em seu ter• rhorio; n - estimular e promover o rcftorc.stameoto ecológico em áre :Jegrudu. objetivando especialmente a proteção de encostas e dos rc~urso o lúdricoa, bem como a consecução de índic:ct mínimos de e bertun vegetal; V li - garantir o amplo aces o dos interrtsados l infonnaçõcs s fontes e causas de poluição e da degradação an!biental e em particu- lar. ao resultados du monitoragens e du auditorias. Vfil - promover medidas judiciais e administntivu de responsab1- lizaçio dos causadores d poluição ou de degradação ambiental:
+V - registrar. acompanhar e fiscalizar concessões de direito .. p uisa e exploração de recuno hídrico e mincm1 em seu ter• rhorio; n - estimular e promover o rcftorc.stameoto ecológico em áre :Jegrudu. objetivando especialmente a proteção de encostas e dos rc~urso o lúdricoa, bem como a consecução de índic:ct mínimos de e bertun vegetal; V li - garantir o amplo aces o dos interrtsados l infonnaçõcs s fontes e causas de poluição e da degradação an!biental e em particular. ao resultados du monitoragens e du auditorias. Vfil - promover medidas judiciais e administntivu de responsab1- lizaçio dos causadores d poluição ou de degradação ambiental:
 
 IX - recuperar as veget ções em ma urbana. seguidu critérios definidos em lei. · ·• rt. 167• - Aquele que cÃplora recursos minera.is fica obrig âó a recuperar o meio ambiente degradado . de acordo com solução técnica exigida pelo órgão público competente, na fonna da lei.
 
-Art. 168• - Ai condutu e atividades oonsiden.du lesivas o meio ambiente sujeitam os infrato~. pcs\_so física ou juridica. a san- çõe penais e administrativu. independentemente da obrigação de repa- rar o danos causados. n. 169• - É estimulado . na fonna da lei , o rcOon:stamcnlo de ire.as degradadas. obJetivando o estabclt.eimcnto de índices m.íru.mos de cobertun vegetal neceuarios l rc tauraçio do equilfbrio ecológico.
+Art. 168• - Ai condutu e atividades oonsiden.du lesivas o meio ambiente sujeitam os infrato~. pcs\_so física ou juridica. a san- çõe penais e administrativu. independentemente da obrigação de reparar o danos causados. n. 169• - É estimulado . na fonna da lei , o rcOon:stamcnlo de ire.as degradadas. obJetivando o estabclt.eimcnto de índices m.íru.mos de cobertun vegetal neceuarios l rc tauraçio do equilfbrio ecológico.
 
 Art. 170• - É obdgat6rio o reflorestamento. pda 1e1pectativa indÚJtria ou empresa, cm úeas de vegetação rasteira de onde retira mat,tia-prima pua combustio.
 
@@ -1003,7 +1003,7 @@ Di1poâçóc1 Gerais Traaàt~iaa Art . 172• - Incumbe ao município: 1 - coo u
 
 D - adotar medid• pm-. •sepnr a caeridlde oa tramitação e aohaçio d01 expedientes adlm.iniatrativos punindo cliJc;plinumeate. noa term01 da lei. o, 1ervido1a faltolOI ; m - facilitar, no inten:aae educacional do povo a difusão de jomaís e outru publicações peri6dicu, u1im como du tnnamiatóea pelo ridio e pela televisão. An. 173• - É licito a qualquer cidadão obter infonnações e ce.rtJdõea 10bre wunto• referc:ntc1 à administração Municipal . Art . 174• - Qualquer ci•~adio será parte legítima para pleiteu a dedançio de nlllidadc ou anulação dos atoa lesivot ao patrim6oio municipal. Art. · 175• - O município nio podcri dar nome de pessou vivu a bms e aerviçof p6blicos de ,JUalquer o, tureza . ., Parigrafo nko - Pua u1 fins deite artigo , omentê após um âoo do falecimento podcri ocorRr a homenagem.
 
-Art. 176• -.o. canjt6rio1, no Mwrlcípio, terão sempre cariter ICICular, e terio ldmini1tndot iiela autoridade mun.icipal amdo penni· tidr a todu II confiuôel reli~lOIU praticar neles 01 seus rito,. An. tn• - O Executivo, 110 prazo de 6 mcaea apóa a promulgação deata Lei Orgânica, reglllamcntad o plano de cargos e aU.rio1 de 1enidor público Municípll . An. 178• - Ali a p.romulgaçio da Lei complementar referida no U1igo de.ata Lei Orginica. é vedado ao muniápio despender ma.is do que 1e1senta e cinco por cento do valor da fflXita conente, limite cite a aer alcançado no máximo, ern cinco an01, i razão de um quinto por mo. An . 179• - Até a entrada ean vigoT da Lei Complementar FederaJ , o projeto do plano plurianual, p,ara vigência até o fin do mandato em aano do Prefeito, e o projeto de lei orçamenüria anual serio eacaminbadu l Clman até quatro meses ante, do encerramento da seaaio legislativa. An . ISO• - Elta Lei Orgânica, aprovada e usinada , pelos inte- grantes da Clmara Municipal, 11~rí promulgada pela meta e entrará em vigor na data de aaa promul1gação, revogadu u disposiçôea cm contrúio.
+Art. 176• -.o. canjt6rio1, no Mwrlcípio, terão sempre cariter ICICular, e terio ldmini1tndot iiela autoridade mun.icipal amdo penni· tidr a todu II confiuôel reli~lOIU praticar neles 01 seus rito,. An. tn• - O Executivo, 110 prazo de 6 mcaea apóa a promulgação deata Lei Orgânica, reglllamcntad o plano de cargos e aU.rio1 de 1enidor público Municípll . An. 178• - Ali a p.romulgaçio da Lei complementar referida no U1igo de.ata Lei Orginica. é vedado ao muniápio despender ma.is do que 1e1senta e cinco por cento do valor da fflXita conente, limite cite a aer alcançado no máximo, ern cinco an01, i razão de um quinto por mo. An . 179• - Até a entrada ean vigoT da Lei Complementar FederaJ , o projeto do plano plurianual, p,ara vigência até o fin do mandato em aano do Prefeito, e o projeto de lei orçamenüria anual serio eacaminbadu l Clman até quatro meses ante, do encerramento da seaaio legislativa. An . ISO• - Elta Lei Orgânica, aprovada e usinada , pelos integrantes da Clmara Municipal, 11~rí promulgada pela meta e entrará em vigor na data de aaa promul1gação, revogadu u disposiçôea cm contrúio.
 
 f.quador , 03 de ab1il de 1990
 

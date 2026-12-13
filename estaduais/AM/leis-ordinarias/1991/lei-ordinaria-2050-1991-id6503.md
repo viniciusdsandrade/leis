@@ -21,7 +21,7 @@ ACRESCENTA parágrafo ao art. 4º da Lei nº 1586-A de 30.12.82.
 
 **Art. 1º** - Inclua-se no art. 4º, da Lei nº 1.586-A de 30 de dezembro de 1982, os seguintes parágrafos: “§ 1º - O processo de escolha de Conselheiro do Tribunal de Contas do Estado em caso de vaga ocorrida ou que venha a ocorrer após a promulgação da Constituição do Estado, de 1989, obedecerá ao seguinte critério:
 
-I - Primeira, Quarta e sétima vagas, por escolha do Gover-nador MLMF:. do Estado, sendo que a Quarta recairá em Auditores, e a Sétima vaga em Procuradores de Contas, representantes do Ministério Publico, com atuação junto ao Tribunal de Contas, indicados em lista tríplice, pelo Tribunal, obedecendo os critérios de antigüidade e merecimento;
+I - Primeira, Quarta e sétima vagas, por escolha do Governador MLMF:. do Estado, sendo que a Quarta recairá em Auditores, e a Sétima vaga em Procuradores de Contas, representantes do Ministério Publico, com atuação junto ao Tribunal de Contas, indicados em lista tríplice, pelo Tribunal, obedecendo os critérios de antigüidade e merecimento;
 
 II - Segunda, Terceira, Quinta e Sexta Vagas, por escolha da Assembléia Legislativa;
 

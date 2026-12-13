@@ -55,7 +55,7 @@ IV - às Resoluções Normativas da Universidade Federal de Rondonópolis.
 
 **Art. 5º** Para os fins do que dispõe esta Resolução, entende-se por desenvolvimento institucional, científico, tecnológico e de inovação, os programas, projetos, ações e atividades, inclusive de natureza infraestrutural, material e laboratorial, que levem à melhoria mensurável das condições da Universidade Federal de Rondonópolis, para cumprimento eficiente e eficaz de sua missão, conforme descrita no Plano de Desenvolvimento Institucional, vedada, em qualquer caso, a contratação de objetos genéricos, desvinculados de projetos específicos.
 
-**§ 1º** Os projetos de desenvolvimento institucional, científico, tecnológico e de inovação têm origem nas instâncias administrativas da Universidade Federal de Rondonópolis, nas coordenadorias de curso de graduação e pós-graduação, em laboratórios ou grupos de pesquisa, ou por iniciativa individual de servidores docentes ou técnico- administrativos.
+**§ 1º** Os projetos de desenvolvimento institucional, científico, tecnológico e de inovação têm origem nas instâncias administrativas da Universidade Federal de Rondonópolis, nas coordenadorias de curso de graduação e pós-graduação, em laboratórios ou grupos de pesquisa, ou por iniciativa individual de servidores docentes ou técnico-administrativos.
 
 **§ 2º** As cargas horárias referentes à participação de servidores docentes ou técnico administrativos, em projetos tratados neste artigo, deverão ser registradas como atividades de pesquisa, extensão, ensino ou administrativa, conforme sua natureza, e registradas em conformidade com as resoluções normativas vigentes.
 
@@ -165,7 +165,7 @@ II - o objeto, prazo de execução e indicadores de resultados;
 
 III - previsão para o pagamento das despesas do projeto, incluindo encargos sociais, tributários e trabalhistas, os ressarcimentos pertinentes, nos termos desta Resolução;
 
-IV - os participantes vinculados à Universidade Federal de Rondonópolis e autorizados a integrar o projeto, escolhidos por seu coordenador e identificados por seus registros funcionais, periodicidade, duração e carga horária a ser despendida, na hipótese de docentes ou servidores técnico- administrativos;
+IV - os participantes vinculados à Universidade Federal de Rondonópolis e autorizados a integrar o projeto, escolhidos por seu coordenador e identificados por seus registros funcionais, periodicidade, duração e carga horária a ser despendida, na hipótese de docentes ou servidores técnico-administrativos;
 
 V - as bolsas concedidas aos participantes do projeto, com definição de valores, as horas-atividade exercidas e função desempenhada;
 
@@ -205,7 +205,7 @@ IV - servidores docentes e técnico-administrativos da Universidade Federal de R
 
 #### CAPÍTULO V — CONCESSÃO DE BOLSAS A SERVIDORES
 
-**Art. 17.** As fundações de apoio contratadas para execução de projetos, ações e parcerias de que trata o Capítulo II, poderão conceder a servidores docentes e técnico- administrativos, se a fonte de recursos assim permitir, bolsas de ensino, de pesquisa, de extensão e de estímulo à inovação, com fundamento na Lei nº 8.958, de 20 de dezembro de 1994, no art. 7º do Decreto nº 7.243, de 31 de dezembro de 2010, ou no art. 9º da Lei 10.973, de 2 de dezembro de 2004, observadas as seguintes finalidade:
+**Art. 17.** As fundações de apoio contratadas para execução de projetos, ações e parcerias de que trata o Capítulo II, poderão conceder a servidores docentes e técnico-administrativos, se a fonte de recursos assim permitir, bolsas de ensino, de pesquisa, de extensão e de estímulo à inovação, com fundamento na Lei nº 8.958, de 20 de dezembro de 1994, no art. 7º do Decreto nº 7.243, de 31 de dezembro de 2010, ou no art. 9º da Lei 10.973, de 2 de dezembro de 2004, observadas as seguintes finalidade:
 
 I - são consideradas atividades de ensino os cursos de especialização e aperfeiçoamento, mestrados profissionais e as atividades descritas conforme Resolução do Conselho Universitário da Universidade Federal de Rondonópolis;
 
@@ -235,7 +235,7 @@ IV - são consideradas atividades de inovação científica e tecnológicas aque
 
 **§ 1º** A participação do servidor no projeto ou ação deverá ter a aprovação das Instituições de Ensino Superior ou órgão público de origem.
 
-**§ 2º** Os parâmetros estabelecidos no art. 18., art. 19. e no art. 20. aplicam- se de forma integral aos servidores públicos definidos no caput deste artigo.
+**§ 2º** Os parâmetros estabelecidos no art. 18., art. 19. e no art. 20. aplicam-se de forma integral aos servidores públicos definidos no caput deste artigo.
 
 **§ 3º** Para efeito de verificação dos limites estabelecidos no art. 19., as fundações de apoio deverão encaminhar ao setor financeiro da instituição de origem, mensalmente, a relação de bolsas efetivamente concedidas com a devida identificação dos beneficiários.
 

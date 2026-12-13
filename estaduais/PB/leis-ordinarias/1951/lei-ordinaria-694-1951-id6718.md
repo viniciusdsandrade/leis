@@ -25,8 +25,8 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - A despesa de que trata a presente
 
-Lei correrá por conta do saldo orçamentário que se vem verifi cando néste exercício.
+Lei correrá por conta do saldo orçamentário que se vem verificando néste exercício.
 
-**Art. 32** - Revogam-se as disposições em con- trario. Paláciodo Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 63º da Proclamação da República.
+**Art. 32** - Revogam-se as disposições em contrario. Paláciodo Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 63º da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO SECRETARIO

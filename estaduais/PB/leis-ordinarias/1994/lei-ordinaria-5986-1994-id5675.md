@@ -25,9 +25,9 @@ Art. lo - Fica denomina do de "JOANA AB!LIO PEGA- DO", o atual Grupo Escolar Arn
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
 
-**Art. 30** - Revogam -se todas as disposiç ões em con- trário.
+**Art. 30** - Revogam -se todas as disposiç ões em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclam ação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclam ação da República.
 
 .J2\_--c. - C!CERO DE GOVERNADO
 

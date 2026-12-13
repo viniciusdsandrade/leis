@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1301 , DE 29 DE DEZEMBRO DE 2003. Declara de utilidade pública a Federação dos Porta- dores de Deficiência de Rondônia - FEDER, na ci- dade de Candeias do Jamari.
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1301 , DE 29 DE DEZEMBRO DE 2003. Declara de utilidade pública a Federação dos Portadores de Deficiência de Rondônia - FEDER, na cidade de Candeias do Jamari.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

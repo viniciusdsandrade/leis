@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.doresdoindaia.mg.leg.br/norma/728"
 fonte_texto: "https://sapl.doresdoindaia.mg.leg.br/ta/127/text"
 sha256_fonte: "eb1d2af183a7ea0b9f89881d89cd76ca87c1b699afd4424139db9f8cefc85e46"
-sha256_texto: "5cf032ea6a71010e778abcfb6667e6e4bb5d0b9eb0ac644953638dc6c6e12343"
+sha256_texto: "3123c5c2563df6e84824dcf385986fd739e1280b0862c79e6b052adcbf9c0556"
 capturado_em_fonte: "2026-10-28T10:19:00.942062-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -46,7 +46,7 @@ Os membros de que tratam os incisos II, III, IV, V, VI, VII, VIII, IX, e X deste
 
 § 3º
 
-Os cônsélheiros de que trata o captit deste artigo deverão auarád vínculo formal. com os segmentos que representam, devendo esta condição constituir-se como pré- requisito à participação-no processo eletivo previsto no § 1º.
+Os cônsélheiros de que trata o captit deste artigo deverão auarád vínculo formal. com os segmentos que representam, devendo esta condição constituir-se como pré-requisito à participação-no processo eletivo previsto no § 1º.
 
 
 § 4º

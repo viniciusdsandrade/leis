@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 2 413, de 12 de de 1901 Cutubro Altera a Lei nº 1.369, de ! de Dezembro de 1955 e da outras providen cias.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica revertida em favor da viúva D. Elvira Gomes Bar bosa, a pensão de C$ 300,00 (trezentos cruzeiros), concedida a seus filhos Ademar, Maria do Carmo e Lauro, visto ter os mesmos atingido a maioridade.
 

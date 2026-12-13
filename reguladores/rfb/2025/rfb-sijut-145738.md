@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145738
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145738/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145738"
-sha256_texto: "2886ffde36a530af517ec20d6cf3ccbfccc99f844660e64342cde4d19b08121a"
+sha256_texto: "09b17d42b8c5c522beaef99d3a729f58821efd006ffd5cb9cacc6e1b50e2704a"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4041, de 18 de agosto de 2025
@@ -107,7 +107,7 @@ prestação do serviço, integre o processo de produção, seja”: b.1) “pela
 
 a) somente podem ser considerados insumos itens aplicados no processo de produção de bens destinados à venda ou de prestação de serviços a terceiros, excluindo-se do conceito itens utilizados nas demais áreas de atuação da pessoa jurídica, como administrativa, jurídica, contábil etc., bem como itens relacionados à atividade de revenda de bens; [...]
 
-c) o processo de produção de bens encerra-se, em geral, com a finalização das etapas produtivas do bem e o processo de prestação de serviços geralmente se encerra com a finalização da prestação ao cliente, excluindo- se do conceito de insumos itens utilizados posteriormente à finalização dos referidos processos, salvo exceções justificadas (como ocorre, por exemplo, com os itens que a legislação específica exige aplicação pela pessoa jurídica para que o bem produzido ou o serviço prestado possam ser comercializados, os quais são considerados insumos ainda que aplicados sobre produto
+c) o processo de produção de bens encerra-se, em geral, com a finalização das etapas produtivas do bem e o processo de prestação de serviços geralmente se encerra com a finalização da prestação ao cliente, excluindo-se do conceito de insumos itens utilizados posteriormente à finalização dos referidos processos, salvo exceções justificadas (como ocorre, por exemplo, com os itens que a legislação específica exige aplicação pela pessoa jurídica para que o bem produzido ou o serviço prestado possam ser comercializados, os quais são considerados insumos ainda que aplicados sobre produto
 
 acabado); [...]
 

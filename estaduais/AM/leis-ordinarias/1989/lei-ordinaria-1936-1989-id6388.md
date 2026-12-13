@@ -19,11 +19,11 @@ LEI Nº 1936 de 20/12/1989
 
 REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos civis e militares. (VETO PARCIAL - Vetado os arts 9º, 11 e 16 desta Lei)
 
-**Art. 1º** - Os vencimentos e salários, os soldos, os proventos, as representações e as gratificações de funções dos servidores públicos civis e militares da Administração Direta do Poder Executivo, do Poder Judiciário, da Assembléia Legislativa, do Tribunal de Contas do Estado e do Tribunal de Contas dos Municípios, ficam reajustados, a partir de 1º de janeiro de 1990, de con-formidade com os valores constantes nos anexos desta Lei.
+**Art. 1º** - Os vencimentos e salários, os soldos, os proventos, as representações e as gratificações de funções dos servidores públicos civis e militares da Administração Direta do Poder Executivo, do Poder Judiciário, da Assembléia Legislativa, do Tribunal de Contas do Estado e do Tribunal de Contas dos Municípios, ficam reajustados, a partir de 1º de janeiro de 1990, de conformidade com os valores constantes nos anexos desta Lei.
 
 I - Os vencimentos e as gratificações de representação permanente dos Desembargadores e dos demais membros da Magistratura, do Ministério Público, dos Procuradores da Assembléia Legislativa, dos Conselheiros, Procuradores e Procuradores Adjuntos, Auditores, Auditores-Adjuntos e Auditores Assistentes do Tribunal de Contas do Estado, dos Procuradores do Estado, e dos Conselheiros, Procuradores, Procuradores-Adjuntos, Auditores, Auditores-Adjuntos e Auditores Assistentes do Tribunal de Contas dos Municípios são fixados na anexa Tabela I;
 
-II - Os vencimentos e gratificações de represen-tação dos cargos de alta direção do Poder Executivo, são os constantes da anexa Tabela II;
+II - Os vencimentos e gratificações de representação dos cargos de alta direção do Poder Executivo, são os constantes da anexa Tabela II;
 
 III - Os vencimentos e as gratificações de representação dos cargos de Secretário Geral do Tribunal de Justiça do Tribunal de Contas do Estado e do Tribunal de Contas dos Municípios, de Secretário do Tribunal de Justiça, de Secretário e Sub-Secretárlo da Vara especializada de Menores, de Secretário e Sub-Secretárlo da Corregedoria Geral de Justiça, são os estabelecidos na anexa Tabela III;
 

@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 7.856, de 28 de dezembro de 2016
 
-EMBED Word.Picture.8
-
 ESTADO DE ALAGOAS
 
 GABINETE DO GOVERNADOR

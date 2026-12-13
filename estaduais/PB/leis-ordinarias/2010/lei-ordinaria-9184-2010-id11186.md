@@ -39,7 +39,7 @@ IV - a utilização sustentável dos recursos hídricos superficiais e subterrâ
 
 **Art. 3°** O Projeto de Proteção às Matas Ciliares no Estado da Paraíba dentre outras ações atuará na distribuição:
 
-I - de mudas da fl ora nativa para reflorestamento das áreas de preservação permanente às margens de mananciais; TI - ele instrumentos para construção de barreiras físicas de proteção das margens do s mananciais; l1I - outras ações pertinentes.
+I - de mudas da flora nativa para reflorestamento das áreas de preservação permanente às margens de mananciais; TI - ele instrumentos para construção de barreiras físicas de proteção das margens do s mananciais; l1I - outras ações pertinentes.
 
 **Art. 4°** Para os fins desla lei ficam consideradas como matas ciliares as áreas definidas como de preservação permanente pelos artigos 1", § 2°, inciso lI, 2° e 3° da Lei Federal nO 4.771, de 15 de setembro de 1965 - Código Florestal.
 

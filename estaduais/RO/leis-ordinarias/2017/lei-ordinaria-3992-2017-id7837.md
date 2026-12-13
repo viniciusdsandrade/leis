@@ -27,13 +27,13 @@ Assembleia Legislativa de Rondônia
 
 LEI N° 3.992, DE 13 DE MARÇO DE 2017. Garante matrícula para o aluno portador de mobilidade reduzida permanente em escola estadual mais próxima a de sua residência. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica assegurada ao aluno portador de mobilidade reduzida permanente ma- trícula em escola estadual mais próxima a de sua residência.
+**Art. 1°.** Fica assegurada ao aluno portador de mobilidade reduzida permanente matrícula em escola estadual mais próxima a de sua residência.
 
 **§ 1º.** Para ser garantido o direito mencionado no caput deste artigo, o aluno, no ato de solicitação da matrícula, deverá comprovar a proximidade entre sua residência e a unidade escolar pública.
 
 **§ 2º.** A unidade escolar pública poderá exigir, no ato de solicitação da matrícula, atestado médico a fim de comprovar a mobilidade reduzida permanente.
 
-**§ 3º.** Para os efeitos desta Lei considera-se mobilidade reduzida permanente a dis- crição contida no inciso IX do art. 3° da Lei Federal n° 13.146, de 6 de julho de 2015.
+**§ 3º.** Para os efeitos desta Lei considera-se mobilidade reduzida permanente a discrição contida no inciso IX do art. 3° da Lei Federal n° 13.146, de 6 de julho de 2015.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação.
 

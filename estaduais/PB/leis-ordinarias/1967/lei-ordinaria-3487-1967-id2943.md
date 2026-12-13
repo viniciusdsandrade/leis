@@ -21,9 +21,9 @@ LEI N.° 3.487 de 19 67 Reconhece de utilidade pública a "Socie dade Mantenedor
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a "So- ciedade Mantenedora da Faculdade de Medicina de Campina Grande".
+**Art. 19** - Fica reconhecida de utilidade pública a "Sociedade Mantenedora da Faculdade de Medicina de Campina Grande".
 
-Art.20-Revogadas as disposições em contrário, esta lei entra- ra em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 21 de agôsto de 1967; 790 da Proclamação da República.
+Art.20-Revogadas as disposições em contrário, esta lei entrara em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 21 de agôsto de 1967; 790 da Proclamação da República.
 
 O D. OFICIAL PUBLICADO DESTA DATA
 

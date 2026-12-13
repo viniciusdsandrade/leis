@@ -19,7 +19,7 @@ eerlilico, para os devidos fins, que esta
 
 LEI foi pUblicada no De,!?"
 
-N•••a Da·· Z ( n<·2+!f! CXOlc ~ r 0\ Gerência Executiva de Registro d"ti'Atô~~a­ Leglalaçlo d. Casa Civil do Governador
+N•••a Da·· Z ( n<·2+!f! CXOlc ~ r 0\ Gerência Executiva de Registro d"ti'Atô~~a- Leglalaçlo d. Casa Civil do Governador
 
 ESTADO DA PARAÍBA
 

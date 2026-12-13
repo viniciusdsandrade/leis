@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "104"
 data: 2008-05-28
-ementa: "ALTERA A LEI N° 3.716, DE 12 DE DEZEMBRO DE 1979 &#8211; LEI DE ORGANIZAÇÃO JUDICIÁRIA DO ESTADO DO PIAUÍ E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "ALTERA A LEI N° 3.716, DE 12 DE DEZEMBRO DE 1979 – LEI DE ORGANIZAÇÃO JUDICIÁRIA DO ESTADO DO PIAUÍ E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/139"

@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N.92.351, de 23 de nabombro de 1951. Autoriza concedeno de pensão
 
-O Governador do Estado da Paraíba: Pago saber que o Poder Legiolativo decreta e eu sancio- no 2 00 02100 I01: Art. le - Fica o Poder dzecativo autorizado a conceder uma pencão de 041.000,00 (hua mil croreiros) meneais, eu favor de Iiz Joageio de Gilva, ex-carporto da Polícia militar do Es- Sado.
+O Governador do Estado da Paraíba: Pago saber que o Poder Legiolativo decreta e eu sanciono 2 00 02100 I01: Art. le - Fica o Poder dzecativo autorizado a conceder uma pencão de 041.000,00 (hua mil croreiros) meneais, eu favor de Iiz Joageio de Gilva, ex-carporto da Polícia militar do Es- Sado.
 
 **Art. 29** - Para atondar às dospeens decorre des da pre- ponte 191, Sica o Chefe do Govêrno i enlmente autorizado abrir o crédito eu ocial da importância de até 1€12.000,00(doze hil cruneiros).
 

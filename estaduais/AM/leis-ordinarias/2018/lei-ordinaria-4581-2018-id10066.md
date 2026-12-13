@@ -121,7 +121,7 @@ XIII - apoio ao fortalecimento das organizações da sociedade civil, redes inst
 
 XIV - reconhecimento dos agricultores de base ecológica e orgânica como prestadores de serviços ambientais e implantação de mecanismos de compensação socioeconômica que considerem as dimensões sociais e ambientais;
 
-XV - garantia de que as políticas de desenvolvimento produtivo estejam em consonância com as necessidades sociais, ambientais e aptidões agrícolas de cada região do Estado, recorrendo- se a diagnósticos regionais que revelem a sociobiodiversidade existente, bem como suas demandas e potencialidades regionais;
+XV - garantia de que as políticas de desenvolvimento produtivo estejam em consonância com as necessidades sociais, ambientais e aptidões agrícolas de cada região do Estado, recorrendo-se a diagnósticos regionais que revelem a sociobiodiversidade existente, bem como suas demandas e potencialidades regionais;
 
 XVI - integração, de forma estruturante, das ações de agroecologia e produção orgânica com políticas de inclusão e justiça social, de soberania alimentar e de superação da pobreza;
 

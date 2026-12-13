@@ -19,7 +19,7 @@ ASSEMBLÉIA LEGISLATIVA CASA DE EPITÁCiO PESSOA
 
 VECRETO LEGISLATIVO NQ 58 195
 
-Reajuòta a& fiemmenacoeò do Go- veAnadon. e do VAJiQ.-GoveA.nadofi­ do Eòtado .
+Reajuòta a& fiemmenacoeò do Go- veAnadon. e do VAJiQ.-GoveA.nadofi- do Eòtado .
 
 A ASSEMBLÊA LEGISLATIVA DECRETA:
 

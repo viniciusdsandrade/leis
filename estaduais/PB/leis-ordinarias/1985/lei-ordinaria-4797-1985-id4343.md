@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA , de 13 de
 
-LEI N.° 4.797 de 19 85 DEZEMBRO Dispõe sobre o Adicional por Tem- po de Serviço devido aos Procuradores Ju dã rídicos da Assembléia Legislativa e outras providências.
+LEI N.° 4.797 de 19 85 DEZEMBRO Dispõe sobre o Adicional por Tempo de Serviço devido aos Procuradores Ju dã rídicos da Assembléia Legislativa e outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Adicional por Tempo de Serviço devido aos Procuradores Jurídicos da Assembléia Legislativa será pago automaticamen- te, pelos sete (7) quinqüênios em que se desdobra, à razão de 5% (cinco por cento) pelo primeiro; 10% (dez por cento) pelo segundo; 15% (quinze por cento) pelo terceiro; 20% (vinte por cento) pelo quarto; 25% (vinte e cinco por cento) pelo quinto; 30% (trinta por cento) pelo sexto; e 35% (trinta e cinco por cento) pelo sétimo, incidentes sobre o vencimento mais o adicional de representação, não se admitindo a computação de qualquer\_ deles na base-de-cálculo dos subseqüentes na forma da Legislação Comple - mentar em vigor.
+**Art. 19** - O Adicional por Tempo de Serviço devido aos Procuradores Jurídicos da Assembléia Legislativa será pago automaticamente, pelos sete (7) quinqüênios em que se desdobra, à razão de 5% (cinco por cento) pelo primeiro; 10% (dez por cento) pelo segundo; 15% (quinze por cento) pelo terceiro; 20% (vinte por cento) pelo quarto; 25% (vinte e cinco por cento) pelo quinto; 30% (trinta por cento) pelo sexto; e 35% (trinta e cinco por cento) pelo sétimo, incidentes sobre o vencimento mais o adicional de representação, não se admitindo a computação de qualquer\_ deles na base-de-cálculo dos subseqüentes na forma da Legislação Comple - mentar em vigor.
 
 Parágrafo Único - A categoria de funcionários de que trata o "caput" deste artigo não se aplicam as disposições do "capu% &"$ do artigo 161, do Estatuto dos Funcionários Públicos Civis do Estado da Pa - raiba.
 

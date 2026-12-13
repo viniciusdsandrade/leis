@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.289 , de 13 de de 1965 abril Autoriza o Govêrno do Es tado a classificar no Serviço de Saúde da Polícia Militar do Estado, Oficiai s combatentes, possuidores de Cursos Médico, Odontologia, Farmácia ou Ve- terinario.
+LEI N.° 3.289 , de 13 de de 1965 abril Autoriza o Govêrno do Es tado a classificar no Serviço de Saúde da Polícia Militar do Estado, Oficiai s combatentes, possuidores de Cursos Médico, Odontologia, Farmácia ou Veterinario.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a classifi - car no Serviço de Saúde da Polícia Militar do Estado, mediante requerimento do interessado, devidamente instruído, o Oficial combatente da mencionada Corpo- ração, que tenha concluido cursos superiores de Medicina, Odontologia, Farmá cia ou Veterinária.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a classifi - car no Serviço de Saúde da Polícia Militar do Estado, mediante requerimento do interessado, devidamente instruído, o Oficial combatente da mencionada Corporação, que tenha concluido cursos superiores de Medicina, Odontologia, Farmá cia ou Veterinária.
 
 **Art. 2º** - Ficam os Oficiais constantes do artigo anterior , isentos das exigências do art. 132, § 2º, do Decreto-Lei n° 706, de 4 de agôsto de 1945, que exige ao Médico Civil, um concurso, para o ingresso no Quadro de Oficiais Médicos da referida Corporação.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abril de 1965; ano 77° da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abril de 1965; ano 77° da Proclamação da República.
 
 PUBLICAD

@@ -123,7 +123,7 @@ V - avaliação de títulos.
 
 **§ 7º** Serão reservadas no edital de convocação do concurso o percentual mínimo de 10 e máximo de 20 por cento das vagas a serem providas para destinação a pessoas com deficiência. (NR)
 
-**Art. 45.** Aos aprovados no concurso deverá ser ministrado curso oficial de preparação à Carreira, objetivando o treinamento específico para o desempenho das funções técnico- jurídicas e noções de outras disciplinas necessárias à consecução dos princípios institucionais da Defensoria Pública. (NR)
+**Art. 45.** Aos aprovados no concurso deverá ser ministrado curso oficial de preparação à Carreira, objetivando o treinamento específico para o desempenho das funções técnico-jurídicas e noções de outras disciplinas necessárias à consecução dos princípios institucionais da Defensoria Pública. (NR)
 
 **Art. 46.** Os cargos de Defensor Público serão providos em caráter efetivo para o cargo inicial da carreira, por nomeação do Defensor Público-Geral do Estado, respeitada a ordem de classificação no concurso e o número de vagas existentes. (NR)
 

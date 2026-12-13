@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 467 , de 26 de setembro de 19 91
 
-Dá nova redação aos artigos 30, 37,39, 40, 50, 54, 64, 68, 73, 76, 81, 89 e 92, do Código de Organização Judiciá- ria, e acrescenta incisos.
+Dá nova redação aos artigos 30, 37,39, 40, 50, 54, 64, 68, 73, 76, 81, 89 e 92, do Código de Organização Judiciária, e acrescenta incisos.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,7 @@ CAE/nvs
 
 -2-
 
-a) proce ssar e julgar os pedido s de adoção formu la- dos por brasi leiro ou estran geiro reside ntes ou domic iliado s no Brasi l;
+a) proce ssar e julgar os pedido s de adoção formu lados por brasi leiro ou estran geiro reside ntes ou domic iliado s no Brasi l;
 
 b) conhe cer de repres entaçõ es promo vidas pelo Mini~ tério Públic o para apuraç ão de ato infrac ional , atribu ído a ado- lescen te, aplica ndo as medid as cabív eis;
 
@@ -51,7 +51,7 @@ c) conhe cer de ações cíveis fundad as em intere sses indiv iduais , difuso s
 
 d) conhe cer de ações decor rentes de irregu larida des em entida des de atendi mento , aplica ndo as medid as cabív eis;
 
-e) conhe cer de casos encam inhado s pelo Conse lho Tu- telar, aplica ndo as medid as cabív eis;
+e) conhe cer de casos encam inhado s pelo Conse lho Tutelar, aplica ndo as medid as cabív eis;
 
 f) quando se tratar de crianç a ou adole scente , al- cançad as pelas hipóte ses do art. 98 da Lei n9 8.069 /90, conhe cer de:
 
@@ -69,7 +69,7 @@ E ainda:
 
 - design ar curado r espec ial em casos de apres enta- çao de queixa s ou repres entaçã o, ou de outros proced imento s judi ciais ou extra judic iais em que haja intere sses de crianç as ou adole scente s;
 
-- determ inar o cancel ament o, a retifi cação e o su- prime nto dos regist ros de nascim ento e óbito ;
+- determ inar o cancel ament o, a retificação e o suprime nto dos regist ros de nascim ento e óbito ;
 
 g) discip linar, atravé .s de porta ria, ou autor izar media nte alvará a entrad a e perma nência de crianç a ou adolesce~ te, desaco mpanh ado dos pais ou respon sáveis em: ~
 
@@ -85,7 +85,7 @@ h) discip linar, na forma hábil , a partic ipaçã o de crianç a e adole scent
 
 espetá culo públic o e ensaio s; certam es de beleza ;
 
-i) conce der autori zação para o trabal ho de adole s- cente , de idade super ior a 14 anos, exerci do nas ruas, praças e outros lograd ouros , e ainda , presta do, de qualq uer modo, em tea- tro de revis ta, cinem as, boate s, cassin os e estabe lecim entos ana logos e também em empre sas circen ses, desde que satisf eitos os pressu posto s a que se refere m o parág rafo 29, do art. 405 e os itens I e II, do art. 406, da C.L.T . - Conso lidaçã o das Leis do Traba lho;
+i) conce der autori zação para o trabal ho de adole s- cente , de idade super ior a 14 anos, exerci do nas ruas, praças e outros lograd ouros , e ainda , presta do, de qualq uer modo, em teatro de revis ta, cinem as, boate s, cassin os e estabe lecim entos ana logos e também em empre sas circen ses, desde que satisf eitos os pressu posto s a que se refere m o parág rafo 29, do art. 405 e os itens I e II, do art. 406, da C.L.T . - Conso lidaçã o das Leis do Traba lho;
 
 j) requi sitar, atravé s do Presid ente do Tribu nal, funcio nários públic os para os serviç os admin istrati vos do Juiza - do da Infãn cia e da Juven tude;
 
@@ -105,75 +105,75 @@ a) ............ ............ ............ ............
 
 b) ............ ............ ............ ............
 
-c) os da privatividad e da vara da Infância e da Ju- ventude.
+c) os da privatividad e da vara da Infância e da Juventude.
 
 **Art. 59** - O caput do art. 50 passa a ter a seguinte redação:
 
-**Art. 50** - Ao Juiz da 2~ Vara Cível compete privati- vamente, como Juiz de Registros Públicos, ressalvada a competên- cia do Juiz da Infância e da Juventude.
+**Art. 50** - Ao Juiz da 2~ Vara Cível compete privativamente, como Juiz de Registros Públicos, ressalvada a competência do Juiz da Infância e da Juventude.
 
 **Art. 69** - O caput do art. 54 passa a ter a seguinte redação:
 
-**Art. 54** - Ao Juiz da Infância e da Juventude compe- te as mesmas atribuições do inciso II, do art. 37.
+**Art. 54** - Ao Juiz da Infância e da Juventude compete as mesmas atribuições do inciso II, do art. 37.
 
-**Art. 79** - O inciso I, do art. 63 passa a ter a se- guinte redação:
+**Art. 79** - O inciso I, do art. 63 passa a ter a seguinte redação:
 
 **Art. 63** - ..... - ......•...... .••......... .••.......
 
-I - Como Juiz de ausentes e interditos, as atribui- ções definidas no art. 36, incisos II e III, e como Juiz da In- fância e da Juventude, as atribuições definidas no inciso II, do
+I - Como Juiz de ausentes e interditos, as atribuições definidas no art. 36, incisos II e III, e como Juiz da Infância e da Juventude, as atribuições definidas no inciso II, do
 
 art. 37.
 
-**Art. 89** - O inciso I, do art. 68 passa a ter a se- guinte redação:
+**Art. 89** - O inciso I, do art. 68 passa a ter a seguinte redação:
 
 Art . 6 8 - ........................................ .
 
-I - Como Juiz de ausentes e interditos, as atribui- ções definidas no art. 36, incisos II e III, e como Juiz da In- fância e da Juventude, as atribuições definidas no inciso II, do
+I - Como Juiz de ausentes e interditos, as atribuições definidas no art. 36, incisos II e III, e como Juiz da Infância e da Juventude, as atribuições definidas no inciso II, do
 
 art. 37.
 
-**Art. 99** - O inciso I, do art. 73 passa a ter a se- guinte redação:
+**Art. 99** - O inciso I, do art. 73 passa a ter a seguinte redação:
 
 **Art. 73** - ............ ............ ............ ... ~
 
 -5-
 
-I - Corno Juiz de ausentes e interditos, as atribui- ções definidas no art. 36, incisos II e III, e corno Juiz da In- fância e da Juventude, as atribuições definidas no inciso II, do
+I - Corno Juiz de ausentes e interditos, as atribuições definidas no art. 36, incisos II e III, e corno Juiz da Infância e da Juventude, as atribuições definidas no inciso II, do
 
 art. 37.
 
-**Art. 10** - O inciso I, do art. 76, passa a ter a se- guinte redação:
+**Art. 10** - O inciso I, do art. 76, passa a ter a seguinte redação:
 
 Art . 7 6 - •............ .....•..•..• .••......... ....
 
-I - Corno Juiz de ausentes e interditos, as atribui- ções definidas no art. 36, incisos II e III, e corno Juiz da In- fância e da Juventude, as atribuições definidas no inciso II, do
+I - Corno Juiz de ausentes e interditos, as atribuições definidas no art. 36, incisos II e III, e corno Juiz da Infância e da Juventude, as atribuições definidas no inciso II, do
 
 art. 37.
 
-**Art. 11** - o inciso I, do art. 81 passa a ter .a se- guinte redação:
+**Art. 11** - o inciso I, do art. 81 passa a ter .a seguinte redação:
 
 Art . 81 - ........................................ .
 
-I - Corno Juiz de ausentes e interditos, as atribui- ções definidas no art. 36, incisos II e III, e corno Juiz da In- fância e da Juventude, as atribuições definidas no inciso II, do
+I - Corno Juiz de ausentes e interditos, as atribuições definidas no art. 36, incisos II e III, e corno Juiz da Infância e da Juventude, as atribuições definidas no inciso II, do
 
 art. 37.
 
-**Art. 12** - O inciso II, do art. 89 passa a ter a se- guinte redação:
+**Art. 12** - O inciso II, do art. 89 passa a ter a seguinte redação:
 
 **Art. 89** - ........................................ · •
 
 I . . . . . . .. . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . .
 
-II - Corno Juiz de ausentes e interditos, as atribui- ções definidas no art. 36, incisos II e III, e corno Juiz da In- fância e da Juventude, as atribuições definidas no inciso II, do
+II - Corno Juiz de ausentes e interditos, as atribuições definidas no art. 36, incisos II e III, e corno Juiz da Infância e da Juventude, as atribuições definidas no inciso II, do
 
 art. 37.
 
-**Art. 13** - O inciso I, do art. 92, passa a ter a se- guinte redação:
+**Art. 13** - O inciso I, do art. 92, passa a ter a seguinte redação:
 
 ArC, 92 - ........................ " ........ • ... -~
 
 -6-
 
-I - Como Juiz de ausentes e interdit os, as atribui - çoes definida s no art. 36, incisos II e III, e como Juiz da In- fância e da Juventud e, as atribuiç ões definida s no inciso II, do
+I - Como Juiz de ausentes e interdit os, as atribui - çoes definida s no art. 36, incisos II e III, e como Juiz da Infância e da Juventud e, as atribuiç ões definida s no inciso II, do
 
 art. 37.
 

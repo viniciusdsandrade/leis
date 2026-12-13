@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1953•
 
-LEI N. 917, de 20 de agosto Abre o crédito especial de amento do para atender da pe- subvençao criada pe- la lei n° 614, de 17 de novem - bro de 1951.
+LEI N. 917, de 20 de agosto Abre o crédito especial de amento do para atender da pe- subvençao criada pela lei n° 614, de 17 de novem - bro de 1951.
 
 O Governador do Estado da Paralba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

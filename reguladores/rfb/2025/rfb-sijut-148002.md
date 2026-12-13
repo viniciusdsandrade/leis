@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148002
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148002/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148002"
-sha256_texto: "fe864d76368760016c3d89cfcd2766605be976352826c72f63a23233c0b700a2"
+sha256_texto: "95f408569e17befb59cd289547fc2714c65bcb0f35bfda2c4a00a352a6a0143e"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 241, de 26 de novembro de 2025
@@ -159,7 +159,7 @@ e o art. 6º, inciso II, da Lei nº 9.532, de 1997, é necessário analisar o co
 
 Excelentíssimo Senhor Presidente da República,
 
-As políticas culturais atravessam, presentemente, um importante momento de reorientação, ao inserirem-se num marco institucional transformado, graças ao processo de definição do novo perfil do Estado brasileiro. A modernização sócio- econômica e institucional que caracteriza a intensa fase de transformação que estamos vivendo afeta, de forma profunda, as relações entre as esferas pública e privada, e requer do Estado novos instrumentos e formas de atuação.
+As políticas culturais atravessam, presentemente, um importante momento de reorientação, ao inserirem-se num marco institucional transformado, graças ao processo de definição do novo perfil do Estado brasileiro. A modernização sócio-econômica e institucional que caracteriza a intensa fase de transformação que estamos vivendo afeta, de forma profunda, as relações entre as esferas pública e privada, e requer do Estado novos instrumentos e formas de atuação.
 
 2. Em consonância com esse processo, a um novo estilo de política cultural passaram a corresponder novas formas de incentivo, com base em instrumentos normativos renovados. Uma legislação moderna, e uma ampla informação da sociedade sobre as possibilidades de participação que ela contempla são condições
 

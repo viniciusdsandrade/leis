@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 15 - cioro a seguinte Lei:
 
-**Art. 1º** - E o Poder Executivo autorizado a criar no Estado, escolas de Ensino Tecnico Profissional, ficando o seu fun- cionamento e regulamentação afetos à Divisão de Educação Técnico - -Profissional do Departamento de Educaçao.
+**Art. 1º** - E o Poder Executivo autorizado a criar no Estado, escolas de Ensino Tecnico Profissional, ficando o seu funcionamento e regulamentação afetos à Divisão de Educação Técnico - -Profissional do Departamento de Educaçao.
 
 **Art. 2º** - As escolas do sexo masculino compreenderao as seguintes secções:
 
@@ -39,7 +39,7 @@ b) Corte e Confecções
 
 c) Puericultura
 
-**Art. 49** - Fica o Govêrno do Estado autorizado a a- brir o crédito especial necessário, com vigência de três exercíci- os, para ocorrer as despesas com a construçao de edifícios adequa - dos e instalações, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de janeiro de 1952; 64ª da Proclamação da República. JOSÉ AMERICO Luís Rodrigues de Souza
+**Art. 49** - Fica o Govêrno do Estado autorizado a abrir o crédito especial necessário, com vigência de três exercícios, para ocorrer as despesas com a construçao de edifícios adequa - dos e instalações, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de janeiro de 1952; 64ª da Proclamação da República. JOSÉ AMERICO Luís Rodrigues de Souza
 
 99 09 59 19 19 19 01 11 19 99 91 99 89 80
 
@@ -47,12 +47,12 @@ LEI N° 718, de 4 de janeiro de 1952
 
 - 16 - Autoriza o Govêrno do Estado a pro ceder estudos, a adquirir máquinas e puxi - liar particulares na construçao de viveiros de peixe.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte IEI:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte IEI:
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a fa - zer os necessários estudos e a abrir crédito especial de três mi - 1hões de cruzeiros (0$ 3.000.000,00), que terá a vigência no exercí cio de 1952, para a aquisição de máquinas e financiamento da cons - trução de viveiros de peixes, na zona de mangues do litoral dêste E tado.
 
 **Art. 2º** - Conseguida a cooperação do Governo Federal, com o empréstimo de máquinas apropriadas ao serviço, poderá ser a - plicado todo o crédito no financiamento direto ou por intermédio de cooperativas.
 
-**Art. 3º** - 0 Poder Executivo regulamentara os benefí- cios da presente lei, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes moa, 4 de janeiro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO José Fernandes de Lima
+**Art. 3º** - 0 Poder Executivo regulamentara os benefícios da presente lei, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes moa, 4 de janeiro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO José Fernandes de Lima
 
 LEI Nº 719, de 4 de janeiro de 1952 Concede auxílio a Tabajara Esperanto Klubo.

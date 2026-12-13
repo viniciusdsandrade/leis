@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13184"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13184/13184_texto_integral.pdf"
 sha256_fonte: "40dd24d1bb02a24acd942489e73082b8273ca258cd758cc9a8b519fbc5f4b1bc"
-sha256_texto: "5544e4980bd7981625baa4917140289ebda4c152406aac272eea922cdbf5e5c8"
+sha256_texto: "b96be7221e68762104a892705a8e16fe340790c4396282f53886a37c5fe44209"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DISPÕE SOBRE A PRORROGAÇÃO DO PRAZO PARA A REFORMA DA RÉPLICA DA CARAVELA AN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Fica prorrogado até 30 de abril de 1.992 o prazo expresso no artigo 9° da Lei n° 6.295, de 17 de outubro de 1.990, que autoriza o Poder Executivo a celebrar convênio com a Companhia Paulista de Força e Luz (CPFL) para reforma da réplica da Caravela Anunciação, ancorada na Lagoa do Taquaral, Município de Campinas, e dá outras providências.
+**Artigo 1°** - Fica prorrogado até 30 de abril de 1.992 o prazo expresso no artigo 9° da Lei n° 6.295, de 17 de outubro de 1.990, que autoriza o Poder Executivo a celebrar convênio com a Companhia Paulista de Força e Luz (CPFL) para reforma da réplica da Caravela Anunciação, ancorada na Lagoa do Taquaral, Município de Campinas, e dá outras providências.
 
-**Artigo 2°** ­ Ficam mantidas todas as demais disposições contidas na supra citada lei.
+**Artigo 2°** - Ficam mantidas todas as demais disposições contidas na supra citada lei.
 
-**Artigo 3°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 21 de Dezembro de 1.990
 

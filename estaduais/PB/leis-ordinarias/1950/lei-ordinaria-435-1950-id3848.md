@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA de 19 50.
 
 LEI N. 435 de 14 de fevereiro Reconhece de utilidade publica a Sociedade Beneficente Padre Rolim.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica reconhecida de utilidade pública, para todos os efeitos legais, a Sociedade Beneficen te Padre Rolim, da Cidade de Cajazeiras.
 

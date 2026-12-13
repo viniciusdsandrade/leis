@@ -20,7 +20,7 @@ CARTA-CIRCULAR N° 654 Aos Estabelecimentos Bancários Tendo em vista o lançame
 
 a) tanto as cédulas da linha em implantação (MNI 4-2-6) quanto as da linha em extinção (MNI 4-2-5) serão agrupadas em maços de 100 (cem) unidades de mesma denominação, devendo estas últimas ficar dispostas na posição normal de leitura;
 
-b) as cédulas consideradas como não utilizáveis deverão ser agrupadas separada- mente daquelas que ainda se apresentem em bom estado;
+b) as cédulas consideradas como não utilizáveis deverão ser agrupadas separadamente daquelas que ainda se apresentem em bom estado;
 
 c) nos maços formados por cédulas de uma determinada linha não poderão ser incluídos exemplares de outra linha, quaisquer que sejam suas condições de apresentação;
 

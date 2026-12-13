@@ -54,7 +54,7 @@ II - na Referência cujo valor seja igual ou imediatamente superior à parcela m
 
 **§ 1º** - Não serão consideradas, para efeito da aplicação do inciso II, deste artigo, eventuais diferenças das gratificações ali referidas relativas a meses anteriores.
 
-**§ 2º** - Os efeitos financeiros decorrentes do disposto neste artigo retroagirão a 1º de janeiro de 2002, promovendo-se o crédito das diferenças por-ventura apuradas.
+**§ 2º** - Os efeitos financeiros decorrentes do disposto neste artigo retroagirão a 1º de janeiro de 2002, promovendo-se o crédito das diferenças porventura apuradas.
 
 **Art. 5º** - Para efeito de atribuição da gratificação correspondente à carga de 40 (quarenta) horas semanais, observar-se-à se o servidor efetivamente esta submetido a esta jornada de trabalho, inclusive pela percepção da Gratificação por Condições Especiais de Trabalho ou pelo Regime de Tempo Integral no percentual correspondente.
 

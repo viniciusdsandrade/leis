@@ -19,12 +19,12 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
 LEI N° 215, DE 19 DE NOVEMBRO DE 1948 Restaura denominação.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei;
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei;
 
 **Art. 18** - À atual vila de Nhandú, do município de Pombal, voltará à sua antiga denominação de Lagôa.
 
 **Art. 28** - A presente Lei entrará em vigor a par tir de 18 de Janeiro de 1949.
 
-**Art. 30** - Revogam-se as disposições em contrá- rio. Paço da Assembléia Legislativa do Estado da Pa- ráíba, em 19 de Novembro de 1948. Hesis Alina bastig PRESIDENTE Jerk, Filherme Frentz 18 SECRETÁRIO Selenizera bavalauli 20 SECRETÁRIO
+**Art. 30** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa- ráíba, em 19 de Novembro de 1948. Hesis Alina bastig PRESIDENTE Jerk, Filherme Frentz 18 SECRETÁRIO Selenizera bavalauli 20 SECRETÁRIO
 
-Publicada no DIÁRIO OFICIAL de 23 de no- vembro corrente• SECRETARIA Da ASSEMBLÉIA, 23-Novembro- 1948. - 1° Secretario
+Publicada no DIÁRIO OFICIAL de 23 de novembro corrente• SECRETARIA Da ASSEMBLÉIA, 23-Novembro- 1948. - 1° Secretario

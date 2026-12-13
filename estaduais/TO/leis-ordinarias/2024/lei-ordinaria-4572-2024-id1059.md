@@ -19,7 +19,7 @@ Concede Título de Cidadão Tocantinense ao Senhor Carlos Humberto Duarte de Lim
 
 O GOVERNADOR DO ESTADO DO TOCANTINS
 
-Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS de- creta e eu sanciono a seguinte Lei:
+Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica concedido o Título de Cidadão Tocantinense ao Senhor Carlos Humberto Duarte de Lima e Silva.
 

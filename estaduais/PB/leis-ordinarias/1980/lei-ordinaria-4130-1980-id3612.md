@@ -21,7 +21,7 @@ LEI N.° 4.130 Cria o Distrito de Renascença, no Município de Sapé, e dá out
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.10** - Fica criado, no Município de Sapé, o Distrito Administrativo e Judiciário denominado Renascen ça, cujos limites são os seguintes: a)-A Leste, começando na Mata de Pacatuba,- descendo pela estrada que corta a Fazenda Pacatuba, a té a barragem do mesmo nome (Açude Pacatuba); b)-Ao Norte, no cruzamento ro Rio Miriri, com a estrada Sapé-Mamanguape, seguindo pela margem direi ta do referido rio, até a Mata da Fazenda Pacatuba; c)-Ao Sul,ldga a estrada Sapé-Mamanguape, - com a estrada Renascença, passando pela propriedade Vi veiros, seguindo a estrada da Uzina Santa Helena até a Barragem do Açude Pacatuba; d)-A Oeste,na ligação da estdada Sapé-Maman guape-Rio Miriri, pela margem até a estrada Renascen- ça •
+**Art.10** - Fica criado, no Município de Sapé, o Distrito Administrativo e Judiciário denominado Renascen ça, cujos limites são os seguintes: a)-A Leste, começando na Mata de Pacatuba,- descendo pela estrada que corta a Fazenda Pacatuba, a té a barragem do mesmo nome (Açude Pacatuba); b)-Ao Norte, no cruzamento ro Rio Miriri, com a estrada Sapé-Mamanguape, seguindo pela margem direi ta do referido rio, até a Mata da Fazenda Pacatuba; c)-Ao Sul,ldga a estrada Sapé-Mamanguape, - com a estrada Renascença, passando pela propriedade Vi veiros, seguindo a estrada da Uzina Santa Helena até a Barragem do Açude Pacatuba; d)-A Oeste,na ligação da estdada Sapé-Maman guape-Rio Miriri, pela margem até a estrada Renascença •
 
 Art.2ª - Fica o Poder Executivo autorizado a criar un Cartório de Registro de Nascimento e Óbi
 

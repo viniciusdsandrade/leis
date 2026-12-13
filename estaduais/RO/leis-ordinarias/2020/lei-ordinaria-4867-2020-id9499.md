@@ -37,9 +37,9 @@ ANEXO ÚNICO
 
 CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte de Código Especificação Despesa Valor Recurso FUNDO DE INVESTIMENTO E APOIO AO PROGRAMA DE DESENVOLVIMENTO DA 1.722.047,00 PECUÁRIA LEITEIRA DO ESTADO - FUNDO PROLEITE PROMOVER A CADEIA PRODUTIVA DO 19.017.20.608.2004.1087 3350 0640 1.722.047,00 AGRONEGÓCIO LEITE TOTAL R$ 1.722.047,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013975245 e o código CRC 8A8B646C.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013975245 e o código CRC 8A8B646C.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=15652502&in… 1/2
 

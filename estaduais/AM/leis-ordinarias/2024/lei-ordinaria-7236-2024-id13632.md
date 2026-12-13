@@ -43,7 +43,7 @@ VII – programação especial nas escolas: atividades pedagógicas que abordem 
 
 VIII – outras atividades pertinentes: eventos e iniciativas que promovam a integração da comunidade cristã, o respeito à diversidade religiosa e a valorização da cultura local sob a perspectiva cristã; e
 
-IX – todas as atividades serão abertas à participação da população em geral, independentemente de sua orientação religiosa, com o objetivo de promover o diálogo inter- religioso e a construção de uma sociedade mais justa e fraterna.
+IX – todas as atividades serão abertas à participação da população em geral, independentemente de sua orientação religiosa, com o objetivo de promover o diálogo inter-religioso e a construção de uma sociedade mais justa e fraterna.
 
 **Art. 3º** Caberá ao Poder Executivo Estadual, por meio dos órgãos competentes, coordenar e promover as atividades referentes à Semana Estadual da Cultura Cristã, em parceria com entidades religiosas, culturais e educacionais.
 

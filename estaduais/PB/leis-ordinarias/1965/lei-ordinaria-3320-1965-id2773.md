@@ -21,7 +21,7 @@ Cria o munic ípio de Brejo dos Santos e dá outras providências.
 
 o GOVERNADOR DO ESTADO DA PARAlelA' Faço seber qUeI o Podsr Legislativo dQcr .. ta e eu uanciono a seguinte Lei :
 
-**Art. 19** - Fica criado o município de Brejo doa San- tos com seda no distrito de igual nome, que será elevado. oate- goria de cidade.
+**Art. 19** - Fica criado o município de Brejo doa Santos com seda no distrito de igual nome, que será elevado. oate- goria de cidade.
 
 **Art. 2** g - As eleiçõ es para Prefeito, Vioe-Prefei to e Vereadores do município ora criado dar-se-ão em data designada pelo Tribunal Reg ional Eleitoral.
 

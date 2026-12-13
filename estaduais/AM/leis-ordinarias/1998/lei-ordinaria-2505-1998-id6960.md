@@ -39,6 +39,6 @@ Art. 1º- Fica o Poder Executivo autorizado a constituir a Agência de Desenvolv
 
 ser estabelecido para o empréstimo, dotações suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.
 
-**Art. 7º** - Revogam- se as disposições em contrário.
+**Art. 7º** - Revogam-se as disposições em contrário.
 
 **Art. 8º** - Esta Lei entra em vigor na data de sua publicação.

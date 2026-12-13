@@ -25,7 +25,7 @@ III - cada representante da sociedade civil terá peso 1 (um).
 
 **Parágrafo único.** Os pesos atribuídos aos votos dos representantes dos municípios são
 
-LEI COMPLEMENTAR Nº 264, DE 27 DE ABRIL DE 2022 calculados com base no quantitativo populacional divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística  IBGE.
+LEI COMPLEMENTAR Nº 264, DE 27 DE ABRIL DE 2022 calculados com base no quantitativo populacional divulgado pela Fundação Instituto Brasileiro de Geografia e Estatística – IBGE.
 
 **Art. 5º** As ações do CODERM devem ser articuladas com Conselho de Desenvolvimento Institui a Região Metropolitana de Parnaíba, cria Territorial Sustentável - CTDS, cujas atribuições são especificadas na Lei Complementar nº 87, de o Conselho de Desenvolvimento da Região 2007. Metropolitana de Parnaíba. Parágrafo único. O CODERM terá 1 (um) Presidente e 1 (uma) Secretaria Executiva, cujas funções e atribuições serão definidas em regimento próprio.
 
@@ -93,7 +93,7 @@ Diário Oficial
 
 DAS DIPOSIÇÕES FINAIS TRANSITÓRIAS DECRETO Nº 20.927, DE 27 DE ABRIL DE 2022
 
-**Art. 10.** O Conselho de Desenvolvimento da Região Metropolitana de Parnaíba definirá a forma de sua gestão administrativa e financeira que estará vinculada às disposições do Conselho de Desenvolvimento Territorial Sustentável  CTDS. Abre Crédito Suplementar no valor
+**Art. 10.** O Conselho de Desenvolvimento da Região Metropolitana de Parnaíba definirá a forma de sua gestão administrativa e financeira que estará vinculada às disposições do Conselho de Desenvolvimento Territorial Sustentável – CTDS. Abre Crédito Suplementar no valor
 
 **Art. 11.** O CODERM poderá constituir Câmaras Temáticas, para as funções públicas de interesse comum, e Câmaras Temáticas Especiais, voltadas a um programa, projeto ou atividade global de R$ 154.811.357,00 em favor específica, como subfunção entre as funções públicas definidas pelo Conselho.
 
@@ -113,7 +113,7 @@ PALÁCIO DE KARNAK, em Teresina (PI), 27 de abril de 2022. Art. 1º Fica aberto,
 
 **Art. 2º** Os recursos necessários para a execução do disposto no artigo 1º
 
-LEI Nº 7.786, DE 27 DE ABRIL DE 2022 decorrerão do Superávit Financeiro apurado no Balanço Patrimonial do Estado do ano de 2021, nas fontes: 114 - Recursos do FNDE, 115 - Valorização do Ensino, 116 Reconhece de Utilidade Pública a Associação dos Moradores do Bairro Piçarreira, no município de Lagoa Alegre - PI.  Operação de crédito Interna e 210 - Recursos de Convênio.
+LEI Nº 7.786, DE 27 DE ABRIL DE 2022 decorrerão do Superávit Financeiro apurado no Balanço Patrimonial do Estado do ano de 2021, nas fontes: 114 - Recursos do FNDE, 115 - Valorização do Ensino, 116 Reconhece de Utilidade Pública a Associação dos Moradores do Bairro Piçarreira, no município de Lagoa Alegre - PI. – Operação de crédito Interna e 210 - Recursos de Convênio.
 
 **Art. 3º** As alterações promovidas no Orçamento Geral do Estado ficam
 

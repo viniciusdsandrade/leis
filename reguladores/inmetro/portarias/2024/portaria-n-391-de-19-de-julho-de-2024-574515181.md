@@ -25,6 +25,6 @@ De acordo com o Regulamento Técnico Metrológico para sistemas de medição din
 
 Considerando os elementos constantes do Processo Inmetro n.º 0052600.004237/2024-80, resolve:
 
-Modificar alíneas, incluir subitem e substituir anexos da Portaria Inmetro/Dimel nº 111, de 16 de junho de 2023, que aprova o modelo SMV 1.0 - CORIOLIS 4in EMS de sistema de medição e abastecimento para ﬂuidos-óleo, marca ODS Metering Systems, de acordo com as condições especificadas, disponível no sítio do Inmetro: http://www.inmetro.gov.br/pam/.
+Modificar alíneas, incluir subitem e substituir anexos da Portaria Inmetro/Dimel nº 111, de 16 de junho de 2023, que aprova o modelo SMV 1.0 - CORIOLIS 4in EMS de sistema de medição e abastecimento para fluidos-óleo, marca ODS Metering Systems, de acordo com as condições especificadas, disponível no sítio do Inmetro: http://www.inmetro.gov.br/pam/.
 
 MARCIO ANDRE OLIVEIRA BRITO

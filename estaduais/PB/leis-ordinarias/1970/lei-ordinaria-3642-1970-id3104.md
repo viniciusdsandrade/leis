@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.642 , de 22 de de 19 70 dezembro Autoriza a abertura de crédi- to especial para fins que menciona.
+LEI N.° 3.642 , de 22 de de 19 70 dezembro Autoriza a abertura de crédito especial para fins que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 12** - É o Poder Executivo autorizado a abrir, à Secretaria das Finanças, crédito especial na importância d e Cr$ 1.100.000,00 (hum milhão e cem mil cruzeiros).
 
-**Art. 22** - O crédito especial de que trata o artigo anterior se destina ao pagamento de atrasados dos servidores da Se cretaria da Assembléia Legislativa do Estado, beneficiados por de- cisão proferida, em grau de recurso extraordinário, em mandado de segurança, pelo Supremo Tribunal Federal.
+**Art. 22** - O crédito especial de que trata o artigo anterior se destina ao pagamento de atrasados dos servidores da Se cretaria da Assembléia Legislativa do Estado, beneficiados por decisão proferida, em grau de recurso extraordinário, em mandado de segurança, pelo Supremo Tribunal Federal.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes de dezembro de 1970; 82ª da Proclamação da República. soa, 22
 
@@ -47,7 +47,7 @@ I - Diretoria Geral
 
 II - Divisão Administrativa
 
-III - Divisão Técnica Parágrafo Unico - O regulamento do DETEIPA, especifi cará a estruturação de cada um dos órgãos indicados neste artigo, e as respectivas atribuições.
+III - Divisão Técnica Parágrafo Unico - O regulamento do DETEIPA, especificará a estruturação de cada um dos órgãos indicados neste artigo, e as respectivas atribuições.
 
 **Art. 3º** - O Quadro de Pessoal do DETELPA é o discri-
 
@@ -59,11 +59,11 @@ I - contratar técnicos pelo regime de legislação tra balhista;
 
 II - colocar à disposição do DETELPA servidores d a administração direta ou indireta do Estado.
 
-**Art. 42** - Por proposta do DETELPA, através da Secre- taria dos Transportes, Comunicações e Obras, o Poder Executivo pode rá constituir emprêsa ou participar de emprêsas existentes, objeti- vando maior eficiência das telecomunicações no Estado. Parágrafo Unico - Terão preferência, para efeito de participação do Estado em seu capital social, as emprêsas de teleco municações de que a União, o Estado ou os Municípios detenham a mai oria do capital com direito a voto.
+**Art. 42** - Por proposta do DETELPA, através da Secretaria dos Transportes, Comunicações e Obras, o Poder Executivo pode rá constituir emprêsa ou participar de emprêsas existentes, objetivando maior eficiência das telecomunicações no Estado. Parágrafo Unico - Terão preferência, para efeito de participação do Estado em seu capital social, as emprêsas de teleco municações de que a União, o Estado ou os Municípios detenham a mai oria do capital com direito a voto.
 
 **Art. 5º** - As despesas decorrentes da execução desta
 
-lei correrão à conta de dotações orçamentárias próprias da Secreta- ria dos Transportes, Comunicações e Obras.
+lei correrão à conta de dotações orçamentárias próprias da Secretaria dos Transportes, Comunicações e Obras.
 
 **Art. 62** - O Poder Executivo regulamentara esta lei dentro de 60 (sessenta) dias, a partir de sua vigência.
 

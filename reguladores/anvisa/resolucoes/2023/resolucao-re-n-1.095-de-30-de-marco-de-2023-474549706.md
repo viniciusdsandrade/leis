@@ -633,7 +633,7 @@ Sistema de Imagem por Ressonância Magnética
 
 GEKA DO BRASIL INDUSTRIA E COMERCIO DE EMBALAGENS LTDA / 20.434.492/0001-30
 
-Ponta misturadora T-Mixer Colibri
+Ponta misturadora T-Mixer Colibri™
 
 25351.234540/2020-98 / 81966280004
 
@@ -771,7 +771,7 @@ Endoscópio Rígido KARL STORZ
 
 LIFE TECHNOLOGIES BRASIL COMERCIO E INDUSTRIA DE PRODUTOS PARA BIOTECNOLOGIA LTDA / 63.067.904/0001-54
 
-TaqPath COVID-19, Flu A/B, RSV Combo kit, 1000 reações
+TaqPath™ COVID-19, Flu A/B, RSV Combo kit, 1000 reações
 
 25351.809051/2022-64 / 10358940122
 
@@ -1115,7 +1115,7 @@ GSI TympStar Pro
 
 3M DO BRASIL LTDA / 45.985.371/0001-08
 
-Elipar DeepCure
+Elipar™ DeepCure
 
 25351.265573/2018-65 / 80284930369
 

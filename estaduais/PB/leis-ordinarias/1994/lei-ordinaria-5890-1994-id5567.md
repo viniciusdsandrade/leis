@@ -41,7 +41,7 @@ Art . 39 - A Instalação do Município dar - se - ã em 19 de janeiro, COlO a p
 
 Art . 49 - Esta Lei entra em vigor na data de sua publicação.
 
-Art . 59 - Revogam- se as disposições em con - t r ário.
+Art . 59 - Revogam-se as disposições em con - t r ário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa , 29 de abril de 1994; 1069 da Proclamação da Repú - blica .
 

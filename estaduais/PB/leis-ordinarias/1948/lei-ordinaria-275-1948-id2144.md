@@ -21,7 +21,7 @@ LEI N° 275, DE 15 DE DEZEMBRO DE 1948 Concede pensão à viúva e de filhos men
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a D. Maria Celestina Le al e aos menores José Anchieta Leal, João Leal Filho, Edith Go mes Leal e Maria de Lourdes Leal, respectivamente, viúva e fi- lhos do oficial de justiça, João Pereira Leal, uma pensão men- sal de quatrocentos cruzeiros ( ($ 400,00 ), nos termos e condi ções do art. 38, §§ 18 e 28 da Lei n° 129, de 23 de Setembro de 1948.
+**Art. 18** - Fica concedida a D. Maria Celestina Le al e aos menores José Anchieta Leal, João Leal Filho, Edith Go mes Leal e Maria de Lourdes Leal, respectivamente, viúva e filhos do oficial de justiça, João Pereira Leal, uma pensão mensal de quatrocentos cruzeiros ( ($ 400,00 ), nos termos e condi ções do art. 38, §§ 18 e 28 da Lei n° 129, de 23 de Setembro de 1948.
 
 **Art. 28** - Do orçamento da despesa deverá constar a verba anual de quatro mil e oitocentos cruzeiros ($4.800,00) para atender ao disposto no artigo anterior.
 

@@ -80,5 +80,3 @@ TOTAL...........................................................................
 **JORGE KALUME**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

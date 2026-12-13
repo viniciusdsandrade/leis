@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-LEI COMPLEMENTAR N° 32 DE 27 DE JUNHO DE 1984 Altera a redação dos arts. 61 e 62 da Lei Complementar n° 26 de 04.12.81 ( Lei Orgânica dos Munici- pios ) e da outras providências.
+LEI COMPLEMENTAR N° 32 DE 27 DE JUNHO DE 1984 Altera a redação dos arts. 61 e 62 da Lei Complementar n° 26 de 04.12.81 ( Lei Orgânica dos Municipios ) e da outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
 **Art. 18** - 0 art. 61 e seus parágrafos e o art. 62 da
 
-Lei Complementar n° 26 de 04 de dezembro de 1981 ( Lei Orgânica dos Muni- cípios ) passam a vigorar com a seguinte redação.
+Lei Complementar n° 26 de 04 de dezembro de 1981 ( Lei Orgânica dos Municípios ) passam a vigorar com a seguinte redação.
 
-**Art. 61** - A remuneração do Prefeito, compreendendo 2/3 (dois terços) de subsidio e 1/3 (hum terço) de verba de representação, será fixada pela Câmara Mu- nicipal, não podendo exceder, no seu total, aos se- guintes percentuais em relação ao que percebem Deputados Estaduais, a qualquer título, excluídas as sessões extraordinárias e a ajuda de custo pre - vista no art. 15 da Constituição do Estado.
+**Art. 61** - A remuneração do Prefeito, compreendendo 2/3 (dois terços) de subsidio e 1/3 (hum terço) de verba de representação, será fixada pela Câmara Municipal, não podendo exceder, no seu total, aos seguintes percentuais em relação ao que percebem Deputados Estaduais, a qualquer título, excluídas as sessões extraordinárias e a ajuda de custo pre - vista no art. 15 da Constituição do Estado.
 
 I - nos Municipios com mais de duzentos mil habitan tes, 100% (cem por cento);
 
@@ -49,12 +49,12 @@ VII - nos Municípios com população inferior a sete mil e quinhentos habitante
 
 **§ 29** - O substituto de Prefeito, quando em exercício, receberá subsídio e verba de representação iguais aos daquele, não fazendo jús a percepção de qualquer outra vantagem paga pelos cofres municipais, res peitada a hipótese do art. 54.
 
-**§ 39** - A atualização da remuneração de que trata este artigo, far-se-á automaticamen te sempre que houver alteração na remune- ração dos Deputados Estaduais.
+**§ 39** - A atualização da remuneração de que trata este artigo, far-se-á automaticamen te sempre que houver alteração na remuneração dos Deputados Estaduais.
 
-**Art. 62** - A remuneração dos Vice-Prefei - tos, compreendendo 2/3 (dois terços) de subsídio e 1/3 (hum terço) de verba de re presentação, corresponderá, no seu total, a 50% (cinquenta por cento) do que perce- ber o Prefeito a qualquer título.
+**Art. 62** - A remuneração dos Vice-Prefei - tos, compreendendo 2/3 (dois terços) de subsídio e 1/3 (hum terço) de verba de re presentação, corresponderá, no seu total, a 50% (cinquenta por cento) do que perceber o Prefeito a qualquer título.
 
 **Art. 29** - Esta Lei entrará em vigor na da ta de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 968 da Proclamação da Re- publica. мени JOSE CARLOS DA STIVA JUNIOR GOVERNADOR EM EXERCÍCIO
+**Art. 30** - Revogam-se as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 968 da Proclamação da Republica. мени JOSE CARLOS DA STIVA JUNIOR GOVERNADOR EM EXERCÍCIO
 
 Luiz Silvio Ramalho Secretário do Interior e Justiça Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral

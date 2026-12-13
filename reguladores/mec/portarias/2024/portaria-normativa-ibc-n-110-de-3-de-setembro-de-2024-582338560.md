@@ -57,7 +57,7 @@ I - carta de intenções em formulário próprio;
 
 II - formulário de credenciamento de docentes;
 
-III - cópia do diploma de Doutorado emitido por programa de Pós- graduação reconhecido pelo Ministério da Educação (MEC);
+III - cópia do diploma de Doutorado emitido por programa de Pós-graduação reconhecido pelo Ministério da Educação (MEC);
 
 IV - curriculum vitæ em formato Lattes/CNPq atualizado.
 
@@ -191,7 +191,7 @@ VIII - representar o programa em eventos científicos;
 
 IX - cumprir com as obrigações referentes à Coleta Capes.
 
-**Parágrafo único.** Além da carga horária mínima de 12 (doze) horas, dedicadas ao Programa, o docente da carreira EBTT, deve cumprir, no mínimo, 4 (quatro) horas- aula nas diversas atividades de ensino ou atendimento, regulamentadas em portaria interna, da Educação precoce e/ou da Educação básica e/ou da Reabilitação, e 8 (oito) horas dedicadas à pesquisa e extensão
+**Parágrafo único.** Além da carga horária mínima de 12 (doze) horas, dedicadas ao Programa, o docente da carreira EBTT, deve cumprir, no mínimo, 4 (quatro) horas-aula nas diversas atividades de ensino ou atendimento, regulamentadas em portaria interna, da Educação precoce e/ou da Educação básica e/ou da Reabilitação, e 8 (oito) horas dedicadas à pesquisa e extensão
 
 **Art. 16** Os docentes colaboradores do MPEDV deverão:
 

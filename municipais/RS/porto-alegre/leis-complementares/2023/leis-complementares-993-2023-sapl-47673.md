@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCL 010-23 \r\n23.0.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47673"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47673/993_-r0627-23-_plcl_010-23_-23.0.000131610-9-proibindo_a_cobranca_do_usu....docx"
 sha256_fonte: "dc825e7adf95f9b4bc473458fcba7ab2ac261a1c30aff2d07747f3cb4e8317fb"
-sha256_texto: "0188c047de613028eb9995feca4dfcc35ff27351beeeb7b09f3c0d97e68fafac"
+sha256_texto: "8191d23f2a67663062c4a466694edd90f288adccf9f115f83ed9fe48928821ab"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 993, de 23 de novembro de 2023
 
-LEI COMPLEMENTAR Nº 993, DE 23 DE NOVEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 993, DE 23 DE NOVEMBRO DE 2023.**
 
-Inclui art. 20-A na Lei Complementar nº 170, de 31 de dezembro de 1987, e alterações posteriores, proibindo a cobrança do usuário por substituição de hidrômetro em caso de furto.
+**Inclui art. 20-A na Lei Complementar nº 170, de 31 de dezembro de 1987, e alterações posteriores, proibindo a cobrança do usuário por substituição de hidrômetro em caso de furto.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído art. 20-A na Lei Complementar nº 170, de 31 de dezembro de 1987, e alterações posteriores, conforme segue:
 
@@ -37,9 +39,13 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 23 de novembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

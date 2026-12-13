@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4436"
 data: 2018-12-17
-ementa: "INSTITUI TAXA DE UTILIZAÇÃO DE PISTA DE TESTE &#8211; TUPT NO ÂMBITO DO DEPARTAMENTO ESTADUAL DE TRÂNSITO &#8211; DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI TAXA DE UTILIZAÇÃO DE PISTA DE TESTE – TUPT NO ÂMBITO DO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 230"
 fonte: "https://sapl.al.ro.leg.br/norma/8759"
@@ -47,9 +47,9 @@ Documento assinado eletronicamente por Daniel Pereira, Governador, em 17/12/2018
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=4669392&infr… 1/2
 
-conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 4070331 e o código CRC D35C54F2.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4070331 e o código CRC D35C54F2.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0010.110918/2018-84 SEI nº 4070331
 

@@ -17,11 +17,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 75/99
 
-Aprova o relatório final da Comissão Parlamentar de In- quérito criada através do Ato P/630/99, de 16 de março de 1999.
+Aprova o relatório final da Comissão Parlamentar de Inquérito criada através do Ato P/630/99, de 16 de março de 1999.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte Resolução.
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução.
 
-**Art. 10** - Fica aprovado o relatório da Comissão Parlamentar de Inquérito destinada a averiguar a atual situação do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON, para que possam surtir os efeitos circuns- tanciados no relatório final, nos termos do art. 34 do Regimento Interno.
+**Art. 10** - Fica aprovado o relatório da Comissão Parlamentar de Inquérito destinada a averiguar a atual situação do Instituto de Previdência dos Servidores Públicos do Estado de Rondônia - IPERON, para que possam surtir os efeitos circunstanciados no relatório final, nos termos do art. 34 do Regimento Interno.
 
 **Art. 2°** - Esta Resolução entra em vigor na data de sua aprovação.
 

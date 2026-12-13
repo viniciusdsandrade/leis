@@ -25,7 +25,7 @@ O Governador do Estado da Paraíbar Faço saber que o Poder Legialativo decreta 
 
 **Parágrafo único** - O cancolamento das dividas en causa será feito ex-ofício ou a requerimento do interesse- de ou da Fazenda Batadual.
 
-**Art. 2º** - Nanham direito de restituigão asaia te aos que pagaran, antes desta lol, os impostos nela referi- dos.
+**Art. 2º** - Nanham direito de restituigão asaia te aos que pagaran, antes desta lol, os impostos nela referidos.
 
 **Art. 30** - Ha isenção compreendida no art. 69 letra C, do lavro IV, do Códiro Fribatário do Batado, fican compreendidos os sítios de éres não excedente de vinte (20)hog taros, embora trabalhados pelo proprietário ou sua famfila, e a ajuda de três (3) assalariados no máximo, desde que o. tario não possua outro inóvol rural.
 

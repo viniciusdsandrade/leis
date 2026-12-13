@@ -285,7 +285,7 @@ IV - ser remunerado quando se tratar de estágio não obrigatório.
 
 **§ 1°** O recesso poderá ser parcelado em até três etapas, a critério do supervisor do estágio.
 
-**§ 2°** Nas hipóteses de desligamento de que trata o artigo 36, o estagiário que receber bolsa- estágio e não houver usufruído do recesso remunerado, proporcional ou integral, durante a vigência do TCE, fará jus ao seu recebimento em pecúnia.
+**§ 2°** Nas hipóteses de desligamento de que trata o artigo 36, o estagiário que receber bolsa-estágio e não houver usufruído do recesso remunerado, proporcional ou integral, durante a vigência do TCE, fará jus ao seu recebimento em pecúnia.
 
 **§ 3°** Será concedido recesso proporcional aos dias de estágio, nos casos de estágio com duração inferior a 6 (seis) meses.
 
@@ -441,7 +441,7 @@ X - proceder à Avaliação de Desempenho e demais relatórios que lhe forem sol
 
 XI - registrar diariamente a frequência em folha de ponto, ou sistema eletrônico de controle de frequência, responsabilizando-se, juntamente com o supervisor, pelo encaminhamento à 1ª Secretaria da Mesa Diretora no prazo estabelecido;
 
-XII - fazer uso do crachá de identificação nas dependências da ALE/RO, responsabilizando- se pela sua devolução ao término do estágio;
+XII - fazer uso do crachá de identificação nas dependências da ALE/RO, responsabilizando-se pela sua devolução ao término do estágio;
 
 XIII - manter atualizada a comprovação de matrícula e frequência regular em Instituição de Ensino, encaminhando ao Programa de Estágio, a cada início de período letivo, a declaração de matricula expedida pela Instituição de Ensino;
 
@@ -549,7 +549,7 @@ II - a matricula em instituição de ensino superior.
 
 **§ 3°** A realização do estágio ficará condicionada à autorização da chefia imediata do servidor, bem como a existência de servidor com formação acadêmica ou experiência profissional na área de conhecimento do curso.
 
-**§ 4°** O servidor poderá realizar o estágio na mesma unidade em que está lotado, observando- se o disposto no caput e o atendimento dos artigos 56, 57 e 58 desta Lei.
+**§ 4°** O servidor poderá realizar o estágio na mesma unidade em que está lotado, observando-se o disposto no caput e o atendimento dos artigos 56, 57 e 58 desta Lei.
 
 #### CAPÍTULO VIII DO AGENTE DE INTEGRAÇÃO https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento_imprimir_web&acao_origem=arvore_visualizar&id_documento=20505055… 14/22
 
@@ -615,7 +615,7 @@ II - interesse e disponibilidade de unidade ou representação da ALE/RO em rece
 
 III - existência de servidor que atenda aos requisitos dispostos no § 3° do artigo 43 desta Lei.
 
-**Art. 56.** O estágio obrigatório será realizado sem a concessão de bolsa-estágio e de auxílio- transporte, sendo indispensável a contratação de seguro contra acidentes pessoais.
+**Art. 56.** O estágio obrigatório será realizado sem a concessão de bolsa-estágio e de auxílio-transporte, sendo indispensável a contratação de seguro contra acidentes pessoais.
 
 **Parágrafo único.** A responsabilidade pela contratação do seguro de que trata o caput deste artigo deverá ser assumida pela Instituição de Ensino.
 

@@ -35,7 +35,7 @@ Lei nº 6.270, de 03 de julho de 2023, ficam reajustadas a partir de 1º de junh
 
 **Art. 5º** As despesas decorrentes da aplicação desta Lei correrão à conta da dotação orçamentária própria do Tribunal de Contas do Estado do Amazonas.
 
-**Art. 6º** Esta Lei entra em vigor na data de sua publicação, observados os efeitos financeiros retroativos dos seus artigos 1º, 2º, 3º e 4º, respeitados os limites orçamentário- financeiros e de responsabilidade fiscal do Tribunal de Contas do Estado do Amazonas.
+**Art. 6º** Esta Lei entra em vigor na data de sua publicação, observados os efeitos financeiros retroativos dos seus artigos 1º, 2º, 3º e 4º, respeitados os limites orçamentário-financeiros e de responsabilidade fiscal do Tribunal de Contas do Estado do Amazonas.
 
 ANEXO I CARGOS POR ESCOLARIDADE, NÍVEL E CLASSE DATA-BASE 2023-2024 Reajuste de 3,93% sobre os valores do Anexo I da Lei n. 6.270/2023 (a partir de 01.06.2024). ESCOLARIDADE NÍVEL SUPERIOR - VENCIMENTO BÁSICO (RS) NÍVEL/ I II III IV V CLASSE A R$ 11.987,36 R$ 12.227,10 R$ 12.471,64 R$ 12.721,07 R$ 12.975,49 B R$ 13.235,01 R$ 13.499,71 R$ 13.769,71 R$ 14.045,10 R$ 14.326,00 C R$ 14.612,52 R$ 14.904,77 R$ 15.202,86 R$ 15.506,92 R$ 15.817,05 D R$ 16.133,40 R$ 16.456,07 R$ 16.785,19 ESPECIAL R$ 18.463,70
 
@@ -65,7 +65,7 @@ CC-2 RS 5.558,79 RS 5.558,79 RS 11.117,58
 
 CC-1 RS 3.335,28 RS 3.335,28 RS 6.670,56
 
-QUADRO II FUNÇÕES GRATIFICADAS POR SIMBOLOGIA DATA-BASE 2023-2024 Reajuste de 3,93% sobre os valores do Anexo III da Lei n. 6.270/2023 (a partir de 01.06.2024). GRATIFICAÇÃO SIMBOLOGIA VALOR GRATIFICAÇÃO TÉCNICO- ESPECIALIZADA GTE RS 6.670,56 GRATIFICAÇÃO DE APOIO ADMINISTRATIVO GAA RS 3.762,32 GRATIFICAÇÃO DE APOIO TÉCNICO 1 GAT RS 6.462,70 1)A Gratificação de Apoio Técnico criada pela Lei 6.635/2023, a contar de 01 de dezembro de 2023.
+QUADRO II FUNÇÕES GRATIFICADAS POR SIMBOLOGIA DATA-BASE 2023-2024 Reajuste de 3,93% sobre os valores do Anexo III da Lei n. 6.270/2023 (a partir de 01.06.2024). GRATIFICAÇÃO SIMBOLOGIA VALOR GRATIFICAÇÃO TÉCNICO-ESPECIALIZADA GTE RS 6.670,56 GRATIFICAÇÃO DE APOIO ADMINISTRATIVO GAA RS 3.762,32 GRATIFICAÇÃO DE APOIO TÉCNICO 1 GAT RS 6.462,70 1)A Gratificação de Apoio Técnico criada pela Lei 6.635/2023, a contar de 01 de dezembro de 2023.
 
 ANEXO IV QUADRO I DATA-BASE 2024-2025 Reajuste de 5,32% sobre os valores do Quadro I do Anexo III da presente Lei (a partir de 01.06.2025). SIMBOLOGIA VENCIMENTO REPRESENTAÇÃO TOTAL
 

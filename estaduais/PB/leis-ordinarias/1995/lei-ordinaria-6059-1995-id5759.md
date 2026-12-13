@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 C.1tado cÍà Paraíba Assembléia Legislativa (;~,ia Je Gpilâcio J-?.~:JJoa Lú nQ 6.059 de. 08 de. junho de. 1995.
 
-Ve.nornúut de. Cônego Joaqr.Wlt de. A64-i.6 FeJIJLe.iJut, o Cont>e.lho Rl!.(J-i.o- nat de. Ed11cai;ão-CREV- da. 6ª ~­ g.iiio. loca.lizado na ci.rJa.de. de. Ptúo4. nu.te. ú.tado •
+Ve.nornúut de. Cônego Joaqr.Wlt de. A64-i.6 FeJIJLe.iJut, o Cont>e.lho Rl!.(J-i.o- nat de. Ed11cai;ão-CREV- da. 6ª ~- g.iiio. loca.lizado na ci.rJa.de. de. Ptúo4. nu.te. ú.tado •
 
 O PRESIVEf.ITE VA ASSEMBLEIA LEGISLATIVA VO ESTAVO VA PARAf- BA, llaz 4abeJt que. IL A64embliút Ll!.(J.U.la.tivlL llpllOVOIL e e.u. ilulcJur.do nD4 P~- 604 3Q e. 1º, da. Cont>.tltuição ú.tadual, p!Wmul.gO IL 4egu.i.n.:te. Le..i:
 

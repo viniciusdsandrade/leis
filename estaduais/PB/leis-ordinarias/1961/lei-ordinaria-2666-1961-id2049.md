@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo, decreta 
 
 **Art. 12** - Fica criado o município de Paulista tendo por séde o povoado do mesmo nome que passará à categor 1a de cidade.
 
-**Parágrafo único** - O município de Paulista é cons- tituido pelos territórios do distrito de igual denominação, com os mesmos limites que a éstes foram estabelecidos pela Lei nº.. 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administrati- va e Judiciária do Estado".
+**Parágrafo único** - O município de Paulista é constituido pelos territórios do distrito de igual denominação, com os mesmos limites que a éstes foram estabelecidos pela Lei nº.. 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
 **Art. 22** - As eleições para Prefeito, Vice-Prefei- to e Vereadores realizar-se-ão em data designada pelo tribu nal Regional Eleitoral, de acôrdo com a legislação em vigor.
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo, decreta 
 
 **§ 29** - Será de sete (7) o número de Vereadores a Câmara Municipal do municipio criado.
 
-**Art. 38** - Fica extinto o Sub-Comissariado de Polí cia do antigo distrito de Paulista e criado em seu lugar o Co - missariado de Polícia de Paulista, ora criado, com os respecti- vos suplentes, na forma da lei vigente.
+**Art. 38** - Fica extinto o Sub-Comissariado de Polí cia do antigo distrito de Paulista e criado em seu lugar o Co - missariado de Polícia de Paulista, ora criado, com os respectivos suplentes, na forma da lei vigente.
 
 n 23/ 12/106!
 

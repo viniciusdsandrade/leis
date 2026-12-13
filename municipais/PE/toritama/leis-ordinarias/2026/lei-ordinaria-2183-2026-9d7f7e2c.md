@@ -486,7 +486,7 @@ Orientar as diversas unidades e coordená-las na elaboração do orçamento da C
 Manter sistema de acompanhamento e controle orçamentário, verificando sua correta execução, bem como a exatidão e regularidade das contas da Câmara Municipal;
 Verificar a validade dos documentos integrantes das prestações de contas;
 Remeter à Prefeitura, na época própria, para fins orçamentários, a proposta parcial de despesas da Câmara Municipal para o exercício seguinte;
-Assinar balanços, balancetes e outros documentos de apuração contábil- financeira, efetuando em conjunto com o Presidente da Câmara Municipal, o pagamento de
+Assinar balanços, balancetes e outros documentos de apuração contábil-financeira, efetuando em conjunto com o Presidente da Câmara Municipal, o pagamento de
 despesas, de acordo com as disponibilidades de numerários;
 Providenciar o empenho prévio das despesas da Câmara Municipal e promover os processos de pagamento, tomando as providências cabíveis quando da verificação
 de irregularidades;

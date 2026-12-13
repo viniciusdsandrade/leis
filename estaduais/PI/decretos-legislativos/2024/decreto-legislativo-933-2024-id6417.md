@@ -55,7 +55,7 @@ Excelentíssimo Senhor André Luiz de Almeida Mendonça,
 
 Ao cumprimentá-lo, comunico a Vossa Excelência que, acolhendo proposição dos Deputados Henrique Pires, Franzé Silva, Silson Brandão e Severo Eulálio, o Plenário da Assembleia Legislativa do Estado do Piauí decidiu, na forma do disposto no art. 27, inciso V, alínea “g” do Regimento Interno desta Casa Legislativa, atribuir ao nome Ministro do Supremo Tribunal Federal o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 933, de 17 de dezembro de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

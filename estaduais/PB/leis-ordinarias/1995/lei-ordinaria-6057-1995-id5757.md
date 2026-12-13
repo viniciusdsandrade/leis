@@ -25,7 +25,7 @@ Art. lQ - Os vencimentos e gratificações dos cargos efetivos, comissionados e 
 
 Parágrafo Onico - O reajuste de que trata o caput deste artigo aplica-se aos proventos e pensões.
 
-Art. 2Q- O reajuste de que trata o artigo anterior será compensado quando do próximo reajuste geral dos servidores pú- blicos.
+Art. 2Q- O reajuste de que trata o artigo anterior será compensado quando do próximo reajuste geral dos servidores públicos.
 
 Pu bli cad o Diá rio Ofi icia l p~::>TA DA TA C\ \r Em ,\_A \_i; Q'::i I ~ . ~~. Gab lJl.e te Civ il do Gov erna doi
 

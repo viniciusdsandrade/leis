@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.999 , de 14 de dezembro de 19 94
 
-Dá nova redação a Dispositivos da Lei nQ 5.947, de 22 de junho de 1994, que dispõe sobre a criação da Comissão Es- tadual Judiciária de adoção - CEJA.
+Dá nova redação a Dispositivos da Lei nQ 5.947, de 22 de junho de 1994, que dispõe sobre a criação da Comissão Estadual Judiciária de adoção - CEJA.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -29,7 +29,7 @@ VI - Manter intercâmbio com entidades nacionais es pecializadas, públicas ou p
 
 Art. 5Q - A CEJA que terá (10) membros efetivos e igual número de suplentes, será composta:
 
-... ... ...... ............................ .. .. .. .... ... . . . . ... .. ... ................... .... . .... . .. .... § 3Q - O Cargo de membro da CEJA, não remunerado e considerado serviço público relevante, é de de- signação do Presidente do Tribunal de Justiça, ex- ceto no que pertine aos incisos I I I e te ar tigo.
+... ... ...... ............................ .. .. .. .... ... . . . . ... .. ... ................... .... . .... . .. .... § 3Q - O Cargo de membro da CEJA, não remunerado e considerado serviço público relevante, é de designação do Presidente do Tribunal de Justiça, exceto no que pertine aos incisos I I I e te ar tigo.
 
 CAE/nvs
 
@@ -49,6 +49,6 @@ Parágrafo Onico - VETADO
 
 **Art. 30** - Revogam-se as disposições em centrá- rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de dezembro de 1994; 1062 da Proclamação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de dezembro de 1994; 1062 da Proclamação da República.
 
 e...:-- ClCERO

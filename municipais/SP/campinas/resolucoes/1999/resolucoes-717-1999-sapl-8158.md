@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/8158"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/8158/resolucao_717-1999_res._1.017.pdf"
 sha256_fonte: "ff9d931be57b308d421fdf78dda1e3b58d08dc741ce5346ff60928cd52c30754"
-sha256_texto: "0b24694a50a2eb898e5f952dbcb28ca27c02149ce219efca3680095eec9b8e92"
+sha256_texto: "e8b595129d8a6dbbbbd7fa2954cf95059bf912dc233c19a6aafc6bb149644a7a"
 baixado_em: "2026-10-30"
 ---
 
@@ -165,7 +165,7 @@ II - que, por suas ações e atividades, tenham contribuído para divulgar e ena
 
 **§ 3º** O Projeto de Decreto Legislativo concedente dessa honraria deverá estar devidamente instruído com toda a documentação necessária demonstrativa do mérito estabelecido no caput deste artigo.
 
-**Art. 8º** O Diploma de Mérito “Zumbi dos Palmares" será concedido às pessoas que mais se destacaram na defesa e na integração social dos membros da comunidade negra de Campinas, bem como na difusão da cultura afro- brasileira.
+**Art. 8º** O Diploma de Mérito “Zumbi dos Palmares" será concedido às pessoas que mais se destacaram na defesa e na integração social dos membros da comunidade negra de Campinas, bem como na difusão da cultura afro-brasileira.
 
 **§ 1º** O Diploma de Mérito “Zumbi dos Palmares" será entregue aos agraciados e agraciadas, dentro das comemorações alusivas ao Dia da Consciência Negra estabelecido pela Lei nº 5935, de 26 de maio de 1988.
 

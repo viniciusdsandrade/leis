@@ -21,9 +21,9 @@ LEI N.° 5.056 de 1988 Reconhece de Utilidade Pública a ASSO CIAÇÃO DOS AMIGO
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a ASSOCIA- ÇÃO DOS AMIGOS E MORADORES DO CONJUNTO PAULO VI no município de Santa Ri- ta-Pb.
+**Art. 10** - Fica reconhecida de utilidade pública a ASSOCIAÇÃO DOS AMIGOS E MORADORES DO CONJUNTO PAULO VI no município de Santa Rita-Pb.
 
-**Art. 20** - A presente Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - A presente Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 06 de julho de 1988; 1000 da Proclamação da República. \_R\* TARCISIO DE MIRANDA BURITY GOVERNADOR s santos Dima Waldy Lira Secretário da Justiça Solon Henriques de Sa e Benetides Secretário Chefe do Gabinete Civil.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.luz.mg.leg.br/norma/149"
 fonte_texto: "https://sapl.luz.mg.leg.br/media/sapl/public/normajuridica/2013/149/lei_complementar_034_2013_-_dispoe_sobre_o_estatuto_dos_servidores_publicos_da_admin._geral_do_mun._de_luz-mg.pdf"
 sha256_fonte: "0727c251a3d8c09f774e16a5a0f2fea5efb55dcd0df1fec39f9b1c64496ab159"
-sha256_texto: "ac04353894c7c6f8be8345ece9078d86dce7698b4c6df1ae516d9d0dacbcb8ba"
+sha256_texto: "536a0fc796f0dce4c2a9fd3020a2a5200ba1b05fb509cc0bf452ed9848258ef6"
 baixado_em: "2026-10-16"
 ---
 
@@ -387,7 +387,7 @@ I - Será permitido a prestação de serviço extraordinário para atender situa
 
 II - A remuneração pela prestação de serviço extraordinário será de 50% (cinqüenta por cento) superior à normal para dias úteis de trabalho e de 100% (cem por cento) para os dias de repouso semanal e feriados.
 
-III - O horário de trabalho noturno será remunerado 20% (vinte por cento) superior ao normal, considerando- se, para os efeitos deste inciso, os trabalhos prestados em horário compreendido entre as 22 (vinte e duas) horas de um dia às 5 (cinco) horas do dia seguinte, sendo a hora noturna computada como de 52 minutos e 30 segundos.
+III - O horário de trabalho noturno será remunerado 20% (vinte por cento) superior ao normal, considerando-se, para os efeitos deste inciso, os trabalhos prestados em horário compreendido entre as 22 (vinte e duas) horas de um dia às 5 (cinco) horas do dia seguinte, sendo a hora noturna computada como de 52 minutos e 30 segundos.
 
 ###### Subseção III Do Cargo em Comissão
 
@@ -867,7 +867,7 @@ b) não havendo compatibilidade de horários, será afastado do cargo, sendo-lhe
 
 ##### Seção III Do afastamento para estudo
 
-**Art. 105** - O servidor poderá afastar-se do exercício do cargo para estudo em curso superior ou de pós- graduação, pelo tempo em que durar o curso, mediante autorização do Prefeito.
+**Art. 105** - O servidor poderá afastar-se do exercício do cargo para estudo em curso superior ou de pós-graduação, pelo tempo em que durar o curso, mediante autorização do Prefeito.
 
 **§ 1º** - Durante o período de afastamento o servidor não fará jus a qualquer remuneração.
 
@@ -1279,7 +1279,7 @@ III - a de julgamento, compreendendo a defesa, o relatório da comissão e a dec
 
 **§ 1º** - O depoimento será prestado oralmente e reduzido a termo, não sendo permitido à testemunha trazê-lo por escrito.
 
-**§ 2º** - Ao acusado, ou a seu procurador, é facultado assistir à inquirição e acareação das testemunhas, sendo- lhe vedado interferir nas perguntas e respostas, facultando-se-lhe, porém, inquiri-las por intermédio do presidente da comissão.
+**§ 2º** - Ao acusado, ou a seu procurador, é facultado assistir à inquirição e acareação das testemunhas, sendo-lhe vedado interferir nas perguntas e respostas, facultando-se-lhe, porém, inquiri-las por intermédio do presidente da comissão.
 
 **§ 3º** - Se a testemunha for servidor público, a expedição do mandado será imediatamente comunicada ao chefe da repartição onde serve, com a indicação do dia e hora marcados para a inquirição.
 

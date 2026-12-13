@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 121/64 PROCESSO 187
 fonte: "https://sapl.campinas.sp.leg.br/norma/13244"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13244/13244_texto_integral.pdf"
 sha256_fonte: "d46154217cf4c53c699efc4fe1234ea991ad22842fc5d239a1ad8d59ed283c5a"
-sha256_texto: "d6aa0e49fa38e17264e6d157e3eeb3aaf1fadb399cd475f75e395bc22d9ae274"
+sha256_texto: "bb72de4ccc51e3b790741d8602152c1b9b0817d12ddcf53db5d98dad63e46294"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a
 
 seguinte Lei:
 
-**Artigo 1°** ­ Fica o Executivo autorizado a vender, mediante concorrência pública o terreno
+**Artigo 1°** - Fica o Executivo autorizado a vender, mediante concorrência pública o terreno
 
 municipal, a seguir descrito e avaliado:
 
@@ -45,17 +45,17 @@ concordância entre os alinhamentos da Rua 1 e prolongamento da Avenida das Palm
 
 imóvel esse visto e avaliado por Cr$ 5.000.000,00 (cinco milhões de cruzeiros)”.
 
-Artigo 2°­ (VETADO)
+Artigo 2°- (VETADO)
 
-Artigo 3°­ (VETADO)
+Artigo 3°- (VETADO)
 
-**Artigo 4°** ­ Correrá por conta da Prefeitura o imposto de transmissão de propriedade
+**Artigo 4°** - Correrá por conta da Prefeitura o imposto de transmissão de propriedade
 
-imobiliária “Inter­Vivos” incidente sobre a transmissão autorizada por esta lei, sendo
+imobiliária “Inter-Vivos” incidente sobre a transmissão autorizada por esta lei, sendo
 
-vencedora a firma Incogi S.A. ­ Indústria e Comércio de Construções Metálicas.
+vencedora a firma Incogi S.A. - Indústria e Comércio de Construções Metálicas.
 
-**Artigo 5°** ­ Na hipótese de não comparecerem licitantes à compra, fica o sr. Prefeito
+**Artigo 5°** - Na hipótese de não comparecerem licitantes à compra, fica o sr. Prefeito
 
 autorizado a outorgar a firma Incogi S.A. Indústria e Comércio de Construções Metálicas a
 
@@ -63,19 +63,19 @@ escritura de dação em pagamento da dívida de que ela é credora, tendo por ob
 
 descrito no artigo 1°, pelo valor da Avaliação.
 
-§ Único ­ Sobre o débito da Prefeitura incidirão juros de 12% (doze por cento) ao ano, a
+§ Único - Sobre o débito da Prefeitura incidirão juros de 12% (doze por cento) ao ano, a
 
 partir do vencimento até a data da estrutura de dação em pagamento.
 
-**Artigo 6°** ­ Para a venda de que trata esta lei será publicado edital regulamentar, com prazo
+**Artigo 6°** - Para a venda de que trata esta lei será publicado edital regulamentar, com prazo
 
 de 15 (quinze) dias.
 
-**Artigo 7°** ­ As despesas com a execução da presente Lei, correrão por conta de verba
+**Artigo 7°** - As despesas com a execução da presente Lei, correrão por conta de verba
 
-própria do orçamento vigente, codificada sob n° 221/8­13­4 ­ Despesas Diversas.
+própria do orçamento vigente, codificada sob n° 221/8-13-4 - Despesas Diversas.
 
-**Artigo 8°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as
+**Artigo 8°** - Esta lei entrará em vigor na data de sua publicação, revogadas as
 
 disposições em contrário.
 

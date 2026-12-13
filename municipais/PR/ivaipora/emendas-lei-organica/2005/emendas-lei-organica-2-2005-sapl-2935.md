@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/2935"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/2005/2935/lei_organica_municipal_-_atualizada_sapl.pdf"
 sha256_fonte: "28968e4858edd0bbe74c7d406fd24121151dadc19cf74f3d8964d055dc237c7a"
-sha256_texto: "f8070e4dd0b555741ef222ff4d0946355b4c8305686cef2ec46db6da8f0b2a4b"
+sha256_texto: "34110eab3a3eef1ff95b3c8e6eec0ca520dbed19b99cb74d71fd1ac64c60bca2"
 baixado_em: "2026-10-15"
 ---
 
@@ -255,7 +255,7 @@ XXII – O Município concederá, aos servidores municipais efetivos e comission
 
 XXII – O Município concederá aos servidores públicos municipais, uma bolsa de estudo correspondente a 50% do valor da mensalidade, mediante comprovação através de recibo de pagamento, podendo o servidor ser beneficiado com apenas 1 (uma) faculdade e 1 (uma) pós-graduação local ou a distância, desde que a extensão esteja instalada neste Município. Alteração feita pelo Art. 1º. - Emenda a Lei Orgânica nº 7, de 12 de dezembro de 2009.
 
-XXII – concessão de uma bolsa de estudo correspondente a 50% do valor da mensalidade, mediante a comprovação, através de recibo de pagamento, podendo o servidor ser beneficiado com apenas 1 (uma) faculdade e 1 (uma) pós- graduação local ou a distância, desde que a extensão esteja instalada nesse Município.
+XXII – concessão de uma bolsa de estudo correspondente a 50% do valor da mensalidade, mediante a comprovação, através de recibo de pagamento, podendo o servidor ser beneficiado com apenas 1 (uma) faculdade e 1 (uma) pós-graduação local ou a distância, desde que a extensão esteja instalada nesse Município.
 
 Alteração feita pelo Art. 21. - Emenda a Lei Orgânica nº 3, de 08 de agosto de 2012.
 
@@ -2213,7 +2213,7 @@ VIII – organizar e patrocinar os campeonatos municipais de clubes não-fíliad
 
 **Art. 202.** O turismo é fator de desenvolvimento social e econômico do Município, que o promoverá e o incentivará.
 
-**Art. 203.** O Município deverá definir politica plurianual de desenvolvimento do turismo com um calendário de atrações e eventos, estabelecendo áreas especificas na zona urbana e rural como prioritárias, buscando uma infra- estrutura turística com recursos próprios ou com a participação da iniciativa privada.
+**Art. 203.** O Município deverá definir politica plurianual de desenvolvimento do turismo com um calendário de atrações e eventos, estabelecendo áreas especificas na zona urbana e rural como prioritárias, buscando uma infra-estrutura turística com recursos próprios ou com a participação da iniciativa privada.
 
 https://sapl.ivaipora.pr.leg.br/ta/113/text?print 39/66
 

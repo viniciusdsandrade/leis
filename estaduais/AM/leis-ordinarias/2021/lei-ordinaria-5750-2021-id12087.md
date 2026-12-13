@@ -165,7 +165,7 @@ II – 6,39% (seis inteiros e trinta e nove centésimos por cento) quando da imp
 
 XII – do art. 19:
 
-a) os incisos I, IV, V, IX, XII e XIV do caput: “I – iniciar a produção do bem incentivado nos termos do projeto técnico- econômico aprovado pelo CODAM, no prazo máximo de 24 (vinte e quatro) meses, a contar da data da publicação do ato concessivo, prorrogável uma única vez por mais 12 (doze) meses, desde que devidamente justificado com novo cronograma, a ser aprovado pelo referido Conselho; (...)
+a) os incisos I, IV, V, IX, XII e XIV do caput: “I – iniciar a produção do bem incentivado nos termos do projeto técnico-econômico aprovado pelo CODAM, no prazo máximo de 24 (vinte e quatro) meses, a contar da data da publicação do ato concessivo, prorrogável uma única vez por mais 12 (doze) meses, desde que devidamente justificado com novo cronograma, a ser aprovado pelo referido Conselho; (...)
 
 IV – manter suas atividades alinhadas às diretrizes do desenvolvimento sustentável com respeito as normas de qualidade e meio ambiente, de condições dignas e seguras do trabalho, de responsabilidade social, de integridade quanto à ética e à conduta de seus agentes ou representantes para evitar e sanar ilícitos contra a Administração Pública, em conformidade com as características e os riscos de cada segmento produtivo, nos termos do Regulamento;
 
@@ -339,7 +339,7 @@ II – ao art. 4º:
 
 a) os incisos XII e XIII do § 1º: “XII – promova relevante investimento em ativo imobilizado no Estado;
 
-XIII – possua capital social compatível com o seu volume de produção, faturamento bruto e ativo imobilizado constantes do projeto técnico- econômico.”;
+XIII – possua capital social compatível com o seu volume de produção, faturamento bruto e ativo imobilizado constantes do projeto técnico-econômico.”;
 
 b) o § 8º: “§ 8º A condição expressa no inciso IV do § 1º implica a promoção de investimentos em pesquisa e desenvolvimento de tecnologia de processo e/ou produto dentro da própria empresa e/ou por meio de convênios com instituições de ensino e pesquisa localizadas no Estado, de caráter científico e tecnológico, em projetos de interesse do Estado, nos termos do Regulamento.”;
 
@@ -387,7 +387,7 @@ IX – o § 23 ao art. 13: “§ 23. Comprovado o restabelecimento das condiçõ
 
 I – o nível de crédito estímulo aplicado ao produto será reduzido anualmente, de forma gradual, até que, ao final do terceiro ano, corresponda ao nível previsto no caput do art. 13;
 
-II – será concedida anualmente redução da base de cálculo do ICMS na importação do exterior de matérias- primas e materiais secundários, de forma gradual, até que o benefício se extinga ao final do terceiro ano.”;
+II – será concedida anualmente redução da base de cálculo do ICMS na importação do exterior de matérias-primas e materiais secundários, de forma gradual, até que o benefício se extinga ao final do terceiro ano.”;
 
 X – do art. 18:
 
@@ -483,7 +483,7 @@ IV – poderão ser condicionados à realização de etapas mínimas de industri
 
 XII – ao art. 19:
 
-a) o item 8 da alínea c do inciso XIII: “8. 2,5% (dois e meio por cento) sobre o valor FOB das importações do exterior, efetuada por indústria de bem final instalada na Zona Franca de Manaus, de matérias- primas, bens intermediários, materiais secundários e de embalagem e outros insumos empregados na fabricação de televisores, observado o disposto no art. 50-A;”;
+a) o item 8 da alínea c do inciso XIII: “8. 2,5% (dois e meio por cento) sobre o valor FOB das importações do exterior, efetuada por indústria de bem final instalada na Zona Franca de Manaus, de matérias-primas, bens intermediários, materiais secundários e de embalagem e outros insumos empregados na fabricação de televisores, observado o disposto no art. 50-A;”;
 
 b) os incisos XV, XVI e XVII: “XV – comunicar à SEDECTI, com antecedência mínima de 30 (trinta) dias, a paralisação da linha de produção e, se for o caso, o retorno de suas atividades;
 
@@ -615,7 +615,7 @@ b) que a empresa destinatária efetue o pagamento da contribuição em favor do 
 
 **Art. 45-E.** A suspensão dos incentivos fiscais dar-se-á nos casos em que a indústria:
 
-I – deixar de cumprir as condições estabelecidas no projeto técnico- econômico que originou o incentivo e deixar de demonstrar a implementação dos fatores técnico-econômicos, no prazo e condições previstas no inciso XIV do caput do art. 19;
+I – deixar de cumprir as condições estabelecidas no projeto técnico-econômico que originou o incentivo e deixar de demonstrar a implementação dos fatores técnico-econômicos, no prazo e condições previstas no inciso XIV do caput do art. 19;
 
 II – deixar de obter autorização prévia e expressa do CODAM para proceder a qualquer alteração no parque fabril e/ou no processo produtivo, nos termos do inciso I do caput do art. 20;
 
@@ -727,7 +727,7 @@ V – para cassação e suspensão dos incentivos fiscais.
 
 ##### Seção III Do Processo Contencioso
 
-**Art. 48-J.** Instaurado o contencioso, o processo administrativo desenvolve- se na forma desta Lei e do Regulamento, para instrução, apreciação, saneamento e julgamento das questões suscitadas entre as sociedades empresárias incentivadas e a SEDECTI, relativamente à interpretação da legislação de incentivos fiscais.
+**Art. 48-J.** Instaurado o contencioso, o processo administrativo desenvolve-se na forma desta Lei e do Regulamento, para instrução, apreciação, saneamento e julgamento das questões suscitadas entre as sociedades empresárias incentivadas e a SEDECTI, relativamente à interpretação da legislação de incentivos fiscais.
 
 **Parágrafo único.** A instância administrativa começa pela instauração do processo contencioso e termina com a decisão irrecorrível exarada no processo ou a afetação do caso ao Poder Judiciário.
 

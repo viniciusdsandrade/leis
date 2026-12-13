@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154133
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154133"
-sha256_texto: "9e0fed057398d320e0ae38011e27433ce4c8017708b4523463a64247af064b02"
+sha256_texto: "370dd5171d46fa63d9ba35ac7d1edda8e00b0aaeef5baeb0cb1468e1d4577003"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 199, de 13 de outubro de 2026
@@ -316,7 +316,7 @@ CONCLUSÃO
 
 25. Com base no exposto, soluciona-se a presente consulta, respondendo-se à consulente que:
 
-25.1. a atividade de construção de galerias e redes pluviais, contida no código da CNAE 4222-7/01 - Construção de redes de abastecimento de água, coleta de esgoto e construções correlatas, exceto obras de irrigação, é abrangida pelo conceito de obras e serviços auxiliares e complementares da construção civil por gerarem benfeitorias agregadas ao solo ou ao subsolo e, consequentemente, aplica-se o percentual de 8% (oito por cento) para o IRPJ e de 12% (doze por cento) para a CSLL, relativamente à receita bruta auferida nessa atividade, no âmbito do lucro presumido, desde que a construção seja realizada no regime de empreitada com emprego de todos os materiais indispensáveis à sua execução e que tais materiais sejam incorporados à obra. Aplicam- se, inclusive, esses percentuais, na hipótese de o serviço ser prestado a ente público, mesmo mediante contrato precedido de licitação pública;
+25.1. a atividade de construção de galerias e redes pluviais, contida no código da CNAE 4222-7/01 - Construção de redes de abastecimento de água, coleta de esgoto e construções correlatas, exceto obras de irrigação, é abrangida pelo conceito de obras e serviços auxiliares e complementares da construção civil por gerarem benfeitorias agregadas ao solo ou ao subsolo e, consequentemente, aplica-se o percentual de 8% (oito por cento) para o IRPJ e de 12% (doze por cento) para a CSLL, relativamente à receita bruta auferida nessa atividade, no âmbito do lucro presumido, desde que a construção seja realizada no regime de empreitada com emprego de todos os materiais indispensáveis à sua execução e que tais materiais sejam incorporados à obra. Aplicam-se, inclusive, esses percentuais, na hipótese de o serviço ser prestado a ente público, mesmo mediante contrato precedido de licitação pública;
 
 D O C UM E N TO V A L ID AD O 25.2. a concessão de serviço público, para efeito do disposto na alínea “e” do inciso III do § 1º do art. 15 da Lei nº 9.249, de 26 de dezembro de 1995, está relacionada ao serviço do ente federativo, União, Estado, Município e Distrito Federal, cedido à pessoa jurídica de direito privado, nos termos da Lei nº 8.987, de 13 de fevereiro de 1995; 25.3. na hipótese de o serviço de engenharia civil ser prestado no âmbito de concessão de serviço público, mesmo na modalidade de empreitada total, com fornecimento, pelo empreiteiro, de todos os materiais indispensáveis à consecução da atividade contratada, sendo tais materiais incorporados à obra, o percentual de presunção será de 32% (trinta e dois por cento) tanto para a base de cálculo do IRPJ, como para a base de cálculo da CSLL; e
 

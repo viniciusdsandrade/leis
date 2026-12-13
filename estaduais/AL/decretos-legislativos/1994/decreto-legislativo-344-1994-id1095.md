@@ -23,11 +23,11 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 2º** - E fixado o vencimento-base de Secretário de Estado em 448,90 URV'S.
 
-**Art. 3º** - O valor da gratificação é obtido pela aplicação do multiplicador 7.274 sobre a expressão do vencimento-base de que tra- ta o artigo precedente.
+**Art. 3º** - O valor da gratificação é obtido pela aplicação do multiplicador 7.274 sobre a expressão do vencimento-base de que trata o artigo precedente.
 
 **Art. 4º** - As vantagens pecuniárias de caráter pessoal, serão calculadas na conformidade do que determina a Lei.
 
-**Art. 5º** - Os efeitos deste Decreto Legislativo são extensi- vos aos servidores inativos.
+**Art. 5º** - Os efeitos deste Decreto Legislativo são extensivos aos servidores inativos.
 
 **Art. 6º** - As despesas decorrentes da execução deste Decreto Legislativo correrão à conta de dotações próprias consignadas, no Or çamento Estadual.
 

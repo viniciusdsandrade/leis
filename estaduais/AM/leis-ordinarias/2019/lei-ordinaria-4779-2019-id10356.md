@@ -35,7 +35,7 @@ DECRETA:
 
 **Art. 6.º** A inobservância do disposto nesta Lei implicará ao infrator a suspensão temporária do direito de prestar o serviço de lava-jato em veículos automotores, pelo prazo de até 90 (noventa) dias e, em caso de reincidência, a suspensão do referido direito poderá ser aplicada até o dobro e, persistindo a reincidência, a autorização para funcionamento poderá ser cassada definitivamente, independente de outras sanções administrativas, cíveis e penais previstas em Lei, decorrentes dos danos causados.
 
-**Art. 7.º** De acordo com sua conveniência e discricionariedade, poderá o Poder Executivo Estadual criar programas de financiamento para incentivar a implementação do disposto nesta Lei, objetivando a ampliação de postos de trabalho indireto decorrente da atividade de lava- jato em veículos automotores.
+**Art. 7.º** De acordo com sua conveniência e discricionariedade, poderá o Poder Executivo Estadual criar programas de financiamento para incentivar a implementação do disposto nesta Lei, objetivando a ampliação de postos de trabalho indireto decorrente da atividade de lava-jato em veículos automotores.
 
 **Art. 8.º** VETADO
 

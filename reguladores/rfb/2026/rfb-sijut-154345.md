@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154345
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154345/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154345"
-sha256_texto: "a7705a331c8dfe105387d3d1d66a4bcc18afe064e5b9c847a3bc923f53f1efd6"
+sha256_texto: "038b15c1c85008af1d01a44c4437e0c60b1575d4f6b9c0edab64f055da38e122"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 98361, de 22 de outubro de 2026
@@ -103,7 +103,7 @@ D O C UM E N TO V A L ID AD O classificam-se de acordo com a função principal 
 
 10. A essência do funcionamento do aparelho reside na sua capacidade de identificar faltas na rede elétrica e, ato contínuo, sinalizar visualmente tais eventos (posição 85.31). A função de transmissão e recepção de dados (85.17), embora fundamental para a celeridade nas ações de manutenção, assume um papel secundário, considerando a concepção do aparelho como um todo, que o habilita a incluir-se na classe de produtos tipicamente denominada “indicadores de faltas”, com diversos fabricantes e modelos diferentes, e funcionalidades mais ou menos abrangentes em cada caso, mas que têm em comum a função principal de sinalização visual.
 
-11. Dessa forma, por aplicação da Nota 3 da Seção XVI, o aparelho consultado classifica- se na posição 85.31, que se desdobra nas seguintes subposições de primeiro nível:
+11. Dessa forma, por aplicação da Nota 3 da Seção XVI, o aparelho consultado classifica-se na posição 85.31, que se desdobra nas seguintes subposições de primeiro nível:
 
 Aparelhos elétricos de sinalização acústica ou visual (por exemplo, campainhas, sirenes, painéis indicadores, aparelhos de alarme para 85.31 proteção contra roubo ou incêndio), exceto os das posições 85.12 ou 85.30. - Aparelhos elétricos de alarme para proteção contra roubo ou incêndio 8531.10 e aparelhos semelhantes - Painéis indicadores com dispositivos de cristais líquidos (LCD) ou de 8531.20.00 diodos emissores de luz (LED) 8531.80.00 - Outros aparelhos
 

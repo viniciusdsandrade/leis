@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.riopomba.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.riopomba.mg.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_ate_emenda_no_13.pdf"
 sha256_fonte: "426916b4bb8132ce16f7cd96aab989412074a73bd54bb033a58ce8235b747341"
-sha256_texto: "daf9a296e443642f15f74e9e9aa75583942da691b24fe782b20ca2989adf3965"
+sha256_texto: "10b5a5df186630ad63ae7a3576c3d59d5aaeb00420a6da7a070ea00095a5a85f"
 baixado_em: "2026-10-16"
 ---
 
@@ -511,7 +511,7 @@ situação, do mais votado entre os presentes e, havendo maioria absoluta dos me
 
 **⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 12, grupo 2⟧§ 3º** A eleição para a renovação da Mesa realizar-se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em 1º de janeiro.⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-**§ 3º** A eleição para renovação da Mesa realizar-se-á no segundo semestre do segundo ano de mandato da Mesa Diretora, em sessão convocada exclusivamente para este fim, empossando- se os eleitos em 1º de janeiro do ano subseqüente. (Redação dada pela Emenda à Lei Orgânica nº 04, de 15.09.2006).
+**§ 3º** A eleição para renovação da Mesa realizar-se-á no segundo semestre do segundo ano de mandato da Mesa Diretora, em sessão convocada exclusivamente para este fim, empossando-se os eleitos em 1º de janeiro do ano subseqüente. (Redação dada pela Emenda à Lei Orgânica nº 04, de 15.09.2006).
 
 **§ 4º** Caberá ao Regimento Interno da Câmara Municipal dispor sobre a composição da Mesa Diretora e, subsidiariamente, sobre a sua eleição.
 
@@ -1889,7 +1889,7 @@ A Mesa Diretora da Câmara Municipal, no uso de suas prerrogativas legais, nos t
 
 **Art. 2º** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 
-Rio Pomba, Estado de Minas Gerais, Plenário Presidente Tancredo de Al- meida Neves, em 14 de setembro de 2001; 234º da Fundação e 169º da Emancipação.
+Rio Pomba, Estado de Minas Gerais, Plenário Presidente Tancredo de Almeida Neves, em 14 de setembro de 2001; 234º da Fundação e 169º da Emancipação.
 
 VEREADOR GERARDO MAGELA ALVES MENEZES Presidente da Câmara
 

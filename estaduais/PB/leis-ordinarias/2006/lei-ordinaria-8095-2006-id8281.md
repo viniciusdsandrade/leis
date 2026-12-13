@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.095, de 01 de novembro de 2006
 
-PUBLICADO NO OIARIO OFICIAL NESTA DATA ~~:.\_JJ.~.·---.1. A../ \_\_\_QQ\_ wala CivU do Governad-or
+PUBLICADO NO OIARIO OFICIAL NESTA DATA ~~:.\_JJ.~.·---.1. A../ \_\_\_QQ\_ wala CivU do Governador
 
 ESTADO DA PARAÍBA
 

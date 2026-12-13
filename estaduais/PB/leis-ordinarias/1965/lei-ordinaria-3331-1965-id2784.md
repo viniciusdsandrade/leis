@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O Poder Executivo, fica iguamente autorizado a concéder à mencionada Sociedade, uma subvenção anual de Cr$ 600. 000 (seis - centos mil cruzeiros), pagável em prestações mensais de Cr$ 50. 000 (cinquenta mil cruzeiros).
 
-**Art. 3º** - Fica o Govêrno do Estado, ainda, autorizado a a- brir o crédito especial, no corrente exercício, pela Secretaria competente, pa- ra dar cumprimento a esta Lei.
+**Art. 3º** - Fica o Govêrno do Estado, ainda, autorizado a abrir o crédito especial, no corrente exercício, pela Secretaria competente, para dar cumprimento a esta Lei.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da República,/
 

@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 art. 8°, da Lei n° 3.655, de 10 de fevereiro de 1971.
 
-**Art. 2°** - São majorados em 20% (vinto por cento) os atuais valores dos níveis e símbolos de vencimentos das classes de Agente Fiscal da Fazenda Istadual, dos cargos de provimento e fetivo, símbolo PEE, e em comissão, símbolo PEC-2, da Procurado- ria Geral do Estado, das classes de Técnico de Controle Externo (TCE) e Auxiliar de Controle Externo (ACE), do Tribunal de Con- tas do Istado, e dos cargos em comissão e das funções gratifica- das do Serviço Civil do Poder Executivo, das Secretarias da As - sembléia Legislativa, do Tribunal de Justiça e do Tribunal d e Contas do listado.
+**Art. 2°** - São majorados em 20% (vinto por cento) os atuais valores dos níveis e símbolos de vencimentos das classes de Agente Fiscal da Fazenda Istadual, dos cargos de provimento e fetivo, símbolo PEE, e em comissão, símbolo PEC-2, da Procuradoria Geral do Estado, das classes de Técnico de Controle Externo (TCE) e Auxiliar de Controle Externo (ACE), do Tribunal de Contas do Istado, e dos cargos em comissão e das funções gratificadas do Serviço Civil do Poder Executivo, das Secretarias da As - sembléia Legislativa, do Tribunal de Justiça e do Tribunal d e Contas do listado.
 
-**§ 1º** - 1 majoração concedida por este artigo se a- plica aos valores das gratificações instituídas pelo art. 9°, da
+**§ 1º** - 1 majoração concedida por este artigo se aplica aos valores das gratificações instituídas pelo art. 9°, da
 
 Lei n° 3.055, de 10 de fevereiro de 1971.
 
@@ -41,13 +41,13 @@ PUBLICADO NO D. OFICIAL Em 2 DESTA DATA / 194
 
 **Art. 4º** - Os valores dos níveis de vencimentos dos Quadro Suplementares do Poder Executivo (QSE), do Poder Legislati vo (QSL) e do Poder Judiciário (QSJ) são alterados e najorados de acordo com a Tabela 5, Anexo I, desta Lei.
 
-**Art. 5º** - Os valores dos simbolos do soldo dos mili- tares ativos e reformados são majorados de acordo con o Anexo II, desta lei.
+**Art. 5º** - Os valores dos simbolos do soldo dos militares ativos e reformados são majorados de acordo con o Anexo II, desta lei.
 
 **Art. 6°** - A remuneração mensal dos cargos do Serviço Educação do Anexo I, da Lei n° 3.525, de 31 de agosto de 1970, de Professor, Professor Auxiliar e Supervisor do Insino, instituída e fixada na forma do disposto no artigo 4º, da Lei n° 3.718, de de setembro de 1973 e respectivas Tabelas 1 a 6, do Anexo IV, é na jorada:
 
-a) de acordo com os novos valores constantes das Ta- belas 1 a 3, do Anexo III, desta Lei, a remuneração dos cargos de Professores, Supervisores e Professores de Artes Industriais, do Antigo insino Primário;
+a) de acordo com os novos valores constantes das Tabelas 1 a 3, do Anexo III, desta Lei, a remuneração dos cargos de Professores, Supervisores e Professores de Artes Industriais, do Antigo insino Primário;
 
-b) em 20% (vinte por cento) os valores de hora-aula dos cargos de Professores, Professores de Artes Industriais, Técni cas Comerciais, Técnicas Agrícolas e Educação para o Lar e Profes- sores de Centros de Treinanento, do Antigo Ensino Médio.
+b) em 20% (vinte por cento) os valores de hora-aula dos cargos de Professores, Professores de Artes Industriais, Técni cas Comerciais, Técnicas Agrícolas e Educação para o Lar e Professores de Centros de Treinanento, do Antigo Ensino Médio.
 
 Parágrafo Único - É majorado em 20% (vinte por cento) o valor nora-aula de que trata o § 2°, do art. 4º, da Lei n° 3.718, de 21 de setembro de 1973.
 
@@ -55,7 +55,7 @@ Parágrafo Único - É majorado em 20% (vinte por cento) o valor nora-aula de qu
 
 - 4 - lação às gratificações, vantagens e adicionais calculados com base no vencimento, remuneração ou salário.
 
-**Art. 15** - Para atender à despesa decorrente d e execução desta Lei, fica o Poder Executivo autorizado a abrir crédito suplementar até a importância de Cr$ 26.000.000,00 (vin te e seis nilhões de cruzeiros) para reforço das dotações pró- prias do orçamento vigente.
+**Art. 15** - Para atender à despesa decorrente d e execução desta Lei, fica o Poder Executivo autorizado a abrir crédito suplementar até a importância de Cr$ 26.000.000,00 (vin te e seis nilhões de cruzeiros) para reforço das dotações próprias do orçamento vigente.
 
 Parágrafo Único - Os recursos necessários para a suplementação autorizada neste artigo scrão indicados nos res - pectivos decretos.
 
@@ -67,15 +67,15 @@ Parágrafo Único - Os recursos necessários para a suplementação autorizada n
 
 **§ 1º** - A diferença entre a remuneração fixada no ar tigo anterior e os valores dos vencimentos majorados na forma des te artigo scrá paga a título de complementação salarial.
 
-**§ 2º** - A complementação salarial sonente será paga aos professores e supervisores que estejam no efetivo exercicio do magistério, da supervisão, participando de curso com a devida autorização governamental, ou ocupando cargo técnico ou de dire- ção no desempenho de atividades ligadas à educação.
+**§ 2º** - A complementação salarial sonente será paga aos professores e supervisores que estejam no efetivo exercicio do magistério, da supervisão, participando de curso com a devida autorização governamental, ou ocupando cargo técnico ou de direção no desempenho de atividades ligadas à educação.
 
 **Art. 8º** - São majorados em 20% (vinte por cento) os valores das gratificações pela representação de gabinete.
 
 **Art. 9°** - 0 salário família será pago na importân - cia de Cr$ 15,00 (quinze cruzeiros) por dependente, observada a legislação pertinente.
 
-**Art. 10** - Os salários dos servidores contratados pa ra a Administração Direta do Poder Executivo, sob o regime da Con solidação das Leis do Trabalho, poderão ser reajustados até o li- mite de 20% (vinte por cento), mediante autorização do Governador do Istado.
+**Art. 10** - Os salários dos servidores contratados pa ra a Administração Direta do Poder Executivo, sob o regime da Con solidação das Leis do Trabalho, poderão ser reajustados até o limite de 20% (vinte por cento), mediante autorização do Governador do Istado.
 
-**Art. 11** - Aos servidores civis inativos da Adminis- tração Direta do Poder Executivo, das Secretarias da Assembléia Legislativa e do Tribunal de Justiça e do Tribunal de Contas do Istado fica concedido reajustanento de 20% (vinte por cento), cal culados sobre os seus proventos e vantagens incorporadas.
+**Art. 11** - Aos servidores civis inativos da Administração Direta do Poder Executivo, das Secretarias da Assembléia Legislativa e do Tribunal de Justiça e do Tribunal de Contas do Istado fica concedido reajustanento de 20% (vinte por cento), cal culados sobre os seus proventos e vantagens incorporadas.
 
 Parágrafo Único - Os atuais proventos inferiores a Cr$ 84,00 (oitenta e quatro cruzeiros) ficam reajustados para Cr$ 100,00 (cem cruzeiros).
 

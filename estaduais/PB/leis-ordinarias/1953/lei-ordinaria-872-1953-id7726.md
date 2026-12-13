@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. LAX R° 272, DE 15 DE JATATAO DA 2953 Autoriza o Governo do Esta- do a conceder pensao a viúva de ex-sargento de Força Policial do Estado, Pedro Brequiel da SIL v8 •
+ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. LAX R° 272, DE 15 DE JATATAO DA 2953 Autoriza o Governo do Estado a conceder pensao a viúva de ex-sargento de Força Policial do Estado, Pedro Brequiel da SIL v8 •
 
 O Presidente da Assembléia faz saber que o Po - der Legialativo do Estado decreta e promilga a seguinte Lei;
 

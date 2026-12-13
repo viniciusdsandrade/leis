@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica autorizado o Chefe do Poder Executi vo a abrir o crédito especial de ~ 100.000.000,00 (cem milhões de cruzeiros) destinado ao pagamento do débito do Estado com o Depar tamento de Estradas de Rodagem (DER).
 
-**Art. 29** - A presente Lei terá vigência plurienal e entrará em vigor a partir de sua publicação, anuladas as disposi- ções em contrário. Palácio do Govêrno do Estado da Paraíba, em João pessoa, 12 de dezembro de 1963} 750 de Proclamação de repúbl}ca. can
+**Art. 29** - A presente Lei terá vigência plurienal e entrará em vigor a partir de sua publicação, anuladas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João pessoa, 12 de dezembro de 1963} 750 de Proclamação de repúbl}ca. can
 
 , ORCIA £ЗІ^ SATI Em 14; 1 2 1162

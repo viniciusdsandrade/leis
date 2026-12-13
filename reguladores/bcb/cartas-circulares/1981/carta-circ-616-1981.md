@@ -26,7 +26,7 @@ c) a situação líquida patrimonial será calculada, mensalmente, deduzindo-se 
 
 d) serão considerados, ainda, como redutores da situação líquida patrimonial, os créditos de liquidação duvidosa, inscritos ou a inscrever, e eventuais desvalorizações na carteira de títulos, não provisionados;
 
-e) tomar-se á, para fixação do limite operacional do mês em curso, a situação líquida patrimonial apurada com base no balanço/balancete levantado no segundo mês imediata- mente anterior. 2. Fica dispensada a inclusão, nos quadros demonstrativos referidos no artigo 17 do Regulamento anexo à Resolução n° 366, dos compromissos referidos no § 2°, do artigo 10 daquele normativo, introduzido pela Resolução n° 693, de 17.06.81. 3. Revoga-se a Carta-Circular n° 369, de 19.11.79. D.O.U. 01.07.81 Brasília (DF), 30 de junho de 1981 DEPARTAMENTO DO MERCADO DE CAPITAIS Iran Siqueira Lima — Chefe
+e) tomar-se á, para fixação do limite operacional do mês em curso, a situação líquida patrimonial apurada com base no balanço/balancete levantado no segundo mês imediatamente anterior. 2. Fica dispensada a inclusão, nos quadros demonstrativos referidos no artigo 17 do Regulamento anexo à Resolução n° 366, dos compromissos referidos no § 2°, do artigo 10 daquele normativo, introduzido pela Resolução n° 693, de 17.06.81. 3. Revoga-se a Carta-Circular n° 369, de 19.11.79. D.O.U. 01.07.81 Brasília (DF), 30 de junho de 1981 DEPARTAMENTO DO MERCADO DE CAPITAIS Iran Siqueira Lima — Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

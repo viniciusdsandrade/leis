@@ -330,13 +330,13 @@ FIBRA DE LASER FLEXIVA PULSE
 
 80040 - EQUIPAMENTO - Retificação - Correção pela ANVISA / 0410193267
 
-Sistema de Acesso Watchman TruSeal - Double Curve
+Sistema de Acesso Watchman™ TruSeal - Double Curve
 
 25351.574666/2020-01 / 10341350983
 
 80242 - MATERIAL - Alteração de registro - Aprovação requerida - Local de fabricação - Inclusão ou alteração de unidade fabril / 0142033260
 
-SISTEMA DE ACESSO WATCHMAN TRUSEAL - Single Curve
+SISTEMA DE ACESSO WATCHMAN™ TRUSEAL - Single Curve
 
 25351.478676/2019-74 / 10341350982
 
@@ -354,7 +354,7 @@ WALLSTENT TRAQUEOBRONQUIAL ENDOPRÓTESE COM SISTEMA INTRODUTOR UNISTEP PLUS
 
 8032 - MATERIAL - Revalidação de Registro de Família / 0476360269
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 
@@ -366,7 +366,7 @@ Cateter de Diagnóstico Direcionável - EP XT Dynamic Tip e XT
 
 80220 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de local de fabricação (unidade fabril) / 0605709262
 
-Solução de Acesso VersaCross Connect para FARADRIVE
+Solução de Acesso VersaCross Connect™ para FARADRIVE™
 
 25351.442288/2024-12 / 10341351052
 
@@ -702,7 +702,7 @@ GAMA GT LIQUIFORM
 
 LAIBO MEDICAL PRODUTOS MEDICOS E HOSPITALARES LTDA / 14.477.127/0001-00
 
-ClearSheath Introducer Sheath With Dilator & Kit
+ClearSheath™ Introducer Sheath With Dilator & Kit
 
 25351.098830/2026-57 / 80898209026
 
@@ -878,7 +878,7 @@ Calibrador fPSA
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-TactiFlex Cateter de Ablação, Sensor Enabled
+TactiFlex™ Cateter de Ablação, Sensor Enabled
 
 25351.248341/2023-18 / 10332340496
 

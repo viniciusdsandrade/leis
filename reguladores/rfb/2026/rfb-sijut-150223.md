@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150223
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150223/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150223"
-sha256_texto: "432c3b9c3e3b11dc7e8b2f466a21f2f1fdcf9dd6f70c81dfc24c983ede7d3879"
+sha256_texto: "87bfc52c7405c9b29a357846f340b07e47d59b1521d879e613e378d12091b9c7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 49, de 24 de março de 2026
@@ -90,7 +90,7 @@ I - honorários do livre exercício das profissões de (...), advogado, (...); (
 
 **§ 1º** O imposto de que trata este artigo será calculado sobre os rendimentos efetivamente recebidos em cada mês, observado o disposto no parágrafo único do art. 38 (Lei nº 9.250, de 1995, art. 3º, parágrafo único).
 
-**§ 2º** O imposto será retido por ocasião de cada pagamento e se, no mês, houver mais de um pagamento, a qualquer título, pela mesma fonte pagadora, aplicar-se-á a alíquota correspondente à soma dos rendimentos pagos à pessoa física, ressalvado o disposto no art. 718, § 1º, compensando- se o imposto anteriormente retido no próprio mês (Lei nº 7.713, de 1988,
+**§ 2º** O imposto será retido por ocasião de cada pagamento e se, no mês, houver mais de um pagamento, a qualquer título, pela mesma fonte pagadora, aplicar-se-á a alíquota correspondente à soma dos rendimentos pagos à pessoa física, ressalvado o disposto no art. 718, § 1º, compensando-se o imposto anteriormente retido no próprio mês (Lei nº 7.713, de 1988,
 
 art. 7º, § 1º, e Lei nº 8.134, de 1990, art. 3º).
 
@@ -142,7 +142,7 @@ I - honorários do livre exercício das profissões de (...), advogado, (...); 1
 
 **§ 2º** O imposto será retido por ocasião de cada pagamento e se, no mês, houver mais de um pagamento, a qualquer título, pela mesma fonte
 
-pagadora, aplicar-se-á a alíquota correspondente à soma dos rendimentos pagos à pessoa física, ressalvado o disposto no art. 718, § 1º, compensando- se o imposto anteriormente retido no próprio mês (Lei nº 7.713, de 1988, art. 7º, § 1º, e Lei nº 8.134, de 1990, art. 3º).
+pagadora, aplicar-se-á a alíquota correspondente à soma dos rendimentos pagos à pessoa física, ressalvado o disposto no art. 718, § 1º, compensando-se o imposto anteriormente retido no próprio mês (Lei nº 7.713, de 1988, art. 7º, § 1º, e Lei nº 8.134, de 1990, art. 3º).
 
 **§ 3º** O valor do imposto retido na fonte durante o ano-calendário será considerado redução do apurado na declaração de rendimentos, ressalvado o disposto no art. 638 (Lei nº 9.250, de 1995, art. 12, inciso V). 16. O imposto sobre a renda deve ser retido por ocasião de cada pagamento de honorário de sucumbência ao advogado (pessoa física) e, por força do que dispõe o inciso II do § 1º do art. 718 do RIR/99, na hipótese de ocorrer mais de um pagamento de honorário advocatício no mês, não deve ser aplicada a alíquota correspondente à soma dos rendimentos. 17. Portanto, a verba de sucumbência deverá ser tributada considerando cada pagamento tomado isoladamente para efeito da aplicação da tabela progressiva e o cálculo do respectivo imposto. Esta é a regra geral estabelecida pelo artigo 46 “caput” e §§ da Lei nº 8.541, de 23 de dezembro de 1992, matriz legal do artigo 718 do RIR/99.
 

@@ -17,7 +17,7 @@ C e~tifico. para os devidos fins. qlle esta
 
 LEI fOI publi ca d a n o D OF
 
-N 0(Z;-=9:i-1JJy....l""tlé . ~ I · , \_ , . . '"'.:~~ vç;; GOl l..!.nclil l": .,,~,: cll tjva d a Regist ro -dã~\w~.; ~.­ Logislnçao d41 Casa Civil do Go vo rn ~ dor
+N 0(Z;-=9:i-1JJy....l""tlé . ~ I · , \_ , . . '"'.:~~ vç;; GOl l..!.nclil l": .,,~,: cll tjva d a Regist ro -dã~\w~.; ~.- Logislnçao d41 Casa Civil do Go vo rn ~ dor
 
 LEI N° 9.198 , DE 2;J. DE .TULHO DE 2010 AUTORIA: PODER EXECUTIVO
 
@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta c cu sanciono li seguinte Lei:
 
 **Art. 1°** Fica o Governador do Estado au torizado a efetivar remanejamento de dotações orçamentárias até o valor de R$ 7.447.600,00 (sete milhões, quatrocentos e quarenta e qu atro mil e seiscentos reais).
 
-Art. 2" O remanej amento far- se-á para suplementar as dotações consignadas no Anexo l, desta Lei,
+Art. 2" O remanej amento far-se-á para suplementar as dotações consignadas no Anexo l, desta Lei,
 
 **Art. 3°** O remanej amento ocon erá dentro do mesmo Órgão e entre Órgãos, nos valores e IUbricas indicados no Anexo n, desta Lei,
 

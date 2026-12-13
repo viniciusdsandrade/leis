@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/36263"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36263/36263_texto_integral.pdf"
 sha256_fonte: "099c3ade2f66aaa28b94fa8f7b0f4b072a8bbc8ebb9a38b7c03b7e7d89470ef9"
-sha256_texto: "d37f31e595e3cd1ada62ad1467eefa3bf68b1c90bf9eaf563d635b29e4d241f0"
+sha256_texto: "2a7d78d8e65d468c4d91a4ecc52476c0a4bab9c0c454ba2ed2c3eca7418f1abc"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE A OBRIGATORIEDADE DAS FARMÁCIAS E DROGARIAS A MANTER A DISPOSIÇ�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Ficam as farmácias e drogarias obrigadas a manter a disposição das pessoas com deﬁciência visual, computador adaptado para consulta de medicamentos com os seguintes equipamentos:
+**Art. 1º** - Ficam as farmácias e drogarias obrigadas a manter a disposição das pessoas com deficiência visual, computador adaptado para consulta de medicamentos com os seguintes equipamentos:
 
 I - teclado em Braille;
 
@@ -37,7 +37,7 @@ IV - fone de ouvido;
 
 V - microfone.
 
-**§ 1º** - Para a melhor locomoção da pessoa com deﬁciência visual, nestes locais deverá ser instalado piso tátil estabelecido na norma técnica de acessibilidade da Associação Brasileira de Normas Técnicas - ABNT.
+**§ 1º** - Para a melhor locomoção da pessoa com deficiência visual, nestes locais deverá ser instalado piso tátil estabelecido na norma técnica de acessibilidade da Associação Brasileira de Normas Técnicas - ABNT.
 
 **§ 2º** - O computador deverá disponibilizar a relação dos medicamentos genéricos para consulta.
 
@@ -49,7 +49,7 @@ I - advertência;
 
 II - multa no valor de 500 (quinhentas) UFIC’s, dobrada na reincidência.
 
-**Art. 4º** - O Poder Executivo, através de seu órgão competente ﬁscalizará o cumprimento do disposto nesta Lei.
+**Art. 4º** - O Poder Executivo, através de seu órgão competente fiscalizará o cumprimento do disposto nesta Lei.
 
 **Art. 5º** - O Poder Executivo regulamentará esta Lei no que couber.
 

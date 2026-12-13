@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Incumbe à Secretaria da Administração tomar as providências necessárias ao processamento das averbações decorrentes da aplicação desta Lei.
 
-**Art. 3º** - Revogando as disposições em contrário, es- ta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 21 de novembro de 1985; 970 da Proclamação da República. NILSONVLEITE BRAGA GOVERNADOR Jose Loureiro Lopes secretario da Educação Carlos Alberto Pinto Mangueira Secretário da Administração
+**Art. 3º** - Revogando as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 21 de novembro de 1985; 970 da Proclamação da República. NILSONVLEITE BRAGA GOVERNADOR Jose Loureiro Lopes secretario da Educação Carlos Alberto Pinto Mangueira Secretário da Administração
 
 PUBLICADO NO D. OFICIAL DESTA DATA 122/// / 12 85 StALIPRIA DO GOVERNO

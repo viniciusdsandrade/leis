@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2265"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2190/text"
 sha256_fonte: "624bfd5dd6262aa47fa9601a9d2cf0112e5fbd3633ca898468862a2416f19a13"
-sha256_texto: "221ac763a56d564968629d2182b50582b841db228652c74b72ced145b5ddb9b6"
+sha256_texto: "4a5f822f10509d5a72a23ea2fbd11c81ebbd9784bf91d3421827c19246bf6ee1"
 capturado_em_fonte: "2026-10-27T21:52:33.737210-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,15 +21,15 @@ revogada: null
 
 # Lei Ordinária nº 1.827, de 28 de agosto de 1998
 
-DISPÕE SOBRE A ADOÇÃO DE PRAÇAS, SÍ­TIOS, PARQUES ECOLÓGICOS E BOSQUES POR PESSOAS JURÍDICAS DE DIREITO PRIVADO E DÁ OUTRAS PROVIDÊNCIAS.
+DISPÕE SOBRE A ADOÇÃO DE PRAÇAS, SÍTIOS, PARQUES ECOLÓGICOS E BOSQUES POR PESSOAS JURÍDICAS DE DIREITO PRIVADO E DÁ OUTRAS PROVIDÊNCIAS.
 
 
-O Prefeito do Município do Cabo de Santo Agostinho faz saber que o Poder Legislativo decreta, e eu sanci­ono a seguinte lei:
+O Prefeito do Município do Cabo de Santo Agostinho faz saber que o Poder Legislativo decreta, e eu sanciono a seguinte lei:
 
 
 Art. 1º.
 
-Fica estabelecido através de convênios com a Prefeitura Munici­pal do Cabo privado, com ou sem fins lucrativos, bosques, várzeas e outras áreas pertencentes ao patrimônio público municipal, a fim de realizarem obras de recuperação, de instalação e proverem os meios de preservação e manutenção da integridade ambiental dos mesmos.
+Fica estabelecido através de convênios com a Prefeitura Municipal do Cabo privado, com ou sem fins lucrativos, bosques, várzeas e outras áreas pertencentes ao patrimônio público municipal, a fim de realizarem obras de recuperação, de instalação e proverem os meios de preservação e manutenção da integridade ambiental dos mesmos.
 
 
 Art. 2º.
@@ -39,17 +39,17 @@ Estes convênios especificarão as responsabilidades de cada uma das partes e se
 
 Art. 3º.
 
-Os convênios de adoção deverão esclarecer que as áreas adotadas permanecerão com a mesma forma e regime jurídico original, não havendo aliena­ção total ou parcial de qualquer bem, espécie ou indivíduo da fauna ou da flora per­tencentes as referidas áreas.
+Os convênios de adoção deverão esclarecer que as áreas adotadas permanecerão com a mesma forma e regime jurídico original, não havendo alienação total ou parcial de qualquer bem, espécie ou indivíduo da fauna ou da flora pertencentes as referidas áreas.
 
 
 Art. 4º.
 
-A Prefeitura do Cabo de Santo Agostinho manterá plena e total autori­dade sobre as áreas adotadas, exercendo através da Secretaria de Meio Ambiente, Habitação e Saneamento, o controle, supervisão e direção administrativa e técnica de todas as obras e atividades nelas desenvolvidas.
+A Prefeitura do Cabo de Santo Agostinho manterá plena e total autoridade sobre as áreas adotadas, exercendo através da Secretaria de Meio Ambiente, Habitação e Saneamento, o controle, supervisão e direção administrativa e técnica de todas as obras e atividades nelas desenvolvidas.
 
 
 Art. 5º.
 
-As instituições ou empresas adotantes poderão usar espaço publicitá­rio próprio ou da Prefeitura do Cabo de Santo Agostinho, de acordo com normas estabelecidas no convênio, para divulgação da referida adoção.
+As instituições ou empresas adotantes poderão usar espaço publicitário próprio ou da Prefeitura do Cabo de Santo Agostinho, de acordo com normas estabelecidas no convênio, para divulgação da referida adoção.
 
 
 Art. 6º.

@@ -1758,7 +1758,7 @@ Tricotomizador Cirúrgico Profissional
 
 80195 - EQUIPAMENTO - Notificação de Dispositivo Médico Classe I / 0446125261
 
-Clarity Attachment Material
+Clarity™ Attachment Material
 
 25351.082343/2026-72 / 83255939081
 
@@ -1980,7 +1980,7 @@ FITAS CLAREADORAS DENTAIS ALPHINE WHITE
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0456902261
 
-Cateter venoso periférico Seclusion
+Cateter venoso periférico Seclusion™
 
 25351.081429/2026-88 / 80102519413
 

@@ -27,7 +27,7 @@ Parágrafo Único - Os limites do Munic1pio de Assunç~o sao os seguintes :
 
 I - Ao Nor te : começa no mar~o de triangul ação do IBGE , da Chapa es tampa d a VT SAMAMBAIA - 1984 , na Serra do Frade, segue pela cumeada desta serra at~ o seu pico nordeste , dai por uma linha r eta , vai á foz do Riacho do Junco no Riacho Catol~ e sobe por este até o seu cruzamento com a Ro d o via BR-230
 
-TI - Ao Leste : começa no c ru zame n to do Riacho Cato l é com a Rodovia BR - 230, segue por esta Rodovia at~ o seu cruz amento com o Riacho Ser l dozinho , desc e por este riacho at~ sua foz no Riacho Ca- tolé, desce pelo Riacho Cato l é até a ponta da Barra na Rodovia BR - 238 ; dai desce pelo mesmo curso d'água , a partir dai com o n ome de Riacho Mucui t u. a t ~ seu cruzamento com a estrada Poço do Cav alo - ent ronc amento PB - 238 (via Riacho do Juá ) ,
+TI - Ao Leste : começa no c ru zame n to do Riacho Cato l é com a Rodovia BR - 230, segue por esta Rodovia at~ o seu cruz amento com o Riacho Ser l dozinho , desc e por este riacho at~ sua foz no Riacho Catolé, desce pelo Riacho Cato l é até a ponta da Barra na Rodovia BR - 238 ; dai desce pelo mesmo curso d'água , a partir dai com o n ome de Riacho Mucui t u. a t ~ seu cruzamento com a estrada Poço do Cav alo - ent ronc amento PB - 238 (via Riacho do Juá ) ,
 
 111 - Ao Sul: começa no c ruz amen to do Riacho Mucuitu com a estrada Poço do Caval o - Entroncamento PB - 238 (via Riacho do Juá) ,
 

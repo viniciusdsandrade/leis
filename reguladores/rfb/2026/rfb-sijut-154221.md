@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154221
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154221/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154221"
-sha256_texto: "59ca8399948eb27aebf9f66fe12ee1db659d8a84bd4c989ceedfc1b071d5d02d"
+sha256_texto: "810e239d6efced4f1bd47828a6e7241165952946ef1cd25a4f3f55d32b2f1f1e"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 98356, de 9 de outubro de 2026
@@ -92,7 +92,7 @@ d) Os espelhos de vidro, não trabalhados opticamente, da posição 70.09, e os 
 
 e) Os artigos de vidro das posições 70.07, 70.08, 70.11, 70.14, 70.15 ou 70.17;
 
-f) As partes de uso geral, na acepção da Nota 2 da Seção XV, de metais comuns (Seção XV) e os artigos semelhantes de plástico (Capítulo 39); todavia, classificam- se na posição 90.21 os artigos especialmente concebidos para serem utilizados
+f) As partes de uso geral, na acepção da Nota 2 da Seção XV, de metais comuns (Seção XV) e os artigos semelhantes de plástico (Capítulo 39); todavia, classificam-se na posição 90.21 os artigos especialmente concebidos para serem utilizados
 
 D O C UM E N TO V A L ID AD O exclusivamente como implantes em medicina, cirurgia, odontologia ou veterinária;
 

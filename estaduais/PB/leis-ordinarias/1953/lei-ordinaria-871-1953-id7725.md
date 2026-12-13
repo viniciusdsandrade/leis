@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. MAX R9 S11, DE 25 DE JANETRO DE 1953 Concede pensão,
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta • promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta • promulga a seguinte Lei:
 
 **Art. 18** - Fios concedida a pensão mensal de ($ 600, 00 (selscentos cruzeiros) e Maria José de Silva, viúva do ex-cabo da Polícia Militar do Estado, José Severino da S1lva.
 

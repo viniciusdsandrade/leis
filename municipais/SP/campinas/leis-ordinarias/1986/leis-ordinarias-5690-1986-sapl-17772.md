@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17772"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1986/17772/17772_texto_integral.pdf"
 sha256_fonte: "3078f3b3632cecec1e27846711bf1265eb5da3095291f5cb15e469ea670dff5d"
-sha256_texto: "2e987a490959c795c6c94c2d789ecae1774d4f0829c357da9a78ad6919a4804c"
+sha256_texto: "f3d1df067ac1e2c457eaa968ab83d5abfed8b598c1c2be105e5c00368df4249c"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,15 +35,11 @@ IV – Lote 27, da anexação de áreas da praça 8 e viela para pedestres, loca
 
 V – Lote 19 localizado nas quadras C, quarteirão 3.272 do Cadastro Municipal, loteamento Jardim Chapadão -1ª parte, de propriedade de Octaviano Alves de Lima filho e outros ou sucessores, com 294,40m² de área e as seguintes medidas: 11,00m onde confronta com a Rua Benedito Gonçalves do Nascimento; 27,50m onde confronta com o lote 20 da mesma quadra; 4,20m + 6,90m onde confronta com os lotes 11 e 13 da mesma quadra; 25,00m onde confronta com o lote 18 da mesma quadra;
 
-VI – Lote 7, localizado nas quadras K, quarteirão 586 do Cadastro Municipal,
-
-Lima filho e outro ou sucessores, com 583,00m² de área e as seguintes medidas: 12,85m em curva + 6,86m de frente pelo alinhamento da Rua Clodomiro F. de Camargo; 33,08m lateralmente à direita, onde confronta com o loteamento Vila
+VI – Lote 7, localizado nas quadras K, quarteirão 586 do Cadastro Municipal, loteamento Jardim Chapadão-Continuação, de propriedade de Octaviano Alves de Lima filho e outro ou sucessores, com 583,00m² de área e as seguintes medidas: 12,85m em curva + 6,86m de frente pelo alinhamento da Rua Clodomiro F. de Camargo; 33,08m lateralmente à direita, onde confronta com o loteamento Vila
 
 Olímpio; 16,14m aos fundos, onde confronta com o lote 1 da mesma quadra e 30,84m lateralmente à esquerda, onde confronta com o lote 7 da mesma quadra;
 
-VII – Lote 8, localizado nas quadras K, quarteirão 586 do Cadastro Municipal,
-
-Lima Filho e outros ou sucessores, com 319,00m² de área e as seguintes medidas: 9,62m + 2,88m em curva de frente pelo alinhamento da Rua Clodomiro F. de Camargo; 30,84m lateralmente à direita, onde confronta com o lote 8 da mesma quadra; 12,14m aos fundos, onde confronta com o lote 3 da mesma quadra e 24,04m lateralmente à esquerda, onde confronta com o lote 6 da mesma quadra;
+VII – Lote 8, localizado nas quadras K, quarteirão 586 do Cadastro Municipal, loteamento Jardim Chapadão-Continuação, de propriedade de Octaviano Alves de Lima Filho e outros ou sucessores, com 319,00m² de área e as seguintes medidas: 9,62m + 2,88m em curva de frente pelo alinhamento da Rua Clodomiro F. de Camargo; 30,84m lateralmente à direita, onde confronta com o lote 8 da mesma quadra; 12,14m aos fundos, onde confronta com o lote 3 da mesma quadra e 24,04m lateralmente à esquerda, onde confronta com o lote 6 da mesma quadra;
 
 **Artigo 2º** - Os proprietários dos imóveis descritos nos itens V, VI e VII do artigo 1º pagarão à Prefeitura Municipal de Campinas, no ato da lavratura da escritura de permuta, a diferença entre os preços dos mesmos e os daqueles pertencentes à Municipalidade transformada em Obrigações do Tesouro Nacional (OTN’s).
 

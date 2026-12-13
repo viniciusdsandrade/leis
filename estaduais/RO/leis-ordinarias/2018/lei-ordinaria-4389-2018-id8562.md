@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4389"
 data: 2018-09-28
-ementa: "ACRESCENTA O § 5 AO ARTIGO 12 DA LEI Nº 3.307, DE 19 DE DEZEMBRO DE 2013, QUE &#8220;REGULA-MENTA AS TRANSFERÊNCIAS DE RECURSOS DA ADMINISTRAÇÃO DIRETA E INDIRETA DO ESTADO DE RONDÔNIA, MEDIANTE CONVÊNIOS FINANCEIROS, CONTRATOS DE REPASSE E TERMOS DE COOPERAÇÃO E DÁ OUTRAS PROVIDÊNCIAS. &#8221;"
+ementa: "ACRESCENTA O § 5 AO ARTIGO 12 DA LEI Nº 3.307, DE 19 DE DEZEMBRO DE 2013, QUE “REGULA-MENTA AS TRANSFERÊNCIAS DE RECURSOS DA ADMINISTRAÇÃO DIRETA E INDIRETA DO ESTADO DE RONDÔNIA, MEDIANTE CONVÊNIOS FINANCEIROS, CONTRATOS DE REPASSE E TERMOS DE COOPERAÇÃO E DÁ OUTRAS PROVIDÊNCIAS. ”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 180"
 fonte: "https://sapl.al.ro.leg.br/norma/8562"
@@ -37,9 +37,9 @@ Palácio do Governo do Estado de Rondônia, em 27 de setembro de 2018, 130º da 
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/09/2018, às 14:06, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3170809 e o código CRC 362EB22E.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3170809 e o código CRC 362EB22E.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.077341/2017-80 SEI nº 3170809
 

@@ -43,7 +43,7 @@ Valor total atual: R$ 530.335,00
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-248855 - CULTURA DE GERAÇÃES
+248855 - CULTURA DE GERAÇÕES
 
 KAIRAM SOLUCOES E TREINAMENTOS LTDA
 

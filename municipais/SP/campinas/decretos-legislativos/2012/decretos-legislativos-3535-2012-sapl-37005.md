@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MIGUE
 fonte: "https://sapl.campinas.sp.leg.br/norma/37005"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37005/37005_texto_integral.pdf"
 sha256_fonte: "e9066742196109d1de4b3e41ee25efe785fed72f6d32cfc4691614de0aab25fd"
-sha256_texto: "b5c8bccaf513e7253617c02c18a719444a9910defe2bceedcdc7289fdd1d5c67"
+sha256_texto: "a49025fa75de1179e97bd3bd5253048acfd008bd8e43846b9496c878422da01e"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Thiago Ferrari, seu Presidente, promulgo o seg
 
 Decreto Legislativo:
 
-**Art. 1º** Fica concedida Medalha "Exemplo Digno" a Endrim José Maniezo e Fagner Rogério Bonfi m da Silva, pelos relevantes serviços prestados a Campinas no campo da segurança pública.
+**Art. 1º** Fica concedida Medalha "Exemplo Digno" a Endrim José Maniezo e Fagner Rogério Bonfim da Silva, pelos relevantes serviços prestados a Campinas no campo da segurança pública.
 
 **Art. 2º** Aos homenageados serão entregues medalhas conforme especificações do artigo 16, da Resolução nº 717, de 16 de dezembro de 1999.
 

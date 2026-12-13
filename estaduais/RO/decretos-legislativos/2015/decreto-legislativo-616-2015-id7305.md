@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 Autor wep. Ir. Neidson D. 0.4° 209 de 11 / 12/2015 Assembleia Legislativa do Estado de Rondônia
 
-DECRETO LEGISLATIVO N° 616, DE 10 DE DEZEMBRO DE 2015. Concede Título Honorífico de Cidadão do Es- tado de Rondônia ao Doutor Hélio Struthos Arouca.
+DECRETO LEGISLATIVO N° 616, DE 10 DE DEZEMBRO DE 2015. Concede Título Honorífico de Cidadão do Estado de Rondônia ao Doutor Hélio Struthos Arouca.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 

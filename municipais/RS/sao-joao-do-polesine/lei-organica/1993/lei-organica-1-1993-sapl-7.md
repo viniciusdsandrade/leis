@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saojoaodopolesine.rs.leg.br/norma/7"
 fonte_texto: "https://sapl.saojoaodopolesine.rs.leg.br/media/sapl/public/normajuridica/2026/7/lei_organica_sjp.doc"
 sha256_fonte: "43dedd9ec37f366b654e06fa0abc1a586e097a4ca8fc636ce6af50d30b93a800"
-sha256_texto: "7ce3f2e403b73f477d52f0fdbc84a2805d1587c03bab649b07a6d12e6675f365"
+sha256_texto: "5aa1f6ff661a2ac50b7a87eafd80d1481e5e070916204c4f33b4622205e7ee56"
 baixado_em: "2026-10-15"
 ---
 
@@ -123,13 +123,13 @@ A Câmara Municipal de Vereadores de São João do Polêsine decreta e promulga 
 
 **X –** regulamentar e fiscalizar a utilização dos logradouros públicos, e, especialmente, nas zonas urbanas, atendendo as necessidades das pessoas portadoras de deficiência:
 
-determinar o itinerário e os pontos de parada dos transportes coletivos em geral;
+a) determinar o itinerário e os pontos de parada dos transportes coletivos em geral;
 
-fixar os locais de estabelecimento de táxis e demais veículos;
+b) fixar os locais de estabelecimento de táxis e demais veículos;
 
-fixar e sinalizar, de acordo com a legislação federal pertinente, as faixas de rolamento do Município, os limites das zonas de silêncio e de trânsito em condições especais;
+c) fixar e sinalizar, de acordo com a legislação federal pertinente, as faixas de rolamento do Município, os limites das zonas de silêncio e de trânsito em condições especais;
 
-disciplinar os serviços de carga e descarga, e fixar a tonelagem máxima permitida a veículos que circulem em suas vias públicas.
+d) disciplinar os serviços de carga e descarga, e fixar a tonelagem máxima permitida a veículos que circulem em suas vias públicas.
 
 **XI –** dispor sobre a limpeza dos logradouros públicos, bem como sobre a coleta e transporte, tratamento e a destinação de resíduos sólidos domiciliares e de limpeza urbana;
 
@@ -991,39 +991,39 @@ e) Revogado. (Redação dada pela Emenda à Lei Orgânica 002/2006)
 
 **I –** decretos, numerados em ordem cronológica, especialmente nos seguintes casos:
 
-regulamentação de lei;
+a) regulamentação de lei;
 
-instituição, modificação e extinção não privativas de lei;
+b) instituição, modificação e extinção não privativas de lei;
 
-provimento e vacância dos cargos de Auxiliares Diretos do Prefeito;
+c) provimento e vacância dos cargos de Auxiliares Diretos do Prefeito;
 
-abertura de créditos extraordinários e, até o limite autorizado por lei, de créditos suplementares e especiais;
+d) abertura de créditos extraordinários e, até o limite autorizado por lei, de créditos suplementares e especiais;
 
-declaração de utilidade ou necessidade pública, ou de interesse social, para efeito de desapropriação ou de servidão administrativa, observada a ressalva do inc. IV do art. 5º desta Lei Orgânica;
+e) declaração de utilidade ou necessidade pública, ou de interesse social, para efeito de desapropriação ou de servidão administrativa, observada a ressalva do inc. IV do art. 5º desta Lei Orgânica;
 
-aprovação de regulamento ou de regimento;
+f) aprovação de regulamento ou de regimento;
 
-permissão de serviços públicos e de uso de bens municipais por terceiros, bem como a respectiva revogação, inclusive dos contratos de concessão dos referidos serviços;
+g) permissão de serviços públicos e de uso de bens municipais por terceiros, bem como a respectiva revogação, inclusive dos contratos de concessão dos referidos serviços;
 
-medidas executórias do Plano Diretor de Desenvolvimento Integrado e dos planos urbanísticos do Município;
+h) medidas executórias do Plano Diretor de Desenvolvimento Integrado e dos planos urbanísticos do Município;
 
 i) Revogado. (Redação dada pela Emenda à Lei Orgânica 002/2006)
 
-fixação e alteração das tarifas ou preços públicos municipais, observado o disposto no art. 40 e seu Parágrafo Único desta Lei Orgânica;
+j) fixação e alteração das tarifas ou preços públicos municipais, observado o disposto no art. 40 e seu Parágrafo Único desta Lei Orgânica;
 
 **II –** portarias, nos seguintes dentre outros casos:
 
-provimento e vacância dos cargos públicos, ressalvada a hipótese da letra “c” do inciso I;
+a) provimento e vacância dos cargos públicos, ressalvada a hipótese da letra “c” do inciso I;
 
-lotação e relotação nos quadros de pessoal;
+b) lotação e relotação nos quadros de pessoal;
 
-autorização para contrato e dispensa de servidores sob o regime da legislação trabalhista;
+c) autorização para contrato e dispensa de servidores sob o regime da legislação trabalhista;
 
-abertura de sindicâncias e processos administrativos, aplicação de penalidades e demais atos individuais relativos a servidores;
+d) abertura de sindicâncias e processos administrativos, aplicação de penalidades e demais atos individuais relativos a servidores;
 
-autorizar o uso, por terceiros, de bens municipais;
+e) autorizar o uso, por terceiros, de bens municipais;
 
-outros casos determinados em lei ou decreto;
+f) outros casos determinados em lei ou decreto;
 
 **III –** ordens de serviço, nos casos de determinações com efeitos exclusivamente internos.
 

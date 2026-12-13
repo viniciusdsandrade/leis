@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7161"
 data: 2010-06-18
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FUNDAÇÃO DELMIRENSE DE APOIO AS CRIANÇAS E ADOLESCENTES &#8211; FUNDACA"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FUNDAÇÃO DELMIRENSE DE APOIO AS CRIANÇAS E ADOLESCENTES – FUNDACA"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/277"

@@ -192,7 +192,7 @@ Para declarar a existência de ativos no exterior é necessário registrar no "C
 
 -País: Informar país de residência, sede ou domicílio do não- residente;
 
--CNAE: Atividade econômica geradora de receitas das pessoas jurídicas, de acordo com a Classificação Nacional de Atividades Econômicas - CNAE-2.0. Aplica-se por analogia aos titulares não- residentes.
+-CNAE: Atividade econômica geradora de receitas das pessoas jurídicas, de acordo com a Classificação Nacional de Atividades Econômicas - CNAE-2.0. Aplica-se por analogia aos titulares não-residentes.
 
 3.3.7.1 Operacionalização do Cadastro
 
@@ -384,7 +384,7 @@ Participação igual ou superior a 10% do capital social de empresas com sede no
 
 Campos:
 
-Receptor não-residente: selecionar, dentre as "Pessoas não- residentes" cadastradas pelo declarante (ver item 3.3.7), a empresa receptora do investimento no exterior.
+Receptor não-residente: selecionar, dentre as "Pessoas não-residentes" cadastradas pelo declarante (ver item 3.3.7), a empresa receptora do investimento no exterior.
 
 Percentual de participação: informar, em percentual, quanto o investimento detido pelo declarante representa no capital social da empresa receptora do investimento.
 

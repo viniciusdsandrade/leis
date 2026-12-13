@@ -25,7 +25,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** Os produtos e os componentes eletro-eletrônicos, considerados como lixos tecnológicos, devem receber uma destinação final adequada que não provoque danos ou impactos negativos ao meio ambiente e à sociedade. , Parágrafo Unico - A responsabilidade pela destinação fiual é solidária entre as empresas que produzam, comercializem ou importem produtos e componentes eletroeletrônicos.
 
-**Art. 2°** Para efeito desta lei, os lixos tecnológicos são aparelhos eletrodomésticos, equipamentos e componentes eletro- eletrônicos de uso doméstico, iudustrial, comercial e de serviços, que estejam em desuso e sujeitos à disposição fiual, como:
+**Art. 2°** Para efeito desta lei, os lixos tecnológicos são aparelhos eletrodomésticos, equipamentos e componentes eletro-eletrônicos de uso doméstico, iudustrial, comercial e de serviços, que estejam em desuso e sujeitos à disposição fiual, como:
 
 I - componentes e periféricos de computadores;
 
@@ -45,7 +45,7 @@ III - neutralização e disposição final apropriada dós componentes tecnológ
 
 **§ 1°** A destinação final do lixo tecnológico deve ser feita em consonãncia com a legislação ambiental e as normas de saúde e segurança pública, respeitando-se as vedações e restrições estabelecidas pelos órgãos públicos competentes.
 
-**§ 2°** No caso de componentes e equipamentos eletro- eletrônicos que contenham metais pesados e/ou substãncias tóxicas, a destinação final deve ser feita mediante a obtenção de licença ambiental expedida pela Secretaria de Estado de Meio Ambiente dos Recursos Hídricos e da Ciência e Tecnologia - SEMARH, que poderá exigir a realização de estudos de impacto ambiental para a autorização.
+**§ 2°** No caso de componentes e equipamentos eletro-eletrônicos que contenham metais pesados e/ou substãncias tóxicas, a destinação final deve ser feita mediante a obtenção de licença ambiental expedida pela Secretaria de Estado de Meio Ambiente dos Recursos Hídricos e da Ciência e Tecnologia - SEMARH, que poderá exigir a realização de estudos de impacto ambiental para a autorização.
 
 **Art. 4°** Os produtos e componentes eletro-eletrônicos comercializados no Estado da Paraíba devem indicar com destaque, na embalagem ou rótulo, as seguintes informações ao consumidor.
 

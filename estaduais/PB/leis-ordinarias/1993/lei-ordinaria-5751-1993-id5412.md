@@ -17,13 +17,13 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 751 , de 11 de junho de 19 93
 
-Fixa o valor do vencimento dos Grupos Ocupacionais que especifica, e dá ou- tras providências .
+Fixa o valor do vencimento dos Grupos Ocupacionais que especifica, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 Art. lO - O valor do vencimento de cada categoria funcional que integra os grupos ocupacionais Serviços Jurídicos, código SEJ-300, e Serviços de Assistência Judiciária, código SAJ- 1400, passa a ser o constante dos Anexos I e II, tabelas 1 e 2.
 
-**Art. 20** - A representação do cargo de Defensor Pú- blico passa a corresponder a dois inteiros do valor do vencimen- to.
+**Art. 20** - A representação do cargo de Defensor Público passa a corresponder a dois inteiros do valor do vencimento.
 
 **Art. 30** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos pecuniários ao dia lo de mar ÇO de 1993.
 

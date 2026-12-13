@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6206"
 data: 2000-12-21
-ementa: "DISPÕE SOBRE O FUNDO DE INCENTIVO À CAPACITAÇÃO DOS PROFISSIONAIS DE EDUCAÇÃO &#8211; FUNCAP, NO ÂMBITO DA SECRETARIA DE ESTADO DA EDUCAÇÃO, E ADOTA PROVIDÊNCIAS CORRELATAS"
+ementa: "DISPÕE SOBRE O FUNDO DE INCENTIVO À CAPACITAÇÃO DOS PROFISSIONAIS DE EDUCAÇÃO – FUNCAP, NO ÂMBITO DA SECRETARIA DE ESTADO DA EDUCAÇÃO, E ADOTA PROVIDÊNCIAS CORRELATAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/184"
@@ -12,8 +12,6 @@ arquivo: "https://sapl.al.al.leg.br/media/sapl/public/normajuridica/2000/184/184
 baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.206, de 21 de dezembro de 2000
-
-EMBED Word.Picture.8
 
 **ESTADO DE ALAGOAS**
 

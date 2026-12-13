@@ -33,4 +33,4 @@ En 27 /\_
 
 Toler 520.
 
-- 2 - publicação, revogados as disposições em contrário. Pelácio do Governo do Estado da Paraíba, em João Pessoa, 9 de naio de 1972; 848 da Proclaneção da Repú- blica.
+- 2 - publicação, revogados as disposições em contrário. Pelácio do Governo do Estado da Paraíba, em João Pessoa, 9 de naio de 1972; 848 da Proclaneção da República.

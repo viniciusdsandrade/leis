@@ -221,7 +221,7 @@ c) item 3.3: internacionalização, inserção (local, regional, nacional) e vis
 
 **Art. 25.** Os conceitos Muito Bom (MB), Bom (B), Regular (R), Fraco (F) e Insuficiente (I) serão atribuídos de acordo com o nível de atendimento às metas, aos indicadores e aos critérios definidos pelas Áreas de avaliação em seus documentos e instrumentos.
 
-**Art. 26.** O conceito final de cada um dos quesitos será dado pela composição dos conceitos atribuídos a cada um de seus itens, que, por sua vez, devem reﬂetir os subitens determinados por Área de avaliação, com seus respectivos pesos.
+**Art. 26.** O conceito final de cada um dos quesitos será dado pela composição dos conceitos atribuídos a cada um de seus itens, que, por sua vez, devem refletir os subitens determinados por Área de avaliação, com seus respectivos pesos.
 
 **Parágrafo único.** Para atribuição dos conceitos a cada item da ficha de avaliação, os membros das Comissões de Avaliação devem analisar os indicadores previamente estabelecidos pela Área para cada item.
 

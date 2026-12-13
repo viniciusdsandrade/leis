@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8324"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3163/text"
 sha256_fonte: "dae089b79f7395e4b1d8dc247134a685c7b2fd1732b6ccd97ffe4bc247b77777"
-sha256_texto: "81b4e757be6c6e7ff64a3fb9d8348e7987add5464b4fbd9e96e57672f7386a74"
+sha256_texto: "f4705e89d1e558b13f3bc5a54dd137b06fbc955b456b7aab6e2c74b576ab254c"
 capturado_em_fonte: "2026-10-27T17:47:30.167727-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -120,17 +120,17 @@ Para efeito do cálculo a que se refere o *caput* deste artigo, serão computada
 
 a)
 
-Ausências injustiﬁcadas e;
+Ausências injustificadas e;
 
 
 b)
 
-Ausências justiﬁcadas ou abonadas quando superiores a 04 (quatro) consecutivas ou não, dentro do período de apuração de concessão do benefício, inclusive atestados médicos e declarações de horários.
+Ausências justificadas ou abonadas quando superiores a 04 (quatro) consecutivas ou não, dentro do período de apuração de concessão do benefício, inclusive atestados médicos e declarações de horários.
 
 
 § 2º
 
-Nos casos de apresentação de atestados e/ou declarações para ﬁns de justiﬁcativa das ausências ou abonos, o empregado público deverá fazê-lo junto ao Setor de Recursos Humanos no prazo máximo de 15 (quinze) dias contados do dia do fato que lhe deu causa.
+Nos casos de apresentação de atestados e/ou declarações para fins de justificativa das ausências ou abonos, o empregado público deverá fazê-lo junto ao Setor de Recursos Humanos no prazo máximo de 15 (quinze) dias contados do dia do fato que lhe deu causa.
 
 
 § 3º
@@ -140,7 +140,7 @@ Nos casos de apresentação de atestados e/ou declarações fora do prazo estabe
 
 § 4º
 
-As declarações de horários apresentadas pelos empregados públicos serão consideradas como falta de 01 (um) dia para ﬁns de cálculo do auxílio alimentação.
+As declarações de horários apresentadas pelos empregados públicos serão consideradas como falta de 01 (um) dia para fins de cálculo do auxílio alimentação.
 
 
 § 5º
@@ -150,7 +150,7 @@ Serão tolerados atrasados de até 15 (quinze) minutos na chegada e saída, e n�
 
 § 6º
 
-O auxílio alimentação não será concedido ao empregado público licenciado para ﬁns eleitorais, bem como para exercer mandato eletivo ou classista.
+O auxílio alimentação não será concedido ao empregado público licenciado para fins eleitorais, bem como para exercer mandato eletivo ou classista.
 
 
 § 7º

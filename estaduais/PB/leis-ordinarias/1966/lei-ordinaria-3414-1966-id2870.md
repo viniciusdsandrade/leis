@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a elevar na base do atual valor mensal do nível IF-5i, (art. 1º da Lei nº 3.218, de ..... 24. 11.64) a pensão concedida à viúva Dona Terezinha Mendes Cavalcanti e aos filhos menores - Carlos, Ary, Alberto, Walter e Ivonete - do ex-Agente Fis cal Martinho Mendes Cavalcanti, pelo Decreto nº 3.367, de 26 de setembro de 1963, "ex-vi" do art. 280, da Lei n° 952, de 5 de novembro de 1953.
 
-**§ 19** - Os filhos do sexo masculino que atingirem a maiori- dade e bem assim, os do sexo feminino que contraírem matrimônio civil, per - derão o direito à pensão de que trata o art. 19 desta Lei.
+**§ 19** - Os filhos do sexo masculino que atingirem a maioridade e bem assim, os do sexo feminino que contraírem matrimônio civil, per - derão o direito à pensão de que trata o art. 19 desta Lei.
 
 § 2? - Para os efeitos dêste artigo, será levado em conta no cálculo da elevação da pensão de que trata, o criterio preceituado no pará - grafo único do mencionado artigo 280, da Lei nº 952, de 5 de novembro d e 1953.
 

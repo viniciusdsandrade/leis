@@ -17,7 +17,7 @@ LEI COMPLEMENTAR Nº 327, DE 17 DE DEZEMBRO DE 2025
 
 Altera a Lei Complementar nº 62, de 26 de dezembro de 2005; a Lei nº 4.261, de 1º de fevereiro de 1989; a
 
-Lei nº 4.548, de 29 de dezembro de 1992; a Lei nº 6.949, de 11 de janeiro de 2017; e institui a contribuição destinada ao Fundo de Desenvolvimento da Infraestrutura Logística do Estado do Piauí - FDI/PI​.
+Lei nº 4.548, de 29 de dezembro de 1992; a Lei nº 6.949, de 11 de janeiro de 2017; e institui a contribuição destinada ao Fundo de Desenvolvimento da Infraestrutura Logística do Estado do Piauí - FDI/PI.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -33,7 +33,7 @@ XII - cessão ao Comitê Gestor do IBS - CGIBS, na forma de Lei Complementar.”
 
 "Art. 37. ................................................................................................
 
-**§ 1º** Somente fará jus à gratiﬁcação pelo exercício de atividade em posto ﬁscal e em agência de atendimento, o servidor que estiver no efetivo desempenho das atribuições do cargo ou função, exceto nas hipóteses previstas nos incisos I a VIII e XII do art. 31.
+**§ 1º** Somente fará jus à gratificação pelo exercício de atividade em posto fiscal e em agência de atendimento, o servidor que estiver no efetivo desempenho das atribuições do cargo ou função, exceto nas hipóteses previstas nos incisos I a VIII e XII do art. 31.
 
 **Art. 2º** Os dispositivos a seguir indicados da Lei nº 4.261, de 1º de fevereiro de 1989, passam a vigorar com as seguintes redações: “Art. 7º ................................................................................................. ..............................................................................................................
 
@@ -59,7 +59,7 @@ a) cuja soma dos valores venais da totalidade dos bens e direitos doados seja ig
 
 **§ 5º** Serão deduzidas da base de cálculo as dívidas do de cujus cuja origem, autenticidade e preexistência à morte possam ser comprovadas na data da abertura da sucessão. .............................................................................................................. ..............................................................................................................
 
-**§ 9º** A base de cálculo para bens móveis e imóveis ﬁnanciados ou adquiridos na modalidade de consórcios é o valor das prestações ou quotas pagas, exceto em relação aos bens acobertados por seguro total, caso em que a base de cálculo é o valor integral do bem.” (NR)
+**§ 9º** A base de cálculo para bens móveis e imóveis financiados ou adquiridos na modalidade de consórcios é o valor das prestações ou quotas pagas, exceto em relação aos bens acobertados por seguro total, caso em que a base de cálculo é o valor integral do bem.” (NR)
 
 “Art. 14. ............................................................................................... .............................................................................................................
 
@@ -77,7 +77,7 @@ a) até 10.000 (dez mil) UFR-PI, 2% (dois por cento);
 
 b) acima de 10.000 (dez mil) UFR-PI, 4% (quatro por cento). .............................................................................................................
 
-**§ 2º** As alíquotas deste imposto serão deﬁnidas com base no valor venal dos bens e direitos transmitidos por quinhão, legado ou doação, respeitada a ressalva do parágrafo anterior quanto à dedução das dívidas do espólio, inclusive na hipótese de liberação de parte dos bens do espólio, por meio de autorização ou alvará judicial.
+**§ 2º** As alíquotas deste imposto serão definidas com base no valor venal dos bens e direitos transmitidos por quinhão, legado ou doação, respeitada a ressalva do parágrafo anterior quanto à dedução das dívidas do espólio, inclusive na hipótese de liberação de parte dos bens do espólio, por meio de autorização ou alvará judicial.
 
 **Art. 3º** Os dispositivos a seguir indicados da Lei nº 4.548, de 29 de dezembro de 1992, passam a vigorar com as seguintes redações:
 
@@ -107,11 +107,11 @@ III - para veículos novos, integralmente, até o 15º (décimo quinto) dia, con
 
 #### CAPÍTULO II DA CONTRIBUIÇÃO DESTINADA AO FUNDO DE DESENVOLVIMENTO DA INFRAESTRUTURA LOGÍSTICA DO ESTADO DO PIAUÍ - FDI/PI
 
-**Art. 6º** Fica instituída a contribuição destinada ao Fundo de Desenvolvimento da Infraestrutura Logística do Estado do Piauí - FDI/PI, vinculado à Secretaria de Estado da Fazenda, na forma prevista no art. 136 do Ato das Disposições Constitucionais Transitórias da Constituição Federal de 1988, destinado a ﬁnanciar o planejamento, estudos, execução, acompanhamento e avaliação de obras e serviços de infraestrutura logística em todo o território piauiense.
+**Art. 6º** Fica instituída a contribuição destinada ao Fundo de Desenvolvimento da Infraestrutura Logística do Estado do Piauí - FDI/PI, vinculado à Secretaria de Estado da Fazenda, na forma prevista no art. 136 do Ato das Disposições Constitucionais Transitórias da Constituição Federal de 1988, destinado a financiar o planejamento, estudos, execução, acompanhamento e avaliação de obras e serviços de infraestrutura logística em todo o território piauiense.
 
 **Parágrafo único.** A contribuição de que trata o caput:
 
-I - será exigida como condição para a fruição, nas hipóteses deﬁnidas em regulamento, de:
+I - será exigida como condição para a fruição, nas hipóteses definidas em regulamento, de:
 
 a) benefício ou incentivo fiscal; e
 
@@ -151,7 +151,7 @@ II - elaborar e aprovar o Plano de Aplicação dos recursos, para cada exercíci
 
 III - deliberar sobre a alienação ou exploração comercial de bens móveis ou imóveis integrados ao seu patrimônio, cujos resultados deverão se reverter ao Fundo;
 
-IV - suspender ou restringir, temporária ou indeﬁnidamente, parcialmente ou na sua totalidade, a utilização de recursos do Fundo, com o objetivo de proteger o seu patrimônio;
+IV - suspender ou restringir, temporária ou indefinidamente, parcialmente ou na sua totalidade, a utilização de recursos do Fundo, com o objetivo de proteger o seu patrimônio;
 
 V - elaborar e alterar o seu regimento interno.
 
@@ -171,7 +171,7 @@ III - o Secretário de Planejamento.
 
 **§ 4°** Será garantida a participação de representantes da sociedade civil nas reuniões do Conselho Gestor, como convidado e sem direito a voto, indicados por entidades com pertinência temática ao FDI/PI.
 
-**Art. 10.** O Poder Executivo ﬁca autorizado a fazer os ajustes orçamentários e financeiros necessários à implementação do FDI/PI.
+**Art. 10.** O Poder Executivo fica autorizado a fazer os ajustes orçamentários e financeiros necessários à implementação do FDI/PI.
 
 **Parágrafo único.** As despesas relativas à operacionalização do FDI/PI serão custeadas com recursos orçamentários do tesouro estadual.
 
@@ -179,7 +179,7 @@ III - o Secretário de Planejamento.
 
 LEI COMPLEMENTAR 327 (0021691014) SEI 00009.012092/2025-57 / pg. 4
 
-**Art. 12.** Os saldos ﬁnanceiros do FDI/PI apurados ao ﬁnal de cada exercício ﬁscal e não comprometidos para o pagamento de restos a pagar, bem como de despesas liquidadas e não pagas do exercício corrente, serão transferidos para o exercício seguinte, a crédito do Fundo.
+**Art. 12.** Os saldos financeiros do FDI/PI apurados ao final de cada exercício fiscal e não comprometidos para o pagamento de restos a pagar, bem como de despesas liquidadas e não pagas do exercício corrente, serão transferidos para o exercício seguinte, a crédito do Fundo.
 
 **Art. 13.** Esta Lei Complementar entra em vigor na data de sua publicação.
 

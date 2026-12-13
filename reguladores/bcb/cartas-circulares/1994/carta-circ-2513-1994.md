@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002513
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas.
 
 Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no inciso IV do item inicial da Carta-Circular n. 2.435, de 27.01.94, comunicamos que:
 
-I - fica alterado o valor-limite dos cheques tro- cados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para R! 89,99 (oitenta e nove reais e noventa e nove centavos), que passara a vigorar a partir da sessao de troca noturna de 05.12.94;
+I - fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para R! 89,99 (oitenta e nove reais e noventa e nove centavos), que passara a vigorar a partir da sessao de troca noturna de 05.12.94;
 
-II - as faixas constantes da transacao PESP550 do SIS- BACEN serao ajustadas, a partir da data-base de 05.12.94, para os se- guintes valores em R!:
+II - as faixas constantes da transacao PESP550 do SISBACEN serao ajustadas, a partir da data-base de 05.12.94, para os seguintes valores em R!:
 
 a) faixa 1: de 0,01 a 11,99;
 
@@ -46,7 +46,7 @@ i) faixa 9: de 125,00 a 139,99;
 
 j) faixa 10: a partir de 140,00;
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 3. Fica revogada a Carta-Circular n. 2.502, de 06.10.94.
 

@@ -51,7 +51,7 @@ no edital de concurso público.
 
 **Art. 8°-A.** As atribuições do cargo de Analista do Ministério Público correspondem a atividades de caráter técnico de nível superior necessárias ao exercício das competências constitucionais, legais e regimentais da Instituição, abrangendo funções de planejamento, execução, supervisão, coordenação, análise e apoio técnico em matérias de interesse institucional, cabendo-lhe, especialmente:
 
-I - planejar, supervisionar, coordenar, executar e avaliar atividades de natureza técnico- administrativa e técnico-jurídica necessárias ao desempenho das funções institucionais;
+I - planejar, supervisionar, coordenar, executar e avaliar atividades de natureza técnico-administrativa e técnico-jurídica necessárias ao desempenho das funções institucionais;
 
 II - elaborar estudos, análises, pesquisas, relatórios, laudos, pareceres, informações e minutas de documentos técnicos e processuais, subsidiando a gestão administrativa e a atuação dos membros;
 
@@ -97,7 +97,7 @@ III - a impossibilidade de investidura em cargo de provimento em comissão no Mi
 
 **Art. 4°** Sem prejuízo do disposto na legislação de regência, aplica-se aos servidores do Ministério Público do Estado de Rondônia o contido no inciso I do art. 131 da Lei Complementar n° 93, de 1993.
 
-**Art. 5°** Observado, no que couber, o teto remuneratório, fica o Procurador-Geral de Justiça autorizado a, mediante juízo de oportunidade e conveniência e conforme disponibilidade orçamentário- financeira, determinar que seja considerado o valor da remuneração mensal global correspondente, incluindo auxílios e vantagens pessoais, como base de cálculo do décimo terceiro, do adicional de férias e da conversão em pecúnia de licença-prêmio, férias, recesso e folgas compensatórias no âmbito do Ministério Público de Rondônia.
+**Art. 5°** Observado, no que couber, o teto remuneratório, fica o Procurador-Geral de Justiça autorizado a, mediante juízo de oportunidade e conveniência e conforme disponibilidade orçamentário-financeira, determinar que seja considerado o valor da remuneração mensal global correspondente, incluindo auxílios e vantagens pessoais, como base de cálculo do décimo terceiro, do adicional de férias e da conversão em pecúnia de licença-prêmio, férias, recesso e folgas compensatórias no âmbito do Ministério Público de Rondônia.
 
 **Art. 6°** Os dispositivos constantes nesta Lei Complementar que tenham impacto financeiro só terão eficácia após ato específico do Procurador-Geral de Justiça, precedido de demonstração individual de disponibilidade orçamentária e financeira, nos moldes exigidos pela Lei de Responsabilidade Fiscal.
 

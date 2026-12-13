@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 83
 
-LEI N.° 4.484 , de 20 de julho Reconhece de utilidade pública a Sociedade CLUBE DE MES, de Cato- lé do Rocha e dá outras providências
+LEI N.° 4.484 , de 20 de julho Reconhece de utilidade pública a Sociedade CLUBE DE MES, de Catolé do Rocha e dá outras providências
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - Fica reconhecido de utilidade publica o CLU PE DE MEs de Catolé do Rocha, deste Estado.
 
-**Art. 29** - Esta Jei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERHO DO ESTADO DA PARAÍBA, en João Pes- soa, 20 de Julho de 1933; 95º da Proclamação da República. FOVIERMADOR LUIZ SÍLVIO RAPALHO SECREMEIO DO INTERIOR E JUSTIÇA
+**Art. 29** - Esta Jei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERHO DO ESTADO DA PARAÍBA, en João Pessoa, 20 de Julho de 1933; 95º da Proclamação da República. FOVIERMADOR LUIZ SÍLVIO RAPALHO SECREMEIO DO INTERIOR E JUSTIÇA
 
 ! PUBLICADO NO D. OFICIAL DESTA DATA

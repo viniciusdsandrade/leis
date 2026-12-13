@@ -21,9 +21,9 @@ LEI N.2.115, de 1:2 de Cutubro Autoriza o Govêrno do Es tado a conceder pensão
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a conceder a D. Maria da Glória de Almeida, viúva do ex-(ficial de Justiça, Belísio Jo- sé de Almeida, uma pensão mensal de (d) 5.000,00 (cinco mil cruzeiros).
+**Art. 1º** - Fica o Governo do Estado autorizado a conceder a D. Maria da Glória de Almeida, viúva do ex-(ficial de Justiça, Belísio José de Almeida, uma pensão mensal de (d) 5.000,00 (cinco mil cruzeiros).
 
-**Art. 2º** - Para fazer face ao que dispõe o artigo anteri- or, fica o Chefe do Executivo autorizado a abrir o crédito especial necessá- rio para ocorrer às despesas da presente Lei.
+**Art. 2º** - Para fazer face ao que dispõe o artigo anterior, fica o Chefe do Executivo autorizado a abrir o crédito especial necessário para ocorrer às despesas da presente Lei.
 
 **Art. 3º** - Esta Lei entrará en vigor na data de sua publi cação, revogadas as disposições em contrárior- Palácio do Covarno do Estado da Piraíba, em João Pessoa, 12 de Cutubro de 1961; 72º da Proclamação da Répública. .
 

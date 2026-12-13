@@ -19,7 +19,7 @@ LEI foi publicada no DOL,
 
 :.s,~!L-SL;2f!1( -'L.d:±í c" 'g,\_;[g~ \_\_ Gerênc!a Exocutiva de Registro ~-'1 ,\,,' ~ legi8laçao da Casa Civil do Governadúr
 
-ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa -de Epi-tácio Pessoa
+ESTADO DA PARAiBA ASSEMBLÉIA LEGISLATIVA Casa -de Epitácio Pessoa
 
 9.593
 

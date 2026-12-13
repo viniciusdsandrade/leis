@@ -23,7 +23,7 @@ LEI NO 4.377, DE 14 DE MAIO DE 1982, E DA OUTRAS PEOVIDENCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica modificado o artigo 99, da Lei nọ 4.377, de 14 de maio de 1982, que passa a vigorar com a seguinte redação: "Art. 90. A gratificação de produtividade, institui da pelo artigo 40, da Lei n° 3.600, de 14 de novembro de 1969, serã atribuída mediante o sistema de pontos, até o limite de 200 (duzentos), correspondendo, cada um, a 0,02 (dois centésimos) do vencimento do cargo de Agente Fiscal da Fazenda Estadual, Codigo TAF-501.1; Parãgrafo Unico - A gratificação de que trata este artigo podera ser atribuída aos funcionarios creden- ciados na forma prevista no parágrafo unico do arti- go 604, do Regulamento do Sistema Tributário Estadu al - RSTE, aprovado pelo Decreto no 8.473 de 23 de abril de 1980 .
+**Art. 10** - Fica modificado o artigo 99, da Lei nọ 4.377, de 14 de maio de 1982, que passa a vigorar com a seguinte redação: "Art. 90. A gratificação de produtividade, institui da pelo artigo 40, da Lei n° 3.600, de 14 de novembro de 1969, serã atribuída mediante o sistema de pontos, até o limite de 200 (duzentos), correspondendo, cada um, a 0,02 (dois centésimos) do vencimento do cargo de Agente Fiscal da Fazenda Estadual, Codigo TAF-501.1; Parãgrafo Unico - A gratificação de que trata este artigo podera ser atribuída aos funcionarios credenciados na forma prevista no parágrafo unico do artigo 604, do Regulamento do Sistema Tributário Estadu al - RSTE, aprovado pelo Decreto no 8.473 de 23 de abril de 1980 .
 
 **Art. 20** - Continuam em vigor as disposições do Decre to no 8.460, de 18 de abril de 1980, com suas modificações posteriores
 

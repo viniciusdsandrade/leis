@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136936
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136936"
-sha256_texto: "ddacd4bb04b41874d306ebb7671fed6ac275dbc07f641f3beea09aca410deed6"
+sha256_texto: "051a267351ee180792724741c753abc449987610f8fa6d72ba4b90ff74e9d4a8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 60, de 26 de março de 2024
@@ -56,7 +56,7 @@ Trata-se de consulta sobre a interpretação da legislação tributária apresen
 
 dezembro de 2003 (art. 3º, II), especificamente no tocante ao alegado direito de creditamento dos valores relativos a despesas da consulente com publicidade e marketing digital, como se pode observar de alguns trechos extraídos da petição (fls. 8 a 15): “Os referidos gastos com publicidade e marketing, no caso concreto da Consulente, podem ser divididos em dois grupos, a saber: os gastos que se destinam a gerar, diretamente, novas transações por intermédio de seus aplicativos, isto é, que viabilizam e instrumentalizam a prestação de serviço pela Consulente [1º Grupo]; e os dispêndios que possuem como objetivo principal a fixação da marca da Consulente junto ao seu público-alvo (usuários e clientes dos aplicativos) [2º Grupo].
 
-1º Grupo: os gastos com publicidade e marketing que se destinam a gerar novas transações (marketing de performance). Parte dos gastos incorridos pela Consulente com publicidade e marketing destina- se a gerar diretamente novas transações junto aos usuários dos aplicativos e, consequentemente, gerar novos serviços prestados pela Consulente aos seus clientes (motoristas/entregadores parceiros e estabelecimentos/restaurantes credenciados). É o que a Consulente denomina internamente como Marketing de Performance.
+1º Grupo: os gastos com publicidade e marketing que se destinam a gerar novas transações (marketing de performance). Parte dos gastos incorridos pela Consulente com publicidade e marketing destina-se a gerar diretamente novas transações junto aos usuários dos aplicativos e, consequentemente, gerar novos serviços prestados pela Consulente aos seus clientes (motoristas/entregadores parceiros e estabelecimentos/restaurantes credenciados). É o que a Consulente denomina internamente como Marketing de Performance.
 
 Tais gastos são incorridos pela Consulente a fim de que ela possa dispor, mediante a utilização de mídias digitais, de canais que permitem o deslocamento direto de usuários aos seus aplicativos. É o que ocorre, por exemplo, quando determinada pessoa que eventualmente esteja navegando em portais digitais se depara com um “anúncio” (mídia) da Consulente e, apenas por meio de um clique, é direcionada aos seus aplicativos, impulsionando uma nova transação.
 
@@ -142,7 +142,7 @@ fabricação de bens destinados à venda ou de prestação de serviços (Lei nº
 
 causalidade não está atrelado à sua atividade precípua, ou seja, ao processo produtivo relacionado ao produto ou serviço.
 
-43. O raciocínio proposto pelo “teste da subtração” a revelar a essencialidade ou relevância do item é como uma aferição de uma “conditio sine qua non” para a produção ou prestação do serviço. Busca-se uma eliminação hipotética, suprimindo- se mentalmente o item do contexto do processo produtivo atrelado à atividade empresarial desenvolvida. Ainda que se observem despesas importantes para a empresa, inclusive para o seu êxito no mercado, elas não são necessariamente essenciais ou relevantes, quando analisadas em cotejo com a atividade principal desenvolvida pelo contribuinte, sob um viés objetivo.
+43. O raciocínio proposto pelo “teste da subtração” a revelar a essencialidade ou relevância do item é como uma aferição de uma “conditio sine qua non” para a produção ou prestação do serviço. Busca-se uma eliminação hipotética, suprimindo-se mentalmente o item do contexto do processo produtivo atrelado à atividade empresarial desenvolvida. Ainda que se observem despesas importantes para a empresa, inclusive para o seu êxito no mercado, elas não são necessariamente essenciais ou relevantes, quando analisadas em cotejo com a atividade principal desenvolvida pelo contribuinte, sob um viés objetivo.
 
 44. Decerto, sob a ótica do produtor, não haveria sentido em fazer despesa desnecessária (que não fosse relevante ou essencial do ponto de vista subjetivo, como se houvesse uma menor eficiência no seu processo produtivo), mas adotar o conceito de insumo sob tal prisma implicaria elastecer demasiadamente seu conceito, o que foi, evidentemente, rechaçado no julgado. Esse tipo de despesa – importante para o produtor – configura custo da empresa, mas não se qualifica como insumo dentro da sistemática de creditamento de PIS/COFINS. Ainda que se possa defender uma importância global desse tipo de custo para a empresa, não há importância dentro do processo produtivo da atividade-fim desempenhada pela empresa.”
 

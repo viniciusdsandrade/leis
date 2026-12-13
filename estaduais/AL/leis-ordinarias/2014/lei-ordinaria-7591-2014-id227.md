@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7591"
 data: 2014-03-25
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FEDERAÇÃO ALAGOANA DE JUDÔ &#8211; FAJU."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FEDERAÇÃO ALAGOANA DE JUDÔ – FAJU."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/227"

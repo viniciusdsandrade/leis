@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153489
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153489/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153489"
-sha256_texto: "b984c63b1d6b0f6cacab9b1b2eeed339e6817fa7e08d65cbba3f5f6f3f5bb133"
+sha256_texto: "66080c59b3f56264e0a48aacfe36387fdd026ddac2b1fbb8207b4159ca9d3f05"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -75,7 +75,7 @@ ii. caso o Consulente necessite vender algum desses três apartamentos adquirido
 
 com a venda da chácara, existe alguma carência temporal?
 
-iii. o genitor do Consulente poderá realizar a mesma operação com a própria cota- parte dele?
+iii. o genitor do Consulente poderá realizar a mesma operação com a própria cota-parte dele?
 
 FUNDAMENTOS
 

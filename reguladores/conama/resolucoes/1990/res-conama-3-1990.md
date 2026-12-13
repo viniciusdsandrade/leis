@@ -22,7 +22,7 @@ Correlações: · Complementa a Resolução no 5/89
 
 Dispõe sobre padrões de qualidade do ar, previstos no PRONAR.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso II, do Art. 6º, da Lei nº 7.804, de 18 de julho de 1989, e tendo em vista o disposto na Lei nº 8.028, de 12 de abril de 1990, Decreto nº 99.274, de 6 de junho de 1990 e, Considerando a necessidade de ampliar o número de poluentes atmosféricos passíveis de monitoramento e controle no País; Considerando que a Portaria GM 0231, de 27 de abril de 1976, previa o estabeleci- mento de novos padrões de qualidade do ar quando houvesse informação científica a respeito; Considerando o previsto na Resolução CONAMA nº 5, de 15 de junho de 1989, que instituiu o Programa Nacional de Controle da Qualidade do Ar “PRONAR”, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso II, do Art. 6º, da Lei nº 7.804, de 18 de julho de 1989, e tendo em vista o disposto na Lei nº 8.028, de 12 de abril de 1990, Decreto nº 99.274, de 6 de junho de 1990 e, Considerando a necessidade de ampliar o número de poluentes atmosféricos passíveis de monitoramento e controle no País; Considerando que a Portaria GM 0231, de 27 de abril de 1976, previa o estabelecimento de novos padrões de qualidade do ar quando houvesse informação científica a respeito; Considerando o previsto na Resolução CONAMA nº 5, de 15 de junho de 1989, que instituiu o Programa Nacional de Controle da Qualidade do Ar “PRONAR”, resolve:
 
 **Art. 1o** São padrões de qualidade do ar as concentrações de poluentes atmosféricos que, ultrapassadas, poderão afetar a saúde, a segurança e o bem-estar da população, bem como ocasionar danos à flora e à fauna, aos materiais e ao meio ambiente em geral.
 
@@ -84,7 +84,7 @@ a) Padrão Primário 1 - concentração média aritmética anual de 100 (cem) mi
 
 b) Padrão Secundário 1- concentração média aritmética anual de 100 (cem) microgramas por metro cúbico de ar. 2 - concentração média de 1 (uma) hora de 190 (cento e noventa) microgramas por metro cúbico de ar.
 
-**Art. 4o** Ficam estabelecidos os seguintes métodos de amostragem e análise dos po- luentes atmosféricos a serem definidos nas respectivas Instruções Normativas:
+**Art. 4o** Ficam estabelecidos os seguintes métodos de amostragem e análise dos poluentes atmosféricos a serem definidos nas respectivas Instruções Normativas:
 
 a) Partículas Totais em Suspensão - Método de Amostrador de Grandes Volumes ou
 
@@ -92,15 +92,15 @@ Método Equivalente.
 
 b) Fumaça - Método da Refletância ou Método Equivalente.
 
-c) Partículas Inaláveis - Método de Separação Inercial/Filtração ou Método Equiva- lente.
+c) Partículas Inaláveis - Método de Separação Inercial/Filtração ou Método Equivalente.
 
 d) Dióxido de Enxofre - Método de Pararonasilina ou Método Equivalente.
 
 e) Monóxido de Carbono - Método do Infra-Vermelho não Dispersivo ou Método Equivalente. f ) Ozônio - Método da Quimioluminescência ou Método Equivalente.
 
-g) Dióxido de Nitrogênio - Método da Quimioluminescência ou Método Equivalen- te.
+g) Dióxido de Nitrogênio - Método da Quimioluminescência ou Método Equivalente.
 
-§ 1o Constitui-se Método de Referência, os métodos aprovados pelo Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO e, na ausência deles, os recomendados pelo IBAMA como os mais adequados e que deva ser utilizado preferen- cialmente.
+§ 1o Constitui-se Método de Referência, os métodos aprovados pelo Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO e, na ausência deles, os recomendados pelo IBAMA como os mais adequados e que deva ser utilizado preferencialmente.
 
 § 2o Poderão ser adotados métodos equivalentes aos métodos de referência, desde que aprovados pelo IBAMA.
 
@@ -110,7 +110,7 @@ g) Dióxido de Nitrogênio - Método da Quimioluminescência ou Método Equivale
 
 **Art. 6o** Ficam estabelecidos os Níveis de Qualidade do Ar para elaboração do Plano de Emergência para Episódios Críticos de Poluição do Ar, visando providências dos governos de estado e dos municípios, assim como de entidades privadas e comunidade geral, com o objetivo de prevenir grave e iminente risco à saúde da população.
 
-§ 1o Considera-se Episódio Crítico de Poluição do Ar a presença de altas concentra- ções de poluentes na atmosfera em curto período de tempo, resultante da ocorrência de condições meteorológicas desfavoráveis à dispersão dos mesmos.
+§ 1o Considera-se Episódio Crítico de Poluição do Ar a presença de altas concentrações de poluentes na atmosfera em curto período de tempo, resultante da ocorrência de condições meteorológicas desfavoráveis à dispersão dos mesmos.
 
 § 2o Ficam estabelecidos os Níveis de Atenção, Alerta e Emergência, para a execução do Plano.
 
@@ -118,13 +118,13 @@ g) Dióxido de Nitrogênio - Método da Quimioluminescência ou Método Equivale
 
 § 4o As providências a serem tomadas a partir da ocorrência dos Níveis de Atenção e de Alerta têm por objetivo evitar o atingimento do Nível de Emergência.
 
-§ 5o O Nível de Atenção será declarado quando, prevendo-se a manutenção das emis- sões, bem como condições meteorológicas desfavoráveis à dispersão dos poluentes nas 24 (vinte e quatro) horas subseqüentes, for atingida uma ou mais das condições a seguir enumeradas:
+§ 5o O Nível de Atenção será declarado quando, prevendo-se a manutenção das emissões, bem como condições meteorológicas desfavoráveis à dispersão dos poluentes nas 24 (vinte e quatro) horas subseqüentes, for atingida uma ou mais das condições a seguir enumeradas:
 
 a) concentração de dióxido de enxofre (SO2), média de 24 (vinte e quatro) horas, de 800 (oitocentos) microgramas por metro cúbico;
 
 b) concentração de partículas totais em suspensão, média de 24 (vinte e quatro) horas, de 375 (trezentos e setenta e cinco) microgramas por metro cúbico;
 
-c) produto, igual a 65x103, entre a concentração de dióxido de enxofre (SO2) e a con- centração de partículas totais em suspensão - ambas em microgramas por metro cúbico, média de 24 (vinte e quatro) horas;
+c) produto, igual a 65x103, entre a concentração de dióxido de enxofre (SO2) e a concentração de partículas totais em suspensão - ambas em microgramas por metro cúbico, média de 24 (vinte e quatro) horas;
 
 d) concentração de monóxido de carbono (CO), média de 08 (oito) horas, de 17.000 (dezessete mil) microgramas por metro cúbico (15 ppm);
 
@@ -136,7 +136,7 @@ cinqüenta) microgramas por metro cúbico.
 
 h) concentração de dióxido de nitrogênio (NO2), média de 1 (uma) hora, de 1130 (um mil cento e trinta) microgramas por metro cúbico.
 
-§ 6o O Nível de Alerta será declarado quando, prevendo-se a manutenção das emis- sões, bem como condições meteorológicas desfavoráveis à dispersão de poluentes nas 24 (vinte e quatro) horas subseqüentes, for atingida uma ou mais das condições a seguir enumeradas:
+§ 6o O Nível de Alerta será declarado quando, prevendo-se a manutenção das emissões, bem como condições meteorológicas desfavoráveis à dispersão de poluentes nas 24 (vinte e quatro) horas subseqüentes, for atingida uma ou mais das condições a seguir enumeradas:
 
 a) concentração de dióxido de enxofre (SO2), média de 24 (vinte e quatro) horas, 1.600 (um mil e seiscentos) microgramas por metro cúbico;
 
@@ -178,6 +178,6 @@ h) concentração de dióxido de nitrogênio (NO2), média de 1 (uma) hora de 3.
 
 item 2, subitem 2.3, da Resolução CONAMA nº 5/89, serão adotados os padrões primários de qualidade do ar estabelecidos nesta Resolução.
 
-**Art. 9o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário. JOSÉ A. LUTZENBERGER - Presidente do Conselho TÂNIA MARIA TONELLI MUNHOZ - Secretária-Executiva
+**Art. 9o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário. JOSÉ A. LUTZENBERGER - Presidente do Conselho TÂNIA MARIA TONELLI MUNHOZ - Secretária-Executiva
 
 NOTA: Republicada para trazer incorreção na numeração dos artigos (versão original no DOU no 158, de 16 de agosto de 1990, pág. 15518-15519) Este texto não substitui o publicado no DOU, de 22 de agosto de 1990.

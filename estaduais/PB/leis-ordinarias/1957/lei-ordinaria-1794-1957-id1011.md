@@ -19,11 +19,11 @@ baixado_em: 2026-10-13
 
 LEI N° 1.794, DE 23 DE DEZEMBRO DE 1957. neficente de Mamanguape • da tras providencias,
 
-O Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica reconhecida de utilidade publica a Socieda de Beneficente da cidade de Mamanguape.
 
-**Art. 28** - É concedida à referida Instituição, una subven- ção anual de @ 12.000,00 (doze m11 cruzeiros).
+**Art. 28** - É concedida à referida Instituição, una subvenção anual de @ 12.000,00 (doze m11 cruzeiros).
 
 **Art. 38** - O Poder Executivo fica autorizado a abrir, no correntes exercício, o crédito especial en igual importância, denti- nado ao cumprimento desta lei.
 

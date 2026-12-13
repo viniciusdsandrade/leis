@@ -35,7 +35,7 @@ V- implantar e Fortalecer comitês de prevenção do óbito materno, fetal e inf
 
 VI – publicizar informações sobre a gravidade das mortes maternas, fetais e infantis, com ênfase nas causas e efeitos sociais e de saúde e as formas de evitá-las;
 
-VII – promover ações adequadas de assistência qualificada ao planejamento reprodutivo, ao pré-natal, ao parto e puérperio, ao nascimento, ao crescimento e ao desenvolvimento da criança de zero aos doze meses e combate às mortes maternas, fetais e infantis com busca ativa, cadastramento e atendimento domiciliar de puérperas e recém- nascidos, para o devido acompanhamento; e
+VII – promover ações adequadas de assistência qualificada ao planejamento reprodutivo, ao pré-natal, ao parto e puérperio, ao nascimento, ao crescimento e ao desenvolvimento da criança de zero aos doze meses e combate às mortes maternas, fetais e infantis com busca ativa, cadastramento e atendimento domiciliar de puérperas e recém-nascidos, para o devido acompanhamento; e
 
 VIII – assegurar o direito das pessoas que gestam à assistência baseada em boas práticas e evidencias científicas, de atenção ao planejamento reprodutivo, ao pré-natal, ao parto e puérperio, ao nascimento, ao crescimento e ao desenvolvimento da criança de zero aos doze meses.
 

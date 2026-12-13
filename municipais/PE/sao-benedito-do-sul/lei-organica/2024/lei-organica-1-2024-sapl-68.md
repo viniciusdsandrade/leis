@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saobeneditodosul.pe.leg.br/norma/68"
 fonte_texto: "https://sapl.saobeneditodosul.pe.leg.br/media/sapl/public/normajuridica/2025/68/leiorganicaatualizada.pdf"
 sha256_fonte: "20ed0cd90133e836691fe1fbe23bbaeea8fc3649304cc5c21e1b3f49fa8e6321"
-sha256_texto: "0ded1469f5fde967d138aeb398a120d7bd380fb36740fe936bd138fe6b9639d5"
+sha256_texto: "2d6c126ff405e1a320f30419fab05888fa5d3ed185799349decd525e1a11b244"
 baixado_em: "2026-10-15"
 ---
 
@@ -808,7 +808,7 @@ Seção 111
 
 Da Instalação e do Funcionamento da Legislatura
 
-**Art. 28.** A Câmara Municipal reunir-se-á no dia 1 de janeiro do primeiro ano da legislatura subsequente ao ano da eleição, para dar posse aos Vereadores, Prefeito, Vice- prefeito.
+**Art. 28.** A Câmara Municipal reunir-se-á no dia 1 de janeiro do primeiro ano da legislatura subsequente ao ano da eleição, para dar posse aos Vereadores, Prefeito, Vice-prefeito.
 
 **Art. 29.** Sob a presidência do Vereador mais votado na última eleição, os demais Vereadores prestarão compromisso e tomarão posse, cabendo ao Presidente, a seguinte leitura do compromisso: "Prometo manter, defender e cumprir a Constituição da República Federativa do Brasil e a deste Estado, respeitar as leis, promover o bem coletivo e exercer o meu cargo sob a inspiração das tradições de lealdade, bravura e patriotismo do povo pernambucano" .
 
@@ -1704,7 +1704,7 @@ VI - deixar de apresentar à Câmara, no devido tempo, e em forma regular a prop
 
 VII - descumprir o orçamento aprovado para o exerci cio financeiro;
 
-VIII - praticar contra expressa disposição em lei, ato de sua competência ou omitir- se de sua prática;
+VIII - praticar contra expressa disposição em lei, ato de sua competência ou omitir-se de sua prática;
 
 IX - omitir-se ou negligenciar na defesa dos bens e rendas, direitos e interesses do Município, sujeitos à administração da Prefeitura;
 
@@ -3242,7 +3242,7 @@ VI - segurança social.
 
 I - ampla participação das juventudes na vida política do País;
 
-II - liberdade e direito de manifestação, expressão, reunião, informação e auto- organização das mais diversas identidades culturais da sociedade civil;
+II - liberdade e direito de manifestação, expressão, reunião, informação e auto-organização das mais diversas identidades culturais da sociedade civil;
 
 III - inexistência de qualquer forma de discrirrúnação ideológica, étnica, religiosa, de gênero ou de orientação sexual;
 

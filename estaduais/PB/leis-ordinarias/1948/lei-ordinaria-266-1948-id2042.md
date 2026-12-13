@@ -29,7 +29,7 @@ b) executar o plano de abastecimento de agua das cidades do interior, a que se r
 
 c) cooperar com as administrações municipais no estudo e execução de serviços de abastecimento de agua, e saneamento urbano;
 
-d) realizar estudos e obras especiais que fo- rem ordenadas pelo Governo.
+d) realizar estudos e obras especiais que forem ordenadas pelo Governo.
 
 **Art. 20** - O D.S.E. tem a seguinte organização:
 
@@ -37,13 +37,13 @@ Publicado no dia 16 de dezempro currentE, tu ++- ÁRIO OFICIAL. Secretaria do Go
 
 - 2 - Diretoria Secção de Organização e Controle Saneamento de João Pessoa Saneamento de Campina Grande Serviços de Abastecimento de agua do interior do Estado.
 
-**Art. 38** - A' Secção de Organização e C o n tro- le (S.0.C.) compete :
+**Art. 38** - A' Secção de Organização e C o n trole (S.0.C.) compete :
 
 a) estudar, projetar, executar e fiscalizar as obras afetas ao D.S.E.;
 
-b) projetar as obras necessárias ao aperfeiçoa- mento, extensão ou ampliação dos serviços existentes;
+b) projetar as obras necessárias ao aperfeiçoamento, extensão ou ampliação dos serviços existentes;
 
-c) fiscalizar os serviços de saneamento e de a- bastecimento de agua, subordinados ao D.S.E.
+c) fiscalizar os serviços de saneamento e de abastecimento de agua, subordinados ao D.S.E.
 
 **Art. 42** - Ao Saneamento de João Pessoa (S.J.P.) • ao Saneamento de Campina Grande (S.C.G.) compete :
 
@@ -55,7 +55,7 @@ c) estudar o seu funcionamento e prover as suas necessidades.
 
 **Art. 58** - O S.J.P. e S.C.G. são constituidos, ca da um, de : Divisão Técnica Divisão Administrativa
 
-**§ 12** - A' Divisão Técnica (D.T.) compete manter, conservar, estudar, projetar, executar e fiscalizar os servi- ços a cargo do respectivo Saneamento, e compreende : Secção de Agua
+**§ 12** - A' Divisão Técnica (D.T.) compete manter, conservar, estudar, projetar, executar e fiscalizar os serviços a cargo do respectivo Saneamento, e compreende : Secção de Agua
 
 - 3 - Secção de Esgôto Oficinas.
 
@@ -63,11 +63,11 @@ c) estudar o seu funcionamento e prover as suas necessidades.
 
 **Art. 68** - Os Serviços de Abastecimento de A- gua, no interior, serão organizados à medida que forem sendo concluidas as respectivas instalações.
 
-**Art. 72** - O DeS.E., o S.J.P. e o S.C.G. serão dirigidos por engenheiros civis, de preferência especializa- dos em obras de saneamento.
+**Art. 72** - O DeS.E., o S.J.P. e o S.C.G. serão dirigidos por engenheiros civis, de preferência especializados em obras de saneamento.
 
 **Art. 80** - São criados os seguintes cargos em comissão: um Diretor, padrão 1, do D.S.E. e dois de Adminig trador, padrão I, respectivamente, do S.J.P. e do S.C.G.
 
-**Art. 90** - Ficam extintos dois cargos de Dirg tor, padrão 1, lotados no Saneamento de João Pessoa e Sanea- mento de Campina Grande.
+**Art. 90** - Ficam extintos dois cargos de Dirg tor, padrão 1, lotados no Saneamento de João Pessoa e Saneamento de Campina Grande.
 
 **Art. 10** - Os projetos de saneamento (agua e esgôto) nas cidades ou lugares outros do Estado, quando de 1 niciativa local, deverão ser préviamente submetidos ao Gover no do Estado, que os fará examinar pelo D.S.E., e não serão postos en execução antes de aprovados pelo Govêrno.
 

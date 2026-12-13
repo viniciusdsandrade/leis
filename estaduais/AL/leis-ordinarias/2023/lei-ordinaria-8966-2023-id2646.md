@@ -19,7 +19,7 @@ DISPÕE SOBRE A ESCOLHA DOS MEMBROS DO CONSELHO SUPERIOR DA FUNDAÇÃO DE AMPARO
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do art. 89 da Constituição Estadual, promulga a seguinte Lei:
 
-**Art. 1º** O Conselho Superior será presidido pelo Diretor Presidente da FAPEAL e compor- se-á de 13 (treze) membros, sendo nato o Secretário de Estado da Ciência, da Tecnologia e da Inovação e 12 (doze) membros nomeados pelo Governador do Estado, com a seguinte composição:
+**Art. 1º** O Conselho Superior será presidido pelo Diretor Presidente da FAPEAL e compor-se-á de 13 (treze) membros, sendo nato o Secretário de Estado da Ciência, da Tecnologia e da Inovação e 12 (doze) membros nomeados pelo Governador do Estado, com a seguinte composição:
 
 I – Diretor Presidente da FAPEAL;
 

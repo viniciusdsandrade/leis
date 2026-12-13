@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.177 , de 30 de agosto de 19a9
 
-Concede abono provisório e dá outras provi- dências.
+Concede abono provisório e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 19** - ~ concedido aos servidore s estaduais , civis e militares , ativos e inativos da Administr ação Direta do Poder Executi- vo, um abono de NCz$ 129,00 (cento e vinte e nove cruzados novos), à ca- da nível ou referência de venciment o, soldo ou provento, para o mês de agosto.
+**Art. 19** - ~ concedido aos servidore s estaduais , civis e militares , ativos e inativos da Administr ação Direta do Poder Executivo, um abono de NCz$ 129,00 (cento e vinte e nove cruzados novos), à cada nível ou referência de venciment o, soldo ou provento, para o mês de agosto.
 
 **Art. 29** - O benefício desta Lei será concedido aos servidore s das autarquia s, dos órgãos de regime especial e fundações , mediante Decreto do Chefe do Poder Executivo .
 

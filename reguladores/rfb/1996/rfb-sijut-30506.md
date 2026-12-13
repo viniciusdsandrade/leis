@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/30506/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/30506/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "30506"
-sha256_texto: "8b74600d93daea76fd4f42891b86237e366103f75e1ac8e7c1dac506620fc4a5"
+sha256_texto: "26a7a4672560cb404fa40d06893ae2d423052972bafdd84330dbf6d1538f8499"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 1973, de 30 de dezembro de 1996
@@ -31,7 +31,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, e tendo em vista
 
 **Art. 4º** Alterar a jurisdição fiscal da ALF - Porto de Salvador (BA) para incluir as modificações decorrentes da criação da IRF - Aeroporto Internacional Dois de Julho (BA), conforme especificação abaixo :
 
-Unidade Jurisdição ALF-Porto de Salvador(BA) Zonas Primárias do Porto de Salva- dor e do Porto de Aratu, Termi- nais Marítimos em Candeias, em Ma- dre de Deus, de Simões Filho e de Camamu. Recintos Alfandegados de Zona Se- cundária IRF-Aeroporto Internacional Dois de Julho(BA) Zona Primária do Aeroporto Inter- nacional Dois de Julho (BA) Unidade Jurisdição ALF-Porto de Salvador(BA) Zonas Primárias do Porto de Salva- dor e do Porto de Aratu, Termi- nais Marítimos em Candeias, em Ma- dre de Deus, de Simões Filho e de Camamu. Recintos Alfandegados de Zona Se- cundária IRF-Aeroporto Internacional Dois de Julho(BA) Zona Primária do Aeroporto Inter- nacional Dois de Julho (BA)
+Unidade Jurisdição ALF-Porto de Salvador(BA) Zonas Primárias do Porto de Salvador e do Porto de Aratu, Terminais Marítimos em Candeias, em Madre de Deus, de Simões Filho e de Camamu. Recintos Alfandegados de Zona Secundária IRF-Aeroporto Internacional Dois de Julho(BA) Zona Primária do Aeroporto Internacional Dois de Julho (BA) Unidade Jurisdição ALF-Porto de Salvador(BA) Zonas Primárias do Porto de Salvador e do Porto de Aratu, Terminais Marítimos em Candeias, em Madre de Deus, de Simões Filho e de Camamu. Recintos Alfandegados de Zona Secundária IRF-Aeroporto Internacional Dois de Julho(BA) Zona Primária do Aeroporto Internacional Dois de Julho (BA)
 
 **Art. 5º** Esta Portaria entra em vigor na data de sua publicação.
 

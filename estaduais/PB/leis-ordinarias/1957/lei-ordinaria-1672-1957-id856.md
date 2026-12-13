@@ -27,4 +27,4 @@ O Presidente da Assembléia fas saber que o Poder legia lativo do Estado decreta
 
 **Art. 28** - Fica o Poder Executivo autorizado a concedor ao Serviço Crus Branca-Amarela, uma subvenção anual de $ 48.000,00 (quarenta e oito nil cruzeiros), e a abrir o crédito especial neces sário à cobertura da despesa ora criada.
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléla Legislativa do Istado da Paraíba, 19 de Março de 1957. Raus tamandy a Punk PRESIDENTE 28 SECRETÁRIO PUBLICADA D.I. DE 22-Março-1957
+**Art. 38** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléla Legislativa do Istado da Paraíba, 19 de Março de 1957. Raus tamandy a Punk PRESIDENTE 28 SECRETÁRIO PUBLICADA D.I. DE 22-Março-1957

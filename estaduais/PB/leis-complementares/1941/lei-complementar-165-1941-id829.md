@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA Decreso lei 165d027 de obaio do 104/1 Aprova o Regulamento da Polícia Civil do Estado e dá outras providências. O Interventor Federal: u- sando das atribuições que lhe conferem a Constituição da repubiica e o
 
-Decreto-lei n° 1.202, de 8 de abril de 1939, art. 68, inciso IV, e CONSIDERANDO a necessidade de ser dado novo regulamento d Polícia Civil do Estado, até agora regida por leis que não correspondem á atuali dade; CONSIDERANDO que a Constituição de 10 de Novembro proporciona meios seguros contra os atentados as novas instituições, tornando-se indispensa- vel um aparelhamento e organização capazes para manter a segurança pública; CONSIDERANDO que uma nova distribuição de serviços entre Delegacias especialisadas, com atribuições definidas e peculiares á sua natureza tor- na a polícia mais eficiente na repressão e prevenção ao crime; DECRETA :
+Decreto-lei n° 1.202, de 8 de abril de 1939, art. 68, inciso IV, e CONSIDERANDO a necessidade de ser dado novo regulamento d Polícia Civil do Estado, até agora regida por leis que não correspondem á atuali dade; CONSIDERANDO que a Constituição de 10 de Novembro proporciona meios seguros contra os atentados as novas instituições, tornando-se indispensavel um aparelhamento e organização capazes para manter a segurança pública; CONSIDERANDO que uma nova distribuição de serviços entre Delegacias especialisadas, com atribuições definidas e peculiares á sua natureza torna a polícia mais eficiente na repressão e prevenção ao crime; DECRETA :
 
 Art. 1e - Fica aprovado o Regulamento da Polícia Civil do Estado, que a êste acompanha.
 
@@ -29,9 +29,9 @@ G. P. - SECRETARIA DO INTERIOR E SEGURANÇA POBLICA REGULAMENTO DA POLÍCIA CIVI
 
 ### TÍTULO I Da Polícia do Estado
 
-CAPÍTULO I Da organização e fina Art. l° - O serviço de policia, sob a suprema direção do Inter- ventor Federal no Estado, é subordinado a Secretaria do Interior e Se gurança Pública e imediatamente superintendido pelo Chefe de Policia.
+CAPÍTULO I Da organização e fina Art. l° - O serviço de policia, sob a suprema direção do Interventor Federal no Estado, é subordinado a Secretaria do Interior e Se gurança Pública e imediatamente superintendido pelo Chefe de Policia.
 
-**Art. 2°** - A polícia é administrativa ou preventiva e judiciária, sendo exercida pelas autoridades policiais, nos limites de suas atri- buições.
+**Art. 2°** - A polícia é administrativa ou preventiva e judiciária, sendo exercida pelas autoridades policiais, nos limites de suas atribuições.
 
 Art. 3e - A policia administrativa ou preventiva compreende atos indispensáveis a manutenção da ordem e segurança publica e dele- sa do regime contra a pregação de idéas e a prática de atos que visem modificá-lo ou destruí-lo.
 
@@ -91,9 +91,9 @@ IV - Os Delegados de Municípios, no território déstes.
 
 V - Os Sub-delegados, no território dos distritos.
 
-VI - Os Comissários, no território das Delegacias a que per- tencerem.
+VI - Os Comissários, no território das Delegacias a que pertencerem.
 
-VII - Os agentes da autoridade policial, no local onde estive- rem servindo.
+VII - Os agentes da autoridade policial, no local onde estiverem servindo.
 
 VIII - O Inspetor de Polícia Marítima, no porto de Cabedelo. designar qualquer autoridade para, em diligencia, funcionar fora da,
 
@@ -117,17 +117,17 @@ e) - pela situação do objeto do crime.
 
 **§ 3º** - Nas infrações continuadas, ou permanentes, a competencia será determinada pelo lugar em que houver cessado a continuação ou a permanência.
 
-**§ 4°** - Nas infrações cometidas nos limites de duas ou mais Dele- gacias, será competente o Delegado que primeiro tomar conhecimento do fato.
+**§ 4°** - Nas infrações cometidas nos limites de duas ou mais Delegacias, será competente o Delegado que primeiro tomar conhecimento do fato.
 
 **Art. 14** - A competência é determinada pelo domicilio ou residên cia do indiciado, quando não for conhecido o lugar da infração. § único - Não se conhecendo o domicílio ou residência do indicia do, será competente o Delegado do lugar onde éle se encontrar. rt. 15 - A competencia pela natureza da infração e de um ou d utro Delegado da Capital, nos termos dos arts. 2 e 22 do presente re gulamento.
 
 **Art. 16** - A competência será determinada pela residência do ofen dido, quando os dispositivos antecedentes, do presente capitulo, não pu derem ser aplicados. rt. 17 - A competência do Delegado do municipio prevalecera só- re a de Sub-delegado de distrito; a dos Delegados da Capital sôbre dos Delegados de município.
 
-**Art. 18** - Os conflitos de jurisdição policial serão resolvidos, de plano, pelo Chefe de Polícia. 9 1° - Os instrumentos dos atos praticados serão juntos ao pro- cesso instaurado pela autoridade competente.
+**Art. 18** - Os conflitos de jurisdição policial serão resolvidos, de plano, pelo Chefe de Polícia. 9 1° - Os instrumentos dos atos praticados serão juntos ao processo instaurado pela autoridade competente.
 
 **§ 2°** - Poderá a autoridade policial praticar quaisquer investi- gaçoes, mesmo em caso alheio a sua jurisdição, remetendo o resultado á autoridade competente. SECÇÃO II Do Secretário da Segurança
 
-**Art. 19** - Compete ao Secretário da Segurança Pública: Nomear os Sub-delegados dos Distritos e Suplentes dês- tes e de Delegados dos Municipios, ficando reservada ao Interventor Fe deral, no Estado, a nomeação dos Delegados da Capital, dos Municípios, bem assim dos Comissários. CREÇÃO III
+**Art. 19** - Compete ao Secretário da Segurança Pública: Nomear os Sub-delegados dos Distritos e Suplentes dêstes e de Delegados dos Municipios, ficando reservada ao Interventor Fe deral, no Estado, a nomeação dos Delegados da Capital, dos Municípios, bem assim dos Comissários. CREÇÃO III
 
 **Art. 20** - Compete ao Chefe de Polícia:
 
@@ -137,7 +137,7 @@ II - Expedir instruções e portarias sobre os serviços a seu car 80;
 
 G. P. - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA
 
-III - Ministrar ao Interventor Federal e ao Secretário do In- terior e Segurança Pública as informações, esclarecimentos e sugestões que se tornarem necessários;
+III - Ministrar ao Interventor Federal e ao Secretário do Interior e Segurança Pública as informações, esclarecimentos e sugestões que se tornarem necessários;
 
 IV - Exercer imediata inspeção de todos serviços policiais; or ero de investigado e tora do mais rio
 
@@ -149,11 +149,11 @@ VII - Organizar, anualmente, o relatório dos serviços a seu car- 80;
 
 VIII - Apresentar ao Secretário do Interior e Segurança Pública, no prazo legal, o orçamento das despêsas do ano seguinte;
 
-IX - Inspecionar as prisões e determinar as medidas e providên cias que as circunstancias exigirem, quanto a segurança e salubridade prisõas, dos présto os e tratamento dos prêsos, ouvindo aos detentos que solici- tarem audiência para ésse fim;
+IX - Inspecionar as prisões e determinar as medidas e providên cias que as circunstancias exigirem, quanto a segurança e salubridade prisõas, dos présto os e tratamento dos prêsos, ouvindo aos detentos que solicitarem audiência para ésse fim;
 
 X - Determinar a transferência de detentos e condenados de uma para outra prisão, de acôrdo com a requisição ou autorização do juiz competente;
 
-XI - Dirigir a Chefatura de Polícia e superintender a adminis- tração das repartições subordinadas;
+XI - Dirigir a Chefatura de Polícia e superintender a administração das repartições subordinadas;
 
 XII - Intervir em qualquer inquérito policial, determinando as medidas e diligências que julgar convenientes;
 
@@ -169,7 +169,7 @@ XVII - Requisitar os oficiais e praças necessários aos serviços da Polícia;
 
 XVIII - Julgàr pedidos de cancelamento de notas existentes no Ins tituto de Identificação e Estatística e no Arquivo Criminal;
 
-XIX - Determinar a abertura de inquéritos policiais ou adminis- trativos; delegados, e prive e carela, e gameras e de delado, a das civis e fiscais do tráfego e quaisquer outros funcionários subordi- nados á Polícia;
+XIX - Determinar a abertura de inquéritos policiais ou administrativos; delegados, e prive e carela, e gameras e de delado, a das civis e fiscais do tráfego e quaisquer outros funcionários subordinados á Polícia;
 
 XXI - Conceder férias e licenças aos funcionários subordinados á Chefatura de Policia;
 
@@ -181,9 +181,9 @@ xxill - Conhecer, em grau de recurso, das penas discipinares im- ostas pelas aut
 
 XXIV - Delegar a qualquer dos Delegados da Capital as atribuições do cargo, em caso de necessidade e temporariamente;
 
-XXV - Autorizar qualquer autoridade policial a entrar no distri- to de outra, praticando as diligências necessárias;
+XXV - Autorizar qualquer autoridade policial a entrar no distrito de outra, praticando as diligências necessárias;
 
-XXVI - Visitar, pessoalmente e por seus agentes, os navios e em- barcações, nos termos das leis vigentes;
+XXVI - Visitar, pessoalmente e por seus agentes, os navios e embarcações, nos termos das leis vigentes;
 
 XXVII - Dirigir o Registro de Estrangeiros;
 
@@ -193,13 +193,13 @@ Art. 2l - Compete ao Delegado da Ordem Politica e Social, obser- , e o artigo 12
 
 II - Processar as licenças para o uso e porte de armas;
 
-III - Exercer a censura prévia da imprensa e do teatro, do cine- matógrafo e da rádio-difusão, e proibir, quando necessário, a circula- ção, a difusão ou representação;
+III - Exercer a censura prévia da imprensa e do teatro, do cine- matógrafo e da rádio-difusão, e proibir, quando necessário, a circulação, a difusão ou representação;
 
 IV - Fiscalizar as reuniões das sociedades e sindicatos;
 
-V - Organizar o prontuário de extremistas e anarquistas; partamentos qualquer estabelecimento esse ener albergues, hospedarias, pensões, a- quando a compe- te da República;
+V - Organizar o prontuário de extremistas e anarquistas; partamentos qualquer estabelecimento esse ener albergues, hospedarias, pensões, a- quando a compete da República;
 
-VIII - Capturar os criminosos condenados pelo Tribunal de Segu- rança Nacional e exercer vigilância especial para prevenir os crimes de sua alçada.
+VIII - Capturar os criminosos condenados pelo Tribunal de Segurança Nacional e exercer vigilância especial para prevenir os crimes de sua alçada.
 
 IX - Designar o local de reuniões públicas;
 
@@ -219,9 +219,9 @@ e) crimes contra a fé pública;
 
 f) crimes contra a Fazenda Pública;
 
-g) crimes contra a segurança dos meios de transporte ou comu- nicação (Consolidação das Leis Penais, Livro II, Cap. II, Tit. I11);
+g) crimes contra a segurança dos meios de transporte ou comunicação (Consolidação das Leis Penais, Livro II, Cap. II, Tit. I11);
 
-h) crimes contra a saúde pública; 1) crimes contra o livre gozo e exercício dos direitos indivi- duais (Livro II, Tit. IV, da Consolidação das Leis Penais); 1) contravenções do fabrico e uso de armas. sociedades secre- ilegal da arte tipográfica (Consolidação das Leis Penais, Li- tas e uso vro III, Cap. V, VIII e IX);
+h) crimes contra a saúde pública; 1) crimes contra o livre gozo e exercício dos direitos individuais (Livro II, Tit. IV, da Consolidação das Leis Penais); 1) contravenções do fabrico e uso de armas. sociedades secre- ilegal da arte tipográfica (Consolidação das Leis Penais, Li- tas e uso vro III, Cap. V, VIII e IX);
 
 k) crimes contra liberdade de culto religioso, praticados no território de sua jurisdição.
 
@@ -247,7 +247,7 @@ c) crimes contra a segurança da pessõa e vida (Consolidação das Leis Penais,
 
 d) acidentes ocorridos na via pública;
 
-e) sôbre o crime de lenocínio, ultraje público ao pudor e sub- tração e abandono de menores, previstos os dois primeiros nos Caps. III e V do Título VIII, e último no Cap. IV do Tit. IX, tudo do Livro II da Consolidação das Leis Penais; 1) quaisquer outros crimes e contravenções que não estiverem compreendidos nas atribuições do Delegado de Ordem Politica e Social;
+e) sôbre o crime de lenocínio, ultraje público ao pudor e subtração e abandono de menores, previstos os dois primeiros nos Caps. III e V do Título VIII, e último no Cap. IV do Tit. IX, tudo do Livro II da Consolidação das Leis Penais; 1) quaisquer outros crimes e contravenções que não estiverem compreendidos nas atribuições do Delegado de Ordem Politica e Social;
 
 VII - Dirigir a Polícia de costume; •avaços de assistência policial aos doen-
 
@@ -261,13 +261,13 @@ IX - Fiscalizar a prostituição em todas as suas modalidades. SECÇÃO V
 
 **Art. 25** - Compete aos Comissários de Polícia:
 
-I - Auxiliar aos Delegados em todos os serviços afetos ás reg pectivas Delegacias; contravenção de que tiverem noticia, procedendo as investigações nece procedendo as investigações neces- sárias e dando de tudo ciência aos Delegados;
+I - Auxiliar aos Delegados em todos os serviços afetos ás reg pectivas Delegacias; contravenção de que tiverem noticia, procedendo as investigações nece procedendo as investigações necessárias e dando de tudo ciência aos Delegados;
 
 III - Tomar providências sôbre a abertura de inquéritos; mais
 
 IV - Escrever, em livro próprio, as ocorrências e fatos importantes do dia, de acôrdo com as anotações fornecidas pelo "perma nentem da Delegacia;
 
-V - Receber as queixas das quais os Delegados não pssam to- mar conhecimento pessoalmente;
+V - Receber as queixas das quais os Delegados não pssam tomar conhecimento pessoalmente;
 
 VI - Comparecer diariamente ao expediente das Delegacias, e ex traordinariamente, a estas, quando necessário;
 
@@ -283,7 +283,7 @@ IV - Fazer o policiamento de embarcações de qualquer natureza;
 
 V - Auxiliar as autoridades policiais na repressão ao crime;
 
-VI - Socorrer ou mandar socorrer náufragos nas aguas territo- riais do Estado;
+VI - Socorrer ou mandar socorrer náufragos nas aguas territoriais do Estado;
 
 VII - Auxiliar as autoridades fiscais na cobrança de impostos e taxas e na repressão ao contrabando;
 
@@ -301,7 +301,7 @@ II - Auxiliar aos Delegados e Sub-delegados na manutenção da ordem pública, s
 
 #### CAPÍTULO V Das nomeações, promoções, posse, demisaões, substituições, transferência e incompatibilidades. SECÇÃO I Das nomeações
 
-**Art. 28** - O Chefe de Policia, os Delegados, os Comissarios e in- vestigadores serão de livre nomeação do Interventor Federal. § único - Os Suplentes serão em número de três para cada Delega- cia ou Sub-delegacia, exceto as Delegacias da Capital, que não terão suplentes.
+**Art. 28** - O Chefe de Policia, os Delegados, os Comissarios e investigadores serão de livre nomeação do Interventor Federal. § único - Os Suplentes serão em número de três para cada Delegacia ou Sub-delegacia, exceto as Delegacias da Capital, que não terão suplentes.
 
 **Art. 29** - Os Diretores ou Chefes de Repartições, os chefes ou en carregados de secção e os funcionários auxiliares das autoridades poli
 
@@ -311,19 +311,19 @@ II - Auxiliar aos Delegados e Sub-delegados na manutenção da ordem pública, s
 
 **Art. 31** - As promoções dos funcionários efetivos serão feitas de acôrdo com as leis vigentes. SECÇÃO III De posse de exercício
 
-**Art. 32** - As autoridades policiais deverão tomar posse e en- trar em exercício das respectivas funções dentro de 15 dias, a con- tar da publicação do ato. único - Quando, por conveniência do servigo, não for publice lo o ato, contar-se-á êsse prazo da assinatura da portaria.
+**Art. 32** - As autoridades policiais deverão tomar posse e entrar em exercício das respectivas funções dentro de 15 dias, a contar da publicação do ato. único - Quando, por conveniência do servigo, não for publice lo o ato, contar-se-á êsse prazo da assinatura da portaria.
 
 **Art. 33** - O compromisso será prestado:
 
 I - O do Chefe de Polícia, perante o Interventor Federal;
 
-II - O dos Delegados da Capital, perante o Secretario do In- terior e Segurança Publica; 1 - O dos demais Delegados, sub-delegados, Diretores de Ca- ela, Suplentes de Delegados e Carcereiros, perante o Chete de Poll- cia ou Juíz de Vireito da Comarca. SECÇÃO IV Das demissões
+II - O dos Delegados da Capital, perante o Secretario do Interior e Segurança Publica; 1 - O dos demais Delegados, sub-delegados, Diretores de Ca- ela, Suplentes de Delegados e Carcereiros, perante o Chete de Poll- cia ou Juíz de Vireito da Comarca. SECÇÃO IV Das demissões
 
 **Art. 34** - O Chefe de Polfcia, os Delegados, Sub-delegados, que- plentes, Investigadores, Comissários e os Diretores de serviço não tiverem sido nomeados em caráter efetivo, são demissíveis ad na-
 
-**Art. 35** - Os demais funcionários, autoridades e agentes de au- toridades poderão sêr exonerados pela forma estabelecida na legisla- ção vigente. SECÇÃO V Das substituições
+**Art. 35** - Os demais funcionários, autoridades e agentes de autoridades poderão sêr exonerados pela forma estabelecida na legislação vigente. SECÇÃO V Das substituições
 
-**Art. 36** - Nas faltas e impedimentos temporários serão substi- tuidos:
+**Art. 36** - Nas faltas e impedimentos temporários serão substituidos:
 
 -10- G. P. - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA
 
@@ -331,7 +331,7 @@ a) O Chefe de Polícia, pelo Delegado da Ordem Política e So cial.
 
 b) O Delegado da Ordem Política e Social, pelo Delegado de Investigações e Capturas.
 
-c) O Delegado de Investigações e Capturas por pessõa desig- nada pelo Interventor Federal.
+c) O Delegado de Investigações e Capturas por pessõa designada pelo Interventor Federal.
 
 d) Os Delegados dos municípios e Sub-delegados dos distritos pelos respectivos Suplentes. SECÇÃO VI Das transferências e incompatibilidades
 
@@ -345,7 +345,7 @@ d) Os Delegados dos municípios e Sub-delegados dos distritos pelos respectivos 
 
 ### TÍTULO II Do expediente da Chefatura de Polícia CAPITULO I Da organisação e fins
 
-**Art. 41** - Os serviços de expediente da Polícia Civil ficam ins- talados na Chefatura de Polícia, sob a imediata orientação do Chefe de Polícia.
+**Art. 41** - Os serviços de expediente da Polícia Civil ficam instalados na Chefatura de Polícia, sob a imediata orientação do Chefe de Polícia.
 
 **Art. 42** - Os serviços compreendem:
 
@@ -353,7 +353,7 @@ d) Os Delegados dos municípios e Sub-delegados dos distritos pelos respectivos 
 
 I - O expediente geral e a correspondência oficial do Chefe de Polícia. substituição, transferencia, ferias e icenças de autoridades neraçao, substituição, transferência, policiais e quaisquer outros funcionários subordinados á Chefatura de Polícia.
 
-III - A lavratura das portarias de quaisquer outros atos emana- dos do Chefe de Polícia.
+III - A lavratura das portarias de quaisquer outros atos emanados do Chefe de Polícia.
 
 IV - A relação de tôdas as autoridades policiais e funcionários públicos subordinados á Chefatura de Polícia.
 
@@ -365,7 +365,7 @@ VII - O registro de estrangeiros e demais serviços atinentes a êstes.
 
 VIII - A publicação de atos destinados a ésse fim.
 
-IX - Organização de elementos necessários ao relatório do Che- fe de Polícia.
+IX - Organização de elementos necessários ao relatório do Chefe de Polícia.
 
 X - Os trabalhos da portaria.
 
@@ -381,7 +381,7 @@ XV - O movimento da Tesouraria da Chefatura.
 
 XVI - Licenças sobre jogos.
 
-XVII - Aquisição, guarda e distribuição de todo o material des- tinado a Chefatura de Polícia.
+XVII - Aquisição, guarda e distribuição de todo o material destinado a Chefatura de Polícia.
 
 XVIII - Informações sôbre matéria criminal.
 
@@ -391,7 +391,7 @@ XX - Expedição de guias de prêsos.
 
 XXI - Expedição de escolta em diligência.
 
-XXII - Todo e qualquer ato ou providência que, pela sua nature- za, esteja afeto á Chefatura de Polícia.
+XXII - Todo e qualquer ato ou providência que, pela sua natureza, esteja afeto á Chefatura de Polícia.
 
 #### CAPÍTULO II DO PessoaL
 
@@ -431,13 +431,13 @@ XIV - Vinte Investigadores de 3ª classe.
 
 **Art. 44** - Ao encarregado do expediente incumbe:
 
-I - Preparar o expediente para assinatura do Chefe de Polí- cia;
+I - Preparar o expediente para assinatura do Chefe de Polícia;
 
 II - A publicação de portarias;
 
 III - O que fôr relativo á mendicidade, hospitais, asilos e casas de caridade;
 
-IV - A organização de índice, por assunto, de todas as porta- rias, leis e decretos de interesse da polícia;
+IV - A organização de índice, por assunto, de todas as portarias, leis e decretos de interesse da polícia;
 
 V - O que se referir a detenções, prisões e extradições;
 
@@ -457,7 +457,7 @@ XII - Certidão em geral;. SECÇÃO II
 
 -13- G. P. - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA SECÇÃO II Dos escriturários
 
-**Art. 45** - Aos escriturários compete a execução de todo e qual- quer serviço que lhe seja distribuído pelo Chefe de Policia, de acor do com as necessidades da repartição. SECÇÃO III Do recebedor
+**Art. 45** - Aos escriturários compete a execução de todo e qualquer serviço que lhe seja distribuído pelo Chefe de Policia, de acor do com as necessidades da repartição. SECÇÃO III Do recebedor
 
 **Art. 46** - Ao recebedor compete:
 
@@ -499,13 +499,13 @@ V - Praticar todo e qualquer ato inerente ás suas funções. SECÇÃO VI Do con
 
 I - Fazer o asseio da Repartição;
 
-II - Atender aos chamados do Chefe de Polícia e demais fun- cionários em suas respectivas mêsas;
+II - Atender aos chamados do Chefe de Polícia e demais funcionários em suas respectivas mêsas;
 
 III - Receber e encaminhar as partes que tiverem interesse a tratar na Chefatura;
 
 IV - Zelar o prédio e o material da repartição;
 
-V - Cumprir qualquer ordem do Chefe de Polícia ou dos encar- regados de serviço, a que se refere o art. 44, dentro das respectivas atribuições. TITULO III Dos diversos serviços policiais
+V - Cumprir qualquer ordem do Chefe de Polícia ou dos encarregados de serviço, a que se refere o art. 44, dentro das respectivas atribuições. TITULO III Dos diversos serviços policiais
 
 #### CAPÍTULO I Natureza dos serviços
 
@@ -523,29 +523,29 @@ IV - Passaportes.
 
 V - Ajuntamentos de qualquer natureza.
 
-VI - Prontuário e fichário dos criminosos. CAPITULO II Do fabrico, comércio e depósito de materiais inflamáveis, armas, minições e produtos químicos, agressivos ou corrosivos, e explo- sivos.
+VI - Prontuário e fichário dos criminosos. CAPITULO II Do fabrico, comércio e depósito de materiais inflamáveis, armas, minições e produtos químicos, agressivos ou corrosivos, e explosivos.
 
-**Art. 51** - O fabrico, comércio e depósito de materiais inflamá- expio vos depende de rola autoriaço da rola, e pora ves belecida nêste regulamento. § único - Não se compreendem na disposição dêste artigo a pro- ução do comercio de material de guerra de qualquer natureza, a respei o do qual se observara o disposto no artigo 15, inciso V, da Consti- tuição Federal.
+**Art. 51** - O fabrico, comércio e depósito de materiais inflamá- expio vos depende de rola autoriaço da rola, e pora ves belecida nêste regulamento. § único - Não se compreendem na disposição dêste artigo a pro- ução do comercio de material de guerra de qualquer natureza, a respei o do qual se observara o disposto no artigo 15, inciso V, da Constituição Federal.
 
-**Art. 52** - A pessoa, sociedade, empresa ou firma que quizer usar qualquer das atividades previstas no artigo antecedente, deverá soli- citar a necessária autorização.
+**Art. 52** - A pessoa, sociedade, empresa ou firma que quizer usar qualquer das atividades previstas no artigo antecedente, deverá solicitar a necessária autorização.
 
 § 1ª - O requerimento para a obtenção da licença será instruido com folha corrida do requerente e as seguintes declarações: nacionali ade, estado civil, idade, profissão e o local onde pretende negociar se éste se destina á importação, exportação, ou estabelecer depósito e fabricação ou venda por atacado ou a varejo.
 
 **§ 2°** - As licenças deverão ser renovadas anualmente, pagando a parte interessada a taxa que fôr estabelecida.
 
-§ 3ª - O licenciado assinará o respectivo termo de responsabili- dade que será devidamente arquivado, para fins de direito. Ate, ficar sujeita a premane te amoreiago poticia artigo an- tecedente, ficará
+§ 3ª - O licenciado assinará o respectivo termo de responsabilidade que será devidamente arquivado, para fins de direito. Ate, ficar sujeita a premane te amoreiago poticia artigo antecedente, ficará
 
 **Art. 54** - Não é permitido a nenhum estabelecimento que comercie total ou parcialmente com qualquer dos artigos previstos no presente capitulo, funcionar fóra das horas estabelecidas para fechamento das casas comerciais.
 
 **Art. 55** - O fabrico e importação de explosivos em geral, suas matérias primas e os produtos mencionados no presente Regulamento só será permitido para fins industriais.
 
-**Art. 56** - Todas as pessoas ou firmas licenciadas previstas no artigo 51 são obrigadas a comunicar mensalmente á Delegacia de Ordem Politica e Social ou á Delegacia do município onde estiverem estabe- lecidas, até o dia 5 de cada mês, o estoque que possuem e as transa- ções efetuadas durante o mês anterior.
+**Art. 56** - Todas as pessoas ou firmas licenciadas previstas no artigo 51 são obrigadas a comunicar mensalmente á Delegacia de Ordem Politica e Social ou á Delegacia do município onde estiverem estabelecidas, até o dia 5 de cada mês, o estoque que possuem e as transações efetuadas durante o mês anterior.
 
-**Art. 57** - Nenhuma pessoa, sociedade, emprêsa ou firma, podera retirar da Alfândega, suas dependências e armazena ferroviarios, vo- lumes, etc., contendo materiais explosivos, inflamáveis, armar, muni- gões e produtos correlatos, previstos no presente Regulamento, sem pré via autorização da polícia.
+**Art. 57** - Nenhuma pessoa, sociedade, emprêsa ou firma, podera retirar da Alfândega, suas dependências e armazena ferroviarios, volumes, etc., contendo materiais explosivos, inflamáveis, armar, muni- gões e produtos correlatos, previstos no presente Regulamento, sem pré via autorização da polícia.
 
 -16- G. P. - SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA
 
-§ 1ª - O pedido de autorização será dirigido ao Delegado de Or- dem Politica e Social juntando ao mesmo, além de uma cópia da fatura consular ou uma via do despacho da Alrandega, uma relação descrimina- iva e que contenha as seguintes declaracões:
+§ 1ª - O pedido de autorização será dirigido ao Delegado de Ordem Politica e Social juntando ao mesmo, além de uma cópia da fatura consular ou uma via do despacho da Alrandega, uma relação descrimina- iva e que contenha as seguintes declaracões:
 
 a) - Quantidade ou espécie de volume;
 
@@ -561,13 +561,13 @@ f) - valor das mercadorias;
 
 g) - país de origem;
 
-h) - pais de procedência; 1) - nome e nacionalidade do navio que transportou as merca- dorias;
+h) - pais de procedência; 1) - nome e nacionalidade do navio que transportou as mercadorias;
 
 j) - data do embarque;
 
 k) - armazem ou trapiche onde as mesmas se acham; 1) - se se destinam ao próprio importador ou a outrem.
 
-**§ 2°** - A abertura dos volumes sera realizada perante um autori- dade policial designada para isso, a qual assistira a conferência, si o achar conforme as declarações do parágrafo anterior, passará, em se guida, um certificado de comprovação numa das guias acima referidas.
+**§ 2°** - A abertura dos volumes sera realizada perante um autoridade policial designada para isso, a qual assistira a conferência, si o achar conforme as declarações do parágrafo anterior, passará, em se guida, um certificado de comprovação numa das guias acima referidas.
 
 **§ 3°** - Não coincidindo a conferência com as declarações de que trata o artigo. mente seladas e com as seguintes declarações:
 
@@ -587,39 +587,39 @@ g) - destino;
 
 h) - designação do meio de transporte; 1) - data em que pretende efetuar o embarque.
 
-**§ 19** - Concedida a autorização será designado um funcionário pa- ra assistir a embalagem, selagem e transporte dos volumes para os arma zens de embarque.
+**§ 19** - Concedida a autorização será designado um funcionário para assistir a embalagem, selagem e transporte dos volumes para os arma zens de embarque.
 
 § 2ª - Quando o transporte se efetuar por estrada de rodagem, o funcionário assistirá o carregamento do veículo que fizer o transpor-
 
-- 17- G. P. -- SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA te, anotando seu respectivo número, nome do condutor e logar do regis- tro. gue a parte, pasegulas do funcionas e que as tira entalar entra- e a terceira ficara arquivada na Delegacia de Ordem pontica e portai
+- 17- G. P. -- SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA te, anotando seu respectivo número, nome do condutor e logar do registro. gue a parte, pasegulas do funcionas e que as tira entalar entra- e a terceira ficara arquivada na Delegacia de Ordem pontica e portai
 
 **Art. 59** - Nas entregas de mercadorias efetuadas dentro do Estado, serão observadas as mesmas disposições do artigo anterior. de matérias explosivas, inflamáveis, armas, munições e cos agressivos ou corrosivos. pécie, tipo ou genes, e sumições a pessoas menores du embriagadae. es- rT. 61 - E'
 
-**Art. 62** - A polícia fará a apreensão de armas e munições e produ- tos químicos previstos nêste Regulamento pertencentes a sociedade, pes- soa, emprêsa ou firma não licenciada. será feita preenchimento das fora me deia e os casos pre vistos nêste Regulamento.
+**Art. 62** - A polícia fará a apreensão de armas e munições e produtos químicos previstos nêste Regulamento pertencentes a sociedade, pessoa, emprêsa ou firma não licenciada. será feita preenchimento das fora me deia e os casos pre vistos nêste Regulamento.
 
 **Art. 63** - O Delegado de Ordem Política e Social fará publicar a- fiscalização policial.
 
-**Art. 64** - Ninguem poderá estabelecer depósito de matérias explosi- vas fóra dos logares previamente designados pela polícia.
+**Art. 64** - Ninguem poderá estabelecer depósito de matérias explosivas fóra dos logares previamente designados pela polícia.
 
-**Art. 65** - Os grandes depósitos e fábricas de matérias explosivas só poderão ser localisados em distância nunca inferior a quinhentos me- tros de qualquer ponto povoado.
+**Art. 65** - Os grandes depósitos e fábricas de matérias explosivas só poderão ser localisados em distância nunca inferior a quinhentos metros de qualquer ponto povoado.
 
-**Art. 66** - Nenhum depósito poderá receber maior quantidade de ma- térias explosivas, além da estritamente estipulada na respectiva licen- ga policial.
+**Art. 66** - Nenhum depósito poderá receber maior quantidade de matérias explosivas, além da estritamente estipulada na respectiva licen- ga policial.
 
 **Art. 67** - As licenças para depósito de matérias explosivas fóra serão concedidas, após o exame do local, sistema, material empregado na construção, segurança, capacidade e aprovação da planta.
 
-**Art. 68** - Os depósitos de matérias explosivas não licenciados se- rão considerados clandestinos e terão as mercadorias apreendidas pela polícia. irt. 69 - As construções ou pedreiras nao poderao ter em deposi- to qualquer quantidade de matérias explosivas, além da estritamente es- tipulada na licença concedida pela polícia. § único - Em caso de infração, além da multa imposta, a polícia fará a apreensão dos materiais em depósito e cassará à licença conce- rt. 70 - Os pedidos de licença para aquisição de materiais ex- losivos destinados ás construçoes, pedrelras, etc., gerão feitos con a designação no fim e local onde a parte interessada pretende empregar o material que vai adquirir.
+**Art. 68** - Os depósitos de matérias explosivas não licenciados serão considerados clandestinos e terão as mercadorias apreendidas pela polícia. irt. 69 - As construções ou pedreiras nao poderao ter em deposito qualquer quantidade de matérias explosivas, além da estritamente estipulada na licença concedida pela polícia. § único - Em caso de infração, além da multa imposta, a polícia fará a apreensão dos materiais em depósito e cassará à licença conce- rt. 70 - Os pedidos de licença para aquisição de materiais ex- losivos destinados ás construçoes, pedrelras, etc., gerão feitos con a designação no fim e local onde a parte interessada pretende empregar o material que vai adquirir.
 
-**Art. 71** - Os construtores, proprietários de pedreiras e os encar- regados de fógo, deverão assinar na polícia um termo de responsabilida-
+**Art. 71** - Os construtores, proprietários de pedreiras e os encarregados de fógo, deverão assinar na polícia um termo de responsabilida-
 
 -18- G. P. -- SECRETARIA DO INTERIOR E SEGURANÇA PÚBLICA de pelo material explosivo adquirido para ser empregado.
 
-**Art. 72** - As matérias explosivas, quando imprestáveis, deficien- tes ou imperfeitas, depois de convenientemente examinadas pelos funcio narios designados pela Delegacia de Ordem Politica e Social, serão 1- nutilizados por éstes na presença dos seus responsáveis ou proprietá-
+**Art. 72** - As matérias explosivas, quando imprestáveis, deficientes ou imperfeitas, depois de convenientemente examinadas pelos funcio narios designados pela Delegacia de Ordem Politica e Social, serão 1- nutilizados por éstes na presença dos seus responsáveis ou proprietá-
 
-**Art. 73** - Nenhuma condução ou meio de transporte poderá transi- tar com matérias explosivas, sem que se faça acompanhar da competente guia ou licença policial. CAPITULO III Uso e porte de armas
+**Art. 73** - Nenhuma condução ou meio de transporte poderá transitar com matérias explosivas, sem que se faça acompanhar da competente guia ou licença policial. CAPITULO III Uso e porte de armas
 
 **Art. 74** - Ninguem poderá possuir ou conduzir arma de f8go, sem estar devidamente licenciado pela polícia.
 
-§ 1ª - São consideradas clandestínas e sujeitas á apreensão, pe- la autoridade policial, tadas as armas que não estejam devidamente l1- cenciadas. 2g - Não se compreendem nas disposições déste artigo as autori dades policiais e seus auxiliares, as judiciárias e administrativas en diligências, os oficiais e praças, na conformidade dos seus respecti- vos regulamentos.
+§ 1ª - São consideradas clandestínas e sujeitas á apreensão, pela autoridade policial, tadas as armas que não estejam devidamente l1- cenciadas. 2g - Não se compreendem nas disposições déste artigo as autori dades policiais e seus auxiliares, as judiciárias e administrativas en diligências, os oficiais e praças, na conformidade dos seus respectivos regulamentos.
 
 **Art. 75** - As armas obedecerão as seguintes classificações:
 
@@ -633,9 +633,9 @@ d) - Armas de sport (caça ou tiro ao alvo).
 
 **§ 1°** - São consideradas armas e munições proibidas:
 
-a) - As armas cujo cano ou corona se desmontam em vários pe- daços;
+a) - As armas cujo cano ou corona se desmontam em vários pedaços;
 
-b) - As partes metálicas (tubos redutores) que possam ser em- pregados em armas de importação permitida, aumentando-lhes assim grande- mente o poder mortífero;
+b) - As partes metálicas (tubos redutores) que possam ser empregados em armas de importação permitida, aumentando-lhes assim grande- mente o poder mortífero;
 
 c) - As armas de ar comprimido;
 
@@ -649,17 +649,17 @@ h) - Canivetes-punhais (lámina até 10 cm.) 1) - Bengalas, guardas-chuvas ou qu
 
 j) - As setas, bombas e petardos,
 
-k) - Os facões em forma de punhal 1) - As peixeiras. 2º - Consideram-se armas de guerra, a exceção das pistolas e cevólvers, tôdas as armas de fogo, raiadas ou armas que estao a ser- viço, servem ou são destinadas ao equipamento de tropas nacionais ou estrangeiras. 39 - Sao considerados armas de deresa pessoal, as garruchas, os revólvers e pistolas automáticas de qualquer calibre ou dimensão.
+k) - Os facões em forma de punhal 1) - As peixeiras. 2º - Consideram-se armas de guerra, a exceção das pistolas e cevólvers, tôdas as armas de fogo, raiadas ou armas que estao a serviço, servem ou são destinadas ao equipamento de tropas nacionais ou estrangeiras. 39 - Sao considerados armas de deresa pessoal, as garruchas, os revólvers e pistolas automáticas de qualquer calibre ou dimensão.
 
 **§ 4º** - As armas de esporte, caça ou tiro ao alvo, são as não in cluidas na categoria descrita nos parágrafos anteriores e destinadas exclusivamente ao esporte.
 
-**Art. 76** - Ninguem poderá fabricar, reparar, expor á venda, nego- ciar ou possuir armas proibidas. § único - As armas consideradas proibidas serão em todos os ca- sos apreendidas e destruidas.
+**Art. 76** - Ninguem poderá fabricar, reparar, expor á venda, negociar ou possuir armas proibidas. § único - As armas consideradas proibidas serão em todos os casos apreendidas e destruidas.
 
-**Art. 77** - De modo geral é proibida a importação, exportação, fa- brico, venda e uso de armas de guerra por particular.
+**Art. 77** - De modo geral é proibida a importação, exportação, fabrico, venda e uso de armas de guerra por particular.
 
-**Art. 78** - Todas as armas e munições não especificadas no presen- te regulamento só poderão ser importadas mediante licença especial,que devera ser solicitada pela parte interessada, especificando, minuciosa os artigos que pretendem importar, mencionando calibre, dados alisticos ou caracteristicos especiais. § único - Tratando-se de armas e munições pouco conhecidas devem ser mencionados todos os dados balisticos ou caracteristicos forneci- dos pelos estabelecimentos donde provieram.
+**Art. 78** - Todas as armas e munições não especificadas no presente regulamento só poderão ser importadas mediante licença especial,que devera ser solicitada pela parte interessada, especificando, minuciosa os artigos que pretendem importar, mencionando calibre, dados alisticos ou caracteristicos especiais. § único - Tratando-se de armas e munições pouco conhecidas devem ser mencionados todos os dados balisticos ou caracteristicos fornecidos pelos estabelecimentos donde provieram.
 
-**Art. 79** - Para adquirir armas e munições é necessário ter auto- rização policial. § único - A autorização de que trata o artigo 82 é válido unica- mente pelo prazo de 8 dias, a contar da data em que a mesma foi conce-
+**Art. 79** - Para adquirir armas e munições é necessário ter autorização policial. § único - A autorização de que trata o artigo 82 é válido unicamente pelo prazo de 8 dias, a contar da data em que a mesma foi conce-
 
 **Art. 80** - No caso de extravio de uma arma licenciada de Sedem po- prietário deverá incontinente comunicar o fato a Delegacia lítica e Social. der de outra que o ao postas, dando entrica em, de rão apreendidas.
 
@@ -669,15 +669,15 @@ k) - Os facões em forma de punhal 1) - As peixeiras. 2º - Consideram-se armas 
 
 -20- C. P. - - SECRETARIA DO INTERIOR E SEGURANÇA PÓBLICA bre arma, como cessar qualquer das licenças existentes.
 
-**Art. 84** - O portador de arma é obrigado a conduzir a respectiva licença, que devera ser exibida tôda vez que o exigir autoridade com- petente.
+**Art. 84** - O portador de arma é obrigado a conduzir a respectiva licença, que devera ser exibida tôda vez que o exigir autoridade competente.
 
 **Art. 85** - A licença para portar ou transitar com arma é estrita mente pessoal.
 
-**Art. 86** - E' proibido transitar com arma de qualquer espécie em zona de meretrício, clubs, dancings, cabarés, logares onde haja ajun- tamento, reuníão ou previsivel aglomeração pública, ainda que licencia
+**Art. 86** - E' proibido transitar com arma de qualquer espécie em zona de meretrício, clubs, dancings, cabarés, logares onde haja ajuntamento, reuníão ou previsivel aglomeração pública, ainda que licencia
 
-**Art. 87** - No caso de inobservância dêstes dispositivos será cas- sada a licença e apreendida a arma, independentemente de outras penali dades previstas em lei.
+**Art. 87** - No caso de inobservância dêstes dispositivos será cassada a licença e apreendida a arma, independentemente de outras penali dades previstas em lei.
 
-**Art. 88** - As pessõas licenciadas para portar arma de defêsa pes- soal, só poderão fazê-lo nas ocasiões e logares expressos no motivo da licença que lhes fôr concedida.
+**Art. 88** - As pessõas licenciadas para portar arma de defêsa pessoal, só poderão fazê-lo nas ocasiões e logares expressos no motivo da licença que lhes fôr concedida.
 
 **Art. 89** - Será cassada a licença para porte de arma de defêsa, quando o portador da mesma incorrer nas seguintes infrações:
 
@@ -689,7 +689,7 @@ c) - Exibir a arma voluntariamente;
 
 d) - Utilizar-se da arma contra alguem e em caráter de ameaça.
 
-**Art. 90** - As pessõas licenciadas para portar arma só poderão con- duzir a arma ou as armas constantes das respectivas licenças. § único - As armas encontradas em poder de pessõas licenciadas mas que não sejam as mesmas a que se refere a respectiva licença, se- rão apreendidas.
+**Art. 90** - As pessõas licenciadas para portar arma só poderão conduzir a arma ou as armas constantes das respectivas licenças. § único - As armas encontradas em poder de pessõas licenciadas mas que não sejam as mesmas a que se refere a respectiva licença, serão apreendidas.
 
 **Art. 91** - As armas apreendidas serão encaminhadas á Chefatura de Polícia.
 
@@ -699,7 +699,7 @@ d) - Utilizar-se da arma contra alguem e em caráter de ameaça.
 
 #### CAPÍTULO IV Dos teatros, casas de divarañas a divertimentos públicos
 
-**Art. 94** - A fiscalização da polícia sôbre teatros, casas de di- versões e divertimentos públicos, orientar-se-á sempre no sentido de impedir quaisquer atitudes ou manifestações:
+**Art. 94** - A fiscalização da polícia sôbre teatros, casas de diversões e divertimentos públicos, orientar-se-á sempre no sentido de impedir quaisquer atitudes ou manifestações:
 
 a) - contrárias á moral e aos bons costumes;
 
@@ -717,11 +717,11 @@ f) - ofensivas ao sentimento de humanidade;
 
 g) - estimuladoras á prática de crimes ou perversões.
 
-**Art. 95** - Tódas as casas a que se refere o artigo antecedente de verão revestir-se das necessárias condições de higiêne, conforto e se- gurança.
+**Art. 95** - Tódas as casas a que se refere o artigo antecedente de verão revestir-se das necessárias condições de higiêne, conforto e segurança.
 
 **Art. 96** - A polícia exigirá, sempre que julgar necessário, a apro vação prévia de todos os programas relativos a:
 
-a) - representações de peças teatrais de qualquer espécie, in- tegralmente ou em parte;
+a) - representações de peças teatrais de qualquer espécie, integralmente ou em parte;
 
 b) - representações de variedades de qualquer gênero;
 
@@ -735,7 +735,7 @@ f) - audições de discos e aparelhos sonoros; discriminados nos numeros acima, 
 
 #### CAPÍTULO V Dos passaportes
 
-**Art. 97** - O Chefe de Polícia concederá passaporte a quem o reque- rer, na forma da lei federal reguladora da matéria.
+**Art. 97** - O Chefe de Polícia concederá passaporte a quem o requerer, na forma da lei federal reguladora da matéria.
 
 #### CAPÍTULO VI Dos ajuntamentos de qualquer natureza
 
@@ -753,7 +753,7 @@ c) - praticar algum ato de ódio ou despreso contra qualquer cidadão ou organiz
 
 d) - perturbar ou impedir as reuniões públicas ou celebração de festas cívicas e religiosas;
 
-e) - incitar ou preparar atentados contra pessõas, bens, or- ganizações de classe ou poderes constituidos.
+e) - incitar ou preparar atentados contra pessõas, bens, organizações de classe ou poderes constituidos.
 
 **Art.101** - A autoridade policial que fôr informada de algum ajun tamento ilicito, em seu distrito, procedera de conformidade com a lei.
 
@@ -761,7 +761,7 @@ e) - incitar ou preparar atentados contra pessõas, bens, or- ganizações de cl
 
 **Art.102** - A polícia manterá no Arquivo Criminal um fichário com pleto a respeito de todos os delinquentes cujos nomes passarem pela Re partição. Que pal, atre de sitem extraido da devida dona en pode trito do TITULO IV Disposições gerais
 
-**Art.104** - Tôdas as taxas sóbre licenças ou serviço policial se- rão cobradas de acôrdo com as tabelas já existentes.
+**Art.104** - Tôdas as taxas sóbre licenças ou serviço policial serão cobradas de acôrdo com as tabelas já existentes.
 
 **Art.105** - O Chefe de Polícia poderá, mediante portaria, baixar instruções a respeito de qualquer serviço policial, desde que não con trarie dispositivo de lei. a moderos atualmente existentes pa
 
@@ -771,13 +771,13 @@ e) - incitar ou preparar atentados contra pessõas, bens, or- ganizações de cl
 
 -23- G. P. - SECRETARIA DO INTERIOR E SEGURANÇA PÓBLICA cia, sendo 8 de primeira classe, 12 de segunda e 20 de terceira.
 
-**Art. 109** - Aos Investigadores de polícia, como agentes das au- toridades policiais, compete:
+**Art. 109** - Aos Investigadores de polícia, como agentes das autoridades policiais, compete:
 
 I - Apreender petrechos de uso de ladrões;
 
 II - Intervir nos casos de incêndios, quer em terra, quer a bordo de embarcações surtas no Porto;
 
-III - Providenciar sóbre o que pertencer á prevenção de deli- tos, sinistros, riscos e perigos comuns;
+III - Providenciar sóbre o que pertencer á prevenção de delitos, sinistros, riscos e perigos comuns;
 
 IV - Exercer vigilância sobre pessoas suspeitas;
 
@@ -785,7 +785,7 @@ V - Dar conveniente destino aos mendigos, ébrios e alienados encontrados na via
 
 VI - Pribir maus tratos aos animais, prendendo os autores de castigos e proibindo que se domem animais na via pública;
 
-VII - Conduzir á Delegacia de Polícia qualquer indivíduo sus- peito de trazer armas de "uso proibido", apreendendo armas de guerra e as usadas pelas classes armadas, que se acharem em mão de quem não tenha qualidades para as possuir;
+VII - Conduzir á Delegacia de Polícia qualquer indivíduo suspeito de trazer armas de "uso proibido", apreendendo armas de guerra e as usadas pelas classes armadas, que se acharem em mão de quem não tenha qualidades para as possuir;
 
 VIII - Atender aos pedidos de socorro; aquêle que vender ou fornecer bebidas alco-
 
@@ -799,15 +799,15 @@ XII - Proibir a entrada de menores em casas suspeitas;
 
 XIII - Proibir o jogo de cartas nos botequins e na via pública;
 
-XIV - Impedir reuniões em frente das casas de mulheres públi- cas, proibindo que as mesmas circulem pelos logares públicos de modo que causem vexames as familias;
+XIV - Impedir reuniões em frente das casas de mulheres públicas, proibindo que as mesmas circulem pelos logares públicos de modo que causem vexames as familias;
 
 XV - Aconselhar aos alterados por bebidas a se retirarem para seus domicilios;
 
-XVI - Deter os homens ou mulheres que se apresentarem em públi- co com trajes que não sejam os próprios do seu sexo;
+XVI - Deter os homens ou mulheres que se apresentarem em público com trajes que não sejam os próprios do seu sexo;
 
 XVII - Deter os casais encontrados nos jardins, ruas e praças públicas, que estejam ofendendo a moral;
 
-XVII - Proteger as mulheres contra atrevidos, detendo-os de mo- do a não causar vexame á ofendida;
+XVII - Proteger as mulheres contra atrevidos, detendo-os de modo a não causar vexame á ofendida;
 
 XIX - Efetivar a prisão em flagrante, feita por qualquer cida- đão;
 
@@ -827,7 +827,7 @@ XXV - Guiar as pessõas transviadas ou perdidas;
 
 XXVI - Deter as pessõas encontradas conduzindo objetos, cargas ou volumes, principalmente á noite, e que, em razão de sua qualidade, se tornarem suspeitas;
 
-XXVII - Pedir socorro da Assistência Pública, nos casos de aci- dentes ou moléstia súbita;
+XXVII - Pedir socorro da Assistência Pública, nos casos de acidentes ou moléstia súbita;
 
 XXVIII - Arrancar ou inutilizar os escritos ou cartazes imorais, afixados em logares públicos' forem traçadas, apreendendo tôda a sorte apagando inscrições, figuras ou palavras obscenas que em tais logares de objetos obscenos ou imorais apresentados em públicos e detendo os seus portadores.
 
@@ -837,13 +837,13 @@ XXX - Proibir todos os atos e práticas que ofendam o pudor, ° socego ou repous
 
 XXXI - Guardar ou fazer guardar o local onde se tenha praticado qualquer crime, dando comunicação imediata ás autoridades competentes;
 
-XXXII - Proceder, nos casos de crimes, ás investigações necessá- rias, prendendo os indivíduos suspeitos, arrolando testemunhas ou to- mando as providências que se tornem necessárias em cada caso;
+XXXII - Proceder, nos casos de crimes, ás investigações necessárias, prendendo os indivíduos suspeitos, arrolando testemunhas ou tomando as providências que se tornem necessárias em cada caso;
 
 XXXIII - Cumprir fielmente tôdas as ordens recebidas;
 
 XXXIV - Comunicar-se, constantemente, com os comissários; os individuos ordem social;
 
-XXXVI - Não abandonar o serviço, sem motivo de força maior e devi- damente justificado;
+XXXVI - Não abandonar o serviço, sem motivo de força maior e devidamente justificado;
 
 XXXVII - Arrecadar valores, objetos, documentos ou titulos encon- rados em abandono, apresentando-os a Delegacia.
 
@@ -863,7 +863,7 @@ III - Um Almoxarife;
 
 IV - Um Datilógrafo.
 
-**Art. 113** - Ficam extintos, na Policia Civil, os seguintes loga- res:
+**Art. 113** - Ficam extintos, na Policia Civil, os seguintes logares:
 
 I - Na Inspetoria do Tráfego e Guarda Civil:
 
@@ -891,9 +891,9 @@ a) - Um Patrão;
 
 b) - Dois Remadores (diaristas).
 
-**Art. 114** - As funções do Encarregado do Fichário e do Protoco- lista-Arquivista passarão a ser exercidas por um Encarregado do Fichá rio e Arquivo.
+**Art. 114** - As funções do Encarregado do Fichário e do Protocolista-Arquivista passarão a ser exercidas por um Encarregado do Fichá rio e Arquivo.
 
-**Art. 115** - O Arquivo Criminal, ora funcionando junto ao Institu- to Médico Legal e de Identificação, passará a funcionar na Chefatura de Polícia.
+**Art. 115** - O Arquivo Criminal, ora funcionando junto ao Instituto Médico Legal e de Identificação, passará a funcionar na Chefatura de Polícia.
 
 **Art. 116** - Ficam extintas as Sub-delagacima de Torrelândia e de Cruz das Armas.
 
@@ -905,4 +905,4 @@ b) - Dois Remadores (diaristas).
 
 **Art. 119** - O presente Regulamento entrará em vigor na data em que fôr publicado o decreto que o aprova.
 
-**Art. 120** - Revogam-se as disposições em contrário. JOÃO PESSOA, em 17 de noiro de 1941, 53ª da Pro- clamação da República. SECROCAAIO DO INTERIOR E SEGURANÇA PO- BLICA.
+**Art. 120** - Revogam-se as disposições em contrário. JOÃO PESSOA, em 17 de noiro de 1941, 53ª da Proclamação da República. SECROCAAIO DO INTERIOR E SEGURANÇA PO- BLICA.

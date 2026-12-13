@@ -21,7 +21,7 @@ Define a microempre sa para os efeitos da Lei Complementar Federal n? 48 , de 10
 
 if 0 GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a ASSEMBLÉIA LEGISLATIVA decreta e eu sanciono a se 1 -f X guinte Lei:
 
-Art. 1? - Para efeito de usufruir tra tamento favorecido e diferenciado, nos termos da Lei Complementar Federal n9 48, de 10 de dezembro de 1984, considera-se microempre sa, independentemente de ser o titular pessoa física ou jurídica, aquela que, observado o disposto no artigo 39, seja constituída de um único estabelecimento e realize venda de mercadorias e/ou forne cimento de alimentação, exclusivamente ao consumidor ou usuário fi nal, em montante anual igual ou inferior â 5.000 (cinco mil) ORTNs (Obrigações Reajustáveis do Tesouro Nacional), tomando-se por refe rincia o valor desses títulos no mês de janeiro do ano-base.
+Art. 1? - Para efeito de usufruir tra tamento favorecido e diferenciado, nos termos da Lei Complementar Federal n9 48, de 10 de dezembro de 1984, considera-se microempre sa, independentemente de ser o titular pessoa física ou jurídica, aquela que, observado o disposto no artigo 39, seja constituída de um único estabelecimento e realize venda de mercadorias e/ou forne cimento de alimentação, exclusivamente ao consumidor ou usuário final, em montante anual igual ou inferior â 5.000 (cinco mil) ORTNs (Obrigações Reajustáveis do Tesouro Nacional), tomando-se por refe rincia o valor desses títulos no mês de janeiro do ano-base.
 
 2 §19-0 montante anual das operações R a que se refere este artigo será o correspondente ao período de 19 de janeiro a 31 de dezembro do ano-base considerado. •'. v
 

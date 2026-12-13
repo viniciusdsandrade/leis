@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.°2.921, DE 20 DE AGOSTO DE 1962. Antorize concessão de pensão.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 10** - Mica o Chefe do Procutivo mutoriza do o concedor a to radila Quedes do feixas raje, viúva do Ancionário esteduci, Dr. Alexandro de feixar l'aia, uma peneño renoal de dê 5.000,00 (cinco r11 craseirco). Arte 20 - I o chefo do ixecutivo autorivado a abrir, no precento crercício, o crbaito especial atê a tapor - tiraia de Cs 60.000,00 (sossenta r11 oraceiros), dentinado ocorror da deo eman decorrentes da execação da presente lai. Arte 3e - sata loi entrare an vigor na data de eue publicação, rovoradas de disposiçõco da contrário. Paço do fonnbléia Legialativa do Datado Paraíba, er João Pernos, 20 de agosto de 1962. Inacio Beder Fin e 10 Sortes Eduna Henetman. 2ª SOITITARIO
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26153 ,PLO 64/
 fonte: "https://sapl.campinas.sp.leg.br/norma/14273"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14273/14273_texto_integral.pdf"
 sha256_fonte: "13bd0077616c40dd143ba5e50912b7d112f562062e908151aab7e1e91b724436"
-sha256_texto: "18db113c927c1dc9d819efe5d0ebbc07f2f131b6719cc28336d238799e126733"
+sha256_texto: "556a94766187a2f85e61efa42c95bbeb57fa6f661a78c2f7186c36b1a3cf1560"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a
 
 **Artigo 1º** - Fica acrescentado um parágrafo ao artigo 1º da Lei nº 3.849, de 27 de fevereiro de 1.970, com a seguinte redação: “Parágrafo 2º - As referencias de vencimentos dos servidores da A.T.L. serão correspondentes à Tabela” B “da Lei nº 3.848, de 25 de fevereiro de 1.970, as seguintes forma”:
 
-CARGOS NÍVEIS  Chefe da A.T.L. ................................................................ D  Assessor Jurídico ............................................................. C  Bibliotecário ...................................................................... A
+CARGOS NÍVEIS • Chefe da A.T.L. ................................................................ D • Assessor Jurídico ............................................................. C • Bibliotecário ...................................................................... A
 
 **Artigo 2º** - O atual parágrafo único passará a ser o parágrafo 1º.
 

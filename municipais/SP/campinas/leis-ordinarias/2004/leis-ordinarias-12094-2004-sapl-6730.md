@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6730"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6730/6730_texto_integral.pdf"
 sha256_fonte: "f90161429d8a2c78db36b1704527ec4a29613ad9d7f0b88d4a0c676748b195fa"
-sha256_texto: "955894e90f6cf52e521ae370030fc06f62587e7754675e9975b36492c320fb6b"
+sha256_texto: "51dec922dab0b79efcce10a30d9a445a7264a6908af6c1e3c97d17c1dad9601c"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.094 DE 29 DE SETEMBRO DE 2004 DENOMINA PRAÇA HUMBERTO LUCHINI UMA P
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Humberto Luchini, a Praça 01 do Arruamento e Loteamento Nova Sousas no distrito de Sousas, perimetrada pelas: Rua João Batista Vinci, Rua Giuseppe Lochini, Av. “A” (futuro prolongamento da Rua Treze de Maio) e divisa de loteamento.
+**Art. 1º** - Fica denominada Praça Humberto Luchini, a Praça 01 do Arruamento e Loteamento Nova Sousas no distrito de Sousas, perimetrada pelas: Rua João Batista Vinci, Rua Giuseppe Lochini, Av. “A” (futuro prolongamento da Rua Treze de Maio) e divisa de loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 03/08/3515 Autoria: Vereador Antonio Flôres
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 03/08/3515 Autoria: Vereador Antonio Flôres

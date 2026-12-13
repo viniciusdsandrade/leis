@@ -17,7 +17,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003173
 
-Divulga procedimentos relativos a instrumentos de pagamento, à li- quidação interbancária de cheques e de bloquetos de cobrança e à Centralizadora da Compensação de Cheques e Outros Papéis- Compe.
+Divulga procedimentos relativos a instrumentos de pagamento, à liquidação interbancária de cheques e de bloquetos de cobrança e à Centralizadora da Compensação de Cheques e Outros Papéis- Compe.
 
 Tendo em conta o disposto na Circular 772, de 8 de abril de 1983, e nas Circulares 3.254 e 3.255, de 31 de agosto de 2004, comunicamos que ficam alteradas as disposições relativas a instrumentos de pagamento, à liquidação interbancária de cheques e de bloquetos de cobrança e à Centralizadora da Compensação de Cheques e Outros Papéis (Compe), que passam a vigorar na forma das seções 03-02-02, 03-02-03, 03-06-01, 03-06-03, 03-06-04, 03-06-06, 03-06-07, 03-06-08, 03-06-10, 03-06-11, 03-06-12, 03-07-01 e 03-07- 02, do Manual de Normas e Instruções (MNI) em anexo.
 
@@ -97,7 +97,7 @@ a) favorecido: credor da dívida-objeto, a quem deve ser destinados os fundos re
 
 b) sacado: pessoa de quem é cobrada a dívida-objeto; (Circ 3255 art 1º § 2º II)
 
-c) instituição financeira recebedora: instituição financeira que recebe do sacado, ou de alguém atuando em nome dele , o paga- mento da dívida-objeto; (Circ 3255 art 1º § 2º III)
+c) instituição financeira recebedora: instituição financeira que recebe do sacado, ou de alguém atuando em nome dele , o pagamento da dívida-objeto; (Circ 3255 art 1º § 2º III)
 
 d) instituição financeira cobradora: (Circ 3255 art 1º § 2º IV a,b) I - Instituição financeira contratada pelo vendedor ou prestador de serviço para receber, na qualidade de mandatária para cobrança, diretamente ou por intermédio de outra instituição financeira, o valor que lhe é devido pelo sacado; ou (Circ 3255
 
@@ -353,7 +353,7 @@ SEÇÃO : Documentos em Devolução - 4 (\*)
 
 1 - Nos Sistemas Integrados Regionais de Compensação (SIRC) e nos Sistemas Locais são considerados liquidados os documentos que não forem devolvidos até o dia útil seguinte à data contida no carimbo de compensação ou na autenticação mecânica, no caso de ficha de compensação de Bloqueto de Cobrança, ressalvados os casos abaixo: (Lei 8021 art 2º; Res 1631 Regulamento anexo (RA) art 6º; Res 1682 art 1º; Circ 772 1; Circ 1584 art 7º II; Circ 2444 art 1º parágrafo único; Circ 2557 art 1º; Circ 2558 art 1º parágrafo único I,II; Cta- Circ 3173 1)
 
-a) podem ser devolvidos até o segundo dia útil seguinte à data acima referida os cheques de valor igual ou inferior ao valor- limite quando trocados nas sessões específicas desses documentos: (Circ 772 1; Cta-Circ 3173 1)
+a) podem ser devolvidos até o segundo dia útil seguinte à data acima referida os cheques de valor igual ou inferior ao valor-limite quando trocados nas sessões específicas desses documentos: (Circ 772 1; Cta-Circ 3173 1)
 
 b) os Participantes dispõem de mais um dia útil de prazo para devolução, no caso de: (Circ 772 1; Cta-Circ 3173 1)
 
@@ -591,7 +591,7 @@ SEÇÃO : Sessões de Compensação - Devolução - 7
 
 1 - A sessão de devolução é realizada, obrigatoriamente, no dia útil seguinte ao da troca, dispensado o uso de invólucros. (Circ 772 1)
 
-2 - O Executante deve examinar o movimento de pelo menos um Participante, em cada sessão de devolução, conferindo o cálculo das taxas de serviço devidas, a existência de declaração no verso dos documentos e dos motivos que determinaram a devolução, efetuando- se, de imediato, os acertos cabíveis. (Circ 772 1)
+2 - O Executante deve examinar o movimento de pelo menos um Participante, em cada sessão de devolução, conferindo o cálculo das taxas de serviço devidas, a existência de declaração no verso dos documentos e dos motivos que determinaram a devolução, efetuando-se, de imediato, os acertos cabíveis. (Circ 772 1)
 
 3 - As devoluções de documentos efetuadas irregularmente podem ser impugnadas pelos Participantes: (Cta-Circ 3173 1) (\*)
 
@@ -817,7 +817,7 @@ I - da apresentação do cheque à instituição financeira sacada; (Circ 3254 a
 
 b) a instituição financeira sacada, no caso de retardamento: (Circ 3254 art 6º II a/c)
 
-I - do pagamento do cheque tempestivamente apresentado; (Circ 3254 art 6º II a) II - da informação, à instituição financeira acolhedora, do não- pagamento do cheque; (Circ 3254 art 6º II b) III - de sua devolução física, quando cabível. (Circ 3254 art 6º II c)
+I - do pagamento do cheque tempestivamente apresentado; (Circ 3254 art 6º II a) II - da informação, à instituição financeira acolhedora, do não-pagamento do cheque; (Circ 3254 art 6º II b) III - de sua devolução física, quando cabível. (Circ 3254 art 6º II c)
 
 12 - Relativamente aos cheques de que trata o item 1, os bancos comerciais, os bancos múltiplos com carteira comercial e a Caixa Econômica Federal, deverão convencionar entre si, por intermédio de suas associações com assento no Grupo Consultivo para Assuntos de Compensação, para observação uniforme por todos eles, entre outros aspectos que julguem necessários: (Circ 3254 art 7º I/IV)
 

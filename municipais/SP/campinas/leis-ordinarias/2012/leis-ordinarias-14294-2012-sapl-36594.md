@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:VEREADOR DARIO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36594"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36594/36594_texto_integral.pdf"
 sha256_fonte: "aa5b2188c2ea9d4ff5704e6c9193886c65b31bad652a0dbf2669152b4a88f985"
-sha256_texto: "7317646743ce79473c1fe0946d21fef9ea0b1a48c6d6dac58478ff7f497bc320"
+sha256_texto: "a6ec11fde32c749101b723eddac2a40899fb0bb1406d57c9aee2eb074fcd1b1c"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.294 DE 14 DE JUNHO DE 2012 INSTITUI A SEMANA DA FEIRA DE ARTES E ARTE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituída em Campinas a "Semana da Feira de Artes e Artesanatos e atividades aﬁns", a ser realizada na semana do dia três de setembro de cada ano.
+**Art. 1º** Fica instituída em Campinas a "Semana da Feira de Artes e Artesanatos e atividades afins", a ser realizada na semana do dia três de setembro de cada ano.
 
-**Art. 2º** A Prefeitura Municipal, por meio de seu órgão competente, fará constar o evento no calendário oﬁcial, bem como desenvolverá, durante o transcurso da semana, atividades visando à divulgação das exposições e, principalmente ressaltar a importância do artesanato como agregador de valor ao turismo e no reforço da identidade regional.
+**Art. 2º** A Prefeitura Municipal, por meio de seu órgão competente, fará constar o evento no calendário oficial, bem como desenvolverá, durante o transcurso da semana, atividades visando à divulgação das exposições e, principalmente ressaltar a importância do artesanato como agregador de valor ao turismo e no reforço da identidade regional.
 
-**Parágrafo único** As atividades realizadas durante a semana que trata o art. 1º desta Lei, deverão ter como enfoque divulgar a Feira de Artes, Artesanatos, Antiguidade, Quitutes e Esotéricos - que acontece nos ﬁns de semana na Praça Imprensa Fluminense.
+**Parágrafo único** As atividades realizadas durante a semana que trata o art. 1º desta Lei, deverão ter como enfoque divulgar a Feira de Artes, Artesanatos, Antiguidade, Quitutes e Esotéricos - que acontece nos fins de semana na Praça Imprensa Fluminense.
 
 **Art. 3º** Fica o órgão competente da Municipalidade obrigado a divulgar na programação de ações culturais e turísticas do Município as atividades semanais da Feira de Artes e Artesanato.
 

@@ -29,22 +29,22 @@ I - Ao Norte :parti ndo da estrada da rodagem Santa Cruz são Francisco, nas pro
 
 11 - Ao Leste : limita-se com o Municipio de Pombal deste ponto até as propri e dades do Sitio Carnaubinha.
 
-111 - Ao Sul : deste ponto segue por uma linha que passa pelos seguintes Sitios: Canta Galo de Baixo e Cacimbinha na estra- da de rodagem Aparecida/S ã o Francisco.
+111 - Ao Sul : deste ponto segue por uma linha que passa pelos seguintes Sitios: Canta Galo de Baixo e Cacimbinha na estrada de rodagem Aparecida/S ã o Francisco.
 
 .. . ~ :" .: ':':'.
 
 0605 9'1 f.. \_ ..... . . I
 
-IV - A Oeste : segue deste ponto pela estrada carroça- vel acompanha a linha telegrifica ati o SitiO Boquelrio de Baixo e alcança a estrada Santa Cruz/São Francisco ; segue por essa es trada até a margem esquerda do Riacho Moratlm .
+IV - A Oeste : segue deste ponto pela estrada carroçavel acompanha a linha telegrifica ati o SitiO Boquelrio de Baixo e alcança a estrada Santa Cruz/São Francisco ; segue por essa es trada até a margem esquerda do Riacho Moratlm .
 
 Art. 2' - O Município de são Francisco fica . integrado a Comarca de Sousa.
 
-Art. 3' - A instalação do Municlpl0 dar- se-i em l ' de Janeiro, com a posse do Prefeito,Vice-Prefeito e Verea- dores, eleitos em pleito direto e simultineo com 05 demais mun i - cipios do Pais .
+Art. 3' - A instalação do Municlpl0 dar-se-i em l ' de Janeiro, com a posse do Prefeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultineo com 05 demais mun i - cipios do Pais .
 
 Art . 4' - Esta Lei entra em vigor na data de sua publicação.
 
-Art . 5' Revogam- se as Disposiçges em co n trá- rio.
+Art . 5' Revogam-se as Disposiçges em co n trário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em Joio Pessoa, em 29 de abril de 1994; 106' da proc l amaçjo da Rep~bli - ca .
 
-e-~L­ CíCERO DE GOVERNADOR
+e-~L- CíCERO DE GOVERNADOR

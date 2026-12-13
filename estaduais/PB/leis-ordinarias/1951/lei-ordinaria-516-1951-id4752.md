@@ -21,6 +21,6 @@ LEI N. 516 de 8 de fevereiro de 19 51. Revoga a Le1 n° 243, de 3 de Dezembro de
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: 3 de Dezembro de 198, que malda cercar polo dobre, para e - feito de aposentadoria, o tempo de serviço noturno dos funci onários da Imprensa Oficial.
 
-**Art. 29** - Esta Lei entrará em vigor a par- tir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 63º da Proclamação da República.
+**Art. 29** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 63º da Proclamação da República.
 
 Publicada no DIÁRIO OFILIAL desta data. SECRETARIA DO GOVÊRNO, 10-Fevereiro-1951

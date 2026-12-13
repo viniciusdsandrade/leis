@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.138 , de 22 de 1980 de abril Cria e transforma cargos no Quadro da Secretaria do Poder Legisla- tivo, concede abono provisório a servi dores e dá outras providências.
+LEI N.° 4.138 , de 22 de 1980 de abril Cria e transforma cargos no Quadro da Secretaria do Poder Legislativo, concede abono provisório a servi dores e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 18 - Ficam criados no Quadro de Pessoal da Assem- e Funções constantes no Anexo, I, com bleia Legislativa os Cargos seus respectivos Códigos e Vencimentos.
 
@@ -31,6 +31,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art.79** - Sobre o abono concedido incidirá o des conto devido à Instituição Previdenciária de que seja o Servidor contribuinte. Art, 89 - As vantagens decorrentes desta Lei entrarão em vigor a partir de 10 de abril do corrente exercício, ficando aberto um Crédito Suplementar às dotações Orçamentarias, em 1980, de até Cr$ 4.000.000,00 (quatro milhões de cruzeiros), para atendimento das despesas decorrentes desta Lei. Art, 99 - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João \*' Pessoa, 22 de abril de 1980; 929 da Proclamação da República. Farinst TARCÍSIO DE MIRANDA BURITY GOVERNADOR Guedes Pereira Marcos Ubirai SECRETÁRIO DAS FINANÇAS
 
-SECRETARIA DO PODER LEGISLATIVO. DA PARAIBA CARGOS E FUNÇÕES DE QUE TRATA O ARTIGO 1° DA LEI N°4138 DE 22/ 04 / 80 CATEGORIAS CÓDIGO/OU REPRESEN VENCIMENTO QUANTIDADE FUNCIONAIS ÇÃO SIMBOLO OU GRATIFICAÇÃO Assessor Parlamen- PL-DAS-100 12.740,00 12.740,00 tar... Um .. Agente Redator de Atas das Comissões PL-STL-100 Técnicas.. Cinco\* 21.000,00 ... Agente de Transpor- PL-GSA-118 2.800,00 te Legislativo..... Seis Assessor de Gabinete FG-1 das Lideranças.... 5,800,0ął Quatro Assessor de Gabinete FG-1 das Comissões Tecni- 5.800,0 Sete ca.. Agente Redator Auxi- liar das Comissões 13.800,00 Sete PL-STA-102 Técnicas. \* Número que somado aos dois transformados pelo artigo 2° totalizam sete, correspon dente ao total das Comissões Técnicas.
+SECRETARIA DO PODER LEGISLATIVO. DA PARAIBA CARGOS E FUNÇÕES DE QUE TRATA O ARTIGO 1° DA LEI N°4138 DE 22/ 04 / 80 CATEGORIAS CÓDIGO/OU REPRESEN VENCIMENTO QUANTIDADE FUNCIONAIS ÇÃO SIMBOLO OU GRATIFICAÇÃO Assessor Parlamen- PL-DAS-100 12.740,00 12.740,00 tar... Um .. Agente Redator de Atas das Comissões PL-STL-100 Técnicas.. Cinco\* 21.000,00 ... Agente de Transpor- PL-GSA-118 2.800,00 te Legislativo..... Seis Assessor de Gabinete FG-1 das Lideranças.... 5,800,0ął Quatro Assessor de Gabinete FG-1 das Comissões Tecni- 5.800,0 Sete ca.. Agente Redator Auxiliar das Comissões 13.800,00 Sete PL-STA-102 Técnicas. \* Número que somado aos dois transformados pelo artigo 2° totalizam sete, correspon dente ao total das Comissões Técnicas.
 
 ANEXO II SECRETARIA DO PODER LEGISLATIVO DA PARAÍBA GRUPO SERVIÇOS JURÍDICOS CÓDIGO CATEGORIA FUNCIONAIS VENCIMENTOS Procurador Jurídico PL-SJ-100 Cr$ 40.000,00

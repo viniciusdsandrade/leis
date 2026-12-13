@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARA BA de 19 60 15 de Julho
 
-LEI N.2.2:7.0 de Autoriza o Govêrno do Estado a elevar pensao mensal con- cedida a Dº. Belisa Nunes da Vosta
+LEI N.2.2:7.0 de Autoriza o Govêrno do Estado a elevar pensao mensal concedida a Dº. Belisa Nunes da Vosta
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a elevar para C$ 1.500,00 (hum mil e quinhentos cruzeiros) a pensão mensal concedida pela Lei n° 1.034, de 4 de Março de 1954, a Dª. Belis a Nunes da Costa, viúva do ex-le Tenente da Polícia Militar do Esta do, João Francelino da Costa.
 
-**Art. 20** - Para ocorrer às despesas decorrentes da pre- sente Lei no atual exercício financeiro, fica aberto à Secretaria das Finanças o crédito especial de C$ 3.200,00 (três mil e duzen- tos cruzeiros).
+**Art. 20** - Para ocorrer às despesas decorrentes da presente Lei no atual exercício financeiro, fica aberto à Secretaria das Finanças o crédito especial de C$ 3.200,00 (três mil e duzentos cruzeiros).
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa Julhode 1960; 722 da Proclanação da República.
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa Julhode 1960; 722 da Proclanação da República.
 
 de Aue semanas de tens
 

@@ -43,7 +43,7 @@ II – com a contínua realização de exercícios possibilita ganhos físicos, 
 
 III – benefícios no desenvolvimento da mente e do corpo, melhorando as funções neurológicas de pessoas com necessidades especiais.
 
-**§ 3º** O método terapêutico com a utilização da Equoterapia não almeja a substituição de outras técnicas ou tratamento médico, e sim obter um acréscimo de benefícios nos pacientes, principalmente em torno de aspectos físicos e psicológicos, obtendo- se como resultado positivo o aumento da sociabilidade, capacidade motora, saúde psicológica, sentimentos ligados à autoestima, dentre outros, através da mediação com o animal (cavalos).
+**§ 3º** O método terapêutico com a utilização da Equoterapia não almeja a substituição de outras técnicas ou tratamento médico, e sim obter um acréscimo de benefícios nos pacientes, principalmente em torno de aspectos físicos e psicológicos, obtendo-se como resultado positivo o aumento da sociabilidade, capacidade motora, saúde psicológica, sentimentos ligados à autoestima, dentre outros, através da mediação com o animal (cavalos).
 
 **§ 4º** A utilização do tratamento com a Equoterapia possibilitará, entre outros benefícios, segundo especialistas, o alinhamento do centro de gravidade entre o cavalo e seu paciente capacita a ativação do sistema nervoso, resultando em melhora do equilíbrio e ajuste tônico, assim como o alinhamento, consciência corporal e a coordenação motora do paciente, e o movimento tridimensional do ato de cavalgar, estimula, também, diversos sistemas sensoriais, desenvolvendo no paciente, uma maior flexibilidade, coordenação motora e condicionamento físico, e desta forma, possibilitando melhoria na sua qualidade de vida.” (NR)
 

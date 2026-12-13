@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.538 de 8 de Novembro de 19 61 Autoriza o Poder Executivo a con- ceder pensao aos filhos menores do ex - -servidor do Estado, José Paulino de O- liveira.
+LEI N. 2.538 de 8 de Novembro de 19 61 Autoriza o Poder Executivo a conceder pensao aos filhos menores do ex - -servidor do Estado, José Paulino de O- liveira.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

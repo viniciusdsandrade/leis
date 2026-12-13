@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; CONTÉM SUPLEMENTO."
 fonte: "https://sapl.campinas.sp.leg.br/norma/6090"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/6090/6090_texto_integral.pdf"
 sha256_fonte: "b317f24175a330a1c52fb3a972ee61f991fccbcae23a9d3cb3fb6c2d6340d118"
-sha256_texto: "e6800c5b2e3db72c77471647598d59eb64d7ebf08d9ec54127d034bbd20ebc53"
+sha256_texto: "eb7524cb244547fc3e189c491a6a833b7d35f51f7e7ca8da72588b427821656b"
 baixado_em: "2026-10-30"
 ---
 
@@ -363,7 +363,7 @@ III - manejo adequado da movimentação de terra, segundo condições do solo, q
 
 **Art. 22** - A implantação de pesqueiros tipo "pesque-pague" deverá estar baseada nos seguintes critérios:
 
-I - os pesqueiros do tipo "pesque- pague" deverão obter autorização do IBAMA, DAEE e DPRN para projeto, construção e instalação, juntamente com a licença ambiental municipal;
+I - os pesqueiros do tipo "pesque-pague" deverão obter autorização do IBAMA, DAEE e DPRN para projeto, construção e instalação, juntamente com a licença ambiental municipal;
 
 II - a licença ambiental municipal só será concedida no caso da comprovação da qualidade sanitária do recurso hídrico a ser utilizado;
 
@@ -735,7 +735,7 @@ f) projetos de uso e ocupação do solo para os trechos privados contíguos à �
 
 ##### Seção V – Projeto Especial Requalificação do Real Parque
 
-**Art. 44** – O projeto especial Requalificação do Real Parque visa a melhoria das condições urbanas da UTB 7 (Real Parque), por meio do provimento de infra- estrutura e de equipamentos sociais e de lazer, da readequação do sistema viário, da requalificação das áreas comerciais e da Av. Dr. Eduardo Pereira Almeida, do tratamento urbanístico da transição entre áreas industriais e residenciais e da melhoria das condições de habitabilidade da população de baixa renda.
+**Art. 44** – O projeto especial Requalificação do Real Parque visa a melhoria das condições urbanas da UTB 7 (Real Parque), por meio do provimento de infra-estrutura e de equipamentos sociais e de lazer, da readequação do sistema viário, da requalificação das áreas comerciais e da Av. Dr. Eduardo Pereira Almeida, do tratamento urbanístico da transição entre áreas industriais e residenciais e da melhoria das condições de habitabilidade da população de baixa renda.
 
 **Art. 45** – O projeto especial referido no artigo anterior poderá ser objeto:
 
@@ -823,7 +823,7 @@ equipamentos e da infra-estrutura necessária à efetiva ocupação da área e i
 
 I – dimensionar demanda residencial e definir densidades de ocupação e requisitos de infra-estrutura compatíveis levando expressamente em conta as diretrizes deste Plano;
 
-II – estabelecer planos urbanísticos (centro urbano, de educação e pesquisa, área residencial, uso comercial e de serviço, uso industrial, sistema de áreas verdes e de lazer) de paisagismo, de infra-estrutura de saneamento básico, transporte sobre rodas e sobre trilhos, e sistema viário, plano de eletrificação e de infra- estrutura de comunicações;
+II – estabelecer planos urbanísticos (centro urbano, de educação e pesquisa, área residencial, uso comercial e de serviço, uso industrial, sistema de áreas verdes e de lazer) de paisagismo, de infra-estrutura de saneamento básico, transporte sobre rodas e sobre trilhos, e sistema viário, plano de eletrificação e de infra-estrutura de comunicações;
 
 III – definir área no entorno da UNICAMP, que garanta, pela estruturação de sistema viário e zoneamento, a integração dos centros universitários, complexos hospitalares e as atividades de alta tecnologia;
 
@@ -1159,7 +1159,7 @@ VII – (Acres. pela Lei n° 10.185)
 
 ##### Seção I – Da Classificação dos estabelecimentos quanto a área construída
 
-**Art. 78** – Os estabelecimentos comerciais, de serviços, institucionais classificam- se em função de sua área construída em:
+**Art. 78** – Os estabelecimentos comerciais, de serviços, institucionais classificam-se em função de sua área construída em:
 
 I – pequeno porte: até 500,00m² (quinhentos metros quadrados) de área construída;
 
@@ -1219,7 +1219,7 @@ d) especial – IE.
 
 **Parágrafo único** – As definições e a listagem das categorias de uso fazem parte do Anexo II, desta lei sendo que as restrições por categoria de uso, quanto as atividades previstas encontram-se no Anexo I – Da Urbanização, no Quadro 2.
 
-**Art. 81** – São os seguintes os tipos de ocupação definidos para a área de abrangência deste Plano, cujos parâmetros específicos de aplicação encontram- se explicitados no Anexo I – Da Urbanização, nos Quadros 1 e 3.
+**Art. 81** – São os seguintes os tipos de ocupação definidos para a área de abrangência deste Plano, cujos parâmetros específicos de aplicação encontram-se explicitados no Anexo I – Da Urbanização, nos Quadros 1 e 3.
 
 I – para os usos habitacionais unifamiliares são aplicáveis os tipos H3-BG; H4-BG;
 

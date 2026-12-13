@@ -107,7 +107,7 @@ LEI N° 1057, DE 01 DE ABRIL DE 2002.
 
 Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n° 1057, de 01 abril de 2002, que "Altera, acrescenta e revoga dispositivos da
 
-Lei n? 688, de 27 de dezembro de 1996 que instituiu o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comuni- cação - ICMS", nas partes referentes ao Art. 1° da Lei que altera o § 5° do Art. 5°, §§ 2°, I, 3° e 4° do Art. 26, § 7 ° do Art. 52, §§ 1°, 2°, 3°, 4° e incisos do Art. 54, inciso XLV do Art. 79 da Lei n" 688, de 27 de dezembro de 1996; e Art. 3°:
+Lei n? 688, de 27 de dezembro de 1996 que instituiu o Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS", nas partes referentes ao Art. 1° da Lei que altera o § 5° do Art. 5°, §§ 2°, I, 3° e 4° do Art. 26, § 7 ° do Art. 52, §§ 1°, 2°, 3°, 4° e incisos do Art. 54, inciso XLV do Art. 79 da Lei n" 688, de 27 de dezembro de 1996; e Art. 3°:
 
 A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, 1° Vice- Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo as seguintes partes da Lei n" 1057, de 01 de abril de 2002.
 
@@ -131,7 +131,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 **Art. 52** .
 
-**§ 7°** O contribuinte que parcelou créditos tributários nos termos do inciso II, do artigo 2°, da Lei n° 893, de 25 de abril de 2000, e posteriormente interrompeu o parcelamento em decorrência do inadim- plemento previsto em seu artigo 3°, poderá reparcelar a dívida sem reincoporação ao saldo devedor, da redução concedida, desde que o pedido seja protocolado na repartição fiscal de sua jurisdição, em até 30 (trinta) dias contados da publicação desta Lei, sem prejuízo do pagamento de custas, honorários e demais despesas processuais, quando devidas.
+**§ 7°** O contribuinte que parcelou créditos tributários nos termos do inciso II, do artigo 2°, da Lei n° 893, de 25 de abril de 2000, e posteriormente interrompeu o parcelamento em decorrência do inadimplemento previsto em seu artigo 3°, poderá reparcelar a dívida sem reincoporação ao saldo devedor, da redução concedida, desde que o pedido seja protocolado na repartição fiscal de sua jurisdição, em até 30 (trinta) dias contados da publicação desta Lei, sem prejuízo do pagamento de custas, honorários e demais despesas processuais, quando devidas.
 
 **Art. 54** Os regimes especiais serão concedidos mediante decisão favorável da Câmara de Gestão de Incentivo Tributário.
 
@@ -139,7 +139,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 **§ 2°** A Câmara de Gestão de Incentivo Tributário será permanente e seus membros renovados anualmente, salvo a presidência que será exercida pelo Coordenador da Receita Estadual em exercício na função.
 
-**§ 3°** A Câmara de Gestão de Incentivo Tributário será composta de um presidente e quatro mem- bros, que terão suas renumerações e prerrogativas no que dispuser o ato constitutivo.
+**§ 3°** A Câmara de Gestão de Incentivo Tributário será composta de um presidente e quatro membros, que terão suas renumerações e prerrogativas no que dispuser o ato constitutivo.
 
 **§ 40** A Câmara de Gestão de Incentivo Tributário que trata o caput deste artigo será composta de:
 
@@ -155,7 +155,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 **Art. 79** .
 
-XLV - declarar falsamente, o produtor agropecuário ou o destinatário de seus produtos, o municí- pio onde foram produzidas as mercadorias - multa de 200 (duzentas) UPFs".
+XLV - declarar falsamente, o produtor agropecuário ou o destinatário de seus produtos, o município onde foram produzidas as mercadorias - multa de 200 (duzentas) UPFs".
 
 **Art. 3°** Esta Lei entra em vigor na da de sua publicação, produzindo efeitos a partir de 24 de dezembro de 1999".
 

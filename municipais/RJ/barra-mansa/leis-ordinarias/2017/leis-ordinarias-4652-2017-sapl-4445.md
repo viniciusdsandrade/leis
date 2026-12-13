@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4445"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/856/text"
 sha256_fonte: "a5a7ce4410304708a2e2fc760f8e67ec975fc50121befa68197602a0ec354ae8"
-sha256_texto: "bf1666561e9ac7c1dabe842d94edf1d0aeff524201a176bc6e05d0e84bd93a6b"
+sha256_texto: "56e65f3b2ec8921d44d86f66099bd28fb7f70629669cb1365170bdde505b29ae"
 capturado_em_fonte: "2026-10-27T17:39:40.075326-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -62,7 +62,7 @@ Os cargos de Diretor Adjunto, só poderão ser providos por servidor efetivo da 
 
 § 4º
 
-Será aceita, para fins do parágrafo anterior, formação superior todas as áreas da Educação, Administração, Direito, Recursos Humanos e Contabilidade, desde que o servidor comprove experiência anterior em cargo de direção adjunta ou, especialização com pós- graduação em gestão escolar, latu sensu ou strictu sensu;
+Será aceita, para fins do parágrafo anterior, formação superior todas as áreas da Educação, Administração, Direito, Recursos Humanos e Contabilidade, desde que o servidor comprove experiência anterior em cargo de direção adjunta ou, especialização com pós-graduação em gestão escolar, latu sensu ou strictu sensu;
 
 
 § 5º

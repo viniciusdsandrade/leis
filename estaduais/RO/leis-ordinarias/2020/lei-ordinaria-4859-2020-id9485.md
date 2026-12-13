@@ -65,9 +65,9 @@ EXECUTAR AÇÕES DE VIGILÂNCIA EM SAÚDE 17.012.10.305.2023.1455 REFERENTES À 
 
 2 - AÇÃO: 1455 - EXECUTAR AÇÕES DE VIGILÂNCIA EM SAÚDE REFERENTES À CALAMIDADE PÚBLICA, CAUSADA PELO CORONAVÍRUS (COVID-19). Finalidade: Promover ações de Vigilância em Saúde no combate ao coronavírus (covid-19). Modo de Execução: Realização das atividades de combate ao coronavírus (covid-19). Função: 10 - Saúde. Sub-Função: 305 - VIGILÂNCIA EPIDEMIOLÓGICA. Forma de Implementação: Direta. Esfera: Seguridade.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2020, às 19:18, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 11/09/2020, às 19:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013456837 e o código CRC 77630C53.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013456837 e o código CRC 77630C53.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.336008/2020-66 SEI nº 0013456837
 

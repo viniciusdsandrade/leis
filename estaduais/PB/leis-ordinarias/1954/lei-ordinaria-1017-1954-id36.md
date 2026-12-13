@@ -21,6 +21,6 @@ O Presidente da Assembléle Legislativa fas saber que Poder Legislativo do Estad
 
 **Art. 18** - Fica o Poder Executivo autorizado a construis os terreno solhor adaptável, un prédio para instalação de Cadeia Pí blica, Delegacia de Polícia • Serviços Conexos, na cidade de Concel ção e a remodelar a existente para servir ao Fôro daquela Conaros.
 
-**Art. 28** - A fim de ocorrer às despesas com ésses servi- ços e mais a compra de moveia, utensíliés e outros materiais nocos- sários à sua instalação, fica o Gorêmo autorizado a abrir un orédi to especial até a importâncla de @ 200.000,00 (dusentos ail crusel- TO#).
+**Art. 28** - A fim de ocorrer às despesas com ésses serviços e mais a compra de moveia, utensíliés e outros materiais nocos- sários à sua instalação, fica o Gorêmo autorizado a abrir un orédi to especial até a importâncla de @ 200.000,00 (dusentos ail crusel- TO#).
 
-**Art. 38** - Esta Lei entrará eu vigor na data de sua pu- blicação, revogadas as disposições em contrério. Paço da Assembléia Legislativa do Batado da Paraiba, 8 de Janeiro de 1954.. intelico PRESIDENTE Napolião Mada de liberad 10 SECRATARIO - Lanas 20 SECÍRTÁRIO (Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA do dia 13 - 1 - 1954)
+**Art. 38** - Esta Lei entrará eu vigor na data de sua publicação, revogadas as disposições em contrério. Paço da Assembléia Legislativa do Batado da Paraiba, 8 de Janeiro de 1954.. intelico PRESIDENTE Napolião Mada de liberad 10 SECRATARIO - Lanas 20 SECÍRTÁRIO (Publicado no DIÁRIO DA ASSEMBLÉIA LEGISLATIVA do dia 13 - 1 - 1954)

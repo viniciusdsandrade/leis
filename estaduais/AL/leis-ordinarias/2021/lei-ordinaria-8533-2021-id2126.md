@@ -183,7 +183,7 @@ III – jornada parcial semanal de 30 (trinta) horas; e
 
 IV – jornada máxima semanal de 40 (quarenta) horas.
 
-**§ 1º** As jornadas previstas neste artigo serão distribuídas em horas-aula e horas- atividade, sendo que as horas-atividade se aplicam especificamente ao professor em atividade de docência.
+**§ 1º** As jornadas previstas neste artigo serão distribuídas em horas-aula e horas-atividade, sendo que as horas-atividade se aplicam especificamente ao professor em atividade de docência.
 
 **§ 2º** As horas-atividade correspondem ao percentual de no mínimo 1/3 (um terço) da jornada atribuída ao professor em atividade de docência e será definida sua regulamentação por Portaria do Secretário de Estado da Educação com sua execução de acordo com a proposta pedagógica da unidade escolar, respeitada as diretrizes a serem fixadas pelo projeto pedagógico do Estado.
 

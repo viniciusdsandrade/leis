@@ -61,13 +61,13 @@ II – visa gerar benefícios econômicos equitativos para comunidades receptora
 
 III – procura assegurar participação efetiva das populações locais nas decisões que afetem seu território e recursos;
 
-IV – promove o respeito à diversidade cultural, aos direitos humanos e ao bem- estar animal;
+IV – promove o respeito à diversidade cultural, aos direitos humanos e ao bem-estar animal;
 
 V – exige transparência na gestão de empreendimentos e políticas públicas do setor.
 
 **§ 2º** Os deslocamentos e estadas de que trata o inciso I deste artigo devem gerar movimentação econômica, trabalho, emprego, renda e receitas públicas, constituindo instrumento de desenvolvimento econômico e social, promoção e diversidade cultural, conservação e preservação da biodiversidade e do patrimônio histórico, desde que as estadas sejam em equipamentos devidamente registrados no Ministério do Turismo - CADASTUR, obedecendo a Lei Geral do Turismo.
 
-**Art. 4º** A Política Estadual de Turismo obedecerá aos princípios constitucionais da livre iniciativa, da descentralização, da regionalização e do desenvolvimento econômico- social justo e responsável.
+**Art. 4º** A Política Estadual de Turismo obedecerá aos princípios constitucionais da livre iniciativa, da descentralização, da regionalização e do desenvolvimento econômico-social justo e responsável.
 
 **Parágrafo único.** Na execução da Política Estadual de Turismo, o Poder Público atuará mediante apoio técnico, logístico e financeiro na consolidação do turismo responsável como importante fator de desenvolvimento sustentável, de distribuição de renda, de geração de emprego e da conservação do patrimônio natural, cultural e turístico do Estado do Amazonas.
 

@@ -21,7 +21,7 @@ LEI N° 413 DE 08 DE Janeiro DE 2004. r. \*j \_»
 
 Institui a Gratificação de Incentivo à f Docência - GID e dá outras g providências. S
 
-O GOVERNADOR DO ESTADO DE RORAIMA f Faço saber que a Assembléia Legislativa do Estado de Roraima aprovou e eu s: sanciono a seguinte Lei: ç! Art. Io Fica instituída apartir de Io de fevereiro de 2004, aGratificação de Incentivo ~ à Docência - GID, devida aos professores do Quadro Efetivo Estadual e àqueles do ex- território, àdisposição do Estado, desde que estejam em pleno exercício da docência
+O GOVERNADOR DO ESTADO DE RORAIMA f Faço saber que a Assembléia Legislativa do Estado de Roraima aprovou e eu s: sanciono a seguinte Lei: ç! Art. Io Fica instituída apartir de Io de fevereiro de 2004, aGratificação de Incentivo ~ à Docência - GID, devida aos professores do Quadro Efetivo Estadual e àqueles do ex-território, àdisposição do Estado, desde que estejam em pleno exercício da docência
 
 **Parágrafo único.** Obeneficio a que se refere o "caput" deste artigo deverá ser concedido exclusivamente aos professores da Educação Básica, compreendendo todas as modalidades de ensino. . .
 

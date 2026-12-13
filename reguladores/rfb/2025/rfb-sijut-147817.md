@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147817
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147817/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147817"
-sha256_texto: "558c6b9a3a3c006d8b740643f53cc780287d7ee92cf5720ace9f6d7c2c69b55c"
+sha256_texto: "33fc01a97e50e369afbe75dca1f4100221c8a739ba27f40349235d04647af1c3"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 234, de 17 de novembro de 2025
@@ -44,7 +44,7 @@ RELATÓRIO
 
 planejamento e acompanhamento de produção) sem fazer a intermediação com canais de comunicação, como: rádios, TV, outdoor, busdoor etc. Quando emite a nota fiscal da prestação do serviço ao cliente, destaca as retenções (IR) – recebendo o valor líquido da nota fiscal e ficando o tomador responsável pelo recolhimento destes impostos retidos. Tem acontecido de alguns clientes discordarem da retenção, e dizerem que o serviço de publicidade, independentemente do tipo, ser obrigatória a “auto retenção”, conforme art 718 decreto 9580/2018. Ao nosso ver este artigo explicita que apenas quando for por conta e ordem do anunciante, ou seja, quando há o intermédio, que haverá a auto retenção. Com início da obrigatoriedade do envio do evento 4020 na EFD-REIF, esta alegação tem aumentado por demais clientes e causado confusão de entendimento. Uma vez que os tomadores dos serviços alegam que a obrigação acessória citada exige que seja informado como auto retenção. Assim solicitamos esclarecimento de quando de fato é obrigatório existir auto retenção nos serviços de publicidade."
 
-3. Na seção reservada à Fundamentação Legal, transcreve o art. 718 do Regulamento do Imposto sobre a Renda e Proventos de Qualquer Natureza – RIR/2018, aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018, e cita o Parecer Normativo CST nº 7, de 2 de abril de 1986, e a Instrução Normativa SRF nº 123, de 20 de novembro de 1992. 4. Encerra sua petição com a apresentação dos seguintes Questionamentos: 1) Todo serviço de publicidade, mesmo que não tenha intermediação e divulgação em meios de comunicação (outdoor, busdoor, internet etc) – deve fazer o auto retenção? 2) Sendo positiva a resposta anterior o código do DARF será 8045? 3) Sendo negativa a questão 1, como tratar a informação a ser fornecida na EFD- REINF, será tratado como serviços diversos?
+3. Na seção reservada à Fundamentação Legal, transcreve o art. 718 do Regulamento do Imposto sobre a Renda e Proventos de Qualquer Natureza – RIR/2018, aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018, e cita o Parecer Normativo CST nº 7, de 2 de abril de 1986, e a Instrução Normativa SRF nº 123, de 20 de novembro de 1992. 4. Encerra sua petição com a apresentação dos seguintes Questionamentos: 1) Todo serviço de publicidade, mesmo que não tenha intermediação e divulgação em meios de comunicação (outdoor, busdoor, internet etc) – deve fazer o auto retenção? 2) Sendo positiva a resposta anterior o código do DARF será 8045? 3) Sendo negativa a questão 1, como tratar a informação a ser fornecida na EFD-REINF, será tratado como serviços diversos?
 
 FUNDAMENTOS
 

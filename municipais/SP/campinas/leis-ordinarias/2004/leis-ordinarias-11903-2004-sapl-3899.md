@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/3899"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/3899/3899_texto_integral.pdf"
 sha256_fonte: "a9a759d5c8b1c87609104e7ec71c8942fb77f2ba571c8723b12700b9af41394a"
-sha256_texto: "44e160d7d17598fdada684a0c515b1e273946d1a0b9c7a58119442f8d03a5f58"
+sha256_texto: "c97d3b2f4692154d130bdcb1db8c3db2e95bf0bd40acfe5a8f1986a56e09053b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 11.903 DE 11 DE MARÇO DE 2004 DENOMINA RUA GILBERTO TARGON UMA VIA PÚ
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Gilberto Targon, a Rua 06 (seis) do Jardim Helena.
+**Art. 1º** - Fica denominada Rua Gilberto Targon, a Rua 06 (seis) do Jardim Helena.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
 Campinas, 11 de março de 2004. IZALENE TIENE Prefeita Municipal Prot. 04/8/512 Autoria: Vereador Campos Filho

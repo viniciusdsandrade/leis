@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12364"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12364/12364_texto_integral.pdf"
 sha256_fonte: "5347d2866894d0e133d4e3be853bd40985ce26158b80f9365546d8964d5a5a95"
-sha256_texto: "ab87e3050e3c6752a92d125ee043b1922728b0d9f84a691cde5bc2fb3ab37456"
+sha256_texto: "7b7a5f9cd0e87692da60faaea39cd149c3fa67e4f9ca956ff00514b33cd56b0a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA MARIA ALFREDO SIAD DAHER” UMA VIA PÚBLICA DO MUNICÍPIO DE CA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA MARIA ALFREDO SIAD DAHER”, a Rua 11 do Imperial Parque no distrito de Sousas, com inicio na Rua 09 e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA MARIA ALFREDO SIAD DAHER”, a Rua 11 do Imperial Parque no distrito de Sousas, com inicio na Rua 09 e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Dezembro de 1991 JACÓ BITTAR PREFEITO MUNICÍPAL
 

@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍB A
 
 LEI N. 0 s. 791 , de 03 de setembro de 19 93
 
-Reconhe ce de Utilidad e Pública a Es- cola Profissi onal Monte Carmelo , e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública a Escola Profissi onal Monte Carmelo , e dá outras providê ncias.
 
 O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 

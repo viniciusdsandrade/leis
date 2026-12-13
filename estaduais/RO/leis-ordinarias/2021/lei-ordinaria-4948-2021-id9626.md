@@ -43,13 +43,13 @@ VI - VETADO.
 
 Palácio do Governo do Estado de Rondônia, em 11 de janeiro de 2021, 133° da República.
 
-JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:50, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+JOSÉ ATÍLIO SALAZAR MARTINS Governador em exercício Documento assinado eletronicamente por JOSÉ ATÍLIO SALAZAR MARTINS, Vice-Governador, em 12/01/2021, às 12:50, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=17473899&infra\_s… 1/2
 
-veriﬁcador 0015623869 e o código CRC A6C376CA.
+verificador 0015623869 e o código CRC A6C376CA.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.513454/2020-58 SEI nº 0015623869
 

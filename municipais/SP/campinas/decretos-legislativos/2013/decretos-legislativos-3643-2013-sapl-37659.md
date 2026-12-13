@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37659"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37659/37659_texto_integral.pdf"
 sha256_fonte: "72d9b864b5cbc78027b59cef9fbbd74a788cb5effc615d3c4eb3ab206eeb5577"
-sha256_texto: "6ac8b4d251eafe458fa7d6316d08e47cb57fdd4eb878734cbe8d8fc8f54380fc"
+sha256_texto: "5642af85ce4332e17a544919769a726bef99362ccfae2c15b956677382d2f58f"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Honra ao Mérito a Paróquia de Santa Teresa de Ávila, pelos relevantes serviços prestados ao município de Campinas e em comemoração ao seu Jubileu de Ouro (50 anos).
 
-**Art. 2º** - À paróquia homenageada será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - À paróquia homenageada será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

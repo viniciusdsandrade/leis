@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7880"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7880/7880_texto_integral.pdf"
 sha256_fonte: "34b24073dd634a600cb67584f93681cb9f3738473e17dec775ba68b1945d5d2d"
-sha256_texto: "b0ad486241e72cf64f615d43b2805f366b84b1e67d9770faabd8777a64ccd0df"
+sha256_texto: "9f6c338f7ec3929efdafec2e987c1b46e7190db367d2614a898bc933e6cecc38"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A ASSUMIR RESPONSABILIDADE E A RESPO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Para o credenciamento da companhia de habilitação Popular de Campinas – COHAB/CAMPINAS como agente Financeiro de operações com recursos do fundo de Garantia do Tempo de serviço, nos termos da Resolução n° 82, de 19 de novembro de 1992, do conselho Curador do FGTS, fica a Prefeitura Municipal autorizada a assumir as seguintes responsabilidades:
+**Artigo 1°** - Para o credenciamento da companhia de habilitação Popular de Campinas – COHAB/CAMPINAS como agente Financeiro de operações com recursos do fundo de Garantia do Tempo de serviço, nos termos da Resolução n° 82, de 19 de novembro de 1992, do conselho Curador do FGTS, fica a Prefeitura Municipal autorizada a assumir as seguintes responsabilidades:
 
 I – apontar recursos para despesas de custeio, quando as receitas operacionais da Companhia se mostrarem insuficientes;
 
@@ -35,7 +35,7 @@ IV – nomear diretores que detenham satisfatório conhecimento da questão habi
 
 **Parágrafo único** – As responsabilidades previstas neste artigo serão assumidas em assembléia da companhia convocada para este fim, passando a constar dos seus estatutos sociais.
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrario.
 
 PAÇO MUNICIPAL, 29 de dezembro de 1993
 

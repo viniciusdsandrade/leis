@@ -877,7 +877,7 @@ b) deixar de manter placa alusiva à concessão do benefício fiscal no local do
 
 a) para as infrações penalizadas com 60 (sessenta) UBAs, aplicar-se-á 120 (cento e vinte) UBAs;
 
-b) para as infrações penalizadas com 100 (cem) UBAs, aplicar- se - á a suspensão dos incentivos fiscais até a
+b) para as infrações penalizadas com 100 (cem) UBAs, aplicar-se - á a suspensão dos incentivos fiscais até a
 
 regularização.
 

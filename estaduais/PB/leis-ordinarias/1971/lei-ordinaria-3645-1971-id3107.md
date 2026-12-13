@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.645 , de vo de de 19 1 reverelro Dispõe sôbre a estru- tura do Quadro de Pessoal da Secre taria do Tribunal de Justiça e dã outras providências.
+LEI N.° 3.645 , de vo de de 19 1 reverelro Dispõe sôbre a estrutura do Quadro de Pessoal da Secre taria do Tribunal de Justiça e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,11 +29,11 @@ I - Permanente, interipão pelos cargos previstos nos.
 
 anexos I e II, desta lei.
 
-II - Suplementar, integrado pelos atuais cargos e fun- ções, considorados automaticamente extintos os cargos vagos à data desta lei e os que vagarem posteriormente.
+II - Suplementar, integrado pelos atuais cargos e funções, considorados automaticamente extintos os cargos vagos à data desta lei e os que vagarem posteriormente.
 
-Art. 3ª - Os cargos do Quadro Permanente são de pro- vimento efetivo ou em comissão.
+Art. 3ª - Os cargos do Quadro Permanente são de provimento efetivo ou em comissão.
 
-§ 1ª - Os cargos de provimento efetivo são dispostos em classe única ou séries de classes distribuídas por grupos ocupa- cionais e serviços, correspondendo à cada classe níveis de 1 a 16 , na forma do Anexo I.
+§ 1ª - Os cargos de provimento efetivo são dispostos em classe única ou séries de classes distribuídas por grupos ocupacionais e serviços, correspondendo à cada classe níveis de 1 a 16 , na forma do Anexo I.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
@@ -43,15 +43,15 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 **§ 3º** - Os cargos em comissão serão exercidos em re gime de tempo integral, independentemente a qualquer vantagem adi - cional, permitindo-se, porém, aos seus ocupantes o exercício do ma- Fistério, nas condições previstas em lei.
 
-**Art. 49** - O provimento dos cargos efetivos do Qua- dro Permanente, de classe única ou inicial de séries de classes, se rá feito mediante concurso público de provas ou de provas e titulos, ressalvado o disposto nesta lei.
+**Art. 49** - O provimento dos cargos efetivos do Quadro Permanente, de classe única ou inicial de séries de classes, se rá feito mediante concurso público de provas ou de provas e titulos, ressalvado o disposto nesta lei.
 
-**Parágrafo único** - Para o provimento dos cargos de que trata Este artigo, é indispensável a qualificação essencial in- dicada no Anexo I.
+**Parágrafo único** - Para o provimento dos cargos de que trata Este artigo, é indispensável a qualificação essencial indicada no Anexo I.
 
 **Art. 5º** - O provimento dos cargos em comissão será feito por ato do Presidente do Tribunal de Justiça, a quem compete a escolha dos respectivos ocupantes.
 
 **Parágrafo único** - Os cargos de Secretário e Sub- Secretário do Tribunal, Assessor de Câmara e Tesoureiro, constantes do Anexo II, que passarão a sep providos em comissão, sômente serão preenchidos por essa forma quando vierem a vagar ou nos arastamen - tos legais dos atuais titulares, aos quais ficam assegurados todos os direitos e vantagens deqrrentes desta lei.
 
-**Art. 68** - Para atender aos encargos de chefia, as- sessoramento e secretariado, são criadas as funções gratificadas ' previstas no Anexo III, cujo exercício será privativo de servidores da Secretaria do Tribunal e não constituirá emprêgo.
+**Art. 68** - Para atender aos encargos de chefia, assessoramento e secretariado, são criadas as funções gratificadas ' previstas no Anexo III, cujo exercício será privativo de servidores da Secretaria do Tribunal e não constituirá emprêgo.
 
 **Art. 72** - Os atuais servidores da Secretaria d o Tribunal poderão ser enquadrados nas classes do Quadro Permanente , obedecidos os critérios fixados nos artigos 10 a 16, da Lei, n g 3.625, de 31 de agôsto de 1970.
 
@@ -61,15 +61,15 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 **Parágrafo único** - As vantagens decorrentes do en - quadramento, serão devidas aos servidores enquadrados a partir de 1º de janeiro de 1971.
 
-**Art. 99** - O servidor que for enquadrado em classe cujo vencinento seja inferior ao que atualmente percebe, terá di - reito à diferença, que fica caracterizada como vantagem pessoal , identificável nominalmente, a qual será percebida até que seja to- talmente absorvida pelos aumentos do padrão de vencimento ou salá- rio, inclusive quando concedido sob a forma de abono.
+**Art. 99** - O servidor que for enquadrado em classe cujo vencinento seja inferior ao que atualmente percebe, terá di - reito à diferença, que fica caracterizada como vantagem pessoal , identificável nominalmente, a qual será percebida até que seja totalmente absorvida pelos aumentos do padrão de vencimento ou salário, inclusive quando concedido sob a forma de abono.
 
-**Parágrafo único** - No caso de elevação de vencimen- to ou salário, em decorrência da aplicação do critério do mérito , a absorção de que trata êste artigo será de, apenas, 50% (cinquen- ta por cento) do aumento.
+**Parágrafo único** - No caso de elevação de vencimento ou salário, em decorrência da aplicação do critério do mérito , a absorção de que trata êste artigo será de, apenas, 50% (cinquenta por cento) do aumento.
 
 **Art. 10** - Aos atyais servidores da Secretaria d o Tribunal de Justiça, ativos e ipativos, é concedida uma majoração de 20 (vinte por cento), com efeito a partir de 18 de stembro de 1970, calculada s8bre os seus sepários ou padrões de vencimento.
 
-**§ 12** - Os abonos anteriormente concedidos e a gra- tificação de representação atualmente percebida são incorporados ' aos salários ou vencimentos, para efeito do cálculo da majoração , de que trata êste artigo e para todos os fins legais, considerados extintos a partir de le de setembro de 1970.
+**§ 12** - Os abonos anteriormente concedidos e a gratificação de representação atualmente percebida são incorporados ' aos salários ou vencimentos, para efeito do cálculo da majoração , de que trata êste artigo e para todos os fins legais, considerados extintos a partir de le de setembro de 1970.
 
-**§ 2º** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário e Sub-Secretário do Tribunal, Asses - sor de Câmara e Tesoureiro, corresponderão à retribuição mensal mencionada no Anexo II, vigorando os novos valores a partir da da- ta da majoração de que trata o presente artigo.
+**§ 2º** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário e Sub-Secretário do Tribunal, Asses - sor de Câmara e Tesoureiro, corresponderão à retribuição mensal mencionada no Anexo II, vigorando os novos valores a partir da data da majoração de que trata o presente artigo.
 
 - 4 -
 
@@ -79,7 +79,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 41 02/ 10/11 Peresa Veracia
 
 **Parágrafo único** - O regime de tempo integral compre enderá, obrigatóriamente, prestação de serviço durante expediente ' superior em um terço, pelo menos ao expediente normal da Secretaria do Tribunal.
 
-**Art. 13** - Aplicam-se aos servidores da Secretaria ' do Tribunal de Justiça os critério de promoção e acesso estabeleci- dos para o pessoal integrante do Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo.
+**Art. 13** - Aplicam-se aos servidores da Secretaria ' do Tribunal de Justiça os critério de promoção e acesso estabelecidos para o pessoal integrante do Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo.
 
 **Art. 14** - Para atender aos encargos decorrentes des ta lei, fica o Poder Executivo autorizado a abrir crédito especial no valor de até Cr$ 100.000,00 (cem mil cruzeiros).
 

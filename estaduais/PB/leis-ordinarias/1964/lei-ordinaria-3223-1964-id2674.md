@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 25
 
-LEI N.° 3.223 de novembro de 1964 Cria o Ginásio Estadual de Areia, dispõe sôbre a sua orga- nização e dá outras providências.
+LEI N.° 3.223 de novembro de 1964 Cria o Ginásio Estadual de Areia, dispõe sôbre a sua organização e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - Enquanto não dispõe de instalação própri a poderá o Ginásio Estadual de Areia, funcionar em imóvel público ou privado, cedido ou alugado.
 
-**Art. 39** - O Govêrno do Estado providenciará os meios ne - cessários a que o educandário entre em pleno funcionamento o mais breve pos- sível.
+**Art. 39** - O Govêrno do Estado providenciará os meios ne - cessários a que o educandário entre em pleno funcionamento o mais breve possível.
 
 **Art. 49** - Ficam criados vinte (20) cargos de Catedrático , Nível "F-14", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, e correspondentes às diversas cadeiras, devendo tais nomeações serem feitas à medida que as mesmas funcionem.
 

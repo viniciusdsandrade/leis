@@ -29,11 +29,11 @@ a) - de f1 2,00 por quilômetro, nos casos pre vistor pelo Decreto-Lei nº 428, 
 
 b) - de fi 300,00 - representação aos conandan tes do II Batalhão, da Companhia de Bombeiros desta Capital da Secçao de Bombeiros de Campina Grande.
 
-**Art. 38** - A título de amortização do fardamen to recebido sera descontada dos vencinentos das praças, no pri- meiro ano de alistanento, a quantia mensal de l: 20,00 e recolhi da à Tesouraria Geral, onde se escriturará como depósito especi al.
+**Art. 38** - A título de amortização do fardamen to recebido sera descontada dos vencinentos das praças, no primeiro ano de alistanento, a quantia mensal de l: 20,00 e recolhi da à Tesouraria Geral, onde se escriturará como depósito especi al.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 29-Dezembro 1953 Claren SECRETÁRIO
 
-**§ 10** - As importâncias descontadas serão res- tituidas nos casos de baixa, promoção a 3º sargento ou elevação a artífice de 38 classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
+**§ 10** - As importâncias descontadas serão restituidas nos casos de baixa, promoção a 3º sargento ou elevação a artífice de 38 classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
 
 **§ 2º** - Não se procederá ao ressarcimento às praças que desertarem ou fôrem expulsas, revertendo nesse caso, o depósito às reservas administrativas da Corporação.
 
@@ -49,13 +49,13 @@ Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVÊRNO, 29-Dezembro 195
 
 **Art. 82** - VETADO.
 
-**Art. 98** - Só se permitem descontos nos venci- mentos dos oficiais e praças que tenham sido previstos em lei ou pelos mesnos expressamente autorizados.
+**Art. 98** - Só se permitem descontos nos vencimentos dos oficiais e praças que tenham sido previstos em lei ou pelos mesnos expressamente autorizados.
 
 **Art. 10** - Revogam-se as disposições en contrá rio• Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 22 de dezembro de 1953; 658 da Proclamação da Repú blica• Jão Emanes de ling Onis Hase for
 
 VEIO PARCIAL Usando da atribuição que me confere o art. 33,
 
-§ 18, da Constituição do Estado, veto o art. 82 do presente De- creto Legislativo, e, bem assim, como consequência, no quadrodo efetivo para 1954, do Estado Maior da Polícia M1litar (mapa nº 1), a inclusão de um 10 Tenente Mestre de Música, de modo a per- manecer a estruturação da oficialidade na situação constante da proposta enviada ao Legislativo, isto é, com um 22 Tenente Mes- tre de Música. A atitude do Govêrno negando sanção ao disposi tivo em aprêço articula-se com o veto já oposto à dotação de 0. 140.000,00 (cento e quarenta mi1 cruzeiros), constante do capí- tulo 34, Verba I - Pessoal - 8211 - 18 - "Gratificações Diver - sas de Pessoal", letra d, do Orçamento para 1954. E tem por motivo não deixar que vingue a viola ção do disposto no parágrafo único do art. 32 da Constituiçãodo Estado, que resguarda em favor do Executivo a iniciativa das les que fixarem o efetivo e a despêsa da Polícia Militar, aumentarem vencimentos de funcionários ou criarem cargos em serviços lá or ganizados. Dos quadros anexos à proposta de fixação não consta- va o lugar acrescentado de 12 Tenente Mestre de Música. Além disso, admitir a intercalação da nova pa tente, significaria transigir com promoções alheias às formali dades estatuidas no Regulamento, em vigor, da Polícia M1litar que as fazem depender de listas organizadas pela Comissão de Promo ções daquela Corporação permanente, conforme os critérios alter nados do merecimento e antiguidade. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1953; 658 da Proclamação da Re- publica. Jo Ernes de hines
+§ 18, da Constituição do Estado, veto o art. 82 do presente Decreto Legislativo, e, bem assim, como consequência, no quadrodo efetivo para 1954, do Estado Maior da Polícia M1litar (mapa nº 1), a inclusão de um 10 Tenente Mestre de Música, de modo a permanecer a estruturação da oficialidade na situação constante da proposta enviada ao Legislativo, isto é, com um 22 Tenente Mestre de Música. A atitude do Govêrno negando sanção ao disposi tivo em aprêço articula-se com o veto já oposto à dotação de 0. 140.000,00 (cento e quarenta mi1 cruzeiros), constante do capítulo 34, Verba I - Pessoal - 8211 - 18 - "Gratificações Diver - sas de Pessoal", letra d, do Orçamento para 1954. E tem por motivo não deixar que vingue a viola ção do disposto no parágrafo único do art. 32 da Constituiçãodo Estado, que resguarda em favor do Executivo a iniciativa das les que fixarem o efetivo e a despêsa da Polícia Militar, aumentarem vencimentos de funcionários ou criarem cargos em serviços lá or ganizados. Dos quadros anexos à proposta de fixação não consta- va o lugar acrescentado de 12 Tenente Mestre de Música. Além disso, admitir a intercalação da nova pa tente, significaria transigir com promoções alheias às formali dades estatuidas no Regulamento, em vigor, da Polícia M1litar que as fazem depender de listas organizadas pela Comissão de Promo ções daquela Corporação permanente, conforme os critérios alter nados do merecimento e antiguidade. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1953; 658 da Proclamação da Republica. Jo Ernes de hines
 
 DISCRIMINAÇÃO QUANTIDADE POLICIA MILITAR DA PARAÍBA ESTADO MAIOR - Quadro efetivo para o ano de 1954. Coronel, Comandante Geral Tenente-Coronel, Sub-comandante P Tenente-Coronel, Assistente Militar - Major, Secretario Geral ~ Capitão, Diretor da Instrução ~ Capitão Capelão ~ 1g Tenente das Transmissões 18 Tenente, Mestre de Música - VETADO MAPA N° - 28 Tenente, Chefe do G. I. P S O M A
 

@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002567
 
 Divulga codigos de classificacao das operacoes de cambio em face do disposto no Decreto n. 1.591, de 10.08.95 e na Portaria n. 202, 10.08.95, do Ministro de Estado da Fazenda.
 
-Levamos ao conhecimento dos interessados que o imposto de que trata o Decreto n. 1.591, de 10.08.95, aplica-se as operacoes de compra de moeda estrangeira celebradas pelas instituicoes autori- zadas ou credenciadas a operar no mercado de cambio de taxas livres ou de taxas flutuantes, classificaveis sob as seguintes naturezas de operacao:
+Levamos ao conhecimento dos interessados que o imposto de que trata o Decreto n. 1.591, de 10.08.95, aplica-se as operacoes de compra de moeda estrangeira celebradas pelas instituicoes autorizadas ou credenciadas a operar no mercado de cambio de taxas livres ou de taxas flutuantes, classificaveis sob as seguintes naturezas de operacao:
 
 I - no mercado de cambio de taxas livres:
 
@@ -30,13 +30,13 @@ a) CAPITAIS ESTRANGEIROS A CURTO PRAZO:
 
 3. 60600 "Commercial Papers";
 
-4. 60909 Emprestimos a Residentes no Brasil para o Fi- nanciamento ao Setor Agroindustrial, exceto nas operacoes decorrentes de liberacao de deposito classificadas com codigo de grupo "75";
+4. 60909 Emprestimos a Residentes no Brasil para o Financiamento ao Setor Agroindustrial, exceto nas operacoes decorrentes de liberacao de deposito classificadas com codigo de grupo "75";
 
 b) CAPITAIS ESTRANGEIROS A LONGO PRAZO:
 
-1. 70009 Emprestimos a Residentes no Brasil - Resolu- cao 63; 2. 70016 Emprestimos a Residentes no Brasil - Outros;
+1. 70009 Emprestimos a Residentes no Brasil - Resolucao 63; 2. 70016 Emprestimos a Residentes no Brasil - Outros;
 
-3. 70322 Investimentos Diretos no Brasil - Para Apli- cacao no Mercado de Capitais (Resolucao n. 1.289, anexos I a IV);
+3. 70322 Investimentos Diretos no Brasil - Para Aplicacao no Mercado de Capitais (Resolucao n. 1.289, anexos I a IV);
 
 4. 70607 "Commercial Papers";
 
@@ -54,7 +54,7 @@ b) CAPITAIS ESTRANGEIROS A LONGO PRAZO:
 
 11. 70432 Titulos Mobiliarios Brasileiros - Outros.
 
-12. 70803 Emprestimos a Residentes no Brasil para Fi- nanciamento ao Setor Agroindustrial, exceto nas operacoes decorrentes de liberacao de deposito classificadas com codigo de grupo "75".
+12. 70803 Emprestimos a Residentes no Brasil para Financiamento ao Setor Agroindustrial, exceto nas operacoes decorrentes de liberacao de deposito classificadas com codigo de grupo "75".
 
 II - no mercado de cambio de taxas flutuantes:
 
@@ -68,7 +68,7 @@ b) OPERACOES ENTRE INSTITUICOES:
 
 93031 - Operacoes com Instituicoes no Exterior.
 
-2. Para os fins do disposto na Portaria n. 202, de 10.08.95, do Ministro de Estado da Fazenda, os organismos internacio- nais, agencias governamentais e entidades internacionais sao os paga- dores no exterior classificaveis sob os codigos:
+2. Para os fins do disposto na Portaria n. 202, de 10.08.95, do Ministro de Estado da Fazenda, os organismos internacionais, agencias governamentais e entidades internacionais sao os pagadores no exterior classificaveis sob os codigos:
 
 I - no mercado de cambio de taxas livres:
 
@@ -80,12 +80,12 @@ II - no mercado de cambio de taxas flutuantes:
 
 94 - Outras Entidades Oficiais Estrangeiras (CNC 2-22-II-8).
 
-3. Esta Carta-Circular entra em vigor na data da sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data da sua publicacao.
 
 4. Fica revogada a Carta-Circular n. 2.503, de 20.10.94.
 
 Brasilia, 11 de agosto de 1995.
 
-DEPARTAMENTO DE CAMBIO DEPARTAMENTO DE CAPITAIS ESTRAN- GEIROS
+DEPARTAMENTO DE CAMBIO DEPARTAMENTO DE CAPITAIS ESTRANGEIROS
 
 Jose Maria Ferreira de Carvalho Marcio Cartier Marques Chefe Chefe

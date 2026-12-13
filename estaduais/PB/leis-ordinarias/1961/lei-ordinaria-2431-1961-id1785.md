@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 2.431 de 12 de Outubro de 1961 Abre à Secretaria das Finanças crédito especial para os fina que es- pecifica.
+LEI N. 2.431 de 12 de Outubro de 1961 Abre à Secretaria das Finanças crédito especial para os fina que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 

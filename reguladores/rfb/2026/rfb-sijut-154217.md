@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154217
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154217/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154217"
-sha256_texto: "f3505551b966c81a7c77ff7f5f044855c54cde18f88495f81d18b0e19c6e9f3d"
+sha256_texto: "e67e0fc7838571e223643bc32e0fa4158b3a587b3793102738304424202a2a07"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 98354, de 9 de outubro de 2026
@@ -138,7 +138,7 @@ D O C UM E N TO V A L ID AD O 9031.80 - Outros instrumentos, aparelhos e máquin
 
 9031.80.99 Outros
 
-17. Não sendo destinado a controle dimensional de pneumáticos, a mercadoria classifica- se no subitem residual 9031.80.99, resultando no mesmo código NCM.
+17. Não sendo destinado a controle dimensional de pneumáticos, a mercadoria classifica-se no subitem residual 9031.80.99, resultando no mesmo código NCM.
 
 18. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
 

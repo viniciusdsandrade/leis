@@ -68,7 +68,7 @@ IX - importunação sexual: praticar contra alguém e sem sua anuência ato libi
 
 X - assédio racial: conduta que incomoda, humilha, insulta, ameaça ou trata de forma injusta, frequente e repetidamente, por causa da sua raça/etnia, cor, antepassados, local de origem nacional ou étnica;
 
-XI - violência racial: é a conduta que desrespeita, viola a integridade física e psicológica, coisifica, humilha e discrimina qualquer pessoa ou grupo com base na sua cor ou grupo étnico- racial; e
+XI - violência racial: é a conduta que desrespeita, viola a integridade física e psicológica, coisifica, humilha e discrimina qualquer pessoa ou grupo com base na sua cor ou grupo étnico-racial; e
 
 XII - intimidação sistemática (bullying): quando há violência física ou psicológica em atos de intimidação, humilhação ou discriminação e, ainda: ataques físicos; insultos pessoais; comentários sistemáticos e apelidos pejorativos; ameaças por quaisquer meios; grafites depreciativos; expressões preconceituosas; isolamento social consciente e premeditado; pilhérias.
 

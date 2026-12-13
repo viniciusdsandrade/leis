@@ -27,7 +27,7 @@ o GOVERNADOR DO ESTADO DA PARAíBA: Faço sa ber que o Poder Legislati vo decret
 
 A.·t. .I° O Art. II da Lei n° 8.620, de 15 ele ju lho ele 2008, passa a viger Gom a segu in le redação:
 
-"A I·C 11. Para fi ns de se ter um melhor eo ntrole na execução orçamcntária e atendcr às nccess idades dc registros co ntábeis, são facullados :
+"A I·C 11. Para fins de se ter um melhor eo ntrole na execução orçamcntária e atendcr às nccess idades dc registros co ntábeis, são facullados :
 
 I - o desdobramcnto supl emen tar dos créd itos orçamcniúri os em elemcntos e subelementos de dcs pesas, pelos órgiios cenlrais de pla nejamenlo e de contab ilid ade do Estado e dos órgiios e entidades da Ad mini stração lndireta; 11 - a descentra li zação de créditos ol"«amenlários, mediante Decreto, no âmb ito dos Orçamentos Fisca l e da Seguridade Soe ial, com o till1 de dar cumprimento à disposição de co nvênio j·irl11ado cntre órgãos do Estado, vincu lados a estas esf"e ras orçamentári as.
 

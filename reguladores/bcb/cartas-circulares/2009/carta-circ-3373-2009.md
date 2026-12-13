@@ -22,7 +22,7 @@ CARTA-CIRCULAR N. 003373
 
 Substitui o anexo da Carta-Circular 3.235, de 17 de maio de 2006.
 
-O Departamento do Meio Circulante divulga que o anexo à Carta-Circular 3.235, de 17 de maio de 2006, foi atualizado a partir desta data e informa que a nova versão do anexo contendo as imagens de cédulas dilaceradas e mutiladas, os seis níveis de seleção de cé- dulas e o modelo de recibo, referidos nos itens 5, 6, 7 e 12 daquele instrumento normativo, pode ser consultada no endereço eletrônico www.bcb.gov.br, item "Legislação e normas".
+O Departamento do Meio Circulante divulga que o anexo à Carta-Circular 3.235, de 17 de maio de 2006, foi atualizado a partir desta data e informa que a nova versão do anexo contendo as imagens de cédulas dilaceradas e mutiladas, os seis níveis de seleção de cédulas e o modelo de recibo, referidos nos itens 5, 6, 7 e 12 daquele instrumento normativo, pode ser consultada no endereço eletrônico www.bcb.gov.br, item "Legislação e normas".
 
 Rio de Janeiro, 23 de janeiro de 2009.
 

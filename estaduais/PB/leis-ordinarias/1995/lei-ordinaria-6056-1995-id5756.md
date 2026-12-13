@@ -21,11 +21,11 @@ Concede antecipação de aumento aos Servidores do Tribunal de Contas do Estado 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica concedida aos servidores do Tribunal de Contas do Estado da Paraíba antecipação de aumento de salários equivalente a 4,18% (quatro inteiros e dezoito centésimos por cen- to), retroativa a lQ de abril de 1995.
+Art. lQ - Fica concedida aos servidores do Tribunal de Contas do Estado da Paraíba antecipação de aumento de salários equivalente a 4,18% (quatro inteiros e dezoito centésimos por cento), retroativa a lQ de abril de 1995.
 
 Parágrafo Onico - Os efeitos desta lei estendem-se às pensões e aos proventos de aposentadoria e reforma.
 
-Art. 2Q - A antecipação de que trata o artigo ante- rior será deduzida quando da concessão de reajuste geral aos servi- dores estaduais.
+Art. 2Q - A antecipação de que trata o artigo anterior será deduzida quando da concessão de reajuste geral aos servidores estaduais.
 
 Publicado Diá rio Ofiicial DESTA DATA \, \_À\_j\_ \_\_Q 5 ·. q~t ~~ Em, \_
 

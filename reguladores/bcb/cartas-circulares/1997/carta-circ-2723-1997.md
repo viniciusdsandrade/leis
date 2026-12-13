@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002723
 
-Esclarece sobre registro de operacoes de desconto de notas promissorias ru- rais, duplicatas rurais e titulos asse- melhados.
+Esclarece sobre registro de operacoes de desconto de notas promissorias rurais, duplicatas rurais e titulos assemelhados.
 
-Com base no item 4 da Circular n. 1.540, de 06.10.89, comunicamos que as operacoes de desconto de notas promissorias ru- rais, duplicatas rurais e titulos assemelhados devem ser registradas nos titulos e subtitulos adequados do desdobramento do subgrupo Fi- nanciamentos Rurais e Agroindustriais, codigo 1.6.3.00.00-0, do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF.
+Com base no item 4 da Circular n. 1.540, de 06.10.89, comunicamos que as operacoes de desconto de notas promissorias rurais, duplicatas rurais e titulos assemelhados devem ser registradas nos titulos e subtitulos adequados do desdobramento do subgrupo Financiamentos Rurais e Agroindustriais, codigo 1.6.3.00.00-0, do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF.
 
 Brasilia, 18 de marco de 1997.
 

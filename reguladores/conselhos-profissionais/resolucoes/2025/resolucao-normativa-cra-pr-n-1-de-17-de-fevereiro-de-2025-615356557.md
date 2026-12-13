@@ -136,7 +136,7 @@ Assessoramento
 
 Superior
 
-Assessorar a Diretoria, as Comissões Permanentes e Especiais, Grupos de Trabalhos no exercício de suas atribuições e assisti- los na condução dos assuntos técnicos e estratégicos de sua competência, bem como exercer outras atribuições correlatas.
+Assessorar a Diretoria, as Comissões Permanentes e Especiais, Grupos de Trabalhos no exercício de suas atribuições e assisti-los na condução dos assuntos técnicos e estratégicos de sua competência, bem como exercer outras atribuições correlatas.
 
 I. Formação acadêmica de Nível Superior em Administração, Direito ou correlatas à Administração;
 
@@ -200,7 +200,7 @@ Nível Médio, técnico
 
 ou superior
 
-Assessorar a Diretoria, as Comissões Permanentes e Especiais, Grupos de Trabalhos no exercício de suas atribuições e assisti- los na condução dos assuntos técnicos e estratégicos de sua competência, bem como exercer outras atribuições correlatas.
+Assessorar a Diretoria, as Comissões Permanentes e Especiais, Grupos de Trabalhos no exercício de suas atribuições e assisti-los na condução dos assuntos técnicos e estratégicos de sua competência, bem como exercer outras atribuições correlatas.
 
 I. Formação acadêmica de Nível médio,
 

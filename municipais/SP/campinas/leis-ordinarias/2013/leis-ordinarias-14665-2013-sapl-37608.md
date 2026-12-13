@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37608"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37608/37608_texto_integral.pdf"
 sha256_fonte: "f5ce2ceb28363944e27d0bf0614880c87a378dfdc272cd74b4e5fe71db31e71c"
-sha256_texto: "3f147319285221c26eb8688237758a2ef1e34044b5399e1a6f2ed7f087232b9a"
+sha256_texto: "7c325fb3042e981030f8b1c37832f17d959865ddb9c3efe22eda7d36a64d54e6"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Altera o artigo 1º da Lei nº 14.047/2011, que passa a vigorar com a seguinte redação:
 
-“Art.1º Fica o Poder Executivo autorizado a subsidiar o sistema de transporte público coletivo e transporte público coletivo gratuito de usuários idosos e portadores de deﬁciência, deﬁnido em regulamento especíﬁco.” .(NR)
+“Art.1º Fica o Poder Executivo autorizado a subsidiar o sistema de transporte público coletivo e transporte público coletivo gratuito de usuários idosos e portadores de deficiência, definido em regulamento específico.” .(NR)
 
 **Art. 2º** - O Poder Executivo, no prazo de 30 (trinta) dias após a publicação desta lei, regulamentará seus dispositivos, no que couber.
 

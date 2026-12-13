@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tapurah.mt.leg.br/norma/407"
 fonte_texto: "https://sapl.tapurah.mt.leg.br/media/sapl/public/normajuridica/2006/407/emenda_lei_organica_municipal_05.pdf"
 sha256_fonte: "28f336cb4dce205e4e0d50f7ce2f1eb2e63e75833d39707fcfdacd4028e40ac7"
-sha256_texto: "2f076746409d1706ba6ff37c719c2ec3cc855bc8c7e2d6d35da60f7854a93e0d"
+sha256_texto: "d983e474634ac5e9f141e527591e11cb2ad2b0fbed347310189f5a8320823bbf"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,9 +21,9 @@ CÂMARA MUNICIPAL DE TAPURAH ESTADO DE MATO GROSSO Avenida Paraná, 1.725 – CE
 
 EMENDA A LEI ORGÂNICA N.º 005 DATA: 08 AGOSTO DE 2.006 SÚMULA: MODIFICA O INCISO X DO ART. 9º, E ALTERA CAPUT DOS ARTIGOS 74 E 75 DA LEI ORGÃNICA MUNICIPAL.
 
-O Senhor Elizeu Francisco de Oliveira, Presidente da Câ- mara Municipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de conformidade com a Lei Orgânica Municipal, faz saber que a Câmara aprovou e ele promulga a seguinte Emenda a Lei Orgânica:
+O Senhor Elizeu Francisco de Oliveira, Presidente da Câmara Municipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de conformidade com a Lei Orgânica Municipal, faz saber que a Câmara aprovou e ele promulga a seguinte Emenda a Lei Orgânica:
 
-**Art. 1º** O Inciso X do Artigo 9º passa a ter a seguinte reda- ção:
+**Art. 1º** O Inciso X do Artigo 9º passa a ter a seguinte redação:
 
 - Art. 9º......
 
@@ -31,9 +31,9 @@ X - organizar o quadro e estabelecer o regime jurídico dos servidores públicos
 
 **Artigo 2º.** Ficam alterados os Artigos 74 e 75 que passa a ter a seguinte redação:
 
-- Art. 74 O Município instituirá o regime jurídico e planos de carreira para os servidores públicos municipais da administração publica di- reta, das autarquias e das fundações publicas.
+- Art. 74 O Município instituirá o regime jurídico e planos de carreira para os servidores públicos municipais da administração publica direta, das autarquias e das fundações publicas.
 
-- Art. 75. São estáveis após três anos de efetivo exercí- cio, os servidores nomeados em virtude de concurso público.
+- Art. 75. São estáveis após três anos de efetivo exercício, os servidores nomeados em virtude de concurso público.
 
 **Art. 3º.** Esta Emenda a Lei Orgânica entrará em vigor na data de sua publicação, revogadas as disposições em contrario.
 

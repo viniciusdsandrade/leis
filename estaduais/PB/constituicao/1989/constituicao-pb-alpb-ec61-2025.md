@@ -551,7 +551,7 @@ DAS DISPOSIÇÕES GERAIS
 
 **§ 6°** É vedado ao Estado:
 
-I - edificar templos religiosos, promover cultos, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração;
+I - edificar templos religiosos, promover cultos, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração;
 
 II - recusar fé aos documentos públicos;
 
@@ -2039,7 +2039,7 @@ DO GOVERNADOR E DO VICE-GOVERNADOR DE ESTADO
 
 **§ 2°** Será considerado eleito Governador o candidato que, registrado por partido político, obtiver a maioria absoluta de votos, não computados os em branco e os nulos.
 
-**§ 3°** Se nenhum candidato alcançar maioria absoluta na primeira votação, far- se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos.
+**§ 3°** Se nenhum candidato alcançar maioria absoluta na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos.
 
 **§ 4°** Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal do candidato, convocar-se-á, dentre os remanescentes, o de maior votação.
 
@@ -2055,7 +2055,7 @@ DO GOVERNADOR E DO VICE-GOVERNADOR DE ESTADO
 
 **Art. 82.** Em caso de impedimento do Governador e do Vice-Governador, ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da chefia do Poder Executivo, o Presidente da Assembleia Legislativa e o do Tribunal de Justiça.
 
-**Art. 83.** Vagando os cargos de Governador e Vice-Governador do Estado far- se-á eleição noventa dias depois de aberta a última vaga.
+**Art. 83.** Vagando os cargos de Governador e Vice-Governador do Estado far-se-á eleição noventa dias depois de aberta a última vaga.
 
 **§ 1°** Ocorrendo a vacância nos últimos dois anos do período Governamental, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pela Assembleia Legislativa, na forma da lei.
 
@@ -3137,7 +3137,7 @@ DA ORDEM ECONÔMICA
 
 DO DESENVOLVIMENTO ECONÔMICO
 
-**Art. 178.** Nos limites de suas respectivas competências, o Estado e os Municípios promoverão o desenvolvimento econômico e social, conciliando a liberdade de iniciativa com os princípios da justiça social e visando à elevação do nível de vida e do bem- estar da população.
+**Art. 178.** Nos limites de suas respectivas competências, o Estado e os Municípios promoverão o desenvolvimento econômico e social, conciliando a liberdade de iniciativa com os princípios da justiça social e visando à elevação do nível de vida e do bem-estar da população.
 
 **Parágrafo único.** Para atingir esse objetivo, o Estado:
 
@@ -4821,7 +4821,7 @@ d) excetua-se do disposto nas alíneas anteriores, a área do porto organizado d
 
 Paço da Assembléia Legislativa do Estado da Paraíba, “Casa de Epitácio Pessoa”, João Pessoa, 28 de agosto de 2003.
 
-MESA DA ASSEMBLEIA LEGISLATIVA: Deputado Rô-mulo Gouveia - Presidente; Deputado José Lacerda Neto, 1° Vice -Presidente; Deputado Ricardo Coutinho, 2° Vice- Presidente, De-putado José Aldemir, 3° Vice-Presidente; Deputada Wanderley, 4° Vice-Presidente, Deputado Pedro Medeiros, 1° Secretário; Deputa-do Manoel Ludgério, 2° Secretário, Deputada Giannina Farias, 3° Secretário; Deputada Iraê Lucena, 4° Secretário.
+MESA DA ASSEMBLEIA LEGISLATIVA: Deputado Rômulo Gouveia - Presidente; Deputado José Lacerda Neto, 1° Vice -Presidente; Deputado Ricardo Coutinho, 2° Vice- Presidente, Deputado José Aldemir, 3° Vice-Presidente; Deputada Wanderley, 4° Vice-Presidente, Deputado Pedro Medeiros, 1° Secretário; Deputado Manoel Ludgério, 2° Secretário, Deputada Giannina Farias, 3° Secretário; Deputada Iraê Lucena, 4° Secretário.
 
 EMENDA CONSTITUCIONAL N° 16, DE 10 DESETEMBRO DE 2003
 
@@ -5105,9 +5105,9 @@ VI - Salário Família para os dependentes dos segurados de baixa-renda”.
 
 “Art. 203. Além do disposto no art. 34, o regime de previdência dos servidores públicos do Estado observará, no que couber, os requisitos e critérios fixados para o regime geral de previdência social”.
 
-**Art. 2°** O Capítulo II do Título IV da Constituição Estadual passa a denominar- se “DOS SERVIDORES PÚBLICOS”
+**Art. 2°** O Capítulo II do Título IV da Constituição Estadual passa a denominar-se “DOS SERVIDORES PÚBLICOS”
 
-**Art. 3°** O Capítulo III do Título IV da Constituição Estadual passa a denominar- se “DOS MILITARES”
+**Art. 3°** O Capítulo III do Título IV da Constituição Estadual passa a denominar-se “DOS MILITARES”
 
 **Art. 4°** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
@@ -5511,7 +5511,7 @@ MESA DA ASSEMBLEIA LEGISLATIVA: Deputado Ricardo Marcelo, Presidente, Deputado E
 
 EMENDA CONSTITUCIONAL N° 30, DE 19 DEDEZEMBRO DE 2012.
 
-Altera o inciso VII do art. 2° da Constituição Estadual para direcionar o Estado e os Municípios, na concretização dos direitos sociais, à realização da felicidade individual e coletiva, e acrescenta como objetivos prioritários do Estado Paraibano, a assistência a pessoas desabrigadas e os direitos à saúde e ao bem- estar social.
+Altera o inciso VII do art. 2° da Constituição Estadual para direcionar o Estado e os Municípios, na concretização dos direitos sociais, à realização da felicidade individual e coletiva, e acrescenta como objetivos prioritários do Estado Paraibano, a assistência a pessoas desabrigadas e os direitos à saúde e ao bem-estar social.
 
 A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do art. 62, da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucional:
 
@@ -5671,7 +5671,7 @@ A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do 
 
 “Art. 48-A. São militares do Estado, os integrantes da Polícia Militar e do Corpo de Bombeiros Militar, que serão regidos por estatuto próprio, estabelecido em Lei Complementar.
 
-**§ 1°** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em plenitude aos Oficiais da ativa, da reserva ou reformados, sendo- lhes privativos os títulos, postos e uniforme militares.
+**§ 1°** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em plenitude aos Oficiais da ativa, da reserva ou reformados, sendo-lhes privativos os títulos, postos e uniforme militares.
 
 **§ 2°** As patentes dos Oficiais são conferidas pelo Governador do Estado.
 

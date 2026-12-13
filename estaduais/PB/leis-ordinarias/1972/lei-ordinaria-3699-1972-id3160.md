@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
-LEI N.° 3.699, DE 07 de Novembro DE 19 72 Reconhece de Utilidade Pública • INSTITUTO BÍBLICO BETEL BRASILEI- RO, de João Pessoa - Pb.
+LEI N.° 3.699, DE 07 de Novembro DE 19 72 Reconhece de Utilidade Pública • INSTITUTO BÍBLICO BETEL BRASILEIRO, de João Pessoa - Pb.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 1º** - Fica reconhecido de Utilidade Pública o Ins- tituto Bíblico Betel Brasileiro, nesta Capital.
+**Art. 1º** - Fica reconhecido de Utilidade Pública o Instituto Bíblico Betel Brasileiro, nesta Capital.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 06 de novembro de 1972. лагерами Jonas PRESIDENTE / 1 da bista sata Pivarab Inácio Bento de Morais 29 SECRETARIO
 

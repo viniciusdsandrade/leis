@@ -17,13 +17,13 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 23 de maio de 2025.
 
-DECRETO LEGISLATIVO Nº 971 DE 20 DE MAIO DE 2025 Dispõe sobre a outorga da "Medalha do Mérito Legislativo" ao senhor Roosevelt dos Santos Figueiredo, por relevantes serviços prestados ao estado do Piauí​.
+DECRETO LEGISLATIVO Nº 971 DE 20 DE MAIO DE 2025 Dispõe sobre a outorga da "Medalha do Mérito Legislativo" ao senhor Roosevelt dos Santos Figueiredo, por relevantes serviços prestados ao estado do Piauí.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos da Resolução nº 175, de 4 de dezembro de 1991, aprovou e eu, promulgo o seguinte:
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** Fica outorgada a "Medalha do Mérito Legislativo do Piauí" ao senhor Roosevelt dos Santos Figueiredo, por seus relevantes serviços prestados ao estado do Piauí​.
+**Art. 1º** Fica outorgada a "Medalha do Mérito Legislativo do Piauí" ao senhor Roosevelt dos Santos Figueiredo, por seus relevantes serviços prestados ao estado do Piauí.
 
 **Art. 2º** A entrega da Medalha e do seu respectivo diploma será realizada em solenidade a ser agendada pela Mesa Diretora desta Casa.
 

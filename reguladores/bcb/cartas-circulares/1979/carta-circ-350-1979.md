@@ -242,7 +242,7 @@ j) estimativa dos recursos e do prazo necessários.
 
 33. A aquisição de tratores deve estar associada à aquisição simultânea de máquinas de pulverização (pulverizadores, atomizadores e polvilhadeiras), salvo se o mutuário comprovar sua posse.
 
-34. Na justificativa da aquisição de tratores deve o engenheiro agrônomo prender- se à real necessidade dos mesmos, considerando exclusivamente o objetivo de defesa fitossanitária.
+34. Na justificativa da aquisição de tratores deve o engenheiro agrônomo prender-se à real necessidade dos mesmos, considerando exclusivamente o objetivo de defesa fitossanitária.
 
 35. Os juros e os limites de financiamento são os fixados na Resolução nº 547, de 23.05.79, referente a investimentos.
 

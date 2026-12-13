@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13056"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13056/13056_texto_integral.pdf"
 sha256_fonte: "f7ad6490de48b12fa7f9b30817b229a45ac5c5955971d3f0b2725c5607fd50e5"
-sha256_texto: "4eea337593aaab32c0041e4a5577c2811429703b168cf0b1c8f6add4cd779433"
+sha256_texto: "1363fe68317f2c631a8189c6d11d0876b7fee1d7104aa72d44e59e1b5a3401d3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “SOCIEDADE AMIGOS DE BAIRRO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado órgão de utilidade pública municipal a “Sociedade Amigos de Bairro do Parque São Jorge” com sede nesta cidade.
+**Artigo 1º** - Fica declarado órgão de utilidade pública municipal a “Sociedade Amigos de Bairro do Parque São Jorge” com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 20 de setembro de 1989 JACÓ BITTAR Prefeito Municipal
 

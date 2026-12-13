@@ -83,7 +83,7 @@ XXVI - instaurar e instruir os processos administrativos para apuração de ind�
 
 XXVII - elaborar e propor normas visando à garantia e à manutenção de todos os benefícios de acesso à cobertura previstos na Lei nº 9.656, de 1998 e em seus regulamentos, para cada segmentação definida no Art. 12 da referida lei, prestados, direta ou indiretamente, pelas operadoras e planos privados de assistência à saúde; e
 
-XXVIII - estabelecer critérios para a aferição da capacidade técnico- operacional das operadoras quanto à efetiva garantia de todos os benefícios de acesso à cobertura previstos na Lei nº 9.656, de 1998 e em seus regulamentos, para cada segmentação definida no Art. 12 da referida lei, em especial quanto às redes assistenciais."
+XXVIII - estabelecer critérios para a aferição da capacidade técnico-operacional das operadoras quanto à efetiva garantia de todos os benefícios de acesso à cobertura previstos na Lei nº 9.656, de 1998 e em seus regulamentos, para cada segmentação definida no Art. 12 da referida lei, em especial quanto às redes assistenciais."
 
 XXIX - efetuar estudos e propor normas referentes ao procedimento de descredenciamento de prestadores de serviço não hospitalares junto às operadoras." (NR)
 

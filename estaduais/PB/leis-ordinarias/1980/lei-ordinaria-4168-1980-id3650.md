@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 80
 
-LEI N.° 4.168 , de 27 de agosto Reajusta os valores dos ní- veis de vencimentos e salários dos servidores da Secretaria do Poder Le- gislativo, e dá outras providências.
+LEI N.° 4.168 , de 27 de agosto Reajusta os valores dos níveis de vencimentos e salários dos servidores da Secretaria do Poder Legislativo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,29 +29,29 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4°** - Os proventos do pessoal inativo da Secreta-. ria do Poder Legislativo, excetuados os especificados no Artigo 3° da lei n° 3.935/77, ficam reajustados em 50% (cinquenta por cento).
 
-**Art. 5°** - Ficam reajustados para CR$ 4.500,00 (quatro mil e quinhentos cruzeiros), os salários dos Servidores da Secretaria do Poder Legislativo, regidos pela Consolidação das Leis do Trabalho, atribu indo-se aos que aufiram acima deste valor, um reajuste de 50% ( cinquenta por cento). Art, 6° - Os vencimentos dos cargos do Grupo Ativida- des de Nível Superior, Código PL-ANS-100, ficam reajustados de acordo com o ANEXO III.
+**Art. 5°** - Ficam reajustados para CR$ 4.500,00 (quatro mil e quinhentos cruzeiros), os salários dos Servidores da Secretaria do Poder Legislativo, regidos pela Consolidação das Leis do Trabalho, atribu indo-se aos que aufiram acima deste valor, um reajuste de 50% ( cinquenta por cento). Art, 6° - Os vencimentos dos cargos do Grupo Atividades de Nível Superior, Código PL-ANS-100, ficam reajustados de acordo com o ANEXO III.
 
 PUDLICADO NO D. OFICIAL DESTA DATA Em 02/ 09 / 180 ·llana9 802 /1:09.70.
 
 2 .
 
-**Art. 7°** - Os valores dos vencimentos dos cargos do Grupo Serviços Técnicos Legislativos e do Grupo Serviços Jurídicos fi cam reajustados de acordo com os Anexos IV e V.
+**Art. 7°** - Os valores dos vencimentos dos cargos do Grupo Serviços Técnicos Legislativos e do Grupo Serviços Jurídicos ficam reajustados de acordo com os Anexos IV e V.
 
-Parágrafo Único - Os Cargos de Agente Revisor Ta- quigráfico passam a integrar o Grupo Serviços Técnicos Legislativos, com os vencimentos fixados no Anexo IV.
+Parágrafo Único - Os Cargos de Agente Revisor Taquigráfico passam a integrar o Grupo Serviços Técnicos Legislativos, com os vencimentos fixados no Anexo IV.
 
-**Art. 8°** - Os valores dos vencimentos dos cargos integrantes do Grupo Serviços Auxiliares ficam reajustados nos ter- mos do Anexo VI, desta Lei.
+**Art. 8°** - Os valores dos vencimentos dos cargos integrantes do Grupo Serviços Auxiliares ficam reajustados nos termos do Anexo VI, desta Lei.
 
 **Art. 9°** - Os vencimentos dos Cargos integrantes do Grupo 'Serviços Técnicos Auxiliares', são fixados de acordo com os valores constantes do ANEXO IX.
 
 **Art. 10** - E fixado em CR$ 150,00 (cento e cinquen ta cruzeiros), por dependente, o valor do Salário-Família, observada a respeito a legislação do Estado.
 
-**Art. 11** - Aos Servidores do Grupo Serviços Auxili ares será concedida uma gratificação de 50% (cinquenta por cento) so bre os seus vencimentos, por Ato da Mesa. Parágrafo Unico - A vantagem deste artigo será es tendida aos funcionários que estejam à disposição da Assembléia Le- gislativa, no exercício de funções análogas às do Grupo Serviços Au- xiliares.
+**Art. 11** - Aos Servidores do Grupo Serviços Auxili ares será concedida uma gratificação de 50% (cinquenta por cento) so bre os seus vencimentos, por Ato da Mesa. Parágrafo Unico - A vantagem deste artigo será es tendida aos funcionários que estejam à disposição da Assembléia Legislativa, no exercício de funções análogas às do Grupo Serviços Auxiliares.
 
-**Art. 12** - A retribuição mensal dos atuais titula- res dos cargos de Secretário Executivo e Subscretário Administrativo e Subsecretário Legislativo, em face das garantias que lhes foram as seguradas pelo artigo 19, § 3°, da Lei n° 3.653, de 08.02.1971, será o total fixado no Anexo X, prevalecendo os novos símbolos e denomina ções ali contidos. Parágrafo Unico - Os atuais ocupantes dos Grupos Direção e Assessoramento Superior - DAS e Atividades de Apoio Admi- nistrativo - GAA, de provimento em Comissão, quando vagarem, corres pondera por força das disposições constantes no Artigo 19, § 3º da
+**Art. 12** - A retribuição mensal dos atuais titulares dos cargos de Secretário Executivo e Subscretário Administrativo e Subsecretário Legislativo, em face das garantias que lhes foram as seguradas pelo artigo 19, § 3°, da Lei n° 3.653, de 08.02.1971, será o total fixado no Anexo X, prevalecendo os novos símbolos e denomina ções ali contidos. Parágrafo Unico - Os atuais ocupantes dos Grupos Direção e Assessoramento Superior - DAS e Atividades de Apoio Administrativo - GAA, de provimento em Comissão, quando vagarem, corres pondera por força das disposições constantes no Artigo 19, § 3º da
 
 Lei n° 3.653/71, ao total da retribuição mensal, fixada, respectiva mente, nos Anexos I e II.
 
-**Art. 13** - O cargo de Redator de Anais e Debates, Nível 15, do Quadro Suplementar, fica transformado em Agente Reda- tor Auxiliar da Mesa Executiva da Assembléia, nos termos do Anexo IX.
+**Art. 13** - O cargo de Redator de Anais e Debates, Nível 15, do Quadro Suplementar, fica transformado em Agente Redator Auxiliar da Mesa Executiva da Assembléia, nos termos do Anexo IX.
 
 3 .
 

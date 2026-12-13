@@ -25,7 +25,7 @@ DECRETA:
 
 **Art. 1º** Fica instituído o Dia Estadual da Cultura no Calendário Oficial do Estado do Amazonas.
 
-**Parágrafo único.** O Dia Estadual da Cultura será celebrado anualmente, na última sexta- feira do mês de junho.
+**Parágrafo único.** O Dia Estadual da Cultura será celebrado anualmente, na última sexta-feira do mês de junho.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

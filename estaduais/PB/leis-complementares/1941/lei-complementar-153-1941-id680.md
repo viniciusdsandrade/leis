@@ -51,4 +51,4 @@ DECRETO N.°. de de 19 de quadro ixtra (excedentes) Tenente-Coronel Major Capit�
 
 2• classe 5 Soldados músicos de 3ª classe 1 Soldado artífice de 1ª classe 1 Soldado artífice de 2ª classe 1 Soldado artifice de 3ª classe 1 Soldado artífice de 4ª classe 3 Soldados artifices de 5ª classe
 
-**Art. 2°** - Revorem-se as disposições em contrário. JOMO PESSOA, em 4 de Hurgo de 1941, 53º da Proclamação da Repú- blica. Оту ваннім PUBLICADO no Órgão Oficial desta data. Secretaria da Interventoria Federal, 5-Março-1941 inic Of, Administr class
+**Art. 2°** - Revorem-se as disposições em contrário. JOMO PESSOA, em 4 de Hurgo de 1941, 53º da Proclamação da República. Оту ваннім PUBLICADO no Órgão Oficial desta data. Secretaria da Interventoria Federal, 5-Março-1941 inic Of, Administr class

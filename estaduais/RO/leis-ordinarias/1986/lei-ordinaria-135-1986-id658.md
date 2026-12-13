@@ -111,7 +111,7 @@ c - a assistência social; d - outros serviços previstos no regulamento.
 
 **Art. 11** - O benefício da pensão-mensal devido a partir do mês em que for requerido.
 
-**Art. 12** - o benefício da pensão não é passí- vel de penhor, arresto, nem está sujeito a inventário e partilha ju diciais, considerando-se nula toda a cessão de que seja objeto, assim como a constituição ou qualquer ônus que sobre ele recaia.
+**Art. 12** - o benefício da pensão não é passível de penhor, arresto, nem está sujeito a inventário e partilha ju diciais, considerando-se nula toda a cessão de que seja objeto, assim como a constituição ou qualquer ônus que sobre ele recaia.
 
 **Art. 13** - Os benefícios de pensão-mensal e seguro de vida-pecúlio estão sujeitos a um período de carência doze (12) meses a contar da data da inscrição do associado.
 

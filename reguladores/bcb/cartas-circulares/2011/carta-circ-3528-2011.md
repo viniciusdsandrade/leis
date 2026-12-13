@@ -66,7 +66,7 @@ I - os subtítulos 3.0.9.64.13-0 e 3.0.9.64.23-3 destinam-se ao registro das ope
 
 II - os subtítulos 3.0.9.64.14-7 e 3.0.9.64.24-0 destinam-se ao registro das operações de pessoas naturais titulares de contas especiais de depósitos de que trata a Resolução nº 3.211, de 30 de junho de 2004;
 
-III - os subtítulos 3.0.9.64.15-4 e 3.0.9.64.25-7 destinam- se ao registro das operações de pessoas naturais titulares de outras contas de depósitos que, em conjunto com as demais aplicações por elas mantidas em qualquer instituição financeira, tenham saldo médio mensal inferior a R$3.000,00 (três mil reais);
+III - os subtítulos 3.0.9.64.15-4 e 3.0.9.64.25-7 destinam-se ao registro das operações de pessoas naturais titulares de outras contas de depósitos que, em conjunto com as demais aplicações por elas mantidas em qualquer instituição financeira, tenham saldo médio mensal inferior a R$3.000,00 (três mil reais);
 
 IV - os subtítulos 3.0.9.64.16-1 e 3.0.9.64.26-4 destinam-se ao registro dos financiamentos concedidos a microempreendedores, entendidos como pessoas naturais ou jurídicas empreendedoras de atividade produtiva de natureza profissional, comercial ou industrial, com renda anual bruta que não ultrapasse o valor estabelecido no art. 3º do Decreto nº 5.288, de 29 de novembro de 2004, os quais sejam passíveis de inclusão, nos termos da regulamentação em vigor, no âmbito do Programa Nacional de Microcrédito Produtivo Orientado (PNMPO), instituído pela Lei nº 11.110, de 25 de abril de 2005;
 

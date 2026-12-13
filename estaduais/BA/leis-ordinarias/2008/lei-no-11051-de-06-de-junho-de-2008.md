@@ -600,7 +600,7 @@ Técnico em Agrimensura, Técnico em Agroecologia, Técnico em Agropecuária, T�
 
 Técnico em Metrologia e Qualidade
 
-Ensino médio, inclusive os cursos de natureza técnico­ profissionalizante, estes últimos nos termos das Diretrizes Curriculares Nacionais para a Educação Profissional de Nível Técnico, fixadas por meio de Resolução da Câmara de Educação Básica do Ministério da Educação, observadas as áreas profissionais e cargas horárias mínimas estabelecidas.
+Ensino médio, inclusive os cursos de natureza técnico profissionalizante, estes últimos nos termos das Diretrizes Curriculares Nacionais para a Educação Profissional de Nível Técnico, fixadas por meio de Resolução da Câmara de Educação Básica do Ministério da Educação, observadas as áreas profissionais e cargas horárias mínimas estabelecidas.
 
 Técnico em Fiscalização Agropecuária
 

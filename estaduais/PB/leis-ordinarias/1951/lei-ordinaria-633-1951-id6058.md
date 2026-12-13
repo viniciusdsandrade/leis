@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica concedida a Julieta Batista de Andrade, víuva do ex-servidor público Antonio Jordão de Andrade, pelo Estado da Paraíba, a pensão mensal de ($ 205,30.
 
-**Art. 20** - O Poder Executivo fica autoriza- do a abrir, no corrente exercício, o crédito necescínio às exigências do artigo anterior.
+**Art. 20** - O Poder Executivo fica autorizado a abrir, no corrente exercício, o crédito necescínio às exigências do artigo anterior.
 
 **Art. 32** - A presente Le1 entrará em vigor na data da sua publicação, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 630 da Proclamação da Re publica. You finne a lima
 

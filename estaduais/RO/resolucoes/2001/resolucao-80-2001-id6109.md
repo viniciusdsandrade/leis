@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 80/01
 
-Acrescenta dispositivos aos artigos 15 e 33 do Re- gimento Interno.
+Acrescenta dispositivos aos artigos 15 e 33 do Regimento Interno.
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 
@@ -29,7 +29,7 @@ III - havendo indicação partidária do nome do Presidente da Assembléia para 
 
 **Art. 33** .
 
-**§ 4°.** O Presidente da Assembléia Legislativa poderá ser nomeado como membro de Comissão Par- lamentar de Inquérito, desde que indicado pela sua respectiva bancada, em conformidade ao que dispõe o inciso VI, artigo 97 deste Regimento".
+**§ 4°.** O Presidente da Assembléia Legislativa poderá ser nomeado como membro de Comissão Parlamentar de Inquérito, desde que indicado pela sua respectiva bancada, em conformidade ao que dispõe o inciso VI, artigo 97 deste Regimento".
 
 **Art. 2°.** O atual § 4° do artigo 33 passa a ser o § 5°, renumerando-se sucessivamente os demais.
 

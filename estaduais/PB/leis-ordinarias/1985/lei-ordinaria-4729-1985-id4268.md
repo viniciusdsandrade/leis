@@ -21,7 +21,7 @@ LEI N. 4.729 , de 16 de de 19 85 Autoriza a Instituição do Instituto Hospitala
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a ins tituir uma entidade de direito civil, sem fins lucrativos, com se de e foro na cidade de João Pessoa, vinculada à Fundação de Saúde do Estado da Paraíba (FUSEP), com patrimônio próprio e personali dade jurídica de direito privado, nos termos da lei civil, denomi nada INSTITUTO HOSPITALAR GENERAL EDSON RAMALHO (IEDSON), cuja fi nalidade e organização são definidas nesta Lei.
+**Art. 19** - Fica o Poder Executivo autorizado a ins tituir uma entidade de direito civil, sem fins lucrativos, com se de e foro na cidade de João Pessoa, vinculada à Fundação de Saúde do Estado da Paraíba (FUSEP), com patrimônio próprio e personali dade jurídica de direito privado, nos termos da lei civil, denomi nada INSTITUTO HOSPITALAR GENERAL EDSON RAMALHO (IEDSON), cuja finalidade e organização são definidas nesta Lei.
 
 Parágrafo Único - Para a constituição do patrimó nio da IEDSON os bens imóveis, e os móveis de toda natureza, inte grantes do Hospital General Edson Ramalho, ficam desvinculados do acervo patrimonial da Fundação de Saúde do Estado da Paraíba (FUSEP), revogado o inciso I do artigo 49 da Lei 3.663, de 24 de agosto de 1971.
 
@@ -119,7 +119,7 @@ II - aprovar o orçamento anual da entidade e a correspondente programação fin
 
 III - submeter à apreciação do Governador do Es tado as propostas sobre admissão de pes soal, de iniciativa do Diretor Executivo, na forma do que dispõe o inciso III do ar tigo 24;
 
-IV - ajustar os salários dos servidores, toda vez que ocorram os reajustes do funciona- lismo, em geral, do Estado;
+IV - ajustar os salários dos servidores, toda vez que ocorram os reajustes do funcionalismo, em geral, do Estado;
 
 V - apreciar quaisquer acordos, convênios ou contratos a serem celebrados com o Insti tuto;
 

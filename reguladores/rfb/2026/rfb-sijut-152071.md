@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152071
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152071/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152071"
-sha256_texto: "14393b419e40d2f8677108ca2aa188afad1a65b347603682b6adcce7f9f53969"
+sha256_texto: "b24c12570451605a7e16022defadad16e7506bea9b76477d6cf5dee5b76f7f87"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -196,7 +196,7 @@ empresa prestadora ou entre esta e a empresa empregadora do participante, desde 
 
 A dedução a esse título é condicionada a que os pagamentos sejam especificados, informados na ficha Pagamentos Efetuados da Declaração de Ajuste Anual, e, quando requisitados, comprovados com documentação contendo o nome, o endereço e o número de inscrição no Cadastro Nacional da Pessoa Jurídica(CNPJ) da empresa, podendo, na sua falta, ser feita indicação do cheque nominativo com que se efetuou o pagamento.
 
-10. Assim, o interessado pode deduzir na DAA do IRPF os valores de seguro- saúde empresarial, cujos beneficiários sejam ele ou seus dependentes na DAA, desde que esses valores sejam por ele reembolsados à empresa contratante do seguro-saúde e que o reembolso seja devidamente comprovado.
+10. Assim, o interessado pode deduzir na DAA do IRPF os valores de seguro-saúde empresarial, cujos beneficiários sejam ele ou seus dependentes na DAA, desde que esses valores sejam por ele reembolsados à empresa contratante do seguro-saúde e que o reembolso seja devidamente comprovado.
 
 [...]
 

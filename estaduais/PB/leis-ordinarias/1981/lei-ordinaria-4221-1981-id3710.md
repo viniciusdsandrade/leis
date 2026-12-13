@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 15 de de 1981
 
-LEI N.° 4.221 janeiro Cria o Distrito de AZEVEM, no Muni cípio de Cajazeiras e dá outras provi- dências.
+LEI N.° 4.221 janeiro Cria o Distrito de AZEVEM, no Muni cípio de Cajazeiras e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica criado o Distrito Administrativo e Judi ciário denominado AZEVÉM, no Município de Cajazeiras, com sede no po- voado de igual nome, que e elevado ao predicamento de Vila, e cujos limites são os seguintes:
+**Art. 1°** - Fica criado o Distrito Administrativo e Judi ciário denominado AZEVÉM, no Município de Cajazeiras, com sede no povoado de igual nome, que e elevado ao predicamento de Vila, e cujos limites são os seguintes:
 
 a) AO NORTE, com os limites naturais com o Muni cípio de Cajazeiras; AO SUL, com o Rio do Meio, Município de Ca b) jazeiras;
 

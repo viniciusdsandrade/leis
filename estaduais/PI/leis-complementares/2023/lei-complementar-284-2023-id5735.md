@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 284, DE 02 DE AGOSTO DE 2023
 
-Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de conﬁança, com as respectivas alterações nos seus Quadros e Anexos.
+Dispõe sobre alterações da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e 
 
 **Art. 2º** Ficam criados, na estrutura do Poder Judiciário Estadual, 19 (dezenove) cargos em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal dos Juizados Especiais Cíveis e Criminais, com as atribuições definidas nesta Lei, e efeitos financeiros a partir de agosto de 2023.
 
-**Art. 3º** Fica criado, na estrutura do Poder Judiciário Estadual, 01 (um) cargo em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal da Central de Inquéritos de Teresina, com as atribuições deﬁnidas nesta lei, e efeitos financeiros a partir de agosto de 2023.
+**Art. 3º** Fica criado, na estrutura do Poder Judiciário Estadual, 01 (um) cargo em comissão de Assistente de Magistrado (CC/04), dentro do quadro de pessoal da Central de Inquéritos de Teresina, com as atribuições definidas nesta lei, e efeitos financeiros a partir de agosto de 2023.
 
-**Art. 4º** Fica criado, na estrutura do Poder Judiciário Estadual, 22 (vinte e dois) cargos em comissão de Consultor Especial (FC/01-C), dentro do quadro de pessoal do Gabinete dos Desembargadores, com as atribuições definidas nesta Lei, com efeitos ﬁnanceiros a partir de janeiro de 2024 e condicionado à disponibilidade orçamentária.
+**Art. 4º** Fica criado, na estrutura do Poder Judiciário Estadual, 22 (vinte e dois) cargos em comissão de Consultor Especial (FC/01-C), dentro do quadro de pessoal do Gabinete dos Desembargadores, com as atribuições definidas nesta Lei, com efeitos financeiros a partir de janeiro de 2024 e condicionado à disponibilidade orçamentária.
 
 **Art. 5º** O quadro I do Anexo VII da LCE n° 230/2017, de 29 de novembro de 2017, passará a vigorar com a seguinte redação: "Quadro I Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário Símbolo CARGOS EM COMISSÃO CC/01 SECRETÁRIOS CONSULTOR JURÍDICO SUPERINTENDENTE CC/02 GESTOR ESPECIAL DE ÁREAS ESTRATÉGICAS GESTOR JUDICIÁRIO ASSESSOR ADMINISTRATIVO ASSESSOR DE COMUNICAÇÃO SOCIAL CC/03 ASSESSOR DE MAGISTRADO ASSESSOR JUDICIÁRIO ASSISTENTE ADMINISTRATIVO ASSISTENTE DE APOIO JUDICIÁRIO ASSISTENTE DE CERIMONIAL ASSISTENTE DE IMPRENSA E DIVULGAÇÃO CC/04 ASSISTENTE DE MAGISTRADO ASSISTENTE DE SEGURANÇA COORDENADOR DIRETOR DE SECRETARIA
 
@@ -93,7 +93,7 @@ h) propor às autoridades superiores soluções para assuntos de sua área de co
 
 i) examinar e encaminhar relatórios de exposição dos andamentos dos trabalhos e apresentação de sugestões, se for o caso, para informar à administração superior sobre os assuntos que dizem respeito às unidades sob sua responsabilidade;
 
-j) desempenhar funções delegadas por ordem superior, como articular- se com órgãos da administração pública ou com entidades sobre problemas de interesse comum;
+j) desempenhar funções delegadas por ordem superior, como articular-se com órgãos da administração pública ou com entidades sobre problemas de interesse comum;
 
 k) realizar outras atividades
 
@@ -219,7 +219,7 @@ g) realizar outras atividades
 
 a) assessorar o gestor nas ações que visam à regularidade procedimental dos feitos pertinentes ao setor;
 
-b) realizar a pesquisa e a seleção de textos jurídicos e comunicações de interesse, consultando livros, diários oficiais e outras fontes, para inteirar- se do processo e apurar informações pertinentes ao caso que está sendo considerado, para melhor subsidiar o gestor nas suas decisões;
+b) realizar a pesquisa e a seleção de textos jurídicos e comunicações de interesse, consultando livros, diários oficiais e outras fontes, para inteirar-se do processo e apurar informações pertinentes ao caso que está sendo considerado, para melhor subsidiar o gestor nas suas decisões;
 
 c) redigir ou elaborar documentos jurídicos, pronunciamentos, minutas e informações que comporão o processo, de natureza administrativa, fiscal, cível, comercial, trabalhista, penal ou outras, aplicando legislação, forma e terminologia adequadas ao assunto ASSESSOR JUDICIÁRIO CC/03 em questão, garantindo autenticidade dos mesmos;
 
@@ -275,7 +275,7 @@ de comunicação formal;
 
 b) Assessorar o gestor nas rotinas desenvolvidas no setor, observando o desenvolvimento, efetuando ponderações e atuando como facilitador na implantação de ASSISTENTE medidas de simplificação e CC/04 ADMINISTRATIVO melhoria;
 
-c) Desenvolver estudos prospectivos de interesse do setor, comunicando- se com as fontes de informações e efetuando as anotações necessárias, para possibilitar a preparação de estudos e emissão de relatórios por parte da chefia;
+c) Desenvolver estudos prospectivos de interesse do setor, comunicando-se com as fontes de informações e efetuando as anotações necessárias, para possibilitar a preparação de estudos e emissão de relatórios por parte da chefia;
 
 d) Assistir o superior imediato com a preparação de subsídios para o processo decisório que requerem estudos prévios.
 
@@ -375,7 +375,7 @@ g) atender advogados e partes interessadas no processo, prestando informações 
 
 h) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-i) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+i) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 j) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 
@@ -771,7 +771,7 @@ f) atender advogados e partes interessadas no processo, prestando informações 
 
 g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 i) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 

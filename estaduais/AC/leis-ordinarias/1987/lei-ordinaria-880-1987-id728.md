@@ -87,5 +87,3 @@ baixado_em: 2026-10-13
 
 | **SERVIÇO DE EMERGÊNCIA** **AUTORIZADO A TRAFEGAR NO PERÍODO** **DE\_\_\_\_\_ÀS\_\_\_\_\_HORAS DO DIA\_\_\_/\_\_\_/\_\_\_** **Assinatura** |
 | --- |
-
-SEITE \\\*Arabisch 3

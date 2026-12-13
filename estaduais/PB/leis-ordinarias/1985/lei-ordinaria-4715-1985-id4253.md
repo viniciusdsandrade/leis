@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1985
 
-LEI N.° 4.715 , de 20 de junho Reajusta vencimentos, salários, gratificações, e proven tos dos servidores da Assembléia Legislativa, e dá outras providên- cias.
+LEI N.° 4.715 , de 20 de junho Reajusta vencimentos, salários, gratificações, e proven tos dos servidores da Assembléia Legislativa, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -31,11 +31,11 @@ III - vencimentos do Grupo Serviços Auxiliares (GSA) - (Anexo III) ;
 
 IV - vencimentos do Grupo Serviços Técnicos Legislati vos (STL) - (Anexo IV) ;
 
-V - vencimentos do Grupo Serviços Técnicos Auxilia- res (STA) - (Anexo V) ;
+V - vencimentos do Grupo Serviços Técnicos Auxiliares (STA) - (Anexo V) ;
 
 VI - vencimentos do Grupo Serviços Assistencial e de Saúde (SAS) - (Anexo VI) ;
 
-VII - vencimentos do Grupo Atividades de Nível Superi- or (ANS) - (Anexo VII) ;
+VII - vencimentos do Grupo Atividades de Nível Superior (ANS) - (Anexo VII) ;
 
 PUBLICADO NO D. OFIAL DESTA DATA Em 26/ 06 / 1985 SECRETARIA DO GOVERNO call.
 
@@ -47,25 +47,25 @@ IX - os proventos de inativos - (Anexo IX);
 
 X - vencimentos do Grupo Serviços Auxiliares Es pecial (SAE) - (Anexo X);
 
-XI - salários dos Servidores regidos pelo Regime de Consolidação das Leis do Trabalho - C.L.T. - (Especial)-(Ane- xo XI) .
+XI - salários dos Servidores regidos pelo Regime de Consolidação das Leis do Trabalho - C.L.T. - (Especial)-(Anexo XI) .
 
 Parágrafo Único - Os proventos dos funcionários inativos são reajustados de acordo com o Anexo XI, respeitados , quando for o caso, os critérios de identidade de categoria e/ou equivalência de funções com os servidores em atividade, estabele cidos no § 19, do Art. 73, da Constituição do Estado da Paraíba.
 
-**Art. 28** - É fixado em Cr$ 6.400 (seis mil e qua trocentos cruzeiros) por dependente, o valor de cada cota de sa- lário-Familia.
+**Art. 28** - É fixado em Cr$ 6.400 (seis mil e qua trocentos cruzeiros) por dependente, o valor de cada cota de salário-Familia.
 
 **Art. 39** - A progressão funcional dos titulares de cargos de provimento efetivo do Grupo Serviços Auxiliares(Ane xo III) constituída de cinco (5) Níveis, dar-se-á para o Nível imediatamente superior ao ocupado pelo funcionário, à medida em que este for completando, respectivamente, 7, 14, 21 e 28 de serviço público.
 
-**Art. 49** - As custas e honorários devidos aos membros do Grupo Serviços Jurídicos PL-SJ-300 são fixados em va- lor correspondente a 20% (vinte por cento) da respectiva retri- buição.
+**Art. 49** - As custas e honorários devidos aos membros do Grupo Serviços Jurídicos PL-SJ-300 são fixados em valor correspondente a 20% (vinte por cento) da respectiva retribuição.
 
-Parágrafo Único - A vantagem prevista neste Ar- tigo é incorporável ao provento de aposentadoria.
+Parágrafo Único - A vantagem prevista neste Artigo é incorporável ao provento de aposentadoria.
 
 **Art. 59** - Os empregos e funções criadas pelo
 
-**Art. 12** da Lei n° 4.582, de 21 de dezembro de 1983, ficam trans- formados em cargos regidos pelo Estatuto dos Funcionários Pú- blicos e passam a integrar o Quadro Permanente da Secretaria do Poder Legislativo, obedecendo aos símbolos e valores do ANEXO X.
+**Art. 12** da Lei n° 4.582, de 21 de dezembro de 1983, ficam transformados em cargos regidos pelo Estatuto dos Funcionários Públicos e passam a integrar o Quadro Permanente da Secretaria do Poder Legislativo, obedecendo aos símbolos e valores do ANEXO X.
 
 3 . ESTADO DA PARAÍBA
 
-**Art. 69** - Os cargos do Grupo Serviços Auxiliares passam a ter seus valores e símbolos na forma do ANEXO III, obe- decidas as seguintes transposições:
+**Art. 69** - Os cargos do Grupo Serviços Auxiliares passam a ter seus valores e símbolos na forma do ANEXO III, obedecidas as seguintes transposições:
 
 a) - os símbolos PL-GSA-104-A; PL-GSA-105-A; PL- GSA-113-A para o símbolo PL-GSA-104;
 
@@ -85,11 +85,11 @@ f) - os símbolos PL-GSA-121-A; PL-GSA-123-A; PL- GSA-124-A para o símbolo PL-G
 
 **Art. 99** - Nos têrmos do Paragrafo Unico do Art. 69 da Lei n° 4.380 de 14/05/82, ficam atribuídas aos integrantes do Grupo PL-DE-1 e PL-DE-2 as vantagens instituídas pelo Art. 49 desta Lei.
 
-**Art. 10** - Fica aberto o crédito suplementar ao Orçamento da Assembléia Legislativa - no corrente exercício fi- nanceiro, de até Cr$ 3.600.000.000 (três bilhões e seiscentos mi lhões de cruzeiros), para suportar os encargos decorrentes desta Lei.
+**Art. 10** - Fica aberto o crédito suplementar ao Orçamento da Assembléia Legislativa - no corrente exercício financeiro, de até Cr$ 3.600.000.000 (três bilhões e seiscentos mi lhões de cruzeiros), para suportar os encargos decorrentes desta Lei.
 
 4 . ESTADO DA PARAÍBA
 
-**Art. 11** - Esta Lei entra em vigor no dia 19 de julho de 1985. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1985; 978 da Proclamação da Re- pública. WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças
+**Art. 11** - Esta Lei entra em vigor no dia 19 de julho de 1985. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1985; 978 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças
 
 REPRESENTAÇÃO 2.600.000 1.900.000źŚ 1.150.000źł 1.400.000 850.000 VENCIMENTOS TABELA
 

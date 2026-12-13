@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 Lei Complementar n° 413, de 28 de dezembro de 2007.”, em relação ao Cargo de Agentes Penitenciários, que passa a vigorar conforme o Anexo Único da presente Lei Complementar, passando a integrar a Lei Complementar n° 728, de 2013, como Anexo II-A
 
-**Art. 4°.** Na Lei Complementar n° 728 de 2013, onde se lê: Agente(s) Penitenciário(s), leia- se: Policial(s) Penal(s):
+**Art. 4°.** Na Lei Complementar n° 728 de 2013, onde se lê: Agente(s) Penitenciário(s), leia-se: Policial(s) Penal(s):
 
 **Art. 5°.** A Ementa e o art. 1° da Lei n° 2.476, de 26 de maio de 2011, que “Dispõe sobre a criação do Auxílio Alimentação e do Auxílio Ressocialização, no âmbito da Secretaria de Estado de Justiça - SEJUS.”, passam a vigorar com a seguinte redação:
 
@@ -65,9 +65,9 @@ Código Cargo Grupos Classe Vencimento
 
 918 SEJUS - POLICIAL PENAL ATIPEN ESP 3.062,80
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/05/2020, às 12:20, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011725179 e o código CRC DAB2DADD.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011725179 e o código CRC DAB2DADD.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0033.439528/2019-14 SEI nº 0011725179
 

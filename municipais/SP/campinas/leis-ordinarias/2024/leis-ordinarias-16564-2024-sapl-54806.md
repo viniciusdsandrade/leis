@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54806"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54806/lei_no_16.564-2024.pdf"
 sha256_fonte: "18b5e091a1df79b0ba25997779e7b81cc20efc44cb190908c9144fa5c10d4a83"
-sha256_texto: "073b64527994ff709a0f1643e611f9b19602254c3ef2d5812e9ae7673405f27b"
+sha256_texto: "fbbb594a457e0ff7b9ae24622159e52369b7e4e9b8e6d3da620ce44a3d5e8559"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **§ 2º** A concessão do selo Empresa Amiga dos Animais terá validade de dois anos, podendo ser renovada mediante novo pedido e avaliação.
 
-**Art. 3º** A pessoa jurídica que possuir o selo de que trata esta Lei poderá utilizá- lo para fins de divulgação desde que informada a data de validade do selo, podendo estampá-lo nas dependências do seu estabelecimento e/ou nas embalagens e nos materiais de promoção e propaganda de seus produtos e serviços.
+**Art. 3º** A pessoa jurídica que possuir o selo de que trata esta Lei poderá utilizá-lo para fins de divulgação desde que informada a data de validade do selo, podendo estampá-lo nas dependências do seu estabelecimento e/ou nas embalagens e nos materiais de promoção e propaganda de seus produtos e serviços.
 
 **Art. 4º** A concessão do Selo Empresa Amiga dos Animais não tem caráter pecuniário e não enseja qualquer benefício ou isenção fiscal aos seus beneficiários.
 

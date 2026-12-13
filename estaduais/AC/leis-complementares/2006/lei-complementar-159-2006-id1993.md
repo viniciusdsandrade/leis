@@ -6,6 +6,7 @@ numero: "159"
 data: 2006-03-27
 ementa: "“MODIFICA DISPOSITIVOS DA LEI COMPLEMENTAR N. 8, DE 18 DE JULHO DE 1983.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "esquema das promotorias por bacia hidrográfica (Quadro 1) do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1993"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2006/1993/1993_texto_integral.doc"
@@ -72,12 +73,6 @@ baixado_em: 2026-10-13
 **QUADRO 1**
 
 **ESTRUTURA DAS PROMOTORIAS DE JUSTIÇA DE MEIO AMBIENTE POR BACIAS HIDROGRÁFICAS**
-
-PAGE
-
-PAGE 2
-
-PAGE
 
 3
 

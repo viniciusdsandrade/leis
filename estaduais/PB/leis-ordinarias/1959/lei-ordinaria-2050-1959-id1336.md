@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica elevado para o Padrão "J", o car- so isolado de fotógrafo, lotado no Instituto de rolicia Técnica.
 
-**Art. 2º** - Para atender às despesas com a modifi cação estabelecida na presente lei, no corrente exercício, é a- berto o crédito especial de ($ 6.000,00 (seis mil cruzeiros).
+**Art. 2º** - Para atender às despesas com a modificação estabelecida na presente lei, no corrente exercício, é aberto o crédito especial de ($ 6.000,00 (seis mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em contrá - rio • Palácio do Govêrno do Istado da Paraíba, em - João Pessoa, 20 de Abril de 1959; 71º da Proclamação da Repú - blica.
 

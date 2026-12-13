@@ -18,7 +18,7 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR N. 003175
 
-Esclarece procedimentos para operação de participante em regime de contin- gência no âmbito do Sistema de Paga- mentos Brasileiro.
+Esclarece procedimentos para operação de participante em regime de contingência no âmbito do Sistema de Pagamentos Brasileiro.
 
 Com base no disposto no art. 4º da Circular 3.100, de 28 de março de 2002, informamos os procedimentos a serem adotados por instituição financeira titular de conta Reservas Bancárias e por câmara ou por prestador de serviço de compensação e de liquidação titular de Conta de Liquidação no Banco Central do Brasil, doravante denominada câmara, para operação no regime de contingência de que trata o art. 44 do regulamento anexo à mencionada circular.
 
@@ -54,7 +54,7 @@ j) RCO0018 - IF requisita Cancelamento de lançamento RCO pendente no STR, exclu
 
 l) RDC0002 - IF requisita Redesconto intradia;
 
-m) RDC0003 - IF requisita Redesconto com prazo de um dia ú- til;
+m) RDC0003 - IF requisita Redesconto com prazo de um dia útil;
 
 n) RDC0005 - IF requisita Conversão redesconto intradia em redesconto com prazo de um dia útil ou recontratação de redesconto com prazo de um dia útil;
 

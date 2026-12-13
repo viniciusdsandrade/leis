@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16836",
+  "data": "2018-01-26",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.836, de 26 de janeiro de 2018",
+  "slug": "decretos-16836-2018",
+  "arquivo_sil": "dec16836.doc",
+  "ementa_sil": "Altera o Decreto nº 12.610, de 12 de janeiro de 2007, que regulamenta os artigos 4º e 5º da Lei nº 9.310, de 12 de janeiro de 2007.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16836/2018",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766128f903016141ff67ba0061",
+  "sil_id_doc_da_norma": "2c907f766128f903016141ff67ba0061",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2018/decretos-16836-2018.md",
+  "sha256": "268c96dd5b1c63f89e3efcf4c9053abb1a818eea9dab227d6a72972eb65d70a1",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16836-2018.doc",
+  "sha256_fonte": "568e6802932e04b3c3fe86820d0c2d0f54310e214d877fff3a2067617dce4522",
+  "sha256_corpo": "224c3a5a1dbc106d4ac9bc46493664989dde2ffffc7c8d1a38db5b6d6a0bbe69",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T20:30:27.782982",
+  "anexos": [
+    {
+      "nome": "dec16836-anexo.doc",
+      "sil_id_doc_da_norma": "2c907f766128f903016141af608e0056",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766128f903016141af608e0056",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16836-anexo.doc",
+      "sha256_fonte": "ed29f8bdaffab90e6724d9ab4ee849592bd33700d3227fd54332e0d181e08376",
+      "bytes": 204800
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

@@ -20,7 +20,7 @@ CARTA-CIRCULAR Nº 33
 
 Às Instituições Financeiras
 
-Juntamos à presente, para inclusão no Manual do Crédito Rural (MCR),em substituição à existente, a folha 4 do Capítulo III ―OPERAÇÕES DE CUSTEIO‖ , em face das modificações introduzidas na alínea ―f‖ do item 5 e no sub- item 5.1.
+Juntamos à presente, para inclusão no Manual do Crédito Rural (MCR),em substituição à existente, a folha 4 do Capítulo III ―OPERAÇÕES DE CUSTEIO‖ , em face das modificações introduzidas na alínea ―f‖ do item 5 e no subitem 5.1.
 
 Rio de Janeiro (GB), 18 de dezembro de 1970
 

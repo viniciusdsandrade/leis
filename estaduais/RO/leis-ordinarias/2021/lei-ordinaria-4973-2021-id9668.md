@@ -49,9 +49,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR ANULAÇÃO SUPLEMENTA
 
 DA JUSTIÇA - SEJUS FORNECER ALIMENTAÇÃO PARA 21.001.14.421.2102.2893 339030 0213 17.250.000,00 POPULAÇÃO CARCERÁRIA
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017378946 e o código CRC 8F526F99.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017378946 e o código CRC 8F526F99.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.111395/2021-19 SEI nº 0017378946
 

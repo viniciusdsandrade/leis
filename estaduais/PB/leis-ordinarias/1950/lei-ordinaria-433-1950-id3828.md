@@ -25,4 +25,4 @@ O Presidente da Assembléia Legislativa faz sa ber que o Poder Legislativo do Es
 
 **Art. 28** - O crédito de que trata o art. 18 po derá ser distribuido en un dos dois organentos, a crité - rio de Governador do Estado.
 
-**Art. 30** - Revogan-se as disposições em contra- rio • Paço da Assembléia Legislativa do Estado da Pa rafta, en 14 de fevereiro de 1950. Jear tendo de hina Presidente re Secretário (Publacado no DIáRIO OFICIAL de 15 de fevereiro de 1950)
+**Art. 30** - Revogan-se as disposições em contrario • Paço da Assembléia Legislativa do Estado da Pa rafta, en 14 de fevereiro de 1950. Jear tendo de hina Presidente re Secretário (Publacado no DIáRIO OFICIAL de 15 de fevereiro de 1950)

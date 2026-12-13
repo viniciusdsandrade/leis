@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA de 1956 LEl N.1.501, de 18 de agosto Autoriza o Poder Executivo a subscrever o aumento de capi tal do Banco do Estado da Paraí- ba o abrir o crédito especial de € 10.000.000,00, para ocorrer as desposas decorrentes da subscri-
+GOVERNO DA PARAÍBA de 1956 LEl N.1.501, de 18 de agosto Autoriza o Poder Executivo a subscrever o aumento de capi tal do Banco do Estado da Paraíba o abrir o crédito especial de € 10.000.000,00, para ocorrer as desposas decorrentes da subscri-
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

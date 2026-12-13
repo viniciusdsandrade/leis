@@ -51,9 +51,9 @@ Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS DE CONVÊNIOS 17181091 A 0216 87.147,06 DA UNIÃO - PRINCIPAL
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 03/06/2020, às 17:14, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011836034 e o código CRC 89FEFA6A.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011836034 e o código CRC 89FEFA6A.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.107332/2020-79 SEI nº 0011836034
 

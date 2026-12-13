@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 561 , PLO 27/4
 fonte: "https://sapl.campinas.sp.leg.br/norma/19669"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1950/19669/19669_texto_integral.pdf"
 sha256_fonte: "f3011d63b2898ff91e4a65175017c121e27b4ed18be1e3227e3b698a69ff6ca0"
-sha256_texto: "954700a2e88277a2acac1c935962723d0eca15b84269a145fb3d6a9699dfd6b9"
+sha256_texto: "da7631453286b7b03ac7de7ce5732fac28fb3d1c05d923bd9c0f5291ee2ceb8b"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI Nº. 304 DE 08 DE MARÇO DE 1950 REGULAMENTA AS VANTAGENS CONCEDIDAS PELO ART. 30 DO ATO DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS AOS PARTICIPANTES ATIVOS DA REVOLUÇÃO CONSTITUCIONALISTA DE 1932
 
-A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI: Artigo 1º. - Por participantes ativos da Revolução Constitucionalista de 1932 devem entender- se:
+A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE LEI: Artigo 1º. - Por participantes ativos da Revolução Constitucionalista de 1932 devem entender-se:
 
 I - os voluntários enquadrados em quaisquer unidades ou serviços de guerra criados na vigência do Movimento;
 
@@ -27,7 +27,7 @@ II - os soldados inferiores e oficiais que compunham unidades do Exército, de F
 
 III - os civis que prestaram serviços de retaguarda, tais como de instrução, mobilização e abastecimento de tropas em operações; de propaganda ou direção do movimento revolucionário, de policiamento de cidades e outros serviços a cargo de organização então fundadas.
 
-**Parágrafo único** - Essa participação deverá ser satisfatoriamente comprovada e não será reconhecida quando tenha havido capitulação propositada, deserção, condenação por crime praticado, adesão ao inimigo ou recusa de prestar serviços durante a incorporação, ou ainda, quando, durante ou depois dela haja o interessado praticado atos ou tomado atitudes incompatíveis com a sua adesão ao Movimento. Artigo 2º. - Por componentes da Força Expedicionária Brasileira, de São Paulo, deve entender- se:
+**Parágrafo único** - Essa participação deverá ser satisfatoriamente comprovada e não será reconhecida quando tenha havido capitulação propositada, deserção, condenação por crime praticado, adesão ao inimigo ou recusa de prestar serviços durante a incorporação, ou ainda, quando, durante ou depois dela haja o interessado praticado atos ou tomado atitudes incompatíveis com a sua adesão ao Movimento. Artigo 2º. - Por componentes da Força Expedicionária Brasileira, de São Paulo, deve entender-se:
 
 I - os que, de qualquer forma, integraram a Força Expedicionária Brasileira, em operações no exterior;
 

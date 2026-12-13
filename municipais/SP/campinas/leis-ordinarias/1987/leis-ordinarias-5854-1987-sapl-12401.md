@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12401"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12401/12401_texto_integral.pdf"
 sha256_fonte: "8415e5a047a34fd863faee5360462a71d3688677e797e873cb781f5e8e47f840"
-sha256_texto: "893e82ccc10a771bfb98cd409d871786409555abe88f107300ce1836c62e8a82"
+sha256_texto: "b9f4d02b9a4ebb281a1467a2d8f2b3b035b0c3a0ab9d0f5d6a6b081e983ca336"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ PRORROGA ATÉ 31 DE DEZEMBRO DE 1.988 A VIGÊNCIA DA LEI Nº 5716, DE 21 DE OUTU
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica prorrogada até 31 de dezembro de 1.988 a vigência da Lei nº 5716, de 21 de outubro de 1.986, que dispõe sobre a regularização de construções clandestinas e dá outras providências.
+**Artigo 1º** - Fica prorrogada até 31 de dezembro de 1.988 a vigência da Lei nº 5716, de 21 de outubro de 1.986, que dispõe sobre a regularização de construções clandestinas e dá outras providências.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 06 de novembro de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 
-Números de Toques ­705
+Números de Toques -705
 

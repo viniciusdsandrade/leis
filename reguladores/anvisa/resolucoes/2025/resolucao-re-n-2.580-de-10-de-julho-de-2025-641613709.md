@@ -211,7 +211,7 @@ BIOPEMM
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Acuity Pro - Cateter Guia de 9Fr
+Acuity™ Pro - Cateter Guia de 9Fr
 
 25351.042925/2015-47 / 10341350813
 
@@ -223,25 +223,25 @@ SISTEMA DE ABLAÇÃO CARDÍACA POR RADIOFREQUÊNCIA
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0801773253
 
-Dakota Dispositivo de Extração de Cálculos em Nitinol
+Dakota™ Dispositivo de Extração de Cálculos em Nitinol
 
 25351.590679/2016-01 / 10341350910
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0235310255
 
-Acuity Pro - Cateter Guia de 9Fr
+Acuity™ Pro - Cateter Guia de 9Fr
 
 25351.042925/2015-47 / 10341350813
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0893360252
 
-Acuity Pro - Cateter Guia de 9Fr
+Acuity™ Pro - Cateter Guia de 9Fr
 
 25351.024964/2015-16 / 10341350810
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0893358258
 
-Acuity Pro - Cateter Guia de 9Fr
+Acuity™ Pro - Cateter Guia de 9Fr
 
 25351.024964/2015-16 / 10341350810
 

@@ -106,7 +106,7 @@ BLU BIOCHRONOS PROTETOR SOLAR FACIAL E LABIAL EM BASTÃO FPS 40
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PROTETOR SOLAR PRO SUMMER FACIAL FPS 50
 

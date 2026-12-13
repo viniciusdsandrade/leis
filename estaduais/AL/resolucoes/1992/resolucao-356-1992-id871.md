@@ -21,4 +21,4 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 **Art. 1º** - Fica concedida a MEDALHA DO MÉRITO TAVARES BAS TOS ao médico Dr. Eurícledes de Jesus Zerbini.
 
-**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, ¿/de abril de 1992. Jouilh OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa do Es- tado de Alagoas, em Maceió, 22de abril de 1992. GILBERTO VILLAR TORRES DIretor Geral
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, ¿/de abril de 1992. Jouilh OSCAR FONTES LIMA Presidente Publicado na Secretaria da Assembléia Legislativa do Estado de Alagoas, em Maceió, 22de abril de 1992. GILBERTO VILLAR TORRES DIretor Geral

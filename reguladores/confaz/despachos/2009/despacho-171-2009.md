@@ -108,7 +108,7 @@ CONVÊNIOICMS 74/09 - Altera o Convênio ICMS 03/07, que Concede isenção doICM
 
 CONVÊNIOICMS 75/09 - Altera o Convênio ICMS 141/05, que autoriza o Estado doAmazonas a conceder isenção do ICMS sobre as importações do exterior demáquinas, equipamentos e instrumentos, suas partes e peças de reposição eacessórios, e de matérias-primas e produtos intermediários, realizadas peloCentro de Ciência, Tecnologia e Inovação do Pólo Industrial de Manaus - CT-PIM.
 
-CONVÊNIOICMS 76/09 - Autoriza os Estados do Amapá e Pará a conceder créditopresumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF,com requisito de Memória de Fita- detalhe - MFD para fins de substituição deequipamento sem requisito de MFD.
+CONVÊNIOICMS 76/09 - Autoriza os Estados do Amapá e Pará a conceder créditopresumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF,com requisito de Memória de Fita-detalhe - MFD para fins de substituição deequipamento sem requisito de MFD.
 
 CONVÊNIOICMS 77/09 - Autoriza o estado da Bahia a conceder a isenção do ICMSprevista no Convênio ICMS 93/98 às importação de bens destinados a ensino epesquisa científica por entidades que especifica.
 

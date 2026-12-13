@@ -21,7 +21,7 @@ LEI N.° 4.253 , de 25 de junho de 19 81 Cria cargos no Quadro de Pessoal da Sec
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Ficam criados, no Quadro de Pessoal da Se cretaria do Tribunal de Contas do Estado, nos Grupos DIREÇÃO E ASSES- SORAMENTO SUPERIORES E DIREÇÃO E ASSISTÊNCIA INTERMEDIÁRIA, estabele- cidos pela Lei n° 4.144, de 02 de junho de 1980, os cargos constantes do Anexo presente Lei.
+**Art. 1°** - Ficam criados, no Quadro de Pessoal da Se cretaria do Tribunal de Contas do Estado, nos Grupos DIREÇÃO E ASSESSORAMENTO SUPERIORES E DIREÇÃO E ASSISTÊNCIA INTERMEDIÁRIA, estabelecidos pela Lei n° 4.144, de 02 de junho de 1980, os cargos constantes do Anexo presente Lei.
 
 **Art. 28** - As despesas com a execução desta Lei se - rão atendidas com os recursos orçamentários próprios do Tribunal de Contas do Estado.
 

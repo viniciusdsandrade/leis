@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 55/64 PROCESSO 1788
 fonte: "https://sapl.campinas.sp.leg.br/norma/13152"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13152/13152_texto_integral.pdf"
 sha256_fonte: "d3d4c4bce8485f90731f573d9a3b23404f7308733966be72739ab2d67fdc625c"
-sha256_texto: "7900568e8170ac27919974744de63477606eb474bbb6be57bb5ce3bec3a1dfdd"
+sha256_texto: "4733c5b0acb0693de0b1c8582ede6e24f1467bbd58437703c589d8fc9496f2b5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE THOMAZ ALVES BROWN A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Thomaz Alves Brown, a Rua 44 do Jardim do Trevo, que tem o seu início na Rua Dr. Gabriel Penteado, e término na Rua 39.
+**Artigo 1°** - Fica denominada Thomaz Alves Brown, a Rua 44 do Jardim do Trevo, que tem o seu início na Rua Dr. Gabriel Penteado, e término na Rua 39.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 30 de abril de 1964.
 

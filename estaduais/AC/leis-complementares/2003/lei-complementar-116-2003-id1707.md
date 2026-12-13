@@ -6,6 +6,7 @@ numero: "116"
 data: 2003-07-07
 ementa: "“DISPÕE SOBRE A ESTRUTURA ORGANIZACIONAL BÁSICA DO INSTITUTO DE MEIO AMBIENTE DO ACRE - IMAC E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/1707"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/2003/1707/1707_texto_integral.doc"
@@ -158,10 +159,6 @@ baixado_em: 2026-10-13
 **JORGE VIANA**
 
 **Governador do Estado do Acre**
-
-PAGE
-
-PAGE 5
 
 **Instituto de Meio Ambiente do Acre - IMAC**
 

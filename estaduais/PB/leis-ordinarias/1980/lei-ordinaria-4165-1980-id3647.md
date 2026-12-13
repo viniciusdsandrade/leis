@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 Arata GOVÊRNO DA PARAIBA de 19 80
 
-LEI N.° 4.165 , de 17 de julho Cria o Distrito de"GAMELEI RA", no Município de Mogeiro e dã ou- tras providências.
+LEI N.° 4.165 , de 17 de julho Cria o Distrito de"GAMELEI RA", no Município de Mogeiro e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado no Município de Mogiero, o Dis- trito Administrativo e Judiciário denominado de "GAMELEIRA", cujos limi- tes são os seguintes:
+**Art. 1º** - Fica criado no Município de Mogiero, o Distrito Administrativo e Judiciário denominado de "GAMELEIRA", cujos limites são os seguintes:
 
 a) Ao NORTE, com os Municípios de Juarez Távora e Gu- rinhem, de acordo com os limites de Mogeiro;
 
@@ -29,17 +29,17 @@ b) Ao SUL, com o Município de Salgado de São Félix, in do até a foz do Riach
 
 c) VETADO.
 
-d) A OESTE, com os Municípios de Itatuba e Ingã, con- forme os limites do Município de Mogeiro.
+d) A OESTE, com os Municípios de Itatuba e Ingã, conforme os limites do Município de Mogeiro.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a criar um Cartório de pessoas naturais de registro de nascimento e obito, e bem assim uma Sub-Delegacia de Polícia, com os respectivos suplentes, com ju- risdição no Território do Distrito ora instituído, na forma da Lei.
+**Art. 2º** - Fica o Poder Executivo autorizado a criar um Cartório de pessoas naturais de registro de nascimento e obito, e bem assim uma Sub-Delegacia de Polícia, com os respectivos suplentes, com jurisdição no Território do Distrito ora instituído, na forma da Lei.
 
-**Art. 3º** - A instalação do novo Distrito dar-se-a trin ta dias após a publicação desta Lei, perante o Juiz de Direito da Comar- ca, do qual faça parte.
+**Art. 3º** - A instalação do novo Distrito dar-se-a trin ta dias após a publicação desta Lei, perante o Juiz de Direito da Comarca, do qual faça parte.
 
 to b!!
 
 f1. 2. E.P. GABINETE CIVIL DO GOVERNADOR
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 17 de julho de 1980; 929 da Proclamação da Repú- blica. janeirisM ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha )
+**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 17 de julho de 1980; 929 da Proclamação da República. janeirisM ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha )
 
 VETO PARCIAL Volendo-ne do faculdade que me é outorgado pelo
 

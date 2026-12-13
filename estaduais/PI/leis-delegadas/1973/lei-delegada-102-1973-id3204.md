@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "102"
 data: 1973-11-27
-ementa: "DISPÕE SOBRE A FIXAÇÃO DE CARGOS DO DEPARTAMENTO ESTADUAL DE ESTATÍSTICA &#8211; DEE."
+ementa: "DISPÕE SOBRE A FIXAÇÃO DE CARGOS DO DEPARTAMENTO ESTADUAL DE ESTATÍSTICA – DEE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3204"

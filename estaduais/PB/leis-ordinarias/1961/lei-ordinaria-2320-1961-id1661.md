@@ -21,6 +21,6 @@ LEI N. 2.320 de 15 de JULHO de 19 61 Reconhece de utili- "Hospital e Ma dade pú
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica reconhecida como entidade de utilidade pú blica, o'Hospital e Maternidade Caçula Leite", da cidado de Concei ção, neste Estado.
 
-**Art. 2º** - Esta Lei entrará emvigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Est do da Paraíba, em João Pessoa, 15 de Julho de 1961; 72º da Proclamação de República.
+**Art. 2º** - Esta Lei entrará emvigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Est do da Paraíba, em João Pessoa, 15 de Julho de 1961; 72º da Proclamação de República.
 
 PUDLICADA EL

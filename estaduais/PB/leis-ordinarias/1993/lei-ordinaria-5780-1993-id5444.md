@@ -17,7 +17,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 780 , de 13 de agosto de 19 93
 
-Reajusta vencimentos de cargos da Se- cretaria do Tribunal de Justiça, da Corregedoria de Justiça e das Serven- tias do Foro Judicial.
+Reajusta vencimentos de cargos da Secretaria do Tribunal de Justiça, da Corregedoria de Justiça e das Serventias do Foro Judicial.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
@@ -37,7 +37,7 @@ CAE/nvs
 
 -02-
 
-Art. so - Fica o Poder Execut ivo autori za- do a abrir crédito suplem entar no valor de Cr$ 400.00 0.000.0 00, 00 (quatro centos bilhõe s de cruzei ros), para fazer face às des- pesas com o aument o conced ido aos funcio nários do Poder Judi- ciário .
+Art. so - Fica o Poder Execut ivo autori za- do a abrir crédito suplem entar no valor de Cr$ 400.00 0.000.0 00, 00 (quatro centos bilhõe s de cruzei ros), para fazer face às despesas com o aument o conced ido aos funcio nários do Poder Judiciário .
 
 **Art. 60** - Esta Lei entra em vigor na data de sua publica ção, retroag indo seus efeito s a lO de julho de 1993.
 

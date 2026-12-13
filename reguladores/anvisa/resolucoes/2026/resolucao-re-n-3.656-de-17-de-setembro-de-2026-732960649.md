@@ -70,7 +70,7 @@ Aurora EV-ICD MRI SureScan
 
 8052 - EQUIPAMENTO - Registro de Família de Equipamentos para Saúde, de Médio e Pequeno Porte / 0256393265
 
-OmniaSecure Eletrodo de Desfibrilação
+OmniaSecure™ Eletrodo de Desfibrilação
 
 25351.134036/2026-84 / 10349001362
 
@@ -374,19 +374,19 @@ Alloseq Tx
 
 VITROLIFE BRASIL COMERCIO DE EQUIPAMENTOS LABORATORIAIS LTDA / 54.416.180/0001-16
 
-G-PGD
+G-PGD™
 
 25351.181008/2025-75 / 83085830004
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 1331115256
 
-ICSI
+ICSI™
 
 25351.181047/2025-72 / 83085830005
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 1331202256
 
-SpermRinse
+SpermRinse™
 
 25351.181059/2025-05 / 83085830006
 
@@ -398,13 +398,13 @@ EmbryoGlue®
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 1372723251
 
-G-GAMETE
+G-GAMETE™
 
 25351.186357/2025-83 / 83085830008
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 1372730257
 
-SpermGrad
+SpermGrad™
 
 25351.181004/2025-97 / 83085830003
 

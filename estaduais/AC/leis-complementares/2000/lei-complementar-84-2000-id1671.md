@@ -177,11 +177,11 @@ baixado_em: 2026-10-13
 
 **Art. 23.** As jornadas semanais de trabalho dos servidores da SESSACRE são as seguintes:
 
-Jornada Padrão, com prestação de trinta horas semanais de trabalho;
+I - Jornada Padrão, com prestação de trinta horas semanais de trabalho;
 
-Jornada Única, com prestação de vinte horas semanais de trabalho, para os profissionais beneficiados por legislação especifica que disponha acerca de jornada de trabalho, ou por decisão judicial, com trânsito em julgado, na forma do regulamento; e
+II - Jornada Única, com prestação de vinte horas semanais de trabalho, para os profissionais beneficiados por legislação especifica que disponha acerca de jornada de trabalho, ou por decisão judicial, com trânsito em julgado, na forma do regulamento; e
 
-Jornada Dupla de vinte horas de trabalho, com acumulação de cargo, para os profissionais médicos.
+III - Jornada Dupla de vinte horas de trabalho, com acumulação de cargo, para os profissionais médicos.
 
 **§ 1°** Além do cumprimento do estabelecido neste artigo, o exercício de cargo em comissão ou função gratificada exigirá de seu ocupante integral dedicação ao serviço, podendo o servidor ser convocado sempre que houver interesse da Administração.
 
@@ -203,11 +203,11 @@ Jornada Dupla de vinte horas de trabalho, com acumulação de cargo, para os pro
 
 **Art. 28.** Os cargos da SESSACRE estão escalonados em quatro grupos, na forma a seguir elencada:
 
-Grupo de Cargos de Agentes de Serviços de Saúde;
+I - Grupo de Cargos de Agentes de Serviços de Saúde;
 
-Grupo de Cargos de Auxiliares da Saúde;
+II - Grupo de Cargos de Auxiliares da Saúde;
 
-Grupo de Cargos de Assistentes da Saúde; e
+III - Grupo de Cargos de Assistentes da Saúde; e
 
 **IV -** Grupo de Cargos de Técnicos da Saúde com Nível Superior.
 
@@ -223,11 +223,11 @@ Grupo de Cargos de Assistentes da Saúde; e
 
 **Art. 32**. Os cargos da Saúde estão escalonados em quatro Grupos, conforme Anexo IV, sendo estes denominados e assim definidos:
 
-Grupo I – Agentes de Serviços de Saúde – Compete aos Cargos deste grupo realizar tarefas de apoio operacional, especializadas ou não, necessárias à execução de atividades primárias, de menor complexidade, desenvolvidas pelo Sistema Único de Saúde;
+I - Grupo I – Agentes de Serviços de Saúde – Compete aos Cargos deste grupo realizar tarefas de apoio operacional, especializadas ou não, necessárias à execução de atividades primárias, de menor complexidade, desenvolvidas pelo Sistema Único de Saúde;
 
-Grupo II – Auxiliares da Saúde – Compete aos cargos deste Grupo executar, sob supervisão técnica, atividades de Saúde individual e coletiva, nas áreas de Promoção, Proteção, Recuperação, Reabilitação, Planejamento e Administração do Setor Saúde;
+II - Grupo II – Auxiliares da Saúde – Compete aos cargos deste Grupo executar, sob supervisão técnica, atividades de Saúde individual e coletiva, nas áreas de Promoção, Proteção, Recuperação, Reabilitação, Planejamento e Administração do Setor Saúde;
 
-Grupo III – Assistentes da Saúde – Compete aos cargos deste Grupo realizar, sob supervisão técnica, as atividades de nível médio especializadas ou não, nas áreas de Promoção, Proteção, Recuperação, Reabilitação, Planejamento e Administração do Setor Saúde; e
+III - Grupo III – Assistentes da Saúde – Compete aos cargos deste Grupo realizar, sob supervisão técnica, as atividades de nível médio especializadas ou não, nas áreas de Promoção, Proteção, Recuperação, Reabilitação, Planejamento e Administração do Setor Saúde; e
 
 **IV -** Grupo IV – Técnicos da Saúde com Nível Superior – Compete aos cargos deste Grupo realizar atividades de maior grau de complexidade, que exigem formação de nível superior, nas áreas de Promoção, Proteção, Recuperação, Reabilitação, Planejamento e Administração do Setor Saúde.
 
@@ -251,15 +251,15 @@ Grupo III – Assistentes da Saúde – Compete aos cargos deste Grupo realizar,
 
 **Art. 36.** A progressão por desempenho no cargo exigirá o atendimento prévio das seguintes condições:
 
-o servidor deve ter ultrapassado o período de estágio probatório;
+I - o servidor deve ter ultrapassado o período de estágio probatório;
 
-pontuação mínima na avaliação de desempenho;
+II - pontuação mínima na avaliação de desempenho;
 
-inexistência de pena disciplinar nos últimos dois anos, após a apuração por processo administrativo;
+III - inexistência de pena disciplinar nos últimos dois anos, após a apuração por processo administrativo;
 
-inexistência de quaisquer tipos de licença remunerada ou não, superior a cento e vinte dias, nos últimos doze meses, excetuadas as licenças por motivo de acidente em serviço ou doença profissional desde que não seja superior a cento e oitenta dias; e
+IV - inexistência de quaisquer tipos de licença remunerada ou não, superior a cento e vinte dias, nos últimos doze meses, excetuadas as licenças por motivo de acidente em serviço ou doença profissional desde que não seja superior a cento e oitenta dias; e
 
-não ter se afastado do exercício das atividades próprias do cargo ou função que ocupa, excetuadas as hipóteses de aproveitamento, qualificação profissional, substituição e readaptação previstas em lei.
+V - não ter se afastado do exercício das atividades próprias do cargo ou função que ocupa, excetuadas as hipóteses de aproveitamento, qualificação profissional, substituição e readaptação previstas em lei.
 
 **§ 1º** Ao servidor que se ausentar para cursos de formação profissional, ficam assegurados todos os direitos de progressão, conforme art. 150, inciso XI, da Lei Complementar n. 39/93;
 
@@ -285,11 +285,11 @@ não ter se afastado do exercício das atividades próprias do cargo ou função
 
 **Art. 40**. O regulamento de que trata o artigo anterior será elaborado pela Comissão Paritária Permanente, no prazo máximo de cento e oitenta dias e observará:
 
-definição metodológica, incluindo progressões no Estágio de Vencimento;
+I - definição metodológica, incluindo progressões no Estágio de Vencimento;
 
-definição de indicadores de avaliação;
+II - definição de indicadores de avaliação;
 
-definição de metas dos serviços;
+III - definição de metas dos serviços;
 
 **IV -** adoção de modelos e instrumentos que atendam a natureza das atividades, assegurados os seguintes princípios:
 
@@ -365,115 +365,7 @@ definição de metas dos serviços;
 
 **Governador do Estado do Acre**
 
-|  | **Anexo I** |  |
-| --- | --- | --- |
-|  | **Cargos Propostos** |  |
-| 1 | Administrador | 15 |
-| 2 | Agente Administrativo | 150 |
-| 3 | Agente de Cinefotografia e Microfilmagem | 10 |
-| 4 | Agente de Comunicação Social | 30 |
-| 5 | Agente de Controle de Zoonoses | 250 |
-| 6 | Agente de Portaria | 126 |
-| 7 | Agente de Saúde Pública | 130 |
-| 8 | Agente de Serviço Complementar | 150 |
-| 9 | Ajudante de Lavanderia | 180 |
-| 10 | Almoxarife | 60 |
-| 11 | Analista de Recursos Humanos | 10 |
-| 12 | Analista de Sistema | 20 |
-| 13 | Analista em Patologia Clínica e Hematologia | 100 |
-| 14 | Apoio Administrativo | 250 |
-| 15 | Arquiteta | 5 |
-| 16 | Arquivista | 30 |
-| 17 | Ascensorista | 6 |
-| 18 | Assistente de Desenvolvimento, Ensino e Pesquisa | 30 |
-| 19 | Assistente Jurídico | 10 |
-| 20 | Assistente Social | 120 |
-| 21 | Atendente de Consultório Dentário | 100 |
-| 22 | Atendente em Enfermagem | 400 |
-| 23 | Auxiliar de Assuntos Educacionais | 110 |
-| 24 | Auxiliar de Biblioteca | 5 |
-| 25 | Auxiliar de Controle de Zoonoses | 80 |
-| 26 | Auxiliar de Enfermagem | 900 |
-| 27 | Auxiliar de Enfermagem do Trabalho | 20 |
-| 28 | Auxiliar de Farmácia | 45 |
-| 29 | Auxiliar de Hematologia e Hemoterapia | 60 |
-| 30 | Auxiliar de Laboratório | 120 |
-| 31 | Auxiliar de Laboratório de Anatomia Patológica | 15 |
-| 32 | Auxiliar de Oficial de Alfaiataria e Costureira | 45 |
-| 33 | Auxiliar de Oficial de Manutenção de Veículos | 25 |
-| 34 | Auxiliar de Oficial de Manutenção e Edificações | 25 |
-| 35 | Auxiliar de Oficial de Manutenção Geral | 25 |
-| 36 | Auxiliar de Oficial de Serviços Gráficos | 5 |
-| 37 | Auxiliar de Prótese Dentário | 10 |
-| 38 | Auxiliar de Radiologia | 55 |
-| 39 | Auxiliar de Serviços Gerais | 1.200 |
-| 40 | Auxiliares da Saúde-Farmácia | 40 |
-| 41 | Auxiliares de Saúde-Ortopedia e Gesso | 45 |
-| 42 | Auxiliares de Saúde-Padioleiro | 50 |
-| 43 | Auxiliares de Serviços de Saúde | 35 |
-| 44 | Bibliotecário | 5 |
-| 45 46 | Biólogos Cirurgião Dentista | 42 150 |
-| 47 | Citotécnico | 30 |
-| 48 | Contador | 10 |
-| 49 | Copeiro | 30 |
-| 50 | Desenhista de Artes Gráficas | 5 |
-| 51 | Desenhista Industrial | 3 |
-| 52 | Desenhista Projetista | 5 |
-| 53 | Economista | 15 |
-| 54 | Educador em Saúde | 30 |
-| 55 | Enfermeiro | 400 |
-| 56 | Enfermeiro do Trabalho | 10 |
-| 57 | Engenheiro | 5 |
-| 58 | Engenheiro de Segurança do Trabalho | 5 |
-| 59 | Estatístico | 20 |
-| 60 | Farmacêutico | 40 |
-| 61 | Físico | 5 |
-| 62 | Fisioterapeuta | 60 |
-| 63 | Fonoaudiólogo | 30 |
-| 64 | Inspetor de Saúde | 50 |
-| 65 | Inspetor Sanitário | 50 |
-| 66 | Médico Veterinário | 20 |
-| 67 | Médicos | 500 |
-| 68 | Mestre de Obra | 7 |
-| 69 | Motorista | 100 |
-| 70 | Nutricionista | 30 |
-| 71 | Oficial de Alfaiataria e Costuraria | 20 |
-| 72 | Oficial de Manutenção de Veículos | 20 |
-| 73 | Oficial de Manutenção e Edificações | 10 |
-| 74 | Oficial de Manutenção Geral | 40 |
-| 75 | Oficial de Serviços Gráficos | 15 |
-| 76 | Operador de Caldeira | 10 |
-| 77 | Operador de Computador | 150 |
-| 78 | Operador de Equipamentos Métodos Gráficos | 20 |
-| 79 | Operador de Máquinas de Lavanderia | 20 |
-| 80 | Programador | 20 |
-| 81 | Psicólogo | 50 |
-| 82 | Químico | 10 |
-| 83 | Secretário de Escola Técnica de Saúde/Recursos Humanos | 10 |
-| 84 | Técnico de Anatomia Patológica | 20 |
-| 85 86 | Técnico em Educação Técnico de Laboratório em Análise Clínica | 50 150 |
-| 87 | Técnico de Química | 15 |
-| 88 | Técnico de Radiologia | 80 |
-| 89 | Técnico em Agricultura | 5 |
-| 90 | Técnico em Comunicação Social | 15 |
-| 91 | Técnico em Contabilidade | 40 |
-| 92 | Técnico em Edificação | 2 |
-| 93 | Técnico em Eletrônica | 30 |
-| 94 | Técnico em Enfermagem | 250 |
-| 95 | Técnico em Gasotécnica | 60 |
-| 96 | Técnico em Hematologia e Hemoterapia | 150 |
-| 97 | Técnico em Higiene Dental | 80 |
-| 98 | Técnico em Manutenção de Aparelhos Ópticos | 10 |
-| 99 | Técnico em Nutrição e dietética | 30 |
-| 100 | Técnico em Órtese e Prótese Ortopédica | 20 |
-| 101 | Técnico em Prótese Dentária | 30 |
-| 102 | Técnico em Segurança do Trabalho | 30 |
-| 103 | Técnico em Telecomunicações e Telefonia | 5 |
-| 104 | Técnicos em Manutenção de Equipamentos Odontológicos | 15 |
-| 105 | Telefonista | 60 |
-| 106 | Terapeuta Ocupacional | 30 |
-| 107 | Torneiro Mecânico | 5 |
-| **Total Geral** | 8331 |  |
+<table>   <tbody>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Anexo I</strong></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Cargos Propostos</strong></p>       </td>       <td>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>1</p>       </td>       <td>         <p>Administrador</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>2</p>       </td>       <td>         <p>Agente Administrativo</p>       </td>       <td>         <p>150</p>       </td>     </tr>     <tr>       <td>         <p>3</p>       </td>       <td>         <p>Agente de Cinefotografia e Microfilmagem</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>4</p>       </td>       <td>         <p>Agente de Comunicação Social</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>5</p>       </td>       <td>         <p>Agente de Controle de Zoonoses</p>       </td>       <td>         <p>250</p>       </td>     </tr>     <tr>       <td>         <p>6</p>       </td>       <td>         <p>Agente de Portaria</p>       </td>       <td>         <p>126</p>       </td>     </tr>     <tr>       <td>         <p>7</p>       </td>       <td>         <p>Agente de Saúde Pública</p>       </td>       <td>         <p>130</p>       </td>     </tr>     <tr>       <td>         <p>8</p>       </td>       <td>         <p>Agente de Serviço Complementar</p>       </td>       <td>         <p>150</p>       </td>     </tr>     <tr>       <td>         <p>9</p>       </td>       <td>         <p>Ajudante de Lavanderia </p>       </td>       <td>         <p>180</p>       </td>     </tr>     <tr>       <td>         <p>10</p>       </td>       <td>         <p>Almoxarife</p>       </td>       <td>         <p>60</p>       </td>     </tr>     <tr>       <td>         <p>11</p>       </td>       <td>         <p>Analista de Recursos Humanos</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>12</p>       </td>       <td>         <p>Analista de Sistema</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>13</p>       </td>       <td>         <p>Analista em Patologia Clínica e Hematologia</p>       </td>       <td>         <p>100</p>       </td>     </tr>     <tr>       <td>         <p>14</p>       </td>       <td>         <p>Apoio Administrativo</p>       </td>       <td>         <p>250</p>       </td>     </tr>     <tr>       <td>         <p>15</p>       </td>       <td>         <p>Arquiteta</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>16</p>       </td>       <td>         <p>Arquivista</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>17</p>       </td>       <td>         <p>Ascensorista</p>       </td>       <td>         <p>6</p>       </td>     </tr>     <tr>       <td>         <p>18</p>       </td>       <td>         <p>Assistente de Desenvolvimento, Ensino e Pesquisa</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>19</p>       </td>       <td>         <p>Assistente Jurídico</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>20</p>       </td>       <td>         <p>Assistente Social</p>       </td>       <td>         <p>120</p>       </td>     </tr>     <tr>       <td>         <p>21</p>       </td>       <td>         <p>Atendente de Consultório Dentário</p>       </td>       <td>         <p>100</p>       </td>     </tr>     <tr>       <td>         <p>22</p>       </td>       <td>         <p>Atendente em Enfermagem</p>       </td>       <td>         <p>400</p>       </td>     </tr>     <tr>       <td>         <p>23</p>       </td>       <td>         <p>Auxiliar de Assuntos Educacionais</p>       </td>       <td>         <p>110</p>       </td>     </tr>     <tr>       <td>         <p>24</p>       </td>       <td>         <p>Auxiliar de Biblioteca</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>25</p>       </td>       <td>         <p>Auxiliar de Controle de Zoonoses</p>       </td>       <td>         <p>80</p>       </td>     </tr>     <tr>       <td>         <p>26</p>       </td>       <td>         <p>Auxiliar de Enfermagem </p>       </td>       <td>         <p>900</p>       </td>     </tr>     <tr>       <td>         <p>27</p>       </td>       <td>         <p>Auxiliar de Enfermagem do Trabalho</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>28</p>       </td>       <td>         <p>Auxiliar de Farmácia</p>       </td>       <td>         <p>45</p>       </td>     </tr>     <tr>       <td>         <p>29</p>       </td>       <td>         <p>Auxiliar de Hematologia e Hemoterapia</p>       </td>       <td>         <p>60</p>       </td>     </tr>     <tr>       <td>         <p>30</p>       </td>       <td>         <p>Auxiliar de Laboratório</p>       </td>       <td>         <p>120</p>       </td>     </tr>     <tr>       <td>         <p>31</p>       </td>       <td>         <p>Auxiliar de Laboratório de Anatomia Patológica</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>32</p>       </td>       <td>         <p>Auxiliar de Oficial de Alfaiataria e Costureira</p>       </td>       <td>         <p>45</p>       </td>     </tr>     <tr>       <td>         <p>33</p>       </td>       <td>         <p>Auxiliar de Oficial de Manutenção de Veículos</p>       </td>       <td>         <p>25</p>       </td>     </tr>     <tr>       <td>         <p>34</p>       </td>       <td>         <p>Auxiliar de Oficial de Manutenção e Edificações</p>       </td>       <td>         <p>25</p>       </td>     </tr>     <tr>       <td>         <p>35</p>       </td>       <td>         <p>Auxiliar de Oficial de Manutenção Geral</p>       </td>       <td>         <p>25</p>       </td>     </tr>     <tr>       <td>         <p>36</p>       </td>       <td>         <p>Auxiliar de Oficial de Serviços Gráficos</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>37</p>       </td>       <td>         <p>Auxiliar de Prótese Dentário</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>38</p>       </td>       <td>         <p>Auxiliar de Radiologia</p>       </td>       <td>         <p>55</p>       </td>     </tr>     <tr>       <td>         <p>39</p>       </td>       <td>         <p>Auxiliar de Serviços Gerais</p>       </td>       <td>         <p>1.200</p>       </td>     </tr>     <tr>       <td>         <p>40</p>       </td>       <td>         <p>Auxiliares da Saúde-Farmácia</p>       </td>       <td>         <p>40</p>       </td>     </tr>     <tr>       <td>         <p>41</p>       </td>       <td>         <p>Auxiliares de Saúde-Ortopedia e Gesso</p>       </td>       <td>         <p>45</p>       </td>     </tr>     <tr>       <td>         <p>42</p>       </td>       <td>         <p>Auxiliares de Saúde-Padioleiro</p>       </td>       <td>         <p>50</p>       </td>     </tr>     <tr>       <td>         <p>43</p>       </td>       <td>         <p>Auxiliares de Serviços de Saúde</p>       </td>       <td>         <p>35</p>       </td>     </tr>     <tr>       <td>         <p>44</p>       </td>       <td>         <p>Bibliotecário</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>45</p>         <p>46</p>       </td>       <td>         <p>Biólogos</p>         <p>Cirurgião Dentista</p>       </td>       <td>         <p>42</p>         <p>150</p>       </td>     </tr>     <tr>       <td>         <p>47</p>       </td>       <td>         <p>Citotécnico</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>48</p>       </td>       <td>         <p>Contador</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>49</p>       </td>       <td>         <p>Copeiro</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>50</p>       </td>       <td>         <p>Desenhista de Artes Gráficas</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>51</p>       </td>       <td>         <p>Desenhista Industrial</p>       </td>       <td>         <p>3</p>       </td>     </tr>     <tr>       <td>         <p>52</p>       </td>       <td>         <p>Desenhista Projetista</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>53</p>       </td>       <td>         <p>Economista</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>54</p>       </td>       <td>         <p>Educador em Saúde</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>55</p>       </td>       <td>         <p>Enfermeiro</p>       </td>       <td>         <p>400</p>       </td>     </tr>     <tr>       <td>         <p>56</p>       </td>       <td>         <p>Enfermeiro do Trabalho</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>57</p>       </td>       <td>         <p>Engenheiro</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>58</p>       </td>       <td>         <p>Engenheiro de Segurança do Trabalho</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>59</p>       </td>       <td>         <p>Estatístico</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>60</p>       </td>       <td>         <p>Farmacêutico</p>       </td>       <td>         <p>40</p>       </td>     </tr>     <tr>       <td>         <p>61</p>       </td>       <td>         <p>Físico</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>62</p>       </td>       <td>         <p>Fisioterapeuta</p>       </td>       <td>         <p>60</p>       </td>     </tr>     <tr>       <td>         <p>63</p>       </td>       <td>         <p>Fonoaudiólogo</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>64</p>       </td>       <td>         <p>Inspetor de Saúde</p>       </td>       <td>         <p>50</p>       </td>     </tr>     <tr>       <td>         <p>65</p>       </td>       <td>         <p>Inspetor Sanitário</p>       </td>       <td>         <p>50</p>       </td>     </tr>     <tr>       <td>         <p>66</p>       </td>       <td>         <p>Médico Veterinário</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>67</p>       </td>       <td>         <p>Médicos</p>       </td>       <td>         <p>500</p>       </td>     </tr>     <tr>       <td>         <p>68</p>       </td>       <td>         <p>Mestre de Obra</p>       </td>       <td>         <p>7</p>       </td>     </tr>     <tr>       <td>         <p>69</p>       </td>       <td>         <p>Motorista</p>       </td>       <td>         <p>100</p>       </td>     </tr>     <tr>       <td>         <p>70</p>       </td>       <td>         <p>Nutricionista</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>71</p>       </td>       <td>         <p>Oficial de Alfaiataria e Costuraria</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>72</p>       </td>       <td>         <p>Oficial de Manutenção de Veículos</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>73</p>       </td>       <td>         <p>Oficial de Manutenção e Edificações</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>74</p>       </td>       <td>         <p>Oficial de Manutenção Geral </p>       </td>       <td>         <p>40</p>       </td>     </tr>     <tr>       <td>         <p>75</p>       </td>       <td>         <p>Oficial de Serviços Gráficos</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>76</p>       </td>       <td>         <p>Operador de Caldeira</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>77</p>       </td>       <td>         <p>Operador de Computador</p>       </td>       <td>         <p>150</p>       </td>     </tr>     <tr>       <td>         <p>78</p>       </td>       <td>         <p>Operador de Equipamentos Métodos Gráficos</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>79</p>       </td>       <td>         <p>Operador de Máquinas de Lavanderia</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>80</p>       </td>       <td>         <p>Programador</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>81</p>       </td>       <td>         <p>Psicólogo</p>       </td>       <td>         <p>50</p>       </td>     </tr>     <tr>       <td>         <p>82</p>       </td>       <td>         <p>Químico</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>83</p>       </td>       <td>         <p>Secretário de Escola Técnica de Saúde/Recursos Humanos</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>84</p>       </td>       <td>         <p>Técnico de Anatomia Patológica</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>85</p>         <p>86</p>       </td>       <td>         <p>Técnico em Educação</p>         <p>Técnico de Laboratório em Análise Clínica</p>       </td>       <td>         <p>50</p>         <p>150</p>       </td>     </tr>     <tr>       <td>         <p>87</p>       </td>       <td>         <p>Técnico de Química</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>88</p>       </td>       <td>         <p>Técnico de Radiologia</p>       </td>       <td>         <p>80</p>       </td>     </tr>     <tr>       <td>         <p>89</p>       </td>       <td>         <p>Técnico em Agricultura</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>90</p>       </td>       <td>         <p>Técnico em Comunicação Social</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>91</p>       </td>       <td>         <p>Técnico em Contabilidade</p>       </td>       <td>         <p>40</p>       </td>     </tr>     <tr>       <td>         <p>92</p>       </td>       <td>         <p>Técnico em Edificação</p>       </td>       <td>         <p>2</p>       </td>     </tr>     <tr>       <td>         <p>93</p>       </td>       <td>         <p>Técnico em Eletrônica</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>94</p>       </td>       <td>         <p>Técnico em Enfermagem </p>       </td>       <td>         <p>250</p>       </td>     </tr>     <tr>       <td>         <p>95</p>       </td>       <td>         <p>Técnico em Gasotécnica</p>       </td>       <td>         <p>60</p>       </td>     </tr>     <tr>       <td>         <p>96</p>       </td>       <td>         <p>Técnico em Hematologia e Hemoterapia</p>       </td>       <td>         <p>150</p>       </td>     </tr>     <tr>       <td>         <p>97</p>       </td>       <td>         <p>Técnico em Higiene Dental</p>       </td>       <td>         <p>80</p>       </td>     </tr>     <tr>       <td>         <p>98</p>       </td>       <td>         <p>Técnico em Manutenção de Aparelhos Ópticos</p>       </td>       <td>         <p>10</p>       </td>     </tr>     <tr>       <td>         <p>99</p>       </td>       <td>         <p>Técnico em Nutrição e dietética</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>100</p>       </td>       <td>         <p>Técnico em Órtese e Prótese Ortopédica</p>       </td>       <td>         <p>20</p>       </td>     </tr>     <tr>       <td>         <p>101  </p>       </td>       <td>         <p> Técnico em Prótese Dentária</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>102</p>       </td>       <td>         <p>Técnico em Segurança do Trabalho</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>103</p>       </td>       <td>         <p>Técnico em Telecomunicações e Telefonia</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p>104</p>       </td>       <td>         <p>Técnicos em Manutenção de Equipamentos Odontológicos</p>       </td>       <td>         <p>15</p>       </td>     </tr>     <tr>       <td>         <p>105</p>       </td>       <td>         <p>Telefonista</p>       </td>       <td>         <p>60</p>       </td>     </tr>     <tr>       <td>         <p>106</p>       </td>       <td>         <p>Terapeuta Ocupacional</p>       </td>       <td>         <p>30</p>       </td>     </tr>     <tr>       <td>         <p>107</p>       </td>       <td>         <p>Torneiro Mecânico</p>       </td>       <td>         <p>5</p>       </td>     </tr>     <tr>       <td>         <p><strong>Total Geral</strong></p>       </td>       <td>         <p>8331</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO I — Descritivo dos Cargos
 
@@ -481,15 +373,15 @@ definição de metas dos serviços;
 
 **Atribuições Sumárias:**
 
-Planejar, organizar, coordenar e supervisionar os serviços técnico-administrativos, a utilização dos recursos humanos, materiais e financeiros, estabelecendo princípios, normas e funções para assegurar a correta aplicação, produtividade e eficiência dos referidos serviços e desenvolver atividades de ensino e pesquisa.
+• Planejar, organizar, coordenar e supervisionar os serviços técnico-administrativos, a utilização dos recursos humanos, materiais e financeiros, estabelecendo princípios, normas e funções para assegurar a correta aplicação, produtividade e eficiência dos referidos serviços e desenvolver atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Administração de empresa;
+• Graduação em Administração de empresa;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência na área a ser estabelecida em Edital de Concurso Público.
+• Experiência na área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -501,17 +393,17 @@ Administração Hospitalar.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AGENTE ADMINISTRATIVO:**
 
 **Atribuições Sumárias:**
 
-Receber, classificar, conferir, protocolar, localizar, expedir e/ou arquivar expedientes e outros documentos; redigir correspondências simples e executar serviços gerais e de datilografia; controlar o material de consumo e/ou permanente existente no setor, realizar operação básica de micro-computador e periféricos e executar atividades correlatas.
+• Receber, classificar, conferir, protocolar, localizar, expedir e/ou arquivar expedientes e outros documentos; redigir correspondências simples e executar serviços gerais e de datilografia; controlar o material de consumo e/ou permanente existente no setor, realizar operação básica de micro-computador e periféricos e executar atividades correlatas.
 
 **Pré-requisito para ingresso:**
 
-2º grau
+• 2º grau
 
 **Jornada Padrão:** 30h semanais
 
@@ -521,19 +413,19 @@ Receber, classificar, conferir, protocolar, localizar, expedir e/ou arquivar exp
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AGENTE DE CINEFOTOGRAFIA E MICROFILMAGEM:**
 
 **Atribuições Sumárias:**
 
-Fotografar ou filmar as atividades técnicas e científicas, em todas as Unidades Orgânicas da Secretaria de Saúde, utilizando equipamento adequado; copiar, revelar, ampliar, duplicar e fazer montagens de fotografias ou dispositivo de películas coloridas ou preto e branco, com métodos apropriados; selecionar, cortar e editar imagens e inserção de efeitos em sistema de vídeo e observar medidas de segurança contra acidentes de trabalho.
+• Fotografar ou filmar as atividades técnicas e científicas, em todas as Unidades Orgânicas da Secretaria de Saúde, utilizando equipamento adequado; copiar, revelar, ampliar, duplicar e fazer montagens de fotografias ou dispositivo de películas coloridas ou preto e branco, com métodos apropriados; selecionar, cortar e editar imagens e inserção de efeitos em sistema de vídeo e observar medidas de segurança contra acidentes de trabalho.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica ou
+• 2º grau + Curso de Formação Específica ou
 
-Experiência de dois anos
+• Experiência de dois anos
 
 **Jornada Padrão:** 30h semanais
 
@@ -543,13 +435,13 @@ Experiência de dois anos
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AGENTE DE COMUNICAÇÃO SOCIAL:**
 
 **Atribuições Sumárias:**
 
-Executar atividades relacionadas com atendimento ao público, distribuição de cartazes, folhetos e outros instrumentos de informação. Leitura de jornais e revistas, sob a supervisão do Técnico em Comunicação Social, com vistas à elaboração de boletim de recortes.
+• Executar atividades relacionadas com atendimento ao público, distribuição de cartazes, folhetos e outros instrumentos de informação. Leitura de jornais e revistas, sob a supervisão do Técnico em Comunicação Social, com vistas à elaboração de boletim de recortes.
 
 **Pré-requisito para ingresso**: 1º grau
 
@@ -567,13 +459,13 @@ Executar atividades relacionadas com atendimento ao público, distribuição de 
 
 **Atribuições Sumárias:**
 
-Supervisionar, orientar e executar trabalhos de inspeção em locais sujeitos à vigilância sanitária; participar em programas comunitários de saúde; treinar equipes auxiliares objetivando o controle de roedores, artrópodes e vertebrados de importância sanitária e participar de programas de saúde coletiva e de educação em saúde.
+• Supervisionar, orientar e executar trabalhos de inspeção em locais sujeitos à vigilância sanitária; participar em programas comunitários de saúde; treinar equipes auxiliares objetivando o controle de roedores, artrópodes e vertebrados de importância sanitária e participar de programas de saúde coletiva e de educação em saúde.
 
 **Pré-requisitos para ingresso:**
 
-2º grau;
+• 2º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -587,23 +479,23 @@ Educação em Saúde.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no cargo de:
+• Promoção por Qualificação Profissional no cargo de:
 
 Auxiliar de Controle de Zoonoses;
 
-Concurso Público.
+• Concurso Público.
 
 **AGENTE DE PORTARIA:**
 
 **Atribuições Sumárias:**
 
-Executar serviços de recepção em portaria de edifícios e/ou hospitais, Centros de Saúde, baseando-se em regras de conduta pré-determinadas, para assegurar a ordem e segurança dos locais e de seus ocupantes e auxiliar na recuperação, encaminhamento e condução de paciente.
+• Executar serviços de recepção em portaria de edifícios e/ou hospitais, Centros de Saúde, baseando-se em regras de conduta pré-determinadas, para assegurar a ordem e segurança dos locais e de seus ocupantes e auxiliar na recuperação, encaminhamento e condução de paciente.
 
 **Pré-requisitos para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -613,13 +505,13 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AGENTE DE SAÚDE PÚBLICA:**
 
 **Atribuições Sumárias:**
 
-Prestar cuidados básicos de enfermagem, sob a coordenação e a supervisão do enfermeiro, nos diferentes níveis de complexidade das ações de saúde; participar de processos de educação em saúde e de atividades de ações coletivas de saúde.
+• Prestar cuidados básicos de enfermagem, sob a coordenação e a supervisão do enfermeiro, nos diferentes níveis de complexidade das ações de saúde; participar de processos de educação em saúde e de atividades de ações coletivas de saúde.
 
 **Pré-requisito para ingresso**: 1º grau
 
@@ -637,13 +529,13 @@ Prestar cuidados básicos de enfermagem, sob a coordenação e a supervisão do 
 
 **Atribuições Sumárias:**
 
-Executar, sob supervisão, as seguintes atividades:
+• Executar, sob supervisão, as seguintes atividades:
 
 Prestar serviços no âmbito social a indivíduos, famílias e grupos, para prevenir ou eliminar desajustes biopsíquico social e promover a reintegração social; realizar exames de mobilidade ocular e desenvolver programa médico-terapêutico para obter a conservação e melhoria da visão; de problemas psíquicos, fazendo os ajustes para obter uma melhor adaptação, ensinando, orientando e acompanhando os pacientes no uso apropriado de aparelhos para garantir uma perfeita utilização.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + experiência a ser estabelecida no Edital de Concurso Público, de acordo com a área de atuação.
+• 2º grau + experiência a ser estabelecida no Edital de Concurso Público, de acordo com a área de atuação.
 
 **Jornada Padrão:** 30h semanais
 
@@ -661,19 +553,19 @@ Terapia Ocupacional e Reabilitação.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AJUDANTE DE LAVANDERIA:**
 
 **Atribuições Sumárias:**
 
-Lavar, secar e passar as roupas hospitalares, utilizando processos mecânicos, soluções químicas adequadas ao grau de sujidade da roupa, procedendo a coleta, classificação e pesagem das peças, de forma a não ultrapassar a capacidade das máquinas e efetuar a distribuição nas diversas Unidades/Setores.
+• Lavar, secar e passar as roupas hospitalares, utilizando processos mecânicos, soluções químicas adequadas ao grau de sujidade da roupa, procedendo a coleta, classificação e pesagem das peças, de forma a não ultrapassar a capacidade das máquinas e efetuar a distribuição nas diversas Unidades/Setores.
 
 **Pré-requisitos para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -683,19 +575,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ALMOXARIFE:**
 
 **Atribuições Sumárias:**
 
-Organizar e executar trabalhos de almoxarifado, tais como: recebimento, estocagem, distribuição, registro e inventário de matérias-primas e mercadorias, observando normas e instruções ou orientando sobre desenvolvimento do trabalho.
+• Organizar e executar trabalhos de almoxarifado, tais como: recebimento, estocagem, distribuição, registro e inventário de matérias-primas e mercadorias, observando normas e instruções ou orientando sobre desenvolvimento do trabalho.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta) ou
+• 2º grau + Curso de Formação Específica (Habilitação Curta) ou
 
-Experiência mínima de dois anos.
+• Experiência mínima de dois anos.
 
 **Jornada Padrão:** 30h semanais
 
@@ -705,23 +597,23 @@ Experiência mínima de dois anos.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ANALISTA DE RECURSOS HUMANOS:**
 
 **Atribuições Sumárias:**
 
-Realizar análises ocupacionais efetuando estudos metódicos, sistemáticos e completos de grupos de cargos a fim de organizar a estrutura das ocupações de maneira técnica e operacional; realizar pesquisas e análises salariais a fim de obter os elementos necessários a determinação de níveis salariais, avaliações de desempenho, sistema de promoções, programas de treinamento e outros; executar atividades na área de recursos humanos planejando, organizando e controlando os programas e executando sua avaliação para possibilitar a formação e o desenvolvimento dos recursos humanos da Instituição.
+• Realizar análises ocupacionais efetuando estudos metódicos, sistemáticos e completos de grupos de cargos a fim de organizar a estrutura das ocupações de maneira técnica e operacional; realizar pesquisas e análises salariais a fim de obter os elementos necessários a determinação de níveis salariais, avaliações de desempenho, sistema de promoções, programas de treinamento e outros; executar atividades na área de recursos humanos planejando, organizando e controlando os programas e executando sua avaliação para possibilitar a formação e o desenvolvimento dos recursos humanos da Instituição.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em:
+• Graduação em:
 
 Sociologia; Psicologia; Pedagogia; Administração Geral ou Administração Hospitalar;
 
-Especialização em Recursos Humanos;
+• Especialização em Recursos Humanos;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -733,21 +625,21 @@ Ensino e Pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ANALISTA DE SISTEMAS:**
 
 **Atribuições Sumárias:**
 
-Executar atividades de planejamento, coordenação, controle, orientação e análise das atividades da área de Processamento de Dados, bem como a definição de projetos de sistema e tratamento de informações, emitir parecer pertinente a área de Processamento de Dados, e desenvolver atividades de ensino e pesquisa.
+• Executar atividades de planejamento, coordenação, controle, orientação e análise das atividades da área de Processamento de Dados, bem como a definição de projetos de sistema e tratamento de informações, emitir parecer pertinente a área de Processamento de Dados, e desenvolver atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Análise de Sistema;
+• Graduação em Análise de Sistema;
 
-Registro no conselho de Classe;
+• Registro no conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -757,21 +649,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ANALISTA EM PATOLOGIA CLÍNICA E HEMATOLOGIA:**
 
 **Atribuições Sumárias:**
 
-Desenvolver atividades de análise clínicas toxicológica, patologia clínica, hematologia, hemoterapia, imunologia e em saúde pública, supervisionar e orientar as atividades nas áreas; participar de processo de ensino e pesquisa e de vigilância em saúde.
+• Desenvolver atividades de análise clínicas toxicológica, patologia clínica, hematologia, hemoterapia, imunologia e em saúde pública, supervisionar e orientar as atividades nas áreas; participar de processo de ensino e pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Biologia (com habilitação em Análise Clínica), Biomedicina e Farmácia-Bioquímica;
+• Graduação em Biologia (com habilitação em Análise Clínica), Biomedicina e Farmácia-Bioquímica;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -787,13 +679,13 @@ Ensino e Pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **APOIO ADMINISTRATIVO**
 
 **Atribuições Sumárias:**
 
-Executar serviços gerais de registro de dados, receber, fazer rol e distribuir roupas limpas nas unidades; receber e conferir medicamentos, procedendo a entrega nos postos de enfermagem, resultado de exames ou documentos de pacientes; dispensar material esterilizado nos setores; providenciar os prontuários dos pacientes agendados, arquivá-los nos consultórios e executar tarefas afins.
+• Executar serviços gerais de registro de dados, receber, fazer rol e distribuir roupas limpas nas unidades; receber e conferir medicamentos, procedendo a entrega nos postos de enfermagem, resultado de exames ou documentos de pacientes; dispensar material esterilizado nos setores; providenciar os prontuários dos pacientes agendados, arquivá-los nos consultórios e executar tarefas afins.
 
 **Pré-requisito para o ingresso:** 1º grau
 
@@ -807,15 +699,15 @@ Executar serviços gerais de registro de dados, receber, fazer rol e distribuir 
 
 **Atribuições Sumárias:**
 
-Elaborar estudos, anteprojetos e projetos de arquitetura, instalações, estrutura, urbanismo, ajardinamento, paisagismo e outros; elaborar plantas, desenhos, maquetes e estruturas de construção; acompanhar e fiscalizar obras e/ou serviços arquitetônicos e urbanísticos; supervisionar o trabalho dos técnicos, oficiais e auxiliares, e desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
+• Elaborar estudos, anteprojetos e projetos de arquitetura, instalações, estrutura, urbanismo, ajardinamento, paisagismo e outros; elaborar plantas, desenhos, maquetes e estruturas de construção; acompanhar e fiscalizar obras e/ou serviços arquitetônicos e urbanísticos; supervisionar o trabalho dos técnicos, oficiais e auxiliares, e desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Arquitetura com Especialização em Arquitetura de Saúde;
+• Graduação em Arquitetura com Especialização em Arquitetura de Saúde;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -825,19 +717,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ARQUIVISTA:**
 
 **Atribuições Sumárias:**
 
-Arquivar sistematicamente cartas, fichas, prontuários, documentos, fitas e outros materiais classificando-os segundo critérios apropriados para armazená-los, conservá-los e facilitar sua consulta.
+• Arquivar sistematicamente cartas, fichas, prontuários, documentos, fitas e outros materiais classificando-os segundo critérios apropriados para armazená-los, conservá-los e facilitar sua consulta.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -847,19 +739,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ASCENSORISTA:**
 
 **Atribuições Sumárias:**
 
-Operar o painel de controle do elevador de acordo com o solicitado; conduzir pacientes, servidores, visitantes e materiais dos diversos setores da Unidade, zelando pela conservação dos mesmos, e orientar e prestar informações aos usuários quando solicitado.
+• Operar o painel de controle do elevador de acordo com o solicitado; conduzir pacientes, servidores, visitantes e materiais dos diversos setores da Unidade, zelando pela conservação dos mesmos, e orientar e prestar informações aos usuários quando solicitado.
 
 **Pré-requisitos para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -869,19 +761,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ASSISTENTE DE DESENVOLVIMENTO, ENSINO E PESQUISA:**
 
 **Atribuições Sumárias:**
 
-Identificar necessidades setoriais e desenvolver projetos ligados às áreas técnico-assistenciais e administrativas da Instituição que se refere a ensino e pesquisa; desenvolver, acompanhar e analisar projetos, referente a formação técnica de nível superior e de pós graduação e de nível médio e básico; desenvolver, acompanhar e analisar projetos de treinamento, reciclagens continuada; coordenar, elaborar, desenvolver e apoiar estudos e projetos de pesquisas.
+• Identificar necessidades setoriais e desenvolver projetos ligados às áreas técnico-assistenciais e administrativas da Instituição que se refere a ensino e pesquisa; desenvolver, acompanhar e analisar projetos, referente a formação técnica de nível superior e de pós graduação e de nível médio e básico; desenvolver, acompanhar e analisar projetos de treinamento, reciclagens continuada; coordenar, elaborar, desenvolver e apoiar estudos e projetos de pesquisas.
 
 **Pré-requisitos para ingresso:**
 
-Possuir formação acadêmica ou experiência prática em ensino no setor saúde ou experiência comprovada em desenvolvimento de projeto de pesquisa;
+• Possuir formação acadêmica ou experiência prática em ensino no setor saúde ou experiência comprovada em desenvolvimento de projeto de pesquisa;
 
-Graduação em Curso em área a ser estabelecida em Edital de Concurso Público.
+• Graduação em Curso em área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -893,17 +785,17 @@ Pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ASSISTENTE JURÍDICO**:
 
 **Atribuições sumárias**:
 
-Assessoramento jurídico em matéria de Direito Administrativo e assuntos pertinentes à SESSACRE; opinar através da emissão de pareceres sobre a celebração de contratos, convênios e demais ajustes administrativos; ser preposto e zelar pelo bom andamento dos processos administrativos, bem como diligenciar para a sua correta instrução; providenciar subsídios e provas para a correta instrução dos processos judiciais que envolvam matéria pertinente à Secretaria de Saúde e Saneamento.
+• Assessoramento jurídico em matéria de Direito Administrativo e assuntos pertinentes à SESSACRE; opinar através da emissão de pareceres sobre a celebração de contratos, convênios e demais ajustes administrativos; ser preposto e zelar pelo bom andamento dos processos administrativos, bem como diligenciar para a sua correta instrução; providenciar subsídios e provas para a correta instrução dos processos judiciais que envolvam matéria pertinente à Secretaria de Saúde e Saneamento.
 
 **Pré-requisito para ingresso**:
 
-Graduação em Direito.
+• Graduação em Direito.
 
 **Jornada Padrão**: 30h semanais
 
@@ -915,15 +807,15 @@ Graduação em Direito.
 
 **Atribuições Sumárias:**
 
-Prestar serviços de âmbito social a indivíduos ou grupos em tratamento de saúde física ou mental, identificando e analisando seus problemas e necessidades materiais, psíquicas e de outra ordem e aplicando os processos básicos de serviço social, para facilitar a recuperação do paciente e promover sua reintegração ao meio social, familiar e de trabalho; desenvolver atividades de ensino, pesquisa e vigilância em saúde.
+• Prestar serviços de âmbito social a indivíduos ou grupos em tratamento de saúde física ou mental, identificando e analisando seus problemas e necessidades materiais, psíquicas e de outra ordem e aplicando os processos básicos de serviço social, para facilitar a recuperação do paciente e promover sua reintegração ao meio social, familiar e de trabalho; desenvolver atividades de ensino, pesquisa e vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Serviço Social;
+• Graduação em Serviço Social;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -935,21 +827,21 @@ Assistencial.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ATENDENTE DE CONSULTÓRIO DENTÁRIO:**
 
 **Atribuições Sumárias:**
 
-Recepcionar as pessoas em consultório dentário, procurando identificá-las, averiguando suas necessidades para prestar informações e encaminhá-las ao cirurgião dentista ou técnico de higiene dental nas atividades técnicas, e participar de processos de educação em saúde.
+• Recepcionar as pessoas em consultório dentário, procurando identificá-las, averiguando suas necessidades para prestar informações e encaminhá-las ao cirurgião dentista ou técnico de higiene dental nas atividades técnicas, e participar de processos de educação em saúde.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso de Formação Específica;
+• 1º grau + Curso de Formação Específica;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -959,13 +851,13 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE ASSUNTOS EDUCACIONAIS:**
 
 **Atribuições Sumárias:**
 
-Efetuar diagnósticos; executar e participar de elaboração de projetos de treinamento; digitar projetos de cursos e/ou outras atividades afins; participar na seleção e convocação de instrutores.
+• Efetuar diagnósticos; executar e participar de elaboração de projetos de treinamento; digitar projetos de cursos e/ou outras atividades afins; participar na seleção e convocação de instrutores.
 
 **Pré-requisito para ingresso:** 2º grau
 
@@ -983,13 +875,13 @@ Efetuar diagnósticos; executar e participar de elaboração de projetos de trei
 
 **Atribuições Sumárias:**
 
-Executar tarefas auxiliares de registro, manuseio e guarda de livros e publicações, em uma biblioteca, atendendo os leitores, repondo o material nas estantes após as consultas, complementando e ordenando os fichários, controlando os empréstimos e devoluções e providenciando a recuperação do material com prazos vencidos para entrega, para permitir o controle do acervo bibliográfico e facilitar a localização de livros e outras publicações.
+• Executar tarefas auxiliares de registro, manuseio e guarda de livros e publicações, em uma biblioteca, atendendo os leitores, repondo o material nas estantes após as consultas, complementando e ordenando os fichários, controlando os empréstimos e devoluções e providenciando a recuperação do material com prazos vencidos para entrega, para permitir o controle do acervo bibliográfico e facilitar a localização de livros e outras publicações.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -999,17 +891,17 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE SERVIÇOS GERAIS:**
 
 **Atribuições Sumárias:**
 
-Executar trabalho rotineiro de conservação, manutenção e limpeza em geral de dependências internas e externas, móveis e acessórios, parques, jardins, áreas verdes e logradouros a fim de mantê-los com boa aparência, e transportar móveis e outros, quando necessário.
+• Executar trabalho rotineiro de conservação, manutenção e limpeza em geral de dependências internas e externas, móveis e acessórios, parques, jardins, áreas verdes e logradouros a fim de mantê-los com boa aparência, e transportar móveis e outros, quando necessário.
 
 **Pré-requisito para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
 **Jornada Padrão:** 30h semanais
 
@@ -1019,13 +911,13 @@ Executar trabalho rotineiro de conservação, manutenção e limpeza em geral de
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **BIÓLOGO:**
 
 **Atribuições Sumárias:**
 
-Os biólogos executam atividades técnicas científicas de grau superior de grande complexidade, que envolvem ensino, planejamento, supervisão, coordenação e execução de trabalhos relacionados com estudos, pesquisas, projetos, consultoria, emissão de laudos e pareceres técnicos e assessoramento técnico-científico nas áreas das Ciências Biológicas com vistas ao aprimoramento de:
+• Os biólogos executam atividades técnicas científicas de grau superior de grande complexidade, que envolvem ensino, planejamento, supervisão, coordenação e execução de trabalhos relacionados com estudos, pesquisas, projetos, consultoria, emissão de laudos e pareceres técnicos e assessoramento técnico-científico nas áreas das Ciências Biológicas com vistas ao aprimoramento de:
 
 \- Estudos, pesquisas e análises laboratoriais nas áreas de Parasitologia, Microbiologia, Imunologia e Hematologia, Histologia, Citologia, Patologia, Anatomia, Genética, Bioquímica, Biofísica, Embriologia e Fisiologia Humana e Produção Fitoterápicas;
 
@@ -1043,11 +935,11 @@ Os biólogos executam atividades técnicas científicas de grau superior de gran
 
 **Pré-requisitos para ingresso:**
 
-Licenciado ou bacharel em Ciências Biológicas, em todas as suas especialidades ou licenciado em Ciências, com habilitação em Biologia expedida por instituição brasileira;
+• Licenciado ou bacharel em Ciências Biológicas, em todas as suas especialidades ou licenciado em Ciências, com habilitação em Biologia expedida por instituição brasileira;
 
-Registro no Conselho Regional de Classe;
+• Registro no Conselho Regional de Classe;
 
-Experiência em área a ser estabelecida em edital de Concurso Público.
+• Experiência em área a ser estabelecida em edital de Concurso Público.
 
 **Jornada Padrão:** 30h Semanais
 
@@ -1057,19 +949,19 @@ Experiência em área a ser estabelecida em edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público.
+• Concurso Público.
 
 **COPEIRO:**
 
 **Atribuições Sumárias:**
 
-Preparar e/ou servir café, água, lanche e refeição a servidores e visitantes, recolhendo vasilhames, louças e talheres, limpando e esterelizando utensílios e instalações de copa e zelando pela guarda e conservação do material e do local de trabalho.
+• Preparar e/ou servir café, água, lanche e refeição a servidores e visitantes, recolhendo vasilhames, louças e talheres, limpando e esterelizando utensílios e instalações de copa e zelando pela guarda e conservação do material e do local de trabalho.
 
 **Pré-requisitos para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1079,19 +971,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE CONTROLE DE ZOONOSES:**
 
 **Atribuições Sumárias:**
 
-Executar serviços de nível básico em locais sujeitos a vigilância sanitária promovendo inspeção, vigilância, controle e captura de roedores, artrópodes e vertebrado de importância sanitária.
+• Executar serviços de nível básico em locais sujeitos a vigilância sanitária promovendo inspeção, vigilância, controle e captura de roedores, artrópodes e vertebrado de importância sanitária.
 
 **Pré-requisitos para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1103,19 +995,19 @@ Vigilância Sanitária.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE OFICIAL DE SERVIÇOS GRÁFICOS:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas auxiliando o oficial de serviços gráficos na operação de máquinas e equipamentos, na confecção de chapas tipográficas*, off set*, refilamento de papel e outros.
+• Executar tarefas auxiliando o oficial de serviços gráficos na operação de máquinas e equipamentos, na confecção de chapas tipográficas*, off set*, refilamento de papel e outros.
 
 **Pré-requisitos para ingresso:**
 
-1º grau;
+• 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1125,19 +1017,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE OFICIAL DE ALFAIATARIA E COSTURARIA:**
 
 **Atribuições Sumárias:**
 
-Auxiliar nos trabalhos de alfaiataria e costuraria em geral, na confecção de peças e overlocar peças e outras atividades afins.
+• Auxiliar nos trabalhos de alfaiataria e costuraria em geral, na confecção de peças e overlocar peças e outras atividades afins.
 
 **Pré-requisitos para ingresso:**
 
-4ª série do 1º grau;
+• 4ª série do 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1147,19 +1039,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE OFICIAL DE MANUTENÇÃO DE VEÍCULOS:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de manutenção de veículos, auxiliando o Oficial de Manutenção de Veículos (Eletricista, Mecânico, Pintor de autos e Lanterneiro) transportando, preparando equipamentos, materiais e ferramentas e dando suporte as atividades desenvolvidas.
+• Executar tarefas de manutenção de veículos, auxiliando o Oficial de Manutenção de Veículos (Eletricista, Mecânico, Pintor de autos e Lanterneiro) transportando, preparando equipamentos, materiais e ferramentas e dando suporte as atividades desenvolvidas.
 
 **Pré-requisitos para ingresso:**
 
-1º grau.
+• 1º grau.
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1177,19 +1069,19 @@ Pintura de auto.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE OFICIAL DE MANUTENÇÃO GERAL:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de manutenção, auxiliando o Oficial de Manutenção Geral (Eletricista, Marceneiro, Soldador, Serralheiro, Fundidor, Refrigeração, Estofador e Mecânico Industrial), transportando materiais e ferramentas, auxiliando na montagem e desmontagem de peças, armações e instalações afins, acompanhando todo o processo desenvolvido, inclusive de preparação e limpeza da área.
+• Executar tarefas de manutenção, auxiliando o Oficial de Manutenção Geral (Eletricista, Marceneiro, Soldador, Serralheiro, Fundidor, Refrigeração, Estofador e Mecânico Industrial), transportando materiais e ferramentas, auxiliando na montagem e desmontagem de peças, armações e instalações afins, acompanhando todo o processo desenvolvido, inclusive de preparação e limpeza da área.
 
 **Pré-requisitos para ingresso:**
 
-1º grau;
+• 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1215,19 +1107,19 @@ Estofaria.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE OFICIAL DE MANUTENÇÃO E EDIFICAÇÕES:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de manutenção, auxiliando o oficial de manutenção e edificações (bombeiro hidráulico, carpinteiro, pintor, pedreiro e eletricista) escavando valas, rasgos em paredes, transportando e misturando materiais, montando e desmontando armações, dando suporte para atividades de reforma e construção de obras e instalações afins.
+• Executar tarefas de manutenção, auxiliando o oficial de manutenção e edificações (bombeiro hidráulico, carpinteiro, pintor, pedreiro e eletricista) escavando valas, rasgos em paredes, transportando e misturando materiais, montando e desmontando armações, dando suporte para atividades de reforma e construção de obras e instalações afins.
 
 **Pré-requisito para ingresso:**
 
-1º grau;
+• 1º grau;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1251,13 +1143,13 @@ Gesso.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIARES DE SERVIÇOS DE SAÚDE:**
 
 **Atribuições Sumárias:**
 
-Auxiliar na manipulação de aparelhos e instrumentos médicos, providenciar a manutenção e reposição de cilindro de oxigênio e outros nas diversas unidades.
+• Auxiliar na manipulação de aparelhos e instrumentos médicos, providenciar a manutenção e reposição de cilindro de oxigênio e outros nas diversas unidades.
 
 **Pré-requisito para ingresso**: 1º grau
 
@@ -1271,7 +1163,7 @@ Auxiliar na manipulação de aparelhos e instrumentos médicos, providenciar a m
 
 **Atribuições Sumárias:**
 
-Transportar medicamentos realizando serviços de carregamento e descarregamento de veículos para armazenagens nas farmácias, procedendo a limpeza e a conservação das instalações e auxiliando no recebimento e distribuição de expedientes.
+• Transportar medicamentos realizando serviços de carregamento e descarregamento de veículos para armazenagens nas farmácias, procedendo a limpeza e a conservação das instalações e auxiliando no recebimento e distribuição de expedientes.
 
 **Pré-requisito para ingresso**: 1º grau
 
@@ -1285,7 +1177,7 @@ Transportar medicamentos realizando serviços de carregamento e descarregamento 
 
 **Atribuições Sumárias:**
 
-Auxiliar na manipulação de membros superiores e inferiores de pacientes e nos exercícios fisioterápicos, na aplicação de ultra-som e forno de bier, confeccionar aparelhos gessados em pacientes, e orientar quanto aos cuidados; auxiliar em procedimento de trações ortopédicas e manter sala equipada com material necessário e adequadamente limpa.
+• Auxiliar na manipulação de membros superiores e inferiores de pacientes e nos exercícios fisioterápicos, na aplicação de ultra-som e forno de bier, confeccionar aparelhos gessados em pacientes, e orientar quanto aos cuidados; auxiliar em procedimento de trações ortopédicas e manter sala equipada com material necessário e adequadamente limpa.
 
 **Pré-requisito para ingresso**: 2º grau
 
@@ -1299,7 +1191,7 @@ Auxiliar na manipulação de membros superiores e inferiores de pacientes e nos 
 
 **Atribuições Sumárias:**
 
-Receber pacientes nas Portarias das Unidades de Saúde conduzindo-os as clínicas, transportar pacientes do centro cirúrgico para outras unidades no leito e transportar cadáver para anatomia patológica.
+• Receber pacientes nas Portarias das Unidades de Saúde conduzindo-os as clínicas, transportar pacientes do centro cirúrgico para outras unidades no leito e transportar cadáver para anatomia patológica.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1313,7 +1205,7 @@ Assistencial.
 
 **Atribuições Sumárias:**
 
-Operar máquinas de lavanderia, preparando-as, acionando-as, controlando o funcionamento e níveis de substâncias químicas empregadas, observando as recomendações técnicas para o uso; e manipular produtos químicos e roupas.
+• Operar máquinas de lavanderia, preparando-as, acionando-as, controlando o funcionamento e níveis de substâncias químicas empregadas, observando as recomendações técnicas para o uso; e manipular produtos químicos e roupas.
 
 **Pré-requisito para ingresso**: 1º grau
 
@@ -1325,23 +1217,23 @@ Operar máquinas de lavanderia, preparando-as, acionando-as, controlando o funci
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Ajudante de Lavanderia
 
-Concurso Público.
+• Concurso Público.
 
 **AUXILIAR DE LABORATÓRIO DE ANATOMIA PATOLÓGICA:**
 
 **Atribuições Sumárias:**
 
-Desenvolver atividades auxiliares gerais de Laboratório de Anatomia Patológica, preparando peças, limpando, conservando instrumentos, aparelhos a vidrarias de acordo com padrões estabelecidos.
+• Desenvolver atividades auxiliares gerais de Laboratório de Anatomia Patológica, preparando peças, limpando, conservando instrumentos, aparelhos a vidrarias de acordo com padrões estabelecidos.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso de Formação Específica ou
+• 1º grau + Curso de Formação Específica ou
 
-um ano de experiência profissional na área.
+• um ano de experiência profissional na área.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1351,13 +1243,13 @@ um ano de experiência profissional na área.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ATENDENTE EM ENFERMAGEM:**
 
 **Atribuições Sumárias:**
 
-Atender pacientes, dispensando-lhes cuidados simples de enfermagem, sob orientação e supervisão a fim de proporcionar-lhes o restabelecimento da saúde.
+• Atender pacientes, dispensando-lhes cuidados simples de enfermagem, sob orientação e supervisão a fim de proporcionar-lhes o restabelecimento da saúde.
 
 **Pré-requisito para ingresso**: 1º grau
 
@@ -1375,15 +1267,15 @@ Atender pacientes, dispensando-lhes cuidados simples de enfermagem, sob orienta�
 
 **Atribuições Sumárias:**
 
-Auxiliar na operação de aparelhos de Rx para realização de diversos tipos de exames, no manuseio de soluções químicas e substâncias radioativas, e na revelação de filmes, zelando pela conservação dos equipamentos radiográficos.
+• Auxiliar na operação de aparelhos de Rx para realização de diversos tipos de exames, no manuseio de soluções químicas e substâncias radioativas, e na revelação de filmes, zelando pela conservação dos equipamentos radiográficos.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Habilitação Curta;
+• 1º grau + Habilitação Curta;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h Semanais
 
@@ -1393,19 +1285,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE HEMATOLOGIA E HEMOTERAPIA:**
 
 **Atribuições Sumárias:**
 
-Executar sob supervisão atividades relacionadas ao processo de hemoterapia e hematologia, produção e controle de qualidade de hemoderivados, preparação de materiais, higienização de bancadas e de vidrarias obedecendo normas de bio-segurança.
+• Executar sob supervisão atividades relacionadas ao processo de hemoterapia e hematologia, produção e controle de qualidade de hemoderivados, preparação de materiais, higienização de bancadas e de vidrarias obedecendo normas de bio-segurança.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso de Formação Específica ou de Auxiliar de análise Clínica;
+• 1º grau + Curso de Formação Específica ou de Auxiliar de análise Clínica;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1415,19 +1307,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Formação de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE LABORATÓRIO:**
 
 **Atribuições Sumárias:**
 
-Desenvolver atividades auxiliares gerais de laboratório de análise clínicas e químicas, preparando, limpando, conservando e guardando instrumentos e aparelhos, fazendo coleta e amostras de materiais e similares a fim de assegurar maior rendimento do trabalho e seu processamento de acordo com os padrões requeridos.
+• Desenvolver atividades auxiliares gerais de laboratório de análise clínicas e químicas, preparando, limpando, conservando e guardando instrumentos e aparelhos, fazendo coleta e amostras de materiais e similares a fim de assegurar maior rendimento do trabalho e seu processamento de acordo com os padrões requeridos.
 
 **Pré-requisitos para ingresso:**
 
-1º grau;
+• 1º grau;
 
-Curso de Formação Específica ou um ano de experiência profissional na área a ser estabelecida em Edital de Concurso Público.
+• Curso de Formação Específica ou um ano de experiência profissional na área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1443,19 +1335,19 @@ Saúde Pública;
 
 **Forma de provimento:**
 
-Concurso Público
+• Concurso Público
 
 **OPERADOR DE EQUIPAMENTOS DE MÉTODOS GRÁFICOS:**
 
 **Atribuições Sumárias:**
 
-Realizar exames eletrocardiográficos e eletroencefalográficos, posicionando adequadamente o paciente, preparando determinadas regiões do seu corpo e manejando os dispositivos do eletrocardiógrafo/ eletroencefalógrafo, de acordo com instruções médicas estabelecidas, para possibilitar o diagnóstico e tratamento de doenças cardíacas e do sistema nervoso.
+• Realizar exames eletrocardiográficos e eletroencefalográficos, posicionando adequadamente o paciente, preparando determinadas regiões do seu corpo e manejando os dispositivos do eletrocardiógrafo/ eletroencefalógrafo, de acordo com instruções médicas estabelecidas, para possibilitar o diagnóstico e tratamento de doenças cardíacas e do sistema nervoso.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + curso específico na área ou
+• 1º grau + curso específico na área ou
 
-Experiência profissional de um ano na área.
+• Experiência profissional de um ano na área.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1465,19 +1357,19 @@ Experiência profissional de um ano na área.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **OPERADOR DE CALDEIRA:**
 
 **Atribuições Sumárias:**
 
-Operar uma ou mais caldeiras, manejando válvulas, registros e outros dispositivos de controle, a fim de fornecer vapor para produção de calor ou energia.
+• Operar uma ou mais caldeiras, manejando válvulas, registros e outros dispositivos de controle, a fim de fornecer vapor para produção de calor ou energia.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso Específico ou
+• 1º grau + Curso Específico ou
 
-Experiência profissional de um ano na área.
+• Experiência profissional de um ano na área.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1487,19 +1379,19 @@ Experiência profissional de um ano na área.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TELEFONISTA:**
 
 **Atribuições Sumárias:**
 
-Operar equipamentos de telefonia e outros sistemas de telecomunicações, movimentando chaves, interruptores e outros dispositivos para estabelecer comunicações internas, locais ou interurbanos; anotar, redigir e transmitir avisos internos para pacientes e servidores.
+• Operar equipamentos de telefonia e outros sistemas de telecomunicações, movimentando chaves, interruptores e outros dispositivos para estabelecer comunicações internas, locais ou interurbanos; anotar, redigir e transmitir avisos internos para pacientes e servidores.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso Específico na área;
+• 1º grau + Curso Específico na área;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1509,19 +1401,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **MOTORISTA:**
 
 **Atribuições Sumárias:**
 
-Dirigir veículos automotores em geral; transportar pessoas ou materiais em veículos; fazer entrega de malotes e documentos, auxiliar no embarque e desembarque de pacientes; promover o abastecimento de combustível do veículo; efetuar reparos de emergência no veículo; zelar pela segurança de passageiros e cargas que lhe forem confiados e pela limpeza e conservação dos veículos, observando o calendário de manutenção; observar medidas de segurança contra acidentes, operar guindastes e MUNK aclopados aos veículos; e executar tarefas afins.
+• Dirigir veículos automotores em geral; transportar pessoas ou materiais em veículos; fazer entrega de malotes e documentos, auxiliar no embarque e desembarque de pacientes; promover o abastecimento de combustível do veículo; efetuar reparos de emergência no veículo; zelar pela segurança de passageiros e cargas que lhe forem confiados e pela limpeza e conservação dos veículos, observando o calendário de manutenção; observar medidas de segurança contra acidentes, operar guindastes e MUNK aclopados aos veículos; e executar tarefas afins.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Carteira de Habilitação tipo 1-D
+• 1º grau + Carteira de Habilitação tipo 1-D
 
-Experiência de dois anos a ser estabelecida em Edital de Concurso Público.
+• Experiência de dois anos a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -1533,19 +1425,19 @@ Assistencial.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **OFICIAL DE ALFAIATARIA E COSTURARIA:**
 
 **Atribuições Sumárias:**
 
-Efetuar serviços de alfaiataria e costuraria em geral de modelagem, de corte, costura e outros, selecionando peças cortadas especificando o tipo e quantidade para confecção, controlando a produção de roupas confeccionadas.
+• Efetuar serviços de alfaiataria e costuraria em geral de modelagem, de corte, costura e outros, selecionando peças cortadas especificando o tipo e quantidade para confecção, controlando a produção de roupas confeccionadas.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso Específico ou
+• 1º grau + Curso Específico ou
 
-Experiência profissional de dois anos na área, a ser estabelecida em Edital de Concurso Público.
+• Experiência profissional de dois anos na área, a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -1555,23 +1447,23 @@ Experiência profissional de dois anos na área, a ser estabelecida em Edital de
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Auxiliar de Oficial de alfaiataria e costuraria
 
-Concurso Público
+• Concurso Público
 
 **OFICIAL DE MANUTENÇÃO E EDIFICAÇÕES:**
 
 **Atribuições Sumárias:**
 
-Instalar tubulações hidráulicas, realizar manutenção e reparos do sistema de irrigação e instalar louças sanitárias e acessórios; confeccionar e montar peças em madeiras e instalar esquadrias, divisórias e outros; efetuar serviço de pintura em geral em paredes, mobiliários e/ou equipamentos hospitalares; assentar tijolos, ladrilhos, telhas, vidros, gesso e outros, bem como fazer acabamentos de estruturas; instalar, consertar, substituir e testar circuitos elétricos, assim como fazer instalações elétricas de baixa e alta tensão; supervisionar o trabalho e as atividades dos auxiliares.
+• Instalar tubulações hidráulicas, realizar manutenção e reparos do sistema de irrigação e instalar louças sanitárias e acessórios; confeccionar e montar peças em madeiras e instalar esquadrias, divisórias e outros; efetuar serviço de pintura em geral em paredes, mobiliários e/ou equipamentos hospitalares; assentar tijolos, ladrilhos, telhas, vidros, gesso e outros, bem como fazer acabamentos de estruturas; instalar, consertar, substituir e testar circuitos elétricos, assim como fazer instalações elétricas de baixa e alta tensão; supervisionar o trabalho e as atividades dos auxiliares.
 
 **Pré-requisitos para ingresso:**
 
-1º grau completo;
+• 1º grau completo;
 
-Curso(s) na(s) área(s) ou experiência de dois anos na área, a ser estabelecida em Edital de Concurso Público.
+• Curso(s) na(s) área(s) ou experiência de dois anos na área, a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -1595,21 +1487,21 @@ Gesso.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo;
+• Promoção por Qualificação Profissional no Cargo;
 
-Concurso público
+• Concurso público
 
 **OFICIAL DE MANUTENÇÃO GERAL:**
 
 **Atribuições Sumárias:**
 
-Consertar, instalar e fazer manutenção de equipamentos, aparelhos elétricos e de refrigeração; executar serviços gerais de marcenaria e carpintaria assim como confeccionar e consertar mobiliário e outros artefatos de madeira; soldar peças de metal; executar serviços gerais de serralheria, soldagem, recorte e modelagem em materiais ferrosos e não-ferrosos, vidraria, e confeccionar mobiliário e estrutura metálica em geral; consertar e confeccionar estofaria em geral; executar serviços de manutenção de máquinas e equipamentos industriais; e supervisionar os trabalhos e as atividades dos auxiliares.
+• Consertar, instalar e fazer manutenção de equipamentos, aparelhos elétricos e de refrigeração; executar serviços gerais de marcenaria e carpintaria assim como confeccionar e consertar mobiliário e outros artefatos de madeira; soldar peças de metal; executar serviços gerais de serralheria, soldagem, recorte e modelagem em materiais ferrosos e não-ferrosos, vidraria, e confeccionar mobiliário e estrutura metálica em geral; consertar e confeccionar estofaria em geral; executar serviços de manutenção de máquinas e equipamentos industriais; e supervisionar os trabalhos e as atividades dos auxiliares.
 
 **Pré-requisitos para ingresso:**
 
-1º grau;
+• 1º grau;
 
-Curso(s) na(s) áreas ou experiência de dois anos na área, a ser estabelecida em Edital de Concurso Público.
+• Curso(s) na(s) áreas ou experiência de dois anos na área, a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1637,19 +1529,19 @@ Vidreiro
 
 **Forma de Provimento:**
 
-Concurso público
+• Concurso público
 
 **OFICIAL DE MANUTENÇÃO DE VEÍCULOS:**
 
 **Atribuições Sumárias:**
 
-Desmontar, montar, reparar e regular motores e componentes mecânicos de veículos; consertar instalações elétricas, alternadores e motores de partida de autos; executar serviços de lanternagem e pintura de autos; supervisionar as atividades dos auxiliares; e orientar os usuários na conservação e manutenção preventiva dos veículos.
+• Desmontar, montar, reparar e regular motores e componentes mecânicos de veículos; consertar instalações elétricas, alternadores e motores de partida de autos; executar serviços de lanternagem e pintura de autos; supervisionar as atividades dos auxiliares; e orientar os usuários na conservação e manutenção preventiva dos veículos.
 
 **Pré-requisitos para ingresso:**
 
-1º grau;
+• 1º grau;
 
-Curso(s) na(s) área(s) ou experiência de dois anos na área a ser estabelecida em Edital de Concurso Público.
+• Curso(s) na(s) área(s) ou experiência de dois anos na área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -1667,23 +1559,23 @@ Lanternagem de auto.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Auxiliar de oficial de manutenção de Veículos.
 
-Concurso Público
+• Concurso Público
 
 **OFICIAL DE SERVIÇOS GRÁFICOS:**
 
 **Atribuições Sumárias:**
 
-Operar máquinas impressoras, copiadoras, duplicadoras e outros equipamentos gráficos, abastecendo-os com o material necessário, regulando-os e colocando-os em funcionamento de acordo com o tipo dos mesmos; confeccionar chapas tipográficas, *off set*, refilar papel e outros.
+• Operar máquinas impressoras, copiadoras, duplicadoras e outros equipamentos gráficos, abastecendo-os com o material necessário, regulando-os e colocando-os em funcionamento de acordo com o tipo dos mesmos; confeccionar chapas tipográficas, *off set*, refilar papel e outros.
 
 **Pré-requisitos para ingresso:**
 
-1º grau + Curso Específico ou
+• 1º grau + Curso Específico ou
 
-Experiência profissional de dois anos na área a ser estabelecida em Edital de Concurso Público.
+• Experiência profissional de dois anos na área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -1693,23 +1585,23 @@ Experiência profissional de dois anos na área a ser estabelecida em Edital de 
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Auxiliar de Oficial de Serviços Gráficos
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE ENFERMAGEM:**
 
 **Atribuições Sumárias:**
 
-Prestar cuidados básicos de enfermagem, sob a coordenação e a supervisão do enfermeiro, nos diferentes níveis de complexidade das ações de saúde, participar de processos de educação em saúde e participar de atividades coletivas de saúde.
+• Prestar cuidados básicos de enfermagem, sob a coordenação e a supervisão do enfermeiro, nos diferentes níveis de complexidade das ações de saúde, participar de processos de educação em saúde e participar de atividades coletivas de saúde.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Registro no Conselho de Classe.
+• Registro no Conselho de Classe.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1719,19 +1611,19 @@ Registro no Conselho de Classe.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo.
+• Promoção por Qualificação Profissional no Cargo.
 
 **AUXILIAR DE ENFERMAGEM DO TRABALHO:**
 
 **Atribuições Sumárias:**
 
-Prestar atendimento de primeiros socorros; orientar no pré e pós atendimento de enfermagem nas consultas de rotinas, nos casos de acidentes em serviços, na reabilitação profissional e na prevenção de doenças ocupacionais; registrar os atendimentos de enfermagem executado; colaborar com o enfermeiro do trabalho nos levantamentos realizados pelo serviço de saúde ocupacional; prestar cuidados de enfermagem de acordo com o seu nível de complexidade e responsabilidade; e participar de programas de saúde ocupacional e de educação em saúde.
+• Prestar atendimento de primeiros socorros; orientar no pré e pós atendimento de enfermagem nas consultas de rotinas, nos casos de acidentes em serviços, na reabilitação profissional e na prevenção de doenças ocupacionais; registrar os atendimentos de enfermagem executado; colaborar com o enfermeiro do trabalho nos levantamentos realizados pelo serviço de saúde ocupacional; prestar cuidados de enfermagem de acordo com o seu nível de complexidade e responsabilidade; e participar de programas de saúde ocupacional e de educação em saúde.
 
 **Pré-requisito para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Registro no Conselho de Classe.
+• Registro no Conselho de Classe.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1741,19 +1633,19 @@ Registro no Conselho de Classe.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE FARMÁCIA:**
 
 **Atribuições Sumárias:**
 
-Realizar tarefas simples na área de farmácia, estocando e manipulando produtos já preparados, atendendo as diversas Unidades da Instituição e auxiliando o farmacêutico nos processos de controle de suprimentos.
+• Realizar tarefas simples na área de farmácia, estocando e manipulando produtos já preparados, atendendo as diversas Unidades da Instituição e auxiliando o farmacêutico nos processos de controle de suprimentos.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta) ou
+• 2º grau + Curso de Formação Específica (Habilitação Curta) ou
 
-Experiência mínima de dois anos em Farmácia Hospitalar.
+• Experiência mínima de dois anos em Farmácia Hospitalar.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1763,19 +1655,19 @@ Experiência mínima de dois anos em Farmácia Hospitalar.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **OPERADOR DE COMPUTADOR:**
 
 **Atribuições Sumárias:**
 
-Executar atividades relacionadas com a operação de equipamentos computacionais e seus correlatos, e oferecer suporte aos processos de informatização.
+• Executar atividades relacionadas com a operação de equipamentos computacionais e seus correlatos, e oferecer suporte aos processos de informatização.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1785,19 +1677,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO DE QUÍMICA:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de caráter técnico relativo à programação, processamento e controle da produção química e farmacêutica, realizando experiências, efetuando estudo, fazendo cálculos e elaborando programas, sob uma direção técnica superior.
+• Executar tarefas de caráter técnico relativo à programação, processamento e controle da produção química e farmacêutica, realizando experiências, efetuando estudo, fazendo cálculos e elaborando programas, sob uma direção técnica superior.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1807,21 +1699,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM PRÓTESE DENTÁRIA:**
 
 **Atribuições Sumárias:**
 
-Atuar na confecção laboratorial de aparelhos protéticos na área odontológica, utilizando-se de impressões e orientações advindas do cirurgião dentista, executando a parte mecânica dos trabalhos odontológicos; sendo responsável perante o serviço de fiscalização respectivo, pelo cumprimento das disposições legais que regem a matéria; sendo responsável pelo treinamento de auxiliares e serventes do laboratório de próteses odontológicas.
+• Atuar na confecção laboratorial de aparelhos protéticos na área odontológica, utilizando-se de impressões e orientações advindas do cirurgião dentista, executando a parte mecânica dos trabalhos odontológicos; sendo responsável perante o serviço de fiscalização respectivo, pelo cumprimento das disposições legais que regem a matéria; sendo responsável pelo treinamento de auxiliares e serventes do laboratório de próteses odontológicas.
 
 **Pré-requisitos para o ingresso**:
 
-2º grau e curso de formação específica (Habilitação Plena);
+• 2º grau e curso de formação específica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Concurso Público.
+• Experiência a ser estabelecida em Concurso Público.
 
 **Jornada Padrão**: 30h semanais
 
@@ -1835,13 +1727,13 @@ Experiência a ser estabelecida em Concurso Público.
 
 **Atribuições Sumárias:**
 
-Providenciar alimentação adequada para o paciente, sob orientação do nutricionista; verificando prescrição dietética quando delegada; acompanhando a distribuição das refeições aos pacientes; e auxiliando na supervisão de produção de refeições.
+• Providenciar alimentação adequada para o paciente, sob orientação do nutricionista; verificando prescrição dietética quando delegada; acompanhando a distribuição das refeições aos pacientes; e auxiliando na supervisão de produção de refeições.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1851,19 +1743,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO DE LABORATÓRIO EM ANÁLISE CLÍNICA:**
 
 **Atribuições Sumárias:**
 
-Executar trabalhos técnicos de laboratório relacionados a dosagens e análises bacteriológicas, bacterioscópicas e químicas, realizando ou orientando exames, testes de cultura de microorganismos, por meio de manipulação de aparelho de laboratório e por outros meios para possibilitar diagnósticos, tratamento ou prevenção de doenças.
+• Executar trabalhos técnicos de laboratório relacionados a dosagens e análises bacteriológicas, bacterioscópicas e químicas, realizando ou orientando exames, testes de cultura de microorganismos, por meio de manipulação de aparelho de laboratório e por outros meios para possibilitar diagnósticos, tratamento ou prevenção de doenças.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1873,25 +1765,25 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
-**Auxiliar de Laboratório.**
+\- **Auxiliar de Laboratório.**
 
-**Concurso Público**
+• **Concurso Público**
 
 **TÉCNICO EM HIGIENE DENTAL:**
 
 **Atribuições Sumárias:**
 
-Atuar sob a supervisão de um cirurgião-dentista colaborando em pesquisa, auxiliando-o em seu atendimento de consultório, desenvolvendo as atividades de odontologia sanitária, e compondo equipe de saúde em nível local, e desenvolver ações de educação em saúde.
+• Atuar sob a supervisão de um cirurgião-dentista colaborando em pesquisa, auxiliando-o em seu atendimento de consultório, desenvolvendo as atividades de odontologia sanitária, e compondo equipe de saúde em nível local, e desenvolver ações de educação em saúde.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1901,25 +1793,25 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Atendente de Consultório Dentário.
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO DE HEMATOLOGIA E HEMOTERAPIA:**
 
 **Atribuições Sumárias:**
 
-Fazer tiragem de doador, coletar, fracionar, estocar, distribuir e transferir o sangue e hemocomponentes; executar técnicas de análise, padronização, calibração e aferição de aparelhos e efetuar registros das atividades do processo; manusear equipamentos do processo de produção e controle de qualidade de hemoderivados, de acordo com as normas técnicas e de bio-segurança.
+• Fazer tiragem de doador, coletar, fracionar, estocar, distribuir e transferir o sangue e hemocomponentes; executar técnicas de análise, padronização, calibração e aferição de aparelhos e efetuar registros das atividades do processo; manusear equipamentos do processo de produção e controle de qualidade de hemoderivados, de acordo com as normas técnicas e de bio-segurança.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica ou de Técnico em Análise Clínica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica ou de Técnico em Análise Clínica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -1929,23 +1821,23 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por qualificação profissional no cargo de Auxiliar de Hematologia e Hemoterapia
+• Promoção por qualificação profissional no cargo de Auxiliar de Hematologia e Hemoterapia
 
-Concurso Público.
+• Concurso Público.
 
 **TÉCNICO EM ENFERMAGEM:**
 
 **Atribuições Sumárias:**
 
-Executar e supervisionar serviços de enfermagem, empregando processos de rotina e/ou específicos, para possibilitar a proteção e recuperação da saúde do paciente, em hospitais, ambulatórios e serviços similares; e participar de programas de educação em saúde e de ações em saúde coletiva.
+• Executar e supervisionar serviços de enfermagem, empregando processos de rotina e/ou específicos, para possibilitar a proteção e recuperação da saúde do paciente, em hospitais, ambulatórios e serviços similares; e participar de programas de educação em saúde e de ações em saúde coletiva.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1955,21 +1847,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por qualificação profissional no cargo de atendente em enfermagem e auxiliar de enfermagem.
+• Promoção por qualificação profissional no cargo de atendente em enfermagem e auxiliar de enfermagem.
 
-Concurso Público.
+• Concurso Público.
 
 **TÉCNICO EM ELETRÔNICA:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de caráter técnico relativo a projetos de manutenção e instalações de aparelhos, circuitos e outros equipamentos eletrônicos, orientando-se por plantas, esquemas e instruções, desmontar, montar, ajustar, regular, soldar e instalar sistema e componentes eletrônicos em geral; e efetuar leitura e interrupção de diagramas e esquemas eletrônicos.
+• Executar tarefas de caráter técnico relativo a projetos de manutenção e instalações de aparelhos, circuitos e outros equipamentos eletrônicos, orientando-se por plantas, esquemas e instruções, desmontar, montar, ajustar, regular, soldar e instalar sistema e componentes eletrônicos em geral; e efetuar leitura e interrupção de diagramas e esquemas eletrônicos.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -1979,21 +1871,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por qualificação profissional no cargo de oficial de manutenção geral
+• Promoção por qualificação profissional no cargo de oficial de manutenção geral
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM GASOTÉCNICA:**
 
 **Atribuições Sumárias:**
 
-Executar manutenção de equipamentos ou dispositivos relacionados a gases medicinais; desmontar, montar, recuperar, testar e aferir aparelhos de controle de pressão e liberação de gases e seus periféricos; controlar e monitorar toda a rede de distribuição no que se refere a vazamento e conservação; e orientar e supervisionar os usuários na conservação da rede, uso correto e prevenção de acidentes.
+• Executar manutenção de equipamentos ou dispositivos relacionados a gases medicinais; desmontar, montar, recuperar, testar e aferir aparelhos de controle de pressão e liberação de gases e seus periféricos; controlar e monitorar toda a rede de distribuição no que se refere a vazamento e conservação; e orientar e supervisionar os usuários na conservação da rede, uso correto e prevenção de acidentes.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2003,21 +1895,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por qualificação profissional no cargo de oficial de manutenção geral
+• Promoção por qualificação profissional no cargo de oficial de manutenção geral
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM MANUTENÇÃO DE APARELHOS ÓPTICOS:**
 
 **Atribuições Sumárias:**
 
-Executar manutenção de aparelhos e equipamentos ópticos em geral; desmontar, montar e aferir equipamentos ópticos, e efetivar leitura e interpretação de diagramas e esquemáticos ópticos.
+• Executar manutenção de aparelhos e equipamentos ópticos em geral; desmontar, montar e aferir equipamentos ópticos, e efetivar leitura e interpretação de diagramas e esquemáticos ópticos.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2027,19 +1919,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM MANUTENÇÃO DE EQUIPAMENTOS ODONTOLÓGICOS:**
 
 **Atribuições Sumárias:**
 
-Executar a manutenção preventiva e corretiva de equipamentos odontológicos em geral: desmontar, montar, instalar e testar equipamentos odontológicos; e instruir os usuários com relação a forma correta de operar e manter os equipamentos.
+• Executar a manutenção preventiva e corretiva de equipamentos odontológicos em geral: desmontar, montar, instalar e testar equipamentos odontológicos; e instruir os usuários com relação a forma correta de operar e manter os equipamentos.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2049,19 +1941,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM ÓRTESE E PRÓTESE ORTOPÉDICA:**
 
 **Atribuições Sumárias:**
 
-Confeccionar, montar desmontar e ajusta, utilizando-se de moldes, membros artificiais, armaduras e outros aparelhos ortopédicos, sob supervisão especializada
+• Confeccionar, montar desmontar e ajusta, utilizando-se de moldes, membros artificiais, armaduras e outros aparelhos ortopédicos, sob supervisão especializada
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2071,19 +1963,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM TELECOMUNICAÇÃO/TELEFONIA:**
 
 **Atribuições Sumárias:**
 
-Inspecionar, instalar, ampliar, remanejar e executar manutenção preventiva e/ou corretiva em equipamentos de telefonia e telecomunicações, e emitir pareceres técnicos. Elaborar relatórios, normas, instruções, rotinas e manuais inerentes às atividades.
+• Inspecionar, instalar, ampliar, remanejar e executar manutenção preventiva e/ou corretiva em equipamentos de telefonia e telecomunicações, e emitir pareceres técnicos. Elaborar relatórios, normas, instruções, rotinas e manuais inerentes às atividades.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2093,21 +1985,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por qualificação profissional no cargo de oficial de manutenção geral.
+• Promoção por qualificação profissional no cargo de oficial de manutenção geral.
 
-Concurso Público.
+• Concurso Público.
 
 **TORNEIRO MECÂNICO:**
 
 **Atribuições Sumárias:**
 
-Aparelho, regular e manejar um torno mecânico comercial e/ou de controle numérico, instalando as ferramentas apropriadas, atuando nos comandos de partidas, de parada, de rotação da peça e de avanço de ferramenta e utilizando instrumentos de medição e controle para desbastar, alisar, cortar, roscar ou executar outras operações de tratamento em peças de mental.
+• Aparelho, regular e manejar um torno mecânico comercial e/ou de controle numérico, instalando as ferramentas apropriadas, atuando nos comandos de partidas, de parada, de rotação da peça e de avanço de ferramenta e utilizando instrumentos de medição e controle para desbastar, alisar, cortar, roscar ou executar outras operações de tratamento em peças de mental.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Curta);
+• 2º grau + Curso de Formação Específica (Habilitação Curta);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2117,19 +2009,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **CITOTÉCNICO:**
 
 **Atribuições Sumárias:**
 
-Fazer leitura de lâminas de citopatologia dentro dos procedimentos técnicos, bem como arquivar as lâminas depois de lidas.
+• Fazer leitura de lâminas de citopatologia dentro dos procedimentos técnicos, bem como arquivar as lâminas depois de lidas.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2139,19 +2031,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **DESENHISTA DE ARTES GRÁFICAS:**
 
 **Atribuições Sumárias:**
 
-Executar a programação visual de trabalhos a serem impressos, copiados e fotografados, utilizando instrumentos, materiais de desenho, recursos eletrônicos e de computação gráfica, criar e produzir arte final de material informativo, educativo e de divulgação a ser impresso; desenhar tabelas, diagramas, esquemas, gráficos, pranchas para slides e painéis, obedecendo critérios e normas técnicas.
+• Executar a programação visual de trabalhos a serem impressos, copiados e fotografados, utilizando instrumentos, materiais de desenho, recursos eletrônicos e de computação gráfica, criar e produzir arte final de material informativo, educativo e de divulgação a ser impresso; desenhar tabelas, diagramas, esquemas, gráficos, pranchas para slides e painéis, obedecendo critérios e normas técnicas.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2161,21 +2053,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **DESENHISTA PROJETISTA:**
 
 **Atribuições Sumárias:**
 
-Elabora desenhos, modificação e detalhamento de projeto de Engenharia, Arquitetura Urbanismo e Paisagismo, assim como, desenhos topográficos e croquis, formulários gráficos, tabelas, organogramas e outros.
+• Elabora desenhos, modificação e detalhamento de projeto de Engenharia, Arquitetura Urbanismo e Paisagismo, assim como, desenhos topográficos e croquis, formulários gráficos, tabelas, organogramas e outros.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2185,17 +2077,17 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **INSPETOR SANITÁRIO:**
 
 **Atribuições Sumárias:**
 
-Desenvolver atividades de nível médio relacionadas à vigilância e à inspeção sanitária, realização de perícias técnicas, coletas de amostras para análise laboratorial; elaboração de relatório, de manual técnico e de roteiro técnico de inspeção; planejamento de ações de trabalhos de vigilância sanitária; participação de programas de saúde coletiva de educação em saúde; comparecimento e participações em reuniões de trabalho quando convocado.
+• Desenvolver atividades de nível médio relacionadas à vigilância e à inspeção sanitária, realização de perícias técnicas, coletas de amostras para análise laboratorial; elaboração de relatório, de manual técnico e de roteiro técnico de inspeção; planejamento de ações de trabalhos de vigilância sanitária; participação de programas de saúde coletiva de educação em saúde; comparecimento e participações em reuniões de trabalho quando convocado.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena) a ser estabelecida em Edital de Concurso Público.
+• 2º grau + Curso de Formação Específica (Habilitação Plena) a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2205,19 +2097,19 @@ Desenvolver atividades de nível médio relacionadas à vigilância e à inspeç
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **MESTRE DE OBRA:**
 
 **Atribuições Sumárias:**
 
-Coordenar a execução de serviços e/ou obras de manutenção preventiva/corretiva, fiscalizar o trabalho executado, fazer a distribuição e controle o trabalho executado, fazer a distribuição e controle de pessoal, material e instrumentos; acompanhar todo o processo de execução da obra, fazendo a marcação das etapas e controlando o conjunto das atividades dos profissionais envolvidos e obedecendo normas de segurança.
+• Coordenar a execução de serviços e/ou obras de manutenção preventiva/corretiva, fiscalizar o trabalho executado, fazer a distribuição e controle o trabalho executado, fazer a distribuição e controle de pessoal, material e instrumentos; acompanhar todo o processo de execução da obra, fazendo a marcação das etapas e controlando o conjunto das atividades dos profissionais envolvidos e obedecendo normas de segurança.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + curso na área de obras;
+• 2º grau + curso na área de obras;
 
-Experiência mínima de cinco anos.
+• Experiência mínima de cinco anos.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2227,23 +2119,23 @@ Experiência mínima de cinco anos.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Oficial de Manutenção e Edificações
 
-Concurso Público
+• Concurso Público
 
 **PROGRAMADOR:**
 
 **Atribuições Sumárias:**
 
-Executar as atividades relacionadas com a programação, análise e crítica de programas de computação eletrônica de dados; e oferecer suporte aos processos de informatização e participar de processos de treinamento de pessoal na área.
+• Executar as atividades relacionadas com a programação, análise e crítica de programas de computação eletrônica de dados; e oferecer suporte aos processos de informatização e participar de processos de treinamento de pessoal na área.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2253,7 +2145,7 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de:
+• Promoção por Qualificação Profissional no Cargo de:
 
 \- Operador de Computador
 
@@ -2263,15 +2155,15 @@ Promoção por Qualificação Profissional no Cargo de:
 
 **Atribuições Sumárias:**
 
-Planejar, coordenar, avaliar e supervisionar as atividade da Escola Técnica de Saúde /Coordenação de RH; preparar documentos relativos à vida escolar do aluno/servidor; manter arquivo ativo e passivo, ficha de registro e prontuários dos alunos/servidor; providenciar o registro dos Certificados e Diplomas expedidos pela Escola/Coordenação, prestar informações.
+• Planejar, coordenar, avaliar e supervisionar as atividade da Escola Técnica de Saúde /Coordenação de RH; preparar documentos relativos à vida escolar do aluno/servidor; manter arquivo ativo e passivo, ficha de registro e prontuários dos alunos/servidor; providenciar o registro dos Certificados e Diplomas expedidos pela Escola/Coordenação, prestar informações.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro junto ao Órgão competente da Secretaria de Educação;
+• Registro junto ao Órgão competente da Secretaria de Educação;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2281,21 +2173,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM SEGURANÇA DO TRABALHO:**
 
 **Atribuições Sumárias:**
 
-Orientar e coordenar o sistema de segurança do trabalho, investigando risco e causas de acidentes e analisando esquemas de prevenção, para garantir a integridade do pessoal e dos bens da Instituição; participar de programas afetos à saúde ocupacional e de educação continuada.
+• Orientar e coordenar o sistema de segurança do trabalho, investigando risco e causas de acidentes e analisando esquemas de prevenção, para garantir a integridade do pessoal e dos bens da Instituição; participar de programas afetos à saúde ocupacional e de educação continuada.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no Ministério do Trabalho;
+• Registro no Ministério do Trabalho;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2307,21 +2199,21 @@ Ensino
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO DE RADIOLOGIA:**
 
 **Atribuições Sumárias:**
 
-Operar aparelho de Raio X na realização dos diversos tipos de exames; manuseando soluções químicas e substâncias radioativas; revelar filmes e zelar pela conservação dos equipamentos radiográficos e auxiliar na assistência ao paciente.
+• Operar aparelho de Raio X na realização dos diversos tipos de exames; manuseando soluções químicas e substâncias radioativas; revelar filmes e zelar pela conservação dos equipamentos radiográficos e auxiliar na assistência ao paciente.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Possuir Registro no Conselho de Classe;
+• Possuir Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2331,23 +2223,23 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por qualificação profissional no cargo de auxiliar de radiologia
+• Promoção por qualificação profissional no cargo de auxiliar de radiologia
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM EDIFICAÇÕES:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de caráter técnico relativas à execução de projetos de obras civis, como construção e modificação de prédios, construção de galerias de dutos e outros tipos, pesquisando dados em campo. Efetuando estudos de traçados, cooperando na elaboração de plantas arquitetônicas. Fazendo levantamento taquiométrico e planialtrimétrico e elaboração especificações pertinentes, para colaborar na construção, reparo e conservação das obras mencionadas.
+• Executar tarefas de caráter técnico relativas à execução de projetos de obras civis, como construção e modificação de prédios, construção de galerias de dutos e outros tipos, pesquisando dados em campo. Efetuando estudos de traçados, cooperando na elaboração de plantas arquitetônicas. Fazendo levantamento taquiométrico e planialtrimétrico e elaboração especificações pertinentes, para colaborar na construção, reparo e conservação das obras mencionadas.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2357,21 +2249,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM CONTABILIDADE:**
 
 **Atribuições Sumárias:**
 
-Efetuar orçamento das despesas de custeio de pessoal, obrigações patrimoniais, material de consumo e outros serviços e encargos; emitir mensalmente balanços orçamentário e executar alterações no orçamento, nos casos previstos, conferir e registrar em fichas contábeis todas as despesas da Rede Hospitalar, e cumprir as rotinas contábeis adotadas no setor público.
+• Efetuar orçamento das despesas de custeio de pessoal, obrigações patrimoniais, material de consumo e outros serviços e encargos; emitir mensalmente balanços orçamentário e executar alterações no orçamento, nos casos previstos, conferir e registrar em fichas contábeis todas as despesas da Rede Hospitalar, e cumprir as rotinas contábeis adotadas no setor público.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2381,19 +2273,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO DE ANATOMIA PATOLÓGICA:**
 
 **Atribuições Sumárias:**
 
-Executar sob supervisão, exames de certa complexidade, de peças do organismo humano alteradas por processos patológicos; manipular peças orgânicas, reagentes químicos, fixadores, corantes e operar equipamentos específicos; conservando as peças e lâminas, mantendo registro dos laudos para consultas.
+• Executar sob supervisão, exames de certa complexidade, de peças do organismo humano alteradas por processos patológicos; manipular peças orgânicas, reagentes químicos, fixadores, corantes e operar equipamentos específicos; conservando as peças e lâminas, mantendo registro dos laudos para consultas.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica ou de Patologia Clínica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica ou de Patologia Clínica (Habilitação Plena);
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2403,25 +2295,25 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Promoção por Qualificação Profissional no Cargo de :
+• Promoção por Qualificação Profissional no Cargo de :
 
 Auxiliar de Laboratório de Anatomia Patológica
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM EDUCAÇÃO**
 
 **Atribuições Sumárias:**
 
-Atividade a nível de planejamento, coordenação, supervisão, controle e avaliação da execução de atividades referentes à vigilância da saúde pública; elaborar e executar projetos de controle das doenças imunopreveníveis à nível de educação em saúde junto a comunidade e oferecendo suporte metodológico e operacional para as demais equipes de saúde.
+• Atividade a nível de planejamento, coordenação, supervisão, controle e avaliação da execução de atividades referentes à vigilância da saúde pública; elaborar e executar projetos de controle das doenças imunopreveníveis à nível de educação em saúde junto a comunidade e oferecendo suporte metodológico e operacional para as demais equipes de saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação de nível superior na área pedagogia;
+• Graduação de nível superior na área pedagogia;
 
-Especialização em saúde pública;
+• Especialização em saúde pública;
 
-Experiência a ser estabelecida em edital de concurso público.
+• Experiência a ser estabelecida em edital de concurso público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2435,21 +2327,21 @@ Vigilância em Saúde
 
 **Forma de Provimento:**
 
-Concurso público
+• Concurso público
 
 **TÉCNICO EM AGRICULTURA:**
 
 **Atribuições Sumárias:**
 
-Executar tarefas de caráter técnico relativas à programação, assistência técnica e controle dos trabalhos agrícolas, na tarefa de preparação do solo, plantio e beneficiamento de espécie vegetais, combate a parasitas e outras; participar de programas de educação em saúde e de capacitação profissional.
+• Executar tarefas de caráter técnico relativas à programação, assistência técnica e controle dos trabalhos agrícolas, na tarefa de preparação do solo, plantio e beneficiamento de espécie vegetais, combate a parasitas e outras; participar de programas de educação em saúde e de capacitação profissional.
 
 **Pré-requisitos para ingresso:**
 
-2º grau + Curso de Formação Específica (Habilitação Plena);
+• 2º grau + Curso de Formação Específica (Habilitação Plena);
 
-Registro no conselho de Classe.
+• Registro no conselho de Classe.
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -2459,21 +2351,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **BIBLIOTECÁRIO:**
 
 **Atribuições Sumárias:**
 
-Planejar, organizar, coordenar e controlar todo o trabalho na biblioteca, manter intercâmbio com instituições da área, oferecer suporte ao usuário; supervisionar as atividades pertinentes à área; coordenar os processos de informatização da área; oferecer suporte as atividades de ensino, pesquisa e desenvolvimento tecnológico no âmbito da Instituição.
+• Planejar, organizar, coordenar e controlar todo o trabalho na biblioteca, manter intercâmbio com instituições da área, oferecer suporte ao usuário; supervisionar as atividades pertinentes à área; coordenar os processos de informatização da área; oferecer suporte as atividades de ensino, pesquisa e desenvolvimento tecnológico no âmbito da Instituição.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Biblioteconomia;
+• Graduação em Biblioteconomia;
 
-Registro no conselho de Classe;
+• Registro no conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2485,21 +2377,21 @@ Pesquisa
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **CONTADOR:**
 
 **Atribuições Sumárias:**
 
-Planejar, supervisionar, orientar e executar os trabalhos inerentes à contabilidade, de acordo com as exigências legais e administrativas, para apurar os elementos necessários à elaboração orçamentária e ao controle da situação patrimonial e financeira da Instituição, e desenvolver atividades de ensino.
+• Planejar, supervisionar, orientar e executar os trabalhos inerentes à contabilidade, de acordo com as exigências legais e administrativas, para apurar os elementos necessários à elaboração orçamentária e ao controle da situação patrimonial e financeira da Instituição, e desenvolver atividades de ensino.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Ciências Contábeis;
+• Graduação em Ciências Contábeis;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2509,19 +2401,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **DESENHISTA INDUSTRIAL:**
 
 **Atribuições Sumárias:**
 
-Criar e projetar a forma, a constituição e o processo de fabricação de produtos industriais relacionados a área médica e afins, elaborar desenhos técnicos específicos; e executar pesquisa de material e levantamento de custos; desenvolver atividades de ensino e pesquisa.
+• Criar e projetar a forma, a constituição e o processo de fabricação de produtos industriais relacionados a área médica e afins, elaborar desenhos técnicos específicos; e executar pesquisa de material e levantamento de custos; desenvolver atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Desenho Industrial;
+• Graduação em Desenho Industrial;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30h semanais**
 
@@ -2531,21 +2423,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ECONOMISTA:**
 
 **Atribuições Sumárias:**
 
-Realizar planejamento, estudo, análise e previsão de natureza econômica, financeira e administrativa, aplicando os princípios e teorias da economia a fim de formular soluções e diretrizes para os problemas econômicos da Instituição; desenvolver atividades de ensino e pesquisa.
+• Realizar planejamento, estudo, análise e previsão de natureza econômica, financeira e administrativa, aplicando os princípios e teorias da economia a fim de formular soluções e diretrizes para os problemas econômicos da Instituição; desenvolver atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Economia;
+• Graduação em Economia;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão: 30 h semanais**
 
@@ -2555,19 +2447,19 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **EDUCADOR EM SAÚDE:**
 
 **Atribuições Sumárias:**
 
-Planejar, executar e avaliar projetos de saúde pública, atuando técnica e administrativamente nos serviços de saúde, para assegurar a promoção e proteção da saúde da comunidade; desenvolver atividades de ensino e pesquisa; desenvolver processo de educação em saúde a comunidade e de suporte metodológico e operacional para as equipes de saúde e participar de atividades de vigilância em saúde.
+• Planejar, executar e avaliar projetos de saúde pública, atuando técnica e administrativamente nos serviços de saúde, para assegurar a promoção e proteção da saúde da comunidade; desenvolver atividades de ensino e pesquisa; desenvolver processo de educação em saúde a comunidade e de suporte metodológico e operacional para as equipes de saúde e participar de atividades de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação na Área de Saúde + Especialização em Educação para Saúde;
+• Graduação na Área de Saúde + Especialização em Educação para Saúde;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2581,21 +2473,21 @@ Vigilância em Saúde.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ENFERMEIRO:**
 
 **Atribuições Sumárias:**
 
-Administrar, planejar, coordenar, executar, supervisionar e avaliar atividades e ações de enfermagem no âmbito da assistência, pesquisa e docência, nos diferentes níveis de complexidade das ações de saúde; e participar de processos educativos, de formação e de ações coletivas e de vigilância em saúde.
+• Administrar, planejar, coordenar, executar, supervisionar e avaliar atividades e ações de enfermagem no âmbito da assistência, pesquisa e docência, nos diferentes níveis de complexidade das ações de saúde; e participar de processos educativos, de formação e de ações coletivas e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Enfermagem;
+• Graduação em Enfermagem;
 
-Registro do Conselho de Classe;
+• Registro do Conselho de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2621,21 +2513,21 @@ Médico Cirúrgico.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ENFERMEIRO DO TRABALHO:**
 
 **Atribuições Sumárias:**
 
-Planejar, organizar, coordenar, supervisionar, executar e avaliar os serviços da assistência de enfermagem do trabalho aos servidores; participar no planejamento, execução e avaliação dos programas de prevenção de acidentes em serviço, de doenças ocupacionais e não ocupacionais, do estudo das causas de absenteísmo, de estudos epidemiológicos, de programas de imunização de interesse ocupacional e do Programa de reabilitação profissional; organizar, administrar e controlar o Setor de Enfermagem do Trabalho e de suas atividades técnicas e auxiliares; treinar e reciclar pessoal de enfermagem do trabalho; e realizar consulta de enfermagem e prescrever a assistência de Enfermagem do Trabalho e participar de atividades de ensino e pesquisa.
+• Planejar, organizar, coordenar, supervisionar, executar e avaliar os serviços da assistência de enfermagem do trabalho aos servidores; participar no planejamento, execução e avaliação dos programas de prevenção de acidentes em serviço, de doenças ocupacionais e não ocupacionais, do estudo das causas de absenteísmo, de estudos epidemiológicos, de programas de imunização de interesse ocupacional e do Programa de reabilitação profissional; organizar, administrar e controlar o Setor de Enfermagem do Trabalho e de suas atividades técnicas e auxiliares; treinar e reciclar pessoal de enfermagem do trabalho; e realizar consulta de enfermagem e prescrever a assistência de Enfermagem do Trabalho e participar de atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Enfermagem e Curso de Formação em Enfermeiro do Trabalho;
+• Graduação em Enfermagem e Curso de Formação em Enfermeiro do Trabalho;
 
-Registro no Conselho Regional de Classe e no Ministério do Trabalho;
+• Registro no Conselho Regional de Classe e no Ministério do Trabalho;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2647,21 +2539,21 @@ Assistencial
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ENGENHEIRO:**
 
 **Atribuições Sumárias:**
 
-Elaborar, analisar, assessorar, supervisionar, acompanhar e fiscalizar projetos e processos nas áreas de: construção civil, eletricidade, eletrônica, mecânica, química, alimentos, vigilância sanitária e agronomia; desenvolver atividades de ensino e pesquisa.
+• Elaborar, analisar, assessorar, supervisionar, acompanhar e fiscalizar projetos e processos nas áreas de: construção civil, eletricidade, eletrônica, mecânica, química, alimentos, vigilância sanitária e agronomia; desenvolver atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Engenharia na área específica a ser estabelecida em Edital do Concurso Público;
+• Graduação em Engenharia na área específica a ser estabelecida em Edital do Concurso Público;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2691,21 +2583,21 @@ Eletrônica.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ENGENHEIRO DE SEGURANÇA DO TRABALHO:**
 
 **Atribuições Sumárias:**
 
-Elaborar e executar projetos de normas e sistemas para programas de segurança do trabalho, desenvolvimento estudos e estabelecendo métodos e técnicas para prevenir acidentes do trabalho e doenças ocupacionais; inspecionar os diversos setores da Instituição identificando riscos e ações preventivas; participar de processos educativos, de estudos técnicos e da elaboração de material informativo; emitir laudo e parecer e participar das comissões e programas específicos e de atividades de vigilância em saúde.
+• Elaborar e executar projetos de normas e sistemas para programas de segurança do trabalho, desenvolvimento estudos e estabelecendo métodos e técnicas para prevenir acidentes do trabalho e doenças ocupacionais; inspecionar os diversos setores da Instituição identificando riscos e ações preventivas; participar de processos educativos, de estudos técnicos e da elaboração de material informativo; emitir laudo e parecer e participar das comissões e programas específicos e de atividades de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Engenharia com Especialização em Engenharia e Segurança do Trabalho;
+• Graduação em Engenharia com Especialização em Engenharia e Segurança do Trabalho;
 
-Registro no Conselho de Classe e no Ministério do Trabalho;
+• Registro no Conselho de Classe e no Ministério do Trabalho;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2719,21 +2611,21 @@ Fiscalização.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **ESTATÍSTICO:**
 
 **Atribuições Sumárias:**
 
-Planejar, realizar e assessorar levantamentos estatísticos; aplicar técnicas estatísticas para avaliar, organizar, analisar e interpretar dados numéricos obtidos em levantamentos especiais ou por meio de outras fontes, e desenvolver atividades de ensino e pesquisa.
+• Planejar, realizar e assessorar levantamentos estatísticos; aplicar técnicas estatísticas para avaliar, organizar, analisar e interpretar dados numéricos obtidos em levantamentos especiais ou por meio de outras fontes, e desenvolver atividades de ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Estatística;
+• Graduação em Estatística;
 
-Registro no conselho de Classe;
+• Registro no conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2745,21 +2637,21 @@ Ensino e Pesquisa
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **FARMACÊUTICO:**
 
 **Atribuições Sumárias:**
 
-Desenvolver atividades na área dos medicamentos e correlatos (desde a pesquisa, passando pelo processo de aquisição, manipulação, armazenagem, controle de qualidade e distribuição); atuar na área de análise clínica, análise toxicológica, dos domissaneantes (produção, controle de qualidade e distribuição) e na saúde pública; supervisionar as atividades desenvolvidas nas áreas de atuação, inclusive o pessoal Auxiliar e Técnico; e participar de atividades de ensino, pesquisa e fabricação de produtos químicos e farmacêuticos e de atividades de vigilância em saúde.
+• Desenvolver atividades na área dos medicamentos e correlatos (desde a pesquisa, passando pelo processo de aquisição, manipulação, armazenagem, controle de qualidade e distribuição); atuar na área de análise clínica, análise toxicológica, dos domissaneantes (produção, controle de qualidade e distribuição) e na saúde pública; supervisionar as atividades desenvolvidas nas áreas de atuação, inclusive o pessoal Auxiliar e Técnico; e participar de atividades de ensino, pesquisa e fabricação de produtos químicos e farmacêuticos e de atividades de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Farmácia;
+• Graduação em Farmácia;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais ou 20h semanais, desde que beneficiados com legislação específica, que disponha acerca da jornada de trabalho ou por decisão judicial com trânsito em julgado.
 
@@ -2775,23 +2667,23 @@ Saúde Pública.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **FÍSICO:**
 
 **Atribuições Sumárias:**
 
-Elaborar, executar e supervisionar projetos de estudo, pesquisa e atividades de ensino; assessorar em atividades da área de física relacionados a medicina nos campos de mecânica, térmica, ótica, eletricidade, magnetismo, eletrônica e física nuclear, elaborar planos terapêuticos em radioterapia, proteção radiológica, calibração de equipamentos e levantamento radiométrico; e supervisionar o controle do material radioativo e participar de atividades de vigilância em saúde.
+• Elaborar, executar e supervisionar projetos de estudo, pesquisa e atividades de ensino; assessorar em atividades da área de física relacionados a medicina nos campos de mecânica, térmica, ótica, eletricidade, magnetismo, eletrônica e física nuclear, elaborar planos terapêuticos em radioterapia, proteção radiológica, calibração de equipamentos e levantamento radiométrico; e supervisionar o controle do material radioativo e participar de atividades de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Física;
+• Graduação em Física;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Registro no Conselho Nacional de energia Nuclear (CNEN);
+• Registro no Conselho Nacional de energia Nuclear (CNEN);
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 24h semanais
 
@@ -2807,57 +2699,57 @@ Vigilância em Saúde.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **FISIOTERAPEUTA:**
 
 Atribuições Sumárias:
 
-Colher, observar e interpretar dados para a construção de um diagnóstico dos distúrbios da cinesia funcional;
+• Colher, observar e interpretar dados para a construção de um diagnóstico dos distúrbios da cinesia funcional;
 
-identificar os distúrbios cinético-funcionais prevalentes;
+• identificar os distúrbios cinético-funcionais prevalentes;
 
-solicitar, executar, analisar e interpretar metodologicamente os devidos exames complementares no diagnóstico e controle evolutivo clínico da demanda cinética – funcional;
+• solicitar, executar, analisar e interpretar metodologicamente os devidos exames complementares no diagnóstico e controle evolutivo clínico da demanda cinética – funcional;
 
-estabelecer níveis de disfunções e prognósticos fisioterapêuticos;
+• estabelecer níveis de disfunções e prognósticos fisioterapêuticos;
 
-elaborar a programação progressiva dos objetivos fisioterapêuticos;
+• elaborar a programação progressiva dos objetivos fisioterapêuticos;
 
-eleger e aplicar os recursos e técnicas mais adequadas, com base no conhecimento das reações colaterais adversas previsíveis, inerentes à plena intervenção fisioterapêutica;
+• eleger e aplicar os recursos e técnicas mais adequadas, com base no conhecimento das reações colaterais adversas previsíveis, inerentes à plena intervenção fisioterapêutica;
 
-decidir pela alta fisioterapêutica provisória ou definitiva;
+• decidir pela alta fisioterapêutica provisória ou definitiva;
 
-planejar, supervisionar e orientar intervenções fisioterapêuticas preventivas, mantenedoras e de reabilitação, ou de atenção primeira, segunda e terceira de saúde;
+• planejar, supervisionar e orientar intervenções fisioterapêuticas preventivas, mantenedoras e de reabilitação, ou de atenção primeira, segunda e terceira de saúde;
 
-encaminhar com bases clínicas científicas, os pacientes/clientes para intervenções profissionais de competência especifica;
+• encaminhar com bases clínicas científicas, os pacientes/clientes para intervenções profissionais de competência especifica;
 
-prestar consultorias;
+• prestar consultorias;
 
-emitir laudos pareceres e atestados;
+• emitir laudos pareceres e atestados;
 
-administrar serviços públicos ou privados na área de saúde;
+• administrar serviços públicos ou privados na área de saúde;
 
-participar de projetos e programas oficiais de saúde voltados à educação e à prevenção de demandas de saúde funcional na comunidade;
+• participar de projetos e programas oficiais de saúde voltados à educação e à prevenção de demandas de saúde funcional na comunidade;
 
-ministrar aulas, conferências e palestras no campo da Fisioterapia e da saúde em geral;
+• ministrar aulas, conferências e palestras no campo da Fisioterapia e da saúde em geral;
 
-desenvolver e executar projetos de pesquisas científicas em saúde;
+• desenvolver e executar projetos de pesquisas científicas em saúde;
 
-identificar, quantificar e qualificar as intercorrências decorrentes de princípios químicos, físicos e mecânicos que possam interferir positiva ou negativamente na saúde;
+• identificar, quantificar e qualificar as intercorrências decorrentes de princípios químicos, físicos e mecânicos que possam interferir positiva ou negativamente na saúde;
 
-identificar e sanear intercorrências na qualidade e segurança da saúde;
+• identificar e sanear intercorrências na qualidade e segurança da saúde;
 
-atuar multiprofissionalmente ou interprofissionalmente, com extrema produtividade na promoção de saúde baseado na convicção científica de cidadania e ética; e
+• atuar multiprofissionalmente ou interprofissionalmente, com extrema produtividade na promoção de saúde baseado na convicção científica de cidadania e ética; e
 
-acompanhar e incorporar inovações tecnológicas (informática, biotecnologia e novas metodologias) no exercício da profissão.
+• acompanhar e incorporar inovações tecnológicas (informática, biotecnologia e novas metodologias) no exercício da profissão.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Fisioterapia;
+• Graduação em Fisioterapia;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais ou 20h, desde que beneficiados com legislação específica, que disponha acerca de jornada de trabalho ou por decisão judicial por trânsito julgado.
 
@@ -2867,21 +2759,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público.
+• Concurso Público.
 
 **FONOAUDIÓLOGO:**
 
 **Atribuições Sumárias:**
 
-identificar problemas ou deficiências ligadas à comunicação oral, empregando técnicas próprias de avaliação e fazendo o treinamento fonético, auditivo, dicção, empostação da voz e outros, para possibilitar o aperfeiçoamento e/ou reabilitação da fala; e participar de processo educativos de atividades de ensino, pesquisa e de vigilância em saúde.
+• identificar problemas ou deficiências ligadas à comunicação oral, empregando técnicas próprias de avaliação e fazendo o treinamento fonético, auditivo, dicção, empostação da voz e outros, para possibilitar o aperfeiçoamento e/ou reabilitação da fala; e participar de processo educativos de atividades de ensino, pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Fonoaudiologia;
+• Graduação em Fonoaudiologia;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2893,19 +2785,19 @@ Ensino e Pesquisa
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **INSPETOR DE SAÚDE:**
 
 **Atribuições Sumárias:**
 
-Atividades de nível superior relacionadas ao planejamento, coordenação, supervisão, controle e avaliação da execução de atividades referentes à vigilância sanitária, participação na elaboração de políticas e diretrizes das ações de saneamento básico, realização de estudos e pesquisas que visem à padronização, desenvolvimento e aperfeiçoamento das ações de vigilância sanitária, fiscalização e inspeção de estabelecimentos prestadores de serviços diversos de saúde, industriais e comerciais, assessoramento em atividades específicas de vigilância sanitária, plantão fiscal na sede da repartição, atendimento de reclamação da comunidade, participar de programas de saúde coletiva e de educação em saúde, comparecimento e participação em reuniões de trabalho, quando convocado.
+• Atividades de nível superior relacionadas ao planejamento, coordenação, supervisão, controle e avaliação da execução de atividades referentes à vigilância sanitária, participação na elaboração de políticas e diretrizes das ações de saneamento básico, realização de estudos e pesquisas que visem à padronização, desenvolvimento e aperfeiçoamento das ações de vigilância sanitária, fiscalização e inspeção de estabelecimentos prestadores de serviços diversos de saúde, industriais e comerciais, assessoramento em atividades específicas de vigilância sanitária, plantão fiscal na sede da repartição, atendimento de reclamação da comunidade, participar de programas de saúde coletiva e de educação em saúde, comparecimento e participação em reuniões de trabalho, quando convocado.
 
 **Pré-requisitos para ingresso:**
 
-Curso superior (áreas e proporções a serem definidas em Edital de Concursos Público).
+• Curso superior (áreas e proporções a serem definidas em Edital de Concursos Público).
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30 h semanais
 
@@ -2915,21 +2807,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **MÉDICO VETERINÁRIO:**
 
 **Atribuições Sumárias:**
 
-Planejar, organizar, supervisionar e executar programas de defesa sanitária realizando estudos e pesquisas, aplicando conhecimentos e métodos para assegurar a saúde da comunidade; executar ações de controle de zoonoses e de vigilância em saúde; desenvolver atividades de educação em saúde, ensino e pesquisa.
+• Planejar, organizar, supervisionar e executar programas de defesa sanitária realizando estudos e pesquisas, aplicando conhecimentos e métodos para assegurar a saúde da comunidade; executar ações de controle de zoonoses e de vigilância em saúde; desenvolver atividades de educação em saúde, ensino e pesquisa.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Medicina Veterinária;
+• Graduação em Medicina Veterinária;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2943,21 +2835,21 @@ Ensino e pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **PSICÓLOGO:**
 
 **Atribuições Sumárias:**
 
-Atuar no âmbito da saúde em nível primário, secundário e terciário procedendo ao estudo e à análise dos processos intra e interpessoais e nos mecanismos do comportamento humano, elaborando e ampliando técnicos psicológicos e psicoterápicas e outros métodos de verificação para possibilitar a orientação, seleção e treinamento no campo profissional, no diagnóstico e na identificação e interferência nos fatores determinantes na ação do indivíduo em sua história pessoal, familiar, educacional e social; desenvolver atividades de pesquisa, ensino e aprendizagem; participar de equipes multiprofissionais visando a interação comunidade-instituição, assim como na perspectiva da interdisciplinaridade onde se dêem as relações de trabalho na Instituição.
+• Atuar no âmbito da saúde em nível primário, secundário e terciário procedendo ao estudo e à análise dos processos intra e interpessoais e nos mecanismos do comportamento humano, elaborando e ampliando técnicos psicológicos e psicoterápicas e outros métodos de verificação para possibilitar a orientação, seleção e treinamento no campo profissional, no diagnóstico e na identificação e interferência nos fatores determinantes na ação do indivíduo em sua história pessoal, familiar, educacional e social; desenvolver atividades de pesquisa, ensino e aprendizagem; participar de equipes multiprofissionais visando a interação comunidade-instituição, assim como na perspectiva da interdisciplinaridade onde se dêem as relações de trabalho na Instituição.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Psicologia;
+• Graduação em Psicologia;
 
-Registro no conselho de Classe;
+• Registro no conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2973,15 +2865,15 @@ Ensino e Pesquisa.
 
 **Atribuições Sumárias:**
 
-Realizar pesquisas no campo da química analítica e industrial, efetuado estudos, experiências e análise química de substâncias diversas para testar, elaborar, controlar e aperfeiçoar materiais e produtos ou desenvolver processos industriais, metodologia, técnicas e instrumentos analíticos; desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
+• Realizar pesquisas no campo da química analítica e industrial, efetuado estudos, experiências e análise química de substâncias diversas para testar, elaborar, controlar e aperfeiçoar materiais e produtos ou desenvolver processos industriais, metodologia, técnicas e instrumentos analíticos; desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Química Industrial ou Análise Laboratorial;
+• Graduação em Química Industrial ou Análise Laboratorial;
 
-Registro no conselho Regional de Classe;
+• Registro no conselho Regional de Classe;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -2995,21 +2887,21 @@ Ensino e Pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **NUTRICIONISTA:**
 
 **Atribuições Sumárias:**
 
-Planejar, organizar, controlar, supervisionar, executar e avaliar os serviços de alimentação e nutrição; elaborar e/ou participar de estudos dietéticos; planejar, executar e avaliar políticas, programas e cursos relacionados com alimentação e nutrição; prestar assistência dietoterápica hospitalar e ambulatorial; desenvolver de atividades de ensino e pesquisa; supervisionar a equipe de trabalho e participar de programas de educação em saúde e de vigilância em saúde.
+• Planejar, organizar, controlar, supervisionar, executar e avaliar os serviços de alimentação e nutrição; elaborar e/ou participar de estudos dietéticos; planejar, executar e avaliar políticas, programas e cursos relacionados com alimentação e nutrição; prestar assistência dietoterápica hospitalar e ambulatorial; desenvolver de atividades de ensino e pesquisa; supervisionar a equipe de trabalho e participar de programas de educação em saúde e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Nutrição;
+• Graduação em Nutrição;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -3021,21 +2913,21 @@ Ensino e Pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TERAPEUTA OCUPACIONAL:**
 
 **Atribuições Sumárias:**
 
-Executar métodos e técnicos terapêuticos e recreacionais com a finalidade de restaurar, desenvolver e conservar a capacidade mental e física do paciente; participar de programas e projetos de habilitação, capacitação e reabilitação e educação em saúde; desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
+• Executar métodos e técnicos terapêuticos e recreacionais com a finalidade de restaurar, desenvolver e conservar a capacidade mental e física do paciente; participar de programas e projetos de habilitação, capacitação e reabilitação e educação em saúde; desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Terapia Ocupacional;
+• Graduação em Terapia Ocupacional;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais ou 20h, desde que beneficiados com legislação específica que disponha acerca de jornada de trabalho ou por decisão judicial com trânsito julgado.
 
@@ -3045,21 +2937,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **TÉCNICO EM COMUNICAÇÃO SOCIAL:**
 
 **Atribuições Sumárias:**
 
-Planejar e elaborar programas de informação e comunicação a serem divulgados, expondo, analisando e divulgando os acontecimentos de interesse da Instituição; assessorar os dirigentes em eventos e cerimônias; prestar serviços de utilidade pública no âmbito da SES; elaborar textos e material de apoio e de divulgação.
+• Planejar e elaborar programas de informação e comunicação a serem divulgados, expondo, analisando e divulgando os acontecimentos de interesse da Instituição; assessorar os dirigentes em eventos e cerimônias; prestar serviços de utilidade pública no âmbito da SES; elaborar textos e material de apoio e de divulgação.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Comunicação;
+• Graduação em Comunicação;
 
-Possuir registro em Conselho de Classe;
+• Possuir registro em Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -3069,21 +2961,21 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **CIRURGIÃO DENTISTA:**
 
 **Atribuições Sumárias:**
 
-Diagnosticar e tratar afecções da boca, dentes e região buco-maxilo-facial, utilizando processos clínicos e cirúrgico para promover e recuperar a saúde bucal e geral; elaborar e aplicar medidas de caráter público, para diagnosticar, prevenir e melhorar as condições de higiene dentária e bucal da comunidade; e supervisionar os auxiliares e técnicos da área; desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
+• Diagnosticar e tratar afecções da boca, dentes e região buco-maxilo-facial, utilizando processos clínicos e cirúrgico para promover e recuperar a saúde bucal e geral; elaborar e aplicar medidas de caráter público, para diagnosticar, prevenir e melhorar as condições de higiene dentária e bucal da comunidade; e supervisionar os auxiliares e técnicos da área; desenvolver atividades de ensino, pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Odontologia;
+• Graduação em Odontologia;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 20h semanais
 
@@ -3097,21 +2989,21 @@ Educação em Saúde.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **MÉDICO:**
 
 **Atribuições Sumárias:**
 
-Realizar exames médicos, emitir diagnósticos, acompanhar pacientes internados, prescrever e ministrar tratamento para as diversas doenças, perturbações e lesões do organismo humano, aplicar os métodos da medicina preventiva; definir instruções; praticar atos cirúrgicos e correlatos; emitir laudos, pareceres e guias de internação hospitalar/ambulatoriais; aplicar as leis e regulamentos da saúde pública; desenvolver ações de saúde coletiva; participar de processos educativos, de ensino, pesquisa e de vigilância em saúde.
+• Realizar exames médicos, emitir diagnósticos, acompanhar pacientes internados, prescrever e ministrar tratamento para as diversas doenças, perturbações e lesões do organismo humano, aplicar os métodos da medicina preventiva; definir instruções; praticar atos cirúrgicos e correlatos; emitir laudos, pareceres e guias de internação hospitalar/ambulatoriais; aplicar as leis e regulamentos da saúde pública; desenvolver ações de saúde coletiva; participar de processos educativos, de ensino, pesquisa e de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Medicina;
+• Graduação em Medicina;
 
-Especialização em área específica a ser estabelecida em Edital de Concurso Público;
+• Especialização em área específica a ser estabelecida em Edital de Concurso Público;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 24h semanais na urgência e/ou 20h semanais na área de promoção à saúde.
 
@@ -3231,23 +3123,23 @@ Ultrasonografia
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **MÉDICO DO TRABALHO:**
 
 **Atribuições Sumárias:**
 
-Planejar, coordenar, controlar, analisar e executar atividades de biometria e perícia médica, estudos e pesquisas que visem o conhecimento ao diagnóstico, a defesa e à proteção da saúde individual do servidor; promover exames pré-admissíveis e especializados; realizar atendimentos ambulatoriais e/ou emergenciais a servidores e usuários; colaborar na prevenção de doenças; assessorar em atividades de medicina; e participar de programas de educação em saúde dirigidos aos servidores e à comunidade em geral e de atividades de vigilância em saúde.
+• Planejar, coordenar, controlar, analisar e executar atividades de biometria e perícia médica, estudos e pesquisas que visem o conhecimento ao diagnóstico, a defesa e à proteção da saúde individual do servidor; promover exames pré-admissíveis e especializados; realizar atendimentos ambulatoriais e/ou emergenciais a servidores e usuários; colaborar na prevenção de doenças; assessorar em atividades de medicina; e participar de programas de educação em saúde dirigidos aos servidores e à comunidade em geral e de atividades de vigilância em saúde.
 
 **Pré-requisitos para ingresso:**
 
-Graduação em Medicina;
+• Graduação em Medicina;
 
-Cursos de especialização em Medicina do Trabalho reconhecido pelo Ministério do Trabalho;
+• Cursos de especialização em Medicina do Trabalho reconhecido pelo Ministério do Trabalho;
 
-Registro no Conselho de Classe e no Ministério do Trabalho;
+• Registro no Conselho de Classe e no Ministério do Trabalho;
 
-Experiência e área a ser estabelecida em Edital de Concurso Público.
+• Experiência e área a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 20h semanais
 
@@ -3261,21 +3153,21 @@ Ensino e Pesquisa.
 
 **Forma de Provimento:**
 
-Concurso Público
+• Concurso Público
 
 **AUXILIAR DE PRÓTESE DENTÁRIA:**
 
 **Atribuições sumárias:**
 
-Auxiliar o técnico em próteses dentárias em suas atividades laboratoriais; na reprodução de modelos; vazamento de moldes; montagem de modelos de articuladores; prensagem de peças; fundição de metais; simples inclusão; confecção de moldeiras, curagem, acabamento e polimento de peças protéticas.
+• Auxiliar o técnico em próteses dentárias em suas atividades laboratoriais; na reprodução de modelos; vazamento de moldes; montagem de modelos de articuladores; prensagem de peças; fundição de metais; simples inclusão; confecção de moldeiras, curagem, acabamento e polimento de peças protéticas.
 
 **Pré-requisitos para ingresso:**
 
-1º grau e curso de formação específica;
+• 1º grau e curso de formação específica;
 
-Registro no Conselho de Classe;
+• Registro no Conselho de Classe;
 
-Experiência a ser estabelecida em Edital de Concurso Público.
+• Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Jornada Padrão:** 30h semanais
 
@@ -3283,7 +3175,7 @@ Experiência a ser estabelecida em Edital de Concurso Público.
 
 **Forma de Provimento**:
 
-Concurso Público
+• Concurso Público
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3295,9 +3187,7 @@ Concurso Público
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| Sub folha: 00 AG ADMINISTRATIVO AUX AG ADMINISTRATIVO AUX AG ADMINISTRATIVO AUX AG ADMINISTRATIVO AUX AG ADMINISTRATIVO AUX AUX DE LABORATÓRIO AUX DE LABORATÓRIO AUX DE LABORATÓRIO AUX DE LABORATÓRIO AUX DE LABORATÓRIO AUX DE LABORATÓRIO AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AUX OP SERV DIVERSOS AGENTE ATV FLUVIAIS AG OP DE ELETRICIDADE ART OB METALURG ART OB METALURG ART MECANICA ART MECANICA ART MECANICA ART ELETRIC. COMUN. ART MARC. CARP ART MARC. CARP ART MARC. CARP DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO | **3 40** 4 40 6 40 7 40 8 40 6 40 7 40 8 40 9 40 11 40 18 40 1 40 2 40 3 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 15 40 16 40 17 40 18 40 11 40 4 40 8 40 12 40 6 40 7 40 8 40 8 40 6 40 7 40 12 40 2 40 3 40 4 40 5 40 6 40 7 40 8 40 9 40 **10 40** | **1** 18 1 2 5 1 1 1 2 1 1 10 48 269 189 97 361 279 304 188 35 13 64 34 64 1 15 5 2 1 1 1 1 1 1 1 2 1 2 1 1 2 133 17 36 48 49 9 3 | 97,95 102,84 113,38 119,05 125,01 113,38 119,05 125,01 131,26 144,71 203,62 88,84 93,28 97,95 102,84 107,99 113,38 119,05 125,01 131,26 137,82 144,71 151,95 159,54 167,52 175,90 184,69 193,93 203,62 144,71 102,84 125,01 151,95 113,38 119,05 125,01 125,01 113,38 119,05 151,95 106,61 107,74 113,12 118,78 124,72 130,95 137,50 144,38 151,60 | 97,95 1.851,12 113,38 238,10 625,05 113,38 119,05 125,01 262,52 144,71 203,62 888,40 4.477,44 26.348,55 19.436,76 10.475,03 40.930,18 33.214,95 38.003,04 24.676,88 4.823,70 1.881,23 9.724,80 5.424,36 10.721,28 175,90 2.770,35 969,65 407,24 144,71 102,84 125,01 151,95 113,38 119,05 125,01 250,02 113,38 238,10 151,95 106,61 215,48 15.044,96 2.019,26 4.489,92 6.285,60 6.737,50 1.299,42 454,80 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>Sub folha: 00</p>         <p>AG ADMINISTRATIVO AUX</p>         <p>AG ADMINISTRATIVO AUX</p>         <p>AG ADMINISTRATIVO AUX</p>         <p>AG ADMINISTRATIVO AUX</p>         <p>AG ADMINISTRATIVO AUX</p>         <p>AUX DE LABORATÓRIO</p>         <p>AUX DE LABORATÓRIO </p>         <p>AUX DE LABORATÓRIO</p>         <p>AUX DE LABORATÓRIO</p>         <p>AUX DE LABORATÓRIO</p>         <p>AUX DE LABORATÓRIO</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AUX OP SERV DIVERSOS</p>         <p>AGENTE ATV FLUVIAIS</p>         <p>AG OP DE ELETRICIDADE </p>         <p>ART OB METALURG</p>         <p>ART OB METALURG</p>         <p>ART MECANICA</p>         <p>ART MECANICA</p>         <p>ART MECANICA</p>         <p>ART ELETRIC. COMUN.</p>         <p>ART MARC. CARP</p>         <p>ART MARC. CARP</p>         <p>ART MARC. CARP</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>       </td>       <td>         <p><br></p>         <p><strong>3</strong>  <strong>40</strong></p>         <p>4  40</p>         <p>6  40 </p>         <p>7  40</p>         <p>8  40</p>         <p>6  40</p>         <p>7  40</p>         <p>8  40</p>         <p>9  40</p>         <p>11 40</p>         <p>18 40</p>         <p>1  40</p>         <p>2  40</p>         <p>3  40</p>         <p>4  40</p>         <p>5  40</p>         <p>6  40</p>         <p>7  40</p>         <p>8  40</p>         <p>9  40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>15 40</p>         <p>16 40</p>         <p>17 40</p>         <p>18 40</p>         <p>11 40</p>         <p>4  40</p>         <p>8  40</p>         <p>12 40</p>         <p>6  40</p>         <p>7  40</p>         <p>8  40</p>         <p>8  40</p>         <p>6  40</p>         <p>7  40</p>         <p>12 40</p>         <p>2   40</p>         <p>3   40</p>         <p>4   40</p>         <p>5   40</p>         <p>6   40</p>         <p>7   40</p>         <p>8   40</p>         <p>9   40</p>         <p><strong>10 40</strong></p>       </td>       <td>         <p><br></p>         <p><strong>1</strong></p>         <p>18</p>         <p>1</p>         <p>2</p>         <p>5</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>10</p>         <p>48</p>         <p>269</p>         <p>189</p>         <p>97</p>         <p>361</p>         <p>279</p>         <p>304</p>         <p>188</p>         <p>35</p>         <p>13</p>         <p>64</p>         <p>34</p>         <p>64</p>         <p>1</p>         <p>15</p>         <p>5</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>133</p>         <p>17</p>         <p>36</p>         <p>48</p>         <p>49</p>         <p>9</p>         <p>3</p>       </td>       <td>         <p><br></p>         <p>97,95</p>         <p>102,84</p>         <p>113,38</p>         <p>119,05</p>         <p>125,01</p>         <p>113,38</p>         <p>119,05</p>         <p>125,01</p>         <p>131,26</p>         <p>144,71</p>         <p>203,62</p>         <p>88,84</p>         <p>93,28</p>         <p>97,95</p>         <p>102,84</p>         <p>107,99</p>         <p>113,38</p>         <p>119,05</p>         <p>125,01</p>         <p>131,26</p>         <p>137,82</p>         <p>144,71</p>         <p>151,95</p>         <p>159,54</p>         <p>167,52</p>         <p>175,90</p>         <p>184,69</p>         <p>193,93</p>         <p>203,62</p>         <p>144,71</p>         <p>102,84</p>         <p>125,01</p>         <p>151,95</p>         <p>113,38</p>         <p>119,05</p>         <p>125,01</p>         <p>125,01</p>         <p>113,38</p>         <p>119,05</p>         <p>151,95</p>         <p>106,61</p>         <p>107,74</p>         <p>113,12</p>         <p>118,78</p>         <p>124,72</p>         <p>130,95</p>         <p>137,50</p>         <p>144,38</p>         <p>151,60</p>       </td>       <td>         <p><br></p>         <p>97,95</p>         <p>1.851,12</p>         <p>113,38</p>         <p>238,10</p>         <p>625,05</p>         <p>113,38</p>         <p>119,05</p>         <p>125,01</p>         <p>262,52</p>         <p>144,71</p>         <p>203,62</p>         <p>888,40</p>         <p>4.477,44</p>         <p>26.348,55</p>         <p>19.436,76</p>         <p>10.475,03</p>         <p>40.930,18</p>         <p>33.214,95</p>         <p>38.003,04</p>         <p>24.676,88</p>         <p>4.823,70</p>         <p>1.881,23</p>         <p>9.724,80</p>         <p>5.424,36</p>         <p>10.721,28</p>         <p>175,90</p>         <p>2.770,35</p>         <p>969,65</p>         <p>407,24</p>         <p>144,71</p>         <p>102,84</p>         <p>125,01</p>         <p>151,95</p>         <p>113,38</p>         <p>119,05</p>         <p>125,01</p>         <p>250,02</p>         <p>113,38</p>         <p>238,10</p>         <p>151,95</p>         <p>106,61</p>         <p>215,48</p>         <p>15.044,96</p>         <p>2.019,26</p>         <p>4.489,92</p>         <p>6.285,60</p>         <p>6.737,50</p>         <p>1.299,42</p>         <p>454,80</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3309,9 +3199,7 @@ Concurso Público
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| DATILÓGRAFO DATILÓGRAFO DATILÓGRAFO AUX. ENFERMAGEM AUX. ENFERMAGEM AUX. ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX . ENFERMAGEM AUX. ENFERMAGEM AUX. ENFERMAGEM AUX . ENFERMAGEM AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE SAÚDE PÚBLICA AGENTE DE TELEC E ELETRICIDADE MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL MOTORISTA OFICAL | **12 40** 13 40 14 40 1 40 2 40 3 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 16 40 17 40 18 40 1 40 2 40 3 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 16 40 14 40 7 40 2 40 3 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 | 1 1 1 14 22 5 16 3 35 34 46 52 18 4 16 16 17 6 2 1 2 144 5 105 30 132 10 52 30 24 39 11 4 8 1 1 1 2 1 29 7 18 26 24 13 6 2 2 3 3 | 167,13 175,49 184,27 97,72 106,61 107,74 113,12 118,78 124,72 130,95 137,50 144,38 151,60 159,18 167,13 175,49 184,27 203,15 213,31 223,98 97,72 106,61 107,74 113,12 118,78 124,72 130,95 137,50 144,38 151,60 159,18 167,13 175,49 184,27 203,15 213,31 130,95 106,61 107,74 113,12 118,78 124,72 130,95 137,50 144,38 151,60 159,18 167,13 175,49 184,27 | 167,13 175,49 184,27 1.368,08 2.345,42 538,70 1.809,92 356,34 4.365,20 4.452,30 6.325,00 7.507,76 2.728,80 636,72 2.674,08 2.807,84 3.132,59 1.218,90 426,62 223,98 195,44 15.351,84 538,70 11.877,60 3.563,40 16.463,04 1.309,50 7.150,00 4.331,40 3.638,40 6.208,02 1.838,43 701,96 1.474,16 203,15 213,31 130,95 213,22 107,74 3.280,48 831,46 2.244,96 3.404,70 3.300,00 1.876,94 909,60 318,36 334,26 526,47 552,81 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>DATILÓGRAFO</p>         <p>AUX.  ENFERMAGEM </p>         <p>AUX.  ENFERMAGEM</p>         <p>AUX.  ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AUX.  ENFERMAGEM</p>         <p>AUX.  ENFERMAGEM</p>         <p>AUX . ENFERMAGEM</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE SAÚDE PÚBLICA</p>         <p>AGENTE DE TELEC E ELETRICIDADE</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p>MOTORISTA  OFICAL</p>         <p><br></p>       </td>       <td>         <p><strong>12 40</strong></p>         <p>13 40 </p>         <p>14 40</p>         <p>1 40 </p>         <p>2 40</p>         <p>3 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40 </p>         <p>13 40 </p>         <p>14 40</p>         <p>16 40</p>         <p>17 40</p>         <p>18 40</p>         <p>1 40</p>         <p>2 40</p>         <p>3 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>16 40</p>         <p>14 40</p>         <p>7 40</p>         <p>2 40</p>         <p>3 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>       </td>       <td>         <p>1</p>         <p>1</p>         <p>1</p>         <p>14</p>         <p>22</p>         <p>5</p>         <p>16</p>         <p>3</p>         <p>35</p>         <p>34</p>         <p>46</p>         <p>52</p>         <p>18</p>         <p>4</p>         <p>16</p>         <p>16</p>         <p>17</p>         <p>6</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>144</p>         <p>5</p>         <p>105</p>         <p>30</p>         <p>132</p>         <p>10</p>         <p>52</p>         <p>30</p>         <p>24</p>         <p>39</p>         <p>11</p>         <p>4</p>         <p>8</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>29</p>         <p>7</p>         <p>18</p>         <p>26</p>         <p>24</p>         <p>13</p>         <p>6</p>         <p>2</p>         <p>2</p>         <p>3</p>         <p>3</p>       </td>       <td>         <p>167,13</p>         <p>175,49</p>         <p>184,27</p>         <p>97,72</p>         <p>106,61</p>         <p>107,74</p>         <p>113,12</p>         <p>118,78</p>         <p>124,72</p>         <p>130,95</p>         <p>137,50</p>         <p>144,38</p>         <p>151,60</p>         <p>159,18</p>         <p>167,13</p>         <p>175,49</p>         <p>184,27</p>         <p>203,15</p>         <p>213,31</p>         <p>223,98</p>         <p>97,72</p>         <p>106,61</p>         <p>107,74</p>         <p>113,12</p>         <p>118,78</p>         <p>124,72</p>         <p>130,95</p>         <p>137,50</p>         <p>144,38</p>         <p>151,60</p>         <p>159,18</p>         <p>167,13</p>         <p>175,49</p>         <p>184,27</p>         <p>203,15</p>         <p>213,31</p>         <p>130,95</p>         <p>106,61</p>         <p>107,74</p>         <p>113,12</p>         <p>118,78</p>         <p>124,72</p>         <p>130,95</p>         <p>137,50</p>         <p>144,38</p>         <p>151,60</p>         <p>159,18</p>         <p>167,13</p>         <p>175,49</p>         <p>184,27</p>       </td>       <td>         <p>167,13</p>         <p>175,49</p>         <p>184,27</p>         <p>1.368,08</p>         <p>2.345,42</p>         <p>538,70</p>         <p>1.809,92</p>         <p>356,34</p>         <p>4.365,20</p>         <p>4.452,30</p>         <p>6.325,00</p>         <p>7.507,76</p>         <p>2.728,80</p>         <p>636,72</p>         <p>2.674,08</p>         <p>2.807,84</p>         <p>3.132,59</p>         <p>1.218,90</p>         <p>426,62</p>         <p>223,98</p>         <p>195,44</p>         <p>15.351,84</p>         <p>538,70</p>         <p>11.877,60</p>         <p>3.563,40</p>         <p>16.463,04</p>         <p>1.309,50</p>         <p>7.150,00</p>         <p>4.331,40</p>         <p>3.638,40</p>         <p>6.208,02</p>         <p>1.838,43</p>         <p>701,96</p>         <p>1.474,16</p>         <p>203,15</p>         <p>213,31</p>         <p>130,95</p>         <p>213,22</p>         <p>107,74</p>         <p>3.280,48</p>         <p>831,46</p>         <p>2.244,96</p>         <p>3.404,70</p>         <p>3.300,00</p>         <p>1.876,94</p>         <p>909,60</p>         <p>318,36</p>         <p>334,26</p>         <p>526,47</p>         <p>552,81</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3323,9 +3211,7 @@ Concurso Público
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| MOTORISTA OFICAL SAPATEIRO ORTOPÉDICO TELEFONISTA TELEFONISTA LABORATORISTA LABORATORISTA LABORATORISTA LABORATORISTA AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO AGENTE ADMINISTRATIVO TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. EM RADIOLOGIA TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO TEC. DE LABORATÓRIO AG. ATIV. AGROPECUÁRIA TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE | 16 40 9 40 4 40 9 40 2 40 6 40 7 40 12 40 1 40 2 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 16 40 17 40 5 40 6 40 7 40 8 40 10 40 12 40 13 40 14 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 14 40 10 40 4 40 5 40 6 40 7 40 8 40 9 40 11 40 12 40 13 40 | 1 1 4 2 1 1 1 1 1 2 149 46 112 121 107 49 14 4 26 14 17 9 2 1 4 3 4 1 2 1 2 2 2 4 7 7 1 3 7 2 1 18 2 11 12 15 12 1 13 4 | 203,15 144,38 113,12 144,38 106,61 124,72 130,95 167,13 112,00 118,00 130,09 136,60 143,43 150,60 158,13 166,04 174,34 183,06 192,21 201,82 211,91 233,63 245,31 136,60 143,43 150,60 158,13 174,34 192,21 201,82 211,91 136,60 143,43 150,60 158,13 166,04 174,34 183,06 192,21 211,91 174,34 130,09 136,60 143,43 150,60 158,13 166,04 183,06 192,21 201,82 | 203,15 144,38 452,48 288,76 106,61 124,72 130,95 167,13 112,00 236,00 19.383,41 6.283,60 16.064,16 18.222,60 16.919,91 8.135,96 2.440,76 732,24 4.997,46 2.825,48 3.602,47 2.102,67 490,62 136,60 573,72 451,80 632,52 174,34 384,42 201,82 423,82 273,20 286,86 602,40 1.106,91 1.162,28 174,34 549,18 1.345,47 423,82 174,34 2.341,62 273,20 1.577,73 1.807,20 2.371,95 1.992,48 183,06 2.498,73 807,28 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>MOTORISTA  OFICAL</p>         <p>SAPATEIRO  ORTOPÉDICO</p>         <p>TELEFONISTA</p>         <p>TELEFONISTA</p>         <p>LABORATORISTA</p>         <p>LABORATORISTA</p>         <p>LABORATORISTA</p>         <p>LABORATORISTA</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>AGENTE ADMINISTRATIVO</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. EM RADIOLOGIA</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>TEC. DE LABORATÓRIO</p>         <p>AG. ATIV.  AGROPECUÁRIA</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>       </td>       <td>         <p>16 40</p>         <p>9 40</p>         <p>4 40</p>         <p>9 40</p>         <p>2 40</p>         <p>6 40</p>         <p>7 40</p>         <p>12 40</p>         <p>1 40</p>         <p>2 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>16 40</p>         <p>17 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>10 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>14 40</p>         <p>10 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40 </p>       </td>       <td>         <p>1</p>         <p>1</p>         <p>4</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>149</p>         <p>46</p>         <p>112</p>         <p>121</p>         <p>107</p>         <p>49</p>         <p>14</p>         <p>4</p>         <p>26</p>         <p>14</p>         <p>17</p>         <p>9</p>         <p>2</p>         <p>1</p>         <p>4</p>         <p>3</p>         <p>4</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>2</p>         <p>2</p>         <p>4</p>         <p>7</p>         <p>7</p>         <p>1</p>         <p>3</p>         <p>7</p>         <p>2</p>         <p>1</p>         <p>18</p>         <p>2</p>         <p>11</p>         <p>12</p>         <p>15</p>         <p>12</p>         <p>1</p>         <p>13</p>         <p>4</p>         <p> </p>       </td>       <td>         <p>203,15</p>         <p>144,38</p>         <p>113,12</p>         <p>144,38</p>         <p>106,61</p>         <p>124,72</p>         <p>130,95</p>         <p>167,13</p>         <p>112,00</p>         <p>118,00</p>         <p>130,09</p>         <p>136,60</p>         <p>143,43</p>         <p>150,60</p>         <p>158,13</p>         <p>166,04</p>         <p>174,34</p>         <p>183,06</p>         <p>192,21</p>         <p>201,82</p>         <p>211,91</p>         <p>233,63</p>         <p>245,31</p>         <p>136,60</p>         <p>143,43</p>         <p>150,60</p>         <p>158,13</p>         <p>174,34</p>         <p>192,21</p>         <p>201,82</p>         <p>211,91</p>         <p>136,60</p>         <p>143,43</p>         <p>150,60</p>         <p>158,13</p>         <p>166,04</p>         <p>174,34</p>         <p>183,06</p>         <p>192,21</p>         <p>211,91</p>         <p>174,34</p>         <p>130,09</p>         <p>136,60</p>         <p>143,43</p>         <p>150,60</p>         <p>158,13</p>         <p>166,04</p>         <p>183,06</p>         <p>192,21</p>         <p>201,82</p>       </td>       <td>         <p>203,15</p>         <p>144,38</p>         <p>452,48</p>         <p>288,76</p>         <p>106,61</p>         <p>124,72</p>         <p>130,95</p>         <p>167,13</p>         <p>112,00</p>         <p>236,00</p>         <p>19.383,41</p>         <p>6.283,60</p>         <p>16.064,16</p>         <p>18.222,60</p>         <p>16.919,91</p>         <p>8.135,96</p>         <p>2.440,76</p>         <p>732,24</p>         <p>4.997,46</p>         <p>2.825,48</p>         <p>3.602,47</p>         <p>2.102,67</p>         <p>490,62</p>         <p>136,60</p>         <p>573,72</p>         <p>451,80</p>         <p>632,52</p>         <p>174,34</p>         <p>384,42</p>         <p>201,82</p>         <p>423,82</p>         <p>273,20</p>         <p>286,86</p>         <p>602,40</p>         <p>1.106,91</p>         <p>1.162,28</p>         <p>174,34</p>         <p>549,18</p>         <p>1.345,47</p>         <p>423,82</p>         <p>174,34</p>         <p>2.341,62</p>         <p>273,20</p>         <p>1.577,73</p>         <p>1.807,20</p>         <p>2.371,95</p>         <p>1.992,48</p>         <p>183,06</p>         <p>2.498,73</p>         <p>807,28</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3337,9 +3223,7 @@ Concurso Público
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| TEC. CONTABILIDADE TEC. CONTABILIDADE TEC. CONTABILIDADE AUX.. DE ENFERMAGEM TEC. EM HIGIENE DENTAL (HTD) TEC. ORTESE/PROTESE TEC. ORTESE/PROTESE TEC. ORTESE/PROTESE TECNL. EM HEVEICULTIRA TECNL. EM HEVEICULTIRA TECNL. EM TOPOG E ESTR TECNL. EM TOPOG E ESTR TECNL. EM TOPOG E ESTR TECNL. EM CONST CIVIL TEC. EM SANEAM BASICO GEOGRAFO GEOGRAFO NUTRICIONISTA NUTRICIONISTA NUTRICIONISTA PSICOLOGO PSICOLOGO PSICOLOGO PSICOLOGO PSICOLOGO PSICOLOGO PSICOLOGO TEC. COMUNIC SOCIAL TEC. ASS. CULTURAIS TEC. ASS. CULTURAIS TEC. ASS. CULTURAIS TEC. ASS. CULTURAIS MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO MÉDICO ODONTOLOGO ODONTOLOGO ODONTOLOGO ODONTOLOGO ODONTOLOGO ODONTOLOGO ODONTOLOGO | 14 40 15 40 16 40 1 40 1 40 1 40 6 40 9 40 9 40 11 40 6 40 7 40 9 40 7 40 6 40 6 40 12 40 1 40 4 40 9 40 1 40 4 40 5 40 6 40 7 40 8 40 10 40 8 40 8 40 9 40 10 40 14 40 1 20 2 20 3 20 4 20 5 20 6 20 7 20 8 20 9 20 12 20 14 42 1 40 2 40 3 40 4 40 5 40 6 40 7 40 | 3 1 2 3 6 2 3 1 1 1 2 1 2 1 1 1 1 6 1 1 8 3 2 6 3 3 1 2 3 1 1 1 63 18 9 38 2 2 5 2 1 2 1 29 6 4 15 11 8 9 | 211,91 222,50 233,63 112,00 112,00 112,00 143,43 166,04 199,25 219,67 172,12 180,73 199,25 180,73 172,12 215,14 288,31 268,57 194,14 249,05 168,57 194,14 204,90 215,14 225,90 237,19 261,51 237,19 237,19 249,05 261,51 317,86 168,57 177,00 185,85 194,14 204,90 215,14 225,90 237,19 249,05 288,31 317,86 168,57 177,00 185,85 194,14 204,90 215,14 225,90 | 635,73 222,50 467,26 336,00 672,00 224,00 430,29 166,04 199,25 219,67 344,24 180,73 398,50 180,73 172,12 215,14 288,31 1.011,42 194,14 249,05 1.348,56 582,42 409,80 1.290,84 677,70 711,57 261,51 474,38 711,57 249,05 261,51 317,86 10.619,91 3.186,00 1.672,65 7.377,32 409,80 430,28 1.129,50 474,38 249,05 576,62 317,86 4.888,53 1.062,00 743,40 2.912,10 2.253,90 1.721,12 2.033,10 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>TEC. CONTABILIDADE</p>         <p>AUX.. DE ENFERMAGEM</p>         <p>TEC. EM HIGIENE DENTAL (HTD)</p>         <p>TEC. ORTESE/PROTESE</p>         <p>TEC. ORTESE/PROTESE</p>         <p>TEC. ORTESE/PROTESE</p>         <p>TECNL. EM HEVEICULTIRA</p>         <p>TECNL. EM HEVEICULTIRA</p>         <p>TECNL. EM TOPOG E ESTR</p>         <p>TECNL. EM TOPOG E ESTR</p>         <p>TECNL. EM TOPOG E ESTR</p>         <p>TECNL. EM CONST CIVIL</p>         <p>TEC. EM SANEAM BASICO</p>         <p>GEOGRAFO</p>         <p>GEOGRAFO</p>         <p>NUTRICIONISTA</p>         <p>NUTRICIONISTA</p>         <p>NUTRICIONISTA</p>         <p>PSICOLOGO</p>         <p>PSICOLOGO</p>         <p>PSICOLOGO</p>         <p>PSICOLOGO</p>         <p>PSICOLOGO</p>         <p>PSICOLOGO</p>         <p>PSICOLOGO</p>         <p>TEC. COMUNIC SOCIAL</p>         <p>TEC. ASS. CULTURAIS</p>         <p>TEC. ASS. CULTURAIS</p>         <p>TEC. ASS. CULTURAIS</p>         <p>TEC. ASS. CULTURAIS</p>         <p>MÉDICO</p>         <p>MÉDICO </p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>MÉDICO </p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>MÉDICO </p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>ODONTOLOGO</p>         <p>ODONTOLOGO</p>         <p>ODONTOLOGO</p>         <p>ODONTOLOGO</p>         <p>ODONTOLOGO</p>         <p>ODONTOLOGO</p>         <p>ODONTOLOGO</p>       </td>       <td>         <p>14 40</p>         <p>15 40</p>         <p>16 40</p>         <p>1 40</p>         <p>1 40</p>         <p>1 40</p>         <p>6 40</p>         <p>9 40</p>         <p>9 40</p>         <p>11 40</p>         <p>6 40</p>         <p>7 40</p>         <p>9 40</p>         <p>7 40</p>         <p>6 40</p>         <p>6 40</p>         <p>12 40</p>         <p>1 40</p>         <p>4 40</p>         <p>9 40</p>         <p>1 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>10 40</p>         <p>8 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>14 40</p>         <p>1 20</p>         <p>2 20</p>         <p>3 20</p>         <p>4 20</p>         <p>5 20</p>         <p>6 20</p>         <p>7 20</p>         <p>8 20</p>         <p>9 20</p>         <p>12 20</p>         <p>14 42</p>         <p>1 40</p>         <p>2 40</p>         <p>3 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>       </td>       <td>         <p>3</p>         <p>1</p>         <p>2</p>         <p>3</p>         <p>6</p>         <p>2</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>6</p>         <p>1</p>         <p>1</p>         <p>8</p>         <p>3</p>         <p>2</p>         <p>6</p>         <p>3</p>         <p>3</p>         <p>1</p>         <p>2</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>63</p>         <p>18</p>         <p>9</p>         <p>38</p>         <p>2</p>         <p>2</p>         <p>5</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>29</p>         <p>6</p>         <p>4</p>         <p>15</p>         <p>11</p>         <p>8</p>         <p>9</p>       </td>       <td>         <p>211,91</p>         <p>222,50</p>         <p>233,63</p>         <p>112,00</p>         <p>112,00</p>         <p>112,00</p>         <p>143,43</p>         <p>166,04</p>         <p>199,25</p>         <p>219,67</p>         <p>172,12</p>         <p>180,73</p>         <p>199,25</p>         <p>180,73</p>         <p>172,12</p>         <p>215,14</p>         <p>288,31</p>         <p>268,57</p>         <p>194,14</p>         <p>249,05</p>         <p>168,57</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>261,51</p>         <p>237,19</p>         <p>237,19</p>         <p>249,05</p>         <p>261,51</p>         <p>317,86</p>         <p>168,57</p>         <p>177,00</p>         <p>185,85</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>288,31</p>         <p>317,86</p>         <p>168,57</p>         <p>177,00</p>         <p>185,85</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p><br></p>         <p><br></p>       </td>       <td>         <p>635,73</p>         <p>222,50</p>         <p>467,26</p>         <p>336,00</p>         <p>672,00</p>         <p>224,00</p>         <p>430,29</p>         <p>166,04</p>         <p>199,25</p>         <p>219,67</p>         <p>344,24</p>         <p>180,73</p>         <p>398,50</p>         <p>180,73</p>         <p>172,12</p>         <p>215,14</p>         <p>288,31</p>         <p>1.011,42</p>         <p>194,14</p>         <p>249,05</p>         <p>1.348,56</p>         <p>582,42</p>         <p>409,80</p>         <p>1.290,84</p>         <p>677,70</p>         <p>711,57</p>         <p>261,51</p>         <p>474,38</p>         <p>711,57</p>         <p>249,05</p>         <p>261,51</p>         <p>317,86</p>         <p>10.619,91</p>         <p>3.186,00</p>         <p>1.672,65</p>         <p>7.377,32</p>         <p>409,80</p>         <p>430,28</p>         <p>1.129,50</p>         <p>474,38</p>         <p>249,05</p>         <p>576,62</p>         <p>317,86</p>         <p>4.888,53</p>         <p>1.062,00</p>         <p>743,40</p>         <p>2.912,10</p>         <p>2.253,90</p>         <p>1.721,12</p>         <p>2.033,10</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3351,9 +3235,7 @@ Concurso Público
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| ODONTOLOGICO ODONTOLOGICO ODONTOLOGICO ODONTOLOGICO ODONTOLOGICO ODONTOLOGICO ODONTOLOGICO ODONTOLOGICO MÉDICO VETERINARIO MÉDICO VETERINARIO MÉDICO VETERINARIO MÉDICO VETERINARIO MÉDICO VETERINARIO MÉDICO VETERINARIO ENG. AGRÔNOMO ENGENHEIRO ECOMOMISTA ECOMOMISTA ECOMOMISTA FARMACEUTICO FARMACEUTICO FARMACEUTICO FARMACEUTICO FARMACEUTICO FARMACEUTICO FARMACEUTICO FARMACEUTICO FARMACEUTICO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ASST SOCIAL ASST SOCIAL ASST SOCIAL ASST SOCIAL ASST SOCIAL ASST SOCIAL ASST SOCIAL | 8 40 9 40 10 40 11 40 12 40 13 40 14 40 15 40 1 40 4 40 6 40 7 40 8 40 9 40 4 40 6 40 6 40 9 40 14 40 1 20 2 20 4 20 6 20 7 20 8 20 9 20 11 20 12 20 1 40 2 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 16 40 17 40 1 40 2 40 4 40 5 40 6 40 7 40 9 40 | 6 5 5 3 4 1 3 1 6 4 6 1 2 1 1 1 1 1 1 1 3 1 3 7 8 3 1 1 55 4 10 7 12 18 19 17 9 1 5 2 5 1 3 5 1 1 2 2 1 2 | 237,19 249,05 261,51 274,58 288,31 302,73 317,86 333,76 168,57 194,14 215,14 225,90 237,19 249,05 194,14 215,14 215,14 249,05 317,86 168,57 177,00 194,14 215,14 225,90 237,19 249,05 274,58 228,31 168,57 177,00 194,14 204,90 215,14 225,90 237,19 249,05 261,51 274,58 288,31 302,73 317,86 350,44 367,97 168,57 177,00 194,14 204,90 215,14 225,90 249,05 | 1.432,14 1.245,25 1.307,55 823,74 1.153,24 302,73 953,58 333,76 1.011,42 776,56 1.290,84 225,90 474,38 249,05 194,14 215,14 215,14 249,05 317,86 168,57 531,00 194,14 645,42 1.581,30 1.897,52 447,15 247,58 288,31 9.271,35 708,00 1.941,40 1.434,30 2.581,68 4.066,20 4.506,61 4.233,85 2.353,59 244,58 1.441,55 605,46 1.889,30 350,44 1.130,91 842,85 177,00 194,14 409,80 430,28 225,90 498,10 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>ODONTOLOGICO</p>         <p>MÉDICO VETERINARIO</p>         <p>MÉDICO VETERINARIO</p>         <p>MÉDICO VETERINARIO</p>         <p>MÉDICO VETERINARIO</p>         <p>MÉDICO VETERINARIO</p>         <p>MÉDICO VETERINARIO </p>         <p>ENG. AGRÔNOMO  </p>         <p>ENGENHEIRO</p>         <p>ECOMOMISTA</p>         <p>ECOMOMISTA</p>         <p>ECOMOMISTA</p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>FARMACEUTICO  </p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>       </td>       <td>         <p>8 40</p>         <p>9 40</p>         <p>10 40 </p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>15 40</p>         <p>  1 40</p>         <p>4 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>4 40</p>         <p>6 40</p>         <p>6 40</p>         <p>9 40</p>         <p>14 40</p>         <p>1 20</p>         <p>2 20</p>         <p>4 20</p>         <p>6 20</p>         <p>7 20</p>         <p>8 20</p>         <p>9 20</p>         <p>11 20</p>         <p>12 20</p>         <p>1 40</p>         <p>2 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>16 40</p>         <p>17 40</p>         <p>1 40</p>         <p>2 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>9 40</p>       </td>       <td>         <p>6</p>         <p>5</p>         <p>5</p>         <p>3</p>         <p>4</p>         <p>1</p>         <p>3</p>         <p>1</p>         <p>6</p>         <p>4</p>         <p>6</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>3</p>         <p>1</p>         <p>3</p>         <p>7</p>         <p>8</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>55</p>         <p>4</p>         <p>10</p>         <p>7</p>         <p>12</p>         <p>18</p>         <p>19</p>         <p>17</p>         <p>9</p>         <p>1</p>         <p>5</p>         <p>2</p>         <p>5</p>         <p>1</p>         <p>3</p>         <p>5</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>2</p>         <p>1</p>         <p>2</p>       </td>       <td>         <p>237,19</p>         <p>249,05</p>         <p>261,51</p>         <p>274,58</p>         <p>288,31</p>         <p>302,73</p>         <p>317,86</p>         <p>333,76</p>         <p>168,57</p>         <p>194,14</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>194,14</p>         <p>215,14</p>         <p>215,14</p>         <p>249,05</p>         <p>317,86</p>         <p>168,57</p>         <p>177,00</p>         <p>194,14</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>274,58</p>         <p>228,31</p>         <p>168,57</p>         <p>177,00</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>261,51</p>         <p>274,58</p>         <p>288,31</p>         <p>302,73</p>         <p>317,86</p>         <p>350,44</p>         <p>367,97</p>         <p>168,57</p>         <p>177,00</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p>249,05</p>       </td>       <td>         <p>1.432,14</p>         <p>1.245,25</p>         <p>1.307,55</p>         <p>823,74</p>         <p>1.153,24</p>         <p>302,73</p>         <p>953,58</p>         <p>333,76</p>         <p>1.011,42</p>         <p>776,56</p>         <p>1.290,84</p>         <p>225,90</p>         <p>474,38</p>         <p>249,05</p>         <p>194,14</p>         <p>215,14</p>         <p>215,14</p>         <p>249,05</p>         <p>317,86</p>         <p>168,57</p>         <p>531,00</p>         <p>194,14</p>         <p>645,42</p>         <p>1.581,30</p>         <p>1.897,52</p>         <p>447,15</p>         <p>247,58</p>         <p>288,31</p>         <p>9.271,35</p>         <p>708,00</p>         <p>1.941,40</p>         <p>1.434,30</p>         <p>2.581,68</p>         <p>4.066,20</p>         <p>4.506,61</p>         <p>4.233,85</p>         <p>2.353,59</p>         <p>244,58</p>         <p>1.441,55</p>         <p>605,46</p>         <p>1.889,30</p>         <p>350,44</p>         <p>1.130,91</p>         <p>842,85</p>         <p>177,00</p>         <p>194,14</p>         <p>409,80</p>         <p>430,28</p>         <p>225,90</p>         <p>498,10</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3365,9 +3247,7 @@ Concurso Público
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| ASSIST. JURIDICO ASSIST. JURIDICO ASSIST. JURIDICO BIOQUIMICO BIOQUIMICO BIOQUIMICO BIOQUIMICO BIOQUIMICO BIOQUIMICO FISIOTERAPEUTA FISIOTERAPEUTA FISIOTERAPEUTA FISIOTERAPEUTA FISIOTERAPEUTA FISIOTERAPEUTA FISIOTERAPEUTA FISIOTERAPEUTA BIOLOGO BIOLOGO BIOLOGO BIOLOGO BIOLOGO BIOLOGO BIOLOGO BIOLOGO BIOLOGO BIOLOGO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO TECNICO EM EDUCAÇÃO ENGENHEIRO DE PESCA FONOAUDIOLOGIA FONOAUDIOLOGIA FONOAUDIOLOGIA FONOAUDIOLOGIA FONOAUDIOLOGIA PEDIATRA PEDIATRA PEDIATRA PEDIATRA PEDIATRA | 1 40 11 40 14 40 1 20 4 20 5 20 7 20 12 20 15 20 1 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 1 40 2 40 3 40 4 40 6 40 7 40 8 40 9 40 11 40 12 40 3 40 4 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 14 40 16 40 6 40 1 40 2 40 3 40 4 40 6 40 1 20 4 20 6 20 7 20 8 20 | 1 1 1 12 4 2 3 1 1 8 5 1 1 3 4 3 3 9 1 2 9 2 9 6 2 1 1 1 1 7 3 3 5 1 1 5 3 1 1 1 3 1 1 1 1 18 7 4 4 3 | 168,57 274,58 317,86 168,57 194,14 204,90 225,90 288,31 333.76 168,53 194,14 204,90 215,14 225,90 237,19 249,05 261,51 268,57 177,00 185,85 194,14 215,14 225,90 237,09 249,05 274,58 288,31 185,85 194,14 215,14 225,90 237,19 249,05 261,51 274,58 288,31 302,73 317,86 350,44 215,14 168,57 177,00 185,85 194,14 215,14 168,57 194,14 215,14 225,90 337,19 | 168,57 274,58 317,86 2.022,84 776,56 409,80 677,70 288,31 333,76 1.348,56 970,70 204,90 215,14 677,70 948,76 747,15 784,53 1.517,13 177,00 371,70 1.747,26 430,28 2.033,10 1.423,14 498,10 274,58 288,31 185,85 194,14 1.505,98 677,70 711,57 1.245,25 661,51 274,58 1.441,55 908,19 317,86 350,44 215,14 505,71 177,00 185,85 194,14 215,14 3.034,26 1.358,98 860.56 903,60 711,57 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>ASSIST. JURIDICO</p>         <p>ASSIST. JURIDICO</p>         <p>ASSIST. JURIDICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>TECNICO EM EDUCAÇÃO</p>         <p>ENGENHEIRO DE PESCA</p>         <p>FONOAUDIOLOGIA</p>         <p>FONOAUDIOLOGIA</p>         <p>FONOAUDIOLOGIA</p>         <p>FONOAUDIOLOGIA</p>         <p>FONOAUDIOLOGIA</p>         <p>PEDIATRA</p>         <p>PEDIATRA</p>         <p>PEDIATRA</p>         <p>PEDIATRA</p>         <p>PEDIATRA </p>       </td>       <td>         <p>1 40</p>         <p>11 40</p>         <p>14 40 </p>         <p>1 20</p>         <p>4 20</p>         <p>5 20</p>         <p>7 20</p>         <p>12 20</p>         <p>  15 20</p>         <p>1 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>1 40</p>         <p>2 40</p>         <p>3 40</p>         <p>4 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>11 40</p>         <p>12 40</p>         <p>3 40</p>         <p>4 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>14 40</p>         <p>16 40</p>         <p>6 40</p>         <p>1 40</p>         <p>2 40</p>         <p>3 40</p>         <p>4 40</p>         <p>6 40</p>         <p>1 20</p>         <p>4 20</p>         <p>6 20</p>         <p>7 20</p>         <p>8 20</p>       </td>       <td>         <p>1</p>         <p>1</p>         <p>1</p>         <p>12</p>         <p>4</p>         <p>2</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>8</p>         <p>5</p>         <p>1</p>         <p>1</p>         <p>3</p>         <p>4</p>         <p>3</p>         <p>3</p>         <p>9</p>         <p>1</p>         <p>2</p>         <p>9</p>         <p>2</p>         <p>9</p>         <p>6</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>7</p>         <p>3</p>         <p>3</p>         <p>5</p>         <p>1</p>         <p>1</p>         <p>5</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>18</p>         <p>7</p>         <p>4</p>         <p>4</p>         <p>3</p>       </td>       <td>         <p>168,57</p>         <p>274,58</p>         <p>317,86</p>         <p>168,57</p>         <p>194,14</p>         <p>204,90</p>         <p>225,90</p>         <p>288,31</p>         <p>333.76</p>         <p>168,53</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>261,51</p>         <p>268,57</p>         <p>177,00</p>         <p>185,85</p>         <p>194,14</p>         <p>215,14</p>         <p>225,90</p>         <p>237,09</p>         <p>249,05</p>         <p>274,58</p>         <p>288,31</p>         <p>185,85</p>         <p>194,14</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>261,51</p>         <p>274,58</p>         <p>288,31</p>         <p>302,73</p>         <p>317,86</p>         <p>350,44</p>         <p>215,14</p>         <p>168,57</p>         <p>177,00</p>         <p>185,85</p>         <p>194,14</p>         <p>215,14</p>         <p>168,57</p>         <p>194,14</p>         <p>215,14</p>         <p>225,90</p>         <p>337,19</p>         <p><br></p>       </td>       <td>         <p>168,57</p>         <p>274,58</p>         <p>317,86</p>         <p>2.022,84</p>         <p>776,56</p>         <p>409,80</p>         <p>677,70</p>         <p>288,31</p>         <p>333,76</p>         <p>1.348,56</p>         <p>970,70</p>         <p>204,90</p>         <p>215,14</p>         <p>677,70</p>         <p>948,76</p>         <p>747,15</p>         <p>784,53</p>         <p>1.517,13</p>         <p>177,00</p>         <p>371,70</p>         <p>1.747,26</p>         <p>430,28</p>         <p>2.033,10</p>         <p>1.423,14</p>         <p>498,10</p>         <p>274,58</p>         <p>288,31</p>         <p>185,85</p>         <p>194,14</p>         <p>1.505,98</p>         <p>677,70</p>         <p>711,57</p>         <p>1.245,25</p>         <p>661,51</p>         <p>274,58</p>         <p>1.441,55</p>         <p>908,19</p>         <p>317,86</p>         <p>350,44</p>         <p>215,14</p>         <p>505,71</p>         <p>177,00</p>         <p>185,85</p>         <p>194,14</p>         <p>215,14</p>         <p>3.034,26</p>         <p>1.358,98</p>         <p>860.56</p>         <p>903,60</p>         <p>711,57</p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3379,9 +3259,7 @@ DIVISÃO DE RECURSOS HUMANOS **PÁGINA: 7**
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| **PEDIATRA** **PEDIATRA** **PEDIATRA** **PEDIATRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** GINECO/OBSTETRA **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECO/OBSTETRA** **GINECOLOGISTA** **GINECOLOGISTA** **OBSTETRA** **OBSTETRA** **OBSTETRA** **OBSTETRA** **GASTROENTEROLOGISTA** **GASTROENTEROLOGISTA** NEUROCIRURGIÃO ANESTESISTA **ANESTESISTA** **ANESTESISTA** **ANESTESISTA** **ANESTESISTA** **ANESTESISTA** **ANESTESISTA** **ANESTESISTA** **ANESTESISTA** **UROLOGISTA** **UROLOGISTA** **NEFROLOGISTA** **CARDIOLOGISTA** **CARDIOLOGISTA** **CARDIOLOGISTA** **PSIQUIATRA** **PSIQUIATRA** **PSIQUIATRA** **ENDOCRINOLOGISTA** **CIRURGIÃO PLÁSTICO** **CIRURGIÃO PLÁSTICO** **CIRURGIÃO PLÁSTICO** **OFTALMOLOGISTA** **OFTALMOLOGISTA** **OFTALMOLOGISTA** | **200 20 2010 206 40 9 2**9 20 **9 20** **10 20** **11 20** **12 20** **1 40** **4 40** **5 40** **6 40** **7 40** **8 40** **9 40** **10 40** **11 40** **12 40** **14 40** **18 40** **1 40** **5 40** **6 40** **7 40** **8 40** **16 40** **1 40** **7 40** **1 40** **1 40** **4 40** **6 40** **7 40** **8 40** **9 40** **11 40** **12 40** **16 40** **6 40** **7 40** **4 40** **1 40** **7 40** **14 40** **1 40** **4 40** **5 40** **9 40** **1 40** **4 40** 16 40 **1 40** **4 40** **6 40** | **2** **2** **1** **1** **14** **7** **2** **1** **6** **2** **4** **3** **1** **1** **1** **2** **3** **1** **1** **2** **1** **1** **2** **2** **2** **16** **1** **2** **5** **3** **1** **1** **1** **1** **1** **3** **2** **3** **1** **2** **1** **2** **1** **1** **2** **1** **1** **2** **2** **1** | **249,05** **261,51** **274,58** **288,31** **168,57** **194,14** **204,90** **215,14** **225,90** **237,19** **249,05** **261,51** **274,58** **288,31** **317,86** **386,37** **168,57** **204,90** **215,14** **225,90** **237,19** **350,44** **168,57** **225,90** **168,57** **168,57** **194,14** **215,14** **225,90** **237,19** **249,05** **274,58** **288,31** **350,44** **215,14** **225,90** **194,14** **168,57** **225,90** **317,86** **168,57** **194,14** **204,90** **249,05** **168,57** **194,14** **350,44** **168,57** **194,14** **215,14** | **498,10** **523,02** **274,58** **288,31** **2.359,98** **1.358,98** **409,80** **215,14** **1.355,40** **474,38** **996,20** **784,53** **274,58** **288,31** **317,86** **772,74** **505,71** **204,90** **215,14** **451,80** **237,19** **350,44** **337,14** **451,80** **337,14** **2.697,12** **194,14** **430,28** **1.129,50** **711,57** **249,05** **274,58** **288,31** **350,44** **215,14** **677,70** **388,28** **505,71** **225,90** **635,72** **168,57** **388,28** **204,90** **249,05** **337,14** **194,14** **350,44** **337,14** **388,28** **215,14** |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>PEDIATRA</strong></p>         <p><strong>PEDIATRA</strong></p>         <p><strong>PEDIATRA</strong></p>         <p><strong>PEDIATRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p>GINECO/OBSTETRA</p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECO/OBSTETRA</strong></p>         <p><strong>GINECOLOGISTA</strong></p>         <p><strong>GINECOLOGISTA</strong></p>         <p><strong>OBSTETRA</strong></p>         <p><strong>OBSTETRA</strong></p>         <p><strong>OBSTETRA</strong></p>         <p><strong>OBSTETRA</strong></p>         <p><strong>GASTROENTEROLOGISTA</strong></p>         <p><strong>GASTROENTEROLOGISTA</strong></p>         <p>NEUROCIRURGIÃO</p>         <p>ANESTESISTA</p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>ANESTESISTA</strong></p>         <p><strong>UROLOGISTA</strong></p>         <p><strong>UROLOGISTA</strong></p>         <p><strong>NEFROLOGISTA</strong></p>         <p><strong>CARDIOLOGISTA</strong></p>         <p><strong>CARDIOLOGISTA</strong></p>         <p><strong>CARDIOLOGISTA</strong></p>         <p><strong>PSIQUIATRA</strong></p>         <p><strong>PSIQUIATRA</strong></p>         <p><strong>PSIQUIATRA</strong></p>         <p><strong>ENDOCRINOLOGISTA</strong></p>         <p><strong>CIRURGIÃO PLÁSTICO</strong></p>         <p><strong>CIRURGIÃO PLÁSTICO</strong></p>         <p><strong>CIRURGIÃO PLÁSTICO</strong></p>         <p><strong>OFTALMOLOGISTA</strong></p>         <p><strong>OFTALMOLOGISTA</strong></p>         <p><strong>OFTALMOLOGISTA</strong></p>       </td>       <td>         <p>9 <strong>200 20 2010 206</strong>  <strong>40 9</strong>  <strong>2</strong>9 20</p>         <p><strong>9 20</strong></p>         <p><strong>10</strong>  <strong>20</strong></p>         <p><strong>11 20</strong></p>         <p><strong>12 20</strong></p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>5 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8</strong>  <strong>40</strong></p>         <p><strong>9</strong>  <strong>40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>12 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>18 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>5 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>16 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>12 40</strong></p>         <p><strong>16 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>5 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p>16 40</p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong></p>       </td>       <td>         <p><br></p>         <p><strong>2</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>14</strong></p>         <p><strong>7</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>6</strong></p>         <p><strong>2</strong></p>         <p><strong>4</strong></p>         <p><strong>3</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>3</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>2</strong></p>         <p><strong>2</strong></p>         <p><strong>16</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>5</strong></p>         <p><strong>3</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>3</strong></p>         <p><strong>2</strong></p>         <p><strong>3</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>249,05</strong></p>         <p><strong>261,51</strong></p>         <p><strong>274,58</strong></p>         <p><strong>288,31</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>204,90</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>237,19</strong></p>         <p><strong>249,05</strong></p>         <p><strong>261,51</strong></p>         <p><strong>274,58</strong></p>         <p><strong>288,31</strong></p>         <p><strong>317,86</strong></p>         <p><strong>386,37</strong></p>         <p><strong>168,57</strong></p>         <p><strong>204,90</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>237,19</strong></p>         <p><strong>350,44</strong></p>         <p><strong>168,57</strong></p>         <p><strong>225,90</strong></p>         <p><strong>168,57</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>237,19</strong></p>         <p><strong>249,05</strong></p>         <p><strong>274,58</strong></p>         <p><strong>288,31</strong></p>         <p><strong>350,44</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>194,14</strong></p>         <p><strong>168,57</strong></p>         <p><strong>225,90</strong></p>         <p><strong>317,86</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>204,90</strong></p>         <p><strong>249,05</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>350,44</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>215,14</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>498,10</strong></p>         <p><strong>523,02</strong></p>         <p><strong>274,58</strong></p>         <p><strong>288,31</strong></p>         <p><strong>2.359,98</strong></p>         <p><strong>1.358,98</strong></p>         <p><strong>409,80</strong></p>         <p><strong>215,14</strong></p>         <p><strong>1.355,40</strong></p>         <p><strong>474,38</strong></p>         <p><strong>996,20</strong></p>         <p><strong>784,53</strong></p>         <p><strong>274,58</strong></p>         <p><strong>288,31</strong></p>         <p><strong>317,86</strong></p>         <p><strong>772,74</strong></p>         <p><strong>505,71</strong></p>         <p><strong>204,90</strong></p>         <p><strong>215,14</strong></p>         <p><strong>451,80</strong></p>         <p><strong>237,19</strong></p>         <p><strong>350,44</strong></p>         <p><strong>337,14</strong></p>         <p><strong>451,80</strong></p>         <p><strong>337,14</strong></p>         <p><strong>2.697,12</strong></p>         <p><strong>194,14</strong></p>         <p><strong>430,28</strong></p>         <p><strong>1.129,50</strong></p>         <p><strong>711,57</strong></p>         <p><strong>249,05</strong></p>         <p><strong>274,58</strong></p>         <p><strong>288,31</strong></p>         <p><strong>350,44</strong></p>         <p><strong>215,14</strong></p>         <p><strong>677,70</strong></p>         <p><strong>388,28</strong></p>         <p><strong>505,71</strong></p>         <p><strong>225,90</strong></p>         <p><strong>635,72</strong></p>         <p><strong>168,57</strong></p>         <p><strong>388,28</strong></p>         <p><strong>204,90</strong></p>         <p><strong>249,05</strong></p>         <p><strong>337,14</strong></p>         <p><strong>194,14</strong></p>         <p><strong>350,44</strong></p>         <p><strong>337,14</strong></p>         <p><strong>388,28</strong></p>         <p><strong>215,14</strong></p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3393,16 +3271,11 @@ DIVISÃO DE RECURSOS HUMANOS **PÁGINA: 8**
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| **OFTALMOLOGISTA** **OFTALMOLOGISTA** **OFTALMOLOGISTA** **PNEUMOLOGISTA** **PNEUMOLOGISTA** **OTORRINOLARINGOLOGISTA** **ORTOPEDISTA** **ORTOPEDISTA** **ORTOPEDISTA** **ORTOPEDISTA** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CIRURGIÃO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **CLÍNICO GERAL** **PATOLOGISTA** **DERMATOLOGISTA** **DERMATOLOGISTA** **DERMATOLOGISTA** **INFECTOLOGISTA** **INFECTOLOGISTA** **INFECTOLOGISTA** **ENGENHEIRO SANITARISTA** **ENGENHEIRO SANITARISTA** **PROFESSOR PE-5** **PROFESSOR PS-2** **PROFESSOR PS-3** **PROFESSOR PS-4** **AG ADMINISTRATIVO A** | 8 40 **12 40** **14 40** **6 40** **7 40** **11 40** **1 40** **5 40** **9 40** **12 40** **1 40** **3 40** **4 40** **6 40** **7 40** **8 40** **9 40** **10 40** **11 40** **14 40** **1 40** **4 40** **5 40** **6 40** **7 40** **8 40** **9 40** **10 40** **11 40** **4 40** **6 40** **7 40** **8 40** **1 40** **4 40** **6 40** **1 40** **7 40** **4 40** **7 40** **7 40** **4 40** **5 30** | **1** **1** **1** **1** **1** **2** **4** **1** **4** **2** **36** **1** **2** **6** **6** **7** **1** **1** **1** **1** **51** **11** **3** **4** **9** **8** **7** **3** **3** **1** **1** **1** **5** **2** **6** **1** **1** **1** **1** **1** **1** **2** **1** | **237,19** **288,31** **317,86** **215,14** **225,90** **274,58** **168,57** **204,90** **249,05** **288,31** **168,58** **185,85** **194,14** **215,14** **225,90** **237,19** **249,05** **261,51** **274,58** **217,86** **168,57** **194,14** **204,90** **215,14** **225,90** **237,19** **249,05** **261,51** **274,58** **194,14** **215,14** **225,90** **237,19** **168,57** **194,14** **215,14** **168,57** **225,90** **260,13** **144,45** **159,73** **161,36** **136,60** | **237,19** **288,31** **317,86** **215,14** **225,90** **549,16** **674,28** **204,90** **996,20** **576,62** **6.068,52** **185,85** **388,28** **1.290,84** **1.355,40** **1.660,33** **249,05** **261,51** **274,58** **317,86** **8.597,07** **2.135,54** **614,70** **1.075,70** **2.033,10** **1.897,52** **1.743,35** **784,53** **823,74** **194,14** **215,15** **225,90** **1.185,95** **337,14** **1.164,84** **215,14** **168,57** **225,90** **260,13** **144,45** **159,73** **322,72** **136,60** |
-| TOTAL........................... 5256 759.112,45 |  |  |  |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>OFTALMOLOGISTA</strong></p>         <p><strong>OFTALMOLOGISTA</strong></p>         <p><strong>OFTALMOLOGISTA</strong></p>         <p><strong>PNEUMOLOGISTA</strong></p>         <p><strong>PNEUMOLOGISTA</strong></p>         <p><strong>OTORRINOLARINGOLOGISTA</strong></p>         <p><strong>ORTOPEDISTA</strong></p>         <p><strong>ORTOPEDISTA</strong></p>         <p><strong>ORTOPEDISTA</strong></p>         <p><strong>ORTOPEDISTA</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CIRURGIÃO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>CLÍNICO GERAL</strong></p>         <p><strong>PATOLOGISTA</strong></p>         <p><strong>DERMATOLOGISTA</strong></p>         <p><strong>DERMATOLOGISTA</strong></p>         <p><strong>DERMATOLOGISTA</strong></p>         <p><strong>INFECTOLOGISTA</strong></p>         <p><strong>INFECTOLOGISTA</strong></p>         <p><strong>INFECTOLOGISTA</strong></p>         <p><strong>ENGENHEIRO SANITARISTA</strong></p>         <p><strong>ENGENHEIRO SANITARISTA</strong></p>         <p><strong>PROFESSOR PE-5</strong></p>         <p><strong>PROFESSOR PS-2</strong></p>         <p><strong>PROFESSOR PS-3</strong></p>         <p><strong>PROFESSOR PS-4</strong></p>         <p><strong>AG ADMINISTRATIVO </strong>          <strong>A</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p>8 40</p>         <p><strong>12 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>5 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>12 40</strong></p>         <p><strong>1 40</strong> </p>         <p><strong>3 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>5 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong> </p>         <p><strong>9 40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>1 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>5 30</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>4</strong></p>         <p><strong>1</strong></p>         <p><strong>4</strong></p>         <p><strong>2</strong></p>         <p><strong>36</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>6</strong></p>         <p><strong>6</strong></p>         <p><strong>7</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>51</strong></p>         <p><strong>11</strong></p>         <p><strong>3</strong></p>         <p><strong>4</strong></p>         <p><strong>9</strong></p>         <p><strong>8</strong></p>         <p><strong>7</strong></p>         <p><strong>3</strong></p>         <p><strong>3</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>5</strong></p>         <p><strong>2</strong></p>         <p><strong>6</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>       </td>       <td>         <p><br></p>         <p><strong>237,19</strong></p>         <p><strong>288,31</strong></p>         <p><strong>317,86</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>274,58</strong></p>         <p><strong>168,57</strong></p>         <p><strong>204,90</strong></p>         <p><strong>249,05</strong></p>         <p><strong>288,31</strong></p>         <p><strong>168,58</strong></p>         <p><strong>185,85</strong></p>         <p><strong>194,14</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>237,19</strong></p>         <p><strong>249,05</strong></p>         <p><strong>261,51</strong></p>         <p><strong>274,58</strong></p>         <p><strong>217,86</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>204,90</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>237,19</strong></p>         <p><strong>249,05</strong></p>         <p><strong>261,51</strong></p>         <p><strong>274,58</strong></p>         <p><strong>194,14</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>237,19</strong></p>         <p><strong>168,57</strong></p>         <p><strong>194,14</strong></p>         <p><strong>215,14</strong></p>         <p><strong>168,57</strong></p>         <p><strong>225,90</strong></p>         <p><strong>260,13</strong></p>         <p><strong>144,45</strong></p>         <p><strong>159,73</strong></p>         <p><strong>161,36</strong></p>         <p><strong>136,60</strong></p>       </td>       <td>         <p><br></p>         <p><strong>237,19</strong></p>         <p><strong>288,31</strong></p>         <p><strong>317,86</strong></p>         <p><strong>215,14</strong></p>         <p><strong>225,90</strong></p>         <p><strong>549,16</strong></p>         <p><strong>674,28</strong></p>         <p><strong>204,90</strong></p>         <p><strong>996,20</strong></p>         <p><strong>576,62</strong></p>         <p><strong>6.068,52</strong></p>         <p><strong>185,85</strong></p>         <p><strong>388,28</strong></p>         <p><strong>1.290,84</strong></p>         <p><strong>1.355,40</strong></p>         <p><strong>1.660,33</strong></p>         <p><strong>249,05</strong></p>         <p><strong>261,51</strong></p>         <p><strong>274,58</strong></p>         <p><strong>317,86</strong></p>         <p><strong>8.597,07</strong></p>         <p><strong>2.135,54</strong></p>         <p><strong>614,70</strong></p>         <p><strong>1.075,70</strong></p>         <p><strong>2.033,10</strong></p>         <p><strong>1.897,52</strong></p>         <p><strong>1.743,35</strong></p>         <p><strong>784,53</strong></p>         <p><strong>823,74</strong></p>         <p><strong>194,14</strong></p>         <p><strong>215,15</strong></p>         <p><strong>225,90</strong></p>         <p><strong>1.185,95</strong></p>         <p><strong>337,14</strong></p>         <p><strong>1.164,84</strong></p>         <p><strong>215,14</strong></p>         <p><strong>168,57</strong></p>         <p><strong>225,90</strong></p>         <p><strong>260,13</strong></p>         <p><strong>144,45</strong></p>         <p><strong>159,73</strong></p>         <p><strong>322,72</strong></p>         <p><strong>136,60</strong></p>       </td>     </tr>     <tr>       <td>         <p>TOTAL...........................          5256                                                   759.112,45</p>       </td>     </tr>   </tbody> </table>
 
 **Sub folha:01**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** | **2 40** **3 40** **4 40** | **1** **2** **2** | **93,28** **97,95** **102,84** | **93,28** **195,90** **205,68** |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>2 40</strong></p>         <p><strong>3 40</strong></p>         <p><strong>4 40</strong></p>       </td>       <td>         <p><br></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>2</strong></p>       </td>       <td>         <p><br></p>         <p><strong>93,28</strong></p>         <p><strong>97,95</strong></p>         <p><strong>102,84</strong></p>         <p><br></p>       </td>       <td>         <p><br></p>         <p><strong>93,28</strong></p>         <p><strong>195,90</strong></p>         <p><strong>205,68</strong></p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3414,9 +3287,7 @@ DIVISÃO DE RECURSOS HUMANOS **PÁGINA: 9**
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **AUX OP SERV DIVERSOS** **ART MECÂNICA** **DATILÓGRAFO** **DATILÓGRAFO** **DATILÓGRAFO** **AUX. ENFERMAGEM** **AUX. ENFERMAGEM** **AUX. ENFERMAGEM** **AUX. ENFERMAGEM** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **AGENTE SAÚDE PÚBLICA** **MOTORISTA OFICIAL** **MOTORISTA OFICIAL** **MOTORISTA OFICIAL** **MOTORISTA OFICIAL** **MOTORISTA OFICIAL** **MOTORISTA OFICIAL** **MOTORISTA OFICIAL** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **AG. ADMINISTRATIVO** **TEC. DE LABORATÓRIO** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TEC. CONTABILIDADE** **TECNL EM HEVEICULTURA** **NUTRICIONISTA** | 5 40 **6 40** **7 40** **9 40** **10 40** **13 40** **14 40** **8 40** **4 40** **7 40** **8 40** **6 40** **7 40** **9 40** **14 40** **2 40** **4 40** **6 40** **7 40** **8 40** **10 40** **11 40** **13 40** **2 40** **4 40** **6 40** **7 40** **8 40** **9 40** **14 40** **4 40** **5 40** **6 40** **7 40** **8 40** **9 40** **10 40** **12 40** **14 40** **8 40** **7 40** **8 40** **9 40** **10 40** **11 40** **12 40** **13 40** **14 40** **8 40** **4 40** | **6** **1** **3** **4** **1** **1** **1** **1** **5** **1** **2** **1** **1** **1** **1** **5** **1** **2** **1** **1** **1** **1** **2** **1** **2** **2** **1** **2** **1** **1** **6** **3** **3** **5** **6** **4** **1** **2** **1** **2** **1** **1** **1** **1** **1** **1** **1** **1** **1** **1** | **107,99** **113,38** **119,05** **131,26** **137,82** **159,54** **167,52** **125,01** **113,12** **130,95** **137,50** **124,72** **130,95** **144,38** **184,27** **106,61** **113,12** **124,72** **130,95** **137,50** **151,60** **159,18** **175,49** **106,61** **113,12** **124,72** **130,95** **137,50** **144,38** **184,27** **130.09** **136,60** **143,43** **150,60** **158,13** **166,04** **174,34** **192,21** **211,91** **158,13** **150,60** **158,13** **166,04** **174,34** **183,06** **192,21** **201,82** **211,91** **189,76** **194,14** | **647,94** **113,38** **357,15** **525,04** **137,82** **159,54** **167,52** **125,01** **565,60** **130,95** **275,00** **124,72** **130,95** **144,38** **184,27** **533,05** **113,12** **249,44** **130,95** **137,50** **151,60** **159,18** **350,98** **106,61** **226,24** **249,44** **130,95** **275,00** **144,38** **184,27** **780,54** **409,80** **430,29** **753,00** **948,78** **664,16** **174,34** **384,42** **211,91** **316,26** **150,60** **158,13** **166,04** **174,34** **183,06** **192,21** **201,82** **211,91** **189,76** **194,14** |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>AUX OP SERV DIVERSOS</strong></p>         <p><strong>ART MECÂNICA</strong></p>         <p><strong>DATILÓGRAFO</strong></p>         <p><strong>DATILÓGRAFO</strong></p>         <p><strong>DATILÓGRAFO</strong></p>         <p><strong>AUX. ENFERMAGEM</strong></p>         <p><strong>AUX. ENFERMAGEM</strong></p>         <p><strong>AUX. ENFERMAGEM</strong> </p>         <p><strong>AUX. ENFERMAGEM</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>AGENTE SAÚDE PÚBLICA</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>MOTORISTA OFICIAL</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>AG. ADMINISTRATIVO</strong></p>         <p><strong>TEC. DE LABORATÓRIO</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TEC. CONTABILIDADE</strong></p>         <p><strong>TECNL EM HEVEICULTURA</strong></p>         <p><strong>NUTRICIONISTA</strong></p>       </td>       <td>         <p><br></p>         <p>5 40</p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>13 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong> </p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>2 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>13 40</strong></p>         <p><strong>2 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>6 40</strong> </p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>4 40</strong></p>         <p><strong>5 40</strong></p>         <p><strong>6 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>12 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>7 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>9 40</strong></p>         <p><strong>10 40</strong></p>         <p><strong>11 40</strong></p>         <p><strong>12 40</strong></p>         <p><strong>13 40</strong></p>         <p><strong>14 40</strong></p>         <p><strong>8 40</strong></p>         <p><strong>4 40</strong></p>       </td>       <td>         <p><br></p>         <p><strong>6</strong></p>         <p><strong>1</strong></p>         <p><strong>3</strong></p>         <p><strong>4</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>5</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>5</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>6</strong></p>         <p><strong>3</strong></p>         <p><strong>3</strong></p>         <p><strong>5</strong></p>         <p><strong>6</strong></p>         <p><strong>4</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>2</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>         <p><strong>1</strong></p>       </td>       <td>         <p><br></p>         <p><strong>107,99</strong></p>         <p><strong>113,38</strong></p>         <p><strong>119,05</strong></p>         <p><strong>131,26</strong></p>         <p><strong>137,82</strong></p>         <p><strong>159,54</strong></p>         <p><strong>167,52</strong></p>         <p><strong>125,01</strong></p>         <p><strong>113,12</strong></p>         <p><strong>130,95</strong></p>         <p><strong>137,50</strong></p>         <p><strong>124,72</strong></p>         <p><strong>130,95</strong></p>         <p><strong>144,38</strong></p>         <p><strong>184,27</strong></p>         <p><strong>106,61</strong></p>         <p><strong>113,12</strong></p>         <p><strong>124,72</strong></p>         <p><strong>130,95</strong></p>         <p><strong>137,50</strong></p>         <p><strong>151,60</strong></p>         <p><strong>159,18</strong></p>         <p><strong>175,49</strong></p>         <p><strong>106,61</strong></p>         <p><strong>113,12</strong></p>         <p><strong>124,72</strong></p>         <p><strong>130,95</strong></p>         <p><strong>137,50</strong></p>         <p><strong>144,38</strong></p>         <p><strong>184,27</strong></p>         <p><strong>130.09</strong></p>         <p><strong>136,60</strong></p>         <p><strong>143,43</strong></p>         <p><strong>150,60</strong></p>         <p><strong>158,13</strong></p>         <p><strong>166,04</strong></p>         <p><strong>174,34</strong></p>         <p><strong>192,21</strong></p>         <p><strong>211,91</strong></p>         <p><strong>158,13</strong></p>         <p><strong>150,60</strong></p>         <p><strong>158,13</strong></p>         <p><strong>166,04</strong></p>         <p><strong>174,34</strong></p>         <p><strong>183,06</strong></p>         <p><strong>192,21</strong></p>         <p><strong>201,82</strong></p>         <p><strong>211,91</strong></p>         <p><strong>189,76</strong></p>         <p><strong>194,14</strong></p>       </td>       <td>         <p><br></p>         <p><strong>647,94</strong></p>         <p><strong>113,38</strong></p>         <p><strong>357,15</strong></p>         <p><strong>525,04</strong></p>         <p><strong>137,82</strong></p>         <p><strong>159,54</strong></p>         <p><strong>167,52</strong></p>         <p><strong>125,01</strong></p>         <p><strong>565,60</strong></p>         <p><strong>130,95</strong></p>         <p><strong>275,00</strong></p>         <p><strong>124,72</strong></p>         <p><strong>130,95</strong></p>         <p><strong>144,38</strong></p>         <p><strong>184,27</strong></p>         <p><strong>533,05</strong></p>         <p><strong>113,12</strong></p>         <p><strong>249,44</strong></p>         <p><strong>130,95</strong></p>         <p><strong>137,50</strong></p>         <p><strong>151,60</strong></p>         <p><strong>159,18</strong></p>         <p><strong>350,98</strong></p>         <p><strong>106,61</strong></p>         <p><strong>226,24</strong></p>         <p><strong>249,44</strong></p>         <p><strong>130,95</strong></p>         <p><strong>275,00</strong></p>         <p><strong>144,38</strong></p>         <p><strong>184,27</strong></p>         <p><strong>780,54</strong></p>         <p><strong>409,80</strong></p>         <p><strong>430,29</strong></p>         <p><strong>753,00</strong></p>         <p><strong>948,78</strong></p>         <p><strong>664,16</strong></p>         <p><strong>174,34</strong></p>         <p><strong>384,42</strong></p>         <p><strong>211,91</strong></p>         <p><strong>316,26</strong></p>         <p><strong>150,60</strong></p>         <p><strong>158,13</strong></p>         <p><strong>166,04</strong></p>         <p><strong>174,34</strong></p>         <p><strong>183,06</strong></p>         <p><strong>192,21</strong></p>         <p><strong>201,82</strong></p>         <p><strong>211,91</strong></p>         <p><strong>189,76</strong></p>         <p><strong>194,14</strong></p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3428,9 +3299,7 @@ DIVISÃO DE RECURSOS HUMANOS **PÁGINA: 9**
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| PSICOLOGO TEC. ASS. CULTURAIS TEC. ASS. CULTURAIS MÉDICO MÉDICO MÉDICO MÉDICO ODONTÓLOGO MÉDICO VETERINÁRIO MÉDICO VETERINÁRIO ECONOMISTA FARMACEUTICO FARMACEUTICO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ENFERMEIRO ASST SOCIAL ASST SOCIAL ASST SOCIAL BIOQUIMICO BIOQUIMICO BIOQUIMICO BIOQUIMICO FISIOTERAPEUTA FISIOTERAPEUTA BIOLOGO BIOLOGO TÉCNICO EM EDUCAÇÃO TÉCNICO EM EDUCAÇÃO PEDIATRA PEDIATRA GINECO/OBSTETRA GINECO/OBSTETRA GINECO/OBSTETRA GINECO/OBSTETRA GINECO/OBSTETRA GINECOLOGISTA PSQUIATRA PNEUMOLOGISTA CIRURGIÃO GERAL | 4 40 5 40 8 40 1 20 4 20 5 20 9 20 1 40 5 40 6 40 16 40 8 20 13 20 1 40 2 40 4 40 5 40 6 40 7 40 8 40 9 40 10 40 11 40 12 40 13 40 17 40 4 40 7 40 9 40 1 20 4 20 5 20 7 20 1 40 4 40 3 40 7 40 7 40 12 40 7 20 8 20 1 40 5 40 7 40 8 40 9 40 1 40 1 40 10 40 1 40 | 1 1 1 1 4 1 1 2 1 2 1 2 1 8 1 2 2 2 6 3 2 4 1 5 1 2 1 1 1 2 1 1 1 1 1 1 3 1 1 1 1 1 1 1 2 1 1 1 1 2 | 194,14 204,90 237,19 168,57 194,14 204,90 249,05 168,57, 204,90 215,14 350,44 237,19 302,73 168,57 177,00 194,14 204,90 215,14 225,90 237,19 249,05 261,51 274,58 288,31 302,73 367,97 194,14 225,90 249,05 168,57 194,14 204,90 225,90 168,57 194,14 185,85 225,90 225,90 288,31 225,90 237,19 168,57 204,90 225,90 237,19 249,05 168,57 168,57 261,51 168,57 | 194,14 204,90 237,19 168,57 776,56 204,90 249,05 337,14 204,90 430,28 350,44 474,38 302,73 1.348,56 177,00 388,28 409,80 430,28 1.355,40 711,57 498,10 1.046,04 274,58 1.441,55 302,73 735,94 194,14 225,90 249,05 337,14 194,14 204,90 225,90 168,57 194,14 185,85 677,70 225,90 288,31 225,90 237,19 168,57 204,90 225,90 474,38 249,05 168,57 168,57 261,51 337,14 |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>PSICOLOGO</p>         <p>TEC. ASS. CULTURAIS</p>         <p>TEC. ASS. CULTURAIS</p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>MÉDICO</p>         <p>ODONTÓLOGO</p>         <p>MÉDICO  VETERINÁRIO</p>         <p>MÉDICO  VETERINÁRIO</p>         <p>ECONOMISTA</p>         <p>FARMACEUTICO</p>         <p>FARMACEUTICO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ENFERMEIRO</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>ASST SOCIAL</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>BIOQUIMICO</p>         <p>FISIOTERAPEUTA</p>         <p>FISIOTERAPEUTA</p>         <p>BIOLOGO</p>         <p>BIOLOGO</p>         <p>TÉCNICO EM EDUCAÇÃO</p>         <p>TÉCNICO EM EDUCAÇÃO</p>         <p>PEDIATRA</p>         <p>PEDIATRA</p>         <p>GINECO/OBSTETRA</p>         <p>GINECO/OBSTETRA</p>         <p>GINECO/OBSTETRA</p>         <p>GINECO/OBSTETRA</p>         <p>GINECO/OBSTETRA</p>         <p>GINECOLOGISTA</p>         <p>PSQUIATRA</p>         <p>PNEUMOLOGISTA</p>         <p>CIRURGIÃO GERAL</p>       </td>       <td>         <p>4 40</p>         <p>5 40</p>         <p>8 40</p>         <p>1 20</p>         <p>4 20</p>         <p>5 20</p>         <p>9 20</p>         <p>1 40</p>         <p>5 40</p>         <p>6 40</p>         <p>16 40</p>         <p>8 20</p>         <p>13 20</p>         <p>1 40</p>         <p>2 40</p>         <p>4 40</p>         <p>5 40</p>         <p>6 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>10 40</p>         <p>11 40</p>         <p>12 40</p>         <p>13 40</p>         <p>17 40</p>         <p>4 40</p>         <p>7 40</p>         <p>9 40</p>         <p>1 20</p>         <p>4 20</p>         <p>5 20</p>         <p>7 20</p>         <p>1 40</p>         <p>4 40</p>         <p>3 40</p>         <p>7 40</p>         <p>7 40</p>         <p>12 40</p>         <p>7 20</p>         <p>8 20</p>         <p>1 40</p>         <p>5 40</p>         <p>7 40</p>         <p>8 40</p>         <p>9 40</p>         <p>1 40</p>         <p>1 40</p>         <p>10 40</p>         <p>1 40 </p>         <p><br></p>       </td>       <td>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>4</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>8</p>         <p>1</p>         <p>2</p>         <p>2</p>         <p>2</p>         <p>6</p>         <p>3</p>         <p>2</p>         <p>4</p>         <p>1</p>         <p>5</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>3</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>1</p>         <p>2</p>       </td>       <td>         <p>194,14</p>         <p>204,90</p>         <p>237,19</p>         <p>168,57</p>         <p>194,14</p>         <p>204,90</p>         <p>249,05</p>         <p>168,57,</p>         <p>204,90</p>         <p>215,14</p>         <p>350,44</p>         <p>237,19</p>         <p>302,73</p>         <p>168,57</p>         <p>177,00</p>         <p>194,14</p>         <p>204,90</p>         <p>215,14</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>261,51</p>         <p>274,58</p>         <p>288,31</p>         <p>302,73</p>         <p>367,97</p>         <p>194,14</p>         <p>225,90</p>         <p>249,05</p>         <p>168,57</p>         <p>194,14</p>         <p>204,90</p>         <p>225,90</p>         <p>168,57</p>         <p>194,14</p>         <p>185,85</p>         <p>225,90</p>         <p>225,90</p>         <p>288,31</p>         <p>225,90</p>         <p>237,19</p>         <p>168,57</p>         <p>204,90</p>         <p>225,90</p>         <p>237,19</p>         <p>249,05</p>         <p>168,57</p>         <p>168,57</p>         <p>261,51</p>         <p>168,57</p>         <p><br></p>       </td>       <td>         <p>194,14</p>         <p>204,90</p>         <p>237,19</p>         <p>168,57</p>         <p>776,56</p>         <p>204,90</p>         <p>249,05</p>         <p>337,14</p>         <p>204,90</p>         <p>430,28</p>         <p>350,44</p>         <p>474,38</p>         <p>302,73</p>         <p>1.348,56</p>         <p>177,00</p>         <p>388,28</p>         <p>409,80</p>         <p>430,28</p>         <p>1.355,40</p>         <p>711,57</p>         <p>498,10</p>         <p>1.046,04</p>         <p>274,58</p>         <p>1.441,55</p>         <p>302,73</p>         <p>735,94</p>         <p>194,14</p>         <p>225,90</p>         <p>249,05</p>         <p>337,14</p>         <p>194,14</p>         <p>204,90</p>         <p>225,90</p>         <p>168,57</p>         <p>194,14</p>         <p>185,85</p>         <p>677,70</p>         <p>225,90</p>         <p>288,31</p>         <p>225,90</p>         <p>237,19</p>         <p>168,57</p>         <p>204,90</p>         <p>225,90</p>         <p>474,38</p>         <p>249,05</p>         <p>168,57</p>         <p>168,57</p>         <p>261,51</p>         <p>337,14</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II — SIARH (RHDCOSA) – SISTEMA INTEGRADO ADMINISTRATIVO DE RH DATA: 09/12/99
 
@@ -3442,177 +3311,25 @@ DIVISÃO DE RECURSOS HUMANOS **PÁGINA: 9**
 
 **ÓRGÃO: 19 SECRETARIA DE ESTADO DE SAÚDE**
 
-| **CARGO** | **REF HOR** | **QTD** | **VENCIMENTO** | **TOTAL** |
-| --- | --- | --- | --- | --- |
-| CLÍNICO GERAL CLÍNICO GERAL DERMATOLOGISTA ENGENHEIRO SANITARISTA | 1 40 4 40 11 40 4 40 | 7 1 1 1 | 168,57 194,14 274,58 194,14 | 1.179,99 194,14 274,58 194,14 |
-| TOTAL................................. 199 35.513,53 |  |  |  |  |
-| Sub Folha: 02 MÉDICO GINECOLOGISTA | 4 20 5 40 | 2 1 | 194,14 204,90 | 388,28 204,90 |
-| TOTAL................................. 3 593,18 |  |  |  |  |
-| Sub folha: 4 |  |  |  |  |
-| TOTAL................................. 0 0,00 |  |  |  |  |
-| Sub folha: 07 GINECO/OBSTETRA | 4 40 | 1 | 194,14 | 194,14 |
-| TOTAL................................. 1 194,14 |  |  |  |  |
-| Sub folha: 19 AUX. ENFERMAGEM ODONTOLOGO | 10 40 7 40 | 1 1 | 251,60 225,90 | 151,60 225,90 |
-| TOTAL................................. 2 377,50 |  |  |  |  |
-| TOTAL GERAL .................... 5461 795.790,80 |  |  |  |  |
+<table>   <tbody>     <tr>       <td>         <p><strong>CARGO</strong></p>       </td>       <td>         <p><strong>REF</strong>  <strong>HOR</strong></p>       </td>       <td>         <p><strong>QTD</strong></p>       </td>       <td>         <p><strong>VENCIMENTO</strong></p>       </td>       <td>         <p><strong>TOTAL</strong></p>       </td>     </tr>     <tr>       <td>         <p>CLÍNICO GERAL</p>         <p>CLÍNICO GERAL</p>         <p>DERMATOLOGISTA</p>         <p>ENGENHEIRO SANITARISTA</p>       </td>       <td>         <p>1 40</p>         <p>4 40</p>         <p>11 40</p>         <p>4 40</p>       </td>       <td>         <p>7</p>         <p>1</p>         <p>1</p>         <p>1</p>       </td>       <td>         <p>168,57</p>         <p>194,14</p>         <p>274,58</p>         <p>194,14</p>       </td>       <td>         <p>1.179,99</p>         <p>194,14</p>         <p>274,58</p>         <p>194,14</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>TOTAL.................................     199                                                           35.513,53</p>       </td>     </tr>     <tr>       <td>         <p>Sub Folha:  02</p>         <p>MÉDICO </p>         <p>GINECOLOGISTA</p>       </td>       <td>         <p><br></p>         <p>4 20</p>         <p>5 40</p>       </td>       <td>         <p><br></p>         <p>2 </p>         <p>1</p>       </td>       <td>         <p><br></p>         <p>194,14</p>         <p>204,90</p>       </td>       <td>         <p><br></p>         <p>388,28</p>         <p>204,90</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>             TOTAL.................................     3                                                                  593,18</p>       </td>     </tr>     <tr>       <td>         <p>Sub folha: 4 </p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>             TOTAL.................................     0                                                                      0,00</p>       </td>     </tr>     <tr>       <td>         <p>Sub folha: 07</p>         <p>GINECO/OBSTETRA</p>       </td>       <td>         <p><br></p>         <p>4 40 </p>       </td>       <td>         <p><br></p>         <p>1</p>       </td>       <td>         <p><br></p>         <p>194,14</p>       </td>       <td>         <p><br></p>         <p>194,14</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>             TOTAL.................................     1                                                                  194,14</p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p>Sub folha: 19</p>         <p>AUX. ENFERMAGEM</p>         <p>ODONTOLOGO</p>       </td>       <td>         <p><br></p>         <p>10 40</p>         <p>7 40</p>       </td>       <td>         <p><br></p>         <p>1</p>         <p>1</p>       </td>       <td>         <p><br></p>         <p>251,60</p>         <p>225,90</p>       </td>       <td>         <p><br></p>         <p>151,60</p>         <p>225,90</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p>             TOTAL.................................    2                                                                  377,50</p>       </td>     </tr>     <tr>       <td>         <p><br></p>         <p> TOTAL GERAL ....................    5461                                                     795.790,80</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO III — CARGOS COMISSIONADOS E FUNÇÕES GRATIFICADAS
 
-| **Cargos Comissionados** |
-| --- |
-| Direção Assessoria Superior – DAS |
-| 06 - DAS–4 R$ 3.000,00 |
-| **10 - DAS–3 R$ 2.100,00** |
-| **12 - DAS–2 R$ 1.470,00** |
-| 23 - DAS–1 R$ 1.030,00 |
-| **Funções Gratificadas – Preenchidas apenas por servidor do quadro efetivo** |
-| 18 - Função Gratificada 5 - R$ 500,00 |
-| 15 - Função Gratificada 4 - R$ 400,00 |
-| 09 - Função Gratificada 3 - R$ 300,00 |
-| 04 - Função Gratificada 2 - R$ 200,00 |
-| **08 - Função Gratificada 1 - R$ 100,00** |
-| **Relação dos cargos comissionados e funções gratificadas** |
-| **Secretário de Estado** |
-| Chefia de Gabinete |
-| Assessoria Jurídica |
-| Assessoria Técnica |
-| Chefe de Seção de TFD |
-| Chefe de Seção de Protocolo |
-| Coordenadoria de Recursos Humanos e Educação em Saúde |
-| Diretor do Lacen |
-| Diretor do Hemoacre. |
-| **Diretor- Geral** |
-| Chefia de Gabinete |
-| Assessoria Técnica |
-| **Chefe do Departamento Setorial de Administração** |
-| Coordenador de Material, Patrimônio e Controle |
-| Coordenador Setorial de Pessoal |
-| Coordenador de Registros de Funcionários |
-| Coordenador Setorial de Transporte |
-| Chefe de Seção de Limpeza, Conservação e Serviços Gerais |
-| Chefe de Seção de Orçamento |
-| Chefe de Seção de Almoxarifado |
-| Chefe de Seção de Medicamentos e Insumos |
-| Chefe de Seção de Serviços Gráficos |
-| Chefe de Seção de Reprografia |
-| **Chefe de Departamento de Assistência Médico Hospitalar** |
-| **Assessoria Administrativa** |
-| Chefe de Seção de Gerenciamento de Leitos |
-| Chefe de Seção de Órtese e Prótese |
-| Diretor da Maternidade Bárbara Heliodora |
-| Diretor-Geral do Hospital Distrital |
-| Diretor Hospital Infantil |
-| Diretor Hospital Geral de Rio Branco |
-| Diretor Hospital de Cruzeiro do Sul |
-| Diretor Hospital de Plácido de Castro |
-| Diretor Hospital de Xapuri |
-| Diretor Hospital de Mâncio Lima |
-| Diretor Hospital de Manoel Urbano |
-| Diretor Hospital de Brasiléia |
-| Diretor Hospital Ary Rodrigues |
-| Diretor Colônia Ernani Agrícola |
-| Diretor Hospital de Sena Madureira |
-| Diretor Unidade Mista de Assis Brasil |
-| Diretor Hospital de Tarauacá |
-| Diretor Hospital de Feijó |
-| **Chefe de Departamento de Ações Básicas de Saúde** |
-| Assessor Administrativo |
-| Assessor Técnico |
-| Coordenador de Vigilância Sanitária |
-| Chefe de Seção de Produtos |
-| Chefe de Seção de Serviços |
-| Coordenador de Vigilância Epidemiológica |
-| Chefe de Seção de Zoonoses e controle de Vetores |
-| Chefe de Seção de Controle de Doenças Imunopreviníveis |
-| Chefe de Seção Produtos Imunobiológicos |
-| Chefe de Seção de Microbactérias |
-| Chefe de Seção de DST/AIDS |
-| Coordenador de Vigilância Sanitária |
-| Chefe de Seção de Produtos |
-| Chefe de Seção de Saneamento e Meio Ambiente |
-| Chefe de Seção de Serviços |
-| Coordenador de Programas Especiais |
-| **Chefe de Seção de Saúde Mental** |
-| Chefe de Seção da Saúde do Idoso |
-| **Chefe de Seção da Saúde do Trabalhador** |
-| **Coordenador de Saúde Comunitária** |
-| Chefe de Seção do PACS/PSF |
-| Chefe de Seção Materno Infantil |
-| Chefe de Seção Saúde Escolar |
-| Chefe de Seção do SISVAN |
-| Chefe de Seção de Prevenção do Câncer |
-| Assessor Técnico |
-| Assessor Administrativo |
-| Coordenadoria de Centros e Postos |
-| **Chefe de Seção Técnica** |
-| Chefe de Seção Administrativa |
-| Coordenador de Centro de Saúde das Placas |
-| Coordenador de Centro de Saúde da Vila Ivonete |
-| Coordenador de Centro de Saúde Eduardo Assmar |
-| Coordenador de Centro de Saúde A. Hidalgo de Lima |
-| Coordenador de Centro de Saúde Ary Rodrigues |
-| Coordenador de Centro de Saúde José Barral y Barral |
-| Coordenador de Centro de Saúde São Francisco |
-| Coordenador de Centro de Saúde Cidade Nova |
-| Coordenador de Centro de Saúde Souza Araújo |
-| Coordenador de Centro de Saúde Gentil Perdomo |
-| Coordenador de Centro de Saúde Tucumã |
-| Coordenador de Centro de Saúde Roney Meireles |
-| Coordenador de Centro de Saúde Xapuri |
-| **Coordenador de Centro de Saúde Capixaba** |
-| Coordenador de Centro de Saúde Tarauacá |
-| **Coordenador de Centro de Saúde Sena Madureira** |
-| Coordenador de Centro de Saúde Acrelândia |
-| Coordenador de Centro de Saúde Cruzeiro do Sul |
-| Coordenador de Centro de Saúde Epitaciolândia |
-| Coordenador de Centro de Saúde Oswaldo Cruz |
-| Coordenador de Centro de Saúde Humaitá |
-| Coordenador de Centro de Saúde Vila Acre |
-| **Chefe de Departamento de Controle e Avaliação** |
-| Assessoria Técnica |
-| Coordenadoria Técnica |
-| **Chefe de Departamento Setorial de Planejamento** |
-| Assessoria Técnica |
-| **Chefe de Departamento Setorial de Finanças** |
-| Assessoria Técnica |
-| **Chefe de Seção de Orçamento** |
-| Chefe de Seção de Compras |
+<table>   <tbody>     <tr>       <td>         <p><strong>Cargos Comissionados</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Direção Assessoria Superior – DAS </p>       </td>     </tr>     <tr>       <td>         <p>06 - DAS–4    R$ 3.000,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>10 - DAS–3</strong>    <strong>R$ 2.100,00</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>12 - DAS–2</strong>    <strong>R$ 1.470,00</strong></p>       </td>     </tr>     <tr>       <td>         <p>23 - DAS–1    R$ 1.030,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>Funções Gratificadas – Preenchidas apenas por servidor do quadro efetivo</strong></p>       </td>     </tr>     <tr>       <td>         <p>18 - Função Gratificada 5 -  R$ 500,00</p>       </td>     </tr>     <tr>       <td>         <p>15 - Função Gratificada 4 -  R$ 400,00</p>       </td>     </tr>     <tr>       <td>         <p>09 - Função Gratificada 3 -  R$ 300,00</p>       </td>     </tr>     <tr>       <td>         <p>04 - Função Gratificada 2  - R$ 200,00</p>       </td>     </tr>     <tr>       <td>         <p><strong>08 - Função Gratificada 1</strong>  <strong>- R$ 100,00</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Relação dos cargos comissionados e funções gratificadas</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Secretário de Estado</strong> </p>       </td>     </tr>     <tr>       <td>         <p>Chefia de Gabinete</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Jurídica</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de TFD</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Protocolo</p>       </td>     </tr>     <tr>       <td>         <p>Coordenadoria de Recursos Humanos e Educação em Saúde</p>       </td>     </tr>     <tr>       <td>         <p>Diretor do Lacen </p>       </td>     </tr>     <tr>       <td>         <p>Diretor do Hemoacre.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Diretor- Geral</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefia de Gabinete</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica </p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe do</strong> <strong>Departamento Setorial de Administração</strong></p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Material, Patrimônio e Controle</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador Setorial de Pessoal</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Registros de Funcionários</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador Setorial de Transporte</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Limpeza, Conservação e Serviços Gerais</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Orçamento</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Almoxarifado</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Medicamentos e Insumos</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Serviços Gráficos </p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Reprografia</p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de</strong> <strong>Departamento de Assistência Médico Hospitalar</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>Assessoria Administrativa</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Gerenciamento de Leitos</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Órtese e Prótese</p>       </td>     </tr>     <tr>       <td>         <p>Diretor da Maternidade Bárbara Heliodora</p>       </td>     </tr>     <tr>       <td>         <p>Diretor-Geral do  Hospital Distrital</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital Infantil</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital Geral de Rio Branco</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Cruzeiro do Sul</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Plácido de Castro</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Xapuri</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Mâncio Lima</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Manoel Urbano</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Brasiléia</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital Ary Rodrigues</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Colônia Ernani  Agrícola</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Sena Madureira</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Unidade Mista de Assis Brasil</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Tarauacá</p>       </td>     </tr>     <tr>       <td>         <p>Diretor Hospital de Feijó</p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de</strong> <strong>Departamento de Ações Básicas de Saúde</strong></p>       </td>     </tr>     <tr>       <td>         <p>Assessor Administrativo</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Vigilância Sanitária</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Produtos</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Serviços</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Vigilância Epidemiológica</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Zoonoses e controle de Vetores</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Controle de Doenças Imunopreviníveis</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção Produtos Imunobiológicos</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Microbactérias</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de DST/AIDS   </p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Vigilância Sanitária </p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Produtos</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Saneamento e Meio Ambiente</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Serviços </p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Programas Especiais</p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de Seção de Saúde Mental</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção da Saúde do Idoso</p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de Seção da Saúde do Trabalhador </strong> </p>       </td>     </tr>     <tr>       <td>         <p><strong>Coordenador de Saúde Comunitária</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção do PACS/PSF</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção Materno Infantil</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção Saúde Escolar</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção do SISVAN</p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Prevenção do Câncer</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Técnico</p>       </td>     </tr>     <tr>       <td>         <p>Assessor Administrativo </p>       </td>     </tr>     <tr>       <td>         <p>Coordenadoria de Centros e Postos </p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de Seção Técnica</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção Administrativa</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde das Placas</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde da Vila Ivonete</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Eduardo Assmar</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde A. Hidalgo de Lima</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Ary Rodrigues</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde José Barral y Barral</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde São Francisco</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Cidade Nova</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Souza Araújo</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Gentil Perdomo</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Tucumã</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Roney Meireles</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Xapuri</p>       </td>     </tr>     <tr>       <td>         <p><strong>Coordenador de Centro de Saúde Capixaba</strong></p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Tarauacá</p>       </td>     </tr>     <tr>       <td>         <p><strong>Coordenador de Centro de Saúde Sena Madureira</strong></p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Acrelândia</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Cruzeiro do Sul</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Epitaciolândia</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Oswaldo Cruz</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Humaitá</p>       </td>     </tr>     <tr>       <td>         <p>Coordenador de Centro de Saúde Vila Acre</p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de</strong> <strong>Departamento de Controle e Avaliação</strong></p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica</p>       </td>     </tr>     <tr>       <td>         <p>Coordenadoria Técnica </p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de Departamento Setorial de Planejamento</strong>					</p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica </p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de Departamento Setorial de Finanças</strong></p>       </td>     </tr>     <tr>       <td>         <p>Assessoria Técnica</p>       </td>     </tr>     <tr>       <td>         <p><strong>Chefe de Seção de Orçamento</strong></p>       </td>     </tr>     <tr>       <td>         <p>Chefe de Seção de Compras</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO IV — PCCR
 
 **TABELA DE VENCIMENTO BASE**
 
-| **Grupos** | **Níveis** | **Estágios de Vencimento** |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-|  | **Salariais** | **A** | **B** | **C** | **D** |
+<table>   <tbody>     <tr>       <td>         <p><strong>Grupos</strong></p>       </td>       <td>         <p><strong>Níveis</strong></p>       </td>       <td>         <p><strong>Estágios de Vencimento</strong></p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p><strong>Salariais</strong></p>       </td>       <td>         <p><strong>A</strong></p>       </td>       <td>         <p><strong>B</strong></p>       </td>       <td>         <p><strong>C</strong></p>       </td>       <td>         <p><strong>D</strong></p>       </td>     </tr>   </tbody> </table>
 
-| **IV** | 20 | 2.619,45 | 2.750,42 | 2.887,94 | 3.032,34 |
-| --- | --- | --- | --- | --- | --- |
-| **Técnicos** | 19 | 2.155,03 | 2.262,78 | 2.375,92 | 2.494,71 |
-| **da Saúde** | 18 | 1.772,95 | 1.861,59 | 1.954,67 | 2.052,41 |
-| Nível Superior | 17 | 1.458,61 | 1.531,54 | 1.608,11 | 1.688,52 |
-|  | 16 | 1.200,00 | 1.260,00 | 1.323,00 | 1.389,15 |
+<table>   <tbody>     <tr>       <td>         <p><strong>IV</strong></p>       </td>       <td>         <p>20</p>       </td>       <td>         <p>2.619,45</p>       </td>       <td>         <p>2.750,42</p>       </td>       <td>         <p>2.887,94</p>       </td>       <td>         <p>3.032,34</p>       </td>     </tr>     <tr>       <td>         <p><strong>Técnicos</strong></p>       </td>       <td>         <p>19</p>       </td>       <td>         <p>2.155,03</p>       </td>       <td>         <p>2.262,78</p>       </td>       <td>         <p>2.375,92</p>       </td>       <td>         <p>2.494,71</p>       </td>     </tr>     <tr>       <td>         <p><strong>da Saúde</strong></p>       </td>       <td>         <p>18</p>       </td>       <td>         <p>1.772,95</p>       </td>       <td>         <p>1.861,59</p>       </td>       <td>         <p>1.954,67</p>       </td>       <td>         <p>2.052,41</p>       </td>     </tr>     <tr>       <td>         <p>Nível Superior</p>       </td>       <td>         <p>17</p>       </td>       <td>         <p>1.458,61</p>       </td>       <td>         <p>1.531,54</p>       </td>       <td>         <p>1.608,11</p>       </td>       <td>         <p>1.688,52</p>       </td>     </tr>     <tr>       <td>         <p><br></p>       </td>       <td>         <p>16</p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.260,00</p>       </td>       <td>         <p>1.323,00</p>       </td>       <td>         <p>1.389,15</p>       </td>     </tr>   </tbody> </table>
 
-| **III** | 15 | 873,15 | 916,81 | 962,65 | 1.010,78 |
-| --- | --- | --- | --- | --- | --- |
-| **Assistentes** | 14 | 718,34 | 754,26 | 791,97 | 831,57 |
-| **da Saúde** | 13 | 590,98 | 620,53 | 651,56 | 684,14 |
-| 2º Grau/ | 12 | 486,20 | 510,51 | 536,04 | 562,84 |
-| Técnico | 11 | 400,00 | 420,00 | 441,00 | 463,05 |
+<table>   <tbody>     <tr>       <td>         <p><strong>III</strong></p>       </td>       <td>         <p>15</p>       </td>       <td>         <p>873,15</p>       </td>       <td>         <p>916,81</p>       </td>       <td>         <p>962,65</p>       </td>       <td>         <p>1.010,78</p>       </td>     </tr>     <tr>       <td>         <p><strong>Assistentes</strong></p>       </td>       <td>         <p>14</p>       </td>       <td>         <p>718,34</p>       </td>       <td>         <p>754,26</p>       </td>       <td>         <p>791,97</p>       </td>       <td>         <p>831,57</p>       </td>     </tr>     <tr>       <td>         <p><strong>da Saúde</strong></p>       </td>       <td>         <p>13</p>       </td>       <td>         <p>590,98</p>       </td>       <td>         <p>620,53</p>       </td>       <td>         <p>651,56</p>       </td>       <td>         <p>684,14</p>       </td>     </tr>     <tr>       <td>         <p>2º Grau/</p>       </td>       <td>         <p>12</p>       </td>       <td>         <p>486,20</p>       </td>       <td>         <p>510,51</p>       </td>       <td>         <p>536,04</p>       </td>       <td>         <p>562,84</p>       </td>     </tr>     <tr>       <td>         <p>Técnico</p>       </td>       <td>         <p>11</p>       </td>       <td>         <p>400,00</p>       </td>       <td>         <p>420,00</p>       </td>       <td>         <p>441,00</p>       </td>       <td>         <p>463,05</p>       </td>     </tr>   </tbody> </table>
 
-| **II** | 10 | 654,86 | 687,61 | 721,99 | 758,09 |
-| --- | --- | --- | --- | --- | --- |
-| **Auxiliares** | 09 | 538,76 | 565,69 | 593,98 | 623,68 |
-| **da Saúde** | 08 | 443,24 | 465,40 | 488,67 | 513,10 |
-| 5ª a 8ª Série | 07 | 364,65 | 382,88 | 402,03 | 422,13 |
-| Do 1º Grau | 06 | 300,00 | 315,00 | 330,75 | 347,29 |
+<table>   <tbody>     <tr>       <td>         <p><strong>II</strong></p>       </td>       <td>         <p>10</p>       </td>       <td>         <p>654,86</p>       </td>       <td>         <p>687,61</p>       </td>       <td>         <p>721,99</p>       </td>       <td>         <p>758,09</p>       </td>     </tr>     <tr>       <td>         <p><strong>Auxiliares</strong></p>       </td>       <td>         <p>09</p>       </td>       <td>         <p>538,76</p>       </td>       <td>         <p>565,69</p>       </td>       <td>         <p>593,98</p>       </td>       <td>         <p>623,68</p>       </td>     </tr>     <tr>       <td>         <p><strong>da Saúde</strong></p>       </td>       <td>         <p>08</p>       </td>       <td>         <p>443,24</p>       </td>       <td>         <p>465,40</p>       </td>       <td>         <p>488,67</p>       </td>       <td>         <p>513,10</p>       </td>     </tr>     <tr>       <td>         <p>5ª a 8ª Série</p>       </td>       <td>         <p>07</p>       </td>       <td>         <p>364,65</p>       </td>       <td>         <p>382,88</p>       </td>       <td>         <p>402,03</p>       </td>       <td>         <p>422,13</p>       </td>     </tr>     <tr>       <td>         <p>Do 1º Grau</p>       </td>       <td>         <p>06</p>       </td>       <td>         <p>300,00</p>       </td>       <td>         <p>315,00</p>       </td>       <td>         <p>330,75</p>       </td>       <td>         <p>347,29</p>       </td>     </tr>   </tbody> </table>
 
-| **I** | 05 | 545,72 | 573,00 | 601,65 | 631,74 |
-| --- | --- | --- | --- | --- | --- |
-| **Agentes de** | 04 | 448,96 | 471,41 | 494,98 | 519,73 |
-| **Serviços de Saúde** | 03 | 369,36 | 387,83 | 407,22 | 427,58 |
-| 1ª a 4ª Série | 02 | 303,88 | 319,07 | 335,02 | 351,78 |
-| Do 1º Grau | 01 | 250,00 | 262,50 | 275,63 | 289,41 |
+<table>   <tbody>     <tr>       <td>         <p><strong>I</strong></p>       </td>       <td>         <p>05</p>       </td>       <td>         <p>545,72</p>       </td>       <td>         <p>573,00</p>       </td>       <td>         <p>601,65</p>       </td>       <td>         <p>631,74</p>       </td>     </tr>     <tr>       <td>         <p><strong>Agentes de</strong> </p>       </td>       <td>         <p>04</p>       </td>       <td>         <p>448,96</p>       </td>       <td>         <p>471,41</p>       </td>       <td>         <p>494,98</p>       </td>       <td>         <p>519,73</p>       </td>     </tr>     <tr>       <td>         <p><strong>Serviços de Saúde</strong></p>       </td>       <td>         <p>03</p>       </td>       <td>         <p>369,36</p>       </td>       <td>         <p>387,83</p>       </td>       <td>         <p>407,22</p>       </td>       <td>         <p>427,58</p>       </td>     </tr>     <tr>       <td>         <p>1ª a 4ª Série</p>       </td>       <td>         <p>02</p>       </td>       <td>         <p>303,88</p>       </td>       <td>         <p>319,07</p>       </td>       <td>         <p>335,02</p>       </td>       <td>         <p>351,78</p>       </td>     </tr>     <tr>       <td>         <p>Do 1º Grau</p>       </td>       <td>         <p>01</p>       </td>       <td>         <p>250,00</p>       </td>       <td>         <p>262,50</p>       </td>       <td>         <p>275,63</p>       </td>       <td>         <p>289,41</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO V
 
@@ -3620,65 +3337,34 @@ DIVISÃO DE RECURSOS HUMANOS **PÁGINA: 9**
 
 **TITULAÇÃO**
 
-| **Grupo I:** **Máximo 15%** | **1º Grau** – 5% do Vencimento –Base . **Somatória de cursos totalizando 60 horas** – 5% do Vencimento- Base. **Curso Profissionalizante** – 10% do Vencimento-Base. |
-| --- | --- |
-| **Grupo II:** **Máximo 15%** | **2º Grau** – 5% do Vencimento-Base **Somatória de cursos totalizando 80 horas** – 5% do Vencimento -Base **Curso Profissionalizante** – 10 % do Vencimento Básico. |
-| **GRUPO: III** **Máximo 20%** | **3º Grau** – 20% do Vencimento-Base. **Somatória de cursos totalizando 100 horas** – 5% do Vencimento-Base. **Por Curso de 80 horas** – 5% do Vencimento -Base. |
-| **GRUPO IV:** **Máximo 20 %** | **Somatória de cursos totalizando 150 horas** – 5% do Vencimento-Base. **Por Título de Especialista e Residência –** 20% do Vencimento-Base. **Mestrado** – 10 % do Vencimento-Base **Doutorado** – 15% do Vencimento-Base. |
+<table>   <tbody>     <tr>       <td>         <p><strong>Grupo I:</strong></p>         <p><strong>Máximo 15%</strong></p>       </td>       <td>         <p><strong>1º Grau</strong> – 5% do Vencimento –Base .</p>         <p><strong>Somatória de cursos totalizando 60 horas</strong> – 5% do Vencimento- Base.</p>         <p><strong>Curso Profissionalizante</strong> – 10% do Vencimento-Base.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Grupo II:</strong></p>         <p><strong>Máximo 15%</strong></p>       </td>       <td>         <p><strong>2º Grau</strong> – 5%  do Vencimento-Base</p>         <p><strong>Somatória de cursos totalizando 80 horas</strong> – 5% do Vencimento -Base</p>         <p><strong>Curso Profissionalizante</strong> – 10 % do Vencimento Básico.</p>       </td>     </tr>     <tr>       <td>         <p><strong>GRUPO: III</strong></p>         <p><strong>Máximo 20%</strong></p>       </td>       <td>         <p><strong>3º Grau</strong> – 20% do Vencimento-Base.</p>         <p><strong>Somatória de cursos totalizando 100 horas</strong> – 5% do Vencimento-Base.</p>         <p><strong>Por Curso de 80 horas</strong> – 5% do Vencimento -Base.</p>       </td>     </tr>     <tr>       <td>         <p><strong>GRUPO IV:</strong></p>         <p><strong>Máximo 20 %</strong></p>       </td>       <td>         <p><strong>Somatória de cursos totalizando 150 horas</strong> –  5% do Vencimento-Base.</p>         <p><strong>Por</strong>  <strong>Título de Especialista e Residência –</strong> 20% do Vencimento-Base.</p>         <p><strong>Mestrado</strong> – 10 % do Vencimento-Base</p>         <p><strong>Doutorado</strong> – 15%  do Vencimento-Base.</p>       </td>     </tr>   </tbody> </table>
 
 **COMPLEXIDADE.**
 
-| **TTipo I - R$ 100,00** | Para todos profissionais de nível superior que trabalhem na atividade de urgência ou promoção à saúde. |
-| --- | --- |
-| **TTipo II - R$ 400,00** | Médico, Odontólogo e Psicólogo. |
+<table>   <tbody>     <tr>       <td>         <p><strong>TTipo I</strong>  <strong>- R$ 100,00</strong></p>       </td>       <td>         <p>Para todos profissionais de nível superior que trabalhem na atividade de urgência ou promoção à saúde.</p>       </td>     </tr>     <tr>       <td>         <p><strong>TTipo II - R$ 400,00</strong></p>       </td>       <td>         <p>Médico, Odontólogo e Psicólogo.</p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 **INTERIORIZAÇÃO POR LOCALIDADE**
 
-| **Grupo de Municípios** | **Valor –R$** |
-| --- | --- |
-| 1-Jordão, Santa Rosa , Porto Walter, Thaumaturgo | 720,00 |
-| 2- Manoel Urbano, Feijó, Assis Brasil e Tarauacá | 360,00 |
-| 3- Rodrigues Alves e Mâncio Lima | 320,00 |
-| 4- Cruzeiro do Sul | 280,00 |
-| 5- Brasiléia, Xapurí, Epitaciolândia, Plácido de Castro, Sena Madureira e Acrelândia | 240,00 |
-| 6- Bujarí, Porto Acre, Capixaba e Senador Guiomard | 200,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>Grupo de Municípios</strong></p>       </td>       <td>         <p><strong>Valor –R$</strong></p>       </td>     </tr>     <tr>       <td>         <p>1-Jordão, Santa Rosa , Porto Walter, Thaumaturgo</p>       </td>       <td>         <p>720,00</p>       </td>     </tr>     <tr>       <td>         <p>2- Manoel Urbano, Feijó, Assis Brasil e Tarauacá</p>       </td>       <td>         <p>360,00</p>       </td>     </tr>     <tr>       <td>         <p>3- Rodrigues Alves e Mâncio Lima</p>       </td>       <td>         <p>320,00</p>       </td>     </tr>     <tr>       <td>         <p>4- Cruzeiro do Sul</p>       </td>       <td>         <p>280,00</p>       </td>     </tr>     <tr>       <td>         <p>5- Brasiléia, Xapurí, Epitaciolândia, Plácido de  Castro, Sena Madureira e Acrelândia</p>       </td>       <td>         <p>240,00</p>       </td>     </tr>     <tr>       <td>         <p>6- Bujarí, Porto Acre, Capixaba e Senador Guiomard </p>       </td>       <td>         <p>200,00</p>       </td>     </tr>   </tbody> </table>
 
 **GRATIFICAÇÃO DE URGÊNCIA E DE PROMOÇÃO A SAÚDE.**
 
-| **VERBAS** | **GRUPO I** **R$** | **GRUPO II** **R$** | **GREUPO III** **R$** | **GRGGRUPO IV** **R$** |
-| --- | --- | --- | --- | --- |
-| EMERGÊNCIA | 50,00 | 70,00 | 100,00 | 800,00 |
-| **PROMOÇÃO À SAÚDE** | 37,50 | 52,50 | 75,00 | 700,00 |
+<table>   <tbody>     <tr>       <td>         <p><strong>VERBAS</strong></p>         <p><br></p>       </td>       <td>         <p><strong>GRUPO I</strong></p>         <p><strong>R$</strong></p>       </td>       <td>         <p><strong>GRUPO II</strong></p>         <p><strong>R$</strong></p>       </td>       <td>         <p><strong>GREUPO III</strong></p>         <p><strong>R$</strong></p>       </td>       <td>         <p><strong>GRGGRUPO</strong> <strong>IV</strong></p>         <p><strong>R$</strong></p>       </td>     </tr>     <tr>       <td>         <p>EMERGÊNCIA</p>       </td>       <td>         <p>50,00</p>       </td>       <td>         <p>70,00</p>       </td>       <td>         <p>100,00</p>       </td>       <td>         <p>800,00</p>         <p><br></p>       </td>     </tr>     <tr>       <td>         <p><strong>PROMOÇÃO À SAÚDE</strong></p>         <p><br></p>       </td>       <td>         <p>37,50</p>       </td>       <td>         <p>52,50</p>       </td>       <td>         <p>75,00</p>       </td>       <td>         <p>700,00</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO VI — TABELA DE PLANTÃO EXTRA PARA NÍVEL SUPERIOR
 
-| **PLANTÃO DE 6 HORAS** | 81,90 |
-| --- | --- |
-| **PLANTÃO DE 12 HORAS** | 163,80 |
-| **PLANTÃO DE 24 HORAS** | 327,50 |
+<table>   <tbody>     <tr>       <td>         <p><strong>PLANTÃO DE 6 HORAS</strong></p>       </td>       <td>         <p>81,90</p>       </td>     </tr>     <tr>       <td>         <p><strong>PLANTÃO DE 12 HORAS</strong></p>       </td>       <td>         <p>163,80</p>       </td>     </tr>     <tr>       <td>         <p><strong>PLANTÃO DE 24 HORAS</strong></p>       </td>       <td>         <p>327,50</p>       </td>     </tr>   </tbody> </table>
 
 **TABELA DE VALORES DE PLANTÕES PARA NÍVEL MÉDIO**
 
 **CAPITAL**
 
-| **P. APOIO** | **AUX.ENF. (NS)** | **AUX.ENF. (DFS)** | **AUX.ENF. (NFS)** |
-| --- | --- | --- | --- |
-| 21,06 | 27,01 | 32,04 | 40,52 |
+<table>   <tbody>     <tr>       <td>         <p><strong>P. APOIO</strong></p>       </td>       <td>         <p><strong>AUX.ENF. (NS)</strong></p>       </td>       <td>         <p><strong>AUX.ENF. (DFS)</strong> </p>       </td>       <td>         <p><strong>AUX.ENF. (NFS)</strong></p>       </td>     </tr>     <tr>       <td>         <p>21,06</p>       </td>       <td>         <p>27,01</p>       </td>       <td>         <p>32,04</p>       </td>       <td>         <p>40,52</p>       </td>     </tr>   </tbody> </table>
 
 **TÉCNICOS DE LABORATÓRIO E COMBATE AO CÓLERA**
 
-| **D** | **N** | **DFS** | **NFS** |
-| --- | --- | --- | --- |
-| 58,44 | 73,06 | 87,67 | 109,59 |
+<table>   <tbody>     <tr>       <td>         <p><strong>D</strong></p>       </td>       <td>         <p><strong>N</strong></p>       </td>       <td>         <p><strong>DFS</strong> </p>       </td>       <td>         <p><strong>NFS</strong></p>       </td>     </tr>     <tr>       <td>         <p>58,44</p>       </td>       <td>         <p>73,06</p>       </td>       <td>         <p>87,67</p>       </td>       <td>         <p>109,59</p>       </td>     </tr>   </tbody> </table>
 
 **TÉCNICOS DE RAIO X**
 
-| **D** | **N** | **DFS** | **NFS** |
-| --- | --- | --- | --- |
-| 70,13 | 87,67 | 105,17 | 131,05 |
-
-PAGE
-
-PAGE 54
-
-## ANEXO I — Descritivo dos Cargos
+<table>   <tbody>     <tr>       <td>         <p><strong>D</strong></p>       </td>       <td>         <p><strong>N</strong></p>       </td>       <td>         <p><strong>DFS</strong> </p>       </td>       <td>         <p><strong>NFS</strong></p>       </td>     </tr>     <tr>       <td>         <p>70,13</p>       </td>       <td>         <p>87,67</p>       </td>       <td>         <p>105,17</p>       </td>       <td>         <p>131,05</p>       </td>     </tr>   </tbody> </table>

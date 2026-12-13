@@ -61,7 +61,7 @@ I - Equidade: o conceito de equidade está relacionado ao princípio da justiça
 
 II - Vulnerabilidade social: condições individuais e coletivas de respostas diante aos riscos decorrentes do contexto econômico, social e político. Conceito alinhado à concepção dos Determinantes Sociais de Saúde e às dimensões de infraestrutura urbana, capital humano, renda e trabalho constantes no Índice de Vulnerabilidade Social (IVS/IPEA) que se expressam por meio da exclusão, discriminação, barreiras de acesso às políticas públicas, violação dos direitos humanos, dentre outros.
 
-III - Populações Específicas e em situação de vulnerabilidade: pessoas com albinismo, população em situação de rua, população negra, povo cigano/Romani, população privada de liberdade, egressos do sistema prisional e sistema socioeducativo, população de migrantes, refugiados e apátridas, população de Lésbicas, Gays, Bissexuais, Travestis, Transexuais (LGBT), população do campo, da ﬂoresta e das águas e populações indígenas.
+III - Populações Específicas e em situação de vulnerabilidade: pessoas com albinismo, população em situação de rua, população negra, povo cigano/Romani, população privada de liberdade, egressos do sistema prisional e sistema socioeducativo, população de migrantes, refugiados e apátridas, população de Lésbicas, Gays, Bissexuais, Travestis, Transexuais (LGBT), população do campo, da floresta e das águas e populações indígenas.
 
 IV - Pessoas com albinismo: aquelas acometidas por uma condição de saúde não contagiosa, herdada geneticamente, cuja transmissão pode ser autossômica recessiva ou ligada ao cromossomo X. Tal condição de saúde se refere a uma anomalia genética, que interfere na produção e distribuição de melanina na pele, pelos e olhos, podendo acarretar a baixa visão, e variação quanto aos tipos de manifestação do albinismo. O albinismo acomete todas as raças independente de sexo, etnia, classe social, e em praticamente todos os países do mundo com prevalências variadas, sendo classificado em três macro categorias: ocular, parcial e oculocutâneo.
 
@@ -121,11 +121,11 @@ II - Identificar, combater e prevenir situações de tráfico humano, abusos, ex
 
 III - Aprimorar a qualidade dos sistemas de informação em saúde, por meio da inclusão de campos específicos para as questões de saúde das pessoas com albinismo;
 
-IV - Identificar as particularidades de saúde das pessoas com albinismo CONSIDERANDO a transversalidade inerente às demais populações específicas, atreladas às condições territoriais que podem agravar a sua condição de saúde, tais como população do campo, ﬂoresta e águas, população quilombola, população indígena, dentre outras;
+IV - Identificar as particularidades de saúde das pessoas com albinismo CONSIDERANDO a transversalidade inerente às demais populações específicas, atreladas às condições territoriais que podem agravar a sua condição de saúde, tais como população do campo, floresta e águas, população quilombola, população indígena, dentre outras;
 
 V - Definir e pactuar, junto às três esferas de governo, indicadores e metas para a promoção da equidade em saúde, CONSIDERANDO as pessoas com albinismo e suas necessidades específicas, bem como monitorar e avaliar as metas e os indicadores pactuados;
 
-VI - Traçar o perfil epidemiológico do albinismo no Brasil, a partir dos dados dos Serviços de Atendimento de saúde, com o intuito de construir a Linha de Cuidados das Pessoas com Albinismo, organizando o seu ﬂuxo de assistência;
+VI - Traçar o perfil epidemiológico do albinismo no Brasil, a partir dos dados dos Serviços de Atendimento de saúde, com o intuito de construir a Linha de Cuidados das Pessoas com Albinismo, organizando o seu fluxo de assistência;
 
 VII - Qualificar a informação em saúde no que tange à coleta, processamento e análise dos dados, CONSIDERANDO as pessoas com albinismo;
 
@@ -267,7 +267,7 @@ II - Acompanhar gestantes e puérperas, sinalizando a possibilidade de a crianç
 
 III - Fomentar a realização da Triagem Neonatal (teste do pezinho, teste da orelhinha, do teste do olhinho e teste do coraçãozinho), promovendo a prevenção ainda na primeira infância dos sinais de albinismo, dando início aos cuidados com a pele, os olhos e a reposição da vitamina D;
 
-IV - Fomentar a integralidade e a prioridade da atenção aos cuidados em saúde da criança com albinismo, possibilitando uma atenção planejada pelos seus profissionais/serviços de referência, em conjunto com a família, no qual o percurso terapêutico da criança seja pensado, com os ﬂuxos assistenciais necessários para o seu tratamento previamente articulados por eles, de forma que a família não precise peregrinar pelo sistema de saúde em busca dos cuidados necessários (exames, procedimentos, terapias especializadas, dentre outras);
+IV - Fomentar a integralidade e a prioridade da atenção aos cuidados em saúde da criança com albinismo, possibilitando uma atenção planejada pelos seus profissionais/serviços de referência, em conjunto com a família, no qual o percurso terapêutico da criança seja pensado, com os fluxos assistenciais necessários para o seu tratamento previamente articulados por eles, de forma que a família não precise peregrinar pelo sistema de saúde em busca dos cuidados necessários (exames, procedimentos, terapias especializadas, dentre outras);
 
 V - Nos atendimentos de crianças e adolescentes com albinismo, atentar-se às questões associadas ao convívio familiar e comunitário, observando a saúde mental destes para prevenir preconceitos, violências, bullying e quaisquer outras formas de discriminação;
 
@@ -327,7 +327,7 @@ l) Esporte e lazer; e
 
 m) Trabalho.
 
-**Art. 13** A articulação intersetorial e em rede pode considerar outros setores corresponsáveis, atentando- se às necessidades apresentadas pelas pessoas com albinismo, os objetivos das ações a serem desenvolvidas, as condições dos territórios, entre outras variáveis, visando o atendimento integral de forma a contribuir para a superação de condições geradoras de iniquidade e sequelas resultantes.
+**Art. 13** A articulação intersetorial e em rede pode considerar outros setores corresponsáveis, atentando-se às necessidades apresentadas pelas pessoas com albinismo, os objetivos das ações a serem desenvolvidas, as condições dos territórios, entre outras variáveis, visando o atendimento integral de forma a contribuir para a superação de condições geradoras de iniquidade e sequelas resultantes.
 
 #### CAPÍTULO IV — DO MONITORAMENTO E AVALIAÇÃO
 

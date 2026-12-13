@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149366
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149366/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149366"
-sha256_texto: "b7be22b3c2d84f7256559b6d48a8455ad6db41d6458ffff3c54a3128724759a6"
+sha256_texto: "e83aa1e4543523355779a54b3f72d3f0d5d53e9ee5962de793266944c05d5e0d"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98023, de 3 de fevereiro de 2026
@@ -41,7 +41,7 @@ B12, cálcio e zinco, apresentada em embalagens de 250 ml. Dispositivos Legais: 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

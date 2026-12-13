@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 228/62, PROCESSO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/12430"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/12430/12430_texto_integral.pdf"
 sha256_fonte: "ffa993db11990c4b352b2372c551e8559160652ad4dfe1f4405f2ce983edbf75"
-sha256_texto: "d9122ede4d9ab93932f6d078d4f8e1141e4da744f5b1ace7cf431a9bd9e4fc3f"
+sha256_texto: "cb8630fc5f41bffac514d571e4ae05333991b734aaa716c39a84d6e9ff3dcb1e"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE LAFAYETTE EGYDIO DE SOUZA ARANHA A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Lafayette Egydio de Souza Aranha a travessa "M" do Jardim Chapadão, que tem inicio na Rua Francisco José de Camargo Andrade e término na Rua Francisco Otaviano.
+**Artigo 1º** - Fica denominada Lafayette Egydio de Souza Aranha a travessa "M" do Jardim Chapadão, que tem inicio na Rua Francisco José de Camargo Andrade e término na Rua Francisco Otaviano.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 11 de dezembro de 1962.
 

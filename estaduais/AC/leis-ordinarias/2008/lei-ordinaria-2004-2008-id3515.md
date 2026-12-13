@@ -93,7 +93,7 @@ DAS COMPETÊNCIAS
 
 **Art. 5º** Compete ao diretor-geral do CIEPS, dentre outros, a direção geral do órgão, de acordo com os princípios e objetivos definidos nesta lei.
 
-**Art. 6º** O Conselho é responsável pela elaboração do Plano de Trabalho do CIEPS, competindo- lhe acompanhar e avaliar a execução do planejamento, corrigindo e redefinindo as metas e os programas em curso.
+**Art. 6º** O Conselho é responsável pela elaboração do Plano de Trabalho do CIEPS, competindo-lhe acompanhar e avaliar a execução do planejamento, corrigindo e redefinindo as metas e os programas em curso.
 
 **Art. 7º** A Divisão Pedagógica é a responsável pela definição dos conteúdos programáticos e da metodologia de execução dos seminários, dos cursos presenciais e à distância, dos estágios, das pesquisas e de quaisquer outras atividades de ensino e pesquisa do CIEPS.
 

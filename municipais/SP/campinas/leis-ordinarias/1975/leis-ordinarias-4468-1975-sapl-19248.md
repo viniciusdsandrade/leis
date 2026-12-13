@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19248"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19248/19248_texto_integral.pdf"
 sha256_fonte: "3c48471b0c38bc7ea3e4307ac0e37554500fdc9b49a819f0a33a79c4c3230f20"
-sha256_texto: "36b59a884fd51e75e8b472b024c460ea621064cc71f3a6bef8af598e07b50bbb"
+sha256_texto: "b1163587884c5ba4eac160fc33519617a6b39ae1a3228755dc61c2fe496a7458"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou, e eu, Prefeito do Município de Campinas de acordo 
 
 **Artigo 1º** - Fica desincorporada da classe de bens públicos de uso comum do povo e transferida para a de bens patrimoniais, a faixa de terreno abaixo descrita, de propriedade da Prefeitura Municipal de Campinas: “Terreno remanescente do imóvel nº 1.394 da Avenida Dr. Moraes Sales, situado no quarteirão 1.079 do Cadastro Municipal, medindo: 5,60m de frente pelo alinhamento da Avenida Dr. Moraes Sales; 5,58m nos fundos, onde confronta com o imóvel nº 1.404 da Av. Dr. Moraes Sales; 2,27m, lateralmente ‘a esquerda, onde divisa com o remanescente do imóvel nº 1.392 da Avenida Dr. Moraes Sales; 2,22m lateralmente à direita, onde divisa com o imóvel nº 1.404 da Avenida Dr. Moraes Sales, com 12,50m² de área”.
 
-**Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada vender a faixa de terreno descrita no artigo anterior, independentemente de concorrência, ao Sr. Jorge Assis e Maria Jorge Assis, únicos e legítimos interessados como co- proprietários do prédio nº 1.404 da Avenida Dr. Moraes Sales.
+**Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada vender a faixa de terreno descrita no artigo anterior, independentemente de concorrência, ao Sr. Jorge Assis e Maria Jorge Assis, únicos e legítimos interessados como co-proprietários do prédio nº 1.404 da Avenida Dr. Moraes Sales.
 
 **Artigo 3º** - Para aquisição da faixa de terreno, o preço mínimo será o constante do protocolado 19.252, de 13 de junho de 1973, em nome de Jorge Assis, que deverá ser atualizado antes da lavratura da escritura.
 

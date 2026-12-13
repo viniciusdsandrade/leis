@@ -21,9 +21,9 @@ LEI Nº2.647, d220 de Dezembro de 19 61. Cria no nunicípio, de Belém, o distri
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguint Lei:
 
-**Art. 12** - Fica criado no município de Belém, o Distri- to de Rua Nova, com séde no povoado de igual nome, que fica ele- vado a vila, com os limites do atual distrito policial, assim li- mitado:
+**Art. 12** - Fica criado no município de Belém, o Distrito de Rua Nova, com séde no povoado de igual nome, que fica elevado a vila, com os limites do atual distrito policial, assim limitado:
 
-a) Ao Norte, com o distrito sede, na propriedade Angi- co de Marculino Flôr. seguindo em linha reta até o Engenho Baia- no ;
+a) Ao Norte, com o distrito sede, na propriedade Angico de Marculino Flôr. seguindo em linha reta até o Engenho Baia- no ;
 
 b) Ao Leste, partindo do Engenho Baiano, a propriedade de Nica, até o Cruzeiro, nos limites do Município de Pirpiritu - bai
 
@@ -37,6 +37,6 @@ Lei em vigor.
 
 **Art. 3º** - É criado ainda no Distrito, um Sub-Comissari ado de Polícia, com os respec'ivos Suplentes, que serao nomeados na forma da Legislaçao vigente.
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em Joao Pes - soa, 20 de dezembro de 1961; 72% de Proclamaçao da República.
+**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em Joao Pes - soa, 20 de dezembro de 1961; 72% de Proclamaçao da República.
 
 ¡ PUDLICADO NO D.O. TESTA PATA E m2 2/ 12

@@ -24,7 +24,7 @@ Assembleia Legislativa do Estado de Rondônia
 
 LEI N° 4.226, DE 18 DE DEZEMBRO DE 2017.
 
-Institui a Semana de Incentivo à Participa- ção da Mulher no Processo Eleitoral, a ser realizada, anualmente, na primeira semana do mês de junho.
+Institui a Semana de Incentivo à Participação da Mulher no Processo Eleitoral, a ser realizada, anualmente, na primeira semana do mês de junho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
@@ -32,9 +32,9 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 10.** Fica instituída a Semana de Incentivo à Participação da Mulher no Processo Eleitoral, a ser realizada, anualmente, na primeira semana do mês de junho, no Estado de Rondônia.
 
-**Parágrafo único.** A Semana de que trata o caput deste artigo tem por objetivo incen- tivar a promoção e atuação de atividades voltadas à integração da mulher no processo eleitoral.
+**Parágrafo único.** A Semana de que trata o caput deste artigo tem por objetivo incentivar a promoção e atuação de atividades voltadas à integração da mulher no processo eleitoral.
 
-**Art. 2°.** A Semana de Incentivo à Participação da Mulher no Processo Eleitoral pas- sa a integrar o calendário oficial de eventos do Estado de Rondônia.
+**Art. 2°.** A Semana de Incentivo à Participação da Mulher no Processo Eleitoral passa a integrar o calendário oficial de eventos do Estado de Rondônia.
 
 **Art. 3** 0. Esta Lei entra em vigor na data de sua publicação.
 

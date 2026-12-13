@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - Ficam elevados à letra N os padrões de vencimentos dos ocupantes dos cargos de Diretor da Divi são de Material e Diretor da Divisão do Pessoa}, Seleção e Aperfeiçoamento, do Departamento de Serviço Publico.
 
-**Art. 2º** - Esta Lei entrará em vigor a partir de 10 de Janeiro de 1949, revogadas as disposições em con- trário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 3 de dezembro de 1948; 600 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor a partir de 10 de Janeiro de 1949, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 3 de dezembro de 1948; 600 da Proclamação da República.
 
 Publicado no dia 5 de dezembro corrente no DI- RIO OFICIAL Secretaria de Governo. E de de gaio de 12B.. SECRSTARTO

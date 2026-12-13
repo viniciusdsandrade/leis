@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/368"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/350/text"
 sha256_fonte: "9091a066ca26042f7158d286201ceac27b8fb7c53ad42cd3f9e8e0cc62a376f6"
-sha256_texto: "72a9dc7bc39f55493bfd2d4c0b511252d1d6dab9db8e1076c96a0c691a436072"
+sha256_texto: "543f51d686adfe47d58ae46b4e27bc8ebe734f56015f0dc010bc1b95992ebb6f"
 capturado_em_fonte: "2026-10-27T19:52:21.831892-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO MUNICIPAL DE BRASILÂNDIA DE MINAS MG, faço saber - que a Câmara Mu
 
 Art. 1º.
 
-A atual Rua Lidia Oliveira dos Reis no Bairro Pomar, passa denominar- se Rua MURILO ALVES FRANÇA
+A atual Rua Lidia Oliveira dos Reis no Bairro Pomar, passa denominar-se Rua MURILO ALVES FRANÇA
 
 
 Art. 2º.

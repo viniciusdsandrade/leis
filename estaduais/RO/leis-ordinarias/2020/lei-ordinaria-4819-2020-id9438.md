@@ -39,9 +39,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 TOTAL R$ 100.258.096,22
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012712446 e o código CRC ACAE7C58.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012712446 e o código CRC ACAE7C58.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.147349/2020-69 SEI nº 0012712446
 

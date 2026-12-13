@@ -17,13 +17,13 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 282, 27 DE AGOSTO DE 2009.
 
-Concede a Medalha do Mérito Le- gislativo ao Senhor 2° Sargento PM Woston Rodrigues dos Santos.
+Concede a Medalha do Mérito Legislativo ao Senhor 2° Sargento PM Woston Rodrigues dos Santos.
 
 •
 
 O PRESIDENTE A DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDONIA decreta:
 
-Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n° 155, de 27 de setembro de 2001 e suas alterações, decretou, e eu, Neodi Carlos Francis- co de Oliveira, Presidenté, promulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n° 155, de 27 de setembro de 2001 e suas alterações, decretou, e eu, Neodi Carlos Francisco de Oliveira, Presidenté, promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor 2° Sargento PM WOSTON RODRIGUES DOS SANTOS, pelos relevantes serviços prestados ao Estado.
 

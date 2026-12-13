@@ -35,9 +35,9 @@ Quando a atividade gráfica for realizada por encomenda direta do consumidor ou 
 
 SOLUÇÃO DE CONSULTA VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 68, DE 30 DE DEZEMBRO DE 2013.
 
-Dispositivos Legais: Lei Complementar nº 123, de 2006, art. 18, §§ 4º, inciso VI, 5º e 5º­F¿ Regulamento do Imposto sobre Produtos Industrializados, Decreto nº 7.212, de 2010, arts. 4º, inciso I, 5º, inciso V, e 7º, inciso II.
+Dispositivos Legais: Lei Complementar nº 123, de 2006, art. 18, §§ 4º, inciso VI, 5º e 5ºF¿ Regulamento do Imposto sobre Produtos Industrializados, Decreto nº 7.212, de 2010, arts. 4º, inciso I, 5º, inciso V, e 7º, inciso II.
 
-Dispositivos Legais: Lei Complementar nº 123, de 2006, art. 18, §§ 4º, inciso VI, 5º e 5º­F¿ Regulamento do Imposto sobre Produtos Industrializados, Decreto nº 7.212, de 2010, arts. 4º, inciso I, 5º, inciso V, e 7º, inciso II.
+Dispositivos Legais: Lei Complementar nº 123, de 2006, art. 18, §§ 4º, inciso VI, 5º e 5ºF¿ Regulamento do Imposto sobre Produtos Industrializados, Decreto nº 7.212, de 2010, arts. 4º, inciso I, 5º, inciso V, e 7º, inciso II.
 
 IOLANDA MARIA BINS PERIN
 

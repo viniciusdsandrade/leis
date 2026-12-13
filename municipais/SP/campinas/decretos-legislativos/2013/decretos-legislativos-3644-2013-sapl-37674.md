@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MARCO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37674"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37674/37674_texto_integral.pdf"
 sha256_fonte: "dbeffc0a8b33eb443558130e29b062cf0c8a02b4a806c5a033c43e7c9663ae4b"
-sha256_texto: "c4302998567d4c1c8338afdf94c8a5ed1a30c0a15d95e47d64f8f28cbdf2654d"
+sha256_texto: "6f69a9ee41e5e5b67c4a76564abcd81a7ec2cc1551dccbe449ec323bc4fde96a"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Mérito Herbert de Souza - Betinho - a Ademir Aparecido Mascarenhas, pelos relevantes serviços prestados na área social no Município de Campinas.
 
-**Art. 2º** - Ao homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento vigente, suplementadas se necessário.
 

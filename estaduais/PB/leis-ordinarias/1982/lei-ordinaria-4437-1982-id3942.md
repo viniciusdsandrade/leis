@@ -21,7 +21,7 @@ LEI N.° 4.437 , de 05 de novembro Autoriza o Governo do Estado a fazer doação
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a fa- zer doação de terrenos de área equivalente a até 72 m2 (setenta e dois metros quadrados) a familias reconhecidamente pobres qua habitem a pe- riferia de João Pessoa.
+**Art. 1º** - Fica o Governo do Estado autorizado a fazer doação de terrenos de área equivalente a até 72 m2 (setenta e dois metros quadrados) a familias reconhecidamente pobres qua habitem a periferia de João Pessoa.
 
 **Art. 29** - Os terrenos de que trata o art. 1º, compon do uma área de 82 ha (oitenta e dois hectares), serão desmembrados de de imóvel pertencente ao patrimônio do Estado, localizado no município de Bayeux.
 
@@ -33,10 +33,10 @@ PUBLICADO NO D. OTICIAL DESTA DATA - …- 6 - 83
 
 LEI N° 4.437
 
-**Art. 42** - As doações só serão feitas a pessoas que não possuem outro imóvel ou moradia em condições de habita- bilidade.
+**Art. 42** - As doações só serão feitas a pessoas que não possuem outro imóvel ou moradia em condições de habitabilidade.
 
 **Art. 5º** - O lote doado não poderá ser aliena- do e o seu beneficiário fica obrigado a edificar sua casa no prazo de até um ano, sob pena de retrocessão.
 
 **Art. 6º** - As despesas decorrentes da doação correrão por conta do Governo do Estado.
 
-**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de novembro de 1982; 94º da Proclamação da Re- publica. венй eu q CLÓVIS BEZERRA CAVALCANTI GOVERNADOR ANANIAS PORDEUS GADELHA Secretário do Interior e Justiça
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de novembro de 1982; 94º da Proclamação da Republica. венй eu q CLÓVIS BEZERRA CAVALCANTI GOVERNADOR ANANIAS PORDEUS GADELHA Secretário do Interior e Justiça

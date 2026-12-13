@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1629, DE 18 DE MAIO DE 2006. Estabelece limite máximo para cobrança pela emis- são de certificados, históricos escolares e diplomas pelas instituições de ensino superior no Estado de Rondônia.
+LEI N° 1629, DE 18 DE MAIO DE 2006. Estabelece limite máximo para cobrança pela emissão de certificados, históricos escolares e diplomas pelas instituições de ensino superior no Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -27,9 +27,9 @@ II - históricos escolares: até 0,6 (seis décimos) do valor de 01 (uma) UPF/RO
 
 III - diplomas: até o valor correspondente a 2 (duas) UPF's/RO.
 
-**§ 1°.** O diploma deve ser entregue ao requente no prazo máximo de 90 (noventa) dias úteis, conta- dos da data de sua solicitação.
+**§ 1°.** O diploma deve ser entregue ao requente no prazo máximo de 90 (noventa) dias úteis, contados da data de sua solicitação.
 
-**§ 2°.** Esgotado o prazo estipulado no parágrafo acima, sem que o diploma tenha sido entregue, a ins- tituição de ensino superior devolverá ao requerente, a título de multa, o correspondente a 1/30 (um trinta avos) do valor pago pelo diploma, por dia útil de atraso.
+**§ 2°.** Esgotado o prazo estipulado no parágrafo acima, sem que o diploma tenha sido entregue, a instituição de ensino superior devolverá ao requerente, a título de multa, o correspondente a 1/30 (um trinta avos) do valor pago pelo diploma, por dia útil de atraso.
 
 **Art. 2°.** Será permitida a prática de valores superiores ao estabelecido nesta Lei para diploma com características especiais, desde que emitido por opção expressa do requerente e que lhe seja oferecido, ao mesmo tempo, o diploma convencional.
 

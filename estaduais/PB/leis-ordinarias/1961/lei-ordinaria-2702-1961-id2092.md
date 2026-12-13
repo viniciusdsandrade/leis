@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta 
 
 **Art. 18** - Fica o Chefe do Poder Executivo autori zado a elevar até à importância de Cr$2.400.000,00(dofs milhões e quatrocentos mil cruzeiros) a subvençao anual concedida à Eg cola de Serviço Social, Agregada à Univereidade da Paraíba, pa ra a manutenção da mesma Unidade de ensino superior.
 
-**Art. 28** - Para cumprimento da presente Lei pode- rá o Chefe do Executivo abrir, no exercício de 1962, o orédito especial até a importância de G$2.400.000,00 (dois milhoes quatrocentos mil cruzeiros).
+**Art. 28** - Para cumprimento da presente Lei poderá o Chefe do Executivo abrir, no exercício de 1962, o orédito especial até a importância de G$2.400.000,00 (dois milhoes quatrocentos mil cruzeiros).
 
-Art. 3ª - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1962, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 28 de dezembro de 1961; 72ª da Proclamação da Repúbli- ca.
+Art. 3ª - Esta Lei entrará em vigor a partir de 18 de Janeiro de 1962, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 28 de dezembro de 1961; 72ª da Proclamação da República.
 
 PUBLICADO NO D.O. DESTA LATA Em 29112 /'as+ Rep. 130-60

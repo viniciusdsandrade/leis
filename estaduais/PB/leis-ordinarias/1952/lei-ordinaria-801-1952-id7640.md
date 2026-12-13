@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI N° 800 de 14 de outubro de 1952 Restaura denominaçao de municipio do Estado.
 
-**Art. 1º** - Volta a denominar-se São José de Pira- nhas, o município de Jatobá, déste Estado.
+**Art. 1º** - Volta a denominar-se São José de Piranhas, o município de Jatobá, déste Estado.
 
 **Art. 22** - Esta Lei entrará em vigor na data de su a publicação, revogadas as disposições em contrário.
 
@@ -35,7 +35,7 @@ LEI Nº 801, de 14 de outubro de 1952. ẠReconhece de utilidade pública a Asso
 
 Pessoa, 14 de outubro de 1952; 64% da Proclamaçao da República. JOSE AMÉRICO Osias Nacre Gomes
 
-LEI Nº 802, de 16 de outubro de 1952. Cria cargos de Professor, Diretor Secretário da Faculdade de Filosofia da Pa- raíba.
+LEI Nº 802, de 16 de outubro de 1952. Cria cargos de Professor, Diretor Secretário da Faculdade de Filosofia da Paraíba.
 
 **Art. 19** - Ficam criados no Quadro Permanente e incluidos na tabela de isolados de provimento efetivo, trinta (30) cargos de Professor Catedrático, padrao "C", que irão constituir o corpo docente da Faculdade de Filosofia da Paraiba.
 

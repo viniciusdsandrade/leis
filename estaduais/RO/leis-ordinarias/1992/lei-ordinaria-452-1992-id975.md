@@ -305,7 +305,7 @@ DO AUTO DE INFRAÇÃO
 
 GOVERNADORIA 10.
 
-**§ 29** - Será lavrada intimaçao quando verifi cado o recolhimento a menor ou fundada suspeita de irregularidade.
+**§ 29** - Será lavrada intimaçao quando verificado o recolhimento a menor ou fundada suspeita de irregularidade.
 
 **§ 39** - o auto de infração será lavrado em 04 (quatro) vias, sendo a segunda via entregue ao autuado.
 

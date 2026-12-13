@@ -289,7 +289,7 @@ CXXVI – Convênio ICMS 20/09, de 3 de abril de 2009, que autoriza o Estado do 
 
 CXXVII - Convênio ICMS 26/09, de 3 de abril de 2009, que estabelece disciplina em relação às operações com partes e peças substituídas em virtude de garantia, por empresa nacional da indústria aeronáutica, por estabelecimento de rede de comercialização de produtos aeronáuticos, por oficina reparadora ou de conserto e manutenção de aeronaves;
 
-CXXVIII – Convênio ICMS 76/09, de 3 de julho de 2009, que autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD;
+CXXVIII – Convênio ICMS 76/09, de 3 de julho de 2009, que autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD;
 
 CXXIX - Convênio ICMS 16/10, de 26 de março de 2010, que autoriza as unidades federadas que menciona a conceder redução de base de cálculo do ICMS na operação interna com madeira nas hipóteses que especifica;
 

@@ -10,7 +10,7 @@ versao_texto: "compilação oficial da Câmara Municipal de Porto Alegre (Direto
 fonte: "https://legislacao.camarapoa.rs.gov.br/lei-organica/"
 fonte_texto: "https://legislacao.camarapoa.rs.gov.br/wp-content/uploads/documents/lei_organica/Lei%20Org%C3%A2nica%20do%20Munic%C3%ADpio%20de%20Porto%20Alegre%20atualizada%20at%C3%A9%20emenda%20n%C2%BA%2049.pdf"
 sha256_fonte: "3001b4a4711abc8222f1ffd680cf0a1b72a9800ae5a3ed5bfd3b06e5d9d1c713"
-sha256_texto: "44387776654e310a93cca00bb22ef8702f0641087e77f0daca27a8fe2dcb97c1"
+sha256_texto: "22de13cd674bcffcf2c9913b74cb6413d0aaed2e3c7d0a9849ddd6eca59e6bb4"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -425,7 +425,7 @@ III – ao valor apurado e com reajuste na forma de lei complementar para o serv
 
 **§ 3º** O previsto no inc. IV do caput deste artigo não se aplica aos servidores que na, data de publicação deste artigo, tenham cumprido o requisito do inc. II do caput deste artigo.
 
-**§ 4º** O período adicional a que se refere o inc. IV do caput deste artigo limita- se à data em que o servidor completar 62 (sessenta e dois) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem, ou, para os titulares do cargo de professor, 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, se atendidos também os requisitos dos incs. II e III do caput deste artigo, bem como observado o disposto em seu § 1º.
+**§ 4º** O período adicional a que se refere o inc. IV do caput deste artigo limita-se à data em que o servidor completar 62 (sessenta e dois) anos de idade, se mulher, e 65 (sessenta e cinco) anos de idade, se homem, ou, para os titulares do cargo de professor, 57 (cinquenta e sete) anos de idade, se mulher, e 60 (sessenta) anos de idade, se homem, se atendidos também os requisitos dos incs. II e III do caput deste artigo, bem como observado o disposto em seu § 1º.
 
 **§ 5º** Para o servidor que ingressou no serviço público até 16 de dezembro de 1998, as idades previstas no inc. I do caput, observado o § 1º, deste artigo, serão reduzidas, considerado o limite de 2 (dois) anos, na mesma proporção do tempo de contribuição, apurado em dias, que superar o previsto no inc. II do caput, observado o § 1º, deste artigo, desde que
 
@@ -455,7 +455,7 @@ II – nos termos estabelecidos para o Regime Geral de Previdência Social, na h
 
 **Art. 46.** Nenhum servidor poderá ser diretor ou integrar conselhos de empresas fornecedoras ou prestadoras de serviços ou que realizem qualquer contrato com o Município.
 
-**Art. 47.** É assegurado aos servidores municipais da administração direta e indireta o atendimento gratuito de seus filhos de zero a seis anos de idade em creches e pré- escolas, na forma da lei.
+**Art. 47.** É assegurado aos servidores municipais da administração direta e indireta o atendimento gratuito de seus filhos de zero a seis anos de idade em creches e pré-escolas, na forma da lei.
 
 **Art. 48.** A previdência será assegurada mediante contribuição do Município e de seus servidores, nos termos da lei.
 
@@ -1843,7 +1843,7 @@ II - integrar ações governamentais na área das artes e do lazer cultural.
 
 ##### Seção IX Da Questão Indígena
 
-**Art. 200.** O Município promoverá e incentivará formas de valorização e proteção da cultura indígena, de suas tradições, dos usos, dos costumes e da religiosidade, assegurando- lhes o direito a sua autonomia e organização social.
+**Art. 200.** O Município promoverá e incentivará formas de valorização e proteção da cultura indígena, de suas tradições, dos usos, dos costumes e da religiosidade, assegurando-lhes o direito a sua autonomia e organização social.
 
 **§ 1º** O Poder Público estabelecerá projetos especiais com vistas a valorizar a cultura indígena como parte da vida cultural do Município.
 
@@ -2323,7 +2323,7 @@ II - não deverá servir de argumento, em qualquer hipótese, para justificar di
 
 **§ 2º** O não-cumprimento do disposto no "“caput”" implicará imposição de multa diária, retroativa à data de vencimento do referido prazo e proporcional à gravidade da infração, em função da quantidade e da toxicidade dos poluentes emitidos, sem prejuízo da interdição da atividade ou da cassação de seu alvará de funcionamento.
 
-**Art. 8º** O Poder Executivo promoverá, no prazo de seis meses a contar da promulgação da Lei Orgânica, a revisão de todos os alvarás concedidos, até a data dessa promulgação, a estabelecimentos industriais, comerciais, de prestação de serviços e outros não- residenciais, em atividades na área do bairro Anchieta, incluída como Unidade Territorial Residencial no Plano Diretor de Desenvolvimento Urbano, mantendo o licenciamento apenas daqueles que sejam compatíveis. (Denominação atual conforme Lei Complementar nº 434/99: Plano Diretor de Desenvolvimento Urbano Ambiental)
+**Art. 8º** O Poder Executivo promoverá, no prazo de seis meses a contar da promulgação da Lei Orgânica, a revisão de todos os alvarás concedidos, até a data dessa promulgação, a estabelecimentos industriais, comerciais, de prestação de serviços e outros não-residenciais, em atividades na área do bairro Anchieta, incluída como Unidade Territorial Residencial no Plano Diretor de Desenvolvimento Urbano, mantendo o licenciamento apenas daqueles que sejam compatíveis. (Denominação atual conforme Lei Complementar nº 434/99: Plano Diretor de Desenvolvimento Urbano Ambiental)
 
 **Parágrafo único.** Até que seja concluída a revisão dos atuais alvarás, ficam vedadas as construções, naquela Unidade Territorial Residencial, de novos pavilhões destinados às atividades descritas no "“caput”".
 

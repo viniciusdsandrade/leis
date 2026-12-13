@@ -15,15 +15,15 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 213, DEZEMBRO DE 1988. DE 30 DE Autoriza o Poder Executivo a alienar, a título de doação, pa- ra a Companhia de Habitação Po- pular de Rondônia-COHAB-RO, bens oriundos do patrimônio da ex- tinta Companhia de Desenvolvi- mento Agrícola de Rondônia - - CODARON.
+LEI N° 213, DEZEMBRO DE 1988. DE 30 DE Autoriza o Poder Executivo a alienar, a título de doação, para a Companhia de Habitação Popular de Rondônia-COHAB-RO, bens oriundos do patrimônio da extinta Companhia de Desenvolvimento Agrícola de Rondônia - - CODARON.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado alienar, a título de doação, para a Companhia de Habitação Popular de Rondônia-COHAB-RO, bens oriundos do patrimônio da extinta Compa- nhia de Desenvolvimento Agrícola de Rondônia-CODARON, constantes da relação anexa, que passa a integrar a presente Lei.
+**Art. 1º** - Fica o Poder Executivo autorizado alienar, a título de doação, para a Companhia de Habitação Popular de Rondônia-COHAB-RO, bens oriundos do patrimônio da extinta Companhia de Desenvolvimento Agrícola de Rondônia-CODARON, constantes da relação anexa, que passa a integrar a presente Lei.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrá- rio. Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 1988, 100º da República. JERÔNIMO GARCIA DE SANTANA Governador
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 1988, 100º da República. JERÔNIMO GARCIA DE SANTANA Governador
 
 COA RRO DO. 0 30/ 12/88 COA Suplemento $1707
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/98022/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/98022/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "98022"
-sha256_texto: "f407f433ede1d461bd03d10f06e98aacc5051b512bfc01a4c4a96ffd5e74ceb7"
+sha256_texto: "3afae68c4664e4af5ccb0f9b33dcaaa54e40de3b7b08cb7289978f3b071fc2d7"
 baixado_em: "2026-10-16"
 ---
 # Portaria Coana nº 1, de 7 de janeiro de 2019
@@ -27,7 +27,7 @@ RESOLVE:
 
 **Art. 1º** Para efeito da apuração da estimativa da capacidade financeira da pessoa jurídica que solicitar habilitação de responsável legal no Siscomex, a cotação média do dólar dos Estados Unidos da América, referente aos anos-calendários de 2014 a 2018, corresponde a R$ 3,20234 (três reais e vinte centavos).
 
-**Parágrafo único.** A cotação média definida no caput se aplica aos requerimentos protoco-lados até 31 de dezembro de 2019.
+**Parágrafo único.** A cotação média definida no caput se aplica aos requerimentos protocolados até 31 de dezembro de 2019.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI-DELEGADA 04 de 02 de janeiro de 19 69 bei n. Reorganiza a Secretaria de Obras Pú blicas e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento do disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Esta- do, faz promulgar a seguinte Lei-Delegada: CAPITULO I FINALIDADES E COMPETENCIAS
+O GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento do disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I FINALIDADES E COMPETENCIAS
 
 **Art. 19** - A Secretaria de Obras Públicas tem por finalidade participar da formulação e executar a política de Obras do Govêrno, competindo-lhe:
 
@@ -35,7 +35,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fina lidad
 
 LEI-DELEGADA 04 de 02 de janeiro de 19 69 bei n. Reorganiza a Secretaria de Obras Pú blicas e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento do disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Esta- do, faz promulgar a seguinte Lei-Delegada: CAPITULO I FINALIDADES E COMPETENCIAS
+O GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, com fundamento do disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: CAPITULO I FINALIDADES E COMPETENCIAS
 
 **Art. 19** - A Secretaria de Obras Públicas tem por finalidade participar da formulação e executar a política de Obras do Govêrno, competindo-lhe:
 
@@ -53,7 +53,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fina lidad
 
 LEI-DELEGADA xei n. 04 de 02 de janeiro de 19 69 Reorganiza a Secretaria de Obras Pú blicas e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Esta- do, faz promulgar a seguinte Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS Art. l2 - A Secretaria de Obras Públicas tem por finalidade participar da formulação e executar a política de Obras do Govêrno, competindo-lhe:
 
@@ -71,7 +71,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fina lidad
 
 LEI-DELEGADA Ixei n. o4 de o2 de janeiro de 19 69 Reorganiza a Secretaria de Obras P blicas e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento do disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Esta- do, faz promulgar a seguinte lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento do disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte lei-Delegada:
 
 #### CAPÍTULO I FINALIDADES E COMPETENCIAS
 
@@ -91,7 +91,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fina lidad
 
 LEI-DELEGADA xei n. 04 de 02 de janeiro de 19 69 Reorganiza a Secretaria de Obras Pú blicas e dá outras providências.
 
-O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Esta- do, faz promulgar a seguinte Lei-Delegada:
+O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 21, da Constituição do Estado, na Lei nº 2.888, de 22 de julho de 1968, e na Resolução nº 90, de 2 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS Art. l2 - A Secretaria de Obras Públicas tem por finalidade participar da formulação e executar a política de Obras do Govêrno, competindo-lhe:
 
@@ -109,7 +109,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fina lidad
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
-**Art. 2º** - A Secretaria de Obras Públicas tem a seguinte éstrütura bási- ca:
+**Art. 2º** - A Secretaria de Obras Públicas tem a seguinte éstrütura básica:
 
 I - Órgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Departamento de Obras Publicas; 5 - Coordenação de Obras Especiais; 6 - Órgãos Regionais de Obras Públicas.
 
@@ -117,7 +117,7 @@ II - Entidades de Administração Indireta: 1 - Centrais Elétricas do Piauí S/
 
 CAPITULO II ESTRUTURA BÁSICA
 
-**Art. 2º** - A Secretaria de Obras Públicas tem a seguinte éstrütura bási- ca:
+**Art. 2º** - A Secretaria de Obras Públicas tem a seguinte éstrütura básica:
 
 I - Orgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Departamento de Obras Públicas; 5 - Coordenação de Obras Especiais; 6 - Órgãos Regionais de Obras Públicas.
 
@@ -125,7 +125,7 @@ Il - Entidades de Administração Indireta: 1 - Centrais Elétricas do Piauí S/
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
-**Art. 22** - A Secretaria de Obras Públicas tem a seguinte estrutura bási- ca:
+**Art. 22** - A Secretaria de Obras Públicas tem a seguinte estrutura básica:
 
 I - Órgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Departamento de Obras Públicas; 5 - Coordenação de Obras Especiais; 6 - Órgãos Regionais de Obras Públicas.
 
@@ -133,7 +133,7 @@ II - Entidades de Administração Indireta: 1 - Centrais Elétricas do Piauí S/
 
 2 - Águas e Esgotos do Piauí S/A (AGESPISA); 3 - Companhia de Habitação do Piauí S/A (COHAB).
 
-**Parágrafo único** - O assessoramento jurídico à Secretaria de Obras Públi- cas será prestado pelo Departamento Jurídico do Estado, nos têrmos da Legisla ção Específica.
+**Parágrafo único** - O assessoramento jurídico à Secretaria de Obras Públicas será prestado pelo Departamento Jurídico do Estado, nos têrmos da Legisla ção Específica.
 
 #### CAPÍTULO III ESTRUTURA E COMPETENCIA DOS ÓRGÃOS
 
@@ -167,11 +167,11 @@ Il - Divisao de Construçao e Fiscalizaçao;
 
 III - Divisão de Conservação e Manutençao.
 
-**Art. 72** - A Divisão de Estudos e Projetos, compete: - - estabelecer normas, padroes e especificações para construção, con- servaçao, manutençao e melhoramentos das edificações públicas no Estado: II - controlar, orientar e fiscalizar a aplicaçao das normas, dos pa- drões e das especificações estabelecidas;
+**Art. 72** - A Divisão de Estudos e Projetos, compete: - - estabelecer normas, padroes e especificações para construção, conservaçao, manutençao e melhoramentos das edificações públicas no Estado: II - controlar, orientar e fiscalizar a aplicaçao das normas, dos padrões e das especificações estabelecidas;
 
 III - efetuar estudos sobre custos e preços referentes a materiais, obras e serviços, e manter tabelas de preços atualizadas;
 
-Il -'elaborar estudos e pareceres técnicos e realizar vistorias, perici as e avaliações relativas aos bens imóveis Estaduais oude terceiros, quando houver interesse do Estado especialmente nos casos de desapropriaçao ou alie- naçao? v - organizar o cadastro dos bens imóveis do Estado e manté-lo atuali- zado, bem como controlar a utilização dos prédios Estaduais e de imóveis terceiros locados ao Estado;
+Il -'elaborar estudos e pareceres técnicos e realizar vistorias, perici as e avaliações relativas aos bens imóveis Estaduais oude terceiros, quando houver interesse do Estado especialmente nos casos de desapropriaçao ou alienaçao? v - organizar o cadastro dos bens imóveis do Estado e manté-lo atualizado, bem como controlar a utilização dos prédios Estaduais e de imóveis terceiros locados ao Estado;
 
 VI - realizar ou promover a elaboração de projetos de construção, con - servação e reforma das edificações publicas do Estado.
 
@@ -197,13 +197,13 @@ III - realizar vistorias nas edificações publicas Estaduais, quando nece sári
 
 III - Divisão de Conservação e Manutençao.
 
-**Art. 72** - A Divisão de Estudos e Projetos, compete: 1 - estabelecer normas, padrões e especificações para construção, con- servaçao, manutençao e melhoramentos das edificações publicas no Estado;
+**Art. 72** - A Divisão de Estudos e Projetos, compete: 1 - estabelecer normas, padrões e especificações para construção, conservaçao, manutençao e melhoramentos das edificações publicas no Estado;
 
-Il - controlar, orientar e fiscalizar a aplicaçao das normas, dos pa- drões e das especificações estabelecidas;
+Il - controlar, orientar e fiscalizar a aplicaçao das normas, dos padrões e das especificações estabelecidas;
 
 III - efetuar estudos sobre custos e preços referentes a materiais, obras e serviços, e manter tabelas de preços atualizadas;
 
-Il -'elaborar estudos e pareceres técnicos e realizar vistorias, períci до татовою і тоно орестовно о ou alie- naçao; v - orranizar o cadastro dos bens imóveis do Estado e mantê-lo atuali- zado, bem como controlar a utilização dos prédios Estaduais e de imóveis terceiros locados ao Estado;
+Il -'elaborar estudos e pareceres técnicos e realizar vistorias, períci до татовою і тоно орестовно о ou alienaçao; v - orranizar o cadastro dos bens imóveis do Estado e mantê-lo atualizado, bem como controlar a utilização dos prédios Estaduais e de imóveis terceiros locados ao Estado;
 
 VI - realizar ou promover a elaboração de projetos de construção, con - servação e reforma das edificações públicas do Estado.
 
@@ -239,11 +239,11 @@ III - Divisão de Conservaçao e Manutençao.
 
 **Art. 72** - A Divisão de Estudos e Projetos, compete:
 
-I - estabelecer normas, padrões e especificações para construção, con- servaçao, manutençao e melhoramentos das edificaçoes publicas no Estado; pa- - controlar, orientar e fiscalizar a aplicaçao das normas, dos droes e das especificações estabelecidas;
+I - estabelecer normas, padrões e especificações para construção, conservaçao, manutençao e melhoramentos das edificaçoes publicas no Estado; pa- - controlar, orientar e fiscalizar a aplicaçao das normas, dos droes e das especificações estabelecidas;
 
 III - efetuar estudos sôbre custos e preços referentes a materiais, obras e serviços, e manter tabelas de preços atualizadas;
 
-Il -'elaborar estudos e pareceres técnicos e realizar vistorias, perici as e avaliações relativas aos bens imóveis Estaduais oude terceiros,quando houver interesse do Estado especialmente nos casos de desapropriaçao ou alie- naçao; v - organizar o cadastro dos bens imóveis do Estado e mantê-lo atuali- zado, bem como controlar a utilização dos prédios Estaduais e de imóveis terceiros locados ao Estado;
+Il -'elaborar estudos e pareceres técnicos e realizar vistorias, perici as e avaliações relativas aos bens imóveis Estaduais oude terceiros,quando houver interesse do Estado especialmente nos casos de desapropriaçao ou alienaçao; v - organizar o cadastro dos bens imóveis do Estado e mantê-lo atualizado, bem como controlar a utilização dos prédios Estaduais e de imóveis terceiros locados ao Estado;
 
 VI - realizar ou promover a elaboração de projetos de construção, con - servaçao e reforma das edificações publicas do Estado.
 
@@ -273,9 +273,9 @@ Coordenador Diretor do Serviço de Ad ministração Geral 500,00
 
 Diretor de Divisão 4C 400,00 Assessor Auxiliar 5C 300,00ł 200,00 Oficial de Gabinete
 
-I - manter contatos com órgaos federais incumbidos da execução dos pro- gramas de portos e vias navegaveis, aeroportos e de outras obras no Estado;
+I - manter contatos com órgaos federais incumbidos da execução dos programas de portos e vias navegaveis, aeroportos e de outras obras no Estado;
 
-II - tomar conhecimento dos programas de trabalho de obras especiais a serem executados por órgãos Federais ou Estaduais e Municipais e nêles colabo- rar no que couber;
+II - tomar conhecimento dos programas de trabalho de obras especiais a serem executados por órgãos Federais ou Estaduais e Municipais e nêles colaborar no que couber;
 
 III - estudar e malisar projetos de obras especiais prioritárias indica - das no Plano de Desenvolvimento do Estado;
 
@@ -289,23 +289,23 @@ IV - realizar ou promover a elaboração de projetos de obras especiais de sua c
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à pre - sente Lei, com os valôres e símbolos nêle especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Obras Pú- blicas não constantes do Anexo referido no artigo anterior.
+**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Obras Públicas não constantes do Anexo referido no artigo anterior.
 
 **Art. 15** - Ficam extintas tôdas as finções gratifícadas criadas em Leis e
 
 Decretos anteriores da Secretaria de Obras Públicas.
 
-**Art. 16** - Ficam criadas na Secretaria de Obras Públicas as Unidades Orça- mentárias, Gabinete de Secretário, Assessoria de Programação e Orçamento, Ser- viço de Adminiștração Geral, Departamento de Obras Públicas e Coordenação de\_O bras Eépeciais.
+**Art. 16** - Ficam criadas na Secretaria de Obras Públicas as Unidades Orçamentárias, Gabinete de Secretário, Assessoria de Programação e Orçamento, Serviço de Adminiștração Geral, Departamento de Obras Públicas e Coordenação de\_O bras Eépeciais.
 
-**Parágrafo único** - As dotações e créditos orçamentários consignados à Se- cretaria de Obras Públicas, no Orçamento do Estado, para o exercício de 1969 , serão redistribuídos para as Unidades Orçamentárias criadas nêste artigo, por
+**Parágrafo único** - As dotações e créditos orçamentários consignados à Secretaria de Obras Públicas, no Orçamento do Estado, para o exercício de 1969 , serão redistribuídos para as Unidades Orçamentárias criadas nêste artigo, por
 
 Decreto do Poder Executivo.
 
 **Art. 17** - A presente Lei entra em vigor na data de sua publicação, revoga das as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, O2 de janeiro de 1969. Talit 1 G в Ріст. янкоби мінію віс, Melo lhe severino de eles timpra eu atent Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos do i s dias do mês de janeiro do ano de mil nove - centos e sessenta e nove. Auring Nunes P11n0 Secretário de Estado do Govêmo Seai for
 
-I - manter contatos com órgaos federais incumbidos da execução dos pro- gramas de portos e vias navegaveis, aeroportos e de outras obras no Estado;
+I - manter contatos com órgaos federais incumbidos da execução dos programas de portos e vias navegaveis, aeroportos e de outras obras no Estado;
 
-II - tomar conhecimento dos programas de trabalho de obras especiais a serem executados por órgãos Federais ou Estaduais e Municipais e nêles colabo- rar no que couber;
+II - tomar conhecimento dos programas de trabalho de obras especiais a serem executados por órgãos Federais ou Estaduais e Municipais e nêles colaborar no que couber;
 
 III - estudar e malisar projetos de obras especiais prioritárias indica - das no Plano de Desenvolvimento do Estado;
 
@@ -319,23 +319,23 @@ IV - realizar ou promover a elaboração de projetos de obras especiais de sua c
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à pre - sente Lei, com os valôres e símbolos nêle especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Obras Pú- blicas não constantes do Anexo referido no artigo anterior.
+**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Obras Públicas não constantes do Anexo referido no artigo anterior.
 
 **Art. 15** - Ficam extintas tôdas as finções gratifícadas criadas em Leis e
 
 Decretos anteriores da Secretaria de Obras Públicas.
 
-**Art. 16** - Ficam criadas na Secretaria de Obras Públicas as Unidades Orça- mentárias, Gabinete de Secretário, Assessoria de Programação e Orçamento, Ser- viço de Adminiștração Geral, Departamento de Obras Públicas e Coordenação de\_O bras Eépeciais.
+**Art. 16** - Ficam criadas na Secretaria de Obras Públicas as Unidades Orçamentárias, Gabinete de Secretário, Assessoria de Programação e Orçamento, Serviço de Adminiștração Geral, Departamento de Obras Públicas e Coordenação de\_O bras Eépeciais.
 
-**Parágrafo único** - As dotações e créditos orçamentários consignados à Se- cretaria de Obras Públicas, no Orçamento do Estado, para o exercício de 1969 , serão redistribuídos para as Unidades Orçamentárias criadas nêste artigo, por
+**Parágrafo único** - As dotações e créditos orçamentários consignados à Secretaria de Obras Públicas, no Orçamento do Estado, para o exercício de 1969 , serão redistribuídos para as Unidades Orçamentárias criadas nêste artigo, por
 
 Decreto do Poder Executivo.
 
 **Art. 17** - A presente Lei entra em vigor na data de sua publicação, revoga das as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, O2 de janeiro de 1969. Talit 1 G в Ріст. янкоби мінію віс, Melo lhe severino de eles timpra eu atent Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos do i s dias do mês de janeiro do ano de mil nove - centos e sessenta e nove. Auring Nunes P11n0 Secretário de Estado do Govêmo Seai for
 
-I - manter contatos com órgaos federais incumbidos da execução dos pro- gramas de portos e vias navegaveis, aeroportos e de outras obras no Estado;
+I - manter contatos com órgaos federais incumbidos da execução dos programas de portos e vias navegaveis, aeroportos e de outras obras no Estado;
 
-II - tomar conhecimento dos programas de trabalho de obras especiais a serem executados por órgãos Federais ou Estaduais e Municipais e nêles colabo- rar no que couber;
+II - tomar conhecimento dos programas de trabalho de obras especiais a serem executados por órgãos Federais ou Estaduais e Municipais e nêles colaborar no que couber;
 
 III - estudar e malisar projetos de obras especiais prioritárias indica - das no Plano de Desenvolvimento do Estado;
 
@@ -349,15 +349,15 @@ IV - realizar ou promover a elaboração de projetos de obras especiais de sua c
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à pre - sente Lei, com os valôres e símbolos nêle especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Obras Pú- blicas não constantes do Anexo referido no artigo anterior.
+**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Obras Públicas não constantes do Anexo referido no artigo anterior.
 
 **Art. 15** - Ficam extintas tôdas as finções gratifícadas criadas em Leis e
 
 Decretos anteriores da Secretaria de Obras Públicas.
 
-**Art. 16** - Ficam criadas na Secretaria de Obras Públicas as Unidades Orça- mentárias, Gabinete de Secretário, Assessoria de Programação e Orçamento, Ser- viço de Adminiștração Geral, Departamento de Obras Públicas e Coordenação de\_O bras Eépeciais.
+**Art. 16** - Ficam criadas na Secretaria de Obras Públicas as Unidades Orçamentárias, Gabinete de Secretário, Assessoria de Programação e Orçamento, Serviço de Adminiștração Geral, Departamento de Obras Públicas e Coordenação de\_O bras Eépeciais.
 
-**Parágrafo único** - As dotações e créditos orçamentários consignados à Se- cretaria de Obras Públicas, no Orçamento do Estado, para o exercício de 1969 , serão redistribuídos para as Unidades Orçamentárias criadas nêste artigo, por
+**Parágrafo único** - As dotações e créditos orçamentários consignados à Secretaria de Obras Públicas, no Orçamento do Estado, para o exercício de 1969 , serão redistribuídos para as Unidades Orçamentárias criadas nêste artigo, por
 
 Decreto do Poder Executivo.
 
@@ -365,10 +365,10 @@ Decreto do Poder Executivo.
 
 LEI-DELEGADA de janeiro de 19 69 de oz
 
-Lei n. 05 Disciplina o Sistema de Adminis - tração Geral nas áreas de Pessoal, Material, Patrimônio Móvel e Serviços Auxiliares, re- organiza o Departamento de Administração Ge- ral e dá outras providências.
+Lei n. 05 Disciplina o Sistema de Adminis - tração Geral nas áreas de Pessoal, Material, Patrimônio Móvel e Serviços Auxiliares, reorganiza o Departamento de Administração Geral e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no que dispõem a Lei nº 2888, de 22 de julho de 1968 e a Resolução nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 #### CAPÍTULO I ESTRUTURA E FINALIDADES DO SISTEMA DE ADMINISTRAÇÃO GERAL
 
-**Art. 18** - Ficam organizadas sob a forma de sistema, nos têrmos da presen te Lei-Delegada, as atividades de administração geral pertinentes às áreas de ạiPessoal, Material, Patrimônio Móvel e Serviços Auxiliares, referidas no arti- go 3°, inciso II, e artigo 12 da Lei nº 2888, de 22 de julho de 1968.
+**Art. 18** - Ficam organizadas sob a forma de sistema, nos têrmos da presen te Lei-Delegada, as atividades de administração geral pertinentes às áreas de ạiPessoal, Material, Patrimônio Móvel e Serviços Auxiliares, referidas no artigo 3°, inciso II, e artigo 12 da Lei nº 2888, de 22 de julho de 1968.

@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 03 de maio de 2024.
 
-DECRETO LEGISLATIVO Nº 846 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo “Ministro Evandro Lins e Silva”, ao Excelentíssimo Senhor Willian Guimarães Santos de Carvalho​.
+DECRETO LEGISLATIVO Nº 846 DE 23 DE ABRIL DE 2024 Dispõe sobre a concessão da Medalha do Mérito Legislativo “Ministro Evandro Lins e Silva”, ao Excelentíssimo Senhor Willian Guimarães Santos de Carvalho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, na conformidade do dispositivo no art. 27, inciso V, “g” do Regimento da Assembleia Legislativa do estado do Piauí e Resolução nº 417, de 17 de novembro de 2008, aprovou e eu, em obediência ao contido no art. 19, inciso VI, alínea “j” do mesmo Regimento, promulgo o seguinte:
 
@@ -51,7 +51,7 @@ Senhor Willian Guimarães Santos de Carvalho,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo que, acolhendo proposição do Deputado Gessivaldo Isaías, o Plenário da Assembleia Legislativa do Estado do Piauí aprovou nos termos da Resolução nº 417, de 17 de novembro de 2008, conceder-lhe a Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", materializada através do Decreto Legislativo nº 846, de 23 de abril de 2024, via original anexa, em reconhecimento aos relevantes serviços prestados na área jurídica em defesa dos interesses do Piauí.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

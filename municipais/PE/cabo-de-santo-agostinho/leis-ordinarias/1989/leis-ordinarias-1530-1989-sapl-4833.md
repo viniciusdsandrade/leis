@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4833"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4915/text"
 sha256_fonte: "bd5716e373339ecef573fb283962cd5a629ba238fb27c164d8b1b97b0fec8d98"
-sha256_texto: "e1b3bf83b372afb74f4e82b008a85368fce6ff47fdd0d6735d0e7f9e1fe55ca1"
+sha256_texto: "f303fa6e2fdbf8d25603c797088b9713ac4c532226d7bedf2f5fff9b7ba98c1d"
 capturado_em_fonte: "2026-10-27T21:59:10.760086-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito Do Município do Cabo, Estado de Pernambuco, Sr. Eronides Francisco S
 
 Art. 1º.
 
-Fica o poder Executivo municipal autorizado a doar o Lote Nº 01, da Quadra 0, Loteamento Malaquias, constan­te da área denominada "Base", localizada na Rua 01, bairro do Malaquias, nesta cidade, a entidade denominada Associação Dos Moradores do Bairro do Malaquias, situada à Rua 04, nº 39 CGC Nº 08911.786/0001-00.
+Fica o poder Executivo municipal autorizado a doar o Lote Nº 01, da Quadra 0, Loteamento Malaquias, constante da área denominada "Base", localizada na Rua 01, bairro do Malaquias, nesta cidade, a entidade denominada Associação Dos Moradores do Bairro do Malaquias, situada à Rua 04, nº 39 CGC Nº 08911.786/0001-00.
 
 
 Parágrafo único

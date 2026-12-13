@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/1125"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/461/text"
 sha256_fonte: "7da2d2e6b538cc304f0505f6da7cf0facf26afbf37a035019bbb75c9fd65396c"
-sha256_texto: "bfd805799f332412a0716282e461781f4ff384937d3e036001dfafe0a320bfe8"
+sha256_texto: "d190d2647a14363053a6059c9cf5e7ccdfbe6d5fd6ce59037c3a1654fa45f375"
 capturado_em_fonte: "2026-10-27T22:58:21.326717-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -112,7 +112,7 @@ implantação de politicas de acesso à terra urbana necessárias aos programas,
 
 VI –
 
-incentivo ao aproveitamento das áreas não urbanizadas ou sub- utilizadas existentes no perímetro urbano;
+incentivo ao aproveitamento das áreas não urbanizadas ou sub-utilizadas existentes no perímetro urbano;
 
 
 VII –

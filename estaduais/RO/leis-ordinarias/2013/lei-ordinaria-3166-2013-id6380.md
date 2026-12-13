@@ -114,7 +114,7 @@ Art. 9". A Comissão de Gestão de Documentos (CGD) será instalada, em unidade 
 
 **Art. 12.** Caso o documento pedido tenha sido extraviado, danificado ou destruído, a Comissão de Gestão de Documentos deverá comunicar à autoridade superior, para apurar o ocorrido mediante sindicância, infonnando ao requerente.
 
-**Parágrafo único.** Será dispensada a sindicância quando o documento tiver sido eliminado em cumprimento aos prazos previstos nas Tabelas de Temporalidade de Documentos regentes das atividades- meio e atividades-fim da Administração Pública.
+**Parágrafo único.** Será dispensada a sindicância quando o documento tiver sido eliminado em cumprimento aos prazos previstos nas Tabelas de Temporalidade de Documentos regentes das atividades-meio e atividades-fim da Administração Pública.
 
 **Art. 13.** O pedido de acesso à informação deverá conter:
 

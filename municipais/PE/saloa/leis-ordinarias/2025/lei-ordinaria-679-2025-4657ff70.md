@@ -34,7 +34,7 @@ Programa BB Financiamento Setor Público, nos termos da Resolução
 CMN nº 4.995, de 24.03.2022, e suas alterações, destinados a
 investimentos em obras de infraestrutura urbana e rural no Município
 de Saloá, observada a legislação vigente, em especial as disposições
-da Lei Comple-mentar n° 101, de 04 de maio de 2000.
+da Lei Complementar n° 101, de 04 de maio de 2000.
 Art. 2º. Fica o Poder Executivo autorizado a vincular, como
 contragarantia à garantia da União, à operação de crédito de que trata
 esta lei, em caráter irrevogável e irretratável, a modo ―pro solvendo‖,

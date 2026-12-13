@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12319"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12319/12319_texto_integral.pdf"
 sha256_fonte: "60e12ab78a5dc4d068a84c50563ea7ad0f8f0552ddda850e84df0b73a8d0023d"
-sha256_texto: "69fdf41a41cf626d380c7ba4af4f361fbd40c61781930ec20a0cdfe5b9ca7bd3"
+sha256_texto: "261c05f36fa6f60b73e816f383c16fcee1bdcb3aeeba94dc07488be5e01af86a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA SEBASTIANA TEIXEIRA DE CARVALHO UMA VIA PÍBLICA DO MUNICÍPIO DE C
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Sebastiana Teixeira de Carvalho a Rua 1 do Country Villa (continuação), com inicio na Rua 4 e término na Rua 2 do mesmo loteamento.
+**Artigo 1º** - Fica denominada Rua Sebastiana Teixeira de Carvalho a Rua 1 do Country Villa (continuação), com inicio na Rua 4 e término na Rua 2 do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 11 de Novembro de 1991
 

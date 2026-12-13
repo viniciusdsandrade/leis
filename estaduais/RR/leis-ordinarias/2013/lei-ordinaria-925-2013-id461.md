@@ -25,7 +25,7 @@ LEI N° 925 DE 13 DE SETEMBRO DE 2013.
 
 Art. Io O Quadro de Pessoal e o Plano de Cargos, Carreiras e Remuneração do Ministério Público de Contas do Estado de Roraima serão regidos pelas disposições contidas nesta Lei.
 
-**Art. 2o** A composição, organização e as competências das unidades técnico- administrativas, o quadro de lotação e as atribuições e requisitos para provimento dos cargos comissionados e funções gratificadas serão definidos por meio de regulamento.
+**Art. 2o** A composição, organização e as competências das unidades técnico-administrativas, o quadro de lotação e as atribuições e requisitos para provimento dos cargos comissionados e funções gratificadas serão definidos por meio de regulamento.
 
 #### CAPÍTULO I DO QUADRO DE PESSOAL
 
@@ -419,7 +419,7 @@ XIII - no caso de servidor cedido, quanto este optar pelo recebimento do benefic
 
 **Parágrafo único.** O beneficio será automaticamente restabelecido a partir da cessação do fato que deu motivo a sua suspensão.
 
-**Art. 59.** Quando do recebimento de diárias, o beneficiário sofrerá o desconto do auxílio- alimentação correspondente ao período respectivo.
+**Art. 59.** Quando do recebimento de diárias, o beneficiário sofrerá o desconto do auxílio-alimentação correspondente ao período respectivo.
 
 ###### SUBSEÇÃO II Do Auxílio-creche
 
@@ -557,7 +557,7 @@ ANEXO H CARGOS DE PROVIMENTO EFETIVO DE NÍVEL MÉDIO II
 
 r&afei&^ Oficial de Mandados TM/MPC
 
-O exercício do cargo de Oficial de Mandado (TC/OM) consiste em executar atividades de apoio técnico- administrativo e operacional em assuntos referentes a sua área de atuação. È^FTíTsÇ:?;-..j^prw^^ífí ^ígii^v^^^^
+O exercício do cargo de Oficial de Mandado (TC/OM) consiste em executar atividades de apoio técnico-administrativo e operacional em assuntos referentes a sua área de atuação. È^FTíTsÇ:?;-..j^prw^^ífí ^ígii^v^^^^
 
 a) cumprir mandados de citação, notificação, cientificação, comunicação e outras diligências próprias do seu oficio, certificando no mandado o ocorrido;
 

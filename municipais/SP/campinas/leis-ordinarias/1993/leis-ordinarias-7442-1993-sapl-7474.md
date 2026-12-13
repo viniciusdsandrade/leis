@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7474"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7474/7474_texto_integral.pdf"
 sha256_fonte: "d99c00846e2f3bb1df50dda98057abf74fec16542aaf7369cf0aed8ba166d490"
-sha256_texto: "6bed0b1c386cb1f7ec51cedbb7aea76484130f2bb760549e4d85a5917055155a"
+sha256_texto: "e11fb5c002a8efe7fdd507a2f985c79370a79e0a24bb2fc3b4aa0d418a2e5737"
 baixado_em: "2026-10-30"
 ---
 
@@ -55,9 +55,9 @@ c) quando os recursos forem utilizados em finalidade diversa da estabelecida no 
 
 **Artigo 5º** - O convênio autorizado por esta lei terá o prazo de duração de 180 (cento e oitenta) dias a partir da assinatura do instrumento.
 
-**Artigo 6º** - Para a execução do objetivo do convênio a SENATE repassará ao Município de Campinas, a importância de Cr$ 36.424.000,00 (trinta e seis milhões,
+**Artigo 6º** - Para a execução do objetivo do convênio a SENATE repassará ao Município de Campinas, a importância de Cr$ 36.424.000,00 (trinta e seis milhões, quatrocentos e vinte e quatro mil cruzeiros).
 
-**Artigo 7º** - Na forma do disposto nos artigos 42 e 43 da Lei Federal nº 4.320, de 17 de março de 1964, fica o Poder Executivo autorizado a abrir um crédito adicional especial no valor de Cr$ 36.424.000,00 (trinta e seis milhões,
+**Artigo 7º** - Na forma do disposto nos artigos 42 e 43 da Lei Federal nº 4.320, de 17 de março de 1964, fica o Poder Executivo autorizado a abrir um crédito adicional especial no valor de Cr$ 36.424.000,00 (trinta e seis milhões, quatrocentos e vinte e quatro mil cruzeiros).
 
 **Artigo 8º** - O valor do crédito adicional especial a que se refere o artigo anterior, será coberto com recursos financeiros provenientes da Secretaria Nacional de Educação Tecnológica.
 

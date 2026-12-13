@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Po
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** Fica concedido o Título de Cidadão Piauiense ao Dr. Fernando Antonio Lucchese, em reconhecimento aos relevantes serviços prestados à saúde pública, à medicina cardiovascular e à promoção da vida, com reﬂexos diretos e indiretos em benefício da população do estado do Piauí..
+**Art. 1º** Fica concedido o Título de Cidadão Piauiense ao Dr. Fernando Antonio Lucchese, em reconhecimento aos relevantes serviços prestados à saúde pública, à medicina cardiovascular e à promoção da vida, com reflexos diretos e indiretos em benefício da população do estado do Piauí..
 
 **Art. 2º** A entrega do Título ocorrerá em Sessão Solene da Assembleia Legislativa do Estado do Piauí, em data a ser oportunamente designada.
 

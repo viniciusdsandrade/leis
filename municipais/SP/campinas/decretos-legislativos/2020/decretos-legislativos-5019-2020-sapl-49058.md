@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/49058"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49058/49058_texto_integral.pdf"
 sha256_fonte: "115eae6e39c141acca9319caf537a6b055ba03a500581295ee1fb989aef0d4b4"
-sha256_texto: "81312af7045c0e600e260e19abc92de394e4c7d606c870f732951ddba66466e3"
+sha256_texto: "bc4d69f946e9a2ece0e21ed5cd557fba17e0787ef57f6709d830b32d77e52b9f"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedido Diploma de Mérito Esportivo "Sérgio José Salvucci" a José Eduardo Carvalho de Cairos por sua contribuição ao esporte.
 
-**Art. 2º** Ao homenageado será entregue diploma conforme especifi cações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

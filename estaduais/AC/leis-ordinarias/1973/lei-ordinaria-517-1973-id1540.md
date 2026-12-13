@@ -76,5 +76,3 @@ Estabelece quantitativos, denominação e classificação dos cargos em comissã
 | **Quantidade** | **Denominação** | **Símbolo** |
 | --- | --- | --- |
 | 1 1 5 1 1 | Chefe de Gabinete Chefe de Assessoria de Planejamento e Controle Diretores de Departamento Delegado de Ensino Assessor de Comunicação | C-2 C-2 C-2 C-2 F-1 |
-
-SEITE \\\*Arabisch 3

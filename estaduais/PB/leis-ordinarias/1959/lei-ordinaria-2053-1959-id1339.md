@@ -19,15 +19,15 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.053 de 22 de Abril de 19 59 Abre crédito para fins que especifica.
 
-O Governador do Estado da Paraíba: Pago saber que o pover Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Pago saber que o pover Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto à Secretaria do fovêrno o crédito especial de 0$ 2.400.000,00 (dois milhões e quatrocentos mil cruzei ros) para aplicação em finalidades técnicos-culturais e em divulga- ção do interêsse do Istado, segundo os itens abaixo discriminados;
+**Art. 19** - Fica aberto à Secretaria do fovêrno o crédito especial de 0$ 2.400.000,00 (dois milhões e quatrocentos mil cruzei ros) para aplicação em finalidades técnicos-culturais e em divulgação do interêsse do Istado, segundo os itens abaixo discriminados;
 
 a) - Contrato de professores, técnicos e conferencistas para ministrar cursos intensivos de administração e desenvolvimento econômico;
 
 b) - Intercânbio cultural e estudantil, interessan d o proporcionar a professores e estudantes paraibanos, programas de viajens de estudos, considerados de proveito para o Estado, a Juizo do Ixecutivo;
 
-c) - Divulcação, pela imprensa falada e escrita, de in- formações sôbre a vida econômica do Estado, atividades governamen - tais, iniciativas privadas de interêsse público ou relacionadas com o Desenvolvimento Econômico do Estado;
+c) - Divulcação, pela imprensa falada e escrita, de informações sôbre a vida econômica do Estado, atividades governamen - tais, iniciativas privadas de interêsse público ou relacionadas com o Desenvolvimento Econômico do Estado;
 
 LO NO D.O. PUD
 

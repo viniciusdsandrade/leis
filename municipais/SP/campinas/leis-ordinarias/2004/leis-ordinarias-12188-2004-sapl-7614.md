@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/7614"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7614/7614_texto_integral.pdf"
 sha256_fonte: "bc6dfcde7bb4ec84de313234b5671b25d41bf4bb0ea6ee0c6327e2a3c56eaa00"
-sha256_texto: "3f89b94b954a7d3c0aa2a78cb7c58127aca805701ae23357b0e490e1d351ac77"
+sha256_texto: "3ef0b4ad5e9886a304776f1482d43c86f0dbdd54c60d172d0b0d64bc0b834f41"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.188 DE 27 DE DEZEMBRO DE 2004 DENOMINA RUA RUTE FERRAZ DE ANGELIS UM
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Rute Ferraz de Angelis, a Rua 12 do Residencial Villa Bella, com início na Rua Girassol e término no encontro com a Avenida Guilherme Campos.
+**Art. 1º** - Fica denominada Rua Rute Ferraz de Angelis, a Rua 12 do Residencial Villa Bella, com início na Rua Girassol e término no encontro com a Avenida Guilherme Campos.
 
-**Art. 2º** ­ Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 27 de dezembro de 2004 IZALENE TIENE
 

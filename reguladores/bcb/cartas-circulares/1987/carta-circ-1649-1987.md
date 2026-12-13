@@ -1098,7 +1098,7 @@ b) documento de que constem claramente as taxas e/ou despesas com as quais o inv
 
 c) indicação dos jornais utilizados para divulgação de informações do fundo. (Res. 1.286 – Reg.Anexo–art. 22–III)
 
-10 – Na emissão das quotas deve ser utilizado o valor apurado no fechamento do primeiro dia útil subseqüente ao da efetiva disponibilidade dos recursos confiados pelo investidor em favor da instituição administradora, em sua sede ou dependências, determinando- se o valor da quota com base em avaliação patrimonial realizada de acordo com as normas do Plano de contas. (Res. 1.286 – Reg.Anexo–art. 23)
+10 – Na emissão das quotas deve ser utilizado o valor apurado no fechamento do primeiro dia útil subseqüente ao da efetiva disponibilidade dos recursos confiados pelo investidor em favor da instituição administradora, em sua sede ou dependências, determinando-se o valor da quota com base em avaliação patrimonial realizada de acordo com as normas do Plano de contas. (Res. 1.286 – Reg.Anexo–art. 23)
 
 11 – Para o cálculo do número de quotas a que tem direito o investidor, são deduzidas do valor entregue à instituição administradora as taxas e/ou despesas convencionadas. (Res. 1.286 – Reg.Anexo–art. 23–§ único)
 

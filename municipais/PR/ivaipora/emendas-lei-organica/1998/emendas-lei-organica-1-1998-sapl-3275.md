@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3275"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1998/3275/emenda_a_lei_organica_municipal_no_01-1998_modificativa.pdf"
 sha256_fonte: "a6ebc24ddd6aa216a3b1edbd26f28e268eea9fd158321ce991f4be137e5d4035"
-sha256_texto: "f1fb9ec408524a2f4437763363c277d3258f9689127d2e2e16e50764d2a13a1b"
+sha256_texto: "3aac32c61796bec63676022dcf90f346f7466f6552d47d23a3d15a0351ab62fb"
 baixado_em: "2026-10-15"
 ---
 
@@ -151,13 +151,13 @@ EDITAL DE CONVOCAÇÃO N 9 06/98
 
 O Presidente da Camara de Vereadores de Ivaiporã, Estado do Paraná, no uso de
 
-suas atribuiçães regimentais e de acor- do com a Lei Orgãnica do Município,
+suas atribuiçães regimentais e de acordo com a Lei Orgãnica do Município,
 
 CONVOCA:
 
 ,.. \_ Os Nobres Edis para uma reuniao extraor
 
-dinária, a fim de ser apreciadas as seguintes Materias: Emenda Mo- dificativa n° 01/98 - Sumula: Modifica o Inciso 111, do Artigo 19, da Lei Orgãnica do Município de Ivaiporã, revoga Emenda Aditiva n° 01/97, Emenda Substitutiva n° 01/97, Emenda Supressiva n° 01/97 e dá outras providencias; Emenda n° 02/98 - SUmula: Modifica o Arti- \_ go 22 e seus Incisos, da Lei Orgánica do Município de Ivaiporã, Es -.. n° tado do Paraná.e dá outras providencias;XProjeto de Resoluçao. 01/98 - SUmula: Dispj)e sobre o Regimento Interno'da CSmara de Ve - readores do Município de Ivaipor, Estado do Paraná;XProjeto de Re . ... \_., soluça() n° 02/98 - Sumula: Dispoe .sobre o COdigo d Ética e Decoro .. Parlamentar da Camara de Vereadores de Ivaiporã e ainda Projeto de limite da Despe-
+dinária, a fim de ser apreciadas as seguintes Materias: Emenda Modificativa n° 01/98 - Sumula: Modifica o Inciso 111, do Artigo 19, da Lei Orgãnica do Município de Ivaiporã, revoga Emenda Aditiva n° 01/97, Emenda Substitutiva n° 01/97, Emenda Supressiva n° 01/97 e dá outras providencias; Emenda n° 02/98 - SUmula: Modifica o Arti- \_ go 22 e seus Incisos, da Lei Orgánica do Município de Ivaiporã, Es -.. n° tado do Paraná.e dá outras providencias;XProjeto de Resoluçao. 01/98 - SUmula: Dispj)e sobre o Regimento Interno'da CSmara de Ve - readores do Município de Ivaipor, Estado do Paraná;XProjeto de Re . ... \_., soluça() n° 02/98 - Sumula: Dispoe .sobre o COdigo d Ética e Decoro .. Parlamentar da Camara de Vereadores de Ivaiporã e ainda Projeto de limite da Despe-
 
 Lei n° 023/98 - Sumula: Estima a Receita e fixa sa do Municipio de lvaipora, para o exercício e 1999, a saber:
 

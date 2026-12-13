@@ -57,11 +57,11 @@ APOIAR ENTIDADADES 17.012.10.301.1093.0253 PÚBLICAS E PRIVADAS COM 3350 0100 1.
 
 TOTAL R$ 1.130.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/02/2019, às 16:58, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 25/02/2019, às 16:58, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 4819437 e o código CRC 71F6DD36.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4819437 e o código CRC 71F6DD36.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.020146/2019-92 SEI nº 4819437
 

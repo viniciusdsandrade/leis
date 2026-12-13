@@ -68,5 +68,3 @@ baixado_em: 2026-10-13
 | Adminstração Administração Finanças Saúde e Serv. Social Gab. do Governador Agric. Ind. e Comércio Just. Int. e Segurança Just. Int. e Segurança | 6/10 6/4 10/3 14/3 04 11/2 12/7 12/8 | 36.217,50 1.000,00 2.000,00 5.000,00 2.000,00 7.273,50 2.000,00 2.000,00 | 18.425,00 - - 1.500,00 1.000,00 - 2.000,00 - | 54.642,50 1.000,00 2.000,00 6.500,00 3.000,00 7.273,50 4.000,00 2.000,00 | 54.588,73 1.000,00 1.822,38 5.507,64 2.987,70 7.267,10 3.962,90 1.996,40 |
 | TOTAL GERAL DA VERBA |  |  |  | 80.416,00 |  |
 | TOTAL GERAL DAS DESPESAS |  |  |  |  | 79.132,85 |
-
-SEITE \\\*Arabisch 3

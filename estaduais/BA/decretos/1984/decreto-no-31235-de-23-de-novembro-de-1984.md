@@ -70,7 +70,7 @@ Dispõe sobre o encerramento do exercício financeiro de 1984, e dá outras prov
 
 **§ 2**º - Ate o dia 11 de janeiro de 1985, deverão ser encaminhadas à Inspetoria Geral de Finanças (IGF) pelas Inspetorias Setoriais de Finanças (ISF's), para competente registro contábil, a relação de adiantamentos concedidos, pendentes de comprovação
 
-**Art 10** - Os saldos existentes em 31 de dezembro de 1984, nas sub- contas do Sistema de Caixa Único, constante do Anexo I do presente Decreto, reverterão automaticamente à conta nº 729 998-2 BA/Secretaria da Fazenda - Conta Movimento do Tesouro
+**Art 10** - Os saldos existentes em 31 de dezembro de 1984, nas sub-contas do Sistema de Caixa Único, constante do Anexo I do presente Decreto, reverterão automaticamente à conta nº 729 998-2 BA/Secretaria da Fazenda - Conta Movimento do Tesouro
 
 **Art 11** - As Unidades Gestoras que detiverem a guarda de material de consumo e de bens moveis, estocados ou em uso, providenciarão o respectivo inventario do exercício de 1984, até o dia 11 de janeiro de 1985, observado o disposto no artigo 194 da Lei nº 2 322, de 11 de abril de 1966, encaminhando à Inspetoria Geral de Finanças (IGF),para a competente incorporação ao patrimônio Estadual
 

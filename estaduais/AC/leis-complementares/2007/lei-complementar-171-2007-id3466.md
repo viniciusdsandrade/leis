@@ -55,7 +55,7 @@ II - a administração indireta, compreendendo as autarquias, fundações, empre
 
 **§ 3º** O ato de delegação de competência indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto da delegação.
 
-**§ 4º** Os órgãos estaduais, atuando em cooperação, conservarão a autoridade normativa e exercerão controle e fiscalização indispensáveis à execução local dos seus programas, condicionando- se a liberação de recursos ao fiel cumprimento dos programas e convênios.
+**§ 4º** Os órgãos estaduais, atuando em cooperação, conservarão a autoridade normativa e exercerão controle e fiscalização indispensáveis à execução local dos seus programas, condicionando-se a liberação de recursos ao fiel cumprimento dos programas e convênios.
 
 **§ 5º** Para a realização de serviços, obras e outras atividades de sua competência, a administração procurará realizar as tarefas executivas, recorrendo, sempre que possivel, a execução indireta.
 
@@ -217,7 +217,7 @@ LEI COMPLEMENTAR N° 17 1
 
 **Art. 9°** A descentralização da administração consistirá na transferência de atividades e serviços da administração direta para a administração indireta, de acordo com a legislação específica.
 
-**Art. 10.** A supervisão do secretário de Estado às entidades da administração indireta dar- se-á através de orientação, coordenação e controle das atividades vinculadas e, em especial, ao seguinte: 1 - monitoramento da realização dos objetivos legais da entidade supervisionada, bem como da harmonia de suas atividades com a programação do governo;
+**Art. 10.** A supervisão do secretário de Estado às entidades da administração indireta dar-se-á através de orientação, coordenação e controle das atividades vinculadas e, em especial, ao seguinte: 1 - monitoramento da realização dos objetivos legais da entidade supervisionada, bem como da harmonia de suas atividades com a programação do governo;
 
 II - acompanhamento da eficiência administrativa;
 
@@ -321,7 +321,7 @@ III - Gabinete Militar:
 
 a) prestar assessoramento ao governador no trato e apreciação de assuntos militares de natureza protocolar;
 
-b) coordenar a execução dos serviços de segurança pessoal do governador, do vice- governador, de seus familiares e das autoridades em visita oficial ao Estado; e
+b) coordenar a execução dos serviços de segurança pessoal do governador, do vice-governador, de seus familiares e das autoridades em visita oficial ao Estado; e
 
 c) apoiar as ações de segurança pessoal de autoridades federais ou estrangeiras, em visita ao Estado, caso requisitado.
 
@@ -489,7 +489,7 @@ c) promover, coordenar e supervisionar a política e o plano estadual de ciênci
 
 d) promover a articulação entre o setor público e o setor produtivo, visando o desenvolvimento de programas e projetos, bem como a transferência de tecnologias, para o desenvolvimento sustentável do Estado;
 
-e) promover e apoiar a modernização do sistema de informações cartográficas e sócio- econômicas do Estado e realizar sua difusão;
+e) promover e apoiar a modernização do sistema de informações cartográficas e sócio-econômicas do Estado e realizar sua difusão;
 
 f) estabelecer diretrizes e coordenar as ações voltadas à qualificação profissional, geração de emprego e renda; e,
 
@@ -641,7 +641,7 @@ III - da AGEAC, FADES, FESPAC, FUNBESA, FDRHCD e JUCEAC corresponderá a oitenta
 
 **§ 2°** A remuneração dos demais diretores das entidades constantes do inciso III corresponderá a setenta por cento da remuneração do secretário de Estado.
 
-**§ 3°** A remuneração do vice-presidente e secretário-geral da JUCEAC corresponderá a oitenta por cento da remuneração do diretor- presidente da JUCEAC.
+**§ 3°** A remuneração do vice-presidente e secretário-geral da JUCEAC corresponderá a oitenta por cento da remuneração do diretor-presidente da JUCEAC.
 
 **Art. 31.** Os cargos de chefe do gabinete militar do governador e de comandante-geral da Polícia Militar poderão ser exercidos por oficiais superiores da reserva remunerada da Polícia Militar do Estado do Acre.
 

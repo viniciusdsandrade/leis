@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6679"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6679/6679_texto_integral.pdf"
 sha256_fonte: "14fd8bd0d57f8aa02a2eb9fdb1c9cb8faa455b5fc5cfa59a8364589dccb0718f"
-sha256_texto: "23f0b15c1dd5abda62c8c7f6c32ff420afea250d60e0216928af3b4298190b26"
+sha256_texto: "e2adfd3efe533a763c5ca0bf706ac19d23fb1228b303bc8edf4621245ef59346"
 baixado_em: "2026-10-30"
 ---
 
@@ -71,7 +71,7 @@ por cento) ao mês.
 
 **Artigo 10** - Fica o Poder Executivo Municipal autorizado a celebrar convênios com o Estado, a União e instituições governamentais e não governamentais sem fins lucrativos, para custeio, manutenção, acompanhamento, gestão e avaliação do PRORENDAS CAMPINAS.
 
-**§ 1º** - Os recursos financeiros decorrentes dos convênios filiados e os recursos do Tesouro Municipal previstos em dotação orçamentária específica para este fim terão curso através do Fundo Social de Solidariedade de Campinas ou por outro instrumento que possa sucedê- lo.
+**§ 1º** - Os recursos financeiros decorrentes dos convênios filiados e os recursos do Tesouro Municipal previstos em dotação orçamentária específica para este fim terão curso através do Fundo Social de Solidariedade de Campinas ou por outro instrumento que possa sucedê-lo.
 
 **§ 2º** - Fica o Poder Executivo autorizado a abrir créditos especiais com os recursos advindos do Ministério da Previdência e Assistência Social ou de outras fontes para a concretização deste Programa.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ANT
 fonte: "https://sapl.campinas.sp.leg.br/norma/6266"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6266/6266_texto_integral.pdf"
 sha256_fonte: "29b019dd394a83ce3c26853344186f4c0a2f141b031d46f74c5483f0dd410641"
-sha256_texto: "7259e2a72c7d93a1414ee7bdb78ac86d1e8ffa3631ca8be6ba6c617d4228284e"
+sha256_texto: "821831a7bb2aa805aa8f9b59610df518777bca0a4a2a7ca5b73cff14c678c5a8"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 **Artigo 1o** – Os dispositivos adiante enumerados da Lei No 6.426, de 12 de abril de 1991, passam a vigorar com a seguinte redação:
 
-I – No artigo 2o: “Artigo 2o – A representação da sociedade do Conselho Municipal de Desenvolvimento Urbano – CMDU, dar­se­á por meio de entidades representativas dos seguintes segmentos sociais”.
+I – No artigo 2o: “Artigo 2o – A representação da sociedade do Conselho Municipal de Desenvolvimento Urbano – CMDU, dar-se-á por meio de entidades representativas dos seguintes segmentos sociais”.
 
 I – No inciso I do artigo 2o: “Artigo 2o:
 
@@ -39,7 +39,7 @@ IV – No # 1o doa artigo 3o, alterado pela Lei n. 7.565/93 “# 1o – Com exce
 
 V – No artigo 5o: “Artigo 5o – O mandato das entidades no Conselho Municipal de Desenvolvimento Urbano será de 04 (quatro) anos admitida a recondução a critério do segmento”.
 
-VI – Nos parágrafos 1o, 2o e 3o do artigo 5o, ficando acrescido do # 4o: “Artigo 5o: # 1o – As entidades titulares serão substituídas no caso de impedimento e sucedidas no caso de vaga, pelas respectivas entidades suplentes. # 2o – A ausência de representantes da entidade pó 3 (três) reuniões consecutivas ou 5 (cinco) alternadas num mesmo ano implicará a perda automática do mandato da entidade junto ao Conselho. # 3o – Perdendo a entidade o seu mandato, a entidade suplente do segmento assumirá a vaga de imediato. # 4o – As entidades representativas dos segmentos Popular, Sindical, Ecológico, Empresarial e Técnico­Profissional, não poderão indicar representantes no
+VI – Nos parágrafos 1o, 2o e 3o do artigo 5o, ficando acrescido do # 4o: “Artigo 5o: # 1o – As entidades titulares serão substituídas no caso de impedimento e sucedidas no caso de vaga, pelas respectivas entidades suplentes. # 2o – A ausência de representantes da entidade pó 3 (três) reuniões consecutivas ou 5 (cinco) alternadas num mesmo ano implicará a perda automática do mandato da entidade junto ao Conselho. # 3o – Perdendo a entidade o seu mandato, a entidade suplente do segmento assumirá a vaga de imediato. # 4o – As entidades representativas dos segmentos Popular, Sindical, Ecológico, Empresarial e Técnico-Profissional, não poderão indicar representantes no
 
 Conselho caso estes detenham cargos de confiança ou representação junto aos Poderes Executivo e Legislativo”.
 

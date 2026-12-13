@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/949"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/281/text"
 sha256_fonte: "b52baa22275191b9c1dbd80bdc730c65d7e542eb9012e979bacc2edf7d00bd33"
-sha256_texto: "a96368c4d3293a62cea7cb371cd3f63a8e7bd37a7b3e7fdaa8de83a87c5f3c72"
+sha256_texto: "fcd60426392022fc7198532cd189ecf35405ac1350aa0c07cf5d895448c89fc3"
 capturado_em_fonte: "2026-10-27T22:51:17.559924-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -156,7 +156,7 @@ O beneficio natalidade ocorrerá na forma de bens de consumo.
 
 § 1º
 
-Os bens de consumo consistem no enxoval do recém- nascido, incluindo bens de vestuário, utensílios para alimentação quando necessário, observada a qualidade que garanta a dignidade e o respeito da família beneficiária.
+Os bens de consumo consistem no enxoval do recém-nascido, incluindo bens de vestuário, utensílios para alimentação quando necessário, observada a qualidade que garanta a dignidade e o respeito da família beneficiária.
 
 
 § 2º

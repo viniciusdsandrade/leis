@@ -91,9 +91,9 @@ te artigo.
 
 Lei n° 2.854, de 09 de março de 1968.
 
-**Art. 59** - O concurso de que trata o § 19, do art. 39, deverá - ser realizado no prazo mínimo de 90 (noventa), e no máximo de 360 (tre- zentos e sessenta) dias, de modo a que todos os funcionários da secreta- ria da Fazenda tenham oportunidade de submeter-se ao mesmo, de acordo com as suas possibilidades intelectuais.
+**Art. 59** - O concurso de que trata o § 19, do art. 39, deverá - ser realizado no prazo mínimo de 90 (noventa), e no máximo de 360 (trezentos e sessenta) dias, de modo a que todos os funcionários da secretaria da Fazenda tenham oportunidade de submeter-se ao mesmo, de acordo com as suas possibilidades intelectuais.
 
-**§ 19** - O programa específico a cada Série de Classes, critérios de inscrição, aprovação, alocação, distribuição, e lotação, serão defini- dos por Portaria do Secretaria da Fazenda.
+**§ 19** - O programa específico a cada Série de Classes, critérios de inscrição, aprovação, alocação, distribuição, e lotação, serão definidos por Portaria do Secretaria da Fazenda.
 
 **§ 29** - O Regulamento definirá e tipificará:
 

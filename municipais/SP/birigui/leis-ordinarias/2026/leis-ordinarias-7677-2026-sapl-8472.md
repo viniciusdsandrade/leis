@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/8472"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/3679/text"
 sha256_fonte: "e645f99e68b680bfae721b160dfae7b28a88e123f671f766f44809e445f07e45"
-sha256_texto: "26a7f713f2940f6e18cbf5a6b59f54c006dac30b2fef25d77e51b1b12352c5a4"
+sha256_texto: "57336fc40d59e0ab7451f58f939b28e8424f6da28a2fff08b6748cd5a946d7ee"
 capturado_em_fonte: "2026-10-27T17:42:43.552997-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Eu, **SAMANTA PAULA ALBANI BORINI**, Prefeita Municipal de Birigui, do Estado de
 
 Art. 1º.
 
-Fica o Poder Executivo Municipal de Birigui autorizado a transferir à Organização da Sociedade Civil Recanto do Vovô – CNPJ nº 51.091.296/0001-34, recursos alocados no Fundo Municipal de Assistência Social – FMAS, provenientes de Emenda Parlamentar do Governo Federal na modalidade de Incremento Temporário, para ﬁns de custeio, classiﬁcada na modalidade GND 3, Programação nº 350650820260005, devidamente aprovada pelo colegiado do Conselho Municipal de Assistência Social, conforme disposto no art. 2º desta Lei.
+Fica o Poder Executivo Municipal de Birigui autorizado a transferir à Organização da Sociedade Civil Recanto do Vovô – CNPJ nº 51.091.296/0001-34, recursos alocados no Fundo Municipal de Assistência Social – FMAS, provenientes de Emenda Parlamentar do Governo Federal na modalidade de Incremento Temporário, para fins de custeio, classificada na modalidade GND 3, Programação nº 350650820260005, devidamente aprovada pelo colegiado do Conselho Municipal de Assistência Social, conforme disposto no art. 2º desta Lei.
 
 
 Art. 2º.

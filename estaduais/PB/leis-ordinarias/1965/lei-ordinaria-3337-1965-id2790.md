@@ -21,9 +21,9 @@ LEI N.° 3.337 , de 18 de de 1965 junho Cria cargos no Quadro Permanente do Esta
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Ficam criados no Quadro Permanente do Estado, incluidos entre os isolados de provimento efetivo, 2 (dois) cargos de direção in- termediária, símbolo CD-2, 1 (um) de Administrador do Horto "Simões Lopes", e outro, de Administrador da Fazenda "Pendência"', órgãos da Secretaria da A- gricultura, Indústria e Comércio, com a lotação dos seus ocupantes fixada no Departamento da Produção.
+**Art. 1º** - Ficam criados no Quadro Permanente do Estado, incluidos entre os isolados de provimento efetivo, 2 (dois) cargos de direção intermediária, símbolo CD-2, 1 (um) de Administrador do Horto "Simões Lopes", e outro, de Administrador da Fazenda "Pendência"', órgãos da Secretaria da A- gricultura, Indústria e Comércio, com a lotação dos seus ocupantes fixada no Departamento da Produção.
 
-**Art. 2º** - Ficam, ainda, criados na Secretaria da Agricul - tura, Indústria e Comércio, os cargos de Administrador e Assistente de Admi- nistração, êste em número de 2 (dois), do Parque Permanente de Exposição de Animais, de Campina Grande, ambos isolados de provimento efetivo, classifica dos nos níveis F-28 e F-13, respectivamente.
+**Art. 2º** - Ficam, ainda, criados na Secretaria da Agricul - tura, Indústria e Comércio, os cargos de Administrador e Assistente de Administração, êste em número de 2 (dois), do Parque Permanente de Exposição de Animais, de Campina Grande, ambos isolados de provimento efetivo, classifica dos nos níveis F-28 e F-13, respectivamente.
 
 **Art. 3º** - Na Secretaria de Viação e Obras Públicas ficam criados, 10 (dez) cargos de Auxiliar de Engenheiro, nível F-25, isolados, de pro vimento efetivo, e 2 (dois) cargos de Assistente Administrativo, nível F-23, tam
 
@@ -31,6 +31,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 - bém incluidos entre os isolados de provimento efetivo.
 
-**Art. 4º** - É o Poder Executivo autorizado a abrir, o crédi- to especial competente, para atender aos encargos decorrentes desta Lei, no exercício em curso.
+**Art. 4º** - É o Poder Executivo autorizado a abrir, o crédito especial competente, para atender aos encargos decorrentes desta Lei, no exercício em curso.
 
 **Art. 5º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de junho de 1965; ano 779 da Proclamaçãoda República. edua

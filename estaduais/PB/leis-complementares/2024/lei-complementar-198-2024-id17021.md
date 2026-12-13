@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Complementar nº 198, de 29 de julho de 2024
 
-Certifico, para os devidos fins que e~t-­
+Certifico, para os devidos fins que e~t-
 
 LEI COMPLtMENTAR foi publicad;, r,.: DO~. Nes~ata 30 I 0-1-- I aM4 . Vmo CJ;i:q °' ~ , Gerência Executiva de Registro de Atos e ESTADO DA PARAIBA Leaislacão da casa Civil do Governadw
 
@@ -83,7 +83,7 @@ art. 7°-A, que passa a viger com a seguinte redação:
 
 ### Título I do Livro I da Lei Complementar nº 96, de 03 de dezembro de 2010, passa a viger com a seguinte redação:
 
-"Art. 19. A exceção do órgão especial e do conselho da magistratura, o presidente, o vice-presidente e o corregedor- geral de Justiça não integram os órgãos fracionários do Tribunal de Justiça. "
+"Art. 19. A exceção do órgão especial e do conselho da magistratura, o presidente, o vice-presidente e o corregedor-geral de Justiça não integram os órgãos fracionários do Tribunal de Justiça. "
 
 **Art. 6º** Ficam acrescidos os §§ 2° e 3° ao art. 11 do Capítulo I do Título I do Livro I da Lei Complementar nº 96, de 03 de dezembro de 201 O, renumerado o parágrafo único, os quais passam a viger com as seguintes redações:
 

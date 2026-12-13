@@ -17,7 +17,7 @@ LEI N° 1179 DE 27 DE JANEIRO DE 2003
 
 Estima a Receita e fixa a Despesa do Estado de Rondônia para o exercício financeiro de 2003.
 
-0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Car- lão de Oliveira, Io Vice-Presidente da Assembléia, nos termos dos §§ 3o e 7o, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+0 PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Carlão de Oliveira, Io Vice-Presidente da Assembléia, nos termos dos §§ 3o e 7o, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 Art. Io Esta Lei estima a Receita e fixa a Despesa do Estado de Rondônia para o exercício finan ceiro de 2003, compreendendo:
 
@@ -161,7 +161,7 @@ Fundo Estadual de Assistência Social - FEAS 2.898.000,00 .
 
 Fundo Estadual de Prevenção, Fiscalização e Repressão de Entorpecentes - FESPREN 10.000.00 10.000,00 Fundo de Planejamento e Desenvolvimento Industrial do Estado - FlDER 0.00 1.042.000,00 1.042.000,00
 
-Fundo Especial de Reequipamento Policial - FUN- RESPOL 1.960.000.00 1.960.000,00 Administração Indireta (Fundações, Autarquias) 104.755.509,00 77.419.000,00 182.174.509,00 Fundação de Assistência Social do Estado de Rondônia- FAZER 6.772.190.00 6.772.190,00 Fundação de Hematologia e Hemoterapia de Rondônia - FHEMERON 3.180.000,00 3.180.000,00 Departamento de Viação e Obras Públicas do Estado de Rondônia - DEVOP 86.499.319,00 60.000.00 86.559.319,00 Instituto da Previdência do Servidor Público do Estado de Rondônia - IPERON 0.00 44.000.000.00 44.000.000,00
+Fundo Especial de Reequipamento Policial - FUNRESPOL 1.960.000.00 1.960.000,00 Administração Indireta (Fundações, Autarquias) 104.755.509,00 77.419.000,00 182.174.509,00 Fundação de Assistência Social do Estado de Rondônia- FAZER 6.772.190.00 6.772.190,00 Fundação de Hematologia e Hemoterapia de Rondônia - FHEMERON 3.180.000,00 3.180.000,00 Departamento de Viação e Obras Públicas do Estado de Rondônia - DEVOP 86.499.319,00 60.000.00 86.559.319,00 Instituto da Previdência do Servidor Público do Estado de Rondônia - IPERON 0.00 44.000.000.00 44.000.000,00
 
 Instituto de Pesos e Medidas de Rondônia - IPEM 420.000.00 581.000.00 1.001.000,00
 
@@ -205,7 +205,7 @@ VII - o pagamento de qualquer despesa de exercícios anteriores somente poderá 
 
 **Art. 10** Fica o Poder Executivo autorizado a estabelecer normas complementares pertinentes à execução orçamentária e, no que couber, adequá-la às disposições da Constituição Estadual, compreen dendo também a programação financeira de desembolso para o exercício de 2003.
 
-**Art. 11** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração, no prazo de vinte dias da publicação da Lei Orçamentária, divulgará os quadros de detalhamento da despesa, especifi cando para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos com os valores fixados na forma do disposto no artigo 2o desta Lei.
+**Art. 11** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração, no prazo de vinte dias da publicação da Lei Orçamentária, divulgará os quadros de detalhamento da despesa, especificando para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos com os valores fixados na forma do disposto no artigo 2o desta Lei.
 
 **Parágrafo único.** Os quadros de detalhamento da despesa, referentes aos Poderes Legislativo e Judiciário e ao Ministério Público, serão elaborados na forma definida no capul deste artigo, e aprovados por atos do Presidente da Assembléia Legislativa, do Tribunal de Contas, do Tribunal de Justiça e do Ministério Público.
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 54
 
-LEI N. 1.118, de 27 de dezembro Concede gratificação aos oficiais e praças do Serviço de Saude da Polícia M111tar do Estado e da outras provi- dencias.
+LEI N. 1.118, de 27 de dezembro Concede gratificação aos oficiais e praças do Serviço de Saude da Polícia M111tar do Estado e da outras providencias.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedida aos Oficiais e preçes integrantes do Serviço de Saúdo da Polícia M1l1tar do Estado, a ti tulo de compensação pelo risco no contacto com moléstias infecto - contagiosas, uma gratificação denominada "diária de saúde", a ser paga sôbre um dia dos seus vencimentos, no base dos seguintes per- centuais: • 40% Oficiais ..... 30% Graduados ........ Praças ................... 20%
+**Art. 1º** - Fica concedida aos Oficiais e preçes integrantes do Serviço de Saúdo da Polícia M1l1tar do Estado, a ti tulo de compensação pelo risco no contacto com moléstias infecto - contagiosas, uma gratificação denominada "diária de saúde", a ser paga sôbre um dia dos seus vencimentos, no base dos seguintes percentuais: • 40% Oficiais ..... 30% Graduados ........ Praças ................... 20%
 
 **Art. 20** - Será incorporada aos proventos de reformados militares contemplados pela presente Lei, a gratifica - ção ora instituida.
 

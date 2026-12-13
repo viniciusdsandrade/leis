@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "14648",
+  "data": "2011-11-11",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 14.648, de 11 de novembro de 2011",
+  "slug": "decretos-14648-2011",
+  "arquivo_sil": "dec14648-atual.doc",
+  "ementa_sil": "Estabelece as atribuições do cargo público efetivo de Fiscal Integrado, prevê as normas e critérios para apuração da GAMPFI e dá outras providências.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/14648/2011",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765675f57c015679d96c980046",
+  "sil_id_doc_da_norma": "2c907f765675f57c015679d96c980046",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2011/decretos-14648-2011.md",
+  "sha256": "e77b8de1bf5c4d0554261b1dcc5f665eca203f727ebbe38e7d38bbb48cecf0c3",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-14648-2011.doc",
+  "sha256_fonte": "5337a754f4959d6e26086d20e5a905197cbe260d0ac39bd4bd6811bdfbbc9f10",
+  "sha256_corpo": "259a8540b960dfb3f64b1fcd881f153aba46a329ac985c40c51bc9054ceb1d38",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T02:40:12.406540",
+  "anexos": [
+    {
+      "nome": "dec14648 -anexo-remfi.xls",
+      "sil_id_doc_da_norma": "2c907f764f02c89e014f271b074a0093",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f764f02c89e014f271b074a0093",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec14648-anexo-remfi.xls",
+      "sha256_fonte": "84d53bd09a4c4fea0456297c760c37d84d3f36b4a1f18a8f6f1490c78ce8f0e5",
+      "bytes": 39936
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

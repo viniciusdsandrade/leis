@@ -21,4 +21,4 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 19** - Fica concedida ao Deputado Nelson Costa 11- cença para ausentar¿se de Pafe en miesão cultural, a partir de 13 de junho do corrente ano, de acordo com o Ítem 1, de artigo 78 combinado con o art. 85, da Resolução n° 237, de 15 de junho 1971.
 
-Art. 2ª - Esta Resolução entrará en vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSENBLEIA LEGISLATIVA ESTADUAL • em Haceió, 14 de Junho de 1974. GERALDO MELO Presidente Publicada na Secretaria da Assembléia Legislativa Es- tadual, en Naceió, 14 de junho de 1974. Banho a Mais Puta DVALDO DE MEIRA BANBOS. Diretor Geral MC .
+Art. 2ª - Esta Resolução entrará en vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSENBLEIA LEGISLATIVA ESTADUAL • em Haceió, 14 de Junho de 1974. GERALDO MELO Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, en Naceió, 14 de junho de 1974. Banho a Mais Puta DVALDO DE MEIRA BANBOS. Diretor Geral MC .

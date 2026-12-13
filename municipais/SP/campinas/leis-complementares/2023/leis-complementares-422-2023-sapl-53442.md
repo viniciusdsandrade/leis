@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; O magistrado Afonso Far
 fonte: "https://sapl.campinas.sp.leg.br/norma/53442"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53442/lei_complementar_no_422_-_03-07-2023_liminar.pdf"
 sha256_fonte: "5cdc5ad7b68811fa2a1cb2a53395349d6c845980a18d049157727fd9a72645eb"
-sha256_texto: "98143cdebc115b3a75d18b27d0294c3e17e696484391606ae06c9778d47e721f"
+sha256_texto: "66f42ba7a85545e7d81e0176d79269518589fdff293c504ef944f54a072d1612"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Dispõe sobre o reajuste aos servidores públicos municipais, altera a Lei nº 1
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 
-**Art. 1º** Ficam reajustados em 4,52% (quatro inteiros e cinquenta e dois centésimos por cento), a partir de maio de 2023, os padrões salariais e as demais parcelas remuneratórias dos cargos e empregos públicos. Parágrafo único. O reajuste previsto no caput deste artigo não será aplicável aos vencimentos do prefeito municipal, vice- prefeito e secretários municipais.
+**Art. 1º** Ficam reajustados em 4,52% (quatro inteiros e cinquenta e dois centésimos por cento), a partir de maio de 2023, os padrões salariais e as demais parcelas remuneratórias dos cargos e empregos públicos. Parágrafo único. O reajuste previsto no caput deste artigo não será aplicável aos vencimentos do prefeito municipal, vice-prefeito e secretários municipais.
 
 **Art. 2º** Fica assegurado o reajuste previsto no art. 1º aos proventos dos servidores inativos e aos benefícios dos pensionistas do Instituto de Previdência Social do Município de Campinas - Camprev.
 

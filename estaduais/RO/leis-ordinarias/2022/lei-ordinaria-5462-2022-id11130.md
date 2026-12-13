@@ -64,7 +64,7 @@ II - em parcelas mensais, segundo cronograma de desembolso definido no regulamen
 
 **Art. 6°** Os pedidos de adesão ao PAI serão classificados pelo recebimento cronológico, observada a apresentação da documentação pertinente, e nesta ordem decididos pelo Defensor Público Geral.
 
-**Art. 7°** Cabe ao Defensor Público Geral definir a margem dos recursos orçamentário- financeiros destinados ao custeio do PAI instituído por esta Lei.
+**Art. 7°** Cabe ao Defensor Público Geral definir a margem dos recursos orçamentário-financeiros destinados ao custeio do PAI instituído por esta Lei.
 
 **Art. 8°** As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias da DPE-RO.
 

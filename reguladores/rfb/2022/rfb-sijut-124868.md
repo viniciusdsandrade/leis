@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/124868
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/124868/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "124868"
-sha256_texto: "5ef8ea33cb3784f52dd7424bb190ad08401a7ff73d5522ff86bc3853222bf863"
+sha256_texto: "6deeb46b997fc785090a3a547844335362050a876b4eb0b2c901055645ea1b7c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NIT nº 12, de 7 de julho de 2022
@@ -33,7 +33,7 @@ a) no CNPJ nº 33.000.167/0183-10, sito à Av. Elias Agostinho nº 665, Parte, M
 
 b) no CNPJ nº 33.000.167/1055-58, sito à Rodovia Amaral Peixoto nº 11000, Imboassica, Macaé (RJ)
 
-c) no CNPJ nº 33.000.167/0088-62, sito à Rodovia Washington Luis, BR 040, S/N, KM 1137, Campos Elí- seos, Duque de Caxias (RJ)
+c) no CNPJ nº 33.000.167/0088-62, sito à Rodovia Washington Luis, BR 040, S/N, KM 1137, Campos Elíseos, Duque de Caxias (RJ)
 
 **§2º** As exportações serão realizadas a partir das seguintes unidades de produção no mar:
 

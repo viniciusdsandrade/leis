@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.841 , de 28 de de 19 76 maio Reconhece de utilidade públi ca a Associação de Proteção à Ma- ternidade e à Infância de São Mame de •
+LEI N. 3.841 , de 28 de de 19 76 maio Reconhece de utilidade públi ca a Associação de Proteção à Maternidade e à Infância de São Mame de •
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

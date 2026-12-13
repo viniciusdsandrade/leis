@@ -155,7 +155,7 @@ III - avaliação periódica de aferição de conhecimentos na área em que o se
 
 **Parágrafo único.** A exigência para cumprimento dos incisos 11 e m perderá a eficácia, se o Governo do Estado não efetuar cursos ou treinamentos.
 
-**Art. 17.** A definição dos critérios e parâmetros, bem como os procedimentos a serem adotados para a Progressão Horizontal far- se-ão em regulamentação própria, em um \_prazo máximo de 01 (um) ano a contar da publicação da presente Lei~
+**Art. 17.** A definição dos critérios e parâmetros, bem como os procedimentos a serem adotados para a Progressão Horizontal far-se-ão em regulamentação própria, em um \_prazo máximo de 01 (um) ano a contar da publicação da presente Lei~
 
 ###### Subseção I Da Avaliação de Desempenho
 

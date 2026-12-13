@@ -23,13 +23,13 @@ O DELEGADO SUBSTITUTO DA ALFÂNDEGA DA RECEITA FEDERAL DO BRASIL NO AEROPORTO IN
 
 **Art. 1º** A Portaria ALF/GRU nº 3/2021, de 14 de janeiro de 2021, passa a vigorar com as seguintes alterações:
 
-Art. 1º ........................................................
+“Art. 1º ........................................................
 
 ......................................................................
 
-15 - Equipe de Soluções e Inovação (ESIN). (NR)
+15 - Equipe de Soluções e Inovação (ESIN).” (NR)
 
-Art. 26-A À ESIN compete prospectar soluções tecnológicas, desenvolver projetos, automatizar procedimentos e orientar a reformulação de processos de trabalho por meio de melhorias e capacitação do corpo funcional no uso das soluções desenvolvidas. (NR)
+“Art. 26-A À ESIN compete prospectar soluções tecnológicas, desenvolver projetos, automatizar procedimentos e orientar a reformulação de processos de trabalho por meio de melhorias e capacitação do corpo funcional no uso das soluções desenvolvidas.” (NR)
 
 **Art. 2º** Esta Portaria em vigor na data de sua publicação no Diário Oficial da União.
 

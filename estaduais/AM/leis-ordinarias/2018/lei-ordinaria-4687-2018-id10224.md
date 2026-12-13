@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4687"
 data: 2018-11-07
-ementa: "INSTITUI O &#8220;DIA ESTADUAL DE PREVENÇÃO E COMBATE À TROMBOSE E DÁ OUTRAS PROVIDÊNCIAS&#8221;."
+ementa: "INSTITUI O “DIA ESTADUAL DE PREVENÇÃO E COMBATE À TROMBOSE E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.878"
 fonte: "https://sapl.al.am.leg.br/norma/10224"

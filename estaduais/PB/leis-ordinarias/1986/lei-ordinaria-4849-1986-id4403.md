@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.849 , de 11 de de 19 86 julho "Denomina de Profa. MARIA DAS MERCÊS CORREIA CAVALCANTI a Es- cola Estadual de 19 Grau do Sítio Cajazeiras, Distrito de Guarita, Mu nicípio de Itabaiana, e dá outras providências.
+LEI N.° 4.849 , de 11 de de 19 86 julho "Denomina de Profa. MARIA DAS MERCÊS CORREIA CAVALCANTI a Escola Estadual de 19 Grau do Sítio Cajazeiras, Distrito de Guarita, Mu nicípio de Itabaiana, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

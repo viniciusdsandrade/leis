@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4491"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4491/4491_texto_integral.pdf"
 sha256_fonte: "224f5433c98959474733c9e8b4148108ff235de5a33702026f3f3998a6e15f56"
-sha256_texto: "58b621e150d7adc1f3effd4c5f7b939808cb8677771e5e999bcc96a51905bfd5"
+sha256_texto: "160fc37a49fd74000d734b2a246677cf7ecdf65996268f755f6bc2da58bf085e"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 11.973 DE 13 DE MAIO DE 2004 ALTERA A REDAÇÃO DO ARTIGO 1º DA LEI N�
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica alterado o artigo 1º da Lei nº. 9.279, de 23 de maio de 1997, que passa a ter a seguinte redação: “Art. 1º ­ Fica denominada Rua Espiridião Atra, a Rua 01 do arruamento e Loteamento Otávio Bernardo, com início na Rua Nuporanga e término na testada do Lote 12 do Quarteirão 689 e confrontante aos Quarteirões 688 e 690 do mesmo loteamento.”
+**Art. 1º** - Fica alterado o artigo 1º da Lei nº. 9.279, de 23 de maio de 1997, que passa a ter a seguinte redação: “Art. 1º - Fica denominada Rua Espiridião Atra, a Rua 01 do arruamento e Loteamento Otávio Bernardo, com início na Rua Nuporanga e término na testada do Lote 12 do Quarteirão 689 e confrontante aos Quarteirões 688 e 690 do mesmo loteamento.”
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
-**Art. 3º** ­ Revogam­se as disposições em contrário. Campinas, 13 de maio de 2004 IZALENE TIENE Prefeita Municipal Prot. 49256/95 Autoria: Prefeitura Municipal de Campinas.
+**Art. 3º** - Revogam-se as disposições em contrário. Campinas, 13 de maio de 2004 IZALENE TIENE Prefeita Municipal Prot. 49256/95 Autoria: Prefeitura Municipal de Campinas.

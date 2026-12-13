@@ -189,9 +189,9 @@ e) Plano de controle de pragas e vetores das instalações e veículos, realizad
 
 f) Implantação de mecanismos ou sistemas de rastreabilidade da carga transportada nas etapas do processo;
 
-g) Notiﬁficação ao detentor do registro e/ou embarcador e/ou destinatário da carga, e as autoridades sanitárias e/ou policiais, quando for o caso, de quaisquer suspeitas de alteração, adulteração, fraude, falsificação ou roubo dos produtos que transporta, informando o número da nota fiscal e dos lotes, as quantidades dos produtos, e demais informações exigidas pela legislação vigente;
+g) Notifificação ao detentor do registro e/ou embarcador e/ou destinatário da carga, e as autoridades sanitárias e/ou policiais, quando for o caso, de quaisquer suspeitas de alteração, adulteração, fraude, falsificação ou roubo dos produtos que transporta, informando o número da nota fiscal e dos lotes, as quantidades dos produtos, e demais informações exigidas pela legislação vigente;
 
-h) Notiﬁcação ao detentor do registro e/ou embarcador e/ou destinatário, bem como à autoridade sanitária, da carga que está transportando ou armazenando sem temperatura controlada.
+h) Notificação ao detentor do registro e/ou embarcador e/ou destinatário, bem como à autoridade sanitária, da carga que está transportando ou armazenando sem temperatura controlada.
 
 IV. No caso de terceirização do serviço de transporte, cabe ao farmacêutico e à empresa à qual está vinculado, supervisionar e garantir que a empresa prestadora do serviço atenda às regulamentações sanitárias para o tipo de material a ser transportado e que comprove a terceirização mediante instrumento escrito, com as respectivas responsabilidades definidas e documentadas em contrato.
 
@@ -201,7 +201,7 @@ I. Observar o cumprimento da legislação sanitária e profissional em relação
 
 II. Manter procedimentos, instruções ou rotinas, de modo a transportar produtos de interesse à saúde somente de empresas autorizadas pelo órgão sanitário competente;
 
-III. Deﬁnir no manual de Boas Práticas de Transporte de Medicamentos, procedimentos e instruções especíﬁcos para esse tipo de transporte;
+III. Definir no manual de Boas Práticas de Transporte de Medicamentos, procedimentos e instruções específicos para esse tipo de transporte;
 
 IV. Promover treinamento(s) das pessoas envolvidas, em especial os condutores, em todos os procedimentos necessários e seus registros;
 
@@ -215,9 +215,9 @@ I. Assessorar o estabelecimento para a obtenção da Autorização Especial de F
 
 II. Elaborar procedimentos específicos para a coleta, recebimento, armazenagem, expedição, transporte e devolução adequada dos produtos, de acordo com a legislação vigente;
 
-III. Exigir local especíﬁco com chave ou outro dispositivo de segurança para armazenar produtos, de acordo com a legislação vigente;
+III. Exigir local específico com chave ou outro dispositivo de segurança para armazenar produtos, de acordo com a legislação vigente;
 
-IV. Exigir local especíﬁco com chave ou outro dispositivo de segurança para segregar produtos em caso de avarias, devoluções e outras pendências, de acordo com a legislação vigente.
+IV. Exigir local específico com chave ou outro dispositivo de segurança para segregar produtos em caso de avarias, devoluções e outras pendências, de acordo com a legislação vigente.
 
 Art. 8°- São atribuições e responsabilidades do farmacêutico das empresas que prestem serviços de armazenagem e gestão de estoque dos produtos de estabelecimentos instalados em terminais aquaviários, terminais ferroviários, portos organizados, aeroportos, postos de fronteira e recintos alfandegados:
 

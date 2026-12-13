@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6344"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6344/6344_texto_integral.pdf"
 sha256_fonte: "a9e97181b066f497b3ebba826a9c305a06da2a7608b579738e4626f76c70342f"
-sha256_texto: "2f3e437a3a33eb9178837d5b12838934ea2e4b50f0ced9eaaaaf3b668ac589a6"
+sha256_texto: "1e0c23357d9e43dfd27a990fe86af8153bc6b14999cf324a9d67573aeb44b19b"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 4o** – As despesas decorrentes da aplicação desta Lei correrão por conta de dotação orçamentária especifica.
 
-**Artigo 5o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal 05 de julho de 1995
 

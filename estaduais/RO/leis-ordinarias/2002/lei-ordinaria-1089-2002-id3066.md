@@ -49,7 +49,7 @@ ANEXOU
 
 TABELA DE VALORES DA GRA TIFICAÇAo DE ATIVIDADE ESPEÇÍNCf
 
-CARGOS VALORES DA GRATIFICAÇÃ(;~~~] I Assistente Juridico R$ 1.176,00 . --- I Assistente Social em exercício nas unidades de Saúde R$ 888,00 Pública Estadual, Médico Veterinário e Zootecnista i em exercício na Secretaria de Estado da Agricultura, s" Departamento de Produção Animal, Laboratório de I Anemia Infecciosa Eqüina, Central Produtora de A- levinos, Núcleos Operacionais de Agricultura e Téc- nicos de Controle Interno em exercício na Controla- doria Geral do Estado. -l
+CARGOS VALORES DA GRATIFICAÇÃ(;~~~] I Assistente Juridico R$ 1.176,00 . --- I Assistente Social em exercício nas unidades de Saúde R$ 888,00 Pública Estadual, Médico Veterinário e Zootecnista i em exercício na Secretaria de Estado da Agricultura, s" Departamento de Produção Animal, Laboratório de I Anemia Infecciosa Eqüina, Central Produtora de A- levinos, Núcleos Operacionais de Agricultura e Técnicos de Controle Interno em exercício na Controladoria Geral do Estado. -l
 
 Nível Superior excetuado aqueles já descritos. R$ 338,00 Apoio Administrativo, Apoio Operacional e Serviços R$ 197,54 Diversos. i I VETADO VETADO - -~
 
@@ -69,13 +69,13 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1089, DE 22 DE JULHO DE 2002.
 
-Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n" 1089, de 22 de julho de 2002, que "Dá nova redação e acrescenta disposi- tivos à Lei n" 1068, de 19 de abril de 2002", nas partes referentes ao inciso III do Art. 4° e Anexo li, no que concerne aos Assistentes de Controle Interno em exercício na Controladoria Geral do Estado.
+Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n" 1089, de 22 de julho de 2002, que "Dá nova redação e acrescenta dispositivos à Lei n" 1068, de 19 de abril de 2002", nas partes referentes ao inciso III do Art. 4° e Anexo li, no que concerne aos Assistentes de Controle Interno em exercício na Controladoria Geral do Estado.
 
 A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte parte da Lei n" 1089, de 22 de julho de 2002.
 
 **Art.4°** .
 
-III - Gratificação de Incentivo a Engenharia, Medicina Veterinária e Zootecnia, compreendendo 03 (três) referências 02 (dois) do vencimento atribuído ao Grupo Ocupacional Atividades de Nível Supe- rior desta Lei. (NR)
+III - Gratificação de Incentivo a Engenharia, Medicina Veterinária e Zootecnia, compreendendo 03 (três) referências 02 (dois) do vencimento atribuído ao Grupo Ocupacional Atividades de Nível Superior desta Lei. (NR)
 
 ,
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **§ 1º** - Para integralização do capital inicial subscrito pelo Estado da Paraíba, é autorizada a abertura de crédito especial no valor de ......... CR$ 5.000.000,00 (cinco milhões de cruzeiros).
 
-**§ 2°** - Como aporte de capital, fica o Poder Executivo autoriza do a transferir para a empresa, livre e desembaraçado de quaisquer ônus, inclusive, indenização de benfeitorias de eventuais ocupantes, 225, 8 ha, do imóvel de sua pro- priedade denominado Camaratuba, área já objeto de demarcação, situada no Município de Mamanguape a ser avaliada na forma da legislação pertinente.
+**§ 2°** - Como aporte de capital, fica o Poder Executivo autoriza do a transferir para a empresa, livre e desembaraçado de quaisquer ônus, inclusive, indenização de benfeitorias de eventuais ocupantes, 225, 8 ha, do imóvel de sua propriedade denominado Camaratuba, área já objeto de demarcação, situada no Município de Mamanguape a ser avaliada na forma da legislação pertinente.
 
 **§ 3º** - Ainda como aporte de capital, fica o Poder Executivo au torizado a transferir à empresa por preço atualizado, os estudos e projetos já reali zados, relativos às áreas de João Pessoa e de Campina Grande, assim como os valores exigíveis para a complementação dos estudos e projetos já contratados.
 
@@ -41,6 +41,6 @@ E.P. GABINETE CIVIL DO GOVERNADOR
 
 **Art. 5º** - O Poder Executivo é autorizado a transferir à Cidades Hortigranjeiras da Paraíba S/A., recursos obtidos diretamente pe lo Estado junto a órgãos federais e entidades públicas e privadas, nacimais e internacionais.
 
-**Art. 6º** - A Cidades Hortigranjeiras da Paraíba S/A., na forma de seu Estatuto Social, podera substituir o Estado da Paraiba em convênio e, execução e como convenente direto captar recursos de órgãos fe- derais, estaduais ou intemacionais.
+**Art. 6º** - A Cidades Hortigranjeiras da Paraíba S/A., na forma de seu Estatuto Social, podera substituir o Estado da Paraiba em convênio e, execução e como convenente direto captar recursos de órgãos federais, estaduais ou intemacionais.
 
-**Art. 7°** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em João Pes- soa, 29 de outubro de 1980; 92° da Proclamação da República. dan ( Tarcisio de Mixanda Burity ) OVERNADOR /de Oliveira Costa ) SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO ( Marcos Ubiratas Guedes Pereira ) SECRETARIO DAS FINANÇAS
+**Art. 7°** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em João Pessoa, 29 de outubro de 1980; 92° da Proclamação da República. dan ( Tarcisio de Mixanda Burity ) OVERNADOR /de Oliveira Costa ) SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO ( Marcos Ubiratas Guedes Pereira ) SECRETARIO DAS FINANÇAS

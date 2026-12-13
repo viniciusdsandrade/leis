@@ -109,7 +109,7 @@ III – adolescentes a partir de 12 anos devem apresentar documento com foto.
 
 #### CAPÍTULO VI DAS SANÇÕES
 
-**Art. 17.** O não cumprimento das normas implicará em multa de 3 a 20 salários- mínimos e, em caso de reincidência, fechamento do estabelecimento por até 15 dias.
+**Art. 17.** O não cumprimento das normas implicará em multa de 3 a 20 salários-mínimos e, em caso de reincidência, fechamento do estabelecimento por até 15 dias.
 
 **Art. 18.** VETADO.
 

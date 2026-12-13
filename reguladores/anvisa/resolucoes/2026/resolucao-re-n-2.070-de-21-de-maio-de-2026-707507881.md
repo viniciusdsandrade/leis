@@ -258,7 +258,7 @@ Adaptador para agulha de coleta múltipla com dispositivo de segurança DIALIFE
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Vercise PC - Sistema de Estimulação Cerebral Profunda
+Vercise™ PC - Sistema de Estimulação Cerebral Profunda
 
 25351.994035/2016-35 / 10341350858
 
@@ -610,7 +610,7 @@ FAMÍLIA STA® - LIATEST® FREE PS - KIT PARA QUANTIFICAÇÃO IMUNOTURBIDIMÉTRI
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0493964266
 
-FAMÍLIA DE REAGENTES E CONTROLES TRINILIA D-DIMER II
+FAMÍLIA DE REAGENTES E CONTROLES TRINILIA™ D-DIMER II
 
 25351.419013/2017-74 / 80102511975
 

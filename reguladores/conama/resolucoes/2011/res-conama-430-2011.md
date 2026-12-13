@@ -19,7 +19,7 @@ MINISTÉRIO DO MEIO AMBIENTE CONSELHO NACIONAL DO MEIO AMBIENTE RESOLUÇÃO No 4
 
 Correlações: • Complementa e altera a Resolução nº 357/2005.
 
-Dispõe sobre as condições e padrões de lança- mento de efluentes, complementa e altera a Reso- lução no 357, de 17 de março de 2005, do Conse- lho Nacional do Meio Ambiente-CONAMA. O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelo inciso VII do art. 8 o da Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990 e suas alterações, tendo em vista o disposto em seu Regimento Interno, Anexo à Portaria no 168, de 13 de junho de 2005, resolve:
+Dispõe sobre as condições e padrões de lançamento de efluentes, complementa e altera a Resolução no 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA. O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelo inciso VII do art. 8 o da Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990 e suas alterações, tendo em vista o disposto em seu Regimento Interno, Anexo à Portaria no 168, de 13 de junho de 2005, resolve:
 
 **Art. 1o** Esta Resolução dispõe sobre condições, parâmetros, padrões e diretrizes para gestão do lançamento de efluentes em corpos de água receptores, alterando parcialmente e complementando a Resolução no 357, de 17 de março de 2005, do Conselho Nacional do Meio Ambiente-CONAMA.
 

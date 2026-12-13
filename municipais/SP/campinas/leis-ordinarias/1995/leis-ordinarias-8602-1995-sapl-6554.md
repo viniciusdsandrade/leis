@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6554"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6554/6554_texto_integral.pdf"
 sha256_fonte: "65e1d5036cad995dc0a038109672a8955e4ecfc8093025f28124716dd3bdcaab"
-sha256_texto: "68ef6fae8c53b9c1c15c85151125dc3b8b479955a29477300a8f7b19a01d4b96"
+sha256_texto: "462f2b7241fdb6d3b7e305b4a627047ccbae38fd56a6654c6dc04bb7f1f5a43c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ A Rua Riachuelo, localizada no Distrito de Souzas, passa a ser denominada Rua “Dona Maria de Almeida Magalhães” (Dona Maria).
+**Artigo 1º** - A Rua Riachuelo, localizada no Distrito de Souzas, passa a ser denominada Rua “Dona Maria de Almeida Magalhães” (Dona Maria).
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

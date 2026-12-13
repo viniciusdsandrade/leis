@@ -39,7 +39,7 @@ I - graduado de acordo com a capacidade econômico-financeira do infrator
 
 II - aplicado em dobro, em caso de reincidência.
 
-**Art. 4º** - O Poder Executivo regulamentará a presente Lei para sua fiel execução, determinando o órgão competente para a fisca-lização e o respectivo procedimento.
+**Art. 4º** - O Poder Executivo regulamentará a presente Lei para sua fiel execução, determinando o órgão competente para a fiscalização e o respectivo procedimento.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
 

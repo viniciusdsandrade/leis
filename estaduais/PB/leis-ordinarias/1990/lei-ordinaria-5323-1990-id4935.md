@@ -21,7 +21,7 @@ Reconhece de Utilidade PÚ- blica a Associação Comunitária são Rafael.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Asso- ciação Comunitária São Rafael.
+Art. lQ - Fica reconhecida de Utilidade Pública a Associação Comunitária São Rafael.
 
 Art. 2Q - Revogam-se as disposições em contrário.
 

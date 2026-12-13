@@ -17,7 +17,7 @@ LEI N° 1131, DE 26 DE NOVEMBRO DE 2002
 
 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro jeto de Lei que "Dispõe sobre a obrigatoriedade da realização de exames diagnósticos através do "Teste do Pezinho" em recém nascidos no Estado de Rondônia e dá outras providências". \*%• A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, nos termos do § T do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. Io Aos recém nascidos no Estado de Rondônia, fica assegurada a realização do "Teste do Pe zinho", para diagnóstico laboratorial das doenças: Fenilcetonúria (e outras aminnoacidopatias), hemoglo- binopatias, hipotiroidismo congênito e Hiperplasia Adrenal Congênita, sendo o mesmo de realização o- brigatória em todos os serviços de obstetrícia da rede pública estadual ou conveniada.
+Art. Io Aos recém nascidos no Estado de Rondônia, fica assegurada a realização do "Teste do Pe zinho", para diagnóstico laboratorial das doenças: Fenilcetonúria (e outras aminnoacidopatias), hemoglobinopatias, hipotiroidismo congênito e Hiperplasia Adrenal Congênita, sendo o mesmo de realização obrigatória em todos os serviços de obstetrícia da rede pública estadual ou conveniada.
 
 **Parágrafo único.** Os exames constantes do "caput" deste artigo, serão realizados mediante obriga tória solicitação médica.
 
@@ -31,13 +31,13 @@ I - na primeirainfração constatada: advertência;
 
 II- na reincidência: multa equivalente ao número de crianças que deixaram de ser atendidas, mul tiplicado pelo valor unitário do exame não realizado;
 
-III - na continuidade da infração: multa diária naforma do inciso anterior, até o descredenciamen- to da instituição.
+III - na continuidade da infração: multa diária naforma do inciso anterior, até o descredenciamento da instituição.
 
-**Art. 5o** A Secretaria de Estado da Saúde, como representante do Poder Executivo Estadual, deverá preparar mão-de-obra qualificada, promovendo o treinamento dos profissionais capacitados para um a- tendimento de qualidade.
+**Art. 5o** A Secretaria de Estado da Saúde, como representante do Poder Executivo Estadual, deverá preparar mão-de-obra qualificada, promovendo o treinamento dos profissionais capacitados para um atendimento de qualidade.
 
 Publicado no Diário OflcUl n^^dodla^ /li. /©\*-
 
-**Art. 6o** O Estado, através da Secretaria de Saúde - SESAU, assegurará assistência integral aos re cém nascidos portadores das patologias diagnosticadas através do "Teste do Pezinho", bem como o a- companhamento do tratamento por profissionais especializados.
+**Art. 6o** O Estado, através da Secretaria de Saúde - SESAU, assegurará assistência integral aos re cém nascidos portadores das patologias diagnosticadas através do "Teste do Pezinho", bem como o acompanhamento do tratamento por profissionais especializados.
 
 **Art. 7o** O Poder Executivo abrirá crédito suplementar, se necessário, para que a Secretaria de Es tado da Saúde- SESAU cumpra o que dispõe a presente Lei.
 

@@ -189,7 +189,7 @@ I – Descentralização Interna ou Provisão Orçamentária: efetuada entre Uni
 
 II – Descentralização Externa ou Destaque Orçamentário: efetuada entre Unidades Gestoras pertencentes a órgãos ou entidades distintas.
 
-**§ 8º** A unidade concedente de descentralização externa, ou destaque orçamentário, fi ca responsável pela correta utilização desse regime de execução da despesa.
+**§ 8º** A unidade concedente de descentralização externa, ou destaque orçamentário, fica responsável pela correta utilização desse regime de execução da despesa.
 
 **§ 9º** O Poder Executivo regulamentará a descentralização de crédito orçamentário.
 
@@ -253,7 +253,7 @@ III – Justificativa.
 
 **Art. 24.** A LOA e seus créditos adicionais, observado o disposto no art. 45 da Lei Complementar Federal nº 101, de 2000, somente incluirão ações novas se:
 
-I – as dotações consignadas às ações em andamento forem sufi cientes para o atendimento de seu cronograma; e
+I – as dotações consignadas às ações em andamento forem suficientes para o atendimento de seu cronograma; e
 
 II – forem compatíveis com o Plano Plurianual – PPA vigente.
 
@@ -343,7 +343,7 @@ IV – houver cumprimento do percentual mínimo destinado às ações e serviço
 
 V – não houver descumprimento da destinação mínima de recursos a despesas de capital em se tratando de transferências especiais.
 
-**§ 1º** Para fins de remanejamentos entre grupos de Natureza de Despesa e categoria econômica, no âmbito da mesma emenda, será sufi ciente o atendimento ao disposto no inciso II do caput deste artigo.
+**§ 1º** Para fins de remanejamentos entre grupos de Natureza de Despesa e categoria econômica, no âmbito da mesma emenda, será suficiente o atendimento ao disposto no inciso II do caput deste artigo.
 
 **§ 2º** Os remanejamentos das emendas de que trata o caput deste artigo, bem como no caso de créditos especiais e outras alterações orçamentárias quando couber, deverão manter, na destinação dos recursos, a identificação da emenda e do respectivo autor, a fim de possibilitar essa identificação na execução.
 
@@ -653,7 +653,7 @@ III – as áreas de atuação das entidades beneficiadas que devem atuar nas á
 
 ##### Seção II Das Transferências Voluntárias
 
-**Art. 57.** As transferências voluntárias entre o Estado e os municípios, consignadas na LOA/2026 e em seus créditos adicionais a título de cooperação, auxílio ou assistência fi nanceira, dependerão da comprovação pelo ente beneficiado, no ato da assinatura do ajuste, das regularidades necessárias, atendendo ao disposto no art. 25 da Lei Complementar Federal nº 101, de 2000.
+**Art. 57.** As transferências voluntárias entre o Estado e os municípios, consignadas na LOA/2026 e em seus créditos adicionais a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação pelo ente beneficiado, no ato da assinatura do ajuste, das regularidades necessárias, atendendo ao disposto no art. 25 da Lei Complementar Federal nº 101, de 2000.
 
 **§ 1º** A transferência dos recursos na forma do caput deste artigo dar-se-á mediante a celebração de Convênio, Contrato de Repasse, Termo de Cooperação ou outro instrumento congênere, que devem obedecer ao que determina a Lei Federal nº 8.666, de 1993, Lei Federal nº 14.133, de 2021, e suas alterações, e a Lei Complementar Federal nº 101, de 2000, e suas alterações.
 

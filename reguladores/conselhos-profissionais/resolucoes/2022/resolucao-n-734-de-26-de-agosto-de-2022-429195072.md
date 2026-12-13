@@ -271,7 +271,7 @@ Considerando a referência legal e doutrinária utilizada nesta resolução, pod
 
 7.17 Responsável técnico tem atividade privativa, exigência das autoridades sanitárias para o funcionamento da indústria de medicamento.
 
-7.18 Deverá exercer assistência técnica, que é o conjunto das atividades profissionais que requer, obrigatoriamente, a presença física do farmacêutico, dos serviços inerentes ao âmbito da profissão. Admite- se a presença de corresponsável quando da ausência do efetivo.
+7.18 Deverá exercer assistência técnica, que é o conjunto das atividades profissionais que requer, obrigatoriamente, a presença física do farmacêutico, dos serviços inerentes ao âmbito da profissão. Admite-se a presença de corresponsável quando da ausência do efetivo.
 
 #### CAPÍTULO II — DO EXERCÍCIO PRIVATIVO DO FARMACÊUTICO
 
@@ -297,7 +297,7 @@ d) assegurar e/ou gerar as condições necessárias à adequação de toda a inf
 
 I. colaboradores - treinar os colaboradores, qualificando-os para as diferentes atividades do processo de fabricação;
 
-II. instalações - suprir com todos os meios necessários à correta adequação para cada etapa da fabricação, dotando- a de sistema de ar, água, temperatura e energia;
+II. instalações - suprir com todos os meios necessários à correta adequação para cada etapa da fabricação, dotando-a de sistema de ar, água, temperatura e energia;
 
 III. equipamentos - assegurar a correta manutenção dos equipamentos, para o melhor aproveitamento desses na reprodutibilidade dos processos. Participar dos sistemas de qualificação de instalação e qualificação de operação;
 

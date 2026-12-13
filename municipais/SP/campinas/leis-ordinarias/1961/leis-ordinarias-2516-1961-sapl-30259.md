@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 63/59 PROCESSO 1159
 fonte: "https://sapl.campinas.sp.leg.br/norma/30259"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1961/30259/30259_texto_integral.pdf"
 sha256_fonte: "46fba194d016a2806ecbc175a3e98a59060fd6904b1655361e194470fcaeb29d"
-sha256_texto: "b10b733bed465b3620248dbb184a2b814373a587484847c82ebdb7c25d3ace07"
+sha256_texto: "ea0d1d98a3e3b7f0094ee63d731cde0eb5cad443b57cd3558b0300550aba5c76"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ SECÇÃO 1.1 DOS RUÍDOS E SONS URBANOS
 
 **Artigo 1.1.05** – Aplicam-se ao semoventes os mesmos níveis previstos no artigo anterior.
 
-**Artigo 1.1.06** – Haverá um nível máximo de som ou ruído permitido a alto- falantes, rádios, orquestras, instrumentos isolados, aparelhos ou utensílios de qualquer natureza, usados para quaisquer fins em estabelecimentos comerciais, ou de diversões públicas, como parques de diversões, bares, cafés, restaurantes, cantinas, recreios, “boites”, cassinos, “dancings”, cabarés, ou outros estabelecimentos congêneres que serão fixados em regulamento para os períodos noturnos e diurnos distintamente, assim como a distância de sua mediação.
+**Artigo 1.1.06** – Haverá um nível máximo de som ou ruído permitido a alto-falantes, rádios, orquestras, instrumentos isolados, aparelhos ou utensílios de qualquer natureza, usados para quaisquer fins em estabelecimentos comerciais, ou de diversões públicas, como parques de diversões, bares, cafés, restaurantes, cantinas, recreios, “boites”, cassinos, “dancings”, cabarés, ou outros estabelecimentos congêneres que serão fixados em regulamento para os períodos noturnos e diurnos distintamente, assim como a distância de sua mediação.
 
 **Artigo 1.1.07** - Nos logradouros são expressamente proibidos anúncios, pregões ou propaganda comercial, por meio de aparelhos ou instrumentos, de qualquer natureza, produtores ou amplificadores de som ou ruído, individuais ou coletivos, tais como: trompas, apitos, tímpanos, campainhas, buzinas, sinos, sereias, matracas, cornetas, amplificadores, alto-falantes, tambores, fanfarras, bandas e conjuntos musicais ou outros semelhantes.
 

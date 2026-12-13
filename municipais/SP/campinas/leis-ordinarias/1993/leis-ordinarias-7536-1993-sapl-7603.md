@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7603"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7603/7603_texto_integral.pdf"
 sha256_fonte: "d3114d5575272549c95ca5b21008279649f19faceb03f04956ea6f0bd8013c32"
-sha256_texto: "c073dc8a46bc3d46fb6a7b9abd765122f594495c0ca2f8b5bd213be807680619"
+sha256_texto: "2379d2be939ea9d1dbd28e4c9f17e057484487f30e6249af0ba947800b023f95"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ACRESCENTA A LETRA “M”, AO ARTIGO 1.2.01.02., DA LEI Nº 7.413, DE 30 DE DEZ
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O artigo 1.2.01.02, da Lei nº 7.413, de 30 de dezembro de 1992, que “Dispõe sobre o Código de Projetos e Execução de Obras e Edificação do Município de Campinas”, fica acrescido de mais uma letra que será a “m”, com a seguinte redação:
+**Artigo 1º** - O artigo 1.2.01.02, da Lei nº 7.413, de 30 de dezembro de 1992, que “Dispõe sobre o Código de Projetos e Execução de Obras e Edificação do Município de Campinas”, fica acrescido de mais uma letra que será a “m”, com a seguinte redação:
 
-“Artigo 1.2.01.02 ­ ..................................................................................................... M – Dois membros da Câmara Municipal de Campinas.
+“Artigo 1.2.01.02 - ..................................................................................................... M – Dois membros da Câmara Municipal de Campinas.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 29 de junho de 1993
 

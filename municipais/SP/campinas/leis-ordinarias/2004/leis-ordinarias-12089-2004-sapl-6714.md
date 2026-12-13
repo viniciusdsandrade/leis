@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANGEL
 fonte: "https://sapl.campinas.sp.leg.br/norma/6714"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6714/6714_texto_integral.pdf"
 sha256_fonte: "e3db10b81b3b09640bf66aee13539edf80547fb9f3b73247b60f53921ea0b612"
-sha256_texto: "aa6707a6ce993d355518eb1ed78020a6734bab4d19ef75714861efc1cdde160f"
+sha256_texto: "e334ed9e2f9c1d553c15f6b1083ac1613d13a049071c273b60ffc4fef14b71de"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,10 +23,10 @@ LEI Nº. 12.089 DE 22 DE SETEMBRO DE 2004 DENOMINAM VIAS PÚBLICAS DO MUNICÍPIO
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Ficam denominadas as seguintes vias públicas:
+**Art. 1º** - Ficam denominadas as seguintes vias públicas:
 
 I – Rua Attilio Garcia Oliveira, a Rua 03 do arruamento e loteamento Jardim Sul América, com início na Rua Eudes Batista Ribeiro e término na divisa do mesmo loteamento.
 
 II – Rua Celso Garcia Oliveira, a Rua 25 do Jd. Santa Rosa e Rua 12 do Jd. Sul América, com início na Rua Cel. Sidney Teixeira Alvares e término na divisa do último loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 22 de setembro de 2004. IZALENE TIENE Prefeita Municipal PROT. 04/08/2400 Autoria: Vereador Angelo Barreto.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 22 de setembro de 2004. IZALENE TIENE Prefeita Municipal PROT. 04/08/2400 Autoria: Vereador Angelo Barreto.

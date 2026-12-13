@@ -115,13 +115,13 @@ CLÁUSULA 7ª. O presente contrato terá vigência até a realização do evento
 
 CLÁUSULA 8ª. As despesas decorrentes da presente contratação correrão à conta de recursos específicos consignados no Orçamento do CRMV-SP deste exercício, na dotação abaixo discriminada:
 
- Item: Serviços;
+• Item: Serviços;
 
- Centro de Custo: (XXXXXXXXXXXX);
+• Centro de Custo: (XXXXXXXXXXXX);
 
- Rubricas: 6.2.2.1.1.01.02.02.005.022 - Serviços Técnicos Profissionais;
+• Rubricas: 6.2.2.1.1.01.02.02.005.022 - Serviços Técnicos Profissionais;
 
- Nota de empenho: (XXXXXXXXXXXX).
+• Nota de empenho: (XXXXXXXXXXXX).
 
 CLÁUSULA 9ª. As partes elegem a Justiça Federal de São Paulo para dirimir judicialmente as controvérsias inerentes do presente contrato.
 

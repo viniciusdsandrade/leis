@@ -278,7 +278,7 @@ ARIA - Ressuscitador Manual
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Vacutainer Safety-Lok Blood Collection Set with Pre-Attached Holder - Escalpe para Coleta de Sangue com Suporte Pré-Acoplado
+BD Vacutainer Safety-Lok™ Blood Collection Set with Pre-Attached Holder - Escalpe para Coleta de Sangue com Suporte Pré-Acoplado
 
 25351.238807/2025-21 / 10033439123
 
@@ -374,13 +374,13 @@ ESTERIZADOR A VAPOR VACUO LAOKEN PULSE
 
 Bio Architects Desenvolvimento de Materiais Especiais Ltda / 21.522.094/0001-39
 
-ReMold Neuro Sculpt
+Re•Mold Neuro Sculpt
 
 25351.225307/2025-29 / 81353340006
 
 80193 - MATERIAL - Notificação de Dispositivo Médico Classe I / 1563910250
 
-ReMold Face Sculpt
+Re•Mold Face Sculpt
 
 25351.225304/2025-95 / 81353340005
 
@@ -704,19 +704,19 @@ Compressa de Gaze Hidrófila Não Estéril
 
 GENESTAR INOVAÇÕES E EQUIPAMENTOS MÉDICOS LTDA / 35.489.323/0001-75
 
-InstaDNA Quadri Card
+InstaDNA™ Quadri Card
 
 25351.201600/2025-09 / 82149920151
 
 80197 - IVD - Notificação de produto Classe I / 1449247253
 
-InstaDNA Penta Card
+InstaDNA™ Penta Card
 
 25351.201607/2025-12 / 82149920152
 
 80197 - IVD - Notificação de produto Classe I / 1449265251
 
-InstaDNA Cards
+InstaDNA™ Cards
 
 25351.201561/2025-31 / 82149920150
 
@@ -726,25 +726,25 @@ InstaDNA Cards
 
 GF MEDIKA IMPORTAÇÃO E EXPORTAÇÃO LTDA / 20.503.395/0001-52
 
-Rad Hold Catéter de suporte
+Rad Hold™ Catéter de suporte
 
 25351.231959/2025-01 / 81487669011
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 1603093257
 
-Lon Access Bainha Guia
+Lon Access™ Bainha Guia
 
 25351.231955/2025-14 / 81487669010
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 1603081259
 
-Pionner Fio Guia
+Pionner™ Fio Guia
 
 25351.231796/2025-58 / 81487669008
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 1602670251
 
-ProT Fio Guia
+ProT™ Fio Guia
 
 25351.231797/2025-01 / 81487669009
 

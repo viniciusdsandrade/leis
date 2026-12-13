@@ -213,7 +213,7 @@ Assessor Técnico AT 01-30 2
 
 Assistente Técnico AST 01-30 2
 
-Diretor de Departamento de DEPARTAMENTO DE Planejamento e Acompanha-mento DGS-2 1 PLANEJAMENTO E Orçamentário ACOMPANHAMENTO ORÇAMENTÁRIO Assessor Técnico AT 01-30 4
+Diretor de Departamento de DEPARTAMENTO DE Planejamento e Acompanhamento DGS-2 1 PLANEJAMENTO E Orçamentário ACOMPANHAMENTO ORÇAMENTÁRIO Assessor Técnico AT 01-30 4
 
 Assistente Técnico AST 01-30 4
 
@@ -435,8 +435,8 @@ Palácio do Governo do Estado de Rondônia, em 15 de maio de 2019, 131º da Rep�
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/05/2019, às 18:01, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 5936977 e o código CRC 49E6AE67.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 5936977 e o código CRC 49E6AE67.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.193854/2019-07 SEI nº 5936977

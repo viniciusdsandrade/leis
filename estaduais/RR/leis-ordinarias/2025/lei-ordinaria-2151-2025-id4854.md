@@ -111,7 +111,7 @@ O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADODE RORAIMA, nos termos do $ 8' do 
 
 Art. I' O artigo 4' e artigo 7' da Lei n. 2.151, de 13 de março de 2025, passam a vigorar com a seguinte redução:
 
-Art. 4' A Campanha Permanente para Informação e Conscientização sobre o Risco de Doenças e Agravos Relaciona-aios à Intoxicação Exógena decorrente da exposição a agrotóxicos tem como público- alvo toda a população do estado de Roraima e deve ser desenvolvida e promovida pelos seguintes órgãos, nos limites de suas competências:
+Art. 4' A Campanha Permanente para Informação e Conscientização sobre o Risco de Doenças e Agravos Relaciona-aios à Intoxicação Exógena decorrente da exposição a agrotóxicos tem como público-alvo toda a população do estado de Roraima e deve ser desenvolvida e promovida pelos seguintes órgãos, nos limites de suas competências:
 
 1 - Secretaria de Estado de Saúde Pública (Sesau) e demais instituições de saúde pública estadual;
 

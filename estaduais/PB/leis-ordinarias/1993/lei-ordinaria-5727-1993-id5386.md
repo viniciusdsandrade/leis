@@ -17,13 +17,13 @@ li GOVE RNO DA PARA1 BA
 
 LEI N.º s. 727 , de 22 de abril de 19 93
 
-Recon hece de Utilid ade Públic a a " As- sociaç ão das Espos as dos Magis trados da Paraíb a" - AEMP - e dá outras pro- vidên cias.
+Recon hece de Utilid ade Públic a a " Associaç ão das Espos as dos Magis trados da Paraíb a" - AEMP - e dá outras providên cias.
 
 O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguin te Lei:
 
 Art. lQ - Fica reconh ecida de utilid ade públic a a ASSOCIAÇÃO DAS ESPOSAS DOS MAGISTRADOS DA PARA!BA - AEMP, com sede e foro em João Pesso a, Estado da Paraíb a.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaç ão.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
 
 Art. 3Q - Revog am-se as dispo sições em contr ário.
 

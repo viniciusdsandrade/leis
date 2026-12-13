@@ -128,7 +128,7 @@ CATETER BALAO ECLIPSE
 
 BARD BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA A SAÚDE LTDA. / 10.818.693/0001-88
 
-PowerPICC SV TLS Mono Lúmen
+PowerPICC™ SV TLS Mono Lúmen
 
 25351.416683/2022-88 / 80689090200
 
@@ -318,7 +318,7 @@ MITSU\_Absorbable Surgical Suture
 
 8419 - MATERIAL - Retificação - Correção pela ANVISA / 0443798265
 
-Sistema de Joelho Destiknee Restrito
+Sistema de Joelho Destiknee™ Restrito
 
 25351.290495/2017-74 / 10360810028
 
@@ -918,7 +918,7 @@ Cunhas em Titânio Poroso OsteoSinter Evans e Cotton
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-PressureWire X
+PressureWire™ X
 
 25351.020981/2018-90 / 10332340433
 

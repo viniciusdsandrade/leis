@@ -21,10 +21,10 @@ LEI N.° 3.744 , de 05 de fevereiro de 19 74 Reconhece de utilidade pública a L
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - Fica reconhecida de utilidade pública a Loja Maçônica 'JOSÉ PESSOA DA COSTA', da cidade de Solânea, des- te Estado.
+**Art. 1°** - Fica reconhecida de utilidade pública a Loja Maçônica 'JOSÉ PESSOA DA COSTA', da cidade de Solânea, deste Estado.
 
 **Art. 2°** - Esta Lei entrará em vigor na data da sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 05 de fevereiro de 1974; 86° da Proclamação da Repúbli- ca.
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 05 de fevereiro de 1974; 86° da Proclamação da República.
 
 ¡ PUBLICADO NO D. OFICIAL DESTA DATA \_ 174. EnCt / 02 ela

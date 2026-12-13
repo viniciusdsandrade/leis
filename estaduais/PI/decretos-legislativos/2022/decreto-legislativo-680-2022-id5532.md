@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "680"
 data: 2022-11-22
-ementa: "DISPÕE SOBRE A CONCESSÃO DO TÍTULO HONORÁRIO DE CIDADANIA PIAUIENSE AO EX- VEREADOR DE TERESINA-PI, SR. NILSON CAVALCANTE, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A CONCESSÃO DO TÍTULO HONORÁRIO DE CIDADANIA PIAUIENSE AO EX-VEREADOR DE TERESINA-PI, SR. NILSON CAVALCANTE, E DÁ OUTRAS PROVIDÊNCIAS."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/5532"
@@ -27,7 +27,7 @@ Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, aco
 
 Decreto Legislativo nº 680, de 22 de novembro de 2022, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 
@@ -45,7 +45,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Po
 
 DECRETO LEGISLATIVO
 
-**Art. 1°** Fica atribuído o Título de Cidadão Honorário Piauiense ao ex- vereador de Teresina-PI, Sr. Nilson Cavalcante, pelos relevantes serviços prestados.
+**Art. 1°** Fica atribuído o Título de Cidadão Honorário Piauiense ao ex-vereador de Teresina-PI, Sr. Nilson Cavalcante, pelos relevantes serviços prestados.
 
 **Art. 2°** A entrega da honraria será feita em Sessão na Assembleia Legislativa do Piauí.
 

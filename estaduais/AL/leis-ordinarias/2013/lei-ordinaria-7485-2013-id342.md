@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7485"
 data: 2013-06-12
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FEDERAÇÃO DAS BANDAS DE MÚSICA E FANFARRAS DE ALAGOAS &#8211; FEBAMFAL."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FEDERAÇÃO DAS BANDAS DE MÚSICA E FANFARRAS DE ALAGOAS – FEBAMFAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/342"

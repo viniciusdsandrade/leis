@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria Previc Nº 1.185, DE 29 DE dezembro DE 2023
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea a do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.006027/2023-57, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “a” do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.006027/2023-57, resolve:
 
 **Art. 1º** Aprovar as alterações propostas ao regulamento do Plano de Benefícios Novo Nordisk Produção, CNPB nº 2009.0016-56, administrado pelo MULTIPREV Fundo Multiplo de Pensão, CNPJ nº 67.846.188/0001-64.
 

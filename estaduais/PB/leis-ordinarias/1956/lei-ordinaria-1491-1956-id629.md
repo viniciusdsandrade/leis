@@ -21,7 +21,7 @@ LEI Nº 1.491, DE 17 DE ABRIL DE 1956040 Pessoa, Pb. Aytoriza ağquirir document
 
 O Presidente da Assembléla faz saber que o Poder I2 gislativo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a ad- quirir a Bibliotéca do sr. José Paustino Cavalcenti de Albuquer que, sôbre assuntos da Paraíba.
+**Art. 18** - Fica o Govêrno do Estado autorizado a adquirir a Bibliotéca do sr. José Paustino Cavalcenti de Albuquer que, sôbre assuntos da Paraíba.
 
 **Art. 28** - O Chefe do Executivo Estadual nomeara una comissão, composta de pessoas intelectualmente idôneas, para o exame la referida bibliotéca e estimação do sou valor.
 

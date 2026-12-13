@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Lei Ordinária"
 numero: "366"
 data: 1951-01-09
-ementa: "Reestrutura as carreiras de Arquivista e Arquivista-Auxiliar do Quadro do Fun-cionalismo Público Civil do Estado e cria na Parte Permanente do mesmo a carreira de Arquivologista."
+ementa: "Reestrutura as carreiras de Arquivista e Arquivista-Auxiliar do Quadro do Funcionalismo Público Civil do Estado e cria na Parte Permanente do mesmo a carreira de Arquivologista."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-366-de-09-de-janeiro-de-1951"
@@ -16,7 +16,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA BAHIA, NA CONFORMIDADE DO DISPOST
 
 LEI Nº 366 DE 09 DE JANEIRO DE 1951
 
-Reestrutura as carreiras de Arquivista e Arquivista-Auxiliar do Quadro do Fun-cionalismo Público Civil do Estado e cria na Parte Permanente do mesmo a carreira de Arquivologista.
+Reestrutura as carreiras de Arquivista e Arquivista-Auxiliar do Quadro do Funcionalismo Público Civil do Estado e cria na Parte Permanente do mesmo a carreira de Arquivologista.
 
 A ASSEMBLÉIA LEGISLATIVA
 

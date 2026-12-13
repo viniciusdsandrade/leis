@@ -71,7 +71,7 @@ V - pagamento de outorga fixa ou variável; e
 
 VI - apresentação de regulamentos operacionais para aprovação da Agero.
 
-**Parágrafo único.** O prazo de concessão será compatível com a viabilidade econômico- financeira do empreendimento, observado o interesse público.
+**Parágrafo único.** O prazo de concessão será compatível com a viabilidade econômico-financeira do empreendimento, observado o interesse público.
 
 **Art. 6°** A exploração das modalidades lotéricas deverá utilizar exclusivamente meios de pagamento autorizados pela Legislação Federal e que observem as normas do Banco Central do Brasil.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6642"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6642/6642_texto_integral.pdf"
 sha256_fonte: "2b9c6928373c19df78c465b7411f01fdce32943305e8cbbe3f62556e2fd9aa3c"
-sha256_texto: "0d7d55b427002b338b629cf197ccce9dad1707ac358f8a3cd736502829fb0d7c"
+sha256_texto: "b745d747096402ce7f23c4f8544c311ece8f620c71ff8103f465acf151826348"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE "BOSQUE DA PAZ YITZHAK RABIN" A UM LOGRADOURO PÚBLICO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Iei:
 
-**Artigo 1º** ­ Fica denominado "BOSQUE DA PAZ YITZHAK RABIN" a área com 63.754.OOm2, situada entre a Rua Prof. Ary Monteiro Galvão, Rua José Strazzacappa e Av. Carlos Grimaldi, onde faz fundos com o Condomínio Residencial Vila Verde.
+**Artigo 1º** - Fica denominado "BOSQUE DA PAZ YITZHAK RABIN" a área com 63.754.OOm2, situada entre a Rua Prof. Ary Monteiro Galvão, Rua José Strazzacappa e Av. Carlos Grimaldi, onde faz fundos com o Condomínio Residencial Vila Verde.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal. 20 de dezembro de 1995
 

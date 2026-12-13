@@ -14,7 +14,7 @@ data_publicacao: "2025-12-10"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/1747"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/2665_10052641.pdf"
 sha256_fonte: "e3e2d5b2e420810d601fdf3b1921c152f49a13ca22e6a1af23a7cde3157ee6b3"
-sha256_texto: "66af5d12888a6aa8d40be2cc8ba2e56504fdcdeda2d817b24e84b5f898686377"
+sha256_texto: "a3804f1e1937d3c01d5d2a35d8fd4ad5ef2dfb576eb0289bf4472e7b1d1e2c94"
 baixado_em: "2026-11-15"
 ---
 
@@ -28,7 +28,7 @@ Faço saber que a Câmara Municipal APROVOU e eu, seu Presidente, PROMULGO o seg
 
 **Art. 1º** Fica concedido o DIPLOMA MAURO GARCIA DE PAULA DE MÉRITO ESPORTIVO à Elite Workout pelos relevantes serviços prestados em prol do esporte no Município de Paulínia.
 
-**Art. 2º** A Câmara Municipal fará, solenemente, a entrega do Diploma à homena-geada.
+**Art. 2º** A Câmara Municipal fará, solenemente, a entrega do Diploma à homenageada.
 
 **Art. 3º** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

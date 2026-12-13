@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 Parágrafo Único - São princípios institucionais do Ministério Público: a unidade, a indivisibilidade e a independência funcio - nal.
 
-**Art. 20** Ao Ministério Público é assegurada autonomia funcio- nal, administrativa e financeira, cabendo-lhe, especialmente:
+**Art. 20** Ao Ministério Público é assegurada autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente:
 
 I - praticar atos próprios de gestão; - praticar atos e decidir sobre a situação funcional e administrativa do pessoal, ativo e inativo, da carreira e dos serviços auxiliares, organizados em quadros
 
@@ -407,7 +407,7 @@ XII - exercer outras atribuições previstas em lei;
 
 ##### SEÇÃO IV DA CORREGEDORIA GERAL DO MINISTÉRIO PÚBLICO
 
-**Art. 16** - A Corregedoria Geral do Ministério Público é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público, incumbindo- lhe, dentre outras atribuições:
+**Art. 16** - A Corregedoria Geral do Ministério Público é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público, incumbindo-lhe, dentre outras atribuições:
 
 I - realizar correições e inspeções, pessoalmente ou por delegação; de Justiça, inspeções
 

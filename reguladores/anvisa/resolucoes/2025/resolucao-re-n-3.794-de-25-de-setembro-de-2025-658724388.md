@@ -79,7 +79,7 @@ MALATHION 500 CE NITROSIN
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 MEGAZYME PREMIUM SPRAY
 
@@ -199,7 +199,7 @@ INTER SETE LA-42 BASE ÁCIDA
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 ENZYPLUS
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1343/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1343/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1343"
-sha256_texto: "1c73cb9d21775ad192b29e290d0f0b9806de23c33bf70854bf07190566341e7c"
+sha256_texto: "d708535a9137c7488325235234576cb0c8b36d683b42f52bda9360d43bf76e78"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório DPRF nº 25, de 30 de dezembro de 1991
@@ -31,7 +31,7 @@ QUANT. TERMINAIS MÊS Corumbá-MS 1 dezembro/91 (\*) Jaguarão-RS 1 janeiro/92 S
 
 II - ESTAÇÃO ADUANEIRA INTERIOR - EADI
 
-TERMINAIS LOCALIDADE QUANT. TIPO MÊS Belo Horizonte-MG (\*) 2 Carga Geral janeiro/92 Varginha-MG 1 Carga Geral " Curitiba-PR (\*) 1 Carga Geral fevereiro/92 " (\*) 1 Carga Frigo- rificada março/92 Rio de Janeiro-RJ (\*) 1 Carga Geral " Campinas-SP (\*) 1 Carga Geral agosto/92 " (\*) 1 Granéis Só- lidos fevereiro/92 São Paulo-SP 2 Carga Geral agosto/92 Osasco-SP 1 Carga Geral setembro/92 " 1 Carga Frigo- rificada " São José dos Campos-SP 1 Carga Geral maio/92 Diadema-SP 1 Carga Geral julho/92 São Bernardo do Campo-SP 1 Carga Geral agosto/92 Novo Hamburgo-RS 1 Carga Geral junho/92 Maringá-PR 1 Carga Geral " (\*) corresponde à região geo-econômica TERMINAIS LOCALIDADE QUANT. TIPO MÊS Belo Horizonte-MG (\*) 2 Carga Geral janeiro/92 Varginha-MG 1 Carga Geral " Curitiba-PR (\*) 1 Carga Geral fevereiro/92 " (\*) 1 Carga Frigo- rificada março/92 Rio de Janeiro-RJ (\*) 1 Carga Geral " Campinas-SP (\*) 1 Carga Geral agosto/92 " (\*) 1 Granéis Só- lidos fevereiro/92 São Paulo-SP 2 Carga Geral agosto/92 Osasco-SP 1 Carga Geral setembro/92 " 1 Carga Frigo- rificada " São José dos Campos-SP 1 Carga Geral maio/92 Diadema-SP 1 Carga Geral julho/92 São Bernardo do Campo-SP 1 Carga Geral agosto/92 Novo Hamburgo-RS 1 Carga Geral junho/92 Maringá-PR 1 Carga Geral " (\*) corresponde à região geo-econômica
+TERMINAIS LOCALIDADE QUANT. TIPO MÊS Belo Horizonte-MG (\*) 2 Carga Geral janeiro/92 Varginha-MG 1 Carga Geral " Curitiba-PR (\*) 1 Carga Geral fevereiro/92 " (\*) 1 Carga Frigo- rificada março/92 Rio de Janeiro-RJ (\*) 1 Carga Geral " Campinas-SP (\*) 1 Carga Geral agosto/92 " (\*) 1 Granéis Sólidos fevereiro/92 São Paulo-SP 2 Carga Geral agosto/92 Osasco-SP 1 Carga Geral setembro/92 " 1 Carga Frigo- rificada " São José dos Campos-SP 1 Carga Geral maio/92 Diadema-SP 1 Carga Geral julho/92 São Bernardo do Campo-SP 1 Carga Geral agosto/92 Novo Hamburgo-RS 1 Carga Geral junho/92 Maringá-PR 1 Carga Geral " (\*) corresponde à região geo-econômica TERMINAIS LOCALIDADE QUANT. TIPO MÊS Belo Horizonte-MG (\*) 2 Carga Geral janeiro/92 Varginha-MG 1 Carga Geral " Curitiba-PR (\*) 1 Carga Geral fevereiro/92 " (\*) 1 Carga Frigo- rificada março/92 Rio de Janeiro-RJ (\*) 1 Carga Geral " Campinas-SP (\*) 1 Carga Geral agosto/92 " (\*) 1 Granéis Sólidos fevereiro/92 São Paulo-SP 2 Carga Geral agosto/92 Osasco-SP 1 Carga Geral setembro/92 " 1 Carga Frigo- rificada " São José dos Campos-SP 1 Carga Geral maio/92 Diadema-SP 1 Carga Geral julho/92 São Bernardo do Campo-SP 1 Carga Geral agosto/92 Novo Hamburgo-RS 1 Carga Geral junho/92 Maringá-PR 1 Carga Geral " (\*) corresponde à região geo-econômica
 
 III - ENTREPOSTO ADUANEIRO DE USO PÚBLICO
 

@@ -21,7 +21,7 @@ Estabelece a estrutura de cargos para os Núcleos da 12ª Região Geo-Adminis- t
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei :
 
-Art. lQ - Os núcleos de representação da 12ª Região Geo-Adminis trativa do Estado, criada pelo Decreto nQ 14.171, de lQ de novembro de 1991, aos termos do art. 59, da Lei nQ 3.936, de 22 de novembro de 1977, e do inciso II, do art. 11, da Lei nQ 5.020, de 07 de abril de 1988, terão a seguinte estrutura de cargos de provi- mento em comissão:
+Art. lQ - Os núcleos de representação da 12ª Região Geo-Adminis trativa do Estado, criada pelo Decreto nQ 14.171, de lQ de novembro de 1991, aos termos do art. 59, da Lei nQ 3.936, de 22 de novembro de 1977, e do inciso II, do art. 11, da Lei nQ 5.020, de 07 de abril de 1988, terão a seguinte estrutura de cargos de provimento em comissão:
 
 NÚCLEO DE EDUCAÇÃO
 
@@ -45,8 +45,8 @@ SECRETARIA DA AGRICULTURA, IRRIGAÇÃO E ABASTECIMENTO
 
 Superinten dente . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . DAS-4
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposiçõ es em contrário .
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa,14 de janeiro de 1992; 1040 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,14 de janeiro de 1992; 1040 da Proclamaç ão da República .
 
 GOVERNADO

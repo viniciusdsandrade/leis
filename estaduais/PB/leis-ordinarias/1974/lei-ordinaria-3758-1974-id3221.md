@@ -19,7 +19,7 @@ ESTADO DA PARA BA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3.758, DE 18 de setembro DE 19 74 Diepõe cobre a altuação de en- ficou servidora: do Pin0o o dá ou - iras providenalas.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: 15t. 1° - sos atuale funoionários do cuadro 3y plementar do Poder Executivo (0a8.2.), que tenhas exeroldo oct (os dao mitigre earreiras de gente Pinos) ou Pisoal de Acades, (loa escocurado o direito do cares aproveitados, no níval AP-2, da sério de ala:eso de Agento Piccal de Fazenda Sabadual, doado que, na data do publieição dessa lel, estojon servindo na seore- saria das Plana;ao. Parágrato únioo - o d10x Do masto artico nomes te se aplie: aos servidores que, não havendo cofrido penas dieci plinares, comprovem possuir Curso de Segundo Ciolo Médio Comple- 20, aquivalento, ous
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: 15t. 1° - sos atuale funoionários do cuadro 3y plementar do Poder Executivo (0a8.2.), que tenhas exeroldo oct (os dao mitigre earreiras de gente Pinos) ou Pisoal de Acades, (loa escocurado o direito do cares aproveitados, no níval AP-2, da sério de ala:eso de Agento Piccal de Fazenda Sabadual, doado que, na data do publieição dessa lel, estojon servindo na seore- saria das Plana;ao. Parágrato únioo - o d10x Do masto artico nomes te se aplie: aos servidores que, não havendo cofrido penas dieci plinares, comprovem possuir Curso de Segundo Ciolo Médio Comple- 20, aquivalento, ous
 
 I - cantares paio de quinze anos de serviços piog Dado so Falado ou Lalo de des, eu efetiva atividado no optor de - P1000 Entadual: 00
 

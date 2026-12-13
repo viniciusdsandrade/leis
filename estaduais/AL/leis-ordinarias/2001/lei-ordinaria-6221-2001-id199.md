@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6221"
 data: 2001-01-08
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DO TURISMO E ESPORTES &#8211; SETURES, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DO TURISMO E ESPORTES – SETURES, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/199"

@@ -117,7 +117,7 @@ Art, 20 - Fica alterada a denominação da seção VII, da mes ma Lei, aditando-
 
 ##### SEÇÃO VII DA SECRETARIA DE ESTADO DO MEIO AMBIENTE, INTERIOR E JÜSTI ÇA.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publica- çao.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicaçao.
 
 Palácio da Fronteira, Boa Vista-RR, 17 de junho de 1991.
 

@@ -67,7 +67,7 @@ V - observar, analisar e identificar eventuais praticantes e vítimas de bullyin
 
 VI - discernir, de forma clara e objetiva, o que é brincadeira e o que é bullying;
 
-VII - desenvolver campanhas educativas, informativas e de conscientização com a utilização de cartazes e de recursos de áudio e áudio- visual;
+VII - desenvolver campanhas educativas, informativas e de conscientização com a utilização de cartazes e de recursos de áudio e áudio-visual;
 
 VIII - valorizar as individualidades, canalizando as diferenças para a melhoria da auto-estima dos estudantes;
 

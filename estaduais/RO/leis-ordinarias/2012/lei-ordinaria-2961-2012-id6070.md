@@ -25,9 +25,9 @@ I - o Orçamento Fiscal referente aos Poderes do Estado, seus Fundos, Órgãos e
 
 II - o Orçamento da Seguridade Social, abrangendo todas as entidades e orgaos da Administração Direta e Indireta a ele vinculado, bem como os Fundos e Fundações instituídos ou mantidos pelo Poder Público.
 
-**Art. 2°.** A receita total é estimada em R$ 6.561.152.894,00 ( seis bilhões, quinhentos e ses- senta e um milhões, cento e cinquenta e dois mil e oitocentos e noventa e quatro reais).
+**Art. 2°.** A receita total é estimada em R$ 6.561.152.894,00 ( seis bilhões, quinhentos e sessenta e um milhões, cento e cinquenta e dois mil e oitocentos e noventa e quatro reais).
 
-**Art. 3°.** A receita decorrerá da arrecadação efetuada nos termos da legislação vigente e se- gundo as especificações constantes dos anexos desta Lei, com o seguinte desdobramento: , DESDOBRAMENTO DA RECEITA
+**Art. 3°.** A receita decorrerá da arrecadação efetuada nos termos da legislação vigente e segundo as especificações constantes dos anexos desta Lei, com o seguinte desdobramento: , DESDOBRAMENTO DA RECEITA
 
 Receitas Correntes 6.326.704245,00
 
@@ -61,7 +61,7 @@ RECEITA TOTAL 6.561.152.894,00
 
 I - R$ 5.218.234.329,00 (cinco bilhões, duzentos e dezoito milhões, duzentos e trinta e quatro mil e trezentos e vinte e nove reais) o montante da despesa do Orçamento Fiscal; e (com vetos de emendas)
 
-II - R$ 1.342.918.565 (um bilhão, trezentos e quarenta e dois milhões, novecentos e dezoi- to mil e quinhentos e sessenta e cinco reais) o montante do Orçamento da Seguridade Social. (com vetos de emendas) ,
+II - R$ 1.342.918.565 (um bilhão, trezentos e quarenta e dois milhões, novecentos e dezoito mil e quinhentos e sessenta e cinco reais) o montante do Orçamento da Seguridade Social. (com vetos de emendas) ,
 
 **Art. 5°.** A despesa fixada, observada a consolidação e o detalhamento da programação constantes dos anexos desta Lei, apresenta o seguinte desdobramento:
 
@@ -81,15 +81,15 @@ r Secretaria de Estado de Assistência Social 142.960.352,00 (com veto da emenda
 
 Fundo Estadual dos Direitos da Criança e do Adolescente 4.064.000,00 Fundo Previdenciário do Estado de Rondônia 303.496.444,00 Fundo Previdenciário Capitalizado do Iperon 120.729.000,00 Fundo de Apoio à Cultura do Café em Rondônia 230.000,00 Fundo Estadual de Defesa Sanitária Animal 3.892.480,00 Fundo de Investimento e Apoio ao Programa de Desenv, da Pecuária Leiteira do 5.354.110,00 Estado Fundações e Autarquias 469.964.512,00 Departamento de Estradas de Rodagem do Estado 148.039.342,00 Departamento de Obras e Serviços Públicos do Estado 34.049.948,00 Departamento Estadual de Trânsito 140.621.797,00 ~undação de Hematologia e Hemoterapia do Estado de Rondônia 24.906.010,00 Centro de Educação Técnico e Profissional da Área de Saúde 2.575.537,00 Agencia Estadual de Vigilância Sanitária e Saúde 17.912.219,00 Instituto de Pesos e Medidas 2.415.395,00 Junta Comercial do Estado de Rondônia 6.916.420,00 Instituto de Previdência do Servidor Público do Estado de Rondônia 28.570.134,00 Ani:'nri;:=j de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia 63.957.710,00
 
-**§ 1°.** Integram o Orçamento Fiscal as dotações orçamentárias à conta do Tesouro do Es- tado destinadas às Empresas, a título de subscrição de ações, subvenção econômica e contribui- ção corrente.
+**§ 1°.** Integram o Orçamento Fiscal as dotações orçamentárias à conta do Tesouro do Estado destinadas às Empresas, a título de subscrição de ações, subvenção econômica e contribuição corrente.
 
-**§ 2°.** Integram o Orçamento Fiscal ou o da Seguridade Social, conforme o vínculo institu- cional de cada uma das entidades, as dotações orçamentárias à conta , do Tesouro do Estado, des- tinadas às Fundações, Autarquias e Fundos. ,
+**§ 2°.** Integram o Orçamento Fiscal ou o da Seguridade Social, conforme o vínculo institucional de cada uma das entidades, as dotações orçamentárias à conta , do Tesouro do Estado, destinadas às Fundações, Autarquias e Fundos. ,
 
-**§ 3°.** De acordo com o desdobramento fixado no caput deste artigo, a Secretaria de Estado do Planejamento e Coordenação Geral fará os ajustes necessários nos valores constantes do Qua- dro de Detalhamento de Despesas - QDD do orçamento do exercício, para adequá-Ia às emendas de despesas aprovadas pelo Poder Legislativo.
+**§ 3°.** De acordo com o desdobramento fixado no caput deste artigo, a Secretaria de Estado do Planejamento e Coordenação Geral fará os ajustes necessários nos valores constantes do Quadro de Detalhamento de Despesas - QDD do orçamento do exercício, para adequá-Ia às emendas de despesas aprovadas pelo Poder Legislativo.
 
 **Art. 6°.** Todas as despesas autorizadas nesta Lei e classificadas como pessoal e encargos sociais não poderão ser remanejadas para outros grupos de despesas.
 
-**Art. 7°.** A Secretaria de Estado do Planejamento e Coordenação Geral- SEPLAN divulga- rá o Quadro de Detalhamcnto da Despesa - QDD, especificando para cada categoria de progra- mação, no seu menor nível, os elementos de despesa, com os valores fixados no desdobramento da despesa previsto no artigo 5° desta Lei.
+**Art. 7°.** A Secretaria de Estado do Planejamento e Coordenação Geral- SEPLAN divulgará o Quadro de Detalhamcnto da Despesa - QDD, especificando para cada categoria de programação, no seu menor nível, os elementos de despesa, com os valores fixados no desdobramento da despesa previsto no artigo 5° desta Lei.
 
 'O,
 
@@ -97,15 +97,15 @@ q
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-**§ 1°.** Considerando o artigo 6° da Portaria lnterministerial n° 163, de 4 de maio de 02001 e o artigo 5° da Lei Estadual n? 2.799, de 18 de julho de 2012, a qual dispõe sobre a discriminação mínima da despesa na Lei Orçamentária até a modalidade de aplicação, a SEPLAN, no âmbito do Poder Executivo, bem como os demais Poderes e unidades orçamentárias autônomas, por ato próprio, durante a execução orçamentária, promoverão os ajustes necessários ao Quadro de Deta- lhamento da Despesa, em nível de elemento, para atender as necessidades supervenientes.
+**§ 1°.** Considerando o artigo 6° da Portaria lnterministerial n° 163, de 4 de maio de 02001 e o artigo 5° da Lei Estadual n? 2.799, de 18 de julho de 2012, a qual dispõe sobre a discriminação mínima da despesa na Lei Orçamentária até a modalidade de aplicação, a SEPLAN, no âmbito do Poder Executivo, bem como os demais Poderes e unidades orçamentárias autônomas, por ato próprio, durante a execução orçamentária, promoverão os ajustes necessários ao Quadro de Detalhamento da Despesa, em nível de elemento, para atender as necessidades supervenientes.
 
-**§ 2°.** Inclui-se no disposto do § 1° deste artigo os ajustes entre as fontes de recursos pró- prios e de contrapartida.
+**§ 2°.** Inclui-se no disposto do § 1° deste artigo os ajustes entre as fontes de recursos próprios e de contrapartida.
 
-**Art. 8°.** No curso da execução orçamentária, fica autorizado o remanejamento de dotações orçamentárias, de uma mesma categoria econômica, ou de uma categoria econômica para outra para outra, dentro da mesma unidade orçamentária, até o limite de 10% (dez por cento) da dota- ção da unidade orçamentária, devendo ser preservada as dotações para execução das despesas decorrente de emendas parlamentares.
+**Art. 8°.** No curso da execução orçamentária, fica autorizado o remanejamento de dotações orçamentárias, de uma mesma categoria econômica, ou de uma categoria econômica para outra para outra, dentro da mesma unidade orçamentária, até o limite de 10% (dez por cento) da dotação da unidade orçamentária, devendo ser preservada as dotações para execução das despesas decorrente de emendas parlamentares.
 
-**§ 1°.** O remanejamento de que trata o caput deste artigo será realizado através de atos pró- prios do Chefe do Poder Executivo, dos Presidentes do Tribunal de Justiça, da Assembléia Le- gislativa e do Tribunal de Contas do Estado, do Procurador Geral do Ministério Público e do Defensor Geral da Defensoria Pública.
+**§ 1°.** O remanejamento de que trata o caput deste artigo será realizado através de atos próprios do Chefe do Poder Executivo, dos Presidentes do Tribunal de Justiça, da Assembléia Legislativa e do Tribunal de Contas do Estado, do Procurador Geral do Ministério Público e do Defensor Geral da Defensoria Pública.
 
-**§ 2°.** Inclui-se na autorização disposta no caput deste artigo, o uso pelo Instituto de Previ- dência dos Servidores Públicos - IPERON e de seus fundos, na forma da Legislação Previdenci- ária, da reserva própria do regime previdenciário. ,I
+**§ 2°.** Inclui-se na autorização disposta no caput deste artigo, o uso pelo Instituto de Previdência dos Servidores Públicos - IPERON e de seus fundos, na forma da Legislação Previdenciária, da reserva própria do regime previdenciário. ,I
 
 **§ 3°.** Incluem-se na autorização disposta no caput deste artigo, os remanejamentos entre as fontes de recursos próprios e de contrapartida.
 
@@ -113,21 +113,21 @@ Ali. 9°. As alterações orçamentárias autorizada nesta Lei, quando realizado
 
 **Art. 10.** Todas as alterações orçamentárias autorizada nesta Lei, no transcorrer do exercício financeiro serão devidamente registradas no Sistema de Administração Financeira pra Estados e Municípios - SIAFEM.
 
-**Art. 11.** A reserva de contingência, fixada no valor de R$ 43.281.982,00 (quarenta e três milhões, duzentos e oitenta e um mil e novecentos e oitenta e dois reais), somente poderá ser utilizada mediante autorização legislativa, exceto em caso de abertura de crédito extraordiná- rio, nos termos do artigo 44 da Lei Federal n° 4.320, de 1964.
+**Art. 11.** A reserva de contingência, fixada no valor de R$ 43.281.982,00 (quarenta e três milhões, duzentos e oitenta e um mil e novecentos e oitenta e dois reais), somente poderá ser utilizada mediante autorização legislativa, exceto em caso de abertura de crédito extraordinário, nos termos do artigo 44 da Lei Federal n° 4.320, de 1964.
 
 I) .• GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-**Art. 12.** Na forma do disposto no art. 2°, § 4° da Emenda à Constituição Federal na 62, de 9 de dezembro de 2009, os recursos orçamentários para pagamento dos precatórios expedidos pe- los Tribunais serão alocados no Tribunal de Justiça do Estado de Rondônia.
+**Art. 12.** Na forma do disposto no art. 2°, § 4° da Emenda à Constituição Federal na 62, de 9 de dezembro de 2009, os recursos orçamentários para pagamento dos precatórios expedidos pelos Tribunais serão alocados no Tribunal de Justiça do Estado de Rondônia.
 
 **Parágrafo único.** Se verificado, em 10 de dezembro de 2013, que os recursos orçamentários para pagamento dos precatórios expedido pelo Tribunal são superiores ao total dos depósitos a serem efetuados até o final do exercício financeiro, na forma do artigo 2°, § § I" e 2° da emenda à Constituição Federal n° 62, de 2009, fica o Poder Executivo autorizado a remanejar os recursos orçamentários alocados no Tribunal de Justiça para cobertura de possíveis déficits orçamentários para pagamentos de despesa com pessoal do Poder Executivo até o limite da diferença apurada.
 
-**Art. 13.** O Poder Executivo tomará as medidas necessárias para manter os dispêndios com- patíveis com o comportamento da receita na forma do artigo 8° e 90 da Lei Complementar Fede- ral n? 101, de 04 de maio de 2000.
+**Art. 13.** O Poder Executivo tomará as medidas necessárias para manter os dispêndios compatíveis com o comportamento da receita na forma do artigo 8° e 90 da Lei Complementar Federal n? 101, de 04 de maio de 2000.
 
-**Parágrafo único.** Os recursos correspondente às dotações orçamentárias dos Poderes Legis- lativo e Judiciários, do Ministério Público, do Tribunal de Contas e da Defensoria Pública serão repassados, em duodécirnos, até o dia 20 de cada mês.
+**Parágrafo único.** Os recursos correspondente às dotações orçamentárias dos Poderes Legislativo e Judiciários, do Ministério Público, do Tribunal de Contas e da Defensoria Pública serão repassados, em duodécirnos, até o dia 20 de cada mês.
 
-**Art. 14.** Durante o exercício de financeiro de 2013, fica o Poder Executivo autorizado a re- programar as despesas desta Lei Orçamentária para adequações de emendas parlamentares apro- vadas pelo Poder Legislativo, mediante ofício do autor da emenda à Secretaria de Estado de Pla- nejamento e Coordenação Geral- SEPLAN.
+**Art. 14.** Durante o exercício de financeiro de 2013, fica o Poder Executivo autorizado a re- programar as despesas desta Lei Orçamentária para adequações de emendas parlamentares aprovadas pelo Poder Legislativo, mediante ofício do autor da emenda à Secretaria de Estado de Planejamento e Coordenação Geral- SEPLAN.
 
-**§ 1°.** A Secretaria de Estado de Planejamento e Coordenação Geral - SEPLAN comunica- rá ao Deputado sobre a reprogramação efetuada, no prazo máximo de 15 (quinze) dias, contados , da data de recebimento da solicitação.
+**§ 1°.** A Secretaria de Estado de Planejamento e Coordenação Geral - SEPLAN comunicará ao Deputado sobre a reprogramação efetuada, no prazo máximo de 15 (quinze) dias, contados , da data de recebimento da solicitação.
 
 **Art. 15.** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de 10 de janeiro de 2013.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148205
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148205/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148205"
-sha256_texto: "e9ace9ded0653a3974792bbd08962b64d6a7345294712b1d4e43c1f0e85ad5ba"
+sha256_texto: "cd873d779f4bc40726ab2dc1584ca46965351ad41eddb721dfc0a1f786323727"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98397, de 4 de dezembro de 2025
@@ -90,7 +90,7 @@ internacionais devidamente internalizados e as leis ordinárias federais possuem
 
 classificação do Comitê do Sistema Harmonizado – CSH– da OMA e nos ditames do Mercosul, e, subsidiariamente, nas Notas Explicativas do Sistema Harmonizado – Nesh.
 
-8. A RGI/SH nº 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo- se que apenas são comparáveis subposições do mesmo nível.
+8. A RGI/SH nº 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo-se que apenas são comparáveis subposições do mesmo nível.
 
 9. Além disso, no que se refere aos desdobramentos regionais, temos por fundamento a Regra Geral Complementar do Mercosul nº 1 – RGC/NCM 1 – que dispõe que as Regras Gerais para interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 

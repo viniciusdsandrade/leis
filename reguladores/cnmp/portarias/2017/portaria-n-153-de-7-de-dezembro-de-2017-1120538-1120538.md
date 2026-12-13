@@ -179,7 +179,7 @@ IV - segurança da informação nos meios de tecnologia da informação.
 
 **Art. 20.** Compete ao Secretário-Geral dirimir dúvidas na aplicação desta Portaria, decididos os casos omissos pelo Presidente do CNMP.
 
-**Art. 21.** O Plano de Segurança Institucional será elaborado no prazo de 180 (cento e oitenta) dias, contados a partir da instituição do Subcomitê de que trata o art. 16 desta Porta-ria.
+**Art. 21.** O Plano de Segurança Institucional será elaborado no prazo de 180 (cento e oitenta) dias, contados a partir da instituição do Subcomitê de que trata o art. 16 desta Portaria.
 
 **Art. 22.** Esta Portaria entra em vigor na data de sua publicação.
 

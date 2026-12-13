@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 81 novembro
 
-LEI N.° 4.311 , de 30 de Autoriza instituir a Fun- dação de Colonização e Desenvolvimento Agrário do Estado da Paraíba-FUNDAP.
+LEI N.° 4.311 , de 30 de Autoriza instituir a Fundação de Colonização e Desenvolvimento Agrário do Estado da Paraíba-FUNDAP.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2°** - A FUNDAP, entidade com autonomia financeira e administrativa, tem sede e foro na cidade de João Pessoa e atuação em todo o território do Estado.
 
-**Art. 3°** - A FUNDAP, que visa a definir a estrutura fun diaria da Paraíba e a resolver os problemas de ordem social dela decor- rentes, adquirirá personalidade jurídica, de direito privado, com a ins crição, no Cartório do Registro Civil de Pessoas Jurídicas da Capital do Estado, dos seus atos constitutivos, compreendendo Estatutos e Decre to que os aprovr.
+**Art. 3°** - A FUNDAP, que visa a definir a estrutura fun diaria da Paraíba e a resolver os problemas de ordem social dela decorrentes, adquirirá personalidade jurídica, de direito privado, com a ins crição, no Cartório do Registro Civil de Pessoas Jurídicas da Capital do Estado, dos seus atos constitutivos, compreendendo Estatutos e Decre to que os aprovr.
 
 **Art. 4º** - O patrimônio da FUNDAP, cuja instituição é autorizada nesta Lei, sera formado de:
 
-a) terras públicas e devolutas de propriedade do Esta- do da Paraíba, que lhe forem doadas, ficando, desde já, o Poder Executi vo autorizado a fazê-lo, observada a conveniência e oportunidade da me- \*- dida;
+a) terras públicas e devolutas de propriedade do Estado da Paraíba, que lhe forem doadas, ficando, desde já, o Poder Executi vo autorizado a fazê-lo, observada a conveniência e oportunidade da me- \*- dida;
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 21/9 / 19.81
 
@@ -49,15 +49,15 @@ c) remuneração dos serviços técnicos que pres tar, através de setores espec
 
 d) produto da venda de seus bens móveis e imó veis;
 
-e) doações, legados ou contribuições em di- nheiro;
+e) doações, legados ou contribuições em dinheiro;
 
-f) outras rendas eventuais e extraordinárias admitidas em lei, a serem definidas nos Estatutos. Parágrafo Unico- As receitas da FUNDAP previs tas neste artigo constituirão o Fundo Agrário da Paraíba-FAP , destinado a garantir seu funcionamento e a execução de progra- mas e projetos por ela elaborados.
+f) outras rendas eventuais e extraordinárias admitidas em lei, a serem definidas nos Estatutos. Parágrafo Unico- As receitas da FUNDAP previs tas neste artigo constituirão o Fundo Agrário da Paraíba-FAP , destinado a garantir seu funcionamento e a execução de programas e projetos por ela elaborados.
 
 **Art. 6°** - As aquisições de bens, rendas e ser viços da FUNDAP poderão gozar de isenção dos tributos de compe tência do Estado, de acordo com o disposto no art. 7°, da Cons tituição Estadual.
 
-**Art. 7°** - A FUNDAP terá como finalidade pri- mordial a colonização e o desenvolvimento rural do Estado da Paraíba, de conformidade com o Estatuto da Terra (lei Federal n° 4.504, de 30 de novembro de 1964). Parágrafo Onico - Incluem-se, ainda, entre os objetivos a que alude o presente artigo, as soluções amigáveis possam ou venham perturbar a paz ou judiciais de conflitos que social, verificados em áreas rurais do Estado, bem assima ado-
+**Art. 7°** - A FUNDAP terá como finalidade primordial a colonização e o desenvolvimento rural do Estado da Paraíba, de conformidade com o Estatuto da Terra (lei Federal n° 4.504, de 30 de novembro de 1964). Parágrafo Onico - Incluem-se, ainda, entre os objetivos a que alude o presente artigo, as soluções amigáveis possam ou venham perturbar a paz ou judiciais de conflitos que social, verificados em áreas rurais do Estado, bem assima ado-
 
-f1.3. ção de providências que visem à distribuição de terras, atendi- dos os princípios de justiça social (art. 1°, da Lei n° 4.504/ /64 .
+f1.3. ção de providências que visem à distribuição de terras, atendidos os princípios de justiça social (art. 1°, da Lei n° 4.504/ /64 .
 
 **Art. 8°** - São, ainda, objetivos da FUNDAP:
 
@@ -67,13 +67,13 @@ II - garantir a utilização das terras públicas tenham aos que nela moram ou t
 
 III - fixar o valor das terras para os fins pre vistos nesta Lei;
 
-IV - reservar as terras do domínio público por motivos de conservação da natureza, segurança ou interesse eco- nômico-social;
+IV - reservar as terras do domínio público por motivos de conservação da natureza, segurança ou interesse econômico-social;
 
 V - estabelecer condições para a legitimação da posse e de preferência à aquisição de terras, de acordo com o que dispõem a Constituição Federal e o Estatuto da Terra;
 
-VI - a observância dos princípios ou disposi- ções gerais contidas na Lei n° 4.504, de 30 de novembro de 1964, bem assim em normas e legislação paralelas, especificamente as que se referem à Lei n° 4.947, de 6 de abril de 1966, Decreto Fe deral n° 59.428, de 27 de outubro de 1966 e Decreto Federal n° 59.566, de 14 de novembro de 1966.
+VI - a observância dos princípios ou disposições gerais contidas na Lei n° 4.504, de 30 de novembro de 1964, bem assim em normas e legislação paralelas, especificamente as que se referem à Lei n° 4.947, de 6 de abril de 1966, Decreto Fe deral n° 59.428, de 27 de outubro de 1966 e Decreto Federal n° 59.566, de 14 de novembro de 1966.
 
-**Art. 99** - Fica a entidade, cuja criação é au- torizada na presente lei, investida do poder de representação do Governo do Estado, para as medidas que se fizerem necessá- rias à consecução dos seus objetivos específicos, respeitadas as atribuições legais deferidas à Procuradoria do Estado.
+**Art. 99** - Fica a entidade, cuja criação é autorizada na presente lei, investida do poder de representação do Governo do Estado, para as medidas que se fizerem necessárias à consecução dos seus objetivos específicos, respeitadas as atribuições legais deferidas à Procuradoria do Estado.
 
 **Art. 10** - A FUNDAP é, também, órgão de consul ta nos assuntos de sua competência, junto ao Governador do Esta do, sem prejuízo das atribuições cabíveis ao Procurador Geral do Estado.
 
@@ -81,13 +81,13 @@ f1.4.
 
 **Art. 11** - A FUNDAP será dirigida por um Presi dente e um Secretário Executivo, Cargos em Comissão, Símbolos DAS-1 e DAS-2, respectivamente, e por um Conselho Consultivo com posto de: Secretário da Agricultura e Abastecimento (SAA); Presidente da FUNDAP: Um (1) Representante do Governo do Estado; Um (1) Representante do INCRA; Um (1) Representante da Federação dos Trabalhadores na Agricultura do Estado da Paraíba - FETAG; e Um (1) Representante da Federação da Agricultura do Es tado da Paraíba - FAEPA.
 
-Parágrafo Único - O Conselho Consultivo terã como Presidente e Vice-Presidente, respectivamente, o Secretá- rio da Agricultura e Abastecimento e o Presidente da FUNDAP.
+Parágrafo Único - O Conselho Consultivo terã como Presidente e Vice-Presidente, respectivamente, o Secretário da Agricultura e Abastecimento e o Presidente da FUNDAP.
 
 **Art. 12** - A FUNDAP terá um Conselho Fiscal cons nomeados tituído de três membros e igual número de suplentes, pelo Governador do Estado para um mandato de dois (2) anos, e es colhidos entre pessoas que não integrem o Quadro de Pessoal da Fundação.
 
 **Art. 13** - Integrarão a estrutura funcional da FUNDAP, como órgão de direção, coordenação e assessoramento, a diretoria executiva, a divisão técnica, a divisão jurídica e a divisão administrativa.
 
-**Art. 14** - O Quadro de Pessoal da Fundação se- ra criado pelo Governador do Estado no Decreto de aprovação dos Estatutos da FUNDAP.
+**Art. 14** - O Quadro de Pessoal da Fundação sera criado pelo Governador do Estado no Decreto de aprovação dos Estatutos da FUNDAP.
 
 **Art. 15** - O Governador do Estado designara uma Comissão para, no prazo de noventa (90) dias, elaborar os Estatutos da Fundação de Colonização e Desenvolvimento Agrário do Estado da Paraíba - FUNDAP, e promover os atos necessários a sua constituição e registro, cabendo ao Secretário da Agricultu ra e Abastecimento representar o Estado da Paraiba nesses atos jurídicos.
 
@@ -103,7 +103,7 @@ f1.5 •
 
 **Art. 20** - A FUNDAP submeterá, anualmente, à apre ciação do Tribunal de Contas do Estado, o balanço financeiro de suas atividades, de conformidade com a legislação vigente, e su jeitar-se-a ao controle interno, previsto na lei n° 3.654/71.
 
-**Art. 21** - Fica o Poder Executivo autorizado a abrir crédito especial de CR$ 6.000.000,00 (seis milhões de cruzeiros), desti- nados às despesas iniciais de instalação e funcionamento da FUNDAP.
+**Art. 21** - Fica o Poder Executivo autorizado a abrir crédito especial de CR$ 6.000.000,00 (seis milhões de cruzeiros), destinados às despesas iniciais de instalação e funcionamento da FUNDAP.
 
 **Art. 22** - Os Estatutos aprovados em Decreto de acordo com o que preceitua a presente Lei, constituirão o Regulamento da FUNDAP.
 

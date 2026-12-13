@@ -486,7 +486,7 @@ CNPJ/CPF: 18.034.689/0001-30
 
 Processo: 01400012001202513
 
-Cidade: ChapecÃ³ - SC;
+Cidade: Chapecó - SC;
 
 Valor Aprovado: R$ 1.172.875,00
 

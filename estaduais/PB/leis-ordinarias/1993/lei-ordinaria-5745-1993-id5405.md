@@ -17,7 +17,7 @@ m GOVERNO DA PARAÍBA
 
 LEI N. 0 5.745 , de 09 de junho de 1993
 
-Reajusta os vencimentos, soldos e van tagens dos servidores Militares e dos ocupantes de cargos dos grupos ocupa- cionais GPC-600 e GAJ-1700, e dá ou- tras providências.
+Reajusta os vencimentos, soldos e van tagens dos servidores Militares e dos ocupantes de cargos dos grupos ocupacionais GPC-600 e GAJ-1700, e dá outras providências.
 
 O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lt'i:
 

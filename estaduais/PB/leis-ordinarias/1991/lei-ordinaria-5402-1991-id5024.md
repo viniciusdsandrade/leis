@@ -17,7 +17,7 @@ GOVÊR NO DA PARAIB A
 
 LEI N. 0 5.402 , de 26 de abril de 19 91
 
-Reconh ece de Utilida de Públic a o Clu- be de Mães Virgem dos Pobres de Lagoa Seca, e dá outras provid ências .
+Reconh ece de Utilida de Públic a o Clube de Mães Virgem dos Pobres de Lagoa Seca, e dá outras provid ências .
 
 O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte 1 ei:
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta 
 
 **Art. 18** - Fica criado o Grupo Escolar de Pirpiri, distrito de Guarabira.
 
-**Art. 22** - Para a construção do referido Grupo Es- colar fica aberto pela Secretaria de Educaçao e Cultura o cré dito especial de G$300.000,00.
+**Art. 22** - Para a construção do referido Grupo Escolar fica aberto pela Secretaria de Educaçao e Cultura o cré dito especial de G$300.000,00.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Eatado da Paraíba, em Joao Pessoa, 2 de Janeiro de 1962; 73º da Proclamaçao da Repúbli ca. Leand

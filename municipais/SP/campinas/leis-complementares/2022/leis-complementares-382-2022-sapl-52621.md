@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/52621"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52621/52621_texto_integral.pdf"
 sha256_fonte: "b12dec744b66cf21b23a155e5c19dfe6296a0a6540b38b5babf9b552276842e6"
-sha256_texto: "40373af8524ca019ab9ccdf1812ed64407a103e7be4fb5e11edbbcfa2ea3eaaa"
+sha256_texto: "9bfc0dda04004ed896d6c542cabe25cf6fb3a00f7b047814b49f78266bd73b45"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 382, DE 14 DE DEZEMBRO DE 2022
 
-Dispõe sobre a instituição de normas e procedimentos para a titulação e comercialização de lotes provenientes da Regularização Fundiária de Inte- resse Social - Reurb-S de núcleos urbanos informais localizados em áreas públicas municipais, e dá outras providências.
+Dispõe sobre a instituição de normas e procedimentos para a titulação e comercialização de lotes provenientes da Regularização Fundiária de Interesse Social - Reurb-S de núcleos urbanos informais localizados em áreas públicas municipais, e dá outras providências.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

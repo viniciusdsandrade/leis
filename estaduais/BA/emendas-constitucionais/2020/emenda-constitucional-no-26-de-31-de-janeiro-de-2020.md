@@ -44,7 +44,7 @@ Modifica regras relativas ao Regime Próprio de Previdência Social dos servidor
 
 **§ 3**º - O benefício de pensão por morte será concedido nos termos da lei, a qual tratará de forma diferenciada a hipótese de óbito decorrente de agressão sofrida no exercício ou em razão da função de agentes penitenciários e policiais civis, sendo vedada a sua concessão em valor inferior a que se refere o § 2º do art. 201 da Constituição Federal quando se tratar da única fonte de renda formal auferida pelo dependente.
 
-**§ 4**º - Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de Regime Próprio de Previdência Social, aplicando- se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
+**§ 4**º - Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de Regime Próprio de Previdência Social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
 
 **§ 5**º - Revogado.
 

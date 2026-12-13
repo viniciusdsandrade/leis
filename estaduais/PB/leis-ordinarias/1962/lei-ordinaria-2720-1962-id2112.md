@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta 
 
 **Art. 28** - Fica, igualmente, autorizado o Chefe do Poder Executivo a abrir o crédito especial necessário ao atendimento da presente Lei.
 
-**Art. 38** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 2 de i Janeiro de 1962; 73ª da Proolamação da Re- pública.
+**Art. 38** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de i Janeiro de 1962; 73ª da Proolamação da República.
 
 PUBLICADO NO D.O. PESTA PATA 13 //

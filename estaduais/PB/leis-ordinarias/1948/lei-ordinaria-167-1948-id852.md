@@ -21,8 +21,8 @@ LEI N° 167, DE 5 DE NOVEMBRO DE 1948 Aumenta para E 3.600,00 a pensao anual con
 
 **Art. 18** - Fica aumentada para 0$ 3.600,00 ( Três mil e seiscentos cruzeiros ) a pensão anual, a ser paga em prestações mensais de @$ 300,00 ( Trezentos cruzel ros ) a D. Belisa Nunes da Costa.
 
-**Art. 28** - Para ocorrer à respectiva despesa no corrente exercicio, fica o Govêrno do Estado autoriza- do a abrir o crédito especial necessário.
+**Art. 28** - Para ocorrer à respectiva despesa no corrente exercicio, fica o Govêrno do Estado autorizado a abrir o crédito especial necessário.
 
-**Art. 38** - Revogam-se as disposições em con- trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. Tasiada PRESIDENTE
+**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. Tasiada PRESIDENTE
 
 de novembro PUBLICADA no Diátio Ofivial de corrente • SECRETARIA DO ASSEMBIÈIA, de novembro de 1948. - 1° Secretario

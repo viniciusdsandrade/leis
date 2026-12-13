@@ -57,7 +57,7 @@ te do grupo ocupacional do Magistério , do Quadro Permanente que , possu indo a
 
 ciona , orienta e planeja , bem como todo aquele que assessora , co ordenq e colabora diretamente nessas funções, no exercício de atividades subordinadas às normas pedagógicas e aos regu l amentos deste ESTATUTO.
 
-IV - por REGENTE DE ENSINO, O integr ante do Quadro Suplementar criado pela Lei n9 4.2 1 8, de 15.01 . 81 e modifi cado em sua natureza pe l a Lei n9 4 . 718 , de 25 . 06 . 85;
+IV - por REGENTE DE ENSINO, O integr ante do Quadro Suplementar criado pela Lei n9 4.2 1 8, de 15.01 . 81 e modificado em sua natureza pe l a Lei n9 4 . 718 , de 25 . 06 . 85;
 
 V - por PROFESSOR AUXILIAR, O servidor habi litado para o exercício do t-tagisté r io , contratado temporariamen te, quando inexistirem aprovados em concurso público, para atender às necessidades i nadiáveis do Sistema Estadual de Ensino ;
 
@@ -117,7 +117,7 @@ DO PROFESSOR E SUAS FUNÇOES
 
 fessor deve rã integrar-se no projeto pedagógico da escola, como unidade de ação educacional, desenvolvendo atividades docentes em graus e modalidades de ensino adotados pelo Estado , respeitada sua formação específica.
 
-Art . 69 - A categoria funcional PROFESSOR co~ preende todos os cargos do Grupo Ocupacional do ~agistério codifi cados pelo símbolo ~G-401, assim distribuídos:
+Art . 69 - A categoria funcional PROFESSOR co~ preende todos os cargos do Grupo Ocupacional do ~agistério codificados pelo símbolo ~G-401, assim distribuídos:
 
 a - PROFESSOR ~G-401.1 - que exige habilita ção específica de 29 grau, obtida em curso de 3 anos ou em tempo correspondente a um mínimo de 2.200 horas de trabalho escolar efe tivo;
 
@@ -135,7 +135,7 @@ Fls . 05
 
 lQ grau e estudos adicionais na área especifica, de acordo com a legislação vigente ;
 
-e - PROFESSOR ~ffiG - 401 . 5 - que exige habilita ção especifica , obtida em curso de graduação , correspondente à li cenciatura plena ou formação nos esquemas I ou 11; f - PROFESSOR ~ffiG - 4 01. 6 - que exige curso de licenciatura plena, mais curso de especialização a nível de pós- graduação , na área especifica, com carga horária mínima definida na legislação específica; ou curso de Licenciatura Plena mais ou tro curso superior de graduação, ou curso de mestrado ou doutorado sem defesa de tese ;
+e - PROFESSOR ~ffiG - 401 . 5 - que exige habilita ção especifica , obtida em curso de graduação , correspondente à li cenciatura plena ou formação nos esquemas I ou 11; f - PROFESSOR ~ffiG - 4 01. 6 - que exige curso de licenciatura plena, mais curso de especialização a nível de pós-graduação , na área especifica, com carga horária mínima definida na legislação específica; ou curso de Licenciatura Plena mais ou tro curso superior de graduação, ou curso de mestrado ou doutorado sem defesa de tese ;
 
 g - PROFESSOR ~!AG - 40l . 7 - que exige curso de L i cenciatura Plena e Mestrado ou Doutorado em ~re a correlata; ou cur 50 de Licenciatura mais curso de especialização com mínimo de 360 horas au l a e tenha atingido 2/3 do tempo de serviço de magistério necessário a aposentadoria voluntária; ou seja pr ofessor fundador de estabelecimento na forma definida em Lei;
 
@@ -169,7 +169,7 @@ VI - Técnico em Educação
 
 **Art. 10** - No desempenho de suas funções , o ESp~
 
-cialista em Educação deverá integrar- se no processo enslno- aprendi zagem, desenvo l vendo atividades pedagógicas de apoio ao educando I
+cialista em Educação deverá integrar-se no processo enslno- aprendi zagem, desenvo l vendo atividades pedagógicas de apoio ao educando I
 
 em colaboração com o professor, no limite de sua competência e ha bilitação específica.
 
@@ -181,7 +181,7 @@ Seção rI
 
 Do Supervisor Escolar
 
-Art . 11 - O Supervisor Escolar é o especialista em educação t com habilitação específica , responsável pela orienta ção didático- pedagógica do processo de ensino - aprendizagem .
+Art . 11 - O Supervisor Escolar é o especialista em educação t com habilitação específica , responsável pela orienta ção didático-pedagógica do processo de ensino - aprendizagem .
 
 Parágrafo Único - Compete ao Supervisor Escolar planejar , acompanhar e avaliar o processo de ensino-aprendizagem .
 
@@ -217,7 +217,7 @@ ta em educação , com habilitação específica , que assiste o aluno • visan
 
 cialistas , professores , família e comunidade.
 
-Parágrafo Único - Compete ao Orientador Educa cional orientar as relações , interpessoais que envolvem o processo ensino- aprendizagem na comunidade, na escola e r mais particularme~
+Parágrafo Único - Compete ao Orientador Educa cional orientar as relações , interpessoais que envolvem o processo ensino-aprendizagem na comunidade, na escola e r mais particularme~
 
 te , o próprio aluno em razao de seus interesses e necessidades.
 
@@ -267,7 +267,7 @@ Do Psicólogo Educacional
 
 lista em educação que tem por função apoiar o processo educacional escolar , em sua atividade específica de aconse l hamento , de apoio e de recursos psico- técn icos , no processo de ensino - aprendizagem e nas atividades de orientação educacional e pedagógica .
 
-Parágrafo Onico - A função do Psicólogo Educ~ cional será desenvolvida em apoio a orientação didático- pedagógica da unidade de ens i no e em estreita cooperação com os professores , de mais especia l istas , família e comunidade .
+Parágrafo Onico - A função do Psicólogo Educ~ cional será desenvolvida em apoio a orientação didático-pedagógica da unidade de ens i no e em estreita cooperação com os professores , de mais especia l istas , família e comunidade .
 
 **Art. 18** - A cat egoria f uncional PSICÓLOGO EDU CACIONAL compreende os cargos do Grupo Ocupacional do ~Iagistério, co dificados da seguinte fo r ma :
 
@@ -305,7 +305,7 @@ d - INSPETOR DE ENSINO MAG- 406 . 4 - exige os ll requisitos da letr a lI a acre
 
 Do Técnico em Educação
 
-**Art. 21** - Técnico em Educação é o especialis - ta em educação habilitado em curso de Pedagogia, a quem são cometi das funções de administração , de planejamento ou de assessor.amento técnico- pedagógico em órgão da estrutura organizaciona l do Sistema Estadual de Ensino .
+**Art. 21** - Técnico em Educação é o especialis - ta em educação habilitado em curso de Pedagogia, a quem são cometi das funções de administração , de planejamento ou de assessor.amento técnico-pedagógico em órgão da estrutura organizaciona l do Sistema Estadual de Ensino .
 
 Fls. 11
 
@@ -337,7 +337,7 @@ Disposições Gerais
 
 **Art. 24** - A nomeação para os cargos de Hagi~
 
-tério far - se- á :
+tério far - se-á :
 
 I - em caráter efetivo i 11 - em comissão!
 
@@ -349,7 +349,7 @@ Fls. 12
 
 **Art. 26** - Não havendo candidato habilitado em conctlrso, as vagas ocorrentes no sistema poderão s e r preenchidas tem porariamente , através de c o ntra t o administrativo, nos termos da Lei Complementar n9 25/81 e do artigo 29, incisos V e VI desta Lei, com validade até o realização e homologação do concurso, por ato do Chefe do Poder Executivo , ou autoridade delegada.
 
-**§ 19** - O pessoal admitido na forma deste arti go, subordina- se ao regime jurídico deste Estatuto.
+**§ 19** - O pessoal admitido na forma deste arti go, subordina-se ao regime jurídico deste Estatuto.
 
 **§ 29** - Serão denominados de PROFESSOR-AUXILIAR os admitidos temporariamente que sejam habilitados regularmente , nos termos do art . 30, da Lei Federal n9 5692/71.
 
@@ -369,7 +369,7 @@ Art . 29 - A substituição em cargos ou funções do Nagistério , obedecerá �
 
 ~ os demais cargos e funç6es p6blicos .
 
-**§ 19** - Nos casos de licença , afastamento por ~tivos de ordem legal ou retardamento de posse de servidor nomeado , permitir - se- á contrato de emergência , por prazo determinado, a fim de ~itar prejuízo nas atividades escolares.
+**§ 19** - Nos casos de licença , afastamento por ~tivos de ordem legal ou retardamento de posse de servidor nomeado , permitir - se-á contrato de emergência , por prazo determinado, a fim de ~itar prejuízo nas atividades escolares.
 
 **§ 29** - Em qualquer das hipóteses será respeit~ aa a exigéncia da habilitação do candidato.
 
@@ -469,7 +469,7 @@ IX - Centro Estadual de Treinamento e Forma ;ao - a in stituição destinada a t
 
 Listas em educação, qualificação e formação de pessoal , mediante cur 50 S e exercicio regular de atividades de ensino e ap rendi zagem .
 
-**Art. 39** - Exigir- se- á , para o exercício de cargos da aQ~inistração escolar , experiência de magistér i o , conside rada esta, após cinco (05) anos de atividades docentes , salvo em se trata ndo de titu l ar de curso de Administração Escolar .
+**Art. 39** - Exigir-se- á , para o exercício de cargos da aQ~inistração escolar , experiência de magistér i o , conside rada esta, após cinco (05) anos de atividades docentes , salvo em se trata ndo de titu l ar de curso de Administração Escolar .
 
 Parágrafo Único - Em qualquer caso , a nomea çao de Diretor e do Vice-Diretor dependerá de ato do Chefe do Poder Execut ivo, na forma disposta em regulamento .
 
@@ -507,7 +507,7 @@ Art . 4 5 - Para efeito de vencimento do profe~
 
 sor , serão observados os critérios de hora-aula estabelecidos no ar tigo 43.
 
-**§ 19** - O cálculo dos vencimentos será obtido, nultiplicando-se o número de horas- aula de atividades didáticas e extra-c l asse por 5 ,0 (cinco) .
+**§ 19** - O cálculo dos vencimentos será obtido, nultiplicando-se o número de horas-aula de atividades didáticas e extra-c l asse por 5 ,0 (cinco) .
 
 **§ 29** - Em n enhu~a hipótese as horas de aula fixadas no artigo 43 poderão ser substituídas ou complementadas com horas de recuperação ou de atividades extra - c Lasse, exceto " nos casos quando o professor gozar do direito de irredutividade de carga horá ria.
 
@@ -595,7 +595,7 @@ ore o vencimento , mensalmente, para o Inspetor de Ensino em efetivo 2xercicio d
 
 XI - Redução de 50 % (cinquenta por cento) sem prejuízo do vencimento correspondente do número de horas - aula, atr i bu íd a ao' servidor que completar 20 anos de serviço , em função de Ha gistério i
 
-XII - O direito de matricula dos fi lhos o u depe~
+XII - O direito de matricula dos filhos o u depe~
 
 jentes do servidor removido;
 
@@ -603,7 +603,7 @@ XIII - Garantia das despesas de hospital e de tr~
 
 tamento médico por conta do Estado , quando o se r vidor acidentar-se no exercício do cargo;
 
-XIV - Garantia de publicação , através da Secreta ria da Educação , de trabalho de conteúdo técnico- pedagógico , desde que recomendados pelo Conselho Estadual de Educação ;
+XIV - Garantia de publicação , através da Secreta ria da Educação , de trabalho de conteúdo técnico-pedagógico , desde que recomendados pelo Conselho Estadual de Educação ;
 
 XV - Receber vencimento igual a o fixado para o~
 
@@ -667,7 +667,7 @@ VIII - preservar a dignidade funcional no rela - ~ionamento com o educando I sej
 
 **§ 19** - O servidor do Nagistério deverá comu - picar ao chefe imediato a data pretendida para o gozo efetivo da li - ~ença- prêmiol a fim de ser providenciado o seu substituto em carã - I
 
-~er de emergência I no mínimo em 30 dias após a comunicação I de modo ~ não prejudicar o processo de ensino- aprendizagem .
+~er de emergência I no mínimo em 30 dias após a comunicação I de modo ~ não prejudicar o processo de ensino-aprendizagem .
 
 **§ 29** - A falta de cumprime n to dos deveres p~
 
@@ -681,11 +681,11 @@ ma da Lei Complementar n9 39/85.
 
 DO REGH1E DISCIPLINAR
 
-**Art. 60** - O Secretário da Educaçáo é compe- tente para constituiir comissões especiais de sindicância para apre - ciar, em processo administrativo, faltas cometidas por servidor do t·lagistr.;rio.
+**Art. 60** - O Secretário da Educaçáo é competente para constituiir comissões especiais de sindicância para apre - ciar, em processo administrativo, faltas cometidas por servidor do t·lagistr.;rio.
 
 **§ 19** - As comissões especiais de inquérito ~ dministrativo deverão ser constituídas de três (3) servidores está - veis, cabendo a presidência, preferencialmente , a Bacharel em Direi to vinculado ao quadro da Secretaria da · Educação .
 
-**§ 29** - Aplicam- se , no que couber I as normas gerais do Serviço Público Estadual , quanto ao procedimento, rito e penalidades decorrentes das infrações disciplinares e criminais .
+**§ 29** - Aplicam-se , no que couber I as normas gerais do Serviço Público Estadual , quanto ao procedimento, rito e penalidades decorrentes das infrações disciplinares e criminais .
 
 Art . 61 - Para efeito de computação de fal - tas na ficha individual do professor de discipl ina i solada, conside ra-se FALTA de um (01) dia de trabalho para cada grupo de faltas , na seguinte proporçao :
 
@@ -693,7 +693,7 @@ Art . 61 - Para efeito de computação de fal - tas na ficha individual do profe
 
 parãgrafo Onico - A ap u ração das faltas far - se-á no transcurso de cada mês , sejam intercaladas ou não .
 
-Art . 62 - Para efeito de computação de fal- tas na ficha funcional do especia l ista em educação considera-se fal ta ao traba lho a sua ausência à escola , na forma regimental .
+Art . 62 - Para efeito de computação de faltas na ficha funcional do especia l ista em educação considera-se fal ta ao traba lho a sua ausência à escola , na forma regimental .
 
 Art . 63 - O servidor do Magistério admitido em caráter temporár i o, terá rescindido o seu contrato, independente de i nquérito, quando , sem jus ta causa, faltar durante o ano , ininrex ruptas ou não:
 
@@ -717,7 +717,7 @@ Art . 64 - O não comparecimento do servidor estável ao serviço, sem justa cau
 
 tamento mensal das faltas cometidas pelos docentes e organizará o calendário .das au l as complementares devidas, a título de reposição .
 
-**§ 29** - Enquanto O número de horas - aula do docente nao estiver completo , não se dará a conclusão do ano leti- vo na atividade , área de estudo ou disciplina em que se verifica a ocorrência .
+**§ 29** - Enquanto O número de horas - aula do docente nao estiver completo , não se dará a conclusão do ano letivo na atividade , área de estudo ou disciplina em que se verifica a ocorrência .
 
 **§ 39** - Só ser á computada a falta para efei - to de desconto f i nanceiro! no c aso do professor reincidir com a
 
@@ -727,7 +727,7 @@ T1TULO V
 
 AS DISPOSIÇOES GERAI S E TRl'.NSI'r6RIAS
 
-Art . 67 - Para firmar convênio com o Estado e respeitadas as disposições constitucionais , ficam os Municípios obrigados a f azer prova de terem satisfeito os seguintes requisi- tos : I \_ apresentação de planos e projetos educa cionais , elaborados em consonância com as normas e metas do Plano
+Art . 67 - Para firmar convênio com o Estado e respeitadas as disposições constitucionais , ficam os Municípios obrigados a f azer prova de terem satisfeito os seguintes requisitos : I \_ apresentação de planos e projetos educa cionais , elaborados em consonância com as normas e metas do Plano
 
 Estadual clp Educaçãoi
 
@@ -735,13 +735,13 @@ Fls . 25
 
 11 - comprovaçao de ter o município aplicado no ensino de 19 grau, no exercício anterior :
 
-a) 25 % (vinte e cinco por cento) , pelo me- nos de sua receita tributária;
+a) 25 % (vinte e cinco por cento) , pelo menos de sua receita tributária;
 
-b) 20 % (vinte por cento), pelo menos , das tral'l"sferências que lhe couberem no Fundo de participação dos ~luni ­ cipios.
+b) 20 % (vinte por cento), pelo menos , das tral'l"sferências que lhe couberem no Fundo de participação dos ~luni - cipios.
 
 Art . 68 - As unidades. de ensino da rede pa!ê ticular , bem corno as entidades jurídicas de direito privado ou pe~
 
-s o a física , responsáveis pela manutenção do es"tabelecimento de en- sino de 19 e 29 graus, Educação Pré- Escolar e Ensino Especial, que mantiverem entrosagem escolar ou organização de Centros InteresCQ- lares , estão sujeitos à observância das normas deste Estatuto , pri~ cipalmen t e, sobre :
+s o a física , responsáveis pela manutenção do es"tabelecimento de ensino de 19 e 29 graus, Educação Pré- Escolar e Ensino Especial, que mantiverem entrosagem escolar ou organização de Centros InteresCQ- lares , estão sujeitos à observância das normas deste Estatuto , pri~ cipalmen t e, sobre :
 
 I - formação de professores e especialistas i
 
@@ -751,9 +751,9 @@ IV - disposições especiais baixadas pelo Co~
 
 selho Estadua l de Educação , Inspetoria Técnica de Ensino e demais órgãos da Secretaria da Educação .
 
-Parágrafo Único - Para fi r mar convênio com a Secretaria da Educação objetivando apoio às atividades educacio- nais, as associações comunitárias e outras entidades representati - vas de classe, são obrigadas a ter o seu estatuto registrado no Cartório de pessoas juridicas e que sejam reconhecidas de utilida - de pública pelo Estado .
+Parágrafo Único - Para fi r mar convênio com a Secretaria da Educação objetivando apoio às atividades educacionais, as associações comunitárias e outras entidades representati - vas de classe, são obrigadas a ter o seu estatuto registrado no Cartório de pessoas juridicas e que sejam reconhecidas de utilida - de pública pelo Estado .
 
-Art . 69 - A unidade escolar da rede munici- pal ou particular, conveniada com o Estado para expans~o e a me lho ria do ensino de 19 e 29 graus, regular ou supletivo, bem corno da educação especial , oferecerá aos a l unos carentes da região , em re - gime de abso l uta gratuidade, dez ( 10) vagas, para cada professor que o Estado colocar à sua disposição .
+Art . 69 - A unidade escolar da rede municipal ou particular, conveniada com o Estado para expans~o e a me lho ria do ensino de 19 e 29 graus, regular ou supletivo, bem corno da educação especial , oferecerá aos a l unos carentes da região , em re - gime de abso l uta gratuidade, dez ( 10) vagas, para cada professor que o Estado colocar à sua disposição .
 
 parágrafo Onico - Compete ao Secretário da Educação o ato de remanejar professores do Es 't ado para escola con-
 
@@ -831,7 +831,7 @@ res de diploma de curso superior, com au torização precária;
 
 VIII - Regente de Ensino 8 - RE - 8 - os portad~
 
-res de certificado de Exame de Suficiên- cia que não possuam certificado de con clusão de 29 grau;
+res de certificado de Exame de Suficiência que não possuam certificado de con clusão de 29 grau;
 
 IX - Regente de Ensino 9 - RE- 9 - os portad~
 
@@ -839,7 +839,7 @@ res de Exame de Suficiência e de conclu são do 29 grau;
 
 X - Regente de Ensino 10 - RE- IO - os port~
 
-dores de certificado de Exame de Sufi ciência e diploma de curso superior .
+dores de certificado de Exame de Suficiência e diploma de curso superior .
 
 Fls . 29
 
@@ -853,7 +853,7 @@ Art . 77 - Ficam extintos os cargos do Grupo Ocupaciona l do Magistério codific
 
 Art . 79 - A Secretaria da Educação adotará medidas necessárias a implantar em cada unidade escolar da rede oficial estadual , bibliotecas esco l ares de apoio às atividades pe dagógicas .
 
-**Art. 80** - Ao servidor do Magistério que no curso de , pelo menos , quinze (15) anos, se destacar no âmbito da escola por serviços considerados de caráter técnico- científico ou pedagógico - administrativo , será conferido diploma e medalha de hon ra ao mérito , a critério do Conselho Estadual de Educação e por indicação devidamente justiÍicada , do Se c retário da Educação do Estado da Paraíba .
+**Art. 80** - Ao servidor do Magistério que no curso de , pelo menos , quinze (15) anos, se destacar no âmbito da escola por serviços considerados de caráter técnico-científico ou pedagógico - administrativo , será conferido diploma e medalha de hon ra ao mérito , a critério do Conselho Estadual de Educação e por indicação devidamente justiÍicada , do Se c retário da Educação do Estado da Paraíba .
 
 Art . 81 - As instituições de Ensino deverão ter a sua prganização fixada em REGIHEN'fO INTERNO , dev idamen te apr~ vado pela Congregação Esco l ar e Conselho Estadual de Educação .
 

@@ -24,7 +24,7 @@ b) K-3, produzida pela MÁQUINAS AGRÍCOLAS JACTO SA 2. Esclarecemos, outrossim,
 
 Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MCR N° 043 CRÉDITO RURAL Créditos de Investimento — 10 Documento alterado Documento n° 1 1 — COLHEITADEIRAS AUTOMOTRIZES ...........................................................................................................................................................
 
-b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado Aditivo ou Certificado de Registro de Fabricação apre- sentado ao Banco Central, com prazo de validade até 31.12.80: INDÚSTRIA MODELO Inclusão — DEDINI-TOFT EQUIPAMENTOS AGRÍCOLAS S.A. DT-6000
+b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado Aditivo ou Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.80: INDÚSTRIA MODELO Inclusão — DEDINI-TOFT EQUIPAMENTOS AGRÍCOLAS S.A. DT-6000
 
 c) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento In-
 
@@ -34,4 +34,4 @@ a) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento In-
 
 com prazo de validade até 31.12.79: INDÚSTRIA MODELO — KOMATSU BRASIL S.A. KOMATSU D-65A KOMATSU D-65E
 
-b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento In- dustrial (CDI), conforme Certificado Aditivo de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.80: INDÚSTRIA MODELO - KOMATSU BRASIL S.A. KOMATSU D-65A KOMATSU D-65E
+b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado Aditivo de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.80: INDÚSTRIA MODELO - KOMATSU BRASIL S.A. KOMATSU D-65A KOMATSU D-65E

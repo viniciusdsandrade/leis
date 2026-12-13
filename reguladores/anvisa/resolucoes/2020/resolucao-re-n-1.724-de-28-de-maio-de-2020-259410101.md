@@ -197,7 +197,7 @@ SISTEMA IPC
 
 80060 - EQUIPAMENTO - Transferência de titularidade de registro de produto / 1337155200
 
-SISTEMA PARA A COLUNA CERVICAL ANTERIOR ZEPHIR
+SISTEMA PARA A COLUNA CERVICAL ANTERIOR ZEPHIR™
 
 25351.358837/2020-48 / 10349000880
 
@@ -323,7 +323,7 @@ IMPLANTE PARA ESTABILIZAÇAO DA COLUNA - DIAM
 
 80062 - MATERIAL - Transferência de titularidade de registro de material implantável em ortopedia / 1383713203
 
-MICRA - MARCAPASSO TRANSCATETER SEM ELETRODOS
+MICRA™ - MARCAPASSO TRANSCATETER SEM ELETRODOS
 
 25351.375938/2020-83 / 10349000903
 
@@ -377,7 +377,7 @@ IMPLANTE PARA COLUNA CORNESTONE
 
 80062 - MATERIAL - Transferência de titularidade de registro de material implantável em ortopedia / 1379876206
 
-DISCO CERVICAL PRESTIGE LP
+DISCO CERVICAL PRESTIGE LP™
 
 25351.377695/2020-18 / 10349000946
 
@@ -485,7 +485,7 @@ Sistema de Orientação de Tratamento StealthStation S8
 
 80060 - EQUIPAMENTO - Transferência de titularidade de registro de produto / 1383397209
 
-Gerador Eletrocirúrgico OsteoCool
+Gerador Eletrocirúrgico OsteoCool™
 
 25351.376483/2020-13 / 10349000911
 
@@ -537,13 +537,13 @@ NEUROESTIMULADOR EXTERNO VERIFY
 
 80083 - EQUIPAMENTO - Cancelamento de registro ou cadastro por transferência de titularidade / 1248982204
 
-DISCO CERVICAL PRESTIGE LP
+DISCO CERVICAL PRESTIGE LP™
 
 25351.335175/2018-13 / 10339190762
 
 80084 - MATERIAL - Cancelamento de registro ou cadastro por transferência de titularidade / 1248991203
 
-Gerador Eletrocirúrgico OsteoCool
+Gerador Eletrocirúrgico OsteoCool™
 
 25351.203051/2019-08 / 10339190825
 
@@ -879,7 +879,7 @@ SISTEMA DE RECONSTRUÇÃO POSTERIOR DA COLUNA VERTEX MAX®
 
 80084 - MATERIAL - Cancelamento de registro ou cadastro por transferência de titularidade / 1250319203
 
-SISTEMA PARA A COLUNA CERVICAL ANTERIOR ZEPHIR
+SISTEMA PARA A COLUNA CERVICAL ANTERIOR ZEPHIR™
 
 25351.236491/2013-69 / 10339190443
 
@@ -927,7 +927,7 @@ MARCAPASSO EXTERNO TEMPORÁRIO DE DUPLA CÂMARA
 
 80083 - EQUIPAMENTO - Cancelamento de registro ou cadastro por transferência de titularidade / 1248852206
 
-MICRA - MARCAPASSO TRANSCATETER SEM ELETRODOS
+MICRA™ - MARCAPASSO TRANSCATETER SEM ELETRODOS
 
 25351.535550/2015-44 / 10339190604
 

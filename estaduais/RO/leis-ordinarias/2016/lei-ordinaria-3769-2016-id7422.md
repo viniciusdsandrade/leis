@@ -1099,7 +1099,7 @@ existentes AGRICULTURA, SILVICULTURA E CRIAÇÃO DE ANIMAIS
 
 (hectare) uva e outras culturas permanentes. até 5.000
 
-- Culturas de algodão, arroz, cana- de 50.0001 até 1.000.0001 de 240.0001 área útil em ha até 50 de-açúcar, feijão, milho, soja e acima de 5.000 84.2 BAIXO até 5.000 até 1.000
+- Culturas de algodão, arroz, cana-de 50.0001 até 1.000.0001 de 240.0001 área útil em ha até 50 de-açúcar, feijão, milho, soja e acima de 5.000 84.2 BAIXO até 5.000 até 1.000
 
 (hectare) outras culturas temporárias.
 

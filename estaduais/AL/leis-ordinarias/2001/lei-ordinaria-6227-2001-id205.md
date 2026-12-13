@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6227"
 data: 2001-01-15
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE PLANEJAMENTO &#8211; SEPLAN."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE PLANEJAMENTO – SEPLAN."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/205"

@@ -352,7 +352,7 @@ VIII - verificar a existência de bens intangíveis e certificar-se dos registro
 
 IX - avaliar o estado de conservação dos bens;
 
-X - apontar os materiais inservíveis e sua respectiva avaliação, classificando- os em ociosos, recuperáveis, antieconômicos ou irrecuperáveis;
+X - apontar os materiais inservíveis e sua respectiva avaliação, classificando-os em ociosos, recuperáveis, antieconômicos ou irrecuperáveis;
 
 XI - relatar materiais encontrados sem os respectivos registros patrimoniais e proceder com sua identificação no acervo patrimonial, após cadastro no sistema de patrimônio;
 

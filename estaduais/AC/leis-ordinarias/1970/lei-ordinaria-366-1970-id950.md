@@ -37,13 +37,13 @@ baixado_em: 2026-10-13
 
 ## ANEXO I — 2.1- GOVERNADOR
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da administração ........ 18.000,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da administração ........ 18.000,00
 
 Total da Consignação 3.1.3.0.............................................................. 18.000,00
 
@@ -51,11 +51,11 @@ Total da Consignação 3.1.3.0..................................................
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.0.1 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.0.2 - PESSOAL CIVIL
 
 18 – Diárias........................................... 6.000,00
 
@@ -65,7 +65,7 @@ Total da Consignação 3.1.1.1................. 6.000,00
 
 3.1.2.3 - Artigo de expediente ............................. 1.500,00
 
-Gêneros alimentícios............................. 9.000,00
+3.1.2.13- Gêneros alimentícios............................. 9.000,00
 
 3.1.2.22 -Tecidos e acessórios............................. 3.000,00
 
@@ -75,9 +75,9 @@ Total da Consignação 3.1.2.0 .................................................
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da Administração......... 5.000,00
+3.1.3.1 - Passagens e transporte de funcionários a serviço da Administração......... 5.000,00
 
-\- Divulgação e publicação de atos e atividades governamentais.................... 4.000,00
+3.1.3.5 - Divulgação e publicação de atos e atividades governamentais.................... 4.000,00
 
 3.1.3.8 - Alimentação e hospedagem ................................................................... 10.000,00
 
@@ -85,12 +85,10 @@ Total da Consignação 3.1.2.0 .................................................
 
 Total da Consignação 3.1.3.0 ............ 31.000,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.3 - Locação de veículos............................ 6.000,00
 
 Total da consignação 3.1.4.0............... 6.000,00
 
 TOTAL GERAL................................... 57.500,00
-
-SEITE \\\*Arabisch 2

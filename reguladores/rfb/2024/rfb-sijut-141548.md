@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141548
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141548/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141548"
-sha256_texto: "51978906f459954da6304f71db474449bcd0c7c35f19ca1c84ddc061759bd780"
+sha256_texto: "c4f5c470a91d3b60d71abcbefcfc3e06ad909f1458a24bd28714734d6510ce6c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98362, de 25 de outubro de 2024
@@ -70,7 +70,7 @@ substâncias minerais ou de celulose, mesmo combinadas com têxteis ou outras ma
 
 construção ou engenharia civil. (...) Entre as obras que se incluem nesta posição, devem citar-se os blocos, tijolos, ladrilhos, telhas, redes de fio de ferro com pequenas chapas de cimento para tetos, placas (lajes), vigas e elementos para construção, pilares, postes, marcos, meios-fios (lancis), degraus de escadarias, balaustradas, banheiras, pias, sanitários, gamelas, tinas, reservatórios, depósitos de chafariz, jazigos, mastros, colunas, travessas de estradas (caminhos) de ferro, elementos para vias de aerotrens (hovertrains), ornamentos de portas, de janelas e de lareiras, peitoris de janelas, soleiras de portas, frisos, cornijas, taças, vasos para flores, e outros ornamentos arquitetônicos ou para jardins, estátuas, estatuetas, figuras de animais e objetos de ornamentação. (...) Os artigos desta posição podem apresentar-se cinzelados, polidos, envernizados, bronzeados, esmaltados, revestidos de ardósia, emoldurados, ornamentados, corados na massa, providos de armadura metálica (concreto (betão) armado ou protendido (pré- esforçado)) ou de outra natureza, ou ainda guarnecidos de acessórios (gonzos, etc.), de diversas matérias. (...) (grifou-se)
 
-12. Diante disso, em consonância com a com a RGI 12, o produto em análise classifica- se na posição NCMSH 68.10, que possui se desdobra nas seguintes subposições de primeiro nível: 6810.1 Telhas, ladrilhos, placas (lajes), tijolos e artigos semelhantes: 6810.9 Outras obras:
+12. Diante disso, em consonância com a com a RGI 12, o produto em análise classifica-se na posição NCMSH 68.10, que possui se desdobra nas seguintes subposições de primeiro nível: 6810.1 Telhas, ladrilhos, placas (lajes), tijolos e artigos semelhantes: 6810.9 Outras obras:
 
 13. Observe-se que o texto da subposição de primeiro nível 6810.1 da NCM/SH não contempla especificamente a parede pré-moldada de que aqui se cuida. Assim sendo, por força da RGI 6 3 , o produto em exame deve ser ali classificado na subposição de primeiro nível residual NCM/SH 6810.9, que se completa com o segundo nível, conforme segue: 6810.91.00 Elementos pré-fabricados para a construção ou engenharia civil 6810.99.00 Outros
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143574
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143574/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143574"
-sha256_texto: "511e30a9db1f4d7b702b235380d39325e8aaa757ae50b61f08a110d128be84a8"
+sha256_texto: "122a12ce393725e26b0ae20b46c7848ca258fd1dd01c3e599d51443525a9df91"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 68, de 28 de março de 2025
@@ -276,7 +276,7 @@ II - comunicada pela entidade de previdência complementar ou sociedade segurado
 
 **§ 9º** O Termo de Opção de que trata a alínea "a" do inciso I do § 7º-A deve ser mantido pela entidade de previdência complementar ou pela sociedade seguradora e disponibilizado ao participante, quotista ou segurado, como recibo. (Incluído(a) pelo(a) Instrução Normativa RFB nº 2209, de 06 de agosto de 2024)
 
-**§ 10.** Caso os participantes não tenham exercido a opção de que tratam o caput e o § 1º, os assistidos, os beneficiários ou seus representantes legais poderão fazê- lo, individualmente, a partir de 11 de janeiro de 2024, desde que atendidos os requisitos necessários para a obtenção do benefício ou do resgate. (Incluído(a) pelo(a) Instrução Normativa RFB nº 2209, de 06 de agosto de 2024)
+**§ 10.** Caso os participantes não tenham exercido a opção de que tratam o caput e o § 1º, os assistidos, os beneficiários ou seus representantes legais poderão fazê-lo, individualmente, a partir de 11 de janeiro de 2024, desde que atendidos os requisitos necessários para a obtenção do benefício ou do resgate. (Incluído(a) pelo(a) Instrução Normativa RFB nº 2209, de 06 de agosto de 2024)
 
 **Art. 14.** (Revogado(a) pelo(a) Instrução Normativa RFB nº 2209, de 06 de agosto de 2024)
 

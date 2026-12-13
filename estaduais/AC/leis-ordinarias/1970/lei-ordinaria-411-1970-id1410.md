@@ -132,5 +132,3 @@ T O T A L G E R A L.............................................................
 **ANTONIO COSTA GADELHA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 3

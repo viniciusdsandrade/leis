@@ -19,7 +19,7 @@ IBI NO 1.053, DE 4 DE MARÇO DE 1954. ala Militar do Estado, mundo Cordeiro de M
 
 O Presidente de Assembléla Las saber que o Poder La - gislativo do Estado decreta e promalza a seguinte Lei:
 
-**Art. 18** - Fica concedida sos menores Antônio, Raimun- do • Haria de Lourdes, filhos do falecido cabo da Polícia M1l1tar do Estado, halmundo Cordeiro de Morais Primeiro, a pensão mensal de ... el 650,00 (selecontos e einquenta cruzoisas).
+**Art. 18** - Fica concedida sos menores Antônio, Raimundo • Haria de Lourdes, filhos do falecido cabo da Polícia M1l1tar do Estado, halmundo Cordeiro de Morais Primeiro, a pensão mensal de ... el 650,00 (selecontos e einquenta cruzoisas).
 
 **Art. 28** - O Govêro do Fatado abriré o erédito noces- sário à execução desta Loi, nesto o nos exereleios seguintes,
 

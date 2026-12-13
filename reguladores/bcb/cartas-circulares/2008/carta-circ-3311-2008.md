@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003311
 
-Divulga relação das instituições financeiras pertencentes ao "Grupo A" e ao "Grupo B", para fins do recolhimento compulsório e do en- caixe obrigatório sobre recursos à vista.
+Divulga relação das instituições financeiras pertencentes ao "Grupo A" e ao "Grupo B", para fins do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista.
 
-Divulgamos, em anexo, as relações discriminando a com- posição do "Grupo A" e do "Grupo B", conforme estabelecido no art. 10, § 2º, da Circular 3.274, de 10 de fevereiro de 2005.
+Divulgamos, em anexo, as relações discriminando a composição do "Grupo A" e do "Grupo B", conforme estabelecido no art. 10, § 2º, da Circular 3.274, de 10 de fevereiro de 2005.
 
 2. Fica revogada a Carta-Circular 3.231, de 25 de abril de 2006.
 

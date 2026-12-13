@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.697 da 28 de dezembro de 19 61 Autoriza o Govêrno do Estado a construir Posto de Saúde.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - É autorizado o Govêrno do Estado a construir, no município de Pilões - neste Estado, um pôsto de Saúde a fim de atender às necessidades do povo daquele município.
 

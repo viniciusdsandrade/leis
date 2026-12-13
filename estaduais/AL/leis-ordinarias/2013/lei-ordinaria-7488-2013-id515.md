@@ -21,7 +21,7 @@ FIXA O PERCENTUAL DA DATA-BASE ACUMULADO DO ANO DE 2012 A SER APLICADO AOS SUBS�
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica implantado o reajuste no percentual de 6,20% (seis vírgula vinte por cento) aos subsídios dos servidores efetivos do Poder Judiciário de Alagoas, referente à data- base acumulada do ano de 2012.
+**Art. 1º** Fica implantado o reajuste no percentual de 6,20% (seis vírgula vinte por cento) aos subsídios dos servidores efetivos do Poder Judiciário de Alagoas, referente à data-base acumulada do ano de 2012.
 
 **Art. 2º** Os efeitos financeiros desta Lei estendem-se, no que couber, à remuneração dos estáveis, aos subsídios dos servidores ocupantes de cargos isolados, aos proventos dos servidores inativos e às pensões pagas pelo Poder Judiciário.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6622"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6622/6622_texto_integral.pdf"
 sha256_fonte: "1e05813b404ad9ac25ff799fdaa759d6459da2f67d9bfe4eb58db3c489d22516"
-sha256_texto: "74a27ddb3fb302ae4a63acb389ef3f6102be7d89a8966c70fd04e22725f90778"
+sha256_texto: "c57e0a38aa29a01c07f5173b87c4df3e89522e92c04f67538bea2655d33ab3d6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ADELINO RAIZER UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada RUA ADELINO RAIZER a Rua 6 do loteamento Colinas do Ermitage no Distrito de Sousas, com inicio na Rua Flávia Vieira e término na divisa do loteamento.
+**Artigo 1º** - Fica denominada RUA ADELINO RAIZER a Rua 6 do loteamento Colinas do Ermitage no Distrito de Sousas, com inicio na Rua Flávia Vieira e término na divisa do loteamento.
 
-**Artigo 2o** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições cm contrário.
+**Artigo 2o** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições cm contrário.
 
 Paço Municipal, 19 de dezembro de 1995
 

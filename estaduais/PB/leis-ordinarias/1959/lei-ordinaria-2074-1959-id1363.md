@@ -85,7 +85,7 @@ GOVERNADOR
 
 Le i Ent : ~ dual C:'1 'l i~or.
 
-!'entes do. execuç1J.o d3. - ~ : r(:~:: e~te Lei , Iic õ:t , desde 10 .... -' , 0 Po- der ~xecutivo au't urizaa o a abrir um créd~to esp ecia l nt é- a i~·. portR. nci2. tle cento e 'fint e r'1iJ c l'u:::eiro!! ( e,J 120 . 00 C\OO) A~t . 9 Q - Esta Lei e n trará em vi~or a part ir de 12 de !Jetc:nbro de 1 959 , ~i3. C:.1 que se i;:Bta l ~ r·1 o !10VO
+!'entes do. execuç1J.o d3. - ~ : r(:~:: e~te Lei , Iic õ:t , desde 10 .... -' , 0 Poder ~xecutivo au't urizaa o a abrir um créd~to esp ecia l nt é- a i~·. portR. nci2. tle cento e 'fint e r'1iJ c l'u:::eiro!! ( e,J 120 . 00 C\OO) A~t . 9 Q - Esta Lei e n trará em vi~or a part ir de 12 de !Jetc:nbro de 1 959 , ~i3. C:.1 que se i;:Bta l ~ r·1 o !10VO
 
 .,. :U, •.h. ... C i ·p ...l.~ O d e \_··'u, ., \_ ,LU1··.....ú , . . . (1[".1:.11:· '·'. . D0....1 'I J
 

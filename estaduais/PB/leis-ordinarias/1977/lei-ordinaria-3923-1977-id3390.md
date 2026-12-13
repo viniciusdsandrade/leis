@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA outubro , de 10 de
 
-LEI N.° 3.923 de 1977 "Reconhece de utilidade pública a Delegacia da Associação dos Diploma- dos da Escola Superior de Guerra (ADESG) no Estado da Paraíba".
+LEI N.° 3.923 de 1977 "Reconhece de utilidade pública a Delegacia da Associação dos Diplomados da Escola Superior de Guerra (ADESG) no Estado da Paraíba".
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

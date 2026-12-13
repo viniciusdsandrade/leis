@@ -117,7 +117,7 @@ Por processo de seleção compreende-se adotar um conjunto de normas, critérios
 
 Autorrepresentação e Autenticidade: Priorização de obras produzidas por autorias negras, africanas e afrodiaspóricas, valorizando a autenticidade das experiências compartilhadas e promovendo a voz e o protagonismo dessas comunidades.
 
-Saberes ancestrais e perspectivas diversas: A busca por uma variedade de perspectivas e saberes dentro das comunidades negras, africanas e afrodiaspóricas, incluindo diferentes regiões geográficas, grupos étnico- raciais, gêneros, sexualidades, religiosidades, classes sociais, a fim de representar a riqueza da diversidade epistêmica e cultural dessas comunidades.
+Saberes ancestrais e perspectivas diversas: A busca por uma variedade de perspectivas e saberes dentro das comunidades negras, africanas e afrodiaspóricas, incluindo diferentes regiões geográficas, grupos étnico-raciais, gêneros, sexualidades, religiosidades, classes sociais, a fim de representar a riqueza da diversidade epistêmica e cultural dessas comunidades.
 
 Relevância Cultural, Memorial e Histórica: Contemplar recursos informacionais que abordem aspectos relevantes da cultura, memória e história negras, africanas e afrodiaspóricas, levando em consideração as diferentes realidades e contextos históricos dessas comunidades.
 

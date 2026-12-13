@@ -247,7 +247,7 @@ XIV - data de fabricação e prazo de validade, ou data de validade do produto.
 
 I - FRASES OBRIGATÓRIAS:
 
-a) "CUIDADO! Irritante para os olhos, pele e mucosas." - esta frase pode ser omitida se for comprovado que o produto enquadra- se na classificação dérmica e ocular primária como "não irritante" ou "levemente irritante", de acordo com o teste de Draize em coelhos albinos ou através de ensaios in vitro devidamente validados e aceitos pela Autoridade Sanitária Competente. Esta frase deve constar no painel principal;
+a) "CUIDADO! Irritante para os olhos, pele e mucosas." - esta frase pode ser omitida se for comprovado que o produto enquadra-se na classificação dérmica e ocular primária como "não irritante" ou "levemente irritante", de acordo com o teste de Draize em coelhos albinos ou através de ensaios in vitro devidamente validados e aceitos pela Autoridade Sanitária Competente. Esta frase deve constar no painel principal;
 
 b) "Não misturar com outros produtos", exceto se tal procedimento estiver indicado pelo fabricante no rótulo;
 

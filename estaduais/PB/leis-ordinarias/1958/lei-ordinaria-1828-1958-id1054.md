@@ -21,15 +21,15 @@ LEI N. 1.828, de 14 de de 19 58 agosto Dispõe sôbre a efetivida de de funciona
 
 O Governador do Estado da Paraíba: Pago saber que o Poder Legiclativo decreta e eu pencio no a seguinto Lei:
 
-**Art. 1º** - O atual ocupante de cargo público de carrei- ra, en caráter interino, será efctivedo no respectivo curco, se a- presentar os somintos requieitos:
+**Art. 1º** - O atual ocupante de cargo público de carreira, en caráter interino, será efctivedo no respectivo curco, se apresentar os somintos requieitos:
 
 a) - prova de que ten cinco (5) anos de exercício no cargo ou conte des (10) ou mais anos de ininterrupto serviço publi co prestado eo dotado;
 
-b) - atestado, subscrito pola outoridade administrati- va sob cuja direção trabalho o funcionário, declarando ter éste de monstrado capacidade para o exercício do cargo.
+b) - atestado, subscrito pola outoridade administrativa sob cuja direção trabalho o funcionário, declarando ter éste de monstrado capacidade para o exercício do cargo.
 
-**Parágrafo único** - Quando se tratar de cargo téanico, pa ra o qual a loi exija curso especial, ao invés do docunento roferi do na alíces D, será obrigatória a apresentação do diplona ou cer- tificado de conclusão do curso concernente ao exercício do cargo.
+**Parágrafo único** - Quando se tratar de cargo téanico, pa ra o qual a loi exija curso especial, ao invés do docunento roferi do na alíces D, será obrigatória a apresentação do diplona ou certificado de conclusão do curso concernente ao exercício do cargo.
 
-**Art. 2º** - O funcionário beneficiedo por esta Lei deve- rá instruir o seu requerinento com os títulos de que truta o arti- Go anterios, do tro do proco de noventa dino, ciravés do Departa - mento do Serviço Público.
+**Art. 2º** - O funcionário beneficiedo por esta Lei deverá instruir o seu requerinento com os títulos de que truta o arti- Go anterios, do tro do proco de noventa dino, ciravés do Departa - mento do Serviço Público.
 
 i Re
 

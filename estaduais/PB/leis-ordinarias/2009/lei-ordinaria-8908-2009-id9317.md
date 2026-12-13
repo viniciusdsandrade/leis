@@ -33,7 +33,7 @@ O PRESIDENTE DA ASSEMBLÉIA LI<:GISLATlVA DO ESTADO DA PARAíBA Faz saber que a 
 
 **Art. 30** - A. Constituem verbas indenizatórias:
 
-I - a aj uda de custo; 11 - a diária; 111 - o auxílio- transporte; W - ... auxílio-alimentação; e y- l) auxílio-saúde.
+I - a aj uda de custo; 11 - a diária; 111 - o auxílio-transporte; W - ... auxílio-alimentação; e y- l) auxílio-saúde.
 
 Art. 30-8. As verbas indenizatórias não configurarão rendimento tributável e nem sofrerão incidência de contribuição previdenciária.
 
@@ -59,7 +59,7 @@ Art. 30-1. Ao servidor ocupante do cargo de técnico judiciário - especialidade
 
 por cento) do vencimento do Padrão 'I', da Classe 'A' da carreIra respectjva.
 
-**Parágrafo único.** O servidor que estiver fora das funções próprias do cargo a que faz referência o "capul" não fará ')US" ao auxílio- transporte.
+**Parágrafo único.** O servidor que estiver fora das funções próprias do cargo a que faz referência o "capul" não fará ')US" ao auxílio-transporte.
 
 ###### Subseção IV Do auxílio-alimentação
 

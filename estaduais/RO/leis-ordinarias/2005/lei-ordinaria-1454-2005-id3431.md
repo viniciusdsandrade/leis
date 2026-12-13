@@ -21,17 +21,17 @@ LEI N° 1454, DE 2 DE FEVEREIRO DE 2005. Altera e acrescenta dispositivos à Lei
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º.** Ficam alterados e acrescentados os dispositivos a seguir enumerados, da Lei n° 918, de 20 de setembro de 2000: "Art. 1°. São gratuitos o registro de nascimento e o assento de óbito, bem como as primeiras certi- dões relativas a tais atos e ainda as demais certidões subseqüentes a desses atos, em favor dos reconheci- damente pobres.
+**Art. 1º.** Ficam alterados e acrescentados os dispositivos a seguir enumerados, da Lei n° 918, de 20 de setembro de 2000: "Art. 1°. São gratuitos o registro de nascimento e o assento de óbito, bem como as primeiras certidões relativas a tais atos e ainda as demais certidões subseqüentes a desses atos, em favor dos reconhecidamente pobres.
 
-**§ 1º.** É gratuita a habilitação para o casamento, a celebração, o registro e a primeira certidão, relati- va a tais atos, para as pessoas reconhecidamente pobres.
+**§ 1º.** É gratuita a habilitação para o casamento, a celebração, o registro e a primeira certidão, relativa a tais atos, para as pessoas reconhecidamente pobres.
 
 **§ 2º.** O papel das certidões gratuitas terá a mesma qualidade das demais certidões fornecidas pelos Cartórios.
 
-**§ 3º.** Os Cartórios fixarão cartazes, em local visível, sobre a gratuidade de que trata este artigo, con- forme modelo determinado pela Corregedoria-Geral da Justiça.
+**§ 3º.** Os Cartórios fixarão cartazes, em local visível, sobre a gratuidade de que trata este artigo, conforme modelo determinado pela Corregedoria-Geral da Justiça.
 
 **Art. 2°.** O ressarcimento aos oficiais pela gratuidade dos serviços mencionados no artigo anterior, cujos valores serão os fixados pela Corregedoria-Geral da Justiça, ad referendum do Tribunal de Justiça, será custeado pela arrecadação do Selo de Fiscalização dos Serviços Extrajudiciais instituído por esta Lei e administrado pelo Fundo instituído pela Lei n° 301, de 21 de dezembro de 1990.
 
-**Parágrafo único.** A arrecadação, além dos atos previstos no item IV da Tabela V da Lei 301, de 1990, ressarcirá também os oficiais pelo cumprimento dos seguintes atos praticados em favor dos reco- nhecidamente pobres:
+**Parágrafo único.** A arrecadação, além dos atos previstos no item IV da Tabela V da Lei 301, de 1990, ressarcirá também os oficiais pelo cumprimento dos seguintes atos praticados em favor dos reconhecidamente pobres:
 
 I - os constantes do item I, letra "a", tabela V;
 

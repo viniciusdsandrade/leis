@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/48829"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48829/48829_texto_integral.pdf"
 sha256_fonte: "50d42f951c25f8a2f6546df4ca3d71d1e53307c221074665f521f36ef9ef3342"
-sha256_texto: "26e6f2faf4b06f4ad3d1deceb73e0830ff58b6bc11e3cebaf7f4739691322b14"
+sha256_texto: "54eb2672edd2105a1f3d01000863f3559442f3fcbad7880801fa4cb34d4632f4"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Denomina Praça Antonio Carlos Baltazar - Pinduca o remanescente de uma praça p
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica denominado Praça Antonio Carlos Baltazar - Pinduca o Remanescente 01 da praça sem designação identificado pelo Código Cartográfi co 3413.5472.0073 (Quarteirão 6144) e com área de 1.553,24m², do loteamento Vila Castelo Branco, situado entre a Rua Basilio da Gama (Rua 38), a Rua Castel Nuovo (Rua "A"), a Rua Pastor Osvaldo Alves Martins (Rua 39) e as Partes 1 e 2 da própria praça sem designação, no mesmo loteamento.
+**Art. 1º** Fica denominado Praça Antonio Carlos Baltazar - Pinduca o Remanescente 01 da praça sem designação identificado pelo Código Cartográfico 3413.5472.0073 (Quarteirão 6144) e com área de 1.553,24m², do loteamento Vila Castelo Branco, situado entre a Rua Basilio da Gama (Rua 38), a Rua Castel Nuovo (Rua "A"), a Rua Pastor Osvaldo Alves Martins (Rua 39) e as Partes 1 e 2 da própria praça sem designação, no mesmo loteamento.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

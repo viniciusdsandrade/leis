@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.488 , de 15 de outubro de 19 91
 
-Concede o Título de Cidadão Paraiba- no ao Dr. EDINALDO DE HOLANDA BOR- GES.
+Concede o Título de Cidadão Paraibano ao Dr. EDINALDO DE HOLANDA BORGES.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - t concedido o título de Cidadão Paraibano ao Dr. EDINALDO DE HOLANDA BORGES.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

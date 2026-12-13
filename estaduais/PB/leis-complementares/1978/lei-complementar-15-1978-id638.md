@@ -21,10 +21,10 @@ PROJETO DE LEI COMPLEMENTAR N° 02/78 Altera a Lei Complementar n° 2, de 17 de 
 
 **Art. 1°** - Acrescente-se ao Título VI das Disposições ' Transitórias da Lei Complementar n° 2, de 17 de Fevereiro de 1971, o se guinte artigo: " O pagamento devido pela Fazenda Municipal, decorrente' de sentença judicial, far-se-a na ordem de apresentação dos precatórios e à conta dos créditos respectivos, sendo proibida a designação de ca - sos ou de pessoas nas dotações orçamentárias e nos créditos adicionais, abertos para esse fim.
 
-Parágrafo Único - Para os fins previstos neste artigo, feita a requisição pelo Juizo competente, o Prefeito promoverá a abertu ra do crédito especial ou fará incluir obrigatoriamente, no próximo or- çamento, os recursos necessários ao atendimento da despesa.
+Parágrafo Único - Para os fins previstos neste artigo, feita a requisição pelo Juizo competente, o Prefeito promoverá a abertu ra do crédito especial ou fará incluir obrigatoriamente, no próximo orçamento, os recursos necessários ao atendimento da despesa.
 
-**Art. 2°** - Ao art. 49 da Lei Complementar n° 2, de 17 de Fevereiro de 1971, acrescente-se o item XXVII, com a seguinte reda - Ção: Cumpre ao Prefeito, com aprovação da Câmara, a inicia tiva de lei que delimite o perimetro urbano e suburbano da sede munici- pal e das vilas, observada a legislação federal pertinente.
+**Art. 2°** - Ao art. 49 da Lei Complementar n° 2, de 17 de Fevereiro de 1971, acrescente-se o item XXVII, com a seguinte reda - Ção: Cumpre ao Prefeito, com aprovação da Câmara, a inicia tiva de lei que delimite o perimetro urbano e suburbano da sede municipal e das vilas, observada a legislação federal pertinente.
 
-**Art. 3°** - Esta Lei entrará em vigor na data de sua pu- blicação, ficando revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí
+**Art. 3°** - Esta Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí
 
 2. ba, em João Pessoa, 17 de maio de 1978. tomo prounsando ANTONIO NOMINANDO DINIZ 'Presidente SANCIONO : 591061978 EDME TAVARES DE ALBUQUERQUE 1° Secrétário GOVERNADOR LAÉRCIO PIRES DE SOUZA 2° Secretário

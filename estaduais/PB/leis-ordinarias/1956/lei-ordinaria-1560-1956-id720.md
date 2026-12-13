@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica reconhecida de ut1l1dade públ1 ca a Escola Comercial "prof. Gervásio Bonavides", de Soledade , ... (Vetado).
 
-**Art. 20** - Esta lei entrará em vigor a pertir de 1º de janeiro de 1957, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de outubro de 1956, 688 da Proclamação da Repú- blica. Husic dibrisa VETO PARCIAL O Projeto de Lei nº 167/56 incide sôbre natéria regulada pela lei nº 1.423, de 9 de janeiro de 1956, exorbitando o seu regime. Ao dispor sôbre a concessão de assistência f1- nanceira aos estabelecimentos de ensino comercial, o referido di ploma estabeleceu os requisitos, mediante cuja implemeg a
+**Art. 20** - Esta lei entrará em vigor a pertir de 1º de janeiro de 1957, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de outubro de 1956, 688 da Proclamação da República. Husic dibrisa VETO PARCIAL O Projeto de Lei nº 167/56 incide sôbre natéria regulada pela lei nº 1.423, de 9 de janeiro de 1956, exorbitando o seu regime. Ao dispor sôbre a concessão de assistência f1- nanceira aos estabelecimentos de ensino comercial, o referido di ploma estabeleceu os requisitos, mediante cuja implemeg a
 
 PUBLICADO NO DIARIO OFICIAL DE 21-10-1956. GABINETE CIVIL, 21-OUTUBRO-1956. (Joacil de Brito Pereira) SECRETÁRIO DO GOVERNO
 

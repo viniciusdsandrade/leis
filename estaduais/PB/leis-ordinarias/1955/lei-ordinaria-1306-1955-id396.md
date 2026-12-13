@@ -23,7 +23,7 @@ O Governador do Estado da Paralba: Faço sabor dre o Poder Legislativo decreta e
 
 **Art. 1º** - Pica clerada paraồại 20.000,00 (vin te mil cruzeiros), a portir de 18 de devetro de 1056, a subvenção pensal do Asilo do non Fastor, deste Capital.
 
-**Art. 2º** - O Poder Mecutivo fica autorizado a corcedor ao referido estabelecimento, un auxilio de m..... ..... 67.112,00 (sessente o coto mi1, conto o doze cruzeiros), destinado eo pegarente de fornecimentos strazados, abrindo o necessário cré- dito os ecial.
+**Art. 2º** - O Poder Mecutivo fica autorizado a corcedor ao referido estabelecimento, un auxilio de m..... ..... 67.112,00 (sessente o coto mi1, conto o doze cruzeiros), destinado eo pegarente de fornecimentos strazados, abrindo o necessário crédito os ecial.
 
 **Art. 30** - Revogam-se as disposições em con - trévio. Palácio do Govôrno do Estado da Paraíba, em. João Possoa, 4 do novo Pro de 1055, 678 da Froclemação da Repúb11-
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150973
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150973/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150973"
-sha256_texto: "d826817b438ae3a0b7b5c051647a0d4fdc43162d245f17d6f1860b834b4cd806"
+sha256_texto: "26821cbbc4183d9e134c466d413ca0cd6208ec31c07b1bd1f3fd8f600ef5c8e6"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98119, de 13 de abril de 2026
@@ -124,7 +124,7 @@ e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
 15. A classificação em itens é regida pela Regra Geral Complementar da Tipi 1 - RGC 1, que dispõe o seguinte:
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo- se que apenas são comparáveis “Ex” de um mesmo código.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo-se que apenas são comparáveis “Ex” de um mesmo código.
 
 16. O milho em análise apresenta-se fresco, em espigas, sem palha e sem cabelo, e deve ser classificado, por aplicação na RGC 1, no subitem 1005.90.90, sendo esse o seu código na NCM.
 

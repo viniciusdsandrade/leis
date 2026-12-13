@@ -69,7 +69,7 @@ I - para a área 1, da educação infantil às séries iniciais do ensino fundam
 
 II - para a área 2, das séries finais do ensino fundamental e ensino médio, formação em curso superior, licenciatura plena ou outra graduação correspondente a áreas de conhecimento específicas do currículo, com formação pedagógica nos termos da legislação vigente.
 
-**Art. 11.** O concurso público para ingresso na Carreira do Magistério Público Estadual será realizado por área geográfica, para atender as unidadesescolares do Estado em cada município, inclusive, as comunidades indígenas e deverá ser realizado por instituição de notória capacidade técnico- especializada.
+**Art. 11.** O concurso público para ingresso na Carreira do Magistério Público Estadual será realizado por área geográfica, para atender as unidadesescolares do Estado em cada município, inclusive, as comunidades indígenas e deverá ser realizado por instituição de notória capacidade técnico-especializada.
 
 &&J2mÁm GABNETE DO GOVERNADOR Á A Á A Palácio Senador Hélio Campos - Praça do Centro Cívico -Centro - Boa Vista - Roraima - Brasil -CEP 69.301 -380 GOVERNO Teb-: <095) 623-1663/ 623-1979/623-1410- Fax: (095) 623-2410
 

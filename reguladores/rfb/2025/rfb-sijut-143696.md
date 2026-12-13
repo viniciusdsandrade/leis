@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143696
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143696/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143696"
-sha256_texto: "c63220605ecc51d25b6d09cd6eddf71bf7e1ef5e973ce1e5ba9792e496be49fa"
+sha256_texto: "9a4848353a92a7b356e22a08ece088aa5efa0844ed9b9efd5f8839c5f6b9643a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 71, de 4 de abril de 2025
@@ -92,7 +92,7 @@ produtos intermediários e materiais de embalagem à pessoa jurídica a que se r
 
 II - do Imposto sobre Produtos Industrializados (IPI) incidente na saída do estabelecimento industrial ou equiparado, quando a venda no mercado interno de matérias-primas, produtos intermediários e materiais de embalagem for efetuada para pessoa jurídica a que se refere o inciso I do parágrafo único do art. 2º, habilitada ao regime; e
 
-III - da Contribuição para o PIS/Pasep-Importação, da Cofins-Importação, do IPI vinculado à importação e do Imposto de Importação incidentes sobre matérias- primas, produtos intermediários e materiais de embalagem, quando importados pela pessoa jurídica a que se refere o inciso I do parágrafo único do art. 2º, habilitada ao regime.
+III - da Contribuição para o PIS/Pasep-Importação, da Cofins-Importação, do IPI vinculado à importação e do Imposto de Importação incidentes sobre matérias-primas, produtos intermediários e materiais de embalagem, quando importados pela pessoa jurídica a que se refere o inciso I do parágrafo único do art. 2º, habilitada ao regime.
 
 **§ 1º** O regime também suspende o pagamento:
 
@@ -102,7 +102,7 @@ II do parágrafo único do art. 2º para industrialização de bens a serem dire
 
 II - do Imposto sobre Produtos Industrializados (IPI) incidente na saída do estabelecimento industrial ou equiparado, quando a venda no mercado interno de matérias-primas, produtos intermediários e materiais de embalagem for efetuada para pessoa jurídica a que se refere o inciso II do parágrafo único do art. 2º para industrialização de bens a serem diretamente fornecidos à pessoa jurídica a que se refere o inciso I do parágrafo único do art. 2º, também habilitada ao regime; e
 
-III - da Contribuição para o PIS/Pasep-Importação, da Cofins-Importação, do IPI vinculado à importação e do Imposto de Importação incidentes sobre matérias- primas, produtos intermediários e materiais de embalagem, quando importados por pessoa jurídica a que se refere o inciso II do parágrafo único do art. 2º para industrialização de bens a serem diretamente fornecidos à pessoa jurídica a que se refere o inciso I do parágrafo único do art. 2º, também habilitada ao regime.
+III - da Contribuição para o PIS/Pasep-Importação, da Cofins-Importação, do IPI vinculado à importação e do Imposto de Importação incidentes sobre matérias-primas, produtos intermediários e materiais de embalagem, quando importados por pessoa jurídica a que se refere o inciso II do parágrafo único do art. 2º para industrialização de bens a serem diretamente fornecidos à pessoa jurídica a que se refere o inciso I do parágrafo único do art. 2º, também habilitada ao regime.
 
 **§ 2º** O disposto no caput não se aplica à importação por conta e ordem de terceiros ou à importação por encomenda.
 

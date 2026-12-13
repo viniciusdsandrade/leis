@@ -54,7 +54,7 @@ FINANCIAMENTOS
 
 4 - os valores financiáveis no ano agrícola 1982/83 são de Cr$ 90,00 por cafeeiro (cova) e de Cr$ 150.000,00 por hectare. (\*)
 
-5 - Os limites de adiantamento estipulados no documento n. 1 do MCR 5 aplicam- se sobre os valores financiáveis. (\*)
+5 - Os limites de adiantamento estipulados no documento n. 1 do MCR 5 aplicam-se sobre os valores financiáveis. (\*)
 
 6 - A liberação dos recursos deve obedecer ao seguinte cronograma:
 

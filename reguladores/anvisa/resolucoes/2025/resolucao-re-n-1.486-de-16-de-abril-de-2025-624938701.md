@@ -210,7 +210,7 @@ Família Mycophenolic Acid
 
 8017 - IVD - Registro de produtos em família / 1628918241
 
-Oxoid Metronidazole (50 μg) MZDD Diagnostic Discs
+Oxoid™ Metronidazole (50 μg) MZDD Diagnostic Discs
 
 25351.451927/2024-31 / 80254180481
 

@@ -23,7 +23,7 @@ LEI N° i85 de 30 de dezembro de 1997-
 
 Art. Io - Fica instituído, em favor dos servidores estaduais da Administração direta, o Vale-Transporte.
 
-**Art. 2o** - O Vale-Transporte constitui benefício que o órgão de lotação antecipará ao servidor para utilização efetivaem despesas de deslocamento residência- trabalho e vice-versa.
+**Art. 2o** - O Vale-Transporte constitui benefício que o órgão de lotação antecipará ao servidor para utilização efetivaem despesas de deslocamento residência-trabalho e vice-versa.
 
 **Art. 3o** - O Vale-Transporte será custeado:
 

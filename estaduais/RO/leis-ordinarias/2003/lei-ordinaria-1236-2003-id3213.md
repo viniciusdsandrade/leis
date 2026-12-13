@@ -37,7 +37,7 @@ ANEXO II SUPLEMENTAR NATUREZA CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA T Depar
 
 CRÉDITO SUPLEMENTA
 
-ANEXO I SUPLEMENTAR NATUREZA F VALOR DA CÓDIGO ESPECIFICAÇÃO N DESPESA T Departamento de Viação e Obras Públicas do Es- tado de Rondônia 4490.5100 450.000,0ął
+ANEXO I SUPLEMENTAR NATUREZA F VALOR DA CÓDIGO ESPECIFICAÇÃO N DESPESA T Departamento de Viação e Obras Públicas do Estado de Rondônia 4490.5100 450.000,0ął
 
 Saneamento básico urbano 1920.175121060.1124 4420.4200 Obras e investimentos - orçamento participativo, 800.000,00
 

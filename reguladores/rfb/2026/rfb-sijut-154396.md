@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154396
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154396/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154396"
-sha256_texto: "5c2e12705522f7a6dfe8c462cb94fa4202d698a5e48ccef4c40513d17bf99b77"
+sha256_texto: "d7d9b21b838eddad60218cf02dcda18b051d940ac24f9fe076512bda63692b34"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 210, de 29 de outubro de 2026
@@ -268,7 +268,7 @@ art. 9º, § 1º; Regulamento do Imposto sobre a Renda e Proventos de Qualquer N
 
 DOCUMENTO VALIDADO 26. Traz-se, ainda, à colação o art. 987 do RIR/2018, que prevê:
 
-**Art. 987.** As pessoas físicas ou jurídicas que efetuarem pagamentos com retenção do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica beneficiária, na forma e nas condições estabelecidas pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, documento comprobatório, com indicação da natureza e do montante do pagamento, das deduções e do imposto sobre a renda retido no ano- calendário anterior, quando for o caso (Lei nº 8.981, de 1995, art. 86, caput; e Lei nº 9.779, de 1999, art. 16).
+**Art. 987.** As pessoas físicas ou jurídicas que efetuarem pagamentos com retenção do imposto sobre a renda na fonte deverão fornecer a pessoa física ou jurídica beneficiária, na forma e nas condições estabelecidas pela Secretaria da Receita Federal do Brasil do Ministério da Fazenda, documento comprobatório, com indicação da natureza e do montante do pagamento, das deduções e do imposto sobre a renda retido no ano-calendário anterior, quando for o caso (Lei nº 8.981, de 1995, art. 86, caput; e Lei nº 9.779, de 1999, art. 16).
 
 (...)
 

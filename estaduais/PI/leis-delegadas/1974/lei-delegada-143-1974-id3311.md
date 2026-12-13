@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "143"
 data: 1974-08-12
-ementa: "DISPÕE SOBRE A ESTRUTURA E ATRIBUIÇÕES DA ASSESSORIA DE ACOMPANHAMENTO E COMUNICAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ &#8211; AGE E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA E ATRIBUIÇÕES DA ASSESSORIA DE ACOMPANHAMENTO E COMUNICAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ – AGE E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3311"
@@ -103,7 +103,7 @@ II - Receber, periodicamente, a e apreciar os relatórios dos ' diversos órgão
 
 III - Promover, quando determinado pelo Coordenador, verifições através de exame documental ou averiguações no local das realizações dos vários órgãos da Administração;
 
-IV - Manter atualizado os gráficos representativos do andamen- to das diferentes metas do Governo;
+IV - Manter atualizado os gráficos representativos do andamento das diferentes metas do Governo;
 
 V - Opinar sobre os critérios orçamentários dos gastos de publicidade, divulgação e relações públicas dos órgãos ' da Administração direta e indireta;
 
@@ -125,7 +125,7 @@ III - Seção de Imprensa
 
 IV - Seção de Relações Públicas
 
-**Art. 12** - O Coordenador expedirá ato normativo sobre os servi ços, a organização e o funcionamento das unidades integrantes da As- sessoria Adjunta para Assuntos de Comunicação.
+**Art. 12** - O Coordenador expedirá ato normativo sobre os servi ços, a organização e o funcionamento das unidades integrantes da Assessoria Adjunta para Assuntos de Comunicação.
 
 **Art. 13** - Ao Assessor Adjunto para Assuntos de Comunicação ' compete:
 
@@ -135,9 +135,9 @@ II - ‚oordenar e avaliar os programas que visem a esclarecer e orientar a opin
 
 III - Colher, selecionar, elaborar e, quando autorizado, pelo Coordenador, difundir a matéria referente às atividades do Chefe do Executivo;
 
-IV - Sugerir ao Comrdenaeor diretrizes para promoções insti- tucionais do Governo;
+IV - Sugerir ao Comrdenaeor diretrizes para promoções institucionais do Governo;
 
-V - Opinar sobre a contratação de serviços privados de di- vulgação e promoção;
+V - Opinar sobre a contratação de serviços privados de divulgação e promoção;
 
 VI - Manter arquivo e fichários de fotografias e documentos de interesse da AGE;
 
@@ -251,19 +251,19 @@ AUXILIAR DE SECRETÁRIO 6C 6C
 
 **Art. 16** - O servidor público, contratado na forma desta Lei, ficará afastado do respectivo cargo ou emprego, enquanto perdurar o contrato / de trabalho, deixando de receber o vencimento ou salario corresponden - te, exceção feita ao salário-família, mas contando tempo de serviço para todos os efeitos legais.
 
-**Art. 17** - Extinta a relação contratual de trabalho, por qualquer das formas previstas na legislação trabalhista, exceto nos casos de de- missão por justa causa, precedida de inquérito administrativo, estabele cer-se-á, automaticamente, a vinculação ao cargo ou emprego, anterior , na situação em que se encontrava o servidor por ocasião da contratação, assegurados os direitos e vantagens decorrentes do tempo de serviço pres tado nas condições deste artigo.
+**Art. 17** - Extinta a relação contratual de trabalho, por qualquer das formas previstas na legislação trabalhista, exceto nos casos de demissão por justa causa, precedida de inquérito administrativo, estabele cer-se-á, automaticamente, a vinculação ao cargo ou emprego, anterior , na situação em que se encontrava o servidor por ocasião da contratação, assegurados os direitos e vantagens decorrentes do tempo de serviço pres tado nas condições deste artigo.
 
 **§ 1º** - A aplicação de penalidades disciplinares a servidores da AGE é privativa do Coordenador.
 
-**§ 2º** - Para suprir as necessidades de pessoal técnico ou especiali- zado poderá a AGE solicitar a disposição de funcionários de outros ór- gãos do Estado.
+**§ 2º** - Para suprir as necessidades de pessoal técnico ou especializado poderá a AGE solicitar a disposição de funcionários de outros órgãos do Estado.
 
 #### CAPÍTULO V Das Disposições Gerais
 
-**Art. 18** - O Coordenador será o ordenador das despezas, com competên- cia para autorizar pagamentos e dispor da aplicação dos recursos orçamen tários na forma da legislação em vigor.
+**Art. 18** - O Coordenador será o ordenador das despezas, com competência para autorizar pagamentos e dispor da aplicação dos recursos orçamen tários na forma da legislação em vigor.
 
 **Art. 19** - A Assessoria Adjunta para Assuntos Técnicos e a Assessoria Adjunta para Assuntos de Comunicação são funções de confiança e seus ocupantes serão indicados pelo Coordenador e designados pelo Governador - tado. do E
 
-**Art. 20** - As despesas decorrentes da presente Lei correrão por con- ta de dotação orçamentária própria, constante do Orçamento vigente.
+**Art. 20** - As despesas decorrentes da presente Lei correrão por conta de dotação orçamentária própria, constante do Orçamento vigente.
 
 **Art. 21** - Revogadas as disposições em contrário, a presente Lei-De- legada entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 12 de AGa
 
@@ -295,19 +295,19 @@ AUXILIAR DE SECRETÁRIO AUXILIAR DE SECRETÁRIO 6C
 
 **Art. 16** - O servidor público, contratado na forma desta Lei, ficará afastado do respectivo cargo ou emprego, enquanto perdurar o contrato / de trabalho, deixando de receber o vencimento ou salario corresponden - te, exceção feita ao salário-família, mas contando tempo de serviço os efeitos legais. para todos
 
-**Art. 17** - Extinta a relação contratual de trabalho, por qualquer das formas previstas na legislação trabalhista, exceto nos casos de de- missão por justa causa, precedida de inquérito administrativo, estabele cer-se-á, automaticamente, a vinculação ao cargo ou emprego, anterior , na situação em que se encontrava o servidor por ocasião da contratação, assegurados os direitos e vantagens decorrentes do tempo de serviço pres tado nas condições deste artigo.
+**Art. 17** - Extinta a relação contratual de trabalho, por qualquer das formas previstas na legislação trabalhista, exceto nos casos de demissão por justa causa, precedida de inquérito administrativo, estabele cer-se-á, automaticamente, a vinculação ao cargo ou emprego, anterior , na situação em que se encontrava o servidor por ocasião da contratação, assegurados os direitos e vantagens decorrentes do tempo de serviço pres tado nas condições deste artigo.
 
 **§ 1º** - A aplicação de penalidades disciplinares a servidores da AGE é privativa do Coordenador.
 
-**§ 2º** - Para suprir as necessidades de pessoal técnico ou especiali- zado poderá a AGE solicitar a disposição de funcionários de outros ór- gãos do Estado.
+**§ 2º** - Para suprir as necessidades de pessoal técnico ou especializado poderá a AGE solicitar a disposição de funcionários de outros órgãos do Estado.
 
 #### CAPÍTULO V Das Disposições Gerais
 
-**Art. 18** - O Coordenador será o ordenador das despezas, com competên- cia para autorizar pagamentos e dispor da aplicação dos recursos orçamen tários na forma da legislação em vigor.
+**Art. 18** - O Coordenador será o ordenador das despezas, com competência para autorizar pagamentos e dispor da aplicação dos recursos orçamen tários na forma da legislação em vigor.
 
 **Art. 19** - A Assessoria Adjunta para Assuntos Técnicos e a Assessoria Adjunta para Assuntos de Comunicação são funções de confiança e seus ocupantes serão indicados pelo Coordenador e designados pelo Governador \_ tado. do E
 
-**Art. 20** - As despesas decorrentes da presente Lei correrão por con- ta de dotação orçamentária própria, constante do Orçamento vigente.
+**Art. 20** - As despesas decorrentes da presente Lei correrão por conta de dotação orçamentária própria, constante do Orçamento vigente.
 
 **Art. 21** - Revogadas as disposições em contrário, a presente Lei-De- legada entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, J2 de Ago
 

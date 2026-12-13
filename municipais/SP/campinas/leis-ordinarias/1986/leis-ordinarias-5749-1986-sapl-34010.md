@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/34010"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1986/34010/34010_texto_integral.pdf"
 sha256_fonte: "64ed0b02d67efe8e9fd314a13fb9116b689792b8af08555b33e952af1a3eed0f"
-sha256_texto: "b1e2682bcdf8507ab551433dee5190a774d1f9020f3a7d919745ab9cb6ef4494"
+sha256_texto: "8df01edc8c5c77df0b97db55c87dd6d27c2a99d01c85ace7485519e888b5e4f5"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 1º** - Fica o Poder Executivo autorizado a firmar convênios com a Fundação Legião Brasileira de Assistência (F.L.B.A.), para o fim de receber recursos para a área social do Município.
 
-**Artigo 2º** - Sempre que para a realização desses convênios houver despesas extra- orçamentárias do Município, será obrigatória a edição de lei especial para isso.
+**Artigo 2º** - Sempre que para a realização desses convênios houver despesas extra-orçamentárias do Município, será obrigatória a edição de lei especial para isso.
 
 **Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.172 Maio , de 29 de de 19 64 Fixa o efetivo da Po- lícia Militar do Estado, para o exer cício de 1964 e da outras providên - cias.
+LEI N.° 3.172 Maio , de 29 de de 19 64 Fixa o efetivo da Polícia Militar do Estado, para o exer cício de 1964 e da outras providên - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,13 +35,13 @@ III - Não terão direitos às vantagens de que tratam os ítens I e II ,
 
 1 64
 
-- 2 - dêste artigo, os oficiais e praças que já as percebem em outras funções, em vir- tude de ato de designação da autoridade competente.
+- 2 - dêste artigo, os oficiais e praças que já as percebem em outras funções, em virtude de ato de designação da autoridade competente.
 
-**Art. 3º** - Os vencimentos de oficiais e praças da ativa ficarão acrescidos de quinze por cento (15 %) , para aquisição de vestuário, fardamentos e tecidos em geral, mediante tabela de fixação a ser organizada pelo Comandante Geral, sendo que os oficiais, aspirantes a oficial, subtenentes e sargentos, fi - cam percebendo, mensalmente, a importância da percentagem correspondente aos seus vencimentos, dos quais descontarão tôdas as aquisições obrigatórias; os ca- bos e soldados recebem em peças de fardamento. Tanto para oficiais como pra ças, as aquisições serão feitas por intermédio do Estabelecimento de Fardamen- to e Equipamento.
+**Art. 3º** - Os vencimentos de oficiais e praças da ativa ficarão acrescidos de quinze por cento (15 %) , para aquisição de vestuário, fardamentos e tecidos em geral, mediante tabela de fixação a ser organizada pelo Comandante Geral, sendo que os oficiais, aspirantes a oficial, subtenentes e sargentos, fi - cam percebendo, mensalmente, a importância da percentagem correspondente aos seus vencimentos, dos quais descontarão tôdas as aquisições obrigatórias; os cabos e soldados recebem em peças de fardamento. Tanto para oficiais como pra ças, as aquisições serão feitas por intermédio do Estabelecimento de Fardamento e Equipamento.
 
-**Art. 4º** - A etapa de alimentação, criada pelo Decreto n° 1100, de 12 de dezembro de 1956, passará a ter o valor diário de Cr$ 500, 00, na Capi- tal ou no interior do Estado.
+**Art. 4º** - A etapa de alimentação, criada pelo Decreto n° 1100, de 12 de dezembro de 1956, passará a ter o valor diário de Cr$ 500, 00, na Capital ou no interior do Estado.
 
-**Art. 5º** - Será concedida, a título de auxílio funeral, à famí - lia do oficial ou praça da Polícia Militar, que vier a falecer, a importância cor- respondente a um (1) mês de vencimentos.
+**Art. 5º** - Será concedida, a título de auxílio funeral, à famí - lia do oficial ou praça da Polícia Militar, que vier a falecer, a importância correspondente a um (1) mês de vencimentos.
 
 **Art. 6º** - As diarias a que se refere o art. 39 do Decreto Lei nº 428, de 4 de junho de 1943, passarão a vigorar com os seguintes valores: Oficial superior Cr$ 2.000,00 Capitão ..... 1. 400,00 19s. e 29s. Tenentes 1.200,00 Subtenentes e Sargentos 800,00 Cabos e Soldados 600,00
 
@@ -49,6 +49,6 @@ III - Não terão direitos às vantagens de que tratam os ítens I e II ,
 
 - 3 - oficiais, que tenha sido previsto em lei, ou por éles expressamente autorizado.
 
-**Art. 8º** - Os quadros e mapas anexos ficam fazendo parte inte- grante desta Lei.
+**Art. 8º** - Os quadros e mapas anexos ficam fazendo parte integrante desta Lei.
 
 **Art. 9º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Maio de 1964; 769 da Proclamação da República.

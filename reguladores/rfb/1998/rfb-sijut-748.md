@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/748/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/748/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "748"
-sha256_texto: "9241e472f55792df47cd29da8002d9b91d495aa927798f41b1cb329a0487d94c"
+sha256_texto: "62690969cc604ba858cec01c23a3eb25116a4ddbd7dcfaf37554fd502c905d00"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 9, de 22 de janeiro de 1998
@@ -23,7 +23,7 @@ baixado_em: "2026-10-21"
 
 O SECRETÁRIO DA RECEITA FEDERAL, no uso da delegação de competência conferida pela Portaria MF No 678, de 22 de outubro de 1992.
 
-Declara que os produtos relacionados neste Ato Declara- tório, para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados - IPI, de que tratam os arts. 1o da Lei No 7.798, de 10 de julho de 1989, e 2o da Lei No 8.133, de 27 de dezembro de 1990, passam a ser classificados, conforme o enquadramento ora estabelecido, observado, no que for aplicável, o disposto na Portaria MF No 139, de 19 de junho de 1989:
+Declara que os produtos relacionados neste Ato Declaratório, para efeito de cálculo e pagamento do Imposto sobre Produtos Industrializados - IPI, de que tratam os arts. 1o da Lei No 7.798, de 10 de julho de 1989, e 2o da Lei No 8.133, de 27 de dezembro de 1990, passam a ser classificados, conforme o enquadramento ora estabelecido, observado, no que for aplicável, o disposto na Portaria MF No 139, de 19 de junho de 1989:
 
 a) produtos nacionais:
 

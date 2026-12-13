@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.california.pr.leg.br/norma/22"
 fonte_texto: "https://sapl.california.pr.leg.br/ta/455/text"
 sha256_fonte: "83300865a3934c80c6e438d94cd048268cc4c5ca93dc9edb7ea48151f6b0930a"
-sha256_texto: "5e10f5b98c009d51b01359a95e223d60ee052bce7302425c76f57c148fb45578"
+sha256_texto: "4634a739c40c360ccb63785b9b66130cb77125e9bcaab21e90e92e8cde0c95e9"
 capturado_em_fonte: "2026-10-27T22:36:38.379949-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -150,7 +150,7 @@ a Câmara Intersetorial Municipal de Segurança Alimentar e Nutricional – CAIS
 
 Parágrafo único
 
-A Câmara Intersetorial Municipal de Segurança Alimentar e Nutricional, CAISAN Municipal, será presidida pelo titular da Secretaria­­ Municipal de Fomento Agropecuário, Meio Ambiente, Indústria e Comércio, e seus procedimentos operacionais serão coordenadas no âmbito da Secretaria Executiva da CAISAN Municipal.
+A Câmara Intersetorial Municipal de Segurança Alimentar e Nutricional, CAISAN Municipal, será presidida pelo titular da Secretaria Municipal de Fomento Agropecuário, Meio Ambiente, Indústria e Comércio, e seus procedimentos operacionais serão coordenadas no âmbito da Secretaria Executiva da CAISAN Municipal.
 
 
 IV –

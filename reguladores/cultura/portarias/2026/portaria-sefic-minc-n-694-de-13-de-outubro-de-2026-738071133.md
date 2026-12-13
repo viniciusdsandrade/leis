@@ -184,7 +184,7 @@ Valor Aprovado: R$ 692.344,13
 
 Prazo de Captação: 14/10/2026 à 31/12/2026
 
-Resumo do Projeto: Montagem teatral Saída de Cena  adaptação brasileira do livro LOdeur des Planches, da autora franco-argelina Samira Sedira  em formato de monólogo, com direção de Isaac Bernat. A temporada contará com 32 apresentações no Rio de Janeiro, debates quinzenais, 2 sessões com tradução em Libras e audiodescrição e a oficina formativa O Olhar do Griot e o Ofício do Ator, conduzida por Isaac Bernat, inspirada em sua convivência com o griot africano Sotigui Kouyaté. O projeto propõe um diálogo entre França, África e Brasil sobre o ofício do ator, o feminino, a memória e o pertencimento.
+Resumo do Projeto: Montagem teatral Saída de Cena — adaptação brasileira do livro L’Odeur des Planches, da autora franco-argelina Samira Sedira — em formato de monólogo, com direção de Isaac Bernat. A temporada contará com 32 apresentações no Rio de Janeiro, debates quinzenais, 2 sessões com tradução em Libras e audiodescrição e a oficina formativa O Olhar do Griot e o Ofício do Ator, conduzida por Isaac Bernat, inspirada em sua convivência com o griot africano Sotigui Kouyaté. O projeto propõe um diálogo entre França, África e Brasil sobre o ofício do ator, o feminino, a memória e o pertencimento.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -400,7 +400,7 @@ Valor Aprovado: R$ 629.613,60
 
 Prazo de Captação: 14/10/2026 à 31/12/2026
 
-Resumo do Projeto: AS VIOLÊNCIAS QUE COMBATEMOS  Identificar, Proteger e Agir é um projeto de artes cênicas voltado prioritariamente a crianças de 7 a 13 anos. Prevê a criação e circulação de um espetáculo teatral inédito, com linguagem lúdica, sensível e simbólica, abordando sentimentos, respeito, limites, confiança, direitos, escuta e proteção. O conceito IPA  Identificar, Proteger e Agir será integrado à dramaturgia, com assessoria consultiva de profissional de Psicologia. Serão realizadas 25 apresentações gratuitas em seis municípios de Minas Gerais, acompanhadas de materiais gráficos e lúdicos. O projeto busca ampliar o acesso ao teatro, formar novos públicos e descentralizar a produção cultural.
+Resumo do Projeto: AS VIOLÊNCIAS QUE COMBATEMOS — Identificar, Proteger e Agir é um projeto de artes cênicas voltado prioritariamente a crianças de 7 a 13 anos. Prevê a criação e circulação de um espetáculo teatral inédito, com linguagem lúdica, sensível e simbólica, abordando sentimentos, respeito, limites, confiança, direitos, escuta e proteção. O conceito IPA — Identificar, Proteger e Agir será integrado à dramaturgia, com assessoria consultiva de profissional de Psicologia. Serão realizadas 25 apresentações gratuitas em seis municípios de Minas Gerais, acompanhadas de materiais gráficos e lúdicos. O projeto busca ampliar o acesso ao teatro, formar novos públicos e descentralizar a produção cultural.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -724,7 +724,7 @@ Valor Aprovado: R$ 9.169.301,63
 
 Prazo de Captação: 14/10/2026 à 31/12/2026
 
-Resumo do Projeto: O Plano Anual Amigos da Arte 2027 como objetivo fomentar, valorizar e promover a circulação de festivais dedicados às diversas manifestações culturais do através de seus programas em conjunto com o Estado de São Paulo, contemplando tanto as expressões da cultura tradicional quanto segmentos contemporâneos, como a cultura geek e a moda. Além de difundir a produção artística, o projeto busca incentivar a formação, o intercâmbio de conhecimentos e o aperfeiçoamento de diferentes linguagens artísticas, incluindo teatro, dança, circo, música e outras manifestações culturais. A programação contará intervenção cultural, mediação, apresentação de temas culturais de diferentes pesquisadores, apresentações de dança, música, teatro, circo e demais atividades culturais, todas oferecidas gratuitamente ao público, garantindo amplo acesso à cultura, à formação artística e à valorização da diversidade cultural paulista.
+Resumo do Projeto: O ‘Plano Anual Amigos da Arte 2027’ como objetivo fomentar, valorizar e promover a circulação de festivais dedicados às diversas manifestações culturais do através de seus programas em conjunto com o Estado de São Paulo, contemplando tanto as expressões da cultura tradicional quanto segmentos contemporâneos, como a cultura geek e a moda. Além de difundir a produção artística, o projeto busca incentivar a formação, o intercâmbio de conhecimentos e o aperfeiçoamento de diferentes linguagens artísticas, incluindo teatro, dança, circo, música e outras manifestações culturais. A programação contará intervenção cultural, mediação, apresentação de temas culturais de diferentes pesquisadores, apresentações de dança, música, teatro, circo e demais atividades culturais, todas oferecidas gratuitamente ao público, garantindo amplo acesso à cultura, à formação artística e à valorização da diversidade cultural paulista.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -1088,7 +1088,7 @@ Resumo do Projeto: O projeto Natal de Luz em Mariana 2026 realizará ações cul
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-268930 - Palavras em Travessia  Circulação Internacional da Literatura Brasileira em Territórios de Língua Portuguesa
+268930 - Palavras em Travessia — Circulação Internacional da Literatura Brasileira em Territórios de Língua Portuguesa
 
 MAIRA PESTANA SOARES
 
@@ -1106,7 +1106,7 @@ Resumo do Projeto: Palavras em Travessia formaliza, via novo PRONAC, a continuid
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-268939 - A Górgona  Edição e Publicação de Romance Literário
+268939 - A Górgona — Edição e Publicação de Romance Literário
 
 LEANDRO CESAR MONTEIRO
 
@@ -1156,7 +1156,7 @@ Valor Aprovado: R$ 209.263,56
 
 Prazo de Captação: 14/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto prevê a publicação do livro "Fedoca Lima: Surf, Clicks e Rockn Roll", contemplando a trajetória de 57 anos de atuação de Fedoca Lima comofotógrafo do esporte e da cultura. A obra reunirá textos e aproximadamente 180 fotografias. O objetivo é preservar e difundir a memória do estilo de vida depraia, do surfe e da cena rock'n roll. Além de acrescentar, através da fotografia, um olhar artístico da diversidade cultural do surfe no cenário internacional.Valorizando sua relevância sociocultural, bem como promover o acesso democrático à leitura e ao patrimônio imaterial do país. Serão produzidos 1.000 exemplares, em parte destinados à circulação em bibliotecas públicas e centros culturais, ampliando o acesso da população a este patrimônio artístico e esportivo. Incentivando a leitura e fortalecendo a identidade cultural através do registro histórico de uma trajetória singular queconecta esporte, arte e música, e se incorporando a políticas de formação de leitores.
+Resumo do Projeto: O projeto prevê a publicação do livro "Fedoca Lima: Surf, Clicks e Rock’n Roll", contemplando a trajetória de 57 anos de atuação de Fedoca Lima comofotógrafo do esporte e da cultura. A obra reunirá textos e aproximadamente 180 fotografias. O objetivo é preservar e difundir a memória do estilo de vida depraia, do surfe e da cena rock'n roll. Além de acrescentar, através da fotografia, um olhar artístico da diversidade cultural do surfe no cenário internacional.Valorizando sua relevância sociocultural, bem como promover o acesso democrático à leitura e ao patrimônio imaterial do país. Serão produzidos 1.000 exemplares, em parte destinados à circulação em bibliotecas públicas e centros culturais, ampliando o acesso da população a este patrimônio artístico e esportivo. Incentivando a leitura e fortalecendo a identidade cultural através do registro histórico de uma trajetória singular queconecta esporte, arte e música, e se incorporando a políticas de formação de leitores.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -1196,7 +1196,7 @@ Resumo do Projeto: O projeto propõe a criação de kits de jogos apresentadas n
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-269003 - Mar de Palavras  Léxico Vivo da Cultura Pesqueira Caiçara do Lagamar Paulista
+269003 - Mar de Palavras — Léxico Vivo da Cultura Pesqueira Caiçara do Lagamar Paulista
 
 ANUVA CONSULTORIA
 
@@ -1210,7 +1210,7 @@ Valor Aprovado: R$ 199.912,64
 
 Prazo de Captação: 14/10/2026 à 31/12/2026
 
-Resumo do Projeto: Produção, edição e distribuição gratuita do livro "Mar de Palavras  Léxico Vivo da Cultura Pesqueira Caiçara do Lagamar Paulista", obra humanística dedicada à memória oral, à diversidade linguística e aos saberes da cultura pesqueira caiçara de Cananéia, Iguape e Ilha Comprida. A proposta inclui edição impressa e digital acessível e três encontros públicos gratuitos de leitura e devolutiva cultural nos municípios envolvidos.
+Resumo do Projeto: Produção, edição e distribuição gratuita do livro "Mar de Palavras — Léxico Vivo da Cultura Pesqueira Caiçara do Lagamar Paulista", obra humanística dedicada à memória oral, à diversidade linguística e aos saberes da cultura pesqueira caiçara de Cananéia, Iguape e Ilha Comprida. A proposta inclui edição impressa e digital acessível e três encontros públicos gratuitos de leitura e devolutiva cultural nos municípios envolvidos.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -1228,7 +1228,7 @@ Valor Aprovado: R$ 64.807,91
 
 Prazo de Captação: 14/10/2026 à 31/12/2026
 
-Resumo do Projeto: Este projeto propõe a publicação de um livro sobre o emblemático álbum Lô Borges, lançado em 1972. A capa do disco, que traz a imagem de um tênis usado pelo próprio artista, chamou a atenção pela originalidade e acabou eternizando a obra como o famoso "disco do tênis do Lô Borges". Na época, a capa inusitada foi comparada de forma criativa à do álbum Atom Heart Mother, do Pink Floyd, que estampava apenas a imagem de uma vaca  outra ousadia visual no universo musical.Após o lançamento do histórico disco Clube da Esquina, em parceria com Milton Nascimento, Lô Borges, por força de contrato com a gravadora Odeon, tinha que lançar um álbum solo. Como seu irmão e parceiro de composições, Márcio Borges, não conseguiu entregar todas as letras dentro do prazo estipulado, Lô decidiu escrever por conta própria as letras de nove das quinze faixas do disco  um gesto que ajudou a consolidar o caráter autoral e experimental dessa obra icônica da música brasileira.
+Resumo do Projeto: Este projeto propõe a publicação de um livro sobre o emblemático álbum Lô Borges, lançado em 1972. A capa do disco, que traz a imagem de um tênis usado pelo próprio artista, chamou a atenção pela originalidade e acabou eternizando a obra como o famoso "disco do tênis do Lô Borges". Na época, a capa inusitada foi comparada de forma criativa à do álbum Atom Heart Mother, do Pink Floyd, que estampava apenas a imagem de uma vaca — outra ousadia visual no universo musical.Após o lançamento do histórico disco Clube da Esquina, em parceria com Milton Nascimento, Lô Borges, por força de contrato com a gravadora Odeon, tinha que lançar um álbum solo. Como seu irmão e parceiro de composições, Márcio Borges, não conseguiu entregar todas as letras dentro do prazo estipulado, Lô decidiu escrever por conta própria as letras de nove das quinze faixas do disco — um gesto que ajudou a consolidar o caráter autoral e experimental dessa obra icônica da música brasileira.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 

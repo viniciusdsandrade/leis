@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1950• LEl N. 494 de 10 de novembro Cria a Coletoria Estadual de Bonito de Santa Fe.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criada a Coletoria Estadu- al de Bonito de Santa Fé, cuja jurisdição abrangerá a cir - cunscrição do mesmo município.
+**Art. 1º** - Fica criada a Coletoria Estadual de Bonito de Santa Fé, cuja jurisdição abrangerá a cir - cunscrição do mesmo município.
 
-**Art. 22** - São criadas as funções gratifi- cadas de Coletor e Escrivão da Coletoria Estadual de Bonito de Santa Fé, correspondente à respectiva classeficação.
+**Art. 22** - São criadas as funções gratificadas de Coletor e Escrivão da Coletoria Estadual de Bonito de Santa Fé, correspondente à respectiva classeficação.
 
 **Art. 38** - Esta Lei entrará em vigor a par tir de 10 de Janeiro de 1951.
 

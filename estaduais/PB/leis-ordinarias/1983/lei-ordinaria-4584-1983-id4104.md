@@ -21,7 +21,7 @@ LEI N.° 4.584 , de 21 de dezembro de 1983 Fixa prazo ao Executivo para responde
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - E fixado em 30 (trinta) dias o prazo mãximo para que o Chefe do Executivo responda aos pedidos de informações soli- citados pelo Poder Legislativo.
+**Art. 10** - E fixado em 30 (trinta) dias o prazo mãximo para que o Chefe do Executivo responda aos pedidos de informações solicitados pelo Poder Legislativo.
 
 **Art. 20** - 0 prazo fixado no artigo anterior podera ser duplicado, caso o Chefe do Executivo o solicite ao Legislativo, em pedi do devidamente justificado e a juízo do Presidente da Assembléia.
 

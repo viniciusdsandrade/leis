@@ -27,7 +27,7 @@ O GOVEIWADOR DO ESTADO DA PARA1BA: Fa<,:o saber que o Poder Legislativo decreta 
 
 do Brejo do Cruz, desmembrado do Municipio de Brejo do Cruz"tendo
 
-por sede o povoado de igual no- me,elevado a categoria de cidade.
+por sede o povoado de igual nome,elevado a categoria de cidade.
 
 , , , Paragrafo Unico - Os limites do Municipio de S~o José do Brejo do Cruz - os seguintes: s~o
 
@@ -57,7 +57,7 @@ em 1º de Janeiro, com a posse do Prefeito,Vice-Prefeito e Verea-
 
 dores, eleitos em pleito direto e simultaneo com os demais
 
-muni- cipios do Pais.
+municipios do Pais.
 
 **Art. 4** 2 - Esta Lei entra em vigor na data de sua publicaç~o.
 

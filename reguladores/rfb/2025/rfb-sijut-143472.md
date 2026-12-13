@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143472
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143472/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143472"
-sha256_texto: "ea5c47311c13dc7a8e63c2f2fbaada966cba6d0e1abfe580d0ea4cfd5a1a5a6c"
+sha256_texto: "695b0435765418a78d0851c013a2a685afef54a5c6708c25019a6baf1a4b7431"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 52, de 25 de março de 2025
@@ -102,7 +102,7 @@ III - da retificação, pelo beneficiário do pagamento ou crédito, das declara
 
 **Art. 18.** Ressalvado o disposto no art. 17, o sujeito passivo que efetuou retenção indevida ou a maior de tributo administrado pela RFB, no pagamento ou crédito, a pessoa física ou jurídica, poderá deduzir esse valor da importância devida em período subsequente de apuração, relativa ao mesmo tributo, desde que a quantia retida indevidamente tenha sido recolhida.
 
-**§ 1º** Na hipótese de retenção indevida ou a maior de imposto sobre a renda incidente sobre rendimentos sujeitos ao ajuste anual efetuada no pagamento ou crédito a pessoa física, a dedução deverá ser efetuada até o término do ano- calendário da retenção.
+**§ 1º** Na hipótese de retenção indevida ou a maior de imposto sobre a renda incidente sobre rendimentos sujeitos ao ajuste anual efetuada no pagamento ou crédito a pessoa física, a dedução deverá ser efetuada até o término do ano-calendário da retenção.
 
 **§ 2º** Para fins do disposto no caput, consideram-se tributos diferentes o imposto sobre a renda incidente sobre rendimentos sujeitos ao ajuste anual e o imposto sobre a renda incidente sobre rendimentos sujeitos à tributação exclusiva.
 
@@ -142,7 +142,7 @@ art. 168, inciso I, do CTN é o dia 31 de dezembro do ano-calendário correspond
 
 e) trata-se, portanto, de prazo idêntico ao de que dispõe a Fazenda Pública para constituir o crédito tributário relativamente ao imposto sobre a renda das pessoas físicas, nos casos de rendimentos sujeitos ao ajuste anual, e tendo havido antecipação do pagamento mediante retenção pela fonte pagadora;
 
-f) extingue-se em 5 (cinco) anos o direito de o contribuinte retificar sua declaração de rendimentos relativa ao IRPF, sendo que o dies a quo da contagem é a data da ocorrência do fato gerador, ou seja, o dia 31 de dezembro do respectivo ano- calendário.
+f) extingue-se em 5 (cinco) anos o direito de o contribuinte retificar sua declaração de rendimentos relativa ao IRPF, sendo que o dies a quo da contagem é a data da ocorrência do fato gerador, ou seja, o dia 31 de dezembro do respectivo ano-calendário.
 
 25. Em resumo, o entendimento versado no Parecer Normativo Cosit nº 6, de 2014, é de que o prazo de 5 (cinco) anos para que o contribuinte possa pleitear a restituição do imposto sobre a renda retido na fonte sobre rendimento posteriormente considerado isento ou não tributável, previsto no art. 168, inciso I, do CTN, tem início no dia 31 de dezembro do ano-calendário da retenção, data de ocorrência do fato gerador do IRPF. 26. Contudo, em razão de reiteradas decisões do Superior Tribunal de Justiça (STJ), e tendo em vista aprovação do Parecer SEI nº 24/2018/CRJ/PGACET/PGFN-MF pelo Ministro da Fazenda (conforme despacho publicado no DOU de 07.05.2018), a Procuradoria-Geral da Fazenda Nacional (PGFN) veio editar o Ato Declaratório nº 6, de 9 de maio de 2018, por meio do qual “fica autorizada a dispensa de apresentação de contestação e de interposição de recursos, bem como a desistência dos já interpostos, desde que inexista outro fundamento relevante” (destacou-se): “nas ações judiciais que fixam o entendimento de que, ressalvados os casos de IR incidente sobre rendimentos tributados exclusivamente na fonte e de IR incidente sobre os rendimentos sujeitos à tributação definitiva, a prescrição da repetição do indébito tributário flui a partir da entrega da declaração de ajuste anual do IR ou
 

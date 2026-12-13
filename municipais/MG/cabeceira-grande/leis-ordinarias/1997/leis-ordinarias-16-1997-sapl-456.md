@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/456"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/50/text"
 sha256_fonte: "95b17c17b2bc00cc4f159942866da19adbd41bf61256af6b15a29e23b8d84a0e"
-sha256_texto: "210f54c8af103667ddeece9e068639231c5815d05fe35510460766b8640c733c"
+sha256_texto: "da87ee14b6983e539d7f35067d2b0600368c570b875355398c038898acd1dd92"
 capturado_em_fonte: "2026-10-27T20:44:16.717662-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -205,7 +205,7 @@ aparelhamento das instalações físicas da Câmara Municipal;
 
 V –
 
-implementação das atividades de apoio à representação político- parlamentar.
+implementação das atividades de apoio à representação político-parlamentar.
 
 
 #### CAPÍTULO III — DA ORGANIZAÇÃO E ESTRUTURA DOS ORÇAMENTOS

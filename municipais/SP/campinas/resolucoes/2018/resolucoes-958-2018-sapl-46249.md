@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46249"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46249/46249_texto_integral.pdf"
 sha256_fonte: "3b1cc9b4a4ba9a2c2bd543d95f6d1bc9e10f47120e1686bd4f25f2e9aa57012c"
-sha256_texto: "5c54f21ba3d88f5e157d1bc5c39156839d160921e2e19026fbfb903dddf17481"
+sha256_texto: "ce624bb282d5dac511d15cc9b63e3b55ef172bc24b8c044d676d000c33797e75"
 baixado_em: "2026-10-30"
 ---
 
@@ -55,7 +55,7 @@ VIII - declarar expressamente revogados dispositivos que perderam o objeto ou te
 
 **Art. 208-D.** O quorum de aprovação do projeto de consolidação de leis será aquele adequado para a aprovação das matérias tratadas nas disposições consolidadas.
 
-**Art. 208-E.** Após a entrada em vigor da lei de consolidação, deverão fazer- lhe expressa alteração todos os projetos vinculados à sua matéria.
+**Art. 208-E.** Após a entrada em vigor da lei de consolidação, deverão fazer-lhe expressa alteração todos os projetos vinculados à sua matéria.
 
 **Art. 208-F.** Na primeira sessão administrativa de cada legislatura, a Mesa da Câmara Municipal promoverá a atualização da Consolidação das Leis Municipais, incorporando às coletâneas que a integram as emendas, leis,
 

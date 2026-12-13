@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JORGE
 fonte: "https://sapl.campinas.sp.leg.br/norma/37217"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37217/37217_texto_integral.pdf"
 sha256_fonte: "6a950cb7f51808eb1f398d2b3ac170abdcda94e58836284cec1ac785ce1e6450"
-sha256_texto: "7c57b790441935bde1ed1e3fadb5447451fdb36ee3c259c0f858a2597eede5e6"
+sha256_texto: "bb78b2332add12d2e21de573271cd70876581ab5cc518b934651e70d3d40e45a"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art. 1º** Fica concedido Diploma de Mérito Jornalístico 'Bráulio Mendes Nogueira' a João Roberto Mian, pelos relevantes serviços prestados a Campinas na área da imprensa.
 
-**Art. 2º** Ao homenageado será entregue diploma, conforme especiﬁcações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta das verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

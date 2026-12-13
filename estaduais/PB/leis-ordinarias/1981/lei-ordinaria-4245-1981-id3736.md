@@ -21,7 +21,7 @@ LEI N.° 4.245 , de 11 de junho Que reconhece de utilidade pública a FUNDAÇÃO
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida como de utilidade pública a FUNDAÇÃO EDUCATIVA, CULTURAL E SOCIAL 'JOSE FERREIRA DE PAIVA", com sede no município de Ala- goa Grande, Estado da Paraíba.
+**Art. 1°** - Fica reconhecida como de utilidade pública a FUNDAÇÃO EDUCATIVA, CULTURAL E SOCIAL 'JOSE FERREIRA DE PAIVA", com sede no município de Alagoa Grande, Estado da Paraíba.
 
 **Art. 2°** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de junho de 1981; 93° da Proclamação da Republica. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Giselda Navarro Dutra ) SECRETÁRIA DA EDUCAÇÃO E CULTURA
 

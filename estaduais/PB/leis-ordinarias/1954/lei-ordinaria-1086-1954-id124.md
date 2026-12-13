@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - Fica mantido o valor das retribui - ções militares infra discriminadas:
 
-a) - de 1) 2,00 por quilônetro, nos casos pre- vistos pelo Decreto-lei nº 1128, de 4 de junho de 1943, tanto para os oficiais como para as praças. b - de " 300,00 as renresentações dos comandan tes do II Datalhao e da Corpanhia de Bombeiros desta Capital e da Secção de Bombeirosde Campina Grande.
+a) - de 1) 2,00 por quilônetro, nos casos previstos pelo Decreto-lei nº 1128, de 4 de junho de 1943, tanto para os oficiais como para as praças. b - de " 300,00 as renresentações dos comandan tes do II Datalhao e da Corpanhia de Bombeiros desta Capital e da Secção de Bombeirosde Campina Grande.
 
 **Art. 38** - A título de amortização de fardamen to recebido será descontada dos vencimentos das praças, no primei ro ano de alistamento, a quantia mensal de f' 20,00 e recolhida à Tesouraria Geral, onde se escriturará em depósito especial.
 

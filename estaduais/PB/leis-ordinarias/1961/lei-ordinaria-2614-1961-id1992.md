@@ -97,4 +97,4 @@ GOvtRNO DA PARAIBA
 
 Art. 8Q - Esta Lei entrará em vigo r no dia 20 de De zembro de 1961, quando te r á lugar a i nsta l ação do Munic i p io , do Cart6rio e do Comissa r iado de Lagoa de Dentr o , revoga das as dis pos i ções em contrário.
 
-Palácio do Govêrno João Pessoa , 11 de dezembro de 72P amação da Repú- blica.
+Palácio do Govêrno João Pessoa , 11 de dezembro de 72P amação da República.

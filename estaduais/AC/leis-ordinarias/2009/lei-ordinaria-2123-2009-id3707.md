@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Esta
 
 **Parágrafo único.** Os recursos provenientes da operação de crédito autorizada no caput deste artigo serão obrigatoriamente aplicados na viabilização de despesas de capital, vedada a aplicação de tais recursos em despesas correntes ou dívidas não contraídas junto à própria instituição concedente, em consonância com o § 1° do art. 35, da Lei Complementar n° 101, de 4 de maio de 2000
 
-**Art. 2°** Para pagamento do principal, juros e outros encargos da operação de crédito, fica o Banco do Brasil S.A. autorizado a debitar na conta- corrente mantida em sua agência, a ser indicada no contrato, onde são efetuados os créditos dos recursos do Estado, ou, na falta de recursos suficientes nessa conta, em quaisquer outras contas de depósito, os montantes necessários à amortização e pagamento final da divida, nos prazos contratualmente estipulados.
+**Art. 2°** Para pagamento do principal, juros e outros encargos da operação de crédito, fica o Banco do Brasil S.A. autorizado a debitar na conta-corrente mantida em sua agência, a ser indicada no contrato, onde são efetuados os créditos dos recursos do Estado, ou, na falta de recursos suficientes nessa conta, em quaisquer outras contas de depósito, os montantes necessários à amortização e pagamento final da divida, nos prazos contratualmente estipulados.
 
 **§ 1°** No caso de os recursos do Estado não serem depositados no Banco do Brasil S.A., fica a instituição financeira depositária autorizada a debitar, e posteriormente transferir os recursos a crédito do Banco do Brasil S.A., nos montantes necessários à amortização e pagamento final da dívida, nos prazos contratualmente estipulados, na forma estabelecida no caput.
 

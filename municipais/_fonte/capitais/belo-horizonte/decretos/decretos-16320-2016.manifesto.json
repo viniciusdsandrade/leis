@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16320",
+  "data": "2016-05-13",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.320, de 13 de maio de 2016",
+  "slug": "decretos-16320-2016",
+  "arquivo_sil": "dec16320.doc",
+  "ementa_sil": "Dispõe sobre o licenciamento de eventos e obras em logradouro público no período de realização de competições, eventos e demais atividades oficiais relativas aos Jogos Olímpicos Rio 2016, no âmbito do Município de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16320/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76543a17240154b91c30340146",
+  "sil_id_doc_da_norma": "2c907f76543a17240154b91c30340146",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16320-2016.md",
+  "sha256": "bfac3ef1f6154b56d562bdb01c5291016c8109868304756028852432b0f5ee53",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16320-2016.doc",
+  "sha256_fonte": "3a1b9f343da741ae92397ec6da2726a639a54f878480feae472319be9a93aef9",
+  "sha256_corpo": "84c7a3df92f313554f4ba4e46b367aa1f6c07460cab95afa47e1619a94765ae6",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:57:18.061303",
+  "anexos": [
+    {
+      "nome": "dec16320-anexo único.pdf",
+      "sil_id_doc_da_norma": "2c907f76543a17240154b91c10a20144",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76543a17240154b91c10a20144",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16320-anexo-unico.pdf",
+      "sha256_fonte": "cbbf723b0f47565511bbcd4b41e0c368b9e60e90fa8b9197b56659de1079fd3d",
+      "bytes": 643223
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

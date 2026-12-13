@@ -27,7 +27,7 @@ a) Do Secretário de Educação que será o seu Presidente;
 
 b) Do Diretor do Departamento de Educação, que será o seu Vice-Presidente;
 
-c) De dois representantes do Consélho Univer- sitário da Universidade da Paraíba;
+c) De dois representantes do Consélho Universitário da Universidade da Paraíba;
 
 Publicado no DIÁRIO OFICIAL, desta data. // CARISTE CIVIL DO GOVERNADOR, 29-dezebro 1955 SORETARI DO CORT
 

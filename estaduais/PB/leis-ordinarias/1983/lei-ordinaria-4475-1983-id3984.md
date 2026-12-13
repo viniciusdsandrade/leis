@@ -27,7 +27,7 @@ I - de 909 (noventa por cento):
 
 a) aos que, desobrigados de escrita fiscal e de emissão de documentos, deixarem de recolher o imposto no prazo legal;
 
-b) aos que, tendo emitido os documentos fiscais e lançado no livro próprio as operações realizadas, deixarem de reco- lher no prazo legal, no todo ou em parte o imposto correspondente.
+b) aos que, tendo emitido os documentos fiscais e lançado no livro próprio as operações realizadas, deixarem de recolher no prazo legal, no todo ou em parte o imposto correspondente.
 
 **Art. 48** - Os que, antes de qualquer procedimento fiscal, procurarem espontaneamente a repartição fazendária do seu domí cilio para sanar irregularidades, não sofrerão penalidades, salvo se se tratar de falta de lançamento ou recolhimento de imposto, caso em que ficarão sujeitos às multas de:
 
@@ -43,6 +43,6 @@ III - 30% (trinta por cento) do valor do imposto, se recolhido depois de 60 e at
 
 IV - 40% (quarenta por cento) do valor do impos to, se recolhido depois de 90 dias, contados do término do prazo previsto para o recolhimento tempestivo do imposto.
 
-Parágrafo Único - Após 120 dias, contados do tér- mino do prazo previsto para o recolhimento tempestivo, o imposto será acrescido dos juros de mora de 1% (um por cento) ao mês".
+Parágrafo Único - Após 120 dias, contados do término do prazo previsto para o recolhimento tempestivo, o imposto será acrescido dos juros de mora de 1% (um por cento) ao mês".
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1983; da Proclamação da República. Pessoa, 28 de junho NILSON LEITE BRAGA GOVERNADOR PEDRO ADELSON GUEDES DOS SANTOS SECRETÁRIO DAS FINANÇAS

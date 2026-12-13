@@ -103,7 +103,7 @@ Procedeu-se a análise frequencial das séries de resultados anuais para a verif
 
 O evento adverso fica caracterizado quando o ISNA de uma determinada safra ficou abaixo do limite crítico. Posteriormente, os valores de ISNA correspondentes aos percentis de 20%, 30% e 40% de risco foram georreferenciados por meio da latitude e longitude e, com a utilização de um sistema de informações geográficas (SIG), foram espacializados por meio de um estimador espacial geoestatístico (krigagem ordinária) para a determinação dos mapas temáticos de risco.
 
-Foi considerado um ISNA  0,6 na Fase I - Estabelecimento da cultura, ISNA  0,45 na Fase III - Espigamento/floração/enchimento de grãos.
+Foi considerado um ISNA ≥ 0,6 na Fase I - Estabelecimento da cultura, ISNA ≥ 0,45 na Fase III - Espigamento/floração/enchimento de grãos.
 
 VIII. Precipitação: O risco de excesso hídrico no final do ciclo na Fase IV (20 dias final do ciclo) foi calculado pelo total de chuva maior ou igual a 185 mm.
 

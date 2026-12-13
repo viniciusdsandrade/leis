@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143063
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143063/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143063"
-sha256_texto: "86515db14a9d9e2240bb188a346953ffe2d44b843377b6c6636af80f9370a01b"
+sha256_texto: "c3794e9888c11b6c914e61e8f4872ce0f437da3be2a0d78b368a6054cc150631"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 21, de 26 de fevereiro de 2025
@@ -134,7 +134,7 @@ o disposto no art. 25 desta Lei, a pessoa física que receber de outra pessoa f�
 
 **§ 2º** O imposto de que trata este artigo deverá ser pago até o último dia útil da primeira quinzena do mês subseqüente ao da percepção dos rendimentos. (...) (grifou-se)
 
-13.4 Prosseguindo, merece destaque, dentre os critérios ou princípios relativos à incidência do IR, o da universalidade, segundo o qual o imposto sobre a renda deve abranger quaisquer rendas e proventos percebidos pelo contribuinte; é dizer, deve o imposto incidir indistintamente sobre as diversas espécies de rendimentos, visando, assim, assegurar, indiretamente, a concretização de outro princípio, o da igualdade tributária. 14. Também, a natureza compensatória de um rendimento, por si, não se mostra idônea a esconjurar a incidência do IR, à míngua de norma legal exonerativa expressa (art. 150, § 6º, da Constituição Federal de 1988 (CF/1988), c/c o art. 97, inciso VI, do CTN). À guisa de exemplo, pode- se citar, dentre outras, recente manifestação da RFB sobre o tema, a saber, a Solução de Consulta Cosit nº 122, de 13 de setembro de 2021, cujos excertos seguem transcritos. Solução de Consulta Cosit nº 122, de 2021 (vide o inteiro teor em http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&i dAto= 12041)
+13.4 Prosseguindo, merece destaque, dentre os critérios ou princípios relativos à incidência do IR, o da universalidade, segundo o qual o imposto sobre a renda deve abranger quaisquer rendas e proventos percebidos pelo contribuinte; é dizer, deve o imposto incidir indistintamente sobre as diversas espécies de rendimentos, visando, assim, assegurar, indiretamente, a concretização de outro princípio, o da igualdade tributária. 14. Também, a natureza compensatória de um rendimento, por si, não se mostra idônea a esconjurar a incidência do IR, à míngua de norma legal exonerativa expressa (art. 150, § 6º, da Constituição Federal de 1988 (CF/1988), c/c o art. 97, inciso VI, do CTN). À guisa de exemplo, pode-se citar, dentre outras, recente manifestação da RFB sobre o tema, a saber, a Solução de Consulta Cosit nº 122, de 13 de setembro de 2021, cujos excertos seguem transcritos. Solução de Consulta Cosit nº 122, de 2021 (vide o inteiro teor em http://normas.receita.fazenda.gov.br/sijut2consulta/link.action?visao=anotado&i dAto= 12041)
 
 ASSUNTO: IMPOSTO SOBRE A RENDA RETIDO NA FONTE – IRRF
 

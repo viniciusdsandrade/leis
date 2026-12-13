@@ -51,9 +51,9 @@ Código Especificação Tipo de Valor
 
 OUTRAS TRANSFERÊNCIAS 24181091 DE CONVÊNIOS DA UNIÃO - A 0216 150.000,00 PRINCIPAL TOTAL R$ 150.000,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017380286 e o código CRC E50B4AB4.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017380286 e o código CRC E50B4AB4.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.114109/2021-69 SEI nº 0017380286
 

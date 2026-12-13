@@ -23,7 +23,7 @@ lei de organização do Tribunal de Contas do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O artigo 98 da Lei 3.627, de 31 de agosto de 1970, passa a vigorar com a seguinte redação: "Artigo 99 - Uma das Camâras será presidida pelo Vice-Presidente do Tribunal, e a outra por Conse- lheiro eleito na forma do que dispõem o Artigo 70 e seus parágrafos".
+**Art. 1º** - O artigo 98 da Lei 3.627, de 31 de agosto de 1970, passa a vigorar com a seguinte redação: "Artigo 99 - Uma das Camâras será presidida pelo Vice-Presidente do Tribunal, e a outra por Conselheiro eleito na forma do que dispõem o Artigo 70 e seus parágrafos".
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua pu blicação, e revoga as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justica
 

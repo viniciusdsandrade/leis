@@ -378,7 +378,7 @@ SEÇÃO: Disposições Finais e Transitórias – 13
 
 3 – O Banco Nacional de Crédito Cooperativo tem competência delegada para fiscalizar, junto às cooperativas de crédito e seções de créditos de cooperativas agrícolas mistas, a aplicação das normas deste capítulo.
 
-4 – Todos os prazos mencionados no presente capítulo são contínuos, excluindo- se na sua contagem o dia do início e incluindo-se o do vencimento.
+4 – Todos os prazos mencionados no presente capítulo são contínuos, excluindo-se na sua contagem o dia do início e incluindo-se o do vencimento.
 
 5 – Na entidade em que corra o processo ou deva ser praticado o ato, os prazos só se iniciam ou vencem em dia de expediente normal.
 

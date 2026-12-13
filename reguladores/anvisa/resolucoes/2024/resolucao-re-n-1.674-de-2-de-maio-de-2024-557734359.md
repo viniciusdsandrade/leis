@@ -115,31 +115,31 @@ BIQUEIRA COM AGULHAS PARA TATUAGEM BLACKBLADE FUSION
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Kiestra InoqulA
+BD Kiestra™ InoqulA
 
 25351.856442/2021-97 / 10033430845
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0530445247
 
-BD BBL MGIT OADC ENRICHMENT
+BD BBL™ MGIT™ OADC ENRICHMENT
 
 25351.292817/2005-68 / 10033430428
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0468535241
 
-BD BACTEC MGIT 960 PZA Medium
+BD BACTEC™ MGIT™ 960 PZA Medium
 
 25351.146682/2004-89 / 10033430381
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0468747249
 
-BD BACTEC MGIT 960 SUPPLEMENT KIT
+BD BACTEC™ MGIT™ 960 SUPPLEMENT KIT
 
 25351.241228/2005-11 / 10033430418
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0468449248
 
-BD BACTEC MGIT 960 PZA KIT
+BD BACTEC™ MGIT™ 960 PZA KIT
 
 25351.380061/2005-11 / 10033430448
 
@@ -189,7 +189,7 @@ BIODESC - CLAMP UMBILICAL
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Wolverine Coronary Cutting Balloon
+Wolverine™ Coronary Cutting Balloon™
 
 25351.795252/2018-91 / 10341350962
 
@@ -317,7 +317,7 @@ CONEXÃO
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 MASTERCLEAN
 
@@ -631,13 +631,13 @@ Well Spectral Calibration Plate with Cy5 Dye
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0545426243
 
-Calibradores para QuantStudio 5 DX Placa III
+Calibradores para QuantStudio™ 5 DX Placa III
 
 25351.119712/2019-61 / 10358940104
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0545842247
 
-Calibradores para QuantStudio 5 DX Placa II
+Calibradores para QuantStudio™ 5 DX Placa II
 
 25351.119716/2019-49 / 10358940105
 
@@ -655,13 +655,13 @@ Fast 96-Well Region of Interest (ROI) and Background Plates
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0546400248
 
-Fast 96-Well Spectral Calibration Plate with TAMRA Dye
+Fast 96-Well Spectral Calibration Plate with TAMRA™ Dye
 
 25351.317567/2020-15 / 10358940113
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0546412246
 
-Calibradores para QuantStudio 5 DX
+Calibradores para QuantStudio™ 5 DX
 
 25351.602925/2018-78 / 10358940099
 
@@ -1227,13 +1227,13 @@ INFUSOR DE PRESSÃO CLEAR CUFF
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Navitor Transcatheter Heart Valve
+Navitor™ Transcatheter Heart Valve
 
 25351.373535/2021-81 / 10332340484
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0560100248
 
-Navitor Transcatheter Heart Valve
+Navitor™ Transcatheter Heart Valve
 
 25351.373535/2021-81 / 10332340484
 
@@ -1389,7 +1389,7 @@ MAGLUMI IgM de toxoplasmose (CLIA)
 
 8009 - IVD - Alteração de registro - Implementação imediata - Apresentação comercial de produtos ou partes e acessórios de instrumentos / 1397732237
 
-CAMA HILL-ROM® 900 ACCELLA
+CAMA HILL-ROM® 900 ACCELLA™
 
 25351.031606/2018-75 / 80102512070
 

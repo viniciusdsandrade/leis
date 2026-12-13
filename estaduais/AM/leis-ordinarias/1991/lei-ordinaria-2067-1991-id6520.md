@@ -23,11 +23,11 @@ AUTORIZA o Poder Executivo contratar financiamento com a Caixa Econômica Federa
 
 **Art. 2º** - Para a garantia da divida e demais obrigações decorrentes do financiamento a ser contraído pelo Estado, observada a finalidade indicada no art. 1º, fica o Poder Executivo autorizado a ceder e transferir para a CEF, em caráter irrevogável e irretratável, as parcelas do Fundo de Participação dos Estados - FPE e/ou do produto da arrecadação de outros impostos, na forma da legislação em vigor. Em caso de insuficiência de parte dos depósitos bancários necessários para quitação dos encargos contratuais e/ou, ainda, na hipótese de extinção dessas receitas, a garantia será sub-rogada sobre os fundos ou impostos que venham a substituí-las, durante o prazo de vigência do contrato de financiamento autorizado por esta Lei.
 
-**§ 1º** - Fica o Poder Executivo autorizado a nomear e constituir sua bastante procuradora a Caixa Econômica Fede-ral - CEF, outorgando-lhe poderes irrevogáveis e irretratáveis, enquanto não liquidada a divida, para que as garantias posam ser pronta e plenamente exeqüíveis, em caso de inadimplemento.
+**§ 1º** - Fica o Poder Executivo autorizado a nomear e constituir sua bastante procuradora a Caixa Econômica Federal - CEF, outorgando-lhe poderes irrevogáveis e irretratáveis, enquanto não liquidada a divida, para que as garantias posam ser pronta e plenamente exeqüíveis, em caso de inadimplemento.
 
 **§ 2º** - Os poderes previstos neste artigo só poderão ser exercidos pela Caixa Econômica Federal - CEF na hipótese de o Estado não efetuar, nos seus vencimentos, quaisquer pagamentos relativos às obrigações assumidas no financiamento a ser contraído.
 
-**Art. 3º** - O Poder Executivo consignará nos orçamentos anuais e plurianuais do Estado, durante o prazo que vier a ser estabelecido para o financiamento, dotações suficientes ao pagamento das parcelas de amortização e encargos financeiros decorrentes do financia-mento, bem como os valores necessários à contrapartida de recursos próprios no empreendimento.
+**Art. 3º** - O Poder Executivo consignará nos orçamentos anuais e plurianuais do Estado, durante o prazo que vier a ser estabelecido para o financiamento, dotações suficientes ao pagamento das parcelas de amortização e encargos financeiros decorrentes do financiamento, bem como os valores necessários à contrapartida de recursos próprios no empreendimento.
 
 **Art. 4º** - Esta Lei entrará em vigor a partir da data de sua publicação.
 

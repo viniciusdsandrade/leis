@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152020
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152020/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152020"
-sha256_texto: "2cd7260ffe23e8433b577267ce0ff3f87ec0c66a64648fe1afba767489b24862"
+sha256_texto: "f48341cee094cc8447b7f7bc04fd4598d1ebd089e873266012728c65ea06fcbe"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -86,7 +86,7 @@ II – Primeiro questionamento da consulente
 
 Por não serem realizadas no âmbito do Mercado de Curto Prazo, as receitas decorrentes das vendas de energia elétrica regidas por Contratos de Comercialização de Energia no Ambiente Regulado (CCEAR) não se sujeitam ao regime especial de tributação previsto no
 
-art. 47 da Lei nº 10.637, de 2002; Apenas as receitas auferidas pela pessoa jurídica no âmbito do Mercado de Curto Prazo da CCEE é que podem ser submetidas ao regime cumulativo da Contribuição para o PIS/Pasep, considerando- se o estabelecido no art. 47, § 6º, inc. I, da Lei nº 10.637, de 2002. Nesse caso, a alíquota aplicável é de 0,65%, conforme art. 8º, inc. I, da Lei nº 9.715, de 25 de novembro de 1998; Às demais receitas, inclusive aquelas auferidas no âmbito do CCEAR, aplicam-se as normas gerais previstas na legislação de regência da Contribuição para o PIS/Pasep, do que decorre, como regra, o regime de apuração não cumulativa à alíquota de 1,65% (art. 2º, da Lei nº 10.637, de 2002). Dispositivos Legais: Lei nº 10.848, de 2004, art. 5º, § 4º; Lei nº 10.637, de 2002, arts. 2º e 47; IN SRF nº 247, de 2002, art. 99. ASSUNTO: CONTRIBUIÇÃO PARA O FINANCIAMENTO DA SEGURIDADE SOCIAL – COFINS (...) FUNDAMENTOS
+art. 47 da Lei nº 10.637, de 2002; Apenas as receitas auferidas pela pessoa jurídica no âmbito do Mercado de Curto Prazo da CCEE é que podem ser submetidas ao regime cumulativo da Contribuição para o PIS/Pasep, considerando-se o estabelecido no art. 47, § 6º, inc. I, da Lei nº 10.637, de 2002. Nesse caso, a alíquota aplicável é de 0,65%, conforme art. 8º, inc. I, da Lei nº 9.715, de 25 de novembro de 1998; Às demais receitas, inclusive aquelas auferidas no âmbito do CCEAR, aplicam-se as normas gerais previstas na legislação de regência da Contribuição para o PIS/Pasep, do que decorre, como regra, o regime de apuração não cumulativa à alíquota de 1,65% (art. 2º, da Lei nº 10.637, de 2002). Dispositivos Legais: Lei nº 10.848, de 2004, art. 5º, § 4º; Lei nº 10.637, de 2002, arts. 2º e 47; IN SRF nº 247, de 2002, art. 99. ASSUNTO: CONTRIBUIÇÃO PARA O FINANCIAMENTO DA SEGURIDADE SOCIAL – COFINS (...) FUNDAMENTOS
 
 Disponível na íntegra em <https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/103949> (acesso em 16 de junho de 2026)
 

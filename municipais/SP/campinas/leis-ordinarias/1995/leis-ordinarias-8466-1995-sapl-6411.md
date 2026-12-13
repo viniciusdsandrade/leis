@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR APARE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6411"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6411/6411_texto_integral.pdf"
 sha256_fonte: "dc90661dd1b4c307b4423aadc85fa9c5ebaa495f54aa9b1005a3515784490a56"
-sha256_texto: "19b560ac47d3a839187d5b1b1bd956d145ae44f8e441fd825e6e4cf6f13f9fc8"
+sha256_texto: "236485a9fbdcb3d9ede45c3d2f00b3f129a4ee3c0b612f5f4e1738f9e3ede199"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,13 +27,13 @@ A Câmara Municipal de Campinas aprovou e eu, seu Presidente, Dr. Romeu Santini,
 
 **Artigo 2o** – A obrigatoriedade prevista nesta lei atingirá toda e qualquer instituição financeira que vier a ser instalada em Campinas, novas construções ou transferências em seus estabelecimentos.
 
-**Artigo 3o** – Aberta uma agência bancária em uma das regiões, torna­se obrigatória à próxima abertura de agência bancária na região que não foi beneficiada, e assim por diante, até satisfeitas as necessidades regionais.
+**Artigo 3o** – Aberta uma agência bancária em uma das regiões, torna-se obrigatória à próxima abertura de agência bancária na região que não foi beneficiada, e assim por diante, até satisfeitas as necessidades regionais.
 
 § 1o – Cabe à primeira instituição financeira que abrir agência bancária regional, optar por qual das duas regiões tem preferência.
 
 § 2o – Em abrindo a agência mencionada no parágrafo anterior, fica a instituição desobrigada das normas estabelecidas nesta lei.
 
-**Artigo 4o** ­ O Poder Executivo tem o Prazo de 60 dias, a partir da data da publicação, para regulamentar a presente lei por decreto.
+**Artigo 4o** - O Poder Executivo tem o Prazo de 60 dias, a partir da data da publicação, para regulamentar a presente lei por decreto.
 
 **Artigo 5o** – As despesas decorrentes desta lei correrão por conta de dotações orçamentárias especificas.
 
@@ -47,5 +47,5 @@ Autor: Vereador Aparecido Donizete Donaire
 
 PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS, AOS 06 DE SETEMBRO DE 1995.
 
-Eurico Serra Secretário­Geral
+Eurico Serra Secretário-Geral
 

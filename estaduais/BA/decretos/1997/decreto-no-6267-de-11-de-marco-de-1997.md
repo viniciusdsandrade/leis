@@ -34,11 +34,11 @@ IV - do pessoal administrativo, através de servidor público, em efetivo exerc�
 
 V - da comunidade, através dos pais ou responsáveis legais dos alunos de qualquer idade, regularmente matriculados.
 
-Â§ 1º - Nas UEE de Grande Porte e Porte Especial cada segmento elegerá 01 (um) representante e seu respectivo suplente, por turno, contemplando-se todos os turnos de funcionamento da escola.
+§ 1º - Nas UEE de Grande Porte e Porte Especial cada segmento elegerá 01 (um) representante e seu respectivo suplente, por turno, contemplando-se todos os turnos de funcionamento da escola.
 
-Redação do Â§ 1º do art. 1º de acordo com o Decreto nº 7.661 , de 18 de agosto de 1999. Redação original: "Â§ 1º -Cada segmento elegerá um representante no Colegiado Escolar e seu respectivo suplente. "
+Redação do § 1º do art. 1º de acordo com o Decreto nº 7.661 , de 18 de agosto de 1999. Redação original: "§ 1º -Cada segmento elegerá um representante no Colegiado Escolar e seu respectivo suplente. "
 
-Â§ 2º - O Diretor da Escola será membro nato do Colegiado e escolherá um dos seus Vice-Diretores ou um professor do quadro da escola, caso a UEE não possua Vice-Diretor, para substituí-lo nas suas ausências e impedimentos.
+§ 2º - O Diretor da Escola será membro nato do Colegiado e escolherá um dos seus Vice-Diretores ou um professor do quadro da escola, caso a UEE não possua Vice-Diretor, para substituí-lo nas suas ausências e impedimentos.
 
 **Art. 2º** - O Colegiado Escolar terá funções de caráter consultivo e fiscalizador nas questões técnico-pedagógicas e administrativas-financeiras das UEE, conforme dispuser a legislação específica e as diretrizes da Secretaria da Educação, competindo-lhe:
 
@@ -78,7 +78,7 @@ Redação do art. 3º de acordo com o Decreto nº 7.661 , de 18 de agosto de 199
 
 **Art. 10** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 11 de março de 1997.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 11 de março de 1997.
 
 PAULO SOUTO Governador
 

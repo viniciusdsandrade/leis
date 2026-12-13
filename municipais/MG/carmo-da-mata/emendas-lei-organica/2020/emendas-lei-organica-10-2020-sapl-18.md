@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.carmodamata.mg.leg.br/norma/18"
 fonte_texto: "https://sapl.carmodamata.mg.leg.br/media/sapl/public/normajuridica/2020/18/elom_10.doc"
 sha256_fonte: "90a6c67158d4b61fb8ff8ace36c531fc0bbc25ea27823dee789d3865301f0cd2"
-sha256_texto: "3762dc0b52b26db42441d45975071cf7546316521549f7f0a85c499b415897dc"
+sha256_texto: "8f0868f76815f7c20873c9d06852f23d0b309417ba373745d259a002dabcab36"
 baixado_em: "2026-10-15"
 ---
 
@@ -38,12 +38,4 @@ Vereador Presidente
 Antônio Claret Pereira Sílvia Sirlene Barreto
 
 Vereador Secretário Vereadora Vice-Presidente
-
-**Câmara Municipal de Carmo da Mata**
-
-RUA ASCÂNIO DINIZ, 317 – CENTRO – CARMO DA MATA (MG) – CEP: 35547-000
-
-TELEFAX: (37) 3383-1663
-
-EMBED Word.Picture.8
 

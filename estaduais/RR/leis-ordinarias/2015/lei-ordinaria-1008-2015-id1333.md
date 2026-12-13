@@ -441,7 +441,7 @@ r-A ..--». y/>
 
 20. instituir políticas de prevenção à evasão motivada por preconceito, discriminação racial, étnica, ou quaisquer outras formas de preconceito e discriminação, criando rede de proteção contra as formas associadas de exclusão social, através de parcerias com demais entidades públicas.
 
-21. promover, em parceria com instituições de ensino, formação continuada dos docentes, a fim de incentivar práticas pedagógicas com abordagens interdisciplinares estruturadas pela relação entre teoria e prática, tendo como referência o currículo do Ensino Médio, contemplando, de maneira flexível e diversificada, conteúdos obrigatórios e eletivos em dimensões como ciência, trabalho, linguagens, tecnologias, cultura e esporte, garantindo- se a aquisição de equipamentos, laboratórios, produção de material didático específico.
+21. promover, em parceria com instituições de ensino, formação continuada dos docentes, a fim de incentivar práticas pedagógicas com abordagens interdisciplinares estruturadas pela relação entre teoria e prática, tendo como referência o currículo do Ensino Médio, contemplando, de maneira flexível e diversificada, conteúdos obrigatórios e eletivos em dimensões como ciência, trabalho, linguagens, tecnologias, cultura e esporte, garantindo-se a aquisição de equipamentos, laboratórios, produção de material didático específico.
 
 22. instituir políticas de prevenção à evasão motivada por preconceito, discriminação racial, étnica, ou quaisquer outras formas de preconceito e discriminação, criando uma rede de proteção contra as formas associadas de exclusão social, através de parcerias com demais entidades públicas.
 
@@ -463,7 +463,7 @@ GOVERNO E-mail.: gabinete @gabgov.rr.gov.br ^>POVO Fone/Fax: (95) 21217930/ 2121
 
 2. assegurar que, no último ano de vigência desse PEE, todos os estudantes do Ensino Fundamental e do Ensino Médio tenham alcançado nível suficiente de aprendizado em relação aos direitos e objetivos de aprendizagem e desenvolvimento de seu ano de estudo, até o percentual mínimo de 80% (oitenta por cento), do nível desejável.
 
-3. elaborar, até o terceiro ano de vigência desse Plano, instrumentos de autoavaliação das escolas de Educação Básica, que orientem as dimensões a serem fortalecidas, destacando- se a elaboração de planejamento estratégico, a melhoria contínua da qualidade educacional, a formação continuada dos profissionais da educação e o aprimoramento da gestão democrática.
+3. elaborar, até o terceiro ano de vigência desse Plano, instrumentos de autoavaliação das escolas de Educação Básica, que orientem as dimensões a serem fortalecidas, destacando-se a elaboração de planejamento estratégico, a melhoria contínua da qualidade educacional, a formação continuada dos profissionais da educação e o aprimoramento da gestão democrática.
 
 4. acompanhar e divulgar bienalmente os resultados pedagógicos dos indicadores do sistema nacional de avaliação da Educação Básica e do IDEB, assegurando estratégias de apoio técnico pedagógico e financeiro para a melhoria dos resultados e da gestão educacional, priorizando as escolas com IDEB abaixo da média, diminuindo a diferepça^entré as escolas. KL^-—
 
@@ -571,7 +571,7 @@ sensu e stricto sensu, assegurando padrão de qualidade acadêmica, sobretudo no
 
 19. ampliar, progressivamente, as vagas em cursos noturnos, principalmente nas áreas que apresentem maior possibilidade de absorção de pessoal qualificado, com o objetivo de ampliar as possibilidades de trabalho para a população mais jovem.
 
-20. estabelecer, a partir da vigência desse Plano, parcerias com as Instituições de Ensino Superior, para a oferta de programas emergenciais de aperfeiçoamento didático- pedagógicos destinados aos professores graduados, especialmente nas Áreas de: Língua Portuguesa, Ciências da Natureza, Matemática e suas Tecnologias.
+20. estabelecer, a partir da vigência desse Plano, parcerias com as Instituições de Ensino Superior, para a oferta de programas emergenciais de aperfeiçoamento didático-pedagógicos destinados aos professores graduados, especialmente nas Áreas de: Língua Portuguesa, Ciências da Natureza, Matemática e suas Tecnologias.
 
 21. estimular o desenvolvimento de políticas intersetoriais de modo a garantir e apoiar as IES, a oferta de vagas nos cursos de Nível Superior que propiciem o exercício da
 
@@ -971,7 +971,7 @@ vida e manejo adequado dos bens da natureza.
 
 24. regulamentar, no Sistema Estadual de Ensino, a profissionalização e o reconhecimento do magistério indígena com a categoria de professor indígena como carreira específica, considerando as particularidades lingüísticas e socioculturais que lhes são próprias.
 
-25. garantir as condições técnicas-pedagógicas demandadas à construção de projetos político- pedagógicos específicos em atenção as particularidades das comunidades.
+25. garantir as condições técnicas-pedagógicas demandadas à construção de projetos político-pedagógicos específicos em atenção as particularidades das comunidades.
 
 26. garantir concurso público específico e diferenciado, para professores indígenas, e trabalhadores indígenas da educação escolar indígena considerando as especificidades
 
@@ -989,7 +989,7 @@ socioculturais dos povos indígenas no provimento de cargos efetivos para as esc
 
 30. fomentar, junto às IES públicas, atividades de ensino, pesquisa e extensão com o objetivo de oferecer curso de especialização, mestrado e doutorado em Educação Escolar Indígena. --
 
-31. garantir a oferta e acesso à Educação Superior aos povos indígenas do Estado, adequando- as de acordo com as necessidades e especificidades por eles demandadas e estabelecendo quotas de reservas para acesso de estudantes indígenas nas IES.
+31. garantir a oferta e acesso à Educação Superior aos povos indígenas do Estado, adequando-as de acordo com as necessidades e especificidades por eles demandadas e estabelecendo quotas de reservas para acesso de estudantes indígenas nas IES.
 
 32. assegurar a homologação de calendário escolar e currículos diferenciados, bem como processos avaliativos próprios em observância as especificidades de cada comunidade indígena.
 
@@ -1161,11 +1161,11 @@ governo E-mail.: gabinete @gabeov.rr.gov.br ^ P°VO. Fone/Fax: (95) 21217930 / 2
 
 38. garantir, em regime de colaboração entre o Estado, a União e os Municípios que todos os técnicos educacionais da educação básica possuam formação mínima de nível médio, para estar apta à formação por intermédio do PROFUNCIONÁRIO, sem prejuízo de outros cursos que venham ser ofertados.
 
-39. garantir bolsa de estudo aos profissionais da educação que cursam pós- graduação em nível de Mestrado e Doutorado fora de seu domicilio.
+39. garantir bolsa de estudo aos profissionais da educação que cursam pós-graduação em nível de Mestrado e Doutorado fora de seu domicilio.
 
 40. garantir no plano de carreira dos profissionais em educação, licença integral para qualificação profissional em nível de Pós-graduação stricto sensu e para os cursos lato sensu readequação de horário de lotação, sem prejuízo da remuneração e do tempo de serviço.
 
-41. firmar convênios com Universidades nacionais e preferencialmente públicas para garantir percentual de vagas destinadas aos professores do quadro efetivo, nas ^urfnas de pós- graduação stricto sensu.
+41. firmar convênios com Universidades nacionais e preferencialmente públicas para garantir percentual de vagas destinadas aos professores do quadro efetivo, nas ^urfnas de pós-graduação stricto sensu.
 
 GOVERNO E-mail.: gabinete @gabgov.rr.gov.br doPOVO Fone/Fax: (95) 21217930 / 21217932 -RORAIMA- riniMn \_oi/noooi\* 7100-17
 
@@ -1263,7 +1263,7 @@ modalidades da Educação Básica.
 
 27. fomentar a produção, publicação e distribuição de acervo didático e paradidático específicos sobre a arte, literatura, cultura, política, sociedade, povos e natureza locais, para as escolas.
 
-28. assegurar recursos para a implantação, implementação e produção de material didático- pedagógico específico, bem como desenvolvimento de conteúdos e metodologias para o desenvolvimento da educação escolar indígena.
+28. assegurar recursos para a implantação, implementação e produção de material didático-pedagógico específico, bem como desenvolvimento de conteúdos e metodologias para o desenvolvimento da educação escolar indígena.
 
 29. assegurar, nos Planos Plurianuais e nas Diretrizes Orçamentárias do Estado, verbas compatíveis com as diretrizes, metas eresponsabilidades do Plano de Formação Inicial e Continuada.
 
@@ -1969,7 +1969,7 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 - BoaVista-RR -Brasil , E-mail.
 
 .r-.^—-\*---#'
 
-o pleno domínio da leitura, da escrita e do cálculo; a compreensão do ambiente natural e social, tendo em vista a formação de atitudes e valores; a formação da consciência crítica pautada numa construção dinâmica e coletiva entre os sujeitos escolares. Compreende-se, desta forma que o currículo escolar deve alicerçar-se também nos novos direcionamentos das conquistas sociais, considerando os temas transversais como elo interdisciplinar dos conteúdos curriculares com ênfase aos conhecimentos históricos, geográficos e culturais da Amazônia Brasileira, além da criação de projetos artísticos nas diferentes linguagens que valorizem o indivíduo como agente de aproximação das diferenças. A elevação da qualidade do ensino fundamental requer ainda, inovação didático- pedagógica nos processos de ensino-aprendizagem, ênfase à alfabetização até os 8 (oito) anos de idade, garantindo acesso precoce aos gêneros discursivos de circulação social e as situações de interação em que as crianças se reconheçam como protagonistas de suas próprias histórias, qualificação dos profissionais para o exercício de suas atividades, implantação de mecanismos de gestão participativa e concretização deprogramas sociais. Aliado a tais aspectos, deve-se assegurar a melhoria da infraestrutura física das escolas, ampliando as condições para utilização das tecnologias educacionais em multimídia, além de uma construção física com adaptações adequadas aos alunos com deficiência e espaços especializados de atividades artístico-culturais, esportivas, recreativas e adequação de equipamentos.
+o pleno domínio da leitura, da escrita e do cálculo; a compreensão do ambiente natural e social, tendo em vista a formação de atitudes e valores; a formação da consciência crítica pautada numa construção dinâmica e coletiva entre os sujeitos escolares. Compreende-se, desta forma que o currículo escolar deve alicerçar-se também nos novos direcionamentos das conquistas sociais, considerando os temas transversais como elo interdisciplinar dos conteúdos curriculares com ênfase aos conhecimentos históricos, geográficos e culturais da Amazônia Brasileira, além da criação de projetos artísticos nas diferentes linguagens que valorizem o indivíduo como agente de aproximação das diferenças. A elevação da qualidade do ensino fundamental requer ainda, inovação didático-pedagógica nos processos de ensino-aprendizagem, ênfase à alfabetização até os 8 (oito) anos de idade, garantindo acesso precoce aos gêneros discursivos de circulação social e as situações de interação em que as crianças se reconheçam como protagonistas de suas próprias histórias, qualificação dos profissionais para o exercício de suas atividades, implantação de mecanismos de gestão participativa e concretização deprogramas sociais. Aliado a tais aspectos, deve-se assegurar a melhoria da infraestrutura física das escolas, ampliando as condições para utilização das tecnologias educacionais em multimídia, além de uma construção física com adaptações adequadas aos alunos com deficiência e espaços especializados de atividades artístico-culturais, esportivas, recreativas e adequação de equipamentos.
 
 2.3. Estratégias contidas no Anexo I
 
@@ -2087,7 +2087,7 @@ Alunos 23933 25771 27015 27821 28328 28641 28832 freqüentando
 
 Fonte: Dados 2010 - Censo Populacional (Sugestão de trajetória MEC)
 
-O alcance da universalização de atendimento para a toda população de 15(quinze) a 17 (dezessete) anos no estado requer um replanejamento do prazo estabelecido no PNE tendo em vista a especificidade local, o que neste PEE a projeção estabelecida de acordo com a realidade amplia- se para até 2020, conforme demonstrado na Tabela 16.
+O alcance da universalização de atendimento para a toda população de 15(quinze) a 17 (dezessete) anos no estado requer um replanejamento do prazo estabelecido no PNE tendo em vista a especificidade local, o que neste PEE a projeção estabelecida de acordo com a realidade amplia-se para até 2020, conforme demonstrado na Tabela 16.
 
 Tabela 16: Projeção de Universalização do atendimento escolar para toda a população de 15 (quinze) a 17(dezessete) anos - PEE.
 
@@ -2595,7 +2595,7 @@ tem dout\_R R 453 458 463 467 472 477 482
 
 Fonte: Dados 2011- Censo do Ensino Superior (Sugestão de trajetórias MEC)
 
-Os desafios da elevação da titulação de mestres e doutores também se vincula a oferta da pós- graduação, sobretudo no próprio estado, ou seja, ampliação das oportunidades para ingresso em programas de mestrado e doutorado. No entanto, as IES em Roraima, pela particularidade de implantação tardia, quantitativo de quadro próprio de docentes com a titulação de doutores para ofertar pós-graduação stricto sensu, são fatores que implicam para oferta deste nível de programa, que ainda requer investir seriamente na IES locais. Em função desta complexa realidade, profissionais da educação básica como também do ensino superior têm recorrido à formação em outros países. No entanto, essa formação requer um trâmite legal e burocrático para revalidação desses títulos.
+Os desafios da elevação da titulação de mestres e doutores também se vincula a oferta da pós-graduação, sobretudo no próprio estado, ou seja, ampliação das oportunidades para ingresso em programas de mestrado e doutorado. No entanto, as IES em Roraima, pela particularidade de implantação tardia, quantitativo de quadro próprio de docentes com a titulação de doutores para ofertar pós-graduação stricto sensu, são fatores que implicam para oferta deste nível de programa, que ainda requer investir seriamente na IES locais. Em função desta complexa realidade, profissionais da educação básica como também do ensino superior têm recorrido à formação em outros países. No entanto, essa formação requer um trâmite legal e burocrático para revalidação desses títulos.
 
 As (Tabelas 32 e 33) apresentam as projeções do número de concluintes em cursos e programas de mestrado e doutorado, comprovando-se a necessidade de um esforço pSlaJ^írativo entre as IES para atingir os percentuais propostos pelas metas.
 
@@ -3399,11 +3399,11 @@ A-—-A
 
 pautada no pluralismo de idéias, de concepções pedagógicas e na coexistência de instituições governamentais e não governamentais de ensino.
 
-As instituições que oferecem educação profissional devem contemplar programas de habilitação, aperfeiçoamento e capacitação continuada para docentes, gestores e corpo técnico- administrativo, visando o desenvolvimento de habilidades para trabalhar com alunos com necessidades educacionais especiais.
+As instituições que oferecem educação profissional devem contemplar programas de habilitação, aperfeiçoamento e capacitação continuada para docentes, gestores e corpo técnico-administrativo, visando o desenvolvimento de habilidades para trabalhar com alunos com necessidades educacionais especiais.
 
 Em relação ao processo de ensino, o mesmo deve ser organizado de forma que o educando seja capaz de produzir conhecimentos e de sistematizar o saber acumulado pela humanidade, contribuindo para o desenvolvimento que atenda ao contexto socioeconômico, cultural e ambiental.
 
-Aos arranjos educacionais da oferta de educação profissional, deve-se contemplar e respeitar as novas diretrizes associadas à reforma do ensino médio, queprevê a educação profissional sob o ponto de vista operacional, seja estruturado nos níveis básicos independente do nível de escolarização do aluno, técnico complementar ao ensino médio e tecnológico superior de graduação ou de pós- graduação.
+Aos arranjos educacionais da oferta de educação profissional, deve-se contemplar e respeitar as novas diretrizes associadas à reforma do ensino médio, queprevê a educação profissional sob o ponto de vista operacional, seja estruturado nos níveis básicos independente do nível de escolarização do aluno, técnico complementar ao ensino médio e tecnológico superior de graduação ou de pós-graduação.
 
 Prevê-se, ainda, a integração desses dois tipos de formação: a formal adquirida em intuições especializadas e a não formal, adquirida por meios diversos, inclusive no trabalho. Estabelece para isso um sistema flexível de reconhecimento de créditos obtidos em qualquer uma das modalidades e certificar competências adquiridas por meios não formais de educação profissional.
 
@@ -3587,7 +3587,7 @@ AEducação a Distância - EAD no Brasil surgiu em 1934, quando Edgard Roquete-P
 
 No período de 1961 a 1965, o Movimento de Educação de Base - MEB Igreja Católica e Governo Federal empreenderam a EAD com a utilização de um sistema rádio educativa, com fins de educação, conscientização, politização, educação sindicalista. Em 1970 foi implantado o Projeto Minerva convênio entre Fundação Padre Landell de Moura e Fundação Padre Anchieta. contexto em que a Fundação Roberto Marinho iniciou o programa de educação supletiva à distância, para Io e 2o graus.
 
-Em 1971 pela LDB n° 5.692/71 aEAD foi legalmente reconhecida como uma modalidade de ensino aprendizagem, aprovada apenas para os cursos supletivos. Com advento da LDB n° 9394/96, art. 80 a EAD passou a ser objeto de várias regulamentações legais, indicando os caminhos para a efetivação de programas de ensino a distância, com mediação didático- pedagógica. utilização de meios tecnológicos de informação e comunicação, possibilitando redimensionar as ações e elevar a oferta.
+Em 1971 pela LDB n° 5.692/71 aEAD foi legalmente reconhecida como uma modalidade de ensino aprendizagem, aprovada apenas para os cursos supletivos. Com advento da LDB n° 9394/96, art. 80 a EAD passou a ser objeto de várias regulamentações legais, indicando os caminhos para a efetivação de programas de ensino a distância, com mediação didático-pedagógica. utilização de meios tecnológicos de informação e comunicação, possibilitando redimensionar as ações e elevar a oferta.
 
 Em 1992. por intermédio da Lei n° 403/92 foi criada a Universida^ Brasil-UAB ampliando os campos da Educação a Distância: Ampliação do conhecimento cultural: organização de cursos específicos de acesso a todos; Educação continuada: reciclagem profissional às diversas categorias de
 

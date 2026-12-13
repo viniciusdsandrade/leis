@@ -17,17 +17,17 @@ GOV ÊRNO DA PARAIBA
 
 LEI N.º 5.578 , de 19 de maio de 1992
 
-Reco nhece de Utili dade Públ ica a Asso - ciaçã o do Pess oal da Caix a Econ ômic a Fede ral da Paraí ba-A PCEF /PB., e dá ou- tras prov idên cias.
+Reco nhece de Utili dade Públ ica a Asso - ciaçã o do Pess oal da Caix a Econ ômic a Fede ral da Paraí ba-A PCEF /PB., e dá outras prov idên cias.
 
 O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica recon hecid a de utili dade públ ica a A~ socia ção do Pess oal da Caix a Econ ômic a Fede ral da Para íba - APCE F/ PB., com sede e foro no muni cípio de João Pess oa, neste Estad o.
 
-Art. 2Q - Esta Lei entra em vigo r na data de sua pu- blica ção.
+Art. 2Q - Esta Lei entra em vigo r na data de sua publica ção.
 
 Art. 3Q - Revo gam- se as disp osiçõ es em cont rário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 19 de maio de 1992 ; 104Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 1992 ; 104Q da Procl amaç ão da Repú blica .
 
 ~CÚNH~ª '1 GOVERNADOR
 

@@ -51,7 +51,7 @@ VII - Floresta ~ plantadas: são aquelas constituídas por espécies nativas ou 
 
 VlII - Caatinga: bioma dominado por tipos de vegetação com características xerMila, caducifólia e espinhosa. São formações vegetai s secas, que compõem uma paisagem cálida com estratos, compostos por gramíneas , él rbustos e árvores de porte bai xo ou médio 3 (três) a 7 (sete) metros clt: altura, podendo ocorrer espécies dl: maior porte, entremeadas de outras espécies como as leguminosas , as cactáceas e as bromel iáceas.
 
-IX - Reposição florestal é a compensação do vo lum e de matéria-prima extraído de vegetação natural pelo volume de matéria- prima resultante de plantio florestal para geração de estoque ou recuperação de cobertura florestal.
+IX - Reposição florestal é a compensação do vo lum e de matéria-prima extraído de vegetação natural pelo volume de matéria-prima resultante de plantio florestal para geração de estoque ou recuperação de cobertura florestal.
 
 X - Uso alternativo do solo: substituição de florestas e formações sucessoras por outras cobertu ra~ do solo, tais como projetos de assentamento para rcfomm agrá ria, agropecuários, loteamentos , industriai s, de geração e transmissão de energia, de mineração e de transporte.
 

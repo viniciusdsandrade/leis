@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR NO 14 DE 19 de JUNHO DE 1978 DESTA D -: 061 07 /1:78 Iluende PROJETO DE LEI COMPLEMENTAR Nº01/78 Acrescenta o § 3º ao art. 101 da Lei Complementar nº 2, de 17 de fevereiro de 1971 e da tras providências.
 
-**Art. 1º** - Ao art. 101 da Lei Complementar nº 2, de 17 de fe- vereiro de 1971, fica acrescido do § 3º.
+**Art. 1º** - Ao art. 101 da Lei Complementar nº 2, de 17 de fevereiro de 1971, fica acrescido do § 3º.
 
 **§ 3º** - A instalação do Distrito se fará em sua sede, 30(trin ta) dias após a sua criação, perante o Juiz de Direito da Comarca da qual >> faça parte.
 
-**Art. 2º** - A presente Lei entrará em vigor na data de sua pu- blicação, ficando revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba em João Pessoa 18 de maio de 1978. Antonio Nominando Diniz PRESIDENTE SANCIONO: 1º SECRETÁRIO EM /9/0€/ 1978 GOVERNADOR Laercio Pires de Souza 2º SECRETÁRIO
+**Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba em João Pessoa 18 de maio de 1978. Antonio Nominando Diniz PRESIDENTE SANCIONO: 1º SECRETÁRIO EM /9/0€/ 1978 GOVERNADOR Laercio Pires de Souza 2º SECRETÁRIO

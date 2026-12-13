@@ -25,12 +25,12 @@ Dispõe sobre a Lei Orgânica do Tribunal de Contas do Es tado de Rondônia e da
 
 I - julgar as contas dos administradores e demais responsáveis por dinheiros, bens e valores públicos das unidades dos Poderes do Estado, dos Municípios e das entida des da administração indireta, incluídas as fundações, fundos e sociedades instituídas e mantidas pelos Poderes Públicos,Estadual e Municipal, e as contas daqueles que derem causa a perda, ex travio, ou outra irregularidade de que resulte dano ao erário;
 
-II - exercer a fiscalização contábil, fi nanceira, orçamentária, operacional e patrimonial das unidades dos Poderes do Estado, dos Municípios e das demais entidades re feridas no inciso anterior.
+II - exercer a fiscalização contábil, financeira, orçamentária, operacional e patrimonial das unidades dos Poderes do Estado, dos Municípios e das demais entidades re feridas no inciso anterior.
 
 **Art. 25** - No julgamento de contas e na fiscali zação que lhe compete, o Tribunal decidirá sobre a legalidade, a legitimidade e a economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções e a renuncia de receitas.
 
 **Art. 35** - Compete, ainda, ao Tribunal de Contas do Estado:
 
-I - apreciar as contas prestadas anualmente pelo Governador) db Espado e pelos Prefeitos Municipais, nos ter- mos do art. 37 desta Lei Complementar;
+I - apreciar as contas prestadas anualmente pelo Governador) db Espado e pelos Prefeitos Municipais, nos termos do art. 37 desta Lei Complementar;
 
 II - acompanhar a arrecadação da receita a cargo do Estado d bs Municipios e das entidades referidas no art. I2, inciso I, desta Lei, mediante inspeções e auditorias, ou i ^

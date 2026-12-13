@@ -20,7 +20,7 @@ CARTA-CIRCULAR N° 618 Às Instituições Financeiras do Sistema Nacional de Cr�
 
 Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MCR N° 061 CRÉDITO RURAL Programa de Desenvolvimento de Áreas Integradas do Nordeste (POLONORDESTE) — 26 Documento alterado Documento n° 1 ÁREA DE ATUAÇÃO DO CRÉDITO RURAL RELAÇÃO DOS MUNICÍPIOS Alterações ESTADO DO CEARÁ
 
-g) PDRI DO LITORAL Acaraú, Apuiarés, Bela Cruz, Irauçuba. Itapagé, Itapipoca, Marco, Paracuru, Pen- tecoste, São Gonçalo, São Luiz do Curu, Trairi e Uruburetama. ESTADO DE PERNAMBUCO
+g) PDRI DO LITORAL Acaraú, Apuiarés, Bela Cruz, Irauçuba. Itapagé, Itapipoca, Marco, Paracuru, Pentecoste, São Gonçalo, São Luiz do Curu, Trairi e Uruburetama. ESTADO DE PERNAMBUCO
 
 f) PDRI DO VALE DO MOXOTÓ Águas Belas, Arcoverde, Betânia, Buíque, Custódia, Ibimirim, Inajá, Itaíba, Pedra, Sertânea, Tacaratu, Tupanatinga, Venturosa. ESTADO DA BAHIA
 

@@ -33,7 +33,7 @@ III - com sessenta anos de idade ou mais;
 
 IV - imunodeficientes ou com doenças preexistentes crônicas ou graves;
 
-V - responsáveis pelo cuidado de uma ou mais pessoas com suspeita ou conﬁrmação de diagnóstico de infecção por COVID-19, desde que haja coabitação;
+V - responsáveis pelo cuidado de uma ou mais pessoas com suspeita ou confirmação de diagnóstico de infecção por COVID-19, desde que haja coabitação;
 
 VI - gestantes ou lactantes; e
 
@@ -71,7 +71,7 @@ Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Matrícu
 
 ## ANEXO II — AUTODECLARAÇÃO DE CUIDADO E COABITAÇÃO
 
-Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Matrícula SIAPE nº\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ declaro para fins específicos de atendimento ao disposto na Instrução Normativa nº 19, de 12 de março de 2020, que em razão de ter sob meu cuidado uma ou mais pessoas com suspeita ou conﬁrmação de diagnóstico de infecção por COVID-19, bem como coabitar na mesma residência que esta pessoa, devo ser submetido a isolamento por meio trabalho remoto com data de início \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, enquanto perdurar o estado de emergência de saúde pública de importância internacional decorrente do coronavírus. Declaro, mais, que estou ciente de que a prestação de informação falsa me sujeitará às sanções penais e administrativas previstas em Lei.
+Eu, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, Matrícula SIAPE nº\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ declaro para fins específicos de atendimento ao disposto na Instrução Normativa nº 19, de 12 de março de 2020, que em razão de ter sob meu cuidado uma ou mais pessoas com suspeita ou confirmação de diagnóstico de infecção por COVID-19, bem como coabitar na mesma residência que esta pessoa, devo ser submetido a isolamento por meio trabalho remoto com data de início \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, enquanto perdurar o estado de emergência de saúde pública de importância internacional decorrente do coronavírus. Declaro, mais, que estou ciente de que a prestação de informação falsa me sujeitará às sanções penais e administrativas previstas em Lei.
 
 ## ANEXO III — AUTODECLARAÇÃO DE COABITAÇÃO COM FAMILIAR EM GRUPO DE RISCO
 

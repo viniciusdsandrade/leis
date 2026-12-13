@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 DO-e-ALE/RO ANO XII - N° 15 27/01/2023 DEPARTAMENTO LEGISLATIVO
 
-DECRETO LEGISLATIVO N° 2.114, DE 27 DE JANEIRO DE 2023. Concede a Medalha do Mérito Cultural Profes- sor Amizael Gomes da Silva à Senhora Izabel Mendes de Souza.
+DECRETO LEGISLATIVO N° 2.114, DE 27 DE JANEIRO DE 2023. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva à Senhora Izabel Mendes de Souza.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
 
@@ -35,7 +35,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-DECRETO LEGISLATIVO N° 2.115, DE 27 DE JANEIRO DE 2023. Concede a Medalha do Mérito Cultural Profes- sor Amizael Gomes da Silva à Senhora Urbana Aparecida Lima dos Santos.
+DECRETO LEGISLATIVO N° 2.115, DE 27 DE JANEIRO DE 2023. Concede a Medalha do Mérito Cultural Professor Amizael Gomes da Silva à Senhora Urbana Aparecida Lima dos Santos.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
 
@@ -47,7 +47,7 @@ DECRETO LEGISLATIVO N° 2.116, DE 27 DE JANEIRO DE 2023.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do Decreto Legislativo n° 733, de 24 de outubro de 2017, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor WASHIN- GTON KUIPERS DE MORAES, pela relevante contribuição para a cultura do Estado de Rondônia.
+**Art. 1°** Fica concedida a Medalha do Mérito Cultural Professor Amizael Gomes da Silva ao Senhor WASHINGTON KUIPERS DE MORAES, pela relevante contribuição para a cultura do Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

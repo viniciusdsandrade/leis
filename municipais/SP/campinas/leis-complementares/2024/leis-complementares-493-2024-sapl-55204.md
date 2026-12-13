@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/55204"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55204/lei_complementar_no_493_-_16-07-2024.pdf"
 sha256_fonte: "ba53341776d91aac68abb3515d9b5a50608142676552f5a2ee4c532a7924795b"
-sha256_texto: "ba6219db9add8bd019e01803be3619b42479e69fcdc5862e5bffcfbcf4833fc5"
+sha256_texto: "943a97f3597a15640d4ffd744ac156006e5d2e2b5ddf15e0d6dd2d975737af37"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 493, DE 17 DE JULHO DE 2024
 
-Disciplina, no município de Campinas, a instalação e o licenciamento de infraestrutura de suporte para equipamentos de telecomunicações e afins autorizados, homologados ou fiscalizados pela Agência Nacional de Tele- comunicações - Anatel, inclusive equipamentos de radiofusão.
+Disciplina, no município de Campinas, a instalação e o licenciamento de infraestrutura de suporte para equipamentos de telecomunicações e afins autorizados, homologados ou fiscalizados pela Agência Nacional de Telecomunicações - Anatel, inclusive equipamentos de radiofusão.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

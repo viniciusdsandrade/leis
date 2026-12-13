@@ -21,11 +21,11 @@ Cria o selo estadual de qualidade denominado Selo Made in Roraima para as pessoa
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica criado o selo de qualidade denominado Selo Made in Roraima com a ﬁnalidade de identiﬁcar, reconhecer e certiﬁcar pessoas físicas, pessoas jurídicas, produtos e serviços que adotem boas práticas sustentáveis no estado de Roraima.
+**Art. 1º** Fica criado o selo de qualidade denominado Selo Made in Roraima com a finalidade de identificar, reconhecer e certificar pessoas físicas, pessoas jurídicas, produtos e serviços que adotem boas práticas sustentáveis no estado de Roraima.
 
-**Art. 2º** A certiﬁcação estadual Selo Made in Roraima possui como objetivo:
+**Art. 2º** A certificação estadual Selo Made in Roraima possui como objetivo:
 
-I - auxiliar na identiﬁcação e valorização, pelo poder público estadual, do desenvolvimento de práticas sustentáveis;
+I - auxiliar na identificação e valorização, pelo poder público estadual, do desenvolvimento de práticas sustentáveis;
 
 II - incentivar a adoção de práticas sustentáveis, promovendo a responsabilidade socioambiental como um valor do empreendedorismo roraimense;
 
@@ -41,23 +41,23 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 11445158 SEI 13101.0000073/2024.36 / 
 
 **§ 1º** A adesão ao Selo Made in Roraima é facultativa ao interessado, sem quaisquer obrigatoriedades.
 
-**§ 2º** O interessado que deixar de cumprir os requisitos legais que concederam o certiﬁcado poderá, por meio do devido processo legal, perder o seu certiﬁcado, bem como ﬁcar proibido de obter novo certiﬁcado pelo período de 2 (dois) anos.
+**§ 2º** O interessado que deixar de cumprir os requisitos legais que concederam o certificado poderá, por meio do devido processo legal, perder o seu certificado, bem como ficar proibido de obter novo certificado pelo período de 2 (dois) anos.
 
-**Art. 4º** Para obtenção da certiﬁcação ambiental estadual Selo Made in Roraima, o interessado deverá comprovar as boas práticas, que serão estabelecidas na regulamentação desta Lei, pelo Poder Executivo Estadual.
+**Art. 4º** Para obtenção da certificação ambiental estadual Selo Made in Roraima, o interessado deverá comprovar as boas práticas, que serão estabelecidas na regulamentação desta Lei, pelo Poder Executivo Estadual.
 
-**§ 1º** O Poder Executivo estadual deve deﬁnir objetivamente as formas de comprovação do cumprimento de cada uma das mencionadas práticas sustentáveis.
+**§ 1º** O Poder Executivo estadual deve definir objetivamente as formas de comprovação do cumprimento de cada uma das mencionadas práticas sustentáveis.
 
-**§ 2º** Fica facultado ao Poder Executivo estadual criar diferentes níveis de certiﬁcação de acordo com a quantidade e qualidade das práticas sustentáveis adotadas pelos interessados.
+**§ 2º** Fica facultado ao Poder Executivo estadual criar diferentes níveis de certificação de acordo com a quantidade e qualidade das práticas sustentáveis adotadas pelos interessados.
 
-**§ 3º** Independentemente do cumprimento das referidas práticas, não serão certiﬁcados os interessados que, nos últimos 5 (cinco) anos, tenham sofrido qualquer condenação administrativa, civil ou penal pela prática de atos de prejuízos e de reparação ao erário.
+**§ 3º** Independentemente do cumprimento das referidas práticas, não serão certificados os interessados que, nos últimos 5 (cinco) anos, tenham sofrido qualquer condenação administrativa, civil ou penal pela prática de atos de prejuízos e de reparação ao erário.
 
 **§ 4º** O interessado deverá elaborar relatório anual, atestando a manutenção dos requisitos legais que concederam o certificado.
 
 **Art. 5º** O poder público poderá elaborar logo ou imagem representativa da certificação, especialmente para fins de divulgação e publicidade.
 
-**Parágrafo único.** O interessado terá direito de utilizar o certiﬁcado no que for autorizado em seus produtos, embalagens, serviços, bem como peças de comunicação, publicidade e propaganda, com o objetivo de informar seus clientes ou colaboradores.
+**Parágrafo único.** O interessado terá direito de utilizar o certificado no que for autorizado em seus produtos, embalagens, serviços, bem como peças de comunicação, publicidade e propaganda, com o objetivo de informar seus clientes ou colaboradores.
 
-**Art. 6º** Para a aplicabilidade e execução desta Lei, ﬁca o Estado autorizado a celebrar os convênios que se ﬁzerem necessários, em especial com instituições ou órgãos públicos.
+**Art. 6º** Para a aplicabilidade e execução desta Lei, fica o Estado autorizado a celebrar os convênios que se fizerem necessários, em especial com instituições ou órgãos públicos.
 
 **Art. 7º** VETADO.
 

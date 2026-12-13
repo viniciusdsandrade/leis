@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/21025"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1968/21025/21025_texto_integral.pdf"
 sha256_fonte: "4c29da3d91832496215822321acb8d8d44fd9d8610972b0dfbd8117dd8e777b2"
-sha256_texto: "e92e3cc30342ce6fd3acaf9fba4b94a1549933522b2917622d63358520672fff"
+sha256_texto: "db4bc57735f94ecad02a618abfec45155cf1f63b56525fea6d1906f1e5cc14e4"
 baixado_em: "2026-10-30"
 ---
 
@@ -545,7 +545,7 @@ CAPÍTULO III DOS SUBSIDIOS DOS VEREADORES E DO PREFEITO MUNICIPAL Artigo 110. -
 
 **§ 3º.** - Os subsídios terão como limite máximo os que forem estatuídos por lei federal.
 
-**Artigo 114.** - Considerar-se-á presente à sessão o vereador que assinar o livro de presença, responder as chamadas e participar dos trabalhos parlamentares, ressalvado o direito de obstrução. Artigo 115. - Caberá à Comissão de Finanças apresentar ao plenário até quatro meses antes das eleições municipais, o projeto estabelecendo os subsídios do Prefeito, Vereadores e Sub- prefeitos. Artigo 116. - As emendas apresentadas a esse projeto serão enviadas a mesma Comissão, que terá prazo improrrogável de cinco dias, para a elaboração do respectivo parecer. Artigo 117. - Se a Comissão houver apresentado, até à data fixada, o projeto de subsídios, a Mesa, dentro de cinco dias, o oferecerá. Artigo 118. - Ficará prorrogada para a legislatura seguinte a remuneração que não for alterada antes do término da anterior. Artigo 119. - Excetuado o pleito para a escolha da Mesa no início de cada legislatura, que será efetuado no dia 1º. de fevereiro, nos anos subsequentes as eleições se realizarão na última sessão ordinária anterior a 31 de janeiro, dando-se a posse logo após a proclamação dos resultados.
+**Artigo 114.** - Considerar-se-á presente à sessão o vereador que assinar o livro de presença, responder as chamadas e participar dos trabalhos parlamentares, ressalvado o direito de obstrução. Artigo 115. - Caberá à Comissão de Finanças apresentar ao plenário até quatro meses antes das eleições municipais, o projeto estabelecendo os subsídios do Prefeito, Vereadores e Sub-prefeitos. Artigo 116. - As emendas apresentadas a esse projeto serão enviadas a mesma Comissão, que terá prazo improrrogável de cinco dias, para a elaboração do respectivo parecer. Artigo 117. - Se a Comissão houver apresentado, até à data fixada, o projeto de subsídios, a Mesa, dentro de cinco dias, o oferecerá. Artigo 118. - Ficará prorrogada para a legislatura seguinte a remuneração que não for alterada antes do término da anterior. Artigo 119. - Excetuado o pleito para a escolha da Mesa no início de cada legislatura, que será efetuado no dia 1º. de fevereiro, nos anos subsequentes as eleições se realizarão na última sessão ordinária anterior a 31 de janeiro, dando-se a posse logo após a proclamação dos resultados.
 
 #### CAPÍTULO IV DA PERDA E DA CASSAÇAO DO MANDATO Artigo 120. - A Câmara poderá cassar o mandato do Vereador quando:
 
@@ -609,7 +609,7 @@ CAPÍTULO II DAS SESSÕES PÚBLICAS Artigo 127. - As sessões ordinárias da Câ
 
 **§ 1º.** - Se, esgotado o prazo de suspensão, ainda não houver número, passar-se-á à discussão do item seguinte.
 
-**§ 2º.** - Persistindo a falta de "quorum", a matéria será adiada para a sessão imediata e a Mesa procederá a chamada nominal, fazendo constar da ata os nomes dos Vereadores presentes. Artigo 133. - Qualquer vereador poderá requerer prorrogação do prazo de duração de uma sessão, sendo o seu requerimento submetido à votação imediata, não se admitindo discussão. § único - Os pedidos de prorrogação deverão especificar o seu prazo que não poderá ser inferior a 15 minutos, devendo os requerimentos ser apresentados à Mesa até o momento de ser anunciada a Ordem do Dia da sessão seguinte. Artigo 134. - Sempre que a Mesa da Câmara convocar sessão extraordinária, fará a comunicação aos Vereadores por aviso com antecedência de 24 horas, pelo menos, publicando o competente edital na Imprensa Oficial, se houver. Artigo 135. - Se ocorrerem circunstâncias que não permitam a comunicação prevista neste artigo, a Mesa tomará para suprir, as providencias que julgar necessária. Artigo 136. - Nas sessões extraordinárias, que terão a duração de 4:00 horas, não será admitida a discussão de matéria estranha ao fim para que foi convocada, e o tempo do expe- diente será somente destinado à leitura de papéis, desde que pertinentes ao objeto da convocação. Artigo 137. - Nas sessões solenes, será observada a ordem dos trabalhos estabelecida pelo Presidente. Artigo 138. - A sessão poderá ser suspensa somente nos seguintes casos:
+**§ 2º.** - Persistindo a falta de "quorum", a matéria será adiada para a sessão imediata e a Mesa procederá a chamada nominal, fazendo constar da ata os nomes dos Vereadores presentes. Artigo 133. - Qualquer vereador poderá requerer prorrogação do prazo de duração de uma sessão, sendo o seu requerimento submetido à votação imediata, não se admitindo discussão. § único - Os pedidos de prorrogação deverão especificar o seu prazo que não poderá ser inferior a 15 minutos, devendo os requerimentos ser apresentados à Mesa até o momento de ser anunciada a Ordem do Dia da sessão seguinte. Artigo 134. - Sempre que a Mesa da Câmara convocar sessão extraordinária, fará a comunicação aos Vereadores por aviso com antecedência de 24 horas, pelo menos, publicando o competente edital na Imprensa Oficial, se houver. Artigo 135. - Se ocorrerem circunstâncias que não permitam a comunicação prevista neste artigo, a Mesa tomará para suprir, as providencias que julgar necessária. Artigo 136. - Nas sessões extraordinárias, que terão a duração de 4:00 horas, não será admitida a discussão de matéria estranha ao fim para que foi convocada, e o tempo do expediente será somente destinado à leitura de papéis, desde que pertinentes ao objeto da convocação. Artigo 137. - Nas sessões solenes, será observada a ordem dos trabalhos estabelecida pelo Presidente. Artigo 138. - A sessão poderá ser suspensa somente nos seguintes casos:
 
 I - Por iniciativa da Presidência, quando houver tumulto grave ou for impossível a continuação dos trabalhos;
 
@@ -675,7 +675,7 @@ CAPÍTULO V DO EXPEDIENTE Artigo 150. - O Expediente terá duração de hora e m
 
 CAPÍTULO VI DA ORDEM DO DIA E DA PAUTA Artigo 151. - Finda a primeira parte da sessão, por se ter esgotado o tempo regulamentar ou por falta de orador, tratar-se-á da matéria destinada à ordem do dia, depois de decorrido o intervalo de 15 minutos. § único - O 1º. Secretário lerá a matéria que se houver de votar ou discutir, no caso de não se achar impressa. Artigo 152. - Presente a maioria absoluta dos Vereadores, dar-se-á início à discussão e votações.
 
-**§ 1º.** - Não se verificando essa presença até 15 minutos após a hora do início, a sessão será encerrada, quando se fará nova verificação de "quorum"; esse prazo de retardamento será de- duzido do tempo destinado à "Ordem do Dia" e persistindo a falta de "quorum" será encerrada a sessão.
+**§ 1º.** - Não se verificando essa presença até 15 minutos após a hora do início, a sessão será encerrada, quando se fará nova verificação de "quorum"; esse prazo de retardamento será deduzido do tempo destinado à "Ordem do Dia" e persistindo a falta de "quorum" será encerrada a sessão.
 
 **§ 2º.** - Caso haja matéria de urgência para ser votada, terá ela preferência sobre as demais. Artigo 153. - A organização da matéria da Ordem do Dia deverá obedecer à seguinte disposição:
 
@@ -1129,7 +1129,7 @@ V - não se referir a projeto de lei do Executivo, com prazo prefixado para vota
 
 **§ 1º.** - Poderá ser requerido o encerramento da discussão, desde que sobre a proposição tenham falado o autor, o relator, o autor de voto em separado ou vencido, e, pelo menos, orador, de cada bancada, salvo desistência ou ausência.
 
-**§ 2º.** - O requerimento não sujeito a discussão, deverá subscrito por um terço, no mínimo, dos membros da Câmara a e aprovação pela maioria absoluta, e só poderá ser notado quando o orador que estiver discutindo a proposição, tenha terminado a sua oração. Artigo 230. - Nos casos de encerramento, quando se tratar de discussão por apartes, aplicam- se as mesmas regras artigo anterior. Artigo 231. - A discussão não será encerrada quando houver pedido de adiamento ou vista.
+**§ 2º.** - O requerimento não sujeito a discussão, deverá subscrito por um terço, no mínimo, dos membros da Câmara a e aprovação pela maioria absoluta, e só poderá ser notado quando o orador que estiver discutindo a proposição, tenha terminado a sua oração. Artigo 230. - Nos casos de encerramento, quando se tratar de discussão por apartes, aplicam-se as mesmas regras artigo anterior. Artigo 231. - A discussão não será encerrada quando houver pedido de adiamento ou vista.
 
 #### CAPÍTULO II DAS VOTAÇÕES
 

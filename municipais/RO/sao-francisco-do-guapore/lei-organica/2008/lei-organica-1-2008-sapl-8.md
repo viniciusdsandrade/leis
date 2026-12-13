@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.saofranciscodoguapore.ro.leg.br/norma/8"
 fonte_texto: "https://sapl.saofranciscodoguapore.ro.leg.br/media/sapl/public/normajuridica/2008/8/lei_organica_do_municipal_de_sao_francisco_do_guapore_-_lom.pdf"
 sha256_fonte: "e3bb3d7d7ad03c9f7ab6e499112e9e4b64fd1438f2e436a66070715a9c27ea28"
-sha256_texto: "10f20ad66b9061cddf897ae6aec92219859ac93701f53ad3b58ee2dc9a744bf8"
+sha256_texto: "c7301064af4dbdc90c5722c3e009093dd3f2678823591aaac328eda477ac9c3f"
 baixado_em: "2026-10-16"
 ---
 
@@ -561,7 +561,7 @@ livro de presença até o início da Ordem do dia, participar dos trabalhos do P
 
 **§2º** - Inexistindo número legal, o Vereador mais idoso dentre os presentes permanecerá na presidência e convocará Sessões diárias até que seja eleita a Mesa Diretora;
 
-**§3º** - A eleição da Mesa Diretora da Câmara Municipal para o segundo biênio far-se-á a qualquer época da legislatura, através de Edital publicado pela Mesa Diretora com prazo de no mínimo 15 (quinze) dias para apresentação de chapas, e sua posse dar- se-á no primeiro dia do biênio para qual foi eleita.
+**§3º** - A eleição da Mesa Diretora da Câmara Municipal para o segundo biênio far-se-á a qualquer época da legislatura, através de Edital publicado pela Mesa Diretora com prazo de no mínimo 15 (quinze) dias para apresentação de chapas, e sua posse dar-se-á no primeiro dia do biênio para qual foi eleita.
 
 **§4º** - No ato da posse e ao término do mandato os Vereadores deverão fazer declaração de seus bens, as quais ficarão arquivadas na Câmara Municipal, constando das respectivas atas de seu resumo;
 
@@ -681,7 +681,7 @@ I – requerer a convocação de Secretário ou Diretor Municipal e ocupantes de
 
 II – determinar as diligências que reputarem necessárias;
 
-III – tomar depoimento de qualquer autoridade, notificar testemunhas e inquiri- las sob compromisso;
+III – tomar depoimento de qualquer autoridade, notificar testemunhas e inquiri-las sob compromisso;
 
 **§4º** - O não atendimento às determinações contidas nos parágrafos anteriores, no prazo estipulado, faculta ao Presidente da Comissão solicitar, na conformidade da Legislação Federal a Intervenção do Poder Judiciário para fazer cumprir a Legislação.
 
@@ -849,7 +849,7 @@ IV – Regime Jurídico dos Servidores Municipais.
 
 **§1º** - O parecer prévio, emitido pelo Tribunal de Contas do Estado, só deixará de prevalecer por decisões de 2/3 (dois terços) dos membros da Câmara Municipal.
 
-**§2º** - As contas do município ficarão durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuição, para exame e apreciação, o qual poderá questionar- lhes a legitimidade, nos termos da lei.
+**§2º** - As contas do município ficarão durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuição, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
 
 **§3º** - Qualquer cidadão, partido político, associação ou sindicato é parte legítima para, na forma da Lei denunciar irregularidades ou ilegalidades perante a Câmara Municipal.
 
@@ -1587,7 +1587,7 @@ b) permuta, permitida exclusivamente entre órgãos ou entidades da Administraç
 
 **§1º** - A concessão administrativa de bens públicos do uso especial e dominiais dependerá de lei e concorrência, e far-se-á mediante contrato, sob pena de nulidade do ato.
 
-**§2º** - A concorrência poderá ser dispensada mediante lei, quando o uso destinar- se a concessionária de serviço público, as entidades assistenciais, ou quando houver interesse público relevante, devidamente justificado.
+**§2º** - A concorrência poderá ser dispensada mediante lei, quando o uso destinar-se a concessionária de serviço público, as entidades assistenciais, ou quando houver interesse público relevante, devidamente justificado.
 
 **Art. 146º** - São inalienáveis os bens públicos municipais edificados ou não, utilizados pela população em atividades de lazer, esporte e cultura, os quais somente poderão ser destinados a outros fins se o interesse o justificar e mediante autorização do Poder Legislativo Municipal.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saovicente.sp.leg.br/norma/8741"
 fonte_texto: "https://sapl.saovicente.sp.leg.br/media/sapl/public/normajuridica/1999/8741/emenda_lom_no_40.pdf"
 sha256_fonte: "6342d9da84ec8001b9aa8c386209f3215c83da1adf09e4e38180694b659857aa"
-sha256_texto: "503691953847d3ecef25a77b63a731d908bd838ccd3c1a35a8ef6384866fe1c3"
+sha256_texto: "219588260631f9eb8ef0a9f7a37c248b5bbe5f1a142e85a2b54040bdd5c117b3"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-15"
 
 Camara Munisipal de Sio Vicento
 
-A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUI- ÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
+A MESA DA CÂMARA MUNICIPAL, NO USO DE SUAS ATRIBUIÇÕES LEGAIS E DE CONFORMIDADE COM O PARÁGRAFO 2.° DO ARTIGO 49 DA LEI ORGÂNICA DO MUNICÍPIO PROMULGA A
 
 EMENDA N.° 40 À LEI ORGÂNICA Altera a redação dos §§ 2.° e 3.° do art. 47 e dos arts. 165 e 166 da Lei Orgânica do Município. Autor: Vereador Altair Di Marco
 
@@ -65,7 +65,7 @@ XV - alienação de bens imóveis;
 
 XVI - aquisição de bens imóveis com encargos;
 
-XVII - alteração da denominação de próprios, vias e logra- douros públicos;
+XVII - alteração da denominação de próprios, vias e logradouros públicos;
 
 XVIII - autorização para efetuar empréstimos em instituição particular;
 

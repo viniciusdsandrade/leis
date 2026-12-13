@@ -21,6 +21,6 @@ LEI N.º 3.638 , de 10 de de 1970 dezembro Reconhece de utilidade publica, a Fun
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública, a Fun dação Artístico Cultural Manuel Bandeira, da cidade de Campina Gran- de•
+**Art. 12** - Fica reconhecida de utilidade pública, a Fun dação Artístico Cultural Manuel Bandeira, da cidade de Campina Grande•
 
 **Art. 20** - Esta lei entrará em vigor, na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 10 de dezembro de 1970; 828 da Proclamação da Republica.

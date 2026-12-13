@@ -57,11 +57,11 @@ TRANSFERÊNCIAS DE RECURSOS DO FUNDO DE MANUTENÇÃO E
 
 17580111 EDUCAÇÃO BÁSICA E DE A 0118 68.374.891,15 VALORIZAÇÃO DOS PROFISSIONAIS DA EDUCAÇÃO FUNDEB PRINCIPAL TOTAL R$ 68.374.891,15
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 17/12/2020, às 15:26, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015293300 e o código CRC 4E3A0487.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015293300 e o código CRC 4E3A0487.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.493311/2020-65 SEI nº 0015293300
 

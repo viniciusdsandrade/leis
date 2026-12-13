@@ -418,7 +418,7 @@ KAREN DE AQUINO NOFFS
 | 14.365.637/0001-96 | Nihon Kohden Brasil Importação, Exportação e Comércio de Equipamentos Médicos LTDA | 25351086980201816 | CLEANAC 810 | 80914690035 |
 | --- | --- | --- | --- | --- |
 | 14.365.637/0001-96 | Nihon Kohden Brasil Importação, Exportação e Comércio de Equipamentos Médicos LTDA | 25351352401201821 | SOLUÇÃO DE LIMPEZA CLEANAC 710 | 80914690037 |
-| 14.365.637/0001-96 | Nihon Kohden Brasil Importação, Exportação e Comércio de Equipamentos Médicos LTDA | 25351767318201442 | Cleanac3 MEK-620 | 80914690019 |
+| 14.365.637/0001-96 | Nihon Kohden Brasil Importação, Exportação e Comércio de Equipamentos Médicos LTDA | 25351767318201442 | Cleanac•3 MEK-620 | 80914690019 |
 | 14.365.637/0001-96 | Nihon Kohden Brasil Importação, Exportação e Comércio de Equipamentos Médicos LTDA | 25351767320201441 | Cleanac MEK-520 | 80914690020 |
 | 18.271.934/0001-23 | NOVA BIOMEDICAL DIAGNÓSTICOS MÉDICOS E BIOTECNOLOGIA LTDA | 25351072116201703 | SOLUÇÃO NOVA SO2 | 81175310038 |
 | 18.271.934/0001-23 | NOVA BIOMEDICAL DIAGNÓSTICOS MÉDICOS E BIOTECNOLOGIA LTDA | 25351072336201702 | SOLUÇÃO CONDICIONANTE NOVA PARA SÓDIO/pH | 81175310041 |

@@ -43,7 +43,7 @@ d) 1 % para o Conselho Estadual do Desenvolvimento.
 
 **Art. 4º** - As Taxas Rodoviárias e de Serviços de Trânsito, a que se refere o art. 2º da Lei n° 2.470, de 14 de outubro de 1961, passam a ser cobradas na conformidade das tabelas anexas.
 
-**Art. 5º** - Ficam isentas do pagamento das Taxas Rodoviári- as, de Serviços de Trânsito, Registro de Veículos e de Expediente as viaturas comprovadamente pertencente às entidades seguintes:
+**Art. 5º** - Ficam isentas do pagamento das Taxas Rodoviárias, de Serviços de Trânsito, Registro de Veículos e de Expediente as viaturas comprovadamente pertencente às entidades seguintes:
 
 a) Casas de Saúde;
 
@@ -111,7 +111,7 @@ TAXA DE FISCALIZAÇÃO E SERVIÇOS DIVERSOS (Cobrança em sêlo policial) 1 - SE
 
 - 4 - 14 - Licença anual para fabrico de material e fogos de arti - fício .... Cr$ 2.000,00 15 - Licença anual para o comércio de fogos de artifício 2.000,00 16 - Licença para queima de fogos em festejos públicos
 
-17 - Licença para depósito e emprêgo de explosivos para pe- dreira .
+17 - Licença para depósito e emprêgo de explosivos para pedreira .
 
 18 - Licença para uso de armas de caça 200,00 19 - Licença para compras de armas, munições ou explosi -
 
@@ -149,7 +149,7 @@ d) além de 100.000 Kg ..
 
 25 - MULTAS PELAS SEGUINTES INFRAÇÕES (RECOLHI - DAS MEDIANTE GUIAS)
 
-a) Arma clandestina (não registrada) apreendida em re sidências particulares, estabelecimentos comerci- ais, escritórios, etc.
+a) Arma clandestina (não registrada) apreendida em re sidências particulares, estabelecimentos comerciais, escritórios, etc.
 
 I - de fogo, por arma
 
@@ -273,9 +273,9 @@ b) em veículo de tração animal INDENIZAÇÕES
 
 - 9 -
 
-I - SERVIÇOS POLICIAIS 1 - CARTEIRAS: de identidade civil, de identidade para do- mésticas, de identidade de estrangeiromo dêlo 19, e de identidade de estrangeiro co mum, cobradas à razão de prêço de custo, acrescido de 30 %. 1I - SERVIÇOS DE TRÂNSITO 2 - PLACAS : de experiência e numerativas para veícu- los automotores e outros, de indicação do ano, e de oficinas e sêlos de chumbo, co - brados à razão do prêço de custo, acresci do de 60 %. OBSERVAÇÕES
+I - SERVIÇOS POLICIAIS 1 - CARTEIRAS: de identidade civil, de identidade para domésticas, de identidade de estrangeiromo dêlo 19, e de identidade de estrangeiro co mum, cobradas à razão de prêço de custo, acrescido de 30 %. 1I - SERVIÇOS DE TRÂNSITO 2 - PLACAS : de experiência e numerativas para veículos automotores e outros, de indicação do ano, e de oficinas e sêlos de chumbo, co - brados à razão do prêço de custo, acresci do de 60 %. OBSERVAÇÕES
 
-I - Exceto os atos cobrados em sêlo, tôdas as demais importâncias dor respondentes à Taxa Rodoviária, Taxa de Serviço de Trânsito e Taxa de Fisca- lização e Serviços Diversos, inclusive Indenizações, serão recolhidos direta - mente à Recebedoria ou Coletoria Estadual local, mediante guia expedida pela Delegacia ou órgão correspondente, visada pelo respectivo chefe.
+I - Exceto os atos cobrados em sêlo, tôdas as demais importâncias dor respondentes à Taxa Rodoviária, Taxa de Serviço de Trânsito e Taxa de Fiscalização e Serviços Diversos, inclusive Indenizações, serão recolhidos direta - mente à Recebedoria ou Coletoria Estadual local, mediante guia expedida pela Delegacia ou órgão correspondente, visada pelo respectivo chefe.
 
 II - Somente depois de apresentado o comprovante do recolhimento da importância devida à Recebedoria ou Coletoria Estadual, poderão os órgãos da Polícia Civil conceder licença, fornecer documentos, carteiras, placas, etc., ou executar quaisquer exames ou serviços requeridos pelos interessados.
 

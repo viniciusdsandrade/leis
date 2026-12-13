@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a incluir no Quadro Especial do Estado criado pela Lei Complementar n° 25 de 18 de de zembro de 1981, os atuais servidores de A União Companhia Editora, que nela estejam prestando serviços.
 
-**Art. 2º** - O Poder Executivo, através da Secretaria da Ad- ministração, promoverá a inclusão dos servidores em funções do Quadro Es pecial, compatíveis com as exercidas anteriormente naquele órgão.
+**Art. 2º** - O Poder Executivo, através da Secretaria da Administração, promoverá a inclusão dos servidores em funções do Quadro Es pecial, compatíveis com as exercidas anteriormente naquele órgão.
 
-**Art. 3º** - Procedida a inclusão, a diferença, a maior, que se verificar entre a remuneração do novo cargo e a anteriormente percebi da, será paga ao servidor, como vantagem pessoal, em valor fixo nominal- mente identificável, incorporável aos proventos de aposentadoria, e ser- virá de base de cálculo para a concessão de vantagens funcionais.
+**Art. 3º** - Procedida a inclusão, a diferença, a maior, que se verificar entre a remuneração do novo cargo e a anteriormente percebi da, será paga ao servidor, como vantagem pessoal, em valor fixo nominalmente identificável, incorporável aos proventos de aposentadoria, e servirá de base de cálculo para a concessão de vantagens funcionais.
 
 **Art. 4º** - Os atos julgados convenientes à implementação desta Lei serão baixados por Decreto do Executivo.
 
@@ -35,4 +35,4 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 02/12 / 1987 SECRETARIA DO GOVERNO
 
 FiS. 02 GOVERNO DO ESTADO DA PARAIBA
 
-**Art. 6º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1987; 999 da Proclamação da Repúbli- ca. TARCISIO DE MIRANDA BURITY GOVERNADOR Manoel Sales Sobrinho SECRETARIO DA ADMINISTRAÇÃO José Murilo Bernardo SECRETÁRIO EXTRAORDINÁRIO P/ ASSUNTOS DE COMUNICAÇÃO Luciano Mariz Maia SECRETÁRIO DO GOVERNO
+**Art. 6º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Manoel Sales Sobrinho SECRETARIO DA ADMINISTRAÇÃO José Murilo Bernardo SECRETÁRIO EXTRAORDINÁRIO P/ ASSUNTOS DE COMUNICAÇÃO Luciano Mariz Maia SECRETÁRIO DO GOVERNO

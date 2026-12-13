@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28401/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28401/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28401"
-sha256_texto: "7bb001695a321e3082a312f3180ba8b85094cd0a16e5c6d2a34f97c5953636c8"
+sha256_texto: "5276178b534035007431d3edae9c32df1c7ad081b570e280114a75e7b78e3327"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 512, de 29 de setembro de 1994
@@ -25,7 +25,7 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe ê conferida pel
 
 **Art. 1º** Fica alterada, para zero por cento, a alíquota "ad valorem" do imposto de importação incidente sobre o seguinte produto:
 
-CÓDIGO DA TAB MERCADORIA 8701.90.0400 "Ex" 001 - Trator florestal articulado sobre rodas para arraste de toras de madeira, com conversor de torque, garra hidráulica, sem guincho e sem tomada de força para guincho, com lâmina frontal, com potência igual ou su- perior a 75 kw e capacidade igual ou superior a 8.000 kg. CÓDIGO DA TAB MERCADORIA 8701.90.0400 "Ex" 001 - Trator florestal articulado sobre rodas para arraste de toras de madeira, com conversor de torque, garra hidráulica, sem guincho e sem tomada de força para guincho, com lâmina frontal, com potência igual ou su- perior a 75 kw e capacidade igual ou superior a 8.000 kg.
+CÓDIGO DA TAB MERCADORIA 8701.90.0400 "Ex" 001 - Trator florestal articulado sobre rodas para arraste de toras de madeira, com conversor de torque, garra hidráulica, sem guincho e sem tomada de força para guincho, com lâmina frontal, com potência igual ou superior a 75 kw e capacidade igual ou superior a 8.000 kg. CÓDIGO DA TAB MERCADORIA 8701.90.0400 "Ex" 001 - Trator florestal articulado sobre rodas para arraste de toras de madeira, com conversor de torque, garra hidráulica, sem guincho e sem tomada de força para guincho, com lâmina frontal, com potência igual ou superior a 75 kw e capacidade igual ou superior a 8.000 kg.
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União e terá vigência até 31 de dezembro de 1994, podendo ser revogada, a qualquer tempo, se assim o recomendar o interesse nacional.
 

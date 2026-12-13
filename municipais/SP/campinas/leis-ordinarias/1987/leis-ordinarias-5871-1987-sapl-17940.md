@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17940"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17940/17940_texto_integral.pdf"
 sha256_fonte: "e1c8fb6d75dd6b27b280acf098e514b5e7e57856bfd22a49a058bf54900bd5ba"
-sha256_texto: "500dfb4e6fa6b31dd62f552ab45a236616ae16c393a06a41ea4e29f5cd8ffd6d"
+sha256_texto: "3e89de72dd4cac3291b55f5da55d82983eb0b3429f3ee20c8a7499969f82d163"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 RECEITAS DE CAPITAL TOTAL 1988 1989 1990
 
-1 - Superávit do Orçamento - Pro- grama Corrente 9.052.466.956,00 1.905.782.517,00 2.858.673.776,00 4.288.010.663,00 2 - Alienação Bens Móveis e Imóveis 1.377.500,00 290.000,00 435.000,00 652.500,00 3 - Transferências de Capital 1.160.300,00 244.274,00 366.410,00 549.616,00 4 - Operações de Crédito 983.250.000,00 207.000.000,00 310.500.000,00 465.750.000,00 5 - Outras Receitas de Capital 47.500,00 10.000,00 15.000,00 22.500,00
+1 - Superávit do Orçamento - Programa Corrente 9.052.466.956,00 1.905.782.517,00 2.858.673.776,00 4.288.010.663,00 2 - Alienação Bens Móveis e Imóveis 1.377.500,00 290.000,00 435.000,00 652.500,00 3 - Transferências de Capital 1.160.300,00 244.274,00 366.410,00 549.616,00 4 - Operações de Crédito 983.250.000,00 207.000.000,00 310.500.000,00 465.750.000,00 5 - Outras Receitas de Capital 47.500,00 10.000,00 15.000,00 22.500,00
 
 TOTAL 10.038.302.256,00 2.113.326.791,00 3.169.990.186,00 4.754.985.279,00
 

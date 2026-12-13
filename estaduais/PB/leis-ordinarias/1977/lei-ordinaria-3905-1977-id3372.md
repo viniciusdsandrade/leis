@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 **Art. 19** - O Artigo 239 da Lei Complementar n° 8, de 29 de julho de 1976, passa a viçorar com a seguinte redação:
 
-**Art. 239** - As Comissões Permanentes .de Inquéri- to serão constituídas de três (3) funcionã
+**Art. 239** - As Comissões Permanentes .de Inquérito serão constituídas de três (3) funcionã
 
 rios estáveis, designados pelo prazo
 
@@ -41,7 +41,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI
 
 **Art. 19** - 0 Artigo 239 da Lei Complementar n° 8, de 29 de julho de 1976, passa a vigorar com a seguinte redação:
 
-**Art. 239** - As Comissões Permanentes. de Inquéri- to serão constituídas de três (3) funciona rios estáveis, desimados pelo prazo
+**Art. 239** - As Comissões Permanentes. de Inquérito serão constituídas de três (3) funciona rios estáveis, desimados pelo prazo
 
 **Art. 29** - Esta Lei entra em vigor na data de sua pu-
 

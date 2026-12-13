@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36947"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36947/36947_texto_integral.pdf"
 sha256_fonte: "a903bf057abe95b5f11c1672a4e47f6657b3dcde0198457ebaf3ee39b44acbdd"
-sha256_texto: "f85df053e1cf6f8ccd6daca003fc823ee3ec492dca9319c5ca258a527b637031"
+sha256_texto: "e4ed4cabde0cdeffda95fab0544c94e20e68820ec455bbeed1c93a962882ad68"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **§ 2º** - O exercício efetivo da função de conselheiro constituirá serviço público relevante e estabelecerá presunção de idoneidade moral. (NR)
 
-**§ 3º** - A competência territorial dos Conselhos Tutelares será deﬁ nida por Decreto do Poder Executivo."
+**§ 3º** - A competência territorial dos Conselhos Tutelares será definida por Decreto do Poder Executivo."
 
 "Art. 3º Cada Conselho Tutelar será composto por 5 (cinco) novos membros com mandato de 4 (quatro) anos, permitida uma recondução, mediante novo processo de escolha". (NR)
 

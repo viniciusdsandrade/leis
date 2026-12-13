@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 7187 , PLO 31/
 fonte: "https://sapl.campinas.sp.leg.br/norma/22831"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1955/22831/22831_texto_integral.pdf"
 sha256_fonte: "fa6d867904fdab3c587e303b016dcc5ed5015eb2d5f827e2e09261579fbd28d3"
-sha256_texto: "659bb5932ba08c5c9a2d258bd4803fa3abc7ea03ff6415965d99b4c78876392d"
+sha256_texto: "a40f3064b2df19121f5aa0de2bbd387c90f6ac791c72b63225bca8f4b3cd5388"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI N°. 1285, DE 24 DE MARÇO DE 1955 AUTORIZA O PREFEITO MUNICIPAL A CONTRAIR UM EMPRÉSTIMO DE CR$ 215.000.000,00
 
-A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei: Artigo 1º - Fica o Prefeito Municipal autorizado a contrair um empréstimo de Cr$ 215.000.000,00 (duzentos e quinze milhões de cruzeiros) ao juro máximo de 9% ao ano, pagável semestralmente e pelo prazo máximo de 40 (quarenta) anos, resgatável em amorti- zações anuais. Artigo 2º. - O produto líquido do empréstimo será destinado à seguinte aplicação:
+A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei: Artigo 1º - Fica o Prefeito Municipal autorizado a contrair um empréstimo de Cr$ 215.000.000,00 (duzentos e quinze milhões de cruzeiros) ao juro máximo de 9% ao ano, pagável semestralmente e pelo prazo máximo de 40 (quarenta) anos, resgatável em amortizações anuais. Artigo 2º. - O produto líquido do empréstimo será destinado à seguinte aplicação:
 
 a) Serviço de Águas da cidade ............................................................................Cr$ 104.480.000,00
 

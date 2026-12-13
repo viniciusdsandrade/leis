@@ -14,7 +14,7 @@ data_publicacao: "2022-11-08"
 fonte: "https://www.valinhos.sp.gov.br/portal/diario-oficial/ver/1559"
 fonte_texto: "https://www.valinhos.sp.gov.br/uploads/2350_08052725.pdf"
 sha256_fonte: "d0c59eee130f224bd332cf8bf893772e9e9765b0fa1a00e1491029d282fa02e0"
-sha256_texto: "dc137ce3d41c1589a3901edfbadf80203a748ef14479f66fc7c20cc4353b8633"
+sha256_texto: "46cac1eb5771a549fd1547f390a1c872d845e92f9481923f9d119cc66cc539ce"
 baixado_em: "2026-11-19"
 ---
 
@@ -48,7 +48,7 @@ VI- desenvolvimento da autonomia, independência e acessibilidade, favorecendo o
 
 VII- diminuição da evasão escolar.
 
-**Art. 3º** Será assegurado o acompanhamento multidimensional, nos termos de regulamentação, aos alunos com dislexia, Transtorno de Deficit de Atenção com Hiperatividade (TDAH), altas habilidades e outros transtornos de aprendizagem, como dispõe o art. 3º, da Lei Federal nº 14.254, de 30 de novembro de 2021.
+**Art. 3º** Será assegurado o acompanhamento multidimensional, nos termos de regulamentação, aos alunos com dislexia, Transtorno de Deficit de Atenção com Hiperatividade (TDAH), altas habilidades e outros transtornos de aprendizagem, como dispõe o art. 3º, da Lei Federal nº 14.254, de 30 de novembro de 2021.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 

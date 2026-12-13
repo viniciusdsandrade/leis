@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13730"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13730/13730_texto_integral.pdf"
 sha256_fonte: "a5f8c6992142c698a989af3383810396840aa17acdc73036fe56ca0b2376914f"
-sha256_texto: "7c879f8aeef873613a267d9dff5f6cb973e8ec4c8fb9e16dfda3c7be5095b5c7"
+sha256_texto: "cdb54617ac2218554549aaf3d6d2400b97c6ff18db6de0f1bf9282d889345eba"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ ABRE UM CRÉDITO ESPECIAL DE CR$ 3.000,00
 
 A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-Artigo 1º­ Na forma do disposto no artigo 27, 2º, Item I, do Decreto Lei Complementar nº 9, de 31 de dezembro de 1969, fica aberto na Secretaria da Câmara, o crédito especial, no valor de Cr$ 3.000,00(três mil cruzeiros), destinado a ocorrer despesas inadiáveis com as próximas eleições municipais, importância a ser entregue ao Juízo da 33ª Zona Eleitoral.
+Artigo 1º- Na forma do disposto no artigo 27, 2º, Item I, do Decreto Lei Complementar nº 9, de 31 de dezembro de 1969, fica aberto na Secretaria da Câmara, o crédito especial, no valor de Cr$ 3.000,00(três mil cruzeiros), destinado a ocorrer despesas inadiáveis com as próximas eleições municipais, importância a ser entregue ao Juízo da 33ª Zona Eleitoral.
 
-Artigo 2º­ Para atender a despesas constantes do artigo 1º fica anulada parcialmente a seguinte dotação: 1.1 ­ UNIDADE PRIMEIRA­SECRETARIA DA CÂMARA E CORPO LEGISLATIVO 1.1­3000/00 ­ DESPESAS CORRENTES 1.1­3100/00 ­ DESPESAS DE CUSTEIO 1.1­3100/00 ­ ENCARGOS DIVERSOS...................CR$ 3.000,00
+Artigo 2º- Para atender a despesas constantes do artigo 1º fica anulada parcialmente a seguinte dotação: 1.1 - UNIDADE PRIMEIRA-SECRETARIA DA CÂMARA E CORPO LEGISLATIVO 1.1-3000/00 - DESPESAS CORRENTES 1.1-3100/00 - DESPESAS DE CUSTEIO 1.1-3100/00 - ENCARGOS DIVERSOS...................CR$ 3.000,00
 
-Artigo 3º­ O valor do presente crédito será coberto com os recursos provenientes da anulação de que trata o artigo anterior.
+Artigo 3º- O valor do presente crédito será coberto com os recursos provenientes da anulação de que trata o artigo anterior.
 
-Artigo 4º­ Esta Lei entrará m vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 4º- Esta Lei entrará m vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 22 de novembro de 1.972.
 

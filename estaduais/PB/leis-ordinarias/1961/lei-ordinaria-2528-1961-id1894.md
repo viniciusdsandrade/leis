@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI Nº 2.528, de 25 de Outubro de 19 61. Reconhece de utilidade pública e subvenciona a "Cruzada Rural Dom Bôsco , de Combate ao Exôdo".
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica reconhecida de utilidade pública a "Cru zada Rural Dom Bôsco de Combate ao Exôdo", de Campina Grande.
 
@@ -31,4 +31,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 3/ 1o el
 
-PARCIAL VETO Usando da prerrogativa que me outorga e art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE, • Decreto Legislativo, originário do Projeto de Lei ne 209/60, que re- conhece de utilidade pública a "Cruzada Rural Dom Bôsco Combate ao Exodo", de Campina Grande. Com o veto parcial ao projeto, o Govêrno reconhece de utilidade pública a sociedade. É vetada a concessão da subvenção sob a forma de encargo financeiro imediato as Esta do. E e critério escolhido pelo Executivo no resguardo d• interesse público. João Palácio de Govêrno do Estado da Paraíba, em Pessoa, 25 de outubro de 1961. pedro Moreno Gondim) GOYERNADOR
+PARCIAL VETO Usando da prerrogativa que me outorga e art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE, • Decreto Legislativo, originário do Projeto de Lei ne 209/60, que reconhece de utilidade pública a "Cruzada Rural Dom Bôsco Combate ao Exodo", de Campina Grande. Com o veto parcial ao projeto, o Govêrno reconhece de utilidade pública a sociedade. É vetada a concessão da subvenção sob a forma de encargo financeiro imediato as Esta do. E e critério escolhido pelo Executivo no resguardo d• interesse público. João Palácio de Govêrno do Estado da Paraíba, em Pessoa, 25 de outubro de 1961. pedro Moreno Gondim) GOYERNADOR

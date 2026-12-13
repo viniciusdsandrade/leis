@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 294, DE 14 DE OUTUBRO DE 2009.
 
-Concede Título Honorífico de Hon- ra ao Mérito ao Pastor Euvaldo Gomes de Carvalho.
+Concede Título Honorífico de Honra ao Mérito ao Pastor Euvaldo Gomes de Carvalho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 

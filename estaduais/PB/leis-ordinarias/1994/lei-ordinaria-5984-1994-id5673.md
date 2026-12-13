@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEIN. 0 5.984 , de 06 de dezembro de 1994
 
-Reconhece de Utilidade Pública, o Con- selho Representativo das Associações Comunitárias,Esportivas,Educacionais e Comerciais de Mangabeira.
+Reconhece de Utilidade Pública, o Conselho Representativo das Associações Comunitárias,Esportivas,Educacionais e Comerciais de Mangabeira.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. lO - Fica reconhecida de utilidade pública, o Conselho Representativo das 
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 1060 da Proclamação da República.
 
 .Q.:....c- C!CERO DE
 

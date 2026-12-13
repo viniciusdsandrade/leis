@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/11995"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/11995/11995_texto_integral.pdf"
 sha256_fonte: "7f656040d4db975ecab122fe1d9be4624f8091a366f4c1fbfa4b7c1560963c12"
-sha256_texto: "dbdbc39e2afd9608feface371c6a09d88498f62167599309c5618a2f52904073"
+sha256_texto: "1a0e201e0848cbc1ce6520bc16123f10b338b0cf4100ceac13ac9e8fbcd60942"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA O PODER EXECUTIVO A UTILIZAR RECURSOS CONTABILIZADOS A SEU FAVOR NA CEA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Poder Executivo autorizado a utilizar os recursos contabilizados a seu favor junto a Centrais de Abastecimento de Campinas – CEASA/CAMPINAS, para aumento de capital da empresa no exercício de 1992.
+**Artigo 1º** - Fica o Poder Executivo autorizado a utilizar os recursos contabilizados a seu favor junto a Centrais de Abastecimento de Campinas – CEASA/CAMPINAS, para aumento de capital da empresa no exercício de 1992.
 
-**Parágrafo único** – Os recursos mencionados neste artigo originam­se de:
+**Parágrafo único** – Os recursos mencionados neste artigo originam-se de:
 
 I – Valores de que trata a Lei Municipal nº 6.758, de 11 de novembro de 1991, referentes a pagamento efetuado ao Banco Nacional de Desenvolvimento Econômico e Social – BNDES;
 
@@ -35,9 +35,9 @@ III – Valor do imposto sobre a Propriedade Predial e Territorial Urbana (IPTU)
 
 IV – Valor dos aluguéis referentes ao Horto Mercado do Viaduto Miguel Vicente Cury de que trata o Decreto Municipal nº 9.615, de 14 de setembro de 1983.
 
-**Artigo 2º** ­ Os valores de que trata o artigo anterior, em seus incisos, deverão contemplar inclusive atualizações monetárias decorrentes de correções ou variações monetárias incorridas até a data da efetiva realização do aumento de capital.
+**Artigo 2º** - Os valores de que trata o artigo anterior, em seus incisos, deverão contemplar inclusive atualizações monetárias decorrentes de correções ou variações monetárias incorridas até a data da efetiva realização do aumento de capital.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 23 de novembro de 1992
 

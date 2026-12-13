@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 541 de 12 de setembro de 19 51. Autoriza a abertura do crédito as à restauração de áreas inundadas pelas chuvas.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 18** - Fica o Govêrno do Estado autori zado a abrir o crédito especial de $ 200.000,00 (duzentos md) cruzeiros) para ocorrer às despêsas que se fizerem necessári as à restauração das áreas inundadas e obras danificadas pe- las chuvas torrenciais en Tambaú e Cabedelo, correndo o en- cargo à conta do excesso de arrecadação existente no Tesouro.
+**Art. 18** - Fica o Govêrno do Estado autori zado a abrir o crédito especial de $ 200.000,00 (duzentos md) cruzeiros) para ocorrer às despêsas que se fizerem necessári as à restauração das áreas inundadas e obras danificadas pelas chuvas torrenciais en Tambaú e Cabedelo, correndo o encargo à conta do excesso de arrecadação existente no Tesouro.
 
 **Art. 20** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de setembro de 1 951; 632 da Proclamação da República. они
 

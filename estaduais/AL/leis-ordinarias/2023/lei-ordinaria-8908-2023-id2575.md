@@ -33,7 +33,7 @@ I – fortalecer, apoiar e incentivar o desenvolvimento da maricultura e suas fo
 
 II – incentivar a criação de políticas públicas para o fortalecimento da maricultura; e
 
-III – viabilizar, profi ssionalizar e ofertar alternativas para as marisqueiras.
+III – viabilizar, profissionalizar e ofertar alternativas para as marisqueiras.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação.
 

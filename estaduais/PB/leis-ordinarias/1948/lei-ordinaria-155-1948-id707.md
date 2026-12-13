@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
-LEI N° 155, DE 19 DE OUTUBRO DE 1948. Autoriza o Govêrno do Es- tado a abrir um credito de ..... & 120.000,00 ( Cento e vinte mi] cruzeiros ) para construçao de u Grupo Escolar na vila de Massa • randiba, do municipio de Campina Grande. Ạ¿¿ Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte lei;" Artigo 18 - Fica o Govêrno do Estado autoriza- do a abrir o crédito de @ 120.000,00 ( Cento e vinte m11 cru- zeiros ), para a construção de um Grupo Escolar, na vila de Mas sarandiba, no município de Campina Grande.
+LEI N° 155, DE 19 DE OUTUBRO DE 1948. Autoriza o Govêrno do Estado a abrir um credito de ..... & 120.000,00 ( Cento e vinte mi] cruzeiros ) para construçao de u Grupo Escolar na vila de Massa • randiba, do municipio de Campina Grande. Ạ¿¿ Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei;" Artigo 18 - Fica o Govêrno do Estado autorizado a abrir o crédito de @ 120.000,00 ( Cento e vinte m11 cruzeiros ), para a construção de um Grupo Escolar, na vila de Mas sarandiba, no município de Campina Grande.
 
-Parágrafo Único - O prédio mencionado terá, no mínimo, dois salões de aula. Artigo 20 - Revogam-se as disposições em contrá rio. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PA- RAÍBA, EM 19 DE OUTUBRO DE 1948. PRESIDENTE Josh Grilhome Fratiz ввівинавонавай і 20 SECRETARIO
+Parágrafo Único - O prédio mencionado terá, no mínimo, dois salões de aula. Artigo 20 - Revogam-se as disposições em contrá rio. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, EM 19 DE OUTUBRO DE 1948. PRESIDENTE Josh Grilhome Fratiz ввівинавонавай і 20 SECRETARIO
 
 ¡allicula no DIdAto FICIAL de 21 de outubro corrente• ...... 2 DETRI

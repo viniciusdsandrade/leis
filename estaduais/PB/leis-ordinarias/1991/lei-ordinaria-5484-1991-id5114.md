@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a AS SOCIAÇÂO REPRESENTATIVA DE CRUZ DAS ARMAS - ARCA, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

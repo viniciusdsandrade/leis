@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.847, , de 11 de de 19 76 junho Autoriza a Secretaria das Fi nanças, mediante as cautelas legais, a celebrar transação, para extinção de crédito tributario com a firma COMPANHIA DE TECIDOS PARAIBANA "FA- BRICA TIBIRI", da cidade de Santa Rita.
+LEI N.° 3.847, , de 11 de de 19 76 junho Autoriza a Secretaria das Fi nanças, mediante as cautelas legais, a celebrar transação, para extinção de crédito tributario com a firma COMPANHIA DE TECIDOS PARAIBANA "FABRICA TIBIRI", da cidade de Santa Rita.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os órgãos competentes da Secretaria das Fi nanças promoverão medidas para a efetivação da operação autorizada no artigo anterior, de modo que termine o litigio, com a consequen te extinção do crédito tributário objeto da cobrança judicial.
 
-**Art. 3º** - A Secretaria das Finanças, para o cumpri- mento do disposto na presente lei, é autorizada a tomar todas as providências cabíveis e necessárias à compensação do crédito da Fa zenda Pública Estadual.
+**Art. 3º** - A Secretaria das Finanças, para o cumprimento do disposto na presente lei, é autorizada a tomar todas as providências cabíveis e necessárias à compensação do crédito da Fa zenda Pública Estadual.
 
 **Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

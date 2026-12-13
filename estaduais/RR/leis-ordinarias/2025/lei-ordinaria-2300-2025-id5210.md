@@ -35,7 +35,7 @@ IV - inexistência de registros de afastamentos em razão de:
 
 a) licenças sem vencimentos;
 
-b) cessão ou lotação extema à Secretaria de Estado da Educação e Desp-orto SEED;
+b) cessão ou lotação extema à Secretaria de Estado da Educação e Desporto SEED;
 
 c) exercício de mandato eletivo;
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Parágrafo único.** Após a venda, todas as despesas serão de responsabilidade do arrematante.
 
-**Art. 3°** Os laudos de vistoria do Departamento Estadual de Trânsito - DETRAN/RO são indispensá- veis para a avaliação mercadológica dos veículos e sucatas de que trata esta Lei.
+**Art. 3°** Os laudos de vistoria do Departamento Estadual de Trânsito - DETRAN/RO são indispensáveis para a avaliação mercadológica dos veículos e sucatas de que trata esta Lei.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 03 de dezembro de 2012, 124° da República. CONFÚCIO AIRES MOURA Governador
 
@@ -1325,7 +1325,7 @@ CH44 DINAPRC/ ROLO
 
 COMPRESSOR 02290427740 9.000,00
 
-MASSEY FERGUSON/ MO- DELO 296 TW8629B007809K ROÇADEIRA PARA TRA- 200,00
+MASSEY FERGUSON/ MODELO 296 TW8629B007809K ROÇADEIRA PARA TRA- 200,00
 
 TOR
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146589
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146589/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146589"
-sha256_texto: "89c561f2bfe6707c2ea5a8053dd35c0d20ff83c9e543ebcab630f5beee25ff23"
+sha256_texto: "103f9fb0b3ceeda77e3363d3ac000de81d650d06690f0ab7d95d452fec040452"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF06 nº 6019, de 18 de setembro de 2025
@@ -117,7 +117,7 @@ II - as contribuições para as entidades de previdência privada domiciliadas n
 
 art. 4º, caput, inciso V ); e (...)
 
-**Parágrafo único.** A dedução permitida pelo disposto no inciso II do caput aplica- se exclusivamente à base de cálculo relativa aos seguintes rendimentos, assegurada, nas demais hipóteses, a dedução dos valores pagos a esse título, por ocasião da apuração da base de cálculo do imposto sobre a renda devido no ano- calendário ( Lei nº 9.250, de 1995, art. 4º, parágrafo único):
+**Parágrafo único.** A dedução permitida pelo disposto no inciso II do caput aplica-se exclusivamente à base de cálculo relativa aos seguintes rendimentos, assegurada, nas demais hipóteses, a dedução dos valores pagos a esse título, por ocasião da apuração da base de cálculo do imposto sobre a renda devido no ano-calendário ( Lei nº 9.250, de 1995, art. 4º, parágrafo único):
 
 I - do trabalho com vínculo empregatício ou de administradores ( Lei nº 9.250, de 1995, art. 4º, caput, inciso I ); e
 
@@ -187,7 +187,7 @@ IV - as contribuições para as entidades de previdência complementar domicilia
 
 V – as contribuições para as entidades de previdência complementar de que trata o § 15 do art. 40 da Constituição Federal, cujo ônus tenha sido do contribuinte, destinadas a custear benefícios complementares assemelhados aos da Previdência Social, observadas as condições e limites estabelecidos no art. 11, caput e §§ 6º e 7º, da Lei nº 9.532, de 10 de dezembro de 1997;
 
-VI - o valor de R$ 1.903,98, nos meses de janeiro a dezembro, para o ano- calendário de 2023, relativo à parcela isenta de aposentadoria, pensão, transferência para a reserva remunerada ou reforma, paga pela previdência oficial, por pessoa jurídica de direito público interno ou por entidade de previdência complementar, a partir do mês em que o contribuinte completar 65 anos de idade. Atenção:
+VI - o valor de R$ 1.903,98, nos meses de janeiro a dezembro, para o ano-calendário de 2023, relativo à parcela isenta de aposentadoria, pensão, transferência para a reserva remunerada ou reforma, paga pela previdência oficial, por pessoa jurídica de direito público interno ou por entidade de previdência complementar, a partir do mês em que o contribuinte completar 65 anos de idade. Atenção:
 
 O décimo terceiro salário é tributado exclusivamente na fonte, portanto, as deduções devem ser correspondentes a esse rendimento e não podem ser utilizadas na Declaração de Ajuste Anual. Alternativamente às deduções dos incisos I a V, a fonte pagadora utilizará desconto simplificado mensal, correspondente a 25% (vinte e cinco por cento) do valor máximo da faixa com alíquota de 0% (zero por cento) da tabela progressiva mensal, caso seja mais benéfico ao contribuinte, dispensadas a comprovação da despesa e a indicação de sua espécie. (Lei nº 8.134, de 27 de dezembro de 1990, art. 16, incisos III e IV; Lei nº 9.250, de 26 de fevereiro de 1995, art. 4º, inciso III, alínea ‘i’; Regulamento do Imposto sobre a Renda - RIR/2018, art. 700, incisos III e IV, aprovado pelo
 

@@ -35,4 +35,4 @@ NADO NO D. OFCIA DESTA DATA 8/ 11 / 1269 Tereza Aluxiche
 
 rência decorrentes da execução da presente lei.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palãcio do Govêrno do Estado da Paraíba, em João Pes - soa, 07 de novembro de 1969; 810 da Proclamação da República.
+**Art. 49** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palãcio do Govêrno do Estado da Paraíba, em João Pes - soa, 07 de novembro de 1969; 810 da Proclamação da República.

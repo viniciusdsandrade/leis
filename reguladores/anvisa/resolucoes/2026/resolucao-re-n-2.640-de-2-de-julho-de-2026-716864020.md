@@ -76,7 +76,7 @@ ARBO DISTRIBUIDORA DE PRODUTOS PARA LABORATÓRIOS LTDA / 06.203.702/0001-59
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-Neuroestimulador recarregável InterStim Micro SureScan MRI com tecnologia de bateria Overdrive
+Neuroestimulador recarregável InterStim™ Micro SureScan™ MRI com tecnologia de bateria Overdrive™
 
 25351.723342/2020-02 / 10349001004
 
@@ -192,43 +192,43 @@ Família Microalbuminúria
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Precision Montage MRI
+Precision Montage™ MRI
 
 25351.030152/2017-01 / 10341350915
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0505331268
 
-Solução de Acesso VersaCross Connect para FARADRIVE
+Solução de Acesso VersaCross Connect™ para FARADRIVE™
 
 25351.442288/2024-12 / 10341351052
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0601053265
 
-Vercise GEVIA  - Sistema de Estimulação Cerebral Profunda
+Vercise GEVIA ™ - Sistema de Estimulação Cerebral Profunda
 
 25351.571952/2017-19 / 10341350931
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0505097265
 
-Vercise GEVIA  - Sistema de Estimulação Cerebral Profunda
+Vercise GEVIA ™ - Sistema de Estimulação Cerebral Profunda
 
 25351.571952/2017-19 / 10341350931
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0628835264
 
-Athletis Cateter de Dilatação por Balão para PTA
+Athletis™ Cateter de Dilatação por Balão para PTA
 
 25351.114380/2025-76 / 10341359021
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0519759265
 
-Bainha Transseptal Torflex
+Bainha Transseptal Torflex™
 
 25351.405543/2024-46 / 10341351043
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0596288263
 
-Bainha Transseptal Torflex
+Bainha Transseptal Torflex™
 
 25351.405543/2024-46 / 10341351043
 
@@ -246,25 +246,25 @@ Cateter de Diagnóstico Direcionável - EP XT Dynamic Tip e XT
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0601054261
 
-Bainha Dirigível SureFlex
+Bainha Dirigível SureFlex™
 
 25351.405462/2024-46 / 10341351051
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0596232268
 
-Precision Montage MRI
+Precision Montage™ MRI
 
 25351.030152/2017-01 / 10341350915
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0628735260
 
-Precision Novi
+Precision Novi™
 
 25351.177763/2016-64 / 10341350869
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0628870264
 
-Precision Novi
+Precision Novi™
 
 25351.177763/2016-64 / 10341350869
 
@@ -1036,7 +1036,7 @@ Instrumento de Amostragem Automática
 
 80198 - IVD - Alteração de notificação - Implementação imediata. / 0563673265
 
-GAIOLA TEZO TITÂNIO
+GAIOLA TEZO™ TITÂNIO
 
 25351.771707/2023-40 / 80102513139
 
@@ -1130,7 +1130,7 @@ Instrumentais Estéreis, Não-Articulados e Não-Cortantes para Artroscopia
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0477235263
 
-SISTEMA DE PROCESSAMENTO DE IMAGEM ONE PLANNER HIP
+SISTEMA DE PROCESSAMENTO DE IMAGEM ONE PLANNER™ HIP
 
 25351.625761/2022-33 / 80044680506
 

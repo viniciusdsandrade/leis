@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.768 , de 03 de de 19 85 dezembro Reconhece de Utilidade Pú- blica à ASSOCIAÇÃO DE DESENVOLVIMEN TO COMUNITÁRIO DE ARARA-PB dã e outras providências.
+LEI N.° 4.768 , de 03 de de 19 85 dezembro Reconhece de Utilidade Pública à ASSOCIAÇÃO DE DESENVOLVIMEN TO COMUNITÁRIO DE ARARA-PB dã e outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública à As- sociação de Desenvolvimento Comunitário de Arara, com sede em Arara e fo ro em Serraria deste Estado.
+**Art. 19** - Fica reconhecida de Utilidade Pública à Associação de Desenvolvimento Comunitário de Arara, com sede em Arara e fo ro em Serraria deste Estado.
 
 **Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação.
 

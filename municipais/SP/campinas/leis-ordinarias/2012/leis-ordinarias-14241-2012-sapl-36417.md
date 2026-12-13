@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36417"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36417/36417_texto_integral.pdf"
 sha256_fonte: "d44233685179a2df90213bce49e3a39f5b478799f713219ad0e896b52d0c6829"
-sha256_texto: "d55e214043c4cddce3daf0666d17340e9f4e5a200dd4455c9e3798c5017f69be"
+sha256_texto: "588ff9f6f4d3fc1bf9f9c30810ac6dec55b77ab491a8ef95a338c9b3ca3eb3df"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,15 +25,15 @@ RATIFICA A SUBSCRIÇÃO DO PROTOCOLO DE INTENÇÕES PARA CONSTITUIÇÃO DA AGÊN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica ratiﬁcada a subscrição do protocolo de Intenções visando à constituição da Agencia Reguladora dos Serviços de Saneamento das Bacias dos Rios Piracicaba, Capivari e Jundiaí - Agência Reguladora PCJ, com fundamento nas Leis Federais n°s 11.107, de 06 de abril de 2.005 e 11.445, de 05 de janeiro de 2.007, nos termos da presente Lei.
+**Art. 1º** - Fica ratificada a subscrição do protocolo de Intenções visando à constituição da Agencia Reguladora dos Serviços de Saneamento das Bacias dos Rios Piracicaba, Capivari e Jundiaí - Agência Reguladora PCJ, com fundamento nas Leis Federais n°s 11.107, de 06 de abril de 2.005 e 11.445, de 05 de janeiro de 2.007, nos termos da presente Lei.
 
 **Parágrafo único** - O Protocolo de Intenções referido no caput deste artigo, subscrito pelo Chefe do Poder Executivo, integra a presente Lei.
 
-**Art. 2º** - A Agência Reguladora PCJ é associação pública, na forma de consórcio público, pessoa jurídica de direito público interno, de natureza autárquica, integrante da administração indireta de todos os Municípios consorciados, dotada de autonomia administrativa, orçamentária e ﬁnanceira.
+**Art. 2º** - A Agência Reguladora PCJ é associação pública, na forma de consórcio público, pessoa jurídica de direito público interno, de natureza autárquica, integrante da administração indireta de todos os Municípios consorciados, dotada de autonomia administrativa, orçamentária e financeira.
 
-**§ 1º** - A Agência reguladora PCJ adquirirá personalidade jurídica mediante a conversão do Protocolo de Intenções de que trata esta Lei em Contrato de Consórcio Público após a aprovação e a vigência das leis de ratiﬁcação dos Municípios subscritores.
+**§ 1º** - A Agência reguladora PCJ adquirirá personalidade jurídica mediante a conversão do Protocolo de Intenções de que trata esta Lei em Contrato de Consórcio Público após a aprovação e a vigência das leis de ratificação dos Municípios subscritores.
 
-**§ 2º** - A Agência Reguladora PCJ tem como ﬁnalidade a regulação e a fiscalização dos serviços públicos de saneamento básico em sua área de atuação, na forma da Lei Federal n° 11.445/07.
+**§ 2º** - A Agência Reguladora PCJ tem como finalidade a regulação e a fiscalização dos serviços públicos de saneamento básico em sua área de atuação, na forma da Lei Federal n° 11.445/07.
 
 **Art. 3º** - As despesas decorrentes com a execução da presente Lei correrão por conta de dotações orçamentárias próprias, suplementadas, se necessário.
 

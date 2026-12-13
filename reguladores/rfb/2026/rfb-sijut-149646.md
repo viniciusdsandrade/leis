@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149646
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149646/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149646"
-sha256_texto: "a680378e2040a243a03485e3d42d3f667cfa574b7137f959f3ff91f80a8b78a2"
+sha256_texto: "9cd350aee55e1a7e90435307090593b470648e87c1387e1b2e00720be9e86e0d"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98047, de 23 de fevereiro de 2026
@@ -70,7 +70,7 @@ de 11 de outubro de 1988, e promulgado pelo Decreto nº 97.409, de 23 de dezembr
 
 7. A classificação fiscal de mercadorias fundamenta-se nas Regras Gerais para a Interpretação do Sistema Harmonizado – RGI/SH – da Convenção Internacional sobre o Sistema Harmonizado de Designação e de Codificação de Mercadorias, nas Regras Gerais Complementares do Mercosul – RGC/NCM, na Regra Geral Complementar da Tipi – RGC/Tipi, nos pareceres de classificação do Comitê do Sistema Harmonizado – CSH– da OMA e nos ditames do Mercosul, e, subsidiariamente, nas Notas Explicativas do Sistema Harmonizado – Nesh.
 
-8. A RGI/SH nº 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo- se que apenas são comparáveis subposições do mesmo nível.
+8. A RGI/SH nº 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo-se que apenas são comparáveis subposições do mesmo nível.
 
 9. Além disso, no que se refere aos desdobramentos regionais, temos por fundamento a Regra Geral Complementar do Mercosul nº 1 – RGC/NCM 1 – que dispõe que as
 

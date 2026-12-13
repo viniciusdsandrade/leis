@@ -23,7 +23,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço sat)er que a Assembleia Legislativa ap
 
 Art. I' Esta lei reconhece e declara a vaquejada e atividades equestres,bem como suas manifestaçõesartístico-culturais à condição de património cultural imaterial do estado de Roraima.
 
-Art. 2' A vaquejada e atívidades equestres, bem coillo suas manifestações artístico- culturais passam a ser consideradasintegrantes do património cultural e imaterial do estado de Roraima.
+Art. 2' A vaquejada e atívidades equestres, bem coillo suas manifestações artístico-culturais passam a ser consideradasintegrantes do património cultural e imaterial do estado de Roraima.
 
 Art. 3" Paraeleitosdestalei, consideram-se patrimóniocultural unaterialdo estadode Roraima:
 

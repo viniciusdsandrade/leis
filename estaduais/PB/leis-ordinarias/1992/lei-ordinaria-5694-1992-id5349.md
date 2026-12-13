@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5. 694 , de dezerrMo de 19 92
 
-Reconhece de Utilidade Pública o DEPAR TAMENTO DE ASSIST~NCIA SOCIAL "FRAN- CISCO DE ASSIS", e dá outras providên- cias.
+Reconhece de Utilidade Pública o DEPAR TAMENTO DE ASSIST~NCIA SOCIAL "FRANCISCO DE ASSIS", e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
 Art. lO - Fica reconhecida de Utilidade Pública o De partamento de Assistência Social "Francisco de Assis", com sede e foro nesta Capital.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

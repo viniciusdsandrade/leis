@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1777"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/524/text"
 sha256_fonte: "7412995da1051478cc60de1b326368326262bcdf428206b78c0a59a5edfdac4a"
-sha256_texto: "fbd454b3c4bdb10117bd8e06d622da3ac23d97867f0e8a7e66830642c2308d15"
+sha256_texto: "73cce986df95009c7c95cf2d558743a5049ef4edc044a62614727611954bb4ae"
 capturado_em_fonte: "2026-10-27T17:24:30.680485-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,18 +37,18 @@ Art. 2º.
 Revogadas as disposições em contrário esta lei entrará em vigor na data de sua publicação.
 
 
-Sala das Sessões da Câmara Municipal de Bicas, 02 de junho de 1971.   
+Sala das Sessões da Câmara Municipal de Bicas, 02 de junho de 1971.
   
-Os Vereadores que a este subscrevem   
-Ass: Amilcar Verlangieri Rebouças   
-Sebastião Cúgola  Gentil Correa de Almeida   
+Os Vereadores que a este subscrevem
+Ass: Amilcar Verlangieri Rebouças
+Sebastião Cúgola Gentil Correa de Almeida
 Sinval Gomes de Paiva  
- Urias Alves Barreto   
-José Messias Schettino   
-Oswaldo Cardoso da Costa   
-Paulo de Souza Aleixo   
+Urias Alves Barreto
+José Messias Schettino
+Oswaldo Cardoso da Costa
+Paulo de Souza Aleixo
 Antonio Gomes Cândido  
   
-  O Prefeito Municipal  
- Homero José Mattos de Souza.
+O Prefeito Municipal  
+Homero José Mattos de Souza.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12077"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12077/12077_texto_integral.pdf"
 sha256_fonte: "1c145718684f1b90d5f050b2ac2d29a79da8463cc6490ff32e81a5442c912295"
-sha256_texto: "4970736cbead7193c54203f856f3303927464912c0e14d7fd0daa126b0e89bee"
+sha256_texto: "0309f5bef7c1d1c67c4781c410f071c6e3593f5c12f55fe35d014a550fdac565"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O “LAR ASSISTENCIAL ESPÍRITA 
 
 A Câmara Municipal aprovou e eu, seu Presidente, promulgo nos termos do artigo 51, § 5º da Lei Orgânica do Município, de 30 de março de 1990, a Lei nº 7365, de 10 de dezembro de 1992.
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública o “Lar Assistencial Recanto da Mãe”.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública o “Lar Assistencial Recanto da Mãe”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Campinas, 10 de novembro de 1992.
 

@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 VI - licença-prêmio por tempo de serviço.
 
-**Parágrafo único** . Após cada período de 05 (cinco) anos de efetivo exercício de serviço público, o magistrado ou magistrada terá direito a licença- prêmio de três meses, admitida a sua conversão em pecúnia, observada a disponibilidade financeiro-orçamentária, quando da aposentadoria ou quando não gozada por necessidade do serviço. "
+**Parágrafo único** . Após cada período de 05 (cinco) anos de efetivo exercício de serviço público, o magistrado ou magistrada terá direito a licença-prêmio de três meses, admitida a sua conversão em pecúnia, observada a disponibilidade financeiro-orçamentária, quando da aposentadoria ou quando não gozada por necessidade do serviço. "
 
 **Art. 2º** As despesas com a execução da presente Lei correrão à conta de dotações orçamentárias do Poder Judiciário do Estado da Paraíba .
 

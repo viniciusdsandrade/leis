@@ -21,9 +21,9 @@ LEI N.° 3.348 , de 21 de JUNHO de 1965 Cria o cargo de Vice-Di retor do Colégi
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-Art. 1l - Fica criado, no quadro Permanente do Esta- do, o cargo de Vice-Diretor, nível F-19, isolado, de provimento em comissão, com a lotação de seu ocupante fixada no Colégio Estadual de Souza.
+Art. 1l - Fica criado, no quadro Permanente do Estado, o cargo de Vice-Diretor, nível F-19, isolado, de provimento em comissão, com a lotação de seu ocupante fixada no Colégio Estadual de Souza.
 
-**Art. 22** - Para atender, neste exercício, ao cumpr1 - mento do disposto no artigo anterior, é o Poder Executivo autoriza- do a abrir crédito especial até à quantia de @ 600.000 (seiscento s mil cruzeiros).
+**Art. 22** - Para atender, neste exercício, ao cumpr1 - mento do disposto no artigo anterior, é o Poder Executivo autorizado a abrir crédito especial até à quantia de @ 600.000 (seiscento s mil cruzeiros).
 
 **Art. 3º** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João de junho de 1965; ano 770 da Proclamação da Bepública. Pessoa, 10> me
 

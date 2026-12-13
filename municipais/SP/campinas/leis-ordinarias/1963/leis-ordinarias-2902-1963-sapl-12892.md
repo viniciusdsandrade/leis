@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 64/63 PROCESSO 1534
 fonte: "https://sapl.campinas.sp.leg.br/norma/12892"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12892/12892_texto_integral.pdf"
 sha256_fonte: "3b06539472030658bbf989cd66999f2e8b57f36ef30a890bf67974b35e9bc75b"
-sha256_texto: "3b262fb7427c837620f0bed2f54f27e55f7a55f947a7fd0e2070032b70dcc6c6"
+sha256_texto: "2a1c3cb13e4b467bc9ed2d1905c380d1e8564529bad07eea0e2dbf431c08b5f4"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE FRANCISCO MARCHI A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada Francisco Marchi a Rua 31 do Parque Taquaral, que tem início na Rua 9 e término na Rua 26 do mesmo loteamento.
+**Artigo 1°** - Fica denominada Francisco Marchi a Rua 31 do Parque Taquaral, que tem início na Rua 9 e término na Rua 26 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 20 de setembro de 1963.
 

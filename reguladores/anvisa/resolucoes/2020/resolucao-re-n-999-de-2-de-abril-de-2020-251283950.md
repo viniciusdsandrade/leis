@@ -269,7 +269,7 @@ Avental Cirúrgico De Polipropileno Cremer Duo
 
 ECOMED COMERCIO DE PRODUTOS MEDICOS LTDA / 29.992.682/0001-48
 
-Cânula de biópsia full core BioPince Ultra
+Cânula de biópsia full core BioPince™ Ultra
 
 25351.475227/2019-74 / 10337850133
 
@@ -1141,7 +1141,7 @@ RESSUSCITADOR MANUAL
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0493225201
 
-Filtro umidificador condensador higroscópico HEPA AirLife
+Filtro umidificador condensador higroscópico HEPA AirLife™
 
 25351.337022/2012-49 / 80102511116
 
@@ -1165,13 +1165,13 @@ PAQUÍMETRO E SCANNER ULTRASSÔNICO A/B
 
 8088 - EQUIPAMENTO - Alteração de informações de cadastro / 0880354204
 
-Circuito de Ventilador de Volume AirLife
+Circuito de Ventilador de Volume AirLife™
 
 25351.443935/2012-09 / 80102511130
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0505045206
 
-Nebulizador AirLife Brand Misty Finity
+Nebulizador AirLife™ Brand Misty Finity™
 
 25351.200059/2012-34 / 80102511059
 
@@ -1183,7 +1183,7 @@ Máscara de Oxigênio com Concentração Média AirLife
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0465047206
 
-Vital Signs® Circuito Respiratório para anestesia Limb-O
+Vital Signs® Circuito Respiratório para anestesia Limb-O™
 
 25351.094936/2016-17 / 80102511603
 
@@ -1201,13 +1201,13 @@ RESSUSCITADOR MANUAL COM VÁLVULA PEEP
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0493136200
 
-Circuito de Respiração Isotérmica AirLife
+Circuito de Respiração Isotérmica AirLife™
 
 25351.443895/2012-05 / 80102511128
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0493638208
 
-Filtro de retenção bacteriana/viral não condutor AirLife
+Filtro de retenção bacteriana/viral não condutor AirLife™
 
 25351.329200/2012-81 / 80102511095
 
@@ -1225,7 +1225,7 @@ Circuito para Ventilador Volumétrico AirLife
 
 80153 - MATERIAL - Alteração de informações em cadastro / 0486539201
 
-Circuito respiratório para ventilador AirLife
+Circuito respiratório para ventilador AirLife™
 
 25351.436309/2012-14 / 80102511125
 
@@ -1243,7 +1243,7 @@ LASERS CIRÚRGICOS OFTALMOLÓGICOS
 
 8062 - EQUIPAMENTO - Cancelamento de registro, cadastro ou notificação - ANVISA / 0922548200
 
-Dispositivo trocador de calor e umidade AirLife
+Dispositivo trocador de calor e umidade AirLife™
 
 25351.436297/2012-18 / 80102511124
 

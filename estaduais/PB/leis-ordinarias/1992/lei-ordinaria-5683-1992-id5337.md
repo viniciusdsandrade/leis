@@ -17,11 +17,11 @@ li GOVEl~NO DA PARA1BA
 
 LEI N.º s. 683 , de 18 de dezembro de 1992
 
-Reconhece de Utilidade Pública o CEN- TRO DE DESENVOLVIMENTO COMUNITÃRIO DE SÃO FRANCISCO, com sede no Distrito de são Francisco e foro no município de Sousa, e dá outras providências.
+Reconhece de Utilidade Pública o CENTRO DE DESENVOLVIMENTO COMUNITÃRIO DE SÃO FRANCISCO, com sede no Distrito de são Francisco e foro no município de Sousa, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Fa\'.O saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública o Centro de Desenvolvimento Comunitário de São Francisco, com sede no Distrito de são Francisco e foro no município de Sousa, no Es- tado da Paraíba.
+**Art. 10** - Fica reconhecida de Utilidade Pública o Centro de Desenvolvimento Comunitário de São Francisco, com sede no Distrito de são Francisco e foro no município de Sousa, no Estado da Paraíba.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 

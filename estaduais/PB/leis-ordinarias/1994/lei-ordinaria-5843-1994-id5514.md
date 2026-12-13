@@ -17,17 +17,17 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.843 , de 05 de janeiro de 19 94
 
-Dispõe sobre inspeção Sanitária,Ar- tesanal e Industrial dos produtos de origem animal no Estado da Parai ba e dá outras providências.
+Dispõe sobre inspeção Sanitária,Artesanal e Industrial dos produtos de origem animal no Estado da Parai ba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte L~i:
 
-Art. lo - Esta Lei regula a obrigatoriedade de pr~ via inspeção e fiscalização dos produtos de origem animal, produ- zidos no Estado da Para.Íba e destinados ao consumo, nos limites de sua área geográfica, nos termos do artigo 23, inqiso II, com- binado com o artigo 24, incisos V e XII, da Constituição Federai, e em consonância com o disposto nas Leis Federais no 1.283,de 18 de dezembro de 1950 e no 7.889, de 23 de novembro de 1989.
+Art. lo - Esta Lei regula a obrigatoriedade de pr~ via inspeção e fiscalização dos produtos de origem animal, produzidos no Estado da Para.Íba e destinados ao consumo, nos limites de sua área geográfica, nos termos do artigo 23, inqiso II, combinado com o artigo 24, incisos V e XII, da Constituição Federai, e em consonância com o disposto nas Leis Federais no 1.283,de 18 de dezembro de 1950 e no 7.889, de 23 de novembro de 1989.
 
-**Art. 20** - Cabe à Secretaria de Agricultura, Irri- gação e Abastecimento - SAIA/Pb, dar cumprimento às normas esta- belec.idas na presente Lei e impor as penalidades nela previstas.
+**Art. 20** - Cabe à Secretaria de Agricultura, Irrigação e Abastecimento - SAIA/Pb, dar cumprimento às normas esta- belec.idas na presente Lei e impor as penalidades nela previstas.
 
-Parágrafo Onico - Nas casas atacadistas e varejis- tas a Fiscalização e Inspeção de produtos de origem animal, fica- rá sob a responsabilidade da Secretaria de Saúde Pública.
+Parágrafo Onico - Nas casas atacadistas e varejistas a Fiscalização e Inspeção de produtos de origem animal, ficará sob a responsabilidade da Secretaria de Saúde Pública.
 
-**Art. 30** - A atuação da SAIA é exclusiva nesse se- tor, implicando na proibição de duplicidade de fiscalização e Ins peção Sanitária de outros órgãos do Governo do Estado da Paraíba nos estabelecimentos industriais ou entrepostos de produtos de origem animal.
+**Art. 30** - A atuação da SAIA é exclusiva nesse setor, implicando na proibição de duplicidade de fiscalização e Ins peção Sanitária de outros órgãos do Governo do Estado da Paraíba nos estabelecimentos industriais ou entrepostos de produtos de origem animal.
 
 CAE/nvs
 
@@ -35,23 +35,23 @@ IAL N O D. OFIC 1 ·L~AJX) W"IA D A T A \_lj\_ Qb..J .•\_D.LViUNl,AgDOI. o l4 
 
 -2-
 
-**Art. 40** - Fica ressalvad a a competênc ia da União, através do Ministério da Agricultu ra, do Abastecim ento e da Reforma Agrária, na inspeção e fiscalizaç ão de que trata esta Lei, quando a produção for destinada ao comércio interes- tadual ou internacio nal, sem prejuízo da colaboraç ão da SAIA/PB.
+**Art. 40** - Fica ressalvad a a competênc ia da União, através do Ministério da Agricultu ra, do Abastecim ento e da Reforma Agrária, na inspeção e fiscalizaç ão de que trata esta Lei, quando a produção for destinada ao comércio interestadual ou internacio nal, sem prejuízo da colaboraç ão da SAIA/PB.
 
-**Art. 50** - A Inspeção e Fiscalizaç ão de que trata a presente Lei abrangem os aspectos Industria l, Artesanal e Sanitário dos produtos de origem animal, comestíve is e não c~ mestíveis , sejam ou não adicionado s de produtos vegetais, pre- parados, transform ados, depositad os, ou em trânsito.
+**Art. 50** - A Inspeção e Fiscalizaç ão de que trata a presente Lei abrangem os aspectos Industria l, Artesanal e Sanitário dos produtos de origem animal, comestíve is e não c~ mestíveis , sejam ou não adicionado s de produtos vegetais, preparados, transform ados, depositad os, ou em trânsito.
 
-**Art. 60** - Os estabeleci mentos industria is e entreposto s de produtos de origem animal somente poderão fun- cionar, na forma da Legislação Federal e Estadual vigentes e me diante prévio registro da SAIA, observand o o disposto no art. 40.
+**Art. 60** - Os estabeleci mentos industria is e entreposto s de produtos de origem animal somente poderão funcionar, na forma da Legislação Federal e Estadual vigentes e me diante prévio registro da SAIA, observand o o disposto no art. 40.
 
-Parágrafo Onico - Constitui incumbênc ia primordia l da SAIA coibir o abate clandestin o de animais e a respectiva industria lização, e fomentar a instalação de abate- douros público.
+Parágrafo Onico - Constitui incumbênc ia primordia l da SAIA coibir o abate clandestin o de animais e a respectiva industria lização, e fomentar a instalação de abatedouros público.
 
 **Art. 70** - A Inspeção e a Fiscalizaç ão de que trata esta Lei serão procedida s, entre outros:
 
-I - nos estabeleci mentos industria is espe- cializado s, que se situem em áreas ur- banas ou rurais e nas proprieda des ru- rais com instalaçõe s adequadas para o abate de animais e seu preparo ou in- dustrializ ação, sob qualquer forma, p~ ra o consumo;
+I - nos estabeleci mentos industria is especializado s, que se situem em áreas urbanas ou rurais e nas proprieda des rurais com instalaçõe s adequadas para o abate de animais e seu preparo ou in- dustrializ ação, sob qualquer forma, p~ ra o consumo;
 
-II - nos entreposto s de recebimen to de dis- tribuição do pescado e nas fábricas que industrial izarem;
+II - nos entreposto s de recebimen to de distribuição do pescado e nas fábricas que industrial izarem;
 
-III - nas usinas de beneficiam ento de leite, nas fábricas de laticínio s, nos postos de recebimen tos, refrigeraç ão e ·mani- pulação dos seus derivados e nas pro-
+III - nas usinas de beneficiam ento de leite, nas fábricas de laticínio s, nos postos de recebimen tos, refrigeraç ão e ·manipulação dos seus derivados e nas pro-
 
--3- pried ades rura is com insta laçõ es ade- quad as para mani pulaç ão, indu stria li- zação ou prep aro do leite e seus deri - vado s, sob qualq uer form a, para o con- sumo ;
+-3- pried ades rura is com insta laçõ es ade- quad as para mani pulaç ão, indu stria lização ou prep aro do leite e seus deri - vado s, sob qualq uer form a, para o consumo ;
 
 IV - nos entre post os de ovos e nas fábr icas de prod utos deriv ados ;
 
@@ -71,9 +71,9 @@ IV - os ovos e seus deriv ados ;
 
 V - o mel de abel has, a cera e seus deri - vado s.
 
-Art. 9Q - Os labo ratór ios da rede ofic ial, quand o solic itado s, darão apoio técn ico para a feitu ra de aná- lises refer ente s aos prod utos de orige m anim al.
+Art. 9Q - Os labo ratór ios da rede ofic ial, quand o solic itado s, darão apoio técn ico para a feitu ra de análises refer ente s aos prod utos de orige m anim al.
 
-**Art. 10** - Os prod utos refer idos nos inci - sos IV e V do art. 7Q, desti nado s ao comé rcio no Estad o da Pa- raíba , que não puder em ser fisca lizad os nos cent ros de prod ução e nos pont os de emba rque, serão poste riorm ente inspe cion ados nos entre post os e em outro s estab eleci ment os loca lizad os nos cent ros cons umid ores, na rma que for estab elec idas no regu la- ment o da pres ente Lei.
+**Art. 10** - Os prod utos refer idos nos inci - sos IV e V do art. 7Q, desti nado s ao comé rcio no Estad o da Paraíba , que não puder em ser fisca lizad os nos cent ros de prod ução e nos pont os de emba rque, serão poste riorm ente inspe cion ados nos entre post os e em outro s estab eleci ment os loca lizad os nos cent ros cons umid ores, na rma que for estab elec idas no regu la- ment o da pres ente Lei.
 
 -4-
 
@@ -83,23 +83,23 @@ Art. 9Q - Os labo ratór ios da rede ofic ial, quand o solic itado s, darão apo
 
 **Art. 13** - Nenhu m produ to de orige m anima l poder á ser come rciali zado sem que haja nos Matad ouros Públi cos ou Priva dos um Vete rinár io respo nsáve l pela sua inspe ção.
 
-**Art. 14** - Será cobra da taxa de exped iente pela lavra tura de laudo de visto ria, quand o da inspe ção dos es- tabel ecim entos refer idos no Art. 10, nos termo s da Legis lação Tribu tária Estad ual e do regul amen to desta Lei.
+**Art. 14** - Será cobra da taxa de exped iente pela lavra tura de laudo de visto ria, quand o da inspe ção dos estabel ecim entos refer idos no Art. 10, nos termo s da Legis lação Tribu tária Estad ual e do regul amen to desta Lei.
 
-**Art. 15** - os estab eleci ment os regis trado s que adqui rirem produ tos de orige m para bene ficia r, mani pular ,ig dustr ializ ar ou armaz enar, dever ão mante r livro espec ial do re- gistr o de entra da e saída , const ando obrig atoria ment e a natur e- za e a proce dênci a das merc adori as.
+**Art. 15** - os estab eleci ment os regis trado s que adqui rirem produ tos de orige m para bene ficia r, mani pular ,ig dustr ializ ar ou armaz enar, dever ão mante r livro espec ial do registr o de entra da e saída , const ando obrig atoria ment e a natur e- za e a proce dênci a das merc adori as.
 
-**Art. 16** - As infra ções, às norma s previ s- tas nesta Lei serão punid as, isola das ou cumu lativa mente , com as segui ntes sançõ es, sem preju ízo das puniç ões de natur eza ci- vil e penal cabív eis;
+**Art. 16** - As infra ções, às norma s previ s- tas nesta Lei serão punid as, isola das ou cumu lativa mente , com as segui ntes sançõ es, sem preju ízo das puniç ões de natur eza civil e penal cabív eis;
 
 I - Adve rtênc ia, quand o o infra tor for pri mário ou não tiver agido com dolo ou má-fé ;
 
 II - Multa de até 25 UFR-P B, nos casos de reinc idênc ia, dolo ou má-fé ;
 
-III - Apree nsão ou inuti lizaç ão das maté- rias- prim as, produ tos, sub-p rodut os e deriv ados de orige m anima l,quan do não apres entar em condi ções higiê nico- sani- tária s adequ adas ao fim a que se des- tinam ou forem adult erado s;
+III - Apree nsão ou inuti lizaç ão das matérias- prim as, produ tos, sub-p rodut os e deriv ados de orige m anima l,quan do não apres entar em condi ções higiê nico- sani- tária s adequ adas ao fim a que se destinam ou forem adult erado s;
 
 -5 -
 
 IV - Su sp en sã o da s at iv id ad es do s es ta be le - ci m en to s, se ca us ar em ri sc o ou am ea de na tu re za hi gi ên ça ic o- sa ni tá ri a ou ca so de em ba ra ço da no aç ão fi sc al iz ad o- ra ~
 
-V - In te rd iç ão to ta l ou pa rc ia l do es ta be - le ci m en to , qu an do a in fr aç ão co ns is na fa ls if ic aç ão ou ti r ad ul te ra çã o de pr o- du to s, ou se ve ri fi ca r a in ex is tê nc ia de co nd iç õe s hi gi ên ic o- sa ni tá ri as ad e- qu ad as .
+V - In te rd iç ão to ta l ou pa rc ia l do es ta be - le ci m en to , qu an do a in fr aç ão co ns is na fa ls if ic aç ão ou ti r ad ul te ra çã o de pr o- du to s, ou se ve ri fica r a in ex is tê nc ia de co nd iç õe s hi gi ên ic o- sa ni tá ri as ad e- qu ad as .
 
 § lO - As m ul ta má xi mo de ci nq ue nt s po de rã o se r el ev a ve ze s, qu an do o ad as at é to r fa ça pr ev er qu vo lu m e do ne gó ci o do in fr a- e a pu ni çã o se rá in ef ic az .
 

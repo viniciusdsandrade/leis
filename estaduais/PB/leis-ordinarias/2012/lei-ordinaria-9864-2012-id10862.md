@@ -25,7 +25,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARA IDA Faz saber que a As
 
 **Art. 10** Ficam as operadoras de cartão de créd ito e débito, obrigadas a emitir um relatório no ato da tentativa dc compra, caso o cartão tcnha sido recusado, informando o motivo pelo qual ocorrcu a negativa de sua aprovação.
 
-**Art. 2°** O Programa Estadual de Orientação e Defesa do Consumidor - PROCON deverá fi scalizar a referida Lei e as multas aplicadas pelo não cumprimento da mesma, deverão ser as preceituadas na
+**Art. 2°** O Programa Estadual de Orientação e Defesa do Consumidor - PROCON deverá fiscalizar a referida Lei e as multas aplicadas pelo não cumprimento da mesma, deverão ser as preceituadas na
 
 Lei n° 8.078, de 11 de setembro de 1990 - Código de Defesa do Consumidor.
 

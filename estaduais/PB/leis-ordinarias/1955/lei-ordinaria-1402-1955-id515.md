@@ -19,7 +19,7 @@ ESTADO DA RARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. IEI N° 1.402, DE 
 
 O Presidente da Assembléia fas saber que o Poder Le- gialativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - Fica autorizado o Govêrno do Estado a coneg der a pensão mensal de l 600,00 (seiscentos cruzeiros) en favor de d Isabel Francisca de Oliveira, viúva do ex-funcionário público esta- dual João Paulo de Oliveira.
+**Art. 18** - Fica autorizado o Govêrno do Estado a coneg der a pensão mensal de l 600,00 (seiscentos cruzeiros) en favor de d Isabel Francisca de Oliveira, viúva do ex-funcionário público estadual João Paulo de Oliveira.
 
 **Art. 28** - O Chefe do Poder Executivo poderá, no corveg to exeroício, abrir o crédito até @ 200,00 (duzentos cruzeiros) • até e 7.200,00 (sete mil e duzentos cruzeiros) no exercício de 1956, para cumprimento desta Lei.
 

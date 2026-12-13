@@ -27,7 +27,7 @@ II – Gratificação por produtividade – concedida aos servidores estáveis d
 
 **§ 1º** O servidor somente poderá receber uma Gratificação Adicional de Qualificação, não sendo cumulativos os percentuais nem os valores.
 
-**§ 2º** Para fins de concessão da gratificação por produtividade, computar- se-á somente o tempo de efetivo exercício do servidor no Tribunal de Justiça do Estado do Amazonas, excluindo-se do cômputo o período de estágio probatório e suspendendo-se a contagem quando o servidor for cedido, com ou sem ônus, para outro órgão.
+**§ 2º** Para fins de concessão da gratificação por produtividade, computar-se-á somente o tempo de efetivo exercício do servidor no Tribunal de Justiça do Estado do Amazonas, excluindo-se do cômputo o período de estágio probatório e suspendendo-se a contagem quando o servidor for cedido, com ou sem ônus, para outro órgão.
 
 **§ 3º** A gratificação por produtividade instituída no inciso II deste artigo será implementada por resolução do Tribunal de Justiça, sendo vedado o cômputo, para fins de concessão, de período anterior a esta Lei.
 

@@ -17,7 +17,7 @@ Certifico,.para os devidos fins, qUê ésta
 
 LEI fOi publicada no Dor . ,--. Ne.tapata, 2K..J. f q ! jk'#I'
 
-l- .><:'.., lA ~-><.......•.. ···.-;1 ~ -G;;;;:ê;;' ~er nela ::;:'",,~.!;- Execuf d~R :S:1"CA \_ ..".",(....roA ~)-­ L . I IV~ e eglstro Cló; 1"1'.'.\_ I,; agls ação da Casa Civil do Governador
+l- .><:'.., lA ~-><.......•.. ···.-;1 ~ -G;;;;:ê;;' ~er nela ::;:'",,~.!;- Execuf d~R :S:1"CA \_ ..".",(....roA ~)- L . I IV~ e eglstro Cló; 1"1'.'.\_ I,; agls ação da Casa Civil do Governador
 
 ESTADO DA PARAisA
 

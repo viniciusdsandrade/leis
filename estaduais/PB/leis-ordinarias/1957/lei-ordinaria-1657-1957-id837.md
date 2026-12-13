@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica extinta a carreira de Inspetor de Alunos, à medida em que os cargos foram vagando.
 
-**Art. 2°** - Fica acrescentada de mais cento e cinquenta (150) Regentes de Classe, Referência I, (Mensalistas) e oitenta (80) Serventes-Porteiros, Referência 1 (Diaristas), na Tabela de Extranumerários, com a lotação de seus ocupantes fixa- da no Departamento de Educação.
+**Art. 2°** - Fica acrescentada de mais cento e cinquenta (150) Regentes de Classe, Referência I, (Mensalistas) e oitenta (80) Serventes-Porteiros, Referência 1 (Diaristas), na Tabela de Extranumerários, com a lotação de seus ocupantes fixada no Departamento de Educação.
 
 **Art. 3°** - Para execução da presente Le1, no corrente exercício, fica aberto, pela Secretaria de Educação e Cultura, o crédito especial de @$ 300.000,00 (trezentos m11 cru - zeiros). Palácio do Govêrno do Estado da Paraíba, 10 de fevereiro de 1957, 69º da Proclamação da República. toris Mitira

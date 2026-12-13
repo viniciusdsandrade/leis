@@ -869,7 +869,7 @@ VIII - avaliações realizadas por bancos públicos federais, bem como empresas 
 
 ##### Seção I — Dos Espaços Físicos em Águas públicas
 
-**Art. 67.** As estruturas náuticas de uso restrito ou de uso misto onde houver cobrança para circulação de pessoas, atracação ou ancoragem de embarcações, terão o valor do preço anual pelo uso do espaço físico em águas públicas federais calculado através da aplicação de percentual de 2% sobre o valor da receita bruta auferida pela exploração econômica da área de espelho dágua.
+**Art. 67.** As estruturas náuticas de uso restrito ou de uso misto onde houver cobrança para circulação de pessoas, atracação ou ancoragem de embarcações, terão o valor do preço anual pelo uso do espaço físico em águas públicas federais calculado através da aplicação de percentual de 2% sobre o valor da receita bruta auferida pela exploração econômica da área de espelho d’água.
 
 **§ 1º** A renda bruta auferida pela exploração econômica da estrutura náutica em águas públicas poderá ser demonstrada por meio do último balanço tornado público pelo cessionário, por meio de receita declarada na declaração anual de imposto de renda, ou por meio de demonstrativos contábeis assinado por profissional contabilista reconhecido pela Comissão de Valores Mobiliários.
 

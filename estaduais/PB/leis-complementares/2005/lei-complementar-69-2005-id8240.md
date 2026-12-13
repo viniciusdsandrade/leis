@@ -65,9 +65,9 @@ b) desenvolver e executar programas que visem a garantir o exercício dos direit
 
 •
 
-XIIl - SECRETARIA DE ESTADO DA INFRA- ESTRUTURA
+XIIl - SECRETARIA DE ESTADO DA INFRA-ESTRUTURA
 
-e) gerenciar estudos, programas e projetos de infra- estrutura no território paraibano;
+e) gerenciar estudos, programas e projetos de infra-estrutura no território paraibano;
 
 XIV - SECRETARIA DE ESTADO DA CJiNCIA E TECNOLOGIA E DO MEIO AMBIENTE
 

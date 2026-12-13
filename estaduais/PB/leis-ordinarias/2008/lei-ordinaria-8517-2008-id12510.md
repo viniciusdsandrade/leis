@@ -35,7 +35,7 @@ Art. l° Fica o Poder Executivo autorizado a contratar operação de crédito, a
 
 Constituição Federal, ou outros recursos que, com idêntica finalidade, venham a substituí-los.
 
-Parágrafo UDlCO. Na hipótese de insuficiência dos recursos previstos no caput fica o Poder Executivo autorizado a vincular, mediante prévia aceifação do BNDES, outros recursos para assegurar o pagamento das obrigações fi nanceiras decorrentes do contrato celebrado.
+Parágrafo UDlCO. Na hipótese de insuficiência dos recursos previstos no caput fica o Poder Executivo autorizado a vincular, mediante prévia aceifação do BNDES, outros recursos para assegurar o pagamento das obrigações financeiras decorrentes do contrato celebrado.
 
 **Art. 3°** Os recursos provenientes da operação de crédito objeto do financiamento serão consignados como receita no orçamento ou em créditos adicionais.
 

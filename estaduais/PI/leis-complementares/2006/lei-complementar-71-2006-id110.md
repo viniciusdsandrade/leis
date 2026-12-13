@@ -307,7 +307,7 @@ CAPITULO III DA PROMOÇÃO E PROGRESSÃO DO PESSOAL DE APOIO TÉCNICO E ADMINIST
 
 I – à avaliação de desempenho, a cada 02 (dois) anos, segundo critérios a serem fixados em lei ordinária específica;
 
-II – à comprovação, de conclusão de cursos de atualização ou aperfeiçoamento, na respectiva área de atuação, num total mínimo de 120 (cento e vinte) horas-aula, admitindo- se apenas o somatório de cursos de, no mínimo, vinte horas-aula.
+II – à comprovação, de conclusão de cursos de atualização ou aperfeiçoamento, na respectiva área de atuação, num total mínimo de 120 (cento e vinte) horas-aula, admitindo-se apenas o somatório de cursos de, no mínimo, vinte horas-aula.
 
 **§ 1º** A avaliação de desempenho de que trata este artigo só entrará em vigor depois de sua efetiva regulamentação por lei ordinária específica.
 
@@ -373,7 +373,7 @@ CAPITULO VI DA POSSE
 
 **§ 1º** O prazo de que trata este artigo poderá ser prorrogado por 30 (trinta) dias, para a capital e 60 (sessenta) dias para o interior, mediante solicitação escrita e fundamentada do interessado e despacho da autoridade competente.
 
-**§ 2º** Se não se efetivar a posse dentro dos prazos previstos neste artigo, tornar- se-á sem efeito a nomeação.
+**§ 2º** Se não se efetivar a posse dentro dos prazos previstos neste artigo, tornar-se-á sem efeito a nomeação.
 
 **Art. 44.** Tem-se por empossado o trabalhador em educação pública do Estado do Piauí após a assinatura de termo em que conste o ato que o nomeou e o compromisso de fiel cumprimento dos deveres e atribuições de cargo ou função.
 

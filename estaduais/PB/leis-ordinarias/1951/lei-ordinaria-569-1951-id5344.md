@@ -21,8 +21,8 @@ LEI N. Concede aos oficiais e praças da Policia Militar do Estado os be nefíci
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Aos oficiais e praças da Polícia Militar do Estado que satisfaçam os requisitos exigidos, se- rão concedidos, integralmente, mediante requerimento devidamen te instruido, todos os benefícios e as vantagens de que tra- ta a Lei Federal n° 1 267, de 9 de dezembro de 1950.
+**Art. 1º** - Aos oficiais e praças da Polícia Militar do Estado que satisfaçam os requisitos exigidos, serão concedidos, integralmente, mediante requerimento devidamen te instruido, todos os benefícios e as vantagens de que trata a Lei Federal n° 1 267, de 9 de dezembro de 1950.
 
-**Art. 20** - Esta Lei entrará em vigôr na da- ta de sua publicação, ficando revogadas as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1951; 638 da Proclamação da República. rias Mantr
+**Art. 20** - Esta Lei entrará em vigôr na data de sua publicação, ficando revogadas as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1951; 638 da Proclamação da República. rias Mantr
 
 Publieada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 11-Outubro-1951 Ting + 17 SECRETÁRIO)

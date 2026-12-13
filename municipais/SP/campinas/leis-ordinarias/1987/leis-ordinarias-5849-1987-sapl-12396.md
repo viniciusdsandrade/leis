@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12396"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12396/12396_texto_integral.pdf"
 sha256_fonte: "48d74fa6b8466861c06aa34d177da04290f60d887b1d636e5237ff4e7f9a88a9"
-sha256_texto: "1038754c1871764405a3178e8439497962d92fd7920f019de9aa4c8e9ca7f984"
+sha256_texto: "55163374151d24b93d4ca073a392945f986134b7532c3eaaae0ae5f2ef2b3540"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O “CENTRO DE CONTROLE E INVEST
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado órgão de utilidade pública municipal o “Centro de Controle e Investigação Imunológica Dr. A.C. Corsini”.
+**Artigo 1º** - Fica declarado órgão de utilidade pública municipal o “Centro de Controle e Investigação Imunológica Dr. A.C. Corsini”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação.
 
 Paço Municipal, 30 de outubro de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 
-Números de Toques ­ 533
+Números de Toques - 533
 

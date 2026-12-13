@@ -19,13 +19,13 @@ RESOLUÇÃO N° 095/03
 
 Cria o Projeto Assembléia Itinerante e dá outras providências.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA aprovou e eu promulgo a se- guinte Resolução:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 1°** Fica criado o Projeto Assembléia Itinerante que tem como objetivo reunir a Assembléia Le- gislativa nos municípios do interior do Estado, em caráter temporário.
+**Art. 1°** Fica criado o Projeto Assembléia Itinerante que tem como objetivo reunir a Assembléia Legislativa nos municípios do interior do Estado, em caráter temporário.
 
 **§ 1°** A sede do Poder Legislativo será transferida, eventualmente, por meio de Resolução deliberada em Plenário que estabelecerá local, data e horário.
 
-**§ 2°** As sessões realizadas pela Assembléia Itinerante terão caráter ordinário, independentemente de dias e horários estabelecidos no Regimento Interno, em face de excepcional idade estabeleci da no parágra- fo anterior.
+**§ 2°** As sessões realizadas pela Assembléia Itinerante terão caráter ordinário, independentemente de dias e horários estabelecidos no Regimento Interno, em face de excepcional idade estabeleci da no parágrafo anterior.
 
 **Art. 2°** Os Parlamentares e seus assessores não farão jus a diárias.
 

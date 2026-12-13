@@ -63,7 +63,7 @@ Art.134.........................................................................
 
 IX - o Defensor Público-Geral do Estado.
 
-**Art. 159.** A Defensoria Pública é instituição permanente e essencial à função jurisdicional do Estado, incumbindo- lhe prestar assistência jurídica integral e gratuita aos necessitados, no âmbito judicial e extrajudicial, compreendendo a postulação e defesa de seus direitos em todos os graus e instâncias, na forma do art. 5°, inciso LXXIV da Constituição Federal.
+**Art. 159.** A Defensoria Pública é instituição permanente e essencial à função jurisdicional do Estado, incumbindo-lhe prestar assistência jurídica integral e gratuita aos necessitados, no âmbito judicial e extrajudicial, compreendendo a postulação e defesa de seus direitos em todos os graus e instâncias, na forma do art. 5°, inciso LXXIV da Constituição Federal.
 
 Houve um erro material. Deve existir vírgula após a expressão “inciso LXXIV
 

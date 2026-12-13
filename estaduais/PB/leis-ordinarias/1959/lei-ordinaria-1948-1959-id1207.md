@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.948, de 13 de Janeiro de 1959 Dispõe sôbre a pensão conce- dida à viúva do ex-Deputado José Mar- ques da Silva Mariz.
+LEI N. 1.948, de 13 de Janeiro de 1959 Dispõe sôbre a pensão concedida à viúva do ex-Deputado José Marques da Silva Mariz.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 

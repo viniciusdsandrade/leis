@@ -37,6 +37,6 @@ O. OPTCIAL
 
 -2-
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de janeiro de 1992; 1040 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de janeiro de 1992; 1040 da Proclamação da República.
 
 , Comércio, ência e T enologia

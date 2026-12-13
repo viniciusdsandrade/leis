@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - Fica o Poder Executivo autorizado a criar urna Escola de 20 grau, no Bairro Popular, Município de Santa Rita.
 
-**Art. 20** - Essa Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário.
+**Art. 20** - Essa Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de agosto de 1989; 1010 da Proclamação da República.
 

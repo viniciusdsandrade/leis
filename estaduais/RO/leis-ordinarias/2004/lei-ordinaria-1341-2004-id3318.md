@@ -19,7 +19,7 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1341, DE 28 DE MAIO DE 2004. 
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Ficam reajustadas em 10% (dez por cento) as remunerações dos Servidores Públicos Esta- duais do Poder Judiciário.
+**Art. 1°.** Ficam reajustadas em 10% (dez por cento) as remunerações dos Servidores Públicos Estaduais do Poder Judiciário.
 
 **Parágrafo único.** O reajuste de que trata o caput deste artigo será pago em duas (02) parcelas, sendo a primeira parcela correspondente a 7% (sete por cento), a partir do dia 1° de maio de 2004, e a segunda referente a 3% (três por cento) a partir do dia 1° de setembro de 2004.
 

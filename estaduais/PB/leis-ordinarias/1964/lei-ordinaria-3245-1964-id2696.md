@@ -21,7 +21,7 @@ LEI N.° 3.245 , de 23 de de 19 64 dezembro Autoriza o Poder Exe cutivo a abrir 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir, pela Se cretaria do Interior e Justiça, créditos especiais até a importância de .. Cr$ 28.000. 000, 00 (vinte e oito milhões de cruzeiros) destinados a atender à co- bertura das despesas com o programa de assistência técnica aos municípios e com investimentos, equipamentos e instalações da nova sede do Departamento de Assistência Técnica aos Municípios, da seguinte forma:
+**Art. 19** - Fica o Poder Executivo autorizado a abrir, pela Se cretaria do Interior e Justiça, créditos especiais até a importância de .. Cr$ 28.000. 000, 00 (vinte e oito milhões de cruzeiros) destinados a atender à cobertura das despesas com o programa de assistência técnica aos municípios e com investimentos, equipamentos e instalações da nova sede do Departamento de Assistência Técnica aos Municípios, da seguinte forma:
 
 a) instalações e equipamentos .......... Cr$ 3.000.000,00
 

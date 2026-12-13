@@ -45,9 +45,9 @@ MODERNIZAÇÃO DA 11.013.04.784.2051.1431 4590 0640 1.928.781,64 ESTRUTURA DO PO
 
 TOTAL R$ 1.928.781,64
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 10/08/2018, às 11:27, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2598155 e o código CRC ED185271.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2598155 e o código CRC ED185271.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=3001353&infr… 2/3
 

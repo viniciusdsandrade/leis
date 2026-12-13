@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4473"
 data: 2017-05-08
-ementa: "INSTITUI NO CALENDÁRIO OFICIAL O &#8220;DIA ESTADUAL DA JUVENTUDE CRISTÃ&#8221;."
+ementa: "INSTITUI NO CALENDÁRIO OFICIAL O “DIA ESTADUAL DA JUVENTUDE CRISTÃ”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.517"
 fonte: "https://sapl.al.am.leg.br/norma/9793"

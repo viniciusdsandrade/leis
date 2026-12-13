@@ -394,7 +394,7 @@ SOFTWARE ASHVINS
 
 CONMED DO BRASIL COMERCIO, IMPORTACAO E EXPORTACAO DE PRODUTOS MEDICOS HOSPITALARES LTDA / 23.351.545/0001-48
 
-Sistema de Distração de Quadril para Mesa Cirúrgica Paradigm® Revolution
+Sistema de Distração de Quadril para Mesa Cirúrgica Paradigm® Revolution™
 
 25351.437040/2024-30 / 81544229026
 

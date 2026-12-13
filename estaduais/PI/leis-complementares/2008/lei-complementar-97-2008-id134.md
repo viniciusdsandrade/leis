@@ -101,7 +101,7 @@ IV – duas Varas Criminais, denominadas numericamente de 1ª e 2ª Vara Crimina
 
 3/3
 
-**§ 1º** A pessoa jurídica de direito público ou privado interessada na implantação ou ampliação de juizados ou anexos poderá solicitar a formalização de convênio, responsabilizando- se pelo aparelhamento e pelas despesas de manutenção e funcionamento.
+**§ 1º** A pessoa jurídica de direito público ou privado interessada na implantação ou ampliação de juizados ou anexos poderá solicitar a formalização de convênio, responsabilizando-se pelo aparelhamento e pelas despesas de manutenção e funcionamento.
 
 **§ 2º** O Tribunal de Justiça, no prazo de cento e vinte dias, a partir da publicação desta Lei, encaminhará à Assembléia Legislativa Resolução para se consubstanciar em Projeto de
 

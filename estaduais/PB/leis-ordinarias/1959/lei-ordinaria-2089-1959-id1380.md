@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Pago saber que o Poder legislativo decreta e
 
 **Art. 2º** - I autorizada a abertura do crédito especial correspondente.
 
-**Art. 3º** - A presente Lei vigorara a partir de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 5 de Maio de 1959; 712 da Proclanação da República.
+**Art. 3º** - A presente Lei vigorara a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Maio de 1959; 712 da Proclanação da República.
 
 PUBLICADO NO IM NESTA FATA

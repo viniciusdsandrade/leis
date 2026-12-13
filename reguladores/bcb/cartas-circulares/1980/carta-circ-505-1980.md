@@ -20,7 +20,7 @@ CARTA-CIRCULAR N° 505
 
 Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 
-COLHEITADEIRAS AUTOMOTRIZES — Para fins do que dispõe o MCR 10- 1-7, comunicamos que foi apresentado a este Banco Central o “Certificado de Registro de Fabri- cação”, com validade até 31.12.80, das colheitadeiras:
+COLHEITADEIRAS AUTOMOTRIZES — Para fins do que dispõe o MCR 10- 1-7, comunicamos que foi apresentado a este Banco Central o “Certificado de Registro de Fabricação”, com validade até 31.12.80, das colheitadeiras:
 
 a) modelo NEW HOLLAND 5050, produzida pela SPERRY S.A.;
 
@@ -50,7 +50,7 @@ Documento n° 1
 
 ...........................................................................................................................................................
 
-b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento In- dustrial (CDI), conforme Certificado Aditivo ou Certificado de Registro de Fabricação apresen- tado ao Banco Central, com prazo de validade até 31.12.80:
+b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado Aditivo ou Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.80:
 
 INDÚSTRIA MODELO
 

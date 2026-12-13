@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1142"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/505/text"
 sha256_fonte: "d4943ff6253f7cace687335a544b020b92aaa3edb1b14836fc1c18c05a986b81"
-sha256_texto: "82db5d7cedb4d69803dc004f9dfaaa08895be311a6d2aef3540b338c60498b44"
+sha256_texto: "5a7d0be62b2117e82aabbefd2119b4d7138a42356fcddbde0fb16ee492af87d0"
 capturado_em_fonte: "2026-10-27T17:25:07.817840-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ A Câmara Municipal de Bicas, por seus Vereadores aprovou e eu, Prefeito Municip
 
 Art. 1º.
 
-Fica o Governo do Município autorizado a proceder a permuta de um seu veículo motorizado uma “Picap” Willys por outro veículo:  Rural-Willys de passageiros, para atendimento dos serviços desta Prefeitura.
+Fica o Governo do Município autorizado a proceder a permuta de um seu veículo motorizado uma “Picap” Willys por outro veículo: Rural-Willys de passageiros, para atendimento dos serviços desta Prefeitura.
 
 
 Art. 2º.
@@ -42,8 +42,8 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 13 de abril de 1970.    
+Prefeitura Municipal de Bicas, 13 de abril de 1970.
   
- Gilson Lamha  
+Gilson Lamha  
 Prefeito Municipal
 

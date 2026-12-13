@@ -23,7 +23,7 @@ art. 79, do Capítulo I, do Título II e ao
 
 art. 89, do Capítulo II, do Título II, da Lei-Delegada n° 153, de 12 de março de 1982. PUBLICADO Diário Oficial no C Dara: 09/08/ 83 Conceicão des. do responsável Governador do Estado do Piauí no uso de suas atribuições legais, com fundamento no "caput" do art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele- gada:
 
-**Art. 19** - O item 2, do art. 30, Capítulo I, Título I; o item IV, do art. 79, do Capítulo I, do Título II e o art. 80 do Ca- pítulo II, do Título II, da Lei-Delegada nº 153, de 12 de março de 1982, passam a ter a seguinte redação: "Art. 39° 1. Orgão Colegiado: 2. 2.1. Conselho Estadual de Saúde 2.1.1. Secretaria Executiva
+**Art. 19** - O item 2, do art. 30, Capítulo I, Título I; o item IV, do art. 79, do Capítulo I, do Título II e o art. 80 do Capítulo II, do Título II, da Lei-Delegada nº 153, de 12 de março de 1982, passam a ter a seguinte redação: "Art. 39° 1. Orgão Colegiado: 2. 2.1. Conselho Estadual de Saúde 2.1.1. Secretaria Executiva
 
 **Art. 79** I) II) III) funcionar como órgão técnico de assessora IV) mento ao Conselho Estadual de Saúde;
 
@@ -35,7 +35,7 @@ art. 79, do Capítulo I, do Título II e ao
 
 art. 89, do Capítulo II, do Título II, da Lei-Delegada n° 153, de 12 de março de 1982. PUBLICADO Diário Oficial no C Dara: 09/08/ 83 Conceicão des. do responsável Governador do Estado do Piauí no uso de suas atribuições legais, com fundamento no "caput" do art. 21 da Constituição Estadual e na Resolução n° 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele- gada:
 
-**Art. 19** - O item 2, do art. 30, Capítulo I, Título I; o item IV, do art. 79, do Capítulo I, do Título II e o art. 80 do Ca- pítulo II, do Título II, da Lei-Delegada nº 153, de 12 de março de 1982, passam a ter a seguinte redação: "Art. 39° 1. Orgão Colegiado: 2. 2.1. Conselho Estadual de Saúde 2.1.1. Secretaria Executiva
+**Art. 19** - O item 2, do art. 30, Capítulo I, Título I; o item IV, do art. 79, do Capítulo I, do Título II e o art. 80 do Capítulo II, do Título II, da Lei-Delegada nº 153, de 12 de março de 1982, passam a ter a seguinte redação: "Art. 39° 1. Orgão Colegiado: 2. 2.1. Conselho Estadual de Saúde 2.1.1. Secretaria Executiva
 
 **Art. 79** I) II) III) funcionar como órgão técnico de assessora IV) mento ao Conselho Estadual de Saúde;
 
@@ -49,7 +49,7 @@ art. 89, do Capítulo II, do Título II, da Lei-Delegada nº 153, de 12 de març
 
 O Governador do Estado do Piauí тихихихи хАхх no uso de suas atribuições legais, com fundamento no "caput" do art. 21 da Constituição Estadual e na Resolução nº 143, de 22.01.82, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Dele- gada:
 
-**Art. 19** - O item 2, do art. 39, Capítulo I, Título I; o item IV, do art. 7º, do Capítulo I, do Título II e o art. 89 do Ca- pítulo II, do Título II, da Lei-Delegada nº 153, de 12 de março de 1982, passam a ter a seguinte redação: "Art.
+**Art. 19** - O item 2, do art. 39, Capítulo I, Título I; o item IV, do art. 7º, do Capítulo I, do Título II e o art. 89 do Capítulo II, do Título II, da Lei-Delegada nº 153, de 12 de março de 1982, passam a ter a seguinte redação: "Art.
 
 1. Orgão Colegiado: 2. 2.1. Conselho Estadual de Saúde 2.1.1. Secretaria Executiva
 
@@ -57,18 +57,18 @@ O Governador do Estado do Piauí тихихихи хАхх no uso de suas atribu
 
 #### CAPÍTULO II DO ÓRGÃO COLEGIADO
 
-**Art. 89** - O Conselho Estadual de Saúde, órgão colegiado da secretaria, será presidido pelo Secretário, terá sua composição, competên- cia e funcionamento definidos em regulamento próprio, aprovado por ato do Chefe do Poder Executivo."
+**Art. 89** - O Conselho Estadual de Saúde, órgão colegiado da secretaria, será presidido pelo Secretário, terá sua composição, competência e funcionamento definidos em regulamento próprio, aprovado por ato do Chefe do Poder Executivo."
 
-**Art. 20** - Revogadas as disposições em contrário, esta Lei en- trará em vigor na data de sua publicação. PALÁCIO DO COVERNO DO ESTADO DO BEAUZ, EM TEORINA, O9 dO agOSTO 1. litel ESTADO GOVERNADOR lian tessoa Morema pete, SECRETARIO DE GOVERNO Lavallo SECRETARIO SAUDE DE SECRETARIO DE ADMINISTRAÇÃO
-
-#### CAPÍTULO II DO ÓRGÃO COLEGIADO
-
-**Art. 89** - O Conselho Estadual de Saúde, órgão colegiado da secretaria, será presidido pelo Secretário, terá sua composição, competên- cia e funcionamento definidos em regulamento próprio, aprovado por ato do Chefe do Poder Executivo."
-
-**Art. 20** - Revogadas as disposições em contrário, esta Lei en- trará em vigor na data de sua publicação. PALÁCIO DO COVERNO DO ESTADO DO BEAUZ, EM TEORINA, O9 dO agOSTO 1. litel ESTADO GOVERNADOR lian tessoa Morema pete, SECRETARIO DE GOVERNO Lavallo SECRETARIO SAUDE DE SECRETARIO DE ADMINISTRAÇÃO
+**Art. 20** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO COVERNO DO ESTADO DO BEAUZ, EM TEORINA, O9 dO agOSTO 1. litel ESTADO GOVERNADOR lian tessoa Morema pete, SECRETARIO DE GOVERNO Lavallo SECRETARIO SAUDE DE SECRETARIO DE ADMINISTRAÇÃO
 
 #### CAPÍTULO II DO ÓRGÃO COLEGIADO
 
-**Art. 89** - O Conselho Estadual de Saúde, órgão colegiado da Secretaria, será presidido pelo Secretário, terá sua composição, competên- cia e funcionamento definidos em regulamento próprio, aprovado por ato do Chefe do Poder Executivo."
+**Art. 89** - O Conselho Estadual de Saúde, órgão colegiado da secretaria, será presidido pelo Secretário, terá sua composição, competência e funcionamento definidos em regulamento próprio, aprovado por ato do Chefe do Poder Executivo."
 
-**Art. 29** - Revogadas as disposições em contrário, esta Lei en- trará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, eM Teresina, OJ dE agOsto 1. lute ESTADO GOVERNADOR DO Urantessoa Morema pude SECRETARIO DE GOVERNO Ativavalio SECRETARIC SAUDE Naux SECRETARIO ADMINISTRAÇÃO DE
+**Art. 20** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO COVERNO DO ESTADO DO BEAUZ, EM TEORINA, O9 dO agOSTO 1. litel ESTADO GOVERNADOR lian tessoa Morema pete, SECRETARIO DE GOVERNO Lavallo SECRETARIO SAUDE DE SECRETARIO DE ADMINISTRAÇÃO
+
+#### CAPÍTULO II DO ÓRGÃO COLEGIADO
+
+**Art. 89** - O Conselho Estadual de Saúde, órgão colegiado da Secretaria, será presidido pelo Secretário, terá sua composição, competência e funcionamento definidos em regulamento próprio, aprovado por ato do Chefe do Poder Executivo."
+
+**Art. 29** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, eM Teresina, OJ dE agOsto 1. lute ESTADO GOVERNADOR DO Urantessoa Morema pude SECRETARIO DE GOVERNO Ativavalio SECRETARIC SAUDE Naux SECRETARIO ADMINISTRAÇÃO DE

@@ -25,10 +25,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - (VETADO).
 
-**Art. 38** - Fica o Govêrno do Estado autorizado, igualmen- te, a abrir o crédito necessário è execução da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposi- çoes em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pessoa,
+**Art. 38** - Fica o Govêrno do Estado autorizado, igualmente, a abrir o crédito necessário è execução da presente lei, que entrará em vigor na data de sua publicação, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pessoa,
 
 de Outubro de 1961; 72° da Proclamação da República. Породи вор
 
 ГD31: 10
 
-No uso da atribuição que me confere o art. 33, § 19, da Constituição do Estado, VETO PARCIALMINTE, o Decre- to legislativo nº 293, de 13 de outubro corrente, que visa a autorizar o Govêrno do Estado a conceder auxílio ao muni cípio de Pombal para o custeio das despêsas decorrentes das comemorações do centenário daquela cidade. O artigo 2º invade a competência do Poder Execu- tivo ao estipular detalhes quanto à forma de pagemento de auxílio concedido. A lei, por impessoal, não deve indi - car pessoas a quem deve ser entregue importância destinada a empreendimente público. O Estado aceita colaborar até à importância prevista. Mas a maneira de aplicá-la é prerro gativa inalienável do Poder Administrativo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1961. Pedro moreno time GOVLRNADOR
+No uso da atribuição que me confere o art. 33, § 19, da Constituição do Estado, VETO PARCIALMINTE, o Decreto legislativo nº 293, de 13 de outubro corrente, que visa a autorizar o Govêrno do Estado a conceder auxílio ao muni cípio de Pombal para o custeio das despêsas decorrentes das comemorações do centenário daquela cidade. O artigo 2º invade a competência do Poder Executivo ao estipular detalhes quanto à forma de pagemento de auxílio concedido. A lei, por impessoal, não deve indi - car pessoas a quem deve ser entregue importância destinada a empreendimente público. O Estado aceita colaborar até à importância prevista. Mas a maneira de aplicá-la é prerro gativa inalienável do Poder Administrativo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1961. Pedro moreno time GOVLRNADOR

@@ -36,7 +36,7 @@ II - validado, antes de sua remessa, utilizando o esquema de validação XSD (XM
 
 6. A forma de registro da comunicação referida no item anterior será estabelecida em comunicado específico a ser divulgado pelo Desig.
 
-7. A instituição responsável por consolidado econômico- financeiro integrado somente por instituições financeiras ou instituições autorizadas a funcionar pelo Banco Central do Brasil também pode registrar comunicação, nos termos referidos no item 5, para liberá-la da remessa do documento de código 2060.
+7. A instituição responsável por consolidado econômico-financeiro integrado somente por instituições financeiras ou instituições autorizadas a funcionar pelo Banco Central do Brasil também pode registrar comunicação, nos termos referidos no item 5, para liberá-la da remessa do documento de código 2060.
 
 8. As instituições dispensadas ou liberadas da remessa do DRM, que deixarem de registrar a comunicação referida nos itens 5 e 7, sujeitam-se às penalidades previstas na legislação vigente, desde a data-limite para a remessa até a data do registro da comunicação.
 

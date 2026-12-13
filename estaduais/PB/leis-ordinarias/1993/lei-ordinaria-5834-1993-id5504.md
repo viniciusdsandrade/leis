@@ -25,13 +25,13 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art . 5 Q - ...................................... • • • • • • •
 
-. . . .. . . .. . . . . . . . . . . .. . .. . . .. . . . . . . . . . . . . . . .. . . . . . . . . . . . . . .. . . . . . . . . . . . "IV - 2% (dois por cento) para automóvei s, camionete s e embarcaçõ es recreativa s ou esportiva s, inclusive "jet ski", bem como para qualquer outro veículo automotor não incluído nos incisos ante- riores".
+. . . .. . . .. . . . . . . . . . . .. . .. . . .. . . . . . . . . . . . . . . .. . . . . . . . . . . . . . .. . . . . . . . . . . . "IV - 2% (dois por cento) para automóvei s, camionete s e embarcaçõ es recreativa s ou esportiva s, inclusive "jet ski", bem como para qualquer outro veículo automotor não incluído nos incisos anteriores".
 
 **Art. 20** - Esta Lei entra em vigor na data de sua pu- /
 
 blicação, produzind o seus efeitos a partir de lO de janeiro de 1994.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 28 de dezembro de 1993; 1050 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 1050 da Proclamaç ão da República .
 
 (2..--E- C!CERO DE GOVERNADOR EM E
 

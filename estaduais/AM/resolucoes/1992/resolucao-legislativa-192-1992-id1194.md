@@ -25,7 +25,7 @@ A MESA DIRETORA DA ASSEMBLÉMBIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do 
 
 Anexo desta Resolução Legislativa.
 
-**Art. 2º** - Fica revogado o parágrafo único do art. 6º, da Resolução Legislativa nº 184, de 10 de setem-bro de 1.992.
+**Art. 2º** - Fica revogado o parágrafo único do art. 6º, da Resolução Legislativa nº 184, de 10 de setembro de 1.992.
 
 **Art. 3º** - A representação dos cargos comissionados ALC-1 a ALC-5 é fixado no valor de 100% (cem por cento) do vencimento - base.
 

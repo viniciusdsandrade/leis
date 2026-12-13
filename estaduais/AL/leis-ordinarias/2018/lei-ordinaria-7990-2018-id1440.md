@@ -331,7 +331,7 @@ b) Secretaria Especial do Tesouro Estadual:
 
 **Art. 4º** Ficam acrescidos ao Anexo VI da Lei Delegada nº 47, de 2015, os símbolos e os valores descritos no Anexo III desta Lei.
 
-**Art. 5º** Ficam acrescidos ao Anexo VII da Lei Delegada nº 47, de 2015, os pré- requisitos e as atribuições dos cargos e funções dispostos no Anexo V desta Lei.
+**Art. 5º** Ficam acrescidos ao Anexo VII da Lei Delegada nº 47, de 2015, os pré-requisitos e as atribuições dos cargos e funções dispostos no Anexo V desta Lei.
 
 **Art. 6º** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros condicionados ao atendimento dos limites estabelecidos pela Lei Complementar Federal nº 101, de 4 de maio de 2000.
 

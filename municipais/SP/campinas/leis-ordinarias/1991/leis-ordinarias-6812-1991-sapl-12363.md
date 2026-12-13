@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12363"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12363/12363_texto_integral.pdf"
 sha256_fonte: "b920ae441b73e1034b3ebe27541459a091c501dcafbe1950e489a7a18a149409"
-sha256_texto: "2fe3456ef485f027dd3dfb45f2f18b5641695ba08fd0d94bfc102f59c3dc8233"
+sha256_texto: "995ce74789c7becdbd8c559dd6f64abc43fda75c2924b44b05ff3d9bfde4a6ee"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA RENATO TADEU DONÁ GIORGIO” UMA VIA PÚBLICA DO MUNICÍPIO DE 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Renato Tadeu Dona Giorgio” a Rua 30 do Parque Alto Taquaral, com inicio na Rua Pastor Alzimar José Alves e término na Rua Eoys Black Vieira Alves.
+**Artigo 1º** - Fica denominada “Rua Renato Tadeu Dona Giorgio” a Rua 30 do Parque Alto Taquaral, com inicio na Rua Pastor Alzimar José Alves e término na Rua Eoys Black Vieira Alves.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 10 de Dezembro de 1991 JACÓ BITTAR PREFEITO MUNICÍPAL
 

@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA Ltl N.º1.928 de 29 de Dezembro de 19 58 Autoriza abertura de cré- dito para construção de campo de aviação.
+GOVERNO DA PARAIBA Ltl N.º1.928 de 29 de Dezembro de 19 58 Autoriza abertura de crédito para construção de campo de aviação.
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 1º** - Fica o Governador do Estado autorizado a a- brir o crédito especial de ($ 300.000,00 (trezentos mil cruzeiros) pa ra construção de um campo de aviação na cidade de São João do Cari- ri, neste Estado.
+**Art. 1º** - Fica o Governador do Estado autorizado a abrir o crédito especial de ($ 300.000,00 (trezentos mil cruzeiros) pa ra construção de um campo de aviação na cidade de São João do Cariri, neste Estado.
 
 **Art. 2º** - O credito a que se refere o artigo 12, terá a duração de dois (2) exercícios.
 

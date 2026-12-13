@@ -17,15 +17,15 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.612 , de 30 de junho de 19 92
 
-Reconhe ce de Utilidad e Pública a So- ciedade Comunit ária de Habitaçã o Popu- lar de Cajá, e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública a Sociedade Comunit ária de Habitaçã o Popular de Cajá, e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública a So- ciedade Comunit ária de Habitaçã o Popular de Cajá, daquele Municíp io, neste Estado.
+Art. lQ - Fica reconhe cida de Utilidad e Pública a Sociedade Comunit ária de Habitaçã o Popular de Cajá, daquele Municíp io, neste Estado.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua pu blicação , revogada s as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 30 de junho de 1992; 104Q da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de junho de 1992; 104Q da Proclama ção da Repúbli ca.
 
 RONª~, GOVERNADOR
 

@@ -23,4 +23,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir o cré dito, pela Secretaria da Viação e Obras Públicas, até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros), para a construção de um prédio destinado à Cadeia Pública de Remígio.
 
-Art. 2ª - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72ª da Proclamação da República алее lu
+Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72ª da Proclamação da República алее lu

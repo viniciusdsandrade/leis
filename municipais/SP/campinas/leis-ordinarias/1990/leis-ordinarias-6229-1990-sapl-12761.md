@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12761"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12761/12761_texto_integral.pdf"
 sha256_fonte: "6f171173ffb91af19cc040dc993ce6da304c3e8b65fc9d4ebba0da351d48198e"
-sha256_texto: "7d199cb882b7e1432f69d7d0fbaf424a61c3528c075bc4953d201a68ce3d1917"
+sha256_texto: "dcdfb7de191f1018860c3ec692bed6f6390496f1afaa80e39527a5149eb8fe2a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE DENOMINAÇÃO DE VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do MunicÍpio de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua João Pereira Terra” as mas 1 (um) e 2 (dois) do Jardim Pita, com início na Rua Joaquim Duarte Barbosa e término na divisa do loteamento Jardim Pita com gleba de Paulino Primo Massaioli ou sucessores.
+**Artigo 1º** - Fica denominada “Rua João Pereira Terra” as mas 1 (um) e 2 (dois) do Jardim Pita, com início na Rua Joaquim Duarte Barbosa e término na divisa do loteamento Jardim Pita com gleba de Paulino Primo Massaioli ou sucessores.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Junho de 1990
 

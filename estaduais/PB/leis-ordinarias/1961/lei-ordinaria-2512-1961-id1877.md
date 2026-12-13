@@ -23,15 +23,15 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica criado, neste Estado, o Colégio Estadual de Cajazeiras, situado na cidade do mesmo nome.
 
-**Art. 28** - O Govêrno do Estado fica autorizado a cons- truir o edifício para a sua instalação.
+**Art. 28** - O Govêrno do Estado fica autorizado a construir o edifício para a sua instalação.
 
-**Parágrafo único** - Enquanto não dispuser de instalaç ã o própria, poderá o Colégio Estadual de Cajazeiras funcionar em imó- vel público ou privado, cedido ou alugado.
+**Parágrafo único** - Enquanto não dispuser de instalaç ã o própria, poderá o Colégio Estadual de Cajazeiras funcionar em imóvel público ou privado, cedido ou alugado.
 
 **Art. 32** - O Govêrno do Estado tomará as providências ne cessárias para que o educandário entre em pleno funcionamento partir de 1962.
 
-**Art. 48** - Fican criados vinte cargos de Catedrático, pa drão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, correspondentes às diversas cadeiras, devendo tais nomea- ções serem feitas à medida que as mesmas venham a funcionar.
+**Art. 48** - Fican criados vinte cargos de Catedrático, pa drão "O", nomeados sob o regime da Lei nº 1.376, de 12 de dezembro de 1955, correspondentes às diversas cadeiras, devendo tais nomeações serem feitas à medida que as mesmas venham a funcionar.
 
-**§ 18** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos de que trata a Lei Orgânica do Ensino Secundá- rio.
+**§ 18** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos de que trata a Lei Orgânica do Ensino Secundário.
 
 **§ 22** - 0 Catedrático está obrigado a ministrar nove (9) aulas semanais, sendo as aulas excedentes pagas consoante fazem os estabelecimentos estaduais de Ensino Secundário.
 
@@ -41,17 +41,17 @@ GOVERNO DA PARAÍBA
 
 **§ 38** - Pode o Govêrno do Estado, tratando-se de turmas suplementares, contratar professores em regime de "pro-labore".
 
-**Art. 5º** - O corpo administrativo compor-se-á de um Di- retor, cargo em comissão, Padrão "r", de um Secretário, Padrão "R" e de um Bibliotecário-Arquivista, Padrao "M", cargos isolados de provimento efetivo.
+**Art. 5º** - O corpo administrativo compor-se-á de um Diretor, cargo em comissão, Padrão "r", de um Secretário, Padrão "R" e de um Bibliotecário-Arquivista, Padrao "M", cargos isolados de provimento efetivo.
 
 **§ 1º** - As nomeaçoes em carater efetivo dependerão das condiçoes especificas dos candidatos.
 
-**§ 28** - Demais funcionários imprescindíveis serao apro- veitados dos Quadros do Funcionalismo Publico Estadual.
+**§ 28** - Demais funcionários imprescindíveis serao aproveitados dos Quadros do Funcionalismo Publico Estadual.
 
-**Art. 6º** - O Colégio Estadual de Cajazeiras será intei- ramente gratuito, nao sendo permitida a cobrança de taxas.
+**Art. 6º** - O Colégio Estadual de Cajazeiras será inteiramente gratuito, nao sendo permitida a cobrança de taxas.
 
-**Art. 7º** - Está o Govêrno do Estado autorizado a abrir crédito especial até a importância de G$30.000.000,00 (trinta mi- lhões de cruzeiros), necessário às despesas decorrentes da execu- çao da presente lei e relativo a construçao e manutençao do esta- belecimento.
+**Art. 7º** - Está o Govêrno do Estado autorizado a abrir crédito especial até a importância de G$30.000.000,00 (trinta milhões de cruzeiros), necessário às despesas decorrentes da execuçao da presente lei e relativo a construçao e manutençao do estabelecimento.
 
-**Art. 8º** - Para melhor alcançar o objetivo contido na presente lei, o Govêrno do Estado poderá assinar acordos e convê- nios, com repartiçoes públicas federais e municipais, com autar - quias ou com entidades privadas, e, principalmente, com a Direto- ria do Ensino Secundário e com o Instituto Nacional de Estudos Pe dagogicos.
+**Art. 8º** - Para melhor alcançar o objetivo contido na presente lei, o Govêrno do Estado poderá assinar acordos e convênios, com repartiçoes públicas federais e municipais, com autar - quias ou com entidades privadas, e, principalmente, com a Diretoria do Ensino Secundário e com o Instituto Nacional de Estudos Pe dagogicos.
 
 **Art. 92** - Funcionará anexo ao Colégio Estadual de Caja zeiras o Curso de Admissao, permanente, para o qual podem ser apro veitados professores diplomados, ou docentes em regime de "pro-la boreiẠạịi
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/101"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/102/text"
 sha256_fonte: "b4a2e29bc4128fc405488fdabd28bb60f9d393c4c20d69141039801b6a69e12a"
-sha256_texto: "813436a7b2afbde823a22369496c0c61f01100482bfe534328d90aca40c2243d"
+sha256_texto: "b8c7b782abc5d85e6d252cfacc2dc25fc46c3b3148f717d8038ee3a64acf98c8"
 capturado_em_fonte: "2026-10-27T20:03:39.262656-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 102, de 25 de setembro de 2000
 
-"Fixa os subsídios dos Vereadores, do Presidente da Câmara Municipal, Vice- prefeito e Secretário Municipal do Município de Brasilândia de Minas MG, e da outras providencias".
+"Fixa os subsídios dos Vereadores, do Presidente da Câmara Municipal, Vice-prefeito e Secretário Municipal do Município de Brasilândia de Minas MG, e da outras providencias".
 
 
 O Prefeito Municipal de Brasilândia de Minas, Estado de Minas Gerais, faz saber que a Câmara Municipal decretou e ele, em seu nome promulga a seguinte Lei:

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA:VEREADOR JOSIAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/27682"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27682/27682_texto_integral.pdf"
 sha256_fonte: "69284f7c9856e2f2e458ac80b4efc6f180a4befe4598ed3144ad47eacbd5fe20"
-sha256_texto: "d82892fed78ecd787bd9c0d4adbedb0545e78c094430bb6f857e0b2ec2c9731d"
+sha256_texto: "cf9bcd5732907d17fb48f596e4206bea5fd7895fe601d541182bb1e973ba4599"
 baixado_em: "2026-11-01"
 ---
 
@@ -25,7 +25,7 @@ DECRETO LEGISLATIVO N° 3298, DE 09 DE JUNHO DE 2011. CONCEDE DIPLOMA DE MERITO 
 
 Decreto Legislativo:
 
-Art. 1ª - Fica concedido Diploma de Mérito Esportivo "Sérgio José Salvucci" a Carlos Qui- rino Felipe, pelos relevantes serviços esportivos prestados a cidade de Campinas.
+Art. 1ª - Fica concedido Diploma de Mérito Esportivo "Sérgio José Salvucci" a Carlos Quirino Felipe, pelos relevantes serviços esportivos prestados a cidade de Campinas.
 
 **Art. 2°** - Ao homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 

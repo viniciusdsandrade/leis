@@ -10,7 +10,7 @@ versao_texto: "compilação oficial atualizada em 08/04/2024, com emendas anexas
 fonte: "https://transparencia.recife.pe.leg.br/institucional/competencias/lei-organica_atualizada-em-08-04-2024.pdf"
 fonte_texto: "https://transparencia.recife.pe.leg.br/institucional/competencias/lei-organica_atualizada-em-08-04-2024.pdf/@@download/file"
 sha256_fonte: "99378476bdbaecf5ae5c946641107b55b10d5eee2cbb79409d16647bc1b0d0e4"
-sha256_texto: "6a7fb9cf1c7044df1b0de25e7e42d7dee8f7c6c0c6413ae3bb0be7c6d28ad311"
+sha256_texto: "07e174349ba76ed279fee1aae939e16164664c7e36b1d106f91c9fce1915da96"
 baixado_em: "2026-10-20"
 revogada: null
 ---
@@ -1079,7 +1079,7 @@ DO PROCESSO DE COOPERAÇÃO INTERGOVERNAMENTAL E INTERMUNICIPAL
 
 **Art. 70** - O Município, objetivando a execução de funções públicas e soluções de interesse comum, poderá articular-se para cooperação com a União, o Estado de Pernambuco e os Municípios, principalmente aqueles que integrem a Região Metropolitana do Recife.
 
-Parágrafo Único - A cooperação intermunicipal e intergovernamental far- se-á sob a forma de convênios, acordos, consórcios, contratos multilaterais e outros instrumentos, firmados mediante autorização da Câmara Municipal, obedecidas as legislações federal, estadual e municipal, para as finalidades de:
+Parágrafo Único - A cooperação intermunicipal e intergovernamental far-se-á sob a forma de convênios, acordos, consórcios, contratos multilaterais e outros instrumentos, firmados mediante autorização da Câmara Municipal, obedecidas as legislações federal, estadual e municipal, para as finalidades de:
 
 I - planejamento, programação e execução de atividades necessárias, convenientes ou úteis à comunidade, de interesse local e metropolitano; (alterado pela Emenda nº 21/07)
 
@@ -1373,7 +1373,7 @@ II - ter alíquotas diferentes de acordo com a localização e o uso do imóvel.
 
 **§ 4º** - O Município poderá instituir contribuição, na forma da lei, para o custeio do serviço de iluminação pública, observado o disposto no art. 83, I e III, sendo facultada a cobrança da contribuição na fatura de consumo de energia elétrica. (acrescido pela Emenda nº 21/07)
 
-**Art. 86** - O Município dispensará às micro-empresas e às empresas de pequeno porte assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá- las pela simplificação de suas obrigações administrativas e tributárias, ou pela eliminação ou redução destas, por meio de lei.
+**Art. 86** - O Município dispensará às micro-empresas e às empresas de pequeno porte assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas e tributárias, ou pela eliminação ou redução destas, por meio de lei.
 
 #### Capítulo II
 
@@ -1389,7 +1389,7 @@ DO PLANEJAMENTO
 
 **§ 1º** - Para efeito de formulação, execução e avaliação permanente das políticas e do planejamento governamental, o Município será dividido em regiões político-administrativas, na forma da lei.
 
-**§ 2º** - Na definição das regiões político-administrativas devem ser observadas as legislações pertinentes e assegurada a unidade histórico- cultural, demográfica, social e econômica do ambiente urbano.
+**§ 2º** - Na definição das regiões político-administrativas devem ser observadas as legislações pertinentes e assegurada a unidade histórico-cultural, demográfica, social e econômica do ambiente urbano.
 
 **Art. 89** - São instrumentos de planejamento da ação pública municipal:
 
@@ -1545,7 +1545,7 @@ II - a participação e o controle social nas ações da municipalidade e o ampl
 
 III - a definição da configuração urbanística da cidade, orientando a produção e uso do espaço urbano, tendo em vista a função social da propriedade;
 
-IV - a criação de uma política de incentivo à desconcentração urbana, buscando, gradativamente, gerar outros pólos de interesse, capazes de dividir, com o seu núcleo central, as atividades a ele restritas, equilibrando assim a distribuição da população, atividades econômicas e infra- estrutura no espaço do Município e considerando a realidade metropolitana.
+IV - a criação de uma política de incentivo à desconcentração urbana, buscando, gradativamente, gerar outros pólos de interesse, capazes de dividir, com o seu núcleo central, as atividades a ele restritas, equilibrando assim a distribuição da população, atividades econômicas e infra-estrutura no espaço do Município e considerando a realidade metropolitana.
 
 V - a aplicação dos instrumentos legais de uso do solo, de que trata o Artigo 105 desta Lei Orgânica, visando equilibrar a distribuição da população, de atividades econômicas e de infra-estrutura no espaço físico municipal, considerando a realidade metropolitana.
 
@@ -2857,7 +2857,7 @@ art. 39 desta Lei Orgânica;
 
 III – desatender as convocações ou não responder integralmente os pedidos de informações da Câmara Municipal, sem motivo justo e comunicado no prazo de trinta (30) dias;
 
-VII - praticar, contra expressa disposição de lei, ato da sua competência ou omitir- se de sua prática, inclusive, quando necessária, a expedição de decretos e/ou regulamentos no prazo fixado nesta lei orgânica;
+VII - praticar, contra expressa disposição de lei, ato da sua competência ou omitir-se de sua prática, inclusive, quando necessária, a expedição de decretos e/ou regulamentos no prazo fixado nesta lei orgânica;
 
 **§ 1º** - A denúncia das infrações definidas neste Artigo, escrita e assinada, poderá ser formulada por qualquer Vereador ou cidadão com a exposição dos fatos, devidamente comprovada.
 

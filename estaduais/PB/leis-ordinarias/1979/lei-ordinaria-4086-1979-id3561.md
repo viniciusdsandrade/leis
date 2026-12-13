@@ -21,7 +21,7 @@ João Pessoa, Pb.
 
 LEI N.° 4.086, DE 30 DE JULHO DE 19 79. Cria o Distrito de Fátima no Mmici pio de Cachoeiras dos indios e da ou tras providências
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica criado no Município de Cachoeira dos Indios o Distrito Judiciário e Administrativo de Fátima, com sede no povoado de igual' nome e dá outras providências.
 

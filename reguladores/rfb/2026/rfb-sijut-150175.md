@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150175
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150175"
-sha256_texto: "9d8618bfaad34499015d6f02afd67b08b88f9a08e3708967546df0cd6a9527d4"
+sha256_texto: "d241a8b1c0e8c18443dd5f21db90ace205229529871b69907870aeaea5f9a267"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 37, de 13 de março de 2026
@@ -93,7 +93,7 @@ Consequentemente, entende-se que se transferiu para o juízo comum não apenas o
 
 16. Para além do fluxo financeiro, a ordem judicial deve abarcar o dever instrumental. Independentemente do momento em que o pagamento será efetivado (via precatório ou RPV), a materialização da dívida exige a concomitante determinação de cumprimento da obrigação tributária acessória. Logo, é recomendável que o magistrado consigne no ato decisório que o sujeito passivo proceda à imediata prestação de informações à Administração Tributária Federal, mediante escrituração pertinente. Tal medida é indispensável para garantir que os dados laborais sejam integrados ao Cadastro Nacional de Informações Sociais – CNIS, assegurando os direitos previdenciários do trabalhador.
 
-17. É certo que o Tribunal de Justiça atua na gestão financeira e operacional do pagamento, cumprindo a função processual de satisfação do crédito. Entretanto, sua atuação limita- se à entrega dos valores e à instrumentalização das retenções determinadas na sentença ou na lei.
+17. É certo que o Tribunal de Justiça atua na gestão financeira e operacional do pagamento, cumprindo a função processual de satisfação do crédito. Entretanto, sua atuação limita-se à entrega dos valores e à instrumentalização das retenções determinadas na sentença ou na lei.
 
 18. Essa intervenção administrativa do tribunal não altera a relação jurídico-tributária material, que permanece vinculada aos sujeitos originais: o segurado (prestador do
 

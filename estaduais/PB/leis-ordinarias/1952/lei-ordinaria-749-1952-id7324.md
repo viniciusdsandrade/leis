@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 - 53 - Faço saber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
-Art. 1' - Fica o Govérno do Estado autorizado a a - brir pela Secretaria de Educação e Saúde, o crédito especial de Cr$ 60.000,00 (sessenta mil cruzeiros), destinado a reparos e con- sertos no Pavilhão para Tuberculosos "Adriano Brocos", anexo ao Hospital Regional de Cajazeiras.
+Art. 1' - Fica o Govérno do Estado autorizado a a - brir pela Secretaria de Educação e Saúde, o crédito especial de Cr$ 60.000,00 (sessenta mil cruzeiros), destinado a reparos e consertos no Pavilhão para Tuberculosos "Adriano Brocos", anexo ao Hospital Regional de Cajazeiras.
 
 **Art. 21** - Constitue recursos financeiros para a aber tura do presente crédito o saldo existente no erário.
 
-**Art. 39** - O crédito autcrizado pela presente Lei te- rá a vigencia dilatada por dois exercícios, revogadas as disposi - ções em contrário. Palácio do Governo do Estado da Paraíba, em Joño Pes 309, 28 de julho de 1052; 64º da Proclamaçao da República. JOSE AMERICO Jose Medeiros Joao Jurema
+**Art. 39** - O crédito autcrizado pela presente Lei terá a vigencia dilatada por dois exercícios, revogadas as disposi - ções em contrário. Palácio do Governo do Estado da Paraíba, em Joño Pes 309, 28 de julho de 1052; 64º da Proclamaçao da República. JOSE AMERICO Jose Medeiros Joao Jurema
 
 1 19 11 . " " " " " 10 "
 
-LEI Nº 749, de 29 de julho de 1952. Eleva padrão de cargo. O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+LEI Nº 749, de 29 de julho de 1952. Eleva padrão de cargo. O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - fica elevado para "p" o atual padrão cargo de Sub-Secretário, do Quadro da Sedretaria do Tribunal de
 

@@ -17,13 +17,13 @@ GOV ÊRN O DA PARAIBA
 
 LEI N. 0 5.56 8 , de 13 de abr il de 19 92
 
-Rec onh ece de util ida de púb lica a As- soc iaçã o dos Tra balh ado res Rur ais de Faz end inha , em Ped ras de Fog o-Pb .
+Rec onh ece de util ida de púb lica a Assoc iaçã o dos Tra balh ado res Rur ais de Faz end inha , em Ped ras de Fog o-Pb .
 
 O GOV ERN ADO R DO EST ADO DA PARAÍB A: faço saber que o Pode r Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art . 10 - Fic a reco nhe cida de util ida de púb lica a As- soc iaçã o dos Tra balh ado res Rur ais de Faz end inha , no Mun icíp io de Pe- dra s de Fog o-Pb .
+Art . 10 - Fic a reco nhe cida de util ida de púb lica a Assoc iaçã o dos Tra balh ado res Rur ais de Faz end inha , no Mun icíp io de Pedra s de Fog o-Pb .
 
-Art . 20 - Est a Lei ent ra em vig or na dat a de sua pu- blic açã o.
+Art . 20 - Est a Lei ent ra em vig or na dat a de sua public açã o.
 
 Art . 30 - Rev ogam -se as disp osiç ões em con trár io.
 

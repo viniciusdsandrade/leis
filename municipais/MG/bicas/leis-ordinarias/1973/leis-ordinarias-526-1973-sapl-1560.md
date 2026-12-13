@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1560"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/554/text"
 sha256_fonte: "a2abcb4ee6c75910966dadfd907bd6079095c60c09d8f3e505b3f3bb5f457e0a"
-sha256_texto: "2c179e4d55de6511d6bcdde246becd03d255cdb964293c4e4ebb01e9de01b28d"
+sha256_texto: "6055e765a874d492d78fadaa38c0e4b8745d34182340702272296de853e49278"
 capturado_em_fonte: "2026-10-27T17:23:38.599000-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -42,8 +42,8 @@ Art. 3º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 24 de abril de 1973.   
+Prefeitura Municipal de Bicas, 24 de abril de 1973.
   
 Ass: Manoel Pires Pereira  
- Prefeito Municipal.
+Prefeito Municipal.
 

@@ -5,7 +5,7 @@ tipo: "Lei Complementar"
 numero: "268"
 data: 2022-12-05
 ementa: "DISPÕE SOBRE A ALTERAÇÃO DA REDAÇÃO DOS ARTIGOS 9º, DA LEI COMPLEMENTAR Nº 230, DE 29 DE NOVEMBRO DE 2017, DO ESTADO DO PIAUÍ, COM A CRIAÇÃO E EXTINÇÃO DE CARGOS EFETIVOS, DE CARGOS EM COMISSÃO E DE FUNÇÕES DE CONFIANÇA, COM AS RESPECTIVAS ALTERAÇÕES NOS SEUS QUADROS E ANEXOS, E DÁ OUTRAS PROVIDÊNCIAS."
-versao_texto: "original (arquivo anexado ao SAPL)"
+versao_texto: "original (arquivo anexado ao SAPL); parte da fonte do PDF não tem mapa de caracteres, e as letras desses trechos foram lidas pelo desenho; as páginas em duas colunas foram lidas coluna a coluna"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/5425"
 arquivo: "https://sapl.al.pi.leg.br/media/sapl/public/normajuridica/2022/5425/doe_202212.05.pmd.pdf"
@@ -17,610 +17,1218 @@ ESTADO DO PIAUÍ
 
 Diário Oficial ANO XCII - 133º DA REPÚBLICA Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
 
-“ANEXO I Tabela de transformação dos cargos efetivos do Poder Judiciário LEIS E DECRETOS Nº Nº NÍVE CARREI NÍV REFERÊN CARGOS CAR ÁREA CARGOS CAR IS RA EIS CIAS GOS GOS 11 A ANALISTA 1A a I, II, III
+LEIS E DECRETOS
 
-LEI COMPLEMENTAR Nº 268, DE 05 DE DEZEMBRO DE 2022 Analista Judicial
+LEI COMPLEMENTAR Nº 268, DE 05 DE DEZEMBRO DE 2022
 
-1276 JUDICIAL 6A 1294 JUDICIÁRIA OFICIAL DE Oficial de Justiça e 11 A 1A a Avaliador 15 388 JUSTIÇA E I, II, III 428 6A AVALIADOR Altera a redação dos artigos 9º, da Lei ANALISTA DE Analista de 11 A SISTEMAS/ 1A a I, II, III 5 Complementar nº 230, de 29 de Sistemas/Banco de 3 15 BANCO DE 6A Dados DADOS novembro de 2017, do estado do Piauí, Analista de ANALISTA DE 11 A SISTEMAS/ 1A a Sistemas/ 50 I, II, III 50 com a criação e extinção de cargos Desenvolvimento 15 DESENVOLVI 6A ANALIS MENTO efetivos, de cargos em comissão e de Analista de TA ANALISTA DE 11 A JUDICIÁ SISTEMAS/ 1A a Sistemas/ 3 I, II, III 3 funções de confiança, com as In fraestrutura 15 RIO INFRAESTRU TURA 6A APOIO respectivas alterações nos seus 11 A ESPECIALI ARQUITETO 1A a Arquiteto 4\* I, II, III 5 15 ZADO 6A Quadros e Anexos. 11 A ASSISTENTE 1A a Assistente Social 15 24 SOCIAL 6A I, II, III 34 11 A 1A a Auditor 14 AUDITOR I, II, III 14 15 6A 11 A 1A a
+Altera a redação dos artigos 9º, da Lei Complementar nº 230, de 29 de novembro de 2017, do estado do Piauí, com a criação e extinção de cargos efetivos, de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos.
 
-A GOVERNADORA DO ESTADO DO PIAUÍ, Faço saber Contador 15 15 CONTADOR 6A I, II, III 15 11 A 1A a que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Enfermei ro
+A GOVERNADORA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-4 ENFERMEIRO 6A I, II, III 3 Engenheiro Civil 11 A 8 ENGENHEIRO 1A a I, II, III 8 15 CIVIL 6A
+**Art. 1º** Ficam criados, na estrutura do Poder Judiciário Estadual, 2 (dois) cargos de Fonoaudiólogo e 1(um) cargo de Médico, todos da área de apoio especializado, da carreira de analista judiciário, da Lei Complementar nº 230, de 29 de novembro de 2017, níveis 1A a 6A, referências I, II, III, constante no Anexo I, com as atribuições definidas nesta lei.
 
-**Art. 1º** Ficam criados, na estrutura do Poder Judiciário Engenheiro 11 A 2 ENGENHEIRO 1A a I, II, III 2 Eletricista 15 ELETRICISTA 6A Estadual, 2 (dois) cargos de Fonoaudiólogo e 1(um) cargo de Médico, Médico 11 A 12 MÉDICO 1A a I, II, III 5 15 6A todos da área de apoio especializado, da carreira de analista judiciário, PSIQUIATRA 1A a 6A I, II, III 6
+**Art. 2º** Fica extinto 1 (um) cargo de Médico Psiquiatra, área de apoio especializado, da carreira de analista judiciário, da Lei Complementar nº 230, de 2017, níveis 1A a 6A, referências I, II, III, constante no Anexo I.
 
-da Lei Complementar nº 230, de 29 de novembro de 2017, níveis 1A a Nutricionista 11 A
+**Art. 3º** O parágrafo único do artigo 9º da Lei Complementar nº 230, de 2017, do estado do Piauí, passa a viger com a seguinte redação:
 
-NUTRICIONIS TA 1A a 6A I, II, III 2
+“Art. 9º .........................................................................................
 
-6A, referências I, II, III, constante no Anexo I, com as atribuições Odontólogo 11 A
+**§1º** Havendo exigência legal, em especial para os cargos de Arquiteto, Assistente Social, Bibliotecário, Contador, Enfermeiro, Engenheiro, Estatístico, Fisioterapeuta, Médico, Psiquiatra, Nutricionista, Odontólogo, Psicólogo, Fonoaudiólogo, é obrigatória a inscrição no Conselho Profissional respectivo.” (NR)
 
-8 ODONTÓLOG O 1A a 6A I, II, III 4
+**Art. 4º** O Anexo I, da LCE n° 230, de 2017, fica acrescido do cargo de Fonoaudiólogo, carreira analista judiciário, área de apoio especializado, Níveis 1A a 6A, referências I, II e III, e passa a viger com a seguinte redação:
 
-definidas nesta lei. 11 A 1A a Psicólogo 24 PSICÓLOGO I, II, III 34 15 6A 11 A FONOAUDIÓL 1A a Psiquiatra 8 I, II, III 2 15 OGO 6A
+“ANEXO I Tabela de transformação dos cargos efetivos do Poder Judiciário NÍVE Nº CARREI NÍV REFERÊN Nº CARGOS CAR ÁREA CARGOS CAR IS RA EIS CIAS GOS GOS Analista Judicial 11 A 1276 ANALISTA 1A a I, II, III 1294 15 JUDICIAL 6A JUDICIÁRIA OFICIAL DE Oficial de Justiça e 11 A 1A a Avaliador 15 388 JUSTIÇA E 6A I, II, III 428 AVALIADOR ANALISTA DE Analista de Sistemas/Banco de 11 A 3 SISTEMAS/ 1A a I, II, III 5 15 BANCO DE 6A Dados DADOS Analista de ANALISTA DE 11 A SISTEMAS/ 1A a Sistemas/ 50 I, II, III 50 Desenvolvimento 15 DESENVOLVI 6A ANALIS MENTO TA ANALISTA DE Analista de 11 A SISTEMAS/ 1A a Sistemas/ 3 JUDICIÁ I, II, III 3 15 RIO INFRAESTRU 6A Infraestrutura TURA APOIO 11 A ESPECIALI ARQUITETO 1A a Arquiteto 4\* I, II, III 5 15 ZADO 6A 11 A ASSISTENTE 1A a Assistente Social 15 24 SOCIAL 6A I, II, III 34 11 A 1A a Auditor 14 AUDITOR I, II, III 14 15 6A 11 A 1A a Contador 15 15 CONTADOR 6A I, II, III 15 11 A 1A a Enfermeiro 4 ENFERMEIRO I, II, III 3 15 6A Engenheiro Civil 11 A 8 ENGENHEIRO 1A a I, II, III 8 15 CIVIL 6A Engenheiro 11 A ENGENHEIRO 1A a 2 I, II, III 2 Eletricista 15 ELETRICISTA 6A 11 A 1A a Médico 12 MÉDICO I, II, III 5 15 6A 1A a PSIQUIATRA I, II, III 6 6A 11 A NUTRICIONIS 1A a Nutricionista 2 I, II, III 2 15 TA 6A 11 A ODONTÓLOG 1A a Odontólogo 8 I, II, III 4 15 O 6A 11 A 1A a Psicólogo 24 PSICÓLOGO I, II, III 34 15 6A 11 A FONOAUDIÓL 1A a Psiquiatra 8 I, II, III 2 15 OGO 6A FISIOTERAPE 1A a I, II, III 2 UTA 6A ANALISTA Analista 11 A 1A a 210 ADMINISTRA I, II, III 230 administrativo 15 6A TIVO 11 A ARQUIVOLOG 1A a Arquivologista 1 I, II, III 1 15 ISTA 6A 11 A BIBLIOTECÁR 1A a Bibliotecário 1 ADMINIS I, II, III 1 15 IO 6A TRATIVA 11 A 1A a Estatístico 2 ESTATÍSTICO I, II, III 2 15 6A 11 A ATENDENTE 1A a Atendente Judiciário 9 I, II, III 9 15 JUDICIÁRIO 6A 11 A OFICIAL 1A a Oficial Judiciário 130 I, II, III 130 15 JUDICIÁRIO 6A 06 A OPERADOR 1B a Operador de Som 6 I, II, III 0 10 DE SOM 5B TÉCNICO EM Técnico em 06 A 1B a 5 CONTABILID I, II, III 0 Contabilidade 10 5B ADE APOIO TÉCNICO EM Técnico em 06 A 1B a 3 ESPECIALI ELETRICIDAD I, II, III 0 Eletricidade 10 5B ZADO E TÉCNICO EM Técnico em 06 A TÉCNICO 1B a 15 INFORMÁTIC I, II, III 0 Informática 10 JUDICIÁR 5B A IO 06 A TÉCNICO 1B a Técnico Gráfico 4 I, II, III 0 10 GRÁFICO 5B 06 A OFICIAL DE 1B a Oficial de Transporte 17 I, II, III 0 10 ADMINIS TRANSPORTE 5B 06 A TRATIVA 1B a Telefonista 3 TELEFONISTA I, II, III 0 10 5B TÉCNICO Técnico 06 A ADMINIS 1B a 126 ADMINISTRA I, II, III 0 Administrativo 10 TRATIVA 5B TIVO 01 A BOMBEIRO 1C a Bombeiro Hidráulico 2 I, II, III 0 05 AUXI HIDRÁULICO 5C 01 A LIAR ADMINIS 1C a Marceneiro 3 MARCENEIRO I, II, III 0 05 JUDICIÁ TRATIVA 5C 01 A RIO 1C a Pedreiro 2 PEDREIRO I, II, III 0 05 5C TOTAL 2270 TOTAL 2.289 ” (NR)
 
-**Art. 2º** Fica extinto 1 (um) cargo de Médico Psiquiatra, FISIOTERAPE 1A a I, II, III 2 UTA 6A área de apoio especializado, da carreira de analista judiciário, da Lei Analista 11 A ANALISTA 1A a 210 ADMINISTRA I, II, III 230 administrativo 15 6A TIVO Complementar nº 230, de 2017, níveis 1A a 6A, referências I, II, III, 11 A ARQUIVOLOG 1A a Arquivologista 1 I, II, III 1 15 ISTA 6A constante no Anexo I. 11 A BIBLIOTECÁR 1A a Bibliotecário 1 ADMINIS I, II, III 1 15 IO 6A TRATIVA Estatístico 11 A 2 ESTATÍSTICO 1A a I, II, III 2 15 6A
+**Art. 5º** O Anexo II, da LCE nº 230, de 2017, fica acrescido do cargo de Fonoaudiólogo, carreira analista judiciário, área de apoio especializado, Níveis 1A a 6A, referências I, II e III:
 
-**Art. 3º** O parágrafo único do artigo 9º da Lei Complementar 11 A ATENDENTE 1A a Atendente Judiciário 9 I, II, III 9 15 JUDICIÁRIO 6A nº 230, de 2017, do estado do Piauí, passa a viger com a seguinte 11 A OFICIAL 1A a Oficial Judiciário 130 I, II, III 130 15 JUDICIÁRIO 6A redação: 06 A OPERADOR 1B a Operador de Som 6 I, II, III 0 10 DE SOM 5B Técnico em 06 A TÉCNICO EM 1B a 5 CONTABILID I, II, III 0 “Art. 9º ......................................................................................... Contabilidade 10 ADE 5B APOIO TÉCNICO EM
+“ANEXO II Quadro Geral de Cargos de Provimento Efetivo do Poder Judiciário CARREIRAS ÁREAS CARGOS NÍVEIS REFERÊNCIAS Nº DE CARGOS ANALISTA JUDICIAL 1A a 6A I, II, III 1.294 JUDICIÁRIA OFICIAL DE JUSTIÇA 1A a 6A I, II, III 428 E AVALIADOR ANALISTA DE 1A a 6A I, II, III 15 BANCO DE DADOS ANALISTA DE 1A a 6A I, II, III 71 DESENVOLVIMENTO ANALISTA DE 1A a 6A I, II, III 32 INFRAESTRUTURA ANALISTA DE SEGURANÇA DA 1A a 6A I, II, III 13 INFORMAÇÃO ARQUITETO 1A a 6A I, II, III 5 ASSISTENTE SOCIAL 1A a 6A I, II, III 34 AUDITOR 1A a 6A I, II, III 14 APOIO CONTADOR 1A a 6A I, II, III 15 ESPECIALIZA ENFERMEIRO 1A a 6A I, II, III 3 DO ENGENHEIRO CIVIL 1A a 6A I, II, III 8 ANALISTA ENGENHEIRO JUDICIÁRIO 1A a 6A I, II, III 2 ELETRICISTA FISIOTERAPEUTA 1A a 6A I,II, III 2
 
-**§1º** Havendo exigência legal, em especial para os cargos Técnico em 06 A 1B a 3 ESPECIALI ELETRICIDAD I, II, III 0 Eletricidade 10 5B ZADO E de Arquiteto, Assistente Social, Bibliotecário, Contador, Técnico em 06 A TÉCNICO TÉCNICO EM 1B a 15 INFORMÁTIC I, II, III 0 Informática 10 JUDICIÁR 5B Enfermeiro, Engenheiro, Estatístico, Fisioterapeuta, IO A 06 A TÉCNICO 1B a Técnico Gráfico 4 I, II, III 0 Médico, Psiquiatra, Nutricionista, Odontólogo, Psicólogo, 10 GRÁFICO 5B 06 A OFICIAL DE 1B a Oficial de Transporte 17 I, II, III 0 Fonoaudiólogo, é obrigatória a inscrição no Conselho 10 ADMINIS TRANSPORTE 5B 06 A TRATIVA 1B a Telefonista 3 TELEFONISTA I, II, III 0 Profissional respectivo.” (NR) 10 5B TÉCNICO Técnico 06 A ADMINIS 1B a 126 ADMINISTRA 5B I, II, III 0 Administrativo 10 TRATIVA TIVO
+MÉDICO 1A a 6A I, II, III
 
-**Art. 4º** O Anexo I, da LCE n° 230, de 2017, fica acrescido do Bombeiro Hidráulico 01 A
+PSIQUIATRA 1A a 6A I, II, III
 
-BOMBEIRO 1C a I, II, III 0 05 AUXI HIDRÁULICO 5C cargo de Fonoaudiólogo, carreira analista judiciário, área de apoio Marceneiro 01 A
+NUTRICIONISTA 1A a 6A I, II, III 2 ODONTÓLOGO 1A a 6A I, II, III 4 PSICÓLOGO 1A a 6A I, II, III 34 FONOAUDIÓLOGO 1A a 6A I, II, III 2 ANALISTA 1A a 6A I, II, III 230 ADMINISTRATIVO ARQUIVOLOGISTA 1A a 6A I, II, III 1 ADMINISTRATI BIBLIOTECÁRIO 1A a 6A I, II, III 1 VA ESTATÍSTICO 1A a 6A I, II, III 2 ATENDENTE 1A a 6A I, II, III 9 JUDICIARIO OFICIAL JUDICIÁRIO 1A a 6A I, II, III 130 OPERADOR DE SOM 1B a 5B I, II, III 0 TÉCNICO EM 1B a 5B I, II, III 0 CONTABILIDADE TÉCNICO EM APOIO 1B a 5B I, II, III 0 ELETRICIDADE ESPECIALIZADO TÉCNICO EM 1Ba TÉCNICO JUDICIÁRIO I, II, III 0 INFORMÁTICA 5B TÉCNICO GRÁFICO 1B a 5B I, II, III 0 OFICIAL DE 1B a 5B I, II, III 0 TRANSPORTE ADMINISTRATI TELEFONISTA 1B a 5B I, II, III 0 VA TÉCNICO 1B a 5B I, II, III 96 ADMINISTRATIVO BOMBEIRO 1C a 5C I, II, III 0 HIDRÁULICO AUXILIAR ADMINISTRATI MARCENEIRO 1C a 5C I, II, III 0 JUDICIÁRIO VA PEDREIRO 1C a 5C I, II, III
 
-LIAR ADMINIS MARCENEIRO 1C a I, II, III 0 05 JUDICIÁ TRATIVA 5C especializado, Níveis 1A a 6A, referências I, II e III, e passa a viger 01 A RIO 1C a Pedreiro 05 2 PEDREIRO 5C I, II, III 0
+” (NR)
 
-com a seguinte redação: TOTAL 2270 TOTAL 2.289 ” (NR)
+**Art. 6º** O Anexo III, da LCE n° 230, de 2017, fica acrescido do cargo de Fonoaudiólogo, com respectivas atribuições, bem como das alterações nas atribuições dos cargos de Médico e Auditor:
 
-S S S S S E
+“ANEXO III Quadro de Atribuições dos Cargos de Provimento Efetivo do Poder Judiciário
 
-2 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+a) Efetuar exames médicos;
 
-**Art. 5º** O Anexo II, da LCE nº 230, de 2017, fica acrescido do cargo de Fonoaudiólogo, carreira analista a) Efetuar exames médicos; judiciário, área de apoio especializado, Níveis 1A a 6A, referências I, II e III: b) Fazer diagnósticos e recomendar a terapeuta;
+b) Fazer diagnósticos e recomendar a terapeuta;
 
-c) Aplicar os métodos da medicina preventiva; “ANEXO II Quadro Geral de Cargos de Provimento Efetivo do Poder Judiciário
+c) Aplicar os métodos da medicina preventiva;
 
-d) Tratar dos distúrbios da linguagem e da audição; CARREIRAS ÁREAS CARGOS NÍVEIS REFERÊNCIAS Nº DE
+d) Tratar dos distúrbios da linguagem e da audição;
 
 e) Efetuar os Exames audiológicos;
 
-f) Recomendar ou realizar tratamento especializado; CARGOS
+f) Recomendar ou realizar tratamento especializado;
 
-g) Desempenhar ações preventivas e curativas dos problemas de linguagem oral, ANALISTA JUDICIAL 1A a 6A I, II, III 1.294 escrita, audição e problemas psicomotores; JUDICIÁRIA OFICIAL DE JUSTIÇA E AVALIADOR 1A a 6A I, II, III 428 h) Preencher e visar mapas de produção, ficha médica com diagnósticos e FONOAUDIÓLOGO tratamento; ANALISTA DE BANCO DE DADOS 1A a 6A I, II, III 15 i) Preencher relatórios comprobatórios de atendimentos;
+g) Desempenhar ações preventivas e curativas dos problemas de linguagem oral, escrita, audição e problemas psicomotores;
 
-j) Indicar medidas de higiene pessoal; ANALISTA DE 1A a 6A I, II, III 71 DESENVOLVIMENTO h) Executar tarefas afins, inclusive as editadas no respectivo regulamento da ANALISTA DE profissão; 1A a 6A I, II, III 32 l) Manter registros dos pacientes examinados, anotando a conclusão diagnóstica, INFRAESTRUTURA ANALISTA DE tratamento e evolução do distúrbio, para efetuar orientação terapêutica adequada; SEGURANÇA DA 1A a 6A I, II, III 13 m) Desempenhar outras atividades relativas à sua área de atuação, típicas da INFORMAÇÃO unidade de lotação. ARQUITETO 1A a 6A I, II, III 5 ASSISTENTE SOCIAL 1A a 6A I, II, III 34 a) Realizar consultas, exames, diagnósticos e inspeções de saúde, principalmente AUDITOR 1A a 6A I, II, III 14 relacionadas à saúde ocupacional; APOIO CONTADOR 1A a 6A I, II, III 15 b) Solicitar exames, prescrever tratamentos, realizar visitas domiciliares ou em ESPECIALIZA ENFERMEIRO 1A a 6A I, II, III 3 dependências hospitalares; DO c) Providenciar a remoção de pacientes para instituições hospitalares em casos de ENGENHEIRO CIVIL 1A a 6A I, II, III 8 ANALISTA ENGENHEIRO emergência; JUDICIÁRIO 1A a 6A I, II, III 2 d) Emitir laudos médicos e pareceres, conceder licenças para tratamento de ELETRICISTA FISIOTERAPEUTA 1A a 6A I,II, III 2 saúde; 4 e) Homologar atestados médicos emitidos por profissionais externos ao quadro MÉDICO 1A a 6A I, II, III do Tribunal;
+h) Preencher e visar mapas de produção, ficha médica com diagnósticos e FONOAUDIÓLOGO tratamento;
 
-7 f) Atuar em perícias médicas e em programas de educação e prevenção de PSIQUIATRA 1A a 6A I, II, III doenças;
+i) Preencher relatórios comprobatórios de atendimentos;
 
-NUTRICIONISTA 1A a 6A I, II, III 2 g) Prescrever e administrar medicamentos; ODONTÓLOGO 1A a 6A I, II, III 4 h) Efetuar o controle de estoque e das condições de uso de equipamentos, PSICÓLOGO 1A a 6A I, II, III 34 materiais, instrumentos e medicamentos utilizados para atendimento médico; FONOAUDIÓLOGO 1A a 6A I, II, III 2
+j) Indicar medidas de higiene pessoal;
 
-i) Colaborar na fiscalização das condições de higiene e segurança dos locais de ANALISTA MÉDICO trabalho; ADMINISTRATIVO 1A a 6A I, II, III 230 j) Atuar na realização os exames para admissão, retorno ao trabalho, periódicos, ARQUIVOLOGISTA 1A a 6A I, II, III 1 em especial daqueles expostos a maior risco de acidentes de trabalho ou de doenças profissionais, bem como efetuar perícias, auditorias e sindicâncias ADMINISTRATI BIBLIOTECÁRIO 1A a 6A I, II, III 1 VA médicas e auxiliar na elaboração do planejamento das referidas ações; ESTATÍSTICO 1A a 6A I, II, III 2
+h) Executar tarefas afins, inclusive as editadas no respectivo regulamento da profissão;
 
-l) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas ATENDENTE JUDICIARIO 1A a 6A I, II, III 9 de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme OFICIAL JUDICIÁRIO 1A a 6A I, II, III 130 solicitado pela autoridade competente; OPERADOR DE SOM 1B a 5B I, II, III 0
+l) Manter registros dos pacientes examinados, anotando a conclusão diagnóstica, tratamento e evolução do distúrbio, para efetuar orientação terapêutica adequada;
 
-m) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas TÉCNICO EM 1B a 5B I, II, III 0 de segurança e proteção à saúde dos magistrados, servidores e demais CONTABILIDADE colaboradores, ou quando for requisito para concessão de direito, conforme TÉCNICO EM APOIO ELETRICIDADE 1B a 5B I, II, III 0 solicitado pela autoridade competente; ESPECIALIZADO n) Redigir, digitar e conferir expedientes diversos, e; TÉCNICO EM 1Ba TÉCNICO JUDICIÁRIO INFORMÁTICA 5B I, II, III 0 o) Executar outras atividades de mesma natureza e grau de complexidade. TÉCNICO GRÁFICO 1B a 5B I, II, III 0 OFICIAL DE
+m) Desempenhar outras atividades relativas à sua área de atuação, típicas da unidade de lotação.
 
-a) realizar auditorias internas (avaliações e consultorias) e outros trabalhos 1B a 5B I, II, III 0 correlatos nas diversas unidades, órgãos, secretarias, superintendências, TRANSPORTE ADMINISTRATI coordenadorias, departamentos e seções do Poder Judiciário, observados os TELEFONISTA 1B a 5B I, II, III 0 VA limites para manutenção da independência, sendo vedada a emissão de parecer - TÉCNICO 1B a 5B I, II, III 96 salvo disposição em contrário do Tribunal de Contas do Estado desde que não ADMINISTRATIVO BOMBEIRO conflite com as determinações do Conselho Nacional de Justiça - no curso 1C a 5C I, II, III 0 regular de processos administrativos ou que possa comprometer processo de HIDRÁULICO AUXILIAR ADMINISTRATI auditoria futura; MARCENEIRO 1C a 5C I, II, III 0 JUDICIÁRIO VA AUDITOR b) realizar em sede de auditoria a fiscalização contábil, financeira, orçamentária, PEDREIRO 1C a 5C I, II, III operacional, patrimonial e de pessoal do Tribunal e avaliar os resultados obtidos ” (NR) pela Administração quanto à economicidade e eficiência;
+a) Realizar consultas, exames, diagnósticos e inspeções de saúde, principalmente relacionadas à saúde ocupacional;
 
-c) acompanhar em sede de auditoria a execução das diretrizes, objetivos e metas
+b) Solicitar exames, prescrever tratamentos, realizar visitas domiciliares ou em dependências hospitalares;
 
-**Art. 6º** O Anexo III, da LCE n° 230, de 2017, fica acrescido do cargo de Fonoaudiólogo, com respectivas previstas no Plano Plurianual (PPA) e a execução orçamentária, examinando a atribuições, bem como das alterações nas atribuições dos cargos de Médico e Auditor: conformidade com os limites e destinações estabelecidos;
+c) Providenciar a remoção de pacientes para instituições hospitalares em casos de emergência;
 
-d) assessorar a Presidência no acompanhamento do cumprimento das “ANEXO III determinações expedidas pelo TCE-PI, nos acórdãos das prestações de contas Quadro de Atribuições dos Cargos de Provimento Efetivo do Poder Judiciário anuais, e pelo Conselho Nacional de Justiça nas matérias pertinentes a auditoria e
+d) Emitir laudos médicos e pareceres, conceder licenças para tratamento de saúde;
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 3 prestação de contas; em extinção)
+e) Homologar atestados médicos emitidos por profissionais externos ao quadro do Tribunal;
 
-e) elaborar relatórios e/ou instrumentos resumidos de fácil entendimento no Técnico em Operador de exercício das atividades de auditoria interna relacionadas à fiscalização e Som (quadro em extinção) avaliação: Telefonista (quadro em e.1) dos sistemas contábil, financeiro, orçamentário, de pessoal e demais sistemas administrativos e operacionais, recomendando medidas para o extinção) saneamento de irregularidades ou impropriedades; Oficial de Transporte e.2) de quaisquer atos ou procedimentos dos quais resultem receitas ou (quadro em extinção) realização de despesas para o Poder Judiciário; Técnico em Contabilidade e.3) da arrecadação e gestão de receitas do Poder Judiciário; Curso de nível médio em Técnico em Contabilidade (quadro em extinção) e.4) necessárias à apuração dos atos ou fatos inquinados de ilegalidade ou Curso de ensino médio profissionalizante na área de irregulares, praticados por agentes públicos ou privados, na utilização de Técnico em Informática tecnologia da informação ou Curso de ensino médio recursos públicos do Poder Judiciário; (quadro em extinção)
+f) Atuar em perícias médicas e em programas de educação e prevenção de doenças;
 
-f) observar as diretrizes técnicas em matéria de auditoria estabelecidas por mais curso de Técnico em Informática Órgãos Técnicos reguladores da matéria; Curso de nível médio em Técnico em Eletricidade Técnico em Eletricidade
+g) Prescrever e administrar medicamentos;
 
-g) desempenhar outras atividades relativas à sua área de atuação, típicas da (quadro em extinção) unidade de lotação ou consultorias e auditorias que venham a ser determinadas Bombeiro Hidráulico pela autoridade superior. (quadro em extinção) ” (NR) Marceneiro (quadro em NÍVEL FUNDAMENTAL Curso de ensino fundamental extinção)
+h) Efetuar o controle de estoque e das condições de uso de equipamentos, materiais, instrumentos e medicamentos utilizados para atendimento médico;
 
-**Art. 7º** O Anexo IV, da LCE n° 230, de 2017, fica acrescido do cargo de FONOAUDIÓLOGO, com Pedreiro (quadro em requisito de escolaridade em Curso de Nível Superior em Fonoaudiologia, e PSIQUIATRA, com requisito de escolaridade em Curso de Nível Superior em Medicina e residência médica em psiquiatria: extinção) ” (NR) “ANEXO IV Art. 8º Ficam extintas 6 (seis) funções de confiança de Níveis de escolaridade exigidos para provimento de cargos efetivos Secretario do CEJUSC (FC/02) nos Centros Judiciários de Solução NÍVEIS DE CURSOS CARGO EFETIVO de Conflitos e Cidadania - 1º grau - Interior, da Lei Complementar nº ESCOLARIDADE 230, de 2017, com a consequente exclusão do Quadro XLV, do Anexo Analista Judicial VIII. Bacharelado em Direito Oficial de Justiça e Avaliador Art. 9º Ficam extintos 2 (dois) cargos em comissão da Bacharelado ou Licenciatura em geral Analista Administrativo Secretaria da Corregedoria (SECCOR), Quadro XXXIII do Anexo VIII Analista de da Lei Complementar nº 230, de 2017: Desenvolvimento I - 1 (um) cargo de Chefe de Seção de Cadastro de Serviços Curso de Nível Superior em Tecnologia da Analista de Banco de Judiciais e Cartorários, referência CC/06; Informação Dados
+i) Colaborar na fiscalização das condições de higiene e segurança dos locais de MÉDICO trabalho;
 
-II - 1 (um) cargo de Chefe de Seção de Seção do Arquivo Analista de Infraestrutura e Depósito Judicial referência CC/06. Arquitetura Arquiteto Arquivologia Arquivologista Art. 10. Fica extinto 1 (um) cargo em comissão de Chefe de Biblioteconomia Bibliotecário Seção de Autuação e Organização Processual (CC/06) do Gabinete Administração, Ciências Atuariais, Ciências da Vice Corregedoria - GABVICOR (Corregedoria Extra Judicial), Contábeis, Direito, Economia, Engenharia Civil e Auditor Quadro XXXII do Anexo VIII da Lei Complementar nº 230, de 2017. Informática Ciências Contábeis Contador NÍVEL SUPERIOR Art. 11. Fica extinto 1(um) cargo em comissão de Assessor Enfermagem Enfermeiro Judiciário (CC/03), na estrutura da Vice-presidência do Tribunal de Engenharia Civil Engenheiro Civil Justiça (VICEPRE), Quadro, XV do Anexo VIII da Lei Complementar Engenharia Elétrica Engenheiro Eletricista nº 230, de 2017. Estatística Estatístico Fisioterapia Fisioterapeuta
+j) Atuar na realização os exames para admissão, retorno ao trabalho, periódicos, em especial daqueles expostos a maior risco de acidentes de trabalho ou de doenças profissionais, bem como efetuar perícias, auditorias e sindicâncias médicas e auxiliar na elaboração do planejamento das referidas ações;
 
-**Art. 12.** Fica criada a função de confiança, FC/01-A, na Medicina Médico estrutura do Poder Judiciário Estadual. Medicina, residência médica em psiquiatria Psiquiatra Fonoaudiologia Fonoaudiólogo Art. 13. Ficam criadas, na estrutura do Poder Judiciário Nutrição Nutricionista Estadual, 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 5 Odontologia Odontólogo (cinco) cargos em comissão de Gestor Especial de Áreas Estratégicas Psicologia Psicólogo (CC/02), 1 (um) cargo em comissão de Assessor Administrativo (CC/ Serviço Social Assistente Social 03), 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05) e 6 Atendente judiciário (seis) funções de confiança de Assessor Especial (FC/01-A) dentro Bacharelado ou licenciatura em geral (quadro em extinção) do quadro de pessoal do Gabinete da Presidência, com as atribuições Oficial judiciário (quadro Bacharelado ou licenciatura em geral em extinção) definidas nesta Lei. Técnico Judicial
+l) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
 
-**Art. 14.** Ficam criadas, na estrutura do Poder Judiciário Técnico Administrativo Estadual, 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 1 NÍVEL MÉDIO Curso de ensino médio (quadro em extinção) (um) cargo em comissão de Assessor Administrativo (CC/03), 1 (um) Técnico Gráfico (quadro cargo em comissão de Assistente Administrativo (CC/04), 1 (um)
+m) Emitir manifestações técnicas a fim de subsidiar a implementação de medidas de segurança e proteção à saúde dos magistrados, servidores e demais colaboradores, ou quando for requisito para concessão de direito, conforme solicitado pela autoridade competente;
 
-4 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+n) Redigir, digitar e conferir expedientes diversos, e;
 
-cargo em comissão de Coordenador (CC/04), 2 (dois) cargos em Administrativo (CC/03), dentro do quadro de pessoal das Turmas comissão de Auxiliar Administrativo (CC/05), 1 (um) cargo em Recursais (TURREC), com as atribuições definidas nesta Lei. comissão de Chefe de Seção de Organização Processual (CC/06) e 1 (um) cargo em comissão de Chefe de Seção de Autuação (CC/06), Art. 22. Fica criado 1 (um) cargo em comissão de Assessor dentro do quadro de pessoal do Gabinete da Vice Corregedoria - Administrativo (CC/03), dentro do quadro de pessoal da Supervisão GABVICOR (Corregedoria Extra Judicial), com as atribuições Geral dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública definidas nesta Lei. do estado do Piauí (SUJECC), com as atribuições definidas nesta Lei.
+o) Executar outras atividades de mesma natureza e grau de complexidade.
 
-**Art. 15.** Ficam criadas, na estrutura do Poder Judiciário Art. 23. Ficam criados 2 (dois) cargos em comissão de Estadual, 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 1 Assistente Administrativo (CC/04), 2 (dois) cargos em comissão de (um) cargo em comissão de Gestor Especial de Áreas Estratégicas Auxiliar Administrativo (CC/05), 2 (dois) cargos em comissão de (CC/02) e 4 (quatro) funções de confiança de Assistente de Avaliação Assessor Administrativo (CC/03), 1 (um) cargo em comissão de de Governança, Controles internos e Gerenciamento de Risco (FC/ Assessor de Comunicação Social (CC/03) e 1(um) cargo de Oficial de 03) dentro do quadro de pessoal do Gabinete da Corregedoria - Gabinete (CC/06), no quadro de pessoal da Escola Judiciária (EJUD), GABCOR, com as atribuições definidas nesta Lei. com as atribuições definidas nesta Lei.
+a) realizar auditorias internas (avaliações e consultorias) e outros trabalhos correlatos nas diversas unidades, órgãos, secretarias, superintendências, coordenadorias, departamentos e seções do Poder Judiciário, observados os limites para manutenção da independência, sendo vedada a emissão de parecer - salvo disposição em contrário do Tribunal de Contas do Estado desde que não conflite com as determinações do Conselho Nacional de Justiça - no curso regular de processos administrativos ou que possa comprometer processo de auditoria futura; AUDITOR b) realizar em sede de auditoria a fiscalização contábil, financeira, orçamentária, operacional, patrimonial e de pessoal do Tribunal e avaliar os resultados obtidos pela Administração quanto à economicidade e eficiência;
 
-**Art. 16.** Ficam criados 1 (um) cargo em comissão de Art. 24. O artigo 66 da Lei Complementar nº 230, de 2017, Superintendente (CC/02), 2 (dois) cargos em comissão de Assessor do estado do Piauí, passará a viger com a seguinte redação: Administrativo (CC/03), 1 (um) cargo em comissão de Assistente Administrativo (CC/04), 1 (um) cargo em comissão de Assistente de “Art. 66 Imprensa e Divulgação (CC/04), 3 (três) cargos em comissão de Auxiliar ............................................................................................................................... Administrativo (CC/05), 1 (um) cargo em comissão de Chefe de Seção Parágrafo único. Os membros das Turmas Recursais terão a sua disposição 16 (dezesseis) Assistentes de de Cadastro de Serviços Judiciais (CC/06), 1 (um) cargo em comissão Magistrado, nomeados na forma do art. 38, desta Lei, e de Chefe de Seção de Cadastro de Serviços Cartorários (CC/06), 1 distribuídos na forma prevista em resolução do Tribunal (um) cargo em comissão de Chefe de Seção do Arquivo (CC/06), 1 de Justiça.” (NR) (um) cargo em comissão de Chefe de Seção do Depósito Judicial (CC/06), 1 (um) cargo de Oficial de Gabinete (CC/06), 1 (uma) função
+c) acompanhar em sede de auditoria a execução das diretrizes, objetivos e metas previstas no Plano Plurianual (PPA) e a execução orçamentária, examinando a conformidade com os limites e destinações estabelecidos;
 
-**Art. 25.** Ficam criados 1 (um) cargo em comissão de Assessor de confiança de Gestor de Núcleo (FC/01) e 2 (duas) funções de de Comunicação Social (CC/03) e 1(um) cargo em comissão de Assistente confiança de Agente de Contratação (FC/02), dentro do quadro de de Imprensa e Divulgação (CC/4) na Assessoria de Comunicação Social pessoal da Secretaria da Corregedoria - SECCOR , com as atribuições (ASCOM), com as atribuições definidas nesta Lei. definidas nesta Lei.
+d) assessorar a Presidência no acompanhamento do cumprimento das determinações expedidas pelo TCE-PI, nos acórdãos das prestações de contas anuais, e pelo Conselho Nacional de Justiça nas matérias pertinentes a auditoria e
 
-**Art. 26.** Fica criado 1 (um) cargo em comissão de
+prestação de contas;
 
-**Art. 17.** Ficam criados 8 (oito) cargos em comissão de Coordenador de Gestão de Saúde e Qualidade de Vida no Trabalho Consultor Jurídico (CC/02), 1 (um) cargo em comissão de Chefe de (CC/04) na Superintendência de Saúde e Qualidade de Vida (SUGESQ),
+e) elaborar relatórios e/ou instrumentos resumidos de fácil entendimento no exercício das atividades de auditoria interna relacionadas à fiscalização e avaliação: e.1) dos sistemas contábil, financeiro, orçamentário, de pessoal e demais sistemas administrativos e operacionais, recomendando medidas para o saneamento de irregularidades ou impropriedades; e.2) de quaisquer atos ou procedimentos dos quais resultem receitas ou realização de despesas para o Poder Judiciário; e.3) da arrecadação e gestão de receitas do Poder Judiciário; e.4) necessárias à apuração dos atos ou fatos inquinados de ilegalidade ou irregulares, praticados por agentes públicos ou privados, na utilização de recursos públicos do Poder Judiciário;
 
-Seção, 2 (dois) cargos em comissão de Secretário de Sessões (CC/ com as atribuições definidas nesta Lei. 04) e 1 (um) cargo em comissão de Coordenador (CC/04), dentro do quadro de pessoal da Secretaria Judiciária, Anexo VIII, Quadro Art. 27. Fica criado 1 (um) cargo em comissão de Chefe de XXXVII, com as atribuições definidas nesta Lei. Seção (CC/06) na Secretaria de Gestão Estratégica (SEGES), com as atribuições definidas nesta Lei.
+f) observar as diretrizes técnicas em matéria de auditoria estabelecidas por Órgãos Técnicos reguladores da matéria;
 
-**Art. 18.** O Quadro XLIV passa a ser denominado CENTROS JUDICIÁRIOS DE RESOLUÇÃO DE CONFLITOS E CIDADANIA Art. 28. Ficam criadas 22 (vinte e duas) funções de confiança DE 1º GRAU (CEJUSCs – 1º), e ficam criadas mais 9 (nove) funções de Assessor Especial (FC/01-A), 8 (oito) cargo em comissão de Assessor de confiança de Secretário do Centro Judiciário (FC/02). de Magistrado (CC/03) e 2 (dois) cargos em comissão de Oficial de Gabinete de Magistrado (CC/06) nos Gabinetes dos Desembargadores
+g) desempenhar outras atividades relativas à sua área de atuação, típicas da unidade de lotação ou consultorias e auditorias que venham a ser determinadas pela autoridade superior. ” (NR)
 
-**Art. 19.** Ficam criadas 6 (seis) funções de confiança de (GABDES), com as atribuições definidas nesta Lei. Agente de contratação (FC/02) e 1 (um) cargo em comissão de Coordenador (CC/04), na estrutura da Superintendência de Licitações Art. 29. Ficam criadas 2 (duas) funções de confiança de e Contratos do Tribunal de Justiça - SLC. Gerente de Núcleo (FC/02) na Superintendência de Gestão de Contratos (SGC), com as atribuições definidas nesta Lei.
+**Art. 7º** O Anexo IV, da LCE n° 230, de 2017, fica acrescido do cargo de FONOAUDIÓLOGO, com requisito de escolaridade em Curso de Nível Superior em Fonoaudiologia, e PSIQUIATRA, com requisito de escolaridade em Curso de Nível Superior em Medicina e residência médica em psiquiatria:
 
-**Art. 20.** Ficam extintas 2 (duas)funções de confiança de Presidente de Comissão de Licitação (FC/02) e de 2 (duas)funções Art. 30. Ficam criados 1 (um) cargo em comissão de de confiança de Pregoeiro (FC/03) na Superintendência de Licitações Consultor Jurídico (CC/02), 2(dois) cargos em comissão de Auxiliar e Contratos, 1 (uma) função de confiança de Presidente de Comissão Administrativo (CC/05) e 1(um) cargo em comissão de Chefe de Seção de Licitação (FC/02) e 1 (uma) função de confiança de Pregoeiro (FC/ (CC/06), na estrutura da Vice-presidência do Tribunal de Justiça 03) na Secretaria da Corregedoria (SECCOR), a partir de 1º de abril de (VICEPRE), com as atribuições definidas nesta Lei. 2023, término do período de 2 (dois) anos que seguem à publicação da Lei 14.333, de 01 de abril de 2021. Art. 31. Ficam criados 2(dois) cargos em comissão de Assistente de Segurança (CC/04) na Superintendência de Segurança
+“ANEXO IV Níveis de escolaridade exigidos para provimento de cargos efetivos NÍVEIS DE CURSOS CARGO EFETIVO ESCOLARIDADE Analista Judicial Bacharelado em Direito Oficial de Justiça e Avaliador Bacharelado ou Licenciatura em geral Analista Administrativo Analista de Desenvolvimento Curso de Nível Superior em Tecnologia da Analista de Banco de Informação Dados Analista de Infraestrutura Arquitetura Arquiteto Arquivologia Arquivologista Biblioteconomia Bibliotecário Administração, Ciências Atuariais, Ciências Contábeis, Direito, Economia, Engenharia Civil e Auditor Informática Ciências Contábeis Contador NÍVEL SUPERIOR Enfermagem Enfermeiro Engenharia Civil Engenheiro Civil Engenharia Elétrica Engenheiro Eletricista Estatística Estatístico Fisioterapia Fisioterapeuta Medicina Médico Medicina, residência médica em psiquiatria Psiquiatra Fonoaudiologia Fonoaudiólogo Nutrição Nutricionista Odontologia Odontólogo Psicologia Psicólogo Serviço Social Assistente Social Atendente judiciário Bacharelado ou licenciatura em geral (quadro em extinção) Oficial judiciário (quadro Bacharelado ou licenciatura em geral em extinção) Técnico Judicial Técnico Administrativo NÍVEL MÉDIO Curso de ensino médio (quadro em extinção) Técnico Gráfico (quadro
 
-**Art. 21.** Ficam criados 4 (quatro) cargos em comissão de (SUSEG), com as atribuições definidas nesta Lei. Assistentes de Magistrado (CC/04), 1 (um) cargo em comissão de Secretário de Sessões (CC/04), 1 (um) cargo em comissão de Assistente Art. 32. O quadro I do Anexo VII da LCE n° 230, de 2017, Administrativo (CC/04) e 1 (um) cargo em comissão de Assessor passará a vigorar com a seguinte redação:
+em extinção) Técnico em Operador de Som (quadro em extinção) Telefonista (quadro em extinção) Oficial de Transporte (quadro em extinção) Técnico em Contabilidade Curso de nível médio em Técnico em Contabilidade (quadro em extinção) Curso de ensino médio profissionalizante na área de Técnico em Informática tecnologia da informação ou Curso de ensino médio (quadro em extinção) mais curso de Técnico em Informática Técnico em Eletricidade Curso de nível médio em Técnico em Eletricidade (quadro em extinção) Bombeiro Hidráulico (quadro em extinção) Marceneiro (quadro em NÍVEL FUNDAMENTAL Curso de ensino fundamental extinção) Pedreiro (quadro em extinção) ” (NR)
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 5 “ANEXO VII MILITAR II – SARGENTO Disposições sobre cargos em comissão e funções de confiança MILITAR III – CABO FC/PM-03 MILITAR III – SOLDADO Quadro I ” (NR) Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário Art. 33. O quadro II do Anexo VII da LCE n° 230, de 2017, passará a vigorar com o acréscimo da FC/01- A e com a seguinte redação:
+**Art. 8º** Ficam extintas 6 (seis) funções de confiança de Secretario do CEJUSC (FC/02) nos Centros Judiciários de Solução de Conflitos e Cidadania - 1º grau - Interior, da Lei Complementar nº 230, de 2017, com a consequente exclusão do Quadro XLV, do Anexo VIII.
 
-**Art. 32.** O quadro I do Anexo VII da LCE n° 230, de 2017, passará a vigorar com a seguinte redação: “Quadro II “ANEXO VII Retribuição pelo exercício de cargo de direção, chefia e assessoramento Disposições sobre cargos em comissão e funções de confiança FUNÇÃO DE CONFIANÇA\* Quadro I Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário FC/01 - 6.158,81 6.158,81 FC/01-A - 4.600,00 4.600,00 FC/02 - 3.027,94 3.027,94 Símbolo CARGOS EM COMISSÃO FC/03 - 1.205,81 1.205,81 CC/01 SECRETÁRIOS CONSULTOR JURÍDICO FC-PM/01 - 1.527,05 1.527,05 CC/02 SUPERINTENDENTE FC-PM/02 - 1.292,12 1.292,12 GESTOR ESPECIAL DE ÁREAS ESTRATÉGICAS FC-PM/03 - 1.057,20 1.057,20 ASSESSOR ADMINISTRATIVO \* Os valores estão atualizados até setembro de 2022.” (NR) ASSESSOR DE COMUNICAÇÃO SOCIAL CC/03 ASSESSOR DE MAGISTRADO Art. 34. Com as alterações promovidas pelos arts. 8º a 33 da presente Lei, os quadros do Anexo VIII da ASSESSOR JUDICIÁRIO LCE n° 230, de 2017, passam a viger com a seguinte redação: ASSISTENTE ADMINISTRATIVO ASSISTENTE DE APOIO JUDICIÁRIO “ANEXO VIII ASSISTENTE DE CERIMONIAL Cargos em Comissão e Funções de Confiança por Unidade ASSISTENTE DE IMPRENSA E DIVULGAÇÃO Quadro I CC/04 ASSISTENTE DE MAGISTRADO GABINETE DA PRESIDÊNCIA (GABPRE) ASSISTENTE DE SEGURANÇA COORDENADOR Cargo/Função Símbolo Quantidade DIRETOR DE SECRETARIA Consultor Jurídico CC/02 1 SECRETÁRIO DE SESSÃO Gestor Especial de Áreas Estratégicas CC/02 5 AJUDANTE DE ORDEM Assessor Especial FC/01-A 6 CC/05 AUXILIAR ADMINISTRATIVO Assessor Administrativo CC/03 1 SECRETÁRIO EXECUTIVO Auxiliar Administrativo CC/05 1 CHEFE DE SEÇÃO OFICIAL DA AUDIÊNCIA DE CUSTÓDIA TOTAL 14 OFICIAL DA CORREGEDORIA DE PRESÍDIOS CC/06 Quadro I-A OFICIAL DE GABINETE OFICIAL DE GABINETE DE MAGISTRADO GABINETE DE JUIZ AUXILIAR DA PRESIDÊNCIA (GABJAPRE) OFICIAL DE SECRETARIA Cargo/Função Símbolo Quantidade Assessor Judiciário CC/03 2 Símbolo FUNÇÃO DE CONFIANÇA Assistente Administrativo CC/04 2 DISTRIBUIDOR JUDICIÁRIO DE 1º GRAU - TERESINA FC/01 DISTRIBUIDOR JUDICIÁRIO DE 2º GRAU TOTAL 4 GESTOR DE NÚCLEO FC/01-A ASSESSOR ESPECIAL Quadro II AGENTE DE CONTRATAÇÃO SUPERINTENDÊNCIA DE SEGURANÇA (SUSEG) GERENTE DE NÚCLEO Cargo/Função Símbolo Quantidade PRESIDENTE DE COMISSÃO DE LICITAÇÃO Superintendente de Segurança CC/02 1 PRESIDENTE DE COMISSÃO DE PROCESSO FC/02 ADMINISTRATIVO Assistente de Segurança CC/04 28 SECRETÁRIO DE VARA Auxiliar Administrativo CC/05 1 SECRETÁRIO DA CENTRAL DE INQUÉRITOS Militar I (Coronel, Ten. Coronel, Major, Capitão, Tenentes) FC-PM/01 9 SECRETÁRIO DO NUPEMEC Militar II (Subtenente e Sargentos) FC-PM/02 35 SECRETÁRIO DO CENTRO JUDICIÁRIO (CEJUSC) Militar III (Cabo e Soldado) FC-PM/03 109 ASSISTENTE DE AVALIAÇÃO DE GOVERNANÇA, CONTROLES INTERNOS E GERENCIAMENTO DE RISCO Ajudante de Ordem CC/05 2 OFICIAL DE TECNOLOGIA DA INFORMAÇÃO TOTAL 185 FC/03 MEMBROS DA CPPAD OFICIAL DA CEJAI Quadro III PREGOEIRO ASSESSORIA DE COMUNICAÇÃO SOCIAL (ASCOM) SECRETÁRIO ASSISTENTE DE DIRETORIA DE FÓRUM Cargo/Função Símbolo Quantidade MILITAR I – CORONEL Assessor de Comunicação Social CC/03 2 MILITAR I – TENENTE CORONEL FC/PM-01 MILITAR I – MAJOR Assistente de Imprensa e Divulgação CC/04 2 MILITAR I – CAPITÃO Assistente de Cerimonial CC/04 1 MILITAR I – TENENTE Assistente Administrativo CC/04 1 FC/PM-02 MILITAR II – SUBTENENTE TOTAL 6
+**Art. 9º** Ficam extintos 2 (dois) cargos em comissão da Secretaria da Corregedoria (SECCOR), Quadro XXXIII do Anexo VIII da Lei Complementar nº 230, de 2017:
 
-6 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+I - 1 (um) cargo de Chefe de Seção de Cadastro de Serviços Judiciais e Cartorários, referência CC/06;
 
-Quadro IV Assistente de Magistrado CC/04 20 GRUPO DE MONITORAMENTO E FISCALIZAÇÃO DO SISTEMA CARCERÁRIO (GMF) Assistente de Apoio Judiciário CC/04 20 Cargo/Função Símbolo Quantidade TOTAL 46 Coordenador do GMF CC/04 1 Secretário Executivo CC/05 1 Quadro XIII TOTAL 2 CONSELHO DE SEGURANÇA INSTITUCIONAL (CSI) Cargo/Função Símbolo Quantidade Quadro V Assessor Administrativo CC/03 1 COORDENADORIA ESTADUAL JUDICIÁRIA DA INFÂNCIA E DA JUVENTUDE (CEJIJ) Coordenador CC/04 1 Cargo/Função Símbolo Quantidade TOTAL 2 Secretário Executivo CC/05 1 TOTAL 1 Quadro XIV OUVIDORIA JUDICIÁRIA (OUVIDORIA) (OUV) Quadro VI Cargo/Função Símbolo Quantidade COORDENADORIA ESTADUAL DA MULHER EM SITUAÇÃO DE VIOLÊNCIA DOMÉSTICA E Assessor Administrativo CC/03 1 FAMILIAR (CEM) Coordenador CC/04 1 Cargo/Função Símbolo Quantidade TOTAL 2 Secretário Executivo CC/05 1 TOTAL 1 Quadro XV VICE-PRESIDÊNCIA DO TRIBUNAL DE JUSTIÇA (VICEPRE) Quadro VII Cargo/Função Símbolo Quantidade COMISSÃO PERMANENTE DE PROCESSO ADMINISTRATIVO DISCIPLINAR E CONTRATUAL (CPPAD - 2º grau) Consultor Jurídico CC/02 5 Cargo/Função Símbolo Quantidade Assessor Judiciário CC/03 1 Presidente de Comissão de Processo Administrativo FC/02 2 Assessor Administrativo CC/03 1 Membros da CPPAD - SERVIDORES E CONTRATOS FC/03 4 Auxiliar Administrativo CC/05 2 TOTAL 6 Chefe de Seção CC/06 1 Assessor de Magistrado CC/03 4 Quadro VIII Oficial de Gabinete de Magistrado CC/06 1 NÚCLEO DE MEMÓRIA JUDICIAL (NMJ) TOTAL 15 Cargo/Função Símbolo Quantidade Coordenador CC/04 1 Quadro XV-A TOTAL 1 GABINETE DE JUIZ AUXILIAR DA VICE-PRESIDÊNCIA (GABJAVICEPRE) Cargo/Função Símbolo Quantidade Quadro IX Assessor Judiciário CC/03 1 NÚCLEO SOCIOAMBIENTAL (NUSA) TOTAL 1 Cargo/Função Símbolo Quantidade Coordenador do Núcleo Socioambiental CC/04 1 Quadro XVI Auxiliar Administrativo CC/05 1 NÚCLEO DE GERENCIAMENTO DE PRECEDENTES (NUGEP) TOTAL 2 Cargo/Função Símbolo Quantidade Coordenador do NUGEP CC/04 1 Quadro X TOTAL 1 NÚCLEO PERMANENTE DE MÉTODOS CONSENSUAIS DE SOLUÇÃO DE CONFLITOS (NUPEMEC) Cargo/Função Símbolo Quantidade Quadro XVII Coordenador de Políticas Judiciárias de Cidadania CC/04 1 SECRETARIA DE GESTÃO ESTRATÉGICA (SEGES) Coordenador de Modalidades Autocompositivas CC/04 1 Cargo/Função Símbolo Quantidade Assessor de Magistrado CC/03 1 Secretário Gestão Estratégica CC/01 1 Oficial de Gabinete de Magistrado CC/06 1 Assessor Administrativo CC/03 1 Secretário do NUPEMEC FC/02 1 Assessor Judiciário CC/03 1 TOTAL 5 Coordenador do Escritório de Projetos CC/04 1 Auxiliar Administrativo CC/05 2 Quadro XI Chefe de Seção de Governança CC/06 1 SUPERVISÃO DOS JUIZADOS ESPECIAIS (SUJECCs) Chefe de Seção de Análise Estatística CC/06 1 Cargo/Função Símbolo Quantidade Chefe de Seção CC/06 1 Assessor Administrativo CC/03 2 Oficial de Gabinete CC/06 1 TOTAL 2 TOTAL 10
+II - 1 (um) cargo de Chefe de Seção de Seção do Arquivo e Depósito Judicial referência CC/06.
 
-Quadro XII Quadro XVIII NAUJ - NÚCLEO DE APOIO AS UNIDADES JUDICIÁRIAS DE 1º E 2º GRAUS (NAUJ) SECRETARIA DA PRESIDÊNCIA (SECPRE) Cargo/Função Símbolo Quantidade Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 6 Secretário da Presidência CC/01 1
+**Art. 10.** Fica extinto 1 (um) cargo em comissão de Chefe de Seção de Autuação e Organização Processual (CC/06) do Gabinete da Vice Corregedoria - GABVICOR (Corregedoria Extra Judicial), Quadro XXXII do Anexo VIII da Lei Complementar nº 230, de 2017.
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 7 Assessor Administrativo CC/03 2 Assessor Judiciário CC/03 1 Auxiliar Administrativo CC/05 3 Coordenador CC/04 1 Assistente Administrativo CC/04 3 Auxiliar Administrativo CC/05 2 Consultor Jurídico CC/02 4 Chefe de Seção de Apoio CC/06 1 Assessor de Magistrado CC/03 4 Agente de Contratação FC/02 6 Oficial de Gabinete de Magistrado CC/06 1 Presidente de Comissão de Licitação (será extinto nos TOTAL 18 termos do prazo que trata o art. 193, inc. II da Lei FC/02 2 Nacional nº 14.333 de 01/04/2021) Quadro XIX Pregoeiro (será extinto nos termos do prazo que trata o SECRETARIA DE ASSUNTOS JURÍDICOS (SAJ) art. 193, inc. II da Lei Nacional nº 14.333 de FC/03 2 Cargo/Função Símbolo Quantidade 01/04/2021) Secretário de Assuntos Jurídicos CC/01 1 TOTAL 17 Assessor Administrativo CC/03 2 Assessor Judiciário CC/03 1 Quadro XXIV Auxiliar Administrativo CC/05 2 SUPERINTENDÊNCIA DE GESTÃO DE CONTRATOS E CONVÊNIOS (SGC) Coordenador Administrativo CC/04 1 Cargo/Função Símbolo Quantidade Coordenador Judiciário CC/04 1 Superintendente de Gestão de Contratos e Convênios CC/02 1 Oficial de Gabinete CC/06 1 Assessor Administrativo CC/03 2 TOTAL 9 Auxiliar Administrativo CC/05 2 Chefe de Seção de Fiscalização e Contratos e CC/06 1 Quadro XX Convênios SUPERINTENDENCIA DE CONTROLE INTERNO (SCI) Chefe de Seção de Acompanhamento e Controle de CC/06 1 Cargo/Função Símbolo Quantidade Contratos e Convênios Superintendente de Controle Interno CC/02 1 Gerente de Núcleo FC/02 2 Assessor Administrativo CC/03 1 TOTAL 9 Coordenador de Acompanhamento da Gestão CC/04 1 Coordenador de Auditoria CC/04 2 Quadro XXV TOTAL 5 SUPERINTENDÊNCIA DE SAÚDE E QUALIDADE DE VIDA (SUGESQ) Cargo/Função Símbolo Quantidade Quadro XXI Superintendente de Saúde e Qualidade de Vida CC/02 1 SECRETARIA GERAL (SECGER) Coordenador CC/04 1 Cargo/Função Símbolo Quantidade Auxiliar Administrativo CC/05 9 Secretário Geral CC/01 1 Chefe de Seção de Gestão de Saúde e Qualidade de CC/06 1 Assessor Judiciário CC/03 3 Vida no Trabalho Assessor Administrativo CC/03 4 Chefe de Seção Administrativa CC/06 1 Auxiliar Administrativo CC/05 2 TOTAL 13 Oficial de Gabinete CC/06 1 TOTAL 11 Quadro XXVI SUPERINTENDÊNCIA DE ENGENHARIA E ARQUITETURA (SENA) Quadro XXII Cargo/Função Símbolo Quantidade FERMOJUPI - FUNDO ESPECIAL DE REAPARELHAMENTO E MODERNIZAÇÃO DO PODER Superintendente de Engenharia e Arquitetura CC/02 1 JUDICIÁRIO DO ESTADO DO PIAUÍ (FERMOJUPI) Chefe de Seção de Fiscalização de Obras e Projetos CC/06 1 Cargo/Função Símbolo Quantidade Chefe de Seção de Manutenção Predial CC/06 1 Superintendente do FERMOJUPI CC/02 1 TOTAL 3 Assistente Administrativo CC/04 6 Assessor Judiciário CC/03 1 Quadro XXVII Assessor Administrativo CC/03 1 SECRETARIA DE ADMINISTRAÇÃO E GESTÃO DE PESSOAS (SEAD) Auxiliar Administrativo CC/05 1 Cargo/Função Símbolo Quantidade Coordenador de Fiscalizações CC/04 1 Secretário de Administração CC/01 1 Coordenador de Controle de Receitas CC/04 1 Assessor Administrativo CC/03 3 Coordenador de Controle de Processos Fiscais CC/04 1 Assessor Judiciário CC/03 2 Chefe de Seção de Controle Processual CC/06 1 Auxiliar Administrativo CC/05 2 Chefe de Seção de Controle de Contas CC/06 1 Coordenador de Patrimônio, Materiais e Chefe de Seção de Administração do Selo CC/06 1 Documentação CC/04 1 TOTAL 16 Coordenador de Serviços Gerais CC/04 1 Coordenador de Gestão de Pessoal CC/04 1 Quadro XXIII Coordenador de Pagamento de Pessoal CC/04 1 SUPERINTENDÊNCIA DE LICITAÇÕES E CONTRATOS (SLC) Coordenador de Transportes CC/04 1 Cargo/Função Símbolo Quantidade Chefe de Seção de Arquivo Administrativo CC/06 1 Superintendente de Licitações e Contratos CC/02 1 Chefe de Seção de Logística CC/06 1 Assessor Administrativo CC/03 1 Chefe de Seção de Protocolo Geral CC/06 1
+**Art. 11.** Fica extinto 1(um) cargo em comissão de Assessor Judiciário (CC/03), na estrutura da Vice-presidência do Tribunal de Justiça (VICEPRE), Quadro, XV do Anexo VIII da Lei Complementar nº 230, de 2017.
 
-8 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+**Art. 12.** Fica criada a função de confiança, FC/01-A, na estrutura do Poder Judiciário Estadual.
 
-Chefe de Seção de Serviços Gráficos CC/06 1 Assessor Judiciário CC/03 2 Chefe de Seção de Patrimônio CC/06 1 Assessor de Magistrado CC/03 4 Chefe de Seção de Registro e Cadastro Funcional CC/06 1 Assessor Administrativo CC/03 1 Chefe de Seção de Apoio aos Magistrados CC/06 1 Assistente Administrativo CC/04 1 Chefe de Seção de Compras CC/06 1 Auxiliar Administrativo CC/05 5 Chefe de Seção de Acompanhamento e Avaliação de Coordenador Administrativo CC/04 2 CC/06 1 Desempenho Chefe da Seção de Autuação Processual CC/06 1 Chefe de Seção de Análise e Cálculos CC/06 1 Chefe de Seção de Organização Processual CC/06 1 Oficial de Gabinete CC/06 1 Oficial de Gabinete de Magistrado CC/06 1 TOTAL 24 TOTAL 23
+**Art. 13.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 5 (cinco) cargos em comissão de Gestor Especial de Áreas Estratégicas (CC/02), 1 (um) cargo em comissão de Assessor Administrativo (CC/ 03), 1 (um) cargo em comissão de Auxiliar Administrativo (CC/05) e 6 (seis) funções de confiança de Assessor Especial (FC/01-A) dentro do quadro de pessoal do Gabinete da Presidência, com as atribuições definidas nesta Lei.
 
-Quadro XXVIII Quadro XXXIII SECRETARIA DE ORÇAMENTO E FINANÇAS (SOF) SECRETARIA DA CORREGEDORIA (SECCOR) Cargo/Função Símbolo Quantidade Cargo/Função Símbolo Quantidade Secretário de Orçamento e Finanças CC/01 1 Secretário da Corregedoria CC/01 1 Assessor Administrativo CC/03 3 Superintendente CC/02 1 Auxiliar Administrativo CC/05 2 Assessor Administrativo CC/03 3 Coordenador de Execução Orçamentária CC/04 1 Assistente Administrativo CC/04 1 Coordenador de Tesouraria CC/04 1 Assistente de Imprensa e Divulgação CC/04 2 Coordenador de Contabilidade e Controle CC/04 1 Auxiliar Administrativo CC/05 5 Coordenador de Execução Financeira CC/04 1 Coordenador Administrativo CC/04 1 Chefe de Seção de Execução Orçamentária TJ e Coordenador de Cadastro e Tramitação Processual CC/04 1 CC/06 1 FERMOJUPI Coordenador de Tecnologia e Informação da CGJ CC/04 1 Chefe de Seção de Execução Orçamentária da EJUD CC/06 1 Chefe de Seção de Contratos da CGJ CC/06 1 Oficial de Gabinete CC/06 1 Coordenador da Gestão de Contratos e Convênios TOTAL 13 CC/04 1 daCGJ Coordenador de Licitações e Contratos da CGJ CC/04 1 Quadro XXIX Coordenador de Planejamento e Modernização CC/04 1 GABINETE DO CORREGEDOR GERAL DA JUSTIÇA (GABCOR) Coordenador de Orçamento e Finanças da CGJ CC/04 1 Cargo/Função Símbolo Quantidade Chefe de Seção de Compras da CGJ CC/06 1 Assessor Judiciário CC/03 1 Chefe de Seção de Transportes CC/06 1 Consultor Jurídico CC/02 5 Chefe de Seção de Expedientes CC/06 1 Gestor Especial de Áreas Estratégicas CC/02 1 Chefe de Seção de Contabilidade e Controle da CGJ CC/06 1 Assessor de Magistrado CC/03 4 Chefe de Seção de Estatísticas e de Indicadores junto CC/06 1 Oficial de Gabinete de Magistrado CC/06 1 à Coordenação de Planejamento e Modernização Assistente de Avaliação de Governança, Controles FC/03 4 Chefe de Seção de Arquivo CC/06 1 internos e Gerenciamento de risco Chefe de Depósito Judicial CC/06 1 TOTAL 16 Chefe de Seção de Cadastro de Serviços Judiciais CC/06 1 Chefe de Seção de Cadastro de Serviços Cartorários CC/06 1 Quadro XXX Oficial de Gabinete CC/06 1 COMISSÃO PERMANENTE DE PROCESSO DISCIPLINAR DE 1º GRAU (CPPAD - 1º GRAU) Gestor de Núcleo FC/01 2 Cargo/Função Símbolo Quantidade Oficial da CEJAI FC/03 1 Presidente de Comissão de Processo Administrativo FC/02 1 Agente de Contratação FC/02 2 Membros da CPPAD FC/03 2 Presidente de Comissão de Licitação (será extinto nos TOTAL 3 termos do prazo que trata o art. 193, inc. II da Lei FC/02 1 Nacional nº 14.333 de 01/04/2021) Quadro XXXI Pregoeiro (será extinto nos termos do prazo que trata o GABINETE DOS JUÍZES AUXILIARES DA CORREGEDORIA (GABJACOR) art. 193, inc. II da Lei Nacional nº 14.333 de FC/03 1 Cargo/Função Símbolo Quantidade 01/04/2021) Assistente Administrativo CC/04 2 TOTAL 38 Assessor Judiciário CC/03 2 Coordenador Disciplinar CC/04 1 Quadro XXXIV Coordenador Judicial CC/04 1 ESCOLA JUDICIÁRIA DO ESTADO DO PIAUÍ (EJUD - PI) Chefe de Seção de Metas e Indicadores CC/06 1 Cargo/Função Símbolo Quantidade Chefe de Seção de Correição CC/06 1 Superintendente Administrativo da EJUD CC/02 1 TOTAL 8 Assessor Administrativo CC/03 2 Assessor de Comunicação Social CC/03 1 Quadro XXXII Assistente Administrativo CC/04 2 GABINETE DO VICE-CORREGEDOR (GABVICOR) Coordenador Pedagógico CC/04 1 Cargo/Função Símbolo Quantidade Auxiliar Administrativo CC/05 2 Consultor Jurídico CC/02 5 Chefe de Seção da Biblioteca CC/06 1
+**Art. 14.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 1 (um) cargo em comissão de Assessor Administrativo (CC/03), 1 (um) cargo em comissão de Assistente Administrativo (CC/04), 1 (um)
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 9 Chefe de Seção de Ensino à Distância CC/06 1 Quadro XXXVIII Chefe de Seção de Formação e Aperfeiçoamento CC/06 1 COORDENADORIA DE PRECATÓRIOS (CPREC) Chefe de Seção de Registro e Controle Acadêmico CC/06 1 Cargo/Função Símbolo Quantidade Oficial de Gabinete CC/06 1 Auxiliar Administrativo CC/05 5 TOTAL 14 Coordenador de Precatórios CC/04 1 Chefe de Seção de Controle Processual CC/06 1 Quadro XXXV Chefe de Seção de Controle de Contas CC/06 1 SECRETARIA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (STIC) TOTAL 8 Cargo/Função Símbolo Quantidade Secretário de Tecnologia da Informação e Quadro XXXIX CC/01 1 Comunicação JUSTIÇA ITINERANTE (VICE-CORREGEDORIA) (JI) Assessor Administrativo CC/03 2 Cargo/Função Símbolo Quantidade Assistente Administrativo CC/04 5 Superintendente da Justiça Itinerante CC/02 1 Coordenador de Governança de TI CC/04 1 Diretor de Secretaria CC/04 2 Coordenador de Software CC/04 1 Assessor Judiciário CC/03 1 Coordenador de Infraestrutura de TIC CC/04 1 TOTAL 4 Chefe de Seção de Segurança da Informação CC/06 1 Chefe de Seção de Suporte e Manutenção CC/06 1 Quadro XL Chefe de Seção de Planejamento Estratégico e Gestão CENTRO JUDICIÁRIO DE RESOLUÇÃO DE CONFLITOS E CIDADANIA DE 2º GRAU (CEJUSC CC/06 1 de Projetos - 2º GRAU) Chefe de Seção de Aquisições e Contratações de Cargo/Função Símbolo Quantidade CC/06 1 Soluções de TIC Secretário do Centro Judiciário FC/02 1 Chefe de Seção de Sistemas Judiciais CC/06 1 TOTAL 1 Chefe de Seção de Sistemas Administrativos CC/06 1 Chefe de Seção de Sistemas Extrajudiciais CC/06 1 Quadro XLI Chefe de Seção de Banco de Dados CC/06 1 TURMAS RECURSAIS (TURREC) Chefe de Seção de Redes de Comunicação CC/06 1 Cargo/Função Símbolo Quantidade Chefe de Seção de Apoio Tecnológico CC/06 1 Oficial de TI FC/03 5 Assessor Administrativo CC/03 1 Oficial de Gabinete CC/06 1 Assistente de Magistrado CC/04 16 TOTAL 27 Diretor de Secretaria das Turmas Recursais CC/04 1 Secretário de Sessão CC/04 1 Quadro XXXVI Assistente Administrativo CC/04 1 GABINETES DOS DESEMBARGADORES (GABDES) Oficial de Secretaria CC/06 3 Cargo/Função Símbolo Quantidade TOTAL 23 Assessor de Magistrado CC/03 72 Assessor Especial FC/01-A 22 Quadro XLII Oficial de Gabinete de Magistrado CC/06 18 DIRETORIA DO FÓRUM CENTRAL DE TERESINA (DIRFCET) TOTAL 112 Cargo/Função Símbolo Quantidade Secretário Assistente de Diretoria de Fórum FC/03 1 Quadro XXXVII Chefe de Seção da Central de Mandados CC/06 1 SECRETARIA JUDICIÁRIA (SEJU) Chefe de Seção de Contadoria Judicial CC/06 1 Cargo/Função Símbolo Quantidade Chefe de Seção de Apoio Psicossocial CC/06 1 Secretário Judiciário CC/01 1 Chefe de Seção de Atendimento e Certidões CC/06 1 Consultor Jurídico CC/02 73 Distribuidor Judiciário de 1º Grau - Teresina FC/01 1 Assessor Judiciário CC/03 1 TOTAL 6 Auxiliar Administrativo CC/05 2 Coordenador Judiciário do Pleno CC/04 1 Quadro XLIII Coordenador Judiciário Cível CC/04 1 CENTRAL DE INQUÉRITOS (CI) Coordenador Judiciário Criminal CC/04 1 Cargo/Função Símbolo Quantidade Coordenador CC/04 1 Assistente de Magistrado CC/04 2 Secretário de Sessão do Pleno CC/04 1 Oficial da Audiência de Custódia CC/06 1 Secretário de Sessão de Câmara Cível e de Direito Secretário da Central de Inquéritos FC/02 1 Público CC/04 4 TOTAL 4 Secretário de Sessão de Câmara Criminal e de Direito CC/04 2 Público Quadro XLIV Secretário de Sessões CC/04 2 CENTROS JUDICIÁRIOS DE RESOLUÇÃO DE CONFLITOS E CIDADANIA DE 1º GRAU Chefe de Seção CC/06 1 (CEJUSCs – 1º) Oficial de Gabinete CC/06 1 Cargo/Função Símbolo Quantidade Distribuidor Judiciário de 2º Grau FC/01 1 Secretário do Centro Judiciário FC/02 12 TOTAL 93 TOTAL 12
+cargo em comissão de Coordenador (CC/04), 2 (dois) cargos em comissão de Auxiliar Administrativo (CC/05), 1 (um) cargo em comissão de Chefe de Seção de Organização Processual (CC/06) e 1 (um) cargo em comissão de Chefe de Seção de Autuação (CC/06), dentro do quadro de pessoal do Gabinete da Vice Corregedoria - GABVICOR (Corregedoria Extra Judicial), com as atribuições definidas nesta Lei.
 
-10 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+**Art. 15.** Ficam criadas, na estrutura do Poder Judiciário Estadual, 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 1 (um) cargo em comissão de Gestor Especial de Áreas Estratégicas (CC/02) e 4 (quatro) funções de confiança de Assistente de Avaliação de Governança, Controles internos e Gerenciamento de Risco (FC/ 03) dentro do quadro de pessoal do Gabinete da Corregedoria - GABCOR, com as atribuições definidas nesta Lei.
 
-Quadro XLVI competência legal ou regimental, baixando instruções de DIRETORIA DOS FÓRUNS DE CAMPO MAIOR / FLORIANO / PARNAÍBA / PICOS / PIRIPIRI serviço, expedindo ordens e controlando o cumprimento das (DIRFINT) mesmas, para possibilitar a plena realização dos objetivos Cargo/Função Símbolo Quantidade previstos; Chefe de Seção de Protocolo e Distribuição CC/06 5 h) propor às autoridades superiores soluções para assuntos de sua área de competência, elaborando pareceres, formulando Chefe de Seção da Central de Mandados CC/06 5 consultas e apresentando soluções, a fim de contribuir para a Secretário Assistente de Diretoria de Fórum FC/03 5 resolução de questões dependentes de deliberação superior; TOTAL 15 i) examinar e encaminhar relatórios de exposição dos andamentos dos trabalhos e apresentação de sugestões, se for o Quadro XLVII caso, para informar à administração superior sobre os assuntos VARAS DE 1ª INSTÂNCIA (VARAS - 1ª INST.) que dizem respeito às unidades sob sua responsabilidade; Cargo/Função Símbolo Quantidade j) desempenhar funções delegadas por ordem superior, como articular-se com órgãos da administração pública ou com Assistente de Magistrado CC/04 269 entidades sobre problemas de interesse comum; Oficial de Gabinete de Magistrado CC/06 138 k) realizar outras atividades pertinentes à sua área de atuação. Oficial da Corregedoria de Presídios - VEP Teresina / a) despachar, diariamente, com os integrantes dos órgãos Floriano / Parnaíba / Picos / Oeiras / São Raimundo CC/06 9 fracionários ou de gestão superior do Poder Judiciário; Nonato / Bom Jesus / Esperantina / Campo Maior b) elaborar minutas de atos judiciais e administrativos de ordem Secretário de Vara FC/02 120 monocrática nos processos distribuídos para relatoria dos TOTAL 536 integrantes dos órgãos fracionários ou de gestão superior do Poder Judiciário, após receber a devida orientação deste; CONSULTOR c) elaborar minutas de atos judiciais e administrativos Quadro XLVIII CC/02 JURÍDICO relacionados à competência dos órgãos fracionários e plenário, JUIZADOS ESPECIAIS (JECCS) tais como: votos, revisões, acórdãos, portarias, resoluções, Cargo/Função Símbolo Quantidade provimentos e instruções normativas; Assistente de Magistrado CC/04 19 d) exercer, durante as sessões colegiadas e plenária, atividades Oficial de Gabinete de Magistrado CC/06 32 de apoio aos seus integrantes; Diretor de Secretaria CC/04 68 e) executar outras atribuições pertinentes ao cargo, conforme TOTAL 119 determinação superior.
+**Art. 16.** Ficam criados 1 (um) cargo em comissão de Superintendente (CC/02), 2 (dois) cargos em comissão de Assessor Administrativo (CC/03), 1 (um) cargo em comissão de Assistente Administrativo (CC/04), 1 (um) cargo em comissão de Assistente de Imprensa e Divulgação (CC/04), 3 (três) cargos em comissão de Auxiliar Administrativo (CC/05), 1 (um) cargo em comissão de Chefe de Seção de Cadastro de Serviços Judiciais (CC/06), 1 (um) cargo em comissão de Chefe de Seção de Cadastro de Serviços Cartorários (CC/06), 1 (um) cargo em comissão de Chefe de Seção do Arquivo (CC/06), 1 (um) cargo em comissão de Chefe de Seção do Depósito Judicial (CC/06), 1 (um) cargo de Oficial de Gabinete (CC/06), 1 (uma) função de confiança de Gestor de Núcleo (FC/01) e 2 (duas) funções de confiança de Agente de Contratação (FC/02), dentro do quadro de pessoal da Secretaria da Corregedoria - SECCOR , com as atribuições definidas nesta Lei.
 
-a) participar da formulação de políticas e estratégias que visam ao aperfeiçoamento contínuo do Poder Judiciário, colaborando Quadro XLIX com seus conhecimentos para a implementação destas; UNIDADE DE AUDITORIA INTERNA (UAI) b) avaliar o desempenho das atividades da unidade com vistas à Cargo/Função Símbolo Quantidade diminuição dos custos operacionais e aumento da produtividade; Titular da Unidade de Auditoria Interna CC/03 1 c) planejar e organizar as atividades da unidade como um todo, Coordenador de Auditoria CC/04 1 em conjunto com os seus colaboradores, estabelecendo metas TOTAL 2 com vistas à consecução de objetivos; ” (NR) d) participar da formulação das normas a serem seguidas, colaborando com informes, sugestões e experiências para a definição de objetivos e metas, além da articulação de sua área
+**Art. 17.** Ficam criados 8 (oito) cargos em comissão de Consultor Jurídico (CC/02), 1 (um) cargo em comissão de Chefe de Seção, 2 (dois) cargos em comissão de Secretário de Sessões (CC/ 04) e 1 (um) cargo em comissão de Coordenador (CC/04), dentro do quadro de pessoal da Secretaria Judiciária, Anexo VIII, Quadro XXXVII, com as atribuições definidas nesta Lei.
 
-**Art. 35.** O Anexo IX, da LCE n° 230, de 2017, passa a viger com a seguinte redação: gerencial com as demais;
+**Art. 18.** O Quadro XLIV passa a ser denominado CENTROS JUDICIÁRIOS DE RESOLUÇÃO DE CONFLITOS E CIDADANIA DE 1º GRAU (CEJUSCs – 1º), e ficam criadas mais 9 (nove) funções de confiança de Secretário do Centro Judiciário (FC/02).
 
-e) estabelecer ou aprovar métodos e procedimentos, horários e “Anexo IX percursos, baseando-se nos objetivos a serem alcançados e na Atribuições dos Cargos em Comissão e Funções Comissionadas disponibilidade de recursos materiais, financeiros e humanos, CARGO SÍMBOLO ATRIBUIÇÕES para definir prioridades, sistemas e rotinas relacionadas a esses
+**Art. 19.** Ficam criadas 6 (seis) funções de confiança de Agente de contratação (FC/02) e 1 (um) cargo em comissão de Coordenador (CC/04), na estrutura da Superintendência de Licitações e Contratos do Tribunal de Justiça - SLC.
 
-a) participar da formulação de políticas e estratégias que visam serviços; ao aperfeiçoamento do Poder Judiciário, colaborando com seus f) organizar as atividades programadas, distribuindo-as pelos conhecimentos para a implantação destas; setores da unidade que supervisiona, através do estabelecimento SUPERINTEDENTES CC/02
+**Art. 20.** Ficam extintas 2 (duas)funções de confiança de Presidente de Comissão de Licitação (FC/02) e de 2 (duas)funções de confiança de Pregoeiro (FC/03) na Superintendência de Licitações e Contratos, 1 (uma) função de confiança de Presidente de Comissão de Licitação (FC/02) e 1 (uma) função de confiança de Pregoeiro (FC/ 03) na Secretaria da Corregedoria (SECCOR), a partir de 1º de abril de 2023, término do período de 2 (dois) anos que seguem à publicação da Lei 14.333, de 01 de abril de 2021.
 
-b) avaliar o desempenho das atividades da unidade, com vistas à de normas e processos a serem seguidos, para assegurar o fluxo diminuição dos custos operacionais e ao aumento da normal dessas atividades, os resultados previstos e padrões produtividade; regulamentares uniformes na área sob sua responsabilidade;
+**Art. 21.** Ficam criados 4 (quatro) cargos em comissão de Assistentes de Magistrado (CC/04), 1 (um) cargo em comissão de Secretário de Sessões (CC/04), 1 (um) cargo em comissão de Assistente Administrativo (CC/04) e 1 (um) cargo em comissão de Assessor
 
-c) planejar e organizar as atividades da unidade como um todo, g) representar o TJPI nas negociações com outros poderes em conjunto com os seus colaboradores, estabelecendo metas públicos e/ou instituições, formulando propostas de acordos, com vistas à consecução dos objetivos; contratos e outras formas de cooperação, dentro dos poderes que
+Administrativo (CC/03), dentro do quadro de pessoal das Turmas Recursais (TURREC), com as atribuições definidas nesta Lei.
 
-d) promover e facilitar a sinergia entre as unidades lhe foram conferidos, para possibilitar soluções que atendam às administrativas do TJPI, por meio do gerenciamento das necessidades e objetivos deste Poder, no que se relaciona com SECRETÁRIOS CC/01 informações; os serviços prestados, para verificar possíveis falhas e
+**Art. 22.** Fica criado 1 (um) cargo em comissão de Assessor Administrativo (CC/03), dentro do quadro de pessoal da Supervisão Geral dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública do estado do Piauí (SUJECC), com as atribuições definidas nesta Lei.
 
-e) controlar e orientar as ações das unidades administrativas sob determinar ou propor modificações necessárias; sua direção, determinando objetivos em consonância com a h) informar à administração superior sobre as atividades política e as diretrizes do Poder Judiciário, para possibilitar o executadas e os resultados alcançados, elaborando relatórios desempenho correto das funções pertinentes à unidade que ou memoriais, ou através de reuniões e outros meios, para dirige; possibilitar a avaliação das diretrizes adotadas e sua conjugação
+**Art. 23.** Ficam criados 2 (dois) cargos em comissão de Assistente Administrativo (CC/04), 2 (dois) cargos em comissão de Auxiliar Administrativo (CC/05), 2 (dois) cargos em comissão de Assessor Administrativo (CC/03), 1 (um) cargo em comissão de Assessor de Comunicação Social (CC/03) e 1(um) cargo de Oficial de Gabinete (CC/06), no quadro de pessoal da Escola Judiciária (EJUD), com as atribuições definidas nesta Lei.
 
-f) validar as normas de serviço e os procedimentos de ação, com a política geral do TJPI; examinando e determinando as rotinas de trabalho e as formas i) distribuir o serviço, fornecendo informações e implantando de execução, para obter melhor produtividade dos recursos rotinas de trabalho, para assegurar e orientar a sua execução; disponíveis; j) informar seu superior imediato sobre o processamento dos
+**Art. 24.** O artigo 66 da Lei Complementar nº 230, de 2017, do estado do Piauí, passará a viger com a seguinte redação:
 
-g) fazer cumprir decisões tomadas em assuntos de sua trabalhos e resultados, através de relatórios, reuniões ou outros
+“Art. 66 ...............................................................................................................................
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 11 meios, para possibilitar avaliação geral; julgamento;
+**Parágrafo único.** Os membros das Turmas Recursais terão a sua disposição 16 (dezesseis) Assistentes de Magistrado, nomeados na forma do art. 38, desta Lei, e distribuídos na forma prevista em resolução do Tribunal de Justiça.” (NR)
 
-k) cumprir e fazer cumprir os despachos exarados e execução d) supervisionar as atividades do Gabinete pertinentes ao das ordens judiciais emanadas dos senhores Desembargadores, controle de processos, visando manter o órgão julgador zelando pelo cumprimento dos prazos legais e judiciais; informado sobre as fases dos feitos conclusos;
+**Art. 25.** Ficam criados 1 (um) cargo em comissão de Assessor de Comunicação Social (CC/03) e 1(um) cargo em comissão de Assistente de Imprensa e Divulgação (CC/4) na Assessoria de Comunicação Social (ASCOM), com as atribuições definidas nesta Lei.
 
-l) acompanhar a elaboração e a emissão de certidões pertinentes e) supervisionar e conferir a digitação dos votos elaborados; solicitadas; f) elaborar minuta de despachos nos autos para dar andamento
+**Art. 26.** Fica criado 1 (um) cargo em comissão de Coordenador de Gestão de Saúde e Qualidade de Vida no Trabalho (CC/04) na Superintendência de Saúde e Qualidade de Vida (SUGESQ), com as atribuições definidas nesta Lei.
 
-m) orientar e controlar a elaboração da pauta de julgamento dos aos processos, com vistas ao controle eficiente e eficaz das processos em sua área de atuação; informações registradas;
+**Art. 27.** Fica criado 1 (um) cargo em comissão de Chefe de Seção (CC/06) na Secretaria de Gestão Estratégica (SEGES), com as atribuições definidas nesta Lei.
 
-n) realizar outras atividades pertinentes à sua área de atuação. g) realizar outras atividades pertinentes à sua área de atuação.
+**Art. 28.** Ficam criadas 22 (vinte e duas) funções de confiança de Assessor Especial (FC/01-A), 8 (oito) cargo em comissão de Assessor de Magistrado (CC/03) e 2 (dois) cargos em comissão de Oficial de Gabinete de Magistrado (CC/06) nos Gabinetes dos Desembargadores (GABDES), com as atribuições definidas nesta Lei.
 
-a) planejar, coordenar, avaliar e controlar a execução das a) assessorar o gestor nas ações que visam à regularidade atividades da área da qual foi designado; procedimental dos feitos pertinentes ao setor;
+**Art. 29.** Ficam criadas 2 (duas) funções de confiança de Gerente de Núcleo (FC/02) na Superintendência de Gestão de Contratos (SGC), com as atribuições definidas nesta Lei.
 
-b) assinar documentos afetos à área, observado o limite da sua b) realizar a pesquisa e a seleção de textos jurídicos e atribuição; comunicações de interesse, consultando livros, diários oficiais e
+**Art. 30.** Ficam criados 1 (um) cargo em comissão de Consultor Jurídico (CC/02), 2(dois) cargos em comissão de Auxiliar Administrativo (CC/05) e 1(um) cargo em comissão de Chefe de Seção (CC/06), na estrutura da Vice-presidência do Tribunal de Justiça (VICEPRE), com as atribuições definidas nesta Lei.
 
-c) promover estudos e medidas que conduzam à constante outras fontes, para inteirar-se do processo e apurar informações melhoria das técnicas e métodos de execução dos trabalhos; pertinentes ao caso que está sendo considerado, para melhor GESTOR ESPECIAL d) zelar pela guarda, uso e conservação dos materiais e bens subsidiar o gestor nas suas decisões; patrimoniais da área designado, comunicando ao setor c) redigir ou elaborar documentos jurídicos, pronunciamentos, DE ÁREAS CC/02 ESTRATÉGICAS competente qualquer irregularidade; minutas e informações que comporão o processo, de natureza
+**Art. 31.** Ficam criados 2(dois) cargos em comissão de Assistente de Segurança (CC/04) na Superintendência de Segurança (SUSEG), com as atribuições definidas nesta Lei.
 
-e) controlar os prazos de vigência dos contratos relativos à administrativa, fiscal, cível, comercial, trabalhista, penal ou unidade, providenciando, tempestivamente, as renovações e ASSESSOR outras, aplicando legislação, forma e terminologia adequadas ao aditivos; CC/03 JUDICIÁRIO assunto em questão, garantindo autenticidade dos mesmos;
+**Art. 32.** O quadro I do Anexo VII da LCE n° 230, de 2017, passará a vigorar com a seguinte redação: DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 5 “ANEXO VII MILITAR II –SARGENTO Disposições sobre cargos em comissão e funções de confiança MILITAR III – CABO FC/PM-03 MILITAR III – SOLDADO Quadro I ” (NR) Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário Art. 33. O quadro II do Anexo VII da LCE n° 230, de 2017, passará a vigorar com o acréscimo da FC/01- A e com a seguinte redação:
 
-d) elaborar o relatório semestral das atividades da área d) desenvolver análises e auxiliar o gestor na supervisão e designado; conferência das ações exaradas, velando pelo cumprimento dos
+**Art. 32.** O quadro I do Anexo VII da LCE n° 230, de 2017, passará a vigorar com a seguinte redação: “Quadro II
 
-e) desempenhar outras atribuições decorrentes do exercício do prazos estabelecidos em leis e regulamentos; cargo ou que lhe sejam propostas pela autoridade superior. e) analisar processos enviados à unidade, averiguando o
+“ANEXO VII Disposições sobre cargos em comissão e funções de confiança Quadro I Quadro Geral de cargos em comissão e funções de confiança do Poder Judiciário
 
-a) proceder estudos específicos, coletando e analisando dados e conteúdo, partes interessadas, propósitos e demais examinando atividades especializadas em sua área de atuação, condicionantes para proceder os devidos encaminhamentos; para colaborar nos trabalhos técnicos relativos e projetos básicos f) zelar pelo cumprimento dos regulamentos e ordens de serviço, de ação, quando necessário, atualizando-se em questões aplicando as medidas e providências cabíveis, para assegurar a relativas à aplicação de leis e regulamentos; consecução dos objetivos propostos;
+Símbolo CARGOS EM COMISSÃO CC/01 SECRETÁRIOS CONSULTOR JURÍDICO CC/02 SUPERINTENDENTE GESTOR ESPECIAL DE ÁREAS ESTRATÉGICAS ASSESSOR ADMINISTRATIVO ASSESSOR DE COMUNICAÇÃO SOCIAL CC/03 ASSESSOR DE MAGISTRADO ASSESSOR JUDICIÁRIO ASSISTENTE ADMINISTRATIVO ASSISTENTE DE APOIO JUDICIÁRIO ASSISTENTE DE CERIMONIAL ASSISTENTE DE IMPRENSA E DIVULGAÇÃO CC/04 ASSISTENTE DE MAGISTRADO ASSISTENTE DE SEGURANÇA COORDENADOR DIRETOR DE SECRETARIA SECRETÁRIO DE SESSÃO AJUDANTE DE ORDEM CC/05 AUXILIAR ADMINISTRATIVO SECRETÁRIO EXECUTIVO CHEFE DE SEÇÃO OFICIAL DA AUDIÊNCIA DE CUSTÓDIA OFICIAL DA CORREGEDORIA DE PRESÍDIOS CC/06 OFICIAL DE GABINETE OFICIAL DE GABINETE DE MAGISTRADO OFICIAL DE SECRETARIA
 
-b) participar da elaboração da Política Administrativa do TJPI, g) realizar outras atividades pertinentes à sua área de atuação. colaborando com informações, sugestões e experiências, a fim a) proceder à elaboração do planejamento, coordenação e de contribuir para a definição de objetivos e para a articulação supervisão das atividades de auditoria, de fiscalização e de da área administrativa com as demais; inspeções administrativas no Tribunal e orientar a equipe de
+Símbolo FUNÇÃO DE CONFIANÇA DISTRIBUIDOR JUDICIÁRIO DE 1º GRAU -TERESINA FC/01 DISTRIBUIDOR JUDICIÁRIO DE 2º GRAU GESTOR DE NÚCLEO FC/01-A ASSESSOR ESPECIAL AGENTE DE CONTRATAÇÃO GERENTE DE NÚCLEO PRESIDENTE DE COMISSÃO DE LICITAÇÃO PRESIDENTE DE COMISSÃO DE PROCESSO FC/02 ADMINISTRATIVO SECRETÁRIO DE VARA SECRETÁRIO DA CENTRAL DE INQUÉRITOS SECRETÁRIO DO NUPEMEC SECRETÁRIO DO CENTRO JUDICIÁRIO (CEJUSC) ASSISTENTE DE AVALIAÇÃO DE GOVERNANÇA, CONTROLES INTERNOS E GERENCIAMENTO DE RISCO OFICIAL DE TECNOLOGIA DA INFORMAÇÃO FC/03 MEMBROS DA CPPAD OFICIAL DA CEJAI PREGOEIRO SECRETÁRIO ASSISTENTE DE DIRETORIA DE FÓRUM MILITAR I –CORONEL MILITAR I –TENENTE CORONEL FC/PM-01 MILITAR I –MAJOR MILITAR I –CAPITÃO MILITAR I –TENENTE FC/PM-02 MILITAR II –SUBTENENTE
 
-c) elaborar relatórios periódicos, fazendo as exposições, para auditoria quanto à vinculação ao objetivo e à aderência aos informar sobre o andamento dos trabalhos; procedimentos e determinar como, quando e a quem os ASSESSOR d) acompanhar o desenvolvimento dos programas resultados dos trabalhos de auditoria deverão ser comunicados CC/03 ADMINISTRATIVO administrativos, orientando os gestores na solução de dúvidas e na forma de relatório; problemas, sugerindo estudos para possibilitar melhor b) acompanhar o desenvolvimento dos trabalhos de auditoria e desempenho dos trabalhos e avaliação dos efeitos; consultoria, bem como o monitoramento e o acompanhamento
+Retribuição pelo exercício de cargo de direção, chefia e assessoramento FUNÇÃO DE CONFIANÇA\* FC/01 - 6.158,81 6.158,81 FC/01-A - 4.600,00 4.600,00 FC/02 - 3.027,94 3.027,94 FC/03 - 1.205,81 1.205,81 FC-PM/01 - 1.527,05 1.527,05 FC-PM/02 - 1.292,12 1.292,12 FC-PM/03 - 1.057,20 1.057,20 \* Os valores estão atualizados até setembro de 2022.” (NR)
 
-e) elaborar documentos diversos, consultando fontes de das providências; informação disponíveis, para possibilitar a apresentação dos c) efetuar o controle de qualidade dos trabalhos de auditoria, dados solicitados; durante sua execução e após a conclusão do relatório;
+**Art. 34.** Com as alterações promovidas pelos arts. 8º a 33 da presente Lei, os quadros do Anexo VIII da LCE n° 230, de 2017, passam a viger com a seguinte redação:
 
-f) coletar informações e preparar projetos com propostas de d) considerar a aceitação dos trabalhos de consultoria e criação de novos serviços ou modificações dos já existentes; comunicar os resultados;
+“ANEXO VIII Cargos em Comissão e Funções de Confiança por Unidade Quadro I GABINETE DA PRESIDÊNCIA (GABPRE) Cargo/Função Símbolo Quantidade Consultor Jurídico CC/02 1 Gestor Especial de Áreas Estratégicas CC/02 5 Assessor Especial FC/01-A 6 Assessor Administrativo CC/03 1 Auxiliar Administrativo CC/05 1 TOTAL 14
 
-g) redigir correspondências e documentos de rotina, observando e) indicar o substituto para as hipóteses de afastamento legal do os padrões estabelecidos de forma e estilo, para assegurar o titular da unidade de auditoria interna; funcionamento do sistema de comunicação interna e externa; f) supervisionar os trabalhos de auditoria e consultoria interna,
+Quadro I-A GABINETE DE JUIZ AUXILIAR DA PRESIDÊNCIA (GABJAPRE) Cargo/Função Símbolo Quantidade Assessor Judiciário CC/03 2 Assistente Administrativo CC/04 2 TOTAL 4
 
-h) realizar outras atividades pertinentes à sua área de atuação. TITULAR DA UNIDADE DE designando auditor interno responsável pela auditoria ou
+Quadro II SUPERINTENDÊNCIA DE SEGURANÇA (SUSEG) Cargo/Função Símbolo Quantidade Superintendente de Segurança CC/02 1 Assistente de Segurança CC/04 28 Auxiliar Administrativo CC/05 1 Militar I (Coronel, Ten. Coronel, Major, Capitão, Tenentes) FC-PM/01 9 Militar II (Subtenente e Sargentos) FC-PM/02 35 Militar III (Cabo e Soldado) FC-PM/03 109 Ajudante de Ordem CC/05 2 TOTAL 185
 
-a) realizar a alimentação diária do portal de notícias (homepage) CC/03 indicando o servidor responsável pela execução dos trabalhos, do Poder Judiciário; AUDITORIA INTERNA assegurando que os padrões de auditoria sejam seguidos;
+Quadro III ASSESSORIA DE COMUNICAÇÃO SOCIAL (ASCOM) Cargo/Função Símbolo Quantidade Assessor de Comunicação Social CC/03 2 Assistente de Imprensa e Divulgação CC/04 2 Assistente de Cerimonial CC/04 1 Assistente Administrativo CC/04 1 TOTAL 6
 
-b) executar serviços de administração de informações g) requisitar providências junto à Presidência do Tribunal jornalísticas (coleta, avaliação, sistematização e divulgação), quando necessário para continuidade e execução dos trabalhos bem como o seu fluxo para os veículos de comunicação; de auditoria; ASSESSOR DE c) organizar e manter atualizada uma relação dos veículos de h) consultar o Presidente do Tribunal sobre a necessidade de COMUNICAÇÃO CC/03 comunicação, acompanhados dos respectivos endereços, tratar o processo como sigiloso quando os trabalhos de auditoria SOCIAL telefones, fax, e-mails, nomes de diretores e editores, etc resultarem em informações sensíveis ou de natureza
+Quadro IV GRUPO DE MONITORAMENTO E FISCALIZAÇÃO DO SISTEMA CARCERÁRIO (GMF) Cargo/Função Símbolo Quantidade Coordenador do GMF CC/04 1 Secretário Executivo CC/05 1 TOTAL 2
 
-d) elaborar produtos jornalísticos diversos, tais como confidencial, sobretudo se a publicação dessas informações fotografias, vídeos, programas de rádio ou de televisão, para fins puder comprometer investigações ou procedimentos legais em de divulgação das ações do Poder Judiciário; curso ou que possam ser realizados.
+Quadro V COORDENADORIA ESTADUAL JUDICIÁRIA DA INFÂNCIA E DA JUVENTUDE (CEJIJ) Cargo/Função Símbolo Quantidade Secretário Executivo CC/05 1 TOTAL 1
 
-e) participar da definição das estratégias de comunicação; i) expedir recomendações ao titular da unidade auditada para
+Quadro VI COORDENADORIA ESTADUAL DA MULHER EM SITUAÇÃO DE VIOLÊNCIA DOMÉSTICA E FAMILIAR (CEM) Cargo/Função Símbolo Quantidade Secretário Executivo CC/05 1 TOTAL 1
 
-f) realizar outras atividades pertinentes à sua área de atuação. regularizar eventuais pendências, fundamentadas na análise das
+Quadro VII COMISSÃO PERMANENTE DE PROCESSO ADMINISTRATIVO DISCIPLINAR E CONTRATUAL (CPPAD - 2º grau) Cargo/Função Símbolo Quantidade Presidente de Comissão de Processo Administrativo FC/02 2 Membros da CPPAD -SERVIDORES E CONTRATOS FC/03 4 TOTAL 6
 
-a) pesquisar textos jurídicos em doutrinas e jurisprudências; manifestações preliminares, quando cabíveis.
+Quadro VIII NÚCLEO DE MEMÓRIA JUDICIAL (NMJ) Cargo/Função Símbolo Quantidade Coordenador CC/04 1 TOTAL 1
 
-b) analisar os fundamentos dos recursos ou das ações j) proceder à identificação, avaliação e deliberação com os ASSESSOR DE originárias, analisando seus conteúdos, com base em textos gestores dos órgãos de controle interno, sobre oportunidades de CC/03 MAGISTRADO legais, de modo a oferecer subsídios para a elaboração do voto aprimoramento dos processos de gestão de riscos, de controles pelo Desembargador; internos administrativos e de governança, e verificar se as ações
+Quadro IX NÚCLEO SOCIOAMBIENTAL (NUSA) Cargo/Função Símbolo Quantidade Coordenador do Núcleo Socioambiental CC/04 1 Auxiliar Administrativo CC/05 1 TOTAL 2
 
-c) emitir relatórios dos processos para submetê-los a de aprimoramentos dos referidos processos são implementadas
+Quadro X NÚCLEO PERMANENTE DE MÉTODOS CONSENSUAIS DE SOLUÇÃO DE CONFLITOS (NUPEMEC) Cargo/Função Símbolo Quantidade Coordenador de Políticas Judiciárias de Cidadania CC/04 1 Coordenador de Modalidades Autocompositivas CC/04 1 Assessor de Magistrado CC/03 1 Oficial de Gabinete de Magistrado CC/06 1 Secretário do NUPEMEC FC/02 1 TOTAL 5
 
-12 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+Quadro XI SUPERVISÃO DOS JUIZADOS ESPECIAIS (SUJECCs) Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 2 TOTAL 2
 
-em prazo compatível com a relevância e urgência da matéria; f) auxiliar na elaboração de materiais para as campanhas de
+Quadro XII NAUJ - NÚCLEO DE APOIO AS UNIDADES JUDICIÁRIAS DE 1º E 2º GRAUS (NAUJ) Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 6
 
-k) proceder à elaboração e envio à apreciação e aprovação do divulgação; Presidente proposta de Plano Anual de Auditoria (PAA) e do g) realizar outras atividades pertinentes à sua área de atuação. Plano de Auditoria de Longo Prazo (PALP); a) auxiliar na supervisão das atividades dos gabinetes,
+Assistente de Magistrado CC/04 20 Assistente de Apoio Judiciário CC/04 20 TOTAL 46
 
-l) elaborar relatório de atividades desempenhadas pela Unidade pertinentes ao controle de processos, visando a manter o para compor o relatório de gestão do TJPI; julgador informado sobre as fases dos feitos conclusos;
+Quadro XIII CONSELHO DE SEGURANÇA INSTITUCIONAL (CSI) Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 1 Coordenador CC/04 1 TOTAL 2
 
-m) realizar o acompanhamento e controle do cumprimento das b) realizar pesquisa de jurisprudências, doutrinas, diários determinações expedidas pelo TCE-PI, nos acórdãos das oficiais e outras fontes, e apurar informações pertinentes aos prestações de contas anuais, e pelo Conselho Nacional de casos em julgamento, para melhor subsidiar o magistrado nas Justiça; suas decisões;
+Quadro XIV OUVIDORIA JUDICIÁRIA (OUVIDORIA) (OUV) Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 1 Coordenador CC/04 1 TOTAL 2
 
-n) realizar outras atividades pertinentes à sua área de atuação c) analisar os fundamentos das ações e seus conteúdos, com que a legislação venha a lhe atribuir. base em textos legais, emitindo relatórios de modo a oferecer
+Quadro XV VICE-PRESIDÊNCIA DO TRIBUNAL DE JUSTIÇA (VICEPRE) Cargo/Função Símbolo Quantidade Consultor Jurídico CC/02 5 Assessor Judiciário CC/03 1 Assessor Administrativo CC/03 1 Auxiliar Administrativo CC/05 2 Chefe de Seção CC/06 1 Assessor de Magistrado CC/03 4 Oficial de Gabinete de Magistrado CC/06 1 TOTAL 15
 
-a) Assessora o gestor da unidade nas atividades de ASSISTENTE DE subsídios para a elaboração do despacho e decisão do CC/04 gerenciamento dos procedimentos referentes à emissão e MAGISTRADO magistrado; controle de documentos e relatórios da unidade para assegurar o d) elaborar minuta de despachos e decisões nos autos para dar funcionamento eficaz do sistema de comunicação formal; andamento aos processos com menor ou médio graus de
+Quadro XV-A GABINETE DE JUIZ AUXILIAR DA VICE-PRESIDÊNCIA (GABJAVICEPRE) Cargo/Função Símbolo Quantidade Assessor Judiciário CC/03 1 TOTAL 1
 
-b) Assessora o gestor nas rotinas desenvolvidas no setor, complexidade jurídica, com vistas ao controle eficiente e eficaz observando o desenvolvimento, efetuando ponderações e das informações registradas; ASSISTENTE atuando como facilitador na implantação de medidas de e) auxiliar o magistrado nas jornadas de enfrentamento de CC/04 ADMINISTRATIVO simplificação e melhoria; demandas reprimidas;
+Quadro XVI NÚCLEO DE GERENCIAMENTO DE PRECEDENTES (NUGEP) Cargo/Função Símbolo Quantidade Coordenador do NUGEP CC/04 1 TOTAL 1
 
-c) Desenvolve estudos prospectivos de interesse do setor, f) proceder à alimentação de sistemas judiciais e comunicando-se com as fontes de informações e efetuando as administrativos; anotações necessárias, para possibilitar a preparação de estudos g) realizar outras atividades pertinentes à sua área de atuação. e emissão de relatórios por parte da chefia; a) executar as ações de segurança pessoal elaboradas pela
+Quadro XVII SECRETARIA DE GESTÃO ESTRATÉGICA (SEGES) Cargo/Função Símbolo Quantidade Secretário Gestão Estratégica CC/01 1 Assessor Administrativo CC/03 1 Assessor Judiciário CC/03 1 Coordenador do Escritório de Projetos CC/04 1 Auxiliar Administrativo CC/05 2 Chefe de Seção de Governança CC/06 1 Chefe de Seção de Análise Estatística CC/06 1 Chefe de Seção CC/06 1 Oficial de Gabinete CC/06 1 TOTAL 10
 
-d) Assiste o superior imediato com a preparação de subsídios ASSISTENTE DE Assessoria Militar no tocante à preservação da integridade física CC/04 para o processo decisório que requerem estudos prévios. SEGURANÇA dos magistrados com que estiver trabalhando;
+Quadro XVIII SECRETARIA DA PRESIDÊNCIA (SECPRE) Cargo/Função Símbolo Quantidade Secretário da Presidência CC/01 1
 
-a) organizar autos, papeis e sistemas; b) realizar outras atividades pertinentes à sua área de atuação.
+Assessor Administrativo CC/03 2 Auxiliar Administrativo CC/05 3 Assistente Administrativo CC/04 3 Consultor Jurídico CC/02 4 Assessor de Magistrado CC/03 4 Oficial de Gabinete de Magistrado CC/06 1 TOTAL 18
 
-b) proceder a digitalização e alimentação de sistemas a) coordenar no seu âmbito de atuação a implementação dos judiciais e administrativos; programas e projetos específicos de ação, para atingir os ASSISTENTE DE c) promover a logística de mutirões, esforços concentrados e objetivos da maneira como foram propostos, no tempo previsto CC/04 APOIO JUDICIÁRIO semanas de conciliação; e com o uso legítimo dos meios disponíveis;
+Quadro XIX SECRETARIA DE ASSUNTOS JURÍDICOS (SAJ) Cargo/Função Símbolo Quantidade Secretário de Assuntos Jurídicos CC/01 1 Assessor Administrativo CC/03 2 Assessor Judiciário CC/03 1 Auxiliar Administrativo CC/05 2 Coordenador Administrativo CC/04 1 Coordenador Judiciário CC/04 1 Oficial de Gabinete CC/06 1 TOTAL 9
 
-d) auxiliar nas jornadas de enfrentamento de demandas b) controlar o cumprimento das funções dos diferentes reprimidas; serviços da instituição, acompanhando o desenvolvimento das
+Quadro XX SUPERINTENDENCIA DE CONTROLE INTERNO (SCI) Cargo/Função Símbolo Quantidade Superintendente de Controle Interno CC/02 1 Assessor Administrativo CC/03 1 Coordenador de Acompanhamento da Gestão CC/04 1 Coordenador de Auditoria CC/04 2 TOTAL 5
 
-e) realizar outras atividades pertinentes à sua área de atuação. atividades, para assegurar a realização dos programas em
+Quadro XXI SECRETARIA GERAL (SECGER) Cargo/Função Símbolo Quantidade Secretário Geral CC/01 1 Assessor Judiciário CC/03 3 Assessor Administrativo CC/03 4 Auxiliar Administrativo CC/05 2 Oficial de Gabinete CC/06 1 TOTAL 11
 
-a) organizar e coordenar as solenidades e as visitas protocolares, execução; observando as normas do cerimonial por parte do Tribunal de c) responder pela definição de soluções nas atividades que Justiça; envolvam sua área de atuação, analisando com seus
+Quadro XXII FERMOJUPI -FUNDO ESPECIAL DE REAPARELHAMENTO E MODERNIZAÇÃO DO PODER JUDICIÁRIO DO ESTADO DO PIAUÍ (FERMOJUPI) Cargo/Função Símbolo Quantidade Superintendente do FERMOJUPI CC/02 1 Assistente Administrativo CC/04 6 Assessor Judiciário CC/03 1 Assessor Administrativo CC/03 1 Auxiliar Administrativo CC/05 1 Coordenador de Fiscalizações CC/04 1 Coordenador de Controle de Receitas CC/04 1 Coordenador de Controle de Processos Fiscais CC/04 1 Chefe de Seção de Controle Processual CC/06 1 Chefe de Seção de Controle de Contas CC/06 1 Chefe de Seção de Administração do Selo CC/06 1 TOTAL 16
 
-b) organizar festividades internas do Tribunal de Justiça, colaboradores e demais unidades envolvidas, todos os aspectos visando o congraçamento dos servidores, bem como sua da operação, para garantir segurança e confiabilidade na tomada participação em eventos externos; de decisão;
+Quadro XXIII SUPERINTENDÊNCIA DE LICITAÇÕES E CONTRATOS (SLC) Cargo/Função Símbolo Quantidade Superintendente de Licitações e Contratos CC/02 1 Assessor Administrativo CC/03 1
 
-c) assessorar a Presidência em questões de cerimonial, bem d) acompanhar o desenvolvimento das atividades realizadas, COORDENADOR CC/04 como ao Presidente ou seu representante oficial, quando do seu participando diretamente na estruturação das mesmas, para comparecimento em solenidades, comemorações e recepções, e garantir a máxima fidelidade às políticas internas da Instituição; aos demais membros do Tribunal, quando solicitados; e) elaborar relatórios periódicos acerca dos resultados obtidos
+Assessor Judiciário CC/03 1 Coordenador CC/04 1 Auxiliar Administrativo CC/05 2 Chefe de Seção de Apoio CC/06 1 Agente de Contratação FC/02 6 Presidente de Comissão de Licitação (será extinto nos termos do prazo que trata o art. 193, inc. II da Lei FC/02 2 Nacional nº 14.333 de 01/04/2021) Pregoeiro (será extinto nos termos do prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/03 2 01/04/2021) TOTAL 17
 
-d) preparar e expedir convites para cerimoniais e festividades com os programas, projetos específicos de ação e atividades ASSISTENTE DE executadas para informar à administração superior. CC/04 promovidas pelo Tribunal de Justiça; CERIMONIAL f) acompanhar os lançamentos nos sistemas eletrônicos em uso
+Quadro XXIV SUPERINTENDÊNCIA DE GESTÃO DE CONTRATOS E CONVÊNIOS (SGC) Cargo/Função Símbolo Quantidade Superintendente de Gestão de Contratos e Convênios CC/02 1 Assessor Administrativo CC/03 2 Auxiliar Administrativo CC/05 2 Chefe de Seção de Fiscalização e Contratos e CC/06 1 Convênios Chefe de Seção de Acompanhamento e Controle de CC/06 1 Contratos e Convênios Gerente de Núcleo FC/02 2 TOTAL 9
 
-e) organizar e manter atualizado o cadastro de autoridades constituídas dos três poderes, no âmbito federal, estadual e para permitir o controle da documentação e consulta; municipal, bem como outras informações pertinentes; g) zelar pelo cumprimento dos regulamentos e ordens de
+Quadro XXV SUPERINTENDÊNCIA DE SAÚDE E QUALIDADE DE VIDA (SUGESQ) Cargo/Função Símbolo Quantidade Superintendente de Saúde e Qualidade de Vida CC/02 1 Coordenador CC/04 1 Auxiliar Administrativo CC/05 9 Chefe de Seção de Gestão de Saúde e Qualidade de CC/06 1 Vida no Trabalho Chefe de Seção Administrativa CC/06 1 TOTAL 13
 
-f) assessorar a Presidência na recepção a autoridades nacionais serviço, aplicando as medidas e providências cabíveis para ou estrangeiras em visita de caráter oficial ao Tribunal de assegurar a consecução dos objetivos propostos; Justiça; h) elaborar quadros, gráficos, planilhas e relatórios, das
+Quadro XXVI SUPERINTENDÊNCIA DE ENGENHARIA E ARQUITETURA (SENA) Cargo/Função Símbolo Quantidade Superintendente de Engenharia e Arquitetura CC/02 1 Chefe de Seção de Fiscalização de Obras e Projetos CC/06 1 Chefe de Seção de Manutenção Predial CC/06 1 TOTAL 3
 
-g) colaborar com os demais assessores de sua unidade na atividades executadas e controladas pela unidade, fazendo as elaboração e execução dos planos de trabalho e cronogramas de exposições pertinentes, para avaliação periódica das atividades; realização de atividades de forma a contribuir para o bom i) realizar outras atividades pertinentes à sua área de atuação. desempenho da unidade organizacional; a) analisar o funcionamento das diversas rotinas, observando o
+Quadro XXVII SECRETARIA DE ADMINISTRAÇÃO E GESTÃO DE PESSOAS (SEAD) Cargo/Função Símbolo Quantidade Secretário de Administração CC/01 1 Assessor Administrativo CC/03 3 Assessor Judiciário CC/03 2 Auxiliar Administrativo CC/05 2 Coordenador de Patrimônio, Materiais e CC/04 1 Documentação Coordenador de Serviços Gerais CC/04 1 Coordenador de Gestão de Pessoal CC/04 1 Coordenador de Pagamento de Pessoal CC/04 1 Coordenador de Transportes CC/04 1 Chefe de Seção de Arquivo Administrativo CC/06 1 Chefe de Seção de Logística CC/06 1 Chefe de Seção de Protocolo Geral CC/06 1
 
-h) realizar outras atividades pertinentes à sua área de atuação. desenvolvimento e efetuando estudos e ponderações a respeito,
+Chefe de Seção de Serviços Gráficos CC/06 1 Chefe de Seção de Patrimônio CC/06 1 Chefe de Seção de Registro e Cadastro Funcional CC/06 1 Chefe de Seção de Apoio aos Magistrados CC/06 1 Chefe de Seção de Compras CC/06 1 Chefe de Seção de Acompanhamento e Avaliação de CC/06 1 Desempenho Chefe de Seção de Análise e Cálculos CC/06 1 Oficial de Gabinete CC/06 1 TOTAL 24
 
-a) possibilitar a adequada divulgação externa e interna de atos, para propor medidas de simplificação e melhoria dos trabalhos; serviços e eventos da Justiça, bem como dos pronunciamentos b) distribuir o serviço, fornecendo informações e implantando de magistrados ou dirigentes do Poder Judiciário; as rotinas de trabalho para assegurar e orientar a sua execução;
+Quadro XXVIII SECRETARIA DE ORÇAMENTO E FINANÇAS (SOF) Cargo/Função Símbolo Quantidade Secretário de Orçamento e Finanças CC/01 1 Assessor Administrativo CC/03 3 Auxiliar Administrativo CC/05 2 Coordenador de Execução Orçamentária CC/04 1 Coordenador de Tesouraria CC/04 1 Coordenador de Contabilidade e Controle CC/04 1 Coordenador de Execução Financeira CC/04 1 Chefe de Seção de Execução Orçamentária TJ e CC/06 1 FERMOJUPI Chefe de Seção de Execução Orçamentária da EJUD CC/06 1 Oficial de Gabinete CC/06 1 TOTAL 13
 
-b) assessorar juízes e dirigentes do Poder Judiciário nos contatos c) informar papéis e processos, instruindo sobre o andamento DIRETOR DE ASSISTENTE DE com a imprensa; CC/04 dos mesmos para dar encaminhamento aos assuntos tratados; SECRETARIA IMPRENSA E CC/04 c) prestar informações e colaborar em entrevistas e reportagens d) fazer cumprir as normas e ordens de serviço, organizando, DIVULGAÇÃO sobre o Poder Judiciário e seus membros; distribuindo e orientando os trabalhos a serem executados, para
+Quadro XXIX GABINETE DO CORREGEDOR GERAL DA JUSTIÇA (GABCOR) Cargo/Função Símbolo Quantidade Assessor Judiciário CC/03 1 Consultor Jurídico CC/02 5 Gestor Especial de Áreas Estratégicas CC/02 1 Assessor de Magistrado CC/03 4 Oficial de Gabinete de Magistrado CC/06 1 Assistente de Avaliação de Governança, Controles FC/03 4 internos e Gerenciamento de risco TOTAL 16
 
-d) elaborar, revisar e controlar matérias jornalísticas para assegurar a produtividade da unidade a que está vinculado; publicação; e) relatar o andamento dos trabalhos, apresentando
+Quadro XXX COMISSÃO PERMANENTE DE PROCESSO DISCIPLINAR DE 1º GRAU (CPPAD - 1º GRAU) Cargo/Função Símbolo Quantidade Presidente de Comissão de Processo Administrativo FC/02 1 Membros da CPPAD FC/03 2 TOTAL 3
 
-e) planejar a inserção midiática de matérias de interesse do periodicamente relatórios e justificativas, para informar sobre a Tribunal de Justiça; execução das atividades que lhe competem;
+Quadro XXXI GABINETE DOS JUÍZES AUXILIARES DA CORREGEDORIA (GABJACOR) Cargo/Função Símbolo Quantidade Assistente Administrativo CC/04 2 Assessor Judiciário CC/03 2 Coordenador Disciplinar CC/04 1 Coordenador Judicial CC/04 1 Chefe de Seção de Metas e Indicadores CC/06 1 Chefe de Seção de Correição CC/06 1 TOTAL 8
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 13
+Quadro XXXII GABINETE DO VICE-CORREGEDOR (GABVICOR) Cargo/Função Símbolo Quantidade Consultor Jurídico CC/02 5
 
-f) lavrar os termos de abertura e encerramento dos livros f) Pode coletar informações e preparar projetos com propostas referentes as atividades cartorárias, empregando redação de criação de novos serviços ou modificações dos já existentes; específica para liberá-lo à escrituração das atividades g) Desempenha outras atividades relativas à sua área de processadas; atuação, típicas da unidade de lotação.
+Assessor Judiciário CC/03 2 Assessor de Magistrado CC/03 4 Assessor Administrativo CC/03 1 Assistente Administrativo CC/04 1 Auxiliar Administrativo CC/05 5 Coordenador Administrativo CC/04 2 Chefe da Seção de Autuação Processual CC/06 1 Chefe de Seção de Organização Processual CC/06 1 Oficial de Gabinete de Magistrado CC/06 1 TOTAL 23
 
-g) atender advogados e partes interessadas no processo, a) organizar os serviços de pessoal sob sua responsabilidade, prestando informações verbais do estado e andamento dos distribuindo tarefas, fixando horário e substituições para feitos, salvo em assunto tratado em segredo de justiça, para possibilitar o desenvolvimento harmônico dos trabalhos; cientificá-los da situação do mesmo; b) fiscalizar o processamento dos serviços, inspecionando-os,
+Quadro XXXIII SECRETARIA DA CORREGEDORIA (SECCOR) Cargo/Função Símbolo Quantidade Secretário da Corregedoria CC/01 1 Superintendente CC/02 1 Assessor Administrativo CC/03 3 Assistente Administrativo CC/04 1 Assistente de Imprensa e Divulgação CC/04 2 Auxiliar Administrativo CC/05 5 Coordenador Administrativo CC/04 1 Coordenador de Cadastro e Tramitação Processual CC/04 1 Coordenador de Tecnologia e Informação da CGJ CC/04 1 Chefe de Seção de Contratos da CGJ CC/06 1 Coordenador da Gestão de Contratos e Convênios CC/04 1 daCGJ Coordenador de Licitações e Contratos da CGJ CC/04 1 Coordenador de Planejamento e Modernização CC/04 1 Coordenador de Orçamento e Finanças da CGJ CC/04 1 Chefe de Seção de Compras da CGJ CC/06 1 Chefe de Seção de Transportes CC/06 1 Chefe de Seção de Expedientes CC/06 1 Chefe de Seção de Contabilidade e Controle da CGJ CC/06 1 Chefe de Seção de Estatísticas e de Indicadores junto CC/06 1 à Coordenação de Planejamento e Modernização Chefe de Seção de Arquivo CC/06 1 Chefe de Depósito Judicial CC/06 1 Chefe de Seção de Cadastro de Serviços Judiciais CC/06 1 Chefe de Seção de Cadastro de Serviços Cartorários CC/06 1 Oficial de Gabinete CC/06 1 Gestor de Núcleo FC/01 2 Oficial da CEJAI FC/03 1 Agente de Contratação FC/02 2 Presidente de Comissão de Licitação (será extinto nos termos do prazo que trata o art. 193, inc. II da Lei FC/02 1 Nacional nº 14.333 de 01/04/2021) Pregoeiro (será extinto nos termos do prazo que trata o art. 193, inc. II da Lei Nacional nº 14.333 de FC/03 1 01/04/2021) TOTAL 38
 
-h) controlar todas as fases dos processos judiciais, mantendo periodicamente, para evitar transtornos; atualizadas as informações pertinentes ao mesmo; c) gerenciar as atividades de manutenção e conservação das
+Quadro XXXIV ESCOLA JUDICIÁRIA DO ESTADO DO PIAUÍ (EJUD - PI) Cargo/Função Símbolo Quantidade Superintendente Administrativo da EJUD CC/02 1 Assessor Administrativo CC/03 2 Assessor de Comunicação Social CC/03 1 Assistente Administrativo CC/04 2 Coordenador Pedagógico CC/04 1 Auxiliar Administrativo CC/05 2 Chefe de Seção da Biblioteca CC/06 1
 
-i) monitorar os processos através de lançamentos e baixa dos instalações da unidade, visando manter as condições de mesmos aos advogados, partes, peritos, dando-lhe vistas dos funcionamento e segurança; autos em livro próprio; d) zelar pelo cumprimento do regulamento interno do edifício,
+Chefe de Seção de Ensino à Distância CC/06 1 Chefe de Seção de Formação e Aperfeiçoamento CC/06 1 Chefe de Seção de Registro e Controle Acadêmico CC/06 1 Oficial de Gabinete CC/06 1 TOTAL 14
 
-j) controlar despachos e sentenças, conferindo e remetendo para evitando o uso indevido das instalações e levando à publicação no Diário da Justiça, a fim de intimação das partes, administração os problemas surgidos, para possibilitar a através de seus advogados. manutenção da ordem e promover o bem-estar de seus
+Quadro XXXV SECRETARIA DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (STIC) Cargo/Função Símbolo Quantidade Secretário de Tecnologia da Informação e CC/01 1 Comunicação Assessor Administrativo CC/03 2 Assistente Administrativo CC/04 5 Coordenador de Governança de TI CC/04 1 Coordenador de Software CC/04 1 Coordenador de Infraestrutura de TIC CC/04 1 Chefe de Seção de Segurança da Informação CC/06 1 Chefe de Seção de Suporte e Manutenção CC/06 1 Chefe de Seção de Planejamento Estratégico e Gestão CC/06 1 de Projetos Chefe de Seção de Aquisições e Contratações de CC/06 1 Soluções de TIC Chefe de Seção de Sistemas Judiciais CC/06 1 Chefe de Seção de Sistemas Administrativos CC/06 1 Chefe de Seção de Sistemas Extrajudiciais CC/06 1 Chefe de Seção de Banco de Dados CC/06 1 Chefe de Seção de Redes de Comunicação CC/06 1 Chefe de Seção de Apoio Tecnológico CC/06 1 Oficial de TI FC/03 5 Oficial de Gabinete CC/06 1 TOTAL 27
 
-k) realizar outras atividades pertinentes à sua área de atuação. ocupantes;
+Quadro XXXVI GABINETES DOS DESEMBARGADORES (GABDES) Cargo/Função Símbolo Quantidade Assessor de Magistrado CC/03 72 Assessor Especial FC/01-A 22 Oficial de Gabinete de Magistrado CC/06 18 TOTAL 112
 
-a) lavrar os termos e atas, fazendo constar o que na sessão SECRETÁRIO e) redigir correspondências e documentos de rotina, observando CC/05 houver ocorrido, lendo e expondo para aprovação dos presentes, EXECUTIVO os padrões estabelecidos de forma e estilo para assegurar o ao final coletando a assinatura do desembargador que presidiu o funcionamento do sistema de comunicação interna e externa; ato e dos demais presentes; f) fazer chamadas telefônicas, requisições de material, registro e
+Quadro XXXVII SECRETARIA JUDICIÁRIA (SEJU) Cargo/Função Símbolo Quantidade Secretário Judiciário CC/01 1 Consultor Jurídico CC/02 73 Assessor Judiciário CC/03 1 Auxiliar Administrativo CC/05 2 Coordenador Judiciário do Pleno CC/04 1 Coordenador Judiciário Cível CC/04 1 Coordenador Judiciário Criminal CC/04 1 Coordenador CC/04 1 Secretário de Sessão do Pleno CC/04 1 Secretário de Sessão de Câmara Cível e de Direito CC/04 4 Público Secretário de Sessão de Câmara Criminal e de Direito CC/04 2 Público Secretário de Sessões CC/04 2 Chefe de Seção CC/06 1 Oficial de Gabinete CC/06 1 Distribuidor Judiciário de 2º Grau FC/01 1 TOTAL 93
 
-b) secretariar as sessões de julgamento conforme a respectiva expedição de documentos e outras tarefas correlatas, seguindo lotação; os processos de rotina, para cumprir e agilizar os serviços no
+Quadro XXXVIII COORDENADORIA DE PRECATÓRIOS (CPREC) Cargo/Função Símbolo Quantidade Auxiliar Administrativo CC/05 5 Coordenador de Precatórios CC/04 1 Chefe de Seção de Controle Processual CC/06 1 Chefe de Seção de Controle de Contas CC/06 1 TOTAL 8
 
-c) realizar a leitura integral dos autos ou de parte deles quando o setor em colaboração Desembargador Relator determinar que seja ela efetuada pelo com a chefia; SECRETÁRIO DE secretário; g) receber visitantes que procuram a administração da CC/04 d) consignar de modo sucinto, o que se passar nas sessões; unidade, prestando-lhes as informações necessárias para SESSÃO
+Quadro XXXIX JUSTIÇA ITINERANTE (VICE-CORREGEDORIA) (JI) Cargo/Função Símbolo Quantidade Superintendente da Justiça Itinerante CC/02 1 Diretor de Secretaria CC/04 2 Assessor Judiciário CC/03 1 TOTAL 4
 
-e) elaborar certidões e lançá-las no sistema; atender às solicitações dos mesmos;
+Quadro XL CENTRO JUDICIÁRIO DE RESOLUÇÃO DE CONFLITOS E CIDADANIA DE 2º GRAU (CEJUSC - 2º GRAU) Cargo/Função Símbolo Quantidade Secretário do Centro Judiciário FC/02 1 TOTAL 1
 
-f) elaborar moções de pesar e felicitações apresentadas em h) elaborar relatórios periódicos, fazendo exposições sessão; pertinentes, para informar seu superior imediato sobre o
+Quadro XLI TURMAS RECURSAIS (TURREC) Cargo/Função Símbolo Quantidade Assessor Administrativo CC/03 1 Assistente de Magistrado CC/04 16 Diretor de Secretaria das Turmas Recursais CC/04 1 Secretário de Sessão CC/04 1 Assistente Administrativo CC/04 1 Oficial de Secretaria CC/06 3 TOTAL 23
 
-g) proceder às degravações; andamento dos trabalhos;
+Quadro XLII DIRETORIA DO FÓRUM CENTRAL DE TERESINA (DIRFCET) Cargo/Função Símbolo Quantidade Secretário Assistente de Diretoria de Fórum FC/03 1 Chefe de Seção da Central de Mandados CC/06 1 Chefe de Seção de Contadoria Judicial CC/06 1 Chefe de Seção de Apoio Psicossocial CC/06 1 Chefe de Seção de Atendimento e Certidões CC/06 1 Distribuidor Judiciário de 1º Grau -Teresina FC/01 1 TOTAL 6
 
-h) auxiliar na direção e coordenação da respectiva i) realizar outras atividades pertinentes à sua área de atuação. Coordenadoria Judiciária em que for lotado; a) analisar o funcionamento das diversas rotinas, observando o
+Quadro XLIII CENTRAL DE INQUÉRITOS (CI) Cargo/Função Símbolo Quantidade Assistente de Magistrado CC/04 2 Oficial da Audiência de Custódia CC/06 1 Secretário da Central de Inquéritos FC/02 1 TOTAL 4
 
-i) proceder com a convocação de Desembargadores para compor desenvolvimento e efetuando estudos e ponderações a respeito, o quórum de julgamento nas faltas, ausências e impedimentos; para propor medidas de simplificação e melhoria dos trabalhos;
+Quadro XLIV CENTROS JUDICIÁRIOS DE RESOLUÇÃO DE CONFLITOS E CIDADANIA DE 1º GRAU (CEJUSCs – 1º) Cargo/Função Símbolo Quantidade Secretário do Centro Judiciário FC/02 12 TOTAL 12
 
-j) realizar outras atividades pertinentes à sua área de atuação. b) distribuir o serviço, fornecendo informações e
+Quadro XLVI DIRETORIA DOS FÓRUNS DE CAMPO MAIOR / FLORIANO / PARNAÍBA / PICOS / PIRIPIRI (DIRFINT) Cargo/Função Símbolo Quantidade Chefe de Seção de Protocolo e Distribuição CC/06 5 Chefe de Seção da Central de Mandados CC/06 5 Secretário Assistente de Diretoria de Fórum FC/03 5 TOTAL 15
 
-a) executar os serviços de ajudância de ordem do Presidente do implantando as rotinas de trabalho para assegurar e orientar a Tribunal de Justiça; sua execução;
+Quadro XLVII VARAS DE 1ª INSTÂNCIA (VARAS -1ª INST.) Cargo/Função Símbolo Quantidade Assistente de Magistrado CC/04 269 Oficial de Gabinete de Magistrado CC/06 138 Oficial da Corregedoria de Presídios - VEP Teresina / Floriano / Parnaíba / Picos / Oeiras / São Raimundo CC/06 9 Nonato / Bom Jesus / Esperantina / Campo Maior Secretário de Vara FC/02 120 TOTAL 536
 
-b) elaborar os planos e roteiros de segurança dos magistrados e c) informar papéis e processos, instruindo sobre o andamento autoridades, nos deslocamentos; dos mesmos para dar encaminhamento aos assuntos tratados;
+Quadro XLVIII JUIZADOS ESPECIAIS (JECCS) Cargo/Função Símbolo Quantidade Assistente de Magistrado CC/04 19 Oficial de Gabinete de Magistrado CC/06 32 Diretor de Secretaria CC/04 68 TOTAL 119
 
-c) supervisionar o serviço de transporte do Presidente, Vice- d) cumprir as normas e ordens de serviço, organizando, Presidente e Corregedor-Geral da Justiça, do Tribunal de distribuindo e orientando os trabalhos a serem executados, para Justiça; assegurar a produtividade das unidades a que está vinculado; AJUDANTE DE CC/05 d) atender às ocorrências solicitadas pela autoridade e) relatar o andamento dos trabalhos, apresentando ORDEM competente; periodicamente relatórios e justificativas, para informar sobre a
+Quadro XLIX UNIDADE DE AUDITORIA INTERNA (UAI) Cargo/Função Símbolo Quantidade Titular da Unidade de Auditoria Interna CC/03 1 Coordenador de Auditoria CC/04 1 TOTAL 2 ” (NR)
 
-e) executar tarefas relacionadas à execução de medidas de CHEFE DE SEÇÃO CC/06 execução das atividades que lhe competem; prevenção contra atos de violência e outras infrações, à ordem e f) zelar pelo cumprimento dos regulamentos e ordens de serviço, à segurança; aplicando as medidas e providências cabíveis para assegurar a
+**Art. 35.** O Anexo IX, da LCE n° 230, de 2017, passa a viger com a seguinte redação:
 
-f) auxiliar o Presidente do Tribunal de Justiça nos assuntos consecução dos objetivos propostos; relacionados com a segurança pública; g) avaliar a produção tanto no aspecto qualitativo quanto no
+“Anexo IX Atribuições dos Cargos em Comissão e Funções Comissionadas CARGO SÍMBOLO ATRIBUIÇÕES
 
-g) realizar outras atividades pertinentes à sua área de atuação. quantitativo, considerando a eficiência de cada servidor e os
+a) participar da formulação de políticas e estratégias que visam ao aperfeiçoamento do Poder Judiciário, colaborando com seus conhecimentos para a implantação destas;
 
-a) Realiza estudos específicos, coletando e analisando dados e recursos materiais disponíveis e determinar novas medidas, caso examinando atividades especializadas nas diversas áreas, para necessário; colaborar nos trabalhos técnicos relativos e projetos básicos de h) zelar pelo material de serviço, solicitando as providências ação; necessárias para a sua conservação ou substituição;
+b) avaliar o desempenho das atividades da unidade, com vistas à diminuição dos custos operacionais e ao aumento da produtividade;
 
-b) Participa da elaboração da Política Administrativa do TJPI, i) treinar o pessoal por quem responde, orientando-os e fazendo colaborando com informações, sugestões e experiências a fim demonstrações das operações e tarefas a serem executadas, de contribuir para a definição de objetivos e para a articulação para obter o rendimento desejado na execução dos trabalhos; da área administrativa com as demais; j) realizar outras atividades pertinentes à sua área de atuação. AUXILIAR a) lavrar os termos e atas, fazendo constar o que na audiência de CC/05 c) Elabora relatórios periódicos das atividades para informar ADMINISTRATIVO sobre o andamento dos trabalhos; custódia houver ocorrido, lendo e expondo para aprovação dos
+c) planejar e organizar as atividades da unidade como um todo, em conjunto com os seus colaboradores, estabelecendo metas com vistas à consecução dos objetivos;
 
-d) Acompanha o desenvolvimento dos programas presentes, ao final coletando a assinatura do magistrado que administrativos, orientando os gestores, na solução de dúvidas OFICIAL DA presidiu o ato e dos demais presentes; e problemas, sugerindo estudos para possibilitar melhor AUDIÊNCIA DE CC/06 b) secretariar as audiências de custódia conforme o desempenho dos trabalhos e avaliação dos efeitos; CUSTÓDIA procedimento previsto;
+d) promover e facilitar a sinergia entre as unidades administrativas do TJPI, por meio do gerenciamento das SECRETÁRIOS CC/01 informações;
 
-e) Elabora documentos diversos, consultando fontes de c) consignar de modo sucinto, o que se passar nas audiências de informação disponíveis, para possibilitar a apresentação dos custódia; dados solicitados; d) elaborar certidões e lançá-las no sistema;
+e) controlar e orientar as ações das unidades administrativas sob sua direção, determinando objetivos em consonância com a política e as diretrizes do Poder Judiciário, para possibilitar o desempenho correto das funções pertinentes à unidade que dirige;
 
-14 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+f) validar as normas de serviço e os procedimentos de ação, examinando e determinando as rotinas de trabalho e as formas de execução, para obter melhor produtividade dos recursos disponíveis;
 
-e) auxiliar na direção e coordenação da respectiva unidade; tipos e competência, zelando pela correta atribuição, no sistema
+g) fazer cumprir decisões tomadas em assuntos de sua
 
-f) proceder às degravações; informatizado, da classe processual e assunto, conforme Tabela
+competência legal ou regimental, baixando instruções de serviço, expedindo ordens e controlando o cumprimento das mesmas, para possibilitar a plena realização dos objetivos previstos;
 
-g) realizar outras atividades pertinentes à sua área de atuação. Processual Unificada do Conselho Nacional de Justiça;
+h) propor às autoridades superiores soluções para assuntos de sua área de competência, elaborando pareceres, formulando consultas e apresentando soluções, a fim de contribuir para a resolução de questões dependentes de deliberação superior;
 
-a) assessorar o gestor nas ações que visam à regularidade c) efetuar o capeamento e proceder à numeração dos processos procedimental dos feitos pertinentes ao setor; de competência originária;
+i) examinar e encaminhar relatórios de exposição dos andamentos dos trabalhos e apresentação de sugestões, se for o caso, para informar à administração superior sobre os assuntos que dizem respeito às unidades sob sua responsabilidade;
 
-b) assessorar o gestor nas rotinas desenvolvidas no setor, d) analisar e promover as anotações dos impedimentos, observando o desenvolvimento, efetuando ponderações e prevenções e dependências; atuando como facilitador na implantação de medidas de e) certificar o recolhimento de guias de custas processuais; OFICIAL DA simplificação e melhoria; f) prestar informação nos autos, sempre que solicitado, CORREGEDORIA DE CC/06 c) desenvolver estudos prospectivos de interesse do setor, dirimindo dúvidas quanto à distribuição; PRESÍDIOS comunicando-se com as fontes de informações e efetuando as g) estabelecer padrões e propor a normatização dos serviços de anotações necessárias, para possibilitar a preparação de estudos distribuição; e emissão de relatórios por parte da chefia; h) manter o sistema de registro, protocolo, acompanhamento
+j) desempenhar funções delegadas por ordem superior, como articular-se com órgãos da administração pública ou com entidades sobre problemas de interesse comum;
 
-d) assistir o superior imediato com a preparação de subsídios e tramitação de processos sempre atualizados; para o processo decisório que requerem estudos prévios; i) efetuar averbações e cancelamentos de sua competência;
+k) realizar outras atividades pertinentes à sua área de atuação.
 
-e) realizar outras atividades pertinentes à sua área de atuação. j) realizar outras atividades pertinentes à sua área de atuação.
+a) despachar, diariamente, com os integrantes dos órgãos fracionários ou de gestão superior do Poder Judiciário;
 
-a) executar as atividades de apoio administrativo junto ao a) Coordenar as atividades do Núcleo de Apoio aos Gabinetes gabinete do Titular da Unidade Administrativa, dando suporte de Magistrados e das Secretarias das Unidades Judiciárias no 1º no desenvolvimento de tarefas inerentes a este, tais como Grau de Jurisdição; receber e devolver processos, exercendo controle de chegada e b) Assessorar o Corregedor-Geral da Justiça e o(a) Secretário(a) saída dos mesmos; da Corregedoria na tomada de decisões e elaboração de minutas
+b) elaborar minutas de atos judiciais e administrativos de ordem monocrática nos processos distribuídos para relatoria dos integrantes dos órgãos fracionários ou de gestão superior do Poder Judiciário, após receber a devida orientação deste; CONSULTOR c) elaborar minutas de atos judiciais e administrativos CC/02 JURÍDICO relacionados à competência dos órgãos fracionários e plenário, tais como: votos, revisões, acórdãos, portarias, resoluções, provimentos e instruções normativas;
 
-b) responsabilizar-se pelo recebimento da correspondência a respeito da atuação do Núcleo e atividades correlatas; dirigida ao Titular da Unidade Administrativa e, sob ordem do c) Propor o planejamento estratégico e o cronograma de OFICIAL DE mesmo, dar o encaminhamento necessário; atividades do Núcleo; CC/06 d) Intermediar a seleção e indicação dos colaboradores, GABINETE c) organizar os processos no gabinete, de forma a facilitar a atuação do Titular das Unidade Administrativa, podendo, atendendo aos critérios estabelecidos pelo Corregedor, inclusive, elaborar minuta de documentos, mediante prévia considerando notadamente ranking de produtividade, natureza orientação daqueles; das unidades a serem atendidas e experiência do servidor;
+d) exercer, durante as sessões colegiadas e plenária, atividades de apoio aos seus integrantes;
 
-d) responsabilizar-se, sob a orientação do Titular da Unidade e) Apresentar relatórios das atividades realizadas; Administrativa, pela prestação de informações estatísticas do f) Promover medidas de otimização de trabalho das equipes; gabinete; g) Promover a comunicação entre os colaboradores do Núcleo e
+e) executar outras atribuições pertinentes ao cargo, conforme determinação superior.
 
-e) realizar outras atividades pertinentes à sua área de atuação. o(a) secretário(a) de vara e/ou Magistrado(a) ou da Secretaria da
+a) participar da formulação de políticas e estratégias que visam ao aperfeiçoamento contínuo do Poder Judiciário, colaborando com seus conhecimentos para a implementação destas;
 
-a) executar as atividades de apoio administrativo e processual unidade judiciária que a equipe atuará; GESTOR DE NÚCLEO FC/01 junto ao gabinete do Magistrado, dando suporte no h) Monitorar a produtividade e o cumprimento das metas das desenvolvimento de tarefas inerentes a este, tais como receber e Unidades Judiciárias, de acordo com as estatísticas disponíveis devolver processos, exercendo controle de chegada e saída dos nos sistemas e os dados apresentados pelos setores de tecnologia mesmos; do Tribunal;
+b) avaliar o desempenho das atividades da unidade com vistas à diminuição dos custos operacionais e aumento da produtividade;
 
-b) responsabilizar-se pelo recebimento da correspondência i) Delimitar o objeto de cada atuação, realizar triagem de OFICIAL DE dirigida ao Magistrado e, sob ordem do mesmo, dar o processos, distribuição de tarefas, estabelecer metas, GABINETE DE CC/06 encaminhamento necessário; supervisionar e avaliar a equipe de trabalho; MAGISTRADO c) organizar os processos no gabinete, de forma a facilitar a j) Manter contato com as Unidades Judiciárias atendidas antes e atuação do juiz, podendo, inclusive, elaborar minuta de durante a atuação das equipes, solicitar e avaliar triagem de despachos e decisões, mediante prévia orientação do processos e envio de modelos, encaminhar questionários e Magistrado; dúvidas a respeito do entendimento do Magistrado;
+c) planejar e organizar as atividades da unidade como um todo, em conjunto com os seus colaboradores, estabelecendo metas com vistas à consecução de objetivos;
 
-d) responsabilizar-se, sob a orientação do magistrado, pela k) Identificar problemas, sugerir melhorias e fomentar boas prestação de informações estatísticas do gabinete; práticas nas Unidades Judiciárias atendidas;
+d) participar da formulação das normas a serem seguidas, colaborando com informes, sugestões e experiências para a definição de objetivos e metas, além da articulação de sua área gerencial com as demais;
 
-e) realizar outras atividades pertinentes à sua área de atuação. l) Garantir o normal fluxo de trabalho, com disciplina,
+e) estabelecer ou aprovar métodos e procedimentos, horários e percursos, baseando-se nos objetivos a serem alcançados e na disponibilidade de recursos materiais, financeiros e humanos, para definir prioridades, sistemas e rotinas relacionadas a esses serviços;
 
-a) executar as atividades de apoio administrativo e processual organização e estrito cumprimento dos horários de junto à secretaria da unidade judiciária, dando suporte no funcionamento; desenvolvimento de tarefas inerentes a este, tais como receber e m) Realizar outras atividades pertinentes à sua área de atuação. devolver processos, exercendo controle de chegada e saída dos a) elaborar minutas de pareceres e manifestações, bem como mesmos; minutas de projetos do interesse da gestão superior do Poder
+f) organizar as atividades programadas, distribuindo-as pelos setores da unidade que supervisiona, através do estabelecimento SUPERINTEDENTES CC/02 de normas e processos a serem seguidos, para assegurar o fluxo normal dessas atividades, os resultados previstos e padrões regulamentares uniformes na área sob sua responsabilidade;
 
-b) responsabilizar-se pelo recebimento da correspondência Judiciário, após a devida orientação; dirigida à unidade judiciária e, sob ordem do gestor imediato, b) auxiliar a chefia imediata na revisão das minutas de pareceres OFICIAL DE CC/06 dar o encaminhamento necessário; e manifestações elaborados por servidores e contribuir para o SECRETARIA adequado treinamento da equipe e de novos colaboradores;
+g) representar o TJPI nas negociações com outros poderes públicos e/ou instituições, formulando propostas de acordos, contratos e outras formas de cooperação, dentro dos poderes que lhe foram conferidos, para possibilitar soluções que atendam às necessidades e objetivos deste Poder, no que se relaciona com os serviços prestados, para verificar possíveis falhas e determinar ou propor modificações necessárias;
 
-c) organizar os processos na secretaria, de forma a facilitar a atuação dos servidores, podendo, inclusive, elaborar atos c) acompanhar o desenvolvimento dos trabalhos da assessoria e ordinatórios, mediante prévia orientação do secretário de vara consultoria da Presidência na diversas matérias, visando ou diretor de secretaria; contribuir para o alinhamento dos entendimentos e evitar ASSESSOR ESPECIAL FC/01-A
+h) informar à administração superior sobre as atividades executadas e os resultados alcançados, elaborando relatórios ou memoriais, ou através de reuniões e outros meios, para possibilitar a avaliação das diretrizes adotadas e sua conjugação com a política geral do TJPI;
 
-d) responsabilizar-se, sob a orientação do chefe imediato, pela decisões contraditórias; prestação de informações estatísticas da secretaria; d) realizar o acompanhamento de processos e transmitir os
+i) distribuir o serviço, fornecendo informações e implantando rotinas de trabalho, para assegurar e orientar a sua execução;
 
-e) realizar outras atividades pertinentes à sua área de atuação. entendimentos sedimentados em gestões anteriores nas
+j) informar seu superior imediato sobre o processamento dos trabalhos e resultados, através de relatórios, reuniões ou outros
 
-a) executar as atividades de protocolo e distribuição em sistema mudanças de gestão do Poder Judiciário, visando contribuir para eletrônico de processos e petições, para posterior envio às a continuidade administrativa e atribuir maior eficiência e DISTRIBUIDOR transparência ao processo de transição das gestões; unidades destinatárias, mediante protocolo, procedendo, ainda, à JUDICIÁRIO DE 1º E 2º FC/01 e) fornecer as informações necessárias nas diversas matérias aos remessa respectiva no sistema informatizado, observadas as GRAU - TERESINA órgãos da administração superior do Poder Judiciário quando competências legais e atos normativos do Poder Judiciário;
+meios, para possibilitar avaliação geral;
 
-b) classificar, revisar e distribuir as ações judiciais quanto aos requisitado, para manutenção e bom andamento das atividades;
+k) cumprir e fazer cumprir os despachos exarados e execução das ordens judiciais emanadas dos senhores Desembargadores, zelando pelo cumprimento dos prazos legais e judiciais;
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 15
+l) acompanhar a elaboração e a emissão de certidões pertinentes solicitadas;
 
-f) zelar pelo cumprimento das normas internas do Poder m) encaminhar o processo devidamente instruído à autoridade Judiciário estadual, sua adequada atualização e conformidade superior e propor a adjudicação e a homologação; com a legislação aplicável, bem como pela uniformização dos n) elaborar os contratos ou documento congênere nos precedentes; procedimentos de contração direta e nas licitações que não
+m) orientar e controlar a elaboração da pauta de julgamento dos processos em sua área de atuação;
 
-g) auxiliar na formulação de políticas e estratégias que visem forem processadas pelo sistema de registro de preços; conferir eficiência à atuação do órgão e ao aperfeiçoamento da o) realizar outras atividades pertinentes à sua área de atuação. atuação do Poder Judiciário, colaborando com seus a) assessorar os trabalhos da Superintendência de Gestão de conhecimentos para a implantação destas, bem como para a Contratos e Convênios, organizando dados e produzindo supervisão das atividades do setor e informar a autoridade documentos e informações de sua competência; superior das mudanças legislativas e jurídicas pertinentes que b) auxiliar o/a Superintendente na formulação de políticas e impactem no fluxo ou estrutura organizacional; estratégias que visam ao aperfeiçoamento contínuo do Poder
+n) realizar outras atividades pertinentes à sua área de atuação.
 
-h) realizar outras atividades pertinentes à sua área de atuação, Judiciário, colaborando com seus conhecimentos para a conforme determinação superior. implementação destas;
+a) planejar, coordenar, avaliar e controlar a execução das atividades da área da qual foi designado;
 
-i) analisar o funcionamento das diversas rotinas, observando o c) prestar apoio na avaliação o desempenho das atividades da desenvolvimento e efetuando estudos e ponderações a respeito, Superintendência, visando a diminuição dos custos para propor soluções inovadoras e melhoria dos trabalhos; operacionais e aumento da produtividade, de forma que se
+b) assinar documentos afetos à área, observado o limite da sua atribuição;
 
-j) conectar pessoas e conduzir o trabalho multidisciplinar, alcance uma gestão de impacto; intermediando as relações entre a área de negócios e a área d) participar da formulação de normativos, informes, sugestões técnica; e compartilhando experiências para a definição de objetivos e
+c) promover estudos e medidas que conduzam à constante melhoria das técnicas e métodos de execução dos trabalhos;
 
-k) atuar nas etapas de concepção, planejamento, metas; desenvolvimento, implementação e entrega de projetos de e) coordenar os trabalhos da equipe de apoio designada, inovação; analisando documentos e procedimentos atribuídos pelo(a)
+d) zelar pela guarda, uso e conservação dos materiais e bens GESTOR ESPECIAL patrimoniais da área designado, comunicando ao setor DE ÁREAS CC/02 competente qualquer irregularidade; ESTRATÉGICAS
 
-l) relatar o andamento dos trabalhos, apresentando Superintendente, apresentando soluções adequadas à GERENTE DE periodicamente relatórios e justificativas, para informar sobre a FC/02 preservação do interesse público; NÚCLEO execução das atividades que lhe competem; f) informar à Superintendência sobre as atividades realizadas e
+e) controlar os prazos de vigência dos contratos relativos à unidade, providenciando, tempestivamente, as renovações e aditivos;
 
-m) coordenar no seu âmbito de atuação a implementação dos os resultados alcançados, elaborando relatórios, memoriais, programas e projetos específicos de ação, para atingir os circulares, bem como reuniões e outros meios, para possibilitar a objetivos da maneira como foram propostos, no tempo previsto avaliação das diretrizes adotadas e sua conjugação com a e com o uso legítimo dos meios disponíveis; política geral do Poder Judiciário do Estado do Piauí;
+d) elaborar o relatório semestral das atividades da área designado;
 
-n) controlar o cumprimento das funções dos diferentes serviços g) viabilizar o cumprimento dos despachos exarados e a da instituição, acompanhando o desenvolvimento das atividades, execução das ordens administrativas e determinações judiciais para assegurar a realização dos programas em execução; atinentes à sua competência;
+e) desempenhar outras atribuições decorrentes do exercício do cargo ou que lhe sejam propostas pela autoridade superior.
 
-o) responder pela definição de soluções nas atividades que h) proceder estudos específicos, coletando e analisando dados e envolvam sua área de atuação, analisando com seus examinando atividades especializadas em sua área de atuação, colaboradores e demais unidades envolvidas, todos os aspectos para colaborar nos trabalhos técnicos relativos e projetos básicos da operação, para garantir segurança e confiabilidade na tomada de ação, quando necessário, atualizando-se em questões de decisão; relativas à aplicação de leis e regulamentos;
+a) proceder estudos específicos, coletando e analisando dados e examinando atividades especializadas em sua área de atuação, para colaborar nos trabalhos técnicos relativos e projetos básicos de ação, quando necessário, atualizando-se em questões relativas à aplicação de leis e regulamentos;
 
-p) elaborar quadros, gráficos, planilhas e relatórios, das i) elaborar documentos diversos, consultando fontes de atividades executadas e controladas pela unidade, fazendo as informação disponíveis, para possibilitar a apresentação dos exposições pertinentes, para avaliação periódica das atividades; dados solicitados;
+b) participar da elaboração da Política Administrativa do TJPI, colaborando com informações, sugestões e experiências, a fim de contribuir para a definição de objetivos e para a articulação da área administrativa com as demais;
 
-q) realizar outras atividades pertinentes à sua área de atuação. j) realizar outras atividades pertinentes à sua área de atuação.
+c) elaborar relatórios periódicos, fazendo as exposições, para informar sobre o andamento dos trabalhos; ASSESSOR d) acompanhar o desenvolvimento dos programas CC/03 ADMINISTRATIVO administrativos, orientando os gestores na solução de dúvidas e problemas, sugerindo estudos para possibilitar melhor desempenho dos trabalhos e avaliação dos efeitos;
 
-a) coordenar os trabalhos desempenhados pela equipe de apoio a) coordenar os trabalhos da equipe de apoio e a condução do nos procedimentos licitatórios e contratações diretas em que procedimento licitatório e credenciamento dos interessados; atuarem; b) receber declaração dos licitantes do pleno atendimento aos
+e) elaborar documentos diversos, consultando fontes de informação disponíveis, para possibilitar a apresentação dos dados solicitados;
 
-b) elaborar os documentos necessários à perfeita instrução dos requisitos de habilitação, bem como os envelopes contendo as procedimentos licitatórios e contratações diretas, em especial a propostas e os documentos de habilitação; justificativa técnica-administrativa e as minutas de edital e de c) analisar e desclassificar as propostas que não atendem às contrato; especificações do objeto ou as condições e prazos de execução
+f) coletar informações e preparar projetos com propostas de criação de novos serviços ou modificações dos já existentes;
 
-c) providenciar as publicações necessárias referente aos ou fornecimento fixado no edital; procedimentos licitatórios e às contratações diretas; d) ordenar as propostas não desclassificadas e a seleção dos
+g) redigir correspondências e documentos de rotina, observando os padrões estabelecidos de forma e estilo, para assegurar o funcionamento do sistema de comunicação interna e externa;
 
-d) realizar os cadastros necessários relativos aos procedimentos PRESIDENTE DE licitantes que participarão da fase de lances; licitatórios e às contratações diretas. e) verificar a decisão motivada a respeito da aceitabilidade do COMISSÃO DE FC/02
+h) realizar outras atividades pertinentes à sua área de atuação.
 
-e) receber, examinar e decidir as impugnações e consultas ao menor preço e analisar os documentos de habilitação do autor da LICITAÇÃO edital, encaminhando para o setor demandante, ou setor técnico oferta de menor preço; AGENTE DE f) adjudicar o objeto ao licitante vencedor, se não tiver havido FC/02 especializado na matéria quando se tratar de questões CONTRATAÇÃO manifestação de recorrer por parte de algum licitante e elabora a eminentemente técnicas;
+a) realizar a alimentação diária do portal de notícias (homepage) do Poder Judiciário;
 
-f) conduzir a sessão pública dos procedimentos licitatórios; ata da sessão pública;
+b) executar serviços de administração de informações jornalísticas (coleta, avaliação, sistematização e divulgação), bem como o seu fluxo para os veículos de comunicação; ASSESSOR DE c) organizar e manter atualizada uma relação dos veículos de COMUNICAÇÃO CC/03 comunicação, acompanhados dos respectivos endereços, SOCIAL telefones, fax, e-mails, nomes de diretores e editores, etc
 
-g) verificar a conformidade da proposta com os requisitos g) analisar os recursos eventualmente apresentados, estabelecidos no instrumento convocatório; reconsiderando o ato impugnado ou promovendo o
+d) elaborar produtos jornalísticos diversos, tais como fotografias, vídeos, programas de rádio ou de televisão, para fins de divulgação das ações do Poder Judiciário;
 
-h) encaminhar os autos ao setor técnico para análise do objeto e encaminhamento do processo instruído com a sua manifestação requisitos técnicos; à decisão da autoridade competente, propondo a homologação,
+e) participar da definição das estratégias de comunicação;
 
-i) receber e analisar documentações pertinentes aos anulação ou revogação do procedimento licitatório; procedimentos licitatórios; h) realizar outras atividades pertinentes à sua área de atuação.
+f) realizar outras atividades pertinentes à sua área de atuação.
 
-j) realizar habilitação e inabilitação de licitantes, conforme o a) presidir os trabalhos das comissões de processos PRESIDENTE DE caso; administrativos;
+a) pesquisar textos jurídicos em doutrinas e jurisprudências;
 
-l) receber, examinar e decidir os recursos, encaminhando à COMISSÃO DE FC/02 b) determinar a realização de diligências; PROCESSO autoridade competente quando mantiver sua decisão; c) requisitar autos, papéis e informações;
+b) analisar os fundamentos dos recursos ou das ações ASSESSOR DE originárias, analisando seus conteúdos, com base em textos CC/03 MAGISTRADO legais, de modo a oferecer subsídios para a elaboração do voto pelo Desembargador;
 
-l) indicar o vencedor do certame; ADMINISTRATIVO
+c) emitir relatórios dos processos para submetê-los a
+
+julgamento;
+
+d) supervisionar as atividades do Gabinete pertinentes ao controle de processos, visando manter o órgão julgador informado sobre as fases dos feitos conclusos;
+
+e) supervisionar e conferir a digitação dos votos elaborados;
+
+f) elaborar minuta de despachos nos autos para dar andamento aos processos, com vistas ao controle eficiente e eficaz das informações registradas;
+
+g) realizar outras atividades pertinentes à sua área de atuação.
+
+a) assessorar o gestor nas ações que visam à regularidade procedimental dos feitos pertinentes ao setor;
+
+b) realizar a pesquisa e a seleção de textos jurídicos e comunicações de interesse, consultando livros, diários oficiais e outras fontes, para inteirar-se do processo e apurar informações pertinentes ao caso que está sendo considerado, para melhor subsidiar o gestor nas suas decisões;
+
+c) redigir ou elaborar documentos jurídicos, pronunciamentos, minutas e informações que comporão o processo, de natureza administrativa, fiscal, cível, comercial, trabalhista, penal ou ASSESSOR outras, aplicando legislação, forma e terminologia adequadas ao CC/03 JUDICIÁRIO assunto em questão, garantindo autenticidade dos mesmos;
+
+d) desenvolver análises e auxiliar o gestor na supervisão e conferência das ações exaradas, velando pelo cumprimento dos prazos estabelecidos em leis e regulamentos;
+
+e) analisar processos enviados à unidade, averiguando o conteúdo, partes interessadas, propósitos e demais condicionantes para proceder os devidos encaminhamentos;
+
+f) zelar pelo cumprimento dos regulamentos e ordens de serviço, aplicando as medidas e providências cabíveis, para assegurar a consecução dos objetivos propostos;
+
+g) realizar outras atividades pertinentes à sua área de atuação.
+
+a) proceder à elaboração do planejamento, coordenação e supervisão das atividades de auditoria, de fiscalização e de inspeções administrativas no Tribunal e orientar a equipe de auditoria quanto à vinculação ao objetivo e à aderência aos procedimentos e determinar como, quando e a quem os resultados dos trabalhos de auditoria deverão ser comunicados na forma de relatório;
+
+b) acompanhar o desenvolvimento dos trabalhos de auditoria e consultoria, bem como o monitoramento e o acompanhamento das providências;
+
+c) efetuar o controle de qualidade dos trabalhos de auditoria, durante sua execução e após a conclusão do relatório;
+
+d) considerar a aceitação dos trabalhos de consultoria e comunicar os resultados;
+
+e) indicar o substituto para as hipóteses de afastamento legal do titular da unidade de auditoria interna;
+
+f) supervisionar os trabalhos de auditoria e consultoria interna, TITULAR DA designando auditor interno responsável pela auditoria ou UNIDADE DE CC/03 indicando o servidor responsável pela execução dos trabalhos, AUDITORIA assegurando que os padrões de auditoria sejam seguidos; INTERNA
+
+g) requisitar providências junto à Presidência do Tribunal quando necessário para continuidade e execução dos trabalhos de auditoria;
+
+h) consultar o Presidente do Tribunal sobre a necessidade de tratar o processo como sigiloso quando os trabalhos de auditoria resultarem em informações sensíveis ou de natureza confidencial, sobretudo se a publicação dessas informações puder comprometer investigações ou procedimentos legais em curso ou que possam ser realizados.
+
+i) expedir recomendações ao titular da unidade auditada para regularizar eventuais pendências, fundamentadas na análise das manifestações preliminares, quando cabíveis.
+
+j) proceder à identificação, avaliação e deliberação com os gestores dos órgãos de controle interno, sobre oportunidades de aprimoramento dos processos de gestão de riscos, de controles internos administrativos e de governança, e verificar se as ações de aprimoramentos dos referidos processos são implementadas
+
+em prazo compatível com a relevância e urgência da matéria;
+
+k) proceder à elaboração e envio à apreciação e aprovação do Presidente proposta de Plano Anual de Auditoria (PAA) e do Plano de Auditoria de Longo Prazo (PALP);
+
+l) elaborar relatório de atividades desempenhadas pela Unidade para compor o relatório de gestão do TJPI;
+
+m) realizar o acompanhamento e controle do cumprimento das determinações expedidas pelo TCE-PI, nos acórdãos das prestações de contas anuais, e pelo Conselho Nacional de Justiça;
+
+n) realizar outras atividades pertinentes à sua área de atuação que a legislação venha a lhe atribuir.
+
+a) Assessora o gestor da unidade nas atividades de gerenciamento dos procedimentos referentes à emissão e controle de documentos e relatórios da unidade para assegurar o funcionamento eficaz do sistema de comunicação formal;
+
+b) Assessora o gestor nas rotinas desenvolvidas no setor, observando o desenvolvimento, efetuando ponderações e ASSISTENTE atuando como facilitador na implantação de medidas de CC/04 ADMINISTRATIVO simplificação e melhoria;
+
+c) Desenvolve estudos prospectivos de interesse do setor, comunicando-se com as fontes de informações e efetuando as anotações necessárias, para possibilitar a preparação de estudos e emissão de relatórios por parte da chefia;
+
+d) Assiste o superior imediato com a preparação de subsídios para o processo decisório que requerem estudos prévios.
+
+a) organizar autos, papeis e sistemas;
+
+b) proceder a digitalização e alimentação de sistemas judiciais e administrativos; ASSISTENTE DE c) promover a logística de mutirões, esforços concentrados e CC/04 APOIO JUDICIÁRIO semanas de conciliação;
+
+d) auxiliar nas jornadas de enfrentamento de demandas reprimidas;
+
+e) realizar outras atividades pertinentes à sua área de atuação.
+
+a) organizar e coordenar as solenidades e as visitas protocolares, observando as normas do cerimonial por parte do Tribunal de Justiça;
+
+b) organizar festividades internas do Tribunal de Justiça, visando o congraçamento dos servidores, bem como sua participação em eventos externos;
+
+c) assessorar a Presidência em questões de cerimonial, bem como ao Presidente ou seu representante oficial, quando do seu comparecimento em solenidades, comemorações e recepções, e aos demais membros do Tribunal, quando solicitados;
+
+d) preparar e expedir convites para cerimoniais e festividades ASSISTENTE DE CC/04 promovidas pelo Tribunal de Justiça; CERIMONIAL
+
+e) organizar e manter atualizado o cadastro de autoridades constituídas dos três poderes, no âmbito federal, estadual e municipal, bem como outras informações pertinentes;
+
+f) assessorar a Presidência na recepção a autoridades nacionais ou estrangeiras em visita de caráter oficial ao Tribunal de Justiça;
+
+g) colaborar com os demais assessores de sua unidade na elaboração e execução dos planos de trabalho e cronogramas de realização de atividades de forma a contribuir para o bom desempenho da unidade organizacional;
+
+h) realizar outras atividades pertinentes à sua área de atuação.
+
+a) possibilitar a adequada divulgação externa e interna de atos, serviços e eventos da Justiça, bem como dos pronunciamentos de magistrados ou dirigentes do Poder Judiciário;
+
+b) assessorar juízes e dirigentes do Poder Judiciário nos contatos ASSISTENTE DE com a imprensa; IMPRENSA E CC/04 c) prestar informações e colaborar em entrevistas e reportagens DIVULGAÇÃO sobre o Poder Judiciário e seus membros;
+
+d) elaborar, revisar e controlar matérias jornalísticas para publicação;
+
+e) planejar a inserção midiática de matérias de interesse do Tribunal de Justiça;
+
+f) auxiliar na elaboração de materiais para as campanhas de divulgação;
+
+g) realizar outras atividades pertinentes à sua área de atuação.
+
+a) auxiliar na supervisão das atividades dos gabinetes, pertinentes ao controle de processos, visando a manter o julgador informado sobre as fases dos feitos conclusos;
+
+b) realizar pesquisa de jurisprudências, doutrinas, diários oficiais e outras fontes, e apurar informações pertinentes aos casos em julgamento, para melhor subsidiar o magistrado nas suas decisões;
+
+c) analisar os fundamentos das ações e seus conteúdos, com base em textos legais, emitindo relatórios de modo a oferecer ASSISTENTE DE subsídios para a elaboração do despacho e decisão do CC/04 MAGISTRADO magistrado;
+
+d) elaborar minuta de despachos e decisões nos autos para dar andamento aos processos com menor ou médio graus de complexidade jurídica, com vistas ao controle eficiente e eficaz das informações registradas;
+
+e) auxiliar o magistrado nas jornadas de enfrentamento de demandas reprimidas;
+
+f) proceder à alimentação de sistemas judiciais e administrativos;
+
+g) realizar outras atividades pertinentes à sua área de atuação.
+
+a) executar as ações de segurança pessoal elaboradas pela ASSISTENTE DE Assessoria Militar no tocante à preservação da integridade física CC/04 SEGURANÇA dos magistrados com que estiver trabalhando;
+
+b) realizar outras atividades pertinentes à sua área de atuação.
+
+a) coordenar no seu âmbito de atuação a implementação dos programas e projetos específicos de ação, para atingir os objetivos da maneira como foram propostos, no tempo previsto e com o uso legítimo dos meios disponíveis;
+
+b) controlar o cumprimento das funções dos diferentes serviços da instituição, acompanhando o desenvolvimento das atividades, para assegurar a realização dos programas em execução;
+
+c) responder pela definição de soluções nas atividades que envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
+
+d) acompanhar o desenvolvimento das atividades realizadas, COORDENADOR CC/04 participando diretamente na estruturação das mesmas, para garantir a máxima fidelidade às políticas internas da Instituição;
+
+e) elaborar relatórios periódicos acerca dos resultados obtidos com os programas, projetos específicos de ação e atividades executadas para informar à administração superior.
+
+f) acompanhar os lançamentos nos sistemas eletrônicos em uso para permitir o controle da documentação e consulta;
+
+g) zelar pelo cumprimento dos regulamentos e ordens de serviço, aplicando as medidas e providências cabíveis para assegurar a consecução dos objetivos propostos;
+
+h) elaborar quadros, gráficos, planilhas e relatórios, das atividades executadas e controladas pela unidade, fazendo as exposições pertinentes, para avaliação periódica das atividades;
+
+i) realizar outras atividades pertinentes à sua área de atuação.
+
+a) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando estudos e ponderações a respeito, para propor medidas de simplificação e melhoria dos trabalhos;
+
+b) distribuir o serviço, fornecendo informações e implantando as rotinas de trabalho para assegurar e orientar a sua execução;
+
+c) informar papéis e processos, instruindo sobre o andamento DIRETOR DE CC/04 dos mesmos para dar encaminhamento aos assuntos tratados; SECRETARIA
+
+d) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e orientando os trabalhos a serem executados, para assegurar a produtividade da unidade a que está vinculado;
+
+e) relatar o andamento dos trabalhos, apresentando periodicamente relatórios e justificativas, para informar sobre a execução das atividades que lhe competem;
+
+f) lavrar os termos de abertura e encerramento dos livros referentes as atividades cartorárias, empregando redação específica para liberá-lo à escrituração das atividades processadas;
+
+g) atender advogados e partes interessadas no processo, prestando informações verbais do estado e andamento dos feitos, salvo em assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
+
+h) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
+
+i) monitorar os processos através de lançamentos e baixa dos mesmos aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
+
+j) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
+
+k) realizar outras atividades pertinentes à sua área de atuação.
+
+a) lavrar os termos e atas, fazendo constar o que na sessão houver ocorrido, lendo e expondo para aprovação dos presentes, ao final coletando a assinatura do desembargador que presidiu o ato e dos demais presentes;
+
+b) secretariar as sessões de julgamento conforme a respectiva lotação;
+
+c) realizar a leitura integral dos autos ou de parte deles quando o Desembargador Relator determinar que seja ela efetuada pelo secretário; SECRETÁRIO DE CC/04 d) consignar de modo sucinto, o que se passar nas sessões; SESSÃO
+
+e) elaborar certidões e lançá-las no sistema;
+
+f) elaborar moções de pesar e felicitações apresentadas em sessão;
+
+g) proceder às degravações;
+
+h) auxiliar na direção e coordenação da respectiva Coordenadoria Judiciária em que for lotado;
+
+i) proceder com a convocação de Desembargadores para compor o quórum de julgamento nas faltas, ausências e impedimentos;
+
+j) realizar outras atividades pertinentes à sua área de atuação.
+
+a) executar os serviços de ajudância de ordem do Presidente do Tribunal de Justiça;
+
+b) elaborar os planos e roteiros de segurança dos magistrados e autoridades, nos deslocamentos;
+
+c) supervisionar o serviço de transporte do Presidente, Vice- Presidente e Corregedor-Geral da Justiça, do Tribunal de Justiça; AJUDANTE DE CC/05 d) atender às ocorrências solicitadas pela autoridade ORDEM competente;
+
+e) executar tarefas relacionadas à execução de medidas de prevenção contra atos de violência e outras infrações, à ordem e à segurança;
+
+f) auxiliar o Presidente do Tribunal de Justiça nos assuntos relacionados com a segurança pública;
+
+g) realizar outras atividades pertinentes à sua área de atuação.
+
+a) Realiza estudos específicos, coletando e analisando dados e examinando atividades especializadas nas diversas áreas, para colaborar nos trabalhos técnicos relativos e projetos básicos de ação;
+
+b) Participa da elaboração da Política Administrativa do TJPI, colaborando com informações, sugestões e experiências a fim de contribuir para a definição de objetivos e para a articulação da área administrativa com as demais; AUXILIAR CC/05 c) Elabora relatórios periódicos das atividades para informar ADMINISTRATIVO sobre o andamento dos trabalhos;
+
+d) Acompanha o desenvolvimento dos programas administrativos, orientando os gestores, na solução de dúvidas e problemas, sugerindo estudos para possibilitar melhor desempenho dos trabalhos e avaliação dos efeitos;
+
+e) Elabora documentos diversos, consultando fontes de informação disponíveis, para possibilitar a apresentação dos dados solicitados;
+
+f) Pode coletar informações e preparar projetos com propostas de criação de novos serviços ou modificações dos já existentes;
+
+g) Desempenha outras atividades relativas à sua área de atuação, típicas da unidade de lotação.
+
+a) organizar os serviços de pessoal sob sua responsabilidade, distribuindo tarefas, fixando horário e substituições para possibilitar o desenvolvimento harmônico dos trabalhos;
+
+b) fiscalizar o processamento dos serviços, inspecionando-os, periodicamente, para evitar transtornos;
+
+c) gerenciar as atividades de manutenção e conservação das instalações da unidade, visando manter as condições de funcionamento e segurança;
+
+d) zelar pelo cumprimento do regulamento interno do edifício, evitando o uso indevido das instalações e levando à administração os problemas surgidos, para possibilitar a manutenção da ordem e promover o bem-estar de seus ocupantes; SECRETÁRIO e) redigir correspondências e documentos de rotina, observando CC/05 EXECUTIVO os padrões estabelecidos de forma e estilo para assegurar o funcionamento do sistema de comunicação interna e externa;
+
+f) fazer chamadas telefônicas, requisições de material, registro e expedição de documentos e outras tarefas correlatas, seguindo os processos de rotina, para cumprir e agilizar os serviços no setor em colaboração com a chefia;
+
+g) receber visitantes que procuram a administração da unidade, prestando-lhes as informações necessárias para atender às solicitações dos mesmos;
+
+h) elaborar relatórios periódicos, fazendo exposições pertinentes, para informar seu superior imediato sobre o andamento dos trabalhos;
+
+i) realizar outras atividades pertinentes à sua área de atuação.
+
+a) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando estudos e ponderações a respeito, para propor medidas de simplificação e melhoria dos trabalhos;
+
+b) distribuir o serviço, fornecendo informações e implantando as rotinas de trabalho para assegurar e orientar a sua execução;
+
+c) informar papéis e processos, instruindo sobre o andamento dos mesmos para dar encaminhamento aos assuntos tratados;
+
+d) cumprir as normas e ordens de serviço, organizando, distribuindo e orientando os trabalhos a serem executados, para assegurar a produtividade das unidades a que está vinculado;
+
+e) relatar o andamento dos trabalhos, apresentando periodicamente relatórios e justificativas, para informar sobre a CHEFE DE SEÇÃO CC/06 execução das atividades que lhe competem;
+
+f) zelar pelo cumprimento dos regulamentos e ordens de serviço, aplicando as medidas e providências cabíveis para assegurar a consecução dos objetivos propostos;
+
+g) avaliar a produção tanto no aspecto qualitativo quanto no quantitativo, considerando a eficiência de cada servidor e os recursos materiais disponíveis e determinar novas medidas, caso necessário;
+
+h) zelar pelo material de serviço, solicitando as providências necessárias para a sua conservação ou substituição;
+
+i) treinar o pessoal por quem responde, orientando-os e fazendo demonstrações das operações e tarefas a serem executadas, para obter o rendimento desejado na execução dos trabalhos;
+
+j) realizar outras atividades pertinentes à sua área de atuação.
+
+a) lavrar os termos e atas, fazendo constar o que na audiência de custódia houver ocorrido, lendo e expondo para aprovação dos presentes, ao final coletando a assinatura do magistrado que OFICIAL DA presidiu o ato e dos demais presentes; AUDIÊNCIA DE CC/06 b) secretariar as audiências de custódia conforme o CUSTÓDIA procedimento previsto;
+
+c) consignar de modo sucinto, o que se passar nas audiências de custódia;
+
+d) elaborar certidões e lançá-las no sistema;
+
+e) auxiliar na direção e coordenação da respectiva unidade;
+
+f) proceder às degravações;
+
+g) realizar outras atividades pertinentes à sua área de atuação.
+
+a) assessorar o gestor nas ações que visam à regularidade procedimental dos feitos pertinentes ao setor;
+
+b) assessorar o gestor nas rotinas desenvolvidas no setor, observando o desenvolvimento, efetuando ponderações e atuando como facilitador na implantação de medidas de OFICIAL DA simplificação e melhoria; CORREGEDORIA DE CC/06 c) desenvolver estudos prospectivos de interesse do setor, PRESÍDIOS comunicando-se com as fontes de informações e efetuando as anotações necessárias, para possibilitar a preparação de estudos e emissão de relatórios por parte da chefia;
+
+d) assistir o superior imediato com a preparação de subsídios para o processo decisório que requerem estudos prévios;
+
+e) realizar outras atividades pertinentes à sua área de atuação.
+
+a) executar as atividades de apoio administrativo junto ao gabinete do Titular da Unidade Administrativa, dando suporte no desenvolvimento de tarefas inerentes a este, tais como receber e devolver processos, exercendo controle de chegada e saída dos mesmos;
+
+b) responsabilizar-se pelo recebimento da correspondência dirigida ao Titular da Unidade Administrativa e, sob ordem do OFICIAL DE mesmo, dar o encaminhamento necessário; CC/06 GABINETE c) organizar os processos no gabinete, de forma a facilitar a atuação do Titular das Unidade Administrativa, podendo, inclusive, elaborar minuta de documentos, mediante prévia orientação daqueles;
+
+d) responsabilizar-se, sob a orientação do Titular da Unidade Administrativa, pela prestação de informações estatísticas do gabinete;
+
+e) realizar outras atividades pertinentes à sua área de atuação.
+
+a) executar as atividades de apoio administrativo e processual junto ao gabinete do Magistrado, dando suporte no desenvolvimento de tarefas inerentes a este, tais como receber e devolver processos, exercendo controle de chegada e saída dos mesmos;
+
+b) responsabilizar-se pelo recebimento da correspondência OFICIAL DE dirigida ao Magistrado e, sob ordem do mesmo, dar o GABINETE DE CC/06 encaminhamento necessário; MAGISTRADO c) organizar os processos no gabinete, de forma a facilitar a atuação do juiz, podendo, inclusive, elaborar minuta de despachos e decisões, mediante prévia orientação do Magistrado;
+
+d) responsabilizar-se, sob a orientação do magistrado, pela prestação de informações estatísticas do gabinete;
+
+e) realizar outras atividades pertinentes à sua área de atuação.
+
+a) executar as atividades de apoio administrativo e processual junto à secretaria da unidade judiciária, dando suporte no desenvolvimento de tarefas inerentes a este, tais como receber e devolver processos, exercendo controle de chegada e saída dos mesmos;
+
+b) responsabilizar-se pelo recebimento da correspondência dirigida à unidade judiciária e, sob ordem do gestor imediato, OFICIAL DE CC/06 dar o encaminhamento necessário; SECRETARIA
+
+c) organizar os processos na secretaria, de forma a facilitar a atuação dos servidores, podendo, inclusive, elaborar atos ordinatórios, mediante prévia orientação do secretário de vara ou diretor de secretaria;
+
+d) responsabilizar-se, sob a orientação do chefe imediato, pela prestação de informações estatísticas da secretaria;
+
+e) realizar outras atividades pertinentes à sua área de atuação.
+
+a) executar as atividades de protocolo e distribuição em sistema eletrônico de processos e petições, para posterior envio às DISTRIBUIDOR unidades destinatárias, mediante protocolo, procedendo, ainda, à JUDICIÁRIO DE 1º E 2º FC/01 remessa respectiva no sistema informatizado, observadas as GRAU - TERESINA competências legais e atos normativos do Poder Judiciário;
+
+b) classificar, revisar e distribuir as ações judiciais quanto aos
+
+tipos e competência, zelando pela correta atribuição, no sistema informatizado, da classe processual e assunto, conforme Tabela Processual Unificada do Conselho Nacional de Justiça;
+
+c) efetuar o capeamento e proceder à numeração dos processos de competência originária;
+
+d) analisar e promover as anotações dos impedimentos, prevenções e dependências;
+
+e) certificar o recolhimento de guias de custas processuais;
+
+f) prestar informação nos autos, sempre que solicitado, dirimindo dúvidas quanto à distribuição;
+
+g) estabelecer padrões e propor a normatização dos serviços de distribuição;
+
+h) manter o sistema de registro, protocolo, acompanhamento e tramitação de processos sempre atualizados;
+
+i) efetuar averbações e cancelamentos de sua competência;
+
+j) realizar outras atividades pertinentes à sua área de atuação.
+
+a) Coordenar as atividades do Núcleo de Apoio aos Gabinetes de Magistrados e das Secretarias das Unidades Judiciárias no 1º Grau de Jurisdição;
+
+b) Assessorar o Corregedor-Geral da Justiça e o(a) Secretário(a) da Corregedoria na tomada de decisões e elaboração de minutas a respeito da atuação do Núcleo e atividades correlatas;
+
+c) Propor o planejamento estratégico e o cronograma de atividades do Núcleo;
+
+d) Intermediar a seleção e indicação dos colaboradores, atendendo aos critérios estabelecidos pelo Corregedor, considerando notadamente ranking de produtividade, natureza das unidades a serem atendidas e experiência do servidor;
+
+e) Apresentar relatórios das atividades realizadas;
+
+f) Promover medidas de otimização de trabalho das equipes;
+
+g) Promover a comunicação entre os colaboradores do Núcleo e o(a) secretário(a) de vara e/ou Magistrado(a) ou da Secretaria da unidade judiciária que a equipe atuará; GESTOR DE NÚCLEO FC/01
+
+h) Monitorar a produtividade e o cumprimento das metas das Unidades Judiciárias, de acordo com as estatísticas disponíveis nos sistemas e os dados apresentados pelos setores de tecnologia do Tribunal;
+
+i) Delimitar o objeto de cada atuação, realizar triagem de processos, distribuição de tarefas, estabelecer metas, supervisionar e avaliar a equipe de trabalho;
+
+j) Manter contato com as Unidades Judiciárias atendidas antes e durante a atuação das equipes, solicitar e avaliar triagem de processos e envio de modelos, encaminhar questionários e dúvidas a respeito do entendimento do Magistrado;
+
+k) Identificar problemas, sugerir melhorias e fomentar boas práticas nas Unidades Judiciárias atendidas;
+
+l) Garantir o normal fluxo de trabalho, com disciplina, organização e estrito cumprimento dos horários de funcionamento;
+
+m) Realizar outras atividades pertinentes à sua área de atuação.
+
+a) elaborar minutas de pareceres e manifestações, bem como minutas de projetos do interesse da gestão superior do Poder Judiciário, após a devida orientação;
+
+b) auxiliar a chefia imediata na revisão das minutas de pareceres e manifestações elaborados por servidores e contribuir para o adequado treinamento da equipe e de novos colaboradores;
+
+c) acompanhar o desenvolvimento dos trabalhos da assessoria e consultoria da Presidência na diversas matérias, visando contribuir para o alinhamento dos entendimentos e evitar ASSESSOR ESPECIAL FC/01-A decisões contraditórias;
+
+d) realizar o acompanhamento de processos e transmitir os entendimentos sedimentados em gestões anteriores nas mudanças de gestão do Poder Judiciário, visando contribuir para a continuidade administrativa e atribuir maior eficiência e transparência ao processo de transição das gestões;
+
+e) fornecer as informações necessárias nas diversas matérias aos órgãos da administração superior do Poder Judiciário quando requisitado, para manutenção e bom andamento das atividades;
+
+f) zelar pelo cumprimento das normas internas do Poder Judiciário estadual, sua adequada atualização e conformidade com a legislação aplicável, bem como pela uniformização dos precedentes;
+
+g) auxiliar na formulação de políticas e estratégias que visem conferir eficiência à atuação do órgão e ao aperfeiçoamento da atuação do Poder Judiciário, colaborando com seus conhecimentos para a implantação destas, bem como para a supervisão das atividades do setor e informar a autoridade superior das mudanças legislativas e jurídicas pertinentes que impactem no fluxo ou estrutura organizacional;
+
+h) realizar outras atividades pertinentes à sua área de atuação, conforme determinação superior.
+
+i) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando estudos e ponderações a respeito, para propor soluções inovadoras e melhoria dos trabalhos;
+
+j) conectar pessoas e conduzir o trabalho multidisciplinar, intermediando as relações entre a área de negócios e a área técnica;
+
+k) atuar nas etapas de concepção, planejamento, desenvolvimento, implementação e entrega de projetos de inovação;
+
+l) relatar o andamento dos trabalhos, apresentando periodicamente relatórios e justificativas, para informar sobre a execução das atividades que lhe competem;
+
+m) coordenar no seu âmbito de atuação a implementação dos programas e projetos específicos de ação, para atingir os objetivos da maneira como foram propostos, no tempo previsto e com o uso legítimo dos meios disponíveis;
+
+n) controlar o cumprimento das funções dos diferentes serviços da instituição, acompanhando o desenvolvimento das atividades, para assegurar a realização dos programas em execução;
+
+o) responder pela definição de soluções nas atividades que envolvam sua área de atuação, analisando com seus colaboradores e demais unidades envolvidas, todos os aspectos da operação, para garantir segurança e confiabilidade na tomada de decisão;
+
+p) elaborar quadros, gráficos, planilhas e relatórios, das atividades executadas e controladas pela unidade, fazendo as exposições pertinentes, para avaliação periódica das atividades;
+
+q) realizar outras atividades pertinentes à sua área de atuação.
+
+a) coordenar os trabalhos desempenhados pela equipe de apoio nos procedimentos licitatórios e contratações diretas em que atuarem;
+
+b) elaborar os documentos necessários à perfeita instrução dos procedimentos licitatórios e contratações diretas, em especial a justificativa técnica-administrativa e as minutas de edital e de contrato;
+
+c) providenciar as publicações necessárias referente aos procedimentos licitatórios e às contratações diretas;
+
+d) realizar os cadastros necessários relativos aos procedimentos licitatórios e às contratações diretas.
+
+e) receber, examinar e decidir as impugnações e consultas ao edital, encaminhando para o setor demandante, ou setor técnico AGENTE DE FC/02 especializado na matéria quando se tratar de questões CONTRATAÇÃO eminentemente técnicas;
+
+f) conduzir a sessão pública dos procedimentos licitatórios;
+
+g) verificar a conformidade da proposta com os requisitos estabelecidos no instrumento convocatório;
+
+h) encaminhar os autos ao setor técnico para análise do objeto e requisitos técnicos;
+
+i) receber e analisar documentações pertinentes aos procedimentos licitatórios;
+
+j) realizar habilitação e inabilitação de licitantes, conforme o caso;
+
+l) receber, examinar e decidir os recursos, encaminhando à autoridade competente quando mantiver sua decisão;
+
+l) indicar o vencedor do certame;
+
+m) encaminhar o processo devidamente instruído à autoridade superior e propor a adjudicação e a homologação;
+
+n) elaborar os contratos ou documento congênere nos procedimentos de contração direta e nas licitações que não forem processadas pelo sistema de registro de preços;
+
+o) realizar outras atividades pertinentes à sua área de atuação.
+
+a) assessorar os trabalhos da Superintendência de Gestão de Contratos e Convênios, organizando dados e produzindo documentos e informações de sua competência;
+
+b) auxiliar o/a Superintendente na formulação de políticas e estratégias que visam ao aperfeiçoamento contínuo do Poder Judiciário, colaborando com seus conhecimentos para a implementação destas;
+
+c) prestar apoio na avaliação o desempenho das atividades da Superintendência, visando a diminuição dos custos operacionais e aumento da produtividade, de forma que se alcance uma gestão de impacto;
+
+d) participar da formulação de normativos, informes, sugestões e compartilhando experiências para a definição de objetivos e metas;
+
+e) coordenar os trabalhos da equipe de apoio designada, analisando documentos e procedimentos atribuídos pelo(a) Superintendente, apresentando soluções adequadas à GERENTE DE FC/02 preservação do interesse público; NÚCLEO
+
+f) informar à Superintendência sobre as atividades realizadas e os resultados alcançados, elaborando relatórios, memoriais, circulares, bem como reuniões e outros meios, para possibilitar a avaliação das diretrizes adotadas e sua conjugação com a política geral do Poder Judiciário do Estado do Piauí;
+
+g) viabilizar o cumprimento dos despachos exarados e a execução das ordens administrativas e determinações judiciais atinentes à sua competência;
+
+h) proceder estudos específicos, coletando e analisando dados e examinando atividades especializadas em sua área de atuação, para colaborar nos trabalhos técnicos relativos e projetos básicos de ação, quando necessário, atualizando-se em questões relativas à aplicação de leis e regulamentos;
+
+i) elaborar documentos diversos, consultando fontes de informação disponíveis, para possibilitar a apresentação dos dados solicitados;
+
+j) realizar outras atividades pertinentes à sua área de atuação.
+
+a) coordenar os trabalhos da equipe de apoio e a condução do procedimento licitatório e credenciamento dos interessados;
+
+b) receber declaração dos licitantes do pleno atendimento aos requisitos de habilitação, bem como os envelopes contendo as propostas e os documentos de habilitação;
+
+c) analisar e desclassificar as propostas que não atendem às especificações do objeto ou as condições e prazos de execução ou fornecimento fixado no edital;
+
+d) ordenar as propostas não desclassificadas e a seleção dos licitantes que participarão da fase de lances; PRESIDENTE DE e) verificar a decisão motivada a respeito da aceitabilidade do COMISSÃO DE FC/02 menor preço e analisar os documentos de habilitação do autor da LICITAÇÃO oferta de menor preço;
+
+f) adjudicar o objeto ao licitante vencedor, se não tiver havido manifestação de recorrer por parte de algum licitante e elabora a ata da sessão pública;
+
+g) analisar os recursos eventualmente apresentados, reconsiderando o ato impugnado ou promovendo o encaminhamento do processo instruído com a sua manifestação à decisão da autoridade competente, propondo a homologação, anulação ou revogação do procedimento licitatório;
+
+h) realizar outras atividades pertinentes à sua área de atuação.
+
+a) presidir os trabalhos das comissões de processos PRESIDENTE DE administrativos; COMISSÃO DE FC/02 b) determinar a realização de diligências; PROCESSO
+
+c) requisitar autos, papéis e informações; ADMINISTRATIVO
 
 d) acessar os sistemas administrativos e judiciais para fins
 
-16 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+investigatórios;
 
-investigatórios; n) assegurar ao servidor o acompanhamento do processo,
+e) realizar outras atividades pertinentes à sua área de atuação.
 
-e) realizar outras atividades pertinentes à sua área de atuação. pessoalmente ou por intermédio de procurador, bem como a
+a) analisar o funcionamento das diversas rotinas, observando o desenvolvimento e efetuando estudos e ponderações a respeito, para propor medidas de simplificação e melhoria dos trabalhos;
 
-a) analisar o funcionamento das diversas rotinas, observando o utilização dos meios e recursos admitidos em direito, para desenvolvimento e efetuando estudos e ponderações a respeito, comprovar suas alegações; para propor medidas de simplificação e melhoria dos trabalhos; o) zelar pela correta formalização dos procedimentos;
+b) distribuir o serviço, fornecendo informações e implantando as rotinas de trabalho para assegurar e orientar a sua execução; informar papéis e processos, instruindo sobre o andamento dos mesmos para dar encaminhamento aos assuntos tratados;
 
-b) distribuir o serviço, fornecendo informações e implantando as p) reportar suas solicitações à autoridade superior; rotinas de trabalho para assegurar e orientar a sua execução; q) realizar outras atividades pertinentes à sua área de atuação. informar papéis e processos, instruindo sobre o andamento dos a) instruir e secretariar os processos de adoção internacional; mesmos para dar encaminhamento aos assuntos tratados; b) elaborar os relatórios estatísticos dos proponentes de adoção
+c) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e orientando os trabalhos a serem executados, para assegurar a produtividade da unidade a que está vinculado;
 
-c) fazer cumprir as normas e ordens de serviço, organizando, OFICIA DA CEJAI FC/03 internacional; distribuindo e orientando os trabalhos a serem executados, para c) compilar os relatórios das equipes multidisciplinares; assegurar a produtividade da unidade a que está vinculado; d) realizar outras atividades pertinentes à sua área de atuação.
+d) relatar o andamento dos trabalhos, apresentando SECRETÁRIO DE periodicamente relatórios e justificativas, para informar sobre a VARA execução das atividades que lhe competem; SECRETÁRIO DA e) lavrar os termos de abertura e encerramento dos livros CENTRAL DE referentes as atividades cartorárias, empregando redação INQUÉRITOS FC/02 específica para liberá-lo à escrituração das atividades SECRETÁRIO DO processadas; NUPEMEC
 
-d) relatar o andamento dos trabalhos, apresentando a) treinar os usuários nos aplicativos disponíveis, dando suporte SECRETÁRIO DE VARA periodicamente relatórios e justificativas, para informar sobre a na solução de problemas; execução das atividades que lhe competem; b) operacionalizar a manutenção e controle de projetos mantidos SECRETÁRIO DA
+f) atender advogados e partes interessadas no processo, SECRETÁRIO DO prestando informações verbais do estado e andamento dos CEJUSC feitos, salvo em assunto tratado em segredo de justiça, para cientificá-los da situação do mesmo;
 
-e) lavrar os termos de abertura e encerramento dos livros pela unidade; CENTRAL DE referentes as atividades cartorárias, empregando redação c) assessorar na coleta, tabulação e análise dos dados INQUÉRITOS FC/02 OFICIAL DE específica para liberá-lo à escrituração das atividades informatizados inerentes aos trabalhos da unidade; SECRETÁRIO DO TECNOLOGIA DA FC/03 processadas; d) sugerir, implantar, orientar e acompanhar rotinas de NUPEMEC INFORMAÇÃO SECRETÁRIO DO f) atender advogados e partes interessadas no processo, planejamento de projetos; prestando informações verbais do estado e andamento dos e) facilitar a comunicação entre a Secretaria de Tecnologia da CEJUSC feitos, salvo em assunto tratado em segredo de justiça, para Informação e Comunicação e a unidade onde desenvolver suas cientificá-los da situação do mesmo; atividades;
+g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-g) controlar todas as fases dos processos judiciais, mantendo f) realizar outras atividades pertinentes à sua área de atuação. atualizadas as informações pertinentes ao mesmo; a) examinar as propostas apresentadas em procedimento
+h) monitorar os processos através de lançamentos e baixa dos mesmos aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
-h) monitorar os processos através de lançamentos e baixa dos licitatório, quanto ao objeto e valor, e decidir motivadamente a mesmos aos advogados, partes, peritos, dando- lhe vistas dos respeito da sua aceitabilidade; autos em livro próprio; b) proceder a abertura do invólucro contendo os documentos de
+i) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 
-i) controlar despachos e sentenças, conferindo e remetendo para habilitação do licitante que apresentar a melhor proposta, para publicação no Diário da Justiça, a fim de intimação das partes, verificação do atendimento das condições fixadas no edital; através de seus advogados. PREGOEIRO FC/03
+j) realizar outras atividades pertinentes à sua área de atuação.
 
-c) examinar as ofertas subsequentes e a qualificação dos
+a) apoiar a gestão na avaliação da governança, fornecendo conhecimento e ferramentas adequadas para este processo;
 
-j) realizar outras atividades pertinentes à sua área de atuação. licitantes, na ordem de classificação, e assim sucessivamente,
+b) auxiliar a gestão avaliando os processos de gerenciamento de ASSISTENTE DE risco decorrentes da política de gestão de riscos de forma a AVALIAÇÃO DE subsidiar decisões das autoridades e dispor de informações GOVERNANÇA, relevantes para prevenir tais riscos; CONTROLES FC/03
 
-a) apoiar a gestão na avaliação da governança, fornecendo até a apuração de uma que atenda ao edital; conhecimento e ferramentas adequadas para este processo; d) negociar diretamente com o proponente para que seja obtido
+c) avaliar os controles internos dispostos e de responsabilidade INTERNOS E das diversas unidades; GERENCIAMENTO
 
-b) auxiliar a gestão avaliando os processos de gerenciamento de preço melhor; ASSISTENTE DE risco decorrentes da política de gestão de riscos de forma a e) realizar outras atividades pertinentes à sua área de atuação. AVALIAÇÃO DE subsidiar decisões das autoridades e dispor de informações a) assessorar o Diretor do Fórum em suas funções, redigir GOVERNANÇA, relevantes para prevenir tais riscos; minutas de atos, atender os interessados e se corresponder com CONTROLES FC/03 SECRETÁRIO
+d) expedir recomendações no tocante as avaliações dos DE RISCO controles internos realizadas a pedido da autoridade superior;
 
-c) avaliar os controles internos dispostos e de responsabilidade outros órgãos e autoridades. INTERNOS E ASSISTENTE DE das diversas unidades; FC/03 b) gerir os recursos adiantados a título de suprimento de fundos; GERENCIAMENTO DIRETORIA DE
+e) fornecer relatórios que possam subsidiar a melhoria dos processos de governança e gerenciamento de riscos.
 
-d) expedir recomendações no tocante as avaliações dos c) fiscalizar os contratos de fornecimento de material e serviços DE RISCO FÓRUM controles internos realizadas a pedido da autoridade superior; à Comarca;
+a) receber os atos decisórios da autoridade instauradora, tomando conhecimento do teor da reclamação e ciência da sua designação, por escrito;
 
-e) fornecer relatórios que possam subsidiar a melhoria dos d) realizar outras atividades pertinentes à sua área de atuação. processos de governança e gerenciamento de riscos. ” (NR)
+b) providenciar o local dos trabalhos e a instalação da comissão;
 
-a) receber os atos decisórios da autoridade instauradora, tomando conhecimento do teor da reclamação e ciência da sua Art. 36. O Anexo X, da LCE n° 230, de 2017, passa a viger com a seguinte redação: designação, por escrito;
+c) realizar reuniões e audiências, confeccionando as atas e termos;
 
-b) providenciar o local dos trabalhos e a instalação da comissão; “ANEXO X
-
-c) realizar reuniões e audiências, confeccionando as atas e Detalhamento dos cargos em comissão e das funções de confiança e requisitos de escolaridade termos; CARGO QUANT. QUANT.
-
-d) prestar atendimento aos interessados e advogados; CC/FC UNIDADE LOTAÇÃO REQUISITO /FUNÇÃO GERAL UNID.
+d) prestar atendimento aos interessados e advogados;
 
 e) determinar expedição de ofícios e convocações;
 
-f) realizar diligências externas; Bacharelado
+f) realizar diligências externas;
 
-g) reportar-se diretamente a todos os setores internos do SECGER 1 Secretaria Geral em Direito ou Administração Tribunal de Justiça e a terceiros de fora da instituição, em diligências e comunicações necessárias ao esclarecimento dos Bacharelado MEMBROS CPPAD FC/03 SEJU 1 Secretaria Judiciária fatos; em Direito
+g) reportar-se diretamente a todos os setores internos do Tribunal de Justiça e a terceiros de fora da instituição, em diligências e comunicações necessárias ao esclarecimento dos MEMBROS CPPAD FC/03 fatos;
 
-h) elaborar despacho de indiciação e o relatório; Secretaria de Bacharelado SAJ 1 Assuntos Jurídicos em Direito
+h) elaborar despacho de indiciação e o relatório;
 
-i) manter sigilo sobre informações, ressalvadas as decorrentes de exercício de direito, prerrogativa ou de interesse legítimo; CC/01 Secretário 9 Qualquer curso Secretaria da
+i) manter sigilo sobre informações, ressalvadas as decorrentes de exercício de direito, prerrogativa ou de interesse legítimo;
 
-j) zelar pela incomunicabilidade das testemunhas; SECPRE 1 de nível Presidência superior
+j) zelar pela incomunicabilidade das testemunhas;
 
-k) realizar medidas direcionadas para esclarecimento da verdade e a segurança jurídica dos atos; Qualquer curso
+k) realizar medidas direcionadas para esclarecimento da verdade e a segurança jurídica dos atos;
 
-l) realizar a apuração das provas, obedecendo a todos os Secretaria de Gestão SEGES 1 de nível preceitos normativos, preservando o contraditório; Estratégica superior
+l) realizar a apuração das provas, obedecendo a todos os preceitos normativos, preservando o contraditório;
 
-m) tomar medidas que preservem a independência e a Secretaria de Bacharelado imparcialidade e garantam o sigilo necessário à elucidação do STIC 1 Tecnologia da nas áreas de fato ou exigido pelo interesse da administração; Informação e Tecnologia da
+m) tomar medidas que preservem a independência e a imparcialidade e garantam o sigilo necessário à elucidação do fato ou exigido pelo interesse da administração;
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 17 Comunicação Informação Enfermagem e Secretaria de Bacharelado Odontologia SEAD 1 Administração e em Direito ou Qualquer curso Gestão de Pessoas Administração EJUD - PI 1 Escola Judiciária de nível Bacharelado superior em Direito, Oficial SUSEG 1 Segurança Secretaria de Ciências Superior PM SOF 1 Orçamento e Contábeis, Qualquer curso Secretaria da Finanças Economia SECCOR 1 de nível Corregedoria ou superior Administração Bacharelado Bacharelado em Direito, Secretaria da SECCOR 1 em Direito ou Ciências Corregedoria Administração Contábeis, Gabinete da Economia, GABPRE 1 Ciências Presidência Secretaria da Atuariais, SECPRE 4 Gabinete da Presidência GABPRE 5 Engenharia Presidência Bacharelado Civil, VICEPRE 5 Gabinete da Vice- Consultor em Direito e 02 Administração 93 Presidência Jurídico (dois) anos de ou Curso de Gabinete do prática jurídica Nível Superior GABCOR 5 Corregedor na área de GABVICOR 5 Gabinete do Vice Gestor Tecnologia da Corregedor Especial de Informação. SEJU 73 Secretaria Judiciária 6 Áreas Bacharelado Bacharelado Estratégicas em Direito, JI 1 Justiça Itinerante em Direito Ciências Bacharelado Contábeis, em Direito, Economia, Ciências Ciências Contábeis, Atuariais, Gabinete do Economia, GABCOR 1 Engenharia Corregedor Ciências Civil, Administração Auditoria e Controle Atuariais, ou Curso de SCI 1 Engenharia Interno Nível Superior Civil, Administração na área de ou Curso de Tecnologia da Nível Superior Informação. na área de GABDES 72 Gabinete de CC/02 Tecnologia da Desembargador Informação. Secretaria da SECPRE 4 Bacharelado Presidência em Direito, Vice-Presidência do Assessor de VICEPRE 4 Bacharelado Ciências 89 Tribunal de Justiça Superintende FERMOJUPI 1 FERMOJUPI Magistrado em Direito 10 Contábeis, Gabinete do nte GABCOR 4 Economia ou Corregedor Administração Gabinete do Vice GABVICOR 4 Bacharelado Corregedor Engenharia e SENA 1 Arquitetura em Engenharia NUPEMEC 1 NUPEMEC ou Arquitetura VICEPRE 1 Vice-presidência Bacharelado Gabinetes dos Juízes em Direito, CC/03 GABJAPRE 2 Auxiliares da Licitações e Ciências Presidência SLC 1 Contábeis, Contratos Gabinete do Juiz Economia ou GABJAVICEPR 1 Auxiliar da Vice- Administração E Presidência Bacharelado Assessor SEJU 1 Secretaria Judiciária Bacharelado
+n) assegurar ao servidor o acompanhamento do processo, pessoalmente ou por intermédio de procurador, bem como a utilização dos meios e recursos admitidos em direito, para comprovar suas alegações;
 
-em Direito, Judiciário em Direito Secretaria de Gestão de Contratos e Ciências SAJ 1 SGC 1 Assuntos Jurídicos Convênios Contábeis, Economia ou Secretaria de Gestão SEGES 1 Estratégica Administração SECGER 3 Secretaria Geral Bacharelado Gestão de Saúde e FERMOJUPI 1 FERMOJUPI SUGESQ 1 em Medicina, Qualidade de Vida SLC 1 Superintendência de Psicologia,
+o) zelar pela correta formalização dos procedimentos;
 
-18 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+p) reportar suas solicitações à autoridade superior;
 
-Licitações e Atuariais, Contratos Engenharia Secretaria de Civil, SEAD 2 Administração e Administração Gestão de Pessoas ou Curso de Gabinete da Nível Superior GABCOR 1 na área de Corregedoria Gabinete da Vice Tecnologia da GABVICOR 2 Informação Corregedoria Gabinetes dos Juízes EJUD - PI 1 EJUD Bacharelado GABJACOR 2 Auxiliares da Assessor de em Jornalismo Comunicaçã 3 Assessoria de ou Corregedoria ASCOM 2 Comunicação da Superintendência da o Social Comunicação JI 1 Presidência Justiça Itinerante Social Superintendência de Secretaria de SLC 1 Licitações e STIC 5 Tecnologia e Contratos Informação FERMOJUPI 1 FERMOJUPI Gabinete dos Juízes GABJAPRE 2 Auxiliares da VICEPRE 1 Vice-presidência Presidência Secretaria de Gestão SEGES 1 Gabinete dos Juízes Estratégica GABJACOR 2 Auxiliares da Secretaria da SECPRE 2 Corregedoria Presidência Gabinete da Vice Secretaria de GABVICOR 1 SAJ 2 Corregedoria Assuntos Jurídicos Assistente Secretaria da Qualquer curso Superintendência de SECPRE 3 SCI 1 Administrati 24 Presidência de nível Controle Interno vo Fundo Especial de superior SECGER 4 Secretaria Geral Reaparelhamento e Secretaria de FERMOJUPI 6 Modernização do SEAD 3 Administração Poder Judiciário do Secretaria de Estado do Piauí STIC 2 Tecnologia da Assessoria de Informação e ASCOM 1 Comunicação da Comunicação Presidência Secretaria de EJUD - PI 2 Escola Judiciária Assessor SOF 3 Orçamento e Qualquer curso TURREC 1 Turmas Recursais Administrati 41 Finanças de nível vo Gabinete da Vice superior Secretaria da GABVICOR 1 SECCOR 1 Corregedoria Corregedoria Secretaria da CC/04 NAUJ 20 NAUJ SECCOR 3 TURREC 16 Turmas Recursais Corregedoria Núcleo de Apoio às Assistente de CI 2 Central de Inquéritos Bacharelado
+q) realizar outras atividades pertinentes à sua área de atuação.
 
-NAUJ 3 Unidades Judiciárias Magistrado VARAS - 1ª em Direito 269 Varas de 1ª Instância do 2º grau INST. Núcleo de Apoio às JECCs 19 Juizados Especiais NAUJ 3 Unidades Judiciárias Qualquer curso Coordenadoria do 1º grau EJUD - PI 1 de nível Pedagógica Conselho de superior CSI 1 Segurança Coordenadoria do Institucional Núcleo de Bacharelado NUGEP 1 OUV 1 Ouvidoria Judiciária Gerenciamento de em Direito Superintendência de Precedentes SGC 2 Gestão de Contratos Qualquer curso Coordenadoria de Supervisão dos CPREC 1 de nível SUJECCs 2 Precatórios Juizados Especiais superior Coordenador 49 EJUD - PI 2 Escola Judiciária Coordenadoria do TURREC 1 Turmas Recursais Grupo de Bacharelado Gabinete da GMF 1 Monitoramento e GABPRE 1 Fiscalização do em Direito Presidência Sistema Carcerário Bacharelado Titular da em Direito, Coordenadoria do Unidade de Unidade de Auditoria Ciências NUSA 1 Núcleo Qualquer curso 1 UAI 1 Socioambiental de nível Auditoria Interna Contábeis, Interna Economia, Coordenadoria do superior NMJ 1 Núcleo de Memória Ciências
+a) instruir e secretariar os processos de adoção internacional;
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 19 Judicial Pessoal Coordenadoria da Coordenadoria de OUV 1 1 Ouvidoria Transportes Coordenadoria de Coordenadoria de 1 Políticas Judiciárias 1 Execução de Cidadania Bacharelado Orçamentária NUPEMEC em Direito Coordenadoria de Coordenadoria de
+b) elaborar os relatórios estatísticos dos proponentes de adoção OFICIA DA CEJAI FC/03 internacional;
 
-1 Modalidades Execução Financeira Autocompositivas SOF Coordenadoria de Conselho de 1 Contabilidade e CSI 1 Segurança Qualquer curso Controle Institucional de nível superior 1 Coordenadoria de SLC 1 Coordenadoria Tesouraria Qualquer curso Coordenadoria Coordenadoria de UAI 1 de nível 1 Judicial e Auditorias superior GABJACOR Extrajudicial Coordenadoria Coordenadoria
+c) compilar os relatórios das equipes multidisciplinares;
 
-Judiciária Cível e Disciplinar
+d) realizar outras atividades pertinentes à sua área de atuação.
 
-Câmaras Coordenadoria Reunidas GABVICOR 2 Administrativa Coordenadoria Bacharelado Coordenadoria SEJU 1 Judiciária Criminal e em Direito 1 Administrativa Câmaras Reunidas Coordenadoria de 1 Coordenadoria 1 Planejamento e Coordenadoria Modernização
+a) treinar os usuários nos aplicativos disponíveis, dando suporte na solução de problemas;
 
-Judiciária do Pleno Coordenadoria de Qualquer curso 1 Tramitação Coordenadoria 1 Administrativa de nível Processual SAJ superior Coordenadoria de Coordenadoria Bacharelado 1 Orçamento e 1 SECCOR Jurídica em Direito Finanças da CGJ Qualquer curso Coordenador de Coordenadoria de 2 de nível 1 Tecnologia e Auditoria superior Informação da CGJ SCI Coordenadoria de Qualquer curso Coordenador da 1 Acompanhamento da de nível 1 Gestão de Contratos e Gestão superior Convênios da CGJ 1 Coordenadoria de Coordenador de Fiscalizações 1 Licitações e Coordenadoria de Contratos da CGJ
+b) operacionalizar a manutenção e controle de projetos mantidos pela unidade;
 
-FERMOJUPI Controle de Receitas Assistente de 28 Superintendência de Nível Médio SUSEG 28 Coordenadoria de Segurança Segurança 1 Controle de Secretaria da Processos Fiscais SECCOR 2 Assistente de Corregedoria Coordenação de Imprensa e 4 Assessoria de Gestão de Saúde e Divulgação Qualquer curso SUGESQ 1 ASCOM 2 Comunicação da Qualidade de Vida no de nível Presidência Trabalho superior Assessoria de Assistente de SEGES 1 Escritório de Projetos 1 ASCOM 1 Comunicação da Cerimonial Presidência Qualquer curso Coordenadoria de Assistente de Qualquer curso 1 de nível NAUJ - Vice- Governança de TIC apoio 20 NAUJ 20 de nível superior Presidência Coordenadoria de judiciário superior STIC 1 Software TURREC 1 Turmas Recursais Diretor de 71 JECCs 68 Juizados Especiais Bacharelado Coordenadoria de 1 Secretaria em Direito Infraestrutura de TIC JI 2 Justiça Itinerante Coordenadoria de Sessões das Câmaras 1 Patrimônio, Materiais Cíveis, Câmaras e Documentação 4 Reunidas e de Direito Coordenadoria de Público 1 Secretário de Bacharelado SEAD Serviços Gerais 10 SEJU Sessões das Câmaras Sessão em Direito Coordenadoria de Criminais, Câmaras 1 2 Gestão de Pessoal Reunidas e de Direito Coordenadoria de Público
+c) assessorar na coleta, tabulação e análise dos dados OFICIAL DE informatizados inerentes aos trabalhos da unidade; TECNOLOGIA DA FC/03
 
-Pagamento de 2 Sessões
+d) sugerir, implantar, orientar e acompanhar rotinas de INFORMAÇÃO planejamento de projetos;
 
-20 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+e) facilitar a comunicação entre a Secretaria de Tecnologia da Informação e Comunicação e a unidade onde desenvolver suas atividades;
 
-1 Sessões do Pleno superior TURREC 1 Turmas Recursais
+f) realizar outras atividades pertinentes à sua área de atuação.
 
-Seção de Controle de Bacharelado Ajudante de 2 Superintendência de 1 em Ciências SUSEG 2 Oficial PM Contas Ordem Segurança CPREC Contábeis Qualquer curso Seção de Controle Bacharelado Coord. Est. da 1 CEJIJ 1 de nível Processual em Direito Infância e Juventude superior Qualquer curso Qualquer curso 1 Seção de Governança de nível Coord. Est. da superior Secretário CEM 1 de nível 3 Mulher Executivo superior Qualquer curso SEGES Grupo de 1 Chefe de Seção de nível Monitoramento e Bacharelado superior GMF 1 Fiscalização do em Direito Seção de Análise Bacharelado
+a) examinar as propostas apresentadas em procedimento licitatório, quanto ao objeto e valor, e decidir motivadamente a respeito da sua aceitabilidade;
 
-Sistema Carcerário Estatística em Estatística Secretaria da Qualquer curso SECPRE 3 Seção de Controle Presidência 1 de nível Processual SECGER 2 Secretaria Geral superior SEGES 2 Secretaria de Gestão Seção de Controle de Qualquer curso Estratégica FERMOJUPI 1 de nível Contas Secretaria de superior SAJ 2 Assuntos Jurídicos Seção de Qualquer curso Secretaria de 1 Administração do de nível SEAD 2 Selo superior Administração SEJU 2 Secretaria Judiciária Qualquer curso Secretaria de SLC 1 Seção de Apoio de nível SOF 2 Orçamento e superior Finanças Seção de Qualquer curso CC/05 Secretaria da Acompanhamento e SECCOR 5 1 de nível Corregedoria Controle de Contratos superior SGC e Convênios Superintendência de SLC 2 Licitações e Seção de Fiscalização Qualquer curso Contratos 1 de Contratos e de nível Convênios superior Auxiliar Superintendência de Qualquer curso SGC 2 Seção de Gestão de Qualquer curso Administrati 51 Gestão de Contratos de nível vo superior 1 Saúde e Qualidade de de nível SUGESQ 9 Gestão de Saúdee Vida no Trabalho superior Qualidade de Vida SUGESQ Qualquer curso Fundo Especial de 1 Seção Administrativa de nível Reaparelhamentoe superior FERMOJUPI 1 Modernização do Poder Judiciário do Qualquer curso
+b) proceder a abertura do invólucro contendo os documentos de habilitação do licitante que apresentar a melhor proposta, para verificação do atendimento das condições fixadas no edital; PREGOEIRO FC/03
 
-Seção de Fiscalização
+c) examinar as ofertas subsequentes e a qualificação dos licitantes, na ordem de classificação, e assim sucessivamente, até a apuração de uma que atenda ao edital;
 
-Estado do Piauí de Obras e Projetos de nível superior Núcleo SENA NUSA 1 Qualquer curso Socioambiental Seção de Manutenção 1 de nível GABPRE 1 Gabinete da Predial Presidência superior Superintendência de Seção de Bacharelado SUSEG 1 Planejamento nas áreas de Segurança 1 Estratégico e Gestão Tecnologia da CPREC 5 Coordenadoria de de Projetos Informação Precatórios Bacharelado VICEPRE 2 Vice-presidência Seção de Aquisições nas áreas de EJUD - PI 2 Escola Judiciária 1 e Contratações de Soluções de TIC Tecnologia da Gabinete da Vice Informação GABVICOR 5 Corregedoria Bacharelado Qualquer curso Seção de Sistemas nas áreas de
+d) negociar diretamente com o proponente para que seja obtido preço melhor;
 
-Seção de Registro e 1 1 de nível STIC Judiciais Tecnologia da Controle Acadêmico superior Informação Bacharelado Bacharelado em Seção de Sistemas nas áreas de 1 Seção da Biblioteca Biblioteconomi 1 Chefe de Administrativos Tecnologia da CC/06 71 EJUD - PI
+e) realizar outras atividades pertinentes à sua área de atuação.
 
-Seção a Informação Qualquer curso Bacharelado 1 Seção de Formação e de nível Aperfeiçoamento Seção de Sistema nas áreas de superior 1 Extrajudiciais Tecnologia da
+a) assessorar o Diretor do Fórum em suas funções, redigir minutas de atos, atender os interessados e se corresponder com SECRETÁRIO outros órgãos e autoridades. ASSISTENTE DE FC/03 b) gerir os recursos adiantados a título de suprimento de fundos; DIRETORIA DE c) fiscalizar os contratos de fornecimento de material e serviços FÓRUM à Comarca;
 
-Seção de Ensino à Qualquer curso Informação 1 Distância de nível 1 Seção de Banco de Bacharelado
+d) realizar outras atividades pertinentes à sua área de atuação. ” (NR)
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 21 Dados nas áreas de Chefe da Seção de Tecnologia da Estatísticas e de Informação Indicadores junto à
+**Art. 36.** O Anexo X, da LCE n° 230, de 2017, passa a viger com a seguinte redação:
 
-Bacharelado Coordenação de
+“ANEXO X Detalhamento dos cargos em comissão e das funções de confiança e requisitos de escolaridade CARGO QUANT. QUANT. CC/FC UNIDADE LOTAÇÃO REQUISITO /FUNÇÃO GERAL UNID. Bacharelado SECGER 1 Secretaria Geral em Direito ou Administração Bacharelado SEJU 1 Secretaria Judiciária em Direito Secretaria de Bacharelado SAJ 1 Assuntos Jurídicos em Direito Qualquer curso CC/01 Secretário 9 Secretaria da SECPRE 1 de nível Presidência superior Qualquer curso Secretaria de Gestão SEGES 1 de nível Estratégica superior Secretaria de Bacharelado STIC 1 Tecnologia da nas áreas de Informação e Tecnologia da
 
-Seção de Redes e nas áreas de Planejamento e 1 Modernização Comunicação Tecnologia da Informação Seção de Metas e
+Comunicação Informação Secretaria de Bacharelado SEAD 1 Administração e em Direito ou Gestão de Pessoas Administração Bacharelado em Direito, Secretaria de Ciências SOF 1 Orçamento e Contábeis, Finanças Economia ou Administração Bacharelado Secretaria da SECCOR 1 em Direito ou Corregedoria Administração Gabinete da GABPRE 1 Presidência Secretaria da SECPRE 4 Presidência Bacharelado Gabinete da Vice- Consultor VICEPRE 5 em Direito e 02 93 Presidência Jurídico (dois) anos de Gabinete do GABCOR 5 prática jurídica Corregedor Gabinete do Vice GABVICOR 5 Corregedor SEJU 73 Secretaria Judiciária Bacharelado JI 1 Justiça Itinerante em Direito Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Auditoria e Controle SCI 1 Engenharia Interno Civil, Administração ou Curso de Nível Superior CC/02 na área de Tecnologia da Informação. Bacharelado em Direito, Ciências Superintende FERMOJUPI 1 FERMOJUPI 10 Contábeis, nte Economia ou Administração Bacharelado Engenharia e SENA 1 em Engenharia Arquitetura ou Arquitetura Bacharelado em Direito, Licitações e Ciências SLC 1 Contratos Contábeis, Economia ou Administração Bacharelado em Direito, Gestão de Contratos e Ciências SGC 1 Convênios Contábeis, Economia ou Administração Bacharelado Gestão de Saúde e SUGESQ 1 em Medicina, Qualidade de Vida Psicologia,
 
-Bacharelado Indicadores GABJACOR
+Enfermagem e Odontologia Qualquer curso EJUD - PI 1 Escola Judiciária de nível superior Oficial SUSEG 1 Segurança Superior PM Qualquer curso Secretaria da SECCOR 1 de nível Corregedoria superior Bacharelado em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete da GABPRE 5 Engenharia Presidência Civil, Administração ou Curso de Nível Superior na área de Gestor Tecnologia da Especial de Informação.
 
-Seção de Segurança nas áreas de Bacharelado 1 1 Seção de Correição de Informação Tecnologia da em Direito Informação Qualquer curso Bacharelado VICEPRE 1 Vice-presidência de nível
+Áreas Bacharelado Estratégicas em Direito, Ciências Contábeis, Economia, Ciências Atuariais, Gabinete do GABCOR 1 Engenharia Corregedor Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação. Gabinete de GABDES 72 Desembargador Secretaria da SECPRE 4 Presidência Vice-Presidência do Assessor de VICEPRE 4 Bacharelado 89 Tribunal de Justiça Magistrado em Direito Gabinete do GABCOR 4 Corregedor Gabinete do Vice GABVICOR 4 Corregedor NUPEMEC 1 NUPEMEC VICEPRE 1 Vice-presidência Gabinetes dos Juízes CC/03 GABJAPRE 2 Auxiliares da Presidência Gabinete do Juiz GABJAVICEPR 1 Auxiliar da Vice- E Presidência Assessor SEJU 1 Secretaria Judiciária Bacharelado
 
-Seção de Suporte e nas áreas de superior
+Judiciário em Direito Secretaria de SAJ 1 Assuntos Jurídicos Secretaria de Gestão SEGES 1 Estratégica SECGER 3 Secretaria Geral FERMOJUPI 1 FERMOJUPI SLC 1 Superintendência de
 
-Manutenção Tecnologia da Qualquer curso Informação SEJU 1 Seção de nível Bacharelado superior 1 Seção de Apoio nas áreas de Qualquer curso Tecnológico Tecnologia da Central de Mandados 1 de nível Informação - Teresina superior 1 Seção de Patrimônio Bacharelado
+Licitações e Contratos Secretaria de SEAD 2 Administração e Gestão de Pessoas Gabinete da GABCOR 1 Corregedoria Gabinete da Vice GABVICOR 2 Corregedoria Gabinetes dos Juízes GABJACOR 2 Auxiliares da Corregedoria Superintendência da JI 1 Justiça Itinerante Superintendência de SLC 1 Licitações e Contratos FERMOJUPI 1 FERMOJUPI VICEPRE 1 Vice-presidência Secretaria de Gestão SEGES 1 Estratégica Secretaria da SECPRE 2 Presidência Secretaria de SAJ 2 Assuntos Jurídicos Superintendência de SCI 1 Controle Interno SECGER 4 Secretaria Geral Secretaria de SEAD 3 Administração Secretaria de Tecnologia da STIC 2 Informação e Comunicação Secretaria de Assessor SOF 3 Orçamento e Qualquer curso Administrati 41 Finanças de nível vo Gabinete da Vice superior GABVICOR 1 Corregedoria Secretaria da SECCOR 3 Corregedoria Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 2º grau Núcleo de Apoio às NAUJ 3 Unidades Judiciárias do 1º grau Conselho de CSI 1 Segurança Institucional OUV 1 Ouvidoria Judiciária Superintendência de SGC 2 Gestão de Contratos Supervisão dos SUJECCs 2 Juizados Especiais EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais Gabinete da GABPRE 1 Presidência Bacharelado Titular da em Direito, Unidade de Unidade de Auditoria Ciências 1 UAI 1 Auditoria Interna Contábeis, Interna Economia, Ciências
 
-Seção de Arquivos Seção de Contadoria 1 1 Judicial - Teresina em Ciências Administrativos Contábeis
+Atuariais, Engenharia Civil, Administração ou Curso de Nível Superior na área de Tecnologia da Informação EJUD - PI 1 EJUD Bacharelado Assessor de em Jornalismo Assessoria de Comunicaçã 3 ou ASCOM 2 Comunicação da o Social Comunicação Presidência Social Secretaria de STIC 5 Tecnologia e Informação Gabinete dos Juízes GABJAPRE 2 Auxiliares da Presidência Gabinete dos Juízes GABJACOR 2 Auxiliares da Corregedoria Gabinete da Vice GABVICOR 1 Corregedoria Assistente Secretaria da Qualquer curso SECPRE 3 Administrati 24 Presidência de nível vo Fundo Especial de superior Reaparelhamento e FERMOJUPI 6 Modernização do Poder Judiciário do Estado do Piauí Assessoria de ASCOM 1 Comunicação da Presidência EJUD - PI 2 Escola Judiciária TURREC 1 Turmas Recursais Secretaria da SECCOR 1 Corregedoria CC/04 NAUJ 20 NAUJ TURREC 16 Turmas Recursais Assistente de CI 2 Central de Inquéritos Bacharelado
 
-Seção de Logística de DIRFCET Bacharelado
+Magistrado VARAS - 1ª em Direito 269 Varas de 1ª Instância INST. JECCs 19 Juizados Especiais Qualquer curso Coordenadoria EJUD - PI 1 de nível Pedagógica superior Coordenadoria do Núcleo de Bacharelado NUGEP 1 Gerenciamento de em Direito Precedentes Qualquer curso Coordenadoria de CPREC 1 de nível Precatórios superior Coordenador 49 Coordenadoria do Grupo de Bacharelado GMF 1 Monitoramento e em Direito Fiscalização do Sistema Carcerário Coordenadoria do NUSA 1 Núcleo Qualquer curso Socioambiental de nível Coordenadoria do superior NMJ 1 Núcleo de Memória
 
-Materiais Seção de Apoio em Psicologia 1 Seção de Compras 1 Psicossocial ou Serviço 1 Seção de Protocolo Social Geral Seção de Qualquer curso
+Judicial Coordenadoria da OUV 1 Ouvidoria Coordenadoria de 1 Políticas Judiciárias de Cidadania Bacharelado NUPEMEC Coordenadoria de em Direito 1 Modalidades Autocompositivas Conselho de Qualquer curso CSI 1 Segurança de nível Institucional superior SLC 1 Coordenadoria Qualquer curso Coordenadoria de UAI 1 de nível Auditorias superior Coordenadoria Judiciária Cível e
 
-Seção de Serviços 1 Atendimento e de nível
+Câmaras Reunidas Coordenadoria Bacharelado SEJU 1 Judiciária Criminal e em Direito Câmaras Reunidas 1 Coordenadoria Coordenadoria
 
-SEAD Gráficos Certidões - Teresina superior 1 Seção de Registro e Seção de Protocolo e Qualquer curso Cadastro Funcional 1 Distribuição – Campo de nível
+Judiciária do Pleno Qualquer curso Coordenadoria 1 de nível Administrativa SAJ superior Coordenadoria Bacharelado
 
-Seção de DIRFINT Maior superior (CAMPO 1 Acompanhamento e Central de Qualquer curso Avaliação de MAIOR) 1 Mandados- Campo de nível Desempenho Maior superior 1 Seção de Apoio aos Seção de Protocolo e Qualquer curso Magistrados 1 Distribuição - de nível
+Jurídica em Direito Qualquer curso Coordenadoria de 2 de nível Auditoria superior SCI Coordenadoria de Qualquer curso 1 Acompanhamento da de nível Gestão superior Coordenadoria de
 
-Seção de Análise e DIRFINT Floriano superior
+Fiscalizações Coordenadoria de
 
-Cálculos (FLORIANO) Central de Mandados Qualquer curso
+FERMOJUPI Controle de Receitas Coordenadoria de 1 Controle de Processos Fiscais Coordenação de Gestão de Saúde e SUGESQ 1 Qualidade de Vida no Trabalho
 
-Seção de Execução 1 de nível 1 Orçamentária - TJ e - Floriano superior FERMOJUPI Qualquer curso SOF de nível Seção de Protocolo e Qualquer curso
+SEGES 1 Escritório de Projetos Qualquer curso Coordenadoria de 1 de nível Governança de TIC superior Coordenadoria de STIC 1 Software Coordenadoria de
 
-Seção de Execução superior 1 Distribuição - de nível 1 Orçamentária - CGJ e DIRFINT Parnaíba superior EJUD (PARNAÍBA Qualquer curso
+Infraestrutura de TIC Coordenadoria de 1 Patrimônio, Materiais e Documentação Coordenadoria de
 
-Seção de Central de Mandados 1 de nível GABVICOR 1 Organização - Parnaíba superior Processual GABVICOR 1 Seção de Autuação Seção de Protocolo e Qualquer curso 1 de nível Distribuição - Picos
+SEAD Serviços Gerais Coordenadoria de
 
-Seção de Cadastro de DIRFINT superior
+Gestão de Pessoal Coordenadoria de
 
-Serviços Judiciais (PICOS)
+Pagamento de
 
-Seção de Cadastro de Central de Mandados Qualquer curso 1 1 de nível Serviços Cartorários - Picos superior 1 Seção do Arquivo Qualquer curso
+Pessoal Coordenadoria de
 
-Seção de Protocolo e
+Transportes Coordenadoria de 1 Execução Orçamentária Coordenadoria de
 
-Seção do Depósito 1 de nível 1 Distribuição - Piripiri superior Judicial DIRFINT 1 Seção de Transportes (PIRIPIRI) Qualquer curso Central de Mandados 1 Seção de Expedientes 1 de nível - Piripiri superior
+Execução Financeira SOF Coordenadoria de 1 Contabilidade e Controle Coordenadoria de
 
-Seção de 1 Contabilidade e Gabinete de Controle da CGJ JECCs 32 Magistrado - Juizados Oficial de Especiais Qualquer curso Chefe da Seção de 1 Gabinete de 193 de nível Contratos da CGJ VARAS - 1ª Gabinete de Magistrado 138 superior Chefe da Seção de INST. Magistrado - Varas
+Tesouraria Coordenadoria 1 Judicial e GABJACOR Extrajudicial Coordenadoria
 
-Compras da CGJ NUPEMEC 1 NUPEMEC
+Disciplinar Coordenadoria GABVICOR 2 Administrativa Coordenadoria
 
-22 DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229
+Administrativa Coordenadoria de 1 Planejamento e Modernização Coordenadoria de 1 Tramitação Processual Coordenadoria de 1 Orçamento e SECCOR Finanças da CGJ Coordenador de 1 Tecnologia e Informação da CGJ Coordenador da 1 Gestão de Contratos e Convênios da CGJ Coordenador de 1 Licitações e Contratos da CGJ Assistente de Superintendência de 28 SUSEG 28 Nível Médio Segurança Segurança Secretaria da SECCOR 2 Assistente de Corregedoria Imprensa e 4 Assessoria de Qualquer curso Divulgação ASCOM 2 Comunicação da de nível Presidência superior Assessoria de Assistente de 1 ASCOM 1 Comunicação da Cerimonial Presidência Assistente de Qualquer curso NAUJ - Vice- apoio 20 NAUJ 20 de nível Presidência judiciário superior TURREC 1 Turmas Recursais Diretor de Bacharelado 71 JECCs 68 Juizados Especiais Secretaria em Direito JI 2 Justiça Itinerante Sessões das Câmaras Cíveis, Câmaras
 
-Secretaria da Superintendência de Qualquer curso SECPRE 1 Gerente de Presidência 2 SGC 2 Gestão de Contratos e de nível Núcleo Gabinete da Vice- Convênios superior VICEPRE 1 Presidência Superintendência de Gabinete do SLC 6 Licitações e GABCOR 1 Qualquer curso Corregedor Agente de Contratos 8 de nível Gabinete do Vice Contratação Coordenação de GABVICOR 1 superior Corregedor SECCOR 2 Licitações e Gabinetes dos Contratos da CGJ GABDES 18 Presidente de Superintendência de Desembargadores Gabinete do Comissão de SLC 2 Licitações e SEGES 1 Secretário de Gestão Licitação Contratos Estratégica (será extinto Gabinete da nos termos Qualquer curso do prazo que SAJ 1 Secretário de 3 de nível Assuntos Jurídicos trata o art. Coordenação de superior 193, inc. II SECCOR 1 Licitações e Gabinete do da Lei Contratos da CGJ SECCOR 1 Secretário da Nacional nº Corregedoria 14.333 de Gabinete do 01/04/2021) SECGER 1 Secretário Geral Comissão de Gabinete do Processo Secretário de CPPAD - 1º Oficial de SEAD 1 1 Administrativo - 9 Administração e FC/02 GRAU Gabinete Servidores/Extrajudic Gestão de Pessoas Bacharelado Presidente de iais Gabinete do em Direito Comissão de Comissão de Secretário de Processo 3 Processo SOF 1 1 Orçamento e Administrati Administrativo - Finanças vo CPPAD - 2º Servidores Gabinete do GRAU Comissão de Secretário de Processo Qualquer curso STIC 1 Tecnologia da 1 Administrativo - de nível Informação e Contratual superior Comunicação Secretario da EJUD - PI 1 Escola Judiciária Central de CI 1 Central de Inquéritos Gabinete do Inquéritos SEJU 1 Secretário Judiciário Secretario de VARAS - 1ª 120 Varas de 1ª Instância Qualquer curso Vara INST. Oficial de 3 TURREC 3 Turmas Recursais de nível Centro Judiciário de Bacharelado Secretaria superior Secretario do CEJUSC - 2º Solução de Conflitos 135 1 em Direito ou Oficial da CEJUSC GRAU e VARAS - 1ª Varas de Execução Bacharelado Administração Corregedoria 9 9 Cidadania - 2º grau INST. Penal em Direito de Presídios Secretario do NUPEMEC 1 NUPEMEC Oficial da NUPEMEC Bacharelado Audiência de 1 CI 1 Central de Inquéritos Centro Judiciário de em Direito Secretario do CEJUSC – 1º Custódia 12 Solução de Conflitos CEJUSC GRAU Distribuidor e Cidadania - 1º Judiciário de Distribuição do 1º Bacharelado Pregoeiro Superintendência de 1 DIRFCET 1 1º Grau - Grau - Teresina em Direito (será extinto SLC 2 Licitações e Teresina nos termos Contratos do prazo que FC/01 Distribuidor Distribuição do 2º Bacharelado trata o art. Judiciário de 1 SEJU 1 3 Grau em Direito 193, inc. II 2º Grau Coordenação de Qualquer curso da Lei SECCOR 1 Licitações e Gestor de Secretaria da Nacional nº Contratos da CGJ 2 SECCOR 2 de nível Núcleo Corregedoria superior 14.333 de Qualquer curso FC/03 01/04/2021) de nível Gabinete dos Bacharelado GABDES 22 Fórum Central de superior Desembargadores em Direito DIRFCET 1 Bacharelado Teresina em Direito ou DIRFINT FC/01- Assessor Secretário Diretoria de Fórum 28 Curso de Nível (CAMPO 1 A Especial Gabinetes da Assistente de 6 de Campo Maior GABPRE 6 Superior na MAIOR) Presidência Fórum área de DIRFINT Diretoria de Fórum
+Reunidas e de Direito Público Secretário de Bacharelado 10 SEJU Sessões das Câmaras Sessão em Direito Criminais, Câmaras
 
-Tecnologia da (FLORIANO) de Floriano Informação DIRFINT 1 Diretoria de Fórum
+Reunidas e de Direito Público 2 Sessões
 
-ÛÜÝÞßàáâãÝäâäåæçèåéêäâäãëìíîìïî ðíñòóÞòôïõñïõöë÷õøìÞòôïÞùëúíìëûîüëìõñðñýîùîëþüëùÿ0ôúíë1ï0ñìï0ïì12õõ
+1 Sessões do Pleno TURREC 1 Turmas Recursais Ajudante de Superintendência de 2 SUSEG 2 Oficial PM Ordem Segurança Qualquer curso Coord. Est. da CEJIJ 1 de nível Infância e Juventude superior Qualquer curso Coord. Est. da Secretário CEM 1 de nível 3 Mulher Executivo superior Grupo de Monitoramento e Bacharelado GMF 1 Fiscalização do em Direito Sistema Carcerário Secretaria da SECPRE 3 Presidência SECGER 2 Secretaria Geral Secretaria de Gestão SEGES 2 Estratégica Secretaria de SAJ 2 Assuntos Jurídicos Secretaria de SEAD 2 Administração SEJU 2 Secretaria Judiciária Secretaria de SOF 2 Orçamento e Finanças CC/05 Secretaria da SECCOR 5 Corregedoria Superintendência de SLC 2 Licitações e Contratos Auxiliar Superintendência de Qualquer curso SGC 2 Administrati 51 Gestão de Contratos de nível vo Gestão de Saúdee superior SUGESQ 9 Qualidade de Vida Fundo Especial de Reaparelhamentoe FERMOJUPI 1 Modernização do Poder Judiciário do Estado do Piauí Núcleo NUSA 1 Socioambiental Gabinete da GABPRE 1 Presidência Superintendência de SUSEG 1 Segurança Coordenadoria de CPREC 5 Precatórios VICEPRE 2 Vice-presidência EJUD - PI 2 Escola Judiciária Gabinete da Vice GABVICOR 5 Corregedoria Qualquer curso
 
-DIÁRIO OFICIAL Teresina(PI), Segunda-feira, 5 de dezembro de 2022 • Edição nº 229 23 (PARNAÍBA) de Parnaíba DIRFINT Diretoria de Fórum PORTARIAS E RESOLUÇÕES
+Seção de Registro e 1 de nível Controle Acadêmico superior Bacharelado em 1 Seção da Biblioteca Chefe de Biblioteconomi CC/06 71 EJUD - PI
 
-012345171389 7171  (PICOS) de Picos DIRFINT Diretoria de Fórum
+Seção a Qualquer curso
 
-5899 9173394110 71389 7171 3 
+Seção de Formação e 1 de nível Aperfeiçoamento superior
 
-(PIRIPIRI) de Piripiri
+Seção de Ensino à Qualquer curso
 
-  !"#$%%%&'!()\*+"(,!#'-."/0-&1234'152 Comissão de Processo CPPAD - 1º GRAU 2 Administrativo - Servidores/Extrajudic (\*6#'789:;;<<<!=9!9!);!#>979 ?@ABCADCEFGEHIJEKLEMNEKLEO@PLQRA@EKLEHSHH iais Comissão de Membros da CCPAD
+Distância de nível
 
-Processo Administrativo - TUVWXYZ[XWTUV[UW\]ZWZ^Z[UVYU\_YZX[`[aWTUV[UY]ZTV[UV[UbWT^cUdUW\_YbWefghfijhfklfjimjfmnopqiprsljt u[\]WVYXT\V[UmfglvljjpkmklfklfjlofolmwpxmkhfhfWyz{y|}~UUU{yUb|~yUUW\\_YZX[e CPPAD - 2º Servidores GRAU Comissão de
+superior Bacharelado
 
-Processo Administrativo - ollolgnlfmhf{{~U{Ufignhfmhfgjninhfklflnohwhpmfkhfjnmkhfkhfpmiff Contratual u[\]WVYXT\V[fhfvphfpoviwmofgfV~dW\\_YZX[fkmnmkhfklffklfiniqohfklf¡¡¡efhf¢imw Oficial de Secretaria de klnlo£pgmfmfvopmr¤hfklfi£mfh£pjj¤hfj¥lvpmwfklfg¦lgn§ophf¥momfoljnmr¤hfklfhgnmjfkhjf̈lgjf©¦lpj khfg£lnohfªf«lovvphf¡¡¡ef¢ilfjlflgvhgnom£fgmfolj¥hgjmqpwpkmklfkhfff Tecnologia 5 STIC 5 Tecnologia e da Informação Informação Oficial da Secretaria da 1 SECCOR 1 XUYU]U[ÙU¬UY­ CEJAI Corregedoria Bacharelado em Direito, Ciências
+Seção de Controle de 1 em Ciências Contas CPREC Contábeis
 
-Assistente de Uu[\]ZWZ^WXUi£mfh£pjj¤hfj¥lvpmwfvh£¥hjnmfklf®Ū{°f±lo¦pkholjfkljnlf²o¤hf¥mom Contábeis, Economia, Avaliação de olmwpxmr¤hfkhfg¦lgn§ophf³jpvhfªhgn§qpwefollolgnlf́f¥oljnmr¤hfklfvhgnmjfkhfY{~U{Uefkhjfµ{y Ciências Governança, Controles 4 GABCOR 4 \_¶z{U{UW¶z{UUW\\_YZX[· Gabinete da Corregedoria Atuariais, Engenharia internos e Gerenciamen ¡fVY]Wa\TXUhfjlo¦pkhofll¦hfT\Z[\W[U̧[]¹UV[]U]T\Z[]UºU£mnoviwmfgf»¼ªe Civil, Administração to de risco ³fgf½»¾¿»À¼¼ªÀ¼f¥momfoljpkpofmfh£pjj¤hefnlgkhfvh£hfkl£mpjf£l£qohjfhjfÁmjÂf±lo¦pkholjfÁmjÂÃ ou Curso de
+Seção de Controle Bacharelado
 
-T^XYTUTbTXYuWVTUVYU¸Y]^]U][^]TUÁvh£pjjphgmkmÂf£mnoviwmfgf¼¼½¿¼½ªÄef³fgf½¿½¼À ¼ªÄÄe Nível Superior
+Processual em Direito Qualquer curso 1 Seção de Governança de nível superior Qualquer curso SEGES 1 Chefe de Seção de nível superior
 
-¸[T\TUVTXuUbYXYWXTUVTU]Ẁ¬TUÁvh£pjjphgmkmÂf£mnoviwmfgf¼¼½¿¡¼ª¾ef³fgf¼Ä»Ä¿¼ªÄfe\_TXW\T na área de Tecnologia da
+Seção de Análise Bacharelado
 
-uT]]WTUVTU]Ẁ¬TU`^ÅUÁjlo¦pkhomfnl£¥ho§opmÂf£mnoviwmfgf¼»»À½»ª¾ef³fgf¼¾¾½¿¼ªÀe Informação Oficial (Coronel, TXWT\aY`TU\_TXWTU][TXY]UX[VXWa^Y]UVYUTXT^¸[U[`W¬YWXTUÁjlo¦pkhomfnl£¥ho§opmÂf£mnoviwmfg Major, Ten. ¼»ÀÀÄªÀef³fgfÄ¡½¼ª½¼flf[V\_TXUYXXYWXTUV[]U]T\Z[]UÁnlovlpopxmkhÂf³fg Coronel, FC/PM Capitão, 9 SUSEG 9 ¡¿Ä¡½»¡¼ªÀ¼ Superintendência de Militar I -01 Tenentes) - Segurança ¼fY]ZTY`YuYXfhf¥omxhfmnÆfhfkpmfÇÇÈU¥momfmfh£pjj¤hfm¥oljlgnmofhfg¦lgn§ophfm ÉpolnhopmfkhffÁl£f¦poniklfkhf¥omxhfl«ppkhf¥momf¥oljnmr¤hfklfvhgnmjfÊËÂtflfljnmqlwlvlo Companhia da Guarda do Tribunal nm£qÆ£fhf¥omxhfmnÆfÌÇf¥momfm¥oljlgnmr¤hfkhfÍlwmn©ophf³pgmwfvhgvwikhfmfÉpolnhopmfkhfe vh£fjmwkhfklfÇ·· de Justiça Subtenente e
+Estatística em Estatística Qualquer curso
 
-ÄfTUuÎU{UWyz{y|}~UyÏ|ÐU{z{UyUyU~{ÑÒ~U{ÓÐy|{UÔÕ{È Sargentos (1º, 2º e 3º)- FC/PM -02 Companhia 35 da Guarda SUSEG 35 ¯vhgho£lfhvphfvpoviwmofgf¿Ë¡¡¡ËÉpomËg£lnohÂ Superintendência de Segurança Militar II
+Seção de Controle 1 de nível Processual superior Qualquer curso
 
-do Tribunal ÄfÖlop×vmofmfwhvmwpxmr¤hfjpvmfklf|fhjfqlgjf¥mnop£hgpmpjt de Justiça Cabo e Ä¡fØ¦mwpmofhfljnmkhfklfvhgjlo¦mr¤hfkljnljfqlgjflfvwmjjp×vmªwhjfÁ{UÐÈUÈ Soldado - ~{ÐÙ{~}z{ÑÈUyÏ{yÚUÐU~~{ÐÙ{~}z{ÑÂt FC/PM Companhia 109 SUSEG 109 Superintendência de Ä¼fklg×vmofhjfqlgjfl¦lgnimw£lgnlfg¤hfnh£qmkhjfÁyÎUy~Ù~Ât Militar III
+Seção de Controle de FERMOJUPI 1 de nível Contas superior
 
-²³´µ¶·¸¹º´»¹»¼½¾¿¼ÀÁ»¹»ºÂÃÄÅÃÆÅÄÄfklg×vmofhjfqlgjf¢ilfl¦lgnimw£lgnÇÄÈlÉÊfyµÎU ÉËÆÌÈÙÆÌU ÍÂÎÌÏÃµÉËÆ{~U µÐÂÑÄÑÃÑ ÂÒÅÓÂÃ ÒÌÈ -03 da Guarda Segurança
+Seção de Qualquer curso 1 Administração do de nível Selo superior Qualquer curso SLC 1 Seção de Apoio de nível superior
 
-ÇÈÔÅÐÅÂÕÓÂÐÖ×ËÑÄÂØÆ×ÈÃÆ×ÆÃØÙÌÌ do Tribunal
+Seção de Qualquer curso Acompanhamento e 1 de nível Controle de Contratos superior SGC e Convênios
 
-Àf[UWyz{y|}~UU{z{~}Uy|{~UU{ÓÐy|{Uy~ÔÕ{ÈUÁvhgho£lfhvphfvpoviwmofg de Justiça ” (NR)
+Seção de Fiscalização Qualquer curso 1 de Contratos e de nível Convênios superior
 
-**Art. 37.** Eventuais despesas decorrentes desta Lei com futuras nomeações correrão à conta das dotações orçamentárias do 01234332567892 7 Poder Judiciário Estadual, condicionadas ao atendimento dos 3äë4äé 0 78766 5éÞ3éÞé5ééä35óåæ requisitos da Lei de Responsabilidade Fiscal – Lei Complementar nº 35 76!"# 6 $%6878&$&$8$6'8!" 101, de 4 de maio de 2000, sendo os cargos e funções providos mediante disponibilidade orçamentária e financeira. ()$8 6\*8!"# +97 6 ,3 ,-8$766.6%8$/ &87 %706788/6$68&8766 1237 78768874 .607838757888%83%/$68!"56476\*68$
+Seção de Gestão de Qualquer curso 1 Saúde e Qualidade de de nível Vida no Trabalho superior SUGESQ Qualquer curso 1 Seção Administrativa de nível superior Qualquer curso
 
-**Art. 38.** Esta Lei Complementar entra em vigor na data de sua publicação.  86 5  7868&9#:;968)9268 PALÁCIO DE KARNAK, em Teresina (PI), 05 de dezembro de 2022. Maria Regina Sousa <=>?@ABC=DEFFGBEH=DAIACJ=BG>E@ABCADK=JDLMNOPQRSMQNTPRMUMVWPRLPQXYZUPR[RL\]^\_``abcd[`e Sfgh]igRjhg\keDA@DlmnomnmlmmeDpFDlqrmseD>=Bt=J@ADu=JvJG=D=w>GEIDHADxJEFyIGEeD>=@Dt?BHE@ABC=DB= Governadora do Estado do Piauí Antônio Rodrigues de Sousa Neto Secretário de Governo zEK{D||eD}JC{DosDH=D<A>JAC=D~FCEH?EIDBDo{osmeDHADmDHADtAAJAGJ=DHADmloq{ OF. 224 Of. 175 }DE?CAB>GHEHADHAFCADH=>?@ABC=DK=HADFAJD>=BtAJGHEDB=DFGCADuKFrnnFAG{KG{={J nFAGn>=BCJ=IEH=JACAJB={KuKE>E=H=>?@ABC=>=BtAJGJGH=JE=E>AFF=ACAJB=leDGBt=J@EBH=D= >HG=DAJGw>EH=JDbd`bDAD=D>HG=DzzDc`SaYS{
+Seção de Fiscalização 1 de nível de Obras e Projetos superior SENA Qualquer curso
+
+Seção de Manutenção 1 de nível Predial superior
+
+Seção de Bacharelado Planejamento nas áreas de
+
+Estratégico e Gestão Tecnologia da de Projetos Informação Bacharelado
+
+Seção de Aquisições nas áreas de 1 e Contratações de Tecnologia da Soluções de TIC Informação Bacharelado
+
+Seção de Sistemas nas áreas de
+
+STIC Judiciais Tecnologia da Informação Bacharelado
+
+Seção de Sistemas nas áreas de
+
+Administrativos Tecnologia da Informação Bacharelado
+
+Seção de Sistema nas áreas de
+
+Extrajudiciais Tecnologia da Informação 1 Seção de Banco de Bacharelado
+
+Dados nas áreas de Tecnologia da Informação Bacharelado
+
+Seção de Redes e nas áreas de
+
+Comunicação Tecnologia da Informação Bacharelado
+
+Seção de Segurança nas áreas de
+
+de Informação Tecnologia da Informação Bacharelado
+
+Seção de Suporte e nas áreas de
+
+Manutenção Tecnologia da Informação Bacharelado
+
+Seção de Apoio nas áreas de
+
+Tecnológico Tecnologia da Informação 1 Seção de Patrimônio
+
+Seção de Arquivos
+
+Administrativos
+
+Seção de Logística de
+
+Materiais 1 Seção de Compras
+
+Seção de Protocolo
+
+Geral
+
+Seção de Serviços
+
+Gráficos SEAD
+
+Seção de Registro e
+
+Cadastro Funcional
+
+Seção de Acompanhamento e
+
+Avaliação de Desempenho
+
+Seção de Apoio aos
+
+Magistrados
+
+Seção de Análise e
+
+Cálculos
+
+Seção de Execução 1 Orçamentária - TJ e Qualquer curso FERMOJUPI SOF de nível
+
+Seção de Execução superior 1 Orçamentária - CGJ e EJUD
+
+Seção de GABVICOR 1 Organização Processual GABVICOR 1 Seção de Autuação
+
+Seção de Cadastro de
+
+Serviços Judiciais
+
+Seção de Cadastro de
+
+Serviços Cartorários 1 Seção do Arquivo
+
+Seção do Depósito
+
+Judicial 1 Seção de Transportes 1 Seção de Expedientes
+
+Seção de 1 Contabilidade e Controle da CGJ Chefe da Seção de
+
+Contratos da CGJ Chefe da Seção de
+
+Compras da CGJ
+
+Chefe da Seção de Estatísticas e de Indicadores junto à
+
+Coordenação de Planejamento e Modernização
+
+Seção de Metas e
+
+Indicadores GABJACOR Bacharelado 1 Seção de Correição em Direito Qualquer curso VICEPRE 1 Vice-presidência de nível superior Qualquer curso SEJU 1 Seção de nível superior Qualquer curso Central de Mandados 1 de nível - Teresina superior Bacharelado
+
+Seção de Contadoria 1 em Ciências Judicial - Teresina Contábeis DIRFCET Bacharelado
+
+Seção de Apoio em Psicologia
+
+Psicossocial ou Serviço Social
+
+Seção de Qualquer curso 1 Atendimento e de nível Certidões - Teresina superior
+
+Seção de Protocolo e Qualquer curso 1 Distribuição – Campo de nível DIRFINT Maior superior (CAMPO Central de Qualquer curso MAIOR) 1 Mandados- Campo de nível Maior superior
+
+Seção de Protocolo e Qualquer curso 1 Distribuição - de nível DIRFINT Floriano superior (FLORIANO) Qualquer curso Central de Mandados 1 de nível - Floriano superior
+
+Seção de Protocolo e Qualquer curso 1 Distribuição - de nível DIRFINT Parnaíba superior (PARNAÍBA Qualquer curso Central de Mandados 1 de nível - Parnaíba superior Qualquer curso
+
+Seção de Protocolo e 1 de nível Distribuição - Picos DIRFINT superior (PICOS) Qualquer curso Central de Mandados 1 de nível - Picos superior Qualquer curso
+
+Seção de Protocolo e 1 de nível Distribuição - Piripiri DIRFINT superior (PIRIPIRI) Qualquer curso Central de Mandados 1 de nível - Piripiri superior Gabinete de JECCs 32 Magistrado - Juizados Oficial de Especiais Qualquer curso Gabinete de 193 de nível VARAS - 1ª Gabinete de Magistrado 138 superior INST. Magistrado - Varas NUPEMEC 1 NUPEMEC
+
+Secretaria da SECPRE 1 Presidência Gabinete da Vice- VICEPRE 1 Presidência Gabinete do GABCOR 1 Corregedor Gabinete do Vice GABVICOR 1 Corregedor Gabinetes dos GABDES 18 Desembargadores Gabinete do SEGES 1 Secretário de Gestão Estratégica Gabinete da SAJ 1 Secretário de Assuntos Jurídicos Gabinete do SECCOR 1 Secretário da Corregedoria Gabinete do SECGER 1 Secretário Geral Gabinete do Secretário de Oficial de SEAD 1 9 Administração e Gabinete Gestão de Pessoas Gabinete do Secretário de SOF 1 Orçamento e Finanças Gabinete do Secretário de STIC 1 Tecnologia da Informação e Comunicação EJUD - PI 1 Escola Judiciária Gabinete do SEJU 1 Secretário Judiciário Qualquer curso Oficial de 3 TURREC 3 Turmas Recursais de nível Secretaria superior Oficial da VARAS - 1ª Varas de Execução Bacharelado Corregedoria 9 9 INST. Penal em Direito de Presídios Oficial da Bacharelado Audiência de 1 CI 1 Central de Inquéritos em Direito Custódia Distribuidor Judiciário de Distribuição do 1º Bacharelado 1 DIRFCET 1 1º Grau - Grau - Teresina em Direito Teresina Distribuidor FC/01 Distribuição do 2º Bacharelado Judiciário de 1 SEJU 1 Grau em Direito 2º Grau Qualquer curso Gestor de Secretaria da 2 SECCOR 2 de nível Núcleo Corregedoria superior Gabinete dos Bacharelado GABDES 22 Desembargadores em Direito Bacharelado em Direito ou FC/01- Assessor 28 Curso de Nível A Especial Gabinetes da GABPRE 6 Superior na Presidência área de Tecnologia da Informação
+
+Superintendência de Qualquer curso Gerente de 2 SGC 2 Gestão de Contratos e de nível Núcleo Convênios superior Superintendência de SLC 6 Licitações e Qualquer curso Agente de Contratos 8 de nível Contratação Coordenação de superior SECCOR 2 Licitações e Contratos da CGJ Presidente de Superintendência de Comissão de SLC 2 Licitações e Licitação Contratos (será extinto nos termos Qualquer curso do prazo que 3 de nível trata o art. Coordenação de superior 193, inc. II SECCOR 1 Licitações e da Lei Contratos da CGJ Nacional nº 14.333 de 01/04/2021) Comissão de Processo CPPAD - 1º 1 Administrativo - FC/02 GRAU Servidores/Extrajudic Bacharelado Presidente de iais em Direito Comissão de Comissão de Processo 3 Processo
+
+Administrati Administrativo - vo CPPAD - 2º Servidores GRAU Comissão de Processo Qualquer curso
+
+Administrativo - de nível Contratual superior Secretario da Central de CI 1 Central de Inquéritos Inquéritos Secretario de VARAS - 1ª 120 Varas de 1ª Instância Vara INST. Centro Judiciário de Bacharelado Secretario do CEJUSC - 2º Solução de Conflitos 135 1 em Direito ou CEJUSC GRAU e Administração Cidadania - 2º grau Secretario do NUPEMEC 1 NUPEMEC NUPEMEC Centro Judiciário de Secretario do CEJUSC – 1º 12 Solução de Conflitos CEJUSC GRAU e Cidadania - 1º Pregoeiro Superintendência de (será extinto SLC 2 Licitações e nos termos Contratos do prazo que trata o art.
+
+193, inc. II Coordenação de da Lei SECCOR 1 Licitações e Nacional nº Contratos da CGJ 14.333 de Qualquer curso FC/03 01/04/2021) de nível Fórum Central de superior DIRFCET 1 Teresina DIRFINT Secretário Diretoria de Fórum (CAMPO 1 Assistente de 6 de Campo Maior MAIOR) Fórum DIRFINT Diretoria de Fórum
+
+(FLORIANO) de Floriano DIRFINT 1 Diretoria de Fórum
+
+(PARNAÍBA) de Parnaíba DIRFINT Diretoria de Fórum
+
+(PICOS) de Picos DIRFINT Diretoria de Fórum
+
+(PIRIPIRI) de Piripiri Comissão de Processo CPPAD - 1º 2 Administrativo - GRAU Servidores/Extrajudic iais Comissão de Membros da 6 Processo CCPAD 2 Administrativo - CPPAD - 2º Servidores GRAU Comissão de Processo
+
+Administrativo - Contratual Oficial de Secretaria de Tecnologia 5 STIC 5 Tecnologia e da Informação Informação Oficial da Secretaria da 1 SECCOR 1 CEJAI Corregedoria Bacharelado em Direito, Ciências Contábeis, Assistente de Economia, Avaliação de Ciências Governança, Atuariais, Gabinete da Controles 4 GABCOR 4 Engenharia Corregedoria internos e Civil, Gerenciamen Administração to de risco ou Curso de Nível Superior na área de Tecnologia da Informação Oficial (Coronel, Major, Ten. Coronel, FC/PM Capitão, Superintendência de 9 SUSEG 9 Militar I -01 Tenentes) - Segurança Companhia da Guarda do Tribunal de Justiça Subtenente e Sargentos (1º, 2º e 3º)- FC/PM Superintendência de Companhia 35 SUSEG 35 Militar II -02 Segurança da Guarda do Tribunal de Justiça Cabo e Soldado - FC/PM Companhia Superintendência de 109 SUSEG 109 Militar III -03 da Guarda Segurança do Tribunal de Justiça ” (NR)
+
+**Art. 37.** Eventuais despesas decorrentes desta Lei com futuras nomeações correrão à conta das dotações orçamentárias do Poder Judiciário Estadual, condicionadas ao atendimento dos requisitos da Lei de Responsabilidade Fiscal – Lei Complementar nº 101, de 4 de maio de 2000, sendo os cargos e funções providos mediante disponibilidade orçamentária e financeira.
+
+**Art. 38.** Esta Lei Complementar entra em vigor na data de sua publicação. PALÁCIO DE KARNAK, em Teresina (PI), 05 de dezembro de 2022. Maria Regina Sousa Governadora do Estado do Piauí Antônio Rodrigues de Sousa Neto Secretário de Governo OF. 224
+
+PORTARIAS E RESOLUÇÕES
+
+GOVERNO DO ESTADO DO PIAUÍ INSTITUTO DE METROLOGIA DO ESTADO DO PIAUÍ - IMEPI-PI Av. Barão de Gurguéia, nº 3336 - Bairro Tabuleta, Teresina-PI, CEP 64018-450 Telefone - http://www.imepi.pi.gov.br/index.php
+
+Portaria Nº 28, de 14 de novembro de 2022
+
+A DIRETORIA DO INSTITUTO DE METROLOGIA DO ESTADO DO PIAUÍ - IMEPI, no uso de suas atribuições;
+
+CONSIDERANDO a necessidade de ser realizado o Inventário Físico dos Bens Patrimoniais do INMETRO, referente ao exercício de 2022 junto ao Instituto de Metrologia do Estado do Piauí – IMEPI.
+
+CONSIDERANDO o Ofício Circular n.º 17/2022/Diraf-INMETRO datado de 10 de Outubro de 2022, o qual determina a criação de uma Comissão Especial de Inventário para Prestação de Contas dos Bens Móveis do Inmetro - Exercício 2022, que se encontram na responsabilidade do IMEPI.
+
+R E S O L V E:
+
+1. CONSTITUIR uma Comissão Especial composta de 06 (seis) Servidores deste Órgão para realização do Inventário Físico -Contábil, referente à prestação de contas do Exercício de 2022, dos bens Móveis e Imóveis do INMETRO.
+
+2. DESIGNAR o servidor efetivo ANTONIO JOSÉ DOS SANTOS – matrícula n.º 060.013-0, CPF n.º 096.876.533-53 para Presidir a Comissão, tendo como demais membros os (as) Servidores (as): AUREA APARECIDA DE JESUS SOUSA (comissionada) matrícula n.º 339.739-4, CPF n.º 979.350.003-44, JOANA DARC PEREIRA DA SILVA (comissionada) matrícula n.º 339.723-8, CPF n.º 340.647.103-4 ,MARINA CASSIA DA SILVA LUZ (servidora temporária) matrícula n.º 366.596-8, CPF n.º 038.801.973-50, ARIANGELA MARIA SOARES RODRIGUES DE ARAUJO OLIVEIRA (servidora temporária) matrícula n.º 365.541-5, CPF n.º 042.111.903-93 e ODMAR FERREIRA DOS SANTOS (terceirizado) CPF n.º 274.129.623-53.
+
+3. ESTABELECER o prazo até o dia 23/01/2023, para a Comissão apresentar o Inventário a Diretoria do IMEPI. (em virtude do prazo exigido para prestação de contas TCE/PI); e estabelecer também o prazo até 28/02/2023 para apresentação do Relatório Final concluído a Diretoria do IMEPI, com saldo de 31.12.2022.
+
+4. A Comissão de Inventário insttuída deve no mínimo realizar seguintes ações, (conforme ofício circular nº 17/2022/Diraf/Inmetro).
+
+4.1. Verificar a localização física de todos os bens patrimoniais; 4.2. Avaliar o estado de conservação destes bens e classifica-los (em uso, ocioso, recuperável, anteconômico ou irrecuperável); 4.3. Identificar os bens eventualmente não tombados (não incorporados); 4.4. Identificar os bens que eventualmente não possam ser localizados.
+
+5. O Inventário Físico deverá conter as seguintes informações, (conforme ofício circular nº
+
+17/2022/Diraf/Inmetro).
+
+5.1 Número de Patrimônio do INMETRO; 5.2 Descrição do Bem incluindo marca, modelo, localização; 5.3 Classificação do Bem (conforme item 4.2); 5.4 Valor individual do bem, de acordo com o seu registro na contabilidade, Patrimônio.
+
+6. A presente Portaria estará em vigor a partir da data de sua publicação no Diário Oficial Estado - DOE.
+
+REGISTRE-SE, PUBLIQUE-SE E CUMPRA-SE.
+
+Documento assinado eletronicamente por MAYCON DANYLO ARAÚJO MONTEIRO - Mat.0338549-3, Diretor Geral, em 02/12/2022, às 09:24, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
+
+Of. 175

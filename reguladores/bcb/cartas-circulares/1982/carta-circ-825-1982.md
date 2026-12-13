@@ -74,7 +74,7 @@ SEÇÃO: Operações Não Tributáveis – 6 do no item 4-4-3-2, desde que o val
 
 m) de que trata o Decreto-lei nº 949, de 13.10.69, compreendendo os financiamentos concedidos pelo Banco Nacional da Habitação e pelos Fundos de Financiamento para Água e Esgotos, constituídos em convênio com o BNH, bem como os refinanciamentos, por seus agentes financeiros, para implantação ou melhoria dos sistemas de abastecimento de água e de esgotos;
 
-n) contratadas pelo Banco Nacional da Habitação para execução de obras de infra- estrutura e equipamentos comunitários e para programas de desenvolvimento comunitário em conjuntos habitacionais objeto de financiamento do Sistema Financeiro da Habitação;
+n) contratadas pelo Banco Nacional da Habitação para execução de obras de infra-estrutura e equipamentos comunitários e para programas de desenvolvimento comunitário em conjuntos habitacionais objeto de financiamento do Sistema Financeiro da Habitação;
 
 o) de seguro obrigatório, em que seja estipulante o Banco Nacional da Habitação;
 

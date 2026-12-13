@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 249/64 PROCESSO 188
 fonte: "https://sapl.campinas.sp.leg.br/norma/13380"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13380/13380_texto_integral.pdf"
 sha256_fonte: "22689e8a026a41c54907eb4d72936662accb41a6cfffaf38914392dbb6c28642"
-sha256_texto: "260298a4ff69045d641c8fcdaa0cb4c753ff91613219816182272ce82cf18ccd"
+sha256_texto: "eb65d0226395d184ff05fec752f1e3e23dabf534cd8872e6edcb7c5b078a47e5"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE PROF. JOAQUIM OSIAS DE SYLLOS A UMA PRAÇA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Joaquim Osias de Syllos a Praça situada no cruzamento da avenida das Amoreiras com a Rua Amazonas e Avenida 1 da Vila Ângela Marta.
+Artigo 1°- Fica denominada Joaquim Osias de Syllos a Praça situada no cruzamento da avenida das Amoreiras com a Rua Amazonas e Avenida 1 da Vila Ângela Marta.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 23 de dezembro de 1964.
 

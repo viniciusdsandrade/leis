@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11070.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11070/2017"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f765e9f6484015ec853abbe00ab"
 sha256_fonte: "ae6e794f776271a0841f2415be0020d7ab44e96ea2e9a1187a50371e89822407"
-sha256_texto: "d54dc4ca6a6496a33f50144ea79984f4fabc46dd6e2542e4c4428eb12fddcf66"
+sha256_texto: "84571b2ed58a5ba1a833c4d7e8f93ab7e372bd5a1434422d9330ec9c96a29931"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "28 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: as tabelas do anexo de metas fiscais e os gráficos da avaliação atuarial"
 revogada: null
 ---
 
@@ -445,11 +446,15 @@ O Demonstrativo das Metas Anuais - Tabela 1.1 - estabelece a meta de Resultado P
 
 Tabela 1.1
 
+[imagem não transcrita]
+
 O cálculo das projeções foi realizado considerando-se o cenário macroeconômico contido no Projeto de Lei de Diretrizes Orçamentárias para 2018 do governo federal, encaminhado ao Congresso em abril de 2017, cujos parâmetros encontram-se na tabela 1.2.
 
 Tabela 1.2
 
 VARIÁVEIS SELECIONADAS
+
+[imagem não transcrita]
 
 A meta de resultado primário para 2018 é de déficit de R$119 milhões em valores correntes, devendo a receita primária situar-se em torno de R$9.901 milhões e a despesa primária em torno de R$10.020 milhões. Quanto à previsão do resultado nominal para 2018, estima-se um valor de R$134 milhões, tendo em vista a previsão de aumento da dívida contratada decorrente do ingresso de operação de crédito da Caixa Econômica Federal para atender aos programas Pró-Moradia, Pró-Transporte, de operação de crédito para o PMAT, BID DRENURBS e para financiamento de investimentos previstos no Programa de Governo e no Orçamento Participativo.
 
@@ -466,6 +471,8 @@ Em cumprimento aos dispositivos do art. 4º da LC nº 101, de 4 de maio de 2000,
 Dentro desse contexto, foram feitas as projeções anuais das receitas municipais, transferências constitucionais e recursos negociados, calculadas a partir das variáveis mencionadas, conforme a tabela 1.3, para os exercícios de 2018 a 2020.
 
 Tabela 1.3
+
+[imagem não transcrita]
 
 2.1.1 - Imposto sobre Propriedade Territorial Predial e Urbana – IPTU
 
@@ -509,15 +516,15 @@ As transferências correntes são recursos recebidos de outras pessoas de direit
 
 Compõem este grupo as seguintes receitas:
 
-FPM - projeção realizada em função da arrecadação histórica, considerando-se o nível da atividade econômica e a variação da inflação no exercício.
+• FPM - projeção realizada em função da arrecadação histórica, considerando-se o nível da atividade econômica e a variação da inflação no exercício.
 
-ICMS - imposto fortemente afetado pela atividade econômica, tendo como parâmetro para a previsão da receita o nível de crescimento econômico e a variação da inflação no exercício.
+• ICMS - imposto fortemente afetado pela atividade econômica, tendo como parâmetro para a previsão da receita o nível de crescimento econômico e a variação da inflação no exercício.
 
-IPVA - projeção de receita estimada em função do nível de crescimento econômico e da variação da inflação no exercício.
+• IPVA - projeção de receita estimada em função do nível de crescimento econômico e da variação da inflação no exercício.
 
-FUNDEB - previsão realizada em função da arrecadação histórica, considerando-se o comportamento da receita prevista para os impostos que compõem sua base (ICMS, IPVA, FPM, Desoneração LC nº 87/96, IPI e ITR), bem como a projeção de crescimento do número de alunos matriculados no Município, nos ensinos infantil e fundamental.
+• FUNDEB - previsão realizada em função da arrecadação histórica, considerando-se o comportamento da receita prevista para os impostos que compõem sua base (ICMS, IPVA, FPM, Desoneração LC nº 87/96, IPI e ITR), bem como a projeção de crescimento do número de alunos matriculados no Município, nos ensinos infantil e fundamental.
 
-Demais Transferências - As receitas de convênios foram projetadas considerando-se os projetos já formalizados e com previsão de formalização entre a prefeitura e outros entes, tais como governo federal, governo estadual e instituições privadas. Entre as Demais Transferências Correntes, vale destacar a receita de transferência de recursos do Sistema Único de Saúde – SUS, repasse Fundo a Fundo, para atendimentos aos programas de atenção básica, procedimentos de alta e média complexidade e outros programas financiados por repasses regulares e automáticos. Incluem-se também repasses do Fundo Nacional de Assistência Social e do Fundo Nacional do Desenvolvimento da Educação. Todas essas transferências foram projetadas considerando-se o histórico da arrecadação e os parâmetros econômicos já citados.
+• Demais Transferências - As receitas de convênios foram projetadas considerando-se os projetos já formalizados e com previsão de formalização entre a prefeitura e outros entes, tais como governo federal, governo estadual e instituições privadas. Entre as Demais Transferências Correntes, vale destacar a receita de transferência de recursos do Sistema Único de Saúde – SUS, repasse Fundo a Fundo, para atendimentos aos programas de atenção básica, procedimentos de alta e média complexidade e outros programas financiados por repasses regulares e automáticos. Incluem-se também repasses do Fundo Nacional de Assistência Social e do Fundo Nacional do Desenvolvimento da Educação. Todas essas transferências foram projetadas considerando-se o histórico da arrecadação e os parâmetros econômicos já citados.
 
 2.1.10 - Outras Receitas Correntes
 
@@ -540,6 +547,8 @@ Os valores dos grupos de despesas previstas para o triênio estão consolidados 
 Tabela 1.4
 
 TOTAL DAS DESPESAS
+
+[imagem não transcrita]
 
 2.2.1 - Despesas Correntes
 
@@ -567,6 +576,8 @@ A tabela 1.5 apresenta os resultados primários do município de Belo Horizonte 
 
 Tabela 1.5
 
+[imagem não transcrita]
+
 2.4 - Metodologia e Memória de Cálculo para o Resultado Nominal
 
 O Resultado Nominal tem como objetivo medir a evolução da Dívida Fiscal Líquida em um determinado período e representa a diferença entre o saldo da dívida fiscal líquida de um exercício financeiro em relação ao período anterior.
@@ -577,6 +588,8 @@ A metodologia e a memória de cálculo do Resultado Nominal têm como referênci
 
 Tabela 1.6
 
+[imagem não transcrita]
+
 I.2 - Avaliação do Cumprimento das Metas Fiscais do Exercício Anterior
 
 Este demonstrativo visa comparar o resultado efetivamente realizado em 2016 com as metas fixadas na Lei nº 10.837, de 11 de agosto de 2015 – Lei de Diretrizes Orçamentárias para 2016.
@@ -584,6 +597,8 @@ Este demonstrativo visa comparar o resultado efetivamente realizado em 2016 com 
 A tabela 2.1 demonstra essa comparação e destaca as informações referentes às receitas totais e primárias, às despesas totais e primárias, ao resultado primário, ao resultado nominal e à dívida pública consolidada e líquida.
 
 Tabela 2.1
+
+[imagem não transcrita]
 
 A Lei de Diretrizes Orçamentárias para 2016, em seu anexo I-2, estabeleceu que a execução da Lei Orçamentária fosse compatível com a obtenção de um déficit primário de R$97 milhões, segundo os parâmetros econômicos para 2016 de crescimento do PIB, de 1,11% em 2016, e uma inflação de 5,63% ao ano para 2016, projetados pelo Banco Central do Brasil.
 
@@ -605,17 +620,23 @@ A tabela 3.1 apresenta, a preços correntes, o comparativo das metas anuais fixa
 
 Tabela 3.1
 
+[imagem não transcrita]
+
 I.4 - Evolução do Patrimônio Líquido do Município de Belo Horizonte
 
 O demonstrativo do Patrimônio Líquido, Tabela 4.1, tem por finalidade evidenciar a evolução do patrimônio da prefeitura, compreendendo a diferença entre o ativo e o passivo no exercício financeiro, e compõe os dados de todos os órgãos da administração direta e indireta e de empresas dependentes, evidenciando o resultado consolidado e o resultado sem o regime previdenciário.
 
 Tabela 4.1
 
+[imagem não transcrita]
+
 I.5 - Origem e Aplicação dos Recursos Obtidos com a Alienação de Ativos
 
 O demonstrativo a seguir – Tabela 5.1 – tem como finalidade demonstrar a receita de capital oriunda da alienação de ativos, bem como sua aplicação nas despesas de capital nos exercícios de 2014 a 2016, dando transparência à utilização dos recursos obtidos, uma vez que o disposto no art. 44 da Lei de Responsabilidade Fiscal veda a aplicação dessa receita no financiamento de despesa corrente, salvo se destinada por lei ao regime de previdência.
 
 Tabela 5.1
+
+[imagem não transcrita]
 
 I.6 - Avaliação da Situação Financeira e Atuarial do Regime Próprio de Previdência (Art. 4º, § 2º, inciso IV, alínea “a”, da Lei Complementar nº 101/00)
 
@@ -631,15 +652,15 @@ Foi observada a legislação que regulamenta o Sistema de Previdência do Servid
 
 Esse estudo compreende:
 
-Descrição das coberturas existentes e as condições gerais de concessão dos benefícios, bem como os parâmetros atuariais adotados.
+• Descrição das coberturas existentes e as condições gerais de concessão dos benefícios, bem como os parâmetros atuariais adotados.
 
-Descrição das estatísticas do perfil populacional do conjunto de ativos, aposentados e pensionistas.
+• Descrição das estatísticas do perfil populacional do conjunto de ativos, aposentados e pensionistas.
 
-Revisão do plano de custeio previdenciário, bem como a projeção dos montantes necessários para o cumprimento das obrigações.
+• Revisão do plano de custeio previdenciário, bem como a projeção dos montantes necessários para o cumprimento das obrigações.
 
-Análise do equilíbrio atuarial e financeiro do Fufin, verificando se as contribuições praticadas no sistema são suficientes para pagar os compromissos estabelecidos e descrevendo a forma de financiamento do custeio.
+• Análise do equilíbrio atuarial e financeiro do Fufin, verificando se as contribuições praticadas no sistema são suficientes para pagar os compromissos estabelecidos e descrevendo a forma de financiamento do custeio.
 
-Emissão de Parecer conclusivo avaliando a situação atuarial do ente previdenciário.
+• Emissão de Parecer conclusivo avaliando a situação atuarial do ente previdenciário.
 
 A avaliação considera a reestruturação do Regime Próprio de Previdência Social dos Servidores Públicos do Município de Belo Horizonte, definida nos termos da Lei nº 10.362/2011, com características refletidas nos resultados demonstrados.
 
@@ -647,111 +668,111 @@ A avaliação considera a reestruturação do Regime Próprio de Previdência So
 
 Foram consideradas as seguintes bases técnicas:
 
-Taxa real de juros correspondente a 0,00% ao ano;
+• Taxa real de juros correspondente a 0,00% ao ano;
 
-Crescimento salarial de 1,00% ao ano;
+• Crescimento salarial de 1,00% ao ano;
 
-Crescimento de Benefício de 0,00% ao ano;
+• Crescimento de Benefício de 0,00% ao ano;
 
-Rotatividade de 0,00% ao ano;
+• Rotatividade de 0,00% ao ano;
 
-Tábuas biométricas:
+• Tábuas biométricas:
 
-Sobrevivência de Válido: AT-2000 masculina;
+• Sobrevivência de Válido: AT-2000 masculina;
 
-Mortalidade de Válido: AT-2000 masculina;
+• Mortalidade de Válido: AT-2000 masculina;
 
-Entrada em Invalidez: Álvaro Vindas;
+• Entrada em Invalidez: Álvaro Vindas;
 
-Mortalidade de Inválidos: AT-2000 masculina.
+• Mortalidade de Inválidos: AT-2000 masculina.
 
-Foi utilizada família padrão para ativos e aposentados, com um dependente vitalício 3 anos mais novo se titular masculino e 3 anos mais velho se titular feminino;
+• Foi utilizada família padrão para ativos e aposentados, com um dependente vitalício 3 anos mais novo se titular masculino e 3 anos mais velho se titular feminino;
 
-Foi considerada a idade de 26 anos como a idade inicial de contribuição ao primeiro regime previdenciário;
+• Foi considerada a idade de 26 anos como a idade inicial de contribuição ao primeiro regime previdenciário;
 
-Custo administrativo correspondente a 0,10% do total da remuneração, proventos de aposentadorias e de pensões concedidas ao segurados e beneficiários do RPPS, conforme determinado no art. 130 da Lei Municipal nº 10.362/2011. As despesas administrativas do Fufin serão custeadas pelo BHPrev.
+• Custo administrativo correspondente a 0,10% do total da remuneração, proventos de aposentadorias e de pensões concedidas ao segurados e beneficiários do RPPS, conforme determinado no art. 130 da Lei Municipal nº 10.362/2011. As despesas administrativas do Fufin serão custeadas pelo BHPrev.
 
-Estudos realizados com as bases de dados fornecidas pelo RPPS, nos exercícios de 2013 a 2015, indicaram que, a maior parte dos participantes ativos que já alcançaram a elegibilidade não requer o benefício no primeiro momento. Sendo assim, foi considerada a postergação de 3 (três) anos para o início da concessão dos benefícios programados, apontada como mais próxima da realidade da massa de participantes, segundo o comportamento analisado.
+• Estudos realizados com as bases de dados fornecidas pelo RPPS, nos exercícios de 2013 a 2015, indicaram que, a maior parte dos participantes ativos que já alcançaram a elegibilidade não requer o benefício no primeiro momento. Sendo assim, foi considerada a postergação de 3 (três) anos para o início da concessão dos benefícios programados, apontada como mais próxima da realidade da massa de participantes, segundo o comportamento analisado.
 
 3\. DESCRIÇÃO DAS COBERTURAS DO PLANO DE BENEFÍCIOS
 
 O Fundo Financeiro do RPPS de Belo Horizonte, em conformidade com o disposto no artigo 23 da Portaria MPS nº 402/2008, prevê a concessão dos seguintes benefícios:
 
-Quanto ao segurado:
+• Quanto ao segurado:
 
-Aposentadoria por invalidez;
+• Aposentadoria por invalidez;
 
-Aposentadoria compulsória;
+• Aposentadoria compulsória;
 
-Aposentadoria voluntária integral;
+• Aposentadoria voluntária integral;
 
-Aposentadoria voluntária proporcional;
+• Aposentadoria voluntária proporcional;
 
-Aposentadoria especial de professor;
+• Aposentadoria especial de professor;
 
-Aposentadoria especial ao segurado portador de deficiência, ao que exercia atividades de risco ou sob condições que prejudiquem a saúde ou a sua integridade física;
+• Aposentadoria especial ao segurado portador de deficiência, ao que exercia atividades de risco ou sob condições que prejudiquem a saúde ou a sua integridade física;
 
-Licença para tratamento de saúde e por motivo de acidente em serviço;
+• Licença para tratamento de saúde e por motivo de acidente em serviço;
 
-Abono família;
+• Abono família;
 
-Licença-maternidade.
+• Licença-maternidade.
 
-Quanto aos dependentes:
+• Quanto aos dependentes:
 
-Pensão por morte;
+• Pensão por morte;
 
-Auxílio-reclusão.
+• Auxílio-reclusão.
 
-Aposentadoria
+1.1.1 Aposentadoria
 
 Os critérios para concessão de aposentadoria do servidor público têm apresentado alterações com a Reforma da Previdência. As emendas constitucionais (EC) nº 20, de 15/12/98; nº 41, de 19/12/03 e nº 47, de 06/07/05, instituíram novas regras de cálculo e elegibilidade para os benefícios oferecidos pelos Regimes Próprios de Previdência Social.
 
 Com o intuito de facilitar o entendimento, as condições de elegibilidade estão descritas de acordo com a data de admissão do servidor:
 
-*Condições para servidores admitidos até 16/12/98 – Benefícios Proporcionais*
+1.1.1.1 *Condições para servidores admitidos até 16/12/98 – Benefícios Proporcionais*
 
 Os servidores admitidos até 16 de dezembro de 1998 podem optar pela aposentadoria voluntária e proporcional, denominada regra de transição. Nesse caso, será necessário cumprir o seguinte:
 
-53 anos de idade e 35 anos de contribuição, se homem;
+• 53 anos de idade e 35 anos de contribuição, se homem;
 
-48 anos de idade e 30 anos de contribuição, se mulher.
+• 48 anos de idade e 30 anos de contribuição, se mulher.
 
 Essa regra exige o cumprimento do tempo adicional de contribuição (também conhecido como pedágio) de 20,00%, calculado com base no tempo faltante para aposentadoria contado em 16/12/98.
 
 Os professores que se aposentarem exclusivamente com tempo de efetivo exercício na função de magistério, tem direito a um bônus, 17,00% para o homem e 20,00% para a mulher, calculado com base no tempo faltante para aposentadoria contado em 16/12/98.
 
-*Condições para servidores admitidos até 16/12/98 – Benefícios Integrais*
+1.1.1.2 *Condições para servidores admitidos até 16/12/98 – Benefícios Integrais*
 
 A EC 47 traz nova regra de transição para a aposentadoria voluntária, destinada aos servidores que ingressaram no serviço público até 16/12/98. Nessa regra os benefícios são integrais, correspondentes à totalidade da remuneração do servidor no cargo efetivo em que se der a aposentadoria. Nesse caso, será necessário cumprir:
 
-35 anos de contribuição, se homem, e 30 anos de contribuição, se mulher;
+• 35 anos de contribuição, se homem, e 30 anos de contribuição, se mulher;
 
-Idade mínima resultante da redução de 1 ano, relativamente aos limites de 60 anos para homem e 55 anos para mulher, para cada ano de contribuição que exceder a condição prevista no item acima.
+• Idade mínima resultante da redução de 1 ano, relativamente aos limites de 60 anos para homem e 55 anos para mulher, para cada ano de contribuição que exceder a condição prevista no item acima.
 
-25 anos de efetivo exercício no serviço público, 15 anos de carreira e 5 anos no cargo em que se der a aposentadoria.
+• 25 anos de efetivo exercício no serviço público, 15 anos de carreira e 5 anos no cargo em que se der a aposentadoria.
 
-*Condições para servidores admitidos entre 16/12/98 e 31/12/03*
+1.1.1.3 *Condições para servidores admitidos entre 16/12/98 e 31/12/03*
 
 Esses servidores têm direito à aposentadoria com benefício integral à totalidade de sua remuneração. Para tanto, será necessário cumprir simultaneamente:
 
-60 anos de idade e 35 de contribuição, se homem, e 55 anos de idade e 30 anos de contribuição, se mulher.
+• 60 anos de idade e 35 de contribuição, se homem, e 55 anos de idade e 30 anos de contribuição, se mulher.
 
-20 anos de efetivo serviço público.
+• 20 anos de efetivo serviço público.
 
-10 anos de carreira e 5 anos de efetivo exercício no cargo em que se der a aposentadoria.
+• 10 anos de carreira e 5 anos de efetivo exercício no cargo em que se der a aposentadoria.
 
 Os professores que se aposentarem exclusivamente com tempo de efetivo exercício na função de magistério, tem direito a uma redução de 5 anos na idade mínima e no tempo de contribuição.
 
-Aposentadoria por Invalidez
+1.1.2 Aposentadoria por Invalidez
 
 Benefício concedido ao servidor considerado incapaz de forma permanente, de exercer suas atividades no trabalho.
 
-Licença para tratamento de saúde ou por motivo de acidente em serviço
+1.1.3 Licença para tratamento de saúde ou por motivo de acidente em serviço
 
 Benefício concedido ao servidor incapacitado de trabalhar seja por doença ou acidente, por mais de 15 dias consecutivos.
 
-Abono Família
+1.1.4 Abono Família
 
 Benefício concedido ao servidor com salário mensal de até R$1.292,43 que possua filhos de até 14 anos ou filho inválido de qualquer idade.
 
@@ -759,15 +780,15 @@ O valor do benefício será de R$44,09 por filho menor de 14 anos ou filho invá
 
 Para o servidor com salário superior a R$859,88 e inferior a R$1.212,64, o valor do benefício será de R$31,07 para cada filho menor de 14 anos ou filho inválido de qualquer idade.
 
-Licença Maternidade
+1.1.5 Licença Maternidade
 
 Benefício concedido à servidora nos 120 dias que ficar afastada do trabalho por causa do parto. O benefício foi estendido também para as mães adotivas. Nos casos de adoção, o benefício será de 120 dias se a criança tiver até um ano de idade, 60 dias se a criança tiver de um a quatro anos de idade e 30 dias se a criança tiver de quatro a oito anos de idade.
 
-Pensão por Morte
+1.1.6 Pensão por Morte
 
 Benefício concedido ao(s) dependente(s) em decorrência do falecimento do ativo ou aposentado.
 
-Auxílio Reclusão
+1.1.7 Auxílio Reclusão
 
 Benefício concedido ao(s) dependente(s) do servidor recolhido à prisão desde que ele não esteja recebendo salário, auxílio doença, aposentadoria ou abono de permanência em serviço.
 
@@ -797,11 +818,13 @@ Há uma redução no número de segurados ativos quando se compara o ano de 2001
 
 Gráfico 1 – Quantidade de Segurados em 2016
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016
 
 A proporção de ativos em relação ao número de aposentados e pensionistas tende a diminuir no futuro, motivado pelo fechamento do plano a novos servidores e aumento da sobrevida dos segurados, que se reflete tão somente nos grupos de inativos e de pensionistas.
 
-Dos Ativos
+1.1.8 Dos Ativos
 
 O perfil estatístico da população é um fator que influencia diretamente na apuração do custeio previdenciário. Isso ocorre devido ao fato de a legislação previdenciária brasileira considerar critérios diferenciados para a concessão de benefícios de determinado grupo, como ocorre com as mulheres, que têm direito à redução no tempo de contribuição e idade mínima exigidos para a aposentadoria. O mesmo ocorre com os professores, de ambos os sexos, que também têm direito a redução.
 
@@ -809,119 +832,27 @@ O perfil estatístico do grupo de ativos do Fufin é apresentado como segue:
 
 Tabela 2 – Participantes Ativos por Tipo de Entidade
 
-<table>   <tbody>     <tr>       <td>         <p> Entidade</p>       </td>       <td>         <p>Masculino</p>       </td>       <td>         <p>Feminino</p>       </td>     </tr>   </tbody> </table>
-
-Qtde | Remuneração Média (R$) | Idade Média | Qtde | Remuneração Média (R$) | Idade Média | | PBH – 0001
-
-6.082
-
-4.353,18
-
-46
-
-116.970
-
-3.998,44
-
-48
-
-CMBH – 0002
-
-82
-
-12.223,21
-
-47
-
-1163
-
-13.078,81
-
-48
-
-HOB – 6000
-
-248
-
-3.748,01
-
-41
-
-6676
-
-3.015,00
-
-40
-
-FZB – 0013
-
-78
-
-2.678,02
-
-45
-
-555
-
-3.411,33
-
-44
-
-FPM – 0014
-
-14
-
-3.640,35
-
-42
-
-118
-
-4.202,06
-
-38
-
-FMC – 0015
-
-52
-
-3.853,28
-
-39
-
-558
-
-4.699,24
-
-39
-
-TOTAL
-
-6.556
-
-4.403,31
-
-45
-
-117.940
-
-4.044,55
-
-48
+<table> <tbody> <tr> <td rowspan="2">   <p>Entidade</p> </td> <td colspan="3">   <p>Masculino</p> </td> <td colspan="4">   <p>Feminino</p> </td> </tr> <tr> <td>   <p>Qtde</p> </td> <td>   <p>Remuneração Média (R$)</p> </td> <td>   <p>Idade Média</p> </td> <td>   <p>Qtde</p> </td> <td>   <p>Remuneração Média (R$)</p> </td> <td>   <p>Idade Média</p> </td> </tr> <tr> <td>   <p>PBH – 0001</p> </td> <td>   <p>6.082</p> </td> <td>   <p>4.353,18</p> </td> <td>   <p>46</p> </td> <td>   <p>116.970</p> </td> <td>   <p>3.998,44</p> </td> <td>   <p>48</p> </td> </tr> <tr> <td>   <p>CMBH – 0002</p> </td> <td>   <p>82</p> </td> <td>   <p>12.223,21</p> </td> <td>   <p>47</p> </td> <td>   <p>1163</p> </td> <td>   <p>13.078,81</p> </td> <td>   <p>48</p> </td> </tr> <tr> <td>   <p>HOB – 6000</p> </td> <td>   <p>248</p> </td> <td>   <p>3.748,01</p> </td> <td>   <p>41</p> </td> <td>   <p>6676</p> </td> <td>   <p>3.015,00</p> </td> <td>   <p>40</p> </td> </tr> <tr> <td>   <p>FZB – 0013</p> </td> <td>   <p>78</p> </td> <td>   <p>2.678,02</p> </td> <td>   <p>45</p> </td> <td>   <p>555</p> </td> <td>   <p>3.411,33</p> </td> <td>   <p>44</p> </td> </tr> <tr> <td>   <p>FPM – 0014</p> </td> <td>   <p>14</p> </td> <td>   <p>3.640,35</p> </td> <td>   <p>42</p> </td> <td>   <p>118</p> </td> <td>   <p>4.202,06</p> </td> <td>   <p>38</p> </td> </tr> <tr> <td>   <p>FMC – 0015</p> </td> <td>   <p>52</p> </td> <td>   <p>3.853,28</p> </td> <td>   <p>39</p> </td> <td>   <p>558</p> </td> <td>   <p>4.699,24</p> </td> <td>   <p>39</p> </td> </tr> <tr> <td>   <p>TOTAL</p> </td> <td>   <p>6.556</p> </td> <td>   <p>4.403,31</p> </td> <td>   <p>45</p> </td> <td>   <p>117.940</p> </td> <td>   <p>4.044,55</p> </td> <td>   <p>48</p> </td> </tr> </tbody> </table>
 
 Fonte: Base de dados de agosto de 2016
 
 Gráfico 2 – Ativos por Sexo e Carreira
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016
 
 Gráfico 3 – Ativos por Faixa Etária
+
+[imagem não transcrita]
 
 Fonte: Base de dados de agosto de 2016
 
 Verifica-se que a maioria dos ativos se encontra na faixa etária entre 46 e 55 anos. O gráfico reflete a característica de um plano maduro. Com a interrupção de ingressos, a trajetória nos próximos exercícios é a eliminação da faixa etária de 18 a 25 anos.
 
 Gráfico 4 – Ativos por Tempo de Serviço PBH
+
+[imagem não transcrita]
 
 Fonte: Base de dados de agosto de 2016
 
@@ -930,6 +861,8 @@ Mais de 40% dos ativos têm tempo de serviço público inferior a 10 anos, o que
 O gráfico a seguir discrimina as estatísticas relacionadas à remuneração dos servidores.
 
 Gráfico 5 – Ativos por Faixa de Remuneração
+
+[imagem não transcrita]
 
 Fonte: Base de dados de agosto de 2016
 
@@ -945,11 +878,13 @@ Fonte: Base de dados de agosto de 2016
 
 Gráfico 6 – Ativos por Ano de Aposentadoria
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016
 
 Aproximadamente 49,9% dos servidores ativos irão se aposentar nos próximos 7 anos.
 
-Dos Aposentados
+1.1.9 Dos Aposentados
 
 O grupo de aposentados está distribuído da seguinte forma:
 
@@ -963,59 +898,19 @@ Os dados apontam para um número maior de segurados do sexo feminino, representa
 
 Tabela 5 – Aposentados por Tipo de Entidade
 
-<table> <tbody> <tr> <td>   <p> </p> </td> <td>   <p>Masculino</p> </td> <td>   <p>Feminino</p> </td> </tr> </tbody> </table>
-
-Qtde | Benefício Médio (R$) | Idade Média | Qtde | Benefício Médio (R$) | Idade Média | | PBH – 0001
-
-2.789
-
-4.412,61
-
-71,94
-
-110.094
-
-4.090,36
-
-65,27
-
-CMBH – 0002
-
-28
-
-0,00
-
-0,00
-
-337
-
-12.482,19
-
-75,41
-
-TOTAL
-
-2.817
-
-4.487,17
-
-72
-
-110.131
-
-4.121,01
-
-65
+<table> <tbody> <tr> <td rowspan="2">   <p><br></p> </td> <td colspan="3">   <p>Masculino</p> </td> <td colspan="3">   <p>Feminino</p> </td> </tr> <tr> <td>   <p>Qtde</p> </td> <td>   <p>Benefício Médio (R$)</p> </td> <td>   <p>Idade Média</p> </td> <td>   <p>Qtde</p> </td> <td>   <p>Benefício Médio (R$)</p> </td> <td>   <p>Idade Média</p> </td> </tr> <tr> <td>   <p>PBH – 0001</p> </td> <td>   <p>2.789</p> </td> <td>   <p>4.412,61</p> </td> <td>   <p>71,94</p> </td> <td>   <p>110.094</p> </td> <td>   <p>4.090,36</p> </td> <td>   <p>65,27</p> </td> </tr> <tr> <td>   <p>CMBH – 0002</p> </td> <td>   <p>28</p> </td> <td>   <p>0,00</p> </td> <td>   <p>0,00</p> </td> <td>   <p>337</p> </td> <td>   <p>12.482,19</p> </td> <td>   <p>75,41</p> </td> </tr> <tr> <td>   <p>TOTAL</p> </td> <td>   <p>2.817</p> </td> <td>   <p>4.487,17</p> </td> <td>   <p>72</p> </td> <td>   <p>110.131</p> </td> <td>   <p>4.121,01</p> </td> <td>   <p>65</p> </td> </tr> </tbody> </table>
 
 Fonte: Base de dados de agosto de 2016
 
 Gráfico 7 – Aposentados por Faixa de Benefício
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016
 
 De acordo com a análise do gráfico, mais de 56% dos beneficiários recebem benefício de até R$3.970,02.
 
-Dos Pensionistas
+1.1.10 Dos Pensionistas
 
 O grupo de pensionistas está distribuído da seguinte maneira:
 
@@ -1028,6 +923,8 @@ Fonte: Base de dados de agosto de 2016
 As mulheres representam quase 80% do total de pensionistas.
 
 Gráfico 8 – Pensionistas por Faixa de Benefício
+
+[imagem não transcrita]
 
 Fonte: Base de dados de agosto de 2016
 
@@ -1127,93 +1024,93 @@ Foi observada a legislação que regulamenta o Sistema de Previdência do Servid
 
 São objetivos específicos deste estudo:
 
-Descrever as coberturas existentes e as condições gerais de concessão dos benefícios, bem como os parâmetros atuariais adotados.
+• Descrever as coberturas existentes e as condições gerais de concessão dos benefícios, bem como os parâmetros atuariais adotados.
 
-Descrever as estatísticas do perfil populacional do conjunto de ativos, aposentados e pensionistas.
+• Descrever as estatísticas do perfil populacional do conjunto de ativos, aposentados e pensionistas.
 
-Calcular o plano de custeio previdenciário, bem como as reservas necessárias para o cumprimento das obrigações.
+• Calcular o plano de custeio previdenciário, bem como as reservas necessárias para o cumprimento das obrigações.
 
-Analisar o equilíbrio atuarial e financeiro do BHPrev, verificando se as contribuições praticadas no sistema são suficientes para pagar os compromissos estabelecidos e descrevendo a forma de financiamento do custeio.
+• Analisar o equilíbrio atuarial e financeiro do BHPrev, verificando se as contribuições praticadas no sistema são suficientes para pagar os compromissos estabelecidos e descrevendo a forma de financiamento do custeio.
 
-Emitir Parecer conclusivo avaliando a situação atuarial do ente previdenciário.
+• Emitir Parecer conclusivo avaliando a situação atuarial do ente previdenciário.
 
 2\. PARÂMETROS TÉCNICOS ATUARIAIS
 
 Foram consideradas neste estudo as seguintes bases técnicas:
 
-Taxa real de juros correspondente a 4,5% ao ano;
+• Taxa real de juros correspondente a 4,5% ao ano;
 
-Crescimento salarial de 1,00% ao ano;
+• Crescimento salarial de 1,00% ao ano;
 
-Crescimento de Benefício de 0% ao ano;
+• Crescimento de Benefício de 0% ao ano;
 
-Rotatividade de 0% ao ano;
+• Rotatividade de 0% ao ano;
 
-Tábuas biométricas:
+• Tábuas biométricas:
 
-Sobrevivência de Válido: AT-2000 masculina;
+• Sobrevivência de Válido: AT-2000 masculina;
 
-Mortalidade de Válido: AT-2000 masculina;
+• Mortalidade de Válido: AT-2000 masculina;
 
-Entrada em Invalidez: Álvaro Vindas;
+• Entrada em Invalidez: Álvaro Vindas;
 
-Mortalidade de Inválidos: AT-2000 masculina.
+• Mortalidade de Inválidos: AT-2000 masculina.
 
-Composição Familiar:
+• Composição Familiar:
 
-família informada para assistidos.
+• família informada para assistidos.
 
-servidor em atividade, 2 anos mais velho que o cônjuge feminino, com apenas um dependente vitalício.
+• servidor em atividade, 2 anos mais velho que o cônjuge feminino, com apenas um dependente vitalício.
 
-servidora em atividade, 3 anos mais nova que o cônjuge masculino, com apenas um dependente vitalício.
+• servidora em atividade, 3 anos mais nova que o cônjuge masculino, com apenas um dependente vitalício.
 
-Custo administrativo correspondente a 0,10% do total da remuneração, proventos de aposentadorias e de pensões concedidas ao segurados e beneficiários do RPPS, conforme determinado no art. 130 da Lei Municipal nº 10.362/2011.
+• Custo administrativo correspondente a 0,10% do total da remuneração, proventos de aposentadorias e de pensões concedidas ao segurados e beneficiários do RPPS, conforme determinado no art. 130 da Lei Municipal nº 10.362/2011.
 
 3\. DESCRIÇÃO DAS COBERTURAS DO PLANO DE BENEFÍCIOS
 
 O Fundo Previdenciário do RPPS de Belo Horizonte, em conformidade com o disposto no artigo 23 da Portaria MPS nº 402/2008, prevê a concessão dos seguintes benefícios:
 
-Quanto ao segurado:
+• Quanto ao segurado:
 
-Aposentadoria por invalidez;
+• Aposentadoria por invalidez;
 
-Aposentadoria compulsória;
+• Aposentadoria compulsória;
 
-Aposentadoria voluntária integral;
+• Aposentadoria voluntária integral;
 
-Aposentadoria voluntária proporcional;
+• Aposentadoria voluntária proporcional;
 
-Aposentadoria especial de professor;
+• Aposentadoria especial de professor;
 
-Aposentadoria especial ao segurado portador de deficiência, ou que exercia atividades de risco ou sob condições que prejudiquem a saúde ou a sua integridade física;
+• Aposentadoria especial ao segurado portador de deficiência, ou que exercia atividades de risco ou sob condições que prejudiquem a saúde ou a sua integridade física;
 
-Licença para tratamento de saúde e por motivo de acidente em serviço;
+• Licença para tratamento de saúde e por motivo de acidente em serviço;
 
-Abono família;
+• Abono família;
 
-Licença-maternidade.
+• Licença-maternidade.
 
-Quanto aos dependentes:
+• Quanto aos dependentes:
 
-Pensão por morte;
+• Pensão por morte;
 
-Auxílio-reclusão.
+• Auxílio-reclusão.
 
-APOSENTADORIA
+1.1 APOSENTADORIA
 
 Os critérios para concessão de aposentadoria do servidor público têm apresentado alterações com a Reforma da Previdência. As emendas constitucionais (EC) nº 20, de 15/12/98, nº 41, de 19/12/03 e nº 47, de 06/07/05, instituíram novas regras de cálculo e elegibilidade para os benefícios oferecidos pelos Regimes Próprios de Previdência Social.
 
 O Fundo Previdenciário BHPrev é composto pelos servidores admitidos a partir de 31 de dezembro de 2011. As condições de elegibilidade aplicadas neste estudo são decorrentes da Lei nº 10.362/2011, que cria o Fundo.
 
-APOSENTADORIA POR INVALIDEZ
+1.2 APOSENTADORIA POR INVALIDEZ
 
 Benefício concedido ao servidor considerado incapaz, de forma irreversível, de exercer suas atividades no trabalho.
 
-LICENÇA PARA TRATAMENTO DE SAÚDE OU POR MOTIVO DE ACIDENTE EM SERVIÇO
+1.3 LICENÇA PARA TRATAMENTO DE SAÚDE OU POR MOTIVO DE ACIDENTE EM SERVIÇO
 
 Benefício concedido ao servidor incapacitado de trabalhar seja por doença ou acidente, por mais de 15 dias consecutivos.
 
-ABONO FAMÍLIA
+1.4 ABONO FAMÍLIA
 
 Benefício concedido ao servidor com salário mensal de até R$1.292,43 que possua filhos de até 14 anos ou filho inválido de qualquer idade.
 
@@ -1221,15 +1118,15 @@ O valor do benefício será de R$44,09 por filho menor de 14 anos ou filho invá
 
 Para o servidor com salário superior a R$ 859,88 e inferior a R$1.292,44, o valor do benefício será de R$31,07 para cada filho menor de 14 anos ou filho inválido de qualquer idade.
 
-LICENÇA MATERNIDADE
+1.5 LICENÇA MATERNIDADE
 
 Benefício concedido à servidora nos 120 dias que ficar afastada do trabalho por causa do parto. O benefício foi estendido também para as mães adotivas. Nos casos de adoção, o benefício será de 120 dias se a criança tiver até um ano de idade, 60 dias se a criança tiver de um a quatro anos de idade e 30 dias se a criança tiver de quatro a oito anos de idade.
 
-PENSÃO POR MORTE
+1.6 PENSÃO POR MORTE
 
 Benefício concedido ao(s) dependente(s) em decorrência do falecimento do ativo ou aposentado.
 
-AUXÍLIO RECLUSÃO
+1.7 AUXÍLIO RECLUSÃO
 
 Benefício concedido ao(s) dependente(s) do servidor recolhido à prisão desde que ele não esteja recebendo salário, auxílio doença, aposentadoria ou abono de permanência em serviço e que seu salário seja igual ou inferior a R$ 1.212,64.
 
@@ -1255,7 +1152,7 @@ Tabela 7 - Conjunto Populacional BHPrev
 
 Fonte: Base de dados de agosto de 2014, agosto de 2015 e agosto de 2016.
 
-Dos Ativos
+1.7.1 Dos Ativos
 
 O perfil estatístico da população é um fator que influencia diretamente na apuração do custeio previdenciário. Isso ocorre devido ao fato de a legislação previdenciária brasileira considerar critérios diferenciados para a concessão de benefícios de determinado grupo, como ocorre com as mulheres, que têm direito à redução no tempo de contribuição e idade mínima, exigidos para a aposentadoria. O mesmo ocorre com os professores, de ambos os sexos, que também têm direito a redução.
 
@@ -1263,95 +1160,13 @@ O perfil estatístico do grupo de ativos do BHPrev é apresentado como segue:
 
 Tabela 8 - Participantes Ativos por Tipo de Entidade
 
-<table> <tbody> <tr> <td> <p> </p> </td> <td> <p>Masculino</p> </td> <td> <p>Feminino</p> </td> </tr> </tbody> </table>
-
-Qtde | Remuneração Média | Idade Média | Qtde | Remuneração Média | Idade Média | | CMBH – 0002
-
-25
-
-R$ 5.361,13
-
-36
-
-17
-
-R$ 5.186,80
-
-37
-
-FMC – 0015
-
-15
-
-R$ 3.606,89
-
-41
-
-43
-
-R$ 3.682,78
-
-41
-
-FMP – 0014
-
-5
-
-R$ 3.617,15
-
-43
-
-10
-
-R$ 4.226,05
-
-40
-
-HOB – 6000
-
-126
-
-R$ 3.309,47
-
-36
-
-453
-
-R$ 2.469,79
-
-36
-
-PBH – 0001
-
-1.159
-
-R$ 3.568,02
-
-37
-
-8.256
-
-R$ 2.114,01
-
-39
-
-TOTAL
-
-1.330
-
-R$ 3.577,85
-
-37
-
-8.779
-
-R$ 2.148,41
-
-38
+<table> <tbody> <tr> <td rowspan="2">   <p><br></p> </td> <td colspan="4">   <p>Masculino</p> </td> <td colspan="2">   <p>Feminino</p> </td> </tr> <tr> <td>   <p>Qtde</p> </td> <td>   <p>Remuneração Média</p> </td> <td>   <p>Idade Média</p> </td> <td>   <p>Qtde</p> </td> <td>   <p>Remuneração Média</p> </td> <td>   <p>Idade Média</p> </td> </tr> <tr> <td>   <p>CMBH – 0002</p> </td> <td>   <p>25</p> </td> <td>   <p>R$ 5.361,13</p> </td> <td>   <p>36</p> </td> <td>   <p>17</p> </td> <td>   <p>R$ 5.186,80</p> </td> <td>   <p>37</p> </td> </tr> <tr> <td>   <p>FMC – 0015</p> </td> <td>   <p>15</p> </td> <td>   <p>R$ 3.606,89</p> </td> <td>   <p>41</p> </td> <td>   <p>43</p> </td> <td>   <p>R$ 3.682,78</p> </td> <td>   <p>41</p> </td> </tr> <tr> <td>   <p>FMP – 0014</p> </td> <td>   <p>5</p> </td> <td>   <p>R$ 3.617,15</p> </td> <td>   <p>43</p> </td> <td>   <p>10</p> </td> <td>   <p>R$ 4.226,05</p> </td> <td>   <p>40</p> </td> </tr> <tr> <td>   <p>HOB – 6000</p> </td> <td>   <p>126</p> </td> <td>   <p>R$ 3.309,47</p> </td> <td>   <p>36</p> </td> <td>   <p>453</p> </td> <td>   <p>R$ 2.469,79</p> </td> <td>   <p>36</p> </td> </tr> <tr> <td>   <p>PBH – 0001</p> </td> <td>   <p>1.159</p> </td> <td>   <p>R$ 3.568,02</p> </td> <td>   <p>37</p> </td> <td>   <p>8.256</p> </td> <td>   <p>R$ 2.114,01</p> </td> <td>   <p>39</p> </td> </tr> <tr> <td>   <p>TOTAL</p> </td> <td>   <p>1.330</p> </td> <td>   <p>R$ 3.577,85</p> </td> <td>   <p>37</p> </td> <td>   <p>8.779</p> </td> <td>   <p>R$ 2.148,41</p> </td> <td>   <p>38</p> </td> </tr> </tbody> </table>
 
 Fonte: Base de dados de agosto de 2016
 
 Gráfico 9 – Ativos por Sexo e Carreira
+
+[imagem não transcrita]
 
 Fonte: Base de dados de agosto de 2016.
 
@@ -1359,17 +1174,23 @@ As servidoras professoras representam mais de 58% da população. Os demais ativ
 
 Gráfico 10 – Ativos por Faixa Etária
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016.
 
 Há maior concentração de segurados ativos nas faixas etárias até 40 anos. Esse comportamento é justificado pela recente criação do Plano e de novas admissões à PBH.
 
 Gráfico 11 – Número de Admissões por Tempo de Plano
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016.
 
 O BHPrev contempla apenas ativos admitidos após 31/12/2011, razão pela qual a maioria dos segurados do plano possuem tempo de serviço igual ou superior a 3 anos na data base.
 
 Gráfico 12 – Ativos por Faixa de Remuneração
+
+[imagem não transcrita]
 
 Fonte: Base de dados de agosto de 2016
 
@@ -1385,11 +1206,13 @@ Fonte: Base de dados de agosto de 2016
 
 Gráfico 13 – Ativos por Ano de Aposentadoria
 
+[imagem não transcrita]
+
 Fonte: Base de dados de agosto de 2016
 
 As expectativas de aposentação concentram-se entre os anos de 2024 e 2029.
 
-Dos Aposentados e Pensionistas
+1.7.2 Dos Aposentados e Pensionistas
 
 O perfil estatístico consolidado dos aposentados é visualizado na tabela a seguir:
 
@@ -1411,11 +1234,11 @@ Fonte: Base de dados de agosto de 2016
 
 Para o cálculo do custeio previdenciário foram adotados os seguintes regimes de financiamento:
 
-Aposentadorias (por idade, tempo de contribuição e compulsória) e Reversão de Aposentadoria do Ativo em Pensão por Morte: Regime de Capitalização – Método Crédito Unitário Projetado. Nesse método é estabelecido um custo através da conjugação do valor presente dos benefícios dos segurados ativos e o tempo de serviço passado.
+• Aposentadorias (por idade, tempo de contribuição e compulsória) e Reversão de Aposentadoria do Ativo em Pensão por Morte: Regime de Capitalização – Método Crédito Unitário Projetado. Nesse método é estabelecido um custo através da conjugação do valor presente dos benefícios dos segurados ativos e o tempo de serviço passado.
 
-Aposentadoria por Invalidez, Reversão de Aposentadoria por Invalidez em Pensão por Morte e Pensão por Morte de Servidores em Atividade: Regime de Repartição de Capitais de Cobertura (RCC). Nesse regime as contribuições arrecadadas pelos servidores e a Prefeitura no período devem ser suficientes para arcar com as despesas futuras dos benefícios que se iniciaram nesse mesmo período.
+• Aposentadoria por Invalidez, Reversão de Aposentadoria por Invalidez em Pensão por Morte e Pensão por Morte de Servidores em Atividade: Regime de Repartição de Capitais de Cobertura (RCC). Nesse regime as contribuições arrecadadas pelos servidores e a Prefeitura no período devem ser suficientes para arcar com as despesas futuras dos benefícios que se iniciaram nesse mesmo período.
 
-Auxílios: Regime de Repartição Simples (RS). Nesse regime, também conhecido como “regime de caixa” as contribuições arrecadadas pelos servidores e Governo no período devem ser suficientes para arcar com as despesas nesse mesmo período. Os auxílios pagos pelo BHPrev serão ressarcidos pelo Ente público, conforme § 3º do art. 23 da Lei Municipal nº 10.362/2011.
+• Auxílios: Regime de Repartição Simples (RS). Nesse regime, também conhecido como “regime de caixa” as contribuições arrecadadas pelos servidores e Governo no período devem ser suficientes para arcar com as despesas nesse mesmo período. Os auxílios pagos pelo BHPrev serão ressarcidos pelo Ente público, conforme § 3º do art. 23 da Lei Municipal nº 10.362/2011.
 
 Cumpre ressaltar que as alíquotas praticadas atualmente estão em conformidade com a legislação previdenciária, que prevê limites para as contribuições do ente e dos servidores. Assim, atendendo ao disposto no artigo 10 da Lei Federal nº 10.887 de 21 de junho de 2004, a contribuição praticada pelo Governo Municipal atende aos requisitos de ser superior ao valor da contribuição do servidor e não superior ao dobro dessa contribuição. Conforme a Lei Municipal nº 10.362/2011, o ente público contribui com 22,00%.
 
@@ -1517,6 +1340,10 @@ Este relatório é parte complementar do DRAA – Demonstrativo dos Resultados d
 
 Belo Horizonte, 28 de abril de 2017.
 
+[imagem não transcrita]
+
+[imagem não transcrita]
+
 I.7 - Demonstrativo da Estimativa e Compensação da Renúncia de Receita
 
 Este demonstrativo atende ao disposto no art. 4º, § 2º, inciso V, da Lei de Responsabilidade Fiscal e apresenta os benefícios fiscais concedidos, considerando que, conforme o art. 14, § 1º, da LRF, “a renúncia compreende anistia, remissão, subsídio, crédito presumido, concessão de isenção em caráter não geral, alteração de alíquota ou modificação de base de cálculo que implique redução discriminada de tributos ou contribuições, e outros benefícios que correspondam a tratamento diferenciado”.
@@ -1528,6 +1355,8 @@ As remissões estão avaliadas em cerca de R$ 2,8 milhões.
 As isenções respondem por, aproximadamente, R$19 milhões anuais da renúncia fiscal. Os benefícios fiscais concedidos por meio do IPTU estão estimados em R$1,3 milhões, e, mediante o ITBI, em R$5,7 milhões, e os incentivos à cultura poderão chegar a R$12 milhões.
 
 O desconto concedido pela antecipação do pagamento do IPTU está estimado em R$48,6 milhões, referentes tanto à antecipação total ou de parcelas do imposto.
+
+[imagem não transcrita]
 
 I.8 - Margem de Expansão das Despesas Obrigatórias de Caráter Continuado
 
@@ -1542,6 +1371,8 @@ Seguindo interpretação do governo federal, entende-se que a efetivação desse
 Baseado no entendimento do aumento da arrecadação para fins de apuração do acréscimo das despesas obrigatórias, estima-se um aumento permanente de receita de R$ 160,6 milhões, sendo já parcialmente consumida no estabelecimento da meta fiscal referente à despesa, gerando uma margem líquida de expansão de R$ 12,4 milhões.
 
 Tabela 8.1
+
+[imagem não transcrita]
 
 ANEXO II  
 DOS RISCOS FISCAIS
@@ -1564,6 +1395,8 @@ Os riscos fiscais advindos do estoque da dívida pública estão sob controle, n
 
 Do ponto de vista das ações judiciais trabalhistas e fiscais, existe um passivo contingente, em decorrência de demandas em tramitação, que provocará impacto nos cofres públicos municipais. Contudo, a incerteza de que naturalmente se reveste o resultado efetivo de tais demandas e a consequente repercussão nos cofres públicos municipais leva à estimativa de passivo meramente eventual, cujo caráter por si torna sua mensuração difícil e imprecisa.
 
+[imagem não transcrita]
+
 *Conforme a Portaria MPS n° 403/2008, a taxa real de crescimento da remuneração ao longo da carreira deve ser, no mínimo, 1,00% ao ano.*
 
 *De acordo com o disposto na Portaria MPS nº 403/2008 a taxa de administração permitida será de até dois pontos percentuais do valor total das remunerações, proventos e pensões dos segurados vinculados ao regime próprio de previdência social.*
@@ -1575,4 +1408,3 @@ Do ponto de vista das ações judiciais trabalhistas e fiscais, existe um passiv
 *Conforme a Portaria MPS nº 403/2008, poderão ser utilizadas no cálculo atuarial quaisquer tábuas, desde que não excedam os limites estabelecidos.*
 
 *As despesas administrativas dos Fundos Previdenciário e Financeiro serão custeadas pelo BHPrev. A taxa de administração aplicável ao valor total da folha de pagamento dos ativos, proventos de aposentadorias e benefícios de pensões dos respectivos planos será de 0,1%, conforme definido no Art. 130 da Lei Municipal nº 10.362/2011.*
-

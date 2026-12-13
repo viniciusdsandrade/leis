@@ -880,7 +880,7 @@ HSV-1 IgG - Herpes Simplex Virus-1 IgG (CLIA)
 
 LIVANOVA BRASIL COMERCIO E DISTRIBUICAO DE EQUIPAMENTOS MEDICO-HOSPITALARES LTDA. - EPP / 45.489.614/0001-17
 
-Inspire Oxigenador com reservatório integrado
+Inspire™ Oxigenador com reservatório integrado
 
 25351.240915/2025-63 / 80483309012
 
@@ -960,7 +960,7 @@ ANALISADOR BIOQUÍMICO MAX BIO 300 BR
 
 MICO BIOMED DO BRASIL LTDA / 40.749.573/0001-37
 
-CLEO AP48 - Extrator Automático de Ácido Nucleico
+CLEO™ AP48 - Extrator Automático de Ácido Nucleico
 
 25351.226205/2025-21 / 82202950036
 
@@ -1062,7 +1062,7 @@ ANALISADOR DE RESPIRAÇÃO NANO COULOMB SUNVOU
 
 PHAREBEE DIAGNOSTICOS COMERCIO IMPORTACAO E EXPORTACAO DE PRODUTOS LTDA / 64.128.853/0001-96
 
-ScheBo®  Pancreatic Elastase 1 stool test
+ScheBo® • Pancreatic Elastase 1™ stool test
 
 25351.212724/2025-10 / 80213250745
 

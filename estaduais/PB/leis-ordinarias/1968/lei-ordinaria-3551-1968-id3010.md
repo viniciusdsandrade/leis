@@ -21,11 +21,11 @@ LEI N.° 3.551, , de 3 de de 1968 dezembro Autoriza o Poder Executivo a devolver
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a devolver a o Instituto Nacional de Previdência Social (INPS), mediante indenização, o 40 pa- vimento do edifício séde do ex-IAPB, nesta Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a devolver a o Instituto Nacional de Previdência Social (INPS), mediante indenização, o 40 pavimento do edifício séde do ex-IAPB, nesta Capital.
 
 **Parágrafo único** - O produto da indenização a que se refere o artigo anterior deverá ser aplicado na construção de uma séde própria da Escola de Música "Antenor Navarro", a que se destinava, por disposições legais, o refe rido pavimento.
 
-**Art. 2º** - O valor da indenização será de NCr$ 60.000,00 (ses senta mil cruzeiros novos), conforme o ajustado entre o INPS e o Govêrno do Es- tado.
+**Art. 2º** - O valor da indenização será de NCr$ 60.000,00 (ses senta mil cruzeiros novos), conforme o ajustado entre o INPS e o Govêrno do Estado.
 
 **Art. 3º** - Esta Lei entrara em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do covêmo do Estado da Paraípa, em João pessoa, 3 de 1968; 809 da Proclamação da República de dezembro poesia
 

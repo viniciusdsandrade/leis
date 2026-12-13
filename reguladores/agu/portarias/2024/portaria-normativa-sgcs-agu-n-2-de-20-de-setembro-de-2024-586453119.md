@@ -139,13 +139,13 @@ II - propor ao Secretário-Geral de Consultoria a concessão da Condecoração p
 
 **Parágrafo único.** Para o registro de elogio feito por autoridade de outros órgãos ou entidades diversos dos da Advocacia-Geral da União, o processo específico de que trata o*caput*bastará ser instruído por qualquer expediente idôneo da autoridade que represente o órgão ou a entidade indicando o nome das pessoas elogiadas e os motivos ensejadores do elogio.
 
-**Art. 16.** O processo de concessão de elogio deverá ser instruído pela unidade da Advocacia- Geral da União em que o membro das carreiras jurídicas previstas no art. 1º ou o servidor técnico- administrativo da Advocacia-Geral da União estiver em exercício e encaminhado ao Comitê Gestor do Programa AGU Mais Vida, ao qual compete manifestar-se sobre a concessão do elogio, observado o disposto no art. 2º,*caput*, inciso III.
+**Art. 16.** O processo de concessão de elogio deverá ser instruído pela unidade da Advocacia- Geral da União em que o membro das carreiras jurídicas previstas no art. 1º ou o servidor técnico-administrativo da Advocacia-Geral da União estiver em exercício e encaminhado ao Comitê Gestor do Programa AGU Mais Vida, ao qual compete manifestar-se sobre a concessão do elogio, observado o disposto no art. 2º,*caput*, inciso III.
 
 **Art. 17.** Após a manifestação de que trata o art. 16, os autos serão submetidos ao Secretário-Geral de Consultoria para a concessão do elogio.
 
 **§ 1º** Os elogios concedidos serão:
 
-I - publicados no Boletim de Serviço Eletrônico da Advocacia-Geral da União; e -registrados nos assentamentos funcionais pela Secretaria-Geral de Administração, quando concedidos a membro das carreiras de Advogado da União e de Procurador Federal, e a servidores técnico- administrativos da Advocacia-Geral da União.
+I - publicados no Boletim de Serviço Eletrônico da Advocacia-Geral da União; e -registrados nos assentamentos funcionais pela Secretaria-Geral de Administração, quando concedidos a membro das carreiras de Advogado da União e de Procurador Federal, e a servidores técnico-administrativos da Advocacia-Geral da União.
 
 **§ 2º** Os elogios concedidos aos membros das carreiras de Procurador da Fazenda Nacional e de Procurador do Banco Central do Brasil serão encaminhados às respectivas unidades de gestão de pessoas, solicitando-se o seu registro nos assentamentos funcionais.
 

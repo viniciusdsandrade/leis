@@ -18,17 +18,17 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002690
 
-Divulga inclusoes de codigos no Regulamento sobre Contratos de Cam- bio e Classificacao de Operacoes.
+Divulga inclusoes de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes.
 
-Levamos ao conhecimento dos interessados que com base no art. 4o da Circular no 2.231, de 25.09.92, e tendo em vista o dispos- to nas Circulares no 2.722 e no 2.723, de 25.09.96 e 26.09.96, res- pectivamente, estamos incluindo os seguintes codigos de natureza de operacoes, no titulo 14, do Regulamento sobre Contrato de Cambio (Ca- pitulo 1 da Consolidacao das Normas Cambiais - CNC):
+Levamos ao conhecimento dos interessados que com base no art. 4o da Circular no 2.231, de 25.09.92, e tendo em vista o disposto nas Circulares no 2.722 e no 2.723, de 25.09.96 e 26.09.96, respectivamente, estamos incluindo os seguintes codigos de natureza de operacoes, no titulo 14, do Regulamento sobre Contrato de Cambio (Capitulo 1 da Consolidacao das Normas Cambiais - CNC):
 
-- 36971 - OUTRAS RENDAS DE CAPITAL - Remuneracao de Ca- pital Proprio - juros sobre investimento dire- to; e
+- 36971 - OUTRAS RENDAS DE CAPITAL - Remuneracao de Capital Proprio - juros sobre investimento direto; e
 
-- 65454 - CAPITAIS BRASILEIROS A LONGO PRAZO - Investi- mentos Diretos no Exterior - Brazilian Deposi- tary Receipts.
+- 65454 - CAPITAIS BRASILEIROS A LONGO PRAZO - Investimentos Diretos no Exterior - Brazilian Deposi- tary Receipts.
 
 2. Encontram-se anexas as folhas necessarias a atualizacao do referido manual.
 
-3. Esta Carta-Circular entra em vigor na data de sua publi- cacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 17 de outubro de 1.996
 

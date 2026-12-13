@@ -21,7 +21,7 @@ LEI N. 1.338 de 26 de agosto de 1958 Abre crédito especial para fin que espccif
 
 O Governador do Estado da Paraíba: Paço saber que o Pocer Lepisiativo decreta e eu sanciono a peguinto Lei:
 
-**Art. 19** - Pico aberto, pela decretori. da Viação o Obras Pú blicas, con vigacia en dois (2) excrcícios, o crédito espcolal de Q...... 3.000.000,00 (três milhões de cresciros), destinado a obro de reconstru- ção e coliação do prédio de antipo Casa de Detenção de Capital, pere in talação de Serviços de Políeia Civil.
+**Art. 19** - Pico aberto, pela decretori. da Viação o Obras Pú blicas, con vigacia en dois (2) excrcícios, o crédito espcolal de Q...... 3.000.000,00 (três milhões de cresciros), destinado a obro de reconstrução e coliação do prédio de antipo Casa de Detenção de Capital, pere in talação de Serviços de Políeia Civil.
 
 art. 29 - Revogan-so es disposições es contrário. Palácio do Govêrno do Estado da Parada, em João Pescoa, 26. de acosto de 1958, 702 da Procla ação da Republico.\_
 

@@ -25,7 +25,7 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, apr~ vou e eu. prom~lgo a segu
 
 **Art. 2º** - Far~o jus ao benefício, funcionário de am bos os sexos, pertencentes ao quadro efetivo da Assembléia Legislativa~ cujos filhos ou dependentes legais residirem em Porto Velho, e estiverem situados na faixa etária de 3 (três) meses a 6 (seis) anos e 11 (onze) me ses, através de auxíl io creche por reembolso. § 1º - Entende-se por dependentes legais, crianças adotadas ou sob guarda legal do funcionário.
 
-**§ 2º** - Para efeito do "caput" deste artigo, sera c:om putado apenas uma vez, o dependente, quando o casal for funcionário da Ca sa. § 3º - Para receber o auxII io creche o funcionário de verá requerer o beneficio à Divisão de Seleção e Treinamento, anexando ao requerimento, fotocópia da certid~o de nascimento da criança a ser benefi ciada.
+**§ 2º** - Para efeito do "caput" deste artigo, sera c:om putado apenas uma vez, o dependente, quando o casal for funcionário da Ca sa. § 3º - Para receber o auxII io creche o funcionário de verá requerer o beneficio à Divisão de Seleção e Treinamento, anexando ao requerimento, fotocópia da certid~o de nascimento da criança a ser beneficiada.
 
 **Art. 3º** - O funcionário requerente deverá apresentar o comprovante de pagamento às instituições discriminadas no artigo 1º des ta Resoluç~o, mês a mês, até o segundo dia útil após o pagamento do sala rio, na Divis~o de Seleç~o e Treinamento para fazer jus ao ressarcimento em folha de pagamento do mês subsequente.
 

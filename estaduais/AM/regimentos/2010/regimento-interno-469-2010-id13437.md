@@ -317,7 +317,7 @@ I - quanto às reuniões do Plenário:
 
 a) convocar, presidir, abrir, inverter a ordem dos trabalhos, suspender e encerrar as reuniões, nos casos previstos neste Regimento;
 
-b) manter a ordem e a observância do Regimento, aplicar censura verbal a Deputado, convidando- o, se necessário, a se retirar do Plenário e determinar a supressão dos registros de termos antirregimentais;
+b) manter a ordem e a observância do Regimento, aplicar censura verbal a Deputado, convidando-o, se necessário, a se retirar do Plenário e determinar a supressão dos registros de termos antirregimentais;
 
 c) determinar que o Secretário Geral leia o expediente e as comunicações; e a ata na hipótese do artigo 75, II deste Regimento;
 
@@ -1217,7 +1217,7 @@ II - ORDEM DO DIA, reservada a discussão e votação de parecer ou de proposiç
 
 ###### Subseção VII Discussão e Votação
 
-**Art. 42.** A discussão destina-se ao debate das proposições e dos respectivos pareceres, aplicando- se, no que couber, as normas inerentes à discussão em Plenário, devendo respeitar ainda ao seguinte ordenamento:
+**Art. 42.** A discussão destina-se ao debate das proposições e dos respectivos pareceres, aplicando-se, no que couber, as normas inerentes à discussão em Plenário, devendo respeitar ainda ao seguinte ordenamento:
 
 I - durante a discussão, o membro de Comissão pode propor a aprovação ou rejeição, total ou parcial, do parecer, apresentar substitutivo, emenda ou subemenda, ou requerer a divisão da matéria em proposições autônomas;
 
@@ -1517,7 +1517,7 @@ II - extraordinária, a que se realiza em período diverso dos fixados no inciso
 
 **§ 2º** As reuniões que dão início e fim a cada período da sessão legislativa, nos termos do inciso I do § 1º deste artigo, serão transferidas para o primeiro dia útil subsequente, quando recaírem em dia em que o Plenário não funcione regularmente, salvo disposição legal em contrário.
 
-**§ 3º** A sessão legislativa ordinária não será interrompida pelo recesso sem a aprovação do Projeto de Lei de Diretrizes Orçamentárias, nem encerrada sem a aprovação do Projeto de Lei do Or- çamento Anual e o exame das contas do Governador, relativas ao exercício anterior.
+**§ 3º** A sessão legislativa ordinária não será interrompida pelo recesso sem a aprovação do Projeto de Lei de Diretrizes Orçamentárias, nem encerrada sem a aprovação do Projeto de Lei do Orçamento Anual e o exame das contas do Governador, relativas ao exercício anterior.
 
 **§ 4º** A sessão legislativa extraordinária da Assembleia obedecerá às seguintes condições:
 
@@ -1605,7 +1605,7 @@ VI - audiência pública: realizar-se-á sob a direção do Presidente e/ou do p
 
 **§ 4º** A reunião solene é convocada de ofício pelo Presidente.
 
-**§ 5º** As reuniões de que trata os incisos IV e VI deste artigo, realizar-se-ão nas segundas e sextas- feiras a partir das 9h, e de terça a quinta-feira a partir das 14h, sendo facultativo a participação de Deputados. (Redação dada pela Resolução Legislativa nº 510, de 22.12.2011)
+**§ 5º** As reuniões de que trata os incisos IV e VI deste artigo, realizar-se-ão nas segundas e sextas-feiras a partir das 9h, e de terça a quinta-feira a partir das 14h, sendo facultativo a participação de Deputados. (Redação dada pela Resolução Legislativa nº 510, de 22.12.2011)
 
 **§ 6º** Em caráter excepcional, em caso de reunião de relevante interesse público, o Presidente poderá definir dia e hora diversos do estabelecido no presente regulamento com a devida aprovação do Plenário. (Redação dada pela Resolução Legislativa nº 510, de 22.12.2011)
 
@@ -2007,7 +2007,7 @@ I - recebido o veto, o Presidente ordena a imediata impressão e distribuição 
 
 II - a comissão emite parecer dentro de dez dias;
 
-III - se o parecer não for encaminhado no prazo estabelecido no inciso anterior, o Presidente da Assembleia Legislativa designa, de ofício, Relator Especial, para dar parecer em quarenta e oito ho- ras;
+III - se o parecer não for encaminhado no prazo estabelecido no inciso anterior, o Presidente da Assembleia Legislativa designa, de ofício, Relator Especial, para dar parecer em quarenta e oito horas;
 
 IV - a discussão da matéria e do parecer se inicia a partir do décimo quinto dia, a contar do recebimento do veto;
 
@@ -2157,7 +2157,7 @@ b) com a correção de erro ou omissão.
 
 **Art. 107.** A criação, incorporação, fusão ou desmembramento de Municípios far-se-á mediante lei estadual, dentro do período determinado por lei complementar federal, e dependerá de consulta prévia, mediante plebiscito às populações dos municípios envolvidos, após divulgação dos estudos de viabilidade econômica, apresentados e publicados na forma da lei, atendendo aos seguintes procedimentos:
 
-I - a representação popular é encaminhada à Assembleia, na forma do art. 119, § 1º, da Constitui- ção do Estado;
+I - a representação popular é encaminhada à Assembleia, na forma do art. 119, § 1º, da Constituição do Estado;
 
 II - o Presidente remete a matéria à apreciação da Comissão de Constituição, Justiça e Redação, para exame preliminar dos requisitos legais previstos no art. 119, § 3º, da Constituição do Estado e na legislação complementar;
 
@@ -2981,7 +2981,7 @@ O art. 31, §2º da Constituição do Estado do Amazonas determina que: “Todas
 
 **§ 2º** A Mesa pode corrigir imprecisão contida na redação final aprovada, submetendo-a, em seguida, à nova deliberação do Plenário.
 
-**§ 3º** Adotada a correção, o Presidente comunica ao Governador, se o Projeto já houver sido en- caminhado à sanção.
+**§ 3º** Adotada a correção, o Presidente comunica ao Governador, se o Projeto já houver sido encaminhado à sanção.
 
 #### CAPÍTULO VIII SANÇÃO, PROMULGAÇÃO E PUBLICAÇÃO
 
@@ -2989,7 +2989,7 @@ O art. 31, §2º da Constituição do Estado do Amazonas determina que: “Todas
 
 **Parágrafo único.** Excepcionalmente a promulgação de lei é efetuada pela Assembleia, nos termos do § 6º do art. 36 da Constituição do Estado.
 
-**Art. 164.** Emenda à Constituição do Estado, Resolução Legislativa e Decreto Legislativo são promul- gados e publicados pelo Presidente dentro de quinze dias a contar da aprovação da redação final, vencido este prazo sem a providência, caberá ao 1º Vice-Presidente fazê-lo.
+**Art. 164.** Emenda à Constituição do Estado, Resolução Legislativa e Decreto Legislativo são promulgados e publicados pelo Presidente dentro de quinze dias a contar da aprovação da redação final, vencido este prazo sem a providência, caberá ao 1º Vice-Presidente fazê-lo.
 
 #### CAPÍTULO IX PARTICULARIDADES IMPEDITIVAS À APROVAÇÃO DAS PROPOSIÇÕES
 
@@ -3399,7 +3399,7 @@ VIII - utilizar-se dos serviços administrativos e técnicos da Assembleia para 
 
 IX - receber os Diários Oficiais do Estado; e,
 
-X - realizar outras atividades inerentes ao exercício do mandato ou atender a obrigações político- partidárias.
+X - realizar outras atividades inerentes ao exercício do mandato ou atender a obrigações político-partidárias.
 
 **Parágrafo único.** O subsídio dos Deputados será definido através de lei, respeitados os limites estabelecidos na Constituição Federal.
 

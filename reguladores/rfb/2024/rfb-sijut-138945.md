@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138945
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138945/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138945"
-sha256_texto: "140b1cc07bc6de01cb3f6bd4fec519ec415e4b26ccacea903b1f9d7019fa75b6"
+sha256_texto: "3381d53396ba9d290c1443e74ca858528318de46e05521bf617b376720e19a53"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98161, de 13 de junho de 2024
@@ -55,7 +55,7 @@ a) Os elementos químicos isolados ou os compostos de constituição química de
 
 b) As soluções aquosas dos produtos da alínea a), acima; (...) (grifou-se)
 
-7. Assim, depreende-se que, por autorização da Nota de Capítulo supracitada, mostra- se plausível a possibilidade de enquadramento do hipoclorito de sódio, apresentado isoladamente, em solução aquosa, na citada posição 28.28. As Notas Explicativas (Nesh) desta posição assim revelam:
+7. Assim, depreende-se que, por autorização da Nota de Capítulo supracitada, mostra-se plausível a possibilidade de enquadramento do hipoclorito de sódio, apresentado isoladamente, em solução aquosa, na citada posição 28.28. As Notas Explicativas (Nesh) desta posição assim revelam:
 
 A.- HIPOCLORITOS São os mais conhecidos que, por vezes, se denominam "cloritos descorantes", em virtude da sua principal aplicação. São sais instáveis, que se alteram em contato com o ar, e que, em contato com ácidos, mesmo fracos, originam o ácido hipocloroso, o qual, como cede facilmente o cloro que contém, constitui um oxidante e um descorante muito enérgico.
 

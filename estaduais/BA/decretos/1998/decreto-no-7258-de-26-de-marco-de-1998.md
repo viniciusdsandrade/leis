@@ -20,17 +20,17 @@ O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, e tendo em vista 
 
 D E C R E T A
 
-**Art. 1º** - Fica declarada de utilidade pública, para fins de constituição de servidão administrativa, a faixa de terra medindo 1.321,00 m de comprimento por 7,00 m de largura, totalizando 9.247,00 m2, pertencente a quem de direito, situada no entroncamento da Avenida Paralela - a 35,00 m da entrada da Avenida Orlando Gomes, lado direito, no sentido Aeroporto-Centro - com a Estrada Velha do Aeroporto, no Município de Salvador-BA, compreendida entre as Estacas 152+4,30 (coordenadas N: 8.571.058,30 e E: 567.148,50) e 86+3,00 (coordenadas N: 8.572.046,40 e E: 566.344,00), conforme projeto elaborado pela Empresa Baiana de Ãguas e Saneamento S/A ? EMBASA, da estrutura da Secretaria de Recursos Hídricos, Saneamento e Habitação.
+**Art. 1º** - Fica declarada de utilidade pública, para fins de constituição de servidão administrativa, a faixa de terra medindo 1.321,00 m de comprimento por 7,00 m de largura, totalizando 9.247,00 m2, pertencente a quem de direito, situada no entroncamento da Avenida Paralela - a 35,00 m da entrada da Avenida Orlando Gomes, lado direito, no sentido Aeroporto-Centro - com a Estrada Velha do Aeroporto, no Município de Salvador-BA, compreendida entre as Estacas 152+4,30 (coordenadas N: 8.571.058,30 e E: 567.148,50) e 86+3,00 (coordenadas N: 8.572.046,40 e E: 566.344,00), conforme projeto elaborado pela Empresa Baiana de Águas e Saneamento S/A ? EMBASA, da estrutura da Secretaria de Recursos Hídricos, Saneamento e Habitação.
 
-**Parágrafo único** - A área de terra de que trata este artigo destina-se à construção da linha tronco do R4N do Sistema de Abastecimento de Ãgua da Região Metropolitana de Salvador.
+**Parágrafo único** - A área de terra de que trata este artigo destina-se à construção da linha tronco do R4N do Sistema de Abastecimento de Água da Região Metropolitana de Salvador.
 
-**Art. 2º** - Fica a Empresa Baiana de Ãguas e Saneamento S/A - EMBASA autorizada a promover os atos administrativos e judiciais, em caráter de urgência, necessários à efetivação da constituição de servidão de que trata este Decreto, providenciando, inclusive, a liquidação e o pagamento das indenizações, utilizando-se, para tanto, dos recursos de que dispuser.
+**Art. 2º** - Fica a Empresa Baiana de Águas e Saneamento S/A - EMBASA autorizada a promover os atos administrativos e judiciais, em caráter de urgência, necessários à efetivação da constituição de servidão de que trata este Decreto, providenciando, inclusive, a liquidação e o pagamento das indenizações, utilizando-se, para tanto, dos recursos de que dispuser.
 
 **Art. 3º** - Este Decreto entrará em vigor na data de sua publicação.
 
 **Art. 4º** - Revogam-se as disposições em contrário e o Decreto nº 7.038, de 20 de novembro de 1997 .
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 26 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 26 de março de 1998.
 
 PAULO SOUTO
 

@@ -85,7 +85,7 @@ III—professor convidado; (AQ TV-professor horista. (AQ § Io Considera-se prof
 
 § 3o Considera-se professor convidado aquele brasileiro ou estrangeiro contratado para atender a programa de ensino, pesquisa e extensão, de acordo com as normas estabelecidas pelo Conselho Universitário. (AQ
 
-§ 4o Considera-se professor horista aquele brasileiro ou estrangeiro contratado para atender a programa de ensino, que receberá exclusivamente pela hora- aula efetivamente trabalhada. (AQ
+§ 4o Considera-se professor horista aquele brasileiro ou estrangeiro contratado para atender a programa de ensino, que receberá exclusivamente pela hora-aula efetivamente trabalhada. (AQ
 
 **§ 5°** O quadro temporário reger-se-á pela legislação específica vigente e pelas disposições contidasnos estatutos da UERR e no seu Regifftenio Interno. (AQ
 

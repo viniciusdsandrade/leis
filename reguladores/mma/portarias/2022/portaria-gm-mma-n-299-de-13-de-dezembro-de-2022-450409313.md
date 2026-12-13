@@ -195,7 +195,7 @@ IV - abrangência e eficácia de iniciativas e Planos de Conservação implement
 
 I - sistematização da informação: base de dados organizada e registros individualizados e georreferenciados por espécie, de acordo com a origem e a política de dados comum aos sistemas envolvidos;
 
-II - consultas participativas amplas e contínuas: processo de busca, coleta e armazenamento de dados sobre espécies nativas acessíveis e abertos ao aporte de informações técnico- científicas, inclusive de bases de dados oficiais e de setores colaboradores da sociedade brasileira, conforme política de dados estabelecida;
+II - consultas participativas amplas e contínuas: processo de busca, coleta e armazenamento de dados sobre espécies nativas acessíveis e abertos ao aporte de informações técnico-científicas, inclusive de bases de dados oficiais e de setores colaboradores da sociedade brasileira, conforme política de dados estabelecida;
 
 III - avaliação do estado de conservação: organização, processamento e validação dos dados obtidos para produção e atualização das fichas de avaliação das espécies quanto ao risco de extinção, seguindo o método, os procedimentos e os prazos estabelecidos;
 

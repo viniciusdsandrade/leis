@@ -120,7 +120,7 @@ BPAP GASLIVE
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 KinesioClinical Creme Barreira
 
@@ -162,7 +162,7 @@ HARTH AI SKIN ANALYZER
 
 GENESTAR INOVAÇÕES E EQUIPAMENTOS MÉDICOS LTDA / 35.489.323/0001-75
 
-AiD HIV 1+2 Ag/Ab ELISA plus
+AiD™ HIV 1+2 Ag/Ab ELISA plus
 
 25351.084096/2025-68 /
 
@@ -338,7 +338,7 @@ Família Elecsys Anti-HBc II
 
 RT Medical Systems Ltda / 27.811.939/0001-92
 
-Klarity AXIS
+Klarity AXIS™
 
 25351.048251/2026-63 /
 

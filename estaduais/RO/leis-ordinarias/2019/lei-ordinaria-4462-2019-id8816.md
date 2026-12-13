@@ -34,9 +34,9 @@ III - Polícia Militar do Estado de Rondônia - PM/RO; e
 
 IV - Conselho Estadual de Trânsito - CET/RO.
 
-**Art. 2°.** Fica proibida a aplicação de multas por autoridade de trânsito quando o veí- culo for detido para verificação de documentação e encontrado com atraso no pagamento do IPVA e demais tributos e taxas.
+**Art. 2°.** Fica proibida a aplicação de multas por autoridade de trânsito quando o veículo for detido para verificação de documentação e encontrado com atraso no pagamento do IPVA e demais tributos e taxas.
 
-**Parágrafo único.** É permitida à autoridade de trânsito a notificação e/ou a advertên- cia ao condutor do veículo quando verificar a inadimplência dos pagamentos do IPVA e demais tributos e taxas.
+**Parágrafo único.** É permitida à autoridade de trânsito a notificação e/ou a advertência ao condutor do veículo quando verificar a inadimplência dos pagamentos do IPVA e demais tributos e taxas.
 
 Major Amarante 390 Arigolândia Porto Velho|RO.
 

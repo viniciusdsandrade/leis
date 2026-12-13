@@ -41,7 +41,7 @@ Ao Leste, pela linha diviaória com o mW1icíp io de Pocinhos.
 
 **Parágrafo único** - Será de sete (7) o número de Ve readores à câmara Municipal do município ora criado.
 
-Art . 3 2 - Fica extinto o Subcomissariado de Polí- cia do antigo distrito de Olivêdos, e criado em seu lugar o Comia sariado de Polícia do município ora criado , com os respectivos su plentes, na forma da lei vigente.
+Art . 3 2 - Fica extinto o Subcomissariado de Polícia do antigo distrito de Olivêdos, e criado em seu lugar o Comia sariado de Polícia do município ora criado , com os respectivos su plentes, na forma da lei vigente.
 
 Art . 4 2 - Para ocorrer às despesas com a execuçao da presente Le i, f i ca o Poder Executivo autor i zado a abrir um cr! d ito especial até a importância de Cr$ 300 . 000 , 00 (trezentos mil cruzeiros) .
 

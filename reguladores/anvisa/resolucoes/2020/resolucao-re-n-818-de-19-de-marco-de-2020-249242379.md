@@ -127,7 +127,7 @@ Kit Cânula para Vertebroplastia - SPASY
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-LumiCoil Marcador Fiducial de Platina
+LumiCoil™ Marcador Fiducial de Platina
 
 25351.018381/2020-86 / 10341350972
 

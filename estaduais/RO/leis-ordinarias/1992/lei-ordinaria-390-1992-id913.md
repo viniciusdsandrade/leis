@@ -35,7 +35,7 @@ VI - contato e busca de recursos federais, re gionais e estaduais afins, capazes
 
 VII - realizar e manter atualizado um recensea mento das pessoas protadoras de deficiência que defina além do quantitativo numérico por categoria de deficiência:
 
-a) a aptidão para um ou mais trabalho específi co, Visando o cumprimento do Capítulo III da presente Lei e a
+a) a aptidão para um ou mais trabalho específico, Visando o cumprimento do Capítulo III da presente Lei e a
 
 Bº 25 18 do dia 2/4: 041. 041.92șš Diário Oficial Pubicado no
 
@@ -139,7 +139,7 @@ IV - política de integração das pessoas porta doras de deficiência na socied
 
 **Art. 13** - Ao Governo Estadual compete adequar
 
-fisicamente as escolas e os centros de formação profissional da rede pública, bem como dotá-los de profissionais qualifi cados na área, a fim de poderem receber as pessoas portado ras de deficiência.
+fisicamente as escolas e os centros de formação profissional da rede pública, bem como dotá-los de profissionais qualificados na área, a fim de poderem receber as pessoas portado ras de deficiência.
 
 **Art. 14** - O Governo Estadual, reconhecendo valor social das instituições privadas que, notadamente pres tam assistência às pessoas portadoras de deficiência, esti mulará a continuidade dessas ações.
 

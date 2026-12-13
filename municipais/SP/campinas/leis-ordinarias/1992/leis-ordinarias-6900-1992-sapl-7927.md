@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7927"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/7927/7927_texto_integral.pdf"
 sha256_fonte: "8ae6cf544423e67b08605ffdcf1b8a310ffef3b15ee0a22301fae4590d7b8591"
-sha256_texto: "bd10d000e8384c3f2c0081ab242a226fead089d89cfb0b43ffe8aec00cb97aa3"
+sha256_texto: "0222c5e5fce53a374d987e37684176c85eb9e21dfbf41bc7adccb8dac7e2fd99"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,15 +23,15 @@ INSTITUI O CENTRO DE DOCUMENTAÇÃO, CULTURA E POLITICA NEGRA E DÁ OUTRAS PROVI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica instituído o Centro De Documentação, Cultura e Política Negra, com objetivos de promover o resgate da raça ao lado de preservar suas origens mediante a coleção, em acervo publico de peças que ilustrem o período da escravatura local.
+**Artigo 1º** - Fica instituído o Centro De Documentação, Cultura e Política Negra, com objetivos de promover o resgate da raça ao lado de preservar suas origens mediante a coleção, em acervo publico de peças que ilustrem o período da escravatura local.
 
-**Artigo 2º** ­ O Centro De Documentação, Cultura e Política Negra, órgão vinculada Secretaria Municipal de Cultura, esporte e Turismo, será administrado por um Conselho deliberativo, composto por 9 (nove) membros, dos quais dois representarão o Poder executivo e dois o Poder Legislativo, sendo os demais participantes indicados pelas entidades Negras radicadas em Campinas Legalmente constituídas todos nomeados por atos do Prefeito Municipal.
+**Artigo 2º** - O Centro De Documentação, Cultura e Política Negra, órgão vinculada Secretaria Municipal de Cultura, esporte e Turismo, será administrado por um Conselho deliberativo, composto por 9 (nove) membros, dos quais dois representarão o Poder executivo e dois o Poder Legislativo, sendo os demais participantes indicados pelas entidades Negras radicadas em Campinas Legalmente constituídas todos nomeados por atos do Prefeito Municipal.
 
-**Artigo 3º** ­ Ao Conselho deliberativo caberá elaborar o seu Regimento, definindo sua composição e competências, bem como o Regulamento Interno do Centro De Documentação, Cultura e Política Negra, s quais serão aprovados por ato do Poder Executivo.
+**Artigo 3º** - Ao Conselho deliberativo caberá elaborar o seu Regimento, definindo sua composição e competências, bem como o Regulamento Interno do Centro De Documentação, Cultura e Política Negra, s quais serão aprovados por ato do Poder Executivo.
 
-**Artigo 4º** ­ Além de dotar­lhe de instalação e fornecer­lhe material, equipamento e mobiliário, o Poder Executivo designará servidores municipais necessários ao funcionamento do Centro de Documentação, Cultura e Política Negra.
+**Artigo 4º** - Além de dotar-lhe de instalação e fornecer-lhe material, equipamento e mobiliário, o Poder Executivo designará servidores municipais necessários ao funcionamento do Centro de Documentação, Cultura e Política Negra.
 
-**Artigo 5º** ­ Constituirão receitas do Centro de Documentação, Cultura e Política Negra:
+**Artigo 5º** - Constituirão receitas do Centro de Documentação, Cultura e Política Negra:
 
 I – contribuições, donativos, legados de pessoas físicas ou jurídicas de direito privado;
 
@@ -43,11 +43,11 @@ IV – receitas auferidas pela aplicação no mercado de capitais;
 
 V – quaisquer outras receitas que lhes possam ser destinadas.
 
-**Artigo 6º** ­ O Conselho Deliberativo emitirá trimestralmente um balancete demonstrativo da receita e da despesa.
+**Artigo 6º** - O Conselho Deliberativo emitirá trimestralmente um balancete demonstrativo da receita e da despesa.
 
-**Artigo 7º** ­ O Poder Executivo regulamentará esta lei dentro do prazo de 30 (trinta) dias contados da data de sua promulgação.
+**Artigo 7º** - O Poder Executivo regulamentará esta lei dentro do prazo de 30 (trinta) dias contados da data de sua promulgação.
 
-**Artigo 8º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 8º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Dezembro de 1.992.
 

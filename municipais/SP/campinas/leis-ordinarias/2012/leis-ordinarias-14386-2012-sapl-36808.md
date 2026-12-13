@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/36808"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36808/36808_texto_integral.pdf"
 sha256_fonte: "314a4f96bb3cebaad1eaed14531f5ed21eba6153e0f0a3ba6313adf34325ab59"
-sha256_texto: "83d4cdb0b64b2c97727c5f3e4d4f854a1926fde5ef535b469952425394ae8b6d"
+sha256_texto: "2e83bf646c6c04c989c60ce2bbc3e9519b1504097019b41e16f40b9649ab985e"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ I - atuar na elaboração, desenvolvimento e gerenciamento de projetos urbaníst
 
 II - planejar, executar e gerenciar obras de infraestrutura e equipamentos públicos comunitários de interesse social, por administração direta ou indireta, para si ou para terceiros;
 
-III - fomentar e ﬁnanciar a construção de casas populares aos pretendentes que sejam proprietários ou compromissários de lotes de terrenos". (NR)
+III - fomentar e financiar a construção de casas populares aos pretendentes que sejam proprietários ou compromissários de lotes de terrenos". (NR)
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

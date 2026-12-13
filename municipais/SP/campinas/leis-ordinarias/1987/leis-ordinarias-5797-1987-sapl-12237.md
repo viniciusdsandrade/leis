@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12237"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/12237/12237_texto_integral.pdf"
 sha256_fonte: "ceb2f534e59585eaf000254520a8f04d048ee97b162923b7789ab996d1bc5fa9"
-sha256_texto: "0ce7a0d620edd396d61271c3c08da9041460d4e0706645a350b33772d42b4db9"
+sha256_texto: "f78cfef69014e2c3524b57983182a5d8add7bb6b18479a9d70aadcc9fc07dd43"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ AUTORIZA O PODER EXECUTIVO A REAJUSTAR PARA CZ$ 800,00 (OITOCENTOS CRUZADOS) O A
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O Poder Executivo fica autorizado a reajustar para Cz$ 800,00 (oitocentos cruzados) o auxílio anual concedido pela Lei n° 4.551, de 11 de novembro de 1.975, à Sociedade Civil Educacional “Prêmios Non Scholae Sed Vitae”.
+**Artigo 1º** - O Poder Executivo fica autorizado a reajustar para Cz$ 800,00 (oitocentos cruzados) o auxílio anual concedido pela Lei n° 4.551, de 11 de novembro de 1.975, à Sociedade Civil Educacional “Prêmios Non Scholae Sed Vitae”.
 
-**Artigo 2º** ­ As despesas com a execução desta lei correrão por conta da dotação orçamentária codificada sob n° 13.01/08.48.247.2220/3231.00.00.
+**Artigo 2º** - As despesas com a execução desta lei correrão por conta da dotação orçamentária codificada sob n° 13.01/08.48.247.2220/3231.00.00.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 26 de maio de 1987. JOSÉ ROBERTO MAGALHÃES TEXEIRA Prefeito Municipal
 
-Números de Toques ­ 859
+Números de Toques - 859
 

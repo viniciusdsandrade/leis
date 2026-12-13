@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria do Interior e Segurança Pública, o crédito espe cial de û$ 600.000,00 (seiscentos mil cruzeiros), destinado à a quisiçao de 18 (dezoito) sinais luminosos pela Delegacia de Trán sito do Estado, por concorrência pública.
 
-**Parágrafo único** - A distribuição dos 18 (dezoito) si- nais luminosos, obedecerão o seguinte critério: 3 (três) para a cidade de João Pesgoa - 2 (dois) para Campina Grande - 2 (dois ) para Patos - 2 (dois) para Cajazeiras - 2 (dois) para Sousa - 2 (dois) para Fiancó - 2 (dois) para Itabaiana - 2 (dois) para Gua rabira - 1 (um) para Esperança.
+**Parágrafo único** - A distribuição dos 18 (dezoito) sinais luminosos, obedecerão o seguinte critério: 3 (três) para a cidade de João Pesgoa - 2 (dois) para Campina Grande - 2 (dois ) para Patos - 2 (dois) para Cajazeiras - 2 (dois) para Sousa - 2 (dois) para Fiancó - 2 (dois) para Itabaiana - 2 (dois) para Gua rabira - 1 (um) para Esperança.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- soa, 23 de outubro de 19619 Republica. 72° da Proclamaçao d
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 23 de outubro de 19619 Republica. 72° da Proclamaçao d

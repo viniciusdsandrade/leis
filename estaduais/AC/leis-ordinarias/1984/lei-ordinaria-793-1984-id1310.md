@@ -72,5 +72,3 @@ baixado_em: 2026-10-13
 **IOLANDA LIMA FLEMING**
 
 **Governadora do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 3

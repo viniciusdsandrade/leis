@@ -547,7 +547,7 @@ Família Atellica CH Fosfatase Alcalina (ALP\_2c)
 
 SMITHS MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-CÂNULA DE TRAQUEOSTOMIA HYPERFLEX COM FLANGE AJUSTÁVEL AIRE-CUFF BIVONA®
+CÂNULA DE TRAQUEOSTOMIA HYPERFLEX™ COM FLANGE AJUSTÁVEL AIRE-CUFF BIVONA®
 
 25351.252280/2017-32 / 80228990130
 
@@ -645,7 +645,7 @@ Eletrodo Descartável para Radiofrequência Neurotherm
 
 80014 - EQUIPAMENTO - Alteração da razão social da empresa estrangeira fabricante / 3500568198
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 
@@ -657,7 +657,7 @@ CÂNULA DE RADIOFREQUENCIA NEUROTHERM
 
 80014 - EQUIPAMENTO - Alteração da razão social da empresa estrangeira fabricante / 3500572196
 
-Cateter de Mapeamento Advisor HD Grid SE
+Cateter de Mapeamento Advisor™ HD Grid SE™
 
 25351.152179/2018-68 / 10332340435
 
@@ -693,7 +693,7 @@ SUPREME CATETER DE ELETROFISIOLOGIA
 
 80013 - EQUIPAMENTO - Alteração de contra-indicações, efeitos adversos, advertências ou precauções / 3547885193
 
-Cateter de Ablação TactiCath SE
+Cateter de Ablação TactiCath™ SE™
 
 25351.533073/2017-81 / 10332340427
 
@@ -759,7 +759,7 @@ CATETER DE ABLAÇÃO IBI THERAPY COOL PATH
 
 80013 - EQUIPAMENTO - Alteração de contra-indicações, efeitos adversos, advertências ou precauções / 3587424194
 
-Cateter ViewFlex Xtra ICE
+Cateter ViewFlex™ Xtra ICE
 
 25351.493537/2015-67 / 10332340381
 
@@ -771,7 +771,7 @@ Cateter de Ablação TactiCath Quartz
 
 80015 - EQUIPAMENTO - Alteração das condições de armazenamento, transporte e operação / 3587428197
 
-Cateter ViewFlex Xtra ICE
+Cateter ViewFlex™ Xtra ICE
 
 25351.493537/2015-67 / 10332340381
 
@@ -813,7 +813,7 @@ CÂNULA DE RADIOFREQUENCIA NEUROTHERM
 
 80013 - EQUIPAMENTO - Alteração de contra-indicações, efeitos adversos, advertências ou precauções / 3500550195
 
-Cateter de Ablação FlexAbilitySE
+Cateter de Ablação FlexAbility™SE™
 
 25351.165908/2016-13 / 10332340394
 
@@ -831,7 +831,7 @@ SAFIRE BLU DUO
 
 80013 - EQUIPAMENTO - Alteração de contra-indicações, efeitos adversos, advertências ou precauções / 3508788199
 
-Cateter Circular de Mapeamento Advisor FL SE
+Cateter Circular de Mapeamento Advisor™ FL SE™
 
 25351.107113/2017-07 / 10332340411
 
@@ -843,7 +843,7 @@ CABO ELETRODO BIPOLAR MYOPORE
 
 80013 - EQUIPAMENTO - Alteração de contra-indicações, efeitos adversos, advertências ou precauções / 3508792197
 
-Cateter Circular de Mapeamento Advisor FL SE
+Cateter Circular de Mapeamento Advisor™ FL SE™
 
 25351.107113/2017-07 / 10332340411
 

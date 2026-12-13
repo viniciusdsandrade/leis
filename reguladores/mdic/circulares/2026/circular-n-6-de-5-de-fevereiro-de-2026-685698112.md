@@ -2726,7 +2726,7 @@ l) por fim, considerados os extremos da série, isto é, entre P1 e P5, a margem
 
 626\. Em 26 de setembro de 2025, a Abinsk manifestação com o fito de demonstrar pela não necessidade de aplicação dos direitos provisórios nos termos do art. 66 do Decreto 8.058/2013, pois não haveria indícios de que a indústria doméstica estivesse sofrendo pressão das importações de fio-máquina, alegadamente a preços de dumping, da China e muito menos da Rússia.
 
-627\. Segundo a Abinsk, o comportamento das importações investigadas durante P6 não representaria ameaça ao desempenho da indústria doméstica - muito pelo contrário, haveria uma contração do volume importado. Em relação ao fio- máquina de origem russa, verificar-se-ia que as importações teriam praticamente cessado.
+627\. Segundo a Abinsk, o comportamento das importações investigadas durante P6 não representaria ameaça ao desempenho da indústria doméstica - muito pelo contrário, haveria uma contração do volume importado. Em relação ao fio-máquina de origem russa, verificar-se-ia que as importações teriam praticamente cessado.
 
 628\. Ademais, foi destacado pela Abinsk que as produtoras nacionais já contariam com relevante proteção, qual seja, a existência de um limite da quantidade sujeita à alíquota de 10,8% do imposto de importação, ficando o excedente sujeito à alíquota de 25%.
 

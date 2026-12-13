@@ -2848,7 +2848,7 @@ V – auxílio à manutenção dos dependentes dos segurados de baixa renda.
 
 **Parágrafo único.** O custeio da previdência social será atendido mediante contribuição mensal dos segurados e do Estado ou Município, conforme o caso, incidente sobre as folhas de vencimentos e salários.
 
-**Art. 195.** A participação dos segurados na administração da Previdência Social dar- se-á mediante integração ao órgão superior de deliberação coletiva, de representantes dos servidores dos Poderes Legislativo, Executivo e Judiciário.
+**Art. 195.** A participação dos segurados na administração da Previdência Social dar-se-á mediante integração ao órgão superior de deliberação coletiva, de representantes dos servidores dos Poderes Legislativo, Executivo e Judiciário.
 
 **Art. 196.** O retardamento, pelo Estado, quanto ao recolhimento de suas contribuições mensais ou ainda quanto a transferência dos valores correspondentes às retenções a que se obriga, implicará responsabilidade do Governador do Estado e demissão, a bem do serviço público, do Secretário da Fazenda, mediante iniciativa da Assembleia Legislativa Estadual.
 

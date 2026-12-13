@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA MARI
 fonte: "https://sapl.campinas.sp.leg.br/norma/6108"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6108/6108_texto_integral.pdf"
 sha256_fonte: "995994f8e3e77b1c7778aa3888af471551b995ec369b71e28d521d18b3d59476"
-sha256_texto: "0dba4d6c8d94c57a730d903d13b6eb21954cf395c70d6635bfa9b8185e6a09c3"
+sha256_texto: "56318dc2b06d5c2ecb03e15a7bcd7ecf0bfbd996f7c1c55dbcf3249418f815f4"
 baixado_em: "2026-10-22"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e 
 
 **§ 1º** - A obrigatoriedade contida no “caput” refere-se a inclusão da presença com igualdade de gênero (mulheres/homens) e de inclusão e respeito à diversidade étnica e racial, como componentes da propaganda institucional veiculada e em todos os materiais de comunicação, sempre respeitando: 1. Conteúdo a ser veiculado; 2. Mantenha relação lógica com a matéria tratada.
 
-**§ 2º** - A inclusão e presença igualitária entre os sexos e representantes da diversidade étnico- racial deverá ocorrer de forma a não reforçar os tradicionais papéis ocupados pela mulher e pela população afro descendente, bem como respeitando os diversos os diversos tipos e conceitos de padrões familiares.
+**§ 2º** - A inclusão e presença igualitária entre os sexos e representantes da diversidade étnico-racial deverá ocorrer de forma a não reforçar os tradicionais papéis ocupados pela mulher e pela população afro descendente, bem como respeitando os diversos os diversos tipos e conceitos de padrões familiares.
 
 **§ 3º** - Entende-se como material de comunicação, todos os materiais impressos da prefeitura, campanhas publicitárias do governo, materiais específicos das secretarias e materiais pedagógicos.
 

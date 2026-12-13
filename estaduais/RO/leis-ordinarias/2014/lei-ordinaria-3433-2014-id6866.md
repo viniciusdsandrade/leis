@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 6°.** As equipes docente e técnico-administrativa da Escola Estadual Heitor Villa Lobos serão compostas por servidores do Quadro de Pessoal da Secretaria de Estado da Educação, ou de servidores de outros Órgãos da Administração Pública Estadual postos à disposição, sendo, também, permitida a contratação de pessoal técnico, mediante seleção simplificada, obedecidos os critérios e objetivos fixados em edital.
 
-**Art. 7°.** O Conselho Escolar da Escola Estadual de Ensino Médio Heitor Villa Lobos poderá valer- se da contratação de tutores, estagiários e oficineiros para o desenvolvimento das atividades de educação integral.
+**Art. 7°.** O Conselho Escolar da Escola Estadual de Ensino Médio Heitor Villa Lobos poderá valer-se da contratação de tutores, estagiários e oficineiros para o desenvolvimento das atividades de educação integral.
 
 **§ 1º.** A jornada de trabalho dos tutores será de 8 (oito) horas diárias, com remuneração.
 

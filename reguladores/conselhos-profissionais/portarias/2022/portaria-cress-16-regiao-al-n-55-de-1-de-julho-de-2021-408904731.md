@@ -31,6 +31,6 @@ A Presidente do Conselho Regional de Serviço Social 16ª Região, no uso das su
 
 **Art. 5º** - Os casos omissos serão resolvidos pelo Conselho Pleno do CRESS/AL.
 
-**Art. 6º** -A presente Portaria entra em vigência na data de sua assinatura. Dê- se ciência. Cumpra-se.
+**Art. 6º** -A presente Portaria entra em vigência na data de sua assinatura. Dê-se ciência. Cumpra-se.
 
 MARCIÂNGELA GONÇALVES LIMA

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s.212 , de 29 de dezembro de 19 89
 
-Reajusta vencimentos, salários e gra- tificações dos servidores das Fundações que especifica, e dá outras providências.
+Reajusta vencimentos, salários e gratificações dos servidores das Fundações que especifica, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Fa~·o saber que o Poder Legislativo decreta e cu ~anc1ono a seguinte Lei:
 
@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Fa~·o saber que o Poder Legislativo decreta
 
 I - 316% (trezentos e dezesseis por cento), para os cargos de nível superior; e
 
-II - 347% (trezentos e quarenta e sete por cento) ,pa- ra os cargos de nível médio.
+II - 347% (trezentos e quarenta e sete por cento) ,para os cargos de nível médio.
 
 **Art. 29** - Os valores de retribuição dos cargos em comissão dos orgaos mencionados no artigo precedente sao reajust~
 
 dos na forma dos anexos I e II, a esta Lei.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua pu- blicação, retroagindo seus efeitos ao dia 19 de outubro de 1989.
+**Art. 39** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 19 de outubro de 1989.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 

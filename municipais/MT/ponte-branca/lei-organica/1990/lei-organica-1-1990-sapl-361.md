@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pontebranca.mt.leg.br/norma/361"
 fonte_texto: "https://sapl.pontebranca.mt.leg.br/media/sapl/public/normajuridica/1990/361/lei-organica_-_ponte_branca_1990_1.pdf"
 sha256_fonte: "ae399e4590ebf74771b411ad90abb49a9c45e1be6cab27854279b65caeb3c1eb"
-sha256_texto: "967371178fe44486a4bbc483a7bbb89c9de1973ec04bf39939575fb95e051e50"
+sha256_texto: "57c47a82f7f19feac3542cfe1baeed9e54c1a931a31849b4449e08d930596ae6"
 baixado_em: "2026-10-15"
 ---
 
@@ -135,7 +135,7 @@ Parágrafo Único – Pode, ainda, o Município, através de convênios ou cons�
 
 **Art. 6º** - É vedado ao Município:
 
-I – estabelece cultos religiosos ou igrejas, subvenciona- los, embaraça-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvadas, na forma da Lei a colaboração de interesse público;
+I – estabelece cultos religiosos ou igrejas, subvenciona-los, embaraça-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvadas, na forma da Lei a colaboração de interesse público;
 
 II – recusar fé aos documentos públicos;
 

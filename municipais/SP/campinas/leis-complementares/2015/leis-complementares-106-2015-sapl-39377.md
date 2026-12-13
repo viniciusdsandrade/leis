@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/39377"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39377/39377_texto_integral.pdf"
 sha256_fonte: "195332aecae9d921e13c4cee7517aabaa7c9b10e9f47d0cfbd3da68dd51c30be"
-sha256_texto: "4ab99eab6309eae6c4b9177552ad9e8b28acbac7dda9ff49c9e5d823804c166c"
+sha256_texto: "ac73cc43632d26d354aa8314b395530f0d1e179d7080eb9deed88c1958f9b3cf"
 baixado_em: "2026-10-21"
 ---
 
@@ -43,7 +43,7 @@ III -....................................................... ...................
 
 d) o contrato de promessa de compra e venda e suas cessões, o contrato de financiamento ou termo de ocupação, lavrados pela Companhia de Habitação Popular de Campinas - COHAB/Campinas, pela Companhia de Desenvolvimento Habitacional e Urbano do Estado de São Paulo - CDHU ou pelos demais órgãos do setor público ou entidades sob controle acionário do Poder Público, responsáveis pela implantação de programas habitacionais destinados a moradias populares.
 
-**§ 2º** - Para fins de cadastramento dos responsáveis tributários na qualidade de contratante, nos termos da alínea ‘d’ do inciso III do § 1º deste artigo, admite- se declaração firmada pelo órgão, em expediente específico, por meio impresso ou digital, para o fim específico de atualização do Responsável Tributário pelos tributos imobiliários, da qual deverá constar: nome do loteamento; número do contrato; data da assinatura do contrato; nome completo, CPF e RG do mutuário; endereço completo do imóvel, com o número do imóvel na rua e o CEP e indicação do quarteirão, quadra e lote; cópia da matrícula atualizada da gleba em nome do órgão com a averbação do loteamento, mantidos os originais dos documentos em poder do órgão para eventual consulta por parte da Administração Tributária.” (NR)
+**§ 2º** - Para fins de cadastramento dos responsáveis tributários na qualidade de contratante, nos termos da alínea ‘d’ do inciso III do § 1º deste artigo, admite-se declaração firmada pelo órgão, em expediente específico, por meio impresso ou digital, para o fim específico de atualização do Responsável Tributário pelos tributos imobiliários, da qual deverá constar: nome do loteamento; número do contrato; data da assinatura do contrato; nome completo, CPF e RG do mutuário; endereço completo do imóvel, com o número do imóvel na rua e o CEP e indicação do quarteirão, quadra e lote; cópia da matrícula atualizada da gleba em nome do órgão com a averbação do loteamento, mantidos os originais dos documentos em poder do órgão para eventual consulta por parte da Administração Tributária.” (NR)
 
 **Art. 3º** - Ficam remitidos eventuais débitos relativos ao IPTU, até o exercício de 2015, para os imóveis que forem beneficiados, no exercício de 2016, com a isenção do IPTU de que trata a alínea “c” do inciso III do art. 4º da Lei no 11.111/2001.
 

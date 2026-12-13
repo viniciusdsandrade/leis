@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2284"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2203/text"
 sha256_fonte: "98edd35a092fd4aa3412d98db35f66bc1b3ab314acfe96dadfb3d8f0dbba2a93"
-sha256_texto: "7cc9090b3d600f1fd928bd686a1c0ae50ae41437ab100a1033160de64bb77af7"
+sha256_texto: "2052c83e916896bd3357fab8c58bd0df853f49a7bf1b6700dff097ff1cf2a95f"
 capturado_em_fonte: "2026-10-27T21:53:16.549430-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -38,12 +38,12 @@ O artigo 71 da Lei nº 1636, de 01/07/92, passa a vigorar na forma da seguinte r
 
 Art. 2º.
 
-No interesse da organização das atividades educacionais e do calen­dário escolar poderão os professores exercer cumulativamente a docência de mais de uma turma ou ultrapassar as horas-aula relativas ao respectivo limite da jornada normal, tendo direito, neste caso, à percepção de gratificação de exercício cumulativo, fixada no valor do respectivo vencimento base ou da hora-aula normal, calculada pro­porcionalmente às horas-aula excedentes.
+No interesse da organização das atividades educacionais e do calendário escolar poderão os professores exercer cumulativamente a docência de mais de uma turma ou ultrapassar as horas-aula relativas ao respectivo limite da jornada normal, tendo direito, neste caso, à percepção de gratificação de exercício cumulativo, fixada no valor do respectivo vencimento base ou da hora-aula normal, calculada proporcionalmente às horas-aula excedentes.
 
 
 Art. 3º.
 
-Fica expressamente revogado o art. 76 da Lei nº 1636/92, por afron­tar o inciso XIV do artigo 37 da Constituição Federal e o inciso XIII do artigo 62 da Lei Orgânica do Município.
+Fica expressamente revogado o art. 76 da Lei nº 1636/92, por afrontar o inciso XIV do artigo 37 da Constituição Federal e o inciso XIII do artigo 62 da Lei Orgânica do Município.
 
 
 Art. 4º.

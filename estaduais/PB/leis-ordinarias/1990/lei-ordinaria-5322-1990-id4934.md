@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.322 , de 12 de outubro de 19 90
 
-Reconhece de Utilidade Pública En- tidade Comunitária e dá outras providêg cias.
+Reconhece de Utilidade Pública Entidade Comunitária e dá outras providêg cias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

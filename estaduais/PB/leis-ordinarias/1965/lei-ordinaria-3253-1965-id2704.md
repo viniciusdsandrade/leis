@@ -17,7 +17,7 @@ ill GOV~RNO DA PARAlElA
 
 LEI N.' 3.253 ,de 4 de janeiro de 1965
 
-Cria o Município de Imaculada e dá outras prOVidên- cias.
+Cria o Município de Imaculada e dá outras prOVidências.
 
 o GOVERNA.DOR DO ESTADO DA PARAIBA I Faço saber que o P od9 r Legislativo dec'sta s eu sanciono a seguinte Lei:
 

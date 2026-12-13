@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.372 , de 7 de Dezembro de 19 65 Autoriza o Govêrno do Esta- do a conceder pensão e da outras providências.
+LEI N.° 3.372 , de 7 de Dezembro de 19 65 Autoriza o Govêrno do Estado a conceder pensão e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de C$ 35.000 (trinta e cinco mil cruzeiros) a Dona Helena Maia Be zerra Chaves, viúva do ex-servidor do Estado, José Cavalcanti Chaves.
 
-**Art. 20** - O Poder Executivo fica igualmente autorizado a a- brir crédito especial, no corrente exercício, pela Secretaria das Finanças, pa ra dar cumprimento a esta Lei.
+**Art. 20** - O Poder Executivo fica igualmente autorizado a abrir crédito especial, no corrente exercício, pela Secretaria das Finanças, pa ra dar cumprimento a esta Lei.
 
 **Art. 38** - Esta Lei entrará en vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 7 de Dezembro de 1965; ano 778 da Proclanação da República.
 

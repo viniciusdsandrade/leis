@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/39836"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1908/39836/39836_texto_integral.pdf"
 sha256_fonte: "e223f5a8b64c8d9ad63847732b2510a0baf89b547af38eb61335f30891765258"
-sha256_texto: "4d657d80d26561dd5614da37ccb315afc6f1279fdfdb64bdd1e11f625c5b4def"
+sha256_texto: "7cf2c992e9df5d9c515920bf444f1a3e1ba8561d0051e9db0c18b4f023a58375"
 baixado_em: "2026-10-30"
 ---
 
@@ -113,7 +113,7 @@ Art. 26.°—As subvenções concedidas pela presente lei Rebouças entregues em
 
 Art. 10.º—Fica o Poder Executivo autorisado a arrecadar, de accordo com as leis e regulamentos,
 
-Art. 27.o-As quantias recebidas a titulo de deposito de para o exercicio 1909, a quantia de 14:405$250, pelas rubricas seguintes : poderão ser transferidas para a receita eventual. Os deposi- tantes poderão requerer à restituição, desapparecido o motivo Mercadores ambulantes e outros 4:500$000 do deposito. Industrias e profissões . 9:169$650
+Art. 27.o-As quantias recebidas a titulo de deposito de para o exercicio 1909, a quantia de 14:405$250, pelas rubricas seguintes : poderão ser transferidas para a receita eventual. Os depositantes poderão requerer à restituição, desapparecido o motivo Mercadores ambulantes e outros 4:500$000 do deposito. Industrias e profissões . 9:169$650
 
 Art. 28.º—Fica o Poder Executivo autorisado a transferir Sanitario . . 735$600 14:4058250 para as verbas insufficientes aquellas que tiverem dotação 1.073:0008000 excedente ás necessidades dos respectivos serviços.
 
@@ -127,7 +127,7 @@ Art. 21.°- O periodo contas do exercicio terminará a 31 de Janeiro remuneraç�
 
 Art. 32.º—Revogam-se as disposições em contrario. Mando, portanto, a todas as autoridades a quem o co- de 15 dias.
 
-Art. 22.º-Continuam em vigor as disposições de leis de nhecimento e execução da presente lei competir, que a cum- orçamentos anteriores, pram e façam cumprir tão inteiramente como nella se contém. caracter permanente, que não te- nham sido expressamente revogadas e não forem contrarias Campinas, 51 de Outubro de 1908. á presente lei. OROSIMBO MATA.
+Art. 22.º-Continuam em vigor as disposições de leis de nhecimento e execução da presente lei competir, que a cum- orçamentos anteriores, pram e façam cumprir tão inteiramente como nella se contém. caracter permanente, que não tenham sido expressamente revogadas e não forem contrarias Campinas, 51 de Outubro de 1908. á presente lei. OROSIMBO MATA.
 
 Art. 23.º—Fica o Poder Executivo autorisado a transigir e estabelecer acordos rasoaveis nas liquidações das dividas Publicada na secretaria, aos 31 de Outubro de 1908. activas à Camara, ad referendum desta.
 

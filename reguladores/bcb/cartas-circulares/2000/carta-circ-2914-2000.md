@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002914
 
-Esclarece sobre a divulgacao dos parametros calculados pelo Banco Central do Brasil, conforme dis- posto na Circular no 2.972, de 2000, e na Resolucao no 2.692, de 2000.
+Esclarece sobre a divulgacao dos parametros calculados pelo Banco Central do Brasil, conforme disposto na Circular no 2.972, de 2000, e na Resolucao no 2.692, de 2000.
 
-Tendo em vista o disposto na Circular no 2.972, de 23 de marco de 2000, e na Carta-Circular no 2.908, de 4 de abril de 2000, comunicamos que os parametros volatilidade padrao para o dia t (SIGt), multiplicador para o dia t (Mt), parametro-base para o calcu- lo de ROi,j (RO) e fator de decaimento da correlacao (k), calculados pelo Banco Central do Brasil, para utilizacao na apuracao do valor diario da parcela do Patrimonio Liquido Exigido (PLE) para cobertura do risco decorrente da exposicao das operacoes denominadas em real e remuneradas com base em taxas prefixadas de juros a variacao das ta- xas praticadas no mercado, serao divulgados, diariamente, por meio da transacao PEFI300, opcoes 11 e 12, do Sistema de Informacoes Banco Central - SISBACEN.
+Tendo em vista o disposto na Circular no 2.972, de 23 de marco de 2000, e na Carta-Circular no 2.908, de 4 de abril de 2000, comunicamos que os parametros volatilidade padrao para o dia t (SIGt), multiplicador para o dia t (Mt), parametro-base para o calculo de ROi,j (RO) e fator de decaimento da correlacao (k), calculados pelo Banco Central do Brasil, para utilizacao na apuracao do valor diario da parcela do Patrimonio Liquido Exigido (PLE) para cobertura do risco decorrente da exposicao das operacoes denominadas em real e remuneradas com base em taxas prefixadas de juros a variacao das taxas praticadas no mercado, serao divulgados, diariamente, por meio da transacao PEFI300, opcoes 11 e 12, do Sistema de Informacoes Banco Central - SISBACEN.
 
 Brasilia, 29 de maio de 2000.
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.vitorino.pr.leg.br/norma/2464"
 fonte_texto: "https://sapl.vitorino.pr.leg.br/media/sapl/public/normajuridica/1990/2464/lei_organica_municipal_-_atualizada.pdf"
 sha256_fonte: "47b492d6095e3990032ba80e8619e402461969b7df630fa6564c091c9cb7e572"
-sha256_texto: "3dde6f106febb1f9014b0a6dbb9c8e4cb4444920c6294ecd5a4affe7dbfd64ba"
+sha256_texto: "00b817251c653d6efdd655fcb43f11c0e5b96f9f479d0332b7befdff76b3c7f5"
 baixado_em: "2026-10-15"
 ---
 
@@ -28,11 +28,11 @@ A CÂMARA MUNICIPAL PROMULGA A SEGUINTE LEI:
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** O Município de Vitorino, pessoa jurídica de direito publico interno, é unida de territorial que integra a organização político- administrativa da Republica Federati­va do Brasil e do Estado do Paraná, criado pela Lei nº 4.245 de 25 de Julho de 1.960, e instalada em 29 de novembro de 1.961, dotado de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Consti­tuição do Estado e por esta Lei Orgânica.
+**Art. 1º** O Município de Vitorino, pessoa jurídica de direito publico interno, é unida de territorial que integra a organização político-administrativa da Republica Federativa do Brasil e do Estado do Paraná, criado pela Lei nº 4.245 de 25 de Julho de 1.960, e instalada em 29 de novembro de 1.961, dotado de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
 
 **§ 1º** A data comemorativa da emancipação e administrativa do município, e de 29 de novembro.
 
-**Art. 2º** O território do município pode­rá ser dividido em distritos criados, orga­nizados e suprimidos por lei municipal, observada a legislação estadual, a consulta plebiscitária e o disposto nesta Lei Orgânica.
+**Art. 2º** O território do município poderá ser dividido em distritos criados, organizados e suprimidos por lei municipal, observada a legislação estadual, a consulta plebiscitária e o disposto nesta Lei Orgânica.
 
 **Art. 3º** Na denominação dos distritos e vedada:
 
@@ -40,7 +40,7 @@ I - a repetição de nomes de cidade ou vilas brasileiras;
 
 II - a designação de datas, nomes de pessoas vivas e expressões compostas de mais de três palavras, excluídas as partículas gramaticais.
 
-**Parágrafo único.** A alteração do nome do Município ou do Distrito, bem como a mudança de sede, dependerão de representação conjun­ta da Câmara e do Prefeito e também da consulta plebiscitária à respectiva população.
+**Parágrafo único.** A alteração do nome do Município ou do Distrito, bem como a mudança de sede, dependerão de representação conjunta da Câmara e do Prefeito e também da consulta plebiscitária à respectiva população.
 
 **Art. 4º** O Município integra a divisão administrativa do Estado.
 
@@ -48,7 +48,7 @@ II - a designação de datas, nomes de pessoas vivas e expressões compostas de 
 
 **Art. 6º** Constituem bens do Município, todas as coisas móveis e imóveis direitos e ações que a qualquer título lhe pertençam.
 
-**Parágrafo único.** O Município tem direi­to a participação no resultado da exploração de petróleo ou gás natural, de recursos hí­‐ dricos para fins de geração de energia elétrica e de outros recursos minerais de seu território.
+**Parágrafo único.** O Município tem direito a participação no resultado da exploração de petróleo ou gás natural, de recursos hí-‐ dricos para fins de geração de energia elétrica e de outros recursos minerais de seu território.
 
 **Art. 7º** São símbolos do Município, o Brasão, a Bandeira, e o Hino, representativo de sua cultura e historia.
 
@@ -68,13 +68,13 @@ III - instituir e arrecadar tributos de sua competência, bem como aplicar as su
 
 IV - criar, organizar e suprimir Distritos observando o disposto nesta Lei orgânica e na Legislação Estadual pertinente;
 
-V - instituir a guarda municipal destinada à proteção de seus bens, serviços e instala­ções, conforme dispuser a Lei;
+V - instituir a guarda municipal destinada à proteção de seus bens, serviços e instalações, conforme dispuser a Lei;
 
 VI - organizar e prestar, diretamente ou sob regime de concessão ou permissão, entre outros, os seguintes serviços:
 
 a) transporte coletivo urbano e intramunicipal que terá caráter essencial;
 
-b) abastecimento de agua e esgotos sani­tários;
+b) abastecimento de agua e esgotos sanitários;
 
 c) mercados, feiras e matadouros locais;
 
@@ -96,7 +96,7 @@ XI - fomentar a produção agropecuária e de mais atividades econômicas, inclu
 
 XII - preservar as florestas, a fauna e a flora;
 
-XIII - realizar serviços de assistência social, diretamente ou por meio de instituições privadas, conforme critérios e condições fi­‐ xadas em Lei municipal;
+XIII - realizar serviços de assistência social, diretamente ou por meio de instituições privadas, conforme critérios e condições fi-‐ xadas em Lei municipal;
 
 XIV - realizar programas de apoio às práticas desportivas;
 
@@ -104,7 +104,7 @@ XV - realizar programas de alfabetização;
 
 XVI - realizar atividades de defesa civil, inclusive a de combate a incêndio e prevenção de acidentes naturais em coordenação com a União e o Estado.
 
-XVII - promover, no que couber, adequado or­denamento territorial, mediante planejamento e controle do uso, do parcelamento da ocupação e conservação do solo urbano e rural;
+XVII - promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento da ocupação e conservação do solo urbano e rural;
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 2/49
 
@@ -118,13 +118,13 @@ c) construção e conservação de estradas, parques, jardins e hortos florestai
 
 d) construção e conservação de estradas vicinais;
 
-e) edificação e conservação de prédios pú­blicos municipais.
+e) edificação e conservação de prédios públicos municipais.
 
 XIX - Fixar:
 
-a) tarifas dos serviços públicos, inclusi­ve dos serviços de taxis;
+a) tarifas dos serviços públicos, inclusive dos serviços de taxis;
 
-b) horários de funcionamento dos estabele­cimentos industriais, comerciais e de serviço.
+b) horários de funcionamento dos estabelecimentos industriais, comerciais e de serviço.
 
 XX - sinalizar as vias publicas urbanas e rurais;
 
@@ -136,7 +136,7 @@ a) localização, instalação e funcionamento de estabelecimentos industriais, 
 
 b) afixação de cartazes, letreiros, anúncios faixas, emblemas e utilização de alto-falantes para fins de publicidade e propaganda;
 
-c) exercício de comércio eventual ou ambu­lante;
+c) exercício de comércio eventual ou ambulante;
 
 d) realização de jogos, espetáculos e divertimentos públicos, observadas as prescrições legais;
 
@@ -148,7 +148,7 @@ e) prestação dos serviços de táxis;
 
 #### CAPÍTULO I DOS PODERES MUNICIPAIS
 
-**Art. 10.** O Governo Municipal é constituí­do pelos poderes Legislativo e Executivo, inde­pendente e harmônicos entre si.
+**Art. 10.** O Governo Municipal é constituído pelos poderes Legislativo e Executivo, independente e harmônicos entre si.
 
 **Parágrafo único.** É vedada aos Poderes Municipais a delegação reciproca de atribuições, salvo nos casos previstos nesta Lei Orgânica.
 
@@ -156,21 +156,21 @@ e) prestação dos serviços de táxis;
 
 ##### Seção I Da Câmara Municipal
 
-**Art. 11.** O Poder Legislativo é exercido pe­la Câmara Municipal, composta de Vereadores e eleitos para cada legislatura entre cidadãos de dezoito anos, no exercício dos direitos políticos, pelo voto direto e secreto.
+**Art. 11.** O Poder Legislativo é exercido pela Câmara Municipal, composta de Vereadores e eleitos para cada legislatura entre cidadãos de dezoito anos, no exercício dos direitos políticos, pelo voto direto e secreto.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 3/49
 
 **Parágrafo único.** Cada legislatura terá a duração de 04 (quatro) anos.
 
-**Art. 12.** O número de Vereadores será fixado pela câmara Municipal observados os limites estabelecidos no inciso IV do artigo 29 da Cons­tituição Federal e no inciso IV do artigo 16 da Constituição Estadual e as seguintes normas:
+**Art. 12.** O número de Vereadores será fixado pela câmara Municipal observados os limites estabelecidos no inciso IV do artigo 29 da Constituição Federal e no inciso IV do artigo 16 da Constituição Estadual e as seguintes normas:
 
 I - o número de habitantes a ser utilizado como base de cálculo do numero de Vereadores será aquele fornecido, mediante certidão, pela Fundação Instituto Brasileiro de Geografia e Estatística - IBGE;
 
-II - o número de vereadores será fixado, me­diante decreto legislativo, até o final da sessão legislativa do ano que anteceder as eleições municipais;
+II - o número de vereadores será fixado, mediante decreto legislativo, até o final da sessão legislativa do ano que anteceder as eleições municipais;
 
 III - a Mesa da Câmara enviará ao Tribunal Regional Eleitoral, logo após sua edição, cópia do decreto legislativo de que trata o inciso anterior.
 
-**Art. 13** Salvo disposição em contrário des­ta Lei Orgânica, as deliberações da Câmara Mu­nicipal e de suas comissões serão tomadas por maioria de votos, presente a maioria absoluta de seus membros.
+**Art. 13** Salvo disposição em contrário desta Lei Orgânica, as deliberações da Câmara Municipal e de suas comissões serão tomadas por maioria de votos, presente a maioria absoluta de seus membros.
 
 **Art. 13.** A o total de despesa do Poder Legislativo Municipal, incluídos os subsídios dos Vereadores e excluídos os gastos com inativos, não poderá ultrapassar a 8% (oito por cento), relativos ao somatório das receita tributária e das transferências previstas no parágrafo 5º do art. 153 e arts. 158 e 159 da Constituição Federal, efetivamente arrecadado no exercício anterior.
 
@@ -194,7 +194,7 @@ III - enviá-lo a menor em relação a proporção fixada na Lei Orçamentária.
 
 "Prometo cumprir e Constituição Federal, a Constituição do Estado e a Lei Orgânica Municipal, observar as leis, desempenhar o mandato que me foi confiado e trabalhar pelo progresso do Município e bem-estar de seu povo".
 
-**§ 2º** Prestado o compromisso pelo presiden­te, o secretário que for designado para esse fim fará a chamada nominal de cada Vereador que declarará:
+**§ 2º** Prestado o compromisso pelo presidente, o secretário que for designado para esse fim fará a chamada nominal de cada Vereador que declarará:
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 4/49
 
@@ -210,15 +210,15 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 4/49
 
 I - Assunto de interesse local, inclusive suplementando a Legislação Federal e Estadual, notadamente no que diz respeito:
 
-a) a saúde, a assistência publica e a pro­teção e garantia das pessoas portadoras de deficiência;
+a) a saúde, a assistência publica e a proteção e garantia das pessoas portadoras de deficiência;
 
-b) a proteção de documentos, obras e outros bens de valor histórico, artístico e cultural, como os monumentos, as paisagens naturais notá­veis e os sítios arqueológicos do Município;
+b) a proteção de documentos, obras e outros bens de valor histórico, artístico e cultural, como os monumentos, as paisagens naturais notáveis e os sítios arqueológicos do Município;
 
 c) a impedir invasão, destruição e descaracterização de obras de arte e outros bens de valor histórico, artístico e cultural do município;
 
 d) à abertura de meios de acesso a cultura a educação e a ciência;
 
-e) à proteção ao meio ambiente e ao comba­te à poluição.
+e) à proteção ao meio ambiente e ao combate à poluição.
 
 f) ao incentivo a indústria e ao comércio;
 
@@ -230,7 +230,7 @@ i) á produção de programas de construção de moradias e melhorando as condi�
 
 j) ao combate às causas da pobreza e aos fatores de marginalização, promovendo a integração social dos setores desfavorecidos;
 
-l) ao registro, ao acompanhamento e à fis­calização das concessões de pesquisas e exploração dos recursos hídricos e minerais em seu território;
+l) ao registro, ao acompanhamento e à fiscalização das concessões de pesquisas e exploração dos recursos hídricos e minerais em seu território;
 
 m) ao estabelecimento e a implantação da política de educação para o transito;
 
@@ -258,7 +258,7 @@ VIII - alienação e concessão de bens imóveis;
 
 IX - aquisição de bens imóveis, quando se tratar de doação;
 
-X - criação, organização e supressão de Dis­tritos, observada a Legislação Estadual;
+X - criação, organização e supressão de Distritos, observada a Legislação Estadual;
 
 XI - criação, alteração e extinção de cargos empregos e funções publicas e fixação da respectiva remuneração;
 
@@ -266,17 +266,17 @@ XII - alteração de denominação de próprios, vias e logradouros públicos;
 
 XIII - guarda municipal destinada a proteger bens, serviços e instalações do Município.
 
-XIV - ordenamento, parcelamento, uso e ocu­pação do solo urbano;
+XIV - ordenamento, parcelamento, uso e ocupação do solo urbano;
 
-XV - organização e prestação de serviços pú­blicos.
+XV - organização e prestação de serviços públicos.
 
-**Art. 16.** Compete a câmara Municipal, priva­tivamente, entre outras, as seguintes atribui­ções:
+**Art. 16.** Compete a câmara Municipal, privativamente, entre outras, as seguintes atribuições:
 
 I - eleger sua mesa Diretora>> bem como destituí-la na forma desta Lei Orgânica e do Regimento Interno;
 
 II - elaborar o seu regimento interno;
 
-III - fixar a remuneração do Prefeito, do Vice-Prefeito, e dos Vereadores, observando-se o disposto no inciso V do artigo 29 da Constituição Federal e o estabelecido nesta Lei Orgâni­ca;
+III - fixar a remuneração do Prefeito, do Vice-Prefeito, e dos Vereadores, observando-se o disposto no inciso V do artigo 29 da Constituição Federal e o estabelecido nesta Lei Orgânica;
 
 III - fixar, mediante lei de sua iniciativa, os subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais, observando o que dispõem os Arts. 37, XI, 39, parágrafo 4º, 150, II, 153, III, parágrafo 2º, I, da Constituição Federal. (Redação dada pela Emenda à
 
@@ -286,7 +286,7 @@ IV - exercer, com o auxilio do Tribunal de Contas ou órgão estadual competente
 
 V - julgar as contas anuais do Município e apreciar os relatórios sobre a execução dos pia nos de Governo;
 
-VI - sustar os atos normativos do Poder Exe­cutivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
+VI - sustar os atos normativos do Poder Executivo que exorbitem do poder regulamentar ou dos limites de delegação legislativa;
 
 VII - dispor sobre sua organização, funciona mento, polícia, criação, transformação ou extinção de cargos, empregos e funções de seus serviços e fixar a respectiva remuneração;
 
@@ -310,31 +310,31 @@ XII - proceder e julgar os Vereadores, na forma desta Lei Orgânica;
 
 XIII - representar o Procurador Geral da Justiça, mediante aprovação de dois terços dos seus membros, contra o Prefeito, o Vice-Prefeito e Secretários Municipais ou ocupantes de cargos da mesma natureza, pela prática de crime contra a administração pública que tiver conhecimento;
 
-XIV - dar posse ao Prefeito e ao Vice-Prefei­to, conhecer de sua renuncia e afasta-lo definitivamente do cargo, nos termos previsto em Lei;
+XIV - dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renuncia e afasta-lo definitivamente do cargo, nos termos previsto em Lei;
 
-XV - conceder licença ao Prefeito, Vice-Prefeito e aos Vereadores para afastamento do car­go;
+XV - conceder licença ao Prefeito, Vice-Prefeito e aos Vereadores para afastamento do cargo;
 
-XVI - criar comissões especiais de inquéritos sobre fato determinado que se inclua na competência da Câmara Municipal, sempre que o reque­rer pelo menos um terço dos membros da Câmara;
+XVI - criar comissões especiais de inquéritos sobre fato determinado que se inclua na competência da Câmara Municipal, sempre que o requerer pelo menos um terço dos membros da Câmara;
 
 XVII - convocar os Secretários Municipais ou ocupantes de cargos da mesma natureza e funcionários para prestar informações sobre matéria de sua competência;
 
-XVIII - solicitar informações ao Prefeito Mu­nicipal sobre assuntos referentes a Administra­ção.
+XVIII - solicitar informações ao Prefeito Municipal sobre assuntos referentes a Administração.
 
 XIX - autorizar referendo e convocar plebiscito;
 
 XX - decidir sobre a perda de mandato de Vereador, por voto secreto e maioria absoluta, nas hipóteses previstas nesta Lei Orgânica;
 
-XXI - conceder títulos honoríficos a pessoas que tenham reconhecidamente prestado serviços ao Município, mediante Decreto Legislativo aprovado pela maioria de dois terços de seus mem­bros.
+XXI - conceder títulos honoríficos a pessoas que tenham reconhecidamente prestado serviços ao Município, mediante Decreto Legislativo aprovado pela maioria de dois terços de seus membros.
 
 XXII - fixar, para viger na legislatura subsequente, o subsídio dos Vereadores, anteriormente a realização do pleito eleitoral, observando o que dispõe a Constituição Federal e esta Lei Orgânica, não podendo o mesmo ultrapassar o correspondente a 20% (vinte por cento) do subsídio do Deputado Estadual. (Redação acrescida pela Emenda à Lei Orgânica nº 2/2000)
 
 **§ 1º** É fixado em 15 (quinze) dias o prazo para que os responsáveis pelos órgãos da administração direta e indireta do Município prestem as informações e encaminhem documentos requisitados pela Câmara Municipal na forma desta Lei Orgânica.
 
-**§ 2º** O não atendimento no prazo estipulado no parágrafo anterior faculta ao Presidente da Câmara solicitar, na forma da Legislação vigen­te, a intervenção do Poder Judiciário para fazer cumprir a legislação:
+**§ 2º** O não atendimento no prazo estipulado no parágrafo anterior faculta ao Presidente da Câmara solicitar, na forma da Legislação vigente, a intervenção do Poder Judiciário para fazer cumprir a legislação:
 
 SESSÃO IV DO EXAME PÚBLICO DAS CONTAS MUNICIPAIS
 
-**Art. 17.** as contas do Município ficarão a disposição dos cidadãos durante 60 (sessenta) di­as, a partir de 15 (quinze) de abril de cada exercício, no horário de funcionamento da Câmara Municipal, em local de fácil acesso ao Público.
+**Art. 17.** as contas do Município ficarão a disposição dos cidadãos durante 60 (sessenta) dias, a partir de 15 (quinze) de abril de cada exercício, no horário de funcionamento da Câmara Municipal, em local de fácil acesso ao Público.
 
 **§ 1º** A consulta às contas municipais poderá ser feita por qualquer cidadão, independente de requerimento, autorização ou despacho de qualquer autoridade.
 
@@ -352,21 +352,21 @@ III - conter elementos e provas nas quais se fundamenta o reclamante.
 
 **§ 4º** As vias de reclamação apresentadas no protocolo da Câmara terão a seguinte destinação:
 
-I - a primeira via deverá ser encaminhada pe­la Câmara, ao Tribunal de Contas ou Órgão equi­valente, mediante ofício;
+I - a primeira via deverá ser encaminhada pela Câmara, ao Tribunal de Contas ou Órgão equivalente, mediante ofício;
 
-II - a segunda via deverá ser anexada às con­tas a disposição do público pelo prazo que res­tar ao exame e apreciação;
+II - a segunda via deverá ser anexada às contas a disposição do público pelo prazo que restar ao exame e apreciação;
 
 III - a terceira via se constituirá em recibo do reclamante e devera ser autenticada pelo servidor que a receber no protocolo;
 
 IV - a quarta via será arquivada na Câmara Municipal;
 
-**§ 5º** A anexação da segunda via, de que tra­ta o inciso II do § 4º deste artigo, independe­rá do despacho de qualquer autoridade e deverá ser feita no prazo de 48 (quarenta e oito)horas pelo servidor que a tenha recebido no protocolo da Câmara, sob pena de suspensão, sem vencimen­tos, pelo prazo de 15 (quinze) dias.
+**§ 5º** A anexação da segunda via, de que trata o inciso II do § 4º deste artigo, independerá do despacho de qualquer autoridade e deverá ser feita no prazo de 48 (quarenta e oito)horas pelo servidor que a tenha recebido no protocolo da Câmara, sob pena de suspensão, sem vencimentos, pelo prazo de 15 (quinze) dias.
 
-**Art. 18.** A Câmara Municipal enviará ao re­clamante cópia da correspondência que encaminhou ao Tribunal de Contas ou órgão equivalente.
+**Art. 18.** A Câmara Municipal enviará ao reclamante cópia da correspondência que encaminhou ao Tribunal de Contas ou órgão equivalente.
 
 ##### Seção V Da Remuneração Dos Agentes Políticos
 
-**Art. 19** A remuneração do Prefeito, do Vice-Prefeito e dos Vereadores será fixada pela Câmara Municipal no ultimo ano da legislatura, ate 60 (sessenta) dias antes das eleições Municipais vigorando para a legislatura seguinte, observa­do o disposto na Constituição Federal.
+**Art. 19** A remuneração do Prefeito, do Vice-Prefeito e dos Vereadores será fixada pela Câmara Municipal no ultimo ano da legislatura, ate 60 (sessenta) dias antes das eleições Municipais vigorando para a legislatura seguinte, observado o disposto na Constituição Federal.
 
 **Art. 19.** A fixação do subsídio do Prefeito e do Vice-Prefeito será efetuada nos termos do art. 16, III e dos Vereadores nos termos do art. 16, XXII, desta Lei Orgânica.
 
@@ -376,9 +376,9 @@ IV - a quarta via será arquivada na Câmara Municipal;
 
 Emenda à Lei Orgânica nº 2/2000)
 
-**Art. 20** A remuneração do Prefeito, do Vice Prefeito e dos Vereadores será fixada determinando-se o valor em moeda corrente no País, ve­dada qualquer vinculação.
+**Art. 20** A remuneração do Prefeito, do Vice Prefeito e dos Vereadores será fixada determinando-se o valor em moeda corrente no País, vedada qualquer vinculação.
 
-**Art. 20** A remuneração do Prefeito e do Vice-Prefeito, será fixada determinando-se o valor em moeda corrente do país. A remuneração dos Vereadores será fixada em moeda corrente do país ou per­centual sobre a Receita Orçamentária do Município. (Redação dada pela Lei nº 432/1992)
+**Art. 20** A remuneração do Prefeito e do Vice-Prefeito, será fixada determinando-se o valor em moeda corrente do país. A remuneração dos Vereadores será fixada em moeda corrente do país ou percentual sobre a Receita Orçamentária do Município. (Redação dada pela Lei nº 432/1992)
 
 **Art. 20.** Os subsídios do Prefeito, Vice-Prefeito e Vereadores serão fixados em valores que representem moeda corrente do país, vedada qualquer vinculação. (Redação dada pela Emenda à Lei Orgânica nº 2/2000)
 
@@ -386,17 +386,17 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 8/49
 
 **§ 1º** A remuneração de que trata este artigo, exceto a dos Vereadores, será atualizada peio aumento do funcionalismo Municipal. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
 
-**§ 2º** A remuneração do prefeito será compos­ta de subsídios e verba de representação. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
+**§ 2º** A remuneração do prefeito será composta de subsídios e verba de representação. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
 
 **§ 3º** A verba de representação do Prefeito Municipal a qual se refere o parágrafo anterior não poderá exceder a dois terços de seus subsídios. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
 
 **§ 4º** A verba de representação do Vice-Prefeito não poderá exceder a metade da que for fixada para o Prefeito Municipal. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
 
-**§ 5º** A remuneração dos Vereadores será dividida em parte fixa e variável, vedados acrésci­mos a qualquer título. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
+**§ 5º** A remuneração dos Vereadores será dividida em parte fixa e variável, vedados acréscimos a qualquer título. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
 
-**§ 6º** A verba de representação do Presidente da Câmara, que integra a remuneração, não pode­rá exceder a dois terços da que for fixada ao Prefeito Municipal. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
+**§ 6º** A verba de representação do Presidente da Câmara, que integra a remuneração, não poderá exceder a dois terços da que for fixada ao Prefeito Municipal. (Revogado pela Emenda à Lei Orgânica nº 2/2000)
 
-**Art. 21** A remuneração dos Vereadores terá como limite máximo o valor percebido como remu­neração pelo Prefeito Municipal.
+**Art. 21** A remuneração dos Vereadores terá como limite máximo o valor percebido como remuneração pelo Prefeito Municipal.
 
 **Art. 21.** O subsídio dos Vereadores terá como limite máximo o subsídio fixado para o Prefeito Municipal. (Redação dada pela
 
@@ -404,41 +404,41 @@ Emenda à Lei Orgânica nº 2/2000)
 
 **Art. 22.** A não fixação da remuneração do Prefeito Municipal, do Vice-Prefeito e dos Vereadores até a data prevista nesta Lei Orgânica implicará a suspensão do pagamento da remuneração dos Vereadores.
 
-**Parágrafo único.** No caso da não fixação pre­valecerá a remuneração do mês de dezembro do último ano da legislatura, sendo este valor atua­lizado monetariamente pelo índice Oficial.
+**Parágrafo único.** No caso da não fixação prevalecerá a remuneração do mês de dezembro do último ano da legislatura, sendo este valor atualizado monetariamente pelo índice Oficial.
 
-**Art. 23.** A Lei fixara critérios de indeniza­ção de despesas de viagem do Prefeito, do Vice-Prefeito e dos Vereadores.
+**Art. 23.** A Lei fixara critérios de indenização de despesas de viagem do Prefeito, do Vice-Prefeito e dos Vereadores.
 
-**Parágrafo único.** A indenização de que trata este artigo não será considerada como remunera­ção.
+**Parágrafo único.** A indenização de que trata este artigo não será considerada como remuneração.
 
 ##### Seção VI Da Eleição da Mesa
 
-**Art. 24.** Imediatamente após a posse os Vereadores reunir-se-ão sob a presidência do Verea­dor que mais recentemente tenha exercido cargo na mesa, ou na hipótese de inexistir tal situação, do mais votado entre os presentes e, havendo maioria absoluta dos membros da Câmara, ele­gerão os componentes da mesa, que ficarão auto­maticamente empossados.
+**Art. 24.** Imediatamente após a posse os Vereadores reunir-se-ão sob a presidência do Vereador que mais recentemente tenha exercido cargo na mesa, ou na hipótese de inexistir tal situação, do mais votado entre os presentes e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes da mesa, que ficarão automaticamente empossados.
 
 **§ 1º** O mandato da mesa será de 02 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
 
 **§ 1º** O mandato da Mesa Diretora será de 01 (um) ano, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente. (Redação dada pela Emenda à Lei Orgânica nº 5/2019)
 
-**§ 2º** Na hipótese de não haver número sufi­ciente para eleição da mesa, o Vereador que mais recentemente tenha exercido cargo ou, na hipótese de inexistir tal situação, o mais votado entre os presentes permanecerá na presidência e convocará sessão diárias, até que seja eleita a mesa.
+**§ 2º** Na hipótese de não haver número suficiente para eleição da mesa, o Vereador que mais recentemente tenha exercido cargo ou, na hipótese de inexistir tal situação, o mais votado entre os presentes permanecerá na presidência e convocará sessão diárias, até que seja eleita a mesa.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 9/49
 
-**§ 3º** A eleição para renovação da mesa rea­lizar-se-á obrigatoriamente na ultima sessão ordinária da sessão legislativa, empossando-se os eleitos, em 1º de janeiro.
+**§ 3º** A eleição para renovação da mesa realizar-se-á obrigatoriamente na ultima sessão ordinária da sessão legislativa, empossando-se os eleitos, em 1º de janeiro.
 
 **§ 3º** A eleição para renovação dos membros da Mesa realizar-se-á obrigatoriamente na última sessão ordinária da sessão legislativa, declarando-se automaticamente empossados os eleitos a partir de 1º de janeiro. (Redação dada pela Emenda à Lei Orgânica nº 5/2019)
 
-**§ 4º** Caberá ao Regimento Interno da Câmara Municipal, dispor sobre a composição da Mesa Diretora e, subsidiariamente, sobre a sua elei­ção.
+**§ 4º** Caberá ao Regimento Interno da Câmara Municipal, dispor sobre a composição da Mesa Diretora e, subsidiariamente, sobre a sua eleição.
 
-**§ 5º** Qualquer componente da mesa poderá ser destituído pelo voto da maioria absoluta dos membros da Câmara Municipal quando faltoso, omisso ou ineficiência no desempenho de suas atribuições devendo o Regimento Interno da Câmara Municipal dispor sobre o processo de des­tituição e sobre a substituição do membro des­tituído.
+**§ 5º** Qualquer componente da mesa poderá ser destituído pelo voto da maioria absoluta dos membros da Câmara Municipal quando faltoso, omisso ou ineficiência no desempenho de suas atribuições devendo o Regimento Interno da Câmara Municipal dispor sobre o processo de destituição e sobre a substituição do membro destituído.
 
 ##### Seção VII Das Atribuições da Mesa
 
-**Art. 25.** Compete a mesa da Câmara Municipal além de outras atribuições estipuladas no Regi­mento Interno:
+**Art. 25.** Compete a mesa da Câmara Municipal além de outras atribuições estipuladas no Regimento Interno:
 
-I - enviar ao Prefeito Municipal, até o primeiro dia de março, as contas do exercício an­terior;
+I - enviar ao Prefeito Municipal, até o primeiro dia de março, as contas do exercício anterior;
 
-II - Propor ao plenário projetos de resolu­ção que criem, transformem e extingam cargos, empregos ou funções da Câmara Municipal, bem como a fixação da respectiva remuneração, observadas as determinações legais;
+II - Propor ao plenário projetos de resolução que criem, transformem e extingam cargos, empregos ou funções da Câmara Municipal, bem como a fixação da respectiva remuneração, observadas as determinações legais;
 
-III - declarar a perda de mandato de Vereador, de oficio ou por provocação de qualquer dos membros da Câmara, nos casos previstos nos incisos I a VIII do artigo 42 desta Lei Orgânica, asse­gurada ampla defesa, nos termos do Regimento Interno;
+III - declarar a perda de mandato de Vereador, de oficio ou por provocação de qualquer dos membros da Câmara, nos casos previstos nos incisos I a VIII do artigo 42 desta Lei Orgânica, assegurada ampla defesa, nos termos do Regimento Interno;
 
 IV - elaborar e encaminhar ao Prefeito, até o dia 31 de agosto, após a aprovação pelo plenário, a proposta parcial do orçamento da Câmara, para ser incluída na proposta geral do Município, prevalecendo, na hipótese da não aprovação pelo plenário, a proposta elaborada pela mesa.
 
@@ -450,15 +450,15 @@ IV - elaborar e encaminhar ao Prefeito, até o dia 31 de agosto, após a aprova�
 
 **Art. 26.** A Sessão Legislativa anual será de 2 de fevereiro a 17 de julho e 1º de agosto a 22 de dezembro, independente de convocação. (Redação dada pela Emenda à Lei Orgânica nº 5/2019)
 
-**§ 1º** As reuniões marcadas para as datas es­tabelecidas no caput serão transferidas para o primeiro dia útil subsequente quando recaírem em sábados, domingos ou feriados.
+**§ 1º** As reuniões marcadas para as datas estabelecidas no caput serão transferidas para o primeiro dia útil subsequente quando recaírem em sábados, domingos ou feriados.
 
-**§ 2º** A Câmara Municipal reunir-se-á em Ses­sões Ordinárias, Extraordinárias, solenes e Se­cretas, conforme dispuser o seu Regimento Interno, e as remunerará de acordo com o estabeleci­do nesta Lei Orgânica.
+**§ 2º** A Câmara Municipal reunir-se-á em Sessões Ordinárias, Extraordinárias, solenes e Secretas, conforme dispuser o seu Regimento Interno, e as remunerará de acordo com o estabelecido nesta Lei Orgânica.
 
 **Art. 27.** As Sessões da Câmara deverão ser realizadas, em recinto destinado ao seu funcionamento, considerando-se nulas as que
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 10/49
 
-se realiza­rem fora dele.
+se realizarem fora dele.
 
 **§ 1º** Comprovada a impossibilidade de acesso aquele recinto ou outra causa que impeça a sua utilização, poderão ser realizadas sessões em outro local, por decisão do Presidente da Mesa.
 
@@ -468,7 +468,7 @@ se realiza­rem fora dele.
 
 **Art. 29.** As sessões somente poderão ser abertas pelo Presidente da Câmara ou por outro membro da Mesa com a presença mínima de um terço de seus membros.
 
-**Parágrafo único.** Considerar-se-á presente a sessão o Vereador que assinar o livro ou as fo­lhas de presença até o início da ordem do dia e participar das votações.
+**Parágrafo único.** Considerar-se-á presente a sessão o Vereador que assinar o livro ou as folhas de presença até o início da ordem do dia e participar das votações.
 
 **Art. 30.** A convocação extraordinária da Câmara Municipal dar-se-á:
 
@@ -482,7 +482,7 @@ III - a requerimento da maioria absoluta dos membros da Câmara.
 
 ##### Seção IX Das Comissões
 
-**Art. 31.** A câmara Municipal terá Comissões Permanentes e Especiais, constituídas na forma e com as atribuições definidas no Regimento In­terno ou no ato de que resultar a sua criação.
+**Art. 31.** A câmara Municipal terá Comissões Permanentes e Especiais, constituídas na forma e com as atribuições definidas no Regimento Interno ou no ato de que resultar a sua criação.
 
 **§ 1º** Em cada comissão será assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da Câmara.
 
@@ -490,11 +490,11 @@ III - a requerimento da maioria absoluta dos membros da Câmara.
 
 I - discutir e votar projeto de lei que dispensar, na forma do regimento, a competência do Plenário, salvo se houver recursos de um décimo dos seus membros;
 
-II - realizar audiências públicas com entida­des da sociedade civil;
+II - realizar audiências públicas com entidades da sociedade civil;
 
-III - convocar Secretários Municipais ou ocu­pantes de cargos da mesma natureza e funcionários públicos Municipais para prestar informações sobre assuntos inerentes as suas atribuições;
+III - convocar Secretários Municipais ou ocupantes de cargos da mesma natureza e funcionários públicos Municipais para prestar informações sobre assuntos inerentes as suas atribuições;
 
-IV - receber petições, reclamações represen­tações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades publi­cas;
+IV - receber petições, reclamações representações ou queixas de qualquer pessoa contra atos ou omissões das autoridades ou entidades publicas;
 
 V - solicitar depoimento de qualquer autoridade ou cidadão;
 
@@ -504,11 +504,11 @@ VI - apreciar programas de obras e planos e sobre eles emitir parecer;
 
 VII - acompanhar junto à Prefeitura Municipal a elaboração da Proposta Orçamentária, bem como a sua posterior execução.
 
-**Art. 32.** As comissões Especiais de Inquérito que terão poderes de investigação próprios das autoridades Judiciais, alem de outros previstos no Regimento Interno, serão criadas pela câmara mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Publico para que este promova a responsabilidade civil ou crimi­nal dos infratores.
+**Art. 32.** As comissões Especiais de Inquérito que terão poderes de investigação próprios das autoridades Judiciais, alem de outros previstos no Regimento Interno, serão criadas pela câmara mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Publico para que este promova a responsabilidade civil ou criminal dos infratores.
 
 **Art. 33.** Qualquer entidade da sociedade Civil poderá solicitar ao Presidente da Câmara que lhe permita emitir conceito ou opiniões, junto as comissões, sobre projeto que nelas se encontrem para estudo.
 
-**Parágrafo único.** O Presidente da Câmara enviará o pedido ao Presidente da respectiva comis­são, a quem caberá deferir ou indeferir o requerimento, indicando, se for o caso, dia e hora para o pronunciamento e seu tempo de duração.
+**Parágrafo único.** O Presidente da Câmara enviará o pedido ao Presidente da respectiva comissão, a quem caberá deferir ou indeferir o requerimento, indicando, se for o caso, dia e hora para o pronunciamento e seu tempo de duração.
 
 ##### Seção X Do Presidente da Câmara Municipal
 
@@ -516,11 +516,11 @@ VII - acompanhar junto à Prefeitura Municipal a elaboração da Proposta Orçam
 
 I - representar a Câmara Municipal.
 
-II - dirigir, executar e disciplinar os traba­lhos legislativos e administrativos da Câmara;
+II - dirigir, executar e disciplinar os trabalhos legislativos e administrativos da Câmara;
 
 III - interpretar e fazer cumprir o Regimento Interno;
 
-IV - promulgar as resoluções e os decretos legislativos, bem como as leis que receberem san­ções tácita e as cujo veto tenha sido rejeitado pelo Plenário e não tenham sido promulgadas pe­lo Prefeito Municipal;
+IV - promulgar as resoluções e os decretos legislativos, bem como as leis que receberem sanções tácita e as cujo veto tenha sido rejeitado pelo Plenário e não tenham sido promulgadas pelo Prefeito Municipal;
 
 V - fazer publicar os atos da Mesa, bem como as resoluções, os Decretos Legislativos e as leis por ele promulgadas;
 
@@ -542,7 +542,7 @@ XII - realizar audiências públicas com entidades da sociedade civil e com memb
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 12/49
 
-XIII - administrar os serviços da Câmara Municipal, fazendo lavrar os atos pertinentes a es­sa área de gestão.
+XIII - administrar os serviços da Câmara Municipal, fazendo lavrar os atos pertinentes a essa área de gestão.
 
 **Art. 35.** O Presidente da Câmara, ou quem o substituir, somente manifestara o seu voto nas seguintes hipóteses:
 
@@ -558,9 +558,9 @@ III - quando ocorrer empate em qualquer votação no Plenário.
 
 I - substituir o Presidente da Câmara em suas faltas, ausências, impedimentos ou licenças;
 
-II - promulgar e fazer publicar, obrigatoria­mente, as resoluções e os Decretos Legislativos sempre que o Presidente ainda que se ache em exercício, deixar de faze-lo no prazo estabelecido;
+II - promulgar e fazer publicar, obrigatoriamente, as resoluções e os Decretos Legislativos sempre que o Presidente ainda que se ache em exercício, deixar de faze-lo no prazo estabelecido;
 
-III - promulgar e fazer publicar, obrigatoria­mente, as leis quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do mandato de membro da mesa.
+III - promulgar e fazer publicar, obrigatoriamente, as leis quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do mandato de membro da mesa.
 
 ##### Seção XII Do Secretário da Câmara Municipal
 
@@ -568,7 +568,7 @@ III - promulgar e fazer publicar, obrigatoria­mente, as leis quando o Prefeito 
 
 I - redigir a ata das Sessões Secretas e das Reuniões da Mesa;
 
-II - acompanhar e supervisionar a redação das atas das demais sessões e proceder a sua leitu­ra;
+II - acompanhar e supervisionar a redação das atas das demais sessões e proceder a sua leitura;
 
 III - fazer a chamada dos Vereadores;
 
@@ -584,7 +584,7 @@ VI - substituir os demais membros da Mesa, quando necessário.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 13/49
 
-**Art. 38.** Os Vereadores gozam de inviolabili­dade por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Muni­cípio.
+**Art. 38.** Os Vereadores gozam de inviolabilidade por suas opiniões, palavras e votos no exercício do mandato e na circunscrição do Município.
 
 **Art. 39.** Os Vereadores não serão obrigados a testemunhar, perante a Câmara, sobre informações recebidas ou prestadas em razão do exercício do mandato, nem sobre as pessoas que lhes confiaram ou deles receberam informações.
 
@@ -596,25 +596,25 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 13/49
 
 I - desde a expedição de diploma;
 
-a) firmarem ou manterem contrato com o Muni­cípio, suas autarquias, empresas públicas, sociedades de economia mista, fundações ou empresas concessionárias de serviços públicos Municipais salvo quando o contrato obedecer a cláusulas uniformes;
+a) firmarem ou manterem contrato com o Município, suas autarquias, empresas públicas, sociedades de economia mista, fundações ou empresas concessionárias de serviços públicos Municipais salvo quando o contrato obedecer a cláusulas uniformes;
 
 b) aceitarem ou exercerem cargo, função ou emprego remunerado, inclusive os de que sejam demissíveis ad nutum, nas entidades constantes da alínea anterior.
 
 II - desde a posse:
 
-a) serem proprietário, controladores de em­presas que gozem de favor decorrente de contra­to com o Município ou nela exercer função remu­nerada;
+a) serem proprietário, controladores de empresas que gozem de favor decorrente de contrato com o Município ou nela exercer função remunerada;
 
 b) ocuparem cargo ou função de que sejam demissíveis ad nutum nas entidades referidas na alínea A do inciso I, salvo o cargo de Secretário Municipal ou equivalente;
 
-c) patrocinarem causas em que seja interes­sada qualquer das entidades a que se refere a alínea A do inciso L;
+c) patrocinarem causas em que seja interessada qualquer das entidades a que se refere a alínea A do inciso L;
 
 d) serem titulares de mais de um cargo ou mandato eletivo.
 
 **Art. 42.** Perderá o mandato o Vereador:
 
-I - que infringir qualquer das proibições es­tabelecidas no artigo anterior;
+I - que infringir qualquer das proibições estabelecidas no artigo anterior;
 
-II - cujo procedimento for declarado incompa­tível com o decoro parlamentar;
+II - cujo procedimento for declarado incompatível com o decoro parlamentar;
 
 III - que deixar de comparecer, em cada Sessão Legislativa, á terça parte das Sessões Ordinárias da Câmara, salvo em caso de licença ou de missão autorizada;
 
@@ -628,7 +628,7 @@ VII - que deixar de residir no Município;
 
 VIII - que deixar de tomar posse, sem motivo justificado dentro do prazo estabelecido nesta Lei Orgânica.
 
-**§ 1º** Extingue-se o mandato, e assim será declarado pelo Presidente da Câmara, quando ocor­rer falecimento ou renúncia por
+**§ 1º** Extingue-se o mandato, e assim será declarado pelo Presidente da Câmara, quando ocorrer falecimento ou renúncia por
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 14/49
 
@@ -636,19 +636,19 @@ escrito do Vereador.
 
 **§ 2º** Nos casos dos incisos I, II, VI e VII deste artigo, a perda do mandato será decidida pela Câmara por voto escrito e a maioria absoluta, mediante provocação da Mesa ou de partido político representado na Câmara assegurada ampla defesa:
 
-**§ 3º** Nos casos dos incisos III, IV e VIII, a perda do mandato será declarada pela Mesa da Câmara, de ofício ou mediante provocação de qual­quer Vereador ou de Partido político represen­tado na Câmara, assegurada ampla defesa.
+**§ 3º** Nos casos dos incisos III, IV e VIII, a perda do mandato será declarada pela Mesa da Câmara, de ofício ou mediante provocação de qualquer Vereador ou de Partido político representado na Câmara, assegurada ampla defesa.
 
 ###### Subseção III Do Vereador Servidor Público
 
 **Art. 43.** O exercício de Vereança por servidor publico se dará de acordo com as determinações da Constituição Federal.
 
-**Parágrafo único.** O Vereador ocupante de car­go, emprego ou função pública municipal é inamovível de ofício pelo tempo de duração de seu mandato.
+**Parágrafo único.** O Vereador ocupante de cargo, emprego ou função pública municipal é inamovível de ofício pelo tempo de duração de seu mandato.
 
 ###### Subseção IV Das Licenças
 
 **Art. 44** O Vereador poderá licenciar-se:
 
-I - por motivo de saúde devidamente comprova­da;
+I - por motivo de saúde devidamente comprovada;
 
 II - para tratar de interesse particular, desde que o período de licença não seja superior a 120 (cento e vinte) dias por sessão legislativa.
 
@@ -656,9 +656,9 @@ II - para tratar de interesse particular, desde que o período de licença não 
 
 **§ 2º** Para fins de remuneração, considerar-se-á como em exercício o Vereador licenciado nos termos do inciso I.
 
-**§ 3º** O Vereador investido no cargo de Secretário ou equivalente será considerado automati­camente licenciado, podendo optar pela remuneração da vereança.
+**§ 3º** O Vereador investido no cargo de Secretário ou equivalente será considerado automaticamente licenciado, podendo optar pela remuneração da vereança.
 
-**§ 4º** O afastamento para o desempenho de mis soes temporárias de interesse do Município não será considerado como de licença, fazendo o Ve­reador jus a remuneração estabelecida.
+**§ 4º** O afastamento para o desempenho de mis soes temporárias de interesse do Município não será considerado como de licença, fazendo o Vereador jus a remuneração estabelecida.
 
 **Art. 44.** O Vereador poderá licenciar-se:
 
@@ -698,11 +698,11 @@ II - o retorno do Vereador somente poderá ocorrer após o trigésimo dia de lic
 
 **Art. 45.** No caso de vaga, licença ou investidura no cargo de Secretário Municipal ou equivalente, far-se-á convocação do suplente pelo Presidente da Câmara.
 
-**§ 1º** O suplente convocado deverá tomar pos­se dentro do prazo de 15 (quinze) dias, salvo motivo justo aceito pela Câmara, sob pena de ser considerado renunciante.
+**§ 1º** O suplente convocado deverá tomar posse dentro do prazo de 15 (quinze) dias, salvo motivo justo aceito pela Câmara, sob pena de ser considerado renunciante.
 
 **§ 2º** Ocorrendo vaga e não havendo suplente o Presidente da Câmara comunicará o fato, dentro de 48 (quarenta e oito) horas, ao Tribunal Regional Eleitoral.
 
-**§ 3º** Enquanto a vaga a que se refere o para grafo anterior não for preenchida, calcular-se-á o quórum em função dos Vereadores remanescen­tes.
+**§ 3º** Enquanto a vaga a que se refere o para grafo anterior não for preenchida, calcular-se-á o quórum em função dos Vereadores remanescentes.
 
 ##### Seção XIV Do Processo Legislativo
 
@@ -742,9 +742,9 @@ III - de iniciativa popular.
 
 ###### Subseção III Das Leis
 
-**Art. 48.** A iniciativa das Leis Complementares e ordinárias cabe a qualquer Vereador ou comis­são da Câmara, ao Prefeito Municipal e aos cidadãos, na forma e nos casos previstos nesta Lei Orgânica.
+**Art. 48.** A iniciativa das Leis Complementares e ordinárias cabe a qualquer Vereador ou comissão da Câmara, ao Prefeito Municipal e aos cidadãos, na forma e nos casos previstos nesta Lei Orgânica.
 
-**Art. 49.** Compete privativamente ao Prefeito Municipal a iniciativa das leis que versem so­bre:
+**Art. 49.** Compete privativamente ao Prefeito Municipal a iniciativa das leis que versem sobre:
 
 I - regime jurídico dos servidores;
 
@@ -778,31 +778,31 @@ V - código de parcelamento do solo;
 
 VI - regime jurídico dos servidores.
 
-**Parágrafo único.** As leis complementares exi­gem para a sua aprovação o voto favorável da maioria absoluta dos membros da Câmara.
+**Parágrafo único.** As leis complementares exigem para a sua aprovação o voto favorável da maioria absoluta dos membros da Câmara.
 
 **Art. 52.** As leis Delegadas serão elaboradas pelo Prefeito Municipal, que deverá solicitar a delegação a Câmara Municipal.
 
-**§ 1º** Não serão objeto de delegação os atos de competência privativa da Câmara Municipal e a legislação sobre planos plurianuais, orçamen­tos e diretrizes orçamentárias.
+**§ 1º** Não serão objeto de delegação os atos de competência privativa da Câmara Municipal e a legislação sobre planos plurianuais, orçamentos e diretrizes orçamentárias.
 
 **§ 2º** A delegação ao Prefeito Municipal terá a forma de Decreto Legislativo da Câmara Municipal, que especificara seu conteúdo e os termos de seu exercício.
 
 **§ 3º** Se o Decreto Legislativo determinar a apreciação da Lei Delegada pela Câmara, esta o fará em votação única, vedada qualquer emenda.
 
-**Art. 53.** O Prefeito Municipal, em caso de ca­lamidade publica, poderá adotar a medida provisória com força de lei, para abertura de crédi­to extraordinário, devendo submetê-la de imediato a Câmara Municipal, que, estando em recesso, será convocada extraordinariamente para se reu­nir no prazo de 05 (cinco) dias.
+**Art. 53.** O Prefeito Municipal, em caso de calamidade publica, poderá adotar a medida provisória com força de lei, para abertura de crédito extraordinário, devendo submetê-la de imediato a Câmara Municipal, que, estando em recesso, será convocada extraordinariamente para se reunir no prazo de 05 (cinco) dias.
 
-**Parágrafo único.** A medida provisória perdera a eficácia desde a edição, se não for converti­da em lei no prazo de 30 (trinta) dias, a partir de sua publicação, devendo a Câmara Munici­pal disciplinar as relações jurídicas dela decorrentes.
+**Parágrafo único.** A medida provisória perdera a eficácia desde a edição, se não for convertida em lei no prazo de 30 (trinta) dias, a partir de sua publicação, devendo a Câmara Municipal disciplinar as relações jurídicas dela decorrentes.
 
-**Art. 54.** Não será admitido aumento da despe­sa prevista:
+**Art. 54.** Não será admitido aumento da despesa prevista:
 
 I - nos Projetos de Iniciativa Popular e nos de iniciativa exclusiva de Prefeito Municipal, ressalvados, neste caso, os Projetos de
 
-Lei Or­çamentarias;
+Lei Orçamentarias;
 
 II - nos Projetos sobre Organização dos Serviços Administrativos da Câmara Municipal.
 
-**Art. 55.** O Prefeito Municipal poderá solici­tar urgência para apreciação de projetos de sua iniciativa, considerados relevantes, os quais deverão ser apreciados no prazo de 30 (trinta) dias.
+**Art. 55.** O Prefeito Municipal poderá solicitar urgência para apreciação de projetos de sua iniciativa, considerados relevantes, os quais deverão ser apreciados no prazo de 30 (trinta) dias.
 
-I - decorrido, sem deliberação, o prazo fixa­do no caput deste artigo, o projeto será obrigatoriamente incluído na ordem do dia, para que se ultime sua votação, sobrestando-se a delibe­ração sobre qualquer outra matéria, exceto me­dida provisória, veto e Leis
+I - decorrido, sem deliberação, o prazo fixado no caput deste artigo, o projeto será obrigatoriamente incluído na ordem do dia, para que se ultime sua votação, sobrestando-se a deliberação sobre qualquer outra matéria, exceto medida provisória, veto e Leis
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 18/49
 
@@ -810,7 +810,7 @@ Orçamentárias.
 
 II - O prazo referido neste artigo não corre no período de recesso da Câmara e nem se aplica aos projetos de codificação.
 
-**Art. 56.** O projeto de lei aprovado pela Câmara será no prazo de 10 (dez) dias úteis, envia­do pelo seu presidente ao Prefeito Municipal que, concordando, o sancionara no prazo de 15 (quinze) dias úteis.
+**Art. 56.** O projeto de lei aprovado pela Câmara será no prazo de 10 (dez) dias úteis, enviado pelo seu presidente ao Prefeito Municipal que, concordando, o sancionara no prazo de 15 (quinze) dias úteis.
 
 **§ 1º** Decorrido o prazo de 15 (quinze) dias úteis, o silêncio do Prefeito Municipal importará em sanção.
 
@@ -820,13 +820,13 @@ II - O prazo referido neste artigo não corre no período de recesso da Câmara 
 
 **§ 4º** O veto será apreciado no prazo de 15 (quinze) dias contados do seu recebimento, com parecer ou sem ele, em uma única discussão e votação.
 
-**§ 5º** O veto somente será rejeitado pela ma­ioria absoluta dos Vereadores, mediante votação secreta.
+**§ 5º** O veto somente será rejeitado pela maioria absoluta dos Vereadores, mediante votação secreta.
 
-**§ 6º** Esgotado sem Deliberação o prazo previsto no § 4º deste artigo, o veto será coloca­do na ordem do dia da sessão imediata, sobrestadas as demais preposições ate sua votação fi­nal, exceto medida provisória.
+**§ 6º** Esgotado sem Deliberação o prazo previsto no § 4º deste artigo, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais preposições ate sua votação final, exceto medida provisória.
 
 **§ 7º** Se o veto for rejeitado, o projeto será enviado ao Prefeito Municipal, em 48(quarenta e oito) horas, para promulgação.
 
-**§ 8º** Se o Prefeito Municipal não promulgar a lei nos prazos previstos, e ainda no caso de sanção tácita, o Presidente da Câmara a Promul­gará, e se este não o fizer no prazo de 48 (quarenta e oito) horas, caberá ao Vice-Presidente obrigatoriamente faze-lo.
+**§ 8º** Se o Prefeito Municipal não promulgar a lei nos prazos previstos, e ainda no caso de sanção tácita, o Presidente da Câmara a Promulgará, e se este não o fizer no prazo de 48 (quarenta e oito) horas, caberá ao Vice-Presidente obrigatoriamente faze-lo.
 
 **§ 9º** A manutenção do veto não restaura matéria suprimida ou modificada pela Câmara.
 
@@ -834,7 +834,7 @@ II - O prazo referido neste artigo não corre no período de recesso da Câmara 
 
 **Art. 58.** A resolução destina-se a regular matéria político administrativa da Câmara, de sua competência exclusiva, não dependendo de sanção ou veto do Prefeito Municipal.
 
-**Art. 59.** O Decreto Legislativo destina-se a regular matéria de competência exclusiva da Câ­mara que produza efeitos externos, não dependendo de sanção ou veto do Prefeito Municipal.
+**Art. 59.** O Decreto Legislativo destina-se a regular matéria de competência exclusiva da Câmara que produza efeitos externos, não dependendo de sanção ou veto do Prefeito Municipal.
 
 **Art. 60.** O processo legislativo das resoluções e dos decretos legislativos se dará conforme determinado no Regimento Interno da Câmara, observado, no que couber, o disposto nesta Lei Orgânica.
 
@@ -856,27 +856,27 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 19/49
 
 Prefeito, com funções políticas, executivas e administrativas.
 
-**Art. 63.** O prefeito e o Vice-Prefeito serão eleitos simultaneamente, para cada legislatura, por eleição direta, em sufrágio universal e se­creto.
+**Art. 63.** O prefeito e o Vice-Prefeito serão eleitos simultaneamente, para cada legislatura, por eleição direta, em sufrágio universal e secreto.
 
 **Art. 64.** O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro do ano subsequente a eleição, em Sessão Solene da Câmara Municipal ou, se esta não estiver reunida, perante autoridade judiciaria competente, ocasião em que prestarão o seguinte compromisso:
 
-"PROMETO CUMPRIR A CONSTITUIÇÃO FEDERAL, A CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA MUNICI­PAL, OBSERVAR AS LEIS, PROMOVER O BEM GERAL DOS MUNÍCIPES E EXERCER O CARGO SOB INSPIRAÇÃO DA DEMOCRACIA, DA LEGITIMIDADE E DA LEGALIDADE".
+"PROMETO CUMPRIR A CONSTITUIÇÃO FEDERAL, A CONSTITUIÇÃO ESTADUAL E A LEI ORGÂNICA MUNICIPAL, OBSERVAR AS LEIS, PROMOVER O BEM GERAL DOS MUNÍCIPES E EXERCER O CARGO SOB INSPIRAÇÃO DA DEMOCRACIA, DA LEGITIMIDADE E DA LEGALIDADE".
 
-**§ 1º** Se até o dia 10 (dez) de janeiro o Prefeito ou o Vice-Prefeito, salvo motivo de força maior devidamente comprovado e aceito pela Câmara Municipal, não tiver assumido o cargo, es­te será declarado vago.
+**§ 1º** Se até o dia 10 (dez) de janeiro o Prefeito ou o Vice-Prefeito, salvo motivo de força maior devidamente comprovado e aceito pela Câmara Municipal, não tiver assumido o cargo, este será declarado vago.
 
 **§ 2º** Enquanto não ocorrer a posse do Prefeito, assumira o cargo o Vice-Prefeito, e, na falta ou impedimento deste, o Presidente da Câmara Municipal.
 
-**§ 3º** No ato da posse e ao término do mandato, o Prefeito e o Vice-Prefeito farão declaração pública de seus bens a qual será transcrita em livro próprio, resumidas em atas e divul­gadas para o conhecimento do público.
+**§ 3º** No ato da posse e ao término do mandato, o Prefeito e o Vice-Prefeito farão declaração pública de seus bens a qual será transcrita em livro próprio, resumidas em atas e divulgadas para o conhecimento do público.
 
 **§ 4º** O Vice-Prefeito, além de outras atribuições que lhe forem conferidas pela legislação local, auxiliará o Prefeito sempre que por ele convocado para missões especiais, o substituirá nos casos de licença e o sucederá no caso de vacância do cargo.
 
 **Art. 65.** Em caso de impedimento do Prefeito e do Vice-Prefeito, ou vacância dos respectivos cargos, será chamado no exercício do cargo de Prefeito o Presidente da Câmara Municipal.
 
-**Parágrafo único.** A recusa do Presidente em assumir a prefeitura implicara em perda de man­dato que ocupa na Mesa Diretora.
+**Parágrafo único.** A recusa do Presidente em assumir a prefeitura implicara em perda de mandato que ocupa na Mesa Diretora.
 
 SESSÃO II DAS PROIBIÇÕES
 
-**Art. 66.** O Prefeito e o Vice Prefeito não poderão, desde a posse, sob pena de perda de man­dato:
+**Art. 66.** O Prefeito e o Vice Prefeito não poderão, desde a posse, sob pena de perda de mandato:
 
 I - firmar ou manter contrato com o Município ou com as suas autarquias, empresas públicas, sociedade de economia mista, fundação ou empresas concessionárias de serviço publico municipal, salvo quando o contrato obedecer a clausulas uniformes;
 
@@ -884,11 +884,11 @@ II - aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de q
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 20/49
 
-publica di­reta ou indireta, ressalvada a posse em virtude do concurso público, aplicando-se nesta hipóte­se, o disposto no artigo 38 da Constituição Fe­deral;
+publica direta ou indireta, ressalvada a posse em virtude do concurso público, aplicando-se nesta hipótese, o disposto no artigo 38 da Constituição Federal;
 
 III - ser titular de mais de um mandato eletivo;
 
-IV - patrocinar causas em que seja interessa­da qualquer das entidades mencionadas no inciso
+IV - patrocinar causas em que seja interessada qualquer das entidades mencionadas no inciso
 
 I - deste artigo;
 
@@ -912,7 +912,7 @@ I - representar o Município em juízo e fora dele;
 
 II - exercer a direção superior da Administração Publica Municipal;
 
-III - iniciar o Processo Legislativo, na for­ma e nos casos previstos nesta Lei orgânica;
+III - iniciar o Processo Legislativo, na forma e nos casos previstos nesta Lei orgânica;
 
 IV - sancionar, promulgar e fazer publicar as leis aprovadas pela Câmara e expedir decretos e regulamentos para sua fiel execução;
 
@@ -922,9 +922,9 @@ VI - enviar à Câmara o plano Plurianual, as diretrizes orçamentárias e o or�
 
 VII - editar medidas provisórias, na forma desta Lei Orgânica;
 
-VIII - dispor sobre a organização e o funcio­namento da Administração Municipal, na forma da lei;
+VIII - dispor sobre a organização e o funcionamento da Administração Municipal, na forma da lei;
 
-IX - remeter mensagem e plano de governo à Camara Municipal por ocasião da abertura da ses­são legislativa, expondo a situação do Município e solicitando as providencias que julgar necessárias;
+IX - remeter mensagem e plano de governo à Camara Municipal por ocasião da abertura da sessão legislativa, expondo a situação do Município e solicitando as providencias que julgar necessárias;
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 21/49
 
@@ -936,13 +936,13 @@ XII - decretar, nos termos legais, desapropriação por necessidade ou utilidade
 
 XIII - celebrar convênios com entidades públicas ou privadas para a realização de objetivos de interesse do Município;
 
-XIV - prestar a Câmara dentro de 15 (quinze) dias, as informações solicitadas, podendo o prazo ser prorrogado, a pedido por 15 (quinze) dias pela complexidade da matéria ou pela dificulda­de de obtenção dos dados solicitados;
+XIV - prestar a Câmara dentro de 15 (quinze) dias, as informações solicitadas, podendo o prazo ser prorrogado, a pedido por 15 (quinze) dias pela complexidade da matéria ou pela dificuldade de obtenção dos dados solicitados;
 
 XV - publicar, até 30 (trinta) dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária;
 
 XVI - entregar á Câmara Municipal, no prazo legal, os recursos correspondentes ás suas dotações orçamentárias;
 
-XVII - solicitar o auxílio das forças polici­ais para garantir o cumprimento de seus atos, bem como fazer uso da guarda municipal, na for­ma da lei;
+XVII - solicitar o auxílio das forças policiais para garantir o cumprimento de seus atos, bem como fazer uso da guarda municipal, na forma da lei;
 
 XVIII - decretar calamidade pública quando ocorrerem fatos que a justifiquem;
 
@@ -950,7 +950,7 @@ XIX - convocar extraordinariamente a Câmara;
 
 XX - fixar as tarifas dos servidores públicos concedidos e permitidos, bem como daqueles explorados pelo próprio Município, conforme critérios estabelecidos na legislação municipal;
 
-XXI - requerer à autoridade competente a pri­são administrativa de servidor publico municipal omisso ou remisso na prestação de contas dos dinheiros públicos;
+XXI - requerer à autoridade competente a prisão administrativa de servidor publico municipal omisso ou remisso na prestação de contas dos dinheiros públicos;
 
 XXII - dar denominação a próprios municipais e logradouros públicos;
 
@@ -958,7 +958,7 @@ XXIII - superintender a arrecadação dos tributos e preços, bem como a guarda 
 
 XXIV - aplicar as multas previstas na legislação e nos contratos ou convênios, bem como relevá-las quando for o caso;
 
-XXV - realizar audiências públicas com entidades da sociedade civil e com membros da comuni­dade;
+XXV - realizar audiências públicas com entidades da sociedade civil e com membros da comunidade;
 
 XXVI -
 
@@ -976,11 +976,11 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 22/49
 
 publicação imediata, relatório da situação da administração municipal que conterá, entre outras informações atualizadas sobre:
 
-I - dividas de Município, por credor, com as datas dos respectivos vencimentos, inclusive das dívidas a longo prazo e encargos decorrentes de operações de credito, informando sobre a capacidade da administração municipal realizar opera­ções de crédito de qualquer natureza;
+I - dividas de Município, por credor, com as datas dos respectivos vencimentos, inclusive das dívidas a longo prazo e encargos decorrentes de operações de credito, informando sobre a capacidade da administração municipal realizar operações de crédito de qualquer natureza;
 
 II - medidas necessárias à regularização das contas municipais perante o Tribunal, de Contas ou órgão equivalente, se for o caso;
 
-III - prestação de contas de convênio celebra dos com organismos da união e do Estado, bem co­mo do recebimento de subvenções ou auxílios;
+III - prestação de contas de convênio celebra dos com organismos da união e do Estado, bem como do recebimento de subvenções ou auxílios;
 
 IV - situação dos contratos com concessionárias e permissionárias de serviços públicos;
 
@@ -988,11 +988,11 @@ V - estado dos contratos de obras e serviços em execução ou apenas formalizad
 
 VI - transferências a serem recebidas da União e do Estado por força de mandamento constitucional ou de convênios;
 
-VII - Projetos de Lei de iniciativa do poder executivo e os em curso na Câmara Municipal para permitir que a nova administração decida quanto a conveniência de lhes dar prosseguimen­to, acelerar seu andamento ou retirá-los;
+VII - Projetos de Lei de iniciativa do poder executivo e os em curso na Câmara Municipal para permitir que a nova administração decida quanto a conveniência de lhes dar prosseguimento, acelerar seu andamento ou retirá-los;
 
-VIII - situação dos Servidores do Município, seu custo, quantidade e órgãos em que estão lo­tados e em exercício.
+VIII - situação dos Servidores do Município, seu custo, quantidade e órgãos em que estão lotados e em exercício.
 
-**Art. 71.** É vedado ao Prefeito Municipal as­sumir, por qualquer forma, compromissos financeiros para execução de programas ou projetos após o termino do seu mandato não previstos na legislação orçamentária.
+**Art. 71.** É vedado ao Prefeito Municipal assumir, por qualquer forma, compromissos financeiros para execução de programas ou projetos após o termino do seu mandato não previstos na legislação orçamentária.
 
 **§ 1º** O disposto neste artigo não se aplica nos casos comprovados de calamidade pública.
 
@@ -1000,11 +1000,11 @@ VIII - situação dos Servidores do Município, seu custo, quantidade e órgãos
 
 ##### Seção VI Dos Auxiliares Diretos do Prefeito Municipal
 
-**Art. 72.** O Prefeito Municipal, por intermédio de ato administrativo, estabelecerá as atri­buições dos seus auxiliares diretos, deferindo-lhes competências, deveres e responsabilidades.
+**Art. 72.** O Prefeito Municipal, por intermédio de ato administrativo, estabelecerá as atribuições dos seus auxiliares diretos, deferindo-lhes competências, deveres e responsabilidades.
 
-**Art. 73.** Os auxiliares diretos do Prefeito Municipal são solidariamente responsáveis, jun­to com este, pelos atos que assinarem, ordenarem ou praticaram.
+**Art. 73.** Os auxiliares diretos do Prefeito Municipal são solidariamente responsáveis, junto com este, pelos atos que assinarem, ordenarem ou praticaram.
 
-**Art. 74.** Os auxiliares diretos do Prefeito Municipal deverão fazer declaração de bens no ato de sua posse em cargo ou função publica mu­nicipal e quando de sua exoneração.
+**Art. 74.** Os auxiliares diretos do Prefeito Municipal deverão fazer declaração de bens no ato de sua posse em cargo ou função publica municipal e quando de sua exoneração.
 
 ##### Seção VII Da Consulta Popular
 
@@ -1012,17 +1012,17 @@ VIII - situação dos Servidores do Município, seu custo, quantidade e órgãos
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 23/49
 
-**Art. 76.** A consulta popular poderá ser realizada sempre que a maioria absoluta dos membros da Câmara ou pelo menos 02 (dois) por cento do eleitorado inscrito no Município, nos bairros ou nos distritos, com a identificação do título eleitoral, apresentarem proposição nesse senti­do.
+**Art. 76.** A consulta popular poderá ser realizada sempre que a maioria absoluta dos membros da Câmara ou pelo menos 02 (dois) por cento do eleitorado inscrito no Município, nos bairros ou nos distritos, com a identificação do título eleitoral, apresentarem proposição nesse sentido.
 
 **Art. 77.** A votação será organizada pelo poder Executivo no prazo de dois meses após a apresentação da proposição, adotando-se cédula oficial que conterá as palavras SIM e NÃO, indicando, respectivamente, aprovação ou rejeição da proposição.
 
-**§ 1º** A proposição será considerada aprovada se o resultado lhe tiver sido favorável pelo voto da maioria dos eleitores que compareceram as urnas, em manifestação a que se tenham apresen­tado pelo menos 50% (cinquenta) por cento da totalidade dos eleitores envolvidos.
+**§ 1º** A proposição será considerada aprovada se o resultado lhe tiver sido favorável pelo voto da maioria dos eleitores que compareceram as urnas, em manifestação a que se tenham apresentado pelo menos 50% (cinquenta) por cento da totalidade dos eleitores envolvidos.
 
 **§ 2º** Serão realizados no máximo, duas consultas por ano.
 
 **§ 3º** É vedada a realização de consulta popular nos quatro meses que antecedem as eleições para qualquer nível de Governo.
 
-**Art. 78.** O Prefeito Municipal promulgará o resultado da consulta popular, que será considerado como decisão sobre a questão proposta, de­vendo o Governo Municipal, quando couber, adotar as providências legais para sua consecução.
+**Art. 78.** O Prefeito Municipal promulgará o resultado da consulta popular, que será considerado como decisão sobre a questão proposta, devendo o Governo Municipal, quando couber, adotar as providências legais para sua consecução.
 
 ### TÍTULO IV DA ADMINISTRAÇÃO MUNICIPAL
 
@@ -1030,9 +1030,9 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 23/49
 
 **Art. 79.** A administração pública direta, indiretamente ou fundacional do Município obedecerá, no que couber ao disposto no capitulo VII do título III da Constituição Federal o Nesta Lei Orgânica.
 
-**Art. 80.** Os planos de cargos e carreiras do serviço publico municipal serão elaborados de forma a assegurar aos servidores municipais re­muneração compatível com o mercado de trabalho para a função respectiva, oportunidade de progresso funcional e acesso a cargos de escalão superior.
+**Art. 80.** Os planos de cargos e carreiras do serviço publico municipal serão elaborados de forma a assegurar aos servidores municipais remuneração compatível com o mercado de trabalho para a função respectiva, oportunidade de progresso funcional e acesso a cargos de escalão superior.
 
-**§ 1º** O Município proporcionará aos servido­res oportunidade de crescimento profissional através de programas de formação de mão-de-obra, aperfeiçoamento e reciclagem.
+**§ 1º** O Município proporcionará aos servidores oportunidade de crescimento profissional através de programas de formação de mão-de-obra, aperfeiçoamento e reciclagem.
 
 **§ 2º** Os programas mencionados no parágrafo anterior terão caráter permanente, para tanto o Município poderá manter convênios com instituições especializadas.
 
@@ -1040,21 +1040,21 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 23/49
 
 **Art. 82.** Um percentual não inferior a 01% (um) por cento dos cargos e empregos do Município será destinado a pessoas portadoras de deficiências, devendo os critérios para seu preenchimento serem definidos em lei municipal.
 
-**Art. 83.** É vedada a conversão de férias ou licenças em dinheiro, ressalvados os casos pre­vistos na Legislação Federal.
+**Art. 83.** É vedada a conversão de férias ou licenças em dinheiro, ressalvados os casos previstos na Legislação Federal.
 
-**Art. 84.** O Município assegurará a seus servidores, na forma da lei municipal, serviços de atendimento médico, Odontológico e de assistên­cia social.
+**Art. 84.** O Município assegurará a seus servidores, na forma da lei municipal, serviços de atendimento médico, Odontológico e de assistência social.
 
-**Parágrafo único.** Os serviços referidos nes­te artigo são extensivos aos aposentados e aos pensionista do Município.
+**Parágrafo único.** Os serviços referidos neste artigo são extensivos aos aposentados e aos pensionista do Município.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 24/49
 
 **Art. 85.** O Município poderá instituir contribuição cobradas de seus servidores, para o custeio, em beneficio destes, de sistemas de previdência e assistência social.
 
-**Art. 86** Os concursos públicos para preenchimento de cargos, empregos ou funções na administração municipal não poderão ser realizados antes de decorridos 30 (trinta) dias do en­cerramento das inscrições, as quais deverão es­tar abertas por pelo menos 15 (quinze) dias.
+**Art. 86** Os concursos públicos para preenchimento de cargos, empregos ou funções na administração municipal não poderão ser realizados antes de decorridos 30 (trinta) dias do encerramento das inscrições, as quais deverão estar abertas por pelo menos 15 (quinze) dias.
 
 **Art. 86.** Os concursos públicos para preenchimento de cargos, empregos ou funções na administração municipal serão de provas ou de provas e títulos, conforme determinações do Regulamento Geral de Concurso e desta Lei Orgânica Municipal. (Redação dada pela Emenda à Lei Orgânica nº 4/2009)
 
-**Art. 87.** O município, suas entidades de ad­ministração Indireta e Funcional, bem como as concessionárias e as permissionárias de serviços públicos, responderão pelos danos que seus agentes, nesta qualidade, causarem a terceiros, assegurado o direito de recurso contra o responsável nos casos de dolo ou culpa.
+**Art. 87.** O município, suas entidades de administração Indireta e Funcional, bem como as concessionárias e as permissionárias de serviços públicos, responderão pelos danos que seus agentes, nesta qualidade, causarem a terceiros, assegurado o direito de recurso contra o responsável nos casos de dolo ou culpa.
 
 #### CAPÍTULO II DOS ATOS MUNICIPAIS
 
@@ -1064,7 +1064,7 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 24/49
 
 **§ 2º** A publicação dos atos não normativos, pela imprensa, poderá ser resumida.
 
-**§ 3º** A escolha do órgão de imprensa parti­cular para divulgação dos atos municipais será feita por meio de licitação em que se levarão em conta, além dos preços, as circunstâncias de periodicidade, tiragem e distribuição.
+**§ 3º** A escolha do órgão de imprensa particular para divulgação dos atos municipais será feita por meio de licitação em que se levarão em conta, além dos preços, as circunstâncias de periodicidade, tiragem e distribuição.
 
 **Art. 89.** A formalização dos atos administrativos da competência do Prefeito far-se-á:
 
@@ -1084,11 +1084,11 @@ g) aprovação de regulamentos e regimentos dos órgãos da Administração Dire
 
 h) aprovação dos estatutos dos órgãos da Administração descentralizada;
 
-i) fixação e alteração dos preços dos ser­viços prestados pelo Município e aprovação dos preços dos serviços concedidos ou autorizados;
+i) fixação e alteração dos preços dos serviços prestados pelo Município e aprovação dos preços dos serviços concedidos ou autorizados;
 
 j) permissão para a exploração de serviços públicos e para uso de bens municipais;
 
-l) aprovação de planos de trabalho dos ór­gãos da Administração Direta;
+l) aprovação de planos de trabalho dos órgãos da Administração Direta;
 
 m) criação, extinção, declaração ou modificação de direitos dos administrados, não privativos da lei;
 
@@ -1100,7 +1100,7 @@ a) provimento e vacância de cargos públicos e demais atos de efeito individual
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 25/49
 
-b) lotação e relotação nos quadros de pes­soal;
+b) lotação e relotação nos quadros de pessoal;
 
 c) criação de comissões e designação de seus membros;
 
@@ -1108,7 +1108,7 @@ d) instituição e dissolução de grupos de trabalho;
 
 e) autorização para contratação de servi dores por prazo determinado e dispensa;
 
-f) abertura de sindicância e processos ad­ministrativos e aplicação de penalidades;
+f) abertura de sindicância e processos administrativos e aplicação de penalidades;
 
 g) outros atos que, por sua natureza ou finalidade, não sejam objeto de lei ou decreto.
 
@@ -1120,31 +1120,31 @@ g) outros atos que, por sua natureza ou finalidade, não sejam objeto de lei ou 
 
 I - imposto sobre:
 
-a) propriedade predial e territorial urba­na;
+a) propriedade predial e territorial urbana;
 
-b) transmissão inter vivos, a qualquer título por ato oneroso, de bens imóveis, por natureza ou ascensão física, e de direitos reais so­bre imóveis exceto os de garantia, bem como cessão de direitos a sua aquisição;
+b) transmissão inter vivos, a qualquer título por ato oneroso, de bens imóveis, por natureza ou ascensão física, e de direitos reais sobre imóveis exceto os de garantia, bem como cessão de direitos a sua aquisição;
 
 c) vendas a varejo de combustíveis líquidos e gasosos, exceto óleo diesel;
 
 d) serviços de qualquer natureza, defini dos em lei complementar.
 
-II - taxas, em razão do exercício do poder de polícia ou pela utilização efetiva, ou potencial, de serviços públicos específicos ou divi­síveis, prestados ao contribuinte ou postos à sua disposição;
+II - taxas, em razão do exercício do poder de polícia ou pela utilização efetiva, ou potencial, de serviços públicos específicos ou divisíveis, prestados ao contribuinte ou postos à sua disposição;
 
 III - contribuição de melhoria, decorrente de obras publicas.
 
-**Art. 91.** A administração Tributária é atividade vinculada, essencialmente ao Município e devera estar dotada de recursos humanos e mate­riais necessários ao fiel exercício de suas atribuições principalmente no que se refere a:
+**Art. 91.** A administração Tributária é atividade vinculada, essencialmente ao Município e devera estar dotada de recursos humanos e materiais necessários ao fiel exercício de suas atribuições principalmente no que se refere a:
 
 I - cadastramento dos contribuintes e das atividades econômicas;
 
 II - lançamento dos tributos;
 
-III - fiscalização do cumprimento das obri­gações tributárias;
+III - fiscalização do cumprimento das obrigações tributárias;
 
 IV - inscrição dos inadimplentes em dívida ativa e respectiva cobrança amigável ou encaminhamento para cobrança judicial.
 
 **Art. 92.** O Município poderá criar colegiado paritariamente por servidores designados pelo Prefeito Municipal e contribuintes indicados por entidades representativas de categorias econômicas e profissionais, com atribuição de decidir, em grau de recurso, as reclamações sobre lançamentos e demais questões tributárias.
 
-**Parágrafo único.** Enquanto não for criado órgão previsto neste artigo, os recursos serão de­cididos pelo Prefeito Municipal.
+**Parágrafo único.** Enquanto não for criado órgão previsto neste artigo, os recursos serão decididos pelo Prefeito Municipal.
 
 **Art. 93.** O Prefeito Municipal promovera, periodicamente a atualização da base de calculo dos tributos municipais.
 
@@ -1158,29 +1158,29 @@ sociedades civis obedecerá aos índices oficiais de atualização monetária e 
 
 **§ 3º** A atualização da base de cálculo das taxas decorrentes do exercício do Poder de Polícia municipal obedecerá aos índices oficiais de atualização monetária e poderá ser realizada mensalmente.
 
-**§ 4º** A atualização da base de cálculo das Taxas de Serviços levará em consideração a variação de custos dos serviços prestados ao con­tribuinte ou colocado á sua disposição, observados os seguintes critérios:
+**§ 4º** A atualização da base de cálculo das Taxas de Serviços levará em consideração a variação de custos dos serviços prestados ao contribuinte ou colocado á sua disposição, observados os seguintes critérios:
 
 I - quando a variação de custos for inferior ou igual aos índices oficiais de atualização monetária, poderá ser realizada mensalmente;
 
-II - quando a variação de custos for superi­or aqueles índices, a atualização poderá ser feita mensalmente até esse limite, ficando o percentual restante para ser atualizado por meio de lei que devera estar em vigor antes do início do exercício subsequente.
+II - quando a variação de custos for superior aqueles índices, a atualização poderá ser feita mensalmente até esse limite, ficando o percentual restante para ser atualizado por meio de lei que devera estar em vigor antes do início do exercício subsequente.
 
-**Art. 94.** A concessão de isenção e de anis tia de tributos municipais dependerá de autori­zação legislativa, aprovada por maioria de dois terços dos membros da Câmara Municipal.
+**Art. 94.** A concessão de isenção e de anis tia de tributos municipais dependerá de autorização legislativa, aprovada por maioria de dois terços dos membros da Câmara Municipal.
 
-**Art. 95.** A remissão de créditos tributários somente podera ocorrer nos casos de calamidade pública ou notória pobreza do contribuinte, de­vendo a lei que a autorize ser aprovada por maioria de dois terços dos membros da Câmara Muni­cipal.
+**Art. 95.** A remissão de créditos tributários somente podera ocorrer nos casos de calamidade pública ou notória pobreza do contribuinte, devendo a lei que a autorize ser aprovada por maioria de dois terços dos membros da Câmara Municipal.
 
-**Art. 96.** A concessão de isenção, anistia ou moratória não gera direito adquirido e será re­vogada de ofício sempre que se apure que o beneficiário não satisfazia ou deixou de satisfa­zer as condições, não cumpria ou deixou de cum­prir os requisitos para sua concessão.
+**Art. 96.** A concessão de isenção, anistia ou moratória não gera direito adquirido e será revogada de ofício sempre que se apure que o beneficiário não satisfazia ou deixou de satisfazer as condições, não cumpria ou deixou de cumprir os requisitos para sua concessão.
 
 **Art. 97.** É de responsabilidade do Órgão competente da Prefeitura Municipal a inscrição em dívida ativa dos créditos provenientes de impostos, taxas, contribuições de melhoria e multas de qualquer natureza, decorrentes de infração á legislação tributária, com prazo de pagamento fixado pela legislação ou por decisão proferida em processo regular de fiscalização.
 
 **Art. 98.** Ocorrendo a decadência do direito de constituir o crédito tributário ou a prescrição de cobrá-lo, abrir-se-á Inquérito Administrativo para apurar as responsabilidades, na forma da lei.
 
-**Parágrafo único.** A autoridade municipal, qualquer que seja seu cargo, emprego ou função, e independentemente do vinculo que possuir com o Município, respondera civil, criminal e administrativamente pela prescrição ou decadência ocorrida sob sua responsabilidade, cumprindo-lhe indenizar o Município do valor dos créditos pres­critos ou não lançados.
+**Parágrafo único.** A autoridade municipal, qualquer que seja seu cargo, emprego ou função, e independentemente do vinculo que possuir com o Município, respondera civil, criminal e administrativamente pela prescrição ou decadência ocorrida sob sua responsabilidade, cumprindo-lhe indenizar o Município do valor dos créditos prescritos ou não lançados.
 
 #### CAPÍTULO IV DOS PREÇOS PÚBLICOS
 
-**Art. 99.** Para obter o ressarcimento da prestação de serviços de qualquer natureza comerci­al ou industrial ou de sua atuação na organiza­ção e exploração de atividades econômicas, o Município poderá cobrar preços públicos.
+**Art. 99.** Para obter o ressarcimento da prestação de serviços de qualquer natureza comercial ou industrial ou de sua atuação na organização e exploração de atividades econômicas, o Município poderá cobrar preços públicos.
 
-**Parágrafo único.** Os preços devidos pela utilização de bens e serviços municipais deverão ser fixados de modo a cobrir os custos dos res­pectivos serviços e ser reajustados quando se tornarem deficitários.
+**Parágrafo único.** Os preços devidos pela utilização de bens e serviços municipais deverão ser fixados de modo a cobrir os custos dos respectivos serviços e ser reajustados quando se tornarem deficitários.
 
 **Art. 100.** Lei municipal estabelecerá outros critérios para a fixação de preços públicos.
 
@@ -1208,25 +1208,25 @@ II - diretrizes, objetivos e metas para as ações municipais de execução Plur
 
 III - gastos com a execução de programas de duração continuada.
 
-**§ 2º** As diretrizes orçamentarias compreen­derão:
+**§ 2º** As diretrizes orçamentarias compreenderão:
 
 I - as prioridades da administração publica municipal quer de órgão da Administração Direta quer da Administração Indireta, com as respectivas metas, incluindo a despesa de capital para o exercício financeiro subsequente;
 
-II - orientação para a elaboração da lei or­çamentaria anual;
+II - orientação para a elaboração da lei orçamentaria anual;
 
 III - alterações na legislação tributária;
 
-IV - autorização pera a concessão de qualquer vantagem ou aumento de remuneração, criação de cargos ou alteração de estrutura de carreiras, bem como a demissão de pessoal a qualquer titu­lo, pelas unidades governamentais da Administração Direta ou Indireta, inclusive as fundações instituídas e mantidas pelo Poder Publico Muni­cipal, ressalvadas as empresas publicas e as sociedades de economia mista.
+IV - autorização pera a concessão de qualquer vantagem ou aumento de remuneração, criação de cargos ou alteração de estrutura de carreiras, bem como a demissão de pessoal a qualquer titulo, pelas unidades governamentais da Administração Direta ou Indireta, inclusive as fundações instituídas e mantidas pelo Poder Publico Municipal, ressalvadas as empresas publicas e as sociedades de economia mista.
 
 **§ 3º** O orçamento anual compreenderá:
 
-I - o orçamento fiscal da Administração Direta municipal, incluindo os seus fundos especia­is;
+I - o orçamento fiscal da Administração Direta municipal, incluindo os seus fundos especiais;
 
-II - os orçamentos das entidades de Adminis­tração Indireta, inclusive das fundações instituídas pelo Poder Publico Municipal;
+II - os orçamentos das entidades de Administração Indireta, inclusive das fundações instituídas pelo Poder Publico Municipal;
 
-III - o orçamento de investimento das empre­sas em que o Município, Direta ou Indiretamente detenha a maioria do capital social com direito a voto;
+III - o orçamento de investimento das empresas em que o Município, Direta ou Indiretamente detenha a maioria do capital social com direito a voto;
 
-IV - o orçamento da seguridade social, abran­gendo todas as entidades e órgãos a ela vinculadas, da Administração Direta ou Indireta, inclusive fundações instituídas e mantidas pelo Po­der Publico Municipal.
+IV - o orçamento da seguridade social, abrangendo todas as entidades e órgãos a ela vinculadas, da Administração Direta ou Indireta, inclusive fundações instituídas e mantidas pelo Poder Publico Municipal.
 
 **Art. 102.** Os planos e programas municipais de execução Plurianual ou anual serão elaborados em consonância com o plano Plurianual e com as diretrizes orçamentárias, respectivamente, e apreciados pela Câmara Municipal.
 
@@ -1238,7 +1238,7 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 28/49
 
 **Art. 104.** São vedados:
 
-I - a inclusão de dispositivos estranhos a previsão da receita e á fixação da despesa, ex­cluindo-se as autorizações para abertura de créditos adicionais suplementares e contratação de operações de crédito de qualquer natureza e ob­jetivo;
+I - a inclusão de dispositivos estranhos a previsão da receita e á fixação da despesa, excluindo-se as autorizações para abertura de créditos adicionais suplementares e contratação de operações de crédito de qualquer natureza e objetivo;
 
 II - o início de programas ou projetos não incluídos no orçamento anual;
 
@@ -1256,7 +1256,7 @@ VIII - a utilização, sem autorização legislativa específica, de recursos do
 
 IX - a instituição de fundos especiais de qualquer natureza, sem prévia autorização legislativa.
 
-**§ 1º** Os créditos adicionais especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incor­porados ao orçamento do exercício financeiro sub sequente.
+**§ 1º** Os créditos adicionais especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado nos últimos quatro meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro sub sequente.
 
 **§ 2º** A abertura de credito extraordinário somente será admitida para atender a despesas imprevisíveis e urgentes, como as decorrentes de calamidade pública, observando o disposto no artigo 53º desta lei Orgânica.
 
@@ -1268,13 +1268,13 @@ IX - a instituição de fundos especiais de qualquer natureza, sem prévia autor
 
 I - examinar e emitir parecer sobre os projetos de plano Plurianual, diretrizes orçamentárias e orçamento anual e sobre as contas do Município apresentadas anualmente pelo Prefeito;
 
-II - examinar e emitir parecer sobre os pla­nos e programas municipais, acompanhar e fisca­lizar as operações resultantes ou não da execu­ção do orçamente, sem prejuízo das demais comissões criadas pela câmara Municipal.
+II - examinar e emitir parecer sobre os planos e programas municipais, acompanhar e fiscalizar as operações resultantes ou não da execução do orçamente, sem prejuízo das demais comissões criadas pela câmara Municipal.
 
-**§ 2º** As emendas serão apresentadas na co­missão de orçamento e finanças, que sobre elas emitira parecer, e apreciadas, na forma do Regimento Interno, pelo plenário da Câmara Municipal.
+**§ 2º** As emendas serão apresentadas na comissão de orçamento e finanças, que sobre elas emitira parecer, e apreciadas, na forma do Regimento Interno, pelo plenário da Câmara Municipal.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 29/49
 
-**§ 3º** As emendas ao projeto de lei do orça­mento anual, ou aos projetos que o modifiquem somente poderão ser aprovados caso:
+**§ 3º** As emendas ao projeto de lei do orçamento anual, ou aos projetos que o modifiquem somente poderão ser aprovados caso:
 
 I - sejam compatíveis com o plano Plurianual e com a lei de diretrizes orçamentárias;
 
@@ -1292,15 +1292,15 @@ a) com a correção de erros ou omissões;
 
 b) com os dispositivos do texto do projeto de lei.
 
-**§ 4º** As emendas ao projeto de lei de dire­trizes orçamentárias não poderão ser aprovadas, quando incompatíveis com o plano Plurianual.
+**§ 4º** As emendas ao projeto de lei de diretrizes orçamentárias não poderão ser aprovadas, quando incompatíveis com o plano Plurianual.
 
 **§ 5º** O Prefeito Municipal poderá enviar mensagem à Câmara Municipal para propor modificação nos projetos a que se refere este artigo enquanto não iniciada a votação, na comissão de orçamento e finanças, da parte cuja alteração e proposta.
 
-**§ 6º** Os projetos de lei do plano Plurianu­al, de diretrizes orçamentárias e do orçamento anual serão enviados pelo Prefeito Municipal nos termos de lei municipal, enquanto não viger a lei complementar de que trata o § 9º do artigo 165 da Constituição Federal.
+**§ 6º** Os projetos de lei do plano Plurianual, de diretrizes orçamentárias e do orçamento anual serão enviados pelo Prefeito Municipal nos termos de lei municipal, enquanto não viger a lei complementar de que trata o § 9º do artigo 165 da Constituição Federal.
 
-**§ 7º** Aplicam-se aos projetos referidos neste artigo no que não contrariar o disposto nes­ta seção, as demais normas relativas ao proces­so legislativo.
+**§ 7º** Aplicam-se aos projetos referidos neste artigo no que não contrariar o disposto nesta seção, as demais normas relativas ao processo legislativo.
 
-**§ 8º** Os recursos, que em decorrência de veto, emenda, ou rejeição do projeto de lei orçamentária anual ficarem sem despesas correspondentes, poderão ser utilizados, conforme o caso, mediante abertura de créditos adicionais suple­mentares ou especiais, com prévia e específica autorização legislativa.
+**§ 8º** Os recursos, que em decorrência de veto, emenda, ou rejeição do projeto de lei orçamentária anual ficarem sem despesas correspondentes, poderão ser utilizados, conforme o caso, mediante abertura de créditos adicionais suplementares ou especiais, com prévia e específica autorização legislativa.
 
 **Art. 105.** Os projetos de lei relativos ao Plano Plurianual, as Diretrizes Orçamentárias, ao Orçamento Anual e aos créditos adicionais suplementares e especiais serão apreciados pelo Poder Legislativo, na forma do Regimento Interno.
 
@@ -1380,7 +1380,7 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 31/49
 
 ##### Seção IV Da Execução Orçamentária
 
-**Art. 106.** A execução do orçamento do Município se refletirá na obtenção das suas receitas próprias, transferidas e outras, bem como na utilização das dotações consignadas as despesas para a execução dos programas nele determi­nados, observados sempre o principio do equilí­brio.
+**Art. 106.** A execução do orçamento do Município se refletirá na obtenção das suas receitas próprias, transferidas e outras, bem como na utilização das dotações consignadas as despesas para a execução dos programas nele determinados, observados sempre o principio do equilíbrio.
 
 **Art. 107.** O Prefeito Municipal fará publicar, até 30 (trinta) dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária.
 
@@ -1390,9 +1390,9 @@ I - pelos créditos adicionais, suplementares, especiais e extraordinários;
 
 II - pelos remanejamentos, transferências e transposições de recursos de uma categoria de programação para outra.
 
-**Parágrafo único.** O remanejamento, a transferência e a transposição somente se realizarão quando autorizados em lei específica que conte­nha a justificativa.
+**Parágrafo único.** O remanejamento, a transferência e a transposição somente se realizarão quando autorizados em lei específica que contenha a justificativa.
 
-**Art. 109.** Na efetivação dos empenhos sobre as dotações fixadas para cada despesa será emi­tido o documento Nota de Empenho que conterá as características já determinadas nas normas gerais de direito financeiro.
+**Art. 109.** Na efetivação dos empenhos sobre as dotações fixadas para cada despesa será emitido o documento Nota de Empenho que conterá as características já determinadas nas normas gerais de direito financeiro.
 
 **§ 1º** Fica dispensada a emissão de Nota de Emprenho nos seguintes casos:
 
@@ -1404,25 +1404,25 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 32/49
 
 III - amortização, juros e serviços de empréstimos e financiamentos obtidos;
 
-IV - despesas relativas a consumo de água, energia elétrica, utilização dos serviços de te­lefone, postais e telegráficos e outros que vierem a ser definidos por atos normativos própri­os.
+IV - despesas relativas a consumo de água, energia elétrica, utilização dos serviços de telefone, postais e telegráficos e outros que vierem a ser definidos por atos normativos próprios.
 
 **§ 2º** Nos casos previstos no parágrafo anterior, os empenhos e os procedimentos de contabilidade terão a base legal dos próprios doeu mentos que originarem o empenho.
 
 ##### Seção V Da Gestão de Tesouraria
 
-**Art. 110.** As receitas e as despesas orçamentárias serão movimentadas através de caixa úni­ca, regulamente instituída.
+**Art. 110.** As receitas e as despesas orçamentárias serão movimentadas através de caixa única, regulamente instituída.
 
-**Parágrafo único.** A Câmara Municipal poderá ter a sua própria tesouraria, por onde movimen­tará os recursos que lhe forem liberados.
+**Parágrafo único.** A Câmara Municipal poderá ter a sua própria tesouraria, por onde movimentará os recursos que lhe forem liberados.
 
-**Art. 111.** As disponibilidades de caixa do Município e de suas entidades administração in­direta, inclusive dos fundos especiais e funda­ções instituídas e mantidas pelo poder público municipal, serão depositadas em instituições financeiras oficiais.
+**Art. 111.** As disponibilidades de caixa do Município e de suas entidades administração indireta, inclusive dos fundos especiais e fundações instituídas e mantidas pelo poder público municipal, serão depositadas em instituições financeiras oficiais.
 
-**Parágrafo único.** As arrecadações das recei­tas próprias do Município e de suas entidades de administração indireta poderão ser feitas através de rede bancária privada, mediante convênio.
+**Parágrafo único.** As arrecadações das receitas próprias do Município e de suas entidades de administração indireta poderão ser feitas através de rede bancária privada, mediante convênio.
 
-**Art. 112.** Poderá ser constituído regime de adiantamento em cada uma das unidades da administração direta, nas autarquias, nas fundações instituídas e mantidas pelo poder público muni­cipal e na Câmara Municipal para ocorrer as despesas miúdas de pronto pagamento definidas em lei.
+**Art. 112.** Poderá ser constituído regime de adiantamento em cada uma das unidades da administração direta, nas autarquias, nas fundações instituídas e mantidas pelo poder público municipal e na Câmara Municipal para ocorrer as despesas miúdas de pronto pagamento definidas em lei.
 
 ##### Seção VI Da Organização Contábil
 
-**Art. 113.** A contabilidade do Município obe­decerá, na organização do seu sistema administrativo e nos seus procedimentos aos princípios fundamentais de contabilidade e ás normas esta­belecidas na legislação pertinente.
+**Art. 113.** A contabilidade do Município obedecerá, na organização do seu sistema administrativo e nos seus procedimentos aos princípios fundamentais de contabilidade e ás normas estabelecidas na legislação pertinente.
 
 **Art. 114.** A Câmara Municipal poderá ter a sua própria contabilidade.
 
@@ -1434,7 +1434,7 @@ I - demonstrações contábeis, orçamentarias e financeiras da administração 
 
 II - demonstrações contábeis, orçamentárias, e financeiras consolidadas dos órgãos da administração direta com as dos fundos especiais, das fundações e das autarquias, instituídas e mantidos pelo poder público municipal;
 
-III - demonstrações contábeis, orçamentárias e financeiras consolidadas das empresas munici­pais;
+III - demonstrações contábeis, orçamentárias e financeiras consolidadas das empresas municipais;
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 33/49
 
@@ -1444,11 +1444,11 @@ V - relatório circunstanciado da gestão dos recursos públicos municipais no e
 
 ##### Seção VIII Da Prestação e Tomada de Contas
 
-**Art. 116.** são sujeitos à tomada ou a prestação de contas os agentes da administração muni­cipal responsáveis por bens e valores pertencentes ou confiados à fazenda pública municipal.
+**Art. 116.** são sujeitos à tomada ou a prestação de contas os agentes da administração municipal responsáveis por bens e valores pertencentes ou confiados à fazenda pública municipal.
 
 **§ 1º** O tesoureiro do Município, ou servidor que exerça a função, fica obrigado a apresentação do boletim diário de tesouraria, que será afixado em local próprio na sede da Prefeitura Municipal.
 
-**§ 2º** Os demais agentes municipais apresen­tarão as suas respectivas prestações de contas até o dia 15 (quinze) de cada mês subsequente aquele em que o valor tenha sido recebido.
+**§ 2º** Os demais agentes municipais apresentarão as suas respectivas prestações de contas até o dia 15 (quinze) de cada mês subsequente aquele em que o valor tenha sido recebido.
 
 ##### Seção IX Do Controle Interno Integrado
 
@@ -1456,7 +1456,7 @@ V - relatório circunstanciado da gestão dos recursos públicos municipais no e
 
 I - avaliar o cumprimento das metas previstas no plano Plurianual e a execução dos programas do governa municipal;
 
-II - comprovar a legalidade e avaliar os re­sultados, quanto à eficácia e à eficiência, da gestão orçamentária, financeira e patrimonial nas entidades da administração municipal, bem como da aplicação de recursos públicos municipais por entidades de direito privado;
+II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiência, da gestão orçamentária, financeira e patrimonial nas entidades da administração municipal, bem como da aplicação de recursos públicos municipais por entidades de direito privado;
 
 III - exercer o controle dos empréstimos e dos financiamentos, avais e garantias, bem como dos direitos e haveres do Município.
 
@@ -1464,43 +1464,43 @@ III - exercer o controle dos empréstimos e dos financiamentos, avais e garantia
 
 **Art. 118.** Compete ao Prefeito Municipal a administração dos bens municipais, respeitada a competência da Câmara quanto aqueles empregados nos serviços desta.
 
-**Art. 119.** A alienação de bens municipais se fará de conformidade com a legislação pertinen­te.
+**Art. 119.** A alienação de bens municipais se fará de conformidade com a legislação pertinente.
 
 **Art. 120** A afetação e a desafetação de bens municipais dependerá de lei.
 
 **Art. 120.** A afetação e a desafetação de bens municipais ocorrerão por meio de Decreto. (Redação dada pela Emenda à Lei Orgânica nº 9/2025)
 
-**Parágrafo único.** As áreas transferidas ao Município em decorrência da aprovação de loteamento serão consideradas bens dominiais enquan­to não se efetivarem benfeitorias que lhes deem outra destinação.
+**Parágrafo único.** As áreas transferidas ao Município em decorrência da aprovação de loteamento serão consideradas bens dominiais enquanto não se efetivarem benfeitorias que lhes deem outra destinação.
 
-**Art. 121.** O uso de bens municipais por ter­ceiros poderá ser feito mediante concessão, per­missão ou amortização, conforme o
+**Art. 121.** O uso de bens municipais por terceiros poderá ser feito mediante concessão, permissão ou amortização, conforme o
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 34/49
 
-interesse pú­blico o exigir.
+interesse público o exigir.
 
 **Parágrafo único.** O Município poderá ceder seus bens a outros entes públicos, inclusive os da administração indireta, desde que atendido o Interesse público.
 
-**Art. 122.** O município poderá ceder a parti­culares, para serviços de caráter transitório, conforme regulamentação a ser expedida pelo Prefeito Municipal, maquinas e operadores da Prefeitura, desde que os serviços da municipalida­de não sofram prejuízo e o interessado recolha, previamente, a remuneração arbitrada e assine termo de responsabilidade pela conservação e devolução dos bens cedidos. (Regulamentado pela Lei nº 472/1993)
+**Art. 122.** O município poderá ceder a particulares, para serviços de caráter transitório, conforme regulamentação a ser expedida pelo Prefeito Municipal, maquinas e operadores da Prefeitura, desde que os serviços da municipalidade não sofram prejuízo e o interessado recolha, previamente, a remuneração arbitrada e assine termo de responsabilidade pela conservação e devolução dos bens cedidos. (Regulamentado pela Lei nº 472/1993)
 
-**Art. 123.** A concessão administrativa dos bens municipais de uso especial e dominiais de­pendera de lei e de licitação e far-se-á mediante contrato por prazo determinado, sob pena de nulidade de ato.
+**Art. 123.** A concessão administrativa dos bens municipais de uso especial e dominiais dependera de lei e de licitação e far-se-á mediante contrato por prazo determinado, sob pena de nulidade de ato.
 
 **§ 1º** A licitação poderá ser dispensada nos casos permitido na legislação aplicável.
 
-**§ 2º** A permissão, que poderá incidir sobre qualquer bem publico, será feita mediante lici­tação, a título precário e por decreto.
+**§ 2º** A permissão, que poderá incidir sobre qualquer bem publico, será feita mediante licitação, a título precário e por decreto.
 
-**§ 3º** A autorização que poderá incidir so­bre qualquer bem publico, será feita por porta­ria, para atividades ou usos específicos e transitórios.
+**§ 3º** A autorização que poderá incidir sobre qualquer bem publico, será feita por portaria, para atividades ou usos específicos e transitórios.
 
 **Art. 124.** Nenhum servidor será dispensado, transferido exonerado ou ter aceito o seu pedido de exoneração ou rescisão sem que o órgão responsável pelo controle dos bens patrimoniais da Prefeitura ou da Câmara ateste que o mesmo de volveu os bens móveis do Município que estava sob sua guarda.
 
-**Art. 125.** O órgão competente do Município será obrigado, independentemente de despacho de qualquer autoridade, a abrir inquérito adminis­trativo e a propor, se for o caso, a competente ação civil e penal contra qualquer servidor, sempre que forem apresentadas denuncias contra o extravio ou danos de bens municipais.
+**Art. 125.** O órgão competente do Município será obrigado, independentemente de despacho de qualquer autoridade, a abrir inquérito administrativo e a propor, se for o caso, a competente ação civil e penal contra qualquer servidor, sempre que forem apresentadas denuncias contra o extravio ou danos de bens municipais.
 
 **Art. 126.** O Município, preferentemente a venda ou a doação de bens imóveis, concedera direito real de uso, mediante concorrência.
 
-**Parágrafo único.** A concorrência poderá ser dispensada quando o use se destinar o concessionário de serviço público, entidades assistenci­ais, ou verificar-se relevante interesse publi­co na concessão, devidamente justificado.
+**Parágrafo único.** A concorrência poderá ser dispensada quando o use se destinar o concessionário de serviço público, entidades assistenciais, ou verificar-se relevante interesse publico na concessão, devidamente justificado.
 
 #### CAPÍTULO VII DAS OBRAS E SERVIÇOS PÚBLICOS
 
-**Art. 127.** É de responsabilidade do Município, mediante licitação e de conformidade com os interesses e as necessidades da população prestar serviços públicos, diretamente ou sob regime de concessão ou permissão, bem como rea­lizar obras públicas, podendo contrata-las com particulares através de processo licitatório.
+**Art. 127.** É de responsabilidade do Município, mediante licitação e de conformidade com os interesses e as necessidades da população prestar serviços públicos, diretamente ou sob regime de concessão ou permissão, bem como realizar obras públicas, podendo contrata-las com particulares através de processo licitatório.
 
 **Art. 128.** Nenhuma obra pública, salvo os casos de extrema urgência devidamente justifica dos, será realizado sem que conste:
 
@@ -1516,13 +1516,13 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 35/49
 
 V - os prazos para o seu inicio e término.
 
-**Art. 129.** A concessão ou a permissão de serviços públicos somente será efetivada com auto­rização da Câmara Municipal, mediante contrato, precedido de licitação.
+**Art. 129.** A concessão ou a permissão de serviços públicos somente será efetivada com autorização da Câmara Municipal, mediante contrato, precedido de licitação.
 
 **§ 1º** Serão nulas de pleno direito as concessões e as permissões, bem como qualquer autorização para a exploração de serviço público, feitas em desacordo com o estabelecido neste artigo.
 
-**§ 2º** Os serviços concedidos ou permitidos ficarão sempre sujeitos à regulamentação e á fiscalização da administração Municipal, caben­do ao Prefeito Municipal aprovar as tarifas respectivas.
+**§ 2º** Os serviços concedidos ou permitidos ficarão sempre sujeitos à regulamentação e á fiscalização da administração Municipal, cabendo ao Prefeito Municipal aprovar as tarifas respectivas.
 
-**Art. 130.** Os usuários estarão representados nas entidades prestadoras de serviços públicos na forma que dispuser a legislação municipal, assegurando-se sua participação em decisões re­lativas a:
+**Art. 130.** Os usuários estarão representados nas entidades prestadoras de serviços públicos na forma que dispuser a legislação municipal, assegurando-se sua participação em decisões relativas a:
 
 I - planos e programas de expansão dos serviços;
 
@@ -1532,31 +1532,31 @@ III - política tarifária;
 
 IV - nível de atendimento da população em termos de qualidade e quantidade;
 
-V - mecanismos para atenção de pedidos e re­clamações dos usuários, inclusive para apuração de danos causados a terceiros.
+V - mecanismos para atenção de pedidos e reclamações dos usuários, inclusive para apuração de danos causados a terceiros.
 
 **Parágrafo único.** Em se tratando de empresas concessionárias ou permissionárias de serviços públicos, a obrigatoriedade mencionada neste artigo deverá constar do contrato de concessão ou permissão.
 
-**Art. 131.** As entidades prestadoras de serviços públicos são obrigadas, pelo menos uma vez por ano, a dar ampla divulgação de suas atividades, informando, em especial sobre pla­nos de expansão, aplicação de recursos financeiros e realização de programas de trabalho.
+**Art. 131.** As entidades prestadoras de serviços públicos são obrigadas, pelo menos uma vez por ano, a dar ampla divulgação de suas atividades, informando, em especial sobre planos de expansão, aplicação de recursos financeiros e realização de programas de trabalho.
 
 **Art. 132.** Nos contratos de concessão ou per missão de serviços públicos serão estabelecidos entre outros:
 
 I - os direitos, dos usuários, inclusive as hipótese de gratuidade;
 
-II - as regras para a remuneração do capital e para garantir o equilíbrio econômico e finan­ceiro do contrato;
+II - as regras para a remuneração do capital e para garantir o equilíbrio econômico e financeiro do contrato;
 
-III - as normas que possam comprovar efici­ência no atendimento do interesse publico, bem como permitir a fiscalização pelo Município, de modo a manter o serviço contínuo, adequado e acessível;
+III - as normas que possam comprovar eficiência no atendimento do interesse publico, bem como permitir a fiscalização pelo Município, de modo a manter o serviço contínuo, adequado e acessível;
 
-IV - as regras para orientar a revisão periódica das bases de calculo dos custos operacionais e da remuneração do capital, ainda que es­tipulada em contrato anterior;
+IV - as regras para orientar a revisão periódica das bases de calculo dos custos operacionais e da remuneração do capital, ainda que estipulada em contrato anterior;
 
 V - a renumeração dos serviços prestados aos usuários diretos, assim como a possibilidade de cobertura dos sustos por cobrança a outros agentes beneficiados pela existência dos serviços;
 
 VI - as condições de prorrogação, caducidade, rescisão da concessão ou permissão.
 
-**Parágrafo único.** Na concessão ou na permis­são de serviços públicos, o Município reprimira qualquer forma de abuso do poder econômico, principalmente as que visem a denominação do merca­do, à exploração monopolística e ao aumento abusivo de lucros.
+**Parágrafo único.** Na concessão ou na permissão de serviços públicos, o Município reprimira qualquer forma de abuso do poder econômico, principalmente as que visem a denominação do mercado, à exploração monopolística e ao aumento abusivo de lucros.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 36/49
 
-**Art. 133.** O Município poderá revogar a con­cessão ou permissão dos serviços que forem exe­cutados em desconformidade com o contrato ou ato pertinente, bem como daqueles que se revelarem manifestadamente insatisfatórios para o atendimento dos usuários.
+**Art. 133.** O Município poderá revogar a concessão ou permissão dos serviços que forem executados em desconformidade com o contrato ou ato pertinente, bem como daqueles que se revelarem manifestadamente insatisfatórios para o atendimento dos usuários.
 
 **Art. 134.** As licitações para a concessão ou
 
@@ -1564,17 +1564,17 @@ a permissão de serviços públicos deverão ser precedidas de ampla publicidade
 
 **Art. 135.** As tarifas dos serviços públicos prestados diretamente pelo Município ou por órgão de sua administração descentralizada serão fixadas pelo Prefeito Municipal, cabendo à Câmara Municipal definir os serviços que serão remunerados pelo custo, acima e abaixo do custo, tendo em vista seu interesse econômico e social.
 
-**Parágrafo único.** Na formação do custo dos serviços de natureza industrial computar-se-ão, além das despesas operacionais e administrativas, as reservas para depreciação e reposição dos equipamentos e instalações, bem como previ­são para expansão dos serviços.
+**Parágrafo único.** Na formação do custo dos serviços de natureza industrial computar-se-ão, além das despesas operacionais e administrativas, as reservas para depreciação e reposição dos equipamentos e instalações, bem como previsão para expansão dos serviços.
 
 **Art. 136.** O Município poderá consorciar-se com outros Municípios para a realização de obras ou prestação de serviços públicos de interesse comum.
 
-**Parágrafo único.** O Município deverá propiciar meios para criação, nos consórcios, de ór­gão consultivo constituído por cidadãos não pertencentes ao serviço público municipal.
+**Parágrafo único.** O Município deverá propiciar meios para criação, nos consórcios, de órgão consultivo constituído por cidadãos não pertencentes ao serviço público municipal.
 
-**Art. 137.** Ao Município e facultado conve­niar com a União ou com o Estado a prestação de serviços públicos de sua competência privativa, quando lhe faltarem recursos técnicos ou finan­ceiros para execução do serviço em padrões ade­quados, ou quando houver interesse mutuo para a celebração do convênio.
+**Art. 137.** Ao Município e facultado conveniar com a União ou com o Estado a prestação de serviços públicos de sua competência privativa, quando lhe faltarem recursos técnicos ou financeiros para execução do serviço em padrões adequados, ou quando houver interesse mutuo para a celebração do convênio.
 
 **Parágrafo único.** Na celebração de convênios de que trata este artigo deverá o Município:
 
-I - propor os planos de expansão dos servi­ços públicos;
+I - propor os planos de expansão dos serviços públicos;
 
 II - propor critérios para fixação de tarifas;
 
@@ -1582,39 +1582,39 @@ III - realizar avaliação periódica da presta ção dos serviços.
 
 **Art. 138.** A criação pelo Município de entidade de administração indireta para execução de obras ou prestação de serviços públicos só será permitida caso a entidade possa assegurar sua auto-sustentação financeira.
 
-**Art. 139.** Os órgãos colegiados das entida­des de administração indireta do Município te­rão a participação obrigatória de seus servidores eleitos por estes mediante voto direto e secreto conforme regulamentação a ser expedida por ato do Prefeito Municipal.
+**Art. 139.** Os órgãos colegiados das entidades de administração indireta do Município terão a participação obrigatória de seus servidores eleitos por estes mediante voto direto e secreto conforme regulamentação a ser expedida por ato do Prefeito Municipal.
 
 #### CAPÍTULO VIII DOS DISTRITOS
 
 ##### Seção I Disposições Gerais
 
-**Art. 140.** Nos Distritos, exceto no da sede haverá um conselho distrital composto por três conselheiros eleitos pela respectiva população e um administrador distrital nomeado em comis­são pelo Prefeito Municipal.
+**Art. 140.** Nos Distritos, exceto no da sede haverá um conselho distrital composto por três conselheiros eleitos pela respectiva população e um administrador distrital nomeado em comissão pelo Prefeito Municipal.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 37/49
 
 **Art. 141.** A instalação de Distrito novo dar-se-á com a posse do administrador distrital e dos conselheiros distritais perante o Prefeito Municipal.
 
-**Parágrafo único.** O Prefeito Municipal comunicará ao Secretário do Interior e Justiça do Estado, ou a quem lhe fizer a vez, e à Fundação Instituto Brasileiro de Geografia e Estatística IBGE, para os devidos fins, a instala­ção do distrito.
+**Parágrafo único.** O Prefeito Municipal comunicará ao Secretário do Interior e Justiça do Estado, ou a quem lhe fizer a vez, e à Fundação Instituto Brasileiro de Geografia e Estatística IBGE, para os devidos fins, a instalação do distrito.
 
 **Art. 142.** A eleição dos conselheiros distritais e de seus respectivos suplentes ocorrerá 45 (quarenta e cinco) dias após a posse do Prefeito Municipal, cabendo à Câmara Municipal adotar medidas e providencias necessárias a sua realização, observado o disposto nesta Lei Orgânica.
 
 **§ 1º** O voto para conselheiro distrital não será obrigatório.
 
-**§ 2º** Qualquer eleitor residente no distri­to onde se realizar a eleição poderá candidatar se ao conselho distrital, independentemente de filiação partidária.
+**§ 2º** Qualquer eleitor residente no distrito onde se realizar a eleição poderá candidatar se ao conselho distrital, independentemente de filiação partidária.
 
-**§ 3º** A mudança de residência para fora do Distrito implicara a perda do mandato de conse­lheiro distrital.
+**§ 3º** A mudança de residência para fora do Distrito implicara a perda do mandato de conselheiro distrital.
 
 **§ 4º** O mandato dos conselheiros distritais terminara junto com o do Prefeito Municipal.
 
 **§ 5º** A Câmara Municipal editará, até 15 (quinze) dias antes da data da eleição dos conselheiros distritais, por meio de decreto legislativo, as instruções para inscrição de candidatos coleta de votos e apuração dos resultados.
 
-**§ 6º** Quando se tratar de distrito novo, a eleição dos conselheiros distritais será reali­zada 90 (noventa) dias após a expedição da lei de criação, cabendo a Câmara Municipal regulamenta-la na forma do Parágrafo anterior.
+**§ 6º** Quando se tratar de distrito novo, a eleição dos conselheiros distritais será realizada 90 (noventa) dias após a expedição da lei de criação, cabendo a Câmara Municipal regulamenta-la na forma do Parágrafo anterior.
 
-**§ 7º** Na hipótese do parágrafo anterior, a posse dos conselheiros distritais e do adminis­trador distrital dar-se-á 10 (dez) dias após a divulgação dos resultados da eleição.
+**§ 7º** Na hipótese do parágrafo anterior, a posse dos conselheiros distritais e do administrador distrital dar-se-á 10 (dez) dias após a divulgação dos resultados da eleição.
 
 ##### Seção II Dos Conselheiros Distritais
 
-**Art. 143.** Os conselheiros distritais, quan­do de sua posse, proferirão o seguinte juramen­to:
+**Art. 143.** Os conselheiros distritais, quando de sua posse, proferirão o seguinte juramento:
 
 "PROMETO CUMPRIR DIGNAMENTE O MANDATO A MIM CONFIADO, OBSERVANDO AS LEIS E TRABALHANDO PELO ENGRANDECIMENTO DO DISTRITO QUE REPRESENTO."
 
@@ -1626,13 +1626,13 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 37/49
 
 **§ 2º** Servirá de secretário um dos conselheiros, eleito pelos seus pares.
 
-**§ 3º** Os serviços administrativos do conse­lho distrital serão providos pela administração distrital.
+**§ 3º** Os serviços administrativos do conselho distrital serão providos pela administração distrital.
 
 **§ 4º** Nas reuniões do conselho distrital qualquer cidadão, desde que residente no distrito, poderá usar da palavra, na forma
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 38/49
 
-que dispu­ser o regimento interno do conselho.
+que dispuser o regimento interno do conselho.
 
 **Art. 146.** Nos casos de licença ou de vaga de membro do Conselho distrital, será convocado o respectivo suplente.
 
@@ -1640,13 +1640,13 @@ que dispu­ser o regimento interno do conselho.
 
 I - elaborar o seu Regimento Interno;
 
-II - elaborar, com a colaboração do adminis­trador distrital e da população, a proposta or­çamentaria anual do distrito e encaminhá-la ao Prefeito nos prazos fixados por este;
+II - elaborar, com a colaboração do administrador distrital e da população, a proposta orçamentaria anual do distrito e encaminhá-la ao Prefeito nos prazos fixados por este;
 
-III - opinar, obrigatoriamente, no prazo de 10 (dez) dias sobre a proposta de plano Pluria­nual no que concerne ao Distrito antes do seu envio pelo Prefeito a Câmara Municipal;
+III - opinar, obrigatoriamente, no prazo de 10 (dez) dias sobre a proposta de plano Plurianual no que concerne ao Distrito antes do seu envio pelo Prefeito a Câmara Municipal;
 
 IV - fiscalizar as repartições municipais no Distrito e a qualidade dos serviços prestados pela administração distrital;
 
-V - representar o Prefeito ou a Câmara Muni­cipal sobre qualquer assunto de interesse do Distrito;
+V - representar o Prefeito ou a Câmara Municipal sobre qualquer assunto de interesse do Distrito;
 
 VI - dar parecer sobre reclamações, Representações e recursos de habitantes do Distrito, encaminhando-o ao poder competente.
 
@@ -1658,13 +1658,13 @@ VIII - prestar as informações que lhe forem solicitadas, pelo governo municipa
 
 **Art. 148.** O administrador distrital terá a remuneração que for fixada na legislação municipal.
 
-**Parágrafo único.** Criado o Distrito, fica o Prefeito Municipal autorizado a criar o respec­tivo cargo de administrador distrital.
+**Parágrafo único.** Criado o Distrito, fica o Prefeito Municipal autorizado a criar o respectivo cargo de administrador distrital.
 
 **Art. 149.** Compete ao administrador distrital:
 
 I - executar e fazer executar, na parte que lhe couber, as leis e os demais atos emanados dos poderes competentes;
 
-II - coordenar e supervisionar os serviços públicos distritais de acordo com o que for es­tabelecido nas leis e nos regulamentos;
+II - coordenar e supervisionar os serviços públicos distritais de acordo com o que for estabelecido nas leis e nos regulamentos;
 
 III - propor ao Prefeito Municipal a admissão e dispensa dos servidores lotados na administração distrital;
 
@@ -1676,27 +1676,27 @@ VI - prestar as informações que lhe forem solicitadas pelo Prefeito Municipal 
 
 VII - solicitar ao Prefeito as providências necessárias á boa administração do Distrito;
 
-VIII - Presidir as reuniões do conselho dis­trital;
+VIII - Presidir as reuniões do conselho distrital;
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 39/49
 
-IX - executar outras atividades que lhes fo­rem cometidas pelo Prefeito Municipal e pela legislação pertinente.
+IX - executar outras atividades que lhes forem cometidas pelo Prefeito Municipal e pela legislação pertinente.
 
 #### CAPÍTULO IX DO PLANEJAMENTO MUNICIPAL
 
 ##### Seção I Disposições Gerais
 
-**Art. 150.** O Governo Municipal manterá pro­cesso permanente de planejamento, visando promover o desenvolvimento do Município o bem estar da população e a melhoria da prestação dos ser­viços públicos municipais.
+**Art. 150.** O Governo Municipal manterá processo permanente de planejamento, visando promover o desenvolvimento do Município o bem estar da população e a melhoria da prestação dos serviços públicos municipais.
 
 **Parágrafo único.** O desenvolvimento do Município terá por objetivo a realização plena de seu potencial econômico e a redução das desigualdades sociais no acesso aos bens e serviços respeitadas as vocações, as peculiaridades e a cultura locais e preservado o seu patrimônio ambiental, natural e construído.
 
-**Art. 151.** O processo de planejamento municipal deverá, considerar os aspectos técnicos e políticos envolvidos na fixação, de objetivos, diretrizes e metas para a ação municipal, propiciando que autoridades, técnicas de planejamen­to, executores e representantes da sociedade civil participem do debate sobre os problemas lo­cais e as alternativas para o seu enfrentamento, buscando conciliar interesses e solucionar con­flitos.
+**Art. 151.** O processo de planejamento municipal deverá, considerar os aspectos técnicos e políticos envolvidos na fixação, de objetivos, diretrizes e metas para a ação municipal, propiciando que autoridades, técnicas de planejamento, executores e representantes da sociedade civil participem do debate sobre os problemas locais e as alternativas para o seu enfrentamento, buscando conciliar interesses e solucionar conflitos.
 
 **Art. 152.** O planejamento municipal deverá orientar-se, pelos seguintes princípios básicos:
 
 I - democracia e transparência no acesso as informações disponíveis;
 
-II - eficiência e eficácia na utilização dos recursos financeiros, técnicos e humanos dispo­níveis;
+II - eficiência e eficácia na utilização dos recursos financeiros, técnicos e humanos disponíveis;
 
 III - complementaridade e integração de políticas, planos e programas setoriais;
 
@@ -1716,7 +1716,7 @@ III - orçamento anual;
 
 IV - plano Plurianual.
 
-**Art. 155.** Os instrumentos de planejamento municipal mencionados no artigo anterior deverão incorporar as propostas constantes dos pla­nos e dos programas setoriais do Município, da­das as suas implicações para o desenvolvimento local.
+**Art. 155.** Os instrumentos de planejamento municipal mencionados no artigo anterior deverão incorporar as propostas constantes dos planos e dos programas setoriais do Município, dadas as suas implicações para o desenvolvimento local.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 40/49
 
@@ -1724,19 +1724,19 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 40/49
 
 ##### Seção I Da Política de Saúde
 
-**Art. 156.** A saúde e direito de todos os munícipes e dever do Poder Publico, assegurada me diante políticas sociais e econômicas que visem a eliminação do risco de doenças e outros agra­vos, e ao acesso universal e igualitário às ações e serviços para a sua promoção, proteção e recuperação.
+**Art. 156.** A saúde e direito de todos os munícipes e dever do Poder Publico, assegurada me diante políticas sociais e econômicas que visem a eliminação do risco de doenças e outros agravos, e ao acesso universal e igualitário às ações e serviços para a sua promoção, proteção e recuperação.
 
-**Art. 157.** Para atingir os objetivos estabe­lecidos no artigo anterior, o Município promoverá por todos os meios ao seu alcance:
+**Art. 157.** Para atingir os objetivos estabelecidos no artigo anterior, o Município promoverá por todos os meios ao seu alcance:
 
 I - condições dignas de trabalho, saneamento, moradia, alimentação, educação, transporte e lazer;
 
 II - respeito ao meio ambiente e controle da poluição ambiental;
 
-III - acesso universal e igualitário de to­dos os habitantes do Município as ações e serviços de promoção, proteção e recuperação da saúde, sem qualquer discriminação.
+III - acesso universal e igualitário de todos os habitantes do Município as ações e serviços de promoção, proteção e recuperação da saúde, sem qualquer discriminação.
 
-**Art. 153.** As ações de saúde são de relevân­cia publica, devendo sua execução ser feita preferencialmente através de serviços e, complementarmente, através de serviços de terceiros.
+**Art. 153.** As ações de saúde são de relevância publica, devendo sua execução ser feita preferencialmente através de serviços e, complementarmente, através de serviços de terceiros.
 
-**Parágrafo único.** É vedado ao Município co­brar do usuário pela prestação de serviços de assistência a saúde mantidos pelo poder público ou contratados com terceiros.
+**Parágrafo único.** É vedado ao Município cobrar do usuário pela prestação de serviços de assistência a saúde mantidos pelo poder público ou contratados com terceiros.
 
 **Art. 159.** São atribuições do Município, no âmbito do sistema único de saúde:
 
@@ -1754,7 +1754,7 @@ b) vigilância sanitária;
 
 c) alimentação e nutrição;
 
-V - planejar e executar a política de sanea­mento básico, em articulação com o Estado e a União;
+V - planejar e executar a política de saneamento básico, em articulação com o Estado e a União;
 
 VI - executar a política de insumos e equipa mentos para a saúde;
 
@@ -1766,9 +1766,9 @@ IX - gerir laboratórios públicos de saúde;
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 41/49
 
-X - avaliar e controlar a execução de convê­nios e contratos celebrados pelo Município, com entidades privadas prestadoras de serviços de saúde;
+X - avaliar e controlar a execução de convênios e contratos celebrados pelo Município, com entidades privadas prestadoras de serviços de saúde;
 
-XI - autorizar a instalação de serviços pri­vados de saúde e fiscalizar lhes o funcionamen­to.
+XI - autorizar a instalação de serviços privados de saúde e fiscalizar lhes o funcionamento.
 
 **Art. 160.** As ações e os serviços de saúde realizados no Município, integram uma rede regionalizada e hierarquizada constituindo o Sistema Único de Saúde no âmbito do Município, organiza do de acordo com as seguintes diretrizes:
 
@@ -1778,11 +1778,11 @@ II - integridade na prestação das ações de saúde;
 
 III - Organização de Distritos Sanitários com alocação de recursos técnicos e praticas de saúde adequadas á realidade epidemiológica local;
 
-IV - participação em nível de decisão de entidades representativas dos usuários, dos trabalhadores de saúde e dos representantes gover­namentais na formulação, gestão e controle da política municipal e das ações de saúde de con­selho municipal de caráter deliberativo e paritário;
+IV - participação em nível de decisão de entidades representativas dos usuários, dos trabalhadores de saúde e dos representantes governamentais na formulação, gestão e controle da política municipal e das ações de saúde de conselho municipal de caráter deliberativo e paritário;
 
-V - direito do indivíduo de obter informa­ções e esclarecimentos sobre assuntos pertinen­tes á promoção, proteção e recuperação de sua saúde e da coletividade.
+V - direito do indivíduo de obter informações e esclarecimentos sobre assuntos pertinentes á promoção, proteção e recuperação de sua saúde e da coletividade.
 
-**Parágrafo único.** Os limites dos distritos sanitários referidos no inciso III constarão no Plano Municipal de Saúde e serão fixados segun­do os seguintes critérios:
+**Parágrafo único.** Os limites dos distritos sanitários referidos no inciso III constarão no Plano Municipal de Saúde e serão fixados segundo os seguintes critérios:
 
 I - área geográfica de abrangência;
 
@@ -1798,13 +1798,13 @@ I - formular a política municipal de saúde, a partir das diretrizes emanadas d
 
 II - planejar e fiscalizar a distribuição dos recursos destinados a saúde;
 
-III - aprovar a instalação e o funcionamen­to de novos serviços públicos ou privados de saúde, atendidas as diretrizes do Plano Municipal de Saúde.
+III - aprovar a instalação e o funcionamento de novos serviços públicos ou privados de saúde, atendidas as diretrizes do Plano Municipal de Saúde.
 
 **Art. 163.** As instituições privadas poderão participar de forma complementar do sistema único de saúde, mediante o contrato de direito publico ou convênio, tendo preferencia as entidades filantrópicas e as sem fins lucrativos.
 
-**Art. 162.** O Sistema Único de saúde no âmbi­to do Município será financiado com recursos do orçamento do Município, do Estado, da União e da seguridade social, além de outras fontes.
+**Art. 162.** O Sistema Único de saúde no âmbito do Município será financiado com recursos do orçamento do Município, do Estado, da União e da seguridade social, além de outras fontes.
 
-**§ 1º** Os recursos destinados às ações e aos serviços de saúde do Município constitui­rão o Fundo Municipal de Saúde,
+**§ 1º** Os recursos destinados às ações e aos serviços de saúde do Município constituirão o Fundo Municipal de Saúde,
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 42/49
 
@@ -1812,7 +1812,7 @@ conforme dispuser a lei.
 
 **§ 2º** O montante das despesas de saúde não será inferior a 8% (oito) por cento das despesas globais do orçamento anual do Município.
 
-**§ 3º** É vedada a destinação de recursos públicos para auxílio ou subvenções as institui­ções privadas com fins lucrativos.
+**§ 3º** É vedada a destinação de recursos públicos para auxílio ou subvenções as instituições privadas com fins lucrativos.
 
 ##### Seção II Da Política Educacional, Cultural e Desportiva
 
@@ -1828,19 +1828,19 @@ III - atendimento em pré-escola as crianças de 04 (quatro) a 06 (seis) anos de
 
 IV - ensino noturno regular, adequado as condições do educando;
 
-V - atendimento ao educando, no ensino fun­damental, por meio de programas suplementares de fornecimento de material didádico, transporte escolar, alimentação e assistência á saúde.
+V - atendimento ao educando, no ensino fundamental, por meio de programas suplementares de fornecimento de material didádico, transporte escolar, alimentação e assistência á saúde.
 
 VI - semanalmente será proferida uma preleção oral sobre saúde.
 
-**Art. 167.** O Município promoverá, anualmen­te, o recenseamento da população escolar e fará a chamada dos educandos.
+**Art. 167.** O Município promoverá, anualmente, o recenseamento da população escolar e fará a chamada dos educandos.
 
-**Art. 168.** O Município zelará, por todos os meios ao seu alcance, pela permanência do edu­cando na escola.
+**Art. 168.** O Município zelará, por todos os meios ao seu alcance, pela permanência do educando na escola.
 
 **Art. 169.** O calendário escolar municipal será flexível e adequado ás peculiaridades climáticas e às condições sociais e econômicas dos alunos.
 
 **Art. 170.** Os currículos escolares serão adequados as peculiaridades do Município e valorizarão sua cultura e seu patrimônio histórico artístico, cultural e ambiental.
 
-**Art. 171.** O Município não manterá escolas de segundo grau até que estejam atendidas to­das as crianças de idade ate 14 (catorze) anos bem como não manterá nem subvencionara estabe­lecimentos de ensino superior.
+**Art. 171.** O Município não manterá escolas de segundo grau até que estejam atendidas todas as crianças de idade ate 14 (catorze) anos bem como não manterá nem subvencionara estabelecimentos de ensino superior.
 
 **Parágrafo único.** O Município poderá custear despesas do transporte escolar a estudantes de 3º Grau. (Redação acrescida pela
 
@@ -1850,13 +1850,13 @@ Emenda à Lei Orgânica nº 3/2005)
 
 **Art. 173.** O Município no exercício de sua competência:
 
-I - apoiará as manifestações da cultura lo­cal;
+I - apoiará as manifestações da cultura local;
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 43/49
 
 II - protegerá por todos os meios ao seu alcance, obras, documentos e imóveis de valor histórico, artístico cultural e paisagístico.
 
-**Art. 174.** Ficam isentos do pagamento de imposto predial e territorial urbano os imó­veis tombados pelo Município em razão de suas características históricas, culturais, paisagísticas e artísticas.
+**Art. 174.** Ficam isentos do pagamento de imposto predial e territorial urbano os imóveis tombados pelo Município em razão de suas características históricas, culturais, paisagísticas e artísticas.
 
 **Art. 175.** O Município fomentara as práticas desportivas, especialmente nas escolas a ele pertencentes.
 
@@ -1872,15 +1872,15 @@ II - protegerá por todos os meios ao seu alcance, obras, documentos e imóveis 
 
 I - a integração do indivíduo ao mercado de trabalho e ao meio social;
 
-II - o amparo a velhice e a criança abando­nada;
+II - o amparo a velhice e a criança abandonada;
 
 III - a integração das comunidades carentes.
 
-**Art. 180.** Na formulação e desenvolvimento dos programas de assistência social, o Municí­pio buscara a participação das associações re­presentativas da comunidade.
+**Art. 180.** Na formulação e desenvolvimento dos programas de assistência social, o Município buscara a participação das associações representativas da comunidade.
 
 ##### Seção IV Da Política Econômica
 
-**Art. 181.** O Município promoverá o seu de­senvolvimento econômico, agindo de modo que as atividades económicas realizadas em seu território contribuam para elevar o nível de vida e o bem-estar da população local, bem como para valorizar o trabalho humano.
+**Art. 181.** O Município promoverá o seu desenvolvimento econômico, agindo de modo que as atividades económicas realizadas em seu território contribuam para elevar o nível de vida e o bem-estar da população local, bem como para valorizar o trabalho humano.
 
 **Parágrafo único.** Para a consecução do objetivo mencionado neste artigo, o Município atuará de forma exclusiva ou em articulação com a União ou com o Estado.
 
@@ -1902,7 +1902,7 @@ VI - proteger os direitos dos usuários dos serviços públicos e dos consumidor
 
 VII - dar tratamento diferenciado a pequena produção artesanal ou mercantil, às microempresas, as pequenas empresas locais, considerando sua contribuição para a democratização de oportunidades econômicas, inclusive para os grupos sociais mais carentes;
 
-VIII - estimular o associativismo, o coope­rativismo e as microempresas;
+VIII - estimular o associativismo, o cooperativismo e as microempresas;
 
 IX - eliminar entraves burocráticos que possam limitar o exercício da atividade econômica
 
@@ -1916,27 +1916,27 @@ c) estímulos fiscais e financeiros;
 
 d) serviços de suporte informativo ou de mercado.
 
-**Art. 183.** É de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infraestrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, seja diretamente ou mediante delega­ção ao setor privado para esse fim.
+**Art. 183.** É de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infraestrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, seja diretamente ou mediante delegação ao setor privado para esse fim.
 
 **Parágrafo único.** A atuação do Município dar-se-á, inclusive, no meio rural, para a fixação de contingentes populacionais, possibilitando-lhes acesso aos meios de produção e geração de renda e estabelecendo a necessária infraestrutura destinada a viabilizar esse propósito.
 
 **Art. 184.** A atuação do Município na zona rural terá como principais objetivos:
 
-I - oferecer meios para assegurar pequeno produtor e trabalhador rural condições de tra­balho e de mercado para os produtos a rentabi­lidade dos empreendimentos e a melhoria do pa­drão de vida da família rural;
+I - oferecer meios para assegurar pequeno produtor e trabalhador rural condições de trabalho e de mercado para os produtos a rentabilidade dos empreendimentos e a melhoria do padrão de vida da família rural;
 
-II - garantir o escoamento da produção, so­bretudo o abastecimento alimentar;
+II - garantir o escoamento da produção, sobretudo o abastecimento alimentar;
 
 III - garantir a utilização racional dos recursos naturais.
 
-**Art. 185.** Como principais instrumentos pa­ra o fomento da produção na zona rural, o município utilizará a assistência técnica, a extensão rural, o armazenamento, o transporte, o associativismo e a divulgação das oportunida­des de crédito e de incentivos fiscais.
+**Art. 185.** Como principais instrumentos para o fomento da produção na zona rural, o município utilizará a assistência técnica, a extensão rural, o armazenamento, o transporte, o associativismo e a divulgação das oportunidades de crédito e de incentivos fiscais.
 
-**Art. 186.** O Município poderá consorciar-se com outras municipalidades com vistas ao desenvolvimento de atividades econômicas de interesse comum, bem como integrar-se em programas de desenvolvimento regional a cargo de outras es­feras de governo.
+**Art. 186.** O Município poderá consorciar-se com outras municipalidades com vistas ao desenvolvimento de atividades econômicas de interesse comum, bem como integrar-se em programas de desenvolvimento regional a cargo de outras esferas de governo.
 
 **Art. 187.** O Município desenvolverá esforços para proteger o consumidor através de:
 
 I - orientação e gratuidade de assistência jurídica, independentemente da situação social e econômica do reclamante:
 
-II - criarão de órgãos no âmbito da Prefeitura ou da Câmara Municipal para defesa do con­sumidor:
+II - criarão de órgãos no âmbito da Prefeitura ou da Câmara Municipal para defesa do consumidor:
 
 III - atuação coordenada da União e do Estado.
 
@@ -1946,35 +1946,35 @@ https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 45/49
 
 **Art. 189.** O Município, em caráter precário e por prazo limitado definido em ato do Prefeito, permitirá as microempresas a se estabelecerem na residência de seus titulares, desde que não se prejudiquem as normas ambientais, de segurança, de silêncio, de trânsito e de saúde publica.
 
-**Parágrafo único.** As microempresas, desde que trabalhadas exclusivamente pela família, não Terão seus bens ou os de seus proprietári­os sujeitos á penhora pelo Município para pagamento de debito decorrente de sua atividade produtiva.
+**Parágrafo único.** As microempresas, desde que trabalhadas exclusivamente pela família, não Terão seus bens ou os de seus proprietários sujeitos á penhora pelo Município para pagamento de debito decorrente de sua atividade produtiva.
 
-**Art. 190.** Fica assegurada ás microempresas ou ás empresas de pequeno porte a simplificação ou a eliminação, através de ato do Prefei­to, de procedimentos administrativos em seu relacionamento com a administração municipal di­reta ou indireta, especialmente em exigências relativas ás licitações.
+**Art. 190.** Fica assegurada ás microempresas ou ás empresas de pequeno porte a simplificação ou a eliminação, através de ato do Prefeito, de procedimentos administrativos em seu relacionamento com a administração municipal direta ou indireta, especialmente em exigências relativas ás licitações.
 
-**Art. 191.** Os portadores de deficiência fí­sica e de limitação sensorial, assim como as pessoas idosas, terão prioridade para exercer o comércio eventual ou ambulante no Município.
+**Art. 191.** Os portadores de deficiência física e de limitação sensorial, assim como as pessoas idosas, terão prioridade para exercer o comércio eventual ou ambulante no Município.
 
 ##### Seção V Da Política Urbana
 
-**Art. 192.** A Política Urbana, a ser formula da no âmbito do processo de planejamento muni­cipal, terá por objetivo o pleno desenvolvimento das funções sociais da cidade e o bem-estar dos seus habitantes, em consonância com as políticas sociais e econômicas do Município.
+**Art. 192.** A Política Urbana, a ser formula da no âmbito do processo de planejamento municipal, terá por objetivo o pleno desenvolvimento das funções sociais da cidade e o bem-estar dos seus habitantes, em consonância com as políticas sociais e econômicas do Município.
 
-**Parágrafo único.** As funções sociais da cidade dependem do acesso de todos os Cidadãos aos bens e aos serviços urbanos, assegurando-se-lhes condições de vida e moradia compatíve­is com o estagio de desenvolvimento do Municí­pio.
+**Parágrafo único.** As funções sociais da cidade dependem do acesso de todos os Cidadãos aos bens e aos serviços urbanos, assegurando-se-lhes condições de vida e moradia compatíveis com o estagio de desenvolvimento do Município.
 
-**Art. 193.** Para assegurar as funções soci­ais da cidade, o poder executivo devera utili­zar os instrumentos jurídicos, tributários, financeiros e de controle urbanístico existente e a disposição do Município.
+**Art. 193.** Para assegurar as funções sociais da cidade, o poder executivo devera utilizar os instrumentos jurídicos, tributários, financeiros e de controle urbanístico existente e a disposição do Município.
 
-**Art. 194.** O Município promoverá, em conso­nância com sua Política Urbana, programas de habitação popular destinados a melhorar as condições de moradia da população carente do Município.
+**Art. 194.** O Município promoverá, em consonância com sua Política Urbana, programas de habitação popular destinados a melhorar as condições de moradia da população carente do Município.
 
 **§ 1º** A ação do Município deverá orientar-se para:
 
 I - ampliar o acesso a lotes mínimos dota dos de infraestrutura básica;
 
-II - estimular e assistir, tecnicamente, projetos comunitários e associativos de constru­ção de habitação e serviços;
+II - estimular e assistir, tecnicamente, projetos comunitários e associativos de construção de habitação e serviços;
 
 III - urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização.
 
-**§ 2º** Na promoção de seus programas de ha­bitação popular, o Município deverá articular-se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
+**§ 2º** Na promoção de seus programas de habitação popular, o Município deverá articular-se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
 **Art. 195.** O Município, em consonância com a sua Política Urbana, devera promover programas de saneamento básico destinados a melhorar as condições sanitárias e ambientais das áreas urbanas e os níveis de saúde da população.
 
-**Parágrafo único.** A ação do Município deve­rá orientar-se para:
+**Parágrafo único.** A ação do Município deverá orientar-se para:
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 46/49
 
@@ -1982,31 +1982,31 @@ I - ampliar progressivamente a responsabilidade local pela prestação de servi�
 
 II - executar programas de saneamento em áreas pobres atendendo à população de baixa renda, com soluções adequadas e de baixo custo para o abastecimento de água e esgoto sanitário;
 
-III - executar programas de educação sanitária e melhorar o nível de participação das co­munidades na solução de seus problemas de saneamento;
+III - executar programas de educação sanitária e melhorar o nível de participação das comunidades na solução de seus problemas de saneamento;
 
 IV - levar à prática, pelas autoridades competentes, tarifas sociais para os serviços de água.
 
-**Art. 196.** O Município deverá manter articulação permanente com os demais municípios de sua região e com o Estado visando a racionali­zação da utilização dos recursos hídricos e das bacias hidrográficas, respeitadas as dire­trizes estabelecidas pela União.
+**Art. 196.** O Município deverá manter articulação permanente com os demais municípios de sua região e com o Estado visando a racionalização da utilização dos recursos hídricos e das bacias hidrográficas, respeitadas as diretrizes estabelecidas pela União.
 
 ##### Seção VI Da Política do Meio Ambiente
 
-**Art. 197.** O Município deverá atuar no sen­tido de assegurar a todos os cidadãos o direi­to ao meio ambiente ecologicamente saudável e equilibrado, bem de uso comum do povo e essen­cial à qualidade de vida.
+**Art. 197.** O Município deverá atuar no sentido de assegurar a todos os cidadãos o direito ao meio ambiente ecologicamente saudável e equilibrado, bem de uso comum do povo e essencial à qualidade de vida.
 
-**Parágrafo único.** Para assegurar efetivida­de a esse direito, o Município deverá articular-se com os órgãos estaduais regionais e fe­derais competentes e ainda, quando for o caso, com outros Municípios, objetivando a solução de problemas comuns relativos à proteção ambiental.
+**Parágrafo único.** Para assegurar efetividade a esse direito, o Município deverá articular-se com os órgãos estaduais regionais e federais competentes e ainda, quando for o caso, com outros Municípios, objetivando a solução de problemas comuns relativos à proteção ambiental.
 
-**Art. 198.** O Município deverá atuar median­te planejamento, controle e fiscalização das atividades, publicas ou privadas, causadoras efetivas ou potenciais de alteração significativas no meio ambiente.
+**Art. 198.** O Município deverá atuar mediante planejamento, controle e fiscalização das atividades, publicas ou privadas, causadoras efetivas ou potenciais de alteração significativas no meio ambiente.
 
-**Art. 199.** O Município, ao promover a orde­nação de seu território, definirá zoneamento e diretrizes gerais de ocupação que assegurem a proteção dos recursos naturais, em consonância com o disposto na legislação estadual pertinente.
+**Art. 199.** O Município, ao promover a ordenação de seu território, definirá zoneamento e diretrizes gerais de ocupação que assegurem a proteção dos recursos naturais, em consonância com o disposto na legislação estadual pertinente.
 
 **Art. 200.** A Política Urbana do Município, devera contribuir para a proteção do meio ambiente, através da adoção de diretrizes adequadas de uso e ocupação do solo urbano.
 
-**Art. 201.** Nas licenças de parcelamento, loteamento e localização o Município exigirá o cumprimento da legislação de proteção ambien­tal emanada da União e do Estado.
+**Art. 201.** Nas licenças de parcelamento, loteamento e localização o Município exigirá o cumprimento da legislação de proteção ambiental emanada da União e do Estado.
 
 **Art. 202.** As empresas concessionárias ou permissionárias de serviços públicos deverão atender rigorosamente aos dispositivos de proteção ambiental em vigor, sob pena de não ser renovada a concessão ou permissão pelo Município.
 
-**Art. 203.** O Município assegurará a participação das entidades representativas da comuni­dade no planejamento e na fiscalização de pro­teção ambiental, garantindo o amplo acesso dos interessados às informações sobre as fontes de poluição e degradação ambiental ao seu dispor.
+**Art. 203.** O Município assegurará a participação das entidades representativas da comunidade no planejamento e na fiscalização de proteção ambiental, garantindo o amplo acesso dos interessados às informações sobre as fontes de poluição e degradação ambiental ao seu dispor.
 
-**Art. 204.** O Município adotará como campanha permanente ao combate de insetos, a limpe­za de rios, riachos e nascentes, bem como o repovoamento de peixes e o combate a formiga.
+**Art. 204.** O Município adotará como campanha permanente ao combate de insetos, a limpeza de rios, riachos e nascentes, bem como o repovoamento de peixes e o combate a formiga.
 
 ##### Seção VII Da Política Agrícola e Agrária
 
@@ -2014,27 +2014,27 @@ IV - levar à prática, pelas autoridades competentes, tarifas sociais para os s
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 47/49
 
-efe­tiva do setor de produção e envolvendo os pro­dutores e trabalhadores rurais, bem como os setores de comercialização e armazenamento e transportes.
+efetiva do setor de produção e envolvendo os produtores e trabalhadores rurais, bem como os setores de comercialização e armazenamento e transportes.
 
 I - inclui-se no planejamento agrícola as atividades agroindustriais, agropecuárias, florestais e de psicultura;
 
-II - serão compatibilizados as ações de po­lítica agrícola e de reforma agrária.
+II - serão compatibilizados as ações de política agrícola e de reforma agrária.
 
 **Art. 206.** Fica proibido o abastecimento com água, de qualquer maquina ou equipamento agrícola para aplicação de agrotóxicos, através da captação direta de qualquer fonte de agua de superfície.
 
-**Parágrafo único.** O Município exercerá fis­calização, comunicando aos órgãos estaduais competentes, a violação do disposto neste artigo.
+**Parágrafo único.** O Município exercerá fiscalização, comunicando aos órgãos estaduais competentes, a violação do disposto neste artigo.
 
 **Art. 207.** O Poder Público Municipal dotará as propriedades rurais do Município de açudes e abastecedouros de máquinas agrícolas.
 
 **Art. 208.** O Município apoiará a implantação de hortas comunitárias e escolares.
 
-**Art. 209.** O Poder Público Municipal dará tratamento diferenciado e privilegiado aos pe­quenos produtores.
+**Art. 209.** O Poder Público Municipal dará tratamento diferenciado e privilegiado aos pequenos produtores.
 
-**Art. 210.** O Poder Publico Municipal promo­verá a comercialização direta de produtos horti-frutigranjeiros dos produtores rurais aos consumidores do meio-urbano, através de feiras livres e de mercado municipal, garantindo a infraestrutura necessária.
+**Art. 210.** O Poder Publico Municipal promoverá a comercialização direta de produtos horti-frutigranjeiros dos produtores rurais aos consumidores do meio-urbano, através de feiras livres e de mercado municipal, garantindo a infraestrutura necessária.
 
 **Art. 211.** O Poder Público Municipal dotará todos os rios, riachos e córregos com matas ciliares, na proporção estabelecida pelo Código Florestal, preferencialmente com espécies nativas.
 
-**Art. 212.** O município fornecerá de forma subsidiada mudas de arvores frutíferas e nati­vas para pequenos e miniprodutores.
+**Art. 212.** O município fornecerá de forma subsidiada mudas de arvores frutíferas e nativas para pequenos e miniprodutores.
 
 **Art. 213.** O Município tornará obrigatória a conservação de solos de forma integrada em micro-bacias hidrográficas, com incentivo para conservação e relocação de estradas municipais.
 
@@ -2048,7 +2048,7 @@ II - serão compatibilizados as ações de po­lítica agrícola e de reforma ag
 
 **Art. 217.** Fica proibido o uso de cigarros, cachimbos, charutos e outros derivados do fumo em repartições públicas do Município de Vitorino.
 
-**Art. 218.** O Prefeito Municipal e os Verea­dores, no ato da promulgação, prestarão compromisso de manter, defender e cumprir a
+**Art. 218.** O Prefeito Municipal e os Vereadores, no ato da promulgação, prestarão compromisso de manter, defender e cumprir a
 
 Lei Orgânica do Município.
 
@@ -2056,7 +2056,7 @@ Lei Orgânica do Município.
 
 https://leismunicipais.com.br/a1/lei-organica-vitorino-pr 48/49
 
-**Art. 220.** O Município mandará imprimir es­ta Lei Orgânica para distribuição nas escolas e entidades representativas da comunidade, gratuitamente, de modo que se faça a mais ampla divulgação ao seu conteúdo.
+**Art. 220.** O Município mandará imprimir esta Lei Orgânica para distribuição nas escolas e entidades representativas da comunidade, gratuitamente, de modo que se faça a mais ampla divulgação ao seu conteúdo.
 
 **Art. 221.** Esta Lei Orgânica, aprovada pela Câmara Municipal, será por ela promulgada e entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -17,18 +17,18 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.130, de 14 de Maio de 19 59 Reconhece de utilidade pú- blica e concede auxílio.
+LEI N. 2.130, de 14 de Maio de 19 59 Reconhece de utilidade pública e concede auxílio.
 
-O Governador do Estado da Paraíba: faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica reconhecida de utilidade pública o "A prendizado Operário Beneficente de Cajazeiras".
 
 **Art. 20** - Fica concedido um auxílio de até cinquenta mil cruzeiros (0$ 50.000,00), para ajuda da construção da escola pro fissional e primária daquele Aprendizado.
 
-**Parágrafo único** - Para efeito do pagamento do auxílio referido, esta lei vigorará em dois exercícios, abrindo-se o crédi- to necessário pela Secretaria de Viação e Obras Públicas.
+**Parágrafo único** - Para efeito do pagamento do auxílio referido, esta lei vigorará em dois exercícios, abrindo-se o crédito necessário pela Secretaria de Viação e Obras Públicas.
 
 **Art. 3º** - Revogadas as disposições em contíario esta
 
-lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 14 de Maio de 1959; 71% da Proclamação da Repúbrica fedio
+lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de Maio de 1959; 71% da Proclamação da Repúbrica fedio
 
 PUDIFADO NO LO • 17 5 1959

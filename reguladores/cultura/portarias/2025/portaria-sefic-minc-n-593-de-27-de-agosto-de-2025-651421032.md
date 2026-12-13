@@ -245,7 +245,7 @@ ASSOCIACAO BENEFICENTE CHABAD ITAIM
 
 CNPJ/CPF: 03.997.922/0001-03
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Valor Reduzido: R$ 430.598,92
 
@@ -259,7 +259,7 @@ INBOOK EDITORA LTDA.
 
 CNPJ/CPF: 12.603.450/0001-58
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Valor Reduzido: R$ 29.016,00
 

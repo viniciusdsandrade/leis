@@ -43,7 +43,7 @@ VII – desenvolvimento e adequação de tecnologias de produção que viabilize
 
 VIII – desenvolvimento de sistemas de produção diversificados, com foco no aumento da resiliência e eficiência dos sistemas e na adaptação necessária às mudanças climáticas identificadas nos mapas de vulnerabilidades, buscando sustentabilidade ambiental, geração de renda e melhoria da qualidade de vida;
 
-IX – criação de mosaicos produtivos, baseados na interação de sistemas integrados de lavoura- pecuária-floresta, em áreas produtivas, florestadas, de vegetação nativa e corredores ecológicos, resultando no aumento da resiliência regional e no uso e na conservação de recursos naturais (biodiversidade, água, solos), em conformidade com a legislação vigente;
+IX – criação de mosaicos produtivos, baseados na interação de sistemas integrados de lavoura-pecuária-floresta, em áreas produtivas, florestadas, de vegetação nativa e corredores ecológicos, resultando no aumento da resiliência regional e no uso e na conservação de recursos naturais (biodiversidade, água, solos), em conformidade com a legislação vigente;
 
 X – incentivo ao estabelecimento e adequação dos procedimentos dos agentes financeiros para operação em modalidades que incorporem ações de adaptação/mitigação, incluindo financiamento de sistemas diversificados, do uso sustentável da biodiversidade e dos recursos hídricos, e de geração e uso racional de energia;
 

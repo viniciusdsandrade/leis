@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138851
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138851/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138851"
-sha256_texto: "0a87aa0f17ab473b52687bae170d391c6bac88649206a29ecb5f25abd5bc37da"
+sha256_texto: "8751f6108358c4a16e953408aa16984e037e5a17e85c124740a95b333ec0b771"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 166, de 19 de junho de 2024
@@ -70,7 +70,7 @@ A consulente, devidamente qualificada e representada, declarando-se sujeita à s
 
 § 1º, alínea “b”, item 3. 4. Indica a remissão feita no art. 13, § 2º, inciso III, alínea “c”, da Lei nº 9.249, de 1995, e no art. 377, inciso II, alínea “c”, do Anexo do Decreto nº 9.580, de 2018, ao art. 3º da Lei nº 9.790, de 23 de março de 1999, o que implicaria obrigação de as donatárias, qualificadas como Organizações da Sociedade Civil, terem por finalidade a promoção gratuita da saúde. 5. Desse modo, noticia dúvidas quanto à extensão de tal gratuidade, ou seja, se teria caráter total ou parcial. 6. Após detalhar a fundamentação legal da consulta, enumera os seguintes questionamentos, literalmente transcritos como segue:
 
-“1) Como a Consulente deve interpretar as expressões “serviços gratuitos” e “promoção gratuita da saúde” contidas na legislação de regência (art. 13, § 2º, III, e “c”, da Lei nº 9.249/95; art. 377, II, do Decreto nº 9.580/2018; art. 28, § 1º, “b”, 3, da Instrução Normativa SRF nº 11/96; e, art. 3º, da Lei nº 9.790/99)? 2) Qual deve ser a extensão e amplitude da gratuidade dos serviços prestados pelas entidades/donatárias? Total ou parcial? 3) A gratuidade dos serviços prestados pela entidade/donatária, mencionada na legislação tributária, refere-se apenas quando são estes prestados em benefício dos empregados da pessoa jurídica doadora ou, também, quando realizados em benefício da comunidade onde atua a donatária? 4) O fato de a entidade/donatária ser remunerada em razão da prestação de serviços médico- hospitalares, conforme a Tabela do SUS, impede a dedução das doações que a pessoa jurídica tributada pelo Lucro Real, na apuração do Imposto de Renda, realizar em favor de organizações da sociedade civil? 5) O fato de a entidade/donatária manter contratos e ser remunerada por empresas de planos de saúde para atendimento de pacientes que lhes são cliente, ou até mesmo o
+“1) Como a Consulente deve interpretar as expressões “serviços gratuitos” e “promoção gratuita da saúde” contidas na legislação de regência (art. 13, § 2º, III, e “c”, da Lei nº 9.249/95; art. 377, II, do Decreto nº 9.580/2018; art. 28, § 1º, “b”, 3, da Instrução Normativa SRF nº 11/96; e, art. 3º, da Lei nº 9.790/99)? 2) Qual deve ser a extensão e amplitude da gratuidade dos serviços prestados pelas entidades/donatárias? Total ou parcial? 3) A gratuidade dos serviços prestados pela entidade/donatária, mencionada na legislação tributária, refere-se apenas quando são estes prestados em benefício dos empregados da pessoa jurídica doadora ou, também, quando realizados em benefício da comunidade onde atua a donatária? 4) O fato de a entidade/donatária ser remunerada em razão da prestação de serviços médico-hospitalares, conforme a Tabela do SUS, impede a dedução das doações que a pessoa jurídica tributada pelo Lucro Real, na apuração do Imposto de Renda, realizar em favor de organizações da sociedade civil? 5) O fato de a entidade/donatária manter contratos e ser remunerada por empresas de planos de saúde para atendimento de pacientes que lhes são cliente, ou até mesmo o
 
 atendimento de pequeno percentual de pacientes particulares, impede a dedução das doações que a pessoa jurídica tributada pelo Lucro Real, na apuração do Imposto de Renda, realizar em favor de organizações da sociedade civil? 6) Quais os requisitos e procedimentos contábeis para a operacionalização da doação realizada com fundamento no art. 13, § 2º, III, da Lei nº 9.249/95; art. 377, II, do Decreto nº 9.580/2018; e, art. 28, § 1º, “b”, 3, da Instrução Normativa SRF nº 11/96?”
 
@@ -100,7 +100,7 @@ c) a entidade beneficiária deverá ser organização da sociedade civil, confor
 
 **Art. 59.** Poderão, também, ser beneficiárias de doações, nos termos e condições estabelecidos pelo inciso III do § 2o do art. 13 da Lei no 9.249, de 1995, as Organizações da Sociedade Civil de Interesse Público - OSCIP qualificadas segundo as normas estabelecidas na Lei no 9.790, de 23 de março de 1999.
 
-§ 1o O disposto neste artigo aplica-se em relação às doações efetuadas a partir do ano- calendário de 2001.
+§ 1o O disposto neste artigo aplica-se em relação às doações efetuadas a partir do ano-calendário de 2001.
 
 § 2o Às entidades referidas neste artigo não se aplica a exigência estabelecida na Lei no 9.249, de 1995, art. 13, § 2o, inciso III, alínea "c".
 
@@ -130,7 +130,7 @@ I - promoção da assistência social; (...)
 
 IV - promoção gratuita da saúde, observando-se a forma complementar de participação das organizações de que trata esta Lei; (...)
 
-**Parágrafo único.** Para os fins deste artigo, a dedicação às atividades nele previstas configura- se mediante a execução direta de projetos, programas, planos de ações correlatas, por meio da doação de recursos físicos, humanos e financeiros, ou ainda pela prestação de serviços
+**Parágrafo único.** Para os fins deste artigo, a dedicação às atividades nele previstas configura-se mediante a execução direta de projetos, programas, planos de ações correlatas, por meio da doação de recursos físicos, humanos e financeiros, ou ainda pela prestação de serviços
 
 intermediários de apoio a outras organizações sem fins lucrativos e a órgãos do setor público que atuem em áreas afins. (...)
 

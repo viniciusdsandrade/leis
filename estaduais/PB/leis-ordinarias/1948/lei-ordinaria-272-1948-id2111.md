@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
-LEI N° 272, DE 15 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a construir um Posto de Higiene na ci- dade de Batalhao e da outras provi - dencias.
+LEI N° 272, DE 15 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a construir um Posto de Higiene na cidade de Batalhao e da outras provi - dencias.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a cons truir, na cidade de Batalhão, até o fim do exercício de 1949 , um Posto de Higiene, com uma secção anexa de Puericultura.
 
-**Art. 28** - Para atender à despesa decorrente des- ta Lei, o Poder Executivo abrirá o crédito necessário, no exer cício corrente, con vigência até o de 1949.
+**Art. 28** - Para atender à despesa decorrente desta Lei, o Poder Executivo abrirá o crédito necessário, no exer cício corrente, con vigência até o de 1949.
 
 **Art. 38** - Revogam-se as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraí ba, em 15 de Dezembro de 1948. Claninezuarta YEPM/
 

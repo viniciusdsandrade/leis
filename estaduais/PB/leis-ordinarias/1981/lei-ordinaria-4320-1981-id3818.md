@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 str GOVERNO DA PARAIBA de 191981
 
-LEI N.° 4.320 , de 07 de dezembro Considera de utilidade pú- blica o Instituto São José e dá ou- tras providências.
+LEI N.° 4.320 , de 07 de dezembro Considera de utilidade pública o Instituto São José e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica considerado de utilidade pública o Ins- tituto São José, desta Capital, fundado em 19 de março de 1935, regis trado no C.N.S.S. pelo processo 198/53, de 06 de março de 1953.
+**Art. 1º** - Fica considerado de utilidade pública o Instituto São José, desta Capital, fundado em 19 de março de 1935, regis trado no C.N.S.S. pelo processo 198/53, de 06 de março de 1953.
 
-**Art. 2°** - Esta Lel entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DOGOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de dezembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lel entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DOGOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de dezembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA T/ 8112/ 1981 truedes

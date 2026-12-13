@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7572"
 data: 2013-12-18
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO PAULINA &#8211; IP."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO PAULINA – IP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/649"

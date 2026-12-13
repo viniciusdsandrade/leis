@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.gurupi.to.leg.br/norma/789"
 fonte_texto: "https://sapl.gurupi.to.leg.br/media/sapl/public/normajuridica/2015/789/789_texto_integral.pdf"
 sha256_fonte: "eea084e1aaef4099fb58afbd92e76daccdb226824e49af11cef5d0134797bb4a"
-sha256_texto: "1151f99f78ce28020141b9a32d690793777f2a4f2a23deae02aa418f7c8f72df"
+sha256_texto: "9e48919b314494845ac0e637cbabe9ff17ae550d93772c5950e73fedcd8530a5"
 baixado_em: "2026-10-15"
 ---
 
@@ -29,7 +29,7 @@ A MESA DA CÂMARA MUNICIPAL DE GURUPI, Estado do Tocantins, nos termos do artigo
 
 **§ 2°** da Lei Orgânica do Município de Gurupi, promulga a seguinte Emenda ao seu texto:
 
-Ari. 1.° Os artigos abaixo especificados passam a vigorar com as seguintes alterações: "Art. 1.° O Município de Gurupi, parte integrante do Estado do Tocantins, pessoa jurídica de direito público interno e eníe federativo autónomo, objetiva, na sua área territorial e de competência, promover- lhe o desenvolvimento com a construção de uma comunidade livre, justa e solidária, fundamentada na autonomia, na cidadania, na dignidade da pessoa humana, nos valores sociais do trabalho, na livre iniciativa e no pluralismo político, nos termos desta Lei Orgânica, da Constituição Estadual e da Constituição Federal.
+Ari. 1.° Os artigos abaixo especificados passam a vigorar com as seguintes alterações: "Art. 1.° O Município de Gurupi, parte integrante do Estado do Tocantins, pessoa jurídica de direito público interno e eníe federativo autónomo, objetiva, na sua área territorial e de competência, promover-lhe o desenvolvimento com a construção de uma comunidade livre, justa e solidária, fundamentada na autonomia, na cidadania, na dignidade da pessoa humana, nos valores sociais do trabalho, na livre iniciativa e no pluralismo político, nos termos desta Lei Orgânica, da Constituição Estadual e da Constituição Federal.
 
 "Art 6.° (...)
 
@@ -381,7 +381,7 @@ Ill - lançar impostos sobre o património, a renda ou os serviços da União e 
 
 VI - recusar fé aos documentos púbiicos;
 
-VIII - usar, ou consentir que se use, quaisquer dos bens ou serviços municipais ou pertencentes à administração Indireta ou funcional sob seu controle, para propaganda político- partidária ou para fins estranhos à Administração; O-)"-
+VIII - usar, ou consentir que se use, quaisquer dos bens ou serviços municipais ou pertencentes à administração Indireta ou funcional sob seu controle, para propaganda político-partidária ou para fins estranhos à Administração; O-)"-
 
 "Art. 11. O Município deverá organizar a sua administração e exercer suas atividades dentro de um processo de planejamento permanente, atendendo às peculiaridades locais e aos princípios técnicos convenientes ao desenvolvimento integrado da comunidade.
 
@@ -725,7 +725,7 @@ V - incentivar, mediante benefícios fiscais à iniciativa privada, o investimen
 
 Ari. 132. Fica criado, no âmbito do Município, como órgãos normativos e consultivos, os Conselhos Municipal de Desporto, o Conselho Municipal de Turismo e o Conselho Curador da Fundação UNIRG, cujas atribuições e funcionamento serão definidos por lei complementar.
 
-"Art. 134. A política de desenvolvimento urbano-rural, executada pelo Poder Público Municipal conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade, do meio rural e garantir o bem- estar de seus habitantes".
+"Art. 134. A política de desenvolvimento urbano-rural, executada pelo Poder Público Municipal conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade, do meio rural e garantir o bem-estar de seus habitantes".
 
 **Art. 135.** (...)
 

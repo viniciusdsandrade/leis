@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEIN° 1237 , DE 13 DE OUTUBRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 164.300,00 (cento e sessenta e quatro mil e trezentos reais), no exerci- cio corrente.
+LEIN° 1237 , DE 13 DE OUTUBRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 164.300,00 (cento e sessenta e quatro mil e trezentos reais), no exercicio corrente.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

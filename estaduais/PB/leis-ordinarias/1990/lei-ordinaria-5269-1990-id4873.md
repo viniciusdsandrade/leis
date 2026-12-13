@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública o Centro Paraibano de Ostomizad os - CPO, e adot
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seg1iinte lei:
 
-Art. lo - Fica reconhecid o de Utilidade PÚblica o "Cen- tro Paraibano de Ostomizad os - CPO", e adota outras providênc ias.
+Art. lo - Fica reconhecid o de Utilidade PÚblica o "Centro Paraibano de Ostomizad os - CPO", e adota outras providênc ias.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 3o** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 14 de maio de 1990; 1020 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de maio de 1990; 1020 da Proclamaç ão da República .
 
 \ I ~~rn\_-~'/,,,r TARC!SIO DE MIRANbA""IiURrofY GOVERNADOR
 

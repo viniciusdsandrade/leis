@@ -46,9 +46,3 @@ LADO ESQUERDO: 59,46m com a Rua 01.
 **JORGE VIANA**
 
 **Governador do Estado do Acre**
-
-EMBED Word.Picture.6
-
-***ESTADO DO ACRE***
-
-***ASSEMBLÉIA LEGISLATIVA***

@@ -63,5 +63,3 @@ CR$ 1,00
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.agudo.rs.leg.br/norma/1879"
 fonte_texto: "https://sapl.agudo.rs.leg.br/ta/5380/text"
 sha256_fonte: "fe7a2e287d2eb250b40dde9da43c029cf1cff7df4809677c24a3b34cae5c53c1"
-sha256_texto: "1890b620e47d0e772883fbd7b6a1ed25798f59ef6c0e3d214b44f3b9d6121fca"
+sha256_texto: "a45e3f40e012b8b18234ab52dbb717466caf01c79df9e372dfbca60692d632d8"
 capturado_em_fonte: "2026-10-27T21:35:35.466868-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ RESOLUÇÃO
 
 Art. 1º.
 
-Fica o Vereador ADEMIR KESSELER autorizado a representar a Câmara Municipal de Agudo nos encontros de integração do MERCOSUL a realizarem- se nas cidades de Santo Tome e Apostoles, na Argentina e Encarnacion, Bella Vista, Obligado e Hohenau, no Paraguai, de 23 a 26 de abril de 1992.
+Fica o Vereador ADEMIR KESSELER autorizado a representar a Câmara Municipal de Agudo nos encontros de integração do MERCOSUL a realizarem-se nas cidades de Santo Tome e Apostoles, na Argentina e Encarnacion, Bella Vista, Obligado e Hohenau, no Paraguai, de 23 a 26 de abril de 1992.
 
 
 Art. 2º.

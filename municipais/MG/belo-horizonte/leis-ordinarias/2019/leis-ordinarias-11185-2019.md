@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11185-atual.doc); promu
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11185/2019"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a066b7e601a08b7b3db20059"
 sha256_fonte: "905d53c011b89c7f1b533c5ee541b2f1d17baea5e92c018b4f2fe548b63e9c46"
-sha256_texto: "141a4737dc6c4a3bb956915d10d5bb2c193f043723fd06f6784a1fec0640a24d"
+sha256_texto: "5cc773fe137098190e79a93a9f426d9621c7ebd7a0a1e4ca117f779fe719a3e7"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o desenho da identificação do veículo"
 revogada: null
 ---
 
@@ -321,3 +322,4 @@ Cor: preta.
 
 Exemplo:
 
+[imagem não transcrita]

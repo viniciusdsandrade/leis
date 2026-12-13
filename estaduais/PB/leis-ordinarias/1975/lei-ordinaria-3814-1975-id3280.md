@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA ‚ de 21 de
 
-LEI N.° 3.814 de 1975 novembro Cria o Setor de Teleduca- ção, integrante do Departamento de Ensino Supletivo, na estrutura da SEC, e dã outras providências.
+LEI N.° 3.814 de 1975 novembro Cria o Setor de Teleducação, integrante do Departamento de Ensino Supletivo, na estrutura da SEC, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criado o Setor de Teleducação, órgão integrante do Departamento do Ensino Supletivo, da estrutu- ra da Secretaria da Educação e Cultura.
+**Art. 10** - Fica criado o Setor de Teleducação, órgão integrante do Departamento do Ensino Supletivo, da estrutura da Secretaria da Educação e Cultura.
 
 **Art. 29** - O Setor de Teleducação do Departa - mento do Ensino Supletivo tem por finalidade o ensino, mediante a utilização de rádio, televisão, correspondencia, amplificadores de som e outros meios de comunicação, aos que, na oportunidade, não concluiram a escolarização regular.
 

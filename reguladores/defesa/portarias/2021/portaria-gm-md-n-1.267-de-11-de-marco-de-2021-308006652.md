@@ -49,7 +49,7 @@ a) Curso de Altos Estudos em Defesa (CAED);
 
 b) Curso Superior de Inteligência Estratégica (CSIE);
 
-c) Curso de Direito Internacional dos Conﬂitos Armados (CDICA);
+c) Curso de Direito Internacional dos Conflitos Armados (CDICA);
 
 d) Curso de Diplomacia e Defesa (CDIPLOD);
 

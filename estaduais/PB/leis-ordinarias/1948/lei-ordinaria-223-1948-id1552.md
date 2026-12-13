@@ -19,10 +19,10 @@ GOVERNO DO ESTADO DA PARAIBA
 
 LEI N. 223, de 20 de NOVEMBRO de 194 8 Concede a subvenção anur al de (} 36.000,00 a Cruz Verme lha, Secção da Paraíba.
 
-O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : , Art. 1º - F' concedida à Cruz Vermelha, Sec - ção da Paraíba, a subvenção anual de trinta e seis mil cru- zeiros (: 36.000,00) que será paga em duodécimos.
+O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : , Art. 1º - F' concedida à Cruz Vermelha, Sec - ção da Paraíba, a subvenção anual de trinta e seis mil cruzeiros (: 36.000,00) que será paga em duodécimos.
 
-**Art. 2º** - Fica aberto o crédito especial de vinto e seis mil e quinhentos cruzciros (€) 26.500,00), pela secretaria competente, afim de atender, no corrente exercí- cio, à desposa resultante desta Lei, a qual entra en vigor a partir de 6 de abri] do ano em curso.
+**Art. 2º** - Fica aberto o crédito especial de vinto e seis mil e quinhentos cruzciros (€) 26.500,00), pela secretaria competente, afim de atender, no corrente exercício, à desposa resultante desta Lei, a qual entra en vigor a partir de 6 de abri] do ano em curso.
 
-**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 20 de novembro de 1948; 602 da Proclamação da Repú- blica. pretentes e Belp
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 20 de novembro de 1948; 602 da Proclamação da República. pretentes e Belp
 
 Publicado no dia 2l do corrente no DIÁRIO OFICIAL DO ESTADO. Secretaria do Govêrno, 24 de novembro. de 1948.

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 1.653, DE 9 DE AGOSTO DE 2005**
 
-**"Institui a distribuição gratuita de medica-mentos de controle a pacientes com problemas renais que necessitam ser submetidos a hemodiálise, no âmbito da Secretaria de Estado de Saúde do Acre."**
+**"Institui a distribuição gratuita de medicamentos de controle a pacientes com problemas renais que necessitam ser submetidos a hemodiálise, no âmbito da Secretaria de Estado de Saúde do Acre."**
 
 **O PRESIDENTE DO PODER LEGISLATIVO DO ESTADO DO ACRE,** com fulcro no art. 58, §§ 3º e 8º da Constituição Estadual c/c o art. 15, § 1º, X do Regimento Interno da Assembléia Legislativa do Estado do Acre, promulga o seguinte:
 

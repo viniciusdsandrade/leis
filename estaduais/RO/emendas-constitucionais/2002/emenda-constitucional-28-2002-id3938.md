@@ -19,9 +19,9 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 028/2002
 
-Acrescenta o inciso XXXVII ao artigo 29 da Cons- tituição Estadual.
+Acrescenta o inciso XXXVII ao artigo 29 da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔ- NIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
 
 **Art. 1°** O artigo 29 da Constituição Estadual, fica acrescido do seguinte inciso:
 

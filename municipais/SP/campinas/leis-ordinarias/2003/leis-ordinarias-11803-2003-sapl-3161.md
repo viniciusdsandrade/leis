@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3161"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3161/3161_texto_integral.pdf"
 sha256_fonte: "796bc78b0185919df9a4e06eda82ae097aae1616d38a65ef6d03b9997c94ad8c"
-sha256_texto: "a46058dfb008dff77fa4495b5f1146ea3c989d9165b8efd356b2f60e3875cd50"
+sha256_texto: "c6096811ae6118d950c089af756c8f7e6763ee99089e46323a8c5c7c10442ec1"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.803 DE 03 DE DEZEMBRO DE 2003 DENOMINA RUA ALBERTINA DIAS ROSA UMA V
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Albertina Dias Rosa, a Rua 06 do lot. e arr. Terras do Barão no Distrito de Barão Geraldo, com início na Rua 02 e término na Rua 03 do mesmo loteamento.
+**Art. 1º** - Fica denominada Rua Albertina Dias Rosa, a Rua 06 do lot. e arr. Terras do Barão no Distrito de Barão Geraldo, com início na Rua 02 e término na Rua 03 do mesmo loteamento.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 34327/02 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 34327/02 Autoria: Vereador Romeu Santini

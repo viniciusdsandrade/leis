@@ -37,7 +37,7 @@ b) 17% (dezessete por cento) no exercício de 2021; e
 
 c) 18% (dezoito por cento) no exercício de 2022;
 
-**§ 6°.** A contribuição previdenciária incidirá sobre salário-maternidade, auxílio-doença e auxílio- reclusão.
+**§ 6°.** A contribuição previdenciária incidirá sobre salário-maternidade, auxílio-doença e auxílio-reclusão.
 
 **Art. 4°.** Entende-se como base de cálculo para a incidência de contribuição previdenciária o subsídio ou vencimento do cargo efetivo, acrescido das vantagens pecuniárias permanentes estabelecidas em Lei, as gratificações incorporadas, as demais vantagens de caráter pessoal ou quaisquer outras vantagens recebidas por servidores públicos estaduais ativos ocupantes de cargo efetivo, dos Poderes Executivo, Legislativo e Judiciário, Ministério Público, Tribunal de Contas, Defensoria Pública, Autarquias, Fundações, Universidades, bem como os membros do Tribunal de Justiça, Ministério Público, Tribunal de Contas e Defensoria Pública, analisados os critérios estabelecidos nos §§1º ao 7º do artigo 3º desta Lei Complementar.
 
@@ -83,9 +83,9 @@ Palácio do Governo do Estado de Rondônia, em 8 de outubro de 2020, 132° da Re
 
 MARCOS JOSÉ ROCHA DOS SANTOS Governador
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 09/10/2020, às 09:22, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0013976547 e o código CRC 2800CFD9.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0013976547 e o código CRC 2800CFD9.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0016.555016/2019-02 SEI nº 0013976547
 

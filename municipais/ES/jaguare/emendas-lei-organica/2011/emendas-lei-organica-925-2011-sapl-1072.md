@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaguare.es.leg.br/norma/1072"
 fonte_texto: "https://sapl.jaguare.es.leg.br/media/sapl/public/normajuridica/2011/1072/lei_no_925.2011.pdf"
 sha256_fonte: "755daaa288d066bca863f2e6dea872bdb87d58bed8d33d494da482e0e4065cfc"
-sha256_texto: "2a87e4db1b1606eb21e30211213b47e5b71b626f30c8f35fb3b47d49695c9954"
+sha256_texto: "d2d1d0898a897b44b40e440b09227f1d7c290d4972eb7ff34cd282d9600d92c5"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO MUNICIPAL DE JAGUARÉ, Estado do Espírito Santo. Faço saber que a C
 
 **Art. 1º.** Fica o Poder Executivo autorizado a realizar despesa, na modalidade de transferência de recursos financeiros de até R$ 25.000,00 (vinte e cinco mil Reais), Art’Cultura Renascer, pessoa jurídica de direito privado, sem fins lucrativos, inscrita no CNPJ sob o nº 02.116.120/0001-84, sediada à Avenida 09 de Agosto s/nº - Centro – Jaguaré-ES; com a finalidade de apresentação de peça teatral .
 
-**Parágrafo único.** É vedado o emprego do recurso de que trata o caput em pagamentos de pessoal, encargos sociais ou trabalhistas ou de dívidas pré- existentes à assinatura do termo de avenças.
+**Parágrafo único.** É vedado o emprego do recurso de que trata o caput em pagamentos de pessoal, encargos sociais ou trabalhistas ou de dívidas pré-existentes à assinatura do termo de avenças.
 
 **Art. 2º.** Para execução da presente lei, fica autorizada a abertura de crédito adicional especial, no valor de até R$ 25.000,00 (vinte e cinco mil Reais), que para efeito da Lei 4.320, de 17 de março de 1964, receberá a seguinte classificação:
 

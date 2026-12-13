@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.piresdorio.go.leg.br/norma/611"
 fonte_texto: "https://sapl.piresdorio.go.leg.br/media/sapl/public/normajuridica/1993/611/emenda_n_003.pdf"
 sha256_fonte: "74848c628fe5e7998ca1c4c9a44ce84f5c56420548497ea6f7cb4fbb37b0c453"
-sha256_texto: "662223e4fd46cc48ad54926e6c3be291b1ab292ceeb1b9f14088030c17c1f10c"
+sha256_texto: "98f756783020b462b434627ccaadec40fe010559a871b44321e382b58c1c9069"
 baixado_em: "2026-10-15"
 ---
 
@@ -27,7 +27,7 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE PIRES DO RIO, ESTADO DE GOIÁS, NOS TERM
 
 **Art. 1º** - O Art. 29, inciso XI, da Lei Orgânica do Município de Pi res do Rio, passa a vigorar com a seguinte redação: "Art. 29 - Compete ao Município:
 
-XI - fixar condições e horário, conceder licença para a abertura e funcionamento de estabelecimen tos comerciais, industriais, prestadores de ser- viços e similares, respeitada a legislação traba lhista, e sobre eles exercer inspeção, cassando a licença quando do descumprimento de normas le- gais e regulamentares;
+XI - fixar condições e horário, conceder licença para a abertura e funcionamento de estabelecimen tos comerciais, industriais, prestadores de serviços e similares, respeitada a legislação traba lhista, e sobre eles exercer inspeção, cassando a licença quando do descumprimento de normas legais e regulamentares;
 
 **Art. 2º** - Esta Emenda à Lei Orgânica do Município entra em vigor na data de sua promulgação pela Mesa Diretora da Câmara Municipal, revogadas as disposições em contrário. SALA DAS SESSÕES DA CAMARA MUNICIPAL DE PIRES DO RIO, "PLENÁRIO LIBÓRIO SIL VA NETO", EM 10 DE NOVEMBRO DE 1993• VEREADOR COTRIM Vereador Epitácio Vitotino Hossui Uni Presidente Vice - Presidente
 

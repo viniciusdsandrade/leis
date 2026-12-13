@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI Nº2.525, de 25 de Outubro de 19 61. Autoriza a construção de edifício público e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a cons - truir, na cidade de Gurinhem, um edifício destinado a instalação do Pôsto de Higiêne local.
 
@@ -27,4 +27,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 PUBL or
 
-VEIO PARCIAL São vetadas, no artigo 2º, as expressões "no exercí cio de 1960" e "que entrará em vigor a partir de lº de janei- ro de 1960". Assim, eliminados por prejudiciais ao texto a - quêles têrmos que escaparam ao redator legislativo, poderá • projeto ser convertido em norma eficaz para execução quando » tornar possível ao Govêrno. Daí, usando da atribuiçao que me confere o artigo 33, § 18, da Constituição do Estado, VETO PARCIALMENTE, • Do- creto Legislativo, originário do Projeto de Lei nº 521/59 que autoriza a construção de edifício público e dá outras pro vidências. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 25 de outubro de 1961. Pedro moreno GOVERNADOR
+VEIO PARCIAL São vetadas, no artigo 2º, as expressões "no exercí cio de 1960" e "que entrará em vigor a partir de lº de janeiro de 1960". Assim, eliminados por prejudiciais ao texto a - quêles têrmos que escaparam ao redator legislativo, poderá • projeto ser convertido em norma eficaz para execução quando » tornar possível ao Govêrno. Daí, usando da atribuiçao que me confere o artigo 33, § 18, da Constituição do Estado, VETO PARCIALMENTE, • Do- creto Legislativo, originário do Projeto de Lei nº 521/59 que autoriza a construção de edifício público e dá outras pro vidências. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 25 de outubro de 1961. Pedro moreno GOVERNADOR

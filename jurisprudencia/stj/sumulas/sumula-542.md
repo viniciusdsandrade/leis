@@ -70,7 +70,7 @@ Lei 11.340/06, para assentar a natureza incondicionada da ação penal em
 caso de crime de lesão corporal praticado mediante violência doméstica e
 familiar contra a mulher. [...] aplica-se ao caso a regra segundo a qual
 a decisão, além de ter eficácia erga omnes, tem efeitos retroativos (ex
-tunc), aplicando- se aos casos ocorridos anteriormente ao à prolação do
+tunc), aplicando-se aos casos ocorridos anteriormente ao à prolação do
 referido aresto. [...]" (AgRg no REsp 1406625 RJ, Rel. Ministra
 MARIA THEREZA DE ASSIS MOURA, SEXTA TURMA, julgado em 10/12/2013, DJe
 17/12/2013)

@@ -23,4 +23,4 @@ O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta
 
 **Art. 18** - Fica o Governo do Estado autorizado a conceiạị der a pensão de l; 600,00 (seiscentos cruzeiros), a d. Laura Bulalia Corrêa, viúva do ex-servidor público, Jcão Alves Corrêa,
 
-**Art. 20** - O Executivo Estadual abrira o crédito neces- sário para ocorrer às despesas da presente le1, a qual entrará em vi sor na data de sua publicaçãc, revogadas as diaposições em contrário, Paço da Assembléia Legislativa do Estado da Paraiba f 26 de Setembro de 1955. Remin tra PRESIDENTE 1$ SECRETÁRIO Intonio Americo de Apucita 20 SECRETÁRIO (Publicada no DIÁRIO DA ASSEMBLÉIA de 29-Setembro-1955)
+**Art. 20** - O Executivo Estadual abrira o crédito necessário para ocorrer às despesas da presente le1, a qual entrará em vi sor na data de sua publicaçãc, revogadas as diaposições em contrário, Paço da Assembléia Legislativa do Estado da Paraiba f 26 de Setembro de 1955. Remin tra PRESIDENTE 1$ SECRETÁRIO Intonio Americo de Apucita 20 SECRETÁRIO (Publicada no DIÁRIO DA ASSEMBLÉIA de 29-Setembro-1955)

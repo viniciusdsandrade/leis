@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.567, , de 03 de fevereiro de 19 59 Reconhece de utilidade pública a So- ciedade de ¡migos do Bairro de Jeremias.
+LEI N.° 3.567, , de 03 de fevereiro de 19 59 Reconhece de utilidade pública a Sociedade de ¡migos do Bairro de Jeremias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

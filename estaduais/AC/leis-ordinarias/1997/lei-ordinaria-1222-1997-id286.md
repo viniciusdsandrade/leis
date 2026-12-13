@@ -6,6 +6,7 @@ numero: "1222"
 data: 1997-04-03
 ementa: "“CRIA O DEPARTAMENTO DE SAÚDE ESCOLAR NA ESTRUTURA ORGANIZACIONAL BÁSICA DA SECRETARIA DE ESTADO DE EDUCAÇÃO E CULTURA E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/286"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1997/286/286_texto_integral.doc"
@@ -83,8 +84,6 @@ baixado_em: 2026-10-13
 | Assistênte Social | 5 | V |
 | Técnico em Higiene Dental (THD) | 12 | III |
 | Auxiliar de Enfermagem | 6 | II |
-
-SEITE \\\*Arabisch 3
 
 SEÇÕES DE AUXÍLIO À SAÚDE DO EDUCANDO
 

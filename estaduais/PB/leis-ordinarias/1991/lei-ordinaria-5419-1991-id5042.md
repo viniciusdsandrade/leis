@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte L~i;
 
-Art. lo - Fica reconhecida de Utilidade Pública a Associação Comunitária Beneficente de Moradores e Amigos do Fun- cionário III, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
+Art. lo - Fica reconhecida de Utilidade Pública a Associação Comunitária Beneficente de Moradores e Amigos do Funcionário III, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

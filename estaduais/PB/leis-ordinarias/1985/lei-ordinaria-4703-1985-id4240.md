@@ -21,8 +21,8 @@ LEI N.° 4.703 de 1985 maio Reconhece de Utilidade Pública a Associação PAN R
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a AS- SOCIAÇÃO PAN RECREATIVA DE MANDACARO, com sede nesta Capital, e da outras providências.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO PAN RECREATIVA DE MANDACARO, com sede nesta Capital, e da outras providências.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 29 de maio de 1985; 979 da Proclamação da República. Савино JOSE CARLOS DA SILVA JUNIOR GOYERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de maio de 1985; 979 da Proclamação da República. Савино JOSE CARLOS DA SILVA JUNIOR GOYERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 PURLICADO NO D. OFICIAL DESTA DATA Em 31 / mais / 1985 - Luleide

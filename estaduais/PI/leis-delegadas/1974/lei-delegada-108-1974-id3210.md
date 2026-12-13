@@ -61,7 +61,7 @@ j) Serviço de Administração Geral - SAG; 1) Assessoria de Comunicação e Inf
 
 **§ 19** - A organização, a competência as atribuições do Pessoal e o funcionamento dos órgãos mencionados no art. 49 serã- fixados em regulamen tos próprios, nos termos da legislação em vigor.
 
-**§ 29** - Fica o Secretário da Industria e Comércio autorizado constituir, em sua Secretaria e sem que estes determinem vínculos emprega- tícios para com o Estado, Grupos-Tarefa, para a execução de encargos espe- ciais e de projetos prioritários, fixando a sua competência, organização e prazos de duração tão logo concluam as tarefas que lhes foram atribuídas.
+**§ 29** - Fica o Secretário da Industria e Comércio autorizado constituir, em sua Secretaria e sem que estes determinem vínculos empregatícios para com o Estado, Grupos-Tarefa, para a execução de encargos especiais e de projetos prioritários, fixando a sua competência, organização e prazos de duração tão logo concluam as tarefas que lhes foram atribuídas.
 
 **Art. 79** - Ficam vinculados à Secretaria da Industria e Comércio:
 
@@ -107,7 +107,7 @@ g) Coordenador Estadual da Fundação Projeto Piauí.
 
 a) indicação pelo Secretário dos dirigentes da entidade e dos mem bros dos seus : colegiados conforme sua natureza jurídica;
 
-b) proposição pelo Secretário dos representantes do Governo Estadual nas Assembléias Gerais e órgãos de administração ou de controle da entida- de situada na área de competência da Secretaria;
+b) proposição pelo Secretário dos representantes do Governo Estadual nas Assembléias Gerais e órgãos de administração ou de controle da entidade situada na área de competência da Secretaria;
 
 c) apreciação de orçamento, contas e relatórios;
 

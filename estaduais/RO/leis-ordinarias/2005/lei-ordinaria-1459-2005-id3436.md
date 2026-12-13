@@ -83,7 +83,7 @@ Tribunal de Contas, e do Ministério Público do Estado, os quais serão repassa
 
 **Art. 10.** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração, no prazo de vinte dias da publicação da Lei Orçamentária, divulgará os quadros de detalhamento da despesa, especificando para cada categoria de programação, no seu menor nível, os elementos de despesa e respectivos desdobramentos com os valores fixados na forma do disposto no artigo 5° desta Lei, respeitadas as especificações constantes nos anexos e no quadro de detalhamento de despesa do Poder Executivo citados no artigo 4°.
 
-**Art. 11.** Fica assegurada a realização de obras de ampliação e reforma no exercício financeiro de 2005 do Aeroporto de Ji-Paraná, com os recursos previstos no projeto "Infra- estrutura dos aeroportos e aeródromos", do Departamento de Viação e Obras Públicas do Estado.
+**Art. 11.** Fica assegurada a realização de obras de ampliação e reforma no exercício financeiro de 2005 do Aeroporto de Ji-Paraná, com os recursos previstos no projeto "Infra-estrutura dos aeroportos e aeródromos", do Departamento de Viação e Obras Públicas do Estado.
 
 **Art. 12.** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros a contar de 1° de janeiro de 2005. ASSEMBLÉIA LEGISLATIVA, 9 de março de 2po5. cartão Deputado e Presidente
 

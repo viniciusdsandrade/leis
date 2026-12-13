@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.codajas.am.leg.br/norma/1"
 fonte_texto: "https://sapl.codajas.am.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_codajas.pdf"
 sha256_fonte: "6acca1871e07980cbee1d34ad0beadd68887513056f975ff7dabc2fc1386ab4c"
-sha256_texto: "bf6b44652d5c1df1e34976f94228f794064d77f2d20bb1275e3cc8257ae19d28"
+sha256_texto: "b637b0cc0005c18db28db921ac09bec714e2e5be66fdb18900f63fc77d9f517d"
 baixado_em: "2026-10-15"
 ---
 
@@ -419,7 +419,7 @@ X - fiscalizar e controlar, diretamente os atos do Poder Executivo, incluídos o
 
 XI - proceder a tomada de contas do Prefeito Municipal, quando não apresentada a Câmara dentro do prazo de sessenta dias após a abertura da sessão legislativa;
 
-XII - processar e julgar o Prefeito, o Vice-Prefeito e os Vereadores, nas infrações político- administrativas, na forma desta Lei Orgânica;
+XII - processar e julgar o Prefeito, o Vice-Prefeito e os Vereadores, nas infrações político-administrativas, na forma desta Lei Orgânica;
 
 XIII - dar posse ao Prefeito e Vice-Prefeito, conhecer a sua renúncia e afastá-los definitivamente do cargo, nos termos previsto em Lei;
 
@@ -1181,7 +1181,7 @@ V - décimo terceiro salário com base na remuneração integral ou no valor da 
 
 VI - remuneração do trabalho noturno superior á do diurno;
 
-VII - proteção do salário- família para os seus dependentes; (Revogado pela Emenda à Lei Orgânica nº 010/2003)
+VII - proteção do salário-família para os seus dependentes; (Revogado pela Emenda à Lei Orgânica nº 010/2003)
 
 VIII - repouso semanal remunerado, preferencialmente aos domingos;
 
@@ -1189,13 +1189,13 @@ IX - remuneração dos trabalhos extraordinário, superior no mínimo, em cinque
 
 X - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que o salário normal;
 
-XI - licença- paternidade, nos termos fixados em lei federal;
+XI - licença-paternidade, nos termos fixados em lei federal;
 
 XII - redução dos riscos inerentes ao trabalho, por meio de normas de saúde, higiene e segurança; (Revogado pela Emenda à Lei Orgânica nº 010/2003)
 
 XIII - adicional de remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei;
 
-XIV - assistência gratuita aos filhos e dependentes desde o nascimento até seis anos de idade em creches e pré- escolas; (Redação alterada pela Emenda à Lei Orgânica nº 010/2003)
+XIV - assistência gratuita aos filhos e dependentes desde o nascimento até seis anos de idade em creches e pré-escolas; (Redação alterada pela Emenda à Lei Orgânica nº 010/2003)
 
 XIV – assistência gratuita aos filhos e dependentes desde o nascimento até seis anos de idade em creches e pré-escolas, na medida de suas disponibilidades financeira;
 
@@ -1755,7 +1755,7 @@ I – população, eleitorado e arrecadação não inferiores à quinta parte ex
 
 II – existência, na povoação – sede, de pelo menos, cinqüenta moradias, escolas públicas, posto de saúde e posto policial.
 
-**Parágrafo único.** A comprovação do atendimento as exigências enumeradas neste artigo far- se-á: mediante:
+**Parágrafo único.** A comprovação do atendimento as exigências enumeradas neste artigo far-se-á: mediante:
 
 a) certidão, emitida pelo agente municipal de estatística ou pela repartição fiscal do município, certificando o número de moradias;
 
@@ -2059,7 +2059,7 @@ V – liberdade de organização sindical para docentes e servidores técnicos-a
 
 **Art. 204.** O Município incentivará a prática desportiva em todas as suas modalidades.
 
-**Art. 205.** O Executivo Municipal se obrigará a manter a Biblioteca Pública Municipal, dotando-a inclusive de acervo atualizado especialmente em pedagogia e sessão infanto- juvenil.
+**Art. 205.** O Executivo Municipal se obrigará a manter a Biblioteca Pública Municipal, dotando-a inclusive de acervo atualizado especialmente em pedagogia e sessão infanto-juvenil.
 
 **Art. 206.** Considerar-se-á como método complementar da Educação, inclusive com apoio dos Órgãos Municipais, a prática do escotismo.
 

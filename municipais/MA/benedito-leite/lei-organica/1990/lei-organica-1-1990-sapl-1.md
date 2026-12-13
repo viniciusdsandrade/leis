@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.beneditoleite.ma.leg.br/norma/1"
 fonte_texto: "https://sapl.beneditoleite.ma.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_benedito_leite.pdf"
 sha256_fonte: "7d5715d1a2b306d4759a3ea2cc7ee121162f5d9c91e1ad8df982b752ef40fc7f"
-sha256_texto: "b633985dc4aab015235048f4214f7f132b71c502cd67f4d879792f93218de808"
+sha256_texto: "26025f9450dba7a54041d587d243ee3c99613c7ff48537846ababccd1d401265"
 baixado_em: "2026-10-15"
 ---
 
@@ -727,7 +727,7 @@ Parágrafo Único – Nos projetos de competência exclusiva da Mesa da Câmara 
 
 **§ 1º** - Solicitada a urgência, a Câmara deverá se manifestar em ate 90 (noventa) dias sobre a proposição, contados da data em que for feita a solicitação.
 
-**§ 2º** - Esgotado o prazo previsto no parágrafo anterior sem deliberação pela Câmara, será a proposição incluída na Ordem do Dia, sobrestando- se as demais proposições, para que se ultime a votação.
+**§ 2º** - Esgotado o prazo previsto no parágrafo anterior sem deliberação pela Câmara, será a proposição incluída na Ordem do Dia, sobrestando-se as demais proposições, para que se ultime a votação.
 
 **§ 3º** - O prazo do § 1º não corre no período de recesso da Câmara nem se aplica nos projetos de lei complementar.
 
@@ -913,7 +913,7 @@ XXXI – estabelecer a divisão administrativa do Município, de acordo coma lei
 
 XXXII – solicitar, o auxilio das autoridades policiais do Estado para garantia do cumprimento de seus atos;
 
-XXXIII – solicitar, obrigatoriamente, autorização à Câmara para ausentar- se do Município por tempo superior a 20 (vinte) dias;
+XXXIII – solicitar, obrigatoriamente, autorização à Câmara para ausentar-se do Município por tempo superior a 20 (vinte) dias;
 
 XXIV – adotar providencias para a conservação e salvaguarda do patrimônio municipal;
 
@@ -1469,7 +1469,7 @@ Parágrafo Único – A concessão de qualquer vantagem ou de renumeração, a c
 
 **Art. 139** – O município considerará o capital não apenas como instrumento produtor de lucro, mas também como meio de expansão econômica e bem-estar coletivo.
 
-**Art. 140** – O município assistir a os trabalhadores rurais e suas organizações legais, procurando proporcionales, entre outros benefícios, meio de produção e de trabalho, crédito fácil e preço justo, saúde e bem- estar social.
+**Art. 140** – O município assistir a os trabalhadores rurais e suas organizações legais, procurando proporcionales, entre outros benefícios, meio de produção e de trabalho, crédito fácil e preço justo, saúde e bem-estar social.
 
 Parágrafo Único – São isentas de impostos as respectivas cooperativas.
 
@@ -1503,7 +1503,7 @@ Parágrafo Único – Compete ao Município suplementar, se necessário, a Legis
 
 **Art. 146** – A inspeção medida nos estabelecimentos de ensino municipal terá caráter obrigatório.
 
-Parágrafo Único – Constituir a exigência indispensável a apresentação, no ato da matrícula, de atestado de vacina contra moléstia infecto- contagiosa.
+Parágrafo Único – Constituir a exigência indispensável a apresentação, no ato da matrícula, de atestado de vacina contra moléstia infecto-contagiosa.
 
 **Art. 147** – o município cuidará do desenvolvimento das obras e serviços relativos ao saneamento e urbanismo, com a assistência da união e do estado, sob condições estabelecidas na lei complementar Federal. CAPITULO IV Da Família, Da Educação, da Cultura e do Desporto
 

@@ -617,7 +617,7 @@ Ellipse DR
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0202645231
 
-Quadra Assura MP MRI
+Quadra Assura MP™ MRI
 
 25351.151634/2016-40 / 10332340393
 

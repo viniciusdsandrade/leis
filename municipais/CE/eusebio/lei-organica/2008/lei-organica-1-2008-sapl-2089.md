@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.eusebio.ce.leg.br/norma/2089"
 fonte_texto: "https://sapl.eusebio.ce.leg.br/media/sapl/public/normajuridica/2008/2089/lorg.pdf"
 sha256_fonte: "b87a019ccbd179db2796723c1944fead97c986a11f1f9afd8f02ae5aac5a19aa"
-sha256_texto: "7aea7366795a088b09175dd1cad5a29bbceb7e5b43014d47c838e3f0266b95da"
+sha256_texto: "20356383646ecabd07b4ab975ecd712fb8db8b2a6de093d28017a7546569834a"
 baixado_em: "2026-10-16"
 ---
 
@@ -441,7 +441,7 @@ I – determinar as diligências que reputarem necessárias;
 
 II – proceder à convocação de Secretário Municipal ou de qualquer auxiliar direto do Prefeito;
 
-III – tomar o depoimento de qualquer autoridade, intimar testemunhas e inquiri- las sob compromisso;
+III – tomar o depoimento de qualquer autoridade, intimar testemunhas e inquiri-las sob compromisso;
 
 IV – proceder às verificações contábeis em livros, papéis e documentos dos órgãos da administração direta e indireta.
 
@@ -1479,7 +1479,7 @@ XX – redução em cinquenta por cento de carga horária de trabalho de servido
 
 **Art. 112-F.** Ao servidor é assegurado o direito de petição para reclamar, representar, pedir reconsideração e recorrer, desde que o faça dentro das normas de urbanidade em termos, vedado à autoridade negar conhecimento à petição devidamente assinada, devendo decidi-lo no prazo hábil para obtenção dos efeitos desejados, não podendo, em qualquer caso, ser superior a 30 (trinta) dias.
 
-**Art. 112-G.** Os servidores somente serão indicados a participar de cursos de pós- graduação ou de capacitação técnica e profissional custeados pelo Município quando houver correlação entre o conteúdo programático e as atribuições do cargo exercido ou outro da mesma carreira e em instituições devidamente reconhecidas pelo Poder Público, além de conveniência para o serviço, observando-se da impessoalidade e critérios objetivos definidos através de lei.
+**Art. 112-G.** Os servidores somente serão indicados a participar de cursos de pós-graduação ou de capacitação técnica e profissional custeados pelo Município quando houver correlação entre o conteúdo programático e as atribuições do cargo exercido ou outro da mesma carreira e em instituições devidamente reconhecidas pelo Poder Público, além de conveniência para o serviço, observando-se da impessoalidade e critérios objetivos definidos através de lei.
 
 **Parágrafo único.** Quando sem ônus para o Município, o servidor interessado requererá liberação.
 
@@ -1665,7 +1665,7 @@ Disposições Gerais
 
 **§ 6º** Verificada a violação ao disposto neste artigo, caberá à Câmara Municipal, por maioria absoluta, determinar a suspensão imediata da propaganda e publicidade.
 
-**§ 7º** O não cumprimento do disposto neste artigo implicará infração político- administrativa, sem prejuízo da suspensão da publicidade e da instauração imediata de procedimento administrativo para sua apuração.
+**§ 7º** O não cumprimento do disposto neste artigo implicará infração político-administrativa, sem prejuízo da suspensão da publicidade e da instauração imediata de procedimento administrativo para sua apuração.
 
 ###### Subseção II
 
@@ -1807,7 +1807,7 @@ III - cooperação entre os diferentes níveis de governos, a iniciativa privada
 
 IV - planejamento do desenvolvimento das cidades, da distribuição espacial da população e das atividades econômicas do Município de modo a evitar e corrigir as distorções do crescimento urbano e seus efeitos sobre o meio ambiente;
 
-V - ordenação e controle do uso do solo de forma a evitar a utilização inadequada dos imóveis urbanos, parcelamento do solo, edificação ou uso inadequado em relação à infra- estrutura, à retenção especulativa do imóvel urbano que resulte em sua subutilização ou não utilização e à poluição e/ou degradação ambiental;
+V - ordenação e controle do uso do solo de forma a evitar a utilização inadequada dos imóveis urbanos, parcelamento do solo, edificação ou uso inadequado em relação à infra-estrutura, à retenção especulativa do imóvel urbano que resulte em sua subutilização ou não utilização e à poluição e/ou degradação ambiental;
 
 VI - oferta de equipamentos urbanos e comunitários, transportes e serviços públicos adequados aos interesses e necessidades da população;
 
@@ -2271,7 +2271,7 @@ I – atendimento à educação infantil em creches, pré-escolas ou Centros de 
 
 II – atendimento à educação fundamental obrigatória, inclusive àqueles que não tiveram acesso na idade própria;
 
-III – atendimento às pessoas com deficiência pelo Sistema Municipal de Educação, na rede regular de ensino da 1ª e 2ª etapas da Educação Básica, sempre que demandado por suas famílias ou responsáveis, respeitadas as suas peculiaridades, adaptada a proposta didático- pedagógica da instituição e observadas as condições apropriadas determinadas pela legislação em vigor;
+III – atendimento às pessoas com deficiência pelo Sistema Municipal de Educação, na rede regular de ensino da 1ª e 2ª etapas da Educação Básica, sempre que demandado por suas famílias ou responsáveis, respeitadas as suas peculiaridades, adaptada a proposta didático-pedagógica da instituição e observadas as condições apropriadas determinadas pela legislação em vigor;
 
 IV – atendimento especializado aos alunos com deficiência, matriculados na rede pública de ensino, sempre que demandado por profissional legalmente habilitado, através da rede social de apoio;
 

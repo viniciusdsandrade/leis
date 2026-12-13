@@ -371,7 +371,7 @@ ambientação, equipamentos e materiais, conforme itens 5 e 6;
 
 transporte dos animais;
 
-equipe de trabalho, contendo o nome completo e número do CRMV-SP dos médicos- veterinários;
+equipe de trabalho, contendo o nome completo e número do CRMV-SP dos médicos-veterinários;
 
 procedimentos pré, trans e pós-operatórios, quando houver;
 

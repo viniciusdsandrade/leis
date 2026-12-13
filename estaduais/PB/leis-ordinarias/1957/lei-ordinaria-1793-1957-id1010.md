@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Ph IEI N$ 1.793, DE 23 DE DEZEMBRO DE 1957. Eleva padrão de vencimentos
 
-O Presidente da Assembléia faz saber que o Poder Legislati- vo do Estado decreta e promulga a seguinte Leis
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
 **Art. 18** - Fica elevado para o Padrão nO o cargo 1solado • de provimento efetivo, de Diretor da Divisão do Ensiro Rural, Profie- sional e Supletivo, e enquadrados no simbolo FG-10 as funções de Che- le de Serviço do Ensino Rural, Chefe do Serviço do Ensino Profiasio - nal e Chefe do Serviço Social Escolar.
 

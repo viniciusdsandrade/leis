@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/430"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/404/text"
 sha256_fonte: "08e4ec798d351ec35b275ee2cd8ccb380c9e37a75bb3f02084ca21b8897aa8c2"
-sha256_texto: "465528f59183e7773da593249c9e782861fddbc4eead2ab565a005843ee2df28"
+sha256_texto: "4fddcde47e72c55cf9d79d491df57bb81610b3464e72eb219fb37862dc9e13bb"
 capturado_em_fonte: "2026-10-27T19:49:43.531287-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -260,7 +260,7 @@ Ficam reduzidos a 0 (zero) os valores referentes a taxas, emolumentos e demais c
 
 Art. 14.
 
-O registro dos atos constitutivos, de suas alterações e extinções (baixas) referentes a empresários e pessoas jurídicas em qualquer órgão municipal envolvido no registro empresarial e na abertura da empresa ocorrerão independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos sócios ou dos ad- ministradores por tais obrigações, apuradas antes ou após o ato de extinção.
+O registro dos atos constitutivos, de suas alterações e extinções (baixas) referentes a empresários e pessoas jurídicas em qualquer órgão municipal envolvido no registro empresarial e na abertura da empresa ocorrerão independentemente da regularidade de obrigações tributárias, previdenciárias ou trabalhistas, principais ou acessórias do empresário, da sociedade, dos sócios, dos administradores ou de empresas de que participem, sem prejuízo das responsabilidades do empresário, dos sócios ou dos administradores por tais obrigações, apuradas antes ou após o ato de extinção.
 
 
 § 1º
@@ -278,7 +278,7 @@ A solicitação de baixa na hipótese prevista no apat deste artigo importa resp
 
 Art. 15.
 
-O recolhimento do Imposto sobre Serviços de Qualquer Natureza (ISSQN) das empresas optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Na- cional) passa a ser feito como dispõe a Lei Complementar nº 123, de 14 de dezembro de 2006, no seu capítulo IV.
+O recolhimento do Imposto sobre Serviços de Qualquer Natureza (ISSQN) das empresas optantes pelo Regime Especial Unificado de Arrecadação de Tributos e Contribuições devidos pelas Microempresas e Empresas de Pequeno Porte (Simples Nacional) passa a ser feito como dispõe a Lei Complementar nº 123, de 14 de dezembro de 2006, no seu capítulo IV.
 
 
 Art. 16.

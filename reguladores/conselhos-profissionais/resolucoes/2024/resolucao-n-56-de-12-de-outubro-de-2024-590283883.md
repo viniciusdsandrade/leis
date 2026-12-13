@@ -69,7 +69,7 @@ Capítulo 1 - Diárias
 
 **§ 5º** - As diárias serão pagas antecipadamente, exceto em casos emergenciais.
 
-**§ 6º** - O Conselho Regional poderá arcar com os custos do deslocamento interestadual e/ou intermunicipal fora da mesma região metropolitana, podendo ser aéreo, terrestre, ﬂuvial, marítimo ou com carro da própria autarquia.
+**§ 6º** - O Conselho Regional poderá arcar com os custos do deslocamento interestadual e/ou intermunicipal fora da mesma região metropolitana, podendo ser aéreo, terrestre, fluvial, marítimo ou com carro da própria autarquia.
 
 **Art. 4º.** As verbas estabelecidas serão precedidas de convocação ou autorização do Presidente do Conselho ou a quem for por este delegada tal competência, por Portaria, exceto as do próprio Presidente.
 

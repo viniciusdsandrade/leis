@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 703 , DE 27 DE DEZEMBRO DE 1996. Autoriza o Poder Executivo a transferir, medi- ante cessão de uso, bem imóvel do Estado de Rondônia, situado na zona rural de Vilhena, e dá outras providências.
+LEI N° 703 , DE 27 DE DEZEMBRO DE 1996. Autoriza o Poder Executivo a transferir, mediante cessão de uso, bem imóvel do Estado de Rondônia, situado na zona rural de Vilhena, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -27,9 +27,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 Livro n° 2 - Registro Geral, do Cartório do Registro de Imóveis da Comarca de Vilhena, sob matrícula n° R1-7040, datado de 21 de novembro de 1996.
 
-**Art. 3°** - A cessão de uso do imóvel será efetuada para atender ex- clusivamente a necessidade e o interesse público, ficando incorporado ao imóvel as edifica- ções civis nele construídas.
+**Art. 3°** - A cessão de uso do imóvel será efetuada para atender exclusivamente a necessidade e o interesse público, ficando incorporado ao imóvel as edificações civis nele construídas.
 
-**Art. 4°** - A Procuradoria Geral do Estado adotará as medidas neces- sárias ao cumprimento da presente Lei, no que se refere à cessão de uso do respectivo imó- vel perante os Cartórios competentes.
+**Art. 4°** - A Procuradoria Geral do Estado adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere à cessão de uso do respectivo imóvel perante os Cartórios competentes.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
 

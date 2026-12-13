@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 • 110 -
 
-LEI Nº 789 de 2 de outubro de 1952. Autoriza o Poder Executivo a abrir o credito especial de Q$ 140.800,00 para pa- gamento de material belico adquirido na 7ª Regiao Militar.
+LEI Nº 789 de 2 de outubro de 1952. Autoriza o Poder Executivo a abrir o credito especial de Q$ 140.800,00 para pagamento de material belico adquirido na 7ª Regiao Militar.
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de G$ 140.800,00 (cento e quaranta mil, e oitocen tos cruzeiros), destinado ao pagamento da aquisição de 176.000 cartu chos de guerra, ao Serviço de Material Bélico da 7ª Região Militar , no Recife.
 
@@ -27,10 +27,10 @@ LEI Nº 790 de 3 de outubro de 1952. Cria e restaura cargos no Quadro Per manent
 
 - 111 -
 
-**Art. 1º** - Ficam criados no Quadro Permanente: um car go de Diretor, Padrão Q, de provimento em comissao, lotado no De - partamento de Aguas Rurais; um cargo de Diretor, Padrao "Q", de pro- vimento em comissão. lotado na Rádio Tabajara da Paraíba; dois car - gos Químico, Padrão "N", de provimento efetivo , lotados, respectiva mente, no Saneamento de Joao Pessoa e no Saneamento de Campina Gran- de e restaurado o cargo de Bibliotecário, no Padrão "Hr, de provimen to efetivo, lotado na Secretaria do Govêrno.
+**Art. 1º** - Ficam criados no Quadro Permanente: um car go de Diretor, Padrão Q, de provimento em comissao, lotado no De - partamento de Aguas Rurais; um cargo de Diretor, Padrao "Q", de provimento em comissão. lotado na Rádio Tabajara da Paraíba; dois car - gos Químico, Padrão "N", de provimento efetivo , lotados, respectiva mente, no Saneamento de Joao Pessoa e no Saneamento de Campina Grande e restaurado o cargo de Bibliotecário, no Padrão "Hr, de provimen to efetivo, lotado na Secretaria do Govêrno.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Joao Peg soa, 3 de outubro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO Osias Nacre Gomes (Publicada no "Diário Oficial" de 6.10.52).
 
-LEI Nº 791 de 6 de outubro de 1952. Proibe as usinas de açucar e empresas industriais, despejarem caidas, quaisquer ri Biduos ou detritos toxicos nas aguas de u- so público aproveitáveis, e dá outras provi- dências.
+LEI Nº 791 de 6 de outubro de 1952. Proibe as usinas de açucar e empresas industriais, despejarem caidas, quaisquer ri Biduos ou detritos toxicos nas aguas de u- so público aproveitáveis, e dá outras providências.
 
 Faço saber que o Poder Legislativo decreta e eu san -

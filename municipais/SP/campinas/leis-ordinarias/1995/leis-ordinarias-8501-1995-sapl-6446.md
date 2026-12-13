@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6446"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6446/6446_texto_integral.pdf"
 sha256_fonte: "a94a7d4049224b373cf3eb126741d07d9220b80409e2a8f07ca4c553a49e6a59"
-sha256_texto: "3c22d8187fdb95b1795530e9c809144e7352d89b61646b17e154cb028dae7491"
+sha256_texto: "f59c6884e4d65fbaa0270f7272f2f5ca3e267d90b336186a1999ec685cedcdd6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ÁLVARO SALVETI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Álvaro Salveti as Ruas 17 do Jardim Campo Belo, 3ª Parte e 1 do Jardim Campo Belo, com início na divisa do primeiro e término na avenida sem designação do segundo.
+**Artigo 1º** - Fica denominada Rua Álvaro Salveti as Ruas 17 do Jardim Campo Belo, 3ª Parte e 1 do Jardim Campo Belo, com início na divisa do primeiro e término na avenida sem designação do segundo.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 16 de outubro de 1995
 

@@ -23,8 +23,8 @@ O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica elevada para dozoito mil cru - zeiros (l 19.000,00) a atual subvenção concedida pelo Esta do ao Ginásio Escola Normal "Padre Rolim", da cidade de Ca jazeiras.
 
-**Art. 2º** - A despesa decorrente desta lei cor- rerá por conta do Capítulo 40 - Gabinete do Secretário - Inciso - Verba 8384-4, Despesas Diversas, Consignação 42 - Auxílios em Geral - Estabelecimentos Educacionais.
+**Art. 2º** - A despesa decorrente desta lei correrá por conta do Capítulo 40 - Gabinete do Secretário - Inciso - Verba 8384-4, Despesas Diversas, Consignação 42 - Auxílios em Geral - Estabelecimentos Educacionais.
 
-**Art. 3º** - O avmento na presente lei vigorar á desde l9 de janeiro do corrente ano, revogadas as disposi- ções em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de outubro de 1948; 608 da Proclamação da República. Hario Guimaraes purgan CCT-
+**Art. 3º** - O avmento na presente lei vigorar á desde l9 de janeiro do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de outubro de 1948; 608 da Proclamação da República. Hario Guimaraes purgan CCT-
 
 Publicado no Diario OFICIAL de 8 de outubro de 1948. de outuro de 1948. Secretaria do Govêrno,....

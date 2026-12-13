@@ -31,7 +31,7 @@ Art. 166.
 
 V - proteger a fauna e a flora, vedadas, na forma da lei, as práticas que coloquem em risco sua função ecológica, provoquem a extinção de espécies ou submetam os animais à crueldade. (NR)
 
-**§2°.** Para fins do disposto na parte final do inciso V do §J0 deste artigo, não se consideram cruéis as manifestações culturais previstas no art. 159 e registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, desde que regulamentadas em lei específica que assegure o bem- estar dos animais envolvidos". (NR)
+**§2°.** Para fins do disposto na parte final do inciso V do §J0 deste artigo, não se consideram cruéis as manifestações culturais previstas no art. 159 e registradas como bem de natureza imaterial integrante do patrimônio cultural brasileiro, desde que regulamentadas em lei específica que assegure o bem-estar dos animais envolvidos". (NR)
 
 Ç ASSEMBLEIA LEOISLATIVA 11)0 ESTAI)( )DE RORAIMA \inazonia Patrtiuoiuo dos Biasi leiros fo ASSFMFI FIA
 

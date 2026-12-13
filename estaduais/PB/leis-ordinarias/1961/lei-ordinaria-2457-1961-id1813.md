@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 61
 
-LEI N. 2.457 de 12 de Outubro Autoriza o Governo do Esta do a conceder subvenção a "Casa dos Ve- lhos", de Itabaiana.
+LEI N. 2.457 de 12 de Outubro Autoriza o Governo do Esta do a conceder subvenção a "Casa dos Velhos", de Itabaiana.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 

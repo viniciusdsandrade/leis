@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.araripina.pe.leg.br/norma/2077"
 fonte_texto: "https://sapl.araripina.pe.leg.br/media/sapl/public/normajuridica/1990/2077/leiorganicaatual.pdf"
 sha256_fonte: "7575530d959b87175b63c781f37aa63469ba1d02d9e3e9e5229bfc770e95fc33"
-sha256_texto: "d6c0ebbc62f3237a46f6a93c21ceff242b3467306fa1913a7eb45a249783dc2b"
+sha256_texto: "a02b44cb6cd37faf5b03b5b4a750808a12f3aff244f28ed0a818a13d35905f91"
 baixado_em: "2026-10-15"
 ---
 
@@ -81,7 +81,7 @@ XIV – realizar programa de alfabetização;
 
 XXII – conceder licença para:
 
-XV – realizar atividades de defesa civil, inclusive as de combate a incêndios, secas, cheias e prevenção de outras a) localização, instalação e funcionamento de calamidades naturais, em coordenação com a União e o estabelecimentos industriais, comerciais e de serviços; Estado; b) afixação de cartazes, letreiros, anúncios, faixas, out- doors, emblemas de utilização de serviços de alto-
+XV – realizar atividades de defesa civil, inclusive as de combate a incêndios, secas, cheias e prevenção de outras a) localização, instalação e funcionamento de calamidades naturais, em coordenação com a União e o estabelecimentos industriais, comerciais e de serviços; Estado; b) afixação de cartazes, letreiros, anúncios, faixas, outdoors, emblemas de utilização de serviços de alto-
 
 XVI – promover, no que couber, adequando ordenamento falantes para fins de publicidade e propaganda; territorial, mediante planejamento e controle de uso, do c) exercício de comercio eventual ou ambulante; parcelamento e da ocupação do solo urbano; d) realização de jogos, espetáculos e divertimentos públicos, observadas as prescrições legais;
 
@@ -1549,7 +1549,7 @@ l) ajuda de custo ou de despesa alimentar aos integrantes da habitantes, incluí
 
 **§ 1º** - O Piso salarial de que fala a alínea "f" deste artigo não será inferior ao salário-mínimo de contribuição previdenciária, Art. 8o - O Governo Municipal somente poderá gastar com a referencia nacional, sendo o menor nível o N-01, e o maior nível, o remuneração com seus servidores, 65% (sessenta e cinco por cento) N-07, o maior símbolo CC-01, e o maior nível, o N-07, o maior da receita efetivamente arrecadada, dispondo do prazo que concede símbolo CC-01 e o menor símbolo o CC-03, ou seus sucedâneos. a Constituição Federal, a partir da data da promulgação desta Lei Orgânica para o restabelecimento de tal equilíbrio.
 
-**§ 2º** - Os níveis intermediários serão atualizados proporcional e progressivamente, sempre que reajustados os Art. 9o - Os poderes Executivos e Legislativo, obrigar- se-ão salários básicos, facultado aos poderes Legislativo e Executivo ao pagamento do 13º (decimo terceiro) salario dos seus servidores, conceder reajustes diferenciados de modo a diminuir as diferenças facultado o pagamento em duas parcelas iguais, por exercício. entre a base e o teto da pirâmide, em escala ascendente.
+**§ 2º** - Os níveis intermediários serão atualizados proporcional e progressivamente, sempre que reajustados os Art. 9o - Os poderes Executivos e Legislativo, obrigar-se-ão salários básicos, facultado aos poderes Legislativo e Executivo ao pagamento do 13º (decimo terceiro) salario dos seus servidores, conceder reajustes diferenciados de modo a diminuir as diferenças facultado o pagamento em duas parcelas iguais, por exercício. entre a base e o teto da pirâmide, em escala ascendente.
 
 **Art. 10** - O servidor pertencente a administração direta do
 

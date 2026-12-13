@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1592, DE 31 DE MARÇO DE 2006. Dispõe sobre reajuste salarial dos servidores da As- sembléia Legislativa do Estado.
+LEI N° 1592, DE 31 DE MARÇO DE 2006. Dispõe sobre reajuste salarial dos servidores da Assembléia Legislativa do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

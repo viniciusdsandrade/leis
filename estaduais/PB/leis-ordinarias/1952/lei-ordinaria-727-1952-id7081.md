@@ -25,7 +25,7 @@ LEI Nº 727, de 4 de janeiro de 1052 Autoriza o Executivo a abrir cre ditos.
 
 **Art. 2º** - Revogam-se as disposições em contrá -
 
-Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 4 de joneiro de 1052; 64ª da Proclamação da República.
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de joneiro de 1052; 64ª da Proclamação da República.
 
 - 29 - (Publicado no"Diário Oficial" de 12.1.52).
 
@@ -35,7 +35,7 @@ LEI Nº 728, de 4 de janeiro de 1952. Autoriza a abertura do crédito es pecial 
 
 **Art. 2º** - O crelito autorizado na presente Lei terá vigencia em três exercícios, revogadas as disposições em contrá-
 
-Palácio do Govêrno do Estado da Paraibe, em Jo- ao Pessoa, 4 de janeiro de 1952; 64ª de Proclamação da República.
+Palácio do Govêrno do Estado da Paraibe, em Joao Pessoa, 4 de janeiro de 1952; 64ª de Proclamação da República.
 
 (Publicado no "Diário Oficial" de 12.1.52). 11 09 09 18 18 19 0 19 2 19 99 1 1 91
 

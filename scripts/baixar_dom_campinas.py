@@ -17,6 +17,12 @@ plausível. Quadros (linhas com colunas alinhadas) entram como texto pré-format
 municipais/_indice/dom-campinas/retidos.json, com o motivo.
 
     python3 -I scripts/baixar_dom_campinas.py --de 2023 --ate 2026 [--listar] [--max N] [--rps 0.5]
+
+Com `--anexos`, os alvos são outros: as fichas em que o SAPL anexa a própria página do Diário, com atos vizinhos nas
+colunas, que baixar_organicas_sapl.py retém. O PDF já está no cache dele, e nada é baixado. A página é uma só, e o anexo
+do decreto pode ter saído na seguinte: o ato que cita anexo seu ausente do recorte fica retido.
+
+    python3 -I scripts/baixar_dom_campinas.py --anexos --de 2012 --ate 2021 [--listar]
 """
 import argparse
 import datetime as dt
@@ -42,6 +48,8 @@ FAIXA_MINIMA = 30  # pt: zona de duas colunas mais baixa que isto, entre faixas 
 TAMANHO_MAXIMO = 120_000
 NOTA_DOM = ("recortado da edição do Diário Oficial do Município (PDF do portal da Prefeitura de Campinas), lida coluna a "
             "coluna; não substitui a publicação oficial")
+NOTA_ANEXO = ("recortado da página do Diário Oficial do Município anexada no SAPL, que traz outros atos, lida coluna a "
+              "coluna; a página inteira está em fonte_texto")
 NOTA_QUADRO = "quadros preservados como texto pré-formatado, no alinhamento do PDF"
 MES_RX = {1: "JANEIRO", 2: "FEVEREIRO", 3: "MAR[ÇC]O", 4: "ABRIL", 5: "MAIO", 6: "JUNHO", 7: "JULHO", 8: "AGOSTO",
           9: "SETEMBRO", 10: "OUTUBRO", 11: "NOVEMBRO", 12: "DEZEMBRO"}
@@ -65,7 +73,17 @@ CROMO = re.compile(
     r"(?:\d{1,3}\s+)?Di[áa]rio\s+Oficial\s+do\s+Munic[íi]pio\s+de\s+Campinas(?:\s+\d{1,3})?|"
     rf"(?:\d{{1,3}}\s+)?(?:Campinas,\s*)?{_DIA_SEMANA},\s*\d{{1,2}}\s+de\s+{_MES}\s+de\s+\d{{4}}(?:\s+\d{{1,3}})?|"
     rf"(?:Campinas,\s*)?{_DIA_SEMANA},\s*\d{{1,2}}(?:\s+de)?|"
-    rf"(?:{_MES}\s+de\s+\d{{4}}\s+)?(?:https?://)?www\.campinas\.sp\.gov\.br/?", re.I)
+    # metade direita do título da primeira página, que a calha parte: "Diári|o Oficial", "11| de julho de 2023  Prefeitura..."
+    rf"o\s+Oficial|(?:(?:\d{{1,2}}\s+)?de\s+)?{_MES}\s+de\s+\d{{4}}\s+Prefeitura\s+Municipal\s+de\s+Campinas|"
+    rf"(?:(?:(?:\d{{1,2}}\s+)?de\s+)?{_MES}\s+de\s+\d{{4}}\s+)?(?:https?://)?www\.campinas\.sp\.gov\.br/?", re.I)
+# quadro de expediente do jornal, no pé da primeira página: cai no meio do ato que passa de uma coluna para a outra
+EXPEDIENTE = re.compile(
+    r"^[ \t]*EXPEDIENTE[ \t]*\n\s*(?=O\s+Di[áa]rio\s+Oficial\s+do\s+Munic[íi]pio\s+de\s+Campinas\s+\(Lei)"
+    r"(?:(?!^[ \t]*DECRETO\s+N).*\n)*?.*Recebimento\s+de\s+(?:mat[ée]rias|conte[úu]do)\s+para\s+publica[çc][ãa]o\s+at[ée]\s[^.]*\.[ \t]*\n?", re.M)
+# a extração parte a ligadura: "Ofi cial"
+FOLHA_DO_DIARIO = re.compile(
+    rf"Di[áa]rio\s+Ofi\s?cial\s+do\s+Munic[íi]pio\s+de\s+Campinas|{_DIA_SEMANA},\s+\d{{1,2}}\s+de\s+{_MES}\s+de\s+\d{{4}}", re.I)
+ANEXO_PROPRIO = re.compile(r"\banexos?\b[^.;]{0,90}\b(?:deste|do\s+presente)\s+decreto", re.I)
 DISPOSITIVO = re.compile(r"(?:Artigo|Art\.)\s*(?:\d|único)|§\s*\d|Parágrafo único|[IVXLC]+\s*[-–—]\s|[a-z]\)\s", re.I)
 EPIGRAFE_DECRETO = re.compile(r"DECRETO\s+N[º°o.]?\s*\d")
 CONTINUA = re.compile(r"(?:\b(?:a|o|ao|de|da|do|das|dos|e|em|no|na|nos|nas|com|pela|pelo|nº|n°|R\$|Lei|Decreto|Artigo|art\.)|,)$", re.I)
@@ -199,13 +217,25 @@ def epigrafe_solta(norma):
     return re.compile(epigrafe_rx(norma).pattern.replace("^[ \\t]*", ""), re.I)
 
 
+def segue_na_proxima_coluna(antes, depois):
+    """A coluna termina no meio de uma frase que a seguinte continua."""
+    ultima, primeira = antes.rstrip().rsplit("\n", 1)[-1].strip(), depois.lstrip().split("\n", 1)[0].strip()
+    if not ultima or not primeira or so_maiusculas(ultima) or so_maiusculas(primeira) or DISPOSITIVO.match(primeira) or TABULAR.search(ultima):
+        return False
+    return ultima.endswith("-") or primeira[0].islower() or bool(CONTINUA.search(ultima)) or not re.search(r"[.:;!?)\"”0-9]$", ultima)
+
+
 def recortar(trechos, norma):
     """(texto do ato, página, motivo): o ato da ficha, da epígrafe ao bloco de assinaturas."""
-    texto, paginas, pos = "", [], 0
+    texto, paginas = "", []
     for n, t in trechos:
-        paginas.append((pos, n))
+        t = EXPEDIENTE.sub("", t + "\n").strip("\n")
+        if not t.strip():
+            continue
+        if texto and segue_na_proxima_coluna(texto, t):
+            texto = texto.rstrip("\n") + "\n"
+        paginas.append((len(texto), n))
         texto += t + "\n\n"
-        pos = len(texto)
     achados = list(epigrafe_rx(norma).finditer(texto))
     if not achados:
         return None, None, "epígrafe com o número e a data da ficha ausente da edição do DOM"
@@ -405,9 +435,20 @@ def publicacao_do_bloco(bloco):
     return ("DOM " + re.sub(r"\s+", " ", m.group("texto")).strip()) if m else ""
 
 
-def montar_md(norma, info, corpo, url, bruto, publicacao, pagina, tem_quadro, hoje):
+def avaliar_anexo(edicao, norma, info):
+    """`avaliar` para a página do Diário que o SAPL anexa à ficha, com as travas de quem só tem aquela página."""
+    folhas = " ".join(p[3] for p in edicao.paginas.values())
+    if not FOLHA_DO_DIARIO.search(folhas) or re.search(r"Texto somente para consulta", folhas, re.I):  # cópia da Câmara
+        return "o anexo não é página do Diário Oficial do Município", None, None, False
+    motivo, corpo, pagina, tem_quadro = avaliar(edicao, norma, info)
+    if not motivo and ANEXO_PROPRIO.search(corpo) and not re.search(r"^\W*ANEXO\b", corpo, re.M):
+        motivo = "o decreto cita anexo seu que não está na página"
+    return motivo, corpo, pagina, tem_quadro
+
+
+def montar_md(norma, info, corpo, url, bruto, publicacao, pagina, tem_quadro, hoje, nota=NOTA_DOM):
     titulo = bib.titulo_de(norma, info)
-    notas = [NOTA_DOM] + ([NOTA_QUADRO] if tem_quadro else [])
+    notas = [nota] + ([NOTA_QUADRO] if tem_quadro else [])
     meta = [("titulo", titulo), ("tipo", info["tipo"]), ("tipo_na_fonte", bib.rotulo_sapl(norma, info, "tipo_na_fonte")),
             ("numero", str(norma["numero"])), ("data", norma["data"]), *bib.IDENTIDADE,
             ("versao_texto", "texto original (não consolidado); " + "; ".join(notas)),
@@ -443,6 +484,32 @@ def alvos_do_ano(fonte, info, ano, publicados, retidos_bibjuri):
             if url:
                 alvos.append((n, url, publicacao_do_bloco(bloco)))
     return sorted(alvos, key=lambda a: (a[1], a[0]["id"]))  # uma leitura por edição
+
+
+def executar_anexos(de, ate, listar=False):
+    """Recorta os decretos que o SAPL publica como página do Diário, já no cache de baixar_organicas_sapl.py."""
+    info, fonte, hoje = bib.TIPOS["decreto"], bib.Fonte(0.1), dt.date.today()
+    publicados, motivos, novos = bib.ids_publicados(), {}, 0
+    for ano in range(de, ate + 1):
+        for norma in (n for t in info["sapl"] for n in bib.fichas_sapl(fonte, t, ano)):
+            pdf = bib.FONTE_SAPL / f"{norma['id']}.bin"
+            if norma["id"] in publicados or not norma.get("data") or not norma.get("texto_integral") or not pdf.exists():
+                continue
+            bruto = pdf.read_bytes()
+            if bruto[:4] != b"%PDF" or norma["data"][:4] != str(norma["ano"]):
+                continue
+            motivo, corpo, _, tem_quadro = avaliar_anexo(Edicao(pdf), norma, info)
+            if motivo:
+                motivos[motivo.split(":")[0][:90]] = motivos.get(motivo.split(":")[0][:90], 0) + 1
+                continue
+            novos += 1
+            if not listar:
+                publicada = "/".join(reversed((norma.get("data_publicacao") or "").split("-")))
+                bib.escrever(bib.destino_de(norma, info), montar_md(
+                    norma, info, corpo, norma["texto_integral"], bruto, f"DOM {publicada}" if publicada else "", None, tem_quadro,
+                    hoje, NOTA_ANEXO))
+    print(f"{de}-{ate}: {novos} decretos recortados; retidos {motivos}")
+    return novos
 
 
 def executar(de, ate, maximo=0, listar=False, rps=0.5):
@@ -512,5 +579,9 @@ if __name__ == "__main__":
     ap.add_argument("--max", type=int, default=0, help="limita novas conversões; 0 = sem limite")
     ap.add_argument("--listar", action="store_true", help="só conta alvos e edições; não baixa PDFs")
     ap.add_argument("--rps", type=float, default=0.5, help="requisições por segundo por host")
+    ap.add_argument("--anexos", action="store_true", help="recorta as páginas do Diário anexadas no SAPL, já em cache")
     a = ap.parse_args()
-    executar(a.de, a.ate, a.max, a.listar, a.rps)
+    if a.anexos:
+        executar_anexos(a.de, a.ate, a.listar)
+    else:
+        executar(a.de, a.ate, a.max, a.listar, a.rps)

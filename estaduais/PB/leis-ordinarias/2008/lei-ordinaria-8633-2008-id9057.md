@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica o Chefe do Poder Executivo autorizado a contrair empréstimo no valor de até US$ 23 .000.000,00 (vinte e três milhões de dólares norte-americanos), junto ao Banco Interamericano de Desenvolvimento - BID, com garantia do Governo Federal, destinado ao financiamento do Programa de Ação para o Desenvolvimento do Turismo no Estado da Paraíba - PRODETUR.
 
-**Art. 2°** Para garantia da operação de que trata o artigo anterior, o Poder Executivo fica autorizado a oferecer contra- garantia às garantias da União, podendo, para tanto, vincular as quotas de repartição constitucional das receitas tributárias estabelecidas nos arts. 157 e 159, complementadas pelas receitas próprias, definidas no art. 155 e nos termos do art. ) 67, § 4°, da Constituição Federal, e outras garantias em direito ad mitidas.
+**Art. 2°** Para garantia da operação de que trata o artigo anterior, o Poder Executivo fica autorizado a oferecer contra-garantia às garantias da União, podendo, para tanto, vincular as quotas de repartição constitucional das receitas tributárias estabelecidas nos arts. 157 e 159, complementadas pelas receitas próprias, definidas no art. 155 e nos termos do art. ) 67, § 4°, da Constituição Federal, e outras garantias em direito ad mitidas.
 
 **Art. 3°** A contrapartida do Governo do Estado será de até US$ 15.334.000,00 (qui nze milhões trezentos e trinta e quatro mil dólares norte-americanOS).Q
 

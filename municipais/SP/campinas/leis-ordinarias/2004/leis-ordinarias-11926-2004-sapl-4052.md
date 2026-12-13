@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/4052"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4052/4052_texto_integral.pdf"
 sha256_fonte: "78409bfead822d720bc5340efe394ef58d5a7f7178691ec553d9b6e05ee584ac"
-sha256_texto: "81f9b1980e2b849dd9640801bd88e7bd3f53015dcffeda03d16ca5b43bb092e2"
+sha256_texto: "cfd772c8df17b62aadfee75b8ae300eec6581c62a7387acfe4b07153a283a7d0"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.926 DE 29 DE MARÇO DE 2004 DENOMINA PRAÇA ELVIRA FELTRIM ALVES UMA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Elvira Feltrim Alves, a praça sem designação do Arruamento e Loteamento Arboreto Jequitibás no Distrito de Sousas, perimetrada pelas: Avenida Noé Vincie, Rua Pedro Tozo Filho e testada do lote 01, Qt. 11.288.
+**Art. 1º** - Fica denominada Praça Elvira Feltrim Alves, a praça sem designação do Arruamento e Loteamento Arboreto Jequitibás no Distrito de Sousas, perimetrada pelas: Avenida Noé Vincie, Rua Pedro Tozo Filho e testada do lote 01, Qt. 11.288.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/4597 Autoria: Vereador Antonio Flôres
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 29 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/4597 Autoria: Vereador Antonio Flôres

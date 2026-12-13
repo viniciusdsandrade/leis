@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL de abril RESOLUÇÃO n253 de2
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte RESOLUÇÃO:
 
-Art. 1€¿¿ Ficam concedidos trinta (30) dias de licença para tratamento de saúde ao Deputado Nelson Costa, a par- tir do dia 29 de março de 1973.
+Art. 1€¿¿ Ficam concedidos trinta (30) dias de licença para tratamento de saúde ao Deputado Nelson Costa, a partir do dia 29 de março de 1973.
 
 Art. 29- Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ES TADUAL, em Maceió, 27 de abril de 1973. Divaldo Purargy DIVALDO SURUAGY Presidente Publicada na Secretaria da Assembléia Legisla tiva Estadual, em Maceió, 27 de abril de 1973. Cantico de Alia Aula EDWALDO DE MEIRA BARBOSA Diretor Geral

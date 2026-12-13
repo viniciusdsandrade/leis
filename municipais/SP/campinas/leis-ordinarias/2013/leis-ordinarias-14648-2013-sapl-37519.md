@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37519"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37519/37519_texto_integral.pdf"
 sha256_fonte: "22b68672719ba27da55f7ef7c882b3ae282f5ab93c3d392e4bce2176ab5eaf9f"
-sha256_texto: "fb4709c336247082aea75f6f3f7233ae8b422d4c1aad6d553b4843026a6eb706"
+sha256_texto: "6b028c29dee55e829472ef216e0b5129e71b023dd29e54fc5b26e4fc8f3e353f"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,7 +21,7 @@ LEI Nº 14.648 DE 17 DE JULHO DE 2013
 
 ALTERA A REDAÇÃO DE DISPOSITIVOS DA LEI Nº 5.830, DE 16 DE SETEMBRO DE 1987, QUE “AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO MUNICIPAL PARA EDUCAÇÃO COMUNITÁRIA – FUMEC E DÁ OUTRAS PROVIDÊNCIAS”. – A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica alterado o art. 9º da Lei Municipal nº 5.830, de 16 de setembro de 1987, que passa a vigorar com a seguinte redação: “ Art. 9º - O Conselho Administrativo, órgão normativo, deliberativo e de controle da Fundação, ﬁca composto pelos seguintes membros:
+**Art. 1º** - Fica alterado o art. 9º da Lei Municipal nº 5.830, de 16 de setembro de 1987, que passa a vigorar com a seguinte redação: “ Art. 9º - O Conselho Administrativo, órgão normativo, deliberativo e de controle da Fundação, fica composto pelos seguintes membros:
 
 I - o titular da Secretaria Municipal de Educação;
 
@@ -33,11 +33,11 @@ IV - 01 (um) representante dos Diretores Regionais, eleito por seus pares;
 
 V- 02 (dois) representantes dos professores do programa de Educação de Jovens e Adultos, eleitos por seus pares;
 
-VI - 01 (um) representante dos professores do programa de Educação Proﬁssional, eleito por seus pares;
+VI - 01 (um) representante dos professores do programa de Educação Profissional, eleito por seus pares;
 
 VII - 02 (dois) representantes dos alunos do programa de Educação de Jovens e Adultos, eleitos por seus pares por meio de assembleia;
 
-VIII - 01 (um) representante dos alunos do programa Educação Proﬁssional, eleito por seus pares por meio de assembleia;
+VIII - 01 (um) representante dos alunos do programa Educação Profissional, eleito por seus pares por meio de assembleia;
 
 IX - 01 (um) representante dos Agentes de Apoio Operacional, eleito por seus pares;
 

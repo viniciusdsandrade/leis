@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19217"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1984/19217/19217_texto_integral.pdf"
 sha256_fonte: "fcb707ccc6e2c363b0a40d2bc004a2485d1b7a1038c66049cedfa08aaebd0acf"
-sha256_texto: "52f67d44fa4e3221056aee264a7dc05ca4cce791e20dbbc6483d64502be83642"
+sha256_texto: "fc6ce0bb3bfd0b430090459415f87712be3916e5683134c423a39ff732bb3a24"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ ALTERA DISPOSITIVOS DA LEI Nº 1993 DE 29 DE JANEIRO DE 1959 - CÓDIGO DE OBRAS 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo seguinte lei:
 
-**Artigo 1º** - O artigo 2.2.3.01, da lei nº 1.993, de 29/01/ 59 passa a ter a seguinte
+**Artigo 1º** - O artigo 2.2.3.01, da lei nº 1.993, de 29/01/ 59 passa a ter a seguinte redação:
 
 **Artigo 2.2.3.01** - Os edifícios construídos com recuo sobre os alinhamentos das vias públicas poderão ser isolados destas por meio de elementos de vedação, nas seguintes condições quanto à sua altura:
 
@@ -39,7 +39,7 @@ III - Quando se tratar de gradil sobre mureta, esta terá sua altura limitada em
 
 faixa de recuo lateral de um dos lotes.
 
-**Artigo 3º** - O artigo 2.2.3.03, da lei n.o. 1993, de 29/01/59, passa a ter a seguinte
+**Artigo 3º** - O artigo 2.2.3.03, da lei n.o. 1993, de 29/01/59, passa a ter a seguinte redação:
 
 **Artigo 2.2.3.03** - Os muros divisórios além da faixa de recuo e de fundos terão altura máxima limitada em 2,10m, cotados acima do piso de nível mais alto, excetuando-se os casos de construções no alinhamento quando o zoneamento do local permitir.
 

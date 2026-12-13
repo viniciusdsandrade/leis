@@ -21,7 +21,7 @@ LEI N. 2,432 de 12 de Outubro de 19 61 Autoriza o Governo do Estado a conceder a
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin- to Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder un auxí- lio de Q$ 100.000,00 (cen mil cruzciros), destinado à exposição de animais n a cidade de Solânea dêste Estado, a se realizar no corrente ano.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder un auxílio de Q$ 100.000,00 (cen mil cruzciros), destinado à exposição de animais n a cidade de Solânea dêste Estado, a se realizar no corrente ano.
 
 **Art. 2º** - Para fazer face às despesas decorrentes da presente Lei, ficará o Chefe do Executivo, autorizado a abrir o respectivo credito especial.
 

@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA.
 
 LEI N. 0 5.618 , de 06 de julho de 19 92
 
-Reconhece de Utilidade Pública o Grupo Voluntário de Ações de Busca e Salva- mento - GABS, e dá outras providências .
+Reconhece de Utilidade Pública o Grupo Voluntário de Ações de Busca e Salvamento - GABS, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública o Gru- po Voluntário de Ações de Busca e Salvamento, com sede e foro na ci- dade de João Pessoa.
+Art. lO - Fica reconhecida de Utilidade Pública o Grupo Voluntário de Ações de Busca e Salvamento, com sede e foro na cidade de João Pessoa.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 06 de julho de 1992; 1040 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de julho de 1992; 1040 da Proclamação da República.
 
 GOVERNADOR
 

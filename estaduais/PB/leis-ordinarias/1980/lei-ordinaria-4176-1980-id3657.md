@@ -19,13 +19,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 4.176 , de 17 de de 19 80
 
-Dispõe sobre a progressão fun- cional, de que trata a Lei n° 3.900, de 28 de junho de 1977, e dã outras provi- dências.
+Dispõe sobre a progressão funcional, de que trata a Lei n° 3.900, de 28 de junho de 1977, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Para efeito da progressão funcional prevista no art.8°, alínea 'b", da lei n° 3,900, de 28 de junho de 1977, será considerado o tempo de efetivo exercício no Cargo e/ou no exercício de Cargo eletivo.
 
-**Art. 2°** - Esta Lei entra em vigor na data de sua publicação, re- vogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de outubro de 1980; 92° da Proclamação da República.
+**Art. 2°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de outubro de 1980; 92° da Proclamação da República.
 
 SECRETÁRIO DA ALMINISTRAÇÃO Foi republicação.
 

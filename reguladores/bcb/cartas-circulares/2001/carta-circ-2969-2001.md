@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002969
 
-Esclarece sobre os procedimentos ado- tados na avaliacao das instituicoes credenciadas a operar com o Departa- mento de Operacoes do Mercado Aberto (Demab).
+Esclarece sobre os procedimentos adotados na avaliacao das instituicoes credenciadas a operar com o Departamento de Operacoes do Mercado Aberto (Demab).
 
 Tendo em vista o disposto no artigo 10, da Circular 3.053, de 9 de agosto de 2001, divulgamos informacoes complementares acerca do processo de mensuracao do desempenho das instituicoes em tela.
 
@@ -26,13 +26,13 @@ Tendo em vista o disposto no artigo 10, da Circular 3.053, de 9 de agosto de 200
 
 I - ofertas publicas: volume de titulos comprados e vendidos pela instituicao nos leiloes formais de titulos do Tesouro Nacional e do Banco Central do Brasil, com peso relativo de 37,5%;
 
-II - operacoes definitivas: operacoes definitivas de compra e de venda de titulos publicos federais realizadas pela instituicao, em condicoes competitivas, excluidas as efetuadas com fundos de investi- mento sob sua administracao, com instituicoes do mesmo grupo e com o Banco Central do Brasil, com peso relativo de 37,5%; e
+II - operacoes definitivas: operacoes definitivas de compra e de venda de titulos publicos federais realizadas pela instituicao, em condicoes competitivas, excluidas as efetuadas com fundos de investimento sob sua administracao, com instituicoes do mesmo grupo e com o Banco Central do Brasil, com peso relativo de 37,5%; e
 
-III - operacoes compromissadas: operacoes de compra com com- promisso de revenda e de venda com compromisso de recompra realizadas pela instituicao, em condicoes competitivas, excluidas as efetuadas com fundos de investimento sob sua administracao, com instituicoes do mesmo grupo e com o Banco Central do Brasil, com peso relativo de 25%.
+III - operacoes compromissadas: operacoes de compra com compromisso de revenda e de venda com compromisso de recompra realizadas pela instituicao, em condicoes competitivas, excluidas as efetuadas com fundos de investimento sob sua administracao, com instituicoes do mesmo grupo e com o Banco Central do Brasil, com peso relativo de 25%.
 
 3. Relativamente as instituicoes ja credenciadas, os fatores adicionais sao assim definidos:
 
-I - relacionamento com o Demab: resultado da interacao da instituicao com a mesa de operacoes de mercado aberto do Banco Cen- tral do Brasil, com peso relativo de 25%;
+I - relacionamento com o Demab: resultado da interacao da instituicao com a mesa de operacoes de mercado aberto do Banco Central do Brasil, com peso relativo de 25%;
 
 II - "go around" de titulos: operacoes definitivas de compra e de venda efetuadas com o Banco Central do Brasil, com peso relativo de 10%; e
 
@@ -42,15 +42,15 @@ III - "go around" de reservas bancarias: operacoes compromissa- das efetuadas co
 
 5. As instituicoes credenciadas que nao obtiverem, ao final do periodo de avaliacao, um percentual minimo de participacao de 1,5% no fator ofertas publicas ou de 1,5% no fator operacoes definitivas so- frerao reducao de 10% no total de pontos obtidos.
 
-6. Caso a instituicao credenciada tenha participacao percentual inferior nos dois fatores mencionados no paragrafo anterior, a redu- cao na totalidade dos pontos obtidos sera de 20%.
+6. Caso a instituicao credenciada tenha participacao percentual inferior nos dois fatores mencionados no paragrafo anterior, a reducao na totalidade dos pontos obtidos sera de 20%.
 
 7. As operacoes definitivas de que trata o paragrafo 2., inciso II, serao avaliadas da seguinte forma:
 
 I - titulos prefixados: pelo valor nominal; e
 
-II - demais titulos: pelo preco unitario da respectiva opera- cao.
+II - demais titulos: pelo preco unitario da respectiva operacao.
 
-8. As operacoes compromissadas de que trata o paragrafo 2., in- ciso III, bem como os "go around" de titulos e de reservas bancarias discriminados no paragrafo 3., incisos II e III, respectivamente, se- rao avaliados pelo preco unitario da respectiva operacao.
+8. As operacoes compromissadas de que trata o paragrafo 2., inciso III, bem como os "go around" de titulos e de reservas bancarias discriminados no paragrafo 3., incisos II e III, respectivamente, serao avaliados pelo preco unitario da respectiva operacao.
 
 9. Esta Carta-Circular entrara em vigor a partir de 16 de agosto de 2001.
 

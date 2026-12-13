@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR VICEN
 fonte: "https://sapl.campinas.sp.leg.br/norma/36531"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36531/36531_texto_integral.pdf"
 sha256_fonte: "be5a5c271fda0a93594294023220190226972bb3a86374c2e63fed866f2ab1b8"
-sha256_texto: "838d2a7c32e6c84d3046aefe908859b8d78d96ca37e20cbffc6310eb23a98413"
+sha256_texto: "53bbeacfcd0b726ac04480c49858e02f517cabde221a723c130248ca1e081b8c"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº 14.269 DE 22 DE MAIO DE 2012 AUTORIZA O PODER EXECUTIVO MUNICIPAL A CELE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica o Poder Executivo Municipal autorizado a celebrar convênio com o Governo do Estado de São Paulo para a implantação do Programa de Castração e Identiﬁcação dos Animais.
+**Art. 1º** Fica o Poder Executivo Municipal autorizado a celebrar convênio com o Governo do Estado de São Paulo para a implantação do Programa de Castração e Identificação dos Animais.
 
-**Parágrafo único** O Programa de Castração e Identiﬁcação dos Animais será ﬁrmado entre o Poder Executivo Municipal com o Governo do Estado de São Paulo e a Secretaria Estadual de Meio Ambiente
+**Parágrafo único** O Programa de Castração e Identificação dos Animais será firmado entre o Poder Executivo Municipal com o Governo do Estado de São Paulo e a Secretaria Estadual de Meio Ambiente
 
 **Art. 2º** Ficarão a critério das partes conveniadas, as condições e os termos do convênio.
 

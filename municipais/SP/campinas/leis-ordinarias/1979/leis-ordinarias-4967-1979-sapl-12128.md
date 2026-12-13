@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12128"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/12128/12128_texto_integral.pdf"
 sha256_fonte: "5bf1080cedbe47abaf39c3a73cdc55c167be3c1c4086074825c25b13c300c7b2"
-sha256_texto: "92d3f7a997aafd7bc247e891e1334dbc106a4b7b4cf03cb32e66973dfe86f302"
+sha256_texto: "915bed88d18f4625eef45cad5480808050e30cc39ac09d5ce5c7cef6ce377e90"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O “CENTRO INFANTIL DE INVESTIG
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada órgão de utilidade pública municipal, o “Centro Infantil de Investigações Hematológicas Dr. Domingos A. Boldrini”, com sede nesta cidade.
+**Artigo 1º** - Fica declarada órgão de utilidade pública municipal, o “Centro Infantil de Investigações Hematológicas Dr. Domingos A. Boldrini”, com sede nesta cidade.
 
-**Artigo 2º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 19 de dezembro de 1979.
 
@@ -33,5 +33,5 @@ Dr. JOSÉ ROBERTO MAGALHÃES TEIXEIRA Prefeito Municipal em Exercício
 
 Publicada no Departamento do Expediente do Gabinete do Prefeito, na data supra.
 
-Dr. ALFREDO MAIA BONATO Secretário­Chefe de Gabinete do Prefeito
+Dr. ALFREDO MAIA BONATO Secretário-Chefe de Gabinete do Prefeito
 

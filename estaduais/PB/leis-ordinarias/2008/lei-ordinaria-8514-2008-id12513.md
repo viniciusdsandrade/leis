@@ -45,7 +45,7 @@ ESTADO DA PARAÍBA
 
 lll- doações, repasses, subvenções da União, do Estado, de outras entidades ou de agências de fome nto ao desenvo lvimento científico e tecnológico, nacionais ou estrangeiras;
 
-IV - empréstimos fi nanceiros ou recu rsos a fundo perdido de qua lquer origem ;
+IV - empréstimos financeiros ou recu rsos a fundo perdido de qua lquer origem ;
 
 V - outras fontes de recursOS de ori gem interna ou externa.
 

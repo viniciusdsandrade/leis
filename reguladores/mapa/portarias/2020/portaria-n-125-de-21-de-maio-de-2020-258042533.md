@@ -59,9 +59,9 @@ As simulações do balanço hídrico foram realizadas para períodos decendiais.
 
 Foram adotados os seguintes critérios para o cultivo do girassol em condições de baixo risco climático:
 
-\- ISNA  0,55;
+\- ISNA ≥ 0,55;
 
-\- temperatura média anual entre  19ºC;
+\- temperatura média anual entre ≥ 19ºC;
 
 O Distrito Federal foi indicado ao cultivo de girassol por apresentar, em pelo menos 20% de seu território, condições de cultivo de acordo com os critérios adotados, em 80% dos anos avaliados.
 

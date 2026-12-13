@@ -19,7 +19,7 @@ LEI N. 2 .606,d , 5 de Dezembro de 19 6 1
 
 Crio o munic.1pio de Areiol e d~ outraliJ providênciuQ.
 
-o GovernacJor do Estado da Paralba: Faço ~obcr que o Pode r Lcgig lutivo decreta e cu sonciono n scguln- te Lei: Art. l~ - Fica criado o município de Areiol, tendo por s~dc a atu- al vila do mesmo nane, elcvodn ~ cntcgorin de cidade.
+o GovernacJor do Estado da Paralba: Faço ~obcr que o Pode r Lcgig lutivo decreta e cu sonciono n scguln- te Lei: Art. l~ - Fica criado o município de Areiol, tendo por s~dc a atual vila do mesmo nane, elcvodn ~ cntcgorin de cidade.
 
 Pur~8rDfo Mic o - o municlpio de Arciul cOOlpreende o territ óri o dn vila do mesmo nane, excluído o povoodo de Montado, cem OQ ficguintcSI limi te,,:
 
@@ -45,7 +45,7 @@ Art . 4 2 - Para fozer face 8S despcsaa decorrente& da presente Lei, fica desde 
 
 **Art. 52** (VETADO)
 
-Art. 6~ - Esta Lei entrará em vigor na dota de lilua publicação, re- vogados os disposiçÕes em contr~rio.
+Art. 6~ - Esta Lei entrará em vigor na dota de lilua publicação, revogados os disposiçÕes em contr~rio.
 
 , . ( Palucio do Governo do Es do da Pnralbn, c João Pe~8oa, 5 de De -\_.. , - zembro de 1961 1 722 do Pr oc1omnç - do Rep~b1ica /' /'
 
@@ -59,7 +59,7 @@ outras providênc i as . No momento em que , por fBrça de emenda constitucio -
 
 nal , é deferida maior pa r t icipação dos municípios na r ece i ta:f'~ deral , se ndo t r ansfe ri dos p:!ra êstes , tributos fl té então per -
 
-tencentes ao Estado , torna- se evidente que o interêsse públ ico
+tencentes ao Estado , torna-se evidente que o interêsse públ ico
 
 reclama a imediata instclEl<;ão das novas comunas . Decorre , a -
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA LEl Nº2.598, de 29 de Novembro de 19 61 Dota as Comarcas bi Intrância de Promotores de blicos bacharéis em direito e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - As Comarcas de 1ª Entrância, para o perfei to desempenho das atribuições que lhe são cometidas, ficam dotadas de Promotores Públicos bacharéis em direito, concursados na for ma da Lei.
 

@@ -15,10 +15,10 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Lei n" 63, de 24 de novembro de 1936 Concede ao sr. Manuel Deodonio de Sou- sa Moreno uma pensão annual de dois contos e quatrocentos mil réis (2:400,060) . do Estado decreta e eu sancciono a lei A Assemblea Legislativa avente:
+Lei n" 63, de 24 de novembro de 1936 Concede ao sr. Manuel Deodonio de Sousa Moreno uma pensão annual de dois contos e quatrocentos mil réis (2:400,060) . do Estado decreta e eu sancciono a lei A Assemblea Legislativa avente:
 
 Art. 1." - Fica concedida ao sr. Manuel Deodonio de Sousa More- contos e qualrocentos annual de dois In, ebanto vivo fór mil ros +2:4c0mco›, dividida em 12 prestações mensaes de duzentos mil reis
 
-**Art. 2.º** -- O Governador do Estado fica autorizado a abrir o cre- dito de getrecentos mil réis 4005000) para pagar esta pensão nos mêses r states deste corrente exercicio fiaanceiro.
+**Art. 2.º** -- O Governador do Estado fica autorizado a abrir o credito de getrecentos mil réis 4005000) para pagar esta pensão nos mêses r states deste corrente exercicio fiaanceiro.
 
 Art. 3." - Revogam-se as disposições em contrario. em João Pessoa, 24 de novembro de 1936, 17." da Prociamação da Repubiica. Argemiro de Figueirédo José Marques da Silva Mariz Isidro Gomes da Silva

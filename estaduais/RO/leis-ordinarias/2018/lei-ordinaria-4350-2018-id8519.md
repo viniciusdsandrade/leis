@@ -55,11 +55,11 @@ SERVIÇOS ADMINISTRATIVOS E 16100111 A 0148 4.500.000,00 COMERCIAIS GERAIS - PRI
 
 TOTAL R$ 4.500.000,00
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 08/08/2018, às 11:02, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 08/08/2018, às 11:02, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=2983676&infr… 2/3
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2582601 e o código CRC AABF6268.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2582601 e o código CRC AABF6268.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.267896/2018-45 SEI nº 2582601
 

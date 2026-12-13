@@ -305,7 +305,7 @@ Segue abaixo um roteiro do RAS que contempla as informações a serem considerad
 
 1.2. Identificação da empresa responsável pelos estudos:
 
-• Nome ou razão social; • Número do CNPJ e Registro da empresa no Conselho de Classe e Registro no Cadastro Técnico Federal; • Endereço completo, telefone e e-mail; • Representantes legais (nome completo, Cadastro Técnico Federal, endereço, telefone e e-mail); e • Pessoa de contato (nome completo, Cadastro Técnico Federal, endereço, telefone e e- mail);
+• Nome ou razão social; • Número do CNPJ e Registro da empresa no Conselho de Classe e Registro no Cadastro Técnico Federal; • Endereço completo, telefone e e-mail; • Representantes legais (nome completo, Cadastro Técnico Federal, endereço, telefone e e-mail); e • Pessoa de contato (nome completo, Cadastro Técnico Federal, endereço, telefone e email);
 
 1.3. Dados da equipe técnica multidisciplinar:
 
@@ -399,7 +399,7 @@ O Plano de Controle Ambiental (PCA) deve ser apresentado para o pedido da licen�
 
 1.1. Identificação da empresa responsável pelo PCA:
 
-• Nome ou razão social; • Número do CNPJ e Registro no Cadastro Técnico Federal; • Endereço completo, telefone e e-mail; • Representantes legais (nome completo, Cadastro Técnico Federal, endereço, telefone e e-mail); • Pessoa de contato (nome completo, Cadastro Técnico Federal, endereço, telefone e e- mail); e • Anotação de Responsabilidade Técnica – ART da empresa.
+• Nome ou razão social; • Número do CNPJ e Registro no Cadastro Técnico Federal; • Endereço completo, telefone e e-mail; • Representantes legais (nome completo, Cadastro Técnico Federal, endereço, telefone e e-mail); • Pessoa de contato (nome completo, Cadastro Técnico Federal, endereço, telefone e email); e • Anotação de Responsabilidade Técnica – ART da empresa.
 
 1.2. Dados da equipe técnica multidisciplinar:
 

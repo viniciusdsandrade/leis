@@ -21,7 +21,7 @@ Concede título honorífico de Cidadão do Estado de Rondônia ao Senhor Ivanild
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLA TIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte De- creto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 10.** Fica concedido o título honorífico de Cidadão do Estado de Rondônia ao Senhor Ivanilde José Rosique, pelos relevantes serviços prestados ao Estado de Rondônia.
 

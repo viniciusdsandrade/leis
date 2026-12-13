@@ -1495,23 +1495,23 @@ In the Preliminary Determination, Commerce found that "{t}he GOC subsidizes cert
 
 525\. Inicialmente, recapitulou os motivos apresentados em sua petição inicial que levariam à conclusão de que não existiriam condições de economia de mercado no setor de folhas metálicas na China, "enfatizando que esse produto, por ser do segmento do aço, integra o setor siderúrgico - reconhecidamente subordinado aos interesses do governo chinês" e que eles já teriam sido anteriormente abordados pela autoridade investigadora, como por exemplo, nas Resoluções GECEX: nº 367, de 2022, que prorrogou direito antidumping nas importações de tubos aço não ligado da China; e nº 420, de 2022, que prorrogou direito antidumping nas importações de barras chatas, também da China:
 
- o governo chinês controla ou detém a propriedade sobre meios de produção na indústria como um todo e, de forma contundente, no setor siderúrgico chinês;
+• o governo chinês controla ou detém a propriedade sobre meios de produção na indústria como um todo e, de forma contundente, no setor siderúrgico chinês;
 
- o governo central controla diretamente e gerencia empresas estatais (EEs) estratégicas por meio da SASAC, das quais dezenas são listadas em Bolsa de Valores no país ou no exterior. As EEs, tanto centrais quanto locais, respondem por 30% a 40% do PIB e por cerca de 20% dos empregos na China;
+• o governo central controla diretamente e gerencia empresas estatais (EEs) estratégicas por meio da SASAC, das quais dezenas são listadas em Bolsa de Valores no país ou no exterior. As EEs, tanto centrais quanto locais, respondem por 30% a 40% do PIB e por cerca de 20% dos empregos na China;
 
- o Estado chinês deteria o controle de empresas, indicando os principais dirigentes;
+• o Estado chinês deteria o controle de empresas, indicando os principais dirigentes;
 
- há empresas siderúrgicas controladas pelo governo central e outras controladas por governos provinciais e municipais, sendo que as primeiras estão concentradas em produtos de maior valor agregado. Mesmo nas empresas privadas, há participação relevante do governo;
+• há empresas siderúrgicas controladas pelo governo central e outras controladas por governos provinciais e municipais, sendo que as primeiras estão concentradas em produtos de maior valor agregado. Mesmo nas empresas privadas, há participação relevante do governo;
 
- no setor siderúrgico na China, custos e preços não são formados com base em critérios estritamente empresariais, sendo fortemente influenciados pela ação do governo;
+• no setor siderúrgico na China, custos e preços não são formados com base em critérios estritamente empresariais, sendo fortemente influenciados pela ação do governo;
 
- a intervenção do Estado chinês no setor siderúrgico também pode ser notada na própria condição do fator trabalho e na formação de preços dos salários;
+• a intervenção do Estado chinês no setor siderúrgico também pode ser notada na própria condição do fator trabalho e na formação de preços dos salários;
 
- outra esfera de atuação do governo chinês que demonstra que no setor siderúrgico não prevalecem condições de economia de mercado é a tributária. Assim é que os produtos siderúrgicos de menor valor agregado são penalizados, sujeitando-se a imposto de exportação maior ou tax rebate menor, prática claramente alinhada com os objetivos estabelecidos pelo governo chinês;
+• outra esfera de atuação do governo chinês que demonstra que no setor siderúrgico não prevalecem condições de economia de mercado é a tributária. Assim é que os produtos siderúrgicos de menor valor agregado são penalizados, sujeitando-se a imposto de exportação maior ou tax rebate menor, prática claramente alinhada com os objetivos estabelecidos pelo governo chinês;
 
- outra característica da interferência do governo chinês no setor siderúrgico é a imposição de diversas restrições às exportações de insumos; e
+• outra característica da interferência do governo chinês no setor siderúrgico é a imposição de diversas restrições às exportações de insumos; e
 
- a economia é dirigida e os diversos Planos Quinquenais confirmam que o setor siderúrgico, considerado uma indústria chave, é especialmente afetado pela atuação do governo chinês, em consonância com as orientações emanadas a nível central, especialmente pelo Partido Comunista Chinês.
+• a economia é dirigida e os diversos Planos Quinquenais confirmam que o setor siderúrgico, considerado uma indústria chave, é especialmente afetado pela atuação do governo chinês, em consonância com as orientações emanadas a nível central, especialmente pelo Partido Comunista Chinês.
 
 526\. Acerca da intervenção do Estado chinês na economia, a CSN afirmou que a China seria governada por um Conselho de Estado e as decisões deste conselho deveriam seguir as diretrizes do Partido Comunista Chinês. Esse partido seria o único partido existente no país e, portanto, possuiria o monopólio das decisões políticas, econômicas e civis, e teria sido o responsável pela implementação do "Estado Socialista de mercado". Nesse modelo de mercado, segundo a peticionária, o Estado continuaria a ter um papel decisivo e regulador, com estreita ligação entre o governo e as empresas, mantendo um controle que iria além da "ligação com os entes estatais, compreendendo também a gerência sobre todos os entes da sociedade, sendo públicos ou privados".
 

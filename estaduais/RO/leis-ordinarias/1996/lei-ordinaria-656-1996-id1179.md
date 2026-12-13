@@ -99,7 +99,7 @@ Art. 13-0 Tribunal de Justiça expedi ra ato disciplinando o recrutamento dos ju
 
 **Parágrafo único** - Poderá ainda recru tar juizes leigos e conciliadores voluntários, sem remunera ção, cujo exercício da função será considerado serviço públi co relevante.
 
-**Art. 14** - A remuneração dos Membros do Colégio Recursal, dos juizes leigos e conciliadores será fi xada pelo Tribunal de Justiça.
+**Art. 14** - A remuneração dos Membros do Colégio Recursal, dos juizes leigos e conciliadores será fixada pelo Tribunal de Justiça.
 
 **Art. 15** - Para atender os Juizados da Capital ficam criados cinco (5) cargos de escrivão, privati vos de bacharel em direito, cinco (5) cargos de secretário, cinco (5) cargos de chefe de cartório e trinta e cinco (35) cargos de técnicos judiciários.
 

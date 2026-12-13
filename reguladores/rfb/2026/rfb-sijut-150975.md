@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150975
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150975/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150975"
-sha256_texto: "3d816bcf100e99efa2552ff210be577b91d8ff4d90363ec89ecbee34b8be338a"
+sha256_texto: "ecad4fd533f6c68cebe194685b17cb2590c04b31c1c09674af03c7b9513bf179"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98136, de 23 de abril de 2026
@@ -69,7 +69,7 @@ Esta posição abrange um conjunto de produtos (com exceção dos que tenham car
 
 consistem em suspensões do produto ativo, em água ou em qualquer outro líquido (dispersões de DDT (ISO) (clofenotano (DCI), 1,1,1-tricloro-2,2-bis(p-clorofenil)etano) em água, por exemplo), ou em misturas de outras espécies. As soluções de produto ativo em solvente que não seja a água também se consideram preparações, como, por exemplo, uma solução de extrato de piretro (com exclusão do extrato de piretro de concentração- tipo), ou de naftenato de cobre em óleo mineral. [...] Os produtos da posição 38.08 são subdivididos como segue: [...] IV) Os desinfetantes Os desinfetantes são agentes que destroem de maneira irreversível as bactérias, vírus e outros microrganismos indesejáveis, que se encontram, geralmente, em objetos inanimados. Os desinfetantes utilizam-se, por exemplo, nos hospitais, para limpeza das paredes, etc., ou para a esterilização de instrumentos. Utilizam-se também na agricultura, para desinfecção de sementes, e na fabricação de alimentos para animais, a fim de combater microrganismos indesejáveis. Incluem-se neste grupo os produtos desinfetantes, bacteriostáticos e esterilizantes. [...] (Negritou-se)
 
-7. Confrontando o texto da posição 38.08 com as características e a função da preparação em análise, e levando em conta as orientações das Nesh acima reproduzidas, evidencia- se que a mercadoria é condizente com o conteúdo da citada posição, a qual desdobra-se nas seguintes aberturas em subposições de primeiro nível:
+7. Confrontando o texto da posição 38.08 com as características e a função da preparação em análise, e levando em conta as orientações das Nesh acima reproduzidas, evidencia-se que a mercadoria é condizente com o conteúdo da citada posição, a qual desdobra-se nas seguintes aberturas em subposições de primeiro nível:
 
 Inseticidas, rodenticidas, fungicidas, herbicidas, inibidores de germinação e reguladores de crescimento para plantas, desinfetantes e produtos 38.08 semelhantes, apresentados em formas ou embalagens para venda a retalho ou como preparações ou ainda sob a forma de artigos, tais como fitas, mechas e velas sulfuradas e papel mata-moscas. 3808.5 - Mercadorias mencionadas na Nota de subposições 1 do presente Capítulo: 3808.6 - Mercadorias mencionadas na Nota de subposições 2 do presente Capítulo: 3808.9 - Outros:
 

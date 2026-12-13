@@ -165,7 +165,7 @@ Sistema WaveWriter Alpha
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0893304255
 
-Vercise GENUS - Sistema de Estimulação Cerebral Profunda
+Vercise GENUS™ - Sistema de Estimulação Cerebral Profunda
 
 25351.793901/2021-14 / 10341350990
 
@@ -175,7 +175,7 @@ Vercise GENUS - Sistema de Estimulação Cerebral Profunda
 
 CENTRO AUDITIVO TELEX LTDA / 33.060.302/0001-04
 
-Audiômetro e Analisador de Aparelhos auditivos Callisto  II
+Audiômetro e Analisador de Aparelhos auditivos Callisto ™ II
 
 25351.639747/2021-36 / 10356029018
 

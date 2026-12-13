@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.°2.930, DE 29 DE AGOSTO DE 19 62. Autgriza o Poder Exooutivo a conog der pensao.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Poder Exocutivo autorizado a conceder una pensão de 0$ 2.000,00 (dole nil cruzeiros) e DeMa ria kartino de Castro Dias, viúva do exiservidor João Dias Jý nior.
 

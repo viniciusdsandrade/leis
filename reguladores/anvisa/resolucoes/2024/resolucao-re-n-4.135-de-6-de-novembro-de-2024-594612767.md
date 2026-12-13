@@ -71,6 +71,6 @@ Número do processo: 25351.559602/2021-52 ; Expediente: 4125857/21-1
 
 Código de Assunto: 11459 - Produto de Terapia Avançada - Anuência em processo de Dossiê de Produto de Terapia Celular Avançada com manipulação extensa por ORPC-DDCTA classe II
 
-Título do ensaio clínico: Fibroblastos alogênicos PneumoBlast para tratamento de SDRA associado a COVID-19
+Título do ensaio clínico: Fibroblastos alogênicos PneumoBlast™ para tratamento de SDRA associado a COVID-19
 
 Motivo: Conforme a Resolução de Diretoria Colegiada (RDC) n.º 204/2005, o prazo máximo permitido para arquivamento temporário e para resposta às exigências da Anvisa foi ultrapassado.

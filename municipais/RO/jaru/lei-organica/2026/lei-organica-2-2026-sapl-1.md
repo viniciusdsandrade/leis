@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jaru.ro.leg.br/norma/1"
 fonte_texto: "https://sapl.jaru.ro.leg.br/media/sapl/public/normajuridica/2026/1/lei-organica-1-1990-jaru-ro-consolidada-06-10-2025.pdf"
 sha256_fonte: "7907f6eb3afdf97b8a60c36ce24a819d208342c25e1f3c232740549f9ee399bd"
-sha256_texto: "5ea7edf90cfde3e6e8eb407b8db30c548ebee91b96b6f2f5f68e2b0aeb1956f8"
+sha256_texto: "4071efcf20d5ce7de3bd137550ecb98ac9f6be1f1a9c3473c7a8c0085e217ae8"
 baixado_em: "2026-10-15"
 ---
 
@@ -161,7 +161,7 @@ Os distritos e Subdistritos serão administrados por cidadãos nomeados pelo che
 
 Emenda à Lei Orgânica nº 18/2021)
 
-Art. 6ºOs administradores distritais perceberão, mensalmente, ajuda de custo e um pró- labore a título de representação, cuja soma não poderá exceder a 70% (setenta por cento) da remuneração total de qualquer título de Secretários Municipais.
+Art. 6ºOs administradores distritais perceberão, mensalmente, ajuda de custo e um pró-labore a título de representação, cuja soma não poderá exceder a 70% (setenta por cento) da remuneração total de qualquer título de Secretários Municipais.
 
 **§ 1º** O cargo de administrador distrital não integra o quadro de servidores municipais.
 
@@ -175,7 +175,7 @@ O Orçamento Municipal consignará verba específica para aplicação em cada Di
 
 **§ 1º** Essa verba será liberada em duodécimos mensais todos os dias 20 (vinte) de cada mês, ou no primeiro dia útil seguinte, e sua utilização será autorizada diretamente pelo Administrador Distrital, devendo a sua aplicação obedecer a legislação vigente no Município e que versa sobre administração patrimonial e financeira.(Revogado pela Emenda à Lei Orgânica nº 18/2021)
 
-**§ 2º** A verba referida neste artigo será empregada, além de despesas com a infra- estrutura da administração distrital, prioritariamente na realização de obras e melhoramentos nas vias públicas da sede distrital e na sede dos seus subdistritos, sempre que possível equitativamente distribuída entre estes, além da iluminação pública, abastecimento de água potável, saneamento básico, coleta de lixo domiciliar - hospitalar e industrial, educação e saúde e outros semelhantes, tendo em vista melhorar a qualidade de vida dos habitantes e suas famílias.(Revogado pela Emenda à Lei Orgânica nº 18/2021)
+**§ 2º** A verba referida neste artigo será empregada, além de despesas com a infra-estrutura da administração distrital, prioritariamente na realização de obras e melhoramentos nas vias públicas da sede distrital e na sede dos seus subdistritos, sempre que possível equitativamente distribuída entre estes, além da iluminação pública, abastecimento de água potável, saneamento básico, coleta de lixo domiciliar - hospitalar e industrial, educação e saúde e outros semelhantes, tendo em vista melhorar a qualidade de vida dos habitantes e suas famílias.(Revogado pela Emenda à Lei Orgânica nº 18/2021)
 
 **§ 3º** O administrador distrital, além de atender às demais prescrições desta Lei Orgânica, deve planificar e executar suas atribuições com a participação ou colaboração das entidades representativas da comunidade local, equacionando junto aos líderes e tendo em vista os recursos disponíveis, a solução prioritária das questões relacionadas com os setores
 
@@ -713,7 +713,7 @@ Lei Orgânica nº 18/2021)
 
 #### CAPÍTULO X DOS SERVIÇOS PÚBLICOS
 
-Art. 43Ao Município compete prover tudo que diz respeito ao seu peculiar interesse e bem- estar de sua população, cabendo-lhe, privativamente, dentre outras, as seguintes atribuições, no que diz respeito à execução de serviços públicos:
+Art. 43Ao Município compete prover tudo que diz respeito ao seu peculiar interesse e bem-estar de sua população, cabendo-lhe, privativamente, dentre outras, as seguintes atribuições, no que diz respeito à execução de serviços públicos:
 
 I - Disciplinar a utilização dos logradouros públicos no perímetro urbano;
 
@@ -1453,7 +1453,7 @@ XI - Perda ou suspensão dos direitos políticos.
 
 **§ 1º** No caso dos incisos I, II, III, VI, VII, X e XI, se a vaga se der antes de completados quatrocentos e cinqüenta dias de mandato, o fato será comunicado ao Juiz Eleitoral da Comarca, para que se proceda à nova eleição no prazo de trinta dias.
 
-**§ 2º** Ocorrendo a hipótese do inciso IV, procedendo laudo conclusivo de junta composta de três médicos designados respectivamente pela família do licenciado, pela Presidência da Câmara Municipal e pelo Líder da Bancada do Partido a que ele pertence ou tiver sido eleito, nesta ordem, atestando a impossibilidade de o Prefeito exercer o mandato, ou reassumi-lo; conforme o caso a Câmara Municipal, que, se estiver em recesso, será convocada extraordinariamente para esse fim, decretará o impedimento temporário do Prefeito, por prazo certo e determinado, não superior a cento e vinte dias, findo o qual persistindo a impossibilidade, converter-se-á o impedimento em vaga, para cujo preenchimento proceder- se-á nos termos dos §§ 1º e 3º deste artigo, segundo o que ocorrer.
+**§ 2º** Ocorrendo a hipótese do inciso IV, procedendo laudo conclusivo de junta composta de três médicos designados respectivamente pela família do licenciado, pela Presidência da Câmara Municipal e pelo Líder da Bancada do Partido a que ele pertence ou tiver sido eleito, nesta ordem, atestando a impossibilidade de o Prefeito exercer o mandato, ou reassumi-lo; conforme o caso a Câmara Municipal, que, se estiver em recesso, será convocada extraordinariamente para esse fim, decretará o impedimento temporário do Prefeito, por prazo certo e determinado, não superior a cento e vinte dias, findo o qual persistindo a impossibilidade, converter-se-á o impedimento em vaga, para cujo preenchimento proceder-se-á nos termos dos §§ 1º e 3º deste artigo, segundo o que ocorrer.
 
 **§ 3º** Vagando os cargos de Prefeito e Vice-Prefeito ou sendo seus titulares declarados impedidos, nos termos do inciso IV, se a ultima vaga se der após decorridos quatrocentos e cinquenta dias, ou mais, de mandato, far-se-á eleição pela Câmara, pelo voto favorável de dois terços de seus membros no prazo de trinta dias, depois de aberta a ultima vaga.
 
@@ -2273,7 +2273,7 @@ título, salvo para funções temporárias e de confiança, ou em virtudes de co
 
 **§ 1º** A infringência do que preceitua o "caput" deste artigo importará crime de responsabilidade, punível em cassação ou exoneração conforme o caso e, ainda o ressarcimento das perdas e danos decorrentes da cessão do servidor pelo tempo que o mesmo ficar à disposição dos órgãos enumerados.
 
-**§ 2º** Excluem-se do disposto neste artigo os servidores que tiverem que ausentar-se em missão autorizada, ou para realização de cursos de aperfeiçoamento, especialização, pós- graduação ou de aprimoramento profissional. (Revogado pela Emenda à Lei Orgânica nº 18/2021)
+**§ 2º** Excluem-se do disposto neste artigo os servidores que tiverem que ausentar-se em missão autorizada, ou para realização de cursos de aperfeiçoamento, especialização, pós-graduação ou de aprimoramento profissional. (Revogado pela Emenda à Lei Orgânica nº 18/2021)
 
 **Art. 145** No prazo de 180 (cento e oitenta) dias após a promulgação desta Lei Orgânica, o Prefeito enviará a Câmara Municipal projeto de código de Obras e de Posturas, que deverão ser votados 60 (sessenta) dias seguintes ao seu encaminhamento à Câmara Municipal.
 

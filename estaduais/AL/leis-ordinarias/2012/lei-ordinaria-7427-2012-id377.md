@@ -39,7 +39,7 @@ I- ser justificada por laudo do responsável técnico dos órgãos, canis e esta
 
 II- o laudo descrito no inciso I, nos casos em que se façam necessários para diagnóstico dos males, doenças graves e enfermidades infectocontagiosas, deverão ser precedidos de exame laboratorial;
 
-III- os documentos descritos nos incisos I e II deste artigo fi carão à disposição das entidades de proteção dos animais.
+III- os documentos descritos nos incisos I e II deste artigo ficarão à disposição das entidades de proteção dos animais.
 
 **Art. 5º** Caso o animal recolhido não se enquadre nas hipóteses em que é permitida a eutanásia, conforme disciplinado no art. 4º, ele permanecerá à disposição do seu proprietário ou cuidador pelo prazo de setenta e duas horas, oportunidade em que será esterilizado.
 

@@ -134,7 +134,7 @@ Sensores para monitoramento de débito cardíaco
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-BD Nexiva
+BD Nexiva™
 
 25351.328690/2010-51 / 10033430637
 

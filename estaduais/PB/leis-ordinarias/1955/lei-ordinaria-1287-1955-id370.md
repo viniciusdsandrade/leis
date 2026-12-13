@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAÍBA • SS EMBLEIA LEGISLATIVA João Pessoa, P. B. IEI N$ 1.287, DE 26 DE SETEMBRO DE 1955. Eleva a pensão de d. Hg ronite Lourenço de Albuquer- que e seus filhos menores.
+ESTADO DA PARAÍBA • SS EMBLEIA LEGISLATIVA João Pessoa, P. B. IEI N$ 1.287, DE 26 DE SETEMBRO DE 1955. Eleva a pensão de d. Hg ronite Lourenço de Albuquerque e seus filhos menores.
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo de Estado decreta e promulga a seguinte Lei:
 

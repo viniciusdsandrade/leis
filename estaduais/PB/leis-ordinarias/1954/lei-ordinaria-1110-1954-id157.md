@@ -23,7 +23,7 @@ O Presidente da Assenbléia faz saber que o Poder Legisla tivo do Estado decreta
 
 **Art. 18** - Fica concedida a pensão nensal de 0) 2.000,00 ( dois mil cruzeiros) a d. Maria de louries Costa de Iuna Freire, viú va do ex-deputado Juão Lolis de lama Freire, e de 6) 3.000,00 (três mil cruzeiros) sos seus filhos João, Jorge, Ronaldo, Roberto, Sér - 21o, Alexandre e Fernanda, enquanto subsistir a menoridade déstes.
 
-**Parágrafo único** - A beneficiária Fernanda somente perde- rá o direito à pensão prevista neste artigo se vier a contrair núp- cias•
+**Parágrafo único** - A beneficiária Fernanda somente perderá o direito à pensão prevista neste artigo se vier a contrair núpcias•
 
 **Art. 28** - O Governador do Estado abrirá, no corrente exercfeio, e crédito especial de l 25.000,00 (vinte e cinco mil cru zeiros), para atender à execução da presente le1.
 

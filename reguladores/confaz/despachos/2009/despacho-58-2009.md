@@ -52,7 +52,7 @@ CONVÊNIO ICMS 13/09 - **Altera oConvênio ICMS 126/98, que dispõe sobre conces
 
 CONVÊNIO ICMS 14/09 - Autorizao Distrito Federal a remitir o ICMS devido nas importações efetuadas peloMinistério da Justiça sob o amparo do PRONASCI e isenta essas operações.
 
-**CONVÊNIO ICMS 15/09 -** Alterao Convênio ICMS 147/08, que autoriza os Estados do Acre, Alagoas, Amapá,Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima eTocantins a conceder crédito presumido do ICMS na aquisição de equipamentoEmissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFDpara fins de substituição de equipamento sem requisito de MFD.
+**CONVÊNIO ICMS 15/09 -** Alterao Convênio ICMS 147/08, que autoriza os Estados do Acre, Alagoas, Amapá,Amazonas, Mato Grosso, Pará, Paraíba, Rio Grande do Norte, Rondônia, Roraima eTocantins a conceder crédito presumido do ICMS na aquisição de equipamentoEmissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFDpara fins de substituição de equipamento sem requisito de MFD.
 
 CONVÊNIO ICMS 16/09 - **Altera acláusula segunda e prorroga as disposições do Convênio ICMS 159/08, queautoriza os Estados da Bahia, Mato Grosso, Pernambuco, Rio Grande do Sul e SãoPaulo a reduzir a base de cálculo do ICMS nas saídas interestaduais deEtilenoglicol (MEG).**
 

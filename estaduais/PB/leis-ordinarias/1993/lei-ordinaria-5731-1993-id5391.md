@@ -23,7 +23,7 @@ O GOVE RNAD OR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legisla tivo dec
 
 Art. lQ - Fica reconh ecida de utilid ade públic a a Carava na da Frater nidad e Cristã com sede e foro nesta Capit al.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicaç ão.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
 
 **Art. 30** - Revog am-se as dispo sições em contr ário.
 

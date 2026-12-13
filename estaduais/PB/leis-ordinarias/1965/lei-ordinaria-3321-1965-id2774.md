@@ -21,7 +21,7 @@ LEI N.° 3.321 , de 3 de junho de 1965 Cria o Distrito de Camuru pim e dá outra
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado o Distrito Judiciário e Administrati- vo denominado Camurupim, no município de Rio Tinto, com sede no povoado de igual nome, que é elevado à categoria de Vila, e cujos limites são os seguintes
+**Art. 1º** - Fica criado o Distrito Judiciário e Administrativo denominado Camurupim, no município de Rio Tinto, com sede no povoado de igual nome, que é elevado à categoria de Vila, e cujos limites são os seguintes
 
 a) AO NORTE, começando na ponte da Caeira, segue pela estrada em demanda de Marcação, até atingir a bifurcação da estrada para Tramataía;
 

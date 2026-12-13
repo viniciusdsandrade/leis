@@ -41,7 +41,7 @@ d) ouro de 22 quilates;
 
 e) no anverso, em posição circular, será desenhado um ramo de guaraná e um de louro com a inscrição ao centro - MEDALHA RUY ARAÚJO;
 
-f) no verso, ao alto, a inscrição ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS. Ao centro a inscrição HONRA AO MÉRITO e espaço para a gra- vação do nome do agraciado, na parte inferior da mesma face.
+f) no verso, ao alto, a inscrição ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS. Ao centro a inscrição HONRA AO MÉRITO e espaço para a gravação do nome do agraciado, na parte inferior da mesma face.
 
 Parágrafo Único - A Medalha deverá ser usada na lapela, presa em fita dupla de gorgorão vermelho, com 2,5 cm de largura por 3,5 cm de comprimento. Para este fim terá um elo na parte superior que se prenderá à fita a qual será afixada por um grampo especial na lapela do condecorado.
 

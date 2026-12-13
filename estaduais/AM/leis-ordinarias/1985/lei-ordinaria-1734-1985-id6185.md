@@ -21,7 +21,7 @@ RESTRUTURA o Quadro de Pessoal Estatutário da Secretaria de estado da Fazenda q
 
 **Art. 1º** - O quadro de Cargos de Provimento Efetivo da Secretaria de Estado da Fazenda-SEFAZ, fica reestruturado na forma do Anexo I desta Lei, abrangendo o Grupo Atividade Fazendária-AF.
 
-**Parágrafo único** - 0 Grupo Atividade Fazendária, instituído nos termos desta Lei, compreende os cargos de provimento efeti-vo, constituídos de séries de classes, inerentes às atividades das diversas áreas da administração fazendária.
+**Parágrafo único** - 0 Grupo Atividade Fazendária, instituído nos termos desta Lei, compreende os cargos de provimento efetivo, constituídos de séries de classes, inerentes às atividades das diversas áreas da administração fazendária.
 
 **Art. 2º** - Os valores dos vencimentos são os estabelecidos no Anexo II, a vigorar a partir de 1º de outubro de 1985.
 
@@ -61,13 +61,13 @@ II - 50% (cinqüenta por cento) das vagas por servidores estaduais aprovados em 
 
 **Parágrafo único** - Nas hipóteses de extinção ou transformação anteriores a esta Lei, a correspondência será estabelecida por Decreto do Chefe do Poder Executivo, precedido de estudos dos órgãos competentes.
 
-**Art. 11** - Aos ocupantes de cargos de provimento efetivo, do Quadro de Pessoal da decretaria da Fazenda, no exercício efetivo de suas funções, será concedida a Gratificação de Produtivi-dade, instituída pela lei nº 972, de 30 de outubro de 1970, com as alterações introduzidas por esta Lei.
+**Art. 11** - Aos ocupantes de cargos de provimento efetivo, do Quadro de Pessoal da decretaria da Fazenda, no exercício efetivo de suas funções, será concedida a Gratificação de Produtividade, instituída pela lei nº 972, de 30 de outubro de 1970, com as alterações introduzidas por esta Lei.
 
 Parágrafo Único - A Gratificação a que se refere o “caput” deste artigo passa a denominar-se de Gratificação de Produtividade Fazendária-GPF e será regida nos termos da presente Lei,
 
 **Art. 12** - Observadas as disposições desta Lei, os critérios para aplicação dos pontos, destinados à percepção da Gratificação de Produtividade Fazendária-GPF, serão estabelecidos por Decreto do Poder Executivo, fixado o valor unitário do ponto em 0,02 (dois centésimos) da Unidade Básica de Avaliação-UBA.
 
-**Parágrafo único** - A Gratificação de Produtividade Fazendária será concedida na forma desta Lei, como estímulo à eficiên-cia fiscal individual e ao esforço coletivo dos funcionários fazendários, resultante do excesso de arrecadação própria de Tribu-tos Estaduais, medido em termo reais.
+**Parágrafo único** - A Gratificação de Produtividade Fazendária será concedida na forma desta Lei, como estímulo à eficiência fiscal individual e ao esforço coletivo dos funcionários fazendários, resultante do excesso de arrecadação própria de Tributos Estaduais, medido em termo reais.
 
 **Art. 13** - Fica criada a Reserva Técnica para Incentivo às Atividades Fazendárias-RIAF, destinada ao pagamento da Gratificação de Produtividade Fazendária, na parte relativa ao desempenho e esforço coletivo dos funcionários fazendários, e integrada dos seguintes recursos:
 
@@ -97,7 +97,7 @@ II - 20% (vinte por cento) do valor oriundo da arrecadação efetivamente verifi
 
 **Parágrafo único** - Os pontos excedentes acumulados durante o exercício serão utilizados para pagamento de prêmio especial, até o limite total de pontos a ser fixado no Regulamento desta Lei, vedada a sua transferência para o exercício seguinte.
 
-**Art. 19** - Somente farão jus à Gratificação de Produtividade Fazendária os funcionários ocupantes de cargos integrantes do Quadro de Pessoal Estatutário e em efetivo exercício na Secre-taria da Fazenda.
+**Art. 19** - Somente farão jus à Gratificação de Produtividade Fazendária os funcionários ocupantes de cargos integrantes do Quadro de Pessoal Estatutário e em efetivo exercício na Secretaria da Fazenda.
 
 **§ 1º** - Excluem-se da exigência estabelecida neste artigo, os funcionários efetivos da Secretaria nomeados para cargo em comissão na Administração Estadual, desde que tenham feito opção pelo vencimento do seu cargo efetivo, conforme a proporcionalidade estabelecida em Regulamento.
 
@@ -109,7 +109,7 @@ II - 20% (vinte por cento) do valor oriundo da arrecadação efetivamente verifi
 
 da Secretaria da Fazenda.
 
-**Art. 21** - Fica garantido aos ocupantes dos cargos de Auditor Tributário, Inspetor Fiscal, Piscai de Tributos Estaduais e Fiscal Auxiliar de Tributos Estaduais o pagamento da Gratificação de Produtividade Fazendária, até o limite de 1.600 (hum mil e seis centos) pontos, nos três meses seguintes, contados da data da publicação desta Lei, a ser definido por ato do Secretário de Estado da Fazenda, prazo era que se completam os elementos para aferi-ção de pontos com base na presente Lei.
+**Art. 21** - Fica garantido aos ocupantes dos cargos de Auditor Tributário, Inspetor Fiscal, Piscai de Tributos Estaduais e Fiscal Auxiliar de Tributos Estaduais o pagamento da Gratificação de Produtividade Fazendária, até o limite de 1.600 (hum mil e seis centos) pontos, nos três meses seguintes, contados da data da publicação desta Lei, a ser definido por ato do Secretário de Estado da Fazenda, prazo era que se completam os elementos para aferição de pontos com base na presente Lei.
 
 **Art. 22** - ...VETADO...
 

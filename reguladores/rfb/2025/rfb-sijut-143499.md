@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143499
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143499/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143499"
-sha256_texto: "0d57fdb6254a76fefcea3f14aad03c7b9298fc6d2b378252c7e6592490be39b4"
+sha256_texto: "f5adf2185bb01a82cb46f0d5e91bb594eac63e4fb26f624fbd5bab67917f9bfc"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4012, de 26 de março de 2025
@@ -115,7 +115,7 @@ art 1° da Lei n° 11.482, de 31 de maio de 2007; arts. 45, inciso I, 620 e 628 
 
 Os arts. 38, 45, 106, 109, 110, 111, 620, 628 e 640 do RIR/1999, invocados nas Soluções de Consulta Cosit a que se vincula a presente decisão, correspondem aos arts. 34, 38, 118, 120, 121, 122, 677, 685 e 702 do vigente Decreto n° 9.580, de 22 de novembro de 2018, que aprovou o atual Regulamento do Imposto sobre a Renda (RIR/2018) e substituiu aqueloutro.
 
-de 1988, desde que recebidos acumuladamente e correspondentes a anos- calendário anteriores.
+de 1988, desde que recebidos acumuladamente e correspondentes a anos-calendário anteriores.
 
 6. Por outro lado, a mencionada Solução de Consulta Cosit n° 155, de 2014, preconiza: ASSUNTO: IMPOSTO SOBRE A RENDA DE PESSOA FÍSICA - IRPF HONORÁRIOS ADVOCATÍCIOS. AÇÃO RELATIVA A RENDIMENTOS DE PERÍODOS ANTERIORES. O rendimento auferido a título de honorários advocatícios pela atuação em ação cuja sentença originou o recebimento acumulado, pelo cliente, de benefícios previdenciários de exercícios anteriores é tributável na fonte, no mês do recebimento, com a aplicação da tabela progressiva do mesmo mês, e na declaração de ajuste. Dispositivos Legais: art. 12-A Lei n° 7.713, de 1988; art. 44 da Lei n° 12.350, de 2010; arts. 38, parágrafo único, 45, I, 106, 110, 111 e 640 do Decreto n° 3.000, de 1999 (RIR/99).
 

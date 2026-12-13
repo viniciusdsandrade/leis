@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI N° 1.711, DE 23 DE ABRIL DE 1957. Concede pensão a D. Mau- tilia Pereira de Araujo.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica concedida a D. Nautília Pereira de Araú- Jo, viúva do ex-Agente Fiscal Francisco Virgolino de Sousa, uma pen são mensal de $ 1.500,00 (hum mil e quinhentos cruzeiros).
 

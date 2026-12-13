@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Decreto Legislativo"
 numero: "83"
 data: 2025-09-30
-ementa: "Concede a comenda Orgulho de Roraima <em>in memoriam</em> ao senhor Manoel Rodrigues Bezerra."
+ementa: "Concede a comenda Orgulho de Roraima in memoriam ao senhor Manoel Rodrigues Bezerra."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.rr.leg.br/norma/5062"

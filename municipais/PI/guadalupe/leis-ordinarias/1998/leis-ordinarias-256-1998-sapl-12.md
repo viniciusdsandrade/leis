@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/12"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/366/text"
 sha256_fonte: "0b20b94e8224a1138a84a103841349a07e5441de8eedc2413e292ba1ab5406fd"
-sha256_texto: "ede4425a08c557a12afb5ad81da58c7263e9917c5b2b8298805cbc352440db79"
+sha256_texto: "7b6129889aa53551362c09a8ea15106519fa33d8d8e1ab45a3aebcfcac276cbd"
 capturado_em_fonte: "2026-10-28T12:55:56.221765-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -24,7 +24,7 @@ revogada: null
 Dá nome ao Centro Integrado de Educação Física.
 
 
-O PREFEITO MUNICIPAL DE GUADALUPE, ESTADO DO PIAUÍ, faço saber que a Camara Municipal de Guadalupe, a- provou e eu sanciono a seguinte lei.
+O PREFEITO MUNICIPAL DE GUADALUPE, ESTADO DO PIAUÍ, faço saber que a Camara Municipal de Guadalupe, aprovou e eu sanciono a seguinte lei.
 
 
 Art. 1º.

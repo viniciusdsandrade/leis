@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.conceicaodocoite.ba.leg.br/norma/607"
 fonte_texto: "https://sapl.conceicaodocoite.ba.leg.br/ta/255/text"
 sha256_fonte: "f0294e6318cf4d599bb7648ddecc3420d903f701b757a90baf225ffda6651e20"
-sha256_texto: "1d3c36f86e69706338e47699a2cf3c91c6c7a6804610843f2f550c3472ef2132"
+sha256_texto: "9d59018e16b51c01fff43f44b9447f5f4aad351c4481761f8fc690573c567d91"
 capturado_em_fonte: "2026-10-27T23:20:20.683451-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -38,7 +38,7 @@ A coleta, transporte e destino de resíduos sólidos hospitalares no Municipio, 
 
 Art. 2º.
 
-Considerem-se reslduos sõlidos-hospitalares, para os fins desta Lei, aqueles declaradamente contagiados ou suspeitos de contaminação provenientes de estabelecimentos bospitalares, maternidades, casas de saúde, prontos-socorros, ambulatórios, sanatóiios, clinicas, neciotéiios, centros de saúde, bancos de sangue, consultórios médicos e odontológicos, dlinicas veterinárias, laboratórios, farmácias, drogarias e congêne-res, atendendo à seguinte classificação:
+Considerem-se reslduos sõlidos-hospitalares, para os fins desta Lei, aqueles declaradamente contagiados ou suspeitos de contaminação provenientes de estabelecimentos bospitalares, maternidades, casas de saúde, prontos-socorros, ambulatórios, sanatóiios, clinicas, neciotéiios, centros de saúde, bancos de sangue, consultórios médicos e odontológicos, dlinicas veterinárias, laboratórios, farmácias, drogarias e congêneres, atendendo à seguinte classificação:
 
 
 I –

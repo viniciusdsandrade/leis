@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/37032"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37032/37032_texto_integral.pdf"
 sha256_fonte: "248f6c899fc0058e20cb4f39b3edf64a39536e484b8f9f72831bd3b039b0f689"
-sha256_texto: "905225e8003dc1278242e1998bcbc2f5d3adec54e1770d6f8733b35b44fc2b7d"
+sha256_texto: "56d974a7fa1be67747da29412ff4e54a7a3d684ab72598d63c1b24ea5271a011"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 2º** Os postes serão adaptados para receber diretamente pinturas contendo dizeres a respeito do nome da via pública, o bairro local e o respectivo código de endereçamento postal.
 
-**Art. 3º** A Prefeitura Municipal, por seu órgão competente, estabelecerá quais os postes de iluminação que receberão os nomes da via pública, devendo, preferencialmente, constar nos postes do início e nos do ﬁm da via pública e nos situados nas esquinas.
+**Art. 3º** A Prefeitura Municipal, por seu órgão competente, estabelecerá quais os postes de iluminação que receberão os nomes da via pública, devendo, preferencialmente, constar nos postes do início e nos do fim da via pública e nos situados nas esquinas.
 
 **Art. 4°** O Poder Executivo regulamentará a presente Lei no que couber.
 

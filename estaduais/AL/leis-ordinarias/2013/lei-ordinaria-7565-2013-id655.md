@@ -19,7 +19,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** Fica instituído o “PLANO ESTADUAL DE ENFRENTAMENTO À VIOLÊNCIA SEXUAL INFANTO-JUVENIL”, constituído por um conjunto de princípios, objetivos e eixos estratégicos consubstanciados em metas e ações para serem implementadas no período de 2013-2016, no Estado de Alagoas, com o objetivo de prevenir a violência sexual contra crianças e adolescentes, bem como de assisti-los quando forem vitimados sexualmente, na forma dos Anexos I e II desta Lei.
 
-**Art. 2º** O Estado celebrará convênios com Municípios e entidades não- governamentais para a consecução do Plano de Enfrentamento à Violência Sexual Infanto- Juvenil, competindo:
+**Art. 2º** O Estado celebrará convênios com Municípios e entidades não-governamentais para a consecução do Plano de Enfrentamento à Violência Sexual Infanto- Juvenil, competindo:
 
 I – aos Municípios:
 
@@ -41,7 +41,7 @@ LEI Nº 7.565, DE 9 DE DEZEMBRO DE 2013.
 
 ## ANEXO I
 
-PLANO ESTADUAL DE ENFRENTAMENTO À VIOLÊNCIA SEXUAL INFANTO- JUVENIL (2013/2016)
+PLANO ESTADUAL DE ENFRENTAMENTO À VIOLÊNCIA SEXUAL INFANTO-JUVENIL (2013/2016)
 
 1. DOS PRINCÍPIOS ESTRATÉGICOS:
 
@@ -169,6 +169,6 @@ Metas Ações Prazo Responsáveis Parceiros 1.1. Fortalecimento de ações de mo
 
 Metas Ações Prazo Responsáveis Parceiros SEE, SEADES, 1.1. Sensibilização das organizações para garantia SEMCDH/SPCA CEDCA, CEAS,ONGs, OGs e da participação dos adolescentes e jovens nos 2013 - 2016 Universidade Rede de Combate espaços de discussão e formulação de políticas. (Observatórios Juvenis) SEE, 1.2. Realização de encontros estadual, regionais e ONGs, OGs, CEDCA, SECULT 1. Assegurar a participação de 2013 - 2016 SEMCDH/SPCA, municipais sobre o tema da violência sexual. e Rede de Combate adolescentes e jovens nos SEADES espaços de formulação e controle SEE, de políticas públicas na área da 1.3. Criação e fortalecimento dos espaços de SEMCDH/SPCA, ONGs, OGs, CEDCA, e Rede criança, adolescentes e jovens. protagonismo infanto-juvenil (grêmios/redes/ 2013 - 2016 SEADES e de Combate fóruns). Prefeituras SEE, SEADES, 1.4. Implantação de projetos para adolescentes e SEMCDH/SPCA, ONGs, OGs, CEDCA, CEAS, jovens multiplicadores para a prevenção e o Universidade Agências de Cooperação, enfrentamento da violência sexual, envolvendo 2013 - 2016 (Observatórios Fundações e Iniciativa Privada diferentes expressões culturais. Juvenis)
 
-Elaboração do Plano:  Governo Estadual;  Governos Municipais;  Conselho Estadual dos Direitos da Criança e do Adolescente;  Conselho Estadual de Assistência Social;
+Elaboração do Plano: ➢ Governo Estadual; ➢ Governos Municipais; ➢ Conselho Estadual dos Direitos da Criança e do Adolescente; ➢ Conselho Estadual de Assistência Social;
 
- Comitê Estadual para o Enfrentamento da Violência Sexual Infanto-Juvenil; e  Comitê Estadual do Pacto "Um Mundo para a Criança e o Adolescente do Semi-Árido".
+➢ Comitê Estadual para o Enfrentamento da Violência Sexual Infanto-Juvenil; e ➢ Comitê Estadual do Pacto "Um Mundo para a Criança e o Adolescente do Semi-Árido".

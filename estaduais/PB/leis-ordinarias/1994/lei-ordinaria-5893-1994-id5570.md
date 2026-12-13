@@ -21,7 +21,7 @@ CRIA o ~!UNIClPIO DE ~!ATINHAS E DÁ OU TRAS PROVID ENCIAS .
 
 o GOVERNADOR 00 ESTADO DA PA l;:'AiBA: Joél(,'O sa ber que o Poder Legis lat ivo decreta e "u sanciono il segu inte Lei,
 
-Art . 19 - Pica criado o Munic i pio de Matinhas , des- membrado do Municipio de Alagoa Nova, tendo por sede o povoado de i gual nome, elevado à categoria de cidade.
+Art . 19 - Pica criado o Munic i pio de Matinhas , desmembrado do Municipio de Alagoa Nova, tendo por sede o povoado de i gual nome, elevado à categoria de cidade.
 
 Par~grafo 6nico - Os lim~tes do Municipio de Mat i- nhas são os seguintes:
 
@@ -47,7 +47,7 @@ Art . 39 - A instalação do Municipio dar - se-á em 19 de Janei ro, com a poss
 
 **Art. 49** - Esta Lei entra em vigor na da ta de sua publicação .
 
-**Art. 59** - Revogam- se as disposições em con - trári o.
+**Art. 59** - Revogam-se as disposições em con - trári o.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 29 de abril de 1994; 1069 da Proclamação da Repú - blica.
 

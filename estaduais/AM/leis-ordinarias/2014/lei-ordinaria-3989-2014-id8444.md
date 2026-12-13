@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "3989"
 data: 2014-01-15
-ementa: "DISPÕE sobre limpeza e inspeção de ar- condicionado central, na forma que menciona."
+ementa: "DISPÕE sobre limpeza e inspeção de ar-condicionado central, na forma que menciona."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/8444"
@@ -17,7 +17,7 @@ PODER LEGISLATIVO
 
 LEI Nº 3989 de 15/01/2014
 
-DISPÕE sobre limpeza e inspeção de ar- condicionado central, na forma que menciona.
+DISPÕE sobre limpeza e inspeção de ar-condicionado central, na forma que menciona.
 
 **Art. 1.º** É obrigatória a realização anual de limpeza geral nos aparelhos de ar-condicionado e nos dutos de sistemas de ar refrigerado central, de todos os prédios públicos e comerciais do Estado do Amazonas.
 

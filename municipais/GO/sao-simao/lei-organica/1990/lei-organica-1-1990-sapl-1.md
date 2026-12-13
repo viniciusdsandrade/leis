@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saosimao.go.leg.br/norma/1"
 fonte_texto: "https://sapl.saosimao.go.leg.br/media/sapl/public/normajuridica/1990/1/leiorganicasaosimao.pdf"
 sha256_fonte: "8b22c7fa9d15057e4a57d02197096578ae26b680654a40a281235a2a91e85423"
-sha256_texto: "9107cfc0fcbae3d0cc1532ec40047545ae16942431bf2fabff55c335152acf14"
+sha256_texto: "43a033527b75da0b54fb9a51287125f53086b29aa4a4a6ed7386c34824a1b21c"
 baixado_em: "2026-10-16"
 ---
 
@@ -251,13 +251,13 @@ XVIII - concessão de título de cidadania e prestação de homenagens a pessoa 
 
 Art. 18- Compete privativamente à Câmara Municipal:
 
-I - receber o compromisso dos Vereadores, do Prefeito e do Vice-Prefeito e dar- lhes posse;
+I - receber o compromisso dos Vereadores, do Prefeito e do Vice-Prefeito e dar-lhes posse;
 
 II - legislar sobre sua organização, funcionamento e política, respeitadas a Constituição Estadual e a Constituição Federal, criação e provimento dos cargos de sua estrutura organizacional, respeitadas as regras concernentes a remuneração e limites de dispêndios com pessoal expressas no art.37, inciso XI, e art. 169 da Constituição Federal;
 
 III - eleger sua Mesa e constituir suas comissões, assegurando, tanto quanto possível representação dos partidos políticos que participem da Câmara;
 
-IV - fixar, com observância do disposto no inciso V do art. 29 da Constituição Federal e no art. 68 da Constituição Estadual a remuneração do Prefeito, do Vice- prefeito e dos Vereadores, bem como a verba de representação do Presidente da Câmara Municipal;
+IV - fixar, com observância do disposto no inciso V do art. 29 da Constituição Federal e no art. 68 da Constituição Estadual a remuneração do Prefeito, do Vice-prefeito e dos Vereadores, bem como a verba de representação do Presidente da Câmara Municipal;
 
 V - conceder licenças;
 
@@ -465,7 +465,7 @@ Art.32- Vagando os cargos de Prefeito e Vice-Prefeito, far-se-á eleição noven
 
 **§ 1º** - Ocorrendo a vacância no terceiro ano de período de governo, a eleição para ambos os cargos será feita trinta dias depois de aberta a última vaga, pela Câmara Municipal, na forma da lei.
 
-**§ 2º** - Ocorrendo a vacância no último ano do período de governo, serão, sucessivamente, chamados para exercer o cargo de Prefeito, o Presidente e o Vice- presidente da Câmara.
+**§ 2º** - Ocorrendo a vacância no último ano do período de governo, serão, sucessivamente, chamados para exercer o cargo de Prefeito, o Presidente e o Vice-presidente da Câmara.
 
 **Art.33** - Perderá o mandato o Prefeito que assumir outro cargo ou função na administração pública, ressalvada a posse em virtude de concurso público e observando o disposto nesta Lei, ou que se ausentar do Município sem licença da Câmara Municipal, por período superior a quinze dias.
 
@@ -645,7 +645,7 @@ d) livros, jornais, periódicos e o papel destinado à sua impressão.
 
 **Art.47** - É vedado ao Município:
 
-I - instituir tributo que não seja uniforme em todo o seu território ou que implique distinção ou preferência em relação a distritos, em detrimento de outro, admitida a con- cessão de incentivos fiscais destinados a promover i equilíbrio de desenvolvimento sócio-econômico entre diferentes regiões do Município;
+I - instituir tributo que não seja uniforme em todo o seu território ou que implique distinção ou preferência em relação a distritos, em detrimento de outro, admitida a concessão de incentivos fiscais destinados a promover i equilíbrio de desenvolvimento sócio-econômico entre diferentes regiões do Município;
 
 II - instituir isenções de tributos da competência de outros municípios.
 
@@ -779,7 +779,7 @@ II - a realização de despesas ou a assunção de obrigações diretas que exce
 
 III - a realização de operações de créditos que excedam o montante das despesas de capital, ressalvadas as autorizada mediante créditos suplementares ou especiais com finalidade precisava, aprovados pelo Poder Legislativo por maioria absoluta;
 
-IV - a vinculação de receita de imposto a órgãos, fundo ou despesas, ressalvadas a destinação de recursos para manutenção e desenvolvimento de ensino, como determi- nado pelo art. 212, e a prestação de garantias às de créditos por antecipação da receita, previstas no art. 165,8, ambos da Constituição Federal;
+IV - a vinculação de receita de imposto a órgãos, fundo ou despesas, ressalvadas a destinação de recursos para manutenção e desenvolvimento de ensino, como determinado pelo art. 212, e a prestação de garantias às de créditos por antecipação da receita, previstas no art. 165,8, ambos da Constituição Federal;
 
 V - a abertura de créditos suplementar ou especial sem prévia autorização legislativa e sem indicação dos recursos correspondentes;
 
@@ -959,11 +959,11 @@ Parágrafo Único - A lei estabelecerá diretrizes tomando por base, principalme
 
 **§ 1º** - O Município protegerá o pequeno produtor e o abastecimento alimentar, facilitando a comercialização direta entre produtores e consumidores, competindo-lhe:
 
-I - o aumento de produção e a fixação do homem no campo, através de extensão rural e da melhoria das condições de vida, aos pequenos e médios produtores, aos traba- lhadores rurais, suas famílias e suas organizações;
+I - o aumento de produção e a fixação do homem no campo, através de extensão rural e da melhoria das condições de vida, aos pequenos e médios produtores, aos trabalhadores rurais, suas famílias e suas organizações;
 
 II - o desenvolvimento de todas as áreas de produção compatibilizando-as com a preservação do meio ambiente e conservação do solo;
 
-III - a implantação e o aperfeiçoamento de sistemas de produção consorciada e integrada, além de desenvolver técnicas e métodos alternativos do aumento da produ- tividade pelo estímulo à adubação orgânica e controle biológico de pragas e doenças;
+III - a implantação e o aperfeiçoamento de sistemas de produção consorciada e integrada, além de desenvolver técnicas e métodos alternativos do aumento da produtividade pelo estímulo à adubação orgânica e controle biológico de pragas e doenças;
 
 IV - o abastecimento interno de produtos básicos para a alimentação;
 
@@ -1111,9 +1111,9 @@ a) que tenham sua produção voltada para mercado interno, em particular aquelas
 
 b) que promovam pesquisa e experiência no âmbito da medicina preventiva e que produzam equipamentos especializados destinados ao uso das pessoas portadoras de deficiências;
 
-c) que promovam pesquisas tecnológicas voltada para o desenvolvimento de métodos e técnicas apropriadas à geração, interpretação e aplicação de dados geológico- geotécnicos;
+c) que promovam pesquisas tecnológicas voltada para o desenvolvimento de métodos e técnicas apropriadas à geração, interpretação e aplicação de dados geológico-geotécnicos;
 
-III - as empresas públicas e sociedades de economia mista cujos investimentos em pesquisa científica e criação de tecnologia se necessários e relevantes ao desenvolvi- mento socioeconômico do Município.
+III - as empresas públicas e sociedades de economia mista cujos investimentos em pesquisa científica e criação de tecnologia se necessários e relevantes ao desenvolvimento socioeconômico do Município.
 
 #### CAPÍTULO VIII - DA SAÚDE, DA ASSISTÊNCIA E DA PREVIDÊNCIA SOCIAL
 
@@ -1195,7 +1195,7 @@ I - cobertura dos eventos de maternidade e paternidade, doença, invalidez, mort
 
 II - proteção à maternidade, especialmente a gestante;
 
-III - pensão por morte do segurado, homem mulher, ao cônjuge ou companheiro e dependentes, obedecido o disposto no 4o, deste artigo e no art. 202, da Constituição Fe- deral;
+III - pensão por morte do segurado, homem mulher, ao cônjuge ou companheiro e dependentes, obedecido o disposto no 4o, deste artigo e no art. 202, da Constituição Federal;
 
 **§ 1º** - É assegurado o reajustamento dos benefícios para preserva-lhes, em caráter permanente, o valor real conforme critérios definidos em lei.
 
@@ -1249,7 +1249,7 @@ Parágrafo Único - É vedada a criação de animais de grande porte nas chácar
 
 Ari. 104 - Fica instituído como Patrimônio Público Municipal as Cataratas do rio Claro situadas no Distrito de Itaguaçu.
 
-Parágrafo Único - Somente através de plebiscito promovido entre os eleitores da comunidade distrital, admitir-se-á, por necessidade pública da União, a extinção das Ca- taratas referidas neste artigo.
+Parágrafo Único - Somente através de plebiscito promovido entre os eleitores da comunidade distrital, admitir-se-á, por necessidade pública da União, a extinção das Cataratas referidas neste artigo.
 
 ATO DAS DISPOSIÇÕES TRANSITÓRIAS
 

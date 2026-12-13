@@ -185,7 +185,7 @@ VI – executar o Programa de Educação Fiscal;
 
 VII - elaborar e avaliar programas e campanhas concernentes à matéria fiscal; e
 
-VIII – prestar informações e emitir pareceres técnicos em assuntos econômico- fiscais.
+VIII – prestar informações e emitir pareceres técnicos em assuntos econômico-fiscais.
 
 ###### Subseção IV Da Assessoria de Planejamento e Orçamento
 
@@ -625,7 +625,7 @@ II – definir e supervisionar os padrões de atendimento e tele-atendimento ao 
 
 I - assessorar o Diretor do Departamento de Comunicação na supervisão e coordenação das atividades desenvolvidas pelo Departamento; e
 
-II – elaborar normas relativas aos padrões de comunicação, atendimento e tele- atendimento da Secretaria Executiva de Fazenda.
+II – elaborar normas relativas aos padrões de comunicação, atendimento e teleatendimento da Secretaria Executiva de Fazenda.
 
 ###### Subseção II Da Assessoria de Apoio Administrativo
 

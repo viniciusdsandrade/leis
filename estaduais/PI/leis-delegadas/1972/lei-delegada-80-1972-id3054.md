@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "80"
 data: 1972-05-16
-ementa: "TRANSFORMA EM AUTARQUIA O DEPARTAMENTO ESTADUAL DE TRÂNSITO &#8211; DETRAN, DISPÕE SOBRE SUA ORGANIZAÇÃO E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "TRANSFORMA EM AUTARQUIA O DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN, DISPÕE SOBRE SUA ORGANIZAÇÃO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3054"
@@ -23,9 +23,9 @@ Lei delegadagade 16 de muco de 1912 ESTADOs Transfosforma em AUTARQUIA o Depar t
 
 **Art. 3º** - A Secretaria da Justiça e Segurança Pública exercerá contro le programático sobre o DETRAN, supervisionando seu comportamento atráves de:
 
-I - Designação de representante da Secretaria para o Conselho de Con- trole do DETRAN;
+I - Designação de representante da Secretaria para o Conselho de Controle do DETRAN;
 
-II - Exame de relatório, boletins de serviço e informações, que permi- tam ao Secretário verificar as atividades da AUTARQUIA e a execução do seu orçamento-programa e da programação financeira, a serem aprovados pelo Go - vernador do Estado;
+II - Exame de relatório, boletins de serviço e informações, que permitam ao Secretário verificar as atividades da AUTARQUIA e a execução do seu orçamento-programa e da programação financeira, a serem aprovados pelo Go - vernador do Estado;
 
 III - Proposição ao Governador, do orçamento-programa e da programação - financeira da AUTARQUIA;
 
@@ -81,7 +81,7 @@ VI - Fixação de critérios para os gastos com divulgação, publici dade e rel
 
 VII - Realização de auditagem e avaliação periodica de rendimento e produtividade dos serviços do órgão.
 
-**Art. 4°** : O DETRAN tem por finalidade disciplinar e fiscalizar' os serviços de trânsito e o tráfego no âmbito de competência do Esta- do, bem como a fiscalização dos transportes coletivos intermunicipais.
+**Art. 4°** : O DETRAN tem por finalidade disciplinar e fiscalizar' os serviços de trânsito e o tráfego no âmbito de competência do Estado, bem como a fiscalização dos transportes coletivos intermunicipais.
 
 **Art. 5°** - Compete ao DETRAN:
 
@@ -89,7 +89,7 @@ I - Cumprir e fazer cumprir a legislação de trânsito, aplicando as sanções 
 
 II - Comunicar ao Departamento Nacional de Trânsito e a outros - órgãos públicos interessados, a cassação de documentos de habilitação; bem como lhes prestar outras informações para impedir que os proibidos de conduzir veículos, em sua Jurisdição, venham fazê-lo em outra;
 
-III - Autorizar a realização de provas esportivas, inclusive ensa- ios e testes, nas vias e logradouros públicos;
+III - Autorizar a realização de provas esportivas, inclusive ensaios e testes, nas vias e logradouros públicos;
 
 IV - Arbitrar a caução ou a fiança, ou o seguro a favor de tercei ros, no caso de ítem anterior;
 
@@ -121,13 +121,13 @@ do DETRAN, compondo-se de:
 
 I - Um Representante da Secretaria da Justiça e Segurança Públi ca, que será o seu Presidente; ¿ - Um Representante da Secretaria da Fazenda; e, 3 - Um Representante do Departamento de Serviços Urbanos da Pre feitura Municipal (DSU) CAPITULO III DA DISTRIBUIÇÃO DE COMPETÊNCIA
 
-**Art. 11** - O Diretor Geral do DETRAN é o responsável direto peda administração, instrução, disciplina, produção e produtividade da Au tarquia, competindo-lhe adotar as providências que se fizerem necessá- rias para a realização dos objetivos da entidade que represente. . Art. 12 - Compete ao Diretor Geral, especialmente:
+**Art. 11** - O Diretor Geral do DETRAN é o responsável direto peda administração, instrução, disciplina, produção e produtividade da Au tarquia, competindo-lhe adotar as providências que se fizerem necessárias para a realização dos objetivos da entidade que represente. . Art. 12 - Compete ao Diretor Geral, especialmente:
 
 a) Dirigir todas as entidades do DETRAN e representá-las ativa e passivamente;
 
-b) Submeter ao Conselho de Controle, até o dia 20 de mês se: - guinte ao vencido, os balancetes mensais, e ao Tribunal de Contas, no final de cada exercício financeiro, a prestação de contas anual, acom- panhadas, num e noutro caso, das informações necessárias e dos documen tos que lhe forem solicitados pelos mensionados órgãos, fazendo-o semp pre por intermédio da Secretaria da Justiça e Segurança Pública;
+b) Submeter ao Conselho de Controle, até o dia 20 de mês se: - guinte ao vencido, os balancetes mensais, e ao Tribunal de Contas, no final de cada exercício financeiro, a prestação de contas anual, acompanhadas, num e noutro caso, das informações necessárias e dos documen tos que lhe forem solicitados pelos mensionados órgãos, fazendo-o semp pre por intermédio da Secretaria da Justiça e Segurança Pública;
 
-c) Encaminhar à apreciação do Conselho de Coordenação Adminis- trativa as propostas orçamentá rias e de programação financeira, e em seguida ao Secretário da Justiça e Segurança Pública, para supervisão' e encaminhamento ao Governo do Estado;
+c) Encaminhar à apreciação do Conselho de Coordenação Administrativa as propostas orçamentá rias e de programação financeira, e em seguida ao Secretário da Justiça e Segurança Pública, para supervisão' e encaminhamento ao Governo do Estado;
 
 d) Submeter ao Conselho de Coordenação Administrativo outras ' matérias deferidas à competencia desse órgão, bem como quaisquer assun tos que julgar conveniente:
 
@@ -135,7 +135,7 @@ e) Autorizar pagamentos, aquisição de materiais e alienação de bens consider
 
 f) Movimentar contas bancárias, em conjunto com o Diretor Admin nistrativo e o Chefe da Divisão de Contabilidade e Finanças;
 
-g) Presidár as reuniões do Conselho de Coordenação Administra tiva e comparecer, quando solicitado, às reuniões do Conselho de Con- trole; • h) Admitir e dispensar servidores sujeitos ao regime de legisla ção trabalhista, aplicando-lhes penalidades, decidindo quaisquer ques- tões pertinentes a relação de emprego;
+g) Presidár as reuniões do Conselho de Coordenação Administra tiva e comparecer, quando solicitado, às reuniões do Conselho de Controle; • h) Admitir e dispensar servidores sujeitos ao regime de legisla ção trabalhista, aplicando-lhes penalidades, decidindo quaisquer questões pertinentes a relação de emprego;
 
 i) Delegar atribuições, de acordo com o que dispuser o Regulamen to; e,
 
@@ -167,7 +167,7 @@ f) Comunicar ao Diretor Geral, por escrito, quaisquer irregula ridades verificad
 
 **Art. 17** - As deliberações do Conselho de Controle serão tomadas por maioria de votos.
 
-**Art. 18** - A Conselho de Coordenação Administrativa compete es- pecialmente:
+**Art. 18** - A Conselho de Coordenação Administrativa compete especialmente:
 
 a) Por iniciativa do Diretor Geral, encaminhada ao Secretário da Justiça e Segurança Pública, serão propostas a criação, extinção e alteração de cargos, fixação dos respectivos salários, gratificações' e outras vantagens do quadro de pessoal do DETRAN, bem como a extin - ção, criação e transformação de Secção em Setores, ou de Setores em em Secções, de acordo com as necessidades do serviço, ficando tais -
 
@@ -179,11 +179,11 @@ c) Baixar e rever normas gerais aplicáveis à AUTARQUIA, respeitados os princip
 
 d) Deliberar sobre a proposta orçamentária anual apresentada pelo' Diretor Geral;
 
-e) Deliberar sobre os programas de trabalho do DETRAN e suas deli- berações;
+e) Deliberar sobre os programas de trabalho do DETRAN e suas deliberações;
 
 f) Autorizar a colaboração de convênios, ajustes e contratos; • g) Exercer outras atribuições previstas no Regulamento.
 
-**Art. 19** - As deliberações do Controle de Coordenação Administrati- va serão tomadas por maioria de votos, desde que estejam presentes, pelo' menos, metade e mais um dos seus membros, cabendo ao Presidente, além do voto de quantidade, o de desempate.
+**Art. 19** - As deliberações do Controle de Coordenação Administrativa serão tomadas por maioria de votos, desde que estejam presentes, pelo' menos, metade e mais um dos seus membros, cabendo ao Presidente, além do voto de quantidade, o de desempate.
 
 **Parágrafo único** - A estrutura e as atribuições dos demais órgãos - do DETRAN serão em regulamento e normas regimentais. CAPITULO V DA RECEITA
 
@@ -225,13 +225,13 @@ ARt. 23 - O pessoal do DETRAN será organizado em QUADRO, aprovado por Decreto d
 
 **Art. 24** - Fica criada junto ao DETRAN a Junta Administrativa de - Recursos de Informações (JARI), nos termos dos arts. 112 e 115 da Lei nº 5.100, de 21/09/1966 (Código Nacional de Trânsito), combinado com a Reso lução 408/68 do CONSELHO NACIONAL DE TRÂNSITO.
 
-**Parágrafo único** - Funcinará no DETRAN a junta Administrativa de Re cursos de Infrações (JARI) composta de três (3) membros com suplentes em igual número, todos com um (1) ano de mandato, designados, pelo Governa- dor do Estado, é representarão, respectivamente, o Conselho Estadual de Trãnsito, o DETRAN e os Condutores de Veiculos.
+**Parágrafo único** - Funcinará no DETRAN a junta Administrativa de Re cursos de Infrações (JARI) composta de três (3) membros com suplentes em igual número, todos com um (1) ano de mandato, designados, pelo Governador do Estado, é representarão, respectivamente, o Conselho Estadual de Trãnsito, o DETRAN e os Condutores de Veiculos.
 
 **Art. 25** - O Presidente da Junta Administrativa de Recursos e Infra ções (JARI) será o representante do Conselho Estadual de Trânsito.
 
-**Art. 26** - O Representante e seu suplente dos Condutores de Veívut los serão indicados pela entidade que os g congregum, mediante solicita- ção do Governador do Estado, com observância do disposto no parágrafo 4º do artigo 213 do Regulamento do Código Nacional de Trânsito.
+**Art. 26** - O Representante e seu suplente dos Condutores de Veívut los serão indicados pela entidade que os g congregum, mediante solicitação do Governador do Estado, com observância do disposto no parágrafo 4º do artigo 213 do Regulamento do Código Nacional de Trânsito.
 
-**Art. 27** - A Junta Administativa de Recursos de Ingrações (JARI) - compete julgar os recursos relativos à aplicação de penalidades por in- fração à Legislação do Trânsito.
+**Art. 27** - A Junta Administativa de Recursos de Ingrações (JARI) - compete julgar os recursos relativos à aplicação de penalidades por infração à Legislação do Trânsito.
 
 ARt. 28 - O funcionamento da Junta Administrativa de Recursos de' Infrações (JARI) obedererá ao disposto na Legislação Federal de Trânsito, no que consta desta lei e do Regulamento Interno da mesma Junta. CAPITULO VII DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
@@ -245,7 +245,7 @@ cutivo, que lhes outorgara símbolos, denominação; número e retribuição sal
 
 **Art. 31** = Os servidores remanescentes da extinta Diretoria Ge ral do Trânsito, alterada na sua denominação para Departamento Estadu al de Trânsito, na forma da Lei n° 2834, de 04.12.67, serão aproveita dos, após aprovados em exame seletivo, de provas e títulos, ou de pro vas, no preenchimento de cargos do Quadro de Pessoal do DETRAN, poden do os mesmos, no prazo de trinta (30) dias, após notificação que rece berem, optarem pelo regime jurídico do órgão ora instituído. Os ser vidores que, submetendo-se aos exames, não lograrem aprovações, ou - mão convenham à Autarquia, a critério do Diretor Geral, serão encam minhados à Secretaria da Justiça e SEgurança Pública, onde passarão a integrar o quadro proveniente da extinção da Guarda Civil de Teresina, com todos os direitos e vantagens dos demais componentes, de conformi dade com o estabelecido na LEI-DELEGADA n° 44, de 26.06.70, A Crité - rio do Poder Executivo poderão esses servidores, se para tanto houver conveniência, ser lotados em outros órgãos da Administração pública - estadual.
 
-**Parágrafo único** .- Para prenchimento das vagas restantes, have rá concurso público, na forma do estabelecido no § 1º do art. 21 des- ta Lei.
+**Parágrafo único** .- Para prenchimento das vagas restantes, have rá concurso público, na forma do estabelecido no § 1º do art. 21 desta Lei.
 
 **Art. 32** - Os membros do Conselho de Controle, Conselho de Coor denção Administaariva e dd JARI farão jús a JETONS pelas reuniões e q - que comparecerem, até no máximo de quatro (4) por mês.
 
@@ -259,7 +259,7 @@ cutivo, que lhes outorgara símbolos, denominação; número e retribuição sal
 
 **Art. 35** - O Diretor Geral do DETRAN, ouvido o Conselho de Coor denação Administrativa, poderá estabelecer ou extinguir Circunscrições Regionais de Trânsito, nos termos da legislação federal.
 
-**Art. 36** - A Polćia Militar do Piauí prestará efetiva colaboração ao DETRAN nos serviços do policiamento e orientação de Trânsito na for- ma da legislação vigente.
+**Art. 36** - A Polćia Militar do Piauí prestará efetiva colaboração ao DETRAN nos serviços do policiamento e orientação de Trânsito na forma da legislação vigente.
 
 **Parágrafo único** - O DETRAN e a POLICIA MILITAR DO PIAUÍ poderão' celebrar convênios, disciplinando a extensão, natureza e condições da colaboração a ser prestada, na forma deste artigo.
 
@@ -271,9 +271,9 @@ Lei todas as doações atribuídas no vigente orçamento do Estado ao Depar tame
 
 **Art. 39** - Os exames de habilitação de candidatos a motorista ama dor ou profissional serão realizados na sede da AUTARQUIA, em todos os dias úteis, e a critério da Direção Geral.
 
-**§ 1º** - Nas sedes das Circunscrições do DETRAN, os exames, de que trata este artigo, serão realizados pelo diretor Geral, desde que estej jam capacitados ao exame de habilitação cinquenta candidatos, com seus documentos necessários à inscrição em ordem ou por outra forma que dispuzer o diretor Geral com aprovação da Secretaria da Justiça e Segu- rança Pública.
+**§ 1º** - Nas sedes das Circunscrições do DETRAN, os exames, de que trata este artigo, serão realizados pelo diretor Geral, desde que estej jam capacitados ao exame de habilitação cinquenta candidatos, com seus documentos necessários à inscrição em ordem ou por outra forma que dispuzer o diretor Geral com aprovação da Secretaria da Justiça e Segurança Pública.
 
-**§ 2°** - Nas sedes de Circunscrição onde houver serviço médico ofi cial do Estado, poderão ser credenciados médicos oftalmologistas, para' atendimento dos candidatos inscritos nos exames de habilitação.
+**§ 2°** - Nas sedes de Circunscrição onde houver serviço médico oficial do Estado, poderão ser credenciados médicos oftalmologistas, para' atendimento dos candidatos inscritos nos exames de habilitação.
 
 **§ 3º** - Nas Circunscrições de Trânsito, onde houver médico oftalm mologista, poderá o mesmo ser credenciado pelo DETRAN, para proceder a revalidação de exame médico.
 

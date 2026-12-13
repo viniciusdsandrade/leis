@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conce der a Dª Maria Monteiro de Carvalho, viúva do ex-servidor do Estado, Filadelfo Pinto de Carvalho, uma pensão de Cr$ 2.000,00 (dois mil cruzeiros) mensais.
 
-**Art. 2º** - Fica igualmente o Govérno do Estado autori- zado a abrir o crédito especial necessário ao atendimento deg ta Lei, no corrente exercício.
+**Art. 2º** - Fica igualmente o Govérno do Estado autorizado a abrir o crédito especial necessário ao atendimento deg ta Lei, no corrente exercício.
 
 **Art. 3º** - O pagamento desta pensao, nos exercícios sub sequentes, correrá por conta da dotação orçamentária própria.
 

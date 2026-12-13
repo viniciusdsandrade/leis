@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cascavel.ce.leg.br/norma/329"
 fonte_texto: "https://sapl.cascavel.ce.leg.br/media/sapl/public/normajuridica/1990/329/lom_atualizada_2020.pdf"
 sha256_fonte: "839cd793d43f2cca5bd603763be3a9db1e6a85b1f5caff4a5f5fae2ac41ee82b"
-sha256_texto: "75487f3b6a10ce199fc69acab310b4041783291ddf39994d679e3d84b6069551"
+sha256_texto: "ce292ba2618dda6868618202b2a7f0c4378ea6290de0c8615ab3877951a5d4b0"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ Em nome do povo de Cascavel – Ceará, no exercício da ASSEMBLÉIA MUNICIPAL C
 
 #### CAPÍTULO I DOS PRINCÍPIOS FUNDAMENTAIS
 
-**Art. 1º** - O município de Cascavel integrante da República Federativa do Brasil, observados os princípios das Constituições Federal e Estadual, reger- se-á por esta Lei Orgânica e Leis que adotar. Parágrafo 1º - O povo é a fonte de legitimidade dos Poderes constituídos, exercendo-os diretamente ou por seus representantes investidos na forma da Lei. Parágrafo 2º - São Poderes Municipais, independentes e harmônicos entre si, o Legislativo e o Executivo. Parágrafo 3º - O titular do Poder do sufrágio é o povo, que o exerce em caráter universal, por voto direto e secreto, com igual valor, na localidade do domicílio eleitoral, nos termos da lei, mediante:
+**Art. 1º** - O município de Cascavel integrante da República Federativa do Brasil, observados os princípios das Constituições Federal e Estadual, reger-se-á por esta Lei Orgânica e Leis que adotar. Parágrafo 1º - O povo é a fonte de legitimidade dos Poderes constituídos, exercendo-os diretamente ou por seus representantes investidos na forma da Lei. Parágrafo 2º - São Poderes Municipais, independentes e harmônicos entre si, o Legislativo e o Executivo. Parágrafo 3º - O titular do Poder do sufrágio é o povo, que o exerce em caráter universal, por voto direto e secreto, com igual valor, na localidade do domicílio eleitoral, nos termos da lei, mediante:
 
 I – Plebiscito;
 
@@ -403,7 +403,7 @@ II – rejeitadas as contas, com ou sem apreciação da Câmara, serão elas rem
 
 **§ 2º.** É permitida a reeleição dos atuais membros da Mesa Diretora para o mesmo cargo na eleição imediatamente subsequente. (AC)
 
-**Art. 35°** – A Mesa será composta de um presidente, um primeiro vice- presidente, um segundo vice-presidente, um primeiro secretário e um segundo secretário, assegurando-se, tanto quanto possível, a representação proporcional dos partidos.
+**Art. 35°** – A Mesa será composta de um presidente, um primeiro vice-presidente, um segundo vice-presidente, um primeiro secretário e um segundo secretário, assegurando-se, tanto quanto possível, a representação proporcional dos partidos.
 
 **Art. 36°** – O Mandato da Mesa será de 02 (dois) anos, sendo permitindo a reeleição de seus membros para os mesmos cargos. § Único – Qualquer componente da Mesa poderá ser destituído pelo voto de 2/3 (dois terços) dos membros da Câmara, quando faltoso, omisso, ou ineficiente no desempenho de suas atribuições regimentais, elegendo-se outro Vereador para complementar o mandato.
 

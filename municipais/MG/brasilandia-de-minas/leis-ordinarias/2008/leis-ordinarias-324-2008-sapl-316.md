@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/316"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/308/text"
 sha256_fonte: "2a73588e7436d34803e3caaeb399732704988fcc482585a8b4bfcb4d273dc5ce"
-sha256_texto: "63198f670cbd63128f0373d4675b87ba5ae7bc69704854b24f757582a002d54f"
+sha256_texto: "c7038bc2f16dc62b4d95c5eccdb1c898f0a2dfb4c30a38dcfee2061b3a3ef5d1"
 capturado_em_fonte: "2026-10-27T19:54:19.904280-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica o Poder Executivo Municipal autorizado a abrir crédito suplementar à dota
 
 I –
 
-Execução de implantação ou melhoria de obras de Obras de Infra- estrutura Urbana, a ser financiada com recursos provenientes do Contrato de repasse n°. 2690.0256890-74/2.008/MINISTÉRIO DAS CIDADES/CAIXA, no valor de R$ 121.062,83 (cento e vinte e um mil, sessenta e dois reais e oitenta e três centavos).
+Execução de implantação ou melhoria de obras de Obras de Infra-estrutura Urbana, a ser financiada com recursos provenientes do Contrato de repasse n°. 2690.0256890-74/2.008/MINISTÉRIO DAS CIDADES/CAIXA, no valor de R$ 121.062,83 (cento e vinte e um mil, sessenta e dois reais e oitenta e três centavos).
 
 
 Art. 2º.

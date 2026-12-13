@@ -17,7 +17,7 @@ GOV ÊRNO DA PARAIBA
 
 LEI N.º 5.193 , de 08 de novembro de 19 89
 
-Reaj usta venc imen tos, repre senta ções , grati ficaç ões e prov entos dos serv idore s do Qua- dro de Pess oal da Secr etari a do Trib unal de Con- tas do Estad o da Para íba e dá outr as prov idên - cias .
+Reaj usta venc imen tos, repre senta ções , grati ficaç ões e prov entos dos serv idore s do Quadro de Pess oal da Secr etari a do Trib unal de Contas do Estad o da Para íba e dá outr as prov idên - cias .
 
 O GOV ERNA DOR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -41,11 +41,11 @@ o-9'
 
 **Art. 59** - Será concedido, mensalmente, anteci- paçao dos reajustes trimestrais, em índice correspondente a se tenta por cento (70%) do IPC do mês imediatamente anterior.
 
-**Art. 69** - Os mecanismos e processos de correção salarial aplicados em relação aos servidores da Secretaria Ge- ral do Tribunal de Contas do Estado, referidos nos Arts. 49 e 59, serão, no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
+**Art. 69** - Os mecanismos e processos de correção salarial aplicados em relação aos servidores da Secretaria Geral do Tribunal de Contas do Estado, referidos nos Arts. 49 e 59, serão, no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
 
 **Art. 79** - Esta Lei entrará em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 19 de outubro do corrente ano.
 
-**Art. 89** - Revogam-se as disposições em contrá- rio.
+**Art. 89** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1989; 1019 da Proclamação da Re pública.
 
@@ -179,7 +179,7 @@ XII - os ven cim ent os dos car gos do pod erã o ser lati vo e do Pod er Jud ic
 
 I - . . . . . . . . . . . . . .. . . . . . . . . . . .. . . . . . . . . . . . . . do Pod er Leg is
 
-XVI - os ven cim ent os dos car gos pod erã o lati vo e do Pod er Jud ici ári o, nao er Exe cut i ser sup erio res aos pag os pel o Pod vo" .• , An alis ta ~ inq ues tion áve l que os car gos de nci a, car gos de idê nti ca den o de Con trol e Ext ern o são , por exc elê ln ' de An alis ta de Con trol e min açã o e de atr ibu içõ es com uns aos trol e Int ern o, do Pod er Exe cut i tern o e An alis ta Au xili ar de Con jus tam ent os ger ais , tive ram os vo e que , sem pre , nas lei s de rea s idê nti cos . A leg isla ção que seu s ven cim ent os fixa dos em val ore lhe s con fer iu trat am ent o iso é pec uli ar a ess as car rei ras sem pre tifi caç ões e out ras van tag ens nõm ico em term os de ven cim ent o, gra val ore s div erg ent es e sup erio var iáv eis . Jl.dm it.il: ' a con ces são de 5.1 89/ 89) par a os int egr ant es res aos do Pod er Exe cut ivo {Le i no s de Con trol e Ext ern o ser ia ace i do Gru po Ocu pac ion al Ati vid ade om ia sal ari al ent re as car rei tar a que bra do pri ncí pio da ison ado , em evi den te afr ont a aos ras afi ns dos trê s Pod ere s do Est con sag rad os na Co nst itui çãc pri nci pia s de adm inis traç ão púb lica
+XVI - os ven cim ent os dos car gos pod erã o lati vo e do Pod er Jud ici ári o, nao er Exe cut i ser sup erio res aos pag os pel o Pod vo" .• , An alis ta ~ inq ues tion áve l que os car gos de nci a, car gos de idê nti ca den o de Con trol e Ext ern o são , por exc elê ln ' de An alis ta de Con trol e min açã o e de atr ibu içõ es com uns aos trol e Int ern o, do Pod er Exe cut i tern o e An alis ta Au xili ar de Con jus tam ent os ger ais , tive ram os vo e que , sem pre , nas lei s de rea s idê nti cos . A leg isla ção que seu s ven cim ent os fixa dos em val ore lhe s con fer iu trat am ent o iso é pec uli ar a ess as car rei ras sem pre tifi caç ões e out ras van tag ens nõm ico em term os de ven cim ent o, gra val ore s div erg ent es e sup erio var iáv eis . Jl.dm it.il: ' a con ces são de 5.1 89/ 89) par a os int egr ant es res aos do Pod er Exe cut ivo {Le i no s de Con trol e Ext ern o ser ia ace i do Gru po Ocu pac ion al Ati vid ade om ia sal ari al ent re as car rei tar a que bra do pri ncí pio da ison ado , em evi den te afr ont a aos ras afins dos trê s Pod ere s do Est con sag rad os na Co nst itui çãc pri nci pia s de adm inis traç ão púb lica
 
 GOV ERN O DO EST ADO DA PAR AIS A Fls . O3
 

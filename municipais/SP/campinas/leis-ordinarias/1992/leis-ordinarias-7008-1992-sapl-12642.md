@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12642"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12642/12642_texto_integral.pdf"
 sha256_fonte: "ebc1bc25ab50614d1ba0ee2f8ea3aab4b24b09afa0cd941bd401db2c520b57a3"
-sha256_texto: "43d1fc539e6ce2f7cc6ec9ed0afea761f31ff229df4578472e427e31460fecc1"
+sha256_texto: "7baa4ce978da468d9dfdf31b7a5cc3dc3999aaa98816c916c39041ece6515583"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA SYLVIO BUENO TEIXEIRA” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPI
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Sylvio Bueno Teixeira” a Rua 06 do Parque Ipiranga, com início na Rua Agnaldo Saturino Rocha e término na divisa do mesmo loteamento.
+**Artigo 1º** - Fica denominada “Rua Sylvio Bueno Teixeira” a Rua 06 do Parque Ipiranga, com início na Rua Agnaldo Saturino Rocha e término na divisa do mesmo loteamento.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 01 de Junho de 1992
 

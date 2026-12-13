@@ -71,7 +71,7 @@ XIII - da Assessoria de Comunicação Social.
 
 **§ 3º** A participação dos membros no CSIC/MDS e nos grupos de trabalho, a qualquer tempo, é considerada de natureza relevante e não enseja qualquer tipo de remuneração;
 
-**§ 4º** A composição de membros do CSIC/MDS poderá ser revista a qualquer tempo, pela deliberação do Comitê de Governança Digital ­ CGD/MDS.
+**§ 4º** A composição de membros do CSIC/MDS poderá ser revista a qualquer tempo, pela deliberação do Comitê de Governança Digital - CGD/MDS.
 
 #### CAPÍTULO III — DAS COMPETÊNCIAS
 
@@ -123,7 +123,7 @@ I - representar sua área nas reuniões ordinárias e extraordinárias do CSIC/M
 
 II - aprovar o calendário de reuniões;
 
-III - analisar, debater e manifestar-­se nas matérias pertinentes;
+III - analisar, debater e manifestar-se nas matérias pertinentes;
 
 IV - revisar as minutas de documentos apresentadas ao CSIC/MDS;
 
@@ -161,7 +161,7 @@ IV - organizar e distribuir documentos correlatos à pauta da reunião;
 
 V - encaminhar minutas de resoluções do Comitê à consultoria jurídica;
 
-VI - lavrar as resoluções e atas das reuniões e publicá­las no servidor corporativo de arquivos, ficando acessíveis a todos os membros e seus suplentes; e,
+VI - lavrar as resoluções e atas das reuniões e publicá-las no servidor corporativo de arquivos, ficando acessíveis a todos os membros e seus suplentes; e,
 
 VII - organizar, manter e disponibilizar os documentos correlatos ao CSIC/MDS.
 
@@ -171,7 +171,7 @@ VII - organizar, manter e disponibilizar os documentos correlatos ao CSIC/MDS.
 
 **Parágrafo único.** Sempre que as circunstâncias ou conveniências indicarem, será facultada a realização de reuniões do CSIC/MDS por meio de recursos de teleconferência, videoconferência ou outros meios similares que permitam a comunicação em tempo real.
 
-**Art. 9º** O CSIC/MDS reunir­se-á ordinariamente a cada bimestre, de acordo com cronograma aprovado na primeira reunião de cada ano, ou extraordinariamente, mediante convocação de seu Presidente.
+**Art. 9º** O CSIC/MDS reunir-se-á ordinariamente a cada bimestre, de acordo com cronograma aprovado na primeira reunião de cada ano, ou extraordinariamente, mediante convocação de seu Presidente.
 
 **Art. 10.** A convocação para reuniões ordinárias do CSIC/MDS será feita pelo Presidente, com antecedência, declarados no convite a pauta, o local e horário.
 
@@ -211,7 +211,7 @@ VII - organizar, manter e disponibilizar os documentos correlatos ao CSIC/MDS.
 
 #### CAPÍTULO VI — DISPOSIÇÕES GERAIS
 
-**Art. 20.** Os casos omissos serão apreciados e decididos, em primeira instância, pelo Comitê de Segurança da Informação e Comunicações e, em última instância, pelo Comitê de Governança Digital ­ CGD/MDS.
+**Art. 20.** Os casos omissos serão apreciados e decididos, em primeira instância, pelo Comitê de Segurança da Informação e Comunicações e, em última instância, pelo Comitê de Governança Digital - CGD/MDS.
 
 **Art. 21.** Toda a documentação referente ao CSIC/MDS, as atas das reuniões, conclusões e encaminhamentos, além de todo o material produzido e/ou custodiado pelo CSIC/MDS, deverão ser publicados no servidor corporativo de arquivos, ficando acessíveis a todos os membros e seus suplentes.
 

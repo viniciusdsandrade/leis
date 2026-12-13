@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 **Art. 10** - Fica instituida a MEDALHA DE MÉRITO "GASTONE BELTRÃO" a qual será conferida à personalidade ou entidade que te nha, por qualquer meio ou iniciativa, prestado relevantes serviços em defesa dos direitos humanos do Estado de Alagoas.
 
-Parágrafo Único - A "Medalha Gastone Beltrão será ou- torgada 1 (uma) vez por ano e entrague à personalidade ou entidade agracida, no dia 10 de dezembro do mesmo ano, em sessão solene nes ta Casa Legislativa ou em local a ser determinado pela Mesa Direto ra.
+Parágrafo Único - A "Medalha Gastone Beltrão será outorgada 1 (uma) vez por ano e entrague à personalidade ou entidade agracida, no dia 10 de dezembro do mesmo ano, em sessão solene nes ta Casa Legislativa ou em local a ser determinado pela Mesa Direto ra.
 
-**Art. 29** - A indicação dos candidatos à Medalha Gastone Beltrão será feita, em forma de Requerimento, pelos Senhores Depu- tados, acompanhada do "curriculum vitae" do indicado, e a escolha do agraciado será feita através de votação realizada em sessão or- dinária, sendo escolhido o candidato que obtiver o maior número de votos.
+**Art. 29** - A indicação dos candidatos à Medalha Gastone Beltrão será feita, em forma de Requerimento, pelos Senhores Deputados, acompanhada do "curriculum vitae" do indicado, e a escolha do agraciado será feita através de votação realizada em sessão ordinária, sendo escolhido o candidato que obtiver o maior número de votos.
 
 I - A indicação dos candidatos a que se refere o "caput" deste artigo deverão ser feitas até o dia3l de julho de cada ano e a votação deverá ocorrer até o último dia do mês de setembro sub sequente.
 

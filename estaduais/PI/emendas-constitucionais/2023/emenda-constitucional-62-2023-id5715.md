@@ -25,7 +25,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do § 
 
 **Art. 1º** O art. 54 da Constituição do estado do Piauí, passa a vigorar acrescido do § 11 com a seguinte redação: “Art. 54 .................................................................................................... ....................................................................................................
 
-**§ 11.** Para os ns do disposto no inciso X do caput deste artigo, ca facultado aos municípios xar, em âmbito, mediante emenda às respectivas leis orgânicas, como limite único, o subsídio mensal dos Desembargadores do Tribunal de Justiça do estado do Piauí, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos vereadores." (AC)
+**§ 11.** Para os fins do disposto no inciso X do caput deste artigo, fica facultado aos municípios fixar, em âmbito, mediante emenda às respectivas leis orgânicas, como limite único, o subsídio mensal dos Desembargadores do Tribunal de Justiça do estado do Piauí, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos vereadores." (AC)
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação.
 
@@ -57,7 +57,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, nos termos do § 
 
 **Art. 1º** O art. 54 da Constituição do estado do Piauí, passa a vigorar acrescido do § 11 com a seguinte redação: “Art. 54 .......................................................................................................................... ......................................................................................................................................
 
-**§ 11.** Para os ﬁns do disposto no inciso X do caput deste artigo, ﬁca facultado aos municípios ﬁxar, em âmbito, mediante emenda às respectivas leis orgânicas, como limite único, o subsídio mensal dos Desembargadores do Tribunal de Justiça do estado do Piauí, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos vereadores." (AC)
+**§ 11.** Para os fins do disposto no inciso X do caput deste artigo, fica facultado aos municípios fixar, em âmbito, mediante emenda às respectivas leis orgânicas, como limite único, o subsídio mensal dos Desembargadores do Tribunal de Justiça do estado do Piauí, limitado a noventa inteiros e vinte e cinco centésimos por cento do subsídio mensal dos Ministros do Supremo Tribunal Federal, não se aplicando o disposto neste parágrafo aos subsídios dos vereadores." (AC)
 
 **Art. 2º** Esta Emenda Constitucional entra em vigor na data de sua publicação. MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA, em Teresina. (PI), 12 de julho de 2023.
 

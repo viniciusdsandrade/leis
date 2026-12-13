@@ -77,7 +77,7 @@ II - elaborar projetos e programas para atuar na área de Reprodução Humana As
 
 III - realizar manipulação de gametas; processamento seminal; espermograma; criopreservação seminal; análise, seleção e isolamento de espermatozóides e células da linhagem espermatogênica em fragmentos de testículo; atuar na identificação e classificação oocitária; criopreservação embrionária; classificação embrionária; bem como outras formas de atuação técnica do Biólogo, que possam subsidiar os processos de fertilização e Reprodução Humana Assistida;
 
-IV - exercer atividades docentes nos níveis técnico, superior e de pós- graduação na área de Reprodução Humana Assistida e temas afins.
+IV - exercer atividades docentes nos níveis técnico, superior e de pós-graduação na área de Reprodução Humana Assistida e temas afins.
 
 **Art. 4º** O Biólogo pode atuar como Responsável Técnico em setores laboratoriais relativos à Reprodução Humana Assistida, desde que habilitado pelo respectivo Conselho Regional de Biologia (CRBio).
 

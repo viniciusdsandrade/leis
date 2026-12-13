@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 084/01
 
-Altera o § 2° e suprime o § 3° do artigo 14 da Reso- lução n? 032, de 21 de agosto de 1990.
+Altera o § 2° e suprime o § 3° do artigo 14 da Resolução n? 032, de 21 de agosto de 1990.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA aprovou, e eu promulgo a seguinte Resolução:
 

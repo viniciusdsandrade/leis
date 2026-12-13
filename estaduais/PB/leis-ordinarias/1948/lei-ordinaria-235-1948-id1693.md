@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
-LEI N° 235, DE 1 DE DEZEMBRO DE 1948. Subvenciona a "Sociedade Beneficente S. Vicente de Pau- la", de Bananeiras.
+LEI N° 235, DE 1 DE DEZEMBRO DE 1948. Subvenciona a "Sociedade Beneficente S. Vicente de Paula", de Bananeiras.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica concedida èạiSociedade Beneficen te 8. Vicente de Paula", da cidade de Bananeiras, a subvenção anual de @ 6.000,00 ( Seis m11 cruzeiros ).
 
 **Art. 28** - Fica o Governo do Estado autorizado a abrir o crédito necessário para ocorrer, no atual exercício, à despesa resultante desta Lei.
 
-**Art. 38** - Revogam-se as disposições em contra- rio. Paço da Assembléia Legislativa do Estado da Pa raíba, em 1 de Dezembro de 1948. park Fanto Glenizzena bardi
+**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, em 1 de Dezembro de 1948. park Fanto Glenizzena bardi
 
 PUBLICADA NO DIARIO OFICIAL DESTA DATA. SECRETARIA DA ASSEMBLÉIAIEGISLATIVA, 2 de dezembro de 1948. - 1F Secretario

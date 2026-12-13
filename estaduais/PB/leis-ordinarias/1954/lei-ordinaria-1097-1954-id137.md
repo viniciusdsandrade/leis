@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N.1.097, de 29 de novembro de 19 54 suspende, pelo prazo de seis (6) meses, a cobrança dos impos - tos estaduais que incidem sobre ga o abatido, e da outras providen- cias.
+LEI N.1.097, de 29 de novembro de 19 54 suspende, pelo prazo de seis (6) meses, a cobrança dos impos - tos estaduais que incidem sobre ga o abatido, e da outras providencias.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

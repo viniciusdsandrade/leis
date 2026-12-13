@@ -33,7 +33,7 @@ Art. 3o
 
 § 2o. Nas operações a que se refere o parágrafo anterior, o estabelecimento remetente ficará obrigado ao recolhimento do imposto devido, monetariamente atualizado, sujeitando-se aos acréscimos legais, inclusive multa, nos casos em que não / se efetivar a operação. •
 
-I - após decorrido o prazo de 180(cento e oitenta) dias, contados da saída da mercadoria do seu estabelecimento, excetuados os produtos primários e semi- elaborados, para os quais o prazo será de 90(noventa) dias;
+I - após decorrido o prazo de 180(cento e oitenta) dias, contados da saída da mercadoria do seu estabelecimento, excetuados os produtos primários e semi-elaborados, para os quais o prazo será de 90(noventa) dias;
 
 § 3o. O recolhimento do imposto a que se refere o parágrafo anterior não será exigido na devolução da mercadoria, nos prazos fixados neste artigo, ao estabelecimento remetente.
 

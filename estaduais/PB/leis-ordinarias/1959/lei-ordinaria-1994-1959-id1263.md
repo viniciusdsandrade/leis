@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 1.994, DE 17 DE PEVEREIRO DE 1959• Autoriza o Poder Executi dos Santos.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado conceder una pensão mensal de (7 2.000,00 (dois mil crumeiros) a De Maria iranda dos Santos, viúva do ex-servidor Anélio Gonza- Ea dos santos.
 

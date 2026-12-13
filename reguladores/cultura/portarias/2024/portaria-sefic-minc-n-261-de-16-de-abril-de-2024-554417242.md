@@ -547,7 +547,7 @@ Resumo do Projeto: Metamorfoses é uma exposição interativa que, por meio de u
 
 242070 - VILLAGIO PREMAOR - Fase 1
 
-PROSPEKTO CONSULTORIA EM GESTÃÂO LTDA
+PROSPEKTO CONSULTORIA EM GESTÃO LTDA
 
 CNPJ/CPF: 30.665.797/0001-07
 

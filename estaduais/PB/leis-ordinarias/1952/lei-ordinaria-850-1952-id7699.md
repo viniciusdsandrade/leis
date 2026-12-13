@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - O ensino normal no Estado da Paraíba tem as seguintes finalidades: 1 - prover a formaçao e aperfeiçoamento pessoal docen te necessário ao funcionamento das escolas primárias; 2 - habilitar administradores escolares destinados às referidas escolas; 3 - ministrar o ensino de especializaçao do magisté - rio primário; 4 - desenvolver e difundir os conhecimentos e técni - cas relativos à educação da infância. II OLAVO Do ensino oficial e do ensino livre
 
-**Art. 2º** - O ensino normal será ministrado pelos pode- res públicos e é livre a iniciativa particular, desde que obedeça às prescrições corstantes das leis e regulamentos vigentes.
+**Art. 2º** - O ensino normal será ministrado pelos poderes públicos e é livre a iniciativa particular, desde que obedeça às prescrições corstantes das leis e regulamentos vigentes.
 
 #### CAPÍTULO III Dos estabelecimentos de ameims normal
 
@@ -39,9 +39,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 a) - no Instituto de Educação;
 
-b) - nas escolas normais oficiais, ou particulares, destinadas a dar o curso de formação de professores primários, (se- gundo cíclo do ensino normal);
+b) - nas escolas normais oficiais, ou particulares, destinadas a dar o curso de formação de professores primários, (segundo cíclo do ensino normal);
 
-c) - nos cursos normais regionais, oficiais, ou par ticulares, destinados a manter o curso de regentes de ensino primá- rio, (primeiro cíclo do ensino rormal). CAPITULO IV Do Instituto de Educaçao
+c) - nos cursos normais regionais, oficiais, ou par ticulares, destinados a manter o curso de regentes de ensino primário, (primeiro cíclo do ensino rormal). CAPITULO IV Do Instituto de Educaçao
 
 **Art. 49** - O Instituto de Educação, que funciona sob o regime de externato, limitado ao sexo feminino, manterá:
 
@@ -53,19 +53,19 @@ c) curgo de especialização do ensino rormal;
 
 d) cursos de administração escolar do gráu primário.
 
-**Parágrafo único** - O curso secundário terá a organiza ção prescrita na legislação federal pertinente à matéria e funciona- rá sob o regime de reconhecimento oficial.
+**Parágrafo único** - O curso secundário terá a organiza ção prescrita na legislação federal pertinente à matéria e funcionará sob o regime de reconhecimento oficial.
 
 **Art. 5º** - Anexo ao Instituto de Educaçao funcionaráa Escola de Aplicação, destinada è manutenção dos cursos primários e pré-primário e à administração e prática de ensino das alunas daque le Instituto.
 
 #### CAPÍTULO V Dos estabelecimentos equiparados
 
-**Art. 6º** - Será equiparado ao ensino normal diretamen te mantido pelo Estado, ou pelo Estado, ou pelo mesmo regulado, que for ministrado em estabelecimentos municipais, ou particulares , desde que tais estabelecimentos satisfaçam às exigências da legisla- çao.
+**Art. 6º** - Será equiparado ao ensino normal diretamen te mantido pelo Estado, ou pelo Estado, ou pelo mesmo regulado, que for ministrado em estabelecimentos municipais, ou particulares , desde que tais estabelecimentos satisfaçam às exigências da legislaçao.
 
 - 3 - - 189 -
 
-**Art. 7º** - Os estabelecimentos municipais, ou particu- lares, para serem equiparados, deverão satisfazer às seguintes exigên cias minimas:
+**Art. 7º** - Os estabelecimentos municipais, ou particulares, para serem equiparados, deverão satisfazer às seguintes exigên cias minimas:
 
-a) - prédio e instalações apropriadas, especialmente laboratórios, museus, biblioteca, sala-auditório e aparelhamento ne- cessário à educação física;
+a) - prédio e instalações apropriadas, especialmente laboratórios, museus, biblioteca, sala-auditório e aparelhamento necessário à educação física;
 
 b) - material didático suficiente e adequado;
 
@@ -85,11 +85,11 @@ i) - manutençao de ginásio reconhecido pelo Govêrno Federal no estabeleciment
 
 j) - regimento interno.
 
-**Parágrafo único** - Cada escola primária anexa, de que trata a alínea h, deverá menter, pelo menos três classes de ensino primário e uma de pré-primério, com matrícula rão inferior a vinte ( 20) alunos, para cada classe, funcionando em salas dotadas de requi- sitos higiênico-pedagógicos.
+**Parágrafo único** - Cada escola primária anexa, de que trata a alínea h, deverá menter, pelo menos três classes de ensino primário e uma de pré-primério, com matrícula rão inferior a vinte ( 20) alunos, para cada classe, funcionando em salas dotadas de requisitos higiênico-pedagógicos.
 
 - 4 - - 190 -
 
-**Art. 81** - Os estabelecimentos municipais, ou particu- lares, que pretendam instalar curso de ensino normal do primeiro, ou segundo ciclo, nos termos do mesmo Regulamento, deverão requerê-lo ao Chefe do Executivo Estadual, até o dia 30 de Junho de cada ano.
+**Art. 81** - Os estabelecimentos municipais, ou particulares, que pretendam instalar curso de ensino normal do primeiro, ou segundo ciclo, nos termos do mesmo Regulamento, deverão requerê-lo ao Chefe do Executivo Estadual, até o dia 30 de Junho de cada ano.
 
 **§ 10** - Em vista das exigências contidas nas alíneas & b e I, do artigo precedente, deverá constar dos requerimentos de equi paraçao, declaraçao de patrimônio nunca inferior a Gr$ 100.000,00 (cem mil cruzeiros) para os estabelecimentos de ensino do primeiro cíclo , e de Cr$ 200.000,00 (duzentos mil cruzeiros), para os do segundo cíclo.
 
@@ -97,21 +97,21 @@ j) - regimento interno.
 
 **Art. 92** - O Diretor do Departamento de Educação, atra vés da Superintendência do Ensino Normal, designará uma comissao espe cial de três membros pertencentes ao magistério normal e secundário , para emitir parecer nos processos relativos a pedido de equiparaçao.
 
-**§ 19** - 0 parecer a que se refere êste artigo, será e- laborado, depois que a comissão examinar o processado do estabeleci - mento de ensino que pleitear equiparaçao e realizar tódas as diligên- cias julgadas necessárias, a fim de verificar se o mesmo estabelecimen to se acha em condições de satisfazer as exigências da legislaçao vi- gente.
+**§ 19** - 0 parecer a que se refere êste artigo, será elaborado, depois que a comissão examinar o processado do estabeleci - mento de ensino que pleitear equiparaçao e realizar tódas as diligências julgadas necessárias, a fim de verificar se o mesmo estabelecimen to se acha em condições de satisfazer as exigências da legislaçao vigente.
 
-**§ 2º** - A Comissao de que trata o presente artigo terá direito a uma gratificaçao especial, antecinadamente arbitrada pelo Diretor do Departamento de Educação, cabendo o ônus respectivo ao es- tabelecimento de ersino interessado no assunto.
+**§ 2º** - A Comissao de que trata o presente artigo terá direito a uma gratificaçao especial, antecinadamente arbitrada pelo Diretor do Departamento de Educação, cabendo o ônus respectivo ao estabelecimento de ersino interessado no assunto.
 
-**Art. 10º** - Observadas as exigências referidas no arti go 78, será concedida a equiparaçao, por ato do Govêrno do Estado, de pois de haver o Chefe do Executivo Estadual deferido o respectivo pe- dido, em face do relatório apresentado ao Diretor do Departamento de Educação pela Superintendência do Ensino Normal, emitido pela Comis- sao especialmente designada nos termos do artigo anterior.
+**Art. 10º** - Observadas as exigências referidas no arti go 78, será concedida a equiparaçao, por ato do Govêrno do Estado, de pois de haver o Chefe do Executivo Estadual deferido o respectivo pedido, em face do relatório apresentado ao Diretor do Departamento de Educação pela Superintendência do Ensino Normal, emitido pela Comissao especialmente designada nos termos do artigo anterior.
 
 - 5 - - 191 -
 
 **Art. 11º** - São deveres dos estabelecimentos munici - pais, ou particulares, de ensino normal:
 
-a) - cumprir, estritamente, os princípios estabeleci- dos pelas normas fixadas nesta Lei;
+a) - cumprir, estritamente, os princípios estabelecidos pelas normas fixadas nesta Lei;
 
-b) - observar as instruções e programas de ensino ofi cialmente expedidos pelos órgaos competentes;
+b) - observar as instruções e programas de ensino oficialmente expedidos pelos órgaos competentes;
 
-c) - fornecer ao Departamento de Educação, à Superin- tendência do Ensino Normal e às repartiçoes incumbidas de serviços de estatística e saude pública, informaçoes e dados necessários è execu çao dos mesmos serviços;
+c) - fornecer ao Departamento de Educação, à Superintendência do Ensino Normal e às repartiçoes incumbidas de serviços de estatística e saude pública, informaçoes e dados necessários è execu çao dos mesmos serviços;
 
 d) - conservar o prédio escolar e respectivas instala ções, de acôrdo com os imprescindíveis requisitos higiênico-pedagógi\_ cos;
 
@@ -119,19 +119,19 @@ e) - manter o corpo docente com tôdas as cordições de idoneidade moral e prof
 
 f) - enviar, periòdicamente, ao Departamento de Educa ção e è Superintendência do Ensino Normal, por intermédio do inspe - tor do estabelecimento:
 
-I - na primeira quinzena de março, a lista dos candi- datos aprovados no exame de admissao aos cursos de ensino normal;
+I - na primeira quinzena de março, a lista dos candidatos aprovados no exame de admissao aos cursos de ensino normal;
 
 II - até quinze (15) dias após o encerramento da ma - trícula, a lista das alunas matriculadas nas diversas séries dos cur 3os de ensino normal, bem como os horários das aulas e a relação do professorado em exercício;
 
-III - no fim de cada período letivo, até dez (10) di- as depois do encerramento das aulas, as listas dos pontos explicados de cada programa, com indicação do número de trabalhos práticos por ventura realizados;
+III - no fim de cada período letivo, até dez (10) dias depois do encerramento das aulas, as listas dos pontos explicados de cada programa, com indicação do número de trabalhos práticos por ventura realizados;
 
-IV - até dez (10) dias em seguida ao encerramento das aulas do segundo período letivo, a relaçao das notas anuais de exer- cícios;
+IV - até dez (10) dias em seguida ao encerramento das aulas do segundo período letivo, a relaçao das notas anuais de exercícios;
 
 - 6 - - 192 -
 
 V - até quarenta e cinco (45) dias após o término das provas parciais, a lista nominal dos alunos com as notas obtidas em cada disciplina;
 
-VI - até trinta (30) dias após a conclusão dos exames finais o quadro geral de promoçao com as notas atribuidas aos alunos em cada disciplina, nos referidos exames e bem assim nos demais tra- balhos do ano escolar encerrado;
+VI - até trinta (30) dias após a conclusão dos exames finais o quadro geral de promoçao com as notas atribuidas aos alunos em cada disciplina, nos referidos exames e bem assim nos demais trabalhos do ano escolar encerrado;
 
 VII - trimestralmente, o resumo do ponto dos professo res, do qual conste o número de aulas ministradas em cada disciplina;
 
@@ -149,7 +149,7 @@ d) - quando no estabelecimento forem praticados atos que atentem contra a morali
 
 **Parágrafo único** - Será recolhido à Superintendência do Ensino Normal o arquivo da escola cuja equiparação tenha sido suspen sa, ou cassada.
 
-Art. 13e - No caso de ser a equiparação suspensa, ou cassada, receberao os alunos guia dé transferência para outros esta- belecimentos, municipais ou particulares, de ensino normal.
+Art. 13e - No caso de ser a equiparação suspensa, ou cassada, receberao os alunos guia dé transferência para outros estabelecimentos, municipais ou particulares, de ensino normal.
 
 **Art. 14°** - Fica a Superintendência do Ensino Normal
 
@@ -227,7 +227,7 @@ TOTAL...
 
 #### CAPÍTULO II Do curso de formaçao de professores primários
 
-**Art. 172** - O curso de formação de professores primá- rios, correspondente ao segundo ciclo de ensino rormal, far-se - á em três (3) séries anuais, no Instituto de Educaçao e nas escolas normais, oficiais, ou particulares, compreendendo as disciplinas a baixo discriminadas, com o número dem respectivas aulas semanais: Primeira Série 1) Português e Literatura Portuguêsa 3 aulas 2) Matemática 3) Física......
+**Art. 172** - O curso de formação de professores primários, correspondente ao segundo ciclo de ensino rormal, far-se - á em três (3) séries anuais, no Instituto de Educaçao e nas escolas normais, oficiais, ou particulares, compreendendo as disciplinas a baixo discriminadas, com o número dem respectivas aulas semanais: Primeira Série 1) Português e Literatura Portuguêsa 3 aulas 2) Matemática 3) Física......
 
 4) Química.....
 
@@ -239,9 +239,9 @@ TOTAL...
 
 #### CAPÍTULO III Dos cursos de especialização de ensino normal
 
-**Art. 182** - Os cursos de especializaçao do ensino nor- mal têm a finalidade de promover o aperfeicoamento de professores - primários e abrangerão, em uma única série para cada secção, os se- guintes ramos: Educução pré-primária, didática do ensino complemen- tar primário, didática do ensino supletivo, didática especial de de senho e artes aplicadas, didática especial de música e canto e edu- caçao dos anormais.
+**Art. 182** - Os cursos de especializaçao do ensino normal têm a finalidade de promover o aperfeicoamento de professores - primários e abrangerão, em uma única série para cada secção, os seguintes ramos: Educução pré-primária, didática do ensino complementar primário, didática do ensino supletivo, didática especial de de senho e artes aplicadas, didática especial de música e canto e educaçao dos anormais.
 
-**Art. 19º** - Os currículos dos cursos de especializa - çao, com o número das respectivas aulas semanais, ficam assim orga- nizados:
+**Art. 19º** - Os currículos dos cursos de especializa - çao, com o número das respectivas aulas semanais, ficam assim organizados:
 
 a) CURSO DE EDUCAÇÃO PRÉ-PRIMÁRIA 1) Biologia e Higiêne do pré-escolar 3 aulas 2) Psicologia do pré-escolar .
 
@@ -275,7 +275,7 @@ c) CURSO DE DIDÁTICA DO ENSINO SUPLETIVO 1) Sociologia Educacional ...... 2 aul
 
 TOTAL 12 "
 
-**Art. 20º** - Os cursos de especializaçao do ersino nor- mal serao ministrados em um ano e somente poderao funcionar no Ins- tituto de Educaçao.
+**Art. 20º** - Os cursos de especializaçao do ersino normal serao ministrados em um ano e somente poderao funcionar no Instituto de Educaçao.
 
 **§ 18** - Os cursos de especializaçao serão organizado s e instalados por iniciativa da Diretoria do Instituto de Educação , dependendo, porém, o seu funcionamento de autorizaçao expressa do Departamento de Educaçao.
 
@@ -283,11 +283,11 @@ TOTAL 12 "
 
 - 12 - - 198 - talado com matricula inferior a quinze (15) alunos, nen devera ser ultrapassado o limite de quarenta (40), para cada turma.
 
-**Art. 212** - As aulas dos cursos de especializaçao , sempre em caráter extraordinário, seráo ministradas, preferentemen te, pelos professores catedráticos e docentes do Instituto de Edu- cação, e, na falta dêstes, pelos das Faculdades de Filosofia e do Colégio Estadual da Paraíba, levando-se, porém, em conta a afinida de ou a identidade de matérias.
+**Art. 212** - As aulas dos cursos de especializaçao , sempre em caráter extraordinário, seráo ministradas, preferentemen te, pelos professores catedráticos e docentes do Instituto de Educação, e, na falta dêstes, pelos das Faculdades de Filosofia e do Colégio Estadual da Paraíba, levando-se, porém, em conta a afinida de ou a identidade de matérias.
 
 **§ 18** - Para a regência das disciplinas que não forem assim providas, poderão ser contratados professores especializados pertencentes ao corpo docente dos estabelecimentos de ensino men - cionados no presente artigo, ou estranhos aos mesmos estabelecimen tos.
 
-§ 2e - A designação, ou contrato, dos professores pa ra os cursos que forem instalados na forma acima prescrita, será feita por ato do Chefe do Executivo Estadual, mediante indicaçao do Diretor do Instituto de Educação, devidamente encaminhada pelo De- partamento de Educação.
+§ 2e - A designação, ou contrato, dos professores pa ra os cursos que forem instalados na forma acima prescrita, será feita por ato do Chefe do Executivo Estadual, mediante indicaçao do Diretor do Instituto de Educação, devidamente encaminhada pelo Departamento de Educação.
 
 **§ 32** - Aos profescores designados, ou contratados, pa ra os cursos de especialização será atribuida uma gratificação, se gundo o critério de aula ministrada.
 
@@ -297,7 +297,7 @@ TOTAL 12 "
 
 **Art. 23º** - Os cursos de administradores escolares do
 
-- 13 - - 199 - gráu primário visarão a habilitar diretores de escolas, orientado- res de ensino, inspetores escolares, auxiliares estatísticos e en- carregados de provas e medidas escolares.
+- 13 - - 199 - gráu primário visarão a habilitar diretores de escolas, orientadores de ensino, inspetores escolares, auxiliares estatísticos e encarregados de provas e medidas escolares.
 
 **Art. 242** - Os cursos a que se refere o artigo anteri or deverão funcionar, exclusivamente, no Instituto de Educação e serão miristrados em dois (2) anos.
 
@@ -321,7 +321,7 @@ b) ORIENTADORES DE ENSINO 1) História e Filosofia da Educação 2 aulas
 
 - 14 - - 200 - 2) Organização, Administraçao e Legislação Escolar ..... 3 aulas 3) Orientação Educacional e Profissional .
 
-4) Instituições Escolares e Literatura In- fantil ...
+4) Instituições Escolares e Literatura Infantil ...
 
 5) Metodologia, Observação e Prática do En sino ...
 
@@ -335,7 +335,7 @@ c) AUXILIARES ESTATÍSTICOS E ENCARREGADOS DE PROVAS E MEDIDAS ESCOLARES 1) Esta
 
 TOTAI.... . 12
 
-**Art. 268** - Serão observadas, na instalaçao dos cursos de administração escolar, na constituição de suas turmas de alunos, na organização dos programas de ensino, as mesmos normas estabele- cidas no capítulo anterior para o funcionamento dos cursos de espe- cialização do ensino normal. TTULO III DA VIDA ESCOLAR
+**Art. 268** - Serão observadas, na instalaçao dos cursos de administração escolar, na constituição de suas turmas de alunos, na organização dos programas de ensino, as mesmos normas estabelecidas no capítulo anterior para o funcionamento dos cursos de especialização do ensino normal. TTULO III DA VIDA ESCOLAR
 
 #### CAPÍTULO I Dos trabalhos escolares
 
@@ -347,9 +347,9 @@ TOTAI.... . 12
 
 **Art. 292** - Estabeler-se-á ras aulas, entre profes - sor e os aluros, regime de ativa e constante colaboração.
 
-**Art. 30º** - Os trabalhos complementares compreende - rão pesquisas ou inquéritos propostos pelo professor, bem como a- tividades relacionadas com as instituições para-escolares.
+**Art. 30º** - Os trabalhos complementares compreende - rão pesquisas ou inquéritos propostos pelo professor, bem como atividades relacionadas com as instituições para-escolares.
 
-**Parágrafo único** - Os trabalhos complementares refe- rentes ao funcionamento de instituições para-escolares visarão a criar cordições propícias à formação dos sentimentos de sociabili dade e cooperação, merecendo especial cuidado as instituições que tenham por objetivo despertar e fomentar entre os educandos o in- teresse permanente pelos problemas nacionais e regionais.
+**Parágrafo único** - Os trabalhos complementares referentes ao funcionamento de instituições para-escolares visarão a criar cordições propícias à formação dos sentimentos de sociabili dade e cooperação, merecendo especial cuidado as instituições que tenham por objetivo despertar e fomentar entre os educandos o interesse permanente pelos problemas nacionais e regionais.
 
 #### CAPÍTULO II Do regime escolar e didático
 
@@ -359,19 +359,19 @@ a) - periodos letivos de 1º de março a 30 de junho e de 1º de agosto a 30 de 
 
 b) - períodos de férias de 16 de dezembro a 15 de fe vereiro e todo o mês de julho.
 
-**Parágrafo único** - A primeira quinzena de dezembro fi cará reservada aos exames orais de primeira época e a segunda meta de de fevereiro aos exames de sagunda época e do vestibular.
+**Parágrafo único** - A primeira quinzena de dezembro ficará reservada aos exames orais de primeira época e a segunda meta de de fevereiro aos exames de sagunda época e do vestibular.
 
-**Art. 329** - Os períodos e detas fixadas ro artigo an- terior poderão ser modificados, contanto que essa modificaçao nao
+**Art. 329** - Os períodos e detas fixadas ro artigo anterior poderão ser modificados, contanto que essa modificaçao nao
 
 - 16 - - 202 -ł contrarie os dispositivos da Legislação Federal que rege o assunto.
 
 **Art. 33º** - Haverá, diàriamente, trabalhos escola - res, exceto aos domingos e dias festivos.
 
-**Parágrafo único** - Serão suspensos os trabalhos es- colares: ra data aniversária de fundação do estabelecimento, no Dia do Professor (15 de outubro), nos dias considerados de luto para o estabelecimento, ou, sinda, quando ocorrer motivo de fôrça maior , a juizo do Diretor do estabelecimento, comunicado o fato ao Diretor do Departamento de Educação.
+**Parágrafo único** - Serão suspensos os trabalhos escolares: ra data aniversária de fundação do estabelecimento, no Dia do Professor (15 de outubro), nos dias considerados de luto para o estabelecimento, ou, sinda, quando ocorrer motivo de fôrça maior , a juizo do Diretor do estabelecimento, comunicado o fato ao Diretor do Departamento de Educação.
 
 #### CAPÍTULO III Dos programas e da orientação geral do engiro
 
-**Art. 34°** - Os programas das disciplinas serão sim- ples, claros e flexíveis e orgarizados segundo as bases e a orienta ção metodológica que o Ministério da Educação e Saúde expedir.
+**Art. 34°** - Os programas das disciplinas serão simples, claros e flexíveis e orgarizados segundo as bases e a orienta ção metodológica que o Ministério da Educação e Saúde expedir.
 
 **Art. 35º** - Atender-se-á na elaboração e na execu - ção dos programas às seguintes normas:
 
@@ -379,7 +379,7 @@ a) - adoção de processos pedagógicos ativos;
 
 b) - a educação moral e cívica não deverá constar de programa específico, mas decorrerá do espírito e da execução de todo o ensino, observadas as diretrizes estabelecidas pelos órgaos competentes;
 
-c) - nas aulas de metodologia deverá ser feita a ex plicação sistemática dos progranos de ensino primário, seus objeti- vos, articulações da matéria, indicação dos processos e normas de ensino, e ainda a revisao do conteúdo dêsses programas quando neces sário;
+c) - nas aulas de metodologia deverá ser feita a ex plicação sistemática dos progranos de ensino primário, seus objetivos, articulações da matéria, indicação dos processos e normas de ensino, e ainda a revisao do conteúdo dêsses programas quando neces sário;
 
 d) - prática do ensino será realizada nas escolasa nexas, em exercícios de observação e experimentação e de participa- mo real do discente no trabalho do mestre, de tal modo que nela se
 
@@ -393,17 +393,17 @@ e) - as aulas de desenho, artes aplicadas, música e canto orfeônico e educaç�
 
 **Art. 389** - Os programas de ensino das diversas dia ciplinas constantes do curso de formação de professores primários, do Instituto de Educação, serão elaborados pelos respectivos pro - fessores e depois de apreciados pelo Conselno Técnico, na forma es tabelecida pelo Regimento Interno daquele Instituto, submetidos à aprovação do Departamento de Educação.
 
-**§ 18** - Os programas postos em vigor serão triena] mente revistos pelos resnectivos professores, que, entretanto, so- mente poderão alterá-los, ou substituí-los, mediante estrita obser vancia dos dispositivos fixados neste artigo.
+**§ 18** - Os programas postos em vigor serão triena] mente revistos pelos resnectivos professores, que, entretanto, somente poderão alterá-los, ou substituí-los, mediante estrita obser vancia dos dispositivos fixados neste artigo.
 
 **§ 28** - Os programas vigentes no curso de formação de professores do Instituto de Educação, deverão ser rigorosamente observados nos demais estabelecimentos que mantenham curso de se - gundo ciclo de ensino normal.
 
-**Art. 398** - Serão oportunamente expedidos pelo De- partamento de Educação, através da Superintendência do Ensino Nor- mal, os programas de ensino das diversas disciplinas dos cursos - normais regionais.
+**Art. 398** - Serão oportunamente expedidos pelo Departamento de Educação, através da Superintendência do Ensino Normal, os programas de ensino das diversas disciplinas dos cursos - normais regionais.
 
 - 18 - - 204 -
 
 #### CAPÍTULO IV Dos alunos e da admissão aos cursos
 
-**Art. 40°** = Os alunos de estabelecimento de ensino normal serao sempre de matrícula regular, não se permitindo a acei- tação de alunos ouvintes.
+**Art. 40°** = Os alunos de estabelecimento de ensino normal serao sempre de matrícula regular, não se permitindo a aceitação de alunos ouvintes.
 
 **Art. 419** - Paraadmissão à primeira série do cur s o de qualquer dos cíclos de ensino normal, serao exigidas dos candida tos as seguintes condições:
 
@@ -411,15 +411,15 @@ a) - nacionalidade brasileira;
 
 b) - sanidade física e mental;
 
-c) - ausência de defeito físico ou distúrbio fun - cional que contra-indique o exercício da fun- çao docente;
+c) - ausência de defeito físico ou distúrbio fun - cional que contra-indique o exercício da funçao docente;
 
 d) - bom comportamento social;
 
 e) - habilitação nos exames de admissão ou vestiba lar.
 
-**Art. 422** - Para inscriçao nos exames de admissão ao curso do primeiro ciclo será exigida dos cardidatos prova de corclu sao dos estudos primários e idade mínima de dez (10) anca e seis (6) mêses; para inscriçao aos de segundo ciclo, certificado de con- clusao do primeiro ciclo, ou certificado de conclusão de curso gina sial, conclusão do curso comercial básico convenientemente adaptado ao curgo ginasial, e idade mínime de quinze (15) anos.
+**Art. 422** - Para inscriçao nos exames de admissão ao curso do primeiro ciclo será exigida dos cardidatos prova de corclu sao dos estudos primários e idade mínima de dez (10) anca e seis (6) mêses; para inscriçao aos de segundo ciclo, certificado de conclusao do primeiro ciclo, ou certificado de conclusão de curso gina sial, conclusão do curso comercial básico convenientemente adaptado ao curgo ginasial, e idade mínime de quinze (15) anos.
 
-**Art. 43º** - Os candidatos à matrícula em cursos de especialização do ensino normal deverão apresentar diploma de con - clusão do curso de segundo ciclo e prova de exercício do magistério primário em funçao pública, efetiva, ou interina, por dois (2) ance, no mínimo; os cardidatos à matrícula en curno: de administração es- colar, deverao apresentar igual diploma e prova de exercício do ma- gistério primário, em funçao pública efetiva, pelo menos por cinco (5) anos.
+**Art. 43º** - Os candidatos à matrícula em cursos de especialização do ensino normal deverão apresentar diploma de con - clusão do curso de segundo ciclo e prova de exercício do magistério primário em funçao pública, efetiva, ou interina, por dois (2) ance, no mínimo; os cardidatos à matrícula en curno: de administração escolar, deverao apresentar igual diploma e prova de exercício do magistério primário, em funçao pública efetiva, pelo menos por cinco (5) anos.
 
 - 19 - - 205 -
 
@@ -427,9 +427,9 @@ e) - habilitação nos exames de admissão ou vestiba lar.
 
 **Art. 44º** - Os exames de admissao ac curso de pri - meiro cíclo processar-se-ão na segunda metade de fevereiro, de acôr\_ do com as normas estabelecidas para os exames de admissao ao curs o ginasial, deverdo versar sobre matéria dos programas adotados para os mesmos exames.
 
-**Art. 458** - Os exames de admissao ao curso rormal de segundo ciclo constarao de provas escritas e oreio de nível ginasi- al e versarao sôbre matéria dos programas publicados especialment e para êsse fim, a serem oportunamente expedidos pela Superintenrên - cia do Ensino Normal.
+**Art. 458** - Os exames de admissao ao curso rormal de segundo ciclo constarao de provas escritas e oreio de nível ginasial e versarao sôbre matéria dos programas publicados especialment e para êsse fim, a serem oportunamente expedidos pela Superintenrên - cia do Ensino Normal.
 
-**Art. 46º** - Os exames de que trata o artigo anteri- or abrangerao as seguintes disciplinas:
+**Art. 46º** - Os exames de que trata o artigo anterior abrangerao as seguintes disciplinas:
 
 a) - Português;
 
@@ -447,7 +447,7 @@ f) - História do Brasil.
 
 **Art. 479** - Serão escritas as provas de Português e de Matemática, ambas de carater eliminatório.
 
-**Parágrafo único** - Somente poderá prosseguir ros e- xames o candidato que alcançar nota igual ou superior a cinquenta-
+**Parágrafo único** - Somente poderá prosseguir ros exames o candidato que alcançar nota igual ou superior a cinquenta-
 
 - 20 - - 206 - (50), em qualquer das provas a que se refere éste artigo.
 
@@ -455,17 +455,17 @@ f) - História do Brasil.
 
 **Art. 498** - A prova escrita de Português abrangerá:
 
-I - redaçao sôbre assunto sorteado de uma lista de vinte (20) pontos, orgenizada na ocasiao do exame pela banca exami- nadora;
+I - redaçao sôbre assunto sorteado de uma lista de vinte (20) pontos, orgenizada na ocasiao do exame pela banca examinadora;
 
 II - análise léxica e sintática de um trecho de oi to a dez linhas de autor clássico, brasileiro, ou porturuês;
 
 III - correção de textos.
 
-**Parágrafo único** - Serão atribuidos os seguintes va lores máximos: cinquenta (50) pontos para a redação, computando- se dez (10) portos para as qualidades de imaginação demonstradas pelo candidato; trinta (30) pontos para a análise; vinte (20) pontos pa- ra a correçao de textos.
+**Parágrafo único** - Serão atribuidos os seguintes va lores máximos: cinquenta (50) pontos para a redação, computando-se dez (10) portos para as qualidades de imaginação demonstradas pelo candidato; trinta (30) pontos para a análise; vinte (20) pontos para a correçao de textos.
 
-**Art. 509** - A prova escrita de Matemática compreen- derá:
+**Art. 509** - A prova escrita de Matemática compreenderá:
 
-I - três questoes, sob a forma de problemas, sor - teadas de uma lista de vinte (20) pontos, versando sobre partes di- ferentes do respectivo programa;
+I - três questoes, sob a forma de problemas, sor - teadas de uma lista de vinte (20) pontos, versando sobre partes diferentes do respectivo programa;
 
 II - dez outras questoes de caráter prático imedia to, comportardo a maior variedade possível de assuntos do programa.
 
@@ -493,7 +493,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **Art. 549** - As provas de Ciências Físicas e Naturais, Geografia do Brasil e História do Brasil abrangerão três assuntosdis tintos, sorteados de uma lista de vinte (20) pontos, em que serao des dobrados os respectivos programas.
 
-**Art. 55º** - Os exames de admissão ao curso de segun- do ciclo processar-se-ão na segunda metade de fevereiro, perante uma banca examinadore constituida de três (3) membros com a presença do fiscal designado pela Superintendência do Ensino Normal.
+**Art. 55º** - Os exames de admissão ao curso de segundo ciclo processar-se-ão na segunda metade de fevereiro, perante uma banca examinadore constituida de três (3) membros com a presença do fiscal designado pela Superintendência do Ensino Normal.
 
 **Art. 568** - A duraçao das provas escritas será de no venta (90) minutos, no máximo, não se computando o tempo gasto para sorteio do ponto e apresentação das questões; e a arguição de cada e xaminador, nas provas orais, durará o mínimo de cinco (5) minutos e o máximo de dez (10) minutos.
 
@@ -501,7 +501,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 - 208 - - 22 - derá haver tolerância, a critério da banca examinadora.
 
-**Art. 57º** - As provas não serão assinadas, proceden- do-se a identificação pelo sistema adotado nos cursos secundários. Parágrofo único - As provas assinadas ou com qual - quer sinal de identificação terão nota zero (0).
+**Art. 57º** - As provas não serão assinadas, procedendo-se a identificação pelo sistema adotado nos cursos secundários. Parágrofo único - As provas assinadas ou com qual - quer sinal de identificação terão nota zero (0).
 
 **Art. 582** - As notas das provas orais, como as das escritas, serao graduadas na escala de zero a cem.
 
@@ -509,13 +509,13 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **Art. 59º** - Serão considerados habilitados nos exa - mes de admissão os candidatos que obtiverem, em cada disciplina, a média igual ou superior a cinquenta (50) e, no conjunto das discipli nas, a média igual ou superior a sessenta (60).
 
-**Art. 609** - Encerrados os trabalhos dos exames, será lavrada uma ata de classificação dos candidatos habilitados, por or- dem decrescente das médias aritméticas obtidas no conjunto das disci plinas, para que seja assegurada a preferência, na matrícula, de a - côrdo com o número de vagas existentes, nos que tenham alcançado me- lhores pontos.
+**Art. 609** - Encerrados os trabalhos dos exames, será lavrada uma ata de classificação dos candidatos habilitados, por ordem decrescente das médias aritméticas obtidas no conjunto das disci plinas, para que seja assegurada a preferência, na matrícula, de a - côrdo com o número de vagas existentes, nos que tenham alcançado melhores pontos.
 
 **Parágrafo único** - Em igualdade de condições, será dada a preferência ao candidato que tiver obtido melhor média glo - bal na última série do curso ginasial.
 
 **Art. 612** - É vedada a repetiçao, no mesmo ano, de exames de admissao, no mesmo, ou em outro qualquer estabelecimento.
 
-**Parágrafo único** - Para o disposto reste artigo, lo- go após o término dos exames, cada estabelecimento de ensino normal enviará aos estabelecimentos bongeneres a relação nominal dos candi- detos inabilitados.
+**Parágrafo único** - Para o disposto reste artigo, logo após o término dos exames, cada estabelecimento de ensino normal enviará aos estabelecimentos bongeneres a relação nominal dos candi- detos inabilitados.
 
 **Art. 628** - Somente terão validade os exames de ad - missão prestados em estabelecimentos particulares, quando realizados, desde o início até o término das provas, sob a direta fiscalização
 
@@ -545,19 +545,19 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **§ 2º** - Os portadores de certificados de conclusao de qualquer dêstes cois cursos poderão ser matriculados na segun da série do curso de formação de professores, mediante prestação de exame de adaptação das disciplinas da primeira série do aludido cur so, não estudades no segundo ciclo do ensino secundário.
 
-**Art. 69º** - É permitida a transferência de aluros de um para outro estebelecimento de ensino normal em curso do mes- mo ciclo, durante os mêses de janeiro e fevereiro, ou julho, medi- ante apresentaçao do histórico da vida escolar de cada um.
+**Art. 69º** - É permitida a transferência de aluros de um para outro estebelecimento de ensino normal em curso do mesmo ciclo, durante os mêses de janeiro e fevereiro, ou julho, mediante apresentaçao do histórico da vida escolar de cada um.
 
-**Art. 709** - Poderão ser aceitas transferências de alunos procedentes de estabelecimentos de en ino normal de outras unidades federados, desde que seja neles observado o curriculo fi- xado na presente lei.
+**Art. 709** - Poderão ser aceitas transferências de alunos procedentes de estabelecimentos de en ino normal de outras unidades federados, desde que seja neles observado o curriculo fixado na presente lei.
 
-**Parágrafo único** - No caso de discordância na dis- tribuição das disciplinas, somente será aceita a transferência me diante prestação de exame de adaptaçao ao plano de ensino vigente. CAPITULO VII Da habilitação dos alunos e das provas
+**Parágrafo único** - No caso de discordância na distribuição das disciplinas, somente será aceita a transferência me diante prestação de exame de adaptaçao ao plano de ensino vigente. CAPITULO VII Da habilitação dos alunos e das provas
 
 **Art. 712** - A habilitaçao dos alunos, para efeito
 
-- 25 - - 211 - de promoção à série imediata, ou conclusão de curso, dependerá , em cada disciplina, de uma nota anual de exercícios, da nota obti- da em prova parcial e das notas do exame final.
+- 25 - - 211 - de promoção à série imediata, ou conclusão de curso, dependerá , em cada disciplina, de uma nota anual de exercícios, da nota obtida em prova parcial e das notas do exame final.
 
-**Parágrafo único** - As notas serão expressas em es- cala de zero a cem, podendo ser graduadas de cinco em cinco pontos.
+**Parágrafo único** - As notas serão expressas em escala de zero a cem, podendo ser graduadas de cinco em cinco pontos.
 
-**Art. 728** - A partir de março, e excetuados os mê- ses em que se realizem provas escritas, será dada, em cada disci - plina, e a cada aluno, pelo respectivo professor, uma rota resul - tente da avaliação de seu aproveitamento. A média aritmética des - sas notas mensaio será a nota anual de exercícios.
+**Art. 728** - A partir de março, e excetuados os mêses em que se realizem provas escritas, será dada, em cada disci - plina, e a cada aluno, pelo respectivo professor, uma rota resul - tente da avaliação de seu aproveitamento. A média aritmética des - sas notas mensaio será a nota anual de exercícios.
 
 **Parágrafo único** - Se por falta de comparecimento de aluno, nao se puder apurar o seu aproveitamento, ser-lhe-á atri buida a rota (0).
 
@@ -569,7 +569,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **§ 2º** - O programa para as provas finais versará só bre tôda a matéria lecionada, dividida em vinte (20) pontos cada um contendo também três partes diferentes da matéria.
 
-**Art. 758** - As provas escritas terão duração máxi- ma de noventa (90) minutos contando-se o tempo gasto no sorteio do ponto e elaboração das respectivas questões.
+**Art. 758** - As provas escritas terão duração máxima de noventa (90) minutos contando-se o tempo gasto no sorteio do ponto e elaboração das respectivas questões.
 
 - 26 - - 212 -
 
@@ -579,7 +579,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **Art. 76º** - Nenhum aluno poderá ser submetido a mais de duas provas por dia.
 
-**Art. 77º** - As provas orais serao prestadas perante uma comissao examinadora de três membros, dois dos quais arguirão o aluno durante dez minutos, no máximo, sobre um ponto sorteado na o- casião, podendo o presidente da banca arguir por mais cinco minutos.
+**Art. 77º** - As provas orais serao prestadas perante uma comissao examinadora de três membros, dois dos quais arguirão o aluno durante dez minutos, no máximo, sobre um ponto sorteado na ocasião, podendo o presidente da banca arguir por mais cinco minutos.
 
 **§ 1º** - O primeiro examinador será o professor de a deira; o segundo, o professor de mesma matéria, ou de matéria corre lata.
 
@@ -597,7 +597,7 @@ III - análise gramatical do trecho sorteado, compre endendo os diferentes ponto
 
 **Parágrafo único** - A nota final resultará da média aritmética da nota anual de exercícios e das atribuidas na prova - parcial e nas duas provas do exame final.
 
-**Art. 822** - Aos aluros que nao tiverem obtido habi litaçao em uma ou duas disciplinas, será assegurado o direito de prestarem exames finais em segunda época, na segunda metade de fe- vereiro.
+**Art. 822** - Aos aluros que nao tiverem obtido habi litaçao em uma ou duas disciplinas, será assegurado o direito de prestarem exames finais em segunda época, na segunda metade de fevereiro.
 
 **Parágrafo único** - Na hipótese supra dêste artigo, o cálculo de habilitaçao se fará pela mesma forma indicada ro arti go precedente, substituirdo-se, apenas, as notas das provas da pri meira época pelas da segunda.
 
@@ -609,9 +609,9 @@ a) - doença impeditiva do trabalho escolar, com - provada pelo Serviço de Higi
 
 b) - luto em consequência de falecimento de pes - soa de sua família, ocorrido no decurso das provas ou exames.
 
-**§ 18** - 4 segunda chamada deverá ser requerida pe- lo aluno, ou seu representante legal, ao Diretor do estabelecimen- to, até o terceiro dia útil após a verificação da falta.
+**§ 18** - 4 segunda chamada deverá ser requerida pelo aluno, ou seu representante legal, ao Diretor do estabelecimento, até o terceiro dia útil após a verificação da falta.
 
-**§ 29** - Somente será permitida a segunda chamada p ra a prova parcial e os exames finaio de primeira época, até trin- ta dias depois da primeira, e para os exames de segunda época, até
+**§ 29** - Somente será permitida a segunda chamada p ra a prova parcial e os exames finaio de primeira época, até trinta dias depois da primeira, e para os exames de segunda época, até
 
 - 28 - - 214 - o último dia útil de fevereiro.
 
@@ -623,7 +623,7 @@ b) - luto em consequência de falecimento de pes - soa de sua família, ocorrido
 
 **Art. 878** - Aos habitantes em curso de especializa- çao, ou de administraçao escolar, serão expedidos os competentes cer tificados.
 
-**Parágrafo único** - Será exigido certificado de habi litação em cursos de administração escolar aos professores que pre- tendem acesso aos cargos de diretores e inspetores escolares, orien tadores de ensino, auxiliares estatísticos e encarregados de provas e medidas escolares.
+**Parágrafo único** - Será exigido certificado de habi litação em cursos de administração escolar aos professores que pretendem acesso aos cargos de diretores e inspetores escolares, orien tadores de ensino, auxiliares estatísticos e encarregados de provas e medidas escolares.
 
 **Art. 889** - 03 certificados e diplomas obedecerãoa0 modêlo oficialmente adotado, devendo conter indicações claras sôbre a natureza do curso, sua duraçao disciplinas componentes e notasres pectivas.
 
@@ -633,23 +633,23 @@ b) - luto em consequência de falecimento de pes - soa de sua família, ocorrido
 
 - 29 - - 215 -
 
-Art. 90l - A colaçao de gráu dos alunos concluin- tes do curso de formaçao de professores primários e a entrega dos respectivos diplomas, deverão ser realizadas em sessão solene da Con gregaçao do estabelecimento.
+Art. 90l - A colaçao de gráu dos alunos concluintes do curso de formaçao de professores primários e a entrega dos respectivos diplomas, deverão ser realizadas em sessão solene da Con gregaçao do estabelecimento.
 
-**Art. 919** - No ato da colaçao de gráu, prestarão œ diplomados o seguinte compromisso: " JURAMOS QUE HAVEMOS DE CUMPRIR FIELMENTE TODOS OS DEVERES INERENTES AO CARGO DE PROFESSO- RES A QUE NOS DESTINAMOS".
+**Art. 919** - No ato da colaçao de gráu, prestarão œ diplomados o seguinte compromisso: " JURAMOS QUE HAVEMOS DE CUMPRIR FIELMENTE TODOS OS DEVERES INERENTES AO CARGO DE PROFESSORES A QUE NOS DESTINAMOS".
 
 **Art. 92º** - Para a solenidade da colação de gráu, os alunos concluintes elegerão um paraninfo que deve ser, de prefe - rência, professor do estabelecimento.
 
-**Art. 932** - À solenidade da colaçao de gráu poderá ser dado um cunho literário e artístico, devendo o discurso do aluno orador ser submetido à prévia apreciação da diretoria do estabeleci- mento.
+**Art. 932** - À solenidade da colaçao de gráu poderá ser dado um cunho literário e artístico, devendo o discurso do aluno orador ser submetido à prévia apreciação da diretoria do estabelecimento.
 
 ### TÍTULO IV DA ORGALIZAÇAO ESCOLAR CAPITULO I Da admiristraçao escolar
 
-Art. 94% - A administraçao de cada estabelecimen- to de ensino normal será enfeixada na autoridade do Diretor.
+Art. 94% - A administraçao de cada estabelecimento de ensino normal será enfeixada na autoridade do Diretor.
 
-**Parágrafo único** - Compete ao Diretor presidir ao funcionamento dos serviços escolares, aos trabalhos letivos, às ati- vidades dos alunos e às relações da comunidade escolar com a vida ex terior, velando por que se cumpra, no âmbito de sua açao, o plano e- ducacional vigente no País e, particularmente, no Estado.
+**Parágrafo único** - Compete ao Diretor presidir ao funcionamento dos serviços escolares, aos trabalhos letivos, às atividades dos alunos e às relações da comunidade escolar com a vida ex terior, velando por que se cumpra, no âmbito de sua açao, o plano educacional vigente no País e, particularmente, no Estado.
 
 Art. 95% - Serao observadas, nos estabelecimentos de ensino rormal, as seguintes prescriçoes pertinentes à administra- ç@o escolar:
 
-- 30 - - 216 - 1 - Serao mantidos com a necessária eficiência os serviços administrativos, sobretudo os que se referem à escrituraçao e ao arquivo, à conservaçao material e à ordem do aparelhamento esco lar, à saúde e à recreação dos educandos; 2 - as matrículas deverao ser limitadas a capaci- dade didática do estabelecimento, princinalmente no que concerre às instalaçoes e ao materiel de enciro, nao sendo permitida a constitui çao de turmas de mais de cinquenta (50) aluros; 3 - a comunidade escolar estabelecerá contactocom as atividades exteriores, que lhe possam comunicar a fôrça e o rumo da vida, dentro. porém, dos limites suficientes para assegurar o bom êxito da obra educativa; 4 - haverá entendimento constante entre a direçao escolar e a família de cada aluro, no interêsce da educaçao dênte , sendo aconselhavel a manutençao de Círculos de Pais e Mestres.
+- 30 - - 216 - 1 - Serao mantidos com a necessária eficiência os serviços administrativos, sobretudo os que se referem à escrituraçao e ao arquivo, à conservaçao material e à ordem do aparelhamento esco lar, à saúde e à recreação dos educandos; 2 - as matrículas deverao ser limitadas a capacidade didática do estabelecimento, princinalmente no que concerre às instalaçoes e ao materiel de enciro, nao sendo permitida a constitui çao de turmas de mais de cinquenta (50) aluros; 3 - a comunidade escolar estabelecerá contactocom as atividades exteriores, que lhe possam comunicar a fôrça e o rumo da vida, dentro. porém, dos limites suficientes para assegurar o bom êxito da obra educativa; 4 - haverá entendimento constante entre a direçao escolar e a família de cada aluro, no interêsce da educaçao dênte , sendo aconselhavel a manutençao de Círculos de Pais e Mestres.
 
 #### CAPÍTULO II Dos professores de ensino normal
 
@@ -661,27 +661,27 @@ Art. 95% - Serao observadas, nos estabelecimentos de ensino rormal, as seguintes
 
 **§ 1º** - Sempre que se verificar, na localidade, a falta de candidatos ao magistério, legalmente habilitados, na forma
 
-- 31 - - 217 - do presente artigo, poderá ser adotado o regime de eutorização con- dicional, por doin anos, deperdente de exame de suficiência, a ser prestado perente comissão examiradora, designeda pela Secretaria de Educação e Saúde.
+- 31 - - 217 - do presente artigo, poderá ser adotado o regime de eutorização condicional, por doin anos, deperdente de exame de suficiência, a ser prestado perente comissão examiradora, designeda pela Secretaria de Educação e Saúde.
 
 **§ 2º** - Para atendimento do previsto no parágrafo anterior, serao adotadas as exigências e dispositivos constantesdas leis e regulamentos que regem o assunto.
 
-**§ 3º** - Nao se referem aos professores de estabe- lecimento oficial de ensino normal, rem tão pouco sos portadores de certificado de registro defiritivo expedido pelo Mirioterio da Edu- cação e Saúde, nas respectives discipline, os dispositivos constan tes do presente artigo.
+**§ 3º** - Nao se referem aos professores de estabelecimento oficial de ensino normal, rem tão pouco sos portadores de certificado de registro defiritivo expedido pelo Mirioterio da Educação e Saúde, nas respectives discipline, os dispositivos constan tes do presente artigo.
 
 **Art. 982** - Nenhuma alteração no quadro do corpo docente de estabelecimento municipal, ou particular, de engiro nor- mel poderá ocorrer, sem que tenha havido prévia autorização do De - partamento de Educação e da Superintendência do Ensino Normal.
 
 **Art. 992** - Fice desde já instituido na Superin - tendência do Ensino Normal, o registro de professor de ensino por - mal do primeiro e do segundo ciclo, o qual será gratuito e organiza do nos moldes do regintro de professor de ensino secundário, do Mi- mistério de Educação e Saúde. Parágrafo úrico - Para cumprinento do dispostono presente artigo, adotarão os estabelecimentos de ensino cormal exis tentes no Estado as necessárias providências, no sentido de ser pro cedido o imediato registro dos seus professores em exercício e em gozo de licença.
 
-**Art. 100º** - Aos professores de ensino rormel se- rá assegurada remuneração condígna, que se pagará, pontualmente , nas bases estabelecidas para o ersiro secundário. CAPITULO III
+**Art. 100º** - Aos professores de ensino rormel será assegurada remuneração condígna, que se pagará, pontualmente , nas bases estabelecidas para o ersiro secundário. CAPITULO III
 
 - 32 - - 218 - Da fiscalização dos estabelecimentos equiparados
 
-**Art. 101º** - O Departamento de Educação através da Superintendência do Ensino Normal, exercerá inspeção sôbre os estabe lecimentos oficiais, ou particulares, de ensino normal, por intermé- dio de inspetores devidamente credenciados junto a cada estabeleci - mento.
+**Art. 101º** - O Departamento de Educação através da Superintendência do Ensino Normal, exercerá inspeção sôbre os estabe lecimentos oficiais, ou particulares, de ensino normal, por intermédio de inspetores devidamente credenciados junto a cada estabeleci - mento.
 
-**§ 1º** - 1 inspeção far-se-á não sòmente 3ob o pon- to de vista administretivo, mas, ainda, com caráter de orientação pe dagógica, nos moldes da presente Lei.
+**§ 1º** - 1 inspeção far-se-á não sòmente 3ob o ponto de vista administretivo, mas, ainda, com caráter de orientação pe dagógica, nos moldes da presente Lei.
 
 **§ 2º** - A inspeção limitar-se-á ao mínimo indispen sável à manutenção da órdem e eficiência escolares.
 
-**§ 3º** - Será assegurado, em sua plenitude, o prin- cípio de autoridade de direção do estabelecimento e dos seus profes- sores.
+**§ 3º** - Será assegurado, em sua plenitude, o princípio de autoridade de direção do estabelecimento e dos seus professores.
 
 **Art. 102°** - Os inspetores dos estebelecimentos men cionados no artigo anterior, mediante proposta do Departamento de E- ducação, serão nomeados e pagos pelo Govêrno do Estado. VETADO.
 
@@ -689,31 +689,31 @@ Art. 95% - Serao observadas, nos estabelecimentos de ensino rormal, as seguintes
 
 a) - visitar o estabelecimento que estiver sob a sua fiscalização, pelo menos uma vez, semanalmente, verificando se estão fielmente cumpridas as obrigações decorrentes da equiparação;
 
-b) - executar e fazer executar as decisões e ins- truções emanadas das nutoridades superiores de União e do Estado;
+b) - executar e fazer executar as decisões e instruções emanadas das nutoridades superiores de União e do Estado;
 
-c) - manter imediato contacto com a vida do esta- belecimento, para apreciação direta do que se faz necessário, quento à eficiência e ao desenvolvimento do trabalno educativo, propondo as medidas adequadas no bom andamento Gas atividades escolares;
+c) - manter imediato contacto com a vida do estabelecimento, para apreciação direta do que se faz necessário, quento à eficiência e ao desenvolvimento do trabalno educativo, propondo as medidas adequadas no bom andamento Gas atividades escolares;
 
-d) - providenciar para que sejam estritamente ob- servados os horários das aulas e integralmente executados os progra-
+d) - providenciar para que sejam estritamente observados os horários das aulas e integralmente executados os progra-
 
 - 33 - - 219 - mas de ensino oficialmente adotados;
 
 e) - comunicar à Superintendência do Ensino Normal os fatos relativos ao início, interrupção e cessação de exercíci o dos professores de cursos normais;
 
-f) - proceder à verificação da pontualidade de pa- gamento aos professores e funcionários;
+f) - proceder à verificação da pontualidade de pagamento aos professores e funcionários;
 
-g) - providenciar para que sejam recolhidos, no i- nício de cada semestre, as taxas referentes à fiscalização do esta- belecimento;
+g) - providenciar para que sejam recolhidos, no início de cada semestre, as taxas referentes à fiscalização do estabelecimento;
 
 h) - remeter ao órgão competente do Departamento de Educação a tabela de joias e anuidades fixadas para cada ano letivo;
 
 i) - assistir às lições, exercícios práticos e tra balhos complementares, no mínimo, uma vez, semanalmente;
 
-j) - superintender os trabalhos das provas parci - ais, os exames finais e os de admissão ou vestibular ao curso nor - mal, tanto do primeiro como do segundo cíclo, zelando pela fiel ob- servância das normas regulamentares, suspendendo e propondo a anula ção daqueles em que tenha havido preterição e formalidades essenci- ais;
+j) - superintender os trabalhos das provas parci - ais, os exames finais e os de admissão ou vestibular ao curso nor - mal, tanto do primeiro como do segundo cíclo, zelando pela fiel observância das normas regulamentares, suspendendo e propondo a anula ção daqueles em que tenha havido preterição e formalidades essenciais;
 
 k) - resolver as questões e dúvidas que se suscita rem entre os membros das bancas examinadoras, ou forem apresentadas pela diretoria do estabelecimento; 1) - abrir, rubricar e encerrar os livros de atas e termos de exames, bem como rubricar as folhas destinadas às provas e assinar os boletins, ou atas de provas parciais, finais e de ad - missão;
 
-m) - providenciar para que sejam mantidos em dia e na devida ordem os serviços do arquivo e da secretaria, dando espe- cial atenção ao registro de notas e médias dos alunos;
+m) - providenciar para que sejam mantidos em dia e na devida ordem os serviços do arquivo e da secretaria, dando especial atenção ao registro de notas e médias dos alunos;
 
-n) - remeter, periòdicamente, à Superintendênciado Ensino Normal, relatórios precisos do movimento escolar, acompanha- dos dos documentos de que trata a alínea 1, do artigo l1, da presen te Lei;
+n) - remeter, periòdicamente, à Superintendênciado Ensino Normal, relatórios precisos do movimento escolar, acompanhados dos documentos de que trata a alínea 1, do artigo l1, da presen te Lei;
 
 - 220 - - 34 -
 
@@ -723,19 +723,19 @@ p) - vetar ou suspender as deliberações que atenta - rem contra o plano de ens
 
 q) - promover a apuração de irregularidades ocorri - das, participindo à Superintendência do Ensino Normal as infrações dos dispositivos legais, porventura verificados;
 
-r) - propor a instauração de processos administrati- vos, bem como e suspensão ou cassação do regime de equiparação à auto ridade competente, de acôrdo com os dispositivos constantes do artigo 128.
+r) - propor a instauração de processos administrativos, bem como e suspensão ou cassação do regime de equiparação à auto ridade competente, de acôrdo com os dispositivos constantes do artigo 128.
 
 Art. 1040- Os inspetores de ensino normal junto aos estabelecimentos equiparados, somente terão interferência na organiza ção e funcionamento dos cursos respectivos. CAPITULO IV Da construção e do aparelhamento escolar
 
-**Art. 105** - Os estabelecimentos de ensino normal, pa- ra que possam vàlidamente funcionar, deverão atender, quanto à cons - trução, reforma ou ampliação do edifício ou dos edifícios que utiliza rem e quanto ao seu aparelhamento escolar, às normas pedarógicas esta belecidas pelo Ministério da Educação e Saúde e pelo órgão competente da Secretaria de Educação e Saúde do Estado. CAPITULO V Do regimento interno
+**Art. 105** - Os estabelecimentos de ensino normal, para que possam vàlidamente funcionar, deverão atender, quanto à cons - trução, reforma ou ampliação do edifício ou dos edifícios que utiliza rem e quanto ao seu aparelhamento escolar, às normas pedarógicas esta belecidas pelo Ministério da Educação e Saúde e pelo órgão competente da Secretaria de Educação e Saúde do Estado. CAPITULO V Do regimento interno
 
 **Art. 106º** - Cada estabelecimento de ensino normal te
 
-- 35 - - 221 - rá um regimento interno destinado a definir, de modo especial, a sua organização e a sua vida escolar, nos moldes da legislação vigente , bem como o seu regime disciplinar, claramente fixado para os respec- tivos corpos docente, discente e administrativo.
+- 35 - - 221 - rá um regimento interno destinado a definir, de modo especial, a sua organização e a sua vida escolar, nos moldes da legislação vigente , bem como o seu regime disciplinar, claramente fixado para os respectivos corpos docente, discente e administrativo.
 
-§ 1ª - O regime interno organizado para cada estabe- lecimento equiparado somente entrará em vigor, depois de aprovado pe la Superintendência do Ensino Normal.
+§ 1ª - O regime interno organizado para cada estabelecimento equiparado somente entrará em vigor, depois de aprovado pe la Superintendência do Ensino Normal.
 
-**§ 2º** - A aprovação dos regimentos dos estabelecimen- tos que requeiram equiparação será deferida, implìcitamente, no res- pectivo procenso, ao ser concedido reconhecimento, nos termos da pre sente Lei.
+**§ 2º** - A aprovação dos regimentos dos estabelecimentos que requeiram equiparação será deferida, implìcitamente, no respectivo procenso, ao ser concedido reconhecimento, nos termos da pre sente Lei.
 
 **§ 3º** - Modil'icação alguma poderá ser feita no resi - mento dos estabelecimentos de ensino normal, sem prèvia autorização da Superintendência do Ensino Normal.
 
@@ -743,13 +743,13 @@ Art. 1040- Os inspetores de ensino normal junto aos estabelecimentos equiparados
 
 **Art. 1082** - A penalidade de suspensão do aluno, quan do em período de provas, ou de exames, acarretará a perda dos mesmos.
 
-**Art. 109º** - Nenhuma penalidade escolar poderá ser a- dotada em regimentos internos dos estabelecimentos particulares de ensino normal, para efeito de obrigar o responsável pelo aluno ao pa gamento de contribuições devidas.
+**Art. 109º** - Nenhuma penalidade escolar poderá ser adotada em regimentos internos dos estabelecimentos particulares de ensino normal, para efeito de obrigar o responsável pelo aluno ao pa gamento de contribuições devidas.
 
 **Art. 110º** - Na defesa de seus interêsses e por f lta de cumprimento de dispositivos regimentais, poderá o estubelecimento expedir os documentos de trinsferencia do aluno, de acôrdo con o dig posto no artico 69, desta Lei.
 
 **Art. 1119** - Em inquérito regulamentar, será o alun o menor assistido de seu responsável.
 
-Art. 112e - No caso de recorrer o aluno, ou candida- to, a meios fraudulentos, na realização de provas ou exanes, são com
+Art. 112e - No caso de recorrer o aluno, ou candidato, a meios fraudulentos, na realização de provas ou exanes, são com
 
 - 36 - - 222 - petentes para anulá-los, tanto o inspetor do estabelecimento, como os professores responsáveis, no momento, pelo ato escolar. CAPITULO VI Da gratuidade do ensino oficial e da assistência escolar
 
@@ -761,9 +761,9 @@ Art. 112e - No caso de recorrer o aluno, ou candida- to, a meios fraudulentos, n
 
 **Parágrafo único** - A administração, as modalidades de assistência escolar e as normas para manutenção e funcionamento da Caixa Escolar mencionada neste artigo, serão objeto de conveniente re gulamentação, que constará dos respectivos estatutos. CAPITULO VII Das contribuições e das bolsas escolares
 
-**Art. 1162** - A contribuição exigida dos alunos, pelos estabelecimentos particulares de ensino normal, será módica e cobra- da conforme as tabelas que cada um deverá remeter, antes do início do ano letivo ao Departamento de Educação para êste emitir a necessária apreciação.
+**Art. 1162** - A contribuição exigida dos alunos, pelos estabelecimentos particulares de ensino normal, será módica e cobrada conforme as tabelas que cada um deverá remeter, antes do início do ano letivo ao Departamento de Educação para êste emitir a necessária apreciação.
 
-**§ 19** - As contribuições, fixadas em anuidades, pode- rão ser subdivididas em tantas cotas ou parcelas quantas forem con - vencionadas entre a direção do estabelocimento e o responsável pelo aluno. • 2º - É permitida a cobrança de uma joia anual dema trícula.
+**§ 19** - As contribuições, fixadas em anuidades, poderão ser subdivididas em tantas cotas ou parcelas quantas forem con - vencionadas entre a direção do estabelocimento e o responsável pelo aluno. • 2º - É permitida a cobrança de uma joia anual dema trícula.
 
 - 37 - - 223 -
 
@@ -771,7 +771,7 @@ Art. 112e - No caso de recorrer o aluno, ou candida- to, a meios fraudulentos, n
 
 **Art. 1172** - As vagas verificadas, por ocasião da ma - trícula nos estabelecimentos de ensino normal, serão preferentemente ocupadas por candidatos beneficiados por bolsas escolares, concedidas pelo Govêrno do Estado.
 
-**Parágrafo único** - A direção do estabelecimento que houver recebido bolsitas, remeterá, com a necessária antecedência, ao órgão competente do Departamento de Educação, a relação nominal dos a lunos que deixaram de ser promovidos por falta de frequencia, dos de- pedentes de exame em segunda época, sem motivo justificado, e bem as- sim dos que não obriverem promoção. CAPITULO VIII Das escolas anéxas
+**Parágrafo único** - A direção do estabelecimento que houver recebido bolsitas, remeterá, com a necessária antecedência, ao órgão competente do Departamento de Educação, a relação nominal dos a lunos que deixaram de ser promovidos por falta de frequencia, dos de- pedentes de exame em segunda época, sem motivo justificado, e bem assim dos que não obriverem promoção. CAPITULO VIII Das escolas anéxas
 
 Art. 118% - Todos os estabelecimentos de ensino nor - mal manterão escolas primárias anexas, que terão a função específic a de servir como campo de observação, demonstração e prática de ensin o aos professores e alunos dos referidos estabelecimentos.
 
@@ -779,7 +779,7 @@ Art. 118% - Todos os estabelecimentos de ensino nor - mal manterão escolas prim
 
 **§ 2º** - Cada escola normal manterá um grupo escolar e um jardim da infância.
 
-**§ 3º** - O Instituto de Educação manterá, também, um grupo escolar e um jardim da infância, enquadrados na Escola de Apli- cação, diretamente subordinados à Diretoria do Instituto de Educação.
+**§ 3º** - O Instituto de Educação manterá, também, um grupo escolar e um jardim da infância, enquadrados na Escola de Aplicação, diretamente subordinados à Diretoria do Instituto de Educação.
 
 **Art. 119º** - Além das escolas primárias referidas no artigo anterior, cada escola normal de segundo cíclo deverá manter um ginásio, sob o regime de reconhecimento oficial.
 
@@ -793,9 +793,9 @@ Art. 118% - Todos os estabelecimentos de ensino nor - mal manterão escolas prim
 
 Art. 122e - Os objetivos, a organização geral, a cons tituição do professorado, o regime escolar e as atividades didáticas- das escolas primárias anexas aos estabelecimentos de ensino normal , obedecerão às normas estabelecidas na Lei Orgânica do Ensino Primário.
 
-**Parágrafo único** - O provimento das cadeiras primárias da Escola de Aplicação será feito mediante proposta do Diretor do Ins tituto de Educação e ouvido o Departamento de Educação, devendo a es- colha recair em professoras que possuam cursos do INEP, ou de especia lização. TITULO V Das disposições gerais e transitórias
+**Parágrafo único** - O provimento das cadeiras primárias da Escola de Aplicação será feito mediante proposta do Diretor do Ins tituto de Educação e ouvido o Departamento de Educação, devendo a escolha recair em professoras que possuam cursos do INEP, ou de especia lização. TITULO V Das disposições gerais e transitórias
 
-**Art. 1238** - Não poderão funcionar no Estado estabele- cimentos de ensino normal que desetendam aos princípios e preceitos da
+**Art. 1238** - Não poderão funcionar no Estado estabelecimentos de ensino normal que desetendam aos princípios e preceitos da
 
 Lei Orgânica do Ensino Normal, e às instruções complementares que vie rem a ser expedidas, a respeito do funci nomento dos cursos normaisre gionais e dos cursos de formação de professores primários.
 
@@ -811,19 +811,19 @@ Lei Orgânica do Ensino Normal, e às instruções complementares que vie rem a 
 
 **Art. 1289** - As subvenções dos estabelecimentos par- ticuleres de ensiro normal poderão ser supressas em qualquer tempo, a juizo do Govêrno, en virtude de falta de cumprimento do disposto no artico anterior.
 
-**Art. 129º** - Os cursos de especialização do ensino normal e os de administradores escolares destinam-se precìpuamente a professores pertercentes ao quadro do magistério primário da Paraí- ba, mas poderao também ser frequentados por professores de outras y nidades federativas, ou por professores particularem, mediante por- mas e acordos especiais, a propósito estibelecidos pelas autorida - des de encino às quais estiverem subordinados os reforidos cursos.
+**Art. 129º** - Os cursos de especialização do ensino normal e os de administradores escolares destinam-se precìpuamente a professores pertercentes ao quadro do magistério primário da Paraíba, mas poderao também ser frequentados por professores de outras y nidades federativas, ou por professores particularem, mediante por- mas e acordos especiais, a propósito estibelecidos pelas autorida - des de encino às quais estiverem subordinados os reforidos cursos.
 
 **Art. 130º** - Será concedida a matrícula, nos cursos referidos no ar'igo anterior, aos professores estaduais que para ela se tenham habilitado, consoante as dimposições regulamentares res - pedtivas, desde que nao conste de cua ficha funcioral nota desabo - nadora e tenham revelado vocação para o magistério, condições de que farão a necessária prova.
 
 - 226 - - 40 -
 
-**Art. 131°** - Depois de aproveitados os professores do Instituto Nacional de Estudos Pedagógicos, somente os portadores de certificados de conclusão de cursos de administração escolar, expe- didos nos termos do artico 87, poderão ter acesso aos cargos vagos, ou que vierem a vagar, para os quaio conseguiram a respectiva habi- litaçao, sendo assegurada a preferência aos que tiverem revelado maior aproveitamento.
+**Art. 131°** - Depois de aproveitados os professores do Instituto Nacional de Estudos Pedagógicos, somente os portadores de certificados de conclusão de cursos de administração escolar, expedidos nos termos do artico 87, poderão ter acesso aos cargos vagos, ou que vierem a vagar, para os quaio conseguiram a respectiva habilitaçao, sendo assegurada a preferência aos que tiverem revelado maior aproveitamento.
 
-**Art. 132º** - 0 regime escolar e o didático e o pro - cesso de avaliação dos resultados escolares dos cursos de especiali zaçao e de adminintração escolar, obedecerao aos prircínios indica- dos nesta Lei em tudo quento lhe possa aplicar.
+**Art. 132º** - 0 regime escolar e o didático e o pro - cesso de avaliação dos resultados escolares dos cursos de especiali zaçao e de adminintração escolar, obedecerao aos prircínios indicados nesta Lei em tudo quento lhe possa aplicar.
 
 **Art. 1339** - A partir do ano letivo de 1953, todos œ alunos dos cursos de primeiro e segundo cíclo de ensino normal pas- sarao a observar, integralmente, o plano de ensino estabelecido por esta Lei.
 
-**Art. 1348** - Os programas de ensino a gerem organiza dos, segundo as normas regulamentares respectivas, e que vigorarão a partir de 1053, serao publicados no Diário Oficial, para conheci- mento dos interessados.
+**Art. 1348** - Os programas de ensino a gerem organiza dos, segundo as normas regulamentares respectivas, e que vigorarão a partir de 1053, serao publicados no Diário Oficial, para conhecimento dos interessados.
 
 **Art. 1359** - Os casos omissos nesta Lei e nos regi - mentos internos dos estabelecimentos do ensino normal, serao resol- vidon, nob conculta ao Minintério de Educaçao e Saúde pela Supe - rintendência do Ensino Normal do Estado.
 
@@ -831,4 +831,4 @@ Lei Orgânica do Ensino Normal, e às instruções complementares que vie rem a 
 
 - 227 -šŚ - 41 - Veto o artigo 102 do projeto de lei nº 24/52, na parte que impõe ao Estado a obrigação de pagar hororários aos ins petores dos estabelecimentos do encino rormal, mesmo os particula res. Tem sido norma pacificamente aceita e consagrada na lepiclação disciplindora de espécie o ônus que atribue aos es tabelecimentos de ersino o cunteio dos serviços de fiscalizaçaode seus próprios curocc. Mesmo que outra fôsse a situação econômico-finan- ceira do Estado, não seria justo criaríse uma despesa que, logica mente, deve competir ao estabelecimento beneficiado. Remeta-se à Assembléia Legislativa pare os fins - previstos no 3 3º do artigo 33 da Constituiçac do Estado. Palácio do Jovêrno do Estado da Paraíba, em João Pessoa, 6 de dezembro de 1952; 649 da Proclamação da República. JOSÉ AMERICO (Publicado no "Diário Oficial" de 23.12.52). 11 9 " " " " 1 "
 
-LEI Nº 851, de 9 de dezembro de 1952. Autoriza a abertura do credito espe- cial de S$ 1.370.000,00.
+LEI Nº 851, de 9 de dezembro de 1952. Autoriza a abertura do credito especial de S$ 1.370.000,00.

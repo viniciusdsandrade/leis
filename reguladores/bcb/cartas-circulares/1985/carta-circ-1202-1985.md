@@ -118,7 +118,7 @@ TITULO: BANCOS COMERCIAIS - 16 CAPITULO: Operações Ativas e Passivas - 9
 
 SEÇÃO: Empréstimos em Conta-Corrente - 2
 
-1 - O banco comercial pode deferir créditos sob a forma de empréstimos em conta- corrente.
+1 - O banco comercial pode deferir créditos sob a forma de empréstimos em conta-corrente.
 
 2 - Q banco comercial não deve abrir crédito a descoberto, isto é, sem garantias suficientes, nem admitir saques a descoberto - assim conceituados os excessos sobre o limite contratual - em contas de empréstimos.
 

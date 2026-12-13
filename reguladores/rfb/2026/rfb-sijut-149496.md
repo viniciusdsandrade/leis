@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149496
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149496/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149496"
-sha256_texto: "721ecd5b4af5e2a18ee0fda7709a7059e721d565334567cf766e3e31fd66e066"
+sha256_texto: "92ad8302cc9407ed58d48e90757185a86f21ce8fa691a075de686094c2083a15"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98032, de 6 de fevereiro de 2026
@@ -88,7 +88,7 @@ apenas são comparáveis subposições do mesmo nível. Na acepção da presente
 
 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-13. Por aplicação da RGC 1, a mercadoria, por se equiparar a um “bronze”, classifica- se no item NCM 8483.30.2, que apresenta as seguintes aberturas em subitens:
+13. Por aplicação da RGC 1, a mercadoria, por se equiparar a um “bronze”, classifica-se no item NCM 8483.30.2, que apresenta as seguintes aberturas em subitens:
 
 8483.30.2 “Bronzes” 8483.30.21 De diâmetro interno igual ou superior a 200 mm 8483.30.29 Outros
 

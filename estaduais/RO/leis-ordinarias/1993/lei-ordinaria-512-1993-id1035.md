@@ -25,7 +25,7 @@ Art. 1Q - Fica criado o Fundo Especial de Re serva destinado ao pagamento do 13o
 
 **Art. 2°** - 0 Fundo de que trata o artigo ante rior será composto de um percentual de 8% (oito por cento) calculado sobre o total da folha de pagamento do Estado, creditado mensalmente por ocasião da realização do seu paga mento.
 
-Art. 3Q - 0 Fundo Especial de Reserva acumu lado mensalmente, terá complementação na hipótese de insufi ciência para o suporte da folha do 13Q (décimo terceiro) sa lário.
+Art. 3Q - 0 Fundo Especial de Reserva acumu lado mensalmente, terá complementação na hipótese de insuficiência para o suporte da folha do 13Q (décimo terceiro) sa lário.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação.
 

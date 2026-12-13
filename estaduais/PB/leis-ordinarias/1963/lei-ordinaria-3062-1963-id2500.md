@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a elevar para Cr$ 120.000, 00 (cento e vinte mil cruzeiros) mensais a subvenção da Guarda Noturna da cidade de João Pessoa, concedida pela Lei n° 218, de 19 de novem - bro de 1948.
 
-**Art. 2º** - Para ocorrer às despesas da presente Lei, no cor- rente exercício, fica, igualmente, o Chefe do Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito especial de Cr$ 980.000,00 (novecentos e oitenta mil cruzeiros).
+**Art. 2º** - Para ocorrer às despesas da presente Lei, no corrente exercício, fica, igualmente, o Chefe do Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito especial de Cr$ 980.000,00 (novecentos e oitenta mil cruzeiros).
 
 **Art. 3º** - A atual subvenção passará a constar dos futuros or çamentos.
 

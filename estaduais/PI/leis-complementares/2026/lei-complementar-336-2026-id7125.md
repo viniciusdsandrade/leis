@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 336, DE 02 DE JULHO DE 2026
 
-Altera a Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí, com a criação e extinção de cargos em comissão e de funções de conﬁança, com as respectivas alterações nos seus Quadros e Anexos, e dá outras providências.
+Altera a Lei Complementar nº 230, de 29 de novembro de 2017, do Estado do Piauí, com a criação e extinção de cargos em comissão e de funções de confiança, com as respectivas alterações nos seus Quadros e Anexos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -29,7 +29,7 @@ III - 02 (dois) cargos de Assessor Judiciário, símbolo CC/03, vinculados ao Ga
 
 IV - 02 (dois) cargos de Assessor Judiciário, símbolo CC/03, vinculados ao Gabinete dos Juízes Auxiliares da Corregedoria;
 
-**Parágrafo único.** A criação prevista nesta Lei observará o limite estabelecido na Lei Complementar nº 101, de 4 de maio de 2000, estando acompanhadas da estimativa do impacto orçamentário-ﬁnanceiro para os exercícios de 2026, 2027 e 2028, bem como da declaração de adequação orçamentária e ﬁnanceira com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual.
+**Parágrafo único.** A criação prevista nesta Lei observará o limite estabelecido na Lei Complementar nº 101, de 4 de maio de 2000, estando acompanhadas da estimativa do impacto orçamentário-financeiro para os exercícios de 2026, 2027 e 2028, bem como da declaração de adequação orçamentária e financeira com o Plano Plurianual, a Lei de Diretrizes Orçamentárias e a Lei Orçamentária Anual.
 
 **Art. 2º** Os Quadros XXIX e XXXI do Anexo VIII da Lei Complementar nº 230, de 29 de novembro de 2017, passam a ter a seguinte composição:
 

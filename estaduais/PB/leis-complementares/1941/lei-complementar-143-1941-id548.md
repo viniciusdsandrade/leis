@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lein. 143 de de 19 41 9 de Jameiro Dispõe sobre as aquisições de material para o serviço público ci- vil estadual e dá outras providencias. O Interventor Federal : NO ESTADO DA PARAIBA, usando de suas atribuições e na conformi- 1.202, de 8 de Aoril de 1939, n° iV, do Decréto-Lei Federal n° dade do que dispõe o CONSIDIRANDO que é de toda a conveniencia o estabele- cimento de um novo sistema de aquisição e distribuição do material para uso das repartições publicas do Estado; CONSIDERANDO que as compras de material em grande escala possibilitam ao Estado efetuá-las com maiores vantagens para os cofres publicos; CoNSIDERANDO que os encargos relativos á compra e distri- buição do material foram atribuidos, pelo Decreto-Lei n° 140, ao Departamento do Serviço Público, e CONSIDERANDO a necessidade de serem definidas as rela- ções, entre os diversos orgãos da administração e o U.S.?., no tocante ao material de uso dos mesmos, DE CR E TA:
+Decreto-Lein. 143 de de 19 41 9 de Jameiro Dispõe sobre as aquisições de material para o serviço público civil estadual e dá outras providencias. O Interventor Federal : NO ESTADO DA PARAIBA, usando de suas atribuições e na conformi- 1.202, de 8 de Aoril de 1939, n° iV, do Decréto-Lei Federal n° dade do que dispõe o CONSIDIRANDO que é de toda a conveniencia o estabelecimento de um novo sistema de aquisição e distribuição do material para uso das repartições publicas do Estado; CONSIDERANDO que as compras de material em grande escala possibilitam ao Estado efetuá-las com maiores vantagens para os cofres publicos; CoNSIDERANDO que os encargos relativos á compra e distribuição do material foram atribuidos, pelo Decreto-Lei n° 140, ao Departamento do Serviço Público, e CONSIDERANDO a necessidade de serem definidas as relações, entre os diversos orgãos da administração e o U.S.?., no tocante ao material de uso dos mesmos, DE CR E TA:
 
-**Art. 1º** - As requisições de material para o serviço pú- blico civil estadual obedecerao aos padrões, especificações e nor- mas em vigor. Paragrafo unico - quando não houver padroes e especifi- cações oficialmente expedidos, o Departamento do Serviço Publico aplicará, de acôrdo con a repartição requisitante, os que mais se adaptarem ao caso.
+**Art. 1º** - As requisições de material para o serviço público civil estadual obedecerao aos padrões, especificações e normas em vigor. Paragrafo unico - quando não houver padroes e especificações oficialmente expedidos, o Departamento do Serviço Publico aplicará, de acôrdo con a repartição requisitante, os que mais se adaptarem ao caso.
 
-**Art. 2°** - O Departamento do Serviço Fúblico poderá esta- belecer programas de compra de material padronizado, em grandes lotes, a ser fornecido ás repartições ou mantidos em estoque.
+**Art. 2°** - O Departamento do Serviço Fúblico poderá estabelecer programas de compra de material padronizado, em grandes lotes, a ser fornecido ás repartições ou mantidos em estoque.
 
-**Art. 3º** - Todas as requisições de matetial para o servi- ço público estadual far-se-ão por meio de concorrencia, pública ou administrativa, e coleta de preços.
+**Art. 3º** - Todas as requisições de matetial para o serviço público estadual far-se-ão por meio de concorrencia, pública ou administrativa, e coleta de preços.
 
 - 2- Paragrafo único - Far-se-á:
 
@@ -35,15 +35,15 @@ c) concorrencia pública para as compras superiores a 25:000$000.
 
 **Art. 4°** - Poderá ser dispensada a concorrencia publica ou administrativa, fazendo-se a aquisição por meio de coleta de pregos:
 
-a) para os fornecimentos que, por circunstancias impre- Vistas de ter eutada as de as a e pra- zos de concorrencia;
+a) para os fornecimentos que, por circunstancias impre- Vistas de ter eutada as de as a e prazos de concorrencia;
 
-b) para fornecimento de materiais ou gêneros que consti- tuam objeto de previlegio ou que só possam ser adquiridos dos fabricantes, produtores ou seus representantes exclusivos, no país ou no estrangeiro;
+b) para fornecimento de materiais ou gêneros que constituam objeto de previlegio ou que só possam ser adquiridos dos fabricantes, produtores ou seus representantes exclusivos, no país ou no estrangeiro;
 
 c) quando a despêsa se efetuar mediante adiantamento, nos termos do art. ll;
 
-d) para compra de produtos industriais da União ou do Es- tado;
+d) para compra de produtos industriais da União ou do Estado;
 
-e) para aquisição de material e de objetos que os forne- cedores tenham deixado de entregar nos prazos convencionados, cor- rendo neste caso a diferença da despesa por conta do fornecedor em falta; 1) quando não acudirem proponentes á primeira concorrên- cia; neste caso, qualquer condição anteriormente exigida não po- derá ser desprezada sem nova concorrencia. Paragrafo único - A dispensa da concorrencia nas hipote- ses das alineas Q, 1 e e dependerá de autorização prévia dóChefe do Poder Executivo.
+e) para aquisição de material e de objetos que os fornecedores tenham deixado de entregar nos prazos convencionados, correndo neste caso a diferença da despesa por conta do fornecedor em falta; 1) quando não acudirem proponentes á primeira concorrência; neste caso, qualquer condição anteriormente exigida não poderá ser desprezada sem nova concorrencia. Paragrafo único - A dispensa da concorrencia nas hipoteses das alineas Q, 1 e e dependerá de autorização prévia dóChefe do Poder Executivo.
 
 **Art. 5°** - As concorrencias publicas, administrativas e coletas de preços, serão realizadas pela Divisão do Material do Departamento do Serviço Publico, na forma das instruções que fo-
 
@@ -63,11 +63,11 @@ c) especificação do material a ser adquiridó;
 
 d) condições de aceitção e recebimento; el praso de entrega.
 
-**Art. 7°** - As concorrencias administrativas far-se-ão por meio de edital ou solicitação escri a aos fornecedores inscri- tos na Divisão de Material do Departamento do Serviço Fublico.
+**Art. 7°** - As concorrencias administrativas far-se-ão por meio de edital ou solicitação escri a aos fornecedores inscritos na Divisão de Material do Departamento do Serviço Fublico.
 
 **Art. 8°** - As coletas de preços far-se-ão por processo comercial.
 
-**Art. 9º** - Em casos excepcionais, quando autorizados pelo Chefe do Poder Executivo Estadual, ou em virtude de disposição ex- pressa de lei, serão feitos adiantamentos de quentias a funcioná- rios públicos, por conta de dotação orçamentaria ou credito relati- vo a material.
+**Art. 9º** - Em casos excepcionais, quando autorizados pelo Chefe do Poder Executivo Estadual, ou em virtude de disposição expressa de lei, serão feitos adiantamentos de quentias a funcionários públicos, por conta de dotação orçamentaria ou credito relativo a material.
 
 **Art. 10** - Da requisição de adiantamento de que trata o artigo anterior, constará expressamente:
 
@@ -77,23 +77,23 @@ II - O nome e o cargo do respoasavel;
 
 III - A importância a entregar e o fim a que se destina;
 
-IV - A dotação orçamentária ou o crédito onde será classi- ficada a despêsa, e
+IV - A dotação orçamentária ou o crédito onde será classificada a despêsa, e
 
-V - O praso de aplicação, que será contado da data do recebimento. • 1ª - A comprovação da despesa sera feita, perante e Secretaria da Fazenda, no praso maximo de trinta (80) dias, dos da terminação do praso concedido para a aplicação do adian- tamento.
+V - O praso de aplicação, que será contado da data do recebimento. • 1ª - A comprovação da despesa sera feita, perante e Secretaria da Fazenda, no praso maximo de trinta (80) dias, dos da terminação do praso concedido para a aplicação do adiantamento.
 
-**§ 2°** - Esse praso poderá ser prorrogado por mais trinta (30) dias pelo Secretário da Fazenda, caso o adiantamento tenha aplicação no Interior do Estado. Art. ll - Nas aquisições de material feitas por adianta- mento não poderao ser dispensadas as exigencias contidas nas ins- truções sóbre padronização e especificação do material.
+**§ 2°** - Esse praso poderá ser prorrogado por mais trinta (30) dias pelo Secretário da Fazenda, caso o adiantamento tenha aplicação no Interior do Estado. Art. ll - Nas aquisições de material feitas por adiantamento não poderao ser dispensadas as exigencias contidas nas instruções sóbre padronização e especificação do material.
 
-**Art. 12** - O preço escolhido deverá ser o que maiores vanta- gens trouxer aos cofres públicos ou que melhor safisfizer os inte- resses do serviço.
+**Art. 12** - O preço escolhido deverá ser o que maiores vantagens trouxer aos cofres públicos ou que melhor safisfizer os interesses do serviço.
 
-§ 1ª - Prevaleceeá a proposta de preço mínimo, excetuan- do-se, porem, os casos seguintes:
+§ 1ª - Prevaleceeá a proposta de preço mínimo, excetuando-se, porem, os casos seguintes:
 
-a) quando a repartição requisitante, consultada pelo De- partamento do Serviço Público, anuir ás ponderações deste último;
+a) quando a repartição requisitante, consultada pelo Departamento do Serviço Público, anuir ás ponderações deste último;
 
-b) quando a repartição requisitante prererir, justifican- do devidamente, artigo de maior preço; em caso de dúvida, será o as- sunto submetido a exame técnico;
+b) quando a repartição requisitante prererir, justificando devidamente, artigo de maior preço; em caso de dúvida, será o assunto submetido a exame técnico;
 
 c) quando o preço mínimo fôr evidentemente absurdo.
 
-**§ 2º** - As justificativas a que alude a alinea h do para- grafo anterior somente poderão ser aceitas quando baseadas em estu- dos técnicos sobre a eficiencia e qualidade do material. rt. 13 - A vantagem de praso oferecida pelo fornecedor, aquem do estipulado no edital ou na coleta de preços, não consti- tuirá motivo para recusa do preço mínimo.
+**§ 2º** - As justificativas a que alude a alinea h do paragrafo anterior somente poderão ser aceitas quando baseadas em estudos técnicos sobre a eficiencia e qualidade do material. rt. 13 - A vantagem de praso oferecida pelo fornecedor, aquem do estipulado no edital ou na coleta de preços, não constituirá motivo para recusa do preço mínimo.
 
 **Art. 14** - Far-se-á a escolha do preço tendo em vista os das aquisições anteriores, confrontados com os correntes no mercado.
 
@@ -107,7 +107,7 @@ art. 16 - Us preços obtidos pela Divisão do daterial do Departamento do Servi�
 
 **Art. 19** - No ato de recebimento das requisigões no Departa mento do Serviço Publico, serão rejeitadas as incompletas ou as que não trouxerem declarado o orgamento provavel do custo de cada artigo requisitado, de acôrdo com os fornecimentos anteriores feitos, eu estimados pelos preços correntes no merdado.
 
-**Art. 20** - As requisições deverão indicar, com precisao, o praso para entrega do material requisitado. Paragrafo único - Quando se tratar de praso inferior a oito (8) dias, o pedido será justificado devidamente pela reparti- ção requisitante, julgando o Departamento do serviço Publico de sua procedência.
+**Art. 20** - As requisições deverão indicar, com precisao, o praso para entrega do material requisitado. Paragrafo único - Quando se tratar de praso inferior a oito (8) dias, o pedido será justificado devidamente pela repartição requisitante, julgando o Departamento do serviço Publico de sua procedência.
 
 **Art. 21** - O Departamento do serviço Público organizará um calendário de compras, abrangendo todas as c lasses de material,
 
@@ -115,39 +115,39 @@ art. 16 - Us preços obtidos pela Divisão do daterial do Departamento do Servi�
 
 **Art. 22** - A obtenção de preços para uma requisição só se fará fóra das épocas predeterminadas no calendário, por motivo de fubii malor, comprovado e justificaco ao Departamento do Serviço
 
-**Art. 23** - Serão canceladas das requisições os artigos que não estiverem convenientemente classificados na dotação orçamentá- ria, propria ou que divergirem da padronização e espeoificações em
+**Art. 23** - Serão canceladas das requisições os artigos que não estiverem convenientemente classificados na dotação orçamentária, propria ou que divergirem da padronização e espeoificações em
 
-**§ 1º** - O cancelamento será imediatamente comunicado á repar tição requisitante, contendo explicitamente as razões que o deter- minarem. › 2ª - As deficiencias de nomenclatura, que não¿provo- quem indeterminação da especie de artigo, não constituirão motivo para o cancelamento, devendo o Departamento do Serviço Publico cor- rigir a requisição de acordo con a nomenclatura oficial.
+**§ 1º** - O cancelamento será imediatamente comunicado á repar tição requisitante, contendo explicitamente as razões que o determinarem. › 2ª - As deficiencias de nomenclatura, que não¿provoquem indeterminação da especie de artigo, não constituirão motivo para o cancelamento, devendo o Departamento do Serviço Publico corrigir a requisição de acordo con a nomenclatura oficial.
 
-**Art. 24** - Os materiais adquiridos pelo Departamento do Ser- viço Público serão entregues nos locais indicados nas requisições.
+**Art. 24** - Os materiais adquiridos pelo Departamento do Serviço Público serão entregues nos locais indicados nas requisições.
 
 **Art. 25** - Entrega é o ato pelo qual o material encomendado é colocado no local determinado.
 
-**§ 1°** - A entrega não implica em recebimento, nem em aceita- ção e não constará do processo de compra, mas transferirá a respon- sabilidade pela guarda e conservação do material, do fornecédor á Repartição requisitante.
+**§ 1°** - A entrega não implica em recebimento, nem em aceitação e não constará do processo de compra, mas transferirá a responsabilidade pela guarda e conservação do material, do fornecédor á Repartição requisitante.
 
-**§ 2º** - A prova de entrega é a assinatura, de quem de direi- to , na nota de fornecimento e servirá, apenas, como resalva ao fornecedor, para os efeitos do parágrafo anterior e comprovação da data da entrega.
+**§ 2º** - A prova de entrega é a assinatura, de quem de direito , na nota de fornecimento e servirá, apenas, como resalva ao fornecedor, para os efeitos do parágrafo anterior e comprovação da data da entrega.
 
 **§ 3º** - No caso de recusa do material, o fornecedor fica obrigado a retirá-lo dentro do praso que ohe for fixado. 9 4i - Excedido esse praso, o material sera recolnido a deposito público, correndo dodas as despesas e riscos por conta ao fornecedor.
 
-**Art. 26** - Aceitação é o ato pelo qual os representantes do Departamento do Servigo Público, da repartição requisitante e dos laborátórios oficiaisk quando for o caso, acordam em que o ma- terial fornecido satisfaz as especificações precristas.
+**Art. 26** - Aceitação é o ato pelo qual os representantes do Departamento do Servigo Público, da repartição requisitante e dos laborátórios oficiaisk quando for o caso, acordam em que o material fornecido satisfaz as especificações precristas.
 
 **Art. 27** - As normas para aceitação serão elaboradas pelo Departamento do Material e delimitarão claramente as responsabilida. des dos aceitantes.
 
-**Art. 28** - Recebimento é o áto pelo qual a repartição re- quisitante declara, na 1\* via do pedido, haver recebido o material.
+**Art. 28** - Recebimento é o áto pelo qual a repartição requisitante declara, na 1\* via do pedido, haver recebido o material.
 
-**§ 1º.** Quem recebe não é responsavel pela qualidade do ma- terial recebido, desde que este haja sido aceito de acordo com as normas expedidas e não seja possível notar divergências por simples inspeção.
+**§ 1º.** Quem recebe não é responsavel pela qualidade do material recebido, desde que este haja sido aceito de acordo com as normas expedidas e não seja possível notar divergências por simples inspeção.
 
 - 6-
 
-**§ 2º** - O recebimento de material aceito limitar-se-á á verificação da quantidade e do cumprimento das formalidades exigi- das para aceitação.
+**§ 2º** - O recebimento de material aceito limitar-se-á á verificação da quantidade e do cumprimento das formalidades exigidas para aceitação.
 
 **§ 3°** - No caso de material que não tenha sido previamente aceito, por nao existirem condiçoes predeterminadas de a ceitação, o recebedor verificará a quantidade do material e si, a primeira vista, pode ser notada qualquer divergencia com o material pedido.
 
-**Art. 29** - Verificado, em qualquer ocasiao, que houve frau- de de forma a prejudicar a inspeção do material, o fornecedor será responsabilisado.
+**Art. 29** - Verificado, em qualquer ocasiao, que houve fraude de forma a prejudicar a inspeção do material, o fornecedor será responsabilisado.
 
 **Art. 30** - sin caso de dúvida, por ocasião do recebimento, o recebedor solicitará pericia da Divisão do material.
 
-**Art. 31** - Aos fornecedores que não satisfizerem os com- promissos assumidos, serão aplicadas as seguintes penalidades:
+**Art. 31** - Aos fornecedores que não satisfizerem os compromissos assumidos, serão aplicadas as seguintes penalidades:
 
 a) multa;
 
@@ -157,9 +157,9 @@ c) declaração de inidoneidade, 9 1° - As multas poderão ser aplicadas até o
 
 **§ 2°** - O ato de aplicação das penalidades previstas neste artigo será obrigatoriamente publicado no orgao oricial do ustado, cabendo recurso a autoridade superior dentro do praso de 15 dias, contados da data da publicação.
 
-**§ 3°** - Quando se tratar de aplicação de multa não será en- caminhado o recurso sem o prévio deposito da mesma.
+**§ 3°** - Quando se tratar de aplicação de multa não será encaminhado o recurso sem o prévio deposito da mesma.
 
-**Art. 32** - O fornecedor declarado inidôneo não poderá for- necer ao Governo.
+**Art. 32** - O fornecedor declarado inidôneo não poderá fornecer ao Governo.
 
 **Art. 33** - O presente decreto entrará em vigor na data de sua publicação.
 

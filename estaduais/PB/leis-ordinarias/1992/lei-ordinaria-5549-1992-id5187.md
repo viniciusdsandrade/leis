@@ -17,11 +17,11 @@ qovíl.R NO DA PARAIBA
 
 LEI N. 0 5.549 , de 14 de janeir o de 1992
 
-Dá nova denom inação aos cargos de pro- vimen to efetiv o de Servid ores Auxil ia- res do Minis tério Públic o, cria e ex- tingue cargos em Comis são do referi do quadr o, altera a estrut ura organ iza- ciona l básica da Procu radori a Geral de Justiç a, e dá outras provid ências .
+Dá nova denom inação aos cargos de pro- vimen to efetiv o de Servid ores Auxil ia- res do Minis tério Públic o, cria e extingue cargos em Comis são do referi do quadr o, altera a estrut ura organ iza- ciona l básica da Procu radori a Geral de Justiç a, e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Os cargos efetiv os do quadro de Servid ores Auxil iares do Minis tério Públic o passam a ser os consta ntes dos ane- xos I, II e III e respe ctivas tabela s da presen te Lei.
+Art. lQ - Os cargos efetiv os do quadro de Servid ores Auxil iares do Minis tério Públic o passam a ser os consta ntes dos anexos I, II e III e respe ctivas tabela s da presen te Lei.
 
 Art. 2Q - Incumb e aos titula res dos cargos referi dos no anexo I:
 
@@ -49,25 +49,25 @@ i ,\ ..... , ''·-· 1 ~E (\_l.vlL [)() <;()VERN.'\DOR 1 Fm /f 0/ . . i l'l.t(/,
 
 -2- aos titul ares dos cargo s refer idos no anexo III, Códi go SAAI -501:
 
-a) gene ricam ente: mant er-se atua lizad o com as no- ções elem entar es da Insti tuiçã o Min ister ial;
+a) gene ricam ente: mant erse atua lizad o com as noções elem entar es da Insti tuiçã o Min ister ial;
 
-b) espe cific amen te: cump rir os mand ados de noti fi- cação expe didos pelo s órgã os de exec ução da Insti tuiçã o Mini ste- rial , certi fican do sobre o exato cump rimen to ou não da ordem nele s inse rida s.
+b) espe cific amen te: cump rir os mand ados de noti ficação expe didos pelo s órgã os de exec ução da Insti tuiçã o Mini ste- rial , certi fican do sobre o exato cump rimen to ou não da ordem nele s inse rida s.
 
 aos titul ares dos carg os refer idos no anexo III, Códi go SAAI -502:
 
-a) gene ricam ente: mant er-se atua lizad o com as no- ções elem entar es da Insti tuiçã o Min ister ial:
+a) gene ricam ente: mant erse atua lizad o com as noções elem entar es da Insti tuiçã o Min ister ial:
 
 b) espe cific amen te: aten der ao serv iço da Secr eta- ria dos órgã os de exec ução da Insti tuiçã o Min ister ial.
 
 aos titul ares dos cargo s refer idos no anexo III, Códi go SAAI -503:
 
-a) gene ricam ente: mant er-se em sinto nia com o tipo de serv iço inere nte a Insti tuiçã o Min ister ial:
+a) gene ricam ente: mant erse em sinto nia com o tipo de serv iço inere nte a Insti tuiçã o Min ister ial:
 
 b) espe cific amen te: aten der ao serv iço de apoio ele ment ar com vista à perf eita atuaç ão dos Órgã os da Insti tuiçã o Mi- nist eria l.
 
 **Art. 30** - Ficam extin tos do quad ro de Serv idore s Au xilia res do Mini stéri o Públ ico os cargo s de prov imen to efeti vo a que alude o anexo II da Lei no 5.24 0, de 24.0 1.90 , e os dos anex os IV e V, da Lei no 5.36 6, de 21.0 1.91 .
 
-§lo - Os titul ares dos carg os efeti vos ora extin - tos pass arão a ocup ar os cargo s efeti vos criad os por esta Lei, na segu inte corre spon dênc ia de Códi gos e quan titat ivos : Carg os Exti ntos (NO) Carg os Criad os (No) 1. STC- 301 a STC- 312=6 0 (sess enta) 1. SATI -301= 60 (sess enta) 2. STAE -401 e STAE -402= 05 (cinc o) 2. SAAE -401= 05 (cinc o) 3. SEA- 501 e SAS- 600=4 5 (qua renta e 3. SAA I-501 /II=4 5 (quar en cinco ) ta e cinco ) 4. SEA- 502=1 5 (quin ze) 4. SAA I-501 /I=lS (quin ze) 5. SEA- 503=0 4 (qua tro) s. SAA I-502 /II=0 4 (qua- tro) 6. SEA- 504=0 9 (nove ) 6. SAA I-502 /I=09 (nove ) 7. SEA- 505=3 1 (trin ta e um) 7. SAAI-503•~t<into e um)
+§lo - Os titul ares dos carg os efeti vos ora extin - tos pass arão a ocup ar os cargo s efeti vos criad os por esta Lei, na segu inte corre spon dênc ia de Códi gos e quan titat ivos : Carg os Exti ntos (NO) Carg os Criad os (No) 1. STC- 301 a STC- 312=6 0 (sess enta) 1. SATI -301= 60 (sess enta) 2. STAE -401 e STAE -402= 05 (cinc o) 2. SAAE -401= 05 (cinc o) 3. SEA- 501 e SAS- 600=4 5 (qua renta e 3. SAA I-501 /II=4 5 (quar en cinco ) ta e cinco ) 4. SEA- 502=1 5 (quin ze) 4. SAA I-501 /I=lS (quin ze) 5. SEA- 503=0 4 (qua tro) s. SAA I-502 /II=0 4 (quatro) 6. SEA- 504=0 9 (nove ) 6. SAA I-502 /I=09 (nove ) 7. SEA- 505=3 1 (trin ta e um) 7. SAAI-503•~t<into e um)
 
 -3- 20 - Os aprova dos no último concu rso realiz ado p~ § la Procu radori a Geral de Justiç a poderã o no prazo de valida de do re ferido concu rso ser nomea dos, atend ida a corres pondê ncia de código a que se refere o parág rafo anter ior.
 
@@ -79,7 +79,7 @@ b) espe cific amen te: aten der ao serv iço de apoio ele ment ar com vista à p
 
 Lei no 5.240 , de 24.01 .90, substi tuindo -se os grupos ocupa cionai s ali consta ntes pelos grupo s ocupa cionai s referi dos nos anexos I, II e III desta Lei.
 
-**Art. 50** - O art. 20 da Lei no 5.241 , de 24 de ja- neiro de 1990 passa a vigor ar com as seguin tes altera ções:
+**Art. 50** - O art. 20 da Lei no 5.241 , de 24 de janeiro de 1990 passa a vigor ar com as seguin tes altera ções:
 
 **Art. 20** - . . ... . . . . . . . ... . .. . .. .. . . . . . . . . . .. .... .. . . . . . . . .. I . . ... . . .. . . . . . .. . .. .
 
@@ -105,15 +105,15 @@ c) . . . . . . .. . .. . 1. .. ... . .. 1.1 . . .. 1.1.1 . . . . . . . . . . . .
 
 -4- 1.3 - Coordenadori a de Material e Patrimônio; 1.4 - Coordenadori a de Serviços Gerais; 1.4.1 - Divisão de Transportes e Veículos; 1.4.2 - Divisão de Vigilância e Serviços; 1.5 - . ... . . .. . . . . . . .. . . . . .. .. . . . . . . . . . . . . . . . . . . . . .. . . . ... .. .. . . . . .. . . . . . . . . . .. . . . . . . . . .. . ..
 
-Art. 6Q - Ficam criados, no quadro de Servidores Auxiliares do Ministério Público, os cargos de provimento em Comis- são a que se reporta o anexo IV e respectiva tabela, desta Lei.
+Art. 6Q - Ficam criados, no quadro de Servidores Auxiliares do Ministério Público, os cargos de provimento em Comissão a que se reporta o anexo IV e respectiva tabela, desta Lei.
 
 Art. 7Q - Ficam extintos do quadro de Servidores Au xiliares do Ministério Público os seguintes cargos em Comissão:
 
-1. 01 (um) cargo de Coordenador de Comunicação e In formação, Código PGJ-DSAE-1; 2. 01 (um) cargo de Coordenador de Expediente e Co- municação, Código PGJ-DSAE-1; 3. 01 (um) cargo de Chefe de Divisão de Pagamento de Pessoal, Código PGJ-DSAE-2.
+1. 01 (um) cargo de Coordenador de Comunicação e In formação, Código PGJ-DSAE-1; 2. 01 (um) cargo de Coordenador de Expediente e Comunicação, Código PGJ-DSAE-1; 3. 01 (um) cargo de Chefe de Divisão de Pagamento de Pessoal, Código PGJ-DSAE-2.
 
 Art. 8Q - Os cargos de provimento efetivo do quadro de servidores auxiliares do Ministério Público ficam acrescidos no quantitativo constante dos Anexos V e VI desta Lei.
 
-Art. 9Q - As despesas decorrentes da aplicação des- ta Lei correrão à conta das dotações orçamentâria s próprias, con- signadas no orçamento do Estado ao Minsitério Público.
+Art. 9Q - As despesas decorrentes da aplicação desta Lei correrão à conta das dotações orçamentâria s próprias, consignadas no orçamento do Estado ao Minsitério Público.
 
 **Art. 10** - Revogadas as disposições legais em con- trârio, esta Lei entrará em vigor na data de sua publicação.
 

@@ -37,7 +37,7 @@ II - exercer as funções de corregedoria-geral, mediante regulamentação de pr
 
 III - realizar a administração das atividades de recursos humanos, ensino, logística c gestão orçamentária c financeira, entre outras.
 
-§ 2o. Os Órgãos de Apoio são os responsáveis pelo atendimento das necessidades da atividade- meio, de acordo com a legislação em vigor, regulamentos e outros documentos baixados pelo Comando- Geral.
+§ 2o. Os Órgãos de Apoio são os responsáveis pelo atendimento das necessidades da atividade-meio, de acordo com a legislação em vigor, regulamentos e outros documentos baixados pelo Comando- Geral.
 
 § 3o. Os Órgãos de Execução realizam a atividade-fim da Corporação, em obediência às determinações dos escalões superiores.
 

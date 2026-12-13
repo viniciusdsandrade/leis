@@ -17,17 +17,17 @@ GOVI~RNO DA PARAIBA
 
 LEI N.º 5.243 , de 19 de março de 19 90
 
-Dá novos valores aos soldos dos Poli- ciais-M ilitares , ativos e inativo s, e adota outras providê ncias.
+Dá novos valores aos soldos dos Policiais-M ilitares , ativos e inativo s, e adota outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc1ono a seguinte l\_ei:
 
-Art. lo - ~ fixado em NCz$ 4.530,00 (quatro mil, qui- nhentos e trinta cruzados novos) para o mês de fevereir o e em NCz$ 9.060,00 Inove mil e sessenta cruzados novos) para o mês de março o soldo relativo ao posto de Coronel , símbolo PM-14, da Polícia Mili- tar, obedecid os para os demais postos e graduaçõ es os Índices da ta- bela de Escalona mento Vertica l da Lei no 4.975, de 17 de outubro de 1987, bem como o disposto no Parágraf o único do artigo 112, da Lei no 4.410, de 12 de agosto de 1982.
+Art. lo - ~ fixado em NCz$ 4.530,00 (quatro mil, quinhentos e trinta cruzados novos) para o mês de fevereir o e em NCz$ 9.060,00 Inove mil e sessenta cruzados novos) para o mês de março o soldo relativo ao posto de Coronel , símbolo PM-14, da Polícia Militar, obedecid os para os demais postos e graduaçõ es os Índices da tabela de Escalona mento Vertica l da Lei no 4.975, de 17 de outubro de 1987, bem como o disposto no Parágraf o único do artigo 112, da Lei no 4.410, de 12 de agosto de 1982.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação , retroagi ndo seus efeitos financei ros ao dia lO de feve- reiro de 1990.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação , retroagi ndo seus efeitos financei ros ao dia lO de fevereiro de 1990.
 
 **Art. 30** - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PEs- soa, 19 de março de 1990; 1020 da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João PEssoa, 19 de março de 1990; 1020 da Proclama ção da Repúbli ca.
 
 /nvs
 

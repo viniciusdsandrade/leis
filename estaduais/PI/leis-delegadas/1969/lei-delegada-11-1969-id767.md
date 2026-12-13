@@ -19,7 +19,7 @@ DELEGADA
 
 Lei sex ne . de março de 19 69 de
 
-Dispõe sôbre licitação para compras, o- bras, serviços, alienações e da outros providênci as •
+Dispõe sôbre licitação para compras, obras, serviços, alienações e da outros providênci as •
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuiçoes que lhe sao conferidas pela Resoluçao nº 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
@@ -41,17 +41,17 @@ e) na aquisição de obras de arte e objetos históricos;
 
 f) quando a operação envolver concessionários de serviço público ou, exclusivamente, pessoas de direito público interno ou entidades sujeitas ao seu contrôle majoritário;
 
-g) na aquisição ou arrendamento de inóveis destinados ao Serviço pú- blico; \*h) nos casos de emergência, caracterizada a urgência de atendimento de situação que possa ocasionar prejuízos ou comprometer a segurança de pessoas, o- bras, bens ou equipamentos; 1) nas compras ou execução de obras e serviços de pequeno vulto, en - tendidos como tais os que envolverem importância inferior a cinco vezes, no caso de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do ma ior salário mínimo mensal.
+g) na aquisição ou arrendamento de inóveis destinados ao Serviço público; \*h) nos casos de emergência, caracterizada a urgência de atendimento de situação que possa ocasionar prejuízos ou comprometer a segurança de pessoas, obras, bens ou equipamentos; 1) nas compras ou execução de obras e serviços de pequeno vulto, en - tendidos como tais os que envolverem importância inferior a cinco vezes, no caso de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do ma ior salário mínimo mensal.
 
 DELEGADA
 
-Lei sax ne .de março de 19.62 11 de Dispõe sôbre licitação para compras, o- bras, serviços, alienações e dá outros providênci as •
+Lei sax ne .de março de 19.62 11 de Dispõe sôbre licitação para compras, obras, serviços, alienações e dá outros providênci as •
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferidas pela Resolúção ne 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
 **Art. 10** - As licitações para compras, obras,, serviços e alienações; passan a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei.
 
-**Art. 22** - As compras, obras e serviços efetuar-se-ão com estrita observân- cia do princípio da licitação.
+**Art. 22** - As compras, obras e serviços efetuar-se-ão com estrita observância do princípio da licitação.
 
 **§ 19** - A licitação só será dispensada nos casos previstos nesta lei.
 
@@ -67,7 +67,7 @@ e) na aquisição de obras de arte e objetos históricos;
 
 f) quando a operação envolver concessionários de serviço público ou, exclusivamente, pessoas de direito público interno ou entidades sujeitas ao seu contrôle majoritário;
 
-g) na aquisição ou arrendamento de inóveis destinados ao Serviço pú- blico; Xh) nos casos de emergência, caracterizada a urgência de atendimento d situação que possa ocasionar prejuízos ou comprometer a segurança de pessoas, o- bras, bens ou equipamentos; 1) nas compras ou execução de obras e serviços de pequeno vulto, en - tendidos como tais os que envolverem importância inferior a cinco vezes, no caso de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do na ior salário mínimo mensal.
+g) na aquisição ou arrendamento de inóveis destinados ao Serviço público; Xh) nos casos de emergência, caracterizada a urgência de atendimento d situação que possa ocasionar prejuízos ou comprometer a segurança de pessoas, obras, bens ou equipamentos; 1) nas compras ou execução de obras e serviços de pequeno vulto, en - tendidos como tais os que envolverem importância inferior a cinco vezes, no caso de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do na ior salário mínimo mensal.
 
 DELEGADA de de margo de 19 62
 
@@ -125,7 +125,7 @@ g) na aquisição ou arrendemento de imóveis destinados ao Serviço pi blico; X
 
 i) nas compras ou execução de obras e serviços de pequeno vulto, en tendidos como tais os que envolverem importância inferior a cinco vezes, no cas de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do r ior salário mínimo mensal.
 
-CONCORRÊNCIA TOD 11D DES TORADA DE CONVITE LICITAÇHO PRÊÇOS ISENTO rt. 3e iru 1 ou su perior 972.000,00 rior a rior 32.4,00,00 Irun1 ou infe Igual ou in- 971.999.99 32.399,99 Igual ou sube 6.480,0îŚÛ fe. rior perior rior Igual ou su- Igual ou in- 6.479,99 Execuero de Obras E9PA142DS ITES iru 1 ou su 648.000,00 647.999.99 perior Igual ou su- perior ferior ferior 6.479,99 6.480,00 IGual ou su- ferior perior Irunl ou in- 648,00ł Igual ou in- 647,99 SerViÇoS Compras e 15 (quinze) di PRASCS S (oito) di s 3(trés) dias 5AO - (corridos) (úteis) Idonelande rin ncen? Person 110 de jurídico; Capacidade Técnico; Firmas Cadastrais Idem características para Concorrênci tradas ou não Iden c recterísticas para Concorrência As duas formes, Cadas At. 42 tura no Creo Oficil e Noticie resumida de aper Imprensa DiFrin DIVULGACTO entid de de classe tor e encaminh do Edital fix do no Se- t0. Convoc ção por escri.
+CONCORRÊNCIA TOD 11D DES TORADA DE CONVITE LICITAÇHO PRÊÇOS ISENTO rt. 3e iru 1 ou su perior 972.000,00 rior a rior 32.4,00,00 Irun1 ou infe Igual ou in- 971.999.99 32.399,99 Igual ou sube 6.480,0îŚÛ fe. rior perior rior Igual ou su- Igual ou in- 6.479,99 Execuero de Obras E9PA142DS ITES iru 1 ou su 648.000,00 647.999.99 perior Igual ou superior ferior ferior 6.479,99 6.480,00 IGual ou su- ferior perior Irunl ou in- 648,00ł Igual ou in- 647,99 SerViÇoS Compras e 15 (quinze) di PRASCS S (oito) di s 3(trés) dias 5AO - (corridos) (úteis) Idonelande rin ncen? Person 110 de jurídico; Capacidade Técnico; Firmas Cadastrais Idem características para Concorrênci tradas ou não Iden c recterísticas para Concorrência As duas formes, Cadas At. 42 tura no Creo Oficil e Noticie resumida de aper Imprensa DiFrin DIVULGACTO entid de de classe tor e encaminh do Edital fix do no Se- t0. Convoc ção por escri.
 
 ANEXO - A 1 • HODALIPADES DEAICIFACAC LILITES HODALIDADES DE Execução LICITAÇÃO DIVULGAÇIO HABILITAÇAO PRAZOS Compras e de Obras Serviços
 
@@ -137,15 +137,15 @@ ANEXO - A 1 . HODALIDADES DE LICITAÇÃO LIHITES HODALIDADES DE DIVULGAÇIO HABI
 
 **Art. 38** Person lia de jurídica; Noticio resumida da aber igual ou su igual ou su tura no Órgão Oficiel e 15 (quinze) di Capacidade Técnica; perior perior a a Imprensa Diária as (corr idos Idoneidade Financeir CONCORRÊNCIA 648.000,00 972.000,00 Igual ou infes Igual ou in- Edital -fixado no Se- Firmas Cadastrais ferior rior a 8 (oito) diss tor e encaminha do
 
-**Art. 42** TOMADA DE 647.999,99 971.999,99 (corridos) Idem características entid de de classe PRÊÇOS Igual ou supe Igual ou su- para Concorrência perior a rior a 6.480,00 32.400,00 Trual ou in- Irual ou in- As duas formas, Cadas Convocação por ferior escri fe.rior tradas ou não a 3 (três) dias a CONVITE Idem c racterísticas 6.479,99 to. e (úteis) 32.399,99 para Concorrência Igual ou su- Igual ou su- perior perior a 648,00ł 6.480,00 Irual ou in- Igual ou infel ISENTO ferior a a rior 647,99 6.479,99
+**Art. 42** TOMADA DE 647.999,99 971.999,99 (corridos) Idem características entid de de classe PRÊÇOS Igual ou supe Igual ou su- para Concorrência perior a rior a 6.480,00 32.400,00 Trual ou in- Irual ou in- As duas formas, Cadas Convocação por ferior escri fe.rior tradas ou não a 3 (três) dias a CONVITE Idem c racterísticas 6.479,99 to. e (úteis) 32.399,99 para Concorrência Igual ou su- Igual ou superior perior a 648,00ł 6.480,00 Irual ou in- Igual ou infel ISENTO ferior a a rior 647,99 6.479,99
 
 CONCORRÊNCIA TODALID DES TOMADA DE CONVITE LICITAÇÃO PREÇOS ISENTO
 
-art. 3e DE igual ou su perior Igual ou infe rior a 972.000,00 rior 32.400,00 Igual ou sune 971.999,99 perior fe. rior 6.480,00 32.399,99 Igual ou in- Igual ou su- igual ou infe rior 6.479,99 de Obras Execução LIHITES HIDALARADES DE AICITACIO igual ou su perior perior Igual ou in- 648.000,00 647.999,99 ferior 6.480,00 Igual ou su- ferior perior Igual ou in- ferior 6.479,99 648,00 Igual ou su- 647,99 Igual ou in- Compras e Serviços as (corr idos Idoneidade Financeir PRAZCS 15 (quinze) di 8 (oito) dias 3(três) dias (corridos) (úteis) Capacidade Técnica; Person lid de jurídica; HABILITAÇÃO Firmas Cadastrais para Concorrência Idem características para Concorrência As duas formas, Cadas tradas ou não
+art. 3e DE igual ou su perior Igual ou infe rior a 972.000,00 rior 32.400,00 Igual ou sune 971.999,99 perior fe. rior 6.480,00 32.399,99 Igual ou in- Igual ou su- igual ou infe rior 6.479,99 de Obras Execução LIHITES HIDALARADES DE AICITACIO igual ou su perior perior Igual ou in- 648.000,00 647.999,99 ferior 6.480,00 Igual ou su- ferior perior Igual ou inferior 6.479,99 648,00 Igual ou su- 647,99 Igual ou in- Compras e Serviços as (corr idos Idoneidade Financeir PRAZCS 15 (quinze) di 8 (oito) dias 3(três) dias (corridos) (úteis) Capacidade Técnica; Person lid de jurídica; HABILITAÇÃO Firmas Cadastrais para Concorrência Idem características para Concorrência As duas formas, Cadas tradas ou não
 
-Art. 4e Noticio resumida da aber Imprensa Diária tura no Órgão Oficial e DIVULGAÇIO Edital fixado no Se- tor e encaminh do entid'de de classe to. Convoc ção por escri
+Art. 4e Noticio resumida da aber Imprensa Diária tura no Órgão Oficial e DIVULGAÇIO Edital fixado no Setor e encaminh do entid'de de classe to. Convoc ção por escri
 
-**§ 3º** - \* utilização da faculdade contida na alínea h, do paragrafo anteri- or, deverá ser imediatamente objeto de justificação perante a autoridade supe- rior, que julgara do acêrto da medida e, se fôr o caso, promoverá a responsabi lidade do funcionário.
+**§ 3º** - \* utilização da faculdade contida na alínea h, do paragrafo anterior, deverá ser imediatamente objeto de justificação perante a autoridade superior, que julgara do acêrto da medida e, se fôr o caso, promoverá a responsabi lidade do funcionário.
 
 **Art. 30** - São modalidades de licitação:
 
@@ -155,27 +155,27 @@ II - Tomada de Prêços;
 
 III - Convite. oncorrência é a modalidade de licitação a que deve recorrer a admi
 
-**§ 18** - nistração nos casos de compras, obras ou serviços de vulto, em que se admite a participação de qualquer licitante através de convocação de maior amplitude. § Eº - Nas concorrências haverá, obrigatòriamente, una fase inicial de ha- bilitação preliminar destinada a comprovar a plena qualificação dos interessa- dos para realização do fornecimento ou execução da obra ou serviço programados.
+**§ 18** - nistração nos casos de compras, obras ou serviços de vulto, em que se admite a participação de qualquer licitante através de convocação de maior amplitude. § Eº - Nas concorrências haverá, obrigatòriamente, una fase inicial de habilitação preliminar destinada a comprovar a plena qualificação dos interessados para realização do fornecimento ou execução da obra ou serviço programados.
 
 **§ 30** - Aos interessados na concorrênia que já sejam cadastrados, bastar - lhes-á sòmente a apresentação do cartão do registro do cadastro de fornecédo - res.
 
 **§ 40** - Tomada de Preços é a modalidade de licitação entre interessados pré viamente registrados, observada a necessária habilitação.
 
-§ 5ª - Convite é a modalidade de licitação entre interessados no ramo per- tinente ao objeto da licitação, em núnero mínimo de 3 (três), escolhidos pela Unidade Administrativas registrados ou não, e convocados, por escrito, com an- tecedência de três (3) dias úteis.
+§ 5ª - Convite é a modalidade de licitação entre interessados no ramo pertinente ao objeto da licitação, em núnero mínimo de 3 (três), escolhidos pela Unidade Administrativas registrados ou não, e convocados, por escrito, com antecedência de três (3) dias úteis.
 
 **§ 68** - Quando se tratar de compras ou serviços, cabe realizar concorrência, se o seu valor fôr igual ou superior a 5.000 (cinco mil) vêzes o valor is ma - salari o mínimo, tomada de preços, se inferior aquele valor e igual ou supe rior a cincuenta vézes o valor do maior salário mínimo mensal, observado o dis posto na alínea i, do paragrafo 29, do art. 20.
 
-**§ 79** - tuando se tratar de obras, caberá realizar concorrência, se o valor fôrigual ou superior a 7.500 (sete mil e quinhentas) vêzes o valor do maior sa lário mínimo mensal; tomada de preços, se inferior aquele valor e igual ou supe rior a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal convite, se inferiro a 250 (duzentos e cinquenta) vêzes o valor do maior salá- rio-mínimo mensal, observado o disposto na alínea 1, do parágrafo 28, do art. 20.
+**§ 79** - tuando se tratar de obras, caberá realizar concorrência, se o valor fôrigual ou superior a 7.500 (sete mil e quinhentas) vêzes o valor do maior sa lário mínimo mensal; tomada de preços, se inferior aquele valor e igual ou supe rior a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal convite, se inferiro a 250 (duzentos e cinquenta) vêzes o valor do maior salário-mínimo mensal, observado o disposto na alínea 1, do parágrafo 28, do art. 20.
 
 **§ 82** - Nos casos em que couber tomada de preços, a autoridade administrati va poderá preferir a concorrência, sempre que julgar conveniente.
 
-**Art. 49** - Para a realização de tomada de preços, as Unidades Administrati- vas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
+**Art. 49** - Para a realização de tomada de preços, as Unidades Administrativas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
 **§ 10** - Serão fornecidos certificados de regístro aos interessados inscri - tos, elgalmente.
 
 **§ 20** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
 
-**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados po- derão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de ddital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicaçao as entidades de classe que os representam. Paragrafo único - A administração poderá utilizar outros meios de informa- ção ao seu alcance, para maior divulgação das licitações, com o objetivo de am pliar a área de competição.
+**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de ddital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicaçao as entidades de classe que os representam. Paragrafo único - A administração poderá utilizar outros meios de informação ao seu alcance, para maior divulgação das licitações, com o objetivo de am pliar a área de competição.
 
 **Art. 62** - No edital indicar-se-a, com antecedência prevista, pelo menos:
 
@@ -183,13 +183,13 @@ I - dia, hora e local;
 
 **§ 82** - Nos casos em que couber tomada de preços, a autoridade administrati va poderá preferir a concorrência, sempre que julgar conveniente.
 
-**Art. 49** - Para a realização de tomada de preços, as Unidades Administrati- vas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
+**Art. 49** - Para a realização de tomada de preços, as Unidades Administrativas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
 **§ 10** - Serão fornecidos certificados de regístro aos interessados inscri - tos, elgalmente.
 
 **§ 20** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
 
-**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados po- derão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de ddital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicaçao as entidades de classe que os representam. Paragrafo único - A administração poderá utilizar outros meios de informa- ção ao seu alcance, para maior divulgação das licitações, com o objetivo de am pliar a área de competição.
+**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de ddital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicaçao as entidades de classe que os representam. Paragrafo único - A administração poderá utilizar outros meios de informação ao seu alcance, para maior divulgação das licitações, com o objetivo de am pliar a área de competição.
 
 **Art. 62** - No edital indicar-se-a, com antecedência prevista, pelo menos:
 
@@ -197,15 +197,15 @@ I - dia, hora e local;
 
 **§ 82** - Nos casos em que couber tomada de preços, a autoridade administrati va poderá preferir a concorrência, sempre que julgar conveniente.
 
-Art. 4e - Para a realização de tomada de preços, as Unidades Administrati- vas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
+Art. 4e - Para a realização de tomada de preços, as Unidades Administrativas manterão registros cadastrais de habilitação de firmas, periòdicamente atu alizados e consoantes com as qualificações específicas estabelecidas em função da natureza e vulto dos fornecimentos, obras ou serviços.
 
 **§ 19** - Serão fornecidos certificados de registro aos interessados inscri - tos, elgalmente.
 
 **§ 20** - As Unidades Administrativas que, incidentalmente, não disponham de registro cadastral próprio, poderão socorrer-se do de outra.
 
-**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados po- derão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de édital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicação ès entidades de classe que os representam.
+**Art. 50** - A publicidade das licitações será assegurada: 1. No caso de concorrência mediante publicação, em órgão oficial,e na imprensa diária, com antecedência mínima de quinze dias corridos, de notí - cia resumida de sua abertura com indicação do local em que os interessados poderão obter o ‚edital e tôdas as informações necessárias; 2. no caso de tomada de preços, mediante afixação de édital, com - antecedência de 8 (oito) dias corridos, em local acessível aos interessados e comunicação ès entidades de classe que os representam.
 
-**Parágrafo único** - A administração poderá utilizar outros meios de informa- ção ao seu alcance, para maior divulgação das licitações, com o objetivo de an pliar a área de competição.
+**Parágrafo único** - A administração poderá utilizar outros meios de informação ao seu alcance, para maior divulgação das licitações, com o objetivo de an pliar a área de competição.
 
 **Art. 68** - No edital indicar-se-á, com antecedência prevista, pelo menos:
 
@@ -239,7 +239,7 @@ II - empleitada por preço unitário;
 
 III - administração contratada.
 
-**Art. 90** - Na fixação de critérios para julgamento das licitações levar- se-ão em conta, no interêsse do serviço público, as condições de qualidade, ' rendimento, praços, condições de pagamento, prazos e outras pertinentes, esta belecidas no edital.
+**Art. 90** - Na fixação de critérios para julgamento das licitações levar-se-ão em conta, no interêsse do serviço público, as condições de qualidade, ' rendimento, praços, condições de pagamento, prazos e outras pertinentes, esta belecidas no edital.
 
 **Parágrafo único** - Será obrigatória a justificação escrita da autoridade empetente, sempre que não fôr escolhida a proposta de menor preço.
 
@@ -277,7 +277,7 @@ II - empleitada por prego unitário;
 
 III - administração contratada.
 
-**Art. 99** - Na fixação de critérios para julgamento das licitações levar- se-ão em conta, no interêsse do serviço público, as condições de qualidade, ' rendimento, praços, condições de pagamento, prazos e outras pertinentes, esta belecidas no edital.
+**Art. 99** - Na fixação de critérios para julgamento das licitações levar-se-ão em conta, no interêsse do serviço público, as condições de qualidade, ' rendimento, praços, condições de pagamento, prazos e outras pertinentes, esta belecidas no edital.
 
 **Parágrafo único** - Será obrigatória a justificação escrita da autoridade ompetente, sempre que não fôr escolhida a proposta de menor preço.
 
@@ -289,7 +289,7 @@ II - outros documentos hábeis, tais como: cartas-contratos, autorizações de c
 
 **§ 2º** - Será facultado a qualquer participante da licitação o conheciment to dos termos do contrato celebrado.
 
-**Art. 11** - Será facultatita, a critério da autoridade competente, a exi- gência da prestação de garantia por parte dos licitantes, segundo as seguin - tes modalidades:
+**Art. 11** - Será facultatita, a critério da autoridade competente, a exigência da prestação de garantia por parte dos licitantes, segundo as seguin - tes modalidades:
 
 I - caução em dinheiro, em:títulos da dívida pública ou fidejussória;
 
@@ -301,7 +301,7 @@ III - seguro-garantia.
 
 I - multa, prevista nas condições de licitação;
 
-II - duspensão do direito de licitar, pelo prazo que a autoridade compe- tente fixar, segundo a gradação que fôr estipulada em função da natureza da ' falta;
+II - duspensão do direito de licitar, pelo prazo que a autoridade competente fixar, segundo a gradação que fôr estipulada em função da natureza da ' falta;
 
 III - declaração de idoneidade para licitar na administração estadual.
 
@@ -317,7 +317,7 @@ ART. 15 - A licitação só será iniciada após definição suficiente do seu o
 
 **§ 2º** - Será facultado a qualquer participante da licitação o conheciment to dos termos do contrato celebrado.
 
-**Art. 11** - Será facultatita, a critério da autoridade competente, a exi- gencia da prestação de garantia por parte dos licitantes, segundo as seguin - tes modalidades:
+**Art. 11** - Será facultatita, a critério da autoridade competente, a exigencia da prestação de garantia por parte dos licitantes, segundo as seguin - tes modalidades:
 
 I - caução em dinheiro, em:títulos da dívida pública ou fidejussória;
 
@@ -329,7 +329,7 @@ III - seguro-garantia.
 
 I - multa, prevista nas condições de licitação;
 
-II - duspensão do direito de licitar, pelo prazo que a autoridade compe- tente fixar, segundo a gradação que fôr estipulada em função da natureza da ' falta;
+II - duspensão do direito de licitar, pelo prazo que a autoridade competente fixar, segundo a gradação que fôr estipulada em função da natureza da ' falta;
 
 III - declaração de idoneidade para licitar na administração estadual.
 
@@ -357,7 +357,7 @@ quando a licitação versar sobre taxa única de redução ou acréscimo dos pre
 
 **Art. 21** - Fica revogada a Lei nº 2930, de 14 de novembro de 1968.
 
-**Art. 22** - Fica considerada parte integrante desta Lei o Anexo-Al que a es- ta acompanha.
+**Art. 22** - Fica considerada parte integrante desta Lei o Anexo-Al que a esta acompanha.
 
 **Art. 23** - Revogadas as disposiões en contrário, a presente Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 12 de março de 1969. Rich abstino de Vielo tera severin Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, a 12 de março do ano de mil novecentos e sessenta e nove. Sito Aurino Num hes Filho secretário g do Govêrno Estado oc
 
@@ -375,19 +375,19 @@ quando a licitação versar sôbre taxa única de redução ou acréscimo dos pr
 
 **Art. 21** - Fica revogada a Lei ne 2930, de 14 de novembro de 1968.
 
-**Art. 22** - Fica considerada parte integrante desta Lei o Anexo-Al que a es- ta acompanha.
+**Art. 22** - Fica considerada parte integrante desta Lei o Anexo-Al que a esta acompanha.
 
 **Art. 23** - Revogadas as disposiões em contrário, a presente Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 12 de março de 1969. Setshin | Rich seerin de Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria Estado do Govêrno, a 12 de março do ano de mil novecentos e sessenta e nove. Aurino Nunes Filho Да бодра do Govêrno Secretario de
 
 DELEGADA
 
-Lei sax ne .de março de 19.62 11 de Dispõe sôbre licitação para compras, o- bras, serviços, alienações e dá outros providênci as •
+Lei sax ne .de março de 19.62 11 de Dispõe sôbre licitação para compras, obras, serviços, alienações e dá outros providênci as •
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: Usando das atribuições que lhe são conferidas pela Resolúção ne 90, de 02 de setembro de 1968, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
 **Art. 10** - As licitações para compras, obras,, serviços e alienações; passan a reger-se, na adninistração direta e indireta, pelas normas estabelecidas nesta lei.
 
-**Art. 22** - As compras, obras e serviços efetuar-se-ão com estrita observân- cia do princípio da licitação.
+**Art. 22** - As compras, obras e serviços efetuar-se-ão com estrita observância do princípio da licitação.
 
 **§ 19** - A licitação só será dispensada nos casos previstos nesta lei.
 
@@ -403,4 +403,4 @@ e) na aquisição de obras de arte e objetos históricos;
 
 f) quando a operação envolver concessionários de serviço público ou, exclusivamente, pessoas de direito público interno ou entidades sujeitas ao seu contrôle majoritário;
 
-g) na aquisição ou arrendamento de inóveis destinados ao Serviço pú- blico; Xh) nos casos de emergência, caracterizada a urgência de atendimento d situação que possa ocasionar prejuízos ou comprometer a segurança de pessoas, o- bras, bens ou equipamentos; 1) nas compras ou execução de obras e serviços de pequeno vulto, en - tendidos como tais os que envolverem importância inferior a cinco vezes, no caso de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do na ior salário mínimo mensal.
+g) na aquisição ou arrendamento de inóveis destinados ao Serviço público; Xh) nos casos de emergência, caracterizada a urgência de atendimento d situação que possa ocasionar prejuízos ou comprometer a segurança de pessoas, obras, bens ou equipamentos; 1) nas compras ou execução de obras e serviços de pequeno vulto, en - tendidos como tais os que envolverem importância inferior a cinco vezes, no caso de compras e serviços, e a cinquenta (50) vêzes, no caso de obras, o valor do na ior salário mínimo mensal.

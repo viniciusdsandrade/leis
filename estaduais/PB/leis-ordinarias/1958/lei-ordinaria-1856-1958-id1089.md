@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA LEl N. 1.856 de 15 de Setembro de 19 58 Concede Abono Provis�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica concedido aos servidores públicos estaduaia, civís e militares, com exceção da Magistratura, do Ministério Público e cargos atingidos pela Lei n$ 1 825, de 11 de agosto de 1958, um Abono Provisório de 30% (trinta pór cento) calculado sobre os respectivos ven- cimentos e salários.
+**Art. 19** - Fica concedido aos servidores públicos estaduaia, civís e militares, com exceção da Magistratura, do Ministério Público e cargos atingidos pela Lei n$ 1 825, de 11 de agosto de 1958, um Abono Provisório de 30% (trinta pór cento) calculado sobre os respectivos vencimentos e salários.
 
-**Art. 28** - O Abono Provisório será pago juntamente com o ven cimento e salário do servidor e não será computado para efeito de per- cepção de gratificação adicional ou de aposentadoria, nem sobre o mesmo incidirão os descontos ou contribuição para o Montepio do Estado da Pa- raíba.
+**Art. 28** - O Abono Provisório será pago juntamente com o ven cimento e salário do servidor e não será computado para efeito de percepção de gratificação adicional ou de aposentadoria, nem sobre o mesmo incidirão os descontos ou contribuição para o Montepio do Estado da Paraíba.
 
 **Art. 39** - Não serão computados, no cálculo do Abono Provisó rio, as diferenças de rencimentos nem outras rantagens de qualquer natu reza incorporadas ao vencimento e salário do servidor.
 
@@ -29,7 +29,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 5º** - O benefício do Abono Provisório não se estenderá aos que ingressarem no serviço público a partir da vigência da presente Lei.
 
-**Art. 69** - A despesa com o pagamento do Abono Provisorio cor rerá, no presente exercício, à conta de crédito especial que fica o Exe- cutivo autorizado a abrir, até a importância de 0$ 18.750,000,00 (dezoi- to milhões, setecentos e cinquenta mil crumeiros), devendo constar do Or
+**Art. 69** - A despesa com o pagamento do Abono Provisorio cor rerá, no presente exercício, à conta de crédito especial que fica o Executivo autorizado a abrir, até a importância de 0$ 18.750,000,00 (dezoito milhões, setecentos e cinquenta mil crumeiros), devendo constar do Or
 
 PUBL! ı^58 25 17/ €
 

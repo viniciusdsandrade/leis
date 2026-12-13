@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "45"
 data: 2015-03-31
-ementa: "CRIA A SECRETARIA DE ESTADO DE TRANSPORTE E DESENVOLVIMENTO URBANO &#8211; SETRAND, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA A SECRETARIA DE ESTADO DE TRANSPORTE E DESENVOLVIMENTO URBANO – SETRAND, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/586"

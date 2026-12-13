@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 1.998, DE 24 DE PLYBREIRO DE 1959• concede pensão mensal à vii la do ex-sergento da Polloia Milita do Estado, Francisco Ferreira de - Mendonças
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica concedida a Dona Joana Alves de Man donça, viúva de Francisco Ferreira de Mendonça, ex-sargento da - Polfcia M111tar do Estado, uma pensão mensal de ($ 1:200,00 ( tam mil e duzentos cruzeiros), para a sua manutenção e dos seus fi - lhos menores Maria de Fátima, Maria Marta, Maria Incia, Maria de Jesus e João Batista:
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2440"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2330/text"
 sha256_fonte: "98406e9284e72861cae08cd3972e17f2f7b4aa2fd690bb28bffa2e5d71d29c73"
-sha256_texto: "243ef2b3daa4d6aa5246a8002fe9d995025b7a1380c2f976e19d5116354d0b1b"
+sha256_texto: "8c79038c26a281836736337f280255355048039d2b46d5f5cf18df9a89d507da"
 capturado_em_fonte: "2026-10-27T21:03:53.141889-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Institui a Política Municipal de Educação Antirracista e das Relações Étni
 
 § 1º
 
-A política de Educação Antirracista e das Relações Étnico- racial – Cabo Antirracista, tem como objetivo promover a justiça social, a equidade racial e o letramento Étnico raciais, além do enfretamento ao racismo no desenvolvimento de pessoas negras indígenas e quilombolas e oferecer conhecimento aos estudantes sobre racismo e torná-los aptos a serem agentes de mudança contra a discriminação e o preconceito racial na sociedade.
+A política de Educação Antirracista e das Relações Étnico-racial – Cabo Antirracista, tem como objetivo promover a justiça social, a equidade racial e o letramento Étnico raciais, além do enfretamento ao racismo no desenvolvimento de pessoas negras indígenas e quilombolas e oferecer conhecimento aos estudantes sobre racismo e torná-los aptos a serem agentes de mudança contra a discriminação e o preconceito racial na sociedade.
 
 
 § 2º

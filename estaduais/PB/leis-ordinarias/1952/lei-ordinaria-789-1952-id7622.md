@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 • 110 -
 
-LEI Nº 789 de 2 de outubro de 1952. Autoriza o Poder Executivo a abrir o crédito especial de Q$ 140.800,00 para pa- gamento de material bélico adquirido na 7ª Regiao Militar.
+LEI Nº 789 de 2 de outubro de 1952. Autoriza o Poder Executivo a abrir o crédito especial de Q$ 140.800,00 para pagamento de material bélico adquirido na 7ª Regiao Militar.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a abrir o crédito especial de G$ 140.800,00 (cento e quarenta mil, e oitocen tos cruzeiros), destinado ao pagamento da aquisição de 176.000 cartu chos de guerra, ao Serviço de Material Bélico da 7ª Região Militar, no Recife.
 

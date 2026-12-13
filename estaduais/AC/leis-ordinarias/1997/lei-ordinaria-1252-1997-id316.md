@@ -110,5 +110,3 @@ baixado_em: 2026-10-13
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 4

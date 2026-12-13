@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 140331 , PLO 2
 fonte: "https://sapl.campinas.sp.leg.br/norma/29095"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1957/29095/29095_texto_integral.pdf"
 sha256_fonte: "136774e89ae3b8ce8b1881afaf1637322dd119c1879b65c2df0ab9ffb0ce0302"
-sha256_texto: "437c1e27739ccfae05d8059738dfc8533243568e01260d9c6a88fd72352f920a"
+sha256_texto: "2a22f56791fb595b959def6dbf738f2e3d07d77834275b59566a1d7bbcb510a7"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ Publicada na Secretaria da Câmara Municipal de Campinas, em 24 de outubro de 19
 
 LEI Nº 1825, DE 24 DE OUTUBRO DE 1957.
 
-ABRE UM CRÉDITO ESPECIAL DE CR$ 35.000.000,00, DISPÕE SOBRE SERVIÇOS DE PAVIMENTAÇÃO DA ESTRADA MUNICIPAL CAMPINAS- PAULÍNIA E DÁ OUTRAS PROVIDÊNCIAS
+ABRE UM CRÉDITO ESPECIAL DE CR$ 35.000.000,00, DISPÕE SOBRE SERVIÇOS DE PAVIMENTAÇÃO DA ESTRADA MUNICIPAL CAMPINAS-PAULÍNIA E DÁ OUTRAS PROVIDÊNCIAS
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
@@ -53,7 +53,7 @@ de pedestres em linha reta de 58,00m (cinquenta e oito metros).
 
 **Artigo 4º** – Deverão os concorrentes, sem prejuízo do cumprimento das cláusulas de ordem técnica que forem impostas, mencionar, obrigatoriamente, em suas propostas, tanto o preço global que pretendem pela execução dos serviços, como o em que recebem os imóveis mencionados no artigo anterior, não se admitindo, quanto à êstes, oferta de preço inferior ao das avaliações.
 
-**Artigo 5º** – O produto da venda dos terrenos pertencentes ao patrimônio municipal, a que se refere a Lei nº 1690 de 20 de dezembro de 1956, destinar- se-á integralmente à execução do plano de águas e esgotos.
+**Artigo 5º** – O produto da venda dos terrenos pertencentes ao patrimônio municipal, a que se refere a Lei nº 1690 de 20 de dezembro de 1956, destinar-se-á integralmente à execução do plano de águas e esgotos.
 
 **Artigo 6º** – Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, notadamente o artigo 4º e seus parágrafos, da Lei Municipal nº 566 de 10 de julho de 1951.
 

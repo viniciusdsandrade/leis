@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 304, DE 14 DE SETEMBRO DE 2004. Cria a Secretaria de Estado de Administração Peni- tenciária - SEAPEN, acrescenta e revoga dispositi- vos da Lei Complementar n° 224, de 4 de janeiro de 2000, e dá outras providências.
+LEI COMPLEMENTAR N° 304, DE 14 DE SETEMBRO DE 2004. Cria a Secretaria de Estado de Administração Penitenciária - SEAPEN, acrescenta e revoga dispositivos da Lei Complementar n° 224, de 4 de janeiro de 2000, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -45,19 +45,19 @@ PURATO NU DIA% SET 2004 ·\_O9\_BO DIA.
 
 VII - à Secretaria de Estado de Administração Penitenciária - SEAPEN:
 
-a) a administração do Sistema Penitenciário do Estado, supervisionando e fiscalizando o cumpri- mento das penas, promovendo o planejamento e estudos de atividades de ressocialização dos apenados ao convívio social;
+a) a administração do Sistema Penitenciário do Estado, supervisionando e fiscalizando o cumprimento das penas, promovendo o planejamento e estudos de atividades de ressocialização dos apenados ao convívio social;
 
 b) a organização e administração do Sistema Penitenciário do Estado, proporcionando-lhe por meio de seus estabelecimentos penitenciários, condições necessárias à execução da pena privativa da liberdade, da medida de segurança e da custódia provisória;
 
 c) a supervisão dos estabelecimentos penitenciários, bem como proceder à apuração das infrações penais, administrativas e disciplinares dos servidores do Sistema Penitenciário;
 
-d) a administração orçamentária e financeira dos recursos destinados à Secretaria de Estado de Ad- ministração Penitenciária
+d) a administração orçamentária e financeira dos recursos destinados à Secretaria de Estado de Administração Penitenciária
 
-e) a coordenação da programação física e financeira das ações desenvolvidas pelas diversas Unida- des Penitenciárias que compõem a estrutura da Secretaria de Estado de Administração Penitenciária;
+e) a coordenação da programação física e financeira das ações desenvolvidas pelas diversas Unidades Penitenciárias que compõem a estrutura da Secretaria de Estado de Administração Penitenciária;
 
 f) elaboração e execução das políticas de administração penitenciária;
 
-g) elaborar e implementar a política de formação, qualificação, capacitação dos servidores do Sis- tema Penitenciário; e
+g) elaborar e implementar a política de formação, qualificação, capacitação dos servidores do Sistema Penitenciário; e
 
 h) exercer outras competências afins.
 

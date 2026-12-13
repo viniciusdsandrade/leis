@@ -25,6 +25,6 @@ O Presidente da Assembléia fas saber que o Poder Ja gislativo do Estado decreta
 
 **Art. 28** - Pica concedido un auxilio de 0$ 50.000,00 ( cinquenta mil cruzeiros) para a aquisição dos Cabinôtes de Físice, Química e História Natural da Escola Técnica de Comércio MD. Bos - coồại mantida pela mesna Sociedade.
 
-**Art. 38** - Para ocorrer às despesas criadas pela pre- sente Lei, fica o Govêrno do Estado autorizado a abrir o créditosa cossário.
+**Art. 38** - Para ocorrer às despesas criadas pela presente Lei, fica o Govêrno do Estado autorizado a abrir o créditosa cossário.
 
 **Art. 48** - A presente Lai entrará en vigor na data de sua publicação, revogadas as disposições em contrário. do Estado da Paraíba, Paço da Assembléia Legislati 15 de Desembro de 1954. Cadore SECRETÁRIO (Publicada no DIÁRIO DA ASSEMBLEIA de 19-13-54)

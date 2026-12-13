@@ -169,7 +169,7 @@ III – participação nos cursos integrantes do Plano de Qualificação Profiss
 
 I – Nível I: Nível Superior, na área de Medicina Veterinária e registro no respectivo Conselho de Classe;
 
-II – Nível II: o servidor de Nível I que adquiriu ou vier a adquirir titulação de Pós- graduação em Nível de Especialização, na área de atuação da carreira;
+II – Nível II: o servidor de Nível I que adquiriu ou vier a adquirir titulação de Pós-graduação em Nível de Especialização, na área de atuação da carreira;
 
 III – Nível III: o servidor de Nível I ou II que adquiriu ou vier a adquirir titulação de Pós-graduação em Nível de Mestrado, na área de atuação da carreira; e
 

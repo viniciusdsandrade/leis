@@ -19,9 +19,9 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA, P.B.
 
 LEI N° 204, DE 11 DE NOVEMBRO DE 1948 Autoriza o Governo do Estado a abrir credito especial para construção de predios es colares.
 
-O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguin- te Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autori- zado a abrir o crédito especial de @$ 300.000,00 ( Tezen- tos mil cruzeiros ), para a construção de prédios escola res nas vilas de Caraúbas, Congo, Coxixola, Aradecô, Mu- cuitú e GurJão, do município de São João do Carirí.
+**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito especial de @$ 300.000,00 ( Tezen- tos mil cruzeiros ), para a construção de prédios escola res nas vilas de Caraúbas, Congo, Coxixola, Aradecô, Mu- cuitú e GurJão, do município de São João do Carirí.
 
 **Art. 28** - Revogam-se as disposições em con trario. Paço da Assembléia Legislativa do Estado da Paraíba, en 11 de Novembro de 1948. taishitica PRESIDENTE Jank Jata 20 SECRETARI
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. l° Toma-se obrigatória à afixação de placas ou cartazes educativos nos sanitários de uso público, em local de fácil visualização e leitura, contendo informações básicas sobre as Doenças Sexualmente Transmissíveis - DST's-, bem como sobre as formas de evitá- las.
+Art. l° Toma-se obrigatória à afixação de placas ou cartazes educativos nos sanitários de uso público, em local de fácil visualização e leitura, contendo informações básicas sobre as Doenças Sexualmente Transmissíveis - DST's-, bem como sobre as formas de evitá-las.
 
 **Art. 2°** As placas de que trata o "caput" serão afixadas no espaço interno do sanitário e deverão conter o número telefõnico dos serviços de saúde e órgãos governamentais para atendimento e esclarecimento de dúvidas do cidadão.
 

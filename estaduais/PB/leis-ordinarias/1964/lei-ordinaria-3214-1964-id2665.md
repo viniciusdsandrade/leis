@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 < GOVERNO DA PARAIBA
 
-LEI N.° 3.214 , de 16 de novembro de 1964 Autoriza a elevação de subvenção concedida à Maternida- de "Ana Bezerra Paraguay", de Monteiro.
+LEI N.° 3.214 , de 16 de novembro de 1964 Autoriza a elevação de subvenção concedida à Maternidade "Ana Bezerra Paraguay", de Monteiro.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -1,0 +1,68 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "16509",
+  "data": "2016-12-19",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 16.509, de 19 de dezembro de 2016",
+  "slug": "decretos-16509-2016",
+  "arquivo_sil": "dec16509.doc",
+  "ementa_sil": "Regulamenta o art. 46 da Lei nº 10.534/2012, no tocante à elaboração, apresentação, aprovação e implantação do Plano de Gerenciamento de Resíduos de Serviços de Saúde - PGRSS no Município de Belo Horizonte.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/16509/2016",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b05901591bfd53b90122",
+  "sil_id_doc_da_norma": "2c907f7658b6b05901591bfd53b90122",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2016/decretos-16509-2016.md",
+  "sha256": "8d9fc22a40882415bc004bcfa8705e31ce8f508fb0740ee3bdc2100340f98526",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-16509-2016.doc",
+  "sha256_fonte": "1675c11409a36363fc1e1d0d77b4e92372dc86d2a6ea8a0005129826c5ece636",
+  "sha256_corpo": "935df2656072b5f2845b86c082ab3cb5794871dfc84f3f4906d1edcaf4ae5f35",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T21:25:48.826031",
+  "anexos": [
+    {
+      "nome": "dec16509-anexoII.doc",
+      "sil_id_doc_da_norma": "2c907f7658b6b05901591bfd94920124",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b05901591bfd94920124",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16509-anexoii.doc",
+      "sha256_fonte": "6f4eb9fcaeb1c57092f051b85c2a718cae5d90654ec7ec068cab6325523c68a3",
+      "bytes": 54784
+    },
+    {
+      "nome": "dec16509-anexoIII.doc",
+      "sil_id_doc_da_norma": "2c907f7658b6b05901591bfdce310126",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b05901591bfdce310126",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16509-anexoiii.doc",
+      "sha256_fonte": "cb59ce641947a5eedff57375db4df14eff1091c763877387f0dda0fb0308381b",
+      "bytes": 195584
+    },
+    {
+      "nome": "dec16509-anexoIV.doc",
+      "sil_id_doc_da_norma": "2c907f7658b6b05901591bfe10f10128",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b05901591bfe10f10128",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16509-anexoiv.doc",
+      "sha256_fonte": "c97f58151ba8ee6aa76715297c65216f649c45ceab77ead1d9de0f09429ea4f9",
+      "bytes": 184832
+    },
+    {
+      "nome": "dec16509-anexoV.doc",
+      "sil_id_doc_da_norma": "2c907f7658b6b05901591bfe4e70012a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b05901591bfe4e70012a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16509-anexov.doc",
+      "sha256_fonte": "2feb4f0c16176624da2e573bfcde2ca00ccbc4ad472a54cc3bc481bec5d3b802",
+      "bytes": 145408
+    },
+    {
+      "nome": "dec16509-anexoVI.doc",
+      "sil_id_doc_da_norma": "2c907f7658b6b05901591bfe81fc012c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7658b6b05901591bfe81fc012c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec16509-anexovi.doc",
+      "sha256_fonte": "a59127079ca8c8f4fa682effbcc11a50b897ff039c16370f8f5f82c30f89fdd9",
+      "bytes": 130048
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

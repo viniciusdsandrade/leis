@@ -22,6 +22,6 @@ Onde se lê :
 
 Portaria SEDEC/MIDR n° 3236, de 25 de setembro de 2026.
 
-Leia- se:
+Leia-se:
 
 Portaria SEDEC/MIDR n° 3216, de 25 de setembro de 2026

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/120"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2023/120/diario_projeto_03.pdf"
 sha256_fonte: "77f2aee60ede1a3646b7494427ba8ad69f51d12e038bcc8cdbd6cf1fb5bd013a"
-sha256_texto: "fb49e6da2ac9fd4586c94e41ca52d58fb79f2acb00796b6762e1f4360404a9db"
+sha256_texto: "efa67dac10806ce257af5b8b8b6dbcdb9884cb0522b97d66740cf98c2027fd77"
 baixado_em: "2026-10-20"
 ---
 
@@ -213,7 +213,7 @@ art. 22, do Decreto Federal nº7.272/2010, entre outros temas apontados pelo COM
 
 IV - Explicitar as responsabilidades dos órgãos e entidades afetas à Segurança Alimentar e Nutricional;
 
-V - Incorporar estratégias territoriais e intersetoriais e visões articuladas das demandas das populações, com atenção para as especificidades dos diversos grupos populacionais em situação de vulnerabilidade e de Insegurança Alimentar e Nutricional, respeitando a diversidade social, cultural, ambiental, étnico- racial e a equidade de gênero;
+V - Incorporar estratégias territoriais e intersetoriais e visões articuladas das demandas das populações, com atenção para as especificidades dos diversos grupos populacionais em situação de vulnerabilidade e de Insegurança Alimentar e Nutricional, respeitando a diversidade social, cultural, ambiental, étnico-racial e a equidade de gênero;
 
 VI - Definir seus mecanismos de monitoramento e avaliação;
 

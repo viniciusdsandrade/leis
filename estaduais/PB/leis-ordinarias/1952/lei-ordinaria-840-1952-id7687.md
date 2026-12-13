@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 LEI Nº 840, de 29 de novembro de 1952. Autoriza o Govệrno do Estado a a viuva e filhos conceder pensao ex-soldado de Policia Militar do Esta do, José Francisco dos Santos.
 
-O Presidente da Assembléia faz saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a con- ceder a D. Maria Severina da Conceiçao e menores Maria do Carmo e Severina Francisca dos Santos, respectivamente, viúva e filhos deJo sé Francisco dos Santos, ex-soldado da Polícia Militar do Estado, a pensão mensal de (r$ 500,00 (quinhentos cruzeiros).
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder a D. Maria Severina da Conceiçao e menores Maria do Carmo e Severina Francisca dos Santos, respectivamente, viúva e filhos deJo sé Francisco dos Santos, ex-soldado da Polícia Militar do Estado, a pensão mensal de (r$ 500,00 (quinhentos cruzeiros).
 
 **Parágrafo único** - Esta importância será dividida em quotas, distribuidas: uma de C$ 200,00 (duzentos cruzeiros) à viúva e o regiante, em partes iguais, aos filnos menores.
 

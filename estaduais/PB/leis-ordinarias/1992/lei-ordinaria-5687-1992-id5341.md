@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.687 , de 21 de dezembro de 1992
 
-Reconhece de Utilidade Pública a Asso- ciação Beneficente Maria Ana de Jesus - ABEMAJ, com sede e foro na cidade de Santana dos Garrotes, e dá outras pro- vidências.
+Reconhece de Utilidade Pública a Associação Beneficente Maria Ana de Jesus - ABEMAJ, com sede e foro na cidade de Santana dos Garrotes, e dá outras providências.
 
 O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 Art. lQ - Fica reconhecida de Utilidade Pública a AS SOCIAÇÃO BENEFICENTE MARIA ANA DE JESUS - ABEMAJ, com sede e foro na cidade de Santana dos Garrotes, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

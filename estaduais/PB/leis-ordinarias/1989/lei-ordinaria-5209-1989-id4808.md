@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.209 , de 18 de dezembro de 1989
 
-Reconhece de Utilidade Pública a Socie- dade Caririense para o Desenvolvimento da Edu- cação e da Agropecuãria, e àã outras providên- cias.
+Reconhece de Utilidade Pública a Sociedade Caririense para o Desenvolvimento da Educação e da Agropecuãria, e àã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a segtnnte Lei:
 
-**Art. 19** - Fica reconhecida àe utilidade pública a So- ciedade Caririense ?ara o Desenvolvimento da Educação e da Agropecuá- ria - SOCADEAGRO, com sede no município de Camalaú, Estado da Paraíba.
+**Art. 19** - Fica reconhecida àe utilidade pública a Sociedade Caririense ?ara o Desenvolvimento da Educação e da Agropecuária - SOCADEAGRO, com sede no município de Camalaú, Estado da Paraíba.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 39** - Ficam revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de dezembro de 1989; 1019 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1989; 1019 da Proclamação da República.
 
 \_]"~ , m.-..r---J- J~ TARc'fSIO DE MIRANDA ~ÚRITY GOVERNADOR
 

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4673"
 data: 2018-10-30
-ementa: "INSTITUI NO ESTADO DO AMAZONAS O &#8220;DIA ESTADUAL DO ARTESÃO&#8221;, A SER COMEMORADO ANUALMENTE NO DIA 19 DE MARÇO."
+ementa: "INSTITUI NO ESTADO DO AMAZONAS O “DIA ESTADUAL DO ARTESÃO”, A SER COMEMORADO ANUALMENTE NO DIA 19 DE MARÇO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.874"
 fonte: "https://sapl.al.am.leg.br/norma/10207"

@@ -24,9 +24,9 @@ LEI Nº 713, de 7 de jareiro de 1952. Dá novo padrão de vencimento ao argo de 
 
 sanciono a seguinte Lei:
 
-**Art. 1º** - Fica classificado no padrão "Q" o car- go de Diretor Geral do Departamento do Serviço Social, criado pe la Iei n° 595, de 27 de Outubro de 1951.
+**Art. 1º** - Fica classificado no padrão "Q" o cargo de Diretor Geral do Departamento do Serviço Social, criado pe la Iei n° 595, de 27 de Outubro de 1951.
 
-**Art. 2º** - É o Govêrro do Estado autorizado a a- brir o crédito que se fizer necessário à execução desta Lei, no corrente exercício.
+**Art. 2º** - É o Govêrro do Estado autorizado a abrir o crédito que se fizer necessário à execução desta Lei, no corrente exercício.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1952; 64º da Proclamação da República. JOSE AMERICO Osías Nacre Gomes
 

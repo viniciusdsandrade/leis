@@ -20,7 +20,7 @@ Institui a Política Estadual de Cultura Viva da Bahia, na forma que indica, e d
 
 #### CAPÍTULO I — DAS DISPOSIÇÕES GERAIS
 
-**Art. 1º** - Fica instituída a Política Estadual de Cultura Viva da Bahia - PECV, com o objetivo de promover a produção e difusão da cultura e o acesso aos direitos culturais à população baiana, constituindo-se como política de base comunitária, territorial e temático­identitária, em consonância com o que dispõe o art. 215 da Constituição Federal e o art. 269 da Constituição Estadual.
+**Art. 1º** - Fica instituída a Política Estadual de Cultura Viva da Bahia - PECV, com o objetivo de promover a produção e difusão da cultura e o acesso aos direitos culturais à população baiana, constituindo-se como política de base comunitária, territorial e temáticoidentitária, em consonância com o que dispõe o art. 215 da Constituição Federal e o art. 269 da Constituição Estadual.
 
 **Art. 2º** - A PECV de que trata esta Lei deve estar em consonância com o Plano Estadual de Cultura instituído pela Lei nº 13.193, de 13 de novembro de 2014, com o Sistema Estadual de Cultura, instituído pela Lei nº 12.365, de 30 de novembro de 2011, e com a Política Nacional de Cultura Viva - PNCV, instituída pela Lei Federal nº 13.018, de 22 de julho de 2014.
 
@@ -138,7 +138,7 @@ Institui a Política Estadual de Cultura Viva da Bahia, na forma que indica, e d
 
 **a)** potencializar iniciativas culturais já desenvolvidas em suas comunidades sejam elas territoriais ou temático-identitárias, contribuindo para a superação das desigualdades sociais e econômicas do Estado;
 
-**b)** promover ações de fruição, formação, produção, difusão ou de distribuição da produção artística e cultural de suas comunidades territoriais ou temático­ identitárias;
+**b)** promover ações de fruição, formação, produção, difusão ou de distribuição da produção artística e cultural de suas comunidades territoriais ou temático identitárias;
 
 **c)** incentivar a preservação da Cultura do Estado;
 
@@ -258,7 +258,7 @@ IlI - pessoas jurídicas de direito privado sem fins lucrativos criadas ou manti
 
 **§ 2**º - Os critérios gerais de distribuição e destinação dos recursos serão definidos em edital público competente, com atenção especial às diferenças econômicas das diferentes regiões do Estado bem como, aos eixos e às prioridades temático-identitárias da PECV.
 
-**Art. 20** - O Termo de Compromisso Cultural deverá conter identificação e delimitação das ações a serem financiadas, das metas, do cronograma de execução físico­financeira e da previsão de início e do término da execução das ações ou das fases programadas.
+**Art. 20** - O Termo de Compromisso Cultural deverá conter identificação e delimitação das ações a serem financiadas, das metas, do cronograma de execução físico-financeira e da previsão de início e do término da execução das ações ou das fases programadas.
 
 **§ 1**º - Sem prejuízo da fiscalização de competência dos órgãos de controle interno e externo, as regras relativas ao Termo de Compromisso Cultural e aos procedimentos operacionais para elaboração e divulgação das prestações de contas, que serão simplificadas e analisadas com foco na análise do cumprimento do objeto, bem como na comprovação da aplicação dos recursos recebidos no próprio Ponto ou Pontão de Cultura ou nas atividades por eles desenvolvidas, serão estabelecidas em Regulamento.
 

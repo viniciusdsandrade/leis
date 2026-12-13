@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 10499 , PLO 25
 fonte: "https://sapl.campinas.sp.leg.br/norma/29144"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1957/29144/29144_texto_integral.pdf"
 sha256_fonte: "42e80bb76bc77eff0c0aa2727196e19bebe1e8d93d2bc1888496eca2a804a2af"
-sha256_texto: "1fedd9091a901a39fd4edd109dd3cffbfd413ed63e917103a6a88c74fc6ef2d9"
+sha256_texto: "47dd74de46f2835a571d7a72b8f465039d78ee6e46dd4d84bd1d198635881a88"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ MAJORA SALÁRIO-FAMÍLIA
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1º** – Fica majorado para Cr$ 300,00 (trezentos cruzeiros), o salário- família instituído pela Lei nº 274, de 29 de dezembro de 1949.
+**Artigo 1º** – Fica majorado para Cr$ 300,00 (trezentos cruzeiros), o salário-família instituído pela Lei nº 274, de 29 de dezembro de 1949.
 
 **Artigo 2º** – As despesas decorrentes desta Lei, correrão por conta da verba própria do Orçamento de 1958, codificada sob o nº 811|8-29-4 – Despesas Diversas, suplementadas se necessário.
 

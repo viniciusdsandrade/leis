@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "74"
 data: 1971-12-20
-ementa: "DISPÕE SOBRE A INATIVIDADE DOS POLICIAIS MILITARES DA POLÍCIA MILITAR DO PIAUÍ &#8211; PMPI."
+ementa: "DISPÕE SOBRE A INATIVIDADE DOS POLICIAIS MILITARES DA POLÍCIA MILITAR DO PIAUÍ – PMPI."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3064"
@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 • delegada 74 de 20 de dezumbrade 1971
 
-Lei n. Dispõe sôbre a inatividade dos Po liciais-Mtlitares da Pólícia Militar do P1 auf (PIP1). GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, e com fundamento no Ató, Institucional nº 8, de 2.04.69, art. 21 da Constituição do Piauí, Resolução nº 90, prorroga- da na sua vigência pela Resolução nº 104, de 22 de Junho de 1971, da Assen- bléia Legislativa do Estado, faz pronulgar a seguinte Lei Delegada:
+Lei n. Dispõe sôbre a inatividade dos Po liciais-Mtlitares da Pólícia Militar do P1 auf (PIP1). GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais, e com fundamento no Ató, Institucional nº 8, de 2.04.69, art. 21 da Constituição do Piauí, Resolução nº 90, prorrogada na sua vigência pela Resolução nº 104, de 22 de Junho de 1971, da Assen- bléia Legislativa do Estado, faz pronulgar a seguinte Lei Delegada:
 
 ### TÍTULO I Disposições Gerais
 
@@ -37,7 +37,7 @@ e) demissão a pedido.
 
 • selesada
 
-Lei n. 74 de 20 de dezunbrade 1971 Dispõe sóbre a inatividade dos PQ liciais-Militares da Polícia Mlitar do P1 auf (PiP1). GOVERNADOR DO ESTADO DO PIAUI KA200SSD No uso de suas atribuições legais, e com fundamento no Ato, Institucional nº 8, de 2.04.69, art. 21 da Constituição do Piauí, Resolução nº 90, prorroga- da na sua vigência pela Resolução nº 104, de 22 de junho de 1971, da Assen- bléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
+Lei n. 74 de 20 de dezunbrade 1971 Dispõe sóbre a inatividade dos PQ liciais-Militares da Polícia Mlitar do P1 auf (PiP1). GOVERNADOR DO ESTADO DO PIAUI KA200SSD No uso de suas atribuições legais, e com fundamento no Ato, Institucional nº 8, de 2.04.69, art. 21 da Constituição do Piauí, Resolução nº 90, prorrogada na sua vigência pela Resolução nº 104, de 22 de junho de 1971, da Assen- bléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
 ### TÍTULO I Disposições Gerais
 
@@ -59,7 +59,7 @@ e) demissão a pedido.
 
 a) para oficiais, por decreto;
 
-b) para as praças, nos casos previstos nas letras a, b, e ¿ do artigo anterior, mediante portaria; nos casos da letra d, do mesmo arti- go, de acordo com a legislação em vigor.
+b) para as praças, nos casos previstos nas letras a, b, e ¿ do artigo anterior, mediante portaria; nos casos da letra d, do mesmo artigo, de acordo com a legislação em vigor.
 
 **Art. 4º** - Para fins desta lei, o Aspirante-a-Oficial fica e quiparado a 2º Tenente.
 
@@ -95,7 +95,7 @@ b) para as praças, nos casos previstos nas letras a, h, e ¿ do artigo anterior
 
 a) para oficiais, por decreto;
 
-b) para as praças, nos casos previstos nas letras a, h, e g do artigo anterior, mediante portaria; nos casos da letra d, do mesmo arti- go, de acôrdo con a legislação em vigor.
+b) para as praças, nos casos previstos nas letras a, h, e g do artigo anterior, mediante portaria; nos casos da letra d, do mesmo artigo, de acôrdo con a legislação em vigor.
 
 **Art. 4º** - Para fins desta lei, o Aspirante-a-Oficial fica e quiparado a 2º Tenente:
 
@@ -109,11 +109,11 @@ b) para as praças, nos casos previstos nas letras a, h, e g do artigo anterior,
 
 a) afastado temporariamente do serviço ativo;
 
-b) em exercício de cargo nilitar não previsto nos quadros de efeti- vos da PMPi;
+b) em exercício de cargo nilitar não previsto nos quadros de efetivos da PMPi;
 
 c) excedente en seu quadro por haver sido pronovido indevidanente,- ou por outro notivo.
 
-**Art. 62** - O policial-nilitar agregado fica sujeito às obrigações dis ciplinares concernentes as suas relações con outros militares e autorida- des civis, salvo quando no exercício de cargo civil que lhe dê precedencia funcional sôbre nilitares mais graduados ou mais antigos.
+**Art. 62** - O policial-nilitar agregado fica sujeito às obrigações dis ciplinares concernentes as suas relações con outros militares e autoridades civis, salvo quando no exercício de cargo civil que lhe dê precedencia funcional sôbre nilitares mais graduados ou mais antigos.
 
 **Parágrafo único** - O policial-militar agregado por exceder ao respes tivo quadro premaneceré no desempenho de suas funções normais.
 
@@ -127,7 +127,7 @@ b) obtiver licença para tratamento de saúde en pessoa da família, - por prazo
 
 c) obtiver licença para aperfeiçõar seus conhecientos técnicos ou realizar estudos, po país ou no estrangeiro, por conta própria;
 
-d) obtiver licença para exercer atividade técnica de sua especiali- dade em organizações civis;
+d) obtiver licença para exercer atividade técnica de sua especialidade em organizações civis;
 
 e) obtiver licença para tratar de interesse particular;
 
@@ -149,7 +149,7 @@ b) em exercício de cargo nilitar não previsto nos quadros de efeti-
 
 c) excedente en seu quadro por haver sido pronovido indevidamente,- ou por outro notivo.
 
-**Art. 62** - O policial-nilitar agregado fica sujeito às obrigações dis ciplinares concernentes as suas relações com outros militares e autorida- des civis, salvo quando no exercício de cargo civil que lhe dê precedencia funcional sôbre militares mais graduados ou mais antigos. Paragrafo unico - O policial-militar agregado por exceder ao respes tivo quadro premanecera no desempenho de suas funções normais. ¡rt. 70 - A agregação será proposta pela 1ª Seção do E 11 G, 10go a- posta publicação do ato que der lugar a una das situações estabelecidas - no art. 52.
+**Art. 62** - O policial-nilitar agregado fica sujeito às obrigações dis ciplinares concernentes as suas relações com outros militares e autoridades civis, salvo quando no exercício de cargo civil que lhe dê precedencia funcional sôbre militares mais graduados ou mais antigos. Paragrafo unico - O policial-militar agregado por exceder ao respes tivo quadro premanecera no desempenho de suas funções normais. ¡rt. 70 - A agregação será proposta pela 1ª Seção do E 11 G, 10go a- posta publicação do ato que der lugar a una das situações estabelecidas - no art. 52.
 
 Art. 8e - Será agregado ao respectivo quadro o oficial cue:
 
@@ -159,7 +159,7 @@ b) obtiver licença para tratamento de saúde en pessoa da família, - por prazo
 
 c) obtiver licença para aperfeiçõar seus conhecinentos técnicos ou realizar estudos, po país ou no estrangeiro, por conta própria;
 
-d) obtiver licença para exercer atividade técnica de sua especiali- dade em organizações civis;
+d) obtiver licença para exercer atividade técnica de sua especialidade em organizações civis;
 
 e) obtiver licença para tratar de interesse particular;
 
@@ -179,11 +179,11 @@ J) ficar exclusivanente à disposição da Justiça Civil para se ver processar;
 
 a) afastado temporariamente do serviço ativo;
 
-b) em exercício de cargo nilitar não previsto nos quadros de efeti- vos da PMP1;.
+b) em exercício de cargo nilitar não previsto nos quadros de efetivos da PMP1;.
 
 c) excedente em seu quadro por haver sido pronovido indevidanente,- ou por outro notivo.
 
-**Art. 68** - O policial-nilitar agregado fica sujeito às obrigações dis ciplinares concernentes as suas relações com outros militares e autorida- des civis, salvo quando no exercício de cargo civil que lhe dê precedencia funcional sôbre militares mais graduados ou mais antigos.
+**Art. 68** - O policial-nilitar agregado fica sujeito às obrigações dis ciplinares concernentes as suas relações com outros militares e autoridades civis, salvo quando no exercício de cargo civil que lhe dê precedencia funcional sôbre militares mais graduados ou mais antigos.
 
 **Parágrafo único** - O policial-militar agregado por exceder ao respeç tivo quadro premanecerá no desempenho de suas funções normais.
 
@@ -197,7 +197,7 @@ b) obtiver licença para tratamento de saúde en pessoa da fanília, - por prazo
 
 c) obtiver licença para aperfeiçõar seus conhecimentos técnicos ou realizar estudos, po país ou no estrangeiro, por conta própria;
 
-d) obtiver licença para exercer atividade técnica de sua especiali- dade em organizações civis;
+d) obtiver licença para exercer atividade técnica de sua especialidade em organizações civis;
 
 e) obtiver licença para tratar de interesse particular;
 
@@ -285,7 +285,7 @@ b) ao policial-militar refornado por incapacidade física que fôr julgado apto 
 
 a) o policial-nilitar que haja atingido a idade-hinite para a per manência no serviço ativo;
 
-b) o plicial-militar investido em função civil de provimento efe- tivo;
+b) o plicial-militar investido em função civil de provimento efetivo;
 
 c) o policial-militar que passar afastado da atividade militar, m desempnho de cargo público eivil temporário, não eletivo, por prazo supe rior ao que estabelece a Constituição Federal;
 
@@ -313,7 +313,7 @@ b) ao policial-militar reformado por incapacidade física que fôr julgado apto 
 
 a) o policial-nilitar que haja atingido a idade-linite para a per manência no serviço ativo;
 
-b) o plicial-militar investido em função civil de provimento efe- tivo;
+b) o plicial-militar investido em função civil de provimento efetivo;
 
 c) o policial-militar que passar afastado da atividade nilitar, mo desempnho de cargo público civil temporário, não eletivo, por prazo supe rior ao que estabelece a Constituição Federal;
 
@@ -341,7 +341,7 @@ b) ao policial-militar reformado por incapacidade física que fôr julgado apto 
 
 a) o policial-nilitar que haja atingido a idade-limite para a per manência no serviço ativo;
 
-b) o plicial-militar investido em função civil de provimento efe- tivo;
+b) o plicial-militar investido em função civil de provimento efetivo;
 
 c) o policial-militar que passar afastado da atividade militar, ro desempnho de cargo público civil temporário, não eletivo, por prazo supe rior ao que estabelece a Constituição Federal;
 
@@ -395,13 +395,13 @@ Cabo Soldado
 
 **Parágrafo único** - O pessoal integrante da PIPi, na condição de as semelhado, poderá ter a idade-limite aunentada de 5 (cinco) anos) desde! que seja do interesse da Corporação, e a critério do Conandante Geral.
 
-**Art. 16** - O Conandante Geral da PIP1 poderá propor ao Poder Execu tivo, a qualquer tempo, a adoção de una quota compulsória destinada à re novação, ao equilibrio e à regularidade de acesso nos diversos quadros - da PPi, a fin de que seja assegurado, em todos os postos da escala hie- rárquica, um número mínimo de vagas.
+**Art. 16** - O Conandante Geral da PIP1 poderá propor ao Poder Execu tivo, a qualquer tempo, a adoção de una quota compulsória destinada à re novação, ao equilibrio e à regularidade de acesso nos diversos quadros - da PPi, a fin de que seja assegurado, em todos os postos da escala hierárquica, um número mínimo de vagas.
 
 **Art. 17** - Não será concedida transferência para a Reserva, a pedi do, ao policial-militar:
 
 a) que estiver respondendo a inquérito ou a processo em qualquer' jurispição;
 
-b) que estiver cumprindo penas de qualquer natureza; o condenado en sentença passa em julgado e que importe em cassa- ção de Carta-Patente.
+b) que estiver cumprindo penas de qualquer natureza; o condenado en sentença passa em julgado e que importe em cassação de Carta-Patente.
 
 **Art. 18** - Enquanto não fôr concedida a transferência para a Peser va, ficará o policial-militar no exerdéio de suas funções.
 
@@ -423,13 +423,13 @@ Cabo Soldado
 
 **Parágrafo único** - O pessoal integrante da PIPi, na condição de as semelhado, poderá ter a idade-limite aunentada de 5 (cinco) anos) desde! que seja do interesse da Corporação, e a critério do Conandante Geral.
 
-**Art. 16** - O Conandante Geral da PIP1 poderá propor ao Poder Execu tivo, a qualquer tempo, a adoção de una quota compulsória destinada à re novação, ao equilibrio e à regularidade de acesso nos diversos quadros - da PPi, a fin de que seja assegurado, em todos os postos da escala hie- rárquica, um número mínimo de vagas.
+**Art. 16** - O Conandante Geral da PIP1 poderá propor ao Poder Execu tivo, a qualquer tempo, a adoção de una quota compulsória destinada à re novação, ao equilibrio e à regularidade de acesso nos diversos quadros - da PPi, a fin de que seja assegurado, em todos os postos da escala hierárquica, um número mínimo de vagas.
 
 **Art. 17** - Não será concedida transferência para a Reserva, a pedi do, ao policial-militar:
 
 a) que estiver respondendo a inquérito ou a processo em qualquer' jurispição;
 
-b) que estiver cumprindo penas de qualquer natureza; o condenado en sentença passa em julgado e que importe em cassa- ção de Carta-Patente.
+b) que estiver cumprindo penas de qualquer natureza; o condenado en sentença passa em julgado e que importe em cassação de Carta-Patente.
 
 **Art. 18** - Enquanto não fôr concedida a transferência para a Peser va, ficará o policial-militar no exerdéio de suas funções.
 
@@ -495,15 +495,15 @@ c) para praças: 60 anos.
 
 **Art. 22** - Anualmente, e no nês de janeiro, a Seção de Inativos enviará ao Comandante Geral a relação dos policiais-militares que houverem atingido a idade-linite de permanencia na Reserva, a fim de serem reformados. • Art. 23 - A incapacidade, no caso da letra I, do art. 20, pode ser con sequente a:
 
-a) ferímento recebido em campanha ou na manutenção da ordem públi ca ou enfermid de contraída nessa situação, ou que tenha sua causa eficien- te;
+a) ferímento recebido em campanha ou na manutenção da ordem públi ca ou enfermid de contraída nessa situação, ou que tenha sua causa eficiente;
 
 b) acidente em sorviço;
 
-c) doença adquirida em tempo de paz, con relação de causa e efeito as condições inerentes ao serviço; \*d) tuberculose ativa, alienação mental, neoplasia maligna, seguei ra, lepra, paralisia, cardiopatia grave, desde que qualquer delas torne indivíduo total e permanentemente inválido para qualquer trabalho; re) acidente ou doença sem relação de causa e efeito com o servi- ço.
+c) doença adquirida em tempo de paz, con relação de causa e efeito as condições inerentes ao serviço; \*d) tuberculose ativa, alienação mental, neoplasia maligna, seguei ra, lepra, paralisia, cardiopatia grave, desde que qualquer delas torne indivíduo total e permanentemente inválido para qualquer trabalho; re) acidente ou doença sem relação de causa e efeito com o serviço.
 
 **§ 18** - Os casos de que tratan as letras a, h e e, deste artigo, serão' provados por atestado de origen, inquerito sanitário de origem ou ficha del evacuação. Os termos de acidente, baixas ao hospital, papeletas de trataner to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
 
-**§ 20** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratamento clínico ou clínico-cirurgico metódico, atualizado e, sen pre que necessário, nosoconial, salvo quando se tratar de formas "grandemen~ te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O pa- recer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) neses, contados a partir da época de cura.
+**§ 20** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratamento clínico ou clínico-cirurgico metódico, atualizado e, sen pre que necessário, nosoconial, salvo quando se tratar de formas "grandemen~ te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) neses, contados a partir da época de cura.
 
 - 5ª
 
@@ -517,7 +517,7 @@ c) para praças: 60 anos.
 
 **Art. 22** - Anualmente, e no mes de janeiro, a Seção de Inativos enviara ao Comandante Geral a relação dos policiais-militares que houverem atingido a idade-limite de permanencia na Reserva, a fim de serem reformados. • Art. 23 - A incapacidade, no caso da letra I, do art. 20, pode ser con sequente a:
 
-a) ferimento recebido en campanha ou na manutenção da ordem públi ca ou enfermid de contraída nessa situação, ou que tenha sua causa eficien- te;
+a) ferimento recebido en campanha ou na manutenção da ordem públi ca ou enfermid de contraída nessa situação, ou que tenha sua causa eficiente;
 
 b) acidente en sorviço;
 
@@ -525,7 +525,7 @@ c) doença adquirida en tempo de paz, con relazão de causa e efeito ès condiç
 
 **§ 18** - Os casos de que tratan as letras a, h e q, deste artigo, serão' provados por atestado de origem, inquerito sanitario de origen ou ficha de' evacuação. Os termos de acidente, baixas ao hospital, papeletas de tratader to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
 
-**§ 28** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratanento clínico ou clínico-cirurgico metódico, atualizado e,sen pre que necessário, nosoconial, salvo quando se tratar de formas "granemen- te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O pa- recer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) meses, contados a partir da época de cura.
+**§ 28** - Nos casos de tuberculose, as juntas militares de saúde deverão' basear scus julgamentos, obrigatorianente, en observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, com segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratanento clínico ou clínico-cirurgico metódico, atualizado e,sen pre que necessário, nosoconial, salvo quando se tratar de formas "granemen- te avançadas" no conceito clínico e sem qualquer possibilidade de regressão completa, as quais terão parecer inediato de incapacidade definitiva. O parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) meses, contados a partir da época de cura.
 
 **Art. 21** - à idade-linite de permanência na heserva, é:
 
@@ -537,35 +537,35 @@ c) para praças: 60 anos.
 
 **Art. 22** - Anualmente, e no nês de janeiro, a Seção de Inativos enviará ao Comandante Geral a relação dos policiais-militares que houverem atingido a idade-linite de permanencia na feserva, a fim de serem reformados. • Art. 23 - A incapacidade, no caso da letra &, do art. 20, pode ser con sequente a:
 
-a) ferimento recebido em campanha ou na manutenção da ordem públi ca ou enfermid de contraída nessa situação, ou que tenha sua causa eficien- te; .
+a) ferimento recebido em campanha ou na manutenção da ordem públi ca ou enfermid de contraída nessa situação, ou que tenha sua causa eficiente; .
 
 b) acidente em scrviço;
 
-c) doença adquirida en tempo de paz, con relação de causa e efeito às condições inerentes ao serviço; \*d) tuberculose ativa, alienação mental, neoplasia maligna, seguei ra, lepra, paralisia, cardiopatia grave, desde que qualquer delas torne o indivíduo total e permanentenente inválido para qualquer trabalho; re) acidente ou doença sem relação de causa e efeito com o sorvi- çO •
+c) doença adquirida en tempo de paz, con relação de causa e efeito às condições inerentes ao serviço; \*d) tuberculose ativa, alienação mental, neoplasia maligna, seguei ra, lepra, paralisia, cardiopatia grave, desde que qualquer delas torne o indivíduo total e permanentenente inválido para qualquer trabalho; re) acidente ou doença sem relação de causa e efeito com o sorviçO •
 
 **§ 12** - Os casos de que tratan as letras a, h e ¿, deste artigo, serão' provados por atestado de origem, inquerito sanitário de origen ou ficha de' evacuação. Os termos de acidente, baixas ao hospital, papelctas de trataner to nas enfermáriasse hospitais e os registros de baixa serão meios subsidiá rios para esclarecer a situação.
 
-**§ 20** - Nos casos de tuberculose, as juntas nilitares de saúde deverão' basear scus julgamentos, obrigatorianente, em observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, con segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratamento clínico ou clínico-cirurgico metódico, atualizado e,sen pre que necessário, nosocomial, salvo quando se tratar de formas "grandmen- te avançadas" no conceito clínico e sen qualquer possibilidade de regressão completa, as quais terão parecer imediato de incapacidade definitiva. D pa- recer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) meses, contados a partir da época de cura.
+**§ 20** - Nos casos de tuberculose, as juntas nilitares de saúde deverão' basear scus julgamentos, obrigatorianente, em observação clinica acompanhada de repetidos exames subsidiários, de modo a comprovar, con segurança, a ati vidade da doença, após acompanhar sua evolução até tres períodos de 6 (seis) neses de tratamento clínico ou clínico-cirurgico metódico, atualizado e,sen pre que necessário, nosocomial, salvo quando se tratar de formas "grandmen- te avançadas" no conceito clínico e sen qualquer possibilidade de regressão completa, as quais terão parecer imediato de incapacidade definitiva. D parecer definitivo a adotar, no caso de portadores de lesões aparentemente i- nativas, ficará condicionado a un período de consolidação extranosoconial,' nunca inferior a 6 (seis) meses, contados a partir da época de cura.
 
-**§ 3º** - Considera-se alienaçao mental todo caso de disturbio mental ou' neuronental grave e persistente, no qual, esgotados os meios habituais de tratamento, permaneça alteração completa ou considerável na personalidade,' destruindo a autodeterminação de pragnatismo e tornando o indivíduo total e permanentemente inválido para qualquer trabalho. Ficam excluídas do conceito de alienação mental as epilepsias psíquicas e neurológicas, assin julgadas' pelas Juntas ilitares de Saude. §,4° - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervo- sas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou perma- nentemente invalido para qualquer trabalho.
+**§ 3º** - Considera-se alienaçao mental todo caso de disturbio mental ou' neuronental grave e persistente, no qual, esgotados os meios habituais de tratamento, permaneça alteração completa ou considerável na personalidade,' destruindo a autodeterminação de pragnatismo e tornando o indivíduo total e permanentemente inválido para qualquer trabalho. Ficam excluídas do conceito de alienação mental as epilepsias psíquicas e neurológicas, assin julgadas' pelas Juntas ilitares de Saude. §,4° - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervosas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou permanentemente invalido para qualquer trabalho.
 
 **§ 58** - São também equiparados às paralisias os casos de afeçções ósteo núsculo-articulares graves e crônicas (reunatismos graves, cronicos ou pro gressivos e doenças sinilares), nos quais, esgotados os meios habituais de tratamento, permaneçam disturbios extnsos e definitivos, quer ósteo-núscú-
 
 **§ 3º** - Considera-se alienação nental todo caso de disturbio mental ou' neuronental grave e persistente, no qual, esgotados os meios habituais de tratanento, permaneça alteração completa ou considerável na personalidade,' destruindo a autodeterminação de pragnatisno e tornando o indivíduo total e permanentenente inválido para qualquer trabalho. Ficam excluídas do conceito de alienação mental as epilepsias psíquicas e neurológicas, assin julgadas' pelas Juntas ilitares de Saúde.
 
-**§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervo- sas, no qual, esgotados os meios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou perma- nentemente inválido para qualquer trabalho.
+**§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervosas, no qual, esgotados os meios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou permanentemente inválido para qualquer trabalho.
 
 **§ 58** - São também equiparados às paralisias os casos de pfoçções ósteg músculo-articulares graves e crônicas (reumatismos graves, cronicos ou pre gressivos e doenças sinilares), nos quais, esgotados os meios habituais de tratamento, permaneçam disturbios extnsos e definitivos, quer ósteo-múscú-
 
 **§ 3º** - Considera-se alienaçao nental todo caso de disturbio nental ou' neuronental grave e persistente, no qual, esgotados os reios habituais de tratanento, permaneça alteração completa ou considerável na personalidade,' destruindo a autodeterminação de pragmatismo e tornando o indivíduo total e permanentemente inválido para qualquer trabalho. Ficam excluídas do conceito de alienação mental as epilepsias psíquicas e neurológicas, assin julgadas' pelas Juntas filitares de Saúde.
 
-**§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervo- sas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou perma- nentemente inválido para qualquer trabalho.
+**§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervosas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou permanentemente inválido para qualquer trabalho.
 
 **§ 59** - são também equiparados às paralisias os casos de afegções ósteo músculo-articulares graves e crônicas (reumatismos graves, cronicos ou pro gressivos e doenças similares), nos quais, esgotados os meios habituais de tratamento, permaneçan disturbios extnsos e definitivos, quer ósteo-núscú-
 
 **§ 3º** - Considera-se alienaçao mental todo caso de disturbio nental ou' neuronental grave e persistente, no qual, esgotados os neios habituais de tratanento, permanega alteração completa ou considerável na personalidade,' destruindo a autodeterminação de pragmatisno e tornando o indivíduo total e permanentenente inválido para qualquer trabalho. Ficam excluídas do conceito de alienação mental as epilepsias psíquicas e neurológicas, assim julgadas' pelas Juntas ilitares de Saúde.
 
-**§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervo- sas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou perma- nentemente inválido para qualquer trabalho.
+**§ 4º** - Considera-se paralisia todo caso de neuropatia grave e definiti va que afete a motilidade, sensibilidade, troficidade e mais funções nervosas, no qual, esgotados os neios habituais de tratamento, permaneçan distúr bios graves, externos e definitivos, que tornem o indivíduo total ou permanentemente inválido para qualquer trabalho.
 
 **§ 59** - São também equiparados às paralisias os casos de afegções ósteo músculo-articulares graves e crônicas (reumatismos graves, cronicos ou pro gressivos e doenças similares), nos quais, esgotados os meios habituais de tratamento, permaneçan disturbios extnsos e definitivos, quer ósteo-núscú-
 
@@ -579,7 +579,7 @@ a) os oficiais, qualquer que seje o tompo de serviço;
 
 b) as praças, con mais de 10 (dez) anos de serviço, salvo se julga- des incapazesade proverem os meios de subsistencia, quando poderão ser ro- formados com qualquer tempo de serviço. \* Art. 26 - 0 policial-militar da ativa, ou da reserva quando en serviço ativo, julgado incapaz definitivanente por um dos otivos constantes das le tras a e d, do art. 23, será reforado con os proventos calculados na base do sôldo correspondente ao posto ou graduação imediato ao que possuir na d tiva, previstos no Código de Vencimentos dos Policiais-Militares da PMP1.
 
-**§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas le- tras h e L, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
+**§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas letras h e L, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
 
 **§ 20** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
 
@@ -587,15 +587,15 @@ a) o de 2º Tenente para subtenente e 18, 28 e 3º Sargentos;
 
 b) a de 3º Sargento, para as domais praças:
 
-**§ 30** - ¡os beneficios neste artigo e scus parágrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o nilitar, ao ser refortado, já satisfaça às condições por elas exigi- das•
+**§ 30** - ¡os beneficios neste artigo e scus parágrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o nilitar, ao ser refortado, já satisfaça às condições por elas exigidas•
 
 **Art. 27** - Para fins do previsto no presente capítulo são considerados:
 
-a) Aspitante-a-oficial, os alunos da Escola de Formação de Oficia- is da P.P1;
+a) Aspitante-a-oficial, os alunos da Escola de Formação de Oficiais da P.P1;
 
 b) Terceiros-Sargentos, os alunos de Escola ou Curso de Fornação - de Sargentos da P.Pi.
 
-**Art. 28** - A reforma isenta definitivanente o policial-nilitar de ser- viço, salvo no caso previsto na letra h, do art. 13.
+**Art. 28** - A reforma isenta definitivanente o policial-nilitar de serviço, salvo no caso previsto na letra h, do art. 13.
 
 - 6 - lo -articulares residuais, quer secundários das funções nervosas, motilida de, troficidade ou mais funções que tornem o indivíduo total ou permanente mente inválido para qualquer trabalho.
 
@@ -607,7 +607,7 @@ a) os oficiais, qualquer que seje o tompo de serviço;
 
 b) as praças, con mais de 10 (dez) anos de serviço, salvo se julga- des incapazesade proverem os meios de subsistencia, quando poderão ser ro- formados com qualquer tempo de serviço. \* Art. 26 - 0 policial-militar da ativa, ou da reserva quando en serviço ativo, julgado incapaz definitivanente por um dos otivos constantes das le tras a e d, do art. 23, será reforado con os proventos calculados na base do sôldo correspondente ao posto ou graduação imediato ao que possuir na d tiva, previstos no Código de Vencimentos dos Policiais-Militares da PMP1.
 
-**§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas le- tras h e L, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
+**§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas letras h e L, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
 
 **§ 20** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
 
@@ -615,15 +615,15 @@ a) o de 2º Tenente para subtenente e 18, 28 e 3º Sargentos;
 
 b) a de 3º Sargento, para as domais praças:
 
-**§ 30** - ¡os beneficios neste artigo e scus parágrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o nilitar, ao ser refortado, já satisfaça às condições por elas exigi- das•
+**§ 30** - ¡os beneficios neste artigo e scus parágrafos, poderão ser acr cidos outros relativos a proventos estabelecidos en leis especiais, desde' que o nilitar, ao ser refortado, já satisfaça às condições por elas exigidas•
 
 **Art. 27** - Para fins do previsto no presente capítulo são considerados:
 
-a) Aspitante-a-oficial, os alunos da Escola de Formação de Oficia- is da P.P1;
+a) Aspitante-a-oficial, os alunos da Escola de Formação de Oficiais da P.P1;
 
 b) Terceiros-Sargentos, os alunos de Escola ou Curso de Fornação - de Sargentos da P.Pi.
 
-**Art. 28** - A reforma isenta definitivanente o policial-nilitar de ser- viço, salvo no caso previsto na letra h, do art. 13.
+**Art. 28** - A reforma isenta definitivanente o policial-nilitar de serviço, salvo no caso previsto na letra h, do art. 13.
 
 - 6 - lo -articulares residuais, quer secundários das funções nervosas, notilida de, troficidade ou mais funções que tornem o indivíduo total ou permanente mente inválido para qualquer trabalho.
 
@@ -635,7 +635,7 @@ a) os oficiais, qualquer que seja o tempo de serviço;
 
 b) as praças, con nais de 10 (dez) anos de serviço, salvo se julga- des incapazesade proverem os meios de subsistencia, quando poderão ser ro- formados com qualquer tempo de serviço. \* Art. 26 - O policial-militar da ativa, ou da reserva quando em sorvigo ativo, julgado incapaz definitivamente por um dos otivos constantes das le tras a e d, do art. 23, será refor ado con os proventos calculados na base do sôldo correspondente ao posto ou graduação imediato ao que possuir na d tiva, previstos no Código de Vencimentos dos Policiais-Militares da PIPi.
 
-**§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas le- tras h e E, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
+**§ 1º** - Aplicam-se o disposto neste artigo aos casos previstos nas letras h e E, do art. 23 quando, verificada a invalidez ou a incapacidade fí sica, fôr o militar julgado tambén impossibilitado total e permanentemente para qualquer tarabalho.
 
 **§ 29** - Considera-se, para efeito deste artigo, posto ou graduação ine diato:
 
@@ -647,15 +647,15 @@ b) a de 3e Sargento, para as demais praças.
 
 **Art. 27** - Para fins do previsto no presente capítulo são considerados:
 
-a) Aspitante-a-oficial, os alunos da Escola de Formação de Oficia- is da P.Pi;
+a) Aspitante-a-oficial, os alunos da Escola de Formação de Oficiais da P.Pi;
 
 b) Terceiros-Sargentos, os alunos de Escola ou Curso de Formação - de Sargentos da PPi.
 
-**Art. 28** - A reforma isenta definitivanente o policial-nilitar de ser- viço, salvo no caso previsto na letra h, do art. 13.
+**Art. 28** - A reforma isenta definitivanente o policial-nilitar de serviço, salvo no caso previsto na letra h, do art. 13.
 
 #### CAPÍTULO IV Do Licenciamento, Desincorporação e Expulsão
 
-art. 29 - 0 licenciamento do serviço ativo, con a consequente inclu- são na Reserva, é feito:
+art. 29 - 0 licenciamento do serviço ativo, con a consequente inclusão na Reserva, é feito:
 
 a) a pedido;
 
@@ -671,7 +671,7 @@ b) "ex-officio"
 
 #### CAPÍTULO IV Do Licenciamento, Desincorporação e Expulsão
 
-**Art. 29** - O licenciamento do serviço ativo, con a consequente inclu- são na feserva, é feito:
+**Art. 29** - O licenciamento do serviço ativo, con a consequente inclusão na feserva, é feito:
 
 a) a pedido;
 
@@ -679,7 +679,7 @@ b) "ex-officio"
 
 **Art. 30** - O licencimanto a pedido podera ser concedido, desde que não haja prejuízo para o serviço, e após a praga ter prestado o mínimo de (tres) anos de serviço.
 
-**Art. 31** - 0 licenciamento do serviço processar-se-á de acôrdo con o - Estatudo dos Policiais-Ilitares da P.P1, Lei do Serviço Militar e seu Re- gula nento.
+**Art. 31** - 0 licenciamento do serviço processar-se-á de acôrdo con o - Estatudo dos Policiais-Ilitares da P.P1, Lei do Serviço Militar e seu Regula nento.
 
 **Art. 32** A desincorporação ocorrerá nos casos previstos na Lei do Servi go Militar.
 
@@ -687,7 +687,7 @@ b) "ex-officio"
 
 #### CAPÍTULO IV Do Licenciamento, Desincorporação e Expulsão
 
-**Art. 29** - O licenciamento do serviço ativo, con a consequente inclu- são na Reserva, é feito:
+**Art. 29** - O licenciamento do serviço ativo, con a consequente inclusão na Reserva, é feito:
 
 a) a pedido;
 
@@ -717,7 +717,7 @@ a) sem indenização aos cofres públicos, se o policial-milita contar mais de 5
 
 b) mediante indenização das despesas correspondentes aos cur sos custeados pela PiPi, calculadas pelas respectivas Escolas, nos dema is casos.
 
-**§ 19** - No caso de o oficial ter feito qualquer curso ou esta gio do duraçãó igual ou superior a 6 (seis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só sérá concedida nediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das provistas na letra h des- te artigo e diferenças de vencinentos, se for o caso.
+**§ 19** - No caso de o oficial ter feito qualquer curso ou esta gio do duraçãó igual ou superior a 6 (seis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só sérá concedida nediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das provistas na letra h deste artigo e diferenças de vencinentos, se for o caso.
 
 **§ 20** - O oficial demissionário a pedido ingressara na Reserva no pôsto que tinha no serviço ativo e sua situação, inclusive pronoções será regulada para o Corpo de Oficiais da Reserva.
 
@@ -731,9 +731,9 @@ b) declaração, em tempo de paz, pelo Superior Tribunal Militar, ou em tempo de
 
 ### TÍTULO III Do Computo de Tem o de Serviço para Fins de Inatividade
 
-**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelccidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
+**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelccidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
 
-art. 38 0 tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conce- der •
+art. 38 0 tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conceder •
 
 **Art. 39** - Não é computável para efeito algum o tempo:
 
@@ -755,7 +755,7 @@ a) sem indenização aos cofres públicos, se o policial-nilitar contar mais de 
 
 b) mediante indenização des despesas correspondentes aos cur sos custeados pela P.Pi, calculadas pelas respectivas Escolas, nos dema is casos.
 
-**§ 19** - No caso de o oficial ter feito qualquer curso ou está gio de duração igual ou superior a 6 (séis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só será concedida nediante indenização de todas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dês- te artigo e diferenças de vencimentos, se for o caso.
+**§ 19** - No caso de o oficial ter feito qualquer curso ou está gio de duração igual ou superior a 6 (séis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só será concedida nediante indenização de todas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dêste artigo e diferenças de vencimentos, se for o caso.
 
 **§ 20** - O oficial demissionario a pedido ingressara na Reserva no pôsto que tinha no serviço ativo e sua situação, inclusive promoções será regulada para o Corpo de Oficiais da Reserva.
 
@@ -783,7 +783,7 @@ a) sem indenização aos cofros públicos, se o policial-nilitar contar mais de 
 
 b) mediante indenização des despesas correspondentes aos cur sos custeados pela P.Pi, calculadas pelas respectivas Escolas, nos dema is casos.
 
-**§ 12** - No caso de o oficial ter feito qualquer curso ou está gio de duração igual ou superior a 6 (seis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dês- te artigo e diferenças de vencimentos, se for o caso.
+**§ 12** - No caso de o oficial ter feito qualquer curso ou está gio de duração igual ou superior a 6 (seis) neses por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a denissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dêste artigo e diferenças de vencimentos, se for o caso.
 
 **§ 20** - O oficial demissionário a pedido ingressara na Reserva no pôsto que tinha no serviço ativo e sua situação, inclusive promoções será regulada para o Corpo de Oficiais da Reserva.
 
@@ -811,7 +811,7 @@ a) sem indenização aos cofros públicos, se o policial-milita contar mais de 5
 
 b) mediante indenização das despesas correspondentes aos cur sos custeados pela PiPi, calculadas pelas respectivas Escolas, nos dema is casos.
 
-**§ 19** - No caso de o oficial ter feito qualquer curso ou esta gio de duração igual ou superior a 6 (seis) nesos por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a demissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dês- te artigo e diferenças de vencimentos, se for o caso.
+**§ 19** - No caso de o oficial ter feito qualquer curso ou esta gio de duração igual ou superior a 6 (seis) nesos por conta do Estado e não tendo decorrido mais de 3 (três) anos do seu término, a demissão só será concedida mediante indenização de tôdas as despesas correspondentes ao referido curso ou estágio, acrescidas das previstas na letra h dêste artigo e diferenças de vencimentos, se for o caso.
 
 **§ 20** - O oficial demissionario a pedido ingressara na Reserva no pôsto que tinha no serviço ativo e sua situação, inclusive promoções será regulada para o Corpo de Oficiais da Reserva•
 
@@ -825,7 +825,7 @@ b) declaração, en tempo de paz, pelo Superior Tribunal Militar, ou en tempo de
 
 ### TÍTULO III Do Cómputo de Ten o de Serviço para Fins de Inatividade
 
-**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
+**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
 
 **Art. 38** O tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conco- der •
 
@@ -837,7 +837,7 @@ b) que exceder de 1 (un) ano, consecutivo ou não, en licen gas para tratamento 
 
 ### TÍTULO III Do Cómputo de Ten o de Serviço para Fins de Inatividade
 
-**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
+**Art. 37** - 0 conputo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforma ou licencianento do serviço.
 
 **Art. 38** O tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conco- der •
 
@@ -849,7 +849,7 @@ b) que exceder de 1 (un) ano, consecutivo ou não, en licen gas para tratamento 
 
 ### TÍTULO III Do Computo de Tem o de Serviço para Fins de Inatividade
 
-**Art. 37** - O computo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-offi cio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforna ou licencianento do serviço.
+**Art. 37** - O computo de tempo de serviço para fins de inativi dade obedece às regras estabelecidas neste Iítulo e será feito "ex-officio" por ocasíão da transferencia do policial-nilitar para a Reserva, da sua reforna ou licencianento do serviço.
 
 **Art. 38** O tempo de serviço dos policiais-militares benefici ados por anistia será contado como estabelecer o ato legal que a conco- der •
 
@@ -871,13 +871,13 @@ d) passado em licença para exercer atividadestécnica de sua especialida de em 
 
 **Art. 42** - As demais graças que contem nais de 30 (trinta) anos de efeti vo serviço, ao serem transferidas para a Reserva, terão os proventos calcula dos sôbre o sôldo correspondente à graduação imediatenente superior.
 
-**Art. 43** - O oficial que contar mais de 35 (trinta e cinco) anos de efe- tivo serviço, após o ingresso na inatividade terá seus proventos calculados' sôbre o sôldo correspondente ao pôsto inediato, de acôrdo com Código de Venci mentos dos Policiais Militares, se em seu quadro ou Porpo existir, en tempo! de paz, pôsto superior ao seu.
+**Art. 43** - O oficial que contar mais de 35 (trinta e cinco) anos de efetivo serviço, após o ingresso na inatividade terá seus proventos calculados' sôbre o sôldo correspondente ao pôsto inediato, de acôrdo com Código de Venci mentos dos Policiais Militares, se em seu quadro ou Porpo existir, en tempo! de paz, pôsto superior ao seu.
 
 **Parágrafo único** - Se ocupante do último posto da hierarquia militar de' seu Quadro ou Corpo, en tempo de paz, o oficial terá os proventos calculados sôbre o sôldo de seu próprio pôsto e aumentados de 20% (vinte por cento)..
 
 **Art. 44** - Em nenhum caso poderá o policial-militar da Reserva Renumera da ou reformado auferir proventos superiores aos vencimentos que lhe caberiam se ocupasse na atividade o pôsto sôbre cujo sôldo foram calculados aquêles - proventos•
 
-**Art. 45** - Para fins de aplicação da Lei de Pensões Militares, será con- siderado cono pôsto ou graduação do policial-militar na inatividade o corres- pondente ao sôldo sôbre o qual foram calculados seus proventos.
+**Art. 45** - Para fins de aplicação da Lei de Pensões Militares, será considerado cono pôsto ou graduação do policial-militar na inatividade o correspondente ao sôldo sôbre o qual foram calculados seus proventos.
 
 **Art. 46** - Não haverá promoção do policial-militar por ocasião da transí rencia para a Reserva Renumerada.
 
@@ -895,13 +895,13 @@ d) passado em licença para exercer atividadestécnica de sua especialida de em 
 
 **Art. 42** - As demais graças que contem nais de 30 (trinta) anos de efeti vo serviço, ao serem transferidas para a Reserva, terão os proventos calcula dos sôbre o sôldo correspondente à graduação imediatenente superior.
 
-**Art. 43** - O oficial que contar mais de 35 (trinta e cinco) anos de efe- tivo serviço, após o ingresso na inatividade terá seus proventos calculados' sôbre o sôldo correspondente ao pôsto inediato, de acôrdo com Código de Venci mentos dos Policiais Militares, se em seu quadro ou Porpo existir, en tempo! de paz, pôsto superior ao seu.
+**Art. 43** - O oficial que contar mais de 35 (trinta e cinco) anos de efetivo serviço, após o ingresso na inatividade terá seus proventos calculados' sôbre o sôldo correspondente ao pôsto inediato, de acôrdo com Código de Venci mentos dos Policiais Militares, se em seu quadro ou Porpo existir, en tempo! de paz, pôsto superior ao seu.
 
 **Parágrafo único** - Se ocupante do último posto da hierarquia militar de' seu Quadro ou Corpo, en tempo de paz, o oficial terá os proventos calculados sôbre o sôldo de seu próprio pôsto e aumentados de 20% (vinte por cento)..
 
 **Art. 44** - Em nenhum caso poderá o policial-militar da Reserva Renumera da ou reformado auferir proventos superiores aos vencimentos que lhe caberiam se ocupasse na atividade o pôsto sôbre cujo sôldo foram calculados aquêles - proventos•
 
-**Art. 45** - Para fins de aplicação da Lei de Pensões Militares, será con- siderado cono pôsto ou graduação do policial-militar na inatividade o corres- pondente ao sôldo sôbre o qual foram calculados seus proventos.
+**Art. 45** - Para fins de aplicação da Lei de Pensões Militares, será considerado cono pôsto ou graduação do policial-militar na inatividade o correspondente ao sôldo sôbre o qual foram calculados seus proventos.
 
 **Art. 46** - Não haverá promoção do policial-militar por ocasião da transí rencia para a Reserva Renumerada.
 
@@ -919,9 +919,9 @@ d) passado en licença para exercer atividadestécnica de sua especialida de en 
 
 **Art. 42** - As demais graças que conten mais de 30 (trinta) anos de efeti para a Reserva, terão os proventos calcula vo serviço, ao serem transferidas dos sôbre o sốldo correspondente à graduação imediatenente superior.
 
-**Art. 43** - 0 oficial que contar mais de 35 (trinta e cinco) anos de efe- tivo serviço, após o ingresso na inatividade terá seus proventos calculados' sôbre o sôldo correspondente ao pôsto inediato, de acôrdo con código de Venci mentos dos Policiais-ilitares, se em seu quadro ou Porpo existir, en tempo' de paz, posto superior ao seu. Paragrafo único - Se ocupante do último posto da hierarquia militar de' seu quadro ou Corpo, em tempo de paz, o oficial terá os proventos calculados sôbre o sôldo de seu próprio pôsto e aumentados de 20% (vinte por cento). " Art. 44 - Em nenhum caso poderá o policial-militar da Reserva Renumera da ou reformado auferir proventos superiores aos vencimentos que lhe caberiam se ocupasse na atividade o pôsto sôbre cujo sôldo foram calculados aquêles - proventos
+**Art. 43** - 0 oficial que contar mais de 35 (trinta e cinco) anos de efetivo serviço, após o ingresso na inatividade terá seus proventos calculados' sôbre o sôldo correspondente ao pôsto inediato, de acôrdo con código de Venci mentos dos Policiais-ilitares, se em seu quadro ou Porpo existir, en tempo' de paz, posto superior ao seu. Paragrafo único - Se ocupante do último posto da hierarquia militar de' seu quadro ou Corpo, em tempo de paz, o oficial terá os proventos calculados sôbre o sôldo de seu próprio pôsto e aumentados de 20% (vinte por cento). " Art. 44 - Em nenhum caso poderá o policial-militar da Reserva Renumera da ou reformado auferir proventos superiores aos vencimentos que lhe caberiam se ocupasse na atividade o pôsto sôbre cujo sôldo foram calculados aquêles - proventos
 
-**Art. 45** - Para fins de aplicação da Lei de Pensões Militares, será con- siderado cono pôsto ou graduação do policial-militar na inatividade o corres- pondente ao sôlão sôbre o qual foram calculados seus proventos.
+**Art. 45** - Para fins de aplicação da Lei de Pensões Militares, será considerado cono pôsto ou graduação do policial-militar na inatividade o correspondente ao sôlão sôbre o qual foram calculados seus proventos.
 
 Art. 46"- Não haverá pronoção do policial-militar por ocasião da transf rencia para a Reserva Renumerada.
 
@@ -931,8 +931,8 @@ Art. 46"- Não haverá pronoção do policial-militar por ocasião da transf ren
 
 **Art. 48** - Ao policial-militar beneficiado por una ou nais das seguintes leis: 288, de 08 de junho de 1948; 616, de 02 de fevereiro de 1949; 1.156, de' 12 de julho de de 1950 e 1,267, de 09 de dezembro de 1950, e que desde 10 de outubro de 1966 não nais fazem jús is promoções previstas nessas leis, ficam' assegurados, por ocasião da transferencia para a Reserva ou da reforma, os při ventos relativos ao pôsto ou graduação a que seria promovido em decorrencia d aplicação das referidas leis.
 
-**Parágrafo único** - Os proventos assegurados neste artigo não poderão ex- ceder, em nenhum caso, os que caberiam ao policial-militar, se fosse êle pro- movido até dois postos acima do que tinha por ocasião do processamento de sua transferencia para a Reserva ou reforma, incluindo-se nossa linitação a apli- cação das disposições dos ats. 26, 41, 42 deste Lei.
+**Parágrafo único** - Os proventos assegurados neste artigo não poderão exceder, em nenhum caso, os que caberiam ao policial-militar, se fosse êle promovido até dois postos acima do que tinha por ocasião do processamento de sua transferencia para a Reserva ou reforma, incluindo-se nossa linitação a aplicação das disposições dos ats. 26, 41, 42 deste Lei.
 
-**Art. 49** - Continua assegurado ao policial-militar que na data de 10 dez de outubro de 1966 contasse 20 (vinte, ou mais anos de efetivo serviço, o di- reito à transferência, a pedido, para a Reserva Renumerada a partir da data. en que completar' 25 (vinte e cinco) anos de efetivo serviço.
+**Art. 49** - Continua assegurado ao policial-militar que na data de 10 dez de outubro de 1966 contasse 20 (vinte, ou mais anos de efetivo serviço, o direito à transferência, a pedido, para a Reserva Renumerada a partir da data. en que completar' 25 (vinte e cinco) anos de efetivo serviço.
 
 **Art. 50** - Esta lei entrará en vigor na data de sua publicação, revoga . das as disposições em contrário. PALÁCIO DO GOVERNO DO EST:DO DO PIAUÍ, em Teresina, 20 de dezuubro de 1971.

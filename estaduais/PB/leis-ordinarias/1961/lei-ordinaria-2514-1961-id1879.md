@@ -25,6 +25,6 @@ Art. 1ª - Fica o Poder Executivo autorizado a conceder uma pensão mensal de (r
 
 Art. 2ª - Para fazer face às despesas do art. 12, no corrente exercício, fica autorizado o Govêrno do Estado abrir o crédito especial de ($1.500, 00(hum mil quinhentos cru zeiros).
 
-**Art. 31** - Esta lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 24 de outubro de 1961; 722 da Prootamação da República.
+**Art. 31** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 24 de outubro de 1961; 722 da Prootamação da República.
 
 PLEATO NO D.O TESTA LATA C 28: 10/1961 Rep. Em : 1-11-61

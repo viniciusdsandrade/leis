@@ -21,8 +21,8 @@ LEI N.° 4.302 , de 10 de de 1981 novembro Reconhece de Utilidade Pública a Soc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de Utilidade Pública a So- ciedade de Amigos do Estado da Paraíba, sediada no Rio de Janeiro.
+**Art. 1°** - Fica reconhecida de Utilidade Pública a Sociedade de Amigos do Estado da Paraíba, sediada no Rio de Janeiro.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrarlo. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 10 de novembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETARIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrarlo. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de novembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETARIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Fon 20/// / 1921 Afredes

@@ -19,7 +19,7 @@ LEI Nº 2089 de 11/11/1991
 
 CONSIDERA de Utilidade Pública a Casa do Menor da Ex-Colônia Antonio Aleixo – Manaus.
 
-**Art. 1º** - Fica considerada de Utilidade Pública a CASA DO MENOR DA EX. COLÔNIA ANTÔNIO ALEIXO, localizada à Av. Nova Esperan-ça, s/nº, bairro Antônio Aleixo, em Manaus.
+**Art. 1º** - Fica considerada de Utilidade Pública a CASA DO MENOR DA EX. COLÔNIA ANTÔNIO ALEIXO, localizada à Av. Nova Esperança, s/nº, bairro Antônio Aleixo, em Manaus.
 
 Parágrafo Único - Incumbe à Secretaria de Estado da Justiça o exame da documentação a que se refere a Lei nº 86, de 04.12.63, alterada pela Lei nº 15, de 1º.08.66. MLMF:.
 

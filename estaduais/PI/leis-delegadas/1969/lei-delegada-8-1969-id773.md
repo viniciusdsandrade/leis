@@ -63,13 +63,13 @@ No uso de suas atribuiçoes legais, com fundamento no disposto no artigo 21 da C
 
 **Art. 28** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
-**Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orgamentarias da Secretaria da Agridiltura constantes da Lei n° 2.950, de 02 de dezembro de 1960 (Lei de Orça nento) ficam substituidas, no exercicio de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programação e Orçamento (APO), Serviço de Administração Geral (SAG), Coordenação de Pesquisa, Ex- tensao Rural e Coqperativismo, Serviço de Execugao de Programas. Projetos Agropecuarios, serviço de classiricaçao, fiscalizaçao,ix- posiçao e Registros". "Paragrafo único - Para efeito do cumprimento do disposto no
+**Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orgamentarias da Secretaria da Agridiltura constantes da Lei n° 2.950, de 02 de dezembro de 1960 (Lei de Orça nento) ficam substituidas, no exercicio de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programação e Orçamento (APO), Serviço de Administração Geral (SAG), Coordenação de Pesquisa, Extensao Rural e Coqperativismo, Serviço de Execugao de Programas. Projetos Agropecuarios, serviço de classiricaçao, fiscalizaçao,ix- posiçao e Registros". "Paragrafo único - Para efeito do cumprimento do disposto no
 
 çao das dotaçoesiại.
 
 **Art. 32** - O artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
-**Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orçamentárias da Secretaria de Obras Públi- cas constantes da Lei nº 2950, de 02 de gezembro de 1968 (Lei de Orgamento), ficam substituidas, no exercicio de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programaçao e Orçamento (4PO), Serviço de Administraçao Geral (SAG), Departamento de Obres Publicas, Coordenaçao de Obras Especiais'. iParagrafo unico - Para efeito do cunprimento do disposto no pre artigo, ~o Poder Executivo promovera a necessaria redistribui sente çao das dotacoes".
+**Parágrafo único** passan a ter a seguinte redação: "Art. 16 - As Unidades Orçamentárias da Secretaria de Obras Públicas constantes da Lei nº 2950, de 02 de gezembro de 1968 (Lei de Orgamento), ficam substituidas, no exercicio de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programaçao e Orçamento (4PO), Serviço de Administraçao Geral (SAG), Departamento de Obres Publicas, Coordenaçao de Obras Especiais'. iParagrafo unico - Para efeito do cunprimento do disposto no pre artigo, ~o Poder Executivo promovera a necessaria redistribui sente çao das dotacoes".
 
 . de 06 de o2 de 19.69 ker n..
 
@@ -85,11 +85,11 @@ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da 
 
 **Art. 20** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
-"Art. 16 - As Unidades Orçamentarias da Secretaria da Agria ltura constantes da Lei nº 2.950, de 02 de dezembro de 1968 (Lei de Orça nento) ficam substituídas, no exercício de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administraçao Geral (SAG), Coordenaçao de Pesquisa, Ex- tensão Rural e Cooperativismo, Serviço de Execugão de Progranas Projetos Agropecuarios, Serviço de Classificaçao, Fiscalizaçao,Ex- posição e Registros". "Parágrafo único - Para efeito do cumprimento do disposto no pre -
+"Art. 16 - As Unidades Orçamentarias da Secretaria da Agria ltura constantes da Lei nº 2.950, de 02 de dezembro de 1968 (Lei de Orça nento) ficam substituídas, no exercício de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administraçao Geral (SAG), Coordenaçao de Pesquisa, Extensão Rural e Cooperativismo, Serviço de Execugão de Progranas Projetos Agropecuarios, Serviço de Classificaçao, Fiscalizaçao,Exposição e Registros". "Parágrafo único - Para efeito do cumprimento do disposto no pre -
 
 **Art. 39** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
-"Art. 16 - As Unidades Orcamentarias da Secretaria de Obras Públi- cas constantes da Lei nº 2950, de 02 de dezembro de 1968 (Lei Orçamento), ficam substituídas, no exercício de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programação e Orgamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras Publicas, Coordenaçao de Obras Especiais" "Paragrafo unico - Para efeito do cumprimento do disposto no pre - sente artigo, o Poder Executivo promovera a necessária redistribui çao das dotações".
+"Art. 16 - As Unidades Orcamentarias da Secretaria de Obras Públicas constantes da Lei nº 2950, de 02 de dezembro de 1968 (Lei Orçamento), ficam substituídas, no exercício de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programação e Orgamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras Publicas, Coordenaçao de Obras Especiais" "Paragrafo unico - Para efeito do cumprimento do disposto no pre - sente artigo, o Poder Executivo promovera a necessária redistribui çao das dotações".
 
 LET-DELEGADA 0s de 06 de oz de 19.69 Exer n.. Modifica a redação de artigos Parágrafos de Leis que indica as Unió des Orçamentárias.
 
@@ -121,11 +121,11 @@ No uso de suas atribuições legais, com fundamento no disposto no artigo 21 da 
 
 **Art. 20** - O artigo 16 da Lei-Delegada nº 03, de 02 de janeiro de 1969 e seu
 
-"Art. 16 - As Unidades Orçamentarias da Secretaria da Agria ltura constantes da Lei nº 2.950, de 02 de dezembro de 1968 (Lei de Orça nento) ficam substituídas, no exercício de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administraçao Geral (SAG), Coordenaçao de Pesquisa, Ex- tensão Rural e Cooperativismo, Serviço de Execugão de Progranas Projetos Agropecuarios, Serviço de Classificaçao, Fiscalizaçao,Ex- posição e Registros". "Parágrafo único - Para efeito do cumprimento do disposto no pre -
+"Art. 16 - As Unidades Orçamentarias da Secretaria da Agria ltura constantes da Lei nº 2.950, de 02 de dezembro de 1968 (Lei de Orça nento) ficam substituídas, no exercício de 1969, pela seguinte: Ga binete do Secretario, Assessoria de Programaçao e Orçamento (APO), Serviço de Administraçao Geral (SAG), Coordenaçao de Pesquisa, Extensão Rural e Cooperativismo, Serviço de Execugão de Progranas Projetos Agropecuarios, Serviço de Classificaçao, Fiscalizaçao,Exposição e Registros". "Parágrafo único - Para efeito do cumprimento do disposto no pre -
 
 **Art. 39** - 0 artigo 16 da Lei-Delegada nº 04, de 02 de janeiro de 1969 e seu
 
-"Art. 16 - As Unidades Orcamentarias da Secretaria de Obras Públi- cas constantes da Lei nº 2950, de 02 de dezembro de 1968 (Lei Orçamento), ficam substituídas, no exercício de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programação e Orgamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras Publicas, Coordenaçao de Obras Especiais" "Paragrafo unico - Para efeito do cumprimento do disposto no pre - sente artigo, o Poder Executivo promovera a necessária redistribui çao das dotações".
+"Art. 16 - As Unidades Orcamentarias da Secretaria de Obras Públicas constantes da Lei nº 2950, de 02 de dezembro de 1968 (Lei Orçamento), ficam substituídas, no exercício de 1969, pelas seguin tes: Gabinete do Secretario, Assessoria de Programação e Orgamento (APO), Serviço de Administração Geral (SAG), Departamento de Obras Publicas, Coordenaçao de Obras Especiais" "Paragrafo unico - Para efeito do cumprimento do disposto no pre - sente artigo, o Poder Executivo promovera a necessária redistribui çao das dotações".
 
 Art. 4e - A presente Lei entrará em vigor na data de sua publicação, revo. das as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 06 de fevereiro de 196' Aine selada, numerada, sancionada e promulgada na Secretaria de Estado do Go verno, aos seis dias do mes de fevereiro do ano de miz novecentos e sessenta e nove • Aurino Nunes Filho Secretário de Estado do voverno Sea fore
 

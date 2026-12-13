@@ -27,7 +27,7 @@ ALESSANDRA PAIXÃO DIAS
 
 ## ANEXO
 
-1\. Empresa: Cosmoderma industria e com. ltda- me - CNPJ: 09.601.610/0001-15
+1\. Empresa: Cosmoderma industria e com. ltda-me - CNPJ: 09.601.610/0001-15
 
 Produto - (Lote): COVID-19 IGG/IGM RAPID TEST CASSETTE (WB/S/P)(2020050078);
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 54
 
-LEI N. 1.055, de 6 de maio Autoriza o Coyêrno do Estado a prestor fianca a Caixa de Cre- dito l'obiliário de Paraíba.
+LEI N. 1.055, de 6 de maio Autoriza o Coyêrno do Estado a prestor fianca a Caixa de Credito l'obiliário de Paraíba.
 
 O Governador do Estado da Paralba; Paço saber que o Poder Legislativo decreta e eu senciono a presente Lei:
 

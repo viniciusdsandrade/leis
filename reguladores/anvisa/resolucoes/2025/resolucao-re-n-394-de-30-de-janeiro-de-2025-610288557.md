@@ -346,7 +346,7 @@ SISTEMA DE FIXAÇÃO INTRAMEDULAR SYNTHES - EXPERT HAN
 
 JOHNSON & JOHNSON DO BRASIL INDÚSTRIA E COMÉRCIO DE PRODUTOS PARA SAÚDE LTDA / 54.516.661/0002-84
 
-ETHIBOND EXCEL
+ETHIBOND EXCEL™
 
 25351.613092/2022-57 / 81245800028
 
@@ -398,7 +398,7 @@ NCTF®
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0373428243
 
-U.L.I.S
+U.L.I.S™
 
 25351.445833/2017-05 / 80686360171
 

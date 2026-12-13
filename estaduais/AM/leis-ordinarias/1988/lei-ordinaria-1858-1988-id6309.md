@@ -19,7 +19,7 @@ LEI Nº 1858 de 22/07/1988
 
 CONSIDERA de Utilidade Pública a Associação dos Servidores da Assembléia Legislativa do Estado do Amazonas - ASSALE
 
-**Art. 1º** - Fica considerada de utilidade Pública a Associação dos Servi-dores da Assembléia Legislativa do Estado do Amazonas – ASSALE.
+**Art. 1º** - Fica considerada de utilidade Pública a Associação dos Servidores da Assembléia Legislativa do Estado do Amazonas – ASSALE.
 
 **Parágrafo único** - Incumbe à Secretaria de Estado da Justiça nos termos da Lei 86, de 04 de dezembro de 1963 alterada pela Lei nº 15, de 1º de agosto de 1966, o exame da documentação a que se refere os citados Diplomas Legais no seu artigo 1º.
 

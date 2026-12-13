@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder à menor Kátia Melize de Carvalho Leite, filha do Bel. Messias Vigolvino Lei - te, Promotor Público da Comarca de Souza, falecido em pleno exercício d a função, uma pensão mensal até a importância de Cr$ 10. 000 (dez mil cruzei - ros).
 
-**Art. 2º** - Para o cumprimento das despesas decorrentes da presente Lei, fica o Chefe do Executivo autorizado a abrir o crédito especi- al até a importância de Cr$ 120. 000 (cento e vinte mil cruzeiros).
+**Art. 2º** - Para o cumprimento das despesas decorrentes da presente Lei, fica o Chefe do Executivo autorizado a abrir o crédito especial até a importância de Cr$ 120. 000 (cento e vinte mil cruzeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de de 1965; ano 779 da Proclamação da República. março cana
 

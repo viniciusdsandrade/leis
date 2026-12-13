@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N° 662, de 7 de dezembro de 1951. Autoriza o Poder Executivo a auxiliar a "Casa do Estudante Po- bre de ‚Campina Grande" e da outras providencias.
+LEI N° 662, de 7 de dezembro de 1951. Autoriza o Poder Executivo a auxiliar a "Casa do Estudante Pobre de ‚Campina Grande" e da outras providencias.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autori- zado a abrir o respectivo crédito e a conceder à "Casa do Estudan te Pobre de Campina Grande", o auxílio de 0$ 60 000,00 (sessenta mil cruzeiros) destinado à construção de sua séde própria.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o respectivo crédito e a conceder à "Casa do Estudan te Pobre de Campina Grande", o auxílio de 0$ 60 000,00 (sessenta mil cruzeiros) destinado à construção de sua séde própria.
 
-**Art. 20** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de dezembro de 1951; 632 da Proclamação da Repú- blica.
+**Art. 20** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de dezembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA RO GOVERNO, 11-Dezembro-1951 przé L

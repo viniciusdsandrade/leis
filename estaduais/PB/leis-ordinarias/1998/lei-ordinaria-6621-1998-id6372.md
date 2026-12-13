@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica obrigatório no Estado da Paraíba, o plantio de árvore frutí- feras nas praças públicas a serem projetadas ou ampliadas e as margens de avenidas e rodovias estaduais.
+**Art. 1º** - Fica obrigatório no Estado da Paraíba, o plantio de árvore frutíferas nas praças públicas a serem projetadas ou ampliadas e as margens de avenidas e rodovias estaduais.
 
 Parágrafo Único - Nos locais mencionados no CAPUT deste artigo, o plantio será feito em pelo menos sessenta por cento (60%) das áreas.
 

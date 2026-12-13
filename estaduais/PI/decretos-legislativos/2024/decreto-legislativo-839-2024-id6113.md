@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2024/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 24 de abril de 2024.
 
-DECRETO LEGISLATIVO Nº 839 DE 23 DE ABRIL DE 2024 Dispõe sobre a Concessão de Título de Cidadão Piauiense ao Sr. Carlos Henrique Bezerra Sales​.
+DECRETO LEGISLATIVO Nº 839 DE 23 DE ABRIL DE 2024 Dispõe sobre a Concessão de Título de Cidadão Piauiense ao Sr. Carlos Henrique Bezerra Sales.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, em conformidade com o disposto no
 
@@ -55,7 +55,7 @@ Senhor Carlos Henrique Bezerra Sales,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Evaldo Gomes, o Plenário deste Poder decidiu, na forma do disposto no art. 27, inciso V, alínea “g”, em consonância com o contido no art. 19, inciso VI, “j”, do Regimento Interno da Assembleia Legislativa do Estado do Piauí, atribuir-lhe o Título de Cidadania Piauiense, materializado através do Decreto Legislativo nº 839, de 23 de abril de 2024, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

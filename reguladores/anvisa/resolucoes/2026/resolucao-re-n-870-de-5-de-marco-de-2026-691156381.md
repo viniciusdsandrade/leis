@@ -890,7 +890,7 @@ Kit Cirúrgico para Facoemulsificação
 
 LIVANOVA BRASIL COMERCIO E DISTRIBUICAO DE EQUIPAMENTOS MEDICO-HOSPITALARES LTDA. - EPP / 45.489.614/0001-17
 
-Inspire Oxigenador com filtro arterial e reservatório integrados
+Inspire™ Oxigenador com filtro arterial e reservatório integrados
 
 25351.240917/2025-52 / 80483309023
 

@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "17115",
+  "data": "2019-05-17",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 17.115, de 17 de maio de 2019",
+  "slug": "decretos-17115-2019",
+  "arquivo_sil": "dec17115-atual.doc",
+  "ementa_sil": "Dispõe sobre os procedimentos administrativos relativos à inclusão, alteração e exclusão de imóveis no Cadastro Imobiliário do Município.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/17115/2019",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f768d0c6896018d216634240046",
+  "sil_id_doc_da_norma": "2c907f768d0c6896018d216634240046",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2019/decretos-17115-2019.md",
+  "sha256": "70fe359411afc4ac883198cc3055cc09aa5799aae6ccea90875c2466a6f93a4b",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-17115-2019.doc",
+  "sha256_fonte": "e66b8ef9f17ae84cbcb0741c7b8935b170800ea6e64f9b56d4fe01f725039751",
+  "sha256_corpo": "b44cb8d8aba11f6410c7a9a9acd7f307039644701ad161441ae17f0e56607130",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T19:43:18.703036",
+  "anexos": [
+    {
+      "nome": "dec17115-anexoI.pdf",
+      "sil_id_doc_da_norma": "2c907f76829764ce0182a35ca87e0019",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76829764ce0182a35ca87e0019",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec17115-anexoi.pdf",
+      "sha256_fonte": "14dbac7a7d20ac618884771e77d4c2a74cc9e67939bbc6fc0c1b43353d250789",
+      "bytes": 640000
+    },
+    {
+      "nome": "dec17115-anexoII.xls",
+      "sil_id_doc_da_norma": "2c907f76829764ce0182a35cd19e001b",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76829764ce0182a35cd19e001b",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec17115-anexoii.xls",
+      "sha256_fonte": "c19ed22dd4df8000f994d92a3734d9f7aa13aee884111ab43665c857048e935b",
+      "bytes": 62464
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

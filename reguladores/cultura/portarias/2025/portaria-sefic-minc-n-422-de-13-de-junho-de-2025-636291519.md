@@ -509,7 +509,7 @@ Valor Aprovado: R$ 170.864,10
 
 Prazo de Captação: 16/06/2025 à 31/12/2025
 
-Resumo do Projeto: O Cantando Histórias & Brincando Canções é uma oficina de musicoterapia, voltada ao desenvolvimento de crianças em situação de vulnerabilidade. Com abordagem especializada, o projeto promove o desenvolvimento intelectual, emocional e psicomotor por meio da música. Idealizado por Marcelo Lixa  Musicoterapeuta com pós-graduação em Educação Especial e TEA , o projeto alia excelência técnica, habilidade artística e formação humana. Inclui livros didáticos e pesquisa sobre os benefícios do estudo da música, ampliando o acesso à arte como instrumento de transformação social.
+Resumo do Projeto: O Cantando Histórias & Brincando Canções é uma oficina de musicoterapia, voltada ao desenvolvimento de crianças em situação de vulnerabilidade. Com abordagem especializada, o projeto promove o desenvolvimento intelectual, emocional e psicomotor por meio da música. Idealizado por Marcelo Lixa — Musicoterapeuta com pós-graduação em Educação Especial e TEA —, o projeto alia excelência técnica, habilidade artística e formação humana. Inclui livros didáticos e pesquisa sobre os benefícios do estudo da música, ampliando o acesso à arte como instrumento de transformação social.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 

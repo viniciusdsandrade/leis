@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57415"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57415/lei_complementar_no_551_-_2025.pdf"
 sha256_fonte: "f1c2ca0538ae8a94148d7194993aac74a3b403125db94ef5f2ed7025b2d183f5"
-sha256_texto: "023138e60fb0bc4c0e6071e7a78a55d75eb19e8abea2d204755c38b5cc113cd3"
+sha256_texto: "2956327d2920f46785635d53739bb95fe4f62fca0c598b522d0cd9bc7e40ce76"
 baixado_em: "2026-10-21"
 ---
 
@@ -59,7 +59,7 @@ II - a identificação da área pretendida, por meio de croquis, fotografias, im
 
 III - o projeto a ser desenvolvido no local indicado.
 
-**§ 1º** O cadastramento dos participantes do programa, os detalhes que o projeto deve conter, o rito do processo de adoção e suas etapas de análise, bem como o modelo- padrão do Termo de Adoção, serão regulamentados por decreto.
+**§ 1º** O cadastramento dos participantes do programa, os detalhes que o projeto deve conter, o rito do processo de adoção e suas etapas de análise, bem como o modelo-padrão do Termo de Adoção, serão regulamentados por decreto.
 
 **§ 2º** A proposta de projeto aprovada será publicada no Diário Oficial do Município de Campinas pela Secretaria Municipal de Serviços Públicos.
 

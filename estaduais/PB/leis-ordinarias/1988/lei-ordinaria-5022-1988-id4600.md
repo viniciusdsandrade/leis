@@ -281,7 +281,7 @@ III - ter idoneidade moral e reconhecida aptidão, para o desempenho da função
 
 **Art. 42** - Os estabelecimentos penais são as Pe
 
-Fls. 10 nitenciárias, Colônias Agrícolas Industriais ou similares, Casa de Albergado, Centros de Observação, Hospitais de Custodia e tra tamento Psiquiátrico e Cadeias Públicas, definidos e regulamenta- dos pela Lei Federal. Paragrafo Unico - 0 Regulamento da presente Lei disporá sobre a Constituição e funcionamento dos órgãos discrimi nados neste artigo.
+Fls. 10 nitenciárias, Colônias Agrícolas Industriais ou similares, Casa de Albergado, Centros de Observação, Hospitais de Custodia e tra tamento Psiquiátrico e Cadeias Públicas, definidos e regulamentados pela Lei Federal. Paragrafo Unico - 0 Regulamento da presente Lei disporá sobre a Constituição e funcionamento dos órgãos discrimi nados neste artigo.
 
 ### TÍTULO VI DISPOSIÇÕES GERAIS
 

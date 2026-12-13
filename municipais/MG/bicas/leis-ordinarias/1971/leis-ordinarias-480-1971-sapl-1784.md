@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1784"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/531/text"
 sha256_fonte: "34389187c91497ab6848156e3555de967e4edebb6e35117331c310723b770555"
-sha256_texto: "5a286604beab08ec710635da2c2844024fa95cf0d3dc11b8047c4633c81ca60b"
+sha256_texto: "a3e07ddf07cd6e83b51ae91edce3427dd7b9b268f84f52afea895d160f5774c2"
 capturado_em_fonte: "2026-10-27T17:24:18.544793-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,5 +37,5 @@ Art. 2º.
 Revogadas as disposições em contrário, esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 17 de novembro de 1971.   O Prefeito Municipal  Homero José Mattos de Souza.
+Prefeitura Municipal de Bicas, 17 de novembro de 1971. O Prefeito Municipal Homero José Mattos de Souza.
 

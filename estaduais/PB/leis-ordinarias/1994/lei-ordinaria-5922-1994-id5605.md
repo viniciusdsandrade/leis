@@ -35,4 +35,4 @@ Art . 3Q - A instalação do Município dar-se - ã em lQ de janeiro, com a poss
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pe ssoa, em 29 de abril de 1994; l06Q da Proclamação da República .
 
-~Jt..-­ CíCERO DE
+~Jt..- CíCERO DE

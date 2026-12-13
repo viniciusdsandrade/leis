@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138908
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138908/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138908"
-sha256_texto: "0ad2b61d2819e764fa48c613ea059422842b41695e092df946314ff995f2470a"
+sha256_texto: "d478c610b585785affb2a5438aee3f5b785befa88e0f11836f538d8ec36ee1f3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 177, de 24 de junho de 2024
@@ -460,7 +460,7 @@ Auditor-Fiscal da Receita Federal do Brasil Auditor-Fiscal da Receita Federal do
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a Solução de Consulta vinculando-a parcialmente à Solução de Divergência Cosit nº 18, de 27 de março de 2017, e à Solução de Consulta Cosit nº 342, de 26 de junho de 2017. Publique-se e divulgue-se nos termos do art. 43 da Instrução Normativa RFB nº 2.058, de 2021. Dê- se ciência à consulente.
+Aprovo a Solução de Consulta vinculando-a parcialmente à Solução de Divergência Cosit nº 18, de 27 de março de 2017, e à Solução de Consulta Cosit nº 342, de 26 de junho de 2017. Publique-se e divulgue-se nos termos do art. 43 da Instrução Normativa RFB nº 2.058, de 2021. Dê-se ciência à consulente.
 
 Assinatura digital RODRIGO AUGUSTO VERLY DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Coordenador-Geral da Cosit
 

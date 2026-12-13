@@ -79,7 +79,7 @@ Diretora.
 
 **§ 3º** Na representação do CNAS será priorizada a participação do Presidente, Vice-presidente e Coordenadores das Comissões.
 
-**Art. 5°** A Resolução CNAS de composição da Mesa Diretora será publicada no Diário Oﬁcial da União em até 10 (dez) dias úteis após a deliberação do plenário.
+**Art. 5°** A Resolução CNAS de composição da Mesa Diretora será publicada no Diário Oficial da União em até 10 (dez) dias úteis após a deliberação do plenário.
 
 #### CAPÍTULO II — DO FUNCIONAMENTO
 
@@ -89,7 +89,7 @@ Diretora.
 
 **Art. 7º** A Mesa Diretora instalar-se-á e discutirá as matérias que lhes forem pertinentes, com a presença de seus membros ou de representantes designados pelas Comissões.
 
-**§ 1º** O Conselheiro, quando convocado, deverá conﬁrmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para referida reunião.
+**§ 1º** O Conselheiro, quando convocado, deverá confirmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para referida reunião.
 
 **§2º** Não havendo o quórum estabelecido no caput deste artigo, no prazo estipulado no parágrafo anterior, a Secretaria Executiva, com a anuência do Presidente, reagendará a reunião dentro do período da Reunião Ordinária do CNAS.
 
@@ -105,7 +105,7 @@ CNAS.
 
 **Art. 11.** A Mesa Diretora apresentará relatório das discussões na reunião plenária para aprovação e deliberação.
 
-**Parágrafo único.** O Relatório ﬁnal das atividades da Mesa Diretora será encaminhado ao Plenário do CNAS para conhecimento e deliberação.
+**Parágrafo único.** O Relatório final das atividades da Mesa Diretora será encaminhado ao Plenário do CNAS para conhecimento e deliberação.
 
 **Art. 12.** Esta Resolução entra em vigor na data de sua publicação.
 

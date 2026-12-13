@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13736"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13736/13736_texto_integral.pdf"
 sha256_fonte: "633731eac5c56f6f7d14cdce84c9670f29d45cd868c4507c951ca68f3961bed4"
-sha256_texto: "c5044724cf3ebf6d6bf774b32f0ce43094e8305c00743973a36d1ab4ebdeeeb3"
+sha256_texto: "b7bd717c1f9fb6a343a92851dd09b74c044b64b03b42da0d0f6d654fd7d8dfcb"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DISPÕE SOBRE O FUNCIONAMENTO DO COMÉRCIO NO PERÍODO DE FIM DE ANO EXCLUSIVAME
 
 A CÂMARA MUNICIPAL DECRTA E EU, PREFEITO DO MUNICÍPIO DE MUNICIPAL, PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ O funcionamento do comercio em regime especial, exclusiva,entre no período de 4 a 23 de dezembro de1972, será o seguinte:
+**Artigo 1º** - O funcionamento do comercio em regime especial, exclusiva,entre no período de 4 a 23 de dezembro de1972, será o seguinte:
 
 a) dia 4 (segunda – feira) até ás 22 horas;
 
@@ -35,13 +35,13 @@ d) dia 23 (sábado), até ás 22 horas;
 
 § Único – Nos dias úteis, com exceção dos disciplinados, neste artigo, o funcionamento será permitido até ás 22 horas.
 
-**Artigo 2º** ­ A partir do exercício de 1973 voltará a viger o disposto do artigo 205, a Lei nº3.838, de 30 de dezembro de 1969 (Código Tributário do Município).
+**Artigo 2º** - A partir do exercício de 1973 voltará a viger o disposto do artigo 205, a Lei nº3.838, de 30 de dezembro de 1969 (Código Tributário do Município).
 
-**Artigo 3º** ­ Será imposta multa de 50 salários mínimos na primeira infração desta
+**Artigo 3º** - Será imposta multa de 50 salários mínimos na primeira infração desta
 
 lei e de 100 salários mínimos em cada uma das subseqüentes.
 
-**Artigo 4º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 4º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 30 de novembro de 1972.
 

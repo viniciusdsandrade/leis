@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
-LEI N.°3.964 , DE 16 DE JANEIRO DE 19 78 Declara de Utilidade Pública pa- ra os fins previstos na presente
+LEI N.°3.964 , DE 16 DE JANEIRO DE 19 78 Declara de Utilidade Pública para os fins previstos na presente
 
 Lei o Hospital e Maternidade S1 nhé Carneiro na cidade de Pombal Pb.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - É considerado como de utilidade pública Hospital e Maternidade Sinhá Carneiro sita a rua Monsenhor Valeriano, 96 ' na cidade de Pombal do Estado da Paraíba.
 

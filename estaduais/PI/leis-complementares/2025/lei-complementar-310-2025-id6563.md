@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 310, DE 02 DE ABRIL DE 2025
 
-Altera os arts. 6º e 16 da Lei Complementar nº 12, de 18 de dezembro de 1993, que institui a Lei Orgânica do Ministério Público do estado do Piauí​.
+Altera os arts. 6º e 16 da Lei Complementar nº 12, de 18 de dezembro de 1993, que institui a Lei Orgânica do Ministério Público do estado do Piauí.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -35,7 +35,7 @@ c) Água Branca, Amarante, Avelino Lopes, Batalha, Beneditinos, Buriti dos Lopes
 
 III - 09 (nove) Promotorias de Justiça Iniciais, sendo: Barro Duro, Capitão de Campos, Caracol, Manoel Emídio, Marcos Parente, Matias Olímpio, Monsenhor Gil, Parnaguá e Ribeiro Gonçalves, cada uma com 01 (uma) Promotoria de Justiça; ....................................................................................................................................................................................” (NR)
 
-**Art. 2º** Modiﬁca-se o § 5º, caput e incisos II e III, do art. 6º da Lei Complementar nº 12, de 1993.
+**Art. 2º** Modifica-se o § 5º, caput e incisos II e III, do art. 6º da Lei Complementar nº 12, de 1993.
 
 6º........................................................................................................................................................................... ........................................................................................................................................................................................
 

@@ -24,13 +24,13 @@ D E C R E T A
 
 Continuando no mesmo alinhamento com o mesmo azimute (323º11'59") com a distância 126,00m até a E-78+10m, daí num azimute 5º12' com a distância 117,00m até a estaca E-84+7,40m, daí num azimute 334º41'59" com a distância 32,60m até a estaca E-88+10m, daí num azimute 280º11'59" com a distância 90,00m até a estaca E-93, daí num azimute 299º28'59" com a distância 160,00m até a estaca E-101, daí num azimute 287º51' com a distância 100,00m até a estaca E-106, daí num azimute 319º07' com a distância 220,00m até a estaca E-117, daí num azimute 312º07' com a distância 100,00m até a captação.
 
-**Art. 2º** A área referida neste Decreto destinar-se-á à implantação da adutora do Sistema de Abastecimento de Ãgua da localidade de Maricoabo, no município de Valença.
+**Art. 2º** A área referida neste Decreto destinar-se-á à implantação da adutora do Sistema de Abastecimento de Água da localidade de Maricoabo, no município de Valença.
 
 **Art. 3º** - Fica a Companhia de Engenharia Rural da Bahia - CERB autorizada a promover os atos administrativos ou judiciais, em caráter de urgência, necessários à efetivação da constituição de servidão administrativa de que trata o artigo 1º, ficando a seu cargo, inclusive, a liquidação e pagamento das indenizações.
 
 **Art. 4º** - Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 27 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 27 de março de 1996.
 
 PAULO SOUTO
 

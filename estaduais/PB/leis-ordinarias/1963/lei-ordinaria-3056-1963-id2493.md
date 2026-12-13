@@ -21,11 +21,11 @@ LEI N.° 3.056 , de 27 de Junho de 19 63 Autoriza a a bertura de créditos espec
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédi- tos especiais até a importância de Cr$ 21.000.000, 00 (vinte e um milhões de cruzeiros), com a vigência de três exercícios, para os fins abaixo mencionados:
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir créditos especiais até a importância de Cr$ 21.000.000, 00 (vinte e um milhões de cruzeiros), com a vigência de três exercícios, para os fins abaixo mencionados:
 
 a) Construção, ampliação e recuperação de campos de pouso.... Cr$ 16.000.000,00
 
-b) Obras de recuperação da Estância Hidro mineral de Brejo das Freiras, no Muni- cípio de Antenor Navarro Cr$ 5.000.000,00
+b) Obras de recuperação da Estância Hidro mineral de Brejo das Freiras, no Município de Antenor Navarro Cr$ 5.000.000,00
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75º da Proclamação da República.
 

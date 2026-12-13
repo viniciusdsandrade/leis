@@ -21,7 +21,7 @@ LEI N° 3.636, , de 27 de de 1970 novembro Aprova o ORÇAMEN TO GERAL DO ESTADO,
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Orçamento Goral do Estado para o exerci cio de 1971, discriminado nos Anexos I e II deste Lei, estima a NE- CEITA e fixa a DESPESA em Crô 200.209.000,00 (duzentos nilhões, du- zentos e oitenta e nove mil cruzoiros). 1A, discriminada no Anexo II, será
+**Art. 18** - O Orçamento Goral do Estado para o exerci cio de 1971, discriminado nos Anexos I e II deste Lei, estima a NE- CEITA e fixa a DESPESA em Crô 200.209.000,00 (duzentos nilhões, duzentos e oitenta e nove mil cruzoiros). 1A, discriminada no Anexo II, será
 
 **Art. 29** - 4 realizada rediante a arrecadag cap tributos, contribuições e ou - tras recoitas correntos e de cantal, na forno de legislação em vi- cor e das especificações constantos do referido Anexo, de acôrdo con o seguinte desdobranento: CRC 100.000.000,00 1. RECEITA DO TESOURO 1.1. RECHTUAS CORRENTES 132.720.000,00 1.1.1. - Tributaria 92.000.000,00 1.1.2. - Patrimonial 2.000.000,00 1.1.3. - Industrial 4.000.000,00 1.1.4. - Transferências Correntes 30.070.000,00 3.050.000,00 1.1.5. - Recoites Diversas
 
@@ -35,7 +35,7 @@ C - Bem Estar Social 400.000,00 9 - Serviços Urbanos
 
 - 3 - CR$ 2. - DESPESAS A CONTA DE RECURSOS DAS 20.209.000,00 AUPARQULAS 200.289.000,00 TOTAL GEPAL
 
-**Art. 49** - A distribuição das dotações, segundo o obje- to da despesa, constará de orçementos analíticos aprovados pelos ór- cãos competentes dos Poderes Judiciário, Legislativo e Executivo, n o prezo de 30 (trinta) dias a conter da publicação desta lei.
+**Art. 49** - A distribuição das dotações, segundo o objeto da despesa, constará de orçementos analíticos aprovados pelos ór- cãos competentes dos Poderes Judiciário, Legislativo e Executivo, n o prezo de 30 (trinta) dias a conter da publicação desta lei.
 
 § 1e - A enrovação dos orçamentos analíticos de que se trata, en relação aos frãos do Poder Executivo, será feita mediante
 
@@ -59,13 +59,13 @@ Art. 5e - 1 execução da DESPISA será feita levendo-se em conta e evolução d
 
 § 1e - As dotações destinadas à cquisição de inó veio e as consignadas na rubrica "Serviços en Recine de Progranaçã o Especial", poderão ser, a critério do Chefe do Poder Exccutivo, cre - ditadas diretemente no PROPE, para aplicação pela SUPIAR, nos têrmos da Lei n° 3.457, de 31.12.1966.
 
-**§ 29** - As DESPASAS /CORRETERS da SUPLAN não pode- rão exceder de 10% (dez por cento) dos/recursos creditados ao FLOrE. 9 3º - O Govoador do istado poderá estabelecer unidades descentralizadas de exco vorgamenteria, para os fins dos articos 65 e 66 da hoi Poderal ne 1 3g), de 17 de nerço de 1904, ben cono pendar empenher clobelmente, em fator das unidades orgamentérias subortinadas no Poder Brecutivo, as cotas que estabelecer pera o nor- nal desenvolvimento dos trebalhos de cada unidade, respeitado o limi- te néximo das respectivas dotações organentérias.
+**§ 29** - As DESPASAS /CORRETERS da SUPLAN não poderão exceder de 10% (dez por cento) dos/recursos creditados ao FLOrE. 9 3º - O Govoador do istado poderá estabelecer unidades descentralizadas de exco vorgamenteria, para os fins dos articos 65 e 66 da hoi Poderal ne 1 3g), de 17 de nerço de 1904, ben cono pendar empenher clobelmente, em fator das unidades orgamentérias subortinadas no Poder Brecutivo, as cotas que estabelecer pera o nor- nal desenvolvimento dos trebalhos de cada unidade, respeitado o limite néximo das respectivas dotações organentérias.
 
 **Art. 79** - 0 excedente da RECEITA eventualnente ' verificado na execução do Organento eprovado pela prosente lei cons - tituirá Pundo Especial destinedo, prioritàriamente, a atender aos en- cercos financeiros que se relacionem com o desenvolvimento econôni co e social do Estado, devendo a distribuição e a enlicação do renciona- do PUDO serem aprovadas nelo Chefe do Poder Executivo. Art. de - Pare a exccução do Orçanento de que se trata, fica o Poder Executivo autorizado a:
 
 a) realizar, junto a entidades publicas e priva- des, necionais, cotranceiras e internacionais mediante as garantias ' que ajustar, pereções de créditos até o montante de ................ CA: 10.000.000,00 (dez milhoos de cruzeiros);
 
-b) firmar convênios e contratos com entidades nu blicos e privadas, nacionais, estrangeiras e internacioneis, que possibilitem mobilizar recursos técnicos e materiais suplementares, necessários do desenvolvinento econônico e social do Estado, inclu- indo, nos mesmos convênios e contratos, qualquer das dotações con - signadas ao Poder Executivo;
+b) firmar convênios e contratos com entidades nu blicos e privadas, nacionais, estrangeiras e internacioneis, que possibilitem mobilizar recursos técnicos e materiais suplementares, necessários do desenvolvinento econônico e social do Estado, incluindo, nos mesmos convênios e contratos, qualquer das dotações con - signadas ao Poder Executivo;
 
 c) abrir créditos suplementares às dotações orga nentárias, até o méxino de 302 (trinta por cento) de INCETA PRIBU- TARIA prevista o anular as dotações necessárias à sua cobertura, nos têrnos dos erticos 7e e 43 de Lei Pederal n° 4.320, de 17 de nerço de 1964;
 
@@ -397,7 +397,7 @@ SEGURAN DEFESA ÇA \_500 13,450 13.450 25.406 37.563 FINAN - ADMINIS TRAÇAO CEI
 
 14.450 30.25ął
 
-Totai Transferen- cias de Ca- NDO AS CATEGORIAS ECONÔMICAS 43.089 0.0 p10.0 13.450 2.000
+Totai Transferencias de Ca- NDO AS CATEGORIAS ECONÔMICAS 43.089 0.0 p10.0 13.450 2.000
 
 43.089ł
 
@@ -671,7 +671,7 @@ Grupo Escolar "Santo Antônio" J. Pessoa
 
 Independente Attético Clube". J. Pessoa 2.959 13.12.62
 
-Instituto Datilográfico " An- tenor Navarro" J. Pessoa 07.11.51
+Instituto Datilográfico " Antenor Navarro" J. Pessoa 07.11.51
 
 Instituto de Desenvolvimento da Paraíba. J. Pessoa 3.226
 
@@ -685,7 +685,7 @@ Juventude Teatral de Cruz das Armas (JUTECA). J. Pessoa 2.867 30.06.62
 
 Liga de Amadores Brasileiros de Radio Emissao (LABRE) Dire toria Seccional da Paraíba. J. Pessoa 2.97ął 21.12.62
 
-Orquestra Sinfônica da Paraí- ba. J. Pessoa
+Orquestra Sinfônica da Paraíba. J. Pessoa
 
 13.04.50
 
@@ -695,11 +695,11 @@ Sociedade de Cultura Musícal. J. Pessoa
 
 07.08.48
 
-Sociedade dos Amigos da Músi- ca.. J. Pessoa 20.07.55 1.230
+Sociedade dos Amigos da Música.. J. Pessoa 20.07.55 1.230
 
-Sociedade Paraibana de Educa- çao, Mantenedora do Instituto Montessori. 1.927 J. Pessoa 29.12.58
+Sociedade Paraibana de Educaçao, Mantenedora do Instituto Montessori. 1.927 J. Pessoa 29.12.58
 
-Teatro do Estudante da Paraí- ba• J. Pessoa
+Teatro do Estudante da Paraíba• J. Pessoa
 
 11.11.52 Veteranos Esporte Clube Re creativo de Jaguaribe. 23.12.57 J. Pessoa 1.788
 
@@ -799,7 +799,7 @@ Sumé Sociedade Musical. Escola Comercial "Professor - Minervino Cavalcanti" Tap
 
 2 - Auxílios discriminados pelo - Poder Legislativo 218.000 1 - Ginásio "Dr. Nominando".. A. Branca
 
-2 - Ginásio Municipal "Clodoal do Muniz" Alagoa Nova 2.000 3 - Ginásio Comercial "Perei- ra da Silva" Araruna
+2 - Ginásio Municipal "Clodoal do Muniz" Alagoa Nova 2.000 3 - Ginásio Comercial "Pereira da Silva" Araruna
 
 4 - Artesanato "Don Adauto".. Areia 1.000 5 - Ginásio Comercial "Conêgo Antonio Ramalho" 3.000 Aroeiras 6 - Ginásio Comercial "Clovis Bezerraồ Bananeiras 2.000 7 - Campanha de Educação dos Menores". Bananeiras 2.000 8 - Colégio "Sagrado Coração de Jesus" Bananeiras 2.41ł 9 - Ginasio Comercial B. Sta. Rosa 1.500
 
@@ -823,7 +823,7 @@ Séde Cr$
 
 LEI NO
 
-31 - Sociedade Beneficente dos Trabalhadores de Itabaia- 1,411 Itabaiana na 32 - Colégio\_Nossa Senhora da Conceiçao. Itabaiana 5.000 33 - Ginásio Diocesano D. João da Mata 1.000 Itaporanga 34 - Colégio Padre Diniz Itaporanga 1.00ąłś 35 - Gínásio Nossa Senhora dos Jerico Remedios de Jerico.. 2.50îŚ 36 - Centro Social de Santa Jú 4.000 J. Pessoa lia.. 37 - Associação dos Fiscais de Renda e Agentes Fiscais - do Estado (AFRAFEP). J. Pessoa 1.00źłął J. Pessoa 4.000ł 38 - Orfanato Dom Ulrico. 39 - Associação Paraibana de 4.000 J. Pessoa Imprensa.. 2.000 40 - Instituto dos Cegos J. Pessoa 41 - Clube dos Oficiais da \_ PO lícia Militar da Paraíba. J. Pessoa 1.000 J. Pessoa 2.000 42 - Liga Social Frei Martinho J. Pessoa 2.000 43 - Ginasio Notre Dame. 44 - Uníão dos Inativos da Pa- raíba 2.000 J. Pessoa 45 - Liga de Amadores Brasilei ros de Radio Emissao 1.00łął J. Pessoa (LABRE) . 46 - Fundação Padre Ibiapina..
+31 - Sociedade Beneficente dos Trabalhadores de Itabaia- 1,411 Itabaiana na 32 - Colégio\_Nossa Senhora da Conceiçao. Itabaiana 5.000 33 - Ginásio Diocesano D. João da Mata 1.000 Itaporanga 34 - Colégio Padre Diniz Itaporanga 1.00ąłś 35 - Gínásio Nossa Senhora dos Jerico Remedios de Jerico.. 2.50îŚ 36 - Centro Social de Santa Jú 4.000 J. Pessoa lia.. 37 - Associação dos Fiscais de Renda e Agentes Fiscais - do Estado (AFRAFEP). J. Pessoa 1.00źłął J. Pessoa 4.000ł 38 - Orfanato Dom Ulrico. 39 - Associação Paraibana de 4.000 J. Pessoa Imprensa.. 2.000 40 - Instituto dos Cegos J. Pessoa 41 - Clube dos Oficiais da \_ PO lícia Militar da Paraíba. J. Pessoa 1.000 J. Pessoa 2.000 42 - Liga Social Frei Martinho J. Pessoa 2.000 43 - Ginasio Notre Dame. 44 - Uníão dos Inativos da Paraíba 2.000 J. Pessoa 45 - Liga de Amadores Brasilei ros de Radio Emissao 1.00łął J. Pessoa (LABRE) . 46 - Fundação Padre Ibiapina..
 
 J. Pessoa 47 - Instituto de Desenvolvimen
 
@@ -839,7 +839,7 @@ Sede
 
 LEI N°
 
-Cr$ 53 - Seminário Seráfico Santo Lagôa Sêca Antônio. 1.611 54 - Ginasio Comercial CNEC.. Livramento 2.00ą 55 - Externato Dom Bosco. Mamanguape 1.000 56 - Escola da Sociedade Bene ficente. Mamanguape 2.00łął 57 - Escola do Centro Benefi- cente de Cuite de Maman- Mamanguape guape. 1.000 ... 58 - Escola da Sociedade Bene ficente de Baia da Trai- Mamanguape çao.. 2.41łą 59 - Ginásio Dom Zacarias RO 11m de Moura Malta 2.500 60 - Ginásio Municipal de Na- tuba .. Natuba 1.500 61 - Instituto dos Cegos 2.000 Patos 62 - Ginásio Diocesano. 4.500 Patos 63 - Educandário Cristo Rei.. Patos 1.411 64 - Escola Normal S-ao José. 1.000 Patos 65 - Colégio Cristo Rei. 1.41źłŘ Patos 66 - Colégio Comercial Rober- to Simonsen.. Patos 1.000 67 - Escola Comercial João Ur Pedra de Fogo sulo 1.500 68 - Associação Profissional PicuÍ 1.000 dos Garrimpeiros. . • 69 - Escola Comercial 5 de A Picuí 1.911 gosto .. 70 - Ginásio Comercial Lins do Rego .. 2.000 Pilar 71 - Escola Normal Josué Be 1.411 Pombal zerra 72 - Ginásio Diocesano de - Pombal 2.411 Pombal 73 - Plano Educacional Senho- ra do Bom Sucesso.da..Pa roquía de Pombal. Pombal 3.50ą 74 - Escola Normal Regional - 1.500 Arruda Câmara de Pombal. Pombal
+Cr$ 53 - Seminário Seráfico Santo Lagôa Sêca Antônio. 1.611 54 - Ginasio Comercial CNEC.. Livramento 2.00ą 55 - Externato Dom Bosco. Mamanguape 1.000 56 - Escola da Sociedade Bene ficente. Mamanguape 2.00łął 57 - Escola do Centro Beneficente de Cuite de Maman- Mamanguape guape. 1.000 ... 58 - Escola da Sociedade Bene ficente de Baia da Trai- Mamanguape çao.. 2.41łą 59 - Ginásio Dom Zacarias RO 11m de Moura Malta 2.500 60 - Ginásio Municipal de Natuba .. Natuba 1.500 61 - Instituto dos Cegos 2.000 Patos 62 - Ginásio Diocesano. 4.500 Patos 63 - Educandário Cristo Rei.. Patos 1.411 64 - Escola Normal S-ao José. 1.000 Patos 65 - Colégio Cristo Rei. 1.41źłŘ Patos 66 - Colégio Comercial Roberto Simonsen.. Patos 1.000 67 - Escola Comercial João Ur Pedra de Fogo sulo 1.500 68 - Associação Profissional PicuÍ 1.000 dos Garrimpeiros. . • 69 - Escola Comercial 5 de A Picuí 1.911 gosto .. 70 - Ginásio Comercial Lins do Rego .. 2.000 Pilar 71 - Escola Normal Josué Be 1.411 Pombal zerra 72 - Ginásio Diocesano de - Pombal 2.411 Pombal 73 - Plano Educacional Senhora do Bom Sucesso.da..Pa roquía de Pombal. Pombal 3.50ą 74 - Escola Normal Regional - 1.500 Arruda Câmara de Pombal. Pombal
 
 -35- UNIDADE ORÇAMENTÁRIA E
 
@@ -893,7 +893,7 @@ anexo ao Hospital Regional.. Cajazeiras de Proteção e As- Associaçao\_ 09.12.
 
 27.12.48
 
-1.50łął C. Grande Hospital Pedro I Instituto Campinense de Neu- ro Psiquiatria e Reabilita -
+1.50łął C. Grande Hospital Pedro I Instituto Campinense de Neuro Psiquiatria e Reabilita -
 
 17.04.62 2.831 C. Grande çao Funcional.... Maternidade Municipal Elp - 28.12.51
 
@@ -907,7 +907,7 @@ Obra de Amparo ao Bêrço. C.do Rocha
 
 C.do Rocha Pôsto de Puericultura. Sociedade de Assistência Den 20.01.54
 
-1.023 C.do Rocha taria Infantil . de PROTEÇÃO E Mater Sociedade nidade e à Infância Mantene- dora da Maternidade "Silva 1.991 04.02.5șîš Mariz" C.do Rocha
+1.023 C.do Rocha taria Infantil . de PROTEÇÃO E Mater Sociedade nidade e à Infância Mantenedora da Maternidade "Silva 1.991 04.02.5șîš Mariz" C.do Rocha
 
 UNIDADE ORÇAMENTARIA
 
@@ -969,7 +969,7 @@ Cr$ de Proteção e As- Associação sistência à Maternidade e Infância. Picu
 
 Hospital e Maternidade de 02.12.59 Pombal
 
-Pombal... 2.207ł Hospital"São Vicente de Pau- la"
+Pombal... 2.207ł Hospital"São Vicente de Paula"
 
 P.Isabel Associação de Proteção à Ma
 
@@ -1229,7 +1229,7 @@ Cr$ LionsClube de João Pessoa
 
 2.948 04.12.62 J. Pessoa J. Pessoa
 
-Orfanato Dom Ulrico.. .. . Obras Educacionais e de As- sistência Social Adventista 3.27ął
+Orfanato Dom Ulrico.. .. . Obras Educacionais e de Assistência Social Adventista 3.27ął
 
 25.03.65 J. Pessoa Organizaçao das Voluntárias 22.02.56
 
@@ -1417,7 +1417,7 @@ Patos Instítuto dos Cegos. Centro de Assistência Social 1.235 Patos Conego Mac
 
 P. Isabel la. ... Sociedade de Assistência Hos
 
-P. Isabel pitalar. Assistência Social prestada aos Trabalhadores do Sindica- to das Indústrias de Fiação e 1.235 R. Tinto Tecelagem.
+P. Isabel pitalar. Assistência Social prestada aos Trabalhadores do Sindicato das Indústrias de Fiação e 1.235 R. Tinto Tecelagem.
 
 Centro Social João XXIII. Sta. Rita Clube das Mães D. Helena Ribei
 

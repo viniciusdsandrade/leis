@@ -21,11 +21,11 @@ LEI N. 1.183, de 29 de março Cria o distrito de Nova Fio resta, do municipio de
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica criado o distrito de Nova Flo- resta, e, con o mesmo nome, elevado à categoria de vila, o respecti vo povoado.
+Art. 1ª - Fica criado o distrito de Nova Floresta, e, con o mesmo nome, elevado à categoria de vila, o respecti vo povoado.
 
 Art. 2ª - O distrito de Nova Floresta tera os seguintes limites: Ao norte, com o município de Santa Cruz, Esta do do Rio Grande do Norte; Ao sul e oeste, com o município de Picuf e a Leste, com o distrito-sede de Cuité, pela d1- visória que partira da linha inter-estadual Paraíba-Rio Grande do Norte, na altura da Propriedade Braço da Cruz e precisamente na en cruzilhada assinalada por uma cruz, prosseguindo em linha reta que corta a propriedade Bujari, do sr. Antônio Faustino Pereira, o si- tlo "Retiro", do sr. Benedito Bruno Furtado, até encontrar o marco de divisa inter-municipal Culte-Picui, na fazenda Canoas.
 
-**Art. 30** - A presente Lei terá vigência simul- tânea con a Lei que fixa a Divisão Administrativa e Judiciária do Estado.
+**Art. 30** - A presente Lei terá vigência simultânea con a Lei que fixa a Divisão Administrativa e Judiciária do Estado.
 
 Publicado no DIÁRIO OFICIAL desta data. SERETÁRŁO to GoraNO
 

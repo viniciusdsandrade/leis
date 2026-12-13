@@ -19,12 +19,12 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PEBEOA, P.B.
 
 LEI N° 214, DE 19 DE NOVEMBRO DE 1948 Conçede subvenção ao Círculo Operario de Guarabira•
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Leis
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
 **Art. 18** - É concedida ao Círculo Operario de Guarabira, a partir de 18 de janeiro de 1949, a subvenção a - nual de (5 5.000,00 ( Seis mil cruzeiros ), a qual será paga em duodécimos, por intermédio da Coletoria Estadual daquela cida de •
 
-**Art. 28** - Para atender à despesa referida nes- ta Lei, deverá ser consignada a respectiva dotação no Orçamen to de 1949•
+**Art. 28** - Para atender à despesa referida nesta Lei, deverá ser consignada a respectiva dotação no Orçamen to de 1949•
 
-**Art. 30** - Revogam-se as disposições em contra- rio• Paço da Assembleia Legislativa do Estado da Pa raíba, em 19 de Novembro de 1948. - Passo filtre baut вванівущавнивалві
+**Art. 30** - Revogam-se as disposições em contrario• Paço da Assembleia Legislativa do Estado da Pa raíba, em 19 de Novembro de 1948. - Passo filtre baut вванівущавнивалві
 
 Publiendo no DIÁRIO OFICIAL de 23 de no- verbro corrento. SECRETARIA DA ASSKUBLÉIA, 23-MOvOmbrO- 1948. je Secretario

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLA
 fonte: "https://sapl.campinas.sp.leg.br/norma/44477"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44477/44477_texto_integral.pdf"
 sha256_fonte: "91648f85d4660f6e6fb43cd9189cab8dfc5e1badef1e109b7ea0d522fcc87d2e"
-sha256_texto: "d9a05fbb640b8e78de66de329da4a355ebe156b37b207b80763adf41e05fd16e"
+sha256_texto: "432feaff1e4f1672964f02d79802fa4c284128fb1e1396ca82f078c02559a17b"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedido, em forma de honraria, Diploma de Mérito Médico “Dr. Roberto Maia Rocha Brito” à Dra. Silvia Maria Santiago.
 
-**Art. 2º** A entrega da referida homenagem ocorrerá em sessão solene que acontece consecutivamente ao longo desses anos no dia 18 de outubro, Dia do Médico, convocada pelo presidente da Câmara Municipal de Campinas para esse fi m.
+**Art. 2º** A entrega da referida homenagem ocorrerá em sessão solene que acontece consecutivamente ao longo desses anos no dia 18 de outubro, Dia do Médico, convocada pelo presidente da Câmara Municipal de Campinas para esse fim.
 
 **Art. 3º** As despesas decorrentes da execução do presente Decreto Legislativo correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 

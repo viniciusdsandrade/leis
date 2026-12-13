@@ -549,7 +549,7 @@ ASSUNTO DA PETIÇÃO: 3873 Registro de Produto de Risco 2 - Jardinagem Amadora
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-NOME DA EMPRESA: Cosmoderma industria e com. ltda- me
+NOME DA EMPRESA: Cosmoderma industria e com. ltda-me
 
 AUTORIZAÇÃO: 3.04628-1
 

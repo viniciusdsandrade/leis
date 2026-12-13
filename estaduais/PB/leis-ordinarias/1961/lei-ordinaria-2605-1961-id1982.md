@@ -21,17 +21,17 @@ LEI N. 2.605, dz 1º de Dezembro Cria o município de Boa Ven tura e dá outras 
 
 O Governador do Estado da Paraíba: Faço saber que o PODER LEGISLATIVO decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É criado o município de Boa Ventu- ra, com sede na atual vila de igual nome, que fica elevada à categoria de cidade.
+**Art. 12** - É criado o município de Boa Ventura, com sede na atual vila de igual nome, que fica elevada à categoria de cidade.
 
-**Art. 2º** - O município de Boa Ventura tem os limites determinados pela Lei que fixa a atual Divisão Admi- nistrativa e Judiciária do Estado, para o atual distrito.
+**Art. 2º** - O município de Boa Ventura tem os limites determinados pela Lei que fixa a atual Divisão Administrativa e Judiciária do Estado, para o atual distrito.
 
-**Art. 32** - As eleições para Prefeito, Vice- Prefeito e Vereadorés reaizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legialação em vigor, de acôrdo com o artigo 17, da Lei 321, de 8 de janei- ro de 1949.
+**Art. 32** - As eleições para Prefeito, Vice- Prefeito e Vereadorés reaizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legialação em vigor, de acôrdo com o artigo 17, da Lei 321, de 8 de janeiro de 1949.
 
 **Art. 49** - O municipio de Boa Ventura fioará pertencendo à Comarca de Misericordia.
 
 **Art. 59** - Fica pertencendo ao munioípio, Cartório do Registro Civil das Pessoas Naturais do extinto distrito de Boa Ventura, respeitados os direitos do atual ser ventuário.
 
-**Art. 69** - Fica criada uma Coletoria de 4ª classe no município de Boa Ventura, criados tambem os cargos de Coletor, Tesoureiro e Escrivão da mesma Coletoria, con a remuneração prevista em Lei, autorizado o Chefe do Executivo a abrir o crédito espcial de @ 50.000,00 (cinocenta mil cru- zeiros) para pagamento dos vencimentos correspondentes aos ditos cargos no corrente exercício.
+**Art. 69** - Fica criada uma Coletoria de 4ª classe no município de Boa Ventura, criados tambem os cargos de Coletor, Tesoureiro e Escrivão da mesma Coletoria, con a remuneração prevista em Lei, autorizado o Chefe do Executivo a abrir o crédito espcial de @ 50.000,00 (cinocenta mil cruzeiros) para pagamento dos vencimentos correspondentes aos ditos cargos no corrente exercício.
 
 PUBLICADO NO 10 7/ /2/106/
 

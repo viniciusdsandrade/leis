@@ -299,7 +299,7 @@ Do Auxílio Funeral De Pensionista
 
 **§ 4º.** O pagamento do auxílio-reclusão cessará a partir do dia imediato àquele em que o servidor for posto em liberdade, ainda que condicional.
 
-**§ 5º.** A fuga da prisão por parte do servidor segurado implicará no cancelamento do auxílio- reclusão.
+**§ 5º.** A fuga da prisão por parte do servidor segurado implicará no cancelamento do auxílio-reclusão.
 
 ##### SEÇÃO VI Da Assistência Médica E Odontológica
 
@@ -311,7 +311,7 @@ Do Auxílio Funeral De Pensionista
 
 **Art. 35.** O IPER responderá pelas despesas hospitalares havidas com seus beneficiários, obedecidas as tabelas contratadas para internamentos em enfermaria.
 
-**Parágrafo único.** O IPER não se responsabilizará por despesa de assistência médico- odontológica realizadas pelo beneficiário sem prévia autorização, mas, se razões de forca maior, julgadas a critério do Instituto, justificarem o reembolso, este será feito em valor igual ao que o IPER despenderia se tivesse prestado diretamente, ou através de credenciamento, o serviço.
+**Parágrafo único.** O IPER não se responsabilizará por despesa de assistência médico-odontológica realizadas pelo beneficiário sem prévia autorização, mas, se razões de forca maior, julgadas a critério do Instituto, justificarem o reembolso, este será feito em valor igual ao que o IPER despenderia se tivesse prestado diretamente, ou através de credenciamento, o serviço.
 
 ##### SEÇÃO VII Da Assistência Social
 

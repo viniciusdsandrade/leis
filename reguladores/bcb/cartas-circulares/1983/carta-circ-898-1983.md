@@ -890,7 +890,7 @@ i) advertência ao cliente de que. deve comunicar ao estabelecimento qualquer mu
 
 24 - Antes do fornecimento do primeiro talonário a conta deve ser movimentada por meio de recibo ou por cheques avulsos, nominativos, em favor do próprio emitente.
 
-25 - A recusa de pagamento de cheques pela caixa econômica deve fundamentar- se em um dos seguintes motivos:
+25 - A recusa de pagamento de cheques pela caixa econômica deve fundamentar-se em um dos seguintes motivos:
 
 TÍTULO: CAIXAS ECONÔMICAS - 11
 

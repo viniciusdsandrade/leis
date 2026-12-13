@@ -25,11 +25,11 @@ Deputado MAURAO DE CARVALHO Presidente -ALE/RO RECEBIDO NA DITEL Em 29 / 03/2017
 
 Assembleia Legislativa de Rondônia
 
-LEI N° 4.009, DE 28 DE MARÇO DE 2017. Dispõe sobre a obrigatoriedade dos hospi- tais, clínicas e postos de saúde da rede pú- blica e privada a fornecer o colar protetor de pescoço (tireóide) para pacientes que serão submetidos à exames de radio-odontologia, mamografia ou tomografia no Estado de Rondônia.
+LEI N° 4.009, DE 28 DE MARÇO DE 2017. Dispõe sobre a obrigatoriedade dos hospitais, clínicas e postos de saúde da rede pública e privada a fornecer o colar protetor de pescoço (tireóide) para pacientes que serão submetidos à exames de radio-odontologia, mamografia ou tomografia no Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** Ficam obrigados os hospitais, clínicas e postos de saúde da rede pública e particular do Estado de Rondônia, a fornecer o colar protetor de pescoço (tireóide) para pacientes que serão submetidos à exames de radio-odontologia, mamografia ou tomogra- fia.
+**Art. 1º.** Ficam obrigados os hospitais, clínicas e postos de saúde da rede pública e particular do Estado de Rondônia, a fornecer o colar protetor de pescoço (tireóide) para pacientes que serão submetidos à exames de radio-odontologia, mamografia ou tomografia.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação.
 

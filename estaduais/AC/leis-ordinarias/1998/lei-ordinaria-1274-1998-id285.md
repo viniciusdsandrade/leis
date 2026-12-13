@@ -156,5 +156,3 @@ baixado_em: 2026-10-13
 | Função Gratificada | Nível Básico | 20% a 40% |
 | Função Gratificada | Nível Médio | 50% a 60% |
 | Função Gratificada | Nível Superior | 70% a 90% |
-
-SEITE \\\*Arabisch 5

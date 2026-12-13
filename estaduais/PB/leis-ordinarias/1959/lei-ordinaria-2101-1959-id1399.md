@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LEl N. 2.101 de 8 de Maio de 19 59 Reconheco de utilida de roblica e subvenciona o"AI borcuo Tofro Senedo Leal", da cil de de Areia.
 
-O Governador do Estado da Paraíba: Pago saber ne o Todor Decislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Pago saber ne o Todor Decislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - 2 reconhecido de utilidade iblica o "Al - bergue Pedro Soreão Leal", da cidade de Arcia.
 
-**Art. 20** - Fica autorizado o Covêro do Estado a con- ceder ao aludido Albergue, uma subvenção anual de 04 26.000,00 (trinta e seis mil cruzeiros).
+**Art. 20** - Fica autorizado o Covêro do Estado a conceder ao aludido Albergue, uma subvenção anual de 04 26.000,00 (trinta e seis mil cruzeiros).
 
 **Art. 3º** - I o Poder Excentivo autorizado a abrir crédito especial neccanário para o cumprimento de preconte Lei.
 

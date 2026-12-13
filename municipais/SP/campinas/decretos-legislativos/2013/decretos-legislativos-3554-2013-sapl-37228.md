@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37228"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37228/37228_texto_integral.pdf"
 sha256_fonte: "83ad6fd4c79607add227c5596d94d2478dd3f179c218a5e438a1b58aaf33c6f8"
-sha256_texto: "02dffdfef59ad18c8adf7bc078d154b07cd91d258f7b0de54fadf58893df23e6"
+sha256_texto: "b3f94a579d08531462a48a740c008d6d72d68faf589199b40cb603a041b67b79"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 **Art. 2º** À homenageada será entregue pergaminho contendo um resumo deste Decreto Legislativo.
 
-**Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no or-çamento, suplementadas, se necessário.
+**Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 
 **Art. 4º** Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

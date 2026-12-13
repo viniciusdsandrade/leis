@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 789 , de 03 de setembro de 1993
 
-Reconhece de Utilidade Pública o Grupo de Ação Comunitár ia - GRUPAC, e dá ou- tras providênc ias.
+Reconhece de Utilidade Pública o Grupo de Ação Comunitár ia - GRUPAC, e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

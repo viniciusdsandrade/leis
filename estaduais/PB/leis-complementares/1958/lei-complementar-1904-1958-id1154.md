@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.904 de 16 de Dezembro de 19 58 Dispõe sôbre a dívida ati- va do Estado.
+LEI N. 1.904 de 16 de Dezembro de 19 58 Dispõe sôbre a dívida ativa do Estado.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte leis
 
@@ -27,9 +27,9 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 Lei Federal n° 3.396, de 24 de Novembro de 1888.
 
-**Art. 39** - A autoridade judiciária competente, ex-ofício, ou por provocação dos interessados, da Procuradoria Fiscal e de seus representan- tes, decretará a prescrição e o cancelamento dos débitos fiscais em cobrança e- xecutiva que forem atingidos pelas disposições dos artigos anteriores.
+**Art. 39** - A autoridade judiciária competente, ex-ofício, ou por provocação dos interessados, da Procuradoria Fiscal e de seus representantes, decretará a prescrição e o cancelamento dos débitos fiscais em cobrança executiva que forem atingidos pelas disposições dos artigos anteriores.
 
-**Art. 49** - Fica reduzida de cinquenta por cento (50%) a dívi- da ativa do Estado, em cobrança amigável ou judicial, que fôr liquidada no pra- zo de noventa (90) dias, a contar da publicação desta Lei.
+**Art. 49** - Fica reduzida de cinquenta por cento (50%) a dívida ativa do Estado, em cobrança amigável ou judicial, que fôr liquidada no prazo de noventa (90) dias, a contar da publicação desta Lei.
 
 **§ 1°** - VETADO
 

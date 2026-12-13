@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141546
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141546/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141546"
-sha256_texto: "78248664f9fad7907388cca13900a5bac9e6a723dd1a3c48477d053cdfe3c019"
+sha256_texto: "7e76fb02d683c6c2c8d589cb52a8c3c565888aaaaba1749f3d946399e62ab83f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98360, de 25 de outubro de 2024
@@ -80,7 +80,7 @@ Os artigos desta posição podem apresentar-se cinzelados, polidos, envernizados
 
 (grifou-se)
 
-13. Diante disso, em consonância com a com a RGI 12, o produto em análise classifica- se na posição NCMSH 68.10, que possui se desdobra nas seguintes subposições de primeiro nível: 6810.1 Telhas, ladrilhos, placas (lajes), tijolos e artigos semelhantes: 6810.9 Outras obras:
+13. Diante disso, em consonância com a com a RGI 12, o produto em análise classifica-se na posição NCMSH 68.10, que possui se desdobra nas seguintes subposições de primeiro nível: 6810.1 Telhas, ladrilhos, placas (lajes), tijolos e artigos semelhantes: 6810.9 Outras obras:
 
 14. Observe-se que o texto da subposição de primeiro nível 6810.1 da NCM/SH contempla especificamente as placas ou lajes. Contudo, é necessário esclarecer que o vocábulo “lajes”, apresentado entre parênteses, indica que se trata do vocábulo utilizado em Portugal para referir-se a placas, que é o termo utilizado no Brasil. Assim sendo, o produto em exame, que, no Brasil, é uma laje pré-moldada e não uma placa como consta no texto da posição NCM/SH 68.10 não está especificamente contemplado no texto da subposição de primeiro nível 6810.1 e, portanto, em consonância RGI 63, classifica-se na subposição de primeiro nível residual NCM/SH 6810.9. 15. A subposição de primeiro nível NCM/SH 6810.9 completa-se com o segundo nível, conforme códigos e textos a seguir:
 

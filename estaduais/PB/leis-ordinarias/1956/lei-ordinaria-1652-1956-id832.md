@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI NO 1.652, DE 27 DE DEZEMBRO DE 1956. Autoriza o Govêrno do Estado • elevar a subvençao do Instituto Historico Geografico da Paraiba.
 
-O Presidente da Assembléia faz saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Govêro do Estado autorizado a ele - var para: 24.000,00 (vinte e quatro mil cruzeiros) anuais a subven ção concedida ao Instituto Histórico e Geográfico de Parafha,
 

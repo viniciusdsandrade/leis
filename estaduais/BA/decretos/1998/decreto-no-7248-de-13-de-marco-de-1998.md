@@ -22,7 +22,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, e tendo em vista 
 
 D E C R E T A
 
-CAPÃTULO I -
+CAPÍTULO I -
 
 DAS DISPOSIÇÕES GERAIS
 
@@ -34,11 +34,11 @@ II - o grau de risco inerente às atribuições normais do cargo ocupado;
 
 III - o conceito e o nível de desempenho do servidor.
 
-Â§ 1º - A Gratificação disciplinada neste Decreto, fixada em valor para cada um dos níveis previstos, será sempre vinculada à classe em que esteja classificado o cargo de provimento permanente ocupado pelo beneficiário, não se admitindo, em nenhuma hipótese, a sua concessão ou alteração com base em nível de vencimento diverso do atribuído ao cargo efetivamente ocupado pelo Agente Penitenciário.
+§ 1º - A Gratificação disciplinada neste Decreto, fixada em valor para cada um dos níveis previstos, será sempre vinculada à classe em que esteja classificado o cargo de provimento permanente ocupado pelo beneficiário, não se admitindo, em nenhuma hipótese, a sua concessão ou alteração com base em nível de vencimento diverso do atribuído ao cargo efetivamente ocupado pelo Agente Penitenciário.
 
-Â§ 2º - Quando concedida ou alterada para os níveis 3, 4 ou 5, além da compensação de riscos referida neste artigo, a Gratificação objetivará, também, a remuneração da jornada normal de 8 (oito) horas, implicando na carga horária semanal de 40 (quarenta) horas, a que o servidor se obrigará formalmente a cumprir, de acordo com a conveniência da administração.
+§ 2º - Quando concedida ou alterada para os níveis 3, 4 ou 5, além da compensação de riscos referida neste artigo, a Gratificação objetivará, também, a remuneração da jornada normal de 8 (oito) horas, implicando na carga horária semanal de 40 (quarenta) horas, a que o servidor se obrigará formalmente a cumprir, de acordo com a conveniência da administração.
 
-Â§ 3º - A Gratificação de Serviços Penitenciários será concedida e paga por um único nível, ficando vedada a percepção cumulativa, importando a sua alteração no automático cancelamento da concessão no nível percebido até a data de vigência da alteração autorizada.
+§ 3º - A Gratificação de Serviços Penitenciários será concedida e paga por um único nível, ficando vedada a percepção cumulativa, importando a sua alteração no automático cancelamento da concessão no nível percebido até a data de vigência da alteração autorizada.
 
 Art. 2º- A Gratificação de Serviços Penitenciários é incompatível com as seguintes vantagens:
 
@@ -50,13 +50,13 @@ III - Gratificação por Serviço Extraordinário, exclusivamente, nas hipótese
 
 **Art. 3º** - O servidor perderá o direito à gratificação disciplinada neste Decreto quando afastado do exercício da atividade de Agente Penitenciário, salvo nas hipóteses dos arts. 113 e 118, incisos I , III , VI , VIII e XI da Lei nº 6.677, de 26.09.94 .
 
-Â§ 1º - Na hipótese de nomeação para exercício de cargo de provimento temporário somente será assegurada a continuidade do pagamento da vantagem se o cargo em que esta for efetivada integrar a estrutura da Secretaria da Justiça e Direitos Humanos, envolvendo atividades próprias do Sistema Penitenciário.
+§ 1º - Na hipótese de nomeação para exercício de cargo de provimento temporário somente será assegurada a continuidade do pagamento da vantagem se o cargo em que esta for efetivada integrar a estrutura da Secretaria da Justiça e Direitos Humanos, envolvendo atividades próprias do Sistema Penitenciário.
 
-Â§ 2º - Recaindo a nomeação do servidor em cargo de provimento temporário com atribuições estranhas ao Sistema Penitenciário, deverá ser automaticamente cancelada a Gratificação de Serviços Penitenciários que lhe esteja sendo paga.
+§ 2º - Recaindo a nomeação do servidor em cargo de provimento temporário com atribuições estranhas ao Sistema Penitenciário, deverá ser automaticamente cancelada a Gratificação de Serviços Penitenciários que lhe esteja sendo paga.
 
-Â§ 3º - Decorrendo o afastamento do servidor do gozo de licença prêmio, somente será assegurada a continuidade do pagamento da gratificação, se esta estiver sendo percebida, ininterruptamente, há mais de 06 (seis) meses.
+§ 3º - Decorrendo o afastamento do servidor do gozo de licença prêmio, somente será assegurada a continuidade do pagamento da gratificação, se esta estiver sendo percebida, ininterruptamente, há mais de 06 (seis) meses.
 
-Â§ 4º - O servidor afastado por motivo de participação em programa de treinamento regularmente instituído, terá mantido o pagamento da Gratificação de Serviços Penitenciários, apenas, nas hipóteses de eventos ou cursos cujo conteúdo programático objetive o preparo do Agente Penitenciário com vistas à melhoria da sua qualificação profissional ou à incorporação de novas técnicas para desempenho das atribuições inerentes ao cargo ocupado.
+§ 4º - O servidor afastado por motivo de participação em programa de treinamento regularmente instituído, terá mantido o pagamento da Gratificação de Serviços Penitenciários, apenas, nas hipóteses de eventos ou cursos cujo conteúdo programático objetive o preparo do Agente Penitenciário com vistas à melhoria da sua qualificação profissional ou à incorporação de novas técnicas para desempenho das atribuições inerentes ao cargo ocupado.
 
 **Art. 4º** - O Agente Penitenciário sujeito ao regime de trabalho de 06 (seis) horas diárias, que vier a substituir ocupante de cargo de provimento temporário que perceba a Gratificação de Serviços Penitenciários em referência, prevista para o regime de 08 (oito) horas de trabalho, ficará obrigado ao cumprimento da carga horária do substituído, sendo-lhe assegurada, a partir do 10º (décimo) dia consecutivo de substituição, a percepção da diferença entre o valor da gratificação no nível que já receba e o previsto para 08 (oito) horas diárias, correspondente ao vencimento do cargo permanente que ocupe, na mesma posição referencial percebida pelo substituído.
 
@@ -66,27 +66,27 @@ III - Gratificação por Serviço Extraordinário, exclusivamente, nas hipótese
 
 **Art. 6º** - A alteração do nível de gratificação atribuída ao servidor somente poderá ser autorizada após decorridos 12 (doze) meses da última concessão, salvo se a revisão pretendida for fundamentada em modificação de regime de trabalho, por absoluta necessidade de serviço.
 
-Â§ 1º - Ressalvados os casos de modificação de regime de trabalho, a alteração de gratificação de que trata este artigo será sempre efetuada para o nível imediatamente superior àquele pelo qual o servidor esteja percebendo a vantagem.
+§ 1º - Ressalvados os casos de modificação de regime de trabalho, a alteração de gratificação de que trata este artigo será sempre efetuada para o nível imediatamente superior àquele pelo qual o servidor esteja percebendo a vantagem.
 
-Â§ 2º - A primeira alteração do nível de Gratificação por modificação de regime de trabalho, dar-se-à sempre para o nível 3, devendo as alterações subsequentes observarem a regra estabelecida no parágrafo anterior.
+§ 2º - A primeira alteração do nível de Gratificação por modificação de regime de trabalho, dar-se-à sempre para o nível 3, devendo as alterações subsequentes observarem a regra estabelecida no parágrafo anterior.
 
 **Art. 7º** - Fica vedada a alteração da Gratificação para atribuição de nível que implique em pagamento da vantagem em valor inferior ao que o servidor esteja percebendo.
 
 **Parágrafo único** - Excluem-se do disposto neste artigo as alterações que tenham por fundamento a modificação do regime de trabalho por redução de carga horária a que o servidor esteja obrigado, situação em que o mesmo voltará a perceber a gratificação fixada para o nível que lhe era anteriormente atribuído pela prestação de 06 (seis) horas diárias de trabalho.
 
-CAPÃTULO II -
+CAPÍTULO II -
 
-DOS REQUISITOS PARA CONCESSÃO DA GRATIFICAÇÃO DE SERVIÇOS PENITENCIÃRIOS
+DOS REQUISITOS PARA CONCESSÃO DA GRATIFICAÇÃO DE SERVIÇOS PENITENCIÁRIOS
 
 **Art. 8º** - O preenchimento dos requisitos para concessão da Gratificação de Serviços Penitenciários, previstos nos incisos I a III do art. 1º, deste Decreto , será apurado com base em informações do superior imediato do servidor e nos assentamentos constantes do seu cadastro funcional e financeiro.
 
-Â§ 2º - O grau de risco será apurado em razão da exposição do servidor a situações de perigo de vida, decorrentes da aproximação ou contato, em caráter rotineiro ou ocasional, com elementos ou grupos, potencial ou declaradamente perigosos.
+§ 2º - O grau de risco será apurado em razão da exposição do servidor a situações de perigo de vida, decorrentes da aproximação ou contato, em caráter rotineiro ou ocasional, com elementos ou grupos, potencial ou declaradamente perigosos.
 
-Â§ 3º - O conceito do servidor diz respeito à sua conduta funcional e ao seu comprometimento com o serviço, revelados pelo empenho demonstrado no cumprimento dos deveres que lhe são legalmente impostos, podendo ser apurado com base nos registros relativos ao seu exercício, envolvendo dados referentes a assiduidade, pontualidade, menções elogiosas, penalidades, entre outros.
+§ 3º - O conceito do servidor diz respeito à sua conduta funcional e ao seu comprometimento com o serviço, revelados pelo empenho demonstrado no cumprimento dos deveres que lhe são legalmente impostos, podendo ser apurado com base nos registros relativos ao seu exercício, envolvendo dados referentes a assiduidade, pontualidade, menções elogiosas, penalidades, entre outros.
 
-Â§ 4º - O nível de desempenho do servidor será avaliado em função da precisão, pertinência e qualidade das ações desenvolvidas em serviço e deverá ser atestado pelo seu superior hierárquico, integrando a justificativa para proposição da vantagem.
+§ 4º - O nível de desempenho do servidor será avaliado em função da precisão, pertinência e qualidade das ações desenvolvidas em serviço e deverá ser atestado pelo seu superior hierárquico, integrando a justificativa para proposição da vantagem.
 
-CAPÃTULO III -
+CAPÍTULO III -
 
 DO PROCEDIMENTO
 
@@ -98,7 +98,7 @@ DO PROCEDIMENTO
 
 **Art. 11** - Será competente para conceder a Gratificação de Serviços Penitenciários o Secretário de Justiça e Direitos Humanos, devendo o ato concessor da vantagem indicar a data de início do seu pagamento.
 
-CAPÃTULO IV -
+CAPÍTULO IV -
 
 DO PAGAMENTO
 
@@ -118,9 +118,9 @@ III - gratificação natalina.
 
 **Art. 15** - Os dirigentes das unidades estruturais da Secretaria de Justiça e Direitos Humanos, sob pena de responsabilidade, são obrigados a cientificar a autoridade competente a ocorrência de qualquer fato que implique em supressão ou modificação da gratificação concedida.
 
-Â§ 1º - Competirá ao Secretário de Justiça e Direitos Humanos o exame das circunstâncias apontadas neste artigo, deliberando sobre a matéria.
+§ 1º - Competirá ao Secretário de Justiça e Direitos Humanos o exame das circunstâncias apontadas neste artigo, deliberando sobre a matéria.
 
-Â§ 2º - O ato de supressão ou modificação da vantagem produzirá os seus efeitos a partir da sua publicação ou da ocorrência que justificou uma ou outra providência, se assim expressamente o declarar.
+§ 2º - O ato de supressão ou modificação da vantagem produzirá os seus efeitos a partir da sua publicação ou da ocorrência que justificou uma ou outra providência, se assim expressamente o declarar.
 
 **Art. 16** - A Secretaria de Justiça e Direitos Humanos, no prazo de 60 (sessenta) dias, contados da publicação deste Decreto, submeterá ao Conselho de Política de Recursos Humanos ? COPE proposta de padronização e normatização, no âmbito daquela Secretaria, da prestação de serviços em regime de 40 (quarenta) horas semanais, considerando as atividades onde esse regime deva ser cumprido em turnos diários e aquelas para cuja execução torna-se imprescindível a adoção do sistema de plantões, definindo o número de horas destes e correspondentes escalas.
 
@@ -130,7 +130,7 @@ III - gratificação natalina.
 
 **Art. 19** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO, em 13 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO, em 13 de março de 1998.
 
 PAULO SOUTO
 

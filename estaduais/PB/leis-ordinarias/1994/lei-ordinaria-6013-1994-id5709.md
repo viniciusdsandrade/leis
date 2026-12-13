@@ -21,12 +21,12 @@ Altera o valor da Pensão Especial concedida à Sra. ELIZABETH ALTINA TEI:XEIRA.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - A pensão especial concedida a Sra. ELIZABETH ALTINA TEIXEIRA,concedida pela Lei no 4.754, de 26 de novembro de 1985, passa a ter o valor correspondente a três vezes a remuneração atribuí- da ao cargo de DAS-1.
+Art. lO - A pensão especial concedida a Sra. ELIZABETH ALTINA TEIXEIRA,concedida pela Lei no 4.754, de 26 de novembro de 1985, passa a ter o valor correspondente a três vezes a remuneração atribuída ao cargo de DAS-1.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publi cação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 29 de dezembro de 19941 1060 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 19941 1060 da Proclamação da República.
 
 Antõnio Fernandes Neto Secretário da Administração CAE/vls

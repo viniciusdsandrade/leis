@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11279.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11279/2020"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76766722210176cdbf6ede0187"
 sha256_fonte: "c2e1f45fe83c2e54f13bd1f2134136818b1c05cf6469cfa54d05bc2925b2695b"
-sha256_texto: "823013362b8ccff99d69b94ba3594d442ce8da726f0e0c8572fc7477526b3599"
+sha256_texto: "9587164aad5a31d2f82dda8b1197a2cce92dc878cdbbe52eb2f2ba5d35353076"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -39,7 +39,7 @@ O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 4º** - Os benefícios estatutários de licença para tratamento de saúde e por motivo de acidente em serviço, abono família, licença-maternidade e auxílio-reclusão serão custeados com recursos da administração direta, das entidades da administração indireta que possuírem servidores ocupantes de cargo de provimento efetivo e do Poder Legislativo municipal.
 
-**Parágrafo único** - Aplica-se aos benefícios de abono família e de auxílio- reclusão o disposto no art. 27 da Emenda Constitucional nº 103, de 12 de novembro de 2019.
+**Parágrafo único** - Aplica-se aos benefícios de abono família e de auxílio-reclusão o disposto no art. 27 da Emenda Constitucional nº 103, de 12 de novembro de 2019.
 
 **Art. 5º** - Os benefícios de aposentadoria e de pensão previstos no art. 40 da Constituição da República e no art. 2º da Emenda Constitucional nº 41, de 19 de dezembro de 2003, mantidos pelo Regime Próprio de Previdência Social dos Servidores Públicos do Município de Belo Horizonte, serão reajustados em:
 

@@ -21,13 +21,13 @@ Concede Pensão Especial à Conta do Tesouro à Sra. JÚLIA PEREIRA DA SILVA.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - ~ concedida pensão especial, à conta do tesouro, a Sra. JÚLIA PEREIRA DA SILVA, viúva do Sr. JOS~ AMARO RA- MOS, ex-servidor do Estado da Paraíba, no valor corresponden te a duas vezes o salário da referência I do Estado.
+Art. lQ - ~ concedida pensão especial, à conta do tesouro, a Sra. JÚLIA PEREIRA DA SILVA, viúva do Sr. JOS~ AMARO RAMOS, ex-servidor do Estado da Paraíba, no valor corresponden te a duas vezes o salário da referência I do Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação •
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação •
 
 Art. JQ - Revogam-se as disposições em contrário.
 
-PALCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 29 de dezembro de 1994; 106Q da Proclamação da República.
+PALCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1994; 106Q da Proclamação da República.
 
 0-'"'- C!CERO
 

@@ -41,7 +41,7 @@ III – atender autoridades, no âmbito da sua competência, especialmente parla
 
 IV – participar de solenidades e eventos internos, nacionais ou internacionais destinados às políticas para valorização da mulher;
 
-V – acolher mulheres de todas as faixas etárias, vítimas de violência, de exploração sexual e/ou em situação de vulnerabilidade social, promovendo o atendimento especializado, humanizado e continuado, orientando-as e encaminhando- as para os diferentes serviços disponíveis para prevenção, apoio e assistência em cada caso particular;
+V – acolher mulheres de todas as faixas etárias, vítimas de violência, de exploração sexual e/ou em situação de vulnerabilidade social, promovendo o atendimento especializado, humanizado e continuado, orientando-as e encaminhando-as para os diferentes serviços disponíveis para prevenção, apoio e assistência em cada caso particular;
 
 VI – receber denúncias de ameaça ou violação dos direitos da mulher, em especial de violência doméstica e familiar, institucional, política e de discriminação contra a mulher, no âmbito estadual, apurar a procedência, encaminhar às autoridades competentes e acompanhar as providências;
 

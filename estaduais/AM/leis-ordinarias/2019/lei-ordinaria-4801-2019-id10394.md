@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4801"
 data: 2019-04-12
-ementa: "INSTITUI A &#8220;SEMANA DE ORIENTAÇÃO SOBRE O USO RESPONSÁVEL DA INTERNET POR CRIANÇAS E ADOLESCENTES NO ESTADO DO AMAZONAS&#8221;."
+ementa: "INSTITUI A “SEMANA DE ORIENTAÇÃO SOBRE O USO RESPONSÁVEL DA INTERNET POR CRIANÇAS E ADOLESCENTES NO ESTADO DO AMAZONAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1298"
 fonte: "https://sapl.al.am.leg.br/norma/10394"

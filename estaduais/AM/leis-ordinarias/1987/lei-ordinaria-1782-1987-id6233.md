@@ -19,9 +19,9 @@ LEI Nº 1782 de 29/04/1987
 
 AUTORIZA o Poder Executivo a Contrair empréstimos que menciona.
 
-**Art. 12** - Fica o Poder Executivo, através da Companhia Energética do Amazonas-CEAM, autorizado a contrair, com financiador estrangeiro, diretamente ou por meio de agentes financeiros nacionais ou internacionais, empréstimo externo de até o valor equivalen-te a US$ 26.000.000,00 (vinte e seis milhões de dólares) para inves-timentos no setor de energia elétrica do Estado, vinculados a programas e projetos de ampliação e expansão da capacidade de geração e transmissão de energia elétrica no interior.
+**Art. 12** - Fica o Poder Executivo, através da Companhia Energética do Amazonas-CEAM, autorizado a contrair, com financiador estrangeiro, diretamente ou por meio de agentes financeiros nacionais ou internacionais, empréstimo externo de até o valor equivalente a US$ 26.000.000,00 (vinte e seis milhões de dólares) para investimentos no setor de energia elétrica do Estado, vinculados a programas e projetos de ampliação e expansão da capacidade de geração e transmissão de energia elétrica no interior.
 
-**Parágrafo único** - A amortização e pagamento dos encargos do empréstimo de que trata este artigo será de total responsabilida-de da Companhia Energética do Amazonas-CEAM.
+**Parágrafo único** - A amortização e pagamento dos encargos do empréstimo de que trata este artigo será de total responsabilidade da Companhia Energética do Amazonas-CEAM.
 
 **Art. 2º** - Fica o Poder Executivo autorizado a oferecer os recursos provenientes do Fundo de Energia Elétrica e, se necessário, recursos complementares oriundos do Imposto sobre Circulação de Mercadorias-ICM, como garantia à operação de crédito que venha a ser contraída nos termos das disposições do artigo anterior.
 

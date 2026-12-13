@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 O Presidente da Assembléia faz saber que o Poder
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Ana da Costa Lins, viúva do funcionário público faleci- do, Júlio Lins Pessoa de Mélo, uma pensão mensal de Cr$ 242,50 (du- zentos e quarenta e dois cruzeiros e cinquenta centavos).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a Ana da Costa Lins, viúva do funcionário público falecido, Júlio Lins Pessoa de Mélo, uma pensão mensal de Cr$ 242,50 (duzentos e quarenta e dois cruzeiros e cinquenta centavos).
 
 **Art. 22** - Para atender às despesas decorrentes de presente lei, o Govêrno do Estado abrirá un crédito especial até a importância de Cr$ 3.000,00 (três mil cruzeiros).
 
@@ -29,7 +29,7 @@ raíba, 29 de novembro de 1952.
 
 """""" " "
 
-LEI Nº 846, de 29 de novembro de 1952. Autoriza a concessao de aumento de aumento de pensao a Eliza Xavier de Oli- veira.
+LEI Nº 846, de 29 de novembro de 1952. Autoriza a concessao de aumento de aumento de pensao a Eliza Xavier de Oliveira.
 
 O Presidente da Assembléia faz saber que o Poder
 
@@ -37,7 +37,7 @@ O Presidente da Assembléia faz saber que o Poder
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a elevar para 0$ 400,00 (quatrocentos cruzeiros) mensais, a pensão concedida a Eliza Xavier de Oliveira, viúva do soldado Severino Ia vier de Lima.
 
-**Art. 22** - O Poder Executivo abrirá o crédito ne- cessário ao pagamento da diferença estabelecida na presente Lei , revogadas as disposições em contrário.
+**Art. 22** - O Poder Executivo abrirá o crédito necessário ao pagamento da diferença estabelecida na presente Lei , revogadas as disposições em contrário.
 
 raíba, 29 de Novembro de 1952.
 

@@ -171,7 +171,7 @@ Scalp cânula para infusão intravenosa com dispositivo de segurança Safer
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 DERMILON PELÍCULA PROTETORA - LENÇO UMEDECIDO
 
@@ -583,13 +583,13 @@ RENASYS TOUCH - Terapia de Feridas por Pressão Negativa
 
 SMITHS MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-Reservatórios CADD com conector NRFit
+Reservatórios CADD com conector NRFit™
 
 25351.297785/2020-26 / 80228990165
 
 80009 - MATERIAL - Cadastro de Famílias de Material de Uso Médico / 1142360209
 
-Reservatórios para Medicação CADD com conector NRFit
+Reservatórios para Medicação CADD com conector NRFit™
 
 25351.297777/2020-80 / 80228990164
 

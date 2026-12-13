@@ -167,7 +167,7 @@ IV - os Subdefensores Públicos-Gerais, que, para concorrerem, deverão renuncia
 
 **§ 7º** A ausência injustificada de membro rotativo do Conselho Superior a três reuniões solenes, ordinárias ou extraordinárias consecutivas, ou a cinco alternadas, implicará na perda automática do seu mandato, declarada pelo órgão colegiado, devendo ser apreciadas pelo Conselho, em cada sessão, as justificativas de ausência apresentadas, deliberando, por maioria, sobre o acolhimento destas, na forma do Regimento Interno.
 
-**§ 8°** O pedido de vista formulado não impede que os demais membros do Conselho Superior votem sobre a matéria, desde que estejam habilitados a fazê- lo, devendo o Conselheiro que o formular, restituir os autos na próxima sessão, podendo ser renovado por apenas uma vez, mediante justificativa, na qual será dada continuidade ao julgamento independentemente de nova publicação da referida pauta ou de devolução voluntária dos autos." (NR)
+**§ 8°** O pedido de vista formulado não impede que os demais membros do Conselho Superior votem sobre a matéria, desde que estejam habilitados a fazê-lo, devendo o Conselheiro que o formular, restituir os autos na próxima sessão, podendo ser renovado por apenas uma vez, mediante justificativa, na qual será dada continuidade ao julgamento independentemente de nova publicação da referida pauta ou de devolução voluntária dos autos." (NR)
 
 "Art. 25. Em caso de impedimento, suspe1çao, afastamento ou vacância, os membros do Conselho Superior serão substituídos da seguinte forma:
 
@@ -265,7 +265,7 @@ I - garantir a observância das rotinas e das escalas de trabalho determinadas, 
 
 II - prestar auxílio às Defensorias Públicas da Região e aos Núcleos Especializados, recebendo as suas solicitações, reclamações, sugestões e atendendo- as, quando possível, ou então repassando-as aos órgãos competentes;
 
-**§ 2°** Em caso de necessidade, devidamente aferida pelo Defensor Público-Geral, o Núcleo Regional poderá ser ramificado em um Subnúcleo Regional, titularizado por um Subcoordenador, observado o limite disposto no Anexo III desta lei, a fi m de especializar suas atividades, na forma de Resolução do Conselho Superior.
+**§ 2°** Em caso de necessidade, devidamente aferida pelo Defensor Público-Geral, o Núcleo Regional poderá ser ramificado em um Subnúcleo Regional, titularizado por um Subcoordenador, observado o limite disposto no Anexo III desta lei, a fim de especializar suas atividades, na forma de Resolução do Conselho Superior.
 
 **§ 3°** Ficam criadas as funções de confiança de Coordenador de Núcleo Regional e Subcoordenador de Núcleo Regional, na quantidade prevista no Anexo II desta Lei Complementar.
 
@@ -343,7 +343,7 @@ IV - desenvolver programas de pesquisa na área jurídica, editar revistas e bol
 
 V - organizar publicações com os resultados de suas ações;
 
-VI - manter intercâmbios e convênios com instituições de ensino, órgãos públicos e entidades cuja atuação guarde afi nidade com as atribuições institucionais da Defensoria Pública do Estado, inclusive com órgãos de ensino e formação das demais carreiras jurídicas;
+VI - manter intercâmbios e convênios com instituições de ensino, órgãos públicos e entidades cuja atuação guarde afinidade com as atribuições institucionais da Defensoria Pública do Estado, inclusive com órgãos de ensino e formação das demais carreiras jurídicas;
 
 VII - manter biblioteca atualizada, efetuando o tombamento e classificação de livros, revistas, impressos, documentos, arquivos eletrônicos e eletromagnéticos que componham seu acervo ;
 
@@ -491,7 +491,7 @@ XI - Defensor Público-Coordenador do CAEP;
 
 XII - Defensor Público-Secretário de Execução." (NR)
 
-"Art. 55. O ingresso na carreira de Defensor Público do Estado far- se-á no cargo de Defensor Público do Estado de Categoria Inicial - DP-1, mediante aprovação em concurso público de provas e títulos, regulamentado pelo Conselho Superior, com a participação da Ordem dos Advogados do Brasil.
+"Art. 55. O ingresso na carreira de Defensor Público do Estado far-se-á no cargo de Defensor Público do Estado de Categoria Inicial - DP-1, mediante aprovação em concurso público de provas e títulos, regulamentado pelo Conselho Superior, com a participação da Ordem dos Advogados do Brasil.
 
 **Parágrafo único.** Sempre que se entender necessano, havendo cargos vagos e com disponibilidade orçamentária, proceder-se-á à abertura de concurso, pelo Conselho Superior, observadas as seguintes regras e procedimentos:
 

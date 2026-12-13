@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003001
 
-Divulga procedimentos relacionados com a obtencao de certificados di- gitais para operacao no ambito do Sistema de Pagamentos Brasileiro - SPB.
+Divulga procedimentos relacionados com a obtencao de certificados digitais para operacao no ambito do Sistema de Pagamentos Brasileiro - SPB.
 
 Com base no que determina o art.3o. do Decreto 3.996, de 31 de outubro de 2001, comunicamos que os certificados digitais para o Sistema de Pagamentos Brasileiro - SPB deverao ser obtidos junto a a Autoridade Certificadora - AC credenciada pela Infra-Estrutura de Chaves Publicas Brasileira - ICP - Brasil.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR VALDI
 fonte: "https://sapl.campinas.sp.leg.br/norma/8483"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8483/8483_texto_integral.pdf"
 sha256_fonte: "258114d375b259eacf634159f4573f833da0d5f470599df7ad2eefe3ad5b6024"
-sha256_texto: "4ed2c3ab0756335507f5cd7073da1ca727507fbac23ffb4c2c13336ca0a9caf4"
+sha256_texto: "54b9cf4181245588509d2e9f414ceb9a79b327bdb7ff8385183c4bafaa15fe39"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº. 12.346 DE 01 DE SETEMBRO DE 2005 DETERMINA AO PODER EXECUTIVO, ATRAVÉS
 
 A Câmara Municipal aprovou e eu, seu Presidente, Dário Saadi, promulgo, nos termos do §5º do art. 51 da Lei Orgânica do Município, a seguinte lei:
 
-**Art. 1º** ­ Fica o Poder Executivo obrigado, através da Secretaria de Cultura, Esportes e Lazer, destinar no mínimo 15% (quinze por cento), da programação musical diária da Rádio Educativa FM 101, 9, espaço para divulgação e apresentação de músicas de artistas, oriundos e ou residentes na cidade de Campinas.
+**Art. 1º** - Fica o Poder Executivo obrigado, através da Secretaria de Cultura, Esportes e Lazer, destinar no mínimo 15% (quinze por cento), da programação musical diária da Rádio Educativa FM 101, 9, espaço para divulgação e apresentação de músicas de artistas, oriundos e ou residentes na cidade de Campinas.
 
-**Art. 2º** ­ Deverá o Poder Executivo regulamentar a presente Lei, no que couber.
+**Art. 2º** - Deverá o Poder Executivo regulamentar a presente Lei, no que couber.
 
-**Art. 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 01 de setembro de 2005 DÁRIO SAADI Presidente Autoria: Vereador Valdir Terrazan
+**Art. 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 01 de setembro de 2005 DÁRIO SAADI Presidente Autoria: Vereador Valdir Terrazan
 
 PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS AOS 1º DE SETEMBRO DE 2005.
 

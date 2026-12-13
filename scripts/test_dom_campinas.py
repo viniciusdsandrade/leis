@@ -128,6 +128,49 @@ class Recorte(unittest.TestCase):
         self.assertTrue(motivo.startswith("epígrafe com o número e a data"), motivo)
 
 
+class FolhaDoJornal(unittest.TestCase):
+    QUADRO = ("                EXPEDIENTE\n  O Diário Oficial do Município de Campinas (Lei Nº 2.819/63)\n   é uma publicação da Prefeitura Municipal de "
+              "Campinas\n\n     CONTEÚDO\nO conteúdo publicado é de inteira responsabilidade das Secretarias.\n"
+              "  Recebimento de conteúdo para publicação até as 17 horas do dia anterior.\n")
+
+    def test_quadro_de_expediente_no_pe_da_coluna_sai_e_a_frase_continua(self):
+        antes, depois = DECRETO.split("Artigo 2º", 1)
+        texto, _, motivo = d.recortar([(1, antes + "Artigo 2º - O cadastro de mobilização da\n" + self.QUADRO),
+                                       (1, "Rede de Alerta de Desastres.\nArtigo 2º" + depois + NOTA)], NORMA)
+        self.assertIsNone(motivo)
+        self.assertNotIn("EXPEDIENTE", texto)
+        self.assertIn("cadastro de mobilização da\nRede de Alerta", texto)
+
+    def test_secao_de_expediente_da_secretaria_nao_e_o_quadro(self):
+        self.assertIsNone(d.EXPEDIENTE.search("EXPEDIENTE\nDespachos do Secretário\n" + self.QUADRO.replace("EXPEDIENTE", "AVISO")))
+
+    def test_coluna_que_termina_frase_abre_paragrafo(self):
+        for antes, depois, segue in (("provenientes da anula-", "ção parcial", True), ("de 20", "de dezembro de 2018.", True),
+                                     ("e na sua publicação.", "Artigo 3º - Este", False), ("no uso das atribuições", "I - elaborar", False),
+                                     ("PEDRO SERAFIM", "Prefeito Municipal", False), ("a área de 5,00m.", "Confrontantes:", False)):
+            with self.subTest(antes=antes):
+                self.assertEqual(d.segue_na_proxima_coluna(antes, depois), segue)
+
+    def test_metade_do_titulo_do_jornal_sai(self):
+        lido = "o Oficial\nde julho de 2023          Prefeitura Municipal de Campinas\n   www.campinas.sp.gov.br\nde julho de 2018   www.campinas.sp.gov.br\nArt. 1º"
+        self.assertEqual(d.sem_cromo(lido), "Art. 1º")
+
+    def test_anexo_do_sapl(self):
+        class Pagina:
+            paginas = {1: (595, 842, [], "Campinas, segunda-feira, 10 de dezembro de 2012")}
+        original = d.avaliar
+        try:
+            for corpo, retido in (("**Art. 1º** nos termos do Anexo Único deste Decreto.", True), ("**Art. 1º** ok", False),
+                                  ("**Art. 1º** nos termos do Anexo Único deste Decreto.\n\nANEXO ÚNICO\n\nTabela", False)):
+                d.avaliar = lambda *_: (None, corpo, 1, False)
+                with self.subTest(corpo=corpo):
+                    self.assertEqual(bool(d.avaliar_anexo(Pagina, NORMA, {})[0]), retido)
+            Pagina.paginas = {1: (595, 842, [], "Decreto Nº 23.733 Texto somente para consulta. Campinas, sexta-feira, 17 de janeiro de 2025")}
+            self.assertIn("não é página", d.avaliar_anexo(Pagina, NORMA, {})[0])
+        finally:
+            d.avaliar = original
+
+
 class Conversao(unittest.TestCase):
     def test_quadro_vira_bloco_preformatado_e_prosa_sem_hifenizacao(self):
         texto, _, _ = d.recortar([(1, DECRETO + NOTA)], NORMA)

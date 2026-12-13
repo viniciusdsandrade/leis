@@ -279,11 +279,11 @@ Nesse contexto, o Índice Herfindahl-Hirschman (HHI) pode ser utilizado para o c
 
 De acordo com o Guia de Análise de Atos de Concentração Horizontal, emitido pelo Conselho Administrativo de Defesa Econômica (CADE), os mercados são classificados da seguinte forma:
 
- Não concentrados: HHI abaixo de 1500 pontos;
+• Não concentrados: HHI abaixo de 1500 pontos;
 
- Moderadamente concentrados: HHI entre 1.500 e 2.500 pontos; e
+• Moderadamente concentrados: HHI entre 1.500 e 2.500 pontos; e
 
- Altamente concentrados: HHI acima de 2.500.
+• Altamente concentrados: HHI acima de 2.500.
 
 No caso em análise, o índice HHI foi calculado de forma mais ampla, em relação à origem China foi realizada a abertura por produtor/exportador, dada a fragmentação das exportações dessa origem. No caso da Coreia do Sul, foi realizada a abertura por produtores/exportadores investigados e não investigado (Ssangyong). Para os demais países, não se observou a necessidade de abertura por produtor/exportador, dada [CONFIDENCIAL] , conforme abaixo:
 
@@ -393,13 +393,13 @@ Em suma, o cenário de importações indica que, por mais que existam possíveis
 
 Sendo assim, considerando o quanto exposto, conclui-se em termos da oferta internacional, para fins da avaliação final de interesse público, que:
 
- Considerando os dados de exportações, em termos de valor de venda, China e Coreia do Sul representam cerca de 37,1 % das exportações mundiais, outras origens como Alemanha e Hong Kong também se posicionam representam 19,8% das exportações mundiais. Outras origens como Japão e Estados Unidos da América também se posicionam entre os principais exportadores mundiais. Deve-se ressaltar que, entre as origens não gravadas, Estados Unidos da América, com perfil exportador bem definido com base no saldo entre exportações e importações, se destacam em relação à Alemanha e Japão com exportações com volume mais significativo para o Brasil.
+• Considerando os dados de exportações, em termos de valor de venda, China e Coreia do Sul representam cerca de 37,1 % das exportações mundiais, outras origens como Alemanha e Hong Kong também se posicionam representam 19,8% das exportações mundiais. Outras origens como Japão e Estados Unidos da América também se posicionam entre os principais exportadores mundiais. Deve-se ressaltar que, entre as origens não gravadas, Estados Unidos da América, com perfil exportador bem definido com base no saldo entre exportações e importações, se destacam em relação à Alemanha e Japão com exportações com volume mais significativo para o Brasil.
 
- Considerando os preços médios de exportação, as origens China e Coreia do Sul representaram preços, respectivamente, 47,6% e 6,7% inferiores à média mundial dos principais exportadores. Observa-se que origens relevantes na exportação mundial se apresentam com preços superiores ao preço médio mundial, com destaque para Alemanha (182,7%), Estados Unidos (57,2%) e Hong Kong (95,0%).
+• Considerando os preços médios de exportação, as origens China e Coreia do Sul representaram preços, respectivamente, 47,6% e 6,7% inferiores à média mundial dos principais exportadores. Observa-se que origens relevantes na exportação mundial se apresentam com preços superiores ao preço médio mundial, com destaque para Alemanha (182,7%), Estados Unidos (57,2%) e Hong Kong (95,0%).
 
- Considerando os dados das importações brasileiras de P1 a P11, em termos de volume, verifica-se que as origens mesmo gravadas continuam sendo as fontes mais expressivas de importação, com cerca de [CONFIDENCIAL]% das importações em todo o período e de [CONFIDENCIAL]%, após o período de aplicação das medidas antidumping (P7 a P11). Por outro lado, constata-se, de P1 a P11, a participação média nas importações brasileiras de [CONFIDENCIAL]% dos Estados Unidos e de [CONFIDENCIAL]% da Coreia do Sul (não investigada) e, no período de, após aplicação do direito antidumping definitivo de P7 a P11, de [CONFIDENCIAL]% e de [CONFIDENCIAL]%, respectivamente.
+• Considerando os dados das importações brasileiras de P1 a P11, em termos de volume, verifica-se que as origens mesmo gravadas continuam sendo as fontes mais expressivas de importação, com cerca de [CONFIDENCIAL]% das importações em todo o período e de [CONFIDENCIAL]%, após o período de aplicação das medidas antidumping (P7 a P11). Por outro lado, constata-se, de P1 a P11, a participação média nas importações brasileiras de [CONFIDENCIAL]% dos Estados Unidos e de [CONFIDENCIAL]% da Coreia do Sul (não investigada) e, no período de, após aplicação do direito antidumping definitivo de P7 a P11, de [CONFIDENCIAL]% e de [CONFIDENCIAL]%, respectivamente.
 
- Considerando os preços médios das importações brasileiras, observa-se que os preços das origens gravadas foram sempre inferiores às demais origens não gravadas em todo o período de análise (P1 a P11). Destaca-se que China, a principal origem exportadora, em termos de volume ao Brasil, pratica os menores preços de importação de imãs de ferrite.
+• Considerando os preços médios das importações brasileiras, observa-se que os preços das origens gravadas foram sempre inferiores às demais origens não gravadas em todo o período de análise (P1 a P11). Destaca-se que China, a principal origem exportadora, em termos de volume ao Brasil, pratica os menores preços de importação de imãs de ferrite.
 
 Por fim, em termos de oferta internacional, as origens gravadas representam importantes players exportadores mundiais. Destaca-se que a China, mesmo sendo uma origem gravada, continua a ser o principal ofertante internacional no Brasil, enquanto Coreia do Sul elevou sua participação nas importações de forma mais recente.
 
@@ -633,15 +633,15 @@ Na avaliação final dos impactos a jusante, é necessário analisar se o impact
 
 Em suas respostas ao Questionário de Interesse Público, foram apresentadas as participações de imãs de ferrite no custo de produção dos produtos afetados, conforme as alegações das partes interessadas:
 
-Segundo os produtores nacionais, de acordo com informações de mercado, o ímã de ferrite em forma de segmento (arco) representaria menos de 5,5% do custo total dos insumos utilizados na fabricação de motores de corrente contínua. Ou seja, considerando o mark-up calculado para o preço de venda do motor, o ímã de ferrite representaria menos de 4% do preço de venda do motor.
+•Segundo os produtores nacionais, de acordo com informações de mercado, o ímã de ferrite em forma de segmento (arco) representaria menos de 5,5% do custo total dos insumos utilizados na fabricação de motores de corrente contínua. Ou seja, considerando o mark-up calculado para o preço de venda do motor, o ímã de ferrite representaria menos de 4% do preço de venda do motor.
 
- Segundo o consumidor Denso, foram estimados os seguintes percentuais com base nas pastilhas de ferrite utilizadas em seus processos produtivos em seus produtos acabados.
+• Segundo o consumidor Denso, foram estimados os seguintes percentuais com base nas pastilhas de ferrite utilizadas em seus processos produtivos em seus produtos acabados.
 
 <table><tr></tr><tr><td><p>Imãs de Ferrite</p></td><td><p>2014</p></td><td><p>2015</p></td><td><p>2016</p></td><td><p>2017</p></td><td><p>2018</p></td><td><p>2019</p></td><td><p>Média</p></td></tr><tr><td><p>Nacional</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr><tr><td><p>Importado</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td><td><p>[CONF]</p></td></tr></table>
 
-Em relação ao consumidor Embraco, os dados de evolução de custos produção corroborariam a magnitude do impacto da medida antidumping para a produção de compressores. O aumento do custo unitário de aquisição de imã foi de [CONFIDENCIAL] % entre 2012 (R$ [CONFIDENCIAL]) e 2019 (R$ [CONFIDENCIAL]). Com isso, a participação do custo de ímã na composição total do custo de produção de compressores em 2019 mais que dobrou no período - de [CONFIDENCIAL]% para [CONFIDENCIAL] %.
+•Em relação ao consumidor Embraco, os dados de evolução de custos produção corroborariam a magnitude do impacto da medida antidumping para a produção de compressores. O aumento do custo unitário de aquisição de imã foi de [CONFIDENCIAL] % entre 2012 (R$ [CONFIDENCIAL]) e 2019 (R$ [CONFIDENCIAL]). Com isso, a participação do custo de ímã na composição total do custo de produção de compressores em 2019 mais que dobrou no período - de [CONFIDENCIAL]% para [CONFIDENCIAL] %.
 
-A empresa Valeo repisou argumentação inicial que, em caso de falta desse insumo, os custos de eventual parada de produção da VALEO para a cadeia automotiva seriam estimados em [CONFIDENCIAL]por minuto de parada da linha das montadoras, muito embora, sem metodologia de aferição do montante.
+•A empresa Valeo repisou argumentação inicial que, em caso de falta desse insumo, os custos de eventual parada de produção da VALEO para a cadeia automotiva seriam estimados em [CONFIDENCIAL]por minuto de parada da linha das montadoras, muito embora, sem metodologia de aferição do montante.
 
 Ressalte-se que não foram apresentados pelas partes interessadas modelos ou estimativas de impacto a cadeia jusante com o cenário de ausência dos direitos antidumping às origens gravadas, nem metodologias de repasse de custos em seus produtos.
 
@@ -675,45 +675,45 @@ Em relação ao preço do produto ofertado, as simulações revelaram que o índ
 
 Do exposto, após a análise dos elementos até então acostado aos autos, para fins de avaliação final de interesse público, nota-se que:
 
- O produto em análise é considerado insumo para vários setores, incluindo produção de motores de corrente contínua com utilização em veículos automotivos, em grupo de compressores elétricos (refrigeração), ou seja, no setor de máquinas e equipamentos.
+• O produto em análise é considerado insumo para vários setores, incluindo produção de motores de corrente contínua com utilização em veículos automotivos, em grupo de compressores elétricos (refrigeração), ou seja, no setor de máquinas e equipamentos.
 
- Sob a perspectiva da demanda e da oferta, as informações acostadas aos autos indicam não haver substitutos de ímãs de ferrite.
+• Sob a perspectiva da demanda e da oferta, as informações acostadas aos autos indicam não haver substitutos de ímãs de ferrite.
 
- No período de P1 a P10, o mercado, apesar de apresentar uma tendência de queda nos índices de concentração, manteve-se em patamares de altamente concentrado. Houve redução significativa apenas em P11, quando a Supergauss, de fato, assume posição relevante no mercado brasileiro.
+• No período de P1 a P10, o mercado, apesar de apresentar uma tendência de queda nos índices de concentração, manteve-se em patamares de altamente concentrado. Houve redução significativa apenas em P11, quando a Supergauss, de fato, assume posição relevante no mercado brasileiro.
 
- Entre as origens gravadas, está o principal exportador global, a China. Do ponto de vista do valor exportado mundialmente, há outras origens que podem ser consideradas alternativas, tais como: Alemanha, Hong Kong, Japão ou Estados Unidos. Contudo, tais origens alternativas em termos de exportação mundial se apresentam com preços superiores ao preço médio mundial.
+• Entre as origens gravadas, está o principal exportador global, a China. Do ponto de vista do valor exportado mundialmente, há outras origens que podem ser consideradas alternativas, tais como: Alemanha, Hong Kong, Japão ou Estados Unidos. Contudo, tais origens alternativas em termos de exportação mundial se apresentam com preços superiores ao preço médio mundial.
 
- Mesmo após a aplicação do direito antidumping provisório em 29 de outubro de 2014 e do direto antidumping definitivo em 04 de maio de 2015, as importações de ímãs de ferrite em formato de segmento (arco) originárias da China e da Coreia do Sul investigada continuaram sendo as mais expressivas fontes das importações totais brasileiras.
+• Mesmo após a aplicação do direito antidumping provisório em 29 de outubro de 2014 e do direto antidumping definitivo em 04 de maio de 2015, as importações de ímãs de ferrite em formato de segmento (arco) originárias da China e da Coreia do Sul investigada continuaram sendo as mais expressivas fontes das importações totais brasileiras.
 
- Os preços das origens gravadas foram inferiores às origens não gravadas em todo o período de análise (P1 a P11). Destaca-se que China, a principal fonte das importações brasileiras, pratica os menores preços de importação de imãs de ferrite.
+• Os preços das origens gravadas foram inferiores às origens não gravadas em todo o período de análise (P1 a P11). Destaca-se que China, a principal fonte das importações brasileiras, pratica os menores preços de importação de imãs de ferrite.
 
- Não há outras medidas de defesa comercial aplicadas às importações brasileiras de ímãs de ferrite em formato de arco proveniente de outras origens, além de China e Coreia do Sul.
+• Não há outras medidas de defesa comercial aplicadas às importações brasileiras de ímãs de ferrite em formato de arco proveniente de outras origens, além de China e Coreia do Sul.
 
- Não foram identificadas medidas de defesa comercial aplicadas neste produto no mundo.
+• Não foram identificadas medidas de defesa comercial aplicadas neste produto no mundo.
 
- A alíquota do Imposto de Importação se manteve em 16%, mais alta que a cobrada por 95,3% dos países que reportaram suas alíquotas à OMC.
+• A alíquota do Imposto de Importação se manteve em 16%, mais alta que a cobrada por 95,3% dos países que reportaram suas alíquotas à OMC.
 
- Dentre os países aos quais foram concedidas preferências tarifárias, nenhum é fonte relevante para as importações.
+• Dentre os países aos quais foram concedidas preferências tarifárias, nenhum é fonte relevante para as importações.
 
- Considerando a aplicação do direito antidumping provisório como marco inicial, a medida está em vigor há aproximadamente cinco anos e quatro meses.
+• Considerando a aplicação do direito antidumping provisório como marco inicial, a medida está em vigor há aproximadamente cinco anos e quatro meses.
 
- Não foram identificados elementos que apontem a existência de outras barreiras não tarifárias aplicadas aos ímãs de ferrite em formato de segmento.
+• Não foram identificados elementos que apontem a existência de outras barreiras não tarifárias aplicadas aos ímãs de ferrite em formato de segmento.
 
- A verificação in loco constatou a desativação do parque fabril da Ugimag em conjunto com a não utilização das retíficas, o que retrata uma possível incerteza quanto à produção de ímãs de ferrite, inclusive com estoques não comercializados para outras empresas.
+• A verificação in loco constatou a desativação do parque fabril da Ugimag em conjunto com a não utilização das retíficas, o que retrata uma possível incerteza quanto à produção de ímãs de ferrite, inclusive com estoques não comercializados para outras empresas.
 
- Em que pese a elevação na penetração da Supergauss no mercado brasileiro no período recente de janeiro a julho de 2019, não há elementos que garantam que a empresa consiga abastecer por si o mercado brasileiro, pois, como ela própria reconhece, há necessidade da presença da Ugimag no fluxo produtivo para garantia de abastecimento nacional.
+• Em que pese a elevação na penetração da Supergauss no mercado brasileiro no período recente de janeiro a julho de 2019, não há elementos que garantam que a empresa consiga abastecer por si o mercado brasileiro, pois, como ela própria reconhece, há necessidade da presença da Ugimag no fluxo produtivo para garantia de abastecimento nacional.
 
- Não há elementos que indiquem eventual abuso de poder de mercado por parte da oferta nacional, incluindo indústria doméstica e outro produtor nacional, em termos de preços.
+• Não há elementos que indiquem eventual abuso de poder de mercado por parte da oferta nacional, incluindo indústria doméstica e outro produtor nacional, em termos de preços.
 
- Não há argumentos definitivos sobre dificuldade de abastecimento em termos de qualidade.
+• Não há argumentos definitivos sobre dificuldade de abastecimento em termos de qualidade.
 
- Não foram trazidos argumentos específicos sobre variedade do produto.
+• Não foram trazidos argumentos específicos sobre variedade do produto.
 
- As simulações de impactos mostram que a retirada das medidas antidumping em vigor ocasionaria a queda de preços entre -14,3% e -1,7% nos produtos vendidos pelas produtoras nacionais, fazendo com que elas tivessem perda de excedente de, aproximadamente, US$ 200 mil e a arrecadação tarifária perda de US$ 2,18 milhões. Por outro lado, haveria elevação de bem-estar para os consumidores no valor de US$ 4,63 milhões, resultando em um bem-estar líquido total positivo no montante de US$ 2,25 milhões.
+• As simulações de impactos mostram que a retirada das medidas antidumping em vigor ocasionaria a queda de preços entre -14,3% e -1,7% nos produtos vendidos pelas produtoras nacionais, fazendo com que elas tivessem perda de excedente de, aproximadamente, US$ 200 mil e a arrecadação tarifária perda de US$ 2,18 milhões. Por outro lado, haveria elevação de bem-estar para os consumidores no valor de US$ 4,63 milhões, resultando em um bem-estar líquido total positivo no montante de US$ 2,25 milhões.
 
- Não foram obtidos elementos que pudessem ajudar a estimar, especificamente, o impacto da medida sobre a cadeia a montante.
+• Não foram obtidos elementos que pudessem ajudar a estimar, especificamente, o impacto da medida sobre a cadeia a montante.
 
- As simulações revelaram que o índice de preço total para ímãs de ferrite, com base nas importações e nas operações nacionais, apresentaria queda estimada entre 35,3% a 26,0%.
+• As simulações revelaram que o índice de preço total para ímãs de ferrite, com base nas importações e nas operações nacionais, apresentaria queda estimada entre 35,3% a 26,0%.
 
 Com base nos elementos acima, constata-se que a permanência das medidas antidumping em vigor traz impactos severos na oferta do produto no mercado interno, prejudicando a dinâmica do mercado nacional.
 

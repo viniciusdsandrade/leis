@@ -55,7 +55,7 @@ CNPJ/CPF: 03.627.794/0001-06
 
 Processo: 01400019369202511
 
-Cidade: ChapecÃ³ - SC;
+Cidade: Chapecó - SC;
 
 Valor Aprovado: R$ 392.497,60
 
@@ -1721,7 +1721,7 @@ Resumo do Projeto: Doação de acervo de livros, adereços teatrais, livros digi
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
-253827 - Coletânea de Tiras em Quadrinhos com ZÃ© Louquinho & Urubunaldo.
+253827 - Coletânea de Tiras em Quadrinhos com Zé Louquinho & Urubunaldo.
 
 WILSON GANDOLPHO
 

@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B.
 
 LEI NA 1-148, DE ZU DE FEVEREIRO DE 1955. Abre crédito especial para fina que especifica.
 
-O Presidente da Assembléia faz saber que o Poder le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica aberto o credito especial de @'reve\*+ 16.210,90 (dezesseis n11, duzentos e des cruselros e noventa conta- vos), destinado ao pagamento do aumento de subvenção conoedido pela Lel n° 601, de 7 de Novembro de 1951, ao Instituto Datilográfico"An tenor Navarro", desta Capital, referente aos exercielos de 1951 a 1954•
 

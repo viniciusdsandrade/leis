@@ -57,7 +57,7 @@ nro:' ::i: · i c1;l.c~ (':: de "osto "rilof,étrico !la 2::J !.
 
 Al 2.goa Gri!"'1do-Al~.;: cj.11l"10. 0 a L.:tf.o.3. de C,')l1~-:ff s tl~la; d~=!.{, vão, por e.§. sa 0 !3t:racl::-. , 2.té :-'.lc .-.''1çD.r o n:"'.r'co n Q l~, nc intersecçã o do caJ"'1i nho , A . ' de trapo de 1'Oi11: 0 AleGre o Túua ; se p;t1Cn , p or esse CtlJi ).nho, ate o
 
-, r rco n O G (d e hl n~ oa nr[\~de ), co Jocrdo no lu ~nr Tau&, onde o refe- rido ca"' inl1o CI'llzn ê. 11!1:1o'1 de cum iada d a Serra dos '1ois, lugar onde se ext~cmen os r,l:nic{pios de Gu nr ::tbira , Al?(': o '-' Gr ande e Araia I b ) - Cor-. o ,'1.1 nic{pio de Areia, tên infc io no marco
+, r rco n O G (d e hl n~ oa nr[\~de ), co Jocrdo no lu ~nr Tau&, onde o referido ca"' inl1o CI'llzn ê. 11!1:1o'1 de cum iada d a Serra dos '1ois, lugar onde se ext~cmen os r,l:nic{pios de Gu nr ::tbira , Al?(': o '-' Gr ande e Araia I b ) - Cor-. o ,'1.1 nic{pio de Areia, tên infc io no marco
 
 nO 6 (el e Alacoa Gr a nde), cclocndo no lus,-, r denof"ina do Taua, a mar- , . , , , A ~ern do c aJni nl10 de tropa d e J'aua a Lonto Aleere, onde esse caminho cruza a linlle. de cU!TIi ada d::t Serr n d os Bois; sC Gue!". , pe l a r eferida li nha de ClJJ1l.p.rlQ , )leIa vcrt"nte e 1')01' 1l~ nlj.nhame nto que atravessa o ri.o T<~u5. e alca;l ';" o rmrco n O 13 (d e Arei,, ), no j::nfl~'!1.h.o pé de Ser. ,\_., .... o, , !"I c. O ...,-,. ..J
 
@@ -77,7 +77,7 @@ t c. · g do n :'X' c o n O 10 ( rio A re i~), c o "' oC í~ (1 0 a :'w.r ccr. d
 
 pio de Gu o. r a ~ ) i r a; s e rrU6E , er ! li nha. r e t :-~ , 2.t e a.lc nnç.?r n. linha de ct1r~ i D.cl .:'. d a Serr e. d a Gan e lei r 8. , da i con tl n1.1ando, por e!; f,[' cuminda,
 
-at e él pontn Sudoe s t e de ~;e l"j:'u el o Cap i1:' , e1'1 ou t ro a lj. nh mJ~ cnto re- to; !1 r o ~,: s t;r:u or!l , ~)e l n c pr·J. :~t1C'. d ('ss::~ s c r r u , o. té atine; ir o seu y'd co l"" is a l to .
+at e él pontn Sudoe s t e de ~;e l"j:'u el o Cap i1:' , e1'1 ou t ro a lj. nh mJ~ cnto reto; !1 r o ~,: s t;r:u or!l , ~)e l n c pr·J. :~t1C'. d ('ss::~ s c r r u , o. té atine; ir o seu y'd co l"" is a l to .
 
 Art . 2 Q - S n '1l'a nto :1n o so v r rific a rem as eleiçees
 

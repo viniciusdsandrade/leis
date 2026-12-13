@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/36312"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36312/36312_texto_integral.pdf"
 sha256_fonte: "4f930182ae335527836f6e84b6f89a68727483ef51f35ab27717f5c6aac490c6"
-sha256_texto: "a83b7fe1e2463734c8a8b6d289b83dc5a0c87f148ea6f14f8f89402fc5342835"
+sha256_texto: "01a84940b1dbfb7c706a853f3a941ce7484a9941aa379cca6c12bac64c26ef53"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo a seg
 
 **Art. 1º** - O parágrafo único do artigo 96 da Resolução n. 842, de 18 de dezembro de 2009, passa ter a seguinte redação: "Art. 96 -....................
 
-**Parágrafo único** - A fi xação de que trata o caput dos artigos 95 e 96 deverá ser feita até a data de realização das eleições municipais."
+**Parágrafo único** - A fixação de que trata o caput dos artigos 95 e 96 deverá ser feita até a data de realização das eleições municipais."
 
 **Art. 2º** . - Esta Resolução entra em vigor na data de sua publicação.
 

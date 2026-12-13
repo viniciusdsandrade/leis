@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6.048 , de 10 de maio de 19 95
 
-Reconhece de Utilidade Pública a Associação de Proteção à Materni- dade e a Infância de São José do Sabogi.
+Reconhece de Utilidade Pública a Associação de Proteção à Maternidade e a Infância de São José do Sabogi.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancwno a seguinte Lei:
 
-Art. lQ - Fica reconhecido de Utilidade Pública a As- sociação de Proteção à Maternidade e a Infância de São José do Sabo- gi, neste Estado.
+Art. lQ - Fica reconhecido de Utilidade Pública a Associação de Proteção à Maternidade e a Infância de São José do Sabo- gi, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogadas as disposições em contrário.
 

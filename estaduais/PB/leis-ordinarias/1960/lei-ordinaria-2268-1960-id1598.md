@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA de 1960
 
 LEI N. 2.268 de 15 de Julho Autoriza a abertura do cre dito especial de Cr$ 1.342.999,90 para o fim que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de G$ 1.342.999,90 (hum milhão tre - zentos e quarenta e dois mil, novecentos e noventa e nove cruzei ros e noventa centavos), destinado a ocorrer ao pagamento, à Ca- sa da Moeda, do Ministério da Fazenda, da despesa proveniente da confecção de estampilhas do imposto sôbre vendas e consigna ções e impôsto do sêlo do Estado, compreendendo os trabalhos de Gravu ra, galvanoplastia e impressão.
+**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de G$ 1.342.999,90 (hum milhão tre - zentos e quarenta e dois mil, novecentos e noventa e nove cruzei ros e noventa centavos), destinado a ocorrer ao pagamento, à Casa da Moeda, do Ministério da Fazenda, da despesa proveniente da confecção de estampilhas do imposto sôbre vendas e consigna ções e impôsto do sêlo do Estado, compreendendo os trabalhos de Gravu ra, galvanoplastia e impressão.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêmo do Estado da Paraíba, em João Pessoa, 15 de Julho de 1960; 72º da Proclamação da República.
 

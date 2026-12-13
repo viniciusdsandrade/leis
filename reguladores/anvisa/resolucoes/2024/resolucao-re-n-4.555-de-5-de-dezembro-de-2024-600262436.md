@@ -105,7 +105,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.517589/2013-30 / 332520009</p>
   <p class="dou-paragraph" >330 - REG. SANEANTES - Modificação de Fórmula de Produto / 1394084/24-2</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >SAYOZYME 3</p>
   <p class="dou-paragraph" >25351.069381/2014-13 / 346280007</p>
   <p class="dou-paragraph" >330 - REG. SANEANTES - Modificação de Fórmula de Produto / 0393297/23-3</p>

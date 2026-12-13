@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1969"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/1991/1969/elo_001.1991.pdf"
 sha256_fonte: "39ec7d8988c7507cf05083f362b4c640034685eb89148000ca37e9875107da4d"
-sha256_texto: "f137e6570efbcfac1a08e4eb6f7b219b67b77feee5dbbbeedf9f6673ca948758"
+sha256_texto: "942e85843079d15e433a14fe1ab78266298e918d8e79f20bfede3a574df44d2d"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,7 @@ Emenda:
 
 I - Cinco membros representando o municipio, indicados pelo Poder Exe cutivo: a. Gabinete do Prefeito; b. Secretaria Municipal de Saúde e Ação Comunitária; c. Secretaria Municipal de Educaçao e Cultura; d. Ol representante das instituiçoes que atuam junto a Criança e o A dolescente; e. Secretaria Municipal de Finanças.
 
-II - Cinco membros indicados pelas seguintes organizações representati- va da participação popular: a. Ol representante dos sindicatos legalmente instituidos, escolhidos' em assembléia mediante edital expedido pelo Chefe do Poder Executivo; b. 01 representante dos Conselhos Comunitarios legalmente instituidos, a ser escolhido em assembleia convocada pelo Chefe do Poder Executivo, mediante' edital; c. representante da Igreja Católica; d. representante das Igrejas Evangelicas; e. representante das instituições educacionais não governamentais, le galmente reconhecidas, que atuam junto a Criança e o Adolescente.
+II - Cinco membros indicados pelas seguintes organizações representativa da participação popular: a. Ol representante dos sindicatos legalmente instituidos, escolhidos' em assembléia mediante edital expedido pelo Chefe do Poder Executivo; b. 01 representante dos Conselhos Comunitarios legalmente instituidos, a ser escolhido em assembleia convocada pelo Chefe do Poder Executivo, mediante' edital; c. representante da Igreja Católica; d. representante das Igrejas Evangelicas; e. representante das instituições educacionais não governamentais, le galmente reconhecidas, que atuam junto a Criança e o Adolescente.
 
-**Art. 2º** - Esta Emenda entrará em vigor na data de sua promulgação, re- vogadas as disposiçoes em contrario. Câmara Municipal de Currais Novos-RN, em 16 de agosto de 1991.
+**Art. 2º** - Esta Emenda entrará em vigor na data de sua promulgação, revogadas as disposiçoes em contrario. Câmara Municipal de Currais Novos-RN, em 16 de agosto de 1991.
 

@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "834423c4343e354609e9fd75672ebaf990dc2bab6a3b70d71fd503d164f6cc12"
-sha256_texto: "c396bbfd7e5d0ab210f3efa26aa5c7b6e2e5887adc0ba1938d06d5ff3b98025c"
+sha256_texto: "6b13c138c18991400626ab2386f348b217d1a7a810a3eb9d4c0178dfbdb30325"
 publicacao: "DOM nº 7608 de 27/03/2020"
 data_publicacao: 2020-03-27
 codigo_identificador: "DOM-7608-LO-9516"
@@ -28,7 +28,7 @@ LEI Nº 9.516 /2020 Institui o Dia Municipal do Samba Junino, a ser comemorado, 
 
 **Art. 1º** Fica instituído o Dia Municipal do Samba Junino, a ser comemorado, anualmente, no dia 17 de abril.
 
-**Art. 2º** As comemorações alusivas à data farão parte do Calendário Oﬁcial de Eventos do Município de Salvador e poderão ser destacadas com programas sociais e educativos, destinados a difundir informações e orientações que conscientizem a sociedade sobre essa importante manifestação cultural baiana.
+**Art. 2º** As comemorações alusivas à data farão parte do Calendário Oficial de Eventos do Município de Salvador e poderão ser destacadas com programas sociais e educativos, destinados a difundir informações e orientações que conscientizem a sociedade sobre essa importante manifestação cultural baiana.
 
 **Art. 3º** Esta data será lembrada pela Câmara Municipal de Salvador na primeira Sessão Ordinária que antecipar o dia 17 de abril, em comemoração ao Dia Municipal do Samba Junino de Salvador.
 

@@ -82,5 +82,3 @@ dois cargos de Procurador Regional, código DAS-101, nível 3.
 **JOAQUIM FALCÃO DE MACEDO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

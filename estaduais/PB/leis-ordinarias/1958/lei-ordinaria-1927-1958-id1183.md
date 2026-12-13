@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 1,927 de 29 de Dezembro de 1958. Reconhece como de utilidade pública a Sociedade Paraibana de Educa- ça, mantenedora do Instituto Montesso- ri, e da outras providencias.
+LEI N.º 1,927 de 29 de Dezembro de 1958. Reconhece como de utilidade pública a Sociedade Paraibana de Educa- ça, mantenedora do Instituto Montessori, e da outras providencias.
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida como de utilidade publica a Sociedade Paraibana de Educação, com sede nesta cidade e mantene- dora do Instituto Montessori.
+**Art. 1º** - Fica reconhecida como de utilidade publica a Sociedade Paraibana de Educação, com sede nesta cidade e mantenedora do Instituto Montessori.
 
 **Art. 22** - Fica o Chefe do Poder Executivo autorizado a conceder à Sociedade Paraibana de Educação, uma subvenção anua 1 de $ 48.000,00 (quarenta e oito mi1 cruzeiros), que devera conetar dos futuros orçamentos.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1145"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/508/text"
 sha256_fonte: "9b0e322af88b827c35f53ff449e4428b8dd5ea49746983979915a4bbc2985ad2"
-sha256_texto: "28c242f526734b3253a4e342e69df21234d292235bdb58e48518cd7bcd23593c"
+sha256_texto: "13880a73668d5844cb043e2d4adf744214d1f654be23be7e4fc46505a66b2c0d"
 capturado_em_fonte: "2026-10-27T17:25:01.808534-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -52,5 +52,5 @@ Art. 5º.
 Revogadas as disposições em contrário esta lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 27 de julho de 1970.   Gilson Lamha Prefeito Municipal
+Prefeitura Municipal de Bicas, 27 de julho de 1970.  Gilson Lamha Prefeito Municipal
 

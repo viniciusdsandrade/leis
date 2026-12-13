@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 22407 - PLO 99
 fonte: "https://sapl.campinas.sp.leg.br/norma/14882"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1968/14882/lei_no_3.712-1968.pdf"
 sha256_fonte: "a15200ce240be670e18f3866117160b0cc151a036307fee41b1dee9634df5c9c"
-sha256_texto: "6c8341bccebbaae5dbe2b272e48e5611d370b166c30c3594f118fe1be83a1abf"
+sha256_texto: "3eb03657ea174a6ecb334052a982acfa22a86409fb64ce052ddd493df8a35d9d"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ LEI Nº 3.712, DE 28 DE NOVEMBRO DE 1968
 
 Institui no Município de Campinas o Dia do Silêncio, e dá outras providências.
 
-A Câmara Municipal de Campinas decreta e eu, João Araújo Cunha, seu 1º vice- presidente em exercício, promulgo, nos termos do §2º do artigo 23, da Lei Orgânica dos Municípios e item XIX do artigo 15 do regimento interno, a seguinte Lei:
+A Câmara Municipal de Campinas decreta e eu, João Araújo Cunha, seu 1º vice-presidente em exercício, promulgo, nos termos do §2º do artigo 23, da Lei Orgânica dos Municípios e item XIX do artigo 15 do regimento interno, a seguinte Lei:
 
 **Art. 1º** Fica instituído no Município de Campinas, o dia do silêncio que será comemorado no dia 20 de dezembro de cada ano.
 

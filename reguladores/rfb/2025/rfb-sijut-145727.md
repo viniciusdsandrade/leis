@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145727
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145727/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145727"
-sha256_texto: "5afef90d71b49a1c5f784c3b6f856f49807791d99024a4f2d337f325b4787c93"
+sha256_texto: "be5f2d686d899970823e09b626df3ed1eea571cc219e351b4be1ac156fc05dde"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 141, de 14 de agosto de 2025
@@ -103,7 +103,7 @@ c) os valores recebidos a título de pensão, quando o beneficiário desse rendi
 
 **§ 3º** Para o reconhecimento das isenções de que tratam as alíneas “b” e “c” do inciso II do caput, a moléstia será comprovada mediante laudo pericial emitido por serviço médico oficial da União, dos Estados, do Distrito Federal e dos Municípios, que fixará o prazo de validade do laudo pericial, na hipótese de moléstias passíveis de controle (Lei nº 9.250, de 1995, art. 30, caput, e § 1º).
 
-**§ 4º** As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam- se:
+**§ 4º** As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam-se:
 
 I - aos rendimentos recebidos a partir:
 

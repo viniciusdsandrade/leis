@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003453
 
-Institui os Documentos 27 e 28 do Manual de Crédito Rural - Programa de Garantia da Atividade Agrope- cuária da Agricultura Familiar (Proagro Mais).
+Institui os Documentos 27 e 28 do Manual de Crédito Rural - Programa de Garantia da Atividade Agropecuária da Agricultura Familiar (Proagro Mais).
 
 Em conformidade com as disposições do art. 4º da Resolução nº 3.867, de 10 de junho de 2010, e dos itens 16-1-3 e 16-10-17 do Manual de Crédito Rural (MCR) ficam instituídos os documentos "MCR - DOCUMENTO 27 - Proagro Mais - Declaração do Produtor Emitente da Operação de Crédito de Investimento Rural" e o "MCR - DOCUMENTO 28 - Proagro Mais - Declaração da Instituição Financeira Credora na Operação de Crédito de Investimento Rural".
 

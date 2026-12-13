@@ -295,7 +295,7 @@ XVII - Aplicações Diretas Decorrentes de Operação de Órgãos, Fundos e Enti
 
 **§1.º** A vedação, contida no inciso VI do artigo 159 da Constituição Estadual, não impede a descentralização de créditos orçamentários para execução de ações de responsabilidade da unidade orçamentária descentralizadora, instituída pelo Decreto n. 24.634, de 16 de novembro de 2004.
 
-**§2.º** As operações entre órgãos, fundos e entidades integrantes dos Orçamentos Fiscal e da Seguridade Social, ressalvado o disposto no §1.º, serão executadas, obrigatoriamente, por meio de empenho, liquidação e pagamento, nos termos da Lei n. 4.320, de 17 de março de 1964, utilizando- se a modalidade de aplicação 91.
+**§2.º** As operações entre órgãos, fundos e entidades integrantes dos Orçamentos Fiscal e da Seguridade Social, ressalvado o disposto no §1.º, serão executadas, obrigatoriamente, por meio de empenho, liquidação e pagamento, nos termos da Lei n. 4.320, de 17 de março de 1964, utilizando-se a modalidade de aplicação 91.
 
 **Art. 20.** O Projeto de Lei Orçamentária de 2018, que o Poder Executivo encaminhará à Assembleia Legislativa do Estado do Amazonas, será constituído de:
 

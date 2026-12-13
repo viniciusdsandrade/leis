@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI NỊ 102 Altera os retintos de ca, crivao privativo do Juuzo das ia Fazenda do Estado. A Ascembléa Legislativa do Estado decreta e eu sancciono & lei \*guinte:
 
-**Art. 1°** - O escrivão privalivo do Juizo dos Feitos da Pasanda do Estado passará a perceber os Vencimentos annares de cinco contos e qua- renta mil réis (5:0405000).
+**Art. 1°** - O escrivão privalivo do Juizo dos Feitos da Pasanda do Estado passará a perceber os Vencimentos annares de cinco contos e quarenta mil réis (5:0405000).
 
 **Art. 2°** - - Revogam-se as disposições em contrario. Palacio da Redempção, em João Poseda, 19 de dezembro de 1933. 18° da Proclamação da Republica . Arcemiro de Vigueires. talitro Gomes da Silva

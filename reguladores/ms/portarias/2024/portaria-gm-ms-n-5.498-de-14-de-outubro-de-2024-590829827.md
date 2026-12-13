@@ -77,7 +77,7 @@ XII - um representante da Organização Pan Americana de Saúde - OPAS;
 
 **§ 3º** Os membros do Grupo de Trabalho que se encontrarem no Distrito Federal se reunirão presencialmente, salvo em caso de impossibilidade justificada, ocasião em que poderá haver participação por meio de videoconferência, e os que se encontrarem em outros entes federativos participarão da reunião por meio de videoconferência.
 
-**§ 4º** O Departamento de Saúde Mental, Álcool e outras Drogas prestará o apoio técnico- administrativo necessário ao Grupo de Trabalho.
+**§ 4º** O Departamento de Saúde Mental, Álcool e outras Drogas prestará o apoio técnico-administrativo necessário ao Grupo de Trabalho.
 
 **Art. 5º** O Grupo de Trabalho de que trata esta Portaria deverá, em sua primeira reunião ordinária, eleger por maioria simples, dentre os seus membros, um relator titular e um adjunto para a sistematização de suas propostas.
 

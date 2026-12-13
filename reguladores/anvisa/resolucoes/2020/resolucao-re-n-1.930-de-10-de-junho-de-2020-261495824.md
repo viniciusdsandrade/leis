@@ -383,13 +383,13 @@ AVENTAL MANGA LONGA COM ELASTICO ESBELT
 
 ESTABLISHMENT LABS BRASIL PRODUTOS PARA SAUDE LTDA / 08.290.164/0001-02
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid™
 
 25351.212989/2017-86 / 80588390004
 
 8040 - MATERIAL - Alteração do nome comercial e/ou denominação do código/modelo comercial do produto em registro / 3403299191
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid™
 
 25351.212989/2017-86 / 80588390004
 

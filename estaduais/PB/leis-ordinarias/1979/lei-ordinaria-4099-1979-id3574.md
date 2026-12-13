@@ -21,11 +21,11 @@ LEI N.° 4.099 outubro Reajusta vencimentos, salarios e proventos dos servidores
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os cargos integrantes dos Quadros Permanen - tes do Serviço Civil da Administração Direta do Poder Executivo, da Secre taria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Es- tado terão os respectivos vencimentos reajustados de acordo com as Tabe- las 1, 2 e 3 do Anexo I a esta lei.
+**Art. 19** - Os cargos integrantes dos Quadros Permanen - tes do Serviço Civil da Administração Direta do Poder Executivo, da Secre taria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado terão os respectivos vencimentos reajustados de acordo com as Tabelas 1, 2 e 3 do Anexo I a esta lei.
 
-**Art. 20** - Os Quadros Suplementares do Poder Executivo e da Secretaria do Tribunal de Justiça terão os respectivos cargos e fun- ções reagrupados em 13 (treze) níveis de retribuição, mediante fusão dos atualmente em vigor, na forma e com os valores mensais estabelecidos na Tabela 4 do Anexo I.
+**Art. 20** - Os Quadros Suplementares do Poder Executivo e da Secretaria do Tribunal de Justiça terão os respectivos cargos e funções reagrupados em 13 (treze) níveis de retribuição, mediante fusão dos atualmente em vigor, na forma e com os valores mensais estabelecidos na Tabela 4 do Anexo I.
 
-**Art. 30** - O vencimento e a gratificação de representa ção dos cargos de provimento em comissão do Serviço Civil da Administra- ção Direta do Poder Executivo, inclusive os dos Grupos Direção e Assesso- ramento Superiores (DAS) e Direção e Assistência Intermediária (DAI), bem como os do Quadro Permanente do Magistério, passam a ter os valores mensais discriminados nas Tabelas 1, 2, 3 e 4 do Anexo II.
+**Art. 30** - O vencimento e a gratificação de representa ção dos cargos de provimento em comissão do Serviço Civil da Administração Direta do Poder Executivo, inclusive os dos Grupos Direção e Assessoramento Superiores (DAS) e Direção e Assistência Intermediária (DAI), bem como os do Quadro Permanente do Magistério, passam a ter os valores mensais discriminados nas Tabelas 1, 2, 3 e 4 do Anexo II.
 
 **Art. 40** - Os valores do vencimento e da gratificação de representação dos cargos de provimento em comissão da Secretaria do são Tribunal de Justiça e da Secretaria do Tribunal de Contas o Estado fixados de acordo com 2a Tabelas 1 e 2 do Anexo 111 Mil N
 
@@ -35,13 +35,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 59** - A retribuição do pessoal integrante do Grupo Magistério passa a ter os valores mensais constantes das Tabelas 1 e 2 do Anexo IV.
 
-**Art. 60** - Os valores de vencimento do pessoal do Quadro Suplementar do Magistério - Regentes de Ensino e As- sistentes de Educação - passam a vigorar de conformidade com as Tabelas 1 e 2 do Anexo V.
+**Art. 60** - Os valores de vencimento do pessoal do Quadro Suplementar do Magistério - Regentes de Ensino e Assistentes de Educação - passam a vigorar de conformidade com as Tabelas 1 e 2 do Anexo V.
 
-**Art. 79** - São fixados, na forma das Tabelas Uni- cas dos Anexos VI, VII, VIII e IX, e Tabelas 1, 2 e 3 do Ánexo X, os vencimentos dos membros da Magistratura, do Ministério Pú blico, da Justiça Militar, dos Conselheiros, Auditores, Procura dores e Procurador Geral do Tribunal de Contas do Estado, bem como os dos integrantes do Grupo Serviços-Juridicos.
+**Art. 79** - São fixados, na forma das Tabelas Unicas dos Anexos VI, VII, VIII e IX, e Tabelas 1, 2 e 3 do Ánexo X, os vencimentos dos membros da Magistratura, do Ministério Pú blico, da Justiça Militar, dos Conselheiros, Auditores, Procura dores e Procurador Geral do Tribunal de Contas do Estado, bem como os dos integrantes do Grupo Serviços-Juridicos.
 
 **Art. 80** - Os subsídios mensais vitalícios dos Ex -Governadores terão o valor fixado de acordo com a Tabela Unica do Anexo XI.
 
-**Art. 99** - Os níveis de retribuição do Grupo Tri- butação, Arrecadação e Fiscalização, bem assim os dos cargos de Técnico de Controle Interno e de Auxiliar de Controle Interno da Secretaria das Finanças e de Técnico de Controle Externo e Estado, Auxiliar de Controle Externo do Tribunal de Contas do sao os constantes das Tabelas 1, 2 e 3 do Anexo XII.
+**Art. 99** - Os níveis de retribuição do Grupo Tributação, Arrecadação e Fiscalização, bem assim os dos cargos de Técnico de Controle Interno e de Auxiliar de Controle Interno da Secretaria das Finanças e de Técnico de Controle Externo e Estado, Auxiliar de Controle Externo do Tribunal de Contas do sao os constantes das Tabelas 1, 2 e 3 do Anexo XII.
 
 **Art. 10** - Os valores do soldo dos policiais-mili tares, ativos e reformados são fixados na forma da Tabela Unica do Anexo XIII, observado o escalonamento vertical de que trata o art. 108 da Lei n° 3.940,de 29 de novembro de 1977.
 
@@ -57,11 +57,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 15** - Nenhuma pensão paga a conta do Tesouro do Estado serã inferior a CR$ 2.316,00 (dois mil trezentos e dezes seis cruzeiros), ficando reajustadas em 40% (quarenta por cento) as que forem superior a CR$ 1.654,00 (um mil seiscentos e cinquenta e quatro cruzeiros).
 
-**Art.16** - O salário-família passa a ser pago na im- portância de CR$ 100,00 (cem cruzeiros) por dependente.
+**Art.16** - O salário-família passa a ser pago na importância de CR$ 100,00 (cem cruzeiros) por dependente.
 
-**Art. 17** - O valor do ponto previsto na Lei nº 3.982, de 18 de maio de 1978, para efeito de gratificação de produtivida- de, é fixado em CR$ 232,00 (duzentos e trinta e dois cruzeiros).
+**Art. 17** - O valor do ponto previsto na Lei nº 3.982, de 18 de maio de 1978, para efeito de gratificação de produtividade, é fixado em CR$ 232,00 (duzentos e trinta e dois cruzeiros).
 
-**Art. 18** - Os servidores contratados pelo regime da Consolidação das Leis do Trabalho, que exercem funções idênticas aos cargos integrantes do Grupo Outras Atividades de Nível Superi- or (ANS), terão os seus salários reajustados para o valor do venci mento básico atribuído ao nível 1 da categoria funcional correspon dente.
+**Art. 18** - Os servidores contratados pelo regime da Consolidação das Leis do Trabalho, que exercem funções idênticas aos cargos integrantes do Grupo Outras Atividades de Nível Superior (ANS), terão os seus salários reajustados para o valor do venci mento básico atribuído ao nível 1 da categoria funcional correspon dente.
 
 ESTADO DA PARAIBA 4 .
 
@@ -75,7 +75,7 @@ III - os percentuais de complementação salarial;
 
 IV - outras vantagens fixas.
 
-**Art. 20** - Fica o Poder Executivo autorizado a abrir, no corrente exercicio financeiro, o credito suplemen- tar de, até CR$ 320.000.000,00 (trezentos e vinte milhões de cruzeiros) para o atendimento das despesas decorrentes da apli cação desta lei.
+**Art. 20** - Fica o Poder Executivo autorizado a abrir, no corrente exercicio financeiro, o credito suplementar de, até CR$ 320.000.000,00 (trezentos e vinte milhões de cruzeiros) para o atendimento das despesas decorrentes da apli cação desta lei.
 
 **Art. 21** - Os benefícios da presente lei são de vidos a partir de 19 de setembro de 1979. de
 

@@ -19,7 +19,7 @@ TORNA OBRIGATÓRIA A REALIZAÇÃO DO “TESTE DA URINA” EM RECÉM-NASCIDOS PEL
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 6º do art. 89 da Constituição Estadual, promulga a seguinte Lei:
 
-**Art. 1º** Fica instituída a obrigatoriedade de realização do “Teste da Urina” nos recém- nascidos nas redes Públicas e Particulares do Estado de Alagoas que não o tenham realizado no acompanhamento de pré-natal, com a finalidade de realizar diagnóstico precoce e possibilitar a prevenção da leucinose.
+**Art. 1º** Fica instituída a obrigatoriedade de realização do “Teste da Urina” nos recém-nascidos nas redes Públicas e Particulares do Estado de Alagoas que não o tenham realizado no acompanhamento de pré-natal, com a finalidade de realizar diagnóstico precoce e possibilitar a prevenção da leucinose.
 
 **Parágrafo único.** O exame referido no caput deste artigo ou outro exame equivalente que se mostre eficaz ao objetivo desta Lei, deverá ser realizado até o quinto dia de vida do recém-nascido pela própria maternidade ou estabelecimento hospitalar onde houver ocorrido o parto.
 
@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribui
 
 **Art. 3º** As maternidades e demais estabelecimentos hospitalares nos quais se realizam procedimentos obstétricos ficam obrigados a dispor dos equipamentos necessários à realização do exame preventivo determinado nesta Lei, bem como contar com profissionais capacitados para a aplicação do mesmo.
 
-**Art. 4º** A realização do exame estabelecido pela presente Lei abrange todos os recém- nascidos, seja pelo Sistema Único de Saúde (SUS), por planos de saúde, ou mesmo paciente particular.
+**Art. 4º** A realização do exame estabelecido pela presente Lei abrange todos os recém-nascidos, seja pelo Sistema Único de Saúde (SUS), por planos de saúde, ou mesmo paciente particular.
 
 **Parágrafo único.** O Poder Público somente arcará com os custos do exame referido dos recém-nascidos assistidos pelo Sistema Único de Saúde (SUS).
 

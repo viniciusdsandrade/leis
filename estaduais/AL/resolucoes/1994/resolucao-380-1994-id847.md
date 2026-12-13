@@ -19,19 +19,19 @@ Na (к￾9Y
 
 RESOLUÇÃO N.° 380 de de maio
 
-de 1994. ATUALIZA A EXPRESSÃO DOS CARGOS COMISSIO NADOS E DAS FUNÇÕES GRATIFICADAS DA AS- SEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS E DA PROVIDENCIAS CORRELATAS.
+de 1994. ATUALIZA A EXPRESSÃO DOS CARGOS COMISSIO NADOS E DAS FUNÇÕES GRATIFICADAS DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS E DA PROVIDENCIAS CORRELATAS.
 
-O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - Os vencimentos dos cargos de provimento em comis são e as funções gratificadas do Quadro de Pessoal da Secretaria da Assembléia Legislativa do Estado de Alagoas, serão os constan- tes do Anexo Unico desta Resolução.
+O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - Os vencimentos dos cargos de provimento em comis são e as funções gratificadas do Quadro de Pessoal da Secretaria da Assembléia Legislativa do Estado de Alagoas, serão os constantes do Anexo Unico desta Resolução.
 
-**Art. 2º** - O valor da Gratificação de Representação assegu- rada aos cargos de provimento em comissão de Chefe de Gabinete, Sím bolo PICG, Sub-Chefe de Gabinete, Símbolo PLSCG, Diretor de Apoio Administrativo e Diretor de Recursos Humanos, Diretor de Apoio Le- gislativo e Diretor de Apoio Financeiro, passa a ser obtida median te a aplicação do multiplicador 5.0 (cinco ponto zero) incidindo sobre a expressão do vencimento-base atribuída ao cargo ocupado. Parágrafo Unico - A gratificação de representação dos car- gos de provimento em Comissão de que trata o artigo 2º da Resolu- ção 374 de 15 de setembro de 1993, exceto os constantes do "caput" deste artigo, passa a ser obtida mediante a aplicação do multipli- cador 4.0 (quatro ponto zero), incidindo sobre a expressão do ven- cimento-base atribuído ao cargo ocupado.
+**Art. 2º** - O valor da Gratificação de Representação assegurada aos cargos de provimento em comissão de Chefe de Gabinete, Sím bolo PICG, Sub-Chefe de Gabinete, Símbolo PLSCG, Diretor de Apoio Administrativo e Diretor de Recursos Humanos, Diretor de Apoio Legislativo e Diretor de Apoio Financeiro, passa a ser obtida median te a aplicação do multiplicador 5.0 (cinco ponto zero) incidindo sobre a expressão do vencimento-base atribuída ao cargo ocupado. Parágrafo Unico - A gratificação de representação dos cargos de provimento em Comissão de que trata o artigo 2º da Resolução 374 de 15 de setembro de 1993, exceto os constantes do "caput" deste artigo, passa a ser obtida mediante a aplicação do multiplicador 4.0 (quatro ponto zero), incidindo sobre a expressão do vencimento-base atribuído ao cargo ocupado.
 
 **Art. 3º** - Ao cargo de provimento em comissão de Diretor do Departamento de Pessoal da Assembléia Legislativa é assegurada Gra tificação de Representação em valor obtido mediante aplicação do multiplicador 4.0 (quatro ponto zero) incidente sobre a expressão do vencimento-base atribuída ao cargo ocupado.
 
-**Art. 49** - O Disposto nesta Resolução aplica-se aos referi- dos servidores, quando na inatividade, na forma do Art. 40, §§ 4º e 5º da Constituição Federal.
+**Art. 49** - O Disposto nesta Resolução aplica-se aos referidos servidores, quando na inatividade, na forma do Art. 40, §§ 4º e 5º da Constituição Federal.
 
-**Art. 5º** - As despesas decorrentes da execução desta Resolu- ção correrão à conta de recursos próprios consignados na lei Orça- mentária.
+**Art. 5º** - As despesas decorrentes da execução desta Resolução correrão à conta de recursos próprios consignados na lei Orçamentária.
 
-**Art. 6º** - Esta Resolução entra em vigor na data de sua blicação, retroagindo seus efeitos financeiros a le de abril 1994, ficando revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 24 de maio de 1994. Tuns BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, 24 de maio de 1994. Dr. ENIO BARBOSA LIMA Diretor-Geral
+**Art. 6º** - Esta Resolução entra em vigor na data de sua blicação, retroagindo seus efeitos financeiros a le de abril 1994, ficando revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 24 de maio de 1994. Tuns BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 24 de maio de 1994. Dr. ENIO BARBOSA LIMA Diretor-Geral
 
 ANEXO ONICO COMISSÃO SOT08WI S70
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73359/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73359/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73359"
-sha256_texto: "c7e19e7ecf79aae33cde4df63fd69375f66e8a3e96f94ef0a0422816783e339f"
+sha256_texto: "7cba94011143e61f4891e794d603bb02871dff78d0b6f67fe8e42b3e81d9ad62"
 baixado_em: "2026-10-16"
 ---
 # Portaria DRF/NAT nº 39, de 29 de abril de 2016
@@ -27,7 +27,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM NATAL, no uso das atribuições que l
 
 “Art. 3º- Delegar competência ao Chefe da Seção de Controle e Acompanhamento Tributário (Sacat), para praticar os seguintes atos:
 
-I - Decidir sobre a revisão de ofício, a pedido do contribuinte, ou no interesse da administração, inclusive quanto aos cré- ditos tributários lançados, inscritos ou não em Dívida Ativa da União;
+I - Decidir sobre a revisão de ofício, a pedido do contribuinte, ou no interesse da administração, inclusive quanto aos créditos tributários lançados, inscritos ou não em Dívida Ativa da União;
 
 II - Decidir sobre a suspensão, inaptidão e regularização de contribuintes nos cadastros da RFB;
 

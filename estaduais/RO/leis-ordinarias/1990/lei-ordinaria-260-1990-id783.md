@@ -85,7 +85,7 @@ f) pedido de autorização;
 
 g) levantamento e imposição de restri ções de trecho;
 
-h) as medidas acauteladoras da boa mar cha dos serviços; \* A i\ em grau de recurso, os assuntos re lativos ao trafego colèti- rmunicipal, inclusive os atos prati- cados pelas autoridades êxecutivas do DER.
+h) as medidas acauteladoras da boa mar cha dos serviços; \* A i\ em grau de recurso, os assuntos re lativos ao trafego colèti- rmunicipal, inclusive os atos praticados pelas autoridades êxecutivas do DER.
 
 IV - arbitrar o valor a ser acrescido das indenizações, nos casos fc.e retomada, e homologar laudos de avaliação.
 
@@ -93,7 +93,7 @@ J v\_ J
 
 r '^ GOVERNADORIA 03
 
-**Parágrafo único** - Das decisões não unanimes do Conselho Estadual de Transporte de Passageiros cabe recurso, dentro do prazo de 10 (dez) dias, a contar da intimação, com efeito suspen- sivo, ao Governador do Estado. Art. 5g - Compete ao Departamento de Estradas de Rodagem do Estado de Rondônia, daqui por diante denominado DER/ /RO, executar ou planejar, outorgar e fiscalizar a execução dos ser viços de que trata este regulamento, quer em rodovias federais, es taduais ou municipais do Estado de Rondônia.
+**Parágrafo único** - Das decisões não unanimes do Conselho Estadual de Transporte de Passageiros cabe recurso, dentro do prazo de 10 (dez) dias, a contar da intimação, com efeito suspensivo, ao Governador do Estado. Art. 5g - Compete ao Departamento de Estradas de Rodagem do Estado de Rondônia, daqui por diante denominado DER/ /RO, executar ou planejar, outorgar e fiscalizar a execução dos ser viços de que trata este regulamento, quer em rodovias federais, es taduais ou municipais do Estado de Rondônia.
 
 Art. 6- - É intermunicipal, para efeitos desta Lei, o transporte coletivo executado entre dois ou mais municipios, por estradas federais, estaduais ou municipais.
 
@@ -111,7 +111,7 @@ V - tarifas:-constante representativa do custo operacional, com a justa remunera
 
 VI - coeficiente tarifário: constante repre sentativo do custo operacional com a justa remuneração do investi mento por quilômetros e passageiro, considerada para cada caracte rística de operação;
 
-VII- composição tarifária: conjunto de fato res que fundamentam a fixação do preço do transporte; conexão de linhas: realização de per curso correspondente a m ue uma linha intermunicipal, em veícu- los da mesma transportadora, trocando-o ou não no terminal de cada linha, com vendas simultâneas de passagens correspondentes às li- nhas conectadas; \
+VII- composição tarifária: conjunto de fato res que fundamentam a fixação do preço do transporte; conexão de linhas: realização de per curso correspondente a m ue uma linha intermunicipal, em veículos da mesma transportadora, trocando-o ou não no terminal de cada linha, com vendas simultâneas de passagens correspondentes às linhas conectadas; \
 
 V.. J
 
@@ -141,7 +141,7 @@ XIX - prolongamento de linha regular: é o aumento do seu percurso pela transfer
 
 XX - encurtamento de linha regular: é a re duçao de seus percurso pela transferência de um de seus terminais;
 
-XXI - fusão de duas ou mais linhas regula- res: e a integração de linhas regulares existentes, cujos itinerá rios se complementam ou se superponhan, gerando uma nova linha regu lar, com o conseqüente cancelamento dos que lhes deram origem;
+XXI - fusão de duas ou mais linhas regulares: e a integração de linhas regulares existentes, cujos itinerá rios se complementam ou se superponhan, gerando uma nova linha regu lar, com o conseqüente cancelamento dos que lhes deram origem;
 
 XXII - mercado intermediário .: população lo calizada ao longo do itinerário da linha regular que dela se serve através de suas seções; XXMTTx- parada: local situado no itinerário Lnha, onde se aijtorVza a\ interrupção\* regular da viagem; /XXIV percurso: distancia percorrida na exe cução da linha regular;| XXV - ponto final: local onde termina a vi a gem numa linha regular;
 
@@ -207,7 +207,7 @@ Art. 13-0 plano de que trata este Capítulo se rá revisto e adaptado a cada 5 (
 
 A-r^fev. 15 - A permissão será outorgada por Resolu ção do CETP após ÍUcitação pública que será realizada pelo DER/RO com observância] do disposto nesta Lei e na legislação pertinente. f
 
-**Parágrafo único** - 0 DER/RO encaminhará ao CETP o pedido de autoifizaèào pai] a a abertura de licitação contendo justifi- cativa e cone liisi de prévios estudos necessários que definam a con veniencia ou necessidade de implantação dos serviços.
+**Parágrafo único** - 0 DER/RO encaminhará ao CETP o pedido de autoifizaèào pai] a a abertura de licitação contendo justificativa e cone liisi de prévios estudos necessários que definam a con veniencia ou necessidade de implantação dos serviços.
 
 v\_. J
 
@@ -215,21 +215,21 @@ r "^ GOVERNADORIA 07
 
 **Art. 16** - Fica ressalvado que no caso de cria ção de novos municipios ou desmembramento de áreas dos atuais, as li nhas municipais de transporte coletivo de passageiros legalmente exe cutadas ha 2 (dois) anos ou mais, serão convertidos automaticamente pelo DER/RO em permissão intermunicipal, desde que se enquadrem nos dispositivos desta Lei e o interessado requeira no prazo de 90(noven ta) dias contados da data da emancipação do novo municipio, juntando comprovantes legais da linha em questão. Art. 17 - Ressalvado o disposto no artigo ante rior, a licitação para permissão da linha regular será realizada de corrido o prazo mínimo de 30 (trinta) dias, contados da publicação do Aviso de Licitação no Diário Oficial do Estado de Rondônia e na Im prensa diária contendo indicações aos interessados para a obtenção do texto do edital e demais informações.
 
-Art 18-0 Edital para outorga da permissão con- terá:
+Art 18-0 Edital para outorga da permissão conterá:
 
 I - local, dia e hora da realização da concorrência;
 
 II - indicação da autoridade que recebera as propostas;
 
-III - disposição de apresentação da propos- ta;
+III - disposição de apresentação da proposta;
 
 IV - valor em moeda corrente e forma de restituição da caução;
 
-V - característica da linha, com especi- ficaçao de:
+V - característica da linha, com especificaçao de:
 
 a) numero de transportadoras para a exploração;
 
-b) numero e característica dos veicu- los;
+b) numero e característica dos veiculos;
 
 c) itinerário;
 
@@ -243,11 +243,11 @@ g) freqüência inicial.
 
 VI - capital integralizado minimo;
 
-VII - condições minimas de guarda e manu tenção do equipamento, próprio ou contratado com capacidade para a- tender a frota;
+VII - condições minimas de guarda e manu tenção do equipamento, próprio ou contratado com capacidade para atender a frota;
 
-VIII - prazo máximo para inicio dos servi- ços;
+VIII - prazo máximo para inicio dos serviços;
 
-IX - critério de julgamento da concorrên- cia;
+IX - critério de julgamento da concorrência;
 
 v\_. J
 
@@ -315,13 +315,13 @@ II - direito de defesa da permissionária.
 
 **Art. 26** - Os processos de classificação e julgamento de concorrência serão disciplinados em norma complementar especifica que para este fim expedirá o DER/RO.
 
-§ l9 - Serão considerados no disciplina- mento do julgamento de concorrência, as normas complementares especí ficas, que para este fim expedirá o DER/RO.
+§ l9 - Serão considerados no disciplinamento do julgamento de concorrência, as normas complementares especí ficas, que para este fim expedirá o DER/RO.
 
-**§ 25** - Serão considerados no disciplina- mento do julgamento da concorrência os seguintes critérios de avaliação: "\ /~\ a) experiência da empresa avaliada por seu desem penho em linhas intermuni üpais de que seja concessionário;
+**§ 25** - Serão considerados no disciplinamento do julgamento da concorrência os seguintes critérios de avaliação: "\ /~\ a) experiência da empresa avaliada por seu desem penho em linhas intermuni üpais de que seja concessionário;
 
 b) tradição da empresa na execução de serviço re guiar de transporte n fião da linha licitada;
 
-c) disponibilidade de meios requeridos para exe- cuçao de serviço licitád ^;
+c) disponibilidade de meios requeridos para execuçao de serviço licitád ^;
 
 \ ^. -J
 
@@ -349,7 +349,7 @@ IV - a obrigação da transportadora quanto a adaptação da oferta à demanda f
 
 V - a obrigação da transportadora quanto ao cumprimento de horários e itinerários;
 
-VI - o numero inicial de veículos e suas características; VI1 ~ a obrigação da transportadora quanto a observância dos padrões administrativos e técnico-operacionais fi xados pelo DER/RO; \_
+VI - o numero inicial de veículos e suas características; VI1 ~ a obrigação da transportadora quanto a observância dos padrões administrativos e técnico-operacionais fixados pelo DER/RO; \_
 
 VIII - a impossibilidade de alterar ou modi ficar os serviços sem a devida licença ou respectivo aditamento;
 
@@ -359,7 +359,7 @@ X - a faculdade da transportadora em efe tuar o transporte de encomendas observa
 
 XI " ° atendimento, pela transportadora a requisição do DER/RO para garantir a continuidade de operação de outros serviços em^caso de suspensão temporária, encampação, cassa ção das concessionárias;
 
-XII - a utilização de bens e serviços da transportadora, mediante requisição do DER/RO, para garantir a -idade dos se-rvráos\em caso de encampação ou cassação; XI yl - a obrigação da transportadora em re ncvar anualmente a vi,'s\t;ori de todos os veículos em operação; XI" - a obrigação do DER/RO quanto a revi- sao periódica das t rifas e forma a assegurar o equilíbrio eco- nomico financeiro da1 ifanspòrtadora; v\_ J
+XII - a utilização de bens e serviços da transportadora, mediante requisição do DER/RO, para garantir a -idade dos se-rvráos\em caso de encampação ou cassação; XI yl - a obrigação da transportadora em re ncvar anualmente a vi,'s\t;ori de todos os veículos em operação; XI" - a obrigação do DER/RO quanto a revisao periódica das t rifas e forma a assegurar o equilíbrio economico financeiro da1 ifanspòrtadora; v\_ J
 
 r 11 "^
 
@@ -427,13 +427,13 @@ a) retomada do serviço para exploração direta mediante indenização a conces
 
 b) cassação;
 
-c) conclusão do prazo contratual, ob- servando as disposições rt. 31. Art. 3Í4 a retomada para exploração direta, os bens do concessionlárí jp, empregados na exploração do serviço, reverterão ao patrimofriiJD do Roder concedente, mediante prévia in- denização em dinheiro èlo pfeço de avaliação, acrescido das obrigações decorrente as leis do trabalho.
+c) conclusão do prazo contratual, observando as disposições rt. 31. Art. 3Í4 a retomada para exploração direta, os bens do concessionlárí jp, empregados na exploração do serviço, reverterão ao patrimofriiJD do Roder concedente, mediante prévia indenização em dinheiro èlo pfeço de avaliação, acrescido das obrigações decorrente as leis do trabalho.
 
 ^. J
 
 r 13 '^
 
-**Art. 35** - A cassação poderá ocorrer nos casos de descumprimento do contrato de concessão em suas cláusulas, pre- cedida de inquérito administrativo em que será assegurado o mais amplo direito de defesa. § \- - 0 inquérito será instaurado apenas quan do notificado a sanar irregularidades ou ilegalidades, nelas per sistir o concessionário, por mais de 30 (trinta) dias.
+**Art. 35** - A cassação poderá ocorrer nos casos de descumprimento do contrato de concessão em suas cláusulas, precedida de inquérito administrativo em que será assegurado o mais amplo direito de defesa. § \- - 0 inquérito será instaurado apenas quan do notificado a sanar irregularidades ou ilegalidades, nelas per sistir o concessionário, por mais de 30 (trinta) dias.
 
 § 2Q - A cassação da concessão, na forma deste artigo, nao dará direito a indenização.
 
@@ -493,7 +493,7 @@ III - não haja outra transportadora explo rando a ligação resultante ainda qu
 
 IV - nao ocorra prejuízo de atendimento a mercados intermediários.
 
-Art. 42-0 DER/RO poderá licenciar, a requeri mento da transportadora interessada, a conexão de linhas regula- res, desde que:
+Art. 42-0 DER/RO poderá licenciar, a requeri mento da transportadora interessada, a conexão de linhas regulares, desde que:
 
 I - não exista outra transportadora ex plorando linha ou linhas regulares objeto da conexão;
 
@@ -505,7 +505,7 @@ I - os horários em que será efetuada, ob servando sempre o espaçamento mínim
 
 II - o numero de lugares a serem reserva dos e destinados aos usuários da conexão;
 
-III - a transportadora deverá possuir mais de um horário a fim de qu^~uft\ deles assegure o atendimento normal das respectivas linhaV- Abtf. 43 Quando condições excepcionais - derem causa a maior demanda de linha regular e que não haja outra trans- portadora executando Al i inerário ou seção, o DER/RO, após levanta- mento "in loco" autorizalrá pel o prazo máximo de 60 (sessenta) dias V.. J
+III - a transportadora deverá possuir mais de um horário a fim de qu^~uft\ deles assegure o atendimento normal das respectivas linhaV- Abtf. 43 Quando condições excepcionais - derem causa a maior demanda de linha regular e que não haja outra transportadora executando Al i inerário ou seção, o DER/RO, após levantamento "in loco" autorizalrá pel o prazo máximo de 60 (sessenta) dias V.. J
 
 r 15 "^
 
@@ -513,7 +513,7 @@ renováveis, viagens parciais sem caráter de linha regular.
 
 ##### Seção IX Dos Emolumentos e das Cauções
 
-**Art. 44** - Os interessados recolherão a favor do DER/RO a título de emolumentos ou cauções os seguintes valores: 1 - Requerimento (0,5) meia UPF; 2 - Certidões e Atestados (0,5) meia UPF; 3 - 2^ via de documentos (0,5) meia UPF; 4 - Atorização para viagem especial, sem cará ter de linha para Empresas Permissionarias ou Concessionárias (01) uma UPF; 5 - Autorização para viagem especial, sem cara- ter de linha para Empresa nao permissiona- ria ou não concessionária (02) duas UPFs; 6 - Mudança de horário, quando a Requerimento da Transportadora (01) uma UPF; 7 - Concessão para exploração de linha de Trans porte Coletivo Intermunicipal de Passagei ros.
+**Art. 44** - Os interessados recolherão a favor do DER/RO a título de emolumentos ou cauções os seguintes valores: 1 - Requerimento (0,5) meia UPF; 2 - Certidões e Atestados (0,5) meia UPF; 3 - 2^ via de documentos (0,5) meia UPF; 4 - Atorização para viagem especial, sem cará ter de linha para Empresas Permissionarias ou Concessionárias (01) uma UPF; 5 - Autorização para viagem especial, sem carater de linha para Empresa nao permissiona- ria ou não concessionária (02) duas UPFs; 6 - Mudança de horário, quando a Requerimento da Transportadora (01) uma UPF; 7 - Concessão para exploração de linha de Trans porte Coletivo Intermunicipal de Passagei ros.
 
 a) Piso I (Estrada Asfaltada) - até 100 km 40 (quarenta) UPFs. - de 101 a 200km 50 (cinqüenta) UPFs. - de 201 a 300 km 60 (sessenta) UPFs. - de 301 a 400 km 70 (setenta) UPFs. - de 401 a 500 km 80 (oitenta) UPFs. - de 501 a 600 km 90 (noventa) UPFs. - de 601 a 700 km 100 (cem) UPFs. - de 701 a 800 km 110 (cento e dez) UPFs. - de 801 a 900 km 120 (cento e vinte) UPFs. - de 901 em diantel30 (cento e trinta) UPFs.
 
@@ -527,7 +527,7 @@ Capitulo III DO REGISTRO DAS TRANSPORTADORAS
 
 **Art. 45** - Os serviços de que trata esta Lei, so poderão ser executados por transportadoras registradas no DER/RO.
 
-§ 1Q - Para obtenção de registro, deverão as transportadoras apresentar requerimento, especificando as modalida des de serviços que estão autorizados ou pretendem executar, ins- truindo-o com a documentação seguinte:
+§ 1Q - Para obtenção de registro, deverão as transportadoras apresentar requerimento, especificando as modalida des de serviços que estão autorizados ou pretendem executar, instruindo-o com a documentação seguinte:
 
 I - instrumento constitutivo arquivado na Junta Comercial do Estado de Rondônia no qual conste, como objeti vo a execução de transporte coletivo de passageiros;
 
@@ -535,7 +535,7 @@ II - comprovação de capital registrado de valor minimo correspondente a 1.000 
 
 III - prova de propriedade de no mínimo de 02 (dois) veículos desalienados e apropriados para os serviços;
 
-IV - comprovação de que se acha integrali- zado no minimo 50% (cinqüenta por cento) do capital registrado;
+IV - comprovação de que se acha integralizado no minimo 50% (cinqüenta por cento) do capital registrado;
 
 V - prova de regularidade fiscal, traba lhista e previdenciaria;
 
@@ -609,9 +609,9 @@ a) - em linha cuja finalidade principal, a critério do DER/RO, seja atender o m
 
 b) - de grande demanda, eventual ou tempo rária, a critério do DER/RO.
 
-**Art. 55** - Será recusado transporte ao passagei- ro quando:
+**Art. 55** - Será recusado transporte ao passageiro quando:
 
-I - estiver em visível estado de embria- guêz; !!- for portador de aparente moléstia con tagiosa ou sintoma de ali^na^ão mental; ~ monstrar comportamento incivil; apresentar-se em traje impróprio ou ofensivo a moral públic" comprometer a segurança, conforto ou a tranqüilidade dos dem assageiros; a lotação do veículo estiver comple- ta; V\_ J
+I - estiver em visível estado de embria- guêz; !!- for portador de aparente moléstia con tagiosa ou sintoma de ali^na^ão mental; ~ monstrar comportamento incivil; apresentar-se em traje impróprio ou ofensivo a moral públic" comprometer a segurança, conforto ou a tranqüilidade dos dem assageiros; a lotação do veículo estiver completa; V\_ J
 
 VII - pretender embarcar consigo animais domésticos ou silvestres e plantas não condicionadas em caixas com dimensões compativeis cem o porta-embrulhos. Art. 56 - Para segurança e normalidade das viagens, a transportadora será obrigada a dispor de serviços de manutenção, socorro e, quando o DER/RO julgar necessário, de ins talaçao adequada para o repouso da tripulação:
 
@@ -631,7 +631,7 @@ II - comunicar o fato ao DER/RO. Art. 59 - As transportadoras fornecerão ao DER
 
 I - quadro demonstrativo de movimento de passageiros e receita;
 
-II - a^l^ via da lista de passageiros correspondente a cada linha e horário conforme consta no certifi cado de permissão ou concessão da linha.
+II - a^l^ via da lista de passageiros correspondente a cada linha e horário conforme consta no certificado de permissão ou concessão da linha.
 
 ##### Seção II Dos Terminais: Pontos de Paradas e de Apoio Rodoviário
 
@@ -649,7 +649,7 @@ II - a^l^ via da lista de passageiros correspondente a cada linha e horário con
 
 **Art. 63** - A transportadora adotara processo ade\_ quado de seleção e aperfeiçoamento de seu pessoal, especialmente dos elementos que desempenhem atividades relacionadas com o publico e a segurança do transporte, utilizando nos serviços somente aqueles ha bilitados e capacitados para as respectivas funções. § le - Para este fim e em função do numero de empregados da transportadora, o DER/RO poderá determinar que esta implante Centro de Treinamento próprio.
 
-**§ 25** - 0 DER/RO poderá determinar o remane- jamento do preposto que considerar não habilitado ou nao capacitado para a função que estiver exercendo.
+**§ 25** - 0 DER/RO poderá determinar o remanejamento do preposto que considerar não habilitado ou nao capacitado para a função que estiver exercendo.
 
 Art. 64-0 DER/RO poderá exigir o afastamento de qualquer preposto que, em apuração sumaria, assegurado o direito de defesa, for considerado culpado de grave violação de dever pre visto nesta Lei.
 
@@ -657,19 +657,19 @@ Art. 64-0 DER/RO poderá exigir o afastamento de qualquer preposto que, em apura
 
 **§ 22** - Todo preposto que for afastado, na forma prevista no "caput" deste artigo, não poderá ser contratado por outra transportadora, salvo com autorização expressa do DER/RO.
 
-Art. 65-0 regime de trabalho da tripulação, observadas as leis trabalhistas, será regulamentado por Normas Com- plementares.
+Art. 65-0 regime de trabalho da tripulação, observadas as leis trabalhistas, será regulamentado por Normas Complementares.
 
 Art. 66-0 pessoal da transportadora, cujas atividades exerçam em contato com o público, deverá:
 
-I - conduzir-se com atenção e urbanida- de;
+I - conduzir-se com atenção e urbanidade;
 
-II - apresentar-se corretamente unifor- mizado, através de crachá, identificação em serviço:
+II - apresentar-se corretamente uniformizado, através de crachá, identificação em serviço:
 
 III - manter compostura;
 
-IV - dispor de conhecimento sobre as :: ro- dovias percorridas e o serviço do pela transportadora. Art. 67 juizo do cumprimento dos de- mais deveres previstos na leg!\.s transito, o motorista sera
+IV - dispor de conhecimento sobre as :: rodovias percorridas e o serviço do pela transportadora. Art. 67 juizo do cumprimento dos demais deveres previstos na leg!\.s transito, o motorista sera
 
-obrigado a: I dirigir; o veiculo de modo a nao pre- judicar a segurança e o confor s passageiros, não conversando com estes;
+obrigado a: I dirigir; o veiculo de modo a nao prejudicar a segurança e o confor s passageiros, não conversando com estes;
 
 r "^
 
@@ -683,7 +683,7 @@ V - não fumar quando em atendimento ao público;
 
 VI - advertir o passageiro que estiver fu mando no interior do veiculo, para que deixe de faze-lo;
 
-VII - nao ingerir bebida alcoólica em ser- viço ou quando estiver próximo o momento de assumi-lo; VIII - nao se afastar do veiculo no momento de embarque ou desembarque de passageiros;
+VII - nao ingerir bebida alcoólica em serviço ou quando estiver próximo o momento de assumi-lo; VIII - nao se afastar do veiculo no momento de embarque ou desembarque de passageiros;
 
 IX - indicar aos passageiros, se solicita do,os respectivos lugares;
 
@@ -715,7 +715,7 @@ V - alertar os passageiros para evi tar o esquecimento de objetos no veiculo, en
 
 VI - os encarregados das agencias das respectivas transportadoras deverão diligenciar no sentido de que o veículo esteja em condições de ser liberado no horário autorizado. Art. 69 - Ao pessoal das transportadoras, quan do em contato com o público, será expressamente proibido o porte de qualquer espécie de arma.
 
-Art. 70-0 DER/RO, através de Normas Comple- mentares, poderá instituir a manter atualizado cadastro para o pes soal das transportadoras.
+Art. 70-0 DER/RO, através de Normas Complementares, poderá instituir a manter atualizado cadastro para o pes soal das transportadoras.
 
 ##### Seção IV Dos Veículos
 
@@ -723,13 +723,13 @@ Art. 70-0 DER/RO, através de Normas Comple- mentares, poderá instituir a mante
 
 **§ 22** - A critério do DER/RO, considerando o tipo de rodovia e o mercadd,e comprovada a impossibilidade de adoção do veiculo/tipo, poderá ser autorizada a utilização de outro, desde que ofereça condições de segurança.
 
-**§ 35** - No serviço rodoviário somente será a- dmitida a utilização de veículos de tipo rodoviário.
+**§ 35** - No serviço rodoviário somente será admitida a utilização de veículos de tipo rodoviário.
 
 **Art. 72** - Anualmente, procederá o DER/RO a vistoria ordinária dos veículos das transportadoras que pagarão, a titulo de emolumentos, o correspondente a 1 (um) UPF (Unidade Padrão Fiscal) do Estado de Rondônia por unidade vistoriada.
 
 § 1- - Aprovado o veículo, será expedido Cer tificado de Vistoria a ser afixado em seu interior, em local de fá cil inspeção, válido pelo /período de 12 (doze) meses em todo o ter ritório estadual.
 
-**§1** 2Â - Independente da. vistoria ordinária e em qualquer época, sem onuç/para a transportadora, poderá o DER/RO rea- lizar inspeção e visto ías nos veículos, determinando a retirada de trafego daqueles não ap( rovados, ate que sejam reparados e novamente vistoriados.
+**§1** 2Â - Independente da. vistoria ordinária e em qualquer época, sem onuç/para a transportadora, poderá o DER/RO realizar inspeção e visto ías nos veículos, determinando a retirada de trafego daqueles não ap( rovados, ate que sejam reparados e novamente vistoriados.
 
 v.. J
 
@@ -739,7 +739,7 @@ r 23 "^
 
 **Art. 73** - As disposições de cores, logotipo e símbolos utilizados nos veículos, serão obrigatoriamente diferen ciados para cada transportadora, instruido o respectivo pedido com desenhos e memorial descritivo obrigatório quando da renovação ou registro da transportadora. § l2 - Os veículos somente poderão conter le gendas, prévia e expressamente aprovados pelo DER/RO.
 
-**§ 22** - Serviços especiais poderão conter le- gendas diferenciadas dos serviços comuns mediante previa autoriza ção do DER/RO.
+**§ 22** - Serviços especiais poderão conter legendas diferenciadas dos serviços comuns mediante previa autoriza ção do DER/RO.
 
 **§ 32** - A transportadora que incorporar outra, deverá cumprir o disposto neste artigo, no prazo de 180 ( cento e oitenta) dias.
 
@@ -763,7 +763,7 @@ III - reforma que altere suas característi cas.
 
 i5 - uma das transportadoras, por si, seus sócios, conjugues ou fil os for titular de mais de 50% (cinqüenta por cento) do capital da outra;
 
-- a mesmc'. pessoa exercer simultaneamen- te nas transportadoras, funções de direção, seja qual for o título ^. J
+- a mesmc'. pessoa exercer simultaneamente nas transportadoras, funções de direção, seja qual for o título ^. J
 
 r ^ GOVERNADORIA 24
 
@@ -775,7 +775,7 @@ Capitulo V Da Remuneração dos Serviços
 
 **Art. 78** - Quando houver acordo entre as partes o DER/RO procederá o cálculo tarifário.
 
-**Art. 79** - Na composição das tarifas do trans- porte rodoviário intermunicipal de passageiros, serão considerados, em todos os seus componentes, o custo operacional dos serviços, as suas necessidades de ampliação e melhoria e a justa remuneração de investimento, com a finalidade de assegurar o equilíbrio econômico financeiro das transportadores.
+**Art. 79** - Na composição das tarifas do transporte rodoviário intermunicipal de passageiros, serão considerados, em todos os seus componentes, o custo operacional dos serviços, as suas necessidades de ampliação e melhoria e a justa remuneração de investimento, com a finalidade de assegurar o equilíbrio econômico financeiro das transportadores.
 
 **Art. 80** - As tarifas entrarão em vigor na data estipulada pela Resolução expedida pelo DER/RO.
 
@@ -793,7 +793,7 @@ IV - outros documentos considerados neces sários.
 
 **Art. 82** - Periodicamente serão reexaminadas as tarifasse se tiver ocorrido alteração dos custos integrantes da composição tarifária, procede/Q^e-á ao reajuste, publicando-se os novos valores.
 
-§ ls\- A Revisão de que trata o "caput" des te artigo, poderá ser feita fe requerimento da transportadora, devi damente fundamentado. § DER/RO, através de Normas Comple- mentares, classificará as s que poderão ser diferenciadas em função do serviço prestad v\_. 1
+§ ls\- A Revisão de que trata o "caput" des te artigo, poderá ser feita fe requerimento da transportadora, devi damente fundamentado. § DER/RO, através de Normas Complementares, classificará as s que poderão ser diferenciadas em função do serviço prestad v\_. 1
 
 -J
 
@@ -821,7 +821,7 @@ IV - além destes serviços poderão ser cria dos outros em função do desenvol
 
 **Art. 86** - Os bilhetes de passagens serão emi tidos, em, pelo menos, duas vias, uma das quais se destinara ao pas sageiro, e não poderá ser recolhido pela transportadora, senão em caso de substituição, ou em caso de apreensão por agente fiscal do DER/RO, neste caso, o passageiro receberá "contra-recibo" correspon dente ao bilhete apreendido.
 
-**Art. 87** - Constarão dos bilhetes de passagem, as seguintes indicações minimas/T\ r\-/o nome, endereço da transportadora e o seu numero de incrição ho Cadastro Geral de Contribuinte do Mi- nisterio da Fazenda; a denominação: bilhete de passagem; numero do bilhete e da via, a série ou sub-série, conforme o ca; v\_. J
+**Art. 87** - Constarão dos bilhetes de passagem, as seguintes indicações minimas/T\ r\-/o nome, endereço da transportadora e o seu numero de incrição ho Cadastro Geral de Contribuinte do Ministerio da Fazenda; a denominação: bilhete de passagem; numero do bilhete e da via, a série ou sub-série, conforme o ca; v\_. J
 
 r 26 "^
 
@@ -853,9 +853,9 @@ II - 12 (doze) horas nas linhas com percur so entre 100 (cem) a 500 (quinhentos)
 
 III - 24 (vinte e quatro) horas nas linhas com percurso entre 500 (quinhentos) a 1.000 (mil) quilômetros;
 
-IV - 48 (quarenta e oito) horas, nas linhas com percurso superior a 1.000 (mil) quilômetros. Artr. ra vedado o transporte ao passagei- ro que nao portar o respe lhete de passagem.
+IV - 48 (quarenta e oito) horas, nas linhas com percurso superior a 1.000 (mil) quilômetros. Artr. ra vedado o transporte ao passageiro que nao portar o respe lhete de passagem.
 
-Para^r o - Para o pessoal de transportado- ra sem função a bordo oi. imento desta, bem como os agentes fiscais do DER/RO, o bilrjet assagem poderá ser substituído por um passe de uso individual!..
+Para^r o - Para o pessoal de transportadora sem função a bordo oi. imento desta, bem como os agentes fiscais do DER/RO, o bilrjet assagem poderá ser substituído por um passe de uso individual!..
 
 V.. J
 
@@ -883,7 +883,7 @@ II - no porta-embrulhos, ate 5 (cinco) quilos de peso e 40 (quarenta) centimetro
 
 #### Capítulo VII Da Fiscalização
 
-**Art. 96** - A fiscalização dos serviços de que trata este Regulamento, em tudo quanto diga respeito a economia, se gurança das viagens e comodiefade dos passageiros nas linhas inter- municipais, será exercida peio DER/RO, por seus agentes credenciados. Art. \97\- Em cada viagem ordinária, será obri gatoriamente reservada ums poltrona para transporte gratuito de agen- te de fiscalização, utilizável, antes da partida, ate:
+**Art. 96** - A fiscalização dos serviços de que trata este Regulamento, em tudo quanto diga respeito a economia, se gurança das viagens e comodiefade dos passageiros nas linhas intermunicipais, será exercida peio DER/RO, por seus agentes credenciados. Art. \97\- Em cada viagem ordinária, será obri gatoriamente reservada ums poltrona para transporte gratuito de agente de fiscalização, utilizável, antes da partida, ate:
 
 6 (seis) horas, nas linhas com percur- v\_. J
 
@@ -917,7 +917,7 @@ V - declaração de inidoneidade.
 
 **Art. 101** - As multas serão aplicadas em dobro quando, dentro do período de 12 (doze) meses houver reincidência na mesma infração, pelo mesmo agente. Art.-102 k autuação não desobriga o infrator de corrigir imediatamente a falta que lhe deu origem. Art.-103 As multas por infrações das disposi ções do Regulamento dos Serviços Rodoviários Intermunicipal de Transporte Coletivo de Passageiros do Estado de Rondônia (RTC) terão seus valores estabelecidos em Unidade Padrão Fiscal do Estado de Ron donia a qual figurará na legis/íaçao tributária, sob a forma de UPF e serão aplicadas às trarysportador as e a seus empregados, obedecendo a seguinte gradação: '1 (unj a) UPF ao empregado infrator nos casos de:
 
-a) descumprimento das obrigações previs- tas nos Arts. 65 a 68 des Lei .
+a) descumprimento das obrigações previstas nos Arts. 65 a 68 des Lei .
 
 v\_. J
 
@@ -955,11 +955,11 @@ h) desobediência ou oposição a fiscaliza ção;
 
 i) alteração injustificada no itinerário.
 
-IV - 10 (dez) UPFs ás transportadoras nos ca- sos de:
+IV - 10 (dez) UPFs ás transportadoras nos casos de:
 
-a) atraso de horário no início da viagem; tar viagem em horário nao autoriza do; zaçao de ponto de parada não au- torizado;
+a) atraso de horário no início da viagem; tar viagem em horário nao autoriza do; zaçao de ponto de parada não autorizado;
 
-no veiculo, das legendas obriga- torias ou existência de inslc içao Inao autorizada;
+no veiculo, das legendas obrigatorias ou existência de inslc içao Inao autorizada;
 
 d ^. J
 
@@ -1091,7 +1091,7 @@ de qualquer das pessoas previstas no numero anterior deste artigo ,
 
 por crime contra a vida e a segurança das pessoas, ocorrido em
 
-conseqüência da prestação de serviço a que se refere esta Lei. A declaração de inidoneidade poderá, também ser proferida em razão da condenação de qualquer proposto, se verificar aue a empresa nao o afastou dos serviços, desde a ocorrência do fato até a sentença ab- solutória;
+conseqüência da prestação de serviço a que se refere esta Lei. A declaração de inidoneidade poderá, também ser proferida em razão da condenação de qualquer proposto, se verificar aue a empresa nao o afastou dos serviços, desde a ocorrência do fato até a sentença absolutória;
 
 III - apresentação de informações e dados falsos em proveito ou desproveito próprio ou de terceiros.
 

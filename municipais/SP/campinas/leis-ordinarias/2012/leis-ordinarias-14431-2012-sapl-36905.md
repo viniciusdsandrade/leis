@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/36905"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36905/36905_texto_integral.pdf"
 sha256_fonte: "02b68aa9ccaedf49e16babe410a23bcf0af6eda7489e9e78354cf6359cf8cca4"
-sha256_texto: "bbbfbae126238476eb244fc8be0e656bd793038ea4bd39a80a954d047fc33274"
+sha256_texto: "2e1696525bb8e737e6a02b0d2e47c2ff3f432a20699a5013aeea5fda175dd922"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ I - parte da passagem de pedestres entre os lotes 05 e 06 da quadra G do loteame
 
 II - parte da passagem de pedestres entre os lotes 31 e 32 da quadra G do loteamento Jardim Tamoio, quarteirão 10138 do Cadastro Municipal, com área de 84,00m² e as seguintes medidas e confrontações: 4,00m confrontando com a Rua 12 do mesmo loteamento; 21,00m confrontando com o lote 32 da mesma quadra e mesmo quarteirão; 4,00m confrontando com parte da passagem de pedestres entre os lotes 05 e 06 da mesma quadra e mesmo quarteirão; 21,00m confrontando com o lote 31 da mesma quadra e mesmo quarteirão.
 
-**Art. 2º** Fica instituída servidão administrativa de passagem de águas pluviais, em favor da Prefeitura Municipal de Campinas, bem como ﬁcam proibidas quaisquer ediﬁcações nas áreas descritas no art. 1° desta lei.
+**Art. 2º** Fica instituída servidão administrativa de passagem de águas pluviais, em favor da Prefeitura Municipal de Campinas, bem como ficam proibidas quaisquer edificações nas áreas descritas no art. 1° desta lei.
 
 **Art. 3°** Fica instituída servidão administrativa de viela sanitária em favor da Sociedade de Abastecimento de Água e Saneamento S.A. - SANASA Campinas, nos seguintes trechos das áreas descritas no art. 1° desta lei:
 
@@ -45,7 +45,7 @@ II - parte da passagem de pedestres localizada entre os lotes 31 e 32 da quadra 
 
 **Art. 6°** O produto da venda das áreas objeto da presente Lei será revertido ao Fundo Especial para Pagamento de Indenização a Expropriados, nos termos da Lei Municipal n° 4.851, de 15 de dezembro de 1978.
 
-**Art. 7°** As despesas decorrentes da venda autorizada por esta Lei ﬁcarão a cargo do comprador.
+**Art. 7°** As despesas decorrentes da venda autorizada por esta Lei ficarão a cargo do comprador.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -357,7 +357,7 @@ Laglalativa
 
 Gabinete do Govemador
 
-II - Conselho Permanente de Justiça, pa ra processar e julgar os insubmissos e os acusados que não sejam ofi ciais. § l0 - Os Conselhos Especiais de Justi ça serão constituidos do Juiz-Auditor e de quatro oficiais de posto superior ao do acusado, ou do mesmo posto, com maior antiguidade, sob a presidência de um oficial superior e mais graduado ou, se iguais, o mais antigo.
+II - Conselho Permanente de Justiça, pa ra processar e julgar os insubmissos e os acusados que não sejam oficiais. § l0 - Os Conselhos Especiais de Justi ça serão constituidos do Juiz-Auditor e de quatro oficiais de posto superior ao do acusado, ou do mesmo posto, com maior antiguidade, sob a presidência de um oficial superior e mais graduado ou, se iguais, o mais antigo.
 
 **§ 20** - Os Conselhos Permanentes de Jus tiça serão constituídos de Juiz-Auditor, de um oficial superior, que presidirá, e três oficiais até o posto de capitão.
 
@@ -377,7 +377,7 @@ II - em cada processo de oficial, para a composição do Conselho Especial, que 
 
 Gabinete do Goverador os assistentes militares, os ajudantes-de-ordem, os que estiverem no Estado-Maior e Gabinete do Comando-Geral, bem como os professores e alunos de cursos de aperfeiçoamento de oficiais.
 
-**Art. 46** - Não havendo, na relação, ofi ciais suficientes, de posto igual ou superior ao do acusado, para a composição do Conselho Estadual de Justiça, requisitará o Juiz-Mi litar uma relação suplementar, com nomes, posto e antiguidade dos que se encontrem servindo fora da Capital, os quais poderão ser sor teados, observando a mesma escala.
+**Art. 46** - Não havendo, na relação, oficiais suficientes, de posto igual ou superior ao do acusado, para a composição do Conselho Estadual de Justiça, requisitará o Juiz-Mi litar uma relação suplementar, com nomes, posto e antiguidade dos que se encontrem servindo fora da Capital, os quais poderão ser sor teados, observando a mesma escala.
 
 **Art. 47** - Nenhum oficial, poderá ser e os que servirem sorteado simultaneamente, em mais de um Conselho, em Conselho Permanente não serão sorteados para o Conselho seguinte, salvo se houver insuficiência de oficiais.
 
@@ -943,7 +943,7 @@ II - na mesma Comarca ou Distrito, quan do entre as funções dos respectivos ca
 
 CAPÍTULO ÚNICO DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-45. Gabinete do Governador go de Oficial de Justiça Avaliador exigir-se-á concurso público de provas e títulos e o segundo grau de escolaridade completo, ressal vada a situação dos atuais ocupantes estáveis dos cargos, ora unifi cados.
+45. Gabinete do Governador go de Oficial de Justiça Avaliador exigir-se-á concurso público de provas e títulos e o segundo grau de escolaridade completo, ressal vada a situação dos atuais ocupantes estáveis dos cargos, ora unificados.
 
 **Art. 129** - Haverá, em todas as Comar cas, uma Central de Mandados que terá por objetivo a distribuição dos serviços aos Oficiais de Justiça Avaliadores, os quais farão jús a uma gratificação de produtividade por mandado cumprido, discipli nada por Resolução.
 

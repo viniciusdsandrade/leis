@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3245"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1997/3245/emenda_a_lei_organica_municipal_no_04-1997-supressiva.pdf"
 sha256_fonte: "a7a7c360ee1467d1fca3c90691644939c4868c682dcfb32bce616693d2946723"
-sha256_texto: "6e5e98621e30c0d638397ae2b3ceb879db3f01bd736f67d72ef017fbcc6f6cf6"
+sha256_texto: "1ceab6c5c64f4a161bf25c36a98ddfe356d7fda6abb3316e927b33a2b3783b52"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ EMENDA SUPRESSIVA N2 04/97,
 
 Simula:-Nos termos da Lei Orgânica do Múniciplo de Ivaiporã,Estado do Paraná,em seu artigo 45 inciso I e de ac6rdo com o Regimento Inter no em seu artigo 1054 12,suprime artigo / e paráérafosda lei Orgânica do Municdpio / de Ivaiporâ,Eatado do Paraná.
 
-Cámara de Vereadores de Ivaiporã,Estado do Para- ná,aprovou eu ou Presidente promulgo a seguinte
+Cámara de Vereadores de Ivaiporã,Estado do Paraná,aprovou eu ou Presidente promulgo a seguinte
 
 EMENDA SUPRESSIVA
 

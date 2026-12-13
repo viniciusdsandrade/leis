@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7859"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7859/7859_texto_integral.pdf"
 sha256_fonte: "a6cad5db3a29b0ecdd1ce84a6c1c8d3e026e8fe8730028ba44816246d1bc4663"
-sha256_texto: "b628ae5344cd49daa717f34800fa2a4cec15f87d1d47d4ea01dd1fc462eae3db"
+sha256_texto: "c4984fa98811d781185c69389b7f9312ff50b8b8341f1f572631295f390a757c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A OBRA SOCIAL ALLAN KARDEC.
 
 A Câmara municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** ­ Fica declarado Órgão de Utilidade Pública Municipal, a Obra Social Allan Kardec, com sede nesta cidade.
+**Artigo 1°** - Fica declarado Órgão de Utilidade Pública Municipal, a Obra Social Allan Kardec, com sede nesta cidade.
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 24 de dezembro de 1993
 

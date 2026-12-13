@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/48394"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48394/48394_texto_integral.pdf"
 sha256_fonte: "bbd20163cd833cf0bada05b398b297c44df5eca2bf3b91fce0498ed1acd7ec29"
-sha256_texto: "1a16e9b3dc06c89bee6c9eb0b5d69cc3a71dd9aef9ef2959941b17f9b25eda1f"
+sha256_texto: "b55c7649e34724a74437acc1115bda1226b6f4c523ca6c51fae3e303f4203019"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedido Diploma de Honra ao Mérito ao Instituto Penido Burnier pelo centenário de sua fundação e por sua contribuição a ações de interesse público no município de Campinas.
 
-**Art. 2º** À instituição homenageada será entregue diploma conforme especifi cações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** À instituição homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

@@ -360,7 +360,7 @@ COMPONENTES ODONTOLÓGICOS DE CROMO
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 DERMILON PLUS
 
@@ -926,13 +926,13 @@ SURGIPRO II - SUTURA NÃO ABSORVÍVEL DE POLIPROPILENO MONOFILAMENTAR COM AGULHA
 
 PROMEDON DO BRASIL PRODUTOS MEDICO HOSPITALARES LTDA / 00.028.682/0001-40
 
-Selante Dural DuraSeal Integra®
+Selante Dural DuraSeal™ Integra®
 
 25351.303394/2015-79 / 10306840137
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0599108258
 
-Selante Dural DuraSeal Integra®
+Selante Dural DuraSeal™ Integra®
 
 25351.303394/2015-79 / 10306840137
 

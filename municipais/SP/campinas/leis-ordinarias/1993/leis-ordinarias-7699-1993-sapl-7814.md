@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7814"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7814/7814_texto_integral.pdf"
 sha256_fonte: "1cc84ff9442ab8c612c40d9bb120fd881fffd9b67028f246fe349dbbff6d8478"
-sha256_texto: "9a14ac12d9b1271ebdb32f8f4c71e5767032600d2a4851213b1d5020990117da"
+sha256_texto: "85eea94d052e7f15961c4d1650321f29874fbaa4680ce6feadf74adcf6aa1172"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ANTONIO PIRES DE SOUZA, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Antonio Pires de Souza, a Rua 10 do Parque Alto do Taquaral, com início na Rua Manoel Pereira Barbosa e término na Rua Zerildo Pereira Lopes.
+**Artigo 1º** - Fica denominada Rua Antonio Pires de Souza, a Rua 10 do Parque Alto do Taquaral, com início na Rua Manoel Pereira Barbosa e término na Rua Zerildo Pereira Lopes.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 07 de Dezembro de 1993.
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decret
 
 **Art. 1°** - Fica • Poder Executivo autorizado a promover a respectivamente, nos municípios de Monteiro, São João de Cariri e Ia perea.
 
-**Parágrafo único** - O açude "'Umbuzeiros", que tera a capa- cidade de 2.557.939,50 metros cúbicos, sera construido em regime de cooperação com • Governo Federal, por intermédio de Ministério da Vi ação e Obras Públicas.
+**Parágrafo único** - O açude "'Umbuzeiros", que tera a capacidade de 2.557.939,50 metros cúbicos, sera construido em regime de cooperação com • Governo Federal, por intermédio de Ministério da Vi ação e Obras Públicas.
 
 **Art. 2°** - Fica aberto • crédito especial de ($ 320.000,00 (trezentos e vinte mil cruzeiros), com vigência em deis exercícios, destinado a atender às primeiras providências para • início das •- bras, bem como a desapropriação e aos danos causados pelo arrombamen te de açude "Bei Velho", no município de Monteiro.
 

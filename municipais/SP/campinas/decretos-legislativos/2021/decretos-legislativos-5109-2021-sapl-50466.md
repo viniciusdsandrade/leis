@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/50466"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50466/50466_texto_integral.pdf"
 sha256_fonte: "908a7953fff8f8f50d8ebc019b36e43790f4e4afa61ddd54b73a80e7fc2ef8c0"
-sha256_texto: "2f7b5ec83fc78539febdeac30d616091c958e69db409ac251e47984f8fe7526b"
+sha256_texto: "3f80abdbe2ea37d8c8127f0a5c54632d39336fdb0cbb8b907a8a719aa1c98c4f"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municip
 
 **Art. 1º** Fica concedida Medalha Exemplo Digno "General Nelson Santini Júnior" a Lauro Votdk por sua contribuição ao campo da segurança pública.
 
-**Art. 2º** Ao homenageado será entregue medalha conforme especifi cações do art. 16 da Resolução nº 717, de 16 de dezembro de 1999.
+**Art. 2º** Ao homenageado será entregue medalha conforme especificações do art. 16 da Resolução nº 717, de 16 de dezembro de 1999.
 
 **Art. 3º** As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas se necessário.
 

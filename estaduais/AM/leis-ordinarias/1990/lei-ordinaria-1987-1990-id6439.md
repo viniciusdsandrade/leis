@@ -47,7 +47,7 @@ IV - recursos provenientes de acordo, convênios, ajustes ou contratos;
 
 V - rendas eventuais, inclusive as de aplicações decorrentes de suas receitas próprias, oriundas da prestação de serviços.
 
-**Art. 6º** - A Fundação HEMOAM terá como objetivo coordenar a execução das políticas estaduais relativas a Hematologia e Hemoterapia, em consonância com a política na-cional, bem como promover as atividades de prestação de serviços, desenvolvimento científico e tecnológico, ensino e pesquisa no setor, competindo-lhe:
+**Art. 6º** - A Fundação HEMOAM terá como objetivo coordenar a execução das políticas estaduais relativas a Hematologia e Hemoterapia, em consonância com a política nacional, bem como promover as atividades de prestação de serviços, desenvolvimento científico e tecnológico, ensino e pesquisa no setor, competindo-lhe:
 
 I - executar a política do setor público relativamente ao sangue e hemoderivados, bem como de assessorar o Setor Saúde na sua formulação;
 
@@ -89,7 +89,7 @@ II - o exercício da Presidência do Conselho Deliberativo pelo Secretário de E
 
 Parágrafo Único - Os demais servidores da Fundação HEMOAM serão regidos pela legislação trabalhista, devendo o Quadro de Pessoal ser aprovado por Decreto do Governador do Estado, que também fixará a remuneração dos cargos de que trata o artigo anterior.
 
-**Art. 9º** - Os servidores da Secretaria da Saúde lotados no Centro de Hematologia e Hemoterapia serão apro-veitados na Fundação criada por esta lei, obedecido o regime jurídico de cada um.
+**Art. 9º** - Os servidores da Secretaria da Saúde lotados no Centro de Hematologia e Hemoterapia serão aproveitados na Fundação criada por esta lei, obedecido o regime jurídico de cada um.
 
 Parágrafo Único - Os servidores não regidos pela Consolidação das Leis do Trabalho passarão a constituir um Quadro Suplementar cujos cargos serão extintos à proporção que forem vagando.
 

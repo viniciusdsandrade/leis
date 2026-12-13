@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 316, DE 18 DE JUNHO DE 2025
 
-Dispõe sobre a organização administrativa dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública da Comarca de Teresina​.
+Dispõe sobre a organização administrativa dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública da Comarca de Teresina.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -31,7 +31,7 @@ c) 1 (um) Juizado Especial da Fazenda Pública.
 
 **Art. 2º** A competência dos Juizados Especiais Cíveis, Criminais e da Fazenda Pública é exclusiva para as matérias e assuntos dispostos na legislação especial que os institui.
 
-**Art. 3º** Compete ao Desembargador Supervisor dos Juizados Especiais do Tribunal de Justiça designar, para o exercício da função de Juiz Coordenador da Secretaria Uniﬁcada dos Juizados da Comarca de Teresina, um dos Juízes de Direito titulares dos Juizados desta Comarca, sem prejuízo de suas atribuições jurisdicionais.
+**Art. 3º** Compete ao Desembargador Supervisor dos Juizados Especiais do Tribunal de Justiça designar, para o exercício da função de Juiz Coordenador da Secretaria Unificada dos Juizados da Comarca de Teresina, um dos Juízes de Direito titulares dos Juizados desta Comarca, sem prejuízo de suas atribuições jurisdicionais.
 
 **Parágrafo único.** O mandato do Juiz Coordenador será de 1 (um) ano, permitida a recondução por sucessivos períodos.
 
@@ -45,9 +45,9 @@ DA ESTRUTURAÇÃO DAS SECRETARIAS
 
 LEI COMPLEMENTAR 316 (018768569) SEI 00010.006876/2025-15 / pg. 1
 
-**Art. 5º** Os atos de secretaria dos Juizados Especiais Cíveis e Criminais da Comarca de Teresina serão concentrados em 1 (uma) Secretaria Uniﬁcada, sendo uma responsável pelos feitos de competência Cível, Criminal e Fazenda Pública.
+**Art. 5º** Os atos de secretaria dos Juizados Especiais Cíveis e Criminais da Comarca de Teresina serão concentrados em 1 (uma) Secretaria Unificada, sendo uma responsável pelos feitos de competência Cível, Criminal e Fazenda Pública.
 
-**Art. 6º** A secretaria uniﬁcada dos juizados especiais poderá organizar-se internamente por meio de núcleos, que observarão critérios racionais e permitirão a otimização do uso da força de trabalho, obedecendo, no que possível, as disposições estabelecidas para as secretarias unificadas das varas comuns e especializadas.
+**Art. 6º** A secretaria unificada dos juizados especiais poderá organizar-se internamente por meio de núcleos, que observarão critérios racionais e permitirão a otimização do uso da força de trabalho, obedecendo, no que possível, as disposições estabelecidas para as secretarias unificadas das varas comuns e especializadas.
 
 **Art. 7º** A quantidade total de servidores das áreas de apoio direto à atividade judicante terá como parâmetro os direcionamentos estabelecidos pelo Conselho Nacional de Justiça e, sempre que possível, será proporcional à quantidade média de processos (casos novos) distribuídos no último triênio.
 
@@ -57,7 +57,7 @@ LEI COMPLEMENTAR 316 (018768569) SEI 00010.006876/2025-15 / pg. 1
 
 **Parágrafo único.** O gestor será servidora ou servidor efetivo, de nível superior, e que fará jus à função estabelecida no Plano de Carreiras e Remuneração dos Servidores do Poder Judiciário do Estado do Piauí.
 
-**Art. 9º** Atuarão na secretaria uniﬁcada dos Juizados Especiais Cíveis, Criminais e de Fazenda Pública da comarca de Teresina servidores e servidoras efetivas, com ou sem função, bem como os oficiais de secretaria e demais colaboradores e colaboradoras designados pela Presidência do Tribunal de Justiça.
+**Art. 9º** Atuarão na secretaria unificada dos Juizados Especiais Cíveis, Criminais e de Fazenda Pública da comarca de Teresina servidores e servidoras efetivas, com ou sem função, bem como os oficiais de secretaria e demais colaboradores e colaboradoras designados pela Presidência do Tribunal de Justiça.
 
 DA ESTRUTURA DE APOIO
 
@@ -81,9 +81,9 @@ LEI COMPLEMENTAR 316 (018768569) SEI 00010.006876/2025-15 / pg. 2
 
 **Art. 12.** A organização das atividades no Fórum dos Juizados, seja na forma concentrada, seja tematizada, ofertará além da estrutura de gabinete, assessoria e secretaria, quando compatível com seu procedimento, os seguintes espaços e serviços:
 
-a) Sala para acolhimento com serviço de triagem, preferencialmente coordenada pelo Núcleo Permanente de Métodos Consensuais de Solução de Conﬂitos e apoiada pela Supervisão Estadual dos Juizados;
+a) Sala para acolhimento com serviço de triagem, preferencialmente coordenada pelo Núcleo Permanente de Métodos Consensuais de Solução de Conflitos e apoiada pela Supervisão Estadual dos Juizados;
 
-b) Sala para atendimento pré-processual, contemplando espaço para que pessoas físicas e jurídicas que ﬁgurem como grandes demandados possam, em ambiente adequado tratar e construir voluntariamente soluções consensuais;
+b) Sala para atendimento pré-processual, contemplando espaço para que pessoas físicas e jurídicas que figurem como grandes demandados possam, em ambiente adequado tratar e construir voluntariamente soluções consensuais;
 
 c) Sala para atermação/protocolo assistido, em que será ofertado o serviço de coleta e registro de sua demanda - observados os requisitos e limites legais, e o devido protocolo;
 
@@ -91,11 +91,11 @@ d) Sala para acompanhamento processual, em que equipe treinada realizará o aten
 
 e) Sala para espera assistida, em que as partes que comparecerem presencialmente para suas audiências poderão aguardar e terão oportunidade de conhecer mais sobre os benefícios da conciliação e mediação;
 
-f) Salas para conciliação e mediação, em que os auxiliares da justiça e proﬁssionais designados pelo Núcleo Permanente de Métodos Consensuais de Solução de Conflitos atuarão;
+f) Salas para conciliação e mediação, em que os auxiliares da justiça e profissionais designados pelo Núcleo Permanente de Métodos Consensuais de Solução de Conflitos atuarão;
 
-g) Salas para instruções, que serão os locais em que os auxiliares da justiça e proﬁssionais designados pela Supervisão dos Juizados atuarão, preferencialmente vinculados aos gabinetes dos juízes e juízas de direito;
+g) Salas para instruções, que serão os locais em que os auxiliares da justiça e profissionais designados pela Supervisão dos Juizados atuarão, preferencialmente vinculados aos gabinetes dos juízes e juízas de direito;
 
-h) Sala de acompanhamento psicossocial, em que proﬁssionais designados ofertarão apoio e acompanharão os jurisdicionados do Juizado Especial Criminal abrangidos pelo Tema 506 do STF;
+h) Sala de acompanhamento psicossocial, em que profissionais designados ofertarão apoio e acompanharão os jurisdicionados do Juizado Especial Criminal abrangidos pelo Tema 506 do STF;
 
 i) Sala para Defensoria Pública;
 
@@ -105,7 +105,7 @@ k) Sala da Ordem dos Advogados do Brasil.
 
 **Art. 13.** Os auxiliares da justiça serão organizados e distribuídos seguindo as diretrizes estabelecidas pelo Tribunal de Justiça do Estado do Piauí, que levará em consideração o desenvolvimento das políticas de acesso à justiça desenvolvidas pelo Conselho Nacional de Justiça e atuarão, na medida da sua habilitação nas audiências de mediação, conciliação e instrução.
 
-**Art. 14.** O Conselho da Magistratura de Justiça regulamentará a dinâmica a ser adotada nos processos dos juizados especiais, podendo deliberar pela adoção de ﬂuxos especiais em determinadas classes processuais, inclusive ﬁxando aquelas em que haverá atuação do Centro Judiciário de Solução de Conflitos e Cidadania na busca por conciliação ou realização de mediação.
+**Art. 14.** O Conselho da Magistratura de Justiça regulamentará a dinâmica a ser adotada nos processos dos juizados especiais, podendo deliberar pela adoção de fluxos especiais em determinadas classes processuais, inclusive fixando aquelas em que haverá atuação do Centro Judiciário de Solução de Conflitos e Cidadania na busca por conciliação ou realização de mediação.
 
 DA DIRETORIA DO FÓRUM
 
@@ -121,9 +121,9 @@ DAS DISPOSIÇÕES TRANSITÓRIAS
 
 **Art. 16.** A transição do sistema de competência territorial pelo sistema de distribuição por especialidade será coordenada pela Presidência do Tribunal de Justiça do Piauí e Corregedoria Geral de Justiça, com apoio da Supervisão dos Juizados Especiais e Núcleo Permanente de Métodos Consensuais de Solução de Conflitos.
 
-**Art. 17.** O Fórum dos Juizados Especiais será instalado no anexo do Prédio Histórico do Tribunal de Justiça do Estado do Piauí, e, em caso de insuﬁciência de espaço, poderá ser utilizado outro prédio, prioritariamente para a alocação de grupo de juizado de mesma competência.
+**Art. 17.** O Fórum dos Juizados Especiais será instalado no anexo do Prédio Histórico do Tribunal de Justiça do Estado do Piauí, e, em caso de insuficiência de espaço, poderá ser utilizado outro prédio, prioritariamente para a alocação de grupo de juizado de mesma competência.
 
-**Art. 18.** O processo de centralização dos juizados especiais de Teresina inclui a uniﬁcação dos acervos, de forma que os processos distribuídos para os anexos serão realocados para a respectiva sede, mantendo a separação entre cível e criminal.
+**Art. 18.** O processo de centralização dos juizados especiais de Teresina inclui a unificação dos acervos, de forma que os processos distribuídos para os anexos serão realocados para a respectiva sede, mantendo a separação entre cível e criminal.
 
 **Art. 19.** Após a consolidação dos acervos e a instituição das unidades exclusivamente cíveis e exclusivamente criminais, as magistradas e magistrados, de forma alternada, entre antiguidade na entrância e a obtenção de melhores índices no Painel Correição em relação aos Juizados que titularizavam, indicarão quais dos Juizados criados nesta lei passarão a titularizar.
 
@@ -133,9 +133,9 @@ DAS DISPOSIÇÕES TRANSITÓRIAS
 
 **Art. 22.** Será mantido, por pelo menos 1 (um) ano, sala reservada para atendimento e orientação, preferencialmente na forma presencial, nos prédios de juizados e anexos desinstalados, além da reserva de espaço para participação de audiência virtual ou híbrida.
 
-**Art. 23.** O Tribunal de Justiça do Estado do Piauí manterá convênios com Instituições de Ensino Superior sediadas no Estado, visando à instalação e funcionamento de polos digitais avançados nos respectivos Núcleos de Práticas Jurídicas, com a ﬁnalidade de recepcionar a população para o ajuizamento de ações e a participação em audiências virtuais, fortalecendo o acesso à justiça e a inclusão digital.
+**Art. 23.** O Tribunal de Justiça do Estado do Piauí manterá convênios com Instituições de Ensino Superior sediadas no Estado, visando à instalação e funcionamento de polos digitais avançados nos respectivos Núcleos de Práticas Jurídicas, com a finalidade de recepcionar a população para o ajuizamento de ações e a participação em audiências virtuais, fortalecendo o acesso à justiça e a inclusão digital.
 
-**Parágrafo único.** Esses polos deverão contar com estrutura de conectividade, equipamentos e apoio técnico, observados os parâmetros deﬁnidos pelo Tribunal de Justiça, podendo funcionar também como pontos de orientação jurídica, em parceria com as instituições conveniadas.
+**Parágrafo único.** Esses polos deverão contar com estrutura de conectividade, equipamentos e apoio técnico, observados os parâmetros definidos pelo Tribunal de Justiça, podendo funcionar também como pontos de orientação jurídica, em parceria com as instituições conveniadas.
 
 LEI COMPLEMENTAR 316 (018768569) SEI 00010.006876/2025-15 / pg. 4
 
@@ -151,13 +151,13 @@ d) 9 Oficiais de Gabinete, CC-06;
 
 e) 1 Secretário Assistente de Diretoria de Fórum - FC/03.
 
-**Art. 25.** O Anexo IX da LCE nº 230/2017, no que toca às atribuições do Gestor de Núcleo, passa a vigorar com a seguinte redação: "a) Coordenar as atividades do Núcleo de Apoio aos Gabinetes de Magistrados e das Secretarias das Unidades Judiciárias no 1º Grau de Jurisdição ou dos Núcleos de competências criados nas secretarias uniﬁcadas instituídas no Tribunal de Justiça do Piauí;
+**Art. 25.** O Anexo IX da LCE nº 230/2017, no que toca às atribuições do Gestor de Núcleo, passa a vigorar com a seguinte redação: "a) Coordenar as atividades do Núcleo de Apoio aos Gabinetes de Magistrados e das Secretarias das Unidades Judiciárias no 1º Grau de Jurisdição ou dos Núcleos de competências criados nas secretarias unificadas instituídas no Tribunal de Justiça do Piauí;
 
-b) Assessorar o Corregedor-Geral da Justiça e o(a) Secretário(a) da Corregedoria, ou o juiz coordenador das secretarias uniﬁcadas, na tomada de decisões e elaboração de minutas a respeito da atuação do Núcleo e atividades correlatas;
+b) Assessorar o Corregedor-Geral da Justiça e o(a) Secretário(a) da Corregedoria, ou o juiz coordenador das secretarias unificadas, na tomada de decisões e elaboração de minutas a respeito da atuação do Núcleo e atividades correlatas;
 
 c) Propor o planejamento estratégico e o cronograma de atividades do Núcleo;
 
-d) Intermediar a seleção e indicação dos colaboradores, atendendo aos critérios estabelecidos pelo Corregedor ou juiz coordenador das secretarias uniﬁcadas, considerando notadamente ranking de produtividade, natureza das unidades a serem atendidas e experiência do servidor;
+d) Intermediar a seleção e indicação dos colaboradores, atendendo aos critérios estabelecidos pelo Corregedor ou juiz coordenador das secretarias unificadas, considerando notadamente ranking de produtividade, natureza das unidades a serem atendidas e experiência do servidor;
 
 e) Apresentar relatórios das atividades realizadas;
 
@@ -171,9 +171,9 @@ i) Delimitar o objeto de cada atuação, realizar triagem de processos, distribu
 
 j) Manter contato com as Unidades Judiciárias atendidas antes e durante a atuação das equipes, solicitar e avaliar triagem de processos e envio de modelos, encaminhar questionários e dúvidas a respeito do entendimento do Magistrado;
 
-k) Identiﬁcar problemas, sugerir melhorias e fomentar boas práticas nas Unidades Judiciárias atendidas;
+k) Identificar problemas, sugerir melhorias e fomentar boas práticas nas Unidades Judiciárias atendidas;
 
-l) Garantir o normal ﬂuxo de trabalho, com disciplina, organização e estrito cumprimento dos horários de funcionamento;
+l) Garantir o normal fluxo de trabalho, com disciplina, organização e estrito cumprimento dos horários de funcionamento;
 
 m) Realizar outras atividades pertinentes à sua área de atuação." (NR)
 
@@ -477,7 +477,7 @@ Administração e Gestão Qualquer curso Assistente de SEAD 2 8 de de nível Ges
 
 **Art. 28.** A implementação das medidas previstas neste normativo será monitorada pela Presidência do Tribunal de Justiça do Piauí e Corregedoria Geral de Justiça, com apoio da Supervisão dos Juizados Especiais e Núcleo Permanente de Métodos Consensuais de Solução de Conflitos.
 
-**Art. 29.** Ato da Presidência do Tribunal de Justiça do Piauí promoverá o início da implementação referida no dispositivo anterior, dando início à instauração da uniﬁcação dos Juizados Especiais.
+**Art. 29.** Ato da Presidência do Tribunal de Justiça do Piauí promoverá o início da implementação referida no dispositivo anterior, dando início à instauração da unificação dos Juizados Especiais.
 
 **Art. 30.** A transformação dos cargos, prevista no artigo 23 desta Lei, terá vigência a partir do momento da instalação do Fórum dos Juizados Especiais.
 

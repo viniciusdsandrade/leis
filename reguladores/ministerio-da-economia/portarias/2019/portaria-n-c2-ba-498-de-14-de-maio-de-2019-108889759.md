@@ -33,7 +33,7 @@ III - Unidade de Gestão de Pessoas: os serviços, unidades, Divisões e Coorden
 
 **Art. 3º** A GECC será devida ao servidor pelo desempenho eventual das atividades de:
 
-I - instrutoria presencial ou em ambiente virtual: ministrar aulas e atuar em atividades similares ou equivalentes em eventos de capacitação, presenciais ou por meio de recursos tecnológicos de telepresença, inclusive na condição de conferencista, palestrante e moderador de oﬁcinas;
+I - instrutoria presencial ou em ambiente virtual: ministrar aulas e atuar em atividades similares ou equivalentes em eventos de capacitação, presenciais ou por meio de recursos tecnológicos de telepresença, inclusive na condição de conferencista, palestrante e moderador de oficinas;
 
 II - desenho instrucional: ação intencional e sistemática de engenharia didático-pedagógica, podendo envolver as fases de diagnóstico, formulação, desenvolvimento, elaboração e revisão de material didático, implementação e avaliação de soluções de ensino ou capacitação, presencial e/ou à distância;
 
@@ -43,13 +43,13 @@ IV - monitoria presencial: suporte pedagógico orientado a complementar as ativi
 
 V - coaching: processo que visa o desenvolvimento de competências gerenciais e de liderança, conduzido por meio de encontros ou sessões, individuais ou coletivas;
 
-VI - mentoria: atividade desenvolvida por proﬁssional que, por meio de conhecimento acumulado e experiência diferenciada em alguma temática, atua potencializando o aprendizado e a construção de novos saberes, impulsionando a inovação e a criatividade das equipes envolvidas em projetos e processos especíﬁcos;
+VI - mentoria: atividade desenvolvida por profissional que, por meio de conhecimento acumulado e experiência diferenciada em alguma temática, atua potencializando o aprendizado e a construção de novos saberes, impulsionando a inovação e a criatividade das equipes envolvidas em projetos e processos específicos;
 
 VII - jurado ou examinador em banca examinadora ou de comissão: participar de banca ou comissão para realização de exames orais, realização de dinâmicas e entrevistas com candidatos, análise curricular, correção de provas discursivas, elaboração de questões de provas e julgamento de recursos interpostos por candidatos;
 
 VIII - logística de preparação e de realização de concurso público ou exame vestibular: atividades de planejamento, coordenação, supervisão, execução e avaliação, quando tais atividades não estiverem incluídas entre as atribuições permanentes dos servidores; e
 
-IX - aplicação, ﬁscalização ou avaliação de provas e de exame vestibular, bem como análise e seleção de propostas de concurso.
+IX - aplicação, fiscalização ou avaliação de provas e de exame vestibular, bem como análise e seleção de propostas de concurso.
 
 **§ 1º** A GECC não será devida pela realização de treinamentos em serviço ou por eventos de disseminação de conteúdos relativos às competências das unidades organizacionais de exercício do servidor.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154127
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154127/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154127"
-sha256_texto: "a524daf8e47ec6b90af9c3a049f238c8fc77c11f7e7203e296fc67eac2cc7e9d"
+sha256_texto: "3eeb1085eac9e4560359493b51afb4010e6a1c4dff172ad817b30f4c043b30dc"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 198, de 13 de outubro de 2026
@@ -137,7 +137,7 @@ III - 10% (dez por cento), relativamente aos períodos de apuração encerrados 
 
 D O C UM E N TO V A L ID AD O em ato do Poder Executivo, prioritários para o desenvolvimento regional. (Vide Lei nº 12.712, de 2012)
 
-7. Por fim, a Lei nº 12.715, de 2012, no art. 69, veio alterar o referido art. 3º da MP nº 2.199-14, de 2001, por meio dessa alteração, prorrogou-se o prazo final de uso do benefício de 31 de dezembro de 2013 para 31 de dezembro de 2018, mantendo- o no percentual de 30%.
+7. Por fim, a Lei nº 12.715, de 2012, no art. 69, veio alterar o referido art. 3º da MP nº 2.199-14, de 2001, por meio dessa alteração, prorrogou-se o prazo final de uso do benefício de 31 de dezembro de 2013 para 31 de dezembro de 2018, mantendo-o no percentual de 30%.
 
 Lei nº 12.715, de 2012.
 
@@ -245,7 +245,7 @@ Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021
 
 **Art. 31.** Para fins do disposto no art. 30 (elaboração de SC Cosit), serão observados os atos normativos, as soluções de consulta e de divergência sobre a matéria consultada proferidas pela Cosit, bem como as soluções de consulta interna da Cosit e os demais atos e decisões aos quais a legislação atribua efeito vinculante.
 
-17. De sorte que, com fundamento nos dispositivos citados da Lei nº 9.249, de 1995, da Instrução Normativa SRF nº 267, de 2002, e da Solução de Consulta Cosit nº 28, de 2015, encontra- se evidenciado que o valor correspondente ao adicional do Imposto de Renda não será computado
+17. De sorte que, com fundamento nos dispositivos citados da Lei nº 9.249, de 1995, da Instrução Normativa SRF nº 267, de 2002, e da Solução de Consulta Cosit nº 28, de 2015, encontra-se evidenciado que o valor correspondente ao adicional do Imposto de Renda não será computado
 
 10 Informação Interna da Receita Federal do Brasil
 

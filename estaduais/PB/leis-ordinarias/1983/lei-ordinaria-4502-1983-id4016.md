@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica o Poder Executivo autorizado a doar à Associação de Previdência dos Funcionários do Banco Nacional da Habi tação - PREVHAB - a área de terreno urbano localizada na confluência das Avenidas D. Pedro I com Princesa Isabel, nesta Capital, com os limites e dimensões seguintes: 39 m ao Sul; 48 m ao Norte; 58 m ao Nascente e 65 m ao Poente, totalizando 2.630 mº.
 
-**Art. 2º** - A área a que se refere o artigo anterior destina-se à construção do edifício sede da Agência do Banco Nacio- nal da Habitação, ficando fixado o prazo de doze meses, a contar, da vigencia desta Lei, para a elaboração do projeto e início das obras de construção.
+**Art. 2º** - A área a que se refere o artigo anterior destina-se à construção do edifício sede da Agência do Banco Nacional da Habitação, ficando fixado o prazo de doze meses, a contar, da vigencia desta Lei, para a elaboração do projeto e início das obras de construção.
 
 **Art. 32** - A doação contida nesta Lei fica condiciona da ao cumprimento da finalidade e prazo estipulados no artigo 2º, sob pena de reversão do imóvel ao patrimônio do Estado.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/44789"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44789/44789_texto_integral.pdf"
 sha256_fonte: "d2bc259d8205344050b59943786e9dcb36cd42944946682d681962eb15593c57"
-sha256_texto: "e10866ad8729c7832cdec0eeea3cc0e188a8d0147df203f7b83780dfff65a3ba"
+sha256_texto: "d15745b84ee7c568d259a26f5f36d6803c0f10455fe8984a3da1778285c768bd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Edna Aparecida Beato.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Edna Aparecida Beato por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Edna Aparecida Beato por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

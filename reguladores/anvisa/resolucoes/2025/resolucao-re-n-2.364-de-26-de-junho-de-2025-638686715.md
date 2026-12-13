@@ -335,25 +335,25 @@ Filtro Humid-Vent® Pedi
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-MAGLUMI PAPP-A (CLIA)
+MAGLUMI™ PAPP-A (CLIA)
 
 25351.844144/2018-59 / 80102512196
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0814232256
 
-MAGLUMI Dímero D (CLIA)
+MAGLUMI™ Dímero D (CLIA)
 
 25351.818434/2018-47 / 80102512203
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0814215254
 
-MAGLUMI FK 506 (CLIA)
+MAGLUMI™ FK 506 (CLIA)
 
 25351.844111/2018-17 / 80102512210
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0814205259
 
-MAGLUMI Troponina I (CLIA)
+MAGLUMI™ Troponina I (CLIA)
 
 25351.844107/2018-41 / 80102512197
 
@@ -365,7 +365,7 @@ MAGLUMI Anti-CCP (CLIA)
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0814178251
 
-MAGLUMI AFP (CLIA)
+MAGLUMI™ AFP (CLIA)
 
 25351.660445/2018-21 / 80102512202
 

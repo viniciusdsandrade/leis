@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/44965"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44965/44965_texto_integral.pdf"
 sha256_fonte: "f60375d3979896d2e0039169d46a10b530861603103394842d41dd81195cb951"
-sha256_texto: "0b535c85354665ffc8bf36b00eb3e67f416937e0bd711f56fa2a1e4fb7b9927f"
+sha256_texto: "7608aa02d1ca305afa8cd926ee1b24e967cacb8837ac8f10695b2dc8dffde387"
 baixado_em: "2026-10-30"
 ---
 
@@ -97,7 +97,7 @@ DAS NORMAS DE APLICAÇÃO DO ADIANTAMENTO
 
 **§ 3º** A apresentação de justificativa nos termos do § 2º deste artigo não exime de responsabilidade o servidor que efetivar contratação nitidamente em desacordo com as condições praticadas no mercado.
 
-**Art. 12.** A cada pagamento efetuado, o servidor responsável exigirá o comprovante correspondente, o qual poderá ser nota fiscal, nota simplifi cada, cupom fiscal ou recibo.
+**Art. 12.** A cada pagamento efetuado, o servidor responsável exigirá o comprovante correspondente, o qual poderá ser nota fiscal, nota simplificada, cupom fiscal ou recibo.
 
 **§ 1º** Nos documentos comprobatórios das despesas efetuadas deverão constar a identificação e o CNPJ da empresa e descrição clara do serviço ou produto, não se admitindo generalizações ou abreviaturas que impossibilitem identificá-lo.
 
@@ -119,7 +119,7 @@ DAS NORMAS DE APLICAÇÃO DO ADIANTAMENTO
 
 **Art. 16.** Encerrado o prazo para a prestação de contas sem que o servidor responsável a tenha apresentado, a Diretoria de Finanças o cientificará mediante
 
-notifi cação no processo, concedendo-lhe o prazo final e improrrogável de cinco dias úteis para prestar contas.
+notificação no processo, concedendo-lhe o prazo final e improrrogável de cinco dias úteis para prestar contas.
 
 **Art. 17.** A prestação de contas far-se-á mediante apresentação dos seguintes documentos à Diretoria de Finanças:
 

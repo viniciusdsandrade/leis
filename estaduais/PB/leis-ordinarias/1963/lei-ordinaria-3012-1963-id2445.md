@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA Abril de 1963
 
-LEI N.° 3.012 , de 17 de Autoriza a abertura de créditos suplementares até a impor- tância de Cr$ 100.000.000,00.
+LEI N.° 3.012 , de 17 de Autoriza a abertura de créditos suplementares até a importância de Cr$ 100.000.000,00.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

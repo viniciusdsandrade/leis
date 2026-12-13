@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6. 021 , de 29 de dezembro de 1994
 
-Modifica o artigo 30 e seu pará- grafo único da Lei no 4.936 de 14 de julho de 1987 e dá outras providênc ias.
+Modifica o artigo 30 e seu parágrafo único da Lei no 4.936 de 14 de julho de 1987 e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lo - O artigo 30 e seu parágrafo único da Lei no 4.936, de julho de 1987, passam a vigorar com as seguintes re- dações:
+Art. lo - O artigo 30 e seu parágrafo único da Lei no 4.936, de julho de 1987, passam a vigorar com as seguintes redações:
 
-" Art. 30- Os cargos que integram a Categoria Fun- cional de Auditor de Contas Públicas - ACI-1801 privativo s de di- plomados em cursos de nível superior nas áreas da Administr ação , Arquitetu ra, Contabilid ade, Direito, Economia, Engenhari a e Esta- tística, distribuir -se-ão em três (03) classes, composta de sete (7) níveis de venciment os, cada um, com as seguintes atribuiçõ es:
+" Art. 30- Os cargos que integram a Categoria Funcional de Auditor de Contas Públicas - ACI-1801 privativo s de diplomados em cursos de nível superior nas áreas da Administr ação , Arquitetu ra, Contabilid ade, Direito, Economia, Engenhari a e Estatística, distribuir -se-ão em três (03) classes, composta de sete (7) níveis de venciment os, cada um, com as seguintes atribuiçõ es:
 
-I - Exercer as atividade s de auditoria em todos os níveis e praticar os atos inerentes à fiscalizaç ão contábil, finan ceira, orçamentá ria, operacion al e patrimoni al nos órgãos e enti- dade da administra ção direta, indireta e fundacion al do Poder Exe- cutivo, quanto à legalidad e, legitimida de, economici dade, aplica- ção de subvençõe s e renúncias de receitas;
+I - Exercer as atividade s de auditoria em todos os níveis e praticar os atos inerentes à fiscalizaç ão contábil, finan ceira, orçamentá ria, operacion al e patrimoni al nos órgãos e entidade da administra ção direta, indireta e fundacion al do Poder Executivo, quanto à legalidad e, legitimida de, economici dade, aplicação de subvençõe s e renúncias de receitas;
 
-II - Analisar o cumprimen to das metas previstas no plano plurianua l, a execução dos programas de governo e dos orça- mentos do Estado;
+II - Analisar o cumprimen to das metas previstas no plano plurianua l, a execução dos programas de governo e dos orçamentos do Estado;
 
 III - Analisar e relatar, dentro dos princípio s
 
@@ -37,7 +37,7 @@ CAF./vl"
 
 \* GOVERNO DO ESTADO DA PARAIBA Fl.02
 
-legalidade, impessoalidade, moralidade e publicidade a eficiên- cia e eficácia da gestão dos órgãos e entidades da administra- ção estadual, bem como a aplicação de Recursos Públicos por en- tidades de direito privado"i
+legalidade, impessoalidade, moralidade e publicidade a eficiência e eficácia da gestão dos órgãos e entidades da administração estadual, bem como a aplicação de Recursos Públicos por entidades de direito privado"i
 
 Parágrafo Onico - O Grupo Ocupacional Auditoria e Controle Interno é composto por 75 (setenta e cinco) cargos de auditores de Contas Públicas.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7776"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7776/7776_texto_integral.pdf"
 sha256_fonte: "7861cd160f7235657d5243d238dd72c2d3781484344f12aa03ba10a4e31e2ca8"
-sha256_texto: "821e6bff1043a0d1f00e0f48677f1703d184b5b19ba42f69d5a4c855fccf701f"
+sha256_texto: "d3e0514584f8aa7a5c65dc0af201b2c350f344a01bb18b195eaf49b35e2f3aa1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS, ATRAVÉS DE SEU ÓRGÃO COMPETENTE,
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica autorizado o Poder Executivo através do seu órgão competente, a incluir no orçamento verba destinada á Associação Amigos de Animais de Campinas.
+**Artigo 1º** - Fica autorizado o Poder Executivo através do seu órgão competente, a incluir no orçamento verba destinada á Associação Amigos de Animais de Campinas.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 09 de novembro de 1993.
 

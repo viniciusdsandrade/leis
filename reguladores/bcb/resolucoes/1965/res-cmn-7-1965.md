@@ -38,7 +38,7 @@ b) responsável geral pela contabilidade, dirigente de auditoria interna, contro
 
 c) cargo diretivo, de chefia ou de assessoria em serviço técnico em repartição fazendária da União, Estados ou Municípios e suas autarquias econômicas.
 
-III - O exame do pedido de registro será procedido no prazo de 60 (sessenta) dias a contar da data da sua entrega, subordinando- se a sua concessão, além do exame da documentação, à verificação, a critério do Banco Central, de auditorias efetuadas pelo requerente nas quais não se constate:
+III - O exame do pedido de registro será procedido no prazo de 60 (sessenta) dias a contar da data da sua entrega, subordinando-se a sua concessão, além do exame da documentação, à verificação, a critério do Banco Central, de auditorias efetuadas pelo requerente nas quais não se constate:
 
 a) a omissão propositada de serviço prestado;
 

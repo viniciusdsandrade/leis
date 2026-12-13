@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/41712"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2016/41712/41712_texto_integral.pdf"
 sha256_fonte: "f990bb7ba4710ef0c7c43e878064ba7d8ed2f418c9692a2ee1fb6e68ed67be2e"
-sha256_texto: "1c156315f0a64db6fa6c2b701c33d2ef21d3aa659024ff8b9a9400ba894a03be"
+sha256_texto: "cadc48c8a595e7840362df8b61c38901095e89f3a4cb59faba72a4e5f528da7f"
 baixado_em: "2026-10-21"
 ---
 
@@ -131,7 +131,7 @@ V - outros serviços especializados, esterilização de materiais, farmácia, in
 
 **Art. 5º** - São atribuições do Serviço de Atenção Domiciliar:
 
-I - atender em todo o Município pacientes portadores de doenças crônico- degenerativas agudizadas, portadores de patologias que necessitam de cuidados paliativos e portadores de incapacidade funcional, provisória ou permanente, sendo também priorizados os atendimentos a idosos com dificuldades especiais, que denotem necessidade de atendimento domiciliar, sendo os mesmos dependentes de cuidados de equipe multiprofissional de média e alta complexidade;
+I - atender em todo o Município pacientes portadores de doenças crônico-degenerativas agudizadas, portadores de patologias que necessitam de cuidados paliativos e portadores de incapacidade funcional, provisória ou permanente, sendo também priorizados os atendimentos a idosos com dificuldades especiais, que denotem necessidade de atendimento domiciliar, sendo os mesmos dependentes de cuidados de equipe multiprofissional de média e alta complexidade;
 
 II - buscar a melhoria da qualidade de vida, promoção de saúde, autonomia do paciente e/ou cuidador, entendimento e apropriação das patologias e cuidados do paciente.
 

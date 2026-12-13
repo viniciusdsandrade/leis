@@ -19,6 +19,6 @@ Portaria nº 56, de 27 de outubro de 2021
 
 O Presidente do Conselho Regional de Medicina do Estado do Rio Grande do Sul - Cremers, no uso de suas atribuições que lhe confere a Lei nº 3.268 de 30 de setembro de 1957, regulamentadas pelo Decreto nº. 44.045, de 19 de julho de 1958, resolve que em cumprimento ao disposto no Edital n.º 01/2019, item 18 - DAS DISPOSIÇÕES FINAIS - subitem 18.4, fica prorrogado, por:
 
- Mais 02 (dois) anos, a contar de 30 de outubro de 2021, a validade do concurso público, homologado pelo edital de 30 de outubro de 2019 para o cargo de Médico Fiscal.
+• Mais 02 (dois) anos, a contar de 30 de outubro de 2021, a validade do concurso público, homologado pelo edital de 30 de outubro de 2019 para o cargo de Médico Fiscal.
 
 Carlos Isaia Filho

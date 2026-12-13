@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153122
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153122/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153122"
-sha256_texto: "18b937d44a60af4acd0a4386127b3e408acfddee63ca3d75cffa98336bdb5017"
+sha256_texto: "240118c9712d2b3b023a5dd05e112478580a74a958540577f91365bab40d474a"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -39,7 +39,7 @@ CNPJ/CPF
 
 Assunto: Imposto sobre a Renda de Pessoa Física - IRPF APOSTAS DE QUOTA FIXA. LEI Nº 14.790, DE 2023. PROMULGAÇÃO DE PARTES VETADAS. TRIBUTAÇÃO DEFINITIVA. CÁLCULO DO PRÊMIO LÍQUIDO. PERÍODO DE APURAÇÃO. RESPONSABILIDADE PELO RECOLHIMENTO. Os prêmios líquidos obtidos em loteria de apostas de quota fixa e no
 
-“fantasy sport” estão sujeitos à tributação definitiva. O contribuinte deverá apurar anualmente, em relação aos resultados auferidos no ano-calendário anterior e a todos os agentes operadores, o resultado líquido das apostas, mediante a soma dos ganhos e a subtração das perdas, calculado de forma separada para cada uma das naturezas de aposta (eventos reais de temática esportiva, eventos virtuais de jogos on- line e “fantasy sport”). O prêmio líquido será o resultado da soma dos resultados positivos apurados de forma separada para cada natureza prevista. O cálculo do imposto será de responsabilidade do contribuinte, que deverá apurar no mês de março o imposto incidente sobre o prêmio líquido, por meio de aplicação disponibilizada no site da Secretaria Especial da Receita Federal do Brasil na internet, efetuando o pagamento até o último dia do mês de abril. Dispositivos Legais: Lei nº 14.790, de 29 de dezembro de 2023, art. 31, §§ 1º ao 3º; Instrução Normativa RFB nº 1.500, de 29 de outubro de 2014, arts. 20, 21, 21-A e 21-B.
+“fantasy sport” estão sujeitos à tributação definitiva. O contribuinte deverá apurar anualmente, em relação aos resultados auferidos no ano-calendário anterior e a todos os agentes operadores, o resultado líquido das apostas, mediante a soma dos ganhos e a subtração das perdas, calculado de forma separada para cada uma das naturezas de aposta (eventos reais de temática esportiva, eventos virtuais de jogos online e “fantasy sport”). O prêmio líquido será o resultado da soma dos resultados positivos apurados de forma separada para cada natureza prevista. O cálculo do imposto será de responsabilidade do contribuinte, que deverá apurar no mês de março o imposto incidente sobre o prêmio líquido, por meio de aplicação disponibilizada no site da Secretaria Especial da Receita Federal do Brasil na internet, efetuando o pagamento até o último dia do mês de abril. Dispositivos Legais: Lei nº 14.790, de 29 de dezembro de 2023, art. 31, §§ 1º ao 3º; Instrução Normativa RFB nº 1.500, de 29 de outubro de 2014, arts. 20, 21, 21-A e 21-B.
 
 RELATÓRIO
 
@@ -157,7 +157,7 @@ V - o texto constante do Anexo XI.
 
 (disponível em https://www.gov.br/receitafederal/pt-br/centrais-de- conteudo/publicacoes/perguntas-e-respostas/dirpf/p-r-irpf-2026-v1-00-2026-04-23.pdf/view), transcrito, parcialmente, abaixo:
 
-“PRÊMIOS EM DINHEIRO – LOTERIAS DE APOSTAS DE QUOTA FIXA (BETS) 318 – Como são tributados os prêmios em dinheiro distribuídos por loterias de apostas de quota fixa (eventos reais de temática esportiva e eventos virtuais de jogos on-line) e fantasy sport? Estão sujeitos à tributação definitiva, em função do disposto no art. 31 da Lei nº 14.790, de 29 de dezembro de 2023, os prêmios líquidos obtidos em apostas na loteria de apostas de quota fixa (quando o apostador sabe antecipadamente o valor do prêmio no momento da aposta – as bets) e no fantasy sport. O contribuinte deverá anualmente, em relação aos resultados auferidos no ano- calendário anterior: 1) apurar, em relação a todos os agentes operadores, o resultado líquido das apostas, mediante a soma dos ganhos e a subtração das perdas, calculado de forma separada para cada uma das naturezas de aposta (eventos reais de temática esportiva, eventos virtuais de jogos on-line, e fantasy sport); 2) calcular o prêmio líquido, que será o resultado da soma dos resultados positivos apurados de forma separada para cada natureza prevista no item 1; 3) o valor do prêmio líquido de que trata o item 2 deverá ser informado na ficha Rendimentos Sujeitos à Tributação Exclusiva/Definitiva, no Tipo de Rendimento “13
+“PRÊMIOS EM DINHEIRO – LOTERIAS DE APOSTAS DE QUOTA FIXA (BETS) 318 – Como são tributados os prêmios em dinheiro distribuídos por loterias de apostas de quota fixa (eventos reais de temática esportiva e eventos virtuais de jogos on-line) e fantasy sport? Estão sujeitos à tributação definitiva, em função do disposto no art. 31 da Lei nº 14.790, de 29 de dezembro de 2023, os prêmios líquidos obtidos em apostas na loteria de apostas de quota fixa (quando o apostador sabe antecipadamente o valor do prêmio no momento da aposta – as bets) e no fantasy sport. O contribuinte deverá anualmente, em relação aos resultados auferidos no ano-calendário anterior: 1) apurar, em relação a todos os agentes operadores, o resultado líquido das apostas, mediante a soma dos ganhos e a subtração das perdas, calculado de forma separada para cada uma das naturezas de aposta (eventos reais de temática esportiva, eventos virtuais de jogos on-line, e fantasy sport); 2) calcular o prêmio líquido, que será o resultado da soma dos resultados positivos apurados de forma separada para cada natureza prevista no item 1; 3) o valor do prêmio líquido de que trata o item 2 deverá ser informado na ficha Rendimentos Sujeitos à Tributação Exclusiva/Definitiva, no Tipo de Rendimento “13
 
 – Prêmios líquidos obtidos em loterias de apostas de quota fixa – Lei nº 14.790/2023”; 4) apurar, no mês de março o imposto incidente sobre o valor do prêmio líquido calculado conforme disposto no item 2 que exceder o valor da primeira faixa da tabela de incidência anual do IRPF (para o ano-calendário de 2025, esse valor foi de R$ 28.467,20), mediante aplicação da alíquota de 15% (quinze por cento) por meio de aplicação disponibilizada no site da Secretaria Especial da Receita Federal do Brasil na internet; e 5) efetuar o pagamento do imposto apurado até o último dia útil do mês de abril. Atenção: A Secretaria Especial da Receita Federal do Brasil – RFB desenvolveu aplicativo específico com a finalidade de apurar o Imposto sobre a Renda da Pessoa Física – IRPF sobre o prêmio líquido obtido por pessoas físicas em apostas de loteria de quota fixa e em jogos de fantasy sport ao longo do ano-calendário de 2025. Sua utilização é restrita a essa finalidade, não sendo destinado ao cálculo do imposto sobre a renda incidente sobre outros tipos de rendimentos ou períodos de apuração.
 
@@ -165,7 +165,7 @@ O aplicativo pode ser acessado no seguinte endereço: https://www.gov.br/receita
 
 - o contribuinte deverá verificar se os valores informados no ComprovaBet somados aos valores informados por outros agentes operadores de apostas implicam apuração e posterior pagamento do IRPF; para isso, o contribuinte poderá utilizar a aplicação específica disponibilizada pela RFB, com endereço especificado acima; - caso o contribuinte esteja obrigado à apresentação da Declaração de Ajuste Anual - DAA, deverá nela informar o valor dos saldos das contas gráficas do apostador, constantes do ComprovaBet fornecido por cada um dos agentes operadores de apostas, na ficha “Bens e Direitos”. Exemplo: O agente operador SAIONARA possui 3 marcas: Saionara1, Saionara2 e Saionara3. O apostador João ganhou, em 2025, apostando no agente operador SAIONARA: # R$ 20.000,00 em evento real na marca Saionara1; # R$ 10.000,00 em evento virtual na marca Saionara1; # R$ 12.000,00 em evento real na marca Saionara2; O apostador João perdeu, em 2025, apostando no agente operador SAIONARA:
 
-# R$ 4.000,00 em evento virtual na marca Saionara3; O agente operador SAMURAI utiliza como marca o próprio nome “Samurai”. O apostador João ganhou, em 2025, apostando no agente operador SAMURAI: # R$ 30.000,00 em evento real na marca Samurai; O apostador João perdeu, em 2025, apostando no agente operador SAMURAI: # R$ 5.000,00 em evento virtual na marca Samurai; O agente operador SOL NASCENTE utiliza como marca o próprio nome “Sol Nascente”. O apostador João perdeu, em 2025, apostando no agente operador SOL NASCENTE: # R$ 40.000,00 em evento virtual na marca Sol Nascente; Apuração do resultado, separado por natureza de apostas, para cada agente operador:  Resultado de João em SAIONARA: # Soma resultados evento real: R$ 20mil (Saionara1) + R$ 12mil (Saionara2) = R$ 32mil
+# R$ 4.000,00 em evento virtual na marca Saionara3; O agente operador SAMURAI utiliza como marca o próprio nome “Samurai”. O apostador João ganhou, em 2025, apostando no agente operador SAMURAI: # R$ 30.000,00 em evento real na marca Samurai; O apostador João perdeu, em 2025, apostando no agente operador SAMURAI: # R$ 5.000,00 em evento virtual na marca Samurai; O agente operador SOL NASCENTE utiliza como marca o próprio nome “Sol Nascente”. O apostador João perdeu, em 2025, apostando no agente operador SOL NASCENTE: # R$ 40.000,00 em evento virtual na marca Sol Nascente; Apuração do resultado, separado por natureza de apostas, para cada agente operador: ⇨ Resultado de João em SAIONARA: # Soma resultados evento real: R$ 20mil (Saionara1) + R$ 12mil (Saionara2) = R$ 32mil
 
 # Soma resultados evento virtual: R$ 10mil (Saionara1) - R$ 4mil (Saionara3) = R$ 6mil
 
@@ -179,7 +179,7 @@ Saionara3 0,00 -4.000,00
 
 TOTAL por evento 32.000,00 6.000,00
 
- Resultado de Joas em SAMURAI: # Soma resultados evento real: R$ 30mil (Samurai) # Soma resultados evento virtual: perda de R$ 5mil (Samurai)
+⇨ Resultado de Joas em SAMURAI: # Soma resultados evento real: R$ 30mil (Samurai) # Soma resultados evento virtual: perda de R$ 5mil (Samurai)
 
 SAMURAI Eventos Reais (R$) Eventos Virtuais (R$)
 
@@ -187,7 +187,7 @@ Samurai 30.000,00 -5.000,00
 
 TOTAL por evento 30.000,00 -5.000,00
 
- Resultado de João em SOL NASCENTE:
+⇨ Resultado de João em SOL NASCENTE:
 
 # Soma resultados evento real: nulo (não houve apostas) # Soma resultados evento virtual: perda de R$ 40mil (Sol Nascente)
 
@@ -197,7 +197,7 @@ Sol Nascente 0,00 -40.000,00
 
 TOTAL por evento 0,00 -40.000,00
 
-Cálculo do prêmio líquido:  Resultado líquido de João em eventos reais (todos os agentes operadores): R$ 32.000,00 + R$ 30.000,00 = R$ 62.000,00 (ganho)  Resultado líquido de João em eventos virtuais (todos os agentes operadores): R$ 6.000,00 - R$ 5.000,00 -R$ 40.000,00 = - R$ 39.000,00 (perda)
+Cálculo do prêmio líquido: ⇨ Resultado líquido de João em eventos reais (todos os agentes operadores): R$ 32.000,00 + R$ 30.000,00 = R$ 62.000,00 (ganho) ⇨ Resultado líquido de João em eventos virtuais (todos os agentes operadores): R$ 6.000,00 - R$ 5.000,00 -R$ 40.000,00 = - R$ 39.000,00 (perda)
 
 TOTAL dos ag. operadores R$ 62.000,00 - R$ 39.000,00
 

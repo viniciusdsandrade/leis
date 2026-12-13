@@ -35,7 +35,7 @@ O Presidente da Assembléia faz saber que o Foder
 
 **Art. 19** - Fica concedida a Laura Gomes da Silva, filha do falecido cabo da Polícia Militar do Estado da Paraíba, Jo sé Gomes da Silva, uma pensão mensal de Cr$ 300,00 (trezentos cru - zeiros).
 
-**Art. 2º** - Para atender às despesas decorrertes - com a publicaçao da presente Lei, fica o Govêrno do Estado autori- zado a abrir, pela Secretaria das Finanças, o crédito especial que se tornar necessário.
+**Art. 2º** - Para atender às despesas decorrertes - com a publicaçao da presente Lei, fica o Govêrno do Estado autorizado a abrir, pela Secretaria das Finanças, o crédito especial que se tornar necessário.
 
 **Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Para iba, 16 de outubro de 1952.
 

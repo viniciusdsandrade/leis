@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESEOA, P.B.
 
-LEI N° 200, DE 9 DE NOVEMBRO DE 1948 Abre credito especial para cons- trução do serviço de abastecimento da - gua a cidade de S. Joao do Cariri. O Fresidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguin- te Lei:
+LEI N° 200, DE 9 DE NOVEMBRO DE 1948 Abre credito especial para construção do serviço de abastecimento da - gua a cidade de S. Joao do Cariri. O Fresidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autori- zado a fazer o serviço de abastecimento dágua da cidade de S. João do Cariri, neste Estado.
+**Art. 18** - Fica o Govêrno do Estado autorizado a fazer o serviço de abastecimento dágua da cidade de S. João do Cariri, neste Estado.
 
-**Art. 28** - Para ocorrer às despesas do ser- viço referido no artigo 18 fica aberto o crédito especial de @$ 300.000,00 ( Trezentos n11 cruzeiros ) à Secretaria de Agricultura, Viação e Obras Públicas e terá a sua vi- gência prorrogada até o exercício de 1949.
+**Art. 28** - Para ocorrer às despesas do serviço referido no artigo 18 fica aberto o crédito especial de @$ 300.000,00 ( Trezentos n11 cruzeiros ) à Secretaria de Agricultura, Viação e Obras Públicas e terá a sua vigência prorrogada até o exercício de 1949.
 
 **Art. 38** - Revogam-se as disposições em con trario. Paço da Assembleia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Harin Midinbaut PRESIDENTE Jark Fritherne Frentł 18 SECRETÁRIO/ 20 SECRETARIO
 

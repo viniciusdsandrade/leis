@@ -21,7 +21,7 @@ LEI N. 3.990 , de 02 de Dispõe sobre a denominação de vilas, cidades, logrado
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica vedado atribuir às vilas, cida- des, ruas, avenidas e aos bens públicos de propriedade do Estado e dos Municípios, Autarquias, Fundação ou Sociedade de Economia Mista, nas quais o Estado ou Município sejam acionistas majoritários, nomes de pessoas vivas, conforme dispõe o Art. 163 da Emenda Constitucio- nal Estadual n° 01 de 16 de junho de 1970.
+**Art. 19** - Fica vedado atribuir às vilas, cidades, ruas, avenidas e aos bens públicos de propriedade do Estado e dos Municípios, Autarquias, Fundação ou Sociedade de Economia Mista, nas quais o Estado ou Município sejam acionistas majoritários, nomes de pessoas vivas, conforme dispõe o Art. 163 da Emenda Constitucional Estadual n° 01 de 16 de junho de 1970.
 
 Parágrafo Único - Esta proibição se estende aos bens pertencentes a empresas concessionarias de serviço público.
 

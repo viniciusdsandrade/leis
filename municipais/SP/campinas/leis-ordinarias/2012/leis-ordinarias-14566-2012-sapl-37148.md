@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37148"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37148/37148_texto_integral.pdf"
 sha256_fonte: "2be20ea2d934fc9a5e16504cfaaac4f078307c70d4adc746133deece080c829c"
-sha256_texto: "1f93c0d3e39e3f5f6b7dfd966b74e7a0964cd49cb7e3a1521b323fad6ecca8c9"
+sha256_texto: "14fe0bfddf878d9881b1bd9991169e75b337eae02ebafb2f577abba0edadd7eb"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,7 +21,7 @@ LEI N° 14.566 DE 28 DE DEZEMBRO DE 2012 ALTERA DISPOSITIVOS DA LEI Nº 6.327, D
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Os artigos 1º, 2º e 3º da Lei nº 6.327, de 14 de dezembro de 1990, passam a vigorar com as seguintes alterações: “Art. 1º Fica desincorporada da classe de bens de uso comum do povo e transferida para a dos bens dominicais do Município de Campinas, a área de terreno abaixo descrita: ‘Parte da Praça I, do quarteirão 7474 do Cadastro Municipal, no loteamento Parque Universitário de Viracopos, de propriedade da Municipalidade, com área de 9.379,32m² e as seguintes medidas e confrontações: 61,69m, onde confronta com a Rua Ruy Rodrigues (Estrada de Santa Lúcia); 14,29m em curva, mais 120,00m, mais 13,00m, mais 58,00m, em linhas quebradas, onde confronta com o remanescente da Praça; 141,17m onde confronta com a Av. Benedito Roberto Barbosa; 14,29m em curva, na conﬂ ência entre a Av. Benedito Roberto Barbosa e a Av. Ruy Rodrigues.’
+**Art. 1º** Os artigos 1º, 2º e 3º da Lei nº 6.327, de 14 de dezembro de 1990, passam a vigorar com as seguintes alterações: “Art. 1º Fica desincorporada da classe de bens de uso comum do povo e transferida para a dos bens dominicais do Município de Campinas, a área de terreno abaixo descrita: ‘Parte da Praça I, do quarteirão 7474 do Cadastro Municipal, no loteamento Parque Universitário de Viracopos, de propriedade da Municipalidade, com área de 9.379,32m² e as seguintes medidas e confrontações: 61,69m, onde confronta com a Rua Ruy Rodrigues (Estrada de Santa Lúcia); 14,29m em curva, mais 120,00m, mais 13,00m, mais 58,00m, em linhas quebradas, onde confronta com o remanescente da Praça; 141,17m onde confronta com a Av. Benedito Roberto Barbosa; 14,29m em curva, na confl ência entre a Av. Benedito Roberto Barbosa e a Av. Ruy Rodrigues.’
 
 Parágrafo Único O bem público descrito no caput será objeto de plano de regularização do parcelamento urbano denominado “Parque Universitário IV de Viracopos”, composto pelos seguintes lotes:
 
@@ -49,7 +49,7 @@ XI - Lote 3, localizado na quadra B, quarteirão 8815 do Cadastro Municipal, com
 
 XII - Lote 4, localizado na quadra B, quarteirão 8815 do Cadastro Municipal, com área de 400,20m² e as seguintes medidas e confrontações: 3,79m onde confronta com a Rua Projetada nº 2 do mesmo loteamento; 33,87m onde confronta com o lote 3 do mesmo quarteirão; 12,38m onde confronta com o lote 5 do mesmo quarteirão; 24,72m onde confronta com a Rua Projetada nº 1 do mesmo loteamento;
 
-XIII - Lote 1, localizado na quadra A, quarteirão 8802 do Cadastro Municipal, com área de 723,47m², com as seguintes medidas e confrontações: 20,13m onde confronta com a Avenida Benedito Roberto Barbosa; 14,29m em curva, na conﬂ uência da Avenida Benedito Roberto Barbosa com a Avenida Rui Rodrigues; 16,57m onde confronta com a Avenida Rui Rodrigues; 28,66m onde confronta com os lotes 2 e 3 do mesmo quarteirão; 0,72m mais 1,10m em linhas quebradas onde confronta com o lote 4 do mesmo quarteirão; 25,00m onde confronta com o lote 9 do mesmo quarteirão;
+XIII - Lote 1, localizado na quadra A, quarteirão 8802 do Cadastro Municipal, com área de 723,47m², com as seguintes medidas e confrontações: 20,13m onde confronta com a Avenida Benedito Roberto Barbosa; 14,29m em curva, na confluência da Avenida Benedito Roberto Barbosa com a Avenida Rui Rodrigues; 16,57m onde confronta com a Avenida Rui Rodrigues; 28,66m onde confronta com os lotes 2 e 3 do mesmo quarteirão; 0,72m mais 1,10m em linhas quebradas onde confronta com o lote 4 do mesmo quarteirão; 25,00m onde confronta com o lote 9 do mesmo quarteirão;
 
 XIV - lote 5, localizado na quadra B, quarteirão 8815 do Cadastro Municipal, com área, medidas e confrontações a serem apurados através de levantamento;
 

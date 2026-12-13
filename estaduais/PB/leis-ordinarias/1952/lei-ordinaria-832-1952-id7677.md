@@ -25,17 +25,17 @@ baixado_em: 2026-10-13
 
 LEI Nº 832, de 24 de novembro de 1952. Prorroga por mais dois anos a vigência de que trata a Lei nº 565, de 5 de outubro de 1951.
 
-Art. lº - Fica prorrogada por mais dois anos a vigên - cia do crédito especial, aberto com a Lei nº 565, de 5 de outubro de 1951, destinado a auxiliar a construção do "Hospital Municipal de An- tenor Navarro".
+Art. lº - Fica prorrogada por mais dois anos a vigên - cia do crédito especial, aberto com a Lei nº 565, de 5 de outubro de 1951, destinado a auxiliar a construção do "Hospital Municipal de Antenor Navarro".
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua pu-
 
-- 767 - blicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- soa, 24 de novembro de 1952; 64º da Proclamaçao da Republica. JOSÉ AMÉRICO
+- 767 - blicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 24 de novembro de 1952; 64º da Proclamaçao da Republica. JOSÉ AMÉRICO
 
 (Publicada no "Diário Oficial" de 26.11.52). """"М""""Н"""И
 
 LEI Nº 833, de 24 de novembro de 1952. Autoriza o Executivo Municipal de Santa Rita e negociar um mnprestimo com a Caixa Economica Federal, na Paraiba.
 
-**Art. 12** - Fica a Prefeitura Nunicipal de Santa Rita au torizada a contrair, com a Caixa Econômica Federal da Paraíba, um em- préstimo até a importância de C$ 1.000.000,00 (hum milhao de cruzei - ros).
+**Art. 12** - Fica a Prefeitura Nunicipal de Santa Rita au torizada a contrair, com a Caixa Econômica Federal da Paraíba, um empréstimo até a importância de C$ 1.000.000,00 (hum milhao de cruzei - ros).
 
 **Art. 2º** - Para garantia do empréstimo a Prefeitura de Santa Rita emitirá mil apólices ao portador, aos juros de 10% ( dez por cento), no valor nominal de 0$ 1.000,00 (mil cruzeiros) cada uma.
 

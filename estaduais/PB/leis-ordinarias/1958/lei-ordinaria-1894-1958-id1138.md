@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.894 de 9 de de 19 58 Dezembro Autoriza à abertura do credi- to espocial de E 3.000.000,00, pa- ra o fim que especifica.
+LEI N. 1.894 de 9 de de 19 58 Dezembro Autoriza à abertura do credito espocial de E 3.000.000,00, para o fim que especifica.
 
 O Governador do Estado da Paraíba: Paço saber que o Pouer begislativo decreta e eu sanciono a seguinte Dei: Ari. 19 - Fica o Polor Execuvivo autorizado a construir na cidade de Campina Grande, um predio destinado do Centro de Saúde.
 

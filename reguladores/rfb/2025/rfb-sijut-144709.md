@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144709
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144709/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144709"
-sha256_texto: "0eb34f0da5eb61f3c93ae635eb3716d5bc59c98d08d8c1e43c4d2333d78e97be"
+sha256_texto: "efdb5935697abf3c68d07488ddeb18c106b133f79d33d515e183515ac2c8b5be"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 89, de 18 de junho de 2025
@@ -101,7 +101,7 @@ IV - Contribuição para Financiamento da Seguridade Social - COFINS.
 
 9. Da leitura das normas relativas à instituição do Regime Especial Tributário do Patrimônio de Afetação, verifica-se que este foi criado para conferir maiores garantias aos adquirentes de imóveis sob regime de incorporação, quando sujeitos à sistemática da Lei e após o devido registro do patrimônio de afetação em cartório para a obra específica. 10. Ao aderir ao regime, o incorporador do empreendimento passa a se submeter a diversas regras de fiscalização e escrituração para, nessa qualidade, adquirir o benefício de tributação unificada sobre os valores recebidos dos compradores das unidades imobiliárias do empreendimento. 11. Demonstra-se, das normas apresentadas, que o regime é aplicável ao incorporador, que é assim definido pela Lei nº 4.591, de 16 de dezembro de 1964:
 
-**Art. 29.** Considera-se incorporador a pessoa física ou jurídica, comerciante ou não, que embora não efetuando a construção, compromisse ou efetive a venda de frações ideais de terreno objetivando a vinculação de tais frações a unidades autônomas, (VETADO) em edificações a serem construídas ou em construção sob regime condominial, ou que meramente aceite propostas para efetivação de tais transações, coordenando e levando a têrmo a incorporação e responsabilizando- se, conforme o caso, pela entrega, a certo prazo, preço e determinadas condições, das obras concluídas.
+**Art. 29.** Considera-se incorporador a pessoa física ou jurídica, comerciante ou não, que embora não efetuando a construção, compromisse ou efetive a venda de frações ideais de terreno objetivando a vinculação de tais frações a unidades autônomas, (VETADO) em edificações a serem construídas ou em construção sob regime condominial, ou que meramente aceite propostas para efetivação de tais transações, coordenando e levando a têrmo a incorporação e responsabilizando-se, conforme o caso, pela entrega, a certo prazo, preço e determinadas condições, das obras concluídas.
 
 **Parágrafo único.** Presume-se a vinculação entre a alienação das frações do terreno e o negócio de construção, se, ao ser contratada a venda, ou promessa de venda ou de cessão das frações de terreno, já houver sido aprovado e estiver em vigor, ou pender de aprovação de autoridade administrativa, o respectivo projeto de construção, respondendo o alienante como incorporador. (sem grifos no original)
 

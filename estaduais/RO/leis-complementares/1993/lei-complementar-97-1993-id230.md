@@ -413,7 +413,7 @@ VI - outras atividades correlatas.
 
 I - em relação à Assessoria de Plane jamento:
 
-a) elaborar os orçamentos pluria nuais de investimento, os orçamentos, programas e programação fi nanceira;
+a) elaborar os orçamentos pluria nuais de investimento, os orçamentos, programas e programação financeira;
 
 b) supervisionar a programação ge ral das atividades do Departamento Estadual de Trânsito-DETRAN/FO;
 
@@ -569,7 +569,7 @@ XVIII - executar as atividades relativas à administração de material e patrim
 
 I - supervisionar as atividades da ad ministração contábil-financeira;
 
-II - assistir ao Diretor Administrativo nos assuntos referentes à execução e controle orçamentário, fi nanças, contabilidade e arrecadação;
+II - assistir ao Diretor Administrativo nos assuntos referentes à execução e controle orçamentário, finanças, contabilidade e arrecadação;
 
 III - promover o recolhimento, ao Banco do Estado de Rondônia S/A - BERON, em conta de depósito, a ordem monetá do Departamento Estadual de Transito-DETRAN os valores rios recebidos;
 
@@ -799,7 +799,7 @@ VI - colaborar com a Divisão de Policia mento e Fiscalização de Trânsito, te
 
 **Art. 44** - Compete à Divisão Médica e Psicológica:
 
-I - coordenar os exames de sanidade fi sica, mental e psicotécnicos, nos candidatos a condutores de veí culos;
+I - coordenar os exames de sanidade fisica, mental e psicotécnicos, nos candidatos a condutores de veí culos;
 
 30. Gabinete do Governodor
 

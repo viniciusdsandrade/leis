@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.691 , de 24 de de 19 8 5 abril Denomina de Adauto Fer reira de Andrade a Rodovia Apa- recida-Santa Cruz e dá outras providências.
+LEI N.° 4.691 , de 24 de de 19 8 5 abril Denomina de Adauto Fer reira de Andrade a Rodovia Aparecida-Santa Cruz e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica denominada de Adauto Ferreira de An- drade a Rodovia estadual PB-359, ligando a BR-230 o trecho Aparecida -Santa Cruz, como homenagem a um dos seus mais ilustres filhos.
+**Art. 1º** - Fica denominada de Adauto Ferreira de Andrade a Rodovia estadual PB-359, ligando a BR-230 o trecho Aparecida -Santa Cruz, como homenagem a um dos seus mais ilustres filhos.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de abril de 1985; 97º da Proclamação da República. Carlos, /da Silva Júnior José EM EXERCÍCIO GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 

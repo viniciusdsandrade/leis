@@ -19,7 +19,7 @@ RESOLUÇÃO CREFITO-8 Nº 104, de 29 de março de 2022
 
 Institui a criação da Delegacia da Cidade de Londrina e dá outras providências.
 
-O PLENÁRIO DO CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 8ª REGIÃO - CREFITO-8, no exercício de suas atribuições legais e regimentais e, no uso das prerrogativas que lhe são outorgadas pela Lei Federal n 6.316/75 e pela Resolução CREFITO-8 nº 89/21 - Regimento Interno do CREFITO-8 e cumprindo o que foi deliberado em Reunião Plenária Extraordinária - Ata 281o, realizada em 28.03.2022, na sede situada na Rua Padre Germano Mayer, nº 2272, Bairro Hugo Lange, Curitiba-PR, institui por meio desta Resolução a Delegacia da Cidade de Londrina, nos termos e ajustes a seguir descritos:
+O PLENÁRIO DO CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 8ª REGIÃO - CREFITO-8, no exercício de suas atribuições legais e regimentais e, no uso das prerrogativas que lhe são outorgadas pela Lei Federal n° 6.316/75 e pela Resolução CREFITO-8 nº 89/21 - Regimento Interno do CREFITO-8 e cumprindo o que foi deliberado em Reunião Plenária Extraordinária - Ata 281o, realizada em 28.03.2022, na sede situada na Rua Padre Germano Mayer, nº 2272, Bairro Hugo Lange, Curitiba-PR, institui por meio desta Resolução a Delegacia da Cidade de Londrina, nos termos e ajustes a seguir descritos:
 
 CONSIDERANDO que os Conselhos Regionais têm o seu objetivo definido na Lei 6.316/75;
 

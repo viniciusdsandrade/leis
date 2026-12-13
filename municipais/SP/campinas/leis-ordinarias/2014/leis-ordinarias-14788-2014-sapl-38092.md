@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: LUIZ CIRILO"
 fonte: "https://sapl.campinas.sp.leg.br/norma/38092"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38092/38092_texto_integral.pdf"
 sha256_fonte: "2559ce11f96749c83ac17286f27468ad9cf8f359eeed4033e1b41a083030db01"
-sha256_texto: "c3b38fbba21691acd2eee004481bb34c84448ddd5caa409f4a7c395a70986b66"
+sha256_texto: "67e4ae3d0e79d5d95d68affe0a3a1ce242c33f8e863c9a03df6da790e7eadd4a"
 baixado_em: "2026-10-21"
 ---
 
@@ -63,9 +63,9 @@ q) produtos de maquiagem e limpeza da face e dos olhos,
 
 r) produtos destinados a serem aplicados nos lábios.
 
-Art. 3º- Instituições, estabelecimentos de pesquisa e profi ssionais que descumprirem as disposições constantes desta Lei serão punidos conforme as disposições da Lei Estadual nº 15.316, de 23 de janeiro de 2014.
+Art. 3º- Instituições, estabelecimentos de pesquisa e profissionais que descumprirem as disposições constantes desta Lei serão punidos conforme as disposições da Lei Estadual nº 15.316, de 23 de janeiro de 2014.
 
-Art. 4º- São passíveis de punição as Pessoas Físicas, inclusive detentoras de função pública, civil ou militar, bem como toda instituição ou estabelecimento de ensino, organização social ou Pessoa Jurídica, com ou sem fi ns lucrativos, de caráter público ou privado, que intentarem contra o que dispõe esta Lei, ou que se omitirem no dever legal de fazer cumprir os ditames desta norma.
+Art. 4º- São passíveis de punição as Pessoas Físicas, inclusive detentoras de função pública, civil ou militar, bem como toda instituição ou estabelecimento de ensino, organização social ou Pessoa Jurídica, com ou sem fins lucrativos, de caráter público ou privado, que intentarem contra o que dispõe esta Lei, ou que se omitirem no dever legal de fazer cumprir os ditames desta norma.
 
 Art. 5º- Fica o Poder Público autorizado a reverter os valores recolhidos em função das multas previstas por esta Lei para custeio das ações, publicações e conscientização da população sobre guarda responsável e direitos dos animais, para instituições, abrigos ou santuários de animais, ou para Programas Estaduais de controle populacional através da esterilização cirúrgica de animais, bem como Programas que visem à proteção e bem estar dos mesmos.
 

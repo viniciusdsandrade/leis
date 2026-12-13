@@ -275,7 +275,7 @@ Recursos da Outras Fontes 740.388.668 m.381.101 816.256A56 2.334.012.225
 
 TOTAL GERAL 2.074.201.904 2.177.911.999 2.286.807 .599 6.538.921.502
 
-No que se refere a flxaÇllo da despesa, sua alocaÇllo foi orientada segundo a diretriz bAslca de atender às prioridades sociais. O quadro a seguir demonstra o perfil da despesa represen- tada em grandes grupos prevista para o triênio 1997/1999.
+No que se refere a flxaÇllo da despesa, sua alocaÇllo foi orientada segundo a diretriz bAslca de atender às prioridades sociais. O quadro a seguir demonstra o perfil da despesa representada em grandes grupos prevista para o triênio 1997/1999.
 
 R$1,00
 

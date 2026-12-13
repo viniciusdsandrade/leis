@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28954/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28954/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28954"
-sha256_texto: "0def11901e4376c5ecd7adab72f4aef38db6873c9718ba2ea0be661b1d2dfcad"
+sha256_texto: "4b1c204b4f0752b8600fdb35aeee89a60f5fb82d8e44744860991f0601ed9763"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 616, de 23 de novembro de 1994
@@ -133,7 +133,7 @@ CÓDIGO DA TAB MERCADORIA
 
 3901.30.9900 "Ex" 001 - Copolímeros de etileno e acetado de vinila, na proporção 38% de acetato de vinila, de cor branca, densidade 0,99 g/cmÜ "Ex" 002 - Composto polimêrico semicondutor e termofixo a base de copolímero de etileno e acetato de vinila
 
-3901.90.0000 "Ex" 001 - Polietileno clorosulfonado "Ex" 001 - Elastômero de polietileno clororulfona- do "Ex" 001 - Copolímero de etileno e ácido acrílico ou metacrílico, com grau de acidez mínimo de 5% e máximo de 9% e índice de flui- dez mínimo de 5 e máximo de 10 dg/minuto
+3901.90.0000 "Ex" 001 - Polietileno clorosulfonado "Ex" 001 - Elastômero de polietileno clororulfona- do "Ex" 001 - Copolímero de etileno e ácido acrílico ou metacrílico, com grau de acidez mínimo de 5% e máximo de 9% e índice de fluidez mínimo de 5 e máximo de 10 dg/minuto
 
 3907.10.0201 "Ex" 001 - Poliacetal não estabilizado em pó ou flocos
 
@@ -141,9 +141,9 @@ CÓDIGO DA TAB MERCADORIA
 
 5402.41.9902 De poliamida aromática (aramida)
 
-5402.49.0199 "Ex" 001 - Multifilamentos contínuos de po- licloreto de vinilideno (saran), com fila- mentos de até 50 decitex
+5402.49.0199 "Ex" 001 - Multifilamentos contínuos de policloreto de vinilideno (saran), com filamentos de até 50 decitex
 
-5402.49.0299 "Ex" 001 - Mltifilamentos contínuos de re- sina modacrílica (kanekalon),com filamentos de até 50 decitex
+5402.49.0299 "Ex" 001 - Mltifilamentos contínuos de resina modacrílica (kanekalon),com filamentos de até 50 decitex
 
 5402.51.9902 De poliamida aromática (aramida)
 
@@ -167,7 +167,7 @@ CÓDIGO DA TAB MERCADORIA
 
 5503.10.000 "Ex" 001 - Fibra de nailon aromática (aramida)
 
-5508.10.0100 "Ex" 001 - Linha de costura crua de polia- mida aromática
+5508.10.0100 "Ex" 001 - Linha de costura crua de poliamida aromática
 
 5508.10.0200 "Ex" 001 - Linha de coustura tinta de plia- mida aromática
 

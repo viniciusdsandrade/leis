@@ -17,11 +17,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO N° 096/03
 
-Transfere, eventualmente, a sede do Poder Legislati- vo para o fim que menciona.
+Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.
 
-A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA aprovou e eu promulgo a se- guinte Resolução:
+A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 1°** Fica transferida, eventualmente, a sede do Poder Legislativo para a cidade de Vilhena, a funcionar, excepcionalmente em Sessão Ordinária, no dia 06 de agosto do corrente ano, às 15:00 horas, nas instalações da Associação Vilhenense de Educação e Cultura - AVEC, rua Liliana Gonzaga, 1265, dando cumprimento ao propósito da Assembléia Itinerante para deliberar matérias em condições regimen- tais e constantes da Ordem do Dia.
+**Art. 1°** Fica transferida, eventualmente, a sede do Poder Legislativo para a cidade de Vilhena, a funcionar, excepcionalmente em Sessão Ordinária, no dia 06 de agosto do corrente ano, às 15:00 horas, nas instalações da Associação Vilhenense de Educação e Cultura - AVEC, rua Liliana Gonzaga, 1265, dando cumprimento ao propósito da Assembléia Itinerante para deliberar matérias em condições regimentais e constantes da Ordem do Dia.
 
 **Art. 2°** Esta Resolução entra em vigor na data de sua publicação.
 

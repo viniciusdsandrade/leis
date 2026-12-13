@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/9170"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/9170/9170_texto_integral.pdf"
 sha256_fonte: "1f1eaad60eb930cc3d8a4014d9fc5ad84e98375dbfe53a01b62fd14da64ebdaf"
-sha256_texto: "dd27df2808f7594643880cff1690479927d4ee288703c6eb708a280605596131"
+sha256_texto: "1cb03408aa026a922050e569d837fb2ad18a021c32759f3709ee232e19375a77"
 baixado_em: "2026-10-22"
 ---
 
@@ -171,7 +171,7 @@ IV – Projeto: instrumento de programação para alcançar o objetivo de um pro
 
 V – Operação Especial: despesas que não contribuem para a manutenção das ações de governo, das quais não resulta um produto, e não geram contraprestação direta sob a forma de bens ou serviços.
 
-**Parágrafo único** – Cada atividade, projeto e operação especial identificará a função e a sub- função às quais se vinculam.
+**Parágrafo único** – Cada atividade, projeto e operação especial identificará a função e a sub-função às quais se vinculam.
 
 **Art. 12** - Os orçamentos das entidades autárquicas, fundacionais e fundos municipais compreenderão:
 

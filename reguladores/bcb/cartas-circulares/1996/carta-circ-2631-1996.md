@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002631
 
 Altera a data-limite de prestacao das informacoes relativas ao dia 04.03.96, referentes a constituicao, junto ao Banco Central do Brasil, do deposito previsto no inciso IV do art. 1. da Circular n. 2.670 e na Carta-Circular n. 2.630, ambas de 01.03.96.
 
-As informacoes relativas a recursos ingressados ate 04.03.96, de que tratam a Circular n. 2.670 e a Carta-Circular n. 2.630, ambas de 01.03.96, poderao ser fornecidas, excepcionalmente, ate 06.03.96, incidindo sobre eventual recolhimento custo financeiro calculado com base na taxa media ajustada de todas as operacoes de financiamento registradas no Sistema Especial de Liquidacao e de Cus- todia (SELIC), independentemente das caracteristicas dos titulos.
+As informacoes relativas a recursos ingressados ate 04.03.96, de que tratam a Circular n. 2.670 e a Carta-Circular n. 2.630, ambas de 01.03.96, poderao ser fornecidas, excepcionalmente, ate 06.03.96, incidindo sobre eventual recolhimento custo financeiro calculado com base na taxa media ajustada de todas as operacoes de financiamento registradas no Sistema Especial de Liquidacao e de Custodia (SELIC), independentemente das caracteristicas dos titulos.
 
 Brasilia, 06 de marco de 1996.
 

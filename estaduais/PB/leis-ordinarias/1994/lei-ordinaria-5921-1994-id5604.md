@@ -25,7 +25,7 @@ Art. lQ - Fica criado o Município de são José de Princesa, desmembrado do Mun
 
 parágrafo único - O Município de são José de prin cesa tem os seguintes limites:
 
-I - Ao Norte e Leste, com o Município de Prin- cesa Isabel, começando no Poço da Lavandeira no Riacho Bruscas, segue por este riacho à montante até seu cruzamento com o cami- nho Brilhante/Cachoeira de Minas, daí segue por este caminho até o Baldo do Açude Brilhante, daí por uma linha reta até o entnm~ mento do caminho das Umburanas com o caminho Olho Dàgua/Tataira, segue por este caminho até seu cruzamento com o Riacho Bruscas , daí por uma linha reta até o pico da Serra do Soté, daí segue pelo divisor de águas dos riachos Piancozinhos e Gravatá segue por este divisor até a divisa interestadual com o Estado de Per- nambuco,
+I - Ao Norte e Leste, com o Município de Princesa Isabel, começando no Poço da Lavandeira no Riacho Bruscas, segue por este riacho à montante até seu cruzamento com o caminho Brilhante/Cachoeira de Minas, daí segue por este caminho até o Baldo do Açude Brilhante, daí por uma linha reta até o entnm~ mento do caminho das Umburanas com o caminho Olho Dàgua/Tataira, segue por este caminho até seu cruzamento com o Riacho Bruscas , daí por uma linha reta até o pico da Serra do Soté, daí segue pelo divisor de águas dos riachos Piancozinhos e Gravatá segue por este divisor até a divisa interestadual com o Estado de Pernambuco,
 
 II - Ao Sul: com o Estado de pernambuco;
 
@@ -37,7 +37,7 @@ RL'I)UB' CI L.. . '."-!...... i .. ) . ) D, 01' lClAL De .. ,'i'." LlATA Em~' oG
 
 FI. 02
 
-por uma linha reta até o pico da Serra do Pau Serrado, daí segue pela linha de cumeada das Serras da Lagoinha, são Bento, Olho Dàgua, Pinga, Poço Preto até o Poço da Lavandeira, ponto de Par- tida;
+por uma linha reta até o pico da Serra do Pau Serrado, daí segue pela linha de cumeada das Serras da Lagoinha, são Bento, Olho Dàgua, Pinga, Poço Preto até o Poço da Lavandeira, ponto de Partida;
 
 **Art. 29** - O Município de são José de Princesa fica integrado à Comarca de Princesa Isabel.
 
@@ -47,7 +47,7 @@ por uma linha reta até o pico da Serra do Pau Serrado, daí segue pela linha de
 
 **Art. 59** - Revogam-se as disposições em contrário.
 
-PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 29 de abri~ de 1994; 1069 da Proclamação da Re- pública.
+PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 29 de abri~ de 1994; 1069 da Proclamação da República.
 
 12:-- CíCERO DE
 
@@ -65,7 +65,7 @@ Art. lº - Fica criado o Municipio de são José de Princesa, desmembrado do Mun
 
 Parágrafo Único - Os limites do Municipio de são José de Princesa, são os seguintes:
 
-I - Ao Norte e Leste: com o Municipio de Princesa Isa- bel, começando no Poço da Lavandeira no Riacho Bruscas, segue por este riacho à montante até seu cruzamento com o caminho Brilhante/ Cachoeira de Minas, dai segue por este caminho até o Baldo do Aç~ de Brilhante, dai por uma linha reta até o entroncamento do ca minho das Umburanas com o caminho Olho D'Água/Tataira, segue por este caminho até seu cruzamento com o Riacho Bruscas, dai por uma linha reta até o pico da Serra do Soté, dai segue pelo divisor de aguas dos riachos Piancozinhos e Gravatá segue por este divisor até a divisa interestadual com o Estado de Pernambuco.
+I - Ao Norte e Leste: com o Municipio de Princesa Isabel, começando no Poço da Lavandeira no Riacho Bruscas, segue por este riacho à montante até seu cruzamento com o caminho Brilhante/ Cachoeira de Minas, dai segue por este caminho até o Baldo do Aç~ de Brilhante, dai por uma linha reta até o entroncamento do ca minho das Umburanas com o caminho Olho D'Água/Tataira, segue por este caminho até seu cruzamento com o Riacho Bruscas, dai por uma linha reta até o pico da Serra do Soté, dai segue pelo divisor de aguas dos riachos Piancozinhos e Gravatá segue por este divisor até a divisa interestadual com o Estado de Pernambuco.
 
 11 - Ao Sul: Com o Estado de Pernambuco.
 
@@ -81,15 +81,15 @@ Fl.02
 
 uma linha reta até o pico da Serra do Pau Serrado, daí segue pela linha de cumeada das Serras da Lagoinha, são Bento, Olho D-agua , Pinga, Poço Preto até o Poço da Lavandeira, ponto de partida;
 
-IV - A Oeste: com os limites dos Municí- pios de Barra de Santa Rosa e de Remígio;
+IV - A Oeste: com os limites dos Municípios de Barra de Santa Rosa e de Remígio;
 
 Art. 2Q - O Município de São José de prin cesa fica integrado a Comarca de Princesa Isabel.
 
-Art. 3Q - A instalação do Município dar-se á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Verea- adores,eleitos em pleito direto e simultâneo com os demais municí- pios do País.
+Art. 3Q - A instalação do Município dar-se á em lQ de janeiro, com a posse do Prefeito, Vice-Prefeito e Verea- adores,eleitos em pleito direto e simultâneo com os demais municípios do País.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q- Revogam-se as disposições em con- trário.
+Art. 5Q- Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAíBA, em João Pessoa, 2'9' de abril de 1994; l06Q da Proclamação da República.
 

@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - As atuais carreiras de Auxiliar Judiciário, Oficial Judiciário do Quadro do Pessoal da Secretaría do Tribunal de Justiça, ficam incorporadas sob a denominação de "Servidor e s Judiciários" com dois escalões correspondentes às funções de Auxi liar Judiciário e Oficial Judiciário, preenchidos por concurso pú blico os níveis iniciais da função auxiliar.
 
-**Art. 30** - A carreira de Servidores Judiciários, terá o mesmo escalonamento dado pela Lei nº 2.219, de 23.2.60, respei- tados o número de cargos de cada função e os níveis de vencimen - tos que lhe são correspondentes. Palácio do Govêrno do Estado da Paraíba, en João Pes- #os, 23 de junho de 1961; 722 da Proclamaçao da República.
+**Art. 30** - A carreira de Servidores Judiciários, terá o mesmo escalonamento dado pela Lei nº 2.219, de 23.2.60, respeitados o número de cargos de cada função e os níveis de vencimen - tos que lhe são correspondentes. Palácio do Govêrno do Estado da Paraíba, en João Pes- #os, 23 de junho de 1961; 722 da Proclamaçao da República.
 
 p.O.

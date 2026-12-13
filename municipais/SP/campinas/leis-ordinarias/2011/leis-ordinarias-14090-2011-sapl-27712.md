@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/27712"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27712/27712_texto_integral.pdf"
 sha256_fonte: "cd1efa8d8c2ba940cfc7a5c1d1e0ef1cb453cd49fdc0a95450774d656134ed93"
-sha256_texto: "1554c71e27bb4de39c408ed8607abecd1b2bed28731b1f857b1f427c53621b73"
+sha256_texto: "a739edcf068c17f8bbbde72536c7108ac8b570cd3fbdd5a11a4451e2f8ab8e01"
 baixado_em: "2026-11-01"
 ---
 
@@ -21,9 +21,9 @@ baixado_em: "2026-11-01"
 
 D.O.M 21 / 24/201 5: Pg 13
 
-LEI N. 14.090, DE 20 DE JUNHO DE 2011. DISPÕE SOBRE ESTACIONAMENTO PRIVATIVO PARA CARROS:FOR. TES E DA OUTRAS PROVIDÊNCIAS. A Câmara Municipal aprovou e eu, seu Presidente. Retro Serafim, promulgo tos ter- mos do $5° do Art. 51 da Lei Orgânica do Municipio a seguinte Lei:
+LEI N. 14.090, DE 20 DE JUNHO DE 2011. DISPÕE SOBRE ESTACIONAMENTO PRIVATIVO PARA CARROS:FOR. TES E DA OUTRAS PROVIDÊNCIAS. A Câmara Municipal aprovou e eu, seu Presidente. Retro Serafim, promulgo tos termos do $5° do Art. 51 da Lei Orgânica do Municipio a seguinte Lei:
 
-**Art. 1°.** - Os estabelecimentos que utilizarem os serviços realizados por veículos deno- minados carros-fortes, passarão a obedecer aos seguintes critérios:
+**Art. 1°.** - Os estabelecimentos que utilizarem os serviços realizados por veículos denominados carros-fortes, passarão a obedecer aos seguintes critérios:
 
 **§ 1º** - As construções que possuírem área de estacionamento próprio deverão destinar uma vaga para esta finalidade, o mais próximo da'entrada do prédio, é que propicie melhor acesso e segurança. 2º - As construções que não possuírem área específica devem solicitar junto ao idos públicos resporsáveis, a demarcação do espaço destinado ao estacionarent do veículo, denominado carro-forte, na via pública, seguintes penalidades:
 

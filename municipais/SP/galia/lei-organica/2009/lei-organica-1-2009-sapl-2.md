@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.galia.sp.leg.br/norma/2"
 fonte_texto: "https://sapl.galia.sp.leg.br/media/sapl/public/normajuridica/2009/2/lei_organica.pdf"
 sha256_fonte: "df5103f51af3cd1c02cc7897ce8a79d1bac13eb63d487503392244d3b8abc6ae"
-sha256_texto: "583904a379893c54b797fc10fc59de872680dad8c9234e7ed4f467aff17791c8"
+sha256_texto: "2823e8d8ba5a49abee40b660170960e107bd396902a64b9ea5dce0234435746b"
 baixado_em: "2026-10-15"
 ---
 
@@ -443,7 +443,7 @@ IX - Diretrizes Municipais de Saúde e da Assistência Social;
 
 **Art. 37°** - O Prefeito poderá solicitar urgência para a apreciação de projetos de sua iniciativa, os quais deverão ser apreciados pela Câmara no prazo de 45 (quarenta e cinco) dias.
 
-**§ 1°** - Decorrido o prazo fixado no "caput" deste artigo sem deliberação, o projeto será obrigatoriamente incluído na Ordem do Dia para que se ultime sua votação, sobrestando- se a deliberação quanto às demais matérias com exceção do veto e das leis orçamentárias.
+**§ 1°** - Decorrido o prazo fixado no "caput" deste artigo sem deliberação, o projeto será obrigatoriamente incluído na Ordem do Dia para que se ultime sua votação, sobrestando-se a deliberação quanto às demais matérias com exceção do veto e das leis orçamentárias.
 
 **§ 2°** - O prazo previsto neste artigo não corre nos períodos de recesso da Câmara.
 
@@ -735,7 +735,7 @@ IV - não se admitirá consulta popular quando a matéria for de competência pr
 
 #### CAPÍTULO IV Do Processo de Cassação do Mandato do Prefeito e Vereadores
 
-**Art. 84°** - O processo de cassação do mandato do Prefeito ou vereadores, seguirá o seguinte rito: - adenúncia escrita contra o Prefeito ou Vereadores pela prática de infração político- administrativa, poderá ser oferecida pela Mesa da Câmara, por qualquer Vereador, por partido político com representação na Câmara ou por qualquer cidadão-eleitor residente no Município, devendo conter a exposição dos fatos e instruída com as provas documentais e indicação de demais meios de provas, inclusive do rol das testemunhas a serem ouvidas. - 23 -
+**Art. 84°** - O processo de cassação do mandato do Prefeito ou vereadores, seguirá o seguinte rito: - adenúncia escrita contra o Prefeito ou Vereadores pela prática de infração político-administrativa, poderá ser oferecida pela Mesa da Câmara, por qualquer Vereador, por partido político com representação na Câmara ou por qualquer cidadão-eleitor residente no Município, devendo conter a exposição dos fatos e instruída com as provas documentais e indicação de demais meios de provas, inclusive do rol das testemunhas a serem ouvidas. - 23 -
 
 Il - Se o denunciante for vereador, ficará impedido de votar sobre a denúncia e de integrar a Comissão Processante, podendo, todavia, praticar todos os atos de acusaçao.
 
@@ -845,7 +845,7 @@ XIII - a remuneração dos servidores municipais, bem como os subsídios dos age
 
 **§ 2°** - O tempo de mandato eletivo será computado para todos os efeitos legais.
 
-**§ 3°** - Fica assegurado exclusivamente ao servidor público municipal de provimento efetivo, ainda que licenciado de sua funções para assumir cargo de provimento em comissão, o recebimento do adicional por tempo de serviço, concedido no mínimo por quinquênio, e vedada a sua limitação, bem como fica assegurado o recebimento da sexta- parte dos vencimento integrais, concedidos aos 20 (vinte) anos de efetivo exercício, que se incorporarão aos vencimentos, para todos os efeito. (Redação dada ao artigo pela
+**§ 3°** - Fica assegurado exclusivamente ao servidor público municipal de provimento efetivo, ainda que licenciado de sua funções para assumir cargo de provimento em comissão, o recebimento do adicional por tempo de serviço, concedido no mínimo por quinquênio, e vedada a sua limitação, bem como fica assegurado o recebimento da sexta-parte dos vencimento integrais, concedidos aos 20 (vinte) anos de efetivo exercício, que se incorporarão aos vencimentos, para todos os efeito. (Redação dada ao artigo pela
 
 Emenda à Lei Orgânica n. ° 03, de 16 de abril de 2009).
 

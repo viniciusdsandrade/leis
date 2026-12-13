@@ -21,7 +21,7 @@ LEI N. 2.384 de 23 de Setembro Aleva a subvenção do Aéro Clube da Paraíba, e
 
 O Governador do Estado da Paraíba: Faço saber que o Poder legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica elevada para 0$ 20.000,00 (vinte mil cru- zeiros) mansais, a subvenção concedida ao Aéro Clube da Paraíba.
+**Art. 19** - Fica elevada para 0$ 20.000,00 (vinte mil cruzeiros) mansais, a subvenção concedida ao Aéro Clube da Paraíba.
 
 **Art. 2º** - Pura atender às despesas decorrentes do artigo anterior, no corrente ano, fica aborto o crédito especial de (e. 50.000,00 (cinquenta mil cruzeiros), pela Secretaria de Educação e Cultura.
 

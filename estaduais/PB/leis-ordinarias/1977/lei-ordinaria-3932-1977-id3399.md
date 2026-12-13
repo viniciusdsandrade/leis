@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.932 , de 08 de de 19 77 novembro Cria o Distrito de Jacaré de São Domingos e dá outras provi- dências.
+LEI N.° 3.932 , de 08 de de 19 77 novembro Cria o Distrito de Jacaré de São Domingos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ a) ao norte, partindo do ponto em que o riacho Jardim atinge o rio Camaratuba, e
 
 b) ao sul, começando na entrada da estrada em demanda de Jacaré de São Domingos, daí prossegue pela estrada Rio Tin to - Marcação, até alcançar a propriedade Taboleirinho;
 
-c) a leste, partindo de Taboleirinho, dai segue rumo norte, até atingir a Fontainha dos Bois; daí prossegue até alcan çar Grupiúna de Baixa, deste ponto segue ainda rumo norte, até o lu- gar Silva, limites entre os municípios de Rio Tinto e Baía da Traíção; prossegue deste ponto até as nascentes do riacho Itaepe, dai segue o seu curso até a sua foz no rio Camaratuba;
+c) a leste, partindo de Taboleirinho, dai segue rumo norte, até atingir a Fontainha dos Bois; daí prossegue até alcan çar Grupiúna de Baixa, deste ponto segue ainda rumo norte, até o lugar Silva, limites entre os municípios de Rio Tinto e Baía da Traíção; prossegue deste ponto até as nascentes do riacho Itaepe, dai segue o seu curso até a sua foz no rio Camaratuba;
 
 d) a oeste, partindo da entrada da estrada para Jacaré de São Domingos, daí, segue até alcançar a Fontaínha Pau Ferro;
 

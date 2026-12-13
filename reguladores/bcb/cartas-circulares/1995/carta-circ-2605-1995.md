@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002605
 
 Esclarece sobre contratos de cessao de direitos creditorios.
 
-Esclarecemos que as instituicoes financeiras e as sociedades de arrendamento mercantil, na elaboracao de contratos de cessao de direitos creditorios, devem observar as disposicoes con- tidas nos arts. 1.065 a 1.078 do Codigo Civil e as normas constantes da Resolucao no 1.962, de 27.08.92, principalmente no que se refere a:
+Esclarecemos que as instituicoes financeiras e as sociedades de arrendamento mercantil, na elaboracao de contratos de cessao de direitos creditorios, devem observar as disposicoes contidas nos arts. 1.065 a 1.078 do Codigo Civil e as normas constantes da Resolucao no 1.962, de 27.08.92, principalmente no que se refere a:
 
 I - as vedacoes de que trata o art. 7o da citada Resolucao;
 

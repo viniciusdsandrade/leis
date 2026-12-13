@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143127
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143127/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143127"
-sha256_texto: "e622cc3945e22e303a73e8025e65779645b0893afbed600f779437464968a8ec"
+sha256_texto: "3fae695c4f44c2b9901e5a1a4a47b6bb4b4e016d1f452e6cd66571e9b7362f0f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 26, de 27 de fevereiro de 2025
@@ -72,7 +72,7 @@ XVII - engenharia, exceto construção de estradas, pontes, prédios e obras ass
 
 CONCLUSÃO
 
-18. Ante o exposto, responde-se à consulente que, no âmbito do contrato de prestação de serviços de engenharia por ela ﬁrmado, incide o imposto sobre a renda na fonte à alíquota de um e meio por cento, na forma do art. 714, § 1º, inciso XVII, sobre as importâncias a ela pagas ou creditadas pelo tomador de seus serviços a tulo de reembolso de despesas e a tulo de remuneração pelos serviços de administração dessas despesas, uma vez que essas importâncias integram o preço dos serviços de engenharia prestados.
+18. Ante o exposto, responde-se à consulente que, no âmbito do contrato de prestação de serviços de engenharia por ela firmado, incide o imposto sobre a renda na fonte à alíquota de um e meio por cento, na forma do art. 714, § 1º, inciso XVII, sobre as importâncias a ela pagas ou creditadas pelo tomador de seus serviços a tulo de reembolso de despesas e a tulo de remuneração pelos serviços de administração dessas despesas, uma vez que essas importâncias integram o preço dos serviços de engenharia prestados.
 
 Encaminhe-se à Chefe da SRRF10/Disit.
 

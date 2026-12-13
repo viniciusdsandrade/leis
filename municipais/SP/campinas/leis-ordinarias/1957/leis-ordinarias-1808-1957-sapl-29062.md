@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 10066 , PLO 13
 fonte: "https://sapl.campinas.sp.leg.br/norma/29062"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1957/29062/29062_texto_integral.pdf"
 sha256_fonte: "83fd7105e2d48602a833ab1b67668bc4df7319d939d3c9c43b3c80ba49b88248"
-sha256_texto: "a58315c030482842ac13f17453ea51d78ffba808589c77635cafd0b7b90170d2"
+sha256_texto: "5d6d5624b169f992ac05be690b3ea807dcba8de0db84ffa2499c9549a406e8d0"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ c) – A Prefeitura obrigará a Cia. Paulista de Fôrça e Luz a atender, no pra
 
 d) – Quando a renda bruta das extensões referidas na alínea “c” não atingir, em dois anos, o custo previsível dos respectivos serviços, a Prefeitura deverá garantir aos futuros usuários da rêde a execução dessa extensão, uma vez que os mesmos paguem a diferença existente entre o custo da iluminação pública e a renda bruta de dois anos a ser arrecadada pela Cia. Paulista de Fôrça e Luz;
 
-e) – As futuras revisões de tarifas para iluminação pública deverão processar- se num tempo mínimo de três em três anos, vetado;
+e) – As futuras revisões de tarifas para iluminação pública deverão processar-se num tempo mínimo de três em três anos, vetado;
 
 f) – Fica a Cia. Paulista de Fôrça e Luz obrigada a instalar dentro do prazo de 6 (seis) meses as 405 luminárias GE-79.
 

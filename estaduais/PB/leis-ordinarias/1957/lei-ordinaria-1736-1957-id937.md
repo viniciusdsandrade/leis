@@ -23,6 +23,6 @@ LEI N. 1.736 de 27 de Junho de 19 57. Auforiza concessão de au xilio s Juventyd
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Deciblativo decreta e eu sunciono : seguinte Dei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conceder u auxílio de cinquenta mil cruzeiros (6 50.000,00) à Juventude Operária Cats lica da Paraíba, destinado ao custeio parcial das despesas de uma delega . ção da referida entidade no Congresso Internacional du J.O.C., a realizar- se em agosto do corrente ano, no cidade de Roma.
+**Art. 12** - Fica o Poder Executivo autorizado a conceder u auxílio de cinquenta mil cruzeiros (6 50.000,00) à Juventude Operária Cats lica da Paraíba, destinado ao custeio parcial das despesas de uma delega . ção da referida entidade no Congresso Internacional du J.O.C., a realizar-se em agosto do corrente ano, no cidade de Roma.
 
 **Art. 29** - É o Governo do Estado autorizado a abrir o credi to especial de cinquenta mil cruzeiros (6 50.000,00), para atender à despi sa decorrente desta Lei, que entrara em vigor na data de sua publicução,re vogulas as disposições em contrurio. Palácio do Governo do Estado da Paraíba, en João Pessoa, 27 de junho de 1957, 69º da Froclomação da Republica. Paris Aitssa

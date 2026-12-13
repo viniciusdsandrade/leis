@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 10** - Fica autorizado o Poder Executivo a elevar para (.. 32.000 (trinta e dois mil cruzeiros) a pensão mensal concedida a ANÍSIO DIAS DE LIMA, pelo Decreto n° 2.643, de 19 de janeiro de 1962, em virtude da Lei n° 2.654, de 20 de dezembro de 1961.
 
-**Art. 22** - É, igualmente, autorizado o Chefe do Executivo abrir, pela Secretaria das Finanças, crédito especial até ($ 171.000 (cento e se- tenta e um mil cruzeiros), para atender à despesa decorrente do artigo anterior.
+**Art. 22** - É, igualmente, autorizado o Chefe do Executivo abrir, pela Secretaria das Finanças, crédito especial até ($ 171.000 (cento e setenta e um mil cruzeiros), para atender à despesa decorrente do artigo anterior.
 
 **Art. 3º** - A presente Lei entra en vigor na data de sua publica ção, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de dozembro de 1965; 779 da Proclanação da República. forame
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º s .141 24 maio ' de de de 19 89
 
-Reconhece de Utilidade Pública a Fun- dação Rui Bezerra Cavalcanti e dá outras prQ vidências.
+Reconhece de Utilidade Pública a Fundação Rui Bezerra Cavalcanti e dá outras prQ vidências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Fun- dação Rui Bezerra Cavalcanti com sede na Capital do Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública a Fundação Rui Bezerra Cavalcanti com sede na Capital do Estado.
 
 Art. 2Q - A presente Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

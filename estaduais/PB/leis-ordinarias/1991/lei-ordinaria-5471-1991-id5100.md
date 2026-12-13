@@ -17,7 +17,7 @@ GOVÊ RNO DA PARAIBA
 
 LEI N. 0 5.471 , de 04 de outub ro de 1991
 
-Dispõe sobre os vencim entos dos Membr os do Minis tério Públic o Estad ual e dá ou- tras provid ências .
+Dispõe sobre os vencim entos dos Membr os do Minis tério Públic o Estad ual e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decre
 
 **Art. 49** - A quota de auxíli o-fam ília fica reajus tada em cem por cento (100% ).
 
-**Art. 59** - Os reaju stes estabe lecido s nesta Lei serão efetiv ados parcel adame nte, pagan do-se cinqu enta por cento (50%)e m ou- tubro , vinte e cinco por cento (25%) em novem bro, e vinte cento (25%) em dezem bro do corren te exerc ício.
+**Art. 59** - Os reaju stes estabe lecido s nesta Lei serão efetiv ados parcel adame nte, pagan do-se cinqu enta por cento (50%)e m outubro , vinte e cinco por cento (25%) em novem bro, e vinte cento (25%) em dezem bro do corren te exerc ício.
 
 CAE/n vs
 
@@ -43,8 +43,8 @@ f"i\_:-· r
 
 **Art. 69** - As despesas decorrent es da aplicação desta
 
-Lei correrao à conta das dotações próprias consignad as no orçamen- to do Ministério Público, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro , os créditos suplement ares que se fizerem necessári os.
+Lei correrao à conta das dotações próprias consignad as no orçamento do Ministério Público, ficando o Poder Executivo autorizado a abrir, no corrente exercício financeiro , os créditos suplement ares que se fizerem necessári os.
 
 **Art. 79** - Esta Lei entrará em vigor na data de sua p~ blicação, revogadas as disposiçõ es em contrário .
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 04 de outubro de 1991; 1039 da Proclamaç ão da República .
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de outubro de 1991; 1039 da Proclamaç ão da República .

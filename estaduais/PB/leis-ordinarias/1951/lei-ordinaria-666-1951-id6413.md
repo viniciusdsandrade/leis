@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA TEI Nº 666, de 15 de dezembro de 1951. abertura de crédit
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 12** - Fica o Govêrno do Estado autori- zado a abrir, no corrente exercício, crédito suplementar, como refôrço às dotações orçamentárias, até a importância de ....... 0$ 12 000 000,00 (doze milhões de cruzeiros).
+**Art. 12** - Fica o Govêrno do Estado autorizado a abrir, no corrente exercício, crédito suplementar, como refôrço às dotações orçamentárias, até a importância de ....... 0$ 12 000 000,00 (doze milhões de cruzeiros).
 
-Art. 2e - Revogam-se as disposições em con trario. Palácio do Governo do Estado da Paraiba, en João Pessoa, 15 de dezembro de 1951; 632 da Proclamação da Repú- blica.
+Art. 2e - Revogam-se as disposições em con trario. Palácio do Governo do Estado da Paraiba, en João Pessoa, 15 de dezembro de 1951; 632 da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL des 16 do corrente. SECRETARI DO GOVERNOS 17-Dezembro-1951

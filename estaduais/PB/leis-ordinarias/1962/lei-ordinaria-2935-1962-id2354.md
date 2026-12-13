@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 M F - 8
 
-F-7 1820 " " " F-6 Parágrafo unico - Os atuais titulares dos cargos das clas ses "C, "D", "E, "F" e "G'"'inclusive os excedentes da classe inicial, "C% da carreira ora reestruturada, passarão a ocupar, automática e respectiva- mente, os cargos dos níveis F-6, F-7, F-8, F-9 e F-10.
+F-7 1820 " " " F-6 Parágrafo unico - Os atuais titulares dos cargos das clas ses "C, "D", "E, "F" e "G'"'inclusive os excedentes da classe inicial, "C% da carreira ora reestruturada, passarão a ocupar, automática e respectivamente, os cargos dos níveis F-6, F-7, F-8, F-9 e F-10.
 
 **Art. 2º** - A carreira de Inspetor Técnico do Ensino, tam - bém integrante do Quadro Permanente do Estado, fica com a seguinte estrutu ra;
 
@@ -47,7 +47,7 @@ b) ... (VETADO)
 
 c) ... (VETADO)
 
-d) no nível F-15, os cargos de Orientador Educacional, iso lados, de provimento efetivo, ora fixados no padrão "", com a sua lotação fi- xada no Departamento de Educação;
+d) no nível F-15, os cargos de Orientador Educacional, iso lados, de provimento efetivo, ora fixados no padrão "", com a sua lotação fixada no Departamento de Educação;
 
 e) ... (VETADO)
 
@@ -69,6 +69,6 @@ VETO PARCIAL Com fundamento em prerrogativa que me é conferida pelo
 
 art. 33, § 18, da Constituição do Estado, VETO, parcialmente, o
 
-Decreto Iogislativo nº 796, de 6 do corrente mês, oriundo de Men- sagem Governamental. I o faço, justamente, porque o ato se apre- senta ao exame civado de defeito em matéria de técnica legislati- va, vez que engloba, em seu contexto, dispositivos atinentes a duas situações distintas, que, por sinal, não guardam a menor re- lação entre si. Uma delas, originária do Anteprojeto encaminhado à con sideração do Poder Legislativo, trata, conforme esclarece a pró - pria ementa, da reestruturação das carreiras de Professor e Inspe tor Técnico do Ensino, e reclassifica cargos e funções, tudo NO SETOR DO ENSINO FRIMARIO. A outra, decorrente de emondas aprova- das pelo legislativo, eleva níveis de vencimentos de cargos, que não mantêm correlação com o Magistério Primário, com a Fiscaliza- ção do Ensino e com a Orientação e Pesquisas Educacionais. Tais são os cargos de Tesoureiro Auxiliar da Tesouraria Geral do Esta- do, Tesoureiros Auxiliares das Recebedorias de Rendas de João Peg soa e Campina Grande, o de Bibliotecário-Arquivista do Instituto de Educação. Configuram, evidentemente duas disposições de natureza e categorias diversas, que não devem, e não podem, estar reunidas no texto de uma mesma proposição, sem ferimento aos princípios da boa técnica legislativa, consoante já foi salientado. Não pode, de co Barnte, merecer a chancela do Chefe do Executivo o que se contes nao alfanas si, e) e el, do art. 38,
+Decreto Iogislativo nº 796, de 6 do corrente mês, oriundo de Mensagem Governamental. I o faço, justamente, porque o ato se apresenta ao exame civado de defeito em matéria de técnica legislativa, vez que engloba, em seu contexto, dispositivos atinentes a duas situações distintas, que, por sinal, não guardam a menor relação entre si. Uma delas, originária do Anteprojeto encaminhado à con sideração do Poder Legislativo, trata, conforme esclarece a pró - pria ementa, da reestruturação das carreiras de Professor e Inspe tor Técnico do Ensino, e reclassifica cargos e funções, tudo NO SETOR DO ENSINO FRIMARIO. A outra, decorrente de emondas aprovadas pelo legislativo, eleva níveis de vencimentos de cargos, que não mantêm correlação com o Magistério Primário, com a Fiscalização do Ensino e com a Orientação e Pesquisas Educacionais. Tais são os cargos de Tesoureiro Auxiliar da Tesouraria Geral do Estado, Tesoureiros Auxiliares das Recebedorias de Rendas de João Peg soa e Campina Grande, o de Bibliotecário-Arquivista do Instituto de Educação. Configuram, evidentemente duas disposições de natureza e categorias diversas, que não devem, e não podem, estar reunidas no texto de uma mesma proposição, sem ferimento aos princípios da boa técnica legislativa, consoante já foi salientado. Não pode, de co Barnte, merecer a chancela do Chefe do Executivo o que se contes nao alfanas si, e) e el, do art. 38,
 
 do Decreto em análise, donde as razões dêste Veto parcial. Na c- menta su;rima-se, ainda, a expressão: "e dá outras providências". Restitua-so a Assembléia Legislativa para os efei - tos previstos na Carta Estadual. Fedro ARNA DOI GOX

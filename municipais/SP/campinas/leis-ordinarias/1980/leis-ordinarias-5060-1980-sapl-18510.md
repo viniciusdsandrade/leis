@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18510"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1980/18510/18510_texto_integral.pdf"
 sha256_fonte: "e42055201f57dadd074b0922c5b1760478df954d733e034861b807c56f066b98"
-sha256_texto: "9f0b2b7dbf3cf3a8b4a6539a41d6b4b30731e8738143e9ae51fcf7525ae41e78"
+sha256_texto: "8a2bdf762736def3eb89ba0560efc43a3d9cb3665954c48de09ed836f81f8a5e"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ Parágrafo Único – (VETADO)
 
 **Artigo 3º** - Aos inativos fica concedido em aumento em seus proventos totais no percentual de 50% (cinqüenta por cento).
 
-**Artigo 4º** - Fica vedada a percepção, a qualquer título, inclusive computando- se todas as vantagens incorporadas ou não, de remuneração mensal superior a Cr$ 139.000,00 (cento e trinta e nove mil cruzeiros).
+**Artigo 4º** - Fica vedada a percepção, a qualquer título, inclusive computando-se todas as vantagens incorporadas ou não, de remuneração mensal superior a Cr$ 139.000,00 (cento e trinta e nove mil cruzeiros).
 
 Parágrafo Único – As disposições deste artigo aplicam-se aos funcionários da ativa e aos inativos.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5,695 , de 22 de dezembro de 19 92
 
-Reconhece de Utilidade Pública o Ins- tituto de Proteção aos Cegos de Pa- tos.
+Reconhece de Utilidade Pública o Instituto de Proteção aos Cegos de Patos.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

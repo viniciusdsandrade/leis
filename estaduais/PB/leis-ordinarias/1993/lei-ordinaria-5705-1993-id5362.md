@@ -17,17 +17,17 @@ li GOVERNO DA PARAÍBA
 
 LEI N.º 5. 705 , de "08 de janeiro de 19 93
 
-Reconhece de Utilidade Pública o Ins tituto Aurea Correia de Queiroz do Município de Gurjão e dá outras pro- vidências.
+Reconhece de Utilidade Pública o Ins tituto Aurea Correia de Queiroz do Município de Gurjão e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10110 a seguinte Lei:
 
 Art. lQ - Fica reconhecida de utilidade pública o INSTITUTO AUREA CORREIA DE QUEIROZ, com sede e foro na cidade de Gurjão, deste Estado, fundado no dia 07 de fevereiro de 1991.
 
-**Parágrafo único** - o Instituto de que trata o arti- go anterior, desta Lei, foi considerado de Utilidade Pública Muni cipal, pela Lei nQ 84/91, de 30.12.1991.
+**Parágrafo único** - o Instituto de que trata o artigo anterior, desta Lei, foi considerado de Utilidade Pública Muni cipal, pela Lei nQ 84/91, de 30.12.1991.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicacão, revogadas as disposicões em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de janeiro de 19931 lOSQ da Proclamacão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de janeiro de 19931 lOSQ da Proclamacão da República.
 
 / Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

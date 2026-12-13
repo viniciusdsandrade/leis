@@ -23,11 +23,11 @@ julho Cria o Distrito de Lagoa do Saco e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica criado o Distrito Administrativo e Judiciá- rio denominado Lagoa do Saco, no municipio de Itapororoca, cujos limites são os seguintes:
+**Art. 19** - Fica criado o Distrito Administrativo e Judiciário denominado Lagoa do Saco, no municipio de Itapororoca, cujos limites são os seguintes:
 
-a) Ao Leste com o Distrito sede, partindo da cerca do po- voado Arroz, que pertence ao Município de Mamanguape, daí prossegue rumo ao leste atravessando a propriedade Itapiticaba que fica para o novo dis- trito; deste ponto segue em linha reta até atingir a BR-101, deste ponto prossegue até alcançar a estrada carroçavel para leste do rio Mirim, que fica para o novo Distrito; daí prossegue até a ponte do rio Ipioca que demarca limites com o município de Mamanguape e Itapororoca;
+a) Ao Leste com o Distrito sede, partindo da cerca do povoado Arroz, que pertence ao Município de Mamanguape, daí prossegue rumo ao leste atravessando a propriedade Itapiticaba que fica para o novo distrito; deste ponto segue em linha reta até atingir a BR-101, deste ponto prossegue até alcançar a estrada carroçavel para leste do rio Mirim, que fica para o novo Distrito; daí prossegue até a ponte do rio Ipioca que demarca limites com o município de Mamanguape e Itapororoca;
 
-**Art. 20** - Ao Norte começa na ponte sobre o rio Itapiaca , daí, prossegue pelos limites naturais dos municípios de Mamanguape e Ita- pororoca, passando pela Lagoa do Genipapo, prossegue daí até atingir pró- ximo à Vila de Estacada pertencente ao Município de Mamanguape;
+**Art. 20** - Ao Norte começa na ponte sobre o rio Itapiaca , daí, prossegue pelos limites naturais dos municípios de Mamanguape e Itapororoca, passando pela Lagoa do Genipapo, prossegue daí até atingir próximo à Vila de Estacada pertencente ao Município de Mamanguape;
 
 **Art. 30** - Ao Oeste, com os limites naturais dos municípios de Araçagi, Guarabira e Mari;
 

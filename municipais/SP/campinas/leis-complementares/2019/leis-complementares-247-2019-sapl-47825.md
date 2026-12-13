@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47825"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47825/47825_texto_integral.pdf"
 sha256_fonte: "48cd2d08758f688008a56ca01ec361efb77271823ee180a419a9f771874186f8"
-sha256_texto: "04e81f8539994d8974f314cab7801cc74307fd6f60aa7f171e78dbd1bb26b5f9"
+sha256_texto: "4263ea44ac5e1c5b642b2da191467c1861c49d6909b4ac84ba06bbd9ee14604b"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 247, DE 13 DE NOVEMBRO DE 2019
 
-Altera o art. 1º da Lei Complementar nº 196, de 22 de junho de 2018, que “dispõe sobre a desafetação de parte de praça da classe de bens públicos de uso comum do povo para afetação ao uso especial, a fi m de regularizar a implantação de unidade de saúde no loteamento Jardim dos Oliveiras”.
+Altera o art. 1º da Lei Complementar nº 196, de 22 de junho de 2018, que “dispõe sobre a desafetação de parte de praça da classe de bens públicos de uso comum do povo para afetação ao uso especial, a fim de regularizar a implantação de unidade de saúde no loteamento Jardim dos Oliveiras”.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

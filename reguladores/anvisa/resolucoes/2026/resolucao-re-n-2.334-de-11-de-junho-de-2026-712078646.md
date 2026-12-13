@@ -286,13 +286,13 @@ MedTeste Combo Respiratório - Dispositivo Único (Covid-19 + Influenza A&B + RS
 
 MOBIUS LIFE SCIENCE INDÚSTRIA E COMERCIO DE PRODUTOS PARA LABORATÓRIOS LTDA / 04.645.160/0001-49
 
-FlashDetect LyocartE MTB
+FlashDetect™ LyocartE MTB
 
 25351.240940/2025-47 / 80502070144
 
 8433 - IVD - Registro de produto / 1653581255
 
-FlashDetect LyocartE SARS-CoV-2&Flu A&Flu B&RSV
+FlashDetect™ LyocartE SARS-CoV-2&Flu A&Flu B&RSV
 
 25351.240922/2025-65 / 80502070143
 

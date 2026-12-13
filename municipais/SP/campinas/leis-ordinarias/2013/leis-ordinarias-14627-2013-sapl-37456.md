@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37456"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37456/37456_texto_integral.pdf"
 sha256_fonte: "a70f16c3891bb34d172631eb52141a09d7c038c1241ac5ff89fd27a5e42169c5"
-sha256_texto: "06396813642ae66378aaf693d872c53f996a430019ed7767ab25a9be95b92e10"
+sha256_texto: "277224feaead7ad444172c264112b241790fa0a3dee3fb43f4593e1648dc8fae"
 baixado_em: "2026-10-21"
 ---
 
@@ -35,7 +35,7 @@ III - Troca de mercadorias no prazo de 07 (sete) dias, quando estas não apresen
 
 IV - Não efetuamos trocas, exceto com defeito.
 
-Art. 2º- Para efetuar trocas, os estabelecimentos poderão exigir do consumidor a apresentação da nota ﬁscal de compra, a etiqueta de preço da mercadoria e, ainda, que o produto não tenha sido usado ou lavado.
+Art. 2º- Para efetuar trocas, os estabelecimentos poderão exigir do consumidor a apresentação da nota fiscal de compra, a etiqueta de preço da mercadoria e, ainda, que o produto não tenha sido usado ou lavado.
 
 Art. 3º- Para efetuar trocas de produtos com defeitos, os comerciantes deverão observar os dispositivos contidos nos artigos 18 - 26 e 50 da Lei Federal n. 8.078/90 - Código de Defesa do Consumidor.
 

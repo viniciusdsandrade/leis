@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1361, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 3.348.000,00, em favor do Fundo de Investimento e de Desenvolvi- mento Industrial do Estado de Rondônia - FIDER.
+LEI N° 1361, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 3.348.000,00, em favor do Fundo de Investimento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar para o atendimento de despesas correntes e de capital no presente exercício até o montante de R$ 3.348.000,00 (três milhões, trezentos e quarenta e oito mil reais), em favor do Fundo de Investimento e de Desenvolvimento Indus- trial do Estado de Rondônia - FIDER.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar para o atendimento de despesas correntes e de capital no presente exercício até o montante de R$ 3.348.000,00 (três milhões, trezentos e quarenta e oito mil reais), em favor do Fundo de Investimento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER.
 
 **Art. 2°.** Os recursos necessários à execução do disposto no artigo anterior decorrerão da anulação parcial de dotação orçamentária, de excesso de arrecadação no exercício e de superávit financeiro do exercício de 2003, em conformidade com os Anexos I e II desta Lei.
 
@@ -47,7 +47,7 @@ T Fundo de Investimento e de Desenvolvimento Industrial do Estado de Rondônia -
 
 15.000,00 3390.3900 255.000,00 4490.5200
 
-285.000,00 1913.236941257.2716 Concessão de Incentivos Finan- ceiros 125.000,00 3350.4100
+285.000,00 1913.236941257.2716 Concessão de Incentivos Financeiros 125.000,00 3350.4100
 
 4460.4100
 

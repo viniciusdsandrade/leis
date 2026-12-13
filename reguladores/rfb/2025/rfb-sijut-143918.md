@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143918
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143918/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143918"
-sha256_texto: "417dc794f757bf99dbff0a1d5d3135b774bf96bf965129d7afd3025c670940cf"
+sha256_texto: "f0a203d7794257d0084217936758173a9e116dc612b4f8be998148b77de3991c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98074, de 27 de março de 2025
@@ -79,7 +79,7 @@ no conceito de “produto de padaria1 ou de pastelaria2 e, como passa por um pro
 
 1905.90.10 Pão de forma 1905.90.20 Bolachas e biscoitos
 
-1905.90.90 Outros 18. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica- se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 19. O código NCM/SH 1905.90.90 possui o seguinte Ex do IPI: 01 Pão do tipo comum
+1905.90.90 Outros 18. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica-se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 19. O código NCM/SH 1905.90.90 possui o seguinte Ex do IPI: 01 Pão do tipo comum
 
 20. Não sendo pão do tipo comum, o joelho recheado em questão não possui enquadramento em Ex da Tipi vinculado ao código NCM/SH 1905.90.90.
 

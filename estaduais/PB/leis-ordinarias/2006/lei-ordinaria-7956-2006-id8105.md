@@ -59,7 +59,7 @@ III - carreira: agrupamento de classes da mesma natureza, escalonados segundo os
 
 IV - grupo ocupacional: conjunto de carreiras correlatas cujas séries de classe sejam de natureza se1nelhantes ou cargos isolados com atribuições afins;
 
-V - plano de carreira: conjunto de normas que disciplina o ingresso e o crescimento do servidor, ocupante de cargo efetivo, constituindo-se em instrumento de gestão do Órgão ou Entidade, determinantes para a Progressão Funcional, conforme critérios pré- estabelecidos.
+V - plano de carreira: conjunto de normas que disciplina o ingresso e o crescimento do servidor, ocupante de cargo efetivo, constituindo-se em instrumento de gestão do Órgão ou Entidade, determinantes para a Progressão Funcional, conforme critérios pré-estabelecidos.
 
 VI - nível de referência: escala hierárquica que define os valores de vencimentos seguindo a posição do cargo no desdobramento da classe;
 
@@ -173,7 +173,7 @@ b) tempo de Registro na profissão, equivalente a quinze anos .
 
 I - para a Classe B, além do intersticio de cinco anos na Classe A:
 
-a) comprovação de participação em curso da área de sua atuação ou em área afim, com carga horária mínima de cento e vinte horas- aula, 1ninistrado por Instituição idônea ou sob a orientação de Órgão específico~ ou
+a) comprovação de participação em curso da área de sua atuação ou em área afim, com carga horária mínima de cento e vinte horas-aula, 1ninistrado por Instituição idônea ou sob a orientação de Órgão específico~ ou
 
 b) documento probatório do Registro profissional, correspondendo a quinze anos de filiação ao Órgão competente;
 

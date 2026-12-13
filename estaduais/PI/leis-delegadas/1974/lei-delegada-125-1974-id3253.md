@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "125"
 data: 1974-05-30
-ementa: "DISPÕE SOBRE O DEPARTAMENTO ESTADUAL DE TRÂNSITO &#8211; DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE O DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3253"
@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 regada ESTADODO PLAŁY 125 de Lei 30 demaio de 197L Dispõe sobre o Departamento Estadual de Trânsito (DETRAN e dã outras pro vidências. GOVERNADOR DO ESTADO DO PIAUI Usando das suas atribuições legais e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e na Resolução n° 122, de 22 de março de 1974, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 19** - O Departamento Estadual de Trânsito (DETRAN), autarquia ins- tituída na forma da Lei Delegada nº 80, de 16.05.72, na redação da Lei Dele gada n° 86, de 04.12.72, com as alterações da Lei Delegada n° 105, de
+**Art. 19** - O Departamento Estadual de Trânsito (DETRAN), autarquia instituída na forma da Lei Delegada nº 80, de 16.05.72, na redação da Lei Dele gada n° 86, de 04.12.72, com as alterações da Lei Delegada n° 105, de
 
 de janeiro de 1974, passa a reger-se pelo disposto nesta Lei Delegada.
 
@@ -61,9 +61,9 @@ XV - Estabelecer modelo de livros de registro do movimento de en trada e saída 
 
 **Art. 49** - A Secretaria da Justiça e Segurança Pública exercerá a supervisão e o controle programático do DETRAN, visando assegurar: a. a realização dos objetivos fixados nos atos constitutivos da En tidade; b. a harmonia com a política e a programação do governo, no setor' de atuação da Entidade; c. a eficiência administrativa, e d. a autonomia administrativa, operacional e financeira da Entidade.
 
-**Art. 59** - Compete à Secretaria da Justiça e Segurança Pública: I. designar o representante da Secretaria para o Conselho de Contro le; II..examinar os relatórios, contas, balancetes e balanços da Entida- de, submetendo-os à aprovação do Governador do Estado; III. realizar, periodicamente, auditagem e avaliação de rendimento e' de produtividade dos serviços e acompanhar a execução do orçamento-progra- ma e da programação financeira da Autarquia;
+**Art. 59** - Compete à Secretaria da Justiça e Segurança Pública: I. designar o representante da Secretaria para o Conselho de Contro le; II..examinar os relatórios, contas, balancetes e balanços da Entidade, submetendo-os à aprovação do Governador do Estado; III. realizar, periodicamente, auditagem e avaliação de rendimento e' de produtividade dos serviços e acompanhar a execução do orçamento-progra- ma e da programação financeira da Autarquia;
 
-IV - fixar em níveis compatíveis com os crétérios da operação econô- mica, as despesas de pessoal e da administração; V. fixar critérios para gastos de publicação, divulgação e relações públicas, e VI. aprovar a proposta orçamentária, o orçamento-programa e a aprogra mação financeira de desembolso da Entidade. CAPITULO IIT Da Organização Administrativa
+IV - fixar em níveis compatíveis com os crétérios da operação econômica, as despesas de pessoal e da administração; V. fixar critérios para gastos de publicação, divulgação e relações públicas, e VI. aprovar a proposta orçamentária, o orçamento-programa e a aprogra mação financeira de desembolso da Entidade. CAPITULO IIT Da Organização Administrativa
 
 **Art. 69** - Compõe-se o DETRAN dos seguintes órgãos: A. ÓRGÃO DELIBERATIVO E DE DEFINIÇÃO NORMATIVA SUPERIOR 1. Conselho de Coordenação Administrativa B. ÓRGÃO DE CONTROLE E FISCALIZAÇÃO 1. Conselho de Controle C. ÓRGAOS TÉCNICOS E EXECUTIVOS 1. Diretoria Geral 1.1 - Gabinete do Diretor-Geral 1.2 - Consultoria Jurídica
 
@@ -73,11 +73,11 @@ IV - fixar em níveis compatíveis com os crétérios da operação econô- mica
 
 ##### Seção I Do Conselho de Coordenação Administrativa
 
-**Art. 79** - O Conselho de Coordenação Administrativa será órgão de deliberação e de definição normativa incumbido da orientação, coordena- ção e supervisão técnica do DETRAN, constituído do Diretor-Geral, Chefe de Gabinete, Diretor Técnico, Diretor Administrativo e do Chefe da Con- sultoria Jurídica.
+**Art. 79** - O Conselho de Coordenação Administrativa será órgão de deliberação e de definição normativa incumbido da orientação, coordenação e supervisão técnica do DETRAN, constituído do Diretor-Geral, Chefe de Gabinete, Diretor Técnico, Diretor Administrativo e do Chefe da Consultoria Jurídica.
 
 **Art. 89** - Ao Conselho de Coordenação Administrativa compete, espe cialmente:
 
-I - propor ao Secretário da Justiça e Segurança Pública, por ini- ciativa do Diretor-Geral, a criação, alteração ou extinção de cargos ou' funções, a fixação dos respectivos salários, gratificações ou vantagens' do quadro de pessoal do DETRAN;
+I - propor ao Secretário da Justiça e Segurança Pública, por iniciativa do Diretor-Geral, a criação, alteração ou extinção de cargos ou' funções, a fixação dos respectivos salários, gratificações ou vantagens' do quadro de pessoal do DETRAN;
 
 II - expedir o seu Regimento Interno, sujeito à aprovação do Secret tário da Justiça e Segurança Pública;
 
@@ -105,11 +105,11 @@ I - Um representante da Secretaria da Justiça e Segurança Públi-
 
 Seção IÙ Do Conselho de Coordenação Administrativa
 
-**Art. 79** - O Conselho de Coordenação Administrativa será órgão de deliberação e de definição normativa incumbido da orientação, coordena- ção e supervisão técnica do DETRAN, constituído do Diretor-Geral, Chefe de Gabinete, Diretor Técnico, Diretor Administrativo e do Chefe da Con- sultoria Jurídica.
+**Art. 79** - O Conselho de Coordenação Administrativa será órgão de deliberação e de definição normativa incumbido da orientação, coordenação e supervisão técnica do DETRAN, constituído do Diretor-Geral, Chefe de Gabinete, Diretor Técnico, Diretor Administrativo e do Chefe da Consultoria Jurídica.
 
 **Art. 89** - Ao Conselho de Coordenação Administrativa compete, espe cialmente:
 
-I - propor ao Secretário da Justiça e Segurança Pública, por ini- ciativa do Diretor-Geral, a criação, alteração ou extinção de cargos ou' funções, a fixação dos respectivos salários, gratificações ou vantagens' do quadro de pessoal do DETRAN;
+I - propor ao Secretário da Justiça e Segurança Pública, por iniciativa do Diretor-Geral, a criação, alteração ou extinção de cargos ou' funções, a fixação dos respectivos salários, gratificações ou vantagens' do quadro de pessoal do DETRAN;
 
 II - expedir o seu Regimento Interno, sujeito à aprovação do Secret tário da Justiça e Segurança Pública;
 
@@ -131,7 +131,7 @@ VIII - exercer outras atribuições previstas no Reguaamento.
 
 **Art. 10** - O Conselho de Controle será o órgão através do qual o Governador do Estado fiscalizarã o cumprimento do grograma de ação das finalidades do DETRAN, compondo-se de:
 
-I - Um representante da Secretaria da Justiça e Segurança Públi- ca, que será seu Presidente;
+I - Um representante da Secretaria da Justiça e Segurança Pública, que será seu Presidente;
 
 II - Um representante da Secretaria da Fazenda,
 
@@ -147,13 +147,13 @@ III - exercer completo controle à fiscal e contábil sobre aquisição, aliena�
 
 IV - apreciar os contratos, convênios e acordos firmados pelo DETRAN, aprovando os que estiverem conforme as normas em vigor;
 
-V - responder às consultas feitas pelo Diretor Geral e pelo Conselho de Coordenação Administrativa sobre assuntos de contabilidade e administra- ção financeira;
+V - responder às consultas feitas pelo Diretor Geral e pelo Conselho de Coordenação Administrativa sobre assuntos de contabilidade e administração financeira;
 
 VI - comunicar ao Diretor-Geral, por escrito, quaisquer irregularida des vérificadas no exame de sua competência.
 
 **Art. 12** - O Diretor Geral, terá o prazo de 10 (dez) dias, a contar - da data da comunicação prevista no item anterior para informar ao Conselho de Controle sobre as providências adotadas para sanar as irregularidades ap pontadas e punir os responsâveis, se for o caso.
 
-**Parágrafo único** - Na hipótese de considerar o Diretor Geral responsá vel pelas irregularidades, o Conselho de Controle denunciará o fato direta- mente ao Secretário da Justiça e Segurança Pública.
+**Parágrafo único** - Na hipótese de considerar o Diretor Geral responsá vel pelas irregularidades, o Conselho de Controle denunciará o fato diretamente ao Secretário da Justiça e Segurança Pública.
 
 **Art. 13** - As deliberações do Conselho de Controle serão tomadas por maioria de votos, cabendo ao Presidente o voto de desempate.
 
@@ -171,11 +171,11 @@ III - Assessoria de Relações Públicas
 
 **Parágrafo único** - A estrutura e as atribuições dos órgãos da Direto ria Geral serão fixados no Regulamento do DETRAN.
 
-**Art. 16** - Ao Diretor Geral do DETRAN caberão todas as funções admi- nistrativas não expressamente reservadas ao Conselho de Coordenação Admi - nistrativa.
+**Art. 16** - Ao Diretor Geral do DETRAN caberão todas as funções administrativas não expressamente reservadas ao Conselho de Coordenação Admi - nistrativa.
 
 **Art. 17** - Compete, especialmente, ao Diretor Geral:
 
-I - Dirigir, planejar, coordenar e controlar as atividades e a exe- cução dos serviços do DETRAN;
+I - Dirigir, planejar, coordenar e controlar as atividades e a execução dos serviços do DETRAN;
 
 II - representar legalmente a Autarquia em juízo e fora dele;
 
@@ -187,7 +187,7 @@ V - autorizar pagamentos e aquisição de materiais e alienações de bens consi
 
 VI - movimentar contas bancárias, assinando os cheques juntamente com o Tesoureiro;
 
-VII - presidir as reuniões do Conselho de Coordenação Administrati- va e comparecer, quando solicitado, às reuniões do Conselho de Controle;
+VII - presidir as reuniões do Conselho de Coordenação Administrativa e comparecer, quando solicitado, às reuniões do Conselho de Controle;
 
 VIII - indicar os ocupantes de cargos em comissão a serem nomeados - pelo Governador do Estado e designar servidores para funções gratificadas;
 
@@ -253,7 +253,7 @@ III - Divisão de Pessoal;
 
 IV - Divisão de Serviços Gerais.
 
-**Parágrafo único** - A estrutura e as atribuições dos órgãos da Di- retoria Administrativa serão fixados no Regulamento.
+**Parágrafo único** - A estrutura e as atribuições dos órgãos da Diretoria Administrativa serão fixados no Regulamento.
 
 ##### Seção V Das Circunscrições Regionais de Trânsito
 
@@ -307,7 +307,7 @@ j) outras rendas eventuais ou extraordinárias que, por disposição legal ou po
 
 **Art. 3** - Fica criada junto ao DETRAN, a Junta Administrativa de kecursos de Infrações (JARI), nos termos dos artigos 112 e 115 da Lei nº 5.108, de 21.09.66 (Código Nacional de Prânsito), combinado com a Re solução nº 408/68, do Conselho Nacional de Trânsito.
 
-**Parágrafo único** - Funcionará no DETRAN, a Junta Administrati- va de Recursos de Infrações (JARI), composta de 3 (três) membros, suplentes de igual número, todos com um (1) ano de mandato, designados pelo Governador do Estado, e representarão, respectivamento, o cunselho Estadual de Trânsito, o DETRAN e os condutores de veículos.
+**Parágrafo único** - Funcionará no DETRAN, a Junta Administrativa de Recursos de Infrações (JARI), composta de 3 (três) membros, suplentes de igual número, todos com um (1) ano de mandato, designados pelo Governador do Estado, e representarão, respectivamento, o cunselho Estadual de Trânsito, o DETRAN e os condutores de veículos.
 
 **Art. 35** - O Presidente da Junta Administrativa de Recursos de Infrações (JAKI) será o representante ao conselho Estadual de Trânsito.
 
@@ -325,7 +325,7 @@ Art. 30-0 funcionamento da Junta Administrativa de Recursos de Infrações (JARI
 
 **Parágrafo único** - O valor dos jetons será fixado no Regulamen to.
 
-**Art. 41** - O DETRAN gozará de todas as prerrogativas e direi- tos assegurados à Fazenda Estadual.
+**Art. 41** - O DETRAN gozará de todas as prerrogativas e direitos assegurados à Fazenda Estadual.
 
 **Parágrafo único** - Para as causas judiciais em que for parte o DETRAN, será competente o foro dos Feitos da Fazenda Estadual.
 
@@ -337,7 +337,7 @@ Art. 30-0 funcionamento da Junta Administrativa de Recursos de Infrações (JARI
 
 **Art. 3** - Fica criada junto ao DETRAN, a Junta Administrativa de fecursos de Infrações (JARI), nos termos dos artigos 112 e 115 da Lei nº 5.108, de 21.09.66 (Código Nacional de Frânsito), combinado com a Re solução nº 408/68, do Conselho Nacional de Trânsito.
 
-**Parágrafo único** - Funcionará no DETRAN, a Junta Administrati- va de Recursos de Infrações (JARI), composta de 3 (três) membros, suplentes de igual número, todos com un (i) ano de mandato, designados pelo Governador do Estado, e representarão, respectivamento, o cuuselho Estadual de Trânsito, o DETRAN e os condutores de veículos.
+**Parágrafo único** - Funcionará no DETRAN, a Junta Administrativa de Recursos de Infrações (JARI), composta de 3 (três) membros, suplentes de igual número, todos com un (i) ano de mandato, designados pelo Governador do Estado, e representarão, respectivamento, o cuuselho Estadual de Trânsito, o DETRAN e os condutores de veículos.
 
 **Art. 35** - O Presidente da Junta Administrativa de Recursos de Infrações (JAKI) será o representante do conselho Estadual de Trânsito.
 
@@ -355,7 +355,7 @@ Art. 30-0 funcionamento da Junta Administrativa de Recursos de Infrações (JARI
 
 **Parágrafo único** - O valor dos jetons será fixado no Regulamen to.
 
-**Art. 41** - O DETRAN gozará de todas as prerrogativas e direi- tos assegurados à Fazenda Estadual.
+**Art. 41** - O DETRAN gozará de todas as prerrogativas e direitos assegurados à Fazenda Estadual.
 
 **Parágrafo único** - Para as causas judiciais em que for parte o DETRAN, será competente o foro dos Feitos da Fazenda Estadual.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12757"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12757/12757_texto_integral.pdf"
 sha256_fonte: "cfd634018f7695412728e51f3a971cb735491332e8804b62cd4afed2bfe61b81"
-sha256_texto: "2c36785d0c4f56fc79601e7258c7df3ab4ba30ed5f7c2bc5eef9f15a1340074e"
+sha256_texto: "a3fbc119b7bd19e58d083f9f1f58f0b0fe24efa91d77418004904a5ab1a74f25"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,39 +23,35 @@ AUTORIZA A VENDA DE FAIXAS DE TERRENO E DÁ OUTRAS PRO VIDÊNCIAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-Antigo 1º ­ Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais as faixas de terreno, de propriedade da Prefeitura Municipal de Campinas, abaixo descritas:
+Antigo 1º - Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais as faixas de terreno, de propriedade da Prefeitura Municipal de Campinas, abaixo descritas:
 
-I ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861 do Cadastro Municipal, do loteamento Jardim das Paineiras, com 84,00m2 de área e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua João Alves dos Santos; 28,00m na lateral direita onde confronta com o lote 10 da mesma quadra; 3,00m aos fundos onde confronta com o remanescente da passagem; 28,00m na lateral, esquerda onde confronta com o lote 11 da mesma quadra;
+I - Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861 do Cadastro Municipal, do loteamento Jardim das Paineiras, com 84,00m2 de área e as seguintes medidas: 3,00m de frente pelo alinhamento da Rua João Alves dos Santos; 28,00m na lateral direita onde confronta com o lote 10 da mesma quadra; 3,00m aos fundos onde confronta com o remanescente da passagem; 28,00m na lateral, esquerda onde confronta com o lote 11 da mesma quadra;
 
-II ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do Cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m2 de área e as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o remanescente da passagem;
+II - Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do Cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m2 de área e as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o remanescente da passagem; 1,50m aos fundos onde confronta com o remanescente da passagem; 30,00m na lateral esquerda onde confronta com o lote 31 da mesma quadra;
 
-lateral esquerda onde confronta com o lote 31 da mesma quadra;
+III - Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m de área e
 
-III ­ Parte da passagem de pedestres, localizada na quadra L, do quarteirão 2861, do cadastro Municipal, do loteamento Jardim das Paineiras, com 45,00m de área e
+as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o lote 30 da mesma quadra; 1,50m aos fundos onde confronta com o remanescente da passagem; 30,00m na lateral esquerda onde confronta com o remanescente da passagem.
 
-as seguintes medidas: 1,50m de frente pelo alinhamento da Rua Lauro de Paula Leite; 30,00m na lateral direita onde confronta com o lote 30 da mesma quadra;
+**Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada a vender as faixas descritas no artigo anterior da seguinte forma:
 
-lateral esquerda onde confronta com o remanescente da passagem.
+I - A área descrita no item 1 mediante concorrência limitada aos proprietários lindeiros;
 
-**Artigo 2º** ­ Fica a Prefeitura Municipal de Campinas autorizada a vender as faixas descritas no artigo anterior da seguinte forma:
+II - As áreas descritas nos itens II e III mediante venda direta, independentemente de concorrência.
 
-I ­ A área descrita no item 1 mediante concorrência limitada aos proprietários lindeiros;
+**Artigo 3º** - Para a aquisição das partes da passagem de pedestres, os preços mínimos serão os constantes do protocolado nº 6.132, de 1º de março de 1.979, em nome de Carlos Moreira de Luca e outro, que serão atualizados até o dia anterior ao da publicação do edital de concorrência.
 
-II ­ As áreas descritas nos itens II e III mediante venda direta, independentemente de concorrência.
+**Artigo 4º** - O pagamento dos preços referidos no artigo anterior, deverá ser feito à vista, no ato das escrituras, que deverão ser outorgadas no prazo de 30 (trinta) dias, contados da data da homologação da concorrência.
 
-**Artigo 3º** ­ Para a aquisição das partes da passagem de pedestres, os preços mínimos serão os constantes do protocolado nº 6.132, de 1º de março de 1.979, em nome de Carlos Moreira de Luca e outro, que serão atualizados até o dia anterior ao da publicação do edital de concorrência.
+**Artigo 5º** - Na hipótese de as escrituras não serem outorgadas por culpa dos interessados, no prazo previsto no artigo 4º, o Executivo poderá revogar a concorrência ou determinar a reavaliação do imóvel, para adequação dos preços às eventuais alterações do valor do mercado imobiliário.
 
-**Artigo 4º** ­ O pagamento dos preços referidos no artigo anterior, deverá ser feito à vista, no ato das escrituras, que deverão ser outorgadas no prazo de 30 (trinta) dias, contados da data da homologação da concorrência.
+**Artigo 6º** - As vendas de que trata esta lei somente serão concretizadas se houver interessados na compra de todas as faixas de terreno.
 
-**Artigo 5º** ­ Na hipótese de as escrituras não serem outorgadas por culpa dos interessados, no prazo previsto no artigo 4º, o Executivo poderá revogar a concorrência ou determinar a reavaliação do imóvel, para adequação dos preços às eventuais alterações do valor do mercado imobiliário.
+**Artigo 7º** - O produto da venda das faixas de que trata a presente Lei será revertido ao Fundo Especial para pagamento de indenização a expropriados, criado pela Lei 4.851, de 15 de dezembro de 1.978, regulamentada pelo Decreto nº 5.634, de 22 de fevereiro de 1.979.
 
-**Artigo 6º** ­ As vendas de que trata esta lei somente serão concretizadas se houver interessados na compra de todas as faixas de terreno.
+**Artigo 8º** - As despesas decorrentes das vendas autorizadas por esta lei ficarão a cargo dos compradores.
 
-**Artigo 7º** ­ O produto da venda das faixas de que trata a presente Lei será revertido ao Fundo Especial para pagamento de indenização a expropriados, criado pela Lei 4.851, de 15 de dezembro de 1.978, regulamentada pelo Decreto nº 5.634, de 22 de fevereiro de 1.979.
-
-**Artigo 8º** ­ As despesas decorrentes das vendas autorizadas por esta lei ficarão a cargo dos compradores.
-
-**Artigo 9º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário e, especialmente, a Lei nº 5.102, de 5 de junho de 1.981.
+**Artigo 9º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário e, especialmente, a Lei nº 5.102, de 5 de junho de 1.981.
 
 PAÇO MUNICIPAL, 29 de Maio de 1990
 

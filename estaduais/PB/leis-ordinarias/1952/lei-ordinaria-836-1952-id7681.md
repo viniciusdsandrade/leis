@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 170 - Faço saber que o Poder Legislativo decreta eu eu san-
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conce - der à firma Irací da Costa Lira, proprietária da Indústria "Agua Mi- neral Bonfim", instalada no município de Caíçara, isenção de impos - tos estaduais, pelo prazo de cinco (5) anos, para os seus produtos.
+**Art. 1º** - Fica o Poder Executivo autorizado a conce - der à firma Irací da Costa Lira, proprietária da Indústria "Agua Mineral Bonfim", instalada no município de Caíçara, isenção de impos - tos estaduais, pelo prazo de cinco (5) anos, para os seus produtos.
 
 **Art. 22** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

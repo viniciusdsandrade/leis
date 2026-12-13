@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "36"
 data: 2012-03-30
-ementa: "Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
+ementa: "Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
 revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 09.04.12, pelo Despacho 48/12 ."
@@ -23,7 +23,7 @@ Retificação no DOU de 23.04.12.
 
 Ratificação Nacional no DOU de 26.04.12, pelo Ato Declaratório 05/12 .
 
-Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
+Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
 
 **O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 145ª reunião ordinária, realizada em Cuiabá, MT, no dia 30 de março de 2012, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 
@@ -33,7 +33,7 @@ C O N V Ê N I O
 
 I - a ementa:
 
-“Autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.”;
+“Autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.”;
 
 II - o *caput* da cláusula primeira:
 

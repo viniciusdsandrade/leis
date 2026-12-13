@@ -23,25 +23,25 @@ O DIRETOR DE BENEFÍCIOS E RELACIONAMENTO COM O CIDADÃO DO INSTITUTO NACIONAL D
 
 **Art. 1º** Alterar a Portaria DIRBEN/INSS Nº 995, de 28 de março de 2022, que aprova as normas procedimentais em matéria de benefícios, disciplinando os procedimentos e rotinas aplicáveis aos Acordos Internacionais no âmbito da área de benefícios do INSS, que passa a vigorar com as seguintes alterações:
 
-Art. 2º ...............................................................................................................
+“Art. 2º ...............................................................................................................
 
-**Parágrafo único.** Esta Portaria contém os Anexos I à IV.(NR)
+**Parágrafo único.** Esta Portaria contém os Anexos I à IV.”(NR)
 
-Art. 13. A análise dos benefícios com períodos de seguro ou cobertura no âmbito dos Acordos Internacionais de Previdência Social bem como sua conclusão, seja dos requerimentos efetuados administrativamente ou no âmbito judicial, é restrita às APSAI, e será realizada conforme a legislação brasileira, observadas as regras previstas em cada Acordo.(NR)
+“Art. 13. A análise dos benefícios com períodos de seguro ou cobertura no âmbito dos Acordos Internacionais de Previdência Social bem como sua conclusão, seja dos requerimentos efetuados administrativamente ou no âmbito judicial, é restrita às APSAI, e será realizada conforme a legislação brasileira, observadas as regras previstas em cada Acordo.”(NR)
 
-Art. 16 ..............................................................................................................
+“Art. 16 ..............................................................................................................
 
-**§ 1º** Para aplicação do Acordo Internacional de Seguridade Social ou Segurança Social firmado entre Brasil e Portugal deverão ser observadas as regras do Anexo III desta Portaria, e quanto à aposentadoria por tempo de contribuição, nos termos do §2º do art. 9º do Acordo, apenas serão totalizados os períodos de seguro cumpridos ao abrigo da legislação portuguesa que correspondam ao exercício de uma atividade profissional em Portugal.(NR)
+**§ 1º** Para aplicação do Acordo Internacional de Seguridade Social ou Segurança Social firmado entre Brasil e Portugal deverão ser observadas as regras do Anexo III desta Portaria, e quanto à aposentadoria por tempo de contribuição, nos termos do §2º do art. 9º do Acordo, apenas serão totalizados os períodos de seguro cumpridos ao abrigo da legislação portuguesa que correspondam ao exercício de uma atividade profissional em Portugal.”(NR)
 
-Art. 25. Em relação aos períodos de contribuição certificados e utilizados para fins de aposentadoria pelo INSS e pelo RPPS em decorrência de Acordos Internacionais, devem ser observados a Portaria 1.467, de 2 de junho de 2022 e o Anexo IV desta Portaria, bem como o disposto no art. 88 do Livro IX - Compensação Previdenciária, aprovada pela Portaria DIRBEN/INSS nº 998, de 28 de março de 2022.(NR)
+“Art. 25. Em relação aos períodos de contribuição certificados e utilizados para fins de aposentadoria pelo INSS e pelo RPPS em decorrência de Acordos Internacionais, devem ser observados a Portaria 1.467, de 2 de junho de 2022 e o Anexo IV desta Portaria, bem como o disposto no art. 88 do Livro IX - Compensação Previdenciária, aprovada pela Portaria DIRBEN/INSS nº 998, de 28 de março de 2022.”(NR)
 
-Art. 40...............................................................................................................
+“Art. 40...............................................................................................................
 
-**§ 3º** As isenções previstas na Lei nº 7.713, de 22 de dezembro de 1988, aplicam-se às pessoas físicas residentes ou domiciliadas no Brasil.(NR)
+**§ 3º** As isenções previstas na Lei nº 7.713, de 22 de dezembro de 1988, aplicam-se às pessoas físicas residentes ou domiciliadas no Brasil.”(NR)
 
-Art. 52. No âmbito do Acordo Multilateral de Seguridade Social do MERCOSUL, a tramitação das solicitações dos requerentes e a validação dos períodos de seguro ou cobertura devem ser realizadas no Sistema de Troca de Informações Eletrônicas - SIACI, conforme Anexo II.(NR)
+“Art. 52. No âmbito do Acordo Multilateral de Seguridade Social do MERCOSUL, a tramitação das solicitações dos requerentes e a validação dos períodos de seguro ou cobertura devem ser realizadas no Sistema de Troca de Informações Eletrônicas - SIACI, conforme Anexo II.”(NR)
 
-"Art. 58. Desde que respeitadas as condições estabelecidas pelos Acordos Internacionais de Previdência Social vigentes, o empregado deslocado temporariamente ao Brasil não deve ser considerado segurado do Regime Geral de Previdência Social - RGPS, não havendo, por conseguinte, contribuição previdenciária a cargo da Empresa (Patronal, Seguro Acidente do Trabalho - SAT e Sistema S)". (NR)
+"Art. 58. Desde que respeitadas as condições estabelecidas pelos Acordos Internacionais de Previdência Social vigentes, o empregado deslocado temporariamente ao Brasil não deve ser considerado segurado do Regime Geral de Previdência Social - RGPS, não havendo, por conseguinte, contribuição previdenciária a cargo da Empresa (Patronal, Seguro Acidente do Trabalho - SAT e Sistema “S”)". (NR)
 
 **Art. 2º** Esta Portaria entra em vigor na data de sua publicação.
 
@@ -111,9 +111,9 @@ f) lido.
 
 DOS CRITÉRIOS PARA APLICAÇÃO DO ACORDO MULTILATERAL DO MERCOSUL
 
-4 - Para a operacionalização do Acordo Multilateral de Seguridade Social do MERCOSUL, nos Critérios para aplicação do Acordo, foram acrescidas as alíneas a, b e c e os parágrafos 2º e 3º na redação do art. 5º, conforme a Resolução da Comissão Multilateral Permanente - CMP nº 5, de 31/07/2007, destacados a seguir:
+4 - Para a operacionalização do Acordo Multilateral de Seguridade Social do MERCOSUL, nos Critérios para aplicação do Acordo, foram acrescidas as alíneas “a”, “b” e “c” e os parágrafos 2º e 3º na redação do art. 5º, conforme a Resolução da Comissão Multilateral Permanente - CMP nº 5, de 31/07/2007, destacados a seguir:
 
-Art.5º
+“Art.5º
 
 a) o prazo dos deslocamentos temporários previstos pelo inciso I do art. 5º do Acordo Multilateral não poderá ser prorrogado por um prazo total maior que doze meses, previamente autorizado pela autoridade competente ou instituição delegada pelo estado receptor;
 
@@ -121,9 +121,9 @@ b) tanto o prazo original quanto o de prorrogação poderão ser utilizados de f
 
 c) em virtude do caráter excepcional do regime de deslocamento temporário, uma vez utilizado o prazo máximo de 24 (vinte e quatro) meses, não poderá ser concedido ao mesmo trabalhador um novo período de amparo a este regime;
 
-**§ 2º** Para os fins da alínea a do Art. 5 do Acordo, serão consideradas como tarefas profissionais, de pesquisa, científicas, técnicas ou de direção, aquelas relacionadas a situações de emergência, transferência de tecnologia, prestação de serviços de assistência técnica, funções de direção geral, de gerenciamento, de supervisão, de assessoramento a funções superiores da empresa, de consultoria especializada e similares. (parágrafo acrescentado pela Resolução CMP nº 5, de 31/7/2007).
+**§ 2º** Para os fins da alínea “a” do Art. 5 do Acordo, serão consideradas como tarefas profissionais, de pesquisa, científicas, técnicas ou de direção, aquelas relacionadas a situações de emergência, transferência de tecnologia, prestação de serviços de assistência técnica, funções de direção geral, de gerenciamento, de supervisão, de assessoramento a funções superiores da empresa, de consultoria especializada e similares. (parágrafo acrescentado pela Resolução CMP nº 5, de 31/7/2007).
 
-**§ 3º** É facultado ao Estado Parte receptor dos trabalhadores deslocados temporariamente solicitar que além do certificado previsto no art. 3º do Ajuste Administrativo seja apresentada documentação que certifique que o trabalhador possui qualificação ou as qualidades exigidas pela alínea a do inciso 1 do art. 5º do Acordo Multilateral de Seguridade Social do Mercosul, assim como declaração da empresa receptora relativa à atividade que será desempenhada pelo trabalhador no território do Estado Parte receptor. (parágrafo acrescentado pela Resolução CMP nº 5, de 31/7/2007).
+**§ 3º** É facultado ao Estado Parte receptor dos trabalhadores deslocados temporariamente solicitar que além do certificado previsto no art. 3º do Ajuste Administrativo seja apresentada documentação que certifique que o trabalhador possui qualificação ou as qualidades exigidas pela alínea “a” do inciso 1 do art. 5º do Acordo Multilateral de Seguridade Social do Mercosul, assim como declaração da empresa receptora relativa à atividade que será desempenhada pelo trabalhador no território do Estado Parte receptor. (parágrafo acrescentado pela Resolução CMP nº 5, de 31/7/2007).”
 
 ## ANEXO III
 
@@ -151,7 +151,7 @@ Considerando a Décima Primeira Reunião da Comissão Mista realizada em Portuga
 
 8.1 - Esses períodos se referem à concessão de prestações como: subsídio de doença, subsídio de desemprego, prestação de serviço militar, dentre outros e devem ser indicados no quadro 8, campo 8.1, do formulário de ligação pelo Organismo Português.
 
-8.2- Os respectivos períodos são computados para fins de totalização, exceto para a aposentadoria por tempo de contribuição no Brasil, visto que não são considerados como efetivo exercício de atividade conforme acordado na reunião da Comissão Mista Luso brasileira de 20 a 24 de abril de 1998.
+8.2- Os respectivos períodos são computados para fins de totalização, exceto para a aposentadoria por tempo de contribuição no Brasil, visto que não são considerados como “efetivo exercício de atividade” conforme acordado na reunião da Comissão Mista Luso brasileira de 20 a 24 de abril de 1998.
 
 ## ANEXO IV — PORTARIA DIRBEN/INSS Nº 995, DE 28 DE MARÇO DE 2022
 

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7649"
 data: 2014-07-10
-ementa: "CRIA O CONSELHO ESTADUAL DAS CIDADES DO ESTADO DE ALAGOAS &#8211; CONCIDADES-AL, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA O CONSELHO ESTADUAL DAS CIDADES DO ESTADO DE ALAGOAS – CONCIDADES-AL, E DÁ OUTRAS PROVIDÊNCIAS."
 observacao_fonte: "A fonte dá a data 2014-04-10; a epígrafe e o fecho do texto dão 2014-07-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"

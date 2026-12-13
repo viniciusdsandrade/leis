@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 DELEGADA ATADOSORIAOY de 04 demorentade 1974
 
-Lei N.° 148 PERMITE a suspensão do vínculo es tatuério de funcionarios estadu ais, nos casos que estabelece. Governador do Estado do Diaui No uso das atribuições legais e com fundamento no Ato Institucio n° 8, de 02.04.69 e Resolução n° 122 de 22.03.74, da Assembléia Legislati- va do Estado, faz promulgar a seguinte Lei-Delegada:
+Lei N.° 148 PERMITE a suspensão do vínculo es tatuério de funcionarios estadu ais, nos casos que estabelece. Governador do Estado do Diaui No uso das atribuições legais e com fundamento no Ato Institucio n° 8, de 02.04.69 e Resolução n° 122 de 22.03.74, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 **Art. 1º** - O vínculo estatuário dos funcionários estaduais poderá ser suspenso, por ato do Governador do Estado, pelo período de dois anos,' prorrogável por apenas um ano, quando, postos à disposição de órgãos da administração direta ou indireta federal, para prestação de serviços técni cos em projetos que direta ou indiretamente beneficiem o Estado do Piauí, seja, por lei federal, permitida a sua contratação polo regime trabalhista.
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 322, DE 16 DE SETEMBRO DE 2025
 
-Altera a Lei Complementar nº 37, de 09 de março de 2004 ​.
+Altera a Lei Complementar nº 37, de 09 de março de 2004 .
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e
 
 III - avaliação psicológica; .............................................................................................................
 
-**§ 7º** Excetuadas as razões de reprovação no exame psicológico e na investigação social, cuja publicidade será restrita ao candidato, os resultados de todas as etapas do concurso deverão ter ampla divulgação nos canais oﬁciais informados no edital pela banca organizadora contratada, não prescindindo, no caso do edital de abertura e do resultado deﬁnitivo, de publicação no Diário Oficial do Estado. ............................................................................................................." (NR) “Art. 20. O exame psicológico adotará critérios científicos objetivos, sendo vedada a realização de entrevistas.
+**§ 7º** Excetuadas as razões de reprovação no exame psicológico e na investigação social, cuja publicidade será restrita ao candidato, os resultados de todas as etapas do concurso deverão ter ampla divulgação nos canais oficiais informados no edital pela banca organizadora contratada, não prescindindo, no caso do edital de abertura e do resultado definitivo, de publicação no Diário Oficial do Estado. ............................................................................................................." (NR) “Art. 20. O exame psicológico adotará critérios científicos objetivos, sendo vedada a realização de entrevistas.
 
 **Parágrafo único.** O exame será realizado por meio de representante ou comissão de representantes da instituição contratada para a realização do concurso ou por servidor ou comissão de servidores públicos efetivos e estáveis, com habilitação em psicologia.” (NR)
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 GOVERNO DA PARAIBA
 
-LEI N. 2,267 de 13 de de 1960 Julho Dá nova redaçao ao ar- tigo 11, da Lei nº 2.219, de
+LEI N. 2,267 de 13 de de 1960 Julho Dá nova redaçao ao artigo 11, da Lei nº 2.219, de
 
 de Fevereiro de 1960.
 
@@ -29,4 +29,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 PISTI ADO NO B.O. • 19.60 m 16 / 7 .....
 
-sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 13 de Julho de 1960; 72º da Proclamação da República.
+sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de Julho de 1960; 72º da Proclamação da República.

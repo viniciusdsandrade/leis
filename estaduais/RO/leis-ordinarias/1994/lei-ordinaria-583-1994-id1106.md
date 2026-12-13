@@ -71,7 +71,7 @@ nQ 223, de 27 de janeiro de 1989, os seguintes dispostivos:
 
 "Art. 48 -
 
-§ 4Q - Decreto do Poder Executivo pode rá adotar critérios\diferenciados, quanto aos termos inicial e fi nal, para o cálculo da^a-tttólização monetária.
+§ 4Q - Decreto do Poder Executivo pode rá adotar critérios\diferenciados, quanto aos termos inicial e final, para o cálculo da^a-tttólização monetária.
 
 Gabinete do Governador
 

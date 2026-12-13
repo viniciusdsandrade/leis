@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conce der uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros) a D. Avelina da Conceição Alves, viúva de José Lourenço Alves.
 
-**Art. 2º** - Fica, igualmente, o Govêrno do Estado auto- rizado a abrir o crédito especial de Cr$ 53.200, 00 (cinquenta e três mil e duzen tos cruzeiros), para cumprimento da presente Lei, no presente exercício.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 53.200, 00 (cinquenta e três mil e duzen tos cruzeiros), para cumprimento da presente Lei, no presente exercício.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- soa, 16 de Junho de 1964; ano 769 da Proclamação da República. etar
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 16 de Junho de 1964; ano 769 da Proclamação da República. etar
 
 PUBLICAD DESTA 64. Em 171.\_ 6

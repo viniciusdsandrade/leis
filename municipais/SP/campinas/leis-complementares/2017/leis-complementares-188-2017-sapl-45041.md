@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; RETIFICACAO PUBLICADA N
 fonte: "https://sapl.campinas.sp.leg.br/norma/45041"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/45041/45041_texto_integral.pdf"
 sha256_fonte: "6114e3ce34a977695a5bf2435fbd3ba1fe67afe231b9440cd3ff5518601bb755"
-sha256_texto: "ab7ba0ddbc895bbb7003f70b5913200cb74d834ba006ae3e6311fd680b0b1a1f"
+sha256_texto: "94c8aff1f9c3fcc061ef0026989caeb85f60dc951913a57253836606377e33e9"
 baixado_em: "2026-10-21"
 ---
 
@@ -223,7 +223,7 @@ XIV - deliberar, em grau de recurso, sobre atos dos órgãos de direção.
 
 I - apreciar as contas, balancetes e balanços da fundação;
 
-II - opinar sobre os assuntos de contabilidade, gestão orçamentária e patrimonial e gestão fi nanceira e administrativa por solicitação do presidente da fundação ou do Conselho Administrativo;
+II - opinar sobre os assuntos de contabilidade, gestão orçamentária e patrimonial e gestão financeira e administrativa por solicitação do presidente da fundação ou do Conselho Administrativo;
 
 III - elaborar o seu Regimento Interno;
 
@@ -311,7 +311,7 @@ VIII - substituir o presidente da fundação em seus eventuais impedimentos.
 
 #### CAPÍTULO V - DA CONTROLADORIA INTERNA
 
-**Art. 36** A Controladoria Interna é o órgão responsável pelo controle interno de todas as atividades de gestão da fundação, vinculado à Diretoria Executiva, competindo- lhe, em especial:
+**Art. 36** A Controladoria Interna é o órgão responsável pelo controle interno de todas as atividades de gestão da fundação, vinculado à Diretoria Executiva, competindo-lhe, em especial:
 
 I - apresentar trimestralmente relatório de controle dos programas desenvolvidos pela fundação, bem como de sua situação orçamentária, financeira, contábil e patrimonial, para os conselhos Administrativo e Fiscal da Fumec, bem como aos órgãos fiscalizadores externos;
 

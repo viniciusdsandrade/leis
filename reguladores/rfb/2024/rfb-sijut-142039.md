@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142039
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142039/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142039"
-sha256_texto: "8f56b9c3aa96e39c91b7680d6e9fd24c5a33d01649f49c499395f17a37517b84"
+sha256_texto: "f5bd4ab6ff78fbf4d65c172c94c754d06fdc51ee5254f2e5ba54815cc4c68796"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98367, de 25 de outubro de 2024
@@ -40,7 +40,7 @@ de caráter acessório ao longo do comprimento, utilizada para conter (embalar) 
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente:  Informação confidencial
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, conforme informações prestadas pela empresa consulente: ✓ Informação confidencial
 
 FUNDAMENTOS
 
@@ -56,7 +56,7 @@ b) Os produtos misturados, as obras compostas de matérias diferentes ou constit
 
 A) Caixas, sacos, bolsas, cartuchos e outras embalagens. Este grupo compreende os recipientes e contentores de quaisquer dimensões utilizados para acondicionamento, transporte, armazenagem ou venda de mercadorias, quer se trate de
 
-artigos comuns, quer de artigos de fabricação aprimorada (ornamentos, etc.). Podem citar- se, por exemplo, as caixas e cartões, os saquinhos (incluindo os saquinhos para horticultura); os cartuchos, bolsas e sacos; os cilindros (tambores para embalagem) de cartão enrolado ou confeccionados de outro modo, mesmo munidos de aros de outras matérias; tubos de cartão, mesmo com tampa, para embalagem de jornais, planos e plantas de arquitetura, documentos, etc.; os sacos para proteção de vestuário; as vasilhas e cartuchos (mesmo parafinados) para leite, doces, sorvetes (gelados\*), etc. Esta posição também compreende os sacos de papel para usos especiais tais como os sacos para aspiradores de pó, os sacos para enjoo e as capas e caixas para discos.
+artigos comuns, quer de artigos de fabricação aprimorada (ornamentos, etc.). Podem citar-se, por exemplo, as caixas e cartões, os saquinhos (incluindo os saquinhos para horticultura); os cartuchos, bolsas e sacos; os cilindros (tambores para embalagem) de cartão enrolado ou confeccionados de outro modo, mesmo munidos de aros de outras matérias; tubos de cartão, mesmo com tampa, para embalagem de jornais, planos e plantas de arquitetura, documentos, etc.; os sacos para proteção de vestuário; as vasilhas e cartuchos (mesmo parafinados) para leite, doces, sorvetes (gelados\*), etc. Esta posição também compreende os sacos de papel para usos especiais tais como os sacos para aspiradores de pó, os sacos para enjoo e as capas e caixas para discos.
 
 [...] Estes artigos podem apresentar dizeres impressos, tais como nomes de firmas, instruções para uso, ou mesmo vinhetas. É por isso, por exemplo, que os saquinhos para sementes, com gravuras de flores ou de produtos hortícolas, bem como denominações sociais de firmas e indicações referentes à semeadura (sementeira) incluem-se nesta posição; o mesmo sucede com as embalagens de chocolates ou de farinhas dietéticas ornamentadas com imagens para recortar, para crianças.
 

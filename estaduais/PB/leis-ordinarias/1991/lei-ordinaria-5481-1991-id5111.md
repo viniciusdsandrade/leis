@@ -23,11 +23,11 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 19** - Fica reconhe cida de Utilidad e Pública a LOJA SIMBÕLICA N9 2.375, com sede e foro em Campina Grande, nesse Estado, no Municíp io de Campina Grande.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu- blicação .
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação .
 
 **Art. 39** - Revogam -se as disposiç ões em contrár io.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 15 de outubro de 1991; 1039 da Proclama ção da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de outubro de 1991; 1039 da Proclama ção da Repúbli ca.
 
 Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
 

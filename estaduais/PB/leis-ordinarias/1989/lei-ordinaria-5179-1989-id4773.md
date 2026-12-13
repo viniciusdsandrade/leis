@@ -23,7 +23,7 @@ Conce de abono provi sório e dá outra s provid ências .
 
 O GOVERNADOR DO ESTADO DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - ~ conce dido aos servid ores do Poder Legis lati- vo ativos e inativ os um abono provi sório no valor de NCz$ 129,00 (cento e vinte e nove cruzad os novos ), para o mês de agosto .
+**Art. 10** - ~ conce dido aos servid ores do Poder Legis lativo ativos e inativ os um abono provi sório no valor de NCz$ 129,00 (cento e vinte e nove cruzad os novos ), para o mês de agosto .
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publi - cação , retroa gindo seus efeito s ao dia 10 de agosto de 1989.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LE N. 4.271 , de 13 de de 19 81 agosto Altera o artigo 1° da Lei n° 4.254, de 25 de junho de 1981.
 
-**Art. 1°** - O art. 1° da Lei n° 4.254, de 25 de junho de 1981 passa a vigorar com a seguinte redação: "Fica o Poder Executivo autorizado a contratar ope ração de crédito interno, junto ao Banco Econômico S/A., até o limi te de 800.000 (oitocentas mil) Obrigações Reajustaveis do Tesouro Na cional - ORINs, destinado ao aumento de capital da Companhia de Pro- cessamento de Dados da Paraíba - CODATA - e às obras de construção civil e aquisição de equipamentos para o Espaço Cultural " JOSÉ LINS DO REGO ", e projetos de natureza social'.
+**Art. 1°** - O art. 1° da Lei n° 4.254, de 25 de junho de 1981 passa a vigorar com a seguinte redação: "Fica o Poder Executivo autorizado a contratar ope ração de crédito interno, junto ao Banco Econômico S/A., até o limi te de 800.000 (oitocentas mil) Obrigações Reajustaveis do Tesouro Na cional - ORINs, destinado ao aumento de capital da Companhia de Processamento de Dados da Paraíba - CODATA - e às obras de construção civil e aquisição de equipamentos para o Espaço Cultural " JOSÉ LINS DO REGO ", e projetos de natureza social'.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de agosto de 1981; 93° da Proclamação da República. ( Clóvis Bezerra Cavalcanti )
 

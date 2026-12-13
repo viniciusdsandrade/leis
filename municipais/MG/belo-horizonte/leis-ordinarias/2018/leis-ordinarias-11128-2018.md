@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11128.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11128/2018"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7664c73e4c0165c388bc5a025e"
 sha256_fonte: "abe6979daf5fc7ff6e78aad20777a87e40fbf07c4fd5f3e954883c052e71732b"
-sha256_texto: "11b0ffca0940ad95195b56384440d96205db293a9737a1b9b88350de29cd7898"
+sha256_texto: "1a4303fbd7052c583ec25daa8de365e5e1df759dc574848809a027b0602446ce"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -27,13 +27,7 @@ O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 **Art. 1º** - A linha referente ao código CNAE 2.0 de número 111350200, constante do Anexo XII da Lei nº 9.959, de 20 de julho de 2010, passa a ter a seguinte redação:
 
-Código CNAE 2.0 | Descrição das atividades principais | MEI | Reper-cussão Negati-va | Medi-da Miti-gado-ra | Atividades | Gru-po I | Gru-po II
-
-Gru-po III
-
-Gru-po IV | Re-per-cus-são Nega-tiva | Me-didas Miti-gado-ras | AL-TO RIS-CO | | 111350200 | Fabricação de malte, cervejas e chopes
-
-Bebi-das | área&lt;=720 | | • | | | 5,6 | f,g | | | | | | | | | área>720 | | | • | | 2,5,6 | b,f,g
+<table> <tbody> <tr> <td>   <p>Código CNAE 2.0</p> </td> <td>   <p>Descrição das atividades principais</p> </td> <td>   <p>MEI</p> </td> <td>   <p>Repercussão           Negativa</p> </td> <td>   <p>Medida Miti-gado-ra</p> </td> <td colspan="2">   <p>Atividades</p> </td> <td>   <p>Grupo I</p> </td> <td>   <p>Grupo II</p>   <p><br></p> </td> <td>   <p>Grupo III</p>   <p><br></p> </td> <td>   <p>Grupo IV</p> </td> <td>   <p>Re-per-cus-são Negativa</p> </td> <td>   <p>Medidas Miti-gado-ras</p> </td> <td>   <p>AL-TO RIS-CO</p> </td> </tr> <tr> <td rowspan="2">   <p>111350200</p> </td> <td rowspan="2">   <p>Fabricação de malte, cervejas e chopes</p> </td> <td rowspan="2">   <p><br></p> </td> <td rowspan="2">   <p><br></p> </td> <td rowspan="2">   <p><br></p> </td> <td rowspan="2">   <p><br></p>   <p>Bebidas</p> </td> <td>   <p>área&lt;=720</p> </td> <td>   <p><br></p> </td> <td>   <p>•</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>5,6</p> </td> <td>   <p>f,g</p> </td> <td>   <p><br></p> </td> </tr> <tr> <td>   <p>área&gt;720</p> </td> <td>   <p><br></p> </td> <td>   <p><br></p> </td> <td>   <p>•</p> </td> <td>   <p><br></p> </td> <td>   <p>2,5,6</p> </td> <td>   <p>b,f,g</p> </td> <td>   <p><br></p> </td> </tr> </tbody> </table>
 
 Belo Horizonte, 6 de setembro de 2018.
 

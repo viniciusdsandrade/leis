@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Paço sabar que o Poder Degislativo decreta 
 
 **Art. 2º** - Para ocorrer às despesas decorrentos da presente Iei, fica, igualmente, o Chefe do Executivo autorizado a abrir pola secr tria competente o crédito de 0$ 400.000,00 (. quetrocentos mil cruzeiros).
 
-**Art. 38** - Enta Iei entraré en vigor a partir de sua publicação, revogadas as disposições em contrírio. Palácio do Governo do Estado da Paraíba, en João Fes- soa, en 23 de setembro de 1951; 72º q Proclamação de Republi- co. 2RA92
+**Art. 38** - Enta Iei entraré en vigor a partir de sua publicação, revogadas as disposições em contrírio. Palácio do Governo do Estado da Paraíba, en João Fessoa, en 23 de setembro de 1951; 72º q Proclamação de Republi- co. 2RA92
 
 PUBLICADO NO DO DESTA DATA 28/ 9/1961

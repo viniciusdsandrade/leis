@@ -275,7 +275,7 @@ Tels.: (095)623 1663 / 623 1979 / 623 1410 - Fax: (095) 623 2440
 
 **§ 2°** O auxílio-reclusão será devido a contar da data da prisão do segurado e será mantido enquanto durar sua reclusão ou detenção, observado o disposto no parágrafo seguinte.
 
-**§ 3°** Se a condenação penal for cumulativa com a perda da função pública, o auxílio- reclusão será devido até o terceiro mês subsequente ao da condenação do segurado.
+**§ 3°** Se a condenação penal for cumulativa com a perda da função pública, o auxílio-reclusão será devido até o terceiro mês subsequente ao da condenação do segurado.
 
 **§ 4°** O pagamento do auxílio-reclusão cessará a partir do dia imediato àquele em que o servidor for posto em liberdade, ainda que condicional.
 

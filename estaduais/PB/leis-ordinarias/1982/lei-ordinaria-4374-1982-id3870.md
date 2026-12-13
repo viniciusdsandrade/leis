@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica o Poder Executivo autorizado a contra tar financiamento com a Caixa Econômica Federal, no montante de 138.691 ORIN's (cento e trinta e oito mil, seiscentos e noventa e uma Obrigações Reajustáveis do Tesouro Nacional), destinado à implementa ção do Programa de Melhoria do Sistema de Segurança Pública -Area Pre ventiva, valor ajustável ao cruzeiro na data da assinatura do contra to.
 
-**Art. 2º** - As condições de financiamento, no que con- cerne ao desembolso, prazo de carência, amortização, taxa de juros e forna de pagamento, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, atendido o disposto na legislação que rege a matéria.
+**Art. 2º** - As condições de financiamento, no que concerne ao desembolso, prazo de carência, amortização, taxa de juros e forna de pagamento, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, atendido o disposto na legislação que rege a matéria.
 
-**Art. 3º** - Para garantia do principal e acessórios, fi ca o Poder Executivo autorizado a utilizar parcelas do Imposto Sobre Circulação de Mercadorias - ICM ou do Fundo de Participação dos Esta- dos - PPE, durante o prazo do contrato de financiamento de que trata esta Lei.
+**Art. 3º** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto Sobre Circulação de Mercadorias - ICM ou do Fundo de Participação dos Estados - PPE, durante o prazo do contrato de financiamento de que trata esta Lei.
 
 **Art. 42** - O Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante o prazo que vier a ser estabele
 

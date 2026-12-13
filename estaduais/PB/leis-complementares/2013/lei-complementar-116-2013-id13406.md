@@ -47,7 +47,7 @@ V - elaborar seu regimento interno;
 
 VI - deliberar com a presença da maioria absoluta dos seus· integrantes, havendo empate, o Presidente terá direito a voto, para efeito de desempate.
 
-**Art. 4°** A fiscalização de obras e serviços, bem como das demais ações em consequência dessa Lei, será ampla e executada por órgãos e instituições públicas, garantido-se as entidades não- governamentais e população em geral dela participar.
+**Art. 4°** A fiscalização de obras e serviços, bem como das demais ações em consequência dessa Lei, será ampla e executada por órgãos e instituições públicas, garantido-se as entidades não-governamentais e população em geral dela participar.
 
 **Art. 5°** Todos os projetos, programas e estudos de interesse coletivo na Região Metropolitana, antes da sua apreciação pelo Conselho Administrativo, deverão ter divulgação ampla, em todos os veículos de comunicação, de forma que atinja toda população beneficiada com antecedência mínima de 15 (quinze) dias.
 

@@ -533,7 +533,7 @@ V - dos restantes 75% (setenta e cinco por cento) das dotações relativas às a
 
 **Art. 39.** São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário- financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 '.
 
@@ -749,11 +749,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 1.787, DE 24 DE OUTUBRO DE 2007.
 
-Parte vetada pelo Governador do Estado e mantida ao texto pela Assembléia Le- gislativa, do Projeto transformado na Lei n" 1.787, de 24 de outubro de 2007, que "Dis- põe sobre as diretrizes para a elaboração da lei orçamentária de 2008", na parte referen- te ao artigo 31 e seu parágrafo único:
+Parte vetada pelo Governador do Estado e mantida ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n" 1.787, de 24 de outubro de 2007, que "Dispõe sobre as diretrizes para a elaboração da lei orçamentária de 2008", na parte referente ao artigo 31 e seu parágrafo único:
 
-A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Esta- dual, promulgo a seguinte parte da Lei.
+A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte parte da Lei.
 
-"Art. 31. Nos termos do inciso II do caput do artigo 19, combinado com o § 5° do artigo 20, da Lei Complementar Federal n°. 101, de 2000, a despesa total com pessoal do Estado não excederá o percentual de 60% (sessenta por cento) da Receita Corrente Líquida - RCL, ficando preservada a proposta orçamentária para despesa com pessoal da Assembléia Legislativa incluída no Sistema de Orçamento do Estado, na forma pre- vista no artigo 9° desta Lei.
+"Art. 31. Nos termos do inciso II do caput do artigo 19, combinado com o § 5° do artigo 20, da Lei Complementar Federal n°. 101, de 2000, a despesa total com pessoal do Estado não excederá o percentual de 60% (sessenta por cento) da Receita Corrente Líquida - RCL, ficando preservada a proposta orçamentária para despesa com pessoal da Assembléia Legislativa incluída no Sistema de Orçamento do Estado, na forma prevista no artigo 9° desta Lei.
 
 **Parágrafo único.** Aplica-se o disposto no caput deste artigo às despesas realizadas com pessoal no exercício financeiro de 2007".
 

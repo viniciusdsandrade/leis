@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI Nº1.933 de 29 de Dezmebro de 1988. Concede pensão a Dona Severi- na Viana de Lira.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei: Art. lº - Fica o Chefe do Executivo autorizado a conce- der a Dona Severina Viana de Lira, viuva do Major da Polícia Militar dêste Estado, Severino Alves de Iira, uma pensão de E 2.000,00 (dois mil cruzeiros) mensais.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Executivo autorizado a conceder a Dona Severina Viana de Lira, viuva do Major da Polícia Militar dêste Estado, Severino Alves de Iira, uma pensão de E 2.000,00 (dois mil cruzeiros) mensais.
 
 **Art. 2º** - Fica o Chefe do Executivo autorizado a abrir o credito especial de @$ 6.000,00 (seis mil cruseiros) para atender às despesas decorrentes da presente lei, que entrara em vigor no dia 12 de Outubro do ano em curso, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pesso a, 29 de Dezembro de 1958, 70º da Proclamação da Republica. -LEM
 

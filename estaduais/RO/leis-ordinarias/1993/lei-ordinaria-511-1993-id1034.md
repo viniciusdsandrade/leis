@@ -33,7 +33,7 @@ VI - Os pais, que forem aposentados e pen sionistas do Instituto Nacional de Seg
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - Revogam-se as disposições em con- trário
+Art. 3Q - Revogam-se as disposições em contrário
 
 ASSEMBLÉIA LEGISLATIVA, 09 de outubro de 1993.
 

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "37"
 data: 2003-04-23
-ementa: "INSTITUI O FUNDO ESTADUAL DE EDUCAÇÃO PROFISSIONAL DO ESTADO DE ALAGOAS &#8211; FEEP, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI O FUNDO ESTADUAL DE EDUCAÇÃO PROFISSIONAL DO ESTADO DE ALAGOAS – FEEP, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/630"
@@ -43,7 +43,7 @@ V – a realização da contabilidade geral do Fundo, com obediência da legisla
 
 VI – a ordenação de empenhos e autorizações de despesas à conta do Fundo;
 
-VII – a apresentação ao Conselho Estadual de Educação Profissional - CEEP, sempre que este solicitar ou sempre que necessário, de análise e avaliação da situação econômico- financeira do Fundo;
+VII – a apresentação ao Conselho Estadual de Educação Profissional - CEEP, sempre que este solicitar ou sempre que necessário, de análise e avaliação da situação econômico-financeira do Fundo;
 
 VIII – o encaminhamento ao Tribunal de Contas do Estado da contabilidade geral e das demonstrações financeiras do Fundo; e
 

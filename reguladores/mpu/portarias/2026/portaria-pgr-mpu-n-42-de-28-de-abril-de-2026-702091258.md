@@ -58,7 +58,7 @@ IV - quando houver atuação em regime de plantão.
 
 **Art. 6º** Configura exercício cumulativo de atribuição a efetiva distribuição mensal de feitos aos membros que atuam perante os Tribunais Superiores em volume equivalente ou superior à média dos feitos distribuídos em cumulação para os membros que atuam perante instâncias inferiores.
 
-**Parágrafo único.** O disposto no caput aplica- se aos membros vinculados a instâncias inferiores, quando atuarem perante os Tribunais Superiores em substituição ou como membros auxiliares.
+**Parágrafo único.** O disposto no caput aplica-se aos membros vinculados a instâncias inferiores, quando atuarem perante os Tribunais Superiores em substituição ou como membros auxiliares.
 
 **Art. 7º** O exercício cumulativo de atribuição estende-se, por simetria, aos membros que atuam perante os Tribunais Superiores que exerçam funções exclusivas, nos termos da Lei Complementar nº 75, de 20 de maio de 1993.
 

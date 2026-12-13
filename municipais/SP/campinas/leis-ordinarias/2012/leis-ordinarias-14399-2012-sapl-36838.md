@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36838"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36838/36838_texto_integral.pdf"
 sha256_fonte: "07cee63180244adf0670d8a7947baa5f452b5a5cd1f693beab28ec87137b0f41"
-sha256_texto: "b237c723a44e4654822562cdd47117a30bbcc9cf506b5573822d1897bef3ceff"
+sha256_texto: "ab19d3fd951e38690fc3e435aa5e5fc3cc15e5069e252502396d8abab7b1b28e"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Ficam obrigados os estabelecimentos que comercializam produtos do gênero alimentício, prontos para o consumo, tais como doces, bolos, salgados, sorvetes de massa e congêneres a colocarem em local visível o prazo de validade e a respectiva data da elaboração do alimento.
 
-**Parágrafo único** As informações supramencionadas deverão ﬁcar junto às bandejas, potes ou estufas onde estão expostos os referidos alimentos.
+**Parágrafo único** As informações supramencionadas deverão ficar junto às bandejas, potes ou estufas onde estão expostos os referidos alimentos.
 
 **Art. 2º** O descumprimento do disposto nesta Lei sujeitará o infrator à sanção na forma de multa no valor de 150 (cento e cinquenta) UFICs, a ser aplicada em dobro em caso de reincidência.
 

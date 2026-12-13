@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146626
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146626/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146626"
-sha256_texto: "f718f2ed546cd728c2e068033d400eeda49c0d499a4884606d18dd2a44523663"
+sha256_texto: "6b81869e1998fa4d12fcac693d043c7640c66ba63d1f7bdf4dd0c6686a5053e9"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98301, de 17 de setembro de 2025
@@ -77,7 +77,7 @@ Na acepção da expressão "artigos de vidro para higiene ou farmácia", incluem
 
 Capítulo, nota-se que a posição 39.23 (“Artigos de transporte ou de embalagem, de plástico; rolhas, tampas, cápsulas e outros dispositivos para fechar recipientes, de plástico”) compreende variados tipos de recipientes, como garrafões, garrafas, frascos e artigos semelhantes, onde, a princípio, a mercadoria poderia ser classificada. Porém, observa-se que o texto da posição é claro em definir que esses recipientes devem ter função de artigos de transporte ou de embalagem. Como a mercadoria analisada não tem essas funções, mas sim de ser um recipiente para descarte, está excluída de tal posição.
 
-11. Não sendo melhor compreendida por nenhuma outra posição da Nomenclatura, faz- se mister investigar a possibilidade de classificação do recipiente em apreço na posição 39.26 (“Outras obras de plástico e obras de outras matérias das posições 39.01 a 39.14”), cujas Nesh são assim transcritas:
+11. Não sendo melhor compreendida por nenhuma outra posição da Nomenclatura, faz-se mister investigar a possibilidade de classificação do recipiente em apreço na posição 39.26 (“Outras obras de plástico e obras de outras matérias das posições 39.01 a 39.14”), cujas Nesh são assim transcritas:
 
 A presente posição abrange as obras não especificadas nem compreendidas noutras posições, de plástico (tal como definido na Nota 1 do presente Capítulo) ou de outras matérias das posições 39.01 a 39.14. Incluem-se: (...)
 

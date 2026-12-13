@@ -21,7 +21,7 @@ DE 1990.
 
 LEI N° JULHO , DE
 
-DE Autoriza o Poder Executivo a con tratar empréstimo junto ao Banco do Brasil S/A, destinado a refi nanciar débitos relativos às suas dívidas internas, bem como a prestar as respectivas garantias.
+DE Autoriza o Poder Executivo a con tratar empréstimo junto ao Banco do Brasil S/A, destinado a refinanciar débitos relativos às suas dívidas internas, bem como a prestar as respectivas garantias.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte ¡Lei:
 

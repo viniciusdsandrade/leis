@@ -23,13 +23,13 @@ art. 3° da Lei n° 3.935, de 2016.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** O inciso III do Parágrafo único do art. 2° da Lei n° 3.935, de 28 de novem- bro de 2016, que "Estabelece requisitos para aprovação de Plano de Manejo Florestal em áreas de posse rural, tendo como objetivo o desenvolvimento sustentávelẠạ passa vigorar com a seguinte redação: "Art. 2°
+**Art. 1º.** O inciso III do Parágrafo único do art. 2° da Lei n° 3.935, de 28 de novembro de 2016, que "Estabelece requisitos para aprovação de Plano de Manejo Florestal em áreas de posse rural, tendo como objetivo o desenvolvimento sustentávelẠạ passa vigorar com a seguinte redação: "Art. 2°
 
 Parágrafo único
 
 III - georeferenciamento aprovado por fiscalização parcela validada pelo SIGEF, pendente de titulaçãoiẠạ
 
-**Art. 2°.** O inciso II do Parágrafo único do art. 3° da Lei n° 3.935, de 2016, passa vi- gorar com a seguinte redação: "Art. 3°.
+**Art. 2°.** O inciso II do Parágrafo único do art. 3° da Lei n° 3.935, de 2016, passa vigorar com a seguinte redação: "Art. 3°.
 
 Parágrafo único.
 

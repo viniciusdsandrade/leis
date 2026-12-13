@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 65 abril , de 13 de
 
-LEI N.° 3.292 Autoriza o Govêrno do Es- tado a abrir crédito especial para o fim que menciona.
+LEI N.° 3.292 Autoriza o Govêrno do Estado a abrir crédito especial para o fim que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,4 +29,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 -
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abril de 1965; ano 779 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abril de 1965; ano 779 da Proclamação da República.

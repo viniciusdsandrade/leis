@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/45618"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45618/45618_texto_integral.pdf"
 sha256_fonte: "033412c9b56b7b8040393e685cf6a5f803aec50865f60e0f726e8a0ea2763aaa"
-sha256_texto: "3117a1c94e87f6035d6168b1ef3e8fa71696f73f0bb67a4b136a814048206c76"
+sha256_texto: "017f468007655a1bdebe47ba42a5c383478d4ab1bce1123f89a666b6e9c695dd"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 1º** Fica denominado Pronto Atendimento Mauro Augusto Marchiori o pronto atendimento da região Suleste, localizado no Jardim Carlos Lourenço, no município de Campinas, devidamente listado no inciso VI do art. 3º da Lei Complementar nº 191, de 8 de março de 2018.
 
-**Parágrafo único.** A unidade citada no caput deste artigo está integrada à recém- criada Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar.
+**Parágrafo único.** A unidade citada no caput deste artigo está integrada à recém-criada Rede Municipal Dr. Mário Gatti de Urgência, Emergência e Hospitalar.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

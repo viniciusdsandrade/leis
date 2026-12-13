@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.335 de 23 de Setembro de 19 61 tr. providencias.
 
-O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreto e eu sanciono a somingo Ioi: Art. lº - Pica autorizado o Poder Exccutivo a conceder uma pencão menol de 002.000,00(dois mil cruzeiros) a dona haria Te- cla da Silvo, viúva do ex-servidor do astado, José Alves Torrese
+O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreto e eu sanciono a somingo Ioi: Art. lº - Pica autorizado o Poder Exccutivo a conceder uma pencão menol de 002.000,00(dois mil cruzeiros) a dona haria Tecla da Silvo, viúva do ex-servidor do astado, José Alves Torrese
 
 **Art. 2º** - Fica o Govêrno do Astado autorizado a abrir credito especial de 0A12.000,00(dose mil cruciros) para atender às desposos con a execação da presente Lei no corrente exeroícia .. (VADO).
 

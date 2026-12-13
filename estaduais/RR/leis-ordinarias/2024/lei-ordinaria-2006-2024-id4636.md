@@ -83,7 +83,7 @@ XX - bens naturais: elementos bióticos e abióticos da natureza, essenciaise vi
 
 XXI - recursos naturais e ambientais: são os bens naturais utilizados de forma direta ou indireta para a sobrevivência, bem-estar e desenvolvimento dos sereshumanos; e
 
-XXll - serviços ambientais: ações realizadas intencionalmente, visan-do a preservação, a conservação e a restauração dos ecossistemas e dos bens naturais como água, solo, biodiversidade microbiana, faunística e ílorística que resultem na melhoria do meio ambiente, a:; quais podem ser apoiadas, estimuladas e/ou recompensadas por meios económicos e não económicos.
+XXll - serviços ambientais: ações realizadas intencionalmente, visando a preservação, a conservação e a restauração dos ecossistemas e dos bens naturais como água, solo, biodiversidade microbiana, faunística e ílorística que resultem na melhoria do meio ambiente, a:; quais podem ser apoiadas, estimuladas e/ou recompensadas por meios económicos e não económicos.
 
 Ait. 3' São diretrizes da PEAPO
 

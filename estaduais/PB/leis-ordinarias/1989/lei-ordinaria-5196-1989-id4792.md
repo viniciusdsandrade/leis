@@ -801,7 +801,7 @@ Estauo, que a;\_;sirn 1.HspÕe:
 
 tes quisessem se referir ao Artigo 169, §§ Jº e 42, relaLivos e111endas aos orçn111c11Lor; e it Lei de Dlretrl7.es üq;amcnLi1.ri as. Por outro lado, diz o art. 63, § lç, inc:iso ll, alÍ11ea "a" da lJonst.ltuLção do Estado:
 
-"Artigo 63 - J\ iniciativa das leis res e ordinár-ias cabe a qualquer mel!lllro uu Cu111 L.~ são da l\sse111bléia Legislativa, ao Gove1·na•Jo1· do
+"Artigo 63 - J\ iniciativa das leis res e ordinárias cabe a qualquer mel!lllro uu Cu111 L.~ são da l\sse111bléia Legislativa, ao Gove1·na•Jo1· do
 
 Estado, ao 'l'rlbunal de J11sLlça, ao Pr-ocurado1--G~
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152646
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152646/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152646"
-sha256_texto: "b46c11938901578d150d073b1e22447c1eaaa0750a02f4e10c6c539020dfae78"
+sha256_texto: "0b083b524c7f0b3f9f58a1ce9fb714a336eecc66b3356e131dc02337a269ff5e"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -283,7 +283,7 @@ art. 1o da Lei no 9.481, de 1997, os rendimentos decorrentes de qualquer operaç
 
 13. Cabe asseverar ainda que o fato de o pagamento ser realizado por órgão da administração pública direta do município não atrai a incidência de retenção do Imposto sobre a Renda prevista no art. 64 da Lei nº 9.430, de 27 de dezembro de 1996, regulamentada nos arts. 2º- A e 3º-A da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012, tendo-se em vista que tais dispositivos tratam de hipótese de retenção aplicável quando órgãos da administração pública direta dos municípios efetuarem pagamentos a pessoas jurídicas pelo fornecimento de bens ou
 
-prestação de serviços em geral, inclusive obras de construção civil. Como, no presente caso, trata- se de prêmio pago em decorrência de participação em concurso artístico, sem que haja qualquer obrigação relativa à prestação de serviços ou execução de tarefas, não se verifica hipótese normativa que imponha ao município a retenção do imposto.
+prestação de serviços em geral, inclusive obras de construção civil. Como, no presente caso, trata-se de prêmio pago em decorrência de participação em concurso artístico, sem que haja qualquer obrigação relativa à prestação de serviços ou execução de tarefas, não se verifica hipótese normativa que imponha ao município a retenção do imposto.
 
 14. Por fim, informa-se à interessada que:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/36959"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36959/36959_texto_integral.pdf"
 sha256_fonte: "1238aeb1fb816a846439c6b2c425b87c3089ddcb4652d92290e0552092383ac3"
-sha256_texto: "859c10edb02d949a4582410b3e6fe516d87cf7731e3bf6b6d8877d21e99ae593"
+sha256_texto: "31d34aa0f439138a84916ceec11580d4e50e9badb51cf84e83024b783a1ece19"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.469 DE 31 DE OUTUBRO DE 2012 DISPÕE SOBRE A OBRIGATORIEDADE DOS ESTA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam os estabelecimentos comerciais que prestam serviços de cópias xerográﬁcas (Xerox) ou congêneres obrigados a utilizar papel proveniente de ﬂorestas bem manejadas, renováveis e de fontes controladas.
+**Art. 1º** Ficam os estabelecimentos comerciais que prestam serviços de cópias xerográficas (Xerox) ou congêneres obrigados a utilizar papel proveniente de florestas bem manejadas, renováveis e de fontes controladas.
 
-**Parágrafo único** O papel proveniente de ﬂorestas bem manejadas, renováveis e de fontes controladas deve ter certiﬁ cado do Programa Brasileiro de Certiﬁ cação Florestal ou o selo do FSC - Forest Stewardship Council - que ateste sua origem ambientalmente correta.
+**Parágrafo único** O papel proveniente de florestas bem manejadas, renováveis e de fontes controladas deve ter certificado do Programa Brasileiro de Certificação Florestal ou o selo do FSC - Forest Stewardship Council - que ateste sua origem ambientalmente correta.
 
-**Art. 2º** Os estabelecimentos comerciais que prestam serviços de cópias xerográﬁcas (Xerox) ou congêneres devem aﬁxar em local visível cartaz com informações de conscientização de responsabilidade ambiental.
+**Art. 2º** Os estabelecimentos comerciais que prestam serviços de cópias xerográficas (Xerox) ou congêneres devem afixar em local visível cartaz com informações de conscientização de responsabilidade ambiental.
 
 Lei Municipal nº 14.469/12 “Este estabelecimento comercial utiliza em seus serviços papel proveniente de florestas bem manejadas, renováveis e de fontes controladas certificadas pelo Programa Brasileiro de Certificação Florestal - Cerflor ou com selo do FSC - Forest Stewardship Council”.
 
@@ -39,7 +39,7 @@ I - advertência;
 
 II - multa no valor de 500 (quinhentas) UFICs, dobrada na reincidência.
 
-**Art. 5º** O Poder Executivo, através de seu órgão competente, ﬁ scalizará o cumprimento do disposto nesta Lei.
+**Art. 5º** O Poder Executivo, através de seu órgão competente, fiscalizará o cumprimento do disposto nesta Lei.
 
 **Art. 6º** O Poder Executivo regulamentará esta Lei no que couber.
 

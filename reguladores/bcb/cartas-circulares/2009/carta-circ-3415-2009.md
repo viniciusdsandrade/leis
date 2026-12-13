@@ -56,7 +56,7 @@ b) Detalhamento do Cálculo da Parcela Referente ao Risco Operacional (Popr);
 
 c) Detalhamento do Cálculo do Valor do Capital para Cobertura de Taxa de Juros das Operações não Incluídas na Carteira de Negociação (Rban).
 
-8. O disposto no item 7 também se aplica, a partir da data- base de outubro de 2009, às instituições referidas no grupo 02 do Anexo 1 (Tabela de Grupos de Instituições para Remessa de Documentos ao Banco Central do Brasil) da Circular nº 3.402, de 2008, que se enquadrem em pelo menos uma das situações relacionadas a seguir:
+8. O disposto no item 7 também se aplica, a partir da data-base de outubro de 2009, às instituições referidas no grupo 02 do Anexo 1 (Tabela de Grupos de Instituições para Remessa de Documentos ao Banco Central do Brasil) da Circular nº 3.402, de 2008, que se enquadrem em pelo menos uma das situações relacionadas a seguir:
 
 I - sejam responsáveis por conglomerados financeiros ou consolidados econômico-financeiros integrados por quaisquer das seguintes instituições: banco múltiplo, banco comercial, caixa econômica, banco de câmbio, banco de desenvolvimento e banco de investimento;
 

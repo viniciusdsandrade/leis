@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.oliveiradefatima.to.leg.br/norma/23"
 fonte_texto: "https://sapl.oliveiradefatima.to.leg.br/media/sapl/public/normajuridica/1997/23/lei_organica_do_municipio_de_oliveira_de_fatima.pdf"
 sha256_fonte: "c7334fd969a1aca16ffcbe730e4b46b85f84d0965e992dae8122a1432e6afe85"
-sha256_texto: "ad72fa7b6bb1d555f1752bd161a9bd8608caeb4ac01cd37a5e46a95c5de5a4e1"
+sha256_texto: "416d4fdd74a3153fa90fbceb1afca823f2e92cf2716cb8559d0380a7247a19b4"
 baixado_em: "2026-10-15"
 ---
 
@@ -177,7 +177,7 @@ XIV - ordenar as atividades urbanas, fixando condições e horário para funcion
 
 XV - prestar assistência médico-hospitalar de pronto-socorro, por seus próprios serviços ou mediante convênio com as instituições congêneres;
 
-XVI - dispor sobre o serviço funerário e cemitérios, encarregando- se da administração daqueles que forem públicos e fiscalizando os pertencentes a entidades privadas;
+XVI - dispor sobre o serviço funerário e cemitérios, encarregando-se da administração daqueles que forem públicos e fiscalizando os pertencentes a entidades privadas;
 
 XVII - regulamentar, autorizar e fiscalizar a afixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda nos locais sujeitos ao poder de polícia municipal;
 
@@ -209,7 +209,7 @@ VII - fazer cessar no exercício do poder de policia administrativa, as atividad
 
 **Art. 5.°** - Ao Municipio é vedado:
 
-I - permitir ou fazer uso de seus órgãos, para propaganda político- partidária ou fins estranhos à Administração;
+I - permitir ou fazer uso de seus órgãos, para propaganda político-partidária ou fins estranhos à Administração;
 
 II - outorgar isenções e anistias fiscais, ou permitir a remissão de dividas, sem interesse público justificado, sob pena de nulidade do ato.
 
@@ -227,7 +227,7 @@ SEÇÃO 1 Do Número de Vereadores
 
 **§ 1°** - O Vereador que não tomar posse, na sessão prevista neste artigo deverá fazê-lo no prazo de quinze dias, salvo motivo justo aceito pela Camara.
 
-**§ 2°** - No ato da posse os Vereadores deverão desincompatibilizar- se. Na mesma ocasião e ao término do mandato deverão fazer declaração de seus bens, a qual será transcrita em livro próprio, constando de ata o seu resumo.
+**§ 2°** - No ato da posse os Vereadores deverão desincompatibilizar-se. Na mesma ocasião e ao término do mandato deverão fazer declaração de seus bens, a qual será transcrita em livro próprio, constando de ata o seu resumo.
 
 **§ 3°** - A Câmara disciplinará em seu Regimento Interno, as questões deste artigo.
 
@@ -1073,7 +1073,7 @@ VII - da população local, através de associações organizadas.
 
 **Art. 16** - É criado o Conselho de apoio à criança, ao adolescente e ao idoso.
 
-**Parágrafo único** - A implementação do Conselho criado por este artigo, ocorrerá no prazo de dois anos da vigência desta Lei Orgânica e dar- se-á através de lei especifica, observados as seguintes: 1 a sua composição; 2.o seu funcionamento; 3.o competente fundo financeiro; 4 a administração; 5.os beneficios e suas modalidades.
+**Parágrafo único** - A implementação do Conselho criado por este artigo, ocorrerá no prazo de dois anos da vigência desta Lei Orgânica e dar-se-á através de lei especifica, observados as seguintes: 1 a sua composição; 2.o seu funcionamento; 3.o competente fundo financeiro; 4 a administração; 5.os beneficios e suas modalidades.
 
 **Art. 17** - No prazo de 180 dias da promulgação desta Lei Orgânica, o Município disporá em leis específicas as questões de saúde e da Educação, previstas no parágrafo único do art. 81.
 

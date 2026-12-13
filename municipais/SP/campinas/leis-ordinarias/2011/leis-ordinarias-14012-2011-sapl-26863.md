@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ANT
 fonte: "https://sapl.campinas.sp.leg.br/norma/26863"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/26863/26863_texto_integral.pdf"
 sha256_fonte: "4d77457993c4ece388fa50d4b854ec19517a6b0747032e7c7931f10d8985b9b3"
-sha256_texto: "0c90177c709b62707e9eeb23e548e36765c136889f65c03a2b3fe2e95e5d3d08"
+sha256_texto: "af2d8a8451d9d81a0a17ae3a42bdef94bc4d530790830ba88296150e4a24ba72"
 baixado_em: "2026-10-21"
 ---
 
@@ -39,7 +39,7 @@ c) apresentada matrícula do imóvel.
 
 **§ 2º** - A isenção de que trata este inciso fica limitada à vigência do contrato de locação ou instrumento de cessão, comodato ou equivalente;
 
-**§ 3º** - A isenção de que trata este inciso poderá ser cancelada de ofício, cobrando-se retroativamente o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU, sempre que se apure que o imóvel não satisfazia ou deixou de satisfazer as condições ou não cumpria ou deixou de cumprir os requisitos, cobrando-se o crédito no seu valor original, atualizado monetariamente e acrescido de juros de mora e multa, descontando- se eventuais valores recolhidos.”
+**§ 3º** - A isenção de que trata este inciso poderá ser cancelada de ofício, cobrando-se retroativamente o Imposto sobre a Propriedade Predial e Territorial Urbana - IPTU, sempre que se apure que o imóvel não satisfazia ou deixou de satisfazer as condições ou não cumpria ou deixou de cumprir os requisitos, cobrando-se o crédito no seu valor original, atualizado monetariamente e acrescido de juros de mora e multa, descontando-se eventuais valores recolhidos.”
 
 **Art. 2º** - O Executivo regulamentará esta Lei por decreto no prazo máximo de 60 (sessenta) dias a partir de sua publicação.
 

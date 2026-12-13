@@ -405,11 +405,11 @@ IX- Em caso de desligamento do comprador inadimplente, os débitos na liquidaç�
 
 3.9 Os LANCES DOS COMPRADORES válidos para cada um dos PRODUTOS são compostos pelo PC (Preço de Lance de Compra) e QC (Quantidade de Lance de Compra) e, após o período para envio, serão ordenados considerando o disposto no item 3.8 e os seguintes critérios:
 
- Preço de LANCE DO COMPRADOR em ordem decrescente;
+• Preço de LANCE DO COMPRADOR em ordem decrescente;
 
- No caso de empate, serão consideradas as quantidades de LOTES em ordem crescente;
+• No caso de empate, serão consideradas as quantidades de LOTES em ordem crescente;
 
- E na persistência do empate será considerada a ordem cronológica de envio do FORMULÁRIO DE LANCE."
+• E na persistência do empate será considerada a ordem cronológica de envio do FORMULÁRIO DE LANCE."
 
 **Art. 27.** Incluir o art. 31-A nas "Disposições Finais e Transitórias" da Resolução Normativa nº 622, de 19 de agosto de 2014, com a seguinte redação:
 

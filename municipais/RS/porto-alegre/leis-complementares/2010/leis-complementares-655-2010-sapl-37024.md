@@ -7,11 +7,11 @@ data: "2010-12-06"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1011369108/2010 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_655_20101206_1.html\" target=\"_blank\" >Norma_655_20101206_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1011369108/2010 Norma_655_20101206_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_655_20101206_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37024"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2010/37024/lei_complementar_no_655.docx"
 sha256_fonte: "71d0d7171ab4c168509d1df13aeeb75cd239c530bfb601e728a6c745ee77f4fe"
-sha256_texto: "7955b073c39f89dd0c9446d3284fe210de0bfb8cb323e8c531076df008e57940"
+sha256_texto: "adf578aaec57eae8954e1fc7cc9566bdd795fe97c9a84fb537cab9c0c951cc68"
 baixado_em: "2026-10-28"
 ---
 
@@ -27,7 +27,7 @@ LEI COMPLEMENTAR Nº 655, DE 6 DE DEZEMBRO DE 2010. Cria o Conselho Municipal do
 
 I – formular, com assessoramento do Gabinete de Políticas Públicas para o Povo Negro, políticas públicas destinadas ao combate ao preconceito, à discriminação racial e ao racismo no Município de Porto Alegre;
 
-II – acompanhar e fi scalizar a execução de políticas públicas e ações municipais voltadas ao povo negro;
+II – acompanhar e fiscalizar a execução de políticas públicas e ações municipais voltadas ao povo negro;
 
 III – participar da elaboração de proposta orçamentária do Governo Municipal no que diz respeito ao povo negro;
 

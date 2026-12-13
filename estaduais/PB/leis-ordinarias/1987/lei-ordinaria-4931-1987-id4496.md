@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA , de 30 de 1987
 
-LEI N.° 4.931 de Junho Cria cargos no Quadro Permanente de Pessoal da Secretaria do Tribunal de Jus- tiça e dá outras providências.
+LEI N.° 4.931 de Junho Cria cargos no Quadro Permanente de Pessoal da Secretaria do Tribunal de Justiça e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados, no Quadro de Pessoal da Secreta- ria do Tribunal de Justiça do Estado, no Grupo OUTRAS ATIVIDADES TÉCNI CO-CIENTÍFICAS, Código TJ-ATC-300, um (01) cargo de Médico, Código ATC- 301, um (01) cargo de Odontólogo, Código ATC-308, e um (01) cargo de En fermeiro, Código ATC-309, com níveis e vencimentos fixados em lei.
+**Art. 19** - Ficam criados, no Quadro de Pessoal da Secretaria do Tribunal de Justiça do Estado, no Grupo OUTRAS ATIVIDADES TÉCNI CO-CIENTÍFICAS, Código TJ-ATC-300, um (01) cargo de Médico, Código ATC- 301, um (01) cargo de Odontólogo, Código ATC-308, e um (01) cargo de En fermeiro, Código ATC-309, com níveis e vencimentos fixados em lei.
 
 **Art. 28** - As despesas decorrentes da aplicação desta Lei correrão por conta dos recursos orçamentários próprios do Tribunal de Justiça.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica- ção. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1987; 998 da Proclamação da República. 165n auar MANOEL SALES TARCISIO DE MIRANDA BURITY SOBRINHO GOVEANADOR Secretário da Administração uaiandhant! WALDYE LIRA WOS SANTOS LIMA LUCIANO MARIZ MATA Secretário do Interior e Justiça Secretario do Governo
+**Art. 39** - Esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1987; 998 da Proclamação da República. 165n auar MANOEL SALES TARCISIO DE MIRANDA BURITY SOBRINHO GOVEANADOR Secretário da Administração uaiandhant! WALDYE LIRA WOS SANTOS LIMA LUCIANO MARIZ MATA Secretário do Interior e Justiça Secretario do Governo
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 01 / 07/1987 SECRETARIA DO GOVERNO

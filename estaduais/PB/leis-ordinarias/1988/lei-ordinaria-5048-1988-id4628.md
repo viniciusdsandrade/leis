@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a instituir a Fundação "Ernani Satyro", entidade jurídica de direito privado, sem fins lucrativos, destinada a atuar como órgão de divulgação e culto da obra e vida do Ministro Ernani Ayres Satyro e Sousa.
 
-**Parágrafo único** - Para os efeitos do art. 63, da Lei n9 3.936, de 22 de novembro de 1977, a Fundação ficará vinculada à Secreta- ria da Educação e Cultura.
+**Parágrafo único** - Para os efeitos do art. 63, da Lei n9 3.936, de 22 de novembro de 1977, a Fundação ficará vinculada à Secretaria da Educação e Cultura.
 
-**Art. 2º** - A estrutura, competência, atribuições dos diri- gentes e normas gerais de funcionamento da Fundação constarão de seu Es- tatuto, a ser aprovado por decreto do Chefe do Poder Executivo.
+**Art. 2º** - A estrutura, competência, atribuições dos dirigentes e normas gerais de funcionamento da Fundação constarão de seu Estatuto, a ser aprovado por decreto do Chefe do Poder Executivo.
 
 **Art. 3º** - A Fundação terá sede e foro na cidade de Patos, deste Estado.
 
@@ -39,15 +39,15 @@ TU LICADO NO D. OFICIAL DISTA DATA a 22 : 06 JOVERNADOR CABL
 
 **Art. 5º** - Constituem finalidade e objetivos da Fun dação:
 
-I - promover a publicação sistemática da obra de Ernani Satyro e de sua crítica e interpretação, assim como de es- tudos científicos, artísticos, filosóficos, literários e históri- cos ;
+I - promover a publicação sistemática da obra de Ernani Satyro e de sua crítica e interpretação, assim como de estudos científicos, artísticos, filosóficos, literários e históricos ;
 
 II - manter a biblioteca e o museu Ernani Satyro, acessíveis ao uso e consulta públicos;
 
 III - promover estudos, conferências, reuniões e prê mios que visem à difusão da cultura e da pesquisa;
 
-IV - promover estudos e cursos sobre assuntos polí- ticos, econômicos, literários, filosóficos, históricos, genealógi cos ou outros relacionados com a obra de Ernani Satyro e aspectos pertinentes a sua vida pública;
+IV - promover estudos e cursos sobre assuntos políticos, econômicos, literários, filosóficos, históricos, genealógi cos ou outros relacionados com a obra de Ernani Satyro e aspectos pertinentes a sua vida pública;
 
-V - cooperar com instituições nacionais ou estran- geiras, no âmbito de suas finalidades;
+V - cooperar com instituições nacionais ou estrangeiras, no âmbito de suas finalidades;
 
 VI - promover estudos e cursos sobre a realidade po lítica, social, econômica, financeira e cultural da Paraíba, em geral, e, particularmente, do sertão paraibano;
 
@@ -57,9 +57,9 @@ VIII - colaborar, quando solicitada, com os Poderes Públicos da União, dos Est
 
 **Art. 6º** - O patrimônio da Fundação será composto por :
 
-I - doações, legados e heranças que lhe forem des- tinados;
+I - doações, legados e heranças que lhe forem destinados;
 
-II - auxílios e subvenções recebidos de pessoas fí- sica ou jurídicas, de direito público ou privado;
+II - auxílios e subvenções recebidos de pessoas física ou jurídicas, de direito público ou privado;
 
 III - bens e direitos que adquirir;
 
@@ -67,31 +67,31 @@ IV - incorporação de resultados financeiros.
 
 - 3
 
-**Art. 7º** - Fica o Poder Executivo autorizado, desde já, a efetuar a aquisição e doar à Fundação as casas situadas à rua Cel. Miguel Satyro, na cidade de Patos, as quais serviram de residência ao Ministro Ernani Satyro, com todos os pertences ne- las existentes, que passarão a constituir o seu patrimônio inici- al.
+**Art. 7º** - Fica o Poder Executivo autorizado, desde já, a efetuar a aquisição e doar à Fundação as casas situadas à rua Cel. Miguel Satyro, na cidade de Patos, as quais serviram de residência ao Ministro Ernani Satyro, com todos os pertences nelas existentes, que passarão a constituir o seu patrimônio inicial.
 
 **Art. 8º** - Constituem receitas da Fundação:
 
 I - dotações, auxílios e subvenções que lhe forem consignados em orçamentos de qualquer nível de Governo;
 
-II - rendas de direitos autorais das obras de Erna- ni Satyro;
+II - rendas de direitos autorais das obras de Ernani Satyro;
 
 III - saldo de vendas de suas publicações;
 
 IV - rendas de qualquer de suas atividades, bens serviços.
 
-**Art. 9º** - Os bens e direitos da Fundação serão uti lizados, exclusivamente, na consecução de seus objetivos e fina- lidades.
+**Art. 9º** - Os bens e direitos da Fundação serão uti lizados, exclusivamente, na consecução de seus objetivos e finalidades.
 
-**Art. 10** - Os dirigentes do mais alto nível hierár- quico da Fundação, bem como os membros dos seus órgãos colegiados, serão nomeados pelo Governador do Estado, na forma que dispuser o seu Estatuto.
+**Art. 10** - Os dirigentes do mais alto nível hierárquico da Fundação, bem como os membros dos seus órgãos colegiados, serão nomeados pelo Governador do Estado, na forma que dispuser o seu Estatuto.
 
-**Art. 11** - O pessoal da Fundação será admitido sob o regime da Consolidação das Leis do Trabalho (CLT), após aprova- ção em concurso público a ser regulamentado por decreto do Chefe do Poder Executivo.
+**Art. 11** - O pessoal da Fundação será admitido sob o regime da Consolidação das Leis do Trabalho (CLT), após aprovação em concurso público a ser regulamentado por decreto do Chefe do Poder Executivo.
 
-**§ 19** - O quadro de pessoal da Fundação, e suas al- terações, será aprovado mediante decreto do Chefe do Poder Execu- tivo.
+**§ 19** - O quadro de pessoal da Fundação, e suas alterações, será aprovado mediante decreto do Chefe do Poder Executivo.
 
-**§ 29** - Aos servidores da Administração Direta, Di- reta Descentralizada e Indireta postos à disposição da Fundação são assegurados todos os direitos e vantagens dos respectivos car gos e empregos, considerando-se como de efetivo exercício no ór - gão de origem, o tempo de serviço nela prestado.
+**§ 29** - Aos servidores da Administração Direta, Direta Descentralizada e Indireta postos à disposição da Fundação são assegurados todos os direitos e vantagens dos respectivos car gos e empregos, considerando-se como de efetivo exercício no ór - gão de origem, o tempo de serviço nela prestado.
 
-**Art. 12** - O Governador do Estado designará uma Co missão de três. 1031 membros para, no prazo máximo de noventa (90) dias, elaborar o Estatuto da Fundação e promover os atos necessá- rios a sua constituição e registro, na forma da lei civil.
+**Art. 12** - O Governador do Estado designará uma Co missão de três. 1031 membros para, no prazo máximo de noventa (90) dias, elaborar o Estatuto da Fundação e promover os atos necessários a sua constituição e registro, na forma da lei civil.
 
-**Art. 13** - O orçamento do Estado consignará, anual- mente, subvenção destinada ao funcionamento da Fundação.
+**Art. 13** - O orçamento do Estado consignará, anualmente, subvenção destinada ao funcionamento da Fundação.
 
 **Art. 14** - Fica o Poder Executivo autorizado a a - brir, no corrente exercício financeiro, crédito especial até o li mite de CZ$ 20.000.000,00 (vinte milhões de cruzados) destinado à cobertura das despesas decorrentes da execução desta Lei.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13209"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13209/13209_texto_integral.pdf"
 sha256_fonte: "ab0746c8c584e3ece53048a551e6c0af07b5a78be529fae960872ec2355fb070"
-sha256_texto: "7317fe2364296e420a97335f7a3934c6c66a9831fde871d90a98acb0d0e35d29"
+sha256_texto: "73c44b0f8461b9c02bd0becd68ee9793878c52e006bc7c4921d84b8d47b42c3c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DISPÕE SOBRE A DENOMINAÇÃO DE VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA KALIME GADIA” a Rua 07 do Jardim Maracanã, com início na Rua 02 e término na Rua 05 do mesmo loteamento.
+**Artigo 1º** - Fica denominada “RUA KALIME GADIA” a Rua 07 do Jardim Maracanã, com início na Rua 02 e término na Rua 05 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 27 de Dezembro de 1.990.
 

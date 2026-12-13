@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 58
 
-LEI N. 1.864 de 27 de Setembro Dispõe sôbre o recolhimento de contribuições devidas ao honte- pio do Estado e dá outras providên- cias. Ó Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N. 1.864 de 27 de Setembro Dispõe sôbre o recolhimento de contribuições devidas ao honte- pio do Estado e dá outras providências. Ó Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - As recebedorias de Rendas de João Pessoa e Campina Grande e as Coletorias de todo o Estado recolherão, diretamente, até o dia dez (10) do mês seguinte, aos cofres do Montepio, o produto das consignações men- sais destinadas aquela instituição, nas fôlhas de pagamento dos servidores pú- blicos estaduais. Parágrafo unico - Se houver atraso nesse recolhimento, o Es- tado pagará, ao Montepio, o juro de um por cento (1½) ao mês, calculado sôbre a importância total da dívida.
+**Art. 1º** - As recebedorias de Rendas de João Pessoa e Campina Grande e as Coletorias de todo o Estado recolherão, diretamente, até o dia dez (10) do mês seguinte, aos cofres do Montepio, o produto das consignações mensais destinadas aquela instituição, nas fôlhas de pagamento dos servidores públicos estaduais. Parágrafo unico - Se houver atraso nesse recolhimento, o Estado pagará, ao Montepio, o juro de um por cento (1½) ao mês, calculado sôbre a importância total da dívida.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publica - ção, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Setembro de 1958, 70º da Proclamação da República. 0010
 

@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, nO exeI cício do cargo de GO
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a Associa ção Brasileira de Jornalistas e Escritores de Turismo-ABRAJET/PB com sede na Av. Getúlio Vargas, 301 - Centro- João Pessoa-PB.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua publi- cação.
+**Art. 28** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa , outubro de 1987; 999 da Proclamação da República. 01 de DẸP. JOSE FERNANDES DE LIMA PRESIDENTE DA ASSEMBLEIA LEGISLATIVA, NO EXERCÍCIO DO CARGO DE GOVERNADOR DO ESTADO DA PARAÍBA
 

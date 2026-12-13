@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - O presente crédito terá vigência em dois exercí cios financeiros.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa , 8 de novembro de 1961; 729 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa , 8 de novembro de 1961; 729 da Proclamação da República.

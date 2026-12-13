@@ -75,7 +75,7 @@ A Capacidade de Armazenamento de Água Disponível (CAD) para a cultura do trigo
 
 Estas informações foram incorporadas ao modelo de balanço hídrico para a realização das simulações necessárias para identificação dos períodos favoráveis para a semeadura. Foram realizadas simulações para 36 períodos de semeadura, espaçados de 10 dias, entre os meses de janeiro a dezembro.
 
-VII. Índice de Satisfação das Necessidades de Água (ISNA): Foi considerado um ISNA ³ 0,6 na Fase I - Estabelecimento da cultura, ISNA  0,45 na Fase III - Espigamento/floração/enchimento de grãos.
+VII. Índice de Satisfação das Necessidades de Água (ISNA): Foi considerado um ISNA ³ 0,6 na Fase I - Estabelecimento da cultura, ISNA > 0,45 na Fase III - Espigamento/floração/enchimento de grãos.
 
 VIII. Risco de Excesso Hídrico: O risco de excesso hídrico no final do ciclo na Fase IV (20 dias final do ciclo) foi calculado pelo total de chuva maior ou igual a 185 mm.
 

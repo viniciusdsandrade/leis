@@ -21,6 +21,6 @@ LEI N.° 3.697 , de 14 de de 19 72 setembro Autoriza o Poder Executi vo a doar t
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a doar à Fundação Serviços de Saúde Pública - FSESP - um terreno situado à Rua Manoel Paulino, na cidade de Alagoa Nova, medindo 44,60 m de frente por 113,00 m de fundos, onde se encontra conatruído o pré- dio da Unidade Sanitária daquela cidade. Parágrafo Unico - A doação de que trata este artigo ficará sem efeito, voltando o terreno ao patrimônio do Estado, no caso de extinção da Unidade Sanitária da PSESP.
+**Art. 18** - Fica o Poder Executivo autorizado a doar à Fundação Serviços de Saúde Pública - FSESP - um terreno situado à Rua Manoel Paulino, na cidade de Alagoa Nova, medindo 44,60 m de frente por 113,00 m de fundos, onde se encontra conatruído o prédio da Unidade Sanitária daquela cidade. Parágrafo Unico - A doação de que trata este artigo ficará sem efeito, voltando o terreno ao patrimônio do Estado, no caso de extinção da Unidade Sanitária da PSESP.
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Peg soa, 14 de setembro de 1972; 84º da Proclamação da República. валки Avar

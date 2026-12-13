@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.326 , de 11 de de 19 81 dezembro Dispõe sobre a estrutura do Quadro de Pessoal da Secreta- ria da Assembléia Legislativa,ins- titui o Regime Jurídico dos Servi dores admitidos em carater tempo- rário e dá outras providências.
+LEI N.° 4.326 , de 11 de de 19 81 dezembro Dispõe sobre a estrutura do Quadro de Pessoal da Secretaria da Assembléia Legislativa,institui o Regime Jurídico dos Servi dores admitidos em carater temporário e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: CAPITULO I Disposições Preliminares
 
-**Art. 1°** - A partir da vigência desta Lei e na forma do disposto no Art. 67, § 1º da Constituição do Estado, o serviço da Secretaria da Assembléia do Estado da Paraíba compreenderá os seguin- tes Quadros:
+**Art. 1°** - A partir da vigência desta Lei e na forma do disposto no Art. 67, § 1º da Constituição do Estado, o serviço da Secretaria da Assembléia do Estado da Paraíba compreenderá os seguintes Quadros:
 
 I - Permanente, preenchido pelo pessoal estatutário, e constituido dos atuais cargos de provimento efetivo e em comissão;
 
-II - Especial, regido pelas disposições desta Lei e constituido por funções de natureza permanente, transitória e especi- alizada.
+II - Especial, regido pelas disposições desta Lei e constituido por funções de natureza permanente, transitória e especializada.
 
 **Art. 2°** - Integrarão o Quadro Permanente os atuais ser vidores nomeados em caráter efetivo ou em comissão e os que tenham adqui rido estabilidade por disposição constitucional ou em virtude de Lei Especial.
 
@@ -35,15 +35,15 @@ F1.02
 
 **Art. 39** - O Quadro Especial sera integrado pe los servidores admitidos na forma desta Lei.
 
-**Art. 49** - Compreende-se por função de nature- za permanente a que se destina a atender necessidade inadia vel até o provimento do cargo correspondente.
+**Art. 49** - Compreende-se por função de natureza permanente a que se destina a atender necessidade inadia vel até o provimento do cargo correspondente.
 
-**Art. 59** - Por função de natureza transitória' entende-se aquela que visa atender a execução de determina- da obra, ou de determinado serviço, no âmbito da Secretaria Administrativa ou da Secretaria Legislativa.
+**Art. 59** - Por função de natureza transitória' entende-se aquela que visa atender a execução de determinada obra, ou de determinado serviço, no âmbito da Secretaria Administrativa ou da Secretaria Legislativa.
 
 **Art. 69** - Função especializada e a que corres ponde ao desempenho de atividade de assessoramento superior.
 
 CAPÍTULO I1 Do Quadro Permanente
 
-**Art. 79** - A classificação dos cargos e funções do Quadro Permanente terã sua estrutura e organização básica estabelecida pelos ANEXOS I, II, III, IV, V, VI, VII, VIII , IX, X e XI, integrados pelos cargos, funções, símbolos e va- lores alí constantes.
+**Art. 79** - A classificação dos cargos e funções do Quadro Permanente terã sua estrutura e organização básica estabelecida pelos ANEXOS I, II, III, IV, V, VI, VII, VIII , IX, X e XI, integrados pelos cargos, funções, símbolos e valores alí constantes.
 
 **Art. 80** - Os cargos são de provimento em comis são e de provimento efetivo, enquadrando-se nos seguintes Grupos: PROVIMENTO EM COMISSÃO
 
@@ -73,25 +73,25 @@ XI - Funções Gratificadas - FG
 
 **Art. 99** - Os Grupos a que se refere. o artigo an terior, englobando cada qual várias atividades, definem-se como:
 
-I - De Direção e Assessoramento Superior o S que tem a seu cargo a direção e o assessoramento superior, a nível administrativo, da Administração do Poder Legisla- tivo, podendo ser regidos pelo critério têcnico e de confi ança, exigido curso de nível superior.
+I - De Direção e Assessoramento Superior o S que tem a seu cargo a direção e o assessoramento superior, a nível administrativo, da Administração do Poder Legislativo, podendo ser regidos pelo critério têcnico e de confiança, exigido curso de nível superior.
 
-II - De Atividade de Apoio Administrativo, que integram funções de direção, incluido comando e assis- tência a nível intermediário, para a execução de programas e projetos estabelecidos pelos escalões superiores.
+II - De Atividade de Apoio Administrativo, que integram funções de direção, incluido comando e assistência a nível intermediário, para a execução de programas e projetos estabelecidos pelos escalões superiores.
 
-III - Os que integram o Grupo de Provimento Efe tivo, para cujas funções são exigidos escolaridade e expe- riência no serviço público.
+III - Os que integram o Grupo de Provimento Efe tivo, para cujas funções são exigidos escolaridade e experiência no serviço público.
 
-**Art. 10** - São criados, no Quadro de Pessoal da Secretaria da Assembléia, os seguintes cargos de provimen- to em Comissão, Efetivo e Funções Gratificadas:
+**Art. 10** - São criados, no Quadro de Pessoal da Secretaria da Assembléia, os seguintes cargos de provimento em Comissão, Efetivo e Funções Gratificadas:
 
-a) No Anexo I, 08 (oito) cargos de Coordenado- rias e 03 (três) Chefias de Gabinetes das Li deranças e 02 (dois ) cargos de Assessor Tég nico Especial.
+a) No Anexo I, 08 (oito) cargos de Coordenadorias e 03 (três) Chefias de Gabinetes das Li deranças e 02 (dois ) cargos de Assessor Tég nico Especial.
 
 b) No Anexo II, 07 (sete) Sub-Coordenadorias.
 
-c) No Anexo V, 02 (dois) cargos de Agente de Ma nutenção de Veículos, 01 (um) cargo de Agen- te Auxiliar de Contadoria, 02 (dois) cargos ' de Atendente de Enfermagem, 05 (cinco) cargos de Agente de Comunicação.
+c) No Anexo V, 02 (dois) cargos de Agente de Ma nutenção de Veículos, 01 (um) cargo de Agente Auxiliar de Contadoria, 02 (dois) cargos ' de Atendente de Enfermagem, 05 (cinco) cargos de Agente de Comunicação.
 
 F1.04
 
 d) No Anexo VI, 03 (três) cargos de Têcnico Legislativo e 0l (um) de Redator de Atas das Comissões Técnicas.
 
-e) No Anexo VII, 06 (seis) cargos de Assis- tente Técnico Legislativo, 03 (três) de Taquígrafo Parlamentar e 01 (um) de Reda tor Auxiliar das Comissões Técnicas.
+e) No Anexo VII, 06 (seis) cargos de Assistente Técnico Legislativo, 03 (três) de Taquígrafo Parlamentar e 01 (um) de Reda tor Auxiliar das Comissões Técnicas.
 
 f) No Anexo VIII, 02 (dois) cargos de Assis tente Médico Social, 01 (um) de Assisten te Odontólogo Social e 01 (um) de Agente de Enfermagem.
 
@@ -99,7 +99,7 @@ g) No Anexo IX, 1 (um) Agente de Contadoria, 1 (um) cargo de Agente Técnico Adm
 
 h) No Anexo XI, a Função Gratificada de Pro curador Chefe e de Chefe do Serviço Assis tencial e de Saúde.
 
-**Art. 11** - São extintos, em decorrência das modificações introduzidas na estrutura dos Serviços Admi- nistrativos da Secretaria da Assembleia, os seguintes car gos de provimento em Comissão e Efetivos: 1 (um) de Adu - dante de Tesoureiro, 1 (um) Secretârio das Comissões, 04 (quatro) de Diretores de Departamento, 6 (seis) de Diretor de Divisão e 3(três) de Agente Auxiliar Legislativo, bem como os cargos constantes do Quadro Suplementar.
+**Art. 11** - São extintos, em decorrência das modificações introduzidas na estrutura dos Serviços Administrativos da Secretaria da Assembleia, os seguintes car gos de provimento em Comissão e Efetivos: 1 (um) de Adu - dante de Tesoureiro, 1 (um) Secretârio das Comissões, 04 (quatro) de Diretores de Departamento, 6 (seis) de Diretor de Divisão e 3(três) de Agente Auxiliar Legislativo, bem como os cargos constantes do Quadro Suplementar.
 
 **Art. 12** - Em decorrência das modificações in troduzidas na estrutura administrativa são transformados' os seguintes cargos:
 
@@ -125,7 +125,7 @@ e) Taquígrafo Parlamentar
 
 e) Agente Taquigrâfico
 
-**Art. 13** - Aos titulares dos cargos transformados ' nesta Lei são assegurados os direitos e vantagens do novo car- go, de conformidade com o ANEXO correspondente.
+**Art. 13** - Aos titulares dos cargos transformados ' nesta Lei são assegurados os direitos e vantagens do novo cargo, de conformidade com o ANEXO correspondente.
 
 **Art. 14** - A classificação nas sêries de classes em número de 03 (três), a que se referem os Anexos desta Lei, de verã obedecer os seguintes critérios: Inicial - até 10 (dez) anos de serviço público; Intermediâria - de mais de 10 (dez) anos de servi ço público; Final - superior a 20 (vinte) anos de serviço pú - blico.
 
@@ -139,7 +139,7 @@ Anexo X.
 
 **Art. 17** - Os valores de vencimentos dos atu ais titulares dos cargos de Secretârio Geral, Secretârio Ad ministrativo e Secretârio Legislativo, em face das garanti as que lhes foram asseguradas na Lei 3.653/71, no seu Art. 19, § 39, são os fixados no ANEXO III desta Lei.
 
-**Art. 18** - Fica criada a Gratificação de Apoio Parlamentar (GAP), destinada aos servidores do Poder Legisla tivo, em face da natureza peculiar dos seus serviços e obri- gatoriedade do horário especial de trabalho.
+**Art. 18** - Fica criada a Gratificação de Apoio Parlamentar (GAP), destinada aos servidores do Poder Legisla tivo, em face da natureza peculiar dos seus serviços e obrigatoriedade do horário especial de trabalho.
 
 **§ 19** - A Gratificação a que se refere o "ca - put" deste artigo é fixada em 100% (cem por cento) sobre o vencimento base ou salário do servidor, incorporável aos pro ventos de aposentadoria.
 
@@ -157,27 +157,27 @@ F1.07
 
 **Art. 21** - O cálculo dos proventos do pessoal inativo do Quadro de Pessoal da Secretaria da Assembléia Le gislativa, será feito com base nos vencimentos dos cargos ' correspondentes da nova estrutura, assegurados todos os di reitos e vantagens definidos em Leis anteriores.
 
-**Art. 22** - A Mesa da Assembleia Legislativa, no prazo de 30 (trinta) dias, constituirã Comissão Especial de Enquadramento, composta de 03 (três) funcionãrios do Quadro de Pessoal da Assembléia Legislativa, com a finalidade de proceder ao Enquadramento de que trata o art. 15 e seu Para grafo Único, desta lei, obedecidos os critérios estabeleci- dos atravês de Resolução. Parágrafo Unico - Os critérios adotados para o Enquadramento de que trata o art. 15 e seu Parágrafo uni- co, serão definidos por Resolução da Mesa da Assembléia Le gislativa, no prazo de 30 (trinta) dias. CAPITULO III Do Quadro Especial
+**Art. 22** - A Mesa da Assembleia Legislativa, no prazo de 30 (trinta) dias, constituirã Comissão Especial de Enquadramento, composta de 03 (três) funcionãrios do Quadro de Pessoal da Assembléia Legislativa, com a finalidade de proceder ao Enquadramento de que trata o art. 15 e seu Para grafo Único, desta lei, obedecidos os critérios estabelecidos atravês de Resolução. Parágrafo Unico - Os critérios adotados para o Enquadramento de que trata o art. 15 e seu Parágrafo unico, serão definidos por Resolução da Mesa da Assembléia Le gislativa, no prazo de 30 (trinta) dias. CAPITULO III Do Quadro Especial
 
 **Art. 23** - A admissão dos servidores para as funções do Quadro Especial será feita por contrato adminis-
 
 F1.08 trativo ou trabalhista, assinado pela Mesa da Assembléia, sen do vedada quando houver cargo vago correspondente à função e candidato aprovado em concurso, com prazo de validade não ex tinto.
 
-**Art. 24** - Para os servidores admitidos em fun ção de natureza permanente, de que trata o art. 49, conside- rar-se-ã, entre outros, como título, quando do concurso para provimento dos cargos correspondentes, na forma que dispuser o Regulamento, a experiência de trabalho adquirida em decor- rência do tempo de serviço prestado, anteriormente, ã Assem- bleia.
+**Art. 24** - Para os servidores admitidos em fun ção de natureza permanente, de que trata o art. 49, considerar-se-ã, entre outros, como título, quando do concurso para provimento dos cargos correspondentes, na forma que dispuser o Regulamento, a experiência de trabalho adquirida em decorrência do tempo de serviço prestado, anteriormente, ã Assembleia.
 
 **Art. 25** - No caso de nomeação para cargo pú - blico, o tempo de serviço prestado pelos servidores do Quadro Especial será computado de acordo com a legislação pertinente ao funcionârio.
 
-**Art. 26** - Ficam automaticamente incluidos no Quadro Especial, mediante simples apostila, os servidores ad- mitidos até a data da vigência desta Lei, não absorvidos pelo Quadro Permanente, de que trata o art. 19.
+**Art. 26** - Ficam automaticamente incluidos no Quadro Especial, mediante simples apostila, os servidores admitidos até a data da vigência desta Lei, não absorvidos pelo Quadro Permanente, de que trata o art. 19.
 
 **Art. 27** - O salario do servidor não poderã u1 trapassar os limites fixados por Lei, para o vencimento do cargo a que possa corresponder.
 
-**Art. 28** - Aplicam-se, no que couber, aos ser- vidores do Quadro Especial do Poder Legislativo, os dispositi vos atinentes aos servidores do Quadro Especial do Poder Exe- cutivo.
+**Art. 28** - Aplicam-se, no que couber, aos servidores do Quadro Especial do Poder Legislativo, os dispositi vos atinentes aos servidores do Quadro Especial do Poder Executivo.
 
 **Art. 29** - Pata atender aos encargos decorrentes desta Lei, no exercício em curso, fica o Governador do Estado autorizado a abrir crédito suplementar de até CR$ 3.000.000,00 (três milhões de cruzeiros).
 
 **Art. 30** - A presente Lei entrarã em vigor na data de sua publicação, retroagindo os seus efeitos a partir'
 
-f1.9. de 1º de dezembro do corrente ano, revogadas as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de dezembro de 1981; 93° da Proclamação da Re- publica. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Geraldo Medeiros ) SECRETÁRIO DAS FINANÇAS
+f1.9. de 1º de dezembro do corrente ano, revogadas as disposições em contrario. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 11 de dezembro de 1981; 93° da Proclamação da Republica. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Geraldo Medeiros ) SECRETÁRIO DAS FINANÇAS
 
 REPRESENTAÇÃO F1.10 55.036,00 48.921,00 55.036,00 55.036,00 76.208,00 48.921,00 48.921,00 48.921,00 48.921,00 48.921,00 48.921,00 VENCIMENTO 76.208,00 55.036,00 55.036,00 48.921,00 55.036,00 48,921,00 48.921,00 48.921,00 48.921,00 48.921,00 48,921,00 Continua.. GRUPO: DIREÇÃO E ASSESSORAMENTO SUPERIOR
 

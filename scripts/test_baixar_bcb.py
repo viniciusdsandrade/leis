@@ -131,7 +131,7 @@ class Conversao(Base):
         self.assertNotIn("-------", texto)
         self.assertRegex(texto, r"\n\*\*Art\. 1º\*\* +Determinar que as instituições")
         self.assertIn("\n\nI - nível AA;\n\nII - nível A;\n\n", texto)
-        self.assertIn("Dispõe sobre critérios de classi- ficação", texto)  # as palavras ficam como na fonte
+        self.assertIn("Dispõe sobre critérios de classificação", texto)  # o hífen de fim de linha da fonte não fica na palavra
 
     def test_fecho_do_texto_da_a_data_quando_o_portal_traz_a_da_publicacao(self):
         fecho = "<p>Brasília, 22 de janeiro de 2020.</p><p>Otávio"

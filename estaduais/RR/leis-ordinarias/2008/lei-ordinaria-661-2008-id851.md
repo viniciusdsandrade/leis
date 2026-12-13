@@ -19,7 +19,7 @@ LEI N° 661 DE 17 DE ABRIL DE 2008. § "Autoriza o Poder Executivo a contratar c
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Ç Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei: » g Art. Io Fica o Poder Executivo autorizado a contratar com o Banco do Brasil S.A operação de êi crédito interna, até o limite de R$ 8.000.000,00 (oito milhões de reais).
 
-**Parágrafo único** O prazo de carência e de amortização, a taxa de juros e demais encargos adicionais referentes à operação de crédito autorizadano caput deste artigo obedecerão às normas, condições e diretrizes estabelecidas pelas autoridades monetárias federais encarregadas da política econômico- financeira da União.
+**Parágrafo único** O prazo de carência e de amortização, a taxa de juros e demais encargos adicionais referentes à operação de crédito autorizadano caput deste artigo obedecerão às normas, condições e diretrizes estabelecidas pelas autoridades monetárias federais encarregadas da política econômico-financeira da União.
 
 Art 2o Os recursos oriundos das operações de crédito autorizadas por esta Lei serão destinados exclusivamente para aquisição de uma aeronave, que visa à modernização e segurança do sistema de transporteaéreo que serve à representação do Governo do Estado de Roraima.
 

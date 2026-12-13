@@ -20,7 +20,7 @@ CARTA-CIRCULAR N° 435
 
 Às Instituições Financeiras do Sistema Nacional de Crédito Rural
 
-Programa Especial de Apoio ao Desenvolvimento da Região Semi-Árida do Nordeste — PROJETO SERTANEJO — Comunicamos a inclusão do município de Dirceu Arcoverde (PI) na área de atuação do Núcleo de Prestação de Serviços de São Raimundo Nona- to.
+Programa Especial de Apoio ao Desenvolvimento da Região Semi-Árida do Nordeste — PROJETO SERTANEJO — Comunicamos a inclusão do município de Dirceu Arcoverde (PI) na área de atuação do Núcleo de Prestação de Serviços de São Raimundo Nonato.
 
 2. Em conseqüência, encontra-se anexa a folha necessária à atualização do Documento n° 5 do MNI 4-24.
 

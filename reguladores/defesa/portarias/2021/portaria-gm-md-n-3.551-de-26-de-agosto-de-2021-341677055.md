@@ -1069,7 +1069,7 @@ Podem ser consideradas graves nas situações de extrema restrição do enchimen
 
 5.9. Doenças da Aorta
 
-As doenças da aorta, principalmente em sua porção torácica, são patologias com morbi- mortalidade elevada e tanto o tratamento clínico quanto o cirúrgico ainda estão associados a elevadas taxas de mortalidade.
+As doenças da aorta, principalmente em sua porção torácica, são patologias com morbimortalidade elevada e tanto o tratamento clínico quanto o cirúrgico ainda estão associados a elevadas taxas de mortalidade.
 
 5.9.1. Aneurisma de aorta torácica A gravidade é dada por:
 
@@ -1139,7 +1139,7 @@ O indivíduo que possui 20/20, a visão é normal e significa que enxerga o que 
 
 Quando a AV é muito baixa, ou seja, não é possível ler o maior optótipo da Tabela de SNELLEN, então é utilizada uma tabela especial para indivíduos de baixa visão ou, na ausência desta, solicita-se que o indivíduo diga se consegue contar os dedos da mão que o examinador coloca a sua frente a uma distância de três, dois ou um metro, sendo expressa como "contar dedos a x metros" (CD a x m).
 
-É importante ressaltar que, por convenção, a medida da AV no exame oftalmológico é realizada a uma distância de seis metros (vinte pés) do examinado em relação a tabela de optótipos, iniciando- se a avaliação pelo olho direito - OD com oclusão do olho esquerdo, e posteriormente, o olho esquerdo e avaliado com a oclusão do OD, sendo as avaliações com o uso de correção óptica recente ou com correção óptica utilizando o buraco estenopeico.
+É importante ressaltar que, por convenção, a medida da AV no exame oftalmológico é realizada a uma distância de seis metros (vinte pés) do examinado em relação a tabela de optótipos, iniciando-se a avaliação pelo olho direito - OD com oclusão do olho esquerdo, e posteriormente, o olho esquerdo e avaliado com a oclusão do OD, sendo as avaliações com o uso de correção óptica recente ou com correção óptica utilizando o buraco estenopeico.
 
 7.2. Campo Visual
 
@@ -1207,7 +1207,7 @@ Caso a extensão do campo visual venha a ser levada em consideração, os pacien
 
 10.1. As Juntas de Inspeção de Saúde e os AMP, concluirão pelo enquadramento em cegueira, os portadores de perda total de visão (cegueira), sem percepção luminosa, determinada por afecção crônica, progressiva e irreversível, à luz de parecer especializado.
 
-10.2. As Juntas de Inspeção de Saúde e os AMP, de acordo com a amplitude de conceito legal, também concluirão pelo enquadramento em cegueira, em qualquer dos graus descritos no item 8 destas Normas, dos inspecionados que apresentarem diminuição acentuada da acuidade visual, de caráter irreversível, não suscetível de correção óptica, nem removível por tratamento médico- cirúrgico, à luz de parecer especializado.
+10.2. As Juntas de Inspeção de Saúde e os AMP, de acordo com a amplitude de conceito legal, também concluirão pelo enquadramento em cegueira, em qualquer dos graus descritos no item 8 destas Normas, dos inspecionados que apresentarem diminuição acentuada da acuidade visual, de caráter irreversível, não suscetível de correção óptica, nem removível por tratamento médico-cirúrgico, à luz de parecer especializado.
 
 10.2.1. As Juntas de Inspeção de Saúde e os AMP, ao emitirem laudos de portadores de afecção que os inclua nos graus de diminuição da acuidade visual descritos no item 8 destas normas deverão fazer constar entre parênteses, ao lado do diagnóstico, a expressão "cegueira".
 
@@ -1219,7 +1219,7 @@ Espondilite Anquilosante
 
 11.1. A Espondilite Anquilosante, inadequadamente denominada de espondiloartrose anquilosante nos textos legais, é uma doença inflamatória de etiologia desconhecida, que afeta principalmente as articulações sacroilíacas, interapofisárias e costovertebrais, os discos intervertebrais e o tecido conjuntivo frouxo que circunda os corpos vertebrais, entre estes e os ligamentos da coluna. O processo geralmente se inicia pelas sacroilíacas e, ascensionalmente, atinge a coluna vertebral. Há grande tendência para a ossificação dos tecidos inflamados, resultando rigidez progressiva da coluna. As articulações periféricas também podem ser comprometidas, particularmente as das raízes dos membros (ombros e coxofemorais), daí a designação rizomélica.
 
-11.2. Entende-se por anquilose ou ancilose a rigidez ou fixação de uma articulação, reservando- se o conceito de anquilose óssea verdadeira à fixação completa de uma articulação em consequência da fusão patológica dos ossos que a constituem.
+11.2. Entende-se por anquilose ou ancilose a rigidez ou fixação de uma articulação, reservando-se o conceito de anquilose óssea verdadeira à fixação completa de uma articulação em consequência da fusão patológica dos ossos que a constituem.
 
 12\. Normas de Procedimento das Juntas de Inspeção de Saúde e dos AMP - Espondilite Anquilosante
 

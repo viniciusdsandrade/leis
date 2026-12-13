@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOSE 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36324"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36324/36324_texto_integral.pdf"
 sha256_fonte: "97e161e2977d2aecf6be035a36a49fb374c35fcf1788178c46cc25e839f68c59"
-sha256_texto: "7fe0c71a75b8c2d0a46c5cca7c215425d25101e77aba3c8deb094311de400536"
+sha256_texto: "250e0149d8b2f66cc48415f1176c018bee505b5f20cbe939dbab76791bdaaecd"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ AUTORIZA O EXECUTIVO MUNICIPAL A INSTITUIR O "PROGRAMA MUNICIPAL DE ORIENTAÇÃO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica o Executivo Municipal autorizado a instituir no âmbito do Município de Campinas, o "Programa Municipal de Orientação Nutricional", com a ﬁnalidade de promover a educação nutricional aos cidadãos que frequentam as unidades básicas de saúde.
+**Art. 1º** - Fica o Executivo Municipal autorizado a instituir no âmbito do Município de Campinas, o "Programa Municipal de Orientação Nutricional", com a finalidade de promover a educação nutricional aos cidadãos que frequentam as unidades básicas de saúde.
 
 **Art. 2º** - O Programa a que se refere o artigo anterior conterá:
 
@@ -33,7 +33,7 @@ I - disponibilização de informações sobre o valor calórico dos alimentos, a
 
 II - realização de palestras e orientações individuais a cargo de nutricionista sobre dietas adequadas a cada faixa etária.
 
-**Art. 3º** - O Executivo Municipal designará proﬁssionais da área de nutrição para atendimento em tempo integral nas unidades de saúde por meio de turnos de trabalho.
+**Art. 3º** - O Executivo Municipal designará profissionais da área de nutrição para atendimento em tempo integral nas unidades de saúde por meio de turnos de trabalho.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 08 de março de 2012
 

@@ -57,7 +57,7 @@ V - participação comunitária;
 
 VI - integração, com reciprocidade, com os demais órgãos e agentes públicos que compõem o sistema de segurança pública.
 
-**Parágrafo único.** Considera-se procedimento técnico-científico toda função de investigação da infração penal, levando- se em conta seus aspectos de autoria e materialidade, inclusive os atos de escrituração em inquérito policial ou quaisquer outros procedimentos, instrumentos e atos oficiais.
+**Parágrafo único.** Considera-se procedimento técnico-científico toda função de investigação da infração penal, levando-se em conta seus aspectos de autoria e materialidade, inclusive os atos de escrituração em inquérito policial ou quaisquer outros procedimentos, instrumentos e atos oficiais.
 
 **Art. 3°** As funções da Polícia Civil do Estado da Paraíba devem ser exercidas de acordo com os seguintes prece[:
 
@@ -679,7 +679,7 @@ II - em 03 (três) dias, quando envolver unidades sediadas em cidades contíguas
 
 **Parágrafo único.** Formalizada a remoção do policial civil, este deverá devolver todos os objetos e/ou armamento pertencente ao acervo patrimonial da unidade de origem, os quais estejam sob sua guarda.
 
-**Art. 66.** A iniciativa da proposta de remoção ex- officio, com ou sem mudança de município, caberá à chefia a que pertencer o servidor, submetida à proposição do Delegado-Geral da Polícia Civil do Estado da Paraíba.
+**Art. 66.** A iniciativa da proposta de remoção ex-officio, com ou sem mudança de município, caberá à chefia a que pertencer o servidor, submetida à proposição do Delegado-Geral da Polícia Civil do Estado da Paraíba.
 
 #### CAPÍTULO VI Dos Direitos e Vantagens
 
@@ -1011,7 +1011,7 @@ b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe 
 
 Art. l 09. O servidor pode ausentar-se para o exterior ou para outros pontos do território nacional, sem perda da remuneração, para cumprimento de missão oficial, a critério da Administração, por prazo não superior a 4 (quatro) anos, mediante autorização do Governador do Estado.
 
-**Art. 11** O. O afastamento de servidor para atuar em organismo inte rnacional de que o Brasil participe ou com que coopere dar- se-á com perda total da remuneração.
+**Art. 11** O. O afastamento de servidor para atuar em organismo inte rnacional de que o Brasil participe ou com que coopere dar-se-á com perda total da remuneração.
 
 ##### Seção III Das Concessões
 
@@ -1259,7 +1259,7 @@ V - porte de arma, na forma da legislação;
 
 VI - 1ivre acesso a locais públicos ou particulares que necessitem de intervenção policial, na forma da legislação;
 
-VII - ingresso e trânsito livres em locais de acessibil idade pública, independentemente de prévia autorização ou de verificação de estar em serviço, uma vez que o exercício das funções policiais ocorre em tempo integral e exige dedicação exclusiva, devendo- se apurar a responsabilidade penal do eventual obstrutor da ação policial nesse caso;
+VII - ingresso e trânsito livres em locais de acessibil idade pública, independentemente de prévia autorização ou de verificação de estar em serviço, uma vez que o exercício das funções policiais ocorre em tempo integral e exige dedicação exclusiva, devendo-se apurar a responsabilidade penal do eventual obstrutor da ação policial nesse caso;
 
 VIII - ser recolhido, em razão de flagrante delito ou de decisão judic ial provisória ou definitiva, na presença de superior hierárquico, em unidade pris ional própria e especial, nos termos da legislação federal;~
 
@@ -1271,7 +1271,7 @@ l X - prioridade na uti lização de qualquer serviço de transporte e de comuni
 
 **§ 2º** A cédu la de identidade funcional é de uso obrigatório e exclusivo dos integrantes da Polícia Civi l do Estado da Paraíba, destinando-se a:
 
-habi Iitar seu titul ar a ingressar nos locais sujeitos à fi scalização policia l; 11 - fozer prova de todas as in formações nela inseridas.
+habi Iitar seu titul ar a ingressar nos locais sujeitos à fiscalização policia l; 11 - fozer prova de todas as in formações nela inseridas.
 
 A rt. 142. O policial civiI será afastado do exercício das funções, até decisão fina l transitada em julgado, quando estiver preso provisoriamente pela prática de infração penal, hipótese em que o servidor perceberá, durante o período de afastamento, remuneração integral atribuída ao cargo.
 
@@ -1431,7 +1431,7 @@ A rt. 151 . J\ responsabi Iidade penal abrange as infrações penais imputadas a
 
 #### CAPÍTULO V Das Transgressões Disciplinares
 
-**Art. 156.** As transgressões disciplinares classificam- se em:
+**Art. 156.** As transgressões disciplinares classificam-se em:
 
 1 - leves;
 
@@ -2003,7 +2003,7 @@ d) realizar, com exclusividade, as correições ou procedime ntos similares de n
 
 e) rea lizar correições extraordinárias, gerais ou parciais;
 
-f) requisitar a realização de pesquisas técnico- científicas, estatísticas e exames técnicos relacionados com a atividade de polícia judiciária;
+f) requisitar a realização de pesquisas técnico-científicas, estatísticas e exames técnicos relacionados com a atividade de polícia judiciária;
 
 g) expedir licença para translado de cadáveres;
 
@@ -2161,7 +2161,7 @@ Seção 111 Da Categoria de Po lícia C ientífica
 
 **Art. 234.** A Categoria de Polícia Científica é integrada pe los cargos de Perito Oficial Crimina l, Perito Oficia l M édico- Legal, Perito O fic ial Odonto-Legal e Perito Ofic ial Químico-Legal, essenc iais aos trabalhos prestados pela polícia judic iá ria, que atuarão nas funções de polícia c ientífica, com exclus ividade, para produzir prova material, med iante análise dos vestígios e busca da materia lidade para dar subsídios à qualificação, estabe lecendo a dinâmica e a autoria dos del itos.
 
-**Parágrafo único.** Os integrantes dos cargos de Perito Ofi cial C riminal, Perito Ofic ial Médico-Legal, Perito Oficial Odonto-Legal e Perito Oficia l Químico-Legal são vinculados ao Instituto de Polícia Científica. ~
+**Parágrafo único.** Os integrantes dos cargos de Perito Oficial C riminal, Perito Ofic ial Médico-Legal, Perito Oficial Odonto-Legal e Perito Oficia l Químico-Legal são vinculados ao Instituto de Polícia Científica. ~
 
 ~
 
@@ -2263,7 +2263,7 @@ V 11 - executar o utras ativ idades correlatas.
 
 Subseção 1 Das Disposições Preliminares
 
-**Art. 239.** A Categoria de Apoio Técnico é integrada pelos cargos de Técnico em Pericia, Papiloscopista e Necrotomista, cujas atribuições estão vinculadas à fu nção instituciona l de polícia técnico- científica e de execução de tarefas de apoio operacional às áreas de criminalística, med ic ina e odo nto logia legal e de laboratório forense.
+**Art. 239.** A Categoria de Apoio Técnico é integrada pelos cargos de Técnico em Pericia, Papiloscopista e Necrotomista, cujas atribuições estão vinculadas à fu nção instituciona l de polícia técnico-científica e de execução de tarefas de apoio operacional às áreas de criminalística, med ic ina e odo nto logia legal e de laboratório forense.
 
 **§ 1º** Os integrantes das carreiras de Técnico em Perícia, Papiloscopista e Necrotomista são vinculados ao Instituto de Polícia C ientífica.
 
@@ -2387,7 +2387,7 @@ Vl - executar outras determinações legais emanadas da autoridade policial, con
 
 Seção 1 Do Ingresso nas Carreiras da Polícia Civil do Estado da Paraíba
 
-**Art. 250.** O ingresso nas carreiras da Polícia Civil do Estado da Paraíba far-se-á mediante aprovação em concurso público de provas ou de provas e títulos, de acordo com o disposto nesta Lei Complementar e na forma defi nida em Edital.
+**Art. 250.** O ingresso nas carreiras da Polícia Civil do Estado da Paraíba far-se-á mediante aprovação em concurso público de provas ou de provas e títulos, de acordo com o disposto nesta Lei Complementar e na forma definida em Edital.
 
 **Art. 251.** Considerando a natureza do cargo a ser provido, são requisitos próprios para o ingresso nas carreiras da Polícia Civil do Estado da Paraíba de:
 
@@ -2541,7 +2541,7 @@ tarefas superiores, adquiridas por intermédio de estudos, de trabalhos específ
 
 **Art. 259.** As Comissões Permanentes de Avaliação, além dos conceitos lançados na Ficha Individual de Desempenho pelas chefias imediatas, utilizará, para a e laboração das listas de promoção, os seguintes parâmetros:
 
-I - conduta na vida pública e particular, que reflitam no exercício da função po licia l ou na imagem da Polícia Civil do Estado da Paraíba; 11 - e fi ciência no desempenho das funções inerentes ao cargo ocupado; 11 l - atuação destacada na solução de s ituações ou conflitos de relevância para o restabelecimento da ordem pública;
+I - conduta na vida pública e particular, que reflitam no exercício da função po licia l ou na imagem da Polícia Civil do Estado da Paraíba; 11 - eficiência no desempenho das funções inerentes ao cargo ocupado; 11 l - atuação destacada na solução de s ituações ou conflitos de relevância para o restabelecimento da ordem pública;
 
 IV - contribuição à organização e à melhoria dos serviços de natureza policial;
 

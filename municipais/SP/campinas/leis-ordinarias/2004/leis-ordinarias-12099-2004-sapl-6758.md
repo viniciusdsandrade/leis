@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA DELE
 fonte: "https://sapl.campinas.sp.leg.br/norma/6758"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6758/6758_texto_integral.pdf"
 sha256_fonte: "842c1a1cab052b31be8535d89313fb0ca621cada92c9413d49b1a5227490b96c"
-sha256_texto: "856a6b112a3d2cf07b805faea78e17da33ec1332c100cfce08fe33adac4556e7"
+sha256_texto: "060347595e6f0b4d2b5feb5a311da9abccc8d636650b94b4b80b116ce2b8bf61"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,10 +23,10 @@ LEI Nº. 12.099 DE 30 DE SETEMBRO DE 2004 AUTORIZA O PODER EXECUTIVO A CELEBRAR 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica autorizado o Poder Executivo Municipal a firmar convênio com o Museu do Negro de Campinas, visando o funcionamento e gerenciamento em comum das suas atividades.
+**Art. 1º** - Fica autorizado o Poder Executivo Municipal a firmar convênio com o Museu do Negro de Campinas, visando o funcionamento e gerenciamento em comum das suas atividades.
 
-**Art. 2°** ­ VETADO
+**Art. 2°** - VETADO
 
-**Art. 3°** ­ VETADO
+**Art. 3°** - VETADO
 
-**Art. 4º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3740 Autoria: Vereadora Delegada Teresinha.
+**Art. 4º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/3740 Autoria: Vereadora Delegada Teresinha.

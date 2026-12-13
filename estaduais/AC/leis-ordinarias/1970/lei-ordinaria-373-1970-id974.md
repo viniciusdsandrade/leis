@@ -41,23 +41,23 @@ baixado_em: 2026-10-13
 
 **3 - SERVIÇO DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.3 - Artigos de expediente 48,00 48,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
 4.1.4.9 - Máquinas para escritório 6.000,00
 
-Material e acessórios elétricos 280,00 6.280,00 6.328,00
+4.1.4.18- Material e acessórios elétricos 280,00 6.280,00 6.328,00
 
 **4 - DEPARTAMENTO DE EDUCAÇÃO**
 
@@ -73,25 +73,25 @@ administração 500,00 500,00 1.451,00
 
 **5 - DEPARTAMENTO DE EDUCAÇÃO FÍSICA E DESPORTOS**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 18 - Diárias 100,52 100,52 100,52
 
 **4.2 - DIVISÃO DO ENSINO PRIMÁRIO**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 18 - Diárias 2.150,00 2.150,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da
+3.1.3.1 - Passagens e transporte de funcionários a serviço da
 
 administração 4.500,00 4.500,00 6.650,00
 
 **4.3 - DIVISÃO DO ENSINO MÉDIO**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 17 - Gratificação a professor por aulas dadas além das normais
 
@@ -101,27 +101,27 @@ administração 4.500,00 4.500,00 6.650,00
 
 **6 - DEPARTAMENTO DE CULTURA**
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 18 - Diárias 365,00 365,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Passagens e transporte de funcionários a serviço da
+3.1.3.1 - Passagens e transporte de funcionários a serviço da
 
 administração 1.666,00 1.666,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
 4.1.4.10 - Máquinas cinematográficas 5.822,50
 
-Mobiliário para escritório, biblioteca e museu 2.308,56
+4.1.4.14- Mobiliário para escritório, biblioteca e museu 2.308,56
 
-Obras de arte, objetos históricos e antigüidades 600,00 8.731,06 10.762,06
+4.1.4.17- Obras de arte, objetos históricos e antigüidades 600,00 8.731,06 10.762,06
 
 TOTAL 33.374,38
 
@@ -129,13 +129,13 @@ TOTAL 33.374,38
 
 **3.1 - TRIBUNAL DE JUSTIÇA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 21 - Auxílio para diferença de caixa 388,80 388,80
 
@@ -147,7 +147,7 @@ TOTAL GERAL 39.763,18
 
 ## ANEXO II — CRÉDITO ESPECIAL
 
-**- PODER JUDICIÁRIO**
+5.1.3 **- PODER JUDICIÁRIO**
 
 **3.1 - TRIBUNAL DE JUSTIÇA**
 
@@ -169,31 +169,31 @@ TOTAL ..........................................................................
 
 **2 - CONSELHO ESTADUAL DE EDUCAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.4 - Despesas miúdas de pronto pagamento 48,00 48,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Máquinas para escritórios 600,00
+4.1.4.9 - Máquinas para escritórios 600,00
 
 4.1.4.14 - Mobiliário para escritório, biblioteca e museu 950,00 1.550,00 1.598,00
 
 **2.2 - CONSELHO ESTADUAL DE CULTURA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.26 - Diversos 350, 00 350,00
 
@@ -201,61 +201,61 @@ TOTAL ..........................................................................
 
 3.1.3.6 - Serviços de impressão e encadernação 500,00 500,00
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.4 - Despesas miúdas de pronto pagamento 240,00 240,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Máquinas para escritórios 600,00 600,00 1.690,00
+4.1.4.9 - Máquinas para escritórios 600,00 600,00 1.690,00
 
 **3 - SERVIÇOS DE ADMINISTRAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista 802,80 802,80
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- EQUIPAMENTOS E INSTLAÇÕES
+4.1.3.0 - EQUIPAMENTOS E INSTLAÇÕES
 
 4.1.3.4 - Automóveis, auto caminhões e outros veículos de tração mecânica 500,00 500,00
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
 4.1.4.21 - Diversos 280,00 280,00 1.582,80
 
 **4 - DEPARTAMENTO DE EDUCAÇÃO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.5 - Artigos de impressão e encadernação 700,00
 
-Diversos 251,00 951,00
+3.1.2.26- Diversos 251,00 951,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Diversos 500,00 500,00
+3.1.3.15 - Diversos 500,00 500,00
 
 4.0.0.0 - DESPESAS DE CAPITAL
 
-\- INVESTIMENTOS
+4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
@@ -263,13 +263,13 @@ Diversos 251,00 951,00
 
 **5 - DEPARTAMENTO DE EDUCAÇÃO FÍSICA E DESPORTOS**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista 798,30 798,30
 
@@ -277,35 +277,35 @@ Diversos 251,00 951,00
 
 3.1.2.14 - Material desportivo 33,25
 
-Material de limpeza, higiene e para toilette 67,27 100,52
+3.1.2.16- Material de limpeza, higiene e para toilette 67,27 100,52
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.3.0 - EQUIPAMENTOS E INSTALÇÕES
 
-\- Aparelhos de medição e reprodução de som 560,00 560,00
+4.1.3.1 - Aparelhos de medição e reprodução de som 560,00 560,00
 
-\- MATERIAL PERMANENTE
+4.1.4.0 - MATERIAL PERMANENTE
 
 4.1.4.21 - Diversos 625,00 625,00 2.083,82
 
 **4.2 - DIVISÃO DO ENSINO PRIMÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista 2.631,20 2.631,20
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.6 - Serviços de impressão e encadernação 1.800,00
 
-\- Alimentação e hospedagem 2.500,00
+3.1.3.8 - Alimentação e hospedagem 2.500,00
 
 3.1.3.15 - Diversos 350,00 4.650,00
 
@@ -315,41 +315,41 @@ Material de limpeza, higiene e para toilette 67,27 100,52
 
 3.1.4.14- Diversos 500,00 2.000,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Máquinas para escritório 487,50
+4.1.4.9 - Máquinas para escritório 487,50
 
 4.1.4.11- Máquinas copiadoras 250,00
 
-Diversos 300,00 1.037,50 10.318,70
+4.1.4.21- Diversos 300,00 1.037,50 10.318,70
 
 **4.3 - DIVISÃO DO ENSINO MÉDIO**
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista 106,90 106,90
 
-Diversos 700,00 700,00
+3.1.2.26- Diversos 700,00 700,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.2.15- Diversos 800,00 800,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
-\- OBRAS PÚBLICAS
+4.1.1.0 - OBRAS PÚBLICAS
 
 4.1.1.2 - Início de Obras
 
@@ -357,37 +357,37 @@ b) Para construção do muro da Escola Normal de Rio Branco 6.000,00 6.000,00 7.
 
 **6 - DEPARTAMENTO DE CULTURA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 05 - Salário de contratados sob o regime de legislação trabalhista 2.243,60 2.243,60
 
 3.1.2.0 - MATERIAL DE CONSUMO
 
-Diversos 126,00 126,00
+3.1.2.26- Diversos 126,00 126,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-\- Assinatura de órgãos oficiais, periódicas e recortes 300,00
+3.1.3.4 - Assinatura de órgãos oficiais, periódicas e recortes 300,00
 
 3.1.3.6 - Serviço de impressão e encadernação 500,00 800,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Aparelhos eletrodomésticos 465,00
+4.1.4.1 - Aparelhos eletrodomésticos 465,00
 
 4.1.4.9 - Máquinas para escritório 1.200,00
 
-Máquinas copiadoras 1.258,56 2.923,56 6.093,16
+4.1.4.11- Máquinas copiadoras 1.258,56 2.923,56 6.093,16
 
 TOTAL CR$ 33.374,38
 
@@ -395,13 +395,13 @@ TOTAL CR$ 33.374,38
 
 **3.1- TRIBUNAL DE JUSTIÇA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 01 - vencimentos dos cargos de provimento efetivo 82.000,00
 
@@ -413,28 +413,26 @@ TOTAL CR$ 33.374,38
 
 20 - Substituição 8.324,00 140.775,80
 
-\- MATERIAL DE CONSUMO
+3.1.2.0 - MATERIAL DE CONSUMO
 
 3.1.2.9 - Combustíveis e lubrificantes 2.500,00 2.500,00
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.2 - Acondicionamento de encomendas e cargas 4.000,00
 
-\- Serviço de impressão e encadernação 2.184,04
+3.1.3.6 - Serviço de impressão e encadernação 2.184,04
 
 3.1.3.8 - Alimentação e hospedagem 3.000,00 9.184,04
 
-\- ENCARGOS DIVERSOS
+3.1.4.0 - ENCARGOS DIVERSOS
 
 3.1.4.4 - Despesas miúdas de pronto pagamento 1.000,00
 
-\- Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens, prêmios, condecorações e medalhas 5.000,00
+3.1.4.7 - Congressos, conferências, feiras, festivais, festejos populares e outros certames; recepções, homenagens, prêmios, condecorações e medalhas 5.000,00
 
-Seleção e aperfeiçoamento de pessoal 3.000,00 9.000,00
+3.1.4.10- Seleção e aperfeiçoamento de pessoal 3.000,00 9.000,00
 
 TOTAL 161.459,84
 
 TOTAL GERAL 194.834,22
-
-SEITE \\\*Arabisch 8

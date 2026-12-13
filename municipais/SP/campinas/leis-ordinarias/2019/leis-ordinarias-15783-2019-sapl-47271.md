@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47271"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47271/47271_texto_integral.pdf"
 sha256_fonte: "60e8d704caa7e912514c41cf64f59d6aaf20201509e37934c5fff92a971ca3ef"
-sha256_texto: "56210ad08f7487944cf0400524e323ea9503ca95a4ebb0f243c157a9455f0e88"
+sha256_texto: "60f49c77fecc1381b3e4bbdccab13b2a78bd3dd635ac02753a45b803c5b25526"
 baixado_em: "2026-10-21"
 ---
 
@@ -367,7 +367,7 @@ II - parcelamento: formalizado no período de 60 (sessenta) dias contados da dat
 
 **§ 6º** No caso previsto no § 4º, a data final dos prazos de que trata o caput deste artigo será a data constante da senha de agendamento prevista para o correspondente atendimento.
 
-**§ 7º** A formalização do parcelamento e a emissão de guia à vista, por meio dos canais eletrônicos específicos disponibilizados pela Administração Tributária, dentro dos prazos estabelecidos nos incisos I e II do caput deste artigo é de responsabilidade do devedor, sendo que eventual indisponibilidade técnica na data- limite não prorroga, em nenhuma hipótese, os prazos previstos neste artigo.
+**§ 7º** A formalização do parcelamento e a emissão de guia à vista, por meio dos canais eletrônicos específicos disponibilizados pela Administração Tributária, dentro dos prazos estabelecidos nos incisos I e II do caput deste artigo é de responsabilidade do devedor, sendo que eventual indisponibilidade técnica na data-limite não prorroga, em nenhuma hipótese, os prazos previstos neste artigo.
 
 **Art. 23.** Para aplicação dos dispositivos desta Lei, consideram-se leis anteriores de concessão de benefícios ou programas de regularização fiscal:
 

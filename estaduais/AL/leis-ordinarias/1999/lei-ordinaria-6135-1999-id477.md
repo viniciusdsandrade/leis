@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6135"
 data: 1999-12-30
-ementa: "DISPÕE, NOS TERMOS DO ARTIGO 176, § 1º, DA CONSTITUIÇÃO ESTADUAL, SOBRE O PLANO PLURIANUAL DO ESTADO PARA O QUADRIÊNIO 2000&#8211;2003 E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE, NOS TERMOS DO ARTIGO 176, § 1º, DA CONSTITUIÇÃO ESTADUAL, SOBRE O PLANO PLURIANUAL DO ESTADO PARA O QUADRIÊNIO 2000–2003 E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/477"

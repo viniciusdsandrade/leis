@@ -81,7 +81,7 @@ Resumo do Projeto: O projeto Protetores da Floresta 2 \_ O Clima em Alerta reali
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-269328 - EspetÃ¡culo Junina Origem Matuta
+269328 - Espetáculo Junina Origem Matuta
 
 TRILHAS ASSESSORIA EM PROJETOS CULTURAIS LTDA
 
@@ -99,7 +99,7 @@ Resumo do Projeto: O projeto consiste na produção e apresentação do espetác
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-269329 - Festival Multicultural Rose Gaertner - OcupaÃ§Ã£o Cultural do Teatro Carlos Gomes
+269329 - Festival Multicultural Rose Gaertner - Ocupação Cultural do Teatro Carlos Gomes
 
 ASSOCIACAO DRAMATICO MUSICAL CARLOS GOMES
 
@@ -225,7 +225,7 @@ Resumo do Projeto: O projeto pretende misturar atividades, apresentando presenci
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
-269336 - FESTIVAL INTERNACIONAL DE MÃSICA DE SOROCABA
+269336 - FESTIVAL INTERNACIONAL DE MÚSICA DE SOROCABA
 
 ASSOCIACAO DE EVENTOS CULTURAIS - ASSEC
 
@@ -599,7 +599,7 @@ Valor Aprovado: R$ 498.617,35
 
 Prazo de Captação: 20/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto "Diogo Cunha  Encontros com Mestres do Samba" realizará uma circulação de apresentações musicais de samba de raiz, promovendo encontros entre Diogo Cunha e mestres sambistas. As apresentações serão realizadas nas cidades do Rio de Janeiro, Brasília, Cuiabá, Porto Alegre e Florianópolis, valorizando repertórios e trajetórias de importantes referências do gênero.
+Resumo do Projeto: O projeto "Diogo Cunha — Encontros com Mestres do Samba" realizará uma circulação de apresentações musicais de samba de raiz, promovendo encontros entre Diogo Cunha e mestres sambistas. As apresentações serão realizadas nas cidades do Rio de Janeiro, Brasília, Cuiabá, Porto Alegre e Florianópolis, valorizando repertórios e trajetórias de importantes referências do gênero.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -621,7 +621,7 @@ Resumo do Projeto: Este projeto consiste na realização da gravação de um DVD
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-269354 - CARNAVAL OLÃMPIA - EDIÃÃO 2027
+269354 - CARNAVAL OLÍMPIA - EDIÇÃO 2027
 
 MARIA FERNANDA DOS SANTOS FACHINETTI
 
@@ -689,7 +689,7 @@ Valor Aprovado: R$ 405.583,20
 
 Prazo de Captação: 20/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto propõe a gravação do albúm e execução da suíte orquestral "O Alquimista", de G. F. Handel, pela Seconda Prattica Coro e Orquestra  inédita no Brasil , articulando formação de público e registro fonográfico. Serão realizados concertos gratuitos e oficinas de apreciação musical em escolas públicas. As oficinas focarão na escuta ativa e nos elementos básicos da música (melodia, harmonia e ritmo). O registro será disponibilizado gratuitamente em plataformas de streaming por 1 ano, acompanhado da distribuição física de um encarte impresso com QR Code de acesso às faixas, promovendo a democratização do acesso e a formação cultural.
+Resumo do Projeto: O projeto propõe a gravação do albúm e execução da suíte orquestral "O Alquimista", de G. F. Handel, pela Seconda Prattica Coro e Orquestra — inédita no Brasil —, articulando formação de público e registro fonográfico. Serão realizados concertos gratuitos e oficinas de apreciação musical em escolas públicas. As oficinas focarão na escuta ativa e nos elementos básicos da música (melodia, harmonia e ritmo). O registro será disponibilizado gratuitamente em plataformas de streaming por 1 ano, acompanhado da distribuição física de um encarte impresso com QR Code de acesso às faixas, promovendo a democratização do acesso e a formação cultural.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -747,7 +747,7 @@ Resumo do Projeto: Realizar a vigésima terceira edição da Oficina de Choro de
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
-269362 - 1Âº Congresso Nacional de MÃºsica do PiauÃ
+269362 - 1º Congresso Nacional de Música do PiauÃ
 
 BOHN LTDA
 
@@ -1049,7 +1049,7 @@ Valor Aprovado: R$ 337.265,50
 
 Prazo de Captação: 20/10/2026 à 31/12/2026
 
-Resumo do Projeto: O projeto propõe a criação de cinco murais artísticos, um em cada município do Sudoeste do Paraná: Chopinzinho, Dois Vizinhos, Coronel Vivida, Francisco Beltrão e Itapejara dOeste, totalizando aproximadamente 350 m² de intervenções em paredes e fachadas de ampla visibilidade, retratando espécies da fauna regional. Durante a execução dos murais, será realizada exposição itinerante no ArtTruck com a mostra "Vizinhos Invisíveis", composta por 13 (treze) obras, além da produção de websérie documental e de evento de encerramento com exposição, exibição da websérie e cine-debate sobre consciência ambiental. Como contrapartida social, serão realizadas oficinas gratuitas de desenho e pintura nos municípios participantes.
+Resumo do Projeto: O projeto propõe a criação de cinco murais artísticos, um em cada município do Sudoeste do Paraná: Chopinzinho, Dois Vizinhos, Coronel Vivida, Francisco Beltrão e Itapejara d’Oeste, totalizando aproximadamente 350 m² de intervenções em paredes e fachadas de ampla visibilidade, retratando espécies da fauna regional. Durante a execução dos murais, será realizada exposição itinerante no ArtTruck com a mostra "Vizinhos Invisíveis", composta por 13 (treze) obras, além da produção de websérie documental e de evento de encerramento com exposição, exibição da websérie e cine-debate sobre consciência ambiental. Como contrapartida social, serão realizadas oficinas gratuitas de desenho e pintura nos municípios participantes.
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 

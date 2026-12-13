@@ -253,7 +253,7 @@ ID - Assistente Social - exige formação superior em Assistência Social, com o
 
 a) Proceder a entrevistas com os adolescentes recém- chegados~
 
-b) Proceder a estudo de caso da situação sócio- econômica do adolescente e sua familia~
+b) Proceder a estudo de caso da situação sócio-econômica do adolescente e sua familia~
 
 c) Desenvolver, em conjunto com profissionais das áreas médica, odontológica~ psicológica e outras, estudo e acompanhamento de casos de natureza social ~
 
@@ -323,7 +323,7 @@ VI - Economista - exige, para seu provimento, Curso Superior em Economia, com o 
 
 a) Participar da elaboração do orçamento anual, bem como acompanhá-lo;
 
-b) Elaborar pareceres sobre assuntos econômico- financeiros;
+b) Elaborar pareceres sobre assuntos econômico-financeiros;
 
 c) Elaborar análises estatfsticas;
 

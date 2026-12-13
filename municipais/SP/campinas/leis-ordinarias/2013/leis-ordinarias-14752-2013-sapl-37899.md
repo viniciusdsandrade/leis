@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/37899"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37899/37899_texto_integral.pdf"
 sha256_fonte: "724739ebacc98ca30dd3694327dbf7bd2de1826faf97d23663c5ba1bc111d816"
-sha256_texto: "17a922ece40a4b4d8fa4d3381a9e1f8892a50926b0be4194f03b8d8e31fb1ada"
+sha256_texto: "bb7df40085cf03d0dac9cc880989e8447c8ed9361ef2955d112098cd01c80f41"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** São consideradas atividades ou operações insalubres aquelas que, por sua natureza, condições ou métodos de trabalho, exponham o servidor a agentes nocivos à saúde, acima dos limites de tolerância fixados e também em razão da natureza, da intensidade do agente e do tempo de exposição aos seus efeitos.
 
-**Art. 2º** A Prefeitura Municipal tomará por base o quadro de atividades e operações insalubres definidas na Norma Regulamentadora nº 15 e especifi cadas em seus Anexos 1, 2, 3, 5, 7, 8, 11, 12, 13 e 14, estabelecidos pela Portaria 3.214, de 08 de junho de 1978, do Ministério do Trabalho.
+**Art. 2º** A Prefeitura Municipal tomará por base o quadro de atividades e operações insalubres definidas na Norma Regulamentadora nº 15 e especificadas em seus Anexos 1, 2, 3, 5, 7, 8, 11, 12, 13 e 14, estabelecidos pela Portaria 3.214, de 08 de junho de 1978, do Ministério do Trabalho.
 
 **Art. 3º** As condições de insalubridade serão consideradas de grau máximo, grau médio e grau mínimo, de acordo com o estabelecido na Norma Regulamentadora nº 15 e seus
 
@@ -101,15 +101,15 @@ II - com a utilização de equipamento de proteção individual.
 
 **§ 2º** A chefia imediata do servidor deverá comunicar a Secretaria Municipal de Recursos Humanos para análise e atualização do sistema, quando ocorrer a transferência de servidor de atividade ou área de trabalho insalubre ou perigosa para outra sobre a qual não incida o adicional de insalubridade ou periculosidade.
 
-**§ 3º** É de competência da chefi a imediata orientar os servidores quanto ao requerimento e preenchimento dos formulários de caracterização de atividades insalubres ou perigosas, bem como ratifi car as informações prestadas.
+**§ 3º** É de competência da chefia imediata orientar os servidores quanto ao requerimento e preenchimento dos formulários de caracterização de atividades insalubres ou perigosas, bem como ratificar as informações prestadas.
 
 **§ 4º** É de competência do servidor, após concordância da chefia imediata, solicitar a avaliação de caracterização de suas atividades como insalubres ou perigosas através de formulários específicos.
 
-**Art. 18.** Serão adotadas as medidas administrativas de responsabilização das autoridades que concederem ou autorizarem o pagamento dos adicionais em desacordo com a legislação vigente, bem como dos servidores e chefi as que, por omissão ou informações incorretas, contribuírem para o pagamento indevido dos adicionais.
+**Art. 18.** Serão adotadas as medidas administrativas de responsabilização das autoridades que concederem ou autorizarem o pagamento dos adicionais em desacordo com a legislação vigente, bem como dos servidores e chefias que, por omissão ou informações incorretas, contribuírem para o pagamento indevido dos adicionais.
 
 **Art. 19.** Cabe ao profissional competente da área em Saúde e Segurança do Trabalho do Departamento de Promoção à Saúde do Servidor, da Secretaria Municipal de Recursos Humanos, através de perícia, a emissão de laudo técnico que caracterize, classifique ou delimite as atividades insalubres ou perigosas nos vários ambientes de trabalho da Prefeitura Municipal de Campinas.
 
-**§ 1º** Entende-se por profi ssional competente para avaliação da exposição e da emissão do laudo técnico previsto no caput deste artigo, o servidor ocupante de cargo público de engenheiro ou arquiteto, com especialização em Engenharia de Segurança do Trabalho, ou servidor ocupante de cargo público de Médico com especialização em Medicina do Trabalho.
+**§ 1º** Entende-se por profissional competente para avaliação da exposição e da emissão do laudo técnico previsto no caput deste artigo, o servidor ocupante de cargo público de engenheiro ou arquiteto, com especialização em Engenharia de Segurança do Trabalho, ou servidor ocupante de cargo público de Médico com especialização em Medicina do Trabalho.
 
 **§ 2º** O laudo para a concessão de adicionais ao servidor deverá ser refeito sempre que houver alteração dos riscos presentes em virtude de mudança de local de trabalho ou de suas atividades laborais.
 

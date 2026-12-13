@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4406"
 data: 2016-12-13
-ementa: "ESTABELECE A POLÍTICA ESTADUAL DE REGULARIZAÇÃO, DISPÕE SOBRE O CADASTRO AMBIENTAL RURAL &#8211; CAR, O SISTEMA DE CADASTRO AMBIENTAL RURAL &#8211; SICAR-AM, O PROGRAMA DE REGULARIZAÇÃO AMBIENTAL &#8211; PRA, NO ESTADO DO AMAZONAS. (REPRODUZIDA NO D.O.E. EDIÇÃO N. 33.439, DE 9.1.17)"
+ementa: "ESTABELECE A POLÍTICA ESTADUAL DE REGULARIZAÇÃO, DISPÕE SOBRE O CADASTRO AMBIENTAL RURAL – CAR, O SISTEMA DE CADASTRO AMBIENTAL RURAL – SICAR-AM, O PROGRAMA DE REGULARIZAÇÃO AMBIENTAL – PRA, NO ESTADO DO AMAZONAS. (REPRODUZIDA NO D.O.E. EDIÇÃO N. 33.439, DE 9.1.17)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.431"
 fonte: "https://sapl.al.am.leg.br/norma/9657"
@@ -191,7 +191,7 @@ III - interrompe a suspensão mencionada no caput deste artigo e sujeita o compr
 
 **Art. 20.** As medidas corretivas para recuperação das Áreas de Preservação Permanente dar-se-ão pela condução da regeneração natural, plantio, enriquecimento florestal preferencialmente com espécies nativas, seguindo critérios técnicos que melhor atendam o cumprimento da função ambiental dessas áreas e observado o disposto em regulamento específico.
 
-**Art. 21.** Nas áreas de ocupação antrópica consolidada em área urbana fica assegurado o uso alternativo do solo previsto no inciso VI, do artigo 3.º, da Lei Federal n. 12.651, de 25 de maio de 2012, respeitadas as Áreas de Preservação Permanente, observando- se o processo de adequação e os limites previstos na Resolução CONAMA n. 369, de 28 de março de 2006.
+**Art. 21.** Nas áreas de ocupação antrópica consolidada em área urbana fica assegurado o uso alternativo do solo previsto no inciso VI, do artigo 3.º, da Lei Federal n. 12.651, de 25 de maio de 2012, respeitadas as Áreas de Preservação Permanente, observando-se o processo de adequação e os limites previstos na Resolução CONAMA n. 369, de 28 de março de 2006.
 
 **Art. 22.** Respeitada a manutenção da vegetação das Áreas de Preservação Permanente, as praias formadas ao longo dos rios no Estado do Amazonas são bens públicos de uso comum do povo, sendo assegurado, sempre, livre e franco acesso a elas, em qualquer direção e sentido, ressalvadas as competências da União para definição de áreas de interesse de segurança nacional ou as inclusões em áreas protegidas por legislação específica.
 

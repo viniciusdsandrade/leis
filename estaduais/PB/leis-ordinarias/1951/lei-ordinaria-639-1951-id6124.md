@@ -23,6 +23,6 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta �
 
 **Art. 1°** - Fica o Governo do Estado autor1- zado a abrir o crédito especial que se fizer necessário para o atendimento do que dispõe a Lei n° 562, de 5 de outubro de 1 951.
 
-**Art. 2°** - Esta Lei entrara em vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1 951; 63ª da Proclamação da Re pública.
+**Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1 951; 63ª da Proclamação da Re pública.
 
 Publicado no DIÁRIO OFICIAL deste data. SECEETARIA DO CO VENTO, 1°-DeZEbrO-1851

@@ -21,11 +21,11 @@ Reconhece de Utilidade Pública o Instituto Comunitário Cidade de Bayeux (ICCB)
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública o Ins- tituto Comunitário Cidade de Bayeux, com sede provisória à Av. Liber- dade nQ 4140-A Centro.
+Art. lQ - Fica reconhecida de Utilidade Pública o Instituto Comunitário Cidade de Bayeux, com sede provisória à Av. Liberdade nQ 4140-A Centro.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 30 de novembro de 1990; 102Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de novembro de 1990; 102Q da Proclamação da República.
 
 r\_\_\_ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

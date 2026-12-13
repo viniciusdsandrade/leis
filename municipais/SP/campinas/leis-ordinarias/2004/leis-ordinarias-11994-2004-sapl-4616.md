@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4616"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4616/4616_texto_integral.pdf"
 sha256_fonte: "25c3c05201c5d3f5425821e67b2521a3998fe436df69f4c5ac277962a4a22f6e"
-sha256_texto: "9765444070266df54618b9be68ea14d7bca7ff8ccaf263a1ffa59c9e71206c36"
+sha256_texto: "4fab51673ad73452a98fe205c3ea79cf1ff0dc558bee3e64eeb3205075497fe2"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.994 DE 14 DE JUNHO DE 2004 DENOMINA PRAÇA ROSA DA CONCEIÇÃO RAIZE
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Rosa da Conceição Raizer Toledo, as praças sem designação da Vila Bourbon e do Jd. Ana Luiza no Distrito de Sousas, centralizada no cruzamento da Av. Dr. Antonio Carlos Couto de Barros e R. Paula Crepaldi Valério.
+**Art. 1º** - Fica denominada Praça Rosa da Conceição Raizer Toledo, as praças sem designação da Vila Bourbon e do Jd. Ana Luiza no Distrito de Sousas, centralizada no cruzamento da Av. Dr. Antonio Carlos Couto de Barros e R. Paula Crepaldi Valério.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 14 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/08/4963 Autoria: Vereador Paulo Bufalo
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 14 de junho de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/08/4963 Autoria: Vereador Paulo Bufalo

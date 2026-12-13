@@ -17,19 +17,19 @@ li GOVERNO DA PARAÍBA
 
 LEI N.º 5.779 , de 13 de agosto de 19 93
 
-Reajusta os vencimentos dos Servido- res Auxiliares do Ministério Público e dá outras providências .
+Reajusta os vencimentos dos Servidores Auxiliares do Ministério Público e dá outras providências .
 
 O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os valores dos vencimentos básicos dos cargos de ~ovimento efetivo dos Serviços Auxiliares do Ministé- rio Público ~icam reajustados para os valores constantes do Anexo desta Lei.
+Art. lQ - Os valores dos vencimentos básicos dos cargos de ~ovimento efetivo dos Serviços Auxiliares do Ministério Público ~icam reajustados para os valores constantes do Anexo desta Lei.
 
 lQ - O benefício de que trata o Art. SQ da Lei § nQ 5.700, de 07 de janeiro de 1993 é mantido, aplicado o índice de um inteiro para os cargos constantes no Anexo I da referida Lei.
 
-2Q - Fica mantido o valor pecuniário § acrescen- tando aos vencimentos dos servidores de que trata o caput deste artigo.
+2Q - Fica mantido o valor pecuniário § acrescentando aos vencimentos dos servidores de que trata o caput deste artigo.
 
-Art. 2Q - Os vencimentos básicos dos cargos de pr~ vimento em comissão ficam reajustados em oitenta e cinco por cen- to (85%) de seus valores atuais, aplicados em duas parcelas nos meses de julho e agosto do corrente ano.
+Art. 2Q - Os vencimentos básicos dos cargos de pr~ vimento em comissão ficam reajustados em oitenta e cinco por cento (85%) de seus valores atuais, aplicados em duas parcelas nos meses de julho e agosto do corrente ano.
 
-Art. 3Q - O disposto nesta Lei estende-se aos pro- ventos e pensões na forma dos §§ 3Q e 4Q do Art. 34 da Constitui- ção do Estado.
+Art. 3Q - O disposto nesta Lei estende-se aos proventos e pensões na forma dos §§ 3Q e 4Q do Art. 34 da Constituição do Estado.
 
 CAE/nvs
 
@@ -39,15 +39,15 @@ i0 CJ:S .··;- '/.l.~01. :\_,.-.\_\_;. .-:.·\:
 
 -02-
 
-Art. 4Q - As despesas resultantes da pr~ sente Lei correrão à conta de recursos próprios consignados no orçamento em favor do Ministério Público, suplementado , se ne- cessário, nos termos da legislação em vigor.
+Art. 4Q - As despesas resultantes da pr~ sente Lei correrão à conta de recursos próprios consignados no orçamento em favor do Ministério Público, suplementado , se necessário, nos termos da legislação em vigor.
 
-Art. 5Q - Esta Lei entra em vigor na da- ta de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
+Art. 5Q - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
 
 Art. 6Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 13 de agosto de 1993; 105Q da Proclamação da República.
 
-~<.­ ctcERO DE GOVERNADOR EM E RC!CIO
+~<.- ctcERO DE GOVERNADOR EM E RC!CIO
 
 -03-
 

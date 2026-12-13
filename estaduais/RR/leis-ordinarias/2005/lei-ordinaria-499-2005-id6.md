@@ -603,7 +603,7 @@ XI - viabilizar a produção e distribuição de medicamentos;
 
 XII - integrar-se com Entidades públicas e privadas, visando articular a atuação e aplicação de recursos destinados à saúde pública do Estado;
 
-XIII - manter planos e programas, para efetivação da assistência médico- hospitalar;
+XIII - manter planos e programas, para efetivação da assistência médico-hospitalar;
 
 XIV - exercer outras atividades correlatas.
 

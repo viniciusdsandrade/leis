@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riobonitodoiguacu.pr.leg.br/norma/1258"
 fonte_texto: "https://sapl.riobonitodoiguacu.pr.leg.br/media/sapl/public/normajuridica/2022/1258/lei_organica.pdf"
 sha256_fonte: "19052d0213f90b5b050000fcdc20789fa690352faec27b54fc163eb041d5721d"
-sha256_texto: "1fdd913ba8b479dddd49d6bfdb5bcc2fa50dd6353d9b14f7ba714c4eb3e79aba"
+sha256_texto: "a17e899cba54c8030e42d6480ed12654f1ac99f563726c128f5e8508f9b4f9f6"
 baixado_em: "2026-10-15"
 ---
 
@@ -395,7 +395,7 @@ III – a disciplina da representação contra o exercício negligente ou abusiv
 
 **§ 6º** As pessoas jurídicas de direito público e as de direito privado, prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
 
-**§ 7º** Os vencimentos dos servidores municipais devem ser pagos até o último dia do mês vencido, corrigindo- se os seus valores, se tal prazo for ultrapassado.
+**§ 7º** Os vencimentos dos servidores municipais devem ser pagos até o último dia do mês vencido, corrigindo-se os seus valores, se tal prazo for ultrapassado.
 
 **§ 8º** A sonegação e o fornecimento incompleto ou incorreto ou a demora na prestação de informações públicas importam em responsabilidade, punível na forma da lei.
 
@@ -931,7 +931,7 @@ II – por renúncia formalizada.
 
 **Art. 50.** O Vereador poderá licenciar-se:
 
-I – por motivo de doença, devidamente comprovada, sem prejuízo de sua remuneração, na primeira quinzena subseqüente ao pedido de afastamento, após este período, o mesmo deverá encaminhar pedido de auxílio- doença ao INSS.
+I – por motivo de doença, devidamente comprovada, sem prejuízo de sua remuneração, na primeira quinzena subseqüente ao pedido de afastamento, após este período, o mesmo deverá encaminhar pedido de auxílio-doença ao INSS.
 
 II – para tratar de interesse particular, por prazo não superior a 180 (cento e oitenta) dias por Sessão Legislativa, sem remuneração.
 
@@ -1175,7 +1175,7 @@ II – efetuar diligências às repartições públicas do Município.
 
 **§ 1º** Não prestado os esclarecimentos, ou considerados estes insuficientes, a Comissão solicitará ao Tribunal de Contas do Estado pronunciamento conclusivo sobre a matéria.
 
-**§ 2º** Entendendo o Tribunal ser irregular o ato praticado, proporá à Câmara as medidas político- administrativas, sem prejuízo de sua apreciação pelo Poder Judiciário.
+**§ 2º** Entendendo o Tribunal ser irregular o ato praticado, proporá à Câmara as medidas político-administrativas, sem prejuízo de sua apreciação pelo Poder Judiciário.
 
 ##### Seção IX Do Controle da Constitucionalidade
 

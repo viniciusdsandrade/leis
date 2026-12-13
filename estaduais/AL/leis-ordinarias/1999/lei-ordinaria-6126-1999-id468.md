@@ -313,7 +313,7 @@ I – COORDENADORIA DE OBRAS, incumbida de:
 
 a) Elaborar termos de referencia e demais documentos necessários a promoção de estudos e projetos de infra-estrutura hídrica, bem como a execução de obras e serviços;
 
-b) Fiscalizar a execução de estudos e projetos relativos a obras e serviços de infra- estrutura hídrica;
+b) Fiscalizar a execução de estudos e projetos relativos a obras e serviços de infra-estrutura hídrica;
 
 c) Analisar e emitir parecer sobre estudos e projetos relativos a obras e serviços de infra-estrutura hídrica, para fins de seu recebimento provisório ou definitivo;
 
@@ -323,7 +323,7 @@ e) Acompanhar a implantação da política estadual de infra-estrutura hídrica;
 
 f) Acompanhar a execução do Plano Estadual de Recursos Hídricos;
 
-g) Propor normas técnicas referentes à execução de obras e serviços de infra- estrutura hídrica;
+g) Propor normas técnicas referentes à execução de obras e serviços de infra-estrutura hídrica;
 
 h) Acompanhar e controlar o cumprimento dos cronogramas físico e financeiro das obras e serviços de infra-estrutura hídrica realizados por execução direta ou indireta;
 
@@ -343,7 +343,7 @@ m) Supervisionar e fiscalizar as seguintes atividades, realizadas por execução
 
 n) Acompanhar a execução do Plano Estadual de Recursos Hídricos;
 
-o) Propor normas técnicas referentes à execução de obras e serviços de infra- estrutura hídrica;
+o) Propor normas técnicas referentes à execução de obras e serviços de infra-estrutura hídrica;
 
 p) Acompanhar e controlar o cumprimento dos cronogramas físico e financeiro das obras e serviços de infra-estrutura hídrica realizados por execução direta ou indireta;
 

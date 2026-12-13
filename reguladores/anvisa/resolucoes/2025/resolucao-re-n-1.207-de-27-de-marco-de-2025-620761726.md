@@ -200,7 +200,7 @@ EXPRESS SISTEMA DE STENT PERIFERICO
 
 80236 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração/inclusão de indicação de uso, modo de uso, contraindicações, eventos adversos, advertências ou precauções / 0898355249
 
-EndoVive Kit de Substituição de Balão Standard - Sonda Reta
+EndoVive™ Kit de Substituição de Balão Standard - Sonda Reta
 
 25351.758218/2014-45 / 10341350838
 
@@ -1100,7 +1100,7 @@ Controle Rap/Tac/CsA
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Aveir Leadless Pacemaker System
+Aveir™ Leadless Pacemaker System
 
 25351.383873/2024-73 / 10332340501
 
@@ -1190,7 +1190,7 @@ CATETER BALÃO DE DILATAÇÃO PTCA HOPER
 
 8032 - MATERIAL - Revalidação de Registro de Família / 1705838243
 
-INNO-LIA HCV Score &lt;20T,CE> (80538)
+INNO-LIA™ HCV Score &lt;20T,CE> (80538)
 
 25351.631260/2020-24 / 80102512528
 

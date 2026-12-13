@@ -21,7 +21,7 @@ LEI N.° 3.519 , de 21 de de 1968 fevereiro Reconhece de utilidade pública a Es
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - Fica reconhecida de utilidade pública, a Escola Nor- mal Silveira Dantas, com sede na cidade de Teixeira, Istado da Paraíba.
+**Art. 10** - Fica reconhecida de utilidade pública, a Escola Normal Silveira Dantas, com sede na cidade de Teixeira, Istado da Paraíba.
 
 **Art. 20** - Ista Lei entrará em vigor, a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Covêro do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1968;800 da Proclamação da República.
 

@@ -121,7 +121,7 @@ a) Diretoria Administrativa, integrada por:
 
 ##### SEÇÃO I DO CONSELHO SUPERIOR
 
-**Art. 5º** O Conselho Superior será presidido pelo Presidente da FAPEAL e compor- se-á de 11 (onze) membros, sendo membro nato o Secretário Estadual de Ciência, Tecnologia e Educação Superior, e 10 (dez) membros escolhidos pelo Governador do Estado, com a seguinte composição:
+**Art. 5º** O Conselho Superior será presidido pelo Presidente da FAPEAL e compor-se-á de 11 (onze) membros, sendo membro nato o Secretário Estadual de Ciência, Tecnologia e Educação Superior, e 10 (dez) membros escolhidos pelo Governador do Estado, com a seguinte composição:
 
 I – 04 (quatro) membros escolhidos dentre pessoas com reconhecida experiência e atuação nas áreas a seguir especificadas:
 

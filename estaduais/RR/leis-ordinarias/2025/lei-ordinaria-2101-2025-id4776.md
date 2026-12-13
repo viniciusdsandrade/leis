@@ -21,9 +21,9 @@ Dispõe sobre a divulgação dos números para denúncia de violência doméstic
 
 O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** CAER - Companhia de Águas e Esgotos de Roraima - ﬁca obrigada a divulgar, em suas faturas de consumo, os números de emergência para casos de ocorrência de violência doméstica e familiar.
+**Art. 1º** CAER - Companhia de Águas e Esgotos de Roraima - fica obrigada a divulgar, em suas faturas de consumo, os números de emergência para casos de ocorrência de violência doméstica e familiar.
 
-**Parágrafo único.** Para os efeitos desta Lei, conﬁgura violência doméstica e familiar qualquer ação ou omissão que cause morte, lesão, sofrimento físico, sexual ou psicológico, dano moral ou patrimonial contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência.
+**Parágrafo único.** Para os efeitos desta Lei, configura violência doméstica e familiar qualquer ação ou omissão que cause morte, lesão, sofrimento físico, sexual ou psicológico, dano moral ou patrimonial contra mulheres, crianças, adolescentes, idosos e pessoas com deficiência.
 
 **Art. 2º** O Poder Executivo regulamentará esta Lei.
 

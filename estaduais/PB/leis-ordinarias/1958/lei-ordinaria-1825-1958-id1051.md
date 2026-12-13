@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Paço saber que o loder Legislativo decreta 
 
 **Art. 2º** - Vao classificados:
 
-a) No padrão 2-8 os carros de Desembar ador do Tribu- nal de Justiça e Frocurador Geral do Estado;
+a) No padrão 2-8 os carros de Desembar ador do Tribunal de Justiça e Frocurador Geral do Estado;
 
 b) No padrão 2-7 o cargo de Sub-Procurador Geral do Es tado;
 
@@ -37,7 +37,7 @@ ALO LJI.C. ADL " 13/ g
 
 do Istado;
 
-e) No radrao Z-4 os cargos de Juiz de Direito de 2ª entrancia, Promotor ublico de 3ª entrância e Procurador do Do- mínio do Istado;
+e) No radrao Z-4 os cargos de Juiz de Direito de 2ª entrancia, Promotor ublico de 3ª entrância e Procurador do Domínio do Istado;
 
 f) No adrão Z-2 os cargos de Juiz de Direito de 10 entrância e Promotor Fúblico de 2ª entrância. irt. 3º - Os vencimentos fixados nesta Lei e as cor respondentes percentagens e frutificações por tempo de serviço sorão devidos a partir de 1º de setembro de 1958.
 
@@ -49,8 +49,8 @@ f) No adrão Z-2 os cargos de Juiz de Direito de 10 entrância e Promotor Fúbli
 
 VEIO PARCIAI No exercício da competencia que ne é atribuida pelo
 
-art. 52, II, da Constituição Istadual e na forma do art. 33, § 19 da Lei Marna do Estado, aponho meu veto parcial ao decreto / legislativo originário do projeto de lei nº 97/58, que aument a vendimentos dos cargos da l'agistratura e do Ministerio Publico e dá outras providências, pelas razõos que juctifico: No art. 2º, letra 9, veto a expressão "Consultor Ju rídico do Estado", O cargo de Consultor Juridico do Estalo , criado pelo decreto-lei n° 816, de 9 de maio de 1946, tem sua lotação fixada na Secretaria do Interior e Segurança Pública , através do Decrcto nº 1.319, de 13 de junho de 1958, que regula mentou suas atribuições. Não se inclui nas carreiras da Naris- tratura ou do Ninistério Público, nem àquelas permanece vincula do por qualquer dispositivo de lel. Assim o entenderam os pró- prios desenharradores e juizes autorés do Memorial através do qual solicitou do Governo a Nagistratura o aumento de vencimen tos agora concedido, conforme se verifica do ante-projeto de
+art. 52, II, da Constituição Istadual e na forma do art. 33, § 19 da Lei Marna do Estado, aponho meu veto parcial ao decreto / legislativo originário do projeto de lei nº 97/58, que aument a vendimentos dos cargos da l'agistratura e do Ministerio Publico e dá outras providências, pelas razõos que juctifico: No art. 2º, letra 9, veto a expressão "Consultor Ju rídico do Estado", O cargo de Consultor Juridico do Estalo , criado pelo decreto-lei n° 816, de 9 de maio de 1946, tem sua lotação fixada na Secretaria do Interior e Segurança Pública , através do Decrcto nº 1.319, de 13 de junho de 1958, que regula mentou suas atribuições. Não se inclui nas carreiras da Naris- tratura ou do Ninistério Público, nem àquelas permanece vincula do por qualquer dispositivo de lel. Assim o entenderam os próprios desenharradores e juizes autorés do Memorial através do qual solicitou do Governo a Nagistratura o aumento de vencimen tos agora concedido, conforme se verifica do ante-projeto de
 
-Lei sugerido ao Executivo pelos representantes do Judiciario , onde não foi inserido o cargo de Consultor Jurídico. A classi- ficação dos cargos do Serviço Público Estadual, atualmente em preparo pelo Govêrno, abrangera, entre outros, o mencionado car Eo, tornando-se, portanto, anômala sua inserção na presente / Jei• O voto, nor contrário ao interê me público, do dis- positivo escoina de defeito a Lei de aumento dos vencimentos dos cargos da Maristratura e do Ministério Publico, reduzindo o be
+Lei sugerido ao Executivo pelos representantes do Judiciario , onde não foi inserido o cargo de Consultor Jurídico. A classificação dos cargos do Serviço Público Estadual, atualmente em preparo pelo Govêrno, abrangera, entre outros, o mencionado car Eo, tornando-se, portanto, anômala sua inserção na presente / Jei• O voto, nor contrário ao interê me público, do dispositivo escoina de defeito a Lei de aumento dos vencimentos dos cargos da Maristratura e do Ministério Publico, reduzindo o be
 
-nefício aos limites exatos do que foi pleiteado do Govêrno, pelos seus ilustres representantes. Palácio do Govêrno do Estado da Parcíba, en João Pes- soa, 11 de agosto de 1958, 709 da Proclamação da Repúbitica. цани edio
+nefício aos limites exatos do que foi pleiteado do Govêrno, pelos seus ilustres representantes. Palácio do Govêrno do Estado da Parcíba, en João Pessoa, 11 de agosto de 1958, 709 da Proclamação da Repúbitica. цани edio

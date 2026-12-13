@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica concedido o Título de Cidadão Paraibano ao Médico Severino Bezerra de Carvalho.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, M' 02 de junho de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marcos Lemos Baracuhy ) SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO ( Marcos Ubfratan Guedes Pereira ) SECRETELIO DAS FINANÇAS ( Geraldø Amorim Navarro ) SECRETÁRIO SEGURANÇA POBLICA / DA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, M' 02 de junho de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marcos Lemos Baracuhy ) SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO ( Marcos Ubfratan Guedes Pereira ) SECRETELIO DAS FINANÇAS ( Geraldø Amorim Navarro ) SECRETÁRIO SEGURANÇA POBLICA / DA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Ta 251 06 / 1081 Muedes
 

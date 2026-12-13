@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37909"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37909/37909_texto_integral.pdf"
 sha256_fonte: "f853f455aa5d443b9a6bdde07d09b6459addf675f8d1750c704c2a9d7a149e5e"
-sha256_texto: "10bfc4ecfbe6d5fef6d637d6918e8ca4aa47ad52c4c977811efc23ba84fcc0d0"
+sha256_texto: "f122567c998953fbc395be0ea8399ff4285582c9e9853ec8cb21020b03291421"
 baixado_em: "2026-10-21"
 ---
 
@@ -97,7 +97,7 @@ VI - o valor das comissões ou dos honorários cobrados sobre reembolso de despe
 
 **Art. 10.** Fica acrescido o art. 37-B à Lei n°12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 37-B A Administração Tributária poderá exigir das administradoras de cartões de crédito ou débito a entrega de declaração de operações de cartões de crédito ou débito em estabelecimentos credenciados, prestadores de serviços, localizados no Município de Campinas.
 
-**§ 1º** As administradoras de cartões de crédito ou débito prestarão informações sobre as operações efetuadas com cartões de crédito ou débito, compreendendo os montantes globais por estabelecimento prestador credenciado, fi cando proibida a identificação do tomador de serviço, salvo por decisão judicial, quando se tratar de pessoas naturais.
+**§ 1º** As administradoras de cartões de crédito ou débito prestarão informações sobre as operações efetuadas com cartões de crédito ou débito, compreendendo os montantes globais por estabelecimento prestador credenciado, ficando proibida a identificação do tomador de serviço, salvo por decisão judicial, quando se tratar de pessoas naturais.
 
 **§ 2º** Para os efeitos desta Lei, considera-se administradora de cartões de crédito ou débito, em relação aos estabelecimentos prestadores credenciados, a pessoa jurídica responsável pela administração da rede de estabelecimentos, bem assim pela captura e transmissão das transações dos cartões de crédito ou débito.
 
@@ -105,7 +105,7 @@ VI - o valor das comissões ou dos honorários cobrados sobre reembolso de despe
 
 **Art. 11.** Fica acrescido o art. 37-C à Lei n°12.392, de 20 de outubro de 2005, que passa a vigorar com a seguinte redação: “Art. 37-C A Administração Tributária poderá exigir dos shopping centers, condomínios, loteamentos fechados e das pessoas jurídicas que disponibilizem a terceiros espaços de seus estabelecimentos a qualquer título a entrega de declaração contendo informações sobre os imóveis, seus ocupantes e atividades neles desenvolvidas, na forma, nos prazos e nas demais condições estabelecidas em normas regulamentadoras.” (NR)
 
-**Art. 12.** Ficam alterados o caput , os incisos I e II do art. 54 da Lei nº 12.392, de 20 de outubro de 2005, acrescido o inciso III ao referido artigo e revogado seu § 1º, que passa a vigorar com a seguinte redação: “Art. 54. O descumprimento da obrigação tributária principal, instituída pela legislação do ISSQN, quando constatado por meio de ação fiscal, ou denunciado após o seu início, fi ca sujeito às seguintes penalidades, aplicadas ao sujeito passivo, sobre o valor atualizado do imposto devido e não pago, ou pago a menor:
+**Art. 12.** Ficam alterados o caput , os incisos I e II do art. 54 da Lei nº 12.392, de 20 de outubro de 2005, acrescido o inciso III ao referido artigo e revogado seu § 1º, que passa a vigorar com a seguinte redação: “Art. 54. O descumprimento da obrigação tributária principal, instituída pela legislação do ISSQN, quando constatado por meio de ação fiscal, ou denunciado após o seu início, fica sujeito às seguintes penalidades, aplicadas ao sujeito passivo, sobre o valor atualizado do imposto devido e não pago, ou pago a menor:
 
 I - multa de 60% (sessenta por cento), exceto nas hipóteses previstas nos incisos II e III.
 

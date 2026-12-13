@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6330"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6330/6330_texto_integral.pdf"
 sha256_fonte: "205e3a42f06e969d8c3452a1c2e99d2753a55505d44081f13b3fa6e4a490acfc"
-sha256_texto: "cef0ee496b591e7b93140c976afba4db6bee87e407135fcee32da420e84d9e2f"
+sha256_texto: "4c56194d9cc4ca14f44bf585725c1c0658f224192ecdec7c3555e7ac92f3dbb1"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 **Artigo 3o** – O premio que trata esta lei poderá ser concedido aos servidores municipalizados, compreendidos como aqueles colocados à disposição do município, visando implementar a integração dos serviços de saúde que atuam no mesmo, nos termos do convenio autorizado pela Lei No 5.838, de 1o de outubro de 1987 e diplomas posteriores pertinentes.
 
-**Artigo 4o** – As despesas com a execução desta lei, correrão por conta de recursos provenientes do Sistema Único de Saúde ­ SUS.
+**Artigo 4o** – As despesas com a execução desta lei, correrão por conta de recursos provenientes do Sistema Único de Saúde - SUS.
 
 **Artigo 5o** – Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

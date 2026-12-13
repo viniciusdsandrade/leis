@@ -21,6 +21,6 @@ LEI N.° 4,280 , de 14 de setembro Reconhece de utilidade pública a Casa da Ami
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de Utilidade Pública a Ca- sa da Amizade da Associação das Senhoras dos Rotarianos de Cajazeiras.
+**Art. 1°** - Fica reconhecida de Utilidade Pública a Casa da Amizade da Associação das Senhoras dos Rotarianos de Cajazeiras.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de setembro de 1981; 93º da Proclamação da República. o i ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA

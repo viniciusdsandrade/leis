@@ -118,7 +118,7 @@ Parafusos de Compressão e Neutralização IBS®
 
 Intermariner do Brasil Comercio, Importação e Exportação Ltda / 28.931.770/0001-77
 
-ASP
+ASP™
 
 25351.387214/2024-14 / 82592930036
 

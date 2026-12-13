@@ -307,9 +307,9 @@ Meta Física: não cumulativo.
 
 Programa PDES: Diretriz 03 e Programa 004 - Fortalecimento da Agricultura Familiar.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 15/04/2021, às 15:49, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0017377650 e o código CRC 173EB83F.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0017377650 e o código CRC 173EB83F.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.157927/2021-56 SEI nº 0017377650
 

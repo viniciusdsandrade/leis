@@ -67,7 +67,7 @@ Secretaria de Estado do Planejamen to, Coordenação Geral e Administra ção
 
 1301.041281203.1142 Capacitação de Recursos Humanos 3390.3000 00 12.000,00 3390.3300 00 18.000,00 3390.3900 00 42.000,00 72.000,00
 
-1301.041221015.2244 Manutenção e Funcionamento da SE- PLAD 4900.5100 07 790.000,00
+1301.041221015.2244 Manutenção e Funcionamento da SEPLAD 4900.5100 07 790.000,00
 
 Recursos sob supervisão da SEPLAD
 

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "813"
 data: 2017-06-22
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DE EDUCAÇÃO &#8211; CEE/AM."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DE EDUCAÇÃO – CEE/AM."
 publicacao: "e-DOALEAM n. 957"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/9870"

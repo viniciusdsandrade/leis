@@ -19,12 +19,12 @@ GOVERNO DA PARAIBA
 
 LEI N. 2420, de 12 de de 1961 outubro Autoriza o Govêrno do Estado a conceger pensao a Dª Maria Torres da Conceiçao e dá outras providências.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Lei:
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce- der a Dª Maria Torres da Conceição, viúva do ex-servidor público Mi guel Araripe Torres, uma pensão mensal de C$ 3.000,00 (três mil cru zeiros).
+**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a Dª Maria Torres da Conceição, viúva do ex-servidor público Mi guel Araripe Torres, uma pensão mensal de C$ 3.000,00 (três mil cru zeiros).
 
 **Art. 2º** - Para fazer face ao cumprimento da presen t e Lei, no corrente exercício, fica o Chefe do Executivo autorizado a abrir o crédito especial de ($ 18.000,00 (dezoito mil cruzeiros) , pela Secretaria das Finanças.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes- soa, 12 de outubro de 1961; 722 da Proclamação da Bepública. Leat
+**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 12 de outubro de 1961; 722 da Proclamação da Bepública. Leat
 
 PUBLICADO NO D.O. DESTA PARA EM 15, 10: 61

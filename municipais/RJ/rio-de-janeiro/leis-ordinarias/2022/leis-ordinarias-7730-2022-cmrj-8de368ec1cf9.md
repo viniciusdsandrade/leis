@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8DE368EC1CF9A0670325891E00623645?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/8DE368EC1CF9A0670325891E00623645?OpenDocument"
 sha256_fonte: "c710e3119a853340ce5c251c231ae361ce361f5ff5aacb90a46b849ca3224b60"
-sha256_texto: "967aa0395ac461375f76bb17c65ac9de64888fc80c87ecbe4accda84a72f5303"
+sha256_texto: "00251e4b7eaa1891e84d4fc6d5e9c606c642b83dcb91708e97a873b1f96e905b"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -34,39 +34,39 @@ II - refugiados, as pessoas que se enquadrem nas situações definidas no art. 1
 
 **Art. 3º** A Política Municipal de Proteção dos Direitos da População Migrante e Refugiada será elaborada em conformidade com a legislação nacional sobre o tema e com os seguintes princípios:  
   
-I ­ acolhida humanitária;  
+I - acolhida humanitária;  
   
-II ­ igualdade de direitos e de oportunidades, observadas as necessidades específicas de migrantes e de refugiados;  
+II - igualdade de direitos e de oportunidades, observadas as necessidades específicas de migrantes e de refugiados;  
   
-III ­ promoção da regularização da situação dos migrantes e dos refugiados;
+III - promoção da regularização da situação dos migrantes e dos refugiados;
 
 IV - universalidade, indivisibilidade e interdependência dos direitos humanos de migrantes e refugiados;  
   
-V ­ combate permanente à xenofobia, ao racismo, ao preconceito e a quaisquer formas de discriminação;  
+V - combate permanente à xenofobia, ao racismo, ao preconceito e a quaisquer formas de discriminação;  
   
-VI ­ promoção de direitos sociais dos migrantes e dos refugiados, por meio do acesso aos serviços públicos, nos termos da legislação municipal;  
+VI - promoção de direitos sociais dos migrantes e dos refugiados, por meio do acesso aos serviços públicos, nos termos da legislação municipal;  
   
-VII ­ fomento à convivência familiar e comunitária;  
+VII - fomento à convivência familiar e comunitária;  
   
-VIII ­ promoção do direito dos migrantes e dos refugiados ao trabalho decente; e  
+VIII - promoção do direito dos migrantes e dos refugiados ao trabalho decente; e  
   
-IX ­ respeito à efetivação dos tratados internacionais de direitos humanos e dos direitos dos migrantes e refugiados de que o Brasil seja signatário.
+IX - respeito à efetivação dos tratados internacionais de direitos humanos e dos direitos dos migrantes e refugiados de que o Brasil seja signatário.
 
 **Art. 4º** A Política Municipal de Proteção dos Direitos da População Migrante e Refugiada será instituída de acordo com as seguintes diretrizes:  
   
-I ­ isonomia no tratamento aos migrantes e refugiados, bem como às diferentes comunidades;  
+I - isonomia no tratamento aos migrantes e refugiados, bem como às diferentes comunidades;  
   
-II ­ efetivação dos direitos e do bem-estar de crianças, adolescentes e jovens migrantes e refugiados, com absoluta prioridade, nos termos da Constituição Federal e do Estatuto da Criança e do Adolescente;  
+II - efetivação dos direitos e do bem-estar de crianças, adolescentes e jovens migrantes e refugiados, com absoluta prioridade, nos termos da Constituição Federal e do Estatuto da Criança e do Adolescente;  
   
-III ­ respeito às especificidades de gênero, raça, etnia, orientação sexual, idade, religião e deficiência;  
+III - respeito às especificidades de gênero, raça, etnia, orientação sexual, idade, religião e deficiência;  
   
-IV ­ garantia de acessibilidade aos serviços públicos, facilitando a identificação dos migrantes e dos refugiados por meio dos documentos de que forem portadores, inclusive para atendimento nos serviços públicos municipais;  
+IV - garantia de acessibilidade aos serviços públicos, facilitando a identificação dos migrantes e dos refugiados por meio dos documentos de que forem portadores, inclusive para atendimento nos serviços públicos municipais;  
   
-V ­ publicidade de informações sobre os serviços públicos municipais direcionados para migrantes e refugiados;  
+V - publicidade de informações sobre os serviços públicos municipais direcionados para migrantes e refugiados;  
   
-VI ­ apoio aos grupos de migrantes e refugiados, associações e organizações que desenvolvam ações voltadas a esse público, fortalecendo a articulação entre eles; e  
+VI - apoio aos grupos de migrantes e refugiados, associações e organizações que desenvolvam ações voltadas a esse público, fortalecendo a articulação entre eles; e  
   
-VII ­ prevenção permanente e comunicação imediata às autoridades competentes em relação a graves violações de direitos de migrantes e de refugiados, em especial:
+VII - prevenção permanente e comunicação imediata às autoridades competentes em relação a graves violações de direitos de migrantes e de refugiados, em especial:
 
 a) o tráfico de pessoas;
 
@@ -78,15 +78,15 @@ d) as agressões ou ameaças de qualquer natureza.
 
 **Art. 5º** A Política Municipal de Proteção dos Direitos da População Migrante e Refugiada buscará o atendimento aos seguintes objetivos:  
   
-I ­ garantir aos migrantes e refugiados, bem como às suas famílias, o acesso a direitos fundamentais e sociais garantidos na Constituição Federal e nos tratados internacionais de que o Brasil seja signatário;  
+I - garantir aos migrantes e refugiados, bem como às suas famílias, o acesso a direitos fundamentais e sociais garantidos na Constituição Federal e nos tratados internacionais de que o Brasil seja signatário;  
   
-II ­ promover o respeito à diversidade e à interculturalidade;  
+II - promover o respeito à diversidade e à interculturalidade;  
   
-III ­ prevenir e impedir violações de direitos dos migrantes e refugiados;  
+III - prevenir e impedir violações de direitos dos migrantes e refugiados;  
   
-IV ­ fomentar a participação social e desenvolver ações coordenadas com a sociedade civil;  
+IV - fomentar a participação social e desenvolver ações coordenadas com a sociedade civil;  
   
-V ­ garantir o direito dos migrantes e dos refugiados ao trabalho decente, bem como o respeito aos direitos trabalhistas; e
+V - garantir o direito dos migrantes e dos refugiados ao trabalho decente, bem como o respeito aos direitos trabalhistas; e
 
 VI - coleta e consolidação de informações a respeito da população migrante e refugiada, respeitando sua privacidade e a proteção dos dados pessoais.
 

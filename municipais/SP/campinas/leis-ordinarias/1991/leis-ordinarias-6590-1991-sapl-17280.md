@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17280"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/17280/17280_texto_integral.pdf"
 sha256_fonte: "0eeba51b718dff1b81030110e9e8b0d0f491b6807773fab5548233dde1b63db3"
-sha256_texto: "aab184ceb57c74c10844c8f7ec20be13ec129fb90a67bd56940008fa21901b15"
+sha256_texto: "25eb412755e9930415098e2e118ca03a5d22dd2929ea38c1c6ea81ef495ecd6a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ DENOMINA VIAS E PRAÇAS PÚBLICAS DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - Ficam denominadas as seguintes vias e praças públicas do Conjunto Habitacional Lech Walesa (DIC IV) a seguir descritas e
+**Artigo 1º** - Ficam denominadas as seguintes vias e praças públicas do Conjunto Habitacional Lech Walesa (DIC IV) a seguir descritas e caracterizadas:
 
 I - Rua "IBRANTINA CARDONA", a Rua 14, com inicio na Rua 12 e término na divisa do loteamento.
 
@@ -61,7 +61,7 @@ XVII - Praça "GILDA DE ABREU", a praça 4, formada pelo contorno das Ruas 10 e 
 
 XVIII - Praça "DINAH SILVEIRA DE QUEIROZ", a praça 5 formada pelo contorno das Ruas 10, 16 e 17 do loteamento.
 
-**Artigo 2º** - Ficam denominadas as seguintes vias públicas do Conjunto Habitacional Mons. Luis Fernandes de Abreu (DIC I) a seguir descritas e
+**Artigo 2º** - Ficam denominadas as seguintes vias públicas do Conjunto Habitacional Mons. Luis Fernandes de Abreu (DIC I) a seguir descritas e caracterizadas:
 
 I - Rua "ADALGIZA NERY", a Rua 35, com início na Rua 49 e término na Rua 53 do loteamento.
 

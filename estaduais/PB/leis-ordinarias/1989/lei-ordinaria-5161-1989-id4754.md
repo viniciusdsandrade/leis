@@ -21,11 +21,11 @@ O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decr
 
 Art. lQ - Fica deno mina do de "Foru m Avan y Ben ício Maia , o préd io edif icad o na cida de de Brej o do Cruz , pert ence nte ao Esta do da Para íba.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua pu- blic ação .
+**Art. 20** - Esta Lei entr a em vigo r na data de sua public ação .
 
 **Art. 30** - Revo gam- se as disp osiç ões em con trár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 27 de julh o de 1989 ; 1010 da Proc lama ção da Rep úbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de julh o de 1989 ; 1010 da Proc lama ção da Rep úbli ca.
 
 \_f ,L 'L. TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

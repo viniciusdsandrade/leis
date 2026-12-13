@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI Nº 700, de 28 de dezembro de 1951. Concede subvençao a Maternida- de Municipal de Campina Grande.
+LEI Nº 700, de 28 de dezembro de 1951. Concede subvençao a Maternidade Municipal de Campina Grande.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - As despesas decorrentes da pre - sente lei deverão ser consignadas nos orcamentos dos futuros exer cícios.
 
-**Art. 32** - Esta Lei entrará em vigor a par- tir de 1º de janeiro de 195?, revogadas as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1951; 632 da Proclamação da Repu- blica.
+**Art. 32** - Esta Lei entrará em vigor a partir de 1º de janeiro de 195?, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1951; 632 da Proclamação da Republica.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 3-Saneiro-1958

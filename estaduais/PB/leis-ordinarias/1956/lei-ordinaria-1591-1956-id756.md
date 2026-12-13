@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.591 de 14 de novembro de 1956. Autoriza o Governo do Estado a abrir credito es- pecial para o fim que espe cifica.
+LEI N. 1.591 de 14 de novembro de 1956. Autoriza o Governo do Estado a abrir credito especial para o fim que espe cifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

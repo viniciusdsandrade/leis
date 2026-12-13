@@ -22,7 +22,7 @@ Estabelece procedimentos a serem observados na Centralizadora da Compensação d
 
 Tendo em conta o disposto na Circular 772, de 8 de abril de 1983, comunicamos que fica alterada a redação do Manual de Normas e Instruções do Banco Central do Brasil (MNI) 3-6-9, na forma do anexo.
 
-2. Esta Carta-Circular entra em vigor na data de sua publi- cação.
+2. Esta Carta-Circular entra em vigor na data de sua publicação.
 
 3. Fica revogada a Carta-Circular 2.887, de 17 de dezembro de 1999.
 
@@ -48,9 +48,9 @@ a) Sistema Local: um dia útil; (Cta-Circ 3109 1)
 
 b) Sistemas Integrados Regionais de Compensação (SIRC): (Cta-Circ 3109 1)
 
-I - um dia útil para os cheques de valor superior ao valor- limite estipulado para a troca nas sessões específicas; Cta-Circ 3109 1)
+I - um dia útil para os cheques de valor superior ao valor-limite estipulado para a troca nas sessões específicas; Cta-Circ 3109 1)
 
-II - dois dias úteis para os cheques de valor até o valor- limite estipulado para a troca nas sessões específicas. (Cta-Circ 3109 1)
+II - dois dias úteis para os cheques de valor até o valor-limite estipulado para a troca nas sessões específicas. (Cta-Circ 3109 1)
 
 c) Sistema Nacional de Compensação: (Cta-Circ 3109 1)
 

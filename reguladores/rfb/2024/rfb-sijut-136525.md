@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136525
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136525/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136525"
-sha256_texto: "aa98e685e4945ce9c24c78dd6878477eeed62b6ac74e1ec7aac0f65ac4115041"
+sha256_texto: "a72cf061a5d155071dcf46eab875150ecec581ac536d4e01f02fcfbf2737eaef"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98048, de 4 de março de 2024
@@ -84,7 +84,7 @@ b) Os produtos misturados, as obras compostas de matérias diferentes ou constit
 
 c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. (grifou-se)
 
-9. Em consonância com a RGI 3 b), associada à RGI 6, a classificação do buquê de flores artificiais (com base de apoio) deve orientar-se pela matéria que lhe confira a sua característica essencial, caso seja possível realizar esta determinação. Tratando-se de uma mercadoria com função decorativa, os materiais envolvidos diretamente nessa função são o plástico e o tecido, utilizados na confecção das pétalas e das outras partes que decoram as flores, enquanto o arame e a base de apoio são utilizados mormente na parte estrutural do artigo. Dessa forma, a classificação não deve basear- se na presença desses últimos materiais. 10. Todavia, dentre o plástico e o tecido, não é possível determinar claramente qual material confere ao produto sua característica essencial de decoração. Aplica-se, portanto, a RGI 3 c), em conjunção com a RGI 6, resultando no enquadramento do produto na subposição de primeiro nível situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. Logo, o buquê de flores artificiais (com base de apoio), em questão, classifica-se na subposição de primeiro nível 6702.90.00, a qual não se desdobra em subposições de segundo nível nem inclui aberturas regionais, correspondendo, portanto, ao código NCM final.
+9. Em consonância com a RGI 3 b), associada à RGI 6, a classificação do buquê de flores artificiais (com base de apoio) deve orientar-se pela matéria que lhe confira a sua característica essencial, caso seja possível realizar esta determinação. Tratando-se de uma mercadoria com função decorativa, os materiais envolvidos diretamente nessa função são o plástico e o tecido, utilizados na confecção das pétalas e das outras partes que decoram as flores, enquanto o arame e a base de apoio são utilizados mormente na parte estrutural do artigo. Dessa forma, a classificação não deve basear-se na presença desses últimos materiais. 10. Todavia, dentre o plástico e o tecido, não é possível determinar claramente qual material confere ao produto sua característica essencial de decoração. Aplica-se, portanto, a RGI 3 c), em conjunção com a RGI 6, resultando no enquadramento do produto na subposição de primeiro nível situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. Logo, o buquê de flores artificiais (com base de apoio), em questão, classifica-se na subposição de primeiro nível 6702.90.00, a qual não se desdobra em subposições de segundo nível nem inclui aberturas regionais, correspondendo, portanto, ao código NCM final.
 
 CONCLUSÃO
 

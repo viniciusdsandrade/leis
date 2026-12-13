@@ -23,7 +23,7 @@ DISPÕE sobre o Quadro de Pessoal do Instituto de Dermatologia Tropical e Venere
 
 **Art. 2º** - Para os efeitos do disposto no art. 1º desta Lei, o Sistema Estadual de Ciência e Tecnologia passa a ser operacionalizado através dos seguintes Órgãos:
 
-I - Conselho Estadual de Meio Ambiente, Ciência e Tecnologia - CECITEC, órgão integrante do Gabinete do Governador do Estado como núcleo central do sistema, que pas-sa, assim, a denominar-se, em atendimento ao disposto no art. 220 da Constituição do Estado.
+I - Conselho Estadual de Meio Ambiente, Ciência e Tecnologia - CECITEC, órgão integrante do Gabinete do Governador do Estado como núcleo central do sistema, que passa, assim, a denominar-se, em atendimento ao disposto no art. 220 da Constituição do Estado.
 
 II - Secretaria Executiva do Conselho - desempenhada pela Secretaria de Estado do Planejamento e Coordenação Geral - SEPLAN, como órgão de articulação e de apoio técnico-administrativo.
 
@@ -63,7 +63,7 @@ I - Promover, integrar, articular e assegurar a existência de um processo racio
 
 II - Incrementar a formação, desenvolvimento e ocupação dos recursos humanos do Estado nos diversos campos da
 
-Ci-ência e Tecnologia como ênfase para as áreas de saúde, recursos naturais e meio ambiente;
+Ciência e Tecnologia como ênfase para as áreas de saúde, recursos naturais e meio ambiente;
 
 III - Identificar as necessidades de estudos e pesquisas, nas diversas áreas de sua competência;
 
@@ -129,7 +129,7 @@ Agropecuário do Amazonas - CODEAGRO Empresa de Assistência Técnica e Extensã
 
 ENTIDADES TÉCNICO-CIENTÍFICAS SEDIADAS NO ESTADO CONSIDERADAS INTEGRANTES DO SISTEMA ESTADUAL DE CIÊNCIA E TECNOLOGIA
 
-SUB-SISTEMA ESPECIFICAÇÃO I. GERAÇÃO DE CONHECIMENTO E TECNOLOGIA Centro de Apoio à Pequena e Média Empresa - CEAG/AM Companhia de Pesquisa e Recursos Minerais - CPRM Departamento Nacional de Produção Mineral - DNPM Empresa Brasileira de Pesquisa Agropecuá-ria - EMBRAPA Fundação Centro de Apoio ao Distrito Agropecuário - FUCADA Fundação Centro de Análise, Pesquisa e Inovação Tecnológica - FUCAPI Instituto Brasileiro de Meio Ambiente - IBAMA Instituto Geográfico e Histórico do Amazonas - IGHA Instituto Nacional de Pesquisa da Amazônia - INPA Refinaria de Manaus - PETROBRÁS II. FORMAÇÃO E CAPACITAÇÃO DE PESSOAL Escola de Enfermagem de Manaus - EEM Escola Técnica Federal do Amazonas - ETFA Fundação Universidade do Amazonas - UA Fundação Mathias Micheline - FAPEMM Serviço Nacional de Aprendizagem Comercial - SENAC Serviço Nacional de Aprendizagem Industrial - SENAI Serviço Social do Comércio - SESC
+SUB-SISTEMA ESPECIFICAÇÃO I. GERAÇÃO DE CONHECIMENTO E TECNOLOGIA Centro de Apoio à Pequena e Média Empresa - CEAG/AM Companhia de Pesquisa e Recursos Minerais - CPRM Departamento Nacional de Produção Mineral - DNPM Empresa Brasileira de Pesquisa Agropecuária - EMBRAPA Fundação Centro de Apoio ao Distrito Agropecuário - FUCADA Fundação Centro de Análise, Pesquisa e Inovação Tecnológica - FUCAPI Instituto Brasileiro de Meio Ambiente - IBAMA Instituto Geográfico e Histórico do Amazonas - IGHA Instituto Nacional de Pesquisa da Amazônia - INPA Refinaria de Manaus - PETROBRÁS II. FORMAÇÃO E CAPACITAÇÃO DE PESSOAL Escola de Enfermagem de Manaus - EEM Escola Técnica Federal do Amazonas - ETFA Fundação Universidade do Amazonas - UA Fundação Mathias Micheline - FAPEMM Serviço Nacional de Aprendizagem Comercial - SENAC Serviço Nacional de Aprendizagem Industrial - SENAI Serviço Social do Comércio - SESC
 
 III. ASSISTÊNCIA, INFORMAÇÃO E DIFUSÃO TÉCNICO-CIENTÍFICA Fundação Instituto Brasileiro de Geografia e Estatística - Delegacia Regional - IBGE IV. ARTICULAÇÃO E FOMENTO Banco da Amazônia S/A - BASA Banco do Brasil S/A - BB Superintendência da Zona Franca de Manaus - SUFRAMA Superintendência do Desenvolvimento da Amazônia - SUDAM
 

@@ -19,7 +19,7 @@ PORTARIA Nº 27, DE 3 DE DEZEMBRO DE 2021
 
 O PRESIDENTE DO CONSELHO DE CONTROLE DE ATIVIDADES FINANCEIRAS - COAF, no uso da competência que lhe foi atribuída pelos incisos II, IV e V do art. 9º do seu Estatuto, aprovado pelo Decreto nº 9.663, de 1º de janeiro de 2019, mantido em vigor, na forma do art. 9º da Lei nº 13.901, de 11 de novembro de 2019, e do art. 3º da Portaria nº 105.305, de 6 de novembro de 2019, do Presidente do Banco Central do Brasil - BCB, no que compatível com a Lei nº 13.974, de 7 de janeiro de 2020, considerando o disposto no art. 3º do Decreto nº 10.779, de 25 de agosto de 2021, na Resolução Coaf nº 38, de 20 de abril de 2021, e conforme o aprovado pelo Comitê de Gestão e Governança - CGG em sua reunião extraordinária de 12 de novembro de 2021, estabelece:
 
-**Art. 1º** Fica constituída, no âmbito do Comitê de Gestão e Governança - CGG do Conselho de Controle de Atividades Financeiras ­- Coaf, a Comissão Interna de Conservação de Energia - Cice, para exercício da competência prevista no art. 3º do Decreto nº 10.779, de 25 de agosto de 2021.
+**Art. 1º** Fica constituída, no âmbito do Comitê de Gestão e Governança - CGG do Conselho de Controle de Atividades Financeiras - Coaf, a Comissão Interna de Conservação de Energia - Cice, para exercício da competência prevista no art. 3º do Decreto nº 10.779, de 25 de agosto de 2021.
 
 **Art. 2º** Ficam designados para compor a Cice o Chefe do Serviço de Administração e Logística - Selog da Coordenação-Geral de Desenvolvimento Institucional - Codes e seu substituto, sob a coordenação do primeiro.
 

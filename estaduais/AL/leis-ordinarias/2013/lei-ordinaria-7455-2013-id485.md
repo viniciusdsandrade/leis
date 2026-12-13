@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7455"
 data: 2013-03-14
-ementa: "INSTITUI NO CALENDÁRIO CIVIL DO GOVERNO DO ESTADO O &#8220;DIA E A SEMANA ESTADUAL DE DOAÇÃO DE LEITE MATERNO&#8221;"
+ementa: "INSTITUI NO CALENDÁRIO CIVIL DO GOVERNO DO ESTADO O “DIA E A SEMANA ESTADUAL DE DOAÇÃO DE LEITE MATERNO”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/485"

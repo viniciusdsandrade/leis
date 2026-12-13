@@ -29,7 +29,7 @@ Art. 12-0 artigo 42 da Lei n\* 17 de 25 de ::junho de 1992, passa a vigorar com 
 
 I - Representantes do Governo,presfèáão- #"'••'• res de serviços e profissionais de Saúde:
 
-a) - 01 (um) representante daí^Fun- daçao Nacional da Saúde/Ministério da Saúde; - Ar '
+a) - 01 (um) representante daí^Fundaçao Nacional da Saúde/Ministério da Saúde; - Ar '
 
 b) - 01 (um) representante da^Secre taria de Estado de Saúde;
 

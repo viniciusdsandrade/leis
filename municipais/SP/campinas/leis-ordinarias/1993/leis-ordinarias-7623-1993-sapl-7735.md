@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7735"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7735/7735_texto_integral.pdf"
 sha256_fonte: "0b763d820c994dcc56e9ed22b873918ab8e47de603ef940cd21f2d71d3c6fb57"
-sha256_texto: "47d6e90be6668d06c614661291c010f2336f7f3c01e08888f8ca688073a7d20e"
+sha256_texto: "f831a7bd2c5643d48f7786cadb582d761ea22d55d9a41d91f8607ee7df128a32"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DETERMINA QUE A PREFEITURA MUNICIPAL RECEBA DO APOSENTADO O PAGAMENTO DA TAXA EM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Caberá a todo aposentado, o direito de pagar, em separado a taxa anual de lixo, no ato do pedido de isenção do IPTU, conforme determinação legal.
+**Artigo 1º** - Caberá a todo aposentado, o direito de pagar, em separado a taxa anual de lixo, no ato do pedido de isenção do IPTU, conforme determinação legal.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 20 de setembro de 1993
 

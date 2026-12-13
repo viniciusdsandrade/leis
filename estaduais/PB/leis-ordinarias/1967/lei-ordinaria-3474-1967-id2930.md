@@ -21,7 +21,7 @@ LEI N.° 3.474 , de 6 de de 1967 julho Reconhece de utilidade pú blica a Socied
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade publica a Soci- edade Beneficente de Baía da Traição, fundada em 15 de janeiro de 1966.
+**Art. 19** - Fica reconhecida de utilidade publica a Sociedade Beneficente de Baía da Traição, fundada em 15 de janeiro de 1966.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 6 de julho de 1967; ano 790 da Proclamação da República.
 

@@ -31,7 +31,7 @@ Art. 2" São atribuições institucionais do Corpo de Bombeiros Militar:
 
 I - prevenir e combater incêndios urbanos, rurais e florestais, assim como realizar busca, resgate e salvamento; 11 - executar as atividades de defesa civil e de mobilização previstas na Constituição Federal; 111 - realizar perícias técnicas, perícia de incêndio e explosão em local de sinistro;
 
-IV - prover socorro de urgência e atendimento pré- hospitalar;
+IV - prover socorro de urgência e atendimento pré-hospitalar;
 
 V - estudar, analisar, planejar, exigir e fiscalizar todos os serviços de segurança contra incêndio e pânico; VI notificar, iso lar, embargar e interditar, obedecida sua competência, as obras, serviços, habitações e locais de diversão públicos e privados que não ofereçam condições de segurança e de funcionament0tI2.
 

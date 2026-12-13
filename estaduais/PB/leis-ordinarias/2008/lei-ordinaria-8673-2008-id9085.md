@@ -65,7 +65,7 @@ I - R$ 250,00 (duzentos e cinqüenta reais) por cada plantão para os integrante
 
 Il - R$ 100,00 (cem reais) por cada plantão para os para os integrantes da categoria Apoio Técnico.
 
-**Parágrafo único.** Os plantões de que trata o caput do arti go fi cam limitados a 8 (oito) plantões por mês.
+**Parágrafo único.** Os plantões de que trata o caput do arti go ficam limitados a 8 (oito) plantões por mês.
 
 **Art. 9°** Fica revogada a Lei n° 8.558, de 04 de junho de 2008, e demais disposições em contrário.
 

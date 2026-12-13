@@ -47,7 +47,7 @@ LEI N° 1.970
 
 **Art. 7°** Os diretores do ACREPREVIDÊNCIA serão nomeados pelo governador do Estado, dentre pessoas reconhecidamente qualificadas para a função, com formação de nível superior e reputação ilibada, bem como atuação anterior na mesma área ou em outra afim.
 
-**§ 2°** Não poderão ser designados para os cargos de diretor pessoas que tenham parentesco, até o quarto grau, consangüíneo ou afim, com o diretor- presidente e com membros do CEPS ou Conselho Fiscal.
+**§ 2°** Não poderão ser designados para os cargos de diretor pessoas que tenham parentesco, até o quarto grau, consangüíneo ou afim, com o diretor-presidente e com membros do CEPS ou Conselho Fiscal.
 
 **Art. 9°** ... 1 - ordinariamente, em reuniões mensais; e
 
@@ -117,7 +117,7 @@ DE Dezembro DE 2007 LEIN° 1.970 DE
 
 ##### SEÇÃO II Das Atribuições da Procuradoria Jurídica
 
-**Art. 19-A.** A Procuradoria Jurídica do ACREPREVIDÊNCIA será composta de dois procuradores jurídicos, e será subordinada diretamente ao diretor- presidente.
+**Art. 19-A.** A Procuradoria Jurídica do ACREPREVIDÊNCIA será composta de dois procuradores jurídicos, e será subordinada diretamente ao diretor-presidente.
 
 **§ 1°** À Procuradoria Jurídica compete: 1 - representar administrativa e judicialmente o ACREPREVIDÊNCIA;
 

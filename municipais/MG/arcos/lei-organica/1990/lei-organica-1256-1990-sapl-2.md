@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arcos.mg.leg.br/norma/2"
 fonte_texto: "https://sapl.arcos.mg.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica_atualizada_-_ate_emenda_31.pdf"
 sha256_fonte: "8c14ebb61b08c059c620e300782dd7748c80eed2fb219885b913a1f8951a68a5"
-sha256_texto: "35dcdf56ef2a3bf0710fbd6722fb90b0c3d4c27762c133b9b1f270b9b1e7b93a"
+sha256_texto: "16cbdf064879ef613b0d04473ddf4886fefb0a5bb91c9b2ef2aa7dd51b28d0e6"
 baixado_em: "2026-10-15"
 ---
 
@@ -303,7 +303,7 @@ Parágrafo Único. (Revogado pela Emenda nº 22 de 17 de dezembro de 2018).
 
 Parágrafo Único. A Bandeira e o Brasão permanecem estatuídos na forma da Lei Municipal 939, de 19 de Janeiro de 1979.
 
-**Art. 6º** O Município, objetivando integrar a organização, o planejamento e a execução das funções públicas de interesse regional e comum, poderá associar- se aos demais Municípios limítrofes e ao Estado, para formar associação de desenvolvimento socioeconômico.
+**Art. 6º** O Município, objetivando integrar a organização, o planejamento e a execução das funções públicas de interesse regional e comum, poderá associar-se aos demais Municípios limítrofes e ao Estado, para formar associação de desenvolvimento socioeconômico.
 
 Parágrafo Único. A defesa dos interesses municipais, fica assegurada por meio de associação ou convênio com outros municípios ou entidades locais.
 
@@ -2767,7 +2767,7 @@ Parágrafo Único. Na contratação a que se refere este artigo, será observada
 
 **§ 5º** As escolas municipais deverão oferecer acesso gratuito à internet. (Parágrafo acrescentado pela Emenda nº 22 de 17 de dezembro de 2018)
 
-**Art. 205.** O Município fará seleção competitiva no âmbito da área educacional municipal para o exercício de cargo comissionado de diretor e da função de vice- diretor de escola pública, para período fixado em lei, prestigiada, na apuração objetiva do mérito dos candidatos, a experiência profissional, a habilitação legal, a titulação, a aptidão para liderança, a capacidade de gerenciamento na forma da lei, e a prestação de serviços no órgão por dois anos, pelo menos.
+**Art. 205.** O Município fará seleção competitiva no âmbito da área educacional municipal para o exercício de cargo comissionado de diretor e da função de vice-diretor de escola pública, para período fixado em lei, prestigiada, na apuração objetiva do mérito dos candidatos, a experiência profissional, a habilitação legal, a titulação, a aptidão para liderança, a capacidade de gerenciamento na forma da lei, e a prestação de serviços no órgão por dois anos, pelo menos.
 
 **Art. 206.** O Município aplicará obrigatoriamente em cada ano no ensino de primeiro grau:
 
@@ -2843,7 +2843,7 @@ XI - adoção de ação impeditiva da evasão, destruição e descaracterizaçã
 
 I - firmar convênio de intercâmbio e cooperação financeira com entidades públicas ou privadas para criar e manter bibliotecas públicas e municipais;
 
-II - promover, mediante incentivos especiais ou concessão de prêmios e bolsas, atividades e estudos de interesse local, de natureza científica ou sócio- econômica.
+II - promover, mediante incentivos especiais ou concessão de prêmios e bolsas, atividades e estudos de interesse local, de natureza científica ou sócio-econômica.
 
 **Art. 215.** O Município poderá, através de lei, conceder isenção, redução tributária e outros incentivos aos locais de espetáculo que destinarem espaço as manifestações regionais artístico-culturais.
 

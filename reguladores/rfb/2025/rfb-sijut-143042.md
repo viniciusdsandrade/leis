@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143042
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143042/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143042"
-sha256_texto: "8df2ed2e1e48c1bf462c890f4feb7073e7e538826408d3b6a1599c32be00c877"
+sha256_texto: "17c60973548563ef75476f967e331f03be1c7050e8cafbd1e6912a96569191d0"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98037, de 14 de fevereiro de 2025
@@ -50,7 +50,7 @@ FUNDAMENTOS
 
 b) Os produtos derivados de óleos vegetais que tenham sido completamente desoxigenados e que se componham exclusivamente de cadeias de hidrocarbonetos alifáticos (posição 27.10).
 
-[negritou-se e grifou-se] 12. De modo a verificar o possível enquadramento da mercadoria no Capítulo 27 verifica- se os dizeres da Nota 2 deste Capítulo que apresenta a seguinte disposição: 2.- A expressão "óleos de petróleo ou de minerais betuminosos", empregada no texto da posição 27.10, aplica-se não só aos óleos de petróleo ou de minerais betuminosos, mas também aos óleos análogos, bem como aos constituídos principalmente por misturas de hidrocarbonetos não saturados nos quais os constituintes não aromáticos predominem, em peso, relativamente aos constituintes aromáticos, seja qual for o processo de obtenção. [...] [grifou-se] 13. Esclarecendo a abrangência da posição 27.10, as Nesh dizem: I.- PRODUTOS PRIMÁRIOS
+[negritou-se e grifou-se] 12. De modo a verificar o possível enquadramento da mercadoria no Capítulo 27 verifica-se os dizeres da Nota 2 deste Capítulo que apresenta a seguinte disposição: 2.- A expressão "óleos de petróleo ou de minerais betuminosos", empregada no texto da posição 27.10, aplica-se não só aos óleos de petróleo ou de minerais betuminosos, mas também aos óleos análogos, bem como aos constituídos principalmente por misturas de hidrocarbonetos não saturados nos quais os constituintes não aromáticos predominem, em peso, relativamente aos constituintes aromáticos, seja qual for o processo de obtenção. [...] [grifou-se] 13. Esclarecendo a abrangência da posição 27.10, as Nesh dizem: I.- PRODUTOS PRIMÁRIOS
 
 A primeira parte da presente posição abrange os produtos que tenham sofrido tratamentos diferentes dos mencionados na Nota Explicativa da posição 27.09. Esta posição compreende:
 

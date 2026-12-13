@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.172, de 28 de de 1955 março Cria cargos na Secretaria de Educação e Saude e da outras providen- cias.
+LEI N. 1.172, de 28 de de 1955 março Cria cargos na Secretaria de Educação e Saude e da outras providencias.
 
 O Governador do Estado da Paraíba! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba! Faço saber que o Poder Legislativo decreta 
 
 **Art. 29** - Os cargos ora criados serão providos por professores diplomados, portadores de curso de especializa - ção ministrado por instituição técnico-pedagógica reconhecida pg l0 Estado.
 
-Art. 3ª - Ficam atribuidas ao Orientador Edu- cacional, mensalmente, dez (10) diárias, na base estipulada pela
+Art. 3ª - Ficam atribuidas ao Orientador Educacional, mensalmente, dez (10) diárias, na base estipulada pela
 
 Lei em vigor.
 

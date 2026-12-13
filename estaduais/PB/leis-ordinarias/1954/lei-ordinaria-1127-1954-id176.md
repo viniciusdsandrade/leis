@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba; Feco saber que o Porer Legislativo decreta e
 
 **Art. 20** - Esta Lei entrará em vigor na data em que terminar o mandato legislativo da atual legislatura munici - pal de Câmaro de Sapé.
 
-**Art. 72** - Revogam-se as disposições em contra rio. Palício do Govêrno do Estado da Paraíba, em João Pessoa, 30 de dezembro de 1954, 668 da Proclamação da Repú- blica.
+**Art. 72** - Revogam-se as disposições em contra rio. Palício do Govêrno do Estado da Paraíba, em João Pessoa, 30 de dezembro de 1954, 668 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL de 10 do corrente. GABINETE CIVIL DO GOVERNADOR, 2-Japeino- 1955 SECRETÁRIO DO GOVÊRNO

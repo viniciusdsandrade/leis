@@ -23,6 +23,6 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 18** - Pica concedido um auxílio de l$ 100.000,00 (com m1] cruzeiros), destinado ao custeio das despesas de uma excursão dos ala nos concluintes da Escola de Agronomia do Nordeste, em Arela, no cor rente ano, a Paises do Continente Sul-imericano e América Central.
 
-**Art. 28** - Para a execução da presente lei, no corrente exer- cício, fica aberto, pela Universidade da Parafta, o crédito especial de @¿ 100.00C,00 (cem n11 cruzeiros).
+**Art. 28** - Para a execução da presente lei, no corrente exercício, fica aberto, pela Universidade da Parafta, o crédito especial de @¿ 100.00C,00 (cem n11 cruzeiros).
 
 **Art. 38** - Revogan-se as disposições em contrário. Paço da Assembléta Legislativa do Estado da Paraiba, 27 de Dezembro de 1957• Ain tronou a RaraM PRESIDENTE 10 SBERETARIO Eduafini 28 SECFETARIO

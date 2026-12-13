@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 16 de de 19 88
 
-LEI N.° 5.035 junho Autoriza o Poder Executivo a contratar em préstimos com a Caixa Econômica Federal-CEF, oferecer garantias e dá providências corre- latas.
+LEI N.° 5.035 junho Autoriza o Poder Executivo a contratar em préstimos com a Caixa Econômica Federal-CEF, oferecer garantias e dá providências correlatas.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contratar e garantir empréstimos com a Caixa Econômica Federal - CEF, até o valor, em cru zados, equivalente a 32.458.000 Obrigações do Tesouro Nacional - OTN, desti- nados à execução de obras e serviços de abastecimento de água e de esgotos sa nitários e à suplementação do Fundo de Financiamento para Agua e Esgotos do Estado (FAE) .
+**Art. 1º** - Fica o Poder Executivo autorizado a contratar e garantir empréstimos com a Caixa Econômica Federal - CEF, até o valor, em cru zados, equivalente a 32.458.000 Obrigações do Tesouro Nacional - OTN, destinados à execução de obras e serviços de abastecimento de água e de esgotos sa nitários e à suplementação do Fundo de Financiamento para Agua e Esgotos do Estado (FAE) .
 
-**Art. 2º** - Para a garantia do principal e acessórios, dos em préstimos contraídos, tanto pelo Estado da Paraíba quanto pela Companhia de Agua e Esgotos da Paraíba - CAGEPA, para as finalidades indicadas no art. 19, fica o Poder Executivo autorizado a utilizar parcelas de quotas do Fundo de Participação dos Estados - FPE e/ou do Imposto sobre Circulação de Mercado- rias - ICM e do produto da arrecadação de outros impostos, na forma da legis lação em vigor, e na hipótese de sua extinção, os fundos ou impostos que ve- nham substituí-los, bem como, na sua insuficiência, parte dos depósitos ban - cários, conferindo à Caixa Econômica Federal - CEF os poderes bastantes para que as garantias possam ser prontamente exequíveis no caso de inadimplemen - to. Parágrafo Unico - Os poderes previstos neste artigo só pode rão ser exercidos pela Caixa Econômica Federal - CEF na hipótese de o Estado da Paraíba ou a Companhia de Água e Esgotos da Paraíba - CAGEPA não terem e-
+**Art. 2º** - Para a garantia do principal e acessórios, dos em préstimos contraídos, tanto pelo Estado da Paraíba quanto pela Companhia de Agua e Esgotos da Paraíba - CAGEPA, para as finalidades indicadas no art. 19, fica o Poder Executivo autorizado a utilizar parcelas de quotas do Fundo de Participação dos Estados - FPE e/ou do Imposto sobre Circulação de Mercadorias - ICM e do produto da arrecadação de outros impostos, na forma da legis lação em vigor, e na hipótese de sua extinção, os fundos ou impostos que venham substituí-los, bem como, na sua insuficiência, parte dos depósitos ban - cários, conferindo à Caixa Econômica Federal - CEF os poderes bastantes para que as garantias possam ser prontamente exequíveis no caso de inadimplemen - to. Parágrafo Unico - Os poderes previstos neste artigo só pode rão ser exercidos pela Caixa Econômica Federal - CEF na hipótese de o Estado da Paraíba ou a Companhia de Água e Esgotos da Paraíba - CAGEPA não terem e-
 
 PUBLICALO NO D. OFICIAL PLIA DATA / 1988 Em 7/ 06 GABINETE : TVIL DO GOVERNADOR nae-
 
 fetuado, no vencimento, o pagamento das obrigações assumidas nos con tratos de empréstimos celebradoscom a Caixa Econômica Federal - CEF.
 
-**Art. 3º** - O Poder Executivo consignará nos orçamen- tos anual e plurianual do Estado da Paraíba, durante os prazos que vierem a ser estabelecidos para os empréstimos por ele contraídos, dotações suficientes à amortização do principal e acessórios resul - tantes do cumprimento desta Lei.
+**Art. 3º** - O Poder Executivo consignará nos orçamentos anual e plurianual do Estado da Paraíba, durante os prazos que vierem a ser estabelecidos para os empréstimos por ele contraídos, dotações suficientes à amortização do principal e acessórios resul - tantes do cumprimento desta Lei.
 
 **Art. 4º** - O Poder Executivo baixará os atos próprios para regulamentação da presente Lei.
 

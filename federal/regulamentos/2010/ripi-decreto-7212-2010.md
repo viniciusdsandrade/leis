@@ -3761,7 +3761,7 @@ IV - não comprovação da correta destinação do papel na forma a ser estabele
 
 V - decisão final proferida na esfera administrativa sobre a exigência fiscal de crédito tributário decorrente do consumo ou da utilização do papel destinado à impressão de livros, jornais e periódicos em finalidade diferente daquela prevista no art. 328.
 
-**§ 1** o Fica vedada a concessão de novo Registro Especial, pelo prazo de cinco anos- calendário, ao estabelecimento enquadrado nas hipóteses descritas nos incisos IV ou V do **caput** (Lei nº 11.945, de 2009, art. 2º, § 1º).
+**§ 1** o Fica vedada a concessão de novo Registro Especial, pelo prazo de cinco anos-calendário, ao estabelecimento enquadrado nas hipóteses descritas nos incisos IV ou V do **caput** (Lei nº 11.945, de 2009, art. 2º, § 1º).
 
 **§ 2** o A vedação de que trata o § 1 o também se aplica à concessão de Registro Especial a estabelecimento de pessoa jurídica que possua em seu quadro societário (Lei nº 11.945, de 2009, art. 2º, § 2º):
 

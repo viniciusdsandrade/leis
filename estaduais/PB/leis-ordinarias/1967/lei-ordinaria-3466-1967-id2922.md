@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.466 , de 28 de fevereiro de 19 67 Isenta do pagamento de tribu- tos estaduais os beneficiários do Progra - ma de Melhoria Habitacional da CEHAP.
+LEI N.° 3.466 , de 28 de fevereiro de 19 67 Isenta do pagamento de tributos estaduais os beneficiários do Progra - ma de Melhoria Habitacional da CEHAP.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - A isenção abrange também o imóvel que , não obstante aberta a sucessão antes da vigência da presente lei, não tenha si do ainda inventariado.
 
-**Art. 3º** - Para obter a isenção necessária à formali- zação do instrumento de trasladação do domínio, o interessado exibirá compro vante de que se encontra contemplado no programa referido no artigo primei - ro, vedada à Companhia Estadual de Habitação Popular - CEHAP, incluir nos programas de Melhoria Habitacional, pessoa cuja renda do casal exceda a três
+**Art. 3º** - Para obter a isenção necessária à formalização do instrumento de trasladação do domínio, o interessado exibirá compro vante de que se encontra contemplado no programa referido no artigo primei - ro, vedada à Companhia Estadual de Habitação Popular - CEHAP, incluir nos programas de Melhoria Habitacional, pessoa cuja renda do casal exceda a três
 
 PUBLICAS NO D. OFICIAL DESTA DATA 1126šŘŚ Em 3 1 ouro em
 

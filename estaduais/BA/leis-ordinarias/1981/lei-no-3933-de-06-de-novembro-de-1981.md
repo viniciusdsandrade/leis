@@ -46,7 +46,7 @@ II - na inatividade:
 
 a) na reserva remunerada, quando, nessa situação e percebendo remuneração do Estado, estejam ainda sujeitos à prestação de serviços na ativa mediante convocação;
 
-b) reformados, quando, tendo passado por uma das situações anteriores, estão dispensados, definitiva-mente, da prestação de serviço na ativa, mas continuam a perceber remuneração do Estado.
+b) reformados, quando, tendo passado por uma das situações anteriores, estão dispensados, definitivamente, da prestação de serviço na ativa, mas continuam a perceber remuneração do Estado.
 
 **§ 1º** - Os policiais-militares de carreira são os que se encontram no desempenho voluntário e permanente do serviço policial-militar tendo estabilidade assegurada ou presumida.
 

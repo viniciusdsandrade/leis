@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13116"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1989/13116/13116_texto_integral.pdf"
 sha256_fonte: "315f58e2420dfdc461d0acf02da3f99daf405c1199d943cf1239dbd5a66dbf13"
-sha256_texto: "fc350004cc6fb049fff7b14c31c33dc9c0636559ee74f82c006aa97e238c7e05"
+sha256_texto: "66d3d8fcefd1df6385bd367fd995b8bb307f2ec1f17c14d7f7e1f9d3cd8127d6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº 6.154 DE 28 DE DEZEMBRO DE 1989
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal o Serviço Social Presbiteriano Ebenézer.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal o Serviço Social Presbiteriano Ebenézer.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 28 de dezembro de 1989 JACÓ BITTAR Prefeito Municipal
 

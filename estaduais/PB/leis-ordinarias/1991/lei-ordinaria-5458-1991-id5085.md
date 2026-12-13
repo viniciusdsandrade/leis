@@ -21,13 +21,13 @@ Dispõe sobre aumento de vencimentos dos Funcionários do Tribunal de Contas e d
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:inc10no a seguinte Lei:
 
-**Art. 19** - Os vencimentos e gratificações dos ocupantes de cargos efetivos, cargos em comissão e funções gratificadas do Tri- bunal de Contas serão majorados, cumulativamente, em dez por cento (10%) nos meses de outubro, novembro de dezembro do corrente ano.
+**Art. 19** - Os vencimentos e gratificações dos ocupantes de cargos efetivos, cargos em comissão e funções gratificadas do Tribunal de Contas serão majorados, cumulativamente, em dez por cento (10%) nos meses de outubro, novembro de dezembro do corrente ano.
 
 **Art. 29** - A quota de auxilio familia será reajustada nos prazos e condições estabelecidos no artigo anterior.
 
 **Art. 39** - Aplica-se aos proventos de inatividade e aos valores das pensões o disposto no art. 19.
 
-**Art. 49** - Nenhum servidor do Tribunal de Contas, pode- rá perceber, mensalmente, remuneração superior ao valor da remunera- ção, estabelecida na forma da Lei Complementar a que se refere o art. 38 da Constituição do Estado.
+**Art. 49** - Nenhum servidor do Tribunal de Contas, poderá perceber, mensalmente, remuneração superior ao valor da remuneração, estabelecida na forma da Lei Complementar a que se refere o art. 38 da Constituição do Estado.
 
 **Art. 59** - As despesas decorrentes da aplicação desta
 
@@ -41,4 +41,4 @@ CAE/nvs
 
 PALÃCIO DO GOVERNO DO ESTADO DA PAR A!BA, em João Pes soa , 10 de sete mbr o de 199 1; 1039 da Pro clam ação da Rep úbli ca.
 
-~ OR n ­ ~(
+~ OR n - ~(

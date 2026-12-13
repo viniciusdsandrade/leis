@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEI N. 0 5.636 , de 17 de agosto de 19 92
 
-Reconhece de Utilidade Pública a As- sociação Comunitár ia Rio do Peixe, localizada no Município de Uiraúna- Pb.
+Reconhece de Utilidade Pública a Associação Comunitár ia Rio do Peixe, localizada no Município de Uiraúna- Pb.
 
 O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lt>i:
 
@@ -27,7 +27,7 @@ Art. lO - Fica reconhecid a de utilidade pública a Associaçã o Comunitár ia 
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamaç ão da República.
 
 GOVERNADO
 

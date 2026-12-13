@@ -29,7 +29,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos termos do § 3° do
 
 "Art. 246. { ... )
 
-**§ 2º** O direito da criança, do adolescente e do jovem à educação determina a obriigatoriedade, por parte do Estado, de oferta, a todas as famílias que desejarem, da educação especializada e gratuita em instituições como creches e pré- escolas para crianças de até seis anos, bem como do ensino universal, obrigatório e gratuito."
+**§ 2º** O direito da criança, do adolescente e do jovem à educação determina a obriigatoriedade, por parte do Estado, de oferta, a todas as famílias que desejarem, da educação especializada e gratuita em instituições como creches e pré-escolas para crianças de até seis anos, bem como do ensino universal, obrigatório e gratuito."
 
 **Art. 3°** O caput do art. 247, bem como o § 1°, III e IV referente ao mesmo artigo da Constituição Estadual passam a vigorar com as seguintes alterações:
 

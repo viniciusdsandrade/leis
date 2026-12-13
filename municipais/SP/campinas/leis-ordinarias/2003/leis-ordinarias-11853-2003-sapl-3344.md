@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/3344"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3344/3344_texto_integral.pdf"
 sha256_fonte: "151660d6d89acfe53d64fa5d01c0057dab2a2cab684f8925b8c69fb3b389538d"
-sha256_texto: "098b8a62ebb8c6048f7be89000e78fe1856f376ac42ee59d90c8642322abfcdf"
+sha256_texto: "c8a4eef7faddc44bda5c321aad0de74f797519d594af3b5c525a20fcab96e317"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.853 DE 31 DE DEZEMBRO DE 2003 DENOMINA RUA JOSÉ DÉCOURT HOMEM DE M
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua José Décourt Homem de Mello, a Avenida 02 do loteamento e arruamento Residencial Estância Eudóxia, com início na Rua 01 e término na Rua Bispo Dom Roberto Pinarello de Almeida.
+**Art. 1º** - Fica denominada Rua José Décourt Homem de Mello, a Avenida 02 do loteamento e arruamento Residencial Estância Eudóxia, com início na Rua 01 e término na Rua Bispo Dom Roberto Pinarello de Almeida.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 27012/02 Autoria: Vereador Romeu Santini
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 31 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 27012/02 Autoria: Vereador Romeu Santini

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/4086"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/4136/text"
 sha256_fonte: "b8294394a31fbde71f81e5007398573d2bc5f0d1b20a3c7c901aa1e0342f6d3f"
-sha256_texto: "1a849fc9f67ad2b724e11740c481045ee131c7661d90c328ec0f5fafc69054f0"
+sha256_texto: "7693b7841cfad86ab0fcc8c8b86e5412508b8ba63a22c9d014923a37fe5a8c59"
 capturado_em_fonte: "2026-10-27T22:08:25.113568-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município do Cabo, Estado de Pernambuco, Sr. JOSÉ ALBERTO DE LIM
 
 Art. 1º.
 
-Fica o Chefe do Poder Executivo autorizado a fixar, os vencimentos base do cargo de Tesoureiro em Cr$ 63.000,00 (Ses­senta e Três mil cruzeiros.
+Fica o Chefe do Poder Executivo autorizado a fixar, os vencimentos base do cargo de Tesoureiro em Cr$ 63.000,00 (Sessenta e Três mil cruzeiros.
 
 
 Art. 2º.

@@ -21,11 +21,11 @@ LEI N. 1.387, de 19 de de 1955 dezembro Cria e extingue cargo no Quadro do Pesso
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica extinto o cargo de Diretor de Expediente e Contabilidade, Padrão "P", do Quadro do Pessoal do Gabinete Civil do Governador e criado o de Diretor de Secreta - ria, Padrão "", isolado de provimento efetivo, lotado no mes- mo quadro.
+**Art. 12** - Fica extinto o cargo de Diretor de Expediente e Contabilidade, Padrão "P", do Quadro do Pessoal do Gabinete Civil do Governador e criado o de Diretor de Secreta - ria, Padrão "", isolado de provimento efetivo, lotado no mesmo quadro.
 
-**Parágrafo único** - O atual titular do cargo 9 ra extinto passará automàticamente a ocupar o cargo criado nes- te artigo, devendo ser feita a apostila de seu título, dentro do prazo de trinta (30) dias, no Departamento do Serviço Públi- co.
+**Parágrafo único** - O atual titular do cargo 9 ra extinto passará automàticamente a ocupar o cargo criado neste artigo, devendo ser feita a apostila de seu título, dentro do prazo de trinta (30) dias, no Departamento do Serviço Público.
 
-**Art. 29** - Fica aberto o crédito especial de $ 96.000,00 (noventa e seis m11 cruzeiros), à Secretaria do Go- vêrno para atender às despesas decorrentes desta Le1, com vigên cia de dois (2) exercícios.
+**Art. 29** - Fica aberto o crédito especial de $ 96.000,00 (noventa e seis m11 cruzeiros), à Secretaria do Govêrno para atender às despesas decorrentes desta Le1, com vigên cia de dois (2) exercícios.
 
 **Art. 30** - Esta lel entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de dezembro de 1955, 679 da Proclamação da Repú blica.
 

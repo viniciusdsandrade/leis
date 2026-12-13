@@ -1079,7 +1079,7 @@ KIT DESCARTÁVEL ACL PARA OSSO-TENDÃO-OSSO
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0331871254
 
-ORTHOLOC  3Di - SISTEMA ANKLE FRACTURE
+ORTHOLOC ™ 3Di - SISTEMA ANKLE FRACTURE
 
 25351.419298/2021-10 / 80005430649
 
@@ -1235,7 +1235,7 @@ Sistema de Posicionamento lombar lateral
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0341415251
 
-INSPIRE Sem Filtro Arterial Integrado
+INSPIRE™ Sem Filtro Arterial Integrado
 
 25351.048220/2015-43 / 80102511459
 

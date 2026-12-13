@@ -25,9 +25,9 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 "Art. 46 .
 
-**§ 1°.** As consignações facultativas poderão ser realizadas com as instituições finan- ceiras devidamente habilitadas junto à Assembleia Legislativa e terão prazo máximo de 96 (noventa e seis) meses, exceto aquelas referentes à aquisição de imóvel residencial, cujo prazo máximo poderá ser de 360 (trezentos e sessenta) meses."
+**§ 1°.** As consignações facultativas poderão ser realizadas com as instituições financeiras devidamente habilitadas junto à Assembleia Legislativa e terão prazo máximo de 96 (noventa e seis) meses, exceto aquelas referentes à aquisição de imóvel residencial, cujo prazo máximo poderá ser de 360 (trezentos e sessenta) meses."
 
-**Art. 2°.** O inciso IV do artigo 14, o artigo 15 e o artigo 18, todos da Lei Comple- mentar n° 731, de 30 de setembro de 2013, que Reestrutura o Plano de Carreira, Cargos e Remuneração do Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia, passam a vigorar com a seguinte redação:
+**Art. 2°.** O inciso IV do artigo 14, o artigo 15 e o artigo 18, todos da Lei Complementar n° 731, de 30 de setembro de 2013, que Reestrutura o Plano de Carreira, Cargos e Remuneração do Quadro de Pessoal da Assembleia Legislativa do Estado de Rondônia, passam a vigorar com a seguinte redação:
 
 "Art. 14 : : .
 
@@ -37,9 +37,9 @@ IV - auxílio-creche, no valor de R$ 365,00 (trezentos e sessenta e cinco reais)
 
 **§ 1°.** o auxilio de que trata o inciso 111deste artigo, estende-se aos servidores aposentados e será regulamentado por Ato da Mesa Diretora.
 
-**§ 2°.** O reajuste do valor estabelecido no inciso IV, será na mesma ocasião e per- centuais da reposição de perdas salariais.
+**§ 2°.** O reajuste do valor estabelecido no inciso IV, será na mesma ocasião e percentuais da reposição de perdas salariais.
 
-**Art. 15.** Além dos auxílios mensais previsto no artigo 14, é devido o auxílio-funeral, no valor correspondente a R$ 2.400,00 (dois mil e quatrocentos reais), que será pago por ocasião do evento, no prazo de 10 (dez) dias, mediante a apresentação da certidão de óbi- to.
+**Art. 15.** Além dos auxílios mensais previsto no artigo 14, é devido o auxílio-funeral, no valor correspondente a R$ 2.400,00 (dois mil e quatrocentos reais), que será pago por ocasião do evento, no prazo de 10 (dez) dias, mediante a apresentação da certidão de óbito.
 
 **Parágrafo único.** O valor a que se refere o caput deste artigo será reajustado concomitantemente com a reposição das perdas salariais.
 

@@ -73,7 +73,7 @@ No Convênio ICMS 111/17, de 29 de setembro de 2017, publicado no DOU de 5 de ou
 
 <table><tbody><tr><td> <p>#</p> </td> <td> <p>Campo</p> </td> <td> <p>Ele</p> </td> <td> <p>Pai</p> </td> <td> <p>Tipo</p> </td> <td> <p>Ocorr</p> </td> <td> <p>Tam.</p> </td> <td> <p>Dec.</p> </td> <td> <p>Descrição/Observação</p> </td> </tr><tr><td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>F07</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>...</p> </td> </tr><tr><td> <p>F08</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>...</p> </td> <td> <p>2</p> </td> <td> <p> </p> </td> <td> <p>...</p> </td> </tr></tbody></table>
 
-**leia- se:** “
+**leia-se:** “
 
 ...
 

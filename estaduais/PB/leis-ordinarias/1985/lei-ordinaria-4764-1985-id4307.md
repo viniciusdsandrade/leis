@@ -21,8 +21,8 @@ LEI N.° 4.764 , de 02 de de 19 85 dezembro Reconhece de Utilidade Pública a As
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a As- sociação dos Filhos de Itaporanga - ASFITA, sociedade civil de direito pri- vado, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Filhos de Itaporanga - ASFITA, sociedade civil de direito privado, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 02 de dezembro de 1985; 978 da Proclamação da República. • коминго JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário de Interior e Justiça
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de dezembro de 1985; 978 da Proclamação da República. • коминго JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO Severino Judivan Cabral de Souza Secretário de Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA 10 031/2 / 19 85 SURETARIA DO GOVERNO

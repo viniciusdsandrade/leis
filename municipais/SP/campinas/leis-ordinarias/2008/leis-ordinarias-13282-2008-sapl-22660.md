@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/22660"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/22660/22660_texto_integral.pdf"
 sha256_fonte: "eaaf20bd717178bd0c79fe12cd95968bfa1cbde61fd22b96d217064a41860801"
-sha256_texto: "b04366a83670769303b547a3013a2f412354c13ab016b8c61e22ad9be16b3548"
+sha256_texto: "e90cbe81d12a572b50aa72f0466320c94799e55a216a15e2dd7b1513f17ba842"
 baixado_em: "2026-10-22"
 ---
 
@@ -79,7 +79,7 @@ I – auxiliar o Comandante da Guarda Municipal no desenvolvimento de suas taref
 
 II – substituir o Comandante da Guarda Municipal em seus impedimentos legais.
 
-**Art. 7°** - A Inspetoria de Sistema de Comando e Controle (C2) da Guarda Municipal subordina- se diretamente à Superintendência Geral, competindo-lhe:
+**Art. 7°** - A Inspetoria de Sistema de Comando e Controle (C2) da Guarda Municipal subordina-se diretamente à Superintendência Geral, competindo-lhe:
 
 I – controlar, coordenar e distribuir os meios do Sistema C2 da Guarda Municipal;
 
@@ -275,7 +275,7 @@ II – responder pela Direção da Academia nas ausências e impedimentos do Dir
 
 I – organizar e coordenar a implantação de cursos de formação, atualização e aperfeiçoamento profissional de guardas municipais de Campinas e, em caráter complementar, de outros municípios;
 
-II – estabelecer a grade curricular dos Cursos, atualizando-a quando necessário, respeitando- se a legislação em vigor;
+II – estabelecer a grade curricular dos Cursos, atualizando-a quando necessário, respeitando-se a legislação em vigor;
 
 III – designar professores e instrutores para cada novo curso;
 

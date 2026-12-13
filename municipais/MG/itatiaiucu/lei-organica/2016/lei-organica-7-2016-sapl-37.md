@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itatiaiucu.mg.leg.br/norma/37"
 fonte_texto: "https://sapl.itatiaiucu.mg.leg.br/media/sapl/public/normajuridica/2016/37/lei_organica_7_2016.pdf"
 sha256_fonte: "dbf4a1e7be48a95a464634c642df90fafa22e7cefe3badf80e80be3dbd1b0b0f"
-sha256_texto: "bd2288f6394729eb6cd9b9f98c5f3c69457aa65d58b8f138ffe16b3f63a936df"
+sha256_texto: "ecd744223ee0a93557e38858e8299592714c77bf63ba713e6c47184dccad631b"
 baixado_em: "2026-10-15"
 ---
 
@@ -435,7 +435,7 @@ IV – durante o prazo improrrogável previsto no edital de convocação, aquele
 
 **Art. 22.** A publicidade dos atos, programas, projetos, obras, serviços e campanhas da Administração Pública Direta e Indireta deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades, servidores públicos ou partidos políticos.
 
-**Parágrafo único.** O não cumprimento do disposto neste artigo implicará em infração político- administrativa.
+**Parágrafo único.** O não cumprimento do disposto neste artigo implicará em infração político-administrativa.
 
 **Art. 23.** Administração Pública Direta é aquela que compete a órgão de qualquer dos Poderes do Município.
 
@@ -947,9 +947,9 @@ X – conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para afas
 
 XI – autorizar o Prefeito, o Vice-Prefeito e os Vereadores a ausentarem-se do Município, por mais de quinze dias;
 
-XII – destituir do cargo o Prefeito, após sentença condenatória transitada em julgado, pela prática de crime comum ou de responsabilidade ou por infração político- administrativa, e o Vice-Prefeito, após sentença condenatória transitada em julgado, pela prática de crime comum ou de responsabilidade.
+XII – destituir do cargo o Prefeito, após sentença condenatória transitada em julgado, pela prática de crime comum ou de responsabilidade ou por infração político-administrativa, e o Vice-Prefeito, após sentença condenatória transitada em julgado, pela prática de crime comum ou de responsabilidade.
 
-XIII – processar e julgar o Prefeito e o Vice-Prefeito nas infrações político- administrativas;
+XIII – processar e julgar o Prefeito e o Vice-Prefeito nas infrações político-administrativas;
 
 XIV – proceder à tomada de contas do Prefeito, mediante comissão especial, quando não apresentadas à Câmara dentro de sessenta dias contados da abertura da sessão legislativa;
 
@@ -1049,7 +1049,7 @@ III – para desempenhar missões temporárias, de caráter cultural ou de inter
 
 **Art. 81.** É vedado o pagamento de qualquer remuneração pelo comparecimento do Vereador às sessões solenes e extraordinárias.
 
-**Art. 82.** O processo de cassação de mandato de Vereador será no que couber, o estabelecido para julgamento do Prefeito pela prática de infrações político- administrativas.
+**Art. 82.** O processo de cassação de mandato de Vereador será no que couber, o estabelecido para julgamento do Prefeito pela prática de infrações político-administrativas.
 
 ##### Seção IV – Das Comissões
 
@@ -1367,7 +1367,7 @@ V – deixar de apresentar à Câmara, no devido tempo, e em forma regular, os p
 
 VI – descumprir o orçamento aprovado para exercício financeiro;
 
-VII – praticar, contra expressa disposição de lei, ato de sua competência ou omitir- se na sua prática;
+VII – praticar, contra expressa disposição de lei, ato de sua competência ou omitir-se na sua prática;
 
 VIII – omitir-se ou negligenciar-se na defesa de bens, rendas, direitos ou interesses do Município sujeitos a sua administração;
 
@@ -1887,7 +1887,7 @@ I – reduzir ao máximo a aquisição e a utilização de material não-recicl�
 
 II – implantar medidas corretivas e preventivas para recuperação dos recursos hídricos;
 
-III – controlar os níveis de poluição sonora, visando a manter o sossego e o bem- estar públicos;
+III – controlar os níveis de poluição sonora, visando a manter o sossego e o bem-estar públicos;
 
 IV – manter sistema de atendimento de emergência para casos de poluição acidental, em articulação com instituições públicas e privadas;
 
@@ -1951,7 +1951,7 @@ VIII – incentivo à participação da comunidade no processo educacional;
 
 IX – preservação dos valores educacionais e culturais locais;
 
-**Art. 168.** O Município fornecerá instalações e equipamentos para creche se pré- escolas, observados os seguintes critérios:
+**Art. 168.** O Município fornecerá instalações e equipamentos para creche se pré-escolas, observados os seguintes critérios:
 
 I – prioridade para as áreas de maior densidade demográfica e de menor faixa de renda;
 

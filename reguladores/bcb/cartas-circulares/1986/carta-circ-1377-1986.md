@@ -32,7 +32,7 @@ d) a fração de milésimos de cruzados, porventura resultante da conversão do 
 
 e) por ocasião do balanço de 30.06.86, o saldo do subtítulo Conversão Monetária - DL 2.284/86 deve ser encerrado, em contrapartida à conta de apuração de resultado, conforme o caso, a débito ou a crédito. Caso seja credor e superior ao salário mínimo vigente no País, deve o mesmo ser recolhido ao Tesouro Nacional;
 
-f) as frações de milésimos de cruzados dos saldos das contas de compensação devem ser encerradas por meio de lançamentos de reversão, observada, rigorosamente, a correspondência de contra- partidas.
+f) as frações de milésimos de cruzados dos saldos das contas de compensação devem ser encerradas por meio de lançamentos de reversão, observada, rigorosamente, a correspondência de contrapartidas.
 
 2. As demonstrações financeiras e contábeis, a partir de 28.02.86, tanto as destinadas à remessa ao Banco Central, quanto as destinadas à publicação, devem ser expressas em unidades de cruzados (Cz$).
 

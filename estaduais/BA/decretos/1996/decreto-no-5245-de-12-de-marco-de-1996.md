@@ -22,7 +22,7 @@ D E C R E T A
 
 **Art. 1º** - O art. 2º, do Decreto nº 1.976, de 22 de março de 1993 , que institui a Comissão Coordenadora do Zoneamento Ecológico-Econômico do Estado da Bahia, passa a ter a seguinte redação:
 
-**Art. 2º** - A Comissão Coordenadora será integrada por represen-tantes dos seguintes órgãos:
+**Art. 2º** - A Comissão Coordenadora será integrada por representantes dos seguintes órgãos:
 
 I - Secretaria do Planejamento, Ciência e Tecnologia;
 
@@ -36,7 +36,7 @@ V - Secretaria da Cultura e Turismo.
 
 **Art. 2º** - Este Decreto entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de março de 1996.
 
 PAULO SOUTO
 

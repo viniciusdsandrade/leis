@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/25574"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25574/25574_texto_integral.pdf"
 sha256_fonte: "983bdd52ebd8e280cb2e6027eb9ca38f2c35ec476941286271c970bcd688bdc7"
-sha256_texto: "092e66bb66a9e159e868c464ad7a85ef3e5d41ddb7abe53d5cd05b7936c4f817"
+sha256_texto: "257a338c7a8f60ab88f85e0fc25a7a366ad65783a4f6898e288ca76824c4f96f"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 Publicada no Diário Oficial do Município de Campinas em 27/06/2009
 
-LEI Nº 13.619, DE 26 DE JUNHO DE 2009 INSTITUI NO CALENDÁRIO OFI CIAL DE EVENTOS DO MUNICÍPIO A CAMINHADA PELA FAMÍLIA REALIZADA ANUALMENTE NO TERCEIRO DOMINGO DO MÊS DE AGOSTO.
+LEI Nº 13.619, DE 26 DE JUNHO DE 2009 INSTITUI NO CALENDÁRIO OFICIAL DE EVENTOS DO MUNICÍPIO A CAMINHADA PELA FAMÍLIA REALIZADA ANUALMENTE NO TERCEIRO DOMINGO DO MÊS DE AGOSTO.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte Lei:
 

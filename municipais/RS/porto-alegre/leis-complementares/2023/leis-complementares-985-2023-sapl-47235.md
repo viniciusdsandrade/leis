@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 015-22\r\n22.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47235"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47235/985_-_r0762-22-_plce_015-22-_-22.0.000093151-2.docx"
 sha256_fonte: "47e872aa0da13503b0de595760b7e4d57ae40cb87122f59b95bdaa8f2783ae5a"
-sha256_texto: "6d825180372fe631de71603feb1d17baa1e71f678914a4050307acbabe907512"
+sha256_texto: "a0cbc44e0f59c3134db2fcc03538805423d63c272e435f15a14e499af92fab99"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 985, de 21 de setembro de 2023
 
-LEI COMPLEMENTAR Nº 985, DE 21 DE SETEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 985, DE 21 DE SETEMBRO DE 2023.**
 
-Cria o Fundo Municipal de Segurança Pública, Proteção e Defesa Civil (Fumspdec); extingue o Fundo para Implementação do Programa de Redução Gradativa do Número de Veículos de Tração Animal e de Veículos de Tração Humana (FRGV); o Fundo Municipal de Apoio à Implantação do Sistema Cicloviário (FMASC); o Fundo do Conselho Municipal sobre Drogas (Fundo do Comad); o Fundo Municipal de Fomento ao Turismo; o Fundo de Reaparelhamento e Aperfeiçoamento Previdenciário (FRAP); o Fundo Municipal do Patrimônio Histórico e Cultural (FUMPAHC); o Fundo Municipal de Segurança Pública (Fumseg); o Fundo Municipal de Defesa Civil (Fumdec); altera o art. 3º da Lei Complementar nº 447, de 10 de maio de 2000; altera o caput, o inc. I e o inc. VI e inclui inc. VII no caput, todos no art. 9º da Lei nº 6.099, de 3 de fevereiro de 1988; altera o caput e o inc. I do art. 3º da Lei nº 7.328, de 4 de outubro de 1993; e revoga a Lei Complementar nº 672, de 1º de fevereiro de 2011; os arts. 1º, 2º, 3º, 4º, 5º, 6º, 7º, 8º e 10-A da Lei Complementar nº 744, de 28 de outubro de 2014; os arts. 14, 15, 17, 18, 19, 19-A e o inc. II do art. 16 da Lei Complementar nº 662, de 7 de dezembro de 2010; os arts. 8º, 9º, 10, 11, 12, 13 e 13-A e o inc. X do art. 7º da Lei Complementar nº 447, de 10 de maio de 2000; a Lei Complementar nº 762, de 12 de junho de 2015; a Lei nº 4.349, de 30 de novembro de 1977; a Lei Complementar nº 822, de 13 de dezembro de 2017; a Lei Complementar nº 821, de 21 de novembro de 2017; o art. 7º da Lei nº 10.260, de 28 de setembro de 2007; o inc. II do art. 9º da Lei nº 6.099, de 3 de fevereiro de 1988; o inc. II do art. 3º da Lei nº 7.328, de 4 de outubro de 1993; e dá outras providências.
+**Cria o Fundo Municipal de Segurança Pública, Proteção e Defesa Civil (Fumspdec); extingue o Fundo para Implementação do Programa de Redução Gradativa do Número de Veículos de Tração Animal e de Veículos de Tração Humana (FRGV); o Fundo Municipal de Apoio à Implantação do Sistema Cicloviário (FMASC); o Fundo do Conselho Municipal sobre Drogas (Fundo do Comad); o Fundo Municipal de Fomento ao Turismo; o Fundo de Reaparelhamento e Aperfeiçoamento Previdenciário (FRAP); o Fundo Municipal do Patrimônio Histórico e Cultural (FUMPAHC); o Fundo Municipal de Segurança Pública (Fumseg); o Fundo Municipal de Defesa Civil (Fumdec); altera o art. 3º da Lei Complementar nº 447, de 10 de maio de 2000; altera o *caput *, o inc. I e o inc. VI e inclui inc. VII no *caput *, todos no art. 9º da Lei nº 6.099, de 3 de fevereiro de 1988; altera o *caput* e o inc. I do art. 3º da Lei nº 7.328, de 4 de outubro de 1993; e revoga a Lei Complementar nº 672, de 1º de fevereiro de 2011; os arts. 1º, 2º, 3º, 4º, 5º, 6º, 7º, 8º e 10-A da Lei Complementar nº 744, de 28 de outubro de 2014; os arts. 14, 15, 17, 18, 19, 19-A e o inc. II do art. 16 da Lei Complementar nº 662, de 7 de dezembro de 2010; os arts. 8º, 9º, 10, 11, 12, 13 e 13-A e o inc. X do art. 7º da Lei Complementar nº 447, de 10 de maio de 2000; a Lei Complementar nº 762, de 12 de junho de 2015; a Lei nº 4.349, de 30 de novembro de 1977; a Lei Complementar nº 822, de 13 de dezembro de 2017; a Lei Complementar nº 821, de 21 de novembro de 2017; o art. 7º da Lei nº 10.260, de 28 de setembro de 2007; o inc. II do art. 9º da Lei nº 6.099, de 3 de fevereiro de 1988; o inc. II do art. 3º da Lei nº 7.328, de 4 de outubro de 1993; e dá outras providências.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Ficam extintos:
 
@@ -45,13 +47,13 @@ VIII – o Fundo Municipal de Defesa Civil (Fumdec).
 
 **§ 2º** Os saldos financeiros e contabilizados oriundos do fundo descrito no inc. VI deste artigo serão revertidos ao Fundo Pró-Cultura do Município de Porto Alegre (FUNCULTURA) e deverão ser empregados exclusivamente na recuperação ou na preservação do patrimônio histórico e cultural da Cidade.
 
-**§ 3º** Os Fundos referidos nos incs. I e II do caput deste artigo ficam extintos em decorrência da ausência de movimentação financeira por 3 (três) exercícios financeiros consecutivos, conforme prevê o art. 6º da Lei Complementar nº 869, de 27 de dezembro de 2019.
+**§ 3º** Os Fundos referidos nos incs. I e II do *caput* deste artigo ficam extintos em decorrência da ausência de movimentação financeira por 3 (três) exercícios financeiros consecutivos, conforme prevê o art. 6º da Lei Complementar nº 869, de 27 de dezembro de 2019.
 
 **Art. 2º** Fica alterado o art. 3º da Lei Complementar nº 447, de 10 de maio de 2000, e alterações posteriores, conforme segue:
 
 “Art. 3º O Conselho Municipal de Turismo é instrumento da Política Municipal de Turismo.” (NR)
 
-**Art. 3º** No art. 9º da Lei nº 6.099, de 3 de fevereiro de 1988, e alterações posteriores, ficam alterados o caput, o inc. I e o inc. VI e fica incluído inc. VII no caput, conforme segue:
+**Art. 3º** No art. 9º da Lei nº 6.099, de 3 de fevereiro de 1988, e alterações posteriores, ficam alterados o *caput*, o inc. I e o inc. VI e fica incluído inc. VII no *caput*, conforme segue:
 
 “Art. 9º Constituem recursos financeiros do FUNCULTURA:
 
@@ -65,7 +67,7 @@ VII – outros recursos, créditos e rendas adicionais ou extraordinários que, 
 
 **Art. 4º** Os valores revertidos ao Fundo de Reforma e Desenvolvimento Municipal por ocasião da extinção do Fundo Monumenta Porto Alegre serão transferidos ao FUNCULTURA a partir da data de publicação desta Lei Complementar, permanecendo a obrigação de que sejam empregados exclusivamente na recuperação de bens culturais reconhecidos por lei.
 
-**Art. 5º** Fica alterado o caput e o inc. I do art. 3º da Lei nº 7.328, de 4 de outubro de 1993, e alterações posteriores, conforme segue:
+**Art. 5º** Fica alterado o *caput* e o inc. I do art. 3º da Lei nº 7.328, de 4 de outubro de 1993, e alterações posteriores, conforme segue:
 
 “Art. 3º Constituem recursos financeiros do FUMPROARTE:
 
@@ -197,9 +199,13 @@ XI – o inc. II do art. 3º da Lei nº 7.328, de 4 de outubro de 1993.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 de setembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

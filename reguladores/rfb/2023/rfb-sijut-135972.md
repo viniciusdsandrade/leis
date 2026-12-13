@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135972
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135972/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "135972"
-sha256_texto: "3c3d2122adfaea70f9d1f8248ee94cd194cb7f9da3e39044834762bb45b5bcd6"
+sha256_texto: "af1c3b59811a620d4d96c7546939bd99f255111a8090cdcd07a604880b52ff3f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98284, de 17 de novembro de 2023
@@ -60,7 +60,7 @@ executar duas ou mais funções diferentes, alternativas ou complementares, clas
 
 15. Conforme a orientação das Nesh supracitadas, não sendo possível identificar a função principal da mercadoria para aplicação da Nota Legal 3 da Seção XI, deve-se recorrer à RGI 3 c):
 
-c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica- se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. (grifou-se)
+c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. (grifou-se)
 
 16. Consequentemente, diante das subposições de primeiro nível previamente consideradas como pertinentes ao caso, pela aplicação da RGI 3 c), a mercadoria resta abarcada pela subposição de primeiro nível 9018.90, que não apresenta desdobramentos em subposições de segundo nível, mas contém aberturas regionais em itens: 9018.90 - Outros instrumentos e aparelhos: 9018.90.10 Para transfusão de sangue ou infusão intravenosa 9018.90.2 Bisturis 9018.90.3 Litótomos e litotritores 9018.90.40 Rins artificiais 9018.90.50 Aparelhos de diatermia 9018.90.6 Aparelhos para medida da pressão arterial 9018.90.9 Outros
 

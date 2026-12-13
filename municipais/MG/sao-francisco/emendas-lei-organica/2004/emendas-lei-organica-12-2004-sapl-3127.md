@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saofrancisco.mg.leg.br/norma/3127"
 fonte_texto: "https://sapl.saofrancisco.mg.leg.br/media/sapl/public/normajuridica/2004/3127/emenda_no_12-2004.pdf"
 sha256_fonte: "9c3b0922fb01fe0e4c02bc683651fce6152571d95844169235256ee3952fd94d"
-sha256_texto: "170b05c2989219304d992f185b83ef72d7c42507abbcad9068897b2175c41006"
+sha256_texto: "44ec19002aa6d72fac8590369fd48c700f9489dc829d3fb13383de09cea7d4d3"
 baixado_em: "2026-10-15"
 ---
 
@@ -413,7 +413,7 @@ ESTADO DE MINAS GERAIS
 
 XV - Prestar a Câmara Municipal, dentro de 15 (quinze) dias, as informações pela mesma solicitadas, salvo prorrogação, a seu pedido e por prazo determinado, em face da complexidade da matéria ou da dificuldade de obtenção, nas respectivas fontes, dos dados requeridos;
 
-XVI - Aplicar multas previstas em lei e contratos, bem como revê- las quando impostos irregularmente.”
+XVI - Aplicar multas previstas em lei e contratos, bem como revê-las quando impostos irregularmente.”
 
 **Art. 53** - Acrescenta §§ 3o, 4o e 5o ao Art. 140 da Lei Orgânica, com a seguinte redação:
 

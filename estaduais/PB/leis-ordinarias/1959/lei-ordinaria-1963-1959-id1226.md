@@ -21,7 +21,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 1.963, DE 26 DE JANEIRO DE 1959• Reconhece de utilida de pública e concede sub- renção a Sociedade de A aro ao Batudante de Ram 810ồẠỊồẠ
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica reconhecida de ut1lidade publica "Sociedade de Amparo ao Fatudante de Remigio (SAER), com séde na cidade do mesmo nome.
 

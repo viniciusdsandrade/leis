@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6550"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6550/6550_texto_integral.pdf"
 sha256_fonte: "e3bf4b28b1f36b7619774e9ef995decffc5c35354b611ded774fadfff9c38a7d"
-sha256_texto: "3e6bc576dc06060d36abf1bdc7821d894abccc069fd788a9ce03c135be9c3f77"
+sha256_texto: "0d37c3961e70304701a7e24b1a67338e1fb22ee44cabc0682cb57c4987462309"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA TABELIÃO AGUINALDO XAVIER DE SOUZA” UMA VIA PÚBLICA DO MUNIC
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Tabelião Aguinaldo Xavier de Souza” parte da Rua 6 do loteamento Parque São Martinho e Rua Projetada 1 da Chácara Eglantina “Parque Prado”, com início na Rua 1 do primeiro e término na avenida projetada 2 do segundo.
+**Artigo 1º** - Fica denominada “Rua Tabelião Aguinaldo Xavier de Souza” parte da Rua 6 do loteamento Parque São Martinho e Rua Projetada 1 da Chácara Eglantina “Parque Prado”, com início na Rua 1 do primeiro e término na avenida projetada 2 do segundo.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

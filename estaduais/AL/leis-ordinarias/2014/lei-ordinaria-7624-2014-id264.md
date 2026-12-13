@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7624"
 data: 2014-05-21
-ementa: "ACRESCENTA O ITEM &#8220;X-A&#8221; A TABELA B CONSTANTE NA LEI ESTADUAL Nº 3.185, DE 1º DE DEZEMBRO DE 1971, QUE DISPÕE SOBRE O CÓDIGO DE CUSTAS E EMOLUMENTOS."
+ementa: "ACRESCENTA O ITEM “X-A” A TABELA B CONSTANTE NA LEI ESTADUAL Nº 3.185, DE 1º DE DEZEMBRO DE 1971, QUE DISPÕE SOBRE O CÓDIGO DE CUSTAS E EMOLUMENTOS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/264"

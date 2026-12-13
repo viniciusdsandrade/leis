@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4656"
 data: 2018-08-20
-ementa: "REVOGA A LEI N. 392, DE 28 DE JUNHO DE 2017, QUE &#8220;DISPÕE SOBRE O PROGRAMA ESTADUAL DE COMBATE À OBSOLESCÊNCIA DE PRODUTOS NO ESTADO DO AMAZONAS&#8221;."
+ementa: "REVOGA A LEI N. 392, DE 28 DE JUNHO DE 2017, QUE “DISPÕE SOBRE O PROGRAMA ESTADUAL DE COMBATE À OBSOLESCÊNCIA DE PRODUTOS NO ESTADO DO AMAZONAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.828"
 fonte: "https://sapl.al.am.leg.br/norma/10161"

@@ -39,7 +39,7 @@ I – RECEITA DO ESTADO
 
 Em 1,00 ESPECIFICAÇÃO VALOR RECEITAS CORRENTES 2.767.789.798 Receita Tributária 1.073.326.000 Receita de Contribuições 12.750.000 Receita Patrimonial 1.038.000
 
-Receita de Serviços 117.800.000 Transferências Correntes 1.445.731.724 Outras Receitas Correntes 117.144.074 RECEITAS DE CAPITAL 614.970.146 Operações de Crédito 201.704.669 Alienação de Bens 160.000 Transferências de Capital 349.905.477 Outras Receitas de Capital 63.200.000 DEDUÇÃO DA RECEITA (272.896.163) Dedução da receita para formação do FUNDEF ( - ) (272.896.163) Total dos Recursos do Tesouro 3.109.863.781 Receita Própria de recolhimento descentralizado das Autarquias, Fundações e Fundos. (Exclusive Transferên- cias do Tesouro) 357.428.292 TOTAL GERAL DO ORÇAMENTO 3.467.292.073
+Receita de Serviços 117.800.000 Transferências Correntes 1.445.731.724 Outras Receitas Correntes 117.144.074 RECEITAS DE CAPITAL 614.970.146 Operações de Crédito 201.704.669 Alienação de Bens 160.000 Transferências de Capital 349.905.477 Outras Receitas de Capital 63.200.000 DEDUÇÃO DA RECEITA (272.896.163) Dedução da receita para formação do FUNDEF ( - ) (272.896.163) Total dos Recursos do Tesouro 3.109.863.781 Receita Própria de recolhimento descentralizado das Autarquias, Fundações e Fundos. (Exclusive Transferências do Tesouro) 357.428.292 TOTAL GERAL DO ORÇAMENTO 3.467.292.073
 
 #### CAPÍTULO III DA FIXAÇÃO DA DESPESA
 
@@ -71,9 +71,9 @@ Secretaria Executiva de Meio Ambiente, Recursos Hídricos e Naturais 13.370.634 
 
 #### CAPÍTULO V DA FIXAÇÃO DA DESPESA
 
-**Art. 7º** A despesa do Orçamento de Investimento das Empresas no mesmo valor da receita é fixada em R$ 347.149.968,00 (trezentos e quarenta e sete milhões, cento e quarenta e nove mil, novecentos e sessenta e oito reais), desdobrados em: R$ 1,00 ESPECIFICAÇÃO VALOR 1.SECRETARIA COORDENADORA DE INFRAESTRU- TURA E SERVIÇOS 179.079.813
+**Art. 7º** A despesa do Orçamento de Investimento das Empresas no mesmo valor da receita é fixada em R$ 347.149.968,00 (trezentos e quarenta e sete milhões, cento e quarenta e nove mil, novecentos e sessenta e oito reais), desdobrados em: R$ 1,00 ESPECIFICAÇÃO VALOR 1.SECRETARIA COORDENADORA DE INFRAESTRUTURA E SERVIÇOS 179.079.813
 
-1.1.Cia. de Abastecimento D'Água e Saneamento do Estado de Alagoas - CASAL 177.079.813 1.2. Serviços de Engenharia do Estado de Alagoas - SERVEAL 2.000.000 2.SECRETARIA COORDENADORA DE DESENVOLVIMENTO ECONÔMICO 161.603.046 2.1.Cia de Empreendimentos, Intermediação e Parcerias de Alagoas 3.726.000 2.2.Gás de Alagoas - ALGAS 45.246.696 2.3.Laboratório Industrial Farmacêutico de Alagoas - LIFAL 112.630.350 3.SECRETARIA COORDENADORA DE PLANEJAMENTO, GES- TÃO E FINANÇAS 5.775.000 3.1.Agência de Fomento do Estado de Alagoas - AFAL 5.775.000 4.SECRETARIA EXECUTIVA DE ADMINISTRAÇÃO, RECURSOS HUMANOS E PATRIMÔNIO 692.109 1.1.Cia. de Alagoana de Recursos Humanos e Patrimoniais - CARHP 692.109
+1.1.Cia. de Abastecimento D'Água e Saneamento do Estado de Alagoas - CASAL 177.079.813 1.2. Serviços de Engenharia do Estado de Alagoas - SERVEAL 2.000.000 2.SECRETARIA COORDENADORA DE DESENVOLVIMENTO ECONÔMICO 161.603.046 2.1.Cia de Empreendimentos, Intermediação e Parcerias de Alagoas 3.726.000 2.2.Gás de Alagoas - ALGAS 45.246.696 2.3.Laboratório Industrial Farmacêutico de Alagoas - LIFAL 112.630.350 3.SECRETARIA COORDENADORA DE PLANEJAMENTO, GESTÃO E FINANÇAS 5.775.000 3.1.Agência de Fomento do Estado de Alagoas - AFAL 5.775.000 4.SECRETARIA EXECUTIVA DE ADMINISTRAÇÃO, RECURSOS HUMANOS E PATRIMÔNIO 692.109 1.1.Cia. de Alagoana de Recursos Humanos e Patrimoniais - CARHP 692.109
 
 TOTAL DO ORÇAMENTO DE INVESTIMENTO 347.149.968
 

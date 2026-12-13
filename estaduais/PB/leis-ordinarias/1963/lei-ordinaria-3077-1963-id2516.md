@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.077 , de 19 de Setembro de 19 63 Autoriza o Govêr- no do Estado a conceder au- xílio e dá outras providênci as.
+LEI N. 3.077 , de 19 de Setembro de 19 63 Autoriza o Govêrno do Estado a conceder auxílio e dá outras providênci as.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,10 +27,10 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - A Secretaria de Educação e Cultura exerce - rá fiscalização na aplicação do auxílio concedido e exigirá a respectiva pres - tação de contas.
 
-**Art. 4º** - Fica o Govêrno do Estado igualmente autori- zado a abrir o crédito especial necessário ao atendimento da despesa prevista na presente Lei.
+**Art. 4º** - Fica o Govêrno do Estado igualmente autorizado a abrir o crédito especial necessário ao atendimento da despesa prevista na presente Lei.
 
 AO NO D. ORCIAL DESTA DATA 51\_11263 Em 20, \_ +9-9-63 e 9.10.6z
 
 - 2 -
 
-**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 19 de Setembro de 1963; 75º da Proclamação da República.
+**Art. 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Setembro de 1963; 75º da Proclamação da República.

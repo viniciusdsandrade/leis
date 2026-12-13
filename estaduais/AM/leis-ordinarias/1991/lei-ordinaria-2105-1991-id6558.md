@@ -55,9 +55,9 @@ b) Na mesma verba, o valor de Cr$ 200.000.000,00 (Duzentos Milhões de Cruzeiros
 
 c) O montante de Cr$ 150.000.000,00 (Cento e Cinqüenta Milhões de Cruzeiros) para apoio à realização do Festival Folclórico de Parintins.
 
-III - Na verba referente à Atividade 08.43.199.4184.000. Coor-denação e Manutenção do Sistema de Ensino Médio, integrante do Programa de Trabalho da Secretaria de Estado da Educação, Cultura e Desportos, o valor de Cr$ 200.000.000,00 (Duzentos Milhões de Cruzeiros) para Manutenção da Esco-la Agrotécnica de Tefé.
+III - Na verba referente à Atividade 08.43.199.4184.000. Coordenação e Manutenção do Sistema de Ensino Médio, integrante do Programa de Trabalho da Secretaria de Estado da Educação, Cultura e Desportos, o valor de Cr$ 200.000.000,00 (Duzentos Milhões de Cruzeiros) para Manutenção da Escola Agrotécnica de Tefé.
 
-IV - Na dotação relativa a atividade 01.01.001.4001.000- Administração e Processamento Legislativo, o montante de Cr$ 100.000.000,00 (Cem Milhões de Cruzeiros) para informatização das atividades do Poder Legislativo, com prio-ridade para as atividades administrativas e as relativas aos Gabinetes dos Lideres Partidários.
+IV - Na dotação relativa a atividade 01.01.001.4001.000- Administração e Processamento Legislativo, o montante de Cr$ 100.000.000,00 (Cem Milhões de Cruzeiros) para informatização das atividades do Poder Legislativo, com prioridade para as atividades administrativas e as relativas aos Gabinetes dos Lideres Partidários.
 
 V - Na verba destinada ao Projeto 09.51.264.3017.000 - Contribuição para Eletrificação do Interior do Estado, os seguintes valores:
 
@@ -83,13 +83,13 @@ i) Para a Eletrificação das Comunidades de Purupuru e Careiro do Castanho Cr$ 
 
 j) Para a Eletrificação das Comunidades de Ariaú Cr$ 3.000.000,00 Cr$ 7.013.000.000,00
 
-VI - Na verba destinada à atividade 15814874.138.000 - Contribuição à Entidades Comunitárias e Filantrópicas, sob a respon-sabilidade de execução, pela Secretaria do Trabalho e Ação Comunitária, o montante de Cr$ 30.000.000,00 (Trinta Milhões de Cruzeiros) para apoio e assistência aos indígenas e Entidades Assistenciais dedicadas à promo-ção dessa faixa da população amazonense.
+VI - Na verba destinada à atividade 15814874.138.000 - Contribuição à Entidades Comunitárias e Filantrópicas, sob a responsabilidade de execução, pela Secretaria do Trabalho e Ação Comunitária, o montante de Cr$ 30.000.000,00 (Trinta Milhões de Cruzeiros) para apoio e assistência aos indígenas e Entidades Assistenciais dedicadas à promoção dessa faixa da população amazonense.
 
 VII - Na dotação relativa ao Projeto 04140563.329.000 - Aplicação de Tecnologia Apropriadas, a Cargo da Secretaria de Estado da Produção Rural e Abastecimento, a verba de Cr$ 100.000.000,00 (Cem Milhões de Cruzeiros) destinada ao desenvolvimento e adaptação de sementes agrícolas a ser aplicada na área experimental da Colônia Agrícola Ipora.
 
 VIII - Na verba destinada a atividade 08.42.188.4182.000 - Apoio ao Ensino da Zona Rural, a cargo da Secretaria da Educação, Cultura e Desportos, o valor de Cr$ 50.000.000,00 (Cinqüenta Milhões de Cruzeiros) para apoio das atividades de ensino rural realizada pelo Centro de Treinamento de Urucará.
 
-IX - Na dotação destinada ao Projeto 13.96.447.3039.000 - Construção de Poços Tubulares sob a responsabilidade de execução pela Secretaria da Saúde, a serem locali-zados nas áreas periféricas de baixa renda dos Municípios de: Tefé, Coari, Parintins, Itacoatiara, Maués e Manacapuru, a verba de Cr$ 300.000.000,00 (Trezentos Milhões de Cruzeiros).
+IX - Na dotação destinada ao Projeto 13.96.447.3039.000 - Construção de Poços Tubulares sob a responsabilidade de execução pela Secretaria da Saúde, a serem localizados nas áreas periféricas de baixa renda dos Municípios de: Tefé, Coari, Parintins, Itacoatiara, Maués e Manacapuru, a verba de Cr$ 300.000.000,00 (Trezentos Milhões de Cruzeiros).
 
 X - Na dotação destinada ao Projeto 13.76.448.3048.000 - sob responsabilidade da Secretaria de Estado dos Transportes e Obras a verba de Cr$ 3.600.000.000,00 (Três Bilhões e Seiscentos Milhões de Cruzeiros) destinada a dotar de infra-estrutura sanitária básica, as sedes dos Municípios de Itacoatiara, Parintins, Tefé, Maués, Manacapuru, Boca do Acre, São Gabriel da Cachoeira, Carauari e Humaitá;
 
@@ -107,7 +107,7 @@ e) Para reaparelhamento do Instituto de Tecnologia da Amazônia - UTAM Cr$ 9.500
 
 f) Para construção de uma Escola com 06 salas de aula no Município de Juruá Cr$ 45.000.000,00
 
-g) Para construção de uma Escola na Comunida-de
+g) Para construção de uma Escola na Comunidade
 
 de Tamaniquá Cr$ 40.000.000,00
 
@@ -133,7 +133,7 @@ XVII - No Projeto 13764473.020.000 - Melhoria e Expansão dos Sistemas de Abaste
 
 XVIII - No Projeto 13.764483.048.000 - Obras e Saneamento Básico a verba de Cr$ 2.800.000.000,00 (Dois Bilhões e Oitocentos Milhões de Cruzeiros) para utilização na realização de obras e melhoramento dos serviços de saneamento básico dos Municípios de: Amaturá, Benjamin Constant, Atalaia do Norte, Santo Antônio do Icá, São Paulo de Olivença, Tonantins e Tabatinga.
 
-XIX - No Projeto 16905623.125 - Construção de Portos e Terminais Fluviais nos Municípios, fica destinado a verba de Cr$ 160.000.000,00 (Cento e Sessenta Milhões de Cruzei-ros), para a Construção, Implantação e Aparelhamento do Terminal Pesqueiro de Tabatinga, Cr$ 120.000.000,00 (Cento e vinte Milhões de Cruzeiros), para a Construção do Porto de Labrea e Cr$ 300.000.000,00 (Trezentos Milhões de Cruzeiros) para a Construção do Porto de Novo Airão.
+XIX - No Projeto 16905623.125 - Construção de Portos e Terminais Fluviais nos Municípios, fica destinado a verba de Cr$ 160.000.000,00 (Cento e Sessenta Milhões de Cruzeiros), para a Construção, Implantação e Aparelhamento do Terminal Pesqueiro de Tabatinga, Cr$ 120.000.000,00 (Cento e vinte Milhões de Cruzeiros), para a Construção do Porto de Labrea e Cr$ 300.000.000,00 (Trezentos Milhões de Cruzeiros) para a Construção do Porto de Novo Airão.
 
 XX - No Projeto 0842 1883.340 - Construção, Ampliação e/ou Recuperação de Escolas no Estado do Amazonas, o que segue:
 
@@ -163,7 +163,7 @@ Careiro/Castanho Cr$ 50.000.000,00
 
 d) Para construção de (um) 1 Auditório em Parintins Cr$ 150.000.000,00
 
-e) Para construção de (um) 1 Ginásio Cober-to em Fonte Boa Cr$ 150.000.000,00
+e) Para construção de (um) 1 Ginásio Coberto em Fonte Boa Cr$ 150.000.000,00
 
 XXII - No Projeto 16.88.534.3123.000 - Construção, Recuperação e/ou Pavimentação de Estradas, o que segue:
 
@@ -181,11 +181,11 @@ f) Para recuperação de Estrada Vicinais no Município de Nova Olinda do Norte 
 
 g) Para recuperação de Estradas Vicinais em Nhamundá Cr$ 200.000.000,00
 
-XXIII - Na atividade 11653634.218.000 - Atividades a Cargo da Empresa Amazonense de Turismo a verba de Cr$ 114.000.000,00 (Cento e Quatorze Milhões de Cruzeiros), destinada a implantação e manutenção do Pólo Turístico de Barcelos e Cr$ 150.000.000,00 (Cento e Cinqüenta Milhões de Cruzei-ros) para criação e manutenção de um Pólo Turístico em Parintins.
+XXIII - Na atividade 11653634.218.000 - Atividades a Cargo da Empresa Amazonense de Turismo a verba de Cr$ 114.000.000,00 (Cento e Quatorze Milhões de Cruzeiros), destinada a implantação e manutenção do Pólo Turístico de Barcelos e Cr$ 150.000.000,00 (Cento e Cinqüenta Milhões de Cruzeiros) para criação e manutenção de um Pólo Turístico em Parintins.
 
 XXIV - Na atividade 04.18.111.4369.000 - Apoio ao Programa de Assistência Técnica e Extensão Rural, o montante de Cr$ 50.000.000,00 (cinqüenta Milhões de Cruzeiros) para implantação de um Posto da Empresa
 
-Amazonense de Assistên-cia Técnica e Extensão Rural, no Municipio de Barcelos.
+Amazonense de Assistência Técnica e Extensão Rural, no Municipio de Barcelos.
 
 XXV – No projeto 16.91.575.3129.000 – Melhoramento e Pavimentação do Sistema Viário dos Municípios do Interior para recuperação, ampliação e pavimentação dos Sistemas Viários dos Municípios:
 
@@ -273,7 +273,7 @@ e) Iranduba Cr$ 1.000.000.000,00 Cr$ 5.000.000.000,00
 
 XXX - Na dotação relativa ao Projeto 15.41.185.3328.000 - Construção e Aparelhamento de Creches, o valor de Cr$ 20.000.000,00 (Vinte Milhões de Cruzeiros) para aquisição de instrumentos e mobiliário destinado a instrumentalização de creches em Láabrea.
 
-XXXI - Na atividade 03.07.021.4222.000 - Manutenção e Conservação de Prédios Públicos o montante de Cr$ 80.000.000,00 (Oitenta Milhões de Cruzeiros) para a reforma e recupera-ção da Delegacia de Lábrea.
+XXXI - Na atividade 03.07.021.4222.000 - Manutenção e Conservação de Prédios Públicos o montante de Cr$ 80.000.000,00 (Oitenta Milhões de Cruzeiros) para a reforma e recuperação da Delegacia de Lábrea.
 
 XXXII - No Projeto 03.07.025.3116.000 - Construção, Ampliação e/ou Recuperação de Prédios Públicos, o valor de Cr$ 50.000.000,00 (Cinqüenta Milhões de Cruzeiros) para a construção da Estação Rodoviária do Careiro/Castanho.
 
@@ -303,15 +303,15 @@ II - Ao Projeto 08.48.228.3242.000 - Construção e Recuperação de Quadras Pol
 
 III - Ao Projeto 04.14.080.3074.000 - Fomento a Produção o valor de Cr$ 287.000.000,00 (duzentos e Oitenta e Sete Milhões de Cruzeiros), tendo como compensação o mesmo valor, retirado do Projeto 04.14.080.3075.000 - Incentivo a Produção de Grãos e Olerícolas.
 
-IV - Ao Projeto 04.18.110.3088.000 - Apoio ao Desenvolvimen-to do Cooperativismo o montante de Cr$ 594.000.000,00 (Quinhentos e Noventa e Quatro Milhões de Cruzeiros), compensados nos valores - Cr$ 294.000.000,00 (Duzentos e No-venta e Quatro Milhões de Cruzeiros), reduzidos do Proje-to 04.14.080.3075.000 - Incentivos a Produção de Grãos e Olerícolas e Cr$ 300.000.000,00 (Trezentos Milhões de Cruzeiros) do Projeto 04.15.087.3077.000 - Controle Zoosanitário do Rebanho bovino, todos integrantes do Programa de Trabalho da Secretaria de Produção Rural e Abastecimento.
+IV - Ao Projeto 04.18.110.3088.000 - Apoio ao Desenvolvimento do Cooperativismo o montante de Cr$ 594.000.000,00 (Quinhentos e Noventa e Quatro Milhões de Cruzeiros), compensados nos valores - Cr$ 294.000.000,00 (Duzentos e Noventa e Quatro Milhões de Cruzeiros), reduzidos do Projeto 04.14.080.3075.000 - Incentivos a Produção de Grãos e Olerícolas e Cr$ 300.000.000,00 (Trezentos Milhões de Cruzeiros) do Projeto 04.15.087.3077.000 - Controle Zoosanitário do Rebanho bovino, todos integrantes do Programa de Trabalho da Secretaria de Produção Rural e Abastecimento.
 
-V- À Atividade - 06.30.174.4241.000 - Coordenação e Manuten-ção dos Serviços de Policiamento Civil, vinculado a Secretaria de Estado da Segurança Pública o valor de Cr$ 80.000.000,00 (Oitenta Milhões de Cruzeiros) para a implantação e Manu-tenção da Delegacia de Defesa do Meio Ambiente, tendo como
+V- À Atividade - 06.30.174.4241.000 - Coordenação e Manutenção dos Serviços de Policiamento Civil, vinculado a Secretaria de Estado da Segurança Pública o valor de Cr$ 80.000.000,00 (Oitenta Milhões de Cruzeiros) para a implantação e Manutenção da Delegacia de Defesa do Meio Ambiente, tendo como
 
 compensação o mesmo valor, retirado do Projeto 03.10.025.3378.000 - Construção da Sede da Secretariando Meio Ambiente, Ciência e Tecnologia do Amazonas.
 
 VI - Ao Projeto 13.76.447.3020.000 - Melhoria e Expansão do Sistema de Abastecimento de Água - o valor de Cr$ 3.000.000.000,00 (Três Bilhões de Cruzeiros) compensados no mesmo valor pela redução da dotação alocada no Projeto 07.40.183.3006.000 - Implementação do Programa de Interiorização e Desenvolvimento - PID.
 
-VII - À Atividade 11.62.346.4217.000 - Apoio a Micro e Pequena Empresa alocada no Programa de Trabalho da Secretaria da Economia, Fazenda e Turismo - o valor Cr$ 1.400.000.000,00 (Hum Bilhão e Quatrocentos Milhões de Cruzeiros), reduzido do Projeto 03.40.183.3015.000 - Contribuição para Projetos Especiais sob encargo da Secretaria de Estado do Planeja-mento e Articulação com Municípios.
+VII - À Atividade 11.62.346.4217.000 - Apoio a Micro e Pequena Empresa alocada no Programa de Trabalho da Secretaria da Economia, Fazenda e Turismo - o valor Cr$ 1.400.000.000,00 (Hum Bilhão e Quatrocentos Milhões de Cruzeiros), reduzido do Projeto 03.40.183.3015.000 - Contribuição para Projetos Especiais sob encargo da Secretaria de Estado do Planejamento e Articulação com Municípios.
 
 VIII - Ao Projeto 06.30.174.3139.000 - Reaparelhamento dos Serviços de Polícia à Cargo da Secretaria de Estado da Segurança Pública, o valor de Cr$ 1.000.000.000,00 (Hum Bilhão de Cruzeiros), compensados pelo menor valor reduzido da Reserva de Contingência.
 
@@ -325,15 +325,15 @@ Cruzeiros) do Projeto 04.14.075.3072.000 - Insumos e Implementos Agropecuários 
 
 I - a abrir, durante o exercício, Crédito Suplementar para fins de custeio ate o limite de 25% do total da despesa fixada nesta Lei, (§ 8º, art. 157 da C E) observado o disposto no Art. 159, V da Constituição Estadual e nos artigos 7º, inciso I, e 43 da Lei Federal nº 4.320, de 17de março de 1964;
 
-II - a criar, através de Decretos, projetos e/ou atividades, elementos, subelementos e itens de despesas, para aplica- ção de recursos transferidos mediante convênios, até o limite total, daquelas transferências.
+II - a criar, através de Decretos, projetos e/ou atividades, elementos, subelementos e itens de despesas, para aplicação de recursos transferidos mediante convênios, até o limite total, daquelas transferências.
 
 Parágrafo Único - A autorização referida no inciso I deste artigo, quando destinada a suprir insuficiências nas dotações referentes a despesas com o pagamento de débitos constantes de precatórias judiciais, não onera o limite previsto no mencionado inciso.
 
-**Art. 8º** - O Pagamento de despesas com endividamento não poderão exceder, no exercício, o correspondente a 15% da receita tributária efetiva-mente realizada.
+**Art. 8º** - O Pagamento de despesas com endividamento não poderão exceder, no exercício, o correspondente a 15% da receita tributária efetivamente realizada.
 
 **Art. 9º** - Os Orçamentos-Programas das entidades da Administração Indireta, discriminarão as despesas que correrão à conta de seus recursos próprios, convênios e transferências do Tesouro Estadual, os quais deverão
 
-apresentar a mesma forma do Orçamento Geral do Estado, contendo as discri-minações por funções, programas, subprogramas, projetos, atividades, cate-gorias e itens de despesas, na conformidade com os preceitos em vigor e serão aprovados por Decreto do Poder Executivo.
+apresentar a mesma forma do Orçamento Geral do Estado, contendo as discriminações por funções, programas, subprogramas, projetos, atividades, categorias e itens de despesas, na conformidade com os preceitos em vigor e serão aprovados por Decreto do Poder Executivo.
 
 Parágrafo Único - A liberação de recursos à conta do presente Orçamento para as Entidades da Administração Indireta, fica condicionada à aprovação dos respectivos orçamentos próprios.
 

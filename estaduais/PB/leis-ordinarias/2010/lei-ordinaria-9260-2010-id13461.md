@@ -105,7 +105,7 @@ II - integralidade das atividades e componentes de cada um dos di versos serviç
 
 III - controle social, a ser exercido através de mecanismos e procedimentos que garantam à sociedade informações, representações técnicas e participações nos processos de formulação de políticas, planejamento e avaliação relacionados aos serviços públicos de saneamento básico;
 
-IV - regionalização, consistente no planejamento, regulação. fi scalização e prestação dos serviços de saneamento em economia de escala;
+IV - regionalização, consistente no planejamento, regulação. fiscalização e prestação dos serviços de saneamento em economia de escala;
 
 V - fortalecimento dos órgãos estaduais criados para a gestão. execução. regulação e fiscalização de serviços de saneamento básico;
 
@@ -161,7 +161,7 @@ V - de entidades técnicas, organizações da sociedade civil e de defesa do con
 
 ##### Seção I Disposições Gerais
 
-**Art. 14.** O Plano Estadual de Saneamento Básico será editado pelo Poder Executivo Estadual, sob a coordenação da Secretaria de Estado da Infraestrutura - SElE, com a participação dos Municípios envolvidos, e considerará as regiões metropolitanas. aglomerações urbanas e micro- regiões, criadas na forma do art. 24 da Constituição do Estado da Paraíba.
+**Art. 14.** O Plano Estadual de Saneamento Básico será editado pelo Poder Executivo Estadual, sob a coordenação da Secretaria de Estado da Infraestrutura - SElE, com a participação dos Municípios envolvidos, e considerará as regiões metropolitanas. aglomerações urbanas e micro-regiões, criadas na forma do art. 24 da Constituição do Estado da Paraíba.
 
 **Parágrafo único.** O Plano Estadual de Saneamento Básico subsidiará os Planos Regionais e Municipais.
 

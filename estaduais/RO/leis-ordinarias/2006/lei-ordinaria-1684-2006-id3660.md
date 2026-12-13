@@ -19,11 +19,11 @@ LEI N°1684, DE 06 DE DEZEMBRO DE 2006. Autoriza o Poder Executivo a abrir créd
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito especial, para o atendimento de despesas correntes no presente exercício, até o montante de R$ 22.000,00 (vinte e dois mil reais) em favor da Fun- dação de Hematologia e Hemoterapia do Estado de Rondônia - FHEMERON.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito especial, para o atendimento de despesas correntes no presente exercício, até o montante de R$ 22.000,00 (vinte e dois mil reais) em favor da Fundação de Hematologia e Hemoterapia do Estado de Rondônia - FHEMERON.
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias e excesso de arrecadação, indicados no anexo I e II desta Lei e nos montantes especificados.
 
-**Parágrafo único.** O excesso de arrecadação indicado no "caput" deste artigo é proveniente de recur- sos oriundos do convênio n° 4392/2005 - Capacitação de profissionais do hemocentro de Rondônia, apu- rados no extrato de saldo bancário.
+**Parágrafo único.** O excesso de arrecadação indicado no "caput" deste artigo é proveniente de recursos oriundos do convênio n° 4392/2005 - Capacitação de profissionais do hemocentro de Rondônia, apurados no extrato de saldo bancário.
 
 **Art. 3º.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 06 de dezembro de 2006, 118° da República. IVO NARCISO CASSOL
 

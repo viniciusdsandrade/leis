@@ -269,7 +269,7 @@ Do direito ao trabalho
 
 **Art. 37.** É assegurada a não discriminação e o oferecimento de oportunidades em iguais condições em todas as iniciativas realizadas dentro do estabelecimento prisional, não podendo eventual isolamento ou alocação em espaços de convivência específicos representar impedimento ao oferecimento de vagas e oportunidades.
 
-**Art. 38.** É assegurado à pessoa LGBTQIA+ privada de liberdade o oferecimento de vagas de capacitação e de trabalho nas oficinas ligadas ao Programa de Capacitação Profissional e Implementação de Oficinas Permanentes (PROCAP) ou a outro programa que venha a sucedê- lo, aliando-se à possibilidade de integração ao mercado de trabalho ainda dentro do sistema penitenciário.
+**Art. 38.** É assegurado à pessoa LGBTQIA+ privada de liberdade o oferecimento de vagas de capacitação e de trabalho nas oficinas ligadas ao Programa de Capacitação Profissional e Implementação de Oficinas Permanentes (PROCAP) ou a outro programa que venha a sucedê-lo, aliando-se à possibilidade de integração ao mercado de trabalho ainda dentro do sistema penitenciário.
 
 **Art. 39.** É vedado o trabalho degradante ou humilhante em virtude da intersexualidade, da identidade de gênero e/ou da orientação afetiva, emocional e/ou sexual da pessoa privada de liberdade.
 

@@ -551,7 +551,7 @@ Resumo do Projeto: Publicação de livro sobre a cultura e a tradição judaica,
 
 ÁREA: 9 MUSEUS E MEMÓRIA (Artigo 18 , § 1º )
 
-243740 - CanecÃ£o
+243740 - Canecão
 
 BONUSKLEFER EMPREENDIMENTOS SPE SA
 

@@ -17,15 +17,15 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 822 22 de novembro de 19 93 ' de
 
-Reajusta vencimentos, soldos, proventos e pensões dos servidores públicos do P2 der Executivo, e dá outras providên- cias.
+Reajusta vencimentos, soldos, proventos e pensões dos servidores públicos do P2 der Executivo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os vencimentos básicos e soldos dos servi- dores do Poder Executivo, vigentes no mês de setembro, ficam reajus- tados, a partir do mês de novembro, em 100% (cem por cento), confor- me tabelas em anexo.
+**Art. 10** - Os vencimentos básicos e soldos dos servidores do Poder Executivo, vigentes no mês de setembro, ficam reajustados, a partir do mês de novembro, em 100% (cem por cento), conforme tabelas em anexo.
 
 Parágrafo Onico - No mês de outubro sera acrescido, às remunerações dos servidores, o valor correspondente a 100% (cem por cento) do respectivo vencimento básico ou soldo, como antecipação do reajuste a que se refere o caput deste artigo.
 
-**Art. 20** - As remunerações dos cargos em comissão, vi- gentes no mês de setembro, ficam reajustadas em duas parcelas iguais, não cumulativas, de 43% (quarenta e três por cento), aplicadas nos me ses de outubro e novembro.
+**Art. 20** - As remunerações dos cargos em comissão, vigentes no mês de setembro, ficam reajustadas em duas parcelas iguais, não cumulativas, de 43% (quarenta e três por cento), aplicadas nos me ses de outubro e novembro.
 
 **Art. 30** - O disposto no art. 10 desta Lei, estende-se aos proventos de aposentadoria e reforma, a às pensões, em obe~iênc.:i.~ A ao disposto no art. 40 §§ 30 e 40, da Constituição Federal, a a qu~(., ta do salário família. ~
 
@@ -33,13 +33,13 @@ CAE/nvs
 
 -2-
 
-**Art. 40** - Aplica-se ao reajuste concedido por esta Lei, a determinação do art. 30 § 40 da Lei Complemen- tar no 11, de 11 de setembro de 1991.
+**Art. 40** - Aplica-se ao reajuste concedido por esta Lei, a determinação do art. 30 § 40 da Lei Complementar no 11, de 11 de setembro de 1991.
 
-Art. so - Para ocorrer com as despesas de- correntes desta Lei fica ao Poder Executivo autorizado a abrir, no corrente exercício, crédito suplementar de até Cr$ 5.000.000.000,00 (cinco bilhões de cruzeiros reais).
+Art. so - Para ocorrer com as despesas decorrentes desta Lei fica ao Poder Executivo autorizado a abrir, no corrente exercício, crédito suplementar de até Cr$ 5.000.000.000,00 (cinco bilhões de cruzeiros reais).
 
 **Art. 60** - Esta Lei entra em vigor na data de sua publicação retroagindo seus efeitos a lO de outubro de 1993.
 
-**Art. 70** - Revogam-se as disposições em con- trário.
+**Art. 70** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em
 

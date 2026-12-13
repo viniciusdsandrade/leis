@@ -7,11 +7,11 @@ data: "2018-12-27"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 17.13000006553-7/ <a href=\"http://dopaonlineupload.procempa.com.br/dopaonlineupload/2743_ce_243738_1.pdf\"\" target=\"_blank\"> http://dopaonlineupload.procempa.com.br/dopaonlineupload/2743_ce_243738_1.pdf\"</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 17.13000006553-7/ http://dopaonlineupload.procempa.com.br/dopaonlineupload/2743_ce_243738_1.pdf\""
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/41908"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2018/41908/lei_complementar_no_839.pdf"
 sha256_fonte: "65313af79b15064d28297ab1aece55f0efa81d388037096cba105f526c11c033"
-sha256_texto: "8433e90a7254073e44f5db2224b3d90aa0fa10c196c0e495fb5a944077785a48"
+sha256_texto: "01e432b4f6ba81116ec5df22592b465587461e864e2ad93c7d1489427ea6df68"
 baixado_em: "2026-10-28"
 ---
 
@@ -237,7 +237,7 @@ III – prestar serviços a instituições integrantes do sistema financeiro ao 
 
 **§ 1º** Os custos decorrentes da contratação do seguro de que trata o caput deste artigo serão cobertos com recursos do Plano de Gestão Administrativa.
 
-**§ 2º** Em caso de condenação judicial transitada em julgado, o dirigente, ex- dirigente, empregado ou ex-empregado referidos no caput deste artigo deverão ressarcir à POAPrev todo os custos incorridos com sua defesa, além dos eventuais prejuízos que houver causado àquela entidade, a seus participantes, assistidos e patrocinadores.
+**§ 2º** Em caso de condenação judicial transitada em julgado, o dirigente, ex-dirigente, empregado ou ex-empregado referidos no caput deste artigo deverão ressarcir à POAPrev todo os custos incorridos com sua defesa, além dos eventuais prejuízos que houver causado àquela entidade, a seus participantes, assistidos e patrocinadores.
 
 **§ 3º** A POAPrev não irá complementar, em hipótese alguma, o custeio da defesa referida no caput deste artigo que ultrapasse o valor coberto em seguro.
 

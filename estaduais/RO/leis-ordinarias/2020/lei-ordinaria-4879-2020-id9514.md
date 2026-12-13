@@ -85,9 +85,9 @@ Setor 4, Quadra 67, Lote
 
 Linha 135, Setor 12, Lote Imóvel novo, avaliado e R$ MAT. 41.417 VILHENA 59 R1, Gleba Corumbiara aceito pelo IPERON 24.182.280,36 Imóvel listado na Lei n° Av: Barão do Rio Branco 3.478, de 8 de dezembro c/ Rua Pimenta Bueno, de 2014 e transferido MAT. 3.208 VILHENA R$ 67.786,54 Setor 1, Quadra 54, Lote mediante Decreto nº 15. 21.429, de 29 de novembro de 2016.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 27/10/2020, às 14:02, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0014218027 e o código CRC 28FB4891. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=159148… 3/4
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0014218027 e o código CRC 28FB4891. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=159148… 3/4
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0064.544316/2019-82 SEI nº 0014218027
 

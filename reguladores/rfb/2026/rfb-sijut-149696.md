@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149696
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149696/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149696"
-sha256_texto: "13ffe52d27eb7e24fcfc7abfe607a8c878df23fd8cfe2fb4637cd86fbd54abbd"
+sha256_texto: "e2f2df95962dd7c0a935d3ed054c2168e7263b20487ddfe72775c9b453aacbe7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 25, de 25 de fevereiro de 2026
@@ -91,7 +91,7 @@ Dispositivos Legais: Lei Complementar nº 123, de 2006: arts. 1º, 3º, 13; § d
 
 7. A solução da divergência consiste em saber se os serviços de instalação, manutenção e reparação hidráulica, elétrica, sanitária, de gás e de sistemas contra incêndio, quando realizado por empresa optante pelo Simples Nacional, são tributados com base no Anexo III à Lei Complementar nº 123, de 2006 (que inclui a contribuição previdenciária patronal) ou com base no Anexo IV (que não a inclui), bem como para determinar sua a sujeição à retenção de 11% de contribuição previdenciária.
 
-8. A contraposição das ementas das Soluções de Consulta nºs 113, de 2009, da Disit da 7ª Região Fiscal e 99, de 2009, da Disit da 10ª Região Fiscal com as Soluções da Disit da 9ª Região Fiscal confirma a divergência objeto da Representação em relação ao fatos geradores ocorridos a partir de 1º de janeiro de 2009. Configurada a divergência entre as soluções dadas a consultas sobre o mesmo assunto, torna- se necessária a solução, a fim de que seja uniformizado o entendimento sobre a matéria e de impedir que o mesmo fato seja tributado de forma diversa, pois isso contraria o princípio da isonomia tributária, previsto no art. 150, inciso II, da Constituição Federal.
+8. A contraposição das ementas das Soluções de Consulta nºs 113, de 2009, da Disit da 7ª Região Fiscal e 99, de 2009, da Disit da 10ª Região Fiscal com as Soluções da Disit da 9ª Região Fiscal confirma a divergência objeto da Representação em relação ao fatos geradores ocorridos a partir de 1º de janeiro de 2009. Configurada a divergência entre as soluções dadas a consultas sobre o mesmo assunto, torna-se necessária a solução, a fim de que seja uniformizado o entendimento sobre a matéria e de impedir que o mesmo fato seja tributado de forma diversa, pois isso contraria o princípio da isonomia tributária, previsto no art. 150, inciso II, da Constituição Federal.
 
 9. Quanto às Soluções de Consultas nºs 350, de 2008, da SRRF da 8ª Região Fiscal e 249, de 2007 da SRRF da 10ª Região Fiscal, não se contrapõem às da SRRF da 9ª Região Fiscal vez que são anteriores às alterações introduzidas pela Lei
 
@@ -159,7 +159,7 @@ de-obra ou empreitada, inclusive em regime de trabalho temporário, a partir da 
 
 (...)
 
-**Art. 117.** Estarão sujeitos à retenção, se contratados mediante cessão de mão- de-obra ou empreitada, observado o disposto no art. 149, os serviços de:
+**Art. 117.** Estarão sujeitos à retenção, se contratados mediante cessão de mão-de-obra ou empreitada, observado o disposto no art. 149, os serviços de:
 
 (...)
 

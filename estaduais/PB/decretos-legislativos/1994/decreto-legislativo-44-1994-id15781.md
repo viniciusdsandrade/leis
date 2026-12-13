@@ -25,7 +25,7 @@ A ASSEMBLÉIA LEGISLATIVA DECRETA
 
 Ant. 10 - A fima.yiQAaQ.0Lo do GovoA.nad.ofL do Estado senJâ equivalente a do Pnesldente da A ssm blela Legislativa, sendo composta pon dois tenço [2/3] do. subsídios o. (í/3) de fiepues entação.
 
-**§ 10.** - A fimuneAacão do lUce-GoveAnadon senã equivalente à do De­ putado Estadual obedecendo a mesma composição definida no caput deste antigo.
+**§ 10.** - A fimuneAacão do lUce-GoveAnadon senã equivalente à do Deputado Estadual obedecendo a mesma composição definida no caput deste antigo.
 
 **§ 20** - A fimunoAação do Secfietãfilo de Estado sonã equivalente ã do Deputado Estadual.
 

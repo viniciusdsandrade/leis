@@ -87,7 +87,7 @@ Art. 2Q - As diretrizes, os objetivos, as metas e as\* despesas a que se refere 
 
 imponham essa necessidade. j
 
-**Art. 50** - Esta Lei entra em vigor na data de sua publi- cação,
+**Art. 50** - Esta Lei entra em vigor na data de sua publicação,
 
 **Art. 60** - Revogam-se as disposições em contrário.
 

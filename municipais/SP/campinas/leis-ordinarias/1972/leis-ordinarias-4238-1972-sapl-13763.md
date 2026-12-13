@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13763"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13763/13763_texto_integral.pdf"
 sha256_fonte: "0fe8611d7b3a4a48e200e806edf9bd48328f7e9063d96e01426631719a3fb787"
-sha256_texto: "fc0a05aad04195f0e98295ecb0ce0503dce20ee2edeaf71cd78dc51972eb1cca"
+sha256_texto: "73a0631a6afe0cda15c7bd31b2fd5a01f71b836003cc27637e91d7b5861977f9"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,15 +23,15 @@ ALTERA O VALOR DO AUXÍLIO CONCEDIDO PELA LEI Nº 3947 DE 28 DE DEZEMBRO DE 1970
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ O auxilio de Cr$ 60.000,00 (sessenta mil cruzeiros) anuais, concedidos pela Lei nº 3947 de 28 de dezembro de 1970, à Sociedade Campineira de Educação e Instrução, mantedora da Universidade Católica de Campinas, fica alterado para Cr$ 200.000,00 (duzentos mil cruzeiros), com vigência a partir do exercício de 1973.
+**Artigo 1º** - O auxilio de Cr$ 60.000,00 (sessenta mil cruzeiros) anuais, concedidos pela Lei nº 3947 de 28 de dezembro de 1970, à Sociedade Campineira de Educação e Instrução, mantedora da Universidade Católica de Campinas, fica alterado para Cr$ 200.000,00 (duzentos mil cruzeiros), com vigência a partir do exercício de 1973.
 
-**Artigo 2º** ­ O critério da seleção dos alunos bolsistas será o da entidade mencionada no artigo 1º desta lei, homologada pelo Prefeito.
+**Artigo 2º** - O critério da seleção dos alunos bolsistas será o da entidade mencionada no artigo 1º desta lei, homologada pelo Prefeito.
 
-**Artigo 3º** ­ Fica autorizado Executivo a fazer novo convênio com a Sociedade Campineira de Educação e Instrução, pelo qual se estabelecerá que uma percentagem da distribuição de bolsas ficará a critério do Prefeito.
+**Artigo 3º** - Fica autorizado Executivo a fazer novo convênio com a Sociedade Campineira de Educação e Instrução, pelo qual se estabelecerá que uma percentagem da distribuição de bolsas ficará a critério do Prefeito.
 
-**Artigo 4º** ­ As despesas decorrentes desta lei correrão por verba própria a ser consiganda no orçamento futuro.
+**Artigo 4º** - As despesas decorrentes desta lei correrão por verba própria a ser consiganda no orçamento futuro.
 
-**Artigo 5º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 27 de dezembro de 1972
 

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "654"
 data: 2017-12-20
-ementa: "INSTITUI O PROGRAMA DO JOVEM APRENDIZ DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS &#8211; PROJALE, VOLTADO À FORMAÇÃO TÉCNICO-PROFISSIONAL DE JOVENS, MEDIANTE ATIVIDADES TEÓRICAS E PRÁTICAS DESENVOLVIDAS NO AMBIENTE DE TRABALHO."
+ementa: "INSTITUI O PROGRAMA DO JOVEM APRENDIZ DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS – PROJALE, VOLTADO À FORMAÇÃO TÉCNICO-PROFISSIONAL DE JOVENS, MEDIANTE ATIVIDADES TEÓRICAS E PRÁTICAS DESENVOLVIDAS NO AMBIENTE DE TRABALHO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 1047"
 fonte: "https://sapl.al.am.leg.br/norma/9991"
@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 Poder Legislativo Assembleia Legislativa do Estado do Amazonas RESOLUÇÃO LEGISLATIVA N. 654, DE 19 DE DEZEMBRO DE 2017.
 
-INSTITUI o Programa do Jovem Aprendiz da Assembleia Legislativa do Estado do Amazonas - PROJALE, voltado à formação técnico- profissional de jovens, mediante atividades teóricas e práticas desenvolvidas no ambiente de trabalho.
+INSTITUI o Programa do Jovem Aprendiz da Assembleia Legislativa do Estado do Amazonas - PROJALE, voltado à formação técnico-profissional de jovens, mediante atividades teóricas e práticas desenvolvidas no ambiente de trabalho.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma que estabelece o artigo 17, I, a da Resolução Legislativa n. 469, de 19 de março de 2010, Regimento Interno, faz saber aos que a presente virem que promulga a seguinte
 
@@ -29,7 +29,7 @@ RESOLUÇÃO LEGISLATIVA:
 
 **Art. 3.º** O jovem aprendiz, conforme contrato de trabalho, receberá valor de 50% do salário mínimo vigente.
 
-**Parágrafo único.** O número de jovens aprendizes contratados não poderá ser superior a 10% (dez por cento) do total de cargos do quadro de provimento efetivo da Assembleia reservando- se, do quantitativo total de vagas 10% (dez por cento) para estudantes com necessidades especiais, compatível com a atividade a ser realizada e 15% (quinze por cento) para jovens comprovadamente carentes, com renda familiar per capita de meio salário mínimo.
+**Parágrafo único.** O número de jovens aprendizes contratados não poderá ser superior a 10% (dez por cento) do total de cargos do quadro de provimento efetivo da Assembleia reservando-se, do quantitativo total de vagas 10% (dez por cento) para estudantes com necessidades especiais, compatível com a atividade a ser realizada e 15% (quinze por cento) para jovens comprovadamente carentes, com renda familiar per capita de meio salário mínimo.
 
 **Art. 4.º** A Assembleia Legislativa poderá estabelecer convênios ou contratos com autarquias, fundações, agentes de integração e instituições de ensino, estabelecendo os critérios e competências para a perfeita efetivação do PROJALE.
 

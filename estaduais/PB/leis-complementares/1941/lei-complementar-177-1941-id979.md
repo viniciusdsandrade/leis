@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 177 de 23 de Julho de 19 41 Autoriza o Governo do Estado a desa- propriar terrenos, imoveis e benfeitori- as para instalação de uma fábrica de in- CO,A. TOURINHO S/A. O Interventor Federal int•- creto-lel fede di Parabe, de de Abril de 19, e com aprova- ção do Departamento Administrativo; CONSIDERANDO • necessidade de incentivar a in- dústria como amparo á produção e fomento da riqueza geral; CONSIDERANDO que a instalação de uma fábrica para industrializaçao, beneficiamento e aproveitamento do côco, na vila de Cabedélo, no municipio desta Capital, pela CIA. INDUS- DECRETA:
+Decreto-Lei n. 177 de 23 de Julho de 19 41 Autoriza o Governo do Estado a desapropriar terrenos, imoveis e benfeitorias para instalação de uma fábrica de in- CO,A. TOURINHO S/A. O Interventor Federal int•- creto-lel fede di Parabe, de de Abril de 19, e com aprovação do Departamento Administrativo; CONSIDERANDO • necessidade de incentivar a indústria como amparo á produção e fomento da riqueza geral; CONSIDERANDO que a instalação de uma fábrica para industrializaçao, beneficiamento e aproveitamento do côco, na vila de Cabedélo, no municipio desta Capital, pela CIA. INDUS- DECRETA:
 
-**Art. 1º** - Fica o Govérno do Estado autorizado a desa- propriar terrenos, imóveis e benfeitorias necessários á instala- gao da fabrica destinada a industrialização, utilização e bere- riciamento do coco, em Cabedelo, no municipio desta Capital, da CIA. INDUSTRIAS REUNIDAS DO COCO, A. TOURINHO S/A.
+**Art. 1º** - Fica o Govérno do Estado autorizado a desapropriar terrenos, imóveis e benfeitorias necessários á instala- gao da fabrica destinada a industrialização, utilização e bere- riciamento do coco, em Cabedelo, no municipio desta Capital, da CIA. INDUSTRIAS REUNIDAS DO COCO, A. TOURINHO S/A.
 
 **Art. 2°** - Este Decreto-lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. João Pessoa, 22 de julho de 1901, 53° da Proclamção da Republica. PUBLICADO NO
 

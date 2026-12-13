@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145552
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145552"
-sha256_texto: "bdc770b51c330b151d599a08caeb4b381819dab340901bff834c2016d53584a8"
+sha256_texto: "1ad8477a05b8a4466063b530ddc0e22759a15d280e02a28bef1d8fd21d10d05e"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98174, de 10 de julho de 2025
@@ -68,7 +68,7 @@ manual. Consideram-se como ferramentas de uso manual as que são concebidas para
 
 exemplo as máquinas para esmerilar pisos de concreto (betão), mármore, madeira, etc. (sublinhamos)
 
-10. Das Notas Explicativas apresentadas acima, com ênfase nos termos grifados, conclui- se que nos termos da Nomenclatura Comum do Mercosul (NCM), para efeitos de classificação fiscal de mercadorias, ferramentas de uso manual são aquelas operadas manualmente durante sua utilização, mesmo que sejam temporariamente fixadas a um suporte.
+10. Das Notas Explicativas apresentadas acima, com ênfase nos termos grifados, conclui-se que nos termos da Nomenclatura Comum do Mercosul (NCM), para efeitos de classificação fiscal de mercadorias, ferramentas de uso manual são aquelas operadas manualmente durante sua utilização, mesmo que sejam temporariamente fixadas a um suporte.
 
 11. Este não é o caso da mercadoria em análise, que apesar de ser provida de uma base magnética para fixação no objeto a ser trabalhado, independe da intervenção manual durante sua operação.
 

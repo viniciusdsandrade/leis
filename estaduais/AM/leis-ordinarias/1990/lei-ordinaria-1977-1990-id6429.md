@@ -27,7 +27,7 @@ I - Funcionário é a pessoa legalmente investida em cargo público;
 
 II - Cargo é a designação do conjunto de atribuições e responsabilidades cometidas a um funcionário, identificando-se pelas características de criação por Lei, denominação própria, número certo e pagamento pelos cofres do Estado;
 
-III - Classe é a designação do conjunto de cargos de igual denominação e com iguais atribuições, responsabilida-des e padrões de vencimentos, à qual é atribuída um nível;
+III - Classe é a designação do conjunto de cargos de igual denominação e com iguais atribuições, responsabilidades e padrões de vencimentos, à qual é atribuída um nível;
 
 IV - Categoria é o conjunto de atividades desdobráveis em classes e identificadas pela natureza e pelo grau de conhecimento exigível para seu desempenho;
 
@@ -63,7 +63,7 @@ V - Idade cronológica com preferência ao servidor mais idoso.
 
 **§ 3º** - O servidor que não atender aos requisitos para enquadramento, constantes do Manual de atribuições a que se refere o artigo 4º desta Lei, passará a integrar Quadro Suplementar, extinguindo-se os cargos à medida da vacância.
 
-**Art.7º** - O funcionário que se julgar prejudicado em função do seu enquadramento, terá assegurado o direito de recorrer, no prazo de 30 (trinta) dias, contados, da data da publicação do ato de enquadra-mento, por expediente dirigido ao Governador do Estado que, decidirá ouvidos a Comissão de Enquadramento e o Secretário de Estado da Saúde.
+**Art.7º** - O funcionário que se julgar prejudicado em função do seu enquadramento, terá assegurado o direito de recorrer, no prazo de 30 (trinta) dias, contados, da data da publicação do ato de enquadramento, por expediente dirigido ao Governador do Estado que, decidirá ouvidos a Comissão de Enquadramento e o Secretário de Estado da Saúde.
 
 **Art. 8º** - O Instituto de Dermatologia Tropical e Venereologia "Alfredo da Mata" concederá aos funcionários que possuam curso de Pós-Graduação os seguintes incentivos:
 
@@ -75,7 +75,7 @@ III - Doutorado – 30% sobre o vencimento base.
 
 Parágrafo Único - A concessão desses percentuais não tem caráter cumulativo.
 
-**Art. 9º** - Os artigos 3º e 5º e o § 4º do artigo 17 da Lei nº 1.881, de 22 de dezembro de 1988, passam a vigorar com as seguintes redações: "Art. 3º - O Instituto de Dermatologia Tropical e Venereologia "Alfredo da Mata", tem a seguin-te Administração Superior:
+**Art. 9º** - Os artigos 3º e 5º e o § 4º do artigo 17 da Lei nº 1.881, de 22 de dezembro de 1988, passam a vigorar com as seguintes redações: "Art. 3º - O Instituto de Dermatologia Tropical e Venereologia "Alfredo da Mata", tem a seguinte Administração Superior:
 
 I - Conselho de Administração;
 
@@ -101,7 +101,7 @@ VIII - O Reitor da Fundação Universidade do Amazonas.” "Art. 17 - ..........
 
 **§ 4º** - Os servidores serão estimulados a desenvolver suas atividades em regime de tempo Integral com remuneração especial, tendo em vista o Instituto ser considerado como Centro de Referência Nacional e Internacional para assistência, pesquisa, treinamento e extenção."
 
-**Art. 10** - Fica criado o cargo de Vice-Diretor do Institu-to de Dermatologia Tropical e Venereologia "Alfredo da Matta", cujo titular será nomeado pelo Governador do Estado, dentre os funcionários do Quadro de Pessoal do referido Instituto.
+**Art. 10** - Fica criado o cargo de Vice-Diretor do Instituto de Dermatologia Tropical e Venereologia "Alfredo da Matta", cujo titular será nomeado pelo Governador do Estado, dentre os funcionários do Quadro de Pessoal do referido Instituto.
 
 **Art. 11** - Fica concedido aos funcionários do Instituto de Demartologia e Venereologia "Alfredo da Matta", as gratificações percebidas pelos funcionários da Secretaria de Estado da Saúde.
 

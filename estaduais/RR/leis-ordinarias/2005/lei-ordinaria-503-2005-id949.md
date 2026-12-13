@@ -375,7 +375,7 @@ Art 25. É vedada à inclusão, na Lei Orçamentária anual e em seus créditos 
 
 Art 26. São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-§ Io A contabilidade registrará os atos e fatos relativos à gestão orçamentária- financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+§ Io A contabilidade registrará os atos e fatos relativos à gestão orçamentária-financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 § 2o É vedada a realização de atos de gestão orçamentária, financeira e #^ patrimonial no âmbito dos sistemas de orçamento, programação financeira e contabilidade, após o último dia útil do exercício, exceto para fins de apuração do resultado, os quais deverão ocorrer até o trigésimo dia de seu encerramento.
 
@@ -1113,7 +1113,7 @@ Unid.Medida Tipt 2006 Produto
 
 =>Desenvohránento da Infra-estrutura de Transportes Unidade PJ Projetos Executado
 
-=>Elaboração e Gestão de Projetos de Infra- estrutura Unidade PJ Projeto Elaborado
+=>Elaboração e Gestão de Projetos de Infra-estrutura Unidade PJ Projeto Elaborado
 
 =>Manutenção de Aeroportos Unidade AT Aeroporto Mantido
 

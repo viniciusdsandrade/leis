@@ -37,7 +37,7 @@ V - A Arrendatária disponibilizará à Autoridade Portuária local, em até 5 (
 
 VI - A Arrendatária se submeterá à aprovação e ao acompanhamento da Autoridade Portuária no que se refere a realização de intervenções civis, a instalação e as especificações técnicas dos equipamentos para a implantação dos investimentos autorizados; e
 
-VII- No caso da prorrogação do Contrato de Arrendamento PRES/018.98, os termos e condições do TRI apresentado pela Arrendatária permanecem válidos, sendo que os investimentos autorizados por força do TRI serão considerados para fins de atendimento do quanto estabelecido no Termo Aditivo da Prorrogação e seu equilíbrio econômico- financeiro.
+VII- No caso da prorrogação do Contrato de Arrendamento PRES/018.98, os termos e condições do TRI apresentado pela Arrendatária permanecem válidos, sendo que os investimentos autorizados por força do TRI serão considerados para fins de atendimento do quanto estabelecido no Termo Aditivo da Prorrogação e seu equilíbrio econômico-financeiro.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

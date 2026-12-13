@@ -90,5 +90,3 @@ TOTAL ..........................................................................
 **Deputado GUILHERME ZAIRE**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 3

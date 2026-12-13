@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - Fica reconhecida de Utilidade Pública, a ASSOCIA ÇÃO DOS MORADORES DO BAIRRO DE RIO DO MEIO, localizada na Rua Antônio Jerô nimo nº 123, Bairro do Rio do Meio, na Cidade de Bayeux-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , de julho de 1988; 1000 da Proclamação da República. = 5 TARCISIO DE MIRANDA BURITY GOVERNADOR dos gantos Lima Secretário da Justiça Henriques de sa e Benevides SOLOR Secretário Chefe do Gabinete Civil
 

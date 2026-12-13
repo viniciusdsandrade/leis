@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a assumir remponsabilidade solidária em empréstimo, até o montante de cinco milhões de cruzeiros (0$5.000.000,00), a ser contraido pela Prefeitura do Município de Antenor Navarro, com o Banco Nacional de Desenvolvimento Econômico, ou com qualquer outra organização de crédito.
 
-**Art. 29** - O emprestimo de que trata o artigo anterior te- ra aplicação exclusiva na execução do plano de eletrificação do Município Ag Antenor Navarro, e para o qual, por lei municipal, será oferécido en garante tia uma parcela, a ser ajustada, da quota prevista n° § IV, do artigo da Conetituição da República.
+**Art. 29** - O emprestimo de que trata o artigo anterior tera aplicação exclusiva na execução do plano de eletrificação do Município Ag Antenor Navarro, e para o qual, por lei municipal, será oferécido en garante tia uma parcela, a ser ajustada, da quota prevista n° § IV, do artigo da Conetituição da República.
 
 **Art. 3°** - Esta lei entrará em vigor na data da sua publi cação, ficando revogadas as disposições em contrario. Palácio do Governo do Estado da Peraiba, 23 de Abril de 19591 719 da Proclamação da Republica.
 

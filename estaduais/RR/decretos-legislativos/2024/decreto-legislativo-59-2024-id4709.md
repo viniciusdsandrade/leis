@@ -25,7 +25,7 @@ Dispõe sobre a sustação d.e processo criminal movido contra dela-utado, nos a
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Rali.ALMA ràzsaberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo o se:guintedecreto legislativo: Art. I' Fica sustado o andamento da queixa-crime nos autos n. 0840246- 56.2023 .823 .00 10, movida contra o deputado estadual Jorge Everton, que transita no Juizado Especial Criminal da Comarca de Boa Vista-RR, comunicada a esta Casa ].,egislativapor meio do Ofício n. 647/2024- CART/JECRIM.
 
-**Parágrafo único.** A presentedeliberaçãofundamenta-senos ans. 27, $1', e 53, $3', ambos da Constituição Federal, bem como no art. 34, $3', da Constituição Esta-dual.
+**Parágrafo único.** A presentedeliberaçãofundamenta-senos ans. 27, $1', e 53, $3', ambos da Constituição Federal, bem como no art. 34, $3', da Constituição Estadual.
 
 Art. 2' Este decreto legislativo possui força executiva e servirá como instrumento necessário para a sustação do andamento da anão penal.
 

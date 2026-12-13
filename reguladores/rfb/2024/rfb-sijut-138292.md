@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138292
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138292/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138292"
-sha256_texto: "3a9703e2e2dccbb9800ee9bea028ca8341de9ed35bc45ec0374e13a6082ed06b"
+sha256_texto: "4db55b76bed570adbc161bd171f8e5d2b1d47812eb8fdcb82fc8940d9db1a8a8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 141, de 21 de maio de 2024
@@ -78,7 +78,7 @@ I - de renda, assim entendido o produto do capital, do trabalho ou da combinaç�
 
 II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimoniais não compreendidos no inciso anterior. (...)
 
-16. O Conselho Administrativo de Recursos Fiscais (Carf) já vinha proferindo decisões no sentido de considerar tributável apenas a parte que efetivamente pertence ao advogado (pessoa física), por cuja conta bancária transitaram recursos, admitindo-se a dedução dos honorários repassados a outros advogados parceiros, desde que comprovada a natureza de tais repasses, mediante documentação hábil e idônea: Acórdão: 2202-001.993 Ementa: Assunto: Imposto sobre a Renda de Pessoa Física - IRPF Ano-calendário: 2006 HONORÁRIOS ADVOCATÍCIOS. REPASSE A OUTROS ADVOGADOS QUE PARTICIPARAM DAS AÇÕES. Havendo nos autos documentos que atestam a participação de mais de um advogado nos processos judiciais tributa-se os honorários recebidos da justiça por um deles deduzindo- se os valores comprovadamente repassados aos demais. (...)
+16. O Conselho Administrativo de Recursos Fiscais (Carf) já vinha proferindo decisões no sentido de considerar tributável apenas a parte que efetivamente pertence ao advogado (pessoa física), por cuja conta bancária transitaram recursos, admitindo-se a dedução dos honorários repassados a outros advogados parceiros, desde que comprovada a natureza de tais repasses, mediante documentação hábil e idônea: Acórdão: 2202-001.993 Ementa: Assunto: Imposto sobre a Renda de Pessoa Física - IRPF Ano-calendário: 2006 HONORÁRIOS ADVOCATÍCIOS. REPASSE A OUTROS ADVOGADOS QUE PARTICIPARAM DAS AÇÕES. Havendo nos autos documentos que atestam a participação de mais de um advogado nos processos judiciais tributa-se os honorários recebidos da justiça por um deles deduzindo-se os valores comprovadamente repassados aos demais. (...)
 
 Acórdão: 3402-00132 Ementa(s): (...) ASSUNTO: IMPOSTO SOBRE A RENDA DE PESSOA FISICA - IRPF Exercício: 1999, 2000, 2001, 2002 (...) HONORÁRIOS ADVOCATICIOS - REPASSE - OMISSÃO DE RENDIMENTOS - Sujeitam-se à incidência tributária os rendimentos de prestação de serviços de advocacia, quando o sujeito passivo da obrigação tributária não lograr provar que os valores recebidos em decorrência de ações trabalhistas, mediante depósitos em suas contas correntes, foram efetiva e concretamente transferidos àqueles que alega serem os titulares dos rendimentos. (...)
 

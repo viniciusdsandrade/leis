@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1299 , DE 29 DE DEZEMBRO DE 2003. Declara de utilidade pública o Centro de Levantamen- to de Dados Sócio-Econômico - CELDASE, em Porto Velho.
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1299 , DE 29 DE DEZEMBRO DE 2003. Declara de utilidade pública o Centro de Levantamento de Dados Sócio-Econômico - CELDASE, em Porto Velho.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

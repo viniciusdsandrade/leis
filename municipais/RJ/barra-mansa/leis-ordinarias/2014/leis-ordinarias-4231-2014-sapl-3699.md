@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/3699"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/1328/text"
 sha256_fonte: "6798e74c60740c3fcb6c8ee67bb3b184478a85c755d04072a9173064d4cfa3b6"
-sha256_texto: "2de8cbce75798208bab7dd12009521bbfddb537620b0f034aca6131af368e674"
+sha256_texto: "f2347b58d4c89447f2d32cbfee7bc23eb74f478f87a705a74dc02d1c3afe594a"
 capturado_em_fonte: "2026-10-27T17:54:27.407606-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -37,7 +37,7 @@ Fica instituído concurso de redação entre os alunos da rede pública de ensin
 
 Art. 2º.
 
-O Poder Executivo poderá premiar os melhores trabalhos, assim como aceitar que a premiação seja feita por instituições ou empresas interessadas em fazê- lo.
+O Poder Executivo poderá premiar os melhores trabalhos, assim como aceitar que a premiação seja feita por instituições ou empresas interessadas em fazê-lo.
 
 
 § 1º

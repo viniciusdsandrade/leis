@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 3.793, DE 29 DE ABRIL DE 2016. Declara de utilidade pública a Associação de Desenvolvimento Agrícola e Ambiental de Produtores e Produtoras Rurais da Li- nha Nona do PA Taquara - ASPRONONA, com sede em Porto Velho.
+LEI N° 3.793, DE 29 DE ABRIL DE 2016. Declara de utilidade pública a Associação de Desenvolvimento Agrícola e Ambiental de Produtores e Produtoras Rurais da Linha Nona do PA Taquara - ASPRONONA, com sede em Porto Velho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica declarada de utilidade pública a Associação de Desenvolvimento Agrí- cola e Ambiental de Produtores e Produtoras Rurais da Linha Nona do PA Taquara - ASPRONONA, com sede no Município de Porto Velho.
+**Art. 1°.** Fica declarada de utilidade pública a Associação de Desenvolvimento Agrícola e Ambiental de Produtores e Produtoras Rurais da Linha Nona do PA Taquara - ASPRONONA, com sede no Município de Porto Velho.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 29 de abril de 2016. Deputado MAURÃO DE CARVALHO Presidente - ALÉ/RO DEPUTADOS Major Amarante 390 Arigolândia Porto Velho|RO. Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br ESTADUAIS Unidos com o Povo Assembleia Legislativa de Rondônia

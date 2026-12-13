@@ -105,6 +105,6 @@ V - vedação do crédito rural.
 
 **Parágrafo único** - A regulamentação de que trata este artigo poderá, a qualquer tempo, ser alterada no todo ou em parte, sempre que a evolução das normas técnicas de combate às pragas de vegetais assim o recomendar.
 
-**Art. 17** - Revogam- se as disposições em contrario.
+**Art. 17** - Revogam-se as disposições em contrario.
 
 **Art. 18** - Esta Lei entra em vigor na data de sua publicação.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR AUREL
 fonte: "https://sapl.campinas.sp.leg.br/norma/7354"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7354/7354_texto_integral.pdf"
 sha256_fonte: "7814d43feec022732e4247f59f02f013d2b25d264993d4c04f295dee131e54e2"
-sha256_texto: "8cc1e7d16c398352c6a1f16caa5284e8d31031d6af0ad65928fc46e6bbdea34f"
+sha256_texto: "e7387d582ed963517d3e4347f59af0fc5af300eeb5936c536487707c641e5b22"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.142 DE 12 DE NOVEMBRO DE 2004 DENOMINA PRAÇA AVELINO GARNIQUI GONÇ
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Avelino Garniqui Gonçalves, espaço físico entre a Avenida Ruy Rodriguez e via de acostamento para acesso ao imóvel da Cia. Brasileira de Distribuição Ltda. (Hipermercado Extra­Amoreiras) do lado oposto ao CCs=2433 e 2435 da PRC=3433.
+**Art. 1º** - Fica denominada Avelino Garniqui Gonçalves, espaço físico entre a Avenida Ruy Rodriguez e via de acostamento para acesso ao imóvel da Cia. Brasileira de Distribuição Ltda. (Hipermercado Extra-Amoreiras) do lado oposto ao CCs=2433 e 2435 da PRC=3433.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 12 de novembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 03/08/4440 Autoria: Vereador Aurélio Cláudio
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 12 de novembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 03/08/4440 Autoria: Vereador Aurélio Cláudio

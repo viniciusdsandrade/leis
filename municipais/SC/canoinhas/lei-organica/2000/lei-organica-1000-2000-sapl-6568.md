@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canoinhas.sc.leg.br/norma/6568"
 fonte_texto: "https://sapl.canoinhas.sc.leg.br/media/sapl/public/normajuridica/2014/6568/6568_texto_integral.pdf"
 sha256_fonte: "cbb1c020cdf218af0b1c7a55a8b1d00f4bd765fb4f38bd63099a437ea8fad42c"
-sha256_texto: "22dc58e0b095d72316ac75778bf402ae381bed9aa39db966142b1ba91af6462e"
+sha256_texto: "7ef13672b86f2bfebc3a4390bf4d3972f44ce03fa1d4bbd169f5f85e30a8ad3e"
 baixado_em: "2026-10-15"
 ---
 
@@ -507,7 +507,7 @@ V - para efeito de benefício previdenciário, no caso de afastamento, os valore
 
 ##### SEÇÃO I DA CÂMARA MUNICIPAL
 
-**Art. 21.** O Poder Legislativo é exercido pela Câmara Municipal, que compõe- se de Vereadores eleitos pelo sistema proporcional, como representantes do povo e com mandato de quatro anos.
+**Art. 21.** O Poder Legislativo é exercido pela Câmara Municipal, que compõe-se de Vereadores eleitos pelo sistema proporcional, como representantes do povo e com mandato de quatro anos.
 
 **§ 1º** Cada legislatura tem a duração igual ao mandato, correspondendo cada ano a uma sessão legislativa.
 
@@ -1113,7 +1113,7 @@ c) do registro de fidelidade funcional dos agentes da administração e de respo
 
 **Parágrafo único.** O Presidente da Câmara recusando-se, por qualquer motivo, a assumir o cargo de Prefeito, renunciará, incontinente, à sua função de dirigente do Legislativo, ensejando, assim, a eleição de outro membro para ocupar, como Presidente da Câmara, a chefia do Poder Executivo.
 
-**Art. 62.** Verificando-se a vacância dos cargos de Prefeito e Vice-Prefeito, far- se-á eleição 90 (noventa) dias depois de aberta a última vaga.
+**Art. 62.** Verificando-se a vacância dos cargos de Prefeito e Vice-Prefeito, far-se-á eleição 90 (noventa) dias depois de aberta a última vaga.
 
 **§ 1º** Ocorrendo a vacância nos últimos dois anos do período governamental, a eleição para ambos os cargos será feita 30 (trinta) dias depois da última vaga, pela Câmara Municipal, por voto secreto e maioria absoluta, na forma da Lei.
 
@@ -1727,7 +1727,7 @@ b) obrigação, lançamento, crédito, prescrição e decadência tributários;
 
 c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas.
 
-**Art. 112.** O município dispensará às microempresas e empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá- las pela simplificação de suas obrigações administrativas e tributárias ou pela eliminação ou redução destas por meio de lei.
+**Art. 112.** O município dispensará às microempresas e empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas e tributárias ou pela eliminação ou redução destas por meio de lei.
 
 #### CAPÍTULO III DA RECEITA E DA DESPESA
 
@@ -1901,7 +1901,7 @@ III - estímulo à instalação de agroindústrias.
 
 **Art. 136.** O Município assistirá os trabalhadores rurais e suas organizações legais, procurando proporcionar-lhes, dentro de sua competência, entre outros benefícios, meios de produção e de trabalho, crédito fácil e preço justo, saúde e bem estar social.
 
-**§ 1º** O Município co-participará com o Governo do Estado e da União, na manutenção do serviço de assistência técnica e extensão rural oficial, assegurando, prioritariamente ao pequeno, a orientação sobre a produção agro- silvo-pastoril, a organização rural, a comercialização, a racionalização do uso e preservação dos recursos naturais, a administração das unidades de produção, a melhoria das condições de vida e bem estar da população rural e a profissionalização informal.
+**§ 1º** O Município co-participará com o Governo do Estado e da União, na manutenção do serviço de assistência técnica e extensão rural oficial, assegurando, prioritariamente ao pequeno, a orientação sobre a produção agro-silvo-pastoril, a organização rural, a comercialização, a racionalização do uso e preservação dos recursos naturais, a administração das unidades de produção, a melhoria das condições de vida e bem estar da população rural e a profissionalização informal.
 
 **§ 2º** O Município criará uma patrulha mecanizada agrícola para atendimento dos pequenos e médios produtores rurais, inclusive com a execução de silos- trincheira.
 
@@ -2015,7 +2015,7 @@ II - consulta médica aos educandos, através do SUS.
 
 **Art. 148.** O Município aplicará, anualmente, nunca menos de 25% (vinte e cinco por cento) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.
 
-**§ 1º** Do montante dos recursos de que trata o "caput" deste artigo, aplicar- se-á, no mínimo, 5% (cinco por cento) em escolas de nível superior do Município, desde que estritamente observado pelos educandários os procedimentos da legislação federal de licitações.
+**§ 1º** Do montante dos recursos de que trata o "caput" deste artigo, aplicar-se-á, no mínimo, 5% (cinco por cento) em escolas de nível superior do Município, desde que estritamente observado pelos educandários os procedimentos da legislação federal de licitações.
 
 **§ 2º** Do montante dos recursos constantes do parágrafo anterior, 80% (oitenta por cento) será destinado para pagamento de bolsas de estudo para alunos carentes do Município e os 20% (vinte por cento) restantes para fundo de crédito educativo, reconhecidos por comissão de julgamento. NR.
 
@@ -2101,7 +2101,7 @@ IX - a administração e execução das ações e serviços de saúde e de promo
 
 X - a implantação do sistema de informação em saúde, no âmbito municipal, em conformidade com o estadual;
 
-XI - o acompanhamento, avaliação e divulgação dos indicadores de morbi- mortalidade no âmbito do Município;
+XI - o acompanhamento, avaliação e divulgação dos indicadores de morbimortalidade no âmbito do Município;
 
 XII - o planejamento e a execução das ações de vigilância sanitária e epidemiológica no âmbito do Município, em articulação com o nível estadual;
 
@@ -2135,7 +2135,7 @@ IV - incentivo e fiscalização das instituições que cuidam da assistência à
 
 **Art. 160.** Será criado através de lei, o Conselho Municipal de Defesa da Criança e do Adolescente, para viabilizar a efetiva participação comunitária na definição e implementação da política pública para a área.
 
-**Art. 161.** A coordenação e execução de bem estar social exercida pelo governo municipal, serão realizadas por órgão próprio, definido em lei, prevendo- se os recursos necessários para o seu funcionamento.
+**Art. 161.** A coordenação e execução de bem estar social exercida pelo governo municipal, serão realizadas por órgão próprio, definido em lei, prevendo-se os recursos necessários para o seu funcionamento.
 
 **Parágrafo único.** O Município destinará nunca menos que 3% (três por cento) do orçamento anual para a área social.
 
@@ -2915,7 +2915,7 @@ II - vinte e cinco anos de efetivo exercício no serviço público, quinze anos 
 
 III - idade mínima resultante da redução, relativamente aos limites do art. 40, § 1º, inciso III, alínea "a", da Constituição Federal, de um ano de idade para cada ano de contribuição que exceder a condição prevista no inciso I do caput deste § 18.
 
-**§ 19** - Ao servidor ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, bem como de outro cargo temporário ou de emprego público, aplica- se o regime geral de previdência social.
+**§ 19** - Ao servidor ocupante, exclusivamente, de cargo em comissão declarado em lei de livre nomeação e exoneração, bem como de outro cargo temporário ou de emprego público, aplica-se o regime geral de previdência social.
 
 **§ 20** - Fica vedada a existência de mais de um regime próprio de previdência social para os servidores titulares de cargos efetivos.
 

@@ -23,11 +23,11 @@ O GOV ERN ADO R DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decr
 
 Art. lO - Fica deno mina da de Emí lia Alve s de Sous a a crec he a ser inst alad a no Conj Ünto Func ioná rios IV, no Mun icípi o de João Pess oa.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua pu- blic acão .
+**Art. 20** - Esta Lei entr a em vigo r na data de sua public acão .
 
 **Art. 30** - Revo gam- se as disp osiç ões em con trár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pes- soa, 13 de abri l de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 13 de abri l de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
 
 CUNHA IMA GOVERNADOR
 

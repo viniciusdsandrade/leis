@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 19.133;PLO 228
 fonte: "https://sapl.campinas.sp.leg.br/norma/13403"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13403/13403_texto_integral.pdf"
 sha256_fonte: "aa0d0ec7331d110a3f0a625cddfe9921620b4b1870e8941a5c7b3829137189fd"
-sha256_texto: "518a8c0315457be03c309c8fa6e101bd4a03b442a00177dd5e9372edf5e133a7"
+sha256_texto: "1b7a8d6283d1af39e169e9cd44a179c82578eec75948619a2324ec5cd4fd234b"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA DE UTILIDADE PUÚBLICA O AEROCLUBE DE CAMPINAS
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Aeroclube de Campinas, declarado órgão de utilidade pública municipal.
+**Artigo 1º** - Fica o Aeroclube de Campinas, declarado órgão de utilidade pública municipal.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 31 de dezembro de 1964.
 

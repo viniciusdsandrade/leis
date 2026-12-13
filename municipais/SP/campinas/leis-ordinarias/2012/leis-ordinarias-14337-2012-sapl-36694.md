@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36694"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36694/36694_texto_integral.pdf"
 sha256_fonte: "62a579712cbe60d50300b4894be1cb99acb5c2d5cf82e0151382337816847921"
-sha256_texto: "781ff4b10638a2f9837162712f3b8b4d885f4ef3bf6a4d7be4b2fb73514bbd9e"
+sha256_texto: "885e633f6cfc1627a0b8f57076501e4f21bf9b8e8b442a8b084b14eef4c8fed1"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,11 +27,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** A Semana Municipal terá por objetivo conscientizar a população através de procedimentos informativos, educativos e organizativos sobre os males provocados pela Esclerose Múltipla e formas de tratá-la, através de palestras, conferências, campanhas e outras atividades que venham prover atendimento, exames, orientações, para esclarecimento dos casos, promovendo assim a defesa dos direitos humanos.
 
-**Art. 3º** O Poder Executivo Municipal ﬁ ca autorizado a celebrar convênios ou outros instrumentos de cooperação na promoção da saúde e qualidade de vida dos portadores de Esclerose Múltipla, com órgãos Federais, Estaduais e Municipais, bem como com Universidades, visando apoio ao desenvolvimento de ações relativas ao programa.
+**Art. 3º** O Poder Executivo Municipal fica autorizado a celebrar convênios ou outros instrumentos de cooperação na promoção da saúde e qualidade de vida dos portadores de Esclerose Múltipla, com órgãos Federais, Estaduais e Municipais, bem como com Universidades, visando apoio ao desenvolvimento de ações relativas ao programa.
 
 **Parágrafo único** Fica a Prefeitura Municipal autorizada a buscar parceiras com a iniciativa privada que viabilizem a confecção de cartilhas voltadas a informar e esclarecer a população.
 
-**Art. 4º** A "Semana Municipal de Esclarecimento e Conscientização sobre Esclerose Múltipla" passa a integrar o Calendário Oﬁcial de Eventos do Município.
+**Art. 4º** A "Semana Municipal de Esclarecimento e Conscientização sobre Esclerose Múltipla" passa a integrar o Calendário Oficial de Eventos do Município.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

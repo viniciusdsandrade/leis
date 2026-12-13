@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.perdizes.mg.leg.br/norma/354"
 fonte_texto: "https://sapl.perdizes.mg.leg.br/media/sapl/public/normajuridica/2025/354/354_texto_integral.pdf"
 sha256_fonte: "775d2ff75468cf4c4bbcf565ee99b34b5780d5888a247a820c2a55c0902076c3"
-sha256_texto: "10d6e695c504202118b4e500d27188e608b613b3ddf262fc81a77652db35469c"
+sha256_texto: "877488f20a5834833fe82033504377305ce9b346a1cb4a21ad5be421c8813494"
 baixado_em: "2026-10-16"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal de Perdizes, Estado de Minas Gerais, aprovou e o Presidente 
 
 **Art. 3º.** Fica o Presidente da Câmara autorizado a utilizar recursos previstos no orçamento do Legislativo, para atender às despesas com a solenidade.
 
-**Art. 4º.** Este Decreto Legislativo encontra amparo na Subseção IV do art. 158 do Regimento Interno da Câmara Municipal de Perdizes, que dispõe sobre a competência dos vereadores para propor projetos de concessão de honrarias, mediante decreto legisla- tivo, sem necessidade de sanção do Poder Executivo, bem como nos arts., 146 e 147, alínea “e”, que estabelecem que os projetos de decreto legislativo são instrumentos pró- prios para tratar de matérias de competência privativa do Poder Legislativo, incluindo-se expressamente a concessão de cidadania honorária.
+**Art. 4º.** Este Decreto Legislativo encontra amparo na Subseção IV do art. 158 do Regimento Interno da Câmara Municipal de Perdizes, que dispõe sobre a competência dos vereadores para propor projetos de concessão de honrarias, mediante decreto legislativo, sem necessidade de sanção do Poder Executivo, bem como nos arts., 146 e 147, alínea “e”, que estabelecem que os projetos de decreto legislativo são instrumentos próprios para tratar de matérias de competência privativa do Poder Legislativo, incluindo-se expressamente a concessão de cidadania honorária.
 
 **Art. 5º.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

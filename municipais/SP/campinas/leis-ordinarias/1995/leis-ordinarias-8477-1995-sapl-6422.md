@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CID F
 fonte: "https://sapl.campinas.sp.leg.br/norma/6422"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6422/6422_texto_integral.pdf"
 sha256_fonte: "de52566fd5856ae756fd539bf713716e62db0a78073774085490902d9c0486c2"
-sha256_texto: "a401a3fe0fe10eb1fc4f2b43a2a37255384764a50dcecac58b1d7dd6a3107498"
+sha256_texto: "fec750e55fb16f019ba20fcffc27900ec29c48aaa77c363d091e25da1a25dc59"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA FRANCISCO ANTONIO SURUBBI UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Francisco Antonio Surubbi a Rua 4 do loteamento Jardim São Domingos, com início na Avenida 17 e término na Rua 14.
+**Artigo 1º** - Fica denominada Rua Francisco Antonio Surubbi a Rua 4 do loteamento Jardim São Domingos, com início na Avenida 17 e término na Rua 14.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 02 de outubro de 1995
 

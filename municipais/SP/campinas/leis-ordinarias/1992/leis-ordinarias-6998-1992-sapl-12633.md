@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12633"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12633/12633_texto_integral.pdf"
 sha256_fonte: "15d7b117d828762eb6a8c846767f35b68f5cb020b61ac86aba8a34352d345129"
-sha256_texto: "cf09d3dd1840e991cc69bfddd93394754bb519c9cd7c1a4ac8a1afdaaddf84f0"
+sha256_texto: "a73a81a935c5538aaf2c5ce1f7a76933481b344f00af889b6cd75faff2fd8fd8"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “ASSOCIAÇÃO DOS MORADORES 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal a Associação dos Moradores do Conjunto Residencial do Jardim Independência.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal a Associação dos Moradores do Conjunto Residencial do Jardim Independência.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 15 de Maio de 1992
 

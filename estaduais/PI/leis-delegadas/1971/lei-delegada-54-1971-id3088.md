@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "54"
 data: 1971-03-05
-ementa: "DISPÕE SOBRE FIXAÇÃO DO QUADRO DE PESSOAL DO SERVIÇO SOCIAL DO ESTADO &#8211; SERSE."
+ementa: "DISPÕE SOBRE FIXAÇÃO DO QUADRO DE PESSOAL DO SERVIÇO SOCIAL DO ESTADO – SERSE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3088"
@@ -31,7 +31,7 @@ Lei n
 
 Usando das atribuições que lhe são conferidas pela Resolução nº 90, de
 
-Art. Ia - É fixado em mais 1 (hun) o número de cargos de Técnico Auxi- liar, Grupo 2 - Nivel 17, do Vuadro de Pessoal do Serviço Social do Estado
+Art. Ia - É fixado em mais 1 (hun) o número de cargos de Técnico Auxiliar, Grupo 2 - Nivel 17, do Vuadro de Pessoal do Serviço Social do Estado
 
 **Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delega
 
@@ -43,7 +43,7 @@ Dispõe sóbre fixação do quadro de Pessoal do Serviço Social do Estado-SERSE
 
 Usapdo das atribuições que lhe são conferidas pela Resolução n° 20, de
 
-lativa do Estado, faz promulgar a seguinte Lei-Delegada: Art. I0 - É fixado en mais 1 (hun) o número de cargos de Técnico Auxi- liar, Grupo 2 - Nivel 17, do Cuadro de Pessoal do Serviço Social do Estado
+lativa do Estado, faz promulgar a seguinte Lei-Delegada: Art. I0 - É fixado en mais 1 (hun) o número de cargos de Técnico Auxiliar, Grupo 2 - Nivel 17, do Cuadro de Pessoal do Serviço Social do Estado
 
 **Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delega
 

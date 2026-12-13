@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.109 de 8 de de 19 59 Maio Aut riza o Govêrno do Estado a abrir crédito esne cial e dá outras providên - cias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Pica autorizado o Govêrno do Estado a abrir crédito especial até a importância de 0€ 200.000,00 (duzentos mil cruzeiros) a fim de atender ao que preceitúa a lei nº 1.903, de 10 de Dezembro de 1958.
 

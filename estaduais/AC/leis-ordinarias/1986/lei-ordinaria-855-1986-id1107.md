@@ -69,5 +69,3 @@ Cz$ 1.000
 **Governadora do Estado do Acre**
 
 **OBS:** Referidos anexos encontram-se à disposição na Subsecretaria de Atividades Legislativas.
-
-SEITE \\\*Arabisch 5

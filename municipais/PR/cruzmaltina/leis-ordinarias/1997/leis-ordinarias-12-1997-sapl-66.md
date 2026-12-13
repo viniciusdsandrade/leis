@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cruzmaltina.pr.leg.br/norma/66"
 fonte_texto: "https://sapl.cruzmaltina.pr.leg.br/ta/9/text"
 sha256_fonte: "5b3054723810e3abd1dbc344b55cd0aaed747a3551d2669bb65b4ed2f41fcb27"
-sha256_texto: "2448e49b6110b9b6fc9332fd898566bd573a29d652ad2f27a34e19eda858e071"
+sha256_texto: "5d3d380e91948dcc76b56caa072ce545fb33bef1f2ff18ffb929f21cba620e1c"
 capturado_em_fonte: "2026-10-28T09:33:33.908610-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -100,7 +100,7 @@ Dos usuários
 
 § 1º
 
-A cada titular do Conselho Municipal de Saú­de CMS corresponderá um suplente.
+A cada titular do Conselho Municipal de Saúde CMS corresponderá um suplente.
 
 
 § 2º
@@ -135,12 +135,12 @@ Serão de livre escolha do Prefeito Municipal os representantes do Governo Munic
 
 § 3º
 
-Secretário da Secretaria de Saúde e Assis­tência Social será o seu Presidente.
+Secretário da Secretaria de Saúde e Assistência Social será o seu Presidente.
 
 
 § 4º
 
-Na ausência ou impedimento do Secretário Mu­nicipal de Saúde a presidência do "CMS" será assumida pelo seu suplente.
+Na ausência ou impedimento do Secretário Municipal de Saúde a presidência do "CMS" será assumida pelo seu suplente.
 
 
 #### CAPÍTULO III — DO FUNCIONAMENTO
@@ -158,7 +158,7 @@ O órqão de deliberação máxima será o Plenário;
 
 II –
 
-As sessões Plenárias serão realizadas ordinariamen­te uma vez por mês e extraordinariamente quando convo­cada pelo Presidente ou a requerimento da maioria dos mernbros presentes;
+As sessões Plenárias serão realizadas ordinariamente uma vez por mês e extraordinariamente quando convocada pelo Presidente ou a requerimento da maioria dos mernbros presentes;
 
 
 III –
@@ -168,7 +168,7 @@ Cada membro terá direito a um único voto.
 
 Art. 6º.
 
-0 Conselho Municipal de Saúde "CMS" ., poderá convidar Entidades e Técnicos de notória especialização para co­laborar em estudos ou participarem de Comissões instituídas no âmbito do próprio conselho.
+0 Conselho Municipal de Saúde "CMS" ., poderá convidar Entidades e Técnicos de notória especialização para colaborar em estudos ou participarem de Comissões instituídas no âmbito do próprio conselho.
 
 
 Parágrafo único
@@ -178,7 +178,7 @@ As Comissões terão a finalidade de promomover e emitir parecer a respeito de t
 
 Art. 7º.
 
-As Sessões Plenárias e Extraordinárias do Conselho de­verão ter divulgação ampla e acesso ao público
+As Sessões Plenárias e Extraordinárias do Conselho deverão ter divulgação ampla e acesso ao público
 
 
 Art. 8º.
@@ -191,7 +191,7 @@ O Conselho será disciplinado pelo Regimento Interno que será elaborado no praz
 
 Art. 9º.
 
-Fica Instituído o Fundo Municipal de Saúde "FMS" que tem por objetivo criar condições financeiras e de ge­rência dos recursos destinados ao desenvolvimento das ações de Saúde., executadas ou cordenadas pela Secreta­ria de Saúde e Assistência Social que compreende:
+Fica Instituído o Fundo Municipal de Saúde "FMS" que tem por objetivo criar condições financeiras e de gerência dos recursos destinados ao desenvolvimento das ações de Saúde., executadas ou cordenadas pela Secretaria de Saúde e Assistência Social que compreende:
 
 
 I –
@@ -226,12 +226,12 @@ Recursos de custeios recebidos do SUS Sistema único de Saúde;
 
 II –
 
-Auxílios, subvenções e dotaçções municipais, Esta­duais, Federais, ou privadas específicos ou oriundos de convênio ou ajustes firmados pela Secretaria de Saúde e Assistência Social do Município;
+Auxílios, subvenções e dotaçções municipais, Estaduais, Federais, ou privadas específicos ou oriundos de convênio ou ajustes firmados pela Secretaria de Saúde e Assistência Social do Município;
 
 
 III –
 
-Recursos tranferidos por Entidades Públicas ou particulares, dotaçftes orçamentárias e créditos adici­onais que venham a ser por Lei ou através de Decreto Municipal consignados ao Fundo
+Recursos tranferidos por Entidades Públicas ou particulares, dotaçftes orçamentárias e créditos adicionais que venham a ser por Lei ou através de Decreto Municipal consignados ao Fundo
 
 
 IV –
@@ -251,12 +251,12 @@ Os saldo apurado no encerramento do exercício evidenciado no balanço patrimoni
 
 Art. 11.
 
-A aplicação dos recursos destinados ao Fundo de Saúde deverá constar de programação específica em orçamento próprio, aprovado antes do inicio do exercício finan­ceiro a que se refere, devendo ser previsto e atualizado a cada três meses.
+A aplicação dos recursos destinados ao Fundo de Saúde deverá constar de programação específica em orçamento próprio, aprovado antes do inicio do exercício financeiro a que se refere, devendo ser previsto e atualizado a cada três meses.
 
 
 Parágrafo único
 
-E vedado a utilização dos recursos em despesas que não se identifiquem diretamente com a rea­lização dos objetivos do Sistema de Saúde.
+E vedado a utilização dos recursos em despesas que não se identifiquem diretamente com a realização dos objetivos do Sistema de Saúde.
 
 
 Art. 12.

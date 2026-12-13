@@ -31,7 +31,7 @@ DECRETA:
 
 **Art. 4.º** As empresas de telefonia móvel ou fixa, instituições financeiras, concessionárias de serviços de TV a cabo, seguradoras, planos de saúde ou afins, observarão a limitação de dia e horário para divulgação de ofertas, bem como, vendas de produtos, serviços, cobranças e campanhas por meio de telemarketing.
 
-**Parágrafo único.** A realização de ligações e envio de mensagens instantâneas limita- se ao período compreendido entre 09 (nove) horas e 18 (dezoito) horas, de segunda-feira à sexta- feira e, aos sábados, ao período compreendido entre 10 (dez) horas e 13 (treze) horas, ficando vedadas as ligações e envio de mensagens instantâneas aos feriados ou em horário diverso do estipulado nesta Lei, exceto quando expressamente autorizado pelo consumidor.
+**Parágrafo único.** A realização de ligações e envio de mensagens instantâneas limita-se ao período compreendido entre 09 (nove) horas e 18 (dezoito) horas, de segunda-feira à sexta-feira e, aos sábados, ao período compreendido entre 10 (dez) horas e 13 (treze) horas, ficando vedadas as ligações e envio de mensagens instantâneas aos feriados ou em horário diverso do estipulado nesta Lei, exceto quando expressamente autorizado pelo consumidor.
 
 **Art. 5.º** Aqueles que infringirem o disposto nesta Lei ficam sujeitos à apresentação de reclamação, por parte do consumidor, junto ao órgão administrativo competente que trate da proteção e defesa do consumidor ou medida judicial.
 

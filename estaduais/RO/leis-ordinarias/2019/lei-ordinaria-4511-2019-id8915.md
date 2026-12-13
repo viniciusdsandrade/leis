@@ -57,8 +57,8 @@ APARELHAR AS UNIDADES DA DEFENSORIA 30.001.03.422.2043.1026 4490 0616 487.101,75
 
 TOTAL R$ 12.202.927,46
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, às 17:18, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/06/2019, às 17:18, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6198767 e o código CRC 1E168DEE.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6198767 e o código CRC 1E168DEE.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.127664/2019-36 SEI nº 6198767

@@ -19,7 +19,7 @@ GOVÊRNO DA PARA BA
 
 LEI N. 2.489 de 23 de outubro de 19 61 Autoriza o\_Govêrno do Estado a elevar subvençoes e da outras pro vidências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a elevar as subvenções concedidas ao Asilo de Mendicidade "Carneiro da Cunha", para Cr 40.000,00 (quarenta mil cruzeiros) mensais; do Hospital Infantil "Guedes Pereira", de (r$ 5.000,00 (cinco mil cruzeiros) pa ra Cr$ 15.000,00 (quinze mil cruzeiros) mensaia; do Orfanato D. Ulrico, para G$ 40.000,00 (quarenta mil cruzeiros) mensais.
 

@@ -21,7 +21,7 @@ DISPÕE SOBRE A INCLUSÃO DA “FEIRA DA PONTE”, DA CIDADE DE SÃO MIGUEL DOS 
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica incluída no Calendário Turístico e de Eventos Oficiais do Estado de Alagoas a FEIRA DA PONTE, a ser realizada anualmente durante a segunda, terça e quarta- feira da Semana Santa, na cidade de São Miguel dos Campos, Alagoas.
+**Art. 1º** Fica incluída no Calendário Turístico e de Eventos Oficiais do Estado de Alagoas a FEIRA DA PONTE, a ser realizada anualmente durante a segunda, terça e quarta-feira da Semana Santa, na cidade de São Miguel dos Campos, Alagoas.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

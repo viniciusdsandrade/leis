@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA
 
-LEI N. 237 de 3 de DEZEMBRO de 1948 Autoriza o Govêrno do Esta- do a grigir monumento em homena gen a memoria de defensores da legalida de.
+LEI N. 237 de 3 de DEZEMBRO de 1948 Autoriza o Govêrno do Estado a grigir monumento em homena gen a memoria de defensores da legalida de.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 

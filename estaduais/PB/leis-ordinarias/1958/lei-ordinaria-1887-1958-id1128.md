@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço sabor que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a conceder à Associação Paraibana pelo Progresso Feminino, uma subvenção mensal de E 2.000,00 (dois mi] cruzeiros).
 
-**Art. 2º** - rica o Chefe do Executivo igualmente autorizado a abrir o crédito necessário para atender as despesas da presente Lei, no corrente exercício, a qual entrara en vigor na data de sua publica- çao, revoradas as disposições em contrário. Palácio do Govoro do Estado da Paruíba, em João Pessoa, 6 de dezembro de 1958, 70º da Proclamação da República.
+**Art. 2º** - rica o Chefe do Executivo igualmente autorizado a abrir o crédito necessário para atender as despesas da presente Lei, no corrente exercício, a qual entrara en vigor na data de sua publicaçao, revoradas as disposições em contrário. Palácio do Govoro do Estado da Paruíba, em João Pessoa, 6 de dezembro de 1958, 70º da Proclamação da República.
 
 PUD - O. 01 7 1958

@@ -21,7 +21,7 @@ LEI N.° 3.352 , de 27 de Julho de 19 65 Abre, pela Secretaria do In terior, e J
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - É aberto à Secretaria do Interior e Justiça o cré- dito especial na importância de Cr$ 5. 592. 000 (cinco milhões, quinhentos e no - venta e dois mil cruzeiros), destinada a atender ao pagamento de vencimentos de funcionários substitutos, naquela Secretaria, a saber: Procurador Jurídico, As sistente de Administração e Carcereiros.
+**Art. 1º** - É aberto à Secretaria do Interior e Justiça o crédito especial na importância de Cr$ 5. 592. 000 (cinco milhões, quinhentos e no - venta e dois mil cruzeiros), destinada a atender ao pagamento de vencimentos de funcionários substitutos, naquela Secretaria, a saber: Procurador Jurídico, As sistente de Administração e Carcereiros.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 27 de Julho de 1965; ano 77º da Proclamação da República. edia
 

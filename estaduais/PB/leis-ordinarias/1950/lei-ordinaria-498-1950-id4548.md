@@ -23,7 +23,7 @@ O Governador do Estado da Paralba, FAÇO saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica concedida a subvenção anual de ($ 36.000,00 ( trinta e seis mil cruzeiros ) ao Banco de Leite Humano, com sede nesta Capital.
 
-Parágrafo Único - A referida subvenção se- rá paga ao Presidente da Sociedade, em parcelas duodecimais, ficando, para o presente exercício, aberto à Secretaría de Educação e Saúde o crédito de @$ 36.000,00 ( trinta e so18 mil cruzeiros ).
+Parágrafo Único - A referida subvenção será paga ao Presidente da Sociedade, em parcelas duodecimais, ficando, para o presente exercício, aberto à Secretaría de Educação e Saúde o crédito de @$ 36.000,00 ( trinta e so18 mil cruzeiros ).
 
 **Art. 20** - Esta Lei entrara em vigor no dia 1l de Janeiro de 1950, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de novembro de 1950; 620 da Proclamação da República. José Tas adivina Ches do Kevană
 

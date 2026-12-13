@@ -223,7 +223,7 @@ li - à participação em constituição ou aumento de capital social de empresa
 
 III - às despesas com publicidade, propaganda e divulgação oficial;
 
-IV - às despesas com auxílio-alimentação, vale- refeição, assistência médico-odontológica para os servidores públicos, no âmbito dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas do Estado, inclusive das entidades da Administração Indireta que recebam recursos à conta dos orçamentos fiscal e da seguridade social.
+IV - às despesas com auxílio-alimentação, vale-refeição, assistência médico-odontológica para os servidores públicos, no âmbito dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas do Estado, inclusive das entidades da Administração Indireta que recebam recursos à conta dos orçamentos fiscal e da seguridade social.
 
 **Art. 16.** O Poder Executivo poderá incorporar, na elaboração dos orçamentos, as eventuais modificações na estrutura
 
@@ -543,7 +543,7 @@ art. 17 desta Lei, conforme determinado pelo art. ~ da Lei Complementar Federal 
 
 **§ 2°** Os Poderes, o Tribunal de Contas do Estado e o Ministério Público, com base na comunicação de que trata o parágrafo anterior, pubÜcarão ato, até o final do mês subseqüente ao encerramento do respectivo bimestre, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
 
-**§ 3°** Caso ocorra recuperação da receita prevista, far- se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
+**§ 3°** Caso ocorra recuperação da receita prevista, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 **Art. 66.** .São vedados quaisquer procedimentos no âmbito dos sistemas de orçamento, de programação financeira e de contabilidade, que viabilizem a execução de despesas sem disponibilidade de dotação orçamentária e fonte de recurso.
 

@@ -25,4 +25,4 @@ O Presidente da Assembléia fas saber que o Poder Logia lativo do Estado decreta
 
 **Art. 28** - Para atender à éxecução desta lo1, na parte concernente à majoração concedida, fica o Poder Executivo autorisa do a abrir, no corrente exercício, o crédito especial necessário , até a importância de ($ 2.700,00 (dois mil e setecentos cruseiros).
 
-**Art. 38** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Bstado da Paraíba,21 de Julho de 1956. Kakin. antes de cort PRESIDENTE Reze 10 SECRETARIO Dolorio Querico de Djustes 28 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 24-7-1956.
+**Art. 38** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Bstado da Paraíba,21 de Julho de 1956. Kakin. antes de cort PRESIDENTE Reze 10 SECRETARIO Dolorio Querico de Djustes 28 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBLÉIA LEGISLATIVA de 24-7-1956.

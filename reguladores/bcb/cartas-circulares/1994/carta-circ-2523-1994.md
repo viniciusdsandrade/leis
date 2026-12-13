@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002523
 
-Altera os anexos II, III e V da Cir- cular n. 2.466, de 18.08.94.
+Altera os anexos II, III e V da Circular n. 2.466, de 18.08.94.
 
 Tendo em vista a extincao da UPF (Unidade Padrao de Financiamento) pela Resolucao n. 2.130, de 21.12.94, esclarecemos que os formularios: FINANCIAMENTOS HABITACIONAIS; DEPOSITOS DE POUPANCA - Censo Nacional - Dados Semestrais, e SBPE DISTRIBUICAO DO NUMERO DE PRESTACOES POR FAIXA DE VALOR - Censo Nacional - Dados Semestrais, de que trata a Circular n. 2.466, de 18.08.94, passarao a ter a forma e a denominacao estabelecidas nos modelos anexos.
 

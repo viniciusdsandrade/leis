@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48760"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48760/48760_texto_integral.pdf"
 sha256_fonte: "c62dfae7aa14dea416a4674e1f085c8682cc88b140edfc1a8f9da4f44ab8a0c0"
-sha256_texto: "17c405471c54da3e1f6573b8db67dd63266ff990911873b58ebeac4641a9282a"
+sha256_texto: "0c356c6059f0541bfe28954ec835bd6f47d258f864821d0c8a0e071bf2e7f465"
 baixado_em: "2026-10-21"
 ---
 
@@ -53,7 +53,7 @@ V - parte da Praça 4 do loteamento Jardim Eulina - 1ª Parte, Quarteirão 3228,
 
 **§ 2º** A revogação desta cessão de uso não importa em direito a indenização de qualquer natureza, inclusive por benfeitorias introduzidas no imóvel.
 
-**Art. 8º** As despesas decorrentes da presente Lei Complementar fi carão à conta da cessionária.
+**Art. 8º** As despesas decorrentes da presente Lei Complementar ficarão à conta da cessionária.
 
 **Art. 9º** Esta Lei Complementar entra em vigor na data de sua publicação.
 

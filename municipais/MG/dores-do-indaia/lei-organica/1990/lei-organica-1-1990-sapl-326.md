@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.doresdoindaia.mg.leg.br/norma/326"
 fonte_texto: "https://sapl.doresdoindaia.mg.leg.br/media/sapl/public/normajuridica/1990/326/lei_organica.pdf"
 sha256_fonte: "b11ad9130c9107757b54426790ecedf281ae6d82630120bd039dbedd044c159a"
-sha256_texto: "df673796acee377a2a6e3a6ea2534ca7eb468bd2bffa1a97d9868e91451bbb88"
+sha256_texto: "1dc8d065ff4cfdf521fcbfff54f49255e83a399f75490bfbb165bd3ff4de9cdf"
 baixado_em: "2026-10-15"
 ---
 
@@ -359,7 +359,7 @@ XXVIII - dispor sobre os serviços funerários e de cemitérios;
 
 XXIX - regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
-XXX - prestar assistência nas emergências médico-hospitalar de pronto- socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXX - prestar assistência nas emergências médico-hospitalar de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXXI - organizar e manter os serviços de fiscalização necessários ao exercício de seu poder de polícia administrativa;
 
@@ -525,7 +525,7 @@ VII - ser alfabetizado.
 
 **Art. 20.** A Câmara Municipal se reunirá em sessões ordinárias, extraordinárias ou solenes, conforme dispuser o seu regimento interno.
 
-**§ 1º** A Câmara Municipal reunir-se-á ordinariamente em todas as terças- feiras que coincidirem com dias úteis, no período de 1º de fevereiro a 18 de julho e 1º de agosto a 20 de dezembro de cada ano. (NR dada pela Emenda nº 06, de 11.07.2006)
+**§ 1º** A Câmara Municipal reunir-se-á ordinariamente em todas as terças-feiras que coincidirem com dias úteis, no período de 1º de fevereiro a 18 de julho e 1º de agosto a 20 de dezembro de cada ano. (NR dada pela Emenda nº 06, de 11.07.2006)
 
 **§ 2º** A Convocação extraordinária da Câmara Municipal far-se-á:
 
@@ -997,7 +997,7 @@ IV - para ocupar cargo de Secretário Municipal.
 
 **§ 4º** A licença para tratar de interesse particular não será inferior a trinta (30) dias e o Vereador não poderá reassumir o exercício do mandato antes do término da licença, salvo aprovação plenária, por maioria simples. (NR dada pela Emenda nº 01/2013)
 
-**§ 5º** Independente de requerimento, considerar-se-á como de licença o não- comparecimento às reuniões de Vereador privado, temporariamente, de sua liberdade, em virtude de processo criminal em curso.
+**§ 5º** Independente de requerimento, considerar-se-á como de licença o não-comparecimento às reuniões de Vereador privado, temporariamente, de sua liberdade, em virtude de processo criminal em curso.
 
 **§ 6º** Na hipótese do § 1º, o Vereador poderá optar pela remuneração do mandato.
 
@@ -1343,7 +1343,7 @@ VI - fixar residência fora do Município. (NR dada pela Emenda nº 02/2013, em 
 
 **Art. 85.** São infrações político-administrativas do Prefeito, apenadas com cassação de mandato, as previstas no Decreto-lei nº 201 de 27 de fevereiro de 1967 e na legislação federal que lhe vier suplementar ou suceder, observando em seu processamento, o rito previsto na referida legislação. (NR dada pela Emenda nº 03, de 06.12.2005)
 
-**Parágrafo único.** O Prefeito será julgado, pela prática de infrações político- administrativas, perante a Câmara Municipal.
+**Parágrafo único.** O Prefeito será julgado, pela prática de infrações político-administrativas, perante a Câmara Municipal.
 
 **Art. 86.** Será declarado vago, pela Câmara Municipal, o cargo de Prefeito quando:
 

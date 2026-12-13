@@ -21,7 +21,7 @@ LEI N.° 3.019 , de 23 de abril de 19 63 Concede auxílio à Casa do Estu dante,
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a con- ceder o auxílio de $ 200.000,00 (duzentos mil cruzeiros) para a construção da "CASA DO ESTUDANIE", de Patos•
+**Art. 18** - Fica o Poder Executivo autorizado a conceder o auxílio de $ 200.000,00 (duzentos mil cruzeiros) para a construção da "CASA DO ESTUDANIE", de Patos•
 
 **Art. 2°** - Fica igualmente o Poder Executivo autori zado a abrir o crédito de que trata o artigo anterior.
 

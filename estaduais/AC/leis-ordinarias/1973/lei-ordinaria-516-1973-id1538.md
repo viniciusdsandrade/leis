@@ -103,5 +103,3 @@ Cr$ 1,00
 **ALBERTO BARBOSA DA COSTA**
 
 **Governador do Estado do Acre, em exercício**
-
-SEITE \\\*Arabisch 4

@@ -167,25 +167,25 @@ SpeediCath Short cateter revestido estéril e pronto para uso
 
 CORDIS MEDICAL BRASIL LTDA / 27.548.227/0001-22
 
-CATETER DE DIAGNÓSTICO TEMPO
+CATETER DE DIAGNÓSTICO TEMPO™
 
 25351.102624/2023-14 / 81576620007
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0662602251
 
-ZEPHYR Banda de Compressão Vascular para Hemostasia da Artéria Radial
+ZEPHYR™ Banda de Compressão Vascular para Hemostasia da Artéria Radial
 
 25351.811605/2023-74 / 81576620043
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0080195253
 
-CATETER DE DIAGNÓSTICO TEMPO
+CATETER DE DIAGNÓSTICO TEMPO™
 
 25351.102624/2023-14 / 81576620007
 
 80259 - MATERIAL - Alteração de registro - Implementação imediata - Exclusão de modelos, apresentações comerciais, componentes, acessórios; exclusão de indicação de uso; exclusão de método de esterilização / 0662636252
 
-CATETER DE DIAGNÓSTICO TEMPO
+CATETER DE DIAGNÓSTICO TEMPO™
 
 25351.102624/2023-14 / 81576620007
 
@@ -583,7 +583,7 @@ PROCESSADOR DE SOM NUCLEUS 7
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0741597250
 
-Cochlear Osia® OSI200 Implant
+Cochlear™ Osia® OSI200 Implant
 
 25351.261172/2020-51 / 10178010302
 
@@ -665,7 +665,7 @@ Introdutor Àgilis EPI
 
 80257 - MATERIAL - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 0755003250
 
-PROCLAIM XR
+PROCLAIM™ XR
 
 25351.422767/2017-21 / 10332340422
 
@@ -677,7 +677,7 @@ Introdutor Àgilis EPI
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0754597253
 
-PROCLAIM XR
+PROCLAIM™ XR
 
 25351.422767/2017-21 / 10332340422
 

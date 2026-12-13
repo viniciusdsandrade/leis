@@ -185,7 +185,7 @@ b) servidores ou empregados contratados ou nomeados pelo Governo Federal que est
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - 8
 
-**§ 2º** - Os Títulos e Históricos Funcio- nais serão avaliados por Comissão designada pelo Secretário de Estado da Saúde que a presidirá com o prazo máximo de 45 (quarenta e cinco ) dias, submetendo no prazo de 5 (cinco) dias a relação de aprovados e suas lotações para a imediata nomeação pelo Governador do Estado.
+**§ 2º** - Os Títulos e Históricos Funcionais serão avaliados por Comissão designada pelo Secretário de Estado da Saúde que a presidirá com o prazo máximo de 45 (quarenta e cinco ) dias, submetendo no prazo de 5 (cinco) dias a relação de aprovados e suas lotações para a imediata nomeação pelo Governador do Estado.
 
 **§ 3º** - Na primeira investidura do Grupo Ocupacional - Saúde, os integrantes das respectivas Categorias Funcio nais serão posicionados na referência inicial.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.luz.mg.leg.br/norma/269"
 fonte_texto: "https://sapl.luz.mg.leg.br/media/sapl/public/normajuridica/2023/269/lei_2.902_2023_autoriza_o_poder_executivo_municipal_a_conceder_apoio_financeiro_para_ines_venusta_ferreira_carvalho_e_da_outras_providencias.pdf"
 sha256_fonte: "13752ab391720208fe9ebfa3e20b9eafbc268134dec651a7b1ab8d5ac7f9263b"
-sha256_texto: "4f5a3d59e8fd9d428f703309ca085be025eb8acb27d5fce268b2a2d7cc2e1d56"
+sha256_texto: "d303a52efe90a9b47bc48e8b6fbc7defdcb9eb11494e6df0a01b951570faa75e"
 baixado_em: "2026-10-16"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA O PODER EXECUTIVO MUNICIPAL A CONCEDER APOIO FINANCEIRO PARA INÊS VENU
 
 A Câmara Municipal de Luz, Estado de Minas Gerais, aprovou e eu, Prefeito Municipal, sanciono e promulgo a seguinte Lei:
 
-**Art. 1º.** Fica o Poder Executivo Municipal autorizado a conceder apoio financeiro no valor de R$ 5.000,00 (cinco mil reais) para INÊS VENUSTA FERREIRA CARVALHO, inscrita no CPF sob N.º 110.171.686-01, Carteira de Identidade N.º MG-20.976.855, residente e domiciliada na Rua Sete de Setembro, 2028, Bairro Centro, na cidade de Luz/MG, CEP 35.595-000, para participação no II ENCUENTRO NACIONAL DE MULARES Y ASNALES a realizar- se na Argentina.
+**Art. 1º.** Fica o Poder Executivo Municipal autorizado a conceder apoio financeiro no valor de R$ 5.000,00 (cinco mil reais) para INÊS VENUSTA FERREIRA CARVALHO, inscrita no CPF sob N.º 110.171.686-01, Carteira de Identidade N.º MG-20.976.855, residente e domiciliada na Rua Sete de Setembro, 2028, Bairro Centro, na cidade de Luz/MG, CEP 35.595-000, para participação no II ENCUENTRO NACIONAL DE MULARES Y ASNALES a realizar-se na Argentina.
 
 **Parágrafo único.** Fica a artista obrigada a divulgar e mencionar o apoio do Município no evento cultural e em todas as peças publicitárias em que participar.
 

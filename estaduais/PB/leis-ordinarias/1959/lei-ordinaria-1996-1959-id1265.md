@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 1,996, DE 17 DE FEVEREIRO DE 1959• Militar
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a conceder una pensão mensal de (: 800,00 (oitocentos cruzeiros) a Darci Maria da Costa, filha menor do ex-soldado da Polícia M1- litar do Estado, José João da Costa.
 

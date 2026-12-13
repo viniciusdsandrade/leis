@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 1.237, DE 12 DE AGOSTO DE 1997**
 
-**“Dispõe sobre modificações no desdo- bramento da Estrutura Organizacional Básica da Secretaria de Estado de Justiça e Segurança Pública, altera o percentual da Gratificação de Risco de Vida, no âmbito da Polícia Civil do Estado do Acre e dá outras providências.”**
+**“Dispõe sobre modificações no desdobramento da Estrutura Organizacional Básica da Secretaria de Estado de Justiça e Segurança Pública, altera o percentual da Gratificação de Risco de Vida, no âmbito da Polícia Civil do Estado do Acre e dá outras providências.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 
@@ -84,5 +84,3 @@ baixado_em: 2026-10-13
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

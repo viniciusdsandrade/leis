@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cotriguacu.mt.leg.br/norma/8"
 fonte_texto: "https://sapl.cotriguacu.mt.leg.br/media/sapl/public/normajuridica/2015/8/8_texto_integral.pdf"
 sha256_fonte: "a644a72064408cfe5dd818db97589f68770cc2531c5e039cecbea19e3aead615"
-sha256_texto: "37fcbc96a28f03f58259b107aaf3a97d6c2894626e04a688a991ce57ec5155c8"
+sha256_texto: "7ed52aac825c9cd7387458857b4dd00ffc2b2b30485615a7a6cabc15991d47a7"
 baixado_em: "2026-10-16"
 ---
 
@@ -39,7 +39,7 @@ numa direção geral Noroeste sendo no sentido Nordeste entre os lotes 16 e 17 c
 
 **Art. 2º** - São Poderes do Município, independentes e harmônicos entre si, o Legislativo e o Executivo.
 
-**Art. 3º** - O Município de Cotriguaçu, objetivando integrar a organização, planejamento e a execução das funções públicas de interesse da população ou no interesse regional comum, poderá associar- se aos demais municípios, ao Estado e à União.
+**Art. 3º** - O Município de Cotriguaçu, objetivando integrar a organização, planejamento e a execução das funções públicas de interesse da população ou no interesse regional comum, poderá associar-se aos demais municípios, ao Estado e à União.
 
 **Art. 4º** - São Símbolos do Município de Cotriguaçu a Bandeira, o Brasão e o Hino do Município.
 
@@ -789,7 +789,7 @@ II – a serviço ou missão de representação do Município.
 
 **Art. 77** - O subsídio do Prefeito e do Vice-Prefeito será fixado por lei de iniciativa privativa da Câmara Municipal, em valores compatíveis com a capacidade financeira do Município, não podendo ser inferior ao maior vencimento pago a funcionário estatutário do Município ou, conforme o caso, à remuneração do Vereador, observado, ainda, o disposto nos artigos 37, XI, 39, §4º; 150, II; 153, III e 153,
 
-§2º, I, da Constituição Federal. Parágrafo primeiro - O subsidio será fixado pela Câmara no fim de cada legislatura para vigorar na seguinte; Parágrafo segundo - A remuneração do Prefeito será fixada determinando-se o valor em moeda corrente no País, vedada qualquer vinculação. Parágrafo terceiro - A remuneração de que trata o presente artigo será atualizada de acordo com os índices publicados pela Fundação Getulio Vargas, utilizando-se o INPC/IBGE ou outro que venha a substituí- lo.
+§2º, I, da Constituição Federal. Parágrafo primeiro - O subsidio será fixado pela Câmara no fim de cada legislatura para vigorar na seguinte; Parágrafo segundo - A remuneração do Prefeito será fixada determinando-se o valor em moeda corrente no País, vedada qualquer vinculação. Parágrafo terceiro - A remuneração de que trata o presente artigo será atualizada de acordo com os índices publicados pela Fundação Getulio Vargas, utilizando-se o INPC/IBGE ou outro que venha a substituí-lo.
 
 **Art. 78** - A verba de representação do Prefeito será estabelecida juntamente com o subsídio, em até dois terços do valor deste e será atualizada com os mesmos índices.
 
@@ -869,7 +869,7 @@ IV – Retardar a publicação ou deixar de publicar as Leis e atos sujeitos a e
 
 V – a assunção de outro cargo ou função na administração pública direta ou indireta, ressalvada a posse em virtude de concurso público e observado o disposto no artigo 38, I, IV e V da Constituição Federal.
 
-VI – as condutas caracterizadas como crime de responsabilidade ou infrações político- administrativas na lei federal de improbidade administrativa e na lei de responsabilidade fiscal.
+VI – as condutas caracterizadas como crime de responsabilidade ou infrações político-administrativas na lei federal de improbidade administrativa e na lei de responsabilidade fiscal.
 
 VII – Deixar de cumprir as normas constitucionais, leis e decisões judiciais.
 
@@ -1419,7 +1419,7 @@ Parágrafo primeiro – Para os serviços de exploração de transporte de passa
 
 **Art. 182** – É garantido aos proprietários cujos prédios não sejam adjacentes às águas públicas, do direito ao uso das mesmas, assegurando o acesso nos termos do art. 332 da Constituição Estadual.
 
-**Art. 183** – Todos os projetos de colonização agrícola implantado no Município de Cotriguaçu, antes de iniciar as vendas e o assentamento de famílias, deverão atender aos requisitos básicos de infra- estrutura, especialmente estradas, ruas de acesso, vicinais, saúde, educação e escrituração de terras.
+**Art. 183** – Todos os projetos de colonização agrícola implantado no Município de Cotriguaçu, antes de iniciar as vendas e o assentamento de famílias, deverão atender aos requisitos básicos de infra-estrutura, especialmente estradas, ruas de acesso, vicinais, saúde, educação e escrituração de terras.
 
 **Parágrafo único** – Ficam os poderes constituídos do Município proibidos de aprovar qualquer projeto de loteamento e colonização que não atendam aos requisitos deste artigo.
 
@@ -1427,7 +1427,7 @@ Parágrafo primeiro – Para os serviços de exploração de transporte de passa
 
 **Art. 185** – Observados os limites de sua competência o Município planejará, através de lei especifica, a sua própria política agrícola, em que serão atendidas as peculiaridades da agricultura regional. Parágrafo primeiro – Será assegurada a participação de produtores e trabalhadores rurais, de engenheiros agrônomos e florestais, de médicos veterinários e zootecnistas, representados por associações de classe, na elaboração do planejamento e execução da política agrária do Município;
 
-Parágrafo segundo – Incluem-se no planejamento da política agrícola as atividades agro- industriais, agropecuárias, pesqueiras e florestais.
+Parágrafo segundo – Incluem-se no planejamento da política agrícola as atividades agro-industriais, agropecuárias, pesqueiras e florestais.
 
 **Art. 186** – O exercício da atividade de extração ou exploração florestal no município fica condicionada a observação das normas de legislação pertinente. sendo vedada a saída de madeiras em tora do município.
 

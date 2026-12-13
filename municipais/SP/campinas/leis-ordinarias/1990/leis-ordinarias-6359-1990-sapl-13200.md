@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/13200"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/13200/13200_texto_integral.pdf"
 sha256_fonte: "258b44e24f559fe2faf2babe5a67921ba29c190a2809e7b87048f536d7ac6b97"
-sha256_texto: "6494a940d741740849a54dd965273061577e249d7134cbc950dcb527df0793d6"
+sha256_texto: "392a9b7e00d83e0a1038e966c21704a28b44b35f01e4e0c04450024db661f4e3"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ DISPÕE SOBRE O IMPOSTO SOBRE A TRANSMISSÃO “INTER VIVOS”, A QUALQUER TÍTU
 
 A Câmara Municipal de Campinas a aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-ARTIGO 1º ­ O imposto sobre a transmissão “inter vivos” de bens imóveis e de direito reais incidentes a qualquer título por ato oneroso, tem como fato gerador:
+ARTIGO 1º - O imposto sobre a transmissão “inter vivos” de bens imóveis e de direito reais incidentes a qualquer título por ato oneroso, tem como fato gerador:
 
 I – a transmissão de bem imóvel por natureza o por acessão física.
 
@@ -33,7 +33,7 @@ II – a transmissão de direitos reais sobre imóveis, exceto os direitos reais
 
 III – a cessão de direitos relativos à aquisição de bens imóveis.
 
-ARTIGO 2º ­ O imposto incidirá especificamente sobre: (ALT. PELA LEI 6892)
+ARTIGO 2º - O imposto incidirá especificamente sobre: (ALT. PELA LEI 6892)
 
 I – a compra e venda e cessão de direitos delas decorrentes;
 
@@ -45,7 +45,7 @@ IV – o mandato em causa própria, ou com poderes equivalentes para transmissã
 
 V – a arrematação, adjudicação, a remição e a permuta;
 
-VI – as divisões do patrimônio comum em partilha quando for atribuído a um dos cônjuges, separado ou divorciado, valor dos bens imóveis acima da respectiva meação, considerando­se ocorrido o fato gerador, na data da sentença declaratória da partilha;
+VI – as divisões do patrimônio comum em partilha quando for atribuído a um dos cônjuges, separado ou divorciado, valor dos bens imóveis acima da respectiva meação, considerando-se ocorrido o fato gerador, na data da sentença declaratória da partilha;
 
 VII – as divisões para extinção de condomínio de bem imóvel quando for recebida por qualquer condômino quota parte material cujo valor seja maior que o de sua quota parte ideal;
 
@@ -65,7 +65,7 @@ XIII – a promessa de transmissão de propriedade, através de compromisso quit
 
 XIV – todos os demais atos onerosos, translativos de bens imóveis ou por natureza ou acessão física e constitutivos de direitos reais sobre bens imóveis e demais cessões de direitos a eles relativos.
 
-ARTIGO 3º ­ O imposto não incide sobre a transmissão de bens imóveis ou direitos a eles relativos quando:
+ARTIGO 3º - O imposto não incide sobre a transmissão de bens imóveis ou direitos a eles relativos quando:
 
 I – efetuada para incorporação ao patrimônio de pessoa jurídica em realização de capital;
 
@@ -79,23 +79,23 @@ V – forem transmitidos aos mesmos alienantes dos bens e direitos adquiridos na
 
 VI – Tenha por objeto imóvel com até 50,00m² (cinqüenta metros quadrados) de construção, financiado através do Sistema Financeiro de Habitação (SFH) e cuja transação seja a original, realizada entre a entidade do SFH e o primeiro adquirente, com valor até 1200 VRFs; (VER DECRETO 10689)
 
-ARTIGO 4º ­ O disposto nos incisos I e II do ARTIGO 3º não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a compra e venda de bens imóveis ou de direitos, locação de bens imóveis ou arrendamento mercantil.
+ARTIGO 4º - O disposto nos incisos I e II do ARTIGO 3º não se aplica quando a pessoa jurídica adquirente tenha como atividade preponderante a compra e venda de bens imóveis ou de direitos, locação de bens imóveis ou arrendamento mercantil.
 
-**§ 1º** ­ Considera­se caracterizada a atividade preponderante, quando mais de 50% (cinqüenta por cento) da receita operacional da pessoa jurídica adquirente, nos dois (02) anos anteriores à anulação decorrer de transações no “caput”.
+**§ 1º** - Considera-se caracterizada a atividade preponderante, quando mais de 50% (cinqüenta por cento) da receita operacional da pessoa jurídica adquirente, nos dois (02) anos anteriores à anulação decorrer de transações no “caput”.
 
-**§ 2º** ­ Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição ou em menos de (02) anos antes dela, apurar­se­á preponderância referida no “caput”, levando­se em conta dois (02) anos seguintes à data de aquisição.
+**§ 2º** - Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição ou em menos de (02) anos antes dela, apurar-se-á preponderância referida no “caput”, levando-se em conta dois (02) anos seguintes à data de aquisição.
 
 **§ 3º** – Não se considera preponderante a atividade, para os efeitos deste artigo, quando a transmissão de bens ou direitos for realizada em conjunto com a totalidade do patrimônio da pessoa jurídica alienante.
 
-ARTIGO 5º ­ Verificada a preponderância a que se refere o ARTIGO anterior, tornar­se­á devido o imposto nos termos da lei vigente à data de aquisição e sobre o valor atualizado do imóvel ou dos direitos a ele relativos.
+ARTIGO 5º - Verificada a preponderância a que se refere o ARTIGO anterior, tornar-se-á devido o imposto nos termos da lei vigente à data de aquisição e sobre o valor atualizado do imóvel ou dos direitos a ele relativos.
 
-ARTIGO 6º ­ O lançamento do ITBI será efetuado pelo regime de homologação. (ALT. PELA LEI 6892)
+ARTIGO 6º - O lançamento do ITBI será efetuado pelo regime de homologação. (ALT. PELA LEI 6892)
 
-ARTIGO 7º ­ Será devido novo Imposto quando as partes resolverem a retratação do contrato que já houver sido celebrado.
+ARTIGO 7º - Será devido novo Imposto quando as partes resolverem a retratação do contrato que já houver sido celebrado.
 
-ARTIGO 8º ­ Para o cálculo do imposto será aplicada a alíquota de 2% (dois por cento) sobre a base de cálculo.
+ARTIGO 8º - Para o cálculo do imposto será aplicada a alíquota de 2% (dois por cento) sobre a base de cálculo.
 
-ARTIGO 9º ­ Contribuinte do imposto é o adquirente ou cessionário do imóvel ou do direito a ele relativo, que se transfere.
+ARTIGO 9º - Contribuinte do imposto é o adquirente ou cessionário do imóvel ou do direito a ele relativo, que se transfere.
 
 ARTIGO 10 – São responsáveis solidariamente pelo pagamento do Imposto devido, na seguinte ordem de preferência: (ALT. PELA LEI 6892)
 
@@ -107,11 +107,11 @@ III – O agente financeiro, em caso de financiamento.
 
 ARTIGO 11 – A base de cálculo do imposto é o de valor venal dos bens ou direitos transmitidos, sem abatimento de quaisquer dívidas que os onerem, ou valor constante no instrumento de transmissão, aquele que for maior.
 
-**§ 1º** ­ Em caso de imóvel rural o valor não poderá ser inferior ao valor fundiário, corrigido monetariamente à data do recolhimento do imposto.
+**§ 1º** - Em caso de imóvel rural o valor não poderá ser inferior ao valor fundiário, corrigido monetariamente à data do recolhimento do imposto.
 
-**§ 2º** ­ Na arrematação, na adjudicação e na remissão de bens imóveis, a base de cálculo será o valor estabelecido pela avaliação ou preço pago, aquele que for maior.
+**§ 2º** - Na arrematação, na adjudicação e na remissão de bens imóveis, a base de cálculo será o valor estabelecido pela avaliação ou preço pago, aquele que for maior.
 
-**§ 3º** ­ Nas rendas expressamente constituídas sobre imóveis, usufruto, enfiteuse, na cessão de direitos e na acessão física, a base de cálculo será o valor do negócio jurídico, cujo valor mínimo será:
+**§ 3º** - Nas rendas expressamente constituídas sobre imóveis, usufruto, enfiteuse, na cessão de direitos e na acessão física, a base de cálculo será o valor do negócio jurídico, cujo valor mínimo será:
 
 I – nas rendas expressamente constituídas sobre imóveis, o valor do negócio ou 30% (trinta por cento) do valor venal corrigido monetariamente à data do recolhimento do imposto, aquele que for maior;
 
@@ -125,15 +125,15 @@ V – na concessão de direito real de uso, o valor do negócio jurídico ou 40%
 
 ARTIGO 12 – O Imposto será pago antes do ato da lavratura do Instrumento público ou particular de transmissão dos bens imóveis e/ou de direitos a ele relativos. (ALT. PELA LEI 6892)
 
-**§ 1º** ­ Não cabe restituição do valor do imposto após a formalização do instrumento, ainda que, posteriormente esta venha a ser invalidado, mesmo que por desistência das partes:
+**§ 1º** - Não cabe restituição do valor do imposto após a formalização do instrumento, ainda que, posteriormente esta venha a ser invalidado, mesmo que por desistência das partes:
 
-**§ 2º** ­ Poderá o Imposto de transmissão, excepcionalmente, ser recolhido no primeiro dia útil subsequente à assinatura dos respectivos instrumentos, públicos ou particulares, desde que:
+**§ 2º** - Poderá o Imposto de transmissão, excepcionalmente, ser recolhido no primeiro dia útil subsequente à assinatura dos respectivos instrumentos, públicos ou particulares, desde que:
 
 a) Realizados e efetivados dentro dos limites do Município.
 
 b) Que não haja expediente bancário.
 
-**§ 3º** ­ Deverá, nas hipóteses do parágrafo anterior, ser consignado nas próprias guias de recolhimento do Imposto devido, a data de sua efetivação, se Instrumento particular, além do número do livro e folhas respectivas,
+**§ 3º** - Deverá, nas hipóteses do parágrafo anterior, ser consignado nas próprias guias de recolhimento do Imposto devido, a data de sua efetivação, se Instrumento particular, além do número do livro e folhas respectivas,
 
 se público, bem como os motivos que provocaram seu pagamento, na conformidade desta lei.
 
@@ -141,11 +141,11 @@ ARTIGO 13 – Na arrematação, adjudicação ou remissão, o imposto será pago
 
 ARTIGO 14 – Nas transmissões decorrentes de termo de sentença judicial, o imposto será recolhido em 10 (dez) dias após a data da assinatura do termo. (ALT. PELA LEI 6892)
 
-ARTIGO 15 – Nas promessas ou compromissos de compra e venda, é facultado efetuar­se o pagamento do imposto a qualquer termo, desde que dentro do prazo fixado para o pagamento do preço do bem imóvel. (ALT. PELA LEI 6892)
+ARTIGO 15 – Nas promessas ou compromissos de compra e venda, é facultado efetuar-se o pagamento do imposto a qualquer termo, desde que dentro do prazo fixado para o pagamento do preço do bem imóvel. (ALT. PELA LEI 6892)
 
-**§ 1º** ­ Optando­se pela antecipação a que se refere este artigo, tomar­se­á por ase o valor dos bens Imóvel na data em que for efetuada a antecipação, ficando o contribuinte exonerado do pagamento do imposto sobre acréscimo do valor verificado no momento da escritura definitiva.
+**§ 1º** - Optando-se pela antecipação a que se refere este artigo, tomar-se-á por ase o valor dos bens Imóvel na data em que for efetuada a antecipação, ficando o contribuinte exonerado do pagamento do imposto sobre acréscimo do valor verificado no momento da escritura definitiva.
 
-**§ 2º** ­ Verificada a redução do valor, não se restituirá a diferença do imposto correspondente.
+**§ 2º** - Verificada a redução do valor, não se restituirá a diferença do imposto correspondente.
 
 ARTIGO 16 – Será comunicada ao Juiz de Direito competente a não observância, pelos serventuários da justiça, das disposições desta lei ou a legislação estadual pertinente.
 

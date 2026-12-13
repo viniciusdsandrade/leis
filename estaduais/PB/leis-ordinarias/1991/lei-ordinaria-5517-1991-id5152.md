@@ -23,11 +23,11 @@ mento Agrícola do Estado da Paraíba - IN - TERPA/PB, e dá outras providência
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - Fica criado o Instituto de Terras e Planeja- mento Agrícola do Estado da Paraíba - INTERPA/PB, autarquia estadual, vin- culada à Secretaria da Agricultura, Irrigação e Abastecimento, que reger- se-á por esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
+**Art. 19** - Fica criado o Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA/PB, autarquia estadual, vinculada à Secretaria da Agricultura, Irrigação e Abastecimento, que reger-se-á por esta Lei e pelo Regimento Interno a ser aprovado por Decreto do Chefe do Poder Executivo.
 
 **Art. 29** - O INTERPA/PB, tem sede e foro na cidade de Cabedelo, neste Estado, possui patrimônio prôprio e é dotado de autonomia administrativa e financeira.
 
-**Art. 39** - O INTERPA/PB tem por objetivo promover o de- senvolvimento rural, a colonização e o planejamento agrícola e agrário, bem como a legalização das terras públicas para o assentamento de ruríco - las, observadas as disposições da legislação federal pertinente.
+**Art. 39** - O INTERPA/PB tem por objetivo promover o desenvolvimento rural, a colonização e o planejamento agrícola e agrário, bem como a legalização das terras públicas para o assentamento de ruríco - las, observadas as disposições da legislação federal pertinente.
 
 **Art. 49** - Integram o patrimônio do INTERPA/PB:
 
@@ -57,7 +57,7 @@ V - conv ênio s com Gov erno s, inst itui çõe s gove nam enta is e outr as en
 
 dir~
 
-**Art. 69** - o INTE RPA/ PB será diri gido por um tor Administrativo,nome~ tor Pres iden te, um Dire tor Técn ico e um Dire um Cons elho Deli bera tivo , dos pelo Gov erna dor do Esta do, bem como por s no seu Regi ment o Inte r- cuja comp osiçã o e com petê ncia serã o defi nida no.
+**Art. 69** - o INTE RPA/ PB será diri gido por um tor Administrativo,nome~ tor Pres iden te, um Dire tor Técn ico e um Dire um Cons elho Deli bera tivo , dos pelo Gov erna dor do Esta do, bem como por s no seu Regi ment o Inte r- cuja comp osiçã o e com petê ncia serã o definida no.
 
 **Art. 79** - V E T A D O
 
@@ -65,7 +65,7 @@ Pará graf o únic o - V E T A D o
 
 a
 
-**Art. 89** - A estr utur a orga niza cion al bási ca, diri gen tes da auta rqui a com petê ncia dos órgã os e as atrib uiçõ es dos serã o defi nida s no Regi ment o Inte rno.
+**Art. 89** - A estr utur a orga niza cion al bási ca, diri gen tes da auta rqui a com petê ncia dos órgã os e as atrib uiçõ es dos serã o definida s no Regi ment o Inte rno.
 
 dire itos
 
@@ -89,7 +89,7 @@ ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
 V E T O P A R C I A L
 
-Usando das atribuições que me confere o artigo 86, inciso V, da Constituição Estadual, veto parcialmente , o Projeto de Lei no 164/91, que dispõe sobre a criação do Instituo de Ter- ras e Planejamento Agrícola do Estado da Paraíba-INTER PA.
+Usando das atribuições que me confere o artigo 86, inciso V, da Constituição Estadual, veto parcialmente , o Projeto de Lei no 164/91, que dispõe sobre a criação do Instituo de Terras e Planejamento Agrícola do Estado da Paraíba-INTER PA.
 
 A negativa de sançao recai; precisamente , sobre o artigo 70 e seu parágrafo único, cuja redação resultou de emen - das apostas pelo Legislativo ao Projeto original de iniciativa do Poder Executivo, que assim dispõem:
 
@@ -97,9 +97,9 @@ A negativa de sançao recai; precisamente , sobre o artigo 70 e seu parágrafo �
 
 art. 9Q, incisos V e VI, da Lei nQ 5.404, de 06 de maio de 1991.
 
-**Parágrafo único** - Esta Lei assegura aos servido- res absorvidos pelo INTERPA-PB isonomia de venci mentes para cargos de atribuições iguais ou as- semelhadas, ressalvadas as vantagens pessoais e de leis específicas" .
+**Parágrafo único** - Esta Lei assegura aos servidores absorvidos pelo INTERPA-PB isonomia de venci mentes para cargos de atribuições iguais ou assemelhadas, ressalvadas as vantagens pessoais e de leis específicas" .
 
-Ao prever que o INTERPA "absorverá" os servidores dos órgãos extintos pela Lei 5.404, de 06 de maio de 199l(FUNDAP e CEPA) , o art. 70, "caput", ora vetado, criaria para aqueles servidores o direito de serem integralment e aproveitados na nova autarquia, impedindo que esta possa deliberar livremente a res- peito de sua política de recursos humanos, frustrandô o espírito do Projeto que visa justamente a ionalização dos serviços pú- blicos e o enxugamento da máquin inistrativa.
+Ao prever que o INTERPA "absorverá" os servidores dos órgãos extintos pela Lei 5.404, de 06 de maio de 199l(FUNDAP e CEPA) , o art. 70, "caput", ora vetado, criaria para aqueles servidores o direito de serem integralment e aproveitados na nova autarquia, impedindo que esta possa deliberar livremente a respeito de sua política de recursos humanos, frustrandô o espírito do Projeto que visa justamente a ionalização dos serviços públicos e o enxugamento da máquin inistrativa.
 
 -2-
 
@@ -107,11 +107,11 @@ ESTADO DA PARAISA GABINETE DO GOVERNADOR
 
 Ademais, o dispositivo em causa poderia servir de pretexto para que os servidores celetistas, oriundos dos órgãos extintos, viessem a reivindicar sua transposição para o regime único estatutário, sem as cautelas legais.
 
-Por sua vez, o parágrafo único do citado artigo ' 7Q, que também resultou de emenda ao Projeto original, é manife~ tamente contrário ao interesse público, porquanto assegura, in- discriminadamente, aos servidores que seriam absorvidos pelo INTERPA, "isonomia para cargos de atribuições iguais ou asseme- lhados", o que, além de onerar sua folha de pagamento, no momen- to em que o Estado se vale de todos os meios para restringir os gastos públicos, criaria dificuldades para o estabelecimento de uma política de pessoal compatível com as necessidades da nova autarquia.
+Por sua vez, o parágrafo único do citado artigo ' 7Q, que também resultou de emenda ao Projeto original, é manife~ tamente contrário ao interesse público, porquanto assegura, in- discriminadamente, aos servidores que seriam absorvidos pelo INTERPA, "isonomia para cargos de atribuições iguais ou assemelhados", o que, além de onerar sua folha de pagamento, no momento em que o Estado se vale de todos os meios para restringir os gastos públicos, criaria dificuldades para o estabelecimento de uma política de pessoal compatível com as necessidades da nova autarquia.
 
-~de se prever, por último, que a pretendida iso- nomia se colocaria como um precedente para a reivindicação de idêntico benefício, por parte de outros setores da administração Estadual, o que é inaceitável, nas circunstâncias atuais.
+~de se prever, por último, que a pretendida isonomia se colocaria como um precedente para a reivindicação de idêntico benefício, por parte de outros setores da administração Estadual, o que é inaceitável, nas circunstâncias atuais.
 
-Isto posto e considerando o que me faculta o arti go 65, parágrafo primeiro, da Constituição Estadual, veto o art. 7Q e seu parágrafo único, do referido Projeto de Lei, por consi- derá-lo contrário ao interesse público.
+Isto posto e considerando o que me faculta o arti go 65, parágrafo primeiro, da Constituição Estadual, veto o art. 7Q e seu parágrafo único, do referido Projeto de Lei, por considerá-lo contrário ao interesse público.
 
 Remeta-se o Projeto, acompanhado das razoes do ve to à Assembléia Legislativa, para os fins constitucionais previ~ tos.
 

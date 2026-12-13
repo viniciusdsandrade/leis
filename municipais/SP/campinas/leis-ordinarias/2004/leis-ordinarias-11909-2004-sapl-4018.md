@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4018"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4018/4018_texto_integral.pdf"
 sha256_fonte: "62497ae625b85cab80655b995cff6a454838a864f5ca9c9feb3bc0bd40b60db7"
-sha256_texto: "18e7f1d50ee4171b8b4c7063f38361f69e3317c5827a9af935ce315f3331c266"
+sha256_texto: "eb706d1cfde291b21d4d34010aeda1491e1545b37b50814e97b8ebd366d9f33b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.909 DE 23 DE MARÇO DE 2004 DENOMINA PRAÇA MANOEL PESSANHA (FUTEBOL
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Manoel Pessanha (futebolista Lelé), a praça sem designação do Jardim Lídia, perimetrada pelas: Avenida Prof. Dr. Alexandre Chiarini, Rua Eduardo Nogueira, e seccionada na divisa com a Praça Beatriz Antunes Gressoni.
+**Art. 1º** - Fica denominada Praça Manoel Pessanha (futebolista Lelé), a praça sem designação do Jardim Lídia, perimetrada pelas: Avenida Prof. Dr. Alexandre Chiarini, Rua Eduardo Nogueira, e seccionada na divisa com a Praça Beatriz Antunes Gressoni.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 23 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/4968 Autoria: Vereador Dário Saadi
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 23 de março de 2004 IZALENE TIENE Prefeita Municipal Prot. 03/8/4968 Autoria: Vereador Dário Saadi

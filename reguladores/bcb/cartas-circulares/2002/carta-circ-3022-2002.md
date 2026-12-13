@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003022
 
-Prorroga o prazo, mencionado na Car- ta-Circular 3.011, de 19 de abril de 2002, de acesso ao Sistema Especial de Liquidação e de Custódia (Selic) por outras redes que não a Rede do Sistema Financeiro Nacional (RSFN).
+Prorroga o prazo, mencionado na Carta-Circular 3.011, de 19 de abril de 2002, de acesso ao Sistema Especial de Liquidação e de Custódia (Selic) por outras redes que não a Rede do Sistema Financeiro Nacional (RSFN).
 
-Levamos ao conhecimento dos interessados que o participante li- quidante, referido no Regulamento aprovado pela Circular 3.108, de 10 de abril de 2002, poderá ter acesso ao Selic por outras redes que não a RSFN até 30 de junho de 2002 para transmitir comandos de operações nas condições previstas no parágrafo primeiro, incisos I e II, da Carta-Circular 3.011, de 2002.
+Levamos ao conhecimento dos interessados que o participante liquidante, referido no Regulamento aprovado pela Circular 3.108, de 10 de abril de 2002, poderá ter acesso ao Selic por outras redes que não a RSFN até 30 de junho de 2002 para transmitir comandos de operações nas condições previstas no parágrafo primeiro, incisos I e II, da Carta-Circular 3.011, de 2002.
 
 2. Esta Carta-Circular entra em vigor na data de sua publicação.
 

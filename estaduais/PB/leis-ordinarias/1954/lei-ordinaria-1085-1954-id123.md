@@ -21,8 +21,8 @@ LEI N. 1.085, de 19 de novembro Regula aposentadoria.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A aposentadoria dos Tabeliães e Es- crivães dar-se-a, facultativamente, sem dependência de inspeção de saúde, após trinta (30) anos de serviço público, contados na forma da lei.
+**Art. 1º** - A aposentadoria dos Tabeliães e Escrivães dar-se-a, facultativamente, sem dependência de inspeção de saúde, após trinta (30) anos de serviço público, contados na forma da lei.
 
-**Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 195L, 668 da Proclamação da Repú- blica. rie Manten
+**Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 195L, 668 da Proclamação da República. rie Manten
 
 Publicado no DIÁRIO OFICIAL desta data GABINETE CIVIL DO GOVERNADOR, 26.11.1954 Alana SECRETARIO DO GOVERNO

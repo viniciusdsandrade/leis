@@ -191,7 +191,7 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PAB
 
 Art 13 O servidor da Carreira do Magistério Público do Estado de Roraima no exercício da função de docência cumprirá:
 
-I -jornada de trabalhode 25 (vinte e cinco) horas semanais, sendo 22 (vinte e duas) horas- aula, das quais 2 (duas) horas-aula são de reforço de aprendizagem, e 3 (três) horas de atividades pedagógicas, que serão cumpridas conforme a proposta pedagógica da unidade escolar; e
+I -jornada de trabalhode 25 (vinte e cinco) horas semanais, sendo 22 (vinte e duas) horas-aula, das quais 2 (duas) horas-aula são de reforço de aprendizagem, e 3 (três) horas de atividades pedagógicas, que serão cumpridas conforme a proposta pedagógica da unidade escolar; e
 
 II -jornada de trabalho suplementar, na forma da Lei.
 

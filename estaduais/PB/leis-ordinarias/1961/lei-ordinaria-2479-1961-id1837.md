@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.479 da 23 de outubro de 19 61 Autoriza o Govêrno do Estado a abrir crédito especial de C$ ..... 800.000,00 destinado a auxiliar a construçao do predio do Forum do mu nicípio de Pianco.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder legislativo decreta e eu sanci- ono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Crê 800.000,00 (oitocentos mil cruzeiros), destinado a auxiliar a construção do prédio onde funcionará o Forum do município de Piancó.
 

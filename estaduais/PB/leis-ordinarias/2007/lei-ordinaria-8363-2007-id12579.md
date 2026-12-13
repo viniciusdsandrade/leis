@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 8.363, de 09 de novembro de 2007
 
-Certifi co . para os devidos fins. que eSI:J
+Certifico . para os devidos fins. que eSI:J
 
 LEI foi p!:cada no DOE. neste Data : ·1IJ,iz ; 12:; ~ r/ a"rônci;! ExecuUva de f\9gls1rc del'\fos c - ·<:' -, t ? ... J' J.-. Ca , t'.(~-"'·.'·'· .. ·.·..-= u~ Z,:lt~.... .M'I cJQGovemad/J r ESTADO DA PARAlBA
 

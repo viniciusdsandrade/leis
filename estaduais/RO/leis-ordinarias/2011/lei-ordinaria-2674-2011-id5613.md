@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 2.674, DE 21 DE DEZEMBRO DE 2011 Dispõe sobre o encaminhamento para e- xames médicos e laboratoriais do candi- dato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo, por junta médica do Estado de Rondônia.
+LEI N° 2.674, DE 21 DE DEZEMBRO DE 2011 Dispõe sobre o encaminhamento para exames médicos e laboratoriais do candidato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo, por junta médica do Estado de Rondônia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do arti- go 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Cabe a Junta Médica do Estado de Rondônia promover o encaminhamento para exames médicos e laboratoriais do candidato aprovado em concurso público de pro- va e/ou de prova e título realizado pelo Governo do Estado de Rondônia.
+**Art. 1°.** Cabe a Junta Médica do Estado de Rondônia promover o encaminhamento para exames médicos e laboratoriais do candidato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo do Estado de Rondônia.
 
-**Art. 2º.** O encaminhamento poderá ser feito para a rede pública ou para a rede pri- vada, atendidas as especialidades médicas e laboratoriais exigidas para a concessão de exames, avaliações ou laudos médicos ou laboratoriais do candidato aprovado.
+**Art. 2º.** O encaminhamento poderá ser feito para a rede pública ou para a rede privada, atendidas as especialidades médicas e laboratoriais exigidas para a concessão de exames, avaliações ou laudos médicos ou laboratoriais do candidato aprovado.
 
 **Art. 3º.** Preferencialmente, o encaminhamento deverá ser destinado à rede pública que deverá dar prioridade ao candidato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo do Estado de Rondônia.
 
@@ -55,11 +55,11 @@ CEP: 76.801-911 / Fone: 69 3216 - 2800/ 3216 - 2824 | Site: www.alc.r0.gov.br
 
 1981 RONDONIA
 
-AUTÓGRAFO DE LEI N° 127/2011 Dispõe sobre o encaminhamento para e- xames médicos e laboratoriais do candi- dato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo, por junta médica do Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
+AUTÓGRAFO DE LEI N° 127/2011 Dispõe sobre o encaminhamento para exames médicos e laboratoriais do candidato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo, por junta médica do Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
-**Art. 1°.** Cabe a Junta Médica do Estado de Rondônia promover o encaminhamento para exames médicos e laboratoriais do candidato aprovado em concurso público de pro- va e/ou de prova e título realizado pelo Governo do Estado de Rondônia.
+**Art. 1°.** Cabe a Junta Médica do Estado de Rondônia promover o encaminhamento para exames médicos e laboratoriais do candidato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo do Estado de Rondônia.
 
-**Art. 2º.** O encaminhamento poderá ser feito para a rede pública ou para a rede pri- vada, atendidas as especialidades médicas e laboratoriais exigidas para a concessão de exames, avaliações ou laudos médicos ou laboratoriais do candidato aprovado.
+**Art. 2º.** O encaminhamento poderá ser feito para a rede pública ou para a rede privada, atendidas as especialidades médicas e laboratoriais exigidas para a concessão de exames, avaliações ou laudos médicos ou laboratoriais do candidato aprovado.
 
 **Art. 3º.** Preferencialmente, o encaminhamento deverá ser destinado à rede pública que deverá dar prioridade ao candidato aprovado em concurso público de prova e/ou de prova e título realizado pelo Governo do Estado de Rondônia.
 

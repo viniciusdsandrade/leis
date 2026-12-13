@@ -25,4 +25,4 @@ Art. 1ª - Fica o Chefe do Executivo autorizado a conceder D. Joana Dantas dos S
 
 **Art. 22** - É autorizado a abertura do crédito especial até #18.000,00 (dezoito mil cruzeiros) no presente exercício, para ›correr às despesas decorrentes da presente Lei.
 
-**Art. 3º** - Esta lei entrará em vigor na data de sua publi- cação, revogadas as disposições em catrário. Palácio do Govêrno do Estado da Parafba, em João Pessoa, de outubro de 1961; 728 da Proclamação da República.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em catrário. Palácio do Govêrno do Estado da Parafba, em João Pessoa, de outubro de 1961; 728 da Proclamação da República.

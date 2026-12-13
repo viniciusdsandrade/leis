@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7931"
 data: 2017-10-10
-ementa: "DISPÕE SOBRE DIRETRIZES PARA REGULAMENTAÇÃO DO EXERCÍCIO DA PROFISSÃO DE TRADUTOR E INTÉRPRETE DA LÍNGUA BRASILEIRA DE SINAIS &#8211; LIBRA."
+ementa: "DISPÕE SOBRE DIRETRIZES PARA REGULAMENTAÇÃO DO EXERCÍCIO DA PROFISSÃO DE TRADUTOR E INTÉRPRETE DA LÍNGUA BRASILEIRA DE SINAIS – LIBRA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/1370"

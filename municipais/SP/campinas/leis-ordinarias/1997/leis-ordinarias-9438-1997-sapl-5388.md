@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5388"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1997/5388/5388_texto_integral.pdf"
 sha256_fonte: "6ff90ee71a671fa4eda6cae0b64122e35fa1bd6848a2929d97aad36dfdcaccd9"
-sha256_texto: "b69e52374e26a6b31e6bfc0623b04228fab3c010e2f9b33201f24bb5623c7c3c"
+sha256_texto: "205bb639a021dd0f9100dc5b8ac385afb2737315bf7341da905cc01f4dc45579"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,11 +27,11 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada a vender as áreas descritas no artigo anterior, mediante concorrência limitada, aos proprietários lindeiros.
 
-**Artigo 3º** - Para aquisição da área descrita no artigo 1º desta lei, o preço mínimo será o constante do protocolado administrativo nº 57.477, de 25 de novembro de 1993, em nome de Antonio Pereira Pardin, que deverá ser reavaliado antes da lavratura da escritura e terá, nessa data, seu valor convertido em quantidades de
+**Artigo 3º** - Para aquisição da área descrita no artigo 1º desta lei, o preço mínimo será o constante do protocolado administrativo nº 57.477, de 25 de novembro de 1993, em nome de Antonio Pereira Pardin, que deverá ser reavaliado antes da lavratura da escritura e terá, nessa data, seu valor convertido em quantidades de UFIR.
 
 **§ 1º** - Do edital de licitação constará o preço mínimo convertido em UFIR, conforme o estabelecido no “caput” deste artigo.
 
-**§ 2º** - As propostas, bem como as cauções de participação, serão ofertadas em
+**§ 2º** - As propostas, bem como as cauções de participação, serão ofertadas em UFIR.
 
 **Artigo 4º** - O pagamento do preço referido no artigo anterior poderá ser feito à vista ou a prazo.
 

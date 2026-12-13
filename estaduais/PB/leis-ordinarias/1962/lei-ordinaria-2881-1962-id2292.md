@@ -21,6 +21,6 @@ LEI N.º 2.881 , de 30 de julho de 1962 Abre crédito para fins que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica aberto, com vigência nos exercícios de 1962 e 1963 o crédito especial de Q$60,000.000,00 (sessenta milhões de cruzei - ros) para atendimento do disposto pelo art. 7º da Lei n° 2.470, de 14 de outubro de 1961 e pelo Decreto n° 2,792, de 30 de março de 1962, Art, 2° - A presente Lei vigorará a partir de sua publica- çao, revogadas as disposições em contrário, Palácio do Govêrno do Estado da Parafba, em João Pessoa, 30 de julho de 1962; 742 da Proclamação da República. Xeai
+**Art. 1°** - Fica aberto, com vigência nos exercícios de 1962 e 1963 o crédito especial de Q$60,000.000,00 (sessenta milhões de cruzei - ros) para atendimento do disposto pelo art. 7º da Lei n° 2.470, de 14 de outubro de 1961 e pelo Decreto n° 2,792, de 30 de março de 1962, Art, 2° - A presente Lei vigorará a partir de sua publicaçao, revogadas as disposições em contrário, Palácio do Govêrno do Estado da Parafba, em João Pessoa, 30 de julho de 1962; 742 da Proclamação da República. Xeai
 
 PUBLICADO NO D. OFICIAL DESTA DATA / 1902îš em : 19.9.62 Kep

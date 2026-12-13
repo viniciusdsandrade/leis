@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4051"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/561/text"
 sha256_fonte: "8f12470b85af68a42dd1983f45d483dc3fc81ca5555037cefd8018d508b019fa"
-sha256_texto: "ac492c31dd807d520180ec9e04292de1fe78afd3246c982b7e9b3b948aae767f"
+sha256_texto: "13c7f968bdb80100fc2ec064330222364962c3e60e1543688ad71355b388fef0"
 capturado_em_fonte: "2026-10-27T17:24:15.548217-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -43,7 +43,7 @@ Fica autorizado o repasse de recursos, no âmbito deste Município, às Unidades
 
 Art. 2º.
 
-O Programa de Descentralização de Recursos – Investe Educação consiste na transferência de recursos financeiros às Unidades Executoras das instituições educacionais mencionadas no Art. 1º pelo Fundo Municipal de Educação e destinam- se à cobertura de despesas, manutenção e pequenos investimentos que concorram para a garantia do funcionamento e melhoria da infraestrutura física e pedagógica dos estabelecimentos de ensino beneficiários, devendo ser empregados:
+O Programa de Descentralização de Recursos – Investe Educação consiste na transferência de recursos financeiros às Unidades Executoras das instituições educacionais mencionadas no Art. 1º pelo Fundo Municipal de Educação e destinam-se à cobertura de despesas, manutenção e pequenos investimentos que concorram para a garantia do funcionamento e melhoria da infraestrutura física e pedagógica dos estabelecimentos de ensino beneficiários, devendo ser empregados:
 
 
 I –

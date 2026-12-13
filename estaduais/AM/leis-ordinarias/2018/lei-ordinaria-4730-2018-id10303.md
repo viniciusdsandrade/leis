@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** Fica estabelecida a exigência do Programa de Integridade às empresas que celebrarem contrato, consórcio, convênio, receberem concessão ou firmarem parceria público- privada com a Administração Pública Direta, Indireta e Fundacional do Estado do Amazonas, cujos valores sejam superiores ao limite da modalidade de licitação por concorrência, sendo R$3.300.000,00 (três milhões e trezentos mil reais), para obras e serviços de engenharia, e R$1.430.000,00 (um milhão, quatrocentos e trinta mil reais), para compras e serviços, mesmo que na forma de pregão eletrônico, e o prazo do contrato seja igual ou superior a 180 (cento e oitenta) dias.
+**Art. 1.º** Fica estabelecida a exigência do Programa de Integridade às empresas que celebrarem contrato, consórcio, convênio, receberem concessão ou firmarem parceria público-privada com a Administração Pública Direta, Indireta e Fundacional do Estado do Amazonas, cujos valores sejam superiores ao limite da modalidade de licitação por concorrência, sendo R$3.300.000,00 (três milhões e trezentos mil reais), para obras e serviços de engenharia, e R$1.430.000,00 (um milhão, quatrocentos e trinta mil reais), para compras e serviços, mesmo que na forma de pregão eletrônico, e o prazo do contrato seja igual ou superior a 180 (cento e oitenta) dias.
 
 **§1.º** Aplica-se o disposto nesta Lei às Sociedades Empresárias e às Sociedades Simples, personificadas ou não, independentemente da forma de organização ou modelo societário adotado, bem como a quaisquer Fundações, Associações de entidades ou pessoas, ou Sociedades Estrangeiras, que tenham sede, filial ou representação no território brasileiro, constituídas de fato ou de direito, ainda que temporariamente.
 
@@ -87,7 +87,7 @@ II - 01 (um) membro oriundo da Procuradoria-Geral do Estado, que exercerá a fun
 
 III - 01 (um) membro oriundo da Secretaria da Fazenda.
 
-**Art. 5.º** A implantação do Programa de Integridade, no âmbito da pessoa jurídica, dar- se-á no prazo de 180 (cento e oitenta) dias corridos, a partir da data de celebração do contrato.
+**Art. 5.º** A implantação do Programa de Integridade, no âmbito da pessoa jurídica, dar-se-á no prazo de 180 (cento e oitenta) dias corridos, a partir da data de celebração do contrato.
 
 **Parágrafo único.** Para efetiva implantação do Programa de Integridade, os custos/despesas resultantes correrão à conta da empresa contratada, não cabendo ao órgão contratante o seu ressarcimento.
 

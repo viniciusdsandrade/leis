@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s.880 , de 22 de abril de 19 94
 
-DENOMINA DE RAIMUNDO ASFORA O CENTRO DE CONVENÇÕES DE CAMPI- NA GRANDE.
+DENOMINA DE RAIMUNDO ASFORA O CENTRO DE CONVENÇÕES DE CAMPINA GRANDE.
 
 O GOVEI{NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lri:
 
-Art. lO - Fica denomina do de RAIMUNDO ASFORA o Centro de Convenç ões an~xo ao Hotel Turístic o de Campina Gran- de, que está sendo construí do pelo Estado, na referida cidade.
+Art. lO - Fica denomina do de RAIMUNDO ASFORA o Centro de Convenç ões an~xo ao Hotel Turístic o de Campina Grande, que está sendo construí do pelo Estado, na referida cidade.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
 

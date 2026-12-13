@@ -28,15 +28,15 @@ D E C R E T A
 
 **Art. 3º** - Em decorrência do disposto no artigo 1º, fica reaberto ao Orçamento vigente na Superintendência de Recursos Hídricos - SHR, o crédito especial destinado a criação do projeto "13764473.830 - Projeto Estadual de Gerenciamento de Recursos Hídricos", com a seguinte classificação orçamentária e apropriado aos grupos de despesas abaixo:
 
-Â§ 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade, da seguinte forma:
+§ 1º - Os acréscimos resultantes da suplementação de que trata este artigo são detalhados e apropriados no Orçamento Analítico vigente da Entidade, da seguinte forma:
 
-Â§ 2º - As despesas decorrentes da abertura do presente crédito especial correrão por conta anulação do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do Processo nº 1.046/96 - SEPLANTEC.
+§ 2º - As despesas decorrentes da abertura do presente crédito especial correrão por conta anulação do excesso de arrecadação da Entidade, no corrente exercício, conforme consta do Processo nº 1.046/96 - SEPLANTEC.
 
 **Art. 4º** - Este Decreto entra em vigor na data da sua publicação.
 
 **Art. 5º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de março de 1994.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 12 de março de 1994.
 
 PAULO SOUTO
 

@@ -47,13 +47,13 @@ Emenda Constitucional nº 46, de 22 de novembro de 2001). e perdimento de bens, 
 
 90 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
-COMO USAR A CONSTITUIÇÃO DO ESTADO DO CEARÁ LEGENDA NA COR AZUL: apresentam informações ESTRUTURA DO TEXTO CONSTITUCIONAL sobre dispositivos que passaram a ter novas reda- ções ou que foram inseridos por emendas constitu- DEFINIÇÃO EXEMPLO cionais, ou, ainda, que foram revogados, passando a não produzir mais efeitos (Lei da Técnica Legisla- ARTIGO É a unidade básica de articu- Art. 1.º lação da norma, indicado pela Art. 2.º tiva – LC n.º 95/1988). abreviatura "Art.". Art. 3.º ...
+COMO USAR A CONSTITUIÇÃO DO ESTADO DO CEARÁ LEGENDA NA COR AZUL: apresentam informações ESTRUTURA DO TEXTO CONSTITUCIONAL sobre dispositivos que passaram a ter novas redações ou que foram inseridos por emendas constitu- DEFINIÇÃO EXEMPLO cionais, ou, ainda, que foram revogados, passando a não produzir mais efeitos (Lei da Técnica Legisla- ARTIGO É a unidade básica de articu- Art. 1.º lação da norma, indicado pela Art. 2.º tiva – LC n.º 95/1988). abreviatura "Art.". Art. 3.º ...
 
-**Art. 10** LEGENDA NA COR VERDE: apresenta a informação Art. 11 de não recepção da parte remanescente de dispo- Art. 12 sitivo que perdeu seu fundamento na CF/88. PARÁGRAFO É utilizado para explicar Parágrafo único. ou especiﬁcar melhor o ou artigo, estabelecendo um § 1.º LEGENDA NA COR VERMELHA: apresentam infor- esclarecimento ou uma exceção. § 2.º mações sobre dispositivos declarados inconstitu- § 3.º Quando se tem apenas um cionais por decisão do Supremo Tribunal Federal ... parágrafo, ele é escrito por (STF), proferidas em Ação Direta de Inconstitucio- § 10. extenso como “Parágrafo nalidade (ADI), ou que estão suspensos em medida § 11. único.”
+**Art. 10** LEGENDA NA COR VERDE: apresenta a informação Art. 11 de não recepção da parte remanescente de dispo- Art. 12 sitivo que perdeu seu fundamento na CF/88. PARÁGRAFO É utilizado para explicar Parágrafo único. ou especificar melhor o ou artigo, estabelecendo um § 1.º LEGENDA NA COR VERMELHA: apresentam infor- esclarecimento ou uma exceção. § 2.º mações sobre dispositivos declarados inconstitu- § 3.º Quando se tem apenas um cionais por decisão do Supremo Tribunal Federal ... parágrafo, ele é escrito por (STF), proferidas em Ação Direta de Inconstitucio- § 10. extenso como “Parágrafo nalidade (ADI), ou que estão suspensos em medida § 11. único.”
 
-**§ 12.** cautelar proferida pelo STF ou pelo Tribunal de Quando há mais de 1, é escrito Justiça do Ceará (TJ-CE) ou, ainda, que tiveram su- utilizando-se o sinal gráﬁco “§”. pressão parcial proferida pelo STF (Lei da Técnica Legislativa – LC n.º 95/1988). INCISO, ALÍNEA e ITEM Servem para enumerações ou uma “lista” de informações.
+**§ 12.** cautelar proferida pelo STF ou pelo Tribunal de Quando há mais de 1, é escrito Justiça do Ceará (TJ-CE) ou, ainda, que tiveram su- utilizando-se o sinal gráfico “§”. pressão parcial proferida pelo STF (Lei da Técnica Legislativa – LC n.º 95/1988). INCISO, ALÍNEA e ITEM Servem para enumerações ou uma “lista” de informações.
 
-Inciso Os incisos são representados I, II, III, IV, V, VI, LINHAS TACHADAS: apresentam os dispositivos não por algarismos romanos; VII, VIII, IX, X mais vigentes, mas cujo texto permanece para os cidadãos veriﬁcarem o que vigorava anteriormente. Alínea As alíneas por letras minúsculas; a), b), c), d).
+Inciso Os incisos são representados I, II, III, IV, V, VI, LINHAS TACHADAS: apresentam os dispositivos não por algarismos romanos; VII, VIII, IX, X mais vigentes, mas cujo texto permanece para os cidadãos verificarem o que vigorava anteriormente. Alínea As alíneas por letras minúsculas; a), b), c), d).
 
 Ítem Os itens por algarismos Item: 1. 2. 3. arábicos. 4. 5.
 
@@ -119,7 +119,7 @@ Hélio Leitão REPRESENTANTE DA ORDEM DOS ADVOGADOS DO BRASIL - SEÇÃO CEARÁ
 
 PALAVRA DO PRESIDENTE DA ALECE Constituir é juntar partes fundamentais para o funcionamento de algo. E a luta mais gloriosa que uma função pública pode trazer é fazer funcionar o estado de tal forma que vejamos ampliar o acesso à educação, à saúde, aos serviços, à justiça e demais.
 
-É por meio da Constituição do Estado do Ceará que buscamos estabelecer diretrizes, elucidar con- ceitos, dirimir contradições a fim de levar ao cidadão, à cidadã, um terreno fértil para que ele, ela e seus filhos tenham possibilidade de seguir em frente.
+É por meio da Constituição do Estado do Ceará que buscamos estabelecer diretrizes, elucidar conceitos, dirimir contradições a fim de levar ao cidadão, à cidadã, um terreno fértil para que ele, ela e seus filhos tenham possibilidade de seguir em frente.
 
 É a Constituição do Estado do Ceará o resultado de inúmeros debates, os quais são sintetizados em entendimentos que dão origem a leis que precisarão ser entendidas pela população. Sempre com a intenção de protegê-la. Este livro que você tem em mãos, ou na tela a sua frente, é a materialização das divergências e convergências de pessoas das mais diversas matizes ideológicas e crenças de vida.
 
@@ -139,13 +139,13 @@ PROF. DR. JOÃO MILTON CUNHA DE MIRANDA Diretor-Executivo do Inesp
 
 APRESENTAÇÃO A atualização da Constituição do Estado do Ceará representa um marco essencial na modernização do ordenamento jurídico estadual. Como instrumento fundamental para garantir os direitos dos cidadãos e estabelecer diretrizes para a administração pública, a Constituição precisa refletir de forma clara e precisa as mudanças legislativas e jurisprudenciais que surgem ao longo do tempo. Diante dessa necessidade, a Diretoria Legislativa, em conjunto com a Consultoria Técnica Legislativa (CTLegis), conduziu um trabalho minucioso de revisão, organização e consolidação do texto constitucional, garantindo maior acessibilidade e segurança jurídica.
 
-O objetivo central dessa iniciativa foi reunir e sistematizar as diversas emendas aprovadas desde a pro- mulgação da Constituição, eliminando contradições, harmonizando o texto e promovendo uma maior coerência normativa. A consolidação não é apenas um exercício técnico, mas um compromisso com a transparência e a eficiência do sistema legislativo, assegurando que todas as modificações estejam devidamente incorporadas ao texto de forma clara e acessível. Dessa forma, a Constituição passa a ser um instrumento mais compreensível tanto para os operadores do Direito quanto para os cidadãos que buscam conhecer e exercer seus direitos.
+O objetivo central dessa iniciativa foi reunir e sistematizar as diversas emendas aprovadas desde a promulgação da Constituição, eliminando contradições, harmonizando o texto e promovendo uma maior coerência normativa. A consolidação não é apenas um exercício técnico, mas um compromisso com a transparência e a eficiência do sistema legislativo, assegurando que todas as modificações estejam devidamente incorporadas ao texto de forma clara e acessível. Dessa forma, a Constituição passa a ser um instrumento mais compreensível tanto para os operadores do Direito quanto para os cidadãos que buscam conhecer e exercer seus direitos.
 
 Além disso, um aspecto inovador dessa edição é a adoção da Linguagem Simples, política instituída pelo estado do Ceará com o objetivo de tornar os textos normativos mais acessíveis à população. Sabemos que o excesso de termos técnicos e estruturas complexas muitas vezes dificulta a compreensão das leis e limita o acesso dos cidadãos ao conteúdo normativo. Ao utilizar uma linguagem mais clara e objetiva, sem comprometer a precisão jurídica, garantimos que a Constituição do Estado do Ceará cumpra plenamente sua função de orientar a vida social e política do nosso estado de maneira transparente e democrática.
 
 A Assembleia Legislativa do Estado do Ceará reafirma, com essa consolidação, seu compromisso com a democratização do acesso à informação legislativa. Mais do que um simples ajuste técnico, essa atualização reflete a preocupação do Parlamento cearense em fortalecer a segurança jurídica, garantir a efetividade das normas e oferecer à sociedade um documento atualizado, coerente e acessível.
 
-Com este trabalho, a Assembleia Legislativa do Ceará se coloca na vanguarda de um movimento essencial para o fortalecimento do Estado Democrático de Direito: tornar a legislação não apenas um conjunto de normas, mas um verdadeiro instrumento de cidadania. Essa é mais uma demonstração do compromisso do Legislativo cearense com a transparência, a legalidade e a participação popular, garantindo que a Consti- tuição continue sendo uma referência para a sociedade e um pilar do desenvolvimento do nosso estado.
+Com este trabalho, a Assembleia Legislativa do Ceará se coloca na vanguarda de um movimento essencial para o fortalecimento do Estado Democrático de Direito: tornar a legislação não apenas um conjunto de normas, mas um verdadeiro instrumento de cidadania. Essa é mais uma demonstração do compromisso do Legislativo cearense com a transparência, a legalidade e a participação popular, garantindo que a Constituição continue sendo uma referência para a sociedade e um pilar do desenvolvimento do nosso estado.
 
 CARLOS MARTINS Diretor Legislativo da Assembleia Legislativa do Estado do Ceará
 
@@ -527,7 +527,7 @@ V - juizado de paz, com atribuições específicas para conciliar ou dirimir con
 
 V – (revogado). Art. 6º A iniciativa popular será exercida pela apresentação, à Assembleia Legislativa, de projeto de lei e de emenda à Cons- (Revogado pela Emenda Constitucional nº 62, de 22 de abril de 2009). tituição, subscrito por, no mínimo, um por cento do eleitorado
 
-**Parágrafo único.** Com o objetivo de buscar o desenvolvimento e cearense, distribuído pelo menos por cinco municípios, com não integração regional sustentável, o crescimento econômico com menos de três décimos por cento dos eleitores de cada um deles. distribuição de renda e riqueza e a conquista de uma sociedade (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). justa e solidária, as conformações de que trata este artigo são assim classificadas: § 1º Os projetos de iniciativa popular tramitarão no prazo de qua- renta e cinco dias, em regime de prioridade, turno único de votação (Inserido pela Emenda Constitucional nº 62, de 22 de abril de 2009. e discussão, para suprir omissão legislativa, constituindo causa
+**Parágrafo único.** Com o objetivo de buscar o desenvolvimento e cearense, distribuído pelo menos por cinco municípios, com não integração regional sustentável, o crescimento econômico com menos de três décimos por cento dos eleitores de cada um deles. distribuição de renda e riqueza e a conquista de uma sociedade (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). justa e solidária, as conformações de que trata este artigo são assim classificadas: § 1º Os projetos de iniciativa popular tramitarão no prazo de quarenta e cinco dias, em regime de prioridade, turno único de votação (Inserido pela Emenda Constitucional nº 62, de 22 de abril de 2009. e discussão, para suprir omissão legislativa, constituindo causa
 
 a) regiões metropolitanas; prejudicial à aplicabilidade de mandado de injunção. 4 (Inserido pela Emenda Constitucional nº 62, de 22 de abril de 2009).
 
@@ -559,7 +559,7 @@ II – solicitar o depoimento de qualquer autoridade ou cidadão; ou autoridade 
 
 **Art. 8º** Os órgãos do Poder Judiciário do Estado, em qualquer grau de jurisdição em IV – submeter a plenário, conforme a gravidade do problema ou em suas respectivas esferas de competência, podem ser provocados por quem tiver face da natureza das medidas, a matéria em causa, podendo ser legítimo interesse a defender, particular ou público, obedecido o processo legal. constituída comissão parlamentar de inquérito, caso não estejam
 
-**Art. 8º** (Revogado). configurados, de logo, os elementos elucidativos ao encaminha- mento do assunto para os fins contemplados no caput deste artigo; (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**Art. 8º** (Revogado). configurados, de logo, os elementos elucidativos ao encaminhamento do assunto para os fins contemplados no caput deste artigo; (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 **§ 1º** Sempre que necessário à eficiente prestação jurisdicional, far-se-á presente V – cientificar o Tribunal de Justiça ou o Procurador-Geral da Justiça, o juiz no local do litígio. em caso, respectivamente, de conduta omissiva de magistrado ou
 
@@ -625,7 +625,7 @@ XI – promoção do livre acesso a fontes culturais e o incentivo ao
 
 XII – incentivo ao lazer e ao desporto, prioritariamente, através de
 
-**Art. 14.** O Estado do Ceará, pessoa jurídica de direito público interno, programas e atividades voltadas à população carente; exerce em seu território as competências que, explícita ou impli- citamente, não lhe sejam vedadas pela Constituição Federal, XIII – remuneração condigna e valorização profissional dos ser- observados os seguintes princípios: vidores públicos;
+**Art. 14.** O Estado do Ceará, pessoa jurídica de direito público interno, programas e atividades voltadas à população carente; exerce em seu território as competências que, explícita ou implicitamente, não lhe sejam vedadas pela Constituição Federal, XIII – remuneração condigna e valorização profissional dos ser- observados os seguintes princípios: vidores públicos;
 
 I – respeito à Constituição Federal e à unidade da Federação; XIV – respeito à autonomia dos Municípios;
 
@@ -635,13 +635,13 @@ III – defesa da igualdade e combate a qualquer forma de discriminação em raz
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 27
 
-XVI – elaboração e execução de planos estaduais de ordenação VI – proteger o meio ambiente e combater a poluição em qualquer do território e desenvolvimento socioeconômico, socioambiental de suas formas; e socioespacial, ajustando os delineamentos nacionais às pecu- liaridades do ambiente estadual; VII – preservar as florestas, a fauna e a flora; (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+XVI – elaboração e execução de planos estaduais de ordenação VI – proteger o meio ambiente e combater a poluição em qualquer do território e desenvolvimento socioeconômico, socioambiental de suas formas; e socioespacial, ajustando os delineamentos nacionais às peculiaridades do ambiente estadual; VII – preservar as florestas, a fauna e a flora; (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 VIII – fomentar a produção agropecuária e organizar o abasteci-
 
 XVII – promoção de medidas de caráter preventivo sobre o fenômeno mento alimentar; das secas, utilizando estudos e pesquisas desenvolvidos pelos órgãos competentes, nos níveis federal, regional e estadual, repassando IX – promover programas de construção de moradias e a melhoria os dados aos Municípios, prestando-lhes apoio técnico e financeiro; das condições habitacionais e de saneamento básico;
 
-XVIII – exploração, diretamente ou mediante autorização, conces- X – combater as causas da pobreza e os fatores de marginalização, são ou permissão através de concorrência pública, dos serviços promovendo a integração social dos setores desfavorecidos; de transporte rodoviário intermunicipal de passageiros que não transponham os limites do Estado; XI – registrar, acompanhar e fiscalizar as concessões de direito de pes- quisa e exploração de recursos hídricos e minerais em seu território;
+XVIII – exploração, diretamente ou mediante autorização, conces- X – combater as causas da pobreza e os fatores de marginalização, são ou permissão através de concorrência pública, dos serviços promovendo a integração social dos setores desfavorecidos; de transporte rodoviário intermunicipal de passageiros que não transponham os limites do Estado; XI – registrar, acompanhar e fiscalizar as concessões de direito de pesquisa e exploração de recursos hídricos e minerais em seu território;
 
 XIX – prestação de assessoria e apoio financeiro, quando solicitado, aos Municípios que apresentarem carência de recursos técnicos XII – estabelecer e implantar política de educação para a segu- para a elaboração e implantação dos serviços públicos básicos. rança do trânsito.
 
@@ -737,7 +737,7 @@ possível, respeitando os riscos e o perfil do Estado pela aplicação Art. 21. 
 
 **Art. 22.** É assegurada, nos termos da lei, ao Estado e aos Municípios,
 
-**Art. 20.** É vedado ao Estado e aos Municípios: a participação do resultado da exploração de petróleo e gás natu- ral, de recursos hídricos, para fins de geração de energia e de outros
+**Art. 20.** É vedado ao Estado e aos Municípios: a participação do resultado da exploração de petróleo e gás natural, de recursos hídricos, para fins de geração de energia e de outros
 
 **Art. 20.** É vedado ao Estado: recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). financeira por essa exploração.
 
@@ -787,7 +787,7 @@ V – habitação e saneamento básico; contas e publicar balancetes nos prazos 
 
 VI – turismo, recreação e lazer. IV – organizar e prestar, diretamente ou sob regime de concessão e ou permissão, os serviços públicos de interesse local, incluído o
 
-**§ 2º** Os processos concernentes aos incisos precedentes devem de transporte coletivo, que tem caráter essencial; tramitar pelos órgãos estaduais e municipais indicados, sem pre- juízo da audiência obrigatória dos órgãos públicos federais que V – manter, com a cooperação técnica e financeira da União e compartilham das responsabilidades da área costeira. do Estado, programas de educação pré-escolar e de ensino fundamental;
+**§ 2º** Os processos concernentes aos incisos precedentes devem de transporte coletivo, que tem caráter essencial; tramitar pelos órgãos estaduais e municipais indicados, sem prejuízo da audiência obrigatória dos órgãos públicos federais que V – manter, com a cooperação técnica e financeira da União e compartilham das responsabilidades da área costeira. do Estado, programas de educação pré-escolar e de ensino fundamental;
 
 **§ 3º** Qualquer infração determinará imediata medida de embargo, com lavratura dos autos correspondentes, para aplicação das VI – prestar, com a cooperação técnica e financeira da União e do sanções legais cabíveis nas esferas administrativas, civil e penal. Estado, serviços de atendimento à saúde da população;
 
@@ -815,7 +815,7 @@ XII - garantir a liberação de crença, não dificultando o funciona- (Decisão
 
 III – centro urbano já constituído, com número de prédios superior a cento e documentos ou outros meios, sob o pretexto de condição necessária cinquenta, possuindo infraestrutura mínima, como seja, eletrificação na sede, para seu regular funcionamento, devendo ser punidos os autores, grupo escolar e condições para instalação da Prefeitura e Câmara Municipal; especialmente se ocorrer prática de ato, fiscalizatório ou não, que
 
-IV – distrito devidamente constituído perante a lei. venha a interferir de forma a impedir ou perturbar a realização de momentos de oração, celebração, cultos e liturgias. Art. 31. Nenhum Município será criado sem a verificação da existência na res- pectiva área territorial dos requisitos relacionados com a população, densidade (Inserido pela Emenda Constitucional nº 83, de 02 de julho de 2015). eleitoral, infraestrutura, renda, ou potencial econômico e demais critérios
+IV – distrito devidamente constituído perante a lei. venha a interferir de forma a impedir ou perturbar a realização de momentos de oração, celebração, cultos e liturgias. Art. 31. Nenhum Município será criado sem a verificação da existência na respectiva área territorial dos requisitos relacionados com a população, densidade (Inserido pela Emenda Constitucional nº 83, de 02 de julho de 2015). eleitoral, infraestrutura, renda, ou potencial econômico e demais critérios
 
 **§ 2º** Os preços dos serviços, de que trata o inciso IV, do art. 28, serão estabelecidos em Lei Complementar. (Redação dada pela Emenda Constitucional fixados por uma comissão municipal, encarregada da política de nº 3, de 15 de agosto de 1991). tarifas e qualidades dos serviços prestados pelo transporte coletivo urbano, que será composta por representantes: Art. 31. A criação, a incorporação, a fusão e o desmembramento de Municípios, far-se-ão por lei estadual e dependerão de con- (Inserido pela Emenda Constitucional nº 13, de 07 de abril de 1994). sulta prévia, mediante plebiscito, às populações dos Municípios (Renumerado pela Emenda Constitucional nº 83, de 28 de maio de 2015) envolvidos, após divulgação dos Estudos de Viabilidade Municipal, - Concessionários ou Permissionários; apresentados e publicados na forma da lei. (Inserido pela Emenda Constitucional nº 13, de 07 de abril de 1994). (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -827,7 +827,7 @@ I – no planejamento e na gestão do desenvolvimento urbano, (Inserido pela Eme
 
 **Art. 29.** As divulgações oficiais devem ficar circunscritas a matérias de significação relevante para conhecimento coletivo, com caráter educativo, informativo ou de (Redação dada pela Emenda Constitucional nº 62, de 22 de abril de 2009). orientação social, vedada a promoção pessoal de autoridades ou servidores públicos. II – compatibilização de planos, programas e projetos;
 
-**Art. 29.** As divulgações oficiais, pelos Municípios, para conheci- mento coletivo, devem ficar circunscritas a matérias de caráter III – articulação do sistema viário em que se inserem os Municípios. educativo, informativo ou de orientação social, vedada a promoção
+**Art. 29.** As divulgações oficiais, pelos Municípios, para conhecimento coletivo, devem ficar circunscritas a matérias de caráter III – articulação do sistema viário em que se inserem os Municípios. educativo, informativo ou de orientação social, vedada a promoção
 
 **Art. 33.** Os subsídios dos Vereadores às Câmaras Municipais do interior do Estado, pessoal de autoridades ou servidores públicos. abrangendo a representação parlamentar não podem exceder a trinta por cento (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). da remuneração dos respectivos Prefeitos municipais.
 
@@ -967,7 +967,7 @@ VII – participar, com direito a voto, dos órgãos colegiados que ou para prov
 
 **§ 2º** O Vice-Prefeito, ocupante de cargo ou emprego no Estado ou Município, § 1º O pedido de intervenção encaminhado pelo Conselho de Contas dos Municípios ficará, automaticamente, à disposição da respectiva municipalidade, enquanto ou mediante solicitação da Câmara Municipal, aprovada pelo voto da maioria perdurar a condição de Vice-Prefeito, sem prejuízo dos salários e demais van- absoluta de seus membros será feito conforme representação fundamentada, ao tagens junto à sua instituição de origem. Governador do Estado.
 
-**§ 2º** (Revogado). § 1º O pedido de intervenção encaminhado pelo Tribunal de Contas dos Municípios ou mediante solicitação da Câmara Municipal, aprovada pelo (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). voto da maioria absoluta de seus membros, será feito conforme representação fundamentada ao Governador do Estado. (Redação dada pela Emenda Consti- tucional nº 9, de 16 de dezembro de 1992).
+**§ 2º** (Revogado). § 1º O pedido de intervenção encaminhado pelo Tribunal de Contas dos Municípios ou mediante solicitação da Câmara Municipal, aprovada pelo (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). voto da maioria absoluta de seus membros, será feito conforme representação fundamentada ao Governador do Estado. (Redação dada pela Emenda Constitucional nº 9, de 16 de dezembro de 1992).
 
 15 Ver Lei Complementar n° 18 de 29 de dezembro de 1999 D.O.E. 29/12/1999, alterada pela Lei Complementar n° 34, de 21 de maio de 2003 no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 16 Ver ADI nº 307-1 no Anexo II.
 
@@ -989,7 +989,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 3º** O controle interno relativo aos atos e fatos administrativos da gestão
 
-**§ 5º** Na hipótese do art. 39, IV, dispensada a apreciação pela Assem- orçamentária, financeira e patrimonial, e a formalização do processo de bleia Legislativa, limitar-se-á o decreto a suspender a execução do prestação de contas de governo e de gestão será regulamentado por lei ato impugnado, se essa medida for suficiente ao restabelecimento municipal. (Inserido pela Emenda Constitucional nº 36, de 30 de junho de 1998). da normalidade. § 3º O controle interno relativo aos atos e fatos da gestão orçamentá- ria, financeira e patrimonial, será regulamentada por lei municipal.
+**§ 5º** Na hipótese do art. 39, IV, dispensada a apreciação pela Assem- orçamentária, financeira e patrimonial, e a formalização do processo de bleia Legislativa, limitar-se-á o decreto a suspender a execução do prestação de contas de governo e de gestão será regulamentado por lei ato impugnado, se essa medida for suficiente ao restabelecimento municipal. (Inserido pela Emenda Constitucional nº 36, de 30 de junho de 1998). da normalidade. § 3º O controle interno relativo aos atos e fatos da gestão orçamentária, financeira e patrimonial, será regulamentada por lei municipal.
 
 **§ 6º** Em caso de solicitação pelo Poder Judiciário, nos termos da (Redação dada pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). Constituição, a intervenção deverá limitar-se a dar garantia à ação dos órgãos judiciários. § 4º Prestará contas qualquer pessoa física ou jurídica, pública ou privada, inclusive fundos e instituições civis sem fins lucrativos, que
 
@@ -1015,7 +1015,7 @@ pelo Tribunal de Contas dos Municípios, e composta, ainda, dos balancetes
 
 **§ 1º** C. As Prestações de Contas referentes ao FUNDEB, deverão ser demonstrativos e da respectiva documentação comprobatória das receitas e enviadas, também, dentro do mesmo prazo, ao respectivo Conselho despesas e dos créditos adicionais. (Redação dada pela Emenda Constitucional Municipal de acompanhamento da aplicação dos recursos do FUNDEB. nº 47, de 13 de dezembro de 2001). (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
-**Art. 42.** Os Prefeitos Municipais são obrigados a enviar às respec- tivas Câmaras e ao Tribunal de Contas do Estado do Ceará, até § 1º D. O Conselho Municipal de Acompanhamento Social do FUNDEF, ao detectar o dia 30 do mês subsequente, as prestações de contas mensais irregularidades na aplicação dos recursos do Fundo, deverá comunicar o fato relativas à aplicação dos recursos recebidos e arrecadados por ao Tribunal de Contas dos Municípios e este adotará as providências cabíveis. todas as Unidades Gestoras da administração municipal, mediante (Inserido pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). Sistema Informatizado, e de acordo com os critérios estabelecidos § 1º D. O Conselho Municipal de Acompanhamento Social do FUNDEB, ao detectar pelo Tribunal de Contas do Estado do Ceará, e composta, ainda, irregularidades na aplicação dos recursos do Fundo, deverá comunicar o fato dos balancetes demonstrativos e da respectiva documentação ao Tribunal de Contas dos Municípios e este adotará as providências cabíveis. comprobatória das receitas e despesas e dos créditos adicionais. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**Art. 42.** Os Prefeitos Municipais são obrigados a enviar às respectivas Câmaras e ao Tribunal de Contas do Estado do Ceará, até § 1º D. O Conselho Municipal de Acompanhamento Social do FUNDEF, ao detectar o dia 30 do mês subsequente, as prestações de contas mensais irregularidades na aplicação dos recursos do Fundo, deverá comunicar o fato relativas à aplicação dos recursos recebidos e arrecadados por ao Tribunal de Contas dos Municípios e este adotará as providências cabíveis. todas as Unidades Gestoras da administração municipal, mediante (Inserido pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). Sistema Informatizado, e de acordo com os critérios estabelecidos § 1º D. O Conselho Municipal de Acompanhamento Social do FUNDEB, ao detectar pelo Tribunal de Contas do Estado do Ceará, e composta, ainda, irregularidades na aplicação dos recursos do Fundo, deverá comunicar o fato dos balancetes demonstrativos e da respectiva documentação ao Tribunal de Contas dos Municípios e este adotará as providências cabíveis. comprobatória das receitas e despesas e dos créditos adicionais. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 (Substituída a expressão “Tribunal de Contas dos Municípios” por “Tribunal
 
@@ -1027,7 +1027,7 @@ pelo Tribunal de Contas dos Municípios, e composta, ainda, dos balancetes
 
 **§ 1º** A inobservância do disposto neste artigo, implicará a proibição demonstrativos contábeis relativos à aplicação dos recursos recebidos e arrecadados. para realizar novos convênios e contratos com o Governo Estadual (Inserido pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). e na suspensão das transferências de receitas voluntárias do § 1º E. O Tribunal de Contas dos Municípios poderá, a qualquer tempo, requisitar Estado para os municípios infratores, sem prejuízo das demais das Prefeituras, das Câmaras, suas unidades gestoras e aos demais órgãos sanções previstas na legislação vigente, ressalvada a hipótese e entidades da administração direta e indireta, incluídas as fundações e do §1º H deste artigo. sociedades instituídas e mantidas pelo poder público municipal, quaisquer documentos e demonstrativos contábeis relativos à aplicação dos recursos (Redação dada pela Emenda Constitucional n° 64, de 15 de julho de 2009). recebidos e arrecadados. (Redação dada pela Emenda Constitucional nº 65,
 
-**§ 1º** A. Os agentes responsáveis por dinheiro, bens e valores públicos de 16 de setembro de 2009). da Administração Municipal Indireta, incluídas as Fundações e Socie- dades instituídas pelo poder público, bem como os Presidentes das § 1º E. O Tribunal de Contas do Estado do Ceará poderá, a qual- Câmaras Municipais, deverão, também no prazo definido no caput quer tempo, requisitar das prefeituras, das câmaras, suas unida- deste artigo, remeter prestações de contas mensais, de acordo com des gestoras e aos demais órgãos e entidades da administração os critérios estabelecidos no mesmo dispositivo. direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público Municipal, quaisquer documentos (Inserido pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). e demonstrativos contábeis relativos à aplicação dos recursos
+**§ 1º** A. Os agentes responsáveis por dinheiro, bens e valores públicos de 16 de setembro de 2009). da Administração Municipal Indireta, incluídas as Fundações e Sociedades instituídas pelo poder público, bem como os Presidentes das § 1º E. O Tribunal de Contas do Estado do Ceará poderá, a qual- Câmaras Municipais, deverão, também no prazo definido no caput quer tempo, requisitar das prefeituras, das câmaras, suas unida- deste artigo, remeter prestações de contas mensais, de acordo com des gestoras e aos demais órgãos e entidades da administração os critérios estabelecidos no mesmo dispositivo. direta e indireta, incluídas as fundações e sociedades instituídas e mantidas pelo Poder Público Municipal, quaisquer documentos (Inserido pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). e demonstrativos contábeis relativos à aplicação dos recursos
 
 **§ 1º** B. As prestações de Contas mensais relativas à aplicação recebidos e arrecadados. dos recursos destinados aos Fundos Especiais bem como as suas (Substituída a expressão “Tribunal de Contas dos Municípios” por “Tribunal de respectivas Prestações de Contas anuais, deverão ser enviadas, Contas do Estado” pela Emenda constitucional n 92, de 16 de agosto de 2017). separadamente, das demais Unidades Gestoras, respeitadas as disposições do Inciso II do art. 71 da Constituição Federal e inciso § 1º F. As Prefeituras, Câmaras Municipais e demais Órgãos e Entidades da II, do art. 78, da Constituição Estadual. Administração Direta, Indireta incluídas as Fundações e Sociedades instituídas e mantidas pelo poder público municipal, bem como os Fundos Especiais, terão o (Inserido pela Emenda Constitucional nº 47, de 13 de dezembro de 2001). prazo de 3 (três) meses para se adequarem aos critérios estabelecidos no caput deste
 
@@ -1159,7 +1159,7 @@ a) (revogado).
 
 **§ 2º** Lei Complementar disporá sobre a composição e alterações da (Revogado pela Emenda Constitucional nº 34, de 30 de junho de 1998). Região Metropolitana, aglomerados urbanos e das microrregiões.18
 
-b) representante de sindicato dos trabalhadores rurais ou urbanos, respecti- vamente para as microrregiões ou região metropolitana; (Redação dada pela Emenda Constitucional nº 62, de 22 de abril de 2009).
+b) representante de sindicato dos trabalhadores rurais ou urbanos, respectivamente para as microrregiões ou região metropolitana; (Redação dada pela Emenda Constitucional nº 62, de 22 de abril de 2009).
 
 b) (revogado). § 3º As medidas que acarretarem compromissos das microrregiões ou regiões metropolitanas demandam manifestação de assentimento ou rejeição pelo (Revogado pela Emenda Constitucional nº 34, de 30 de junho de 1998). Conselho Diretor, somente podendo ser sobrepujado seu ato por manifestação
 
@@ -1197,7 +1197,7 @@ CAPÍTULO I dia 1.° de fevereiro, para a posse dos Deputados diplomados e elei�
 
 **Art. 45.** O Poder Legislativo é exercido pela Assembleia Legislativa, preparatórias, no dia 1º. de fevereiro, para posse dos Deputados constituída por representantes do povo, eleitos, pelo sistema diplomados e eleição da Mesa Diretora, com mandato de 2 (dois) proporcional e investidos na forma da lei, para uma legislatura anos, vedada a recondução para o mesmo cargo na eleição ime- de quatro anos. diatamente subsequente. (Redação dada pela Emenda Constitucional n° 105, de 22 de dezembro de 2020).
 
-**§ 1º** O número de Deputados corresponde ao triplo dos represen- tantes eleitos à Câmara dos Deputados, e, após atingir o número § 3º A sessão legislativa não será interrompida sem a aprovação de trinta e seis, o acréscimo será de tantos quantos forem os Depu- do projeto de lei de diretrizes orçamentárias. tados Federais acima de doze.
+**§ 1º** O número de Deputados corresponde ao triplo dos representantes eleitos à Câmara dos Deputados, e, após atingir o número § 3º A sessão legislativa não será interrompida sem a aprovação de trinta e seis, o acréscimo será de tantos quantos forem os Depu- do projeto de lei de diretrizes orçamentárias. tados Federais acima de doze.
 
 **§ 4º** Durante o recesso, haverá comissão representativa da Assembleia
 
@@ -1237,15 +1237,15 @@ II – pelo Governador, pelo seu Presidente, ou a requerimento da
 
 VI – sustar os atos normativos emanados do Poder Executivo que exor- (Redação dada pela Emenda Constitucional n° 53, de 22 de dezembro de 2003). bitem do poder regulamentar ou dos limites da delegação legislativa;
 
-**Parágrafo único.** A sessão somente poderá ser secreta por deli- beração da maioria absoluta de seus membros, no interesse da VII – mudar temporariamente a sua sede; segurança ou do decoro parlamentar, com voto a descoberto.
+**Parágrafo único.** A sessão somente poderá ser secreta por deliberação da maioria absoluta de seus membros, no interesse da VII – mudar temporariamente a sua sede; segurança ou do decoro parlamentar, com voto a descoberto.
 
-VIII – fixar a remuneração de seus membros para vigorar na legislatura subse- quente, observadas as limitações constitucionais;
+VIII – fixar a remuneração de seus membros para vigorar na legislatura subsequente, observadas as limitações constitucionais;
 
 ##### Seção II Das Atribuições da Assembleia Legislativa VIII – fixar por lei a remuneração de seus membros, observadas as limitações constitucionais;
 
 **Art. 49.** É da competência exclusiva da Assembleia Legislativa: (Redação dada pela Emenda Constitucional n° 61, de 19 de dezembro de 2008).
 
-I – autorizar referendo e convocar plebiscito de amplitude estadual; IX – fixar para cada exercício financeiro a remuneração do Gover- nador e do Vice-Governador, observados os disciplinamentos
+I – autorizar referendo e convocar plebiscito de amplitude estadual; IX – fixar para cada exercício financeiro a remuneração do Governador e do Vice-Governador, observados os disciplinamentos
 
 II – aprovar a intervenção estadual em Município; constitucionais;
 
@@ -1309,7 +1309,7 @@ XXIII – suspender a execução, no todo ou em parte, de lei ou ato normativo r
 
 **Parágrafo único.** (revogado).
 
-XXIII – suspender a execução, no todo ou em parte, na medida em (Revogado pela Emenda Constitucional n° 61, de19 de dezembro de 2008). que se der a declaração judicial de lei ou ato normativo estadual ou municipal declarado inconstitucional por decisão definitiva do § 1º A Assembleia Legislativa manterá, como instituição de apoio a Tribunal de Justiça, na hipótese de controle incidental; seu desempenho, o Instituto de Estudos e Pesquisas sobre o Desen- volvimento do Estado do Ceará, com programas de participação (Redação dada pela Emenda Constitucional n° 61, de19 de dezembro de 2008). popular e fortalecimento da representação política, fornecendo
+XXIII – suspender a execução, no todo ou em parte, na medida em (Revogado pela Emenda Constitucional n° 61, de19 de dezembro de 2008). que se der a declaração judicial de lei ou ato normativo estadual ou municipal declarado inconstitucional por decisão definitiva do § 1º A Assembleia Legislativa manterá, como instituição de apoio a Tribunal de Justiça, na hipótese de controle incidental; seu desempenho, o Instituto de Estudos e Pesquisas sobre o Desenvolvimento do Estado do Ceará, com programas de participação (Redação dada pela Emenda Constitucional n° 61, de19 de dezembro de 2008). popular e fortalecimento da representação política, fornecendo
 
 XXIV – processar o Procurador-Geral da Justiça, o Procurador-Geral do Estado subsídios, sempre que solicitado, sobre elaboração e discussão e o Defensor-Geral da Defensoria Pública nos crimes de responsabilidade; dos planos plurianuais.
 
@@ -1357,7 +1357,7 @@ X – atividades financeiras em geral;
 
 **§ 5º** A remuneração dos Deputados será fixada, em cada legislatura para a
 
-XI – fixação das custas judiciais; subsequente, pela Assembléia Legislativa, sujeita aos impostos gerais, inclu- sive o de renda.
+XI – fixação das custas judiciais; subsequente, pela Assembléia Legislativa, sujeita aos impostos gerais, inclusive o de renda.
 
 XII – planos e programas regionais e setoriais de investimento e § 5º A remuneração dos Deputados Estaduais será fixada em cada legislatura, de desenvolvimento; para a subsequente, pela Assembleia Legislativa, observado o que dispõe os Arts. 150, II, 153, III e 153 § 2º, I, na razão de, no máximo 75% daquela estabelecida
 
@@ -1383,7 +1383,7 @@ VI – que sofrer condenação criminal em sentença transitada em
 
 **Art. 52.** Os Deputados não poderão: julgado.
 
-I – desde a expedição do diploma: § 1º É incompatível com o decoro parlamentar o abuso das prerro- gativas asseguradas aos Deputados ou a percepção de vantagens
+I – desde a expedição do diploma: § 1º É incompatível com o decoro parlamentar o abuso das prerrogativas asseguradas aos Deputados ou a percepção de vantagens
 
 a) firmar ou manter contrato com pessoa jurídica de direito indevidas, além dos casos definidos no regimento da Assembleia público, autarquia, empresa pública, sociedade de economia Legislativa. mista ou empresa concessionária de serviço público, salvo quando o contrato obedecer a cláusulas uniformes;
 
@@ -1439,7 +1439,7 @@ Seção IV outros previstos na lei e no regimento interno da Assembleia Legis- D
 
 **§ 2º** Às comissões, em razão da matéria de sua competência, cabe: motivadamente, a quebra de sigilo bancário dos investigados. (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008).
 
-I – discutir e votar o projeto de lei que dispensar, na forma do regi- mento interno, a competência do plenário, salvo se houver, para § 2º As conclusões, se for o caso, serão encaminhadas ao Ministério decisão deste, recurso de um décimo dos membros da Assembleia; Público, para que promova a responsabilidade civil ou criminal dos infratores.
+I – discutir e votar o projeto de lei que dispensar, na forma do regimento interno, a competência do plenário, salvo se houver, para § 2º As conclusões, se for o caso, serão encaminhadas ao Ministério decisão deste, recurso de um décimo dos membros da Assembleia; Público, para que promova a responsabilidade civil ou criminal dos infratores.
 
 II – realizar audiências públicas com entidades organizadas da sociedade civil, na forma do regimento interno; Art. 57. A Assembleia Legislativa e suas comissões, pelo voto de um terço dos seus membros, podem convocar Secretário de Estado para
 
@@ -1447,7 +1447,7 @@ III – realizar audiências públicas em regiões do Estado para sub- prestar, 
 
 IV – convocar Secretários de Estado para prestar informações sobre assuntos inerentes às suas atribuições; Seção V Do Processo Legislativo
 
-V – convocar dirigentes de órgãos públicos estaduais, civis e mili- tares, de autarquia, de empresa pública e sociedade de economia Art. 58. O processo legislativo compreende a elaboração de: mista e de fundações, instituídas ou mantidas pelo poder público, dentre outras autoridades, ficando estes com prazo de trinta dias I – emendas à Constituição; para cumprimento;
+V – convocar dirigentes de órgãos públicos estaduais, civis e militares, de autarquia, de empresa pública e sociedade de economia Art. 58. O processo legislativo compreende a elaboração de: mista e de fundações, instituídas ou mantidas pelo poder público, dentre outras autoridades, ficando estes com prazo de trinta dias I – emendas à Constituição; para cumprimento;
 
 II – leis complementares;
 
@@ -1455,7 +1455,7 @@ VI – receber petições, reclamações, representações ou queixa de qualquer
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 47
 
-IV – leis delegadas; § 4º Não será objeto de deliberação a proposta que vise modifi- car as regras atinentes à alteração constitucional nem aquela
+IV – leis delegadas; § 4º Não será objeto de deliberação a proposta que vise modificar as regras atinentes à alteração constitucional nem aquela
 
 V – decretos legislativos; e tendente a abolir:
 
@@ -1483,7 +1483,7 @@ IV – aos cidadãos, mediante proposta de projeto de lei à Assembleia
 
 III – de mais da metade das Câmaras Municipais, manifestando-se Legislativa, subscrito por no mínimo um por cento do eleitorado cada uma delas pela maioria relativa de seus membros; e estadual; (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008).
 
-IV – de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por cento dos eleitores. V – ao Ministério Público e aos Tribunais de Contas, em matérias de sua compe- tência privativa, previstas nesta Constituição; e (Inserido pela Emenda Consti- (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). tucional nº 61, de 19 de dezembro de 2008).
+IV – de cidadãos, mediante iniciativa popular assinada, no mínimo, por um por cento dos eleitores. V – ao Ministério Público e aos Tribunais de Contas, em matérias de sua competência privativa, previstas nesta Constituição; e (Inserido pela Emenda Consti- (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). tucional nº 61, de 19 de dezembro de 2008).
 
 **§ 1º** A Constituição não poderá ser emendada na vigência de inter- V – ao Ministério Público, à Defensoria Pública e aos Tribunais de Contas, em venção federal, estado de defesa ou estado de sítio. matérias de sua competência privativa, previstas nesta Constituição; (Redação dada pela Emenda Constitucional nº 80, de 10 de abril de 2014).
 
@@ -1507,7 +1507,7 @@ I – nos projetos de iniciativa exclusiva do Governador do Estado; tarias de Es
 
 II – nos projetos sobre organização dos serviços administrativos da Assembleia e outorga de serviços públicos; Legislativa, dos Tribunais Estaduais e do Ministério Público Estadual. (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008).
 
-II – nos projetos sobre organização dos serviços administrativos da Assem- bleia Legislativa, do Poder Judiciário, do Ministério Público Estadual e dos d) criação, estruturação e atribuições das Secretarias de Estado e órgãos da Tribunais de Contas. (Redação dada pela Emenda Constitucional nº 61, de 19 administração pública. (Inserido pela Emenda Constitucional nº 10, de 29 de de dezembro de 2008). março de 1994).
+II – nos projetos sobre organização dos serviços administrativos da Assembleia Legislativa, do Poder Judiciário, do Ministério Público Estadual e dos d) criação, estruturação e atribuições das Secretarias de Estado e órgãos da Tribunais de Contas. (Redação dada pela Emenda Constitucional nº 61, de 19 administração pública. (Inserido pela Emenda Constitucional nº 10, de 29 de de dezembro de 2008). março de 1994).
 
 II - nos projetos sobre organização dos serviços administrativos da Assembleia d) concessão de subsídio ou isenção, redução de base de cálculo, concessão de Legislativa, do Poder Judiciário, do Ministério Público Estadual, da Defensoria crédito presumido, anistia ou remissão, relativos a impostos, taxas e contribuições; Pública Estadual e dos Tribunais de Contas. (Redação dada pela Emenda Cons- (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). titucional nº 80, de 10 de abril de 2014). d) (Declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal).
 
@@ -1515,13 +1515,13 @@ II - nos projetos sobre organização dos serviços administrativos da (Decisão
 
 e) plano estratégico de longo prazo, plano plurianual, diretrizes Contas do Estado do Ceará” pela Emenda constitucional nº 92, de 16 de orçamentárias e orçamento anual. agosto de 2017). (Redação dada pela Emenda Constitucional nº 114, de 30 de março de 2022).
 
-**§ 2º** São de iniciativa privativa do Governador do Estado as leis que disponham sobre: § 3º Ressalvadas as hipóteses previstas no § 2º deste artigo, a ini- ciativa de leis que disponham sobre as matérias da competência (Inserido pela Emenda Constitucional nº 10, de 29 de março de 1994). comum e concorrente da União e Estados, previstas na Constituição
+**§ 2º** São de iniciativa privativa do Governador do Estado as leis que disponham sobre: § 3º Ressalvadas as hipóteses previstas no § 2º deste artigo, a iniciativa de leis que disponham sobre as matérias da competência (Inserido pela Emenda Constitucional nº 10, de 29 de março de 1994). comum e concorrente da União e Estados, previstas na Constituição
 
 a) criação de cargos, funções ou empregos públicos na administração direta, Federal, poderá ser exercida, concorrentemente, pelo Governador autárquica e fundacional ou aumento de sua remuneração; (Inserido pela do Estado e Deputados Estaduais.
 
 Emenda Constitucional nº 10, de 29 de março de 1994). (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008).
 
-a) criação de cargos, funções ou empregos públicos na admi- nistração direta, autárquica e fundacional, e de empregos nas Art. 61. As leis complementares serão aprovadas por maioria abso- empresas públicas e sociedades de economia mista prestadoras luta dos votos dos membros da Assembleia Legislativa, observados de serviços públicos, ou aumento de sua remuneração; os demais termos de votação das leis ordinárias. (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). Art. 62. As propostas de cidadãos serão, inicialmente, submetidas à apreciação
+a) criação de cargos, funções ou empregos públicos na administração direta, autárquica e fundacional, e de empregos nas Art. 61. As leis complementares serão aprovadas por maioria abso- empresas públicas e sociedades de economia mista prestadoras luta dos votos dos membros da Assembleia Legislativa, observados de serviços públicos, ou aumento de sua remuneração; os demais termos de votação das leis ordinárias. (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). Art. 62. As propostas de cidadãos serão, inicialmente, submetidas à apreciação
 
 b) organização administrativa, matéria tributária e orçamentária, serviços da Comissão de Constituição e Justiça da Assembleia Legislativa, que deverá públicos e pessoal, da administração direta, autárquica e fundacional; (Inserido manifestar-se sobre sua admissibilidade e constitucionalidade. pela Emenda Constitucional nº 10, de 29 de março de 1994).
 
@@ -1565,11 +1565,11 @@ lei complementar dentro do prazo estabelecido neste artigo, deverá ser solicita
 
 **§ 1º** Não poderão ser objeto de delegação a matéria reservada à Lei Complemen- § 6º Esgotado sem deliberação o prazo estabelecido no §4º, o veto tar, as matérias de competência exclusiva da Assembleia Legislativa, nem as será colocado na ordem do dia da sessão imediata, sobrestadas de iniciativa do Poder Judiciário, do Ministério Público, da Defensoria Pública todas as demais proposições, até sua votação final. e dos Tribunais de Contas. (Redação dada pela Emenda Constitucional nº 80, de 10 de abril de 2014). § 7º Se a lei não for promulgada dentro de quarenta e oito horas pelo Governador, nos casos dos §§ 3º e 5º, o Presidente da Assem-
 
-**§ 1º** Não poderão ser objeto de delegação a matéria reservada bleia a promulgará, e se não o fizer em igual prazo, caberá ao à Lei Complementar, as matérias de competência exclusiva da Vice-Presidente fazê-lo. Assembleia Legislativa, nem as de iniciativa do Poder Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Art. 66. A matéria constante de projeto de lei rejeitado somente Contas do Estado do Ceará. poderá constituir objeto de novo projeto, na mesma sessão legis- lativa, mediante proposta da maioria absoluta dos membros da (Substituída a expressão “dos Tribunais de Contas” por “do Tribunal de Assembleia Legislativa. Contas do Estado do Ceará” pela Emenda constitucional nº 92, de 16 de agosto de 2017).
+**§ 1º** Não poderão ser objeto de delegação a matéria reservada bleia a promulgará, e se não o fizer em igual prazo, caberá ao à Lei Complementar, as matérias de competência exclusiva da Vice-Presidente fazê-lo. Assembleia Legislativa, nem as de iniciativa do Poder Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Art. 66. A matéria constante de projeto de lei rejeitado somente Contas do Estado do Ceará. poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da (Substituída a expressão “dos Tribunais de Contas” por “do Tribunal de Assembleia Legislativa. Contas do Estado do Ceará” pela Emenda constitucional nº 92, de 16 de agosto de 2017).
 
 50 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
-Seção VI plurianual, às diretrizes orçamentárias, ao orçamento anual e aos Da Fiscalização Contábil, Financeira e Orçamentária créditos adicionais, diante de indícios de despesas não autoriza- das, ainda que sob a forma de investimentos não programados
+Seção VI plurianual, às diretrizes orçamentárias, ao orçamento anual e aos Da Fiscalização Contábil, Financeira e Orçamentária créditos adicionais, diante de indícios de despesas não autorizadas, ainda que sob a forma de investimentos não programados
 
 ###### Subseção I ou de subsídios não aprovados, poderá solicitar à autoridade Disposições Gerais governamental responsável que, no prazo de cinco dias, preste os esclarecimentos necessários.
 
@@ -1591,7 +1591,7 @@ IV – apoiar o controle externo no exercício de sua missão institucional.
 
 **Art. 67.** (Revogado). e jurisdição em todo o território estadual. (Revogado pelo art. 3º da Emenda Constitucional nº 75, de 20 de dezembro (Redação dada pela Emenda Constitucional n° 54, de 22 de dezembro de 2003). de 2012). § 1° Os Conselheiros do Tribunal de Contas do Estado serão nomeados dentre
 
-**Art. 68.** A fiscalização contábil, financeira, orçamentária, opera- brasileiros com mais de trinta e cinco e menos de sessenta e cinco anos de idade, cional e patrimonial do Estado e das entidades da administração de idoneidade moral, reputação ilibada e notórios conhecimentos jurídicos, direta e indireta, quanto à legalidade, legitimidade, economi- contábeis, econômicos, financeiros ou de administração pública, com mais de cidade, aplicação das subvenções e renúncia de receitas, será dez anos de exercício de função ou de efetiva atividade profissional que exija exercida pela Assembleia Legislativa, mediante o controle externo, os conhecimentos mencionados. e pelo sistema de controle interno de cada Poder.23 § 1º Os Conselheiros do Tribunal de Contas do Estado serão nomea- dos pelo Governador do Estado dentre brasileiros que satisfaçam
+**Art. 68.** A fiscalização contábil, financeira, orçamentária, opera- brasileiros com mais de trinta e cinco e menos de sessenta e cinco anos de idade, cional e patrimonial do Estado e das entidades da administração de idoneidade moral, reputação ilibada e notórios conhecimentos jurídicos, direta e indireta, quanto à legalidade, legitimidade, economi- contábeis, econômicos, financeiros ou de administração pública, com mais de cidade, aplicação das subvenções e renúncia de receitas, será dez anos de exercício de função ou de efetiva atividade profissional que exija exercida pela Assembleia Legislativa, mediante o controle externo, os conhecimentos mencionados. e pelo sistema de controle interno de cada Poder.23 § 1º Os Conselheiros do Tribunal de Contas do Estado serão nomeados pelo Governador do Estado dentre brasileiros que satisfaçam
 
 **Parágrafo único.** Prestará contas qualquer pessoa física ou entidade pública os seguintes requisitos: que utilize, arrecade, guarde, gerencie ou administre dinheiro, bens e valores públicos, ou pelos quais o Estado responda, ou que, em nome deste, assuma (Redação dada pela Emenda Constitucional n° 54, de 22 de dezembro de 2003). obrigações de natureza pecuniária.
 
@@ -1623,7 +1623,7 @@ I – dois pelo Governador do Estado, com aprovação da Assembléia Legislativa
 
 I – dois pelo Governador, com aprovação da Assembleia Legislativa, sendo II – na segunda, terceira, quinta e sexta vaga, a escolha caberá à que a primeira vaga ao ocorrer será de sua livre escolha, e a segunda dentre Assembleia Legislativa do Estado. auditores ou membros do Ministério Público, alternadamente, e nessa ordem, (Redação dada pela Emenda Constitucional n° 54, de 22 de dezembro de 2003). indicados em lista tríplice, segundo os critérios de antiguidade e merecimento; (Redação dada pele Emenda Constitucional n° 10, de 29 de março de 1994).26 § 4° É vedado aos Conselheiros, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função pública, salvo uma de magistério,
 
-I – três pelo Governador do Estado, com aprovação da Assembleia bem como receber, a qualquer título, custas ou participação nos processos ou Legislativa, sendo dois alternadamente dentre auditores e mem- ainda dedicar-se à atividade político-partidária. bros do Ministério Público Especial junto ao Tribunal de Contas do § 4º Os cargos preenchidos na vigência desta Constituição serão Estado, indicados em lista tríplice pelo Tribunal, observando-se providos, quando vagarem, por indicação de quem escolheu ori- os critérios de antiguidade e merecimento; ginalmente os seus ocupantes, sempre com aprovação da Assem- bleia Legislativa. (Redação dada pela Emenda Constitucional n° 54, de 22 de dezembro de 2003).
+I – três pelo Governador do Estado, com aprovação da Assembleia bem como receber, a qualquer título, custas ou participação nos processos ou Legislativa, sendo dois alternadamente dentre auditores e mem- ainda dedicar-se à atividade político-partidária. bros do Ministério Público Especial junto ao Tribunal de Contas do § 4º Os cargos preenchidos na vigência desta Constituição serão Estado, indicados em lista tríplice pelo Tribunal, observando-se providos, quando vagarem, por indicação de quem escolheu ori- os critérios de antiguidade e merecimento; ginalmente os seus ocupantes, sempre com aprovação da Assembleia Legislativa. (Redação dada pela Emenda Constitucional n° 54, de 22 de dezembro de 2003).
 
 II – cinco pela Assembleia Legislativa. (Redação dada pela Emenda Constitucional n° 54, de 22 de dezembro de 2003).
 
@@ -1659,9 +1659,9 @@ b) a quarta e a sétima vaga deverão recair em auditor ou membro do Ministé- E
 
 a) eleger seus órgãos diretivos e elaborar seu regimento interno;
 
-**§ 1º** O Auditor, quando em substituição a Conselheiro, terá as mes- mas garantias e impedimentos do titular e, quando no exercício b) organizar sua secretaria e serviços auxiliares, provendo-lhes das demais atribuições da judicatura, as de juiz de direito da mais os cargos por concurso público de provas, ou de provas e títulos, elevada entrância. obedecidas as regras estabelecidas nesta Constituição; (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). c) conceder licença, férias e outros afastamentos a seus mem- bros, auditores e servidores;
+**§ 1º** O Auditor, quando em substituição a Conselheiro, terá as mesmas garantias e impedimentos do titular e, quando no exercício b) organizar sua secretaria e serviços auxiliares, provendo-lhes das demais atribuições da judicatura, as de juiz de direito da mais os cargos por concurso público de provas, ou de provas e títulos, elevada entrância. obedecidas as regras estabelecidas nesta Constituição; (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). c) conceder licença, férias e outros afastamentos a seus membros, auditores e servidores;
 
-**§ 2º** As atribuições do Auditor, quando não estiver substituindo Conselheiro, serão definidas na Lei Orgânica do Tribunal de Contas. d) propor à Assembleia Legislativa, respeitados os limites esta- belecidos em lei, a criação de cargos; e (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008).
+**§ 2º** As atribuições do Auditor, quando não estiver substituindo Conselheiro, serão definidas na Lei Orgânica do Tribunal de Contas. d) propor à Assembleia Legislativa, respeitados os limites estabelecidos em lei, a criação de cargos; e (Inserido pela Emenda Constitucional nº 61, de 19 de dezembro de 2008).
 
 **Art. 73.** O Auditor, quando em substituição a Conselheiro, terá as mesmas garan-
 
@@ -1841,7 +1841,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 6º** Haverá uma Procuradoria de Contas, junto ao Tribunal de Contas dos Constitucional nº 12, de 29 de março de 1994). Municípios, integrada por um Procurador Geral e dois Procuradores, nomeados, § 9º Os cargos de Procurador junto ao Tribunal de Contas dos Municípios, de pelo Governador do Estado, dentre brasileiros, bacharéis em Direito, mediante que trata o art. 16 do Ato das Disposições Transitórias desta Constituição, serão concurso público de provas e títulos. (Inserido pela Emenda Constitucional nº extintos quando vagarem, permanecendo seus atuais ocupantes a funcionar 12, de 29 de março de 1994). junto à Procuradoria de Contas, de que trata este artigo. (Redação dada pela
 
-**§ 6º** Haverá uma Procuradoria de Contas, junto ao Tribunal de Contas dos Emenda Constitucional nº 61, de 19 de dezembro de 2008). Municípios, integrada por Procuradores de Contas, organizados em carreira, nomeados pelo Governador do Estado, escolhidos mediante concurso público § 9º (Revogado). de provas e títulos, dentre brasileiros e bacharéis em Direito, com participação (Revogado pela Emenda constitucional nº 92, de 16 de agosto de 2017). da Ordem dos Advogados do Brasil. (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). § 10. Os Conselheiros do Tribunal de Contas dos Municípios deverão enviar anual- mente declaração de seus bens, dos bens de seus cônjuges e dos descendentes
+**§ 6º** Haverá uma Procuradoria de Contas, junto ao Tribunal de Contas dos Emenda Constitucional nº 61, de 19 de dezembro de 2008). Municípios, integrada por Procuradores de Contas, organizados em carreira, nomeados pelo Governador do Estado, escolhidos mediante concurso público § 9º (Revogado). de provas e títulos, dentre brasileiros e bacharéis em Direito, com participação (Revogado pela Emenda constitucional nº 92, de 16 de agosto de 2017). da Ordem dos Advogados do Brasil. (Redação dada pela Emenda Constitucional nº 61, de 19 de dezembro de 2008). § 10. Os Conselheiros do Tribunal de Contas dos Municípios deverão enviar anualmente declaração de seus bens, dos bens de seus cônjuges e dos descendentes
 
 **§ 6º** Haverá uma Procuradoria de Contas, em número igual de Auditores, junto até o primeiro grau ou por adoção, à Mesa Diretora da Assembleia Legislativa ao Tribunal de Contas dos Municípios, integrada por Procuradores de Contas, que adotará as providências cabíveis em caso de suspeita de enriquecimento organizados em carreira, nomeados pelo Governador do Estado, escolhidos ilícito ou outras irregularidades. (Inserido pela Emenda Constitucional nº 49, mediante concurso público de provas e títulos, dentre brasileiros e bacharéis de 04 de abril de 2002). em Direito, com participação da Ordem dos Advogados do Brasil. (Redação dada pela Emenda Constitucional nº 77, de 03 de outubro de 2013).
 
@@ -1873,7 +1873,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 I – avaliar o cumprimento das metas previstas no plano de Governo Parágrafo único. (Revogado). e do orçamento do Município; (Revogado pela Emenda constitucional nº 92, de 16 de agosto de 2017).
 
-II – comprovar a legalidade e avaliar os resultados, quanto à eficá- cia e eficiência, da gestão orçamentária, financeira e patrimonial CAPÍTULO II nos órgãos e entidades da administração municipal, bem como da DO PODER EXECUTIVO aplicação de recursos públicos por entidades de direito privado;
+II – comprovar a legalidade e avaliar os resultados, quanto à eficácia e eficiência, da gestão orçamentária, financeira e patrimonial CAPÍTULO II nos órgãos e entidades da administração municipal, bem como da DO PODER EXECUTIVO aplicação de recursos públicos por entidades de direito privado;
 
 ##### Seção I
 
@@ -1907,7 +1907,7 @@ I – a nacionalidade brasileira;
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 59
 
-II – o pleno exercício dos direitos políticos; § 1º Se, decorridos dez dias da data fixada para a posse, o Gover- nador ou o Vice-Governador, salvo comprovado motivo de força
+II – o pleno exercício dos direitos políticos; § 1º Se, decorridos dez dias da data fixada para a posse, o Governador ou o Vice-Governador, salvo comprovado motivo de força
 
 III – o alistamento eleitoral; maior, não tiver assumido o cargo, será este declarado vago.
 
@@ -1921,7 +1921,7 @@ VI –a idade mínima de trinta anos. de seus cônjuges e dos descendentes até 
 
 **§ 3º** Será considerado eleito Governador o candidato que, registrado por partido disposição de qualquer interessado, mediante requerimento político, obtiver a maioria absoluta de votos, não computados os em branco devidamente justificado. e os nulos. (Redação dada pela Emenda Constitucional nº 49 de 04 de abril de 2002).
 
-**§ 4º** Será considerado eleito Governador o candidato que, regis- trado por partido político, obtiver a maioria absoluta de votos, Art. 84. O Vice-Governador substituirá, automaticamente, o Governador do não computados os em branco e os nulos. Estado em suas ausências do território estadual e em caso de impedimentos, e suceder-lhe-á por vacância. (Renumerado pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**§ 4º** Será considerado eleito Governador o candidato que, registrado por partido político, obtiver a maioria absoluta de votos, Art. 84. O Vice-Governador substituirá, automaticamente, o Governador do não computados os em branco e os nulos. Estado em suas ausências do território estadual e em caso de impedimentos, e suceder-lhe-á por vacância. (Renumerado pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 **Art. 84.** O Vice-Governador substituirá o Governador do Estado em suas ausên-
 
@@ -1929,9 +1929,9 @@ VI –a idade mínima de trinta anos. de seus cônjuges e dos descendentes até 
 
 **§ 5º** No segundo turno, se houver, concorrerão os dois candidatos mais votados, declarando-se eleito o que obtiver a maioria dos Art. 84. O Vice-Governador substituirá o Governador do Estado em votos válidos. suas ausências do território estadual superiores a sete dias, do País por qualquer tempo e em caso de impedimentos, sucedendo-lhe (Renumerado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). no caso de vacância.
 
-**§ 5º** Se, antes de efetivado o segundo turno, ocorrer morte, renúncia ou impe- dimento legal de candidato, convocar-se-á, dentre os remanescentes, o de (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). maior votação. § 1º O Vice-Governador, além das atribuições definidas nesta Constituição,
+**§ 5º** Se, antes de efetivado o segundo turno, ocorrer morte, renúncia ou impedimento legal de candidato, convocar-se-á, dentre os remanescentes, o de (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). maior votação. § 1º O Vice-Governador, além das atribuições definidas nesta Constituição,
 
-**§ 6º** Se, antes de efetivado o segundo turno, ocorrer morte, renúncia colaborará com o Chefe do Poder Executivo em missões e atividades especiais ou impedimento legal de candidato, convocar-se-á, dentre os que lhe sejam por este conferidas. remanescentes, o de maior votação. § 1º O Vice-Governador, além das atribuições definidas nesta Cons- tituição, colaborará com o Chefe do Poder Executivo em missões e (Renumerado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). atividades especiais que lhe sejam por este conferidas.
+**§ 6º** Se, antes de efetivado o segundo turno, ocorrer morte, renúncia colaborará com o Chefe do Poder Executivo em missões e atividades especiais ou impedimento legal de candidato, convocar-se-á, dentre os que lhe sejam por este conferidas. remanescentes, o de maior votação. § 1º O Vice-Governador, além das atribuições definidas nesta Constituição, colaborará com o Chefe do Poder Executivo em missões e (Renumerado pela Emenda Constitucional nº 65, de 16 de setembro de 2009). atividades especiais que lhe sejam por este conferidas.
 
 **§ 6º** Havendo em segundo lugar mais de um candidato com equivalente votação, qualificar-se-á para a disputa em segundo turno o mais idoso. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -1939,7 +1939,7 @@ VI –a idade mínima de trinta anos. de seus cônjuges e dos descendentes até 
 
 **Art. 83.** O Governador e o Vice-Governador do Estado tomam posse em sessão (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). da Assembleia Legislativa, prestando compromisso de manter e defender a § 3º Aplica-se aos substitutos, chamados no art. 86 da Carta Estadual, o prazo Constituição Estadual, observar as leis, promover o bem geral do povo cea- estabelecido no caput deste Artigo. (Inserido pela Emenda Constitucional nº rense, sustentar a autonomia, o respeito aos Municípios, ao Estado de Direito 20, de 23 de novembro de 1995). e à ordem federativa. § 3º Aplica-se aos substitutos, referidos no art. 86 desta Constituição,
 
-**Art. 83.** O Governador e o Vice-Governador do Estado tomam posse o prazo estabelecido no caput deste artigo. em sessão da Assembleia Legislativa, prestando compromisso de (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). manter e defender a Constituição Federal, a Constituição Estadual, observar as leis, promover o bem geral do povo cearense, respeitar Art. 85. Aplicam-se ao Governador e ao Vice-Governador, desde a diplomação, e sustentar a autonomia dos Municípios, sujeitar-se ao Estado as proibições e impedimentos estabelecidos para os Deputados Estaduais. Democrático de Direito e à ordem federativa. Art. 85. Aplicam-se ao Governador, desde a diplomação, as proibi- ções e impedimentos estabelecidos para os Deputados Estaduais. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**Art. 83.** O Governador e o Vice-Governador do Estado tomam posse o prazo estabelecido no caput deste artigo. em sessão da Assembleia Legislativa, prestando compromisso de (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). manter e defender a Constituição Federal, a Constituição Estadual, observar as leis, promover o bem geral do povo cearense, respeitar Art. 85. Aplicam-se ao Governador e ao Vice-Governador, desde a diplomação, e sustentar a autonomia dos Municípios, sujeitar-se ao Estado as proibições e impedimentos estabelecidos para os Deputados Estaduais. Democrático de Direito e à ordem federativa. Art. 85. Aplicam-se ao Governador, desde a diplomação, as proibições e impedimentos estabelecidos para os Deputados Estaduais. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 60 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
@@ -1989,7 +1989,7 @@ decretos e regulamentos para a sua fiel execução;
 
 XV – enviar à Assembleia Legislativa os projetos de lei do plano
 
-V – vetar projetos de lei, total ou parcialmente; estratégico de longo prazo, do plano plurianual, de diretrizes orça- mentárias e dos orçamentos anuais previstos nesta Constituição;
+V – vetar projetos de lei, total ou parcialmente; estratégico de longo prazo, do plano plurianual, de diretrizes orçamentárias e dos orçamentos anuais previstos nesta Constituição;
 
 VI – dispor sobre a organização e o funcionamento do Poder Exe- (Redação dada pela Emenda Constitucional nº 114, de 30 de março de 2022). cutivo e da administração estadual, na forma da lei;
 
@@ -2001,7 +2001,7 @@ XVI – prestar, anualmente, à Assembleia Legislativa, dentro de 60
 
 VIII – remeter mensagem acompanhada de plano de governo à (sessenta) dias após abertura da sessão legislativa, contas referen- Assembleia Legislativa para leitura na abertura da sessão legis- tes ao exercício anterior e, em caso de decretação de calamidade lativa, expondo a situação estadual e solicitando as medidas que pública, este prazo será de até 120 (cento e vinte) dias após abertura reconhecer consentâneas; da sessão legislativa. (Redação dada pela Emenda constitucional nº 108, de 30 de março de 2021)
 
-IX – exercer o comando supremo das organizações militares esta- duais Polícia Militar e Corpo de Bombeiros promover seus oficiais XVII – prover e extinguir os cargos públicos estaduais, na forma e nomeá-los para os cargos que lhes são privativos; da lei;
+IX – exercer o comando supremo das organizações militares estaduais Polícia Militar e Corpo de Bombeiros promover seus oficiais XVII – prover e extinguir os cargos públicos estaduais, na forma e nomeá-los para os cargos que lhes são privativos; da lei;
 
 X – nomear, após aprovação da Assembleia Legislativa, o Procurador-Geral da
 
@@ -2067,7 +2067,7 @@ I – nos crimes comuns, após recebida a acusação pelo Superior (Redação da
 
 **Parágrafo único.** Ao assumirem, os Secretários são obrigados a fazer declaração
 
-I – (Declarado inconstitucional, em controle concentrado, pelo pública de bens, inserida no termo de posse e ao término do exercício do cargo, Supremo Tribunal Federal). sendo-lhes aplicáveis, enquanto permanecerem em suas funções, os impedi- mentos previstos nesta Constituição para os Deputados. (Decisão proferida na ADI nº 4775, no dia 19 de maio de 2017, publicada no
+I – (Declarado inconstitucional, em controle concentrado, pelo pública de bens, inserida no termo de posse e ao término do exercício do cargo, Supremo Tribunal Federal). sendo-lhes aplicáveis, enquanto permanecerem em suas funções, os impedimentos previstos nesta Constituição para os Deputados. (Decisão proferida na ADI nº 4775, no dia 19 de maio de 2017, publicada no
 
 **Parágrafo único.** Os Secretários de Estado deverão, no ato da posse e anualmente, dia 10 de agosto de 2017, do DJE e no DOU). fazer declaração pública de seus bens, dos bens de seus cônjuges e dos descen-
 
@@ -2087,7 +2087,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 2º** As mesmas condições e vedações previstas no caput deste I – Tribunal de Justiça; artigo aplicam-se à nomeação para os cargos de Secretário Adjunto
 
-II – Conselho de Justiça Estadual;41 e de outras autoridades que detenham, nos termos da lei, atribui- ções equiparadas ao de Secretário de Estado ou ao de Secretário II – (revogado). Adjunto. (Revogado pela Emenda Constitucional nº 63, de 2 de julho de 2009). (Inserido pela Emenda Constitucional nº 74, de 19 de abril de 2012). III – Tribunais de Alçada;
+II – Conselho de Justiça Estadual;41 e de outras autoridades que detenham, nos termos da lei, atribuições equiparadas ao de Secretário de Estado ou ao de Secretário II – (revogado). Adjunto. (Revogado pela Emenda Constitucional nº 63, de 2 de julho de 2009). (Inserido pela Emenda Constitucional nº 74, de 19 de abril de 2012). III – Tribunais de Alçada;
 
 **Art. 93.** Compete aos Secretários de Estado, além das atribuições III – (revogado). que lhes sejam conferidas por lei: (Revogado pela Emenda Constitucional nº 63, de 02 de julho de 2009).
 
@@ -2109,9 +2109,9 @@ V – comparecer à Assembleia Legislativa ou perante as suas comis- IX – (rev
 
 X – Juizados de Paz; e
 
-VI – prestar informações que lhes sejam solicitadas pelo Legisla- tivo no prazo de trinta dias, implicando o não atendimento ou a XI – Outros órgãos criados por lei. prestação de informações falsas em crime de responsabilidade; e
+VI – prestar informações que lhes sejam solicitadas pelo Legislativo no prazo de trinta dias, implicando o não atendimento ou a XI – Outros órgãos criados por lei. prestação de informações falsas em crime de responsabilidade; e
 
-**Art. 95.** Os órgãos judiciários são independentes em seus desempenhos, obser- vado o sistema de relações entre os poderes que norteiam a ordem política.
+**Art. 95.** Os órgãos judiciários são independentes em seus desempenhos, observado o sistema de relações entre os poderes que norteiam a ordem política.
 
 VII – praticar atos decorrentes de delegação do Governador.
 
@@ -2139,7 +2139,7 @@ a) obrigatoriedade da promoção do juiz que figurar por três juízes da mesma 
 
 b) preexistência de dois anos de exercício na respectiva entrância IV – publicação de edital de remoção ou promoção no prazo de e integração do juiz na primeira quinta parte da lista de antigui- dez dias, contado da data de vacância do cargo a ser preenchido; dade desta, salvo inexistindo quem, dentre os que disponham desses requisitos, aceite o lugar vago, caso em que concorrerão os V – o acesso aos tribunais de segundo grau far-se-á por antiguidade e mere- integrantes da segunda quinta parte, e assim sucessivamente;42 cimento, alternadamente, apurados na última entrância ou nos Tribunais de Alçada, quando se tratar de promoção para o Tribunal de Justiça, de acordo
 
-c) a aferição do merecimento pelos critérios de presteza e segurança no exercício com o inciso II e a classe de origem; da jurisdição, através de métodos definidos em lei, e pela frequência e aprovei- tamento em cursos de aperfeiçoamento mantidos pelo próprio Poder Judiciário; V – o acesso aos tribunais de segundo grau far-se-á por antigui-
+c) a aferição do merecimento pelos critérios de presteza e segurança no exercício com o inciso II e a classe de origem; da jurisdição, através de métodos definidos em lei, e pela frequência e aproveitamento em cursos de aperfeiçoamento mantidos pelo próprio Poder Judiciário; V – o acesso aos tribunais de segundo grau far-se-á por antigui-
 
 c) a aferição do merecimento conforme o desempenho e pelos dade e merecimento, alternadamente, apurados na última ou critérios de produtividade e presteza no exercício da jurisdição, única entrância; bem como pela frequência e aproveitamento em cursos oficiais (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009). ou reconhecidos de aperfeiçoamento. VI – frequência e aproveitamento em curso de preparação da Escola de Magis- (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009). tratura, como requisito para ingresso na carreira;
 
@@ -2177,7 +2177,7 @@ X – o ato de remoção, disponibilidade e aposentadoria do magis- (Inserido pe
 
 XI – todos os julgamentos dos órgãos do Poder Judiciário serão públicos, e XX – previsão de cursos oficiais de preparação, aperfeiçoamento fundamentadas todas as decisões, sob pena de nulidade, podendo a lei, se o e promoção de magistrados, constituindo etapa obrigatória do interesse público exigir, limitar a presença, em determinados atos, às próprias processo de vitaliciamento a participação em curso oficial ou partes e a seus advogados, ou somente a estes; reconhecido por escola nacional de formação e aperfeiçoamento
 
-XI – todos os julgamentos dos órgãos judiciários serão públicos e de magistrados; fundamentadas as suas decisões, sob pena de nulidade, podendo (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). a lei limitar a presença, em determinados atos, às próprias par- tes e a seus advogados, ou somente a estes, nos casos em que a XXI – será assegurada a permanência ininterrupta de juízes nas preservação do direito à intimidade do interessado no sigilo não comarcas de mais de uma vara, fora do funcionamento externo prejudique o interesse público à informação; do foro, devendo o Tribunal organizar e manter atualizado o sis- tema rotativo de plantão aos sábados, domingos e feriados para (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009). conhecimento, com a devida presteza, de habeas corpus, mandado
+XI – todos os julgamentos dos órgãos judiciários serão públicos e de magistrados; fundamentadas as suas decisões, sob pena de nulidade, podendo (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). a lei limitar a presença, em determinados atos, às próprias partes e a seus advogados, ou somente a estes, nos casos em que a XXI – será assegurada a permanência ininterrupta de juízes nas preservação do direito à intimidade do interessado no sigilo não comarcas de mais de uma vara, fora do funcionamento externo prejudique o interesse público à informação; do foro, devendo o Tribunal organizar e manter atualizado o sistema rotativo de plantão aos sábados, domingos e feriados para (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009). conhecimento, com a devida presteza, de habeas corpus, mandado
 
 XII – as decisões administrativas dos órgãos judiciários serão motivadas, inclu- de segurança e outras medidas judiciais de urgência. sive as relativas a avaliações de estágio probatório, promoções e remoções de juízes, sendo as medidas disciplinares tomadas pelo voto da maioria absoluta (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). de seus membros; § 1º Os meses de janeiro e julho serão reservados às férias forenses, asseguran-
 
@@ -2319,7 +2319,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 1º** Um quinto do Tribunal de Justiça será composto de membros VI – solicitar, quando cabível, a intervenção federal no Estado, nas do Ministério Público com mais de dez anos de carreira, e de advo- hipóteses de sua competência; gados de notório saber jurídico e de reputação ilibada, com mais de dez anos de efetiva atividade profissional, indicados em lista VII – processar e julgar, originariamente: sêxtupla pelos órgãos de representação das respectivas classes.
 
-a) nos crimes comuns e de responsabilidade, o Vice-Governador, Deputados (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). Estaduais, Juízes Estaduais, membros do Ministério Público e Prefeitos, res- salvada a competência da Justiça Eleitoral;
+a) nos crimes comuns e de responsabilidade, o Vice-Governador, Deputados (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). Estaduais, Juízes Estaduais, membros do Ministério Público e Prefeitos, ressalvada a competência da Justiça Eleitoral;
 
 **§ 2º** Recebidas as indicações, o Tribunal formará lista tríplice, enviando-a ao Poder Executivo que, nos vinte dias subsequentes, a) nos crimes comuns e de responsabilidade, o Vice-Governador, os Deputados nomeará um dos seus integrantes. Estaduais, os Juízes Estaduais, os membros do Ministério Público, os Prefeitos, o Comandante Geral da Polícia Militar e o Comandante Geral do Corpo de (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). Bombeiros Militar, ressalvada a competência da Justiça Eleitoral; (Redação
 
@@ -2339,7 +2339,7 @@ c) a criação e a extinção de cargos e a fixação de subsídios de do Estado
 
 d) a alteração, mediante lei, da organização e da divisão judiciária. do Procurador-Geral do Estado, do Chefe da Casa Militar, do Chefe do Gabinete
 
-d) dispor sobre a regulamentação e remuneração dos juízes de do Governador, do Comandante-Geral da Polícia Militar, do Comandante Geral paz e dos serviços auxiliares; do Corpo de Bombeiros Militar e de quaisquer outras autoridades a estes equi- paradas, na forma da Lei. (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009).
+d) dispor sobre a regulamentação e remuneração dos juízes de do Governador, do Comandante-Geral da Polícia Militar, do Comandante Geral paz e dos serviços auxiliares; do Corpo de Bombeiros Militar e de quaisquer outras autoridades a estes equiparadas, na forma da Lei. (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009).
 
 b) os mandados de segurança e os habeas data contra atos do Governador do
 
@@ -2483,7 +2483,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **Art. 121.** O juiz de direito é titular de comarca, de vara ou membro de Tribunal
 
-**Art. 116.** Em primeiro grau de jurisdição, a carreira da magistratura compreen- de Alçada. derá quatro entrâncias.
+**Art. 116.** Em primeiro grau de jurisdição, a carreira da magistratura compreende Alçada. derá quatro entrâncias.
 
 **Art. 121.** (Revogado).
 
@@ -2497,7 +2497,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **Art. 118.** Para conhecer e julgar conflitos fundiários, o Tribunal de Justiça, por de Justiça a avaliação do desempenho e integração vocacional, ato de seu Presidente, designará juízes de entrância especial, atribuindo-lhes com base no acompanhamento de suas atividades judicantes e competência exclusiva para questões agrárias. do decoro funcional exigido, quando será emitido ato declaratório
 
-**Art. 118.** Para conhecer e julgar conflitos fundiários, o Tribunal de vitaliciedade na categoria de juiz de direito. de Justiça, por ato de seu Presidente, designará juízes de entrân- cia final, atribuindo-lhes competência exclusiva para questões Seção VII agrárias. Da Justiça Militar (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009).
+**Art. 118.** Para conhecer e julgar conflitos fundiários, o Tribunal de vitaliciedade na categoria de juiz de direito. de Justiça, por ato de seu Presidente, designará juízes de entrância final, atribuindo-lhes competência exclusiva para questões Seção VII agrárias. Da Justiça Militar (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009).
 
 **Art. 123.** A Justiça Militar é competente para processo e julgamento
 
@@ -2509,7 +2509,7 @@ I – em primeiro grau, da Auditoria e Conselho de Justiça Militar; e (Redaçã
 
 **§ 2º** Sempre que entender necessário à eficiente prestação da II – em segundo grau, pelo Tribunal de Justiça, ao qual cabe decidir tutela jurisdicional, o juiz irá ao local do litígio. sobre a privação do posto e patente dos oficiais, sobre a perda da graduação de praças de ambas as corporações militares.
 
-**Art. 119.** O Tribunal de Justiça designará juiz de entrância especial, com com- petência exclusiva para conhecer e julgar danos e crimes ecológicos, lesivos ao meio ambiente. Seção VIII Dos Juízes Especiais
+**Art. 119.** O Tribunal de Justiça designará juiz de entrância especial, com competência exclusiva para conhecer e julgar danos e crimes ecológicos, lesivos ao meio ambiente. Seção VIII Dos Juízes Especiais
 
 **Art. 119.** O Tribunal de Justiça designará juiz de entrância final, com competência exclusiva para conhecer e julgar danos e crimes Art. 124. Os Juizados Especiais serão providos por juízes togados, ecológicos, lesivos ao meio ambiente. ou togados e leigos, para atividade de conciliação, julgamento e execução de causas cíveis de menor complexidade e infrações
 
@@ -2521,7 +2521,7 @@ penais de maior potencial ofensivo, mediante procedimento oral V – o Prefeito,
 
 VII – o Conselho Estadual da Ordem dos Advogados do Brasil; e
 
-**Parágrafo único.** A Lei da Organização e Divisão Judiciária dis- porá sobre as suas competências, prevendo os recursos de seus VIII – organização sindical ou entidade de classe de âmbito esta- julgados.59 dual ou intermunicipal. (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009).
+**Parágrafo único.** A Lei da Organização e Divisão Judiciária disporá sobre as suas competências, prevendo os recursos de seus VIII – organização sindical ou entidade de classe de âmbito esta- julgados.59 dual ou intermunicipal. (Redação dada pela Emenda Constitucional nº 63, de 02 de julho de 2009).
 
 **§ 1º** Quando o Tribunal de Justiça apreciar a inconstitucionalidade,
 
@@ -2533,7 +2533,7 @@ VII – o Conselho Estadual da Ordem dos Advogados do Brasil; e
 
 ##### Seção X Câmara Municipal para a suspensão da execução, no todo ou em Dos Juizados de Paz parte, da norma impugnada.
 
-**Art. 126.** A Justiça de Paz, remunerada, será composta de cidadãos § 4º Os legitimados referidos nos incisos I, II, III, IV, VI (parte inicial), eleitos pelo voto direto, universal e secreto, com mandato de VII e VIII poderão propor ação declaratória de constitucionalidade, quatro anos e competência para celebrar casamentos, verificar de lei ou ato normativo estadual em face desta Constituição. de ofício ou em face de impugnação apresentada o processo (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). de habilitação, exercer atribuições conciliatórias e outras, sem caráter jurisdicional, conforme dispuser a Lei da Organização e Art. 128. Somente pelo voto da maioria absoluta de seus membros, os Divisão Judiciária. Tribunais poderão declarar a inconstitucionalidade de lei ou ato nor- mativo estadual ou municipal, incidentalmente ou em ação direta.
+**Art. 126.** A Justiça de Paz, remunerada, será composta de cidadãos § 4º Os legitimados referidos nos incisos I, II, III, IV, VI (parte inicial), eleitos pelo voto direto, universal e secreto, com mandato de VII e VIII poderão propor ação declaratória de constitucionalidade, quatro anos e competência para celebrar casamentos, verificar de lei ou ato normativo estadual em face desta Constituição. de ofício ou em face de impugnação apresentada o processo (Inserido pela Emenda Constitucional nº 63, de 02 de julho de 2009). de habilitação, exercer atribuições conciliatórias e outras, sem caráter jurisdicional, conforme dispuser a Lei da Organização e Art. 128. Somente pelo voto da maioria absoluta de seus membros, os Divisão Judiciária. Tribunais poderão declarar a inconstitucionalidade de lei ou ato normativo estadual ou municipal, incidentalmente ou em ação direta.
 
 ##### Seção XI Do Controle Direto de Inconstitucionalidade Parágrafo único. As decisões definitivas de mérito, proferidas pelo Tribunal de Justiça, nas ações diretas de inconstitucionalidade e
 
@@ -2577,7 +2577,7 @@ VIII – exercer a fiscalização dos estabelecimentos prisionais e dos (Inserid
 
 ### TÍTULO VI de deficiência; DAS ATIVIDADES ESSENCIAIS DOS PODERES ESTADUAIS
 
-IX – exercer outras funções que forem conferidas por lei, compa- tíveis com as suas responsabilidades institucionais, sendo-lhe
+IX – exercer outras funções que forem conferidas por lei, compatíveis com as suas responsabilidades institucionais, sendo-lhe
 
 #### CAPÍTULO I vedada a representação judicial e a consultoria jurídica de órgãos DO MINISTÉRIO PÚBLICO e entidades públicas.63
 
@@ -2593,7 +2593,7 @@ II – os Procuradores de Justiça;
 
 76 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
-III – o Conselho Superior do Ministério Público; Art. 132. O Conselho Superior do Ministério Público, sob a pre- sidência do Procurador-Geral de Justiça, exercerá o controle (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). hierárquico de ordem administrativa e disciplinar sobre todos
+III – o Conselho Superior do Ministério Público; Art. 132. O Conselho Superior do Ministério Público, sob a presidência do Procurador-Geral de Justiça, exercerá o controle (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). hierárquico de ordem administrativa e disciplinar sobre todos
 
 IV – os Curadores Especiais. os membros da instituição e será constituído por membros do Ministério Público, observados os limites e as condições previstos
 
@@ -2607,7 +2607,7 @@ II – do consumidor;
 
 **§ 1º** O Ministério Público tem por chefe o Procurador-Geral da Justiça, nomeado pelo Governador, após aprovação da Assembleia Legislativa, dentre os inte- III – dos grupos socialmente discriminados; grantes da carreira em atividade, maiores de trinta e cinco anos, indicados em lista tríplice, mediante escrutínio secreto pelos membros, em atividade, da IV – de acidentes do trabalho; e instituição, para mandato de dois anos, permitida uma recondução, observado o mesmo processo. V – de ausentes e incapazes.
 
-**§ 1º** O Ministério Público tem por Chefe o Procurador-Geral de Jus- tiça, nomeado pelo Governador do Estado, dentre integrantes da § 1º A essas curadorias devem ser submetidas as comunicações carreira, maiores de trinta e cinco anos, indicados em lista tríplice, relativas a violações a direitos e desrespeitos às leis que tutelam mediante escrutínio secreto pelos membros, em atividade, da seus interesses, cabendo-lhes efetuar as diligências que se façam instituição, para mandato de dois anos, permitida uma recondução. necessárias para obtenção de adequados elementos de instrução e promover compatíveis medidas de proteção jurídica. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**§ 1º** O Ministério Público tem por Chefe o Procurador-Geral de Justiça, nomeado pelo Governador do Estado, dentre integrantes da § 1º A essas curadorias devem ser submetidas as comunicações carreira, maiores de trinta e cinco anos, indicados em lista tríplice, relativas a violações a direitos e desrespeitos às leis que tutelam mediante escrutínio secreto pelos membros, em atividade, da seus interesses, cabendo-lhes efetuar as diligências que se façam instituição, para mandato de dois anos, permitida uma recondução. necessárias para obtenção de adequados elementos de instrução e promover compatíveis medidas de proteção jurídica. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 **§ 2º** Recebida a lista tríplice, o Governador do Estado, nos vinte dias subsequentes, § 2º Qualquer autoridade pública que tiver conhecimento de ato nomeará um dos seus integrantes e lhe dará posse. que exija a intervenção de curadores é obrigada a fazer o devido
 
@@ -2633,9 +2633,9 @@ III – editar atos de aposentadoria, exoneração, demissão e outros Art. 138.
 
 IV – editar atos, para, na forma da lei, organizar a secretaria e os jurídica e observando-se, nas nomeações, a ordem de classificação. serviços auxiliares da Procuradoria-Geral da Justiça. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
-**Art. 136.** O Ministério Público elaborará a sua proposta orçamen- Art. 139. O acesso na carreira dar-se-á sempre, alternadamente, por mereci- tária dentro dos limites estabelecidos pela Lei de Diretrizes Orça- mento e antiguidade. mentárias, sendo-lhe repassados os recursos correspondentes às Art. 139. A promoção na carreira do Ministério Público dar-se á de suas dotações até o dia vinte de cada mês.67 entrância para entrância ou classe, alternadamente, por antigui- dade e merecimento, aplicando-se, no que couber, o disposto no
+**Art. 136.** O Ministério Público elaborará a sua proposta orçamen- Art. 139. O acesso na carreira dar-se-á sempre, alternadamente, por mereci- tária dentro dos limites estabelecidos pela Lei de Diretrizes Orçamento e antiguidade. mentárias, sendo-lhe repassados os recursos correspondentes às Art. 139. A promoção na carreira do Ministério Público dar-se á de suas dotações até o dia vinte de cada mês.67 entrância para entrância ou classe, alternadamente, por antiguidade e merecimento, aplicando-se, no que couber, o disposto no
 
-**§ 1º** Se o Ministério Público não encaminhar a respectiva proposta art. 93 da Constituição Federal. orçamentária dentro do prazo estabelecido na Lei de Diretrizes (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). Orçamentárias, o Poder Executivo considerará, para fins de con- solidação da proposta orçamentária anual, os valores aprovados Art. 140. Os vencimentos dos membros do Ministério Público serão fixados por lei, na lei orçamentária vigente, ajustados de acordo com os limites com diferença não superior a dez por cento de uma para outra entrância ou classe. estipulados na forma prevista no caput. Art. 140. Os subsídios dos membros do Ministério Público serão fixados por lei, não podendo a diferença entre uma e outra ser (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). superior a dez por cento ou inferior a cinco por cento de uma para
+**§ 1º** Se o Ministério Público não encaminhar a respectiva proposta art. 93 da Constituição Federal. orçamentária dentro do prazo estabelecido na Lei de Diretrizes (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). Orçamentárias, o Poder Executivo considerará, para fins de consolidação da proposta orçamentária anual, os valores aprovados Art. 140. Os vencimentos dos membros do Ministério Público serão fixados por lei, na lei orçamentária vigente, ajustados de acordo com os limites com diferença não superior a dez por cento de uma para outra entrância ou classe. estipulados na forma prevista no caput. Art. 140. Os subsídios dos membros do Ministério Público serão fixados por lei, não podendo a diferença entre uma e outra ser (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). superior a dez por cento ou inferior a cinco por cento de uma para
 
 **§ 2º** Se a proposta orçamentária, de que trata este artigo, for enca- outra entrância ou classe. minhada em desacordo com os limites estipulados na forma do (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). caput, o Poder Executivo procederá aos ajustes necessários, para fins de consolidação da proposta orçamentária anual. Parágrafo único. Os vencimentos do Procurador-Geral de Justiça não poderão ser inferiores aos atribuídos ao cargo de Desembargador-Presidente do Tribunal de (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). Justiça e servirão de teto como remuneração para os cargos do Ministério Público
 
@@ -2703,7 +2703,7 @@ Lei Complementar n° 20, de 29 de junho de 2000; e Lei Complementar n° 27 de 17
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 79
 
-**Art. 147.** A Defensoria Pública é organizada em carreira, com VI – atuar como curador especial, previsto em lei; ingresso de seus integrantes na classe inicial, mediante concurso público de provas e títulos, chefiada pelo Defensor-Geral nomeado VII – atuar junto aos estabelecimentos policiais e penitenciários, pelo Governador do Estado, entre os membros da instituição, visando a assegurar à pessoa, sob qualquer circunstância, o exer- maiores de trinta anos e com mais de dez anos de efetivo exer- cício dos direitos e garantias individuais; cício, escolhido em lista tríplice pelos integrantes da carreira, e previamente aprovado o nome pela Assembleia Legislativa, com VIII – assegurar aos seus assistidos, em processo judicial ou admi- o mandato de dois anos, permitida uma recondução.73 nistrativo, e aos acusados em geral, o contraditório e ampla defesa, com os recursos de meios a ela inerentes.
+**Art. 147.** A Defensoria Pública é organizada em carreira, com VI – atuar como curador especial, previsto em lei; ingresso de seus integrantes na classe inicial, mediante concurso público de provas e títulos, chefiada pelo Defensor-Geral nomeado VII – atuar junto aos estabelecimentos policiais e penitenciários, pelo Governador do Estado, entre os membros da instituição, visando a assegurar à pessoa, sob qualquer circunstância, o exer- maiores de trinta anos e com mais de dez anos de efetivo exercício dos direitos e garantias individuais; cício, escolhido em lista tríplice pelos integrantes da carreira, e previamente aprovado o nome pela Assembleia Legislativa, com VIII – assegurar aos seus assistidos, em processo judicial ou admi- o mandato de dois anos, permitida uma recondução.73 nistrativo, e aos acusados em geral, o contraditório e ampla defesa, com os recursos de meios a ela inerentes.
 
 **§ 1º** São aplicáveis aos Defensores Públicos o regime de garantias, vencimentos, vantagens e impedimentos do Ministério Público e da Procuradoria-Geral do Estado.
 
@@ -2769,7 +2769,7 @@ VIII – exercer outras competências decorrentes de sua autonomia (Redação da
 
 **§ 2º** O Defensor Público-Geral poderá, justificadamente, solicitar créditos suplementares e especiais ao Chefe do Poder Executivo. § 2º Lei Orgânica, de natureza complementar, disporá sobre a Procuradoria Geral do Estado, disciplinará suas competências e (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). o funcionamento dos órgãos que a integram, regionalizando sua
 
-**§ 3º** Cabe à Lei Complementar organizar a Defensoria Pública, atuação, bem como estabelecerá o regime jurídico dos integrantes dispondo sobre sua competência, estrutura e funcionamento, bem da carreira de Procurador do Estado.78 como sobre a carreira de seus membros, observando as normas (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). previstas na legislação federal e nesta Constituição, respeitada, obrigatoriamente, sua competência para: Art. 151. Compete, privativamente, à Procuradoria Geral do Estado: (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). I – representar judicial e extrajudicialmente o Estado, em defesa de seu patri- mônio e da Fazenda Pública, observadas as competências das procuradorias
+**§ 3º** Cabe à Lei Complementar organizar a Defensoria Pública, atuação, bem como estabelecerá o regime jurídico dos integrantes dispondo sobre sua competência, estrutura e funcionamento, bem da carreira de Procurador do Estado.78 como sobre a carreira de seus membros, observando as normas (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). previstas na legislação federal e nesta Constituição, respeitada, obrigatoriamente, sua competência para: Art. 151. Compete, privativamente, à Procuradoria Geral do Estado: (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). I – representar judicial e extrajudicialmente o Estado, em defesa de seu patrimônio e da Fazenda Pública, observadas as competências das procuradorias
 
 I – praticar atos e decidir sobre a situação funcional dos membros autárquicas; da carreira e dos serviços auxiliares que serão organizados em quadros próprios. I – representar judicial e extrajudicialmente o Estado, em defesa de seu patrimônio e da Fazenda Pública, observadas as competências (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -2831,11 +2831,11 @@ VII – exercer outras funções que lhe forem conferidas por lei, com- ( Trecho
 
 **§ 3º** O ingresso na carreira far-se-á mediante concurso público de (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). provas e títulos, nos termos definidos na lei complementar de que
 
-**§ 3º** O Procurador do Estado, no exercício das funções do seu cargo, trata o § 1º deste artigo. goza de independência e das prerrogativas inerentes à atividade (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) advocatícia, cabendo-lhe, ainda, a faculdade de requisitar infor- mações escritas, exames e diligências que julgar necessárias ao § 4º Os integrantes da Administração Fazendária deverão enviar, desempenho de suas atividades, além do auxílio da força policial anualmente, declaração de seus bens, dos bens de seus cônjuges e a instauração de procedimentos policiais para apuração das e dos descendentes até primeiro grau ou por adoção, à unidade infrações penais praticadas contra bens, serviços ou interesses de gestão de pessoas competente, que adotará as providências do Estado. cabíveis em caso de suspeita de enriquecimento ilícito ou outras irregularidades. (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014)
+**§ 3º** O Procurador do Estado, no exercício das funções do seu cargo, trata o § 1º deste artigo. goza de independência e das prerrogativas inerentes à atividade (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) advocatícia, cabendo-lhe, ainda, a faculdade de requisitar informações escritas, exames e diligências que julgar necessárias ao § 4º Os integrantes da Administração Fazendária deverão enviar, desempenho de suas atividades, além do auxílio da força policial anualmente, declaração de seus bens, dos bens de seus cônjuges e a instauração de procedimentos policiais para apuração das e dos descendentes até primeiro grau ou por adoção, à unidade infrações penais praticadas contra bens, serviços ou interesses de gestão de pessoas competente, que adotará as providências do Estado. cabíveis em caso de suspeita de enriquecimento ilícito ou outras irregularidades. (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014)
 
-CAPÍTULO III - A DA ADMINISTRAÇÃO FAZENDÁRIA § 5º Compete exclusivamente aos integrantes da Administração (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) Fazendária, o lançamento do crédito tributário, nos termos defi- nidos na lei de que trata o § 1º do art. 153-A.
+CAPÍTULO III - A DA ADMINISTRAÇÃO FAZENDÁRIA § 5º Compete exclusivamente aos integrantes da Administração (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) Fazendária, o lançamento do crédito tributário, nos termos definidos na lei de que trata o § 1º do art. 153-A.
 
-**Art.153-A.** A Administração Fazendária é instituição permanente, (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014). essencial ao funcionamento do Estado, competindo-lhe a gestão tributária e das finanças estaduais, com dotação orçamentária pró- pria, assegurada autonomia administrativa, funcional e financeira, CAPÍTULO IV nos termos, limites e condições estabelecidos na lei complementar DA ADMINISTRAÇÃO PÚBLICA de que trata o § 1º deste artigo, sendo ainda observado: (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) Seção I Disposições Gerais
+**Art.153-A.** A Administração Fazendária é instituição permanente, (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014). essencial ao funcionamento do Estado, competindo-lhe a gestão tributária e das finanças estaduais, com dotação orçamentária própria, assegurada autonomia administrativa, funcional e financeira, CAPÍTULO IV nos termos, limites e condições estabelecidos na lei complementar DA ADMINISTRAÇÃO PÚBLICA de que trata o § 1º deste artigo, sendo ainda observado: (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) Seção I Disposições Gerais
 
 I – precedência sobre os demais setores administrativos, na forma da lei; Art. 154. A administração pública direta, indireta e fundacional de qualquer dos Poderes do Estado do Ceará obedecerá aos princípios da legalidade, da (Inserido pela Emenda Constitucional nº 81, de 28 de agosto de 2014) impessoalidade, da moralidade, da publicidade e ao seguinte:
 
@@ -2859,7 +2859,7 @@ IX – a remuneração e o subsídio dos ocupantes de cargos, funções e empreg
 
 III – o prazo de validade do concurso público será de até dois anos, públicos da administração direta, autárquica e fundacional, dos membros do prorrogável, uma vez, por igual período; Executivo, Legislativo e Judiciário, dos detentores de mandato eletivo e dos demais agentes políticos e os proventos, pensões ou outra espécie remunera-
 
-IV – durante o prazo improrrogável, previsto no edital de convoca- tória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ção, aquele aprovado em concurso público de provas ou de provas ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em e títulos será convocado com prioridade sobre novos concursados espécie, do Governador do Estado no âmbito do Poder Executivo, o subsídio dos para assumir cargo ou emprego, objeto do concurso; Deputados Estaduais no âmbito do Poder Legislativo e o subsídio dos Desem- bargadores do Tribunal de Justiça do Estado, limitado a noventa inteiros e vinte
+IV – durante o prazo improrrogável, previsto no edital de convocatória, percebidos cumulativamente ou não, incluídas as vantagens pessoais ção, aquele aprovado em concurso público de provas ou de provas ou de qualquer outra natureza, não poderão exceder o subsídio mensal, em e títulos será convocado com prioridade sobre novos concursados espécie, do Governador do Estado no âmbito do Poder Executivo, o subsídio dos para assumir cargo ou emprego, objeto do concurso; Deputados Estaduais no âmbito do Poder Legislativo e o subsídio dos Desembargadores do Tribunal de Justiça do Estado, limitado a noventa inteiros e vinte
 
 V – os cargos em comissão e as funções de confiança serão exercidos, preferen- e cinco centésimos por cento do subsídio mensal, em espécie, dos Ministros do cialmente, por servidores ocupantes de cargo de carreira técnica ou profissional, Supremo Tribunal Federal, no âmbito do Poder Judiciário, aplicável este limite nos casos e condições previstos em lei; aos membros do Ministério Público, aos Procuradores e aos Defensores Públicos;
 
@@ -2955,7 +2955,7 @@ lei própria. por adoção, aos seus superiores, que adotarão as providências 
 
 **§ 3º** Os atos de improbidade administrativa importarão na sus- Diário Oficial do Estado e postas à disposição de qualquer interessado, mediante pensão dos direitos políticos, na perda da função pública, na
 
-86 Ver ADI n° 145-1 no Anexo II. 87 Arguida a inconstitucionalidade na redação dada pela Emenda Constitucional n° 21, de 14 de dezembro de 1995. Contudo, consi- derada prejudicada por decisão monocrática em 26 de junho de 1999. Publicada no DJE de 02 de agosto de 1999. Ver integralidade da decisão na ADI nº 1443-9 no Anexo II. 88 Arguida a inconstitucionalidade na redação dada pela Emenda Constitucional n° 21, de 14 de dezembro de 1995. Contudo, consi- derada prejudicada por decisão monocrática em 26 de junho de 1999. Publicada no DJ de 02 de agosto de 1999. Ver integralidade da decisão na ADI nº 1443-9 no Anexo I.
+86 Ver ADI n° 145-1 no Anexo II. 87 Arguida a inconstitucionalidade na redação dada pela Emenda Constitucional n° 21, de 14 de dezembro de 1995. Contudo, considerada prejudicada por decisão monocrática em 26 de junho de 1999. Publicada no DJE de 02 de agosto de 1999. Ver integralidade da decisão na ADI nº 1443-9 no Anexo II. 88 Arguida a inconstitucionalidade na redação dada pela Emenda Constitucional n° 21, de 14 de dezembro de 1995. Contudo, considerada prejudicada por decisão monocrática em 26 de junho de 1999. Publicada no DJ de 02 de agosto de 1999. Ver integralidade da decisão na ADI nº 1443-9 no Anexo I.
 
 86 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
@@ -2967,7 +2967,7 @@ requerimento devidamente justificado. (Inserido pela Emenda Constitucional prazo
 
 **§ 10.** Nas hipóteses do inciso XIV deste artigo, quando se tratar de contratos de Contratos Temporários de Professores, ocorrendo paralisa- temporários de professores, ocorrendo paralisações ou força maior, devidamente ções ou força maior, devidamente justificadas, que suspendam justificadas, que suspendam o calendário acadêmico ou escolar, impedindo o o calendário acadêmico ou escolar, impedindo o cumprimento cumprimento da carga horária do semestre dentro do prazo de contratação, os da carga horária do semestre dentro do prazo de contratação, os respectivos Professores Substitutos poderão ter seus contratos prorrogados no respectivos Professores Substitutos poderão ter seus contratos limite necessário da reposição das aulas, sem criação de qualquer vínculo, e prorrogados no limite necessário da reposição das aulas, sem no caso dos temporários da área de defesa agropecuária os contratos poderão criação de qualquer vínculo; no caso dos temporários da área de ser prorrogados por mais doze meses, contados do prazo final da primeira defesa agropecuária, do sistema socioeducativo, de arquitetura, prorrogação. (Inserido pela Emenda Constitucional nº 60, de 08 de julho de 2008). de engenharia, de cargos técnicos inerentes a essas áreas bem
 
-**§ 10.** Nas hipóteses do inciso XIV deste artigo, quando se tratar de contratos como de cargos cujo desempenho esteja relacionado a projetos temporários de professores, ocorrendo paralisações ou força maior, devidamente estaduais de habitação, de desenvolvimento urbano, os contratos justificadas, que suspendam o calendário acadêmico ou escolar, impedindo o poderão ser prorrogados por mais 12 (doze) meses, contados do cumprimento da carga horária do semestre dentro do prazo de contratação, os prazo final da primeira prorrogação; nos demais casos, poderão respectivos Professores Substitutos poderão ter seus contratos prorrogados no ser prorrogados por mais 120 (cento e vinte) dias, contados do limite necessário da reposição das aulas, sem criação de qualquer vínculo, no prazo final da primeira prorrogação, quando já autorizada nova caso dos temporários da área de defesa agropecuária os contratos poderão contratação temporária por lei específica ou quando já autorizado ser prorrogados por mais doze meses, contados do prazo final da primeira concurso público para provimento de cargo efetivo.” prorrogação, e nos demais casos, poderão ser prorrogados por mais cento e (Redação dada pela Emenda Constitucional nº 96, de 03 de outubro de 2019). vinte dias contados do prazo final da primeira prorrogação, quando já autori- zada nova contratação temporária por lei específica ou quando já autorizado § 11. A não observância do disposto nos incisos II e III implicará concurso público para provimento de cargo efetivo. (Redação dada pela Emenda a nulidade do ato e a punição da autoridade responsável, na Constitucional nº 78, de 17 de outubro de 2013). forma da lei;
+**§ 10.** Nas hipóteses do inciso XIV deste artigo, quando se tratar de contratos como de cargos cujo desempenho esteja relacionado a projetos temporários de professores, ocorrendo paralisações ou força maior, devidamente estaduais de habitação, de desenvolvimento urbano, os contratos justificadas, que suspendam o calendário acadêmico ou escolar, impedindo o poderão ser prorrogados por mais 12 (doze) meses, contados do cumprimento da carga horária do semestre dentro do prazo de contratação, os prazo final da primeira prorrogação; nos demais casos, poderão respectivos Professores Substitutos poderão ter seus contratos prorrogados no ser prorrogados por mais 120 (cento e vinte) dias, contados do limite necessário da reposição das aulas, sem criação de qualquer vínculo, no prazo final da primeira prorrogação, quando já autorizada nova caso dos temporários da área de defesa agropecuária os contratos poderão contratação temporária por lei específica ou quando já autorizado ser prorrogados por mais doze meses, contados do prazo final da primeira concurso público para provimento de cargo efetivo.” prorrogação, e nos demais casos, poderão ser prorrogados por mais cento e (Redação dada pela Emenda Constitucional nº 96, de 03 de outubro de 2019). vinte dias contados do prazo final da primeira prorrogação, quando já autorizada nova contratação temporária por lei específica ou quando já autorizado § 11. A não observância do disposto nos incisos II e III implicará concurso público para provimento de cargo efetivo. (Redação dada pela Emenda a nulidade do ato e a punição da autoridade responsável, na Constitucional nº 78, de 17 de outubro de 2013). forma da lei;
 
 **§ 10.** Nas hipóteses do inciso XIV deste artigo, quando se tratar de contratos (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). temporários de professores, ocorrendo paralisações ou força maior, devidamente justificadas, que suspendam o calendário acadêmico ou escolar, impedindo o § 12. A publicidade dos atos, programas, obras, serviços e campa- cumprimento da carga horária do semestre dentro do prazo de contratação, nhas dos órgãos públicos deverão ter caráter educativo, informativo os respectivos Professores Substitutos poderão ter seus contratos prorrogados ou de orientação social, dela não podendo constar nomes, símbolos no limite necessário da reposição das aulas, sem criação de qualquer vínculo; ou imagens que caracterizem promoção pessoal de autoridades, no caso dos temporários da área de defesa agropecuária, bem como das de de servidores públicos. arquitetura, engenharia e cargos técnicos inerentes a essas áreas, os contratos (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). poderão ser prorrogados por mais doze meses, contados do prazo final da primeira prorrogação; nos demais casos, poderão ser prorrogados por mais § 13. A lei disciplinará as formas de participação do usuário na cento e vinte dias contados do prazo final da primeira prorrogação, quando administração pública direta e indireta, regulando especialmente: já autorizada nova contratação temporária por lei específica ou quando já (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). autorizado concurso público para provimento de cargo efetivo. (Redação dada pela Emenda Constitucional nº 86, de 16 de fevereiro de 2016). I – as reclamações relativas à prestação dos serviços públicos em geral, asseguradas a manutenção de serviços de atendimento ao
 
@@ -2999,7 +2999,7 @@ II – (Declarado inconstitucional, em controle concentrado, pelo do Estado do C
 
 **Parágrafo único.** As pessoas responsáveis pela prestação dos
 
-**Art. 155.** Fica assegurada a maiores de dezesseis anos a participação serviços públicos, sempre que solicitadas por órgãos públicos, nos concursos públicos para ingresso nos serviços da administração sindicatos ou associações de usuários, prestarão, no prazo definido direta e indireta. em lei, informações detalhadas sobre planos, projetos, investi- mentos, custos, desempenhos e demais aspectos pertinentes à
+**Art. 155.** Fica assegurada a maiores de dezesseis anos a participação serviços públicos, sempre que solicitadas por órgãos públicos, nos concursos públicos para ingresso nos serviços da administração sindicatos ou associações de usuários, prestarão, no prazo definido direta e indireta. em lei, informações detalhadas sobre planos, projetos, investimentos, custos, desempenhos e demais aspectos pertinentes à
 
 **Art. 156.** A lei estabelecerá as circunstâncias e exceções em que se aplicarão san- sua execução, sob pena de responsabilidade.91 ções administrativas, inclusive a demissão ou destituição do servidor público que:
 
@@ -3081,7 +3081,7 @@ entre servidores dos Poderes Executivo, Legislativo e Judiciário, § 7º A lei 
 
 **§ 9º** A lei disciplinará a aplicação dos recursos orçamentários (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). provenientes da economia de despesas correntes em cada órgão,
 
-I – a natureza, o grau de responsabilidade e a complexidade dos autarquia e fundação, para aplicação no desenvolvimento de cargos componentes de cada carreira; programas de qualidade e produtividade, treinamento e desen- volvimento, modernização, reaparelhamento e racionalização (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). do serviço público, inclusive sob a forma de adicional ou prêmio
+I – a natureza, o grau de responsabilidade e a complexidade dos autarquia e fundação, para aplicação no desenvolvimento de cargos componentes de cada carreira; programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelhamento e racionalização (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). do serviço público, inclusive sob a forma de adicional ou prêmio
 
 II – os requisitos para a investidura; e de produtividade. (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -3089,7 +3089,7 @@ III – as peculiaridades dos cargos. Art. 167. São direitos do servidor públi
 
 I – décimo terceiro salário com base na remuneração integral ou
 
-**§ 3º** O Estado manterá Escola de Governo para a formação e o no valor da aposentadoria; aperfeiçoamento dos servidores públicos, constituindo-se a parti- cipação nos cursos um dos requisitos para a promoção na carreira, II – remuneração do trabalho noturno superior à do diurno; facultada, para tanto, a celebração de convênios com os demais entes federados. III – salário-família para os seus dependentes; (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**§ 3º** O Estado manterá Escola de Governo para a formação e o no valor da aposentadoria; aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para a promoção na carreira, II – remuneração do trabalho noturno superior à do diurno; facultada, para tanto, a celebração de convênios com os demais entes federados. III – salário-família para os seus dependentes; (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 IV – duração do trabalho normal não superior a oito horas diárias
 
@@ -3107,7 +3107,7 @@ X – direito de reunião em locais de trabalho, desde que não exista compromet
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 91
 
-XI – liberdade de filiação político-partidária; Art. 168. Os servidores abrangidos pelo regime próprio de previ- dência social de que trata o art. 330, caput, desta Constituição
+XI – liberdade de filiação político-partidária; Art. 168. Os servidores abrangidos pelo regime próprio de previdência social de que trata o art. 330, caput, desta Constituição
 
 XII – licença especial de três meses, após a implementação de cada cinco anos serão aposentados e deixarão pensão aos seus dependentes, na de efetivo exercício; forma do art. 40 da Constituição Federal.
 
@@ -3159,7 +3159,7 @@ b) sessenta e cinco anos de idade, se homem, e sessenta anos de idade, se mulher
 
 **§ 3º** O tempo de serviço público federal, estadual ou municipal será computado § 6° Todos os valores de remuneração considerados para o cálculo do benefício integralmente para os efeitos de aposentadoria e disponibilidade. previsto no § 3° serão devidamente atualizados, na forma da Lei. (Inserido pela
 
-**§ 3°** Para o cálculo dos proventos de aposentadoria, por ocasião da sua concessão, Emenda Constitucional n° 56, de 07 de janeiro de 2004). serão consideradas as remunerações utilizadas como base para as contribuições § 6° (Revogado). do servidor aos regimes de previdência de que tratam este artigo e o art. 201 , (Revogado pela Emenda Constitucional nº 85, de 10 de dezembro de 2015). da Constituição Federal, na forma da Lei. (Redação dada pela Emenda Consti- tucional n° 56, de 07 de janeiro de 2004). § 7° Incidirá contribuição previdenciária sobre os proventos e pensões concedidas pelo regime de que trata este artigo, que superem o limite máximo estabelecido
+**§ 3°** Para o cálculo dos proventos de aposentadoria, por ocasião da sua concessão, Emenda Constitucional n° 56, de 07 de janeiro de 2004). serão consideradas as remunerações utilizadas como base para as contribuições § 6° (Revogado). do servidor aos regimes de previdência de que tratam este artigo e o art. 201 , (Revogado pela Emenda Constitucional nº 85, de 10 de dezembro de 2015). da Constituição Federal, na forma da Lei. (Redação dada pela Emenda Constitucional n° 56, de 07 de janeiro de 2004). § 7° Incidirá contribuição previdenciária sobre os proventos e pensões concedidas pelo regime de que trata este artigo, que superem o limite máximo estabelecido
 
 **§ 3°** (Revogado). para os benefícios do regime geral de previdência social, com percentual igual ao estabelecido para os servidores titulares de cargos efetivos. (Inserido pela (Revogado pela Emenda Constitucional nº 85, de 10 de dezembro de 2015). Emenda Constitucional n° 56, de 07 de janeiro de 2004).
 
@@ -3225,7 +3225,7 @@ Emenda Constitucional nº 44, de 28 de dezembro de 2000). assegurada ampla defes
 
 I – tratando-se de mandato eletivo federal ou estadual, ficará afastado de seu § 6º O militar, enquanto em efetivo serviço, não pode estar filiado cargo, emprego ou função; a partidos políticos.
 
-I – tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função; § 7º Ao se candidatar a cargo eletivo, os integrantes das duas cor- porações militares estaduais Polícia Militar e Corpo de Bombeiros: (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+I – tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado de seu cargo, emprego ou função; § 7º Ao se candidatar a cargo eletivo, os integrantes das duas corporações militares estaduais Polícia Militar e Corpo de Bombeiros: (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 II – investido no mandato de Prefeito, será afastado do cargo, I – tendo menos de dez anos de serviço, deverão afastar-se da emprego ou função, sendo-lhe facultado optar pela sua atividade; e remuneração;
 
@@ -3233,7 +3233,7 @@ II – com mais de dez anos de serviço, serão agregados pela auto-
 
 III – investido no mandato de Vereador, havendo compatibilidade ridade superior à respectiva corporação e, se eleitos, passarão à de horário, perceberá as vantagens de seu cargo, emprego ou inatividade, automaticamente, no ato da diplomação. função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior; § 8º O oficial da Polícia Militar e do Corpo de Bombeiros só perderá o posto e a patente, se for julgado indigno do oficialato ou com ele
 
-IV – em qualquer caso que exija o afastamento para o exercício de incompatível, por decisão do Tribunal de Justiça. mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento; e § 9º O oficial judicialmente condenado à pena privativa de liber- dade superior a dois anos, por sentença transitada em julgado,
+IV – em qualquer caso que exija o afastamento para o exercício de incompatível, por decisão do Tribunal de Justiça. mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento; e § 9º O oficial judicialmente condenado à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado,
 
 V – para efeito de beneficio previdenciário no caso de afastamento, será submetido ao julgamento previsto no parágrafo anterior. os valores serão determinados como se em efetivo exercício.
 
@@ -3245,7 +3245,7 @@ V – para efeito de beneficio previdenciário no caso de afastamento, será sub
 
 **§ 1º** As patentes, com prerrogativas, direitos e deveres a elas ine- (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). rentes, são asseguradas em plenitude aos oficiais da ativa, da reserva ou reformados da Polícia Militar e do Corpo de Bombeiros, § 11 É vedada qualquer forma de discriminação, inclusive em razão sendo-lhes privativos os títulos, postos e uniformes militares. de estado civil, no acesso a cursos e concursos que possibilitem a promoção do militar no seio da corporação.
 
-**§ 2º** As patentes dos oficiais da Polícia Militar e do Corpo de Bom- beiros são conferidas pelo Governador do Estado. § 12 A praça condenada na Justiça Militar à pena privativa de liber- dade superior a dois anos, por sentença transitada em julgado, só
+**§ 2º** As patentes dos oficiais da Polícia Militar e do Corpo de Bombeiros são conferidas pelo Governador do Estado. § 12 A praça condenada na Justiça Militar à pena privativa de liberdade superior a dois anos, por sentença transitada em julgado, só
 
 **§ 3º** O militar em atividade que aceitar cargo público civil perma- perderá a graduação por decisão do Tribunal de Justiça. nente será transferido para a reserva.
 
@@ -3261,7 +3261,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 2º** (Declarado inconstitucional, em controle concentrado, pelo (Inserido pela Emenda Constitucional nº 99, de 03 de março de 2020). Supremo Tribunal Federal).
 
-**§ 15.** A comprovada participação de militares em ilegítimo movi- (Decisão proferida na ADI nº 749-1, no dia 20 de março de 2003, publicada mento paredista ou motim, ocasionando a paralisação parcial no dia 28 de março de 2003, no DJE). 103 ou total das respectivas atividades, em fundado prejuízo à con- tinuidade dos serviços de segurança pública, implica a vedação (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009) . à tramitação legislativa de qualquer mensagem ou proposição § 3º O militar estadual com tempo de serviço mínimo exigido para permanecer que visem a conceder aumento remuneratório ou até mesmo em atividade e que tenha estado por três ou mais anos no penúltimo grau hie- vantagens funcionais para a categoria. rárquico do seu quadro e já figurado em quadro de acesso à última promoção, mediante requerimento, será promovido, independente de vaga, ao posto ou (Inserido pela Emenda Constitucional nº 99, de 03 de março de 2020). graduação superior, com simultânea transferência para a reserva remunerada.
+**§ 15.** A comprovada participação de militares em ilegítimo movi- (Decisão proferida na ADI nº 749-1, no dia 20 de março de 2003, publicada mento paredista ou motim, ocasionando a paralisação parcial no dia 28 de março de 2003, no DJE). 103 ou total das respectivas atividades, em fundado prejuízo à continuidade dos serviços de segurança pública, implica a vedação (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009) . à tramitação legislativa de qualquer mensagem ou proposição § 3º O militar estadual com tempo de serviço mínimo exigido para permanecer que visem a conceder aumento remuneratório ou até mesmo em atividade e que tenha estado por três ou mais anos no penúltimo grau hie- vantagens funcionais para a categoria. rárquico do seu quadro e já figurado em quadro de acesso à última promoção, mediante requerimento, será promovido, independente de vaga, ao posto ou (Inserido pela Emenda Constitucional nº 99, de 03 de março de 2020). graduação superior, com simultânea transferência para a reserva remunerada.
 
 **§ 16.** A vedação a que se refere o § 15 deste artigo inicia-se com a deflagração do movimento ilegítimo, perdurando pelo prazo § 3º (Declarado inconstitucional, em controle concentrado, pelo de até 6 (seis) meses após o total e pleno restabelecimento da Supremo Tribunal Federal). ordem, assim reconhecido em ato expedido pela Mesa Diretora (Decisão proferida na ADI nº 749-1, no dia 20 de março de 2003, publicada da Assembleia Legislativa do Estado. no dia 28 de março de 2003, no DJE). 104 (Inserido pela Emenda Constitucional nº 99, de 03 de março de 2020). (Revogado pela Emenda Constitucional nº 65, de 16 de setembro de 2009) .
 
@@ -3273,7 +3273,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 1º** O subtenente policial militar ou bombeiro militar, possuidor de diploma de Disposições Gerais conclusão de curso de aperfeiçoamento de sargento, equivalente ao segundo
 
-**Art. 178.** A segurança pública e a defesa civil são cumpridas pelo Estado do Ceará grau, ao contar trinta anos ou mais de serviço, classificado com bom comporta- para proveito geral, com responsabilidade cívica de todos na preservação da mento, não respondendo a inquérito ou processo, ou cumprindo pena, poderá ordem coletiva, e com direito que a cada pessoa assiste de receber legítima ser transferido para a reserva, e, ao requerer, ser promovido a segundo-tenente. proteção para sua incolumidade e socorro, em casos de infortúnio ou de cala- midade, e garantia ao patrimônio público ou privado e à tranquilidade geral
+**Art. 178.** A segurança pública e a defesa civil são cumpridas pelo Estado do Ceará grau, ao contar trinta anos ou mais de serviço, classificado com bom comporta- para proveito geral, com responsabilidade cívica de todos na preservação da mento, não respondendo a inquérito ou processo, ou cumprindo pena, poderá ordem coletiva, e com direito que a cada pessoa assiste de receber legítima ser transferido para a reserva, e, ao requerer, ser promovido a segundo-tenente. proteção para sua incolumidade e socorro, em casos de infortúnio ou de calamidade, e garantia ao patrimônio público ou privado e à tranquilidade geral
 
 **§ 1º** (Declarado inconstitucional, em controle concentrado, pelo da sociedade, mediante sistema assim constituído: Supremo Tribunal Federal).
 
@@ -3327,7 +3327,7 @@ em todo o território cearense para posterior encaminhamento ao (Redação dada 
 
 **§ 1º** O Conselho gozará de autonomia administrativa e financeira, cia de Polícia Civil e à Corregedoria Geral dos Órgãos de Segurança com quadro próprio de pessoal e dotações orçamentárias que lhe Pública, que adotarão as providências cabíveis em caso de suspeita sejam diretamente vinculadas. de enriquecimento ilícito ou outras irregularidades. (Inserido pela Emenda Constitucional nº 49, de 04 de abril de 2002).
 
-**§ 2º** A lei poderá conferir a órgãos da sociedade civil e das comunida- des interessadas atribuições consultivas na elaboração da política § 3º As declarações de bens a que se refere o parágrafo anterior de segurança pública do Estado, com especificações regionais.107 deverão ser publicadas no Diário Oficial do Estado e postas à disposição de qualquer interessado, mediante requerimento
+**§ 2º** A lei poderá conferir a órgãos da sociedade civil e das comunidades interessadas atribuições consultivas na elaboração da política § 3º As declarações de bens a que se refere o parágrafo anterior de segurança pública do Estado, com especificações regionais.107 deverão ser publicadas no Diário Oficial do Estado e postas à disposição de qualquer interessado, mediante requerimento
 
 **Art. 182.** A legislação estadual sobre Polícia Militar e Corpo de devidamente justificado. Bombeiros sujeitar-se-á às normas gerais de organização, efetivo, (Inserido pela Emenda Constitucional nº 49, de 04 de abril de 2002). material bélico, garantias, convocação, mobilização, nas latitudes fixadas em lei complementar federal. Art. 184. Compete à Polícia Civil exercer com exclusividade as funções de polícia judiciária e a apuração de infrações penais,
 
@@ -3387,7 +3387,7 @@ Governador do Estado, devendo cumprimento às requisições emanadas dos VII –
 
 **Art. 189.** O Corpo de Bombeiros Militar é instituição permanente orientada VII – atividades educativas de prevenção de incêndio, pânico com base na hierarquia e disciplina, constituindo-se força auxiliar e reserva coletivo, proteção ao meio ambiente e atividades socioculturais. do Exército, subordinada ao Governador do Estado, sendo organizado em (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). carreira, tendo por missão fundamental a proteção da pessoa, visando a sua incolumidade em situações de risco, infortúnio ou de calamidade, devendo Parágrafo único. A lei disciplinará o efetivo do Corpo de Bombei- cumprimento às requisições emanadas dos Poderes Estaduais. (Redação dada ros, dispondo sobre sua organização, funcionamento e medidas pela Emenda Constitucional nº 28, de 30 de abril de 1997). aplicáveis, para garantir a sua eficiência operacional, distribuindo as responsabilidades em consonância com os graus hierárquicos.
 
-**Art. 189.** O Corpo de Bombeiros Militar é instituição permanente orientada com base nos princípios da legalidade da probidade administrativa, da hierarquia e da disciplina, constituindo-se CAPÍTULO VI força auxiliar e reserva do Exército, subordinada ao Governador do DO CONTROLE INTERNO DA ADMINISTRAÇÃO Estado, sendo organizado em carreira, tendo por missão fundamen- PÚBLICA ESTADUAL tal a proteção da pessoa, visando sua incolumidade em situações (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012). de risco, infortúnio ou de calamidade, devendo cumprimento às requisições emanadas dos Poderes Estaduais. Art. 190-A. Os Poderes Legislativo, Executivo e Judiciário man- terão, de forma integrada, sistema de controle interno com a (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). finalidade de:
+**Art. 189.** O Corpo de Bombeiros Militar é instituição permanente orientada com base nos princípios da legalidade da probidade administrativa, da hierarquia e da disciplina, constituindo-se CAPÍTULO VI força auxiliar e reserva do Exército, subordinada ao Governador do DO CONTROLE INTERNO DA ADMINISTRAÇÃO Estado, sendo organizado em carreira, tendo por missão fundamen- PÚBLICA ESTADUAL tal a proteção da pessoa, visando sua incolumidade em situações (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012). de risco, infortúnio ou de calamidade, devendo cumprimento às requisições emanadas dos Poderes Estaduais. Art. 190-A. Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno com a (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). finalidade de:
 
 **§ 1º** Os títulos, postos, graduações, uniformes, símbolos e distintivos (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012). são privativos dos integrantes da corporação.
 
@@ -3429,7 +3429,7 @@ I – impostos em conformidade com a discriminação emanada da Constituição
 
 VI – apoiar o controle externo no exercício de sua missão institu- da República; cional, respeitada a legislação de organização e funcionamento do sistema de controle interno de cada Poder, de iniciativa exclusiva I – os impostos referidos no art. 155, incisos I a III da Constituição do respectivo Poder. Federal; (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012). (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
-**§ 1º** As atividades de controle interno serão desempenhadas por II – taxas decorrentes do exercício do poder de polícia ou da fruição de serviços órgãos de natureza permanente e exercidas por servidores orga- públicos, prestados ou colocados ao dispor do usuário; nizados em carreiras específicas, na forma de lei complementar. II – taxas, em razão do exercício do poder de polícia ou pela uti- lização, efetiva ou potencial, de serviços públicos específicos e (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012). divisíveis, prestados ao contribuinte ou postos à sua disposição;
+**§ 1º** As atividades de controle interno serão desempenhadas por II – taxas decorrentes do exercício do poder de polícia ou da fruição de serviços órgãos de natureza permanente e exercidas por servidores orga- públicos, prestados ou colocados ao dispor do usuário; nizados em carreiras específicas, na forma de lei complementar. II – taxas, em razão do exercício do poder de polícia ou pela utilização, efetiva ou potencial, de serviços públicos específicos e (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012). divisíveis, prestados ao contribuinte ou postos à sua disposição;
 
 **§ 2º** O controle interno poderá ser exercido de forma descentrali- (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). zada, sob a coordenação do órgão central do sistema de controle interno de cada Poder, na forma de lei complementar. III – contribuição de melhoria em razão de obras públicas que acrescentam benefícios diretos a imóvel do contribuinte; (Inserido pela Emenda Constitucional nº 75, de 20 de dezembro de 2012).
 
@@ -3505,7 +3505,7 @@ b) limite máximo, na hipótese de resolução do Senado Federal, cipal e de Com
 
 III – vinte e cinco por cento dos recursos recebidos pelo Estado em razão do disposto no art. 159, inciso II, observados os critérios VI – para as operações que destinem bens e serviços a consumidor estabelecidos no art. 158, parágrafo único, incisos I e II, todos da final localizado em outro Estado, adotar-se-á: Constituição Federal;
 
-a) a alíquota interestadual, quando o destinatário for contri- buinte do imposto; e
+a) a alíquota interestadual, quando o destinatário for contribuinte do imposto; e
 
 IV – as parcelas que lhes forem devidas serão creditadas em contas nos dias dez e vinte e cinco do referido mês, sob pena de incorrer b) a alíquota interna, quando o destinatário não for contribuinte em crime de responsabilidade. de imposto;
 
@@ -3513,7 +3513,7 @@ V – vinte e cinco por cento do produto da arrecadação da contribui- VII – 
 
 VIII – incidirá, ainda, o imposto sobre a entrada de mercadoria
 
-**Art. 199.** Aplicam-se ao Imposto sobre Circulação de Mercadorias importada do Exterior, ainda quando se tratar de bem destinado e sobre Prestação de Serviços de Transporte Interestadual e Inter- a consumo ou ativo fixo do estabelecimento, assim como sobre municipal e de Comunicação as seguintes normas: serviço prestado no Exterior, se no Estado estiver situado o esta- belecimento da mercadoria ou do serviço;
+**Art. 199.** Aplicam-se ao Imposto sobre Circulação de Mercadorias importada do Exterior, ainda quando se tratar de bem destinado e sobre Prestação de Serviços de Transporte Interestadual e Inter- a consumo ou ativo fixo do estabelecimento, assim como sobre municipal e de Comunicação as seguintes normas: serviço prestado no Exterior, se no Estado estiver situado o estabelecimento da mercadoria ou do serviço;
 
 I – será não cumulativo, compensando-se o que for devido em cada operação relativa à circulação de mercadorias ou prestação IX – não haverá incidência do imposto: de serviços com o montante cobrado nas anteriores por este ou
 
@@ -3531,7 +3531,7 @@ X – não compreenderá, em sua base de cálculo, o montante do
 
 III – poderá ser seletivo, em função da essencialidade das merca- Imposto sobre Produtos Industrializados, quando a operação dorias e dos serviços; realizada entre contribuintes e relativa a produto destinado à industrialização ou à comercialização configure fato gerador
 
-IV – serão aplicáveis a operações e prestações interestaduais e de dos dois impostos; exportação as alíquotas estabelecidas em resolução do Senado Federal; XI – as isenções, os incentivos e os benefícios fiscais serão conce- didos ou revogados com base em deliberações dos Estados e do
+IV – serão aplicáveis a operações e prestações interestaduais e de dos dois impostos; exportação as alíquotas estabelecidas em resolução do Senado Federal; XI – as isenções, os incentivos e os benefícios fiscais serão concedidos ou revogados com base em deliberações dos Estados e do
 
 V – fixará o Estado as alíquotas para as operações internas, obser- Distrito Federal, na forma prevista no art. 155, § 2º, inciso XII, alínea vado o seguinte: g, da Constituição Federal;
 
@@ -3565,7 +3565,7 @@ I – propriedade predial e territorial urbana; mento econômico e social susten
 
 II – transmissão inter vivos, a qualquer título, por ato oneroso, de (Inserido pela Emenda Constitucional nº 114, de 30 de março de 2022). bens imóveis por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos § 2.º O plano estratégico de longo prazo terá duração mínima de 20 à sua aquisição; (vinte) anos, equivalente ao período de 5 (cinco) Planos Plurianuais, alinhado aos princípios da Gestão Democrática Compartilhada
 
-III – vendas a varejo de combustíveis líquidos e gasosos, exceto para Resultados e da Participação Cidadã, e elaborado sob a égide óleo diesel; e do órgão responsável pela gestão do sistema estadual dos instru- mentos de planejamento.120 (Inserido pela Emenda Constitucional nº 114, de 30 de março de 2022).
+III – vendas a varejo de combustíveis líquidos e gasosos, exceto para Resultados e da Participação Cidadã, e elaborado sob a égide óleo diesel; e do órgão responsável pela gestão do sistema estadual dos instrumentos de planejamento.120 (Inserido pela Emenda Constitucional nº 114, de 30 de março de 2022).
 
 118 Ver ADI n° 429-8 no Anexo II. 119 Ver ADI n° 429-8 no Anexo II. 120 Ver Lei nº 18.709, de 27 de março de 2024, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
@@ -3573,7 +3573,7 @@ III – vendas a varejo de combustíveis líquidos e gasosos, exceto para Result
 
 V – transcorrido o prazo previsto no inciso IV, dentro de trinta dias devem as comis-
 
-**§ 3º** O plano plurianual, editado por lei, contemplará as diretrizes, sões técnicas oferecer parecer com as reformulações consideradas pertinentes; objetivos e metas da política financeira estadual para as despe- sas de capital e outras delas decorrentes e para cumprimento V – transcorrido o prazo previsto no inciso III, devem as comissões de programas de continuada duração, será expresso em forma técnicas oferecer parecer com as reformulações consideradas regionalizada, tendo como elementos dimensionadores a região pertinentes, no prazo de quinze dias; metropolitana e as microrregiões, objetivando reduzir as desi- (Redação dada pela Emenda Constitucional nº 23, de 14 de dezembro de 1995). gualdades internas, tomando por critério, para maior alocação de recursos, as carências populacionais, observadas as regras VI – o projeto, com as modificações apresentadas pelas comissões técnicas, será seguintes: incluído em pauta, devendo estar concluída a votação em prazo não superior a trinta dias e aprovado por maioria absoluta. (Renumerado pela Emenda Constitucional nº 114, de 30 de março de 2022).
+**§ 3º** O plano plurianual, editado por lei, contemplará as diretrizes, sões técnicas oferecer parecer com as reformulações consideradas pertinentes; objetivos e metas da política financeira estadual para as despesas de capital e outras delas decorrentes e para cumprimento V – transcorrido o prazo previsto no inciso III, devem as comissões de programas de continuada duração, será expresso em forma técnicas oferecer parecer com as reformulações consideradas regionalizada, tendo como elementos dimensionadores a região pertinentes, no prazo de quinze dias; metropolitana e as microrregiões, objetivando reduzir as desi- (Redação dada pela Emenda Constitucional nº 23, de 14 de dezembro de 1995). gualdades internas, tomando por critério, para maior alocação de recursos, as carências populacionais, observadas as regras VI – o projeto, com as modificações apresentadas pelas comissões técnicas, será seguintes: incluído em pauta, devendo estar concluída a votação em prazo não superior a trinta dias e aprovado por maioria absoluta. (Renumerado pela Emenda Constitucional nº 114, de 30 de março de 2022).
 
 VI – o projeto, com as modificações apresentadas pelas comissões técnicas, será
 
@@ -3629,7 +3629,7 @@ VI – o Projeto de Lei Orçamentária anual será submetido pelo ressalvadas a 
 
 VII – os recursos que, em decorrência de veto, emenda ou rejeição IV – a abertura de crédito suplementar ou especial sem prévia auto- do projeto de lei orçamentária anual, ficarem sem despesas cor- rização legislativa e sem indicação dos recursos correspondentes; respondentes poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com prévia e específica V – a transposição, o remanejamento ou a transferência de recursos autorização legislativa. de uma categoria de programação para outra ou de um órgão para outro, sem prévia autorização do legislativo;
 
-**Art. 204.** Os projetos de lei relativos ao Plano Plurianual, às dire- trizes orçamentárias, ao orçamento anual e aos créditos adicio- VI – a concessão ou utilização de créditos ilimitados; nais devem observar as normas dispostas no processo legislativo ordinário e as deste capítulo. VII – a utilização, sem a autorização legislativa específica, dos recursos do orçamento fiscal e da seguridade social para suprir
+**Art. 204.** Os projetos de lei relativos ao Plano Plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicio- VI – a concessão ou utilização de créditos ilimitados; nais devem observar as normas dispostas no processo legislativo ordinário e as deste capítulo. VII – a utilização, sem a autorização legislativa específica, dos recursos do orçamento fiscal e da seguridade social para suprir
 
 **§ 1°** Somente são admissíveis emendas ao projeto de lei do orça- necessidade ou cobrir déficit de empresas, fundações e fundos; e mento anual ou aos projetos que o modifiquem, quando:
 
@@ -3669,7 +3669,7 @@ I – reconhecida a compatibilidade com o plano plurianual e com autorização l
 
 **Art. 209.** O Estado aportará recursos para constituição e manuten-
 
-I – dispor sobre o exercício financeiro, a vigência, os prazos, a ela- ção de fundo destinado ao fomento e ao incremento de microem- boração e organização do plano plurianual, da lei de diretrizes preendedorismo, inclusive mediante a disponibilização de crédito orçamentárias anuais; e popular, objetivando a geração de novas oportunidades de empre- gos e renda para a população. (Redação dada pela Emenda Constitucional nº 107, de 25 de fevereiro de 2021).
+I – dispor sobre o exercício financeiro, a vigência, os prazos, a ela- ção de fundo destinado ao fomento e ao incremento de microem- boração e organização do plano plurianual, da lei de diretrizes preendedorismo, inclusive mediante a disponibilização de crédito orçamentárias anuais; e popular, objetivando a geração de novas oportunidades de empregos e renda para a população. (Redação dada pela Emenda Constitucional nº 107, de 25 de fevereiro de 2021).
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 107
 
@@ -3687,7 +3687,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **Art. 210.** A Lei de Diretrizes Orçamentárias estabelecerá o valor § 1º Os contratos de concessão para a prestação de serviços públicos poderão dos investimentos do setor público estadual no interior. conter expressa cláusula de reversibilidade, incorporando, ao término do prazo contratual, ao patrimônio do poder concedente, estadual ou municipal, os bens (Redação dada pela Emenda Constitucional nº 122, de 22 de junho de 2023). vinculados à prestação do serviço independente de qualquer indenização.
 
-**Parágrafo único.** Excluem-se da classificação de Municípios do § 1º Os contratos de concessão para a prestação de serviços públicos Interior, para fins do caput deste artigo, os Municípios integrantes poderão conter expressa cláusula de reversibilidade, incorporando, da Região Metropolitana de Fortaleza. ao término do prazo contratual, ao patrimônio do poder conce- dente, os bens vinculados à prestação do serviço independente
+**Parágrafo único.** Excluem-se da classificação de Municípios do § 1º Os contratos de concessão para a prestação de serviços públicos Interior, para fins do caput deste artigo, os Municípios integrantes poderão conter expressa cláusula de reversibilidade, incorporando, da Região Metropolitana de Fortaleza. ao término do prazo contratual, ao patrimônio do poder concedente, os bens vinculados à prestação do serviço independente
 
 **Art. 211.** O Poder Executivo publicará, até trinta dias após o encerramento de qualquer indenização. de cada semestre, relatório resumido da execução orçamentária, bem como apresentará trimestralmente ao Poder Legislativo a caracterização sobre o (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). Estado e suas finanças públicas, devendo constar do demonstrativo:
 
@@ -3735,7 +3735,7 @@ IX – preparação dos indivíduos para o domínio dos recursos cien-
 
 **Art. 215.** A educação, baseada nos princípios democráticos, na liberdade de expressão, na sociedade livre e participativa, no respeito aos direitos humanos, X – currículos voltados para os problemas brasileiros e suas pecu- é um dos agentes do desenvolvimento, visando à plena realização da pessoa, liaridades regionais; seu preparo para o exercício da cidadania e sua qualificação para o trabalho, contemplando o ensino as seguintes diretrizes básicas: XI – ensino religioso facultativo;
 
-**Art. 215.** A Educação, baseada nos princípios democráticos na XII – liberdade de organização dos alunos, professores, funcionários liberdade de expressão, na sociedade livre e participativa, no e pais de alunos, sendo facultada a utilização das instalações respeito ao meio ambiente e aos direitos humanos e garantindo do estabelecimento de ensino para atividade das associações. formação básica comum e respeito aos valores culturais e artísti- cos nacionais e regionais, é um dos agentes do desenvolvimento, § 1º Serão ministradas, obrigatoriamente, nos estabelecimentos visando a plena realização da pessoa, seu preparo para o exercício de ensino público e privado, com o envolvimento da comunidade, da cidadania e sua qualificação para o trabalho, contemplando o noções de: ensino as seguintes diretrizes básicas:
+**Art. 215.** A Educação, baseada nos princípios democráticos na XII – liberdade de organização dos alunos, professores, funcionários liberdade de expressão, na sociedade livre e participativa, no e pais de alunos, sendo facultada a utilização das instalações respeito ao meio ambiente e aos direitos humanos e garantindo do estabelecimento de ensino para atividade das associações. formação básica comum e respeito aos valores culturais e artísticos nacionais e regionais, é um dos agentes do desenvolvimento, § 1º Serão ministradas, obrigatoriamente, nos estabelecimentos visando a plena realização da pessoa, seu preparo para o exercício de ensino público e privado, com o envolvimento da comunidade, da cidadania e sua qualificação para o trabalho, contemplando o noções de: ensino as seguintes diretrizes básicas:
 
 a) direitos humanos; (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -3845,7 +3845,7 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 **§ 2º** Os poderes públicos providenciarão para que as escolas, progressivamente, sejam convertidas em centros educacionais § 5º O Estado promoverá, pelo menos uma vez por ano, em suas dotados de infraestrutura técnica e de serviços necessários ao campanhas permanentes de conscientização, esclarecimentos desenvolvimento de todas as etapas da educação fundamental. sobre a problemática das pessoas deficientes.
 
-**§ 3º** Os poderes públicos providenciarão para que as escolas ado- Art. 230. O Conselho de Educação do Ceará, órgão normativo, con- tem, progressivamente, o sistema de ensino de tempo integral de sultivo e deliberativo do sistema de ensino do Estado do Ceará, será oito horas diárias. entidade autônoma e constituir-se-á em unidade orçamentária e de despesa.123
+**§ 3º** Os poderes públicos providenciarão para que as escolas ado- Art. 230. O Conselho de Educação do Ceará, órgão normativo, contem, progressivamente, o sistema de ensino de tempo integral de sultivo e deliberativo do sistema de ensino do Estado do Ceará, será oito horas diárias. entidade autônoma e constituir-se-á em unidade orçamentária e de despesa.123
 
 **Art. 228.** O ensino médio visa assegurar formação humanística
 
@@ -3865,7 +3865,7 @@ II – interpretar a legislação de ensino; (Redação dada pela Emenda Constit
 
 **§ 2º** As bibliotecas devem adquirir acervos de livros com escrita braile, como estímulo à formação cultural dos deficientes visuais. § 3º A competência, a organização e as diretrizes do funcionamento do Conselho serão estabelecidas em lei.
 
-123 Ver Lei n° 18.310, de 17 de fevereiro de 2023, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 124 Arguida a inconstitucionalidade na ADI nº 143-4, a qual foi julgada extinta pelo STF. Em nova arguição de inconstitucionalidade, desta vez na ADI n° 2824-3, o dispositivo foi questionado novamente. No entanto, a ação foi extinta, devido à revogação superve- niente ocasionada pela EC nº 65/2009. Ver ADIs n.°s 143-4 e 2824-3 no Anexo II.
+123 Ver Lei n° 18.310, de 17 de fevereiro de 2023, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 124 Arguida a inconstitucionalidade na ADI nº 143-4, a qual foi julgada extinta pelo STF. Em nova arguição de inconstitucionalidade, desta vez na ADI n° 2824-3, o dispositivo foi questionado novamente. No entanto, a ação foi extinta, devido à revogação superveniente ocasionada pela EC nº 65/2009. Ver ADIs n.°s 143-4 e 2824-3 no Anexo II.
 
 112 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
@@ -3883,7 +3883,7 @@ I – incentivo à criação de conselhos municipais de educação, onde
 
 **§ 1º** Os recursos de que trata este artigo poderão ser destinados houver condições; a bolsa de estudo para o ensino fundamental e médio, na forma
 
-II – transferência da capacidade decisória e de ação aos Municípios, nas áreas da lei, para os que demonstrem insuficiência de recursos, quando de ensino de 1º grau; houver falta de vagas e cursos regulares da rede pública na locali- dade de residência do educando, ficando o poder público obrigado II – transferência da capacidade decisória e de ação aos Municípios, a investir, prioritariamente, na expansão de sua rede na localidade. nas áreas de ensino fundamental; (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+II – transferência da capacidade decisória e de ação aos Municípios, nas áreas da lei, para os que demonstrem insuficiência de recursos, quando de ensino de 1º grau; houver falta de vagas e cursos regulares da rede pública na localidade de residência do educando, ficando o poder público obrigado II – transferência da capacidade decisória e de ação aos Municípios, a investir, prioritariamente, na expansão de sua rede na localidade. nas áreas de ensino fundamental; (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 **§ 2º** As atividades universitárias de pesquisa e extensão poderão receber apoio financeiro do poder público. III – criação e fortalecimento de estruturas municipais de educação, e preparação destas para assumirem os encargos educacionais de 1º grau;
 
@@ -3905,7 +3905,7 @@ IV – transferência progressiva de encargos e serviços relativos ao ensino de
 
 **§ 9º** O Estado, em conjunto com os Municípios e com a participação das manifestações e expressões culturais, advindas dos diversos da comunidade, implantará o sistema estadual de bibliotecas indivíduos, grupos e coletividades participantes do processo de públicas, tendo como unidade central a Biblioteca Pública Gover- construção da cultura cearense, observados os seguintes princípios nador Menezes Pimentel.125 dos direitos culturais: (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
-**§ 10** O Estado e os Municípios preservarão a documentação gover- namental e histórica, assegurando o acesso aos interessados. I – defesa e valorização do patrimônio cultural; (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
+**§ 10** O Estado e os Municípios preservarão a documentação governamental e histórica, assegurando o acesso aos interessados. I – defesa e valorização do patrimônio cultural; (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
 125 Ver Lei nº 18.012, de 01 de abril de 2022, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
@@ -3939,7 +3939,7 @@ IX – gestão democrática. mento eficiente dos sistemas estaduais de bibliotec
 
 **Art. 234.** Serão criados arquivos municipais integrados ao sistema estadual de congêneres. arquivos, para a preservação de documentos. Art. 236. A gestão pública da cultura no Estado do Ceará será feita
 
-**Art. 234.** Constituem patrimônio cultural do Estado do Ceará os bens por intermédio da Secretaria da Cultura, de forma sistêmica, com de natureza material e imaterial, considerados individualmente participação de órgãos colegiados, na forma da lei. ou em conjunto, portadores de referência à identidade, à ação, à (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). memória dos diferentes grupos e coletividades formadores da sociedade cearense, nos quais se incluem: § 1º A lei disporá sobre o Fundo Estadual de Cultura, a ser admi- nistrado pela Secretaria da Cultura, com a colaboração de órgão (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). colegiado.
+**Art. 234.** Constituem patrimônio cultural do Estado do Ceará os bens por intermédio da Secretaria da Cultura, de forma sistêmica, com de natureza material e imaterial, considerados individualmente participação de órgãos colegiados, na forma da lei. ou em conjunto, portadores de referência à identidade, à ação, à (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). memória dos diferentes grupos e coletividades formadores da sociedade cearense, nos quais se incluem: § 1º A lei disporá sobre o Fundo Estadual de Cultura, a ser administrado pela Secretaria da Cultura, com a colaboração de órgão (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). colegiado.
 
 I – as formas de expressão; (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -3969,7 +3969,7 @@ V – os conjuntos urbanos e sítios de valor histórico, paisagístico, funcion
 
 **§ 1°** Nenhuma repartição pública destruirá ou desviará sua docu- órgão a que caberá a sua administração.127 mentação, sem antes submetê-la ao setor competente para a triagem. Art. 240. O Poder Público criará estrutura organizacional dotada de recursos próprios, que terá competência para organizar, executar (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). e supervisionar as atividades desportivas educacionais do Estado.
 
-**§ 2°** Aos interessados será assegurado amplo acesso aos documen- tos referidos neste artigo, respeitadas as restrições constitucionais. § 1º O Poder Público garantirá ao portador de necessidade especial atendimento especializado no que se refere à educação física e à (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). prática de atividades desportivas, sobretudo no âmbito escolar.
+**§ 2°** Aos interessados será assegurado amplo acesso aos documentos referidos neste artigo, respeitadas as restrições constitucionais. § 1º O Poder Público garantirá ao portador de necessidade especial atendimento especializado no que se refere à educação física e à (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). prática de atividades desportivas, sobretudo no âmbito escolar.
 
 **Art. 237-C** A lei estabelecerá incentivos para produção e conheci- (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). mento de bens e valores culturais.
 
@@ -4021,7 +4021,7 @@ VII – construção de albergues populares, favorecendo o lazer das mediante po
 
 #### CAPÍTULO V a rede regionalizada e hierarquizada e constituem um sistema DA COMUNICAÇÃO SOCIAL único de saúde no Estado, organizado de acordo com as seguintes diretrizes:
 
-**Art. 242.** Os órgãos públicos da administração direta e indireta são obrigados a atender a pedidos de informação dos profissionais de I – descentralização político-administrativa com direção única comunicação social, dos veículos de comunicação de massa ou em cada nível de governo; de quaisquer cidadãos interessados em questões de relevante interesse público. II – municipalização dos recursos, serviços e ações de saúde de abrangência municipal, podendo os Municípios constituir consór- cios para desenvolver as ações de saúde que lhes correspondam;
+**Art. 242.** Os órgãos públicos da administração direta e indireta são obrigados a atender a pedidos de informação dos profissionais de I – descentralização político-administrativa com direção única comunicação social, dos veículos de comunicação de massa ou em cada nível de governo; de quaisquer cidadãos interessados em questões de relevante interesse público. II – municipalização dos recursos, serviços e ações de saúde de abrangência municipal, podendo os Municípios constituir consórcios para desenvolver as ações de saúde que lhes correspondam;
 
 116 | CONSTITUIÇÃO DO ESTADO DO CEARÁ - Atualizada até a Emenda Constitucional nº 136 de 12 de maio de 2026
 
@@ -4045,7 +4045,7 @@ IX – promover o desenvolvimento de novas tecnologias e a pro-
 
 I – incentivos fiscais ou recursos públicos para instituições pri- dução de medicamentos, matérias-primas, imunobiológicos e vadas; e biotecnológicos, de preferência por laboratórios estatais, com rigoroso controle de qualidade, e torná-los acessíveis à população;
 
-II – participação direta ou indireta de empresas ou capitais estran- geiros na assistência à saúde, salvo nos casos previstos em lei, X – desenvolver o sistema estadual público regionalizado de coleta, ficando sua instalação no Estado condicionada à aprovação pelo processamento e transfusão de sangue e hemoderivados; Conselho Estadual de Saúde.
+II – participação direta ou indireta de empresas ou capitais estrangeiros na assistência à saúde, salvo nos casos previstos em lei, X – desenvolver o sistema estadual público regionalizado de coleta, ficando sua instalação no Estado condicionada à aprovação pelo processamento e transfusão de sangue e hemoderivados; Conselho Estadual de Saúde.
 
 XI – estabelecer normas, fiscalizar e controlar estabelecimentos,
 
@@ -4057,7 +4057,7 @@ XII – proceder à atualização periódica do código sanitário;
 
 **§ 2º** O fundo estadual é formado por recursos provenientes de dotações orçamentárias federais, estaduais e de outras fontes. XIV – estruturar e controlar os serviços de verificação de óbitos;
 
-**Art. 248.** Compete ao Sistema Único Estadual de Saúde, além de XV – assegurar o acesso à educação e à informação e aos métodos outras atribuições: de planejamento familiar que não atentem contra a saúde, res- peitando o direito de opção pessoal;
+**Art. 248.** Compete ao Sistema Único Estadual de Saúde, além de XV – assegurar o acesso à educação e à informação e aos métodos outras atribuições: de planejamento familiar que não atentem contra a saúde, respeitando o direito de opção pessoal;
 
 I – gerir, planejar, coordenar, controlar e avaliar a política estadual de saúde, estabelecida em consonância com os níveis federal e XVI – participar do controle e da fiscalização de produção, trans- municipal; porte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e radioativos;
 
@@ -4079,7 +4079,7 @@ doenças profissionais e do trabalho e que ordenem o processo (Inserido pela Eme
 
 b) obrigação das empresas de ministrar cursos sobre riscos Art. 249. Cabe ao Estado, no âmbito do seu território, a coordenação e prevenção de acidentes, ficando a cargo do Estado exercer e gerenciamento do Sistema Único de Saúde SUS. permanente fiscalização sobre as condições locais de trabalho, (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). meio ambiente, maquinaria, meios e equipamentos de proteção oferecidos ao trabalhador; Parágrafo único. Garantir-se-á ao órgão coordenador pleno acesso às informações junto a entidades privadas da área, relativas à
 
-c) direito de recusa ao trabalho em ambientes que tiverem saúde da população. seus controles de riscos à vida e à saúde em desacordo com as normas em vigor, com a garantia de permanência no emprego, Art. 249-A. Fica instituído o Fundo Estadual de Atenção Secundária sem redução salarial; à Saúde, de natureza contábil e financeira, destinado à manuten- ção dos serviços de saúde de média complexidade, em urgência e
+c) direito de recusa ao trabalho em ambientes que tiverem saúde da população. seus controles de riscos à vida e à saúde em desacordo com as normas em vigor, com a garantia de permanência no emprego, Art. 249-A. Fica instituído o Fundo Estadual de Atenção Secundária sem redução salarial; à Saúde, de natureza contábil e financeira, destinado à manutenção dos serviços de saúde de média complexidade, em urgência e
 
 XX – desenvolver, em integração com o sistema educacional, ações emergência, em atendimentos móveis de urgência e emergência, de educativas de saúde nos locais de prestação de serviço, nas escolas odontologia especializada e de rede ambulatorial especializada. ou onde sejam necessárias, visando ao esclarecimento à informa- (Inserido pela Emenda Constitucional nº 71, de 18 de janeiro de 2011). ção e à discussão, com os usuários;
 
@@ -4111,15 +4111,15 @@ XXV – fomentar o estudo, a pesquisa, a incorporação e a aplicação (Inserid
 
 **Art. 250.** Toda informação ou publicidade, que atente contra a § 1º A pesquisa básica receberá tratamento prioritário do Estado, saúde ou induza a consumo nocivo, deverá incluir observação tendo em vista o bem público e o progresso da ciência. explícita dos riscos, sob a responsabilidade dos promotores e fabricantes por eventuais danos. § 2º A pesquisa tecnológica voltar-se-á preponderantemente para a solução dos problemas regionais e expansão do conhecimento,
 
-**Art. 251.** Fica sujeita à fiscalização de órgão competente a comer- visando o desenvolvimento do sistema produtivo. cialização de substâncias tóxicoinebriantes, nos termos da legis- lação vigente. § 3º O Estado apoiará a formação de recursos humanos nas áreas de ciência, pesquisa e tecnologia, e concederá, aos que deles se
+**Art. 251.** Fica sujeita à fiscalização de órgão competente a comer- visando o desenvolvimento do sistema produtivo. cialização de substâncias tóxicoinebriantes, nos termos da legislação vigente. § 3º O Estado apoiará a formação de recursos humanos nas áreas de ciência, pesquisa e tecnologia, e concederá, aos que deles se
 
 **Art. 252.** O Estado estabelecerá política de saneamento, tanto no ocupem, meios e condições especiais de trabalho. meio urbano como no rural, em função das respectivas realidades locais e regionais, observados os princípios da Constituição Federal. § 4º Será facultada às universidades e demais instituições públicas de pesquisa a criação da carreira de pesquisador, a ser disciplinada
 
-**§ 1º** Assegurar-se-á a participação das comunidades, das institui- por lei. ções e das três esferas do Governo no planejamento, na organi- zação dos serviços e na execução das ações. Art. 255. A lei disciplinará o apoio e estímulo às empresas que invis- tam em pesquisa, criação de tecnologia adequada à região, inova-
+**§ 1º** Assegurar-se-á a participação das comunidades, das institui- por lei. ções e das três esferas do Governo no planejamento, na organização dos serviços e na execução das ações. Art. 255. A lei disciplinará o apoio e estímulo às empresas que invistam em pesquisa, criação de tecnologia adequada à região, inova-
 
 **§ 2º** Os padrões técnicos das obras e serviços de saneamento deverão ção tecnológica com competitividade internacional, formação e ser adequados tanto ao meio físico quanto ao nível socioeconômico aperfeiçoamento de seus recursos humanos e que desenvolvam das comunidades, garantindo-se o mínimo de condições sanitárias. projetos integrados com universidades e institutos de pesquisa.
 
-**§ 3º** O Estado assegurará os recursos necessários aos programas Parágrafo único. A lei instituirá incentivos ao investimento e à de saneamento, com vistas à expansão e melhoramento do setor. fixação de atividades econômicas no território do Estado, obje- tivando desenvolver-lhe as potencialidades e observadas as peculiaridades regionais.
+**§ 3º** O Estado assegurará os recursos necessários aos programas Parágrafo único. A lei instituirá incentivos ao investimento e à de saneamento, com vistas à expansão e melhoramento do setor. fixação de atividades econômicas no território do Estado, objetivando desenvolver-lhe as potencialidades e observadas as peculiaridades regionais.
 
 #### CAPÍTULO VII (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009). DA CIÊNCIA E TECNOLOGIA
 
@@ -4137,7 +4137,7 @@ Emenda Constitucional nº 19, de 13 de dezembro de 1994).
 
 **§ 2º** As universidades e demais instituições públicas de pesquisa superior, a geração e aplicação do conhecimento científico e tecno- devem participar do processo de formulação da política científica lógico, e com as consequências e impactos delas resultantes, cuja e tecnológica e ser seus agentes primordiais. estrutura, competência e composição serão disciplinados por Lei. (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
-**Art. 254.** Compete ao Estado estabelecer uma política de desen- volvimento científica e tecnológica que possibilite o norteamento § 1º Caberá ao Conselho Estadual de Ciência e Tecnologia o desempenho das das prioridades de ciência e tecnologia em consonância com as seguintes funções, entre outras que a lei dispuser: políticas regional e nacional. Parágrafo único. Caberá ao Conselho Estadual de Ciência e Tec- nologia o desempenho das seguintes funções, entre outras que a lei dispuser:
+**Art. 254.** Compete ao Estado estabelecer uma política de desenvolvimento científica e tecnológica que possibilite o norteamento § 1º Caberá ao Conselho Estadual de Ciência e Tecnologia o desempenho das das prioridades de ciência e tecnologia em consonância com as seguintes funções, entre outras que a lei dispuser: políticas regional e nacional. Parágrafo único. Caberá ao Conselho Estadual de Ciência e Tecnologia o desempenho das seguintes funções, entre outras que a lei dispuser:
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 119
 
@@ -4223,7 +4223,7 @@ XVII – implantar delegacias policiais especializadas na prevenção
 
 VI – conservar os ecossistemas existentes nos seus limites terri- e combate aos crimes ambientais; toriais, caracterizados pelo estágio de equilíbrio atingido entre as condições físico-naturais e os seres vivos, com o fim de evitar XVIII – desenvolver estudos e estimular projetos, visando à utiliza- a ruptura desse equilíbrio; ção de fontes naturais de energia e à substituição de combustíveis atualmente utilizados em indústrias e veículos por outros menos poluentes;
 
-129 Ver Lei Estadual nº 11.752, de 12 de novembro de 1990, modificada pela Lei Estadual nº 12.077, de 1º de março de 1993. Ver tam- bém a Lei n° 13.297, de 07 de março de 2003, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 130 Ver Lei nº 11.411, de 28 de dezembro de 1987; Lei nº 12.910, de junho de 1999; Lei 13.297, de 07 de março de 2003; e Lei nº 18.310, de 17 de fevereiro de 2023, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
+129 Ver Lei Estadual nº 11.752, de 12 de novembro de 1990, modificada pela Lei Estadual nº 12.077, de 1º de março de 1993. Ver também a Lei n° 13.297, de 07 de março de 2003, no Banco Eletrônico de Leis Temáticas (Belt) da Alece. 130 Ver Lei nº 11.411, de 28 de dezembro de 1987; Lei nº 12.910, de junho de 1999; Lei 13.297, de 07 de março de 2003; e Lei nº 18.310, de 17 de fevereiro de 2023, no Banco Eletrônico de Leis Temáticas (Belt) da Alece.
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 121
 
@@ -4267,9 +4267,9 @@ I – desapropriação de áreas destinadas à preservação dos mangues, IV –
 
 II – desapropriação de áreas definidas em lei estadual, assegurando política de recursos hídricos e com os programas de conservação o valor real da indenização; do solo e da água.
 
-III – garantia, juntamente com o Governo Federal, de recursos Art. 269. Na formulação de sua política energética, o Estado dará destinados à recomposição da fauna e da flora em áreas de pre- especial ênfase aos aspectos de preservação do meio ambiente, servação ecológica; utilidade social e uso racional dos recursos disponíveis, obede- cendo às seguintes prioridades:
+III – garantia, juntamente com o Governo Federal, de recursos Art. 269. Na formulação de sua política energética, o Estado dará destinados à recomposição da fauna e da flora em áreas de pre- especial ênfase aos aspectos de preservação do meio ambiente, servação ecológica; utilidade social e uso racional dos recursos disponíveis, obedecendo às seguintes prioridades:
 
-IV – proibição da pesca em açudes públicos, rios e lagoas, no período de procriação da espécie; I – redução da poluição ambiental, em especial nos projetos des- tinados à geração de energia elétrica;
+IV – proibição da pesca em açudes públicos, rios e lagoas, no período de procriação da espécie; I – redução da poluição ambiental, em especial nos projetos destinados à geração de energia elétrica;
 
 V – proibição a indústrias, comércio, hospitais e residências des- pejarem, nos mangues, lagos e rios do Estado, resíduos químicos II – poupança de energia, mediante aproveitamento mais racional e orgânicos não tratados; e uso mais consciente;
 
@@ -4277,9 +4277,9 @@ VI – proibição da caça de aves silvestres no período de procriação, III 
 
 VII – proibição do uso indiscriminado de agrotóxicos de qual- IV – exploração dos recursos naturais renováveis e não renováveis quer espécie nas lavouras, salvo produtos liberados por órgãos com fins energéticos, que deverão ser administrados por empresas competentes; do Estado ou sob seu controle.
 
-VIII – articulação com órgãos federais e municipais para a criação, Art. 270. O Estado estabelecerá um plano plurianual de sanea- a curto, médio e longo prazos, de mecanismos para resgatar as mento, com a participação dos Municípios, determinando diretrizes espécies em extinção da fauna e da flora; e programas, atendidas as particularidades das bacias hidrográ- ficas e os respectivos recursos hídricos.
+VIII – articulação com órgãos federais e municipais para a criação, Art. 270. O Estado estabelecerá um plano plurianual de sanea- a curto, médio e longo prazos, de mecanismos para resgatar as mento, com a participação dos Municípios, determinando diretrizes espécies em extinção da fauna e da flora; e programas, atendidas as particularidades das bacias hidrográficas e os respectivos recursos hídricos.
 
-IX – fiscalização, conjuntamente com a União e Municípios, obje- tivando a efetiva proteção da flora e da fauna; Art. 271. Cabe ao Estado e aos Municípios promover programas que assegurem, progressivamente, os benefícios do saneamento
+IX – fiscalização, conjuntamente com a União e Municípios, objetivando a efetiva proteção da flora e da fauna; Art. 271. Cabe ao Estado e aos Municípios promover programas que assegurem, progressivamente, os benefícios do saneamento
 
 X – instalação, em cada Município, de órgão auxiliar dos órgãos fede- à população urbana e rural. rais e estaduais, na preservação da ecologia e do meio ambiente; e
 
@@ -4373,11 +4373,11 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 III – proteção contra a violência, através de órgãos especializados CAPÍTULO X da Secretaria de Segurança Pública140; DA POLÍTICA URBANA
 
-IV – programas preventivos contra o envelhecimento precoce. Art. 288. A política urbana, executada pelo Poder Público Muni- cipal, conforme diretrizes gerais fixadas em lei, tem por objetivo
+IV – programas preventivos contra o envelhecimento precoce. Art. 288. A política urbana, executada pelo Poder Público Municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo
 
 **Art. 285.** O Poder Público assegurará aos idosos e às pessoas por- ordenar o pleno desenvolvimento das funções sociais da cidade tadoras de deficiência: e garantir o bem-estar de seus habitantes.
 
-I – acesso aos serviços de saúde com atendimento humanitário, Art. 289. A execução da política urbana está condicionada ao especializado e integrado, inclusive a distribuição de medica- direito de todo cidadão a moradia, transporte público, sanea- mentos, próteses, órteses e implementos aos idosos e deficientes mento, energia elétrica, gás, abastecimento, iluminação pública, carentes; comunicação, educação, saúde, lazer e segurança.
+I – acesso aos serviços de saúde com atendimento humanitário, Art. 289. A execução da política urbana está condicionada ao especializado e integrado, inclusive a distribuição de medica- direito de todo cidadão a moradia, transporte público, saneamentos, próteses, órteses e implementos aos idosos e deficientes mento, energia elétrica, gás, abastecimento, iluminação pública, carentes; comunicação, educação, saúde, lazer e segurança.
 
 II – alfabetização; Parágrafo único. A propriedade urbana cumpre sua função social, quando atende às exigências fundamentais de ordenação da
 
@@ -4385,7 +4385,7 @@ III – acesso aos cursos de extensão universitária, proporcionan- cidade, exp
 
 **Art. 290.** O plano diretor do Município deverá conter:
 
-IV – programas culturais que viabilizem e estimulem sua partici- pação e integração na comunidade; I – a delimitação de áreas destinadas à implantação de atividades com potencial poluidor hídrico e atmosférico, que atendam aos
+IV – programas culturais que viabilizem e estimulem sua participação e integração na comunidade; I – a delimitação de áreas destinadas à implantação de atividades com potencial poluidor hídrico e atmosférico, que atendam aos
 
 V – assistência domiciliar ao idoso carente e abandonado. padrões de controle de qualidade sanitária estadual;
 
@@ -4401,7 +4401,7 @@ c) declividade inferior a trinta por cento, salvo se inexistirem no perímetro u
 
 III – a identificação das áreas urbanas para o atendimento ao
 
-**Art. 287.** O Estado respeitará e fará respeitar os direitos, bens disposto no art. 182 § 4º da Constituição Federal; materiais, crenças, tradições e garantias reconhecidas aos índios pela Constituição da República. IV – o estabelecimento de parâmetros máximos para parcela- mento do solo e para a edificação, que assegurem o adequado
+**Art. 287.** O Estado respeitará e fará respeitar os direitos, bens disposto no art. 182 § 4º da Constituição Federal; materiais, crenças, tradições e garantias reconhecidas aos índios pela Constituição da República. IV – o estabelecimento de parâmetros máximos para parcelamento do solo e para a edificação, que assegurem o adequado
 
 **§ 1º** O órgão do Ministério Público designará um de seus membros aproveitamento do solo; para, em caráter permanente, dar assistência jurídica e judiciária aos índios do Estado, suas comunidades e organizações, nos termos V – as diretrizes orçamentárias e os orçamentos anuais, consig- do art. 232 da Constituição da República. nando prioridades da administração pública, metas e indicação de recursos necessários para os programas de duração continuada,
 
@@ -4413,7 +4413,7 @@ III – a identificação das áreas urbanas para o atendimento ao
 
 ferroviários, metroviários, aeroviários e portuários, bem como II – desapropriação por interesse social ou utilidade pública, com aos veículos de transporte coletivo; prévia e justa indenização em dinheiro;
 
-VII – a exigência, para a liberação de toda e qualquer obra pública, III – discriminação de terras públicas destinadas, prioritariamente, de estrita observância das necessidades e dos direitos das pessoas a assentamentos de pessoas de baixa renda; e deficientes ao acesso a banheiros adaptados e rampas, com indi- cação em braile ou altorrelevo; IV – inventário, registros, vigilância e tombamentos de imóveis.
+VII – a exigência, para a liberação de toda e qualquer obra pública, III – discriminação de terras públicas destinadas, prioritariamente, de estrita observância das necessidades e dos direitos das pessoas a assentamentos de pessoas de baixa renda; e deficientes ao acesso a banheiros adaptados e rampas, com indicação em braile ou altorrelevo; IV – inventário, registros, vigilância e tombamentos de imóveis.
 
 VIII – a garantia de participação dos deficientes através de seus Art. 295. As terras devolutas, patrimônio do Estado, somente pode- movimentos representativos, em sua feitura, bem como no acom- rão ser utilizadas para: panhamento de sua execução.
 
@@ -4431,7 +4431,7 @@ II – preservação das áreas de exploração agrícola e pecuária e o os cad
 
 III – criação de áreas de especial interesse urbanístico, social, cífica para a área incluída no plano diretor, exigir, nos termos da lei ambiental e turístico e de utilidade pública; federal, do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento,
 
-IV – livre acesso especialmente aos deficientes a edifícios públicos sob pena, sucessivamente, de: e particulares de frequência aberta ao público, a logradouros públi- cos e ao transporte coletivo, mediante a eliminação de barreiras I – parcelamento ou edificação compulsórios; arquitetônicas e ambientais e a adaptação dos meios de transporte.
+IV – livre acesso especialmente aos deficientes a edifícios públicos sob pena, sucessivamente, de: e particulares de frequência aberta ao público, a logradouros públicos e ao transporte coletivo, mediante a eliminação de barreiras I – parcelamento ou edificação compulsórios; arquitetônicas e ambientais e a adaptação dos meios de transporte.
 
 II – imposto sobre a propriedade predial e territorial urbana, pro-
 
@@ -4441,7 +4441,7 @@ II – imposto sobre a propriedade predial e territorial urbana, pro-
 
 **Art. 297.** A Lei Orgânica dos Municípios definirá as áreas destinadas
 
-**§ 1º** Excetuadas as edificações de preservação histórica, declaradas à criação do cinturão verde, para a produção de hortifrutigranjeiros por lei, as restrições ao direito de construir e ao uso do solo urbano pelas comunidades periféricas. permitirão, no mínimo, a possibilidade de duas categorias de cons- trução no imóvel e de uso do solo urbano, estabelecidos no plano Art. 298. Para assegurar a todos os cidadãos o direito de moradia, diretor da cidade de que trata o art. 182 da Constituição Federal. fica o Poder Público obrigado a formular políticas habitacionais que permitam:
+**§ 1º** Excetuadas as edificações de preservação histórica, declaradas à criação do cinturão verde, para a produção de hortifrutigranjeiros por lei, as restrições ao direito de construir e ao uso do solo urbano pelas comunidades periféricas. permitirão, no mínimo, a possibilidade de duas categorias de construção no imóvel e de uso do solo urbano, estabelecidos no plano Art. 298. Para assegurar a todos os cidadãos o direito de moradia, diretor da cidade de que trata o art. 182 da Constituição Federal. fica o Poder Público obrigado a formular políticas habitacionais que permitam:
 
 **§ 2º** A petição, para fins de aprovação de projetos de edificações e licenças de obras, somente será passível de indeferimento por I – acesso a programas públicos de habitação ou a financiamento infringência a dispositivos legais ou a decretos regulamentares, público para aquisição ou construção de habitação própria; e nos limites autorizados por lei e no prazo contemplado no art. 7º,
 
@@ -4463,7 +4463,7 @@ II – avaliação e aprimoramento de soluções tecnológicas para CAPÍTULO XI
 
 **Art. 300.** Cabe ao Poder Público garantir a destinação de recursos dos os proprietários, parceiros, posseiros, arrendatários e trabalhadores rurais. orçamentários para a implantação de habitação de interesse da população de baixa renda. Art. 309. O Estado disporá, por lei, sobre o planejamento da política agrícola, ouvidos os proprietários, parceiros, posseiros, arrendatá-
 
-**Art. 301.** Cabe ao Estado e aos Municípios garantir a implantação rios e trabalhadores rurais, com os seguintes objetivos principais: dos serviços, de equipamentos e infraestrutura básica, visando à (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). distribuição equilibrada e proporcional à concentração e à den- sidade populacional, tais como: I – propiciar o aumento da produção e da produtividade, bem como a ocupação estável do campo; e
+**Art. 301.** Cabe ao Estado e aos Municípios garantir a implantação rios e trabalhadores rurais, com os seguintes objetivos principais: dos serviços, de equipamentos e infraestrutura básica, visando à (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). distribuição equilibrada e proporcional à concentração e à densidade populacional, tais como: I – propiciar o aumento da produção e da produtividade, bem como a ocupação estável do campo; e
 
 I – rede de água e esgoto; (Inserido pela Emenda Constitucional nº 65, de 16 de setembro de 2009).
 
@@ -4475,7 +4475,7 @@ IV – equipamento educacional, de saúde e de lazer.
 
 **Art. 310.** A assistência técnica e a extensão rural serão organizadas
 
-**Art. 302.** O transporte sob responsabilidade do Estado, localizado em níveis estadual e municipal. no meio urbano, deve ser planejado e operado de acordo com a política de transporte dos Municípios e do plano diretor. § 1º A política de assistência técnica e de extensão rural promo- verá a capacitação do produtor rural, visando à melhoria de suas
+**Art. 302.** O transporte sob responsabilidade do Estado, localizado em níveis estadual e municipal. no meio urbano, deve ser planejado e operado de acordo com a política de transporte dos Municípios e do plano diretor. § 1º A política de assistência técnica e de extensão rural promoverá a capacitação do produtor rural, visando à melhoria de suas
 
 **Art. 303.** Compete ao Estado o controle dos serviços de transportes condições de vida e das de suas famílias, observados: intermunicipais de passageiros, incluindo-se o estabelecimento de linhas, concessões, tarifas e fiscalização do nível de serviço I – a difusão de tecnologia agrícola e de administração rural; apresentado.
 
@@ -4483,7 +4483,7 @@ II – o apoio à organização do produtor rural;
 
 **Art. 304.** Na elaboração dos respectivos orçamentos e dos planos
 
-III – a informação de medidas de caráter econômico, social e de política agrícola; plurianuais, o Estado e os Municípios deverão prever as dotações necessárias ao cumprimento do disposto neste Capítulo. III – a informação de medidas de caráter econômico, social, ambien- tal e de política agrícola;
+III – a informação de medidas de caráter econômico, social e de política agrícola; plurianuais, o Estado e os Municípios deverão prever as dotações necessárias ao cumprimento do disposto neste Capítulo. III – a informação de medidas de caráter econômico, social, ambiental e de política agrícola;
 
 **Art. 305.** Para a elaboração do projeto do plano diretor do municí- (Redação dada pela Emenda Constitucional nº 65, de 16 de setembro de 2009). pio, o órgão técnico municipal realizará zoneamento ambiental, compreendido como ambiente natural e social, que norteará o IV – a difusão de conhecimentos sobre saúde, alimentação e parcelamento, uso e ocupação do solo, as construções e edifi- habitação; cações, visando conjuntamente à melhoria do desempenho das funções sociais urbanas, da qualidade de vida e preservação do V – a orientação do uso racional dos recursos naturais; e meio ambiente, na forma da lei.
 
@@ -4527,7 +4527,7 @@ III – criar fundo ou seguro para indenizar a produção dos traba- titulaçõe
 
 **§ 2º** Os órgãos estaduais encarregados da política agrícola do dimensão igual ou inferior a quinze módulos fiscais. Estado devem determinar um percentual de suas verbas para o desenvolvimento das áreas de assentamento. (Redação dada pela Emenda Constitucional nº 26, de 06 de agosto de 1996).
 
-**Art. 316.** A política fundiária do Estado do Ceará tem como base: Art. 317. A política agrícola do Estado será planejada e executada na forma da lei, com a participação efetiva dos setores de produ- ção, envolvendo produtores e trabalhadores rurais, e setores de
+**Art. 316.** A política fundiária do Estado do Ceará tem como base: Art. 317. A política agrícola do Estado será planejada e executada na forma da lei, com a participação efetiva dos setores de produção, envolvendo produtores e trabalhadores rurais, e setores de
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 129
 
@@ -4541,7 +4541,7 @@ a) controle de uso de agrotóxico; d) articulação de órgãos federais, estadu
 
 b) uso de tecnologias adequadas ao manejo do solo; ponsáveis pela implementação de programas de abastecimento e alimentação; e
 
-c) exploração integrada e diversificada dos estabelecimentos agrí- colas, objetivando uma racional utilização dos recursos naturais; e) manutenção e acompanhamento técnico-operacional de feiras livres e feiras de produtores;
+c) exploração integrada e diversificada dos estabelecimentos agrícolas, objetivando uma racional utilização dos recursos naturais; e) manutenção e acompanhamento técnico-operacional de feiras livres e feiras de produtores;
 
 d) controle biológico das pragas;
 
@@ -4557,17 +4557,17 @@ h) garantia do equilíbrio ecológico;
 
 a) melhorar as condições técnicas para o exercício da sua atividade;
 
-II – adoção dos seguintes programas regionalizados, priorizando as peculiaridades socioeconômicas e climáticas: b) estimular sua organização em colônias ou em projetos espe- cíficos, buscando eliminar os laços de dependência que lhe
+II – adoção dos seguintes programas regionalizados, priorizando as peculiaridades socioeconômicas e climáticas: b) estimular sua organização em colônias ou em projetos específicos, buscando eliminar os laços de dependência que lhe
 
 a) eletrificação rural; têm comprometido a renda e sua condição como pescador
 
 b) irrigação; artesanal; e
 
-c) incentivo à pesquisa e difusão de tecnologia; c) regularizar as posses dos pescadores, ameaçados pela espe- culação imobiliária;
+c) incentivo à pesquisa e difusão de tecnologia; c) regularizar as posses dos pescadores, ameaçados pela especulação imobiliária;
 
 d) política educacional, currículos e calendários escolares; e
 
-e) infraestrutura de produção e comercialização; VII – elaboração de programas de construção de moradia e melho- ria das condições habitacionais e de saneamento básico da popu-
+e) infraestrutura de produção e comercialização; VII – elaboração de programas de construção de moradia e melhoria das condições habitacionais e de saneamento básico da popu-
 
 f) modalidades de crédito, com preferência para os pequenos lação rural, para fixação do homem no campo; e miniprodutores rurais;
 
@@ -4587,7 +4587,7 @@ c) assistência técnica e extensão rural; arrendatários;
 
 d) preços mínimos, compatíveis com os custos da produção, em b) atribuição de prioridade ao crédito rural para investimento e complementação à política federal; e custeio, levando em consideração as necessidades apuradas em função da integração global das atividades produtivas existentes
 
-e) garantia de comercialização, principalmente através de estrei- na propriedade, sem sua vinculação a uma cultura especifica; tamento dos laços entre produtores e consumidores organizados, como também pela compra de produtos para distribuição à c) prioridade de recursos de investimentos para a agricultura população carente dentro de programas específicos; alimentar, principalmente para os produtores que lidam prio- ritariamente com a força do trabalho familiar;
+e) garantia de comercialização, principalmente através de estrei- na propriedade, sem sua vinculação a uma cultura especifica; tamento dos laços entre produtores e consumidores organizados, como também pela compra de produtos para distribuição à c) prioridade de recursos de investimentos para a agricultura população carente dentro de programas específicos; alimentar, principalmente para os produtores que lidam prioritariamente com a força do trabalho familiar;
 
 IV – organização do abastecimento alimentar, visando a:
 
@@ -4633,13 +4633,13 @@ d) criação e apoio às associações de trabalhadores rurais.
 
 I – o fornecimento de água potável e de saneamento básico em daquelas utilizáveis para abastecimento das populações; todo o aglomerado urbano com mais de mil habitantes, observados os critérios de regionalização da atividade governamental e a II – do zoneamento de áreas inundáveis, com restrições à edificação correspondente alocação de recursos; naquelas sujeitas a inundações frequentes;
 
-II – a expansão do sistema de represamento de águas com edifica- III – da manutenção da capacidade de infiltração do solo, para ção, nas jusantes de açudes públicos, de barragens, bem como a evitar inundações; instalação de sistemas irrigatórios, com prioridade para as popu- lações mais assoladas pelas secas; e IV – da implantação de sistema de alerta e defesa civil, para garantir a segurança e a saúde públicas, quando da ocorrência de secas,
+II – a expansão do sistema de represamento de águas com edifica- III – da manutenção da capacidade de infiltração do solo, para ção, nas jusantes de açudes públicos, de barragens, bem como a evitar inundações; instalação de sistemas irrigatórios, com prioridade para as populações mais assoladas pelas secas; e IV – da implantação de sistema de alerta e defesa civil, para garantir a segurança e a saúde públicas, quando da ocorrência de secas,
 
 III – o aproveitamento das reservas subterrâneas, contribuindo inundações e de outros eventos críticos; para minorar o flagelo das secas.
 
 V – da implantação de matas ciliares, para proteger os corpos
 
-**§ 1º** Os grandes proprietários beneficiados em decorrência de de água; investimentos públicos contra as secas deverão, através de con- tribuição de melhoria, compensar o custo das obras realizadas, VI – do condicionamento e aprovação prévia, por organismos na forma estabelecida na lei. estaduais de controle ambiental e de gestão de recursos hídricos, dos atos de outorga, pelos Municípios, a terceiros, de direitos que
+**§ 1º** Os grandes proprietários beneficiados em decorrência de de água; investimentos públicos contra as secas deverão, através de contribuição de melhoria, compensar o custo das obras realizadas, VI – do condicionamento e aprovação prévia, por organismos na forma estabelecida na lei. estaduais de controle ambiental e de gestão de recursos hídricos, dos atos de outorga, pelos Municípios, a terceiros, de direitos que
 
 Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONSTITUIÇÃO DO ESTADO DO CEARÁ | 131
 
@@ -4711,9 +4711,9 @@ Atualizada até a Emenda Constitucional nº 135 de 27 de novembro de 2025 - CONS
 
 social, mantido por contribuição dos segurados e pensionistas e por recursos § 1º. O sistema Único de Previdência Social mantido por contribuição previden- do Estado, nos termos da Lei. (Inserido pela Emenda Constitucional nº 39, de ciária, atenderá, nos termos da Lei, a: (Inserido pela Emenda Constitucional nº 05 de maio de 1999). 39, de 05 de maio de 1999).
 
-**§ 2.º** São segurados obrigatórios do Regime Geral de Previdência § 1º. O Sistema Único de Previdência Social mantido por contribuição previden- Social os titulares de mandato eletivo estadual ou municipal, ciária, atenderá, nos termos da Lei, a: (Redação dada pela Emenda Constitucional salvo se vinculados a regime próprio de previdência social, na nº 52, de 29 de abril de 2003). forma da legislação específica. § 1°. O Sistema Único de Previdência Social, mantido por contribuição previden- ciária, atenderá, nos termos da Lei, a: (Redação dada pela Emenda Constitucional (Redação dada pela Emenda Constitucional nº 127, de 07 de maio de 2025). nº 55 de 22 de dezembro de 2003)
+**§ 2.º** São segurados obrigatórios do Regime Geral de Previdência § 1º. O Sistema Único de Previdência Social mantido por contribuição previden- Social os titulares de mandato eletivo estadual ou municipal, ciária, atenderá, nos termos da Lei, a: (Redação dada pela Emenda Constitucional salvo se vinculados a regime próprio de previdência social, na nº 52, de 29 de abril de 2003). forma da legislação específica. § 1°. O Sistema Único de Previdência Social, mantido por contribuição previdenciária, atenderá, nos termos da Lei, a: (Redação dada pela Emenda Constitucional (Redação dada pela Emenda Constitucional nº 127, de 07 de maio de 2025). nº 55 de 22 de dezembro de 2003)
 
-**§ 3º** Os Poderes Executivo, Legislativo e Judiciário disponibiliza- rão, mensalmente, a partir de noventa dias da publicação desta § 1° O Sistema Único de Previdência Social, mantido por contribui-
+**§ 3º** Os Poderes Executivo, Legislativo e Judiciário disponibilizarão, mensalmente, a partir de noventa dias da publicação desta § 1° O Sistema Único de Previdência Social, mantido por contribui-
 
 emenda, os dados, relativos aos seus servidores, necessários ao ção previdenciária, atenderá, nos termos da Lei, a: gerenciamento do Sistema Único de Previdência. (Redação dada pela Emenda Constitucional nº 69 de 18 de janeiro de 2011) (Inserido pela Emenda Constitucional nº 39, de 05 de maio de 1999). I aposentadoria; (Inserido pela Emenda Constitucional nº 39, de 05 de maio
 
@@ -4767,7 +4767,7 @@ IV – salário-família; e (Inserido pela Emenda Constitucional n° 52, de 29 d
 
 IV – (revogado). de 2003).
 
-(Revogado pela Emenda Constitucional nº 85, de 10 de dezembro de 2015). I – da data do óbito, se requerido o beneficio em até 90 (noventa) dias do faleci- mento; (Redação dada pela Emenda Constitucional nº 69, de 18 de janeiro de 2011).
+(Revogado pela Emenda Constitucional nº 85, de 10 de dezembro de 2015). I – da data do óbito, se requerido o beneficio em até 90 (noventa) dias do falecimento; (Redação dada pela Emenda Constitucional nº 69, de 18 de janeiro de 2011).
 
 V – salário-maternidade. (Inserido pela Emenda Constitucional n° 52, de 29 de abril de 2003). I – (revogado).
 
@@ -4779,7 +4779,7 @@ I – cobertura dos eventos de morte e reclusão; II – do requerimento, no cas
 
 II – concessão de auxílios para segurados de baixa renda; condição do dependente; (Redação dada pela Emenda Constitucional n° 52, de 29 de abril de 2003).
 
-III – pensão por morte do segurado, homem ou mulher, ao cônjuge ou compa- nheiro e dependentes, obedecido o disposto nos §§ 1º e 2º deste artigo. II – da data do requerimento, no caso de inclusão post-mortem, nos termos e situações definidos em lei; (Redação dada pela Emenda Constitucional nº 69,
+III – pensão por morte do segurado, homem ou mulher, ao cônjuge ou companheiro e dependentes, obedecido o disposto nos §§ 1º e 2º deste artigo. II – da data do requerimento, no caso de inclusão post-mortem, nos termos e situações definidos em lei; (Redação dada pela Emenda Constitucional nº 69,
 
 **§ 2°** Nenhuma aposentadoria ou pensão terá valor mensal inferior ao salário de 18 de janeiro de 2011). mínimo, ressalvados os casos de aposentadoria e pensões proporcionais. (Redação dada pela Emenda Constitucional nº 39, de 05 de maio de 1999).
 
@@ -4829,7 +4829,7 @@ I – em relação ao cônjuge supérstite, companheira ou companheiro, e ao cô
 
 II – em relação ao filho, filha ou tutelado, na data em que atingir a maioridade, (Revogado pela Emenda Constitucional nº 85, de 10 de dezembro de 2015). salvo se inválido(a) ou quando de sua emancipação. (Redação dada pela Emenda § 11 Nenhum benefício de previdência social poderá ser criado Constitucional n° 55, de 22 de dezembro de 2003). majorado ou estendido, sem a correspondente fonte de custeio total.
 
-II – em relação ao filho ou filha, na data em que atingir vinte e um anos, salvo (Inserido pela Emenda Constitucional nº 39, de 05 de maio de 1999). se inválido(a) totalmente para qualquer trabalho até o falecimento do segu- rado, comprovada, neste caso e a na forma da Lei, a dependência econômica § 12 A contribuição previdenciária do Sistema Único de Previdência Social em relação a este. (Redação dada pela Emenda Constitucional nº 69, de 18 de não incidirá sobre a parcela de até R$ 300,00 (trezentos reais) do provento ou janeiro de 2011). pensão. (Inserido pela Emenda Constitucional nº 39, de 05 de maio de 1999).
+II – em relação ao filho ou filha, na data em que atingir vinte e um anos, salvo (Inserido pela Emenda Constitucional nº 39, de 05 de maio de 1999). se inválido(a) totalmente para qualquer trabalho até o falecimento do segurado, comprovada, neste caso e a na forma da Lei, a dependência econômica § 12 A contribuição previdenciária do Sistema Único de Previdência Social em relação a este. (Redação dada pela Emenda Constitucional nº 69, de 18 de não incidirá sobre a parcela de até R$ 300,00 (trezentos reais) do provento ou janeiro de 2011). pensão. (Inserido pela Emenda Constitucional nº 39, de 05 de maio de 1999).
 
 **§ 12** (Revogado).
 
@@ -4915,7 +4915,7 @@ E) A Oeste com o município de Jaguaretama: ritorial ecológico, a ser especialm
 
 **§ 2º** O projeto complementar de que trata este artigo deverá ser (Redação dada pela Emenda Constitucional nº 25, de 15 de dezembro de 1995). previamente submetido à apreciação dos órgãos de fiscalização
 
-**Parágrafo único.** A área descrita passa a compor o novo espaço territorial do do meio ambiente. Município de Jaguaribara, para cumprimento da relocalização e reurbanização do distrito-sede de Jaguaribara e da sede do distrito de Poço Comprido. § 3º O Banco do Estado do Ceará assegurará prioridade de aten- dimento às empresas que solicitaram empréstimos para cumpri-
+**Parágrafo único.** A área descrita passa a compor o novo espaço territorial do do meio ambiente. Município de Jaguaribara, para cumprimento da relocalização e reurbanização do distrito-sede de Jaguaribara e da sede do distrito de Poço Comprido. § 3º O Banco do Estado do Ceará assegurará prioridade de atendimento às empresas que solicitaram empréstimos para cumpri-
 
 **§ 1º** A área descrita e delimitada nos incisos deste Artigo, passa a mento das disposições precedentes. ser o novo espaço territorial do município de Jaguaribara, para cumprimento da relocalização e reurbanização do distrito-sede Art. 6º A Imprensa Oficial e demais gráficas do Estado, da admi- de Jaguaribara e da sede do distrito de Poço Comprido. nistração direta ou indireta, promoverão edição popular do texto integral desta Constituição, que será posta, gratuitamente, à dis- (Renumerado pela Emenda Constitucional nº 25, de 15 de dezembro de 1995). posição das escolas, dos cartórios, dos sindicatos, dos quartéis, das
 
@@ -4925,7 +4925,7 @@ E) A Oeste com o município de Jaguaretama: ritorial ecológico, a ser especialm
 
 **§ 3º** No caso de resultado desfavorável, na consulta prevista no meses, a contar da data da promulgação desta Constituição.146 parágrafo anterior, os limites municipais serão redefinidos, nos termos da Lei, observados os requisitos previstos em Lei Comple- Art. 8º A Assembleia Legislativa, dentro do prazo de cento e vinte mentar Estadual, e dependendo de nova consulta prévia, mediante dias da promulgação da Constituição, elaborará código de defesa plebiscito às populações diretamente interessadas. do consumidor, em consonância com o art. 48-DT, da Constituição Federal.147 (Inserido pela Emenda Constitucional nº 25, de 15 de dezembro de 1995).
 
-**Art. 3º** Fica criado o Campus Industrial Avançado do Cariri, obri- Art. 9º Ficam reabilitados os Deputados Estaduais, Suplentes de gando-se o Governo Estadual a desapropriar área de cem hectares Deputados Estaduais e Vereadores que, no período de 1º de abril nos Municípios de Crato, Juazeiro do Norte ou Barbalha, para a de 1964 a 31 de dezembro de 1970, tiveram no Estado do Ceará, os instalação de uma Zona de Processamento para a Exportação seus mandatos cassados por motivos políticos, embora a formali- zação dos atos tenha invocados outras fundamentações jurídicas.
+**Art. 3º** Fica criado o Campus Industrial Avançado do Cariri, obri- Art. 9º Ficam reabilitados os Deputados Estaduais, Suplentes de gando-se o Governo Estadual a desapropriar área de cem hectares Deputados Estaduais e Vereadores que, no período de 1º de abril nos Municípios de Crato, Juazeiro do Norte ou Barbalha, para a de 1964 a 31 de dezembro de 1970, tiveram no Estado do Ceará, os instalação de uma Zona de Processamento para a Exportação seus mandatos cassados por motivos políticos, embora a formalização dos atos tenha invocados outras fundamentações jurídicas.
 
 145 Ver Lei n° 12.782, de 30 de dezembro de 1997 (Trata da autorização para extinção da Imprensa Oficial do Ceará IOCE), disponível no Banco de Leis Temáticas (Belt) da Alece. Ver também Decreto n° 24.855, de 1° de abril de 1998 D.O.E. 01/04/1998. 146 Ver Lei nº 13.104, de 24 de janeiro de 2001, no Banco de Leis Temáticas (Belt) da Alece. 147 Lei Complementar n° 30, de 26 de julho de 2002, no Banco de Leis Temáticas (Belt) da Alece.
 
@@ -4971,7 +4971,7 @@ III – aposentadoria, com proventos integrais, aos vinte e cinco anos dia 14 de
 
 IV – prioridade na aquisição da casa própria para os que não a
 
-**Parágrafo único.** Para as duas vagas adicionais do Conselho de contas dos possuam ou para suas viúvas ou companheiras. Municípios, de que trata o art. 79, os Conselheiros serão indicados pela Assem- bleia Legislativa.
+**Parágrafo único.** Para as duas vagas adicionais do Conselho de contas dos possuam ou para suas viúvas ou companheiras. Municípios, de que trata o art. 79, os Conselheiros serão indicados pela Assembleia Legislativa.
 
 **Art. 21.** Os professores e servidores dos quadros da Universidade
 
@@ -4979,7 +4979,7 @@ IV – prioridade na aquisição da casa própria para os que não a
 
 **Parágrafo único.** Os professores e servidores das instituições refe- (Redação dada pela Emenda Constitucional nº 09, de 16 de dezembro de 1992). ridas neste artigo, com sua aquiescência, poderão prestar serviços
 
-**Art. 18.** Ficam criadas a Universidade Regional de Itapipoca URIT, em qualquer dessas entidades, preservando-se o vínculo originário. a Universidade Vale do Poti UVAP com sede em Crateús, a Univer- sidade Regional de Quixadá UREQ e a Universidade Regional do Art. 22. O Estado orientará o tratamento a ser dispensado a seus Planalto da Ibiapaba URPI. servidores, no sentido de que seja observado o princípio da isono- mia correspondendo equivalentes deveres e responsabilidades
+**Art. 18.** Ficam criadas a Universidade Regional de Itapipoca URIT, em qualquer dessas entidades, preservando-se o vínculo originário. a Universidade Vale do Poti UVAP com sede em Crateús, a Universidade Regional de Quixadá UREQ e a Universidade Regional do Art. 22. O Estado orientará o tratamento a ser dispensado a seus Planalto da Ibiapaba URPI. servidores, no sentido de que seja observado o princípio da isonomia correspondendo equivalentes deveres e responsabilidades
 
 **§ 1º** Lei estabelecerá as regras de funcionamento das universidades a iguais salários. e os cursos por elas adotados, disseminando-se as suas unidades e encargos por todo o espaço das respectivas microrregiões. Art. 23. Todos os servidores públicos e empregados do Estado, salvo os ocupantes de cargos em comissão, integrarão quadros
 
@@ -5015,7 +5015,7 @@ ocupantes do cargo de profissional de relações públicas, de provimento efetiv
 
 **Art. 28.** (Declarado inconstitucional, em controle concentrado, no dia 30 de março de 2007, no DJE). 156 pelo Supremo Tribunal Federal).
 
-**§ 3º** Com a estabilidade de que trata o caput deste artigo, as funções de cará- ter eventual dos servidores em geral passam a ser de natureza permanente, (Decisão proferida na ADI nº 145-1, no dia 20 de junho de 2018, publicada caracterizando-se como cargos, devendo como tais ser considerados, para no dia 26 de junho de 2018, no DJE).160 todos os efeitos. Art. 29. Ficam efetivados os servidores públicos civis do Estado e dos Municípios,
+**§ 3º** Com a estabilidade de que trata o caput deste artigo, as funções de caráter eventual dos servidores em geral passam a ser de natureza permanente, (Decisão proferida na ADI nº 145-1, no dia 20 de junho de 2018, publicada caracterizando-se como cargos, devendo como tais ser considerados, para no dia 26 de junho de 2018, no DJE).160 todos os efeitos. Art. 29. Ficam efetivados os servidores públicos civis do Estado e dos Municípios,
 
 **§ 3º** (Declarado inconstitucional, em controle concentrado, pelo da administração direta, de autarquias e das fundações públicas, em exercício na Supremo Tribunal Federal). data da promulgação desta Constituição há pelo menos cinco anos continuados, e que não tenham sido admitidos na forma regulada no art. 37 da Constituição (Decisão proferida na ADI nº 289-9, no dia 09 de fevereiro de 2007, publicada Federal, tornando-se estáveis no serviço público. no dia 30 de março de 2007, no DJE). 157
 
@@ -5045,9 +5045,9 @@ ocupantes do cargo de profissional de relações públicas, de provimento efetiv
 
 **Art. 32.** No primeiro exercício financeiro a partir da promulgação canais da Ecetel. da Constituição, não poderá o Estado despender com pessoal mais do que setenta e cinco por cento do valor da sua receita corrente, § 3º Lei definirá os critérios para exploração dos canais de televisão conforme determina a Constituição Federal. para o Interior por parte das emissoras interessadas de Fortaleza.
 
-**Art. 33.** Fica criada, nos termos da lei, a Escola Técnica Estadual de Art. 37. As empresas individuais ou coletivas, em débito com a Itapipoca, para dar suporte ao ensino profissionalizante na região Fazenda Estadual, com total de autos de infração lavrados até Norte do Estado, instituído-se: 30.3.89, cujo valor não ultrapasse a cinco mil OTNs, do dia da lavra- tura, ajuizados ou não, poderão liquidar sua dívida até 31.12.89,
+**Art. 33.** Fica criada, nos termos da lei, a Escola Técnica Estadual de Art. 37. As empresas individuais ou coletivas, em débito com a Itapipoca, para dar suporte ao ensino profissionalizante na região Fazenda Estadual, com total de autos de infração lavrados até Norte do Estado, instituído-se: 30.3.89, cujo valor não ultrapasse a cinco mil OTNs, do dia da lavratura, ajuizados ou não, poderão liquidar sua dívida até 31.12.89,
 
-I – ensino de primeiro grau profissionalizante para as carreiras sem multa e sem atualização monetária.163 de: torneiro mecânico, serralheiro, pintor, marceneiro, pedreiro, mestre-de-obras, eletricista, bombeiro hidráulico; e Parágrafo único. Tratando-se de microempresa, independe a anis- tia, ora concedida, do limite estabelecido do caput deste artigo e
+I – ensino de primeiro grau profissionalizante para as carreiras sem multa e sem atualização monetária.163 de: torneiro mecânico, serralheiro, pintor, marceneiro, pedreiro, mestre-de-obras, eletricista, bombeiro hidráulico; e Parágrafo único. Tratando-se de microempresa, independe a anistia, ora concedida, do limite estabelecido do caput deste artigo e
 
 II – ensino profissionalizante de 2º grau para carreira de: técnico de qualquer formalidade.164 agrícola e pecuário, técnico em química industrial, técnico em edificações, técnico em pesca e processamento do peixe e seus Art. 38. A lei agrícola a ser promulgada no prazo de um ano disporá, derivados. nos termos da Constituição, sobre os objetivos, instrumentos de política agrícola, prioridades, planejamento de safras, abasteci-
 
@@ -5071,17 +5071,17 @@ VI – do Tribunal de Contas do Estado.
 
 **Parágrafo único.** O Conselho será paritariamente composto por membros nomeados pelo Governo do Estado e representantes I - para o exercício de 2017, à despesa primária corrente paga no da sociedade civil organizada. exercício de 2016, incluídos os restos a pagar pagos, corrigida em 7,0% (sete inteiros por cento);
 
-**Art. 41.** Os Municípios, no prazo de doze meses, adotarão providên- (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). cias no sentido de dotar suas administrações públicas, de legislação específica suplementar à Lei Federal nº 4.320, de 17 de março de II – para os exercícios posteriores, segundo definido na Lei de 1964, nos termos do inciso II, do art. 30, da Constituição Federal. Diretrizes Orçamentárias, ao valor do limite referente ao exer- cício imediatamente anterior, corrigido pela variação do Índice (Inserido pela Emenda Constitucional nº 35, de 30 de junho de 1998). Nacional de Preços ao Consumidor Amplo IPCA, publicado pelo
+**Art. 41.** Os Municípios, no prazo de doze meses, adotarão providên- (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). cias no sentido de dotar suas administrações públicas, de legislação específica suplementar à Lei Federal nº 4.320, de 17 de março de II – para os exercícios posteriores, segundo definido na Lei de 1964, nos termos do inciso II, do art. 30, da Constituição Federal. Diretrizes Orçamentárias, ao valor do limite referente ao exercício imediatamente anterior, corrigido pela variação do Índice (Inserido pela Emenda Constitucional nº 35, de 30 de junho de 1998). Nacional de Preços ao Consumidor Amplo IPCA, publicado pelo
 
 **Art. 42.** Fica instituído o Novo Regime Fiscal no âmbito dos orçamentos Fiscal Instituto Brasileiro de Geografia e Estatística, ou de outro índice e da Seguridade Social do Estado, que vigorará por dez exercícios financeiros, que vier a substituí-lo, ou 90% (noventa por cento) da variação nos termos dos arts.43 a 49 deste Ato das Disposições Constitucionais positiva da Receita Corrente Líquida, ambos para o período de Transitórias.(Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 12 (doze) meses, encerrado em junho do exercício anterior a que de 2016). 165 se refere à Lei Orçamentária.
 
 **Art. 42.** Fica instituído o Novo Regime Fiscal no âmbito dos orça- (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). mentos Fiscal e da Seguridade Social do Estado, que vigorará por 15 (quinze) exercícios financeiros, nos termos dos arts. 43 a 49 § 2º Os limites estabelecidos na forma do art.46, do § 1º do art. deste Ato das Disposições Constitucionais Transitórias. 99, alínea “e” do art.74, parágrafo único do art. 81, art. 136 e art. 148-A da Constituição Estadual não poderão ser superiores aos (Redação dada pela Emenda Constitucional nº 130, de 25 de setembro de estabelecidos nos termos deste artigo. 2025). (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016).
 
-**Art. 43.** Ficam estabelecidos, para cada exercício, limites indivi- dualizados para as despesas primárias correntes: § 3º A mensagem que encaminhar o projeto de Lei Orçamentária demonstrará os valores máximos de programação compatíveis (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). com os limites individualizados calculados na forma dos incisos
+**Art. 43.** Ficam estabelecidos, para cada exercício, limites individualizados para as despesas primárias correntes: § 3º A mensagem que encaminhar o projeto de Lei Orçamentária demonstrará os valores máximos de programação compatíveis (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). com os limites individualizados calculados na forma dos incisos
 
 I – do Poder Executivo; I e II do § 1º deste artigo. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016).
 
-II – do Poder Judiciário; § 4º As despesas primárias correntes autorizadas na Lei Orça- mentária Anual sujeitas aos limites de que trata este artigo não (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). poderão exceder os valores máximos demonstrados nos termos
+II – do Poder Judiciário; § 4º As despesas primárias correntes autorizadas na Lei Orçamentária Anual sujeitas aos limites de que trata este artigo não (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). poderão exceder os valores máximos demonstrados nos termos
 
 III – da Assembleia Legislativa; do § 3º deste artigo. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016).
 
@@ -5113,7 +5113,7 @@ III – despesas com aumento de capital de empresas estatais não artigo, confor
 
 III – Presidente do Tribunal de Justiça;
 
-I – despesas relativas à saúde, inclusive as aplicações mínimas de (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). recursos, no caso do Estado do Ceará, do produto de arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam IV – Procurador-Geral de Justiça; os arts. 157 e 159, inciso I, alínea “a”, e inciso II, da Constituição (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). Federal, deduzidas as parcelas que foram transferidas aos res- pectivos Municípios, bem como os critérios de rateio de recursos V – Presidente do Tribunal de Contas do Estado; da União vinculados à saúde destinados ao Estado do Ceará, e do (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). Estado aos seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais; VI – Defensor Público-Geral. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018).
+I – despesas relativas à saúde, inclusive as aplicações mínimas de (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). recursos, no caso do Estado do Ceará, do produto de arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam IV – Procurador-Geral de Justiça; os arts. 157 e 159, inciso I, alínea “a”, e inciso II, da Constituição (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). Federal, deduzidas as parcelas que foram transferidas aos respectivos Municípios, bem como os critérios de rateio de recursos V – Presidente do Tribunal de Contas do Estado; da União vinculados à saúde destinados ao Estado do Ceará, e do (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). Estado aos seus respectivos Municípios, objetivando a progressiva redução das disparidades regionais; VI – Defensor Público-Geral. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016). (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018).
 
 II – despesas relativas à Educação, inclusive as aplicações mínimas § 1º Compete ao Conselho de Governança Fiscal do Estado: de recursos a que se refere o art. 212 da Constituição Federal e art. (Inserido pela Emenda Constitucional nº 94 de 17 de dezembro de 2018). 216 da Constituição Estadual do Ceará. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro de 2016).
 
@@ -5153,9 +5153,9 @@ art. 43 deste Ato das Disposições Constitucionais Transitórias.
 
 **Art. 45.** No caso de descumprimento de limite individualizado, § 1º Adicionalmente ao disposto no caput, no caso de descumprimento aplicam-se, até o final do exercício de retorno das despesas aos do limite de que trata o inciso I do caput do art. 43 deste Ato das respectivos limites, aos Poderes e Órgãos elencados nos incisos I Disposições Constitucionais Transitórias, ficam vedadas: a VII do caput do art. 43 deste Ato das Disposições Constitucionais (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). Transitórias que o descumpriu, sem prejuízo de outras medidas, as seguintes vedações:169 I – a criação ou expansão de programas e linhas de financiamento, bem como a remissão, renegociação ou refinanciamento de dívi- (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). das que impliquem ampliação das despesas com subsídios e
 
-I – concessão, a qualquer título, de vantagem, aumento, reajuste subvenções; ou adequação de remuneração de membros do Poder ou de órgão, (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). de servidores e empregados públicos e militares, exceto dos deri- vados de sentença judicial ou de determinação legal decorrente de II – a concessão ou ampliação de incentivos ou benefício de natu- atos anteriores à entrada em vigor desta Emenda Constitucional; reza tributária, excetuado aqueles que impactem positivamente a arrecadação. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016).
+I – concessão, a qualquer título, de vantagem, aumento, reajuste subvenções; ou adequação de remuneração de membros do Poder ou de órgão, (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). de servidores e empregados públicos e militares, exceto dos derivados de sentença judicial ou de determinação legal decorrente de II – a concessão ou ampliação de incentivos ou benefício de natu- atos anteriores à entrada em vigor desta Emenda Constitucional; reza tributária, excetuado aqueles que impactem positivamente a arrecadação. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016).
 
-II – criação de cargo, emprego ou função que implique aumento de despesa; § 2º No caso de descumprimento de qualquer dos limites individua- lizados de que trata o caput do art. 43 deste Ato das Disposições (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). Constitucionais Transitórias, fica vedada a concessão da revisão
+II – criação de cargo, emprego ou função que implique aumento de despesa; § 2º No caso de descumprimento de qualquer dos limites individualizados de que trata o caput do art. 43 deste Ato das Disposições (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). Constitucionais Transitórias, fica vedada a concessão da revisão
 
 III – alteração de estrutura de carreira que implique aumento de geral prevista no inciso X do caput do art.37 da Constituição Federal. despesa; (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016).
 
@@ -5183,7 +5183,7 @@ II – estar acompanhada de medidas de compensação, por meio Agaci Fernandes �
 
 **Parágrafo único.** O disposto neste artigo não se aplica a anistia, dim – Tarcísio Monteiro – Teodorico Menezes – Tomaz Brandão. remissão, subsídio, crédito presumido, concessão de isenção, alteração de alíquota ou modificação de base de cálculo que PARTICIPANTES: implique redução de tributos ou contribuições, e outros benefícios, quando concedidos em caráter geral. Carlos Cruz – Carlos Macêdo – Casimiro Neto – Ciro Gomes – Ednaldo Bessa – Figueiredo Correia – José Bezerra – José Prado – Marcus (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016). Viana – Moésio Loyola.
 
-**Art. 49.** A tramitação de proposição elencada no caput do art. 58 da Constituição Estadual, quando acarretar aumento de despesa ou renúncia de receita, será suspensa por até vinte dias, a requeri- mento de um quarto dos membros da Casa, nos termos regimentais, para análise de sua compatibilidade com o Novo Regime Fiscal. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016).
+**Art. 49.** A tramitação de proposição elencada no caput do art. 58 da Constituição Estadual, quando acarretar aumento de despesa ou renúncia de receita, será suspensa por até vinte dias, a requerimento de um quarto dos membros da Casa, nos termos regimentais, para análise de sua compatibilidade com o Novo Regime Fiscal. (Inserido pela Emenda Constitucional nº 88, de 21 de dezembro 2016).
 
 **Art. 50.** Excepcionalmente, no exercício de 2024, os Poderes ou os órgãos de que trata o caput do art. 43 deste Ato de Disposições Constitucionais Transitórias poderão remanejar entre si parte do saldo positivo do limite individualizado de despesas primárias correntes aplicável no correspondente exercício. (Inserido pela Emenda Constitucional nº 124, de 18 de dezembro 2024).
 

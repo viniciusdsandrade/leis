@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37535"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37535/37535_texto_integral.pdf"
 sha256_fonte: "5e5c6f7b0a98dc91c036e2c0fffc72803fd6dee29043b8ddcd4befb20248e98d"
-sha256_texto: "eecf618328ce98fecb47fb19ea51d794b3d5217484cc2769d52a316d7f5b3132"
+sha256_texto: "8f171c1b227eecbe6f0b01eff3e1c4315cacf6cdf5a39e7ab26eb7117da13c09"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ INSTITUI A SEMANA DE MEIO AMBIENTE E SUSTENTABILIDADE DA MATA DE SANTA GENEBRA A
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Fica instituída, no calendário oﬁcial do Município de Campinas, a Semana de Meio Ambiente e Sustentabilidade da Mata de Santa Genebra a ser comemorada, anualmente, na semana do dia 14 de julho.
+**Art. 1º** - Fica instituída, no calendário oficial do Município de Campinas, a Semana de Meio Ambiente e Sustentabilidade da Mata de Santa Genebra a ser comemorada, anualmente, na semana do dia 14 de julho.
 
 **Art. 2º** - Durante a Semana de Meio Ambiente e Sustentabilidade prevista no art. 1º desta
 

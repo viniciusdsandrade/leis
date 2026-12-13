@@ -33,7 +33,7 @@ baixado_em: 2026-10-13
 
 **II** - supervisionar, inspecionar e coordenar todas as Unidades de Recuperação Social e demais órgãos componentes do sistema penitenciário;
 
-**III** - estabelecer convênios e parcerias com organizações governamentais federais, estaduais, municipais, organismos internacionais públicos ou privados, organizações não- governamentais e iniciativa privada para consecução dos seus objetivos;
+**III** - estabelecer convênios e parcerias com organizações governamentais federais, estaduais, municipais, organismos internacionais públicos ou privados, organizações não-governamentais e iniciativa privada para consecução dos seus objetivos;
 
 **IV** - convocar reunião com os diretores, os profissionais da área técnica e o pessoal lotado nas Unidades de Recuperação Social e demais órgãos do sistema penitenciário;
 

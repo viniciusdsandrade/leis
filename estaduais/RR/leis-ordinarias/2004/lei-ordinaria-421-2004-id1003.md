@@ -405,7 +405,7 @@ SUBSEÇÃO ÚNICA Da Avaliação Interna de Conhecimentos para a Progressão Ver
 
 #### CAPÍTULO VI Da Qualificação Profissional
 
-**Art. 32.** O DETRAN-RR desenvolverá programas de qualificação geral e especifica para os integrantes do quadro de pessoal. § Io A qualificação profissional dos servidores deverá resultar de programas regulares de cursos de treinamento e aperfeiçoamento, organizados e implementados pelo DETRAN- RR, objetivando:
+**Art. 32.** O DETRAN-RR desenvolverá programas de qualificação geral e especifica para os integrantes do quadro de pessoal. § Io A qualificação profissional dos servidores deverá resultar de programas regulares de cursos de treinamento e aperfeiçoamento, organizados e implementados pelo DETRAN-RR, objetivando:
 
 I - a formação inicial, a preparação do servidor para o exercício das atribuições dos cargos, propiciando conhecimentos, métodos, técnicas e habilidades adequadas;
 

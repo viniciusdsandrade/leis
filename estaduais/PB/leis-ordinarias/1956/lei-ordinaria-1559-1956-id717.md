@@ -21,7 +21,7 @@ LEI N. 1.559, de 19 de outubro de 1956. eytoriza a doação de pre dio publico.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Govêrno do Estado autoriza- do a doar à Prefeitura Municipal de Bananeiras o prédio da an- tiga Escola Elementar Mixta de Borborema, situado na vila de igual nome e pertencente ao Patrimônio Estadual.
+**Art. 1°** - Fica o Govêrno do Estado autorizado a doar à Prefeitura Municipal de Bananeiras o prédio da antiga Escola Elementar Mixta de Borborema, situado na vila de igual nome e pertencente ao Patrimônio Estadual.
 
 **Art. 2°** - Esta le1 entrará em v1gôr, na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraiba, em João Pessoa, 19 de outubro de 1956, 68e da Proclamação da Repú blica.
 

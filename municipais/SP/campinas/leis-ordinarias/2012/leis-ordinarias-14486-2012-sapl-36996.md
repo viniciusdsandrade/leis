@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JAIRS
 fonte: "https://sapl.campinas.sp.leg.br/norma/36996"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36996/36996_texto_integral.pdf"
 sha256_fonte: "cdeae67a985828efdad76d215e61b5619701881076060020706e77920ec09e39"
-sha256_texto: "e47936acfa838d2d2a23684823c74fd429a4a85209104e2d02018b896468df8f"
+sha256_texto: "6a74badbb4c380d24d3760dbed4b8351740a7e2d57e03df2655d5b587292e90b"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.486 DE 09 DE NOVEMBRO DE 2012 DISPÕE SOBRE VAGAS EM EMEIS, CEMEIS, N
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** A presente Lei visa garantir a prioridade de vagas em EMEIs, CEMEIs, Naves Mães e Creches para crianças em idade compatível, ﬁlhos e ﬁlhas de vítimas de violência de gênero, de natureza física e/ou sexual.
+**Art. 1º** A presente Lei visa garantir a prioridade de vagas em EMEIs, CEMEIs, Naves Mães e Creches para crianças em idade compatível, filhos e filhas de vítimas de violência de gênero, de natureza física e/ou sexual.
 
 **Parágrafo único** Ficam as creches, municipais e conveniadas, responsáveis pelo atendimento descrito neste artigo.
 
@@ -33,11 +33,11 @@ I - cópia do boletim de ocorrência ou de qualquer outro documento expedido pel
 
 II - cópia de exame de corpo delito;
 
-III - notiﬁcação do Serviço Municipal de Saúde com a conﬁguração da violência de gênero;
+III - notificação do Serviço Municipal de Saúde com a configuração da violência de gênero;
 
-IV - notiﬁcação de entidades de defesa dos direitos da mulher;
+IV - notificação de entidades de defesa dos direitos da mulher;
 
-V- notiﬁcações de entidades de defesa dos direitos humanos.
+V- notificações de entidades de defesa dos direitos humanos.
 
 **Art. 3º** Será concedida e garantida transferência de uma creche para outra - na esfera da rede municipal - de acordo com a necessidade de mudança de endereço da mãe, com vistas à garantia de segurança da mulher e das crianças.
 

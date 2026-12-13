@@ -23,7 +23,7 @@ Concede o título de Cidadão do Estado de Rondônia ao Senhor Ministro José Ed
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "r' do inciso I do Art. 166 do Regimento Interno, e eu, Marcos Donadon, Presidente, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "r' do inciso I do Art. 166 do Regimento Interno, e eu, Marcos Donadon, Presidente, promulgo o seguinte Decreto Legislativo:
 
 título honorífico de Cidadão do Estado de drade Vieira.
 

@@ -318,7 +318,7 @@ IV – capacidade do mutuário para pagar os encargos do empréstimo;
 
 b) os empréstimos têm o prazo mínimo de 180 (cento e oitenta) dias e máximo de 5 (cinco) anos;
 
-c) os prazos de carência e amortização devem ser compatíveis com a capacidade de pagamento da empresa mutuária, apurada mediante análise de sua situação econômico- financeira;
+c) os prazos de carência e amortização devem ser compatíveis com a capacidade de pagamento da empresa mutuária, apurada mediante análise de sua situação econômico-financeira;
 
 d) os empréstimos são garantidos por direitos reais de garantia, reserva de domínio, (\*) alienação fiduciária ou outras garantias a juízo do Banco Central, ressalvado o contido em 18–7–2–28;
 

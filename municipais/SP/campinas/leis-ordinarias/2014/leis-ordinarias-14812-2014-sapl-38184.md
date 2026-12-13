@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA EXECUTIVO MUNIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/38184"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38184/38184_texto_integral.pdf"
 sha256_fonte: "e1fad182887543738fc00558504bdd9fd49365bf4b0f0db42569705b4abb959b"
-sha256_texto: "aefddbb939aec30f163d5c2167ba4ce910e55bdee1cb69a8bdaa0faf4e412812"
+sha256_texto: "32c079e1aefec098baf583ba7d288a7b3c93425c664c8f5cd47a9dfbf2c1ff7b"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - Fica alterado o art. 6º da Lei nº 14.744, de 20 de dezembro de 2013, que passa a vigorar com a seguinte redação: “ Art. 6º - Fica a mesa da Câmara Municipal autorizada a solicitar do Executivo a abertura de créditos adicionais suplementares, para reforço de suas dotações, até o limite de 20% (vinte por cento) do orçamento do Legislativo, não sendo computadas neste limite as aberturas que ocorrerem dentro da mesma ação.
 
-**Parágrafo único.** Excluem-se do limite fixado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insufi ciência nas dotações relativas a:
+**Parágrafo único.** Excluem-se do limite fixado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insuficiência nas dotações relativas a:
 
 I - pessoal e encargos sociais, benefícios previdenciários, PASEP, auxílio alimentação e vale transporte aos servidores do Legislativo;
 

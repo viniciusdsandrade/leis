@@ -1039,15 +1039,15 @@ OBJETIVOS ESTRATÉGICOS
 
 Inclusão Social, Participação e Fortalecimento Comunitário
 
- Oportunizar o acesso das famílias beneficiárias às políticas públicas  Ampliar a cobertura e facilitar o acesso das famílias beneficiárias às políticas sociais e econômicas.  Ampliar e qualificar os espaços de participação e gestão social, com ênfase nos Conselhos de UCs.  Apoiar organizações de povos e comunidades tradicionais para fortalecimento das economias da sociobiodiversidade.  Promover o acesso qualificado às UCs para todos os segmentos da população.
+• Oportunizar o acesso das famílias beneficiárias às políticas públicas • Ampliar a cobertura e facilitar o acesso das famílias beneficiárias às políticas sociais e econômicas. • Ampliar e qualificar os espaços de participação e gestão social, com ênfase nos Conselhos de UCs. • Apoiar organizações de povos e comunidades tradicionais para fortalecimento das economias da sociobiodiversidade. • Promover o acesso qualificado às UCs para todos os segmentos da população.
 
 Ordenamento Territorial, Regularização e Governança Ambiental
 
- Aprimorar a emissão de autorizações diretas e manifestações para licenciamento ambiental.  Aprimorar ações de fiscalização e controle do desmatamento e incêndios.  Aprimorar o procedimento e incrementar a elaboração de instrumentos de compatibilização e afirmação de direitos.  Aprimorar os instrumentos de gestão territorial integrada.  Aprimorar e ampliar a regularização fundiária nas UCs.  Incrementar e aprimorar instrumentos fundamentais para a gestão das UCs.
+• Aprimorar a emissão de autorizações diretas e manifestações para licenciamento ambiental. • Aprimorar ações de fiscalização e controle do desmatamento e incêndios. • Aprimorar o procedimento e incrementar a elaboração de instrumentos de compatibilização e afirmação de direitos. • Aprimorar os instrumentos de gestão territorial integrada. • Aprimorar e ampliar a regularização fundiária nas UCs. • Incrementar e aprimorar instrumentos fundamentais para a gestão das UCs.
 
 Manejo, Conservação, Clima e Restauração
 
- Ampliar a área manejada com fogo em UCs e aprimorar o Manejo Integrado do Fogo.  Atuar proativamente no enfrentamento das mudanças do clima e incluir a temática nos instrumentos de planejamento e gestão.  Intensificar a restauração ecológica.  Intensificar o diagnóstico e a proteção de espécies ameaçadas de extinção.  Intensificar o manejo de espécies exóticas invasoras.  Ampliar, diversificar e ordenar os serviços e atividades de apoio à visitação em UCs.
+• Ampliar a área manejada com fogo em UCs e aprimorar o Manejo Integrado do Fogo. • Atuar proativamente no enfrentamento das mudanças do clima e incluir a temática nos instrumentos de planejamento e gestão. • Intensificar a restauração ecológica. • Intensificar o diagnóstico e a proteção de espécies ameaçadas de extinção. • Intensificar o manejo de espécies exóticas invasoras. • Ampliar, diversificar e ordenar os serviços e atividades de apoio à visitação em UCs.
 
 Em síntese, os Objetivos Estratégicos em Processos Estruturantes e Finalísticos consolidam a base operacional indispensável para que o ICMBio cumpra sua missão de conservar a biodiversidade e promover o uso sustentável dos recursos naturais. Eles estabelecem um alicerce de ações integradas, que envolve desde o manejo adaptativo e a proteção territorial até a participação social, a gestão da informação, a prevenção de incêndios, o combate a ilícitos ambientais e o fortalecimento de políticas baseadas em ciência.
 
@@ -1069,19 +1069,19 @@ OBJETIVOS ESTRATÉGICOS
 
 Infraestrutura, Sistemas e Gestão da Informação
 
- Ampliar e modernizar a infraestrutura nas UCs.  Aprimorar a gestão da informação e a infraestrutura de dados e sistemas.  Implementar as Infraestruturas de dados previstas pelo Comitê de Geoinformação e pelo Catálogo de Dados e Metadados do ICMBio.
+• Ampliar e modernizar a infraestrutura nas UCs. • Aprimorar a gestão da informação e a infraestrutura de dados e sistemas. • Implementar as Infraestruturas de dados previstas pelo Comitê de Geoinformação e pelo Catálogo de Dados e Metadados do ICMBio.
 
 Gestão Institucional, Governança e Normativos
 
- Aprimorar a estrutura organizacional e a gestão por processos.  Elaborar e aperfeiçoar instrumentos normativos e orientadores da ação institucional.  Fortalecer a governança e a coordenação interinstitucional em áreas estratégicas para o ICMBio.  Incrementar a capacidade de gestão e execução de recursos orçamentários e externos.
+• Aprimorar a estrutura organizacional e a gestão por processos. • Elaborar e aperfeiçoar instrumentos normativos e orientadores da ação institucional. • Fortalecer a governança e a coordenação interinstitucional em áreas estratégicas para o ICMBio. • Incrementar a capacidade de gestão e execução de recursos orçamentários e externos.
 
 Pessoas, Capacitação e Ambientes de Trabalho
 
- Capacitar e treinar servidores, parceiros e colaboradores.  Estruturar a força de trabalho e melhorar suas condições de suporte.
+• Capacitar e treinar servidores, parceiros e colaboradores. • Estruturar a força de trabalho e melhorar suas condições de suporte.
 
 Conhecimento, Comunicação e Informação Institucional
 
- Estruturar e aprimorar a comunicação e a informação institucional.  Fomentar a produção, reconhecimento e divulgação de conhecimentos e saberes apropriados à gestão da biodiversidade.
+• Estruturar e aprimorar a comunicação e a informação institucional. • Fomentar a produção, reconhecimento e divulgação de conhecimentos e saberes apropriados à gestão da biodiversidade.
 
 Infraestrutura adequada, sistemas modernos, governança institucional fortalecida e normativos atualizados criam um ambiente que viabiliza decisões responsáveis, maior eficiência no uso dos recursos públicos e capacidade operacional compatível com a complexidade da gestão das Unidades de Conservação. Esse conjunto de objetivos garante que o Instituto esteja preparado para responder com agilidade aos desafios ambientais, administrativos e tecnológicos do país.
 
@@ -1173,11 +1173,11 @@ No âmbito das coordenações especializadas, destaca-se a Divisão de Inovaçã
 
 | EIXO DE ATUAÇÃO | ATRIBUIÇÕES DO NIT |
 | --- | --- |
-| Gestão da Política de Inovação Tecnológica |  Zelar pela implementação da Política de Inovação Tecnológica. Conduzir o processo de gestão da inovação em parceria com as áreas temáticas. Propor diretrizes, em conjunto com o Comitê de Inovação, para aplicação de recursos provenientes de projetos de inovação. |
-| Proteção da Propriedade Intelectual |  Avaliar e classificar resultados de P&D&I quanto ao potencial de proteção intelectual. Avaliar a pertinência e promover a proteção das criações desenvolvidas na instituição. Opinar sobre a conveniência de divulgação de criações passíveis de proteção. |
-| Transferência de Tecnologia |  Desenvolver estudos e estratégias para transferência de tecnologias geradas pelo ICMBio. Emitir parecer técnico sobre contratos de transferência de tecnologia e licenciamento. Gerir acordos de transferência com apoio dos responsáveis pelas criações, garantindo proteção adequada das inovações. |
-| Integração Institucional e Apoio ao Comitê de Inovação |  Atuar como órgão técnico especializado na articulação com o Comitê de Inovação. Subsidiar o Comitê na análise de projetos, parcerias e diretrizes estratégicas. Integrar-se às diretorias, coordenações e CNPCs para alinhar fluxos de inovação. |
-| Arranjos Institucionais para Funcionamento |  Possibilidade de estabelecer parceria com fundação de apoio para execução das competências e operacionalização do NIT. |
+| Gestão da Política de Inovação Tecnológica | • Zelar pela implementação da Política de Inovação Tecnológica.• Conduzir o processo de gestão da inovação em parceria com as áreas temáticas.• Propor diretrizes, em conjunto com o Comitê de Inovação, para aplicação de recursos provenientes de projetos de inovação. |
+| Proteção da Propriedade Intelectual | • Avaliar e classificar resultados de P&D&I quanto ao potencial de proteção intelectual.• Avaliar a pertinência e promover a proteção das criações desenvolvidas na instituição.• Opinar sobre a conveniência de divulgação de criações passíveis de proteção. |
+| Transferência de Tecnologia | • Desenvolver estudos e estratégias para transferência de tecnologias geradas pelo ICMBio.• Emitir parecer técnico sobre contratos de transferência de tecnologia e licenciamento.• Gerir acordos de transferência com apoio dos responsáveis pelas criações, garantindo proteção adequada das inovações. |
+| Integração Institucional e Apoio ao Comitê de Inovação | • Atuar como órgão técnico especializado na articulação com o Comitê de Inovação.• Subsidiar o Comitê na análise de projetos, parcerias e diretrizes estratégicas.• Integrar-se às diretorias, coordenações e CNPCs para alinhar fluxos de inovação. |
+| Arranjos Institucionais para Funcionamento | • Possibilidade de estabelecer parceria com fundação de apoio para execução das competências e operacionalização do NIT. |
 
 Os Centros Nacionais de Pesquisa e Conservação - CNPC constituem o núcleo técnico-científico da inovação no ICMBio. Especializados por táxon, bioma, ecossistema ou tema transversal, os CNPCs produzem conhecimento aplicado, desenvolvem tecnologias sociais, validam metodologias de monitoramento, criam ferramentas de gestão e contribuem com dados essenciais para a inovação institucional. A interface entre CNPC e NIT é estratégica: enquanto os centros produzem conhecimento e soluções inovadoras, o NIT fornece os instrumentos necessários para proteger, qualificar e transferir os resultados, garantindo que inovações geradas no Instituto sejam devidamente reconhecidas, protegidas, difundidas e utilizadas pela sociedade e pela gestão ambiental.
 

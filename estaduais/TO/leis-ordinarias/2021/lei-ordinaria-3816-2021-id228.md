@@ -21,7 +21,7 @@ O Governador do Estado do Tocantins,
 
 Faço saber que a Assembleia Legislativa do Estado do Tocantins decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** É o Poder Executivo autorizado a realizar concessão e demais parcerias público- privadas previstas no art. 1º, §3º, da Lei Estadual 3.666, de 13 de maio de 2020, acerca dos serviços, áreas ou instalações para a exploração de atividades de visitação voltadas à educação ambiental, à preservação e conservação do meio ambiente, ao turismo ecológico, à interpretação ambiental e à recreação em contato com a natureza, precedida ou não da execução de obras de infraestrutura, nas seguintes unidades de conservação estaduais:
+**Art. 1º** É o Poder Executivo autorizado a realizar concessão e demais parcerias público-privadas previstas no art. 1º, §3º, da Lei Estadual 3.666, de 13 de maio de 2020, acerca dos serviços, áreas ou instalações para a exploração de atividades de visitação voltadas à educação ambiental, à preservação e conservação do meio ambiente, ao turismo ecológico, à interpretação ambiental e à recreação em contato com a natureza, precedida ou não da execução de obras de infraestrutura, nas seguintes unidades de conservação estaduais:
 
 I - Parque Estadual do Jalapão, criado pela Lei Estadual nº 1.203, de 12 de janeiro de 2001;
 

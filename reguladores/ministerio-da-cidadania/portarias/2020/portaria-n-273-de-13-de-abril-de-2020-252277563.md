@@ -241,7 +241,7 @@ Valor Aprovado: R$ 155.592,36
 
 Prazo de Captação: 14/04/2020 à 31/12/2020
 
-Resumo do Projeto: Criação, edição, impressão e publicação de periódico intitulado "A Mente Cósmica" e do jogo de cartas educativo, que visa inspirar leitores pela busca e aprimoramento de seus conhecimentos e valores humanísticos. Vivemos um momento muito contraditório que apesar dos grandes avanços tecnológico a população muito pouco sabe sobre ciência e cultura, tendo por ﬁm um pseudoconhecimento ou pseudocultura.
+Resumo do Projeto: Criação, edição, impressão e publicação de periódico intitulado "A Mente Cósmica" e do jogo de cartas educativo, que visa inspirar leitores pela busca e aprimoramento de seus conhecimentos e valores humanísticos. Vivemos um momento muito contraditório que apesar dos grandes avanços tecnológico a população muito pouco sabe sobre ciência e cultura, tendo por fim um pseudoconhecimento ou pseudocultura.
 
 201876 - Processo criativo
 

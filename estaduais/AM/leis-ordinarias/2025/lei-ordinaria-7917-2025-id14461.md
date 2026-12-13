@@ -23,7 +23,7 @@ DECRETA:
 
 **Art. 1º** Fica instituído o Plano Estadual de Comunicação Humanizada (PECOH) para profissionais de saúde que atuem em procedimentos hospitalares de pré-natal e de parto no Estado do Amazonas.
 
-**Art. 2º** O Plano Estadual de Comunicação Humanizada (PECOH) é destinado a profissionais de saúde que atuem em procedimentos de parto ou em acompanhamento de pré- natal na rede pública de saúde do Estado do Amazonas.
+**Art. 2º** O Plano Estadual de Comunicação Humanizada (PECOH) é destinado a profissionais de saúde que atuem em procedimentos de parto ou em acompanhamento de pré-natal na rede pública de saúde do Estado do Amazonas.
 
 **Parágrafo único.** Os profissionais de saúde referidos nesta Lei consistem, especialmente, em obstetras, pediatras, anestesistas e profissionais enfermeiros.
 

@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N.° 3.188 , de 20 de Agôsto de 1964 Estabelece a vigência da
 
-Lei n° 3.172/64, que fixou o efetivo da Polícia Militar do Estado, para o corrente exercício, e dá outras provi- dências.
+Lei n° 3.172/64, que fixou o efetivo da Polícia Militar do Estado, para o corrente exercício, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

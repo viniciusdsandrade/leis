@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Os cargos de Secretário do Conselho Penitenciário e Secretário da Diretoria do Forum da Capital, integrantes do Quadro Perma - nente do Estado, ambos isolados, de provimento efetivo, nível F-24, passam a ser classificados no mesmo nível, F-26, dos cargos de Diretor da Secreta - ria da Secção da Ordem dos Advogados e de Secretário da Junta Comercial d o Estado.
 
-**Art. 2º** - Fica criado no Quadro Permanente de Estado, o car- go isolado de provimento efetivo de Ansistente Administrativo, Nível F-23, com lotação fixada no Serviço Central de Administração da Secretaria de Educação e Cultura.
+**Art. 2º** - Fica criado no Quadro Permanente de Estado, o cargo isolado de provimento efetivo de Ansistente Administrativo, Nível F-23, com lotação fixada no Serviço Central de Administração da Secretaria de Educação e Cultura.
 
 **Art. 3º** - Para atender, no corrente exercício, ao cumprimento do disposto no artigo anterior, fica o Chefe do Poder Executivo autorizado a \*+ brir crédito especial até à quantia de CR$ 180. 000, 00 (conto e trita mil cruzel - ros).
 

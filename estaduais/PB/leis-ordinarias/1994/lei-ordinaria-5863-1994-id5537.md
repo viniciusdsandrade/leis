@@ -25,7 +25,7 @@ Art. lQ - Fica deno mina da "Art ur Frei re de Figu eire- do", a rodo via PB-1 0
 
 Art. 2Q - Esta Lei entr ará em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pess oa, 07 de janei ro de 199 4 ; 106Q da Procl amaç ão da Repú bli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pess oa, 07 de janei ro de 199 4 ; 106Q da Procl amaç ão da Repú blica.
 
 f2\_-~ C!CERO DE GOVERNADOR EM
 

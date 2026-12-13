@@ -21,7 +21,7 @@ Ementa: DISPÕE sobre o Quadro de Pessoal da Assembléia Legislativa do Amazonas
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra “a”, do ítem I, do artigo 20, da Resolução Legislativa nº 181/91 - Regimento Interno - e artigo 20, da Constituição Estadual, faz saber aos que a presente virem, que “AD REFERENDUM”, do douto Plená-rio, promulga a seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra “a”, do ítem I, do artigo 20, da Resolução Legislativa nº 181/91 - Regimento Interno - e artigo 20, da Constituição Estadual, faz saber aos que a presente virem, que “AD REFERENDUM”, do douto Plenário, promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 
@@ -41,7 +41,7 @@ Parágrafo Único - Os critérios de maior tempo no Serviço Público e maior id
 
 Parágrafo Único - A transposição ao cargo de Técnico Auxiliar, Classe Singular, ao servidor estável que estiver exercendo, na data da aprovação desta Resolução, as atividades de Taquígrafo ou Relator de Atas.
 
-**Art. 6º** - Os servidores da Assembléia Legislativa que integram o Quadro Suplementar, permanecerão regidos pelos termos da Lei nº 2018, de 17 de janeiro de 1991, respeitadas as alterações promovi-das pela Lei n° 2083, de 25 de outubro de 1991.
+**Art. 6º** - Os servidores da Assembléia Legislativa que integram o Quadro Suplementar, permanecerão regidos pelos termos da Lei nº 2018, de 17 de janeiro de 1991, respeitadas as alterações promovidas pela Lei n° 2083, de 25 de outubro de 1991.
 
 Parágrafo Único - Ato do Presidente da Assembléia Legislativa ratificará os servidores do Quadro Suplementar, considerando-se extintos os cargos que excederem aquele registro.
 
@@ -61,7 +61,7 @@ GRUPO OCUPACIONAL CARGO QUANT. CLASSE NÍVEL GRUPO I: Atividades de Nível Super
 
 QUALIFICAÇÃO MÍNIMA PARA OCUPAÇÃO DOS CARGOS
 
-CARGO CLASSE QUALIFICAÇÃO PROCURADOR SINGULAR Graduação em curso superior, com formação na área de Direito e inscrição na Ordem dos Advogados do Brasil, Seccio-nal do Amazonas. AUDITOR INTERNO SINGULAR Graduação em curso superior, com formação em uma das seguintes áreas: Economia, Administração, Contabilidade, Engenharia ou Matemática e inscrição no res-pectivo Conselho Regional. ASSESSOR TÉCNICO 1ª 2ª 3ª Mínimo de 10 anos de serviços prestados a Assembléia Legislativa/AM. Mínimo de 05 anos de servi-ços prestados a Assembléia Legislativa/AM. Graduação em curso superior. TÉCNICO AUXILIAR SINGULAR Nível universitário ASSISTENTE LEGISLATIVO 1ª 2ª Mínimo de 08 anos de serviços prestados a Assembléia Legislativa/AM. Mínimo de 03 anos de serviços prestados à Assembléia Legislativa/AM. Conclusão do curso de 2º grau. AUXILIAR LEGISLATIVO 1ª 2a 3a Mínimo de 08 anos de serviços prestados à Assembléia Legislativa/AM. Mínimo de 03 anos de serviços prestados à Assembléia Legislativa/AM. Conclusão do curso de 1º grau. AGENTE LEGISLATIVO 1ª 2a 3a 1º grau incompleto ASSESSOR LEGISLATIVO ESPECIAL 1 a 2a 3a Mínimo de 25 anos de serviços prestados à Assembléia Legislativa/AM. Mínimo de 20 anos de serviços prestados a Assembléia Legislativa/AM. Mínimo de 15 anos de
+CARGO CLASSE QUALIFICAÇÃO PROCURADOR SINGULAR Graduação em curso superior, com formação na área de Direito e inscrição na Ordem dos Advogados do Brasil, Seccional do Amazonas. AUDITOR INTERNO SINGULAR Graduação em curso superior, com formação em uma das seguintes áreas: Economia, Administração, Contabilidade, Engenharia ou Matemática e inscrição no respectivo Conselho Regional. ASSESSOR TÉCNICO 1ª 2ª 3ª Mínimo de 10 anos de serviços prestados a Assembléia Legislativa/AM. Mínimo de 05 anos de serviços prestados a Assembléia Legislativa/AM. Graduação em curso superior. TÉCNICO AUXILIAR SINGULAR Nível universitário ASSISTENTE LEGISLATIVO 1ª 2ª Mínimo de 08 anos de serviços prestados a Assembléia Legislativa/AM. Mínimo de 03 anos de serviços prestados à Assembléia Legislativa/AM. Conclusão do curso de 2º grau. AUXILIAR LEGISLATIVO 1ª 2a 3a Mínimo de 08 anos de serviços prestados à Assembléia Legislativa/AM. Mínimo de 03 anos de serviços prestados à Assembléia Legislativa/AM. Conclusão do curso de 1º grau. AGENTE LEGISLATIVO 1ª 2a 3a 1º grau incompleto ASSESSOR LEGISLATIVO ESPECIAL 1 a 2a 3a Mínimo de 25 anos de serviços prestados à Assembléia Legislativa/AM. Mínimo de 20 anos de serviços prestados a Assembléia Legislativa/AM. Mínimo de 15 anos de
 
 serviços prestados à Assembléia Legislativa/AM. Mínimo de 10 anos de serviços prestados à Assembléia Legislativa/AM.
 

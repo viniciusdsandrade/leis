@@ -26,7 +26,7 @@ Tendo em vista os testes integrados do novo Cadastro do Selic e considerando o d
 
 I - participante: nome e seu número identificador no Selic (Ninst);
 
-II - funcionário responsável: nome, cargo, telefone e "e- mail"; e
+II - funcionário responsável: nome, cargo, telefone e "email"; e
 
 III - substituto eventual do funcionário responsável: nome, cargo, telefone e "e-mail".
 

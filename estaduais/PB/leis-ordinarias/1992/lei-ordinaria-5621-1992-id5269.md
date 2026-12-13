@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.621 , de 06 de julho de 19 92
 
-Reconhece de Utilidade Pública a Asso- ciação Comunitár ia Educativa Moradores de Belo Monte (ACEMBEM) e dá outras providênc ias.
+Reconhece de Utilidade Pública a Associação Comunitár ia Educativa Moradores de Belo Monte (ACEMBEM) e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seg11inte Lei:
 
-Art. lO - Fica reconhecid a de Utilidade Pública a As- sociação Comunitár ia Educativa Moradores de Belo Monte (ACEMBEM), com sede no distrito de Belo Monte e foro na cidade de Cacimba de Areia, neste Estado.
+Art. lO - Fica reconhecid a de Utilidade Pública a Associação Comunitár ia Educativa Moradores de Belo Monte (ACEMBEM), com sede no distrito de Belo Monte e foro na cidade de Cacimba de Areia, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de julho de 1992; 1040 da Proclamaç ão da República .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992; 1040 da Proclamaç ão da República .
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

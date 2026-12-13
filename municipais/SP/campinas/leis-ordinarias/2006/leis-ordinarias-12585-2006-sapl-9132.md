@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DARIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/9132"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/9132/9132_texto_integral.pdf"
 sha256_fonte: "68967b8a05031d96f43fbd585ff9b49500393e4b32f917e2a7f629f16e71b2ef"
-sha256_texto: "30a5a8b1777672dc5179bb9577225c2837ace2e60e76004a4ce760a983dc02d4"
+sha256_texto: "04fa8c049e623c2afebb7db9cc072d90fe0e7ee6c5bb672a9ca12d39fd373f1d"
 baixado_em: "2026-10-22"
 ---
 
@@ -69,17 +69,13 @@ ANEXO ÚNICO GRUPO A: (QUALIDADE DA ÁGUA E DO AR):
 
 3) IDA do tratamento de esgoto domiciliar terá como objetivo medir a qualidade e capacidade de tratamento de esgotos em estações de tratamento, dentro dos parâmetros estabelecidos pelo órgão ambiental do Estado de São Paulo. AVALIAÇÃO 100% DE DISTRIBUIÇÃO ............................................................................................... NOTA DEZ 75% a 99% ................................................................................................................... NOTA 7,5 50% A 74% ................................................................................................................... NOTA 5,0 ABAIXO DE 50% ......................................................................................................... NOTA ZERO
 
-4) IDA de poluição atmosférica terá como objetivo medir a qualidade do ar em relação aos particulados, e será medido pelo IGQA (ÍNDICE GERAL DE QUALIDADE DO AR) em estações móveis a serem operadas pela CETESB, ou outro órgão de igual capacitação técnica.
-
-IGQA BOM .................................................................................................................... NOTA DEZ
+4) IDA de poluição atmosférica terá como objetivo medir a qualidade do ar em relação aos particulados, e será medido pelo IGQA (ÍNDICE GERAL DE QUALIDADE DO AR) em estações móveis a serem operadas pela CETESB, ou outro órgão de igual capacitação técnica. AVALIAÇÃO IGQA BOM .................................................................................................................... NOTA DEZ
 
 IGQA REGULAR .............................................................................................................. NOTA 5,0 IGQA INADEQUADO ................................................................................................. NOTA ZERO
 
 GRUPO B (RESÍDUOS SÓLIDOS URBANOS):
 
-IDA de Reciclagem de resíduos urbanos domiciliares terá como objetivo medir a capacidade da municipalidade em segregar na origem, os resíduos passíveis de serem reaproveitados como matéria prima.
-
-ATÉ 30% DO TOTAL ...................................................................................................... NOTA DEZ DE 20% a 29 %. ............................................................................................................ NOTA 7,5 DE 10% a 19%.. ............................................................................................................ NOTA 5,0 ABAIXO DE 10% ......................................................................................................... NOTA ZERO
+IDA de Reciclagem de resíduos urbanos domiciliares terá como objetivo medir a capacidade da municipalidade em segregar na origem, os resíduos passíveis de serem reaproveitados como matéria prima. AVALIAÇÃO ATÉ 30% DO TOTAL ...................................................................................................... NOTA DEZ DE 20% a 29 %. ............................................................................................................ NOTA 7,5 DE 10% a 19%.. ............................................................................................................ NOTA 5,0 ABAIXO DE 10% ......................................................................................................... NOTA ZERO
 
 2) IDA de compostagem de RSU (inclui aparas e galharias) terá como objetivo medir a qualidade de destinação e reaproveitamento de matérias orgânicas como adubo orgânico para uso de agricultura e paisagismo. AVALIAÇÃO ATÉ 10% DO TOTAL ...................................................................................................... NOTA DEZ DE 5 % a 9 % ................................................................................................................ NOTA 7,5 DE 1% a 4% .................................................................................................................. NOTA 5,0 ABAIXO DE 1%. .......................................................................................................... NOTA ZERO
 
@@ -89,15 +85,11 @@ IDA de coleta RSUD terá como objetivo medir o índice de limpeza urbana existen
 
 5) IDA de tratamento de resíduos industriais, terá como objetivo medir a capacidade do parque industrial do município em reciclar as sobras dos materiais dos processos produtivos, bem como tratar os efluentes líquidos, sólidos e gasosos. AVALIAÇÃO 100% DE TRATAMENTO................................................................................................. NOTA DEZ DE 75% A 99% ............................................................................................................. NOTA 7,5 DE 50% A 74% ............................................................................................................. NOTA 5,0 ABAIXO DE 50% ......................................................................................................... NOTA ZERO
 
-6) IDA de coleta e tratamento de resíduos hospitalares, terá como objetivo medir o índice de capacidade da municipalidade em gerenciar o tratamento dos resíduos do serviço da saúde gerados no município, no âmbito dos estabelecimentos de saúde públicos e privados.
-
-100% DE TRATAMENTO.................................................................................................. NOTA DEZ DE 75% A 99% ............................................................................................................. NOTA 7,5 DE 50% A 74% ............................................................................................................. NOTA 5,0
+6) IDA de coleta e tratamento de resíduos hospitalares, terá como objetivo medir o índice de capacidade da municipalidade em gerenciar o tratamento dos resíduos do serviço da saúde gerados no município, no âmbito dos estabelecimentos de saúde públicos e privados. AVALIAÇÃO 100% DE TRATAMENTO.................................................................................................. NOTA DEZ DE 75% A 99% ............................................................................................................. NOTA 7,5 DE 50% A 74% ............................................................................................................. NOTA 5,0
 
 ABAIXO DE 50% ......................................................................................................... NOTA ZERO
 
-7) IDA de Destinação Final dos RSU, terá como objetivo, medir a capacidade da municipalidade em destinar e tratar corretamente os RSU gerados no âmbito do município, conforme inventário realizado pela CETESB, ou outra entidade de igual capacidade técnica, de forma regular, que estabelece as condições de operação de aterros sanitários.
-
-CONDIÇÕES ADEQUADAS .............................................................................. IQR ENTRE 8,0 E 10,0 CONDIÇÕES CONTROLADAS ............................................................................. IQR ENTRE 6,0 E 8,0 CONDIÇÕES INADEQUADAS ............................................................................. IQR ENTRE 0,0 E 6,0
+7) IDA de Destinação Final dos RSU, terá como objetivo, medir a capacidade da municipalidade em destinar e tratar corretamente os RSU gerados no âmbito do município, conforme inventário realizado pela CETESB, ou outra entidade de igual capacidade técnica, de forma regular, que estabelece as condições de operação de aterros sanitários. AVALIAÇÃO CONDIÇÕES ADEQUADAS .............................................................................. IQR ENTRE 8,0 E 10,0 CONDIÇÕES CONTROLADAS ............................................................................. IQR ENTRE 6,0 E 8,0 CONDIÇÕES INADEQUADAS ............................................................................. IQR ENTRE 0,0 E 6,0
 
 GRUPO C (PRESERVAÇÃO DE ÁREAS VERDES):
 

@@ -81,9 +81,9 @@ Diretor da Unidade e Técnico FG-6
 
 Chefe de Plantão FG-2
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/12/2018, às 12:14, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 27/12/2018, às 12:14, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 4193105 e o código CRC 34EC05FF.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4193105 e o código CRC 34EC05FF.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.461405/2018-16 SEI nº 4193105
 

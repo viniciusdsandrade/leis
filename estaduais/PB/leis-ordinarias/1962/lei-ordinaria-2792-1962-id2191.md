@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica o Poder Executivo autorizado a con ceder a Dª Alzira Santos de Melo, viúva do ex-sargento da Polí cla Militar do Estado, Manoel Pinto de Melo, uma pensão mensal de 0$ 2.000,00 (dois mil cruzeiros).
 
-**Parágrafo único** - O Decreto Executivo que insti- tuir a pensão de que trata êste artigo, dividirá, a metade para a viúva e a outra, em partes iguais, entre os filhos menores, os quais perderão o direito ao benefício ao atingirem a maioridade.
+**Parágrafo único** - O Decreto Executivo que instituir a pensão de que trata êste artigo, dividirá, a metade para a viúva e a outra, em partes iguais, entre os filhos menores, os quais perderão o direito ao benefício ao atingirem a maioridade.
 
 Art. 2ª - É o Governador do Estado igualmente auto rizado a abrir o crédito especial necessário à execução desta Lel, até a importância de C$ 24.000,00 (vinte e quatro mil cruzeiros).
 

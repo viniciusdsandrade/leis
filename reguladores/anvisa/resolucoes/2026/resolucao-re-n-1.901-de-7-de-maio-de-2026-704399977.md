@@ -122,7 +122,7 @@ PRINCIPIA PROTETOR SOLAR FPS 99 PS-01
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PRO SUMMER FPS 60
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faç1> saber 'lue o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - As diretrizes para a criação e a delimitação das unidades regionais mencionadas no art. 24 da Constituição do Estado, para integrar a organização, o planejamento e a execução das funções públicas, far- se-ão conforme o disposto nesta Lei.
+**Art. 1º** - As diretrizes para a criação e a delimitação das unidades regionais mencionadas no art. 24 da Constituição do Estado, para integrar a organização, o planejamento e a execução das funções públicas, far-se-ão conforme o disposto nesta Lei.
 
 **Art. 2º** - A competência para instituição de unidades regionais é do Estado, mediante Lei Complementar, ouvindo-se sempre os Municípios envolvidos.
 
@@ -113,7 +113,7 @@ II - urbanização contínua entre Municípios ou manifesta tendência neste sen
 
 IV - forte integração sócio-econômica~
 
-**Art. 9°** - Considerar-se-á "Microrregião" o agrupamento de Municípios limítrofes a exigir planejamento integrado para o seu desenvolvimento e integração regional e que apresentar, cumulativamente, características de integração funcional de natureza fisico·territorial, sócio- econômica e administrativa.
+**Art. 9°** - Considerar-se-á "Microrregião" o agrupamento de Municípios limítrofes a exigir planejamento integrado para o seu desenvolvimento e integração regional e que apresentar, cumulativamente, características de integração funcional de natureza fisico·territorial, sócio-econômica e administrativa.
 
 Art. 1O - A existência das características referidas nos arts. 6°, 7" e 8° desta Lei Complementar será certificada pela Secretaria de Estado do Planejamento e da Fazenda - SEPLAN.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12332"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12332/12332_texto_integral.pdf"
 sha256_fonte: "00b5dd6bf1690e3926d75e67f3f79ce6ff1f2ab852a88304db7f96a5ad5f6ee9"
-sha256_texto: "8e55ec9cf40b2143cd76ee3d47967d003fe9ca87cc64c355839cfcdfa9c80b3a"
+sha256_texto: "24b1c27080394396337626edd0a73e25079d3b55961da5cb49c41d0715f8f868"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,15 +19,15 @@ baixado_em: "2026-10-30"
 
 LEI Nº 6766 DE 14 DE NOVEMBRO DE 1.991.
 
-RECONHECE OFICIALMENTE O TÍTULO DE “CIDADES­IRMÃS”, ATRIBUIDO ÀS CIDADES DE PERUÍBE E CAMPINAS.
+RECONHECE OFICIALMENTE O TÍTULO DE “CIDADES-IRMÃS”, ATRIBUIDO ÀS CIDADES DE PERUÍBE E CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ É oficialmente reconhecido o título de “cidades­irmãs” atribuído às cidades de Peruíbe e Campinas, para fins de intercâmbio e aproximação no âmbito das relações turísticas, desde que haja reciprocidade de tratamento.
+**Artigo 1º** - É oficialmente reconhecido o título de “cidades-irmãs” atribuído às cidades de Peruíbe e Campinas, para fins de intercâmbio e aproximação no âmbito das relações turísticas, desde que haja reciprocidade de tratamento.
 
-**Artigo 2º** ­ Reconhecido oficialmente esse título pela Municipalidade de Peruíbe, a Prefeitura de Campinas, por seus órgãos, proverá as medidas previstas no artigo anterior.
+**Artigo 2º** - Reconhecido oficialmente esse título pela Municipalidade de Peruíbe, a Prefeitura de Campinas, por seus órgãos, proverá as medidas previstas no artigo anterior.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação.
 
 PAÇO MUNICIPAL, 14 de Novembro de 1.991.
 

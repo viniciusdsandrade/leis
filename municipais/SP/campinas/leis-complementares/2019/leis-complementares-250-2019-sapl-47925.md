@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47925"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47925/47925_texto_integral.pdf"
 sha256_fonte: "97c94c56d30f7eb5962ac8ecf39d0ab0d80e76f10139ed3720ee7298168b1c92"
-sha256_texto: "f6569b240ebf3eccb16b8b5273199fa2a3607babf9a4643a777f8a86f8f475e8"
+sha256_texto: "52cf1446a291b8f52ff6e3051e5f9721337d6b61f6002a581c56aad69b0e6805"
 baixado_em: "2026-10-21"
 ---
 
@@ -71,7 +71,7 @@ I - não comparecer ao procedimento de heteroidentificação na data, horário e
 
 II - não tiver a autodeclaração confirmada, conforme disposto nos arts. 3º e 4º desta
 
-Lei Complementar, ainda que tenha obtido nota suficiente para a aprovação nas vagas reservadas à ampla concorrência e independentemente de alegação de boa- fé.
+Lei Complementar, ainda que tenha obtido nota suficiente para a aprovação nas vagas reservadas à ampla concorrência e independentemente de alegação de boa-fé.
 
 **Parágrafo único.** O disposto neste artigo não se aplica ao candidato que concorrer concomitantemente a vagas reservadas às pessoas com deficiência, que figurará somente nessa listagem.
 

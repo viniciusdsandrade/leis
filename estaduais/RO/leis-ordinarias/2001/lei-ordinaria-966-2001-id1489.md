@@ -167,7 +167,7 @@ C&fítrokldoria Geral do Estado 1.366.000 - 1.366.000
 
 Superintendência Estadual de Licitação 755.000 - 755.000
 
-cont. Coordenadoria Geral de Apoio à Gover- nadoria 17.842.000 .
+cont. Coordenadoria Geral de Apoio à Governadoria 17.842.000 .
 
 17.842.000 Secretaria de Estado do Planejamento, 32.074.000 ~ 32.074.000 Coordenação Geral e Administração Secretaria de Estado de Finanças 38.178.000 - 38.178.000 Secretaria de Estado da Educação 222.932.000 - 222.932.000 Secretaria de Estado da Saúde 40.557.000 - 40.557.000 Secretaria de Estado de Desenvolvi 8.566.000 " 8.566.000 mento Ambiental Secretaria de Estado dos Esportes, da 3.064.000 ~ 3.064.000 Cultura e do Lazer Secretaria de Estado da Segurança, De 149.420.000 ~ 149.420.000 fesa e Cidadania Secretaria de Estado da Agricultura, 29.050.000 "" 29.050.000 Produção e Desenv. Econ. e Social Recursos sob a Supervisão da Secretaria 308.919.000 \_
 
@@ -221,7 +221,7 @@ II - a abrir créditos suplementares, nos termos dos incisos I, II e III do § I
 
 III - a proceder à centralização, parcial ou total, de dotações con signadas em peça orçamentária e destinadas às unidades da administração direta:
 
-a) Secretaria de Estado do Planejamento, Coordenação Geral e Ad- ministração:
+a) Secretaria de Estado do Planejamento, Coordenação Geral e Administração:
 
 Pessoal e Encargos Sociais; Outros Custeios.
 
@@ -273,7 +273,7 @@ IX - os recursos financeiros do Fundo Estadual de Saúde serão movimentados em 
 
 X-VETADO;
 
-XI - as despesas de exercícios anteriores à vigência da Lei de Res ponsabilidade Fiscal somente poderão ser pagas após realizada auditoria pela Controla- doria Geral do Estado e pelo Tribunal de Contas e receber parecer favorável da Procura doria Geral do Estado, sendo que o pagamento não poderá ocorrer antes de decorridos 30 (trinta dias) da publicação do parecer da PGE, no Diário Oficial do Estado;
+XI - as despesas de exercícios anteriores à vigência da Lei de Res ponsabilidade Fiscal somente poderão ser pagas após realizada auditoria pela Controladoria Geral do Estado e pelo Tribunal de Contas e receber parecer favorável da Procura doria Geral do Estado, sendo que o pagamento não poderá ocorrer antes de decorridos 30 (trinta dias) da publicação do parecer da PGE, no Diário Oficial do Estado;
 
 XII - VETADO.
 

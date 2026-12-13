@@ -81,7 +81,7 @@ SJ
 
 GOVERNADORIA 03
 
-controlando as ações de execuç-ão;
+controlando as ações de execução;
 
 II - opinar na formulação das políticas sociais básicas de interesse da criança e do adolescente;
 

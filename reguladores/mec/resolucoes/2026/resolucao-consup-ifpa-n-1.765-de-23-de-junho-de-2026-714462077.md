@@ -44,7 +44,7 @@ ESTATUTO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARÁ
 
 **§ 3º** Para efeito da incidência das disposições que regem a regulação, avaliação e supervisão do IFPA e dos seus cursos de educação superior, este é equiparado às universidades federais.
 
-**§ 4º** O IFPA possui limite de atuação territorial para criar e extinguir cursos, bem como registrar diplomas dos cursos por ele oferecidos, circunscrito ao estado do Pará, aplicando- se, no caso da oferta de ensino a distância, a legislação específica.
+**§ 4º** O IFPA possui limite de atuação territorial para criar e extinguir cursos, bem como registrar diplomas dos cursos por ele oferecidos, circunscrito ao estado do Pará, aplicando-se, no caso da oferta de ensino a distância, a legislação específica.
 
 **Art. 2º** O IFPA é constituído atualmente pela Reitoria, pelos campi institucionalizados e em processo de implantação e pelo Centro de Referência, podendo outros Campi serem criados a partir de estudos de viabilidade e com a devida autorização do Conselho Superior (CONSUP) do IFPA e do Ministério da Educação.
 
@@ -296,7 +296,7 @@ V - os (as) Diretores (as) Gerais dos Campi.
 
 **Art. 12.** A Reitoria é o órgão executivo do IFPA, cabendo-lhe a administração, coordenação e supervisão de todas as atividades da Autarquia.
 
-**Art. 13.** O IFPA será dirigido por um (a) Reitor (a), escolhido em processo eletivo pelos servidores do quadro ativo permanente (docentes e técnicos- administrativos) e pelos discentes regularmente matriculados, nomeado na forma da legislação vigente, para um mandato de 4 (quatro) anos, contados da data da nomeação, permitida uma recondução, após novo processo eletivo, nos termos da legislação vigente.
+**Art. 13.** O IFPA será dirigido por um (a) Reitor (a), escolhido em processo eletivo pelos servidores do quadro ativo permanente (docentes e técnicos-administrativos) e pelos discentes regularmente matriculados, nomeado na forma da legislação vigente, para um mandato de 4 (quatro) anos, contados da data da nomeação, permitida uma recondução, após novo processo eletivo, nos termos da legislação vigente.
 
 **Parágrafo único.** O ato de nomeação a que se refere o caput levará em consideração a indicação feita pela comunidade escolar, mediante processo eletivo, nos termos da legislação vigente.
 
@@ -406,7 +406,7 @@ VII - término do mandato.
 
 **Art. 33.** O Campus é uma unidade acadêmico-administrativa do IFPA instalado em município-polo de desenvolvimento do Estado, com abrangência meso ou microrregional, sendo detentor de autonomia administrativa e financeira.
 
-**Parágrafo único.** O Campus tem caráter interdisciplinar, devendo realizar atividades de ensino, pesquisa e extensão de forma integrada, com oferta de cursos de formação inicial e continuada de trabalhadores, de educação profissional técnica de nível médio, de graduação e de pós- graduação.
+**Parágrafo único.** O Campus tem caráter interdisciplinar, devendo realizar atividades de ensino, pesquisa e extensão de forma integrada, com oferta de cursos de formação inicial e continuada de trabalhadores, de educação profissional técnica de nível médio, de graduação e de pós-graduação.
 
 **Art. 34.** Cada Campus será administrado por um (a) Diretor (a) Geral e terá um Conselho Diretor, como órgão de caráter consultivo, que será presidido pelo (a) Diretor (a) Geral. Parágrafo único. O Campus terá um Regimento Interno elaborado de acordo com as suas especificidades, apreciado pelo seu Conselho Diretor e submetido à aprovação do CONSUP do IFPA.
 

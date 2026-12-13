@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/747"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/875/text"
 sha256_fonte: "075c7e7f6d4a8b916ac3ff025f8e3dddb081559541bf5eb5cf44c3a06d67130c"
-sha256_texto: "aef59c57b21722df1213c8eefa1c8eee4041a1bd9dce4d7db33735e1215a4d06"
+sha256_texto: "5afb6c81b40ef2b3089c222030dfceea0727e50b4655c2a1d32b0e167bc4b63a"
 capturado_em_fonte: "2026-10-27T20:18:29.118865-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -64,7 +64,7 @@ o cônjuge;
 
 II –
 
-o(a)s filho(a)s inválido(a)s ou menores de 21 (vinte e um anos), estes últimos não emancipados, podendo estender-se até os 24 (vinte e quatro) anos desde que comprovada a condição de estudante universitário ou de curso técnico de 2º (se-gundo) grau;
+o(a)s filho(a)s inválido(a)s ou menores de 21 (vinte e um anos), estes últimos não emancipados, podendo estender-se até os 24 (vinte e quatro) anos desde que comprovada a condição de estudante universitário ou de curso técnico de 2º (segundo) grau;
 
 
 III –

@@ -15,14 +15,14 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LEl N. 1.988 de 4 de Fevereiro de 19 59 Autoriza o Govêrno do Esta- do a elevar subvenção e dá outras providências.
+GOVÊRNO DA PARAÍBA LEl N. 1.988 de 4 de Fevereiro de 19 59 Autoriza o Govêrno do Estado a elevar subvenção e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a elevar para Cr$ 7.200,00 (sete mil e duzentos cruzeiros) anuais, a subvenção concedida à "Escola Santa Terezinha", pela Lei nº 453, de 19 de Março de 1950.
 
-**Art. 2º** - Fica, igualmente, o Govêrno do Estado, autorizado a abrir o crédito especial necessário para ocorrer com as despesas decor- rentes da presente Lei, no corrente exercício.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado, autorizado a abrir o crédito especial necessário para ocorrer com as despesas decorrentes da presente Lei, no corrente exercício.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Pessoa, de Fevereiro de 1959; 71º da Proclamação da República
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Pessoa, de Fevereiro de 1959; 71º da Proclamação da República
 
 MEDLICADO NO D.O. ¡ESTA DATA 1959

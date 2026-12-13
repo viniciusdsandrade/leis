@@ -417,13 +417,13 @@ Agulha Transseptal NRG
 
 80225 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração/inclusão/exclusão de fabricante legal, sem alteração no processo fabril; e/ou exclusão de unidade fabril / 1259241254
 
-Jagwire Revolution Fio-guia de Elevado Desempenho de Ponta Angulada
+Jagwire Revolution™ Fio-guia de Elevado Desempenho de Ponta Angulada
 
 25351.120176/2023-22 / 10341359008
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0975014251
 
-Jagwire Revolution Fio-guia de Elevado Desempenho de Ponta Reta
+Jagwire Revolution™ Fio-guia de Elevado Desempenho de Ponta Reta
 
 25351.120156/2023-51 / 10341359007
 
@@ -1143,7 +1143,7 @@ INSTRUMENTAIS PARA CONEXÃO MARTIN
 
 KTR GROUP IMPORTACAO E EXPORTACAO LTDA / 07.428.876/0003-44
 
-Chip de Teste RevDx
+Chip de Teste RevDx™
 
 25351.498564/2023-16 / 82155240002
 
@@ -1649,7 +1649,7 @@ Proclaim DRG
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 1305760255
 
-PROCLAIM XR
+PROCLAIM™ XR
 
 25351.422767/2017-21 / 10332340422
 
@@ -1719,7 +1719,7 @@ INSTRUMENTAL PERFORM HUMERAL - ESSENCIAL
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0329560255
 
-Superfície de apoio de gel IsoTour com ISOTOUR PUMP
+Superfície de apoio de gel IsoTour™ com ISOTOUR PUMP
 
 25351.461332/2024-93 / 80005439076
 

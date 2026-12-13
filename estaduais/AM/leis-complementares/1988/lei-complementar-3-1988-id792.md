@@ -43,7 +43,7 @@ I - ............................................................................
 
 II - .................................................................................................................................
 
-Parágrafo Único – A substituição cumulativa, por comissionamento, que excede 30 (trinta) dias, não envolverá mas de duas Promotorias, salvo se o interesse da Administração da Justiça o exigir, mediante regulamentação do Colégio de Procuradores.” “Art. 76 - O concurso será aberto com prazo de 30 (trinta) dias, podendo ser prorrogado, devendo o Edital ser publicado na ínte-gra juntamente com os programas, por 02 (duas) vezes seguidos, no Diário Oficial do Estado, ou Diário da Justiça.” “Art. 78 - O recurso constará de provas escritas, de provas orais e de títulos, inclusive de conhecimento jurídicos
+Parágrafo Único – A substituição cumulativa, por comissionamento, que excede 30 (trinta) dias, não envolverá mas de duas Promotorias, salvo se o interesse da Administração da Justiça o exigir, mediante regulamentação do Colégio de Procuradores.” “Art. 76 - O concurso será aberto com prazo de 30 (trinta) dias, podendo ser prorrogado, devendo o Edital ser publicado na íntegra juntamente com os programas, por 02 (duas) vezes seguidos, no Diário Oficial do Estado, ou Diário da Justiça.” “Art. 78 - O recurso constará de provas escritas, de provas orais e de títulos, inclusive de conhecimento jurídicos
 
 gerais.
 

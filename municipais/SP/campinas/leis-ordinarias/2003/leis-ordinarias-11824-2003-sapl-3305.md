@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3305"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3305/3305_texto_integral.pdf"
 sha256_fonte: "362816d45dc00d3e1c06891d3a5cb9c3e48a7d01861166b54a85ae6c8f6a5b7b"
-sha256_texto: "3d47ad8ca3780824a2aaa9ef7b40160dbb1c11f6f1bb35428bcdd501c82765f6"
+sha256_texto: "f135f3b3e2881c68e564c42886e457b66eb4b905acec01648c6509104d8bf752"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 11.824 DE 18 DE NOVEMBRO DE 2003 ALTERA A REDAÇÃO DO § 6º DO ARTIGO
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica alterado o § 6º do artigo 8º da Lei n. 10.410, de 17 de janeiro de 2000, que passa a vigorar com a seguinte redação: ‘‘Art. 8º ­............................................................
+**Art. 1º** - Fica alterado o § 6º do artigo 8º da Lei n. 10.410, de 17 de janeiro de 2000, que passa a vigorar com a seguinte redação: ‘‘Art. 8º -............................................................
 
-**§ 6º** ­ Obtido parecer favorável dos órgãos técnicos, caberá ao Secretário Municipal de Obras e Projetos autorizar o prosseguimento do processo de aprovação do empreendimento.’’ (NR)
+**§ 6º** - Obtido parecer favorável dos órgãos técnicos, caberá ao Secretário Municipal de Obras e Projetos autorizar o prosseguimento do processo de aprovação do empreendimento.’’ (NR)
 
-**Art. 2º** ­ Esta Lei entra em vigor na data de sua publicação. Campinas, 18 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/10/9519 Autoria: Prefeitura Municipal de Campinas
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação. Campinas, 18 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/10/9519 Autoria: Prefeitura Municipal de Campinas

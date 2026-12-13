@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "879"
 data: 2018-06-01
-ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO TC RONE HERTON DANTAS DE FREITAS, NATURAL DE SÃO BORJA &#8211; RS."
+ementa: "CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO TC RONE HERTON DANTAS DE FREITAS, NATURAL DE SÃO BORJA – RS."
 publicacao: "D.O.ALE Nº 094"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8425"

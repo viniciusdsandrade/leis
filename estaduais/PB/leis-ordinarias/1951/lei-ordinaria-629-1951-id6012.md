@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA de 1951
 
 LEI N. 629 de 29 de novembro Assegura o acesso de con - tabllista, duxiliar e Estatistico Auxiliar as carreiras de Contabi lista e Estatistico.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - É assegurado aos ocupantes da classe final das carreiras de Contabilista-Auxiliar e Esta- tístico-Auxiliar o acesso, mediante promoção por merecimen- to, à classe inicial das carreiras de Contabilista e Esta - tistico, respectivamente.
+**Art. 10** - É assegurado aos ocupantes da classe final das carreiras de Contabilista-Auxiliar e Estatístico-Auxiliar o acesso, mediante promoção por merecimento, à classe inicial das carreiras de Contabilista e Esta - tistico, respectivamente.
 
 **Art. 2°** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1 951; 63ª da Proclamação da Republica. Jennes de line
 

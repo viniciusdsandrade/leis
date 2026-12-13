@@ -265,7 +265,7 @@ Reafirmar a segurança e o sigilo do relato.
 
 6.4 Identificação das Necessidades:
 
- Perguntar sobre as necessidades imediatas: verificar se a pessoa precisa de suporte imediato, além da escuta, como acompanhamento psicológico ou jurídico, e orientá-la sobre como acessá-los. É importante lembrar que esses serviços não fazem parte das funções de uma Rede de Acolhimento, bem como não são ofertados pelo Ministério da Pesca e Aquicultura.
+• Perguntar sobre as necessidades imediatas: verificar se a pessoa precisa de suporte imediato, além da escuta, como acompanhamento psicológico ou jurídico, e orientá-la sobre como acessá-los. É importante lembrar que esses serviços não fazem parte das funções de uma Rede de Acolhimento, bem como não são ofertados pelo Ministério da Pesca e Aquicultura.
 
 6.5 Informação e orientação:
 
@@ -313,11 +313,11 @@ Outras ações imediatas poderão ser identificadas conforme a situação espec�
 
 7\. ENCERRAMENTO
 
- Reforçar a disponibilidade contínua informando que a Rede de Acolhimento continuará disponível para apoio em qualquer momento, caso a pessoa decida formalizar a denúncia ou buscar mais suporte;
+• Reforçar a disponibilidade contínua informando que a Rede de Acolhimento continuará disponível para apoio em qualquer momento, caso a pessoa decida formalizar a denúncia ou buscar mais suporte;
 
- Certifique-se de que a vítima entendeu o que foi conversado e se está de acordo com os encaminhamentos acordados;
+• Certifique-se de que a vítima entendeu o que foi conversado e se está de acordo com os encaminhamentos acordados;
 
- Se for o caso, oriente a vítima a buscar profissionais de saúde, fora do ambiente de trabalho, para obter auxílio nesse período.
+• Se for o caso, oriente a vítima a buscar profissionais de saúde, fora do ambiente de trabalho, para obter auxílio nesse período.
 
 8\. O QUE FAZER APÓS O ACOLHIMENTO?
 
@@ -325,35 +325,35 @@ Nem sempre um acolhimento gerará a necessidade de encaminhamento. A regra é or
 
 Central de Atendimento à Mulher - Ligue 180
 
-Recebe denúncias de violações contra as mulheres, feita por qualquer pessoa;
+•Recebe denúncias de violações contra as mulheres, feita por qualquer pessoa;
 
-Orienta mulheres em situação de violência, encaminhando-as para serviços especializados;
+•Orienta mulheres em situação de violência, encaminhando-as para serviços especializados;
 
-Informa sobre os direitos da mulher, legislação vigente e rede de atendimento e acolhimento de mulheres em situação de vulnerabilidade;
+•Informa sobre os direitos da mulher, legislação vigente e rede de atendimento e acolhimento de mulheres em situação de vulnerabilidade;
 
-Tem abrangência nacional, funcionamento 24h por dia, 7 dias por semana.
+•Tem abrangência nacional, funcionamento 24h por dia, 7 dias por semana.
 
-A ligação é direta e gratuita, inclusive em alguns países do exterior. Admite denúncia anônima;
+•A ligação é direta e gratuita, inclusive em alguns países do exterior. Admite denúncia anônima;
 
-Permite denúncias pelo aplicativo móvel Direitos Humanos Brasil, e pelo Telegram.
+•Permite denúncias pelo aplicativo móvel Direitos Humanos Brasil, e pelo Telegram.
 
 Ministério Público
 
 Órgão Estadual ou Federal que atua como fiscal da lei, dotado de autonomia funcional, administrativa e financeira, que não faz parte de nenhum dos três poderes.
 
-Tem como função primordial a defesa dos direitos dos cidadãos e dos interesses da sociedade;
+•Tem como função primordial a defesa dos direitos dos cidadãos e dos interesses da sociedade;
 
-No caso de idosos, o Ministério Público tem também o poder de aplicar medidas protetivas;
+•No caso de idosos, o Ministério Público tem também o poder de aplicar medidas protetivas;
 
-Para os demais públicos, pode solicitar a aplicação delas ao Poder Judiciário.
+•Para os demais públicos, pode solicitar a aplicação delas ao Poder Judiciário.
 
-Pode determinar a instauração de inquéritos policiais ou outros processos judiciais voltados à responsabilização de agressores ou proteção de vítimas.
+•Pode determinar a instauração de inquéritos policiais ou outros processos judiciais voltados à responsabilização de agressores ou proteção de vítimas.
 
 Delegacias
 
-As delegacias são órgãos da Polícia Judiciária (Polícia Civil) responsáveis pela apuração da ocorrência de crimes, apuração essa que ocorre através dos Inquéritos Policiais.
+•As delegacias são órgãos da Polícia Judiciária (Polícia Civil) responsáveis pela apuração da ocorrência de crimes, apuração essa que ocorre através dos Inquéritos Policiais.
 
-Existem delegacias comuns e delegacias especializadas. Em municípios maiores é possível encontrar mais delegacias especializadas, sendo as mais importantes para a nossa temática a:
+•Existem delegacias comuns e delegacias especializadas. Em municípios maiores é possível encontrar mais delegacias especializadas, sendo as mais importantes para a nossa temática a:
 
 \- Delegacia Especializada de Atendimento à Mulher (DEAM);
 

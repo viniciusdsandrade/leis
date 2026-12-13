@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 009-24\r\n24.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/48834"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/48834/1.016_-_r0443-24_-_plce_009-24_-_escritorio_de_reconstrucao_e_adaptacao_climatica_de_porto_alegre_-_24.0.000063884-2.docx"
 sha256_fonte: "bee52e07118b988872e52ebdbdf1d1a74555fb1b541591fd4ef0a937489eb52f"
-sha256_texto: "83b9554c3974bed874854785af13e6b780299c6b6361fc0ba68111cc94edab85"
+sha256_texto: "f051a73babcba95eb328b1ec15d1a7ec9f68e0abaa2a21aa2c241a064b2e3d95"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.016, de 04 de julho de 2024
 
-LEI COMPLEMENTAR Nº 1.016, DE 4 DE JULHO DE 2024.
+**LEI COMPLEMENTAR Nº 1.016, DE 4 DE JULHO DE 2024.**
 
-Institui o Programa Porto Alegre Forte, cria o Escritório de Reconstrução e Adaptação Climática de Porto Alegre, o Fundo Municipal de Reconstrução e Adaptação Climática (FMRAC) e, em caráter excepcional e temporário, os Cargos em Comissão que especifica e inclui art. 1º-A na Lei nº 10.087, de 6 de novembro de 2006.
+**Institui o Programa Porto Alegre Forte, cria o Escritório de Reconstrução e Adaptação Climática de Porto Alegre, o Fundo Municipal de Reconstrução e Adaptação Climática (FMRAC) e, em caráter excepcional e temporário, os Cargos em Comissão que especifica e inclui art. 1º-A na Lei nº 10.087, de 6 de novembro de 2006.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica instituído o Programa Porto Alegre Forte, com o objetivo de coordenar o planejamento, a formulação e a execução de ações e projetos destinados à reconstrução da infraestrutura, à adaptação climática e à mitigação das repercussões sociais, ambientais e econômicas resultantes dos eventos climáticos extremos de 2024 em Porto Alegre.
 
@@ -45,7 +47,7 @@ VIII – criar e aplicar planos e práticas inovadoras que aumentem a resiliênc
 
 IX – estabelecer e fortalecer parcerias estratégicas com órgãos públicos, instituições de pesquisa, organizações não governamentais e setor privado, buscando sinergias e recursos que potencializem a eficácia das ações do Programa e promovam o desenvolvimento sustentável de Porto Alegre.
 
-**Art. 3º** O Programa Porto Alegre Forte será executado pelo Escritório de Reconstrução e Adaptação Climática de Porto Alegre (Escritório de Reconstrução), que terá sua estrutura organizacional disciplinada em decreto do Executivo Municipal.
+**Art. 3º** O Programa Porto Alegre Forte será executado pelo Escritório de Reconstrução e Adaptação Climática de Porto Alegre (Escritório de Reconstrução), que terá sua estrutura organizacional disciplinada em decreto do Executivo Municipal.
 
 **Art. 4º** Ao Escritório de Reconstrução compete:
 
@@ -73,9 +75,9 @@ XI – requisitar aos setores competentes da Administração Municipal Direta e 
 
 **Art. 5º** Ato do Executivo Municipal designará os agentes públicos da Administração Municipal Direta e Indireta para atuarem na estrutura do Escritório de Reconstrução, sem prejuízo de suas funções em suas unidades de origem.
 
-**§ 1º** Os agentes públicos designados na forma do caput deste artigo poderão ser convocados para exercerem suas funções no Escritório de Reconstrução, em regime de dedicação exclusiva.
+**§ 1º** Os agentes públicos designados na forma do *caput* deste artigo poderão ser convocados para exercerem suas funções no Escritório de Reconstrução, em regime de dedicação exclusiva.
 
-**§ 2º** À exceção dos cargos criados por esta Lei Complementar, a designação para compor o Escritório de Reconstrução não importará em relotação.
+**§ 2º** À exceção dos cargos criados por esta Lei Complementar, a designação para compor o Escritório de Reconstrução não importará em relotação.
 
 **Art. 6º** O Escritório de Reconstrução terá atuação transversal em todos os órgãos municipais, podendo requisitar informações, apoio técnico e operacional, bem como determinar prazos para o atendimento de suas demandas.
 
@@ -127,11 +129,11 @@ VIII – outros recursos que lhe forem destinados por leis, decretos, contratos 
 
 **Parágrafo único.** Os recursos transferidos ao FMRAC serão divulgados no Portal Transparência Porto Alegre, em local visível e didático, até o quinto dia útil do mês subsequente, onde se aplicará técnicas de anonimização, conforme disposto na Lei Federal nº 13.709, de 14 de agosto de 2018, de forma a preservar dados pessoais sensíveis.
 
-**Art. 11.** Ficam criados, em caráter excepcional e temporário, até 31 de dezembro de 2024, 6 (seis) Cargos em Comissão (CC) de Coordenador-Geral – 1.1.2.8 – CC8 na letra c do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores.
+**Art. 11**. Ficam criados, em caráter excepcional e temporário, até 31 de dezembro de 2024, 6 (seis) Cargos em Comissão (CC) de Coordenador-Geral – 1.1.2.8 – CC8 na letra *c* do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores.
 
-**Art. 12.** Ficam criados, em caráter excepcional e temporário, até 31 de dezembro de 2024, 4 (quatro) Cargos em Comissão (CC) de Coordenador – 1.1.2.7 – CC7 na letra c do Anexo I da Lei nº 6.309, de 1988, e alterações posteriores.
+**Art. 12.** Ficam criados, em caráter excepcional e temporário, até 31 de dezembro de 2024, 4 (quatro) Cargos em Comissão (CC) de Coordenador – 1.1.2.7 – CC7 na letra *c* do Anexo I da Lei nº 6.309, de 1988, e alterações posteriores.
 
-**Art. 13.** Ficam criados, em caráter excepcional e temporário, até 31 de dezembro de 2024, 2 (dois) Cargos em Comissão (CC) de Secretário Adjunto – 1.1.2.9 – CC9 na letra c do Anexo I da Lei nº 6.309, de 1988, e alterações posteriores.
+**Art. 13.** Ficam criados, em caráter excepcional e temporário, até 31 de dezembro de 2024, 2 (dois) Cargos em Comissão (CC) de Secretário Adjunto – 1.1.2.9 – CC9 na letra *c* do Anexo I da Lei nº 6.309, de 1988, e alterações posteriores.
 
 **Art. 14.** Os nomes e os currículos dos profissionais selecionados para ocupar os cargos em comissão criados pelos artigos 11, 12 e 13 desta Lei Complementar deverão ser disponibilizados no Portal da Transparência da Prefeitura de Porto Alegre.
 
@@ -141,23 +143,31 @@ VIII – outros recursos que lhe forem destinados por leis, decretos, contratos 
 
 **§ 3º** A atualização das informações deverá ser feita sempre que houver qualquer alteração nos ocupantes dos cargos referidos.
 
-**Art. 15.** Fica incluído art. 1º-A na Lei nº 10.087, de 16 de novembro de 2006, conforme segue:
+**Art. 15.** Fica incluído art. 1º-A na Lei nº 10.087, de 16 de novembro de 2006, conforme segue:
 
 “Art. 1º-A. Será devida a GRFPO aos servidores da Administração Direta e Indireta, detentores de cargo de provimento efetivo, aos ocupantes de cargo em comissão e aos adidos designados por ato do Executivo Municipal a integrarem o Escritório de Reconstrução e Adaptação Climática de Porto Alegre.
 
-**§ 1º** A designação prevista no caput deste artigo não importará em relotação, não sendo aplicável à concessão da GRFPO o disposto no art. 12-A desta Lei.
+**§ 1º** A designação prevista no *caput* deste artigo não importará em relotação, não sendo aplicável à concessão da GRFPO o disposto no art. 12-A desta Lei.
 
 **§ 2º** Para fins dos cálculos dos arts. 3º e 11 desta Lei, aos servidores adidos de outras esferas no exercício de função gratificada especial (FGE) será observado o padrão remuneratório do cargo equivalente da FGE.
 
 **§ 3º** Para fins dos cálculos dos arts. 3º e 11 desta Lei, aos servidores da Administração Indireta será observado o padrão remuneratório do Plano de Cargos específico de seu cargo.
 
-**§ 4º** A percepção da GRFPO pelos servidores referidos no caput deste artigo deverá observar o teto remuneratório do subsídio mensal do Prefeito Municipal de Porto Alegre.” (NR)
+**§ 4º** A percepção da GRFPO pelos servidores referidos no *caput* deste artigo deverá observar o teto remuneratório do subsídio mensal do Prefeito Municipal de Porto Alegre.” (NR)
 
-**Art. 16.** Esta Lei Complementar entra em vigor na data de sua publicação e terá vigência até o dia 31 de dezembro de 2024. . PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4 de julho de 2024.
+**Art. 16.** Esta Lei Complementar entra em vigor na data de sua publicação e terá vigência até o dia 31 de dezembro de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+.
+
+PREFEITURA MUNICIPAL DE PORTO ALEGRE, 4 de julho de 2024.
+
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

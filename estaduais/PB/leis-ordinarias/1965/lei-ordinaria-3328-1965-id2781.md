@@ -33,13 +33,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 - 2 -
 
-**Art. 3º** - A CEHAP poderá firmar acordos, convênios, e contratos com órgãos públicos e privados, nacionais ou estrangeiros, rela- cionados com as finalidades a que se destina.
+**Art. 3º** - A CEHAP poderá firmar acordos, convênios, e contratos com órgãos públicos e privados, nacionais ou estrangeiros, relacionados com as finalidades a que se destina.
 
-**Art. 4º** - A CEHAP poderá promover a incorporação de Emprêsas subsidiárias ou a criação de Cooperativas, sociedade mútuas, fun- dações e outras entidades que se tornem indispensáveis à execução dos seus programas.
+**Art. 4º** - A CEHAP poderá promover a incorporação de Emprêsas subsidiárias ou a criação de Cooperativas, sociedade mútuas, fundações e outras entidades que se tornem indispensáveis à execução dos seus programas.
 
 **Art. 5º** - O capital inicial da Companhia será de ....... Cr$ 300.000.000 (trezentos milhões de cruzeiros), dividido em ações no va - lor unitário de Cr$ 10. 000 (dez mil cruzeiros).
 
-**§ 19** - O Estado da Paraíba subscreverá, necessàriamente, 51% (cinquenta e um por cento), pelo menos, do capital social previsto neste arti- go, e dos aumentos que vierem a ocorrer.
+**§ 19** - O Estado da Paraíba subscreverá, necessàriamente, 51% (cinquenta e um por cento), pelo menos, do capital social previsto neste artigo, e dos aumentos que vierem a ocorrer.
 
 **§ 29** - Serão nominativos, com direito a voto, as ações subs - critas pelo Estado.
 
@@ -57,7 +57,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - A CEHAP será administrada por uma Direto - ria constituida de três (3) membros, que não sejam parentes, consanguíneos ou afins, até o terceiro grau.
 
-**§ 19** - O mandato dos Diretores não excederá de quatro (4) a- nos, permitida a recondução.
+**§ 19** - O mandato dos Diretores não excederá de quatro (4) anos, permitida a recondução.
 
 **§ 29** - O Conselho Fiscal será composto de três (3) titulares e respectivos suplentes.
 
@@ -75,7 +75,7 @@ c) disponham de programas ou projetos para eliminação doạẠỗde-
 
 **Art. 13** - A CEHAP é declarada de utilidade pública, go zando de isenção de tributos estaduais ou seus atos, contratos e serviços.
 
-**Art. 14** - No caso de liquidação da sociedade, seu patri- mônio reverterá ao Estado da Paraíba, depois de saldados os débitos e satis- feitos os compromissos com os demais acionistas.
+**Art. 14** - No caso de liquidação da sociedade, seu patrimônio reverterá ao Estado da Paraíba, depois de saldados os débitos e satisfeitos os compromissos com os demais acionistas.
 
 **Art. 15** - O pessoal da CEHAP será constituido de funci nários requisitados a órgãos do Poder Público e de empregados contrata do e sob o regime da legislaçao trabalhista.
 
@@ -83,4 +83,4 @@ c) disponham de programas ou projetos para eliminação doạẠỗde-
 
 **Art. 17** - Fica o Poder Executivo autorizado a abrir cré dito especial até o limite de Cr$ 300.000.000 (trezentos milhões de cruzei ros), para atender, no corrente exercício, às despesas de incorporação e abe crição do capital da CEHAP.
 
-**Art. 18** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da República. cain
+**Art. 18** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de junho de 1965; ano 779 da Proclamação da República. cain

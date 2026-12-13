@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1976 outubro
 
-LEI N. 3.858 , de 15 de Reajusta vencimentos dos servido- res civis e militares do Estado, e deter- mina outras providências.
+LEI N. 3.858 , de 15 de Reajusta vencimentos dos servidores civis e militares do Estado, e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,39 +27,39 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Os soldos dos militares, ativos e refor mados, são fixados conforme o Anexo II.
 
-**Art. 4°** - Os valores dos vencimentos e da gratifi cação de representação dos cargos de provimento em comissão do Serviço Civil da Administração Direta do Poder Executivo são os constantes do Anexo III.
+**Art. 4°** - Os valores dos vencimentos e da gratificação de representação dos cargos de provimento em comissão do Serviço Civil da Administração Direta do Poder Executivo são os constantes do Anexo III.
 
-**Art. 5°** - São majorados em 50% (cinquenta por cen to) os valores dos vencimentos e da gratificação de representa- ção dos cargos em comissão da Secretaria do Tribunal de Contas e da Procuradoria Geral do Estado.
+**Art. 5°** - São majorados em 50% (cinquenta por cen to) os valores dos vencimentos e da gratificação de representação dos cargos em comissão da Secretaria do Tribunal de Contas e da Procuradoria Geral do Estado.
 
 2 .
 
-**Art. 6°** - Os valores das funções gratificadas do Serviço Civil da Administração Direta do Poder Executivo, do Ma- gistério, da Secretaria do Tribunal de Contas e da Polícia Mili- tar do Estado vigorarão de acordo com o Anexo IV.
+**Art. 6°** - Os valores das funções gratificadas do Serviço Civil da Administração Direta do Poder Executivo, do Magistério, da Secretaria do Tribunal de Contas e da Polícia Militar do Estado vigorarão de acordo com o Anexo IV.
 
-**Art. 7º** - Os vencimentos e a gratificação dos car gos em comissão, dos Professores e dos Especialistas em Educação que compõem o Quadro Permanente do Magistério, a que se reporta a Lei n° 3.813, de 21 de novembro de 1975, passam a ter os valo- res constantes do Anexo V, Tabelas 1, 2 e 3, respectivamente.
+**Art. 7º** - Os vencimentos e a gratificação dos car gos em comissão, dos Professores e dos Especialistas em Educação que compõem o Quadro Permanente do Magistério, a que se reporta a Lei n° 3.813, de 21 de novembro de 1975, passam a ter os valores constantes do Anexo V, Tabelas 1, 2 e 3, respectivamente.
 
-**Art. 8°** - Os valores dos vencimentos do pessoal que integra o Quadro Suplementar do Magistério - Regentes de En- sino - e Assistentes em Educação são fixados na conformidade do
+**Art. 8°** - Os valores dos vencimentos do pessoal que integra o Quadro Suplementar do Magistério - Regentes de Ensino - e Assistentes em Educação são fixados na conformidade do
 
 Anexo VI, Tabelas 1 e 2.
 
-**Art. 9°** - Os vencimentos dos membros do Ministé- rio Público, dos Conselheiros e Auditores do Tribunal de Contas do Estado, dos seus Procuradores e dos da Procuradoria Geral do Estado, dos membros da Justiça Militar e os subsídios mensais vi talícios dos Ex-Governadores, fixados no art. 1º da Lei nº3.792, de 15 de agosto de 1975, passarão a ter os valores constantes dos Anexos VII, Tabelas 1 e 2; VIII, Tabelas 1, 2 e 3; IX, Tabe- las 1 e 2; X, Tabela Onica, e XI, Tabela Única.
+**Art. 9°** - Os vencimentos dos membros do Ministério Público, dos Conselheiros e Auditores do Tribunal de Contas do Estado, dos seus Procuradores e dos da Procuradoria Geral do Estado, dos membros da Justiça Militar e os subsídios mensais vi talícios dos Ex-Governadores, fixados no art. 1º da Lei nº3.792, de 15 de agosto de 1975, passarão a ter os valores constantes dos Anexos VII, Tabelas 1 e 2; VIII, Tabelas 1, 2 e 3; IX, Tabelas 1 e 2; X, Tabela Onica, e XI, Tabela Única.
 
-**Art. 10** - São fixados, na forma do Anexo XII, Ta- bela Onica, os vencimentos dos Juízes e Desembargadores, a que se refere o artigo 3º da Lei n° 3.793, de 15 de agosto de 1975 (Codigo de Direitos e Vantagens da Magistratura do Estado da Pa- raíba).
+**Art. 10** - São fixados, na forma do Anexo XII, Tabela Onica, os vencimentos dos Juízes e Desembargadores, a que se refere o artigo 3º da Lei n° 3.793, de 15 de agosto de 1975 (Codigo de Direitos e Vantagens da Magistratura do Estado da Paraíba).
 
-**Art. 11** - Os padrões de vencimentos dos Agentes Fiscais da Fazenda Estadual e dos Técnicos de Controle Externo e Auxiliar de Controle Externo do Tribunal de Contas do Estado fi- cam reajustados em 30% (trinta por cento).
+**Art. 11** - Os padrões de vencimentos dos Agentes Fiscais da Fazenda Estadual e dos Técnicos de Controle Externo e Auxiliar de Controle Externo do Tribunal de Contas do Estado ficam reajustados em 30% (trinta por cento).
 
 **Art. 12** - Os salários dos servidores da Adminis - tração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e do Tribunal de Contas do Estado, contratados pelo regi me da Consolidaçuo das reis do Trabalho (CLT) ficam majorados em
 
-3 . 30% (trinta por cento). Parágrafo Unico - Não fazem jus ao reajustamento previsto neste artigo, os servidores admitidos ou os que tiverem seus contratos de trabalho renovados há menos de um (1) ano, con tado da vigência desta lei, exceto os que percebem salário infe- rior ao minimo vigente para o Estado.
+3 . 30% (trinta por cento). Parágrafo Unico - Não fazem jus ao reajustamento previsto neste artigo, os servidores admitidos ou os que tiverem seus contratos de trabalho renovados há menos de um (1) ano, con tado da vigência desta lei, exceto os que percebem salário inferior ao minimo vigente para o Estado.
 
 **Art. 13** - Os valores das gratificações pela repre sentação de gabinete são majorados em 30% (trinta por cento).
 
-**Art. 14** - É fixado em Cr$ 30,00 (trinta cruzei- ros) por dependente, o valor do salário família, e para sua con- cessão, observar-se-a a legislação pertinente ao regime jurídico a que estiver sujeito o servidor.
+**Art. 14** - É fixado em Cr$ 30,00 (trinta cruzeiros) por dependente, o valor do salário família, e para sua concessão, observar-se-a a legislação pertinente ao regime jurídico a que estiver sujeito o servidor.
 
-**Art. 15** - Os proventos do pessoal civil inativo da Administração Direta do Poder Executivo, da Secretaria do Tri bunal de Justiça e do Tribunal de Contas do Estado ficam reajus- tados em 40% (quarenta por cento), excluídas as hipóteses previs tas nas Leis n°s. 3.792/76 e 3.793/76. Parágrafo Unico - Aos servidores inativos da Se- cretaria das Finanças fica concedido um reajustamento de 40%(qua renta por cento), calculado sobre os respectivos proventos e van tagens incorporadas, exceto o valor da função gratificada, rea- justado conforme dispositivo próprio desta lei.
+**Art. 15** - Os proventos do pessoal civil inativo da Administração Direta do Poder Executivo, da Secretaria do Tri bunal de Justiça e do Tribunal de Contas do Estado ficam reajustados em 40% (quarenta por cento), excluídas as hipóteses previs tas nas Leis n°s. 3.792/76 e 3.793/76. Parágrafo Unico - Aos servidores inativos da Secretaria das Finanças fica concedido um reajustamento de 40%(qua renta por cento), calculado sobre os respectivos proventos e van tagens incorporadas, exceto o valor da função gratificada, reajustado conforme dispositivo próprio desta lei.
 
-**Art. 16** - As pensões concedidas a conta do Tesou- ro do Estado são majoradas em 40% (quarenta por cento).
+**Art. 16** - As pensões concedidas a conta do Tesouro do Estado são majoradas em 40% (quarenta por cento).
 
-**Art. 17** - Os benefícios de que trata esta lei se- rão concedidos sem redução de diferenças de vencimentos e de van tagens legalmente asseguradas e sujeitas a absorção progressiva.
+**Art. 17** - Os benefícios de que trata esta lei serão concedidos sem redução de diferenças de vencimentos e de van tagens legalmente asseguradas e sujeitas a absorção progressiva.
 
 **Art. 18** - Nos calculos para aplicação desta lei, serão desprezadas as frações de cruzeiros.
 

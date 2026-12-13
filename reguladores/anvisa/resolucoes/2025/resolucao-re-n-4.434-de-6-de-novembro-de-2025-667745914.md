@@ -115,7 +115,7 @@ BioPlex 2200 Sheath Fluid
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-STENT CONTOUR VL COM FIO GUIA ZIPWIRE
+STENT CONTOUR VL™ COM FIO GUIA ZIPWIRE™
 
 25351.187314/2012-00 / 10341350699
 
@@ -439,7 +439,7 @@ FORTIFY ASSURA VR MRI
 
 80035 - EQUIPAMENTO - Cancelamento de registro ou notificação a pedido da empresa / 1442766255
 
-Monitor Cardíaco Implantável Confirm SJM
+Monitor Cardíaco Implantável Confirm SJM™
 
 25351.184525/2016-14 / 10332340396
 

@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.464 , de 11 de setembro de 19 91
 
-Reconhece de Utilidade Pública a Asso- ciação de Desenvolvimento Comunitário de Canafístula - A.D.e.e. e dá outras providências.
+Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário de Canafístula - A.D.e.e. e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a As sociação de Desenvolvimento Comunitário de Canaf Istula A.D.e.e., com sede e foro no Município de Alagoa Grande, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicacão.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicacão.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

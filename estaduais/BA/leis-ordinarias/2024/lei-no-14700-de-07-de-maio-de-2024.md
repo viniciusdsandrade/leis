@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Lei Ordinária"
 numero: "14700"
 data: 2024-05-07
-ementa: "Altera as Leis nº 11.370, de 04 de fevereiro de 2009, e nº 11.613, de 06 de novembro de 2009, na forma que indica, e dá outras provi-dências."
+ementa: "Altera as Leis nº 11.370, de 04 de fevereiro de 2009, e nº 11.613, de 06 de novembro de 2009, na forma que indica, e dá outras providências."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: "DOE quarta-feira, 8 de Maio de 2024"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-14700-de-07-de-maio-de-2024"
@@ -14,11 +14,11 @@ baixado_em: 2026-10-13
 
 LEI Nº 14.700 DE 07 DE MAIO DE 2024
 
-Altera as Leis nº 11.370, de 04 de fevereiro de 2009, e nº 11.613, de 06 de novembro de 2009, na forma que indica, e dá outras provi-dências.
+Altera as Leis nº 11.370, de 04 de fevereiro de 2009, e nº 11.613, de 06 de novembro de 2009, na forma que indica, e dá outras providências.
 
 **O GOVERNADOR DO ESTADO DA BAHIA**, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei
 
-**Art.1º**- Ficam criados, na estrutura da Polícia Civil do Estado da Bahia, os seguin-tes cargos de provimento efetivo:
+**Art.1º**- Ficam criados, na estrutura da Polícia Civil do Estado da Bahia, os seguintes cargos de provimento efetivo:
 
 **I -** 300 (trezentos) cargos de Perito Criminal de Polícia Civil;
 
@@ -32,7 +32,7 @@ Altera as Leis nº 11.370, de 04 de fevereiro de 2009, e nº 11.613, de 06 de no
 
 **Art.3º**- O Anexo I da Lei nº 11.613, de 06 de novembro de 2009, passa a vigorar na forma do Anexo II desta Lei.
 
-**Art.4º**- Fica o Poder Executivo autorizado a editar atos e promover as modifica-ções orçamentárias que se fizerem necessárias ao cumprimento do disposto nesta Lei.
+**Art.4º**- Fica o Poder Executivo autorizado a editar atos e promover as modificações orçamentárias que se fizerem necessárias ao cumprimento do disposto nesta Lei.
 
 **Art.5º**- Esta Lei entra em vigor na data de sua publicação.
 

@@ -101,7 +101,7 @@ In - no caso de ações não orçamentárias, incluir, excluir ou alterar açõe
 
 **Art. 13.** O Poder Executivo poderá firmar instrumentos de cooperação com Municípios, agrupados ou não por Regiões Geoadministrativas, definindo atribuições e responsabilidades das partes, com vistas à execução de programas e ações do Plano.
 
-**Parágrafo único.** Os compromissos de que trata o caput deste artigo abrangerão os programas e as ações que contribuam para os objetivos do Plano Plurianual e defi nirão as condições em que o Estado e os Municípios e a sociedade civil organizada participarão do ciclo de gestão do Plano Plurianual.
+**Parágrafo único.** Os compromissos de que trata o caput deste artigo abrangerão os programas e as ações que contribuam para os objetivos do Plano Plurianual e definirão as condições em que o Estado e os Municípios e a sociedade civil organizada participarão do ciclo de gestão do Plano Plurianual.
 
 **Art. 14.** O Poder Executivo estimulará a participação da sociedade civil organizada na avaliação e revisão do Plano Plurianual.
 

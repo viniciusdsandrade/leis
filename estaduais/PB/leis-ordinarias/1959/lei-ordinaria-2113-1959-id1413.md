@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA de 19 59 LEl N. 2.113 de 11 de Maio Abre crédito.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito es- pecial de 0$14.400,00 para pagameno da pensão mensal concedida a dona Joana Alves de Mendonça e seus filhos menores, pela lei n. 1.998, de 24 de feverei- ro do corrente ano.
+**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0$14.400,00 para pagameno da pensão mensal concedida a dona Joana Alves de Mendonça e seus filhos menores, pela lei n. 1.998, de 24 de fevereiro do corrente ano.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revo gadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Maio de 19591 71º da Proclamação da República. Tear они
 

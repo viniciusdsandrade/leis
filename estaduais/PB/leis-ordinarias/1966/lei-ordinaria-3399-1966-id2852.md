@@ -21,14 +21,14 @@ LEI N. 3.399 , de 17 de janeiro de 1966 Reestrutura a carreira de Motoris ta, do
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A carreira de Motorista, integrante do Qua- dro Permanente do Estado, passa a ter a seguinte estrutura: 5 cargos do nível F-18 10 " " " F-17 15 II " " F16 20 II II " F-15
+**Art. 1º** - A carreira de Motorista, integrante do Quadro Permanente do Estado, passa a ter a seguinte estrutura: 5 cargos do nível F-18 10 " " " F-17 15 II " " F16 20 II II " F-15
 
-**Parágrafo único** - O enquadramento dos atuais ocupan- tes da carreira ora reestruturada, far-se-á da seguinte forma: Situação anterior Situação nova De F- 6 F-15 para " F- 7 e F-8 F-16 " F- 9 e F-10 F-17 "' F-11 F-18
+**Parágrafo único** - O enquadramento dos atuais ocupantes da carreira ora reestruturada, far-se-á da seguinte forma: Situação anterior Situação nova De F- 6 F-15 para " F- 7 e F-8 F-16 " F- 9 e F-10 F-17 "' F-11 F-18
 
 **Art. 2º** - Fica o Poder Executivo autorizado a abrir
 
 : IO D. OF: AUCAD DESEA PATA →1L6 "-181
 
-GOVÈRNO DA PARAÍBA - 2 - crédito especial, destinado a atender aos encargos financeiros decorren- tes do artigo anterior.
+GOVÈRNO DA PARAÍBA - 2 - crédito especial, destinado a atender aos encargos financeiros decorrentes do artigo anterior.
 
 **Art. 3º** - A presente Lei entrará em vigor a partir de 19 de janeiro de 1966. Palácio do Governo do Estado da Paraíba, em João Pessoa, 17 de janeiro de 1966; 789 da Proclamação da República. edio ааме

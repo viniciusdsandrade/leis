@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1714, DE 22 DE FEVEREIRO DE 2007. Autoriza o Poder Executivo a transferir, mediante doação, bem imóvel do Estado de Rondônia, situado na Zona Urbana de Porto Velho, e dá outras provi- dências.
+LEI N° 1714, DE 22 DE FEVEREIRO DE 2007. Autoriza o Poder Executivo a transferir, mediante doação, bem imóvel do Estado de Rondônia, situado na Zona Urbana de Porto Velho, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

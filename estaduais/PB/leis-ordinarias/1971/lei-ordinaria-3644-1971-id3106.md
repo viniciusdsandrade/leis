@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a garantir solida - riamente operação de abertura de crédito fixo de Cr$ 3.000.000,00 (três milhões de cruzeiros) a ser contraida pelo Saneamento da Capital S. A. - SANECAP com o Banco do Nordeste do Brasil S. A. (ENB) para complementar a execução do projeto de ampliação do abastecimento dágua da cidade de João Pessoa, capital do Estado.
 
-**Parágrafo único** - O prazo de amortização da dívida, juros, cor- reção monetária, comissões e demais encargos serão negociados pela Sanecap com o ENB.
+**Parágrafo único** - O prazo de amortização da dívida, juros, correção monetária, comissões e demais encargos serão negociados pela Sanecap com o ENB.
 
 **Art. 2º** - A garantia a ser prestada pelo Estado abrangerá todas as obrigações a serem assumidas pela sanecap, inclusive as decorrentes de juros , correção monetária, comissões, pena convencional e serviços da dívida.
 

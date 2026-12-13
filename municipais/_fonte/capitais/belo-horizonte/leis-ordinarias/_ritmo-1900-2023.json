@@ -1,0 +1,1143 @@
+{
+  "metodo": "nº a nº via pesquisar.php (buscaViaUrl=1, gzip descomprimido); consulta só por ano/assunto do SIL devolve lista vazia",
+  "rps": 0.1,
+  "janela": [
+    1900,
+    2023
+  ],
+  "ancora": {
+    "numero": 12000,
+    "ano": 2023,
+    "promulgacao": "2023-12-29"
+  },
+  "ultimo_numero": 11646,
+  "ultimo_ano": 2023,
+  "primeiro_numero_janela": 1,
+  "consultados": 11645,
+  "por_ano": {
+    "1900": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1901": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1902": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1903": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1904": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1905": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1906": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1907": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1908": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1909": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1910": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1911": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1912": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1913": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1914": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1915": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1916": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1917": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1918": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1919": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1920": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1921": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1922": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1923": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1924": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1925": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1926": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1927": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1928": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1929": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1930": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1931": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1932": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1933": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1934": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1935": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1936": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1937": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1938": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1939": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1940": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1941": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1942": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1943": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1944": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1945": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1946": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1947": {
+      "primeiro": null,
+      "ultimo": null,
+      "hits": 0,
+      "promulgadas": 0,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1948": {
+      "primeiro": 1,
+      "ultimo": 72,
+      "hits": 72,
+      "promulgadas": 72,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1949": {
+      "primeiro": 73,
+      "ultimo": 124,
+      "hits": 52,
+      "promulgadas": 52,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1950": {
+      "primeiro": 125,
+      "ultimo": 171,
+      "hits": 47,
+      "promulgadas": 47,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1951": {
+      "primeiro": 172,
+      "ultimo": 261,
+      "hits": 90,
+      "promulgadas": 90,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1952": {
+      "primeiro": 262,
+      "ultimo": 322,
+      "hits": 61,
+      "promulgadas": 61,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1953": {
+      "primeiro": 323,
+      "ultimo": 370,
+      "hits": 48,
+      "promulgadas": 48,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1954": {
+      "primeiro": 371,
+      "ultimo": 435,
+      "hits": 65,
+      "promulgadas": 65,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1955": {
+      "primeiro": 436,
+      "ultimo": 536,
+      "hits": 101,
+      "promulgadas": 101,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1956": {
+      "primeiro": 537,
+      "ultimo": 601,
+      "hits": 65,
+      "promulgadas": 65,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1957": {
+      "primeiro": 602,
+      "ultimo": 687,
+      "hits": 86,
+      "promulgadas": 86,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1958": {
+      "primeiro": 688,
+      "ultimo": 758,
+      "hits": 71,
+      "promulgadas": 71,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1959": {
+      "primeiro": 759,
+      "ultimo": 815,
+      "hits": 57,
+      "promulgadas": 57,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1960": {
+      "primeiro": 816,
+      "ultimo": 855,
+      "hits": 40,
+      "promulgadas": 40,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1961": {
+      "primeiro": 856,
+      "ultimo": 908,
+      "hits": 53,
+      "promulgadas": 53,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1962": {
+      "primeiro": 909,
+      "ultimo": 969,
+      "hits": 61,
+      "promulgadas": 61,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1963": {
+      "primeiro": 970,
+      "ultimo": 1071,
+      "hits": 102,
+      "promulgadas": 102,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1964": {
+      "primeiro": 1072,
+      "ultimo": 1171,
+      "hits": 100,
+      "promulgadas": 100,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1965": {
+      "primeiro": 1172,
+      "ultimo": 1221,
+      "hits": 50,
+      "promulgadas": 50,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1966": {
+      "primeiro": 1222,
+      "ultimo": 1310,
+      "hits": 89,
+      "promulgadas": 89,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1967": {
+      "primeiro": 1311,
+      "ultimo": 1444,
+      "hits": 134,
+      "promulgadas": 134,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1968": {
+      "primeiro": 1445,
+      "ultimo": 1607,
+      "hits": 163,
+      "promulgadas": 163,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1969": {
+      "primeiro": 1608,
+      "ultimo": 1753,
+      "hits": 146,
+      "promulgadas": 146,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1970": {
+      "primeiro": 1754,
+      "ultimo": 1921,
+      "hits": 168,
+      "promulgadas": 168,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1971": {
+      "primeiro": 1922,
+      "ultimo": 2034,
+      "hits": 113,
+      "promulgadas": 113,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1972": {
+      "primeiro": 2035,
+      "ultimo": 2155,
+      "hits": 121,
+      "promulgadas": 121,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 1
+    },
+    "1973": {
+      "primeiro": 2156,
+      "ultimo": 2269,
+      "hits": 114,
+      "promulgadas": 114,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1974": {
+      "primeiro": 2270,
+      "ultimo": 2405,
+      "hits": 136,
+      "promulgadas": 136,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1975": {
+      "primeiro": 2406,
+      "ultimo": 2547,
+      "hits": 142,
+      "promulgadas": 142,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1976": {
+      "primeiro": 2548,
+      "ultimo": 2702,
+      "hits": 154,
+      "promulgadas": 154,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1977": {
+      "primeiro": 2703,
+      "ultimo": 2840,
+      "hits": 138,
+      "promulgadas": 138,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 1
+    },
+    "1978": {
+      "primeiro": 2841,
+      "ultimo": 3022,
+      "hits": 182,
+      "promulgadas": 182,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1979": {
+      "primeiro": 3023,
+      "ultimo": 3157,
+      "hits": 135,
+      "promulgadas": 135,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1980": {
+      "primeiro": 3158,
+      "ultimo": 3287,
+      "hits": 130,
+      "promulgadas": 130,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1981": {
+      "primeiro": 3288,
+      "ultimo": 3405,
+      "hits": 118,
+      "promulgadas": 118,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1982": {
+      "primeiro": 3406,
+      "ultimo": 3523,
+      "hits": 118,
+      "promulgadas": 118,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1983": {
+      "primeiro": 3524,
+      "ultimo": 3687,
+      "hits": 164,
+      "promulgadas": 164,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1984": {
+      "primeiro": 3688,
+      "ultimo": 3925,
+      "hits": 238,
+      "promulgadas": 238,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1985": {
+      "primeiro": 3926,
+      "ultimo": 4306,
+      "hits": 381,
+      "promulgadas": 381,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1986": {
+      "primeiro": 4307,
+      "ultimo": 4647,
+      "hits": 341,
+      "promulgadas": 341,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1987": {
+      "primeiro": 4648,
+      "ultimo": 4968,
+      "hits": 321,
+      "promulgadas": 321,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 1
+    },
+    "1988": {
+      "primeiro": 4969,
+      "ultimo": 5492,
+      "hits": 524,
+      "promulgadas": 524,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1989": {
+      "primeiro": 5493,
+      "ultimo": 5643,
+      "hits": 151,
+      "promulgadas": 151,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1990": {
+      "primeiro": 5644,
+      "ultimo": 5839,
+      "hits": 196,
+      "promulgadas": 196,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1991": {
+      "primeiro": 5840,
+      "ultimo": 6058,
+      "hits": 219,
+      "promulgadas": 219,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1992": {
+      "primeiro": 6059,
+      "ultimo": 6311,
+      "hits": 253,
+      "promulgadas": 253,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 1
+    },
+    "1993": {
+      "primeiro": 6312,
+      "ultimo": 6500,
+      "hits": 189,
+      "promulgadas": 189,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1994": {
+      "primeiro": 6501,
+      "ultimo": 6820,
+      "hits": 320,
+      "promulgadas": 320,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 1
+    },
+    "1995": {
+      "primeiro": 6821,
+      "ultimo": 7013,
+      "hits": 193,
+      "promulgadas": 193,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1996": {
+      "primeiro": 7014,
+      "ultimo": 7243,
+      "hits": 230,
+      "promulgadas": 230,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1997": {
+      "primeiro": 7244,
+      "ultimo": 7428,
+      "hits": 185,
+      "promulgadas": 185,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 1
+    },
+    "1998": {
+      "primeiro": 7429,
+      "ultimo": 7635,
+      "hits": 207,
+      "promulgadas": 207,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "1999": {
+      "primeiro": 7636,
+      "ultimo": 7933,
+      "hits": 298,
+      "promulgadas": 298,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 5
+    },
+    "2000": {
+      "primeiro": 7934,
+      "ultimo": 8149,
+      "hits": 216,
+      "promulgadas": 216,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2001": {
+      "primeiro": 8150,
+      "ultimo": 8300,
+      "hits": 151,
+      "promulgadas": 151,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2002": {
+      "primeiro": 8301,
+      "ultimo": 8476,
+      "hits": 176,
+      "promulgadas": 176,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2003": {
+      "primeiro": 8477,
+      "ultimo": 8728,
+      "hits": 252,
+      "promulgadas": 252,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2004": {
+      "primeiro": 8729,
+      "ultimo": 9010,
+      "hits": 282,
+      "promulgadas": 282,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2005": {
+      "primeiro": 9011,
+      "ultimo": 9131,
+      "hits": 121,
+      "promulgadas": 121,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2006": {
+      "primeiro": 9132,
+      "ultimo": 9302,
+      "hits": 171,
+      "promulgadas": 171,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2007": {
+      "primeiro": 9303,
+      "ultimo": 9485,
+      "hits": 183,
+      "promulgadas": 183,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2008": {
+      "primeiro": 9486,
+      "ultimo": 9681,
+      "hits": 196,
+      "promulgadas": 196,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2009": {
+      "primeiro": 9682,
+      "ultimo": 9804,
+      "hits": 123,
+      "promulgadas": 123,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2010": {
+      "primeiro": 9805,
+      "ultimo": 10064,
+      "hits": 260,
+      "promulgadas": 259,
+      "ausentes": 0,
+      "sem_promulgacao": 1,
+      "falhas": 0
+    },
+    "2011": {
+      "primeiro": 10065,
+      "ultimo": 10376,
+      "hits": 312,
+      "promulgadas": 312,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2012": {
+      "primeiro": 10377,
+      "ultimo": 10592,
+      "hits": 216,
+      "promulgadas": 216,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2013": {
+      "primeiro": 10593,
+      "ultimo": 10694,
+      "hits": 102,
+      "promulgadas": 102,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2014": {
+      "primeiro": 10695,
+      "ultimo": 10790,
+      "hits": 96,
+      "promulgadas": 96,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2015": {
+      "primeiro": 10791,
+      "ultimo": 10898,
+      "hits": 108,
+      "promulgadas": 108,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2016": {
+      "primeiro": 10899,
+      "ultimo": 11016,
+      "hits": 118,
+      "promulgadas": 118,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2017": {
+      "primeiro": 11017,
+      "ultimo": 11100,
+      "hits": 84,
+      "promulgadas": 84,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2018": {
+      "primeiro": 11101,
+      "ultimo": 11146,
+      "hits": 46,
+      "promulgadas": 46,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2019": {
+      "primeiro": 11147,
+      "ultimo": 11211,
+      "hits": 65,
+      "promulgadas": 65,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2020": {
+      "primeiro": 11212,
+      "ultimo": 11279,
+      "hits": 68,
+      "promulgadas": 68,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2021": {
+      "primeiro": 11280,
+      "ultimo": 11337,
+      "hits": 58,
+      "promulgadas": 58,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2022": {
+      "primeiro": 11338,
+      "ultimo": 11445,
+      "hits": 108,
+      "promulgadas": 108,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    },
+    "2023": {
+      "primeiro": 11446,
+      "ultimo": 11646,
+      "hits": 201,
+      "promulgadas": 201,
+      "ausentes": 0,
+      "sem_promulgacao": 0,
+      "falhas": 0
+    }
+  },
+  "gravados": 11630,
+  "pulados": 3,
+  "anexos_binarios": 292,
+  "teto": 12000,
+  "teto_duro": 12000,
+  "so_mapear": false,
+  "falhas": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/_falhas.jsonl",
+  "quando": "2026-12-09T17:02:05.368762"
+}

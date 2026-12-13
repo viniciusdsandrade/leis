@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lo - Fica denominada de ALZIRA LISBOA, a Escola de 10 e 20 Graus no Município de Jacaraú, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicacão, revogadas as disposições em contrário.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicacão, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 16 de abril de 1990; 1029 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de abril de 1990; 1029 da Proclamação da República.
 
 r- i ~ ~fn\_\_.\_1)- TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

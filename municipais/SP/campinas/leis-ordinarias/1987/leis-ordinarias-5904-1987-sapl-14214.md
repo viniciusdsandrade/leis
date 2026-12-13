@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14214"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/14214/14214_texto_integral.pdf"
 sha256_fonte: "358b6b062251ea9900d21b02547b1c85841ff22c099bfc33778570059e6d2c0e"
-sha256_texto: "e35ccbb340ae47627954f3d7eb6bb2c6f59f6643e539acc41e8df25cce199162"
+sha256_texto: "e50308548ec5cb5bbfe45821434b0f3ea878fe8ae26ec6baa8dcdaae69d5de18"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,11 +29,11 @@ Parte da área do Parque Itália e área remanescente da Praça 7, do loteamento
 
 **Artigo 2º** - Fica a Prefeitura Municipal autorizada a vender a área descrita no artigo anterior mediante abertura de concorrência.
 
-**Artigo 3º** - Para a aquisição da área de terreno descrita no artigo 1º, o preço mínimo será Cz$ 12.441.416,00 (DOZE MILHÕES, QUATROCENTOS E QUARENTA E UM MIL, QUATROCENTOS E DEZESSEIS CRUZADOS) que será atualizado antes da lavrada a escritura, a fim de ser adequado às eventuais
+**Artigo 3º** - Para a aquisição da área de terreno descrita no artigo 1º, o preço mínimo será Cz$ 12.441.416,00 (DOZE MILHÕES, QUATROCENTOS E QUARENTA E UM MIL, QUATROCENTOS E DEZESSEIS CRUZADOS) que será atualizado antes da lavrada a escritura, a fim de ser adequado às eventuais alterações de valor do mercado imobiliário.
 
 **Artigo 4º** - O pagamento do preço referido no artigo anterior deverá ser feito à vista, no ato da escritura, que será outorgada no prazo de 30 (trinta) dias, da data da homologação da concorrência.
 
-**Artigo 5º** - Na hipótese de a escritura não ser outorgada por culpa do interessado, no prazo previsto no artigo 4º, o Executivo poderá revogar a concorrência ou determinar a reavaliação do imóvel, para adequação de seu preço às eventuais
+**Artigo 5º** - Na hipótese de a escritura não ser outorgada por culpa do interessado, no prazo previsto no artigo 4º, o Executivo poderá revogar a concorrência ou determinar a reavaliação do imóvel, para adequação de seu preço às eventuais alterações de valor do mercado imobiliário.
 
 **Artigo 6º** - O produto da venda da área de que trata a presente lei será revertido ao Fundo Especial para pagamento de indenização a expropriados, criado pela Lei nº 4.851, de 15 de dezembro de 1978, regulamentada pelo Decreto nº 5.634, de 22 de fevereiro de 1979.
 

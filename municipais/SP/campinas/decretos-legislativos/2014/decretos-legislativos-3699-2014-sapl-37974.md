@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PASTO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37974"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/37974/37974_texto_integral.pdf"
 sha256_fonte: "1a321648d3b58728dc0b44cb17bbce3639465e38537dfcf72665b2a50fac1f9d"
-sha256_texto: "125ee9949a3b48b840063b08e488bf5f639a39d456e973af83c924d770055ec8"
+sha256_texto: "b3b70f22fb95624df7aa9fc1ec57920999effa0a1bcde1dec90f1ccb598139ea"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Decreto Legislativo:
 
 **Art. 1º** - Fica concedido Diploma de Honra ao Mérito ao CORE - Conselho de Orientação Educacional Cristã, na pessoa de seu Presidente Pr. Tiago de Oliveira, pelos relevantes serviços prestados ao município de Campinas.
 
-**Art. 2º** - Ao representante do conselho homenageado será entregue diploma, conforme especifi cações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
+**Art. 2º** - Ao representante do conselho homenageado será entregue diploma, conforme especificações do artigo 17 da Resolução n° 717, de 16 de dezembro de 1999.
 
 **Art. 3º** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orçamento, suplementadas, se necessário.
 

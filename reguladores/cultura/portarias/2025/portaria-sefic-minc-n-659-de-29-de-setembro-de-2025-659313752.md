@@ -95,7 +95,7 @@ INSTITUTO MAIS DIVERSIDADE
 
 CNPJ/CPF: 39.856.533/0001-05
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Prazo de Captação: 23/08/2025 à 31/12/2025
 
@@ -107,6 +107,6 @@ ASSOCIACAO CRISTA DE ARTISTAS
 
 CNPJ/CPF: 18.301.494/0001-00
 
-Cidade: SÃ£o Paulo - SP;
+Cidade: São Paulo - SP;
 
 Prazo de Captação: 27/09/2025 à 31/12/2025

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37902"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37902/37902_texto_integral.pdf"
 sha256_fonte: "703a1dddb4a099b6794af6840ff01ef41a2ec9b3485721a06588dfb9d0660f8c"
-sha256_texto: "8a010ea3298930adb3c8e9d429030d94ead2121056a2d5f328f3b04fcf9dc343"
+sha256_texto: "8f3654878b351f6eb2918746b8bd4c0586c59863e7163d595bcee61c75363b9b"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ Parágrafo Único. Os recursos resultantes da operação de crédito autorizada 
 
 Art. 2º- Para garantia do principal e encargos do financiamento fica o Poder Executivo autorizado a ceder ou transferir à União, em caráter irrevogável e irretratável, a título pró solvendo, os créditos provenientes das receitas a que se referem os artigos 156, 158 e 159, inciso I, alínea "b", e §3º, da Constituição Federal.
 
-Parágrafo Único. O procedimento autorizado no caput deste artigo somente poderá ser adotado na hipótese de inadimplemento, no vencimento, das obrigações pactuadas pelo Poder Executivo, fi cando a Caixa Econômica Federal autorizada a requerer, em nome da União, a transferência dos referidos recursos para quitação do débito.
+Parágrafo Único. O procedimento autorizado no caput deste artigo somente poderá ser adotado na hipótese de inadimplemento, no vencimento, das obrigações pactuadas pelo Poder Executivo, ficando a Caixa Econômica Federal autorizada a requerer, em nome da União, a transferência dos referidos recursos para quitação do débito.
 
 Art. 3º- Os recursos provenientes da operação de crédito serão consignados como receita no orçamento do Município ou em créditos adicionais.
 

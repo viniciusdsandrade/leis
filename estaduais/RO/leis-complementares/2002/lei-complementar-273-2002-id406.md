@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI COMPLEMENTAR N° 273 , DE 12 DE DEZEMBRO DE 2002. Extingue o Fundo de Planejamento e de Desenvolvi- mento Industrial do Estado de Rondônia - FIDER, e dá outras providências.
+LEI COMPLEMENTAR N° 273 , DE 12 DE DEZEMBRO DE 2002. Extingue o Fundo de Planejamento e de Desenvolvimento Industrial do Estado de Rondônia - FIDER, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que Assembléia Legislativa dec
 
 **Art. 2º** Os bens, direitos e obrigações do Fundo ora extinto, ficam transferidos para o Estado de Rondônia, podendo o Chefe do Poder Executivo dar-lhes outra destinação, resguardando o interesse público, na forma da lei.
 
-**Parágrafo único.** Ficam transferidos para a Conta Unica do Tesouro Estadual, os atuais recursos e- xistentes nas contas do Fundo de Planejamento e Desenvolvimento Industrial do Estado de Rondônia - FIDER, ora extinto.
+**Parágrafo único.** Ficam transferidos para a Conta Unica do Tesouro Estadual, os atuais recursos existentes nas contas do Fundo de Planejamento e Desenvolvimento Industrial do Estado de Rondônia - FIDER, ora extinto.
 
 **Art. 3°** Fica revogado o artigo 5°, seus parágrafos e incisos, da Lei Complementar n° 61/1992.
 

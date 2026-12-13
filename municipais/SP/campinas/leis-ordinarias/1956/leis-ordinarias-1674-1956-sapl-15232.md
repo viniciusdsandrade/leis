@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 9372 , PLO 260
 fonte: "https://sapl.campinas.sp.leg.br/norma/15232"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1956/15232/15232_texto_integral.pdf"
 sha256_fonte: "a111de1fd2f15f98d4493c764b901ca8abb71cbb39172c9afd34f1db48ded12d"
-sha256_texto: "e9d05750ff131c877dd58edcfc6f873946426999c37adff983a08a4f7b1a4ac6"
+sha256_texto: "b7766a563ff0075dbdf18614646936bdfe2752b25aa1f086a0231354cf3d9676"
 baixado_em: "2026-10-30"
 ---
 
@@ -51,7 +51,7 @@ LIMITADA:
 
 **Artigo 5º** - Fica, ainda, a Prefeitura, autorizada a doar ao Governo do Estado de São Paulo ou ao Departamento Estadual de Estradas de Rodagem os imóveis que lhe serão transferidos da Sociedade Civil Fazenda Taubaté Limitada.
 
-**Artigo 6º** - A Sociedade Civil Fazenda Taubaté Limitada, deverá comprometer- se, por si e seus sucessores, a não tomar posse da área de 295,00m2 (duzentos e noventa e cinco metros quadrados) assinalada na planta sob nº 1, compreendida do imóvel descrito no artigo primeiro, abrangida pela estrada do Matadouro, enquanto a Prefeitura não executar o plano do Parque da Vila Industrial.
+**Artigo 6º** - A Sociedade Civil Fazenda Taubaté Limitada, deverá comprometer-se, por si e seus sucessores, a não tomar posse da área de 295,00m2 (duzentos e noventa e cinco metros quadrados) assinalada na planta sob nº 1, compreendida do imóvel descrito no artigo primeiro, abrangida pela estrada do Matadouro, enquanto a Prefeitura não executar o plano do Parque da Vila Industrial.
 
 **Artigo 7º** - Poderá a Prefeitura comprometer-se, a não desapropriar o imóvel a ser transferido à Sociedade Civil Fazenda Taubaté Limitada, descrito no artigo primeiro, sob pena de nulidade das doações que irá receber. § Único - Se as doações forem anuladas, em conseqüência de ato desapropriatório, a Sociedade Civil Fazenda Taubaté Limitada satisfará, de acordo com a Lei, as exigências referentes a áreas livres dos loteamentos em que, para esse efeito, se tenha computado a área das mencionadas doações.
 

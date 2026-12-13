@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 83
 
-LEI N.° 4.522 , de 18 de Novembro Reconhece de utilidade pú- blica o PROESSMA - PROGRAMA DE EDU CAÇÃO SOCIAL DE SÃO MAMEDE, e dã outras providências.
+LEI N.° 4.522 , de 18 de Novembro Reconhece de utilidade pública o PROESSMA - PROGRAMA DE EDU CAÇÃO SOCIAL DE SÃO MAMEDE, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica reconhecida de utilidade publica PROESSMA - Programa de Educação Social de São Mamede, da cidade de São Mamede deste Estado.
 

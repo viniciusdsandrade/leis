@@ -222,7 +222,7 @@ XI - na hipótese prevista na alínea "a-IV" do item 1, até o 109 dia subseqüe
 
 XII - na hipótese prevista na alínea "j" do item 1, até o 109 dia subseqüente ao da ocorrência;
 
-XIII - no caso de operação não liquidada no vencimento, com relação à qual o imposto devido tenha sido calculado pela aplicação da alíquota de 0,6% (seis décimos por cento) ao mês sobre a base de cálculo, ocorrerá nova cobrança do imposto, mediante aplicação da mesma ali- quota sobre o valor da obrigação vencida, quando do pagamento. ou da transferência para "Créditos em Liquidação";
+XIII - no caso de operação não liquidada no vencimento, com relação à qual o imposto devido tenha sido calculado pela aplicação da alíquota de 0,6% (seis décimos por cento) ao mês sobre a base de cálculo, ocorrerá nova cobrança do imposto, mediante aplicação da mesma aliquota sobre o valor da obrigação vencida, quando do pagamento. ou da transferência para "Créditos em Liquidação";
 
 XIV -- a nova cobrança referida no inciso anterior somente ocorrera quando o valor da obrigação vencida for superior a 3 (três) vezes o maior valor de referência vigente no País e se o atraso exceder a 5 (cinco) dias corridos, computando-se, para efeito de cálculo do tributo, os dias decorridos desde o vencimento;
 
@@ -268,7 +268,7 @@ SEÇÃO: Operações não tributáveis - 6
 
 m) de que trata o Decreto-lei nº 949, de 13.10.69, compreendendo os financiamentos concedidos pelo Banco Nacional da Habitação e pelos Fundos de Financiamento para Água e Esgotos, constituídos em convênio com o BNH, bem como os refinanciamentos, por seus agentes financeiros, para implantação ou melhoria dos sistemas de abastecimento de água e de esgotos;
 
-n) contratadas pelo Banco Nacional da Habitação para execução de obras de infra-estrutura e equipamentos comunitários e para programas de desenvolvimento comunitário em conjuntos ha- bitacionais objeto de financiamento do Sistema Financeiro da Habitação;
+n) contratadas pelo Banco Nacional da Habitação para execução de obras de infra-estrutura e equipamentos comunitários e para programas de desenvolvimento comunitário em conjuntos habitacionais objeto de financiamento do Sistema Financeiro da Habitação;
 
 o) de seguro obrigatório, em que seja estipulante o Banco Nacional da Habitação;
 

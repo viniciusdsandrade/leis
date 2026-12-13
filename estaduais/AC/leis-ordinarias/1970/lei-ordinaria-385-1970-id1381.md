@@ -37,13 +37,13 @@ baixado_em: 2026-10-13
 
 **2.2 - SECRETARIA SEM PASTA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 04 - Representação ........... 110,00 ............ 100,00
 
@@ -51,13 +51,13 @@ baixado_em: 2026-10-13
 
 **1 – SECRETÁRIO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 02 - Vencimentos dos cargos de provimento em comissão........3.500,00
 
@@ -71,13 +71,13 @@ baixado_em: 2026-10-13
 
 **4 - DEPARTAMENTO DE PESSOAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 11 - Diferença de vencimentos.......... 4.800,00
 
@@ -85,33 +85,33 @@ baixado_em: 2026-10-13
 
 20 – Substituições ...................... 1.311,00 .......................... 7.611,00
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
 4.1.3.0 - MATERIAL PERMANENTE
 
-Mobiliário para escritório, biblioteca e museu ........ 5.714,20 ........ 5.714,20
+4.1.4.14- Mobiliário para escritório, biblioteca e museu ........ 5.714,20 ........ 5.714,20
 
 **5 - DEPARTAMENTO DE MATERIAL**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL CIVIL
+3.1.1.0 - PESSOAL CIVIL
 
 13 - Gratificação pela prestação de serviços extraordinários.... 2.000,00 ....... 2.000,00
 
 3.1.3.0 - SERVIÇOS DE TERCEIROS
 
-Diversos .......... 5.000,00 ........ 5.000,00 ..........28.654,00
+3.1.3.15- Diversos .......... 5.000,00 ........ 5.000,00 ..........28.654,00
 
 **2.7 - REPRESENTAÇÃO DO GOVERNO DO ACRE NA GUANABARA**
 
 3.0.0.0 - DESPESAS CORRENTES
 
-\- DESPESAS DE CUSTEIO
+3.1.0.0 - DESPESAS DE CUSTEIO
 
 3.1.1.1 - PESSOAL CIVIL
 
@@ -162,5 +162,3 @@ TOTAL .....................................................................28.96
 18 - Diárias ...................................................... 3.000,00 .... 18.164,00
 
 TOTAL................................................................................. 28.964,00
-
-SEITE \\\*Arabisch 4

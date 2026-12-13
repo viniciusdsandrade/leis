@@ -65,7 +65,7 @@ Xm - organizar sua Secretaria, na forma estabelecida no Regi mento Interno, e pr
 
 XV - decidir sobre denúncia que lhe seja encaminhado por qual quer cidadão, partido político, associação ou sindicato, na forma prevista nos arts. 50 a 52, desta Lei Complementar;
 
-XVI - decidir sobre consulta que lhe seja formulada por autorida de competente, a respeito de dúvida suscitada na aplicação de dispositivos legais e regula- mentares concernentes à matéria de sua competência, na forma estabelecida no Regimento Interno.
+XVI - decidir sobre consulta que lhe seja formulada por autorida de competente, a respeito de dúvida suscitada na aplicação de dispositivos legais e regulamentares concernentes à matéria de sua competência, na forma estabelecida no Regimento Interno.
 
 § Io - No julgamento das contas e na fiscalização que lhe compe te, o Tribunal decidirá sobre a legalidade, a legitimidade e a economicidade dos atos de gestão e das despesas deles decorrentes, bem como sobre a aplicação de subvenções e a^ renúncia de receitas.
 
@@ -125,7 +125,7 @@ Das Tomadas e Prestação de Contas
 
 Art. T - As contas dos administradores e responsáveis a que se refere o artigo anterior serão anualmente submetidas a julgamento do Tribunal, sob a forma de tomada ou prestação de contas, organizadas de acordo com normas estabelecidas em instrução normativa.
 
-**Parágrafo único** - Nas tomadas ou prestações de contas a que alude este artigo devem ser incluídos todos os recursos, orçamentários e extra- orçamentários, geridos ou não pela unidade ou entidade.
+**Parágrafo único** - Nas tomadas ou prestações de contas a que alude este artigo devem ser incluídos todos os recursos, orçamentários e extra-orçamentários, geridos ou não pela unidade ou entidade.
 
 **Art. 8o** - Diante da omissão no dever de prestar contas, da não comprovação da aplicação dos recursos repassados pelo Estado ou Município, na for ma prevista no inciso III do art. 5o, desta Lei Complementar, da ocorrência de desfalque, pagamento indevido ou desvio de dinheiros, bens ou valores públicos, ou, ainda, da prática de qualquer ato ilegal, ilegítimo ou antieconômico de que resulte dano ao Erário, a autori dade administrativa competente, sob pena de responsabilidade solidária, deverá imediata mente adotar providências com vistas à instauração de tomada de contas especial, para apu ração dos fatos, identificação dos responsáveis e quantificação do dano.
 
@@ -185,7 +185,7 @@ Art. 14-0 Tribunal de Contas julgará as tomadas ou presta ções de contas até
 
 I - regulares, quando expressarem, de forma clara e objetiva, a exatidão dos demonstrativos contábeis, a legahdade e a economicidade dos atos de gestão do responsável;
 
-II - regulares com ressalva, quando evidenciarem improprie- dade ou qualquer outra falta de natureza formal, de que não resulte dano ao Erário;
+II - regulares com ressalva, quando evidenciarem impropriedade ou qualquer outra falta de natureza formal, de que não resulte dano ao Erário;
 
 Dl - irregulares, quando comprovadas quaisquer das seguintes ocorrências:
 
@@ -321,9 +321,9 @@ IH - revisão.
 
 **Parágrafo único** - Não se conhecerá de recurso interposto fora do prazo, salvo em razão de superveniência de fatos novos na forma prevista no Regi mento Interno.
 
-Art. 32-0 recurso de reconsideração, que terá efeito sus- pensivo, será distribuído, por sorteio, excluído do mesmo o relator da decisão recorrida, devendo tal recurso ser formulado por escrito, pelo interessado ou representante legal, ou pelo Ministério Público junto ao Tribunal de Contas, dentro do prazo de quinze dias, conta dos na forma prevista no art. 29, desta Lei Complementar.
+Art. 32-0 recurso de reconsideração, que terá efeito suspensivo, será distribuído, por sorteio, excluído do mesmo o relator da decisão recorrida, devendo tal recurso ser formulado por escrito, pelo interessado ou representante legal, ou pelo Ministério Público junto ao Tribunal de Contas, dentro do prazo de quinze dias, conta dos na forma prevista no art. 29, desta Lei Complementar.
 
-**Art. 33** - Cabem embargos de declaração para corrigir obscu- ridade, omissão ou contradição, da decisão recorrida.
+**Art. 33** - Cabem embargos de declaração para corrigir obscuridade, omissão ou contradição, da decisão recorrida.
 
 § Io - Os embargos de declaração devem ser interpostos por escrito, pelo responsável ou interessado, ou pelo Ministério Público junto ao Tribunal, den tro do prazo de dez dias, contados na fonna prevista no art. 29, desta Lei Complementar.
 
@@ -461,7 +461,7 @@ Do Controle Interno
 
 **Art. 46** - Os Poderes Legislativo, Executivo e Judiciário manterão, de forma integrada, sistema de controle interno, com a finalidade de:
 
-I - avaliar o cumprimento das metas previstas no plano pluria- nual, a execução dos programas de governo e dos orçamentos do Estado e do Município;
+I - avaliar o cumprimento das metas previstas no plano plurianual, a execução dos programas de governo e dos orçamentos do Estado e do Município;
 
 II - comprovar a legalidade e avaliar os resultados, quanto à eficácia e à eficiência da gestão orçamentária, financeira e patrimonial nos órgãos e entida des da administração estadual e municipal, bem como da aplicação de recursos públicos por entidades de direito privado;
 
@@ -817,9 +817,9 @@ ato de nomeação no Diário Oficial do Estado, prorrogado por mais sessenta dia
 
 **Art. 95** - As atas das sessões do Tribunal serão imediatamen te, pubhcadas, na íntegra, sem ônus, no Diário Oficial do estado.
 
-Art 96 - As publicações editadas pelo Tribunal são as defini- das no Regimento Interno,
+Art 96 - As publicações editadas pelo Tribunal são as definidas no Regimento Interno,
 
-Art 97-0 Boletim do Tribunal de Contas do Estado é consi- derado órgão oficial.
+Art 97-0 Boletim do Tribunal de Contas do Estado é considerado órgão oficial.
 
 Art. 98-0 Tribunal de Contas do Estado poderá firmar acor do de cooperação com o Tribunal de Contas da União, com os Tribunais de Contas dos de- ^ mais Estados, do Distrito Federal, dos Municípios ou dos Conselhos de Contas, Centro de Coordenação dos Tribunais de Contas, Associação dos Membros dos Tribunais de Contas do Brasil - ATRICON, bem como associar-se às entidades nacionais e internacionais com os objetivos e interesses comuns, visando o intercâmbio cultural e o aperfeiçoamento pro fissional de seus membros e funcionários.
 
@@ -827,7 +827,7 @@ Art. 99-0 Regimento Interno do Tribunal de Contas somente poderá ser aprovado e
 
 **Art. 100** - O Tribunal de Contas do Estado em auxílio à Co- rnisão da Assembléia Legislativa fiscalizará o endividamento do Estado e emitirá parecer conclusivo sobre a sua capacidade de endividamento/ rios termos da Constituição Estadual.
 
-**Art. 101** - Os ordenadores de despesas dos órgãos da adminis tração direta, bem como os dirigentes das entidades da administração indireta e fundações, e l quaisquer servidores responsáveis por ato de que resulte despesa púbhca, remeterão ao Tri- bunal de Contas do Estado, por iniciativa própria ou por soHcitação do Plenário ou de suas Câmaras, cópias das suas declarações de rendimentos e bens, até dez dias da posse ou da exoneração do cargo púbhco, na forma e sob penas das Leis Federais n°s 8.429/92 e 8.730/93.
+**Art. 101** - Os ordenadores de despesas dos órgãos da adminis tração direta, bem como os dirigentes das entidades da administração indireta e fundações, e l quaisquer servidores responsáveis por ato de que resulte despesa púbhca, remeterão ao Tribunal de Contas do Estado, por iniciativa própria ou por soHcitação do Plenário ou de suas Câmaras, cópias das suas declarações de rendimentos e bens, até dez dias da posse ou da exoneração do cargo púbhco, na forma e sob penas das Leis Federais n°s 8.429/92 e 8.730/93.
 
 § Io - O descumprimento da obrigação estabelecida neste arti go ensejará a aplicação de multa estabelecida no art. 55, desta Lei Complementar e outras cominações definidas em lei, pelo Tribunal, que manterá em sigilo o conteúdo das declara ções apresentadas e poderá solicitar os esclarecimentos que entender convenientes sobre a variação patrimonial dos declarantes.
 

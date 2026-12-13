@@ -257,7 +257,7 @@ INNO-LIA HTLV I/II SCORE
 
 8008 - IVD - Alteração da composição de produtos ou partes e acessórios de instrumentos registrados (classes III ou IV) / 0223877202
 
-INNO-LIA HCV Score &lt;20T,CE> (80538)
+INNO-LIA™ HCV Score &lt;20T,CE> (80538)
 
 25351.510615/2014-72 / 80433150025
 

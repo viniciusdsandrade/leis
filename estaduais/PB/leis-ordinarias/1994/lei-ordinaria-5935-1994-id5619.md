@@ -47,35 +47,35 @@ II- os rendimentos e os juros provenientes de aplicações financeiras;
 
 III- o produto de convênio firmado com outras entidades financiadoras;
 
-IV- o produto da arrecadação da taxa de fis calização sanitária e de higiene, multas e juro de mora por infra çÕes ao Código Sanitário Estadual, bem como parcelas de arrecada- ção de outras taxas já instituídas e daquelas que o Estado vier a criar;
+IV- o produto da arrecadação da taxa de fis calização sanitária e de higiene, multas e juro de mora por infra çÕes ao Código Sanitário Estadual, bem como parcelas de arrecadação de outras taxas já instituídas e daquelas que o Estado vier a criar;
 
 V- as parcelas do produto da arrecadação de outras receitas próprias oriundas das atividades econômicas, de prestação de serviços e de outras transferências que o Estado tenha direito a receber por força de Lei e de convênio no setor;
 
 VI- doações em espécies feitas diretamente para este Fundo.
 
-§ lQ- As receitas descritas neste artigo se= rão depositadas obrigatoriamente em conta especial a ser aberta e mantida em agência de estabelecimento oficial de crédito, e mo- vimentadas sob fiscalização do Conselho Estadual de Saúde.
+§ lQ- As receitas descritas neste artigo se= rão depositadas obrigatoriamente em conta especial a ser aberta e mantida em agência de estabelecimento oficial de crédito, e movimentadas sob fiscalização do Conselho Estadual de Saúde.
 
 § 2Q- A aplicação dos recursos de natureza financeira dependerá:
 
 I- da existência de disponibilidade em função do cumprimento da programaçao;
 
-II- de prévia aprovação do Secretário Esta- dual de Saúde.
+II- de prévia aprovação do Secretário Estadual de Saúde.
 
-Art. 4Q - O Fundo Estadual de Saúde será ad- ministrado por um Coordenador diretamente subordinado ao Secretá- rio de Saúde e por este designado, com mandato anual, renovável.
+Art. 4Q - O Fundo Estadual de Saúde será administrado por um Coordenador diretamente subordinado ao Secretário de Saúde e por este designado, com mandato anual, renovável.
 
 Art. 5Q - O Regulamento, a ser baixado,
 
 Fl.03
 
-prazo de 60 (sessen ta) dias, por decreto do Chefe do Poder Execu- tivo, dispor á sobre a compet ência e atribui ções do gestor e do Coorde nador do Fundo, bem como sobre sua operac ionaliz ação e nor- mas financ eiras.
+prazo de 60 (sessen ta) dias, por decreto do Chefe do Poder Executivo, dispor á sobre a compet ência e atribui ções do gestor e do Coorde nador do Fundo, bem como sobre sua operac ionaliz ação e normas financ eiras.
 
-**Art. 60** - Fica o Poder Execut ivo autori - zado a abrir Crédito Especi al no valor de Cr$ 500.00 0,00 ( quin- hentos mil cruzei ros reais) , para cobrir as despes as de implem en tação do Fundo de que trata a presen te Lei.
+**Art. 60** - Fica o Poder Execut ivo autori - zado a abrir Crédito Especi al no valor de Cr$ 500.00 0,00 ( quinhentos mil cruzei ros reais) , para cobrir as despes as de implem en tação do Fundo de que trata a presen te Lei.
 
 Parágr afo único - As despes as a serem atendid as pelo presen te crédito correrã o a conta do código de des pesas 4 130, Investi mentos em Regime de Execuç ão Especi al, as quais serão compen sadas com os recurso s oriund os do art. 43, §§ e inciso s da Lei Federa l no 4.320/6 4.
 
 **Art. 70** - Esta Lei entrar á em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 06 de maio de 1994; 1060 da Proclam ação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 06 de maio de 1994; 1060 da Proclam ação da República.
 
 e,\_..\_ CÍCERO
 

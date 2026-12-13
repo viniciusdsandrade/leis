@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/849"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2023/849/lei_1.671_-_insalubridade_agentes_saude_e_endemias.pdf"
 sha256_fonte: "21f8fee570c2b7bff4777d97b9ec3d5dbbab6344702630075bddfa70cffbaefb"
-sha256_texto: "97e0ff7f591a04bf90a1bae5d24704b19b0eb3767738a852c3a2a8fcd5fb4a9b"
+sha256_texto: "c2f71116e29f85e55c01bdd7cd8c18248cba7cc828d32fdb2a4389ae2ca901c4"
 baixado_em: "2026-10-20"
 ---
 
@@ -25,9 +25,9 @@ Súmula: Autoriza o Executivo Municipal a efetuar o pagamento de insalubridade a
 
 A Câmara Municipal de Joaquim Távora, Estado do Paraná aprovou, e eu, Prefeito Municipal sanciono a seguinte Lei:
 
-Art 1º. Autoriza o Executivo Municipal a efetuar o paga- mento de insalubridade aos Agentes Comunitários de Saúde e aos Agentes de Saúde Pública (Agentes de Combate às Endemias), calculado sobre o valor do salário base da categoria em atendimento a Lei Federal 13.342/2016.
+Art 1º. Autoriza o Executivo Municipal a efetuar o pagamento de insalubridade aos Agentes Comunitários de Saúde e aos Agentes de Saúde Pública (Agentes de Combate às Endemias), calculado sobre o valor do salário base da categoria em atendimento a Lei Federal 13.342/2016.
 
-Parágrafo Único. O percentual do adicional de insalubri- dade instituído no caput deste artigo é o constatado por Laudo Técnico das Condições do Ambiente de Trabalho.
+Parágrafo Único. O percentual do adicional de insalubridade instituído no caput deste artigo é o constatado por Laudo Técnico das Condições do Ambiente de Trabalho.
 
 Art 2º. As despesas decorrentes da aplicação da presente Lei correrão por conta de dotação própria do Poder Executivo.
 

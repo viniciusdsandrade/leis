@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/4233"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/1154/text"
 sha256_fonte: "fff4d76d74b13fcb42b28955535d1d9a5a6c41e616d3951499d3e3876d24477b"
-sha256_texto: "f4e7af7905a8df421c7cf93f006a9e99eee78b89822b1bababd5e7ad193cc848"
+sha256_texto: "b6f2eeb7738ba09103365840bd246cc3e40291d82d0e4d8c6dd08e87775c0a3a"
 capturado_em_fonte: "2026-10-27T22:38:32.208182-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -58,7 +58,7 @@ ao vencimento dos servidores não ocupantes dos cargos em comissão e função g
 
 d)
 
-aos proventos dos servidores esta­tutários aposentados;
+aos proventos dos servidores estatutários aposentados;
 
 
 e)

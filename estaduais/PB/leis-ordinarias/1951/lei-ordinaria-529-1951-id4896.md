@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 529 de 8 de fevereiro de 19 51. Dilata ao exercício de 1951 a vigência do crédito\_especial autori zado pela Lei n° 286, de 21 de de- zembro de 1948.
+LEI N. 529 de 8 de fevereiro de 19 51. Dilata ao exercício de 1951 a vigência do crédito\_especial autori zado pela Lei n° 286, de 21 de dezembro de 1948.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

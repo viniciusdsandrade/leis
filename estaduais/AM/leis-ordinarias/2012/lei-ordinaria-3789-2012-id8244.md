@@ -53,7 +53,7 @@ IV - compra de crédito de reposição florestal de pessoa física ou jurídica 
 
 **Art. 5º** - O detentor de autorização de supressão vegetal cumprirá a reposição mediante apresentação de créditos de reposição florestal equivalente aos volumes naqueles autorizados.
 
-**Parágrafo único.** O detentor de autorização de supressão vegetal fica desonerado do cumprimento de reposição florestal efetuada por aquele que utiliza a matéria- prima florestal.
+**Parágrafo único.** O detentor de autorização de supressão vegetal fica desonerado do cumprimento de reposição florestal efetuada por aquele que utiliza a matéria-prima florestal.
 
 **Art. 6º** - As empresas que realizam consumo considerado de grande volume de matéria-prima florestal deverão apresentar o Plano de Suprimento Sustentável junto ao Órgão Estadual de Meio Ambiente.
 

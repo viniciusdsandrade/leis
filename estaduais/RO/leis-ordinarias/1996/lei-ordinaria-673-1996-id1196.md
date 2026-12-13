@@ -21,11 +21,11 @@ LEI N° 673, DE 22 DE OUTUBRO DE 1996. Dá nova redação a dispositivos da Lei 
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governo do Estado de Rondônia sancionou, e eu, Marcos Donadon, Presidente da Assembléia, nos termos do § 7°, do Art. 42, da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** - A Lei n° 101, de 14 de maio de 1986, passa a vigorar com as seguin- tes alterações:
+**Art. 1°** - A Lei n° 101, de 14 de maio de 1986, passa a vigorar com as seguintes alterações:
 
-**Art. 4°** - Os funcionários públicos da Assembléia Legislativa do Estado de Rondônia, reger-se-ão, no que couber, pelo Estatuto dos Servidores Públicos do Estado de Rondô- nia, ressalvado os direitos estatuídos em legislação específica.
+**Art. 4°** - Os funcionários públicos da Assembléia Legislativa do Estado de Rondônia, reger-se-ão, no que couber, pelo Estatuto dos Servidores Públicos do Estado de Rondônia, ressalvado os direitos estatuídos em legislação específica.
 
-**Art. 12** - Os vencimentos correspondentes à escala de níveis de cargos efeti- vos do Quadro Permanente de Pessoal da Assembléia Legislativa são os constantes da tabela do
+**Art. 12** - Os vencimentos correspondentes à escala de níveis de cargos efetivos do Quadro Permanente de Pessoal da Assembléia Legislativa são os constantes da tabela do
 
 Anexo I, desta Lei.
 
@@ -41,13 +41,13 @@ ASSEMBLÉIA LEGISLATIVA
 
 **§ 2°** - Os cargos de Direção e Assessoramento Superior, símbolo DAS e as funções gratificadas de Secretaria e Assistência, símbolo SAC, são os constantes do Anexo III, desta Lei.
 
-**Art. 20** - A nomeação para o cargo de provimento em comissão reger-se-á pelo critério de confiança, sendo de livre nomeação e exoneração do Presidente da Assembléia Le- gislativa, observando-se a proporcionalidade de 2/3 (dois terços) dos cargos estatuídos no Anexo II, desta Lei, que deverão ser ocupados pelos funcionários do Quadro Permanente, em atenção ao dis- posto no Art. 37, V da Constituição FederalẠạ
+**Art. 20** - A nomeação para o cargo de provimento em comissão reger-se-á pelo critério de confiança, sendo de livre nomeação e exoneração do Presidente da Assembléia Legislativa, observando-se a proporcionalidade de 2/3 (dois terços) dos cargos estatuídos no Anexo II, desta Lei, que deverão ser ocupados pelos funcionários do Quadro Permanente, em atenção ao disposto no Art. 37, V da Constituição FederalẠạ
 
 **Art. 2º** - As despesas decorrentes da execução desta Lei correrão à conta da dotação orçamentária, suplementada, se necessário.
 
-**Art. 3°** - Ficam revogados a alínea "c", inciso I, do Art. 2°; a alínea "c", , inciso I do Art. 3°; o Art. 23 e seu parágrafo único; as referências e as classes contidas nas tabelas do Ane- xo I; e os Anexos II e III, todos da Lei 101, de 14 de maio de 1986; a Lei n° 594, de 18 de novem- bro de 1994 e disposições complementares, respeitados os direitos adquiridos.
+**Art. 3°** - Ficam revogados a alínea "c", inciso I, do Art. 2°; a alínea "c", , inciso I do Art. 3°; o Art. 23 e seu parágrafo único; as referências e as classes contidas nas tabelas do Anexo I; e os Anexos II e III, todos da Lei 101, de 14 de maio de 1986; a Lei n° 594, de 18 de novembro de 1994 e disposições complementares, respeitados os direitos adquiridos.
 
-**Art. 4°** - Esta Lei entra em vigor na data de sua publicação com efeitos finan- ceiros a partir de 1° de janeiro de 1997 ASSEMBOETA DEGISLATIVA, 22 de outubro de 1996.
+**Art. 4°** - Esta Lei entra em vigor na data de sua publicação com efeitos financeiros a partir de 1° de janeiro de 1997 ASSEMBOETA DEGISLATIVA, 22 de outubro de 1996.
 
 ASSEMBLEIA LEGISLATIVA TABELA DE VENCIMENTOS
 
@@ -55,7 +55,7 @@ ANEXO I REF. G REF. E REF. H REF. F REF. C REF. D CLASSE | REF. B REF. A GRUPO O
 
 SOS 459,17 377,42 441,51 408,21 392,51 424,53
 
-348,96 362,91 APOIO OPER. E SERV. DIVER- SOS 628,35 580,96 604,19 558,62 477,53 496,63 516,49 537,14 APOIO OPER. E SERV. DIVER- SOS 453,98 403,60 436,52źł 419,74 358,81 APOIO TÉC.ADMINISTRATIVO 388,0ł 345,01 373,16
+348,96 362,91 APOIO OPER. E SERV. DIVERSOS 628,35 580,96 604,19 558,62 477,53 496,63 516,49 537,14 APOIO OPER. E SERV. DIVERSOS 453,98 403,60 436,52źł 419,74 358,81 APOIO TÉC.ADMINISTRATIVO 388,0ł 345,01 373,16
 
 621,26 597,37 531,07 574,40 510,65 491,01 552,31 472,13
 

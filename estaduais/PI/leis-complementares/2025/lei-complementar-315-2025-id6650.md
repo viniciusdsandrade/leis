@@ -15,15 +15,15 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 315, DE 06 DE JUNHO DE 2025
 
-Estabelece normas voltadas para a qualidade e sustentabilidade ﬁscal do Estado do Piauí e dá outras providências.
+Estabelece normas voltadas para a qualidade e sustentabilidade fiscal do Estado do Piauí e dá outras providências.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** Esta Lei Complementar estabelece normas de ﬁnanças públicas voltadas para a qualidade e a sustentabilidade ﬁscal do Estado do Piauí, com fundamento no art. 164-A da Constituição Federal e nos princípios e normas gerais que regem a responsabilidade na gestão ﬁscal, conforme a própria Constituição, a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
+**Art. 1º** Esta Lei Complementar estabelece normas de finanças públicas voltadas para a qualidade e a sustentabilidade fiscal do Estado do Piauí, com fundamento no art. 164-A da Constituição Federal e nos princípios e normas gerais que regem a responsabilidade na gestão fiscal, conforme a própria Constituição, a Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal).
 
-**§ 1º** A qualidade e a responsabilidade ﬁscal pressupõem ação governamental planejada, transparente e orientada ao médio prazo, com vistas à preservação do equilíbrio das contas públicas, à melhoria na alocação de recursos, à manutenção da capacidade de ﬁnanciamento do Estado, à prevenção de riscos ﬁscais, inclusive de natureza climática, e à preservação e gestão eﬁciente dos investimentos públicos.
+**§ 1º** A qualidade e a responsabilidade fiscal pressupõem ação governamental planejada, transparente e orientada ao médio prazo, com vistas à preservação do equilíbrio das contas públicas, à melhoria na alocação de recursos, à manutenção da capacidade de financiamento do Estado, à prevenção de riscos fiscais, inclusive de natureza climática, e à preservação e gestão eficiente dos investimentos públicos.
 
 **§ 2º** O disposto nesta Lei Complementar:
 
@@ -33,9 +33,9 @@ II - não dispensa a observância das normas estabelecidas na Lei de Responsabil
 
 #### CAPÍTULO II DAS REGRAS FISCAIS
 
-**Art. 2º** A lei de diretrizes orçamentárias, nos termos do § 2º do art. 165 da Constituição Federal e do art. 4º da Lei de Responsabilidade Fiscal, estabelecerá as diretrizes de política ﬁscal e as metas anuais de resultado corrente do Governo do Estado, para o exercício a que se referir e para os três seguintes.
+**Art. 2º** A lei de diretrizes orçamentárias, nos termos do § 2º do art. 165 da Constituição Federal e do art. 4º da Lei de Responsabilidade Fiscal, estabelecerá as diretrizes de política fiscal e as metas anuais de resultado corrente do Governo do Estado, para o exercício a que se referir e para os três seguintes.
 
-**§ 1º** As metas de que trata o caput deverão ser ﬁxadas de modo a assegurar que a relação entre despesas correntes e receitas correntes não supere 95% em cada exercício.
+**§ 1º** As metas de que trata o caput deverão ser fixadas de modo a assegurar que a relação entre despesas correntes e receitas correntes não supere 95% em cada exercício.
 
 **§ 2º** A elaboração e a aprovação do projeto de lei orçamentária anual, bem como a execução
 
@@ -67,13 +67,13 @@ VI - criação ou majoração de auxílios, vantagens, bônus, abonos, verbas de
 
 VII - criação de despesa obrigatória;
 
-VIII - adoção de medida que implique reajuste de despesa obrigatória acima da variação da inﬂação, observada a preservação do poder aquisitivo prevista no inciso IV do caput do art. 7º da Constituição Federal;
+VIII - adoção de medida que implique reajuste de despesa obrigatória acima da variação da inflação, observada a preservação do poder aquisitivo prevista no inciso IV do caput do art. 7º da Constituição Federal;
 
-IX - criação ou expansão de programas e linhas de ﬁnanciamento, bem como remissão, renegociação ou reﬁnanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
+IX - criação ou expansão de programas e linhas de financiamento, bem como remissão, renegociação ou refinanciamento de dívidas que impliquem ampliação de despesas com subsídios e subvenções;
 
 X - concessão ou ampliação de incentivo ou benefício de natureza tributária.
 
-**§ 4º** O Poder Executivo regulamentará a forma de cálculo e de apuração do resultado corrente para ﬁns do disposto neste artigo, devendo ser observados os conceitos e classiﬁcações deﬁnidos nos manuais de contabilidade e de demonstrativos ﬁscais adotados nacionalmente, nos termos das normas vigentes da Secretaria do Tesouro Nacional, ou daqueles que venham a substituí-los.
+**§ 4º** O Poder Executivo regulamentará a forma de cálculo e de apuração do resultado corrente para fins do disposto neste artigo, devendo ser observados os conceitos e classificações definidos nos manuais de contabilidade e de demonstrativos fiscais adotados nacionalmente, nos termos das normas vigentes da Secretaria do Tesouro Nacional, ou daqueles que venham a substituí-los.
 
 **Art. 3º** Ficam estabelecidos, para cada exercício a partir de 2026, limites individualizados para o montante global das dotações orçamentárias relativas às despesas primárias correntes:
 
@@ -99,7 +99,7 @@ II - nos exercícios posteriores a 2026, ao valor do limite referente ao exercí
 
 **§ 2º** Os limites individualizados de que trata o caput serão corrigidos, a cada exercício, adotando-se o menor resultado entre os seguintes critérios:
 
-I - pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geograﬁa e Estatística (IBGE), ou de outro índice que vier a substituí-lo, considerados os valores apurados no período de 12 (doze) meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, posteriormente acrescido de uma variação real de 2,5% (dois inteiros e cinco décimos por cento ao ano) do limite individualizado; ou
+I - pela variação acumulada do Índice Nacional de Preços ao Consumidor Amplo (IPCA), publicado pela Fundação Instituto Brasileiro de Geografia e Estatística (IBGE), ou de outro índice que vier a substituí-lo, considerados os valores apurados no período de 12 (doze) meses encerrado em junho do exercício anterior àquele a que se referir a lei orçamentária anual, posteriormente acrescido de uma variação real de 2,5% (dois inteiros e cinco décimos por cento ao ano) do limite individualizado; ou
 
 II - por 70% (setenta por cento) da variação nominal da Receita Corrente Líquida - RCL, apurada no período de 12 (doze) meses encerrado em junho do exercício anterior ao que se refere a Lei Orçamentária Anual.
 
@@ -115,7 +115,7 @@ IV - as despesas relativas às ações e serviços públicos de saúde;
 
 V - as despesas relativas à manutenção e ao desenvolvimento do ensino; e
 
-VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao ﬁnanciamento de suas atividades ﬁnalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 da Constituição Estadual o e 168 da Constituição Federal.
+VI - as despesas custeadas com receitas decorrentes de arrecadação própria dos Poderes Legislativo e Judiciário, do Ministério Público, do Tribunal de Contas e da Defensoria Pública do Estado, destinadas ao financiamento de suas atividades finalísticas, excluídas, em qualquer hipótese, os recursos repassados na forma do art. 181 da Constituição Estadual o e 168 da Constituição Federal.
 
 **§ 4º** A mensagem que encaminhar o projeto de lei orçamentária demonstrará a compatibilidade da programação com os limites individualizados calculados na forma prevista no § 1º deste artigo.
 
@@ -125,17 +125,17 @@ LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 3
 
 poderão exceder aos valores máximos demonstrados nos termos do § 4º deste artigo.
 
-**§ 6°** No caso de descumprimento de limite individualizado, aplicam-se, até o ﬁnal do exercício de retorno das despesas aos respectivos limites, ao Poder ou a órgão, elencado nos incisos I a VI do caput deste artigo, que o descumpriu, sem prejuízo de outras medidas, as vedações previstas no § 3º do
+**§ 6°** No caso de descumprimento de limite individualizado, aplicam-se, até o final do exercício de retorno das despesas aos respectivos limites, ao Poder ou a órgão, elencado nos incisos I a VI do caput deste artigo, que o descumpriu, sem prejuízo de outras medidas, as vedações previstas no § 3º do
 
 art. 2° desta lei complementar.
 
-**Art. 4º** A ﬁxação e a observância das metas de resultado corrente de que trata o art. 2º e dos limites ao crescimento das despesas primárias correntes previstos no art. 3º desta Lei Complementar deverão assegurar, de forma contínua, a capacidade de ﬁnanciamento do Estado, mediante a manutenção de nota igual ou superior a B na classificação CAPAG da Secretaria do Tesouro Nacional.
+**Art. 4º** A fixação e a observância das metas de resultado corrente de que trata o art. 2º e dos limites ao crescimento das despesas primárias correntes previstos no art. 3º desta Lei Complementar deverão assegurar, de forma contínua, a capacidade de financiamento do Estado, mediante a manutenção de nota igual ou superior a B na classificação CAPAG da Secretaria do Tesouro Nacional.
 
-**§ 1º** A lei de diretrizes orçamentárias poderá estabelecer metas especíﬁcas para os indicadores que compõem a classiﬁcação CAPAG, com vistas a orientar a política ﬁscal do Estado de forma compatível com a manutenção da nota mínima prevista no caput.
+**§ 1º** A lei de diretrizes orçamentárias poderá estabelecer metas específicas para os indicadores que compõem a classificação CAPAG, com vistas a orientar a política fiscal do Estado de forma compatível com a manutenção da nota mínima prevista no caput.
 
-**§ 2º** Eventuais revisões das regras ﬁscais previstas nesta Lei Complementar deverão respeitar esse objetivo, assegurando a manutenção de nota igual ou superior a B na referida classificação.
+**§ 2º** Eventuais revisões das regras fiscais previstas nesta Lei Complementar deverão respeitar esse objetivo, assegurando a manutenção de nota igual ou superior a B na referida classificação.
 
-**§ 3º** Na hipótese de alteração da metodologia, da escala ou da forma de divulgação da classificação referida no caput, será adotado, para os ﬁns desta Lei Complementar, critério equivalente que assegure a preservação da capacidade de ﬁnanciamento do Estado, em especial nas operações com garantia da União, nos termos estabelecidos em ato do Poder Executivo.
+**§ 3º** Na hipótese de alteração da metodologia, da escala ou da forma de divulgação da classificação referida no caput, será adotado, para os fins desta Lei Complementar, critério equivalente que assegure a preservação da capacidade de financiamento do Estado, em especial nas operações com garantia da União, nos termos estabelecidos em ato do Poder Executivo.
 
 #### CAPÍTULO III DOS INSTRUMENTOS DE APOIO À GESTÃO FISCAL
 
@@ -147,33 +147,33 @@ II - as projeções macroeconômicas e fiscais para o mesmo horizonte temporal, 
 
 a) cenário de referência, baseado na legislação vigente e na tendência atual das contas públicas; e
 
-b) cenários alternativos compatíveis com o cumprimento das metas e limites ﬁscais estabelecidos;
+b) cenários alternativos compatíveis com o cumprimento das metas e limites fiscais estabelecidos;
 
 III - os limites e os parâmetros orçamentários dos Poderes e órgãos autônomos, compatíveis com as disposições do art. 3º desta Lei Complementar;
 
-IV - a estimativa do impacto ﬁscal, quando couber, das recomendações decorrentes da avaliação de políticas públicas previstas no § 16 do art. 37 da Constituição Federal.
+IV - a estimativa do impacto fiscal, quando couber, das recomendações decorrentes da avaliação de políticas públicas previstas no § 16 do art. 37 da Constituição Federal.
 
-**Art. 6º** Com fundamento no § 14 do art. 165 da Constituição Federal, o projeto de lei orçamentária anual deverá incorporar um marco orçamentário de médio prazo, compatível com os cenários e metas ﬁscais estabelecidos na lei de diretrizes orçamentárias, com o objetivo de assegurar a coerência entre o planejamento fiscal e a alocação de recursos no orçamento.
+**Art. 6º** Com fundamento no § 14 do art. 165 da Constituição Federal, o projeto de lei orçamentária anual deverá incorporar um marco orçamentário de médio prazo, compatível com os cenários e metas fiscais estabelecidos na lei de diretrizes orçamentárias, com o objetivo de assegurar a coerência entre o planejamento fiscal e a alocação de recursos no orçamento.
 
 LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 4
 
-**§ 1º** Para ﬁns da elaboração do projeto de lei orçamentária, as despesas primárias serão desdobradas em limites setoriais plurianuais, por órgão ou unidade orçamentária, para o exercício a que se referir a proposta orçamentária e para os três seguintes, observada a compatibilidade com os limites de despesas primárias correntes estabelecidos no art. 3º desta Lei Complementar.
+**§ 1º** Para fins da elaboração do projeto de lei orçamentária, as despesas primárias serão desdobradas em limites setoriais plurianuais, por órgão ou unidade orçamentária, para o exercício a que se referir a proposta orçamentária e para os três seguintes, observada a compatibilidade com os limites de despesas primárias correntes estabelecidos no art. 3º desta Lei Complementar.
 
-**§ 2º** As projeções de despesas do marco orçamentário de médio prazo deverão distinguir as obrigatórias das discricionárias, observado o nível de detalhamento deﬁnido na lei de diretrizes orçamentárias.
+**§ 2º** As projeções de despesas do marco orçamentário de médio prazo deverão distinguir as obrigatórias das discricionárias, observado o nível de detalhamento definido na lei de diretrizes orçamentárias.
 
 **§ 3º** A elaboração do projeto de lei orçamentária deverá considerar, ainda, as estimativas de impacto fiscal de que trata o inciso IV do art. 5º desta Lei Complementar.
 
-**§ 4º** O marco orçamentário de médio prazo será impositivo para o exercício ﬁnanceiro a que se referir a Lei Orçamentária Anual e indicativo para os três exercícios subsequentes.
+**§ 4º** O marco orçamentário de médio prazo será impositivo para o exercício financeiro a que se referir a Lei Orçamentária Anual e indicativo para os três exercícios subsequentes.
 
-**Art. 7º** O processo de planejamento ﬁscal e orçamentário de médio prazo deverá considerar, de forma progressiva, informações sobre resultados das políticas públicas, com o objetivo de aprimorar a vinculação entre alocação de recursos, metas de desempenho e impactos das ações governamentais, observados os indicadores e metas definidos no Plano Plurianual.
+**Art. 7º** O processo de planejamento fiscal e orçamentário de médio prazo deverá considerar, de forma progressiva, informações sobre resultados das políticas públicas, com o objetivo de aprimorar a vinculação entre alocação de recursos, metas de desempenho e impactos das ações governamentais, observados os indicadores e metas definidos no Plano Plurianual.
 
-**§ 1º** Ato do Poder Executivo deﬁnirá critérios e formas de integração entre as informações de desempenho e os instrumentos de planejamento e orçamento.
+**§ 1º** Ato do Poder Executivo definirá critérios e formas de integração entre as informações de desempenho e os instrumentos de planejamento e orçamento.
 
-**§ 2º** Sempre que possível, deverão ser utilizados indicadores que permitam aferir a eﬁcácia, a eﬁciência e a efetividade da atuação estatal, em especial aqueles decorrentes dos processos de avaliação de políticas públicas a que se refere o § 16 do art. 37 da Constituição Federal.
+**§ 2º** Sempre que possível, deverão ser utilizados indicadores que permitam aferir a eficácia, a eficiência e a efetividade da atuação estatal, em especial aqueles decorrentes dos processos de avaliação de políticas públicas a que se refere o § 16 do art. 37 da Constituição Federal.
 
-**Art. 8º** Para os ﬁns do disposto no inciso IV do art. 5º e § 3º do art. 6º desta Lei Complementar, e com fundamento no § 16 do art. 165 da Constituição Federal, o Poder Executivo instituirá política permanente de revisão de gastos no âmbito do Estado.
+**Art. 8º** Para os fins do disposto no inciso IV do art. 5º e § 3º do art. 6º desta Lei Complementar, e com fundamento no § 16 do art. 165 da Constituição Federal, o Poder Executivo instituirá política permanente de revisão de gastos no âmbito do Estado.
 
-**§ 1º** Para os efeitos desta Lei Complementar, revisão de gastos é o processo que utiliza como insumo avaliações sobre políticas e programas públicos, com o objetivo de identiﬁcar oportunidades de melhoria da qualidade do gasto, inclusive por meio da realocação de recursos entre ações governamentais e da geração de espaço fiscal para o financiamento de novas prioridades.
+**§ 1º** Para os efeitos desta Lei Complementar, revisão de gastos é o processo que utiliza como insumo avaliações sobre políticas e programas públicos, com o objetivo de identificar oportunidades de melhoria da qualidade do gasto, inclusive por meio da realocação de recursos entre ações governamentais e da geração de espaço fiscal para o financiamento de novas prioridades.
 
 **§ 2º** A política de revisão de gastos será formalizada por ato do Poder Executivo e contemplará, no mínimo:
 
@@ -181,13 +181,13 @@ I - as metodologias e diretrizes para avaliação de políticas públicas;
 
 II - os mecanismos de articulação entre os órgãos centrais de planejamento, orçamento e finanças e os órgãos setoriais responsáveis pela execução das políticas avaliadas;
 
-III - a criação de instância de governança, de caráter interinstitucional, com competência para deﬁnir diretrizes, aprovar planos de revisão e deliberar sobre o encaminhamento das recomendações formuladas;
+III - a criação de instância de governança, de caráter interinstitucional, com competência para definir diretrizes, aprovar planos de revisão e deliberar sobre o encaminhamento das recomendações formuladas;
 
 IV - os critérios para seleção das políticas ou programas a serem avaliados;
 
 V - a forma de incorporação dos resultados das avaliações ao processo de elaboração da Lei Orçamentária Anual e à gestão orçamentária e fiscal de médio prazo.
 
-**§ 3º** O Poder Executivo poderá deﬁnir etapas de implementação da política de revisão de gastos, consideradas a capacidade institucional, a disponibilidade de dados e a complexidade dos
+**§ 3º** O Poder Executivo poderá definir etapas de implementação da política de revisão de gastos, consideradas a capacidade institucional, a disponibilidade de dados e a complexidade dos
 
 LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 5
 
@@ -199,31 +199,31 @@ programas avaliados.
 
 I - a obrigatoriedade de estudos regulares sobre a necessidade de pessoal dos órgãos e entidades, com projeções da trajetória futura das despesas com pessoal e benefícios aos servidores;
 
-II - os critérios, condições e procedimentos para a autorização de novas despesas com pessoal, incluindo a exigência de justiﬁcativa, análise técnica e demonstração de adequação orçamentária, financeira e legal;
+II - os critérios, condições e procedimentos para a autorização de novas despesas com pessoal, incluindo a exigência de justificativa, análise técnica e demonstração de adequação orçamentária, financeira e legal;
 
 III - os mecanismos de coordenação entre os órgãos centrais de planejamento, orçamento e fazenda e os órgãos setoriais responsáveis pela proposição e execução das despesas com pessoal;
 
-IV - a necessidade de observância das metas ﬁscais, dos limites de despesa com pessoal e da compatibilidade com o planejamento fiscal e orçamentário.
+IV - a necessidade de observância das metas fiscais, dos limites de despesa com pessoal e da compatibilidade com o planejamento fiscal e orçamentário.
 
-**§ 2º** O ato poderá estabelecer tratamento especíﬁco para as fundações de direito privado, empresas estatais dependentes e demais entidades vinculadas, observada a legislação aplicável.
+**§ 2º** O ato poderá estabelecer tratamento específico para as fundações de direito privado, empresas estatais dependentes e demais entidades vinculadas, observada a legislação aplicável.
 
-**Art. 10.** Ato do Poder Executivo disporá sobre a gestão de projetos de investimento público no Estado, com o objetivo de promover a eﬁciência, a eﬁcácia e a sustentabilidade dos investimentos realizados pelo Estado, em alinhamento com o planejamento governamental e a responsabilidade fiscal.
+**Art. 10.** Ato do Poder Executivo disporá sobre a gestão de projetos de investimento público no Estado, com o objetivo de promover a eficiência, a eficácia e a sustentabilidade dos investimentos realizados pelo Estado, em alinhamento com o planejamento governamental e a responsabilidade fiscal.
 
 **§ 1º** O ato de que trata o caput abrangerá, no mínimo:
 
 I - os procedimentos relacionados ao ciclo de vida dos investimentos públicos, do planejamento à avaliação;
 
-II - a deﬁnição das competências e os mecanismos de coordenação entre os órgãos e entidades envolvidos; e
+II - a definição das competências e os mecanismos de coordenação entre os órgãos e entidades envolvidos; e
 
 III - a consideração de aspectos socioambientais e climáticos na análise e seleção dos investimentos.
 
 **§ 2º** A gestão de projetos de investimento público deverá apoiar a coerência entre as decisões de investimento, os instrumentos de planejamento e orçamento, e os objetivos de desenvolvimento sustentável do Estado.
 
-**Art. 11.** Ato do Poder Executivo disporá sobre a política de gestão de riscos ﬁscais no âmbito da administração estadual, com o objetivo de institucionalizar um processo contínuo e transparente de gerenciamento de riscos, garantindo maior previsibilidade e segurança na execução orçamentária.
+**Art. 11.** Ato do Poder Executivo disporá sobre a política de gestão de riscos fiscais no âmbito da administração estadual, com o objetivo de institucionalizar um processo contínuo e transparente de gerenciamento de riscos, garantindo maior previsibilidade e segurança na execução orçamentária.
 
 **§ 1º** O ato de que trata o caput deverá dispor, no mínimo:
 
-I - sobre os procedimentos de identiﬁcação, análise, avaliação, mitigação e monitoramento dos riscos fiscais;
+I - sobre os procedimentos de identificação, análise, avaliação, mitigação e monitoramento dos riscos fiscais;
 
 II - sobre as competências e os mecanismos de coordenação entre os órgãos e entidades da administração estadual envolvidos na gestão de riscos fiscais;
 
@@ -237,21 +237,21 @@ III - sobre a consideração dos riscos ambientais e climáticos como parte inte
 
 **§ 2º** Ato do Poder Executivo poderá determinar que:
 
-I - as sociedades de economia mista e as empresas públicas atualmente existentes, apresentem plano de viabilidade para tornarem-se não dependentes do Tesouro Estadual em período não superior a dois exercícios ﬁnanceiros, prorrogável por igual período, ou justiﬁcarem a exceção constante do
+I - as sociedades de economia mista e as empresas públicas atualmente existentes, apresentem plano de viabilidade para tornarem-se não dependentes do Tesouro Estadual em período não superior a dois exercícios financeiros, prorrogável por igual período, ou justificarem a exceção constante do
 
 **§ 1º** deste artigo;
 
-II - as sociedades de economia mista e empresas públicas não dependentes existentes que tenham recebido recursos por meio de aporte de capital apresentem à Secretaria de Fazenda informações sobre a utilização, no exercício social anterior, dos recursos ﬁnanceiros recebidos do seu ente controlador ou do Tesouro Estadual.
+II - as sociedades de economia mista e empresas públicas não dependentes existentes que tenham recebido recursos por meio de aporte de capital apresentem à Secretaria de Fazenda informações sobre a utilização, no exercício social anterior, dos recursos financeiros recebidos do seu ente controlador ou do Tesouro Estadual.
 
 **§ 3º** Constatada a utilização dos recursos de aporte de capital para despesas de pessoal ou custeio em geral, as sociedades de economia mista e empresas públicas, para manter a condição de não dependente, deverão apresentar Procedimento de Equilíbrio e Recuperação Empresarial, nos termos de ato do Poder Executivo.
 
 #### CAPÍTULO IV DA TRANSPARÊNCIA E ACOMPANHAMENTO FISCAL
 
-**Art. 13.** A gestão orçamentária deverá adotar, em caráter gerencial, marcadores que permitam identiﬁcar ações prioritárias e agendas transversais, inclusive aquelas relacionadas às mudanças climáticas, nos termos e prazos deﬁnidos pelo Poder Executivo, com vistas a promover maior transparência e rastreabilidade na alocação de recursos.
+**Art. 13.** A gestão orçamentária deverá adotar, em caráter gerencial, marcadores que permitam identificar ações prioritárias e agendas transversais, inclusive aquelas relacionadas às mudanças climáticas, nos termos e prazos definidos pelo Poder Executivo, com vistas a promover maior transparência e rastreabilidade na alocação de recursos.
 
 **Parágrafo único.** As informações geradas pelos marcadores orçamentários deverão ser utilizadas para o monitoramento da execução orçamentária e a análise da coerência entre a alocação de recursos, as prioridades de governo e os resultados alcançados.
 
-**Art. 14.** O acompanhamento da execução das metas ﬁscais e do cumprimento dos limites estabelecidos nesta Lei Complementar será realizado da seguinte forma:
+**Art. 14.** O acompanhamento da execução das metas fiscais e do cumprimento dos limites estabelecidos nesta Lei Complementar será realizado da seguinte forma:
 
 I - o resultado corrente de que trata o art. 2º desta Lei Complementar será apurado e demonstrado no Relatório Resumido de Execução Orçamentária de que trata o art. 52 da Lei de Responsabilidade Fiscal;
 
@@ -261,9 +261,9 @@ LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 7
 
 Fiscal de que trata o art. 54 da Lei de Responsabilidade Fiscal.
 
-**Parágrafo único.** O Poder Executivo deﬁnirá os formatos e critérios de apresentação das informações de que trata este artigo.
+**Parágrafo único.** O Poder Executivo definirá os formatos e critérios de apresentação das informações de que trata este artigo.
 
-**Art. 15.** As informações relativas à execução orçamentária, ao cumprimento das regras ﬁscais e à gestão dos instrumentos previstos nesta Lei Complementar deverão ser disponibilizadas em meios eletrônicos de acesso público, em formato aberto e estruturado, que permita o tratamento automatizado dos dados.
+**Art. 15.** As informações relativas à execução orçamentária, ao cumprimento das regras fiscais e à gestão dos instrumentos previstos nesta Lei Complementar deverão ser disponibilizadas em meios eletrônicos de acesso público, em formato aberto e estruturado, que permita o tratamento automatizado dos dados.
 
 **Parágrafo único.** As informações a que se refere o caput deverão ser acompanhadas, sempre que possível, de ferramentas gerenciais que permitam sua visualização e análise, tais como painéis interativos.
 
@@ -277,9 +277,9 @@ I - estado de calamidade pública, nos termos da legislação aplicável;
 
 II - queda persistente da receita corrente líquida, caracterizada por variação real acumulada inferior a 0% (zero por cento), no período de três bimestres consecutivos, comparados com o mesmo período do ano anterior;
 
-III - desastre natural, emergência sanitária ou outro evento externo com impacto ﬁscal relevante.
+III - desastre natural, emergência sanitária ou outro evento externo com impacto fiscal relevante.
 
-**§ 2º** Nas hipóteses previstas nos incisos I e III, a suspensão das regras ﬁscais previstas nesta
+**§ 2º** Nas hipóteses previstas nos incisos I e III, a suspensão das regras fiscais previstas nesta
 
 Lei Complementar dependerá de autorização da Assembleia Legislativa, mediante proposta do Poder Executivo devidamente fundamentada.
 
@@ -291,9 +291,9 @@ I - as medidas temporárias de gestão fiscal aplicáveis durante a vigência da
 
 II - o plano de retorno à trajetória de convergência com as metas e limites desta Lei Complementar, com prazos e parâmetros de referência.
 
-**§ 5º** A suspensão terá validade restrita ao exercício ﬁnanceiro em que for reconhecida, admitida prorrogação mediante novo ato do Poder Executivo ou, nos casos dos incisos I e III do § 1º, mediante nova autorização da Assembleia Legislativa, observado, em qualquer caso, o limite de um único exercício financeiro.
+**§ 5º** A suspensão terá validade restrita ao exercício financeiro em que for reconhecida, admitida prorrogação mediante novo ato do Poder Executivo ou, nos casos dos incisos I e III do § 1º, mediante nova autorização da Assembleia Legislativa, observado, em qualquer caso, o limite de um único exercício financeiro.
 
-**§ 6º** Durante o período de suspensão, o Poder Executivo divulgará, em relatório especíﬁco, a cada quadrimestre:
+**§ 6º** Durante o período de suspensão, o Poder Executivo divulgará, em relatório específico, a cada quadrimestre:
 
 I - a situação fiscal do Estado;
 
@@ -301,7 +301,7 @@ LEI COMPLEMENTAR 315 (018556438) SEI 00115.000283/2025-69 / pg. 8
 
 II - os efeitos da suspensão sobre as finanças públicas;
 
-III - a atualização do plano de retorno à trajetória ﬁscal compatível com esta Lei Complementar.
+III - a atualização do plano de retorno à trajetória fiscal compatível com esta Lei Complementar.
 
 **Art. 17.** A implementação do marco orçamentário de médio prazo de que trata o art. 6º desta
 

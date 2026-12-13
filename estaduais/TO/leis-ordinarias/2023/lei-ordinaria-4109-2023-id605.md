@@ -162,7 +162,7 @@ e) incentivar e criar programas de lazer, esporte e atividades físicas que prop
 
 **Art. 8º** O art. 1º da Lei Estadual 2.087, de 6 de julho de 2009, passa a vigorar com a seguinte redação: “Art. 1º O Conselho Estadual do Idoso, instituído pela Lei 1.335, de 4 de setembro de 2002, passa a denominar-se Conselho Estadual dos Direitos da Pessoa Idosa - CEDI/TO, órgão de caráter permanente e deliberativo, vinculado à Secretaria de Cidadania e Justiça, que tem por finalidade dispor sobre a definição, o controle e a fiscalização das ações dirigidas à proteção, defesa e garantia dos direitos do idoso, bem como acompanhar e avaliar sua execução.
 
-**Parágrafo único.** Cabe à Secretaria de Cidadania e Justiça assegurar o suporte técnico- administrativo necessário ao funcionamento do CEDI/TO, bem como as eventuais despesas com diárias e transportes dos membros deste, quando forem convocados nos termos da lei.” (NR)
+**Parágrafo único.** Cabe à Secretaria de Cidadania e Justiça assegurar o suporte técnico-administrativo necessário ao funcionamento do CEDI/TO, bem como as eventuais despesas com diárias e transportes dos membros deste, quando forem convocados nos termos da lei.” (NR)
 
 **Art. 9º** Esta Lei entra em vigor na data de sua publicação. Palácio Araguaia, em Palmas, aos 5 dias do mês de janeiro de 2023, 202º da Independência, 135º da República e 35º do Estado.
 

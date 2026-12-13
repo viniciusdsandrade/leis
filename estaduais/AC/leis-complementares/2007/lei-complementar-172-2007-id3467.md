@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DO ACRE FAÇO SABER que a Assembléia Legislativa do Esta
 
 **§ 12.** Fica estabelecido o valor de equivalência de uma hora trabalhada no efetivo exercício da função da hora contratual para três horas do plantão de disponibilidade
 
-**§ 13.** O adicional de disponibilidade será calculado tendo como referência o valor da hora paga para o plantão emergencial, de acordo com tabela constante no Anexo Unico desta lei, aplicando- se a equivalência de horas prevista no § 12 deste artigo.
+**§ 13.** O adicional de disponibilidade será calculado tendo como referência o valor da hora paga para o plantão emergencial, de acordo com tabela constante no Anexo Unico desta lei, aplicando-se a equivalência de horas prevista no § 12 deste artigo.
 
 ASSEMBLEIA LEGISLATIVA
 

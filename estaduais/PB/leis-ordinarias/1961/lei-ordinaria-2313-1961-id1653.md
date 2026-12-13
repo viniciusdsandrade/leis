@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1961 Junho
 
-LEI N. 2.313 de 27 de Autoriza o Govêrno do Esta- do a conceder uma pensao de Cr.... 3.000,00 a Dº. Inácia Maria Perei- ra, e dá outras providências.
+LEI N. 2.313 de 27 de Autoriza o Govêrno do Estado a conceder uma pensao de Cr.... 3.000,00 a Dº. Inácia Maria Pereira, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
@@ -25,15 +25,15 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - E aberto pela Secretaria das Finanças, o cre dito especial de até C$ 36.000,00 (trinta e seis mil cruzeiros) pa ra fazer face à despesa con a execução da presente Lei.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, en João Pes- soa 27 de Junho de 1961; 720 da Proclamação da República. EAR
+**Art. 30** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, en João Pessoa 27 de Junho de 1961; 720 da Proclamação da República. EAR
 
 PUBLICADO, NO Em 2Ÿ, € Ris 2- 7-611
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.314, de 30 de Junho de 19 '1 l econhece de utilidade pública , autoriza o Poder Exe cutivo a subvencionar o Círcu- lo Operá] io de Souza e dá ou - tras pro' idências.
+LEI N. 2.314, de 30 de Junho de 19 '1 l econhece de utilidade pública , autoriza o Poder Exe cutivo a subvencionar o Círculo Operá] io de Souza e dá ou - tras pro' idências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a dente Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a dente Lei:
 
 **Art. 12** - Fica reconhecida de utilIdade pública o Cir - culo Operário de Souza, sediado na mesi a cidade.
 

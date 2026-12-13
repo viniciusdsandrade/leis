@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6824"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6824/6824_texto_integral.pdf"
 sha256_fonte: "edb35a2f8304415cab6b8d84434368326f7c908d62d7032bdcbd57ca72001ad0"
-sha256_texto: "09d6b2c99ae6f7d9894026b429fe18c170d45257d8ebe7513e6f06e9f29efb85"
+sha256_texto: "3e501ebdd6b8855fa1baa6a65faaeb5fe420e9c5c08fb7ee9f6d5262d21b816f"
 baixado_em: "2026-10-30"
 ---
 
@@ -49,7 +49,7 @@ Artigo 4º- O pagamento dos preços referidos no artigo anterior poderá ser fei
 
 ato da outorga da escritura, que será lavrada dentro do prazo de ate 30 (trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no mesmo dia dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-§ 3º- No caso de pagamento parcelado observar- se -á o seguinte:
+§ 3º- No caso de pagamento parcelado observar-se -á o seguinte:
 
 a ) O preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações;
 

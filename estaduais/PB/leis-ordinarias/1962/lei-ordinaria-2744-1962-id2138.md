@@ -21,6 +21,6 @@ LEI N.° 2.744 , de 2 de de 19 62 Janeiro Autoriza o Govêrno do Estado a abrir 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Autoriza o Govêrno do Estado a abrir um crédito especial de G$700.000,00(setecentos mil cruzeiros) destinado à construção de um prédio para a Coletoria Estadu- al de Monteiro.
+**Art. 1º** - Autoriza o Govêrno do Estado a abrir um crédito especial de G$700.000,00(setecentos mil cruzeiros) destinado à construção de um prédio para a Coletoria Estadual de Monteiro.
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá - rio. Palácio do Governo do Estado da Paraíba, em Jo ao Pesgoa, 2 de janeiro de 1962r 782 da Proclamação da Re- publica.
+**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá - rio. Palácio do Governo do Estado da Paraíba, em Jo ao Pesgoa, 2 de janeiro de 1962r 782 da Proclamação da Republica.

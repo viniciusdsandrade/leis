@@ -91,7 +91,7 @@ no Município há pelo menos cinco anos.
 § 2 - O contrato de beneficiário será celebrado preferencialmente em
 nome da mulher, idoso ou pessoa portadora de deficiência física.
 Art. 6° - O Poder Executivo Municipal aportará recursos do PMCMV
-exclusivamente aos benefi ciários selecionados que compõem a Faixa
+exclusivamente aos beneficiários selecionados que compõem a Faixa
 1 do Programa, e por recursos financeiros, bens e serviços
 economicamente mensuráveis, visando a complementação dos
 recursos necessários à construção da infraestrutura dos

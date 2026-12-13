@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003031
 
-Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibi- lidade de recolhimentocompulsório e en- caixe obrigatório sobre recursos à vis- ta, de que trata aCircular 3.134, de 10 de julho de 2002.
+Divulga procedimentos quanto à prestação de informações e ao cálculo da exigibilidade de recolhimentocompulsório e encaixe obrigatório sobre recursos à vista, de que trata aCircular 3.134, de 10 de julho de 2002.
 
-Tendo em vista o disposto no art. 12 da Circular 3.134, de 2002, esclarecemos que a prestação das informações relativas ao recolhimento compulsório e ao encaixe obrigatório sobre recursos à vista deve ser efetuada conforme as instruções a seguir, por meio da mensagem "RCO0002 - IF informa demonstrativo", do Grupo de Serviços Recolhimento Compulsório (RCO) do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro, utilizando-se os respectivos códigos do Dicio- nário de Domínios:
+Tendo em vista o disposto no art. 12 da Circular 3.134, de 2002, esclarecemos que a prestação das informações relativas ao recolhimento compulsório e ao encaixe obrigatório sobre recursos à vista deve ser efetuada conforme as instruções a seguir, por meio da mensagem "RCO0002 - IF informa demonstrativo", do Grupo de Serviços Recolhimento Compulsório (RCO) do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro, utilizando-se os respectivos códigos do Dicionário de Domínios:
 
 I - todas as instituições, independentemente da opção de que trata o art. 4. da Circular 3.134: saldo contábil de encerramento do dia dos seguintes subgrupos e títulos contábeis do Plano Contábil das Instituições do Sistema Financeiro Nacional - Cosif:
 
@@ -64,7 +64,7 @@ b) CodItem 1019 - somatório dos valores correspondentes aos cheques acolhidos n
 
 III - as instituições que optarem pela sistemática de apuração do VSR estabelecida no art. 3. da Circular 3.134 não devem preencher os itens descritos no inciso II, e devem informar, adicionalmente aos itens do inciso I desta carta-circular:
 
-a) CodItem 1022 - o montante dos cheques acolhidos no dia e remetidos à Compe, no dia ou em data posterior ao de acolhimento, que gerem transferência entre contas Reservas Bancárias das insti- tuicões financeiras, não considerados no ajuste das contas individua- lizadas, nos termos do Parágrafo 1. do art. 3. da Circular 3.134;
+a) CodItem 1022 - o montante dos cheques acolhidos no dia e remetidos à Compe, no dia ou em data posterior ao de acolhimento, que gerem transferência entre contas Reservas Bancárias das insti- tuicões financeiras, não considerados no ajuste das contas individualizadas, nos termos do Parágrafo 1. do art. 3. da Circular 3.134;
 
 b) CodItem 1023 - o montante dos valores relativos aos bloquetos de cobrança remetidos à Compe, no dia, que gerem transferência entre contas Reservas Bancárias das instituições financeiras, nos termos do Parágrafo 1. do art. 3. da Circular 3.134;
 
@@ -80,7 +80,7 @@ g) CodItem 1028 - o montante dos cheques de valor superior ao valor-limite receb
 
 h) CodItem 1029 - o montante dos DOCs remetidos à Compe, no dia, considerados no ajuste das contas individualizadas (alínea "a", inciso II, art. 3., Circular 3.134); e
 
-i) CodItem 1030 - o montante dos valores relativos aos DOCs remetidos à Compe, no dia, não considerados no ajuste das con- tas individualizadas, nos termos do Parágrafo 1. do art. 3 da Circu- lar 3.134.
+i) CodItem 1030 - o montante dos valores relativos aos DOCs remetidos à Compe, no dia, não considerados no ajuste das contas individualizadas, nos termos do Parágrafo 1. do art. 3 da Circular 3.134.
 
 2. A exigibilidade de recolhimento compulsório e de encaixe obrigatório sobre recursos à vista corresponderá ao resultado do cálculo abaixo:
 
@@ -110,11 +110,11 @@ Ajuste = - CodItem1022 + CodItem1023 + CodItem1024 - CodItem1025 - CodItem1026 -
 
 Ajuste = CodItem1018 - CodItem1019.
 
-3. A opção pelo critério de ajuste do VSR na forma estabele- cida pelo art. 4. da Circular 3.134, de 2002, será reconhecida pelo Banco Central do Brasil a partir do preenchimento, pela instituição financeira, dos CodItens 1018 ou 1019 da mensagem "RCO0002 - IF in- forma demonstrativo" que encaminhar as informações de que trata esta carta-circular, relativas ao dia 7 de agosto de 2002.
+3. A opção pelo critério de ajuste do VSR na forma estabelecida pelo art. 4. da Circular 3.134, de 2002, será reconhecida pelo Banco Central do Brasil a partir do preenchimento, pela instituição financeira, dos CodItens 1018 ou 1019 da mensagem "RCO0002 - IF informa demonstrativo" que encaminhar as informações de que trata esta carta-circular, relativas ao dia 7 de agosto de 2002.
 
 4. Na hipótese de desistência da opção a que se refere o item 3, a instituição financeira não deve preencher os CodItens 1018 e 1019 da mensagem "RCO0002 - IF informa demonstrativos" e preencher pelo menos um dos CodItens 1022 a 1030, esclarecido que, esgotado o prazo de que trata o Parágrafo 4. do art. 10 da Circular 3.134, de 2002, não é permitido o retorno à sistemática de cálculo do VSR na forma estabelecida pelo art. 4. da Circular 3.134.
 
-5. A mensagem "RCO0002 - IF informa demonstrativo" deve conter as informações relativas a, no mínimo, uma e, no máximo, 5 (cinco) datas de referência de um mesmo período de cálculo do reco- lhimento compulsório e do encaixe obrigatório sobre recursos à vis- ta.
+5. A mensagem "RCO0002 - IF informa demonstrativo" deve conter as informações relativas a, no mínimo, uma e, no máximo, 5 (cinco) datas de referência de um mesmo período de cálculo do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista.
 
 6. A documentação que der origem às informações relativas ao recolhimento compulsório e ao encaixe obrigatório sobre recursos à vista deve ser mantida à disposição do Banco Central do Brasil pelo prazo de 3 (três) anos, contados a partir da data a que se refere cada informação, nos termos do disposto na Circular 2.620, de 27 de setembro de 1995.
 

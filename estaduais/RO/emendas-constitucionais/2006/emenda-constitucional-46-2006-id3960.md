@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATlVA
 
 EMENDA CONSTITUCIONAL N° 046/2006
 
-Acrescenta parágrafo ao artigo 20 da Constituição Esta- dual, dispondo sobre a licença-maternidade.
+Acrescenta parágrafo ao artigo 20 da Constituição Estadual, dispondo sobre a licença-maternidade.
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional:
 
@@ -27,4 +27,4 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do
 
 ......................................................................................................................................................................
 
-**§ 12.** É assegurada às servidoras públicas estaduais da administração direta e indireta a licença- maternidade, sem prejuízo do cargo e remuneração, c duração de 180 (cento e oitenta dias)".
+**§ 12.** É assegurada às servidoras públicas estaduais da administração direta e indireta a licença-maternidade, sem prejuízo do cargo e remuneração, c duração de 180 (cento e oitenta dias)".

@@ -427,7 +427,7 @@ VI1- falecimento
 
 **Art. 37.** Remoçãoé o deslocamentodo professor efetivo, a pedido ou de ofício, no âmbito do mesmo quadro, com ou sem mudança de sede.
 
-**Parágrafo único.** Para fins do disposto neste artigo, entende- se por modalidades d e remoção :
+**Parágrafo único.** Para fins do disposto neste artigo, entende-se por modalidades d e remoção :
 
 1- de ofício, no interesse da Administração
 
@@ -925,7 +925,7 @@ $ 2e também será concedido horário especial ao professor efetivo portador de 
 
 $ 3e As disposições do parágrafo anterior são extensivas ao professor efetivo que tenha cônjuge, filho ou dependente portador de deficiência fbica, exigindo-se, porém, neste caso, compensação de horário.
 
-$ 4e Para ter direito ao horário especial, o professor efetivo necessita estar regularmente matriculado e, após a definição do calendário de aulas, apresentá- lo à coordenação de curso para que a mesma possibilite seu remanejamento para turno de trabalho diverso daquele das aulas.
+$ 4e Para ter direito ao horário especial, o professor efetivo necessita estar regularmente matriculado e, após a definição do calendário de aulas, apresentá-lo à coordenação de curso para que a mesma possibilite seu remanejamento para turno de trabalho diverso daquele das aulas.
 
 **Art. 100.** Ao professor efetivo estudante que mudar de sede no interesse da Administração é assegurada, na localidade da nova residência ou na mais próxima, matrkula em instituição de ensino congênere, em qualquer época. independentemente de vaga, observado o disposto neste artigo.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48871"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48871/48871_texto_integral.pdf"
 sha256_fonte: "cb9a46a2340fd42e0752508f184de69e0e10d16237140c767907431dbe24236c"
-sha256_texto: "355378a89aac555a4f5c4f7cc040315ffbf00be1c1d6657be9dd547710487e0b"
+sha256_texto: "cb9ef1cbf899238bd4754b1ca7fe793ce30beac066dff3407036841fa18f0f4a"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 273, DE 28 DE JULHO DE 2020
 
-Autoriza a delegação, por meio de parceria público- privada, dos serviços de iluminação pública no município de Campinas, autoriza a vinculação dos recebíveis provenientes da Contribuição para Custeio dos Serviços de Iluminação Pública - CIP para a referida parceria, e dá outras providências.
+Autoriza a delegação, por meio de parceria público-privada, dos serviços de iluminação pública no município de Campinas, autoriza a vinculação dos recebíveis provenientes da Contribuição para Custeio dos Serviços de Iluminação Pública - CIP para a referida parceria, e dá outras providências.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

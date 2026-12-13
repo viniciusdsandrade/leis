@@ -19,16 +19,16 @@ Ementa: CONCEDE abono natalino e dá outras providências.
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra "a", do ítem I, do artigo 20, da Re­solução Legislativa nº 181/91 ­ Regimento Interno, faz saber aos que a presente virem que promulga a seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra "a", do ítem I, do artigo 20, da Resolução Legislativa nº 181/91 - Regimento Interno, faz saber aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** ­ Fica concedido aos servidores do Quadro de Pessoal, ativo e inativo, comissionados e credenciados, do Poder Legislativo, Abono Natalino no valor de R$ 300,00 (TREZENTOS REAIS).
+**Art. 1º** - Fica concedido aos servidores do Quadro de Pessoal, ativo e inativo, comissionados e credenciados, do Poder Legislativo, Abono Natalino no valor de R$ 300,00 (TREZENTOS REAIS).
 
-Parágrafo Único ­ O abono de que trata o "caput" deste artigo, não se incorpora aos vencimen­tos nem servirá de base de cálculo de quaisquer van­tagens e será pago apenas no mês de dezembro de 1994.
+Parágrafo Único - O abono de que trata o "caput" deste artigo, não se incorpora aos vencimentos nem servirá de base de cálculo de quaisquer vantagens e será pago apenas no mês de dezembro de 1994.
 
-**Art. 2º** ­ As despesas decorrentes da execu­ção desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa.
+**Art. 2º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa.
 
-**Art. 3º** ­ Revogadas as disposições em contrário, esta Resolução Legislativa, entrará em vigor na data de sua publicação.
+**Art. 3º** - Revogadas as disposições em contrário, esta Resolução Legislativa, entrará em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

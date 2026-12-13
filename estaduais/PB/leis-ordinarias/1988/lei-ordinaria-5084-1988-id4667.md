@@ -21,7 +21,7 @@ LEI N.° 5.084 Reconhece de Utilidade Públi ca a Fundação VIRGINIUS DA GAMA E
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida como entidade de Utilidade Pú- blica a FUNDAÇÃO VIRGINIUS DA GAMA E MELO, instituição educativa-cultural com sede na cidade de João Pessoa-PB.
+**Art. 1º** - Fica reconhecida como entidade de Utilidade Pública a FUNDAÇÃO VIRGINIUS DA GAMA E MELO, instituição educativa-cultural com sede na cidade de João Pessoa-PB.
 
 **Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 

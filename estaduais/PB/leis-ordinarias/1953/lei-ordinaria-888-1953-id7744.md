@@ -21,7 +21,7 @@ LEI N. 888, de 3 de de 19 53. março Autoriza a abertura do crédito especial de
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É o Executivo autorizado a abrir o crédito especial de 0$ 200.000,00 (duzentos mil cruzeiros) destina- do à construção de um refeitório e outros melhoramentos de urgência na Casa de Detenção.
+**Art. 18** - É o Executivo autorizado a abrir o crédito especial de 0$ 200.000,00 (duzentos mil cruzeiros) destinado à construção de um refeitório e outros melhoramentos de urgência na Casa de Detenção.
 
 **Art. 20** - Revogam-se as disposições em contrá- r10. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 3 de março de 1953; 658 da Proclamação da República. темай
 

@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS faz saber que o Pod
 
 **Art. 1º** Fica concedida a COMENDA TAVARES BASTOS ao Desembargador JAMES MAGALHÃES DE MEDEIROS, pelos relevantes serviços prestados à sociedade alagoana, na área jurídica e literária.
 
-**Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogando- se as disposições em contrário.
+**Art. 2º** Esta Resolução entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, em 19 de fevereiro de 2014.
 

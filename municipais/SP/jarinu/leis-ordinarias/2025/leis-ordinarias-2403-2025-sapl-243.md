@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/243"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2025/243/lo_2403_2025.pdf"
 sha256_fonte: "3332c93c4d67fb442c8bd85cf88ba5f61f1de8ef7a0b5448586316522d3a7d85"
-sha256_texto: "0f80a06cef439fac9cce0c1cdc57b12d9dbd6ae692e4749dfde8166e83c20362"
+sha256_texto: "1f28c020f6bfb6aa30be00fb80073aba4a69244d041a7571abe5695478783732"
 baixado_em: "2026-11-17"
 ---
 
@@ -41,7 +41,7 @@ V- Guarda responsável: é aquele que assume voluntariamente a responsabilidade 
 
 Parágrafo Único. O auxílio financeiro será prioritariamente concedido aos lares temporários localizados no município de Jarinu. Caso não haja disponibilidade ou interesse por parte desses lares em acolher os animais, o repasse poderá ser destinado a lares temporários situados em outros municípios, desde que estejam dentro de um raio máximo de 60 km de Jarinu.
 
-**Art. 4º.** O valor do auxílio será pago por cada animal encaminhado formalmente pela Secretária de Agricultura e Meio Ambiente através da Divisão de Bem- estar animal, não abrangendo aqueles acolhidos por iniciativa própria dos cuidadores individuais.
+**Art. 4º.** O valor do auxílio será pago por cada animal encaminhado formalmente pela Secretária de Agricultura e Meio Ambiente através da Divisão de Bem-estar animal, não abrangendo aqueles acolhidos por iniciativa própria dos cuidadores individuais.
 
 **Art. 5º.** Os animais somente serão encaminhados aos lares temporários quando não for possível sua permanência com o dono, familiar ou vizinho, seja na condição de fiel depositário ou sob guarda responsável.
 
@@ -55,7 +55,7 @@ I - Comprovação de estrutura adequada para o acolhimento dos animais, incluind
 
 II – Para Pessoa física é necessário a apresentação de documentação pessoal (RG, CPF, CNPJ e comprovante de residência em Jarinu) e para Pessoa Jurídica deve -se enquadrar na lei nº 14.133/ 2021.
 
-III - Assinatura de termo de compromisso junto à Divisão de Bem- estar animal;
+III - Assinatura de termo de compromisso junto à Divisão de Bem-estar animal;
 
 IV - Participação em programas de adoção e conscientização;
 

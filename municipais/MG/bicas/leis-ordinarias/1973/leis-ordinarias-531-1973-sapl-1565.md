@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1565"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/559/text"
 sha256_fonte: "bb2bb174e9877c99f2dd4f2197306ad81568d48105d8faf15980053f7bd365eb"
-sha256_texto: "85142675faa99641371c4d66f80e6fd793bb8495d236f3627845d4ec1dd827b1"
+sha256_texto: "5fb0dd49fe26a3bb409b54f070624d1ff922677379c4c64eda64314a6ba52e4e"
 capturado_em_fonte: "2026-10-27T17:23:18.550200-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -47,8 +47,8 @@ Art. 4º.
 Ficam revogados as disposições em contrário, este lei entrará em vigor na data de sua publicação.
 
 
-Prefeitura Municipal de Bicas, 10 de dezembro de 1973.    
+Prefeitura Municipal de Bicas, 10 de dezembro de 1973.
   
 Ass: Manoel Pires Pereira  
-O Prefeito Municipal .
+O Prefeito Municipal .
 

@@ -21,13 +21,13 @@ Reconhe ce de Utilidad e Pública a Associaç ão Comunit ária do Sítio Pau-D�
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhe cida de utilidad e pública a As- sociação Comunit ária do Sítio Pau-Dár co, Municíp io de Tavares - PB.
+**Art. 10** - Fica reconhe cida de utilidad e pública a Associação Comunit ária do Sítio Pau-Dár co, Municíp io de Tavares - PB.
 
 **Art. 20** - Revogam -se as disposiç ões em contrár io.
 
 **Art. 30** - Esta Lei entrará em vigor na data de sua p~ blicação .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, de de 1990; 1020 da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, de de 1990; 1020 da Proclama ção da Repúbli ca.
 
 ;J ' L- 1 ~~ TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

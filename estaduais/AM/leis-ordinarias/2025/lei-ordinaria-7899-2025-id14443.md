@@ -37,7 +37,7 @@ II – portadores de diploma de curso superior em História, expedido por instit
 
 III – portadores de diploma de mestrado ou doutorado em História, expedido por instituição regular de ensino ou por instituição estrangeira e revalidado no Brasil, de acordo com a legislação;
 
-IV – portadores de diploma de mestrado ou doutorado obtido em programa de pós- graduação reconhecido pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – CAPES que tenha linha de pesquisa dedicada à História;
+IV – portadores de diploma de mestrado ou doutorado obtido em programa de pós-graduação reconhecido pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior – CAPES que tenha linha de pesquisa dedicada à História;
 
 V – profissionais diplomados em outras áreas que tenham exercido, comprovadamente, há mais de 5 (cinco) anos, a profissão de Historiador, a contar da data da promulgação da Lei 14.038/2020.
 

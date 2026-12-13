@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 , de 27 de janeiro de 19 89
 
-Institui o Adicional do Imposto Sobre a Renda e Proventos de Qualquer Natureza, previsto no art. 155, inciso II, da Constituição Federal, e dá ou- tras providências .
+Institui o Adicional do Imposto Sobre a Renda e Proventos de Qualquer Natureza, previsto no art. 155, inciso II, da Constituição Federal, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,9 +29,9 @@ I - quanto as pessoas físicas, o local de sua resi dência habitual:;
 
 II - quanto as pessoas jurídicas, o local de cada estabelecime nto em relação aos atos ou fatos.
 
-Parágrafo Único - Quando se verificar pluralidade de resi dência, considerar-s e-à como domicilio do contribuinte o local da auferi- ção das vantagens que derem origem à obrigação tributária.
+Parágrafo Único - Quando se verificar pluralidade de resi dência, considerar-s e-à como domicilio do contribuinte o local da auferição das vantagens que derem origem à obrigação tributária.
 
-**Art. 39** - A base de cálculo do Adicional é o montante pago à União a titulo do Imposto de Renda e Proventos de Qualquer Nature- za, incidente sobre lucros, ganhos e rendimento de capital, tais como de- finidos na legislação federal, calculado mediante a áplicação da alíquota de 5% (cinco por cento).
+**Art. 39** - A base de cálculo do Adicional é o montante pago à União a titulo do Imposto de Renda e Proventos de Qualquer Natureza, incidente sobre lucros, ganhos e rendimento de capital, tais como definidos na legislação federal, calculado mediante a áplicação da alíquota de 5% (cinco por cento).
 
 ·. · ·.. IAL P(Jl',1.11 .
 
@@ -39,13 +39,13 @@ Parágrafo Único - Quando se verificar pluralidade de resi dência, considerar-
 
 - GOVERNO DO ESTADO DA PARAIBA
 
-**Art. 49** - Aplicam-se ao Adicional as disposi- çoes da legislação federal pertinentes à atribuição de substituição e responsabilidade tributária, nas mesmas hipóteses previstas para o Imposto sobre a Renda e Proventos de Qualquer Natureza, de competên- cia da União.
+**Art. 49** - Aplicam-se ao Adicional as disposiçoes da legislação federal pertinentes à atribuição de substituição e responsabilidade tributária, nas mesmas hipóteses previstas para o Imposto sobre a Renda e Proventos de Qualquer Natureza, de competência da União.
 
 **Art. 59** - O prazo de recolhimento do Adicio - nal é o mesmo estabelecido para o Imposto sobre Rendas e Proventos de Qualquer Natureza, de competência da União.
 
-**Art. 69** - O pagamento do Adicional apos o ven cimento, o crédito tributário terá o seu valor atualizado monetaria- mente, observados os critérios de atualização aplicáveis aos débitos do Imposto a que se refere o artigo anterior.
+**Art. 69** - O pagamento do Adicional apos o ven cimento, o crédito tributário terá o seu valor atualizado monetariamente, observados os critérios de atualização aplicáveis aos débitos do Imposto a que se refere o artigo anterior.
 
-**Art. 79** - O contribuinte, o substituto ou res pensável deve apresentar anualmente à repartição fiscal do seu domi- cilio declaração simplificada, de modelo oficial a ser expedido pela Secretaria das Finanças do Estado da Paraiba, contendo informações necessárias ao seu controle.
+**Art. 79** - O contribuinte, o substituto ou res pensável deve apresentar anualmente à repartição fiscal do seu domicilio declaração simplificada, de modelo oficial a ser expedido pela Secretaria das Finanças do Estado da Paraiba, contendo informações necessárias ao seu controle.
 
 **Parágrafo único** - A falta de cumprimento das obrigações acessórias de que trata o artigo anterior, resultará na a plicação de multa equivalente a 40 (quarenta) UnidadesFiscaisde Refe rência (UFR-PB).
 

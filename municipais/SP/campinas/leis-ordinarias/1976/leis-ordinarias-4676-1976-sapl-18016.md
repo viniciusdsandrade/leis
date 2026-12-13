@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18016"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1976/18016/18016_texto_integral.pdf"
 sha256_fonte: "712f9cbe0a25ee456fde18b85ef7f2a9601b10e178188d0206f7e0bd5f4cd6f4"
-sha256_texto: "edb6c038cedb62a3463bd322c98e3b9249d27865e2a17b8cec538b894bad7406"
+sha256_texto: "587f58a23bdb0eaaf8884f6413a51078ef83039b79c8825c605181419d963163"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 LEI N.º 4676, DE 16 DE NOVEMBRO DE 1976.
 
-E TRANSFERE PARA A DE BENS PATRIMONIAIS, ÁREA PERTENCENTE À PREFEITURA MUNICIPAL DE CAMPINAS E AUTORIZA A DOAÇÃO AO
+DESINCORPORA DA CLASSE DE BENS PÚBLICOS E USO COMUM DO POVO E TRANSFERE PARA A DE BENS PATRIMONIAIS, ÁREA PERTENCENTE À PREFEITURA MUNICIPAL DE CAMPINAS E AUTORIZA A DOAÇÃO AO TELEFÔNICA CLUBE DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
@@ -51,7 +51,7 @@ RETIFICAÇÃ0
 
 LEI N.O 4676, DE 16 DE NOVEMBRO DE 1.976
 
-E TRANSFERE PARA A DE BENS PATRIMONIAIS, ÁREA DE PERTENCENTE À PREFEITURA MUNICIPAL DE CAMPINAS E AUTORIZA A DOAÇÃO AO
+DESINCORPORA DA CLASSE DE BENS PÚBLICOS E USO COMUM DO POVO E TRANSFERE PARA A DE BENS PATRIMONIAIS, ÁREA DE PERTENCENTE À PREFEITURA MUNICIPAL DE CAMPINAS E AUTORIZA A DOAÇÃO AO TELEFÔNICA CLUBE DE CAMPINAS.
 
 Na descrição de áreas do Artigo 1º, publica-se novamente por ter saído com incorreções: ”Parte da Praça 1, loteamento denominado Jardim Flamboyant, com 24.700,00m² de área, medindo: 120,00m em curva, de frente, pelo alinhamento da Rua Presidente Alves; 201,00m nos fundos, em linha sinuosa, onde confronta com o córrego de divisa do loteamento citado com loteamento denominado Vila Brandina; 184,00m lateralmente à direita, onde confronta com outra parte da praça e 143,00m lateralmente à esquerda, onde confronta com a Praça 1, do loteamento denominado Jardim das Paineiras".
 

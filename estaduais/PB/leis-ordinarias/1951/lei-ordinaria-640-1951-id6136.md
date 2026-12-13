@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 640 de 29 de novembro de 1951 ‚cargos de Professor Cria seis 0 atada Parais no C
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - Ficam criados, no Quadro Único do Estado, seis (6) cargos de Professor de Educação Física , isolados, de provimento efetivo, com o vencimento do padrão "J" e a lotação dos seus ocupantes fixada no Colégio Esta- dual da Paraíba.
+**Art. 1°** - Ficam criados, no Quadro Único do Estado, seis (6) cargos de Professor de Educação Física , isolados, de provimento efetivo, com o vencimento do padrão "J" e a lotação dos seus ocupantes fixada no Colégio Estadual da Paraíba.
 
 **Art. 2°** - Para o provimento nos cargos cri ados por esta Lei, será exigido, além das formalidades legais, que o candidato seja portador de diploma que o habilite a lg cionar em curso superior.
 

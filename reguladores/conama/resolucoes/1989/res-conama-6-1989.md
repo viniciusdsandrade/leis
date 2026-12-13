@@ -20,7 +20,7 @@ RESOLUÇÃO CONAMA nº 6, de 15 de junho de 1989 Publicada no DOU, de 25 de agos
 
 Correlações: - Alterada pela Resolução no 292/02 (revogados os art. 2o, 3o, 4o, 5o e anexo I) - Revogada pela Resolução n° 502/21 - Repristinada pela Resolução nº 504/2023
 
-Dispõe sobre o Cadastro Nacional de Entidades Ambien- talistas - CNEA
+Dispõe sobre o Cadastro Nacional de Entidades Ambientalistas - CNEA
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso da atribuição que lhe confere o artigo 48 do Decreto no 88.351 de 01/06/83219 e conforme o disposto no inciso I do § 2o do artigo 8o do seu Regimento Interno, resolve:
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 08 de
 
-LEI N.° 4460 de 19 83 junho Denomina de Dr. Argemiro de Figueirêdo o novo Terminal Ro doviário da cidade de Campina Grande, e dã outras providên- cias .
+LEI N.° 4460 de 19 83 junho Denomina de Dr. Argemiro de Figueirêdo o novo Terminal Ro doviário da cidade de Campina Grande, e dã outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

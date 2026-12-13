@@ -21,13 +21,13 @@ CRIA o MUNICíPIO DE SANTA IN~S E DETERMINA OUTRAS PROVIDÊNCIAS.
 
 O GOVEl{NADOR DO ESTADO DA PAEiAIBA: Fn~'osa ber que o Poder Legislativo clec reta e eu sa nciono H s<'guinte Lei:
 
-Art. l' - Fica c ri ado o Municipio de Santa Inês desmembrado do Municipio de Conceiç~o , tendo por sede o po- voado de igual nome,elevado à catego ria de c id a de.
+Art. l' - Fica c ri ado o Municipio de Santa Inês desmembrado do Municipio de Conceiç~o , tendo por sede o povoado de igual nome,elevado à catego ria de c id a de.
 
 Par~grafo Único - Os limi tcs do Municlpio de Santa Inês sao os seguintes :
 
-I - Ao Norte :pelos limites in t ermunici p a is de Conce~ - partindo do Riacho do Poço Redondo, nos limi tes com o Esta- Çao, do do Cear~ , segue pelo referido Riacho até o ponto que fica en tre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamandu~ e Guariba - Umbuzeiro e Santa Inês de Bai - XO, cruz a o riacho de Santa Inês e prossegue até o ponto que fi ca entre as propriedades Salsinho e Can e s Cibaúb a e Pol drinho até o Riacho Cabeças, nos .limites com Santana de Mangueira.
+I - Ao Norte :pelos limites in t ermunici p a is de Conce~ - partindo do Riacho do Poço Redondo, nos limi tes com o Esta- Çao, do do Cear~ , segue pelo referido Riacho até o ponto que fica en tre as propriedades Serra da Lagoa, e Poço Redondo, Oiticica e Saco Novo - Tamandu~ e Guariba - Umbuzeiro e Santa Inês de Bai - XO, cruz a o riacho de Santa Inês e prossegue até o ponto que fica entre as propriedades Salsinho e Can e s Cibaúb a e Pol drinho até o Riacho Cabeças, nos .limites com Santana de Mangueira.
 
-11 - Ao Leste com o Municipio de Santana de Manguei- ra, pelo Riac ho Cabeças a montanha, até s u as nascentes, na Serra Pintada, n os li mi tes com o Estado de Pernambuco.
+11 - Ao Leste com o Municipio de Santana de Mangueira, pelo Riac ho Cabeças a montanha, até s u as nascentes, na Serra Pintada, n os li mi tes com o Estado de Pernambuco.
 
 111 - Ao Sul : com os limites do Estado de Pernambuco, pela c umeada da Serra Pintada até o marco lO, situado no div iso r
 
@@ -37,13 +37,13 @@ IV - A Oeste com o Estado do ceará, partindo do marco 10, situado no divisor da
 
 Art. 2' - O Município de Santa Inês fica integrado a Comarca de Conceição.
 
-Art. 3' - A instalação do Munlclpio dar-se-á em l' de Janeiro, com a posse do Prefeito,Vice-Prefeito e Verea- dores, eleitos em pleito direto e simultâneo com os demais muni- c.Ípi os do Pais.
+Art. 3' - A instalação do Munlclpio dar-se-á em l' de Janeiro, com a posse do Prefeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais muni- c.Ípi os do Pais.
 
 Art. 4' - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5' Revogam-se as Disposições em contrá- rio.
+Art. 5' Revogam-se as Disposições em contrário.
 
-PAI.ÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106 ' da Proclamação da Repúbli- ca.
+PAI.ÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106 ' da Proclamação da República.
 
 e.:~ CíCERO DE LUCE GOVERNADOR
 

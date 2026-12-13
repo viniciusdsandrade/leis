@@ -2129,7 +2129,7 @@ Valor Aprovado: R$ 21.755,25
 
 Prazo de Captação: 29/11/2024 à 31/12/2024
 
-Resumo do Projeto: O Bloco infantil "Manjubinhas" é um evento lúdico e recreativo, iniciou-se em 2023 na praça de Itaúna- Saquarema, RJ com o intuito de reunir o público infantil, voltado para crianças de 2 a 12 anos e suas famílias em celebração carnavalesca, em formato de bloco parado de rua com apresentação circense com perna de pau, bambolê e palhaçaria, além de reunir músicos da cidade para musicalização infantil com marchas típicas do carnaval focado no público infanto- juvenil proporcionando interação social, fortalecimento comunitário e lazer. O Bloco Manjubinhas 2025, esta em sua terceira edição, proporcionando alegria, lazer, cultura e ocupando espaço público de forma pacífica e gratuita para moradores de Saquarema e turistas da cidade.
+Resumo do Projeto: O Bloco infantil "Manjubinhas" é um evento lúdico e recreativo, iniciou-se em 2023 na praça de Itaúna- Saquarema, RJ com o intuito de reunir o público infantil, voltado para crianças de 2 a 12 anos e suas famílias em celebração carnavalesca, em formato de bloco parado de rua com apresentação circense com perna de pau, bambolê e palhaçaria, além de reunir músicos da cidade para musicalização infantil com marchas típicas do carnaval focado no público infanto-juvenil proporcionando interação social, fortalecimento comunitário e lazer. O Bloco Manjubinhas 2025, esta em sua terceira edição, proporcionando alegria, lazer, cultura e ocupando espaço público de forma pacífica e gratuita para moradores de Saquarema e turistas da cidade.
 
 2410991 - Gêmeos
 

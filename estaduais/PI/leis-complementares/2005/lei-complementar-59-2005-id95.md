@@ -839,7 +839,7 @@ V – exercício do magistério superior.
 
 **§ 5º** Os membros da Defensoria Pública do Estado somente poderão ser promovidos depois de no mínimo dois anos de efetivo exercício na categoria.
 
-**Art. 60.** O Conselho Superior da Defensoria Publica do Estado, ao encaminhar ao Defensor Público Geral a lista de promoção por merecimento, comunicar- lhe-á a ordem de escrutínio, o numero de votos obtidos e quantas vezes os indicados tenham entrado em listas anteriores.
+**Art. 60.** O Conselho Superior da Defensoria Publica do Estado, ao encaminhar ao Defensor Público Geral a lista de promoção por merecimento, comunicar-lhe-á a ordem de escrutínio, o numero de votos obtidos e quantas vezes os indicados tenham entrado em listas anteriores.
 
 **Art. 61.** Cabe ao Defensor Público Geral, efetuar a promoção de um dos indicados na lista, no prazo de 30 (trinta) dias, a contar da data do recebimento do respectivo expediente.
 

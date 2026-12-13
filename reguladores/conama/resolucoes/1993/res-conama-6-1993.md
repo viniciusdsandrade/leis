@@ -33,7 +33,7 @@ Considerando ser de extremo interesse público e ambiental a divulgação de for
 
 Considerando, também, as disposições do Código de Proteção e Defesa do Consumidor - Lei nº 8.078, de 11/09/1990, resolve:
 
-**Art. 1o** Os fabricantes e empresas de importação de veículos automotores deverão, num prazo máximo de 90 dias a partir da publicação desta Resolução, dispor de procedimentos e infra- estrutura para a divulgação sistemática, ao público em geral, das recomendações e especificações de calibração, regulagem e manutenção do motor, dos sistemas de alimentação de combustível, de ignição, de carga elétrica, de partida, de arrefecimento, de escapamento e, sempre que aplicável, dos componentes de sistemas de controle de emissão de gases, partículas e ruído.
+**Art. 1o** Os fabricantes e empresas de importação de veículos automotores deverão, num prazo máximo de 90 dias a partir da publicação desta Resolução, dispor de procedimentos e infra-estrutura para a divulgação sistemática, ao público em geral, das recomendações e especificações de calibração, regulagem e manutenção do motor, dos sistemas de alimentação de combustível, de ignição, de carga elétrica, de partida, de arrefecimento, de escapamento e, sempre que aplicável, dos componentes de sistemas de controle de emissão de gases, partículas e ruído.
 
 § 1o Para os veículos comercializados a partir do ano-modelo 1994, inclusive, a divulgação das recomendações e especificações de calibração, regulagem e manutenção deve ser feita sempre que houver introdução no mercado de novos modelos, novas versões de veículos ano-modelo já em comercialização e mudança de ano-modelo.
 

@@ -19,7 +19,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 227, DE 14 DE SETEMBRO DE 2007.
 
-Concede a Medalha do Mérito Legislati- vo ao Capitão PM José Itamar de Abreu.
+Concede a Medalha do Mérito Legislativo ao Capitão PM José Itamar de Abreu.
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 

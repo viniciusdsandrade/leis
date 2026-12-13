@@ -17,13 +17,13 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 318, DE 7 DE ABRIL DE 2010.
 
-Concede Título de Honra ao Mérito à En- tidade GLOMARON, Grande Loja Ma- çônica do Estado de Rondônia.
+Concede Título de Honra ao Mérito à Entidade GLOMARON, Grande Loja Maçônica do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa decretou, nos termos dos artigos166 e do artigo 167 do Regimento Interno, e eu, Neodi Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 10.** Fica concedido Título Honorífico de Honra ao Mérito à Entidade não Go- vernamental- GLOMARON, Grande Loja Maçônica do Estado de Rondônia, pelos re- levantes serviços sociais prestados ao Estado de Rondônia.
+**Art. 10.** Fica concedido Título Honorífico de Honra ao Mérito à Entidade não Governamental- GLOMARON, Grande Loja Maçônica do Estado de Rondônia, pelos relevantes serviços sociais prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

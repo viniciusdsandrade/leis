@@ -17,7 +17,7 @@ li GOVERNO DA PARA!BA
 
 LEI N.º 5'.214 , de 29 de dezembro de 1~9
 
-Dá novos valores aos níveis de venci- mento de categorias funcionais do GRUPO PO LfCIA CIVIL, e adota providências correla- tas.
+Dá novos valores aos níveis de vencimento de categorias funcionais do GRUPO PO LfCIA CIVIL, e adota providências correlatas.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu f;anc10no a seguinte Lei;
 
@@ -27,7 +27,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 lei serão cobertos pelas dotações específicas consignadas ao Poder Executivo no Orçamento Geral do Estado.
 
-**Art. 39** - Esta lei entra em vigor na data de sua pu- blicação, produzindo efeitos financeiros a partir de 19 de janeiro de 1990.
+**Art. 39** - Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 19 de janeiro de 1990.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 

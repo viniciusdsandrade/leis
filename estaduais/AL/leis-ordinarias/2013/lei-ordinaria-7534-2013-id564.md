@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7534"
 data: 2013-08-22
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASPROVAC &#8211; ASSOCIAÇÃO DOS PLANTADORES DE CANA-DEAÇÚCAR DO VALE DO CORURIPE."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASPROVAC – ASSOCIAÇÃO DOS PLANTADORES DE CANA-DEAÇÚCAR DO VALE DO CORURIPE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/564"

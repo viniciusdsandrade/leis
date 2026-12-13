@@ -65,7 +65,7 @@ Art. 8" - A tramitação dos projetos de plebiscitos e referendo obedecerá às 
 
 Art. go - A iniciativa popular consiste na apresentação de anteprojeto de lei à Assembléia Legislativa, subscrito por, no mínimo, um por cento do eleitorado estadual, distribuído pelo menos por cinco Municípios, com não menos de um por cento dos eleitores de cada um deles.
 
-**§ 1º** - O projeto de lei de iniciativa popular deverá circunscrever- se a um só assunto.
+**§ 1º** - O projeto de lei de iniciativa popular deverá circunscrever-se a um só assunto.
 
 . ·~
 

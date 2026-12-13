@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e
 
 I - por quem solicitar a prostação do serviço ou o exercício do Poder do Polícia;
 
-II - pelo beneficiário diroto, efetivo ou potencial, do servi- go ou da atividado.
+II - pelo beneficiário diroto, efetivo ou potencial, do servigo ou da atividado.
 
 § 1ª - O sérvidor público, inclusivo o serventuario de ofício,
 
@@ -37,11 +37,11 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em311 12 → 1064ęŚ Rf. 100 / 0-1=12
 
 - 2 - que prestar o serviço, realizar a atividade ou formalizar o ato tributávol, sem o pagamento da taxa devida, rosponderá solidariamente com o sujeito passivo da obri gação tributária, inclusive pola multa cabível.
 
-**§ 28** - Quando, na conformidade das Tabelas desta lei, o paga- mento da taxa dova ser dotuado monsalmento, o contribuinte poderá optar pelo regi me de recolhimento anual, com redução de 20% do montante devido, desde que faça o pagamento de una só vez até o último dia útil do mês anterior ao que se rofira o tributo.
+**§ 28** - Quando, na conformidade das Tabelas desta lei, o pagamento da taxa dova ser dotuado monsalmento, o contribuinte poderá optar pelo regi me de recolhimento anual, com redução de 20% do montante devido, desde que faça o pagamento de una só vez até o último dia útil do mês anterior ao que se rofira o tributo.
 
 **§ 38** - Na hipótese em que o pagamento da taxa deva ser feito por dia, gozará o contribuinte de uma redução de 10% e 25%, rospectivamente, se optar polo rogimo de rocolhimento mensal ou anual, efetuando o pagamento de uma só vez até o último dia útil do més anterior ao que se roferir o tributo.
 
-**Art. 4°** - São isentos dos Taxas de Fiscalização e de utiliza- ção de Serviços Públicos:
+**Art. 4°** - São isentos dos Taxas de Fiscalização e de utilização de Serviços Públicos:
 
 I - Os atos relativos:
 
@@ -53,7 +53,7 @@ c) a fins militares;
 
 d) a situação dos servidoros públicos;
 
-e) às cooperativas de produção, consumo e agropecuarias , registradas no Departamento de Assistência ao Coopera- tivismo;
+e) às cooperativas de produção, consumo e agropecuarias , registradas no Departamento de Assistência ao Cooperativismo;
 
 f) aos presos pobros;
 
@@ -95,7 +95,7 @@ III - os servidores públicos estaduais, inclusive autárquicos ;
 
 IV - os que foron parte no ato sujeito à tributação, inclusivo en razão de cargo, ofício, função, ministério, atividade ou profissão.
 
-**Art. 10** - Os débitos decorrentos do não recolhimento, no pra- zo logal, da taxa e dos respectivas multas, terão o sou valor corrigido trimes - tralmente, em função da variação do poder aquisitivo da moeda, segundo cooficion- tes fixados pelo órgão competente.
+**Art. 10** - Os débitos decorrentos do não recolhimento, no prazo logal, da taxa e dos respectivas multas, terão o sou valor corrigido trimes - tralmente, em função da variação do poder aquisitivo da moeda, segundo cooficion- tes fixados pelo órgão competente.
 
 **§ 1º** - A correção monetária sorá aplicada a partir do trimos- tre civil que se seguir ao término final do prazo fixados 1 - na lei, para recolhimento da taxa;
 
@@ -105,13 +105,13 @@ II - na decisão, administrativa ou judidal, para paganento da dívida.
 
 I - pela repartição arrecadadora, no ato do rocolhimento do débito;
 
-II - polo notificante ou atuante, no ato da lavratura da noti- ficação ou do auto de infração;
+II - polo notificante ou atuante, no ato da lavratura da notificação ou do auto de infração;
 
 III - pola repartição competonto, quando da inscrição da dívi - das
 
 IV - polo contador do Juízo, quando da contagem dos autos.
 
-**§ 38** - is multas serão aplicadas sobre as importâncias corri- gidas.
+**§ 38** - is multas serão aplicadas sobre as importâncias corrigidas.
 
 **§ 48** - No resultado do cálculo da correção monetária, serão despresadas as frações inferioros a dez centavos.
 
@@ -165,7 +165,7 @@ V - Agóncia de loteria e similares, por unidado:o por mes :
 
 a) Na Capital o em Campina Grande: 1ª. Categoria .. 2,00 2ª. Categoria •.... 1,00 3ª. Categoria .. 0,50
 
-b) Em Cajazeiras, Souza, Patos, Itabaiana, Guarabi- ra o Santa Rita: 1ª. Categoria 1,00 2ª. Categoria 0,50 3ª. Categoria 0,25
+b) Em Cajazeiras, Souza, Patos, Itabaiana, Guarabira o Santa Rita: 1ª. Categoria 1,00 2ª. Categoria 0,50 3ª. Categoria 0,25
 
 c) Nos demais municípios do interior: 1ª. Categoria 0,50 2ª. Catogoria 0,25
 
@@ -191,7 +191,7 @@ X - Embarque de mercadorias, sujeito a despacho nas re - partições estaduais.
 
 a) Pola conferência ...... 10,00
 
-XI - ¡fixação de anincio em frente de casa comercial ou um qualquer outro ponto, pernitido, inclusivo em es- tradas publicas, por mos:
+XI - ¡fixação de anincio em frente de casa comercial ou um qualquer outro ponto, pernitido, inclusivo em estradas publicas, por mos:
 
 a) Na Capital e em Campina Grande 0,02
 
@@ -253,7 +253,7 @@ I - Automóvel, caminhão, camionete, onibus e similares 0,20
 
 II - Motociclo o similares 0,05 NOTAS: 1ª. A taxa será reduzida de 50%, quando o veícu lo tiver mais do 5 anos de uso ou fabrica - ção; 22. Ataxa não será devida : a) nas que n tende e at e propria ao 1m
 
-b) Nas sustituiçoes decorrontos da extinçao da clausula de reserva de dominio", des de que a taxa tenha sido recolhida aos cofres do Estado, na expedição de corti- ficado originario; 3, fica sujeito a mu ta de 20% por mes, calculada sobro o va- lor do tributo deyido, e transferencia de propriedade de veículo motorizado nao pro videnciada polo interessado dentro de 1: dias da data da aquisiçuo; 4E. Sem prejui zo do disposto na nota enterior, a taxa sera acrescida de multa igual ao seu vajor o apreendido o veiculo, para pagamento de tributo, quando o recibo ou declaraçao de venda apresentar irregularidade indicati- va de omissao ou alteração de data, romo do adquirente ou de outros clorentos cara cteristicos do documento.
+b) Nas sustituiçoes decorrontos da extinçao da clausula de reserva de dominio", des de que a taxa tenha sido recolhida aos cofres do Estado, na expedição de corti- ficado originario; 3, fica sujeito a mu ta de 20% por mes, calculada sobro o valor do tributo deyido, e transferencia de propriedade de veículo motorizado nao pro videnciada polo interessado dentro de 1: dias da data da aquisiçuo; 4E. Sem prejui zo do disposto na nota enterior, a taxa sera acrescida de multa igual ao seu vajor o apreendido o veiculo, para pagamento de tributo, quando o recibo ou declaraçao de venda apresentar irregularidade indicativa de omissao ou alteração de data, romo do adquirente ou de outros clorentos cara cteristicos do documento.
 
 - 2 - 5. PALES:
 

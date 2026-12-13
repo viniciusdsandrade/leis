@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/112694
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112694/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "112694"
-sha256_texto: "57dc4d1dd66201c358387e6f67d68deb4ee5fcf2263d2aefb83c1753d59f5e88"
+sha256_texto: "f657357f1fc8bc29c62972833ccfc58a3b9d7ad07ae9cae3b2e502dd613e4390"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/NAT nº 1066, de 23 de setembro de 2020
@@ -31,7 +31,7 @@ CNPJ nº : 35.842.703/0001-41
 
 Nome do Projeto: Central Geradora Eólica Acauã I
 
-Cadastro Nac.l de Obras/CEI: Obra nÃ£o iniciada
+Cadastro Nac.l de Obras/CEI: Obra não iniciada
 
 Setor de Infraestrutura: Infraestrutura de geração e transmissão de energia elétrica
 

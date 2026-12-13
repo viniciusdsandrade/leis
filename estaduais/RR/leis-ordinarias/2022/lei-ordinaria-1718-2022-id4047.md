@@ -17,7 +17,7 @@ Roraima Assembleia Legislativa O Poder do Favo
 
 LEI N' 1.718,DE 26 DE JULHO DE 2022
 
-Estabelece a Política Estadual de Incentivo à Prática de Esportes Olímpicos e Paralímpicos, no âmbito do estadode Roraima, e dá outras provi- dências.
+Estabelece a Política Estadual de Incentivo à Prática de Esportes Olímpicos e Paralímpicos, no âmbito do estadode Roraima, e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
 
@@ -27,15 +27,15 @@ Art. 2' São objetivos principais da Política Estadualde Incentivo à prática 
 
 IV - incentivar empresários e empresas a investir em projetos esportivos;
 
-V - valorizar o trabalho realizado pelos professoresde Educação Física nas escolas, os quais, atra- vés do esporte, apresentamespecial importância para a formação integral do aluno;
+V - valorizar o trabalho realizado pelos professoresde Educação Física nas escolas, os quais, através do esporte, apresentamespecial importância para a formação integral do aluno;
 
 VI - fomentar e criar condições para a prática esportiva
 
-Art. 3' Durante a campanha, poderão ser realizadas palestras, campeonatos, distribuição de panfle- tos, colocação de placas ou banners nas escolas, centros esportivos ou prédios públicos para atender os objetivos desta lei
+Art. 3' Durante a campanha, poderão ser realizadas palestras, campeonatos, distribuição de panfletos, colocação de placas ou banners nas escolas, centros esportivos ou prédios públicos para atender os objetivos desta lei
 
 Art. 4' Para o cumprimento desta lei, o Poder Executivo estadual poderá firmar parcerias com outras instituições públicas ou privadas.
 
-Art. 5' As despesascom a execução da presente lei correrão por conta de verbas orçamentárias pró- prias consignadasno orçamento
+Art. 5' As despesascom a execução da presente lei correrão por conta de verbas orçamentárias próprias consignadasno orçamento
 
 Art. 6' O Poder Executivo regulamentará a presente lei no que couber.
 

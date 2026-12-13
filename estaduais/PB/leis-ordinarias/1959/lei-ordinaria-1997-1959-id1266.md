@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 1.997, DE 17 DE PRVEREIRO DE 1959. Autoriza o Poder Execu tivo a elevar pensao.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 19** - Fica o Govêro do Estado autorizado a elevar para:: 1.500,00 (hun nil e quinhentos crumeiros) pensão mensal concedida a De Ines de Melo Castro, viúva do ex-servidor aposentado, Joaquia de Melo Castro, concedida pela Le1 n$ 1.212, de 21 de Junho de 1955.
 

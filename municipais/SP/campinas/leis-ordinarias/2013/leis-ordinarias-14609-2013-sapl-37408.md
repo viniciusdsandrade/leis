@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37408"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37408/37408_texto_integral.pdf"
 sha256_fonte: "edaefd56f0ab94cf3a181ffe9134f948674b637dc858bf1b7d8fa477f6cee048"
-sha256_texto: "5763d3d83884940652262c20647f0c7c064f2208e1b1aefc7ded9d0a1a461386"
+sha256_texto: "b8a3966b281cea2cde1ce89e592ffc29d857a318cd097d32c4c1293fc7e4e714"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Fica alterado o art. 1º da Lei n. 4.985, de 08 de maio de 1980, que passa a vigorar com a seguinte redação:
 
-“ Art. 1º Fica criado, junto à Secretaria Municipal de Habitação, o Fundo de Apoio à População de Sub-habitação Urbana - FUNDAP, a ﬁm de propiciar suporte e apoio financeiro para a implementação da Política Habitacional de Interesse Social do Município, destinada predominantemente à população com renda familiar mensal de zero a três salários mínimos, podendo ser ampliada até seis salários mínimos”. (NR)
+“ Art. 1º Fica criado, junto à Secretaria Municipal de Habitação, o Fundo de Apoio à População de Sub-habitação Urbana - FUNDAP, a fim de propiciar suporte e apoio financeiro para a implementação da Política Habitacional de Interesse Social do Município, destinada predominantemente à população com renda familiar mensal de zero a três salários mínimos, podendo ser ampliada até seis salários mínimos”. (NR)
 
 **Art. 2º** Fica alterado o art. 2º da Lei Municipal n. 4.985, de 08 de maio de 1980, que passa a vigorar com a seguinte redação:
 
@@ -35,7 +35,7 @@ II - na produção de lotes urbanizados, empreendimentos habitacionais uni ou mu
 
 III - na implantação de obras de infraestrutura, nas obras de erradicação de risco e na regularização fundiária de parcelamentos ocupados por população de baixa renda;
 
-IV - no ﬁ nanciamento ou na concessão de subsídio para aquisição de material para construção e reforma de unidade habitacional;
+IV - no financiamento ou na concessão de subsídio para aquisição de material para construção e reforma de unidade habitacional;
 
 V - no pagamento do auxílio moradia emergencial, previsto na Lei n. 13.197, de 14 de dezembro de 2007;
 
@@ -45,7 +45,7 @@ VII - em estudos, projetos urbanísticos e de construção e nos serviços de as
 
 § 1º- A Prefeitura Municipal de Campinas, através da Secretaria Municipal de Habitação, observará as disposições da Lei Federal n. 8.666, de 21 de junho de 1993, para utilização dos recursos do Fundo com serviços e obras realizados por terceiros.
 
-§ 2º- Nas hipóteses do inciso IV, as regras do ﬁnanciamento serão deﬁnidas por regimento interno e a concessão de subsídio total ou parcial dependerá de prévia manifestação de assistente social lotado na Secretaria Municipal de Habitação, que avaliará as condições socioeconômicas do requerente e seu núcleo familiar.” (NR)
+§ 2º- Nas hipóteses do inciso IV, as regras do financiamento serão definidas por regimento interno e a concessão de subsídio total ou parcial dependerá de prévia manifestação de assistente social lotado na Secretaria Municipal de Habitação, que avaliará as condições socioeconômicas do requerente e seu núcleo familiar.” (NR)
 
 **Art. 3º** Fica alterado o art. 3º da Lei n. 4.985, de 08 de maio de 1980, que passa a vigorar com a seguinte redação: “ Art. 3º- O FUNDAP será administrado por uma Diretoria composta de 3 (três) membros, assistida por um Conselho Consultivo composto de 11 (onze) membros.” (NR)
 
@@ -87,13 +87,13 @@ XI - 1 (um) representante dos Núcleos da Região Noroeste;
 
 I - de créditos especiais e dotações próprias incluídas no orçamento do município;
 
-II - de dotações estaduais e federais, não reembolsáveis, a ele especiﬁcamente destinadas;
+II - de dotações estaduais e federais, não reembolsáveis, a ele especificamente destinadas;
 
 III - de contribuições, subvenções, auxílios e doações dos setores públicos ou privados, nacionais ou estrangeiros;
 
-IV - do produto de operações que por sua conta forem feitas com instituições ﬁnanceiras e seus respectivos rendimentos e acréscimos;
+IV - do produto de operações que por sua conta forem feitas com instituições financeiras e seus respectivos rendimentos e acréscimos;
 
-V - de recursos oriundos de alienações, alugueis, concessões onerosas, ﬁnanciamentos, recuperação de dívidas e multas por inadimplemento e demais operações resultantes da implementação de seus programas;
+V - de recursos oriundos de alienações, alugueis, concessões onerosas, financiamentos, recuperação de dívidas e multas por inadimplemento e demais operações resultantes da implementação de seus programas;
 
 VI - de recursos oriundos de alienações, permissões ou concessões onerosas de empreendimentos habitacionais de interesse social promovidos ou regularizados pelo Poder Público;
 
@@ -101,7 +101,7 @@ VII - de 0,5% (meio por cento) da receita bruta mensal da Sociedade de Abastecim
 
 VIII - de 1,0% (um por cento) da receita bruta mensal da Empresa de Desenvolvimento de Campinas - EMDEC/Campinas, excluída a decorrente de multa de trânsito;
 
-IX - da recuperação de dívida por inadimplemento de ﬁnanciamento;
+IX - da recuperação de dívida por inadimplemento de financiamento;
 
 X - das multas impostas em decorrência da aplicação do art. 18 da Lei Municipal nº 11.834, de 19 de dezembro de 2003;
 
@@ -113,7 +113,7 @@ XIII - de outros recursos que lhe forem eventualmente destinados.
 
 **Parágrafo único** - Quando os recursos se constituírem em bens imóveis, o FUNDAP, para a consecução de seus objetivos, poderá promover a sua locação, alienação, permuta, permissão ou concessão de uso por tempo determinado ou qualquer outra forma de transmissão.” (NR)
 
-**Art. 7º** Fica alterado o art. 11 da Lei n. 4.985, de 08 de maio de 1980, que passa a vigorar com a seguinte redação: “ Art. 11 O FUNDAP contará com suporte administrativo e operacional da Secretaria Municipal de Habitação, a ﬁm de propiciar o recebimento, expedição e tramitação de documentos, convocações, comunicações, atas das reuniões, o gerenciamento dos recursos ﬁnanceiros alocados no Fundo, a realização de vistorias e o acompanhamento de obras, a criação e implementação de banco de dados dos beneﬁ ciários dos recursos advindos do Fundo e demais atos necessários ao bom desempenho de suas ﬁnalidades.” (NR)
+**Art. 7º** Fica alterado o art. 11 da Lei n. 4.985, de 08 de maio de 1980, que passa a vigorar com a seguinte redação: “ Art. 11 O FUNDAP contará com suporte administrativo e operacional da Secretaria Municipal de Habitação, a fim de propiciar o recebimento, expedição e tramitação de documentos, convocações, comunicações, atas das reuniões, o gerenciamento dos recursos financeiros alocados no Fundo, a realização de vistorias e o acompanhamento de obras, a criação e implementação de banco de dados dos beneficiários dos recursos advindos do Fundo e demais atos necessários ao bom desempenho de suas finalidades.” (NR)
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação.
 

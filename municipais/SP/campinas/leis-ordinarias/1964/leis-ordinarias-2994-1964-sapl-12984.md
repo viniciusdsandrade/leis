@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 247/63 PROCESSO 155
 fonte: "https://sapl.campinas.sp.leg.br/norma/12984"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/12984/12984_texto_integral.pdf"
 sha256_fonte: "4ccf804b17ba571d32862f59213219f5a3ce9cf3505cde643c4c8b054f386f5f"
-sha256_texto: "f25268c9066e46e0d408f8b3f3a1afe8585960d62fe49a7b6de38335acd9b500"
+sha256_texto: "fd22d8287531a5ffb52a7d6b4902e9c4e50456c65614e9fff59d76ced07ca5f6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE RUBENS TREFIGLIO A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada RUBENS TREFIGLIO, a Rua 22 da Vila Nogueira, que tem início NA Rua José Ramon A. Gomes.
+**Artigo 1°** - Fica denominada RUBENS TREFIGLIO, a Rua 22 da Vila Nogueira, que tem início NA Rua José Ramon A. Gomes.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 3 de janeiro
 
 LUIZ G. DA SILVA LEITE Respondendo pelo cargo de Diretor do Departamento do Expediente.
 
-Números de Toques ­ 666
+Números de Toques - 666
 

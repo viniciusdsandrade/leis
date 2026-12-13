@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 59/63 PROCESSO 1702
 fonte: "https://sapl.campinas.sp.leg.br/norma/12898"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12898/12898_texto_integral.pdf"
 sha256_fonte: "962d397f0f33a729355aead98b0fa2ffa333b92811aa738e39bd4bc47c95338a"
-sha256_texto: "471a56252cb220ad998b5064b2a983f577aa41b79fed4b5f9e7506d290293584"
+sha256_texto: "e244b99dd1ee0924c98985917bd705cd2262ad76ffe1e04a13da867250c5e38d"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,9 +25,9 @@ DÁ O NOME DE LUIZ SIGNORELLI A UMA PRAÇA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Luiz Signorelli a Praça do Jardim Botafogo, que confronta com a Avenida Barão de Itapura, Rua Marcelino Vélez e Rua Delfino Cintra.
+**Artigo 1º** - Fica denominada Luiz Signorelli a Praça do Jardim Botafogo, que confronta com a Avenida Barão de Itapura, Rua Marcelino Vélez e Rua Delfino Cintra.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 03 de outubro de 1963.
 

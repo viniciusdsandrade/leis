@@ -23,7 +23,7 @@ CONCEDE licença ao Deputado RAUL VEIGA para exercer o cargo de Secretário de E
 
 Texto:
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea "i" do inciso I, do artigo 12, da Resolução Legislativa nº 103 de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que o presente virem que promulgo o seguin-te
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a alínea "i" do inciso I, do artigo 12, da Resolução Legislativa nº 103 de 10 de dezembro de 1980 - Regimento Interno -, faz saber aos que o presente virem que promulgo o seguinte
 
 DECRETO LEGISLATIVO
 

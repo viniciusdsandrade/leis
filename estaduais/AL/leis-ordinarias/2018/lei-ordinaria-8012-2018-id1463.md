@@ -99,11 +99,3 @@ Fica a Lei nº **8.812, de 26 de Abril de 2018**, publicada no Diário Oficial d
 | Assessor de Auditor | Gabinete do Auditor | AA | 02 | 3.730,30 |
 | Assessor de Plenário | Gabinete da Presidência | AP | 01 | 3.730,30 |
 | Assessor do Corregedor-Geral | Gabinete do Corregedor-Geral | ACG | 02 | 3.730,30 |
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-1101-1285/2018
-
-EMBED Word.Picture.8

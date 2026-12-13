@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12043"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12043/12043_texto_integral.pdf"
 sha256_fonte: "0fc96188848757416dc19cd8885cd253eb15660142d05e71ae2fd280973a2a73"
-sha256_texto: "dc455d901cdbff85f209354a076be492cf1082686ed952d064190bf29140f884"
+sha256_texto: "29049c79924202271e3a228c098c72adcae1fef3a4fbf3e819ad3c076a4afc07"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA LUIZ GRIGOLETTO” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA LUIZ GRIGOLETTO” a Rua 34 do DIC VI, com início na Rua João Abramides Netto e término na Rua 43.
+**Artigo 1º** - Fica denominada “RUA LUIZ GRIGOLETTO” a Rua 34 do DIC VI, com início na Rua João Abramides Netto e término na Rua 43.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de novembro de 1992 JACÓ BITTAR Prefeito Municipal
 

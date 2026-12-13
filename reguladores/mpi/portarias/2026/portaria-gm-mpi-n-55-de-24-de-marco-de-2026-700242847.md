@@ -162,7 +162,7 @@ h) preferencialmente, o atendimento deve ocorrer em dupla e o(a) acolhido(a) dev
 
 3\. Será apresentado Formulário de Avaliação de Risco à pessoa afetada por assédio ou discriminação, para preenchimento voluntário
 
-4\. Caso o fato noticiado aparente possível resolução mediante utilização de técnicas de resolução de conﬂitos, incluindo as abordagens de práticas restaurativas, será facultado o endereçamento do caso específico à Rede de Acolhimento.
+4\. Caso o fato noticiado aparente possível resolução mediante utilização de técnicas de resolução de conflitos, incluindo as abordagens de práticas restaurativas, será facultado o endereçamento do caso específico à Rede de Acolhimento.
 
 B - Registro e encaminhamento do relato
 
@@ -224,7 +224,7 @@ Conforme o caso, a deliberação da Rede de Acolhimento será submetida à Diret
 
 Caso identificado um risco psicossocial entre o recebimento da notícia pela Equipe de Acolhimento e o encaminhamento para a deliberação à unidade de Gestão de Pessoas, a Diretoria de Gestão Administrativa da Secretaria-Executiva terá o prazo de 30 (trinta) dias para deliberação.
 
-Caso o fato noticiado aparente possível resolução mediante utilização de técnicas de resolução de conﬂitos, incluindo as abordagens de práticas restaurativas, será facultado endereçamento do caso específico à Rede de Acolhimento.
+Caso o fato noticiado aparente possível resolução mediante utilização de técnicas de resolução de conflitos, incluindo as abordagens de práticas restaurativas, será facultado endereçamento do caso específico à Rede de Acolhimento.
 
 6\. Do Registro e Apuração
 

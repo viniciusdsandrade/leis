@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/45073"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45073/45073_texto_integral.pdf"
 sha256_fonte: "f9d50cd07df707261b32d17b638bddab0c769b3fedc74f0e04e0febb892de0ac"
-sha256_texto: "8d14430f84010d9ad445633ce421ed100f2e80562af4e41c603c2f854c3d559b"
+sha256_texto: "ed8200cdb01ce8094f214e1bbf4238c4d72ce315f7c2713714d62d9095c7ad0d"
 baixado_em: "2026-10-21"
 ---
 
@@ -191,7 +191,7 @@ VII - promover e estimular a produção de empreendimentos habitacionais de inte
 
 I - reserva de áreas para implantação de atividades econômicas de escala macrometropolitana nas áreas de influência direta das rodovias e nas regiões da Unicamp/CIATEC e do Aeroporto de Viracopos;
 
-II - ampliação de usos mistos compatíveis com o uso residencial no interior de bairros residenciais consolidados localizados nas áreas de infl uência indireta das rodovias;
+II - ampliação de usos mistos compatíveis com o uso residencial no interior de bairros residenciais consolidados localizados nas áreas de influência indireta das rodovias;
 
 III - integração do território por meio da implantação de transposições às barreiras físicas, principalmente de rodovias e ferrovias, viabilizando a ampliação e melhoria do sistema de transporte público metropolitano e urbano e a utilização de modos não motorizados;
 
@@ -663,7 +663,7 @@ IX - promover o cadastro das propriedades rurais.
 
 **Art. 35.** São diretrizes da integração metropolitana:
 
-I - fortalecimento da participação do Município na estrutura de gestão metropolitana para a definição de políticas e diretrizes regionais, de acordo com as potencialidades de cada município, de forma integrada aos demais municípios, a fi m de desenvolver o Plano de Desenvolvimento Urbano Integrado da Região Metropolitana de Campinas RMC - PDUI;
+I - fortalecimento da participação do Município na estrutura de gestão metropolitana para a definição de políticas e diretrizes regionais, de acordo com as potencialidades de cada município, de forma integrada aos demais municípios, a fim de desenvolver o Plano de Desenvolvimento Urbano Integrado da Região Metropolitana de Campinas RMC - PDUI;
 
 II - articulação com os municípios a montante das captações para elaboração e implantação de plano de recuperação das nascentes e cursos d’água tributários dos Rios Atibaia e Capivari;
 
@@ -1139,7 +1139,7 @@ d) manutenção de informações atualizadas dos pontos de inundação e enchent
 
 III - de iluminação pública:
 
-a) proporcionar iluminação pública das vias e logradouros, de acordo com a norma NBR 5101 ou com outra norma que venha a substituí-la, visando proporcionar luminosidade sufi ciente e adequada para garantir especialmente a segurança do pedestre, priorizando a área de abrangência da Rede Estrutural de Mobilidade;
+a) proporcionar iluminação pública das vias e logradouros, de acordo com a norma NBR 5101 ou com outra norma que venha a substituí-la, visando proporcionar luminosidade suficiente e adequada para garantir especialmente a segurança do pedestre, priorizando a área de abrangência da Rede Estrutural de Mobilidade;
 
 b) melhorar as condições de iluminação dos espaços públicos, dos bens históricos, artísticos e culturais, visando incentivar seu desfrute pela população;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36773"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36773/36773_texto_integral.pdf"
 sha256_fonte: "c464b628ca571f98b576c99660ef341de6746308b46f046433375c831e1fe50e"
-sha256_texto: "bdabc460aa45cf78264e15b25facc079340c72cde1e8f265a64807ec7e3d6dc2"
+sha256_texto: "370e94eaf7e1f37fd09d70c9bf4b064c195a8c567ba70129d6c3b5887811dad4"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,13 +23,13 @@ LEI Nº 14.370 DE 29 DE AGOSTO DE 2012 OBRIGA AS FARMÁCIAS INSTALADAS NO MUNIC�
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** As farmácias localizadas na cidade de Campinas, Estado de São Paulo, ﬁcam obrigadas a disponibilizarem em seus estabelecimentos recipientes para o recolhimento apropriado de medicamentos vencidos.
+**Art. 1º** As farmácias localizadas na cidade de Campinas, Estado de São Paulo, ficam obrigadas a disponibilizarem em seus estabelecimentos recipientes para o recolhimento apropriado de medicamentos vencidos.
 
-**Art. 2º** Os recipientes ﬁcarão situados em local de fácil acesso e percepção, contendo indicação expressa do ﬁm a que se destina.
+**Art. 2º** Os recipientes ficarão situados em local de fácil acesso e percepção, contendo indicação expressa do fim a que se destina.
 
 **Art. 3º** Após o devido recolhimento, as farmácias darão o correto destino aos remédios/medicamentos vencidos, como determina a Resolução 306 da Agência Nacional de Vigilância Sanitária - ANVISA.
 
-**Art. 4º** O Poder Executivo, através da Secretaria competente, poderá ﬁrmar convênio com as farmácias, incorporando a obrigação de recolher tais medicamentos.
+**Art. 4º** O Poder Executivo, através da Secretaria competente, poderá firmar convênio com as farmácias, incorporando a obrigação de recolher tais medicamentos.
 
 **Art. 5º** Eventuais despesas decorrentes da aplicação desta lei correrão por conta de dotações orçamentárias próprias, consignadas no orçamento vigente, suplementadas, se necessário.
 

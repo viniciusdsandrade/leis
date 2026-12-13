@@ -22,9 +22,9 @@ As Administradoras de Consorcio de Bens Moveis
 
 Operacoes de Consorcios - Institui novo modelo a ser preenchido em substituicao ao anexo a Carta-Circular n. 2.517, de 15.12.94.
 
-Tendo em vista a necessidade de reorganizar as infor- macoes de que trata a Circular 2.071, de 31.10.91, fica o item 8 do anexo a Carta-Circular 2.517 e sua instrucao de preenchimento, de 15.12.94, substituidos pelo modelo presente, permanecendo inalterados os demais itens.
+Tendo em vista a necessidade de reorganizar as informacoes de que trata a Circular 2.071, de 31.10.91, fica o item 8 do anexo a Carta-Circular 2.517 e sua instrucao de preenchimento, de 15.12.94, substituidos pelo modelo presente, permanecendo inalterados os demais itens.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 12 de maio de 1995
 
@@ -32,4 +32,4 @@ DEPARTAMENTO DE ESTUDOS ESPECIAIS E ACOMPANHAMENTO DO SISTEMA FINANCEIRO
 
 Ronaldo Fonseca de Paiva Chefe
 
-Obs.: O modelo de que trata a presente Carta-Circular e sua instrucao de preenchimento poderao ser obtidos junto aos Nucleos de Aten- dimento das Delegacias Regionais deste Orgao, a partir de 16 de maio de 1995.
+Obs.: O modelo de que trata a presente Carta-Circular e sua instrucao de preenchimento poderao ser obtidos junto aos Nucleos de Atendimento das Delegacias Regionais deste Orgao, a partir de 16 de maio de 1995.

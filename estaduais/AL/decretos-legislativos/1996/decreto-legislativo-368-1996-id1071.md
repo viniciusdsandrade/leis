@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 368 de 20 de de 1996. maio APROVA A INDICAÇÃO DO DR. DI
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Fica Aprovada a indicação do Dr. Dilmar Lopes Came- rino para o cargo de Procurador Geral de Justiça do Estado de Ala goas .
+**Art. 19** - Fica Aprovada a indicação do Dr. Dilmar Lopes Camerino para o cargo de Procurador Geral de Justiça do Estado de Ala goas .
 
-**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 20 de maio de 1996. PRESIDENTE 19 VICE-PRESIDENTE Felide 2º VICE-PRESIDENTE 39 VICE-PRESIDENTE 12 SECRETARIO 29 SECRETARIO 39 SECRETÁRIO 49 SECRETARIO PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 20 de maio de 1996. GILBERTO GOMES DE BARROS Diretor Geral
+**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 20 de maio de 1996. PRESIDENTE 19 VICE-PRESIDENTE Felide 2º VICE-PRESIDENTE 39 VICE-PRESIDENTE 12 SECRETARIO 29 SECRETARIO 39 SECRETÁRIO 49 SECRETARIO PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 20 de maio de 1996. GILBERTO GOMES DE BARROS Diretor Geral

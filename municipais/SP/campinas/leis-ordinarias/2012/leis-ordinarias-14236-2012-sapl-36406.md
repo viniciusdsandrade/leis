@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PETTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36406"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36406/36406_texto_integral.pdf"
 sha256_fonte: "10b26c26c6acb0c7b4654f8f1cf3d7fc9beff0699c57f0b1b0890aaa62cc9dc6"
-sha256_texto: "fed1e0bc3bad6987860356f14eafd9e174029eb21ae727f9233e36262ab104cb"
+sha256_texto: "d8bb5f4f0909d2e850deea4b875d1571fe8c605a45e0012f3391f3301192a654"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,11 +31,11 @@ II - comercialização de qualquer mercadoria;
 
 III - realização de qualquer prestação de serviços;
 
-IV - realização de qualquer atividade que importe em obstáculo ao trânsito, como o malabarismo e o pedido de contribuições ﬁnanceiras.
+IV - realização de qualquer atividade que importe em obstáculo ao trânsito, como o malabarismo e o pedido de contribuições financeiras.
 
 **§ 1º** - Nos cruzamentos sinalizados por semáforos, previamente determinados pela EMDEC S/A, é permitida a distribuição gratuita de jornais impressos de interesse público, assim considerados aqueles que contem com, no mínimo, 50% (cinquenta por cento) de conteúdo jornalístico, tragam matérias jornalísticas da cidade e da região e tenham sede ou sucursal no Município de Campinas.
 
-**§ 2º** - O Poder Executivo Municipal deverá promover ﬁscalização tendente a coibir a prática dos atos ilegais previstos neste artigo.
+**§ 2º** - O Poder Executivo Municipal deverá promover fiscalização tendente a coibir a prática dos atos ilegais previstos neste artigo.
 
 **Art. 2º** - Deverá o Poder Executivo Municipal promover encaminhamento a entidades assistenciais, públicas ou privadas, das pessoas que sejam encontradas praticando atos descritos no art. 1º.
 
@@ -43,7 +43,7 @@ IV - realização de qualquer atividade que importe em obstáculo ao trânsito, 
 
 **§ 2º** - As pessoas carentes não enquadradas no conceito de população de rua, principalmente as crianças e adolescentes, serão encaminhadas às competentes entidades assistenciais, públicas ou privadas.
 
-**Art. 3º** - Às empresas que estejam realizando atos ilegais que constituam perigo ou obstáculo ao trânsito, será imposta multa de 300 (trezentas) UFIC’s (Unidade Fiscal do Município de Campinas) por ocorrência, devendo o Poder Executivo, num prazo de 30 (trinta) dias regulamentar a ﬁscalização e cobrança de tal multa.
+**Art. 3º** - Às empresas que estejam realizando atos ilegais que constituam perigo ou obstáculo ao trânsito, será imposta multa de 300 (trezentas) UFIC’s (Unidade Fiscal do Município de Campinas) por ocorrência, devendo o Poder Executivo, num prazo de 30 (trinta) dias regulamentar a fiscalização e cobrança de tal multa.
 
 **Art. 4º** – VETADO
 
@@ -83,7 +83,7 @@ I - distribuição de folhetos de propaganda ou similares; .....................
 
 **Art. 5º** - O artigo 1º da Lei nº 5173/81 passa a ter a seguinte redação: "Artigo 1º - As instalações removíveis utilizadas para comércio em calçadas ou congêneres serão autorizadas por meio de permissão, de caráter pessoal e precário, em locais previamente designados pela SETEC - Serviços Técnicos Gerais, de acordo com disposições de Lei Federal que reger o trânsito e das disposições desta lei, assim como dos decretos regulamentadores a serem expedidos".
 
-**Art. 6º** - O inciso I do artigo 4º da Lei nº 4369/74 passa a ter a seguinte redação: "I) - autorizar o uso do solo, para ﬁns de exercício do comércio em instalações removíveis em geral, em calçadas e congêneres, ou para o exercício do comércio ambulante eventual ou não, ﬁxando os respectivos locais". .................................
+**Art. 6º** - O inciso I do artigo 4º da Lei nº 4369/74 passa a ter a seguinte redação: "I) - autorizar o uso do solo, para fins de exercício do comércio em instalações removíveis em geral, em calçadas e congêneres, ou para o exercício do comércio ambulante eventual ou não, fixando os respectivos locais". .................................
 
 **Art. 10** - Ficam revogadas as Leis nº. 8745/96, 9143/96, 10.697/00 e demais disposições em contrário."
 

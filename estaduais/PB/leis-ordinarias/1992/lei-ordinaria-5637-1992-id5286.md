@@ -17,7 +17,7 @@ li GOVERNO DA l'ARA1BA
 
 LEI N.º 5.637 , de 17 de agosto de 19 92
 
-Reconhece de Utilidade Pública a As- sociação Comunitária "EXU" e dá ou- tras providências .
+Reconhece de Utilidade Pública a Associação Comunitária "EXU" e dá outras providências .
 
 O GOVEI<NADOR DO ESTADO DA PARA1BA: Fa\'O saber que o Poder Legislativo decreta e eu sanc10n o a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. lO - Fica reconhecida de utilidade pública a Associação Comunitária "EX
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

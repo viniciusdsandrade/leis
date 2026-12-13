@@ -17,7 +17,7 @@ Certifico, para os devidos fins, que esta
 
 LEI foi pubíicada no DOE.
 
-Ne't O 1 ',!' . .aR.LH.. L:t.ct / l1i:' /r .,.+,:,-'50",'",J."º, \_., ..\_.\_.~ .. ~-,C",21~:­ Gerência E.WCllL'.:J do:: RE:gis\r,J de Atos e legislação da Casa Civil do Goyernador
+Ne't O 1 ',!' . .aR.LH.. L:t.ct / l1i:' /r .,.+,:,-'50",'",J."º, \_., ..\_.\_.~ .. ~-,C",21~:- Gerência E.WCllL'.:J do:: RE:gis\r,J de Atos e legislação da Casa Civil do Goyernador
 
 ESTADO DA PARAíBA
 

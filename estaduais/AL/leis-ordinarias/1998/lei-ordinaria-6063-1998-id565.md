@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6063"
 data: 1998-11-18
-ementa: "DISPÕE SOBRE A PRESTAÇÃO DE SEGURANÇA A EX&#8211;GOVERNADORES DO ESTADO, EX&#8211;COMANANTES GERAIS DA POLÍCIA MILITAR, EX&#8211;SECRETÁRIOS DE SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A PRESTAÇÃO DE SEGURANÇA A EX–GOVERNADORES DO ESTADO, EX–COMANANTES GERAIS DA POLÍCIA MILITAR, EX–SECRETÁRIOS DE SEGURANÇA PÚBLICA E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/565"
@@ -21,15 +21,15 @@ LEI N.° DISPÕE SOBRE A PRESTAÇÃO DE SEGURANÇA A EX-GOVERNADORES DO ESTADO, 
 
 O GOVERNADOR DO ESTADO DE ALAGOAS, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Cumpre ao Estado, nos termos desta Lei, pro- ver a segurança pessoal no período imediatamente subsequente ao ter mino do exercício dos cargos, desde quando solicitada, a: - Ex-Governadores
+**Art. 19** - Cumpre ao Estado, nos termos desta Lei, prover a segurança pessoal no período imediatamente subsequente ao ter mino do exercício dos cargos, desde quando solicitada, a: - Ex-Governadores
 
 II - Ex-Comandantes Gerais da Polícia Militar e,
 
 III - Ex-Secretários de Segurança Pública.
 
-**Art. 20** - Os Serviços de segurança pessoal referidos nos incisos I e II do artigo anterior, serão prestados por Polici- ais Militares, que passarão a integrar, respectivamente, o contin- gente da Casa Militar do Governo do Estado e o Batalhão de Choque da Polícia Militar, constituídos pelo efetivo de 01 (um) Oficial e até 09 (nove) Praças, por eles indicados.
+**Art. 20** - Os Serviços de segurança pessoal referidos nos incisos I e II do artigo anterior, serão prestados por Policiais Militares, que passarão a integrar, respectivamente, o contingente da Casa Militar do Governo do Estado e o Batalhão de Choque da Polícia Militar, constituídos pelo efetivo de 01 (um) Oficial e até 09 (nove) Praças, por eles indicados.
 
-Parágrafo Único - O serviço de segurança pessoal a Ex- secretários de Segurança Pública será prestado por até 10 (dez) Po- liciais Civis, por eles indicados.
+Parágrafo Único - O serviço de segurança pessoal a Ex- secretários de Segurança Pública será prestado por até 10 (dez) Policiais Civis, por eles indicados.
 
 **Art. 39** - Para desempenho de cada serviço de segurança citado nesta Lei ficará a disposição 01 (uma) viatura.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA , de 25 de de 19 88
 
-LEI N.° 5.034 maio Revoga dispositivo da Lei nº 4.946, de 19 de agosto to de 1987 que "fixa valores dos níveis iniciais de vencimento das categorias funcionais que especifi ca, cria grupo ocupacional e categoria funcional, e determina outras providências".
+LEI N.° 5.034 maio Revoga dispositivo da Lei nº 4.946, de 19 de agosto to de 1987 que "fixa valores dos níveis iniciais de vencimento das categorias funcionais que especifica, cria grupo ocupacional e categoria funcional, e determina outras providências".
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

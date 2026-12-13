@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27820 , PLO 20
 fonte: "https://sapl.campinas.sp.leg.br/norma/13632"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/13632/13632_texto_integral.pdf"
 sha256_fonte: "ee8a64c903fffffa6b856e0cb406fa34beb06a1d9e00598292dfd880d3654735"
-sha256_texto: "f81f7caacbddae36045f2506708ef18f55063002f6ce2a09e4070ee98c70b457"
+sha256_texto: "1650ba6b22476f79ebca59ea646d774ab07952986b82387a7f5eaf358c42ab40"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ AUTORIZA A ABERTURA DE UM CRÉDITO ESPECIAL NO VALOR DE Cr$ 525,00 (QUINHENTOS E
 
 A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DE CAMPINAS, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Na forma do disposto nos artigos 42 e 43, da lei federal nº 4.320, de 17 de março de 1964, fica autorizada a abertura na Secretaria da Fazenda de um crédito especial no valor de Cr$ 525,00 (quinhentos e vinte e cinco cruzeiros), para atender as despesas decorrentes de aquisição de pedra britada, destinada às obras da Praça de Esportes da Chácara da Barra.
+**Artigo 1º** - Na forma do disposto nos artigos 42 e 43, da lei federal nº 4.320, de 17 de março de 1964, fica autorizada a abertura na Secretaria da Fazenda de um crédito especial no valor de Cr$ 525,00 (quinhentos e vinte e cinco cruzeiros), para atender as despesas decorrentes de aquisição de pedra britada, destinada às obras da Praça de Esportes da Chácara da Barra.
 
-**Artigo 2º** ­ O valor do presente crédito será coberto pela verba 10.4.3/4110 – 66 – V, do orçamento vigente.
+**Artigo 2º** - O valor do presente crédito será coberto pela verba 10.4.3/4110 – 66 – V, do orçamento vigente.
 
-**Artigo 3º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 14 de abril de 1972.
 

@@ -19,17 +19,17 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. DE 19 78.
 
 LEI N.° 3.968, DE 16 DE JANEIRO Cria o Distrito de Bananeiras e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica criado o Distrito Administrativo e Judi - ciário de Bananeiras, parte integrante do Município de Passagem.
 
-**Art. 28** - O Distrito de Bananeiras ora criado terá por sede o povoado do mesmo nome que é elevado a categoria de Vila, e cujos limi- tes são os seguintes:
+**Art. 28** - O Distrito de Bananeiras ora criado terá por sede o povoado do mesmo nome que é elevado a categoria de Vila, e cujos limites são os seguintes:
 
-a) ao Norte, com o Município de Santa Luzia, até o local denominado de "Fazenda Brito", seguindo daí ate a lo- calidade de Roça, as margens da antiga estrada São Ma mede-Santa Luzia, no PM 4 do quilômetro dois (KM2);
+a) ao Norte, com o Município de Santa Luzia, até o local denominado de "Fazenda Brito", seguindo daí ate a localidade de Roça, as margens da antiga estrada São Ma mede-Santa Luzia, no PM 4 do quilômetro dois (KM2);
 
 b) ao sul, com o povoado denominado de Canoas, no PM 1 , do quilômetro dois (KM2), incorporando a localidade ' denominada de Brejinhos até o Distrito de Baraúnas;
 
-c) ao Leste, com o Distrito de Café do Vento, iniciando- se no local denominado Cinza, às margens da estrada ' de Ferro, margeando o Riacho Nazaré, cruzando o PM4 , no quilomêtro 7 (KM7) até a localidade Boa Esperança, no quilômetro dois (KM2);
+c) ao Leste, com o Distrito de Café do Vento, iniciando-se no local denominado Cinza, às margens da estrada ' de Ferro, margeando o Riacho Nazaré, cruzando o PM4 , no quilomêtro 7 (KM7) até a localidade Boa Esperança, no quilômetro dois (KM2);
 
 d) ao Oeste com o Município de Salgadinho, obedecendo os antigos limites Passagem-Salgadinho;
 

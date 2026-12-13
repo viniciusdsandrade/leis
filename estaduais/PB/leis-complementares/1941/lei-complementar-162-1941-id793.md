@@ -21,4 +21,4 @@ Decreto-101 n.162 45 de Malo de 1912 Extingue os cargos de Diret padrão P da Sa
 
 **Art. 18** - Ficam extintos os oargos de Diretor, padrão P, da Bacola Profiasional "Presidente João Pessõa" • de Instrutor de Zducação Física #1l1tar, padrão 0, do quadro tinico do Estado.
 
-**Art. 20** - Revogam-se as disposigõga eu contrá- rio. 1941, 53ª de Proolamação de Repúblion.
+**Art. 20** - Revogam-se as disposigõga eu contrário. 1941, 53ª de Proolamação de Repúblion.

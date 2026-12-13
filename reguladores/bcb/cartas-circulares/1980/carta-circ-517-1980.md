@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 517, de 25 de novembro de 1980
 
-CARTA-CIRCULAR N° 517 Aos Bancos de Investimento Comunicamos que o Diretor da Área de Mercado de Capitais resolveu suspender a aplicação das normas da Carta-Circular n° 384, de 04.01.80, que foram baixadas em complemen- to ao disposto no item XL da Resolução n° 18, de 18.02.66, até ulterior deliberação deste Banco Central, em virtude das dificuldades operacionais que se vêm constatando paras sua plena execução. D.O.U. 27.11.80 Brasília (DF), 25 de novembro de 1980 DEPARTAMENTO DO MERCADO DE CAPITAIS Iran Siqueira Lima – Chefe
+CARTA-CIRCULAR N° 517 Aos Bancos de Investimento Comunicamos que o Diretor da Área de Mercado de Capitais resolveu suspender a aplicação das normas da Carta-Circular n° 384, de 04.01.80, que foram baixadas em complemento ao disposto no item XL da Resolução n° 18, de 18.02.66, até ulterior deliberação deste Banco Central, em virtude das dificuldades operacionais que se vêm constatando paras sua plena execução. D.O.U. 27.11.80 Brasília (DF), 25 de novembro de 1980 DEPARTAMENTO DO MERCADO DE CAPITAIS Iran Siqueira Lima – Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

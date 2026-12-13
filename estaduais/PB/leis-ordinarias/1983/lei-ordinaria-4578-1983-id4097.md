@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Os dispositivos abaixo enumerados, da Lei nº 4.125, de 27 de dezembro de 1979, que instituiu o Sistema Tributário Estadual do Estado da Paraiba, passam a ter a seguinte redação: "Art. 38 - .............
 
-IV - a entrada, em estabelecimento comercial, indus- trial, produtor e outros considerados contribuintes por lei complemen - tar, de mercadorias importadas do exterior por seu titular, inclusive quando se trate de bens destinados a consumo ou ativo fixo do estabele- cimento. . . .
+IV - a entrada, em estabelecimento comercial, industrial, produtor e outros considerados contribuintes por lei complemen - tar, de mercadorias importadas do exterior por seu titular, inclusive quando se trate de bens destinados a consumo ou ativo fixo do estabelecimento. . . .
 
-**Art. 99** - As alíquotas do imposto serão uniformes pa ra todas as mercadorias nas operações internas, interestaduais e de ex- portação e serão aplicadas da seguinte forma:
+**Art. 99** - As alíquotas do imposto serão uniformes pa ra todas as mercadorias nas operações internas, interestaduais e de exportação e serão aplicadas da seguinte forma:
 
-I - nas operações internas e interestaduais 17% (de- zessete por cento);
+I - nas operações internas e interestaduais 17% (dezessete por cento);
 
 II - nas operações de exportação 13% (treze por cen - to:
 
@@ -45,7 +45,7 @@ III - nas operações interestaduais que destinem mercadorias a contribuintes pa
 
 **§ 29** - A isenção ou não incidência, salvo deter minação de legislação em contrário, não implicará em crédito para abatimento do imposto incidente nas operações seguintes"
 
-**Art. 30** - A inclusão do Imposto Sobre Produtos In dustrializados na base de calculo do Imposto incidente sobre ci- garros será feita gradualmente, à razão de 1/3 (um terço) no ! exercicio de 1984; 2/3 (dois terços) no exercício de 1985, e in- tegralmente, a partir do exercicio de 1986.
+**Art. 30** - A inclusão do Imposto Sobre Produtos In dustrializados na base de calculo do Imposto incidente sobre cigarros será feita gradualmente, à razão de 1/3 (um terço) no ! exercicio de 1984; 2/3 (dois terços) no exercício de 1985, e integralmente, a partir do exercicio de 1986.
 
 **Art. 49** - Fica revogado o inciso XV do artigo 58, da Lei n° 4.125, de 27 de dezembro de 1979.
 

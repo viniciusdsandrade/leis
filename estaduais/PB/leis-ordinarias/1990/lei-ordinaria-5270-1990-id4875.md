@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.270 ' de 14 de maio de 19 90
 
-Reconhece de Utilidade Pública a Federa- ção Paraibana de Teatro Amador.
+Reconhece de Utilidade Pública a Federação Paraibana de Teatro Amador.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Fede- ração Paraibana de Teatro Amador.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Federação Paraibana de Teatro Amador.
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu- blicação.
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 14 de maio de 1990; 1020 da Proclamação da RepÚblica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de maio de 1990; 1020 da Proclamação da RepÚblica.
 
 7 (JS ..\_\_ e-.\_\_\_...\_{ ' I \ , \_..?( TARC!SIO DE MIRANDA BURITY ~ GOVERNADOR
 

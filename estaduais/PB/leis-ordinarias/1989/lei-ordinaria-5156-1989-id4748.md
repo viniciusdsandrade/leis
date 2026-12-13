@@ -21,15 +21,15 @@ Autoriza o Estado da Paraiba a receber em doação as açoes que mencion a.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Estado da Paraiba autoriza do a rece- ber em doação a totalida de das ações represe ntativas do Capital das Centrais de Abasteci mento da Paraiba S/A (CEASA/PB) , ora de proprie - dade da União.
+**Art. 19** - Fica o Estado da Paraiba autoriza do a receber em doação a totalida de das ações represe ntativas do Capital das Centrais de Abasteci mento da Paraiba S/A (CEASA/PB) , ora de proprie - dade da União.
 
 Parágraf o Único - A doação de que trata este artigo está subordin ada a assunção , pelo Estado, dos seguinte s encargo s,sem prejuizo de outros que vierem a ser ajustado s com a União:
 
 I- Obrigaçã o de manter inaltera do o objeto social da CEASA;
 
-II- inclusão de represen tantes dos usuários e dos em- pregado s da CEASA nos orgaos de adminis tração das sociedad es;
+II- inclusão de represen tantes dos usuários e dos empregado s da CEASA nos orgaos de adminis tração das sociedad es;
 
-III- observaç ão da orientaç ão normativ a dos órgãos e en- tidades da Adminis tração Federal ; e
+III- observaç ão da orientaç ão normativ a dos órgãos e entidades da Adminis tração Federal ; e
 
 IOILICADO NO D. ORCIAL D4'> TA DA TA Em \_Q .. 1 -- \_p-1\_\_; 19\_1.? AD OR
 

@@ -38,7 +38,7 @@ SEÇÃO: Sigilo Bancário - 14
 
 1 - O banco comercial deve conservar sigilo em suas operações ativas e passivas e serviços
 
-Central ou pelo banco comercial, e a exibição de livros e documentos em juízo devem Revestir- se sempre do mesmo caráter sigiloso, só podendo a eles ter acesso as partes legitimas na causa, que deles não podem servir-se para fins estranhos à mesma. (Lei 4595/64-art. 38-§ lº.)
+Central ou pelo banco comercial, e a exibição de livros e documentos em juízo devem Revestir-se sempre do mesmo caráter sigiloso, só podendo a eles ter acesso as partes legitimas na causa, que deles não podem servir-se para fins estranhos à mesma. (Lei 4595/64-art. 38-§ lº.)
 
 3 - O banco Comercial público deve prestar informações ao Poder Legislativo, no caso de o pedido haver sido aprovado pelo Plenário da Câmara dos Deputados ou do Senado Federal, podendo solicitar sejam mantidas em reserva ou sigilo, desde que existam motivos relevantes. (Lei 4595/64-art. 38-§ 2o. e 4o.) (\*)
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA usando das atribuições que lhe confere o art
 
 **Parágrafo único** - Os cargos de chefia, isolados
 
-provimento efetivo, quando houver, ficam transformados em funções gratifi cadas, a serem exercidas, privativamente, por servidores das respectivas Autarquias.
+provimento efetivo, quando houver, ficam transformados em funções gratificadas, a serem exercidas, privativamente, por servidores das respectivas Autarquias.
 
 **Art. 2º** - Os cargos transformados em virtude desta
 

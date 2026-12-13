@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 LEI Nº 5.602 de 17 de junho de 1992.
 
-Estabelece penalidades aos estabelecimentos que discriminem mu- lheres e dá outras providências.
+Estabelece penalidades aos estabelecimentos que discriminem mulheres e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DA PARAÍBA:
 
-Faço saber que o Poder Legislativo aprovou, e eu, nos ter- mos do art. 66, §§ 32 e 72, da Constituição Federal e art. 65, § 72 da Constituição Estadual, PROMULGO a seguinte:
+Faço saber que o Poder Legislativo aprovou, e eu, nos termos do art. 66, §§ 32 e 72, da Constituição Federal e art. 65, § 72 da Constituição Estadual, PROMULGO a seguinte:
 
-Art 12 - O Poder PÚblico Estadual, no âmbito de suas atri- buições, penalizará os estabelecimentos comerciais, industriais e empresas em geral que não observarem ou restringirem os direitos da mulher.
+Art 12 - O Poder PÚblico Estadual, no âmbito de suas atribuições, penalizará os estabelecimentos comerciais, industriais e empresas em geral que não observarem ou restringirem os direitos da mulher.
 
-Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da mulher, entre outras, a adoção de medidas não pre- vistas na legislação pertinente e, especialmente:
+Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da mulher, entre outras, a adoção de medidas não previstas na legislação pertinente e, especialmente:
 
 1 - exigência ou solicitação de comprovante de esteriliza- çao para admissão ou permanência no emprego;
 
@@ -35,7 +35,7 @@ Parágrafo Único - Consi.deram-se como práticas restritivas' aos direitos da m
 
 çao para permanencia no emprego;
 
-4 - discriminação de mulheres casadas ou maes, nos proces- sos de seleção ou rescisão de ~mprego;
+4 - discriminação de mulheres casadas ou maes, nos processos de seleção ou rescisão de ~mprego;
 
 5 - prevalecer-se da sua condição hierárquica para, na re lação de trabalho, exigir ou obter vantagem sexual da mulher;
 

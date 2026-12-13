@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 81
 
-LEI N.° 4.307 , de 18 de novembro Denomina de VALENTIM GONÇAL VES DA SILVA o Conjunto Residenci- al da CEHAP, em Antenor Navarro.
+LEI N.° 4.307 , de 18 de novembro Denomina de VALENTIM GONÇAL VES DA SILVA o Conjunto Residencial da CEHAP, em Antenor Navarro.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica denominado de VALENTIM GONÇALVES DA SIL VA o Conjunto Residencial da CEHAP, na cidade de Antenor Navarro.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, \*' 18 de novembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Francisco Arnaud Diniz ) SECRETÁRIO EXTRAORDINÁRIO PARA ASSUNTOS DE HABITAÇÃO E SANEAMENTO ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, \*' 18 de novembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Francisco Arnaud Diniz ) SECRETÁRIO EXTRAORDINÁRIO PARA ASSUNTOS DE HABITAÇÃO E SANEAMENTO ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 251 11/ 19 81

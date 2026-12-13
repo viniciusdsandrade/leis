@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/13746"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/ta/4233/text"
 sha256_fonte: "6fd0029b61a6f174cc7a19fbd162cac055805b42ce4b2b6e606d7e8a2b487f09"
-sha256_texto: "6adb71a59ae7bd44504c3ff25506f76ab5f2b191d042ff8da0c61a55719870ac"
+sha256_texto: "dd1cd0e8f94c46179745efbb912556176fc608092e9d2a60e6d687b17403ccf9"
 baixado_em: "2026-10-20"
 revogada: null
 ---
@@ -41,6 +41,6 @@ Este Decreto Legislativo entra em vigor na data de sua publicação.
 
 **PAÇO DA CÂMARA MUNICIPAL DE FORTALEZA JOSÉ BARROS DE ALENCAR, EM 25 DE OUTUBRO DE 2023.**
 
-​VEREADOR GARDEL FERREIRA ROLIM  
+VEREADOR GARDEL FERREIRA ROLIM  
 Presidente da Câmara Municipal de Fortaleza
 

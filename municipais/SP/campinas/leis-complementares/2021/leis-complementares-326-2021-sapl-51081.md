@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/51081"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/51081/51081_texto_integral.pdf"
 sha256_fonte: "762c3fd7dfb00ecee20e0957794de1f967b491c155924f0a5ea56bd8cdfa5063"
-sha256_texto: "57f2d7e4c994253e023a4f94c0ba8c0e11562f1a702f74409edb75b411aa8fea"
+sha256_texto: "bcbb49ab5f2d27a3a4aeabeb1638d7b44723db30eeb12feede23ec1fc3012107"
 baixado_em: "2026-10-21"
 ---
 
@@ -315,7 +315,7 @@ regularização.
 
 **Art. 32.** Os autos de embargo e interdição deverão delimitar, com exatidão, a área ou local embargado e as atividades a serem paralisadas.
 
-**§ 1º** Quando o autuado, no mesmo local, realizar atividades regulares e irregulares, o embargo circunscrever- se-á àquelas irregulares, salvo quando houver risco de continuidade infracional ou a impossibilidade de dissociação.
+**§ 1º** Quando o autuado, no mesmo local, realizar atividades regulares e irregulares, o embargo circunscrever-se-á àquelas irregulares, salvo quando houver risco de continuidade infracional ou a impossibilidade de dissociação.
 
 **§ 2º** O embargo será revogado pela autoridade competente mediante a emissão de licenças, autorizações ou documentos que certifiquem a legalidade da atividade realizada na área embargada.
 
@@ -399,7 +399,7 @@ III - por carta registrada, na data de recebimento do AR.
 
 **Art. 41.** As incorreções ou omissões do auto de infração não acarretarão sua nulidade quando nele constarem elementos suficientes para determinar com segurança a natureza da infração e a pessoa do infrator.
 
-**Art. 42.** Os erros existentes no auto de infração poderão ser corrigidos pelo autuante, com anuência de seu superior imediato, ou por este, enquanto não apresentado recurso, cientificando-se o autuado e devolvendo- lhe o prazo para apresentação da defesa.
+**Art. 42.** Os erros existentes no auto de infração poderão ser corrigidos pelo autuante, com anuência de seu superior imediato, ou por este, enquanto não apresentado recurso, cientificando-se o autuado e devolvendo-lhe o prazo para apresentação da defesa.
 
 **Parágrafo único.** Apresentada a defesa, as correções somente poderão ser efetuadas quando da análise do seu recurso administrativo.
 

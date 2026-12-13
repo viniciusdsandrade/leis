@@ -21,7 +21,7 @@ LEI N.° 3.178 , de 16 de Junho de 19 64 Autoriza o Govêrno do ES tado a subven
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica autorizado o Governador do Estado a conce- der, anualmente, e a constar dos Orçamentos do Estado, a subvençao de ...... Cr$ 120. 000, 00 (cento e vinte mil cruzeiros), por cada série em funcionamento dos estabelecimentos de ensino médio (ginásios secundários e ginásios comer - ciais e ginásios industriais), mantidos pela Secção Estadual da Campanha Naci- onal de Educandários Gratuitos e pela Fundação "Padre Ibiapina", ambas com sede nesta Capital.
+**Art. 1º** - Fica autorizado o Governador do Estado a conceder, anualmente, e a constar dos Orçamentos do Estado, a subvençao de ...... Cr$ 120. 000, 00 (cento e vinte mil cruzeiros), por cada série em funcionamento dos estabelecimentos de ensino médio (ginásios secundários e ginásios comer - ciais e ginásios industriais), mantidos pela Secção Estadual da Campanha Nacional de Educandários Gratuitos e pela Fundação "Padre Ibiapina", ambas com sede nesta Capital.
 
 **Art. 2º** - Fica, ainda, o Chefe do Executivo autorizado a estender igual benefício às entidades educativas de ensino médio que se propo - nham a dar à educação e à instrução sem fito qualquer de lucro, obrigando-se , nesse caso, à concessão de 50% de bolsas integrais, gratuitas.
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NOS DESTA DATA • 13\_64 Em 17
 
-- 2 - obrigam-se as instituições beneficiadas a enviar ao órgão competente da Secretari- a de Educação e Cultura a relação das séries em funcionamento, até o dia 31 de maio, devidamente comprovada por autoridade estadual do ensino.
+- 2 - obrigam-se as instituições beneficiadas a enviar ao órgão competente da Secretaria de Educação e Cultura a relação das séries em funcionamento, até o dia 31 de maio, devidamente comprovada por autoridade estadual do ensino.
 
 **§ 2º** - Poder-se-á consignar, no Orçamento, auxílio aos edu - candários mencionados, determinando-se o seu destino, de que se fará rigorosa prestação de contas.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/15"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2023/15/12ac9429-c2a7-4439-b4fe-0a859151f8c2.pdf"
 sha256_fonte: "a22e1a9abe461177a8a99c73091d3ffe855dcb759186e2335f1e1caddfc31923"
-sha256_texto: "5ec22c4906620fac5426422f0676f55014bd702756ec39247aba88a76168a9a0"
+sha256_texto: "5d21fe74d00a14f06b48d6f892c93debf50bcc868fcdbe6b63b751bc6b3df0b3"
 baixado_em: "2026-11-17"
 ---
 
@@ -35,7 +35,7 @@ constitucional do Fundo de Participação dos Municípios – FPM, até o limite
 
 **§1°** Fica a instituição financeira depositária autorizada a debitar e, posteriormente, transferir os recursos a crédito da Caixa Econômica Federal, nos montantes necessários à amortização e pagamento final da dívida, nos prazos contratualmente estipulados.
 
-**§2°** As receitas de transferências sobre as quais se autoriza a vinculação em garantia, em caso de sua extinção, serão substituídas pelas receitas que vierem a ser estabelecidas constitucionalmente, independentemente de nova autorização. 
+**§2°** As receitas de transferências sobre as quais se autoriza a vinculação em garantia, em caso de sua extinção, serão substituídas pelas receitas que vierem a ser estabelecidas constitucionalmente, independentemente de nova autorização.
 
 **Art. 5º.** Fica o Chefe do Poder Executivo autorizado a abrir créditos adicionais destinados a fazer face aos pagamentos de obrigações decorrentes da operação de crédito ora autorizada, bem como a abrir por Decreto créditos especiais ou suplementares no orçamento vigente à época da contratação e/ou liberação de recursos, até o limite fixado no Art. 1º, de modo a atender as receitas e despesas provenientes da operação a ser contratada e, caso necessário, promover alterações na Lei de Diretrizes Orçamentárias e Plano Plurianual vigentes.
 

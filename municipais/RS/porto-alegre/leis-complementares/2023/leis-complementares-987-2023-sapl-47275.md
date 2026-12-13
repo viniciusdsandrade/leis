@@ -11,17 +11,19 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 003-23\r\n23.0.000
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/47275"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/47275/987_-_plce_003-23_-_r0104-23_-_altera_leis_complementares_fundos_-_23.0.....docx"
 sha256_fonte: "fcb03189fd35bc0c6c887b34a505bfeb23043e9cd24cbe7844d7c450151aad2c"
-sha256_texto: "57897d39212b4d70c760e17946042ded18dfa68117e75c81556f59ec42590b34"
+sha256_texto: "084a190f76caa24f7f8365e1258d2ff4cf17779e1dc7da318da026ba036066c8"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 987, de 29 de setembro de 2023
 
-LEI COMPLEMENTAR Nº 987, DE 29 DE SETEMBRO DE 2023.
+**LEI COMPLEMENTAR Nº 987, DE 29 DE SETEMBRO DE 2023.**
 
-Altera o inc. VIII do art. 15 da Lei Complementar nº 563, de 30 de janeiro de 2007; os incs. II e VI do art. 10 da Lei Complementar nº 869, de 27 de dezembro de 2019; o inc. V do art. 4º da Lei nº 4.235, de 21 de dezembro de 1976; e o caput e o parágrafo único do art. 15 da Lei Complementar nº 703, de 28 de setembro de 2012; inclui arts. 18-B e 18-C na Lei Complementar nº 563, de 2007; art. 6º-A na Lei Complementar nº 612, de 19 de fevereiro de 2009; inc. VII no parágrafo único do art. 9º, art. 9º-A e inc. VII no art. 10 da Lei Complementar nº 869, de 2019; arts. 3º-B e 3ºC na Lei nº 4.235, de 1976; e arts. 6º-B e 6º-C na Lei nº 5.994, de 25 de novembro de 1987, dispondo sobre a desvinculação do superávit financeiro do Fundo Municipal dos Direitos Difusos (FMDD), do Fundo Pró-Defesa do Meio Ambiente de Porto Alegre (Pró-Ambiente) e do Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio), apurados ao final de cada exercício; alterando o Fundo de Reforma e Desenvolvimento Municipal (FRDM) e determinando como seus recursos as receitas decorrentes do superávit financeiro desvinculado da conta bancária específica de cada um dos fundos alterados; extinguindo o Fundo Especial Pró-Mobilidade (FUNPROMOB); e dando outras providências; e revoga o art. 16 da Lei Complementar nº 703, de 28 de setembro de 2012.
+**Altera o inc. VIII do art. 15 da Lei Complementar nº 563, de 30 de janeiro de 2007; os incs. II e VI do art. 10 da Lei Complementar nº 869, de 27 de dezembro de 2019; o inc. V do art. 4º da Lei nº 4.235, de 21 de dezembro de 1976; e o *caput* e o parágrafo único do art. 15 da Lei Complementar nº 703, de 28 de setembro de 2012; inclui arts. 18-B e 18-C na Lei Complementar nº 563, de 2007; art. 6º-A na Lei Complementar nº 612, de 19 de fevereiro de 2009; inc. VII no parágrafo único do art. 9º, art. 9º-A e inc. VII no art. 10 da Lei Complementar nº 869, de 2019; arts. 3º-B e 3ºC na Lei nº 4.235, de 1976; e arts. 6º-B e 6º-C na Lei nº 5.994, de 25 de novembro de 1987, dispondo sobre a desvinculação do superávit financeiro do Fundo Municipal dos Direitos Difusos (FMDD), do Fundo Pró-Defesa do Meio Ambiente de Porto Alegre (Pró-Ambiente) e do Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio), apurados ao final de cada exercício; alterando o Fundo de Reforma e Desenvolvimento Municipal (FRDM) e determinando como seus recursos as receitas decorrentes do superávit financeiro desvinculado da conta bancária específica de cada um dos fundos alterados; extinguindo o Fundo Especial Pró-Mobilidade (FUNPROMOB); e dando outras providências; e revoga o art. 16 da Lei Complementar nº 703, de 28 de setembro de 2012.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica alterado o inc. VIII do art. 15 da Lei Complementar nº 563, de 30 de janeiro de 2007, e alterações posteriores, conforme segue:
 
@@ -145,7 +147,7 @@ II – quando a execução financeira atingir mais de 20% (vinte por cento), ser
 
 **Art. 13.** Fica extinto o Fundo Especial Pró-Mobilidade (FUNPROMOB).
 
-**Art. 14.** Ficam alterados o caput e parágrafo único do art. 15 da Lei Complementar nº 703, e alterações posteriores, conforme segue:
+**Art. 14.** Ficam alterados o *caput* e parágrafo único do art. 15 da Lei Complementar nº 703, e alterações posteriores, conforme segue:
 
 “Art. 15. Os recursos referentes a arrecadação de valores decorrentes da alienação dos Índices Especiais Pró-Mobilidade serão destinados ao Fundo Municipal de Reforma e Desenvolvimento, sendo vinculadas à implantação das melhorias urbanas descritas no art. 2º desta Lei Complementar, a ser regulamentado por decreto.
 
@@ -153,7 +155,7 @@ II – quando a execução financeira atingir mais de 20% (vinte por cento), ser
 
 **Art. 15.** Os saldos financeiros e contabilizados oriundos da extinção do Fundo Especial Pró-Mobilidade (FUNPROMOB) serão revertidos ao Fundo de Reforma e Desenvolvimento Municipal (FRDM).
 
-**Art. 16.** O gestor do Fundo Municipal dos Direitos Difusos (FMDD), do Fundo PróDefesa do Meio Ambiente de Porto Alegre (Pró-Ambiente), do Fundo Especial Pró-Mobilidade (FUNPROMOB) e do Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio) deverá, como titular das contas bancárias da entidade, efetuar a transferência do montante desvinculado para a conta bancária específica do FRDM, no prazo máximo de 30 (trinta) dias, contados da data de publicação desta Lei Complementar, quanto ao superávit financeiro 2022, e até 28 de fevereiro do ano subsequente aos demais exercícios, nos termos dos seguintes dispositivos:
+**Art. 16**. O gestor do Fundo Municipal dos Direitos Difusos (FMDD), do Fundo PróDefesa do Meio Ambiente de Porto Alegre (Pró-Ambiente), do Fundo Especial Pró-Mobilidade (FUNPROMOB) e do Fundo Municipal para Restauração, Reforma e Manutenção do Patrimônio Imobiliário do Município de Porto Alegre (Fun-Patrimônio) deverá, como titular das contas bancárias da entidade, efetuar a transferência do montante desvinculado para a conta bancária específica do FRDM, no prazo máximo de 30 (trinta) dias, contados da data de publicação desta Lei Complementar, quanto ao superávit financeiro 2022, e até 28 de fevereiro do ano subsequente aos demais exercícios, nos termos dos seguintes dispositivos:
 
 I – § 4º do art. 18-C da Lei Complementar nº 563, de 2007, e alterações posteriores;
 
@@ -175,9 +177,13 @@ IV – art. 6ºC da Lei nº 5.994, de 1987, e alterações posteriores.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 29 de setembro de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

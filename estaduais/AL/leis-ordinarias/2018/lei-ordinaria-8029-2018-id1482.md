@@ -32,9 +32,3 @@ Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Le
 Governador
 
 Publicada no DOE do dia 14/7/2018.
-
-**ESTADO DE ALAGOAS**
-
-GABINETE DO GOVERNADOR
-
-1101-2377/2018

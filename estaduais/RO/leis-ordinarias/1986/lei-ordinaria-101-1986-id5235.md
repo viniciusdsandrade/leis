@@ -241,7 +241,7 @@ Art. 23-0 Gabinete de cada Deputado será constituído de oito (8) cargos, sendo
 
 **Art. 26** - Os critérios de ascensão e pro gressão funcionais serão estabelecidos por Resolução da Assem bléia Legislativa.
 
-**Parágrafo único** - Somente após dois (2) a- nos de efetivo exercício, po/derá o servidor concorrer à primeira1
+**Parágrafo único** - Somente após dois (2) anos de efetivo exercício, po/derá o servidor concorrer à primeira1
 
 .11
 

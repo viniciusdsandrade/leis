@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Ficam criados, nos Grupos Direção e Assistên cia Intermediária e Outras Atividades de Nível Superior, os cargos constantes dos ANEXOS I e II, que passarão a integrar a estrutura da Procuradoria Geral da Justiça.
 
-**Art. 2°** - Ficam transformados em Coordenador da Unida- de Setorial de Administração, nível DAS-5 e Coordenador da Unidade Se torial de Finanças, nível DAS-5 e Coordenador de Assuntos Judiciários, nivel DAS-4, respectivamente, os atuais cargos de Coordenador da Uni- dade Seccional de Administração nivel DAI-2; Coordenador da Unidade Seccional de Finanças, nível DAI-2 e Coordenador de Assuntos Judiciã- rios, nível DAI-2, de provimento em comissão, na forma do ANEXO III a esta Lei.
+**Art. 2°** - Ficam transformados em Coordenador da Unidade Setorial de Administração, nível DAS-5 e Coordenador da Unidade Se torial de Finanças, nível DAS-5 e Coordenador de Assuntos Judiciários, nivel DAS-4, respectivamente, os atuais cargos de Coordenador da Unidade Seccional de Administração nivel DAI-2; Coordenador da Unidade Seccional de Finanças, nível DAI-2 e Coordenador de Assuntos Judiciã- rios, nível DAI-2, de provimento em comissão, na forma do ANEXO III a esta Lei.
 
 **Art. 3º** - Fica o Poder Executivo autorizado a abrir no corrente exercício, o crédito especial de até Cr$ 1.200.000,00 (Hum milhão e duzentos mil cruzeiros), para cobertura das despesas decor - rentes da aplicação da presente Lei.
 
@@ -51,7 +51,7 @@ Secretárias DAI-4
 
 E. P. - GABINETE DO GOVERNADOR Fl. 04
 
-ANEXO - II A QUE SE REFERE O ART. 1° DA LEI N° ATIVIDADES DE NIVEL SUPERIOR CÓDIGO: ANS.400 N° DE NIVEIS CATEGORIA FUNCIONAL CÓDIGO CARGOS II III IV TÉCNICO DE ADMINIS- TRAÇÃO ANS
+ANEXO - II A QUE SE REFERE O ART. 1° DA LEI N° ATIVIDADES DE NIVEL SUPERIOR CÓDIGO: ANS.400 N° DE NIVEIS CATEGORIA FUNCIONAL CÓDIGO CARGOS II III IV TÉCNICO DE ADMINISTRAÇÃO ANS
 
 20.000 21.00ął 23.152 22.50ęîŚ 24.31ął BIBLIOTECARIO ANS 20.00źŚ
 

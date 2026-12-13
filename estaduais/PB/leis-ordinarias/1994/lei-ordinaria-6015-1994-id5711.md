@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6. 015 , de 29 de dezembro
 
-Reconhece de Utilidade Pública Estadual a AÇÃO SOCIAL ARQUI- DIOCESANA e dá outras providên cias.
+Reconhece de Utilidade Pública Estadual a AÇÃO SOCIAL ARQUIDIOCESANA e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública Es- tadual a AÇÃO SOCIAL ARQUIDIOCESANA, com sede e foro na cidade de João Pessoa.
+Art. lQ - Fica reconhecida de Utilidade Pública Estadual a AÇÃO SOCIAL ARQUIDIOCESANA, com sede e foro na cidade de João Pessoa.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

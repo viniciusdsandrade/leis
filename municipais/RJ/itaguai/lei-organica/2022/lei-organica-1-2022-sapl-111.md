@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itaguai.rj.leg.br/norma/111"
 fonte_texto: "https://sapl.itaguai.rj.leg.br/media/sapl/public/normajuridica/2022/111/cmi-rj_lei_organica-2022.pdf"
 sha256_fonte: "614ab117012d424ddca4e10dd8190b5befc64c6eba469e8435dfe5cabc701246"
-sha256_texto: "b4e08e12db8bc8d7e2d6addd0ecfd689e1728481120992c16397f0bc32c8d075"
+sha256_texto: "3a4b05d94a144b790406ad640b3b98da2db4c216a25d1b1f343ba7425444c86c"
 baixado_em: "2026-10-15"
 ---
 
@@ -305,7 +305,7 @@ XIII- amparar, de modo especial, os idosos e os portadores de deficiência;
 
 XIV- estimular a participação na formulação de políticas de sua ação governamental estabelecendo programas de incentivo a projetos de organização comunitária nos campos social e econômico, cooperativas de produção e mutirões;
 
-XV- prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população, inclusive assistência nas emergências médico- hospitalares de pronto-socorro com recursos próprios ou mediante convênio com entidade especializada;
+XV- prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população, inclusive assistência nas emergências médico-hospitalares de pronto-socorro com recursos próprios ou mediante convênio com entidade especializada;
 
 XVI- planejar e controlar o uso, o parcelamento e a ocupação do solo em seu território, especialmente de sua zona urbana;
 
@@ -953,7 +953,7 @@ IV- para assumir mandato eletivo Estadual ou Federal, na condição de suplente,
 
 I- O Suplente convocado deverá tomar posse no prazo de quinze (15) dias, contados da data de convocação, salvo justo motivo aceito pela Câmara, quando se prorrogará o prazo.
 
-II- Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular- se-á o quorum em função dos Vereadores remanescentes.
+II- Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-á o quorum em função dos Vereadores remanescentes.
 
 ##### SEÇÃO V DO FUNCIONAMENTO DA CÂMARA
 
@@ -1061,7 +1061,7 @@ X- encaminhar para parecer prévio, a prestação de contas do Município ao Tri
 
 I- substituir o Presidente da Câmara em suas faltas, ausências, impedimentos ou licenças;
 
-II- promulgar e fazer publicar, obrigatoriamente, as Resoluções e os Decretos Legislativos sempre que o Presidente, ainda que se ache em exercício, deixar de fazê- lo no prazo estabelecido;
+II- promulgar e fazer publicar, obrigatoriamente, as Resoluções e os Decretos Legislativos sempre que o Presidente, ainda que se ache em exercício, deixar de fazê-lo no prazo estabelecido;
 
 III- promulgar e fazer publicar, obrigatoriamente, as leis quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do mandato de membro da mesa.
 
@@ -1205,7 +1205,7 @@ valores públicos, ou pelos quais o Município responda ou que, em nome desse, a
 
 **§3º** Somente por decisão de dois terços (2/3) dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas do Estado ou órgão incumbido dessa missão.
 
-**§4º** As contas do Município ficarão no decurso do prazo previsto no § 2º deste artigo a disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar- lhe a legitimidade, nos termos da lei.
+**§4º** As contas do Município ficarão no decurso do prazo previsto no § 2º deste artigo a disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhe a legitimidade, nos termos da lei.
 
 **§5º** As contas relativas à aplicação dos recursos transferidos pela União e Estado serão prestadas na forma da legislação federal e estadual em vigor, podendo o Município suplementá-las, sem prejuízo de sua inclusão na prestação anual de contas.
 
@@ -1467,7 +1467,7 @@ XIV- se o resultado da votação for absolutório, o Presidente da Câmara Munic
 
 XV- em qualquer dos casos o Presidente da Câmara Municipal comunicará à justiça eleitoral o resultado do julgamento.
 
-XVI- a conclusão do processo deverá ocorrer em até 90 (noventa) dias, a contar do recebimento da denúncia, findo os quais será incluído na ordem do dia, sobrestando- se a deliberação quanto a qualquer outra matéria.
+XVI- a conclusão do processo deverá ocorrer em até 90 (noventa) dias, a contar do recebimento da denúncia, findo os quais será incluído na ordem do dia, sobrestando-se a deliberação quanto a qualquer outra matéria.
 
 **Art. 106.** Considerar-se-á como impedido de votar na sessão de julgamento:
 
@@ -2001,7 +2001,7 @@ VIII- a instituição de fundos de qualquer natureza, sem prévia autorização 
 
 **Parágrafo único.** A fiscalização de que trata este artigo compreende a apuração dos lucros auferidos pelas empresas concessionárias.
 
-**Art. 189.** O Município dispensará à microempresas e a empresa de pequeno porte, assim definidas em Lei Federal, tratamento jurídico diferenciado, visando a incentivá- las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias ou pela eliminação ou redução destas, por meio de lei.
+**Art. 189.** O Município dispensará à microempresas e a empresa de pequeno porte, assim definidas em Lei Federal, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias, previdenciárias e creditícias ou pela eliminação ou redução destas, por meio de lei.
 
 #### CAPÍTULO II DA POLÍTICA URBANA
 
@@ -2395,7 +2395,7 @@ X- local adequado para prática de educação física nas unidades escolares mun
 
 **§1º** O acesso ao ensino obrigatório e gratuito é direito público subjetivo.
 
-**§2º** Compete ao poder público recensear os educandos no ensino fundamental, fazer- lhes a chamada e zelar junto aos pais ou responsáveis, pela frequência à escola.
+**§2º** Compete ao poder público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar junto aos pais ou responsáveis, pela frequência à escola.
 
 **Art. 237.** O sistema de ensino municipal assegurará aos alunos necessitados condições de eficiência escolar.
 
@@ -2685,7 +2685,7 @@ persistentes, intencionais ou por omissão às normas e padrões ambientais, dev
 
 **Parágrafo único.** Aprovado por Projeto pelos Órgãos Técnicos Ambientais do Estado, o mesmo deverá ser submetido à Prefeitura, que se manifestará sobre a aprovação ou não, através das Secretárias de Urbanismo e de Agricultura e Meio Ambiente, sem o que a obra não poderá ter início.
 
-**Art. 292.** As obras públicas ou privadas cuja implementação implique em remoção maciça de moradores, só poderão ser executadas depois de assegurado o re- assentamento da comunidade atingida, na mesma região ou em local próximo.
+**Art. 292.** As obras públicas ou privadas cuja implementação implique em remoção maciça de moradores, só poderão ser executadas depois de assegurado o reassentamento da comunidade atingida, na mesma região ou em local próximo.
 
 **Parágrafo único.** As propriedades rurais ou consideradas como tal, ficam obrigadas a preservar, ou recuperar em espécies nativas, um mínimo de vinte por cento de sua área.
 

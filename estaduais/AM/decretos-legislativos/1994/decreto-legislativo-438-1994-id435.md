@@ -23,15 +23,15 @@ CORRIGE os valores do Subsídio e da Representação do Governador e do Vice-Gov
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere o artigo 20, ítem I, alínea "b", da Resolu-ção Legislativa nº 181/91 - REGIMENTO INTERNO - e, o artigo 21 e seus §§ da Constituição do Estado do Amazonas, levando em consideração a determinação contida no artigo 21 e seus incisos e §§ da Medida Provisória nº 457, de 29 de março de 1994, faz sa-ber aos que a presente virem, que promulga o seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere o artigo 20, ítem I, alínea "b", da Resolução Legislativa nº 181/91 - REGIMENTO INTERNO - e, o artigo 21 e seus §§ da Constituição do Estado do Amazonas, levando em consideração a determinação contida no artigo 21 e seus incisos e §§ da Medida Provisória nº 457, de 29 de março de 1994, faz saber aos que a presente virem, que promulga o seguinte
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - O Subsídio e a Representação do Go-vernador e do Vice-Governador do Estado do Amazo-nas, ficam corrigidos, a partir de 1º.04.94, conforme Tabela anexa.
+**Art. 1º** - O Subsídio e a Representação do Governador e do Vice-Governador do Estado do Amazonas, ficam corrigidos, a partir de 1º.04.94, conforme Tabela anexa.
 
 **Art. 2º** - As despesas decorrentes da execução deste Decreto Legislativo, correrão à conta da dotação orçamentária própria do Gabinete do Governador.
 
-**Art. 3º** - Revogadas as disposições em contrá-rio, este Decreto Legislativo, entrará em vigor na data de sua publicação, com efeitos financeiros a contar de lº.04.94.
+**Art. 3º** - Revogadas as disposições em contrário, este Decreto Legislativo, entrará em vigor na data de sua publicação, com efeitos financeiros a contar de lº.04.94.
 
 TABELA
 

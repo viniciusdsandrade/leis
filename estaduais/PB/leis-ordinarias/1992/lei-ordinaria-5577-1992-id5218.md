@@ -17,17 +17,17 @@ GOVÊ RNO DA PARAIBA
 
 LEI N. 0 5 .577 , de 19 de maio de 19 92
 
-Recon hece de Utili dade Públi ca a ASSO- CIAÇÃO COMUNITÃRIA EDUCATIVA DOS AMI- GOS DE MIGUEL DE OLIVE IRA CAVALCANTI DE JURIPIRANGA - ACEMOCJ e dá outra s provi dênci as.
+Recon hece de Utili dade Públi ca a ASSOCIAÇÃO COMUNITÃRIA EDUCATIVA DOS AMIGOS DE MIGUEL DE OLIVE IRA CAVALCANTI DE JURIPIRANGA - ACEMOCJ e dá outra s provi dênci as.
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica recon hecid a de utilid ade públi ca a As- socia ção Comu nitári a Educ ativa dos Amigo s de Migu el de Olive ira Ca- valca nti de Jurip irang a - ACEMOCJ, com sede no muni cípio de Jurip i- ranga e foro na Coma rca de Itaba iana, deste Estad o.
+Art. lQ - Fica recon hecid a de utilid ade públi ca a Associa ção Comu nitári a Educ ativa dos Amigo s de Migu el de Olive ira Cavalca nti de Jurip irang a - ACEMOCJ, com sede no muni cípio de Jurip i- ranga e foro na Coma rca de Itaba iana, deste Estad o.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blica ção.
+Art. 2Q - Esta Lei entra em vigor na data de sua publica ção.
 
 Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 19 de maio de 1992; 104Q da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de maio de 1992; 104Q da Procl amaç ão da Repú blica .
 
 GOVERNADOR
 

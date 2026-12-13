@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 14 de de 19 81
 
-LEI N.° 4.328 dezembro Reconhece de Utilidade Pública a SOCIEDADE BENEFICENTE BETEL e da ou- tras providências.
+LEI N.° 4.328 dezembro Reconhece de Utilidade Pública a SOCIEDADE BENEFICENTE BETEL e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/36823"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36823/36823_texto_integral.pdf"
 sha256_fonte: "af17235316642b9c2da8c47f8e15dd62239c5905f446de8454b14f4968b0ff12"
-sha256_texto: "8cd8ec58c757824ba93d8c9e9b9061d5cba7b805d8fb29c3baac87da6b57ff4e"
+sha256_texto: "5571a2ca45e6030314d62bf7044555c2dc5757500e40b50ea98a64cd79f06071"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,15 +23,15 @@ LEI Nº 14.395 DE 18 DE SETEMBRO DE 2012 DISPÕE SOBRE A OBRIGATORIEDADE DA IDEN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Os estabelecimentos que disponibilizam o uso de seus banheiros ao público deverão os identiﬁcar com a inscrição "MASCULINO" e "FEMININO" no sistema braille.
+**Art. 1º** Os estabelecimentos que disponibilizam o uso de seus banheiros ao público deverão os identificar com a inscrição "MASCULINO" e "FEMININO" no sistema braille.
 
 **Art. 2º** Aos estabelecimentos que não cumprirem o disposto nesta Lei serão aplicadas as seguintes sanções:
 
-I - notiﬁcação;
+I - notificação;
 
-II - multa, no caso de não cumprir a notiﬁcação.
+II - multa, no caso de não cumprir a notificação.
 
-**Art. 3º** Ficarão a cargo do Poder Executivo a ﬁ scalização, o controle e a aplicação de penalidades pelo descumprimento da presente Lei.
+**Art. 3º** Ficarão a cargo do Poder Executivo a fiscalização, o controle e a aplicação de penalidades pelo descumprimento da presente Lei.
 
 **Art. 4º** Os estabelecimentos de que trata esta Lei terão o prazo de 30 (trinta) dias para adequação.
 

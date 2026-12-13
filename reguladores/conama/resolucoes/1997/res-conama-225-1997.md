@@ -20,9 +20,9 @@ RESOLUÇÃO CONAMA nº 225, de 20 de agosto de 1997 Publicada no Boletim de Serv
 
 Determina a numeração seqüencial das Resoluções do CONAMA
 
-e competências que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regu- lamentada pelo Decreto nº 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, e Considerando que as Resoluções CONAMA vêm sendo renumeradas a cada ano, tendo como fator único de identificação o ano de sua publicação; Considerando que tal procedimento contraria a melhor técnica legislativa, criando complicações logísticas e dificultando o acesso ao usuário; Considerando ainda a necessidade de adequação dessas Resoluções à técnica adotada pelo sistema normativo brasileiro, resolve:
+e competências que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, e Considerando que as Resoluções CONAMA vêm sendo renumeradas a cada ano, tendo como fator único de identificação o ano de sua publicação; Considerando que tal procedimento contraria a melhor técnica legislativa, criando complicações logísticas e dificultando o acesso ao usuário; Considerando ainda a necessidade de adequação dessas Resoluções à técnica adotada pelo sistema normativo brasileiro, resolve:
 
-**Art. 1o** As Resoluções CONAMA, a partir de 1º de janeiro de 1997, passam a ser nume- radas de forma seqüencial, mantendo-se inalterada a numeração daquelas publicadas até a presente data.
+**Art. 1o** As Resoluções CONAMA, a partir de 1º de janeiro de 1997, passam a ser numeradas de forma seqüencial, mantendo-se inalterada a numeração daquelas publicadas até a presente data.
 
 Art 2o A primeira Resolução de 1997 será numerada com o primeiro número seqüencial obtido após efetuado o somatório de todas as Resoluções já publicadas.
 
@@ -42,6 +42,6 @@ que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamenta
 
 **Art. 2o** Determinar que a Resolução CONAMA no 2/93 que dispõe sobre a criação de uma Câmara Técnica Temporária de Acompanhamento e Análise de Projeto Usina Nuclear Angra II, receba a numeração 2A/93.
 
-**Art. 3o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 3o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Este texto não substitui o publicado no DOU, de 8 de setembro de 1997.

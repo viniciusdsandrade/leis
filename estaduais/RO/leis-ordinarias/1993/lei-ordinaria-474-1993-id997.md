@@ -63,10 +63,10 @@ ral do Estado, e incorporados na forma do inciso I; do art. 59 da presente Lei.
 
 **Art. 89** - Fica o Poder Executivo autorizado a abrir, no exercício financeiro da FUNDEPRO, o crédito espe cial para atender ãs despesas de constituição, instalação e funcionamento da Fundação de Engenharia Pública de Rondônia - FUNDEPRO.
 
-**Art. 99** - Por indicação do Procurador Geral do Estado e do Presidente do Conselho l Regional de Engenharia,Arquite- tura e Agronomia de Rondônia - CREA, o Governador do Estado desi-gnarã o representante do Estado nos atos de instituição da Funda- ção de Engenharia Pública de Rondônia - FUNDEPRO e de constituição de seu patrimônio inicial, inclusive na avaliação de transfe^- rência de bens.
+**Art. 99** - Por indicação do Procurador Geral do Estado e do Presidente do Conselho l Regional de Engenharia,Arquitetura e Agronomia de Rondônia - CREA, o Governador do Estado desi-gnarã o representante do Estado nos atos de instituição da Fundação de Engenharia Pública de Rondônia - FUNDEPRO e de constituição de seu patrimônio inicial, inclusive na avaliação de transfe^- rência de bens.
 
 **Art. 10** - Esta Lei entra em vigor na data de sua publicação
 
-**Art. 11** Revogam-se as disposições em con- trarios.
+**Art. 11** Revogam-se as disposições em contrarios.
 
 ASSEMBLÉIA LEGISL 12 de abril del993

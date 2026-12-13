@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA
 
 LEI Nº.2.328, de 1º de Agôsto de 1961 Reconhece de utilidade públi- subvencionar o Plano de Pombal.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Iei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 1º** - Fica reconhecido de utilidade pública o Pla- no Educacional "Senhora do Bom Sucesso", da Paróquia de Pombal.
+**Art. 1º** - Fica reconhecido de utilidade pública o Plano Educacional "Senhora do Bom Sucesso", da Paróquia de Pombal.
 
 **Art. 2º** - A Sociedade Plano Educacional "Senhora Bom Sucesso", fica o Chefe do Poder Executivo autorizado a conceder uma subvenção anual de Cr$ 200.000,00 (duzentos mil cruzeiros), que será paga em prestações semestrais, autorizando-se o Governador do Estado a abrir o referido crédito, pela Secretaria de Educação Cultura.
 

@@ -65,7 +65,7 @@ III - informar se a instituição está localizada no município de aplicação 
 
 IV - declarar a capacidade da instituição de disponibilizar, no mínimo, 2 (duas) salas e/ou laboratórios de informática equipados com, no mínimo, 10 (dez) computadores do tipo "PC desktop" ou "PC notebook" em cada sala e/ou laboratório, não sendo aceitos nesta Portaria: tablets, thin clients, chromebooks e equipamentos Apple Macintosh. Os computadores deverão possuir a seguinte configuração ou versão superior:
 
-a) processador mínimo: Intel® Core 2 Duo de 2,66 Gigahertz (GHz) ou equivalente;
+a) processador mínimo: Intel® Core™ 2 Duo de 2,66 Gigahertz (GHz) ou equivalente;
 
 b) memória RAM de 4 (quatro) Gigabytes (GB) ou superior;
 

@@ -152,7 +152,7 @@ VI - a comunicação de operações conforme estabelecido no art. 4º da Circula
 
 Procedimentos de Análise das Informações Contábeis e Financeiras de Cooperativa de Crédito
 
-Como parte do processo de verificação da situação econômico- financeira das cooperativas de crédito, devem ser realizados, quando aplicáveis, os seguintes exames nas informações contábeis e financeiras:
+Como parte do processo de verificação da situação econômico-financeira das cooperativas de crédito, devem ser realizados, quando aplicáveis, os seguintes exames nas informações contábeis e financeiras:
 
 I - disponibilidades, aplicações financeiras e posições em derivativos:
 

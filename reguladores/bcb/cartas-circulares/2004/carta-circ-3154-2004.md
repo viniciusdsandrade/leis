@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003154
 
-Divulga esclarecimentos acerca da remessa de informações ao Banco Cen- tral pelas cooperativas de crédito de pequenos empresários, microempre- sários ou microempreendedores e de livre admissão de associados rela- tivas à aplicação de depósitos à vista em operações de microfinanças e sobre a liberação dos recursos recolhidos por conta de deficiências de aplicação.
+Divulga esclarecimentos acerca da remessa de informações ao Banco Central pelas cooperativas de crédito de pequenos empresários, microempre- sários ou microempreendedores e de livre admissão de associados relativas à aplicação de depósitos à vista em operações de microfinanças e sobre a liberação dos recursos recolhidos por conta de deficiências de aplicação.
 
 Tendo em conta a edição da Medida Provisória 226, de 29 de novembro de 2004, que exclui as cooperativas de crédito de pequenos empresários, microempresários ou microempreendedores e de livre admissão de associados da obrigatoriedade de aplicação de parte dos depósitos à vista captado em operações de microfinanças de que trata a Resolução 3.109, de 24 de julho de 2003, alterada pelas Resoluções 3.212 e 3.220, de 30 de junho e 29 de julho de 2004, respectivamente, e a Circular 3.253, de 30 de agosto de 2004, esclarecemos que referidas instituições:
 

@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "13843",
+  "data": "2010-01-14",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 13.843, de 14 de janeiro de 2010",
+  "slug": "decretos-13843-2010",
+  "arquivo_sil": "dec13843.doc",
+  "ementa_sil": "Atualiza os componentes das receitas e despesas dos orçamentos aprovados para o exercício de 2010.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/13843/2010",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7625bc40850126323d0dec029b",
+  "sil_id_doc_da_norma": "2c907f7625bc40850126323d0dec029b",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2010/decretos-13843-2010.md",
+  "sha256": "b95a2f3236569ca065f5701ea15f3f60ad9be40dc2e6876c7576ecf9fd2c6e03",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-13843-2010.doc",
+  "sha256_fonte": "a7cd50403118983a814d78c6685ccde52f4a2a2bc3a3d25dd99be474328dfd7b",
+  "sha256_corpo": "1bd86ec4605b228413e340e7a87e4396e0718ddb570804a6fc7e45433bbc5dda",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-11T04:54:33.800673",
+  "anexos": [
+    {
+      "nome": "dec13843-anexos.pdf",
+      "sil_id_doc_da_norma": "2c907f7625bc40850126323d392a029d",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7625bc40850126323d392a029d",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dec13843-anexos.pdf",
+      "sha256_fonte": "1f7e805f4dca8fe33eb9445eec949b6cafde564669dfa8b1f65c89f40ed6d795",
+      "bytes": 4482796
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

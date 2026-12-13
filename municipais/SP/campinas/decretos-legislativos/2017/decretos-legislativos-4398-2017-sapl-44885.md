@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FERNA
 fonte: "https://sapl.campinas.sp.leg.br/norma/44885"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44885/44885_texto_integral.pdf"
 sha256_fonte: "a6787d159f738fc3450f8afe94f1fc7ff3e8087e698e4b2eca7c8664013bdb97"
-sha256_texto: "c5ba0560324767634ee8fa52532e867639620af0f0f7f754d7fca7dc4d0f98d9"
+sha256_texto: "48a50045ac4a8fceaa5032f3e9c3a6837f1159bd3268c6ac2ee4fd554f579c1d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Odair Aparecido Felício.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Odair Aparecido Felício por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Odair Aparecido Felício por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

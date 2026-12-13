@@ -111,7 +111,7 @@ V - homologação.
 
 **Parágrafo único.** Constituirá pré-requisito de cada fase a realização integral da fase anterior.
 
-**Art. 10.** O CRE/RR poderá, no prazo legal, revogar a licitação, se inconveniente, ou anulá- la, se ilegal, motivadamente, sem que desse ato decorra o direito à indenização, ressalvados os permissivos legais, em caso de dano.
+**Art. 10.** O CRE/RR poderá, no prazo legal, revogar a licitação, se inconveniente, ou anulá-la, se ilegal, motivadamente, sem que desse ato decorra o direito à indenização, ressalvados os permissivos legais, em caso de dano.
 
 **Art. 11.** Para participar do certame licitatório, a pessoa jurídica interessada apresentará, previamente e em caráter obrigatório, ao CRE/RR, para vistoria e cadastro, relação dos veículos de sua propriedade que realizarão os serviços, se contratada, indicando local da garagem e de manutenção dos veículos, com um profissional responsável técnico.
 

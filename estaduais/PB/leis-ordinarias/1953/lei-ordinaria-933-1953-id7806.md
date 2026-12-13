@@ -15,8 +15,8 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA de 1953 (\*) LEI N. 933, de 24 de setembro Restabelece matéria vetada na Lei dispoe serventuarios de Justiça e da ou- tras providências.
+GOVERNO DA PARAÍBA de 1953 (\*) LEI N. 933, de 24 de setembro Restabelece matéria vetada na Lei dispoe serventuarios de Justiça e da outras providências.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu pronulgo a seguinte Lei: .. Artigo 2° - Os proventos da aposentadoria dos serventuarios de Justiça serão os constantes da tabela ane- xa, extensivos aos aposentados em data anterior à presente Lei. Palácio do Govêrno do Estado da Paraíba, e m João Pessoa, 24 de setembro de 1953; 658 da Proclamação da Republica. Joas Feunuls do hisso
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu pronulgo a seguinte Lei: .. Artigo 2° - Os proventos da aposentadoria dos serventuarios de Justiça serão os constantes da tabela anexa, extensivos aos aposentados em data anterior à presente Lei. Palácio do Govêrno do Estado da Paraíba, e m João Pessoa, 24 de setembro de 1953; 658 da Proclamação da Republica. Joas Feunuls do hisso
 
 Publicada no DIÁRIO OFICIAL de ontem. SECRETARIA DO GOVÊRNO, 28-Setembro-1955

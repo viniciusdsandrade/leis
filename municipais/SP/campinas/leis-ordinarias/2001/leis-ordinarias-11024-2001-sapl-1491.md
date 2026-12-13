@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/1491"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2001/1491/1491_texto_integral.pdf"
 sha256_fonte: "d1fdfb87b77b4ff80f46e999e549c4beae8cf06e01984603909217c9853bc8e4"
-sha256_texto: "b5578bd743e936438df60a2abe2298548b75eefc6e7e012bc58045e0eb5e0b8a"
+sha256_texto: "acafbba2bb313c7e20fc4d392dafa235a22c1c8fed4fcb4b4ff0ebe35549732d"
 baixado_em: "2026-10-22"
 ---
 
@@ -177,7 +177,7 @@ III – caso seja possível determinar no momento da fiscalização o sistema tr
 
 **Parágrafo único** – Para efeito da presente lei, fica caracterizada a reincidência quando o infrator, após decisão definitiva na esfera administrativa do processo que lhe houver imposto penalidade, cometer nova infração do mesmo tipo.
 
-**Art. 25** – Os prazos a que se refere a presente lei serão contados em dias corridos, excluindo- se o dia do início e incluindo-se o do vencimento, devendo ser prorrogado para o primeiro dia útil, se o vencimento cair em dia em que não houver expediente.
+**Art. 25** – Os prazos a que se refere a presente lei serão contados em dias corridos, excluindo-se o dia do início e incluindo-se o do vencimento, devendo ser prorrogado para o primeiro dia útil, se o vencimento cair em dia em que não houver expediente.
 
 **Art. 26** – Os sistemas transmissores que se encontrarem em operação na data da publicação desta lei deverão enquadrar-se as suas disposições no prazo máximo de 180 (cento e oitenta) dias.
 

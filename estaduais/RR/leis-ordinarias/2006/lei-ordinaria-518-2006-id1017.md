@@ -31,7 +31,7 @@ Anexo Único desta Lei.
 
 Art 2o Os cargos de Chefe de Gabinete terão atribuições que atenderão às demandas de competência dos gabinetes dos secretários e dos secretários-adjuntos, conforme o que dispõem os artigos 12 e 13 da Lei n° 499, de 19 de julho de 2005.
 
-**Art. 3o** Os cargos de Assessor Especializado terão atribuições que atenderão às demandas de competência dos gabinetes dos secretários e dos secretários- adjuntos, conforme o que dispõe o Art. 15 da Lei .te 499, de 19 de julho de 2005.
+**Art. 3o** Os cargos de Assessor Especializado terão atribuições que atenderão às demandas de competência dos gabinetes dos secretários e dos secretários-adjuntos, conforme o que dispõe o Art. 15 da Lei .te 499, de 19 de julho de 2005.
 
 **Art. 4o** As despesas decorrentes da aplicação desta Lei correrão à conta de dotações próprias do Poder Executivo.
 

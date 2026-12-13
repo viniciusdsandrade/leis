@@ -25,7 +25,7 @@ Art. lO - Fica denom inado "Tur ístico Trop eiros da Bo.!: borem a" o Hotel e C
 
 **Art. 20** - Esta Lei entra rá em vigor na data de sua p~ blica ção.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 09 de janei ro de 1992; 1040 da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 09 de janei ro de 1992; 1040 da Procl amaç ão da Repú blica .
 
 CAE/n vs
 

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7463"
 data: 2013-04-08
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A CASA DE RESTITUIÇÃO SHALOM &#8211; CARES"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A CASA DE RESTITUIÇÃO SHALOM – CARES"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/493"

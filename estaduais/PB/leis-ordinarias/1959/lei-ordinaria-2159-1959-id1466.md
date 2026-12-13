@@ -19,6 +19,6 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.159 de 17 de Setembro de 19 59 Revoga as Leis nºs 904, 23 de Julho de 1953 e 1.683, de de de Março de 1957•
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Jegislativo decreta e eu sanciono a seguinte Lei: Artigo único - Ficam revogadas, para todos os e- feitos, as Leis nºs 904, de 23 de Julho de 1953, e 1.683, de 29 de Março de 1957. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de setembro de 1959; 71ª da Proclamação da Repúbli ca •
+O Governador do Estado da Paraíba: Faço saber que o Poder Jegislativo decreta e eu sanciono a seguinte Lei: Artigo único - Ficam revogadas, para todos os efeitos, as Leis nºs 904, de 23 de Julho de 1953, e 1.683, de 29 de Março de 1957. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de setembro de 1959; 71ª da Proclamação da Repúbli ca •
 
 PUBLLADO NO D.O. TESTA LAIA e Fm 20/ 9 / 1959 REPUB POR INCORREÇÃO EM

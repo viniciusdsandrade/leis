@@ -88,7 +88,7 @@ d) aqueles em que o banco privado já esteja instalado há mais de 2 (dois) anos
 
 15 — O encerramento espontâneo de agências — exceto pioneiras e de 5a. categoria —, sempre precedido de comunicação ao Banco Central, sem envolver pedido de transferência, assegura por 24 (vinte e quatro) meses a utilização da respectiva carta patente, nas condições estabelecidas no item 11 ou o restabelecimento da agência no mesmo município, após decorridos 12 (doze) meses de encerramento.
 
-16 — Nos casos de simples mudança de endereço no mesmo município, admite- se, quando for inevitável, a interrupção temporária das atividades da agência a deslocar, pelo prazo máximo de 180 (cento e oitenta) dias corridos, desde que o fato seja levado ao conhecimento do Banco Central/Departamento de Organização e Autorizações Bancárias, antes da interrupção.
+16 — Nos casos de simples mudança de endereço no mesmo município, admite-se, quando for inevitável, a interrupção temporária das atividades da agência a deslocar, pelo prazo máximo de 180 (cento e oitenta) dias corridos, desde que o fato seja levado ao conhecimento do Banco Central/Departamento de Organização e Autorizações Bancárias, antes da interrupção.
 
 17 — São dedutíveis, para efeito de cálculo do recolhimento compulsório, os depósitos coletados pelas seguintes agências, desde que pelo menos 70% (setenta por cento) dos mesmos estejam aplicados, conforme posições registradas nos respectivos documentos contábeis, junto a pessoas físicas que residam ou desenvolvam atividade na área de jurisdição da agência ou pessoas jurídicas que ali estejam estabelecidas:
 

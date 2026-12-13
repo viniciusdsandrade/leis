@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES CAM
 fonte: "https://sapl.campinas.sp.leg.br/norma/37093"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37093/37093_texto_integral.pdf"
 sha256_fonte: "15c22dd3182334b6cdde2d75c456aa6edfb014c11cfcc7df22ac2b73e25f7240"
-sha256_texto: "ba022f8298206631cab4c29a659e4c602ce5895bdcea9d6812c968427c347fdf"
+sha256_texto: "29edd8914f417837718829c73029b5a0a531fd03b9cc67f4d4879ad996775dae"
 baixado_em: "2026-10-21"
 ---
 
@@ -41,13 +41,13 @@ VI - sem motor;
 
 VII - sem emplacamento, ressalvadas as limitações permitidas pela Lei Federal para os veículos em fase de emplacamento.
 
-**Parágrafo único** - A caracterização do veículo sem condições de circulação de que trata este artigo se dará pela veriﬁcação de uma ou mais hipóteses previstas.
+**Parágrafo único** - A caracterização do veículo sem condições de circulação de que trata este artigo se dará pela verificação de uma ou mais hipóteses previstas.
 
 **Art. 3º** - O veículo automotor encontrado nas vias públicas do Município nas condições do artigo 2º será removido ao pátio municipal.
 
-**§ 1º** - A Setransp/Emdec efetuará a identiﬁcação do veículo através de suas placas ou chassi, notiﬁcando-se o proprietário do veículo, por remessa postal ou por qualquer outro meio tecnológico hábil, para retirá-lo em (05) cinco dias, sob pena de ir a leilão.
+**§ 1º** - A Setransp/Emdec efetuará a identificação do veículo através de suas placas ou chassi, notificando-se o proprietário do veículo, por remessa postal ou por qualquer outro meio tecnológico hábil, para retirá-lo em (05) cinco dias, sob pena de ir a leilão.
 
-**§ 2º** - A notiﬁcação devolvida por desatualização do endereço do proprietário do veículo será considerada válida para todos os efeitos.
+**§ 2º** - A notificação devolvida por desatualização do endereço do proprietário do veículo será considerada válida para todos os efeitos.
 
 **§ 3º** - Esta Lei produzirá seus efeitos apenas quando os veículos estacionados não estiverem cometendo infrações, determinadas pelo Código de Trânsito Brasileiro (CTB), em especial o artigo 181 que trata sobre estacionamento irregular.
 
@@ -59,7 +59,7 @@ VII - sem emplacamento, ressalvadas as limitações permitidas pela Lei Federal 
 
 **Art. 5º** - As reclamações sobre abandono ou estacionamento de veículo em situação que caracterize abandono nas vias públicas deverão ser encaminhadas ao órgão executivo de trânsito municipal (SETRANSP/EMDEC), para análise da situação e providências cabíveis.
 
-**Art. 6º** - Outras infrações cometidas por estacionamento e não dispostas nesta Lei serão ﬁscalizadas conforme disposto no Código de Trânsito Brasileiro e suas resoluções.
+**Art. 6º** - Outras infrações cometidas por estacionamento e não dispostas nesta Lei serão fiscalizadas conforme disposto no Código de Trânsito Brasileiro e suas resoluções.
 
 **Art. 7º** - O Executivo regulamentará esta Lei, no que couber, quando necessário.
 

@@ -190,7 +190,7 @@ MONITOR CARDÍACO IMPLANTÁVEL BIOMONITOR III COM REMOTE ASSISTANT (MRI FULL BOD
 
 BOSTON SCIENTIFIC DO BRASIL LTDA / 01.513.946/0001-14
 
-Captivator EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
+Captivator™ EMR Standard - Dispositivo de Ressecção Endoscópica da Mucosa
 
 25351.400194/2016-08 / 10341350899
 
@@ -636,13 +636,13 @@ Durata MRI
 
 80221 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de partes e acessórios / 1777365244
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
 80222 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de método de esterilização ou reprocessamento e validade / 1776953240
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
@@ -690,7 +690,7 @@ DURATA
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 1776753241
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 

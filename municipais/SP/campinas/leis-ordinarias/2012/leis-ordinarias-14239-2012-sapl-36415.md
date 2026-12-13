@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR BILEO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36415"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36415/36415_texto_integral.pdf"
 sha256_fonte: "fa3b4eaa07768ca156c18365567db061a8fa7d2b5ca28e184793e02bb5811e89"
-sha256_texto: "dd961a83d9ed041637d08a5734b6fa94a6a293eac0b8837234f092de93c470b5"
+sha256_texto: "9880916412a66499979712e36a6e92938c40b081fdeadabed3160a2c9b8f75bb"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,7 +37,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 6** º - A Administração Pública determinará as localidades onde será necessária a formação de Brigadas de Prevenção e Combate a Enchentes.
 
-**Art. 7** º - Para a consecução deste Programa, ﬁca autorizado o Município ﬁrmar convênios e/ou parcerias com a União, Estado e Sociedade Civil.
+**Art. 7** º - Para a consecução deste Programa, fica autorizado o Município firmar convênios e/ou parcerias com a União, Estado e Sociedade Civil.
 
 **Art. 8** º - O Poder Executivo Municipal regulamentará esta Lei.
 

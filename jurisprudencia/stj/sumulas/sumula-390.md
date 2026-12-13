@@ -86,7 +86,7 @@ notadamente quanto à possibilidade de oposição de embargos infringentes,
 reexame necessário, pela sua afinidade com o autoritarismo, são de
 direito estrito e devem ser interpretadas restritivamente, em obséquio
 dos direitos fundamentais, constitucionalmente assegurados, até porque,
-ao menor desaviso, submeter- se-á o processo a tempos sociais
+ao menor desaviso, submeter-se-á o processo a tempos sociais
 prescritivos ou a aprofundamentos intoleráveis de privilégios,
 denegatórios do direito à tutela jurisdicional. Sucumbente o Poder
 Público, não lhe suprime o reexame obrigatório a apelação voluntária,

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N° 3.034 , de 7 de de 19 63 MAIO Autoriza o Govêrno do Estado a alienar imóvel, medi- ante concorrência pública.
+LEI N° 3.034 , de 7 de de 19 63 MAIO Autoriza o Govêrno do Estado a alienar imóvel, mediante concorrência pública.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a ali- enar o terreno, situado na rua Aderbal Piragibe, nesta cidade, me- dindo 787,50 mº, sondo quinze metros e setenta e cinco centimetros (15,75m) por cinquenta metros (50m) de fundos, pertencente ao pa - trimônio do Estado, ora sob a guarda da Secretaria de Educação e Cultura, na área onde se acha localizado o Grupo Escolar D. Pedro II.
+**Art. 12** - Fica o Govêrno do Estado autorizado a alienar o terreno, situado na rua Aderbal Piragibe, nesta cidade, medindo 787,50 mº, sondo quinze metros e setenta e cinco centimetros (15,75m) por cinquenta metros (50m) de fundos, pertencente ao pa - trimônio do Estado, ora sob a guarda da Secretaria de Educação e Cultura, na área onde se acha localizado o Grupo Escolar D. Pedro II.
 
 **Parágrafo único** - A alienação a que se refere êste artigo far-se-á, nos têrmos dos arts. 217, alínea a e 218, do De - creto-Lei nº 445, de 18 de Junho de 1943, mediante concorrência pú blica, através da Procuradoria do Domínio do Estado.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA , de 18 de Novembro de 19 83
 
-LEI N.° 4.527 Denomina Escola de 20 grãu em Campina Grande e dã outras pro- vidências.
+LEI N.° 4.527 Denomina Escola de 20 grãu em Campina Grande e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica denominada de Escritor Virginius da Gama e Melo uma das Escolas Estaduais de 20 Grãu, construída no Con - junto Habitacional Deputado Alvaro Gaudêncio de Queiroz, de Campina Gran de -
 

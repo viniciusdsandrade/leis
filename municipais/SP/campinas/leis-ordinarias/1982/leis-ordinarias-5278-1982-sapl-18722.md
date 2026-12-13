@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18722"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1982/18722/18722_texto_integral.pdf"
 sha256_fonte: "bfc54d57f8bc7d76c28ae4f9642938f6ea53f2c390938f6f59bb0497215bfce3"
-sha256_texto: "5c3a715aad5ec08592613b73dd46d57844cd27ecf51762945f2512ad58d6843c"
+sha256_texto: "c67e73ab6cc2e01e634e08c98c36d6608df28d7b7cfa72a658bfa1f7831d1d68"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ IV - Fica a exclusivo critério do locador e da locatária prorrogar ou rescindi
 
 **Artigo 3º** - Com a anuência prévia do proprietário do imóvel fica a Prefeitura Municipal autorizada a ceder o prédio, a título gratuito, para uso exclusivo da Secretaria de Segurança Pública do Estado de São Paulo, onde será instalado o Posto Policial do Jardim Santa Mônica.
 
-**Artigo 4º** - A Secretaria de Segurança Pública do Estado de São Paulo obrigar- se-á, quando da assinatura do convenio, a:
+**Artigo 4º** - A Secretaria de Segurança Pública do Estado de São Paulo obrigar-se-á, quando da assinatura do convenio, a:
 
 I - Pagar as despesas decorrentes da guarda, manutenção e conservação do prédio, inclusive contas de água, luz, telefone e demais encargos que recaírem sobre o mesmo;
 

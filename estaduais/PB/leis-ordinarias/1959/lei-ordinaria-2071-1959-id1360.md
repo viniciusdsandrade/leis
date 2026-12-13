@@ -25,7 +25,7 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para execução da presente Lei fica aberto à Secretaria das Finanças o crédito especial de três mil cruzeiros (C. 3.000,00).
 
-**Art. 38** - A presente pensão vigorará enquanto fôr sol teira a beneficiária, e entrará em vigor após sua publicação, revoga- das as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em JoãoPessoa 29 de Abril de 1959; 712 da Proclamação da República. 10r cant
+**Art. 38** - A presente pensão vigorará enquanto fôr sol teira a beneficiária, e entrará em vigor após sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em JoãoPessoa 29 de Abril de 1959; 712 da Proclamação da República. 10r cant
 
 PUBLICADO NO D.O.
 

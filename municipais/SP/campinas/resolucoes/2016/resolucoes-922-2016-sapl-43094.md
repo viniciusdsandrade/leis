@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/43094"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2016/43094/43094_texto_integral.pdf"
 sha256_fonte: "ed84d47a1dbfb13ff8f110bdbc45bf7dd35dd3971fe3d6fe9acc0ee47522851a"
-sha256_texto: "44f8faa5e9fd715319394dcf56a552648a73009b1befb9caad36331494fe44bb"
+sha256_texto: "e25de410aa2d029aa10359a7eaa43eb3a1b606444c16e45bf43c5992248b35ca"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ I - Coordenadoria de Arquivo Público; .........................................
 
 **§ 2º** - Igualmente lhe compete disponibilizar, de forma ágil e eficiente, a informação solicitada pelos usuários internos e população geral, além de atender à demanda dos pesquisadores interessados na documentação histórica, promovendo assim a difusão da memória da cidade.
 
-**§ 3º** - A Coordenadoria de Arquivo Público será chefi ada por pessoa qualificada legalmente.
+**§ 3º** - A Coordenadoria de Arquivo Público será chefiada por pessoa qualificada legalmente.
 
 **§ 4º** - O Regimento Interno do Arquivo Público será editado por Ato da Mesa Diretora da Câmara Municipal de Campinas, que disciplinará a atuação da Coordenadoria de Arquivo Público." (NR)
 

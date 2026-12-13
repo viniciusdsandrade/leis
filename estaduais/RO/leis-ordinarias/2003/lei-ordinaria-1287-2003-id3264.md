@@ -19,13 +19,13 @@ LEIN° 1287 , DE 23 DE DEZEMBRO DE 2003. Autoriza o Poder Executivo a abrir cré
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para atendimento de despesas correntes e de capital, no corrente exercício, até o montante de R$ 24.500.000,00 (vinte e quatro milhões e quinhentos mil reais), em favor do Tribunal de Justiça do Estado, Ministério Público do Estado, Tribunal de Contas do Estado, Secretaria de Estado da Segurança, Defesa e Cidadania e Secreta- ria de Estado da Educação, em conformidade com Anexo I desta Lei.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para atendimento de despesas correntes e de capital, no corrente exercício, até o montante de R$ 24.500.000,00 (vinte e quatro milhões e quinhentos mil reais), em favor do Tribunal de Justiça do Estado, Ministério Público do Estado, Tribunal de Contas do Estado, Secretaria de Estado da Segurança, Defesa e Cidadania e Secretaria de Estado da Educação, em conformidade com Anexo I desta Lei.
 
 **Art. 2º** Os recursos necessários à execução do disposto no artigo anterior decorrerão de excesso de arrecadação.
 
 **Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é decorrente do excesso de arrecadação conforme projeção elaborada com base na Lei n° 4.320/64, pelo Tribunal de Contas do Estado, conforme documentação em anexo.
 
-**Art. 3°** Fica o Poder Executivo autorizado a suplementar por remanejamento o P/A n° 0137, ele- mento de despesa n° 3.3.40.41.00, fonte "00", na unidade Recursos Sob a Supervisão da Secretaria de Estado de Finanças - SEFIN, até o montante de R$ 66.600.000,00 (sessenta e seis milhões e seiscentos mil reais), ficando o mesmo obrigado a indicar no decreto de regulamentação, o montante de dotações e tontes de recursos que serão reduzidas para o atendimento da suplementação supra.
+**Art. 3°** Fica o Poder Executivo autorizado a suplementar por remanejamento o P/A n° 0137, elemento de despesa n° 3.3.40.41.00, fonte "00", na unidade Recursos Sob a Supervisão da Secretaria de Estado de Finanças - SEFIN, até o montante de R$ 66.600.000,00 (sessenta e seis milhões e seiscentos mil reais), ficando o mesmo obrigado a indicar no decreto de regulamentação, o montante de dotações e tontes de recursos que serão reduzidas para o atendimento da suplementação supra.
 
 **Art. 4°** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 23 de dezembro de 2003, 115° da República. .. •
 

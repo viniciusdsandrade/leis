@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139224
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139224/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139224"
-sha256_texto: "9586dedf91aa093bfb945b533e4e19dc2bdbe55ae8e5097a58adf051c7af3f46"
+sha256_texto: "b5c130740a61ba341cd31388bb25ca04c03615e36206010c7e8fcfef0a1802d3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98181, de 28 de junho de 2024
@@ -64,7 +64,7 @@ Sistema Harmonizado de Designação e de Codificação de Mercadorias, nas Regra
 
 7. Primeiramente é preciso considerar que a mercadoria a ser classificada é concebida para operar em um conjunto de equipamentos que ao final fabricará folha de celulose, a despeito das funções específicas que desempenha. Neste ponto, é preciso definir se o “rolo de sucção” é uma máquina completa ou parte de uma eventual máquina que o consulente chamou de “prensa combinada”. A partir do que foi explicado e das ilustrações, fica claro que toda a função de extração de água da folha pastosa de celulose é exercida pelo rolo de sucção, sendo que os outros rolos têm apenas basicamente a função de movimentação da folha de celulose e a caixa de secagem tem função auxiliar. Assim, a mercadoria a se classificar, o “rolo de sucção”, é uma máquina, concebida especificamente para realizar a retirada de água de folha pastosa de celulose.
 
-8. Dentro do contexto da classificação de partes de máquinas, na Nomenclatura, deve- se observar o que diz a Nota 2 a) da Seção XVI, transcrita abaixo:
+8. Dentro do contexto da classificação de partes de máquinas, na Nomenclatura, deve-se observar o que diz a Nota 2 a) da Seção XVI, transcrita abaixo:
 
 2.- Ressalvadas as disposições da Nota 1 da presente Seção e da Nota 1 dos
 

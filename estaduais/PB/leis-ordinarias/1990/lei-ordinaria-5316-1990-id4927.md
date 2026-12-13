@@ -21,7 +21,7 @@ Dispõe sobre a absorção , pela A3 ministra ção Direta do Poder Executiv o, 
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanc10no a segltiqte Lei:
 
-**Art. 19** - Fica o Poder Executiv o autoriza do a promove r a absorção no Quadro Especia l da Adminis tração Direta ou nas Sociedad es de Economi a Mista do Estado,h avendo demissã o, dos atuais servido res do Siste- ma Finance iro PARAIBAN, respeita dos os valores dos níveis de remuner ação vigente s.
+**Art. 19** - Fica o Poder Executiv o autoriza do a promove r a absorção no Quadro Especia l da Adminis tração Direta ou nas Sociedad es de Economi a Mista do Estado,h avendo demissã o, dos atuais servido res do Sistema Finance iro PARAIBAN, respeita dos os valores dos níveis de remuner ação vigente s.
 
 **Art. 29** - Fica o Poder Executiv o igualme nte autoriza do a concede r ajuda finance ira mensal aos servidor es do Sistema Finance iro PA RAIBAN, em função de necessid ades imperio sas decorre ntes do seu processo de liquidaç ão.
 

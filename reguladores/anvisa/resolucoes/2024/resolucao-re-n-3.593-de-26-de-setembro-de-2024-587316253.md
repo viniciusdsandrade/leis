@@ -675,13 +675,13 @@ KIT CIRÚRGICO HEMODINÂMICA TENCYL BASIC
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure
+Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure™
 
 25351.120513/2021-10 / 80102512655
 
 80226 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Alteração do nome comercial e/ou denominação nome/código (part number) do modelo comercial, componente, parte ou acessório; ou da identidade visual do software / 1236433246
 
-Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure
+Sistema Cirúrgico e Eletrocirúrgico Ultrassônico VariCure™
 
 25351.120513/2021-10 / 80102512655
 

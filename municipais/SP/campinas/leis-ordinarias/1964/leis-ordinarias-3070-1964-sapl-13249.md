@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 23/64 PROCESSO 1807
 fonte: "https://sapl.campinas.sp.leg.br/norma/13249"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13249/13249_texto_integral.pdf"
 sha256_fonte: "05dacbe73c6db59e87d8819e538f1e5e7923bcaa0d979651d755c4a1c1dd3bf6"
-sha256_texto: "437d411e7ec526ef016248f95819b873cf62753e3546da51f48bdd04eccee18f"
+sha256_texto: "99f09d5fd850839fbddaf9aac178938ec499b29242c895342089dd9edb0c8f5a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O INSTITUTO CAMPINEIRO DOS CEGOS
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica o Instituto Campineiro dos Cegos Trabalhadores, com sede nesta cidade, declarado Órgão de Utilidade Pública Municipal.
+**Artigo 1°** - Fica o Instituto Campineiro dos Cegos Trabalhadores, com sede nesta cidade, declarado Órgão de Utilidade Pública Municipal.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 14 de julho de 1964.
 

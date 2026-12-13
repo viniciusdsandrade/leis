@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.862 , de 09 de OUTUBRO de 1986 Denomina "Hospital SOFIA DE CAS- TRO COSTA" unidade hospitalar da cida- de de Alagoa Nova e dá outras providên cias.
+LEI N.° 4.862 , de 09 de OUTUBRO de 1986 Denomina "Hospital SOFIA DE CASTRO COSTA" unidade hospitalar da cidade de Alagoa Nova e dá outras providên cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -47,7 +47,7 @@ Senhor Celso Barros Coelho,
 
 Tenho a satisfação de dirigir-me a Vossa Senhoria para informá-lo de que, acolhendo proposição do Deputado Henrique Pires, o Plenário deste Poder decidiu, na forma do disposto na Resolução nº 417, de 17 de novembro de 2008, atribuir-lhe a Medalha do Mérito Legislativo "Ministro Evandro Lins e Silva", materializada através do Decreto Legislativo nº 762, de 05 de setembro de 2023, desta Casa Legislativa, via original anexa.
 
-Assim, a ﬁm de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega da respectiva honraria, solicito que se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
+Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega da respectiva honraria, solicito que se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 
 Atenciosamente
 

@@ -7,11 +7,11 @@ data: "2011-09-08"
 municipio: "Porto Alegre"
 uf: "RS"
 codigo_ibge: "4314902"
-versao_texto: "texto integral anexado no SAPL municipal; Processo 1036899119/2011 <a href=\"https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_680_20110908_1.html\" target=\"_blank\" >Norma_680_20110908_1.html</a>"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 1036899119/2011 Norma_680_20110908_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_680_20110908_1.html)"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37562"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37562/lei_complementar_no_680.pdf"
 sha256_fonte: "fbb51048b24cb5ec8e1ef524a0f5e48a8fa8a2cbd5290beb7dc676dde4120f02"
-sha256_texto: "d32b5fc2eb94262275fd717be54aa62d2e380dbc966d40d1a499d69ad75ac9c8"
+sha256_texto: "d920435575a3066828a1c8a4342a2242d829304692d214dc89236af5184a95a4"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 680, DE 8 DE S ETEMBRO DE 201 1.
 
-Inclui arts. 1 2 -A, 13-A e 24-A na Lei Complementar nº 628, de 17 de agosto de 2009, a lterada pela Lei Complementar nº 640, de 9 de março de 2010, ob rigando hotéis, po usadas, pen sões e estabele ci- mentos si milares a realizarem o pree n- chimento de ficha de identificação de cri- ança s e de adolescentes ho spedados e dando o utras providências.
+Inclui arts. 1 2 -A, 13-A e 24-A na Lei Complementar nº 628, de 17 de agosto de 2009, a lterada pela Lei Complementar nº 640, de 9 de março de 2010, ob rigando hotéis, po usadas, pen sões e estabele cimentos si milares a realizarem o pree n- chimento de ficha de identificação de criança s e de adolescentes ho spedados e dando o utras providências.
 
 O PREF EITO MUN ICIPAL DE PO RTO ALEGRE Faço sab er que a Câmara Municipa l aprovo u e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Or gâ nica d o Municíp io, sanc iono a se guinte Lei Comp lementar:
 

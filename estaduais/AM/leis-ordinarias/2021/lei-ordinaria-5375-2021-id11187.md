@@ -35,7 +35,7 @@ II – incentivar todos os frequentadores das escolas a adoção de hábitos e a
 
 **Art. 3.º** No âmbito do Programa Escola Sustentável, as instituições de ensino poderão promover, dentre outras atividades a serem sugeridas pela ampla comunidade escolar:
 
-I – atitudes voltadas ao controle do consumo de água e energia elétrica, objetivando- se a economia de recursos naturais;
+I – atitudes voltadas ao controle do consumo de água e energia elétrica, objetivando-se a economia de recursos naturais;
 
 II – coleta seletiva de óleo e resíduos sólidos, objetivando-se a reciclagem de materiais;
 

@@ -398,7 +398,7 @@ I - o presidente, membros da Diretoria Executiva ou o conselheiro indicado por e
 
 II - o presidente abre a discussão, concedendo a palavra ao diretor e conselheiro que a solicitar;
 
-III - cada diretor e conselheiro pode fazer uso da palavra por até 2 (duas) vezes sobre a matéria em discussão, pelo tempo de 3 (três) minutos de cada vez, consecutivos ou não, excetuando- se os casos previstos em atos específicos;
+III - cada diretor e conselheiro pode fazer uso da palavra por até 2 (duas) vezes sobre a matéria em discussão, pelo tempo de 3 (três) minutos de cada vez, consecutivos ou não, excetuando-se os casos previstos em atos específicos;
 
 IV - o diretor e conselheiro com a palavra poderá conceder apartes, cujo tempo será descontado do seu tempo;
 

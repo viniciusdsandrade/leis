@@ -21,7 +21,7 @@ ESTADO DA PAR.ÚBA
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica criado o Fundo Especial do Corpo de Bombeiros - FUNESBOM, destinado a atender ao aparelhamento, à descentralização, à interiorização, à manutenção de viaturas e de equipamentos e às despesas necessárias para a execução das atividades de prevenção contra- incêndio, salvamento e atendimento pré-hospitalar, realizadas pelo CORPO DE BOMBEIROS da Polícia Militar da Paraíba.
+**Art. 1°** - Fica criado o Fundo Especial do Corpo de Bombeiros - FUNESBOM, destinado a atender ao aparelhamento, à descentralização, à interiorização, à manutenção de viaturas e de equipamentos e às despesas necessárias para a execução das atividades de prevenção contra-incêndio, salvamento e atendimento pré-hospitalar, realizadas pelo CORPO DE BOMBEIROS da Polícia Militar da Paraíba.
 
 **Art. 2º** - Constituem recursos para o FUNESBOM:
 

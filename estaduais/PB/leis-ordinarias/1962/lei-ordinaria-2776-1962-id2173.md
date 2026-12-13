@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Podar Legislativo, decreta 
 
 **Art. 2º** - Os limites da unidade judiciária acima instituída serao os mesmos já especificados na lei que o con siderou Distrito Policial.
 
-**Art. 3º** - É criado ainda no distrito Judi- ciario de Zabelê um cartório de Registro Civil de Pessoas Natura - i9, o qual reger-se-á pela lei de Organizaçao Judiciária em vigor.
+**Art. 3º** - É criado ainda no distrito Judiciario de Zabelê um cartório de Registro Civil de Pessoas Natura - i9, o qual reger-se-á pela lei de Organizaçao Judiciária em vigor.
 
 **Art. 42** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário . Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de janeiro de 1962; 73: da Proclamação da Repúbli ca. zure
 

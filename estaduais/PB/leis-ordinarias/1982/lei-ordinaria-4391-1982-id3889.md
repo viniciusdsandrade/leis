@@ -53,11 +53,11 @@ VIII - Fresidente do Banco do Estado da Paraiba; [ - Representante da Universida
 
 XI - Representante do Conselho Racional de Desen volvimento Científico e Tecnológico - CIPA;
 
-XII - Representante da Superintendência de Desen- volvimento do Mordeste - SUDENE; ITII - Representante da Federação das Industrias do Istado da Paraíba;
+XII - Representante da Superintendência de Desenvolvimento do Mordeste - SUDENE; ITII - Representante da Federação das Industrias do Istado da Paraíba;
 
 XIV - Representante da Pederação da Agricultura do Istado da Paraíba;
 
-IV - Quatro (04) representantes da comunidade ci entífica e tecnologica, escolhidos pelo Governador do Estado e com nandato de dois (02) anos, oriundos respectivamente das se- guintes grandes éreas:
+IV - Quatro (04) representantes da comunidade ci entífica e tecnologica, escolhidos pelo Governador do Estado e com nandato de dois (02) anos, oriundos respectivamente das seguintes grandes éreas:
 
 a) Ciências Biológicas e da Caúde;
 
@@ -67,9 +67,9 @@ c) Ciências Faturais, Pratas e Engenharia;
 
 d) Ciências Agro-Industriais.
 
-Parágrafo Único - Nos impedimentos do Presiden- te, os trabalhos de chor cerão presididos pelo Secretário Exe- cutivo.
+Parágrafo Único - Nos impedimentos do Presidente, os trabalhos de chor cerão presididos pelo Secretário Executivo.
 
-**Art. 42** - A Secretaria Enscutiva obriga-se a adotar as providências necessárias à implantação e funcionamen- to do CDCT, dovendo submeter no prazo de sessenta (60) dias, pa ra homologação do Governador do Estado, as normas de Funciona- mento do Conselho.
+**Art. 42** - A Secretaria Enscutiva obriga-se a adotar as providências necessárias à implantação e funcionamento do CDCT, dovendo submeter no prazo de sessenta (60) dias, pa ra homologação do Governador do Estado, as normas de Funcionamento do Conselho.
 
 ESTADO DA PARAIBA
 

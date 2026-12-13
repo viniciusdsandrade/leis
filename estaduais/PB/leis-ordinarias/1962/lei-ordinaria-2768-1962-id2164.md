@@ -21,7 +21,7 @@ LEI N.º 2.768 de 19 62 janeiro , de 17 de Autoriza o Govêrno do Estado a a - b
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a a- brir um crédito especial até de Cr$ 200.000,00 (duzentos mil cru zeiros) destinado a auxiliar na construção da séde da Associação Recreativa "Escola de Samba Malandros do Morro", desta Capital.
+**Art. 12** - Fica o Govêrno do Estado autorizado a abrir um crédito especial até de Cr$ 200.000,00 (duzentos mil cru zeiros) destinado a auxiliar na construção da séde da Associação Recreativa "Escola de Samba Malandros do Morro", desta Capital.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de janeiro de 1962; 73º da Proclamação de República. cari
 

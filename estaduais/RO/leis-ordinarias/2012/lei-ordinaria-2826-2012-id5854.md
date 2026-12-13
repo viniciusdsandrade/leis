@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2826"
 data: 2012-08-22
-ementa: "DISPÕE SOBRE O RECONHECIMENTO DE UTILIDADE PÚBLICA DA ASSOCIAÇÃO ANJOS DA GUARDA &#8211; GUARDA MIRIM DE CEREJEIRAS"
+ementa: "DISPÕE SOBRE O RECONHECIMENTO DE UTILIDADE PÚBLICA DA ASSOCIAÇÃO ANJOS DA GUARDA – GUARDA MIRIM DE CEREJEIRAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 2042"
 fonte: "https://sapl.al.ro.leg.br/norma/5854"

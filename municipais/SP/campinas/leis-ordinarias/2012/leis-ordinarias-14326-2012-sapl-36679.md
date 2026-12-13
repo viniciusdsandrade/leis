@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ALBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/36679"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36679/36679_texto_integral.pdf"
 sha256_fonte: "e176e598312f452e10d2d4e1651b5a81dfe2c95768e5109444a388b19d75392c"
-sha256_texto: "37b47e4dec95333a3dd58e4baeaec9ca660e8c8e16478ab26ce178eacaac775d"
+sha256_texto: "58cb0bdeb3f3de6157db6df0806fa7499a3e57e14e712f132155a2cc53c4045f"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** Os capelães terão o direito de efetuar as visitações desde que observe o regulamento das entidades, devendo colocar à disposição da segurança, quando solicitado na portaria, todos os seus pertences.
 
-**Art. 3º** Para realizar a atividade de Capelania, o capelão estará devidamente qualiﬁcado e credenciado por instituição de classe.
+**Art. 3º** Para realizar a atividade de Capelania, o capelão estará devidamente qualificado e credenciado por instituição de classe.
 
 **Art. 4º** O serviço de Capelania será desenvolvido dentro da orientação da entidade no qual o mesmo irá prestar serviço.
 
@@ -37,7 +37,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 3º** Cada capelão terá sob sua responsabilidade um contingente para ser atendido de no máximo 80 pessoas (coletivo) dentro da sua área de atuação.
 
-**§ 4º** O capelão em serviço dentro das entidades deverá estar trajando uniforme ou identiﬁcação, no qual constará obrigatoriamente:
+**§ 4º** O capelão em serviço dentro das entidades deverá estar trajando uniforme ou identificação, no qual constará obrigatoriamente:
 
 I - nome da Instituição de Classe;
 
@@ -45,9 +45,9 @@ II - nome completo e assinatura do responsável da Instituição;
 
 III - número da Cédula de Identidade;
 
-IV - fotograﬁa recente;
+IV - fotografia recente;
 
-V - no verso do crachá de identiﬁcação constará o número da presente lei.
+V - no verso do crachá de identificação constará o número da presente lei.
 
 **Art. 5º** As entidades que serão assistidas deverão inserir em seus planejamentos o regulamento ao serviço de capelania auxiliando o capelão no exercício de sua função.
 
@@ -59,11 +59,11 @@ V - no verso do crachá de identiﬁcação constará o número da presente lei.
 
 **Art. 9º** O trabalho de capelania independe de estar ou não acompanhado de funcionários das instituições.
 
-**Art. 10º** O Capelão ou a entidade que infringir esta lei ﬁca sujeito às seguintes penalidades:
+**Art. 10º** O Capelão ou a entidade que infringir esta lei fica sujeito às seguintes penalidades:
 
 I - retirar-se das dependências do estabelecimento;
 
-II - na reincidência, suspensão deﬁnitiva dos direitos constantes na presente lei.
+II - na reincidência, suspensão definitiva dos direitos constantes na presente lei.
 
 **Art. 11º** A Prefeitura Municipal de Campinas poderá fazer parceria ou aceitar participação de instituição de classe para gerenciar o serviço de capelania e capelães no Município.
 

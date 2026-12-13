@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.368, de 6 de dezembro de 1955 Abre crédito especial, concede au- xílio e determina outras providencias.
+LEI N. 1.368, de 6 de dezembro de 1955 Abre crédito especial, concede auxílio e determina outras providencias.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido o auxí11o de 0$ 66.000,00 (sessenta e seis mil cruzeiros) à Professora Maria do Ceu Carvalho, para fazer face as suas despesas de viagem à Espanha, onde fará um curso de aperfeiçoamento no Instituto de Cultura Hispânica, da Uni- versidade Central de Madrid.
+**Art. 10** - Fica concedido o auxí11o de 0$ 66.000,00 (sessenta e seis mil cruzeiros) à Professora Maria do Ceu Carvalho, para fazer face as suas despesas de viagem à Espanha, onde fará um curso de aperfeiçoamento no Instituto de Cultura Hispânica, da Universidade Central de Madrid.
 
 **Art. 20** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário para o cumprimento da presente Iei.
 

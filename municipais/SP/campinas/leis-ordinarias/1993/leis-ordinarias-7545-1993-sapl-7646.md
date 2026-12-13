@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7646"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7646/7646_texto_integral.pdf"
 sha256_fonte: "c5de365ec114c3a514d07f5b4f4cc2b371761bbdef539a4cb9013ebb136232b4"
-sha256_texto: "7f361b038dc97836cdb4384b80098c09871539b80a9a90206e75d5bce08325b2"
+sha256_texto: "576430cea87f4cf6ecc0da1a1733fef829dec6fdfaa6777329322753d8394f63"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL O GRUPO PRIMAVERA.
 
 A Câmara Municipal aprovou e eu, Prefeito Municipal de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarado Órgão de Utilidade Pública Municipal o Grupo Primavera.
+**Artigo 1º** - Fica declarado Órgão de Utilidade Pública Municipal o Grupo Primavera.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de julho de 1993
 

@@ -93,7 +93,7 @@ II - para manutenção, recuperação, reforma ou ampliação de unidade habitac
 
 **Art. 11.** Para a concessão dos beneflcios do Cheque Educação definidos nesta Lei, observar-se-á o limite máximo de até R$ 350,00 (trezentos e cinqüenta reais) para aquisição de livros e/ou material didático.
 
-**Art. 12.** Os valores fixados nos arts. 1O e 11 poderão ser alterados no exercício financeiro de 2005 e nos exercícios financeiros seguintes, mediante Decreto, observadas as condições econômico- financeiras do Estado.
+**Art. 12.** Os valores fixados nos arts. 1O e 11 poderão ser alterados no exercício financeiro de 2005 e nos exercícios financeiros seguintes, mediante Decreto, observadas as condições econômico-financeiras do Estado.
 
 **Art. 13.** Não se admitirá, em cada exercício financeiro, para o regime de antecipação de ICMS definido nesta Lei, valor superior ao equivalente a 3% (três por cento) do ICMS, quota estadual, arrecadado no ano anterior.
 

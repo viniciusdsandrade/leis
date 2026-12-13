@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12148"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12148/12148_texto_integral.pdf"
 sha256_fonte: "75eb9e20b0520657ccbc83c58754bd9aabcd3d04f68b7ff7fe3297094a61a5f1"
-sha256_texto: "05af78d6ccedbbd190d0858e641ab6a685d05f70547be4372bd68a89ffafc610"
+sha256_texto: "7857332f5aadc6bd7bbe623ae8b897d7d4ef1df48dc6670a7aedefd5b3d485bb"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PRAÇA DOMINGOS MARCHI UMA PRAÇA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça Domingos Marchi a Praça sem designação do loteamento Avenida da Saudade, circundada pela Rua Monsenhor Manoel Correia de Macedo e Avenida Engº Roberto Mange.
+**Artigo 1º** - Fica denominada Praça Domingos Marchi a Praça sem designação do loteamento Avenida da Saudade, circundada pela Rua Monsenhor Manoel Correia de Macedo e Avenida Engº Roberto Mange.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de dezembro de 1992
 

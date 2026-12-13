@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12752"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12752/12752_texto_integral.pdf"
 sha256_fonte: "73e9dc60b2f29ab19043f8b0463478640461c19c46d07dd529ab0b26d0bf0583"
-sha256_texto: "5324f5f87cfaecd4bad57849f37200f553fdfbd019ea1d439a183bd4439b8b9e"
+sha256_texto: "bf9c03ad725bafdf071b461e74131c6c5cd91da8123098d5fc026f6253044c53"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DECLARA ÓRGÃO DE UTILIDADE PÚBLICA MUNICIPAL A “SOCIEDADE AMIGOS DO BAIRRO 
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica declarada órgão de utilidade pública municipal a "Sociedade Amigos do bairro da Vila Padre Manoel da Nóbrega".
+**Artigo 1º** - Fica declarada órgão de utilidade pública municipal a "Sociedade Amigos do bairro da Vila Padre Manoel da Nóbrega".
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 21 de maio de 1990
 

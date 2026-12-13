@@ -74,7 +74,7 @@ Valor Aprovado: R$ 5.993.350,59
 
 Prazo de Captação: 26/03/2025 à 31/12/2025
 
-Resumo do Projeto: Realizar o Festival Caravana África Diversa, um encontro das culturas afro- brasileiras e africanas, no contexto das celebrações de 200 anos de cooperação entre Brasil e França e 20 anos da primeira Temporada Cruzada entre os 2 países, no ano de 2025, por meio de programação que acontecerá entre Rio de Janeiro (Brasil) e Nantes (França), com artistas, gestores, historiadores, sociólogos e outros pesquisadores e grupos que trabalham com estas culturas, num diálogo constante entre as dimensões históricas e sociais contemporâneas. A Caravana terá espetáculos cênicos, um seminário, performances, cortejos de grupos de tradição imaterial e a publicação de uma revista. Todas as atividades serão gratuitas, para público geral.
+Resumo do Projeto: Realizar o Festival Caravana África Diversa, um encontro das culturas afro-brasileiras e africanas, no contexto das celebrações de 200 anos de cooperação entre Brasil e França e 20 anos da primeira Temporada Cruzada entre os 2 países, no ano de 2025, por meio de programação que acontecerá entre Rio de Janeiro (Brasil) e Nantes (França), com artistas, gestores, historiadores, sociólogos e outros pesquisadores e grupos que trabalham com estas culturas, num diálogo constante entre as dimensões históricas e sociais contemporâneas. A Caravana terá espetáculos cênicos, um seminário, performances, cortejos de grupos de tradição imaterial e a publicação de uma revista. Todas as atividades serão gratuitas, para público geral.
 
 250934 - Quatro
 

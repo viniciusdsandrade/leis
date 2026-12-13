@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 DELEGADA
 
-Lei N° 150 de 25 demovembro de 1974 Incorpora à Rede Estadual de En sino, os estabelecimentos, que menciona, e dá outras providên- cias. Governador do estado do Diari No uso de suas atribuições legais e com fundamento no Ato Institucio nal n° 8, de 02 de abril de 1969 e Resolução n° 122, de 22 de março de 1974, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
+Lei N° 150 de 25 demovembro de 1974 Incorpora à Rede Estadual de En sino, os estabelecimentos, que menciona, e dá outras providências. Governador do estado do Diari No uso de suas atribuições legais e com fundamento no Ato Institucio nal n° 8, de 02 de abril de 1969 e Resolução n° 122, de 22 de março de 1974, da Assembléia Legislativa do Estado, faz promulgar a seguin te Lei-Delegada:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a incorpo rar à Rede Estadual de Ensino, o Ginásio Municipal de Piracuruca e os Grupos Escolares Cel. Luiz de Brito Melo, Cel. Tote Machado e do Bairro Colibri, todos localizados no Município de Piracuruca.
 
@@ -27,6 +27,6 @@ Lei n° 853, de 20 de agosto de 1974, do Município de Piracuruca, dos bens môv
 
 **Art. 3º** - Compete à Secretaria da Educação promover ' as medidas necessárias à incorporação à Rede Estadual de Ensino das unidades escolares referidas no artigo 19.
 
-**Art. 4º** - A incorporação de que trata esta Lei, não ' obriga o Estado do Piauí com relação ao pessoal docente e funcioná - rios, que presta serviço nessas unidades escolares referidas no arti 9o 19, vinculados ou não aos quadros de pessoal da Prefeitura Munici pal de Piracuruca, o qual, entretanto, poderá ser aproveitado pela ' Secretaria da Educação, na forma que julgar conveniente e pelos cri- térios permitidos em lei.
+**Art. 4º** - A incorporação de que trata esta Lei, não ' obriga o Estado do Piauí com relação ao pessoal docente e funcioná - rios, que presta serviço nessas unidades escolares referidas no arti 9o 19, vinculados ou não aos quadros de pessoal da Prefeitura Munici pal de Piracuruca, o qual, entretanto, poderá ser aproveitado pela ' Secretaria da Educação, na forma que julgar conveniente e pelos critérios permitidos em lei.
 
 **Art. 5º** - Revogadas as disposições em contrário, a ' presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina , 25 de novembro de 1974.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12636"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/12636/12636_texto_integral.pdf"
 sha256_fonte: "97c21eeff1635957ee8ee04a3cb6615b093b99776cfb31e933f8209442844a9d"
-sha256_texto: "787238da2c24250beb92b2bf945899a8f241e6d3e921a5b93139ae196afbd45f"
+sha256_texto: "ab3fad5777508927809fd91070efa82c3da2aa3c4c794fba55e3e93a10c67043"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ MODIFICA A REDAÇÃO DO PARÁGRAFO 1º, DO ARTIGO 1º, DA LEI Nº 6579, DE 26 DE
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . .
+**Artigo 1º** - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . .
 
-Parágrafo 1º ­ Serão beneficiadas as edificações uni­familiares e estabelecimentos comerciais de pequeno porte que, de acordo com a Lei nº 6031/88, artigo 14, item I, são os estabelecimentos em unidades autônomas ou módulos comercial com área máxima de 450 (quatrocentos e cinqüenta) metros quadrados, para estabelecimentos comerciais e de serviços e de 1000 (mil) metros quadrados, no caso de estabelecimentos ou instalações institucionais.
+Parágrafo 1º - Serão beneficiadas as edificações unifamiliares e estabelecimentos comerciais de pequeno porte que, de acordo com a Lei nº 6031/88, artigo 14, item I, são os estabelecimentos em unidades autônomas ou módulos comercial com área máxima de 450 (quatrocentos e cinqüenta) metros quadrados, para estabelecimentos comerciais e de serviços e de 1000 (mil) metros quadrados, no caso de estabelecimentos ou instalações institucionais.
 
 PAÇO MUNICIPAL, 19 de Maio de 1992
 

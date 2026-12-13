@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "36ec5aab9ddc5f98ad148388dd8a80b9349593cba031bf9acb6ce5edf7ca36c5"
-sha256_texto: "a5fba50f4644d9ffd6170f55e14d4dad5a53edde2c1a9dc4ed1bc874f34cdb8a"
+sha256_texto: "cd182730bd7c2ee944f45a2ab5da0bee01a45b90a256786a212366a00ab8d203"
 publicacao: "DOM nº 7559 de 29/01/2020"
 data_publicacao: 2020-01-29
 codigo_identificador: "DOM-7559-LO-9502"
@@ -322,13 +322,13 @@ LIX -reconhecer famílias compostas por membros e/ou responsáveis LGBT, sejam o
 
 LX -promover uma cultura de respeito e de não violência por meio de debates, oficinas e seminários que discutam as demandas da população LGBT;
 
-LXI -constar os campos de identiﬁcação para nome social, orientação sexual e identidade de gênero nos instrumentos de registro de atendimento, como prontuários, cadastros e planos de atendimento;
+LXI -constar os campos de identificação para nome social, orientação sexual e identidade de gênero nos instrumentos de registro de atendimento, como prontuários, cadastros e planos de atendimento;
 
 LXII -coletar dados através da Vigilância Socioassistencial de atendimento e acompanhamento da população LGBT nos territórios, garantindo a elaboração de pesquisas e diagnósticos socioassistenciais;
 
 LXIII -garantir a construção de estratégias, parcerias e metodologias voltadas à proteção social da população LGBT e que visem à prevenção das situações de vulnerabilidade, riscos e violações de direitos desta população;
 
-LXIV -garantir, através da proteção social especial de média e alta complexidade, que seus serviços e programas possuam metodologia cultural e socialmente adequada às particularidades das identidades LGBT, garantindo às mulheres transexuais/travestis e homens trans a privacidade de sua identiﬁcação e trajetória, respeitando e valorizando os diferentes modelos de famílias e de práticas sociais. (NR)
+LXIV -garantir, através da proteção social especial de média e alta complexidade, que seus serviços e programas possuam metodologia cultural e socialmente adequada às particularidades das identidades LGBT, garantindo às mulheres transexuais/travestis e homens trans a privacidade de sua identificação e trajetória, respeitando e valorizando os diferentes modelos de famílias e de práticas sociais. (NR)
 
 ##### Seção IV Do Plano Municipal de Assistência Social
 

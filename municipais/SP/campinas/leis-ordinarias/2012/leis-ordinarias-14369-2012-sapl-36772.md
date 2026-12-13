@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/36772"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36772/36772_texto_integral.pdf"
 sha256_fonte: "282c8fc034ffa78b18b9fc30a825ecfd8096483035501fd34aa8a995a3f42bde"
-sha256_texto: "ec33aa3935a7edcb166921295060ca1994be26c8257b959d274263ed5be316d9"
+sha256_texto: "eede99a02fefdc4d2679c71ca45a431f0319df5c36e8c1cf824aeca136ce88d9"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,13 +27,13 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** A “Semana de Evangelização Cristã” será comemorada na 1ª semana do mês de setembro.
 
-**Art. 3º** A “Semana de Evangelização Cristã” será organizada pelas igrejas, sendo permitida a parceria com a Prefeitura Municipal de Campinas para cessão de espaço público para realização da evangelização através de cultos, palestras, feiras, panﬂetos,
+**Art. 3º** A “Semana de Evangelização Cristã” será organizada pelas igrejas, sendo permitida a parceria com a Prefeitura Municipal de Campinas para cessão de espaço público para realização da evangelização através de cultos, palestras, feiras, panfletos,
 
 livros, shows com músicas cristãs, etc.
 
-**Art. 4º** A data instituída pela presente lei passará a constar do calendário oﬁcial do Município de Campinas.
+**Art. 4º** A data instituída pela presente lei passará a constar do calendário oficial do Município de Campinas.
 
-**Art. 5º** Na “Semana de Evangelização Cristã” o Poder Público em parceria com as igrejas desenvolverá atividades religiosas e educativas, voltadas à conscientização e reﬂexão da comunidade.
+**Art. 5º** Na “Semana de Evangelização Cristã” o Poder Público em parceria com as igrejas desenvolverá atividades religiosas e educativas, voltadas à conscientização e reflexão da comunidade.
 
 **Art. 6º** Esta Lei será regulamentada em 30 (trinta) dias.
 

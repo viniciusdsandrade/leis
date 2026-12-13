@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.012 , de 15 de de 19 78 setembro Autoriza o Poder Executi vo a abrir crédito especial pa- ra fins que especifica e da outras providências.
+LEI N.° 4.012 , de 15 de de 19 78 setembro Autoriza o Poder Executi vo a abrir crédito especial para fins que especifica e da outras providências.
 
 O GOVERNADOR DÓ ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

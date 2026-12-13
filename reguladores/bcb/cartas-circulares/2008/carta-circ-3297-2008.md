@@ -22,7 +22,7 @@ Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Sel
 
 Fica definido o seguinte tipo de custódia para os títulos vinculados ao recolhimento compulsório e encaixe obrigatório sobre recursos de depósitos interfinanceiros de sociedades de arrendamento mercantil, instituídos pela Circular 3.375, de 31 de janeiro de 2008:
 
-Tipo 08 - Recolhimento Compulsório/Encaixe Obrigatório sobre Re- cursos de Depósitos Interfinanceiros de Sociedades de Arrenda- mento Mercantil.
+Tipo 08 - Recolhimento Compulsório/Encaixe Obrigatório sobre Recursos de Depósitos Interfinanceiros de Sociedades de Arrendamento Mercantil.
 
 2. Para o cumprimento da exigibilidade referida no parágrafo anterior ficam criadas as seguintes contas no Sistema Especial de Liquidação e de Custódia (Selic):
 

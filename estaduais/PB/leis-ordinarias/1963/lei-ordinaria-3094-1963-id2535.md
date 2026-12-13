@@ -21,7 +21,7 @@ LEI N.° 3.094 , de 30 de de 19 63 outubro Cria cargo técnico no Quadro Permane
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado, no Quadro Permanente do Estado, in- cluído entre os isolados, de provimento efetivo, um (1) cargo de Técnico de Or- çamento, nível F-24. lotado no Serviço Central de Orçamento, da Secretaria das Finanças, cujas atribuições serão fixadas por Decreto do Poder Executivo.
+**Art. 1º** - Fica criado, no Quadro Permanente do Estado, incluído entre os isolados, de provimento efetivo, um (1) cargo de Técnico de Orçamento, nível F-24. lotado no Serviço Central de Orçamento, da Secretaria das Finanças, cujas atribuições serão fixadas por Decreto do Poder Executivo.
 
 **Parágrafo único** - Constitui requisito para provimento do car go ora criado, possuir o seu ocupante o indispensável preparo, de nível universi tário, em assuntos de técnica orçamentária, ou o equivalente em experiência prática, comprovada no trato com problemas orçamentários e financeiros em ge ral, na Administração Pública.
 

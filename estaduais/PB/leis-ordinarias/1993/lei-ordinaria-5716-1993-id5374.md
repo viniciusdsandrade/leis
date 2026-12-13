@@ -69,25 +69,25 @@ IV - Gratific ação de Insalubr idade - 40%
 
 § lQ - A Gratific ação de Função Policia l é aquela atribuíd a ao funcion ário policia l civil pelo efetivo desempen ho da função de natureza exclusiv amente policia l civil.
 
-§ 2Q - A Gratific ação de Dedicaçã o Exclusiv a é de- vida ao funcion ário policia l civil pela prestaçã o de tempo inte- gral que o impossi bilita de exercer outra atividad e remuner ada.
+§ 2Q - A Gratific ação de Dedicaçã o Exclusiv a é devida ao funcion ário policia l civil pela prestaçã o de tempo integral que o impossi bilita de exercer outra atividad e remuner ada.
 
 § 3Q - A Gratific ação de Risco de Vida é concedid a àquelas categor ias funcion ais que, pela natureza do serviço, est~ jam a expor o policia l civil aos permane ntes riscos à sua integr! dade física e será atribuíd a em índice de 100% (cem por cento) p~ ra as categor ias funcion ais GPC-601 , GPC-608 , GPC-610 e GPC-612 ; e de 40% (quarent a por cento) para as categor ias ~c:;;nais GPC- 602, GPC-611 e GPC-613 . ~
 
 -3-
 
-§ 4Q - A Gratificaç ão de Insalubrid ade é concedida ao funcionár io policial civil quando em exercício em locais ou atividade s insalubre s, que ofereçam condições de graves danos a sua saúde ou possibilid ade de contração de doença profissio nal e será atribuída em índice de 40% (quarenta por cento) para as ca- tegorias funcionais GPC-604, GPC-605, GPC-606, GPC-609 e GPC-616.
+§ 4Q - A Gratificaç ão de Insalubrid ade é concedida ao funcionár io policial civil quando em exercício em locais ou atividade s insalubre s, que ofereçam condições de graves danos a sua saúde ou possibilid ade de contração de doença profissio nal e será atribuída em índice de 40% (quarenta por cento) para as categorias funcionais GPC-604, GPC-605, GPC-606, GPC-609 e GPC-616.
 
 Art. 4Q - Não farão jus as gratificaç ões constante s desta Lei os funcionár ios cedidos a outros órgãos, ainda que com ônus para a repartição de origem, salvo se estiverem em missão ou estudo, assim compreend ido como serviço efetivo.
 
-Art. 5Q - O adicional por tempo de serviço será pa- go a razão de 1% (hum por cento) ao ano de serviço público, cal- culado sobre o venciment o básico de cada categoria .
+Art. 5Q - O adicional por tempo de serviço será pago a razão de 1% (hum por cento) ao ano de serviço público, calculado sobre o venciment o básico de cada categoria .
 
-Art. 6Q - O valor do nível inicial das remuneraç ões das categoria s funcionais que integram o Grupo Ocupacion al Polí- cia Civil, código GPC-600, passa a ser o constante ao ANEXO ÚNI- CO, a esta Lei.
+Art. 6Q - O valor do nível inicial das remuneraç ões das categoria s funcionais que integram o Grupo Ocupacion al Polícia Civil, código GPC-600, passa a ser o constante ao ANEXO ÚNICO, a esta Lei.
 
-Art. 7Q - Esta Lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos pecuniário s ao dia lQ de fe- vereiro de 1993.
+Art. 7Q - Esta Lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos pecuniário s ao dia lQ de fevereiro de 1993.
 
 Art. SQ - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,25 de fevereiro de 1993; 105Q da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,25 de fevereiro de 1993; 105Q da Proclamaç ão da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VERADOR GUSTAV
 fonte: "https://sapl.campinas.sp.leg.br/norma/37806"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37806/37806_texto_integral.pdf"
 sha256_fonte: "4bf555d3b610da389e2521f8cc22796c60a43d87124dc765ff2b188d7f3bc74a"
-sha256_texto: "9faffe3c51508fed90772dcde5d6d0511adde56d5046a955ee89b61a9551b6c4"
+sha256_texto: "087459a1948f8f010302e8d28e6d61cc273da07470e441d5e95b1b2397055d44"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,17 +27,17 @@ Art. 1º- Ficam denominadas as seguintes vias públicas localizadas no loteament
 
 I - RUA GENESIO PIO DA COSTA, a Rua 01, com início na Avenida Nelson Ferreira de Souza e término na Rua 13;
 
-II - RUA ELIAS DE SOUZA VIEIRA, a Rua 02, com início na Rua 13 e término no encontro com a área a ser refl orestada;
+II - RUA ELIAS DE SOUZA VIEIRA, a Rua 02, com início na Rua 13 e término no encontro com a área a ser reflorestada;
 
-III - RUA CARLITO DE OLIVEIRA, a Rua 03 e a Rua 15, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser refl orestada;
+III - RUA CARLITO DE OLIVEIRA, a Rua 03 e a Rua 15, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser reflorestada;
 
-IV - RUA ANTONIO PAULO CUNHA, a Rua 04, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser refl orestada;
+IV - RUA ANTONIO PAULO CUNHA, a Rua 04, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser reflorestada;
 
-V - RUA JOSÉ CAMILO FILHO, a Rua 05, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser refl orestada;
+V - RUA JOSÉ CAMILO FILHO, a Rua 05, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser reflorestada;
 
-VI - RUA HERIVELTO TAVARES MODESTO, a Rua 06, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser refl orestada;
+VI - RUA HERIVELTO TAVARES MODESTO, a Rua 06, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser reflorestada;
 
-VII - RUA SEVERINA RIBEIRO DA CRUZ, a Rua 07, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser refl orestada;
+VII - RUA SEVERINA RIBEIRO DA CRUZ, a Rua 07, com início na Avenida Nelson Ferreira de Souza e término no encontro com a área a ser reflorestada;
 
 VIII - RUA JOSÉ RODRIGUES SILVEIRA FILHO, a Rua 08, com início na Rua 03 e término na Rua 01;
 
@@ -49,7 +49,7 @@ XI - RUA CELINA ANA DA CONCEIÇÃO, a Rua 12, com início na Rua 06 e término n
 
 XII - RUA JOEL DA SILVA, a Rua 13, com início na Rua 03 e término na Avenida Antonio Carlos do Amaral;
 
-XIII - RUA JOSÉ MARTINS DOS SANTOS, a Rua 14, com início na Rua 03 e término no encontro com a área a ser refl orestada, no próprio núcleo;
+XIII - RUA JOSÉ MARTINS DOS SANTOS, a Rua 14, com início na Rua 03 e término no encontro com a área a ser reflorestada, no próprio núcleo;
 
 XIV - RUA JOÃO FERREIRA DA SILVA, a Rua 16, com início na Rua 02 e término na Avenida Antonio Carlos do Amaral.
 

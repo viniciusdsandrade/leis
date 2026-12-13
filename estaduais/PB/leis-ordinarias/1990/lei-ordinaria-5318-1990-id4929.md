@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.318 , de 11 de outubro de 19 90
 
-Reconhece de Utilidade Pública a Associação Clube Veteranos de Itapo- roroca.
+Reconhece de Utilidade Pública a Associação Clube Veteranos de Itapororoca.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a segmntc Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a As sociação Clube Veteranos de Itapororoca, com sede e foro no Municí- pio de Itapororoca-P b.
+Art. lQ - Fica reconhecida de Utilidade Pública a As sociação Clube Veteranos de Itapororoca, com sede e foro no Município de Itapororoca-P b.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 248/62, PROCESSO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/12493"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/12493/12493_texto_integral.pdf"
 sha256_fonte: "bf49c80c144110bbdce22c3e34cf7918a26d3f660a87d625988ea83e8a05aa5d"
-sha256_texto: "07a8023625eab960974ad27599eea73e3f647404169c5526673014ea0cbe29e5"
+sha256_texto: "142684b3dfb69dc41044c5c24a7a36654570bf87ba84304279bf9d31a5464c7f"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ AUTORIZA A REALIZAÇÃO DE OPERAÇÕES DE CRÉDITO PARA COBERTURA DO "DÉFICIT" 
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica o Poder Executivo autorizado a realizar operações de crédito necessária a cobertura do "déficit" de Cr$ 11.900.000,00 (onze milhões e novecentos mil cruzeiros) previsto no orçamento de 1963.
+**Artigo 1º** - Fica o Poder Executivo autorizado a realizar operações de crédito necessária a cobertura do "déficit" de Cr$ 11.900.000,00 (onze milhões e novecentos mil cruzeiros) previsto no orçamento de 1963.
 
-**Artigo 2º** ­ Esta Lei entrará em vigor em 1º de Janeiro de 1963 revogadas as disposições em contrário.
+**Artigo 2º** - Esta Lei entrará em vigor em 1º de Janeiro de 1963 revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 05 de dezembro de 1962,
 

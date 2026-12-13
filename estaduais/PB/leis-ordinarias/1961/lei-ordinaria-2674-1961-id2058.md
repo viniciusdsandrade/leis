@@ -25,11 +25,11 @@ Art. lÇ - ~ criado o municí pio de Belém de Bre jo do Cruz , c om séde no di
 
 **Parágrafo único** - Os limites do municí pio ora criado serao os mesm os do a tual d i strito de Belém, do mun i cí pio de Brejo do Cruz, fixados na vig ente lei de Divisão Admi nistrati va do Estado . -
 
-**Art. 20** - Enquanto nao se verificarem as elei çoes para Prefeit o, Vice-Prefeito e Vereadores, o Poder Execu tivo será exercido po r um Prefeito n omeado pelo Governador do Estado, o qual, além das atribuições previstas em Lei, elabo rará o orçamento e expedirá Decretos-Leis " ad- referendum" da câmara Mun ici pal.
+**Art. 20** - Enquanto nao se verificarem as elei çoes para Prefeit o, Vice-Prefeito e Vereadores, o Poder Execu tivo será exercido po r um Prefeito n omeado pelo Governador do Estado, o qual, além das atribuições previstas em Lei, elabo rará o orçamento e expedirá Decretos-Leis " ad-referendum" da câmara Mun ici pal.
 
 **Art. 30** - As eleições para Prefeito, Vice-Pre- feit o e Vere ad ore s realizar-se-ão em data a ser fixada pelo Tribtmal Regi onal ~leitoral, nos te r mos da Leg i slaç ão em vi gOl'. Parágrafo ún i co - Se rá de sete (7 ) o número de Vereadores do município ora cria do.
 
-Art. 4Q - Pertencerá aO n ovo município de Be- lém de Brejo do Cruz o Cart6rio de Regis tro Civil das Pe8s~
+Art. 4Q - Pertencerá aO n ovo município de Belém de Brejo do Cruz o Cart6rio de Regis tro Civil das Pe8s~
 
 P('Dll ',~! , I"" . •I ' .. \ '. . , i 1 'I l . . ..... .
 

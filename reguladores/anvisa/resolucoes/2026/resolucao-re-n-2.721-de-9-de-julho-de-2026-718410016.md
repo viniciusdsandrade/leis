@@ -586,13 +586,13 @@ Insuflador
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0546575269
 
-Sistema Deep Tissue Laser Terapia
+Sistema Deep Tissue Laser Terapia™
 
 25351.336019/2022-56 / 81504790344
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0631648267
 
-Sistema Deep Tissue Laser Terapia
+Sistema Deep Tissue Laser Terapia™
 
 25351.335892/2022-21 / 81504790340
 
@@ -790,7 +790,7 @@ TORNIER FLEX Shoulder System Instruments 4
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0578217261
 
-INSTRUMENTAIS ORTHOLOC 3Di PARA SISTEMA HALLUX
+INSTRUMENTAIS ORTHOLOC™ 3Di PARA SISTEMA HALLUX
 
 25351.801431/2021-70 / 80005430709
 

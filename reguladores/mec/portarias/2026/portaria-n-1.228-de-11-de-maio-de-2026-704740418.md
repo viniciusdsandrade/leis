@@ -22,47 +22,47 @@ O REITOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO RIO GRANDE
 
 I - Diretores-Gerais dos Campi Apodi, Caicó, Canguaretama, Ceará-Mirim, Currais Novos, Ipanguaçu, João Câmara, Lajes, Macau, Mossoró, Natal-Central, Natal-Centro Histórico, Natal-Zona Norte, Nova Cruz, Parelhas, Parnamirim, Pau dos Ferros, Santa Cruz, São Gonçalo do Amarante e São Paulo do Potengi:
 
- autorizar a realização de processos seletivos para ingresso de professores substitutos e/ou temporários, bem como de estudantes;
+• autorizar a realização de processos seletivos para ingresso de professores substitutos e/ou temporários, bem como de estudantes;
 
- autorizar a realização de licitações e homologá-las, bem como assinar documentação referente a processos licitatórios;
+• autorizar a realização de licitações e homologá-las, bem como assinar documentação referente a processos licitatórios;
 
- autorizar o pagamento da Gratificação por Encargo de Curso ou Concurso de que trata o Art. 76-A da Lei nº 8.112, de 11 de dezembro de 1990;
+• autorizar o pagamento da Gratificação por Encargo de Curso ou Concurso de que trata o Art. 76-A da Lei nº 8.112, de 11 de dezembro de 1990;
 
- autorizar o pagamento de substituição interina de chefia, referente à Função Gratificada (FG), à Função Comissionada de Coordenação de Curso (FCC) e a Cargo de Direção (CD), ficando expressamente vedado o pagamento em causa própria;
+• autorizar o pagamento de substituição interina de chefia, referente à Função Gratificada (FG), à Função Comissionada de Coordenação de Curso (FCC) e a Cargo de Direção (CD), ficando expressamente vedado o pagamento em causa própria;
 
- assinar Termo de Execução Descentralizada (TED);
+• assinar Termo de Execução Descentralizada (TED);
 
- instaurar e aplicar sanções disciplinares de menor potencial ofensivo, descritas nos incisos I e II do art. 127, da Lei 8.112/1990, cujas penas sejam de advertência ou suspensão de até 30 dias, conforme preconiza o inciso III do art. 141 da Lei 8.112/1990;
+• instaurar e aplicar sanções disciplinares de menor potencial ofensivo, descritas nos incisos I e II do art. 127, da Lei 8.112/1990, cujas penas sejam de advertência ou suspensão de até 30 dias, conforme preconiza o inciso III do art. 141 da Lei 8.112/1990;
 
- expedir portarias, conforme previsto no inciso VIII do Art. 238 do Regimento, exceto: admitir, demitir, autorizar afastamento do país, alterar lotação, aposentar, conceder pensão, integrar/designar/dispensar funções de apoio à gestão, nomear/exonerar cargos de direção, conceder licença para tratar de interesses particulares, redistribuir, conceder vacância, remover e autorizar a realização de concurso público e outros de competência ou atribuição de autoridade superior exercida pelo Reitor por delegação de competência;
+• expedir portarias, conforme previsto no inciso VIII do Art. 238 do Regimento, exceto: admitir, demitir, autorizar afastamento do país, alterar lotação, aposentar, conceder pensão, integrar/designar/dispensar funções de apoio à gestão, nomear/exonerar cargos de direção, conceder licença para tratar de interesses particulares, redistribuir, conceder vacância, remover e autorizar a realização de concurso público e outros de competência ou atribuição de autoridade superior exercida pelo Reitor por delegação de competência;
 
- assinar Contratos por tempo determinado para atender à necessidade temporária de excepcional interesse público - Professor Substituto e Visitante; e outros similares ou que, por sua natureza, sejam correlatos e/ou atribuídos regimentalmente;
+• assinar Contratos por tempo determinado para atender à necessidade temporária de excepcional interesse público - Professor Substituto e Visitante; e outros similares ou que, por sua natureza, sejam correlatos e/ou atribuídos regimentalmente;
 
- presidir sessões simples de colação de grau (cursos superiores de graduação); e
+• presidir sessões simples de colação de grau (cursos superiores de graduação); e
 
- presidir, quando da impossibilidade do Reitor ou de seu Substituto Eventual, sessões solenes de colação de grau.
+• presidir, quando da impossibilidade do Reitor ou de seu Substituto Eventual, sessões solenes de colação de grau.
 
 II - Diretores-Gerais dos Campi Parnamirim, Natal-Zona Norte, Currais Novos, São Gonçalo do Amarante, Mossoró e Natal-Central, enquanto GESTORES DOS NÚCLEOS DE COMPRAS E CONTRATAÇÕES em suas respectivas Unidades:
 
- adjudicar o objeto da licitação, quando houver recurso;
+• adjudicar o objeto da licitação, quando houver recurso;
 
- aprovar o Estudo Técnico Preliminar;
+• aprovar o Estudo Técnico Preliminar;
 
- aprovar o Termo de Referência e/ou Projeto Básico;
+• aprovar o Termo de Referência e/ou Projeto Básico;
 
- aprovar os documentos editalícios do certame;
+• aprovar os documentos editalícios do certame;
 
- assinar os contratos, os termos aditivos e os apostilamentos decorrentes das compras e das contratações de bens e serviços de uso comum, elaborados e executados de forma regionalizada;
+• assinar os contratos, os termos aditivos e os apostilamentos decorrentes das compras e das contratações de bens e serviços de uso comum, elaborados e executados de forma regionalizada;
 
- expedir portaria de designação de equipe de planejamento da contratação;
+• expedir portaria de designação de equipe de planejamento da contratação;
 
- expedir portaria de designação de Pregoeiro e os membros de sua equipe de apoio, se necessário;
+• expedir portaria de designação de Pregoeiro e os membros de sua equipe de apoio, se necessário;
 
- expedir portaria de designação de fiscal de contrato;
+• expedir portaria de designação de fiscal de contrato;
 
- expedir portaria de designação de equipe de fiscalização de contratos sistêmicos que possuem execução no campus; e
+• expedir portaria de designação de equipe de fiscalização de contratos sistêmicos que possuem execução no campus; e
 
- homologar, anular ou revogar o procedimento licitatório.
+• homologar, anular ou revogar o procedimento licitatório.
 
 **Art. 2º** ESTABELECER que, no exercício da competência ora delegada, deverão ser observados, rigorosamente, toda a legislação pertinente à matéria, bem como os procedimentos internos deste Instituto Federal.
 

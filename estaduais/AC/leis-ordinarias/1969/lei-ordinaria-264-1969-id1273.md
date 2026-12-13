@@ -112,5 +112,3 @@ TOTAL GERAL ....................................................................
 6.6 - Para prosseguimento e conclusão da lavanderia pública situada no Bairro do Aviário e Hospital de Sena Madureira ..................... 68.907,70 .................... 68.907,70
 
 T O T A L G E R A L .................................................... NCR$ 889.887,97
-
-SEITE \\\*Arabisch 3

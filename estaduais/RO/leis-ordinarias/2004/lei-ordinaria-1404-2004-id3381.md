@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 1404, DE 16 DE SETEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Institui o Programa de Reposição Hormonal na rede pública estadual de saúde e dá outras providênciasẠỊ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1404, DE 16 DE SETEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui o Programa de Reposição Hormonal na rede pública estadual de saúde e dá outras providênciasẠỊ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica criado na rede pública estadual de saúde do Estado de Rondônia, o Programa de Repo- sição Hormonal destinado a permitir o acesso à terapia de reposição hormonal às mulheres.
+**Art. 1°.** Fica criado na rede pública estadual de saúde do Estado de Rondônia, o Programa de Reposição Hormonal destinado a permitir o acesso à terapia de reposição hormonal às mulheres.
 
-**Parágrafo único.** O acesso gratuito ao Programa de que o cupul deste artigo, será concedido às mu- lheres com renda familiar igual ou inferior a três salários mínimos.
+**Parágrafo único.** O acesso gratuito ao Programa de que o cupul deste artigo, será concedido às mulheres com renda familiar igual ou inferior a três salários mínimos.
 
-**Art. 2°.** O Programa será desenvolvido em parceria com os municípios interessados, nas suas res- pectivas unidades de saúde.
+**Art. 2°.** O Programa será desenvolvido em parceria com os municípios interessados, nas suas respectivas unidades de saúde.
 
-**Art. 3°.** A Secretaria de Estado da Saúde - SESAU, baixará as normas necessárias para a implanta- ção do Programa de que trata esta Lei.
+**Art. 3°.** A Secretaria de Estado da Saúde - SESAU, baixará as normas necessárias para a implantação do Programa de que trata esta Lei.
 
 **Art. 4°.** As despesas decorrentes da execução desta Lei correrão por conta da dotação orçamentária própria da SESAU.
 

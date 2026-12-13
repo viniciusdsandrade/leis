@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado o Distrito Administrativo e Judiciário de CASSERENGUE, no Município de Solânea, com os seguintes limites:
 
-a) Ao Norte, com as linhas divisorias intermunici- pais que separam o Município de Solânea, dos Municípios de Cacimba de Dentro e Cuité.
+a) Ao Norte, com as linhas divisorias intermunicipais que separam o Município de Solânea, dos Municípios de Cacimba de Dentro e Cuité.
 
 b) Ao Sul, com a linha divisória do Município de Arara.
 
@@ -31,7 +31,7 @@ c) A Leste, com a estrada que partindo de Cacimba da Várzea vai até o Municíp
 
 d) A Oeste, com os limites de Barra de Santa Rosa e Remigio.
 
-**Art. 2º** - O atual Povoado de Casserengue fica ele- vado à categoria de Vila com a mesma denominação.
+**Art. 2º** - O atual Povoado de Casserengue fica elevado à categoria de Vila com a mesma denominação.
 
 **Art. 3º** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia e um Cartório de Registro Civil.
 

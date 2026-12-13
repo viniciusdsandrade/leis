@@ -22,19 +22,19 @@ Esclarece sobre procedimentos contabeis e elimina subtitulo no COSIF.
 
 Tendo em vista o disposto na Carta-Circular n. 2.738, de 11.06.97, e com base no item 4 da Circular n. 1.540, de 06.10.89, esclarecemos que os valores recebidos em moeda nacional por abertura de cartas de credito de importacao devem ser registrados no titulo DEPOSITOS VINCULADOS, codigo 4.1.1.85.00-1, do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF.
 
-2. Os adiantamentos sobre contratos de cambio de exporta- cao que vencerem a partir de 13.06.97, inclusive, devem ser transfe- ridos para os subtitulos, do COSIF:
+2. Os adiantamentos sobre contratos de cambio de exporta- cao que vencerem a partir de 13.06.97, inclusive, devem ser transferidos para os subtitulos, do COSIF:
 
-I - Exportacao - Letras a Entregar - Vencidos, codigo 4.9.2.36.80-4, ate o vigesimo primeiro dia seguinte ao da data con- tratualmente prevista para a entrega dos documentos da exportacao;
+I - Exportacao - Letras a Entregar - Vencidos, codigo 4.9.2.36.80-4, ate o vigesimo primeiro dia seguinte ao da data contratualmente prevista para a entrega dos documentos da exportacao;
 
-II - Exportacao - Letras Entregues - Vencidos, codigo 4.9.2.36.90-7, ate o trigesimo primeiro dia seguinte ao da data con- tratualmente prevista para a liquidacao do contrato de cambio, obser- vada a antecipacao automatica desta em funcao de eventual ocorrencia antecipada do evento citado no inciso anterior.
+II - Exportacao - Letras Entregues - Vencidos, codigo 4.9.2.36.90-7, ate o trigesimo primeiro dia seguinte ao da data contratualmente prevista para a liquidacao do contrato de cambio, observada a antecipacao automatica desta em funcao de eventual ocorrencia antecipada do evento citado no inciso anterior.
 
 3. Os adiantamentos que estiverem vencidos em 12.06.97, inclusive, devem ser transferidos, ate 18.08.97, para os subtitulos referidos no item anterior.
 
-4. Os valores registrados no subtitulo Exportacao - Le- tras a Entregar - Vencidos, codigo 4.9.2.36.80-4, devem ser informa- dos, para efeito da Estatistica Economico-Financeira, documento n. 15 do COSIF, com o codigo ESTFIN 2 - Creditos em Atraso.
+4. Os valores registrados no subtitulo Exportacao - Letras a Entregar - Vencidos, codigo 4.9.2.36.80-4, devem ser informados, para efeito da Estatistica Economico-Financeira, documento n. 15 do COSIF, com o codigo ESTFIN 2 - Creditos em Atraso.
 
-5. Fica eliminado o subtitulo Abertura de Cartas de Cre- dito de Importacao, codigo 1.8.2.26.60-1, do COSIF.
+5. Fica eliminado o subtitulo Abertura de Cartas de Credito de Importacao, codigo 1.8.2.26.60-1, do COSIF.
 
-6. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+6. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 16 de junho de 1997.
 

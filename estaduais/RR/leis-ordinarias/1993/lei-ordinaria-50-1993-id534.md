@@ -23,7 +23,7 @@ LEI N° 050 DE 12 NOVEMBRO DE PORA IMA DE 1993. ATIVA OTOCOLO GERAL DISPÕE SOBR
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que Assembléia Legislativa do Estado aprovou e eu sanciono a seguin te LEI:
 
-**Art. 1º** - Ficam instituidas as normas para que Associ ações, Sociedades Civis e Fundações constituídas neste Estado ou que aqui exerçam suas atividades através de suas representa- ções e que visem exclusivamente servir desinteressadamente, pog sam ser declaradas de utilidade pública.
+**Art. 1º** - Ficam instituidas as normas para que Associ ações, Sociedades Civis e Fundações constituídas neste Estado ou que aqui exerçam suas atividades através de suas representações e que visem exclusivamente servir desinteressadamente, pog sam ser declaradas de utilidade pública.
 
 **Art. 2º** - As normas de que trata o caput do artigo são :
 
@@ -31,13 +31,13 @@ I - apresentar personalidade jurídica há mais de 01 (um) ano, com Estatuto Soc
 
 II - prova de que está em efetivo exercicio e ser ve desinteressadamente a coletividade em observância aos fins estatutários;
 
-III - não remunere a qualquer titulo os cargos de sua diretoria e que a entidade não distribui lucros, bonifica- ções ou vantagens a dirigentes e mantenedores sob nenhuma forma ou pretexto;
+III - não remunere a qualquer titulo os cargos de sua diretoria e que a entidade não distribui lucros, bonificações ou vantagens a dirigentes e mantenedores sob nenhuma forma ou pretexto;
 
-IV - que comprovadamente, mediante relatório a presentado, promove educação, assistência social, ou exerça ati vidades de pesquisa científicas, culturais, artisticas, ou fi lantrópicas de caráter geral ou indiscriminatório; e
+IV - que comprovadamente, mediante relatório a presentado, promove educação, assistência social, ou exerça ati vidades de pesquisa científicas, culturais, artisticas, ou filantrópicas de caráter geral ou indiscriminatório; e
 
 - não tenham caráter religioso.
 
-**Art. 3º** - As entidades declaradas de utilidade públi- ca serão, inscritas no cadastro geral da Secretaria do Trabalho e Bem Estar Social, a qual receberá os relatórios circunstancio nados, sobre os serviços prestados à comunidade no ano anterior.
+**Art. 3º** - As entidades declaradas de utilidade pública serão, inscritas no cadastro geral da Secretaria do Trabalho e Bem Estar Social, a qual receberá os relatórios circunstancio nados, sobre os serviços prestados à comunidade no ano anterior.
 
 Art. 4ª - Será cassada pelo órgão competente, a decla ração de utilidade pública da entidade que comprovadamente: - deixar de apresentar, durante 03 (três) I nos consecutivos ou intercalados por motivo justificado, o rela tório anual a que se refere o art. 3º desta Lei;
 

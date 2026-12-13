@@ -131,7 +131,7 @@ IV – natureza do trabalho, importando a descrição sintética das atribuiçõ
 
 V – atividades típicas, compreendendo exemplos de tarefas.
 
-**Parágrafo único.** O provimento dos cargos previstos nesta Lei dar-se-á mediante concurso público e na forma disposta do art. 114, da Constituição do Estado do Amazonas, respeitando- se o limite de vagas, previsto no Anexo I desta Lei.
+**Parágrafo único.** O provimento dos cargos previstos nesta Lei dar-se-á mediante concurso público e na forma disposta do art. 114, da Constituição do Estado do Amazonas, respeitando-se o limite de vagas, previsto no Anexo I desta Lei.
 
 **Art. 8º** Fica criada a Carreira dos Servidores do Sistema Penitenciário, composta pelos cargos definidos no Quadro de Pessoal Permanente da SEAP, dispostos em classe única, com 10 (dez) referências remuneratórias e que integram os grupos ocupacionais superior, médio e fundamental, na forma do Anexo I desta Lei.
 
@@ -223,7 +223,7 @@ III – Curso de Formação, de caráter eliminatório e classificatório.
 
 **Art. 22.** Será aprovado o aluno que obtiver, no mínimo, 70% (setenta por cento) do aproveitamento total do curso, que será avaliado mediante prova final versando sobre o conteúdo programático das disciplinas ministradas no curso de formação técnico-policial.
 
-**Art. 23.** A frequência do aluno no Curso de Formação é obrigatória e somente prestará prova final o aluno que tiver assistido no mínimo 75% (setenta e cinco por cento) das horas- aulas de cada disciplina estabelecida no edital.
+**Art. 23.** A frequência do aluno no Curso de Formação é obrigatória e somente prestará prova final o aluno que tiver assistido no mínimo 75% (setenta e cinco por cento) das horas-aulas de cada disciplina estabelecida no edital.
 
 **Art. 24.** Após a conclusão com a aprovação no curso de formação, o Policial Penal nomeado e em efetivo exercício, gozará das seguintes prerrogativas:
 

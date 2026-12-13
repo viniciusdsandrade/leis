@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7726"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7726/7726_texto_integral.pdf"
 sha256_fonte: "fb2619fe14318db88c59ac028101c4ec1e37bb7f582128f108909d28255654a3"
-sha256_texto: "ce151f38eabd4cb7097475b03fdaac94fd2b287710b5ed442c33efb9bd36507a"
+sha256_texto: "41fc6cd7fb2bb998c6b0b14642dc4bc6cf5a7d28b489dcf99c59f40d7eaef76d"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA “RUA EXPEDICIONÁRIO ORLANDO IÓRIO” UMA VIA PÚBLICA DO MUNICÍPIO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “RUA EXPEDICIONÁRIO ORLANDO IÓRIO” a Rua 05 do loteamento Morada das nascentes, com início na Rua 02 e término na Rua 09 do mesmo loteamento, no Distrito de Joaquim Egídio.
+**Artigo 1º** - Fica denominada “RUA EXPEDICIONÁRIO ORLANDO IÓRIO” a Rua 05 do loteamento Morada das nascentes, com início na Rua 02 e término na Rua 09 do mesmo loteamento, no Distrito de Joaquim Egídio.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 de setembro de 1993
 

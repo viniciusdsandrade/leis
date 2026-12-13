@@ -27,7 +27,7 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso da 
 
 **Parágrafo único.** Esta Resolução também abrange os casos de operações realizadas no exterior que impliquem necessidade de atualização no âmbito da Agência Nacional de Vigilância Sanitária - Anvisa.
 
-**Art. 2º** Os procedimentos estabelecidos por esta Resolução se aplicam exclusivamente aos casos em que sejam mantidas as condições e características técnico- sanitárias das empresas, produtos e ensaios clínicos.
+**Art. 2º** Os procedimentos estabelecidos por esta Resolução se aplicam exclusivamente aos casos em que sejam mantidas as condições e características técnico-sanitárias das empresas, produtos e ensaios clínicos.
 
 **Art. 3º** Os procedimentos estabelecidos por esta Resolução não se aplicam às mudanças de razão social não relacionadas às operações mencionadas no art. 1º desta Resolução, as quais ficam sujeitas às normas específicas em vigor.
 
@@ -291,7 +291,7 @@ Para fins de atualização de dados cadastrais relativos ao funcionamento e cert
 
 <table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="3"><p>(PREENCHER EM CASO DE TRANSFERÊNCIA DE TITULARIDADE DE REGISTRO DE PRODUTO):</p><p>A empresa sucessora declara que mantém interesse na análise das petições pós-</p><p>registro protocolizadas pela empresa sucedida e que ainda não tiveram sua análise concluída pela ANVISA segundo lista abaixo:</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Data do protocolo</p></td>      <td rowspan="1" colspan="1"><p>Número do Expediente</p></td>      <td rowspan="1" colspan="1"><p>Assunto</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>      <td rowspan="1" colspan="1"><p></p></td>     </tr>     <tr>      <td rowspan="1" colspan="3"><p>A empresa sucessora declara que desiste das petições pós-registro que não constam da lista acima, e está ciente que essas petições serão encerradas pela ANVISA, conforme disposto no Parágrafo único do art. 32 da Resolução da Diretoria Colegiada - RDC nº 903, de 6 de setembro de 2024.</p></td>     </tr>    </tbody>   </table>
 
-As empresas citadas DECLARAM sob as penas da Lei, por meio dos seus representantes legais e técnicos, que não houve alteração das características técnico- sanitárias previamente aprovadas pela ANVISA e DECLARAM que nenhuma mudança nas características técnico-sanitárias será realizada até que haja autorização, aprovação ou certificação da atividade, de acordo com os atos formais respectivos expedidos pela ANVISA.
+As empresas citadas DECLARAM sob as penas da Lei, por meio dos seus representantes legais e técnicos, que não houve alteração das características técnico-sanitárias previamente aprovadas pela ANVISA e DECLARAM que nenhuma mudança nas características técnico-sanitárias será realizada até que haja autorização, aprovação ou certificação da atividade, de acordo com os atos formais respectivos expedidos pela ANVISA.
 
 As empresas citadas DECLARAM SOB AS PENAS DA LEI, por meio dos seus representantes legais e técnicos, que as informações acima prestadas são a expressão da verdade e ambas assumem responsabilidade solidária pela sua exatidão.
 

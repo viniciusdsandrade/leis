@@ -21,4 +21,4 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 1º** - Fica concedido ao Deputado FRANCISCO PIMENTEL uma licença de dez (10) dias para tratamento de saúde, a partir de 05 de dezembro de 1975.
 
-**Art. 2º** - Esta resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSUMBLEIA LEGISLATIVA ESTADUAL, em Maceió, ' de dezembro de 1975. CUTILERME PALEIRA Presidente Publicada na Secretaria da Assembléia Legislativa Esta- dual, em Maceió, L de dezembro de 1975. Cisco de Mim Site f EDWALDO DE MEIRA BARBOSA Diretor Geral.
+**Art. 2º** - Esta resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSUMBLEIA LEGISLATIVA ESTADUAL, em Maceió, ' de dezembro de 1975. CUTILERME PALEIRA Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, L de dezembro de 1975. Cisco de Mim Site f EDWALDO DE MEIRA BARBOSA Diretor Geral.

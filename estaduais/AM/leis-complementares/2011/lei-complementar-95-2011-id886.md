@@ -23,7 +23,7 @@ Texto:
 
 **Art. 1°** - O § 2º do artigo 338-A da Lei Complementar n. 011/93, de 17 de dezembro de 1993, passa a vigorar com a seguinte redação: “Art. 338-A ...........................................................................................................
 
-**§ 2°** Fica criado o cargo de Ouvidor-Geral do Ministério Público, a ser pro-vido por membro ativo, cuja forma de provimento e atribuições serão disci-plinados por resolução do Colégio de Procuradores de Justiça.”
+**§ 2°** Fica criado o cargo de Ouvidor-Geral do Ministério Público, a ser pro-vido por membro ativo, cuja forma de provimento e atribuições serão disciplinados por resolução do Colégio de Procuradores de Justiça.”
 
 **Art. 2°** - Esta lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 

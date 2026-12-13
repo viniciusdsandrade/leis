@@ -21,7 +21,7 @@ LEI N. 131 de 29 de SETEMBRO de 1948 Dá nova redação artigo 3º da Lei nº 95
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - O artigo 32 da Lei nº 95, de 25 de Agôsto de 1948, passa a ter a seguinte redação : "O aumento da subvenção previsto nesta Lei fi ca concedido a partir de l9 de Janeiro do cor rente ano, revogadas as disposições em contrá rio".
+**Art. 18** - O artigo 32 da Lei nº 95, de 25 de Agôsto de 1948, passa a ter a seguinte redação : "O aumento da subvenção previsto nesta Lei fica concedido a partir de l9 de Janeiro do cor rente ano, revogadas as disposições em contrá rio".
 
 **Art. 2º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 29 do setembro de 1948; 60º da Proclama - ção da República. Into graves farias =CCT=
 

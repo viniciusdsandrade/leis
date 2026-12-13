@@ -20,7 +20,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002972
 
-Esclarece sobre a remessa das in- formacoes relativas a Circular n. 3.046, de 2001, que trata do acom- panhamento e controle da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas.
+Esclarece sobre a remessa das informacoes relativas a Circular n. 3.046, de 2001, que trata do acompanhamento e controle da exposicao das operacoes denominadas em Real e remuneradas com base em taxas de juros prefixadas.
 
 Esclarecemos que as informacoes mensais solicitadas no art. 1., incisos III e IV, da Circular n. 3.046, de 12 de julho de 2001, devem ser prestadas via Internet, na forma das instrucoes em anexo, mediante utilizacao do aplicativo PSTAW10 (intercambio de informacoes), de que trata a Carta-Circular n. 2.847, de 13 de abril de 1999, disponivel para download na pagina do Banco Central do Brasil na Internet (http://www.bcb.gov.br).
 

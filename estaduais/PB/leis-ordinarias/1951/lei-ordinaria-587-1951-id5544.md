@@ -21,6 +21,6 @@ LEI N. Inclái no Plano Rodoviário do Estado a estrada S. Joao do Cariri aos li
 
 **Art. 18** - Fica incluida no Plano Rodoviário do Estado a estrada, já estudada, que, partindo da cidade de São João do Cariri, toca a vila de São José dos Cordeiros, daí. a té os Limites do Estado com o Município de São José do Egito, do Estado de Pernarbuco.
 
-**Art. 2°** - Revogam-se as disposições em contra- rio. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de outubro de 1951; 638 da Proclamação da Ro- publica. vastande de kima foi teres de fina
+**Art. 2°** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 20 de outubro de 1951; 638 da Proclamação da Ro- publica. vastande de kima foi teres de fina
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 24-Oytubre-1951

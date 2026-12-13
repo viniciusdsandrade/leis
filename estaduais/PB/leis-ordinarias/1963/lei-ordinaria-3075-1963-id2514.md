@@ -21,10 +21,10 @@ LEI N.° 3.075 , de 19 de de 1963 Setembro El eva a subven ção concedida ao Gi
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica elevada de Cr$ 120. 000, 00 (cento e vinte mil cruzeiros) para Cr$ 300. 000, 00 (trezentos mil cruzeiros) a subvenção concedi- da ao Ginásio de Monteiro.
+**Art. 1º** - Fica elevada de Cr$ 120. 000, 00 (cento e vinte mil cruzeiros) para Cr$ 300. 000, 00 (trezentos mil cruzeiros) a subvenção concedida ao Ginásio de Monteiro.
 
 **Art. 2º** - Para ocorrer às despesas decorrentes ao artigo anterior, fica o Chefe do Poder Executivo Estadual autorizado a abrir o crédi - to especial, pela Secretaria de Educação e Cultura.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácjo do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Setembro de 1963; 75º da Proclamação da Repúbliea COH
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácjo do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Setembro de 1963; 75º da Proclamação da Repúbliea COH
 
 • 63

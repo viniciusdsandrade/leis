@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4299"
 data: 2018-06-15
-ementa: "DISPÕE SOBRE A DESACUMULAÇÃO DA SERVENTIA ÚNICA DO MUNICÍPIO E COMARCA DE ALTA FLORESTA D&#8217;OESTE."
+ementa: "DISPÕE SOBRE A DESACUMULAÇÃO DA SERVENTIA ÚNICA DO MUNICÍPIO E COMARCA DE ALTA FLORESTA D’OESTE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 108"
 fonte: "https://sapl.al.ro.leg.br/norma/8446"

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7608"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7608/7608_texto_integral.pdf"
 sha256_fonte: "153090578271c5ae2b5c8b3cbedf5f9c4b14e3009ca81d64424cb2f00e57b5f3"
-sha256_texto: "3ae6c84e600724f3e82f505d34c0f99be80e4701f6fca408d74f688f143e31f3"
+sha256_texto: "9ad7df3dab1ae216d22a64d93fd2b8af32febdc238cf3d4791b099af66ecd817"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA DENOMINADA “RUA ROSINA CIARDI” UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPIN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada “Rua Rosina Ciardi” a Rua 6 das Chácaras Cruzeiro do Sul, com Início na Rua Ruth Hesse e término na Rua Marina Giovani de Souza.
+**Artigo 1º** - Fica denominada “Rua Rosina Ciardi” a Rua 6 das Chácaras Cruzeiro do Sul, com Início na Rua Ruth Hesse e término na Rua Marina Giovani de Souza.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de junho de 1993
 

@@ -39,13 +39,13 @@ baixado_em: 2026-10-13
 
 **3.1 - TRIBUNAL DE JUSTIÇA DO ESTADO**
 
-\- DESPESAS DE CAPITAL
+4.0.0.0 - DESPESAS DE CAPITAL
 
 4.1.0.0 - INVESTIMENTOS
 
 4.1.4.0 - MATERIAL PERMANENTE
 
-\- Biblioteca, filmoteca e discoteca........... 5.000,00 ........... 5.000,00
+4.1.4.6 - Biblioteca, filmoteca e discoteca........... 5.000,00 ........... 5.000,00
 
 TOTAL GERAL......................................................... CR$ 5.000,00
 
@@ -55,17 +55,17 @@ TOTAL GERAL......................................................... CR$ 5.000,0
 
 **3.1 - TRIBUNAL DE JUSTIÇA**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- SERVIÇOS DE TERCEIROS
+3.1.3.0 - SERVIÇOS DE TERCEIROS
 
 3.1.3.5 - Divulgação e publicação de atos oficiais.............................. 1.500,00
 
-Reparos, adaptações e conservação de bens imóveis........ 5.000,00 ...... 6.500,00
+3.1.3.11- Reparos, adaptações e conservação de bens imóveis........ 5.000,00 ...... 6.500,00
 
-\- INVERSÕES FINANCEIRAS
+4.2.0.0 - INVERSÕES FINANCEIRAS
 
 4.2.1.0 - Aquisição de imóveis......................................................... 5.000,00........ 5.000,00
 
@@ -77,16 +77,14 @@ TOTAL GERAL ....................................................................
 
 **3.1 - TRIBUNAL DE JUSTIÇA DO ESTADO**
 
-\- DESPESAS CORRENTES
+3.0.0.0 - DESPESAS CORRENTES
 
 3.1.0.0 - DESPESAS DE CUSTEIO
 
-\- PESSOAL
+3.1.1.0 - PESSOAL
 
-\- PESSOAL CIVIL
+3.1.1.1 - PESSOAL CIVIL
 
 01 - Vencimentos dos cargos de provimento efetivo...... 16.500,00 ..... 16.500,00
 
 TOTAL GERAL ..........................................................................CR$ 16.500,00
-
-SEITE \\\*Arabisch 3

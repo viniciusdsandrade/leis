@@ -43,11 +43,11 @@ Assembleia Legislativa de Rondonia
 
 D. 1981 7943 Assembleia Legislativa do Listado de Rondônia AUTÓGRAFO DE LEI N° 557/2017 Autoriza o Poder Executivo a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 156.429.488,00, em favor da Unidade Orçamentária: Secretaria de Estado da Agricultura - SEAGRI. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 156.429.488,00 (cento e cinquenta e seis milhões, quatrocentos e vinte e nove mil, quatrocentos e oitenta e oito reais), em favor da Unidade Orçamentária: Secretaria de Estado da Agricultura - SEAGRI, para dar cobertura orça- mentária às despesas de capital, no presente exercício.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar por excesso de arrecadação, até o montante de R$ 156.429.488,00 (cento e cinquenta e seis milhões, quatrocentos e vinte e nove mil, quatrocentos e oitenta e oito reais), em favor da Unidade Orçamentária: Secretaria de Estado da Agricultura - SEAGRI, para dar cobertura orçamentária às despesas de capital, no presente exercício.
 
-**Art. 2º.** Os recursos necessários à execução do disposto do artigo anterior decorre- rão de excesso de arrecadação, indicados no Anexo II desta Lei e no montante especifi- cado.
+**Art. 2º.** Os recursos necessários à execução do disposto do artigo anterior decorrerão de excesso de arrecadação, indicados no Anexo II desta Lei e no montante especificado.
 
-**Art. 3°.** A distribuição dos equipamentos será feita através de chamada pública, às prefeituras e entidades credenciadas nos termos da Lei Federal n° 12.188, de 11 de janei- ro de 2010.
+**Art. 3°.** A distribuição dos equipamentos será feita através de chamada pública, às prefeituras e entidades credenciadas nos termos da Lei Federal n° 12.188, de 11 de janeiro de 2010.
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 8 de março de 2017. Deputado MAURÃO DE CARVALHO Presidente - ALE/RO
 

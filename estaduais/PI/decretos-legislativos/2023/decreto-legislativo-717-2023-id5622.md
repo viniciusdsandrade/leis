@@ -25,7 +25,7 @@ DECRETO LEGISLATIVO
 
 **Art. 1º** Fica atribuído o Titulo de Cidadão Honorário Piauiense ao Reverendíssimo Senhor Tarcísio de Melo Freire, pelos relevantes serviços prestados à comunidade piauiense.
 
-**Parágrafo único.** A entrega do Titulo de Cidadão Honorário Piauiense será realizado em sessão solene da Assembleia Legislativa do Estado do Piaui. que ocorrerá em dia e hora a ser deﬁnida em consenso com o homenageado e a Mesa Diretora deste Poder.
+**Parágrafo único.** A entrega do Titulo de Cidadão Honorário Piauiense será realizado em sessão solene da Assembleia Legislativa do Estado do Piaui. que ocorrerá em dia e hora a ser definida em consenso com o homenageado e a Mesa Diretora deste Poder.
 
 **Art. 2º** Este Decreto Legislativo entra em vigor na data de sua publicação. PALÁCIO PETRÔNIO PORTELA, em Teresina (PI), 02 de maio de 2023. Dep. FRANZÉ SILVA Presidente Documento assinado eletronicamente por Francisco José Alves da Silva - RG.641761-SSP-PI, Presidente da Assembleia Legislativa, em 04/05/2023, às 13:46, conforme horário oficial de Brasília, com fundamento no Cap. III, Art. 14 do Decreto Estadual nº 18.142, de 28 de fevereiro de 2019.
 

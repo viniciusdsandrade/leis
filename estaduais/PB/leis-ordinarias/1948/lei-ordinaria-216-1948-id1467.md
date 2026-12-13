@@ -27,4 +27,4 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 38** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa - raiba, em 19 de Novembro de 1948. Hario didinolanty PRESIDENTE Jost Foreme Frentez 18 SECRETA R1 Clavinzusa buraleateti 20 SECRETÁRIO
 
-Publieada no DIÁRIO OFICIAL de 23 de no- vembro corrente. 1948. - 1ª Secretário
+Publieada no DIÁRIO OFICIAL de 23 de novembro corrente. 1948. - 1ª Secretário

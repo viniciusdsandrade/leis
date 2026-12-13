@@ -85,7 +85,7 @@ XXII - Dispositivo Médico de conformação não complexa: dispositivo médico e
 
 XXIII - Dispositivo médico crítico: dispositivo médico utilizado em procedimentos invasivos com penetração na pele e mucosas adjacentes, tecidos subepiteliais, e sistema vascular, incluindo também todos os dispositivos que estejam diretamente conectados com estes sistemas, como brocas, pontas diamantadas, pontas para ultrassom, instrumentais cirúrgicos, grampos de isolamento, dentre outros;
 
-XXIV - Dispositivo médico não crítico: dispositivo médico que entra em contato com pele íntegra ou não entra em contato com o paciente. Exemplo: equipo, cuspideira, reﬂetor, base de equipamentos periféricos;
+XXIV - Dispositivo médico não crítico: dispositivo médico que entra em contato com pele íntegra ou não entra em contato com o paciente. Exemplo: equipo, cuspideira, refletor, base de equipamentos periféricos;
 
 XXV - Dispositivo médico semicrítico: dispositivo que entra em contato com pele não íntegra ou mucosas íntegras. Exemplo: posicionadores radiográficos, arcos de isolamento, afastadores e abridores bucais, moldeiras, fotopolimerizador;
 
@@ -95,7 +95,7 @@ XXVII - Equipamento de Prótese Dentária: conjunto de equipamentos utilizados p
 
 XXVIII - Equipamento portátil de radiografia intraoral: sistema gerador de emissões controladas de radiação X, portátil, sem necessidade de conexão à rede elétrica, destinado à aquisição de imagens intraorais, não incluindo os aparelhos intraorais móveis com haste fixa (coluna);
 
-XXIX - Equipo odontológico: conjunto formado por cadeira odontológica, mesa auxiliar (acoplada ou não) com seringa tríplice e os terminais para peça de mão, e reﬂetor para atendimento odontológico;
+XXIX - Equipo odontológico: conjunto formado por cadeira odontológica, mesa auxiliar (acoplada ou não) com seringa tríplice e os terminais para peça de mão, e refletor para atendimento odontológico;
 
 XXX - Esterilização: processo de destruição de todas as formas de vida microbiana, bactérias nas formas vegetativa e esporulada, fungos e vírus, mediante a aplicação de agentes físicos e químicos, para um nível de segurança aceitável;
 
@@ -397,7 +397,7 @@ f) Instalação elétrica planejada e dimensionada para os equipamentos, de form
 
 **Parágrafo único.** As instalações hidráulicas e elétricas devem ser embutidas ou protegidas por calhas ou canaletas externas.
 
-**Art.23.** Os requisitos quanto a instalações, estrutura e ﬂuxos não previstos nesta norma devem atender os estabelecidos pela RDC Anvisa nº 50 de 21 de fevereiro de 2002 ou outra que venha a substitui-la.
+**Art.23.** Os requisitos quanto a instalações, estrutura e fluxos não previstos nesta norma devem atender os estabelecidos pela RDC Anvisa nº 50 de 21 de fevereiro de 2002 ou outra que venha a substitui-la.
 
 ##### Seção III — Estrutura de Funcionamento para serviços que prestam assistência odontológica na modalidade instraestabelecimento de Complexidade B
 
@@ -543,7 +543,7 @@ VI - suporte para fluido endovenoso; e
 
 VII - carro ou maleta para atendimento de emergência cardiorrespiratória, contendo:
 
-a) ressuscitador manual do tipo balão auto-inﬂável com reservatório e máscara;
+a) ressuscitador manual do tipo balão auto-inflável com reservatório e máscara;
 
 b) sondas para aspiração;
 
@@ -671,7 +671,7 @@ VII - DM incompatíveis com a capacidade técnico operacional do serviço.
 
 **§1º** Os objetos utilizados devem ser compatíveis com a dimensão dos DM canulados.
 
-**§2º** Quando não estiver disponível objeto compatível com a dimensão interna do DM canulado para escovação, é obrigatório realizar a limpeza automatizada em cuba ultrassônica com conector para canulados e que utilize tecnologia de ﬂuxo intermitente ou outra tecnologia compatível com a limpeza interna do DM.
+**§2º** Quando não estiver disponível objeto compatível com a dimensão interna do DM canulado para escovação, é obrigatório realizar a limpeza automatizada em cuba ultrassônica com conector para canulados e que utilize tecnologia de fluxo intermitente ou outra tecnologia compatível com a limpeza interna do DM.
 
 **Art.68.** O serviço de assistência odontológica que processa dispositivos médicos canulados deve utilizar pistola de água sob pressão para limpeza e enxágue.
 
@@ -1165,7 +1165,7 @@ II - II - Laboratório de prótese dentária independente: gestão e localizaç�
 
 **Art.158.** Todo laboratório de prótese dentária deve funcionar na presença física de um responsável técnico (RT) pelo estabelecimento.
 
-**§1º** Para os Laboratórios de Prótese Dentária, admite- se que o RT seja um Técnico em Prótese Dentária, devidamente inscrito junto ao Conselho Regional de Odontologia do seu território.
+**§1º** Para os Laboratórios de Prótese Dentária, admite-se que o RT seja um Técnico em Prótese Dentária, devidamente inscrito junto ao Conselho Regional de Odontologia do seu território.
 
 **§2º** O responsável técnico deve responder por toda e qualquer atividade realizada no laboratório de prótese dentária.
 

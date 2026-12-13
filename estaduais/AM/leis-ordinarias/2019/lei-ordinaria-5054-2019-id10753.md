@@ -45,7 +45,7 @@ VIII – auxiliar o Estado na realização de investimentos em infraestrutura e 
 
 IX – auxiliar o Estado na atividade de conservação e manutenção de seus bens;
 
-X – colaborar, apoiar e viabilizar os projetos de concessão, de parcerias público- privadas, de locação de ativos e de outros instrumentos similares podendo, para tanto, assumir obrigações ou prestar garantias;
+X – colaborar, apoiar e viabilizar os projetos de concessão, de parcerias público-privadas, de locação de ativos e de outros instrumentos similares podendo, para tanto, assumir obrigações ou prestar garantias;
 
 XI – participar de outras sociedades cujo objeto social seja compatível com suas finalidades;
 

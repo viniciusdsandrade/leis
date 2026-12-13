@@ -163,7 +163,7 @@ b) Copeira: 01 (uma);
 
 c) Auxiliar de Serviços Gerais: 01 (um)
 
-Art 17. Os candidatos aprovados em Concurso Público serão nomeados observando- se o número de vagas, conforme previsto no art. 16 desta Lei e de acordo com as disponibilidades orçamentárias e financeiras existentes na AFERR.
+Art 17. Os candidatos aprovados em Concurso Público serão nomeados observando-se o número de vagas, conforme previsto no art. 16 desta Lei e de acordo com as disponibilidades orçamentárias e financeiras existentes na AFERR.
 
 Art 18. Em havendo necessidade de alteração no Plano de Cargos e Salários para melhor desempenho das atribuições da Agência de Fomento do Estado de Roraima, a Diretoria Colegiada submeterá proposta com justificativas pertinentes à apreciação do Conselho de Administração.
 
@@ -271,7 +271,7 @@ REQUISITOS DE INVESTIDURA E ATRIBUIÇÕES GENÉRICAS DOS CARGOS DO QUADRO GERAL 
 
 TABELA HI - CARGOS DE NÍVEL MÉDIO
 
-ASSISTENTE CARGO ADMINISTRATIVO PADRÃO III NTVEL CNM REQUISITOS PARA INGRESSO Ensino Médio ESCOLARIDADE Completo Operação ou digitaçãode CURSO ESPECÍFICO computadores ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar aexecução de tarefas relacionadas com as atividades-meio e atividades- fim do órgão de lotação, incluídas as atividades que exijam datilografia ou digitação, [respeitados osregulamentos do serviço.
+ASSISTENTE CARGO ADMINISTRATIVO PADRÃO III NTVEL CNM REQUISITOS PARA INGRESSO Ensino Médio ESCOLARIDADE Completo Operação ou digitaçãode CURSO ESPECÍFICO computadores ATRIBUIÇÕES GENÉRICAS Executar, ou auxiliar aexecução de tarefas relacionadas com as atividades-meio e atividades-fim do órgão de lotação, incluídas as atividades que exijam datilografia ou digitação, [respeitados osregulamentos do serviço.
 
 Palácio Senador Hélio Campos - Praça do Centro Cívico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Oi BOBAIMA Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 Mcp I - 16/07/2004 08:26:04 Coragem de madar
 

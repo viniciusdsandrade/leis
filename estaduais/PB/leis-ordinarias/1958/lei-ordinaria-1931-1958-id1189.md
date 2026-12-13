@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. º1.931 de 29 de Dezembro de 1958 Autoriza o Governador do Esta- do a conceder auxílio ¿ turma de con - cluintes da Faculdade de Odontologia da Paraíba.
+LEI N. º1.931 de 29 de Dezembro de 1958 Autoriza o Governador do Estado a conceder auxílio ¿ turma de con - cluintes da Faculdade de Odontologia da Paraíba.
 
-O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governador do Estado autorizado a con- ceder um auxílio, na importância de @$ 30.000,00 (trinta mil cruzei - ros) à turma de concluintes de 1958 da Faculdade de Odontologia da Paraíba.
+**Art. 1º** - Fica o Governador do Estado autorizado a conceder um auxílio, na importância de @$ 30.000,00 (trinta mil cruzei - ros) à turma de concluintes de 1958 da Faculdade de Odontologia da Paraíba.
 
 **Art. 2º** - Revogam-se as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1958, 70º da Proclamação da República.
 

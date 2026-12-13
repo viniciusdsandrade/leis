@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 09 de
 
-LEI N.° 4.673 de 1985 janeiro Reestrutura os Quadros de Pesso- al das Secretarias do Tribunal de Jus tiça do Estado e da Corregedoria Ge- ral da Justiça e dá outras providên - cias.
+LEI N.° 4.673 de 1985 janeiro Reestrutura os Quadros de Pessoal das Secretarias do Tribunal de Jus tiça do Estado e da Corregedoria Geral da Justiça e dá outras providên - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Os Quadros de Pessoal das Secretarias do Tri bunal de Justiça do Estado e da Corregedoria Geral da Justiça têm sua es - trutura estabelecida de acordo com esta Lei.
 
-**Art. 29** - Classificam-se os cargos e funções da Secre- taria do Tribunal de Justica em:
+**Art. 29** - Classificam-se os cargos e funções da Secretaria do Tribunal de Justica em:
 
 I - De provimento em comissão - compreendendo os Gru - pos:
 
@@ -55,13 +55,13 @@ III - Funções Gratificadas, com denominações e va lores estabelecidos confor
 
 **Art. 59** - A Progressão Funcional dos ocupantes dos cargos de provimento efetivo, dar-se-á para o nível imediatamen te superior ao ocupado pelo funcionário, à medida em que este for completado, respectivamente, 7; 14; 21 e 28 anos de serviço públi - cO .
 
-**Art. 69** - Poderão integrar os cargos de provi - mento efetivo constantes dos Anexos III, IV, V e VIII, os servido - res que prestam serviço nas Secretarias do Tribunal de Justiça e Corregedoria Geral da Justiça, através de enquadramento, desde que comprovem o exercício nos cargos pretendidos e preencham as exigên- cias a serem estipuladas por Resolução do Tribunal de Justiça.
+**Art. 69** - Poderão integrar os cargos de provi - mento efetivo constantes dos Anexos III, IV, V e VIII, os servido - res que prestam serviço nas Secretarias do Tribunal de Justiça e Corregedoria Geral da Justiça, através de enquadramento, desde que comprovem o exercício nos cargos pretendidos e preencham as exigências a serem estipuladas por Resolução do Tribunal de Justiça.
 
-**Art. 70** - Ficam mantidas, em seus valores atu - ais as gratificações pela prestação de serviço em regime de tempo integral deferidas aos servidores da Secretaria do Tribunal de Jus- tiça.
+**Art. 70** - Ficam mantidas, em seus valores atu - ais as gratificações pela prestação de serviço em regime de tempo integral deferidas aos servidores da Secretaria do Tribunal de Justiça.
 
-Parágrafo Único - A gratificação a que se refe- re este artigo será paga, doravante, como "Vantagem Pessoal Irrea - justável", e não servirá de base para qualquer concessão ou incenti vo funcional.
+Parágrafo Único - A gratificação a que se refere este artigo será paga, doravante, como "Vantagem Pessoal Irrea - justável", e não servirá de base para qualquer concessão ou incenti vo funcional.
 
-**Art. 89** - Respeitado o disposto no artigo ante- rior, ficam revogadas quaisquer disposições normativas e regulamen- tares pertinentes à concessão de gratificação pela prestação de ser viço em regime de tempo integral a servidores da Secretaria do Tri- bunal de Justiça.
+**Art. 89** - Respeitado o disposto no artigo anterior, ficam revogadas quaisquer disposições normativas e regulamentares pertinentes à concessão de gratificação pela prestação de ser viço em regime de tempo integral a servidores da Secretaria do Tribunal de Justiça.
 
 **Art. 99** - Aos valores dos níveis de retribuição de que trata esta Lei, não se aplica o percentual de reajustamento previsto no artigo 14 da Lei n° 4.588, de 19.06.1984.
 
@@ -187,7 +187,7 @@ F-3 Secretario de Cabinete de Juiz Auxiliar da Corregedoria 2 176.000 F-З Chefe
 
 F-4 144.000 F-4 Chefe da Seção Administrativa
 
-REPRESENTAÇÃ 387.200 582.400ł 582.400 484.80łś 387.200ł 484.800 484.800 582.400 728.000 971.200 728.000 484.800 484.800 484.800 Em Cr$ 1,00 582,40îę RETRIBUIÇÃO VENCIMENTO 728.000 387.200 582.400 484.80łł 387.200 484.80łł 484.800 484.800 484.800 484.800 582.400 582.400 728.000 582.40ł 971.200 Assistente Técnico Judiciário Secretária Particular do Pre- ASSESSORRAMENTO SUPERIOR CÓDIGO TJ- DAS-102 Assessor de Câmara CATEGORIAS FUNCIONAIS Assessor Jurídico GRUPO: Direção e Assessaramento Superiores sidente
+REPRESENTAÇÃ 387.200 582.400ł 582.400 484.80łś 387.200ł 484.800 484.800 582.400 728.000 971.200 728.000 484.800 484.800 484.800 Em Cr$ 1,00 582,40îę RETRIBUIÇÃO VENCIMENTO 728.000 387.200 582.400 484.80łł 387.200 484.80łł 484.800 484.800 484.800 484.800 582.400 582.400 728.000 582.40ł 971.200 Assistente Técnico Judiciário Secretária Particular do Pre- ASSESSORRAMENTO SUPERIOR CÓDIGO TJ-DAS-102 Assessor de Câmara CATEGORIAS FUNCIONAIS Assessor Jurídico GRUPO: Direção e Assessaramento Superiores sidente
 
 Secretário do Forum de Campina Grande Secretário do Conselho Penitenciário Subsecretário do Tribunal de Justiça Coordenadoria do Serviço Criminal e Secretário do Tribunal de Justiça CÓDIGO: TJ-DAS-100
 

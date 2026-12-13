@@ -65,9 +65,9 @@ REMUNERAÇÃO DE DEPÓSITOS 13210011 A 0133 776.005,05 BANCÁRIOS - PRINCIPAL
 
 RESTITUIÇÃO DE DESPESAS DE 19220611 EXERCÍCIOS ANTERIORES - A 0133 2.024.397,20 PRINCIPAL
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 09:08, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 01/11/2018, às 09:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 3553344 e o código CRC 16A0F747.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 3553344 e o código CRC 16A0F747.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.386645/2018-69 SEI nº 3553344
 

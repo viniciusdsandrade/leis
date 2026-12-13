@@ -41,7 +41,7 @@ VIII - Os vencimentos dos cargos integrantes do Quadro do Magistério da Secreta
 
 IX - Os vencimentos e gratificações de representação dos cargos comissionados vinculados a símbolo ficam reajustados a partir de 1º de março e 1ºde Junho de acordo com a anexa Tabela IX;
 
-X - Os valores das funções gratificadas ficam reajus-tados a partir de 1º de março e 1º de junho de acordo com a anexa Tabela X;
+X - Os valores das funções gratificadas ficam reajustados a partir de 1º de março e 1º de junho de acordo com a anexa Tabela X;
 
 XI - Os valores da Gratificação de Representação atribuída ao motorista do Governador, do Vice-Governador, dos Secretários de Estado, Procurador Geral do Estado e Procurador Geral da Defensoria Pública ficam reajustados a partir de 1º de março de 1º de junho de acordo com a anexa Tabela XI;
 
@@ -57,7 +57,7 @@ I - 50% (cinqüenta por cento) a partir de 1º de março de 1992.
 
 II - 30% (trinta por cento) a partir de 1º de junho de 1992, incidente sobre o valor de março.
 
-**Art. 3º** - Fica revogada a partir de 1º de março, a Gratificação de Representação dos policiais militares, constituindo os valores devidos em fevereiro como vantagem pessoal que será incorporada e absorvida gradativamente no soldo dos policiais nos reajustes a serem conce-didos.
+**Art. 3º** - Fica revogada a partir de 1º de março, a Gratificação de Representação dos policiais militares, constituindo os valores devidos em fevereiro como vantagem pessoal que será incorporada e absorvida gradativamente no soldo dos policiais nos reajustes a serem concedidos.
 
 Parágrafo Único - A Gratificação de que trata este artigo fica incorporada em 10% (dez por cento) nos valores do soldo reajustados, a partir de 1º de junho de 1992, nos termos da anexa Tabela VI desta Lei.
 

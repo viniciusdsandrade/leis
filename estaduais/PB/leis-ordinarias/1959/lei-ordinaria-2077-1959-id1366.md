@@ -25,7 +25,7 @@ Faço s ubcr que o Poder Legislativo decreta e cu sanciono seguinte Leis
 
 Art. I!!: - É criado o rnl.lnicípio de Nova Floresta, tendo por eéde Q atual vila de Nova Flor esto, que fica elevado ~ cutcgorio de cidade.
 
-Art. 2! \_ O mun icípio orn cr iado tera 08 mesmos limites de- terminados 00 distrito de Novu Floresta. Art. )!! - Enquanto nno BC verificurem as eleições para Prc \_ feito, Vice-Prefeito e Verendores, o Pod er Exe cutivo s cr~ exercido por um Pr~ feito de livre nomeação do Governador do Estado, o qual, nl~ Ma atribuições definidas em lei, pode r á elabo rar o orçamento e expedir Decret os-Leia "nu-re- ferendum" da futurD câmara hh.l nici pal .
+Art. 2! \_ O mun icípio orn cr iado tera 08 mesmos limites determinados 00 distrito de Novu Floresta. Art. )!! - Enquanto nno BC verificurem as eleições para Prc \_ feito, Vice-Prefeito e Verendores, o Pod er Exe cutivo s cr~ exercido por um Pr~ feito de livre nomeação do Governador do Estado, o qual, nl~ Ma atribuições definidas em lei, pode r á elabo rar o orçamento e expedir Decret os-Leia "nu-re- ferendum" da futurD câmara hh.l nici pal .
 
 Art. 4! - As eleiçoee para Prefeito, Vice-Prefcito e Verend~ res, reolizor-ec-õo em dnto de8i gn od~ pelo Tribunal rtcr- ionnl Ele ito ral, de ocôrdo com 6 legislaç ão em vig or. Pnr~rafo ~nico \_ Ser~ de Bcte (7' o nwnero de Vereadores do ( munic>pio.
 

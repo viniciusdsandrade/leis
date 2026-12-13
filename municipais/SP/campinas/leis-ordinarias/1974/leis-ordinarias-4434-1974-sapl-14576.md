@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14576"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1974/14576/14576_texto_integral.pdf"
 sha256_fonte: "805edbdaf13b4bb6b6476ae4a1925f3ee86fbee7aa44d99c7737757ad144000c"
-sha256_texto: "26b9ebcbe9b579e59ecc8a3c96cbc466926b9005ac80e4af7b7804e1b050705c"
+sha256_texto: "b818f4bfbdfbb24c4aa87a3cf601457dfda503f69f02e2478e6c946eb1310f0b"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ Parágrafo 2º - Em caso de reversão, as obras realizadas no imóvel, passarão
 
 **Artigo 5º** - Ficam ratificadas as demais disposições da Lei Municipal n.º 3.189, de 30 de dezembro de 1.964.
 
-**Artigo 6º** - As despesas resultantes com a lavratura e registro da escritura de re- ratificação e doação de que trata a presente lei, correrão por conta das duas entidades mencionadas.
+**Artigo 6º** - As despesas resultantes com a lavratura e registro da escritura de re-ratificação e doação de que trata a presente lei, correrão por conta das duas entidades mencionadas.
 
 **Artigo 7º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

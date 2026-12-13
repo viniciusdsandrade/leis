@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.718 , de 25 de fevere iro de 19 93
 
-Altera dispo sitivo da Lei no 5.645 , de 28 de agosto de 1992, e dá ou- tras provid ências .
+Altera dispo sitivo da Lei no 5.645 , de 28 de agosto de 1992, e dá outras provid ências .
 
 O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguin te Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decret
 
 "Art. 10 - omiss is ••.
 
-Parág rafo Onico - A autori zação confe rida pela presen te Lei inclu i poder es para o Poder Execu tivo estipu lar fo~ mas de pagam ento e presta r garan tias, inclus ive vincu lação de suas receit as dentro dos limite s de compr ometim ento legal, podeg do, ainda , ratifi car e/ou retifi car as garan tias origin ais, bem como sub-ro gar-se nas demai s condiç ões pactua das nos contra tos referi dos no caput deste artigo ".
+Parág rafo Onico - A autori zação confe rida pela presen te Lei inclu i poder es para o Poder Execu tivo estipu lar fo~ mas de pagam ento e presta r garan tias, inclus ive vincu lação de suas receit as dentro dos limite s de compr ometim ento legal, podeg do, ainda , ratificar e/ou retificar as garan tias origin ais, bem como sub-ro gar-se nas demai s condiç ões pactua das nos contra tos referi dos no caput deste artigo ".
 
 **Art. 20** - Esta Lei entra em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
 

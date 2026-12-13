@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002518
 
-Esclarece sobre a renegociacao de di- vidas objeto da Resolucao n. 2.080, de 22.06.94.
+Esclarece sobre a renegociacao de dividas objeto da Resolucao n. 2.080, de 22.06.94.
 
-Com vistas a dirimir duvidas a respeito da materia,es- clarecemos que as propostas de repactuacao de dividas com base na Re- solucao n. 2.080, de 22.06.94, ingressadas nas instituicoes financei- ras ate 15.12.94, inclusive, podem ser normalmente processadas, inde- pendentemente da data de assinatura do respectivo acordo e contabi- lizacao dos valores renegociados.
+Com vistas a dirimir duvidas a respeito da materia,es- clarecemos que as propostas de repactuacao de dividas com base na Resolucao n. 2.080, de 22.06.94, ingressadas nas instituicoes financeiras ate 15.12.94, inclusive, podem ser normalmente processadas, independentemente da data de assinatura do respectivo acordo e contabi- lizacao dos valores renegociados.
 
 Brasilia, 15 de dezembro de 1994.
 

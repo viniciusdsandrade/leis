@@ -21,7 +21,7 @@ LEI N.º 3.380 , de 22 de Dezembro de 19 65 Altera dispositivo da Lei nº 3.205,
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - A incidência do sêlo proporcional referente às trang ações de veículos usados será à base de $ 20.000 (vinte mil cruzeiros), cobrados por verba, sôbre o valor do veículo, ficando isento do pagamento do impôsto quan do da operação da qual decorre a expedição do Certificado de propriedade de veí- culo motor, houver sido pago impôsto de vendas e consignações ou de transmissão "causa-mortis".
+**Art. 12** - A incidência do sêlo proporcional referente às trang ações de veículos usados será à base de $ 20.000 (vinte mil cruzeiros), cobrados por verba, sôbre o valor do veículo, ficando isento do pagamento do impôsto quan do da operação da qual decorre a expedição do Certificado de propriedade de veículo motor, houver sido pago impôsto de vendas e consignações ou de transmissão "causa-mortis".
 
 **Art. 28** - Ao íten 10, do art. 58, da Lei n° 3.205, de 10 de no vembro de 1964, dá-se a seguinte redação: "Art. 10 - Quando o proprietário do veículo, una vez por ano transferí-lo a qualquer título".
 

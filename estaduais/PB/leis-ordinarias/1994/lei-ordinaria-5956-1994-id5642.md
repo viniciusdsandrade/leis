@@ -19,7 +19,7 @@ LEI N. 0 5.956 , de 12 de julho de 19 94 REAJUSTA OS VENCIMENTOS DOS SERVIDORES 
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os vencimentos básicos dos cargos de provi- mento efetivo e em comissão do Quadro de Serviços Auxiliares do Mi- nistério Pllblico, nos meses de janeiro a junho de 1994, são os cons tantes do Anexo Onico desta Lei.
+**Art. 19** - Os vencimentos básicos dos cargos de provimento efetivo e em comissão do Quadro de Serviços Auxiliares do Ministério Pllblico, nos meses de janeiro a junho de 1994, são os cons tantes do Anexo Onico desta Lei.
 
 **Art. 29** - A presente Lei aplica-se aos inativos e pe~
 

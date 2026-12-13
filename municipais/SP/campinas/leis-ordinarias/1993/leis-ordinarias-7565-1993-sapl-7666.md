@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ALTERA A LEI 6426."
 fonte: "https://sapl.campinas.sp.leg.br/norma/7666"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7666/7666_texto_integral.pdf"
 sha256_fonte: "9382dd4cd36b686bb2b961005a963f2f955befbad0c5a418ca5ed1ab409d8c02"
-sha256_texto: "3f944e3712c23ce87eee395f2c2b390e1aea0e680abcd8b7f93614d3539c96b5"
+sha256_texto: "ce7081e358ddfbd57703951277828e568b573956c7b80524a0809a31f7a4ddc6"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,31 +25,31 @@ ALTERA E ACRESCENTA DISPOSITIVOS NA LEI N° 6.426, DE 12 DE ABRIL DE 1991, QUE �
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Os dispositivos adiante enumerados da Lei nº 6.426, de 12 de abril de 1991, passam a vigor com as seguintes alterações:
+**Artigo 1º** - Os dispositivos adiante enumerados da Lei nº 6.426, de 12 de abril de 1991, passam a vigor com as seguintes alterações:
 
-I ­ O artigo 3º fica acrescido de mais um parágrafo, renumerando seu parágrafo único. “Artigo 3º­ .....................
+I - O artigo 3º fica acrescido de mais um parágrafo, renumerando seu parágrafo único. “Artigo 3º- .....................
 
-**§ 1º** ­ ..............................
+**§ 1º** - ..............................
 
-**§ 2º** ­ No caso de vacância, fica suspenso o seguimento até a eleição e identificação de seus membros, reduzindo o “quorum”. “
+**§ 2º** - No caso de vacância, fica suspenso o seguimento até a eleição e identificação de seus membros, reduzindo o “quorum”. “
 
-II ­ Fica acrescido na Lei nº 6.426/91, mais um artigo, que será o 6º, renumerando­ se os demais, com a seguinte redação:
+II - Fica acrescido na Lei nº 6.426/91, mais um artigo, que será o 6º, renumerando-se os demais, com a seguinte redação:
 
-“Artigo 6º ­ Se ocorrer a perda do mandato de um dos conselheiros titulares do C.M.D.U. e não houver suplente em condições legais de ocupar o cargo vago, a Diretoria promoverá o processo de sucessão dos membros do respectivo
+“Artigo 6º - Se ocorrer a perda do mandato de um dos conselheiros titulares do C.M.D.U. e não houver suplente em condições legais de ocupar o cargo vago, a Diretoria promoverá o processo de sucessão dos membros do respectivo
 
 segmento, nos termos do parágrafo único do artigo 3°, assim como nos termos do artigo 12 e 13 desta lei.
 
-**Parágrafo único** ­ o tempo de mandato dos novos conselheiros terão caráter complementar aos dos membros substituídos”.
+**Parágrafo único** - o tempo de mandato dos novos conselheiros terão caráter complementar aos dos membros substituídos”.
 
-III ­ O artigo 11 da Lei nº 6.426/91, passa a vigorar com a seguinte redação: “Artigo 11 – A Diretoria do C.M.D.U. mandará publicar no Diário Oficial do Município o Edital para cadastramento das entidades representativas de cada um dos segmentos específicos no artigo 2º desta lei, dando ampla divulgação pelos veículos de comunicação local”.
+III - O artigo 11 da Lei nº 6.426/91, passa a vigorar com a seguinte redação: “Artigo 11 – A Diretoria do C.M.D.U. mandará publicar no Diário Oficial do Município o Edital para cadastramento das entidades representativas de cada um dos segmentos específicos no artigo 2º desta lei, dando ampla divulgação pelos veículos de comunicação local”.
 
-IV ­ O “caput” do artigo 12, da Lei nº 6.426/91, passa a vigorar com a seguinte redação: “Artigo 12 – A Diretoria do C.M.D.U. mandará publicar o Edital para a eleição de representantes, convocando as Assembléias de cada um dos segmentos especificados no artigo 2º da presente lei”.
+IV - O “caput” do artigo 12, da Lei nº 6.426/91, passa a vigorar com a seguinte redação: “Artigo 12 – A Diretoria do C.M.D.U. mandará publicar o Edital para a eleição de representantes, convocando as Assembléias de cada um dos segmentos especificados no artigo 2º da presente lei”.
 
-V ­ O artigo 14, da Lei nº 6.426/91 passa a vigorar com a seguinte redação: “Artigo 14 ­ A eleição e posse da Diretoria do C.M.D.U., inclusive o tempo do seu mandato, serão definidos no Regimento Interno”.
+V - O artigo 14, da Lei nº 6.426/91 passa a vigorar com a seguinte redação: “Artigo 14 - A eleição e posse da Diretoria do C.M.D.U., inclusive o tempo do seu mandato, serão definidos no Regimento Interno”.
 
-VI ­ O artigo 15, da lei nº 6.426/91, passa a viger com a seguinte redação: “Artigo 15 ­ O C.M.D.U., analisará e emitirá parecer sobre projetos da lei, num prazo máximo de 30 (trinta) dias, contados a partir da data de sua publicação no Diário Oficial do Município”.
+VI - O artigo 15, da lei nº 6.426/91, passa a viger com a seguinte redação: “Artigo 15 - O C.M.D.U., analisará e emitirá parecer sobre projetos da lei, num prazo máximo de 30 (trinta) dias, contados a partir da data de sua publicação no Diário Oficial do Município”.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 19 de julho de 1993
 

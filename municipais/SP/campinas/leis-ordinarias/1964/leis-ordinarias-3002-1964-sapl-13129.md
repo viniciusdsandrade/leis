@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 208/63 PROCESSO 175
 fonte: "https://sapl.campinas.sp.leg.br/norma/13129"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13129/13129_texto_integral.pdf"
 sha256_fonte: "e63822d8a59dfe629c4fd6c172d845c86f496c70a5bea40b4b403914507d898a"
-sha256_texto: "efc17638e9caa614c80c9d4c05d2cbf95fa2d457bb84ac8d9879796bbbe59166"
+sha256_texto: "49f965829c212ca8741c25d7ae60472c2c780f860c0882ff99d89fa852101c89"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE HILÁRIO VANUCCI A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-**Artigo 1°** ­ Fica denominada HILÁRIO VANUCCI, a Rua 3 do Jardim Miranda, que tem início na Rua 14 e término na Rua 6 do mesmo loteamento.
+**Artigo 1°** - Fica denominada HILÁRIO VANUCCI, a Rua 3 do Jardim Miranda, que tem início na Rua 14 e término na Rua 6 do mesmo loteamento.
 
-**Artigo 2°** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2°** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 3 de janeiro de 1964.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 3 de janeiro
 
 LUIZ G. DA SILVA LEITE. Respondendo pelo cargo de Diretor do Departamento do Expediente.
 
-Números de Toques ­ 687
+Números de Toques - 687
 

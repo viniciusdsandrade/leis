@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 56
 
-LEI N. 1.568, de 29 de outubro Eleva a subvenção da Maternidade Elpidio de Al- meida, de Campina Grande.
+LEI N. 1.568, de 29 de outubro Eleva a subvenção da Maternidade Elpidio de Almeida, de Campina Grande.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica clevada para $) 240.000,00 (du- zentos e quarenta mil cruzeiros) anuais, a subvenção da Mater nidade Elpídio de Almoida, de Campina Grande, concedida pela
+**Art. 18** - Fica clevada para $) 240.000,00 (duzentos e quarenta mil cruzeiros) anuais, a subvenção da Mater nidade Elpídio de Almoida, de Campina Grande, concedida pela
 
 Lei n° 700, de 28 de dezembro de 1951.
 
-**Art. 20** - A presente Lei entrará em vigor a partir de 18 de janeiro de 1957, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Possoa, 29 de outubro de 1956, 688 da Proclamação da Re- pública. Bacar da staliął
+**Art. 20** - A presente Lei entrará em vigor a partir de 18 de janeiro de 1957, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Possoa, 29 de outubro de 1956, 688 da Proclamação da República. Bacar da staliął

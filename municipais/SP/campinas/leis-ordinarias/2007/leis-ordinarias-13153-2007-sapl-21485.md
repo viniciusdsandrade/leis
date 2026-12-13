@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/21485"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21485/21485_texto_integral.pdf"
 sha256_fonte: "b174c7976fc711ee4c8ebb3a47f7c85472c24845cd63e889b997345d3e3ff6a9"
-sha256_texto: "5ce4e36dc10e65cd9eb7bb648700b2c7d274a332e0bea89f68f93b97af21ce44"
+sha256_texto: "219ab91b49069d3d1a59ca83796e16f3d97f3a0a615e8dd81ef747ac247b3424"
 baixado_em: "2026-10-22"
 ---
 
@@ -185,7 +185,7 @@ IV - a concessão de bens públicos associada à realização de obra pública o
 
 **§ 2º** - Não serão firmados contratos com prazo superior a 35 (trinta e cinco) anos, inseridos neste prazo as prorrogações de que trata o parágrafo anterior.
 
-**Art. 15** - A contraprestação do parceiro privado, caso necessária à viabilidade econômico- financeira do projeto, pode ser composta por:
+**Art. 15** - A contraprestação do parceiro privado, caso necessária à viabilidade econômico-financeira do projeto, pode ser composta por:
 
 I - tarifa ou outra forma de remuneração paga pelo usuário;
 

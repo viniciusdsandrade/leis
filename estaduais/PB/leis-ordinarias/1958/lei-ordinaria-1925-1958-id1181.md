@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 1.925, de 29 de Dezembro de 1958 Reconhece de utilidade pública a "Associação de Proteção a Maternidade e à Infância", de São Jose de Piranhas.
 
-O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Leis
+O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Leis
 
 **Art. 1º** - Fica reconhecida de utilidade pública a " Associação de Proteção à Maternidade e à Infância", de São José de Piranhas, no municí - pio do mesmo nome.
 

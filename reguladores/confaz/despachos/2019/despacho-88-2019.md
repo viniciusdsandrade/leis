@@ -67,7 +67,7 @@ Processo SEI nº 12004.101209/2019-57
 
 2\. Identificação do fabricante/importador do MFE-CFe
 
-2.1. Fabricante ou Importador: ­­­­GERTEC
+2.1. Fabricante ou Importador: ----GERTEC
 
 2.2. Razão social: GERTEC BRASIL LTDA
 

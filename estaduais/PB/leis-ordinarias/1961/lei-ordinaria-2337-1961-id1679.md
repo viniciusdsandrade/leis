@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA LEl N. 2.337 de 23 de Setembro de 19 61 Reconhece de utilidade pública e autoriza o Govêrno do Estado a conce der subvenção ao Instituto de Assistên cia à Infância e a Materidade "Anésia cidade de Ibiara. Jacobino' • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública o Insti- tuto de Assistência à Infância e à Maternidade "Anésia Jacobi no", da cidade de Ibiara.
+**Art. 19** - Fica reconhecida de utilidade pública o Instituto de Assistência à Infância e à Maternidade "Anésia Jacobi no", da cidade de Ibiara.
 
 **Art. 2º** - Fica o Govêrno do Estado autorizado a conceder à entidade referida no artigo 1½, uma subvenção anual de (û... 120,000,00 (cento e vinte mil cruzeiros), pagável em presta - ções mensais.
 

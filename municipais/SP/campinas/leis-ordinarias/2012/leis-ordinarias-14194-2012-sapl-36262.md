@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES PAU
 fonte: "https://sapl.campinas.sp.leg.br/norma/36262"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36262/36262_texto_integral.pdf"
 sha256_fonte: "b6cba5aece5ec11fe2549764232b9a0df9310f3ff33fd8385cabc5e0dd06cb0c"
-sha256_texto: "05e412f37618117cc6c842ab4ea8664ad6ae47b628f907cf19a9051dd603f29c"
+sha256_texto: "6dc0d07fece6e027b0ef56de5b3f3c40aaba3c4bfd6ac579f602b350b35939c4"
 baixado_em: "2026-10-21"
 ---
 
@@ -37,9 +37,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 “Art. 3º - Os proprietários de bares, padarias, confeitarias, lanchonetes, pastelarias e outros similares que comercializam alimentos ou bebidas para consumo imediato, assim como empresas que prestam serviços à população de Campinas poderão colocar lixeira na área da calçada em frente ao estabelecimento, com direito à publicidade.”
 
-**Art. 4º** - O Executivo Municipal através de Edital, publicará a padronização dessas lixeiras nas cores e formatos tecnicamente especiﬁcados”.
+**Art. 4º** - O Executivo Municipal através de Edital, publicará a padronização dessas lixeiras nas cores e formatos tecnicamente especificados”.
 
-**Art. 5º** - Os atuais arts. 3º e 4º da Lei nº 13.407/08, ﬁcam renumerados para 5º e 6º, respectivamente.
+**Art. 5º** - Os atuais arts. 3º e 4º da Lei nº 13.407/08, ficam renumerados para 5º e 6º, respectivamente.
 
 **Art. 6º** - Esta Lei entrará em vigor 30 (trinta) dias após a data de sua publicação, revogadas as disposições em contrário.
 

@@ -33,9 +33,9 @@ I TI - Ao Sul. com o Munic!plo de Umbuzeiro , pelo
 
 Paralba at~ encontrar na margem direita a foz do Hja~ho da Cruz ,de - pois com o Distrito de A I ~antil, aL6 encontrar na margem direj ta do Rio Paraiba em Loango, o Riacho Grande, por este até encontr a r wn seu af luenL e . por este um pont i lhjo na DR-I04, por esta ati uma Ponte so bre o Riacho Grande. por este at~ o encont ro com o Riacho do s Ca nud os , dai com o Distrjto de Rjacho d e Santo Antonio , pejo Riacho Canudos at~ enco n trar a estrada de Dam~sio a Estiva .
 
-TV - A Oeste : com o Municlpio de Boqucir~o , iniciando no Riacho dos Canudos pe l a estrada que vai de Dam~sio a Estiva , at~ en- contrar a estrada de Tanques ao Gonçalo , a Boquci rjo , por este até sua foz na margem di r eiLa do Rio Par~{bD, deste por uma li nh a imagi - n~rja at~ o Pico da Se rra do Caturit~.
+TV - A Oeste : com o Municlpio de Boqucir~o , iniciando no Riacho dos Canudos pe l a estrada que vai de Dam~sio a Estiva , at~ encontrar a estrada de Tanques ao Gonçalo , a Boquci rjo , por este até sua foz na margem di r eiLa do Rio Par~{bD, deste por uma li nh a imagi - n~rja at~ o Pico da Se rra do Caturit~.
 
-**Art. 2** 9 - O Munl clplo de Barra de Santana f ica In- tegrado a Boquelrio.
+**Art. 2** 9 - O Munl clplo de Barra de Santana f ica Integrado a Boquelrio.
 
 Art . 3 2 - A instalaçio do Município dar - sc-~ em lº de Jan ei ro , com a posse elo Pr'efel.to , Vi ce-Prefci to e Vereadores , c 'l e i tos em pleito di relo e s imu lt~noo com os demais munic i pios do Pais .
 

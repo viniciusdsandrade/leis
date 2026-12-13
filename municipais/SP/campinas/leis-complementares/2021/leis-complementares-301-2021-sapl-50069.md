@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50069"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50069/50069_texto_integral.pdf"
 sha256_fonte: "bb6e526e6b25ae73d3eb58e62685b38c23a185fe1b3d2443f5fcc881aa31d5db"
-sha256_texto: "56a5edd7c4b99acffe2ebc23b017ebc00dc7bb1a4f58e79677d14532c29fa08e"
+sha256_texto: "d31627fd4db73d4afa92ef2d217c4dad4bc990d551e4251dd6932fcf12ba923d"
 baixado_em: "2026-10-21"
 ---
 
@@ -209,7 +209,7 @@ I - responder pela direção da secretaria nos períodos de tempo em que esta lh
 
 II - substituir o secretário municipal durante suas ausências e seus impedimentos;
 
-III - auxiliar e assistir o secretário no desempenho de todas as atribuições inerentes ao cargo político- administrativo;
+III - auxiliar e assistir o secretário no desempenho de todas as atribuições inerentes ao cargo político-administrativo;
 
 IV - assessorar o secretário municipal na elaboração de planos, programas e projetos relacionados às ações estratégicas de governo;
 
@@ -285,7 +285,7 @@ II - auxiliar o diretor na elaboração e execução das políticas públicas de
 
 III - avaliar sistematicamente os resultados para subsidiar o diretor na definição de políticas públicas da gestão;
 
-IV - auxiliar o diretor no alcance das metas previstas no Plano de Governo e na responsabilidade orçamentário- financeira;
+IV - auxiliar o diretor no alcance das metas previstas no Plano de Governo e na responsabilidade orçamentário-financeira;
 
 V - manter atualizado o fluxo processual em trâmite na unidade sob sua responsabilidade para assegurar o bom andamento dos trabalhos de sua área de atuação;
 
@@ -297,7 +297,7 @@ VII - executar outras tarefas correlatas ao gerenciamento dos trabalhos da secre
 
 5. ASSESSOR SUPERIOR I
 
-5.1. Descrição do cargo: Cargo de livre nomeação e exoneração, de provimento em comissão, que assessora diretamente o prefeito, o secretário municipal e/ou o secretário adjunto em questões de natureza político- administrativa, verifica previamente todos os atos administrativos praticados pelo prefeito e/ou secretário quanto à legalidade e/ou conveniência e oportunidade em relação às metas definidas no Plano de Governo e revisa todos os atos administrativos submetidos à apreciação dos agentes políticos ou superiores hierárquicos antes de sua formalização, além de:
+5.1. Descrição do cargo: Cargo de livre nomeação e exoneração, de provimento em comissão, que assessora diretamente o prefeito, o secretário municipal e/ou o secretário adjunto em questões de natureza político-administrativa, verifica previamente todos os atos administrativos praticados pelo prefeito e/ou secretário quanto à legalidade e/ou conveniência e oportunidade em relação às metas definidas no Plano de Governo e revisa todos os atos administrativos submetidos à apreciação dos agentes políticos ou superiores hierárquicos antes de sua formalização, além de:
 
 I - assessorar diretamente o secretário e/ou secretário adjunto na elaboração de políticas públicas de sua área de competência;
 

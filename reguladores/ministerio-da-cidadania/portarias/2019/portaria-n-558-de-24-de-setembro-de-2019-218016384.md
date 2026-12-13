@@ -779,7 +779,7 @@ Valor Aprovado: R$ 218.777,63
 
 Prazo de Captação: 25/09/2019 à 31/12/2019
 
-Resumo do Projeto: Gran Finale - Festival Nacional de Corais Infantis e Jovens, é um evento musical, que ocorre a 13 edições anuais, no qual reúnem-se mais de 400 crianças e jovens de corais do todo Brasil, pré- selecionados, que se integram para formar dois grandes coros com repertório único para um concerto o GRAN FINALE, regido por um competente e tarimbado maestro convidado de renome nacional ou internacional. O Festival atende também crianças e jovens de baixa renda, sendo um projeto de inclusão social através da cultura.O Festival conta com um workshop para instrumentalizar e reciclar os conhecimentos dos regentes inscritos com a abordagem de novos temas e também a observação dos ensaios. fotos e videos www.granfinalefestival.com.br
+Resumo do Projeto: Gran Finale - Festival Nacional de Corais Infantis e Jovens, é um evento musical, que ocorre a 13 edições anuais, no qual reúnem-se mais de 400 crianças e jovens de corais do todo Brasil, pré-selecionados, que se integram para formar dois grandes coros com repertório único para um concerto o GRAN FINALE, regido por um competente e tarimbado maestro convidado de renome nacional ou internacional. O Festival atende também crianças e jovens de baixa renda, sendo um projeto de inclusão social através da cultura.O Festival conta com um workshop para instrumentalizar e reciclar os conhecimentos dos regentes inscritos com a abordagem de novos temas e também a observação dos ensaios. fotos e videos www.granfinalefestival.com.br
 
 192495 - Ritmos do Coração
 

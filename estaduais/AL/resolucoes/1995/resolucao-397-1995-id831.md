@@ -21,6 +21,6 @@ CONCEDE A MEDALHA DE MERITO "TAVARES BASTOS" A SERGIO ROCHA CAVALCANTE JU CA, CU
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Pode Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Fica concedida a MEDALHA DE MERITO "TAVARES BAS- TOS" a SERGIO ROCHA CAVALCANTE JUCA, em reconhecimento ao trabalhc desenvolvido pelo agraciado, frente ao Juizado da Infância e da Ju- ventude de Alagoas.
+**Art. 1º** - Fica concedida a MEDALHA DE MERITO "TAVARES BASTOS" a SERGIO ROCHA CAVALCANTE JUCA, em reconhecimento ao trabalhc desenvolvido pelo agraciado, frente ao Juizado da Infância e da Juventude de Alagoas.
 
-**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 14 de novembro de 1995. LBUCUZROUE ANTONIO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, \* de novembro de 1995. Diretor-Geral
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 14 de novembro de 1995. LBUCUZROUE ANTONIO Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, \* de novembro de 1995. Diretor-Geral

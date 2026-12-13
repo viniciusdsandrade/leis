@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002796
 
-Divulga alteracoes no Regula- mento sobre Contrato de Cambio e Classificacao de Operacoes e no Regulamento do Mercado de Cambio de Taxas Flutuantes.
+Divulga alteracoes no Regulamento sobre Contrato de Cambio e Classificacao de Operacoes e no Regulamento do Mercado de Cambio de Taxas Flutuantes.
 
 Levamos ao conhecimento dos interessados que, tendo em vista o disposto na Circular no 2.816, de 15.04.98, e com base no art. 4o da Circular no 2.231, de 25.09.92, e da Circular no 1.936, de 15.04.91, estamos promovendo:
 
-I - no titulo 14, secao XIV do Regulamento sobre Con- trato de Cambio e Classificacao de Operacoes, que constitui o capitu- lo 1 da Consolidacao das Normas Cambiais - CNC:
+I - no titulo 14, secao XIV do Regulamento sobre Contrato de Cambio e Classificacao de Operacoes, que constitui o capitulo 1 da Consolidacao das Normas Cambiais - CNC:
 
 a) inclusao do codigo de natureza de operacao 45591 - SERVICOS DIVERSOS - FRANQUIAS;
 
@@ -32,7 +32,7 @@ II - no titulo 13, secao V do Regulamento do Mercado de Cambio de Taxas Flutuant
 
 2. Encontram-se anexas as folhas necessarias a atualiza- cao dos referidos Regulamentos.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 23 de abril de 1998.
 
@@ -54,27 +54,27 @@ SERVICOS TECNICOS ESPECIALI- 3/Inclui os servicos com- ZADOS 2/ plementares e/ou
 
 ALUGUEL DE EQUIPAMENTOS 4/ 45010 5/Inclui video tapes para exibicao em cinemas e/ou ALUGUEL DE FILMES CINEMATO- divulgacao por ra- GRAFICOS 45034 dio/televisao.
 
-ALUGUEL DE FITAS E DISCOS 6/Registra assinaturas de GRAVADOS 5/ 45058 jornais e revistas, reali- zadas por pessoas fisicas ALUGUEL DE IMOVEIS 45072 ou juridicas, bem como aquelas efetuadas por em- ASSINATURA DE JORNAIS, RE- presa do ramo livreiro VISTAS, ETC. 6/ 45096 inclusive na qualidade de intermediadora. AQUISICAO DE MEDICAMENTOS NO EXTERIOR 7/ 45106 7/Refere-se a remessas e aquisicoes destinadas a BANCARIOS 8/ 45405 compra no exterior, para tratamento no Pais, de COMISSOES CONTRATUAIS 9/ medicamento de origem e -comissoes de agentes 45209 procedencia estrangeira -outras 45223 inexistente no mercado nacional, desde que nao COMUNICACOES 10/ 45182 destinado a revenda.
+ALUGUEL DE FITAS E DISCOS 6/Registra assinaturas de GRAVADOS 5/ 45058 jornais e revistas, realizadas por pessoas fisicas ALUGUEL DE IMOVEIS 45072 ou juridicas, bem como aquelas efetuadas por em- ASSINATURA DE JORNAIS, RE- presa do ramo livreiro VISTAS, ETC. 6/ 45096 inclusive na qualidade de intermediadora. AQUISICAO DE MEDICAMENTOS NO EXTERIOR 7/ 45106 7/Refere-se a remessas e aquisicoes destinadas a BANCARIOS 8/ 45405 compra no exterior, para tratamento no Pais, de COMISSOES CONTRATUAIS 9/ medicamento de origem e -comissoes de agentes 45209 procedencia estrangeira -outras 45223 inexistente no mercado nacional, desde que nao COMUNICACOES 10/ 45182 destinado a revenda.
 
-CONGRESSOS 11/ 45319 8/Inclui as recei- tas/despesas relativas a CORRETAGENS 12/ 45261 comissoes sobre a negocia- cao de cartas de credito, CURSOS 13/ 45326 despesas de portes e ta- xas, etc. DIREITOS AUTORAIS 45443 Nao inclui juros nem co- missoes sobre operacoes de HONORARIOS emprestimos e financiamen- -membros de conselhos con- tos com banqueiros, que sultivos e/ou administrati- devem ser classificadas na vos 45522 secao XI. - profissionais liberais 45539 9/Registra o valor das LUCROS E PERDAS EM TRANSA- comissoes contratuais COES MERCANTIS COM O EXTE- pela prestacao de servi- RIOR 14/ 45601 cos. Nao abrange comis- soes sobre operacoes de MARCAS E PATENTES - REGISTRO emprestimos ou finan- - DEPOSITO OU MANUTENCAO 45821 ciamentos, que devem ser classificadas na secao XI. OPERACOES EM BOLSAS DE MER- CADORIAS NO EXTERIOR 10/Restrito ao registro da - margem de garantia 15/ 45742 liquidacao, com o exte- - corretagens, comissoes e rior, de contas de cor- despesas 16/ 45759 reios, telegrafos, telex, - lucros realizados 45766 telefones e radios. Nao - prejuizos realizados 45773 inclui as transferencias referentes a lucros apura- OPERACOES DE "HEDGE" dos por empresas que ex- - mediante opcoes - resul- plorem esses servicos, que tados 45728 devem ser lancados na se- - mediante "swaps" - resul- cao XII, bem como os pa- tados 45780 gamentos efetuados a com- - margem de garantia - co- panhias de transporte de missoes, premios e outras correspondencias que devem transferencias correlatas ser registrados na secao de e para o exterior 45807 VIII.
+CONGRESSOS 11/ 45319 8/Inclui as recei- tas/despesas relativas a CORRETAGENS 12/ 45261 comissoes sobre a negocia- cao de cartas de credito, CURSOS 13/ 45326 despesas de portes e taxas, etc. DIREITOS AUTORAIS 45443 Nao inclui juros nem co- missoes sobre operacoes de HONORARIOS emprestimos e financiamen- -membros de conselhos contos com banqueiros, que sultivos e/ou administrati- devem ser classificadas na vos 45522 secao XI. - profissionais liberais 45539 9/Registra o valor das LUCROS E PERDAS EM TRANSA- comissoes contratuais COES MERCANTIS COM O EXTE- pela prestacao de servi- RIOR 14/ 45601 cos. Nao abrange comis- soes sobre operacoes de MARCAS E PATENTES - REGISTRO emprestimos ou finan- - DEPOSITO OU MANUTENCAO 45821 ciamentos, que devem ser classificadas na secao XI. OPERACOES EM BOLSAS DE MERCADORIAS NO EXTERIOR 10/Restrito ao registro da - margem de garantia 15/ 45742 liquidacao, com o exte- - corretagens, comissoes e rior, de contas de cor- despesas 16/ 45759 reios, telegrafos, telex, - lucros realizados 45766 telefones e radios. Nao - prejuizos realizados 45773 inclui as transferencias referentes a lucros apura- OPERACOES DE "HEDGE" dos por empresas que ex- - mediante opcoes - resul- plorem esses servicos, que tados 45728 devem ser lancados na se- - mediante "swaps" - resul- cao XII, bem como os pa- tados 45780 gamentos efetuados a com- - margem de garantia - co- panhias de transporte de missoes, premios e outras correspondencias que devem transferencias correlatas ser registrados na secao de e para o exterior 45807 VIII.
 
-OUTROS SERVICOS LIGADOS AS 11/Para registro das TRANSACOES MERCANTIS COM transferencias relativas a O EXTERIOR 17/ 45797 taxas de inscricao em sim- posios, congressos, mesas PARTICIPACOES EM FEIRAS 18/ redondas, seminarios, con- - no exterior 45979 claves e assemelhados, - no Pais 45986 bem como cursos por cor- respondencia, custeadas PUBLICIDADE 18/ 45883 pelos cofres publicos.
+OUTROS SERVICOS LIGADOS AS 11/Para registro das TRANSACOES MERCANTIS COM transferencias relativas a O EXTERIOR 17/ 45797 taxas de inscricao em sim- posios, congressos, mesas PARTICIPACOES EM FEIRAS 18/ redondas, seminarios, con- - no exterior 45979 claves e assemelhados, - no Pais 45986 bem como cursos por correspondencia, custeadas PUBLICIDADE 18/ 45883 pelos cofres publicos.
 
 REMUNERACOES POR COMPETICOES 12/Nao inclui corretagens OU EXIBICOES 19/ 45890 referentes a operacoes em bolsas de mercadorias no SERVICOS DE INFORMACAO DE exterior (operacoes de IMPRENSA E FINANCEIRA 45900 "hedge").
 
-VENCIMENTOS E ORDENADOS PES- 13/Registra as transferen- SOAIS 19/ 45955 cias para pagamento de taxas escolares e outras despesas cobradas por ins- tituicoes de ensino do exterior, tais como: alo- jamento, alimentacao, for- necimento de livros, quando custeadas pelos cofres publicos.
+VENCIMENTOS E ORDENADOS PES- 13/Registra as transferen- SOAIS 19/ 45955 cias para pagamento de taxas escolares e outras despesas cobradas por instituicoes de ensino do exterior, tais como: alojamento, alimentacao, fornecimento de livros, quando custeadas pelos cofres publicos.
 
-14/Inclui as transferen- cias relativas a ajustes de precos, diferencas de peso, tipo ou qualidade, bem como o resultado de transacoes com mercadorias no exterior nao naciona- lizadas no Brasil e des- tinadas a outro pais.
+14/Inclui as transferencias relativas a ajustes de precos, diferencas de peso, tipo ou qualidade, bem como o resultado de transacoes com mercadorias no exterior nao naciona- lizadas no Brasil e destinadas a outro pais.
 
 15/Inclui deposito inicial para abertura de conta junto a corretores.
 
-16/Abrange juros vincula- dos a operacoes de "hed- ge".
+16/Abrange juros vinculados a operacoes de "hedge".
 
-17/Inclui as transferen- cias relativas a servicos diretamente ligados as transacoes mercantis, tais como armazenagem, arbitra- gem, peritagem, inspecao e fiscalizacao de mercado- rias, participacao em con- correncia internacional (inclusive aquisicao de edital).
+17/Inclui as transferencias relativas a servicos diretamente ligados as transacoes mercantis, tais como armazenagem, arbitragem, peritagem, inspecao e fiscalizacao de mercadorias, participacao em concorrencia internacional (inclusive aquisicao de edital).
 
-18/Inclui as transferen- cias relativas a aluguel de espaco, montagem de "stands", recepcao, etc., quando vinculadas ao co- mercio exterior.
+18/Inclui as transferencias relativas a aluguel de espaco, montagem de "stands", recepcao, etc., quando vinculadas ao comercio exterior.
 
-19/Quando pagos pelos co- fres publicos, diretamente ao beneficiario no exterior
+19/Quando pagos pelos cofres publicos, diretamente ao beneficiario no exterior
 
 CONSOLIDACAO DAS NORMAS CAMBIAIS CAPITULO: Mercado de Cambio de Taxas Flutuantes - 2 TITULO : Outras Transferencias - 13
 
@@ -84,6 +84,6 @@ V - SERVICOS TECNICOS PROFISSIONAIS
 
 ...
 
-25. Tem curso no Mercado de Cambio de Taxas Livres, as transferen- cias vinculadas a operacoes comerciais, na forma prevista no capitu- lo 3 da CNC, e aquelas transferencias relativas a servicos tecni- cos registrados no Banco Central do Brasil.
+25. Tem curso no Mercado de Cambio de Taxas Livres, as transferencias vinculadas a operacoes comerciais, na forma prevista no capitulo 3 da CNC, e aquelas transferencias relativas a servicos tecnicos registrados no Banco Central do Brasil.
 
 ...

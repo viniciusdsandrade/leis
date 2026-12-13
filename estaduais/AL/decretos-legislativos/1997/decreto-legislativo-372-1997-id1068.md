@@ -21,6 +21,6 @@ DECRETO LEGISLATIVO N: 372 de 07 de fevereiro de 19 97. APROVA AS CONTAS DO TRIB
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 1º** - Ficam Aprovadas as Contas do Tribunal de Contas do Es- tado de Alagoas relativas ao Exercício de 1995.
+**Art. 1º** - Ficam Aprovadas as Contas do Tribunal de Contas do Estado de Alagoas relativas ao Exercício de 1995.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 25 de fevereiro de 1997. JOÃO NETO Présidente DE PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO ALAGOAS, em Maceió, 25 de fevereiro de 1997. boneteira . JOSIRLENE SOARES PEREIRA Diretora-Geral

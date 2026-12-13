@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.487 , de 15 de outubro de 19 91
 
-Reconhece de Utilidade Pública a As- sociação Atlética Recreativa Espi- nhares de Patos - AAREP - Patos-PB.
+Reconhece de Utilidade Pública a Associação Atlética Recreativa Espi- nhares de Patos - AAREP - Patos-PB.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

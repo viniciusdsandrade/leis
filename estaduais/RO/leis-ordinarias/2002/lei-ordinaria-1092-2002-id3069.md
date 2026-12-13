@@ -77,7 +77,7 @@ IV - prazo: até dez anos, acrescidos ao prazo final da operação, estabelecend
 
 § 3o As operações originariamente contratadas ao amparo dos Fundos FIDER e FUNDAGRI que se enquadrarem no disposto neste artigo e tenham sido recompostas com recursos de outras fontes dos agen tes financeiros poderão ser renegociadas com base nesta Lei, a critério dos bancos operadores.
 
-§ 4o Os saldos devedores das operações de que trata o parágrafo anterior, para efeito de reversão aos Fundos FIDER e FUNDAGRI, serão atualizados, a partir da data da exclusão dos financiamentos das contas dos Fundos, com encargos financeiros não superiores à TJLP e sem imputar encargos por inadim- plemento e honorários de advogados.
+§ 4o Os saldos devedores das operações de que trata o parágrafo anterior, para efeito de reversão aos Fundos FIDER e FUNDAGRI, serão atualizados, a partir da data da exclusão dos financiamentos das contas dos Fundos, com encargos financeiros não superiores à TJLP e sem imputar encargos por inadimplemento e honorários de advogados.
 
 § 5o O disposto neste artigo não se aplica às operações em que tenham sido constatados desvios de recursos.
 
@@ -85,7 +85,7 @@ IV - prazo: até dez anos, acrescidos ao prazo final da operação, estabelecend
 
 **Art. 4o** Ficam os bancos administradores do Fundo FUNDAGRI, se do interesse dos mutuários de financiamentos amparados por recursos do Fundo e alternativamente às condições estabelecidas no artigo anterior, autorizados a renegociar as operações de crédito rural nos termos da Resolução n° 2.471, de 26 de fevereiro de 1998, do Conselho Monetário Nacional, e suas alterações posteriores.
 
-**Parágrafo único.** Nas renegociações de que trata este artigo, os bancos administradores poderão fi nanciar, com recursos do FUNDAGRI, a aquisição de Certificado do Tesouro Nacional - CTN, adotando paraessa operação o prazo máximo de cinco anos, com encargos de que trata o artigo Io.
+**Parágrafo único.** Nas renegociações de que trata este artigo, os bancos administradores poderão financiar, com recursos do FUNDAGRI, a aquisição de Certificado do Tesouro Nacional - CTN, adotando paraessa operação o prazo máximo de cinco anos, com encargos de que trata o artigo Io.
 
 **Art. 5o** Todos os financiamentos concedidos com recursos do Fundo Constitucional do Norte - FNO, e que foram desvinculados desse Fundo por ocasião da liquidação do Banco do Estado de Rondônia deverão ter o mesmo tratamento para renegociação e/ou liquidação que esta Lei concede aos oriundos do FIDER e do FUNDAGRI, mantidas as características de Fundo na data da desvinculação.
 

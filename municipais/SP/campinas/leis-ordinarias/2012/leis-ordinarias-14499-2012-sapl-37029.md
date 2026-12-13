@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37029"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37029/37029_texto_integral.pdf"
 sha256_fonte: "1a6aedf769e252fea1682c29523afdf6186751e091ebdb77fec20b75f17cf791"
-sha256_texto: "7becf0d83362685f2f5df65ce4d6367bc11d5f1a5d7c05aec01ab505d5440e3a"
+sha256_texto: "4e8b3ed57f2a02e2ad0787828d219492f2aad683998ca35ecdc4c83cc7ec1516"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** Os estabelecimentos comerciais que disponibilizem aos clientes equipamentos de uso coletivo, tais como bandejas e outros utensílios de uso coletivo em restaurantes, bares e/ou similares, e bebedouros, entre outros, sua higienização deverá ser obrigatória por parte do estabelecimento com álcool 70% ou antisséptico com função similar, após o uso de cada cliente.
 
-**Parágrafo único** Em cada local do estabelecimento onde estiverem disponíveis estes equipamentos de uso coletivo, deverão estar disponíveis aos clientes materiais antissépticos suﬁcientes para higienização, facultativa ao cliente, independente da obrigatoriedade do estabelecimento de fazê-la.
+**Parágrafo único** Em cada local do estabelecimento onde estiverem disponíveis estes equipamentos de uso coletivo, deverão estar disponíveis aos clientes materiais antissépticos suficientes para higienização, facultativa ao cliente, independente da obrigatoriedade do estabelecimento de fazê-la.
 
 **Art. 2º** Os estabelecimentos comerciais terão o prazo de 90 (noventa) dias, a contar da data da publicação desta Lei, para se adaptarem às disposições.
 

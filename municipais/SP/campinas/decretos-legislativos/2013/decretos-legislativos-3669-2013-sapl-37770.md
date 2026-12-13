@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MARCO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37770"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37770/37770_texto_integral.pdf"
 sha256_fonte: "d90ee6a5a7362b5421a6379c86d3aa451f62cf4fbfcaf586d30abcbe7cb05de9"
-sha256_texto: "6ad0e3cfb755f5e24b4a98f6c0f29b5767ac95fa22d86cb60f515f69e0a66c84"
+sha256_texto: "de8f26dea349fdad32c6fb4a0d27f8f8a1167aa97c4fd2cf73fc179a4f830ed5"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Campos Filho, seu Presidente, promulgo o segui
 
 Decreto Legislativo:
 
-**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a D'Jumbo - Fortalece a auto estima, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro- brasileira.
+**Art.1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a D'Jumbo - Fortalece a auto estima, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro-brasileira.
 
 **Art. 2º** - À entidade homenageada será entregue diploma em conformidade com o disposto no artigo 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

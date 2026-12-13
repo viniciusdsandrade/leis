@@ -21,9 +21,9 @@ LEI N° 3.445 , de 7 de DEZEMBRO de 19 66 Abre crédito especial para fim que es
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de Cr$ 900.000.000 (novecentos mi- lhões de cruzeiros) para efeito da subscrição, pelo Govêrno do Estado, de ações da S.A. de Eletrificação da Paraíba (SAFIPA) e aumento do respectivo ca- pital social.
+**Art. 19** - Fica o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, o crédito especial de Cr$ 900.000.000 (novecentos milhões de cruzeiros) para efeito da subscrição, pelo Govêrno do Estado, de ações da S.A. de Eletrificação da Paraíba (SAFIPA) e aumento do respectivo capital social.
 
-**Art. 20** - A autorização a que se refere o artigo anteri- or se estenderá ao exercício de 1967, de acôrdo com as disponibilidades do Te- souro do Estado.
+**Art. 20** - A autorização a que se refere o artigo anterior se estenderá ao exercício de 1967, de acôrdo com as disponibilidades do Tesouro do Estado.
 
 **Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 7 de dezembro de 1966;789 da Proclamação da República.
 

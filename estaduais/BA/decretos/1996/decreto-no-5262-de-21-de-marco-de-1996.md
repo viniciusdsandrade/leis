@@ -46,7 +46,7 @@ V - o Presidente do Banco de Desenvolvimento do Estado da Bahia - DESENBANCO;
 
 VI - o Reitor da Universidade Estadual da Bahia - UNEB.
 
-Â§ 1º - Terão, igualmente, assento no Comitê de Coordenação do Programa BAHIA DESIGN os titulares de instituições representativas das comunidades científica, acadêmica, industrial, comercial, agrícola e de serviços da Bahia, a seguir indicados:
+§ 1º - Terão, igualmente, assento no Comitê de Coordenação do Programa BAHIA DESIGN os titulares de instituições representativas das comunidades científica, acadêmica, industrial, comercial, agrícola e de serviços da Bahia, a seguir indicados:
 
 I - o Presidente da Federação das Indústrias do Estado da Bahia - FIEB;
 
@@ -60,9 +60,9 @@ V - o Presidente da Associação Brasileira das Instituições de Pesquisa Tecno
 
 VI - o Reitor da Universidade Federal da Bahia - UFBA;
 
-Â§ 2º - Os órgãos e entidades referidos no caput e no Â§ 1º deste artigo indicarão à Secretaria da Indústria, Comércio e Mineração, no prazo de 30 (trinta) dias, a contar da data da publicação deste Decreto, os seus suplentes.
+§ 2º - Os órgãos e entidades referidos no caput e no § 1º deste artigo indicarão à Secretaria da Indústria, Comércio e Mineração, no prazo de 30 (trinta) dias, a contar da data da publicação deste Decreto, os seus suplentes.
 
-Â§ 3º - A composição do Comitê de Coordenação poderá ser ampliada, mediante proposta apresentada à Secretaria Executiva e aprovada pela maioria dos seus membros.
+§ 3º - A composição do Comitê de Coordenação poderá ser ampliada, mediante proposta apresentada à Secretaria Executiva e aprovada pela maioria dos seus membros.
 
 **Art. 4º** - O Programa BAHIA DESIGN contará com uma Secretaria Executiva, a ser exercida pela Federação das Indústrias do Estado da Bahia - FIEB.
 
@@ -70,7 +70,7 @@ VI - o Reitor da Universidade Federal da Bahia - UFBA;
 
 **Art. 6º** - Este Decreto entrará em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente o Decreto nº 4.895, de 22 de novembro de 1995 .
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1996.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 21 de março de 1996.
 
 PAULO SOUTO
 

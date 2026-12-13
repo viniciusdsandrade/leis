@@ -345,7 +345,7 @@ II - acompanhar a execução das atividades. projetos ou operações especiais, 
 
 **§ 7°.** Em caso de crise na economia, através de decreto devidamente fundamentado, fica o Poder Executivo autorizado a dispensar a contrapartida prevista no inciso II deste artigo.
 
-**Art. 22.** A destinação de recursos destinados a ajuda fmanceira, a qualquer título, à empre- sa com fms lucrativos, observará o disposto nos artigos 18, parágrafo único, e 19 da Lei n" 4.320, de 1964.
+**Art. 22.** A destinação de recursos destinados a ajuda fmanceira, a qualquer título, à empresa com fms lucrativos, observará o disposto nos artigos 18, parágrafo único, e 19 da Lei n" 4.320, de 1964.
 
 **Art. 23.** A programação a cargo da unidade orçamentária Recursos SobaSupervisão da .. SEFIN conterá exclusivamente as dotações destinadas a atender despesas com:
 
@@ -483,7 +483,7 @@ recursos para garantir o pagamento de débitos junto ao Instituto de Previdênci
 
 Ali. 43. São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário- financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 Ali. 44. Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que se refere o artigo 135, § 1° da Constituição Estadual, será assegurado, à comissão responsável, o acesso irrestrito ao Sistema de Administração Financeira dos Estados e municípios - SIAFEM, para fms de consulta.
 

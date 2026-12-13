@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.305 , de 14 de setembro de 19 90
 
-Fixa o valor do nível inicial de ven- cimento do Grupo Ocupacional Outras Ativida- des de Nível Superior, e dá outras providên- cias.
+Fixa o valor do nível inicial de vencimento do Grupo Ocupacional Outras Atividades de Nível Superior, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,13 +25,13 @@ Art. lQ - ~ fixado em Cr$ 30.142,99 (trinta mil cento e quarenta e dois cruzeiro
 
 **Parágrafo único** - o disposto neste artigo aplica-se aos servidores contratados pela Consolidação das Leis do Trabalho (CLT) e os vinculados ao regime da Lei Complementar n9 25/81, que oc~ pem empregos ou funções que guardem identidade de denominação e/ou nomenclatura com as categorias funcionais do Grupo Ocupacional ANS- 900.
 
-**Art. 29** - Esta lei entra em vigor na data de sua pu- blicação, retroagindo seus efeitos financeiros ao dia 19 de agosto de 1990.
+**Art. 29** - Esta lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 19 de agosto de 1990.
 
 /nvs
 
 DO NO D. OFICIAL DFSTA DATA .\_ /5 ) oq / 19 ~ ~CIVIL DO GOVER NADOR
 
-Art. JQ - Revogam -se as disposiç ões em contrá- rio.
+Art. JQ - Revogam -se as disposiç ões em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 102Q da Proclama ção da Repúblic a.
 
@@ -45,15 +45,15 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 306 , de 14 de setembro de 19-JO
 
-Modifica denominação do Grupo Ocupa- cional Técnico de Nível Superior da SUDEMA, e dá outras providências.
+Modifica denominação do Grupo Ocupacional Técnico de Nível Superior da SUDEMA, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O Grupo Ocupacional Técnico de Nível supe- rior, código TNS-400, integrantes do Quadro de Pessoal da Superinten- dência de Administração do Meio Ambiente - SUDEMA, passa a denominar- se Atividades Técnicas de Nível Superior, designado pelo código ATNS- 1800.
+Art. lQ - O Grupo Ocupacional Técnico de Nível superior, código TNS-400, integrantes do Quadro de Pessoal da Superintendência de Administração do Meio Ambiente - SUDEMA, passa a denominar-se Atividades Técnicas de Nível Superior, designado pelo código ATNS- 1800.
 
 **Parágrafo único** - As categorias funcionais e valor do respectivo nível inicial de vencimento do Grupo Ocupacional de que trata o "caput" deste artigo, são os constantes do Anexo único a esta lei.
 
-Art. 2Q - Aos ocupantes do cargo de Técnico de Plane- jamento Agrícola, do Quadro de Pessoal da Comissão Estadual de Plane- jamento Agrícola - CEPA, portadores de diploma de curso superior de graduação, fica atribuído o piso salarial de que trata o artigo ante- rior.
+Art. 2Q - Aos ocupantes do cargo de Técnico de Planejamento Agrícola, do Quadro de Pessoal da Comissão Estadual de Planejamento Agrícola - CEPA, portadores de diploma de curso superior de graduação, fica atribuído o piso salarial de que trata o artigo anterior.
 
 /nvs
 

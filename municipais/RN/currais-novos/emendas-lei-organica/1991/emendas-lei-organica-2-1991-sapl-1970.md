@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/1970"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/1991/1970/elo_002.1991.pdf"
 sha256_fonte: "cb345a8d616918b71609c809e0dea4c62f603d0bb7a9950dd40a971269adb91f"
-sha256_texto: "4718f6615b09ca4f10aa9b86013b8ec5cfc2b9987c17e25d3bdd4dc8014206c7"
+sha256_texto: "ba87c7a7530f9c4af7e5decf651113eaa3a133f817d8aaabad0c4ee341086492"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,9 +25,9 @@ EMENDA AO ARTIGO 116 DA LEI ORGÂNICA MUNICIPAL;
 
 O Presidente da Câmara Municipal de Currais Novos, Estado do Rio Grande do Norte, no uso de suas atribuições legais, Faço saber que a Câmara Municipal aprovou e eu promulgo a seguinte EMENDA a Lei Orgânica Municipal.
 
-**Art. 1º** - Dá ao artigo 116 da Lei Orgânica Municipal, a seguinte redação: " O Conselho Municipal de Saúde, órgão de deliberação e de consulta, obje- tivando a formulação e o controle da execução da política municipal de saúde, inclu- sive nos aspectos econômicos e financeirose será composto por 14 (quatorze) membros, sendo:"
+**Art. 1º** - Dá ao artigo 116 da Lei Orgânica Municipal, a seguinte redação: " O Conselho Municipal de Saúde, órgão de deliberação e de consulta, objetivando a formulação e o controle da execução da política municipal de saúde, inclusive nos aspectos econômicos e financeirose será composto por 14 (quatorze) membros, sendo:"
 
-I - 07 (sete) membros representativos das seguintes instituições governa- mentais e entidades profissionais:
+I - 07 (sete) membros representativos das seguintes instituições governamentais e entidades profissionais:
 
 a) - 01 (um) representante da Secretaria Municipal de Saúde e Ação Comu nitária;
 
@@ -35,7 +35,7 @@ b) - 01 (um) representante das instituições de Saúde a nível Federal;
 
 c) - 01 (um) representante das instituições de Saúde a nível Estadual;
 
-d) - 01 (um) representante da Secretaria Municipal de Educação e Cultu- ra;
+d) - 01 (um) representante da Secretaria Municipal de Educação e Cultura;
 
 e) - 01 (um) representante da Secretaria Municipal de Finanças; 6) - 01 (um) representante do Sindicato dos Servidores da Saúde a nível Federal;
 
@@ -47,7 +47,7 @@ a) - 01 (um) representante dos Conselhos Comunitários legalmente ins tituidos, 
 
 b) - 01 (um) representante dos sindicatos não ligados à saúde, a ser escolhido pelo fórum de entidades locais;
 
-c) - 01 (um) representante dos 05 (cinco) Povoados existentes no mu- nicipio, a ser escolhido sob a coordenaçao da entidade de moradores, onde houver , ou pelo Chefe do Posto de Saúde local;
+c) - 01 (um) representante dos 05 (cinco) Povoados existentes no municipio, a ser escolhido sob a coordenaçao da entidade de moradores, onde houver , ou pelo Chefe do Posto de Saúde local;
 
 CEP 59380 - CURRAIS NOVOS RN.
 

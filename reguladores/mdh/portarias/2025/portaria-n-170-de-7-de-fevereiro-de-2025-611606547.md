@@ -162,7 +162,7 @@ RG/ÓRGÃO EXPEDIDOR/UF:
 
 Ao (A) Senhor (a) Coordenador (a)-Geral de Contabilidade e Transferências do Ministério dos Direitos Humanos e da Cidadania
 
-Em atenção à Notificação constante do Ofício nº­­\_\_\_/\_\_\_\_, emitido pelo Ministério dos Direitos Humanos e da Cidadania, o(a)\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_(Órgão/Entidade/Pessoa Física), através de seu representante legal devidamente qualificado(a), conforme documentação juntada ao presente pedido, vem, com fundamento na Portaria nº xxxx, de xxxx de xxxx de 2024, requerer parcelamento do débito relativo ao Convênio/Termo de Colaboração/ Termo de Fomento [...] nº\_\_\_\_\_/\_\_\_\_\_.
+Em atenção à Notificação constante do Ofício nº\_\_\_/\_\_\_\_, emitido pelo Ministério dos Direitos Humanos e da Cidadania, o(a)\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_(Órgão/Entidade/Pessoa Física), através de seu representante legal devidamente qualificado(a), conforme documentação juntada ao presente pedido, vem, com fundamento na Portaria nº xxxx, de xxxx de xxxx de 2024, requerer parcelamento do débito relativo ao Convênio/Termo de Colaboração/ Termo de Fomento [...] nº\_\_\_\_\_/\_\_\_\_\_.
 
 O(A) requerente declara estar ciente de que o deferimento do pedido ficará condicionado à assinatura do Termo de Parcelamento de Débito a ser emitido pelo concedente.
 

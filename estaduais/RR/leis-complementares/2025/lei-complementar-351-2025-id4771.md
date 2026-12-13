@@ -747,7 +747,7 @@ Lí31CüÉ'i'if)icn ::)IHr CA$/'\ (=iv Íi./llÀ?i..;l...EGi$Í...Õ.Ti\.rO1584�
 
 **Art. 55.** O Procurador da Assembleia Legislativa, quanido investido no cargo em comissão de Procurador-Geral da Assembleia Legislativa, fará jus à retribuição de representação (RP), de caráter indenizatório, no valor correspondente a quatro décimos do subsídio do cargo de Procurador Classe Inicial.
 
-**Art. 56.** O Procurador da Assembleia Legislativa, quan-do investido na função de confiançade Procurador-GeralAdjunto, de Procurador-Coirregedor ou de Procurador-Chefe fará jus à retribuição de representação (RP'), de caráter indenizatório, no valor correspondente a três décimos do subsídio do cargo de Procurador Classe Inicial.
+**Art. 56.** O Procurador da Assembleia Legislativa, quando investido na função de confiançade Procurador-GeralAdjunto, de Procurador-Coirregedor ou de Procurador-Chefe fará jus à retribuição de representação (RP'), de caráter indenizatório, no valor correspondente a três décimos do subsídio do cargo de Procurador Classe Inicial.
 
 **Parágrafo único.** Em razão de número insuf;icientede Procuradores ou ausência do requisito subjetivo da relação de confiança, o Procurador-Geral poderá designar Procurador para o exercício cumulativo das funções de com:lança previstas no caput deste artigo.
 
@@ -811,7 +811,7 @@ um terço das férias em abono pecuniário
 
 ###### Subseção ll Da Licença para Capacitação
 
-**Art. 66.** Após cada quinquênio de efetivo exerckio, contínuo ou não, o Procurador da Assembleia Legislativa poderá, no interesse da Administração, afastar- se do exercício do cargo efetivo com a respectiva remuneração, por três meses, para participar de curso de capacitação profissional, nos termos da Lei Complementar n9 053, de 31 de dezembro de 2001.
+**Art. 66.** Após cada quinquênio de efetivo exerckio, contínuo ou não, o Procurador da Assembleia Legislativa poderá, no interesse da Administração, afastar-se do exercício do cargo efetivo com a respectiva remuneração, por três meses, para participar de curso de capacitação profissional, nos termos da Lei Complementar n9 053, de 31 de dezembro de 2001.
 
 $ 1QOs perbdos de licença de que trata o caput não são acumuláveis
 
@@ -823,7 +823,7 @@ $ 4e O Procurador que, preenchendo os requisitos, requerer a licença prevista n
 
 ###### Subseção lll Do Afastamento para Participação em Programa de Pós-graduaçãoStrfcto Senso
 
-**Art. 67.** O Procurador da Assembleia Legislativa poderá, no interesse da ALERRe desde que a participaçãonão possa ocorrer simultaneamente com o exerckio do cargo ou mediante compensação de horário, afastar-se do exercício do cargo, com a respectiva remuneração, para participar de programa de pós- graduação str/cto senso em instituição de ensino superior nacional ou estrangeira.
+**Art. 67.** O Procurador da Assembleia Legislativa poderá, no interesse da ALERRe desde que a participaçãonão possa ocorrer simultaneamente com o exerckio do cargo ou mediante compensação de horário, afastar-se do exercício do cargo, com a respectiva remuneração, para participar de programa de pós-graduação str/cto senso em instituição de ensino superior nacional ou estrangeira.
 
 $ 1Q Os critérios para participação em programas de pós-graduação com ou sem afastamento, serão avaliados pelo Conselho de Procuradores.
 
@@ -853,13 +853,13 @@ $ 7QQuando o período de afastamento coincidir com perbdo de gozo de férias, n�
 
 **Art. 70.** O afastamento do Procurador para qualiflcaçêiodeverá estar vinculado a projeto de pesquisa e atender à política de qualificação d.a Procuradoria- Geral da Assembleia Legislativa.
 
-**Parágrafo único.** Nas previsões das políticas de qualifi-cação,deverão ser priorizadas aquelas relacionadas às atividades típicas e atípicas do Poder Legislativo.
+**Parágrafo único.** Nas previsões das políticas de qualificação,deverão ser priorizadas aquelas relacionadas às atividades típicas e atípicas do Poder Legislativo.
 
 **Art. 71.** A concessão de afastamento para qualificação dos Procuradores da ALERRdeverá atender aos seguintes critérios:
 
 Leí Conlplen3enÍar CASA CIVIL/DATL/]..EGi$i.AT]yO ] $849824 SEI 13101 .0003189/2G24.27 .,;PO. 31
 
-1- manifestaçãoformal do Procurador à SGP,no início de cada ano da pretensão em participar de processo seletivo para ingresso em programa de pós- graduação str/cto senso.
+1- manifestaçãoformal do Procurador à SGP,no início de cada ano da pretensão em participar de processo seletivo para ingresso em programa de pós-graduação str/cto senso.
 
 11- comunicação à SGP da aprovação no processo seletivo de ingresso em programa de pós-graduação strkfo senso;
 

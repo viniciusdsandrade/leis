@@ -21,7 +21,7 @@ LEI N.° 3.980 , de 28 de de 1978 abril Autoriza a abertura de Crédito Especial
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito especial no valor de Cr$ 10.000.000,00 ( dez milhões de cruzeiros), destinado à aquisição, conclusão e adaptação de pré- dio, para instalação dos serviços administrativos do Forum da Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito especial no valor de Cr$ 10.000.000,00 ( dez milhões de cruzeiros), destinado à aquisição, conclusão e adaptação de prédio, para instalação dos serviços administrativos do Forum da Capital.
 
 **Art. 2º** - A cobertura do crédito especial objeto desta Lei será efetivada com recursos disponíveis na programação do exercício financeiro vigente.
 

@@ -934,7 +934,7 @@ Esta secao nao abrange as operacoes de compra ou de venda de moeda estrangeira a
 
 OBSERVACOES
 
-1/ Aplicavel aos casos em que a contratacao de operacoes de cobertura com o Banco Central do Brasil seja compulsoria, na forma da regulamentacao em vigor, ou quando se refira a venda a cliente sujei- ta a tal condicao.
+1/ Aplicavel aos casos em que a contratacao de operacoes de cobertura com o Banco Central do Brasil seja compulsoria, na forma da regulamentacao em vigor, ou quando se refira a venda a cliente sujeita a tal condicao.
 
 2/ Aplicavel aos casos em que a operacao de repasse refira-se a com pra de moeda estrangeira efetuada a cliente e sujeita a tal condicao na forma das instrucoes em vigor.
 

@@ -41,9 +41,9 @@ CRÉDITO ADICIONAL SUPLEMENTAR POR SUPERAVIT FINANCEIRO SUPLEMENTA Fonte Código
 
 REGULARIZAÇÃO FUNDIÁRIA RURAL 3390 1300 528.951,00 PROMOVER O PROCESSO DE 13.009.16.482.2119.2288 REGULARIZAÇÃO FUNDIÁRIA 3390 0300 14.822,99 URBANA 3390 0616 25.245,33 TOTAL R$ 5.653.469,72
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/07/2020, às 17:33, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0012711634 e o código CRC 17B1EFC4.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0012711634 e o código CRC 17B1EFC4.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.193651/2020-99 SEI nº 0012711634
 

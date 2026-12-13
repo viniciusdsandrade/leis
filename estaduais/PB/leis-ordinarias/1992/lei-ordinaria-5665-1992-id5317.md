@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública e dá ou tras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a AS- SOCIAÇÃO ESPIRITA DE ASSISTJ;:NCIA A CRIANÇA CARENTE E DEFICIENTE "SÃO JORGE GUERREIRO", com sede e foro na cidade de Patos, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO ESPIRITA DE ASSISTJ;:NCIA A CRIANÇA CARENTE E DEFICIENTE "SÃO JORGE GUERREIRO", com sede e foro na cidade de Patos, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 09 de novembro de 1992; 104Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 09 de novembro de 1992; 104Q da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

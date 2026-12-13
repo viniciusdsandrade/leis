@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; VEREADOR: PEDRO TOURINH
 fonte: "https://sapl.campinas.sp.leg.br/norma/44842"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44842/44842_texto_integral.pdf"
 sha256_fonte: "1ed928aa1cbc9bdd18087f3d51eca492b39c903374261daec9a5d19c0905a627"
-sha256_texto: "d08adaab2a838bad73cd4cbf4b4cdf3bfcc6856f4fd786d0805ece65ef0f214c"
+sha256_texto: "e8dc8366de483f709e49f4305714dc37a89f26343ab874cd45e93c71e089c652"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Luana da Silva Oliveira
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Luana da Silva Oliveira por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Luana da Silva Oliveira por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

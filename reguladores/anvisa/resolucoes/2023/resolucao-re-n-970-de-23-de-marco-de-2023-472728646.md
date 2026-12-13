@@ -671,7 +671,7 @@ Ellipse VR
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0203059239
 
-Sistema de EF EnSite X
+Sistema de EF EnSite™ X
 
 25351.875799/2021-74 / 10332349016
 
@@ -683,13 +683,13 @@ Ellipse DR
 
 80228 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Condições de armazenamento, transporte e operação / 0202972232
 
-Quadra Assura MP MRI
+Quadra Assura MP™ MRI
 
 25351.151634/2016-40 / 10332340393
 
 80231 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0202991237
 
-Quadra Assura MP MRI
+Quadra Assura MP™ MRI
 
 25351.151634/2016-40 / 10332340393
 

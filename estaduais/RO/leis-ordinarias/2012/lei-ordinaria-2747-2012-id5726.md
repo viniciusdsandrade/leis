@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1°.** Sistema Estadual de Financiamento à Cultura - SEFIC, com a finalidade de financiar projetos culturais de iniciativa de pessoas físicas e pessoas jurídicas de direito público e privado, destinando-se, ademais, a fomentar a produção artístico-cultural de Rondônia.
 
-**Art. 2°.** O FEDEC/RO, se constitui no principal mecanismo de financiamento das políticas públicas de cultura no Estado de Rondônia, com recursos destinados, através de editais públicos, a programas, projetos e ações culturais implementados de forma descentralizada, em regime de colaboração e co- financiamento com a União e com os municípios do Estado de Rondônia.
+**Art. 2°.** O FEDEC/RO, se constitui no principal mecanismo de financiamento das políticas públicas de cultura no Estado de Rondônia, com recursos destinados, através de editais públicos, a programas, projetos e ações culturais implementados de forma descentralizada, em regime de colaboração e co-financiamento com a União e com os municípios do Estado de Rondônia.
 
 **Art. 3°.** Constituirão recursos do FEDEC/RO:
 

@@ -21,6 +21,6 @@ Lei n. Complementa disposições da Lei-Delegada nº 69, de 26 de novembro de 19
 
 de julho de 1968 e Resolução nº 90, de 02 de setembro de 1968, prorrogada na sua vigência pela Resolução nº 108, de 22 de junho de 1971, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 1º** - As dotações e créditos orçamentários consignados à extinta Coorde- nação do Desenvolvimento do Estado - CODESE - na Lei nº 3.105, de 04 de novembro de 1970 (Iei de Orcamento) serão redistribuídos para a Secretaria do Planejamento por Decreto do Poder Executivo.
+**Art. 1º** - As dotações e créditos orçamentários consignados à extinta Coordenação do Desenvolvimento do Estado - CODESE - na Lei nº 3.105, de 04 de novembro de 1970 (Iei de Orcamento) serão redistribuídos para a Secretaria do Planejamento por Decreto do Poder Executivo.
 
-**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en- trará em vigor a partir do dia 30 de dezembro de 1971. PALACIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 30 de dezembro de 1971 culuges
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor a partir do dia 30 de dezembro de 1971. PALACIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 30 de dezembro de 1971 culuges

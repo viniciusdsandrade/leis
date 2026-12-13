@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.alpinopolis.mg.leg.br/norma/58"
 fonte_texto: "https://sapl.alpinopolis.mg.leg.br/media/sapl/public/normajuridica/2000/58/scan_20230320_174525505.pdf"
 sha256_fonte: "cc2e83f6d1a7d56a5ba3958e1aeb69d98ba56ded9b0c0b0c8f663263c1978f69"
-sha256_texto: "7b55ee83f87f5b78b055c5d0d15a4023138fc886f7fdf369e124f0c2d557a1ec"
+sha256_texto: "f5bb8584f6583d277f217c8fee0a96c9a7f033a95558751b81650008e731924f"
 baixado_em: "2026-10-15"
 ---
 
@@ -27,5 +27,5 @@ A Mesa da Câmara Municipal de Alpinópolis nos termos do inciso I, do art. 53 d
 
 **Art. 1°** - Fica acrescentado o § 4° ao art. 129 da Lei Orgânica do Município, com a seguinte redação: "Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade."
 
-**Art. 2°.** - Esta Emenda à Lei Orgânica do Município entrará em vigor na data de sua publicação, revogadas as disposi- ções em contrário. Sala das Sessões, em 17 de abril de 2.000.- lo Mara Pronto Penas Alime rene Prasileiro Feni Seletitão des
+**Art. 2°.** - Esta Emenda à Lei Orgânica do Município entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Sala das Sessões, em 17 de abril de 2.000.- lo Mara Pronto Penas Alime rene Prasileiro Feni Seletitão des
 

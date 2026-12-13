@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153222
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153222/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153222"
-sha256_texto: "076c95e86f893f8f1560dd938b82d99e05beb4d72299257090a165aadf886528"
+sha256_texto: "f10c66375d25f2505c8930910202dc5e89aca1c0bea0d9186cfff05350385ce7"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -122,7 +122,7 @@ II - restringe-se aos pagamentos efetuados pelo contribuinte, relativos ao próp
 
 Das Despesas Médicas
 
-**Art. 94.** Na DAA podem ser deduzidos os pagamentos efetuados, no ano- calendário, a médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos, terapeutas ocupacionais e hospitais, bem como as despesas com exames laboratoriais, serviços radiológicos, aparelhos ortopédicos e próteses ortopédicas e dentárias.
+**Art. 94.** Na DAA podem ser deduzidos os pagamentos efetuados, no ano-calendário, a médicos, dentistas, psicólogos, fisioterapeutas, fonoaudiólogos, terapeutas ocupacionais e hospitais, bem como as despesas com exames laboratoriais, serviços radiológicos, aparelhos ortopédicos e próteses ortopédicas e dentárias.
 
 **§ 1º** A dedução alcança, também, os pagamentos efetuados a empresas domiciliadas no País destinados a coberturas de despesas médicas, odontológicas, de hospitalização e a entidades que assegurem direito de atendimento ou ressarcimento de despesas da mesma natureza.
 

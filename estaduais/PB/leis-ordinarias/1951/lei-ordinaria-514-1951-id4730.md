@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 514 de 8 de fevereiro de 19 51. Autoriza o Govêrno do E tado a realizar acôrdos e dá outras provi- dências.
+LEI N. 514 de 8 de fevereiro de 19 51. Autoriza o Govêrno do E tado a realizar acôrdos e dá outras providências.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autori- zado a fazer, por intermédio do Mi istério da Agricultura, os seguintes acordos:
+**Art. 1º** - Fica o Govêrno do Estado autorizado a fazer, por intermédio do Mi istério da Agricultura, os seguintes acordos:
 
 a) - Com o Serviço Florestal;
 
@@ -35,9 +35,9 @@ d) - diretamente com o referido Ministério para a criação de uma estação ou
 
 a) - com o primeiro, ampliar o acordo com o S.E.SIP., incluindo no novo plano os demais munic1plos do Bre- Jo não abrangidos no primeiro convênio;
 
-b) - com os dois outros Ministérios, um con- vênio visando a criação e o desenvolvimento de um plano de 1- migração e de colonização.
+b) - com os dois outros Ministérios, um convênio visando a criação e o desenvolvimento de um plano de 1- migração e de colonização.
 
-**Art. 30** - Para fazer face às despesas neces- sarias à realização dêsses acôrdos, é o Govêrno do Estado au- torizado, também, a abrir orédito especial até a importância
+**Art. 30** - Para fazer face às despesas necessarias à realização dêsses acôrdos, é o Govêrno do Estado autorizado, também, a abrir orédito especial até a importância
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GQVERNO, 10-Fevereiro-1951 SECRETÁRIO
 

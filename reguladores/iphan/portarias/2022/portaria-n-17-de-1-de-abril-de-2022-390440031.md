@@ -329,7 +329,7 @@ Projeto: Avaliação de Impacto ao Patrimônio Arqueológico para o Empreendimen
 
 Arqueólogo Coordenador: Cláudio César de Souza e Silva
 
-Arqueólogo de Campo: Gilmar DOliveira Silva
+Arqueólogo de Campo: Gilmar D’Oliveira Silva
 
 Apoio Institucional: Laboratório de Arqueologia e Paleontologia - LAP - Universidade do Estado da Bahia (UNEB)
 
@@ -447,7 +447,7 @@ Projeto: Avaliação de Potencial de Impacto ao Patrimônio Arqueológico para E
 
 Arqueólogo Coordenador: Cláudio César de Souza e Silva
 
-Arqueólogo de Campo: Gilmar DOliveira Silva
+Arqueólogo de Campo: Gilmar D’Oliveira Silva
 
 Apoio Institucional: Laboratório de Arqueologia e Paleontologia - LAP - Universidade do Estado da Bahia (UNEB)
 
@@ -499,11 +499,11 @@ Prazo de Validade: 03 (três) meses
 
 Empreendedor: Associação dos Agricultores e Piscicultores de Alvorada do Oeste/RO (AAPA)
 
-Empreendimento: Agroindústria de Processamento de Peixe da Associação de Agricultores e Piscicultores de Alvorada dOeste
+Empreendimento: Agroindústria de Processamento de Peixe da Associação de Agricultores e Piscicultores de Alvorada d’Oeste
 
 Processo nº 01410.000022/2022-24
 
-Projeto: Avaliação de Impacto ao Patrimônio Arqueológico na Área Diretamente Afetada pela Implantação da Agroindústria de Processamento de Peixe da Associação de Agricultores e Piscicultores de Alvorada dOeste
+Projeto: Avaliação de Impacto ao Patrimônio Arqueológico na Área Diretamente Afetada pela Implantação da Agroindústria de Processamento de Peixe da Associação de Agricultores e Piscicultores de Alvorada d’Oeste
 
 Arqueólogo Coordenador: Eduardo Bespalez
 

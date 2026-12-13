@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002542
 
 Divulga Demonstrativo do Saldo Exigivel - Concessao de aval, fianca ou outras garantias, de que trata a Circular n. 2.563, de 27.04.95.
 
-As instituicoes financeiras discriminadas no Art. 2. da Circular n. 2.563, de 27.04.95, para fins do recolhimento compul- sorio/encaixe obrigatorio ali instituido, deverao preencher o "De- monstrativo do Saldo Exigivel - Concessao de aval, fianca ou outras garantias", conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
+As instituicoes financeiras discriminadas no Art. 2. da Circular n. 2.563, de 27.04.95, para fins do recolhimento compul- sorio/encaixe obrigatorio ali instituido, deverao preencher o "Demonstrativo do Saldo Exigivel - Concessao de aval, fianca ou outras garantias", conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
 
 SEGMENTO Bancos Comerciais .................................. 20.1.1.065-7 Bancos Multiplos ................................... 26.1.1.065-1 Bancos de Desenvolvimento .......................... 22.1.1.065-5 Bancos de Investimento ............................. 24.1.1.065-3 Caixas Economicas Estaduais ........................ 36.1.1.065-8 Caixa Economica Federal ............................ 38.0.1.065-3
 
@@ -70,19 +70,19 @@ QUADRO - PERIODO DE CALCULO
 
 Campo 03 - Preencher com a data do primeiro dia util do periodo de calculo.
 
-Campo 04 - Preencher com a data do ultimo dia util do periodo de cal- culo. As datas devem ser expressas numericamente em dia, mes e ano.
+Campo 04 - Preencher com a data do ultimo dia util do periodo de calculo. As datas devem ser expressas numericamente em dia, mes e ano.
 
 QUADRO - IDENTIFICACAO DA INSTITUICAO
 
 Campo 05 - Nome completo da instituicao.
 
-Campo 06 - Preencher com o numero de inscricao da instituicao no Ca- dastro Geral de Contribuintes do Ministerio da Fazenda.
+Campo 06 - Preencher com o numero de inscricao da instituicao no Cadastro Geral de Contribuintes do Ministerio da Fazenda.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO
 
 Campo 07 - Preencher com os dias uteis do periodo de calculo, formato DD/MM/AA.
 
-Campo 08 - Preencher, para os dias uteis constantes do Campo 07, com os saldos diarios da rubrica "3.0.1.30.30-4 - Pessoas Fi- sicas e Juridicas Nao Financeiras", relativos as operacoes contratadas a partir de 20.04.95.
+Campo 08 - Preencher, para os dias uteis constantes do Campo 07, com os saldos diarios da rubrica "3.0.1.30.30-4 - Pessoas Fisicas e Juridicas Nao Financeiras", relativos as operacoes contratadas a partir de 20.04.95.
 
 Campo 09 - Preencher com a soma dos valores inscritos no Campo 08.
 

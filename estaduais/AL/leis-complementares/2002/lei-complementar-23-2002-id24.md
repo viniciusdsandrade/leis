@@ -41,7 +41,7 @@ a – (...)
 
 **Parágrafo único.** O mandato do Corregedor-Geral coincidirá com o mandato dos integrantes do Conselho Superior.” (AC)
 
-“Art. 24. As Procuradorias Especializadas, a Assessoria Especial do Procurador-Geral e a Assessoria de Controle de Licitações, Contratos e Convênios, terão Assistentes de Procuradoria para assessoramento, graduados em direito e nomeados em comissão, encarregados de prestar apoio jurídico- administrativo.” (NR)
+“Art. 24. As Procuradorias Especializadas, a Assessoria Especial do Procurador-Geral e a Assessoria de Controle de Licitações, Contratos e Convênios, terão Assistentes de Procuradoria para assessoramento, graduados em direito e nomeados em comissão, encarregados de prestar apoio jurídico-administrativo.” (NR)
 
 “Art. 26. O quadro de Procuradores de Estado da Procuradoria Geral do Estado de Alagoas, organizado em carreira conforme determinação do art. 132 da Constituição da República, é integrado pelos seguintes cargos:
 

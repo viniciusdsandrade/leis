@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.186 de 6 de Novembro de 1959 Subordina o Departamento de Publicidade à Secretaria do Governo.
 
-O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sancio- no a serinte Lei:
+O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sanciono a serinte Lei:
 
 **Art. 19** - Fica o Departamento de Publicidade, cora vincu lado à Secretaria do Interior e Segurança Pública, subordinado à Secreta ria do Govêrno.
 

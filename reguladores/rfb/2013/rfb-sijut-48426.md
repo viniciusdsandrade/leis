@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/48426/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/48426/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "48426"
-sha256_texto: "1f7289dedbb52c1a65108d40c2e4711b83b110abeb0393dee3bca423b9be36a0"
+sha256_texto: "2ef9d3663cc415db1bab2979751b45a34fbe1309630515ede5751c38f9ad0abc"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/FNS nº 252, de 4 de dezembro de 2013
@@ -39,4 +39,4 @@ LUIZ AUGUSTO DE SOUZA GONÇALVES
 
 ANEXO ÚNICO
 
-<table>   <tr>    <td>    <p> CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÃDIGO TIPI</p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO</p>    <p> </p>    <p>Letra (NÂº recibo)</p>    </td>   </tr>   <tr>    <td>    <p>83.255.000/0001-60</p>    </td>    <td>    <p>FIRMINO (VINHO FINO)</p>    </td>    <td>    <p>De 671ml atÃ© 1000ml</p>    </td>    <td>    <p>2204.21.00-04</p>    </td>    <td>    <p>J</p>    </td>    <td>    <p>06029871743397</p>    </td>   </tr>  </table>
+<table>   <tr>    <td>    <p> CNPJ</p>    </td>    <td>    <p>MARCA COMERCIAL</p>    </td>    <td>    <p>CAPACIDADE (mililitros)</p>    </td>    <td>    <p>CÓDIGO TIPI</p>    </td>    <td colspan="2">    <p>ENQUADRAMENTO</p>    <p> </p>    <p>Letra (Nº recibo)</p>    </td>   </tr>   <tr>    <td>    <p>83.255.000/0001-60</p>    </td>    <td>    <p>FIRMINO (VINHO FINO)</p>    </td>    <td>    <p>De 671ml até 1000ml</p>    </td>    <td>    <p>2204.21.00-04</p>    </td>    <td>    <p>J</p>    </td>    <td>    <p>06029871743397</p>    </td>   </tr>  </table>

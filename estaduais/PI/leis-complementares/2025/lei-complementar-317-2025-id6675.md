@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 317, DE 24 DE JUNHO DE 2025
 
-Altera a Lei Complementar nº 59, de 30 de novembro de 2005, que institui a organização da Defensoria Pública do Estado do Piauí, disciplina a carreira de Defensor Público, estabelece o regime jurídico de seus membros e dá outras providências​.
+Altera a Lei Complementar nº 59, de 30 de novembro de 2005, que institui a organização da Defensoria Pública do Estado do Piauí, disciplina a carreira de Defensor Público, estabelece o regime jurídico de seus membros e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo aprovou e eu, SEVERO MARIA EULÁLIO NETO, Presidente da Assembleia Legislativa, nos termos do § 7º, do art. 78, da Constituição Estadual, PROMULGO a seguinte
 
@@ -35,7 +35,7 @@ Anexo II desta Lei Complementar.
 
 **§ 2º** É vedado levar à conta de férias qualquer falta ao serviço.
 
-**§ 3º** O direito à fruição das férias expira no prazo de 2 (dois) anos, ﬁcando o Defensor Público Geral obrigado a deferir o período de gozo de férias para evitar perecimento de direito,
+**§ 3º** O direito à fruição das férias expira no prazo de 2 (dois) anos, ficando o Defensor Público Geral obrigado a deferir o período de gozo de férias para evitar perecimento de direito,
 
 **§ 4º** O membro da Defensoria Pública comunicará ao Defensor Público Geral e ao Corregedor-Geral da Defensoria Pública, bem como ao seu substituto, a pauta de audiências e os prazos processuais em aberto ou que vencerão durante o período de fruição das férias.
 
@@ -47,13 +47,13 @@ art. 7º, XVII, da Constituição Federal.
 
 **§ 1º** A base de cálculo do adicional previsto neste artigo é a remuneração do mês de fruição das férias.
 
-**§ 2º** Se, após o pagamento do adicional de férias, ocorrer alteração com reﬂexo sobre a remuneração correspondente ao período de fruição, serão realizadas complementações, compensações e ajustes necessários, na proporção dos dias sujeitos à incidência da alteração remuneratória.
+**§ 2º** Se, após o pagamento do adicional de férias, ocorrer alteração com reflexo sobre a remuneração correspondente ao período de fruição, serão realizadas complementações, compensações e ajustes necessários, na proporção dos dias sujeitos à incidência da alteração remuneratória.
 
 **Art. 75-B.** As férias dos membros da Defensoria Pública do Estado serão concedidas pelo Defensor Público-Geral ou a quem este delegar.
 
 LEI COMPLEMENTAR 317 (018836532) SEI 00010.006877/2025-51 / pg. 1
 
-**Art. 75-C.** Observada a imperiosa necessidade do serviço e a disponibilidade orçamentária e ﬁnanceira, é facultada a conversão em abono pecuniário de até 1/3 (um terço) das férias não gozadas dos membros da Defensoria Pública, para cada período de 30 (trinta) dias, nos termos do ato normativo regulamentador expedido pelo Defensor Público Geral.
+**Art. 75-C.** Observada a imperiosa necessidade do serviço e a disponibilidade orçamentária e financeira, é facultada a conversão em abono pecuniário de até 1/3 (um terço) das férias não gozadas dos membros da Defensoria Pública, para cada período de 30 (trinta) dias, nos termos do ato normativo regulamentador expedido pelo Defensor Público Geral.
 
 **Art. 75-D.** O Defensor Público-Geral poderá, por necessidade imperiosa do serviço, suspender as férias do membro da Defensoria Pública, ressalvado o gozo oportuno do saldo remanescente.
 
@@ -65,7 +65,7 @@ LEI COMPLEMENTAR 317 (018836532) SEI 00010.006877/2025-51 / pg. 1
 
 “CAPÍTULO V DA LICENÇA COMPENSATÓRIA
 
-**Art. 77-A.** O exercício cumulativo de cargos e/ou funções em mais de um órgão da Defensoria Pública do Estado de Piauí ou a designação para atividades excepcionais conferirão direito a licença compensatória na proporção e na forma ﬁxadas em ato normativo regulamentador expedido pelo Defensor Público Geral.
+**Art. 77-A.** O exercício cumulativo de cargos e/ou funções em mais de um órgão da Defensoria Pública do Estado de Piauí ou a designação para atividades excepcionais conferirão direito a licença compensatória na proporção e na forma fixadas em ato normativo regulamentador expedido pelo Defensor Público Geral.
 
 **§ 1º** Ao Defensor Público será assegurada licença compensatória quando:
 

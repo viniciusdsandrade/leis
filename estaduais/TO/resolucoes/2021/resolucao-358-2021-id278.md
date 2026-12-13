@@ -151,7 +151,7 @@ h) atender telefone;
 
 i) cumprir outras atividades de apoio inerentes ao exercício do mandato.
 
-**Art. 2º** A estrutura dos cargos de provimento em comissão de assessoramento político- parlamentar de gabinete de deputados e suas respectivas atribuições é a seguinte:
+**Art. 2º** A estrutura dos cargos de provimento em comissão de assessoramento político-parlamentar de gabinete de deputados e suas respectivas atribuições é a seguinte:
 
 I - Ajudante de Gabinete Parlamentar Pleno:
 

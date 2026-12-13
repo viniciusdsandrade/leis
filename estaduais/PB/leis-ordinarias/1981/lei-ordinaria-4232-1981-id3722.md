@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.232 , de 18. de de 1981 maio Reajusta vencimentos, sa lários, soldos e proventos dos servi dores públicos civis e militares do Esta do, concede abono provisório e da ou- tras providências.
+LEI N.° 4.232 , de 18. de de 1981 maio Reajusta vencimentos, sa lários, soldos e proventos dos servi dores públicos civis e militares do Esta do, concede abono provisório e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - O benefício previsto neste artigo vi gorará até 30 de junho, data anterior ao reajuste geral dos servidores, também objeto da prescnte lei.
 
-**Art. 2º** - O abono ora concedido fica sujeito ao descon- to para a instituição de previdência de que o servidor seja contribuinte.
+**Art. 2º** - O abono ora concedido fica sujeito ao desconto para a instituição de previdência de que o servidor seja contribuinte.
 
 **Art. 3°** - Ficam reajustados, em duas etapas sucessivas, a primeira, a partir de 1º de julho e a segunda, a partir de 1º de dezembro do corrente ano, os níveis de retribuição dos servidores civis e militares do Es tado, ativos e inativos, observados os critérios e valores mensais estabeleci dos nesta lei e seus anexos, abrangendo:
 
-I - o vencimento dos cargos efetivos integrantes dos Quadros Permanentes do Serviço Civil da Adminsitração Direta do Poder Executi- vo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas \* do Estado (Tabelas 1, 2, 3 e 4 do Anexo I);
+I - o vencimento dos cargos efetivos integrantes dos Quadros Permanentes do Serviço Civil da Adminsitração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas \* do Estado (Tabelas 1, 2, 3 e 4 do Anexo I);
 
 PUBLICADO NO D. DESTA DAT
 
@@ -37,7 +37,7 @@ f1.2.
 
 II - o vencimento dos membros da Magistratura, do Ministério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribunal de Contas do Estado, bem assim o dos integrantos do Grupo Serviços Jurídicos (Tabelas únicas dos Anexos II, III, IV, V, VI, VII e VIII);
 
-III - o vencimento e a gratificação de repre- sentação dos cargos de provimento em comissão dos Quadros Permanen- tes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Con tas do Estado (Tabelas 1, 2, 3, 4, 5, 6 e 7 do Anexo IX);
+III - o vencimento e a gratificação de representação dos cargos de provimento em comissão dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Con tas do Estado (Tabelas 1, 2, 3, 4, 5, 6 e 7 do Anexo IX);
 
 IV - a retribuição dos cargos do Quadro Perma nente do Grupo Magistério, inclusive os de provimento em comissão (Tabelas 1, 2 e 3 do Anexo X);
 
@@ -49,15 +49,15 @@ VII - a retribuição dos cargos integrantes dos Quadros Suplementares da Admins
 
 **Art. 4°** - O subsídio vitalício dos Ex-Gover- nadores, previsto na Emenda Constitucional n° 19/80, fica reajustado de conformidade com a Tabela Única do Anexo XIV.
 
-**Art. 5°** - O soldo dos policiais-militares, ati- vos e reformados, fica rcajustado na forma da Tabela Unica do Anexo XV, observado o escaionamento vertical previsto no art. 108 da Lei n° 3.940, de 29 de novembro de 1977.
+**Art. 5°** - O soldo dos policiais-militares, ativos e reformados, fica rcajustado na forma da Tabela Unica do Anexo XV, observado o escaionamento vertical previsto no art. 108 da Lei n° 3.940, de 29 de novembro de 1977.
 
 f1.3.
 
-**Parágrafo único** - Em relação aos policiais-mili tares classificados nos simbolos PM-01, PM-02 e PM-03, o reajusta- mento previsto nesta lei será devido a partir de 1º de maio do cor- rente ano.
+**Parágrafo único** - Em relação aos policiais-mili tares classificados nos simbolos PM-01, PM-02 e PM-03, o reajustamento previsto nesta lei será devido a partir de 1º de maio do corrente ano.
 
 **Art. 6º** - O valor do salário familia, por depen dente, será de Cr$ 210,00 (duzentos e dez cruzciros) a partir de 1° de julho, elevando-se para Cr$ 336,00 (trezentos e trinta e seis cru zeiros) a partir de 1° de dezembro.
 
-**Art. 7°** - Os salários dos scrvidores da Adminis tração Direta do Poder Executivo, da Secretaria do Tribunal de Jus- tiça e da Secretaria do Tribunal de Contas do Estado, regidos pela Consolidação das Leis do Trabalho, ficam reajustados, a partir de 1° de julho, em 40% (quarenta por cento) e em 60% (sessenta por cen to) a partir de 1° de dezembro, calculados estes sobre o último rea juste, excluído o valor do abono provisório. Art. gº - Os proventos dos inativos, entendidos no seu global e excluído o abono provisório, serão reajustados em 40% (quarenta por cento) a começar de 1° de julho e em 60% (sessen- ta por cento), calculados sobre o reajuste precedente, a partir de 1° de dezembro.
+**Art. 7°** - Os salários dos scrvidores da Adminis tração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça e da Secretaria do Tribunal de Contas do Estado, regidos pela Consolidação das Leis do Trabalho, ficam reajustados, a partir de 1° de julho, em 40% (quarenta por cento) e em 60% (sessenta por cen to) a partir de 1° de dezembro, calculados estes sobre o último rea juste, excluído o valor do abono provisório. Art. gº - Os proventos dos inativos, entendidos no seu global e excluído o abono provisório, serão reajustados em 40% (quarenta por cento) a começar de 1° de julho e em 60% (sessenta por cento), calculados sobre o reajuste precedente, a partir de 1° de dezembro.
 
 **Art. 9°** - No caso dos arts. 7° e 8º, feito o re ajuste, será acrescido ao resultado o valor do abono provisório que passará a fazer parte do salário ou do provento.
 
@@ -69,13 +69,13 @@ f1.3.
 
 fl.4.
 
-**Art. 11** - E fixado em Cr$ 616,00 (seiscentos e dezesseis cruzeiros), a partir de 1° de julho e em Cr$ 985,60(novecen tos e oitenta e cinco cruzeiros e sessenta centavos), a partir de 1° de dezembro, o valor do ponto previsto no art. 17 da lei n° 4.099, de 02 de outubro de 1979, para efeito de gratificação de produtivi- dade.
+**Art. 11** - E fixado em Cr$ 616,00 (seiscentos e dezesseis cruzeiros), a partir de 1° de julho e em Cr$ 985,60(novecen tos e oitenta e cinco cruzeiros e sessenta centavos), a partir de 1° de dezembro, o valor do ponto previsto no art. 17 da lei n° 4.099, de 02 de outubro de 1979, para efeito de gratificação de produtividade.
 
-**Art. 12** - Aplicam-se aos Procuradores efetivos do Tribunal de Contas do Estado as disposições relativas a progres- são funcional, estabelecidas no art. 5° da Lei n° 3.995, de 06 de junho de 1978.
+**Art. 12** - Aplicam-se aos Procuradores efetivos do Tribunal de Contas do Estado as disposições relativas a progressão funcional, estabelecidas no art. 5° da Lei n° 3.995, de 06 de junho de 1978.
 
 **Art. 13** - A disponibilidade consignada a cada Secretaria de Estado pelo Decreto n° 7.933, de 26 de março de 1979, para pagamento da gratificação de assessoria especial, é fixada em Cr$ 273.000,00 (duzentos e setenta e três mil cruzeiros) a partir de 1º de julho e em Cr$ 436.000,00 (quatrocentos e trinta e seis mil cruzeiros) a partir de 1° de dezembro do corrente ano.
 
-**Art. 14** - E o Poder Executivo autorizado aabrir, no corrente exercício, o credito suplementar de, ata Cr$ 1.800.000.000,00 (hum bilhão e oitoccntos milhões de cruzeiros) pa- ra fazcr face às despesas decorrentes da execução desta lei.
+**Art. 14** - E o Poder Executivo autorizado aabrir, no corrente exercício, o credito suplementar de, ata Cr$ 1.800.000.000,00 (hum bilhão e oitoccntos milhões de cruzeiros) para fazcr face às despesas decorrentes da execução desta lei.
 
 **Art. 15** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de maio de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marcos Lemos Baracuhy ) SECRETÁRIO DA AGRICULTURA E ABASTECIMENTO ( Marcos Ubiratan Guedes Pereira ) SECRETÁRIO DAS FINANÇAS ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA
 

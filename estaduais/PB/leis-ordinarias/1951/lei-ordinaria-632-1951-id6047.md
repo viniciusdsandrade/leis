@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI N. 632 de 29 de novembro de 1951 Concede isenção de impostos.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 Art. 1ª - Fica concedido ao espólio de D1 onísia Madalena da Conceição, falecida em 22 de abril de 1 946, da qual é herdeira D. Maria Dutra Barros, 1senção dos impostos de transmissão "causa-mortis".
 

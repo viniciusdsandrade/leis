@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - Está o Poder Executivo, igualmente, autoriza do a abrir o crédito especial de G$10.000,00(dez mil cruzeiros) no corrente exercício para atender às despesas com a execução da presente Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de Julho de 1961; 72º da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de Julho de 1961; 72º da Proclamação da República.
 
 'DEICADO NO 1:0 TESTA PATA / 1961

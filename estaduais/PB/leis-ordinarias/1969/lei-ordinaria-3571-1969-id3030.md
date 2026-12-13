@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.571 , de 6 de de 19 69 fevereiro Concede o título de cidadão parcipa no ao Dr. Nestor Jost e dã outras providên- cias.
+LEI N.° 3.571 , de 6 de de 19 69 fevereiro Concede o título de cidadão parcipa no ao Dr. Nestor Jost e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - rica concedido o título de cidadão paraibano ao Dr. Lestor Jost.
 
-**Art. 20** - Ista lei entrara em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 6 de fevereiro de 1969; 810 da Proclamação da República. Casarbas 0S5 AV EVL AD G ACEA vasa deb oa!
+**Art. 20** - Ista lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 6 de fevereiro de 1969; 810 da Proclamação da República. Casarbas 0S5 AV EVL AD G ACEA vasa deb oa!
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 2414\_ / 1768 d tumendo

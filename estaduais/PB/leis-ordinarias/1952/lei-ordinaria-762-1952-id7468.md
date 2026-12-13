@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 **Art. 2º** - O Serviço Médico terá um chefe ocupan te de cargo de carreira de Médico, do Quadro Permanente do Estado , designado para a respectiva função gretificada, e uma Secção de En - fermagem, constituida de seis erfermeiras lotadas no D.S.S., uma das queie designada para a função de Chefe do Secção.
 
-**Art. 39** - Ficam criadas as funções gratificadas de Chefe do Serviço Médico e Chefe da Secção de Enfermagem do Depar- tamento de Serviço Social, com a gratificação mensal de Gr$ 600,00 ( seiscentos cruzeiros) e l$ 100,00 (cem cruzeiros), respectivamente.
+**Art. 39** - Ficam criadas as funções gratificadas de Chefe do Serviço Médico e Chefe da Secção de Enfermagem do Departamento de Serviço Social, com a gratificação mensal de Gr$ 600,00 ( seiscentos cruzeiros) e l$ 100,00 (cem cruzeiros), respectivamente.
 
 **Art. 49** - Para atender è despesa decorrente da execução desta Lei, é o Governador do Estado autorizado e abrir, no corrente ano, o crédito recessário, até a importârcia de ......... C$ 5.000,00 (cinco mil cruzeiros).
 
@@ -49,4 +49,4 @@ LEI N$ 763 de 18 de agôsto de 1952 Autoriza o Poder Executivo a abrir crédito 
 
 Lei n° 602, de 7 de Novembro de 1951, que concede pensão a Ernentina Bulcão da Silva.
 
-**Art. 2º** - Revogam-se as disposiçoes em contrá- rio. Palácio de Redençao, em Jono Pessos, 18 de agôs to de 1952; 641 da Proclamação da República.
+**Art. 2º** - Revogam-se as disposiçoes em contrário. Palácio de Redençao, em Jono Pessos, 18 de agôs to de 1952; 641 da Proclamação da República.

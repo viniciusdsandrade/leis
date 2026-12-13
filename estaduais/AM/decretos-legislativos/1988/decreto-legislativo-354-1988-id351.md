@@ -27,7 +27,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabel
 
 DECRETO LEGISLATIVO:
 
-**Art. 1°** - Fica aprovado o Decreto n° 11,176 de 09 de Junho de 1988, que exonerou, a pedido o Sr. FERNANDO VITALINO DA SILVA, do Cargo de Interventor Es-tadual no Município de Urucurituba, e nomeou o Sr. JOSÉ IVAN FERNANDES RODRIGUES, para o mesmo cargo,
+**Art. 1°** - Fica aprovado o Decreto n° 11,176 de 09 de Junho de 1988, que exonerou, a pedido o Sr. FERNANDO VITALINO DA SILVA, do Cargo de Interventor Estadual no Município de Urucurituba, e nomeou o Sr. JOSÉ IVAN FERNANDES RODRIGUES, para o mesmo cargo,
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua pro-mulgação.
 

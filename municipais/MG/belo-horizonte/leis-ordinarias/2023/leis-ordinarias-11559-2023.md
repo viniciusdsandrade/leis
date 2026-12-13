@@ -12,8 +12,9 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei11559.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/11559/2023"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689994ddc0189b195a894007f"
 sha256_fonte: "9cb8922a38318c45602bbaa0955a0ef608bee64960b24cccd1c66a0a375dd810"
-sha256_texto: "9ab6c963839f4cf82c7ba1ce9add4a11957e408dc3acc3ca1985f802220f6825"
+sha256_texto: "b7d2609dc6d1a8a5be2ba0f900dcdc5c675b82346e1341706c4cb3111723db73"
 baixado_em: "2026-12-07"
+imagens_nao_transcritas: "1 imagem no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: o desenho da bandeira do Município"
 revogada: null
 ---
 
@@ -53,5 +54,4 @@ Presidente
 
 *(Originária do Projeto de Lei nº 483/23, de autoria dos vereadores Jorge Santos e Cleiton Xavier)*
 
-## ANEXO I
-
+## ANEXO I — [imagem não transcrita]

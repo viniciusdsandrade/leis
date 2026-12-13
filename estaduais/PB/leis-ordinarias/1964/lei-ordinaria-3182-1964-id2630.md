@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado o Município de Assunção, des - membrado do Município de Taperoa, tendo por sede a Vila de mesmo nome, que fica elevada à categoria de cidade.
 
-**Parágrafo único** - O Território do Município de Assun- ção compreende o do distrito Judiciário do mesmo nome, criado pela Lei n ? 1.954, de 17 de janeiro de 1959, acrescido do território do Distrito Policial de Estaca Zero, do Município de Joazeirinho.
+**Parágrafo único** - O Território do Município de Assunção compreende o do distrito Judiciário do mesmo nome, criado pela Lei n ? 1.954, de 17 de janeiro de 1959, acrescido do território do Distrito Policial de Estaca Zero, do Município de Joazeirinho.
 
 **Art. 2º** - O Município de Assunção pertence à Juriadi- ção da Comarca de Taperoa, enquanto não for criada a sua própria Comarca.
 
 **Art. 3º** - Fica extinto o Sub-Comissariado de Polícia de Assunção e criado o Comissariado de igual nome, com as respectivas suplên - cias, na forma da Legislação em vigor.
 
-**Art. 4º** - Enquanto não se verificarem as eleições pa ra Prefeito, Vice-Prefeito e Vereadores que são em númerò de 7 (sete), no Mu- nicípio, o Poder Executivo será exercido por um Prefeito nomeado pelo Gover-
+**Art. 4º** - Enquanto não se verificarem as eleições pa ra Prefeito, Vice-Prefeito e Vereadores que são em númerò de 7 (sete), no Município, o Poder Executivo será exercido por um Prefeito nomeado pelo Gover-
 
 PUBLICADO NO D. ORCAI DESTA DATA 2⅔„\_
 

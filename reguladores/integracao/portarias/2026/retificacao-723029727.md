@@ -20,4 +20,4 @@ Na Portaria SEDEC/MIDR n° 2.439, DE 24 DE JULHO DE 2026, publicada no Diário O
 
 Na epígrafe onde se lê: Art. 1° O art. 1º da Portaria n. 2406, de 24 de julho de 2026, passa a vigorar com a seguinte redação
 
-Leia- se: Art. 1° O art. 1º da Portaria n. 2404, de 24 de julho de 2026, passa a vigorar com a seguinte redação.
+Leia-se: Art. 1° O art. 1º da Portaria n. 2404, de 24 de julho de 2026, passa a vigorar com a seguinte redação.

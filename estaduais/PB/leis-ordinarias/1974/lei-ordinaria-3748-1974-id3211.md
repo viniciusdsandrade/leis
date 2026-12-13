@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.748 , de 30 de de 19 74 abril Reconhece de Utilidade Pú- blica a Sociedade dos Amigos do Bairro do Cruzeiro, da cida de de Campina Grande.
+LEI N.° 3.748 , de 30 de de 19 74 abril Reconhece de Utilidade Pública a Sociedade dos Amigos do Bairro do Cruzeiro, da cida de de Campina Grande.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

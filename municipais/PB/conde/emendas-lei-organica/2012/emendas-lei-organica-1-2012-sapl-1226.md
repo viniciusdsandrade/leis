@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.conde.pb.leg.br/norma/1226"
 fonte_texto: "https://sapl.conde.pb.leg.br/media/sapl/public/normajuridica/2012/1226/emenda_a_lei_organica_conde-pb_-_0001-2012.pdf"
 sha256_fonte: "6f12fc12d81472a50ea840fcde52892943d5c50c9fcde4fdbbc43acad7c12fab"
-sha256_texto: "a4ab14e3851b70db24abebebb8bea434832a70011ce48d9838ed024026ba5ace"
+sha256_texto: "b7eacba994c615d5c15dd945eb113cbbdfaa6d54c67b1bf135bad0a0b5c6c2a0"
 baixado_em: "2026-10-15"
 ---
 
@@ -539,7 +539,7 @@ EMENDA à Lei Orgânica do Município de CONDE - PB: ATO DAS DISPOSIÇÕES TRANS
 
 LEI ORGÂNICA DO MUNICÍPIO DE CONDE da sociedade organizada, passa a vigorar com a redação prevista no anexo I desta emenda. PREÂMBULO
 
-**Art. 2º.** Esta emenda em vigor na data de sua publicação e revogam- se as disposições em contrário. Nós, representantes do povo de Conde, Estado da Paraíba, Conde, 26 de novembro de 2012. investidos pela Constituição da República Federativa do Brasil na atribuição de elaborar a lei basilar da ordem municipal autônoma e
+**Art. 2º.** Esta emenda em vigor na data de sua publicação e revogam-se as disposições em contrário. Nós, representantes do povo de Conde, Estado da Paraíba, Conde, 26 de novembro de 2012. investidos pela Constituição da República Federativa do Brasil na atribuição de elaborar a lei basilar da ordem municipal autônoma e
 
 ANEXO I democrática, que, fundada no império de justiça social e na
 
@@ -953,7 +953,7 @@ V – incidir em qualquer dos impedimentos do Art.21 desta lei;
 
 **§1º** O Regimento Interno da Câmara Municipal definirá os casos de SUBSEÇÃO I incompatibilidade com o decoro parlamentar. Disposição Geral
 
-**§2º** A Câmara Municipal julgará os Vereadores nas infrações político- administrativas.
+**§2º** A Câmara Municipal julgará os Vereadores nas infrações político-administrativas.
 
 Conde, 14 de dezembro de 2012 14
 
@@ -1741,7 +1741,7 @@ Conde, 14 de dezembro de 2012 26
 
 **§ 2º** - Estudo prévio de impacto será exigido para instalação de obra apoiará e incentivará o turismo como atividade econômica, ou atividade potencialmente causadora de degradação do mei0o reconhecendo-o como forma de promoção e desenvolvimento social ambiente. e cultural, observadas as legislações federal e estadual, definindo a
 
-**§ 3º** - Aquele que explora recursos minerais fica obrigado a recuperar política municipal de turismo e as diretrizes e ações, devendo: o meio ambiente degradado, de acordo com a solução técnica I - adotar, por meio de lei, plano integrado e permanente de exigida pelo órgão ou entidade municipal de controle e política desenvolvimento do turismo em seu território; ambiental. II – desenvolvimento da infra- estrutura e a conservação dos
+**§ 3º** - Aquele que explora recursos minerais fica obrigado a recuperar política municipal de turismo e as diretrizes e ações, devendo: o meio ambiente degradado, de acordo com a solução técnica I - adotar, por meio de lei, plano integrado e permanente de exigida pelo órgão ou entidade municipal de controle e política desenvolvimento do turismo em seu território; ambiental. II – desenvolvimento da infra-estrutura e a conservação dos
 
 **Art. 164** - A zona costeira, no território do Município de Conde, é parques, reservas biológicas, bem como todo potencial natural que patrimônio ambiental, cultural, paisagístico, histórico e ecológico, na venha a ser de interesse turístico; faixa de quinhentos metros de largura, a partir da preamar de Sizígia III - estimular e apoiar a produção artesanal local, as feiras, para o interior do continente, cabendo ao órgão municipal de exposições, eventos turísticos e programas de orientação e proteção ao meio ambiente sua defesa e preservação, na forma da divulgação de projetos municipais.
 
@@ -1765,7 +1765,7 @@ I – ensino fundamental obrigatório, inclusive para os que não tiveram
 
 ##### SEÇÃO IV acesso na idade própria; DA POLÍTICA AGRÍCOLA II – ensino público gratuito nos estabelecimentos oficiais e igualdade de condições para acesso e permanência na escola
 
-**Art. 167** – O Município colaborará na promoção da justa distribuição III – atendimento educacional especializado aos portadores de da propriedade, atendendo ao interesse social, respeitada a deficiência físicas e mentais; legislação federal, de modo a assegurar o acesso a terra e aos meios IV – atendimento em creche e pré- escola às crianças de zero a cinco de produção, da seguinte forma: anos de idade;
+**Art. 167** – O Município colaborará na promoção da justa distribuição III – atendimento educacional especializado aos portadores de da propriedade, atendendo ao interesse social, respeitada a deficiência físicas e mentais; legislação federal, de modo a assegurar o acesso a terra e aos meios IV – atendimento em creche e pré-escola às crianças de zero a cinco de produção, da seguinte forma: anos de idade;
 
 I – criar uma patrulha moto-mecanizada exclusiva para reabertura, V – ensino noturno regular, adequado às condições do educando; manilhamento, ensaibramento e patrolamento dos trechos críticos VI – atendimento ao educando, no ensino fundamental, por meio de das estradas vicinais do Município, sem ônus para os produtores, programas suplementares de fornecimento de material didático, permitindo assim o escoamento da produção e criação de linhas de alimentação, assistência à saúde e transporte; ônibus entre a sede do Município e seus povoados e comunidades; VII - Garantia de uma educação laica e pluralista nas escolas
 

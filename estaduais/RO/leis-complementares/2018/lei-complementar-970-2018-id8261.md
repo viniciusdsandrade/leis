@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Complementar"
 numero: "970"
 data: 2018-03-27
-ementa: "DISPÕE SOBRE O FUNDO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE &#8211; FUNEDCA E REVOGA A LEI COMPLEMENTAR Nº 667, DE 5 DE JUNHO DE 2012."
+ementa: "DISPÕE SOBRE O FUNDO ESTADUAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE – FUNEDCA E REVOGA A LEI COMPLEMENTAR Nº 667, DE 5 DE JUNHO DE 2012."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 057"
 fonte: "https://sapl.al.ro.leg.br/norma/8261"

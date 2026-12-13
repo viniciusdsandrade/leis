@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7733"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7733/7733_texto_integral.pdf"
 sha256_fonte: "c9b6d96fbe40540204847cfcf0e1c26715725575d6ce35a71e813661e8d1ff03"
-sha256_texto: "e9136bcfb35f19363b904b7c934e9df98e7310f1a51a00f88a5ae1c9992e60de"
+sha256_texto: "7d7f5b31212fd0bc01ce9aedbb719e74017878c97bcc005a87a3dcf67ab2ddef"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ DISPÕE SOBRE A CRIAÇÃO DE UMA COMISSÃO DE FISCALIZAÇÃOQUE VISA FAZER CUMPR
 
 A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Cria­se no Município, uma Comissão de Estudos para implementar a CIPA (Campanha Interna de Prevenção da AIDS),dando cumprimento à Portaria Ministerial n° 3.195, de 10 de julho de 1.988 do Ministério do Trabalho e Ministério da Saúde.
+**Artigo 1º** - Cria-se no Município, uma Comissão de Estudos para implementar a CIPA (Campanha Interna de Prevenção da AIDS),dando cumprimento à Portaria Ministerial n° 3.195, de 10 de julho de 1.988 do Ministério do Trabalho e Ministério da Saúde.
 
-**Artigo 2º** ­ A Comissão terá por finalidade fiscalizar a divulgação de conhecimentos no que se refere à Síndrome de Imunodeficiência Adquirida ­ AIDS, nas empresas.
+**Artigo 2º** - A Comissão terá por finalidade fiscalizar a divulgação de conhecimentos no que se refere à Síndrome de Imunodeficiência Adquirida - AIDS, nas empresas.
 
-**Parágrafo único** ­ A divulgação de que trata este artigo, será feita através de cursos, treinamento de pessoal especializado com adoção de medidas preventivas.
+**Parágrafo único** - A divulgação de que trata este artigo, será feita através de cursos, treinamento de pessoal especializado com adoção de medidas preventivas.
 
-**Artigo 3º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 16 DE SETEMBRO DE 1993
 

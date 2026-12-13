@@ -133,7 +133,7 @@ DA FORMAÇÃO DE PROFISSIONAIS E
 
 SERVIDORES DA EDUCAÇÃO
 
-**Art.7º** A Política de Formação de Profissionais e Servidores da Educação terá como fundamento as dimensões do conhecimento, da prática e do engajamento do profissional por meio da oferta de cursos nas diferentes etapas e modalidades de ensino, além de graduação e pós- graduação stricto e lato sensu, tendo como objetivos:
+**Art.7º** A Política de Formação de Profissionais e Servidores da Educação terá como fundamento as dimensões do conhecimento, da prática e do engajamento do profissional por meio da oferta de cursos nas diferentes etapas e modalidades de ensino, além de graduação e pós-graduação stricto e lato sensu, tendo como objetivos:
 
 I - promover a formação inicial e continuada, em regime de colaboração;
 

@@ -175,7 +175,7 @@ Descartáveis para deglicerolização de células ACP - dispositivo 236
 
 CENTRO AUDITIVO TELEX LTDA / 33.060.302/0001-04
 
-Audiômetro e Analisador de Aparelhos auditivos Callisto  II
+Audiômetro e Analisador de Aparelhos auditivos Callisto ™ II
 
 25351.639747/2021-36 / 10356029018
 
@@ -1031,7 +1031,7 @@ Conjunto de Drenagem Suprapúbico
 
 STRYKER DO BRASIL LTDA / 02.966.317/0001-02
 
-INSTRUMENTAIS INBONE
+INSTRUMENTAIS INBONE™
 
 25351.770810/2021-19 / 80005430706
 

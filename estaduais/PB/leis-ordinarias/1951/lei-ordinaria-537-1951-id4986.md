@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 537 de 5 de setembro de 19 51. Autoriza a abertura do crédito es- pecial de @$ 2.804.689,10, para fins que especifica.
+LEI N. 537 de 5 de setembro de 19 51. Autoriza a abertura do crédito especial de @$ 2.804.689,10, para fins que especifica.
 
 O Governador do Estado da Paraíba, Baço saber que o Poder Legislativo decre ta • eu sanciono a seguinte Lei:
 

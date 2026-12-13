@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - Fica igualmente o Govêrno autorizado a abrir crédito necessário à execução da presente.
 
-**Art. 42** - Esta lei entrará em vigor na data da sua pu- blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa em 23 de Setembro de 7961; 72º da Proclamação da Republica.
+**Art. 42** - Esta lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa em 23 de Setembro de 7961; 72º da Proclamação da Republica.
 
 MLL/.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI NO 586, DE 06 DE SETEMBRO DE 1994. pelo Governador do Matéria vetada Estado e pela Assembléia Legislativa, do Projeto de Lei que mantida "Dispõe sobre a ascensão de servidores estaveis que hajam concluido curso de nivel medio e de graduação su- perior". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia, da Constituição Estadual,
+LEI NO 586, DE 06 DE SETEMBRO DE 1994. pelo Governador do Matéria vetada Estado e pela Assembléia Legislativa, do Projeto de Lei que mantida "Dispõe sobre a ascensão de servidores estaveis que hajam concluido curso de nivel medio e de graduação superior". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia, da Constituição Estadual,
 
 art. 42 79, do nos termos do S promulgo a seguinte Lei: - Os servidores públicos estáveis,
 
@@ -25,12 +25,12 @@ art. 42 79, do nos termos do S promulgo a seguinte Lei: - Os servidores público
 
 **Parágrafo único** o servidor da área - Sendo administrativa, fica dispensada a condição do curso superior ser da mesma área. servidores públicos - Os estáveis
 
-**Art. 2°** ocupantes dos cargos de carreira de nível elementar da Admi- nistração Pública Direta, Fundacional e Autárquica do Estado serão au- de Rondônia, ao concluírem cursos de segundo grau, nível médio no cargo do quadro de tomaticamente enquadrados no mesmo grupo funcional, após devida apresentação do Certi- ficado ou Diploma. servidores públicos estáveis, - Os
+**Art. 2°** ocupantes dos cargos de carreira de nível elementar da Administração Pública Direta, Fundacional e Autárquica do Estado serão au- de Rondônia, ao concluírem cursos de segundo grau, nível médio no cargo do quadro de tomaticamente enquadrados no mesmo grupo funcional, após devida apresentação do Certificado ou Diploma. servidores públicos estáveis, - Os
 
 **Art. 39** cargos de carreira de nível elementar da Admi- ocupantes de nistração Pública Direta, Autárquica e Fundacional do Estado de Rondônia, ao concluírem curso de primeiro grau serão au- em nível imediatamente superior tomaticamente enquadrados grupo ocupacional. dentro do mesmo
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogan-se as disposições em con- trário. ASSEMELÉIA LEGISI IVA,06 de setembro de 1994
+**Art. 50** - Revogan-se as disposições em contrário. ASSEMELÉIA LEGISI IVA,06 de setembro de 1994
 
 Diário Oficlal Pubicado no nº3107 to dia 20 1 0g 17ą

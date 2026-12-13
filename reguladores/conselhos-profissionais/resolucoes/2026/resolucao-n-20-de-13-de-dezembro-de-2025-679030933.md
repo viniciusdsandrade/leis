@@ -1203,13 +1203,13 @@ Período avaliado: ( ) Jan-Abr ( ) Mai-Ago ( ) Set -Dez
 
 A. Identificação do Avaliado
 
- Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+• Nome: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
- Cargo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+• Cargo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
- Unidade/Setor: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+• Unidade/Setor: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
- Gestor Avaliador: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+• Gestor Avaliador: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 1\. CRITÉRIOS DE AVALIAÇÃO
 
@@ -1327,13 +1327,13 @@ Orientar gestores na aplicação correta da Avaliação de Desempenho do CREFITO
 
 2\. Princípios da Avaliação
 
- Objetividade: evitar avaliações subjetivas, pessoais ou emocionais.
+• Objetividade: evitar avaliações subjetivas, pessoais ou emocionais.
 
- Registro: fatos relevantes devem ser anotados ao longo do período.
+• Registro: fatos relevantes devem ser anotados ao longo do período.
 
- Coerência: notas devem refletir comportamentos e entregas reais.
+• Coerência: notas devem refletir comportamentos e entregas reais.
 
- Devolutiva: o gestor deve conversar com o avaliado a cada ciclo.
+• Devolutiva: o gestor deve conversar com o avaliado a cada ciclo.
 
 3\. Critérios e Exemplos Práticos
 
@@ -1343,9 +1343,9 @@ Avalie: cumprimento de prazos, entrega contínua, organização.
 
 Exemplos:
 
- Excelente: entrega tudo antes ou dentro dos prazos; alto volume produtivo.
+• Excelente: entrega tudo antes ou dentro dos prazos; alto volume produtivo.
 
- Abaixo do esperado: atrasos frequentes sem justificativa.
+• Abaixo do esperado: atrasos frequentes sem justificativa.
 
 II - Qualidade Técnica (25%)
 
@@ -1353,9 +1353,9 @@ Avalie: precisão, confiabilidade, aderência aos procedimentos, retrabalho.
 
 Exemplos:
 
- Excelente: trabalho tecnicamente impecável e confiável.
+• Excelente: trabalho tecnicamente impecável e confiável.
 
- Abaixo do esperado: erros recorrentes, retrabalho necessário.
+• Abaixo do esperado: erros recorrentes, retrabalho necessário.
 
 III - Conduta Institucional e Ética (20%)
 
@@ -1363,9 +1363,9 @@ Avalie: postura, respeito, discrição, responsabilidade, cumprimento das normas
 
 Exemplos:
 
- Excelente: postura exemplar, comportamento profissional.
+• Excelente: postura exemplar, comportamento profissional.
 
- Abaixo do esperado: conflitos, descumprimento de normas.
+• Abaixo do esperado: conflitos, descumprimento de normas.
 
 IV - Cooperação e Trabalho em Equipe (15%)
 
@@ -1373,9 +1373,9 @@ Avalie: comunicação, apoio ao time, compartilhamento de conhecimento.
 
 Exemplos:
 
- Excelente: promove integração, ajuda colegas.
+• Excelente: promove integração, ajuda colegas.
 
- Abaixo do esperado: individualismo, resistência a colaborar.
+• Abaixo do esperado: individualismo, resistência a colaborar.
 
 V - Aderência às Metas e Diretrizes (10%)
 
@@ -1393,13 +1393,13 @@ Avalie: contribuição prática ao planejamento estratégico e metas do setor.
 
 5\. Erros que Devem Ser Evitados
 
- "Avaliar por simpatia ou afinidade."
+• "Avaliar por simpatia ou afinidade."
 
- "Dar nota alta para evitar conflito."
+• "Dar nota alta para evitar conflito."
 
- "Avaliar apenas pelo último mês."
+• "Avaliar apenas pelo último mês."
 
- "Comparar entre colegas, não com critérios."
+• "Comparar entre colegas, não com critérios."
 
 Modelo 04 - QUADRO DE CÁLCULO E FÓRMULAS
 

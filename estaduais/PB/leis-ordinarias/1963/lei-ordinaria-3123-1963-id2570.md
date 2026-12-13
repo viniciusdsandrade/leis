@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.123 , de 12 de dezembro de 1963 Eleva subvenção da Ca- sa do Estudante da Paraiba.
+LEI N. 3.123 , de 12 de dezembro de 1963 Eleva subvenção da Casa do Estudante da Paraiba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 1º** - Fica elevada para 7) 3.600.000,00 (três milhões e seiscentos mil cruzeiros) anuais, a subvenção concedi da à Casa do Estudante da Paraíba.
 
-**Art. 20** - A presente Lei entrará em vigor a par- tir de Janeiro do próximo ano, devendo no orçamento do Estado para 1964 ser consignada verba para pagamento da despesa ora cri ada.
+**Art. 20** - A presente Lei entrará em vigor a partir de Janeiro do próximo ano, devendo no orçamento do Estado para 1964 ser consignada verba para pagamento da despesa ora cri ada.
 
 **Art. 30** - Revogam-se as disposições em contrário Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12de dezembro de b963; 75º da Proclamação da República. ecr
 

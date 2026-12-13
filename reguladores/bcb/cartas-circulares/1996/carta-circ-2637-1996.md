@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002637
 
-Cria subtitulos contabeis no COSIF e dispoe sobre o registro de operacoes de "swap" em con- tas de compensacao.
+Cria subtitulos contabeis no COSIF e dispoe sobre o registro de operacoes de "swap" em contas de compensacao.
 
-Tendo em vista o disposto no item 4 da Circular no 1.540, de 06.10.89, ficam criados, no Plano Contabil das Institui- coes do Sistema Financeiro Nacional - COSIF, os subtitulos "Swap" com Garantia e "Swap" de Terceiros, codigos 3.0.6.10.70-7 e 3.0.6.10.80-0, respectivamente, com os atributos UBDIFACTSEROLMNH.
+Tendo em vista o disposto no item 4 da Circular no 1.540, de 06.10.89, ficam criados, no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, os subtitulos "Swap" com Garantia e "Swap" de Terceiros, codigos 3.0.6.10.70-7 e 3.0.6.10.80-0, respectivamente, com os atributos UBDIFACTSEROLMNH.
 
-2. O subtitulo "Swap" com Garantia destina-se ao registro de operacoes garantidas por parte de bolsas de valores e/ou de merca- dorias e de futuros contra o risco de inadimplemento do membro de compensacao da contraparte.
+2. O subtitulo "Swap" com Garantia destina-se ao registro de operacoes garantidas por parte de bolsas de valores e/ou de mercadorias e de futuros contra o risco de inadimplemento do membro de compensacao da contraparte.
 
 3. O subtitulo "Swap" de Terceiros destina-se ao registro de operacoes nas quais a instituicao ou entidade atue exclusivamente como intermediadora nao assumindo quaisquer direitos ou obrigacoes com as contrapartes.
 
@@ -32,7 +32,7 @@ I - no subtitulo "Swap", codigo 3.0.6.10.60-4, pela posicao liquida de cada fami
 
 II - nos subtitulos "Swap" com Garantia e "Swap" de Terceiros, pelo valor do contrato, devendo ser atualizado mensalmente pelo menor valor acumulado dentre os parametros contratados.
 
-5. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+5. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 29 de marco de 1996.
 

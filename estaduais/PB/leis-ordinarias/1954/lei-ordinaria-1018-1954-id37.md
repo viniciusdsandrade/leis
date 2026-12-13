@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, : Faço saber que o Poder Legislativo decret
 
 **Art. 19** - Fica considerada de utilidade públ1- ca a "Escola Doméstica Rural Nossa Senhora de Fátima", locali zada na vila de Remigio, no município de Areia.
 
-**Art. 20** - Esta Lei entrará er vigor a partirda sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 8 de janeiro de 1954; 668 da Proclamação da Re- pública. You temente to ling Dies hacre fonas
+**Art. 20** - Esta Lei entrará er vigor a partirda sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 8 de janeiro de 1954; 668 da Proclamação da República. You temente to ling Dies hacre fonas
 
 Publicado no DIÁRIO OFICIAL desta data SECRETARIA DO GOVÊRNO, 13 de Janeiro de 1954

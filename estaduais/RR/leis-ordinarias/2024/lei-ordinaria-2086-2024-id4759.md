@@ -389,7 +389,7 @@ No Programa 47: Geração de Energia Ação: 2405 De: Apoio e Pesquisa em Energi
 
 a) Secretaria de Estado de Planejamento e Orçamento – SEPLAN
 
-A ação 2267 - Gestão de Sistemas de Informações Sócio-Econômicas e Gerenciais Foi removida Do Programa 90 - Gestão de Informação, Estudo e Pesquisa para o Desenvolvimento Sócio- econômico. Para o Programa 18 - Gestão do Planejamento Governamental
+A ação 2267 - Gestão de Sistemas de Informações Sócio-Econômicas e Gerenciais Foi removida Do Programa 90 - Gestão de Informação, Estudo e Pesquisa para o Desenvolvimento Sócio-econômico. Para o Programa 18 - Gestão do Planejamento Governamental
 
 b) Secretaria de Estado do Trabalho e Bem-Estar Social – SETRABES
 

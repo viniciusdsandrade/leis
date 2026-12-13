@@ -187,7 +187,7 @@ BD FACSPresto Cartridges
 
 BIO ADVANCE DIAGNOSTICOS LTDA / 09.593.438/0001-03
 
-Teste Rápido OnSite COVID-19 IgG/IgM
+Teste Rápido OnSite™ COVID-19 IgG/IgM
 
 25351.200979/2020-17 / 80524900071
 
@@ -315,13 +315,13 @@ SISTEMA PRECISION SPECTRA
 
 80219 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de componentes em sistema / 1696219202
 
-Precision Novi
+Precision Novi™
 
 25351.177763/2016-64 / 10341350869
 
 80219 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de componentes em sistema / 1696221204
 
-Precision Montage MRI
+Precision Montage™ MRI
 
 25351.030152/2017-01 / 10341350915
 
@@ -491,13 +491,13 @@ Cerner FetaLink
 
 ESTABLISHMENT LABS BRASIL PRODUTOS PARA SAUDE LTDA / 08.290.164/0001-02
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid™
 
 25351.590988/2016-04 / 80588390002
 
 80156 - MATERIAL - Alteração de informações do relatório técnico em registro de material de uso médico / 0445259193
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid™
 
 25351.590988/2016-04 / 80588390002
 
@@ -935,7 +935,7 @@ FAMÍLIA DE ALÉRGENOS ESPECÍFICOS CEREAIS, SEMENTES E SEUS DERIVADOS IMMULITE 
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Cateter ViewFlex Xtra ICE
+Cateter ViewFlex™ Xtra ICE
 
 25351.493537/2015-67 / 10332340381
 

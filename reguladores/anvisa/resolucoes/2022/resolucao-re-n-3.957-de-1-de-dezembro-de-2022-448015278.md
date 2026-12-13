@@ -171,7 +171,7 @@ RETRATOR DE INCISÃO DESCARTÁVEL VICARE
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 Ever You Lubrificante Íntimo em Gel
 
@@ -435,7 +435,7 @@ ELETRODO DE AGULHA DESCARTÁVEL ALEPH ELECTRODES
 
 POLITEC IMPORTAÇÃO E COMÉRCIO LTDA / 43.894.609/0001-64
 
-Cochlear Osia® OSI200 Implant
+Cochlear™ Osia® OSI200 Implant
 
 25351.261172/2020-51 / 10178010302
 

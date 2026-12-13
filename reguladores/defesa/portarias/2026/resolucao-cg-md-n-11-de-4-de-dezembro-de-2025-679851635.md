@@ -478,7 +478,7 @@ Considerando o resultado da matriz de priorização acima (tabela 8), apurou-se 
 
 1º (71 pontos): Projeto Rondon, e
 
-2º (63 pontos): Programa Forças no Esporte e Projeto João do Pulo.
+•2º (63 pontos): Programa Forças no Esporte e Projeto João do Pulo.
 
 9.1. Inventário e Catálogo Corporativo do MD
 

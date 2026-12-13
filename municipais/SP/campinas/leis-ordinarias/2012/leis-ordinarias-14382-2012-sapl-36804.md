@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36804"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36804/36804_texto_integral.pdf"
 sha256_fonte: "bbfd1a4f161a6c8cf7ffb929fc5edb912e566ef9ed197c4f538f4505d6043b90"
-sha256_texto: "0bca7694f63be9f096286de55c79468bded5234fb12846b5868858d40a270d88"
+sha256_texto: "4f3bb7cf0c582c9f6a2061a0a216e34fbee2144b119945271938d029448cecb6"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 1º** Fica autorizado o Município de Campinas a realizar e criar o Programa de Incentivo ao Turismo local, bem como o ecoturismo, nos distritos de Sousas e Joaquim Egídio.
 
-**Art. 2º** O presente programa consistirá em concessão de incentivos ﬁscais para pessoas físicas e jurídicas que dele vierem a aderir.
+**Art. 2º** O presente programa consistirá em concessão de incentivos fiscais para pessoas físicas e jurídicas que dele vierem a aderir.
 
 **Art. 3º** O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias contados da publicação desta, através do competente Decreto regulamentador.
 

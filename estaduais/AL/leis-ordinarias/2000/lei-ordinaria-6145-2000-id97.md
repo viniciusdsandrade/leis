@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.145, de 13 de janeiro de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -179,7 +177,7 @@ g) Órgãos Colegiados.
 
 **VII** – Secretaria de Estado da Indústria, do Comércio e Serviços;
 
-**VIII** – Secretaria de Estado da Agricultura, Abastecimento, Pesca e Desenvol-vimento Rural; **(1)**
+**VIII** – Secretaria de Estado da Agricultura, Abastecimento, Pesca e Desenvolvimento Rural; **(1)**
 
 **IX** – Secretaria de Estado de Turismo e Esportes;
 
@@ -213,35 +211,35 @@ Texto anterior: “*Secretaria de Estado da Agricultura, Abastecimento e Pesca�
 
 Gabinete do Secretário, integrado por:
 
-Chefia de Gabinete;
+a) Chefia de Gabinete;
 
-Assessoria de Planejamento e Orçamento;
+b) Assessoria de Planejamento e Orçamento;
 
-Assessoria Técnica;
+c) Assessoria Técnica;
 
-Assessoria de Tecnologia de Informática e Informação;
+d) Assessoria de Tecnologia de Informática e Informação;
 
-Secretaria Administrativa.
+e) Secretaria Administrativa.
 
 **II** – Órgãos de Apoio Administrativo:
 
 Departamento de Administração e Finanças:
 
-Divisão de Recursos Humanos;
+a) Divisão de Recursos Humanos;
 
-Divisão de Controle e Finanças;
+b) Divisão de Controle e Finanças;
 
-Divisão de Serviços Gerais.
+c) Divisão de Serviços Gerais.
 
 **III** – Órgãos de execução:
 
-Diretorias e Coordenadorias;
+a) Diretorias e Coordenadorias;
 
-Gerências Executivas;
+b) Gerências Executivas;
 
-Gerências de Programas;
+c) Gerências de Programas;
 
-Gerências de Projetos.
+d) Gerências de Projetos.
 
 **§ 1º** Deverá ser adotado, preferencialmente, o modelo de administração matricial para a adequação ao sistema de planejamento e gestão, através de redes constituídas por programas e projetos estratégicos.
 

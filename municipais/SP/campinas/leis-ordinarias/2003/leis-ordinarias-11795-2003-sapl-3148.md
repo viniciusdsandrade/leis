@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR AUREL
 fonte: "https://sapl.campinas.sp.leg.br/norma/3148"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3148/3148_texto_integral.pdf"
 sha256_fonte: "5749246a56a8016841f5ca00474f8744cb0f01352c5851dac188dc0e5729fa1a"
-sha256_texto: "ee72a15a93750e186090374e49e9b8badc4f5d06019d79b66e16d46ce695db20"
+sha256_texto: "9e00f57618e82e56d0df53f49e1d4f9dd06ee4748fa7a4015ed7cec20d3bfe65"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.795 DE 03 DE DEZEMBRO DE 2003 DENOMINA RUA CONSTANTINO BELTRAME UMA 
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Rua Constantino Beltrame, o Caminho nº 01 do Núcleo Residencial Parque Social, com início na Rua Ernesto Carlos Reimann e término na Rua Dr. Sylvio Carvalhaes.
+**Art. 1º** - Fica denominada Rua Constantino Beltrame, o Caminho nº 01 do Núcleo Residencial Parque Social, com início na Rua Ernesto Carlos Reimann e término na Rua Dr. Sylvio Carvalhaes.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3625 Autoria: Vereador Aurélio Cláudio
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 03 de dezembro de 2003 IZALENE TIENE Prefeita Municipal Prot. 03/08/3625 Autoria: Vereador Aurélio Cláudio

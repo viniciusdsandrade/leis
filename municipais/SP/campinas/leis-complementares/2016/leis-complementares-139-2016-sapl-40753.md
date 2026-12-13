@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/40753"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2016/40753/40753_texto_integral.pdf"
 sha256_fonte: "5d0d75376aaaeeff902c37335a3600668c230c720fb698c7c48c5ab5566ac5a0"
-sha256_texto: "1099e7a2f5d0848c714ce0b2df7590b2c84337c705a3f45b398c0f9beb6c8edd"
+sha256_texto: "809a092caeed205a1ba83af17563ef826f6b49737bec1a92f5cc55be2c4796b3"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** - As unidades referidas no caput deste artigo poderão adotar o Plantão de Disponibilidade, nos termos do disposto nesta Lei Complementar.
 
-**Art. 3º** - Considera-se Plantão de Disponibilidade a atividade não presencial do médico ou cirurgião-dentista que permanece à disposição das unidades do Hospital Municipal Dr. Mário Gatti, cumprindo jornada de trabalho pré- estabelecida relativa a parte de sua carga horária mensal.
+**Art. 3º** - Considera-se Plantão de Disponibilidade a atividade não presencial do médico ou cirurgião-dentista que permanece à disposição das unidades do Hospital Municipal Dr. Mário Gatti, cumprindo jornada de trabalho pré-estabelecida relativa a parte de sua carga horária mensal.
 
 **Parágrafo único** - O médico ou cirurgião-dentista poderá ser requisitado por intermédio de telefone fixo, telefone celular ou qualquer outro meio de comunicação, devendo ter condições de atendimento presencial em tempo hábil quando solicitado.
 

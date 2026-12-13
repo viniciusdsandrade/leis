@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - o valor dos vencimentos dos membros do Poder Judiciário Estadual passa a ser o constante do Anexo a esta Lei.
 
-**Art. 29** - Continuam em plena eficácia o Parágrafo úni- co do art. 19, o art. 29 e seu Parágrafo único, e o art. 39, todos da Lei n9 5.117, de 07.10.88.
+**Art. 29** - Continuam em plena eficácia o Parágrafo único do art. 19, o art. 29 e seu Parágrafo único, e o art. 39, todos da Lei n9 5.117, de 07.10.88.
 
-**Art. 39** - As vantagens a que se refere esta Lei são ex- tensivas aos inativos e pensionistas Qa respectiva carreira.
+**Art. 39** - As vantagens a que se refere esta Lei são extensivas aos inativos e pensionistas Qa respectiva carreira.
 
 **Art. 49** - É fixado em NCz$ 38,20 (trinta e oito cruza - dos novos e vinte centavos) o valor de cada cota do salário família.
 
@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 69** - As despesas decorrentes da aplicação desta
 
-Lei correrao à conta das dotações próprias consignadas no Orçamento do Estado para o Poder Judiciário, ficando o Poder Executivo autorizado a abrir, no cor rente exercício financeiro, os créditos suplementares que se fizerem necessá- rios.
+Lei correrao à conta das dotações próprias consignadas no Orçamento do Estado para o Poder Judiciário, ficando o Poder Executivo autorizado a abrir, no cor rente exercício financeiro, os créditos suplementares que se fizerem necessários.
 
 ~
 
@@ -45,7 +45,7 @@ nm\_o3 //\_ ..! u\_121' QMil'IFTl·
 
 **Art. 79** - Esta Lei entrará em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 19 de outubro do ano corrente.
 
-**Art. 89** - Revogam-se as disposições em contrá- rio.
+**Art. 89** - Revogam-se as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1989; 1019 da Proclamação da Repúbl~ ca.
 

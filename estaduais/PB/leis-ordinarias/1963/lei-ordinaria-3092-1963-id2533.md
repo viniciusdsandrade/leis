@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 S GOVÊRNO DA PARAIBA
 
-LEI N. 3.092 . de 14 de outubro de 19 63 Autoriza a abertu- ra de crédito especial até .... Cr$ 1.000.000,00, para fim que especifica.
+LEI N. 3.092 . de 14 de outubro de 19 63 Autoriza a abertura de crédito especial até .... Cr$ 1.000.000,00, para fim que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

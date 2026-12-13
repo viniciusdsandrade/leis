@@ -69,7 +69,7 @@ II -
 
 III - todos os servidores públicos civis e mili tares ou qualquer pessoa ou entidade esti pendiada pelos cofres públicos ou não, que derem causa ou perda, subtração ou estrago de valores, bens e materiais do Estado, ou pelos quais este responda.
 
-**Art. 189** - O Tribunal de Contas exercerá vigilância sobre a aquisição, a conservação e empre go de material, comunicando ao Governador e aos Secretários de Estado as irregulari- dades porventura encontradas, para conhe cer.
+**Art. 189** - O Tribunal de Contas exercerá vigilância sobre a aquisição, a conservação e empre go de material, comunicando ao Governador e aos Secretários de Estado as irregularidades porventura encontradas, para conhe cer.
 
 **Art. 190** -
 
@@ -85,7 +85,7 @@ Fls. 04 sões, independendo de sua apreciação as melhorias posteriores; sobre
 
 V - representar aos Poderes do Estado exerci irregularidades que verificar no cio de fiscalização da administração nanceira e orçamentária, dos órgãos a eles subordinados;
 
-VI - conceder prazo razoável para que os gãos da administração pública adotem pro vidências necessárias ao exato cumprimen- to da Lei, se verificar, de ofício ou me diante provocação da Procuradoria Geral da Justiça, ou das auditorias financeiras de e orçamentárias, a irregularidade qualquer despesa, inclusive as decorren tes de contratos administrativos defini dos no Título XI, a concessão inicial de aposentadoria, reformas e pensões;
+VI - conceder prazo razoável para que os gãos da administração pública adotem pro vidências necessárias ao exato cumprimento da Lei, se verificar, de ofício ou me diante provocação da Procuradoria Geral da Justiça, ou das auditorias financeiras de e orçamentárias, a irregularidade qualquer despesa, inclusive as decorren tes de contratos administrativos defini dos no Título XI, a concessão inicial de aposentadoria, reformas e pensões;
 
 VII - sustar a execução do ato, em caso de não atendimento da determinação do inciso an terior, exceto em relação a contratos de qualquer natureza, modalidade ou espécie;
 
@@ -101,13 +101,13 @@ XIII - baixar instrução complementares para a fiel execução deste Capítulo.
 
 Fls. 05 ministração financeira do Estado.
 
-**§ 29** - A realização de auditorias financeiras e orçamentárias, inspeções e perícias - di retas ou indiretas - em órgãos da admi- nistração estadual, quando revestirem a característica especial de controle pré- vio ou concomitante do Tribunal de Con- tas, dependerá de autorização ou requisi ção da Assembléia Legislativa.
+**§ 29** - A realização de auditorias financeiras e orçamentárias, inspeções e perícias - di retas ou indiretas - em órgãos da administração estadual, quando revestirem a característica especial de controle prévio ou concomitante do Tribunal de Contas, dependerá de autorização ou requisi ção da Assembléia Legislativa.
 
-**Art.191** - O Tribunal de Constas dará parecer pré- vio, em sessenta dias, contados da data da entrega, sobre as contas que o Gover- no do Estado prestar anualmente.
+**Art.191** - O Tribunal de Constas dará parecer prévio, em sessenta dias, contados da data da entrega, sobre as contas que o Governo do Estado prestar anualmente.
 
-**§ 19** - As contas do Governo do Estado serão a- presentadas, concomitantemente, ao Tribu nal de Contas e à Assembléia Legislativa dentro de sessenta dias após a abertura do período de Sessão Legislativa subse- quente ao exercicio financeiro.
+**§ 19** - As contas do Governo do Estado serão apresentadas, concomitantemente, ao Tribu nal de Contas e à Assembléia Legislativa dentro de sessenta dias após a abertura do período de Sessão Legislativa subsequente ao exercicio financeiro.
 
-**§ 29** - Não sendo as mesmas enviadas dentro do prazo previsto no § 19. deste artigo, fato será comunicado à Assembleia Legis- lativa.
+**§ 29** - Não sendo as mesmas enviadas dentro do prazo previsto no § 19. deste artigo, fato será comunicado à Assembleia Legislativa.
 
 **Art.193** I
 
@@ -117,17 +117,17 @@ III - solicitara esclarecimentos de atos das autoridades quanto à administraç�
 
 IV - procederá, após a prestação das respecti
 
-Fls. 06 vas contas, as inspeções ordinári- as, necessárias ao esclarecimento de dúvidas ou omissões nelas contidas.
+Fls. 06 vas contas, as inspeções ordinárias, necessárias ao esclarecimento de dúvidas ou omissões nelas contidas.
 
 **§ 19** - As inspeções extraordinárias e es peciais poderão ser prévias ou con comitantes, e ocorrerão por autori zação ou determinação expressa da Assembléia Legislativa;
 
-**§ 29** - Nenhum processo, documento ou infor mação relativos a execução de atos de administração financeira e orça mentárias poderá ser sonegado ao Tribunal de Contas em suas inspe- ções, sob qualquer pretexto.
+**§ 29** - Nenhum processo, documento ou infor mação relativos a execução de atos de administração financeira e orça mentárias poderá ser sonegado ao Tribunal de Contas em suas inspeções, sob qualquer pretexto.
 
-**§ 39** - Em caso de sonegação, o Tribunal de Contas concederá prazo razoável pa ra apresentação da documentação ou informação desejada, e, não sendo atendido, comunicará o fato a auto ridade superior da entidade ou po- der subordinante, para conhecer.
+**§ 39** - Em caso de sonegação, o Tribunal de Contas concederá prazo razoável pa ra apresentação da documentação ou informação desejada, e, não sendo atendido, comunicará o fato a auto ridade superior da entidade ou poder subordinante, para conhecer.
 
-**§ 49** - O Tribunal de Contas comunicará autoridade do Poder respectivo resultado das inspeções e auditori as que realizar, apresentando, quan do necessário, à Assembléia Legis- lativa, relatórios e informações so bre irregularidades que verificar.
+**§ 49** - O Tribunal de Contas comunicará autoridade do Poder respectivo resultado das inspeções e auditori as que realizar, apresentando, quan do necessário, à Assembléia Legislativa, relatórios e informações so bre irregularidades que verificar.
 
-**§ 58** - As auditorias, inspeções e períci- as ocorrerão, sempre, em caráter si giloso, incorrendo em falta grave, qualquer (VETADO) que se manifestar publicamente sobre as mesmas até o julgamento definitivo das a contas com que se relacionem.
+**§ 58** - As auditorias, inspeções e perícias ocorrerão, sempre, em caráter si giloso, incorrendo em falta grave, qualquer (VETADO) que se manifestar publicamente sobre as mesmas até o julgamento definitivo das a contas com que se relacionem.
 
 **Art. 194** - O controle da execução orçamentá - ria pelo Poder Legislativo, com au xílio do Tribunal de Contas, terá por objetivo verificar a regulari dade das contas a partir de sua exa
 
@@ -139,7 +139,7 @@ I - O Governador do Estado prestará, anualmente, à Assembléia Legislativa, de
 
 II - a Assembléia Legislativa, com base no parecer prévio do Tribunal de Contas, julgará, no cur so da Sessão Legislativa em que forem recebi das, as contas do Governo do Estado;
 
-III - considerar-se-ão aprovadas as contas do Gover no do Estado se a Assembléia Legislativa so bre as mesmas não se manifestar, em definiti- vo, no prazo do inciso anterior;
+III - considerar-se-ão aprovadas as contas do Gover no do Estado se a Assembléia Legislativa so bre as mesmas não se manifestar, em definitivo, no prazo do inciso anterior;
 
 IV - o Tribunal de Contas dará parecer prévio, em sessenta dias, sobre as contas que o Governo do Estado prestar anualmente e, não sendo es tas enviadas dentro do prazo, o fato sera co municado à Assembléia Legislativa, devendo o Tribunal, em qualquer caso, apresentar minu cioso relatório do exercício financeiro encer rado;
 

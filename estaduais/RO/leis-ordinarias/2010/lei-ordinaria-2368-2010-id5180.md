@@ -79,7 +79,7 @@ Governo do Estado de Rondônia GOVERNADORIA
 
 § Io. O remanejamento de que trata o caput deste artigo será realizado através de atos pró prios do Chefe do Poder Executivo, dos Presidentes do Tribunal de Justiça, da Assembléia Le gislativa e do Tribunal de Contas do Estado, do Procurador Geral do Ministério Público e do Defensor Geral da Defensoria Pública.
 
-§ 2o. Inclui-se na autorização disposta no caput deste artigo, o uso pelo Instituto de Previ dência dos Servidores Públicos- IPERON e de seus fundos, na forma da Legislação Previdenci- ária, da reserva própria do regime previdenciário.
+§ 2o. Inclui-se na autorização disposta no caput deste artigo, o uso pelo Instituto de Previ dência dos Servidores Públicos- IPERON e de seus fundos, na forma da Legislação Previdenciária, da reserva própria do regime previdenciário.
 
 § 3o. Incluem-se na autorização disposta no caput deste artigo, os remanejamentos entre as fontes de recursos próprios e de contrapartida.
 
@@ -137,7 +137,7 @@ Governo do Estado de Rondônia GOVERNADORIA
 
 **Art. 19.** Esta Lei entra em vigor na data de sua publicação, produzindo efeitos a partir de Io de janeiro de 2011.
 
-Palácio do Governo do Estado de Rondônia, em brode2010, 122° da Repú- blica.
+Palácio do Governo do Estado de Rondônia, em brode2010, 122° da República.
 
 JOÃO APARECIDO CAHULLA lovernador
 
@@ -397,7 +397,7 @@ Transferências de Recursos do Fundo Nacional de Assistência 1.7.2.1.34.00 A 32
 
 Transferências de Recursos do Fundo Nacional do Desenvolvimento 1.7.2.1.35.00 S 35.206.000 da Educação - FNDE 1.7.2.1.35.01 Transferências do Salário Educação A 3208 17.808.000
 
-1.7.2.1.35.03 Transferências Diretas do FNDE- PNAE A 3222 15.338.000
+1.7.2.1.35.03 Transferências Diretas do FNDE-PNAE A 3222 15.338.000
 
 1.7.2.1.35.04 Transferências Diretas do FNDE - PNATE A 3222 2.060.000
 
@@ -1899,7 +1899,7 @@ f Lei n° 2.368, de 22 de dezembro de 2010 Quadro de Detalhamento de Dotações 
 
 Quadro de Detalhamento de Dotações Referente ao Exercício de 2011
 
-TOTAL DA UNIDADE Total Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização daDívida Reserva de Contingência 506.542.849 392.516.003 0 108.162.626 5.864.220 0 0 0 15.000 -SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA- SESDEC RS 1.00 15. 011 - FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL - FUNRESPOL Especificação Esfera Natureza FR Valor
+TOTAL DA UNIDADE Total Pessoal e Encargos Sociais Juros e Encargos da Dívida Outras Despesas Correntes Investimentos Inversões Financeiras Amortização daDívida Reserva de Contingência 506.542.849 392.516.003 0 108.162.626 5.864.220 0 0 0 15.000 -SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA-SESDEC RS 1.00 15. 011 - FUNDO ESPECIAL DE REEQUIPAMENTO POLICIAL - FUNRESPOL Especificação Esfera Natureza FR Valor
 
 1.823.000 15.011.06.181.1251.1304REEQUIPAR UNIDADES DA POLÍCIA CIVIL Reequipamento das unidades de Policia Civil e Policia Técnica. FISCAL 4.4.90 202 1.823.000
 
@@ -3765,7 +3765,7 @@ Garantir o pagamento mensal da remuneração dos servidores do quadro efetivo, c
 
 RS 1,00 Programa de Trabalho 4.040.000.00 4.040000 2639 INDENIZAR AUXÍLIO TRANSPORTE. SAÚDE E ALIMENTAÇÃO Fiscal AOS SERVIDORES DO TRIBUNAL DE CONTAS
 
-Assegurar o deslocamento dos servidores no itinerário residência- trabalho-residència, auxiliando-os com indenização de auxilio- transporte. Assegurar o pagamento dos auxílios saúde e alimentação previstos em lei para todos os servidores componentes do quadro do TCE-RO.
+Assegurar o deslocamento dos servidores no itinerário residência-trabalho-residència, auxiliando-os com indenização de auxilio-transporte. Assegurar o pagamento dos auxílios saúde e alimentação previstos em lei para todos os servidores componentes do quadro do TCE-RO.
 
 1.460.000.00 2971 INDENIZARAUXÍLIOMORADIA LEGALMENTE INSTITUÍDO
 
@@ -4991,7 +4991,7 @@ Manter as atividades das Unidades da Polícia Civil
 
 Programa de Trabalho R$1,00
 
-SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA- SESDEC
+SECRETARIA DE ESTADO DE SEGURANÇA, DEFESA E CIDADANIA-SESDEC
 
 FUNDO ESPECIAL DO CORPO DE BOMBEIROS MILITAR - FUNESBOM
 
@@ -5047,7 +5047,7 @@ Programa de Trabalho R$1,00
 
 15.000 SECRETARIA DE ESTADO DE SEGURANÇA. DEFESA E CIDADANIA - SESDEC
 
-15. 0020 DEPARTAMENTO ESTADUALDE TRÂNSITO- DETRAN
+15. 0020 DEPARTAMENTO ESTADUALDE TRÂNSITO-DETRAN
 
 Especificação Esfera Pessoal e Encargos Juros e Encargos da Outras Despesas Investimentos Inversões Amortização da Divida Reserva de Total Dívida Correntes Financeiras Contingência
 
@@ -5461,7 +5461,7 @@ Atender a usuários com serviços especializados em internações e ambulatoriai
 
 1.610.495,00 2133 OFERECER ATENDIMENTO ESPECIALIZADO EM DOENÇAS INFE CTO-CONTAGIOSAS - CEMETRON
 
-Oferecer a usuários tratamento especializado em doenças infecto- contagiosas - CEMETRON.
+Oferecer a usuários tratamento especializado em doenças infecto-contagiosas - CEMETRON.
 
 1.313.108,00 2134 OFERECER ATENDIMENTO AMBULATORIAL ESPECIALIZADO DA Fiscal
 
@@ -5995,7 +5995,7 @@ Manutenção e funcionamento das atividades da Junta Comercial do Estado de Rond
 
 -JUCER
 
-Assegurar o deslocamento dos servidores no itinerário residência- trabalho-residência e contribuir para a melhoria de vida dos servidores da JUCER. viabilizando o pagamento mensal de auxilio saúde direto a todos os servidores e auxilio saúde condicionado aos servidores, mediante comprovação de adesão a plano de saúde.
+Assegurar o deslocamento dos servidores no itinerário residência-trabalho-residência e contribuir para a melhoria de vida dos servidores da JUCER. viabilizando o pagamento mensal de auxilio saúde direto a todos os servidores e auxilio saúde condicionado aos servidores, mediante comprovação de adesão a plano de saúde.
 
 650.000,00 2576 ATENDER A SERVIDORES COM AUXILIO ALIMENTAÇÃO Fiscal
 

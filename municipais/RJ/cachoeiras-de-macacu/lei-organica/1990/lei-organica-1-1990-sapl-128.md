@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cachoeirasdemacacu.rj.leg.br/norma/128"
 fonte_texto: "https://sapl.cachoeirasdemacacu.rj.leg.br/media/sapl/public/normajuridica/1990/128/lei_organica_-_atualizada_25-11.pdf"
 sha256_fonte: "7cb7454ace236bf2c36a1829295bc8b7d4e207b8f89911da975d5a75ed2dcbc2"
-sha256_texto: "523b0010dc5c13915e3bda893396e809fbd0a19e63cf28022c56be3113d5400f"
+sha256_texto: "b3d9a8d4f31fd0ec44066444c92f2af0888a698c9e9993ee1ed07cd5eb511a87"
 baixado_em: "2026-10-15"
 ---
 
@@ -351,7 +351,7 @@ XI – Incentivar a organização comunitária e estimular as entidades existent
 
 **§1º** - A lei poderá estabelecer outros símbolos, dispondo sobre o seu uso no território do Município.
 
-**§2º** - As alterações nos símbolos do Município somente poderão ser realizadas por meio de Lei Complementar, vedadas imagens, slogans ou similares que identinquem determinada ideologia, grupo político ou pessoa, mantendo-se os símbolos neutros, identificando somente o ente político- administrativo(Municipio)." (Redação dada pela Emenda 013, de 10 de janeiro de 2019).
+**§2º** - As alterações nos símbolos do Município somente poderão ser realizadas por meio de Lei Complementar, vedadas imagens, slogans ou similares que identinquem determinada ideologia, grupo político ou pessoa, mantendo-se os símbolos neutros, identificando somente o ente político-administrativo(Municipio)." (Redação dada pela Emenda 013, de 10 de janeiro de 2019).
 
 ▪ Capítulo II Da Divisão Administrativa do Município
 
@@ -381,7 +381,7 @@ II – Dispor sobre a administração, utilização e alienação de seus bens;
 
 III – Elaborar a Lei de Diretrizes Gerais e de Desenvolvimento Urbano, o Plano Diretor, o Plano de Controle de Uso, parcelamento e ocupação do solo urbano e o Código de Obras;
 
-IV – Manter, com a cooperação técnica e financeira da União e do Estado, programa de educação pré- escolar e de ensino fundamental;
+IV – Manter, com a cooperação técnica e financeira da União e do Estado, programa de educação pré-escolar e de ensino fundamental;
 
 V – Instituir, executar e apoiar programas educacionais e culturais que propiciem o pleno desenvolvimento da criança e do adolescente;
 
@@ -809,7 +809,7 @@ Parágrafo Único – O Presidente da Câmara Municipal de Cachoeiras de Macacu,
 
 **Art. 60** – A explicação das razões de fato e de direito será condição de validade doa atos administrativos expedidos pelos órgãos da administração direta, autárquica e funcional dos Poderes Municipais, excetuados aqueles cuja motivação a lei reserva discricionalidade da autoridade administrativa, que, todavia, fica vinculada aos motivos, na hipótese de os enunciar. (Retificado pela Errata n°6)
 
-**Art. 1°** §1º(Retificado pela Errata n°7) – A administração pública tem o dever de anular os próprios atos, quando eivados de erros ou vícios que os tornem ilegais, bem como a faculdade de revogá- las, por motivo de conveniência ou oportunidade, respeitados neste caso os direitos adquiridos, além de observado em qualquer circunstância, o devido processo legal.
+**Art. 1°** §1º(Retificado pela Errata n°7) – A administração pública tem o dever de anular os próprios atos, quando eivados de erros ou vícios que os tornem ilegais, bem como a faculdade de revogá-las, por motivo de conveniência ou oportunidade, respeitados neste caso os direitos adquiridos, além de observado em qualquer circunstância, o devido processo legal.
 
 **§2°** - A autoridade que, ciente de vício invalidador de ato administrativo, deixar de saná-lo, incorrerá nas penalidades da lei pela omissão, sem prejuízo das sanções previstas no art. 37, §4º da Constituição Federal, se for o caso.
 
@@ -1233,7 +1233,7 @@ c) Durante o período referido na alínea anterior, o Presidente da Câmara Muni
 
 d) Será dada publicidade na imprensa local e no órgão oficial, do parecer e da resolução que concluírem pela rejeição das contas, encaminhando-os ao Ministério Público para as providências cabíveis;
 
-XII – Proceder a convocação do Prefeito, quando não apresentadas as contas no prazo legal, sujeitando- se este às sanções cabíveis;
+XII – Proceder a convocação do Prefeito, quando não apresentadas as contas no prazo legal, sujeitando-se este às sanções cabíveis;
 
 XIII – Estabelecer normas sobre despesas destinadas a Vereadores em missão de representação da Câmara;
 
@@ -1505,7 +1505,7 @@ Parágrafo Único – Caberá à Câmara Municipal, no prazo de três meses, ap�
 
 **§4º** - As contas do Município ficarão, no decurso de prazo de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
 
-**§5º** - As contas relativas à aplicação dos recursos transferidos pela União e Estado serão prestadas na forma da legislação federal e estadual em vigor, podendo o Município suplementá- las, sem prejuízo de sua inclusão na prestação anual de Contas.
+**§5º** - As contas relativas à aplicação dos recursos transferidos pela União e Estado serão prestadas na forma da legislação federal e estadual em vigor, podendo o Município suplementá-las, sem prejuízo de sua inclusão na prestação anual de Contas.
 
 ##### Seção VIII Da Procuradoria da Câmara Municipal
 
@@ -2219,7 +2219,7 @@ II – Não conclusão das obras constantes do projeto aprovado em trinta e seis
 
 **§2º** - O proprietário do solo não terá os mesmos direitos em relação ao espaço aéreo, considerado de propriedade coletiva.
 
-**§3º** - Em cada lote será garantido o direito de construção de apenas o equivalente a duas vezes a área do terreno. Daí para cima será necessário permissão especial do Poder Executivo, pagando- se a Prefeitura o que for estipulado em Lei para avançar na ocupação vertical do espaço, obedecido o gabarito máximo que for estabelecido no Plano Diretor ou nos Projetos de Estrutura Urbana.
+**§3º** - Em cada lote será garantido o direito de construção de apenas o equivalente a duas vezes a área do terreno. Daí para cima será necessário permissão especial do Poder Executivo, pagando-se a Prefeitura o que for estipulado em Lei para avançar na ocupação vertical do espaço, obedecido o gabarito máximo que for estabelecido no Plano Diretor ou nos Projetos de Estrutura Urbana.
 
 **§4º** - O proprietário de lote urbano que o abonar, causando poluição ambiental, prejudicando os lotes contíguos, estarão sujeitos a pena pecuniária, nos termos da lei.
 
@@ -2323,7 +2323,7 @@ Parágrafo Único – As atividades poluidoras deverão dispor de bacias de cont
 
 **Art. 209** – As edificações somente serão licenciadas, se comprovada a existência de redes de esgoto sanitário e de estação de tratamento capacitadas para o atendimento das necessidades de esgotamento sanitário a serem criadas.
 
-**§1º** - Caso exista o sistema de esgotamento sanitário, caberá ao incorporador prover toda infra- estrutura necessária, incluindo-se aí tratamento de esgotos, ficando a cargo da empresa concessionária do serviço de esgotos a responsabilidade pela operação e manutenção da rede e das instalações do sistema.
+**§1º** - Caso exista o sistema de esgotamento sanitário, caberá ao incorporador prover toda infra-estrutura necessária, incluindo-se aí tratamento de esgotos, ficando a cargo da empresa concessionária do serviço de esgotos a responsabilidade pela operação e manutenção da rede e das instalações do sistema.
 
 **§2º** - Em residências isoladas, em áreas rurais, será permitido o tratamento com dispositivos individuais utilizando-se o subsolo como corpo receptor, desde que afastado do lençol utilizado para o abastecimento de água.
 
@@ -2417,7 +2417,7 @@ cultivo de mudas e essências florestais, nativas, exóticas e de mudas frutífe
 
 **Art. 225** – As Cooperativas Agrícolas ou Entidades com atividades similares, terão dentre outras finalidades, estimular o beneficiamento da produção de seus cooperados, assistindo-os juntamente com o de Público.
 
-**Art. 226** – Estarão vinculados ao Programa de Desenvolvimento Rural as atividades agropecuárias, agro- industriais, reflorestamento, proteção ao meio ambiente e bem estar social, objetivando com isto a infra- estrutura física e de serviços na Zona Rural.
+**Art. 226** – Estarão vinculados ao Programa de Desenvolvimento Rural as atividades agropecuárias, agro-industriais, reflorestamento, proteção ao meio ambiente e bem estar social, objetivando com isto a infra-estrutura física e de serviços na Zona Rural.
 
 **Art. 227** – Ao Município caberá repassar, após celebração de convênios para manutenção do Serviço Oficial de Assistência Técnica e Extensão Rural, a dotação mínima correspondente a 2 (dois por cento) do Fundo de Participação do Município (FPM) previsto para o exercício e será transferido em duodécimo como Renda de sua privativa administração, para prestação de serviços inerentes à sua função social econômica.
 
@@ -2829,7 +2829,7 @@ IV – Planejar e executar as ações de vigilância sanitária e epidemiológic
 
 V – Normatizar e executar, no âmbito do município, a política nacional de insumos e equipamentos para a saúde;
 
-VI – Implementar, mediante ação conjunta nas áreas de Educação e Saúde, garantia dos alunos da Rede Pública de Ensino, acompanhamento médico e odontológico e para as crianças que ingressarem no pré- escolar, exames e tratamento oftalmológico e psicológico.
+VI – Implementar, mediante ação conjunta nas áreas de Educação e Saúde, garantia dos alunos da Rede Pública de Ensino, acompanhamento médico e odontológico e para as crianças que ingressarem no pré-escolar, exames e tratamento oftalmológico e psicológico.
 
 VII – Criar e implantar o Sistema Municipal Público de Sangue, componentes e derivados (SMSCD) para garantir a auto-suficiência, assegurando a preservação da saúde do doador e do receptor de sangue, integrado ao Sistema Nacional de Sangue, Componentes e Derivados:
 
@@ -3129,7 +3129,7 @@ Parágrafo Único – É obrigatório o cumprimento do turno das obrigações co
 
 **Art. 317** – O Município garantirá a todos o pleno exercício dos direitos culturais e acesso a fontes da cultura municipal e incentivará a valorização e a difusão das manifestações culturais.
 
-**Art. 318** – O Município protegerá as manifestações das culturas populares brasileiras e afro- brasileiras, e das de outros grupos participantes do processo da cultura nacional.
+**Art. 318** – O Município protegerá as manifestações das culturas populares brasileiras e afro-brasileiras, e das de outros grupos participantes do processo da cultura nacional.
 
 **Art. 319** – A lei disporá sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos municipais.
 

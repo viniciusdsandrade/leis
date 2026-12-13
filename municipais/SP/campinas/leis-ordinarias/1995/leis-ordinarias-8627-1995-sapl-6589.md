@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR STANL
 fonte: "https://sapl.campinas.sp.leg.br/norma/6589"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6589/6589_texto_integral.pdf"
 sha256_fonte: "253654203e54ffcb5b7f7785efaa30aefee216f57433eb6a952d450aae2d26de"
-sha256_texto: "8916038da3009e4e39f27e807eb3368399226714f015c934644bd246ac2c4ae8"
+sha256_texto: "0dc39231951efe1127954b6fa2e466e02563129a4d197f3c229f692e3dc891b2"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA PRAÇA ANTONIO PAVAN, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMPINAS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Praça Antonio Pavan a praça sem designação do Parque Industrial, situada entre as Ruas Francisco Alves de Almeida, Ana Jacinta de Andrade Couto e passagem de pedestres na quadra 20.
+**Artigo 1º** - Fica denominada Praça Antonio Pavan a praça sem designação do Parque Industrial, situada entre as Ruas Francisco Alves de Almeida, Ana Jacinta de Andrade Couto e passagem de pedestres na quadra 20.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 12 de dezembro de 1995
 

@@ -21,7 +21,7 @@ LEI N.° 2.988 , de 16 de Março de 19 63 Autoriza o Poder Executivo a alienar t
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - É o Poder Executivo autorizado a alienar, mediante concorrência pública, nos térmos do art. 217, do Decreto -Lei n° 445, de 18 de Junho de 1943, um terreno, agora pertencen- te ao Patrimônio do Estado, por reversão automática, medindo du zentos e oitenta metros quadrados e vinte decímetros quadrados ( 280,20 mº), con trinta e sete (37) metros de frente, situado na rua Barão do Triunfo, esquina com a rua Desembargador Trindade , nesta Capital.
+**Art. 18** - É o Poder Executivo autorizado a alienar, mediante concorrência pública, nos térmos do art. 217, do Decreto -Lei n° 445, de 18 de Junho de 1943, um terreno, agora pertencente ao Patrimônio do Estado, por reversão automática, medindo du zentos e oitenta metros quadrados e vinte decímetros quadrados ( 280,20 mº), con trinta e sete (37) metros de frente, situado na rua Barão do Triunfo, esquina com a rua Desembargador Trindade , nesta Capital.
 
 **Art. 28** - Fica revogada a Lei N$ 1.570, de 31 de outubro de 1956.
 

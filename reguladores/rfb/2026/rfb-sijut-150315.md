@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150315
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150315/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150315"
-sha256_texto: "e0abb718cdf8bb1ca5d4d78cd4d509249f30edf66e42ef9d83d39ff2ec06d8ff"
+sha256_texto: "74c6d68ef2c6c260d49e9e373ccd319ab12ee2563ebe3c56ea135ac7ef041662"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98099, de 24 de março de 2026
@@ -118,7 +118,7 @@ outros aparelhos devem ser classificados na posição apropriada para o aparelho
 
 [sublinhou-se]
 
-12. Desta forma, em conformidade com a Nota 7 do Capítulo 85, a mercadoria classifica- se, com o uso da RGI 1, na posição 85.24.
+12. Desta forma, em conformidade com a Nota 7 do Capítulo 85, a mercadoria classifica-se, com o uso da RGI 1, na posição 85.24.
 
 13. Por sua vez, a RGI 6 determina que:
 

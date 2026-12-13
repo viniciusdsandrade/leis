@@ -18,7 +18,7 @@ baixado_em: 2026-10-13
 
 AUtOrANDSASON E DI VEIDIAN D.O. n° 0S5 \_de26/03/2g
 
-LEI N° 4.463, DE 22 DE MARÇO DE 2019. Dispõe sobre a regulamentação das condi- ções de repouso dos profissionais de enfer- magem nas instituições de saúde privadas do Estado de Rondônia.
+LEI N° 4.463, DE 22 DE MARÇO DE 2019. Dispõe sobre a regulamentação das condições de repouso dos profissionais de enfermagem nas instituições de saúde privadas do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 38** - Os atuais cargos isolados de Enge - nheiros e Químicos do Estado passam e ser classificados no Pa drão "jr..
 
-Art. 40% Esta Lei intrará en vigor na data de sua publicação, ficando o Poder Executivo autorizado a abrir o crédito especial necessário è sua execução, no presente exercí- cio.
+Art. 40% Esta Lei intrará en vigor na data de sua publicação, ficando o Poder Executivo autorizado a abrir o crédito especial necessário è sua execução, no presente exercício.
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO GOVERNADOR, 17-ABRIL-1956, SECRETARIO DO GOVORNO
 

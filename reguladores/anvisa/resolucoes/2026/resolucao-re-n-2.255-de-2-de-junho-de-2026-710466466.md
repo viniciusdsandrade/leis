@@ -56,7 +56,7 @@ EUCERIN PROTEÇÃO SOLAR GEL CREME
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PROTETOR SOLAR PRO-SUN FPS 50
 

@@ -21,7 +21,7 @@ LEI N.° 4.690 , de 24 de de 19 85 abril Reconhece de Utilidade Pública à Asso
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação Doutor Antônio Santiago (ADAS), com sede na Cidade de Ita- baiana deste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação Doutor Antônio Santiago (ADAS), com sede na Cidade de Itabaiana deste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 

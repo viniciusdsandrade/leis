@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/29002/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/29002/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "29002"
-sha256_texto: "95956e50425b63df669539d9a4e744d0395332cc600c358a43fdbe2e77e7361b"
+sha256_texto: "e7953afbae85a1717519cfc098d6ce07ba6675a315277827e95b8b24cf229d06"
 baixado_em: "2026-10-21"
 ---
 # Portaria SRF nº 633, de 19 de maio de 1997
@@ -29,6 +29,6 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, tendo em vista o
 
 **Art. 3º** O prazo de permissão será de dez anos.
 
-**Art. 4º** Esta Portaria entra em vigor na data de sua publi- cação.
+**Art. 4º** Esta Portaria entra em vigor na data de sua publicação.
 
 EVERARDO MACIEL

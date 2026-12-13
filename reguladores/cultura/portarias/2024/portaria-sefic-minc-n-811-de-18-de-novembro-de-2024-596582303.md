@@ -1081,7 +1081,7 @@ Valor Aprovado: R$ 325.231,50
 
 Prazo de Captação: 19/11/2024 à 31/12/2024
 
-Resumo do Projeto: A proposta prevê a montagem, ensaios e realização de temporada do espetáculo teatral inédito "Alguma coisa falta aqui. Esta comédia, idealizada em 2021 por um grupo de atores do Rio de Janeiro, trata do vazio e do sentido da vida. Através de esquetes de humor, a peça aborda questões da juventude e do mundo contemporâneo. Em formato de esquetes, a peça se apresenta como uma linha do tempo desorganizada da multiplicidade de temas e angústias que nos deparamos durante a transição das gerações jovem/adulto, apresentando as sensações que transitam constantemente entre o excesso e a falta. O projeto ainda conta com um ensaio aberto, rodas de bate-papo entre o elenco e o público presente e uma oficina gratuita.
+Resumo do Projeto: A proposta prevê a montagem, ensaios e realização de temporada do espetáculo teatral inédito "Alguma coisa falta aqui’’. Esta comédia, idealizada em 2021 por um grupo de atores do Rio de Janeiro, trata do vazio e do sentido da vida. Através de esquetes de humor, a peça aborda questões da juventude e do mundo contemporâneo. Em formato de esquetes, a peça se apresenta como uma linha do tempo desorganizada da multiplicidade de temas e angústias que nos deparamos durante a transição das gerações jovem/adulto, apresentando as sensações que transitam constantemente entre o excesso e a falta. O projeto ainda conta com um ensaio aberto, rodas de bate-papo entre o elenco e o público presente e uma oficina gratuita.
 
 2410223 - CINE SÃO JOÃO APRESENTA: LISBELA E O PRISIONEIRO
 
@@ -2059,7 +2059,7 @@ Valor Aprovado: R$ 498.153,35
 
 Prazo de Captação: 19/11/2024 à 31/12/2024
 
-Resumo do Projeto: O projeto visa apresentação Musical, em Salvador/BA, do SERTÃO SINFÔNICO com Val Macambira e Orquestra, para Gravação de áudios, Registro Videográfico e convidados - Ação formativa cultural: Oficinas / Workshops / Seminários e Audiovisuais: Temas: Ensaio Aberto, Apresentação/Gravação de Música Regional e Erudita, Economia Criativa e Sustentabilidade Ambiental, para alunos e professores das escolas públicas da região.
+Resumo do Projeto: O projeto visa apresentação Musical, em Salvador/BA, do ‘SERTÃO SINFÔNICO’ com Val Macambira e Orquestra, para Gravação de áudios, Registro Videográfico e convidados - Ação formativa cultural: Oficinas / Workshops / Seminários e Audiovisuais: Temas: Ensaio Aberto, Apresentação/Gravação de Música Regional e Erudita, Economia Criativa e Sustentabilidade Ambiental, para alunos e professores das escolas públicas da região.
 
 2410143 - RUIVIM CANTOR: FORRÓ E VAQUEJADA
 

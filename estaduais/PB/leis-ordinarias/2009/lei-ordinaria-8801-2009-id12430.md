@@ -35,4 +35,4 @@ Art. 2" Os centros de formação de condutores para cumprir o disposto no artigo
 
 **Art. 5°** Revogam-se as disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pesso:a'Ide Iilalo ,du!(j(JÇ':'l; 121" da Proclamação da República. (~ JO R ~~A~""­ G ernador ./
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pesso:a'Ide Iilalo ,du!(j(JÇ':'l; 121" da Proclamação da República. (~ JO R ~~A~""- G ernador ./

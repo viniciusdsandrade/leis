@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002726
 
-Estabelece criterio de calculo dos in- dices e percentuais de remuneracao dos depositos de poupanca.
+Estabelece criterio de calculo dos indices e percentuais de remuneracao dos depositos de poupanca.
 
-Tendo em vista duvidas suscitadas pelo mercado finan- ceiro, esclarecemos que os indices e os percentuais de remuneracao dos depositos de poupanca devem ser arredondados para a 6. (sexta) e a 4. (quarta) casas decimais, respectivamente, segundo as Regras de Arredondamento na Numeracao Decimal (NBR 5891) estabelecidas pela As- sociacao Brasileira de Normas Tecnicas - ABNT, conforme os exemplos a seguir:
+Tendo em vista duvidas suscitadas pelo mercado financeiro, esclarecemos que os indices e os percentuais de remuneracao dos depositos de poupanca devem ser arredondados para a 6. (sexta) e a 4. (quarta) casas decimais, respectivamente, segundo as Regras de Arredondamento na Numeracao Decimal (NBR 5891) estabelecidas pela Associacao Brasileira de Normas Tecnicas - ABNT, conforme os exemplos a seguir:
 
 I - arredondamentos "para cima":
 
@@ -34,7 +34,7 @@ TR a ser utilizada = 0,6489% Indice apurado: 1,006489 x 1,005 = 1,011521445 Indi
 
 TR a ser utilizada = 0,6900% Indice apurado: 1,006900 x 1,005 = 1,011934500 Indice arredondado = 1,011934 Percentual correspondente = 1,1934%
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 3. Fica revogada a Carta-Circular n. 2.689, de 16.10.96.
 

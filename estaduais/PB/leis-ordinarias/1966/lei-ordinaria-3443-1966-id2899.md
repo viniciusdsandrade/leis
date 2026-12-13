@@ -21,7 +21,7 @@ LEI n° 3. 443, de 6 de novembro de 1966. Dispõe sôbre o exercício dos Cul to
 
 O GOVERNADOR DO ESTADO DA PARAIBA, usan do das atribuições que lhe confere o art. 33, da Conatituição do Estado, combinado com o art. 59, do Ato Institucional n° 2, de 27 de outubro de 1865 e com o art. 32, $ 39, da Emenda Constitucional n° 1, de 22 de de - zembro de 1865, sanciona e promulga a seguinte Lei:
 
-**Art. 1º** - E assegurado o livre exercício dos Cultos Africanos em todo o território do Estado da Paraíba, observadas as dispo- sições constantes desta lei.
+**Art. 1º** - E assegurado o livre exercício dos Cultos Africanos em todo o território do Estado da Paraíba, observadas as disposições constantes desta lei.
 
 **Art. 2º** - O funcionamento dos cultos de que trata a presente Lei será em cada caso autorizado pela Secretaria da Segurança Pú blica, mediante a constatação de que se encontram satisfeitas as seguintes condições preliminares:
 
@@ -41,8 +41,8 @@ b) prova de perfeita sanidade mental, consubatancia da em laudo psiquiátrico.
 
 2953 - 2 - toridade policial nêle não poderá intervir, a não ser nos casos de infração à lei penal.
 
-**Art. 4º** - Os cultos existentes à data desta lei pode- rão funcionar, a título precário, até que satisfaçam, no prazo improrrogá vel de 180 (cento e oitenta) dias, a contar de sua vigência, os requisitos d artigo 2°.
+**Art. 4º** - Os cultos existentes à data desta lei poderão funcionar, a título precário, até que satisfaçam, no prazo improrrogá vel de 180 (cento e oitenta) dias, a contar de sua vigência, os requisitos d artigo 2°.
 
-**Art. 5º** - Os diversos cultos em funcionamento dili- genciarão a fim de ser instituída a Federação dos Cultos Africanos do Es- tado da Parafba, à qual estarão subordinados, cabendo-lhe, entre outras atribuições, disciplinar o exercício dêsses cultos no Estado e exercer a representação legal das atividades de suas filiadas.
+**Art. 5º** - Os diversos cultos em funcionamento diligenciarão a fim de ser instituída a Federação dos Cultos Africanos do Estado da Parafba, à qual estarão subordinados, cabendo-lhe, entre outras atribuições, disciplinar o exercício dêsses cultos no Estado e exercer a representação legal das atividades de suas filiadas.
 
 **Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições, Palácio do Governo do Estado da Paraíba, em João de 1966; 789 da Proclamação da Repúbli- Pessoa, 6 de novembro ca.

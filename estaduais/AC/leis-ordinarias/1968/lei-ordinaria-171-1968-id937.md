@@ -130,5 +130,3 @@ baixado_em: 2026-10-13
 05 - Salário de contratados sob o regime de Legislação Trabalhista........... 2.025,60
 
 2.025,60 ..........................19.764,00
-
-SEITE \\\*Arabisch 3

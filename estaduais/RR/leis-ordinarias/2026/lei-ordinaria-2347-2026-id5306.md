@@ -45,7 +45,7 @@ V - realizar debates e palestras com especialistas nas áreas de educação medi
 
 VI - promover movimentos ou campanhasde informação sobre igualdade cultural, étnica e de gênero, diversidade e pluralismo, tolerância, combate ao ódio, desenvolvimento sustentável, diálogo intercultural e inter-religioso, acessoou direito à infomtação, liberdade de expressãoe de imprensa, privacidade e outros telhas;
 
-Vll - propiciar a participação dos estudantes no desenvolvimento de pr-ojetos de intervenção social para o combate as fake news e desinfomaação nas comunidades;
+Vll - propiciar a participação dos estudantes no desenvolvimento de projetos de intervenção social para o combate as fake news e desinfomaação nas comunidades;
 
 Vlll - integrar os proletos de Educomunicação existentes à Semana Estadual de Educação Midiática;
 

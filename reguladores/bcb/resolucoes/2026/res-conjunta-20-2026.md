@@ -54,5 +54,5 @@ IX - ser formalizada em documento específico.
 
 **Art. 2º** Esta Resolução Conjunta entra em vigor em 1º de julho de 2027.
 
-GABRIEL MURICCA GALÍP​OLO  
+GABRIEL MURICCA GALÍPOLO  
 Presidente do Banco Central do Brasil

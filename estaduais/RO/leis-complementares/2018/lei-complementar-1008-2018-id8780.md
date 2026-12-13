@@ -129,9 +129,9 @@ Diretor-Geral de Penitenciária II FG-5
 
 Chefe-Geral de Estudos e Pesquisa da Escola Penitenciária FG-7
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018, às 16:08, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 20/12/2018, às 16:08, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 4144283 e o código CRC 0CDEDE89.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 4144283 e o código CRC 0CDEDE89.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.461389/2018-53 SEI nº 4144283
 

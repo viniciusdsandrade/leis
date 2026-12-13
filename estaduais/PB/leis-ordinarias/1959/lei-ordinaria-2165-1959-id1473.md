@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.165 de 8 de Outubro de 19 59 Concede auxílio à Ma- ternidade e Posto de Puericul- tura, de Cuité.
+LEI N. 2.165 de 8 de Outubro de 19 59 Concede auxílio à Maternidade e Posto de Puericultura, de Cuité.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce der o auxílio até Cr$ 300.000,00 (trezentos mil cruzeiros), destina- do à instalação e manutenção da Materidade e Posto de Puericultura de Cuité.
+**Art. 12** - Fica o Govêrno do Estado autorizado a conce der o auxílio até Cr$ 300.000,00 (trezentos mil cruzeiros), destinado à instalação e manutenção da Materidade e Posto de Puericultura de Cuité.
 
-**Art. 2º** - A importância de que trata o artigo anteri- or será paga em duas prestações de cr$ 150.000,00 (cento e cinquenta mil cruzeiros).
+**Art. 2º** - A importância de que trata o artigo anterior será paga em duas prestações de cr$ 150.000,00 (cento e cinquenta mil cruzeiros).
 
-**Art. 3º** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pes- soa, 8 de outubro de 1959; 718 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 8 de outubro de 1959; 718 da Proclamação da República.
 
 PUBLICADO NO D.O. ..... 1959 Em 10/ 10

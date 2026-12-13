@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P. B. LI NO 1.036, DE 18 DE AURII DE 1954. Pombal.
 
-O Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Governador do Batado autorizado a doar à Prefoitura Municipal de Pombal, o edificio onde funcionou o Grapo Escolar \*João da Meta".
 

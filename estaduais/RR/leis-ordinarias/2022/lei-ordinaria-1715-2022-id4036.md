@@ -19,7 +19,7 @@ Roraima Assembleia Legislativa O Poderdo Povo
 
 LEI N' 1.715,DE 22 DE JULHO DE 2022
 
-Institui a Semana Estadual de Conscientização sobre a Violência contra a Mulher nas escolas públicas do Estado de Roraima e dá outras pro- vidências.
+Institui a Semana Estadual de Conscientização sobre a Violência contra a Mulher nas escolas públicas do Estado de Roraima e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga
 

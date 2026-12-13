@@ -30,7 +30,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >NÚMERO DO PROCESSO / REGISTRO</p>
   <p class="dou-paragraph" >PETIÇÃO(ÕES) / EXPEDIENTE(S)</p>
   <p class="dou-paragraph" >____________________________________________________________________________</p>
-  <p class="dou-paragraph" >ABN BEAUTY TERCEIRIZACAO LTDA ­- EPP / 23.372.778/0001-27</p>
+  <p class="dou-paragraph" >ABN BEAUTY TERCEIRIZACAO LTDA - EPP / 23.372.778/0001-27</p>
   <p class="dou-paragraph" >PROGRESSIVA WHITE ONE- CROWN'US PROFESSIONAL</p>
   <p class="dou-paragraph" >25351.592008/2018-78 /</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0820004/18-1</p>

@@ -21,6 +21,6 @@ LEI N. 1.898 de 9 de Dezembro de 1958
 
 O Governador do Estado da Paraíba: Fago savor que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - rica o Governo do Estado autorizado a procoder à construção na cidade de Arociras, de um prédio destinado à instalação de um rosto de Higiene. Ari. 2º - rica aberto o credito especial de € 300.000,00 (trezentos mil cruzeiros), para dar execução ao artigo anterior. Ari. 3º - lista lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrario. Palácio do Govirno do Estado da Paraíba, em João Pessoa, 9 de uczembro de 1950, 709 da Proclanação da República.
+**Art. 1º** - rica o Governo do Estado autorizado a procoder à construção na cidade de Arociras, de um prédio destinado à instalação de um rosto de Higiene. Ari. 2º - rica aberto o credito especial de € 300.000,00 (trezentos mil cruzeiros), para dar execução ao artigo anterior. Ari. 3º - lista lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govirno do Estado da Paraíba, em João Pessoa, 9 de uczembro de 1950, 709 da Proclanação da República.
 
 PUBLICADO NO D.O. m/4192

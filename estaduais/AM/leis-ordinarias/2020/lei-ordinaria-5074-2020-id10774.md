@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** As operadoras de planos e seguros privados de assistência à saúde obrigam- se a fornecer ao consumidor informações e documentos, nos termos desta Lei, em caso de negativa de cobertura parcial ou total de procedimento médico, cirúrgico ou de diagnóstico, bem como de tratamento e internação.
+**Art. 1.º** As operadoras de planos e seguros privados de assistência à saúde obrigam-se a fornecer ao consumidor informações e documentos, nos termos desta Lei, em caso de negativa de cobertura parcial ou total de procedimento médico, cirúrgico ou de diagnóstico, bem como de tratamento e internação.
 
 **Parágrafo único.** Para os efeitos desta Lei, entende-se por negativa de cobertura a recusa em custear a assistência à saúde, de qualquer natureza, sem a devida fundamentação legal ou cláusula contratual.
 

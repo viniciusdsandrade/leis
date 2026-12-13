@@ -11,21 +11,25 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 004-24 \r\n24.0.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49480"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2024/49480/1.024_-_r0283-24_-_plce_004-24_-24.0.000014258-8.docx"
 sha256_fonte: "47d391bfed6d51f1f17963ffed7d1bc803e32171184e0b10741bce70d6a8765c"
-sha256_texto: "0c646733b83b5bc4dc88459f65981d891d02c1390c2683fac9d6d552f2f5941d"
+sha256_texto: "6345d7f9f48230f510d79c59921b049e0885d52abd3f1665178eeac6e7f972be"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 1.024, de 21 de novembro de 2024
 
-LEI COMPLEMENTAR Nº 1.024, DE 21 DE NOVEMBRO DE 2024.
+**LEI COMPLEMENTAR Nº 1.024, DE 21 DE NOVEMBRO DE 2024.**
 
-Inclui Capítulo V – Do Domicílio Tributário Eletrônico –, com arts. 67-B a 67-J, no Título VI da Lei Complementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina os tributos de competência do Município –, instituindo o Domicílio Tributário Eletrônico no Município de Porto Alegre.
+**Inclui Capítulo V – Do Domicílio Tributário Eletrônico –, com arts. 67-B a 67-J, no Título VI da Lei Complementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina os tributos de competência do Município –, instituindo o Domicílio Tributário Eletrônico no Município de Porto Alegre.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
+
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
 **Art. 1º** Fica incluído Capítulo V, com arts. 67-B a 67-J, no Título VI da Lei Complementar nº 7, de 7 de dezembro de 1973, conforme segue:
 
-“CAPÍTULO V DO DOMICÍLIO TRIBUTÁRIO ELETRÔNICO
+“CAPÍTULO V
+
+DO DOMICÍLIO TRIBUTÁRIO ELETRÔNICO
 
 **Art. 67-B.** Fica instituído o Domicílio Tributário Eletrônico no Município de Porto Alegre (DTE-POA), nos termos deste Capítulo.
 
@@ -47,7 +51,7 @@ II – encaminhar notificações e intimações; e
 
 III – expedir avisos em geral.
 
-**Parágrafo único.** A expedição de avisos por meio do DTE-POA, a que se refere o inc. III do caput deste artigo, não exclui a espontaneidade da denúncia nos termos do art. 138 do Código Tributário Nacional (CTN).
+**Parágrafo único.** A expedição de avisos por meio do DTE-POA, a que se refere o inc. III do *caput* deste artigo, não exclui a espontaneidade da denúncia nos termos do art. 138 do Código Tributário Nacional (CTN).
 
 **Art. 67-E.** O acesso ao DTE-POA será admitido mediante uso de assinatura eletrônica, sendo obrigatório o credenciamento dos seguintes contribuintes:
 
@@ -73,9 +77,9 @@ IV – considerar-se-á realizada a comunicação no dia em que o sujeito passiv
 
 V – na hipótese do inc. IV deste artigo, nos casos em que a consulta se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte;
 
-VI – a consulta eletrônica deverá ocorrer em até 5 (cinco) dias, contados da data de disponibilização da comunicação no sistema a que se refere o inc. I do caput deste artigo, sob pena de ser considerada automaticamente realizada na data do término desse prazo; e
+VI – a consulta eletrônica deverá ocorrer em até 5 (cinco) dias, contados da data de disponibilização da comunicação no sistema a que se refere o inc. I do *caput* deste artigo, sob pena de ser considerada automaticamente realizada na data do término desse prazo; e
 
-VII – na hipótese do inc. VI do caput deste artigo, nos casos em que a data do término do prazo se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
+VII – na hipótese do inc. VI do *caput* deste artigo, nos casos em que a data do término do prazo se dê em dia não útil, a comunicação será considerada como realizada no primeiro dia útil seguinte.
 
 **Parágrafo único.** O DTE-POA não exclui outras formas de notificação e intimação previstas na legislação municipal e será utilizado a critério da Administração Tributária Municipal.
 
@@ -103,13 +107,17 @@ V – outros serviços disponibilizados pela SMF.
 
 **Art. 67-J.** O Executivo Municipal deverá conceder prazo adicional aos microempresários, às empresas de pequeno porte e ao microempreendedor individual para cadastramento no DTE-POA, podendo realizar campanhas, voltadas a este público, para promoção do cadastramento no referido sistema.”
 
-Art. 2º Esta Lei Complementar entra em vigor na data de sua publicação.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 21 de novembro de 2024.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153667
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153667/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153667"
-sha256_texto: "dce75998fe405d06aa80a707094822e4876260dd15950d8f9966e720871a3513"
+sha256_texto: "9c352bfc2726b05c01d07074780fcd462140ceb94793cc7374090b986753222b"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -102,7 +102,7 @@ II - o preço da prestação de serviços em geral;(Incluído pela Lei nº 12.97
 
 III - o resultado auferido nas operações de conta alheia; e (Incluído pela Lei nº 12.973, de 2014)
 
-IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III.(Incluído pela Lei nº 12.973, de 2014) 17. Ao cotejar a natureza dos valores recebidos a título de subvenção com a composição da receita bruta definida no Decreto-Lei nº 1.598, de 1977, conclui- se pela impossibilidade de classificá-los naquele grupo já que as subvenções não decorrem do exercício do objeto principal da pessoa jurídica. Nesse sentido, inclusive, dispõe o RIR/1999,2 que classifica as subvenções correntes dentro de sua
+IV - as receitas da atividade ou objeto principal da pessoa jurídica não compreendidas nos incisos I a III.(Incluído pela Lei nº 12.973, de 2014) 17. Ao cotejar a natureza dos valores recebidos a título de subvenção com a composição da receita bruta definida no Decreto-Lei nº 1.598, de 1977, conclui-se pela impossibilidade de classificá-los naquele grupo já que as subvenções não decorrem do exercício do objeto principal da pessoa jurídica. Nesse sentido, inclusive, dispõe o RIR/1999,2 que classifica as subvenções correntes dentro de sua
 
 seção IV (art. 392, I),3 que cuida dos “outros resultados operacionais”. (...). (...) 19. Em relação à Contribuição para o PIS/Pasep e à Cofins, convém reproduzir os arts. 2º e 3º, caput, da Lei nº 9.718, de 27 de novembro de 1998, que estabelecem a regra de incidência dessas contribuições em regime cumulativo: “Art. 2º As contribuições para o PIS/PASEP e a COFINS, devidas pelas pessoas jurídicas de direito privado, serão calculadas com base no seu faturamento, observadas a legislação vigente e as alterações introduzidas por esta Lei. (Vide Medida Provisória nº 2.158-35, de 2001)
 

@@ -23,7 +23,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Esta Lei disciplina a elaboração de cronograma de execução de reformas de estrutura física das Escolas Públicas do Estado do Amazonas, a fim de compatibilizar as necessidades de melhorias estruturais dos prédios escolares com o calendário escolar, para não prejudicar o seu cumprimento e assegurar a garantia da continuidade do processo de ensino- aprendizagem dos discentes.
+**Art. 1º** Esta Lei disciplina a elaboração de cronograma de execução de reformas de estrutura física das Escolas Públicas do Estado do Amazonas, a fim de compatibilizar as necessidades de melhorias estruturais dos prédios escolares com o calendário escolar, para não prejudicar o seu cumprimento e assegurar a garantia da continuidade do processo de ensino-aprendizagem dos discentes.
 
 **Parágrafo único.** Excepcionalmente, em caso de urgência ou emergência, as escolas públicas poderão ser reformadas em período letivo, desde que em razoável espaço temporal e sejam realizados os procedimentos necessários à garantia do ano letivo dos alunos.
 

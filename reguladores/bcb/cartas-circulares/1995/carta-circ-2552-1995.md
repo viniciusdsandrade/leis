@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002552
 
-Divulga o encerramento, a partir de 31.05.95, do convenio bilateral refe- rente ao Acordo de Comercio e Pagamen- tos Brasil/Polonia.
+Divulga o encerramento, a partir de 31.05.95, do convenio bilateral referente ao Acordo de Comercio e Pagamentos Brasil/Polonia.
 
-Tendo em vista acordo estabelecido entre o Banco Cen- tral do Brasil e o Bank Handlowy W. Warszawie S.A., da Polonia, foi fixada a data de 31.05.95 para o encerramento do convenio bilateral referente ao Acordo de Comercio e Pagamentos entre a Republica Fede- rativa do Brasil e a Republica Popular da Polonia.
+Tendo em vista acordo estabelecido entre o Banco Central do Brasil e o Bank Handlowy W. Warszawie S.A., da Polonia, foi fixada a data de 31.05.95 para o encerramento do convenio bilateral referente ao Acordo de Comercio e Pagamentos entre a Republica Federativa do Brasil e a Republica Popular da Polonia.
 
 2. A partir de 31.05.95 os pagamentos decorrentes de tran- sacoes comerciais e financeiras entre os dois paises serao realizados exclusivamente em moedas de livre conversibilidade, observadas as disposicoes em vigor que lhes sao aplicaveis.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 4. Fica revogado o Comunicado DECAM n. 1.199, de 16.10.89.
 

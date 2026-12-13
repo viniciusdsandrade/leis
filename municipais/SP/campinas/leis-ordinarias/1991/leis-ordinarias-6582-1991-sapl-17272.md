@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17272"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/17272/17272_texto_integral.pdf"
 sha256_fonte: "9e5523b54d7059641c30b46318e1ec005de5a0c4604d9564639c3b766500e403"
-sha256_texto: "36addf1541ad1ea182a991f8aed708cac80a76916f5acdda7e5a7420c1ab6453"
+sha256_texto: "c989627b271982d46a7c31e593491f8deb346035ed1919f8f5c49babcc3f6c0a"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 3º** - A definição dos recursos objeto do empréstimo autorizado por esta
 
-lei sujeita-se às condições estabelecidas no Programa de Saneamento para Núcleos Urbanos - PRONUB, do Ministério da Ação Social e também às condições e prazos constantes das normas operacionais da CEF, observando- se a viabilidade econômica - financeira do município.
+lei sujeita-se às condições estabelecidas no Programa de Saneamento para Núcleos Urbanos - PRONUB, do Ministério da Ação Social e também às condições e prazos constantes das normas operacionais da CEF, observando-se a viabilidade econômica - financeira do município.
 
 **Artigo 4º** - Fica o Poder Executivo autorizado a dar garantias do empréstimo tratado nesta lei â Caixa Econômica Federal, me diante vinculação da receita proveniente da transferência do Imposto Sobre Operações relativas ã Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual, Intermunicipal e de Comunicações -ICMs e do Fundo de Participação dos Municípios-FPM.
 

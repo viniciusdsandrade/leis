@@ -33,7 +33,7 @@ LEI N° 5.354, DE 13 DE JUNHO DE 2022.
 
 LEI N° 5.355, DE 13 DE JUNHO DE 2022. Altera a redação do artigo 2° da Autoriza o Poder Executivo do
 
-Lei n° 1.353, de 12 de julho de Estado de Rondônia a aplicar 2004, que "Fixa a altura e idade o valor de R$ 5.000.000,00 do para ingresso na Polícia Militar orçamento estadual no Plano de e Corpo de Bombeiros Militar do Cargos e Carreiras e Remunera- Estado de Rondônia". ção - PCCR da Agência de Defe- sa Sanitária Agrosilvopastoril do A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Estado de Rondônia - IDARON. RONDÔNIA decreta: A ASSEMBLEIA LEGISLATIVA DO ESTADO DE
+Lei n° 1.353, de 12 de julho de Estado de Rondônia a aplicar 2004, que "Fixa a altura e idade o valor de R$ 5.000.000,00 do para ingresso na Polícia Militar orçamento estadual no Plano de e Corpo de Bombeiros Militar do Cargos e Carreiras e Remunera- Estado de Rondônia". ção - PCCR da Agência de Defesa Sanitária Agrosilvopastoril do A ASSEMBLEIA LEGISLATIVA DO ESTADO DE Estado de Rondônia - IDARON. RONDÔNIA decreta: A ASSEMBLEIA LEGISLATIVA DO ESTADO DE
 
 **Art. 1°** Fica alterada a redação do artigo 2° da Lei n° RONDÔNIA decreta: 1.353, de 12 de julho de 2004, que passa a vigorar com a seguinte redação:
 
@@ -43,9 +43,9 @@ Lei n° 1.353, de 12 de julho de Estado de Rondônia a aplicar 2004, que "Fixa a
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação. publicação. ASSEMBLEIA LEGISLATIVA, 8 de junho de 2022. ASSEMBLEIA LEGISLATIVA, 13 de junho de 2022.
 
-Concede o Título Honorífico de Cidadão do Es- tado de Rondônia ao Senhor Adolfo Theodoro Naujorks Neto.
+Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Adolfo Theodoro Naujorks Neto.
 
-inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o se- guinte Decreto Legislativo:
+inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°** Fica concedido o Título de Cidadão do Estado de Rondônia ao Senhor ADOLFO THEODORO NAUJORKS NETO, pelos relevantes serviços prestados ao Estado de Rondônia.
 

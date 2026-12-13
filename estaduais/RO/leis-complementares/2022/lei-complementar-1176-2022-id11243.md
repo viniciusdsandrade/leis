@@ -285,7 +285,7 @@ Chefe de TC/CDS-
 
 Gabinete 6
 
-GABINETE DA PROCURADORIA- GERAL DO MINISTÉRIO PÚBLICO DE Assessor de TC/CDS-
+GABINETE DA PROCURADORIA-GERAL DO MINISTÉRIO PÚBLICO DE Assessor de TC/CDS-
 
 CONTAS Procurador-Geral 5
 
@@ -433,7 +433,7 @@ Secretário de Processamento TC/CDS-8 1 e Julgamento Assessor Técnico TC/CDS-5 
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 15/26
 
-ESCOLA SUPERIOR Diretor-Geral TC/CDS-8 1 DE CONTAS Assessor Técnico TC/CDS-5 4 CONSELHEIRO JOSÉ Diretor Setorial TC/CDS-3 3 RENATO DA FROTA Assessor de Diretor TC/CDS-3 1 UCHÔA Assistente de Gabinete TC/CDS-2 3 Chefe de Gabinete TC/CDS-6 7 GABINETES DOS Assessor de Conselheiro TC/CDS-5 56 CONSELHEIROS Assistente de Gabinete TC/CDS-2 14 Chefe de Gabinete TC/CDS-6 3 GABINETES DOS Assessor de Conselheiro TC/CDS-5 3 CONSELHEIROS - Substituto SUBSTITUTOS Assistente de Gabinete TC/CDS-2 3 GABINETE DA Chefe de Gabinete TC/CDS-6 1 PROCURADORIA- GERAL DO Assessor de Procurador- TC/CDS-5 8 MINISTÉRIO Geral PÚBLICO DE CONTAS Assistente de Gabinete TC/CDS-2 2 Chefe de Gabinete TC/CDS-6 6 GABINETES DOS Assessor de Procurador TC/CDS-5 6 PROCURADORES Assistente de Gabinete TC/CDS-2 6 Secretário-Geral de Controle TC/CDS-8 1 Externo Secretário-Geral Adjunto de TC/CDS-7 1 Controle Externo Chefe de Gabinete TC/CDS-6 1 Assessor Técnico TC/CDS-5 5 Gerente de Projetos e FG-3 15 Atividades Coordenador de Controlador TC/CDS-5 10 SECRETARIA-GERAL DE CONTROLE Secretário-Geral de TC/CDS-8 1 EXTERNO Administração Assessor de Gestão TC/CDS-5 1 Assessor Técnico TC/CDS-5 4 Assessor III TC/CDS-3 3 Assessor II TC/CDS-2 2 Assessor I TC/CDS-1 10 Secretário Executivo de TC/CDS-6 1 Licitações e Contratos Assessor II TC/CDS-2 2 Chefe da Divisão de Gestão de Convênio, Contratos e TC/CDS-3 1 Registros de Preços
+ESCOLA SUPERIOR Diretor-Geral TC/CDS-8 1 DE CONTAS Assessor Técnico TC/CDS-5 4 CONSELHEIRO JOSÉ Diretor Setorial TC/CDS-3 3 RENATO DA FROTA Assessor de Diretor TC/CDS-3 1 UCHÔA Assistente de Gabinete TC/CDS-2 3 Chefe de Gabinete TC/CDS-6 7 GABINETES DOS Assessor de Conselheiro TC/CDS-5 56 CONSELHEIROS Assistente de Gabinete TC/CDS-2 14 Chefe de Gabinete TC/CDS-6 3 GABINETES DOS Assessor de Conselheiro TC/CDS-5 3 CONSELHEIROS - Substituto SUBSTITUTOS Assistente de Gabinete TC/CDS-2 3 GABINETE DA Chefe de Gabinete TC/CDS-6 1 PROCURADORIA-GERAL DO Assessor de Procurador- TC/CDS-5 8 MINISTÉRIO Geral PÚBLICO DE CONTAS Assistente de Gabinete TC/CDS-2 2 Chefe de Gabinete TC/CDS-6 6 GABINETES DOS Assessor de Procurador TC/CDS-5 6 PROCURADORES Assistente de Gabinete TC/CDS-2 6 Secretário-Geral de Controle TC/CDS-8 1 Externo Secretário-Geral Adjunto de TC/CDS-7 1 Controle Externo Chefe de Gabinete TC/CDS-6 1 Assessor Técnico TC/CDS-5 5 Gerente de Projetos e FG-3 15 Atividades Coordenador de Controlador TC/CDS-5 10 SECRETARIA-GERAL DE CONTROLE Secretário-Geral de TC/CDS-8 1 EXTERNO Administração Assessor de Gestão TC/CDS-5 1 Assessor Técnico TC/CDS-5 4 Assessor III TC/CDS-3 3 Assessor II TC/CDS-2 2 Assessor I TC/CDS-1 10 Secretário Executivo de TC/CDS-6 1 Licitações e Contratos Assessor II TC/CDS-2 2 Chefe da Divisão de Gestão de Convênio, Contratos e TC/CDS-3 1 Registros de Preços
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=35278256… 16/26
 

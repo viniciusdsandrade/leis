@@ -27,7 +27,7 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 DO-e-A LE/RO ANO XI - N° 105 14/06/2022
 
-LEI N° 5.354, DE 13 DE JUNHO DE 2022. (REPUBLICADA POR ERRO MATERIAL) Altera a redação do artigo 2° da Lei n° 1.353, de 12 de julho de 2004, que "Fixa a altura e idade para in- gresso na Polícia Militar e Corpo de Bombeiros Militar do Estado de Rondônia".
+LEI N° 5.354, DE 13 DE JUNHO DE 2022. (REPUBLICADA POR ERRO MATERIAL) Altera a redação do artigo 2° da Lei n° 1.353, de 12 de julho de 2004, que "Fixa a altura e idade para ingresso na Polícia Militar e Corpo de Bombeiros Militar do Estado de Rondônia".
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
@@ -35,7 +35,7 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 2°** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 8 de junho de 2022.
 
-(REPUBLICADA POR ERRO MATERIAL) Autoriza o Poder Executivo do Estado de Rondônia a aplicar o valor de R$ 5.000.000,00 do orçamento es- tadual no Plano de Cargos e Carreiras e Remuneração - PCCR da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
+(REPUBLICADA POR ERRO MATERIAL) Autoriza o Poder Executivo do Estado de Rondônia a aplicar o valor de R$ 5.000.000,00 do orçamento estadual no Plano de Cargos e Carreiras e Remuneração - PCCR da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

@@ -66,13 +66,13 @@ Sua fundamentação está ancorada no Plano Estratégico da CNEN, que define obj
 
 Esta estratégia inclui iniciativas como:
 
- Identificação e disseminação do conhecimento institucional;
+• Identificação e disseminação do conhecimento institucional;
 
- Promoção de uma cultura colaborativa que valorize o compartilhamento do saber;
+• Promoção de uma cultura colaborativa que valorize o compartilhamento do saber;
 
- Utilização estratégica de tecnologias para preservação, compartilhamento e disseminação do conhecimento;
+• Utilização estratégica de tecnologias para preservação, compartilhamento e disseminação do conhecimento;
 
- Evolução e monitoramento contínuo das práticas de Gestão do Conhecimento.
+• Evolução e monitoramento contínuo das práticas de Gestão do Conhecimento.
 
 A implantação integrada e estruturada da GC em toda a CNEN está alinhada às recomendações da AIEA, que há anos promove esforços para fomentar a GC por meio de eventos, capacitações e publicações dirigidas aos seus estados-membros.
 

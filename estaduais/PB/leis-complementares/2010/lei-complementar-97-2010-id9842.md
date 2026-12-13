@@ -63,7 +63,7 @@ Art. 3' O Ministério Público elaborará a sua proposta orçamentária dentro d
 
 § 3' • A omissão no encantinbamento da proposta orçamentária ou a inobserváncia do disposto no § 4' deste artigo configuram atos atentatórios ao livre exercício do Ministério Público para todos os fins.
 
-§ 4' - Os recursos correspondentes às suas dotações orçamentárias próprias e globais, compreendidos os créditos suplementares e especiais, ser- lhe-ão entregues até o dia 20 de cada mês, em duodécimos, sem vinculação a qualquer tipo de despesa.
+§ 4' - Os recursos correspondentes às suas dotações orçamentárias próprias e globais, compreendidos os créditos suplementares e especiais, ser-lhe-ão entregues até o dia 20 de cada mês, em duodécimos, sem vinculação a qualquer tipo de despesa.
 
 **§ 5°** - Os recursos próprios, não originários do Tesouro Estadual, serão utilizados em programas vinculados aos fins da Instituição, vedada outra destinação.
 
@@ -231,7 +231,7 @@ IV - substituir o Procurador-Geral de Justiça na Presidência da Comissão de C
 
 V - praticar os atos administrativos institucionais que lhe forem delegados pelo Procurador-Geral de Justiça.
 
-**§ 5°** - São atribuições do Secretário-Geral da Procuradoria-Geral de Justiça: auxiliar a administração superior na gerência administrativa e financeira, na coordenação dos órgãos de apoio administrativo, incumbindo- lhe, ainda, promover o relacionamento entre os membros do Ministério Público e a Procuradoria-Geral de Justiça.
+**§ 5°** - São atribuições do Secretário-Geral da Procuradoria-Geral de Justiça: auxiliar a administração superior na gerência administrativa e financeira, na coordenação dos órgãos de apoio administrativo, incumbindo-lhe, ainda, promover o relacionamento entre os membros do Ministério Público e a Procuradoria-Geral de Justiça.
 
 **§ 6°** - Incumbe aos Assessores Técnicos o exame de toda a matéria jurídica da atribuição do Procurador-Geral de Justiça.
 
@@ -1231,7 +1231,7 @@ VII - dirigir os trabalhos dos estagiários;
 
 VIII - coordenar o desempenbo das atividades de seus servidores;
 
-IX - elaborar relatórios bimestrais de suas atividades e encaminhá- los a seu presidente.
+IX - elaborar relatórios bimestrais de suas atividades e encaminhá-los a seu presidente.
 
 **§ 1°** - A Comissão de Combate aos Crimes de Responsabilidade e à Improbidade Administrativa será presidida pelo Procurador de Justiça mais antigo e desimpedido, nos casos de atos de improbidade praticados pelo Procurador-Geral de Justiça.
 
@@ -2083,7 +2083,7 @@ II - no caso de nascimento prematuro, a licença terá início a partir deste.
 
 § 1" - No caso de natimorto, decorridos trinta dias do evento, a mãe será submetida a exame médico e, se julgada apta, reassumirá suas funções.
 
-**§ 2°** - Em caso de aborto atestado por médico oficial, a licença dar- se-á por até trinta dias, a partir de sua ocorrência.
+**§ 2°** - Em caso de aborto atestado por médico oficial, a licença dar-se-á por até trinta dias, a partir de sua ocorrência.
 
 § 3" - Na adoção de criança de até um ano de idade, o prazo de licença à adotante será o previsto no caput deste artigo, sendo, porém, de trinta dias em caso de adoção de criança com mais de um ano de idade, contado, em ambos os casos, da decisão que conceder a adoção.
 

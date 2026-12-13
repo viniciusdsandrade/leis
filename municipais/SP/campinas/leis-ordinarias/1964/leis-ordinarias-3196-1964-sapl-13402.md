@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 18.708;PLO 114
 fonte: "https://sapl.campinas.sp.leg.br/norma/13402"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1964/13402/13402_texto_integral.pdf"
 sha256_fonte: "69e79f13ade81c1f6d8de17477de6e60000470ea3dad978c181cc42f11eae14c"
-sha256_texto: "89e45cb153c1b8bb7c63156e7668a2f0bd2ec870eca40b9cf7d7146a121e4245"
+sha256_texto: "9896cbaa41c0368e9582a7fcb75f6d87202d33c459e7804ef45c4758e0679dad"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,13 +23,13 @@ CONCEDE PENSÃO MENSAL A Dª JULIETA TURATO MARANGONI.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal, equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei Municipal nº 2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia, a Dona Julieta Turato Marangoni, viúva do ex­servidor municipal sr. Antonio Petris Marangoni.
+**Artigo 1º** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal, equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei Municipal nº 2.395, de 30 de dezembro de 1960, pessoal, intransferível e vitalícia, a Dona Julieta Turato Marangoni, viúva do ex-servidor municipal sr. Antonio Petris Marangoni.
 
-§ Único ­ A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do beneficio.
+§ Único - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa à perda do beneficio.
 
-**Artigo 2º** ­ As despesas com a execução desta Lei correrão por conta de verba própria do orçamento vigente.
+**Artigo 2º** - As despesas com a execução desta Lei correrão por conta de verba própria do orçamento vigente.
 
-**Artigo 3º** ­ Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 31 de dezembro de 1964.
 

@@ -19,8 +19,8 @@ ESTADO DA PARANA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOXO PESSOA, P. B.
 
 LEI N° 303, DE 30 DE DEZEMBRO DE 1948 Concede subvenção à Socieda de Dr. Silva ariz, da cidade de Souza.
 
-O Presidente da Assembléia faz saber que o Po der Legislativo do Estado decreta e promulga a seguinte Di: • Art. 10 - Fica concedide ' Sociedade Beneficen te, "Dr. Silva Mariz", da cidade de Souza; a subvenção anu- al de $6.000,00 (seis mi1 cruzeiros), a partir do corrente exercicio.
+O Presidente da Assembléia faz saber que o Po der Legislativo do Estado decreta e promulga a seguinte Di: • Art. 10 - Fica concedide ' Sociedade Beneficen te, "Dr. Silva Mariz", da cidade de Souza; a subvenção anual de $6.000,00 (seis mi1 cruzeiros), a partir do corrente exercicio.
 
-**Art. 20** - Revogam-se as disposições em contrá- rio. Paço da Assembléia Legislativa do Estado da Pa raíba, em 30 de Dezembro de 1948. bar/alcan MUL.
+**Art. 20** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raíba, em 30 de Dezembro de 1948. bar/alcan MUL.
 
 PUBLICADA no DIARIO OFICIAL do dia II de dezembro corrente. SECHETARIA DA ASSKIBLÉIA, 31-DOSOmbrO-1948 - 16 SECRETARIO

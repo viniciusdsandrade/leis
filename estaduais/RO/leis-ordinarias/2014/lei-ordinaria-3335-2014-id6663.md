@@ -21,6 +21,6 @@ LEI N° 3.335, DE 21 DE MARÇO DE 2014 Revoga a Lei n° 3.307, de 19 de dezembro
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica revogada a Lei n° 3.307, de 19 de dezembro de 2013, queiRegulamen- ta as transferências de recursos da Administração Direta e Indireta do Estado de Rondô- nia, mediante convênios financeiros, contratos de repasse e termos de cooperação e dá outras providênciasiẠỊ
+**Art. 1°.** Fica revogada a Lei n° 3.307, de 19 de dezembro de 2013, queiRegulamen- ta as transferências de recursos da Administração Direta e Indireta do Estado de Rondônia, mediante convênios financeiros, contratos de repasse e termos de cooperação e dá outras providênciasiẠỊ
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 21 de março de 2014. Deputado MAURAO DE CARVALHO 1° Vice-Presidente - ALE/RO Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76801-911 / Fone: (69) 3216-2800 / 3216-2824 / Site: www.ale.ro.gov.br

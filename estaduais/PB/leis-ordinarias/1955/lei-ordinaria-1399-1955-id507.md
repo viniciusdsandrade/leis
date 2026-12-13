@@ -21,7 +21,7 @@ LEI N. 1.399, de 23 de dezembro de 19 55 Autoriza a doação de próprios do dom
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a fazer doação dos prédios dos Grupos Escolares Álvaro Machado , situado na cidade de Areia, e Camilo de Holanda, em Itabaiana, destinando-se o primeiro edifício ao funcionamento do Ginásio Coêlho Lisboa, mantido por uma Sociedade para esse fim organi- zada, e o segundo para instalação da Escola Comercial D. Bôsco, Patrocinadora do Ensino Secundário e Técnico. da Sociedade
+**Art. 1º** - Fica o Poder Executivo autorizado a fazer doação dos prédios dos Grupos Escolares Álvaro Machado , situado na cidade de Areia, e Camilo de Holanda, em Itabaiana, destinando-se o primeiro edifício ao funcionamento do Ginásio Coêlho Lisboa, mantido por uma Sociedade para esse fim organizada, e o segundo para instalação da Escola Comercial D. Bôsco, Patrocinadora do Ensino Secundário e Técnico. da Sociedade
 
 Art. 2ª - Os imóveis referidos voltarão ao patrimônio do Estado no caso da extinção dos estabelecimentos a que estão destinados ou no de utilização para outros fins.
 

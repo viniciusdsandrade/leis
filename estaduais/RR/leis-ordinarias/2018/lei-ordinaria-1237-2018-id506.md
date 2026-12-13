@@ -453,7 +453,7 @@ funções da UERR. § I° O prazo de autorização para o afastamento previsto n
 
 **§ 3°** A concessão do afastamento a que se refere o inciso 1 importará no compromisso de, ao seu retorno, o servidor permanecer, obrigatoriamente, na UERR, por tempo igual ao do afastamento, incluídas as prorrogações. sob pena de indenização de todas as despesas;
 
-**§ 4°** Aplica-se o disposto neste artigo ao servidor que realizar curso de pós- graduação na UERR.
+**§ 4°** Aplica-se o disposto neste artigo ao servidor que realizar curso de pós-graduação na UERR.
 
 **§ 5°** O afastamento será autorizado pelo reitor, observada a legislação vigente.
 
@@ -493,7 +493,7 @@ pós-graduação em sentido amplo. com carga horária mínima de 360 (trezentos 
 
 Educação e Cultura;
 
-IV - 20% (vinte por cento) ao servidor que concluir, com aproveitamento, pós- graduação em nível de mestrado, comprovado por meio de título ou certificado devidamente
+IV - 20% (vinte por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de mestrado, comprovado por meio de título ou certificado devidamente
 
 reconhecido pelo Ministério da Educação e Cultura;
 
@@ -503,7 +503,7 @@ devidamente reconhecido pelo Ministério da Educação e Cultura. §I° Em nenhu
 
 dentre os adicionais previstos neste artigo.
 
-**§2°** Só será contado como título para efeito do Adicional de Qualificação - AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós- graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo
+**§2°** Só será contado como título para efeito do Adicional de Qualificação - AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo
 
 Ministério da Educação.
 
@@ -759,7 +759,7 @@ Praça do Centro Cívico s/n° - CEP: 69.301-380 -Boa Vista-RR — Brasil E-mail
 
 "Amazónia: Património dos Brasileiros"
 
-ANEXO I QUANTITATIVO DE VAGAS DO QUADRO DE TÉCNICOS ADMINISTRATIVOS DA UERR TABELA I - CARGOS DE NÍVEL SUPERIOR (CATEGORIA ANALISTA) - CLASSE- REFERÊNCIA INICIAL E FINAL- QUANTITATIVO DE VAGAS
+ANEXO I QUANTITATIVO DE VAGAS DO QUADRO DE TÉCNICOS ADMINISTRATIVOS DA UERR TABELA I - CARGOS DE NÍVEL SUPERIOR (CATEGORIA ANALISTA) - CLASSE-REFERÊNCIA INICIAL E FINAL- QUANTITATIVO DE VAGAS
 
 CARGO CLASSE REF. REF. QUANT. INICIAL FINAL VAGAS A 1 4 13 1 4 Administrador C 1 4 08 D 1 4 E 1 4 A 1 4 B 1 4 Analista de Comunicação Social C 1 4 04 D 1 4 E 1 4 A 1 4 B 1 4 Analista Técnico Jurídico C 1 4 06 D 1 4 E 1 4 A 1 4 B 1 4 Arquiteto C 1 4 01 D 1 4 E 1 4 A 1 4 B 1 Assistente Social C 1 4 02 D 1 4 E 1 4 A 1 4 B 1 4 Analista de Sistemas C 1 4 05 D 1 4 E 1 4 A 1 4 B 1 4 Bibliotecário C 1 4 08 D 1 4 E 1 4
 
@@ -843,7 +843,7 @@ CARGO SECRETÁRIO EXECUTIVO CATEGORIA ANALISTA NÍVEL CNS REQUISITOS PARA INGRES
 
 TABELAII - CARGOS DE NÍVEL MÉDIO — CATEGORIAS ASSISTENTE E TÉCNICO (CNM) CARGO ASSISTENTE CATEGORIA ASSISTENTE NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Informática Básica ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas relacionadas com as atividades-meio e atividades-fim do órgão de lotação, incluídas as atividades que exijam conhecimento básico de informática, respeitados os regulamentos do serviço.
 
-CARGO PROGRAMADOR DE SISTEMAS CATEGORIA ASSISTENTE NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Técnico ou Profissionalizante em Programação ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades- meio e as atividades-fim do órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, respeitados as normas técnicas e os regulamentos do serviço.
+CARGO PROGRAMADOR DE SISTEMAS CATEGORIA ASSISTENTE NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Técnico ou Profissionalizante em Programação ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, nas áreas de Informática e Computação, incluídas as atividades de desenvolvimento de programas, digitação, identificação de falhas nos sistemas, de verificação das condições de operação dos computadores, respeitados as normas técnicas e os regulamentos do serviço.
 
 CARGO TÉCNICO EM INFORMÁTICA CATEGORIA TÉCINICO NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo ç2
 
@@ -853,7 +853,7 @@ tesmaviit
 
 "Amazônia: Patrimônio dos Brasileiros" Vek '2 c1 e CURSO Curso Técnico ou Profissionalizante em Informática ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Prestar suporte técnico aos usuários de microcomputadores, no tocante ao uso de software básico, aplicativos, serviços de informática e de redes em geral. Diagnosticar problemas de hardware e software, a partir de solicitações recebidas dos usuários, buscando solução para os mesmos ou solicitando apoio superior. Participar da implantação e manutenção de sistemas, bem como desenvolver trabalhos de montagem, simulação e testes de programas. Realizar o acompanhamento do funcionamento dos sistemas em processamento, solucionando irregularidades ocorridas durante a operação. Contribuir em treinamentos de usuários, no uso de recursos de informática, incluindo a preparação de ambiente, equipamento e material didático. Auxiliar na organização de arquivos, envio e recebimento de documentos. pertinentes à sua área de atuação para assegurar a pronta localização de dados. Zelar pela guarda, conservação, manutenção e limpeza dos equipamentos, instrumentos e materiais utilizados, bem como do local de trabalho. Manter-se atualizado em relação às tendências e inovações tecnológicas de sua área de atuação e das necessidades do setor/departamento. Executar outras tarefas correlatas conforme necessidade ou a critério de seu superior.
 
-CARGO TÉCNICO EM LABORATÓRIO CATEGORIA TÉCNICO NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Técnico Laboratorial ou experiência comprovada ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades- meio e as atividades-fim do órgão de lotação, nas áreas laboratoriais. incluídas as atividades de colaboração técnica nas pesquisas físico-químicas e biológicas, respeitados as normas técnicas e os regulamentos do serviço.
+CARGO TÉCNICO EM LABORATÓRIO CATEGORIA TÉCNICO NÍVEL CNM REQUISITOS PARA INGRESSO ESCOLARIDADE Ensino Médio completo CURSO Curso Técnico Laboratorial ou experiência comprovada ESPECÍFICO ATRIBUIÇÕES GENÉRICAS Executar ou auxiliar a execução de tarefas e trabalhos relacionados com as atividades-meio e as atividades-fim do órgão de lotação, nas áreas laboratoriais. incluídas as atividades de colaboração técnica nas pesquisas físico-químicas e biológicas, respeitados as normas técnicas e os regulamentos do serviço.
 
 TABELA III — CARGOS COMISSIONADOS ACRESCIDOS À LEI N° 581, DE 16 DE JANEIRO DE 2007
 

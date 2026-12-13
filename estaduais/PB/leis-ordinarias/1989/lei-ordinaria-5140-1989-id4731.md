@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s .140 , de 24 de maio de 1989
 
-Reconhece de Utilidade Pública a Asso- ciação dos Ex-Alunos Franciscanos e dá ou- tras providências.
+Reconhece de Utilidade Pública a Associação dos Ex-Alunos Franciscanos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Asso- ciação dos Ex- Alunos Franciscanos, com sede e foro nesta cidade de João Pessoa, Estado da Paraíba, entidade sem fins lucrativos, com abrangência Estadual, devidamente registrada em Cartório.
+Art. lQ - Fica reconhecida de Utilidade Pública a Associação dos Ex- Alunos Franciscanos, com sede e foro nesta cidade de João Pessoa, Estado da Paraíba, entidade sem fins lucrativos, com abrangência Estadual, devidamente registrada em Cartório.
 
 Art. 2Q - Esta Lei entra em vigor após sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 24 de maio de 1989; lOlQ da Proclamação da República •
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de maio de 1989; lOlQ da Proclamação da República •
 
 . \_ r----------- vl..: t~ TARC!SIO DE MIRANDA BURITY Governador
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3331"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/3331/3331_texto_integral.pdf"
 sha256_fonte: "7f85edc7edae6bf564f079ed1055d835731c340c3e2ae8908c46cbd6fcb3f282"
-sha256_texto: "3dab4178e384caee51b7ac5877e657e771913cefa32fe021ed178679e21e766b"
+sha256_texto: "a03066e21e8c9ad8970552d17b6ce10a59d1d51371db7f384af07c15c6745b0e"
 baixado_em: "2026-10-21"
 ---
 
@@ -777,7 +777,7 @@ III- estudo, em edificação destinada a habitação.
 
 I- repouso, em edificações destinadas a serviço de hospedagem;
 
-II- estudo, em edificação destinada a prestação de serviço de educação até o nível de pré- escola;
+II- estudo, em edificação destinada a prestação de serviço de educação até o nível de pré-escola;
 
 III- trabalho, reunião, espera e prática de exercício físico ou esporte, em edificação em geral.
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.044 , de 7 de junho de 1963 Eleva a subven- ção do Colégio "Padre Diniz" da cidade de Itaporanga, e outras providências.
+LEI N.° 3.044 , de 7 de junho de 1963 Eleva a subvenção do Colégio "Padre Diniz" da cidade de Itaporanga, e outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a ele- var de Cr$ 30.000,00 (trinta mil cruzeiros) para Cr$ 50.000, 00 (cinquentamil cruzeiros), a subvenção anual concedida ao Colégio "Padre Diniz", da cidade de Itaporanga.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar de Cr$ 30.000,00 (trinta mil cruzeiros) para Cr$ 50.000, 00 (cinquentamil cruzeiros), a subvenção anual concedida ao Colégio "Padre Diniz", da cidade de Itaporanga.
 
 **Art. 2º** - Ficará a subvenção em aprêço constando ds futuros orçamentos.
 

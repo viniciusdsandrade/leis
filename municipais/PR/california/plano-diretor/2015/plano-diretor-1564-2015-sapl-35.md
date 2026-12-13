@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.california.pr.leg.br/norma/35"
 fonte_texto: "https://sapl.california.pr.leg.br/ta/464/text"
 sha256_fonte: "8b823abc8a55568e88561325f22b58829e04dc5e147c6d01f801e234096e188e"
-sha256_texto: "7d395bd1b18887aae7c6f97e9044b5ff49e40cf6fe2ead4042df4dac03062a13"
+sha256_texto: "19589be137ac1920a50f53bab67c37a9d846a01e75e3ede316c8753a0da7bdee"
 capturado_em_fonte: "2026-10-27T22:37:05.023439-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -130,7 +130,7 @@ O Município não realizará nem licenciará obra, bem como não concederá Alva
 
 Art. 6º.
 
-O Plano Diretor de Uso e Ocupação do Solo (PDUOS) do Município de Califórnia é um instrumento básico da política de desenvolvimento municipal, principalmente, sob o aspecto de conservação e recuperação físico- ambiental, visando a orientação da atuação do poder público e da iniciativa privada, bem como o atendimento às aspirações da comunidade, sendo a principal referência normatizadora das relações entre o cidadão, as instituições e a ocupação do meio físico urbano e rural.
+O Plano Diretor de Uso e Ocupação do Solo (PDUOS) do Município de Califórnia é um instrumento básico da política de desenvolvimento municipal, principalmente, sob o aspecto de conservação e recuperação físico-ambiental, visando a orientação da atuação do poder público e da iniciativa privada, bem como o atendimento às aspirações da comunidade, sendo a principal referência normatizadora das relações entre o cidadão, as instituições e a ocupação do meio físico urbano e rural.
 
 
 Art. 7º.
@@ -1107,7 +1107,7 @@ Promover a relocação da população das faixas não edificáveis, promovendo a
 
 III –
 
-Estimular parcerias com a iniciativa privada para garantir o atendimento das aspirações da comunidade, orientando e disciplinando o uso e a ocupação destes espaços, através de tratamento próprio, com projetos individualizados, que assegurem a compatibilidade do entorno, promovendo a integração sócio/cultural com a vizinhança, preservando- se suas características relevantes;
+Estimular parcerias com a iniciativa privada para garantir o atendimento das aspirações da comunidade, orientando e disciplinando o uso e a ocupação destes espaços, através de tratamento próprio, com projetos individualizados, que assegurem a compatibilidade do entorno, promovendo a integração sócio/cultural com a vizinhança, preservando-se suas características relevantes;
 
 
 IV –

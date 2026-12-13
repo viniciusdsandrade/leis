@@ -31,7 +31,7 @@ I - Abrir, no corrente exercício, crédito suplementar até o montante necessá
 
 II - Incluir, nos orçamentos dos exercícios seguintes, as dotações que se façam necessárias à cobertura das referidas obrigações contratuais;
 
-III - Firmar os contratos, aditivos e outros instrumen-tos públicos e particulares, necessários a obten-ção do empréstimo e aoutorga das garantias de que trata a presente Lei.
+III - Firmar os contratos, aditivos e outros instrumentos públicos e particulares, necessários a obtenção do empréstimo e aoutorga das garantias de que trata a presente Lei.
 
 **Art. 5º** - Fica o Poder Executivo Estadual autorizado a prestar ao Governo Federal, as contragarantias previstas na Portaria Interministerial nº 039, de 08 de março de 1984.
 

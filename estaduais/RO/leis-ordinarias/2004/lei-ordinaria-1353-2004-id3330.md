@@ -47,7 +47,7 @@ LEI N' 1353, DE 12 DE JULHO DE 2004.
 
 Parte vetada pelo Governador do Estado e mantida ao texto pela Assembléia Legislativa, do Projeto trans ormado na Lei n" 1353, de 12 de julho de 2004, que "Fixa a altura e idade para ingresso na Polícia Militar e Corpo de Bombeiros Militar do Estado de Rondônia", na parte referente à alínea "a", inciso I do a tigo l0.
 
-A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte par- te: da Lei n° 1353, de 12 de julho de 2004.
+A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte parte: da Lei n° 1353, de 12 de julho de 2004.
 
 "Art. I 0 ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
 

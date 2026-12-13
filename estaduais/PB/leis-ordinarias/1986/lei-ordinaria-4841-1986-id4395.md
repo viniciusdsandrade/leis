@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.841 , de 11 de julho de 19 86 Reconhece de Utilidade Pública a ASSOCIAÇÃO DE PAIS E MESTRES DO CONJUNTO "VALENTINA DE FI GUEIREDO", com sede e foro na cidade de João Pessoa, Estado da Paraíba.
+LEI N.° 4.841 , de 11 de julho de 19 86 Reconhece de Utilidade Pública a ASSOCIAÇÃO DE PAIS E MESTRES DO CONJUNTO "VALENTINA DE FIGUEIREDO", com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -28,9 +28,9 @@ II - até 30 dias, no caso de diferença não comunicada por meio de DCD, contad
 
 2. Eventuais prejuízos decorrentes de diferenças identificadas na Compe devem ser objeto de ressarcimento mediante acordo entre as partes, observados os limites de remuneração vigentes no mercado.
 
-3. O executante da Compe fica autorizado a definir os procedi- mentos necessários ao cumprimento do disposto nesta carta-circular.
+3. O executante da Compe fica autorizado a definir os procedimentos necessários ao cumprimento do disposto nesta carta-circular.
 
-4. Esta carta-circular entra em vigor na data de sua publica- ção, ficando revogada a Carta-Circular 2.303, de 14 de agosto de 1992.
+4. Esta carta-circular entra em vigor na data de sua publicação, ficando revogada a Carta-Circular 2.303, de 14 de agosto de 1992.
 
 Brasília, 19 de abril de 2002.
 

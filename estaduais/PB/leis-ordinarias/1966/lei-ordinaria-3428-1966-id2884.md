@@ -15,15 +15,15 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-, de 5 de julho de 1966. L E I N° 3.428 Extingue a Caixa de Credito Mo biliário da Paraíba. O COVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o art. 33, da Constituição do Estado, combinado com o art. 50, do Ato Institucional n° ½, de 27 de outubro de 1965 e com o art. 32, § 39 da E- menda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a se- quinte Lei:
+, de 5 de julho de 1966. L E I N° 3.428 Extingue a Caixa de Credito Mo biliário da Paraíba. O COVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o art. 33, da Constituição do Estado, combinado com o art. 50, do Ato Institucional n° ½, de 27 de outubro de 1965 e com o art. 32, § 39 da E- menda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a sequinte Lei:
 
-**Art. 1º** - E extinta a Caixa de Crédito Mobiliário da Paraí- ba, criada pela lei n° 780, de 5 de setembro de 1952.
+**Art. 1º** - E extinta a Caixa de Crédito Mobiliário da Paraíba, criada pela lei n° 780, de 5 de setembro de 1952.
 
 **Parágrafo único** - O Fundo de Reserva e demais elementos do seu ativo são incorporados à receita do Estado, nos têrmos do art. 28, do Decre to n° 515, de 10 de novembro de 1952, e transferidos ao Departamento de Assis - tencia ao Cooperativismo.
 
-**Art. 2º** - Os atuais servidores da Caixa de Crédito Mobiliá- rio da Paraíba, nomeados de acôrdo com o Regimento Interno, e com mais de 10 (dez) anos de serviços, passarão a integrar o Quadro de Funcionários do Departa mento de Assistência ao Cooperativismo, respeitadas as funções que exerciam na Instituição.
+**Art. 2º** - Os atuais servidores da Caixa de Crédito Mobiliário da Paraíba, nomeados de acôrdo com o Regimento Interno, e com mais de 10 (dez) anos de serviços, passarão a integrar o Quadro de Funcionários do Departa mento de Assistência ao Cooperativismo, respeitadas as funções que exerciam na Instituição.
 
-**Art. 3º** - O Governador do Estado, no prazo improrrogável de 30 (trinta) dias contados da publicação desta Lei, nomeará uma Comissão compos- ta de representantes da Secretaria das Finanças, Secretaria da Agricultura, In- dústria e Comércio e do Departamento de Assistência ao Cooperativismo, para pro ceder à liquidação da Caixa de Crédito Mobiliário da Paraíba.
+**Art. 3º** - O Governador do Estado, no prazo improrrogável de 30 (trinta) dias contados da publicação desta Lei, nomeará uma Comissão composta de representantes da Secretaria das Finanças, Secretaria da Agricultura, Indústria e Comércio e do Departamento de Assistência ao Cooperativismo, para pro ceder à liquidação da Caixa de Crédito Mobiliário da Paraíba.
 
 **Art. 40** - Esta lei entrará em vigor, na data de sua publica
 

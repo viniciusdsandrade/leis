@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado o Ginásio Estadual de Catolé do Ro - cha, com sede na cidade do mesmo nome.
 
-**Art. 2º** - Para o adequado funcionamento do referido esta- belecimento de ensino, fica o Govêrno do Estado autorizado a construir um prédio destinado à nova unidade escolar.
+**Art. 2º** - Para o adequado funcionamento do referido estabelecimento de ensino, fica o Govêrno do Estado autorizado a construir um prédio destinado à nova unidade escolar.
 
 **Art. 3º** - O Chefe do Executivo, através da Secretaria de Educação e Cultura, tomará as providências necessárias ao funcionamento do Ginásio Estadual de Catolé do Rocha, dentro do prazo de sessenta (60) dias a pos a vigência desta Lei.
 
@@ -41,4 +41,4 @@ MUBLICADO NO D. OFICIA ESTA DATA 16 Y
 
 **Art. 6º** - O Ginásio Estadual de Catolé do Rocha ministrará o ensino gratuitamente, não sendo permitido, inclusive, a cobrança de taxas de qualquer natureza.
 
-**Art. 7º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Março de 1964; 769 da Proclamação da República.
+**Art. 7º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Março de 1964; 769 da Proclamação da República.

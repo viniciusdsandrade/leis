@@ -45,7 +45,7 @@ A Forço do Povo
 
 **§2°** Para os efeitos desta Lei, compreende-se por Pessoa com Deficiência a que se enquadra nas seguintes categorias:
 
-I - deficiência fisica — alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função fisica ou motora, apresentando- se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, nanismo, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;
+I - deficiência fisica — alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função fisica ou motora, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, nanismo, membros com deformidade congênita ou adquirida, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;
 
 II - deficiência auditiva - perda bilateral, parcial ou total, de quarenta e um decibéis (dB) ou mais, aferida por audiograma nas frequências de 500HZ, 1.000HZ, 2.000Hz e 3.000Hz;
 
@@ -75,7 +75,7 @@ CEP: 69.301-380 - Boa Vista - Roraima - Brasil - Site: www.al.rr.gov.br 4
 
 "Amazônia: Património dos Brasileiros
 
-**Art. 2°** Os diversos graus e peculiaridades que caracterizam a condição de pessoa com deficiência serão definidos no regulamento desta Lei, baseados em definições técnico- científicas, devendo-se considerar, sempre que possível, os padrões internacionais.
+**Art. 2°** Os diversos graus e peculiaridades que caracterizam a condição de pessoa com deficiência serão definidos no regulamento desta Lei, baseados em definições técnico-científicas, devendo-se considerar, sempre que possível, os padrões internacionais.
 
 **Art. 3°** Na interpretação desta Lei levar-se-ão em conta os fins sociais a que ela se dirige, as exigências do bem comum, os direitos e deveres individuais e coletivos.
 
@@ -461,7 +461,7 @@ Praça do Centro Civico, 202 - Centro - PABX: (95) 4009-5500 CEP: 69.301-380 - B
 
 **Art. 49.** O órgão colegiado a que se refere o art. 48 deverá ser constituído, paritariamente, por representantes de instituições governamentais e da sociedade civil.
 
-**Art. 50.** A execução das políticas públicas voltadas para a pessoa com deficiência no âmbito do Estado de Roraima, com o apoio de organizações não governamentais, deverá dar- se de forma articulada, por meio de convênio, destinada a evitar sobreposições de ações.
+**Art. 50.** A execução das políticas públicas voltadas para a pessoa com deficiência no âmbito do Estado de Roraima, com o apoio de organizações não governamentais, deverá dar-se de forma articulada, por meio de convênio, destinada a evitar sobreposições de ações.
 
 #### CAPÍTULO IX DO PODER PÚBLICO E DAS POLÍTICAS PÚBLICAS
 
@@ -531,7 +531,7 @@ A Ursa do Povo
 
 V — os edifícios disporão, pelo menos, de um banheiro acessível para cada gênero, distribuindo-se seus equipamentos e acessórios de modo que possam ser utilizados por pessoa com deficiência ou com mobilidade reduzida.
 
-**Art. 56.** As bibliotecas, os museus, os locais de reuniões, conferências, aulas e outros ambientes de natureza similar disporão de espaços reservados para pessoa que utilize cadeira de rodas e de lugares específicos para pessoa com deficiência de natureza auditiva e visual, inclusive acompanhante, de acordo com as normas técnicas da ABNT, de modo a facilitar- lhes as condições de acesso, circulação e comunicação.
+**Art. 56.** As bibliotecas, os museus, os locais de reuniões, conferências, aulas e outros ambientes de natureza similar disporão de espaços reservados para pessoa que utilize cadeira de rodas e de lugares específicos para pessoa com deficiência de natureza auditiva e visual, inclusive acompanhante, de acordo com as normas técnicas da ABNT, de modo a facilitar-lhes as condições de acesso, circulação e comunicação.
 
 **Art. 57.** Os órgãos e as entidades da Administração Pública deverão promover as adaptações, eliminações e supressões de barreiras arquitetônicas existentes nos edifícios e espaços de uso público e naqueles que estejam sob sua administração ou uso.
 

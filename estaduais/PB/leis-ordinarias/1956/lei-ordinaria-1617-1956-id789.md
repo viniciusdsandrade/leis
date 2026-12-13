@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 1956.
 
-LEI N. 1.617 de 3 de dezembro Aumenta a subvenção con- cedida ao Banco de Leite Hu mano de Cruz das Armas.
+LEI N. 1.617 de 3 de dezembro Aumenta a subvenção concedida ao Banco de Leite Hu mano de Cruz das Armas.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a elevar de @ 36.000,00 (trinta e seis mil cruzeiros) anuais, pa ra 120.000,00 (cento e vinte m11 cruzeiros), a subvenção conce dida ao Banco de Leite Humano de Cruz das Armas, sociedade civil, com séde nesta Capital.
 
-**Art. 2°** - É o Govêrno do Estado autorizado a a brir o crédito de @$ 90.000,00 (noventa m11 cruzeiros) para ocor- rer às despesas decorrentes desta Lei, no presente exercíeio.
+**Art. 2°** - É o Govêrno do Estado autorizado a a brir o crédito de @$ 90.000,00 (noventa m11 cruzeiros) para ocorrer às despesas decorrentes desta Lei, no presente exercíeio.
 
-**Art. 3°** - Revogam-se as disposições em contrá- rio. Palácio do Governo do Estado da Paraiba, em Jo ao Pessoa, 3 de dezembro de 1956, 68º da Proclamação da República. seas
+**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraiba, em Jo ao Pessoa, 3 de dezembro de 1956, 68º da Proclamação da República. seas
 
 PUBLICADA NO DIARIO OFICIAL DE 5-DEZEMBRO-1957. GABINETE CIVIL, 5-DEZEMBRO-1957. SCARIO DO GOVER

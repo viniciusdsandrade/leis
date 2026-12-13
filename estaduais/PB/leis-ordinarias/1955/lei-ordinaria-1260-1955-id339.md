@@ -21,8 +21,8 @@ LEI N. 1.260, de 15 de 19 55 de setembro @$ 130.00,00 ará 05 i25 qual speci
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto, pela Secretaria de Educa ção e Saúde, o crédito especial de $ 130.800,00 (cento e trinta mil e oitocentos cruzeiros), destinado a auxiliar no custelo das despesas com a temporada do Ballet do Teatro Municipal do Rio de Janeiro e outros encargos, inclusive o auxílio concedido à Juven- tude Operária Católica desta Capital para uma excursão ao Rio de Janeiro.
+**Art. 10** - Fica aberto, pela Secretaria de Educa ção e Saúde, o crédito especial de $ 130.800,00 (cento e trinta mil e oitocentos cruzeiros), destinado a auxiliar no custelo das despesas com a temporada do Ballet do Teatro Municipal do Rio de Janeiro e outros encargos, inclusive o auxílio concedido à Juventude Operária Católica desta Capital para uma excursão ao Rio de Janeiro.
 
-**Art. 20** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 15 de setembro de 1955; 678 da Proclamação da Repúbli- ca• viAa инкасти/miso lunds
+**Art. 20** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 678 da Proclamação da República• viAa инкасти/miso lunds
 
 Públicado no DIÁRIO OFICIAL de 18 do corrente. GARINATE CIVIL DỢ GOVERNADOR, 19-seteRbro 1955 - SECRETARIO DO COV

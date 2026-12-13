@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA IEI Nº 685, de 22 de dezembio de 1951. Eleva a pensão con
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1l - Fica elevada para ($ 800,00 (01- tocentos cruzeiros) a pensão mensal concedida a D. Elvira Fernan- des Falcão, víuva de Américo Augusto de Sousa Falcão.
+Art. 1l - Fica elevada para ($ 800,00 (01- tocentos cruzeiros) a pensão mensal concedida a D. Elvira Fernandes Falcão, víuva de Américo Augusto de Sousa Falcão.
 
 **Art. 22** - O Poder Executivo fica autoriza do a abrir o crédito que se fizer necessario ao cumprimento da presente Lei.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-16
 
 Portaria Previc Nº 14, DE 9 DE janeiro DE 2024
 
-O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea a do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.006600/2023-22, resolve:
+O DIRETOR DE LICENCIAMENTO, no uso das atribuições que lhe confere a alínea “a” do inciso I do art. 64 da Portaria nº 529, de 8 de dezembro de 2017 (Regimento Interno da Superintendência Nacional de Previdência Complementar - Previc), e considerando as manifestações técnicas exaradas no Processo nº 44011.006600/2023-22, resolve:
 
 **Art. 1º** Aprovar as alterações propostas ao regulamento do Plano de Benefícios Panatlântica, CNPB nº 1981.0006-74, administrado pelo MULTIPENSIONS BRADESCO - Fundo Multipatrocinado de Previdência Privada, CNPJ nº 02.866.728/0001-26.
 

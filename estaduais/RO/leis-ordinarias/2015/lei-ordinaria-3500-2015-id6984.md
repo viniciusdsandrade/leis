@@ -27,12 +27,12 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 1°.** Ficam fixados, nos termos do § 2° do artigo 28 da Constituição Federal, a partir de 1° de janeiro de 2015, os subsídios mensais:
 
-I - do Governador e do Vice-Governador do Estado, no valor de R$ 25.322,25 (vin- te e cinco mil, trezentos e vinte e dois reais e vinte e cinco centavos); e
+I - do Governador e do Vice-Governador do Estado, no valor de R$ 25.322,25 (vinte e cinco mil, trezentos e vinte e dois reais e vinte e cinco centavos); e
 
-11.,-de Secretário de Estado, no valor R$ 18.680,00 (dezoito mil, seiscentos e oiten- ta reais). '
+11.,-de Secretário de Estado, no valor R$ 18.680,00 (dezoito mil, seiscentos e oitenta reais). '
 
 **Art. 2°.** Fica revogada a Lei n° 3.223, de 14 de outubro de 2013.
 
-**Art. 3°.** Esta Lei entra em vigor na data de sua publicação, com efeitos administrati- vos e financeiros a partir de 1° de janeiro de 2015.
+**Art. 3°.** Esta Lei entra em vigor na data de sua publicação, com efeitos administrativos e financeiros a partir de 1° de janeiro de 2015.
 
 ASSEMBLEIA LEGISLATIVA, 19 de janeiro de 2015.

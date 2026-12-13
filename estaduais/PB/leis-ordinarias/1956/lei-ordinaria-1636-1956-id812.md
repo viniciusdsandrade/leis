@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1s - A Tabela D, constante do art. 1°, da
 
-Lei n° 1.101, de 7 de Dezembro de 1954, passa a ter a seguinte redação: "Por conhecimento de mercadoria importada por por cabotagem: 1s - De valor até @ 1.000,00 (m11 cruzeiros): () 20,00 ( vinte cruzeiros ) 2° - De valor superior a œ 1.000,00 (mil cru reiros, por cada @) 1.000,00, 0) 5,00 (cinco cru - zeiros). NOTA: - Nenhuma comissão poderá exceder de $ .. $ 200,00 (duzentos cruzeiros). Por conhecimento de mercadoria importada por estrada de ferro ou avião: 18 - De valor até @11.000,00 (mil cruzeiros) : € 20,00 (vinte cruzéiros); 20 - De valor superior a û 1.000,00 (mil cru- zeiros) por cada €: 1.000,00, $ 5,00 (cinco cruzel-
+Lei n° 1.101, de 7 de Dezembro de 1954, passa a ter a seguinte redação: "Por conhecimento de mercadoria importada por por cabotagem: 1s - De valor até @ 1.000,00 (m11 cruzeiros): () 20,00 ( vinte cruzeiros ) 2° - De valor superior a œ 1.000,00 (mil cru reiros, por cada @) 1.000,00, 0) 5,00 (cinco cru - zeiros). NOTA: - Nenhuma comissão poderá exceder de $ .. $ 200,00 (duzentos cruzeiros). Por conhecimento de mercadoria importada por estrada de ferro ou avião: 18 - De valor até @11.000,00 (mil cruzeiros) : € 20,00 (vinte cruzéiros); 20 - De valor superior a û 1.000,00 (mil cruzeiros) por cada €: 1.000,00, $ 5,00 (cinco cruzel-
 
 PUBLICADA NO DIARIO OFICIAL DE 21-DEZEMBRO-1956. GABINETE CIVIL, 21-DEZEMBRO-1956. (Joachi de Brito Pereira SECRETARIO DO GOVERNO
 

@@ -19,12 +19,12 @@ ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
 LEI N° 2.472, DE 25 DE MAIO DE 2011 Autoriza o Poder Executivo a transferir, mediante doação, imóvel pertencente ao Estado de Rondônia, para a Associação Comunitária de Habitação Popular Monte Cristo, na cidade de Ariquemes.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do ar- tigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a transferir, mediante doação, o imóvel pertencente ao Estado de Rondônia, a Associação Comunitária de Habitação Popular Monte Cristo localizada no Município de Ariquemes, constituído do lote denominado Bairro Industrial Jamari (Gleba 07), denominada "Lote 57"', com área de 2,4219 há (dois hectares, quarenta e dois ares e dezenove centiares), com os seguintes limites e confron- tações: ao NORTE com o Remanescente Industrial Jamary; ao SUL com o Remanescente Industrial Jamary; a LESTE com Via de Servidão; a OESTE com o Remanescente Indus- trial Jamary.
+**Art. 1°.** Fica o Poder Executivo autorizado a transferir, mediante doação, o imóvel pertencente ao Estado de Rondônia, a Associação Comunitária de Habitação Popular Monte Cristo localizada no Município de Ariquemes, constituído do lote denominado Bairro Industrial Jamari (Gleba 07), denominada "Lote 57"', com área de 2,4219 há (dois hectares, quarenta e dois ares e dezenove centiares), com os seguintes limites e confrontações: ao NORTE com o Remanescente Industrial Jamary; ao SUL com o Remanescente Industrial Jamary; a LESTE com Via de Servidão; a OESTE com o Remanescente Industrial Jamary.
 
-**Art. 2º.** O imóvel de que trata o artigo 1° desta Lei, será destinado para atender fi- nalidade da construção de 50 (cinquenta) casas populares.
+**Art. 2º.** O imóvel de que trata o artigo 1° desta Lei, será destinado para atender finalidade da construção de 50 (cinquenta) casas populares.
 
-**Art. 3º.** A Procuradoria Geral do Estado adotará as medidas necessárias ao cum- primento da presente Lei, no que se refere a transferência do respectivo imóvel perante os Cartórios competentes.
+**Art. 3º.** A Procuradoria Geral do Estado adotará as medidas necessárias ao cumprimento da presente Lei, no que se refere a transferência do respectivo imóvel perante os Cartórios competentes.
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 25 de maio de 2011. зами Deputado VALTER ARAUJO Presidente ALE/RO

@@ -37,7 +37,7 @@ II - A representação percebida pelo Governador do Estado e pelo Vice-Governado
 
 **Art. 3º** - Ausentando-se do Estado, a serviço, o Governador do Estado e o Vice-Governador perceberão diárias no valor unitário equivalente a 2/30 (dois trinta avós) da respectiva remuneração.
 
-**Art. 4º** - Revogam-se as disposições em contrá-rio, especialmente o parágrafo único do artigo 1º e o artigo 2º do
+**Art. 4º** - Revogam-se as disposições em contrário, especialmente o parágrafo único do artigo 1º e o artigo 2º do
 
 Decreto Legislativo nº 408, de 13 de dezembro de 1991.
 

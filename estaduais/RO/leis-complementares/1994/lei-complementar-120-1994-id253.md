@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 2º** - As funções gratificadas ora criadas serão reajustadas na mesma data e percentual concedidos aos cargos e funções do Poder Executivo.
 
-**Art. 3º** - Para fins da presente Lei Complementar, não se aplica a interpretação dada pela parte fi nal do inciso VI, do art. 2º da Lei Complementar n° 67, de 09 de dezembro de 1992.
+**Art. 3º** - Para fins da presente Lei Complementar, não se aplica a interpretação dada pela parte final do inciso VI, do art. 2º da Lei Complementar n° 67, de 09 de dezembro de 1992.
 
 **Parágrafo único** - É requisito para a percepção de qualquer gratificação ora criada, dentre outros pre vistos em lei, a comprovação de vínculo empregatício com a Admi nistração Pública em geral.
 

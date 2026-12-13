@@ -155,7 +155,7 @@ Valor Aprovado: R$ 135.537,60
 
 Prazo de Captação: 24/03/2020 à 31/12/2020
 
-Resumo do Projeto: O presente projeto pretende oportunizar vivência cultural musical através da disponibilização de até 40 vagas em oﬁcinas musicais na Escola de Música Maestro Olivino Ostroski - São Francisco do Sul, com acesso gratuito, beneﬁciando e despertando assim em crianças, jovens e adultos, interesse pela música, disponibilizando vagas aos interessados, trazendo a música como oportunidade de aprender a tocar um instrumento e através dos encontros do grupo e apresentações culturais interagir com os alunos da comunidade, de forma prazerosa, convivendo socialmente e trocando experiências;
+Resumo do Projeto: O presente projeto pretende oportunizar vivência cultural musical através da disponibilização de até 40 vagas em oficinas musicais na Escola de Música Maestro Olivino Ostroski - São Francisco do Sul, com acesso gratuito, beneficiando e despertando assim em crianças, jovens e adultos, interesse pela música, disponibilizando vagas aos interessados, trazendo a música como oportunidade de aprender a tocar um instrumento e através dos encontros do grupo e apresentações culturais interagir com os alunos da comunidade, de forma prazerosa, convivendo socialmente e trocando experiências;
 
 201500 - Projeto Allegro
 

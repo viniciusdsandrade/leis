@@ -437,7 +437,7 @@ Valor Aprovado: R$ 865.880,40
 
 Prazo de Captação: 26/09/2025 à 31/12/2025
 
-Resumo do Projeto: É um projeto voltado a jovens de comunidades periféricas e quilombolas. Inspirado no patrimônio e nas expressões culturais do Nordeste, integra elementos da cultura urbana  dança hip hop, graffiti e skate  como referências artísticas na criação de jogos digitais, promovendo inclusão social, empreendedorismo e valorização da identidade cultural.
+Resumo do Projeto: É um projeto voltado a jovens de comunidades periféricas e quilombolas. Inspirado no patrimônio e nas expressões culturais do Nordeste, integra elementos da cultura urbana — dança hip hop, graffiti e skate — como referências artísticas na criação de jogos digitais, promovendo inclusão social, empreendedorismo e valorização da identidade cultural.
 
 ÁREA: 1 Artes Cênicas (Artigo 18 , § 1º )
 
@@ -2815,7 +2815,7 @@ Valor Aprovado: R$ 449.894,00
 
 Prazo de Captação: 26/09/2025 à 31/12/2025
 
-Resumo do Projeto: O livro "CLICK & CUE: Cidade em transição" resgata a memória de um período de intensa transformação cultural em São Paulo, entre os anos de 1998 e 2008. Através do olhar de Fábio Mergulhão  fotógrafo que viveu e registrou a cena underground da música eletrônica paulistana  o livro apresenta um recorte visual único da cidade e de seus movimentos de juventude, ocupação urbana, estética e resistência, através de 303 imagens criteriosamente selecionadas. A tiragem será de 1.500 exemplares e a edição será bilingue (português/inglês). E, também, serão realizados workshops de Djs e rodas de conversa, gratuitamente.
+Resumo do Projeto: O livro "CLICK & CUE: Cidade em transição" resgata a memória de um período de intensa transformação cultural em São Paulo, entre os anos de 1998 e 2008. Através do olhar de Fábio Mergulhão — fotógrafo que viveu e registrou a cena underground da música eletrônica paulistana — o livro apresenta um recorte visual único da cidade e de seus movimentos de juventude, ocupação urbana, estética e resistência, através de 303 imagens criteriosamente selecionadas. A tiragem será de 1.500 exemplares e a edição será bilingue (português/inglês). E, também, serão realizados workshops de Djs e rodas de conversa, gratuitamente.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -2959,7 +2959,7 @@ Valor Aprovado: R$ 137.528,82
 
 Prazo de Captação: 26/09/2025 à 31/12/2025
 
-Resumo do Projeto: ""Aventuras nas Águas de Jacarepaguá" é um livro ilustrado contendo 5 contos infantojuvenis ambientados no Complexo Lagunar de Jacarepaguá  região da Zona Oeste da cidade do Rio de Janeiro marcada por forte biodiversidade, mas também por negligência histórica em relação ao meio ambiente. O projeto consiste na publicação impressa e digital de 1000 exemplares acessíveis desse livro inédito, com linguagem poética, narrativa envolvente e conteúdo educativo voltado para crianças de 5 a 11 anos. As histórias, escritas por Caique Cunha, são protagonizadas por personagens inspirados na fauna local e apresenta, de forma lúdica, temas como escuta ambiental, respeito à natureza, senso de coletividade e práticas sustentáveis acessíveis ao cotidiano infantil.
+Resumo do Projeto: ""Aventuras nas Águas de Jacarepaguá" é um livro ilustrado contendo 5 contos infantojuvenis ambientados no Complexo Lagunar de Jacarepaguá — região da Zona Oeste da cidade do Rio de Janeiro marcada por forte biodiversidade, mas também por negligência histórica em relação ao meio ambiente. O projeto consiste na publicação impressa e digital de 1000 exemplares acessíveis desse livro inédito, com linguagem poética, narrativa envolvente e conteúdo educativo voltado para crianças de 5 a 11 anos. As histórias, escritas por Caique Cunha, são protagonizadas por personagens inspirados na fauna local e apresenta, de forma lúdica, temas como escuta ambiental, respeito à natureza, senso de coletividade e práticas sustentáveis acessíveis ao cotidiano infantil.
 
 ÁREA: 6 Humanidades (Artigo 18 , § 1º )
 
@@ -3409,7 +3409,7 @@ Valor Aprovado: R$ 801.306,00
 
 Prazo de Captação: 26/09/2025 à 31/12/2025
 
-Resumo do Projeto: O Festival de Economia Criativa: Na Pisada dos Cocos do Nordeste é muito mais do que um evento cultural  trata-se de uma poderosa plataforma de desenvolvimento territorial, que conecta tradição, inovação e sustentabilidade. Integrado ao Hub PE Criativo, rede voltada ao fortalecimento socioeconômico de comunidades através da valorização das culturas locais, acontece na cidade de Arcoverde, sertão pernambucano, região reconhecida por sua efervescência cultural. Desde sua criação, em 2021, o festival vem transformando a realidade local ao fortalecer os grupos de coco, promover o turismo criativo e impulsionar a economia da cultura. Em 2025, o evento chega à sua 5ª edição, já consolidado como um modelo de referência nacional na promoção da economia criativa e na articulação entre cultura, formação, empreendedorismo e geração de renda.
+Resumo do Projeto: O Festival de Economia Criativa: Na Pisada dos Cocos do Nordeste é muito mais do que um evento cultural — trata-se de uma poderosa plataforma de desenvolvimento territorial, que conecta tradição, inovação e sustentabilidade. Integrado ao Hub PE Criativo, rede voltada ao fortalecimento socioeconômico de comunidades através da valorização das culturas locais, acontece na cidade de Arcoverde, sertão pernambucano, região reconhecida por sua efervescência cultural. Desde sua criação, em 2021, o festival vem transformando a realidade local ao fortalecer os grupos de coco, promover o turismo criativo e impulsionar a economia da cultura. Em 2025, o evento chega à sua 5ª edição, já consolidado como um modelo de referência nacional na promoção da economia criativa e na articulação entre cultura, formação, empreendedorismo e geração de renda.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 
@@ -3967,7 +3967,7 @@ Valor Aprovado: R$ 789.667,32
 
 Prazo de Captação: 26/09/2025 à 31/12/2025
 
-Resumo do Projeto: "A Voz da Guitarra Brasileira" é um espetáculo de música instrumental idealizado por Davi Moraes, um dos maiores guitarristas do país e herdeiro artístico de Moraes Moreira. Serão quatro apresentações, uma em cada cidade  Salvador, Recife, Rio de Janeiro e São Paulo  com participação especial de um(a) artista convidado (a) em cada palco, celebrando a guitarra elétrica como protagonista da música brasileira. O repertório O repertório traz uma mistura de ritmos e interpretações da obra de grandes mestres como Ary Barroso, Tom Jobim, Jacob do Bandolim, Luiz Melodia, Caetano Veloso, entre outros, em arranjos instrumentais inéditos, revelando a riqueza melódica, harmônica e rítmica do Brasil por meio da sonoridade única da guitarra. Em Recife e Salvador, a passagem de som será aberta ao público cadastrado, em parceria com entidades e ONGs ligadas à música e às artes, funcionando como oficina informal sobre a presença da guitarra elétrica na música regional brasileira.
+Resumo do Projeto: "A Voz da Guitarra Brasileira" é um espetáculo de música instrumental idealizado por Davi Moraes, um dos maiores guitarristas do país e herdeiro artístico de Moraes Moreira. Serão quatro apresentações, uma em cada cidade — Salvador, Recife, Rio de Janeiro e São Paulo — com participação especial de um(a) artista convidado (a) em cada palco, celebrando a guitarra elétrica como protagonista da música brasileira. O repertório O repertório traz uma mistura de ritmos e interpretações da obra de grandes mestres como Ary Barroso, Tom Jobim, Jacob do Bandolim, Luiz Melodia, Caetano Veloso, entre outros, em arranjos instrumentais inéditos, revelando a riqueza melódica, harmônica e rítmica do Brasil por meio da sonoridade única da guitarra. Em Recife e Salvador, a passagem de som será aberta ao público cadastrado, em parceria com entidades e ONGs ligadas à música e às artes, funcionando como oficina informal sobre a presença da guitarra elétrica na música regional brasileira.
 
 ÁREA: 3 Música (Artigo 18 , § 1º )
 

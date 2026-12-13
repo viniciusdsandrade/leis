@@ -47,7 +47,7 @@ III – o Convênio ICMS 94/22, que altera o Convênio ICMS nº 101/97, que conc
 
 IV – o Convênio ICMS 98/22, que altera o Convênio ICMS nº 38/01, que concede isenção do ICMS às operações internas e interestaduais com automóveis de passageiros, para utilização como táxi;
 
-V – o Convênio ICMS 99/22, que altera o Convênio ICM nº 35/77, que consolida as disposições relativas ao tratamento tributário de gado e coelho, inclusive da carne e dos produtos comestíveis de sua matança, e, bem assim, dos reprodutores, matrizes e equinos puro- sangue de corrida, e dá outras providências;
+V – o Convênio ICMS 99/22, que altera o Convênio ICM nº 35/77, que consolida as disposições relativas ao tratamento tributário de gado e coelho, inclusive da carne e dos produtos comestíveis de sua matança, e, bem assim, dos reprodutores, matrizes e equinos puro-sangue de corrida, e dá outras providências;
 
 VI – o Convênio ICMS 106/22, que altera o Convênio ICMS nº 82/22, que fixa a base de cálculo do ICMS para as operações com Gasolina Automotiva Comum – GAC, Gasolina Automotiva Premium – GAP, Gás Liquefeito de Petróleo GLP/P13 e GLP, nos termos deste convênio;
 

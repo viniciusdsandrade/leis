@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 291, DE 20 DE DEZEMBRO DE 2023
 
-Altera a Lei Complementar nº 266, de 20 de setembro de 2022, que dispõe sobre a Organização, Divisão e Administração do Poder Judiciário do estado do Piauí​.
+Altera a Lei Complementar nº 266, de 20 de setembro de 2022, que dispõe sobre a Organização, Divisão e Administração do Poder Judiciário do estado do Piauí.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ , Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1º** A 1ª Vara da Comarca de Bom Jesus passa a denominar-se Vara de Conﬂitos Fundiários, com composição e competência definidas nesta Lei.
+**Art. 1º** A 1ª Vara da Comarca de Bom Jesus passa a denominar-se Vara de Conflitos Fundiários, com composição e competência definidas nesta Lei.
 
 **Art. 2º** Fica criada uma Vara na Comarca de Bom Jesus, com competência para processar e julgar as ações criminais, execução penal, atos infracionais, sendo-lhe agregado o Juizado Especial Cível e Criminal e da Fazenda Pública, passando a denominar-se 1ª Vara da Comarca de Bom Jesus.
 
@@ -45,9 +45,9 @@ I - 1ª Vara, com competência para processar e julgar as ações criminais, exe
 
 II - 2ª Vara, com competência para processar e julgar as ações cíveis em geral e da fazenda pública;
 
-III - A Vara de Conﬂitos Fundiários, com competência exclusiva para o processamento e julgamento de conﬂitos fundiários coletivos urbanos e questões agrárias envolvendo imóveis rurais em todo o Estado. (NR)
+III - A Vara de Conflitos Fundiários, com competência exclusiva para o processamento e julgamento de conflitos fundiários coletivos urbanos e questões agrárias envolvendo imóveis rurais em todo o Estado. (NR)
 
-**§ 1º** A natureza agrária do litígio é deﬁnida por qualquer uma das condições fáticas a seguir presentes na causa:
+**§ 1º** A natureza agrária do litígio é definida por qualquer uma das condições fáticas a seguir presentes na causa:
 
 a) origem pública da terra cumulada com a necessidade de regularização fundiária;
 
@@ -61,9 +61,9 @@ c) quando pelo menos um dos imóveis envolvidos se destine à agricultura ou à 
 
 **§ 4º** Para racionalizar a adequada prestação jurisdicional, com a otimização de recursos humanos e tecnológicos, a unidade prevista no inciso III deste artigo contará com instalação física na Comarca de Teresina. (AC)
 
-**§ 5º** Serão instalados anexos da Vara de Conﬂitos Fundiários nas Comarcas de Bom Jesus, Uruçuí e Parnaíba, com o funcionamento disciplinado por Resolução do Tribunal de Justiça."
+**§ 5º** Serão instalados anexos da Vara de Conflitos Fundiários nas Comarcas de Bom Jesus, Uruçuí e Parnaíba, com o funcionamento disciplinado por Resolução do Tribunal de Justiça."
 
-**Art. 6º** Para a constituição do acervo da Vara de Conﬂitos Fundiários, serão mantidos os feitos sobre questões agrárias em tramitação na Vara Agrária existente antes da vigência desta Lei.
+**Art. 6º** Para a constituição do acervo da Vara de Conflitos Fundiários, serão mantidos os feitos sobre questões agrárias em tramitação na Vara Agrária existente antes da vigência desta Lei.
 
 **Art. 7º** Esta Lei Complementar entrará em vigor na data de sua publicação.
 

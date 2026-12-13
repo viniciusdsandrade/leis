@@ -85,7 +85,7 @@ DAS AÇÕES DE DESENVOLVIMENTO
 
 **Art. 6º** Compete ao Presidente do Incra:
 
-I - autorizar o afastamento de servidores para participação em programa de pós- graduação stricto sensu; e
+I - autorizar o afastamento de servidores para participação em programa de pós-graduação stricto sensu; e
 
 II - autorizar a realização de ações de capacitação nacionais.
 
@@ -615,7 +615,7 @@ II - estudo no exterior: até 48 (quarenta e oito) meses.
 
 **Art. 61.** O processo de afastamento deverá ser instruído pelo servidor com base no art. 52 desta Instrução Normativa, acrescidos dos seguintes documentos:
 
-I - justificativa quanto à incompatibilidade de horário e local para realizar a pós- graduação simultaneamente com o exercício do cargo, com anuência da chefia imediata;
+I - justificativa quanto à incompatibilidade de horário e local para realizar a pós-graduação simultaneamente com o exercício do cargo, com anuência da chefia imediata;
 
 II - pedido de exoneração do cargo em comissão ou dispensa da função de confiança, a contar da data de concessão do afastamento;
 
@@ -1353,7 +1353,7 @@ Assinatura eletrônica do servidor.
 
 1\. UNIDADE DE ORIGEM:
 
-<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>"Barra de rolagem com todas as SRs e DOH-2.1"</p></td>     </tr>    </tbody>   </table>
+<table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>"Barra de rolagem com todas as SR’s e DOH-2.1"</p></td>     </tr>    </tbody>   </table>
 
 2\. DADOS DO SERVIDOR:
 

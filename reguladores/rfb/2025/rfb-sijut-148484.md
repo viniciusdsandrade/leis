@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148484
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148484/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148484"
-sha256_texto: "16f4ecd21308655d559ff73419a369942ffc897d055f731c93d9e4567d5cee3a"
+sha256_texto: "d2c87685868398899bf7826021d284093c4ec6106188c4aefe0dcba5283bc71d"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98387, de 1º de dezembro de 2025
@@ -127,7 +127,7 @@ Ex 01 ‐ Terminal ponto de venda ou terminal de captura de dados
 
 14. A Regra Geral Complementar da Tipi (RGC/Tipi) 1, determina que:
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo- se que apenas são comparáveis “Ex” de um mesmo código.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo-se que apenas são comparáveis “Ex” de um mesmo código.
 
 15. O terminal eletrônico em análise enquadra-se plenamente no citado “Ex” 01 da Tipi.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2026"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/583/text"
 sha256_fonte: "ebe4217a5e81a59825d5a03b97c0fa18d66449e9a6f725ef482e34487b1b32bd"
-sha256_texto: "4a0aaffabfe35f2305c4e871b3dec038228d1d3cf9294f8b242551e136619fe9"
+sha256_texto: "1762b4913ef0c90e720d078665276fd90e26ac63a6407ac07cd614bc126a5104"
 capturado_em_fonte: "2026-10-28T13:32:40.348092-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -174,7 +174,7 @@ Fica o Conselho Municipal de Desenvolvimento Rural de Guaíra autorizado a mante
 
 Art. 9º.
 
-Os prazos para pagamento dos financiamentos avalizados serão fixados por ocasião da análise do projeto, em função do seu tempo de execução e da capacidade de pagamento do empreendimento e dos beneficiários, observando- se os seguintes prazos máximos:
+Os prazos para pagamento dos financiamentos avalizados serão fixados por ocasião da análise do projeto, em função do seu tempo de execução e da capacidade de pagamento do empreendimento e dos beneficiários, observando-se os seguintes prazos máximos:
 
 
 I –

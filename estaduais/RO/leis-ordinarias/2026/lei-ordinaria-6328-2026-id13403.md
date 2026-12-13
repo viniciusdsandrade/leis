@@ -53,7 +53,7 @@ II - valor global originário e liquidado dos débitos que sejam objeto de trans
 
 III - valor total recuperado em decorrência da realização de transações tributárias.
 
-**§ 4°** A transação terá por objeto a obrigação tributária ou não tributária de pagar, aplicando- se:
+**§ 4°** A transação terá por objeto a obrigação tributária ou não tributária de pagar, aplicando-se:
 
 I - ao crédito inscrito em dívida ativa pela PGE, nos termos da Lei Complementar n° 620, de 20 de junho de 2011, que “Dispõe sobre a Lei Orgânica da Procuradoria Geral do Estado de Rondônia.”, independentemente da fase de cobrança, e ao crédito não inscrito em dívida ativa; e
 

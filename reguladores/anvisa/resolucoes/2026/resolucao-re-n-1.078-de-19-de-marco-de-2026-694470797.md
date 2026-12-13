@@ -114,13 +114,13 @@ KIT CÂNULA PARA NEUROMONITORIZAÇÃO NEUROSIGN V4 - FACIAL
 
 AUTO SUTURE DO BRASIL LTDA. / 01.645.409/0001-28
 
-SISTEMA DE STENT AUTOEXPANSÍVEL PROTÉGÉ RX
+SISTEMA DE STENT AUTOEXPANSÍVEL PROTÉGÉ™ RX
 
 25351.479944/2014-95 / 10349000456
 
 80258 - MATERIAL - Alteração de registro - Implementação imediata - Alteração apenas do nome comercial e/ou denominação nome/código do modelo comercial, componente de sistema, parte ou acessório do produto / 0231826265
 
-Neuroestimulador Implantável Percept PC com Tecnologia BrainSense
+Neuroestimulador Implantável Percept™ PC com Tecnologia BrainSense™
 
 25351.779782/2020-14 / 10349000969
 
@@ -354,7 +354,7 @@ SurgiCase Shoulder Planner
 
 ESTABLISHMENT LABS BRASIL PRODUTOS PARA SAUDE LTDA / 08.290.164/0001-02
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid™
 
 25351.212989/2017-86 / 80588390004
 
@@ -410,7 +410,7 @@ Sistema de Ultrassom Logiq
 
 80270 - EQUIPAMENTO - Alteração de notificação classe II - Implementação imediata / 0222792264
 
-Portrait VSM Vital Signs Monitor
+Portrait™ VSM Vital Signs Monitor
 
 25351.082888/2025-06 / 80071260451
 

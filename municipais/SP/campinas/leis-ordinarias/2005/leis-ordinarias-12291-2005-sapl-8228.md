@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8228"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2005/8228/8228_texto_integral.pdf"
 sha256_fonte: "25f86e20ab29cea0039db21cb2a887c603a44fb20f04ec5c0c81a513304986da"
-sha256_texto: "62a6a64e9fd82b7bc442bfa87d0ea1def9e4d2002af5d7cbf29413ee7a6174e7"
+sha256_texto: "550e5285adcbf512955e9afcedea8a9f41a9139b5547e23872ec09ccec3985dc"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.291 DE 08 DE JUNHO DE 2005 DENOMINA PRAÇA TADEU SILVA DA GAMA UMA P
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1°** ­ Fica denominada PRAÇA TADEU SILVA DA GAMA, a Praça 01 do Arruamento e Loteamento Adhemar de Barros, perimetrada pelas: Rua Eliane Trabulsi Valente, Rua Masae Tsukada, Rua Elysio Prado Moreira e Rua Eliphas Maria Chinellato Villela.
+**Art. 1°** - Fica denominada PRAÇA TADEU SILVA DA GAMA, a Praça 01 do Arruamento e Loteamento Adhemar de Barros, perimetrada pelas: Rua Eliane Trabulsi Valente, Rua Masae Tsukada, Rua Elysio Prado Moreira e Rua Eliphas Maria Chinellato Villela.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 08 de junho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Pedro Serafim Prot. 03/08/03662
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 08 de junho de 2005 DR. HÉLIO DE OLIVEIRA SANTOS Prefeito Municipal Autoria: Vereador Pedro Serafim Prot. 03/08/03662

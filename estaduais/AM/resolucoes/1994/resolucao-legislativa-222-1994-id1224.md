@@ -35,7 +35,7 @@ Parágrafo Único - O valor dos vencimentos de que trata o ”caput", deste arti
 
 a) - Efetuar diariamente a supervisão geral da rêde.
 
-b) - Proceder os contatos com instituições especializadas com vistas a manuten-ção do estado de regularidade das di-versas unidades que integram a rêde.
+b) - Proceder os contatos com instituições especializadas com vistas a manutenção do estado de regularidade das diversas unidades que integram a rêde.
 
 c) - Coordenar e orientar o uso dos "softers" pela unidade.
 
@@ -53,6 +53,6 @@ CARGO Vencimento Representação Supervisor de Rêde de Informática......... 20
 
 **Art. 3º** - Os vencimentos dos Cargos Comissionados deste Poder, ficam reajustados em 12% (doze) por cento, a partir de 01.09.94.
 
-**Art. 4º** - As despesas decorrentes da execu-ção desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
+**Art. 4º** - As despesas decorrentes da execução desta Resolução Legislativa, correrão à conta das dotações orçamentárias próprias da Assembléia Legislativa do Estado do Amazonas.
 
 **Art. 5º** - Revogadas as disposições em contrário, esta Resolução Legislativa, entrara em vigor na data de sua publicação, com efeitos financeiros a partir de 1º. 09.94.

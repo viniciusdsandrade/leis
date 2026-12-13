@@ -21,9 +21,9 @@ LEI N.° 4.296 Da nova redação a dispositi vos da Lei n° 3.909, de 14 de julh
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O item VII, do art. 90 e o art. 137 da Lei n° 3.909, de 14 de julho de 1977, que dispõe sobre o Estatuto dos Poli ciais Militares do Estado da Paraíba, passam a vigorar com as seguin- tes redações: "Art. 90
+**Art. 1°** - O item VII, do art. 90 e o art. 137 da Lei n° 3.909, de 14 de julho de 1977, que dispõe sobre o Estatuto dos Poli ciais Militares do Estado da Paraíba, passam a vigorar com as seguintes redações: "Art. 90
 
-VII - Ultrapassar 02 (dois) anos de afastamento, con- tinuos ou não, agregado em virtude de ter sido empossado em cargo pú- blico civil, não eletivo, inclusive de administração indireta, excetua do o de natureza policial militar"). "Art. 137 - Excetuados os casos de carácter punitivo, o policial militar que, em virtude da aplicação desta Lei, faça jus, men salmente, a uma remuneração inferior à que vinha percebendo, terá direi to a um complemento igual ao valor da diferença encontradaồi
+VII - Ultrapassar 02 (dois) anos de afastamento, continuos ou não, agregado em virtude de ter sido empossado em cargo público civil, não eletivo, inclusive de administração indireta, excetua do o de natureza policial militar"). "Art. 137 - Excetuados os casos de carácter punitivo, o policial militar que, em virtude da aplicação desta Lei, faça jus, men salmente, a uma remuneração inferior à que vinha percebendo, terá direi to a um complemento igual ao valor da diferença encontradaồi
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de novembro de 1981; 939 da Proclamação da República. ( Tarcisio de Miranda Burity ) GOVERNADOR ( Geraldo Amorim Navarro ) SECRETÁRIO DA SEGURANÇA POBLICA
 

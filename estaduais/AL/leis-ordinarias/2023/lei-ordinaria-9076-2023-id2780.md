@@ -101,7 +101,7 @@ VIII - garantir a acessibilidade da pessoa idosa em órgãos, estabelecimentos e
 
 I - na área de promoção da cidadania e assistência social:
 
-a) prestar serviços e desenvolver ações voltadas para o atendimento das necessidades básicas da pessoa idosa, mediante a participação das famílias, da comunidade, da sociedade e das entidades governamentais e não- governamentais;
+a) prestar serviços e desenvolver ações voltadas para o atendimento das necessidades básicas da pessoa idosa, mediante a participação das famílias, da comunidade, da sociedade e das entidades governamentais e não-governamentais;
 
 b) estimular a criação de incentivos e de alternativas de atendimento à pessoa idosa, como centros de convivência, Centros Dia, casas-lares, atendimentos domiciliares, ILPIs e outros;
 

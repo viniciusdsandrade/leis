@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 78 Autoriza a ceder um predio em construcção para un collegio, na cidade de Patos. A Assembléa Legislativa do Estado decreta e eu sancciono a lei se- guinte:
+LEI N. 78 Autoriza a ceder um predio em construcção para un collegio, na cidade de Patos. A Assembléa Legislativa do Estado decreta e eu sancciono a lei seguinte:
 
-**Art. 1.°** - Fica o Govêrno do Estado autorizado a ceder um pre- dio em construcção, na cidade de Patos e que se destinava ao Estado Major e alciamento dos officiaes do 2." Batalhão Policial, outc'ora com séde naquel- la cidada. para ser adaptado a un colegion A cessão será feita á Mitra Diocesana do Bispado de Bispo da Dioceso organizara a directoria do referido collegio. Cajazciras e o Ter-se-á por não feita a cessão, se o predio fór desti.
+**Art. 1.°** - Fica o Govêrno do Estado autorizado a ceder um predio em construcção, na cidade de Patos e que se destinava ao Estado Major e alciamento dos officiaes do 2." Batalhão Policial, outc'ora com séde naquella cidada. para ser adaptado a un colegion A cessão será feita á Mitra Diocesana do Bispado de Bispo da Dioceso organizara a directoria do referido collegio. Cajazciras e o Ter-se-á por não feita a cessão, se o predio fór desti.
 
 nado a outra finalidade que não a do collegio, ou esta não se effective.
 

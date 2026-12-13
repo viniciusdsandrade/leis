@@ -21,7 +21,7 @@ LEI N.° 3.233 Cria no município de A- reia, o Distrito Judiciário de Mata Lim
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica criado no município de Areia, o Distrito Ju diciário de Mata Limpa, com sede no povoado de igual denominação, que é ele- vado à categoria de Vila.
+**Art. 1º** - Fica criado no município de Areia, o Distrito Ju diciário de Mata Limpa, com sede no povoado de igual denominação, que é elevado à categoria de Vila.
 
 **Art. 2º** - O Distrito de Mata Limpa tera os mesmos limi - tes do atual Distrito Policial.
 

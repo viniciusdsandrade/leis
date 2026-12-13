@@ -19,17 +19,17 @@ LEI Nº 2166 de 22/09/1992
 
 REAJUSTA os vencimento e proventos dos funcionários do Tribunal de Contas dos Municípios do Estado do Amazonas.
 
-**Art. 1º** - Os vencimentos dos cargos de provimento efe-tivo do Tribunal de Contas dos Municípios do Estado do Amazonas, vinculados a níveis, ficam reajustados a partir de 01/09/92, de conformidade com o Anexo I desta Lei.
+**Art. 1º** - Os vencimentos dos cargos de provimento efetivo do Tribunal de Contas dos Municípios do Estado do Amazonas, vinculados a níveis, ficam reajustados a partir de 01/09/92, de conformidade com o Anexo I desta Lei.
 
 **Art. 2º** - Os valores das funções gratificadas e dos cargos comissionados do Tribunal de Contas dos Municípios do Esta-do do Amazonas, ficam reajustados, à mesma época, de acordo comMLMF:. o Anexo IX e III.
 
 **Art. 3º** - Os vencimentos dos cargos de Auditor Assistente e Técnicos de Provimento Efetivo, ficam reajustados, a partir de 01/09/92, de conformidade com o Anexo IV.
 
-**Art. 4º** - Fica Presidência do Tribunal de Contas dos Municípios do Estado do Amazonas, autorizada a conceder gratifica-ções de produtividade em percentuais que atendam aos interesses do órgão, vedada a acumulação com a vantagem do cargo comissionado ou função gratificada, ressalvada s possibilidade de opção.
+**Art. 4º** - Fica Presidência do Tribunal de Contas dos Municípios do Estado do Amazonas, autorizada a conceder gratificações de produtividade em percentuais que atendam aos interesses do órgão, vedada a acumulação com a vantagem do cargo comissionado ou função gratificada, ressalvada s possibilidade de opção.
 
 **Art. 5º** - As despesas decorrentes da execução desta Lei, correrão à conta das dotações orçamentárias próprias do Tribunal de Contas dos Municípios do Estado do Amazonas.
 
-**Art. 6º** - Esta Lei entrará em vigor na data de sua pu-blicação, operando efeitos financeiros a partir de 1º de setembro de 1992.
+**Art. 6º** - Esta Lei entrará em vigor na data de sua publicação, operando efeitos financeiros a partir de 1º de setembro de 1992.
 
 ## ANEXO I
 

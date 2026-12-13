@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153128
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153128/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153128"
-sha256_texto: "19270eb3cb6d2e9e3b786bffebf4f0a8ad4ec8721fc6a4c2d9b80478e216f8a2"
+sha256_texto: "d763bafbeffa1a334b8d89350319e737095e42cae0d65a5c9375fbf71d661225"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -270,7 +270,7 @@ CONCLUSÃO
 
 21. Ante o exposto, depreende-se que, em sede de alienação de bem comum decorrente
 
-do regime de casamento, efetuada na constância da sociedade conjugal, inclusive para fins de identificação das alíquotas progressivas cabíveis, previstas no art. 21 da Lei nº 8.981, de 20 de janeiro de 1995, com a redação da Lei nº 13.259, de 16 de março de 2016, o ganho de capital apurar- se-á em relação ao bem como um todo — em função da massa patrimonial comum do casal — , e não mediante prévio rateio do valor do referido ganho entre os cônjuges. O recolhimento, em nome de cada cônjuge, do imposto apurado e devido nesses termos, na proporção de cinquenta por cento para cada um, constitui mera técnica de arrecadação e quitação do crédito tributário, sem qualquer repercussão sobre a apuração unitária do ganho de capital.
+do regime de casamento, efetuada na constância da sociedade conjugal, inclusive para fins de identificação das alíquotas progressivas cabíveis, previstas no art. 21 da Lei nº 8.981, de 20 de janeiro de 1995, com a redação da Lei nº 13.259, de 16 de março de 2016, o ganho de capital apurar-se-á em relação ao bem como um todo — em função da massa patrimonial comum do casal — , e não mediante prévio rateio do valor do referido ganho entre os cônjuges. O recolhimento, em nome de cada cônjuge, do imposto apurado e devido nesses termos, na proporção de cinquenta por cento para cada um, constitui mera técnica de arrecadação e quitação do crédito tributário, sem qualquer repercussão sobre a apuração unitária do ganho de capital.
 
 Assinatura digital ROBERTO PETRÚCIO HERCULANO DE ALENCAR Auditor-Fiscal da Receita Federal do Brasil
 

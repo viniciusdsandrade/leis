@@ -45,15 +45,15 @@ O PRESIDEN TE DA ASSEMBL~IA LEGISLAT IVA faz saber que o Plenário aprovou e ele
 
 R E S O L U Ç Ã O
 
-Art. lo - Ficam reajusta dos, no percentu al de du- zentos e seis por cento (206%), os vencime ntos dos servidor es do quadro de Pessoal da Secreta ria da Assembl éia Legisla tiva.
+Art. lo - Ficam reajusta dos, no percentu al de duzentos e seis por cento (206%), os vencime ntos dos servidor es do quadro de Pessoal da Secreta ria da Assembl éia Legisla tiva.
 
 **Art. 20** - O reajuste de que trata o artigo anterior será pago em duas parcelas , não cumulat ivas, da ordem de cento e vinte por cento (120%) e oitenta e seis por cento (86%), nos meses de fevereir o e marco, respecti vamente .
 
 **Art. 30** - Estendem -se aos inativos e pension istas as disposiç ões constan tes desta Lei.
 
-**Art. 40** - Fica o Poder Executiv o autoriza do a abrir Crédito Especia l equivale nte às despesas decorren tes da aplica cão desta Resoluçã o, que correrão à conta da dotação orçamen tária pró- pria, consigna da no orçamen to do Estaqo ao Poder Legisla tivo.
+**Art. 40** - Fica o Poder Executiv o autoriza do a abrir Crédito Especia l equivale nte às despesas decorren tes da aplica cão desta Resoluçã o, que correrão à conta da dotação orçamen tária própria, consigna da no orçamen to do Estaqo ao Poder Legisla tivo.
 
-**Art. 50** - Esta Lei entra em vigor na data de sua pu- blicação , retroagi ndo seus efeitos financei ros a 10 de fevereir o de 1993.
+**Art. 50** - Esta Lei entra em vigor na data de sua publicação , retroagi ndo seus efeitos financei ros a 10 de fevereir o de 1993.
 
 **Art. 60** - Revogam -se as disposiç ões em contrár io.
 

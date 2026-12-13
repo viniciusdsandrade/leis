@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 1955
 
-LEI N. 1.321, de 7 de noverbro Autoriza o Govêrno do Instítuto Histórico e Geo- gráfico Paraibano.
+LEI N. 1.321, de 7 de noverbro Autoriza o Govêrno do Instítuto Histórico e Geográfico Paraibano.
 
 O Governador do Estado da Paraíba: Paço sabor que o Poder Legislativo decreta e eu sanciono e seminte Ipi:
 

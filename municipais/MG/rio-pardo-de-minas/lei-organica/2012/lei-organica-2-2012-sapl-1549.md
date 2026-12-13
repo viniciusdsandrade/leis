@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riopardodeminas.mg.leg.br/norma/1549"
 fonte_texto: "https://sapl.riopardodeminas.mg.leg.br/media/sapl/public/normajuridica/2012/1549/lei_organica_de_rio_pardo_de_minas.pdf"
 sha256_fonte: "0b6091a72840ec82b1f6ffe701393bdecea8ea52b08ed5baefda21943b5a05bb"
-sha256_texto: "cdb1d54dec236b2dfb8db4f8b4746fc76f54c8c8e68a7af3ca156392165f86ee"
+sha256_texto: "ac6227c61a121915c42f022eb2f5c5fe13d0ac716a6be7315b5f0c19df900ac7"
 baixado_em: "2026-10-16"
 ---
 
@@ -951,7 +951,7 @@ IV - apoiar o controle externo no exercício de sua missão constitucional.
 
 **Art. 65.** O Município poderá criar o cargo de auditor para fiscalizar a administração financeira, a execução orçamentária e as contas do governo local.
 
-**§ 1º.** O cargo de auditor financeiro e orçamentário para fiscalização das contas da administração local será preenchido mediante concurso de provas e títulos, exigindo- se para inscrição nesse concurso, o diploma de Bacharel em Ciências Contábeis.
+**§ 1º.** O cargo de auditor financeiro e orçamentário para fiscalização das contas da administração local será preenchido mediante concurso de provas e títulos, exigindo-se para inscrição nesse concurso, o diploma de Bacharel em Ciências Contábeis.
 
 **§ 2º.** Caberá ao auditor entre outras funções, assessorar a Câmara Municipal, no exame das contas do Prefeito.
 
@@ -1133,7 +1133,7 @@ Da Perda e Extinção do Mandato do Prefeito
 
 Lei Federal.
 
-Parágrafo Único: O Prefeito será julgado, pela prática de infrações político- administrativas, perante a Câmara
+Parágrafo Único: O Prefeito será julgado, pela prática de infrações político-administrativas, perante a Câmara
 
 **Art. 85.** Será declarado vago, pela Câmara Municipal, o cargo de Prefeito quando:
 
@@ -1663,7 +1663,7 @@ IV - os prazos para o seu início e conclusão, acompanhados da respectiva justi
 
 §2º- As licitações para a concessão de serviço público deverão ser precedidas de ampla publicidade, em jornais e rádios locais, inclusive em órgãos da imprensa da Capital do Estado, mediante edital ou comunicado resumido.
 
-**Art. 130** - As tarifas dos serviços públicos deverão ser fixadas pelo Executivo, tendo- se em vista a justa remuneração.
+**Art. 130** - As tarifas dos serviços públicos deverão ser fixadas pelo Executivo, tendo-se em vista a justa remuneração.
 
 **Art. 131** - Nos serviços, obras e concessões do município, bem como nas compras e alienações, será adotada a licitação, nos termos da lei.
 
@@ -2129,7 +2129,7 @@ Parágrafo Único: O direito à moradia compreende o acesso aos equipamentos urb
 
 DO MEIO AMBIENTE
 
-**Art. 191.** - Todos tem o direito ao meio ambiente ecologicamente equilibrado, bem como de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público Municipal e à coletividade o dever de defendê- lo e preservá-lo para as presentes e futuras gerações.
+**Art. 191.** - Todos tem o direito ao meio ambiente ecologicamente equilibrado, bem como de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público Municipal e à coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
 
 **§ 1º.** Para assegurar a efetividade do direito a que se refere este artigo, incumbe o Município, entre outras atribuições:
 
@@ -2255,7 +2255,7 @@ III a prevenção da violência no ambiente das relações familiares;
 
 IV o acolhimento, preferentemente em casa especializada, de mulher, criança, adolescente e idoso, vítimas de violência no âmbito da família ou fora dele.
 
-**Art. 206.** É dever do Município em cooperação com o Estado promover ações que visem assegurar à criança e ao adolescente, com prioridade, o direito à vida, saúde, alimentação, educação, lazer, profissionalização, cultura, dignidade, respeito, liberdade, convivência familiar e comunitária, e colocá- los a salvo de toda a forma de negligência, de discriminação, exploração, violência, crueldade e opressão.
+**Art. 206.** É dever do Município em cooperação com o Estado promover ações que visem assegurar à criança e ao adolescente, com prioridade, o direito à vida, saúde, alimentação, educação, lazer, profissionalização, cultura, dignidade, respeito, liberdade, convivência familiar e comunitária, e colocá-los a salvo de toda a forma de negligência, de discriminação, exploração, violência, crueldade e opressão.
 
 **§ 1º.** O Município destinará recursos à assistência mater-infantil.
 
@@ -2415,7 +2415,7 @@ IV - estabelecer normas de construções, reformas de logradouros e dos edifíci
 
 V - estabelecer política municipal de articulação junto às creches ( municipais ) comunitárias e às filantrópicas.
 
-**§ 1º.** o Município fornecerá instalações e equipamentos para as creches e pré- escolas, observados os seguintes critérios: I - prioridade para as áreas de maior densidade demográfica e de menor faixa de renda; II - escolha de local para funcionamento de creches e pré-escola, mediante indicação da comunidade; III - integração de creches e pré-escolas.
+**§ 1º.** o Município fornecerá instalações e equipamentos para as creches e pré-escolas, observados os seguintes critérios: I - prioridade para as áreas de maior densidade demográfica e de menor faixa de renda; II - escolha de local para funcionamento de creches e pré-escola, mediante indicação da comunidade; III - integração de creches e pré-escolas.
 
 **§ 2º.** o Município fará atendimento em creches comuns de crianças portadoras de deficiência, sempre que necessário, recursos de educação especial.
 
@@ -2491,7 +2491,7 @@ Da Cultura
 
 **Art. 224.** O Município garante a todos o pleno exercício dos direitos culturais, para o que incentivará, valorizará e difundirá as manifestações culturais da comunidade, mediante, sobretudo:
 
-I - Criação e manutenção de núcleos culturais regionais e de espaços públicos equipados, para a formação e difusão das expressões artístico- culturais;
+I - Criação e manutenção de núcleos culturais regionais e de espaços públicos equipados, para a formação e difusão das expressões artístico-culturais;
 
 II - criação e a manutenção de museu e arquivo público que integrem o sistema de preservação da memória do município, franqueada a consulta da documentação governamental a quantos dela necessitem;
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Última atualização: 
 fonte: "https://sapl.lapa.pr.leg.br/norma/3799"
 fonte_texto: "https://sapl.lapa.pr.leg.br/media/sapl/public/normajuridica/1990/3799/lei_organica_abril_2026.pdf"
 sha256_fonte: "a9760aac5322d4ca12668f61372cb8f8c4f0fba92194cb4823c4ba96e6717855"
-sha256_texto: "3d0a32a52404f78768890f62edc959023cc53981d863baa3a277facdbd16d575"
+sha256_texto: "05b1bc1e44d22624289b1ef52dff10735a34f0ce0c66f409484ef5670bcda5a9"
 baixado_em: "2026-10-15"
 data_no_cadastro: "2020-03-17"
 observacao_data: "Data da assinatura no texto integral; cadastro SAPL usa a data da Emenda 01/2020."
@@ -362,7 +362,7 @@ l) ao registro, ao acompanhamento e à fiscalização das concessões de pesquis
 
 m) ao estabelecimento e à implantação da política de educação para o trânsito;
 
-n) à cooperação com a União e o Estado, tendo em vista o equilíbrio do desenvolvimento e do bem- estar, atendidas as normas fixadas em lei complementar federal;
+n) à cooperação com a União e o Estado, tendo em vista o equilíbrio do desenvolvimento e do bem-estar, atendidas as normas fixadas em lei complementar federal;
 
 o) ao uso e ao armazenamento dos agrotóxicos, seus componentes e afins;
 
@@ -526,11 +526,11 @@ Emenda a Lei Orgânica nº 01/202 6, de 01.04.2026).
 
 **§ 2º** - Na hipótese de não haver número suficiente para eleição da Mesa, o Vereador que presidiu a sessão de posse permanecerá na presidência e convocará sessões diárias, até que seja eleita a Mesa.
 
-**§ 3º** - A eleição para a renovação da Mesa realizar- se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em primeiro de janeiro. (Alterado pela Emenda a Lei Orgânica nº 01/2018, de 15.06.2018)
+**§ 3º** - A eleição para a renovação da Mesa realizar-se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em primeiro de janeiro. (Alterado pela Emenda a Lei Orgânica nº 01/2018, de 15.06.2018)
 
 **§ 3º** - A eleição para a Mesa realizar-se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em primeiro de janeiro. (Alterado pela Emenda a Lei Orgân ica nº 01/2021, de 16.04.2021).
 
-**§ 3º** - A eleição para a renovação da Mesa realizar- se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em primeiro de janeiro. (Alterado pela Emenda a Lei Orgâ nica nº 01/2026, de 01.04.2026).
+**§ 3º** - A eleição para a renovação da Mesa realizar-se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em primeiro de janeiro. (Alterado pela Emenda a Lei Orgâ nica nº 01/2026, de 01.04.2026).
 
 **§ 3º** - A eleição para a Mesa realizar-se-á obrigatoriamente na última sessão ordinária da sessão legislativa, empossando-se os eleitos em primeiro de janeiro.
 
@@ -870,13 +870,13 @@ VI - fixar domicílio fora do Município.
 
 **Art. 66** - Sempre que tiver de ausentar-se do território do Município, ou afastar-se do cargo por mais de dez dias, o Prefeito passará o exercício do cargo ao seu substituto legal.
 
-Parágrafo Único - o Prefeito não poderá ausentar- se do Município ou afastar-se do cargo por mais de dez dias consecutivos, ou do País, por qualquer tempo, sem licença da Câmara, sob pena de incorrer na perda do mandato, na forma da Lei. (Alt erado pela Emenda nº 03/17, d e 27.0 2.1 8).
+Parágrafo Único - o Prefeito não poderá ausentar-se do Município ou afastar-se do cargo por mais de dez dias consecutivos, ou do País, por qualquer tempo, sem licença da Câmara, sob pena de incorrer na perda do mandato, na forma da Lei. (Alt erado pela Emenda nº 03/17, d e 27.0 2.1 8).
 
 **§ 1º** - O Prefeito não poderá ausentar-se do Município ou afastar-se do cargo por mais de dez dias consecutivos, ou do País, por qualquer tempo, sem licença da Câmara, sob pena de incorrer na per da do mandato, na forma da Lei, excetuando-se o disposto no
 
 **§ 2º** deste artigo.
 
-**§ 2º** - Fica autorizado o Prefeito a ausentar- se em viagens para os Países que integram o Mercosul, sem licença da Câmara, desde que não seja ultrapassado o prazo de dez dias consecutivos.
+**§ 2º** - Fica autorizado o Prefeito a ausentar-se em viagens para os Países que integram o Mercosul, sem licença da Câmara, desde que não seja ultrapassado o prazo de dez dias consecutivos.
 
 **Art. 67** - Facultativamente é assegurado ao Prefeito férias anuais de trinta dias consecutivos. (Alterado Emenda 01/2020, de 17/03/2020).
 
@@ -1140,7 +1140,7 @@ XI - nos concursos públicos para preenchimento de cargos nos dois Poderes, de p
 
 **Art. 91** - Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com clausulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, a qual permitirá
 
-somente as exigências de qualificação técnico- econômica indispensável à garantia do cumprimento das obrigações.
+somente as exigências de qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações.
 
 Parágrafo Único - Os atos de improbidade administrativa importarão na suspensão dos direitos políticos, na perda de função pública, na indisponibilidade de bens e no ressarcimento ao erário, na forma e gradação prevista em lei, sem prejuízo da ação penal cabível.
 

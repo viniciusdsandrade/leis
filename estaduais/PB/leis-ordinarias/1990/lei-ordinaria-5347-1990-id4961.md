@@ -17,17 +17,17 @@ GOVÊRN O DA PARAIBA
 
 LEI N.º 5.347 , de 28 de dezembro de 1990
 
-Estima a Receita e fixa a Despesa do Orçamen to do Estado para o exercí- cio finance iro de 1991.
+Estima a Receita e fixa a Despesa do Orçamen to do Estado para o exercício finance iro de 1991.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
 DISPOSIÇÃO GERAL
 
-**Art. 10** - Esta Lei estima a receita e fixa a despesa do Orçamen to do Estado para o exercíc io finance iro de 1991, compre- endendo:
+**Art. 10** - Esta Lei estima a receita e fixa a despesa do Orçamen to do Estado para o exercíc io finance iro de 1991, compreendendo:
 
 I - O Orçamen to Fiscal referen te aos Poderes , seus Fundos, órgãos e entidade s da Adminis tração Direta, Direta Descen- tralizad a, Indireta e Fundaçõ es instituí das e mantida s pelo Poder PÚ blico.
 
-II - O Orçamen to da Segurida de Social, abrangen do to- das as entidade s e órgãos a ela vinculad os, da Adminis tração Direta, Direta Descent ralizada ou Indireta , bem como os Fundos e Fundaçõ es instituí das e mantida s pelo Poder Público .
+II - O Orçamen to da Segurida de Social, abrangen do todas as entidade s e órgãos a ela vinculad os, da Adminis tração Direta, Direta Descent ralizada ou Indireta , bem como os Fundos e Fundaçõ es instituí das e mantida s pelo Poder Público .
 
 III - O Orçamen to das Empresa s em que o Estado, direta ou indireta mente, detenha a maioria do capital social com direito de voto.
 
@@ -41,13 +41,13 @@ III - O Orçamen to das Empresa s em que o Estado, direta ou indireta mente, det
 
 DO ORÇAMENTO FISCAL E DA SEGURIDADE SOCIAL
 
-Art. 2Q - Ficam estimadas as receitas e fixa- das as despesas em iguais importâncias como segue:
+Art. 2Q - Ficam estimadas as receitas e fixadas as despesas em iguais importâncias como segue:
 
 I - Orçamento Fiscal - Cr$ 148.798.998.000,00 (cento e quarenta e oito bilhões, setecentos e noventa e oito milhões e novecentos e noventa e oito mil cruzeiros).
 
 II - Orçamento da Seguridade Social - Cr$ 21.559.196.000,00 (vinte e um bilhões, quinhentos e cinquenta e nove milhões e cento e noventa e seis mil cruzeiros).
 
-Art. 3Q - As receitas estimadas decorrerão da arrecadação de Tributos, Contribuições e de outras receitas correntes e de capital, previstas na legislação vigente, dis- criminadas no anexo I, com o seguinte desdobramento:
+Art. 3Q - As receitas estimadas decorrerão da arrecadação de Tributos, Contribuições e de outras receitas correntes e de capital, previstas na legislação vigente, discriminadas no anexo I, com o seguinte desdobramento:
 
 Cr$ 1.000,00 (a preço de junho/90)
 
@@ -61,7 +61,7 @@ Receita Tributária ..•....••..• 33.584.814 Receita de Contribuição ..
 
 Operações de Crédito •••••••••• 25.047.269 Alienação de Bens ....•........ 2.006.381 Outras Receitas de Capital 762.301
 
-2. Receitas de outras Fontes de entidades da Administração Direta Descentralizada, In- direta, Fundos e Fundações Públicas (ex- cluídas as Transferências do Tesouro) .•....•.. 60.331.962
+2. Receitas de outras Fontes de entidades da Administração Direta Descentralizada, Indireta, Fundos e Fundações Públicas (excluídas as Transferências do Tesouro) .•....•.. 60.331.962
 
 2.1. Receitas Correntes •••••••••••• 33.800.872
 
@@ -71,7 +71,7 @@ Receita Total . . . . . . . . . . . . . . . . . . . . . . . . . 170.358.194
 
 -3-
 
-Art. 4Q - A despesa fixada, observará a pro- gramação constante no anexo II, e apresenta, por Categorias Econômicas, Poder e Õrgão, a seguinte discriminação:
+Art. 4Q - A despesa fixada, observará a programação constante no anexo II, e apresenta, por Categorias Econômicas, Poder e Õrgão, a seguinte discriminação:
 
 Cr$ 1.000,00
 
@@ -81,11 +81,11 @@ Pessoal e Encargos Sociais 42.087.260 Juros e Encargos da Divida 12.453.704 Outr
 
 1.1.2. Despesas de Capital .••......•••••••...••.. 28.600.140
 
-Investimentos ...•.••••.•.•..• 15.560.176 Inversões Financeiras 1.461.144 Amortização da Divida 6. 421. 438 Outras Transferências de Capi- tal •••.••....••••..•.....•.•• 5.157.382
+Investimentos ...•.••••.•.•..• 15.560.176 Inversões Financeiras 1.461.144 Amortização da Divida 6. 421. 438 Outras Transferências de Capital •••.••....••••..•.....•.•• 5.157.382
 
 1.1.3. Reserva de Contingência 7.000
 
-1.2. Despesas de Outras Fontes de entidades da Administração Direta Descentraliza- da, Indireta, Fundos e Fundações PÚbl! cas (excluidas as Transferências do T~
+1.2. Despesas de Outras Fontes de entidades da Administração Direta Descentralizada, Indireta, Fundos e Fundações PÚbl! cas (excluidas as Transferências do T~
 
 souro) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 60.331.962
 
@@ -121,17 +121,17 @@ Ministério Público . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
 
 Ministério Público . . . . . . . . . . . . . . . . . . . . . . . 1.154.609
 
-2.2. Recursos Próprios de entidades da Admi nistração Direta Descentralizada, Indi reta, Fundos e Fundações Públicas (ex- cluídas as Transferências do Tesouro) ••••• 60. 331. 962
+2.2. Recursos Próprios de entidades da Admi nistração Direta Descentralizada, Indi reta, Fundos e Fundações Públicas (excluídas as Transferências do Tesouro) ••••• 60. 331. 962
 
 -5-
 
-**Art. 50** - Durante a execução orçamentária, fi- ca o Poder Executivo autorizado a:
+**Art. 50** - Durante a execução orçamentária, fica o Poder Executivo autorizado a:
 
-I - Abrir créditos suplementares, com a fina- lidade de atender insuficiência nas dotações orçamentárias, até o limite de 20% (vinte por cento) de seu valor em URO, me diante a utilização dos recursos adiante indicados:
+I - Abrir créditos suplementares, com a finalidade de atender insuficiência nas dotações orçamentárias, até o limite de 20% (vinte por cento) de seu valor em URO, me diante a utilização dos recursos adiante indicados:
 
 a) da Reserva de Contingência;
 
-Parágrafo Primeiro - Ficam excetuados do limi- te de que trata este artigo, os créditos:
+Parágrafo Primeiro - Ficam excetuados do limite de que trata este artigo, os créditos:
 
 a) destinados ao pagamento da Dívida Pública Estadual e precatórios judiciais;
 
@@ -139,11 +139,11 @@ b) a conta de recursos vinculados à celebração de convênios;
 
 c) destinados a proceder as transferências aos municípios, nos casos em que a lei determina a entrega dos re cursos de forma automática.
 
-II - Contratar operações de crédito até o limi- te de Cr$ 25.047.269.000,00 (vinte e cinco bilhões, quarenta e sete milhões e duzentos e sessenta e nove mil cruzeiros) , destinadas a financiar a execução de projetos e programas es- pecíficos previstos nesta lei, conforme disciplinados nos ar- tigos 166, §§ 40 e 170, Inciso IV da Constituição do Estado.
+II - Contratar operações de crédito até o limite de Cr$ 25.047.269.000,00 (vinte e cinco bilhões, quarenta e sete milhões e duzentos e sessenta e nove mil cruzeiros) , destinadas a financiar a execução de projetos e programas específicos previstos nesta lei, conforme disciplinados nos artigos 166, §§ 40 e 170, Inciso IV da Constituição do Estado.
 
 DO ORÇAMENTO DAS ESTATAIS
 
-**Art. 60** - A despesa do Orçamento das Estatais, observada a programação anexa a esta Lei é fixada em Cr$ 26.114.530.000,00 (vinte e seis bilhões, cento e quatorze mi- lhões e quinhentos e trinta mil cruzeiros), com o seguinte desdobramento:
+**Art. 60** - A despesa do Orçamento das Estatais, observada a programação anexa a esta Lei é fixada em Cr$ 26.114.530.000,00 (vinte e seis bilhões, cento e quatorze milhões e quinhentos e trinta mil cruzeiros), com o seguinte desdobramento:
 
 Cr$ 1.000,00 (a preço de junho/90)
 
@@ -155,9 +155,9 @@ Gabinete Civil . . . . . . . . . . . . . . . . . . 994.994 Secretaria da Adminis
 
 TOTAL ••••••••••••••••••••••••••• 26.114.530
 
-**Art. 79** - As fontes de receita, para cobertu- ra da despesa fixada no artigo anterior, decorrentes de gera- ção de recursos próprios, de recursos destinados ao aumento do patrimônio liquido e de operaçôes de crédito internas e externas, são estimadas com o seguinte desdobramento:
+**Art. 79** - As fontes de receita, para cobertura da despesa fixada no artigo anterior, decorrentes de geração de recursos próprios, de recursos destinados ao aumento do patrimônio liquido e de operaçôes de crédito internas e externas, são estimadas com o seguinte desdobramento:
 
-DETALHAMENTO DAS FONTES DE FINANCIAMENTO DOS INVESTI- MENTOS Cr$ 1.000,00
+DETALHAMENTO DAS FONTES DE FINANCIAMENTO DOS INVESTIMENTOS Cr$ 1.000,00
 
 ESPECIFICAÇÃO VALOR
 
@@ -173,13 +173,13 @@ Art. 8Q - Fica o Poder Executivo autorizado a abrir Créditos Suplementares ao O
 
 DISPOSIÇÕES FINAIS
 
-Art. 9Q - As dotações fixadas nesta Lei, tam- bém serão consideradas em Unidades de Referência Orçamentá- ria - URO.
+Art. 9Q - As dotações fixadas nesta Lei, também serão consideradas em Unidades de Referência Orçamentária - URO.
 
 -7-
 
 Parágrafo Primeiro - A Unidade de Referência Orçamentária - URO, terá o valor nominal de Cr$ 1.000,00 (hum mil cruzeiros), em lQ de janeiro de 1991.
 
-Parágrafo Segundo - O valor nominal da URO se- ra atualizada por Decreto do Poder Executivo, no primeiro dia de cada mês, a partir de fevereiro de 1991, e resultará da multiplicação do valor nominal da URO em lQ de janeiro de 1991, pelo fator:
+Parágrafo Segundo - O valor nominal da URO sera atualizada por Decreto do Poder Executivo, no primeiro dia de cada mês, a partir de fevereiro de 1991, e resultará da multiplicação do valor nominal da URO em lQ de janeiro de 1991, pelo fator:
 
 ( 1 + (V. R) )
 
@@ -195,9 +195,9 @@ R - Assume os seguintes valores:
 
 0,90 nos meses de fevereiro a julho 0,92 no mes de agosto 0,94 no mes de setembro 0,96 no mês de outubro 0,98 no mês de novembro 1,00 no mês de dezembro
 
-**Art. 10** - Em cumprimento ao disposto no artigo 3Q 1 da Lei nQ 5.313, de 17 de setembro de 1990, fica o Poder Executivo autorizado a abrir créditos suplementares para re- forço de dotações orçamentárias, utilizando como fonte de re- cursos a poupança formada em decorrência da atualização mone- tária do valor em URO, inclusive as operações de crédito au- torizadas nesta Lei.
+**Art. 10** - Em cumprimento ao disposto no artigo 3Q 1 da Lei nQ 5.313, de 17 de setembro de 1990, fica o Poder Executivo autorizado a abrir créditos suplementares para reforço de dotações orçamentárias, utilizando como fonte de recursos a poupança formada em decorrência da atualização monetária do valor em URO, inclusive as operações de crédito autorizadas nesta Lei.
 
-Parágrafo Primeiro - Os créditos suplementares de que trata o caput deste artigo, incidirão sobre os saldos das dotações orçamentárias na data da publicação dos respec- tivos Decretos no Diário Oficial do Estado.
+Parágrafo Primeiro - Os créditos suplementares de que trata o caput deste artigo, incidirão sobre os saldos das dotações orçamentárias na data da publicação dos respectivos Decretos no Diário Oficial do Estado.
 
 Parágrafo Segundo - O valor nominal da despesa empenhada nao será objeto de qualquer atualização em URO.
 
@@ -205,13 +205,13 @@ Parágrafo Segundo - O valor nominal da despesa empenhada nao será objeto de qu
 
 -8-
 
-**Art. 11** - Ficam as Entidades Supervisionadas, Fundos e Empresas Estatais obrigadas a publicação de relató- rio bimestral da execução orçamentária na forma disciplinada pelo parágrafo 30 do Art. 166, da Constituição Estadual e
+**Art. 11** - Ficam as Entidades Supervisionadas, Fundos e Empresas Estatais obrigadas a publicação de relatório bimestral da execução orçamentária na forma disciplinada pelo parágrafo 30 do Art. 166, da Constituição Estadual e
 
 art. 10, da Lei no 5.313, de 17 de setembro de 1990.
 
 **Art. 12** - Esta Lei entra em vigor a partir de lO de janeiro de 1991.
 
-**Art. 13** - Revogam-se as disposições em contrá- rio.
+**Art. 13** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de dezembro de 1990; 102Q da Proclamação da República.
 

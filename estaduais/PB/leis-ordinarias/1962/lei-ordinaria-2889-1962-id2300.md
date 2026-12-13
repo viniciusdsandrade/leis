@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a construir na cidade de Monte Horebe, um prédio destinado ao Pog to Médico.
 
-**Art. 2º** - O Chefe do Poder Executivo fica autori- zado a abrir pela Secretaria da Viação e Obras Públicas, no cor rente exercício, um crédito especial de () 1.000.000,00 (hum mi lhão de cruzeiros), para fazer face às despesas criadas no arti go anterior.
+**Art. 2º** - O Chefe do Poder Executivo fica autorizado a abrir pela Secretaria da Viação e Obras Públicas, no cor rente exercício, um crédito especial de () 1.000.000,00 (hum mi lhão de cruzeiros), para fazer face às despesas criadas no arti go anterior.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 4º da Froclamação da República.
 

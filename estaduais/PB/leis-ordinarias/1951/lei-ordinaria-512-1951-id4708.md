@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 512, de 26 de Janeiro de 19 51. Altera a tabela aprovada pela Lei nº 49, de 1e de dezembro de 1947•
 
-O Governador do Estado da Paraíba, FAÇO saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paraíba, FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 10** - O imposto de transmissão "causa mortis", de que trata a Lei ne 49, de 1l de dezembro de 1947, será cobrado sôbre o valor do quinhão hereditário ou do legado, de acôr do com a seguinte tabela: Valor em Grau de parantesco do "de cujos" de de
 

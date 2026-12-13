@@ -17,13 +17,13 @@ lt GOVERNO DA PARAÍBA
 
 LEI N.º 5.872 , de 18 de abril de 19 94
 
-INCLUI OS GEÕGRAFOS NO GRUPO OCU- PACIONAL - CÕDIGO STC-1900 E DÃ OUTRAS PROVID~NCIAS.
+INCLUI OS GEÕGRAFOS NO GRUPO OCUPACIONAL - CÕDIGO STC-1900 E DÃ OUTRAS PROVID~NCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - A categoria profissional dos geógrafos encontrada no Grupo Ocupacional ANS - Atividades de Níveis Su- perior - passa, a partir da entrada em vigor desta lei, a fazer parte integrante doGrupo Ocupacional STC-1900 - automaticamente.
+**Art. 10** - A categoria profissional dos geógrafos encontrada no Grupo Ocupacional ANS - Atividades de Níveis Superior - passa, a partir da entrada em vigor desta lei, a fazer parte integrante doGrupo Ocupacional STC-1900 - automaticamente.
 
-**Art. 20** - Fica autorizada a Secretaria da Admi- nistração enquadrar a referida categoria, resguardando todos os direitos e prerrogativas dos integrantes da mesma.
+**Art. 20** - Fica autorizada a Secretaria da Administração enquadrar a referida categoria, resguardando todos os direitos e prerrogativas dos integrantes da mesma.
 
 **Art. 30** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

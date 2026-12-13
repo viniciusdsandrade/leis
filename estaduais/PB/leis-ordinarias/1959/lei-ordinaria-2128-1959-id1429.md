@@ -31,6 +31,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 PUBLICADO NO D. Q. DESTA LATA ES Fm 15 / 5 / 1959
 
-E.P. - GABINETE CIVIL DO GOVERNADOR VETO PARCIAL Usando das atribuições que me confere o art. 52, inciso I, da Constituição do Estado, e na forma do art. 33, § 1º, da Carta Magna Esta- dual, VETO PARCIALENTE o decreto legislativo, originário do Projeto d e
+E.P. - GABINETE CIVIL DO GOVERNADOR VETO PARCIAL Usando das atribuições que me confere o art. 52, inciso I, da Constituição do Estado, e na forma do art. 33, § 1º, da Carta Magna Estadual, VETO PARCIALENTE o decreto legislativo, originário do Projeto d e
 
-Lei n° 154/59, que altera a Lei n° 1.702, de 9 de Abril de 1957. O art. lº do decreto legislativo autoriza o Executivo a alte- rar dispositivo de lei, o que é flagrantemente inconstitucional, escapan- do à competência do poder administrativo. Outrossim, o § 1º, do art. 2º, da Carta Magna veda a delegação de atribuições. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de Maio de 1959, 71º da Proclamação da Republica. Pedro Moreno Gondim GOVERNADOR
+Lei n° 154/59, que altera a Lei n° 1.702, de 9 de Abril de 1957. O art. lº do decreto legislativo autoriza o Executivo a alterar dispositivo de lei, o que é flagrantemente inconstitucional, escapan- do à competência do poder administrativo. Outrossim, o § 1º, do art. 2º, da Carta Magna veda a delegação de atribuições. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de Maio de 1959, 71º da Proclamação da Republica. Pedro Moreno Gondim GOVERNADOR

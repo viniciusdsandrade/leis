@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PROFESSOR ALBE
 fonte: "https://sapl.campinas.sp.leg.br/norma/36366"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36366/36366_texto_integral.pdf"
 sha256_fonte: "8c397480f529e2d8c126269621e498e90c0e12569b033df435579db09d20b5a1"
-sha256_texto: "1e7d0b2706be31ab4bbbceeda1bf158d3f457223280dd8cae7e77f8d6110f56a"
+sha256_texto: "efd38f2565c5a391698bb089e77b1171640bf41b122525d1bb22cef0332292b8"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ PREVÊ PUBLICAÇÃO, A TÍTULO GRATUITO, DE DOCUMENTOS OFICIAIS DE ENTIDADES ASS
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** - Entidades assistenciais e associações de bairro, devidamente constituídas, poderão publicar documentos oﬁciais no Diário Oﬁcial do Município, sem qualquer ônus para o interessado.
+**Art. 1º** - Entidades assistenciais e associações de bairro, devidamente constituídas, poderão publicar documentos oficiais no Diário Oficial do Município, sem qualquer ônus para o interessado.
 
 **Art. 2º** - O procedimento para publicação será regulamentado pelo Executivo.
 

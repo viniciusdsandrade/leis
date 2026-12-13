@@ -11,13 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pilaoarcado.ba.leg.br/norma/8"
 fonte_texto: "https://sapl.pilaoarcado.ba.leg.br/media/sapl/public/normajuridica/1990/8/lei_organica.pdf"
 sha256_fonte: "3127f4742cc2207ce2e21fa4ebf3a78290e1d1b9f3492a2d9aa8321f17fd3e24"
-sha256_texto: "9775c9870085ce895baee9f15de35c0b620ff70f683be5960dd990c57a5d4bb0"
+sha256_texto: "c832726becdc8ae40c0c713bf5981668a50f8c0bc549c55a8a28225efd915149"
 baixado_em: "2026-10-16"
 ---
 
 # Lei Orgânica Municipal nº 1/1990, de 13 de maio de 1990
 
-A Lei Orgânica é a principal lei Municipal, é a sua Constituição a Nível local. Estabelece regras fundamentais para nossas atividades no Município. Os nossos direitos e deveres. Define os poderes do Prefeito, dos Vereadores e dos diferentes órgãos da Prefeitura. Trata do relacionamento entre o Legislativo (Câmara Municipal) e Executivo (Prefeitura) e da forma como os cidadãos escolhem seus Governantes e participam dos processos de decisão sobre o Município, fiscalizam o trabalho dos seus representantes e controlam a execução das políticas e dos programas do Governo Municipal. A nossa colaboração em servir como Presidente, desta Constituinte Mu- nicipal, foi a nossa maior honra. A vida pública é um chamamento gritante ao serviço, à causa que não é própria, mas comum. E tanto mais será ela fecunda quanto mais alheada do egoísmo e voltada àquilo que ê manifestamente público, que busca o nivelamento da comunidade, que tem suas aspirações e seus anseios. Se, de um lado, agradecemos a confiança, do outro esperamos a ajuda de todos Pilãoarcadenses, para que esta lei, possa perdurar por muitos e muitos anos.
+A Lei Orgânica é a principal lei Municipal, é a sua Constituição a Nível local. Estabelece regras fundamentais para nossas atividades no Município. Os nossos direitos e deveres. Define os poderes do Prefeito, dos Vereadores e dos diferentes órgãos da Prefeitura. Trata do relacionamento entre o Legislativo (Câmara Municipal) e Executivo (Prefeitura) e da forma como os cidadãos escolhem seus Governantes e participam dos processos de decisão sobre o Município, fiscalizam o trabalho dos seus representantes e controlam a execução das políticas e dos programas do Governo Municipal. A nossa colaboração em servir como Presidente, desta Constituinte Municipal, foi a nossa maior honra. A vida pública é um chamamento gritante ao serviço, à causa que não é própria, mas comum. E tanto mais será ela fecunda quanto mais alheada do egoísmo e voltada àquilo que ê manifestamente público, que busca o nivelamento da comunidade, que tem suas aspirações e seus anseios. Se, de um lado, agradecemos a confiança, do outro esperamos a ajuda de todos Pilãoarcadenses, para que esta lei, possa perdurar por muitos e muitos anos.
 
 Pilão Arcado, 13 de maio de 1990.
 
@@ -199,7 +199,7 @@ c) ações que serão vendidas em Bolsa.
 
 **§ 1º** – A concessão administrativa de bens públicos de uso comum só poderá ser outorgada para finalidades escolares, de assistência social, de saúde, turística ou de atendimento às calamidades públicas.
 
-**§ 2º** – Na concessão administrativa de bens públicos de uso especial e dominiais, à concessionária de serviço público, entidades assistenciais, será dis- pensada a licitação.
+**§ 2º** – Na concessão administrativa de bens públicos de uso especial e dominiais, à concessionária de serviço público, entidades assistenciais, será dispensada a licitação.
 
 CAPITULO IV DAS COMPETÊNCIAS
 
@@ -237,7 +237,7 @@ XV – dispor, mediante lei específica, sobre o adequado aproveitamento de solo
 
 XVI – constituir a guarda municipal destinada à proteção de seus bens, serviços e instalações, conforme dispuser a lei;
 
-XVII – planejar e promover a defesa permanente contra as calamidades pú- blicas;
+XVII – planejar e promover a defesa permanente contra as calamidades públicas;
 
 XVIII – legislar sobre licitação e contratação em todas as modalidades para administração pública municipal, direta e indiretamente, inclusive as funções públicas municipais e em empresas sob seu controle, respeitadas as normas gerais da legislação federal;
 
@@ -247,7 +247,7 @@ XX – ordenar o trânsito nas vias públicas e a utilização do sistema viári
 
 XXI – dispor sobre serviço funerário e cemitério;
 
-XXII – disciplinar localização, instalação e funcionamento de máquinas, mo- tores, estabelecimentos industriais, comerciais e de serviços prestado ao público;
+XXII – disciplinar localização, instalação e funcionamento de máquinas, motores, estabelecimentos industriais, comerciais e de serviços prestado ao público;
 
 XXIII – regulamentar, autorizar e fiscalizar a afixação de cartazes e anúncios ou outros meios de propaganda e publicidade nos locais sujeitos ao poder de polícia municipal.
 
@@ -353,11 +353,11 @@ XXI – ressalvados os casos determinados na legislação federal específica, a
 
 **§ 4º** – Os atos de improbidade administrativa importarão em suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e ressarcimento ao erário, na forma e gradação prevista na legislação federal, sem prejuízo da ação penal cabível.
 
-**§ 59** - O Município e os prestadores de serviços públicos municipais respon- derão pelos danos que seus agentes, nesta qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
+**§ 59** - O Município e os prestadores de serviços públicos municipais responderão pelos danos que seus agentes, nesta qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa.
 
 **Art. 14** – Todos têm direito a receber dos órgãos públicos municipais, informações de seu interesse particular ou de interesse coletivo ou geral, que serão prestados no prazo de quinze dias úteis, sob pena de responsabilidade, ressalvas aquelas cujo sigilo seja imprescindível à segurança da sociedade ou das instituições públicas.
 
-Parágrafo Único – São assegurados a todos, independentemente do paga- mento de taxas:
+Parágrafo Único – São assegurados a todos, independentemente do pagamento de taxas:
 
 I – o direito de petição aos Poderes Públicos Municipais para defesa de direitos e esclarecimentos de situações de interesse pessoal;
 
@@ -399,7 +399,7 @@ XIII – redução dos riscos inerentes ao trabalho;
 
 XIV – adicional de remuneração para as atividades penosas, insalubres ou perigosas, na forma da lei;
 
-XV – proibição de diferenças de salários, de exercício de funções e de cri- tério de admissão por motivo de sexo, idade, cor ou estado civil;
+XV – proibição de diferenças de salários, de exercício de funções e de critério de admissão por motivo de sexo, idade, cor ou estado civil;
 
 XVI – licença para tratamento de interesse particular, sem remuneração;
 
@@ -455,7 +455,7 @@ VIII – o servidor aposentado tem direito a votação e ser votado no sindicato
 
 **Art. 21** – A lei disporá, em caso de greve, sobre o atendimento das necessidades inadiáveis da comunidade.
 
-**Art. 22** – É assegurada a participação dos servidores públicos municipais, por eleição, nos colegiados da administração pública em que seus interesses pro- fissionais, ou previdenciários sejam objetos de discussão e deliberação.
+**Art. 22** – É assegurada a participação dos servidores públicos municipais, por eleição, nos colegiados da administração pública em que seus interesses profissionais, ou previdenciários sejam objetos de discussão e deliberação.
 
 **Art. 23** – Haverá uma instância colegiada administrativa para dirimir controvérsias entre o Município e seus servidores públicos, garantida a paridade na sua composição.
 
@@ -557,9 +557,9 @@ XIII – apreciar os atos de concessão ou permissão e os de renovação de con
 
 XIV – representar ao Ministério Público, por dois terços de seus membros, e instauração de processo contra o Prefeito e o Vice-Prefeito e os Secretários Municipais pela prática de crime contra a administração pública que tomar conhecimento;
 
-XV – aprovar, previamente, a alienação ou concessão de imóveis munici- pais;
+XV – aprovar, previamente, a alienação ou concessão de imóveis municipais;
 
-XVI – aprovar, previamente, por voto secreto, após argüição pública, a es- colha de titulares de cargos e membros de Conselhos que a lei determinar;
+XVI – aprovar, previamente, por voto secreto, após argüição pública, a escolha de titulares de cargos e membros de Conselhos que a lei determinar;
 
 XVII – conceder licença ao Prefeito, Vice-Prefeito e aos Vereadores para o afastamento do exercício do cargo;
 
@@ -569,13 +569,13 @@ XIX – convocar o Prefeito, os Secretários Municipais e Diretores de entidades
 
 XX – julgar o Prefeito, Vice-Prefeito e os Vereadores, nos casos previstos em Lei;
 
-XXI – decidir sobre participação em organismo deliberativo regional, e enti- dades intermunicipais;
+XXI – decidir sobre participação em organismo deliberativo regional, e entidades intermunicipais;
 
-XXII – apresentar emendas à Constituição do Estado, nos termos da Cons- tituição Estadual;
+XXII – apresentar emendas à Constituição do Estado, nos termos da Constituição Estadual;
 
-XXIII – autorizar o Prefeito, a contrair empréstimos, regulando-lhes as condi- ções e respectiva aplicação;
+XXIII – autorizar o Prefeito, a contrair empréstimos, regulando-lhes as condições e respectiva aplicação;
 
-XXIV – conceder título de cidadão honorário ou conferir homenagem a pes- soas que, reconhecidamente, tenham prestado relevantes serviços ao município ou nele tenha destacado pela atuação exemplar na vida pública e particular, mediante proposta de 2/3 (dois terços) dos Membros da Câmara;
+XXIV – conceder título de cidadão honorário ou conferir homenagem a pessoas que, reconhecidamente, tenham prestado relevantes serviços ao município ou nele tenha destacado pela atuação exemplar na vida pública e particular, mediante proposta de 2/3 (dois terços) dos Membros da Câmara;
 
 XXV – solicitar a intervenção do Estado no Município;
 
@@ -585,13 +585,13 @@ XXVI – apresentar voto de pesar, congratulação, indicações e requerimentos
 
 **§ 1** º - Os Secretários Municipais podem comparecer à Câmara Municipal ou a qualquer de suas comissões, por sua iniciativa e mediante entendimentos com o Presidente respectivo, para expor assunto de relevância de sua Secretaria.
 
-**§ 2º** - A Mesa da Câmara Municipal pode encaminhar pedidos escritos de in- formações aos Secretários Municipais, importando crime contra a administração pública a recusa ou não atendimento no prazo de trinta dias, bem como a prestação de informações falsas.
+**§ 2º** - A Mesa da Câmara Municipal pode encaminhar pedidos escritos de informações aos Secretários Municipais, importando crime contra a administração pública a recusa ou não atendimento no prazo de trinta dias, bem como a prestação de informações falsas.
 
 #### CAPÍTULO III DO FUNCIONAMENTO DA CÂMARA
 
 **Art. 28** – A Câmara Municipal reunir-se-á anualmente, de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro, devendo realizar obrigatoriamente pelo menos quatro reuniões Ordinárias mensais que serão fixadas através de calendário anual, aprovado por maioria absoluta dos Membros da Câmara Municipal.
 
-**§ 1º** – As reuniões marcadas para essas datas serão transferidas para o pri- meiro dia útil subseqüente quando recaírem em sábados, domingos ou feriados.
+**§ 1º** – As reuniões marcadas para essas datas serão transferidas para o primeiro dia útil subseqüente quando recaírem em sábados, domingos ou feriados.
 
 **§ 2º** - A sessão legislativa não será interrompida sem a aprovação do projeto de lei de diretrizes orçamentárias.
 
@@ -599,9 +599,9 @@ XXVI – apresentar voto de pesar, congratulação, indicações e requerimentos
 
 **§ 4º** - A convocação extraordinária da Câmara Municipal far-se-á pelo seu Presidente, pelo Prefeito ou a requerimento da maioria dos Vereadores, em caso de urgência ou de interesse público relevante.
 
-**§ 5º** - Na sessão legislativa extraordinária, a Câmara somente deliberará so- bre a matéria para o qual for convocada.
+**§ 5º** - Na sessão legislativa extraordinária, a Câmara somente deliberará sobre a matéria para o qual for convocada.
 
-**§ 6º** - As deliberações da Câmara são tomadas por maioria de votos, pre- sente a maioria absoluta de seus membros, salvo disposições em contrário desta lei.
+**§ 6º** - As deliberações da Câmara são tomadas por maioria de votos, presente a maioria absoluta de seus membros, salvo disposições em contrário desta lei.
 
 **§ 7º** - Dependerão do voto favorável da maioria absoluta dos membros Câmara a aprovação e as alterações das seguintes matérias:
 
@@ -689,7 +689,7 @@ Parágrafo Único - A elaboração, redação, alteração e consolidação das 
 
 **Art. 34** – Esta Lei Orgânica poderá ser emendada mediante proposta de um terço, no mínimo, dos membros da Câmara e do Prefeito e dos cidadãos, através de projeto de iniciativa popular, subscrito por, no mínimo, dez por cento de eleitores do Município.
 
-**§ 1º** - A proposta será discutida e votada em dois turnos com interstício míni- mo de dez dias, considerando-se aprovada se obtiver em cada um, dois terços dos votos dos membros da Câmara.
+**§ 1º** - A proposta será discutida e votada em dois turnos com interstício mínimo de dez dias, considerando-se aprovada se obtiver em cada um, dois terços dos votos dos membros da Câmara.
 
 **§ 2º** - A Emenda à Lei Orgânica do Município será promulgada pela Mesa da Câmara, com o respectivo número de ordem.
 
@@ -741,25 +741,25 @@ art. 38 § 4º e do art. 73, que são preferenciais na ordem numerada.
 
 **§6º** – Esgotado sem deliberação o prazo estabelecido no § 49, o veto será colocado na ordem do dia da sessão imediata, sobrestadas as demais posições, até sua votação final, ressalvadas as matérias referidas no art. 37, § 1º.
 
-**§7º** – Se a lei não for promulgada dentro de quarenta e oito horas, pelo Pre- feito, nos casos dos §§ 3º e 5º, o Presidente da Câmara a promulgará e, se este não o fizer, em igual prazo, caberá ao Vice-Presidente fazê-lo, obrigatoriamente.
+**§7º** – Se a lei não for promulgada dentro de quarenta e oito horas, pelo Prefeito, nos casos dos §§ 3º e 5º, o Presidente da Câmara a promulgará e, se este não o fizer, em igual prazo, caberá ao Vice-Presidente fazê-lo, obrigatoriamente.
 
 **Art. 39** – A matéria constante de projeto de lei rejeitado somente poderá constituir Objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Câmara.
 
 CAPITULO V DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA, ORÇAMENTÁRIA E PATRIMONIAL
 
-**Art. 40** – A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município e das entidades da administração Indireta, quanto à legali- dade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Câmara Municipal mediante controle externo, pelo sistema de controle interno de cada poder.
+**Art. 40** – A fiscalização contábil, financeira, orçamentária, operacional e patrimonial do Município e das entidades da administração Indireta, quanto à legalidade, legitimidade, economicidade, aplicação das subvenções e renúncia de receitas, será exercida pela Câmara Municipal mediante controle externo, pelo sistema de controle interno de cada poder.
 
 Parágrafo Único - Prestará contas qualquer pessoa física ou entidade pública que utilize, arrecade, guarde, gerencie ou administre dinheiros, bens e valores públicos ou pelos quais o Município responda ou que, em nome deste, assuma obrigações de natureza pecuniária.
 
-**Art. 41** – O controle externo da Câmara Municipal será exercido com o auxilio do Tribunal de Contas dos Municípios, através de parecer prévio sobre as contas que o Prefeito e a Mesa da Câmara deverão prestar anualmente, e de ins- peções e auditorias em Órgãos e entidades públicas.
+**Art. 41** – O controle externo da Câmara Municipal será exercido com o auxilio do Tribunal de Contas dos Municípios, através de parecer prévio sobre as contas que o Prefeito e a Mesa da Câmara deverão prestar anualmente, e de inspeções e auditorias em Órgãos e entidades públicas.
 
-**§1º** - As contas deverão ser apresentadas até sessenta dias do encerra- mento do exercício financeiro.
+**§1º** - As contas deverão ser apresentadas até sessenta dias do encerramento do exercício financeiro.
 
-**§2º** - Se até esse prazo não tiverem sido apresentadas as contas a Comis- são Permanente de Fiscalização o fará em trinta dias.
+**§2º** - Se até esse prazo não tiverem sido apresentadas as contas a Comissão Permanente de Fiscalização o fará em trinta dias.
 
 **§3º** - Apresentadas as contas, o Presidente da Câmara através de edital as porá pelo prazo de sessenta dias, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, na forma da lei.
 
-**§4º** - Vencido o prazo do parágrafo anterior, as contas e as questões levan- tadas serão enviadas ao Tribunal de Contas para emissão do parecer prévio.
+**§4º** - Vencido o prazo do parágrafo anterior, as contas e as questões levantadas serão enviadas ao Tribunal de Contas para emissão do parecer prévio.
 
 **§5º** - Recebido o parecer prévio, a Comissão Permanente de fiscalização sobre ele e sobre as contas dará seu parecer em quinze dias.
 
@@ -859,9 +859,9 @@ Parágrafo Único – Serão descontadas, nos termos da lei, as faltas às sess�
 
 **§ 3º** - Se, na hipótese de haver empate entre os candidatos, será considerado eleito o mais idoso.
 
-**Art. 51** – O Prefeito e o Vice-Prefeito tomarão posse em sessão da Câmara Municipal, no dia 1º de janeiro do ano subseqüente à eleição, prestando o com- promisso de manter, defender e cumprir a Constituição Federal, a Constituição Estadual e esta Lei Orgânica, observar as leis e promover o bem geral do Município.
+**Art. 51** – O Prefeito e o Vice-Prefeito tomarão posse em sessão da Câmara Municipal, no dia 1º de janeiro do ano subseqüente à eleição, prestando o compromisso de manter, defender e cumprir a Constituição Federal, a Constituição Estadual e esta Lei Orgânica, observar as leis e promover o bem geral do Município.
 
-Parágrafo Único - Se, decorrido dez dias da data fixada para a posse, o Pre- feito ou o Vice-Prefeito, salvo motivos de força maior aceitos pela Câmara, não tiver assumido o cargo, este será declarado vago.
+Parágrafo Único - Se, decorrido dez dias da data fixada para a posse, o Prefeito ou o Vice-Prefeito, salvo motivos de força maior aceitos pela Câmara, não tiver assumido o cargo, este será declarado vago.
 
 **Art. 52** – Substituirá o Prefeito, no caso de Impedimento, e suceder-Ihe-á no caso de vaga o Vice-Prefeito.
 
@@ -881,7 +881,7 @@ lei complementar, auxiliará o Prefeito, sempre que por ele convocado para miss�
 
 **Art. 55** – O Prefeito e o Vice-Prefeito não poderão sem licença da Câmara Municipal, ausentar-se do Município por período superior a quinze dias, sob pena de perda do mandato.
 
-**Art. 56** – Os subsídios do Prefeito e Vice-Prefeito serão estabelecidos pela Câmara no final da legislatura, para vigorar na seguinte, sendo os do Vice cor- respondentes à metade dos subsídios do Prefeito.
+**Art. 56** – Os subsídios do Prefeito e Vice-Prefeito serão estabelecidos pela Câmara no final da legislatura, para vigorar na seguinte, sendo os do Vice correspondentes à metade dos subsídios do Prefeito.
 
 **Art. 57** – Investido no mandato, o Prefeito não poderá exercer cargo, emprego ou função na Administração Pública direta ou indireta, seja, no âmbito federal, estadual, municipal ou mandato eletivo, ressalvado a posse em virtude de concurso público, sendo-lhe facultado optar pela remuneração ou subsídio.
 
@@ -937,9 +937,9 @@ Parágrafo Único - O Prefeito Municipal poderá delegar as atribuições mencio
 
 **§2º** – Se o Plenário entender procedente as acusações determinará o envio do apurador à Procuradoria Geral da Justiça para as providências; se não, determinar o arquivamento, publicando as conclusões de ambas as decisões.
 
-**§3º** – Recebida a denuncia contra o Prefeito, pelo Tribunal de Justiça, a Câ- mara decidirá sobre a designação de Procurador para assistente de acusações.
+**§3º** – Recebida a denuncia contra o Prefeito, pelo Tribunal de Justiça, a Câmara decidirá sobre a designação de Procurador para assistente de acusações.
 
-**§4º** – O Prefeito ficará suspenso de suas funções com o recebimento da de- nuncia pelo Tribunal de Justiça, que cessará e, até cento e oitenta dias, não tiver concluído o julgamento.
+**§4º** – O Prefeito ficará suspenso de suas funções com o recebimento da denuncia pelo Tribunal de Justiça, que cessará e, até cento e oitenta dias, não tiver concluído o julgamento.
 
 CAPITULO III DOS SECRETÁRIOS MUNICIPAIS
 
@@ -961,7 +961,7 @@ IV – praticar os atos pertinentes às atribuições que lhe forem outorgadas o
 
 **§ 1º** - Nenhum órgão da administração pública municipal, direta ou indireta, deixará de ter vinculação estrutural e hierárquica.
 
-**Art. 62** – O Prefeito, Vice-Prefeito, Secretários Municipais, os dirigentes de órgãos de entidades da administração no ato da posse e término do mandato, de- verão fazer declaração pública de bens.
+**Art. 62** – O Prefeito, Vice-Prefeito, Secretários Municipais, os dirigentes de órgãos de entidades da administração no ato da posse e término do mandato, deverão fazer declaração pública de bens.
 
 **Art. 63** – A Procuradoria Geral do Município é a instituição que representa, como advocacia geral, o Município, judicial e extrajudicialmente, cabendo-lhe, nos termos da lei complementar que dispuser sobre sua organização e funcionamento, as atividades de consultoria e assessoramento jurídico ao Poder Executivo.
 
@@ -1073,7 +1073,7 @@ b) compete ao Município em razão da localização do bem.
 
 **§3º** – O Imposto previsto no Inciso III não exclui a incidência do Imposto estadual sobre a mesma operação.
 
-**§4º** – As alíquotas dos Impostos previstos nos inciso IIII e IV não poderão ul- trapassar o limite fixado em lei complementar federal.
+**§4º** – As alíquotas dos Impostos previstos nos inciso IIII e IV não poderão ultrapassar o limite fixado em lei complementar federal.
 
 ##### SEÇÃO IV DAS RECEITAS TRIBUTÁRIAS REPARTIDAS
 
@@ -1147,7 +1147,7 @@ II – examinar e emitir parecer sobre planos e programas municipais, distritais
 
 **§2º** – As emendas só serão apresentadas perante a Comissão, que sobre elas emitirá parecer escrito.
 
-**§3º** – As emendas à proposta do orçamento anual ou aos projetos que o mo- difiquem somente podem ser aprovadas caso:
+**§3º** – As emendas à proposta do orçamento anual ou aos projetos que o modifiquem somente podem ser aprovadas caso:
 
 I – indique os recursos necessários, admitidos apenas os provenientes da anulação de despesa, excluídas as que incidam sobre:
 
@@ -1195,7 +1195,7 @@ IX – a instituição de fundos de qualquer natureza sem prévia autorização 
 
 **§1º** – Nenhum investimento cuja execução ultrapasse um exercício financeiro poderá ser iniciado sem prévia inclusão, no plano plurianual ou sem lei que autorize a inclusão, sob pena de crime contra a administração.
 
-**§2º** – Os créditos especiais e extraordinários terão vigência no exercício fi- nanceiro em que forem autorizados, salvo se o ato de autorização for promulgado
+**§2º** – Os créditos especiais e extraordinários terão vigência no exercício financeiro em que forem autorizados, salvo se o ato de autorização for promulgado
 
 nos últimos quatro meses daquele exercício, casos em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercício financeiro subseqüente.
 
@@ -1237,7 +1237,7 @@ IX – tratamento favorecido para empresas brasileiras de capital nacional de pe
 
 **§1º** – É assegurado a todos, o livre exercício de qualquer atividade econômica Independentemente de autorização dos órgãos púbicos municipais, salvo nos casos previstos em lei.
 
-**§2º** – Na aquisição de bens e serviços, o Poder Público Municipal dará trata- mento preferencial, na forma da lei, à empresas brasileiras de capital nacional, principalmente às de pequeno porte.
+**§2º** – Na aquisição de bens e serviços, o Poder Público Municipal dará tratamento preferencial, na forma da lei, à empresas brasileiras de capital nacional, principalmente às de pequeno porte.
 
 **§3º** – A exploração direta da atividade econômica, pelo Município só será permitida em caso de relevante Interesse coletivo na forma da lei complementar que, dentre outras, especificará as seguintes exigências para as empresas públicas e sociedades de economia mista ou entidade para criar ou manter:
 
@@ -1359,7 +1359,7 @@ VIII – Colaborar na proteção do meio ambiente, nele compreendido o do trabal
 
 **§1º** – As entidades beneficentes e de assistência social sediadas no Município poderão integrar os programas referidos no “caput” deste artigo.
 
-**§2º** – A comunidade, por meio de suas organizações representativas, partici- pará na formulação das políticas e no controle das ações.
+**§2º** – A comunidade, por meio de suas organizações representativas, participará na formulação das políticas e no controle das ações.
 
 #### CAPÍTULO IV DA EDUCAÇÃO, CULTURA, DESPORTO E LAZER
 
@@ -1441,7 +1441,7 @@ VII – Garantir o amplo acesso da comunidade às informações sobre fontes cau
 
 **Art. 103** – Cabe ao Município prover sua população dos serviços básicos de abastecimento d’água, coleta e disposição adequada dos esgotos e lixo, drenagem urbana de águas fluviais, segundo as diretrizes fixadas pelo Estado e União.
 
-**Art. 104** – Os serviços definidos no artigo anterior são prestados diretamente por órgãos municipais ou por concessão a empresas públicas ou privadas de- vidamente habilitadas.
+**Art. 104** – Os serviços definidos no artigo anterior são prestados diretamente por órgãos municipais ou por concessão a empresas públicas ou privadas devidamente habilitadas.
 
 **§1º** – Serão cobradas taxas ou tarifas pela prestação dos serviços na forma da lei.
 
@@ -1501,7 +1501,7 @@ IV – Proteção e conservação da natureza e do meio ambiente;
 
 V – Promoção e desenvolvimento da cultura, das artes, do esporte e do e do lazer.
 
-**§2º** – O Poder Público incentivará a organização de associações com objeti- vos diversos dos previstos no parágrafo anterior, sempre que o interesse social e o da administração convergirem, para a colaboração comunitária e a participação popular na formulação e execução de políticas públicas.
+**§2º** – O Poder Público incentivará a organização de associações com objetivos diversos dos previstos no parágrafo anterior, sempre que o interesse social e o da administração convergirem, para a colaboração comunitária e a participação popular na formulação e execução de políticas públicas.
 
 #### CAPÍTULO III DAS COOPERATIVAS
 
@@ -1529,7 +1529,7 @@ Parágrafo Único – Aplica-se às cooperativas, no que couber, o previsto no �
 
 **Art. 1º** – O Prefeito Municipal e os membros da Câmara Municipal prestarão o compromisso de manter, defender e cumprir a Lei Orgânica do Município no ato e na data de sua promulgação.
 
-**Art. 2º** – Dentro de cento e oitenta dias proceder-se-á a revisão dos direitos dos servidores públicos municipais inativos e pensionistas e à atualização dos pro- ventos e pensões a eles devidos, a fim de ajuntá-los ao disposto nesta Lei.
+**Art. 2º** – Dentro de cento e oitenta dias proceder-se-á a revisão dos direitos dos servidores públicos municipais inativos e pensionistas e à atualização dos proventos e pensões a eles devidos, a fim de ajuntá-los ao disposto nesta Lei.
 
 **Art. 3º** – Dentro de cento e oitenta dias devem ser Instalada a Procuradoria Geral do Município, na forma prevista nesta Lei.
 
@@ -1551,7 +1551,7 @@ III – Facilitar, no interesse educacional do povo, a difusão de jornais e out
 
 Parágrafo Único – As associações religiosas e os particulares poderão, na forma da lei, manter cemitérios próprios, fiscalizados, porém, pelo Município.
 
-**Art. 9º** – Os recursos correspondentes às dotações orçamentárias destinadas à Câmara Municipal, inclusive os créditos suplementares e especiais, serão entregues até o dia 20 (vinte) de cada mês, na forma que dispuser a lei com- plementar a que se refere o artigo 165 § 9º, da Constituição Federal.
+**Art. 9º** – Os recursos correspondentes às dotações orçamentárias destinadas à Câmara Municipal, inclusive os créditos suplementares e especiais, serão entregues até o dia 20 (vinte) de cada mês, na forma que dispuser a lei complementar a que se refere o artigo 165 § 9º, da Constituição Federal.
 
 Parágrafo Único – Até que seja editada a lei complementar referida neste artigo, os recursos da Câmara Municipais serão entreguem:
 

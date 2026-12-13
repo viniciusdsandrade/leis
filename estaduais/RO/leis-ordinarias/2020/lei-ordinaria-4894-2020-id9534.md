@@ -53,11 +53,11 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&ac
 
 16.001.12.368.2125.2398 EQUIPAR UNIDADES 4490 0118 10.963.666,73 EDUCACIONAIS TOTAL R$ 104.323.170,08
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/12/2020, às 15:59, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 02/12/2020, às 15:59, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do
 
 Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0015012161 e o código CRC 6DC00FFF.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0015012161 e o código CRC 6DC00FFF.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.454648/2020-57 SEI nº 0015012161
 

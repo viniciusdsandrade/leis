@@ -44,7 +44,7 @@ Descrição das alterações
 
 7.4
 
- Capítulo 02:
+• Capítulo 02:
 
 \- Página 07 - item 10 (novo): inclusão de mensagem obrigatória para informar ao usuário quando uma transação Pix não puder ser realizada em razão de marcação de fundada suspeita de fraude transacional.
 
@@ -52,7 +52,7 @@ Descrição das alterações
 
 \- Ajustes de numeração de itens devido à inclusão e exclusão de itens no capítulo.
 
- Capítulo 03:
+• Capítulo 03:
 
 \- Página 13 - item 06: inclusão do termo "fundada suspeita de" no corpo do requisito e exclusão do termo "fundada" nos exemplos de mensagens de erro.
 
@@ -66,11 +66,11 @@ Descrição das alterações
 
 \- Ajustes de numeração de itens devido à inclusão de novo item no capítulo.
 
- Capítulo 04:
+• Capítulo 04:
 
 \- Página 21 - item 08: inclusão de obrigatoriedade de exibição do Nome Fantasia de pessoa jurídica do usuário recebedor, quando existente; e vedação à inclusão de propagandas, ofertas, links e conteúdos alheios à transação nos comprovantes de pagamento.
 
- Capítulo 06:
+• Capítulo 06:
 
 \- Página 27 - item 01: inclusão de vedação à exibição da chave Pix entre os dados retornados do DICT em leituras de QR Code estático, em substituição ao
 
@@ -82,7 +82,7 @@ requisito excluído do Cap. 02 (item 15), com exclusão do trecho "quando o TxId
 
 \- Página 31 - item 14: inclusão de vedação ao salvamento dos dados da conta vinculados a pagamentos por QR Code estático. Exclusão do trecho "quando o TxId estiver preenchido" da vedação à exibição da chave Pix e dos dados da conta.
 
- Capítulo 07:
+• Capítulo 07:
 
 \- Páginas 33 e 34 - itens 01 e 03: ajustes de redação para esclarecer que, nas iniciações por QR Code dinâmico, o campo "informacoesEntreUsuarios" da pacs.008 deve ser utilizado para registrar a resposta do usuário pagador ao campo "solicitacaoPagador", quando este for informado pelo usuário recebedor.
 
@@ -94,7 +94,7 @@ Inclusão de vedação à exibição da chave Pix entre os dados retornados do D
 
 \- Página 38 - item 15: inclusão de vedação ao salvamento dos dados da conta vinculados a pagamentos por QR Code dinâmico.
 
- Capítulo 08:
+• Capítulo 08:
 
 \- Páginas 40 e 41 revisão geral das telas para padronização da identificação de pagamentos e recebimentos, com utilização dos sinais "+" e "-" e dos termos "Pagamento" e "Recebimento".
 
@@ -102,7 +102,7 @@ Inclusão de vedação à exibição da chave Pix entre os dados retornados do D
 
 e inclusão de requisitos para apresentação da devolução no extrato do usuário debitado. Inclusão de exemplo ilustrativo do item.
 
- Capítulo 10:
+• Capítulo 10:
 
 \- Página 50 - item 08: revisão do requisito no tocante à reivindicação de posse de chaves Pix, restringindo sua aplicação às chaves do tipo número de telefone celular e incluindo orientações específicas para tentativas de cadastro de chaves e-mail já registradas por outro usuário.
 
@@ -110,7 +110,7 @@ e inclusão de requisitos para apresentação da devolução no extrato do usuá
 
 usuário ou da conta a marcação de suspeita de fraude transacional como motivo da rejeição, quando a notificação de infração tiver sido criada ou aceita pelo próprio PSP.
 
- Capítulo 15:
+• Capítulo 15:
 
 \- Páginas 86, 90, 94, 97, 98 e 100 - itens 05, 06, 07, 17, 27, 34, 36, 41: padronização da exibição do campo "Objeto do pagamento" em notificações, jornadas de autorização, consultas, histórico e comprovantes do Pix Automático, observando o disposto no item 09.
 
@@ -140,13 +140,13 @@ notificação de insucesso em caso de cancelamento após decorrido prazo regulam
 
 \- Ajustes de numeração de itens devido à inclusão de novo item no capítulo.
 
- Capítulo 16:
+• Capítulo 16:
 
 \- Páginas 105 a 119 - itens 01 a 36: reformulação geral do capítulo de Autoatendimento MED, com reorganização da jornada de contestação, inclusão de etapa
 
 de triagem para identificação de situações elegíveis e não elegíveis ao MED, revisão das orientações prestadas ao usuário, aprimoramento da classificação e contextualização de suspeitas de fraude, inclusão de análise de elegibilidade antes da abertura da recuperação de valores, adequação da jornada de contestação de Pix Automático, aprimoramentos na consulta e cancelamento de contestações, inclusão de comprovantes relacionados às devoluções via MED, novas notificações para cancelamento de contestações com devolução de recursos e ajustes nas recomendações de acompanhamento do andamento das contestações.
 
- Capítulo 17:
+• Capítulo 17:
 
 \- Página 123 - item 09: ajustes de redação para esclarecer que a vedação ao salvamento da chave Pix se aplica a pagamentos por QR Code estático e dinâmico, com exclusão da condição "quando o TxId estiver preenchido".
 
@@ -156,7 +156,7 @@ de triagem para identificação de situações elegíveis e não elegíveis ao M
 
 \- Ajustes de numeração de itens devido à inclusão de novo item no capítulo.
 
- Capítulo 21 - Anexo I:
+• Capítulo 21 - Anexo I:
 
 \- Páginas 136 a 142 - ajustes de numeração de páginas e itens citados e atualização de textos para incorporar as alterações introduzidas no manual.
 

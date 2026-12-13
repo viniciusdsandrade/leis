@@ -261,7 +261,7 @@ II - voltadas para as ações de saúde e educação e de atendimento direto e g
 
 **Art. 24.** Somente poderão ser incluídas, no Projeto da
 
-Lei Orçamentária, dotações relativas às operações de créditos contratadas ou com autorizações concedidas até 30 de setembro de 2007, ressalvando- se aquelas relacionadas com a dívida mobiliária estadual(2,
+Lei Orçamentária, dotações relativas às operações de créditos contratadas ou com autorizações concedidas até 30 de setembro de 2007, ressalvando-se aquelas relacionadas com a dívida mobiliária estadual(2,
 
 **Art. 25.** Os recursos para compor a contrapartida de empréstimos internos e externos, para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro de origem técnica ou legal na alocação desses recursos ou por meio da abertura de créditos adicionais com autorização específica.
 
@@ -543,7 +543,7 @@ Ministério Público e à Defensoria Pública, até o término do mês subseqüe
 
 **§ 2º** Os Poderes, o Tribunal de Contas do Estado, o Tribunal de Contas dos Municípios, o Ministério Público e a Defensoria Pública, com base na c~municação de que trata o parágrafo anterior, publicarão ato, até o final do mês subseqüente ao encerramento do respectivo bimestre, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
 
-**§ 3º** Caso ocorra recuperação d<t receita prevista, far- se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
+**§ 3º** Caso ocorra recuperação d<t receita prevista, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 **Art. 68.** São vedados quaisquer procedimentos, no âmbito dos sistemas de orçamento, de programação financeira e de contabilidade que viabilizem a execução de despesas sem disponibilidade de dotação orçamentária.
 
@@ -791,7 +791,7 @@ n.1.36 Ingressos de bagagem procedente do exterior; lCMS 272.250,0C 299.475,0C 3
 
 .1.48 Saldas internas de pescado; lCMS 3.060.200,00 3.366.220,0C 3.635.5 17,60 (\*) .1.49 lmportaçllo de mercadorias utilizadas por entidades de hematologia e (\*) ~emotcrapia da adm. Pública; ICMS 157.300,0C 173.030,00 186.872,4(
 
-~.1.50 Saldas de rapadura de qualquer tipo; ICMS 511 .830,00 563.013,0C 608.054,04 (\*) .1.51 lmportaçllo pela APAE; ICMS 179.080,00 196.988,0C 212.747,04 (\*) (\*) .l.52 Importaç11o de aparelhos, máquinas, equipamentos e instrumentos '1l~dico·hospita l ares ou técnico-cientifi cos pela ad m. Pública; ICMS 580.800,0C 638.880,0C 689.990,4(
+~.1.50 Saldas de rapadura de qualquer tipo; ICMS 511 .830,00 563.013,0C 608.054,04 (\*) .1.51 lmportaçllo pela APAE; ICMS 179.080,00 196.988,0C 212.747,04 (\*) (\*) .l.52 Importaç11o de aparelhos, máquinas, equipamentos e instrumentos '1l~dico·hospita l ares ou técnico-cientificos pela ad m. Pública; ICMS 580.800,0C 638.880,0C 689.990,4(
 
 .1.53 Aquisições de equipamentos e acessórios do anexo 12 para portadores (\*) de deficiência; ICMS 169.400,00 186.340,0C 20 1.247,20 .1.54 lmportaçllo de reprodutores e matrizes caprinas; ICMS 266.200,00 292.820,0( 316.245,6C (\*) .1.55 Saldas de pós-larvas de camarão; ICMS 21 7.800,00 239.580,0C 258.746,4C (\*) '°1.56 Operações internas com Insumos agropecuários; ICMS 2.541 .000,00 2. 795. I00,0C 3.0 18.708,0C (\*) ~ .1.57 Mercadorias destinadas à modernizaçllo das áreas fiscal, de gcstllo, de (\*) planejamento e de controle externo do Estado; ICMS 665.500,00 732.050,0( 790.614,00
 
@@ -861,7 +861,7 @@ ANEXO II AÇÕES E METAS PRIORIT ÁRIAS
 
 2. Área de Saúde
 
-- Construção do Hospital de Emergência e Trauma de Campina Grande; - Conclusão, reforma, ampliação e manutenção de unidades médico- hospitalares: Hospital Clementina Fraga, Hospital Arlinda Marques, Hospital Regional de Pombal, Hospital do Câncer de Campina Grande e Hospitais de Taperoá, São Bento, Itabaiana, Cacimba de Dentro, Queimadas e Umbuzeiro ~
+- Construção do Hospital de Emergência e Trauma de Campina Grande; - Conclusão, reforma, ampliação e manutenção de unidades médico-hospitalares: Hospital Clementina Fraga, Hospital Arlinda Marques, Hospital Regional de Pombal, Hospital do Câncer de Campina Grande e Hospitais de Taperoá, São Bento, Itabaiana, Cacimba de Dentro, Queimadas e Umbuzeiro ~
 
 - Concurso público para médicos e servidores técnico-administrativos para a área de saúde do Estado; - Programa de Hospitais de Pequeno Porte; - Consolidação da rede de atendimento em emergência e trauma do Estado; - Aquisição de Ambulâncias; - Programa de Medicamentos Excepcionais; - Consolidação e Ampliação dos Serviços de Atendimento de Urgência - SAMU Estadual; - Programa itinerante de diagnóstico e cirurgias de média e alta complexidade; - Programa de Atenção Básica e Vigilância epidemiológica; - Casa de recuperação de dependentes químicos; - Consolidação do LIFESA; - Instalação de uma unidade Hospitalar no Município de Bayeux; - Implementação de Políticas de Atenção à Saúde do Adolescente e Jovem; - Implementação de Políticas de Atenção à Saúde da Mulher; - Implantação de Serviços de Atenção à Saúde da Mulher Vítima de Violência; - Incorporação dos Direitos Sexuais e Reprodutivos nas Políticas de Saúde; - Atenção à Saúde da População Negra; - Implementação de Políticas de Atenção à Saúde do Adolescente e Jovem; - Ampliação do setor de Oncologia do Hospital da FAP em Campina Grande; - Construção de uma Unidade Hospitalar na cidade de Patos; Aquisição de equipamentos para hemodiálise . e Tomógrafo computadorizado para o Complexo de Saúde do Hospital Regional de Cajazeiras;
 

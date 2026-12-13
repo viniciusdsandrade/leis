@@ -28,7 +28,7 @@ Considerando os documentos e propostas elaboradas pelo Programa Nossa Natureza e
 
 Considerando que somente uma análise mais profunda do conjunto de documentos dariam subsídios ao Plenário para um posicionamento com relação ao Programa Nossa Natureza, RESOLVE:
 
-**Art. 1º** - Criar uma Câmara Técnica Especial com o objetivo de anali-sar todos os documentos propostos no Programa Nossa Natureza e apresentar parecer conclusivo sobre o assunto ao CONAMA.
+**Art. 1º** - Criar uma Câmara Técnica Especial com o objetivo de analisar todos os documentos propostos no Programa Nossa Natureza e apresentar parecer conclusivo sobre o assunto ao CONAMA.
 
 **Art. 2º** - A Câmara Técnica será composta pelos seguintes Conselheiros:
 

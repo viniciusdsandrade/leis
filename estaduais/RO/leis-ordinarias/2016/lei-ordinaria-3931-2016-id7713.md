@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 1º.** O auxílio-financeiro de que trata o caput, deste artigo, é devido exclusivamente aos médicos participantes do "Projeto Mais Médicos para o Brasil" e desde que estes estejam exercendo a profissão regularmente.
 
-**§ 2º.** O auxílio-financeiro de que trata o caput, deste artigo, em atendimento às diretrizes de implementação do "Projeto Mais Médicos para o Brasil", estabelecidas na Portaria Interministerial n° 1.369-MS/MEC, de 8 de julho de 2013, é destinado à concessão de auxílio-moradia e auxílio- alimentação, de acordo com os critérios estabelecidos nesta Lei.
+**§ 2º.** O auxílio-financeiro de que trata o caput, deste artigo, em atendimento às diretrizes de implementação do "Projeto Mais Médicos para o Brasil", estabelecidas na Portaria Interministerial n° 1.369-MS/MEC, de 8 de julho de 2013, é destinado à concessão de auxílio-moradia e auxílio-alimentação, de acordo com os critérios estabelecidos nesta Lei.
 
 **§ 3°.** Fica limitado o quantitativo de 2 (dois) médicos participantes do "Projeto Mais Médicos para o Brasil" para atuarem na Unidade de Saúde Social Fluvial - USSF Walter Bártolo, podendo este número ser estendido até o limite máximo de 4 (quatro) profissionais, de acordo com a necessidade e conveniência da Administração Pública.
 

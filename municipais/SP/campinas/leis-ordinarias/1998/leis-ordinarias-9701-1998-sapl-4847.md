@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4847"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/4847/4847_texto_integral.pdf"
 sha256_fonte: "3d4d0067b852f6f8ad8b8268907ab086ac52ceb0a266bf4b8806f10ef21479aa"
-sha256_texto: "37762f0a3303839bfcaa1b2d559f10387b8bc863efa328c26e9f4a712c4d6b2d"
+sha256_texto: "8df755b950d801642b595418ef9d9e897531a58c6b6ba36bed3bf9bebbc5c1dc"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ C) parte da gleba A1, com 177,64m de comprimento e largura de 15,00m perfazendo 
 
 D) parte da gleba A1, com 485,20m de comprimento e largura de 15,00m, perfazendo uma área de 7.294,25m2 confrontando com a gleba A, gleba A1, Estrada Municipal do Tanquinho, Rua Projetada 1, gleba A1-b, rua Projetada 2 e gleba A1-a.
 
-**Artigo 2º** - Fica a Companhia de Habitação Popular de Campinas - COHAB/CAMPINAS obrigada a reinvestir o valor líquido auferido com as vendas, após deduzidas as despesas com projetos, registros, implantação de infra- estrutura e comercialização, em novos projetos com a mesma finalidade, bem como destinar 20% (vinte por cento) desta arrecadação líquida para o Fundo de Apoio à População de Sub-Habitação Urbana - FUNDAP, criado pela Lei nº 4.985, de 08 de maio de 1.980.
+**Artigo 2º** - Fica a Companhia de Habitação Popular de Campinas - COHAB/CAMPINAS obrigada a reinvestir o valor líquido auferido com as vendas, após deduzidas as despesas com projetos, registros, implantação de infra-estrutura e comercialização, em novos projetos com a mesma finalidade, bem como destinar 20% (vinte por cento) desta arrecadação líquida para o Fundo de Apoio à População de Sub-Habitação Urbana - FUNDAP, criado pela Lei nº 4.985, de 08 de maio de 1.980.
 
 **Artigo 3** º - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

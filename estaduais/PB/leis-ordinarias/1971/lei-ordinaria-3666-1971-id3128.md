@@ -21,7 +21,7 @@ LEI N.° 3.666 , de 14 de setembro de 19 71 Concede o título de "Ci dadão Bene
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedido o título de "Cidadão Be nemérito da Paraíba" ao Reverendíssimo Monsenhor José da Silva Couti- nho, pelos relevantes serviços prestados às classes menos favorecidas
+**Art. 1º** - Fica concedido o título de "Cidadão Be nemérito da Paraíba" ao Reverendíssimo Monsenhor José da Silva Coutinho, pelos relevantes serviços prestados às classes menos favorecidas
 
 **Art. 2º** - ista Lei entrara es vicor na data de sua publicação, revogadas as disposiçoco e contrário. Palácio do Govêrno do Estaño da Paraíba, em João Pespoa, 14de setembro de 1971; 839 da Proclanação da República.
 

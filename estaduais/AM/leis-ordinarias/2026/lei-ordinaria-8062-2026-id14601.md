@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 8.062, DE 6 DE JANEIRO DE 2026.
 
-INSTITUI diretrizes sobre a realização de processo de desintoxicação de recém- nascidos, cujas mães são dependentes químicas ou façam uso de medicação controlada, pelo Sistema Único de Saúde (SUS), no âmbito do Estado do Amazonas.
+INSTITUI diretrizes sobre a realização de processo de desintoxicação de recém-nascidos, cujas mães são dependentes químicas ou façam uso de medicação controlada, pelo Sistema Único de Saúde (SUS), no âmbito do Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

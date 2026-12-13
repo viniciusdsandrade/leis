@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA DELE
 fonte: "https://sapl.campinas.sp.leg.br/norma/39"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/39/39_texto_integral.pdf"
 sha256_fonte: "e3f39a1664a2eb05ddc9ac35feda8a03b8cf4b84d5cac22e6fd6813b72eed483"
-sha256_texto: "7e94a3b9ea611ccd7ae9b2f68d18bd9a23ed8c4595f2425b528875b45ba80d80"
+sha256_texto: "b13d7524cd30a663170f86b0a281c5d087b8503886f915a95515a81f7179b143"
 baixado_em: "2026-10-22"
 ---
 
@@ -41,7 +41,7 @@ IV - criar um serviço volante sob orientação do Centro de Controle de Zoonose
 
 terá o seu local interditado, obrigando-se a ressarcir as despesas decorrentes dos serviços prestados pela Secretaria Municipal de Saúde.
 
-**Art. 5º** - O Poder Executivo, através de seus Órgãos competentes, poderá celebrar parcerias e convênios com Organizações Não-Governamentais (ONGs), Órgãos Governamentais estaduais e federais, laboratórios, Clínicas Veterinárias, Centros de Pesquisas, Universidades, que procurem promover e viabilizar infra- estrutura necessária à realização da "Campanha Municipal de Combate a Sarna Canina e Felina".
+**Art. 5º** - O Poder Executivo, através de seus Órgãos competentes, poderá celebrar parcerias e convênios com Organizações Não-Governamentais (ONGs), Órgãos Governamentais estaduais e federais, laboratórios, Clínicas Veterinárias, Centros de Pesquisas, Universidades, que procurem promover e viabilizar infra-estrutura necessária à realização da "Campanha Municipal de Combate a Sarna Canina e Felina".
 
 **Art. 6º** - As despesas decorrentes desta Lei correrão à conta de dotações orçamentárias próprias, consignadas no orçamento vigente, suplementadas, se necessário, devendo os orçamentos futuros destinar recursos específicos para o seu fiel cumprimento.
 

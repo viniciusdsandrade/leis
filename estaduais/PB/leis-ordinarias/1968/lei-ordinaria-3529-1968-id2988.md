@@ -29,7 +29,7 @@ c) praticar todos e quaisquer atos de comércio e indústria, permitidos por lei
 
 Art. 2? - O CONSÓRCIO terá sede em João Pessoa e poderá manter filiais, agências e escritórios em qualquer ponto do território do Estado, d e acôrdo com as decisões de sua Diretoria.
 
-**Art. 39** - O CONSÓRCIO será dirigido por uma Diretoria integra- da por três membros, com mandato de 4 (quatro) anos, sendo um Diretor-Presiden- te, representante do Estado, e dois Diretores, um representando o Departamento de Estradas de Rodagem (DER) e outro os municípios acionistas.
+**Art. 39** - O CONSÓRCIO será dirigido por uma Diretoria integrada por três membros, com mandato de 4 (quatro) anos, sendo um Diretor-Presiden- te, representante do Estado, e dois Diretores, um representando o Departamento de Estradas de Rodagem (DER) e outro os municípios acionistas.
 
 AD NO D. OFCA DESTA DATA 141 4 -1 1963 Ref em 19-1-68
 
@@ -43,17 +43,17 @@ AD NO D. OFCA DESTA DATA 141 4 -1 1963 Ref em 19-1-68
 
 **Art. 40** - O capital inicial do CONSÓRCIO será de NCR$ ......... 250.000,00 (duzentos e cinquenta mil cruzeiros novos), dividido em ações a e NCR$ 10,00 (dez cruzeiros novos), cada.
 
-**§ 10** - As ações do CONSÓRCIO serão obrigatóriamente nominativas, podendo assumir a forma de ordinárias ou preferenciais, respeitados os limites legais. $ 20 - qualquer que seja o valor do capital do CONSÓRCIO, o Is- tado manterá o contrôle de pelo menos 51% (cinquenta e um por cento) das ações com direito a voto. 5 30 - As pessoas físicas e as pessoas jurídicas de direito pú blico ou privado poderão participar do capital do CONSÓRCIO.
+**§ 10** - As ações do CONSÓRCIO serão obrigatóriamente nominativas, podendo assumir a forma de ordinárias ou preferenciais, respeitados os limites legais. $ 20 - qualquer que seja o valor do capital do CONSÓRCIO, o Istado manterá o contrôle de pelo menos 51% (cinquenta e um por cento) das ações com direito a voto. 5 30 - As pessoas físicas e as pessoas jurídicas de direito pú blico ou privado poderão participar do capital do CONSÓRCIO.
 
 **Art. 59** - O CONSÓRCIO samente poderá executar serviços e obras destinadas a atender necessidades dos municípios e proprietários rurais que par ticiparem do seu quadro de acionistas.
 
-**Parágrafo único** - sem prejuizo do disposto neste artigo, é per mitido ao CONSÓRCIO executar serviços e obras de interêsse de municípios e pro- prietários rurais que tenham depositado no CONSÓRCIO, à conta de futuros aumen- tos de capital, pelo menos 10% (dez por cento) do valor das obras e serviços pretendidos, para incomoração ao capital social na primeira oportunidade após o depósito.
+**Parágrafo único** - sem prejuizo do disposto neste artigo, é per mitido ao CONSÓRCIO executar serviços e obras de interêsse de municípios e proprietários rurais que tenham depositado no CONSÓRCIO, à conta de futuros aumentos de capital, pelo menos 10% (dez por cento) do valor das obras e serviços pretendidos, para incomoração ao capital social na primeira oportunidade após o depósito.
 
-**Art. 60** - Os municipios e proprietários rurais pagarão os cus- tos totais, diretos e indiretos, das obras e serviços realizados pelo coNSÓRCIO,
+**Art. 60** - Os municipios e proprietários rurais pagarão os custos totais, diretos e indiretos, das obras e serviços realizados pelo coNSÓRCIO,
 
 - 3 - ao qual não serão permitidos lucros superiores a 10% (dez por cento) dos referi dos custos.
 
-**Parágrafo único** - Os lucros obtidos pelo CONSÓRCIO em cada o- bra ou serviço que executar serão creditados a um Fundo Especial para Amento de Capital, não podendo ter outra destinação.
+**Parágrafo único** - Os lucros obtidos pelo CONSÓRCIO em cada obra ou serviço que executar serão creditados a um Fundo Especial para Amento de Capital, não podendo ter outra destinação.
 
 **Art. 70** - Com recursos próprios ou derivados de operações d e crédito, respeitado o disposto no artigo 50 e seu parágrafo único, o CONSÓRCIO poderá realizar obras e serviços para recebimento posterior, mediante garantias julgadas adequadas pela sua Diretoria.
 
@@ -61,9 +61,9 @@ AD NO D. OFCA DESTA DATA 141 4 -1 1963 Ref em 19-1-68
 
 **§ 29** - É o Estado da Paraíba autorizado a dar em garantia a em préstimos ou financiamentos que o CONSÓRCIO venha a obter as suas quotas no Fun do de Participação dos Estados e do Distrito Federal e no impôsto único sôbre combustíveis e lubrificantes, previstas nos artigos 26 e 28 da Constituição do Brasil, bem como outra fonte de sua receita, desde que os empréstimos e finan - ciamentos se destinem à aquisição de equipamentos ou à aplicação em qualquer das finalidades do CONSÓRCIO, estabelecidas nesta lei.
 
-**Art. 80** - Na execução dos planos rodoviários municipais e in - termunicipais, o CONSÓRCIO fará respeitar os planos rodoviários federal e esta- dual, cabendo-lhe, ainda, manter estreita cooperação com o Departamento de Is - tradas de Rodagem do Estado (DER), o Departamento Nacional de Estradas de Roda- gem (INER) e Superintendência do Desenvolvimento do Nordeste (SUDENE).
+**Art. 80** - Na execução dos planos rodoviários municipais e in - termunicipais, o CONSÓRCIO fará respeitar os planos rodoviários federal e estadual, cabendo-lhe, ainda, manter estreita cooperação com o Departamento de Is - tradas de Rodagem do Estado (DER), o Departamento Nacional de Estradas de Rodagem (INER) e Superintendência do Desenvolvimento do Nordeste (SUDENE).
 
-**Art. 99** - O CONSÓRCIO poderá realizar diretamente ou através de contratos de empreitada as obras e serviços que se enquadrem em suas finali- dades, podendo, ainda, aluyur equipamentos aos municípios e aos proprietários rurais, para execução direta dos referidos serviços e obras.
+**Art. 99** - O CONSÓRCIO poderá realizar diretamente ou através de contratos de empreitada as obras e serviços que se enquadrem em suas finalidades, podendo, ainda, aluyur equipamentos aos municípios e aos proprietários rurais, para execução direta dos referidos serviços e obras.
 
 **Art. 10** - O CONSÓRCIO goza das franquias da Fazenda Estadual e
 
@@ -71,11 +71,11 @@ AD NO D. OFCA DESTA DATA 141 4 -1 1963 Ref em 19-1-68
 
 **Art. 11** - É vedado ao CONSÓRCIO, sob qualquer pretexto, apli - car recursos em finalidades estranhas às indicadas nesta lei.
 
-**Parágrafo único** - Independentemente da responsabilidade crimi- nal, a Diretoria do CONSÓRCIO responderá civilmente pelos prejuizos que causar à entidade, na hipótese dêste artigo.
+**Parágrafo único** - Independentemente da responsabilidade criminal, a Diretoria do CONSÓRCIO responderá civilmente pelos prejuizos que causar à entidade, na hipótese dêste artigo.
 
 **Art. 12** - O Governador do Estado designará comissão de três membros para constituição do cONSÓRCIO, no prazo de 90 (noventa) dias, a partir da publicação desta lei.
 
-**Art. 13** - E o Governador do Fstado autorizado a abrir crédito especial até o valor de NCR$ 250.000,00 (duzentos e cinquenta mil cruzeiros no- vos) para integralização do capital do CONSÓRCIO.
+**Art. 13** - E o Governador do Fstado autorizado a abrir crédito especial até o valor de NCR$ 250.000,00 (duzentos e cinquenta mil cruzeiros novos) para integralização do capital do CONSÓRCIO.
 
 **Art. 14** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa,
 

@@ -26,7 +26,7 @@ R E S O L V E:
 
 **Art. 1º** Os agentes autorizados a operar no mercado de câmbio que façam uso de assinatura digital em contratos de câmbio devem adotar os seguintes procedimentos:
 
-I - os certificados digitais utilizados na assinatura de contratos de câmbio devem ser emitidos por Autoridades Certificadoras no âmbito da Infraestrutura de Chaves Públicas Bra- sileira- ICP - Brasil, instituída pela Medida Provisória MP 2.200-2, de 24 de agosto de 2001, e podem ser do tipo A1, A2, A3 ou A4, a critério da parte contratante autorizada a operar no mercado de câmbio;
+I - os certificados digitais utilizados na assinatura de contratos de câmbio devem ser emitidos por Autoridades Certificadoras no âmbito da Infraestrutura de Chaves Públicas Brasileira- ICP - Brasil, instituída pela Medida Provisória MP 2.200-2, de 24 de agosto de 2001, e podem ser do tipo A1, A2, A3 ou A4, a critério da parte contratante autorizada a operar no mercado de câmbio;
 
 II - o arquivo base oferecido para assinatura digital deve ser produzido exclusivamente nos formatos texto (código ASCII) ou PDF (Portable Document Format), contendo as condições estipuladas entre as partes;
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.erechim.rs.leg.br/norma/5732"
 fonte_texto: "https://sapl.erechim.rs.leg.br/ta/951/text"
 sha256_fonte: "9a7293e117f72faa00fcf6895bb060ea66e58799fdf047e3f929b1ad8411c673"
-sha256_texto: "b1f1ddf45883574d2ebe2680780383cf1f89ef027ada9c85ba5817de0d8442b1"
+sha256_texto: "c0fa25c8233ceb23ac2f5fcc52adbc2deb082e1606c0a60319bfa97efc2248be"
 capturado_em_fonte: "2026-10-21T04:23:40.528606-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -62,7 +62,7 @@ REGISTRE-SE E CUMPRE-SE
 Contrato de Prestação de Serviços que entre si fazem, de um lado o Dr. LUIZ MÁRIO SILVEIRA SPINELLI, brasileiro, casado, advogado, com escritório Profissional à Rua Torres Gonçalves, nº 153, conjunto 303, inscrito na OAB-RS sob nº 13441, CIC 347.243. 890-87, adiante denominado simplesmente PRIMEIRO CONTRATANTE, e, do outro lado a CÂMARA MUNICIPAL DE ERECHIM, neste ato representada pelo seu Presidente WILSON JOSÉ TONIN, tem ajustado o presente contrato de prestação de serviços, mediante às cláusulas e condições seguintes:
 
 
-PRIMEIRO: O Primeiro CONTRATANTE, na condição de advogado, obriga- se a prestar serviço de Assessoria Jurídica, à SEGUNDA CONTRATANTE, bem como acompanhar processos em que a mesma for parte interessada, inclusive o mandato de segurança impetrado por GEDER CARRARO, contra ato de sua Presidência, e que tramita atualmente no Tribunal de Justiça do RS.
+PRIMEIRO: O Primeiro CONTRATANTE, na condição de advogado, obriga-se a prestar serviço de Assessoria Jurídica, à SEGUNDA CONTRATANTE, bem como acompanhar processos em que a mesma for parte interessada, inclusive o mandato de segurança impetrado por GEDER CARRARO, contra ato de sua Presidência, e que tramita atualmente no Tribunal de Justiça do RS.
 
 
 SEGUNDO: O PRIMEIRO CONTRATANTE, obriga-se à compacecer no mínimo duas vezes por semana nas dependências da Câmara Municipal a fim de dar expediente.

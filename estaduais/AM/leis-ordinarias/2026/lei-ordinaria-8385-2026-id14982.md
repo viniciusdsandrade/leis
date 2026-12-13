@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI Nº 8.385, DE 12 DE JUNHO DE 2026.
 
-DISPÕE sobre a realização do procedimento de Diagnóstico de Alergias a Proteínas de Leite de Vaca - DAPLV, em recém- nascidos e nutrizes nas unidades de saúde.
+DISPÕE sobre a realização do procedimento de Diagnóstico de Alergias a Proteínas de Leite de Vaca - DAPLV, em recém-nascidos e nutrizes nas unidades de saúde.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

@@ -21,11 +21,11 @@ LEI N.° 3.756 , de 09 de julho de 19 74 Autoriza a doação ao D.M.I.R. de uma 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - Fica o Poder Executivo Estadual autoriza- do a doar ao Departamento Nacional de istradas de Rodagen (ONER), uma faixa de terra pertencente à Colônia Agrícola de Camaratuba com una extensão de 30 (oitenta) netros de largura por 11.649,40 metros de comprimento, nua total de 931.952 netros quadrados, li- mitando-se ao sul com terras da Companhia de Tecidos Rio Tinto, à altura da estaca 3055+17 e, ao norte, com a estaca 3638+6,40, an- bas da BR-101.
+**Art. 1°** - Fica o Poder Executivo Estadual autorizado a doar ao Departamento Nacional de istradas de Rodagen (ONER), uma faixa de terra pertencente à Colônia Agrícola de Camaratuba com una extensão de 30 (oitenta) netros de largura por 11.649,40 metros de comprimento, nua total de 931.952 netros quadrados, limitando-se ao sul com terras da Companhia de Tecidos Rio Tinto, à altura da estaca 3055+17 e, ao norte, com a estaca 3638+6,40, an- bas da BR-101.
 
 **Art. 2º** - A faixa de terra discriminada no artigo anterior integrar-se-a à Rodovia PR-101.
 
-**Art. 3º** - Con a presente doação, o Estado da Paraí- ba desobriga-se de qualquer indenização de edificações particula- res necessária à incorporação da mencionada faixa de terra, de - vendo as despesas daí decorrentes ficar sob inteira responsabili- dade do Departamento Nacional de Estradas de Rodagem (DNER).
+**Art. 3º** - Con a presente doação, o Estado da Paraíba desobriga-se de qualquer indenização de edificações particulares necessária à incorporação da mencionada faixa de terra, de - vendo as despesas daí decorrentes ficar sob inteira responsabilidade do Departamento Nacional de Estradas de Rodagem (DNER).
 
 **Art. 4º** - ista Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 09 de julho de 1974; 26° da Proclamação da República.
 

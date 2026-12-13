@@ -15,23 +15,23 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 776 , de 12 de julho de !993
 
-Dispõe sobre a proibição de Educação diferenciada nas Escolas da Rede Pú- blica Estadual de Ensino e dá outras providências.
+Dispõe sobre a proibição de Educação diferenciada nas Escolas da Rede Pública Estadual de Ensino e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAlBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O Estado não permitirá educação diferen- ciada em relação ao papel social da mulher nas Escolas da Rede de Ensino.
+Art. lQ - O Estado não permitirá educação diferenciada em relação ao papel social da mulher nas Escolas da Rede de Ensino.
 
-**Art. 20** - O Poder Público, no âmbito de sua compe- tência, garantirá a aplicação desta Lei:
+**Art. 20** - O Poder Público, no âmbito de sua competência, garantirá a aplicação desta Lei:
 
-I - preparando seus agentes educacionais, seja no comportamento nas práticas pedagógicas, seja no conteúdo do mate- rial didático;
+I - preparando seus agentes educacionais, seja no comportamento nas práticas pedagógicas, seja no conteúdo do material didático;
 
 II - selecionando os textos didáticos que serão tra balhados nas escolas;
 
-III - impedindo o uso de texto que trouxerem conteú- do discriminatório;
+III - impedindo o uso de texto que trouxerem conteúdo discriminatório;
 
 IV - difundindo textos que não façam diferenciação em relação ao papel social masculino e feminino.
 
-**Art. 30** - As disciplinas das áreas técnicas, quan- do houver, poderão ser praticadas por todos os alunos, indepen.çle~ te de sexo.
+**Art. 30** - As disciplinas das áreas técnicas, quando houver, poderão ser praticadas por todos os alunos, indepen.çle~ te de sexo.
 
 CAE/nvs
 

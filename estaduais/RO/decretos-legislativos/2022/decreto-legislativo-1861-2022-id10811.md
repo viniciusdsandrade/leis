@@ -35,7 +35,7 @@ DECRETO LEGISLATIVO N° 1.862, DE 9 DE JUNHO DE 2022. JUNHO DE 2022. Concede o T
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLA-
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, combinado com os artigos ciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte 166 e 167 do Regimento Interno, promulga o seguinte
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do in- TIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos ciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte 166 e 167 do Regimento Interno, promulga o seguinte
 
 Decreto Legislativo:
 
@@ -43,7 +43,7 @@ Decreto Legislativo:
 
 **Art. 1°** Fica concedido o Título Honorífico de Ci-
 
-**Art. 1°** Fica concedido o Título Honorífico de Ci- dadão do Estado de Rondônia à Senhora MARCELE RE- dadão do Estado de Rondônia ao Senhor LUIS EDUAR- GINA NOGUEIRA PEREIRA, pelos relevantes serviços DO MAIORQUIN, pelos relevantes serviços prestados prestados ao Estado de Rondônia. ao Estado de Rondônia.
+**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia à Senhora MARCELE RE- dadão do Estado de Rondônia ao Senhor LUIS EDUAR- GINA NOGUEIRA PEREIRA, pelos relevantes serviços DO MAIORQUIN, pelos relevantes serviços prestados prestados ao Estado de Rondônia. ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor
 
@@ -55,7 +55,7 @@ DECRETO LEGISLATIVO N° 1.863, DE 9 DE JUNHO DE 2022. JUNHO DE 2022. Concede o T
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLA-
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, combinado com os artigos ciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte 166 e 167 do Regimento Interno, promulga o seguinte
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do in- TIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos ciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte 166 e 167 do Regimento Interno, promulga o seguinte
 
 Decreto Legislativo:
 

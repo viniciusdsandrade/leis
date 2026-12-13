@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3°** - VETADO.
 
-**Art. 48** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abr11 de 1956, 682 da Proclamação da Repú - blica. Hario Midrica asi anata VETO PARCIAL A previsão orçamentária para o corrente exer- cício assinala un deficit previsto bastante elevado, circuns - tância que justifica a prudência nos gastos a fim de evitar malores sacrifícios para o Tesouro. O Govêrno vem empenhado ny ma política de absoluta compressão de despesas, tendo vetado pro
+**Art. 48** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abr11 de 1956, 682 da Proclamação da Repú - blica. Hario Midrica asi anata VETO PARCIAL A previsão orçamentária para o corrente exercício assinala un deficit previsto bastante elevado, circuns - tância que justifica a prudência nos gastos a fim de evitar malores sacrifícios para o Tesouro. O Govêrno vem empenhado ny ma política de absoluta compressão de despesas, tendo vetado pro
 
 PUBLICADA NO DIARIO OFICIAL DE ABRIL CORRENTE GABINETE CIVIL DO BOVERNADOR, 17-ABRIL-1956 SECRETARIO DO GOVIRNO
 

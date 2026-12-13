@@ -1151,7 +1151,7 @@ CNPJ/CPF: 05.736.571/0001-02
 
 Processo: 01400025972202523
 
-Cidade: FlorianÃ³polis - SC;
+Cidade: Florianópolis - SC;
 
 Valor Aprovado: R$ 691.548,00
 
@@ -1727,7 +1727,7 @@ CNPJ/CPF: 50.528.767/0001-66
 
 Processo: 01400025920202557
 
-Cidade: Jardim do SeridÃ³ - RN;
+Cidade: Jardim do Seridó - RN;
 
 Valor Aprovado: R$ 1.109.335,50
 
@@ -1871,7 +1871,7 @@ CNPJ/CPF: \*\*\*.655.595-\*\*
 
 Processo: 01400025966202576
 
-Cidade: Sento SÃ© - BA;
+Cidade: Sento Sé - BA;
 
 Valor Aprovado: R$ 70.240,50
 

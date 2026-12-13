@@ -2021,7 +2021,7 @@ Valor Aprovado: R$ 492.841,80
 
 Prazo de Captação: 08/09/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto Contos Curtos da Vida Lá Fora \_ A Exposição visa realizar uma exposição gratuita de artes visuais, com obras produzidas por jovens aprendizes sob orientação artística e pedagógica. Combinando literatura breve, ilustrações, animações e objetos artísticos, a mostra propõe uma imersão no universo autoral de contos e imagens. Como desdobramento da exposição, será criado um fanzine impresso  reunindo textos, imagens e artes relacionadas às obras  para distribuição gratuita em escolas, bibliotecas, ONGs, institutos culturais e demais espaços de acesso público.
+Resumo do Projeto: O projeto Contos Curtos da Vida Lá Fora \_ A Exposição visa realizar uma exposição gratuita de artes visuais, com obras produzidas por jovens aprendizes sob orientação artística e pedagógica. Combinando literatura breve, ilustrações, animações e objetos artísticos, a mostra propõe uma imersão no universo autoral de contos e imagens. Como desdobramento da exposição, será criado um fanzine impresso — reunindo textos, imagens e artes relacionadas às obras — para distribuição gratuita em escolas, bibliotecas, ONGs, institutos culturais e demais espaços de acesso público.
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 

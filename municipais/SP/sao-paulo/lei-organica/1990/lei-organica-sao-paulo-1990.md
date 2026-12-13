@@ -10,7 +10,7 @@ versao_texto: "compilação oficial, edição 2026 atualizada até a Emenda 44/2
 fonte: "https://www.saopaulo.sp.leg.br/lei-organica/"
 fonte_texto: "https://www.saopaulo.sp.leg.br/wp-content/uploads/2022/09/LOMC.pdf"
 sha256_fonte: "3f84b63285b3ca9498870611ad57372d87ea0e922d623c7a1b350fac89854fd4"
-sha256_texto: "f51ad12fd5ec2c644c57395486ea9bf7916d75cda33e787eb198748a67304d4b"
+sha256_texto: "6d2d4a96333f1726217f10c9a4240944e17906d7b500b84503b702d45d54a78e"
 baixado_em: "2026-10-20"
 revogada: null
 ---
@@ -1049,7 +1049,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO 31
 
 I - pelo Tribunal de Justiça do Estado nos crimes comuns e nos de responsabilidade, nos termos da legislação federal aplicável;
 
-II - pela Câmara Municipal nas infrações político- administrativas nos termos da lei, assegurados, dentre outros requisitos de validade, o contraditório, a publicidade, ampla defesa, com os meios e recursos a ela inerentes, e a decisão motivada que se limitará a decretar a cassação do mandato do Prefeito.
+II - pela Câmara Municipal nas infrações político-administrativas nos termos da lei, assegurados, dentre outros requisitos de validade, o contraditório, a publicidade, ampla defesa, com os meios e recursos a ela inerentes, e a decisão motivada que se limitará a decretar a cassação do mandato do Prefeito.
 
 **§ 1º** - Admitir-se-á a denúncia por Vereador, por partido político e por qualquer munícipe eleitor.
 
@@ -1251,7 +1251,7 @@ II - será assegurada a proteção da remuneração, a qualquer título, dos ser
 
 III - os vencimentos dos servidores públicos municipais, ativos, inativos ou aposentados são irredutíveis;
 
-IV - o reajuste geral da remuneração dos servidores far- se-á sempre na mesma data, sem distinção de índices entre a administração direta, autárquica e fundacional.
+IV - o reajuste geral da remuneração dos servidores far-se-á sempre na mesma data, sem distinção de índices entre a administração direta, autárquica e fundacional.
 
 **Art. 93** - É garantido ao servidor público municipal o direito à livre associação sindical, nos termos do art. 8º da Constituição da República.
 
@@ -1953,7 +1953,7 @@ IX - padrão de segurança e manutenção do serviço;
 
 LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO 61
 
-X - as condições de intervenção e de desapropriação para regularizar deficiências na prestação dos serviços ou impedir- lhes a descontinuidade, cabendo nesses casos ao Executivo comunicar imediatamente à Câmara Municipal;
+X - as condições de intervenção e de desapropriação para regularizar deficiências na prestação dos serviços ou impedir-lhes a descontinuidade, cabendo nesses casos ao Executivo comunicar imediatamente à Câmara Municipal;
 
 XI - a metodologia, as regras de tarifação e as formas de subsídios.
 
@@ -1975,7 +1975,7 @@ II - vincular ao serviço os meios materiais e humanos utilizados na sua presta�
 
 **Art. 179** - Ao Município compete organizar, promover, controlar e fiscalizar:
 
-I - o trânsito no âmbito do seu território, inclusive impondo penalidades e cobrando multas ao infrator das normas sobre utilização do sistema viário, seus equipamentos e infra- estruturas;
+I - o trânsito no âmbito do seu território, inclusive impondo penalidades e cobrando multas ao infrator das normas sobre utilização do sistema viário, seus equipamentos e infra-estruturas;
 
 II - o transporte fretado, principalmente de escolares;
 
@@ -2213,7 +2213,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO 70
 
 como de outros recursos, conforme o art. 211, § 1º da Constituição da República.
 
-**§ 2º** - A lei definirá as despesas que se caracterizam como de manutenção e desenvolvimento do processo de ensino- aprendizagem, bem como da educação infantil e inclusiva.
+**§ 2º** - A lei definirá as despesas que se caracterizam como de manutenção e desenvolvimento do processo de ensino-aprendizagem, bem como da educação infantil e inclusiva.
 
 **§ 3º** - A eventual assistência financeira do Município às instituições de ensino filantrópicas, comunitárias ou confessionais, não poderá incidir sobre a aplicação mínima prevista no "caput" deste artigo. (Alterado pela Emenda 24/01, que também revogou os §§ 4º e 5º)
 
@@ -2353,7 +2353,7 @@ I - assistência social, médica, psicológica e jurídica às mulheres vítimas
 
 II - a criação e manutenção de abrigos para as mulheres e crianças vítimas de violência doméstica;
 
-**Art. 225** - O Município procurará assegurar a integração dos idosos na comunidade, defendendo sua dignidade e seu bem- estar, na forma da lei, especialmente quanto:
+**Art. 225** - O Município procurará assegurar a integração dos idosos na comunidade, defendendo sua dignidade e seu bem-estar, na forma da lei, especialmente quanto:
 
 I - ao acesso a todos os equipamentos, serviços e programas culturais, educacionais, esportivos, recreativos, bem como a reserva de áreas em conjuntos habitacionais destinados à convivência e lazer;
 
@@ -2375,7 +2375,7 @@ III - a assistência médica especializada, bem como o direito à prevenção, h
 
 IV - a formação de recursos humanos especializados no tratamento e assistência das pessoas com deficiência; (Alterado pela Emenda 29/07)
 
-V - o direito à informação e à comunicação, considerando- se as adaptações necessárias.
+V - o direito à informação e à comunicação, considerando-se as adaptações necessárias.
 
 **Art. 227** - O Município deverá garantir aos idosos e pessoas com deficiência o acesso a logradouros e a edifícios
 
@@ -2613,7 +2613,7 @@ II - nos termos estabelecidos para o Regime Geral de Previdência Social – RGP
 
 Emenda à Constituição Federal nº 103, de 2019, considerar-se-á como período adicional de contribuição aquele correspondente ao tempo que, na data de entrada em vigor desta Emenda à Lei Orgânica do Município, faltaria para o servidor atingir o tempo mínimo de contribuição referido no inciso II do referido artigo.
 
-**§ 5º** Para a condição de transição prevista no inciso II do caput deste artigo, admite-se ao servidor, para aposentar- se, idade mínima resultante da redução, relativamente aos limites do art. 20, inciso I, da Emenda à Constituição Federal nº 103, de 2019, de 1 (um) ano de idade para cada ano de contribuição que exceder aos 30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem.
+**§ 5º** Para a condição de transição prevista no inciso II do caput deste artigo, admite-se ao servidor, para aposentar-se, idade mínima resultante da redução, relativamente aos limites do art. 20, inciso I, da Emenda à Constituição Federal nº 103, de 2019, de 1 (um) ano de idade para cada ano de contribuição que exceder aos 30 (trinta) anos de contribuição, se mulher, e 35 (trinta e cinco) anos de contribuição, se homem.
 
 LEI ORGÂNICA DO MUNICÍPIO DE SÃO PAULO 85
 

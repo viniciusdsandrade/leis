@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campoverde.mt.leg.br/norma/4855"
 fonte_texto: "https://sapl.campoverde.mt.leg.br/media/sapl/public/normajuridica/2024/4855/lei-organica-de-campo-verde-atualizada-ate-a-emenda-no-023.pdf"
 sha256_fonte: "701eb89760d1e4bc086560dbf3657aa90a81ae9fbd0d7976828e4486d682baeb"
-sha256_texto: "d8cec710a4b5f6aca41539664c2e1ce7446f834c4b6b8d9e808474f4ba172046"
+sha256_texto: "f11c4a41037eefd2857084bfa6fac4f40aa61e40f4daa0de13c892d2a7d9267c"
 baixado_em: "2026-10-16"
 ---
 
@@ -617,7 +617,7 @@ IX – Praticar, contra expressa disposição legal, ato de sua competência ou 
 
 X – Omitir-se ou negligenciar na defesa de bens, rendas, direitos ou interesses do Município, sujeitos à Administração Municipal;
 
-XI – Ausentar-se do Município, por tempo superior ao previsto nesta Lei Orgânica, ou afastar- se do Município sem autorização Legislativa, quando necessária;
+XI – Ausentar-se do Município, por tempo superior ao previsto nesta Lei Orgânica, ou afastar-se do Município sem autorização Legislativa, quando necessária;
 
 XII – Iniciar investimentos sem cautelas previstas nesta Lei;
 
@@ -891,7 +891,7 @@ a) - com a correção de erros ou omissões;
 
 b) - com dispositivo do texto do projeto de lei.
 
-**§ 4º** - O Prefeito poderá enviar mensagem à Câmara para propor modificações nos projetos a que se refere este artigo, enquanto não iniciada a votação da parte que deseja alterar na Comissão Per- manente de Finanças.
+**§ 4º** - O Prefeito poderá enviar mensagem à Câmara para propor modificações nos projetos a que se refere este artigo, enquanto não iniciada a votação da parte que deseja alterar na Comissão Permanente de Finanças.
 
 **§ 5º** - Os recursos que, em decorrência de voto, emenda ou rejeição do projeto de lei orçamentária anual, ficarem sem despesas correspondentes, poderão ser utilizados, conforme o caso, mediante créditos especiais ou suplementares, com a prévia autorização legislativa.
 
@@ -1155,7 +1155,7 @@ IV - da implantação dós programas permanentes visando à racionalização do 
 
 #### CAPÍTULO IV DOS DEFICIENTES, DA CRIANCA E DO IDOSO
 
-**Art. 149** - A Lei Municipal disporá sobre a adaptação dos logradouros, dos edifícios de uso público e dos veículos de transporte coletivo, a fim de garantir o acesso adequado às pessoas portado- ras de deficiências física ou sensorial.
+**Art. 149** - A Lei Municipal disporá sobre a adaptação dos logradouros, dos edifícios de uso público e dos veículos de transporte coletivo, a fim de garantir o acesso adequado às pessoas portadoras de deficiências física ou sensorial.
 
 **Art. 150** - O Município promoverá programas de assistência á criança e ao idoso.
 
@@ -1173,7 +1173,7 @@ Parágrafo Único - No estabelecimento de normas e diretrizes relativas ao desen
 
 **Art. 154** - A lei disporá sobre a denominação de logradouros, obras, ruas, avenidas e serviços municipais.
 
-Parágrafo Único - Os logradouros, obras e serviços públicos só poderão receber o nome de pessoas falecidas há, pelo menos, um ano ou de pessoas que tenham prestado relevantes serviços pú- blicos, com prévia autorização Legislativa. (Emenda à Lei Orgânica n.º 023/2022)
+Parágrafo Único - Os logradouros, obras e serviços públicos só poderão receber o nome de pessoas falecidas há, pelo menos, um ano ou de pessoas que tenham prestado relevantes serviços públicos, com prévia autorização Legislativa. (Emenda à Lei Orgânica n.º 023/2022)
 
 **Art. 155** - São considerados estáveis os servidores públicos municipais, cujo ingresso não seja por via de concurso público e que à data da promulgação da Constituição Federal, completarem pelo menos cinco anos continuados de exercício de função pública municipal.
 

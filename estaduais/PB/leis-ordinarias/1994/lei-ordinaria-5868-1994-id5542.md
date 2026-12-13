@@ -17,11 +17,11 @@ GOVt'.RNO DA PARAIBA
 
 LEI N. 0 s.868 , de 11 de abril de 19 94
 
-Reajus ta vencim entos, proven tos e pen- sões dos servido res do Poder Execut ivo e dá outras provid ências .
+Reajus ta vencim entos, proven tos e pensões dos servido res do Poder Execut ivo e dá outras provid ências .
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os vencim entos, soldos , as gratifi cações , represe ntação , os proven tos de aposen tadoria e de reform a, e as pen- sões dos servido res da admini stração direta , das autarq uias e das fundaçõ es , do Poder Execut ivo, são reajust ados em duzent os por cen- to (200%).
+Art. lQ - Os vencim entos, soldos , as gratificações , represe ntação , os proven tos de aposen tadoria e de reform a, e as pensões dos servido res da admini stração direta , das autarq uias e das fundaçõ es , do Poder Execut ivo, são reajust ados em duzent os por cento (200%).
 
 lQ - O reajus te a que se refere este artigo § será aplicad o em três parcel as mensai s não cumula tivas sendo a primei ra de oitenta (80%) e as demais de sessen ta por cento (60%), respec tiva- mente nos meses de janeiro , fevere iro e março de 1994.
 
@@ -39,17 +39,17 @@ a terceira parcela a que se refere o § lQ, deste artigo.
 
 Art. 2Q - Aplica-se o disposto nesta Lei às pensões pagas à conta do tesouro, bem como à quota do Auxílio Família.
 
-Art. 3Q - Aos servidores do Grupo Ocupacio- nal Apoio Penitenciário será devida, a partir do mês de feverei- ro de 1994, uma Gratificação de Atividades Penitenciárias, cor- respondente a cem por cento (100%) do vencimento básico de cada servidor.
+Art. 3Q - Aos servidores do Grupo Ocupacional Apoio Penitenciário será devida, a partir do mês de fevereiro de 1994, uma Gratificação de Atividades Penitenciárias, correspondente a cem por cento (100%) do vencimento básico de cada servidor.
 
-**Art. 49** - A Gratificação de Risco de Vida devida aos servidores do Grupo Ocupacional Polícia Civil corres- ponderá, a partir de fevereiro, a cem por cento (100%) do valor do vencimento básico, para todas as categorias.
+**Art. 49** - A Gratificação de Risco de Vida devida aos servidores do Grupo Ocupacional Polícia Civil corresponderá, a partir de fevereiro, a cem por cento (100%) do valor do vencimento básico, para todas as categorias.
 
-Parágrafo Onico - A Gratificação de Insalu- bridade devida aos servidores referidos no caput, a partir de fevereiro, é incorporada ao valor da gratificação de risco de vida, e considerada extinta.
+Parágrafo Onico - A Gratificação de Insalubridade devida aos servidores referidos no caput, a partir de fevereiro, é incorporada ao valor da gratificação de risco de vida, e considerada extinta.
 
 **Art. 59** - Aplica-se o disposto no art.lQ aos servidores do Grupo Auditoria e Controle Interno, considera~ do a incorporação ao vencimento inicial da categoria do valor de Cr$ 8.000,00 (oito mil cruzeiros reais), mantida a progressão existente e a diferença entre classes.
 
 Art. 6Q - A Gratificação de Isonomia devida as categoria funcionais de nível superior do Grupo Magistério corresponderá ao mesmo valor devido aos demais servidores ocupa~ tes de cargos em níveis de escolaridade correspondente.
 
-**Art. 79** - Para cumprimento do que determina o art. 39, § 29, c/c o art. 79, inciso IV, da Constituição Fede- ral é o Governo do Estado autorizado ao pagamento do salário mínimo, considerando a disponibilidade financeira e disposto no
+**Art. 79** - Para cumprimento do que determina o art. 39, § 29, c/c o art. 79, inciso IV, da Constituição Federal é o Governo do Estado autorizado ao pagamento do salário mínimo, considerando a disponibilidade financeira e disposto no
 
 art. 38, do Ato das Disposições Constitucionais Transitórias.
 
@@ -57,7 +57,7 @@ art. 38, do Ato das Disposições Constitucionais Transitórias.
 
 Fl. 03
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1994; 1060 da Proclamação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1994; 1060 da Proclamação da República.
 
 Delosmar Domingos de Mendonça Júnior da Justiça, Cidadania nte, respondendo --t~-;;JÇ
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003004
 
-Cria titulos e subtitulos no Cosif para registro de creditos cedidos e altera o registro dos credi- tos baixados como prejuizo.
+Cria titulos e subtitulos no Cosif para registro de creditos cedidos e altera o registro dos creditos baixados como prejuizo.
 
 Com base no item 4 da Circular 1.540, de 6 de outubro de 1989, ficam criados, no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - Cosif, os seguintes titulos e subtitulos, com atributos UBDKIFJASWERLMNZ, e:
 
@@ -40,7 +40,7 @@ II - com codigos ESTBAN 800:
 
 4. Os titulos CREDITOS CEDIDOS SEM COOBRIGACAO e CESSAO DE CREDITOS SEM COOBRIGACAO tem a funcao de registrar os valores dos creditos objeto de cessao sem coobrigacao. 5. Incluir atributo "J" no titulo COOBRIGACOES EM CESSOES DE CREDITO, codigo 3.0.1.85.00-5.
 
-6. Esta carta-circular entra em vigor na data de sua publica- cao.
+6. Esta carta-circular entra em vigor na data de sua publicacao.
 
 Brasilia, 16 de abril de 2002.
 

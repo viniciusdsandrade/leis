@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/1985"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/1985/1985_texto_integral.pdf"
 sha256_fonte: "b589e1d9cad491e54d0da1cf28b6fa358ba1de952af2274b857ff66124dcd3bd"
-sha256_texto: "dba8c17b15ffcac8dcf8e25dc411563f931e5ad1c0df4e8ab73a7c08403abad1"
+sha256_texto: "379bcb9ea822e13ec4927d0779825c71e1ac2be5c10f3bb1284664b839092a6b"
 baixado_em: "2026-10-22"
 ---
 
@@ -139,7 +139,7 @@ VII - sistema local de efluentes domésticos, quando for o caso, de acordo com a
 
 **§ 2º** - Nos empreendimentos multifamiliares agrupados verticalmente, até 15% da área total a ser construída poderá ser utilizada para o uso não residencial, desde que implantado no térreo.
 
-**§ 3º** - Poderão ser edificadas isoladamente no terreno edificações comerciais observando- se os parâmetros construtivos do tipo CSE da Lei nº 6.031/88.
+**§ 3º** - Poderão ser edificadas isoladamente no terreno edificações comerciais observando-se os parâmetros construtivos do tipo CSE da Lei nº 6.031/88.
 
 **§ 4º** - Na unidade multifamiliar agrupada horizontalmente só será permitido o uso residencial.
 

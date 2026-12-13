@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.518 , de 24 de de 19 83 outubro Reconhece de utilidade pública e dã outras providên- cias.
+LEI N.° 4.518 , de 24 de de 19 83 outubro Reconhece de utilidade pública e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica reconhecida de utilidade pública a As sociação dos Servidores do Departamento de Estradas de Rodagem do Es tado da Paraiba, com sede em João Pessca.
 
-**Art. 20** - Revogadas as disposições em contrario, es- ta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 24 de outubro de 1983; 950 da Proclamação da República. JOSE SOARES MADRUGA Governador em Exercício Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 20** - Revogadas as disposições em contrario, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 24 de outubro de 1983; 950 da Proclamação da República. JOSE SOARES MADRUGA Governador em Exercício Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 331\_110\_/ 1983

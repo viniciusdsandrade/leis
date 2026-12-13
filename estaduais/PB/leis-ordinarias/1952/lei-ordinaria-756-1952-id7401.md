@@ -29,7 +29,7 @@ LEI N° 756, de 4 de agôsto de 1952 Autoriza a abertura de um crédito de Cr$ 1
 
 - 60 - destiná-lo a construção de um prédio para servir de Coletoria das Rendas Esteduais ro município de Cruz do Espírito Santo.
 
-Art. 2ª - Revogem-se as disposições em contrá- rio. Palácio do Governo do Estado da Paraíba, em Jo ao Pessoa, 4 de agôsto de 1052; 64° da Proclamação da República.
+Art. 2ª - Revogem-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Jo ao Pessoa, 4 de agôsto de 1052; 64° da Proclamação da República.
 
 João Jurema
 
@@ -37,6 +37,6 @@ LEI N° 757, de 6 de agósto de 1952. Eleva padrao de cargo. O GOVERFADOR DO EST
 
 **Art. 19** - fico elevado para "J", o padrao do cargo de Merceologisto incluido nas tabelas de "isolador de provimen to efetivo", do Quadro Permanente de Assistência ao Cooperativiamo.
 
-**Art. 2º** - O Poder Executivo é autorizado a a - brir o crédito necessário ao atendinento da despesa decorrente da e- xecução da premente Lei.
+**Art. 2º** - O Poder Executivo é autorizado a a - brir o crédito necessário ao atendinento da despesa decorrente da execução da premente Lei.
 
-Art. 3ª - Revogam-se ao disposições em contrá - rio. Palácio do Govêrno de Estado da Paraíba, em Jo- ão Pessoa, 6 de agôsto de 1952; 64º da Proclamação de República.
+Art. 3ª - Revogam-se ao disposições em contrá - rio. Palácio do Govêrno de Estado da Paraíba, em João Pessoa, 6 de agôsto de 1952; 64º da Proclamação de República.

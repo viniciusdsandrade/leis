@@ -21,11 +21,11 @@ LEI N. 238 de 3 de DEZEMBRO de 194 8 Dá novo padrão de vencimento • aos carg
 
 O Governador do Estado da Paraíba,; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - São fixados nos padrões I e J, res- pectivamente, os cargos de Professor Catedrático e Profes- sor Docente, lotados no Colégio Estadual da Paraíba.
+**Art. 19** - São fixados nos padrões I e J, respectivamente, os cargos de Professor Catedrático e Professor Docente, lotados no Colégio Estadual da Paraíba.
 
 **Art. 28** - Fica elevado para três o número de aulas que cada Professor do Colégio Estadual é obrigado a ministrar diariamente.
 
-**Parágrafo único** - O diretor do Colégio, quan- do ocupante do cargo de Professor Catedrático ou Docente , fica obrigado a ministrar uma aula por dia.
+**Parágrafo único** - O diretor do Colégio, quando ocupante do cargo de Professor Catedrático ou Docente , fica obrigado a ministrar uma aula por dia.
 
 **Art. 3º** - Por aula que exceda de três em cada dia terá o Professor direito à gratificação de vinte cru - zeiros (3 20,00), não podendo exceder de cinco, em qual - quer caso, o número de aulas extraordinárias por dia.
 

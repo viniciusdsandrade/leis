@@ -163,7 +163,7 @@ V - tubo;
 
 VI - câmara de gotejamento e tubo do gotejador;
 
-VII - regulador de ﬂuxo;
+VII - regulador de fluxo;
 
 VIII - injetor lateral;
 

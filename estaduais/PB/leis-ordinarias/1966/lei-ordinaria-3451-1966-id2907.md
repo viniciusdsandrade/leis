@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 13 de
 
-LEI N.° 3.451, de 19 66 Dezembro Dispõe gôbre a subordina- ção da Polícia Militar da Paraíba e dá outras providências.
+LEI N.° 3.451, de 19 66 Dezembro Dispõe gôbre a subordinação da Polícia Militar da Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - São assegurados ao Comandante Geral da Polícia Militar da Paraíba os mesmos direitos, garantias, vantagens e prerrogativas dos Secretarios de Estado, pelo que estará sujeito, igualmente, aos mesmos impedi - mentos e incompatibilidades.
 
-**Art. 30** - Observado o disposto no artigo 73 da Constitui ção do Estado, os oficiais e praças da Polícia Militar do Estado, quando no exercício de funções ou missões de natureza civil, inclusive de policiamento, em decorrência de ato do Chefe do Poder Executivo ou do Comando Geral da Corpo- ração, conforme o caso, ficam administrativamente subordinados à autoridade em cuja área de competência passaram a servir e a quem cabe, en caráter exclusivo, propor os atos concernentes à respectiva movimentação.
+**Art. 30** - Observado o disposto no artigo 73 da Constitui ção do Estado, os oficiais e praças da Polícia Militar do Estado, quando no exercício de funções ou missões de natureza civil, inclusive de policiamento, em decorrência de ato do Chefe do Poder Executivo ou do Comando Geral da Corporação, conforme o caso, ficam administrativamente subordinados à autoridade em cuja área de competência passaram a servir e a quem cabe, en caráter exclusivo, propor os atos concernentes à respectiva movimentação.
 
 **Art. 49** - Esta Lei entrará em vigor na data de sua pu -
 

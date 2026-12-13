@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.°3.960 , DE 16 DE JANEIRO DE 1978 Reconhece de Utilidade Pública o Grêmio Esportivo de Soledade e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica reconhecida de Utilidade Pública o Grê mio Esportivo de Soledade, deste Estado.
 

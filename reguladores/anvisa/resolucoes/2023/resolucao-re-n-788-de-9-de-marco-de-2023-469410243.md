@@ -227,7 +227,7 @@ Gerador de Pulsos Emblem MRI S-ICD
 
 80229 - EQUIPAMENTO - Alteração de registro - Implementação imediata - Contraindicações, efeitos adversos, advertências ou precauções / 0196635233
 
-ADVANTAGE FIT IMPLANTE TRANSVAGINAL
+ADVANTAGE FIT™ IMPLANTE TRANSVAGINAL
 
 25351.662987/2011-20 / 10341350703
 

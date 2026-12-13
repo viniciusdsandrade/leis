@@ -250,7 +250,7 @@ Cateter de Diagnóstico com Curva Fixa - Viking
 
 80220 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de local de fabricação (unidade fabril) / 0710524269
 
-X-tack - Sistema Endoscópico de Sutura Helix
+X-tack™ - Sistema Endoscópico de Sutura Helix
 
 25351.700799/2023-83 / 10341351028
 
@@ -268,7 +268,7 @@ FIO GUIA DIRIGIVEL V18 CONTROL
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 1221197258
 
-X-tack - Sistema Endoscópico de Sutura Helix
+X-tack™ - Sistema Endoscópico de Sutura Helix
 
 25351.700799/2023-83 / 10341351028
 
@@ -280,7 +280,7 @@ Sistema WaveWriter Alpha
 
 80221 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de partes e acessórios / 0580724263
 
-X-tack - Sistema Endoscópico de Sutura Helix
+X-tack™ - Sistema Endoscópico de Sutura Helix
 
 25351.700799/2023-83 / 10341351028
 
@@ -470,7 +470,7 @@ Dengue Ag Eco Teste
 
 Enzytec Biotecnologia Ltda. / 07.214.566/0001-65
 
-Alethia C. difficile Controles Externos
+Alethia™ C. difficile Controles Externos
 
 25351.048037/2022-83 / 82444370020
 
@@ -798,7 +798,7 @@ MULTICONTROLE DE MARCADOR CARDIACO L E H
 
 MOBIUS LIFE SCIENCE INDÚSTRIA E COMERCIO DE PRODUTOS PARA LABORATÓRIOS LTDA / 04.645.160/0001-49
 
-FlashDetect LyocartE SARS-CoV-2&Flu A&Flu B&RSV
+FlashDetect™ LyocartE SARS-CoV-2&Flu A&Flu B&RSV
 
 25351.240922/2025-65 / 80502070143
 
@@ -960,13 +960,13 @@ Válvula Cardíaca Mecânica Masters Series Rotável Aórtica Hemodynamic Plus
 
 80235 - MATERIAL - Alteração de registro - Aprovação requerida - Alteração de informações do dossiê técnico / 1602565252
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 0726922269
 
-PressureWire X Wireless
+PressureWire™ X Wireless
 
 25351.558577/2018-94 / 10332340445
 

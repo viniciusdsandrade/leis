@@ -19,7 +19,7 @@ PORTARIA Nº 664, DE 9 DE MARÇO DE 2020
 
 O GERENTE TÉCNICO DE FATORES HUMANOS, no uso da atribuição que lhe confere o item 4.5.2.2(a)(vi) do Manual de Cargos e Funções MCF-0001/SPO, Revisão F, aprovado pela Portaria nº 1.260, de 24 de abril de 2019, tendo em vista o disposto no Regulamento Brasileiro de Aviação Civil - RBAC nº 67 e na Lei nº 7.565, de 19 de dezembro de 1986, e considerando o que constam nos processos nºs 00065.015039/2019-95 e 00065.010524/2020-14, resolve:
 
-**Art. 1º** Revalidar, até 13 de março de 2023, o credenciamento da clínica OTOCLÍNICA CLÍNICA MÉDICA DE OTORRINOLARINGOLOGIA LTDA-ME, CNPJ Nº 07.645.832/0002-­95, CRM/MT 1712 - CLC 25, para a realização de exames de saúde periciais no endereço Avenida General Mello, nº 227, Dom Aquino, Cuiabá (MT), para fins de emissão de Certificado Médico Aeronáutico de 1ª, 2ª, 4ª e 5ª classes, em conformidade com o Regulamento Brasileiro de Aviação Civil - RBAC nº 67.
+**Art. 1º** Revalidar, até 13 de março de 2023, o credenciamento da clínica OTOCLÍNICA CLÍNICA MÉDICA DE OTORRINOLARINGOLOGIA LTDA-ME, CNPJ Nº 07.645.832/0002-95, CRM/MT 1712 - CLC 25, para a realização de exames de saúde periciais no endereço Avenida General Mello, nº 227, Dom Aquino, Cuiabá (MT), para fins de emissão de Certificado Médico Aeronáutico de 1ª, 2ª, 4ª e 5ª classes, em conformidade com o Regulamento Brasileiro de Aviação Civil - RBAC nº 67.
 
 **Parágrafo único.** O credenciamento poderá ser suspenso a qualquer tempo por descumprimento de quaisquer dos requisitos previstos para o credenciamento.
 

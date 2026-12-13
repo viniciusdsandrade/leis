@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.. 974, de 2 de de 19 53 dezembro Autoriza o Poder Executivo a abrir o credito especial que especi- fica.
+LEI N.. 974, de 2 de de 19 53 dezembro Autoriza o Poder Executivo a abrir o credito especial que especifica.
 
-O Governador do Estado da Paraíba, Faço saber qué o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba, Faço saber qué o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a a brir à Secretaria das Finanças um crédito especial dem...¡.... 3.200.000,00, para fazer face às despesas com a aquisição e mon tager de uma turbina dostinada ao Departamento dos Serviços Elé tricos da Cepital.
 

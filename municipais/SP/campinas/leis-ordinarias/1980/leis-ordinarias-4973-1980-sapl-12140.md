@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12140"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1980/12140/12140_texto_integral.pdf"
 sha256_fonte: "2e5fc6b2120df6545515258584774fdfae5938b5df4ec715cdf294fdbb10e439"
-sha256_texto: "a7db661a69c39ba19c131f8fb3943bf1b0d229281db59d53a7f401fc193b197b"
+sha256_texto: "24fd3ebcae3f6cb1683a0f8f4db23aa313adab981250ec756f9b2c38833d086c"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,15 +23,15 @@ DISPÕE SOBRE O SERVIÇO DE GUINCHO NO MUNICÍPIO DE CAMPINAS, E DÁ OUTRAS PROV
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica a Prefeitura Municipal de Campinas, autorizada a estabelecer no município de Campinas o serviço de guincho.
+**Artigo 1º** - Fica a Prefeitura Municipal de Campinas, autorizada a estabelecer no município de Campinas o serviço de guincho.
 
-**Artigo 2º** ­ O serviço de guincho, ora estabelecido, tem por objetivo guinchar os veículos estacionados em locais proibidos, quer sejam vias públicas, praças ou próprios municipais.
+**Artigo 2º** - O serviço de guincho, ora estabelecido, tem por objetivo guinchar os veículos estacionados em locais proibidos, quer sejam vias públicas, praças ou próprios municipais.
 
-**Artigo 3º** ­ Os veículos guinchados serão transportados ao pátio municipal e sua liberação implicará no pagamento da taxa­guincho.
+**Artigo 3º** - Os veículos guinchados serão transportados ao pátio municipal e sua liberação implicará no pagamento da taxa-guincho.
 
-**Artigo 4º** ­ O Executivo, através de Decreto, regulamentará a presente Lei dentro do prazo de 60 dias, após a promulgação.
+**Artigo 4º** - O Executivo, através de Decreto, regulamentará a presente Lei dentro do prazo de 60 dias, após a promulgação.
 
-**Artigo 5º** ­ Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 5º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 21 de março de 1980.
 

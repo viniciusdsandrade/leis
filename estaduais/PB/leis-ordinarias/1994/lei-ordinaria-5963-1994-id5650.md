@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 li GOVERNO DA PARAÍBA
 
-LEI N.º 5.963 , de 24 de agosto de 1994 RECONHECE DE UTILIDADE PÚBLICA A AS- SOCIAÇÃO DOS PAIS DAS CRIANÇAS PORTA DORAS DE DEFICigNC IA DO SERVIÇO DE FISIOTERA PIA INFANTIL DA UFPB, E DÃ OUTRAS PROVID~NCIAS.
+LEI N.º 5.963 , de 24 de agosto de 1994 RECONHECE DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DOS PAIS DAS CRIANÇAS PORTA DORAS DE DEFICigNC IA DO SERVIÇO DE FISIOTERA PIA INFANTIL DA UFPB, E DÃ OUTRAS PROVID~NCIAS.
 
 O GOVEHNADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconheci da de utilidade pública a As- sociação dos Pais das Crianças Portadora s de Deficiênc ia do Serviço de Fisiotera pia Infantil da UFPB, com sede e foro na cidade de João Pessoa-PB .
+**Art. 19** - Fica reconheci da de utilidade pública a Associação dos Pais das Crianças Portadora s de Deficiênc ia do Serviço de Fisiotera pia Infantil da UFPB, com sede e foro na cidade de João Pessoa-PB .
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogadas as disposiçõ es em contrário .
 

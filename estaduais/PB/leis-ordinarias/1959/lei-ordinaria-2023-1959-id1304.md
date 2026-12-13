@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA de 19 59. LEl Nº2.023 de 3 de Abril Concede subvenção.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a subvencionar com 0$24.000,00 (vinte e quatro mil cruzeiros) anuais, pagáveis em prestações men- sais de Q$2.000,00 (dois mil cruzeiros) a Sociedade "União Operário Beneficen- te", fundada na Capital do Estado, no dia 12 de Outubro de 1919, e já reconhe- cida de utilidade pública.
+**Art. 1º** - Fica o Poder Executivo autorizado a subvencionar com 0$24.000,00 (vinte e quatro mil cruzeiros) anuais, pagáveis em prestações mensais de Q$2.000,00 (dois mil cruzeiros) a Sociedade "União Operário Beneficente", fundada na Capital do Estado, no dia 12 de Outubro de 1919, e já reconhecida de utilidade pública.
 
 **Art. 2º** - Esta Lei entrará em vigor a partir de sua publicação, sendo revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de Abril de 1959; 719 da Proclamação da República.
 

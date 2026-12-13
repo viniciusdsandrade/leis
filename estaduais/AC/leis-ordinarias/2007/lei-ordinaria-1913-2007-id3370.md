@@ -43,7 +43,7 @@ II - fortalecer o setor privado para consolidar uma economia limpa, justa e comp
 
 III - promover o empoderamento das comunidades.
 
-**§ 1°** Para melhor execução de seus objetivos, o Governo delineou sua ações em quatro grandes Áreas de Atuação: Ações Básicas, Inclusão Social, Desenvolvimento Econômico e Infra- estrutura.
+**§ 1°** Para melhor execução de seus objetivos, o Governo delineou sua ações em quatro grandes Áreas de Atuação: Ações Básicas, Inclusão Social, Desenvolvimento Econômico e Infra-estrutura.
 
 **§ 2°** As ações Governamentais serão realizadas através de Programas Estruturantes compostos por diversos Projetos Prioritários, complementados por Programas Complementares formados por seus repectivos projetos.
 

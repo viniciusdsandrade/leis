@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54664"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54664/lei_complementar__no_464-2024.pdf"
 sha256_fonte: "dd01cb3839bb8ddbe53423a4ae3c88aa27ad4a952e9b8bd7f8414639f96209d3"
-sha256_texto: "12ba901ebd00460d9da9ac7e880ec0908ff1cf79a27275cd29efa9155f45ec6b"
+sha256_texto: "209d8e8df7c0370802ff734c7a8d6329b7261cc85642118d8181f5d0f0d92bc6"
 baixado_em: "2026-10-21"
 ---
 
@@ -1017,7 +1017,7 @@ I - realizar a gestão do serviço de acolhimento institucional, buscando o aten
 
 II - articular a rede de serviços e o Sistema de Garantia de Direitos para atender às necessidades das crianças e dos adolescentes;
 
-III - elaborar, em conjunto com a equipe técnica e demais colaboradores, o projeto político- pedagógico do serviço;
+III - elaborar, em conjunto com a equipe técnica e demais colaboradores, o projeto político-pedagógico do serviço;
 
 IV - coordenar e monitorar a inserção de informações nos bancos de dados existentes, atendendo às requisições do Departamento de Proteção Social Especial do Sistema Único de Assistência Social e do Departamento de Gestão do Sistema Único de Assistência Social;
 
@@ -1253,7 +1253,7 @@ V - articular, apoiar e promover projetos de segurança alimentar e nutricional 
 
 VI - planejar e promover projetos e ações de educação alimentar e nutricional junto aos beneficiários dos programas geridos pelo Departamento de Segurança Alimentar e Nutricional e demais serviços da secretaria;
 
-VII - promover e realizar planos, projetos e ações de educação alimentar e nutricional articulando- se com as demais secretarias municipais, pessoas jurídicas da Administração Pública indireta e setores da sociedade civil;
+VII - promover e realizar planos, projetos e ações de educação alimentar e nutricional articulando-se com as demais secretarias municipais, pessoas jurídicas da Administração Pública indireta e setores da sociedade civil;
 
 VIII - apoiar a elaboração de planos e diagnósticos em segurança alimentar e nutricional.
 

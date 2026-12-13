@@ -21,13 +21,13 @@ Fixa valore s dos níveis inicia is de vencim ento dos cargos do Grupo Ocupa - c
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:inc10110 a seguinte I ei:
 
-**Art. 10** - Os valore s dos níveis inicia is de vencim en- to dos servid ores do Grupo Ocupa cional Serviç os de Inform ática são reajus tados para os valore s consta ntes do Anexo Onico a esta Lei.
+**Art. 10** - Os valore s dos níveis inicia is de vencim ento dos servid ores do Grupo Ocupa cional Serviç os de Inform ática são reajus tados para os valore s consta ntes do Anexo Onico a esta Lei.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicaç ão, retroa gindo seus efeito s financ eiros ao dia 10 de fever ei- ro de 1990.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão, retroa gindo seus efeito s financ eiros ao dia 10 de fever ei- ro de 1990.
 
 **Art. 30** - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 19 de março de 1990; 1020 da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de março de 1990; 1020 da Procla mação da Repúb lica.
 
 \_) ·~~2- TARC! SIO DE MIRANDA BURITY GOVERNADOR
 

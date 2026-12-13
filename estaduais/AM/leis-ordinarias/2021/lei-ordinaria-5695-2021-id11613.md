@@ -37,6 +37,6 @@ DECRETA:
 
 “ANEXO ÚNICO
 
-VALORES, EM REAIS, DEVIDOS POR ESTABELECIMENTO POR TRIMESTRE Potencial de Empresa de Poluição, Grau de Empresa de Empresa de Pessoa Física Microempresa Pequeno Utilização de Médio Porte Grande Porte Porte Recursos Naturais Pequeno   173,90 347,80 695,61 Médio   278,24 556,49 1.391,21 Alto  77,28 347,80 695,61 3.478,04
+VALORES, EM REAIS, DEVIDOS POR ESTABELECIMENTO POR TRIMESTRE Potencial de Empresa de Poluição, Grau de Empresa de Empresa de Pessoa Física Microempresa Pequeno Utilização de Médio Porte Grande Porte Porte Recursos Naturais Pequeno - - 173,90 347,80 695,61 Médio - - 278,24 556,49 1.391,21 Alto - 77,28 347,80 695,61 3.478,04
 
 **Art. 4º** Revogadas as disposições em contrário, essa Lei entra em vigor na data de sua publicação.

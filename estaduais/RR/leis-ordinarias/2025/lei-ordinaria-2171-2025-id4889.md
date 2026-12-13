@@ -25,7 +25,7 @@ Art. I' Será realizado o exame Teste do Olhinho para detecçãode câncer nos o
 
 **Parágrafo único.** O Teste do Olhinho, a que alude o caput deste artigo, de:veráser realizado nas primeiras 72 (setenta e duas) horas após o nascimento
 
-Art. 2' O exame para detecção do retinoblastoma deverá ser realizado uma rez ao ano em cri- anças na faixa etária de zero a três anos de idade.
+Art. 2' O exame para detecção do retinoblastoma deverá ser realizado uma rez ao ano em crianças na faixa etária de zero a três anos de idade.
 
 Art. 3' Caso sda apontada alteração que indique a presença do retinoblastoma, os pais devem ser avisados e a criança encaminhada para o devido tratamento
 

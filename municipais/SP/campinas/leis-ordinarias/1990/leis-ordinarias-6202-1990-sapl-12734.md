@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12734"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12734/12734_texto_integral.pdf"
 sha256_fonte: "2f170fc2ab0e2e0c05d020badf945b771f8476f90e97254cb2b5c2d04aa3b789"
-sha256_texto: "0c2743bb0be556667b8857c02f0679ef6568bc054f5e4814b1d7a6ad8cfcf3fd"
+sha256_texto: "3b837fab07f0ee4da64b02099fc7e308ceb826176726a86b6e56b7c78a83e7a3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ALTERA O VENCIMENTO PADRÃO DO CARGO DE SUBPREFEITO
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ O vencimento padrão do cargo isolado de provimento em comissão denominado Subprefeito, a partir de 1º de outubro de 1989, será igual ao estabelecido para o cargo de Administrador Regional.
+**Artigo 1º** - O vencimento padrão do cargo isolado de provimento em comissão denominado Subprefeito, a partir de 1º de outubro de 1989, será igual ao estabelecido para o cargo de Administrador Regional.
 
-**Artigo 2º** ­ As despesas decorrentes da execução desta lei correrão por conta da verba própria prevista para o exercício em curso, nos termos da Lei nº 6169, de 25 de janeiro de 1990.
+**Artigo 2º** - As despesas decorrentes da execução desta lei correrão por conta da verba própria prevista para o exercício em curso, nos termos da Lei nº 6169, de 25 de janeiro de 1990.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, retroagindo seus efeitos a 1º de outubro de 1989.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, retroagindo seus efeitos a 1º de outubro de 1989.
 
 PAÇO MUNICIPAL, 18 de abril de 1990
 

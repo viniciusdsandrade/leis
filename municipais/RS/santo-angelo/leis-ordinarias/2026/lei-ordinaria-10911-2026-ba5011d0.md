@@ -38,7 +38,7 @@ Brasil Alfabetizado
 02-DEPARTAMENTO ADMINISTRATIVO E FINANCEIRO
 12-EDUCAÇÃO
 365-EDUCAÇÃO INFANTIL
-0015-Qualifi ca E.I.
+0015-Qualifica E.I.
 2070- Manutenção Educação Infantil - Novas Turmas
 3.3.90 - APLICAÇÕES DIRETAS - R$3.637,49
 

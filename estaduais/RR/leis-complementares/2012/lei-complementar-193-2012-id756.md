@@ -29,7 +29,7 @@ Art. Io A Lei Complementar Estadual n° 149, de 16 de outubro de 2009, passa a v
 
 Art. Io Fica criado o Programa Roraimense de Regularização Ambiental Rural - RR SUSTENTÁVEL, com o objetivo de promover e apoiar a regularização ambiental das propriedades e posses rurais e sua inserção no Sistema de Cadastramento Ambiental Rural ou Licenciamento Ambiental de Propriedades Rurais - SLAPR. (NR)
 
-**Parágrafo único.** Para efeitos do Programa estabelecido no caput deste artigo, considera- se: (AC)
+**Parágrafo único.** Para efeitos do Programa estabelecido no caput deste artigo, considera-se: (AC)
 
 I - regularização ambiental, atividade desenvolvida e implementada no imóvel rural que vise atender ao disposto na legislação ambiental e, de forma prioritária, à manutenção e recuperação de áreas de preservação permanente e de reserva legal e regularização da atividade desenvolvida no imóvel rural; (AC)
 

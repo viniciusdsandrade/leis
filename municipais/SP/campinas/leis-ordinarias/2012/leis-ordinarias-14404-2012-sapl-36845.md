@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ART
 fonte: "https://sapl.campinas.sp.leg.br/norma/36845"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36845/36845_texto_integral.pdf"
 sha256_fonte: "ab5a2937b092416ab4ac1456b4bb0e88ae56a55a486b60f45b6906ba9081f6a1"
-sha256_texto: "35b3f9415da64caed1638d873c94ecd9a53016899c59c8fda66d2990520d0abf"
+sha256_texto: "d6f1ee85ea73c1d8aa4071321262f260e3418a61d1000359ffbdde722968f89b"
 baixado_em: "2026-10-21"
 ---
 
@@ -49,7 +49,7 @@ e) o nome do estacionamento onde o veículo permanecerá.”
 
 **§ 3º** - ........................................
 
-**§ 4º** - Os estabelecimentos mencionados no caput deste artigo deverão aﬁ xar, em lugar visível, o nome do estacionamento conveniado ou autorizado, com seu respectivo endereço, disponibilizado aos seus clientes pela empresa de “valet”.”
+**§ 4º** - Os estabelecimentos mencionados no caput deste artigo deverão afixar, em lugar visível, o nome do estacionamento conveniado ou autorizado, com seu respectivo endereço, disponibilizado aos seus clientes pela empresa de “valet”.”
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

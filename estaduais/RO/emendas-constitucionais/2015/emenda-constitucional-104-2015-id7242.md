@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Coletva Autor D. Oh 184 de os / 11 12015 Assembleia Legislativa do Estado de Rondônia
 
-EMENDA CONSTITUCIONAL N° 104/2015 Acrescenta o § 7º ao art. 136-A, da Cons- tituição do Estado de Rondônia.
+EMENDA CONSTITUCIONAL N° 104/2015 Acrescenta o § 7º ao art. 136-A, da Constituição do Estado de Rondônia.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 

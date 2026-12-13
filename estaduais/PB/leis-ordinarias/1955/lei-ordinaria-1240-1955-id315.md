@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.240, de 25 de julho de 1955 Autoriza a abertura de cré- dito para a construçao de Hoteis em cidades do interior.
+LEI N. 1.240, de 25 de julho de 1955 Autoriza a abertura de crédito para a construçao de Hoteis em cidades do interior.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir um crédito especial de @$ 4.800.000,00 (quatro milhões e 01 tocentos mil cruzeiros), com vigência em dois exercícios, dest1- nado à construção de edifícios para Hoteis, nas cidades de Guara bira, Itabaiana, Patos, Sousa, Cajazeiras e Areia.
 
-**Art. 29** - Fica ainda o Govêrno do Estado au- torizado a abrir concorrência pública para a exploração dos ho - teis que forem construidos.
+**Art. 29** - Fica ainda o Govêrno do Estado autorizado a abrir concorrência pública para a exploração dos ho - teis que forem construidos.
 
 **Art. 38** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Julho de 1955, 670 da Proclamação da Repúbl1- ca• Duques e
 

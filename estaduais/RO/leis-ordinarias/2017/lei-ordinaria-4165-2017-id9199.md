@@ -189,11 +189,11 @@ VINCULADOS 19000000 OUTRAS RECEITAS CORRENTES S 4.881.589,7ął 19200000 INDENIZ
 
 R$ 6.635.124,79
 
-LEI N. 4.165, DE 31 DE OUTUBRO DE 2017. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o montante de R$ 25.319.058,35, em favor das Unidades Orça- mentárias: Superintendência Estadual de Turismo - SETUR, Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER, Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC, Fundo Especial do Corpo de Bombeiros Militar - FUNESBOM, Fundo Estadual de Saúde - FES e Secretaria de Estado da Justiça - SEJUS.
+LEI N. 4.165, DE 31 DE OUTUBRO DE 2017. Autoriza o Poder Executivo a abrir crédito adicional suplementar por anulação, até o montante de R$ 25.319.058,35, em favor das Unidades Orçamentárias: Superintendência Estadual de Turismo - SETUR, Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER, Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC, Fundo Especial do Corpo de Bombeiros Militar - FUNESBOM, Fundo Estadual de Saúde - FES e Secretaria de Estado da Justiça - SEJUS.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por anulação, até o montante de R$ 25.319.058,35 (vinte e cinco milhões, trezentos e dezenove mil, cinquenta e oito reais e trinta e cinco centavos), em favor das Unidades Orçamentárias: Superintendência Estadual de Turismo - SETUR. Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER, Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC, Fundo Especial do Corpo de Bombeiros Militar - FUNESBOM, Fundo Estadual de Saúde - FES e Secretaria de Estado da Justiça - SEJUS, para dar cobertura orça- mentária às despesas corrente e de capital, no presente exercício.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar por anulação, até o montante de R$ 25.319.058,35 (vinte e cinco milhões, trezentos e dezenove mil, cinquenta e oito reais e trinta e cinco centavos), em favor das Unidades Orçamentárias: Superintendência Estadual de Turismo - SETUR. Departamento Estadual de Estradas de Rodagem, Infraestrutura e Serviços Públicos - DER, Secretaria de Estado de Segurança, Defesa e Cidadania - SESDEC, Fundo Especial do Corpo de Bombeiros Militar - FUNESBOM, Fundo Estadual de Saúde - FES e Secretaria de Estado da Justiça - SEJUS, para dar cobertura orçamentária às despesas corrente e de capital, no presente exercício.
 
 **Art. 2°.** Os recursos necessários à execução do disposto do artigo anterior decorrerão de anulação parcial de dotações orçamentárias, indicados no Anexo I desta Lei e no montante especificado.
 
@@ -225,7 +225,7 @@ SUPERINTENDÊNCIA DE GESTÃO DOS GASTOS PÚBLICOS ADMINIS- 2.605.210,37 TRATIVOS
 
 DOS PROMOVER A COMUNICAÇÃO E TRANSMISSÃO DE ATOS E FATOS DO 11.009.04.131.2071.2172 485.550,41
 
-GOVERNO SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GES- TÃO - SEPOG 11.984.948,05 13.001.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 9.905.335,50 0213
+GOVERNO SECRETARIA DE ESTADO DO PLANEJAMENTO, ORÇAMENTO E GESTÃO - SEPOG 11.984.948,05 13.001.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE 9.905.335,50 0213
 
 13.001.04.122.1277.1611 DESBUROCRATIZAÇÃO DE PROCESSOS E PROCEDIMENTOS
 
@@ -239,7 +239,7 @@ POLICIA CIVIL - PC 1.000.000.00 15.003.06.181.2020.2154 ASSEGURAR A MANUTENÇÃO
 
 1.000.000,00
 
-SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, CULTURA, ESPOR- TE E LAZER - SEJUCEL 1.441.603,44 16.004.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
+SUPERINTENDÊNCIA ESTADUAL DA JUVENTUDE, CULTURA, ESPORTE E LAZER - SEJUCEL 1.441.603,44 16.004.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
 217.397,44
 
@@ -303,7 +303,7 @@ CULTURA FAMILIAR - FEDAF APOIAR O DESENVOLVIMENTO DA AGRICULTURA FAMILIAR 19.001
 
 150.000,00
 
-SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO DESENVOLVIMEN- TO SOCIAL - SEAS 1.161.687,73 23.001.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
+SECRETARIA DE ESTADO DA ASSISTÊNCIA E DO DESENVOLVIMENTO SOCIAL - SEAS 1.161.687,73 23.001.04.122.1015.2087 ASSEGURAR A MANUTENÇÃO ADMINISTRATIVA DA UNIDADE
 
 334.476,09 PROMOVER POLÍTICAS PÚBLICAS DE IGUALDADES E DIREITOS HUMA- 23.001.08.244.1291.2010 NOS
 

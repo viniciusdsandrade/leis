@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26119 , PLO 16
 fonte: "https://sapl.campinas.sp.leg.br/norma/13596"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1971/13596/13596_texto_integral.pdf"
 sha256_fonte: "4ce9b1e860bf984d1d974715a0b9db25559c54ce8e2594f409a17f788536004b"
-sha256_texto: "ea857a745101a2b13c01a52c89cafd6df0d4c7ccc552b075a1b90a12b0063c29"
+sha256_texto: "2e7c1898cc572ae0b0a1021f004fe2a8adbd453c2410fb1e1d9e47b5ba631951"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ REVOGA EM SEU INTEIRO A LEI Nº 3887, DE 4 DE SETEMBRO DE 1970, DESINCORPORA DA 
 
 A CÂMARA MUNICIPAL APROVA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, DE ACORDO COM O DECRETO – LEI COMPLEMENTAR ESTADUAL Nº 9, DE 31 DE DEZEMBRO DE 1969, ARTIGO 30, COMBINADO COM O ARTIGO 39, ITEM II, SANCIONO E PROMULGO A SEGUINTE LEI:
 
-**Artigo 1º** ­ Fica revogada em seu inteiro teor a lei nº 3887, de 4 de setembro de 1970.
+**Artigo 1º** - Fica revogada em seu inteiro teor a lei nº 3887, de 4 de setembro de 1970.
 
-**Artigo 2º** ­ Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais, as faixas de terreno abaixo descritas, de propriedade da Prefeitura Municipal de Campinas.
+**Artigo 2º** - Ficam desincorporadas da classe de bens públicos de uso comum do povo e transferidas para a de bens patrimoniais, as faixas de terreno abaixo descritas, de propriedade da Prefeitura Municipal de Campinas.
 
-I – Parte da passagem de pedestres, com 90,00m² medindo: 3,00m pelo alinhamento da Rua Fialho de Almeida; 30,00m divisando com o lote nº7; 3,00m divisando com o remanescente da passagem e 30,00m divisando também com o
+I – Parte da passagem de pedestres, com 90,00m² medindo: 3,00m pelo alinhamento da Rua Fialho de Almeida; 30,00m divisando com o lote nº7; 3,00m divisando com o remanescente da passagem e 30,00m divisando também com o remanescente da passagem.
 
 II – Parte da passagem de pedestres, com 90,00m² medindo: 3,00m pelo alinhamento da Rua Fialho de Almeida; 30,00m divisando com o lote nº 8; 3,00m
 
-divisando com o remanescente da passagem, e 30,00m divisando também com o
+divisando com o remanescente da passagem, e 30,00m divisando também com o remanescente da passagem.
 
-**Artigo 3º** ­ Fica a Prefeitura Municipal de Campinas autorizada a vender, independentemente de concorrência, aos srs. Milton Antônio Gonçalves Jampaulo e Vicente Ferreira da Costa, as faixas descritas no artigo anterior, pelo preço de Cr$ 4.500,00 (quatro mil e quinhentos cruzeiros) cada uma.
+**Artigo 3º** - Fica a Prefeitura Municipal de Campinas autorizada a vender, independentemente de concorrência, aos srs. Milton Antônio Gonçalves Jampaulo e Vicente Ferreira da Costa, as faixas descritas no artigo anterior, pelo preço de Cr$ 4.500,00 (quatro mil e quinhentos cruzeiros) cada uma.
 
 Parágrafo Único – O pagamento pela aquisição das faixas deverá ser feito à vista.
 
@@ -43,13 +43,13 @@ I – Faixa de viela sanitária de 3,00m de lado e 9,00m² de área, localizada 
 
 II – Faixa com 3,00m de lado e 9,00m² de área, localizada na passagem de pedestres entre os lotes 7 e 8 da quadra 6 do Jardim Nossa Senhora Auxiliadora, distante 27,00m da frente da passagem que dá pela Rua Fialho de Almeida.
 
-**Artigo 5º** ­ A escritura deverá ser lavrada no prazo de noventa (90) dias contados da data da publicação desta lei.
+**Artigo 5º** - A escritura deverá ser lavrada no prazo de noventa (90) dias contados da data da publicação desta lei.
 
-Parágrafo Único ­ Não sendo a escritura lavrada no prazo estipulado neste artigo, a Prefeitura reavaliará as faixas para efeito de atualização dos preços.
+Parágrafo Único - Não sendo a escritura lavrada no prazo estipulado neste artigo, a Prefeitura reavaliará as faixas para efeito de atualização dos preços.
 
-**Artigo 6º** ­ As despesas decorrentes das vendas autorizadas por esta lei, correrão por conta dos compradores.
+**Artigo 6º** - As despesas decorrentes das vendas autorizadas por esta lei, correrão por conta dos compradores.
 
-**Artigo 7º** ­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 7º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 27 de dezembro de 1.971
 

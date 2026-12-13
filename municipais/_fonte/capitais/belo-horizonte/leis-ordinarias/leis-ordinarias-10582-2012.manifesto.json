@@ -1,0 +1,44 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "10582",
+  "data": "2012-12-27",
+  "data_publicacao": "2012-12-28",
+  "titulo": "Lei nº 10.582, de 27 de dezembro de 2012",
+  "slug": "leis-ordinarias-10582-2012",
+  "arquivo_sil": "lei10582.doc",
+  "ementa_sil": "Estima a receita e fixa a despesa do Município para o exercício financeiro de 2013.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10582/2012",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763bd88fa9013be2fab0780083",
+  "sil_id_doc_da_norma": "2c907f763bd88fa9013be2fab0780083",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2012/leis-ordinarias-10582-2012.md",
+  "sha256": "51af00bb58906d6e35b3b69d8d1a84dd7014482166a2b0f7c6be856377a2be07",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-10582-2012.doc",
+  "sha256_fonte": "668b02a25b3b6c8989f3e252021d86ce1efc43f4eb348dfe15c16c97a9fe3c8a",
+  "sha256_corpo": "49b1212ca857e01eb37c83cdcd53626671839dd50d121ca2c84f0a9cde86db29",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T06:55:58.808614",
+  "anexos": [
+    {
+      "nome": "lei10582 - Anexo - Vol. I.pdf",
+      "sil_id_doc_da_norma": "2c907f763d020728013d3ab0950d00cb",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763d020728013d3ab0950d00cb",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10582-anexo-vol-i.pdf",
+      "sha256_fonte": "d96d1000112d10e356f40d4de78d61f34f27b9ea79375ae0c6a16d6748d905ee",
+      "bytes": 3303771
+    },
+    {
+      "nome": "lei10582 - Anexo - Vol. II.pdf",
+      "sil_id_doc_da_norma": "2c907f763d020728013d3ab2b0e000cd",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f763d020728013d3ab2b0e000cd",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei10582-anexo-vol-ii.pdf",
+      "sha256_fonte": "498d4f30dda4c0a84bee972357ff1e41bcda9070dd78f79e278592af6563b2c9",
+      "bytes": 1817049
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

@@ -75,7 +75,7 @@ X - Os recursos decorrentes de Leis específicas;
 
 XI - As receitas de taxas e serviços;
 
-XII - Auxílio e subvenções de fontes internas e exter-nas.
+XII - Auxílio e subvenções de fontes internas e externas.
 
 Parágrafo Único - O Chefe do Poder Executivo designará comissão especial para proceder a indicação, discriminação e avaliação dos bens, direitos, créditos e obrigações a serem transferidos para a nova autarquia.
 
@@ -93,7 +93,7 @@ de assistência técnica e extensão rural não sofra solução de continidade.
 
 **Art. 7º** - A estrutura, organização, composição e atribuições da nova autarquia e dos órgãos que a integrarem serão estabelecidos no estatuto ou regulamento geral.
 
-**Art. 8º** - O quadro de pessoal da nova autarquia com a res-pectiva tabela de vencimentos será aprovado mediante
+**Art. 8º** - O quadro de pessoal da nova autarquia com a respectiva tabela de vencimentos será aprovado mediante
 
 decreto governamental, observado o plano de cargos e salários adotado pelo Estado, mas observada a especificidade das atribuições do instituto.
 
@@ -103,7 +103,7 @@ decreto governamental, observado o plano de cargos e salários adotado pelo Esta
 
 **§ 2º** - Enquanto não for implantado o plano de cargos previsto no Art. 8º desta lei, ficam mantidas as atuais situações funcionais, que passam a ser regidas pela Lei n£ 1762/86.
 
-**§ 3º** - A inclusão dos servidores da antiga empresa no plano de cargos de que trata o Art. 8º desta lei, far-se-á mediante ato do Governador do Estado, ficando assegurada aos mesmos a continuidade da contagem do tempo de serviço para fins de férias, décimo terceiro salário, adicional por tempo de serviço, licença especial, promoção, aposen-tadoria e disponibilidade.
+**§ 3º** - A inclusão dos servidores da antiga empresa no plano de cargos de que trata o Art. 8º desta lei, far-se-á mediante ato do Governador do Estado, ficando assegurada aos mesmos a continuidade da contagem do tempo de serviço para fins de férias, décimo terceiro salário, adicional por tempo de serviço, licença especial, promoção, aposentadoria e disponibilidade.
 
 **§ 4º** - Na hipótese de ocorrer diferença entre a retribuição salarial permanente, percebida pelo servidor a ser incluído no plano de cargos do INSTITUTO, e o vencimento básico fixado para o novo cargo mais as vantagens estatutárias de natureza permanente a que faça jus no novo regime, será garantida a sua percepção, a título de vantagem pessoal, a ser incorporada pelos reajustes futuros.
 

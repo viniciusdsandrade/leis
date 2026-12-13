@@ -19,11 +19,11 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 6.025
 
-Reconhe ce de Utilidad e Pública Estadua l a Fundação de Defesa dos Direitos Humanos MARGARIDA MARIA ALVES e dá outras provi- dências.
+Reconhe ce de Utilidad e Pública Estadua l a Fundação de Defesa dos Direitos Humanos MARGARIDA MARIA ALVES e dá outras providências.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Fica reconhe cida de Utilidad e Pública Es- tadual a Fundação de Defesa dos Direitos Humanos MARGARIDA MARIA AL VES, com sede e foro na cidade de João Pessoa.
+Art. lO - Fica reconhe cida de Utilidad e Pública Estadual a Fundação de Defesa dos Direitos Humanos MARGARIDA MARIA AL VES, com sede e foro na cidade de João Pessoa.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
 

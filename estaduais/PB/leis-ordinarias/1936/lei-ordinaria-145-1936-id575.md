@@ -15,8 +15,8 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N." 145 Autoriza o Govêrno do Estado a subvencionar escolas necturnas no: ovndicatos de empregados empre- gadores em sociedades beneficentes. A Assembléa Legislaliva do Estado decreta e eu saneciono a lei seguinte :
+LEI N." 145 Autoriza o Govêrno do Estado a subvencionar escolas necturnas no: ovndicatos de empregados empregadores em sociedades beneficentes. A Assembléa Legislaliva do Estado decreta e eu saneciono a lei seguinte :
 
-**Art. 1.°** — Fica o Govêrno do Estado autorizado a subvencionar es- colas nocturnas, que forem creadas nos Syndicatos de empregados e empre- gadores. legalmente reconhecidos e que se venham a reconhecer, bem como em socledades civis beneficentes, reconhecidas de utilidade publica. V Revogun-se as disposicões em contrar de dezembro de
+**Art. 1.°** — Fica o Govêrno do Estado autorizado a subvencionar escolas nocturnas, que forem creadas nos Syndicatos de empregados e empregadores. legalmente reconhecidos e que se venham a reconhecer, bem como em socledades civis beneficentes, reconhecidas de utilidade publica. V Revogun-se as disposicões em contrar de dezembro de
 
 **Art. 2.°** PALACIO DA REDEMPÇÃO, em João Pessôa, 29 1936. 48° da Proclameção da Republica. ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz Isidro Gomes da Silva

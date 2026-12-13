@@ -53,7 +53,7 @@ IX - a criaçãode polÊicasespecFicas de incentivoàs mulheres,de acordo com cr
 
 X - a instituiçãode auxíliosde permanência estudantilem fluxo contínuo, as estudantes em situação de vulnerabilidade socioeconârnica responsável direto por criança ou pessoa com deficiência.
 
-$ 1e A licença parental de que trata o inciso ll abrange a licença- maternidade que será de 180 (cento e oitenta) dias, bem como a lict:nça-paternidade que será de 120(cento e vinte) dias.
+$ 1e A licença parental de que trata o inciso ll abrange a licença-maternidade que será de 180 (cento e oitenta) dias, bem como a lict:nça-paternidade que será de 120(cento e vinte) dias.
 
 $ 2QA universidade deverá estabelecer e divulgar canais acessíveis aos estudantes para que possam solicitar e processar seus pedidos de licença parental de forma facilitada.
 

@@ -68,13 +68,13 @@ TriClip Steerable Guide Catheter
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0417171251
 
-TriClip G4 Delivery System
+TriClip™ G4 Delivery System
 
 25351.350261/2023-13 / 80146502392
 
 80260 - MATERIAL - Alteração de registro - Implementação imediata - Razão social da empresa estrangeira fabricante legal ou unidade fabril / 0417821255
 
-TriClip G4 Delivery System
+TriClip™ G4 Delivery System
 
 25351.350261/2023-13 / 80146502392
 
@@ -294,7 +294,7 @@ FAMÍLIA COLESTEROL MONO AUTOMAÇÃO LINHA DT
 
 Domo Salute Consultoria Regulatória Ltda / 26.263.959/0001-03
 
-RBfracture
+RBfracture™
 
 25351.330735/2024-91 / 81464750151
 

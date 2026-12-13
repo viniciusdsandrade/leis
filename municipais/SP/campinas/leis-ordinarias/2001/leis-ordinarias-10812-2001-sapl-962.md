@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/962"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2001/962/962_texto_integral.pdf"
 sha256_fonte: "6267695bc3e6b89afd30eee128b0be128be962e263502cd9ee2d4431c3ade9fd"
-sha256_texto: "29e617e378e6e955b64f4e023b29afa8c0d0e556010de2e7513972688c5e8d0e"
+sha256_texto: "41c834006e1e8e4aee387de259cce8a7c38585a7072db53ad23ae025129ba23d"
 baixado_em: "2026-10-22"
 ---
 
@@ -31,7 +31,7 @@ I - estimular órgãos envolvidos em iniciativas no combate à violência e no d
 
 II - propor aos órgãos públicos e particulares a adoção de medidas de caráter social de extensa repercussão que contribuam para uma melhor qualidade de vida e que visem a prevenir ou a sanar as causas ou situações, crônicas ou agudas, envolvendo grandes camadas da população e que favorecem o cometimento de transgressões da lei penal;
 
-III - prestar assessoria técnica e consultiva à Secretaria Municipal de Cooperação nos Assuntos de Segurança Pública, nas áreas sócio-educacional, jurídico-administrativa e econômico- financeira, auxiliando-a em suas relações com as entidades representativas da sociedade local.
+III - prestar assessoria técnica e consultiva à Secretaria Municipal de Cooperação nos Assuntos de Segurança Pública, nas áreas sócio-educacional, jurídico-administrativa e econômico-financeira, auxiliando-a em suas relações com as entidades representativas da sociedade local.
 
 **Art. 3º** - O Conselho Integrado de Segurança Pública de Campinas será composto pelos seguintes membros:
 

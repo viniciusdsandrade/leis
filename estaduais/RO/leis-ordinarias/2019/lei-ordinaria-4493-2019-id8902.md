@@ -51,8 +51,8 @@ CONCEDER 11.013.23.694.2051.2716 INCENTIVOS 4550 0640 1.260.900,00 FINANCEIROS
 
 TOTAL R$ 15.566.482,55
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/05/2019, às 18:34, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 29/05/2019, às 18:34, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6116198 e o código CRC 62DDFFA6.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6116198 e o código CRC 62DDFFA6.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.150222/2019-93 SEI nº 6116198

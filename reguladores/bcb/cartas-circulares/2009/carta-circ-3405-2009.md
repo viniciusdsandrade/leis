@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003405
 
-Divulga instruções para cre- denciamento no Sistema de Con- trole de Atividades Financei- ras (Siscoaf).
+Divulga instruções para credenciamento no Sistema de Controle de Atividades Financeiras (Siscoaf).
 
-Tendo em vista a implementação de providências necessárias para a migração dos sistemas informatizados de recepção das comunicações de que trata a Lei nº 9.613, de 3 de março de 1998, conforme Comuni- cados nº 18.222, de 25 de março de 2009 e nº 18.295, de 3 de abril de 2009, informamos que as instituições financeiras e as demais ins- tituições autorizadas a funcionar pelo Banco Central do Brasilde- vem baixar, a partir desta data, por meio do aplicativo PSTAW10, o documento CAFC - Credenciamenmto Inicial ao SISCOAF (S-COAF) destina- do à instituição que provê orientações sobre o credenciamento noSis- coaf, contendo a senha inicial para acesso ao sistema.
+Tendo em vista a implementação de providências necessárias para a migração dos sistemas informatizados de recepção das comunicações de que trata a Lei nº 9.613, de 3 de março de 1998, conforme Comunicados nº 18.222, de 25 de março de 2009 e nº 18.295, de 3 de abril de 2009, informamos que as instituições financeiras e as demais instituições autorizadas a funcionar pelo Banco Central do Brasilde- vem baixar, a partir desta data, por meio do aplicativo PSTAW10, o documento CAFC - Credenciamenmto Inicial ao SISCOAF (S-COAF) destinado à instituição que provê orientações sobre o credenciamento noSis- coaf, contendo a senha inicial para acesso ao sistema.
 
-2. Para baixar o arquivo por meio do aplicativo PSTAW10, os opera- dores deverão estar cadastrados no Sisbacen e credenciados nas tran- sações PSTA300 e SCAFCRED.
+2. Para baixar o arquivo por meio do aplicativo PSTAW10, os operadores deverão estar cadastrados no Sisbacen e credenciados nas transações PSTA300 e SCAFCRED.
 
-3. Eventuais dúvidas poderão ser esclarecidas no Conselho de Con- trole de Atividades Financeiras (Coaf), pelo endereço eletrônico duvidas.coaf@fazenda.gov.br, e no Banco Central do Brasil, pelo tele- fone (61) 3414-2156.
+3. Eventuais dúvidas poderão ser esclarecidas no Conselho de Controle de Atividades Financeiras (Coaf), pelo endereço eletrônico duvidas.coaf@fazenda.gov.br, e no Banco Central do Brasil, pelo telefone (61) 3414-2156.
 
 Brasília, 8 de julho de 2009.
 

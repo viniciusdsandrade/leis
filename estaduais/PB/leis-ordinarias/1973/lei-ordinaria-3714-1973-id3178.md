@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N° 3.714 , de 26 de de 19 73 junho Concede o título de cidadão be- nemérito ao Médico João Toscano Gonçal- ves de Medeiros.
+LEI N° 3.714 , de 26 de de 19 73 junho Concede o título de cidadão benemérito ao Médico João Toscano Gonçalves de Medeiros.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

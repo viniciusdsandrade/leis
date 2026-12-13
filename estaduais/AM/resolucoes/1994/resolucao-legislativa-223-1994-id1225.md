@@ -19,11 +19,11 @@ Ementa: TRANSFERE para o Teatro Amazonas a sede da Assembléia Legislativa para 
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a letra "f" do ítem I, do artigo 20, da Resolução Le-gislativa nº 181, de 15 de dezembro de 1991 - Regi-mento Interno - faz saber aos que a presente virem que promulga a seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece a letra "f" do ítem I, do artigo 20, da Resolução Legislativa nº 181, de 15 de dezembro de 1991 - Regimento Interno - faz saber aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - Fica transferida para o Teatro Ama-zonas a sede da Assembléia Legislativa, para a rea-lização, no dia 1º de janeiro de 1995, às 16:00 ho-ras, a Reunião Solene de posse do Governador e Vice-Governador eleitos.
+**Art. 1º** - Fica transferida para o Teatro Amazonas a sede da Assembléia Legislativa, para a realização, no dia 1º de janeiro de 1995, às 16:00 horas, a Reunião Solene de posse do Governador e Vice-Governador eleitos.
 
 **Art. 2º** - Esta Resolução Legislativa entrará em vigor na data de sua promulgação.
 

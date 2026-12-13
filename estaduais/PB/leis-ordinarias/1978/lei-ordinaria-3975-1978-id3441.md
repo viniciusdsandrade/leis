@@ -19,4 +19,4 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa João Pessoa
 
 LEI NO 3875, DE 19 de sargo DE 9898. Autoriza arter uno Escala do 1° areu e dá aertres prescionalas. O Presidento de Assoabiólo Paz sabes que o Podar Lazia Jativo de Catado doarato e premulga a enguinto Las: Ast. 99 - Plos e Podas Exseutivo Estadual autorizado a estar o Inatalar, no aldado de Dala de Traição, uma Essalo do 1° Oral, na Fasa do Las.
 
-**Art. 20** - Esta Las entrará en vigor no data de sua pu- blicação, revagadas ou disposições eu contrária. Pago de Assomblála Logielativia de Retada de Paralba, ou João Possos, 13 de narça de 1878.
+**Art. 20** - Esta Las entrará en vigor no data de sua publicação, revagadas ou disposições eu contrária. Pago de Assomblála Logielativia de Retada de Paralba, ou João Possos, 13 de narça de 1878.

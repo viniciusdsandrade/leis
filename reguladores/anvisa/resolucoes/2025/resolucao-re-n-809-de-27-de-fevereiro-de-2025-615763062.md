@@ -102,7 +102,7 @@ MARCAPASSO IMPLANTÁVEL COM TECNOLOGIA MRI SURESCAN - CÂMARA DUPLA
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 0005546257
 
-Monitor do paciente MyCareLink
+Monitor do paciente MyCareLink™
 
 25351.813311/2021-15 / 10349001274
 
@@ -180,7 +180,7 @@ BD Stem Cell Enumeration Kit
 
 80305 - IVD - Reenquadramento de Notificação para Registro de produto / 1130905241
 
-BD Multitest 6-color TBNK
+BD Multitest™ 6-color TBNK
 
 25351.135180/2020-42 / 10033430814
 
@@ -630,19 +630,19 @@ Agulhas para Acupuntura Uniqmed
 
 ST. JUDE MEDICAL BRASIL LTDA. / 00.986.846/0001-42
 
-Merlin 2 Patient Care System
+Merlin™ 2 Patient Care System
 
 25351.014179/2021-66 / 10332340479
 
 80218 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração técnica / 1777528241
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 0036548251
 
-Advisor VL, Sensor Enabled Circular Mapping Catheter
+Advisor™ VL, Sensor Enabled™ Circular Mapping Catheter
 
 25351.067543/2020-18 / 10332340457
 
@@ -678,19 +678,19 @@ CDI Unicameral com Telemetria BLE
 
 80221 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de partes e acessórios / 1777687241
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 
 80216 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão da indicação e finalidade de uso, tipo de operador ou paciente ou ambiente de utilização / 1777627249
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 
 80220 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de local de fabricação (unidade fabril) / 1777660246
 
-Quadra Allure MRI
+Quadra Allure™ MRI
 
 25351.383609/2017-28 / 10332340420
 
@@ -722,19 +722,19 @@ GOIVAS STRAUMED
 
 STRYKER DO BRASIL LTDA / 02.966.317/0001-02
 
-ORTHOLOC 3DI - SISTEMA HALLUX
+ORTHOLOC™ 3DI - SISTEMA HALLUX
 
 25351.418988/2021-43 / 80005430637
 
 80164 - MATERIAL ORTOPEDIA- Revalidação de registro de sistema de material implantável em ortopedia / 1323692240
 
-ORTHOLOC 3DI - SISTEMA ANKLE FUSION
+ORTHOLOC™ 3DI - SISTEMA ANKLE FUSION
 
 25351.419187/2021-03 / 80005430643
 
 80164 - MATERIAL ORTOPEDIA- Revalidação de registro de sistema de material implantável em ortopedia / 1483771245
 
-ORTHOLOC 3DI - SISTEMA MIDFOOT / FLATFOOT
+ORTHOLOC™ 3DI - SISTEMA MIDFOOT / FLATFOOT
 
 25351.419211/2021-04 / 80005430644
 
@@ -774,7 +774,7 @@ HASTE SEM CIMENTO EM TITANIO
 
 VR MEDICAL IMPORTADORA E DISTRIBUIDORA DE PRODUTOS MÉDICOS LTDA / 04.718.143/0001-94
 
-INNO-LIA HIV I/II Score &lt;20T,CE> (80540)
+INNO-LIA™ HIV I/II Score &lt;20T,CE> (80540)
 
 25351.631205/2020-34 / 80102512522
 

@@ -11,25 +11,25 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.maracanau.ce.leg.br/norma/256"
 fonte_texto: "https://sapl.maracanau.ce.leg.br/media/sapl/public/normajuridica/2021/256/lei_organica_municipal_000_2021_0000001.pdf"
 sha256_fonte: "909e26ceba562d5c3d392eb13d312aefce77a06864737e080a8501fe8fe4922e"
-sha256_texto: "ab9a6a82798f1eccfbd426b47bf4116283ed2239c684e6e43670062649ac1833"
+sha256_texto: "7460103b92e0d65958f2965f99c8480d62d21b9f848bb2743a8f10d0bed3d2a3"
 baixado_em: "2026-10-15"
 ---
 
 # Lei Orgânica nº 1, de 01 de janeiro de 2021
 
- ÍNDICE
+• ÍNDICE
 
- TÍTULO I - DECLARAÇÃO DE PRINCÍPIOS - DOS PRINCÍPIOS FUNDAMENTAIS.
+• TÍTULO I - DECLARAÇÃO DE PRINCÍPIOS - DOS PRINCÍPIOS FUNDAMENTAIS.
 
- TÍTULO II - DO PODER MUNICIPAL E DE SUA ORGANIZAÇÃO SUPERIOR.  CAPÍTULO I - DISPOSIÇÕES GERAIS.  CAPÍTULO II - DO PODER LEGISLATIVO.  Seção I - Da Câmara Municipal.  Subseção I - Disposições Gerais;  Subseção II - Dos Vereadores;  Subseção III - Da Mesa da Câmara;  Subseção IV - Das Comissões;  Subseção V - Das Sessões Ordinárias;  Subseção VI - Da Sessão Extraordinária.  Seção II - Do Processo Legislativo.  Subseção I - Disposições Gerais;  Subseção II - Das Emendas à Lei Orgânica;  Subseção III - Das Leis.  CAPÍTULO III - DO PODER EXECUTIVO.  Seção I - Do Prefeito e do Vice-Prefeito.  Subseção I - Disposições Gerais;  Subseção II - Da Responsabilidade do Prefeito;  Subseção III - Das Atribuições.  Seção II - Dos Secretários Municipais.  Seção III - Da Procuradoria Geral do Município.  CAPÍTULO IV - DA PARTICIPAÇÃO POPULAR.  Seção I - Disposições Gerais.  Seção II - Das Iniciativas no Governo.  Seção III - Da Fiscalização e Cobrança de Responsabilidades.
+• TÍTULO II - DO PODER MUNICIPAL E DE SUA ORGANIZAÇÃO SUPERIOR. • CAPÍTULO I - DISPOSIÇÕES GERAIS. • CAPÍTULO II - DO PODER LEGISLATIVO. • Seção I - Da Câmara Municipal. • Subseção I - Disposições Gerais; • Subseção II - Dos Vereadores; • Subseção III - Da Mesa da Câmara; • Subseção IV - Das Comissões; • Subseção V - Das Sessões Ordinárias; • Subseção VI - Da Sessão Extraordinária. • Seção II - Do Processo Legislativo. • Subseção I - Disposições Gerais; • Subseção II - Das Emendas à Lei Orgânica; • Subseção III - Das Leis. • CAPÍTULO III - DO PODER EXECUTIVO. • Seção I - Do Prefeito e do Vice-Prefeito. • Subseção I - Disposições Gerais; • Subseção II - Da Responsabilidade do Prefeito; • Subseção III - Das Atribuições. • Seção II - Dos Secretários Municipais. • Seção III - Da Procuradoria Geral do Município. • CAPÍTULO IV - DA PARTICIPAÇÃO POPULAR. • Seção I - Disposições Gerais. • Seção II - Das Iniciativas no Governo. • Seção III - Da Fiscalização e Cobrança de Responsabilidades.
 
- TÍTULO III - DOS MEIOS PARA O EXERCÍCIO DO PODER.  CAPÍTULO I - DAS RECEITAS NÃO TRIBUTÁRIAS.  CAPÍTULO II - DOS TRIBUTOS MUNICIPAIS.  CAPÍTULO III - DA PARTICIPAÇÃO DO MUNICÍPIO NOUTRAS RECEITAS  CAPÍTULO IV - DA UNIDADE FISCAL, DAS TARIFAS E EMOLUMENTOS, E DAS PENALIDADES PECUNIÁRIAS.  CAPÍTULO V - DOS RECURSOS E BENEFÍCIOS INDIRETOS AOS MUNICÍPIOS DO NORDESTE.  CAPÍTULO VI - DAS INDENIZAÇÕES.  CAPÍTULO VII - DA ORGANIZAÇÃO ADMINISTRATIVA.  Seção I - Disposições Gerais.  Seção II - Da Estrutura Organizacional.
+• TÍTULO III - DOS MEIOS PARA O EXERCÍCIO DO PODER. • CAPÍTULO I - DAS RECEITAS NÃO TRIBUTÁRIAS. • CAPÍTULO II - DOS TRIBUTOS MUNICIPAIS. • CAPÍTULO III - DA PARTICIPAÇÃO DO MUNICÍPIO NOUTRAS RECEITAS • CAPÍTULO IV - DA UNIDADE FISCAL, DAS TARIFAS E EMOLUMENTOS, E DAS PENALIDADES PECUNIÁRIAS. • CAPÍTULO V - DOS RECURSOS E BENEFÍCIOS INDIRETOS AOS MUNICÍPIOS DO NORDESTE. • CAPÍTULO VI - DAS INDENIZAÇÕES. • CAPÍTULO VII - DA ORGANIZAÇÃO ADMINISTRATIVA. • Seção I - Disposições Gerais. • Seção II - Da Estrutura Organizacional.
 
- Seção III - Da Administração Direta e Indireta.  Seção IV - Da Administração de Pessoal.  Subseção I - Disposições Gerais;  Subseção II - Dos Servidores Públicos Municipais.  Seção V - Da Administração de Material.  Seção VI - Da Administração Patrimonial e dos Bens Públicos.  Seção VII - Da Administração Financeira.  Seção VIII - Da Administração de Informações.  Subseção I - Disposições Gerais;  Subseção II - Dos Atos Municipais.  CAPÍTULO VIII - DO PLANEJAMENTO E DO ORÇAMENTO.  Seção I - Disposições Gerais.  Seção II - Do Plano Diretor de Desenvolvimento Integrado.  Seção III - Do Orçamento.  Subseção I - Disposições Gerais;  Subseção II - Da Votação do Orçamento e Leis de Despesas.  CAPÍTULO IX - DA DEFINIÇÃO, DO USO E APLICAÇÃO, DA ATUALIZAÇÃO DOS MEIOS.
+• Seção III - Da Administração Direta e Indireta. • Seção IV - Da Administração de Pessoal. • Subseção I - Disposições Gerais; • Subseção II - Dos Servidores Públicos Municipais. • Seção V - Da Administração de Material. • Seção VI - Da Administração Patrimonial e dos Bens Públicos. • Seção VII - Da Administração Financeira. • Seção VIII - Da Administração de Informações. • Subseção I - Disposições Gerais; • Subseção II - Dos Atos Municipais. • CAPÍTULO VIII - DO PLANEJAMENTO E DO ORÇAMENTO. • Seção I - Disposições Gerais. • Seção II - Do Plano Diretor de Desenvolvimento Integrado. • Seção III - Do Orçamento. • Subseção I - Disposições Gerais; • Subseção II - Da Votação do Orçamento e Leis de Despesas. • CAPÍTULO IX - DA DEFINIÇÃO, DO USO E APLICAÇÃO, DA ATUALIZAÇÃO DOS MEIOS.
 
- TÍTULO IV - DAS FUNÇÕES EXECUTIVAS DO GOVERNO MUNICIPAL  CAPÍTULO I - DAS POLÍTICAS DE DESENVOLVIMENTO MUNICIPAL E PRESERVAÇÃO AMBIENTAL.  Seção I - Dos Serviços Municipais e Políticas Públicas.  Seção II - Da Preservação Ambiental e Patrimônio Cultural.  CAPÍTULO II - DOS DIREITOS SOCIAIS E COLETIVOS, E DA AÇÃO SOCIAL.  Seção I - Disposições Gerais.  Seção II - Da Ação Social.  Subseção I - Da Educação Social;  Subseção II - Do Apoio aos Grupos Produtivos;  Subseção III – Da Assistência Devida ao Cidadão e à Família.  CAPÍTULO III - DA JUSTIÇA E DA SEGURANÇA.  CAPÍTULO IV - DO DESENVOLVIMENTO ECONÔMICO E SOCIAL.  CAPÍTULO V - DA EDUCAÇÃO, DA CULTURA E DO LAZER.  Seção I - Disposições Gerais.  Seção II - Da Educação.  Seção III - Da Cultura, dos Desportos e do Lazer.  CAPÍTULO VI - DA SAÚDE.  Seção I - Disposições Gerais.  Seção II - Da Saúde Pública.  CAPÍTULO VII - DOS TRANSPORTES E DAS COMUNICAÇÕES VIÁRIAS.  Seção I - Disposições Gerais.  Seção II – Do Transporte Coletivo.
+• TÍTULO IV - DAS FUNÇÕES EXECUTIVAS DO GOVERNO MUNICIPAL • CAPÍTULO I - DAS POLÍTICAS DE DESENVOLVIMENTO MUNICIPAL E PRESERVAÇÃO AMBIENTAL. • Seção I - Dos Serviços Municipais e Políticas Públicas. • Seção II - Da Preservação Ambiental e Patrimônio Cultural. • CAPÍTULO II - DOS DIREITOS SOCIAIS E COLETIVOS, E DA AÇÃO SOCIAL. • Seção I - Disposições Gerais. • Seção II - Da Ação Social. • Subseção I - Da Educação Social; • Subseção II - Do Apoio aos Grupos Produtivos; • Subseção III – Da Assistência Devida ao Cidadão e à Família. • CAPÍTULO III - DA JUSTIÇA E DA SEGURANÇA. • CAPÍTULO IV - DO DESENVOLVIMENTO ECONÔMICO E SOCIAL. • CAPÍTULO V - DA EDUCAÇÃO, DA CULTURA E DO LAZER. • Seção I - Disposições Gerais. • Seção II - Da Educação. • Seção III - Da Cultura, dos Desportos e do Lazer. • CAPÍTULO VI - DA SAÚDE. • Seção I - Disposições Gerais. • Seção II - Da Saúde Pública. • CAPÍTULO VII - DOS TRANSPORTES E DAS COMUNICAÇÕES VIÁRIAS. • Seção I - Disposições Gerais. • Seção II – Do Transporte Coletivo.
 
- TÍTULO V - DAS DISPOSIÇÕES GERAIS  Atos das Disposições Transitórias.  Constituintes Municipais.
+• TÍTULO V - DAS DISPOSIÇÕES GERAIS • Atos das Disposições Transitórias. • Constituintes Municipais.
 
 PREÂMBULO
 
@@ -439,7 +439,7 @@ I - determinar as diligências que reputarem necessárias;
 
 II - requerer a convocação de Secretário Municipal ou assemelhado;
 
-III - tomar o depoimento de quaisquer autoridade, intimar testemunhas e inquiri- las sob compromisso; e
+III - tomar o depoimento de quaisquer autoridade, intimar testemunhas e inquiri-las sob compromisso; e
 
 IV - proceder à verificação contábil em livros, papéis e documentos dos órgãos da Administração Direta ou Indireta. (NR)
 
@@ -619,7 +619,7 @@ Disposições Gerais
 
 **Parágrafo único.** O Presidente da Câmara não pode eximir-se da responsabilidade à qual foi cometido e, caso se negue a cumprir o disposto no “caput” deste artigo será imediatamente destituído do cargo, quando se procederá, também em caráter de urgência, a nova eleição de Presidente da Câmara que automaticamente assumirá a Direção do Executivo municipal.
 
-**Art. 50.** Quando ocorrer a vacância dos cargos de Prefeito e Vice-Prefeito, far- se-á eleição dentro de 60 (sessenta)dias depois de aberta a última vaga salvo quando faltarem menos de 12 (doze) meses para o término do mandato, hipótese em que assumirá a chefia do Poder Executivo, o Presidente da Câmara Municipal ou no caso de impedimento deste, aquela que a Câmara eleger dentre os seus membros.
+**Art. 50.** Quando ocorrer a vacância dos cargos de Prefeito e Vice-Prefeito, far-se-á eleição dentro de 60 (sessenta)dias depois de aberta a última vaga salvo quando faltarem menos de 12 (doze) meses para o término do mandato, hipótese em que assumirá a chefia do Poder Executivo, o Presidente da Câmara Municipal ou no caso de impedimento deste, aquela que a Câmara eleger dentre os seus membros.
 
 Parágrafo Único. Em qualquer dos casos, os eleitos deverão completar o período de seus antecessores.
 
@@ -987,7 +987,7 @@ DOS RECURSOS E BENEFÍCIOS INDIRETOS AOS MUNICÍPIOS DO NORDESTE
 
 **Art. 90.** Compete ao Governo Municipal, aqui entendido Executivo e Legislativo, o empenho obrigatório de per si e/ou conjuntamente com outros Municípios, de acompanhar a exigir os benefícios Constitucionais a que tem direito o Município e a Região, mesmo quando indiretamente através:
 
-I - do Fundo Especial de Desenvolvimento: 3% da arrecadação do IR e do IPI para aplicações em programas de financiamento ao setor produtivo das Regiões norte, Centro-Oeste e Nordeste (art.159, I-C/CF). Promulgada lei estabelecendo a aplicação dos recursos: 0,6% na Região Norte através de BASA; 0,6% na Região Centro-Oeste e 1,8% na Região nordeste através do BNB (Art. 34 §10, I, II, III, DT/CF) ou seja, o Nordeste fica com 60% deste fundo, cabendo a metade do financiamento ao semi- árido;
+I - do Fundo Especial de Desenvolvimento: 3% da arrecadação do IR e do IPI para aplicações em programas de financiamento ao setor produtivo das Regiões norte, Centro-Oeste e Nordeste (art.159, I-C/CF). Promulgada lei estabelecendo a aplicação dos recursos: 0,6% na Região Norte através de BASA; 0,6% na Região Centro-Oeste e 1,8% na Região nordeste através do BNB (Art. 34 §10, I, II, III, DT/CF) ou seja, o Nordeste fica com 60% deste fundo, cabendo a metade do financiamento ao semi-árido;
 
 II - da Regionalização Orçamentária; o orçamento fiscal referentes aos Poderes da União, e o orçamento de investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto (art. 165, §5º II da CF) compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades inter-regionais segundo critério populacional (art. 165, §7º/CF) desde que o Nordeste vinha participando dos orçamentos da União em 12%, quando em população representa 32% do País, devendo, por isso, também participar 32% no total desses orçamentos agora realmente regionalizados, representando mais recursos para o Nordeste e para o Município.
 
@@ -1333,7 +1333,7 @@ Disposições Gerais
 
 **§ 6º** Verificada a violação ao disposto neste artigo, caberá à Câmara Municipal, por maioria absoluta, determinar a suspensão imediata da propaganda e publicidade.
 
-**§ 7º** O não cumprimento do disposto neste artigo implicará em infração político- administrativa, sem prejuízo da suspensão da publicidade e da instauração imediata de procedimento administrativo para sua apuração.
+**§ 7º** O não cumprimento do disposto neste artigo implicará em infração político-administrativa, sem prejuízo da suspensão da publicidade e da instauração imediata de procedimento administrativo para sua apuração.
 
 ###### Subseção II
 
@@ -1587,7 +1587,7 @@ DA DEFINIÇÃO, DO USO E APLICAÇÃO, DA ATUALIZAÇÃO DOS MEIOS
 
 **§ 1º** Os meios, quando se tratarem de recursos tributários deverão estar de acordo com a capacidade contributiva do sujeito passivo podendo o Município, inclusive conceder isenções, observado o disposto no art.
 
-**§ 2º** Qualquer benefício fiscal ou isenção de tributos somente deve ocorrer em caso estritamente justificável, e desde que não comprometa a capacidade econômico- financeira do Município para a realização de suas necessidades básicas priorizadas pelo Coletivo Social.
+**§ 2º** Qualquer benefício fiscal ou isenção de tributos somente deve ocorrer em caso estritamente justificável, e desde que não comprometa a capacidade econômico-financeira do Município para a realização de suas necessidades básicas priorizadas pelo Coletivo Social.
 
 **Art. 158.** a atualização permanente dos meios para o exercício do poder, explicitados no artigo anterior, é obrigação indeclinável do Executivo e do Legislativo Municipais, ocorrendo infração político-administrativa pela omissão no trato da matéria que implique prejuízos para o Município.
 
@@ -2073,9 +2073,9 @@ IV - Programas especiais para divertimentos e recreação de pessoas idosas.
 
 **Art. 244.** Cabe ao Poder Público oferecer estímulo e apoio financeiro às atividades culturais e artísticas (com maior ênfase às manifestações populares e regionais), com políticas determinadas a partir de consultas amplas a segmentos representativos da comunidade.
 
-**Art. 245.** Cabe ao Poder Público garantir espaços institucionais (pré- determinados em diferentes zonas do Município) para instalação de Parques de diversão e Circos, principalmente em defesa destes últimos como tradicional expressão de cultura, de arte e de lazer.
+**Art. 245.** Cabe ao Poder Público garantir espaços institucionais (pré-determinados em diferentes zonas do Município) para instalação de Parques de diversão e Circos, principalmente em defesa destes últimos como tradicional expressão de cultura, de arte e de lazer.
 
-**§ 1º** Os espaços referidos no “caput” deste artigo deverão contar com infra- estrutura mínima e condições seguras de instalações, inclusive com a oferta, a custos compatíveis, de água e energia elétrica.
+**§ 1º** Os espaços referidos no “caput” deste artigo deverão contar com infra-estrutura mínima e condições seguras de instalações, inclusive com a oferta, a custos compatíveis, de água e energia elétrica.
 
 **§ 2º** Terrenos privados, porventura cedidos em caráter permanente e de forma gratuita às atividades referidas no “caput” deste artigo, serão dispensados, anualmente, do Imposto Predial e Territorial Urbano.
 
@@ -2469,35 +2469,35 @@ título quando se submeterem a concursos para fins de efetivação, na forma da 
 
 CONSTITUINTES MUNICIPAIS
 
- Presidente da Mesa Diretora
+• Presidente da Mesa Diretora
 
 Carlos Francisco Ribeiro (PSDB)
 
- Vice-Presidente
+• Vice-Presidente
 
 José Wellington Rodrigues (PSDB)
 
- 1º Secretário
+• 1º Secretário
 
 Nancy Barbosa Vale Avelar Motta (PSDB)
 
- 2º Secretário
+• 2º Secretário
 
 José Maria Alves (PSC)
 
- Presidente da Comissão de Sondagens e Propostas
+• Presidente da Comissão de Sondagens e Propostas
 
 Jorge Antônio Costa Lima (PSDB)
 
- Presidente da Comissão de Sistematização
+• Presidente da Comissão de Sistematização
 
 Francisco Bento de Sousa Neto (PSDB)
 
- Relator da Comissão de Sondagens e Propostas
+• Relator da Comissão de Sondagens e Propostas
 
 Gerson Benedicto Rhein (PMDB)
 
- Relator da Comissão de Sistematização
+• Relator da Comissão de Sistematização
 
 Antônio Sérgio Gomes Beviláqua (PSDB)
 

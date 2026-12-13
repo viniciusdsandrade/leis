@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.trindade.pe.leg.br/norma/1033"
 fonte_texto: "https://sapl.trindade.pe.leg.br/media/sapl/public/normajuridica/1990/1033/lei_organica_trindade-peinicial_1.pdf"
 sha256_fonte: "4bfb9be8284cfaa47ef0c680d7ddd56d8bd05395ac72e57147fc3238779ffed9"
-sha256_texto: "998bb81eedfbde79a908ac335d251dfe4c1917dc65e6fb87dc01b03852f2ae24"
+sha256_texto: "8ac8f7bf3ce19c6fa0be3578fa729a20d9be93a1f6aa7828b8ce679437d68d51"
 baixado_em: "2026-10-15"
 ---
 
@@ -289,7 +289,7 @@ XIV – representar ao Ministério Público, por 2/3(dois terços) de seus 120(c
 
 XV – aprovar, previamente, a alienação ou concessão de imóveis municipais; CAPÍTULO IV
 
-XVI – prorrogar suas reuniões, suspendê-las ou adiá-las, nos termos regi- mentais. DO PROCESSO LEGISLATIVO
+XVI – prorrogar suas reuniões, suspendê-las ou adiá-las, nos termos regimentais. DO PROCESSO LEGISLATIVO
 
 **Art. 33** – É defeso ao Vereador:
 
@@ -371,7 +371,7 @@ a) a autorização para operações de créditos suplementares e operações por
 
 b) a aplicação do saldo e o modo de cobrir “deficit”.
 
-**§ 3º** O orçamento anual devidir-se-á em corrente e de capital e DA FISCALIZAÇÃO FINANCEIRA E ORÇAMENTÁRIA compreenderá obrigatoriamente as despesas relativas aos Poderes, órgãos e fun- dos, tanto da administração direta quanto da indireta somente as entidades que Art. 55 – A fiscalização financeira e orçamentária do Município é exercida não recebem subvenções ou transferências à conta do Orçamento do Município. mediante controle externo da Câmara Municipal e pelos sistemas de controle inter
+**§ 3º** O orçamento anual devidir-se-á em corrente e de capital e DA FISCALIZAÇÃO FINANCEIRA E ORÇAMENTÁRIA compreenderá obrigatoriamente as despesas relativas aos Poderes, órgãos e fundos, tanto da administração direta quanto da indireta somente as entidades que Art. 55 – A fiscalização financeira e orçamentária do Município é exercida não recebem subvenções ou transferências à conta do Orçamento do Município. mediante controle externo da Câmara Municipal e pelos sistemas de controle inter
 
 **§ 4º** As despesas de capital obedecerão, ainda o Orçamento Plurianual de no do Executivo Municipal, e tudo o mais que estiver explicitado no artigo 86 da investimentos, na forma prevista em Lei. Constituição do Estado.
 
@@ -601,7 +601,7 @@ I – 11(onze) Vereadores, nos Município de mais de 15.000 (quinze mil) Thayse 
 
 I – o disposto no art. 1º da Emenda Constitucional nº 58, de 23 de setembro de Art. 21........................................................................................................ 2009, a partir do processo eleitoral de 2008. § 5º - A eleição da Mesa da Câmara, para o segundo biênio, far-se-á no dia 01 de janeiro do terceiro ano de cada legislatura, considerando-se automaticamente MESA DA CÂMARA MUNICIPAL DE TRINDADE-PE., Estado de empossados os eleitos. Pernambuco, em 25 de junho de 2012. Ubirajara Araripe Andrade, Presidente - Luciana Andrade Pereira, 1ª Secretária - Raimundo EMENDA Nº 05/2016, DE 08 DE NOVEMBRO DE 2016. Domingos do Nascimento, 2º Secretário
 
-EMENDA MODIFICATIVA AO ARTIGO 22, DA LEI ORGÂNICA MUNICIPAL Redação Anterior DE TRINDADE- PE. Art. Altera a redação do artigo 22 da Lei Orgânica Municipal. 13.................................................................................................. A Mesa da Câmara Municipal de Trindade, Estado de Pernambuco, nos termos dos artigos 31 e 37 da Lei Orgânica Municipal, Resolve:
+EMENDA MODIFICATIVA AO ARTIGO 22, DA LEI ORGÂNICA MUNICIPAL Redação Anterior DE TRINDADE-PE. Art. Altera a redação do artigo 22 da Lei Orgânica Municipal. 13.................................................................................................. A Mesa da Câmara Municipal de Trindade, Estado de Pernambuco, nos termos dos artigos 31 e 37 da Lei Orgânica Municipal, Resolve:
 
 I – Para os primeiros 20.000(vinte mil) habitantes, o número de
 
@@ -623,7 +623,7 @@ I – 13(treze) Vereadores, nos municípios de mais de 30.000(trinta mil) habita
 
 EMENDA Nº 06/2017, DE 25 DE SETEMBRO DE 2017. II – Ficam acrescidas 02(duas) vagas de Vereadores, totalizando o número de 13(treze) vagas a serem preenchidas no próximo pleito eleitoral.
 
-EMENDA MODIFICATIVA AO ARTIGO 22, DA LEI Art. 2º - Esta Emenda à Lei Orgânica Municipal de Trindade-PE., entra em ORGÂNICA MUNICIPAL DE TRINDADE- PE. vigor na data de sua publicação.
+EMENDA MODIFICATIVA AO ARTIGO 22, DA LEI Art. 2º - Esta Emenda à Lei Orgânica Municipal de Trindade-PE., entra em ORGÂNICA MUNICIPAL DE TRINDADE-PE. vigor na data de sua publicação.
 
 A Câmara Municipal de Trindade, Estado de Pernambuco, nos termos dos MESA DA CÂMARA MUNICIPAL DE TRINDADE-PE., em 26 de artigos 31 e 37 da Lei Orgânica Municipal, Resolve: junho de 2018. Ubirajara Araripe Andrade, Presidente - Francisco de Assis
 
@@ -723,7 +723,7 @@ II - nas demais hipóteses previstas na legislação municipal. Pernambuco, e d�
 
 da Constituição Federal quando se tratar da única fonte de renda formal auferida § 2º - A lei disporá sobre a aposentadoria em cargos ou empregos pelo dependente. temporários.
 
-**§ 4º** - Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis § 3º - O tempo se Serviço Público Federal, Estadual ou Municipal será na forma da Constituição Federal, é vedada a percepção de mais de uma computado integralmente para os efeitos de aposentadoria e disponibilidade. aposentadoria à conta de Regime Próprio de Previdência Social, aplicando- se § 4º - Os proventos da aposentadoria serão revistos, na mesma proporção e outras vedações, regras e condições para a acumulação de benefícios na mesma data, sempre que modificar a remuneração dos servidores em atividade, previdenciários estabelecidas no Regime Geral de Previdência Social. sendo também estendidos aos inativos quaisquer benefícios ou vantagens
+**§ 4º** - Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis § 3º - O tempo se Serviço Público Federal, Estadual ou Municipal será na forma da Constituição Federal, é vedada a percepção de mais de uma computado integralmente para os efeitos de aposentadoria e disponibilidade. aposentadoria à conta de Regime Próprio de Previdência Social, aplicando-se § 4º - Os proventos da aposentadoria serão revistos, na mesma proporção e outras vedações, regras e condições para a acumulação de benefícios na mesma data, sempre que modificar a remuneração dos servidores em atividade, previdenciários estabelecidas no Regime Geral de Previdência Social. sendo também estendidos aos inativos quaisquer benefícios ou vantagens
 
 **§ 5º** - Para o cálculo dos proventos de aposentadoria do Regime de posteriormente concedidos aos servidores em atividade, inclusive quando Previdência do Município de Trindade, será utilizada a média aritmética simples decorrente da transformação ou reclassificação do cargo ou função em que se deu dos salários de contribuição, subsídios, salários e das remunerações adotados a aposentadoria, na forma da lei. como base para contribuições a Regime Próprio de Previdência Social e ao Regime Geral de Previdência Social, ou como base para contribuições decorrentes das atividades militares de que tratam os arts. 42 e 142 da Constituição Federal, atualizados monetariamente, correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994 ou desde o início da contribuição, se posterior àquela competência. FRANCISCO DE ASSIS PEREIRA FREIRE
 

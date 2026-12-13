@@ -685,7 +685,7 @@ parágrafo único
 
 **§ 1º.** Se a Câmara não estiver instalada ou se deixar de reunir para dar posse, o Prefeito e o Vice-prefeito tomarão posse, dentro de quinze dias da data fixada para esta, perante o Juiz de Direito da Comarca ou seu substituto legal.
 
-**§ 2º.** Se, decorridos quinze dias da data fixada para a posse, o Prefeito ou o Vice- prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago pela Câmara Municipal.
+**§ 2º.** Se, decorridos quinze dias da data fixada para a posse, o Prefeito ou o Vice-prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago pela Câmara Municipal.
 
 **Art. 78.** O Prefeito será substituído, no caso de ausência do Município ou de impedimento, e sucedido, no de vaga, pelo Vice-Prefeito.
 
@@ -721,7 +721,7 @@ VII - o cumprimento das leis e das decisões judiciais.
 
 #### Capítulo V DA CRIAÇÃO DE MUNICÍPIOS
 
-**Art. 83.** A criação, a incorporação, a fusão e o desmembramento de Municípios far- se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. ▪ caput do art. 83 com redação determinada pela Emenda Constitucional nº 15/99
+**Art. 83.** A criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, dentro do período determinado por lei complementar federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. ▪ caput do art. 83 com redação determinada pela Emenda Constitucional nº 15/99
 
 **§ 1º.** É vedada a criação de Município inviabilizando economicamente o Município de origem.
 
@@ -1555,7 +1555,7 @@ VI – O Procurador Geral de Justiça; ▪ Inciso VI com redação determinada p
 
 VII - quatro cidadãos brasileiros, com mais de vinte e um anos de idade, pertencentes a entidades representativas da comunidade paraense, sendo dois nomeados pelo Governador e dois eleitos pela Assembleia Legislativa, todos com mandato de dois anos, vedada a recondução.
 
-**§ 1º.** Compete ao Conselho do Estado, se o Governador achar conveniente convocá- lo, pronunciar-se sobre:
+**§ 1º.** Compete ao Conselho do Estado, se o Governador achar conveniente convocá-lo, pronunciar-se sobre:
 
 I - intervenção do Estado nos Municípios;
 
@@ -2355,7 +2355,7 @@ d) livros, jornais, periódicos e o papel destinado à sua impressão.
 
 **Art. 221.** É vedado ao Estado:
 
-I - instituir tributo que não seja uniforme em todo o território estadual ou que implique distinção ou preferência em relação a Municípios em detrimento de outro, admitida a instituição de Fundos Compensatórios, Programas Especiais e a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio- econômico entre as diferentes regiões;
+I - instituir tributo que não seja uniforme em todo o território estadual ou que implique distinção ou preferência em relação a Municípios em detrimento de outro, admitida a instituição de Fundos Compensatórios, Programas Especiais e a concessão de incentivos fiscais destinados a promover o equilíbrio do desenvolvimento sócio-econômico entre as diferentes regiões;
 
 II - tributar, com adicional de sua competência, a renda das obrigações da dívida pública dos Municípios;
 
@@ -2381,7 +2381,7 @@ II – (REVOGADO) ▪ Inciso revogado pela Emenda Constitucional nº 15/99
 
 **§ 3º.** As alíquotas do imposto de que trata o inciso I, a , deste artigo, não excederão os limites estabelecidos pelo Senado Federal.
 
-**§ 4º.** O imposto de que trata o inciso I, b, deste artigo, será não-cumulativo, admitido sua seletividade em função da essencialidade das mercadorias e dos serviços, compensando-se o que for devido, em cada operação relativa à circulação de mercadorias ou prestação de serviços, com o montante cobrado nas operações anteriores realizadas neste Estado, noutro, ou no Distrito Federal. A isenção ou não- incidência, salvo determinação em contrário da legislação, não implicará crédito de imposto para compensação daquele devido nas operações ou prestações seguintes e acarretará a anulação do crédito do imposto relativo às operações anteriores.
+**§ 4º.** O imposto de que trata o inciso I, b, deste artigo, será não-cumulativo, admitido sua seletividade em função da essencialidade das mercadorias e dos serviços, compensando-se o que for devido, em cada operação relativa à circulação de mercadorias ou prestação de serviços, com o montante cobrado nas operações anteriores realizadas neste Estado, noutro, ou no Distrito Federal. A isenção ou não-incidência, salvo determinação em contrário da legislação, não implicará crédito de imposto para compensação daquele devido nas operações ou prestações seguintes e acarretará a anulação do crédito do imposto relativo às operações anteriores.
 
 **§ 5º.** As alíquotas aplicáveis às operações e prestações interestaduais e de exportação do imposto de que trata o inciso I, b, deste artigo, serão as fixadas em resolução do Senado Federal, na forma do art. 155, § 2º, IV, da Constituição Federal.
 
@@ -2931,7 +2931,7 @@ VIII – obrigatoriedade de adaptação nos transportes coletivos para garantia 
 
 **§ 4°.** O órgão planejador, concedente ou fiscalizador do transporte terá um conselho, composto paritariamente por representantes do Poder Executivo e representantes da sociedade civil, usuários e operadores, nos termos da lei, que estabelecerá a composição, competência e atribuições do conselho. ▪ § 4º com redação determinada pela Emenda Constitucional nº 15/99
 
-**Art. 250.** O Estado e os Municípios terão como prioritária a instalação de infra- estrutura adequada para embarque e desembarque de passageiros e de produtos de primeiras necessidades transportados por vias terrestres ou aquáticas.
+**Art. 250.** O Estado e os Municípios terão como prioritária a instalação de infra-estrutura adequada para embarque e desembarque de passageiros e de produtos de primeiras necessidades transportados por vias terrestres ou aquáticas.
 
 **Art. 251.** Os Municípios exercerão poder de polícia sobre o tráfego em suas vias urbanas e rodovias, cabendo-lhes a arrecadação das multas decorrentes desse exercício.
 
@@ -2943,7 +2943,7 @@ VIII – obrigatoriedade de adaptação nos transportes coletivos para garantia 
 
 **Art. 253.** É assegurada a participação popular em todas as decisões relacionadas ao meio ambiente e o direito à informação sobre essa matéria, na forma da lei.
 
-**Art. 254.** O Poder Público Estadual realizará o zoneamento ecológico-econômico do Estado, de modo a compatibilizar o desenvolvimento com a preservação e a conservação do meio ambiente, bem como promoverá o levantamento e o monitoramento periódico da área geográfica estadual, de acordo com as tendências e desenvolvimento científico e tecnológico, de modo que o zoneamento ecológico- econômico esteja sempre atualizado, garantindo a conservação das amostras representativas dos ecossistemas.
+**Art. 254.** O Poder Público Estadual realizará o zoneamento ecológico-econômico do Estado, de modo a compatibilizar o desenvolvimento com a preservação e a conservação do meio ambiente, bem como promoverá o levantamento e o monitoramento periódico da área geográfica estadual, de acordo com as tendências e desenvolvimento científico e tecnológico, de modo que o zoneamento ecológico-econômico esteja sempre atualizado, garantindo a conservação das amostras representativas dos ecossistemas.
 
 **Art. 255.** Competem ao Estado a defesa, conservação, preservação e controle do meio ambiente, cabendo-lhe:
 
@@ -3031,7 +3031,7 @@ VIII – divulgação de informações sobre a atividade do turismo, com vistas 
 
 #### Capítulo I DISPOSIÇÃO GERAL
 
-**Art. 260.** A ordem social tem como base o primado do trabalho e objetiva o bem- estar e a justiça sociais.
+**Art. 260.** A ordem social tem como base o primado do trabalho e objetiva o bem-estar e a justiça sociais.
 
 #### Capítulo II DA SEGURIDADE SOCIAL
 
@@ -3207,7 +3207,7 @@ b) descentralização político-administrativa, cabendo a coordenação e as nor
 
 c) participação da população com a adoção de colegiado específico, composto paritariamente por representantes do Poder Público e da sociedade civil, na forma da lei, que definirá suas atribuições, competência e composição, garantindo-se sua participação na formulação das políticas e no controle das ações do setor; ▪ Alínea c com redação determinada pela Emenda Constitucional nº 15/99
 
-d) participação complementar das instituições não governamentais de assistência social na política integrada de assistência social, mediante livre adesão, respeitadas as diretrizes gerais estabelecidas pelo Estado, vedada qualquer interferência político- partidária; ▪ Alínea d com redação determinada pela Emenda Constitucional nº 15/99
+d) participação complementar das instituições não governamentais de assistência social na política integrada de assistência social, mediante livre adesão, respeitadas as diretrizes gerais estabelecidas pelo Estado, vedada qualquer interferência político-partidária; ▪ Alínea d com redação determinada pela Emenda Constitucional nº 15/99
 
 e) integração das ações dos órgãos e entidades assistenciais públicas, compatibilizando programas e recursos, garantida a participação dessas entidades na formulação da política estadual de assistência social;
 
@@ -3253,7 +3253,7 @@ VIII - gratuidade do ensino público em estabelecimentos oficiais, vedada a cobr
 
 **§ 3º.** O não oferecimento do ensino obrigatório pelo Poder Público, ou sua oferta irregular, importa em responsabilidade da autoridade competente.
 
-**§ 4º.** Compete ao Poder Público recensear os educandos no ensino fundamental, promover anualmente o levantamento da população que alcança a idade escolar, fazer- lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
+**§ 4º.** Compete ao Poder Público recensear os educandos no ensino fundamental, promover anualmente o levantamento da população que alcança a idade escolar, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 
 **§ 5º.** É garantida a progressiva universalização do ensino médio gratuito.
 
@@ -3289,7 +3289,7 @@ VI - noções de estudos constitucionais;
 
 VII - noções de direitos humanos. ▪ Inciso VII incluído pela Emenda Constitucional nº 22/03
 
-**§ 1º.** O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas, podendo versar sobre quaisquer religiões, inclusive afro- brasileiras, estrangeiras ou indígenas.
+**§ 1º.** O ensino religioso, de matrícula facultativa, constituirá disciplina dos horários normais das escolas públicas, podendo versar sobre quaisquer religiões, inclusive afro-brasileiras, estrangeiras ou indígenas.
 
 **§ 2º.** Os alunos que se encontrem em atraso quanto à idade regular de matrícula merecerão tratamento especial em cursos regulares, diurnos ou noturnos, ou em cursos especiais.
 
@@ -3335,7 +3335,7 @@ b) fica o Poder Executivo obrigado a nomear o diretor da escola dentre os integr
 
 I - ao atendimento prioritário à escolaridade obrigatória;
 
-II - à responsabilização progressiva do Município no atendimento em creches, pré- escolas e ensino fundamental;
+II - à responsabilização progressiva do Município no atendimento em creches, pré-escolas e ensino fundamental;
 
 III - ao desenvolvimento de programas suplementares de material didático-escolar, transporte, alimentação e assistência à saúde, financiados com recursos provenientes de contribuições sociais e outros previstos nos orçamentos.
 
@@ -3757,7 +3757,7 @@ c) prioridade na matrícula em escolas públicas ou oficializadas de ensino fund
 
 **§ 1º.** Ficam excluídos deste auxílio os hansenianos que recebam ajuda financeira de qualquer instituição.
 
-**§ 2º.** Para habilitar-se ao recebimento do auxílio, o interessado deverá comprovar que reside no Estado do Pará a um ano, no mínimo, e submeter-se a exame médico- social, sob a responsabilidade do Estado, com a participação de entidade representativa dos hansenianos. ▪ § 2º com redação determinada pela Emenda Constitucional nº 14/99
+**§ 2º.** Para habilitar-se ao recebimento do auxílio, o interessado deverá comprovar que reside no Estado do Pará a um ano, no mínimo, e submeter-se a exame médico-social, sob a responsabilidade do Estado, com a participação de entidade representativa dos hansenianos. ▪ § 2º com redação determinada pela Emenda Constitucional nº 14/99
 
 **§ 3º.** O cadastramento dos beneficiários deverá começar a partir da promulgação desta Constituição, com atualização permanente do cadastro.
 
@@ -3781,7 +3781,7 @@ II - renovação bienal, à razão de um terço de dois terços de cada vez, man
 
 III - eletividade dos representantes da sociedade civil, através de suas entidades, inclusive sindicais, nos termos da lei.
 
-**Art. 322.** Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras, é reconhecida a propriedade definitiva, devendo o Estado emitir- lhes títulos respectivos no prazo de um ano, após promulgada esta Constituição.
+**Art. 322.** Aos remanescentes das comunidades dos quilombos que estejam ocupando suas terras, é reconhecida a propriedade definitiva, devendo o Estado emitir-lhes títulos respectivos no prazo de um ano, após promulgada esta Constituição.
 
 **Art. 323.** Aos servidores civis e militares fica assegurado o direito de não comparecer ao trabalho a partir do nonagésimo primeiro dia subsequente ao do protocolo do requerimento de aposentadoria ou de transferência para a reserva, sem prejuízo da percepção de sua remuneração, caso não sejam antes cientificados do indeferimento, na forma da lei. ▪ V. lei complementar nº 04/90 - dispõe sobre o desligamento do trabalho, por parte do servidor público.
 
@@ -3981,7 +3981,7 @@ título quando se submeterem a concurso para fins de efetivação, na forma da l
 
 **Parágrafo único.** Os Estados e os Municípios, quando a respectiva despesa de pessoal exceder o limite previsto neste artigo, deverão retornar àquele limite, reduzindo o percentual excedente à razão de um quinto por ano.
 
-**Art. 30.** Os Pretores, que estavam no exercício na data da promulgação da Constituição Federal, adquirem estabilidade, observado o estágio probatório, aplicando- se-lhes as garantias e vedações da magistratura e passam a compor quadro em extinção, integrando, como juízes togados, os juizados especiais referidos no art. 173.
+**Art. 30.** Os Pretores, que estavam no exercício na data da promulgação da Constituição Federal, adquirem estabilidade, observado o estágio probatório, aplicando-se-lhes as garantias e vedações da magistratura e passam a compor quadro em extinção, integrando, como juízes togados, os juizados especiais referidos no art. 173.
 
 **Art. 31.** No prazo de cento e vinte dias, a contar da promulgação esta Constituição, serão instalados cartórios de registro civil e de notas, pelo menos, em todos as sedes municipais que não dispõem dos mesmos, bem como serão instalados os cartórios já criados por lei.
 

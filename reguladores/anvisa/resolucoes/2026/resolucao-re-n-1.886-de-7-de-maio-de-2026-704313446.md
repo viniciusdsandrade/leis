@@ -562,7 +562,7 @@ Equipamento de radiofrequência para uso estético
 
 PHAREBEE DIAGNOSTICOS COMERCIO IMPORTACAO E EXPORTACAO DE PRODUTOS LTDA / 64.128.853/0001-96
 
-ScheBo® Master Quick-Prep
+ScheBo® Master Quick-Prep™
 
 25351.062920/2026-18 / 80213250748
 

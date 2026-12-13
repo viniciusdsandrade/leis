@@ -13,7 +13,7 @@ baixado_em: 2026-10-13
 ---
 # Lei Ordinária nº 9.106, de 07 de maio de 2010
 
-Certh'ico , para os devid os fi ns, I,;:i.l':: ,j ;~\ ~.
+Certh'ico , para os devid os fins, I,;:i.l':: ,j ;~\ ~.
 
 LEI no DOE, neste Data r "\->" 'I'" Gerénci" l:}C~cu\ivél de Reo j ~ii.ro ckJ P,.k'~; 0
 

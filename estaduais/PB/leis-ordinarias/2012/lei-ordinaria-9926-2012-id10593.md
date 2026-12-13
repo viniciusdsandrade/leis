@@ -1249,7 +1249,7 @@ ou ainda quando inviável o transporte e guarda, atestados pelo agente autuante 
 
 **Art. 113.** O órgão da defesa agropecuária, através de. recursos do FUNDAGRO, deverá estabelecer mecanismos que assegurem a indenização ao proprietário dos bens, animais ou vegetais vendidos ou doados, pelo valor de avaliação consignado no termo de apreensão, caso esta não seja confirmada na decisão do processo administrativo.
 
-**Art. 114.** O embargo de obra ou atividade restringe- se aos locais onde efetivamente caracterizou-se a infração à defesa agropecuária, não alcançando as demais atividades realizadas em áreas nào embargadas da propriedade ou posse ou não correlacionadas com a infração.
+**Art. 114.** O embargo de obra ou atividade restringe-se aos locais onde efetivamente caracterizou-se a infração à defesa agropecuária, não alcançando as demais atividades realizadas em áreas nào embargadas da propriedade ou posse ou não correlacionadas com a infração.
 
 **Art. 115.** O embargo de obra ou atividade e suas respectivas áreas tem por objetivo impedir a continuidade do dano. propiciar a regeneração do meio ambiente e dar viabilidade à recuperação do que tiver sido degradado, devendo restringir-se exclusivamente ao local onde se verificou a prática do ilícito.
 
@@ -1717,7 +1717,7 @@ Art.18I. Tratando-se de apreensão de substãncias ou produtos tóxicos, perigos
 
 **Art.185.** O Secretário Executivo da AgrQpecuária, quando solicitado, poderá converter a multa em serviços para melhorã da defesa agropecuária no Estado ou para preservação, melhoria e recuperação da qualidade do meio ambiente, apresentando pré-projeto acompanhando o requerimento.
 
-§ l' Caso o autuado ainda não disponha de pré- projeto na data de apresentação do requerimento, o Secretário Executivo da Agropecuária, se provocado, poderá conceder o prazo de até trinta dias para que ele proceda à juntada aos autos do referido documento.
+§ l' Caso o autuado ainda não disponha de pré-projeto na data de apresentação do requerimento, o Secretário Executivo da Agropecuária, se provocado, poderá conceder o prazo de até trinta dias para que ele proceda à juntada aos autos do referido documento.
 
 § 2' 'Antes de decidir o pedido de conversão da multa, o Secretário Executivo da Agropecuária poderá determinar ao autuado q)le proceda a emendas, revisões e ajustes no pré-projeto.
 

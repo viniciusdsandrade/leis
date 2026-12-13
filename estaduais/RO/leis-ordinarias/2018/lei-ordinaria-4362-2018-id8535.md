@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4362"
 data: 2018-08-22
-ementa: "DENOMINA O NOME &#8220;PRAÇA JOAQUIM DANTAS&#8221;, A PRAÇA DO CENTRO TECNOLÓGICO DO AGRONEGÓCIO VANDECI RACK, ÁREA DE PROPRIEDADE DO ESTADO DE RONDÔNIA, LOCALIZADO NA RODOVIA BR 364, KM 333, ZONA RURAL, JI-PARANÁ &#8211; RONDÔNIA."
+ementa: "DENOMINA O NOME “PRAÇA JOAQUIM DANTAS”, A PRAÇA DO CENTRO TECNOLÓGICO DO AGRONEGÓCIO VANDECI RACK, ÁREA DE PROPRIEDADE DO ESTADO DE RONDÔNIA, LOCALIZADO NA RODOVIA BR 364, KM 333, ZONA RURAL, JI-PARANÁ – RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 154"
 fonte: "https://sapl.al.ro.leg.br/norma/8535"
@@ -31,9 +31,9 @@ Palácio do Governo do Estado de Rondônia, em 21 de agosto de 2018, 130º da Re
 
 DANIEL PEREIRA Governador
 
-Documento assinado eletronicamente por Daniel Pereira, Governador, em 22/08/2018, às 10:13, conforme horário oﬁcial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Daniel Pereira, Governador, em 22/08/2018, às 10:13, conforme horário oficial de Brasília, com fundamento no caput III, art. 12 do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código veriﬁcador 2715448 e o código CRC 34A32F9D.
+A auten cidade deste documento pode ser conferida no site h p://sei.sistemas.ro.gov.br/sei/controlador\_externo.php? acao=documento\_conferir&id\_orgao\_acesso\_externo=0, informando o código verificador 2715448 e o código CRC 34A32F9D.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0005.280016/2018-83 SEI nº 2715448
 

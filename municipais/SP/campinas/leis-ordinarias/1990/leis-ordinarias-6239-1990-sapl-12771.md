@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12771"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/12771/12771_texto_integral.pdf"
 sha256_fonte: "6b492650345976313510bcff5ed9332a88dff6261f4497e7c1e087b4efdacad8"
-sha256_texto: "9d2e288777c9d4c7407b45b322d7de0555d129b30607b334367ca81dcc179944"
+sha256_texto: "1bb0a4568880260f18e27484d63d21354de60d4224f420e60245c0380310b437"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,11 +23,11 @@ ESTABELECE OBRIGATORIEDADE DE PUBLICAÇÃO DE JUSTIFICATIVA DE CÁLCULOS REFEREN
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ A SANASA­Campinas, empresa municipal de economia mista criada pela Lei nº 4.356, de 18 de dezembro de 1973, deverá publicar no Diário Oficial do Município, Justificativa de Cálculos referentes ao valor da tarifa de água e/ou esgoto, por ocasião dos respectivos aumentos.
+**Artigo 1º** - A SANASA-Campinas, empresa municipal de economia mista criada pela Lei nº 4.356, de 18 de dezembro de 1973, deverá publicar no Diário Oficial do Município, Justificativa de Cálculos referentes ao valor da tarifa de água e/ou esgoto, por ocasião dos respectivos aumentos.
 
-**Artigo 2º** ­ A resolução que autoriza os aumentos pelo Conselho de Administração da empresa, não gerará qualquer efeito sem a publicação determinada pelo artigo anterior.
+**Artigo 2º** - A resolução que autoriza os aumentos pelo Conselho de Administração da empresa, não gerará qualquer efeito sem a publicação determinada pelo artigo anterior.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a lei nº 6.208, de 03 de maio de 1990.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário, especialmente a lei nº 6.208, de 03 de maio de 1990.
 
 PAÇO MUNICIPAL, 21 de Junho de 1990
 

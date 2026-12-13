@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sidrolandia.ms.leg.br/norma/57"
 fonte_texto: "https://sapl.sidrolandia.ms.leg.br/media/sapl/public/normajuridica/1990/57/lei_organica_atualizada_ate_a_emenda_008-2026.pdf"
 sha256_fonte: "5bc09c01610b523653acf93016cedd6175dd3b7d5f39fee67c156a7a922ae74d"
-sha256_texto: "386c09610bfdd08bd8ac33241509ef2f54f90586a3d8367bb965c638f4e75a08"
+sha256_texto: "972fb0bf1b302d9665521375d58927c1dbde56ddb0819fb20dcf517c448cbd19"
 baixado_em: "2026-10-15"
 ---
 
@@ -737,7 +737,7 @@ XIV - encaminhar pedidos escritos de informação ao Prefeito Municipal e Secret
 
 XV - ouvir o Prefeito e Secretário do Município ou autoridades equivalentes, quando por suas iniciativas e mediante entendimento prévios com a Mesa, comparecerem a Câmara Municipal para assuntos de relevância do Município ou do órgão da administração de que forem titulares.
 
-XVI - convocar o Prefeito, Secretário do Município ou autoridade equivalente para prestar esclarecimentos sobre assunto previamente determinado, aprazando dia e hora o comparecimento, importando a ausência sem justificação adequada infração político- administrativa na forma da legislação em vigor;
+XVI - convocar o Prefeito, Secretário do Município ou autoridade equivalente para prestar esclarecimentos sobre assunto previamente determinado, aprazando dia e hora o comparecimento, importando a ausência sem justificação adequada infração político-administrativa na forma da legislação em vigor;
 
 XVII - deliberar sobre o adiantamento e a suspensão de suas reuniões;
 
@@ -817,7 +817,7 @@ III - para desempenhar missões temporárias, de caráter cultural ou de interes
 
 **§ 1°** - Não perderá o mandato, considerando-se automaticamente licenciado, o Vereador investido no cargo de Secretário Municipal ou Diretor de órgão da administração Pública Direta ou Indireta do Município, conforme previsto no art. 32, inciso II alínea "a", desta Lei Orgânica.
 
-**§ 2°** - Ao Vereador licenciado nos termos do incisivo I, a Câmara poderá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio- doença.
+**§ 2°** - Ao Vereador licenciado nos termos do incisivo I, a Câmara poderá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio-doença.
 
 **§ 3°** - O auxilio que trata o paragrafo anterior poderá ser fixado no curso da Legislatura e não será computado para efeito de cálculo da remuneração dos Vereadores.
 
@@ -965,7 +965,7 @@ III - por iniciativa popular obedecidas as disposições do art. 45 desta Lei.
 
 **Art. 45.** A iniciativa das leis cabe a qualquer Vereador, Comissão da Câmara, ao Prefeito e aos eleitores do Município.
 
-**§ 1°** - A iniciativa popular de leis de interesse especifico do Município dar- se-á mediante:
+**§ 1°** - A iniciativa popular de leis de interesse especifico do Município dar-se-á mediante:
 
 I - apresentação de Projeto de Lei perante a Câmara de Vereadores,
 
@@ -1167,7 +1167,7 @@ Parágrafo único: A recusa do Presidente da Câmara, por qualquer motivo, a ass
 
 Legislativo, ensejando, assim, a eleição de outro membro para ocupar, como Presidente da Câmara, a chefia do Poder Executivo.
 
-**Art. 65.** Verificando-se a vacância do cargo de Prefeito e inexistindo Vice- prefeito, observar-se-á o seguinte:
+**Art. 65.** Verificando-se a vacância do cargo de Prefeito e inexistindo Vice-prefeito, observar-se-á o seguinte:
 
 I - ocorrendo o vacância nos três primeiros anos do mandato, dar-se-á eleição noventa dias após a sua abertura, cabendo aos eleitos completar o período de seus antecessores;
 
@@ -1251,7 +1251,7 @@ XXXI - estabelecer a divisão administrativa do Município, de acordo com a lei;
 
 XXXII - solicitar o auxilio das autoridades policiais do Estado para garantia do cumprimento de seus atos;
 
-XXXIII - solicitar, obrigatoriamente, autorização Câmara para ausentar- se do Município por tempo superior a quinze dias;
+XXXIII - solicitar, obrigatoriamente, autorização Câmara para ausentar-se do Município por tempo superior a quinze dias;
 
 XXXIV - adotar providências para a conservação e salvaguarda do patrimônio municipal;
 
@@ -1745,7 +1745,7 @@ I - autorização para abertura de créditos suplementares;
 
 II - contratação de operações de crédito, ainda que por antecipação de receita, nos termos de lei.
 
-**Art. 133.** Os recursos correspondentes as dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados a Câmara Municipal, ser- lhes-ão entregues até o dia 25 de cada mês.
+**Art. 133.** Os recursos correspondentes as dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados a Câmara Municipal, ser-lhes-ão entregues até o dia 25 de cada mês.
 
 **Art. 134.** A despesa com pessoal ativo e inativo do Município não poderá exceder os limites estabelecidos em lei complementar federal. (Modificado pela Emenda à Lei Orgânica n° 007/2001).
 
@@ -1823,7 +1823,7 @@ Parágrafo único: Poderá também, o Município, organizar fazendas coletivas o
 
 **Art. 145.** São isentos de tributos os veículos de tração animal e os demais instrumentos de trabalho do pequeno agricultor, empregados no serviço da própria lavoura ou no transporte de seus produtos.
 
-**Art. 146.** Aquele que possuir como sua área urbana de até duzentos e cinquenta metros quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando- a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
+**Art. 146.** Aquele que possuir como sua área urbana de até duzentos e cinquenta metros quadrados, por cinco anos, ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirir-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano ou rural.
 
 Parágrafo único: O titulo de domínio e a concessão de uso serão conferidos ao homem ou a mulher, ou ambos, independentemente do estado civil.
 

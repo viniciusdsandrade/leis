@@ -17,13 +17,13 @@ GOVERNO DA PARAÍBA
 
 LEI N. 0 6,003 , de 29 de dezembro de 19l4
 
-Dispõe sobre os serviços auxiliares nos órgãos de administração do Mi- nistério Público, cria cargos no Quadro de Serviços Auxiliares, e dá outras providências.
+Dispõe sobre os serviços auxiliares nos órgãos de administração do Ministério Público, cria cargos no Quadro de Serviços Auxiliares, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Os Serviços auxiliares das Procuradorias e das Promotorias de Justiça, que terão sua organização através da Resolução do Colégio de Procuradores de Justiça, serão desem- penhados por servidores do Quadro de Serviços Auxiliares do Minis tério Público.
+Art. lQ - Os Serviços auxiliares das Procuradorias e das Promotorias de Justiça, que terão sua organização através da Resolução do Colégio de Procuradores de Justiça, serão desempenhados por servidores do Quadro de Serviços Auxiliares do Minis tério Público.
 
-Art. 2Q - Servirão, em cada Procuradoria e Prometo ria de Justiça, 02 (dois) oficiais de Promotoria, podendo, em Promotorias Especializadas, atuar número maior desses servidores, bem como servidores de outra categoria, se assim o exigir o volu- me do serviço.
+Art. 2Q - Servirão, em cada Procuradoria e Prometo ria de Justiça, 02 (dois) oficiais de Promotoria, podendo, em Promotorias Especializadas, atuar número maior desses servidores, bem como servidores de outra categoria, se assim o exigir o volume do serviço.
 
 Art. 3Q - Os cargos efetivos do Quadro de Serviços Auxiliares do Ministério Público a que se refere o Anexo I da Lei nQ 5.700, de 07 de janeiro de 1993, são acrescido dos seguintes quantitativos:
 

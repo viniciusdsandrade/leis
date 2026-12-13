@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/38/38_texto_integral.pdf"
 sha256_fonte: "7439b253583bf238567962dab0e5d11582b7a83aa519228e001b1de7faa58cd2"
-sha256_texto: "957bee892ff436a8a0640400b8086c1366d0debf570045974b3086634e26930c"
+sha256_texto: "6419bd81a5d41addca4d3c1456d0a7c2981ca0b542f7190c99868ea305b9d9ee"
 baixado_em: "2026-10-22"
 ---
 
@@ -33,13 +33,13 @@ A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e
 
 I - se em condições de aprovação:
 
-centavos) - Exercício 2001, por metro linear irregular;
+a) pagamento de multa de R$ 68,53 (sessenta e oito reais e cinqüenta e três centavos) - Exercício 2001, por metro linear irregular;
 
 b) prazo de 30 (trinta) dias para regularização e recolhimento do preço público para análise, fixado no Artigo 2 desta Lei.
 
 II - se não houver condições de aprovação:
 
-centavos) - Exercício 2001, por metro linear irregular:
+a) pagamento de multa de R$ 68,53 (sessenta e oito reais e cinqüenta e três centavos) - Exercício 2001, por metro linear irregular:
 
 b) prazo de 30 (trinta) dias para correção do trecho não passível de aprovação e regularização, inclusive com o pagamento do preço público, previsto no artigo 2 desta Lei.
 

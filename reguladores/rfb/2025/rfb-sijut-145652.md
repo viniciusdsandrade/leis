@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145652
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145652/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145652"
-sha256_texto: "948ddaaf44bd36eff07d8a3ad2cc461c816a51b6615fe016242c8c834d5c52b3"
+sha256_texto: "94899312636f27f4f64aa2b5bdb502ccf51f664699c8f01bf39541d995ba7181"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 137, de 13 de agosto de 2025
@@ -254,7 +254,7 @@ b) não contém nenhuma autorização para que os referidos créditos possam, ex
 
 13.2 Contudo, a partir de 1º/8/2004, com a entrada em vigor dos arts. 21 e 37 da
 
-Lei nº 10.865, de 2004, as receitas obtidas por uma pessoa jurídica produtora com a venda de produtos monofásicos passou a submeter-se ao mesmo regime de apuração a que esteja vinculada a pessoa jurídica. No caso da pessoa jurídica consulente, revendora de produtos monofásicos, submetida ao regime de apuração não cumulativa das contribuições, é possível a apuração de créditos em relação as hipóteses previstas na lei, exceto em relação àquela decorrente da aquisição de bens monofásicos para revenda. 14 Em relação à possibilidade de desconto de créditos decorrentes da não cumulatividade da Contribuição para o PIS/Pasep e da Cofins, as Leis nº 10.637, de 2002, e nº 10.833, de 2003, trazem as seguintes disposições acerca dos bens sujeitos à incidência monofásica: “Art. 2º Para determinação do valor da contribuição para o PIS/Pasep aplicar- se-á, sobre a base de cálculo apurada conforme o disposto no art. 1º, a alíquota de 1,65% (um inteiro e sessenta e cinco centésimos por cento).
+Lei nº 10.865, de 2004, as receitas obtidas por uma pessoa jurídica produtora com a venda de produtos monofásicos passou a submeter-se ao mesmo regime de apuração a que esteja vinculada a pessoa jurídica. No caso da pessoa jurídica consulente, revendora de produtos monofásicos, submetida ao regime de apuração não cumulativa das contribuições, é possível a apuração de créditos em relação as hipóteses previstas na lei, exceto em relação àquela decorrente da aquisição de bens monofásicos para revenda. 14 Em relação à possibilidade de desconto de créditos decorrentes da não cumulatividade da Contribuição para o PIS/Pasep e da Cofins, as Leis nº 10.637, de 2002, e nº 10.833, de 2003, trazem as seguintes disposições acerca dos bens sujeitos à incidência monofásica: “Art. 2º Para determinação do valor da contribuição para o PIS/Pasep aplicar-se-á, sobre a base de cálculo apurada conforme o disposto no art. 1º, a alíquota de 1,65% (um inteiro e sessenta e cinco centésimos por cento).
 
 **§ 1º** Excetua-se do disposto no caput a receita bruta auferida pelos produtores ou importadores, que devem aplicar as alíquotas previstas: (Incluído pela Lei nº 10.865, de 2004)
 
@@ -338,7 +338,7 @@ V.4 – REDAÇÃO DO ART. 9º DA LEI COMPLEMENTAR Nº 192, DE 2022, COM AS ALTER
 
 LEI COMPLEMENTAR Nº 194, DE 2022 56. Com o encerramento da vigência da Medida Provisória nº 1.118, de 2022, o caput do
 
-art. 9º da Lei Complementar nº 192, de 2022, voltou a vigorar com sua redação original, ao passo que seu § 2º continuou a vigorar com as alterações da Lei Complementar nº 194, de 2022. Confira- se:
+art. 9º da Lei Complementar nº 192, de 2022, voltou a vigorar com sua redação original, ao passo que seu § 2º continuou a vigorar com as alterações da Lei Complementar nº 194, de 2022. Confira-se:
 
 Lei Complementar nº 192, de 2022
 

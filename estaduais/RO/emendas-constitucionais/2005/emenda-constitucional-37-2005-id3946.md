@@ -19,7 +19,7 @@ EMENDA CONSTITUCIONAL N° 037/2005
 
 Acrescenta parágrafos ao artigo 135 da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38, da Constituição Estadual, promulga a se- guinte Emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
 **Art. 1°.** Ficam acrescentados os §§ 4° e 5° ao artigo 135 da Constituição Estadual, com a seguinte redação:
 
@@ -27,11 +27,11 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do
 
 **§ 4°.** No primeiro ano de mandato do Chefe do Poder Executivo, os prazos de que tratam o parágrafo anterior serão os seguintes:
 
-I - o projeto de lei das diretrizes orçamentárias e o projeto de lei do plano plurianual serão enviados até o dia 30 (trinta) de agosto e devolvidos à sanção até 15 (quinze) de ou- tubro do ano correspondente;
+I - o projeto de lei das diretrizes orçamentárias e o projeto de lei do plano plurianual serão enviados até o dia 30 (trinta) de agosto e devolvidos à sanção até 15 (quinze) de outubro do ano correspondente;
 
-II - o projeto de lei orçamentária anual será enviado até 30 (trinta) de outubro e de- volvido à sanção até o final da respectiva sessão legislativa.
+II - o projeto de lei orçamentária anual será enviado até 30 (trinta) de outubro e devolvido à sanção até o final da respectiva sessão legislativa.
 
-**§ 5°.** Aplicam-se aos municípios os prazos estabelecidos nos parágrafos acima, se ou- tros não tiverem sido legalmente fixados."
+**§ 5°.** Aplicam-se aos municípios os prazos estabelecidos nos parágrafos acima, se outros não tiverem sido legalmente fixados."
 
 **Art. 2°.** Esta Emenda à Constituiçã entra em vigor na data de sua publicação.
 

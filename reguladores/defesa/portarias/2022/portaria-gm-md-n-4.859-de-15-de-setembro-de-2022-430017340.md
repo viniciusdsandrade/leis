@@ -181,7 +181,7 @@ III - CSIE: uma viagem em território nacional.
 
 **Art. 15.** Serão ofertados no ano letivo de 2023 os seguintes cursos de extensão:
 
-I - Curso de Direito Internacional dos Conﬂitos Armados - CDICA;
+I - Curso de Direito Internacional dos Conflitos Armados - CDICA;
 
 II - Curso de Diplomacia e Defesa - CDIPLOD;
 
@@ -197,7 +197,7 @@ VI - Curso de Economia e Planejamento de Defesa - CEPD.
 
 **Art. 16.** Os objetivos e as condições de execução dos cursos de extensão, em conformidade com os respectivos projetos pedagógicos, são os seguintes:
 
-I - Curso de Direito Internacional dos Conﬂitos Armados - CDICA:
+I - Curso de Direito Internacional dos Conflitos Armados - CDICA:
 
 a) o objetivo do CDICA é desenvolver competências a partir de estudos relacionados ao Direito Internacional dos Conflitos Armados - DICA, para assessoramento, no alto nível, em questões de interesse das Forças Armadas e de órgãos que participam dos processos internacionais de paz e de mitigação dos efeitos dos conflitos armados, no campo do Direito Internacional Humanitário - DIH; e
 
@@ -347,7 +347,7 @@ b) oficiais superiores das Forças Armadas, preferencialmente, dos primeiros pos
 
 c) oficiais superiores das Forças Auxiliares convidadas, preferencialmente, dos primeiros postos e possuidores dos cursos superiores de suas corporações, tendo cursado ou com experiência na área de Inteligência.
 
-IV - Curso de Direito Internacional dos Conﬂitos Armados - CDICA:
+IV - Curso de Direito Internacional dos Conflitos Armados - CDICA:
 
 a) civis indicados por instituições convidadas, públicas ou privadas, nacionais ou de nações amigas, preferencialmente, da área jurídica;
 

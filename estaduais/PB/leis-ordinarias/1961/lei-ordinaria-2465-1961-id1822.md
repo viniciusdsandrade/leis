@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.2"465 de 12 de Outubro de 19 61 Reconhece de utilidade públi- ca e autoriza o Govêrno do Estado a subvencionar o Centro Catequéti co, da Paróquia de Piancó.
+LEI N.2"465 de 12 de Outubro de 19 61 Reconhece de utilidade pública e autoriza o Govêrno do Estado a subvencionar o Centro Catequéti co, da Paróquia de Piancó.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - Fica, igualmente, o Poder Executivo autoriza do a abrir o crédito especial necessário, para o cumprimento desta Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 722 da Proclamação da República. umbt
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 722 da Proclamação da República. umbt
 
 PUDLICADO LO I.! LESTA LA Em/7/10 10/1061

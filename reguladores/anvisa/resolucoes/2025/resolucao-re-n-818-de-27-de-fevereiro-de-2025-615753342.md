@@ -94,7 +94,7 @@ DERMAGE BB CREAM FPS 80
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PRO-SUN FPS 60 COM REPELENTE
 

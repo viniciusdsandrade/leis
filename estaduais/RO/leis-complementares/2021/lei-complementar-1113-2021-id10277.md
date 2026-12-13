@@ -75,11 +75,11 @@ https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&aca
 
 B 09 a C 04 2 C 05 a C10 TOTAL 287
 
-PARTE II TABELA DE NÍVEL INTERMEDIÁRIO Categoria Funcional Escolaridade Classe Referência Quant. A 01 A 10 Nível médio completo e carteira Oﬁcial de Diligência de habilitação categoria entre B 01 A 10 45 "B" e “D” C 01 A 10 A 01 A 10 Nível médio completo e carteira Motorista de habilitação categoria entre B 01 A 10 44 "B" e “D” C 01 A 10 A 01 A 10 Técnico Administrativo Nível médio completo B 01 A 10 323 C 01 A 10 A 01 A 10 Nível médio completo de Técnico em Informática B 01 A 10 30 Técnico em Informática C 01 A 10 Nível médio completo de A 01 A 10 Técnico em Contabilidade e Técnico em Contabilidade B 01 A 10 12 registro no órgão de classe competente C 01 A 10
+PARTE II TABELA DE NÍVEL INTERMEDIÁRIO Categoria Funcional Escolaridade Classe Referência Quant. A 01 A 10 Nível médio completo e carteira Oficial de Diligência de habilitação categoria entre B 01 A 10 45 "B" e “D” C 01 A 10 A 01 A 10 Nível médio completo e carteira Motorista de habilitação categoria entre B 01 A 10 44 "B" e “D” C 01 A 10 A 01 A 10 Técnico Administrativo Nível médio completo B 01 A 10 323 C 01 A 10 A 01 A 10 Nível médio completo de Técnico em Informática B 01 A 10 30 Técnico em Informática C 01 A 10 Nível médio completo de A 01 A 10 Técnico em Contabilidade e Técnico em Contabilidade B 01 A 10 12 registro no órgão de classe competente C 01 A 10
 
-Nível médio completo e curso A 01 A 10 proﬁssionalizante técnico na Técnico em Audiovisual B 01 A 10 3 área de produção de áudio e vídeo ou na área de rádio e TV C 01 A 10
+Nível médio completo e curso A 01 A 10 profissionalizante técnico na Técnico em Audiovisual B 01 A 10 3 área de produção de áudio e vídeo ou na área de rádio e TV C 01 A 10
 
-Nível médio completo e curso A 01 A 10 Técnico em Artes Gráﬁcas proﬁssionalizante técnico na B 01 A 10 3 área de editoração eletrônica C 01 A 10 Nível médio completo e curso A 01 A 10 Técnico em Segurança do técnico proﬁssionalizante na B 01 A 10 1 Trabalho área de técnica em segurança do trabalho C 01 A 10 TOTAL 461
+Nível médio completo e curso A 01 A 10 Técnico em Artes Gráficas profissionalizante técnico na B 01 A 10 3 área de editoração eletrônica C 01 A 10 Nível médio completo e curso A 01 A 10 Técnico em Segurança do técnico profissionalizante na B 01 A 10 1 Trabalho área de técnica em segurança do trabalho C 01 A 10 TOTAL 461
 
 https://sei.sistemas.ro.gov.br/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=25422888&infra\_… 5/6
 

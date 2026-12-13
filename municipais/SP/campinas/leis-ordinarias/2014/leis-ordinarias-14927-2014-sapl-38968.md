@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/38968"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38968/38968_texto_integral.pdf"
 sha256_fonte: "87d0c05b736f0c4d9d9e0b2fe6c753a284ef77c4e86cd2624ebf175ea387665e"
-sha256_texto: "9dbfa91ee3701ed8e030b65dcb16310c151cc5a28988b11a0e7e1d8b3aae700d"
+sha256_texto: "b9f9c7515b6d43de8b7f077809abf9ce84106812bcb8f8a4856590917bd985b5"
 baixado_em: "2026-10-21"
 ---
 
@@ -41,11 +41,11 @@ IV - resolver os casos omissos.
 
 **Art. 2º** - Fica alterado o caput do art. 10 da Lei n° 13.470, de 18 de novembro de 2008, que passa a vigorar com a seguinte redação:
 
-“ Art. 10 - Para o cálculo do número de bolsas a serem oferecidas em função do PROCAMPIS, são considerados estudantes regularmente pagantes aqueles que tenham firmado contrato a título oneroso com a instituição de ensino superior, com base na Lei Federal n° 9.870, de 23 de novembro de 1999, não beneficiários de bolsas integrais do PROCAMPIS, do Programa PROUNI do Governo Federal ou da própria instituição, ou, ainda, cuja matrícula tenha sido recusada no período letivo imediatamente subsequente ao inadimplemento, nos termos dos arts. 5° e 6° da Lei Federal n° 9.870, de 23 de novembro de 1999. (NR)
+“ Art. 10 - Para o cálculo do número de bolsas a serem oferecidas em função do PROCAMPIS, são considerados estudantes regularmente pagantes aqueles que tenham firmado contrato a título oneroso com a instituição de ensino superior, com base na Lei Federal n° 9.870, de 23 de novembro de 1999, não beneficiários de bolsas integrais do PROCAMPIS, do Programa PROUNI do Governo Federal ou da própria instituição, ou, ainda, cuja matrícula tenha sido recusada no período letivo imediatamente subsequente ao inadimplemento, nos termos dos arts. 5° e 6° da Lei Federal n° 9.870, de 23 de novembro de 1999. (NR) .........................................”
 
 **Art. 3º** - Fica alterado o caput do art. 11 da Lei n° 13.470, de 18 de novembro de 2008, que passa a vigorar com a seguinte redação:
 
-“ Art. 11 - No Termo de Adesão ao PROCAMPIS deverá constar a proporção de bolsas de estudo oferecidas por curso, turno e unidade, respeitados os parâmetros estabelecidos no art. 9° desta Lei e as disposições do Regulamento. (NR)
+“ Art. 11 - No Termo de Adesão ao PROCAMPIS deverá constar a proporção de bolsas de estudo oferecidas por curso, turno e unidade, respeitados os parâmetros estabelecidos no art. 9° desta Lei e as disposições do Regulamento. (NR) .........................................”
 
 **Art. 4º** - Fica alterado o art. 16 da Lei n° 13.470, de 18 de novembro de 2008, que passa a vigorar com a seguinte redação:
 

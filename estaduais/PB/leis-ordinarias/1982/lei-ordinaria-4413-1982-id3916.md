@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.413 , de 26 de de 1982 agosto Autoriza a criação do Curso de 2º Grau de la. Categoria e dã outras providên- cias.
+LEI N.° 4.413 , de 26 de de 1982 agosto Autoriza a criação do Curso de 2º Grau de la. Categoria e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

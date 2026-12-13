@@ -25,7 +25,7 @@ ALTERAR
 
 Onde se lê: "[...Art. 34, inciso I - a Escola Superior de Guerra - ESG submeterá à Chefia de Assuntos Estratégicos - CAE do Estado-Maior Conjunto das Forças Armadas - EMCFA..]".
 
-Leia- se: [...Art. 34, inciso I - a Escola Superior de Guerra - ESG submeterá à Chefia de Educação e Cultura - CHEC do Estado-Maior Conjunto das Forças Armadas - EMCFA..]".
+Leia-se: [...Art. 34, inciso I - a Escola Superior de Guerra - ESG submeterá à Chefia de Educação e Cultura - CHEC do Estado-Maior Conjunto das Forças Armadas - EMCFA..]".
 
 Brigadeiro do Ar ANTONIO FERREIRA DE LIMA JUNIOR
 

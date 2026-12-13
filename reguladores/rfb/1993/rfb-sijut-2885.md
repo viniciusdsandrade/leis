@@ -14,14 +14,14 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2885/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2885"
-sha256_texto: "f10c3c8a510584acc51628f3d2a0ed7ec9469ca63d4bb2e7d6ae4847e66c0c9b"
+sha256_texto: "8c7f917290d9c4eea83695e173457606ae833fb8a68ec14cbf09ddb35ae2dd20"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Cosit nº 154, de 23 de dezembro de 1993
 
 "Fixa taxa de câmbio para cálculo do imposto de importação no período de 27/12/93 a 02/O1/94."
 
-O CHEFE DA DIVISÃO DE TRIBUTOS SOBRE O COMÉRCIO EXTERIOR, no uso da competência de que tratam o art.147, inciso VI, do Regimento Interno da Secretaria da Receita Federal e o subitem 1.VIII da Porta- ria CST nº 25, de 26 de outubro de 1988, resolve:
+O CHEFE DA DIVISÃO DE TRIBUTOS SOBRE O COMÉRCIO EXTERIOR, no uso da competência de que tratam o art.147, inciso VI, do Regimento Interno da Secretaria da Receita Federal e o subitem 1.VIII da Portaria CST nº 25, de 26 de outubro de 1988, resolve:
 
 Fixar, para efeito de cálculo do Imposto de Importação, nos termos do parágrafo único do art. 24 do Decreto-lei nº 37,de 18 de novembro de 1966, com a redação dada pelo art. 1º da Lei nº 7.683, de 2 de dezembro de 1988, as seguintes taxas de câmbio a vigorarem no período de 27 de dezembro de 1993 a 02 de janeiro de 1994:
 

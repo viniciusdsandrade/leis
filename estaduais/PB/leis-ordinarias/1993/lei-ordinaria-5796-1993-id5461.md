@@ -21,9 +21,9 @@ Reconhece de Utilidade Pública o Centro Comunitário e Beneficiente dos Morador
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancwno a seguinte Lei:
 
-Art. lO - Fica reconhecida de utilidade pública o Ce~ tro Comunitário e Beneficiente dos Moradores de Salema, entidade esta com sede provisória à Rua Projetada, Distrito de Salema, Muni- cípio de Rio Tinto-PB.
+Art. lO - Fica reconhecida de utilidade pública o Ce~ tro Comunitário e Beneficiente dos Moradores de Salema, entidade esta com sede provisória à Rua Projetada, Distrito de Salema, Município de Rio Tinto-PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogada as disposições em contrário.
 

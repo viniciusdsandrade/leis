@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 RESOLUÇÃO LEGISLATIVA Nº 1.005, DE 12 DE DEZEMBRO DE 2023.
 
-CONCEDE dois valores extras de vale- alimentação e dois valores extras de vale- medicamentos a todos os beneficiários componentes do quadro da Assembleia Legislativa do Estado do Amazonas.
+CONCEDE dois valores extras de vale-alimentação e dois valores extras de vale- medicamentos a todos os beneficiários componentes do quadro da Assembleia Legislativa do Estado do Amazonas.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, nos termos do art. 88, caput e § 3º, incisos V e VI, da Resolução Legislativa nº 469, de 19 de março de 2010 - Regimento Interno deste Poder, faz saber aos que o presente virem que promulga a seguinte
 

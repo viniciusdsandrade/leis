@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2272CB55D89CBF2F032587C800536445?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/2272CB55D89CBF2F032587C800536445?OpenDocument"
 sha256_fonte: "5dff9b215faa6bd073db569e0be4e0a93008777ce3860b953cb035b14ae41fa2"
-sha256_texto: "6783865a59b8c46629473bdea212049529606385a8205db4fdf31303b552d3e8"
+sha256_texto: "01fed4ac047f60b439e110329b426512b205f998b4ec899fd40b25326a3189a7"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -107,7 +107,7 @@ VII - despesas necessárias ao cumprimento dos gastos obrigatórios mínimos com
 
 **Art. 15.** É fixado em R$ 2.937.539,00 (dois milhões, novecentos e trinta e sete mil, quinhentos e trinta e nove reais) o valor máximo a ser captado pelo Projeto Pró-Educação, de que trata a Lei nº 2.923, de 11 de novembro de 1999.
 
-**Art. 16.** Fica o Poder Executivo autorizado a realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário- financeiro do Município, observados os preceitos legais aplicáveis à matéria.
+**Art. 16.** Fica o Poder Executivo autorizado a realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário-financeiro do Município, observados os preceitos legais aplicáveis à matéria.
 
 **Art. 17.** As transferências financeiras destinadas à Câmara Municipal e ao Tribunal de Contas do Município estarão à disposição até o dia 20 de cada mês.
 

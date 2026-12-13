@@ -6,6 +6,7 @@ numero: "164"
 data: 1967-12-18
 ementa: "“DISPÕE SOBRE O QUADRO DE PESSOAL - PARTE PERMANENTE DA AUDITORIA GERAL DE CONTAS DO ESTADO E DÁ OUTRAS PROVIDÊNCIAS.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
+imagens_nao_transcritas: "organograma do anexo do .doc da fonte, desenhado com formas e caixas de texto: as palavras das caixas estão no fim deste arquivo, sem o desenho"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/921"
 arquivo: "https://sapl.al.ac.leg.br/media/sapl/public/normajuridica/1967/921/921_texto_integral.doc"
@@ -108,8 +109,6 @@ baixado_em: 2026-10-13
 **AUDITORIA GERAL DE CONTAS**
 
 **ORGANOGRAMA DA AUDITORIA GERAL DE CONTAS DO ESTADO DO ACRE**
-
-SEITE \\\*Arabisch 5
 
 AUDITORES
 

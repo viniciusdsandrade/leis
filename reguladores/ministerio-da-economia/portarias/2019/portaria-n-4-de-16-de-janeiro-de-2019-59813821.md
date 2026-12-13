@@ -21,7 +21,7 @@ Concessão de habilitação provisória para fruição dos benefícios fiscais d
 
 O SECRETÁRIO DE DESENVOLVIMENTO E COMPETITIVIDADE INDUSTRIAL, no uso das atribuições que lhe confere o art. 1º da Portaria MDIC nº 267, de 30 de agosto 2013, considerando o disposto na Portaria SDP nº 1, de 18 de setembro de 2013, e o que consta no processo MCTIC nº 01250.001048/2019-74, e no processo ME nº 52001.100078/2019-35, resolve:
 
-**Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa DATEN TECNOLOGIA LTDA​., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 04.602.789/0001-01, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguinte produto e respectivos modelos:
+**Art. 1º** Habilitar provisoriamente, nos termos do §1º do art. 23-A do Decreto nº 5.906, de 26 de setembro 2006, a empresa DATEN TECNOLOGIA LTDA., inscrita no Cadastro Nacional da Pessoa Jurídica do Ministério da Fazenda - CNPJ sob o nº 04.602.789/0001-01, à fruição dos benefícios fiscais de que trata a Lei nº 8.248, de 23 de outubro de 1991, mediante a inclusão de produtos novos não abrangidos pela habilitação definitiva em vigor, quando da fabricação do seguinte produto e respectivos modelos:
 
 <table><tr></tr><tr><td><p>PRODUTO</p></td><td><p>MODELO</p></td></tr><tr><td><p>Placa Mãe</p></td><td><p>DA3PRO; DA3UP; DA320MXV ASR; DB3PRO; DB3UP; DCJ4005-D; DCN3050-D; DH3MT E; DH3UP; DH310MXV A; DH310MXV; DQ3PRO;DQ3UP.</p></td></tr></table>
 

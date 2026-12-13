@@ -21,7 +21,7 @@ Autoriza o Poder Executivo a garantir o lançamento de Letras Financeiras do Tes
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a emitir Le- tras Financeiras do Tesouro do Estado da Paraíba - LFTPB, destinadas ao atendimento das operações de crédito por antecipação da receita orçamen- tária, ao giro da dívida estadual e ao financiamento de planos, programas, projetos e obras prioritárias, necessários ao desenvolvimento econômico e social do Estado.
+**Art. 19** - Fica o Poder Executivo autorizado a emitir Letras Financeiras do Tesouro do Estado da Paraíba - LFTPB, destinadas ao atendimento das operações de crédito por antecipação da receita orçamentária, ao giro da dívida estadual e ao financiamento de planos, programas, projetos e obras prioritárias, necessários ao desenvolvimento econômico e social do Estado.
 
 **Parágrafo único** - As letras a que se refere este artigo terão as seguintes características:
 
@@ -39,9 +39,9 @@ V - resgate: pelo valor nominal, acrescido do respectivo rendimento.
 
 - GOVERNO DO ESTAOO OA PARAIBA
 
-das Letras referidas no artigo anterior serão fixa- das pelo Poder Executivo, observada a legislação federal pertinente.
+das Letras referidas no artigo anterior serão fixadas pelo Poder Executivo, observada a legislação federal pertinente.
 
-**Art. 39** - O Poder Executivo fará incluir nas propos- tas orçamentária s anuais, dotações suficientes à cobertura das obri gações decorrentes da emissão dos titulos criados por esta Lei.
+**Art. 39** - O Poder Executivo fará incluir nas propostas orçamentária s anuais, dotações suficientes à cobertura das obri gações decorrentes da emissão dos titulos criados por esta Lei.
 
 **Art. 49** - Esta Lei entra em vigor na data de sua pu- i:ilicação.
 

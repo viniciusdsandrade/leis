@@ -206,13 +206,13 @@ Implante Dynamic STL HEX RP
 
 DOC MED COMERCIO IMPORTACAO E EXPORTACAO LTDA / 66.877.184/0001-80
 
-Cateter Balão de Dilatação Lineage NC Rx PTCA
+Cateter Balão de Dilatação Lineage™ NC Rx PTCA
 
 25351.076398/2025-62 / 10360810088
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 0643282254
 
-Cateter Balão de Dilatação Lineage Rx PTCA
+Cateter Balão de Dilatação Lineage™ Rx PTCA
 
 25351.031731/2025-12 / 10360810087
 
@@ -384,7 +384,7 @@ Cateterer Ventricular Codman com Silicone Bactiseal
 
 JJSV PRODUTOS OTICOS LTDA / 58.652.728/0001-88
 
-HEALON ENDOCOAT PRO
+HEALON ENDOCOAT™ PRO
 
 25351.234452/2025-09 / 80147060199
 
@@ -456,7 +456,7 @@ PVP Clinical Grade
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 0394103254
 
-SpermSlow
+SpermSlow™
 
 25351.042090/2025-13 / 80540270050
 
@@ -468,13 +468,13 @@ Sperm Freezing Medium
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 0393368254
 
-ORIGIO® Gradient
+ORIGIO® Gradient™
 
 25351.033306/2025-50 / 80540270043
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 0303229250
 
-SynVitro Hyadase
+SynVitro™ Hyadase
 
 25351.031212/2025-46 / 80540270045
 
@@ -486,7 +486,7 @@ ORIGIO® Sperm Wash
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 0377475254
 
-ORIGIO® Handling
+ORIGIO® Handling™
 
 25351.041234/2025-14 / 80540270049
 
@@ -504,7 +504,7 @@ PVP Medium
 
 8028 - MATERIAL - Registro de Material de Uso Médico / 0377108251
 
-ORIGIO® Gradient 90
+ORIGIO® Gradient™ 90
 
 25351.091788/2026-43 / 80540270044
 
@@ -704,7 +704,7 @@ GRAMPEADOR LINEAR NÃO CORTANTE PANTHER
 
 PASSROD IMPORTAÇÃO E EXPORTAÇÃO DE PRODUTOS PARA SAÚDE LTDA - ME / 26.185.222/0001-10
 
-TRUSTEEL (MONOFILAMENTO EM AÇO INOXIDÁVEL 316 LVM)
+TRUSTEEL™ (MONOFILAMENTO EM AÇO INOXIDÁVEL 316 LVM)
 
 25351.050872/2025-26 / 81504790576
 
@@ -756,7 +756,7 @@ MONOGLYDE® (Poliglecaprone Monofilamento 25)
 
 POLITEC IMPORTAÇÃO E COMÉRCIO LTDA / 43.894.609/0001-64
 
-SurgiClear
+SurgiClear™
 
 25351.241337/2025-82 / 10178010314
 
@@ -928,7 +928,7 @@ Introdutor hemostático
 
 80088 - MATERIAL - Registro de Conjunto de Materiais de Uso Médico / 0698475259
 
-Braidin Introdutor hemostático
+Braidin™ Introdutor hemostático
 
 25351.083269/2025-21 / 80102513698
 
@@ -940,7 +940,7 @@ GEL INJETÁVEL PARA PREENCHIMENTO DE TECIDOS MOLES COM ÁCIDO HIALURÔNICO RETIC
 
 8029 - MATERIAL - Registro de Famílias de Material de Uso Médico / 1631234251
 
-Introdutor hemostático Braidin
+Introdutor hemostático Braidin™
 
 25351.083625/2025-14 / 80102513699
 

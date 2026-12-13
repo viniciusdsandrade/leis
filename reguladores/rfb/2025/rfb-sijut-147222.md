@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147222
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147222/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147222"
-sha256_texto: "380790e0fe3fb7bf9046ba1de632d7800f27b0abad2811d2fd64626f6d346619"
+sha256_texto: "54314396abc384f09974cee51c9f22f77f92ec90cc45a836ff1ac081513b09aa"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 224, de 17 de outubro de 2025
@@ -100,7 +100,7 @@ Lei nº 10.637, de 2002, e do art. 1º, § 3º, inciso IX, da Lei nº 10.833, de
 
 CONCLUSÃO
 
-18. Diante dos fundamentos expostos, soluciona-se a presente consulta, respondendo- se à consulente que:
+18. Diante dos fundamentos expostos, soluciona-se a presente consulta, respondendo-se à consulente que:
 
 18.1. Para fins dos tributos federais, a partir de 1º de janeiro de 2024, as subvenções governamentais para investimento estão regidas pela Lei nº 14.789, de 2023. 18.2. Para os fatos geradores ocorridos a partir de 1º de janeiro de 2024, ante a ausência de previsão legal, não é mais autorizada: 18.2.1. A exclusão do lucro real e do resultado ajustado das receitas decorrentes de subvenções governamentais para investimento, inclusive as decorrentes de incentivo fiscal de ICMS outorgado na modalidade de crédito presumido. 18.2.2. A exclusão das bases de cálculo da Contribuição para o PIS/Pasep e da Cofins, no regime não cumulativo, das receitas decorrentes de subvenções governamentais para investimento, inclusive as decorrentes de incentivo fiscal de ICMS outorgado na modalidade de crédito presumido.
 

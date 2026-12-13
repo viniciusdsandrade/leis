@@ -79,7 +79,7 @@ Ar!. 5° - A utilízaçõo do solo agrícola somente seró permitido mediante um
 
 Ar!. 6° - O planejamento de uso adequado do solo agrícola deveró ser feito independentemente de divisas ou limite de propriedade. quando de interesse público.
 
-Parógralo único - Entende-se por uso adequado o odoçõo de um conjunto de próticas e procedimentos que visem a conservaçõo, melhoramento e recuperoçõo do solo, atendendo o funçao sócio- econômica da propriedade.
+Parógralo único - Entende-se por uso adequado o odoçõo de um conjunto de próticas e procedimentos que visem a conservaçõo, melhoramento e recuperoçõo do solo, atendendo o funçao sócio-econômica da propriedade.
 
 Ar!. 7" Ao poder público estadual compete:
 

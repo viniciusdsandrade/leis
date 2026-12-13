@@ -21,7 +21,7 @@ LEI N.° 5.072 agosto Reajusta vencimento, salários, represen tação, gratific
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os níveis de vencimento, referências, represen- tações e gratificações dos servidores estaduais são reajustados para os va- lores constantes dos Anexos I a XXIV, a esta Lei.
+**Art. 18** - Os níveis de vencimento, referências, representações e gratificações dos servidores estaduais são reajustados para os valores constantes dos Anexos I a XXIV, a esta Lei.
 
 **Art. 29** - São reajustados em 100% (cem por cento):
 
@@ -35,7 +35,7 @@ IV - Os valores das pensões pagas à conta do Tesouro do Es tado.
 
 **Art. 38** - São elevados para:
 
-I - 150% (cento e cinquenta por cento) o índice da Grati- ficação de Atividades Especiais devida às Categorias Funcionais codificadas sob o n° GAJ-1701 a GAJ-1706,
+I - 150% (cento e cinquenta por cento) o índice da Gratificação de Atividades Especiais devida às Categorias Funcionais codificadas sob o n° GAJ-1701 a GAJ-1706,
 
 O NO D. OFICIAL PUBLIA IA DATA 04 : 08 / 1988 Em GABINEIL IV.L DO GOVERNADOR
 
@@ -47,43 +47,43 @@ III - 50% (cinquenta por cento) o índice da Gratifi 90, cação de Risco de Vid
 
 **Art. 49** - É fixado em CZ$ 36.630,00 (trinta e seis mil, seiscentos e trinta cruzados) o valor do soldo do Coronel - a tivo ou inativo - símbolo PM-14, da Polícia Militar, obedecidos pa ra os demais postos ou graduações os índices da Tabela de Escalona mento Vertical da Lei n° 4.975, de 17 de outubro de 1987.
 
-**Art. 50** - Respeitados os critérios de identidade de categoria e/ou a equivalência de funções estabelecidas no arti- go 73, § 19, da Constituição do Estado, os proventos da inativida- de dos servidores civis serão reajustados nos mesmos percentuais concedidos aos servidores em atividade.
+**Art. 50** - Respeitados os critérios de identidade de categoria e/ou a equivalência de funções estabelecidas no artigo 73, § 19, da Constituição do Estado, os proventos da inatividade dos servidores civis serão reajustados nos mesmos percentuais concedidos aos servidores em atividade.
 
 **Art. 69** - O abono que integra as tabelas anexas a esta Lei não se adiciona ao vencimento, salário, provento ou pensão para nenhum efeito, nem servirá de base-de-cálculo para a concessão de outras vantagens, qualquer que seja o fundamento ou pretexto.
 
 **Art. 79** - Se, após os reajustamentos determina - dos por esta Lei, o salário, provento ou pensão do servidor ficar situado abaixo da retribuição fixada para as Referências 1 a 15, Tabela Única, do Anexo I, o valor respectivo será complementado, para que venha a atingir aquele montante.
 
-**Art. 89** - Aos Juizes de Direito e Promotores de Justiça, que contarem tempo de serviço público inferior a 15 (quin ze) anos, é assegurada a percepção, em caráter excepcional, de adicional por tempo de serviço em valor que corresponda ao que fa zem jús os integrantes dessas carreiras quando atingem, em obedi- ência à legislação própria, o equivalente a 03 (três) quinquênios.
+**Art. 89** - Aos Juizes de Direito e Promotores de Justiça, que contarem tempo de serviço público inferior a 15 (quin ze) anos, é assegurada a percepção, em caráter excepcional, de adicional por tempo de serviço em valor que corresponda ao que fa zem jús os integrantes dessas carreiras quando atingem, em obediência à legislação própria, o equivalente a 03 (três) quinquênios.
 
-**§ 10** - A percepção da vantagem não servirá de ba se-de-cálculo para outras concessões que tenham, como fundamento, o fator tempo de serviço nem implicará qualquer acréscimo ao efe- tivamente prestado.
+**§ 10** - A percepção da vantagem não servirá de ba se-de-cálculo para outras concessões que tenham, como fundamento, o fator tempo de serviço nem implicará qualquer acréscimo ao efetivamente prestado.
 
 **§ 20** - A concessão cessa automaticamente a partir do dia em que os integrantes das carreiras contempladas no "caput" venham a atingir 15 (quinze ) anos de serviço público.
 
 **Art. 99** - A Gratificação de Produtividade insti - tuída pela Lei n° 3.600, de 14 de novembro de 1969, e art. 197, in ciso V, da Lei Complementar n° 39, de 26 de dezembro de 1985, será atribuída mediante o sistema de pontos, até o limite de 300 (trezen tos), correspondendo o valor de cada um a:
 
-I - 0,2 (dois décimos) da Unidade Fiscal de Refe- rência - UFR-Pb, para os integrantes da Categoria Funcional Agente Fiscal da Fazenda Estadual, código TAF-501;
+I - 0,2 (dois décimos) da Unidade Fiscal de Referência - UFR-Pb, para os integrantes da Categoria Funcional Agente Fiscal da Fazenda Estadual, código TAF-501;
 
 II - 0,15 (quinze centésimos) da Unidade Fiscal de Referência - UFR-Pb, para os integrantes da Categoria Funcional Auxiliar de Fiscalização de Mercadorias em Trânsito, código AFMT- 502, e para servidores credenciados na forma prevista do § 29, do
 
 art. 109, da Lei n° 4.125, de 27 de dezembro de 1979, com a reda - ção dada pela Lei n° 4.591, de 20 de julho de 1984.
 
-**§ 19** - A forma e condições de percepção da Grati- ficação de Produtividade serão estabelecidas em Decreto do Poder Executivo.
+**§ 19** - A forma e condições de percepção da Gratificação de Produtividade serão estabelecidas em Decreto do Poder Executivo.
 
 **§ 29** - O valor da Gratificação de Produtividade será calculado, trimestralmente, tomando-se por base a Unidade Fis cal de Referência - UFR-Pb do segundo mês de cada trimestre civil imediatamente anterior aquele em que essa for devida.
 
-**§ 30** - A variação da Gratificação de Produtivida- de não poderá ser superior ao indice de incremento nominal da re - ceita do Imposto sobre Operações Relativas à Circulação de Mercado rias verificado entre os últimos meses dos dois trimestres civis imediatamente anteriores.
+**§ 30** - A variação da Gratificação de Produtividade não poderá ser superior ao indice de incremento nominal da re - ceita do Imposto sobre Operações Relativas à Circulação de Mercado rias verificado entre os últimos meses dos dois trimestres civis imediatamente anteriores.
 
 **§ 49** - São fixados em CZ$ 443,00 (quatrocentos e quarenta e três cruzados) e CZ$ 333,00 (trezentos e trinta e três cruzados), respectivamente, os valores do ponto de produtividade nos meses de agosto e setembro de 1988, para as categorias funcio nais de que tratam os incisos I e II, deste artigo.
 
 **Art. 10** - Fica classificado no simbolo SE-2, cargo em comissão de Procurador Geral do Tribunal de Contas do Es tado.
 
-Art. 1l - Fica o Chefe do Poder Executivo autoriza do a conceder, mediante decreto, acréscimo pecuniário aos servido- res estadusis utilizando como critério básico o incremento da recei ta do imposto sobre Operações Relativas à Circulação de Mercadori - as .
+Art. 1l - Fica o Chefe do Poder Executivo autoriza do a conceder, mediante decreto, acréscimo pecuniário aos servidores estadusis utilizando como critério básico o incremento da recei ta do imposto sobre Operações Relativas à Circulação de Mercadori - as .
 
 **Art. 12** - Para atender os encargos decorrentes da aplicação desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, crédito suplementar até o limite de Cz$ 20.000.000.000,00 (vinte bilhões de cruzados).
 
 **Art. 13** - Ficam revogados o inciso IV, do art. 88 e o art. 91, e seu Parágrafo Único, da Lei n° 4.273, de 21 de agos to de 1981; a Lei n° 4.225, de 30 de janeiro de 1981, e demais dis posições que colidam com a presente Lei.
 
-**Art. 14** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos financeiros de 18 de agos- to de 1988. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto de 1988; 1009 da Proclamação da República. Jane TARCISIO DE MIRANDA BURITY GOVERNADOR
+**Art. 14** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos financeiros de 18 de agosto de 1988. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de agosto de 1988; 1009 da Proclamação da República. Jane TARCISIO DE MIRANDA BURITY GOVERNADOR
 
 VENCIMENTO 15.552 CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO QUADRO: PERMANENTE DO ESTADO (Lei n° 3.625/70) REFERENCIAS 01 a 15 TABELA ONICA SERVIÇO
 

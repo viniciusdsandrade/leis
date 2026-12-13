@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado no âmbito da Administração Direta Estadual o Sistema Financeiro da CONTA ÚNICA, para a movi - mentação dos RECURSOS MONETÁRIOS DO ESTADO DA PARAÍBA.
 
-**§ 1º** - O Poder Executivo manter no BANCO DO ESTA- DO DA PARAÍBA S/A - BEP - uma só CONTA CORRENTE, em nome do GOVER- NO DO ESTADO, destinada a movimentar todos os recursos financeiros, pertencentes ao Estado, ou postos à sua disposição.
+**§ 1º** - O Poder Executivo manter no BANCO DO ESTADO DA PARAÍBA S/A - BEP - uma só CONTA CORRENTE, em nome do GOVERNO DO ESTADO, destinada a movimentar todos os recursos financeiros, pertencentes ao Estado, ou postos à sua disposição.
 
-**§ 2º** - Através de Regulamento específico a ser bai xado pelo PODER EXECUTIVO, serão enumeradas as exceções decorren- tes do parágrafo anterior.
+**§ 2º** - Através de Regulamento específico a ser bai xado pelo PODER EXECUTIVO, serão enumeradas as exceções decorrentes do parágrafo anterior.
 
 **Art. 2°** - A movimentação da CONTA ÚNICA obedecerá aos limites dos cronogramas de desembolso dos recursos previstos na programação financeira, conforme o disposto no Art. 51 e seus parágrafos, da Lei n° 3.654/71.
 
-**Art. 3°** - Os recursos fixados na PROGRAMAÇÃO FINAN CEIRA serão postos à disposição das Unidades Orçamentárias, median te a abertura de creditos autorizados, através de ORDENS DE PROVI- SÃO DE CRÉDITO.
+**Art. 3°** - Os recursos fixados na PROGRAMAÇÃO FINAN CEIRA serão postos à disposição das Unidades Orçamentárias, median te a abertura de creditos autorizados, através de ORDENS DE PROVISÃO DE CRÉDITO.
 
 **Art. 4º** - Os recursos referidos no artigo anterior
 
@@ -37,11 +37,11 @@ ONCIAL
 
 2 . serão movimentados pelas Unidades Orçamentárias, mediante emissão de ORDENS DE SAQUE nominais.
 
-**§ 1°** - Para cada Orden de Pagamento da DESPESA OR- ÇAMENTARIA ou EXTRAORÇAMENTARIA, será emitida uma ORDEM DE SAQUE.
+**§ 1°** - Para cada Orden de Pagamento da DESPESA ORÇAMENTARIA ou EXTRAORÇAMENTARIA, será emitida uma ORDEM DE SAQUE.
 
 **§ 2°** - As ORDENS DE SAQUE das despesas EXTRAORÇA - MENTÁRIAS só serão expedidas pela SECRETARIA DAS FINANÇAS.
 
-**Art. 5°** - Os Órgãos Centrais de Administração Ge- ral poderão movimentar, através de ORDENS DE SAQUE, os créditos que lhes sejam autorizados, mediante ORDENS DE TRANSFERÊNCIA DE CREDI- TO, emitidas pelas Unidades Titulares, para essa finalidade.
+**Art. 5°** - Os Órgãos Centrais de Administração Geral poderão movimentar, através de ORDENS DE SAQUE, os créditos que lhes sejam autorizados, mediante ORDENS DE TRANSFERÊNCIA DE CREDITO, emitidas pelas Unidades Titulares, para essa finalidade.
 
 **Art. 6º** - Os Órgãos Fazendários integrantes do Sis tema de Arrecadação Estadual não efetuarão, com os recursos recebi dos, pagamentos de despesa, sob qualquer título Orçamentário ou Ex traorçamentário. Parágrafo Unico - As despesas que devam ser pagas no Interior do Estado obedecerão ao regime de Adiantamento, de que trata o capitulo IV, da Lei Estadual n° 3.654/71.
 
@@ -49,11 +49,11 @@ ONCIAL
 
 **§ 1º** - Considera-se saldo de creditos providos, po rém não utilizados para efeito de cancelamento, a diferença entre o total dos créditos autorizados e das ORDENS DE SAQUE emitidas até 31 de dezembro de cada ano.
 
-**§ 2°** - As Unidades Orçamentárias somente emitirão ORDENS DE SAQUE, a conta de créditos que lhes tenham sido provi- dos, até 31 de dezembro do mesmo exercício, considerando-se REJEI- TADAS E CANCELADAS as que estejam em desacordo com esta disposição
+**§ 2°** - As Unidades Orçamentárias somente emitirão ORDENS DE SAQUE, a conta de créditos que lhes tenham sido providos, até 31 de dezembro do mesmo exercício, considerando-se REJEITADAS E CANCELADAS as que estejam em desacordo com esta disposição
 
 **Art. 8°** - O controle da CONTA ÚNICA sera exercido privativamente pela Secretaria das Finanças ou por ela delegado.
 
-Parágrafo Único - Compete à Secretaria das Finan- ças a emissão de cheques contra a CONTA ÚNICA.
+Parágrafo Único - Compete à Secretaria das Finanças a emissão de cheques contra a CONTA ÚNICA.
 
 3.
 

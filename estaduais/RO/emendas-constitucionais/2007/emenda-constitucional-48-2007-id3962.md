@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 048/2006
 
-Acrescenta o inciso I ao § 4° do artigo 20 da Constitui- ção do Estado.
+Acrescenta o inciso I ao § 4° do artigo 20 da Constituição do Estado.
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional:
 

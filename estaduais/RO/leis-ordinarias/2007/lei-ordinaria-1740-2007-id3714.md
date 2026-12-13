@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1740, DE 13 DE JUNHO DE 2007. Declara de utilidade pública a Associação Educacio- nal Dimensão, com sede no Município de Cerejeiras.
+LEI N° 1740, DE 13 DE JUNHO DE 2007. Declara de utilidade pública a Associação Educacional Dimensão, com sede no Município de Cerejeiras.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica declarada de utilidade pública a Associação Educacional Dimensão, com sede no Mu- nicípio de Cerejeiras.
+**Art. 1°.** Fica declarada de utilidade pública a Associação Educacional Dimensão, com sede no Município de Cerejeiras.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 13 de junho de 2007, 119° da República. IVO NARCISO CASSÓL Governador

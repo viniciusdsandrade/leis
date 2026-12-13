@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mercedes.pr.leg.br/norma/1433"
 fonte_texto: "https://sapl.mercedes.pr.leg.br/media/sapl/public/normajuridica/2015/1433/resolucao_0002_2015.pdf"
 sha256_fonte: "b02ba29f3f3e443f6405d10d6020b391ffb8c390314f4832b0bbe7ad9f9e3d67"
-sha256_texto: "5383d1d99de5d33f521586d237a6156e197cf8e855dcb87acea31492a354b86f"
+sha256_texto: "0925278849d7adb34af9a4a978095822a6bf8134973c03a66a9bbb2abcc4a3cf"
 baixado_em: "2026-10-16"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-16"
 
 CAMARA MUNICIPAL DE MERCEDES Estado do Paraná
 
-Resolução nº002/2015 Ementa:Dispõe sobre reconhecimento da Câmara Municipal de Merce- des à condição de Membro da Associação de Câmara e Verea- ores do Oeste do Paraná-ACAMOP.
+Resolução nº002/2015 Ementa:Dispõe sobre reconhecimento da Câmara Municipal de Mercedes à condição de Membro da Associação de Câmara e Verea- ores do Oeste do Paraná-ACAMOP.
 
 FAÇO SABER, que a Câmara de Vereadores de Mercedes, Estado do Paraná aprovou e, eu, Presidente, promulgo a seguinte Resolução:
 

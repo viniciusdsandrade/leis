@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 18 - priado, com a derominação de INSTITUTO AGRÍCOLA PROFISSIONAL PRESI- DENTE JOÃO PESSOA.
+- 18 - priado, com a derominação de INSTITUTO AGRÍCOLA PROFISSIONAL PRESIDENTE JOÃO PESSOA.
 
 **Art. 22** - Fica o Govêrno do Estado autorizado a re - formar o regimento de antiga Escola Profissicral "Presidente João Pessoa", adaptordo-a as suas rovas finalidades.
 
-Art. 3ª - Para ocorrer às despesas com a transferên- cia e novas instalações do Instituto. previsto por esta Lei, fica o Poder Executivo autorizalo a abrir o crédito esrecial de oitocentos mil cruzeiros (G$ 800.000,00).
+Art. 3ª - Para ocorrer às despesas com a transferência e novas instalações do Instituto. previsto por esta Lei, fica o Poder Executivo autorizalo a abrir o crédito esrecial de oitocentos mil cruzeiros (G$ 800.000,00).
 
 **Art. 1º** - Terá a vigência de três (3) exercícios crédito aberto pela presente lei, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pes son, 4 de janeiro de 1952; 64º da Proclamação da República. JOSÉ AMERICO Luís Rodrigues de Souza (Publicado no "Diário Oficial" de 12.1.52). 1 11 1 9 ILI R° 721, de 4 de jareiro de 1052 Reestrutura o Departamento de Saú de • O GOVERIDOR DO ESTADO DA PARAIBA: Faço suber que o Poder Legislativo decreta e eu san ciono a seguinte rel:
 
@@ -95,7 +95,7 @@ b) Manicômio Judiciário (NºJ);
 
 c) Instituto de Neuro-Psiquiatris Infentil (INPI).
 
-VIII- Divisão dos Serviços Distritais (DSD), compreen- dendo:
+VIII- Divisão dos Serviços Distritais (DSD), compreendendo:
 
 a) Unidades Senitárias;
 
@@ -107,13 +107,13 @@ título de médico. de Saúde Pública, incumbindo-lhe a chefia dos serviços t�
 
 - 21 -
 
-**Art. 4º** - O Conselho Técrico, orgão consultivo do De partamento de Saúde, será constituido dos seguintes membros: Diretor Geral do DS, como Presidente. Diretor da Divisão Técnica, Diretor de Divisão de Proteção à Maternidade, à In - fância e à Adolescência, Diretor da Divisão de Laboratórios, Diretor da Divisao de Assistência Médico-Hospitalar, Diretor do Serviço de Assistência a Psicopatas, Diretor da Divisão dos Serviços Distritais. Parágrafo úrico - O Conselho reger-se-á pelo respec- tivo regimento interno e seus membros terão função absolutamente ho norífica.
+**Art. 4º** - O Conselho Técrico, orgão consultivo do De partamento de Saúde, será constituido dos seguintes membros: Diretor Geral do DS, como Presidente. Diretor da Divisão Técnica, Diretor de Divisão de Proteção à Maternidade, à In - fância e à Adolescência, Diretor da Divisão de Laboratórios, Diretor da Divisao de Assistência Médico-Hospitalar, Diretor do Serviço de Assistência a Psicopatas, Diretor da Divisão dos Serviços Distritais. Parágrafo úrico - O Conselho reger-se-á pelo respectivo regimento interno e seus membros terão função absolutamente ho norífica.
 
-**Art. 5º** - Oportunamente, a juizo do Govêrro do Esta- do, merao criadas as seguintes carreiras privativas do Departamento de Saúde: médico sanitarista, técnico de laboratório, escrevente mi croscopista, visitadora sanitária, guarda sanitário e atendente.
+**Art. 5º** - Oportunamente, a juizo do Govêrro do Estado, merao criadas as seguintes carreiras privativas do Departamento de Saúde: médico sanitarista, técnico de laboratório, escrevente mi croscopista, visitadora sanitária, guarda sanitário e atendente.
 
 § 1ª - Além de outras exigências legais, constituem requisitos para ingresso nas carreiras especificadas nêste artigo:
 
-a) para a carreira de Médico sanitarista - o Cursode Saúde Pública do Departamento Nacional de Saúde, ou equivalente re- conhecido por aquele Departamento;
+a) para a carreira de Médico sanitarista - o Cursode Saúde Pública do Departamento Nacional de Saúde, ou equivalente reconhecido por aquele Departamento;
 
 b) para a carreira de Técnico de Laboratório - o res pectivo curso de especialização, dando-se preferência aos que já exerçam as funções de escrevente-microscopista há mais de circo a - поз;
 

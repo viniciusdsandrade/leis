@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FELIC
 fonte: "https://sapl.campinas.sp.leg.br/norma/9682"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/9682/9682_texto_integral.pdf"
 sha256_fonte: "27c68c9b2c2a672e342831d7654ad68ac1cfcb66f6f8336a272a876809f9fc02"
-sha256_texto: "d914d6fc11f1d9b01c7a3e1de0b230722ba7086005d5fbbf6fa1ba80805a1927"
+sha256_texto: "7c6ab552c36b84478540ef4cc86e63aab3ac8840313220aae2d0e3749e8e1a64"
 baixado_em: "2026-10-22"
 ---
 
@@ -139,7 +139,7 @@ IV - transporte adequado para o animal;
 
 V - apresentação de cópia do Imposto Territorial Rural (ITR) da propriedade localizada em área rural para a qual o animal será obrigatoriamente destinado.
 
-**Parágrafo único** - Se o imóvel de que trata o inciso V não estiver em nome do proprietário do animal, este deverá apresentar documento subscrito pelo proprietário do imóvel, que será co- responsável pela permanência do animal no local.
+**Parágrafo único** - Se o imóvel de que trata o inciso V não estiver em nome do proprietário do animal, este deverá apresentar documento subscrito pelo proprietário do imóvel, que será co-responsável pela permanência do animal no local.
 
 **Art. 15** - Para fins de resgate, se o proprietário informar que seu animal lhe foi subtraído mediante roubo ou furto, e que a infração a esta lei foi cometida por quem dele se apoderou, deverá apresentar o respectivo Boletim de Ocorrência, obedecido ao disposto no artigo 13 e seus parágrafos.
 

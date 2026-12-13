@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/46532"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/46532/46532_texto_integral.pdf"
 sha256_fonte: "7c311cede87b0f906cfab98271ba13ac629d041c65b652cc285c1fa00f3f2d30"
-sha256_texto: "d12457a88afc5daba8efc494e44488003a9d5d95a4fac5117a99b3a832e883d4"
+sha256_texto: "d65aabd48a4d05bc1c025a863b64880d618ea4e90aae5ea11910ccd436dbe1ec"
 baixado_em: "2026-10-21"
 ---
 
@@ -1077,7 +1077,7 @@ a) frontal e de fundos:
 
 1. 5,00m (cinco metros) para a parte da edificação com altura menor ou igual a 100,00m (cem metros);
 
-2. na parte da edificação que tiver altura maior que 100,00m (cem metros), aplica- se a fórmula:
+2. na parte da edificação que tiver altura maior que 100,00m (cem metros), aplica-se a fórmula:
 
 RF >= 5 + [(h-100)/2,6] x 0,35 sendo: RF= recuo frontal e de fundos, h= altura da edificação;
 
@@ -1305,7 +1305,7 @@ IV - acesso indireto: acesso à vaga feito a partir de área de estacionamento o
 
 V - acesso com faixa de desaceleração: acesso em que a ligação entre a via pública e a área de estacionamento interna ao imóvel dispõe de trecho paralelo à via, que permite a redução de velocidade para ingressar ao estacionamento;
 
-VI - acesso com área de acumulação: acesso em que haja área de parada sufi ciente para conter parte da demanda ao estacionamento, entre o dispositivo de controle de acesso e o alinhamento do imóvel, não podendo ocupar a faixa de desaceleração, quando houver.
+VI - acesso com área de acumulação: acesso em que haja área de parada suficiente para conter parte da demanda ao estacionamento, entre o dispositivo de controle de acesso e o alinhamento do imóvel, não podendo ocupar a faixa de desaceleração, quando houver.
 
 **Art. 93.** O acesso ao imóvel conforme o tipo de ocupação e zoneamento deverá respeitar os parâmetros estabelecidos na Tabela 2 do Anexo V.
 
@@ -1505,7 +1505,7 @@ AD= (AEFPcoberta X 1) + (AEFPdescoberta X 0,5) sendo: AD= área a ser descontada
 
 **Art. 113.** A profundidade do EFP de alargamento será medida perpendicularmente a partir do alinhamento em que se situar até a divisa ou alinhamento oposto.
 
-**Parágrafo único.** Nos casos em que a forma do lote for irregular, adota-se a profun- didade média.
+**Parágrafo único.** Nos casos em que a forma do lote for irregular, adota-se a profundidade média.
 
 **Art. 114.** O EFP poderá conter Área de Paisagismo e Ajardinamento – APAj, desde que não prejudique a permeabilidade visual e não configure obstáculo à livre circulação entre o passeio público e o EFP, respeitando-se ainda:
 
@@ -2035,7 +2035,7 @@ b) quando existir cobertura para proteção de veículos, a área não será com
 
 c) havendo mais de uma portaria, as demais poderão ser dispensadas de instalação sanitária e ter área inferior a 10,00m2 (dez metros quadrados);
 
-XIII - as áreas destinadas ao lazer e às atividades sociais, cobertas e descobertas, deverão ter, no mínimo, 5% (cinco por cento) da área do lote ou gleba, observando- se quanto a sua localização as seguintes condições:
+XIII - as áreas destinadas ao lazer e às atividades sociais, cobertas e descobertas, deverão ter, no mínimo, 5% (cinco por cento) da área do lote ou gleba, observando-se quanto a sua localização as seguintes condições:
 
 a) deverão estar separadas da área de circulação e dos locais de estacionamento de veículos, das instalações de gás e dos depósitos de lixo, garantindo-se aspectos relativos à segurança;
 
@@ -2665,7 +2665,7 @@ I - produção de habitação para a retirada de famílias em área de risco e d
 
 II - regularização e urbanização de áreas ocupadas; e
 
-III - produção de habitação para famílias com renda inferior a 5 (cinco) salários- mínimos.
+III - produção de habitação para famílias com renda inferior a 5 (cinco) salários-mínimos.
 
 **§ 2º** O valor da contrapartida fixada no caput deste artigo poderá ser pago em espécie ou em lotes urbanizados de 126,00m² (cento e vinte e seis metros quadrados), devendo se dar nas seguintes formas:
 

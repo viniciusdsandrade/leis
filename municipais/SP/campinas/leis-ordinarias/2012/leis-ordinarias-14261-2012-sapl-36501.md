@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ELCIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36501"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36501/36501_texto_integral.pdf"
 sha256_fonte: "8e48534036d00a23ef75ca23dc41f4cf38f75c983ce9edb8541c1db3d72eec5e"
-sha256_texto: "456bcecfa841406f4d03480ff414867b701b73797a1ffa7bb74960c674b8e17c"
+sha256_texto: "0ad0e2a094d61d6c1a578b32c639dfe06114b04406ff6afd33467bebd1c475ac"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,11 +23,11 @@ LEI Nº 14.261 DE 10 DE MAIO DE 2012 DISPÕE SOBRE A REALIZAÇÃO DE PALESTRAS S
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Deverão ser realizadas palestras sobre orientação proﬁssional nas escolas da rede municipal de ensino do Município de Campinas, a ﬁm de auxiliar o aluno a decidir sua vida proﬁssional.
+**Art. 1º** Deverão ser realizadas palestras sobre orientação profissional nas escolas da rede municipal de ensino do Município de Campinas, a fim de auxiliar o aluno a decidir sua vida profissional.
 
 **Art. 2º** As palestras mencionadas no artigo anterior deverão ser realizadas para os alunos a partir da 8ª série, sendo essas ministradas dentro dos horários normais das escolas municipais.
 
-**Art. 3º** Para a realização das palestras sobre orientação proﬁssional, o Município poderá realizar parcerias com os mais diversos tipos de proﬁssionais liberais, sendo que cada um deles poderá expor sua própria experiência proﬁssional aos alunos.
+**Art. 3º** Para a realização das palestras sobre orientação profissional, o Município poderá realizar parcerias com os mais diversos tipos de profissionais liberais, sendo que cada um deles poderá expor sua própria experiência profissional aos alunos.
 
 Art 4º Caberá à direção da escola, providenciar e organizar as palestras, estipulando data, horário e palestrante.
 

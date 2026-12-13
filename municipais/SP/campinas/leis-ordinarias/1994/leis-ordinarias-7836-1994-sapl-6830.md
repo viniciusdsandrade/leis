@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REVOGA A LEI 6194."
 fonte: "https://sapl.campinas.sp.leg.br/norma/6830"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6830/6830_texto_integral.pdf"
 sha256_fonte: "cf583799e31b1c1f6634adeb73319d02b3e98214c99642971b00b3f11258dfd1"
-sha256_texto: "7782dae37d22aa73260cd2c1c802ed2b274d998994775f1890516860aefeb97e"
+sha256_texto: "3fa4161ca9ad5ed0b603f87ad9947a8cb03b951f757c9633b16d8f3266f00ec5"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ Artigo 4º- O pagamento dos preços referidos no artigo anterior poderá ser fei
 
 § 2º- Na hipótese de pagamento a prazo, o preço poderá ser parcelado em até 12 prestações mensais, iguais mensais, iguais e sucessivas, representadas por notas promissórias expressas em UFMC, devendo a primeira parcela ser satisfeita no ato da outorga da escritura, que será lavrada dentro do prazo de ate 30 (trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no mesmo dia dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-§ 3º- No caso de pagamento parcelado observar- se -á o seguinte:
+§ 3º- No caso de pagamento parcelado observar-se -á o seguinte:
 
 a) O preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações;
 

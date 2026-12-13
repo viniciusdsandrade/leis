@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37906"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37906/37906_texto_integral.pdf"
 sha256_fonte: "a7a977ee892cbd7a3d3a0992f1e7ecbffab574fd7978d8f55778682bcd9dfc47"
-sha256_texto: "5a3c1dd1324b908b6fb80b6c50d534ed016638222ba25436114043a3879eaf19"
+sha256_texto: "04df2b086ad9e74074c4bcd900d94c01a2bb51f089af7ec7f137d1b2edbf0783"
 baixado_em: "2026-10-21"
 ---
 
@@ -45,7 +45,7 @@ VIII - estacionamentos rotativos instalados ao longo das vias e logradouros muni
 
 Art. 2º- Os projetos de implantação das infra-estruturas de mobilidade urbana, quando houver autorização para exploração de publicidade, deverão contemplar as características, dimensões, quantidades, localização e deverão obedecer as normas gerais atinentes à exploração publicitária, conforme previsto no regulamento desta Lei ou nas legislações já existentes.
 
-Art. 3º- A autorização e cobrança de eventual outorga para exploração de publicidade nos equipamentos da infra-estrutura de mobilidade urbana fi carão a cargo exclusivo da EMDEC.
+Art. 3º- A autorização e cobrança de eventual outorga para exploração de publicidade nos equipamentos da infra-estrutura de mobilidade urbana ficarão a cargo exclusivo da EMDEC.
 
 **Parágrafo único.** A licença especial para a publicidade realizada ao longo das vias públicas deverá ser previamente autorizada pela SETEC.
 
@@ -57,7 +57,7 @@ Art. 4º- Fica a EMDEC autorizada, mediante prévio procedimento licitatório, a
 
 § 3º- As concessões de que tratam esta Lei Complementar terão prazo máximo de até 30 (trinta) anos, incluídas eventuais prorrogações.
 
-**Art. 4º-A** - Fica a EMDEC também autorizada a firmar parcerias com a iniciativa privada, em troca de publicidade ao longo do referido sistema, através de norma a ser regulamentada pela própria Empresa Municipal, a fi m de se viabilizar o sistema cicloviário do Município, criado pela Lei nº 13.288/2008 e em consonância como os incisos I e II, do § 1º, do art. 1º, desta Lei Complementar.
+**Art. 4º-A** - Fica a EMDEC também autorizada a firmar parcerias com a iniciativa privada, em troca de publicidade ao longo do referido sistema, através de norma a ser regulamentada pela própria Empresa Municipal, a fim de se viabilizar o sistema cicloviário do Município, criado pela Lei nº 13.288/2008 e em consonância como os incisos I e II, do § 1º, do art. 1º, desta Lei Complementar.
 
 Art. 5º- Para a execução do disposto nesta Lei fica a EMDEC autorizada a:
 
@@ -65,7 +65,7 @@ I - utilizar recursos provenientes do ônus das concessões das infra-estruturas
 
 II - explorar diretamente, ou através do concessionário, com exclusividade a publicidade nas infra-estruturas de mobilidade urbana previstas nesta Lei;
 
-III - explorar diretamente, ou através do concessionário, a locação de espaços ou equipamentos instalados de forma permanente ou temporária no interior das infra- estruturas de mobilidade urbana pertencentes ao sistema de transportes do Município sob sua gestão;
+III - explorar diretamente, ou através do concessionário, a locação de espaços ou equipamentos instalados de forma permanente ou temporária no interior das infra-estruturas de mobilidade urbana pertencentes ao sistema de transportes do Município sob sua gestão;
 
 IV - utilizar recursos oriundos de convênios, contrapartidas, doações, transferências do Município ou de outros entes da federação, e de organismos de financiamento privados ou públicos;
 

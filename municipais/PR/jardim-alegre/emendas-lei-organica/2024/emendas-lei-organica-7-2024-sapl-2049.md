@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; A Emenda à Lei Orgâni
 fonte: "https://sapl.jardimalegre.pr.leg.br/norma/2049"
 fonte_texto: "https://sapl.jardimalegre.pr.leg.br/media/sapl/public/normajuridica/2024/2049/emenda_a_lei_organica_07-2024_-_lei_organica_nova.pdf"
 sha256_fonte: "afed1296ba0e428c17a1df240f29a848ac6e46f1ec67d1364a0656632ccf8055"
-sha256_texto: "64132859fc7f69ecc2d69f04374cc8d83e682acb89da0cee56fda5eefe722534"
+sha256_texto: "1ac8300a58b8cb9dedff0d5ec655974f7125423e40dd603e20117247443400a4"
 baixado_em: "2026-10-15"
 ---
 
@@ -609,7 +609,7 @@ VII - autorizar veículos e maquinários do Município a se deslocarem para fora
 
 VIII - conhecer da renúncia do Prefeito e do Vice-Prefeito;
 
-IX - nos casos previstos em lei, declarar a perda do mandato, bem como processar e julgar o Prefeito ou seu substituto, e os Vereadores, por infrações político- administrativas, observando o procedimento previsto na legislação federal pertinente
+IX - nos casos previstos em lei, declarar a perda do mandato, bem como processar e julgar o Prefeito ou seu substituto, e os Vereadores, por infrações político-administrativas, observando o procedimento previsto na legislação federal pertinente
 
 X - destituir do cargo o Prefeito e o Vice-Prefeito após condenação transitada em julgado por crime comum ou de responsabilidade;
 
@@ -977,7 +977,7 @@ XX - exercer a Chefia do Poder Executivo Municipal, nos casos previstos em lei;
 
 XXI - representar sobre a inconstitucionalidade de lei ou ato normativo municipal;
 
-XXII - administrar o pessoal da Câmara Municipal, fazendo lavrar e assinando os atos de nomeação, promoção, progressão, reclassificação, exoneração, aposentadoria, concessão de férias e de licença(s), atribuindo aos servidores públicos do Poder Legislativo vantagens legalmente autorizadas, determinando a apuração de responsabilidade administrativa, civil e criminal de funcionários faltosos e aplicando- lhes penalidades, julgando os recursos hierárquicos de servidores públicos da Câmara Municipal e praticando quaisquer outros atos atinentes à essa área de sua gestão;
+XXII - administrar o pessoal da Câmara Municipal, fazendo lavrar e assinando os atos de nomeação, promoção, progressão, reclassificação, exoneração, aposentadoria, concessão de férias e de licença(s), atribuindo aos servidores públicos do Poder Legislativo vantagens legalmente autorizadas, determinando a apuração de responsabilidade administrativa, civil e criminal de funcionários faltosos e aplicando-lhes penalidades, julgando os recursos hierárquicos de servidores públicos da Câmara Municipal e praticando quaisquer outros atos atinentes à essa área de sua gestão;
 
 XXIII - determinar a instauração de processo administrativo de licitação ou de contratação direta para contratações administrativas de competência da Câmara Municipal;
 
@@ -1809,7 +1809,7 @@ IV - praticar atos pertinentes às atribuições que lhe forem outorgadas ou del
 
 ##### Seção IX Da Procuradoria-Geral do Município
 
-**Art. 92.** A Procuradoria-Geral do Município é instituição permanente e essencial à justiça, diretamente vinculada ao Prefeito e integrante de seu gabinete, incumbindo- lhe, por meio de seus membros, a defesa da ordem jurídica e do regime democrático, a representação do Município, judicial e extrajudicialmente, cabendo-lhe as atividades de consultoria e assessoramento jurídico ao Poder Executivo do Município de Jardim Alegre.
+**Art. 92.** A Procuradoria-Geral do Município é instituição permanente e essencial à justiça, diretamente vinculada ao Prefeito e integrante de seu gabinete, incumbindo-lhe, por meio de seus membros, a defesa da ordem jurídica e do regime democrático, a representação do Município, judicial e extrajudicialmente, cabendo-lhe as atividades de consultoria e assessoramento jurídico ao Poder Executivo do Município de Jardim Alegre.
 
 **§ 1º** São princípios institucionais da Procuradoria-Geral do Município a unidade, a indivisibilidade, a indisponibilidade da tutela do interesse público e a autonomia
 
@@ -2767,7 +2767,7 @@ I - a concessão, por qualquer outro ente da Federação, de garantias ao ente e
 
 II - a tomada de operação de crédito por parte do Município com outro ente da Federação, diretamente ou por intermédio de seus fundos, autarquias, fundações ou empresas estatais dependentes, ainda que sob a forma de novação, refinanciamento ou postergação de dívida contraída anteriormente, ressalvados os financiamentos destinados a projetos específicos celebrados na forma de operações típicas das agências financeiras oficiais de fomento.
 
-**Art. 148.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo municipal, ser- lhes-ão entregues, em duodécimos, até o dia 20 (vinte) de cada mês.
+**Art. 148.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo municipal, ser-lhes-ão entregues, em duodécimos, até o dia 20 (vinte) de cada mês.
 
 **§ 1º** É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais.
 
@@ -3069,7 +3069,7 @@ DA ORDEM SOCIAL
 
 ##### Seção I Disposição Geral
 
-**Art. 168.** A ordem social tem como base o primado do trabalho e como objetivo o bem- estar e a justiça sociais.
+**Art. 168.** A ordem social tem como base o primado do trabalho e como objetivo o bem-estar e a justiça sociais.
 
 **§ 1º** São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Lei Orgânica e da Constituição Federal.
 
@@ -3473,13 +3473,13 @@ XII - incentivar o estudo, a pesquisa de tecnologias e a inovação para o uso r
 
 XIII - garantir área verde mínima, na forma definida em lei, para cada habitante.
 
-**§ 2º** O Município tornará obrigatória a destinação de área verde para lazer e bem- estar da população, prioritariamente, nas creches, escolas e núcleos habitacionais.
+**§ 2º** O Município tornará obrigatória a destinação de área verde para lazer e bem-estar da população, prioritariamente, nas creches, escolas e núcleos habitacionais.
 
 **§ 3º** É dever do Município elaborar e implantar, através de lei, o Plano Municipal do Meio Ambiente e Recursos Naturais, que contemplará a necessidade de conhecimento das características e recursos dos meios físico e biológico, de diagnóstico de sua utilização, e definição de diretrizes para seu melhor aproveitamento no processo de desenvolvimento econômico-social.
 
 **§ 4º** O Município firmará convênios para sistemática arborização das faixas de terras previstas na Lei Federal n.º 6.766, de 19 de dezembro de 1979.
 
-**§ 5º** O Município criará o Fundo Municipal do Meio Ambiente, provido por recursos orçamentários próprios, de outras esferas de governo, de entidades não- governamentais ou de outras fontes, para financiar o Plano Municipal de Meio Ambiente e Recursos Naturais.
+**§ 5º** O Município criará o Fundo Municipal do Meio Ambiente, provido por recursos orçamentários próprios, de outras esferas de governo, de entidades não-governamentais ou de outras fontes, para financiar o Plano Municipal de Meio Ambiente e Recursos Naturais.
 
 **§ 6º** O Município criará o Conselho Municipal do Meio Ambiente, que terá funções consultivas e deliberativas na execução de políticas públicas municipal do meio ambiente.
 
@@ -4293,7 +4293,7 @@ VII - autorizar veículos e maquinários do Município a se deslocarem para fora
 
 VIII - conhecer da renúncia do Prefeito e do Vice-Prefeito;
 
-IX - nos casos previstos em lei, declarar a perda do mandato, bem como processar e julgar o Prefeito ou seu substituto, e os Vereadores, por infrações político- administrativas, observando o procedimento previsto na legislação federal pertinente
+IX - nos casos previstos em lei, declarar a perda do mandato, bem como processar e julgar o Prefeito ou seu substituto, e os Vereadores, por infrações político-administrativas, observando o procedimento previsto na legislação federal pertinente
 
 X - destituir do cargo o Prefeito e o Vice-Prefeito após condenação transitada em julgado por crime comum ou de responsabilidade;
 
@@ -4689,7 +4689,7 @@ XX - exercer a Chefia do Poder Executivo Municipal, nos casos previstos em lei;
 
 XXI - representar sobre a inconstitucionalidade de lei ou ato normativo municipal;
 
-XXII - administrar o pessoal da Câmara Municipal, fazendo lavrar e assinando os atos de nomeação, promoção, progressão, reclassificação, exoneração, aposentadoria, concessão de férias e de licença(s), atribuindo aos servidores públicos do Poder Legislativo vantagens legalmente autorizadas, determinando a apuração de responsabilidade administrativa, civil e criminal de funcionários faltosos e aplicando- lhes penalidades, julgando os recursos hierárquicos de servidores públicos da Câmara Municipal e praticando quaisquer outros atos atinentes à essa área de sua gestão;
+XXII - administrar o pessoal da Câmara Municipal, fazendo lavrar e assinando os atos de nomeação, promoção, progressão, reclassificação, exoneração, aposentadoria, concessão de férias e de licença(s), atribuindo aos servidores públicos do Poder Legislativo vantagens legalmente autorizadas, determinando a apuração de responsabilidade administrativa, civil e criminal de funcionários faltosos e aplicando-lhes penalidades, julgando os recursos hierárquicos de servidores públicos da Câmara Municipal e praticando quaisquer outros atos atinentes à essa área de sua gestão;
 
 XXIII - determinar a instauração de processo administrativo de licitação ou de contratação direta para contratações administrativas de competência da Câmara Municipal;
 
@@ -5577,7 +5577,7 @@ IV - praticar atos pertinentes às atribuições que lhe forem outorgadas ou del
 
 ##### Seção IX Da Procuradoria-Geral do Município
 
-**Art. 92.** A Procuradoria-Geral do Município é instituição permanente e essencial à justiça, diretamente vinculada ao Prefeito e integrante de seu gabinete, incumbindo- lhe, por meio de seus membros, a defesa da ordem jurídica e do regime democrático, a representação do Município, judicial e extrajudicialmente, cabendo-lhe as atividades de consultoria e assessoramento jurídico ao Poder Executivo do Município de Jardim Alegre.
+**Art. 92.** A Procuradoria-Geral do Município é instituição permanente e essencial à justiça, diretamente vinculada ao Prefeito e integrante de seu gabinete, incumbindo-lhe, por meio de seus membros, a defesa da ordem jurídica e do regime democrático, a representação do Município, judicial e extrajudicialmente, cabendo-lhe as atividades de consultoria e assessoramento jurídico ao Poder Executivo do Município de Jardim Alegre.
 
 **§ 1º** São princípios institucionais da Procuradoria-Geral do Município a unidade, a indivisibilidade, a indisponibilidade da tutela do interesse público e a autonomia
 
@@ -6603,7 +6603,7 @@ I - a concessão, por qualquer outro ente da Federação, de garantias ao ente e
 
 II - a tomada de operação de crédito por parte do Município com outro ente da Federação, diretamente ou por intermédio de seus fundos, autarquias, fundações ou empresas estatais dependentes, ainda que sob a forma de novação, refinanciamento ou postergação de dívida contraída anteriormente, ressalvados os financiamentos destinados a projetos específicos celebrados na forma de operações típicas das agências financeiras oficiais de fomento.
 
-**Art. 148.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo municipal, ser- lhes-ão entregues, em duodécimos, até o dia 20 (vinte) de cada mês.
+**Art. 148.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo municipal, ser-lhes-ão entregues, em duodécimos, até o dia 20 (vinte) de cada mês.
 
 **§ 1º** É vedada a transferência a fundos de recursos financeiros oriundos de repasses duodecimais.
 
@@ -6921,7 +6921,7 @@ DA ORDEM SOCIAL
 
 ##### Seção I Disposição Geral
 
-**Art. 168.** A ordem social tem como base o primado do trabalho e como objetivo o bem- estar e a justiça sociais.
+**Art. 168.** A ordem social tem como base o primado do trabalho e como objetivo o bem-estar e a justiça sociais.
 
 **§ 1º** São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer, a segurança, a previdência social, a proteção à maternidade e à infância, a assistência aos desamparados, na forma desta Lei Orgânica e da Constituição Federal.
 
@@ -7349,13 +7349,13 @@ XII - incentivar o estudo, a pesquisa de tecnologias e a inovação para o uso r
 
 XIII - garantir área verde mínima, na forma definida em lei, para cada habitante.
 
-**§ 2º** O Município tornará obrigatória a destinação de área verde para lazer e bem- estar da população, prioritariamente, nas creches, escolas e núcleos habitacionais.
+**§ 2º** O Município tornará obrigatória a destinação de área verde para lazer e bem-estar da população, prioritariamente, nas creches, escolas e núcleos habitacionais.
 
 **§ 3º** É dever do Município elaborar e implantar, através de lei, o Plano Municipal do Meio Ambiente e Recursos Naturais, que contemplará a necessidade de conhecimento das características e recursos dos meios físico e biológico, de diagnóstico de sua utilização, e definição de diretrizes para seu melhor aproveitamento no processo de desenvolvimento econômico-social.
 
 **§ 4º** O Município firmará convênios para sistemática arborização das faixas de terras previstas na Lei Federal n.º 6.766, de 19 de dezembro de 1979.
 
-**§ 5º** O Município criará o Fundo Municipal do Meio Ambiente, provido por recursos orçamentários próprios, de outras esferas de governo, de entidades não- governamentais ou de outras fontes, para financiar o Plano Municipal de Meio Ambiente e Recursos Naturais.
+**§ 5º** O Município criará o Fundo Municipal do Meio Ambiente, provido por recursos orçamentários próprios, de outras esferas de governo, de entidades não-governamentais ou de outras fontes, para financiar o Plano Municipal de Meio Ambiente e Recursos Naturais.
 
 **§ 6º** O Município criará o Conselho Municipal do Meio Ambiente, que terá funções consultivas e deliberativas na execução de políticas públicas municipal do meio ambiente.
 

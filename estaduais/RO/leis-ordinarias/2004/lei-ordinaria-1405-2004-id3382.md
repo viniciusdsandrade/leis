@@ -21,6 +21,6 @@ LEI N° 1405, DE 16 DE SETEMBRO DE 2004. Altera o capur do artigo 5°, da Lei n�
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado decretou, o Governador do Estado sancionou, e eu, Carlão de Oliveira, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** O caput do artigo 5°, da Lei n° 1289, de 23 de dezembro de 2003, que "Institui o Programa de Recuperação de Créditos da Fazenda Pública Estadual - REFAZi passa a vigorar com a seguinte re- dação: "Art. 5°. O sujeito passivo, para usufruir dos benefícios do REFAZ, deverá aderir ao Programa até o dia 15 de setembro de 2004".
+**Art. 1°.** O caput do artigo 5°, da Lei n° 1289, de 23 de dezembro de 2003, que "Institui o Programa de Recuperação de Créditos da Fazenda Pública Estadual - REFAZi passa a vigorar com a seguinte redação: "Art. 5°. O sujeito passivo, para usufruir dos benefícios do REFAZ, deverá aderir ao Programa até o dia 15 de setembro de 2004".
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 16 de serembro de 2004. Oliveira Deputado Carlão de Presidente

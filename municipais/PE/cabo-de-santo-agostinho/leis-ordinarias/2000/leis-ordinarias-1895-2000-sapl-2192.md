@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2192"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2129/text"
 sha256_fonte: "abba9b800d467c6aeec2a02468abcdc2a1a3eaec62cb23e318d1928daf8398b0"
-sha256_texto: "472ce3510d20952c7be3761b674796dc1d4b466a738e37cc8a058f6a6e8c766c"
+sha256_texto: "558be6cb0ecb347dfa9c1caef5e9ef44bf5a37ade7cc44d67d00b43a91d2a90b"
 capturado_em_fonte: "2026-10-27T21:50:16.631404-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,17 +21,17 @@ revogada: null
 
 # Lei Ordinária nº 1.895, de 19 de junho de 2000
 
-DISPÕE SOBRE A CRIAÇÃO E IMPLANTAÇÃO DO PROGRAMA DE PROGRESSÃO PARCIAL, NA REDE DE ENSINO PUBLICA DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO - PE, FAÇO SABER QUE A CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, APROVOU, E EU, JOSÉ AR­NALDO DA SILVA, PRESIDENTE, DE CONFORMIDADE COM O DISPOSTO NO § 7º, DO ARTIGO 39, DA LEI ORGÂNICA MUNICIPAL, ALTERADO PELA EMENDA Nº 01, DE 1997, PROMULGO A SEGUINTE LEI:
+DISPÕE SOBRE A CRIAÇÃO E IMPLANTAÇÃO DO PROGRAMA DE PROGRESSÃO PARCIAL, NA REDE DE ENSINO PUBLICA DO MUNICÍPIO DO CABO DE SANTO AGOSTINHO - PE, FAÇO SABER QUE A CÂMARA MUNICIPAL DO CABO DE SANTO AGOSTINHO, ESTADO DE PERNAMBUCO, APROVOU, E EU, JOSÉ ARNALDO DA SILVA, PRESIDENTE, DE CONFORMIDADE COM O DISPOSTO NO § 7º, DO ARTIGO 39, DA LEI ORGÂNICA MUNICIPAL, ALTERADO PELA EMENDA Nº 01, DE 1997, PROMULGO A SEGUINTE LEI:
 
 
 Art. 1º.
 
-Fica criado o PROGRAMA DE PROGRESSÃO PARCIAL, na Rede de Ensino Público do Município do Cabo de San­to Agostinho - PE.
+Fica criado o PROGRAMA DE PROGRESSÃO PARCIAL, na Rede de Ensino Público do Município do Cabo de Santo Agostinho - PE.
 
 
 Art. 2º.
 
-Terão direito ao Programa de Progressão Parcial os alunos a partir da 1º série do Ensino Fundamen­tal, reprovados em até duas disciplinas de uma série, a exceção dos alunos concluintes da 8º série do Ensino Fundamental, e 3º série do Ensino Médio.
+Terão direito ao Programa de Progressão Parcial os alunos a partir da 1º série do Ensino Fundamental, reprovados em até duas disciplinas de uma série, a exceção dos alunos concluintes da 8º série do Ensino Fundamental, e 3º série do Ensino Médio.
 
 
 Art. 3º.
@@ -51,7 +51,7 @@ Fica vetado o acesso através do Programa de Progressão Parcial, as séries sub
 
 Art. 5º.
 
-É de competência exclusiva da Secreta­ria de Educação, Cultura e Esportes do Município do Cabo de Santo Agostinho, o planejamento, organização, controle e fiscalização do Programa de Progressão Parcial, em favor dos alunos com déficit de aprendizagem.
+É de competência exclusiva da Secretaria de Educação, Cultura e Esportes do Município do Cabo de Santo Agostinho, o planejamento, organização, controle e fiscalização do Programa de Progressão Parcial, em favor dos alunos com déficit de aprendizagem.
 
 
 Art. 6º.

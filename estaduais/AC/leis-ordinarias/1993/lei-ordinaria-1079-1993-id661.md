@@ -4,7 +4,7 @@ uf: "AC"
 tipo: "Lei Ordinária"
 numero: "1079"
 data: 1993-05-31
-ementa: "\"CONCEDE ABONO SALARIAL AOS OCUPANTES DOS CARGOS DOS GRUPOS I, II, III, IV E V DA ESTRUTURA SALARIAL DA ADMINISTRAÇÃO DIRETA, GRUPO MAGISTÉRIO, POLÍCIA MILI­TAR, CORPO DE BOMBEIROS E CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR E DÁ OUTRAS PROVIDÊNCIAS.\""
+ementa: "\"CONCEDE ABONO SALARIAL AOS OCUPANTES DOS CARGOS DOS GRUPOS I, II, III, IV E V DA ESTRUTURA SALARIAL DA ADMINISTRAÇÃO DIRETA, GRUPO MAGISTÉRIO, POLÍCIA MILITAR, CORPO DE BOMBEIROS E CARGOS DE DIREÇÃO E ASSESSORAMENTO SUPERIOR E DÁ OUTRAS PROVIDÊNCIAS.\""
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.ac.leg.br/norma/661"
@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 1079, DE 31 DE MAIO DE 1993**
 
-**"Concede abono salarial aos ocupan-tes dos cargos dos Grupos I, II, III, IV e V da estrutura salarial da Administração Direta, Grupo Magisté-rio, Polícia Militar, Corpo de Bombeiros e cargos de Direção e Assessoramento Superior e dá outras providências."**
+**"Concede abono salarial aos ocupantes dos cargos dos Grupos I, II, III, IV e V da estrutura salarial da Administração Direta, Grupo Magistério, Polícia Militar, Corpo de Bombeiros e cargos de Direção e Assessoramento Superior e dá outras providências."**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 
@@ -76,5 +76,3 @@ baixado_em: 2026-10-13
 **ROMILDO MAGALHÃES**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

@@ -23,6 +23,6 @@ RECEBIDO NA DITEL Em 30 / 03/2017 08 : 30 Horas\_ Lennis Por:
 
 LEI N° 4.015, DE 29 DE MARÇO DE 2017. Declara de utilidade pública a Associação de Pais e Amigos de Crianças Especiais - APACE, com sede no Município de Nova Brasilândia D'Oeste. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art.1º.** Fica declarada de utilidade pública Associação de Pais e Amigos de Crian- ças Especiais - APACE, com sede no Município de Nova Brasilândia D'Oeste.
+**Art.1º.** Fica declarada de utilidade pública Associação de Pais e Amigos de Crianças Especiais - APACE, com sede no Município de Nova Brasilândia D'Oeste.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação.

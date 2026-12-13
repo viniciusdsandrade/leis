@@ -31,7 +31,7 @@ I - O atual Departamento de Desenvolvimen to da Produção fica transformado nos
 
 . 2
 
-II - O Departamento de Produção Vegetal fi ca assim constituido:
+II - O Departamento de Produção Vegetal fica assim constituido:
 
 a) Divisão de Apoio à Produção Vegetal;
 

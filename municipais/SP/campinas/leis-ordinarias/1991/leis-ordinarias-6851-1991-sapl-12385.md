@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12385"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12385/12385_texto_integral.pdf"
 sha256_fonte: "88ebb890ea10b90737afc4fffd589b6082afbc5ea6388b62a1b93c80f4a70653"
-sha256_texto: "fbd739be771c9a628ac10fa18cb41716eb2d1e6244c22588ae7e31cdc78d8330"
+sha256_texto: "6c5f565b93ea7aea83d3e76290660f978ec073fdbcb927219889b929a1ac5c91"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,15 +25,15 @@ CONCEDE REMISSÃO DOS CRÉDITOS TRIBUTÁRIOS QUE ESPECIFICA.
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica O Poder Executivo autorizado a conceder remissão de créditos tributários referentes ao Imposto Sobre Serviço de Qualquer Natureza de responsabilidade dos prestadores de serviços de transportes de carga com ponto de estacionamento localizado na Rua Lidgerwood, ao lado de estação FEPASA, e relativos aos exercícios anteriores a 1.991.
+**Artigo 1º** - Fica O Poder Executivo autorizado a conceder remissão de créditos tributários referentes ao Imposto Sobre Serviço de Qualquer Natureza de responsabilidade dos prestadores de serviços de transportes de carga com ponto de estacionamento localizado na Rua Lidgerwood, ao lado de estação FEPASA, e relativos aos exercícios anteriores a 1.991.
 
-**Artigo 2º** ­ O beneficio de que trata esta lei será concedido mediante requerimento do interessado e restrito aos prestadores de serviços que atendam aos seguintes requisitos:
+**Artigo 2º** - O beneficio de que trata esta lei será concedido mediante requerimento do interessado e restrito aos prestadores de serviços que atendam aos seguintes requisitos:
 
 I – possa um único veículo;
 
-II – não tenham empregados; III ­ não trabalhem para pessoas jurídicas.
+II – não tenham empregados; III - não trabalhem para pessoas jurídicas.
 
-**Artigo 3º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 3º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 17 de dezembro de 1.991.
 

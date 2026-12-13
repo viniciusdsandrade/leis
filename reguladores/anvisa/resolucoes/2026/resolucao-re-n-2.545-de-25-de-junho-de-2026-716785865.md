@@ -246,13 +246,13 @@ CENEVV Hydra Collagen Dual Effector
 
 ESTABLISHMENT LABS BRASIL PRODUTOS PARA SAUDE LTDA / 08.290.164/0001-02
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® with Qid™
 
 25351.590988/2016-04 / 80588390002
 
 80240 - MATERIAL - Alteração de registro - Aprovação requerida - Prazo de validade do produto e/ou Condições de armazenamento ou transporte do produto / 1084374251
 
-IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid
+IMPLANTE MAMÁRIO Motiva Implant Matrix® without Qid™
 
 25351.212989/2017-86 / 80588390004
 
@@ -358,7 +358,7 @@ Lacrimal Line
 
 Intermariner do Brasil Comercio, Importação e Exportação Ltda / 28.931.770/0001-77
 
-Ultra RapidWarm Blast
+Ultra RapidWarm™ Blast
 
 25351.128409/2025-05 /
 
@@ -720,7 +720,7 @@ INSTRUMENTAL PERFORM HUMERAL - PROVA DE HASTES
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 0452983266
 
-ProCuity
+ProCuity™
 
 25351.881401/2021-39 / 80005430738
 

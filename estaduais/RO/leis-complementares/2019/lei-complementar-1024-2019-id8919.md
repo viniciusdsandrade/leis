@@ -187,7 +187,7 @@ III - analisar os processos que lhes são submetidos pela chefia imediata, a fim
 
 **Art. 9º.** Compete à Assessoria de Cerimonial, além de outras atribuições definidas em atos normativos próprios, o planejamento, a supervisão, a coordenação e a execução dos eventos, assim como a observância às normas de cerimonial e protocolo, tanto nas sessões especiais do Tribunal de Contas, como nos eventos de caráter solene e nos eventos institucionais, cabendo-lhe ainda:
 
-I - auxiliar a Presidência, os Conselheiros, Conselheiros Substitutos, os membros do Ministério Público de Contas e aos Secretários Gerais do TCE- RO em programação, protocolo e cerimonial das solenidades e recepções internas;
+I - auxiliar a Presidência, os Conselheiros, Conselheiros Substitutos, os membros do Ministério Público de Contas e aos Secretários Gerais do TCE-RO em programação, protocolo e cerimonial das solenidades e recepções internas;
 
 II - elaborar proposta de normatização para solenidades de posse, inaugurações, condecorações, serviço fúnebre, e outros eventos institucionais de iniciativa do Tribunal de Contas;
 
@@ -2295,8 +2295,8 @@ Secretarias Gerais
 
 ## ANEXO II
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/06/2019, às 13:40, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 06/06/2019, às 13:40, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 6234544 e o código CRC C862C307.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 6234544 e o código CRC C862C307.
 
 Referência: Caso responda esta Lei Complementar, indicar expressamente o Processo nº 0005.237511/2019-53 SEI nº 6234544

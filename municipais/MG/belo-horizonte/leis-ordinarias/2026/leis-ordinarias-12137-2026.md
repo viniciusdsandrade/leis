@@ -12,16 +12,17 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei12137.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/12137/2026"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76a0aeb5fb01a0af0f9a7d0025"
 sha256_fonte: "8ce4a614266eee168ea23d87031fb5c4e05f2f9206c4d04c3b3ec59b701f784c"
-sha256_texto: "0710f36032a1295ad350ebe7077bb0f82ac5d5f46132eee8e5c3cfff32587652"
+sha256_texto: "07718c1db6d2b8c7b352337cf3d985a4a68fa9e84771857ac7c6fc350b56b771"
 baixado_em: "2026-10-28"
+imagens_nao_transcritas: "2 imagens no .doc da fonte, sem transcrição neste arquivo e com a marca [imagem não transcrita] no lugar: as plantas do anexo"
 revogada: null
 ---
 
 # Lei nº 12.137, de 16 de setembro de 2026
 
-LEI Nº 12.137, DE 16 DE SETEMBRO DE 2026
+**LEI Nº 12.137, DE 16 DE SETEMBRO DE 2026**
 
-Autoriza a desafetação e a alienação, na forma de venda ou permuta, da área que menciona.
+**Autoriza a desafetação e a alienação, na forma de venda ou permuta, da área que menciona.**
 
 O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte lei:
 
@@ -39,15 +40,14 @@ O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 Belo Horizonte, 16 de setembro de 2026
 
-Álvaro Damião Prefeito de Belo Horizonte
+Álvaro Damião
 
-(Originária do Projeto de Lei nº 494/25, de autoria dos vereadores José Ferreira e Bruno Miranda)
+Prefeito de Belo Horizonte
 
-ANEXO I CP 252-3-M
+*(Originária do Projeto de Lei nº 494/25, de autoria dos vereadores José Ferreira e Bruno Miranda)*
 
-[pic]
+## ANEXO I — CP 252-3-M
 
-## ANEXO II
+[imagem não transcrita]
 
-[pic]
-
+## ANEXO II — [imagem não transcrita]

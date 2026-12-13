@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cunha.sp.leg.br/norma/2209"
 fonte_texto: "https://sapl.cunha.sp.leg.br/ta/499/text"
 sha256_fonte: "c2edbed5fc16d290b0135787d695186cf4fb4ba7c30e6204e962ad0c112f277b"
-sha256_texto: "a94218b9add906f3742bea896fd37a3b98bbd8c9e6292d98b279d08842c01e9f"
+sha256_texto: "d7191c1500ee31a67f7ace7da24743f513a921f71eec5b0309ec4c89ad07ef16"
 capturado_em_fonte: "2026-10-28T09:38:02.374469-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -546,7 +546,7 @@ promover e implantar ações com políticas públicas no âmbito da cultura, da 
 
 XVIII –
 
-exercer outras atividades cor- relatas com as suas atribuições.
+exercer outras atividades correlatas com as suas atribuições.
 
 
 Art. 22.

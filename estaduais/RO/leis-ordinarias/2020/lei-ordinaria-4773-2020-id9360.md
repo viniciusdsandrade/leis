@@ -41,9 +41,9 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 ADMINISTRATIVA DA UNIDADE 3390 1300 143.797,92 ASSEGURAR A AQUISIÇÃO DE 19.023.20.609.2096.1276 4490 0616 395.944,02 BENS PERMANENTE TOTAL R$ 1.530.419,47
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 19:36, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011640031 e o código CRC E5CC802C.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011640031 e o código CRC E5CC802C.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.151172/2020-03 SEI nº 0011640031
 

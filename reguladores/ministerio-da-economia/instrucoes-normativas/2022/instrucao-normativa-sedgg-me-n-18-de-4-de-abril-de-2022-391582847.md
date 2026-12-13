@@ -157,25 +157,25 @@ ANÁLISE
 
 Neste tópico devem ser apresentadas informações detalhadas referentes à demanda, devendo conter, obrigatoriamente:
 
-  Descrição detalhada do objeto do pleito e da sua relação com às atividades do órgão e entidade
+• • Descrição detalhada do objeto do pleito e da sua relação com às atividades do órgão e entidade
 
-  resultados pretendidos com a proposta;
+• • resultados pretendidos com a proposta;
 
-  fundamentação específica da necessidade temporária de excepcional interesse público, com o respectivo enquadramento nos termos do art. 2º da Lei nº 8.745, de 1993, bem como demonstração da insuficiência da força de trabalho atual para atender o volume do trabalho do órgão ou entidade, inclusive quanto a eventual impossibilidade de atendimento das demandas mediante a aplicação do art. 74 da Lei no 8.112, de 11 de dezembro de 1990;
+• • fundamentação específica da necessidade temporária de excepcional interesse público, com o respectivo enquadramento nos termos do art. 2º da Lei nº 8.745, de 1993, bem como demonstração da insuficiência da força de trabalho atual para atender o volume do trabalho do órgão ou entidade, inclusive quanto a eventual impossibilidade de atendimento das demandas mediante a aplicação do art. 74 da Lei no 8.112, de 11 de dezembro de 1990;
 
- descrição detalhada do perfil dos candidatos que se pretende recrutar por meio de contratação temporária, descrição do processo de trabalho que cada um dos perfis citados irá desempenhar, quantitativo, remuneração e classificação das atividades, no caso de contratação para desempenho de atividades especializadas;
+• descrição detalhada do perfil dos candidatos que se pretende recrutar por meio de contratação temporária, descrição do processo de trabalho que cada um dos perfis citados irá desempenhar, quantitativo, remuneração e classificação das atividades, no caso de contratação para desempenho de atividades especializadas;
 
-  manifestação acerca da caracterização ou não das atividades como substituição de servidores, nos termos da Lei de Diretrizes Orçamentárias vigente;
+• • manifestação acerca da caracterização ou não das atividades como substituição de servidores, nos termos da Lei de Diretrizes Orçamentárias vigente;
 
- j ustificativa detalhada de como o órgão ou entidade chegou no quantitativo da demanda de profissionais a serem contratados por tempo determinado;
+• j• ustificativa detalhada de como o órgão ou entidade chegou no quantitativo da demanda de profissionais a serem contratados por tempo determinado;
 
-  descrição dos impactos da nova força de trabalho no desempenho das atividades do órgão ou entidade e distribuição do pessoal a ser contratado nas unidades/setores que compõem o órgão ou entidade;
+• • descrição dos impactos da nova força de trabalho no desempenho das atividades do órgão ou entidade e distribuição do pessoal a ser contratado nas unidades/setores que compõem o órgão ou entidade;
 
-  demonstração de que os serviços que justificam a realização da contratação temporária não podem ser prestados por meio da execução indireta de que trata o Decreto nº 9.507, de 21 de setembro de 2018, e a Portaria nº 443 de, de 27 dezembro de 2018;
+• • demonstração de que os serviços que justificam a realização da contratação temporária não podem ser prestados por meio da execução indireta de que trata o Decreto nº 9.507, de 21 de setembro de 2018, e a Portaria nº 443 de, de 27 dezembro de 2018;
 
-  demonstração de que a solicitação ao órgão central do Sipec referente à movimentação para composição da força de trabalho de que trata o § 7º do art. 93 da Lei nº 8.112, de 11 de dezembro de 1990, foi inviável ou inócua; e
+• • demonstração de que a solicitação ao órgão central do Sipec referente à movimentação para composição da força de trabalho de que trata o § 7º do art. 93 da Lei nº 8.112, de 11 de dezembro de 1990, foi inviável ou inócua; e
 
-  minuta de contrato, a ser encaminhada como anexo, elaborada de acordo com normas previstas na Lei nº 8.745, de 1993, com descrição específica das atividades a serem desempenhadas pelos contratados de acordo com a área de atuação.
+• • minuta de contrato, a ser encaminhada como anexo, elaborada de acordo com normas previstas na Lei nº 8.745, de 1993, com descrição específica das atividades a serem desempenhadas pelos contratados de acordo com a área de atuação.
 
 INFORMAÇÕES ADICIONAIS
 

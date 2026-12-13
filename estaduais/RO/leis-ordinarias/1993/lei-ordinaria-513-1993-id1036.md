@@ -61,7 +61,7 @@ dois anos,\_ mediante estrita observância de critérios de ra cionalização es
 
 **Parágrafo único** - 0 reajuste do vencimento do servidor temporário, obedecerá aos mesmos índices e ocorrerá na mesma data do concedido aos funcionários do Quadro Perma nente do Pessoal Civil do Estado.
 
-**Art. 50** - Aos servidores temporários, aplicar- se-ao as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
+**Art. 50** - Aos servidores temporários, aplicar-se-ao as normas concernentes aos deveres, proibições e re gime de responsabilidade, bem como as penalidades prescritas para o funcionário público civil do Estado.
 
 **Art. 6o** - É vedado o desvio de função do ser vidor contratado, inclusive a sua movimentação.
 
@@ -73,6 +73,6 @@ dois anos,\_ mediante estrita observância de critérios de ra cionalização es
 
 **Art. 90** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 10** - Revogam-£te as disposições em contrá- rio.
+**Art. 10** - Revogam-£te as disposições em contrário.
 
 ASSEMBLÉIA LEGÍsWriVA, 09 de outubro de 1993. \

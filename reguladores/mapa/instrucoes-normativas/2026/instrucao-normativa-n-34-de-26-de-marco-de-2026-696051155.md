@@ -353,8 +353,8 @@ Tabela 1. Lista de agrotóxicos registrados no Ministério da Agricultura e Pecu
 | Fungicida | Flutriafol (triazol) (250 g/L) | Zoom Ultra 250 SC | SC - Suspensão Concentrada | *Erysiphe cichoracearum* | Oídio |
 | Fungicida | Flutriafol (triazol) (250 g/L) | Zoom Ultra 250 SC | SC - Suspensão Concentrada | *Phomopsis helianthi* | Mancha-cinzenta-da-haste |
 | Fungicida | Flutriafol (triazol) (250 g/L) | Zoom Ultra 250 SC | SC - Suspensão Concentrada | *Puccinia helianthi* | Ferrugem |
-| Fungicida | Azoxistrobina (estrobilurina) (200 g/L) + difenoconazol (triazol) (125 g/L) | Alibi | SC - Suspensão Concentrada | *Alternaria helianthi* | Mancha-de-alternária |
-| Fungicida | Azoxistrobina (estrobilurina) (200 g/L) + difenoconazol (triazol) (125 g/L) | Alibi | SC - Suspensão Concentrada | *Erysiphe cichoracearum* | Oídio |
+| Fungicida | Azoxistrobina (estrobilurina) (200 g/L) + difenoconazol (triazol) (125 g/L) | A•libi | SC - Suspensão Concentrada | *Alternaria helianthi* | Mancha-de-alternária |
+| Fungicida | Azoxistrobina (estrobilurina) (200 g/L) + difenoconazol (triazol) (125 g/L) | A•libi | SC - Suspensão Concentrada | *Erysiphe cichoracearum* | Oídio |
 | Fungicida microbiológico | Rheum palmatum L., Extrato de (não pertinente) (201.7 g/L) | Physcion | SC - Suspensão Concentrada | *Colletotrichum lindemuthianum* | Antracnose |
 | Fungicida/Inseticida | Cloridrato de cartape (bis(tiocarbamato)) (500 g/kg) | Cartap BR 500 | SP - Pó Solúvel | *Chlosyine lacinia saundersii* | Lagarta-do-girassol; Lagarta-preta-das-folhas |
 | Fungicida/Inseticida | Cloridrato de cartape (bis(tiocarbamato)) (500 g/kg) | Cartarys | SP - Pó Solúvel | *Chlosyine lacinia saundersii* | Lagarta-do-girassol; Lagarta-preta-das-folhas |

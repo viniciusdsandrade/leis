@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **§ 1°** Sempre que possível, será dada preferência aos alimentos produzidos na própria localidade da unidade escolar. V
 
-§ 2o os alimentos naturais terão prioridade sobre os industrializados, respeitados os valores nutri- cionais e as quantidades diárias necessárias de cada um deles.
+§ 2o os alimentos naturais terão prioridade sobre os industrializados, respeitados os valores nutricionais e as quantidades diárias necessárias de cada um deles.
 
 § 3o Deverá ser realizado um balanço nutricional do cardápio diário da merenda escolar, visando atender necessidades nutricionais com produtos locais.
 

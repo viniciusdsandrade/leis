@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N.º 5 .135 , de 24 de abril de 19 89
 
-Dispõe sobre a gratificaç ão de produ- tividade prevista no artigo 197,V da
+Dispõe sobre a gratificaç ão de produtividade prevista no artigo 197,V da
 
 Lei Complemen tar n9 39, de 26 de deze~ bro de 1985, e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A gratificaç ão de Produtivid ade prevista no artigo 197,V, da Lei Complemen tar n9 39, de 26 de dezembro de 1985, destina-s e a incentiva r os integrante s do Grupo Ocupacion al Tributaçã o, Arrecadaç ão e Fiscalizaç ão - TAF-500, a promover maior rendimento no exerclcio das atri- buições específica s de seus cargos.
+**Art. 19** - A gratificaç ão de Produtivid ade prevista no artigo 197,V, da Lei Complemen tar n9 39, de 26 de dezembro de 1985, destina-s e a incentiva r os integrante s do Grupo Ocupacion al Tributaçã o, Arrecadaç ão e Fiscalizaç ão - TAF-500, a promover maior rendimento no exerclcio das atribuições específica s de seus cargos.
 
-**Parágrafo único** - A gratificaç ão de que trata este artigo , sera atribulda mediante o sistema de pontos, observado s os critérios pre- vistos no artigo 59, da Lei n9 5.129, de 28 de março de 1989.
+**Parágrafo único** - A gratificaç ão de que trata este artigo , sera atribulda mediante o sistema de pontos, observado s os critérios previstos no artigo 59, da Lei n9 5.129, de 28 de março de 1989.
 
-**Art. 29** - A gratificaç ão variável prevista nesta Lei, incor- pora-se ao provento de aposentad oria, tomando-s e por base o maior número de pontos obtidos nos últimos doze (12) meses anteriore s ao da aposentad 2 ria, aplicando -se a estes o valor devido no último mês de atividade do funcionár io.
+**Art. 29** - A gratificaç ão variável prevista nesta Lei, incorpora-se ao provento de aposentad oria, tomando-s e por base o maior número de pontos obtidos nos últimos doze (12) meses anteriore s ao da aposentad 2 ria, aplicando -se a estes o valor devido no último mês de atividade do funcionár io.
 
 **Parágrafo único** - o disposto neste artigo produz efeitos a partir da vigência do Estatuto dos Funcionár ios Públicos Civis do Estado
 

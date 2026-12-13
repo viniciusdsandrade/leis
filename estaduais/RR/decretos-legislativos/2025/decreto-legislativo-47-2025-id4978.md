@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Decreto Legislativo"
 numero: "47"
 data: 2025-06-24
-ementa: "Concede o Título de Cidadão Benemérito do Estado de Roraima ao Ex.<sup>mo</sup> Sr. Michel Miguel Elias Temer Lulia."
+ementa: "Concede o Título de Cidadão Benemérito do Estado de Roraima ao Ex.mo Sr. Michel Miguel Elias Temer Lulia."
 publicacao: "D.ALERR"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.rr.leg.br/norma/4978"

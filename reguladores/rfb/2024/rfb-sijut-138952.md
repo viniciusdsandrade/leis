@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138952
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138952/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138952"
-sha256_texto: "38989adb2298a4f4fa970aeae22c1f2b26717793a04e8090fb6d9d5172b64413"
+sha256_texto: "8114790ad12c238f7b9fdf05681173dde951b499e3fd86730946cdb62af8280d"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98168, de 19 de junho de 2024
@@ -36,7 +36,7 @@ Assunto: Classificação de Mercadorias Código NCM: 3005.90.20 Mercadoria: Camp
 
 RELATÓRIO
 
-Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021 e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, a partir de dados apresentados pela empresa consulente:  Informação confidencial.
+Consulta o interessado quanto à classificação fiscal na Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021 e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, para a mercadoria abaixo especificada, a partir de dados apresentados pela empresa consulente: ✓ Informação confidencial.
 
 FUNDAMENTOS
 

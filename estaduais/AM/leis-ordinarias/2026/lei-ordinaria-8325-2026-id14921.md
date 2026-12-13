@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI Nº 8.325, DE 26 DE MAIO DE 2026.
 
-TORNA obrigatória a fixação de cartaz em local visível contendo informações sobre as penas para o crime de maus- tratos.
+TORNA obrigatória a fixação de cartaz em local visível contendo informações sobre as penas para o crime de maus-tratos.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

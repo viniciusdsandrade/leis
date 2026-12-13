@@ -30,7 +30,7 @@ D E C R E T A
 
 **Art. 2º** - A Medalha de Mérito Joaquim Ignácio Tosta Filho será concedida mediante ato do Secretário da Agricultura, Irrigação e Reforma Agrária, às pessoas ou entidades indicadas pelo Conselho de que trata o art. 4º deste Decreto.
 
-**§ 1º** - A proposição de concessão da distinção deverá conter dados completos da pessoa ou entidade a ser agraciada, indicando os serviços prestados à agricultura baiana, com reflexos positivos na conjuntura sócio- econômica do Estado.
+**§ 1º** - A proposição de concessão da distinção deverá conter dados completos da pessoa ou entidade a ser agraciada, indicando os serviços prestados à agricultura baiana, com reflexos positivos na conjuntura sócio-econômica do Estado.
 
 **§ 2º** - O Diploma de concessão será expedido e assinado pelo Secretário da Agricultura, Irrigação e Reforma Agrária.
 

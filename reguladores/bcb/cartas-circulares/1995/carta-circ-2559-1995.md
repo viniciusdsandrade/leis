@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002559
 
-Esclarece a respeito de operacoes ati- vas e passivas no mercado financeiro com remuneracao baseada na Taxa Basica Financeira - TBF.
+Esclarece a respeito de operacoes ativas e passivas no mercado financeiro com remuneracao baseada na Taxa Basica Financeira - TBF.
 
-Tendo em vista duvidas suscitadas pelo mercado, com respeito a contratacao de operacoes ativas e passivas no mercado fi- nanceiro com remuneracao baseada na Taxa Basica Financeira - TBF de que trata a Circular n. 2.588, desta data:
+Tendo em vista duvidas suscitadas pelo mercado, com respeito a contratacao de operacoes ativas e passivas no mercado financeiro com remuneracao baseada na Taxa Basica Financeira - TBF de que trata a Circular n. 2.588, desta data:
 
-I - esclarecemos que as operacoes ativas sujeitas ao prazo maximo estipulado pela Resolucao n. 2.118, de 19.10.94, nao po- dem ser contratadas com remuneracao baseada na TBF;
+I - esclarecemos que as operacoes ativas sujeitas ao prazo maximo estipulado pela Resolucao n. 2.118, de 19.10.94, nao podem ser contratadas com remuneracao baseada na TBF;
 
-II - apresentamos exemplos praticos prevendo remunera- cao em niveis superiores ou inferiores a TBF:
+II - apresentamos exemplos praticos prevendo remuneracao em niveis superiores ou inferiores a TBF:
 
 Exemplo 1: Remuneracao prevista no contrato TBF + 0,125 % TBF vigente no periodo de calculo 2,6 % Valor do principal R! 125.000,00
 

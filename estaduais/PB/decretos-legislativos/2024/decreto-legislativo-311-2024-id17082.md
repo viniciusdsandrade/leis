@@ -19,7 +19,7 @@ Gerência Executiva de Registro de Atos c Lefisbcie da C»s» Civil do Governado
 
 DECRETO LEGISLATIVO N° 311, DE 05 DE SETEMBRO DE 2024.
 
-Concede a Comenda Verde ao Dr. Talden Farias por ter se destacado em propiciar conhecimento técnico- jurídico na área do Direito Ambiental, possibilitando uma defesa da ambiência justa e adequada.
+Concede a Comenda Verde ao Dr. Talden Farias por ter se destacado em propiciar conhecimento técnico-jurídico na área do Direito Ambiental, possibilitando uma defesa da ambiência justa e adequada.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que a Assembléia Legislativa aprovou, e eu, Deputado Adriano Galdino, Presidente, nos termos do art. 20, inciso V, alínea "m", combinado com o art. 199 da Resolução n° 1.578, de 2012 (Regimento Interno da Casa), PROMULGO o seguinte:
 

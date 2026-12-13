@@ -23,7 +23,7 @@ O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decret
 
 Art. lO - Fica o Poder Execu tivo autor izado a aplic ar, do que lhe coube r, nos servi ços de distr ibuiç ão, transm issão e produ - ção de nergi a elétr ica, impo rtânc ia nunca infer ior ao monta nte da ar recad ação do Impos to sobre Opera ções Relat ivas à Circu lação de Merca - doria s e sobre Prest ações de Servi ços de Trans porte s Inter estad ual e Inter muni cipal e de Comu nicaçã o - ICMS, incid ente sobre o forne cimen to de energ ia elétr ica.
 
-Parág rafo único - Do total da arrec adaçã o a que se re- fere este artig o, no mínim o 15% (quin ze por cento ) dever á ser aplic a- do em eletr ifica ção rural .
+Parág rafo único - Do total da arrec adaçã o a que se refere este artig o, no mínim o 15% (quin ze por cento ) dever á ser aplic a- do em eletr ifica ção rural .
 
 **Art. 20** - Serão inclu ídos no orçam ento do Estad o os proje tos por onde corre rão as despe sas relat ivas à aplic ação dos re curso s de que trata o artig o anter ior.
 

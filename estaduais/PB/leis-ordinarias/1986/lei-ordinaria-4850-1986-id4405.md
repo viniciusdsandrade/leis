@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.850 , de 11 de julho de 1986 Reconhece de Utilidade Pública a Associação Universitá- ria de Patos e dá outras provi - dências.
+LEI N.° 4.850 , de 11 de julho de 1986 Reconhece de Utilidade Pública a Associação Universitária de Patos e dá outras provi - dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

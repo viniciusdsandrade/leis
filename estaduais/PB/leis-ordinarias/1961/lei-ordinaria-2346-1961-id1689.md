@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrota 
 
 **Art. 29** - Fica iquelmente o Poder Executivo autoriza zado a concoder un auxilio até a importância de Cr 100.000,00 (com mil cruzeiros), pagéval percel demente.
 
-**Art. 3º** - O Chefo do Govorno fica autorizado a abrir um crédito especinl até a quantia de cem mil cruzciros, para fa- zer face ao paganento do auxílio de que trata o artigo anterior.
+**Art. 3º** - O Chefo do Govorno fica autorizado a abrir um crédito especinl até a quantia de cem mil cruzciros, para fazer face ao paganento do auxílio de que trata o artigo anterior.
 
 **Art. 4º** - Revigen-seras disposições em contrírio. Palácio do Govino do Estado do piraIba, en Joño Pes soa, em 23 de Setembro de 1961; 72º da Proclamação da Republi ca.
 

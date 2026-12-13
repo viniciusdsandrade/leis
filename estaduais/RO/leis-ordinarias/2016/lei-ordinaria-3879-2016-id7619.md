@@ -21,11 +21,11 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 Presidente - ALERO RECEBIDO NA DITEL Em 17 / 08 12016 Horas 09 : 00 Por: Denni
 
-LEI N° 3.879, DE 15 DE AGOSTO DE 2016. Dispõe sobre a coleta obrigatória de sangue do cordão umbilical nos hospitais obstétri- cos do SUS no Estado, para dosagem de mercúrio.
+LEI N° 3.879, DE 15 DE AGOSTO DE 2016. Dispõe sobre a coleta obrigatória de sangue do cordão umbilical nos hospitais obstétricos do SUS no Estado, para dosagem de mercúrio.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica estabelecida a obrigatoriedade dos hospitais obstétricos do SUS no Estado de Rondônia, realizarem coleta de sangue do cordão umbilical de todos os recém- nascidos oriundos da Bacia do Rio Madeira, para dosagem de mercúrio.
+**Art. 1°.** Fica estabelecida a obrigatoriedade dos hospitais obstétricos do SUS no Estado de Rondônia, realizarem coleta de sangue do cordão umbilical de todos os recém-nascidos oriundos da Bacia do Rio Madeira, para dosagem de mercúrio.
 
 **Parágrafo único.** A coleta de que trata o caput deverá ser registrada em prontuário por médicos e enfermeiros.
 

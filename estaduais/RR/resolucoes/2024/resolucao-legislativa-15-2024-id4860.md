@@ -1501,7 +1501,7 @@ VI – executar outras atividades correlatas.
 
 I – coordenar, orientar e realizar os procedimentos de contratações dos certames licitatórios e das contratações diretas, na fase externa, dos processos administrativos para aquisições de bens e serviços, observando as legislações vigentes, tais como: Lei n. 8.666/1993, Lei n. 10.520/2002, Lei n. 14.133/2021 e correlatas;
 
-II – designar por meio de atos administrativos, quando necessário, a substituição das funções de diretor administrativo de Licitações, diretor de Apoio Técnico Especial, agente de Contratação e sua equipe de apoio, pregoeiros e sua equipe de apoio, Comis- são de Contratações;
+II – designar por meio de atos administrativos, quando necessário, a substituição das funções de diretor administrativo de Licitações, diretor de Apoio Técnico Especial, agente de Contratação e sua equipe de apoio, pregoeiros e sua equipe de apoio, Comissão de Contratações;
 
 III – assinar a certificação, extratos, avisos, comunicados e erratas das licitações e das contratações diretas, conforme a Lei n. 8.666/1993, Lei n. 10.520/2002, Lei n. 14.133/2021 e correlatas;
 
@@ -1521,13 +1521,13 @@ X – aprovar e assinar os editais de licitações;
 
 XI – validar as informações dos processos licitatórios e das contratações diretas, inseridas no Sagres/TCE-RR
 
-XII – deliberar atos administrativos, padronizar procedimentos, determinar con- troles internos;
+XII – deliberar atos administrativos, padronizar procedimentos, determinar controles internos;
 
 XIII – executar outras atividades correlatas.
 
 **Art. 112.** Ao superintendente adjunto de Compras compete:
 
-I – auxiliar o superintendente a organizar, executar, controlar e coordenar as ati- vidades e rotinas da Superintendência de Compras; auxiliar o superintendente a diri- gir, organizar, executar, controlar e coordenar as atividades da Superintendência de Compras;
+I – auxiliar o superintendente a organizar, executar, controlar e coordenar as atividades e rotinas da Superintendência de Compras; auxiliar o superintendente a dirigir, organizar, executar, controlar e coordenar as atividades da Superintendência de Compras;
 
 II – propor melhoria dos procedimentos de licitações e contratações diretas de bens e serviços;
 
@@ -1537,37 +1537,37 @@ IV – substituir o superintendente nos afastamentos, ausências e impedimentos 
 
 V – assinar a certificação, extratos, avisos, comunicados e erratas das licitações e das contratações diretas, conforme a Lei n. 8.666/1993, Lei n. 10.520/2002, Lei n.
 
-14.133/2021 e correlatas, quando substituir o Superintendente de Compras nos afasta- mentos, ausências e impedimentos legais;
+14.133/2021 e correlatas, quando substituir o Superintendente de Compras nos afastamentos, ausências e impedimentos legais;
 
 VI – submeter à consideração do superintendente os assuntos que excedam à sua competência;
 
-VII – atuar como principal auxiliar do superintendente no exercício de suas atri- buições;
+VII – atuar como principal auxiliar do superintendente no exercício de suas atribuições;
 
 VIII – exercer outras atividades compatíveis com sua posição e as determina pelo superintendente;
 
-IX – subsidiar, em conjunto com a Diretoria Administrativa de Compras, a ela- boração do Relatório Anual de Gestão com dados pertinentes os demais setores da Su- perintendência de Compras.
+IX – subsidiar, em conjunto com a Diretoria Administrativa de Compras, a elaboração do Relatório Anual de Gestão com dados pertinentes os demais setores da Superintendência de Compras.
 
-X – prestar assistência direta e imediata ao superintendente de Compras na exe- cução de suas atribuições e compromissos oficiais;
+X – prestar assistência direta e imediata ao superintendente de Compras na execução de suas atribuições e compromissos oficiais;
 
-XI – acompanhar o registro das informações dos processos de licitações e con- tratações diretas, inseridas no Sistema Sagres/TCE-RR;
+XI – acompanhar o registro das informações dos processos de licitações e contratações diretas, inseridas no Sistema Sagres/TCE-RR;
 
-XII – organizar as visitas oficiais do Superintendente em suas reuniões e entre- vistas com os órgãos de divulgação.
+XII – organizar as visitas oficiais do Superintendente em suas reuniões e entrevistas com os órgãos de divulgação.
 
 **Art. 113.** À Diretoria Administrativa de Compras compete:
 
-I – coordenar, supervisionar, analisar, orientar, planejar, providenciar e acompa- nhar as atividades de elaboração dos editais, publicações, adesões de atas das licitações da Superintendência de Compras;
+I – coordenar, supervisionar, analisar, orientar, planejar, providenciar e acompanhar as atividades de elaboração dos editais, publicações, adesões de atas das licitações da Superintendência de Compras;
 
 II – elaborar das minutas dos editais e contratos de licitações;
 
-III – analisar e verificar os processos administrativos de licitações quanto aos as- pectos de coerência e legalidade;
+III – analisar e verificar os processos administrativos de licitações quanto aos aspectos de coerência e legalidade;
 
-IV – coordenar o recebimento das manifestações e recursos enviados à Superin- tendência de Compras por meio de e-mail ou presencial;
+IV – coordenar o recebimento das manifestações e recursos enviados à Superintendência de Compras por meio de e-mail ou presencial;
 
-V – coordenar a gestão administrativa, pessoal, tecnologia, patrimônio e logísti- ca da Superintendência de Compras;
+V – coordenar a gestão administrativa, pessoal, tecnologia, patrimônio e logística da Superintendência de Compras;
 
-VI – realizar a inclusão de informações no Sagres/TCE-RR dos processos licita- tórios, bem como, das contratações diretas no Sistema Sagres/TCE-RR;
+VI – realizar a inclusão de informações no Sagres/TCE-RR dos processos licitatórios, bem como, das contratações diretas no Sistema Sagres/TCE-RR;
 
-VII – coordenar a inclusão de informações no site da Alerr dos processos licita- tórios;
+VII – coordenar a inclusão de informações no site da Alerr dos processos licitatórios;
 
 VIII – substituir o superintendente de Compras e o superintendente adjunto de Compras nos casos de ausência e afastamentos legais, mediante resolução específica;
 
@@ -1575,27 +1575,27 @@ IX – propor melhoria dos procedimentos de licitações e contratações direta
 
 X – elaborar ofícios, memorandos, despachos, avisos, erratas, comunicados e outros documentos correlacionados, quando necessários;
 
-XI – elaborar e providenciar a publicação no portal da Alerr, os relatórios das li- citações e contratações diretas realizadas;
+XI – elaborar e providenciar a publicação no portal da Alerr, os relatórios das licitações e contratações diretas realizadas;
 
 XII – acompanhar e monitorar as publicações em outras plataformas oficiais
 
-XIII – propor normas e procedimentos que se fizerem necessários dentro de sua área de atuação, mantendo a articulação com as demais unidades da Assembleia Legis- lativa do Estado de Roraima – Alerr;
+XIII – propor normas e procedimentos que se fizerem necessários dentro de sua área de atuação, mantendo a articulação com as demais unidades da Assembleia Legislativa do Estado de Roraima – Alerr;
 
-XIV – orientar os demais setores do Poder Legislativo no que compete aos pro- cedimentos de licitações;
+XIV – orientar os demais setores do Poder Legislativo no que compete aos procedimentos de licitações;
 
 XV – exercer outras atividades compatíveis com o desempenho do cargo.
 
 **Art. 114.** À Diretoria de Apoio Técnico Especial compete:
 
-I – coordenar, supervisionar, analisar, orientar, planejar, acompanhar e dar apoio as licitações que envolvam bens ou serviços, cujo objeto não seja rotineiramente contra- tado pela Administração;
+I – coordenar, supervisionar, analisar, orientar, planejar, acompanhar e dar apoio as licitações que envolvam bens ou serviços, cujo objeto não seja rotineiramente contratado pela Administração;
 
-II – orientar a Superintendência de Compras quanto aos procedimentos de elabo- ração dos editais de licitações especiais e outros documentos correlacionados;
+II – orientar a Superintendência de Compras quanto aos procedimentos de elaboração dos editais de licitações especiais e outros documentos correlacionados;
 
-III – dar apoio nos certames licitatórios, por meio de relatórios e pareceres técni- cos, bem como, subsidiar o agente de Contratação em caso de diligência, quando solici- tado;
+III – dar apoio nos certames licitatórios, por meio de relatórios e pareceres técnicos, bem como, subsidiar o agente de Contratação em caso de diligência, quando solicitado;
 
 IV – dar apoio nas manifestações e recursos enviados à Superintendência de Compras por meio de e-mail ou presencial;
 
-V – validar os relatórios de conformidade, das propostas, emitidos pelas assesso- rias de apoio técnico especial;
+V – validar os relatórios de conformidade, das propostas, emitidos pelas assessorias de apoio técnico especial;
 
 VI – realizar diligências e vistorias quando solicitado;
 
@@ -1607,19 +1607,19 @@ IX – elaborar ofícios, memorandos, despachos, avisos, erratas, comunicados e 
 
 X – realizar o registro das informações dos processos licitatórios no Sistema Sa- gres/TCE-RR;
 
-XI – propor normas e procedimentos que se fizerem necessários dentro de sua área de atuação, mantendo a articulação com as demais unidades da Assembleia Legis- lativa do Estado de Roraima – Alerr;
+XI – propor normas e procedimentos que se fizerem necessários dentro de sua área de atuação, mantendo a articulação com as demais unidades da Assembleia Legislativa do Estado de Roraima – Alerr;
 
-XII – orientar os demais setores do Poder Legislativo no que compete aos proce- dimentos de licitações;
+XII – orientar os demais setores do Poder Legislativo no que compete aos procedimentos de licitações;
 
 XIII – exercer outras atividades compatíveis com o desempenho do cargo.
 
 **Art. 115.** Ao agente de Contratação compete:
 
-I – conduzir e coordenar o processo de contrações dos certames licitatórios (pre- sencial e/ou eletrônico) e das contratações diretas eletrônicas, com base da legislação vi- gente e correlatas;
+I – conduzir e coordenar o processo de contrações dos certames licitatórios (presencial e/ou eletrônico) e das contratações diretas eletrônicas, com base da legislação vigente e correlatas;
 
 II – inserir as informações dos processos licitatórios e contratações diretas nos meios eletrônicos oficiais (ComprasNet, Portal Nacional de Contratações Públicas – PNCP e outros);
 
-III – receber, examinar e decidir as impugnações e pedidos de esclarecimentos ao edital e anexos, além de poder requisitar subsídios formais aos responsáveis pela ela- boração desses documentos;
+III – receber, examinar e decidir as impugnações e pedidos de esclarecimentos ao edital e anexos, além de poder requisitar subsídios formais aos responsáveis pela elaboração desses documentos;
 
 IV – conduzir a sessão pública do Pregão Presencial e Eletrônico, bem como as Contratações Diretas Eletrônicas;
 
@@ -1627,17 +1627,17 @@ V – realizar a elaboração de ata da sessão;
 
 VI – realizar o credenciamento dos interessados;
 
-VII – realizar o recebimento dos envelopes das propostas de preços e da docu- mentação de habilitação;
+VII – realizar o recebimento dos envelopes das propostas de preços e da documentação de habilitação;
 
 VIII – realizar a abertura dos envelopes das propostas de preços, o seu exame e a classificação dos proponentes;
 
-IX – verificar a conformidade da proposta em relação aos requisitos e/ou crité- rios do edital;
+IX – verificar a conformidade da proposta em relação aos requisitos e/ou critérios do edital;
 
-X – coordenar e conduzir os procedimentos relativos aos envios de lances e à es- colha da proposta ou do lance de menor preço;
+X – coordenar e conduzir os procedimentos relativos aos envios de lances e à escolha da proposta ou do lance de menor preço;
 
 XI – coordenar, conferir e julgar as condições de habilitação dos participantes;
 
-XII – sanar erros ou falhas que não alterem a substância das propostas, dos do- cumentos de habilitação e sua validade jurídica;
+XII – sanar erros ou falhas que não alterem a substância das propostas, dos documentos de habilitação e sua validade jurídica;
 
 XIII – realizar diligências e vistorias quando necessárias;
 
@@ -1657,9 +1657,9 @@ XX – exercer outras atividades compatíveis com o desempenho do cargo.
 
 **Art. 116.** À Assessoria de Apoio Técnico Especial compete:
 
-I – assessorar, elaborar e orientar a Diretoria de Apoio Técnico Especial nos pro- cedimentos de preparação dos editais de licitações especiais;
+I – assessorar, elaborar e orientar a Diretoria de Apoio Técnico Especial nos procedimentos de preparação dos editais de licitações especiais;
 
-II – emitir relatório de conformidade das especificações das propostas apresenta- das pelas empresas que antecede as fases de julgamento e habilitação, quando solicita- das pelo pregoeiro, agente de Contratação e Comissão de Contratação;
+II – emitir relatório de conformidade das especificações das propostas apresentadas pelas empresas que antecede as fases de julgamento e habilitação, quando solicitadas pelo pregoeiro, agente de Contratação e Comissão de Contratação;
 
 III – elaborar ofícios, memorandos, despachos, avisos, erratas, comunicados e outros documentos correlacionados, quando necessários;
 
@@ -1681,29 +1681,29 @@ V – exercer outras atividades compatíveis com o desempenho do cargo.
 
 **Art. 118.** À Assessoria de Publicações compete:
 
-I – assessorar, elaborar e orientar as diretorias da Superintendência de Compras nos procedimentos de publicação dos editais, avisos, erratas, comunicados e outros do- cumentos correlacionados nos meios de comunicações digitais;
+I – assessorar, elaborar e orientar as diretorias da Superintendência de Compras nos procedimentos de publicação dos editais, avisos, erratas, comunicados e outros documentos correlacionados nos meios de comunicações digitais;
 
 II – propor melhoria dos procedimentos de licitações e contratações diretas de bens e serviços;
 
 III – elaborar ofícios, memorandos, despachos, avisos, erratas e comunicados, quando necessários;
 
-IV – organizar e manter atualizados os arquivos referentes às publicações veicu- ladas nos meios de comunicações digitais;
+IV – organizar e manter atualizados os arquivos referentes às publicações veiculadas nos meios de comunicações digitais;
 
 V – divulgar as matérias referentes aos procedimentos licitatórios, bem como aos demais atos licitatórios, no mural da Superintendência de Compras;
 
-VI – acompanhar os contratos relativos às publicações nos meios de comunica- ções digitais;
+VI – acompanhar os contratos relativos às publicações nos meios de comunicações digitais;
 
 VII – exercer outras atividades compatíveis com o desempenho do cargo.
 
 **Art. 119.** À Assessoria de Gerenciamento de Atas compete:
 
-I – assessorar, formalizar e orientar as diretorias da Superintendência de Com- pras nos procedimentos de adesões de atas, quando solicitadas por outros órgãos públi- cos;
+I – assessorar, formalizar e orientar as diretorias da Superintendência de Compras nos procedimentos de adesões de atas, quando solicitadas por outros órgãos públicos;
 
 II – assessorar e orientar a Diretoria de Licitações nos procedimentos de adesões de atas, por meio de caronas, quando solicitadas a outros órgãos públicos;
 
 III – elaborar ofícios, memorandos, despachos, avisos, erratas e comunicados, quando necessários;
 
-IV – realizar as solicitações das atas de registros de preços em plataformas ele- trônicas, quando necessário;
+IV – realizar as solicitações das atas de registros de preços em plataformas eletrônicas, quando necessário;
 
 V – propor melhoria dos procedimentos de licitações e contratações diretas de bens e serviços;
 
@@ -1713,11 +1713,11 @@ VII – exercer outras atividades compatíveis com o desempenho do cargo.
 
 **Art. 120.** À Assessoria de Apoio Operacional compete:
 
-I – assessorar e orientar nos procedimentos e rotinas administrativas da Superin- tendência de Compras;
+I – assessorar e orientar nos procedimentos e rotinas administrativas da Superintendência de Compras;
 
-II – instruir, autuar e organizar os processos administrativos de contratações lici- tatórias e contratações diretas de bens e serviços;
+II – instruir, autuar e organizar os processos administrativos de contratações licitatórias e contratações diretas de bens e serviços;
 
-III – manter o controle de entrada e saída dos processos administrativos de con- tratações, por meio de protocolo da Superintendência de Compras;
+III – manter o controle de entrada e saída dos processos administrativos de contratações, por meio de protocolo da Superintendência de Compras;
 
 IV – elaborar ofícios, memorandos, despachos, avisos, erratas e comunicados, quando necessários;
 
@@ -1731,9 +1731,9 @@ VII – exercer outras atividades compatíveis com o desempenho do cargo.
 
 I – dar apoio na gestão administrativa e operacional da Superintendência de Compras;
 
-II – apoiar nos procedimentos de instrução, autuação e organização dos proces- sos administrativos de contratações licitatórias e contratações diretas de bens e serviços;
+II – apoiar nos procedimentos de instrução, autuação e organização dos processos administrativos de contratações licitatórias e contratações diretas de bens e serviços;
 
-III – apoiar no controle de entrada e saída dos processos administrativos de con- tratações, por meio de protocolo da Superintendência de Compras;
+III – apoiar no controle de entrada e saída dos processos administrativos de contratações, por meio de protocolo da Superintendência de Compras;
 
 IV – elaborar ofícios, memorandos, despachos, avisos, erratas e comunicados, quando necessários;
 
@@ -3029,7 +3029,7 @@ IV – Executar outras atividades compatíveis com o desempenho do cargo.
 
 ASSISTENTE PARLAMENTAR CÓDIGO: MD–IV ATRIBUIÇÕES:
 
-I – Prestar orientação técnico consultiva à Mesa Diretora, presidência e aos de- mais parlamentares, em matérias de relevante interesse político com aplicação em quais- quer esferas de governo.
+I – Prestar orientação técnico consultiva à Mesa Diretora, presidência e aos demais parlamentares, em matérias de relevante interesse político com aplicação em quaisquer esferas de governo.
 
 II – Fornecer suporte técnico e administrativo aos deputados.
 
@@ -3071,9 +3071,9 @@ LIDERANÇA DA OPOSIÇÃO
 
 ASSESSOR TÉCNICO ESPECIALIZADO CÓDIGO: LIDO-I ATRIBUIÇÕES:
 
-I – Elaborar, planejar e acompanhar atividades relativas à sua área de competên- cia;
+I – Elaborar, planejar e acompanhar atividades relativas à sua área de competência;
 
-II – Propor normas e procedimentos que se fizerem necessários, mantendo articu- lação com as demais unidades administrativas da Assembleia Legislativa; e
+II – Propor normas e procedimentos que se fizerem necessários, mantendo articulação com as demais unidades administrativas da Assembleia Legislativa; e
 
 III – Exercer outras atividades compatíveis com sua posição e as determinadas pelo líder.
 
@@ -3085,11 +3085,11 @@ II – Responsabilizar-se pelo atendimento da comunicação interna e externa da
 
 CHEFE DE GABINETE CÓDIGO: LIDO-III ATRIBUIÇÕES:
 
-I – Manter o bom andamento das atividades administrativas do Gabinete da Presi- dência;
+I – Manter o bom andamento das atividades administrativas do Gabinete da Presidência;
 
-II – Atender as pessoas que contatam a liderança, orientando-as ou marcando au- diências;
+II – Atender as pessoas que contatam a liderança, orientando-as ou marcando audiências;
 
-III – Supervisionar a organização e manutenção do arquivo de documentos e pa- péis de interesse do presidente;
+III – Supervisionar a organização e manutenção do arquivo de documentos e papéis de interesse do presidente;
 
 IV – Secretariar a presidência durante as reuniões;
 
@@ -3109,7 +3109,7 @@ ASSISTENTE PARLAMENTAR CÓDIGO: COL-II ATRIBUIÇÕES:
 
 I – Contribuir com o desenvolvimento das atividades parlamentares e legislativas; e
 
-II – Responsabilizar-se pelo atendimento da comunicação interna e externa da li- derança, organização e conservação do arquivo jornalístico, pesquisa de dados para ela- boração de notícias, informações e projetos. CHEFE DE GABINETE CÓDIGO: COL-III ATRIBUÇÕES:
+II – Responsabilizar-se pelo atendimento da comunicação interna e externa da liderança, organização e conservação do arquivo jornalístico, pesquisa de dados para elaboração de notícias, informações e projetos. CHEFE DE GABINETE CÓDIGO: COL-III ATRIBUÇÕES:
 
 I – Manter o bom andamento das atividades administrativas do Gabinete da Presidência;
 
@@ -3123,7 +3123,7 @@ CORREGEDORIA-GERAL
 
 DIRETOR ESPECIALIZADO CÓDIGO: CG-I ATRIBUIÇÕES:
 
-I – Elaborar, planejar e acompanhar as atividades relativas à sua área de compe- tência;
+I – Elaborar, planejar e acompanhar as atividades relativas à sua área de competência;
 
 II – Propor normas e procedimentos que se fizerem necessários dentro de sua área de atuação, mantendo a articulação com as demais unidades da Assembleia Legislativa;
 
@@ -3131,11 +3131,11 @@ III – Executar outras atividades compatíveis com o desempenho do cargo.
 
 ASSESSOR ESPECIALIZADO CÓDIGO: CG-II ATRIBUIÇÕES:
 
-I – Assessorar na análise da regularidade das atividades desenvolvidas pela As- sembleia Legislativa e dos atos praticados pelos funcionários desta Casa;
+I – Assessorar na análise da regularidade das atividades desenvolvidas pela Assembleia Legislativa e dos atos praticados pelos funcionários desta Casa;
 
-II – Fornecer informações legais para o cumprimento das obrigações prescritas pe- los regimes e jornadas de trabalho;
+II – Fornecer informações legais para o cumprimento das obrigações prescritas pelos regimes e jornadas de trabalho;
 
-III – Incentivar e apoiar a realização de cursos de capacitação, qualificação e for- mação de agentes públicos e a produção de material informativo e de orientação nas áreas de gestão e controle;
+III – Incentivar e apoiar a realização de cursos de capacitação, qualificação e formação de agentes públicos e a produção de material informativo e de orientação nas áreas de gestão e controle;
 
 IV – Executar outras atividades compatíveis com o desempenho do cargo.
 
@@ -3143,13 +3143,13 @@ ASSESSOR TÉCNICO CÓDIGO: CG-III ATRIBUIÇÕES:
 
 I – Prestar assessoramento às unidades administrativas em assuntos relativos à sua área de competência;
 
-II – Fornecer informações e subsídios técnicos na área de sua especialidade às uni- dades administrativas;
+II – Fornecer informações e subsídios técnicos na área de sua especialidade às unidades administrativas;
 
 III – Executar outras atividades compatíveis com o desempenho do cargo.
 
 ASSESSOR ADMINISTRATIVO CÓDIGO: CG–IV ATRIBUIÇÕES:
 
-I – Receber e enviar correspondências e documentos relativos à sua área de com- petência:
+I – Receber e enviar correspondências e documentos relativos à sua área de competência:
 
 II – Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
@@ -3185,23 +3185,23 @@ VIII – Realizar outras tarefas de apoio inerentes ao cargo que lhe forem confe
 
 ASSESSOR ESPECIAL DA PRESIDÊNCIA CÓDIGO: PSD–II ATRIBUIÇÕES:
 
-I – Assessorar as atividades relacionadas à presidência do Poder Legislativo no exercício de sua missão institucional e orientar a elaboração de atos normativos relacio- nados à presidência;
+I – Assessorar as atividades relacionadas à presidência do Poder Legislativo no exercício de sua missão institucional e orientar a elaboração de atos normativos relacionados à presidência;
 
-II – Planejar, dirigir, coordenar, orientar, assessorar, acompanhar e avaliar a exe- cução das ações e atividades auxiliares à presidência do Poder Legislativo, inerentes à respectiva área;
+II – Planejar, dirigir, coordenar, orientar, assessorar, acompanhar e avaliar a execução das ações e atividades auxiliares à presidência do Poder Legislativo, inerentes à respectiva área;
 
 III – Assessorar na análise de processos ou procedimentos sob os aspectos técnico, administrativo e operacional;
 
-IV – Apoiar as Superintendências da Casa e demais unidades administrativas, au- xiliando no relacionamento institucional com os demais poderes do Estado, quanto ao encaminhamento de documentos e informações, atendimento às equipes técnicas, rece- bimento de diligências e elaboração de respostas;
+IV – Apoiar as Superintendências da Casa e demais unidades administrativas, auxiliando no relacionamento institucional com os demais poderes do Estado, quanto ao encaminhamento de documentos e informações, atendimento às equipes técnicas, recebimento de diligências e elaboração de respostas;
 
-V – Assessorar a presidência nos aspectos relacionados ao controle interno e ex- terno e quanto à legalidade dos atos de gestão, emitindo relatórios e pareceres sobre eles;
+V – Assessorar a presidência nos aspectos relacionados ao controle interno e externo e quanto à legalidade dos atos de gestão, emitindo relatórios e pareceres sobre eles;
 
 VI – Exercer outras atribuições inerentes ao cargo que lhe forem conferidas pela Mesa Diretora.
 
 ASSESSOR TÉCNICO ESPECIALIZADO CÓDIGO: PSD–III ATRIBUIÇÕES:
 
-I – Prestar assessoramento à presidência e às unidades administrativas em assun- tos relativos à sua área de competência;
+I – Prestar assessoramento à presidência e às unidades administrativas em assuntos relativos à sua área de competência;
 
-II – Fornecer informações e subsídios técnicos na área de sua especialidade às uni- dades administrativas;
+II – Fornecer informações e subsídios técnicos na área de sua especialidade às unidades administrativas;
 
 III – Executar outras atividades compatíveis com o desempenho do cargo.
 
@@ -3213,7 +3213,7 @@ II – Prestar assistência ao Chefe de Gabinete sobre assuntos relativos à pau
 
 III – Organizar a agenda de trabalho da presidência;
 
-IV – Promover a elaboração e expedição das correspondências oficiais da presi- dência da Assembleia;
+IV – Promover a elaboração e expedição das correspondências oficiais da presidência da Assembleia;
 
 V – Executar outras atividades correlatas.
 
@@ -3237,7 +3237,7 @@ III – Exercer outras atividades compatíveis com o desempenho do cargo.
 
 ASSISTENTE ADMINISTRATIVO DA PRESIDÊNCIA CÓDIGO: PSD–VII ATRIBUIÇÕES:
 
-I – Prestar orientação técnico-consultiva à presidência e aos demais parlamentares, em matérias de relevante interesse político com aplicação em quaisquer esferas de go- verno;
+I – Prestar orientação técnico-consultiva à presidência e aos demais parlamentares, em matérias de relevante interesse político com aplicação em quaisquer esferas de governo;
 
 II – Prestar atendimento ao público presencialmente, redes sociais ou e–mail;
 
@@ -3287,7 +3287,7 @@ II – Realizar o planejamento, a organização e a implementação de todas as 
 
 III – Prestar orientação a outros profissionais em assuntos de sua área de atuação.
 
-IV – Cumprir e fazer cumprir as determinações estabelecidas na legislação em vi- gor.
+IV – Cumprir e fazer cumprir as determinações estabelecidas na legislação em vigor.
 
 COORDENADOR CÓDIGO: IDAM–III ATRIBUÇÕES:
 
@@ -3303,7 +3303,7 @@ V– Coordenar ações relacionadas à Memória Institucional e Biblioteca a pre
 
 ASSESSOR TÉCNICO ESPECIALIZADO CÓDIGO: IDAM–IV ATRIBUÇÕES:
 
-I – Fornecer informações e subsídios técnicos, na área de sua competência à admi- nistração de Documentação, Acervo e Memória deste Poder;
+I – Fornecer informações e subsídios técnicos, na área de sua competência à administração de Documentação, Acervo e Memória deste Poder;
 
 II – Auxiliar na elaboração de normas e procedimentos necessários à consecução dos objetivos do Instituto;
 
@@ -3321,13 +3321,13 @@ I – Receber e enviar correspondências e documentos;
 
 II – Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
-III – Assessorar nas atividades operacionais das ações da Diretoria Geral do Insti- tuto de Documentação, Acervo e Memória deste Poder;
+III – Assessorar nas atividades operacionais das ações da Diretoria Geral do Instituto de Documentação, Acervo e Memória deste Poder;
 
 IV – Planejar a revitalização de Documentação, Acervo e Memória da Assembleia Legislativa desde a sua criação;
 
-V – Coordenar o fluxo de informações, registrar e organizar para construir a histó- ria da Assembleia Legislativa;
+V – Coordenar o fluxo de informações, registrar e organizar para construir a história da Assembleia Legislativa;
 
-VI – Orientar os estudos e definir o projeto para construção da história de forma- ção política de Roraima. GERENTE CÓDIGO: IDAM–VII ATRIBUÇÕES
+VI – Orientar os estudos e definir o projeto para construção da história de formação política de Roraima. GERENTE CÓDIGO: IDAM–VII ATRIBUÇÕES
 
 I – Auxiliar na organizar a documentação da instituição com foco em descarte ou aprimoramento nas técnicas operacionais na transparência do funcionamento público;
 
@@ -3343,9 +3343,9 @@ livros, móveis e itens considerados históricos para instituição
 
 ASSISTENTE TÉCNICO CÓDIGO: IDAM–VIII ATRIBUÇÕES
 
-I – Prestar apoio de médio grau de complexidade de trabalhos de natureza admi- nistrativa e técnica demandados pelo superintendente do Instituto de Documentação, Acervo e Memória deste Poder, ou qualquer setor da estrutura organizacional desse Ins- tituto;
+I – Prestar apoio de médio grau de complexidade de trabalhos de natureza administrativa e técnica demandados pelo superintendente do Instituto de Documentação, Acervo e Memória deste Poder, ou qualquer setor da estrutura organizacional desse Instituto;
 
-II – Atuar em auxílio a outros profissionais, oferecendo maior segurança e expe- riência nas atividades a serem executadas;
+II – Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas;
 
 III – Elaborar relatórios internos acerca da execução de atividades executadas pela Superintendência do Instituto de Documentação, Acervo e Memória deste Poder;
 
@@ -3533,13 +3533,13 @@ CHEFE DA CASA MILITAR CÓDIGO: CM–I ATRIBUIÇÕES:
 
 I – Coordenar as tarefas de segurança pessoal dos membros da Mesa Diretora, inclusive nas viagens a serem realizadas;
 
-II – Coordenar o serviço de transporte dos membros da Mesa Diretora, inclusive os meios aé- reos colocados à sua disposição;
+II – Coordenar o serviço de transporte dos membros da Mesa Diretora, inclusive os meios aéreos colocados à sua disposição;
 
-III – Colaborar nas tarefas de segurança pessoal do presidente e demais membros da Mesa Di- retora;
+III – Colaborar nas tarefas de segurança pessoal do presidente e demais membros da Mesa Diretora;
 
 IV – Participar do planejamento e realização de viagem do presidente e demais membros da Mesa Diretora;
 
-V – Assessorar o Cerimonial da Casa no planejamento da segurança dos eventos sociais, visi- tas oficiais e solenidades, no âmbito do Poder Legislativo;
+V – Assessorar o Cerimonial da Casa no planejamento da segurança dos eventos sociais, visitas oficiais e solenidades, no âmbito do Poder Legislativo;
 
 VI – Realizar outras tarefas inerentes ao cargo ou que lhe forem atribuídas pela Mesa.
 
@@ -3589,7 +3589,7 @@ ASSESSOR TÉCNICO CÓDIGO: CR – IV ATRIBUIÇÕES:
 
 I – Prestar assessoramento às unidades administrativas em assuntos relativos ao Cerimonial;
 
-II– Fornecer informações e subsídios técnicos na área de sua especialidade às unidades admi- nistrativas;
+II– Fornecer informações e subsídios técnicos na área de sua especialidade às unidades administrativas;
 
 III – Executar outras atividades compatíveis com o desempenho do cargo. I ASSISTENTE TÉCNICO CÓDIGO: CR–V ATRIBUIÇÕES:
 
@@ -3739,7 +3739,7 @@ III – Despachar os expedientes de sua competência;
 
 IV – Cumprir e fazer cumprir as determinações do controlador-geral, bem como as previstas em lei;
 
-V – Coordenar, por determinação do controlador-geral, as atividades meio e fim da Controla- doria-Geral, orientando a efetiva atuação das auditorias e dos seus auditores;
+V – Coordenar, por determinação do controlador-geral, as atividades meio e fim da Controladoria-Geral, orientando a efetiva atuação das auditorias e dos seus auditores;
 
 VI – Propor, por delegação do controlador-geral da Assembleia Legislativa, acompanhando sua tramitação;
 
@@ -3747,11 +3747,11 @@ VII – Elaborar o relatório anual das atividades da Controladoria-Geral, bem c
 
 VIII – Coordenar as tarefas de controle, estatística e consolidação das produções no âmbito da Controladoria-Geral;
 
-IX – Supervisionar as atividades de inventário patrimonial da Controladoria-Geral e de con- trole de redação dos expedientes;
+IX – Supervisionar as atividades de inventário patrimonial da Controladoria-Geral e de controle de redação dos expedientes;
 
-X – Coordenar a superintendência do fluxo e gestão de processos, controle de prazo e cumpri- mento das metas estabelecidas, mantendo diariamente informado o controlador-geral;
+X – Coordenar a superintendência do fluxo e gestão de processos, controle de prazo e cumprimento das metas estabelecidas, mantendo diariamente informado o controlador-geral;
 
-XI – Controlar a frequência, assiduidade e produtividade dos servidores administrativos lota- dos na Controladoria-Geral, relatando ao controlador-geral todas as ocorrências;
+XI – Controlar a frequência, assiduidade e produtividade dos servidores administrativos lotados na Controladoria-Geral, relatando ao controlador-geral todas as ocorrências;
 
 XII – Exercer outras atividades compatíveis com o desempenho do cargo.
 
@@ -3857,7 +3857,7 @@ TOTAL DE VAGAS 51
 
 TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA LEGISLATIVA Vencimento Quantidade Código Cargo R$ de vagas SL–I Superintendente Legislativo 18.000,00 1 SL–II Diretor Legislativo 10.000,00 1 SL–III Diretor Administrativo 7.000,00 3 SL–IV Assessor Especial 5.000,00 5 SL–V Assessor Especializado 4.500,00 6 SL–VI Assessor de Diretoria 3.300,00 8 SL–VII Assessor Técnico Legislativo 3.000,00 12 SL–VIII Assessor Administrativo I 2.800,00 10 SL–IX Assessor Administrativo II 2.300,00 18 SL–X Gerente 2.300,00 7 SL–XI Assistente Legislativo 1.800,00 15 SL–XII Chefe de Núcleo 1.550,00 6 SL–XIII Assistente Parlamentar 1.550,00 21 TOTAL DE VAGAS 113
 
-TABELA DE VENCIMENTOS – COMISSÕES PERMANENTES Quantidade Quantidade Venci- de vagas em Código Cargo total em co- mento R$ cada missões comissão Chefe de Gabinete de Comissões Perma- COM–I 10.000,00 2 44 nentes Assessor Especial das Comissões Perma- COM–II 7.000,00 1 22 nentes Assessor Especializado das Comissões COM–III 6.000,00 1 22 Permanentes COM–IV Assessor de Assistência às Comissões I 5.500,00 1 22
+TABELA DE VENCIMENTOS – COMISSÕES PERMANENTES Quantidade Quantidade Venci- de vagas em Código Cargo total em comento R$ cada missões comissão Chefe de Gabinete de Comissões Perma- COM–I 10.000,00 2 44 nentes Assessor Especial das Comissões Perma- COM–II 7.000,00 1 22 nentes Assessor Especializado das Comissões COM–III 6.000,00 1 22 Permanentes COM–IV Assessor de Assistência às Comissões I 5.500,00 1 22
 
 COM–V Assessor de Assistência às Comissões II 5.000,00 1 22
 
@@ -3899,13 +3899,13 @@ TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA DE COMUNICAÇÃO
 
 Vencimento Quantidade Código Cargo R$ de vagas SC–I Superintendente de Comunicação 18.000,00 1 SC–II Diretor Administrativo 7.000,00 3 SC–III Coordenador 3.500,00 2 SC–IV Assessor Especial de Comunicação 2.300,00 12 SC–V Gerente 2.500,00 8 SC–VI Assessor Técnico de Comunicação 1.800,00 20 SC–VII Assessor Parlamentar de Comunicação 2.300,00 14 SC–VIII Chefe de Núcleo 1.550,00 13 SC–IX Assistente Técnico 1.550,00 22 TOTAL DE VAGAS 95
 
-TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA DE PESQUISA, INO- VAÇÃO, DESENVOLVIMENTO E INFRAESTRUTURA TECNOLÓGICA Vencimento Quantidade Código Cargo R$ de vagas Superintendente de Pesquisa, Inovação, De- SPI–I 18.000,00 1 senvolvimento e Infraestrutura Tecnológica Diretor Executivo de Pesquisa, Inovação, De- SPI–II 10.000,00 1 senvolvimento e Infraestrutura Tecnológica SPI–III Diretor Administrativo 7.000,00 1 Coordenador de Pesquisa, Inovação, Desen- SPI–IV 6.000,00 2 volvimento e Infraestrutura Tecnológica SPI–V Assessor Técnico Especializado 4.500,00 2 SPI–VI Assessor Técnico 3.000,00 7 SPI–VII Assessor Administrativo 2.300,00 8 SPI–VIII Gerente 2.300,00 8 SPI–IX Assistente Operacional 1.800,00 8
+TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA DE PESQUISA, INOVAÇÃO, DESENVOLVIMENTO E INFRAESTRUTURA TECNOLÓGICA Vencimento Quantidade Código Cargo R$ de vagas Superintendente de Pesquisa, Inovação, De- SPI–I 18.000,00 1 senvolvimento e Infraestrutura Tecnológica Diretor Executivo de Pesquisa, Inovação, De- SPI–II 10.000,00 1 senvolvimento e Infraestrutura Tecnológica SPI–III Diretor Administrativo 7.000,00 1 Coordenador de Pesquisa, Inovação, Desen- SPI–IV 6.000,00 2 volvimento e Infraestrutura Tecnológica SPI–V Assessor Técnico Especializado 4.500,00 2 SPI–VI Assessor Técnico 3.000,00 7 SPI–VII Assessor Administrativo 2.300,00 8 SPI–VIII Gerente 2.300,00 8 SPI–IX Assistente Operacional 1.800,00 8
 
 SPI–X Chefe de Núcleo 1.550,00 1 SPI–XI Assistente Técnico 1.550,00 20 TOTAL DE VAGAS 59
 
 TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA DE GESTÃO DE PESSOAS Vencimento Quantidade Código Cargo R$ de vagas SGP–I Superintendente de Gestão de Pessoas 18.000,00 1 SGP–II Diretor Executivo de Gestão de Pessoas 10.000,00 1 SGP–III Diretor Administrativo 7.000,00 3 SGP–IV Coordenador de Gestão de Pessoas 6.000,00 2 SGP–V Assessor Técnico Especializado 5.000,00 3 SGP–VI Assessor Técnico 3.000,00 5 SGP–VII Gerente 2.300,00 2 SGP–VIII Assistente Administrativo 1.800,00 15 SGP–IX Chefe de Núcleo 1.550,00 4 SGP–X Assistente Técnico 1.550,00 10 TOTAL DE VAGAS 46
 
-TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA DE SAÚDE E MEDICI- NA OCUPACIONAL Quantidade Código Cargo Vencimento R$ de vagas SSM–I Superintendente 18.000,00 1 SSM–II Diretor Administrativo 7.000,00 1 SSM–III Assessor Técnico Especializado 3.000,00 5 SSM–IV Coordenador 2.800,00 2 SSM–V Assessor Técnico Operacional 2.300,00 6 SSM–VI Assistente de Apoio Operacional 1.800,00 9 SSM–VII Assistente Técnico 1.550,00 16 TOTAL DE VAGAS 40
+TABELA DE VENCIMENTOS – SUPERINTENDÊNCIA DE SAÚDE E MEDICINA OCUPACIONAL Quantidade Código Cargo Vencimento R$ de vagas SSM–I Superintendente 18.000,00 1 SSM–II Diretor Administrativo 7.000,00 1 SSM–III Assessor Técnico Especializado 3.000,00 5 SSM–IV Coordenador 2.800,00 2 SSM–V Assessor Técnico Operacional 2.300,00 6 SSM–VI Assistente de Apoio Operacional 1.800,00 9 SSM–VII Assistente Técnico 1.550,00 16 TOTAL DE VAGAS 40
 
 DAS DESCRIÇÕES DOS CARGOS DO ANEXO III
 
@@ -4339,23 +4339,23 @@ II – Propor melhoria dos procedimentos de licitações e contratações direta
 
 III – Despachar com o superintendente;
 
-IV – Substituir o superintendente nos afastamentos, ausências e impedimentos le- gais;
+IV – Substituir o superintendente nos afastamentos, ausências e impedimentos legais;
 
-V – Assinar a certificação, extratos, avisos, comunicados e erratas das licitações e das contratações diretas, conforme a Lei n. 8.666/1993, Lei n. 10.520/2002, Lei n. 14.133/2021 e correlatas, quando substituir o superintendente de Compras nos afasta- mentos, ausências e impedimentos legais;
+V – Assinar a certificação, extratos, avisos, comunicados e erratas das licitações e das contratações diretas, conforme a Lei n. 8.666/1993, Lei n. 10.520/2002, Lei n. 14.133/2021 e correlatas, quando substituir o superintendente de Compras nos afastamentos, ausências e impedimentos legais;
 
 VI – Submeter à consideração do superintendente os assuntos que excedam à sua competência;
 
-VII – Atuar como principal auxiliar do superintendente no exercício de suas atri- buições;
+VII – Atuar como principal auxiliar do superintendente no exercício de suas atribuições;
 
 VIII – Exercer outras atividades compatíveis com sua posição e as determinadas pelo superintendente;
 
-IX – Subsidiar, juntamente com a Diretoria Administrativa de Compras, a elabora- ção do Relatório Anual de Gestão com dados pertinentes os demais setores da Superin- tendência de Compras.
+IX – Subsidiar, juntamente com a Diretoria Administrativa de Compras, a elaboração do Relatório Anual de Gestão com dados pertinentes os demais setores da Superintendência de Compras.
 
-X – Prestar assistência direta e imediata ao superintendente de Compras na execu- ção de suas atribuições e compromissos oficiais;
+X – Prestar assistência direta e imediata ao superintendente de Compras na execução de suas atribuições e compromissos oficiais;
 
-XI – Acompanhar o registro das informações dos processos de licitações e contra- tações diretas, inseridas no Sistema Sagres/TCE-RR;
+XI – Acompanhar o registro das informações dos processos de licitações e contratações diretas, inseridas no Sistema Sagres/TCE-RR;
 
-XII – Organizar as visitas oficiais do Superintendente em suas reuniões e entrevis- tas com os órgãos de divulgação.
+XII – Organizar as visitas oficiais do Superintendente em suas reuniões e entrevistas com os órgãos de divulgação.
 
 DIRETOR ADMINISTRATIVO DE COMPRAS CÓDIGO: SCP – III ATRIBUIÇÕES:
 
@@ -5045,7 +5045,7 @@ III – Controle, monitoramento e avaliação das atividades dos colaboradores, 
 
 ASSISTENTE ADMINISTRATIVO CÓDIGO: SGP– VIII ATRIBUIÇÕES:
 
-I – Receber e enviar correspondências e documentos relativos à sua área de com- petência:
+I – Receber e enviar correspondências e documentos relativos à sua área de competência:
 
 II – Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
@@ -5067,11 +5067,11 @@ V – Desenvolver outras atividades características de apoio administrativo.
 
 ASSISTENTE TÉCNICO DE GESTÃO DE PESSOAS CÓDIGO: SGP–X ATRIBUIÇÕES:
 
-I – Prestar apoio de médio grau de complexidade de trabalhos de natureza admi- nistrativa e técnica demandados pelo setor competente;
+I – Prestar apoio de médio grau de complexidade de trabalhos de natureza administrativa e técnica demandados pelo setor competente;
 
-II – Atuar em auxílio a outros profissionais, oferecendo maior segurança e expe- riência nas atividades a serem executadas; e
+II – Atuar em auxílio a outros profissionais, oferecendo maior segurança e experiência nas atividades a serem executadas; e
 
-III – Elaborar relatórios internos acerca da execução de atividades e da necessida- de de execução da Superintendência de Gestão de Pessoas.
+III – Elaborar relatórios internos acerca da execução de atividades e da necessidade de execução da Superintendência de Gestão de Pessoas.
 
 SUPERINTENDÊNCIA DE SAÚDE E MEDICINA OCUPACIONAL
 
@@ -5151,11 +5151,11 @@ Vencimento Quantidade Código Cargo R$ de vagas CAM Presidente – – CAM–I D
 
 TABELA DE VENCIMENTOS – ESCOLA DO LEGISLATIVO –ESCOLEGIS Vencimento Quantidade Código Cargo R$ de vagas ECL Presidente – – ECL–I Diretor Executivo 10.000,00 1 ECL–II Coordenador Geral 8.000,00 1 ECL–III Diretor Administrativo 7.000,00 1 ECL–IV Assessor Especial da Escolegis 5.000,00 8 ECL–V Coordenador Técnico 2.800,00 6 ECL – VI Assessor de Diretoria 2.300,00 6 ECL–VII Assessor Técnico 2.000,00 20 ECL–VIII Gerente Regional 1.800,00 15 ECL–IX Assistente de Gabinete 1.550,00 15 ECL–X Assistente Técnico 1.550,00 40 TOTAL DE VAGAS 113
 
-TABELA DE VENCIMENTOS – PROGRAMA DE ATENDIMENTO COMU- NITÁRIO Vencimento Quantidade Código Cargo R$ de vagas
+TABELA DE VENCIMENTOS – PROGRAMA DE ATENDIMENTO COMUNITÁRIO Vencimento Quantidade Código Cargo R$ de vagas
 
 PAC Presidente – 0 PAC–I Diretor Executivo 10.000,00 1 PAC–II Diretor Administrativo 7.000,00 1 PAC–III Assessor Técnico Especial 6.000,00 4 PAC–IV Assessor de Diretoria 5.000,00 4 PAC–V Diretor de Centro 3.000,00 3 PAC–VI Assessor Técnico 2.800,00 6 PAC–VII Assessor Administrativo 2.500,00 15 PAC–VIII Gerente de Projeto 2.000,00 10 PAC–IX Assistente Administrativo 1.800,00 30 PAC–X Chefe de Núcleo 1.550,00 4 PAC–XI Assistente Técnico 1.550,00 26 TOTAL DE VAGAS 104
 
-TABELA DE VENCIMENTOS – CENTRO DE CONVIVÊNCIA DA JUVEN- TUDE Vencimento Quantidade Código Cargo R$ de vagas CCJ Presidente – – CCJ–I Diretor Executivo 10.000,00 1 CCJ–II Diretor Administrativo 7.000,00 1 CCJ–III Assessor Técnico Especializado 5.000,00 2 CCJ–IV Assessor de Diretoria 4.500,00 4 CCJ–V Assessor Técnico 2.800,00 10 CCJ–VI Gerente de Projeto 2.300,00 2 CCJ–VII Assistente Operacional 1.800,00 15 CCJ–VIII Assistente Técnico 1.550,00 30 TOTAL DE VAGAS 65
+TABELA DE VENCIMENTOS – CENTRO DE CONVIVÊNCIA DA JUVENTUDE Vencimento Quantidade Código Cargo R$ de vagas CCJ Presidente – – CCJ–I Diretor Executivo 10.000,00 1 CCJ–II Diretor Administrativo 7.000,00 1 CCJ–III Assessor Técnico Especializado 5.000,00 2 CCJ–IV Assessor de Diretoria 4.500,00 4 CCJ–V Assessor Técnico 2.800,00 10 CCJ–VI Gerente de Projeto 2.300,00 2 CCJ–VII Assistente Operacional 1.800,00 15 CCJ–VIII Assistente Técnico 1.550,00 30 TOTAL DE VAGAS 65
 
 TABELA DE VENCIMENTOS – CENTRO DE ESTUDOS E PROJETOS EM ASSUNTOS AMAZÔNICOS Vencimento Quantidade de Código Cargo R$ vagas
 
@@ -5255,7 +5255,7 @@ III – Auxiliar nas atividades operacionais e ações da Superintendência.
 
 ASSISTENTE ADMINISTRATIVO CÓDIGO: SPE–IX ATRIBUIÇÕES:
 
-I – Receber e enviar correspondências e documentos relativos à sua área de com- petência:
+I – Receber e enviar correspondências e documentos relativos à sua área de competência:
 
 II – Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
@@ -5537,7 +5537,7 @@ II – Executar todas as atividades que lhe vierem a ser atribuídas.
 
 ASSISTENTE ADMINISTRATIVO CÓDIGO: PRC–IX ATRIBUIÇÕES:
 
-I – Receber e enviar correspondências e documentos relativos à sua área de com- petência;
+I – Receber e enviar correspondências e documentos relativos à sua área de competência;
 
 II – Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
@@ -5829,7 +5829,7 @@ IV – Exercer outras atividades compatíveis com o desempenho do cargo.
 
 ASSISTENTE ADMINISTRATIVO CÓDIGO: PAC–IX ATRIBUIÇÕES:
 
-I – Receber e enviar correspondências e documentos relativos à sua área de com- petência:
+I – Receber e enviar correspondências e documentos relativos à sua área de competência:
 
 II – Assessorar na manutenção dos arquivos para manter cadastro de informações atualizadas;
 
@@ -5843,7 +5843,7 @@ I – Executar e controlar as atividades relativas à sua área de atuação;
 
 II – Prestar o assessoramento necessário à unidade a que está subordinado;
 
-III – Manter a articulação com as demais unidades objetivando a melhoria dos tra- balhos desenvolvidos;
+III – Manter a articulação com as demais unidades objetivando a melhoria dos trabalhos desenvolvidos;
 
 IV – Exercer outras atividades compatíveis com o desempenho do cargo;
 

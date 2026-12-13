@@ -23,13 +23,13 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a conce der uma pensão mensal de ($2.000,00(dois mil cruzeiros) a Valde te, Hilberto e Maria das Lágrimas, filhos do ex-Sargento da Po- 11cia Militar, Humberto Pereira dos Santos.
 
-**Art. 28** - A pensão de que trata o artigo anterior se- rá paga aos beneficiários Hilberto, enquanto menor e Valdete • Maria das Lágrimas, enquanto não contrairem núpoias.
+**Art. 28** - A pensão de que trata o artigo anterior será paga aos beneficiários Hilberto, enquanto menor e Valdete • Maria das Lágrimas, enquanto não contrairem núpoias.
 
-**Art. 38** - Fica, igualmente, autorizado o Govêrno do Estado a abrir no presente exercício, o crédito especial neces- sário ao atendimento desta Lei.
+**Art. 38** - Fica, igualmente, autorizado o Govêrno do Estado a abrir no presente exercício, o crédito especial necessário ao atendimento desta Lei.
 
 **Art. 48** - ...(VETADO)
 
-Art. 5ª - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 11 de outubro de 1961; 72ª da Proclamação da República. teco
+Art. 5ª - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de outubro de 1961; 72ª da Proclamação da República. teco
 
 PUBLICADO NO D.O. Fm 13 / 10 / 19 04 LESTA DATA
 

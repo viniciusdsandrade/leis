@@ -144,25 +144,25 @@ Sonda Foley Silicone BeCare
 
 BECTON DICKINSON INDÚSTRIAS CIRÚRGICAS LTDA. / 21.551.379/0001-06
 
-AspirexS
+Aspirex™S
 
 25351.067743/2025-77 / 10033439106
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0582346258
 
-RotarexS
+Rotarex™S
 
 25351.070114/2025-24 / 10033439108
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0599194251
 
-AspirexS 10F
+Aspirex™S 10F
 
 25351.067908/2025-19 / 10033439107
 
 8030 - MATERIAL - Notificação de Dispositivo Médico Classe II / 0583059252
 
-RotarexS 10F
+Rotarex™S 10F
 
 25351.070131/2025-61 / 10033439109
 
@@ -344,7 +344,7 @@ Componentes para Próteses Externas de Membro Superior
 
 Enzytec Biotecnologia Ltda. / 07.214.566/0001-65
 
-SafeFix
+SafeFix™
 
 25351.054036/2025-11 / 82444370241
 

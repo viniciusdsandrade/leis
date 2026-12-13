@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Decreto"
 numero: "7257"
 data: 1998-03-23
-ementa: "Dá à BA-270 o nome de RODOVIA ANÃSIO SABINO LOUREIRO FILHO - ANISINHO."
+ementa: "Dá à BA-270 o nome de RODOVIA ANÍSIO SABINO LOUREIRO FILHO - ANISINHO."
 publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-7257-de-23-de-marco-de-1998"
@@ -14,7 +14,7 @@ baixado_em: 2026-10-16
 
 DECRETO Nº 7.257 DE 23 DE MARÇO DE 1998
 
-Dá à BA-270 o nome de RODOVIA ANÃSIO SABINO LOUREIRO FILHO - ANISINHO.
+Dá à BA-270 o nome de RODOVIA ANÍSIO SABINO LOUREIRO FILHO - ANISINHO.
 
 O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições,
 
@@ -26,7 +26,7 @@ considerando que, inegavelmente, o indicado à homenagem exerceu marcante lidera
 
 D E C R E T A
 
-**Art. 1º** - Fica a BA-270, na Região Sul do Estado, denominada Rodovia ANÃSIO SABINO LOUREIRO FILHO - ANISINHO.
+**Art. 1º** - Fica a BA-270, na Região Sul do Estado, denominada Rodovia ANÍSIO SABINO LOUREIRO FILHO - ANISINHO.
 
 **Art. 2º** - O Departamento de Estradas de Rodagem, da estrutura da Secretaria de Energia, Transportes e Comunicações, adotará as providências necessárias ao cumprimento do presente Decreto.
 
@@ -34,7 +34,7 @@ D E C R E T A
 
 **Art. 4º** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA BAHIA, em 23 de março de 1998.
+PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 23 de março de 1998.
 
 PAULO SOUTO
 

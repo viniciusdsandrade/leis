@@ -341,7 +341,7 @@ A 01 a08 01 Jornali sta MP - NS B 09 al6 01 C 17 a20 01
 
 A 01 a08 01 Méd ico MP - NS B 09 a 16 01 C 17 a20 01
 
-A 01 a 08 01 Odontólogo MP- NS B 09 a 16 01 C 17 a20 01
+A 01 a 08 01 Odontólogo MP-NS B 09 a 16 01 C 17 a20 01
 
 V. J
 

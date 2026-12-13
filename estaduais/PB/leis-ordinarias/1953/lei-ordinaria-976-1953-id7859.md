@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 976, de 2 de dezembro de 19 53 Considera de utilidade pública o Círculo Operério de Campina Grende.
 
-O Governador do Estado da Paralba, Faço sabêr que o Poder Legislativo decreta e eu sonciono a se- guinte Lei:
+O Governador do Estado da Paralba, Faço sabêr que o Poder Legislativo decreta e eu sonciono a seguinte Lei:
 
 Art. 1e Fica considerado de utilidade pública o Círculo Operário de Campina Grande.
 

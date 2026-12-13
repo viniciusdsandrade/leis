@@ -27,11 +27,11 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 1º** - £ fixado em 6.375,00 ( seis mil, trezentos e setenta e cinco reais ) a remuneração atribuída ao Governador do Estado.
 
-**Art. 2º** - A remuneração do Vice-Governador do Estado é estabe- lecida em 6.000,00 ( seis mil reais ).
+**Art. 2º** - A remuneração do Vice-Governador do Estado é estabelecida em 6.000,00 ( seis mil reais ).
 
-**Art. 3º** - As remunerações mencionadas nos artigos lº e 2º, se- rão reajustados na mesma data e percentual quando e se ocorrer au- mento de subsídios dos Senhores Deputados Estaduais.
+**Art. 3º** - As remunerações mencionadas nos artigos lº e 2º, serão reajustados na mesma data e percentual quando e se ocorrer aumento de subsídios dos Senhores Deputados Estaduais.
 
-**Art. 4º** - Este Decreto Legislativo entrará em vigor na data de sua publicação e seus efeitos financeiros se produzirão a partir de l2 de janeiro de 1999. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGO- AS, em Maceió, 15 de dezembro de 1998. JOÃO NETO Presidente
+**Art. 4º** - Este Decreto Legislativo entrará em vigor na data de sua publicação e seus efeitos financeiros se produzirão a partir de l2 de janeiro de 1999. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 15 de dezembro de 1998. JOÃO NETO Presidente
 
 - (02)-
 

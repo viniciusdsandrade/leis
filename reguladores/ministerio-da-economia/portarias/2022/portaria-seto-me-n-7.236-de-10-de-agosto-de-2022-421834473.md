@@ -19,7 +19,7 @@ PORTARIA SETO/ME Nº 7.236, DE 10 DE AGOSTO DE 2022
 
 Abre aos Orçamentos Fiscal e da Seguridade Social da União, em favor dos Ministérios da Educação, de Minas e Energia, das Comunicações, da Defesa, e do Desenvolvimento Regional, crédito suplementar no valor de R$ 39.973.156,00, para reforço de dotações constantes da Lei Orçamentária vigente.
 
-O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, no uso da competência que lhe foi subdelegada pelo inciso II do art. 34 da Portaria ME nº 406, de 8 de dezembro de 2020, e tendo em vista a autorização contida no art. 4º, caput, inciso II, alínea a, item 1, da Lei nº 14.303, de 21 de janeiro de 2022, resolve:
+O SECRETÁRIO ESPECIAL DO TESOURO E ORÇAMENTO DO MINISTÉRIO DA ECONOMIA, no uso da competência que lhe foi subdelegada pelo inciso II do art. 34 da Portaria ME nº 406, de 8 de dezembro de 2020, e tendo em vista a autorização contida no art. 4º, caput, inciso II, alínea “a”, item “1”, da Lei nº 14.303, de 21 de janeiro de 2022, resolve:
 
 **Art. 1º** Abrir aos Orçamentos Fiscal e da Seguridade Social da União (Lei nº 14.303, de 21 de janeiro de 2022), em favor dos Ministérios da Educação, de Minas e Energia, das Comunicações, da Defesa, e do Desenvolvimento Regional, crédito suplementar no valor de R$ 39.973.156,00 (trinta e nove milhões, novecentos e setenta e três mil, cento e cinquenta e seis reais), para atender às programações constantes do Anexo I.
 

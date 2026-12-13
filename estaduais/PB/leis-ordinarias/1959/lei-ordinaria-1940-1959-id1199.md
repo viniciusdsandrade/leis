@@ -21,7 +21,7 @@ LEI N° 1.940, DE 7 DE JANEIRO DE 1959. Concege auxf11o à Associa gao Proletari
 
 O Presidente da Assemblóia fas saber que o Poder Legisla tivo do Estado decreta e promulga a seguinte leis
 
-**Art. 18** - Fica concedida à Associação Proletária Benef1- cente de Cruz das Arnas, desta Capital, un auxflio de €: 50.000,00 (cin- quenta n11 cruzeiros), destinado à construção do prédio de sua séde se cial.
+**Art. 18** - Fica concedida à Associação Proletária Benef1- cente de Cruz das Arnas, desta Capital, un auxflio de €: 50.000,00 (cinquenta n11 cruzeiros), destinado à construção do prédio de sua séde se cial.
 
 **Art. 28** - O Govêrno do Estado abrirá, con vigência em dois (2) exercicios, o crédito especial de igual valor, para atender à despesa ora criada.
 

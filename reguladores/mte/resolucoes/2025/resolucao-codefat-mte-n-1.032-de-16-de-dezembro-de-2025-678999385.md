@@ -67,7 +67,7 @@ III - estejam cadastrados há pelo menos 5 (cinco) anos no Fundo de Participaç�
 
 **§ 1º** A qualificação dos trabalhadores a que se refere o caput, é a inserção automática dos vínculos do trabalhador no sistema do abono salarial que possibilita a geração de pagamento aos trabalhadores que atendam aos termos dos artigos 2º e 3º desta Resolução.
 
-**§ 2º** O processo de identificação do abono salarial, de que trata o caput deste artigo, será realizado anualmente no período compreendido entre o mês de outubro do ano subsequente ao ano- base e o mês de janeiro do ano seguinte.
+**§ 2º** O processo de identificação do abono salarial, de que trata o caput deste artigo, será realizado anualmente no período compreendido entre o mês de outubro do ano subsequente ao ano-base e o mês de janeiro do ano seguinte.
 
 **Art. 5º** A identificação do direito ao Abono Salarial será realizada com base nas informações de vínculos de trabalho e remunerações, declaradas pelos empregadores por meio do Sistema de Escrituração Digital das Obrigações Fiscais, Previdenciárias e Trabalhistas - eSocial, nos termos do Decreto nº 8.373, de 11 de dezembro de 2014.
 
@@ -193,7 +193,7 @@ III - quando não ocorrer a liberação do abono salarial nas situações de sus
 
 **Art. 22.** O recurso administrativo para revisão do abono salarial relativo ao calendário de pagamento vigente, poderá ser interposto a partir da publicação do resultado da identificação, de que trata o art. 6º desta Resolução em até 120 (cento e vinte dias) após o encerramento do calendário.
 
-**Art. 23** Os prazos para interpor recurso administrativo e cumprimento de exigências relativas ao abono salarial serão contados em dias corridos, excluindo-se da contagem o dia do começo e incluindo- se o do vencimento.
+**Art. 23** Os prazos para interpor recurso administrativo e cumprimento de exigências relativas ao abono salarial serão contados em dias corridos, excluindo-se da contagem o dia do começo e incluindo-se o do vencimento.
 
 **Parágrafo único.** Considera-se prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em finais de semana ou em dias de feriados nacionais.
 

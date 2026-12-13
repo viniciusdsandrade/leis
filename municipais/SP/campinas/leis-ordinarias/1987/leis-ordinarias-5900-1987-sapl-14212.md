@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14212"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/14212/14212_texto_integral.pdf"
 sha256_fonte: "9fc55d3f093b2fcda950d9d988211e067f26cf3118e98e64d1d87c844dacb77b"
-sha256_texto: "5854ff5b32ad695b6f33b541cd88f0619704ee2feea5434f73fee78279177455"
+sha256_texto: "b6979441c582f4f3a16f62d4485ee2357a96ff83189df1a6e966589a692e0fa7"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,21 +27,21 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 2º** - Para o exercício de 1988, o valor venal do metro quadrado das construções, para cálculo do Imposto sobre a Propriedade Predial e Territorial Urbana – IPTU, obedecerá as seguintes tabelas:
 
-I – PRÉDIOS PROLETÁRIOS INACABADOS Cz$ POR M2 Prédios obedecendo aos projetos da Prefeitura (habitações proletárias), com habite-se parcial ou com acabamento pre- cário ou incompleto. 1.207,00
+I – PRÉDIOS PROLETÁRIOS INACABADOS Cz$ POR M2 Prédios obedecendo aos projetos da Prefeitura (habitações proletárias), com habite-se parcial ou com acabamento precário ou incompleto. 1.207,00
 
 II – PRÉDIOS PROLETÁRIOS construções de acordo com os projetos da Prefeitura (habi- tacões proletárias), incluídas e com acabamento mínimo. 1.485,00
 
-III – PRÉDIOS POPULARES OU PROLETÁRIOS MELHORADOS construídos com paredes de meio tijolo, obedecendo ao projeto da Prefeitura ou não, com revestimento de uma demão, forros de estuque ou madeira, instalações elétri- cas ou hidráulicas completas, ladrilhos de cimento, tacos, etc. 2.030,00
+III – PRÉDIOS POPULARES OU PROLETÁRIOS MELHORADOS construídos com paredes de meio tijolo, obedecendo ao projeto da Prefeitura ou não, com revestimento de uma demão, forros de estuque ou madeira, instalações elétricas ou hidráulicas completas, ladrilhos de cimento, tacos, etc. 2.030,00
 
 IV - PRÉDIOS RESIDENCIAIS REGULARES Paredes externas com espessura de um tijolo, uma demão de massa, piso de ladrilhos, hidráulicos com uma só cor, cacos cerâmicos, tacos de peroba, barra de estuque lúcido ou azulejo que não seja de primeira qualidade, ferragens de tipo regular, pintura à base de têmpera, um só banheiro incompleto. 2.400,00
 
-V - PRÉDIOS RESIDENCIAIS MÉDIOS Um só banheiro, duas demãos de massa, pisos de taco de peroba e cerâmica comum, pintura à base de têmpera, ferra- gens do tipo médio. 4.220,00
+V - PRÉDIOS RESIDENCIAIS MÉDIOS Um só banheiro, duas demãos de massa, pisos de taco de peroba e cerâmica comum, pintura à base de têmpera, ferragens do tipo médio. 4.220,00
 
 VI - PRÉDIOS RESIDENCIAIS BONS Dois banheiros, revestimento das paredes em duas demãos de massa, pisos em cacos de mármore, granito artificial, tacos de ipê, marfim ou similar, azulejos e peças sanitárias de primeira qualidade, pintura à base de látex. 5.850,00
 
-VII - CONSTRUÇÕES RESIDENCIAIS FINAS Casas com dois banheiros, metais na linha italiana ou simi- lar, azulejos de primeira qualidade até o forro e banheiras, portas dos armários de cozinha em fórmica, pisos em cerâ- mica esmaltada ou vitrificada, massa corrida em parte do prédio, pisos de madeira executados com tábuas largas. 7.150,00
+VII - CONSTRUÇÕES RESIDENCIAIS FINAS Casas com dois banheiros, metais na linha italiana ou similar, azulejos de primeira qualidade até o forro e banheiras, portas dos armários de cozinha em fórmica, pisos em cerâmica esmaltada ou vitrificada, massa corrida em parte do prédio, pisos de madeira executados com tábuas largas. 7.150,00
 
-VII - CONSTRUÇÕES RESIDENCIAIS DE LUXO Prédios executados com o mais alto padrão de materiais e mão-de-obra, tais como: pisos de ladrilhos de mármore ou de granito natural, paredes com massa corrida ou revestidas com papel, ferragens do tipo especial, banheiros de mármo- re, azulejos decorados, piscina. 8.451,00
+VII - CONSTRUÇÕES RESIDENCIAIS DE LUXO Prédios executados com o mais alto padrão de materiais e mão-de-obra, tais como: pisos de ladrilhos de mármore ou de granito natural, paredes com massa corrida ou revestidas com papel, ferragens do tipo especial, banheiros de mármore, azulejos decorados, piscina. 8.451,00
 
 IX - PRÉDIOS DE TRÊS OU MAIS ANDARES
 

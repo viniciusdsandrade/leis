@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 128/63 PROCESSO 171
 fonte: "https://sapl.campinas.sp.leg.br/norma/12922"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12922/12922_texto_integral.pdf"
 sha256_fonte: "298c228d7ab9c041469269c6c64acf665f6222123d989352177be80cc4fb3d4d"
-sha256_texto: "475cbe4f69b995100a7777680330151f5878de6ab4ed06f826f4bd00d896fd39"
+sha256_texto: "bf3a257d82a7b07d62fb164da3cb35a209f919002f4253f96a71f9bc2b0802a6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DÁ O NOME DE LUCAS PEREIRA DE CASTRO A UMA RUA DA CIDADE.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ Fica denominada Lucas Pereira de Castro, a Rua 2 da Vila Aurocan, que tem início na Avenida 2 e término na Rua 1 do mesmo loteamento.
+Artigo 1°- Fica denominada Lucas Pereira de Castro, a Rua 2 da Vila Aurocan, que tem início na Avenida 2 e término na Rua 1 do mesmo loteamento.
 
-Artigo 2°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 2°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 7 de novembro de 1963.
 
@@ -35,5 +35,5 @@ Publicada no Departamento do Expediente da Prefeitura Municipal aos 7 de novembr
 
 DR. PLÍNIO DO AMARAL Diretor do Departamento do Expediente.
 
-Números de Toques ­ 672
+Números de Toques - 672
 

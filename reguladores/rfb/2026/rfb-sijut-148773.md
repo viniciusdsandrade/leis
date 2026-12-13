@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148773
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148773/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148773"
-sha256_texto: "edee118eaf7538cb24631b807608217ee09244725872003158ac014492e4c52c"
+sha256_texto: "69101fc1da8fe13ef6036def03bd67fb0e595933c805fb62a11c5a567ebeb828"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 1, de 7 de janeiro de 2026
@@ -182,7 +182,7 @@ infraestrutura integrantes do projeto em questão;
 
 Lei nº 11.488, de 15 de junho de 2007
 
-**Art. 4º** No caso de venda ou importação de serviços destinados a obras de infra- estrutura para incorporação ao ativo imobilizado, fica suspensa a exigência:
+**Art. 4º** No caso de venda ou importação de serviços destinados a obras de infra-estrutura para incorporação ao ativo imobilizado, fica suspensa a exigência:
 
 I - da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a prestação de serviços efetuada por pessoa jurídica estabelecida no País quando os referidos serviços forem prestados à pessoa jurídica beneficiária do Reidi; ou
 

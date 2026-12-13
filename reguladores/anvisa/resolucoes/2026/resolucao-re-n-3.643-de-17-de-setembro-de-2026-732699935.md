@@ -28,7 +28,7 @@ RENATA DE LIMA SOARES
 
 1\. Empresa: MICO BIOMED DO BRASIL LTDA - CNPJ: 40.749.573/0001-37
 
-Produto - (Lote): CLEO AP 16 - Extrator Automático de Ácido Nucleico - (LOTES A PARTIR DE 01/08/2026);CLEO AP48 - Extrator Automático de Ácido Nucleico - (LOTES A PARTIR DE 01/08/2026);CLEO ONE Molecular Test Device - (LOTES A PARTIR DE 01/08/2026);CLEO Q16 PCR em Tempo Real - (LOTES A PARTIR DE 01/08/2026);WizMag Blood DNA - (LOTES A PARTIR DE 01/08/2026);WizMag DNA Clinical II - (LOTES A PARTIR DE 01/08/2026);WizMag Sputum DNA - (LOTES A PARTIR DE 01/08/2026);WizMag Viral DNA/RNA - (LOTES A PARTIR DE 01/08/2026);WizPrep Viral DNA/RNA Mini Kit (V2) - (LOTES A PARTIR DE 01/08/2026);WizPrep gDNA Mini Kit (Blood) - (LOTES A PARTIR DE 01/08/2026);
+Produto - (Lote): CLEO™ AP 16 - Extrator Automático de Ácido Nucleico - (LOTES A PARTIR DE 01/08/2026);CLEO™ AP48 - Extrator Automático de Ácido Nucleico - (LOTES A PARTIR DE 01/08/2026);CLEO™ ONE Molecular Test Device - (LOTES A PARTIR DE 01/08/2026);CLEO™ Q16 PCR em Tempo Real - (LOTES A PARTIR DE 01/08/2026);WizMag™ Blood DNA - (LOTES A PARTIR DE 01/08/2026);WizMag™ DNA Clinical II - (LOTES A PARTIR DE 01/08/2026);WizMag™ Sputum DNA - (LOTES A PARTIR DE 01/08/2026);WizMag™ Viral DNA/RNA - (LOTES A PARTIR DE 01/08/2026);WizPrep™ Viral DNA/RNA Mini Kit (V2) - (LOTES A PARTIR DE 01/08/2026);WizPrep™ gDNA Mini Kit (Blood) - (LOTES A PARTIR DE 01/08/2026);
 
 Tipo de Produto: Dispositivos Médicos
 

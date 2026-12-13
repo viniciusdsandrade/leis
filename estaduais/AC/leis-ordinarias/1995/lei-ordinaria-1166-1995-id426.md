@@ -36,5 +36,3 @@ Uma área de terra situada no Marco M-01, cravado a 71,50 metros do eixo da BR-3
 **ORLEIR MESSIAS CAMELI**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 2

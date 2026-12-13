@@ -18,7 +18,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.320 , de 11 de outubro de 1990
 
-Denomina de JOS~ MARIA DA SILVA, a ponte construída sobre o Sangradouro do açude de Engenheiros Avidos no recém cria- do Município do mesmo nome, no antigo dis- trito do Município de Cajazeiras.
+Denomina de JOS~ MARIA DA SILVA, a ponte construída sobre o Sangradouro do açude de Engenheiros Avidos no recém criado Município do mesmo nome, no antigo distrito do Município de Cajazeiras.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 

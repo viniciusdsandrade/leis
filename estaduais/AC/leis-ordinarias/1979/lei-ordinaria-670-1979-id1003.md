@@ -70,5 +70,3 @@ baixado_em: 2026-10-13
 **JOAQUIM FALCÃO MACEDO**
 
 **Governador do Estado do Acre**
-
-SEITE \\\*Arabisch 3

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.maracas.ba.leg.br/norma/2"
 fonte_texto: "https://sapl.maracas.ba.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica_municipal.pdf"
 sha256_fonte: "1991aa8e248534180211cad6ace6aed6f3c4387ee5479de06c5ffbdba55097d8"
-sha256_texto: "c47d1bc4a79a30919c3c7d6d1e14b9b3ec7f500029ebd9e477017a4b6c6876bf"
+sha256_texto: "25a004717f5ef762aaee064089956baffdcdbf83f4f42424e1951f76b11c77c2"
 baixado_em: "2026-10-15"
 ---
 
@@ -55,7 +55,7 @@ Parágrafo Único - O Município poderá mediante autorização de Lei Municipal
 
 ### TÍTULO II - DA ORGANIZAÇÃO MUNICIPAL
 
-#### CAPÍTULO I - DA ORGANIZAÇÃO POLÍTICO- ADMINISTRATIVA
+#### CAPÍTULO I - DA ORGANIZAÇÃO POLÍTICO-ADMINISTRATIVA
 
 **Art.4º** - O Município de Maracás, com sede na cidade que lhe dá o nome, dotado de autonomia política, administrativa, legislativa e financeira, reger-se-á por esta Lei Orgânica.
 
@@ -137,7 +137,7 @@ e) certidão emitida pela Prefeitura, ou pelas Secretarias de Educação e Saúd
 
 Maracás 17 de Janeiro de 2023 7 - Ano - Nº 4957
 
-escola pública e de posto de saúde na povoação- sede. Quanto à certificação de existência de posto policial, deve ser da Secretaria de Segurança Pública do Estado.
+escola pública e de posto de saúde na povoação-sede. Quanto à certificação de existência de posto policial, deve ser da Secretaria de Segurança Pública do Estado.
 
 **Art.17** - Na fixação das divisas distritais devem serobservadas as seguintes normas:
 
@@ -183,7 +183,7 @@ f) limpeza pública, coleta domiciliar e destinação
 
 Maracás 17 de Janeiro de 2023 9 - Ano - Nº 4957
 
-final do lixo. IX. manter, com cooperação técnica e financeira da União e do Estado programa de educação pré- escolar, de ensino fundamental e profissionalizante; X. prestar com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população; XI. promover, no que couber, adequado ordenamento, territorial mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano; XII. promover a proteção do patrimônio histórico, cultural, artístico, turístico e paisagístico local, observada a Legislação e as ações fiscalizadoras, Federal e Estadual; XIII. promover a cultura e a recreação; XIV. fomentar a produção agropecuária e demais atividades econômicas, inclusive a artesanal; XV. preservar as florestas, a fauna e a flora; XVI. realizar serviços de assistência social, diretamente ou por meios de instituições privadas, conforme critério e condições em Lei municipal; XVII. realizar programas de apoio às práticas desportivas; XVIII. realizar programas de alfabetização; XIX. fixar:
+final do lixo. IX. manter, com cooperação técnica e financeira da União e do Estado programa de educação pré-escolar, de ensino fundamental e profissionalizante; X. prestar com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população; XI. promover, no que couber, adequado ordenamento, territorial mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano; XII. promover a proteção do patrimônio histórico, cultural, artístico, turístico e paisagístico local, observada a Legislação e as ações fiscalizadoras, Federal e Estadual; XIII. promover a cultura e a recreação; XIV. fomentar a produção agropecuária e demais atividades econômicas, inclusive a artesanal; XV. preservar as florestas, a fauna e a flora; XVI. realizar serviços de assistência social, diretamente ou por meios de instituições privadas, conforme critério e condições em Lei municipal; XVII. realizar programas de apoio às práticas desportivas; XVIII. realizar programas de alfabetização; XIX. fixar:
 
 a) tarifas dos serviços públicos, inclusive dos serviços de táxis , moto-táxis e outros meios de transportes coletivo;
 
@@ -201,7 +201,7 @@ c) exercício do comércio eventual ou ambulante;
 
 d) realização de jogos, espetáculos e divertimentos públicos, observadas as prescrições legais;
 
-e) prestação dos serviços de táxis e moto-táxis. XXIII. elaborar e executar a política de desenvolvimento urbano, com o objetivo de ordenar o pleno desenvolvimento das funções sociais das áreas habitadas e garantir o bem estar de seus habitantes; XXIV. elaborar e executar, com a participação das organizações representativas e outras da comunidade, o Plano Diretor como instrumento básico da política de desenvolvimento e de expansão urbana; XXV. dispor mediante Lei específica, sobre o adequado aproveitamento do solo urbano não edificado e sub- utilizado, podendo promover o parcelamento ou edificação compulsória, tributação progressiva ou desapropriação, na forma da Constituição Federal, caso o seu proprietário não promova seu adequado aproveitamento; XXVI. constituir a Guarda Municipal, destinada à proteção de seus bens, serviços e instalações, inclusive dos bens privados, conforme dispuser a Lei; XXVII. planejar e promover a defesa permanente contra as calamidades públicas; XXVIII. legislar sobre licitação e contratação em todas as
+e) prestação dos serviços de táxis e moto-táxis. XXIII. elaborar e executar a política de desenvolvimento urbano, com o objetivo de ordenar o pleno desenvolvimento das funções sociais das áreas habitadas e garantir o bem estar de seus habitantes; XXIV. elaborar e executar, com a participação das organizações representativas e outras da comunidade, o Plano Diretor como instrumento básico da política de desenvolvimento e de expansão urbana; XXV. dispor mediante Lei específica, sobre o adequado aproveitamento do solo urbano não edificado e sub-utilizado, podendo promover o parcelamento ou edificação compulsória, tributação progressiva ou desapropriação, na forma da Constituição Federal, caso o seu proprietário não promova seu adequado aproveitamento; XXVI. constituir a Guarda Municipal, destinada à proteção de seus bens, serviços e instalações, inclusive dos bens privados, conforme dispuser a Lei; XXVII. planejar e promover a defesa permanente contra as calamidades públicas; XXVIII. legislar sobre licitação e contratação em todas as
 
 Maracás 17 de Janeiro de 2023 11 - Ano - Nº 4957
 
@@ -243,7 +243,7 @@ XIII. estabelecer e implementar política de educação para a segurança do tr�
 
 **Art.24** - Além de outros casos previstos nesta Lei Orgânica, ao Município é vedado:
 
-I. estabelecer cultos religiosos ou igrejas, subvencioná- las, embaraçar-lhe o funcionamento ou manter com eles, os seus representantes, relações de dependência ou aliança, ressalvada, na forma da Lei, a colaboração de interesse público; II. recusar fé aos documentos públicos; III. criar distinções entre brasileiros ou preferências entre si; IV. favorecer, através de quaisquer recursos ou meios, propaganda político-partidária ou estranha à lei e ao interesse público geral, inclusive que promova, explícita ou implicitamente, personalidade política ou partido; V. outorgar isenções ou anistias fiscais ou permitir a remissão de dívidas sem interesse público justificado e sem fins lucrativos, sob pena de nulidade do ato; VI. exigir ou aumentar tributos sem Lei que o estabeleça; VII. instituir tratamento desigual entre contribuintes que se encontram em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercidas, independentemente de denominação jurídica dos rendimentos, títulos ou direitos; VIII. estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino; IX. cobrar tributos:
+I. estabelecer cultos religiosos ou igrejas, subvencioná-las, embaraçar-lhe o funcionamento ou manter com eles, os seus representantes, relações de dependência ou aliança, ressalvada, na forma da Lei, a colaboração de interesse público; II. recusar fé aos documentos públicos; III. criar distinções entre brasileiros ou preferências entre si; IV. favorecer, através de quaisquer recursos ou meios, propaganda político-partidária ou estranha à lei e ao interesse público geral, inclusive que promova, explícita ou implicitamente, personalidade política ou partido; V. outorgar isenções ou anistias fiscais ou permitir a remissão de dívidas sem interesse público justificado e sem fins lucrativos, sob pena de nulidade do ato; VI. exigir ou aumentar tributos sem Lei que o estabeleça; VII. instituir tratamento desigual entre contribuintes que se encontram em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercidas, independentemente de denominação jurídica dos rendimentos, títulos ou direitos; VIII. estabelecer diferença tributária entre bens e serviços, de qualquer natureza, em razão de sua procedência ou destino; IX. cobrar tributos:
 
 a) em relação a fatos geradores ocorridos antes do início da vigência da Lei que os houver instituídos ou aumentado;
 
@@ -357,7 +357,7 @@ Maracás 17 de Janeiro de 2023 23 - Ano - Nº 4957
 
 **§4º.** Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.
 
-**Art.31** - É livre a associação profissional ou sindical do servidor público municipal na forma da Lei Federal, observando o seguinte: I. haverá uma só associação sindical para os servidores da administração direta, das autarquias e das fundações, todas do regime estatuário; II. é assegurado o direito de filiação de servidores, profissionais liberais, profissionais da área de saúde, à associação sindical de sua categoria; III. os servidores da administração indireta, dasempresas públicas e de economia mista, todos celetistas, poderão associar-se em sindicato próprio; IV. ao sindicato dos servidores públicos municipais cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas; V. a Assembléia Geral fixará a contribuição que será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em Lei; VI. nenhum servidor será obrigado a filiar-se ou manter- se filiado ao sindicato; VII. é obrigatório a participação do sindicato nas negociações coletivas de trabalho; VIII. o servidor aposentado tem direito a votação e ser votado no sindicato da categoria.
+**Art.31** - É livre a associação profissional ou sindical do servidor público municipal na forma da Lei Federal, observando o seguinte: I. haverá uma só associação sindical para os servidores da administração direta, das autarquias e das fundações, todas do regime estatuário; II. é assegurado o direito de filiação de servidores, profissionais liberais, profissionais da área de saúde, à associação sindical de sua categoria; III. os servidores da administração indireta, dasempresas públicas e de economia mista, todos celetistas, poderão associar-se em sindicato próprio; IV. ao sindicato dos servidores públicos municipais cabe a defesa dos direitos e interesses coletivos ou individuais da categoria, inclusive em questões judiciais ou administrativas; V. a Assembléia Geral fixará a contribuição que será descontada em folha, para custeio do sistema confederativo da representação sindical respectiva, independentemente da contribuição prevista em Lei; VI. nenhum servidor será obrigado a filiar-se ou manter-se filiado ao sindicato; VII. é obrigatório a participação do sindicato nas negociações coletivas de trabalho; VIII. o servidor aposentado tem direito a votação e ser votado no sindicato da categoria.
 
 **Art.32** - O direito de greve será exercido nos termos e nos limites definidos em Lei Específica.
 
@@ -895,7 +895,7 @@ Parágrafo Único - A recusa do Presidente da Câmara, por qualquer motivo, a as
 
 **Art.92** - O mandato do Prefeito é de quatro anos e terá início em 1º de janeiro do ano seguinte ao da sua eleição.
 
-Parágrafo Único- O Prefeito e o vice- prefeito deverão fazer declaração de bens no ato da posse e ao término do mandato.
+Parágrafo Único- O Prefeito e o vice-prefeito deverão fazer declaração de bens no ato da posse e ao término do mandato.
 
 **Art.93** - O Prefeito e o Vice-Prefeito, quando no exercício do cargo, não poderão, sem licença da Câmara Municipal, ausentar-se do Município por período superior a quinze dias, sob pena de perda do cargo ou mandato.
 
@@ -949,9 +949,9 @@ importa em crime de responsabilidade, nos termos de lei federal.
 
 **Art.100** - Os Secretários e Diretores são solidariamente responsáveis com o Prefeito pelos atos que assinarem, ordenarem ou praticarem.
 
-Parágrafo Único - Incorrendo em infração político- administrativa serão destituídos, sem sacrifício das sanções cabíveis;
+Parágrafo Único - Incorrendo em infração político-administrativa serão destituídos, sem sacrifício das sanções cabíveis;
 
-I- Reconhecida pela Câmara Municipal a infração político- administrativa do Secretário, este será exonerado de suas funções e impedido de assumir outro cargo em comissão ou de confiança por um período de 04 anos a contar da data do seu impedimento..
+I- Reconhecida pela Câmara Municipal a infração político-administrativa do Secretário, este será exonerado de suas funções e impedido de assumir outro cargo em comissão ou de confiança por um período de 04 anos a contar da data do seu impedimento..
 
 **Art.101** - Lei Municipal, de iniciativa do Prefeito, poderá criar administrações de bairros e subprefeituras nos Distritos e povoados.
 
@@ -1039,7 +1039,7 @@ Parágrafo Único - O Prefeito será julgado, pela prática de crime de responsa
 
 **Art.111** - São infrações político-administrativas do Prefeito as previstas em lei federal.
 
-**§1º.** O Prefeito será julgado pela prática de infrações político- administrativas, perante a Câmara. Os crimes que o Prefeito Municipal praticar, no exercício do mandato ou em decorrência dele, por infrações penais comuns ou por crime de responsabilidade, serão julgados perante o Tribunal de Justiça do Estado.
+**§1º.** O Prefeito será julgado pela prática de infrações político-administrativas, perante a Câmara. Os crimes que o Prefeito Municipal praticar, no exercício do mandato ou em decorrência dele, por infrações penais comuns ou por crime de responsabilidade, serão julgados perante o Tribunal de Justiça do Estado.
 
 **§2º.** A Câmara Municipal, tomando conhecimento de qualquer ato do Prefeito que possa configurar infração penalcomum ou crime de responsabilidade, nomeará comissão especial para apurar os fatos que, no prazo de trinta dias, deverão ser apreciados pelo Plenário.
 
@@ -1075,7 +1075,7 @@ II- empresa pública – a entidade dotada de
 
 17 de Janeiro de 2023 64 - Ano - Nº 4957 Maracás
 
-personalidade jurídica de direito privado, com patrimônio e capital exclusivo do Município, criada por lei, para exploração de atividades econômicasque o governo municipal seja levado a exercer, por força de contingência administrativa, podendo vestir- se de qualquer das formas admitidas em direito;
+personalidade jurídica de direito privado, com patrimônio e capital exclusivo do Município, criada por lei, para exploração de atividades econômicasque o governo municipal seja levado a exercer, por força de contingência administrativa, podendo vestir-se de qualquer das formas admitidas em direito;
 
 III- sociedade de economia mista – a entidade dotada de personalidade jurídica de direito privado, criada por lei, para exploração de atividades econômicas, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam, em sua maioria, aoMunicípio ou a entidade da Administração Indireta;
 
@@ -1467,9 +1467,9 @@ Maracás 17 de Janeiro de 2023 85 - Ano - Nº 4957
 
 **Art.162** - É de responsabilidade do órgão competente da Prefeitura Municipal a inscrição em dívida ativa dos créditos provenientes de impostos, taxas, contribuição de melhoria e multas de qualquer natureza, decorrentes de infrações à Legislação tributária, com prazo de pagamento fixado pela Legislação ou por decisão preferida em processo regular de fiscalização.
 
-**Art.163** - Ocorrendo a decadência do direito de contrair o crédito tributário ou a prescrição da ação de cobrá-lo, abrir- se-á inquérito administrativo para apurar as responsabilidades, na forma da Lei.
+**Art.163** - Ocorrendo a decadência do direito de contrair o crédito tributário ou a prescrição da ação de cobrá-lo, abrir-se-á inquérito administrativo para apurar as responsabilidades, na forma da Lei.
 
-Parágrafo Único - A autoridade municipal, qualquer que seja o seu cargo, emprego ou função, e independentemente do vínculo que possuir com o Município, responderá civil, criminal e administrativamente pela prescrição ou decadência ocorrida sob sua responsabilidade, cumprindo- lhe indenizar o Município do valor dos créditos prescritos ou não lançados.
+Parágrafo Único - A autoridade municipal, qualquer que seja o seu cargo, emprego ou função, e independentemente do vínculo que possuir com o Município, responderá civil, criminal e administrativamente pela prescrição ou decadência ocorrida sob sua responsabilidade, cumprindo-lhe indenizar o Município do valor dos créditos prescritos ou não lançados.
 
 ### TÍTULO V - DA REMUNERAÇÃO DOS AGENTES POLÍTICOS
 
@@ -1549,7 +1549,7 @@ d) serviços de suporte informativo ou de mercado.
 
 17 de Janeiro de 2023 90 - Ano - Nº 4957 Maracás
 
-**§3º.** O Município atuará sobretudo no setor rural, buscando fixar o homem no seu meio, possibilitando-lhe o fácil acesso aos fatores de produção e geração de renda criando infra- estrutura necessária para a viabilização deste propósito.
+**§3º.** O Município atuará sobretudo no setor rural, buscando fixar o homem no seu meio, possibilitando-lhe o fácil acesso aos fatores de produção e geração de renda criando infra-estrutura necessária para a viabilização deste propósito.
 
 **Art.173** - O Município formulará, conjuntamente com a parte interessada, programas de apoio e fomento às empresas de pequeno porte e micro-empresas e cooperativas, assim definidas em Lei Federal, indústrias comércios ou de serviços, dando-lhe tratamento jurídico especial, incentivando um fortalecimento através da simplificação das exigências fiscais e de outros mecanismos previstos em Lei, sem contudo, interferir na autonomia das entidades referidas.
 
@@ -1561,7 +1561,7 @@ d) serviços de suporte informativo ou de mercado.
 
 #### CAPÍTULO II - DA POLÍTICA URBANA
 
-**Art.177** - A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes.
+**Art.177** - A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes.
 
 **§1º** - O plano diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana.
 
@@ -1573,7 +1573,7 @@ atende às exigências fundamentais de ordenação da cidade, expressa no plano 
 
 **§3º** - As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro.
 
-**Art.178** - O Município poderá, mediante lei especificada para área incluída no plano diretor, exigir, nos termos de lei federal, do proprietário de solo urbano não edificado, sub- utilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de: I. parcelamento ou edificação compulsória; II. imposto sobre propriedade predial e territorial urbana progressivo no tempo; III. desapropriação, com pagamento mediante título da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real de indenização e os juros legais.
+**Art.178** - O Município poderá, mediante lei especificada para área incluída no plano diretor, exigir, nos termos de lei federal, do proprietário de solo urbano não edificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de: I. parcelamento ou edificação compulsória; II. imposto sobre propriedade predial e territorial urbana progressivo no tempo; III. desapropriação, com pagamento mediante título da dívida pública de emissão previamente aprovada pelo Senado Federal, com prazo de resgate de até dez anos, em parcelas anuais, iguais e sucessivas, assegurados o valor real de indenização e os juros legais.
 
 **Art.179** - São isentos de tributos os veículos de tração animal e os demais instrumentos de trabalho do pequeno agricultor, empregados no serviço da própria lavoura ou no transporte de seus produtos.
 
@@ -1593,7 +1593,7 @@ atende às exigências fundamentais de ordenação da cidade, expressa no plano 
 
 Parágrafo Único - Ação do Município deverá orientar-se para:
 
-I. ampliar o acesso a lotes mínimos dotados de infra- estrutura básica e serviços (escolas, hospitais, etc.) e servido por transporte coletivo; II. assistir e estimular, tecnicamente, projetos comunitários e associativos de construção de habitação de serviços, inclusive trazendo esclarecimentos ao público quanto as tecnologias viáveis, econômica e tecnicamente, por meio de cursos, palestras etc; III. aplicação de recursos financeiros na construção de casas populares, inclusive nas formas do item II; IV. urbanizar, regularizar e estimar as áreas ocupadas por população de baixa renda, possíveis de urbanização; V. através do Plano Diretor, fixar um critério para a distribuição de lotes e moradias populares.
+I. ampliar o acesso a lotes mínimos dotados de infra-estrutura básica e serviços (escolas, hospitais, etc.) e servido por transporte coletivo; II. assistir e estimular, tecnicamente, projetos comunitários e associativos de construção de habitação de serviços, inclusive trazendo esclarecimentos ao público quanto as tecnologias viáveis, econômica e tecnicamente, por meio de cursos, palestras etc; III. aplicação de recursos financeiros na construção de casas populares, inclusive nas formas do item II; IV. urbanizar, regularizar e estimar as áreas ocupadas por população de baixa renda, possíveis de urbanização; V. através do Plano Diretor, fixar um critério para a distribuição de lotes e moradias populares.
 
 **Art.183** - Em harmonia com a sua política urbana e segundo disposto em seu Plano Diretor, o Município deverá desenvolver e fomentar programas de saneamento básico destinados as melhorias das condições sanitárias e ambiental e de saúde das populações urbanas.
 
@@ -1601,7 +1601,7 @@ Parágrafo Único - A ação do Município deverá orientar-se para:
 
 Maracás 17 de Janeiro de 2023 93 - Ano - Nº 4957
 
-I. aumentar ininterrupta e gradativamente a responsabilidade da administração local pela prestação de serviços de saneamento básico; II. atender a população de baixa renda com soluções plausíveis e de baixo custo para o abastecimento de água e de esgoto sanitário; III. dar meios e estimular a população de baixa renda a construir cisternas e fossas sépticas, levando em conta as tecnologias de baixo custo, e não deixando de observar os recursos materiais locais; IV. promover o abastecimento de água potável com o aproveitamento dos vales do Município (rios, micro- bacias, etc.), bem como a dessalinização das águas provenientes de poços artesianos existentes ou a existir; V. implantar sistema de coleta, transporte, tratamento e ou disposição final de lixo, utilizando processos que envolvam uma reciclagem; VI. Melhorar o nível de participação das comunidades na solução de seus problemas de saneamento, através da execução de programas de educação sanitária.
+I. aumentar ininterrupta e gradativamente a responsabilidade da administração local pela prestação de serviços de saneamento básico; II. atender a população de baixa renda com soluções plausíveis e de baixo custo para o abastecimento de água e de esgoto sanitário; III. dar meios e estimular a população de baixa renda a construir cisternas e fossas sépticas, levando em conta as tecnologias de baixo custo, e não deixando de observar os recursos materiais locais; IV. promover o abastecimento de água potável com o aproveitamento dos vales do Município (rios, microbacias, etc.), bem como a dessalinização das águas provenientes de poços artesianos existentes ou a existir; V. implantar sistema de coleta, transporte, tratamento e ou disposição final de lixo, utilizando processos que envolvam uma reciclagem; VI. Melhorar o nível de participação das comunidades na solução de seus problemas de saneamento, através da execução de programas de educação sanitária.
 
 **Art.184** - O Município na prestação de serviço de transporte coletivo, público ou privado deverá obedecer aos critérios básicos:
 
@@ -1973,7 +1973,7 @@ Maracás 17 de Janeiro de 2023 115 - Ano - Nº 4957
 
 **§7º** - O Município será assistido, no que couber, pelo órgão de desenvolvimento urbano Estadual a nível regional na elaboração das diretrizes gerais.
 
-**Art.2º** - A Câmara Municipal apresentará ante- projeto de atualização de seu Regimento Interno,no prazo máximo de 120 dias a contar da atualização desta Lei Orgânica, que será analisado por comissão especial a ser designada pela mesa.
+**Art.2º** - A Câmara Municipal apresentará ante-projeto de atualização de seu Regimento Interno,no prazo máximo de 120 dias a contar da atualização desta Lei Orgânica, que será analisado por comissão especial a ser designada pela mesa.
 
 Parágrafo Único - O projeto referido no parágrafo anterior tramitará em regime de urgência e será discutido e votado, em dois turnos, nos trinta dias subseqüentes à sua apresentação.
 

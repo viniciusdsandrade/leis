@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/6711"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6711/6711_texto_integral.pdf"
 sha256_fonte: "19f29006564871df9138b91afb809f027fb807354fbce6df8feb473cc769648f"
-sha256_texto: "a162f45e447f0a46ec38fef2c347e905b0fa6e8cac685ae64b902ab08f3dda79"
+sha256_texto: "d05def98d276e60abfd494c390bd419ee16b0c6495a74c313d63718c7df08fbf"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 12.086 DE 21 DE SETEMBRO DE 2004 DENOMINA PRAÇA ARLINDO FERNANDES BALI
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Arlindo Fernandes Balieiro, a Praça 01 do arruamento e loteamento Jardim Ouro Preto, perimetrada pelas Rua João Caboclo da Silva, área institucional 01, divisa com Irmãos Gianfrancesco ou sucessores e Rio Capivari.
+**Art. 1º** - Fica denominada Praça Arlindo Fernandes Balieiro, a Praça 01 do arruamento e loteamento Jardim Ouro Preto, perimetrada pelas Rua João Caboclo da Silva, área institucional 01, divisa com Irmãos Gianfrancesco ou sucessores e Rio Capivari.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/2012 Autoria: Vereador Antonio Flôres
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 21 de setembro de 2004 IZALENE TIENE Prefeita Municipal PROT. 04/08/2012 Autoria: Vereador Antonio Flôres

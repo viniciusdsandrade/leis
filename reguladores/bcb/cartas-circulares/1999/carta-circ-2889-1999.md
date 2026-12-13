@@ -32,7 +32,7 @@ Levamos ao conhecimento dos interessados, com base no contido na Circular n. 2.9
 
 6. Cumpre ao devedor manter em seu poder, a disposicao do Banco Central do Brasil, em perfeita ordem, o contrato de emprestimo e/ou side-letter, devidamente revestido das formalidades legais, com perfeita identificacao de todos os signatarios, alem dos demais documentos pertinentes, de acordo com a legislacao em vigor.
 
-7. Apos a liquidacao de cambio do ingresso dos recursos, o FIRCE emitira o respectivo Certificado de Registro, com base nas informacoes constantes da autorizacao concedida e informacoes com- plementares, se for o caso.
+7. Apos a liquidacao de cambio do ingresso dos recursos, o FIRCE emitira o respectivo Certificado de Registro, com base nas informacoes constantes da autorizacao concedida e informacoes complementares, se for o caso.
 
 8. Esta Carta-Circular entra em vigor na data de sua publicacao.
 

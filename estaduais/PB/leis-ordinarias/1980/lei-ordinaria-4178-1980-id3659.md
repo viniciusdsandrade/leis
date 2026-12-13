@@ -21,15 +21,15 @@ LEI N.° 4.178 , de 17 de de 19 80 outubro Dispõe sobre a criação da FUNDAÇ�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Chefe do Poder Executivo autorizado a instituir a FUNDAÇÃO CENTRO DE TECNOLOGIA INDUSTRIAL DA PARAIBA FUNCETI/ /PB, órgão vinculado à Secretaria da Indústria e do Comércio, que se rege- rã por esta Lei e por estatuto aprovado por Decreto do Governador do Esta- do .
+**Art. 1°** - Fica o Chefe do Poder Executivo autorizado a instituir a FUNDAÇÃO CENTRO DE TECNOLOGIA INDUSTRIAL DA PARAIBA FUNCETI/ /PB, órgão vinculado à Secretaria da Indústria e do Comércio, que se rege- rã por esta Lei e por estatuto aprovado por Decreto do Governador do Estado .
 
-**Art. 2°** - A FUNCETI/PB, com prazo de duração indetermi nado, dotada de autonomia administrativa e financeira, e patrimônlo pró- prio, terá foro e sede na cidade de João Pessoa com jurisdição em todo ter ritório da Paraíba, e atuará de forma integrada com entidades e órgãos do Governo do Estado.
+**Art. 2°** - A FUNCETI/PB, com prazo de duração indetermi nado, dotada de autonomia administrativa e financeira, e patrimônlo próprio, terá foro e sede na cidade de João Pessoa com jurisdição em todo ter ritório da Paraíba, e atuará de forma integrada com entidades e órgãos do Governo do Estado.
 
-**§ 1°** - A FUNCETI/PB, terá personalidade jurídica de di reito privado a partir da inscrição no Cartório de Registro Civil das Pes- soas Jurídicas da Capital do Estado, de seu ato constitutivo, com o qual serão apresentados os estatutos e o Decreto que os aprovar.
+**§ 1°** - A FUNCETI/PB, terá personalidade jurídica de di reito privado a partir da inscrição no Cartório de Registro Civil das Pessoas Jurídicas da Capital do Estado, de seu ato constitutivo, com o qual serão apresentados os estatutos e o Decreto que os aprovar.
 
 **§ 2°** - O Estado da Paraiba representar-se-a no ato da constituição da entidade pelo Secretário da Industria e do Comércio.
 
-**§ 3°** - A FUNCETI/PB, objetivando contribuir para o de- senvolvimento tecnologico, economico e social do Estado, tera por finalida de :
+**§ 3°** - A FUNCETI/PB, objetivando contribuir para o desenvolvimento tecnologico, economico e social do Estado, tera por finalida de :
 
 I - promover, coordenar e realizar estudos e pesquisas científicas e tecnológicas;
 
@@ -37,7 +37,7 @@ NO D. OFICIAL LESTA DATA : 24110 1080
 
 f1. 2.
 
-II - divulgar e/ou aplicar na área industrial re sultados das pesquisas ja conhecidas, levando em conta as condi- ções, peculiaridades a nível de desenvolvimento do Estado;
+II - divulgar e/ou aplicar na área industrial re sultados das pesquisas ja conhecidas, levando em conta as condições, peculiaridades a nível de desenvolvimento do Estado;
 
 III - transferir e adequar tecnologias;
 
@@ -53,15 +53,15 @@ VIII - cooperar com entidades afins em assuntos rela tivos a ensino e pesquisa;
 
 IX - exercer outras atividades compatíveis com seus objetivos.
 
-**Art. 3°** - O patrimônio da FUNCETI/PB será consti- tuído de :
+**Art. 3°** - O patrimônio da FUNCETI/PB será constituído de :
 
 I - bens e direitos que, a qualquer titulo, sejam doados ou transferidos;
 
-II - bens que vierem a ser constituídos de qual- quer forma legal;
+II - bens que vierem a ser constituídos de qualquer forma legal;
 
-**§ 1º** - Os bens e direitos da FUNCETI/PB serão uti lizados exclusivamente na consecução de seus objetivos, sendo permi tida a subrogação de uns e outros para obtenção de rendas destina- das ao mesmo fim.
+**§ 1º** - Os bens e direitos da FUNCETI/PB serão uti lizados exclusivamente na consecução de seus objetivos, sendo permi tida a subrogação de uns e outros para obtenção de rendas destinadas ao mesmo fim.
 
-**§ 2º** - O Estado poderá colocar à disposição da 'UNCETI/PB, para cumprimento de suas finalidades, bases fisicas,des de já julgadas necessárias a consecução de shus objetivos. $ 39 - No caso de extinção da fUNCETI/PB, os seus bens e direitos, atendidos os encargos e responsabilidades assumi- das, reverterão ao patrimônio do Estado da Paraíba.
+**§ 2º** - O Estado poderá colocar à disposição da 'UNCETI/PB, para cumprimento de suas finalidades, bases fisicas,des de já julgadas necessárias a consecução de shus objetivos. $ 39 - No caso de extinção da fUNCETI/PB, os seus bens e direitos, atendidos os encargos e responsabilidades assumidas, reverterão ao patrimônio do Estado da Paraíba.
 
 ‡1„ 3,
 
@@ -79,11 +79,11 @@ lei de meios do Estado da Paraíba;
 
 V - outras receitas extraordinárias ou eventuais.
 
-**Art. 5°** - A FUNCETI/PB disporá de quadro de pes- soal, sujeito ao regime da Consolidação das Leis Trabalhistas (CLT) Parágrafo Unico - O Estado, através de seus ór- gãos da Administração direta ou indireta, poderá ceder servidores à FUNCETI/PB, com ou sem ônus, assegurados aos mesmos os direitos de que forem titulares no órgão de origem.
+**Art. 5°** - A FUNCETI/PB disporá de quadro de pessoal, sujeito ao regime da Consolidação das Leis Trabalhistas (CLT) Parágrafo Unico - O Estado, através de seus órgãos da Administração direta ou indireta, poderá ceder servidores à FUNCETI/PB, com ou sem ônus, assegurados aos mesmos os direitos de que forem titulares no órgão de origem.
 
-**Art. 6º** - A FUNCETI/PB se regerá por esta Lei, pe lo Estatuto e, subsidiariamente, pelas normas de direito aplicá- veis à espécie.
+**Art. 6º** - A FUNCETI/PB se regerá por esta Lei, pe lo Estatuto e, subsidiariamente, pelas normas de direito aplicáveis à espécie.
 
-**§ 1º** - Do Estatuto de que trata este artigo cons tarão, além dos objetivos, do capital e dos recursos financeiros, conforme o disposto nesta Lei, a composição da administração, as respectivas atribuições, as competências de seus dirigentes e de- mais condiçoes legais pertinentes.
+**§ 1º** - Do Estatuto de que trata este artigo cons tarão, além dos objetivos, do capital e dos recursos financeiros, conforme o disposto nesta Lei, a composição da administração, as respectivas atribuições, as competências de seus dirigentes e demais condiçoes legais pertinentes.
 
 **§ 2°** - O Diretor Presidente da FUNCETI/PB ser nomeado pelo Chefe do Poder Executivo e os demais diretores na for ma estabelecida pelo Estatuto. EUNCETI/PB serao depo-
 
@@ -91,7 +91,7 @@ V - outras receitas extraordinárias ou eventuais.
 
 £1, 4.
 
-**Art. 8º** - Após cada exercício financeiro, no pra- zo de 60 (sessenta) dias, a FUNCETI/PB encaminhará suas contas à apreciação do Tribunal de Contas.
+**Art. 8º** - Após cada exercício financeiro, no prazo de 60 (sessenta) dias, a FUNCETI/PB encaminhará suas contas à apreciação do Tribunal de Contas.
 
 **Art. 9°** - É o Chefe do Poder Executivo autoriza do a abrir crédito especial de atê CR$ 2.000.000,00 (dois milhões de cruzeiros) para fazer face às despesas com a implantação da Fun dação bem como a transferir para a mesma recursos consignados no Orçamento do Estado para o programa de desenvolvimento tecnológico industrial.
 

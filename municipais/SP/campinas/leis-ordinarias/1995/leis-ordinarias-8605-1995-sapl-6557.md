@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROMEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/6557"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6557/6557_texto_integral.pdf"
 sha256_fonte: "4168e38133995c89f517c76ab7e0350ef52432af386c2a353096506a5d1f3f63"
-sha256_texto: "b052344c36b1708459ec012b323609e7ba64a048fc4072c66d7847671d3b87e5"
+sha256_texto: "88b49d762016fe2450b61d0fb5271adfc44f73db79e0bea1fece2481098365e3"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ DENOMINA RUA ENGº SAMUEL RUBINSKY NETTO, UMA VIA PÚBLICA DO MUNICÍPIO DE CAMP
 
 A câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada Rua Engº Samuel Rubinsky Netto, a Rua 48 do Conjunto Habitacional DIC V, com início na Rua 58 e término na Rua 46.
+**Artigo 1º** - Fica denominada Rua Engº Samuel Rubinsky Netto, a Rua 48 do Conjunto Habitacional DIC V, com início na Rua 58 e término na Rua 46.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal, 04 de dezembro de 1995
 

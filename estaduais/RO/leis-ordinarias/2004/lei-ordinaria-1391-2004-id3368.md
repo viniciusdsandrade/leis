@@ -27,7 +27,7 @@ Art. Io. Fica proibido a comercialização e o uso de cerol ou outro material da
 
 **Art. 2o.** A autoridade pública providenciará a apreensão e incineração das pipas e linhas com cerol.
 
-**Art. 3o.** Em caso de acidente com linhas que contenham o cerol ou outro material danoso, e identifi cado o responsável pelo uso do material proibido, a ele será aplicado multa de cem UFIRs, sem prejuízo de outras sanções cabíveis em conformidade com a legislação em vigor.
+**Art. 3o.** Em caso de acidente com linhas que contenham o cerol ou outro material danoso, e identificado o responsável pelo uso do material proibido, a ele será aplicado multa de cem UFIRs, sem prejuízo de outras sanções cabíveis em conformidade com a legislação em vigor.
 
 **Parágrafo único.** Sendo o identificado menor de idade, a multa será aplicada ao seu responsável legal.
 

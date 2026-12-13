@@ -23,7 +23,7 @@ DECRETA:
 
 **Art. 1º** Fica instituída, no âmbito do Estado do Amazonas, a Inclusão Social de Crianças e Adolescentes com Sofrimento Mental por meio da arte e do esporte.
 
-**Parágrafo único.** A inclusão social de que trata o caput deste artigo consiste em um conjunto de ações articuladas para a promoção da cidadania de crianças e adolescentes de 6 (seis) a 18 (dezoito) anos que apresentem sofrimento mental e/ou que estejam em situação de vulnerabilidade social e busquem o enfrentamento das situações de risco social e pessoal, por meio da arte e suas diversas expressões, garantindo- se o protagonismo infanto-juvenil.
+**Parágrafo único.** A inclusão social de que trata o caput deste artigo consiste em um conjunto de ações articuladas para a promoção da cidadania de crianças e adolescentes de 6 (seis) a 18 (dezoito) anos que apresentem sofrimento mental e/ou que estejam em situação de vulnerabilidade social e busquem o enfrentamento das situações de risco social e pessoal, por meio da arte e suas diversas expressões, garantindo-se o protagonismo infanto-juvenil.
 
 **Art. 2º** A inclusão social de que trata esta Lei poderá atuar por meio da oferta de oficinas de artes e de esportes nos territórios do Estado, além de atividades complementares capazes de potencializar talentos e aptidões, desenvolver autoestima e habilidades diversas e fomentar a sociabilidade de crianças e adolescentes em situação de vulnerabilidade psicossocial.
 

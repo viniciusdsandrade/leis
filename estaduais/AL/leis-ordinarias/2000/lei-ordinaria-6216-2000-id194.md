@@ -13,8 +13,6 @@ baixado_em: 2026-10-13
 ---
 # LEI ORDINARIA nº 6.216, de 26 de dezembro de 2000
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -47,8 +45,6 @@ Governador
 
 (\*) Publicada no DOE de 27/12/00.
 
-EMBED Word.Picture.8
-
 **ESTADO DE ALAGOAS**
 
 **GABINETE DO GOVERNADOR**
@@ -57,21 +53,8 @@ EMBED Word.Picture.8
 
 ## ANEXO I
 
-| **NÍVEL** | **CARGA HORÁRIA** | **REGIME / MULTIPLICADOR** |  |  |
-| --- | --- | --- | --- | --- |
-| **NORMAL** | **URGÊNCIA** | **EMERGÊNCIA** |  |  |
-| V | 20 horas | 4.0300 | 4.9200 | 5.5100 |
-| V | 40 horas | 9.0600 | 10.8400 | 12.0200 |
-| VI | 20 horas | 5.6000 | 6.8000 | 7.6000 |
-| VI | 30 horas | 8.7971 | 10.8471 | 12.2971 |
-| VI | 40 horas | 11.7294 | 14.6294 | 16.7294 |
+<table>   <tbody>     <tr>       <td rowspan="2">         <p><strong>NÍVEL</strong></p>       </td>       <td rowspan="2">         <p><strong>CARGA HORÁRIA</strong></p>       </td>       <td>         <p><strong>REGIME / MULTIPLICADOR</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>NORMAL</strong></p>       </td>       <td>         <p><strong>URGÊNCIA</strong></p>       </td>       <td>         <p><strong>EMERGÊNCIA</strong></p>       </td>     </tr>     <tr>       <td>         <p>V</p>       </td>       <td>         <p>20 horas</p>       </td>       <td>         <p>4.0300</p>       </td>       <td>         <p>4.9200</p>       </td>       <td>         <p>5.5100</p>       </td>     </tr>     <tr>       <td>         <p>V</p>       </td>       <td>         <p>40 horas</p>       </td>       <td>         <p>9.0600</p>       </td>       <td>         <p>      10.8400</p>       </td>       <td>         <p>       12.0200</p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>20 horas</p>       </td>       <td>         <p>5.6000</p>       </td>       <td>         <p>6.8000</p>       </td>       <td>         <p>7.6000</p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>30 horas</p>       </td>       <td>         <p>8.7971</p>       </td>       <td>         <p>      10.8471</p>       </td>       <td>         <p>       12.2971</p>       </td>     </tr>     <tr>       <td>         <p>VI</p>       </td>       <td>         <p>40 horas</p>       </td>       <td>         <p>      11.7294</p>       </td>       <td>         <p>      14.6294</p>       </td>       <td>         <p>       16.7294</p>       </td>     </tr>   </tbody> </table>
 
 ## ANEXO II
 
-| **NÍVEL** | **REGIME / MULTIPLICADOR** |  |  |
-| --- | --- | --- | --- |
-| **NORMAL** | **URGÊNCIA** | **EMERGÊNCIA** |  |
-| I | 0.9414 | 1.5968 | 1.6565 |
-| II | 1.0725 | 1.6087 | 1.6684 |
-| III | 1.1917 | 1.6206 | 1.6803 |
-| IV | 1.3228 | 1.6307 | 1.6905 |
+<table>   <tbody>     <tr>       <td rowspan="2">         <p><strong>NÍVEL</strong></p>       </td>       <td>         <p><strong>REGIME / MULTIPLICADOR</strong></p>       </td>     </tr>     <tr>       <td>         <p><strong>NORMAL</strong></p>       </td>       <td>         <p><strong>URGÊNCIA</strong></p>       </td>       <td>         <p><strong>EMERGÊNCIA</strong></p>       </td>     </tr>     <tr>       <td>         <p>I</p>       </td>       <td>         <p>0.9414</p>       </td>       <td>         <p>1.5968</p>       </td>       <td>         <p>1.6565</p>       </td>     </tr>     <tr>       <td>         <p>II</p>       </td>       <td>         <p>1.0725</p>       </td>       <td>         <p>1.6087</p>       </td>       <td>         <p>1.6684</p>       </td>     </tr>     <tr>       <td>         <p>III</p>       </td>       <td>         <p>1.1917</p>       </td>       <td>         <p>1.6206</p>       </td>       <td>         <p>1.6803</p>       </td>     </tr>     <tr>       <td>         <p>IV</p>       </td>       <td>         <p>1.3228</p>       </td>       <td>         <p>1.6307</p>       </td>       <td>         <p>1.6905</p>       </td>     </tr>   </tbody> </table>

@@ -19,11 +19,11 @@ RESOLUÇÃO CONAMA nº 369, de 28 de março de 2006 Publicada no DOU no 61, de 2
 
 Correlações: · Em atendimento à Lei 4.771, de 15 de setembro de 1965, altera pela MP 2.166/2001
 
-Dispõe sobre os casos excepcionais, de utilidade pública, interesse social ou baixo impacto ambiental, que possi- bilitam a intervenção ou supressão de vegetação em Área de Preservação Permanente-APP. O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto nas Leis no 4.771, de 15 de setembro e 1965, no 9.433, de 8 de janeiro de 1997, e o seu Regimento Interno, e Considerando, nos termos do art. 225, caput, da Constituição Federal, o dever do Poder Público e da coletividade de proteger o meio ambiente para a presente e as futuras gerações; Considerando as responsabilidades assumidas pelo Brasil por força da Convenção da Biodiversidade, de 1992, da Convenção Ramsar, de 1971 e da Convenção de Washington, de 1940, bem como os compromissos derivados da Declaração do Rio de Janeiro, de 1992; Considerando que as Áreas de Preservação Permanente-APP, localizadas em cada posse ou propriedade, são bens de interesse nacional e espaços territoriais especialmente pro- tegidos, cobertos ou não por vegetação, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade, o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem-estar das populações humanas; Considerando a singularidade e o valor estratégico das áreas de preservação perma- nente que, conforme indica sua denominação, são caracterizadas, como regra geral, pela intocabilidade e vedação de uso econômico direto; Considerando que as áreas de preservação permanente e outros espaços territoriais especialmente protegidos, como instrumentos de relevante interesse ambiental, integram o desenvolvimento sustentável, objetivo das presentes e futuras gerações; Considerando a função sócioambiental da propriedade prevista nos arts. 5o , inciso XXIII, 170, inciso VI, 182, § 2o , 186, inciso II e 225 da Constituição e os princípios da prevenção, da precaução e do poluidor-pagador; Considerando que o direito de propriedade será exercido com as limitações que a legislação estabelece, ficando o proprietário ou posseiro obrigados a respeitarem as normas e regulamentos administrativos; Considerando o dever legal do proprietário ou do possuidor de recuperar as Áreas de Preservação Permanente-APP’s irregularmente suprimidas ou ocupadas; Considerando que, nos termos do art. 8o, da Lei no 6.938, de 1981, compete ao Conselho Nacional do Meio Ambiente-CONAMA estabelecer normas, critérios e padrões relativos ao controle e à manutenção da qualidade do meio ambiente com vistas ao uso racional dos recursos ambientais, principalmente os hídricos; e Considerando que, nos termos do art. 1o § 2o , incisos IV, alínea “c”, e V, alínea “c”, da Lei no 4.771, de 15 de setembro de 1965, alterada pela MP no 2.166-67, de 24 de agosto de 2001, compete ao CONAMA prever, em resolução, demais obras, planos, atividades ou projetos de utilidade pública e interesse social; resolve:
+Dispõe sobre os casos excepcionais, de utilidade pública, interesse social ou baixo impacto ambiental, que possibilitam a intervenção ou supressão de vegetação em Área de Preservação Permanente-APP. O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto nas Leis no 4.771, de 15 de setembro e 1965, no 9.433, de 8 de janeiro de 1997, e o seu Regimento Interno, e Considerando, nos termos do art. 225, caput, da Constituição Federal, o dever do Poder Público e da coletividade de proteger o meio ambiente para a presente e as futuras gerações; Considerando as responsabilidades assumidas pelo Brasil por força da Convenção da Biodiversidade, de 1992, da Convenção Ramsar, de 1971 e da Convenção de Washington, de 1940, bem como os compromissos derivados da Declaração do Rio de Janeiro, de 1992; Considerando que as Áreas de Preservação Permanente-APP, localizadas em cada posse ou propriedade, são bens de interesse nacional e espaços territoriais especialmente protegidos, cobertos ou não por vegetação, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade, o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem-estar das populações humanas; Considerando a singularidade e o valor estratégico das áreas de preservação permanente que, conforme indica sua denominação, são caracterizadas, como regra geral, pela intocabilidade e vedação de uso econômico direto; Considerando que as áreas de preservação permanente e outros espaços territoriais especialmente protegidos, como instrumentos de relevante interesse ambiental, integram o desenvolvimento sustentável, objetivo das presentes e futuras gerações; Considerando a função sócioambiental da propriedade prevista nos arts. 5o , inciso XXIII, 170, inciso VI, 182, § 2o , 186, inciso II e 225 da Constituição e os princípios da prevenção, da precaução e do poluidor-pagador; Considerando que o direito de propriedade será exercido com as limitações que a legislação estabelece, ficando o proprietário ou posseiro obrigados a respeitarem as normas e regulamentos administrativos; Considerando o dever legal do proprietário ou do possuidor de recuperar as Áreas de Preservação Permanente-APP’s irregularmente suprimidas ou ocupadas; Considerando que, nos termos do art. 8o, da Lei no 6.938, de 1981, compete ao Conselho Nacional do Meio Ambiente-CONAMA estabelecer normas, critérios e padrões relativos ao controle e à manutenção da qualidade do meio ambiente com vistas ao uso racional dos recursos ambientais, principalmente os hídricos; e Considerando que, nos termos do art. 1o § 2o , incisos IV, alínea “c”, e V, alínea “c”, da Lei no 4.771, de 15 de setembro de 1965, alterada pela MP no 2.166-67, de 24 de agosto de 2001, compete ao CONAMA prever, em resolução, demais obras, planos, atividades ou projetos de utilidade pública e interesse social; resolve:
 
 ##### Seção I Das Disposições Gerais
 
-**Art. 1o** Esta Resolução define os casos excepcionais em que o órgão ambiental com- petente pode autorizar a intervenção ou supressão de vegetação em Área de Preservação Permanente-APP para a implantação de obras, planos, atividades ou projetos de utilidade pública ou interesse social, ou para a realização de ações consideradas eventuais e de baixo impacto ambiental.
+**Art. 1o** Esta Resolução define os casos excepcionais em que o órgão ambiental competente pode autorizar a intervenção ou supressão de vegetação em Área de Preservação Permanente-APP para a implantação de obras, planos, atividades ou projetos de utilidade pública ou interesse social, ou para a realização de ações consideradas eventuais e de baixo impacto ambiental.
 
 § 1o É vedada a intervenção ou supressão de vegetação em APP de nascentes, veredas, manguezais e dunas originalmente providas de vegetação, previstas nos incisos II, IV, X e XI do art. 3o da Resolução CONAMA no 303, de 20 de março de 2002, salvo nos casos de utilidade pública dispostos no inciso I do art. 2o desta Resolução, e para acesso de pessoas e animais para obtenção de água, nos termos do § 7o , do art. 4o , da Lei no 4.771, de 15 de setembro de 1965.
 
@@ -35,7 +35,7 @@ Dispõe sobre os casos excepcionais, de utilidade pública, interesse social ou 
 
 § 4o A autorização de intervenção ou supressão de vegetação em APP depende da comprovação pelo empreendedor do cumprimento integral das obrigações vencidas nestas áreas.
 
-**Art. 2o** O órgão ambiental competente somente poderá autorizar a intervenção ou supressão de vegetação em APP, devidamente caracterizada e motivada mediante pro- cedimento administrativo autônomo e prévio, e atendidos os requisitos previstos nesta resolução e noutras normas federais, estaduais e municipais aplicáveis, bem como no Plano Diretor, Zoneamento Ecológico-Econômico e Plano de Manejo das Unidades de Conservação, se existentes, nos seguintes casos:
+**Art. 2o** O órgão ambiental competente somente poderá autorizar a intervenção ou supressão de vegetação em APP, devidamente caracterizada e motivada mediante procedimento administrativo autônomo e prévio, e atendidos os requisitos previstos nesta resolução e noutras normas federais, estaduais e municipais aplicáveis, bem como no Plano Diretor, Zoneamento Ecológico-Econômico e Plano de Manejo das Unidades de Conservação, se existentes, nos seguintes casos:
 
 I - utilidade pública:
 
@@ -43,19 +43,19 @@ a) as atividades de segurança nacional e proteção sanitária;
 
 b) as obras essenciais de infra-estrutura destinadas aos serviços públicos de transporte, saneamento e energia;
 
-c) as atividades de pesquisa e extração de substâncias minerais, outorgadas pela au- toridade competente, exceto areia, argila, saibro e cascalho;
+c) as atividades de pesquisa e extração de substâncias minerais, outorgadas pela autoridade competente, exceto areia, argila, saibro e cascalho;
 
 d) a implantação de área verde pública em área urbana;
 
 e) pesquisa arqueológica; f ) obras públicas para implantação de instalações necessárias à captação e condução de água e de efluentes tratados; e
 
-g) implantação de instalações necessárias à captação e condução de água e de eflu- entes tratados para projetos privados de aqüicultura, obedecidos os critérios e requisitos previstos nos §§ 1o e 2o do art. 11, desta Resolução.
+g) implantação de instalações necessárias à captação e condução de água e de efluentes tratados para projetos privados de aqüicultura, obedecidos os critérios e requisitos previstos nos §§ 1o e 2o do art. 11, desta Resolução.
 
 II - interesse social:
 
 a) as atividades imprescindíveis à proteção da integridade da vegetação nativa, tais como prevenção, combate e controle do fogo, controle da erosão, erradicação de invasoras e proteção de plantios com espécies nativas, de acordo com o estabelecido pelo órgão ambiental competente;
 
-b) o manejo agroflorestal, ambientalmente sustentável, praticado na pequena pro- priedade ou posse rural familiar, que não descaracterize a cobertura vegetal nativa, ou impeça sua recuperação, e não prejudique a função ecológica da área;
+b) o manejo agroflorestal, ambientalmente sustentável, praticado na pequena propriedade ou posse rural familiar, que não descaracterize a cobertura vegetal nativa, ou impeça sua recuperação, e não prejudique a função ecológica da área;
 
 c) a regularização fundiária sustentável de área urbana;
 
@@ -73,9 +73,9 @@ III - averbação da Área de Reserva Legal; e
 
 IV - a inexistência de risco de agravamento de processos como enchentes, erosão ou movimentos acidentais de massa rochosa.
 
-**Art. 4o** Toda obra, plano, atividade ou projeto de utilidade pública, interesse social ou de baixo impacto ambiental, deverá obter do órgão ambiental competente a autorização para intervenção ou supressão de vegetação em APP, em processo administrativo próprio, nos termos previstos nesta resolução, no âmbito do processo de licenciamento ou auto- rização, motivado tecnicamente, observadas as normas ambientais aplicáveis.
+**Art. 4o** Toda obra, plano, atividade ou projeto de utilidade pública, interesse social ou de baixo impacto ambiental, deverá obter do órgão ambiental competente a autorização para intervenção ou supressão de vegetação em APP, em processo administrativo próprio, nos termos previstos nesta resolução, no âmbito do processo de licenciamento ou autorização, motivado tecnicamente, observadas as normas ambientais aplicáveis.
 
-§ 1o A intervenção ou supressão de vegetação em APP de que trata o caput deste ar- tigo dependerá de autorização do órgão ambiental estadual competente, com anuência prévia, quando couber, do órgão federal ou municipal de meio ambiente, ressalvado o disposto no § 2o deste artigo.
+§ 1o A intervenção ou supressão de vegetação em APP de que trata o caput deste artigo dependerá de autorização do órgão ambiental estadual competente, com anuência prévia, quando couber, do órgão federal ou municipal de meio ambiente, ressalvado o disposto no § 2o deste artigo.
 
 § 2o A intervenção ou supressão de vegetação em APP situada em área urbana dependerá de autorização do órgão ambiental municipal, desde que o município possua Conselho de Meio Ambiente, com caráter deliberativo, e Plano Diretor ou Lei de Diretrizes Urbanas, no caso de municípios com menos de vinte mil habitantes, mediante anuência prévia do órgão ambiental estadual competente, fundamentada em parecer técnico.
 
@@ -85,7 +85,7 @@ I - as atividades de segurança pública e defesa civil, de caráter emergencial
 
 II - as atividades previstas na Lei Complementar no 97, de 9 de junho de 1999, de preparo e emprego das Forças Armadas para o cumprimento de sua missão constitucional, desenvolvidas em área militar.
 
-**Art. 5o** O órgão ambiental competente estabelecerá, previamente à emissão da auto- rização para a intervenção ou supressão de vegetação em APP, as medidas ecológicas, de caráter mitigador e compensatório, previstas no § 4o , do art. 4o , da Lei no 4.771, de 1965, que deverão ser adotadas pelo requerente.
+**Art. 5o** O órgão ambiental competente estabelecerá, previamente à emissão da autorização para a intervenção ou supressão de vegetação em APP, as medidas ecológicas, de caráter mitigador e compensatório, previstas no § 4o , do art. 4o , da Lei no 4.771, de 1965, que deverão ser adotadas pelo requerente.
 
 § 1o Para os empreendimentos e atividades sujeitos ao licenciamento ambiental, as medidas ecológicas, de caráter mitigador e compensatório, previstas neste artigo, serão definidas no âmbito do referido processo de licenciamento, sem prejuízo, quando for o caso, do cumprimento das disposições do art. 36, da Lei no 9.985, de 18 de julho de 2000.
 
@@ -103,7 +103,7 @@ II - nas cabeceiras dos rios.
 
 I - demonstração da titularidade de direito mineral outorgado pelo órgão competente do Ministério de Minas e Energia, por qualquer dos títulos previstos na legislação vigente;
 
-II - justificação da necessidade da extração de substâncias minerais em APP e a ine- xistência de alternativas técnicas e locacionais da exploração da jazida;
+II - justificação da necessidade da extração de substâncias minerais em APP e a inexistência de alternativas técnicas e locacionais da exploração da jazida;
 
 III - avaliação do impacto ambiental agregado da exploração mineral e os efeitos cumulativos nas APP’s, da sub-bacia do conjunto de atividades de lavra mineral atuais e previsíveis, que estejam disponíveis nos órgãos competentes;
 
@@ -117,11 +117,11 @@ VI - não localização em remanescente florestal de mata atlântica primária.
 
 § 1o No caso de intervenção ou supressão de vegetação em APP para a atividade de extração de substâncias minerais que não seja potencialmente causadora de significativo impacto ambiental, o órgão ambiental competente poderá, mediante decisão motivada, substituir a exigência de apresentação de EIA/RIMA pela apresentação de outros estudos ambientais previstos em legislação.
 
-§ 2o A intervenção ou supressão de vegetação em APP para as atividades de pesquisa mineral, observado o disposto na Seção I desta Resolução, ficam sujeitos a EIA/RIMA no processo de licenciamento ambiental, caso sejam potencialmente causadoras de signifi- cativo impacto ambiental, bem como a outras exigências, entre as quais:
+§ 2o A intervenção ou supressão de vegetação em APP para as atividades de pesquisa mineral, observado o disposto na Seção I desta Resolução, ficam sujeitos a EIA/RIMA no processo de licenciamento ambiental, caso sejam potencialmente causadoras de significativo impacto ambiental, bem como a outras exigências, entre as quais:
 
-I - demonstração da titularidade de direito mineral outorgado pelo órgão compe- tente do Ministério de Minas e Energia, por qualquer dos títulos previstos na legislação vigente;
+I - demonstração da titularidade de direito mineral outorgado pelo órgão competente do Ministério de Minas e Energia, por qualquer dos títulos previstos na legislação vigente;
 
-II - execução por profissionais legalmente habilitados para a pesquisa mineral e con- trole de impactos sobre meio físico e biótico, mediante apresentação de ART, de execução ou AFT, a qual deverá permanecer ativa até o encerramento da pesquisa mineral e da respectiva recuperação ambiental.
+II - execução por profissionais legalmente habilitados para a pesquisa mineral e controle de impactos sobre meio físico e biótico, mediante apresentação de ART, de execução ou AFT, a qual deverá permanecer ativa até o encerramento da pesquisa mineral e da respectiva recuperação ambiental.
 
 § 3o Os estudos previstos neste artigo serão demandados no início do processo de licenciamento ambiental, independentemente de outros estudos técnicos exigíveis pelo órgão ambiental.
 
@@ -129,9 +129,9 @@ II - execução por profissionais legalmente habilitados para a pesquisa mineral
 
 § 5o Caso inexistam os instrumentos previstos no § 4o, ou se naqueles existentes não constar a extração de rochas para o uso direto para a construção civil, a autorização para intervenção ou supressão de vegetação em APP de nascente, para esta atividade estará vedada a partir de 36 meses da publicação desta Resolução.
 
-§ 6o Os depósitos de estéril e rejeitos, os sistemas de tratamento de efluentes, de be- neficiamento e de infra-estrutura das atividades minerárias, somente poderão intervir em APP em casos excepcionais, reconhecidos em processo de licenciamento pelo órgão ambiental competente, atendido o disposto no inciso I do art. 3o desta resolução.
+§ 6o Os depósitos de estéril e rejeitos, os sistemas de tratamento de efluentes, de beneficiamento e de infra-estrutura das atividades minerárias, somente poderão intervir em APP em casos excepcionais, reconhecidos em processo de licenciamento pelo órgão ambiental competente, atendido o disposto no inciso I do art. 3o desta resolução.
 
-§ 7o No caso de atividades de pesquisa e extração de substâncias minerais, a compro- vação da averbação da Reserva Legal, de que trata o art. 3o, somente será exigida nos casos em que:
+§ 7o No caso de atividades de pesquisa e extração de substâncias minerais, a comprovação da averbação da Reserva Legal, de que trata o art. 3o, somente será exigida nos casos em que:
 
 I - o empreendedor seja o proprietário ou possuidor da área;
 
@@ -161,7 +161,7 @@ g) proteção das margens dos corpos de água.
 
 III - percentuais de impermeabilização e alteração para ajardinamento limitados a respectivamente 5% e 15% da área total da APP inserida na área verde de domínio público.
 
-§ 1o Considera-se área verde de domínio público, para efeito desta Resolução, o es- paço de domínio público que desempenhe função ecológica, paisagística e recreativa, propiciando a melhoria da qualidade estética, funcional e ambiental da cidade, sendo dotado de vegetação e espaços livres de impermeabilização.
+§ 1o Considera-se área verde de domínio público, para efeito desta Resolução, o espaço de domínio público que desempenhe função ecológica, paisagística e recreativa, propiciando a melhoria da qualidade estética, funcional e ambiental da cidade, sendo dotado de vegetação e espaços livres de impermeabilização.
 
 § 2o O projeto técnico que deverá ser objeto de aprovação pela autoridade ambiental competente, poderá incluir a implantação de equipamentos públicos, tais como:
 
@@ -185,7 +185,7 @@ h) rampas de lançamento de barcos e pequenos ancoradouros.
 
 ##### Seção IV Da Regularização Fundiária Sustentável de Área Urbana
 
-**Art. 9o** A intervenção ou supressão de vegetação em APP para a regularização fundiária sustentável de área urbana poderá ser autorizada pelo órgão ambiental competente, obser- vado o disposto na Seção I desta Resolução, além dos seguintes requisitos e condições:
+**Art. 9o** A intervenção ou supressão de vegetação em APP para a regularização fundiária sustentável de área urbana poderá ser autorizada pelo órgão ambiental competente, observado o disposto na Seção I desta Resolução, além dos seguintes requisitos e condições:
 
 I - ocupações de baixa renda predominantemente residenciais;
 
@@ -231,19 +231,19 @@ i) realização de audiência pública.
 
 § 1o O órgão ambiental competente, em decisão motivada, excepcionalmente poderá reduzir as restrições dispostas na alínea “a”, do inciso IV20, deste artigo em função das características da ocupação, de acordo com normas definidos pelo conselho ambiental competente, estabelecendo critérios específicos, observadas as necessidades de melhorias ambientais para o Plano de Regularização Fundiária Sustentável.
 
-§ 2o É vedada a regularização de ocupações que, no Plano de Regularização Fundi- ária Sustentável, sejam identificadas como localizadas em áreas consideradas de risco de inundações, corrida de lama e de movimentos de massa rochosa e outras definidas como de risco.
+§ 2o É vedada a regularização de ocupações que, no Plano de Regularização Fundiária Sustentável, sejam identificadas como localizadas em áreas consideradas de risco de inundações, corrida de lama e de movimentos de massa rochosa e outras definidas como de risco.
 
 § 3o As áreas objeto do Plano de Regularizacão Fundiária Sustentável devem estar previstas na legislação municipal que disciplina o uso e a ocupação do solo como Zonas Especiais de Interesse Social, tendo regime urbanístico específico para habitação popular, nos termos do disposto na Lei no 10.257, de 2001.
 
 19 Retificado no DOU nº 68, de 7 de abril de 2006, pág. 235. 20 Retificado no DOU nº 87, de 9 de maio de 2006, pág. 91.
 
-§ 4o O Plano de Regularização Fundiária Sustentável deve garantir a implantação de instrumentos de gestão democrática e demais instrumentos para o controle e monito- ramento ambiental.
+§ 4o O Plano de Regularização Fundiária Sustentável deve garantir a implantação de instrumentos de gestão democrática e demais instrumentos para o controle e monitoramento ambiental.
 
-§ 5o No Plano de Regularização Fundiária Sustentável deve ser assegurada a não ocu- pação de APP remanescentes.
+§ 5o No Plano de Regularização Fundiária Sustentável deve ser assegurada a não ocupação de APP remanescentes.
 
 ##### Seção V Da Intervenção ou Supressão Eventual e de Baixo Impacto Ambiental de Vegetação em APP
 
-**Art. 10.** O órgão ambiental competente poderá autorizar em qualquer ecossistema a in- tervenção ou supressão de vegetação, eventual e de baixo impacto ambiental, em APP.
+**Art. 10.** O órgão ambiental competente poderá autorizar em qualquer ecossistema a intervenção ou supressão de vegetação, eventual e de baixo impacto ambiental, em APP.
 
 **Art. 11.** Considera-se intervenção ou supressão de vegetação, eventual e de baixo impacto ambiental, em APP:
 
@@ -269,7 +269,7 @@ X - plantio de espécies nativas produtoras de frutos, sementes, castanhas e out
 
 XI - outras ações ou atividades similares, reconhecidas como eventual e de baixo impacto ambiental pelo conselho estadual de meio ambiente.
 
-§ 1o Em todos os casos, incluindo os reconhecidos pelo conselho estadual de meio am- biente, a intervenção ou supressão eventual e de baixo impacto ambiental de vegetação em APP não poderá comprometer as funções ambientais destes espaços, especialmente:
+§ 1o Em todos os casos, incluindo os reconhecidos pelo conselho estadual de meio ambiente, a intervenção ou supressão eventual e de baixo impacto ambiental de vegetação em APP não poderá comprometer as funções ambientais destes espaços, especialmente:
 
 I - a estabilidade das encostas e margens dos corpos de água;
 
@@ -299,13 +299,13 @@ VI - a qualidade das águas.
 
 **Art. 15.** O órgão licenciador deverá cadastrar no Sistema Nacional de Informação de Meio Ambiente-SINIMA as informações sobre licenças concedidas para as obras, planos e atividades enquadradas como de utilidade pública ou de interesse social.
 
-§ 1o O CONAMA criará, até o primeiro ano de vigência desta Resolução, Grupo de Tra- balho no âmbito da Câmara Técnica de Gestão Territorial e Biomas para monitoramento e análise dos efeitos desta Resolução.
+§ 1o O CONAMA criará, até o primeiro ano de vigência desta Resolução, Grupo de Trabalho no âmbito da Câmara Técnica de Gestão Territorial e Biomas para monitoramento e análise dos efeitos desta Resolução.
 
-§ 2o O relatório do Grupo de Trabalho referido no parágrafo anterior integrará o Re- latório de Qualidade Ambiental de que tratam os incisos VII, X e XI do art. 9o da Lei no 6.938 de 1981.
+§ 2o O relatório do Grupo de Trabalho referido no parágrafo anterior integrará o Relatório de Qualidade Ambiental de que tratam os incisos VII, X e XI do art. 9o da Lei no 6.938 de 1981.
 
 **Art. 16.** As exigências e deveres previstos nesta Resolução caracterizam obrigações de relevante interesse ambiental.
 
-**Art. 17.** O CONAMA deverá criar Grupo de Trabalho para no prazo de um ano, apre- sentar proposta para regulamentar a metodologia de recuperação das APP.
+**Art. 17.** O CONAMA deverá criar Grupo de Trabalho para no prazo de um ano, apresentar proposta para regulamentar a metodologia de recuperação das APP.
 
 **Art. 18.** Esta Resolução entra em vigor na data de sua publicação.
 

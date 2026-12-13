@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 55 LEl N.1.133, de 31 de janeiro Autoriza o Govêrno do Is tado a utilizar parte do saldo de de 3 de que trata a Lei nº 891, março de 1953, para fim que espe ¿ifica.
 
-O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo único - Fica o Govêrno autorizado a destacar do saldo previsto pela Lei nº 891, de 3 de março de 1953, a importância de dois milhões e quinhen'os mil cruzeiros (O .... 2.500.000,00), para construção da nova sede da Assembléia Legis- lativa do Istado, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 31 de janeiro de 1955, 678 da Proclamação da Repú - blica.
+O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo único - Fica o Govêrno autorizado a destacar do saldo previsto pela Lei nº 891, de 3 de março de 1953, a importância de dois milhões e quinhen'os mil cruzeiros (O .... 2.500.000,00), para construção da nova sede da Assembléia Legislativa do Istado, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 31 de janeiro de 1955, 678 da Proclamação da Repú - blica.
 
 0700 098оp IVi00 та 0 9200/04 SOVALLDD SG TIAK M S§öïFSț donaŞ-üK n

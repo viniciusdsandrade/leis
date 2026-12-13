@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igrapiuna.ba.leg.br/norma/7"
 fonte_texto: "https://sapl.igrapiuna.ba.leg.br/media/sapl/public/normajuridica/2016/7/emenda_lei_organica.pdf"
 sha256_fonte: "e24c7cb0fa275f03d04173a6936f954f5c4c760c1ef3895533fb8d4e1da88240"
-sha256_texto: "cb4e62924f380101fd1b407180b314d6cc7573987899f318b109c96dd1288d90"
+sha256_texto: "9eb18afd07c00dca217dfaed0b7b887d9bcd88eb008db3e1be319f3133d202ad"
 baixado_em: "2026-10-16"
 ---
 
@@ -75,7 +75,7 @@ formação política do cidadão, capacitando-o, assim, para o exercício pleno 
 
 #### CAPÍTULO II
 
-DA ORGANIZAÇÃO POLÍTICO- ADMINISTRATIVA
+DA ORGANIZAÇÃO POLÍTICO-ADMINISTRATIVA
 
 **Art. 4°** O Município de Igrapiúna, com sede na cidade que lhe dá o nome, dotado de autonomia política e administrativa, rege-se por esta Lei Orgânica.
 
@@ -965,7 +965,7 @@ DA PARTICIPAÇÃO POPULAR NO PROCESSO LEGISLATIVO
 
 **§ 2°** - As inscrições deverão ser feitas até 24 (vinte e quatro) horas antes da sessão, na Câmara Municipal, perante sua secretária.
 
-**Art. 78.** A objeção injustificada da participação popular no processo legislativo e sua obstrução sistemática poderão causar a destituição da Mesa da Câmara pelos meios próprios que couberem, elegendo- se nova Diretora para complementar o mandato.
+**Art. 78.** A objeção injustificada da participação popular no processo legislativo e sua obstrução sistemática poderão causar a destituição da Mesa da Câmara pelos meios próprios que couberem, elegendo-se nova Diretora para complementar o mandato.
 
 ### TÍTULO III
 
@@ -1017,7 +1017,7 @@ II- impossibilitado de exercer o cargo por motivo de doença ou decisão judicia
 
 III- a serviço ou missão de representação do Município.
 
-**Art. 85.** O Prefeito gozará férias anuais de 30 (trinta) dias, sem prejuízo de remuneração, ficando ao seu critério a época para usá- las, assumindo o cargo o Vice-Prefeito na forma da lei.
+**Art. 85.** O Prefeito gozará férias anuais de 30 (trinta) dias, sem prejuízo de remuneração, ficando ao seu critério a época para usá-las, assumindo o cargo o Vice-Prefeito na forma da lei.
 
 **Art. 86.** Os subsídios do Prefeito serão estabelecidos pala Câmara Municipal no final da legislatura, para vigorar na seguinte, observando o que dispõe a Constituição Federal.
 
@@ -1229,7 +1229,7 @@ IV- ser considerado ficha limpa nos termos da Lei Complementar no 64/1990, alter
 
 DA PROCURADORIA GERAL DO MUNICÍPIO
 
-**Art. 101.** A Procuradoria Geral do Município é a instituição que representa o Município, judicial e extrajudicialmente, cabendo- lhe ainda, nos termos da lei, as atividades de consultoria e assessoramento do Poder Executivo com relação à dívida ativa de natureza tributária.
+**Art. 101.** A Procuradoria Geral do Município é a instituição que representa o Município, judicial e extrajudicialmente, cabendo-lhe ainda, nos termos da lei, as atividades de consultoria e assessoramento do Poder Executivo com relação à dívida ativa de natureza tributária.
 
 **Art. 102.** O ingresso na carreira de Procurador Jurídico Municipal far-se-á mediante concurso público de provas e
 
@@ -1997,9 +1997,9 @@ Parágrafo Único - A avaliação será feita pelos órgãos colegiados delibera
 
 **Art. 190.** O Poder Executivo Municipal é obrigado a assegurar, complementarmente ao Estado e à União, o acesso universal e igualitário do cidadão às ações e serviços de promoção, proteção e recuperação da saúde, desenvolvendo mecanismos próprios e específicos que garantam a execução dos programas, ações e serviços, observando a gratuidade da sua prestação.
 
-**§ 1º** - Para garantia do acesso previsto neste dispositivo, o Poder Executivo Municipal, por recursos próprios ou mediante convênio ou outros meios, deverá criar estruturas de atendimento médico- odontológico na sede do Município e em todas as comunidades rurais, dotando-as de hospitais, postos e minipostos, de acordo com as necessidades locais.
+**§ 1º** - Para garantia do acesso previsto neste dispositivo, o Poder Executivo Municipal, por recursos próprios ou mediante convênio ou outros meios, deverá criar estruturas de atendimento médico-odontológico na sede do Município e em todas as comunidades rurais, dotando-as de hospitais, postos e minipostos, de acordo com as necessidades locais.
 
-**§ 2º** °- Todos os hospitais, postos e minipostos médico- odontológicos da unidade municipal de saúde serão dotados de farmácias e laboratórios que fornecerão os medicamentos e exames laboratoriais necessários ao diagnóstico e recuperação da saúde do cidadão, segundo os critérios médico-odontológicos do profissional que estiver atendendo, bem como de ambulância para o transporte de doentes que necessitem de tratamento especializado em outros locais.
+**§ 2º** °- Todos os hospitais, postos e minipostos médico-odontológicos da unidade municipal de saúde serão dotados de farmácias e laboratórios que fornecerão os medicamentos e exames laboratoriais necessários ao diagnóstico e recuperação da saúde do cidadão, segundo os critérios médico-odontológicos do profissional que estiver atendendo, bem como de ambulância para o transporte de doentes que necessitem de tratamento especializado em outros locais.
 
 #### CAPÍTULO III
 

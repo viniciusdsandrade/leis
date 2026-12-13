@@ -31,11 +31,11 @@ DISPÕE sobre a extinção de Autarquia Imprensa Oficial do Estado do Amazonas.
 
 **§ 2°** - A dispensa dos servidores, na forma do parágrafo anterior, importara na automática extinção dos respectivos empregos.
 
-**§ 3º** - As funções gratificadas serão disciplinadas em ato do Chefe do Po-der Executivo, de sorte a atender ao disposto no artigo 3° desta Lei.
+**§ 3º** - As funções gratificadas serão disciplinadas em ato do Chefe do Poder Executivo, de sorte a atender ao disposto no artigo 3° desta Lei.
 
 **§ 4º** - VETADO
 
-**Art. 5º** - Fica o Secretario de Estado da Justiça, autorizado a designar funcionário de Nível Superior para se encarregar das providências necessárias à liquidação do Ativo e Passivo da Autarquia ora em extinção, salvo os equipamentos pertencentes ao parque gráfico necessários ao cumprimento do Art. 3º desta Lei, po-dendo o mesmo requisitar servidores da própria Secretaria para cumprimento de suas tarefas, ouvido o titular da Pasta.
+**Art. 5º** - Fica o Secretario de Estado da Justiça, autorizado a designar funcionário de Nível Superior para se encarregar das providências necessárias à liquidação do Ativo e Passivo da Autarquia ora em extinção, salvo os equipamentos pertencentes ao parque gráfico necessários ao cumprimento do Art. 3º desta Lei, podendo o mesmo requisitar servidores da própria Secretaria para cumprimento de suas tarefas, ouvido o titular da Pasta.
 
 **Art. 6º** - Os servidores de outros Estados e/ou outras repartições públicas colocados à disposição da Imprensa Oficial ou por esta cedidos sob qualquer forma, deverão retornar aos seus Órgãos de Origem, a partir da publicação da presente Lei, ficando sem efeito desde então qualquer ato da Administração Pública que contrarie a presente Lei.
 

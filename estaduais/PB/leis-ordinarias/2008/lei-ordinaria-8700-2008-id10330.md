@@ -203,7 +203,7 @@ i\ - FUNDAMENTAL , - Fundmnell1<11 Menor
 
 li - Fundamentai Muio/" 'li - Ensino Médio I V - Ensino Técnko
 
-V - Ens ino Superior I I;speeializaçito : 10% l1a área c 5°1., em >i rea afi m. Mcstmdo: 20% na :"ire" c 10% em " reli alim Doutorado: JOo/tl na [arc.a c 15%, em úrca atim
+V - Ens ino Superior I I;speeializaçito : 10% l1a área c 5°1., em >i rea afim. Mcstmdo: 20% na :"ire" c 10% em " reli alim Doutorado: JOo/tl na [arc.a c 15%, em úrca atim
 
 fl - i\1 EI> lO
 

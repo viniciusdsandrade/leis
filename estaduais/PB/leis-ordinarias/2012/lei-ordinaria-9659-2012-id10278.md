@@ -41,7 +41,7 @@ VI - utilização de segmento espacial satelital;
 
 VII - disponibilização de endereço IP;
 
-VIII - disponibilização ou locação de equipamentos, de infra- estrutura ou de componentes que sirvam de meio necessário para a prestação de serviços de transmissão de dados;
+VIII - disponibilização ou locação de equipamentos, de infra-estrutura ou de componentes que sirvam de meio necessário para a prestação de serviços de transmissão de dados;
 
 IX - voz sobre IP (VOIP)
 
@@ -75,7 +75,7 @@ III - desista formalmente de ações judiciais e recursos administrativos de sua
 
 IV - recolha integralmente o imposto devido na forma prevista nesta Lei, nos termos dos §§ l° e 3° do art. 2°.
 
-**Parágrafo único.** O descumprimento de quaisquer dos incisos deste artigo implica imediato cancelamento dos beneficios fiscais concedidos por esta Lei, restaurando-se integralmente o débito fiscal objeto do beneficio e tornando- o imediatamente exigível.
+**Parágrafo único.** O descumprimento de quaisquer dos incisos deste artigo implica imediato cancelamento dos beneficios fiscais concedidos por esta Lei, restaurando-se integralmente o débito fiscal objeto do beneficio e tornando-o imediatamente exigível.
 
 **Art. 4°** Para efeito de fruição dos beneficios previstos nesta Lei, o contribuinte deverá:
 

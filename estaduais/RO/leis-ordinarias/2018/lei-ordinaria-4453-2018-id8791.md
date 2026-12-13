@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4453"
 data: 2018-12-28
-ementa: "ACRESCENTAM OS §§ 1º E 2º, AO ART. 3º DA LEI Nº 4.235, DE 12 DE MARÇO DE 2018, QUE &#8220;INSTITUI O MÊS DE &#8216;MARÇO ROXO&#8217; COMO MÊS DE CONSCIENTIZAÇÃO SOBRE A EPILEPSIA, NO ESTADO DE RONDÔNIA&#8221;&#8217;."
+ementa: "ACRESCENTAM OS §§ 1º E 2º, AO ART. 3º DA LEI Nº 4.235, DE 12 DE MARÇO DE 2018, QUE “INSTITUI O MÊS DE ‘MARÇO ROXO’ COMO MÊS DE CONSCIENTIZAÇÃO SOBRE A EPILEPSIA, NO ESTADO DE RONDÔNIA”’."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 237"
 fonte: "https://sapl.al.ro.leg.br/norma/8791"

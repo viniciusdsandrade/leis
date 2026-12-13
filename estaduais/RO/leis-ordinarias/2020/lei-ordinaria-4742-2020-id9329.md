@@ -63,9 +63,9 @@ Descrição do Produto: produtor atendido.
 
 Unidade de Medida: Unidade.
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oﬁcial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 05/05/2020, às 17:08, conforme horário oficial de Brasília, com fundamento no ar go 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
-A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código veriﬁcador 0011382370 e o código CRC 6F41CA2B.
+A auten cidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011382370 e o código CRC 6F41CA2B.
 
 Referência: Caso responda esta Lei, indicar expressamente o Processo nº 0035.130668/2020-35 SEI nº 0011382370
 

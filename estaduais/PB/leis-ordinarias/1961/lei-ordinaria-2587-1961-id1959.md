@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA de de 19 61
 
 LEI N. 2.587 dz 8 Novembro Reconhece de utilidade pú blica e subvenciona a Escola Téc nica de Comércio de Pombal.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei: Art. lº - Fica reconhecida de utilidade pública a Escola Técnica de Comércio, de Pombal.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica reconhecida de utilidade pública a Escola Técnica de Comércio, de Pombal.
 
 Art. 2ª - Fica o Chefe do Executivo Estadual autorizado a conceder uma subvenção anual de 0$ 180.000,00 (cento e oitenta mil cruzeiros), à Escola Técnica de Comércio, de Pombal, pagável em prestações mensais.
 
-Art. 3ª - Fica o Chefe do Executivo Estadual igualmente au torizado a abrir o crédito necessário ao cumprimento da presente Lei, que entrará em vigor na data de sua publicação, revogadas as dispo- sições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 8 de novembro de 1961; 728 da Proclamação da Répública рени \_R
+Art. 3ª - Fica o Chefe do Executivo Estadual igualmente au torizado a abrir o crédito necessário ao cumprimento da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 8 de novembro de 1961; 728 da Proclamação da Répública рени \_R

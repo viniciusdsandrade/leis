@@ -17,21 +17,21 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.725 , de 22 de de 19 73 novembro Altera dispositivo da Lei n° 3.648, de 07 de fevereiro de 1971, e d outras pro- vidências.
+LEI N.° 3.725 , de 22 de de 19 73 novembro Altera dispositivo da Lei n° 3.648, de 07 de fevereiro de 1971, e d outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Os dispositivos da Lei n° 3.648, de 07 de fevereiro de 1971, abaixo enumerados, passam a vigorar com as alterações constantes desta Lei:
 
-**Art. 3°** - ... Parágrafo Onico - Integra ainda a Procuradoria Geral do Estado, como órgão auxiliar, o Gabinete do Procurador Geral, constituído de um titular, nomeado em comissão e de servi dores vinculados ao simbolo PEE, a que se refere o anexo único a esta Lei, cujos cargos poderão ser, inicialmente, preenchidos me diante enquadramento de pessoal posto à disposição da Procurado- ria Geral.
+**Art. 3°** - ... Parágrafo Onico - Integra ainda a Procuradoria Geral do Estado, como órgão auxiliar, o Gabinete do Procurador Geral, constituído de um titular, nomeado em comissão e de servi dores vinculados ao simbolo PEE, a que se refere o anexo único a esta Lei, cujos cargos poderão ser, inicialmente, preenchidos me diante enquadramento de pessoal posto à disposição da Procuradoria Geral.
 
-**Art. 2º** - Fica revigorado o disposto no art. 22, do referido diploma legal, em relação aos servidores que, à data desta Lei, venham ocupando, por mais de dois anos, os car - gos ali indicados. Parágrafo Onico - Poderão ainda ser enquadra - dos os servidores que, embora não gozando de estabilidade, con- tem à data desta Lei, pelo menos, dez anos de serviço publico, ou cinco, prestados exclusivamente, ao Estado.
+**Art. 2º** - Fica revigorado o disposto no art. 22, do referido diploma legal, em relação aos servidores que, à data desta Lei, venham ocupando, por mais de dois anos, os car - gos ali indicados. Parágrafo Onico - Poderão ainda ser enquadra - dos os servidores que, embora não gozando de estabilidade, contem à data desta Lei, pelo menos, dez anos de serviço publico, ou cinco, prestados exclusivamente, ao Estado.
 
-**Art. 3º** - Para os fins previstos no artigo an- terior, aplicam-se, no que couberem, as disposições da Lei Esta- dual n° 3.625, de 31 de agosto de 1970.
+**Art. 3º** - Para os fins previstos no artigo anterior, aplicam-se, no que couberem, as disposições da Lei Estadual n° 3.625, de 31 de agosto de 1970.
 
 ....... PUbLICAS NO D. OFICIAL ? DESTA DATA in 27 12 1 173 Alinerila
 
-**Art. 4°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, João Pessoa, 22 de novembro de 1973; 85º da Proclamação da Re- pública.
+**Art. 4°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, João Pessoa, 22 de novembro de 1973; 85º da Proclamação da República.
 
 ANEXO UNICO
 

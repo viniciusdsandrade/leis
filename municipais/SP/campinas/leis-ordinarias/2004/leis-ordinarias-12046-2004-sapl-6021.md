@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6021"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/6021/6021_texto_integral.pdf"
 sha256_fonte: "53a4269d30bb90afe143700af8a0ad35b6498d93addea9b08bb313f0ba870c7c"
-sha256_texto: "6fa77829df4bbe7188a83dcfb847250b855e15edb0286d1966323ce669f10b2f"
+sha256_texto: "4e12642f8fb94329f871468d5dd83374603751384a20393b9ba56d0a824cb7a3"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,8 +23,8 @@ LEI Nº. 12.046 DE 26 DE AGOSTO DE 2004 DENOMINA CASI – CENTRO DE AÇÃO SOCIA
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominado CASI – Centro de Ação Social Integrada – Espaço Consciência, o equipamento público municipal localizado na Rua Ademir Cúbero Ruano s/nº, Jardim Campo Belo, Campinas.
+**Art. 1º** - Fica denominado CASI – Centro de Ação Social Integrada – Espaço Consciência, o equipamento público municipal localizado na Rua Ademir Cúbero Ruano s/nº, Jardim Campo Belo, Campinas.
 
 **Parágrafo único** – O CASI tem como objetivo atender a população da região com os serviços públicos das Secretarias Municipais de Educação, Saúde, Assistência Social, Desenvolvimento Econômico e Fundação Municipal de Educação Comunitária.
 
-**Art. 2º** ­ Esta Lei entra em vigor na data de sua publicação. Campinas, 26 de agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/3432 Autoria: PREFEITURA MUNICIPAL DE CAMPINAS
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação. Campinas, 26 de agosto de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/08/3432 Autoria: PREFEITURA MUNICIPAL DE CAMPINAS

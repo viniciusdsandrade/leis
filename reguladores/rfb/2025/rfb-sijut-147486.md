@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147486
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147486/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147486"
-sha256_texto: "f945bd5845d8e2faa781299d769e019890a08a0eb27a5732f6a8ba8315fb25ef"
+sha256_texto: "949c6e5e60b07f657b8dadbd228e192d4cc05e785c045eacd6eb7bbff13f03dd"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 227, de 28 de outubro de 2025
@@ -134,7 +134,7 @@ claramente residencial”. 13. Primeiramente, note-se que a conceituação de �
 
 **Parágrafo único.** Para efeito desta Lei, considera-se incorporação imobiliária a atividade exercida com o intuito de promover e realizar a construção, para alienação total ou parcial, de edificações ou conjunto de edificações compostas de unidades autônomas, (VETADO).
 
-**Art. 29.** Considera-se incorporador a pessoa física ou jurídica, comerciante ou não, que embora não efetuando a construção, compromisse ou efetive a venda de frações ideais de terreno objetivando a vinculação de tais frações a unidades autônomas, (VETADO) em edificações a serem construídas ou em construção sob regime condominial, ou que meramente aceite propostas para efetivação de tais transações, coordenando e levando a têrmo a incorporação e responsabilizando- se, conforme o caso, pela entrega, a certo prazo, preço e determinadas condições, das obras concluídas.
+**Art. 29.** Considera-se incorporador a pessoa física ou jurídica, comerciante ou não, que embora não efetuando a construção, compromisse ou efetive a venda de frações ideais de terreno objetivando a vinculação de tais frações a unidades autônomas, (VETADO) em edificações a serem construídas ou em construção sob regime condominial, ou que meramente aceite propostas para efetivação de tais transações, coordenando e levando a têrmo a incorporação e responsabilizando-se, conforme o caso, pela entrega, a certo prazo, preço e determinadas condições, das obras concluídas.
 
 **Parágrafo único.** Presume-se a vinculação entre a alienação das frações do terreno e o negócio de construção, se, ao ser contratada a venda, ou promessa de venda ou de cessão das frações de terreno, já houver sido aprovado e estiver em vigor, ou pender de aprovação de autoridade administrativa, o respectivo projeto de construção, respondendo o alienante como incorporador.
 

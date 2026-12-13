@@ -680,7 +680,7 @@ XI - providenciar as estruturas física e tecnológica necessárias ao exercíci
 
 XII - zelar pela guarda e manutenção dos equipamentos de informática cuja retirada foi autorizada nos termos desta normativa;
 
-XIII - observar o cumprimento das legislações que regulamentam as questões relativas à acumulação remunerada de cargos, empregos e funções públicas e de conﬂito de interesses;
+XIII - observar o cumprimento das legislações que regulamentam as questões relativas à acumulação remunerada de cargos, empregos e funções públicas e de conflito de interesses;
 
 XIV - utilizar o sistema estabelecido para o controle do programa de gestão;
 

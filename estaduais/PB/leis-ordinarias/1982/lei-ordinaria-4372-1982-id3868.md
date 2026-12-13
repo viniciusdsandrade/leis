@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.372 , de 30 de de 19 82 ABRIL DISPÕE SOBRE OS RECURSOS E CONTRA-GARANTIAS OFERTADOS PELO ESTA- DO A SECRETARIA DOS TRANSPORTES OBRÁS PARA CONSTRUÇÃO DE TERHINAIS RO DOVIARIOS, E DA OUTRAS PROVIDÊNCIAS.
+LEI N.° 4.372 , de 30 de de 19 82 ABRIL DISPÕE SOBRE OS RECURSOS E CONTRA-GARANTIAS OFERTADOS PELO ESTADO A SECRETARIA DOS TRANSPORTES OBRÁS PARA CONSTRUÇÃO DE TERHINAIS RO DOVIARIOS, E DA OUTRAS PROVIDÊNCIAS.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica o Poder Executivo autorizado a contra- -garantir operações de auto-financiamento, decorrentes de contratos de serviços e execução de obras, firmados pela Secretaria dos Trans- portes e Obras, ou quaisquer de suas entidades vinculadas, através de licitações públicas, para implantação de Terminais Rodoviários de Pas sageiros do Estado, até o valor de US$ 5.000.000,00 (cinco milhões de dólares), equivalentes a CR$ 717.950.000,00 (setecentos e dezessete milhões e novecentos e cinquenta mil cruzeiros), a preços iniciais.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica o Poder Executivo autorizado a contra- -garantir operações de auto-financiamento, decorrentes de contratos de serviços e execução de obras, firmados pela Secretaria dos Transportes e Obras, ou quaisquer de suas entidades vinculadas, através de licitações públicas, para implantação de Terminais Rodoviários de Pas sageiros do Estado, até o valor de US$ 5.000.000,00 (cinco milhões de dólares), equivalentes a CR$ 717.950.000,00 (setecentos e dezessete milhões e novecentos e cinquenta mil cruzeiros), a preços iniciais.
 
 **Art. 29** - As operações de auto-financiamento terão prazos de carência e de amortização de acordo com o disposto na legis lação vigente, observadas as disponibilidades da Secretaria dos Trans portes e Obras do Estado da Paraíba.
 
-**Art. 3º** - O Estado da Paraíba vinculará recursos de suas parcelas do ICM - Imposto Sobre Circulação de Mercadorias, como garantia às operações referidas no art. 12 desta Lei, em montante su- ficiente á assegurar o pagamento dos serviços e obras realizados nos termos deste diploma legal.
+**Art. 3º** - O Estado da Paraíba vinculará recursos de suas parcelas do ICM - Imposto Sobre Circulação de Mercadorias, como garantia às operações referidas no art. 12 desta Lei, em montante suficiente á assegurar o pagamento dos serviços e obras realizados nos termos deste diploma legal.
 
-**Art. 49** - O Foder Executivo fará incluir nos orçamen- tos dos exercícios financeiros, a partir de 1985, dotações enganatá- contraídas rias suficientes para a cobertura das responsabilidades com esta lei, sendo suplementada, se for necessário.
+**Art. 49** - O Foder Executivo fará incluir nos orçamentos dos exercícios financeiros, a partir de 1985, dotações enganatá- contraídas rias suficientes para a cobertura das responsabilidades com esta lei, sendo suplementada, se for necessário.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 04/ omaio / 19.82 Lolara
 
@@ -33,9 +33,9 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 04/ omaio / 19.82 Lolara
 
 LEI Nº 4.372 DE 30 DE ABRI DE 1982
 
-**Art. 5º** - As faturas relativas aos serviços obras executados, referidos no Art. 1º desta Lei, reajustadas com base na variação cambial e acrescidas dos acessórios e en- cargos decorrentes das operações previstas no Art. 22, também desta Lei, serão pagas, no vencimento, pelo Estado da Paraíba, e o seu produto destinar-se-á à amortização ou liquidação das operações externas contraídas pela empresa contratada para a execução da obra ou serviço, em decorrência de licitações pú- blicas.
+**Art. 5º** - As faturas relativas aos serviços obras executados, referidos no Art. 1º desta Lei, reajustadas com base na variação cambial e acrescidas dos acessórios e encargos decorrentes das operações previstas no Art. 22, também desta Lei, serão pagas, no vencimento, pelo Estado da Paraíba, e o seu produto destinar-se-á à amortização ou liquidação das operações externas contraídas pela empresa contratada para a execução da obra ou serviço, em decorrência de licitações públicas.
 
-**Art. 69** - Fica, ainda, o Poder Executivo autori zado a optar pela contratação de empréstino interno, em substi- tuição às operações de auto-financiamento, até o valor estabele cido no Art. ll desta Lei e para os fins expressos neste diplo- ma legal.
+**Art. 69** - Fica, ainda, o Poder Executivo autori zado a optar pela contratação de empréstino interno, em substituição às operações de auto-financiamento, até o valor estabele cido no Art. ll desta Lei e para os fins expressos neste diploma legal.
 
 Parágrafo Único - Para garantia da contratação de empréstimo interno, os recursos deverão ser os mesmos defini dos no Art. 32.
 

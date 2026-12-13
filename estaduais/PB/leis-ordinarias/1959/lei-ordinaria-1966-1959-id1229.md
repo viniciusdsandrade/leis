@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI Nº 1.966 de 28 de Janeiro de 1959• Autoriza a abertura de cré- dito para aquisiçao de perfuratri- zes.
+LEI Nº 1.966 de 28 de Janeiro de 1959• Autoriza a abertura de crédito para aquisiçao de perfuratri- zes.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a a- brir, no corrente exercício o crédito extraordinário até a importân cia de C$ 6.000.000,00 (seis milhões de cruzeiros) para aquisig ã o de perfuratrizes modernas, destinadas a abrir poços tabuladores nas regiões atingidas pelo flagelo da sêca, em cooperação com o D. N.O. C. S. e as Prefeituras Municivais.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, no corrente exercício o crédito extraordinário até a importân cia de C$ 6.000.000,00 (seis milhões de cruzeiros) para aquisig ã o de perfuratrizes modernas, destinadas a abrir poços tabuladores nas regiões atingidas pelo flagelo da sêca, em cooperação com o D. N.O. C. S. e as Prefeituras Municivais.
 
 **Parágrafo único** - Para execução dêsses servi q o s poderá ser adotado o sistema de rodízio, de trabalhos simultâneos ou de concentração de trabalho, conforme as necessidades.
 

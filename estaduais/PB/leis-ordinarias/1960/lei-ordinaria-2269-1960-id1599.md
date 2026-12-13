@@ -21,10 +21,10 @@ LEI N. 2.26'9de 15 de Julho de 1960 Autoriza o Govêrno do Es tado a conceder pe
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a conce- der a Maria do Carmo Paiva e seus filhos menores Primo, Heitor e José Cavalcanti de Paiva uma pensão mensal de (r$ 2.000,00 ( dois mil cruzeiros).
+**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a Maria do Carmo Paiva e seus filhos menores Primo, Heitor e José Cavalcanti de Paiva uma pensão mensal de (r$ 2.000,00 ( dois mil cruzeiros).
 
-**Art. 29** - Para ocorrer às despesas decorrentes da pre- sente Lei, fica, iguaimente, o Govêrno do Estado autorizado a a- brir no corrente exercício o crédito especial na importância de Cr$ 14.000,00 (quatorze mil cruzeiros).
+**Art. 29** - Para ocorrer às despesas decorrentes da presente Lei, fica, iguaimente, o Govêrno do Estado autorizado a abrir no corrente exercício o crédito especial na importância de Cr$ 14.000,00 (quatorze mil cruzeiros).
 
-**Art. 39** - Esta Lei entrará em vi or na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 15 de Julho de 1960; 722 da Proclamação da República. Rui Sean a ia
+**Art. 39** - Esta Lei entrará em vi or na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 15 de Julho de 1960; 722 da Proclamação da República. Rui Sean a ia
 
 PUBLTADO N: D.O. / 19 6C Im 17/ +

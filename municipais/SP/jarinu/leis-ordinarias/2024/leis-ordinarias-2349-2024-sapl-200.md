@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/200"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2024/200/lo_2349_2024.pdf"
 sha256_fonte: "0dd4fbe1aa649de907f55dc33332a8ec9e4630dfc606eb5ae315a5bd63aa76ae"
-sha256_texto: "c08a56ea19a61de83b290c26f339a5f264b503b3498c664a80df49c66d02335f"
+sha256_texto: "2856b06586966e1f99a7a1ee62e3b3d1fee5e885a6ff7536a2b17154313a2f35"
 baixado_em: "2026-11-17"
 ---
 
@@ -23,7 +23,7 @@ Lei nº 2349 de 09 de Dezembro de 2024
 
 DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 
-**Art. 1º.** Fica incluído no Calendário Oficial de Eventos do Município de Jarinu o EncontrAfro, festival que visa promover o empoderamento da população negra na região de Jundiaí, com o objetivo de enaltecer as múltiplas linguagens artísticas e culturais afro- brasileiras e potencializar a criação de redes de apoio.
+**Art. 1º.** Fica incluído no Calendário Oficial de Eventos do Município de Jarinu o EncontrAfro, festival que visa promover o empoderamento da população negra na região de Jundiaí, com o objetivo de enaltecer as múltiplas linguagens artísticas e culturais afro-brasileiras e potencializar a criação de redes de apoio.
 
 **Art. 2º.** O EncontrAfro será realizado anualmente, em data a ser definida por meio de regulamentação própria.
 

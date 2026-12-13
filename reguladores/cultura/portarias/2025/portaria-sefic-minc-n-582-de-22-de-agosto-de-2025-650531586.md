@@ -611,7 +611,7 @@ CNPJ/CPF: 12.314.289/0001-00
 
 Processo: 01400025221202515
 
-Cidade: BraÃ§o do Norte - SC;
+Cidade: Braço do Norte - SC;
 
 Valor Aprovado: R$ 203.320,00
 

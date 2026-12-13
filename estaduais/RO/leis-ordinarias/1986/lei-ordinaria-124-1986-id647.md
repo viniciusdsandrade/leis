@@ -45,7 +45,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 7º** - São dependentes do te para efeito de percepção de pensão mensal:
 
-I - o cônjuge, ou na sua ausência, os fi lhos menores de vinte um (21) anos;
+I - o cônjuge, ou na sua ausência, os filhos menores de vinte um (21) anos;
 
 II - os pais;
 
@@ -167,7 +167,7 @@ IV - dirigir e supervisionar todas as ati vidades administrativaa e financeiras 
 
 V - visar cheques, ordens bancárias p ou de pagamento emitidos pelo tesoureiro;
 
-VI - requisitar os funcionários necessá- rios aos serviços do Fundo;
+VI - requisitar os funcionários necessários aos serviços do Fundo;
 
 VII - praticar todos os demais atos neces sários à administração e à consecução das finalidades do Fundo.
 
@@ -199,7 +199,7 @@ VIII - manter o protocolo geral;
 
 IX - executar outras atividades afins.
 
-**Art. 24** - À Tesouraria, que tem por fina lidade básica a execução das atividades financeiras do Fundo, com- pete:
+**Art. 24** - À Tesouraria, que tem por fina lidade básica a execução das atividades financeiras do Fundo, compete:
 
 I - elaborar e executar o plano de con tas e a proposta orçamentária, segundo diretrizes fornecidas pelo Presidente;
 
@@ -219,7 +219,7 @@ VII - executar as demais atividades afins.
 
 **Parágrafo único** - O FUNPARON disporá de um Tesoureiro escolhido pelo Presidente dentre os associados.
 
-**Art. 25** - A Junta de Controle tem por fi nalidade o exercício da fiscalização contábil e financeira e será composta de três membros designados pelo Presidente da Assembléia, preferencialmente especializados em contabilidade e finanças.
+**Art. 25** - A Junta de Controle tem por finalidade o exercício da fiscalização contábil e financeira e será composta de três membros designados pelo Presidente da Assembléia, preferencialmente especializados em contabilidade e finanças.
 
 **Parágrafo único** - O mandato dos membros da Junta de Controle é de dois (2) anos, podendo ser renovado.
 
@@ -229,7 +229,7 @@ a) tomar conhecimento do relatório do Presidente sobre o movimento do Fundo do 
 
 b) deliberar sobre assunto de interesse do Fundo e não compreendidos na competência do Presidente ou đo Conselho Deliberativo.
 
-**Art. 27** - Havendo motivo grave e urgente, a Assembléia Geral poderá reunir-se, extraordinariamente, convocada pelo Presidente, pelo Conselho ou 1/3 (um terço) dos contribuin- tes .
+**Art. 27** - Havendo motivo grave e urgente, a Assembléia Geral poderá reunir-se, extraordinariamente, convocada pelo Presidente, pelo Conselho ou 1/3 (um terço) dos contribuintes .
 
 **Art. 28** - A Assembléia Legislativa colo cará à disposição do Fundo os servidores que se façam necessários ao desempenho da administração, inclusive mediante contratação de pessoal especializado, quando se tornar indispensável para a execu ção de trabalhos que exijam conhecimentos técnicos.
 
@@ -237,7 +237,7 @@ b) deliberar sobre assunto de interesse do Fundo e não compreendidos na compet�
 
 **Art. 29** - Aos servidores da Assembleia Legislativa à disposição do Fundo são deferidas todas as vanta
 
-. 10 gens asseguradas àqueles em exercício efetivo nos serviços do Po- der Legislativo.
+. 10 gens asseguradas àqueles em exercício efetivo nos serviços do Poder Legislativo.
 
 #### CAPÍTULO IX DISPOSICÕES GERAIS E TRANSITÓRIAS
 
@@ -245,7 +245,7 @@ b) deliberar sobre assunto de interesse do Fundo e não compreendidos na compet�
 
 **Art. 31** - Aos Deputados que integram a Assembléia Legislativa na primeira Legislatura, será contado em do bro, para efeito de benefícios concedidos nesta Lei, como se con tribuinte houvesse sido, o tempo que exerceu o mandato, devendo ini ciar os descontos após a publicação desta Lei.
 
-**Parágrafo único** - Aos Deputados Consti- tuintes - Servidores Públicos ou que tenham exercido mandato de Ve reador - será permitido a contribuição em dobro, por até (5) cinco anos, para efeito dos benefícios concedidos por esta Lei.
+**Parágrafo único** - Aos Deputados Constituintes - Servidores Públicos ou que tenham exercido mandato de Ve reador - será permitido a contribuição em dobro, por até (5) cinco anos, para efeito dos benefícios concedidos por esta Lei.
 
 **Art. 32** - As despesas decorrentes desta
 

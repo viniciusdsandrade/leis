@@ -27,7 +27,7 @@ TORNA obrigatório aos estabelecimentos públicos e particulares de saúde, a re
 
 **§ 3º** - Sempre que o resultado da impressão plantar e digital não for suficiente para a detectação precoce dos erros inatos do metabolismo Fenilcètonuria (PKU) e Hipotireoidismo (T4), o resultado deverá fazer parte do exame.
 
-**Art. 2º** - A Secretaria de Estado da Saúde através de órgão próprio de licenciamento do alvará de funcionamento dos estabele-cimentos de que trata o artigo 1º desta Lei, exercerá a fiscalização e controle, através de mapa para a execução dos registros especificaDOS.
+**Art. 2º** - A Secretaria de Estado da Saúde através de órgão próprio de licenciamento do alvará de funcionamento dos estabelecimentos de que trata o artigo 1º desta Lei, exercerá a fiscalização e controle, através de mapa para a execução dos registros especificaDOS.
 
 **§ 1º** - A APAE Associação de Pais e Amigos dos Excepcionai exercerá a supervisão sobre a fiscalização e controle de que trata o artigo 1º, podendo, se necessário, adotar convênios e outros instrumentos cabíveis com entidades públicas e particulares, visando suplementar análise do material, mantendo os registros e observações próprias par a execução do Programa de Controle dos Distúrbios Metabólicos.
 
@@ -43,7 +43,7 @@ Parágrafo Único - A Secretaria de Estado da Saúde, através de Resolução do
 
 quando necessário.
 
-**Art. 6º** - A APAE - Associação de Pais e Amigos dos Excepcio-nais, terá representantes obrigatoriamente no Conselho Estadual de Saúde.
+**Art. 6º** - A APAE - Associação de Pais e Amigos dos Excepcionais, terá representantes obrigatoriamente no Conselho Estadual de Saúde.
 
 **Art. 7º** - O custeio do material indispensável à execução do serviço atribuído à APAE - Associação de Pais e Amigos dos Excepcionais será de responsabilidade do estado e repassado, mediante convénio correndo a despesa pelos recursos próprios.
 

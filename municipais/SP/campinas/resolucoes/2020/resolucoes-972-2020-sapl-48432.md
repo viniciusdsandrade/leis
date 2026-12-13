@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADA POR CONTER 
 fonte: "https://sapl.campinas.sp.leg.br/norma/48432"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48432/48432_texto_integral.pdf"
 sha256_fonte: "87eba2634ab6299f5ae3ce20bf3f36dd7bcda21de0b16a9438d2dfcf320da8a2"
-sha256_texto: "3352dc79568522b42455029f6a9056775daf9c0ee4e7cbed1e56a60e0a6066c0"
+sha256_texto: "9fbea04cabd1ce80bc842b9ce6315a0286ba4bf728aef48d0f6f9c1632511361"
 baixado_em: "2026-10-30"
 ---
 
@@ -181,7 +181,7 @@ VI - (REVOGADO)
 
 VII - (REVOGADO)
 
-VIII - elaborar projetos de educação política visando ao exercício da cidadania, inclusive com a edição de periódicos e cartilhas ou publicações com esse fi m, submetendo-os à Diretoria Acadêmica;
+VIII - elaborar projetos de educação política visando ao exercício da cidadania, inclusive com a edição de periódicos e cartilhas ou publicações com esse fim, submetendo-os à Diretoria Acadêmica;
 
 IX - emitir pareceres técnicos quanto às atividades pertinentes à Escola quando solicitados pela Presidência, por outros órgãos administrativos e por comissões da Câmara Municipal de Campinas;
 

@@ -19,6 +19,6 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 596 de 31. de outubro de 1951. Reconhece de utili de núhlica Sanatate do e tanto a folnice o VIcS- Governador do Estado da Paraíba, Faço saber que o Poder Teriel tivo docrota e en canciono a carminto Tei: int. 19 - Picam recorecidor de ptill ala í - 'lico o Isilo doiạielico Dero marado, de Itabaiana e a Asso- ciaçao dos ex-combatentes, secção da Paraíha.
 
-**Art. 29** - Esta lei entrará em vigôr na data de sua publicação, revoçadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 31 de outubro de 1951; 632 da Proclamação da Re- pública. Yanm ts de lima
+**Art. 29** - Esta lei entrará em vigôr na data de sua publicação, revoçadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 31 de outubro de 1951; 632 da Proclamação da República. Yanm ts de lima
 
 Publicada no DIÁRIO OFICIAL de 4 do corrente. SECRETARIA DO GOVERNO, 5-NovembrO-1931

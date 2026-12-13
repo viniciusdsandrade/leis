@@ -21,9 +21,9 @@ LEI N.° 4.464 , de 20 de junho AUTORIZA O FODER EXE CUTIVO A CONTRATAR EMPRÊS-
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a con tratar financiamento com a Caixa Econômica Federal, no montante de 310.000 ORIN'S (trezentos e dez mil Obrigações Reajustaveis do Tesou ro Nacional), destinado à implantação do Quartel do Comando Geral da Folícia do Estado da Paraíba, e à aquisição de equipamentos para re- forço das disponibilidades do setor policial - militar do Estado, va lor ajustável ao cruzeiro, na data da assinatura do contrato.
+**Art. 19** - Fica o Poder Executivo autorizado a con tratar financiamento com a Caixa Econômica Federal, no montante de 310.000 ORIN'S (trezentos e dez mil Obrigações Reajustaveis do Tesou ro Nacional), destinado à implantação do Quartel do Comando Geral da Folícia do Estado da Paraíba, e à aquisição de equipamentos para reforço das disponibilidades do setor policial - militar do Estado, va lor ajustável ao cruzeiro, na data da assinatura do contrato.
 
-**Art. 2º** - As condições de financiamento, no que concerne ao desembolso, prazo do contrato de financiameto, prazo de carência, amortização, taxa de juros e forma de pagamento, serão ne- gociadas entre o Governo do Estado e a Caixa Econômica Federal, aten dido o disposto na legislação que rege a matéria.
+**Art. 2º** - As condições de financiamento, no que concerne ao desembolso, prazo do contrato de financiameto, prazo de carência, amortização, taxa de juros e forma de pagamento, serão negociadas entre o Governo do Estado e a Caixa Econômica Federal, aten dido o disposto na legislação que rege a matéria.
 
 **Art. 3º** - Para a garantia do principal e acessó - rios, fica o Poder Executivo autorizado a utilizar parcelas do Impos to Sobre Circulação de Mercadorias - ICM e/ou do Fundo de Participa-
 
@@ -33,6 +33,6 @@ f1 2. 1983 DE 20 DE junho DE
 
 LEI Nº4.454 ção dos Estados - FPE, durante o prazo do contrato de financia mento de que trata esta Lei.
 
-**Art. 4º** - O Foder Executivo consignara nos or çamentos anual e plurianual do Estado, durante o prazo que vier a ser estabelecido para o financiamento, as dotações ne- cessárias à amortização do principal e acessórios resultantes do cumprimento da presente Lei. , data
+**Art. 4º** - O Foder Executivo consignara nos or çamentos anual e plurianual do Estado, durante o prazo que vier a ser estabelecido para o financiamento, as dotações necessárias à amortização do principal e acessórios resultantes do cumprimento da presente Lei. , data
 
 **Art. 5º** - Esta Lei entrará em vigor na revogadas as disposições em contrário. de sua publicaça DATÁCIO DO GOVERNO DO ESTADO DA PARARA, em João Pessoa,20 de junho de 1983; 95º da Proclamação da Republica. IMITE BRAG WILSON GOVERNADOR Pedro Adelson Guedes dos Santos SECRETARIO DAS FINANÇAS

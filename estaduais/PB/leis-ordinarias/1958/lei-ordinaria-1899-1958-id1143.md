@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: faço sabor que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir pela de cretoria de saúde o Assistêrcia sodial, con vigercia em dois (2) exer cícios, o crcûito especial de € 300.000,00 (trezentos mil cruzeiros) para o cumprimento da lei nº 1.619, de 3 de Dezembro de 1956.
 
-**Art. 2º** - As despesas com o funcionamento do Lactario cria- do nu citada fei, constarão em inciso especial nos futuros Orçamentos
+**Art. 2º** - As despesas com o funcionamento do Lactario criado nu citada fei, constarão em inciso especial nos futuros Orçamentos
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1958, 70º da Proclamação da Republica. ali pere de ano.
+**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de dezembro de 1958, 70º da Proclamação da Republica. ali pere de ano.
 
 PUDE ALO NO LO. ... 19 1m/4/)2 / 1058

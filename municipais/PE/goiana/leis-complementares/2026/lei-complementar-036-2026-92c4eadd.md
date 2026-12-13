@@ -600,7 +600,7 @@ Estivas e Cereais (Atacado)
 R$ 755,88
 Deposito de Bebidas
 R$ 503,92
-Deposito de Inﬂamáveis Explosivos e
+Deposito de Inflamáveis Explosivos e
 R$ 755,88
 Similares
 Deposito Fechados

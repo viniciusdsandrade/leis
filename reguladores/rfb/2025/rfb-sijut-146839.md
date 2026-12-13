@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146839
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146839/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146839"
-sha256_texto: "6791edfb737a6c3c9e22ae29392f78e0c594a3ca0a092bc3307a862e50ea393f"
+sha256_texto: "c588a85e41ae65eaeed6261b89a5a1724e0267a23c7948de4bd225e4868ff65e"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98310, de 26 de setembro de 2025
@@ -64,7 +64,7 @@ B) Consideram-se como reagentes para determinação das características dos sor
 
 C) Consideram-se também reagentes da presente posição o soro antiglobulina humana (soro Coombs) utilizado em certas técnicas de determinação dos grupos sanguíneos. Os soros em bruto e outros produtos semiacabados, que só apresentem as propriedades de reagentes depois de terem recebido tratamento complementar, são classificados na posição correspondente à sua natureza.
 
-D) Os reagentes para determinação das propriedades ALH (antígenos de leucócitos humanos) incluem-se na presente posição; eles devem ser diretamente aplicáveis. Trata- se de soros de origem humana ou animal. Estes reagentes reagem com os linfócitos sanguíneos periféricos da cobaia para a determinação dos antígenos ALH. Os antígenos ALH da cobaia podem ser determinados em função do tipo de reação dos diferentes soros de ensaio. Além dos princípios ativos, os reagentes contêm aditivos para estabilização e
+D) Os reagentes para determinação das propriedades ALH (antígenos de leucócitos humanos) incluem-se na presente posição; eles devem ser diretamente aplicáveis. Trata-se de soros de origem humana ou animal. Estes reagentes reagem com os linfócitos sanguíneos periféricos da cobaia para a determinação dos antígenos ALH. Os antígenos ALH da cobaia podem ser determinados em função do tipo de reação dos diferentes soros de ensaio. Além dos princípios ativos, os reagentes contêm aditivos para estabilização e
 
 conservação. Estes reagentes incluem:
 

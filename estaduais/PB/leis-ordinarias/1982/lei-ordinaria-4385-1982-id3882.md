@@ -21,9 +21,9 @@ LEI N.° 4.385 de 19 82 maio Dispõe sobre a criação do Quadro Ispecial de Div
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: CAPITULO I Disposições Preliminares
 
-**Art. 19** - Fica criado na Superintendência de Comuni- cação Social - SUCOM, órgão de regime especial, subordinado à Secre- taria Dxtraordinária p/Assuntos de Conunicação, o Quadro Especial de Divulgação e Promoção, constituído por funções de natureza especiali zada.
+**Art. 19** - Fica criado na Superintendência de Comunicação Social - SUCOM, órgão de regime especial, subordinado à Secretaria Dxtraordinária p/Assuntos de Conunicação, o Quadro Especial de Divulgação e Promoção, constituído por funções de natureza especiali zada.
 
-Parágrafo Único - Compreende-se por função de nature ra especializada a que corresponde ao desempenho de atividade técni- ca na área de divulgação e promoção.
+Parágrafo Único - Compreende-se por função de nature ra especializada a que corresponde ao desempenho de atividade técnica na área de divulgação e promoção.
 
 **Art. 20** - O regine jurídico dos servidores que inte- grazão este Quadro é o da Consolidação das Leis do Trabalho - CIT.
 
@@ -35,7 +35,7 @@ DEALEADO NO D. OFICIAL Em 151 onaia / 1882 DESTA DATA Lelkia
 
 2. ESTADO DA PARAIBA
 
-**Art. 49** - Integrarão o Quadro Especial de Divul gação e Promoção os servidores cujo ingresso satisfaça os crité- rios estabelecidos nesta Lei.
+**Art. 49** - Integrarão o Quadro Especial de Divul gação e Promoção os servidores cujo ingresso satisfaça os critérios estabelecidos nesta Lei.
 
 **Art. 52** - O Quadro Especial de Divulgação e Fro- noção é constituído das seguintes funções:
 
@@ -79,7 +79,7 @@ III - acesso
 
 3• ESTADO DA PARAIBA
 
-**Art. 22** - A admissão a que se refere o inciso II, do art. 72, dependerá da existência de vaga e far-se-á no nívol inicial da respectiva função, por contrato de trabalho, mediante proposta do Secretário de Comunicação Social justificando a ne- cessidade da referida contratação. Art. Qº - O acesso a que se refere o inciso III, do artigo 79, é a passagen do servidor para una função naia ele- vada dentro do quadro e far-se-á na forma e condições que dispu- ser Decreto do Poder Executivo.
+**Art. 22** - A admissão a que se refere o inciso II, do art. 72, dependerá da existência de vaga e far-se-á no nívol inicial da respectiva função, por contrato de trabalho, mediante proposta do Secretário de Comunicação Social justificando a necessidade da referida contratação. Art. Qº - O acesso a que se refere o inciso III, do artigo 79, é a passagen do servidor para una função naia elevada dentro do quadro e far-se-á na forma e condições que dispuser Decreto do Poder Executivo.
 
 #### CAPÍTULO III Disposições Finais e Transitórias
 
@@ -89,7 +89,7 @@ a) progressão funcional, a ser definida en Decre to do Poder Executivo;
 
 b) direito ao gozo de férias adquiridas anterior mente ao ingresso no Quadro;
 
-c) contagen en dobro, para efeito de aposentado- ria, das licenças-prêmio adquiridas e não cozadas;
+c) contagen en dobro, para efeito de aposentadoria, das licenças-prêmio adquiridas e não cozadas;
 
 d) estabilidade, desde que já a tenham adquirido;
 

@@ -10,7 +10,7 @@ origem_data: "data literal de promulgação no fólio 106 do PDF oficial: Aracaj
 versao_texto: "compilação oficial disponível no portal da Câmara, sem rótulo global de data de edição; inclui notas até a Emenda 73/2026, sem certificar que todas as alterações até essa data estejam incorporadas; redações tachadas preservadas com rótulos contextuais"
 fonte: "https://www.aracaju.se.leg.br/institucional/legislacao/LeiOrgnicaAtualizada.pdf"
 sha256_fonte: "5126f91b91aa3d4d680d8282b2d4f51ebaf6a6abe11dfac79c9b3ba80e0dbc1e"
-sha256_texto: "a10a173fc24d23b3868c56bf7ce5de543a4d4457fa3a06c267b99700b5acec8f"
+sha256_texto: "f4420ee2d01ce12663936d397cf391bce5e7189a18bdc4f95b0373896c765045"
 capturado_em_fonte: "2026-10-20T22:27:49.154287"
 fuso_dia_captura: "não informado no timestamp original; dia literal preservado"
 baixado_em: "2026-10-20"
@@ -215,7 +215,7 @@ origem, raça, sexo, cor, idade, classe social, orientação sexual, deficiênci
 mental ou sensorial, convicção político-ideológica, crença em manifestação religiosa
 e quaisquer outras formas de discriminação, sendo os infratores passíveis de punição
 por lei.
-        Modificado pela Emenda à Lei Orgânica nº 41/2005.
+       • Modificado pela Emenda à Lei Orgânica nº 41/2005.
 
        Art. 3º Todo poder do Município emana do povo que o exerce diretamente ou
 por meio de seus representantes eleitos.
@@ -269,7 +269,7 @@ de publicidade, obras, veículos oficiais, nas publicações oficiais e em toda 
 atividade administrativa.
        Parágrafo único. O uso do slogan da gestão é permitido, desde que associado
 e simétrico ao Brasão Oficial.
-        Inserido pela Emenda à Lei Orgânica nº 59/2017.
+       • Inserido pela Emenda à Lei Orgânica nº 59/2017.
 
                              TÍTULO II
          DOS DIREITOS E GARANTIAS INDIVIDUAIS E COLETIVAS
@@ -293,7 +293,7 @@ Constituições Federal, Estadual e desta Lei Orgânica, o direito à educação
 ao trabalho, ao lazer, à segurança, à previdência social, à proteção à maternidade, à
 assistência aos desamparados, ao transporte, à habitação, ao meio ambiente
 equilibrado e ao acesso universalizado à internet.
-        Modificado pela Emenda à Lei Orgânica nº 62/2019.
+       • Modificado pela Emenda à Lei Orgânica nº 62/2019.
 
 
 
@@ -381,7 +381,7 @@ qualquer dos Poderes delegar atribuições de seus membros aos integrantes do ou
                                                                                     9
 
 
-         Inserido pela Emenda à Lei Orgânica nº 61/2018.
+      •   Inserido pela Emenda à Lei Orgânica nº 61/2018.
 
                                    Seção II
                           Da Competência do Município
@@ -829,7 +829,7 @@ contratar com o Município, subsistindo a proibição ate seis meses após finda
 respectivas funções.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Revogado pela Emenda à Lei Orgânica nº 37/2001.
+       • Revogado pela Emenda à Lei Orgânica nº 37/2001.
 
       
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 19, grupo 2⟧
@@ -859,7 +859,7 @@ trata o caput deste artigo não atingirá as atividades fim com funções que ex
 curso de nível superior, nível técnico e de 2º grau. No cumprimento previsto neste
 dispositivo, ficam vedadas quaisquer demissões no âmbito da Administração
 Municipal Direta ou Indireta de servidores celetistas e estatutários.
-        Modificado pela Emenda à Lei Orgânica nº 31/1997.
+       • Modificado pela Emenda à Lei Orgânica nº 31/1997.
 
        Art. 49. O Município poderá ser dividido em regiões administrativa, mediante
 lei.
@@ -889,7 +889,7 @@ artigo, responsabilizando o administrador pelo prejuízo que causar ao municípi
 sem prejuízo de outras sanções legais.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Incluído pela Emenda à Lei Orgânica nº 28/1996.
+       • Incluído pela Emenda à Lei Orgânica nº 28/1996.
 
        Art. 49-A. É vedado à Administração Municipal direta e indireta no último
 ano de mandato:
@@ -905,7 +905,7 @@ entrem em vigor após o exercício financeiro anual, ressalvando o previsto no a
        Parágrafo único. Serão nulos os atos praticados em desacordo com o presente
 artigo, responsabilizado o administrador pelo dano que causar ao Município sem
 prejuízo de outras sanções legais.
-        Modificado pela Emenda à Lei Orgânica nº 29/1996.
+       • Modificado pela Emenda à Lei Orgânica nº 29/1996.
 
        Art. 50. O Município poderá criar distritos mediante lei.
        Parágrafo único. A Câmara Municipal regulamentará, observado o disposto
@@ -926,7 +926,7 @@ como o prazo dos respectivos mandatos.
 constituirá serviço público relevante.
        § 4º. Excetua-se ao disposto no parágrafo anterior os conselhos colegiados que
 deliberem em nível de recursos administrativos em grau de 2ª instância.
-        Inserido pela Emenda à Lei Orgânica nº 6/1991.
+       • Inserido pela Emenda à Lei Orgânica nº 6/1991.
 
       Art. 52. O Conselho Municipal Popular é órgão de consulta e assessoramento
 do Prefeito, e dele participam:
@@ -1088,7 +1088,7 @@ antecedem as eleições para qualquer nível de Governo.
 
 
       § 3º As consultas serão regulamentadas no âmbito de cada Poder.
-       Modificado pela Emenda à Lei Orgânica nº 15/1994.
+      • Modificado pela Emenda à Lei Orgânica nº 15/1994.
 
       Art. 64. O Prefeito Municipal proclamará o resultado da consulta popular, que
 será considerada como decisão sobre a questão proposta, devendo o governo
@@ -1103,7 +1103,7 @@ mais de dois anos de vínculo empregatício.
 fizerem em conformidade com a determinação nele contida, serão nulas de pleno
 direito, obrigando seu autor a promover o ressarcimento dos cofres públicos com os
 gastos decorrentes da investidura ilegal.
-        Inserido pela Emenda à Lei Orgânica nº 16/1994.
+       • Inserido pela Emenda à Lei Orgânica nº 16/1994.
 
                                     Seção VI
                         Dos Servidores Públicos Municipais
@@ -1124,7 +1124,7 @@ servidores municipais da administração direta isonomia de vencimentos para car
 de atribuições iguais ou assemelhadas do mesmo Poder ou entre servidores de outros
 poderes, ressalvadas as vantagens de caráter individual e as relativas à natureza ou
 ao local de trabalho.
-        Modificado pela Emenda à Lei Orgânica nº 3/1991.
+       • Modificado pela Emenda à Lei Orgânica nº 3/1991.
        § 2º O Estatuto do Magistério deve assegurar aos seus membros plano de
 carreira, piso salarial, participação na formulação da política de educação e
 participação na elaboração de leis complementares que digam respeito à categoria,
@@ -1203,7 +1203,7 @@ intercalados;
 dos valores pagos à época de aposentadoria, pertinentes aos cargos em comissão ou
 função gratificada mais elevada exercido pelo servidor, considerando-se para efeito
 de cálculo cinco anos de exercício.
-        Modificados pela Emenda à Lei Orgânica nº 4/1991.
+       • Modificados pela Emenda à Lei Orgânica nº 4/1991.
 
       Art. 72. Ao servidor público é assegurada remuneração de serviço
 extraordinário superior, no mínimo em cinquenta por cento à do normal.
@@ -1233,7 +1233,7 @@ responsabilidade e/ou obrigações.
 caput deste artigo deverão seguir as normas estabelecidas pelo Conselho Monetário
 Nacional, bem como as regras previstas na Lei Nacional nº 9.717, de 27 de novembro
 de 1998.
-        Acrescido pela Emenda à Lei Orgânica nº 50 /2012.
+       • Acrescido pela Emenda à Lei Orgânica nº 50 /2012.
 
       Art. 74. O quadro de pessoal do município, na administração direta e indireta,
 obedecerá à proporção limite de ter um servidor para cada cinquenta habitantes.
@@ -1288,7 +1288,7 @@ a percepção de remuneração ou subsídio, incluídas as vantagens pessoais ou
 
 de qualquer natureza, acima do limite de que trata o §12, art. 37, da Constituição
 Federal.
-       Acrescido pela Emenda à Lei Orgânica nº 68/2022.
+      • Acrescido pela Emenda à Lei Orgânica nº 68/2022.
 
                               CAPÍTULO II
                       DA ORGANIZAÇÃO DOS PODERES
@@ -1310,7 +1310,7 @@ inciso IV da Constituição Federal, assim como ao que dispõe o artigo 13 incis
 da Constituição Estadual
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 .
-        Modificado pela Emenda à Lei Orgânica nº 44/2008.
+       • Modificado pela Emenda à Lei Orgânica nº 44/2008.
        
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 29, grupo 2⟧
 § 1º O número de Vereadores do Município de Aracaju será 24, conforme a
@@ -1318,11 +1318,11 @@ Emenda Constitucional nº 58, de 23 de setembro de 2009, que alterou o inciso IV
 artigo 29.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Modificado pela Emenda à Lei Orgânica nº 48/2011.
+       • Modificado pela Emenda à Lei Orgânica nº 48/2011.
        § 1º O número de Vereadores do Município de Aracaju será 26, conforme a
        Emenda Constitucional nº 58, de 23 de setembro de 2009, que alterou o inciso
        IV do artigo 29.
-        Modificado pela Emenda à Lei Orgânica nº 71/2023.
+       • Modificado pela Emenda à Lei Orgânica nº 71/2023.
        § 2º Cada legislatura terá a duração de quatro anos.
 
        Art. 81. É assegurada ao Poder Legislativo Municipal plena autonomia
@@ -1354,7 +1354,7 @@ membros da Câmara, elegerão os componentes da Mesa Diretora.
 havendo maioria absoluta dos membros da Câmara, os Vereadores reunir-se-ão sob
 a presidência do mais votado no último pleito eleitoral para eleger os componentes
 da Mesa Diretora.
-        Modificado pela Emenda à Lei Orgânica nº 51/2012.
+       • Modificado pela Emenda à Lei Orgânica nº 51/2012.
 
        
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 30, grupo 2⟧
@@ -1368,7 +1368,7 @@ permanecerá na presidência e convocará sessões diárias, até que seja eleit
 Diretora.
        § 2º Caso haja dois os mais Vereadores eleitos com o mesmo número de votos
 no último pleito eleitoral, assumirá a presidência o mais velho entre os empatados.
-        Modificados pela Emenda à Lei Orgânica nº 60/2017.
+       • Modificados pela Emenda à Lei Orgânica nº 60/2017.
 
        
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 30, grupo 3⟧
@@ -1393,7 +1393,7 @@ legislatura, observadas as demais disposições desta Lei Orgânica e o que a re
 estabelecer o Regimento Interno da Câmara Municipal.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Modificado pela Emenda à Lei Orgânica nº 56/2013.
+       • Modificado pela Emenda à Lei Orgânica nº 56/2013.
 
       
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 30, grupo 6⟧
@@ -1403,7 +1403,7 @@ disposições desta Lei Orgânica e o que a respeito estabelecer o Regimento Int
 Câmara Municipal.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-       Modificado pela Emenda à Lei Orgânica nº 61/2018.
+      • Modificado pela Emenda à Lei Orgânica nº 61/2018.
 
 
 
@@ -1415,7 +1415,7 @@ Câmara Municipal.
 Especial, até o dia 31 de dezembro do segundo ano da legislatura, observadas as
 demais disposições desta Lei Orgânica e o que a respeito estabelecer o Regimento
 Interno da Câmara Municipal.
-       Modificado pela Emenda à Lei Orgânica nº 66/2021.
+      • Modificado pela Emenda à Lei Orgânica nº 66/2021.
 
        
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 31, grupo 1⟧
@@ -1425,7 +1425,7 @@ mínima de vinte e quatro horas do início do pleito.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
        § 1º. A votação será pelo escrutínio aberto através do painel eletrônico.
-        Modificado pela Emenda à Lei Orgânica nº 55/2013.
+       • Modificado pela Emenda à Lei Orgânica nº 55/2013.
        
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 31, grupo 2⟧
 § 2º. Caberá à Mesa Diretora a coordenação e direção dos trabalhos durante a
@@ -1434,12 +1434,12 @@ realização da eleição, inclusive indicando os escrutinadores.
 posse no dia 1º de janeiro do ano subsequente ao da eleição.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Modificado pela Emenda à Lei Orgânica nº 40/2002.
+       • Modificado pela Emenda à Lei Orgânica nº 40/2002.
        § 2º. Caberá à Mesa Diretora a coordenação e direção dos trabalhos durante a
 realização da eleição.
        § 3º. A Mesa Diretora eleita para o segundo biênio da legislatura tomará
 posse, em sessão especial, no primeiro dia útil do terceiro ano da mesma legislatura.
-        Modificados pela Emenda à Lei Orgânica nº 56/2013.
+       • Modificados pela Emenda à Lei Orgânica nº 56/2013.
 
         Art. 85. Em caso de empate, concorrerão, num segundo escrutínio, os
 candidatos empatados, assumindo o mais idoso, caso persista o empate.
@@ -1458,7 +1458,7 @@ no desempenho de suas funções legislativas
 
       Art. 86. O mandato da Mesa Diretora será de dois anos, permitida a reeleição
 de qualquer de seus membros para o mesmo cargo.
-       Modificado pela Emenda à Lei Orgânica nº 34/1998.
+      • Modificado pela Emenda à Lei Orgânica nº 34/1998.
 
        Art. 87. Caberá ao Regimento Interno definir a competência da Mesa Diretora
 e da Presidência da Câmara.
@@ -1476,7 +1476,7 @@ de Aracaju, de 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro
        Art. 88. A Câmara Municipal de Aracaju reunir-se-á, anualmente, em sua sede,
 na Cidade de Aracaju, de 2 de fevereiro a 17 de julho e de 1º de agosto a 22 de
 dezembro.
-        Modificado pela Emenda à Lei Orgânica nº 64/2020.
+       • Modificado pela Emenda à Lei Orgânica nº 64/2020.
        § 1º A fixação do número e dos dias para a realização das reuniões ordinárias
 será regulada por disposição do Regimento Interno, não podendo o número ser
 inferior a doze reuniões normais.
@@ -1529,7 +1529,7 @@ g) denominação de ruas, vias e logradouros
 pontes, elevados, viadutos, bairros, postos de saúde, Cras, creches, mercados
 municipais, terminais de integração, ginásios municipais, escolas municipais e
 demais logradouros públicos;
-       Modificado pela Emenda à Lei Orgânica nº 57/2015.
+      • Modificado pela Emenda à Lei Orgânica nº 57/2015.
       h) desafetação de bens públicos.
       II – autorizar:
       a) concessão de auxílio e subvenção;
@@ -1604,7 +1604,7 @@ dirigente de autarquia, empresa ou fundação do município;
        XXVI – criar o Diário Oficial do Poder Legislativo Municipal;
        XXVII – publicar seus atos oficiais através do Diário Oficial do Município ou
 no Diário Oficial do Poder Legislativo Municipal.
-        Inseridos pela Emenda à Lei Orgânica nº 53/2012.
+       • Inseridos pela Emenda à Lei Orgânica nº 53/2012.
        § 1º Compete privativamente ao Presidente da Mesa Diretora:
        I – exercer todas as atribuições administrativas e diretivas do Poder
 Legislativo Municipal;
@@ -1660,7 +1660,7 @@ Diretora, o Ato de aprovação do balancete mensal e a prestação de contas anu
 assunto em discussão;
        V- auxiliar o Primeiro Secretário na verificação da votação nominal e nas
 eleições.
-        Inseridos pela Emenda à Lei Orgânica nº 46/2010.
+       • Inseridos pela Emenda à Lei Orgânica nº 46/2010.
 
                                                                                   35
 
@@ -1687,7 +1687,7 @@ acesso às informações que justifiquem o pedido.
 apreciada pelo Plenário da Câmara Municipal, em escrutínio aberto em dois turnos,
 e decidida pelos votos da maioria dos seus membros, garantindo-se amplo acesso à
 informação que justifiquem o pedido e a ampla defesa.
-        Modificado pela Emenda à Lei Orgânica nº 55/2013.
+       • Modificado pela Emenda à Lei Orgânica nº 55/2013.
 
       Art. 94. A remuneração dos Vereadores será fixada para a legislatura
 subsequente, não podendo ser superior à do Prefeito e nunca inferior à do Secretário
@@ -1707,11 +1707,11 @@ inobservância dos limites estabelecidos na Emenda nº 1, de 31/03/1992 da
 Constituição Federal, será deduzido o valor excedente, que será reincorporado,
 sempre que for ampliada a remuneração do paradigma, obedecido o teto fixado pela
 Constituição.
-       Modificado pela Emenda à Lei Orgânica nº 13/1993.
+      • Modificado pela Emenda à Lei Orgânica nº 13/1993.
       § 3º A remuneração dos Vereadores corresponderá a, no máximo, setenta e
 cinco por cento daquela estabelecida, em espécie, a qualquer título, para os
 Deputados Estaduais.
-       Inserido pela Emenda à Lei Orgânica nº 20/1994.
+      • Inserido pela Emenda à Lei Orgânica nº 20/1994.
       § 4º Os índices aplicados no reajuste do funcionalismo municipal, e que
 servem para o limite de que trata o artigo 13, inciso VI, letra “c” da Constituição do
 
@@ -1720,7 +1720,7 @@ servem para o limite de que trata o artigo 13, inciso VI, letra “c” da Const
 
 Estado, serão computados desde o momento em que a Resolução que fixar a dita
 remuneração for aprovada.
-        Inserido pela Emenda à Lei Orgânica nº 23/1995.
+       • Inserido pela Emenda à Lei Orgânica nº 23/1995.
        § 5º Os Vereadores serão remunerados exclusivamente por subsídio fixado em
 parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono,
 prêmio, verba de representação ou outra espécie remuneratória, obedecido, em
@@ -1733,7 +1733,7 @@ parcela do subsídio, obedecidos aos preceitos constitucionais do artigo 29-A da
 Constituição da República Federativa do Brasil.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Inseridos pela Emenda à Lei Orgânica nº 52/2012.
+       • Inseridos pela Emenda à Lei Orgânica nº 52/2012.
        § 6º Os agentes políticos de que trata este artigo receberão décima terceira
 parcela do subsídio bem como parcela referente ao terço de férias, limitada a uma
 por ano, escolhida dentre os períodos de recesso legislativo compreendido entre os
@@ -1741,7 +1741,7 @@ dias 16 de dezembro e 15 de fevereiro ou 30 de junho e 1º de agosto.
        § 7º Para a aplicação do disposto no parágrafo anterior, a Câmara Municipal
 deverá obedecer aos preceitos estabelecidos no art. 29 da Constituição Federal bem
 como ao disposto na Lei Complementar Federal n° 101/2000.
-        Modificados pela Emenda à Lei Orgânica nº 63/2019.
+       • Modificados pela Emenda à Lei Orgânica nº 63/2019.
 
        Art. 95. O Vereador poderá licenciar-se:
        I – por motivo de doença ou para tratar, sem remuneração, de interesse
@@ -1798,7 +1798,7 @@ Municipal, assegurada ampla defesa
 decidida pela Câmara de Vereadores, por maioria absoluta, mediante representação
 da respectiva Mesa ou de partido político representado na Câmara Municipal,
 assegurada ampla defesa.
-        Modificado pela Emenda à Lei Orgânica nº 43/2007.
+       • Modificado pela Emenda à Lei Orgânica nº 43/2007.
        § 2º Nos casos previstos nos incisos III, V e VI, a perda será declarada pela
 Mesa da Casa, de Ofício ou mediante provocação de qualquer de seus membros ou
 de partido político representado na Câmara Municipal, assegurada ampla defesa.
@@ -1830,11 +1830,11 @@ Pública, Federal, Estadual ou Municipal, Procurador de Justiça e Procurador Ge
 do Estado ou do Município.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Modificado pela Emenda à Lei Orgânica nº 19/1994.
+       • Modificado pela Emenda à Lei Orgânica nº 19/1994.
        I – investido no cargo de Ministro de Estado, Secretário de Estado, ou
 Secretário do Município, assim como em cargos legalmente equiparados, ou, ainda,
 Prefeito na hipótese prevista no artigo 114 desta Lei Orgânica.
-        Modificado pela Emenda à Lei Orgânica nº 56/2013.
+       • Modificado pela Emenda à Lei Orgânica nº 56/2013.
        II – licenciado pela Câmara Municipal de acordo com o artigo 95 desta Lei.
        Parágrafo único. O suplente será convocado imediatamente, nos casos de
 vaga, de investidura no inciso I deste artigo, ou licença superior a cento e vinte dias.
@@ -1895,8 +1895,8 @@ por, no mínimo, cinco por cento do eleitorado do Município;
 IV – da Mesa Diretora
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 .
-        Inserido pela Emenda à Lei Orgânica nº 53/2012.
-        Revogado pela Emenda à Lei Orgânica nº 56/2013.
+       • Inserido pela Emenda à Lei Orgânica nº 53/2012.
+       • Revogado pela Emenda à Lei Orgânica nº 56/2013.
        § 1º A Lei Orgânica não poderá ser emendada na vigência de intervenção
 federal ou estadual, estado de sítio ou estado de defesa.
        
@@ -1906,11 +1906,11 @@ federal ou estadual, estado de sítio ou estado de defesa.
 mínimo de dez dias, vedada a tramitação em regime de urgência.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Modificado pela Emenda à Lei Orgânica nº 51/2012.
+       • Modificado pela Emenda à Lei Orgânica nº 51/2012.
        § 2º A proposta será discutida e votada em dois turnos, com interstício
 mínimo de dez dias, sendo aprovada por, pelo menos, dois terços dos membros da
 Câmara Municipal.
-        Modificada pela Emenda à Lei Orgânica nº 56/2013.
+       • Modificada pela Emenda à Lei Orgânica nº 56/2013.
        § 3º A emenda à Lei Orgânica será promulgada pela Mesa Diretora da Câmara
 Municipal, com respectivo número de ordem.
 
@@ -1967,7 +1967,7 @@ projetos de leis complementares
 .
        § 2º O prazo referido no § 1º deste artigo não corre durante os períodos de
 recesso da Câmara Municipal.
-        Modificado pela Emenda à Lei Orgânica nº 56/2013.
+       • Modificado pela Emenda à Lei Orgânica nº 56/2013.
 
        Art. 109. Depois de concluída a votação, a Câmara Municipal enviará o projeto
 ao Prefeito o qual, aquiescendo, sancioná-lo-á.
@@ -1991,14 +1991,14 @@ escrutínio secreto.
 
        § 4º O veto será apreciado dentro de trinta dias, a contar do seu recebimento,
 só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores.
-        Modificado pela Emenda à Lei Orgânica nº 43/2007.
+       • Modificado pela Emenda à Lei Orgânica nº 43/2007.
        § 5º Se o veto não for mantido, o projeto será enviado ao Prefeito para
 promulgação.
        § 6º Se a lei não for promulgada dentro de quarenta e oito horas pelo Prefeito,
 no caso dos § 3º e § 5º, o Presidente da Câmara de Vereadores promulgá-la-á.
        § 7º Durante o recesso parlamentar, não correm os prazos estabelecidos para
 a Câmara Municipal por esta Lei Orgânica.
-        Inserido pela Emenda à Lei Orgânica nº 14/1993.
+       • Inserido pela Emenda à Lei Orgânica nº 14/1993.
 
        Art. 110. As leis delegadas serão elaboradas pelo Prefeito, que deverá solicitar
 a delegação à Câmara Municipal.
@@ -2037,7 +2037,7 @@ as regras do artigo 77 da Constituição Federal, se for o caso.
        Art. 112. O Prefeito e o Vice-Prefeito serão eleitos, simultaneamente, dentre
 brasileiros, no exercício de seus direitos políticos, por eleição direta, em sufrágio
 universal secreto.
-        Modificado pela Emenda à Lei Orgânica nº 61/2018.
+       • Modificado pela Emenda à Lei Orgânica nº 61/2018.
        
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 43, grupo 2⟧
 Parágrafo único. O mandato será de quatro anos, sendo vedada a reeleição
@@ -2046,7 +2046,7 @@ para o período subsequente, de acordo com o artigo 14 § 5º da Constituição 
 .
        Parágrafo único. O mandato será de quatro anos, permitida a reeleição para o
 período subsequente, de acordo com o §5º do artigo 14 da Constituição Federal.
-        Modificado pela Emenda à Lei Orgânica nº 51/2012.
+       • Modificado pela Emenda à Lei Orgânica nº 51/2012.
 
       
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 43, grupo 3⟧
@@ -2057,7 +2057,7 @@ do ano subsequente ao da eleição
 
        Art. 113. A posse do Prefeito e do Vice-Prefeito dar-se-á em 1º de janeiro, às 17
 horas, do ano subsequente ao pleito eleitoral.
-        Modificado pela Emenda à Lei Orgânica nº 51/2012.
+       • Modificado pela Emenda à Lei Orgânica nº 51/2012.
        Parágrafo único. Se, após dez dias da data fixada para a posse, o Prefeito ou
 Vice-Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será
 declarado vago.
@@ -2101,7 +2101,7 @@ verba de representação quando:
        I – impossibilitado do exercício do cargo por motivo de doença devidamente
 comprovada;
        II – a serviço ou em missão de representação do município.
-        Inseridos pela Emenda à Lei Orgânica nº 9/1992.
+       • Inseridos pela Emenda à Lei Orgânica nº 9/1992.
 
        Art. 117. O Prefeito e o Vice-Prefeito, sob pena de perda do cargo, não poderão
 assumir outro cargo ou função na administração direta, indireta ou fundacional, à
@@ -2114,7 +2114,7 @@ optar pela remuneração de um dos cargos.
 previstas em lei, for investido nas funções do cargo de Prefeito do Município,
 interromperá, enquanto durar a investidura na Chefia do Executivo, o exercício da
 função comissionada.
-        Inseridos pela Emenda à Lei Orgânica nº 11/1993.
+       • Inseridos pela Emenda à Lei Orgânica nº 11/1993.
 
        Art. 118. O Prefeito não poderá:
        I – desde a expedição do diploma:
@@ -2149,7 +2149,7 @@ Municipal em cada legislatura, para a subsequente, em parcela única, garantido 
 décima terceira parcela, vedado o acréscimo de qualquer gratificação, adicional,
 abono, prêmio, verba de representação ou outra espécie remuneratória, observado o
 que dispõe a Constituição Estadual e a Constituição Federal.
-        Modificado pela Emenda à Lei Orgânica nº 52/2012.
+       • Modificado pela Emenda à Lei Orgânica nº 52/2012.
        § 1º O Vice-Prefeito terá remuneração nunca superior a dois terços da do
 Prefeito.
        § 2º O reajuste da remuneração do Prefeito e do Vice-Prefeito será efetuado na
@@ -2305,7 +2305,7 @@ observado o disposto em lei.
       Art. 128-B. Os Procuradores exercerão a representação judicial e a
 Consultoria Jurídica do Município, organizados em carreira na qual o ingresso se
 fará mediante concurso público de provas e títulos.
-       Inseridos pela Emenda à Lei Orgânica nº 30/1997.
+      • Inseridos pela Emenda à Lei Orgânica nº 30/1997.
 
                                      Seção III
                            Da Fiscalização e do Controle
@@ -2484,16 +2484,16 @@ percebam remuneração inferior a três salários mínimos;
        b) os funcionários públicos municipais que só possuam um imóvel;
        c) os expedicionários que integram a Força Expedicionária Brasileira (FEB);
        d) templos de qualquer culto;
-        Inserida pela Emenda à Lei Orgânica nº 25/1996.
+       • Inserida pela Emenda à Lei Orgânica nº 25/1996.
        e) os proprietários de imóveis atingidos por enchentes, que tiveram
 necessidade de desocupar as respectivas edificações, temporária ou definitivamente,
 em áreas de risco a serem definidas pelos órgãos competentes da Prefeitura e
 ouvindo-se as Associações de Moradores das áreas atingidas, limitada a isenção do
 ano fiscal do exercício ou no subsequente quando o IPTU já tiver sido pago;
-        Inserida pela Emenda à Lei Orgânica nº 26/1996.
+       • Inserida pela Emenda à Lei Orgânica nº 26/1996.
        f) os aposentados, proprietários de um único imóvel e cuja área construída
 tenha, no máximo, cem metros quadrados.
-        Inserida pela Emenda à Lei Orgânica nº 27/1996.
+       • Inserida pela Emenda à Lei Orgânica nº 27/1996.
 
       
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 52, grupo 1⟧
@@ -2520,14 +2520,14 @@ total ou parcialmente, dos impostos incidentes sobre os respectivos imóveis
 urbanos.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-       Modificado pela Emenda à Lei Orgânica nº 5/1991.
+      • Modificado pela Emenda à Lei Orgânica nº 5/1991.
 
       Art. 150. Os trabalhadores de baixa renda ou proprietários de única moradia,
 com padrão mínimo de construção, através de critérios definidos em lei, são isentos
 totalmente dos impostos incidentes sobre os respectivos imóveis urbanos.
       Parágrafo único. Não será cobrada nenhuma taxa de qualquer natureza sobre
 o imóvel alcançado pela isenção prevista no caput deste artigo.
-       Modificado pela Emenda à Lei Orgânica nº 12/1993.
+      • Modificado pela Emenda à Lei Orgânica nº 12/1993.
 
       Art. 151. Através de lei, o Município pode estabelecer isenções de impostos
 para empresas privadas que contribuem para a manutenção de creches municipais.
@@ -2595,11 +2595,11 @@ sessão legislativa.
 encaminhado ao Poder Legislativo Municipal até o dia 20 de novembro de cada
 sessão legislativa para a devida aprovação e devolvido para sanção até o
 encerramento da sessão legislativa.
-        Inseridos pela Emenda à Lei Orgânica nº 32/1998.
+       • Inseridos pela Emenda à Lei Orgânica nº 32/1998.
        § 4º A Sessão Legislativa Ordinária não será interrompida enquanto não
 forem aprovados o projeto de lei de diretrizes orçamentárias e o projeto de lei
 orçamentária.
-        Inserido pela Emenda à Lei Orgânica nº 56/2013.
+       • Inserido pela Emenda à Lei Orgânica nº 56/2013.
 
       Art. 159. O projeto de lei orçamentária será acompanhado de demonstrativos
 regionalizados, contendo receita e despesa, inclusive com detalhamento das receitas
@@ -2628,7 +2628,7 @@ proibições, a autorização para a abertura, desde que configurado o limite de
 suplementares e contratação de operações financeiras por antecipação de receita, até
 o limite constitucional, e será obrigatoriamente acompanhada do quadro de
 detalhamento de despesas, conforme a Lei Federal n° 4.320, de 17 de março de 1964.
-        Modificado pela Emenda à Lei Orgânica nº 61/2018.
+       • Modificado pela Emenda à Lei Orgânica nº 61/2018.
 
        Art. 160. Cabe à lei complementar:
        a) dispor sobre o exercício financeiro, a vigência, os prazos, a elaboração e a
@@ -2725,8 +2725,8 @@ impositivo somente podem ocorrer por manifestação expressa do autor, se ainda
 
 detentor do mandato de Vereador, ou, em não sendo, por deliberação do Plenário da
 Câmara Municipal.
-       Acrescido pela Emenda à Lei Orgânica nº 69/2022.
-       Modificado pela Emenda à Lei Orgânica nº 70/2023.
+      • Acrescido pela Emenda à Lei Orgânica nº 69/2022.
+      • Modificado pela Emenda à Lei Orgânica nº 70/2023.
 
        Art. 163. O Prefeito Municipal poderá enviar mensagem à Câmara Municipal
 para propor modificações nos projetos a que se refere o artigo anterior, enquanto não
@@ -2792,7 +2792,7 @@ Executivo.
 Orçamentária ficarem sem despesas orçamentárias correspondentes, poderão ser
 utilizados para o pagamento de pessoal e transferência do duodécimo da Câmara,
 mediante créditos especiais, com prévia autorização legislativa.
-        Modificado pela Emenda à Lei Orgânica nº 22/1995.
+       • Modificado pela Emenda à Lei Orgânica nº 22/1995.
 
       Art. 170. O Executivo deverá enviar, até o último dia do mês subsequente, o
 balancete do mês anterior, para o acompanhante, pela Câmara, da execução
@@ -2803,7 +2803,7 @@ compreendidos os créditos suplementares e especiais, destinadas ao Poder
 Legislativo, ser-lhes-ão entregues até o dia 20 de cada mês.
        Parágrafo único. O não cumprimento do disposto neste artigo importará em
 infração político-administrativa grave e crime de responsabilidade.
-        Inserido pela Emenda à Lei Orgânica nº 10/1992.
+       • Inserido pela Emenda à Lei Orgânica nº 10/1992.
 
                          TÍTULO IV
       DA ORDEM ECONÔMICA E DO DESENVOLVIMENTO URBANO
@@ -3168,7 +3168,7 @@ fica vinculado ao coeficiente único de aproveitamento.
 .
       § 1º O coeficiente único de aproveitamento no Município de Aracaju é igual a
 3.
-        Modificado pela Emenda à Lei Orgânica nº 36/2000.
+       • Modificado pela Emenda à Lei Orgânica nº 36/2000.
        § 2º Objetivando o adensamento de determinadas áreas, o Plano Diretor de
 Desenvolvimento Urbano pode determinar que seja excedido o coeficiente de
 aproveitamento único, fixado no parágrafo 1º deste artigo.
@@ -3199,7 +3199,7 @@ primitivo, haverá criação de solo.
        Parágrafo único. Excluem-se do cômputo da área prevista no caput deste
 artigo as áreas destinadas a garagens e outras que venham a ser regulamentadas no
 Plano Diretor de Desenvolvimento Urbano.
-        Modificado pela Emenda à Lei Orgânica nº 36/2000.
+       • Modificado pela Emenda à Lei Orgânica nº 36/2000.
 
        Art. 198. O direito de construir pode ser transferido para outro imóvel e/ou
 transacionado com terceiros, mediante autorização do Município, desde que
@@ -3260,7 +3260,7 @@ lançamento fiscal por metro quadrado do terreno objeto da construção;
        III – para o coeficiente maior do que 6 – 25% do valor de lançamento fiscal,
 por metro quadrado do terreno objeto da construção.
        IV – suprimido.
-        Modificado pela Emenda à Lei Orgânica nº 36/2000.
+       • Modificado pela Emenda à Lei Orgânica nº 36/2000.
        § 1º O valor total a ser recolhido deverá ser a soma dos valores relativos aos
 índices escalonados obedecidos os índices previstos nos incisos I, II III e IV.
        § 2º Desde que o Município tenha interesse, ouvido o Conselho de
@@ -3402,7 +3402,7 @@ comunidade;
 mudanças de uso do solo, alteração de índices de aproveitamento, normas de
 parcelamento, a observância dos critérios e procedimentos previstos na Lei nº 10.257,
 de 10 de julho de 2001 – Estatuto da Cidade;
-         Modificado pela Emenda à Lei Orgânica nº 45/2010.
+        • Modificado pela Emenda à Lei Orgânica nº 45/2010.
         VI – exigir, para o licenciamento de atividades que possam produzir
 consideráveis alterações no meio ambiente, a elaboração de estudo de impacto
 ambiental e do respectivo relatório de impacto ambiental (Rima), bem como sua
@@ -3519,13 +3519,13 @@ podendo ser revisado com 2/3 (dois terços) em períodos mínimos de 5 anos,
 excetuando-se os casos previstos no artigo 211 inciso V.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-       Modificado pela Emenda à Lei Orgânica nº 35/1999.
+      • Modificado pela Emenda à Lei Orgânica nº 35/1999.
 
       Art. 219. O Plano Diretor de Desenvolvimento Urbano deve ser de iniciativa
 do Poder Executivo e submetido à aprovação da Câmara dos Vereadores que o
 aprovará, pelo voto da maioria absoluta de seus membros e deverá ser revisto, pelo
 menos a cada dez anos, observado o mesmo quórum.
-       Modificado pela Emenda à Lei Orgânica nº 45/2010.
+      • Modificado pela Emenda à Lei Orgânica nº 45/2010.
 
        Art. 220. Na elaboração do Plano Diretor de Desenvolvimento Urbano e dos
 programas e projetos dele decorrentes, o Poder Público deve assegurar, mediante
@@ -3629,7 +3629,7 @@ deixarem de aplicar punição prevista em Lei, a seus subordinados, ou quando n�
 derem conhecimento ao Ministério Público, da existência de fato que constitua
 ilícito penal, praticado em detrimento da administração pública ou por seus
 servidores, quando no exercício das funções.
-        Modificado pela Emenda à Lei Orgânica nº 24/1996.
+       • Modificado pela Emenda à Lei Orgânica nº 24/1996.
 
                                                                                    75
 
@@ -3729,7 +3729,7 @@ aplicativo, nos termos da legislação específica.
 Transporte Coletivo, seja a qualquer título sem a prévia autorização da Câmara, que
 no ato da autorização, poderá dispensar a licitação se os motivos alegados se
 enquadrarem no disposto na legislação Federal e Estadual.
-       Inserido pela Emenda à Lei Orgânica 1/1991.
+      • Inserido pela Emenda à Lei Orgânica 1/1991.
 
                                                                                     77
 
@@ -3787,7 +3787,7 @@ manutenção das creches municipais
 público, após a retirada dos custos de operação do sistema, serão destinados a ações
 relativas à manutenção de creches municipais e incentivo a ações destinadas às
 crianças e adolescentes.
-        Modificado pela Emenda à Lei Orgânica nº 33/1998.
+       • Modificado pela Emenda à Lei Orgânica nº 33/1998.
 
        Art. 239. O equilíbrio econômico-financeiro dos serviços de transporte coletivo
 deve ser assegurado pela compensação entre a receita auferida e o custo total do
@@ -3808,8 +3808,8 @@ valores expressos nas planilhas de custos, acatando o valor sugerido, ou mesmo,
 após fundamentação, fixando o novo índice de aumento.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-        Inserido pela Emenda à Lei Orgânica nº 21/1995.
-        Revogado pela Emenda à Lei Orgânica nº 58/2017.
+       • Inserido pela Emenda à Lei Orgânica nº 21/1995.
+       • Revogado pela Emenda à Lei Orgânica nº 58/2017.
 
       Art. 240. O serviço de táxi será prestado, preferencialmente, nesta ordem:
       I – por motorista profissional autônomo;
@@ -3817,7 +3817,7 @@ após fundamentação, fixando o novo índice de aumento.
 
        Art. 240-A. Fica assegurado aos parentes de primeiro grau do permissionário
 do serviço de táxi que falecer, o direito de continuar com a permissão.
-        Acrescido pela Emenda à Lei Orgânica nº 54/2013.
+       • Acrescido pela Emenda à Lei Orgânica nº 54/2013.
 
        Art. 241. As vias integrantes dos itinerários das linhas de transporte coletivo
 de passageiros devem ter prioridade para pavimentação e conservação.
@@ -3886,7 +3886,7 @@ anos.
 faveladas e demais atividades congêneres, promovidos pelo Município de Aracaju e
 que impliquem titulação, devem obrigatoriamente conter cláusulas de
 inalienabilidade, por prazo mínimo de cinco anos.
-        Modificado pela Emenda à Lei Orgânica nº 47/2011.
+       • Modificado pela Emenda à Lei Orgânica nº 47/2011.
 
        Art. 247. Na implantação de conjunto habitacional, deve-se incentivar a
 integração de atividades econômicas que promovam a geração de empregos para a
@@ -4142,7 +4142,7 @@ definidas em Lei deverá:
 ambiental;
        II – recomendar ao Executivo Municipal a aprovação ou não de qualquer
 projeto que implique impacto ambiental.
-        Modificado pela Emenda à Lei Orgânica nº 18/1994.
+       • Modificado pela Emenda à Lei Orgânica nº 18/1994.
 
       Art. 271. No orçamento municipal deverão constar valores destinados à defesa
 do meio ambiente e para o saneamento básico.
@@ -4318,7 +4318,7 @@ saúde pública, compreendem o abastecimento de água, coleta, tratamento e
 disposição adequada do esgoto e do lixo, drenagem urbana de águas pluviais,
 controle de vetores transmissores de doenças e atividades relevantes para a
 promoção da qualidade de vida.
-        Modificado pela Emenda à Lei Orgânica nº 39/2002.
+       • Modificado pela Emenda à Lei Orgânica nº 39/2002.
 
        Art. 286. As ações e serviços da saúde integram uma rede regionalizada,
 hierarquizada e constituem o Sistema Municipal da Saúde, organizado com as
@@ -4447,7 +4447,7 @@ ordinariamente, a cada 4 anos, pelo Poder Executivo Municipal, ou
 extraordinariamente, por este ou pelo Conselho Municipal da Saúde, com ampla
 representação da comunidade, objetiva avaliar a situação do Município e fixar as
 diretrizes da política municipal de saúde.
-        Modificado pela Emenda à Lei Orgânica nº 65/2021
+       • Modificado pela Emenda à Lei Orgânica nº 65/2021
 
                                                                                    92
 
@@ -4565,7 +4565,7 @@ educação infantil.
 escolas comunitárias, confessionais ou filantrópicas e estabelecerá, além de outras
 exigências a serem atendidas, aquelas relacionadas às atividades didático-
 pedagógicas, prestação de contas e valorização do profissional do magistério.
-        Modificado pela Emenda à Lei Orgânica nº 38/2002.
+       • Modificado pela Emenda à Lei Orgânica nº 38/2002.
 
       Art. 300. A normatização e orientação das atividades educacionais competem
 ao Conselho Estadual da Educação e ao Conselho Municipal da Educação ressalvada
@@ -4590,7 +4590,7 @@ enquanto não for plenamente atendida a demanda de vagas para o ensino público.
 exclusividade, na manutenção e ampliação da rede escolar mantida pelo Município,
 enquanto não for plenamente atendida a demanda de vagas para o ensino público,
 salvo o disposto no artigo 299, caput, §§ 1º e 2º.
-        Modificado pela Emenda à Lei Orgânica nº 38/2002.
+       • Modificado pela Emenda à Lei Orgânica nº 38/2002.
 
        Art. 304. Ficará assegurado pelo Município aos bacharéis em teologia, aos
 bacharéis em educação religiosa e aos portadores de título de licenciatura plena em
@@ -4819,14 +4819,14 @@ rede oficial de ensino, nos seus deslocamentos nos períodos letivos, excluindo-
 dias de domingo e feriados, desde que o comprovem através de documento hábil
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 .
-        Modificado pela Emenda à Lei Orgânica nº 8/1992.
+       • Modificado pela Emenda à Lei Orgânica nº 8/1992.
 
         Art. 332. O Município assegurará cinquenta por cento e dois terços de
 abatimento nas tarifas de transporte coletivo urbano, por ônibus comuns,
 respectivamente para os estudantes regularmente matriculados na rede particular e
 rede pública de ensino, sem qualquer restrição de dia ou período de utilização deste
 benefício.
-        Modificado pela Emenda à Lei Orgânica nº 42/2007.
+       • Modificado pela Emenda à Lei Orgânica nº 42/2007.
 
        Art. 333. O Município promoverá a proteção ao deficiente físico e mental,
 assegurando-lhe o acesso fácil aos meios de amparo à saúde, à educação, à
@@ -4871,7 +4871,7 @@ específicas.
       Art. 335-B. A lei estabelecerá o plano municipal da juventude, de duração
 quinquenal, visando à articulação das várias esferas do Poder Público para a
 execução de políticas públicas.
-       Inseridos pela Emenda à Lei Orgânica nº 49/2012.
+      • Inseridos pela Emenda à Lei Orgânica nº 49/2012.
 
                                  TÍTULO VI
                           DAS DISPOSIÇÕES GERAIS
@@ -4888,7 +4888,7 @@ qualquer antecipação ou adiamento.
       Art. 336-A. O Município assegurará, através do órgão competente, a
 gratuidade de funeral e fornecimento de urna fúnebre às famílias comprovadamente
 carentes.
-       Inserido pela Emenda à Lei Orgânica nº 17/1994.
+      • Inserido pela Emenda à Lei Orgânica nº 17/1994.
 
        Art. 337. O feriado municipal comemorativo a Nossa Senhora da Conceição,
 padroeira de Aracaju, será comemorado no dia 8 de dezembro sem qualquer
@@ -4966,12 +4966,12 @@ promulgação desta Lei, para enviar o projeto do plano direto de desenvolviment
 urbano e 20 (vinte) meses para a legislação complementar.
 ⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
-       Modificado pela Emenda à Lei Orgânica nº 2/1991.
+      • Modificado pela Emenda à Lei Orgânica nº 2/1991.
 
        Art. 9º O Poder Executivo terá o prazo até o dia 5 de junho de 1992, após a
 promulgação desta Lei, para enviar o projeto do Plano Diretor de Desenvolvimento
 Urbano e vinte meses para a legislação complementar.
-        Modificado pela Emenda à Lei Orgânica nº 7/1991.
+       • Modificado pela Emenda à Lei Orgânica nº 7/1991.
        Parágrafo único. O Plano Diretor de Desenvolvimento Urbano a que se refere
 este artigo deve ser executado, preferencialmente, pelo Poder Público.
 

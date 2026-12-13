@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7609"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1993/7609/7609_texto_integral.pdf"
 sha256_fonte: "7784ffae631bd4ac018bca056921a66dab588cc940cdc50300db5ca378231889"
-sha256_texto: "d7e95b95534267ccf53d6f64d50fb50e2942250948533b67c798093c51e654bb"
+sha256_texto: "99baa94529229387f2ecec6e4f1fb857aeddf64f803e194799401bd07dc7b5cd"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,9 +23,9 @@ FICA DENOMINADA PRAÇA MELOTTI GIOVANNI UMA PRAÇA PÚBLICA DO MUNICÍPIO DE CAM
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** ­ Fica denominada PRAÇA MELOTTI GIOVANNI a Praça sem designação do Arruamento Fazenda Taquaral, sendo esta circundada pelas Ruas Fernão Lopes e Padre Domingos Giovanini.
+**Artigo 1º** - Fica denominada PRAÇA MELOTTI GIOVANNI a Praça sem designação do Arruamento Fazenda Taquaral, sendo esta circundada pelas Ruas Fernão Lopes e Padre Domingos Giovanini.
 
-**Artigo 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
+**Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PAÇO MUNICIPAL, 30 de junho de 1993
 

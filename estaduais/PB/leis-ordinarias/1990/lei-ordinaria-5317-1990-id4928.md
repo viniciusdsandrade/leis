@@ -23,7 +23,7 @@ O GOVERN ADOR DO ESTADO DA PARAÍBA : Paço saber que o Poder Legislativo decret
 
 Art. lo - t concedid o o título de Cidadão Paraiban o ao Sr. Antônio de Oliveira Santos.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação .
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
 
 **Art. 30** - Revogam -se as disposiç ões em contrár io.
 

@@ -795,7 +795,7 @@ XI - Acompanhar e controlar o cumprimento de cláusulas contratuais de manutenç
 
 XII - Tomar as providências necessárias, em casos de acidentes ou sinis tros, comunicando as ocorrências ao Secretário de Estado da nistração;
 
-XIII - Solicitar, por intermédio do Secretário de Estado da Administra ção, o concurso dos poderes públicos competentes, sempre que se fi zer necessário para manutenção da segurança e da ordem;
+XIII - Solicitar, por intermédio do Secretário de Estado da Administra ção, o concurso dos poderes públicos competentes, sempre que se fizer necessário para manutenção da segurança e da ordem;
 
 XIV - Responsabilizar-se pela coleta de lixo em toda a área do Centro Ad ministrativo;
 
@@ -945,7 +945,7 @@ XI - Acompanhar e controlar o cumprimento de cláusulas contratuais de
 
 XII - Tomar as providências necessárias, em casos de acidentes ou sinis tros, comunicando as ocorrências ao Secretário de Estado da Admi nistração;
 
-XIII - Solicitar, por intermédio do Secretário de Estado da Administra ção, o concurso dos poderes públicos competentes, sempre que se fi zer necessário para manutenção da segurança e da ordem;
+XIII - Solicitar, por intermédio do Secretário de Estado da Administra ção, o concurso dos poderes públicos competentes, sempre que se fizer necessário para manutenção da segurança e da ordem;
 
 XIV - Responsabilizar-se pela coleta de lixo em toda a área do Centro Ad ministrativo;
 
@@ -983,7 +983,7 @@ XI - Acompanhar e controlar o cumprimento de cláusulas contratuais de manutenç
 
 XII - Tomar as providências necessárias, em casos de acidentes ou sinis tros, comunicando as ocorrências ao Secretário de Estado da Admi nistração;
 
-XIII - Solicitar, por intermédio do Secretário de Estado da Administra ção, o concurso dos poderes públicos competentes, sempre que se fi zer necessário para manutenção da segurança e da ordem;
+XIII - Solicitar, por intermédio do Secretário de Estado da Administra ção, o concurso dos poderes públicos competentes, sempre que se fizer necessário para manutenção da segurança e da ordem;
 
 XIV - Responsabilizar-se pela coleta de lixo em toda a área do Centro Ad ministrativo;
 

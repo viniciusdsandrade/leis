@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154401
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154401/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154401"
-sha256_texto: "3853bf8bf44608d3454db6851718798f085a39ecb2585ad3a890d1aa2eff9b9c"
+sha256_texto: "b320486c631da49f8a8d6eebbab8b4dd2f5528cffc52cc5e4c079326aaeee655"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 215, de 3 de novembro de 2026
@@ -94,7 +94,7 @@ III - moradia, conforme estabelecido em regulamento. (...)
 
 Decreto nº 12.681, de 20 de outubro de 2025: (...)
 
-**Art. 2º** A concessão de moradia ou o pagamento de auxílio-moradia ao médico- residente será realizado por instituição ofertante de Programa de Residência Médica, observado o seguinte:
+**Art. 2º** A concessão de moradia ou o pagamento de auxílio-moradia ao médico-residente será realizado por instituição ofertante de Programa de Residência Médica, observado o seguinte:
 
 I - terá duração igual à da residência médica;
 
@@ -132,7 +132,7 @@ I - Não integra a remuneração do beneficiário o valor recebido de pessoa jur
 
 II - Para aplicação do disposto no artigo anterior é necessário que o beneficiário comprove à pessoa jurídica de direito público o valor das despesas, mediante apresentação do contrato de locação, quando for o caso, ou recibo comprovando os pagamentos realizados. Medida Provisória nº 2.158-35, de 24 de agosto de 2001:
 
-**Art. 25.** O valor recebido de pessoa jurídica de direito público a título de auxílio- moradia, não integrante da remuneração do beneficiário, em substituição ao direito de uso de imóvel funcional, considera-se como da mesma natureza deste
+**Art. 25.** O valor recebido de pessoa jurídica de direito público a título de auxílio-moradia, não integrante da remuneração do beneficiário, em substituição ao direito de uso de imóvel funcional, considera-se como da mesma natureza deste
 
 direito, não se sujeitando à incidência do imposto de renda, na fonte ou na declaração de ajuste. Solução de Consulta Cosit nº 84, de abril de 20141: ASSUNTO: IMPOSTO SOBRE A RENDA DE PESSOA FÍSICA - IRPF IRPF. Auxílio-moradia. Natureza Tributária. Desde que o beneficiário comprove à pessoa jurídica de direito público o valor das despesas, mediante apresentação do contrato de locação, quando for o caso, ou recibo comprovando os pagamentos realizados, não integra a remuneração o valor recebido a título de auxílio-moradia, em substituição ao direito de uso de imóvel funcional, não se sujeitando à incidência do imposto de renda, na fonte ou na declaração de ajuste. A fonte pagadora é a responsável pela retenção e recolhimento do imposto de renda na fonte incidente sobre os rendimentos pagos a título de auxílio moradia quando caracterizados como rendimentos tributáveis. Independente da fonte pagadora efetuar a retenção do imposto de renda, deve o beneficiário incluir os rendimentos em sua declaração de ajuste anual relativa ao
 

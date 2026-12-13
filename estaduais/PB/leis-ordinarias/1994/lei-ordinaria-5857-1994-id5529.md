@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.0 5.857 . de 07 de janeiro de 19 94
 
-Recon hece de Utilid ade Públic a a Asso- ciação Comu nitária dos Traba lhador es Ru rais do Sítio Taipú - ACTRUST.
+Recon hece de Utilid ade Públic a a Associação Comu nitária dos Traba lhador es Ru rais do Sítio Taipú - ACTRUST.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o P o d e r L e g i s l a ti v o decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entrar á em vigor na data de sua p~ blicaç ão.
 
 Art. 3Q - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 07 de janeiro de 1994; l06Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 07 de janeiro de 1994; l06Q da Procla mação da Repúb lica.
 
 Q...:..e...- C!CERO DE LUCEN GOVERNADOR EM E
 

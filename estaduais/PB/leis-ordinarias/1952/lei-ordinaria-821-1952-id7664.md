@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - A despesa decorrente da presente Lei consta rá dos futuros orçamentos do Estado, a partir do exercício de 1953.
 
-**Art. 39** - Revogam-se as disposições em contrário. Palácio do Govêrro do Estado da Paraíba, em João Pes- soa, 11 de novembro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO João Jurema (Publicada no "Diário Oficial" de 13.11.52).
+**Art. 39** - Revogam-se as disposições em contrário. Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 11 de novembro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO João Jurema (Publicada no "Diário Oficial" de 13.11.52).
 
 LEI Nº 822, de 11 de novembro de 1952. Concede subvenção.
 

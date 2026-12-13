@@ -397,7 +397,7 @@ CON SIDE RAN DO as alterações promovidas pelos ilustres membros dessa Augusta 
 
 CON SIDE RAN DO que outras modificações, por
 
-Emendas supressivas ou acrescidas, incorrem em Inconstitucionalidade, "ex- vi" a Constituição do Estado, ou são contrárias ao interesse público;
+Emendas supressivas ou acrescidas, incorrem em Inconstitucionalidade, "ex-vi" a Constituição do Estado, ou são contrárias ao interesse público;
 
 CON SIDE RAN DO, finalmente e sobretudo, o disposto no art. 65, parágrafos 1º.e 2°, da Constituição do Estado da Paralba, e as condições econômico-financeiras que atualmente afetam as receitas públicas reduzindo-as a ponto de comprometer a realização das despesas fixadas até mesmo à manutenção do custeio da própria administração direta,
 
@@ -431,7 +431,7 @@ ESTA DO DA PAKA IBA GAB INET E DO GOV ERN ADO R
 
 No instante em que se fixa limites de receita corrente líquida - RCL, para qualquer órgão, fundo ou despesa, contraria-se dispositivo da Constituição Estadual, e Federal.
 
-A RCL se constitue pela adição das receitas tributárias, de contribuições, patrimonial, de serviços, transferencias corre ntes e outras receitas correntes, menos as transferencias à municípios que o Esta do obriga- se constitucionalmente a realizar ( arts. 164, incisos III, IV e V da CE). Destarte, estão na RCL os impostos arrecadados pelo Estado integrante da receita tributaria. Vincular percentuais da RCL a órgão, fundo ou despesa é o mesmo que vincular, indiretamente, impo stos que dela fazem parte.
+A RCL se constitue pela adição das receitas tributárias, de contribuições, patrimonial, de serviços, transferencias corre ntes e outras receitas correntes, menos as transferencias à municípios que o Esta do obriga-se constitucionalmente a realizar ( arts. 164, incisos III, IV e V da CE). Destarte, estão na RCL os impostos arrecadados pelo Estado integrante da receita tributaria. Vincular percentuais da RCL a órgão, fundo ou despesa é o mesmo que vincular, indiretamente, impo stos que dela fazem parte.
 
 É, portanto, inconstitucional.
 

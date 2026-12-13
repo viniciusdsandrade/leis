@@ -25,17 +25,17 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1º.** O caput do artigo 98 da Lei Complementar nº 965, de 20 de dezembro de 2017, que “Dispõe sobre a organização e estrutura do Poder Executivo do Estado de Rondônia e dá outras providências.”, passa a vigorar com a seguinte redação:
 
-“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por ﬁnalidade promover, administrar, supervisionar e ﬁscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo- lhe:”
+“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por finalidade promover, administrar, supervisionar e fiscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo-lhe:”
 
 **Art. 2º.** Ficam acrescidos os artigos 98-A, 98-B e 98-C à Lei Complementar nº 965, de 2017, com a seguinte redação:
 
-“Art. 98-A. Fica criada a Secretaria de Estado de Obras e Serviços Públicos - SEOSP, Órgão de natureza instrumental que tem por ﬁnalidade promover, administrar, supervisionar e ﬁscalizar as obras civis e os serviços públicos do Estado de Rondônia em decorrência de desmembramento de funções do Departamento Estadual de Estradas de Rodagem e Transportes - DER, competindo-lhe:
+“Art. 98-A. Fica criada a Secretaria de Estado de Obras e Serviços Públicos - SEOSP, Órgão de natureza instrumental que tem por finalidade promover, administrar, supervisionar e fiscalizar as obras civis e os serviços públicos do Estado de Rondônia em decorrência de desmembramento de funções do Departamento Estadual de Estradas de Rodagem e Transportes - DER, competindo-lhe:
 
-I - executar as políticas no âmbito das atividades ligadas ao desenvolvimento, ediﬁcação, ﬁscalização e conservação de prédios estaduais e execução de obras públicas, promovendo o desenvolvimento de outras atividades correlatas;
+I - executar as políticas no âmbito das atividades ligadas ao desenvolvimento, edificação, fiscalização e conservação de prédios estaduais e execução de obras públicas, promovendo o desenvolvimento de outras atividades correlatas;
 
 II - executar a política para os serviços públicos de responsabilidade estadual;
 
-III - ﬁxar políticas, normas e diretrizes no que tocante aos planos, programas, projetos e processos em relação às entidades vinculadas;
+III - fixar políticas, normas e diretrizes no que tocante aos planos, programas, projetos e processos em relação às entidades vinculadas;
 
 IV - elaborar projetos de instalações hidráulicas, esgoto, gás liquefeito, petróleo, oxigênio, vapor, refrigeração de ambientes, instalações elétricas, subestações e correlatos, dimensionando e detalhando estruturas de concreto armado, madeiras e os demais materiais envolvidos nos projetos e obras da Secretaria e no âmbito da Administração Pública Estadual;
 
@@ -45,15 +45,15 @@ VI - executar políticas habitacionais definidas pelo Governo do Estado;
 
 VII - elaborar projetos de saneamento básico estabelecendo diretrizes no que concerne aos planos e projetos a seu cargo;
 
-VIII - analisar e aprovar programas de trabalho especíﬁcos da área de
+VIII - analisar e aprovar programas de trabalho específicos da área de
 
 Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 1
 
-construção civil, bem como orçamentos correspondentes veriﬁcando a adequação da distribuição de recursos e consolidação dos elementos componentes;
+construção civil, bem como orçamentos correspondentes verificando a adequação da distribuição de recursos e consolidação dos elementos componentes;
 
 IX - promover estudos para a elaboração do programa anual de construção, manutenção e reforma dos prédios estaduais, em articulação com as Unidades interessadas;
 
-X - estabelecer política de qualidade para o setor de construção civil do Estado ﬁrmando convênios, parcerias ou outros instrumentos necessários à consecução dos seus objetivos;
+X - estabelecer política de qualidade para o setor de construção civil do Estado firmando convênios, parcerias ou outros instrumentos necessários à consecução dos seus objetivos;
 
 XI - articular-se, no âmbito de sua área de atuação, com os organismos federais e internacionais para formular e executar projetos e planos de trabalho que resultem em obras de melhorias ou investimentos no Estado;
 
@@ -61,13 +61,13 @@ XII - fazer cumprir, no âmbito de sua área de atuação, as normas de seguran�
 
 XIII - desenvolver projetos, pesquisa tecnológica e ações de melhoria, bem como análise de material que se preste à utilização em obras civis; e
 
-XIV - promover o acompanhamento e a ﬁscalização das obras a seu cargo.
+XIV - promover o acompanhamento e a fiscalização das obras a seu cargo.
 
-**Art. 98-B.** Fica concedida aos servidores lotados e em efetivo exercício na Secretaria de Estado de Obras e Serviços Públicos - SEOSP a Gratiﬁcação de Produtividade de acordo com o Anexo III desta Lei Complementar, passando a vigorar como Anexo V da Lei Complementar 965, de 2017.
+**Art. 98-B.** Fica concedida aos servidores lotados e em efetivo exercício na Secretaria de Estado de Obras e Serviços Públicos - SEOSP a Gratificação de Produtividade de acordo com o Anexo III desta Lei Complementar, passando a vigorar como Anexo V da Lei Complementar 965, de 2017.
 
 **Art. 98-C.** A Secretaria de Estado de Obras e Serviços Públicos - SEOSP contará com a Comissão de Produtividade, unidade de assessoramento e avaliação contínua de desempenho diretamente subordinada ao Secretário de Estado e a seu Adjunto, composta por 1 (um) Presidente e 3 (três) Membros, indicados pelo Secretário e nomeados por Decreto do Chefe do Poder Executivo, devendo ser escolhidos dentre os servidores estáveis e possuir nível superior de escolaridade.
 
-**Parágrafo único.** O Presidente da Comissão de Produtividade e os Membros da Comissão de Produtividade farão jus à Gratiﬁcação de Produtividade prevista no art. 98-B."
+**Parágrafo único.** O Presidente da Comissão de Produtividade e os Membros da Comissão de Produtividade farão jus à Gratificação de Produtividade prevista no art. 98-B."
 
 **Art. 3º.** Fica acrescido o inciso X ao artigo 171 da Lei Complementar nº 965, de 2017, com a seguinte redação:
 
@@ -81,19 +81,19 @@ X - Secretário de Estado de Obras e Serviços Públicos.”
 
 Anexo II da Lei Complementar nº 965, de 2017, passa a vigorar conforme o Anexo I da presente Lei Complementar.
 
-**Art. 5º.** Os Cargos de Direção Superior e Funções Gratiﬁcadas da Secretaria de Estado de Obras e Serviços Públicos - SEOSP, descritos no Anexo II desta norma, passarão a integrar o Anexo II e III da Lei Complementar nº 965, de 2017, do qual ocorreu desmembramento dos cargos do DER.
+**Art. 5º.** Os Cargos de Direção Superior e Funções Gratificadas da Secretaria de Estado de Obras e Serviços Públicos - SEOSP, descritos no Anexo II desta norma, passarão a integrar o Anexo II e III da Lei Complementar nº 965, de 2017, do qual ocorreu desmembramento dos cargos do DER.
 
-**Art. 6º.** Os atuais ocupantes de Cargos de Direção Superior e Função Gratiﬁcada que forem exonerados e nomeados em função da reestruturação de que trata esta Lei Complementar, sem descontinuidade do vínculo, ﬁcam excepcionalmente dispensados da apresentação da documentação exigida no ato da nomeação.
+**Art. 6º.** Os atuais ocupantes de Cargos de Direção Superior e Função Gratificada que forem exonerados e nomeados em função da reestruturação de que trata esta Lei Complementar, sem descontinuidade do vínculo, ficam excepcionalmente dispensados da apresentação da documentação exigida no ato da nomeação.
 
 **Art. 7º.** Fica o Governador do Estado autorizado a, por meio de Decreto, renomear, remanejar, transformar, fundir ou cindir Cargos de Direção Superior -
 
 Lei Complementar Nº DE DE MAIO DE 2020 (0011699013) SEI 0005.201031/2020-98 / pg. 2
 
-CDS e Funções Gratiﬁcadas - FG, no âmbito de um mesmo órgão ou entidade da Estrutura Organizacional da Administração Pública Estadual Direta e Indireta, desde que não resulte em aumento de despesas.
+CDS e Funções Gratificadas - FG, no âmbito de um mesmo órgão ou entidade da Estrutura Organizacional da Administração Pública Estadual Direta e Indireta, desde que não resulte em aumento de despesas.
 
 **Art. 8º.** Fica o Chefe do Poder Executivo, mediante decreto, autorizado a:
 
-I - proceder às alterações na Lei Orçamentária visando à transposição, ao remanejamento ou à transferência de recursos orçamentários para atender às modiﬁcações decorrentes da aplicação desta Lei Complementar, até o limite das dotações autorizadas;
+I - proceder às alterações na Lei Orçamentária visando à transposição, ao remanejamento ou à transferência de recursos orçamentários para atender às modificações decorrentes da aplicação desta Lei Complementar, até o limite das dotações autorizadas;
 
 II - praticar os atos regulamentares e regimentais decorrentes da presente Lei Complementar, bem como disposições relativas a pessoal, material e patrimônio, podendo transferir ao patrimônio da SEOSP, no prazo de 120 (cento e vinte) dias, os bens móveis e imóveis utilizados atualmente para a realização de seus objetivos, assim como proceder à requisição de servidores do Quadro Permanente do Pessoal Civil; e
 
@@ -791,7 +791,7 @@ A gratificação acima fica estendida aos cargos criados no DER disposto no Anex
 
 \* Republicação por ter incorreção no DOE n° 96.1, de 21 de maio de 2020.
 
-Documento assinado eletronicamente por Santicleia da Costa Portela, Assessor(a), em 25/05/2020, às 21:15, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Santicleia da Costa Portela, Assessor(a), em 25/05/2020, às 21:15, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011699013 e o código CRC 8075FE3A.
 
@@ -809,17 +809,17 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1º.** O caput do artigo 98 da Lei Complementar nº 965, de 20 de dezembro de 2017, que “Dispõe sobre a organização e estrutura do Poder Executivo do Estado de Rondônia e dá outras providências.”, passa a vigorar com a seguinte redação:
 
-“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por ﬁnalidade promover, administrar, supervisionar e ﬁscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo- lhe:”
+“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por finalidade promover, administrar, supervisionar e fiscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo-lhe:”
 
 **Art. 2º.** Ficam acrescidos os artigos 98-A, 98-B e 98-C à Lei Complementar nº 965, de 2017, com a seguinte redação:
 
-“Art. 98-A. Fica criada a Secretaria de Estado de Obras e Serviços Públicos - SEOSP, Órgão de natureza instrumental que tem por ﬁnalidade promover, administrar, supervisionar e ﬁscalizar as obras civis e os serviços públicos do Estado de Rondônia em decorrência de desmembramento de funções do Departamento Estadual de Estradas de Rodagem e Transportes - DER, competindo-lhe:
+“Art. 98-A. Fica criada a Secretaria de Estado de Obras e Serviços Públicos - SEOSP, Órgão de natureza instrumental que tem por finalidade promover, administrar, supervisionar e fiscalizar as obras civis e os serviços públicos do Estado de Rondônia em decorrência de desmembramento de funções do Departamento Estadual de Estradas de Rodagem e Transportes - DER, competindo-lhe:
 
-I - executar as políticas no âmbito das atividades ligadas ao desenvolvimento, ediﬁcação, ﬁscalização e conservação de prédios estaduais e execução de obras públicas, promovendo o desenvolvimento de outras atividades correlatas;
+I - executar as políticas no âmbito das atividades ligadas ao desenvolvimento, edificação, fiscalização e conservação de prédios estaduais e execução de obras públicas, promovendo o desenvolvimento de outras atividades correlatas;
 
 II - executar a política para os serviços públicos de responsabilidade estadual;
 
-III - ﬁxar políticas, normas e diretrizes no que tocante aos planos, programas, projetos e processos em relação às entidades vinculadas;
+III - fixar políticas, normas e diretrizes no que tocante aos planos, programas, projetos e processos em relação às entidades vinculadas;
 
 IV - elaborar projetos de instalações hidráulicas, esgoto, gás liquefeito, petróleo, oxigênio, vapor, refrigeração de ambientes, instalações elétricas, subestações e correlatos, dimensionando e detalhando estruturas de concreto armado, madeiras e os demais materiais envolvidos nos projetos e obras da Secretaria e no âmbito da Administração Pública Estadual;
 
@@ -829,7 +829,7 @@ VI - executar políticas habitacionais definidas pelo Governo do Estado;
 
 VII - elaborar projetos de saneamento básico estabelecendo diretrizes no que concerne aos planos e projetos a seu cargo;
 
-VIII - analisar e aprovar programas de trabalho especíﬁcos da área de construção civil, bem como orçamentos correspondentes veriﬁcando a adequação
+VIII - analisar e aprovar programas de trabalho específicos da área de construção civil, bem como orçamentos correspondentes verificando a adequação
 
 Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 19
 
@@ -837,7 +837,7 @@ da distribuição de recursos e consolidação dos elementos componentes;
 
 IX - promover estudos para a elaboração do programa anual de construção, manutenção e reforma dos prédios estaduais, em articulação com as Unidades interessadas;
 
-X - estabelecer política de qualidade para o setor de construção civil do Estado ﬁrmando convênios, parcerias ou outros instrumentos necessários à consecução dos seus objetivos;
+X - estabelecer política de qualidade para o setor de construção civil do Estado firmando convênios, parcerias ou outros instrumentos necessários à consecução dos seus objetivos;
 
 XI - articular-se, no âmbito de sua área de atuação, com os organismos federais e internacionais para formular e executar projetos e planos de trabalho que resultem em obras de melhorias ou investimentos no Estado;
 
@@ -845,13 +845,13 @@ XII - fazer cumprir, no âmbito de sua área de atuação, as normas de seguran�
 
 XIII - desenvolver projetos, pesquisa tecnológica e ações de melhoria, bem como análise de material que se preste à utilização em obras civis; e
 
-XIV - promover o acompanhamento e a ﬁscalização das obras a seu cargo.
+XIV - promover o acompanhamento e a fiscalização das obras a seu cargo.
 
-**Art. 98-B.** Fica concedida aos servidores lotados e em efetivo exercício na Secretaria de Estado de Obras e Serviços Públicos - SEOSP a Gratiﬁcação de Produtividade de acordo com o Anexo III desta Lei Complementar, passando a vigorar como Anexo V da Lei Complementar 965, de 2017.
+**Art. 98-B.** Fica concedida aos servidores lotados e em efetivo exercício na Secretaria de Estado de Obras e Serviços Públicos - SEOSP a Gratificação de Produtividade de acordo com o Anexo III desta Lei Complementar, passando a vigorar como Anexo V da Lei Complementar 965, de 2017.
 
 **Art. 98-C.** A Secretaria de Estado de Obras e Serviços Públicos - SEOSP contará com a Comissão de Produtividade, unidade de assessoramento e avaliação contínua de desempenho diretamente subordinada ao Secretário de Estado e a seu Adjunto, composta por 1 (um) Presidente e 3 (três) Membros, indicados pelo Secretário e nomeados por Decreto do Chefe do Poder Executivo, devendo ser escolhidos dentre os servidores estáveis e possuir nível superior de escolaridade.
 
-**Parágrafo único.** O Presidente da Comissão de Produtividade e os Membros da Comissão de Produtividade farão jus à Gratiﬁcação de Produtividade prevista no art. 98-B."
+**Parágrafo único.** O Presidente da Comissão de Produtividade e os Membros da Comissão de Produtividade farão jus à Gratificação de Produtividade prevista no art. 98-B."
 
 **Art. 3º.** Fica acrescido o inciso X ao artigo 171 da Lei Complementar nº 965, de 2017, com a seguinte redação:
 
@@ -865,11 +865,11 @@ X - Secretário de Estado de Obras e Serviços Públicos.”
 
 Anexo II da Lei Complementar nº 965, de 2017, passa a vigorar conforme o Anexo I da presente Lei Complementar.
 
-**Art. 5º.** Os Cargos de Direção Superior e Funções Gratiﬁcadas da Secretaria de Estado de Obras e Serviços Públicos - SEOSP, descritos no Anexo II desta norma, passarão a integrar o Anexo II e III da Lei Complementar nº 965, de 2017, do qual ocorreu desmembramento dos cargos do DER.
+**Art. 5º.** Os Cargos de Direção Superior e Funções Gratificadas da Secretaria de Estado de Obras e Serviços Públicos - SEOSP, descritos no Anexo II desta norma, passarão a integrar o Anexo II e III da Lei Complementar nº 965, de 2017, do qual ocorreu desmembramento dos cargos do DER.
 
-**Art. 6º.** Os atuais ocupantes de Cargos de Direção Superior e Função Gratiﬁcada que forem exonerados e nomeados em função da reestruturação de que trata esta Lei Complementar, sem descontinuidade do vínculo, ﬁcam excepcionalmente dispensados da apresentação da documentação exigida no ato da nomeação.
+**Art. 6º.** Os atuais ocupantes de Cargos de Direção Superior e Função Gratificada que forem exonerados e nomeados em função da reestruturação de que trata esta Lei Complementar, sem descontinuidade do vínculo, ficam excepcionalmente dispensados da apresentação da documentação exigida no ato da nomeação.
 
-**Art. 7º.** Fica o Governador do Estado autorizado a, por meio de Decreto, renomear, remanejar, transformar, fundir ou cindir Cargos de Direção Superior - CDS e Funções Gratiﬁcadas - FG, no âmbito de um mesmo órgão ou entidade da
+**Art. 7º.** Fica o Governador do Estado autorizado a, por meio de Decreto, renomear, remanejar, transformar, fundir ou cindir Cargos de Direção Superior - CDS e Funções Gratificadas - FG, no âmbito de um mesmo órgão ou entidade da
 
 Lei Complementar Nº 1.060, DE 21 DE MAIO DE 2020 (0011659707) SEI 0005.201031/2020-98 / pg. 20
 
@@ -877,7 +877,7 @@ Estrutura Organizacional da Administração Pública Estadual Direta e Indireta,
 
 **Art. 8º.** Fica o Chefe do Poder Executivo, mediante decreto, autorizado a:
 
-I - proceder às alterações na Lei Orçamentária visando à transposição, ao remanejamento ou à transferência de recursos orçamentários para atender às modiﬁcações decorrentes da aplicação desta Lei Complementar, até o limite das dotações autorizadas;
+I - proceder às alterações na Lei Orçamentária visando à transposição, ao remanejamento ou à transferência de recursos orçamentários para atender às modificações decorrentes da aplicação desta Lei Complementar, até o limite das dotações autorizadas;
 
 II - praticar os atos regulamentares e regimentais decorrentes da presente Lei Complementar, bem como disposições relativas a pessoal, material e patrimônio, podendo transferir ao patrimônio da SEOSP, no prazo de 120 (cento e vinte) dias, os bens móveis e imóveis utilizados atualmente para a realização de seus objetivos, assim como proceder à requisição de servidores do Quadro Permanente do Pessoal Civil; e
 
@@ -1547,7 +1547,7 @@ Gerente IV; Gerente III; Gerente II; Gerente I; Chefe de Núcleo III; R$ 02 Asse
 
 Chefe de Equipe II; Chefe de Equipe I; Auxiliar de Laboratório; e R$ 03 30% a 100% Auxiliar de Topografia. 1.500,00
 
-Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oﬁcial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
+Documento assinado eletronicamente por Marcos José Rocha dos Santos, Governador, em 21/05/2020, às 20:22, conforme horário oficial de Brasília, com fundamento no artigo 18 caput e seus §§ 1º e 2º, do Decreto nº 21.794, de 5 Abril de 2017.
 
 A autenticidade deste documento pode ser conferida no site portal do SEI, informando o código verificador 0011659707 e o código CRC 5DDFC6B8.
 

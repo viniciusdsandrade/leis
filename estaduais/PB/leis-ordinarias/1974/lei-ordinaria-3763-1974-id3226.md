@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3,763 , de 08 de de 1974 outubro Autoriza abertura de crédito es- pecial para fina que menciona.
+LEI N. 3,763 , de 08 de de 1974 outubro Autoriza abertura de crédito especial para fina que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir à Secretaria do Interior e Justiça, o Crédito Especial de Cr$ ... 20.000,00 (vinte mil cruzeiros), destinado ao Tribunal Regional E leitoral, para complementação dos recursos necessários às despe - sas de confecção de cédulas oficiais e aquisiçao de combustíveis para os veículos a serem utilizados nos serviços eleitorais, con- forme discriminação abaixo: 4.10 - SECRETARIA DO INTERIOR E JUSTIÇA
+**Art. 12** - Fica o Poder Executivo autorizado a abrir à Secretaria do Interior e Justiça, o Crédito Especial de Cr$ ... 20.000,00 (vinte mil cruzeiros), destinado ao Tribunal Regional E leitoral, para complementação dos recursos necessários às despe - sas de confecção de cédulas oficiais e aquisiçao de combustíveis para os veículos a serem utilizados nos serviços eleitorais, conforme discriminação abaixo: 4.10 - SECRETARIA DO INTERIOR E JUSTIÇA
 
 3.2.7.0 - Diversas Transferências Correntes 3.2.7.2 - Entidades Federais 08 - Diversas....................... Cr$ 20.000,00
 

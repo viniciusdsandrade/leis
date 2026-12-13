@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47440"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47440/47440_texto_integral.pdf"
 sha256_fonte: "c855de706ec81add6d4cf821ee66c65283bd7355c05fe5c2b6867af7a55a3f6c"
-sha256_texto: "986ad5602310890f9f203916c31cf3cc2059973926ba1db59c799217f08bd34c"
+sha256_texto: "c83642215b2bd1366bd5f6d85834ba7397dc5aac9557f0a7f0c2710ddaa9811a"
 baixado_em: "2026-10-21"
 ---
 
@@ -175,7 +175,7 @@ DO PROCESSO FISCALIZATÓRIO
 
 DAS INFRAÇÕES E PENALIDADES
 
-**Art. 12.** As infrações e irregularidades serão classifi cadas nos seguintes níveis, que definirão os critérios para cálculo e aplicação de multa:
+**Art. 12.** As infrações e irregularidades serão classificadas nos seguintes níveis, que definirão os critérios para cálculo e aplicação de multa:
 
 I - Nível 1: descumprimento do pé-direito mínimo;
 

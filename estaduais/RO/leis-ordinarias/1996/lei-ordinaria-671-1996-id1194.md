@@ -19,7 +19,7 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N° 671,DE 24 DE JULHO DE 1996. Institui o dia do Leonismo Rondoniense.
 
-O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa- ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica instituído, o dia 30 de julho como o dia do Leo- nismo Rondoniense.
 

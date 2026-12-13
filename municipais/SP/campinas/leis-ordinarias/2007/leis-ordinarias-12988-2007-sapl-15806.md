@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/15806"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/15806/15806_texto_integral.pdf"
 sha256_fonte: "ae6bcb76a903785d71b47fe811aacf51585e70763835c3a17f245ea06db497e2"
-sha256_texto: "fbc2211888e987791165f2f765a135a4cfbf6e0d47ac569f6ba4e55e2b01d693"
+sha256_texto: "4532a7db9f13ca0a6557e81f256bf52fe59bc23ef8d0d6636714efda5432d3b4"
 baixado_em: "2026-10-22"
 ---
 
@@ -53,7 +53,7 @@ II – Grupo Magistério: Plano de Cargos, Carreiras e Vencimentos do Magistéri
 
 **§ 4º** Todas as deliberações tomadas na forma do parágrafo anterior serão imediatamente comunicadas e encaminhadas ao Presidente da FUMEC para homologação e aplicação.
 
-**§ 5º** Aos servidores inativos e pensionistas da FUMEC, conforme Anexo VI desta Lei, aplicam- se as regras do Quadro Geral ou do Magistério.
+**§ 5º** Aos servidores inativos e pensionistas da FUMEC, conforme Anexo VI desta Lei, aplicam-se as regras do Quadro Geral ou do Magistério.
 
 **Art. 5º** - Ficam os cargos alterados e renomeados na conformidade do Anexo IV desta Lei, observada as seguintes regras:
 

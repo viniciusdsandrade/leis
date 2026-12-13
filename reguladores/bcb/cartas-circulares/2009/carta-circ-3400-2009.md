@@ -24,7 +24,7 @@ As contratações de operações de créditos destinadas à Petróleo Brasileiro
 
 2. As operações contratadas com as mencionadas empresas anteriormente à publicação da Resolução 3.647/08 deverão ser repactuadas para a modalidade 26, no prazo de 30 dias contados a partir da data da publicação deste normativo.
 
-3. A consulta aos valores já contratados na modalidade 26 está disponível na transação PDIP550, opção 14, Relatórios/Outras Consultas, mediante a utilização do relatório "Res. 3.647/08 Contra- tações Petrobras, subsidiárias e controladas".
+3. A consulta aos valores já contratados na modalidade 26 está disponível na transação PDIP550, opção 14, Relatórios/Outras Consultas, mediante a utilização do relatório "Res. 3.647/08 Contratações Petrobras, subsidiárias e controladas".
 
 4. Eventuais dúvidas podem ser dirimidas pelo Departamento de Monitoramento do Sistema Financeiro e de Gestão da Informação (Desig) - Gerência Técnica em Belo Horizonte (Desig/GTBHO), por meio do telefone (31) 3253-7450 ou pelo e-mail gtbho.desig@bcb.gov.br.
 

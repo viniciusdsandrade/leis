@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.moreirasales.pr.leg.br/norma/855"
 fonte_texto: "https://sapl.moreirasales.pr.leg.br/media/sapl/public/normajuridica/2011/855/lom_-_atualizada_ate_a_emenda_007-2024.pdf"
 sha256_fonte: "a318730e7cde1ab3eb6f4be62b56a2597565ac0f711e0794906592f8625880be"
-sha256_texto: "4d00c118d082fc088f15219227003f7e1897cd27de5bfe5099b6e61d8ef6c550"
+sha256_texto: "4f90e157cc3d92fdaab0c29f5404cb5a9c8ee660e8735346612dd554d4c344ee"
 baixado_em: "2026-10-16"
 ---
 
@@ -557,7 +557,7 @@ X – processar e julgar o Prefeito nos termos dos arts. 78 e seguintes desta Le
 
 XI – decidir sobre a perda do mandato do Prefeito, na forma do disposto no art.79 desta Lei Orgânica e demais legislações pertinentes;
 
-XII – conceder licença ao Prefeito e aos Vereadores para afastar- se do cargo, nos termos desta Lei Orgânica;
+XII – conceder licença ao Prefeito e aos Vereadores para afastar-se do cargo, nos termos desta Lei Orgânica;
 
 XIII – autorizar o Prefeito a se ausentar do Município, quando a ausência exceder a quinze dias dentro do País e fora do País por qualquer tempo;
 
@@ -883,7 +883,7 @@ II – zelar pela observância da Lei Orgânica do Município e dos direitos e g
 
 III – zelar pelas prerrogativas do Poder Legislativo;
 
-IV – autorizar o Prefeito a ausentar-se do Município e conceder- lhe licença;
+IV – autorizar o Prefeito a ausentar-se do Município e conceder-lhe licença;
 
 V – convocar extraordinariamente a Câmara em caso de interesse público relevante;
 
@@ -1199,7 +1199,7 @@ livro próprio, resumida em atas e divulgada para conhecimento público.
 
 **§ 2º** - O Vice-Prefeito, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Prefeito, sempre que por ele for convocado.
 
-**Art. 71.** Substituirá o Prefeito, no caso de impedimento, e suceder- lhe-á, no de vaga, o Vice-Prefeito.
+**Art. 71.** Substituirá o Prefeito, no caso de impedimento, e suceder-lhe-á, no de vaga, o Vice-Prefeito.
 
 Parágrafo Único - O Vice-Prefeito, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Prefeito, sempre que por ele convocado para missões especiais.
 
@@ -1213,7 +1213,7 @@ Parágrafo Único - O Vice-Prefeito, além de outras atribuições que lhe forem
 
 **§ 4º** – Implica na perda do cargo, que exerce na Mesa, a recusa do Presidente em assumir o cargo de Prefeito, nos termos do caput deste artigo, ensejando a eleição de outro membro da Casa para ocupar, como seu Presidente, a Chefia do Poder Executivo.
 
-**Art. 73.** O Prefeito não poderá, sem licença da Câmara, ausentar- se do Município por período superior a quinze dias e do País por qualquer prazo.
+**Art. 73.** O Prefeito não poderá, sem licença da Câmara, ausentar-se do Município por período superior a quinze dias e do País por qualquer prazo.
 
 **§ 1º** - O Prefeito poderá licenciar-se:
 
@@ -3017,7 +3017,7 @@ III – cujas atividades sejam exercidas sob condições especiais que prejudiqu
 
 **§ 3º** Lei disporá sobre a concessão do benefício da pensão por morte;
 
-**§ 4º** É assegurado o reajustamento dos benefícios para preservar- lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
+**§ 4º** É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
 
 **§ 5º** O tempo de contribuição federal, estadual ou municipal será contado para efeito de aposentadoria;
 
@@ -3349,7 +3349,7 @@ IX – a definição das prioridades municipais.
 
 **Art. 210.** Fica assegurada a participação popular, nos termos da lei, no processo do planejamento municipal e no acompanhamento e avaliação permanente de sua execução.
 
-**§ 1º** - A participação popular no planejamento municipal efetivar- se-á através de entidades representativas da sociedade organizada.
+**§ 1º** - A participação popular no planejamento municipal efetivar-se-á através de entidades representativas da sociedade organizada.
 
 **§ 2º** - O Município acatará a constituição pela comunidade de colegiado coordenador do processo de participação popular.
 
@@ -3407,7 +3407,7 @@ V – situação dos contratos com concessionárias e permissionárias de servi�
 
 VI – transferências a serem recebidas da União e do Estado por força de mandamento constitucional ou de convênios;
 
-VII – projetos de lei de iniciativa do Poder Executivo em curso na Câmara Municipal, para permitir que a nova administração decida quanto à conveniência de lhes dar prosseguimento, acelerar seu andamento ou retirá- los;
+VII – projetos de lei de iniciativa do Poder Executivo em curso na Câmara Municipal, para permitir que a nova administração decida quanto à conveniência de lhes dar prosseguimento, acelerar seu andamento ou retirá-los;
 
 VIII – situação dos servidores municipais, seu custo, quantidade e órgãos em que estão lotados e em exercício;
 

@@ -17,21 +17,21 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 556 , de 14 de janeiro de 19 92
 
-Dispõe sobre o percentual de vagas pa- ra os deficientes físicos nos concur- sos públicos no Estado e dá outras pr~ vidências.
+Dispõe sobre o percentual de vagas para os deficientes físicos nos concursos públicos no Estado e dá outras pr~ vidências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica estabelecido que cinco por cento das vagas nos concursos públicos realizados no Estado, serão destinadas a pessoas portadoras de deficiência física, de acordo com o que es- tabelece esta Lei.
+Art. lQ - Fica estabelecido que cinco por cento das vagas nos concursos públicos realizados no Estado, serão destinadas a pessoas portadoras de deficiência física, de acordo com o que estabelece esta Lei.
 
-Art. 2Q - Uma junta médica do Estado examinará o can- didato e fornecerá atestado médico comprovando que sua deficiência é compatível com a atividade que irá exercer.
+Art. 2Q - Uma junta médica do Estado examinará o candidato e fornecerá atestado médico comprovando que sua deficiência é compatível com a atividade que irá exercer.
 
-Parágrafo Onico - O atestado médico referido no "ca- put" deste artigo, deverá ser apresentado no ato de inscrição.
+Parágrafo Onico - O atestado médico referido no "caput" deste artigo, deverá ser apresentado no ato de inscrição.
 
 Art. 3Q - As provas dos deficientes terão o mesmo con teúdo exigidos dos outros candidatos.
 
 Art. 4Q - A classificação dos candidatos portadores de deficiência física será publicada no mesmo dia e em separado.
 
-Art. 5Q - Caso o número de vagas reservadas aos defi- cientes não seja totalmente preenchido, passam a la ordem de classificação, os demais candidatos.
+Art. 5Q - Caso o número de vagas reservadas aos deficientes não seja totalmente preenchido, passam a la ordem de classificação, os demais candidatos.
 
 CAE/nvs
 
@@ -41,6 +41,6 @@ CAE/nvs
 
 **Art. 70** - Revogam-se todas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de janeiro de 1992; 1040 da Proclamação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de janeiro de 1992; 1040 da Proclamação da República.
 
 .;(.ALDO GOVERNADOR cÓN~ r

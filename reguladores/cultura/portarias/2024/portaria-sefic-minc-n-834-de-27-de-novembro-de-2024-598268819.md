@@ -281,7 +281,7 @@ Valor Aprovado: R$ 197.375,00
 
 Prazo de Captação: 28/11/2024 à 31/12/2024
 
-Resumo do Projeto: "Conta Gota - Ciclo das Águas" é a circulação do espetáculo de bonecos "Conta Gota: Histórias DÁgua". Serão um total de 18 apresentações do espetáculo realizado preferencialmente em escolas da rede pública de ensino, ou em espaços públicos (praças e parques), além oficinas de construção de bonecos a partir de material reciclável, bate-papo com grupos locais, palestra sobre Água e Emergência Climática e lançamento de um livro infantil.
+Resumo do Projeto: "Conta Gota - Ciclo das Águas" é a circulação do espetáculo de bonecos "Conta Gota: Histórias D’Água". Serão um total de 18 apresentações do espetáculo realizado preferencialmente em escolas da rede pública de ensino, ou em espaços públicos (praças e parques), além oficinas de construção de bonecos a partir de material reciclável, bate-papo com grupos locais, palestra sobre Água e Emergência Climática e lançamento de um livro infantil.
 
 2410872 - UM OLHAR SOBRE A DANÇA
 
@@ -649,7 +649,7 @@ Valor Aprovado: R$ 999.203,04
 
 Prazo de Captação: 28/11/2024 à 31/12/2024
 
-Resumo do Projeto: Produção e temporada do espetáculo TALCO DE VIDRO, adaptação do álbum em quadrinhos de Marcello Quintanilha. A adaptação do texto é assinada por Fernanda DUmbra e pelo próprio Marcello Quintanilha.
+Resumo do Projeto: Produção e temporada do espetáculo TALCO DE VIDRO, adaptação do álbum em quadrinhos de Marcello Quintanilha. A adaptação do texto é assinada por Fernanda D’Umbra e pelo próprio Marcello Quintanilha.
 
 2410903 - Hoje é Dia de Alegria, dia de Histórias. Montagem e circulação de espetáculo teatral inédito
 

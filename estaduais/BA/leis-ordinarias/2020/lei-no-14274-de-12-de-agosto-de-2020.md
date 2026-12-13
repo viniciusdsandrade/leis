@@ -76,7 +76,7 @@ III - justificativa a respeito do nome indicado, com a biografia e a relação d
 
 IV - informação sobre a identificação, a localização, a oficialização e a regularidade do próprio público;
 
-V - prova clara e inequívoca de iniciativa ou apoio da sociedade civil local ou regional de onde o bem se localiza, por meio de manifestação escrita, a exemplo de abaixo- assinado da comunidade, moção e indicação de parlamentares.
+V - prova clara e inequívoca de iniciativa ou apoio da sociedade civil local ou regional de onde o bem se localiza, por meio de manifestação escrita, a exemplo de abaixo-assinado da comunidade, moção e indicação de parlamentares.
 
 **Art. 7º** - Será mantida a atual nomenclatura de estabelecimentos, instituições e próprios públicos estaduais, sendo vedado modificar aquela que ostente referências a personalidades diretamente ligadas à origem da Bahia, assim como a personalidades, fatos e datas marcantes da história do Estado e do País e nome que tenha sido oficialmente outorgado há mais de 15 (quinze) anos ao bem público, salvo em caso de duplicidade de nome, se o interesse público não tornar desaconselhável a sua mudança.
 
@@ -112,7 +112,7 @@ IV - justificativa a respeito do nome indicado, com a biografia e a relação da
 
 V - informação sobre a identificação, a localização, a oficialização e a regularidade do estabelecimento, instituição ou próprio público estadual;
 
-VI - prova clara e inequívoca de iniciativa ou apoio da sociedade civil local ou regional de onde o bem se localiza, por meio de manifestação escrita, a exemplo de abaixo- assinado da comunidade, moção e indicação de parlamentares.
+VI - prova clara e inequívoca de iniciativa ou apoio da sociedade civil local ou regional de onde o bem se localiza, por meio de manifestação escrita, a exemplo de abaixo-assinado da comunidade, moção e indicação de parlamentares.
 
 **Art. 10** - A denominação dos fóruns e de outros próprios públicos do Estado utilizados pelo Poder Judiciário será estabelecida por lei de iniciativa do Tribunal de Justiça.
 

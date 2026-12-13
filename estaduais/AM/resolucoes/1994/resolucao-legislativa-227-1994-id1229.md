@@ -27,7 +27,7 @@ RESOLUÇÃO LEGISLATIVA:
 
 Parágrafo Único - A remuneração mensal do Vice-Governador, será dez por cento (10%), menor que a do Governador.
 
-**Art. 2º** - As despesas decorrentes com a exe-cução desta Resolução Legislativa, correrão à conta da dotação orçamentária própria alocados no Gabinete do Governador.
+**Art. 2º** - As despesas decorrentes com a execução desta Resolução Legislativa, correrão à conta da dotação orçamentária própria alocados no Gabinete do Governador.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Resolução Legislativa, entrará em vigor na data de sua publicação, com efeitos financeiros a partir de 1º de janeiro de 1995.
 

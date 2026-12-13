@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6244"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6244/6244_texto_integral.pdf"
 sha256_fonte: "6c5a892e4859a93168060b24b2c271b6d300e25de2de25ec23b4f9214e9f2cfe"
-sha256_texto: "24d33fa2e32d8bcfe93bbb96262787979e0ecc71301a9972a2fd17531d633dbf"
+sha256_texto: "83bdbb3ab587f81936a4de02a9733e2ea51357504055260e045310b90dcdecb2"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 # 1o – A freqüência deverá ser comprovada bimestralmente, por atestado da direção da escola em que as crianças e adolescentes estiverem matriculados. # 2o – Será admitida a inscrição das crianças e adolescentes que não freqüentem escola, a partir do mês de outubro, ficando a sua permanência no programa, condicionada a matricula em escola, no ano letivo subseqüente ao da inscrição.
 
-**Artigo 5o** – Dar­se­á preferência de matricula as crianças e adolescentes, em situação de carência.
+**Artigo 5o** – Dar-se-á preferência de matricula as crianças e adolescentes, em situação de carência.
 
 **Artigo 6o** – O Poder Executivo regulamentará a “JAC”, por decreto, no prazo de 30 (trinta) dias a contar da publicação desta lei.
 

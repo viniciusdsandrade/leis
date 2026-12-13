@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2°.** Os tabelionatos de protestos de títulos e de outros documentos de dívidas ficam obrigados a recepcionar para protesto o crédito decorrente de aluguéis e de seus encargos, desde que provado por contrato escrito e ainda o crédito do condomínio, decorrente das quotas de rateio de despesas e da aplicação de multas, na forma da Lei ou convenção de condomínio, devidos pelo condômino ou possuidor da unidade.
 
-**Parágrafo único.** O protesto poderá ser tirado, além do devedor principal, contra qualquer dos co- devedores, constantes do documento, inclusive fiadores, desde que solicitado pelo apresentante.
+**Parágrafo único.** O protesto poderá ser tirado, além do devedor principal, contra qualquer dos co-devedores, constantes do documento, inclusive fiadores, desde que solicitado pelo apresentante.
 
 **Art. 3°.** °. Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 13 de julho de 2009, 121° da República. uno IVO NARCISO CASSOL Governador

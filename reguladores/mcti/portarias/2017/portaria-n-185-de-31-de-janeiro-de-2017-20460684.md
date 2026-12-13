@@ -27,7 +27,7 @@ Paragrafo Único- No desempenho de seus objetivos, á fundaçãocompete:
 
 I- Divulgar programas e informativos de interesse educativo,cientifico, tecnológico e cultural;
 
-II- Promover interna e externamente, as potencialidades cientificase artísticos- culturais das instituições de ensino de Uberlândiae região;
+II- Promover interna e externamente, as potencialidades cientificase artísticos-culturais das instituições de ensino de Uberlândiae região;
 
 III- Promover a divulgações de eventos do interesse da UniversidadeFederal de Uberlândia e região;
 
@@ -39,7 +39,7 @@ VI- Dar suporte a projetos de pesquisa, ensino e extensão ede desenvolvimento i
 
 propicias ao estabelecimento de relações com a sociedade, mercado,instituições;
 
-VII- Propiciar a veiculação de programas jornalísticos, bemcomo os de cunho artístico- cultural, fruto de produções laboratoriaise experimentais dos cursos, relacionados a atividade fim da fundaçãoRTU, da Universidade Federal de Uberlândia e demais instituições de
+VII- Propiciar a veiculação de programas jornalísticos, bemcomo os de cunho artístico-cultural, fruto de produções laboratoriaise experimentais dos cursos, relacionados a atividade fim da fundaçãoRTU, da Universidade Federal de Uberlândia e demais instituições de
 
 ensino superior de Uberlândia (MG), aprovados pelo Conselho deProgramação e Produção da RTU.
 

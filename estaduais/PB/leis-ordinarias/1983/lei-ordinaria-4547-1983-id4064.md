@@ -21,7 +21,7 @@ LEI N.° 4.547 , de 05 de de 19 83 Dezembro Autoriza o Poder Executivo a contrat
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contra tar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social-FAS, no valor equivalente a 39.860,59 (trin ta e nove mil, oitocentos e sessenta unidades e cinquenta e nove cente simos) de Obrigações Reajustáveis do Tesouro Nacional - ORTN, destina- do a implantação de 20 (vinte) Creches nos Municípios de Alagoinha, Alhan dra, Araçagi, Baia da Traição, Belẽm, Borborema, Cruz do Espírito San- to, Caiçara, Dona Ines, Itatuba, Jacaraú, Juarez Távora, Lagoa de Den- tro, Mataraca, Olho D'ãgua, Pirpirituba, Pitimbu, Remigio, Rio Tinto e São João do Cariri.
+**Art. 1º** - Fica o Poder Executivo autorizado a contra tar financiamento com a Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento Social-FAS, no valor equivalente a 39.860,59 (trin ta e nove mil, oitocentos e sessenta unidades e cinquenta e nove cente simos) de Obrigações Reajustáveis do Tesouro Nacional - ORTN, destinado a implantação de 20 (vinte) Creches nos Municípios de Alagoinha, Alhan dra, Araçagi, Baia da Traição, Belẽm, Borborema, Cruz do Espírito Santo, Caiçara, Dona Ines, Itatuba, Jacaraú, Juarez Távora, Lagoa de Dentro, Mataraca, Olho D'ãgua, Pirpirituba, Pitimbu, Remigio, Rio Tinto e São João do Cariri.
 
 **Art. 2º** - Para a garantia do principal e acessórios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto sobre Circulação de Mercadorias - ICM (ou Fundo de Participação dos Estados) durante o prazo de vigencia do contrato de financiamento autorizado por esta Lei.
 

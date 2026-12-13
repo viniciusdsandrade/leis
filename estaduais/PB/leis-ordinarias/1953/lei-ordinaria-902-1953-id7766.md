@@ -23,7 +23,7 @@ O Governador do Estado da Parabal Faço saber que o Poder Legislativo decreta e 
 
 **Art. 10** - Fica o Poder Executivo autorizado a doar ao Instituto de Aposentadoria e Pensões dos Empregados em Transportes e Cargas (IAPETEC), cinquenta (50) lotes de terreno, situados à rua Generino Maciel, nesta Capital e adquiridos para o fim exclusivo de neles serem construídas cinquenta (50) casas destinadas aos associados do Sindicato de Condutores de Veícu - los Rodoviários de João Pessoa.
 
-**Art. 20** - 0 1móvel doado reverterá, automàti- camente, ao patrimônio estadual, se no prazo de um (1) aho não efetuar o IAPETEC a construção das casas referidas no ar tigo le desta Lei.
+**Art. 20** - 0 1móvel doado reverterá, automàticamente, ao patrimônio estadual, se no prazo de um (1) aho não efetuar o IAPETEC a construção das casas referidas no ar tigo le desta Lei.
 
 **Art. 3º** - Revogam-se as disposições em contré I10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Julho de 1953; 650 da Proclamação da Repú - blica. Atuauds de hina o9s
 

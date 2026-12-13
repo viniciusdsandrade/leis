@@ -11,25 +11,27 @@ versao_texto: "texto integral anexado no SAPL municipal; 21.0.000101784-2"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/46756"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2023/46756/980_-_r0345-23_-_plce_009-23_-_cria_o_cargo_em_comissao_de_encarregado_de_protecao_de_dados_pessoais_-_21.0.000101784-2.docx"
 sha256_fonte: "068f4945d328c3e48d62519396df66832e58a7af30465f401c4f698bd2969e0c"
-sha256_texto: "3852783d5e34fb805cba2e558487a10f2243bb5ef83d0f634a0aa637a2c9a540"
+sha256_texto: "f1407547ebd46e241ce425a6070c82ae8d517f020bd0f1fa486bb6baf5271be6"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 980, de 14 de julho de 2023
 
-LEI COMPLEMENTAR Nº 980, DE 14 DE JULHO DE 2023.
+**LEI COMPLEMENTAR Nº 980, DE 14 DE JULHO DE 2023.**
 
-Cria o cargo em comissão de Encarregado de Proteção de Dados Pessoais na letra “c” e inclui a descrição do Posto de Confiança de Encarregado de Proteção de Dados Pessoais na letra “d”, ambos no Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores; e inclui al. f no inc. VIII do caput do art. 4-A da Lei Complementar nº 810, de 4 de janeiro de 2017, e alterações posteriores, estabelecendo desenvolver atividades voltadas à conformidade da Administração Pública Municipal com a legislação de proteção de dados pessoais e fomentar a política de proteção de dados pessoais no âmbito do Município de Porto Alegre como competência da Secretaria Municipal de Transparência e Controladoria.
+**Cria o cargo em comissão de Encarregado de Proteção de Dados Pessoais na letra “c” e inclui a descrição do Posto de Confiança de Encarregado de Proteção de Dados Pessoais na letra “d”, ambos no Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores; e inclui al. *f* no inc. VIII do *caput* do art. 4-A da Lei Complementar nº 810, de 4 de janeiro de 2017, e alterações posteriores, estabelecendo desenvolver atividades voltadas à conformidade da Administração Pública Municipal com a legislação de proteção de dados pessoais e fomentar a política de proteção de dados pessoais no âmbito do Município de Porto Alegre como competência da Secretaria Municipal de Transparência e Controladoria.**
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-##### Seção I Da Criação do Cargo
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+##### Seção I — Da Criação do Cargo
 
 **Art. 1º** Fica criado o cargo em comissão de Encarregado de Proteção de Dados Pessoais, código 1.1.2.7, na letra “c” do Anexo I da Lei nº 6.309, de 28 de dezembro de 1988, e alterações posteriores, lotado na Secretaria Municipal de Transparência e Controladoria (SMTC).
 
 **Art. 2º** Fica incluída a descrição do Posto de Confiança (PC) de Encarregado de Proteção de Dados Pessoais na letra “d” do Anexo I da Lei nº 6.309, de 1988, e alterações posteriores, , conforme o Anexo desta Lei Complementar.
 
-##### Seção II Do Cargo
+##### Seção II — Do Cargo
 
 **Art. 3º** O Encarregado de Proteção de Dados Pessoais:
 
@@ -57,7 +59,7 @@ VII – exercer outras atividades correlatas ou que lhe forem cometidas.
 
 **Parágrafo único.** Ato do Executivo Municipal disporá sobre as demais atribuições do Encarregado de Proteção de Dados Pessoais.
 
-##### Seção III Da Direção do Tratamento dos Dados Pessoais
+##### Seção III — Da Direção do Tratamento dos Dados Pessoais
 
 **Art. 5º** A coordenação das atividades para garantir a conformidade da Administração Pública Municipal com a legislação de proteção dos dados pessoais será de responsabilidade do Encarregado de Proteção de Dados Pessoais, nomeado pelo Prefeito.
 
@@ -71,13 +73,13 @@ I – acesso direto à alta administração;
 
 II – pronto apoio das unidades administrativas no atendimento das solicitações de informações; e
 
-III – contínuo aperfeiçoamento relacionado aos temas de privacidade e proteção de dados pessoais, de acordo com os conhecimentos elencados no inc. I do caput do art. 3º desta Lei Complementar e observada a disponibilidade orçamentária e financeira da Prefeitura.
+III – contínuo aperfeiçoamento relacionado aos temas de privacidade e proteção de dados pessoais, de acordo com os conhecimentos elencados no inc. I do *caput* do art. 3º desta Lei Complementar e observada a disponibilidade orçamentária e financeira da Prefeitura.
 
-**Parágrafo único.** Para fins do inc. I do caput deste artigo, considera-se como alta administração os Secretários Municipais, o Procurador-Geral do Município e Presidentes e Diretores da Administração Pública Indireta.
+**Parágrafo único.** Para fins do inc. I do *caput* deste artigo, considera-se como alta administração os Secretários Municipais, o Procurador-Geral do Município e Presidentes e Diretores da Administração Pública Indireta.
 
-##### Seção IV Das Disposições Finais
+##### Seção IV — Das Disposições Finais
 
-**Art. 8º** Fica incluída al. f no inc. VIII do caput do art. 4º-A da Lei Complementar nº 810, de 4 de janeiro de 2017, e alterações posteriores, conforme segue:
+**Art. 8º** Fica incluída al. *f* no inc. VIII do *caput* do art. 4º-A da Lei Complementar nº 810, de 4 de janeiro de 2017, e alterações posteriores, conforme segue:
 
 “Art. 4º-A .................................................................................................................
 
@@ -99,11 +101,15 @@ f) desenvolver atividades voltadas à conformidade da Administração Pública M
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 14 de julho de 2023.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 
 ## ANEXO
 
@@ -115,7 +121,7 @@ d) .............................................................................
 
 ....................................................................................................................................
 
-62. Descrição do PC de Encarregado de Proteção de Dados Pessoais:
+62\. Descrição do PC de Encarregado de Proteção de Dados Pessoais:
 
 I – denominação: Encarregado de Proteção de Dados Pessoais;
 

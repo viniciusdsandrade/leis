@@ -177,7 +177,7 @@ Valor Aprovado: R$ 616.776,16
 
 Prazo de Captação: 08/09/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto Ã© a continuidade - a partir da produção de novos episódios do podcast "Depois dos Créditos" que existe desde 2021. O podcast tem como objetivo principal a formação de público, seja ele especializado ou amante de audiovisual por meio de uma linguagem acessível e com humor, uma vez que o conteúdo é composto por análises técnicas de produtos audiovisuais e entrevistas com profissionais premiados e atuantes no mercado audiovisual brasileiro.
+Resumo do Projeto: O projeto é a continuidade - a partir da produção de novos episódios do podcast "Depois dos Créditos" que existe desde 2021. O podcast tem como objetivo principal a formação de público, seja ele especializado ou amante de audiovisual por meio de uma linguagem acessível e com humor, uma vez que o conteúdo é composto por análises técnicas de produtos audiovisuais e entrevistas com profissionais premiados e atuantes no mercado audiovisual brasileiro.
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
@@ -411,7 +411,7 @@ Valor Aprovado: R$ 1.120.012,25
 
 Prazo de Captação: 08/09/2025 à 31/12/2025
 
-Resumo do Projeto: O projeto "Formação Audiovisual para Todos - ABC Cursos de Cinema 2026" Ã© um projeto de educação gratuita em audiovisual, com metodologia própria e organizada por módulos, que objetiva a qualificação e inserção profissional de jovens e adultos de baixa renda do Brasil no setor audiovisual. O projeto tem como produtos: Oficina /Workshop/Seminário AUDIOVISUAL (principal) e Festival/Mostra - AUDIOVISUAL (secundário).
+Resumo do Projeto: O projeto "Formação Audiovisual para Todos - ABC Cursos de Cinema 2026" é um projeto de educação gratuita em audiovisual, com metodologia própria e organizada por módulos, que objetiva a qualificação e inserção profissional de jovens e adultos de baixa renda do Brasil no setor audiovisual. O projeto tem como produtos: Oficina /Workshop/Seminário AUDIOVISUAL (principal) e Festival/Mostra - AUDIOVISUAL (secundário).
 
 ÁREA: 2 Audiovisual (Artigo 18 , § 1º )
 
@@ -753,4 +753,4 @@ Valor Aprovado: R$ 811.559,32
 
 Prazo de Captação: 08/09/2025 à 31/12/2025
 
-Resumo do Projeto: Antes da Palavra, o Som" é um média-metragem documental de 70 minutos. Cinco músicos renomados, de estilos completamente distintos, são convidados a compor e gravar juntos uma música inédita. Eles nunca trabalharam lado a lado  até agora. O documentário acompanha esse encontro inédito desde o primeiro acorde até a estratégia de lançamento nas redes sociais, revelando bastidores raros da criação musical. Com câmeras registrando cada conversa, tentativa, erro e inspiração, "Primeiro Take" mergulha na essência do fazer musical: como nasce uma melodia? O que torna uma canção boa? Como diferentes visões artísticas encontram harmonia? Um registro visceral e íntimo sobre colaboração, criatividade e os caminhos da música no século XX.
+Resumo do Projeto: Antes da Palavra, o Som" é um média-metragem documental de 70 minutos. Cinco músicos renomados, de estilos completamente distintos, são convidados a compor e gravar juntos uma música inédita. Eles nunca trabalharam lado a lado — até agora. O documentário acompanha esse encontro inédito desde o primeiro acorde até a estratégia de lançamento nas redes sociais, revelando bastidores raros da criação musical. Com câmeras registrando cada conversa, tentativa, erro e inspiração, "Primeiro Take" mergulha na essência do fazer musical: como nasce uma melodia? O que torna uma canção boa? Como diferentes visões artísticas encontram harmonia? Um registro visceral e íntimo sobre colaboração, criatividade e os caminhos da música no século XX.

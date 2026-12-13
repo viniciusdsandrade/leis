@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR JOSE 
 fonte: "https://sapl.campinas.sp.leg.br/norma/37356"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37356/37356_texto_integral.pdf"
 sha256_fonte: "e57aca4cd6a90527831fcbdf1339162920e0f7ee41b34c161f972be9565b899a"
-sha256_texto: "41b3483a6f53dccbc618ae16bf35451fb9f4558a0c7eb951554b1d40738c75bd"
+sha256_texto: "b11b2295ace86144ab42cd42b98ebac14dc9d8c2fe9c4854919d33a070517fc1"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** De acordo com os artigos 6º/III - 31 e 37 §1º da Lei Federal nº 8.078/90, dentre outras informações, o consumidor tem direito de informações, de maneira ostensiva, sobre o preço do produto e/ou do serviço oferecido.
 
-**Parágrafo único** De acordo com o inciso VII do artigo 9º do Decreto Federal nº 5.903/06 conﬁ gura infração ao direito básico do consumidor a atribuição de preços distintos para o mesmo produto e/ou serviço, sujeitando o infrator às penalidades previstas na Lei Federal nº 8.078/90.
+**Parágrafo único** De acordo com o inciso VII do artigo 9º do Decreto Federal nº 5.903/06 configura infração ao direito básico do consumidor a atribuição de preços distintos para o mesmo produto e/ou serviço, sujeitando o infrator às penalidades previstas na Lei Federal nº 8.078/90.
 
 **Art. 3º** O Artigo 5º da Lei Federal nº 10.962/04 contém o seguinte teor:
 

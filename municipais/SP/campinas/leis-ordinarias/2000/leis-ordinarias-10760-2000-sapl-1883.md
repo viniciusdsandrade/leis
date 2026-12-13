@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/1883"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/1883/1883_texto_integral.pdf"
 sha256_fonte: "ed02c7f5e57170721f532283d9868cce475e6deafc70f7cb2cc4e8e64887c56c"
-sha256_texto: "fc9051a42dad47ff60f5a56398b516a4ef0bfe468725ad9e591edadbd2e19208"
+sha256_texto: "6fe3f8b009a4d837125d21592e3d77c3c735aa9733dd95c67fff8951ff8f125c"
 baixado_em: "2026-10-22"
 ---
 
@@ -345,33 +345,33 @@ CÓDIGO TÍTULO
 
 Órgão 01: CÂMARA MUNICIPAL
 
- Atribuições
+* Atribuições
 
- Legislar sobre tributos municipais, bem como autorizar isenções e anistias fiscais e a remissão de dívidas;  Votar o Plano Plurianual, a Lei de Diretrizes Orçamentárias e o Orçamento Anual, bem como autorizar a abertura de créditos suplementares e especiais;  Deliberar sobre obtenção e concessão de empréstimos e operações de crédito;
+* Legislar sobre tributos municipais, bem como autorizar isenções e anistias fiscais e a remissão de dívidas; * Votar o Plano Plurianual, a Lei de Diretrizes Orçamentárias e o Orçamento Anual, bem como autorizar a abertura de créditos suplementares e especiais; * Deliberar sobre obtenção e concessão de empréstimos e operações de crédito;
 
- Autorizar a concessão de auxílios e subvenções;
+* Autorizar a concessão de auxílios e subvenções;
 
- Autorizar a concessão de direito real de uso de bens municipais;
+* Autorizar a concessão de direito real de uso de bens municipais;
 
- Autorizar a concessão administrativa de uso de bens municipais;
+* Autorizar a concessão administrativa de uso de bens municipais;
 
- Autorizar a alienação de bens municipais;
+* Autorizar a alienação de bens municipais;
 
- Autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo;
+* Autorizar a aquisição de bens imóveis, salvo quando se tratar de doação sem encargo;
 
- Criar, alterar e extinguir cargos públicos e fixar os respectivos vencimentos, inclusive os dos servidores da Câmara;  Aprovar o Plano Diretor de Desenvolvimento Integrado;
+* Criar, alterar e extinguir cargos públicos e fixar os respectivos vencimentos, inclusive os dos servidores da Câmara; * Aprovar o Plano Diretor de Desenvolvimento Integrado;
 
- Autorizar Convênios com entidades públicas ou particulares e consórcios com outros municípios;
+* Autorizar Convênios com entidades públicas ou particulares e consórcios com outros municípios;
 
- Delimitar o perímetro urbano;
+* Delimitar o perímetro urbano;
 
- Autorizar a alteração da denominação de próprios, vias e logradouros públicos;
+* Autorizar a alteração da denominação de próprios, vias e logradouros públicos;
 
- Dar posse ao Prefeito e ao Vice-Prefeito quando eleitos, conhecer de sua renúncia e afasta-los definitivamente do exercício do cargo;  Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para afastamento do cargo;
+* Dar posse ao Prefeito e ao Vice-Prefeito quando eleitos, conhecer de sua renúncia e afasta-los definitivamente do exercício do cargo; * Conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores para afastamento do cargo;
 
- Autorizar o Prefeito, por necessidade de serviço, a ausentar-se do Município por mais de quinze dias;  Criar comissões de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros;  Conceder título de cidadão honorário ou qualquer outra honraria ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante decreto legislativo, aprovado pelo voto de, no mínimo, dois terços de seus membros;  Julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei;
+* Autorizar o Prefeito, por necessidade de serviço, a ausentar-se do Município por mais de quinze dias; * Criar comissões de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros; * Conceder título de cidadão honorário ou qualquer outra honraria ou homenagem a pessoas que reconhecidamente tenham prestado serviços ao Município, mediante decreto legislativo, aprovado pelo voto de, no mínimo, dois terços de seus membros; * Julgar o Prefeito, o Vice-Prefeito e os Vereadores, nos casos previstos em lei;
 
- Analisar e julgar as contas do Prefeito e da Mesa.
+* Analisar e julgar as contas do Prefeito e da Mesa.
 
 Legislação
 
@@ -409,15 +409,15 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 02: GABINETE DO PREFEITO
 
- Atribuições
+* Atribuições
 
- Assessorar administrativamente o Prefeito Municipal através das unidades administrativas que o integram nas atividades próprias do Gabinete;  Coordenar as relações institucionais entre o Poder Executivo Municipal e os demais Poderes Públicos em todas as esferas de governos;  Coordenar as relações político-administrativas com outros Municípios e com entidades privadas ou governamentais;  Obter, elaborar e prestar as informações requeridas pela Câmara Municipal;
+* Assessorar administrativamente o Prefeito Municipal através das unidades administrativas que o integram nas atividades próprias do Gabinete; * Coordenar as relações institucionais entre o Poder Executivo Municipal e os demais Poderes Públicos em todas as esferas de governos; * Coordenar as relações político-administrativas com outros Municípios e com entidades privadas ou governamentais; * Obter, elaborar e prestar as informações requeridas pela Câmara Municipal;
 
- Promover o atendimento de autoridades e do público em geral;
+* Promover o atendimento de autoridades e do público em geral;
 
- Formular e implementar, em conjunto com os demais órgãos da administração política de informatização dos serviços públicos;  Promover a comunicação social do Governo Municipal;
+* Formular e implementar, em conjunto com os demais órgãos da administração política de informatização dos serviços públicos; * Promover a comunicação social do Governo Municipal;
 
- Manter permanente organização do Sistema Municipal de Defesa Civil provendo os meios materiais e de pessoal necessário a seus fins.
+* Manter permanente organização do Sistema Municipal de Defesa Civil provendo os meios materiais e de pessoal necessário a seus fins.
 
 Legislação
 
@@ -463,21 +463,21 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 03: SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO
 
- Atribuições
+* Atribuições
 
- Definir para a Administração Direta, relativas a suprimentos e estocagem de materiais;
+* Definir para a Administração Direta, relativas a suprimentos e estocagem de materiais;
 
- Normatizar os procedimentos de controle e gestão na área de suprimentos;
+* Normatizar os procedimentos de controle e gestão na área de suprimentos;
 
- Administrar o Paço Municipal;
+* Administrar o Paço Municipal;
 
- Desenvolver a política de vigilância dos próprios municipais;
+* Desenvolver a política de vigilância dos próprios municipais;
 
- Controlar o patrimônio mobiliário;
+* Controlar o patrimônio mobiliário;
 
- Definir normas e gerenciar os assuntos referentes a transportes internos;
+* Definir normas e gerenciar os assuntos referentes a transportes internos;
 
- Promover a auditoria interna de processos licitatórios, bem como do contratos deles decorrentes, em consonância com as normas legais em vigor;  Atender às solicitações do Tribunal de Contas do Estado.
+* Promover a auditoria interna de processos licitatórios, bem como do contratos deles decorrentes, em consonância com as normas legais em vigor; * Atender às solicitações do Tribunal de Contas do Estado.
 
 Legislação
 
@@ -521,21 +521,21 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 04: SECRETARIA MUNICIPAL DE ASSUNTOS JURÍDICOS E DE CIDADANIA
 
- Atribuições
+* Atribuições
 
- Realizar a defesa da Municipalidade em juízo;
+* Realizar a defesa da Municipalidade em juízo;
 
- Promover assessoramento e consultoria aos órgãos da Administração Direta, emitindo pareceres e exames de legalidade para interpretação de normas jurídicas;  Elaborar projetos de lei, mensagens, decretos e razões de veto;
+* Promover assessoramento e consultoria aos órgãos da Administração Direta, emitindo pareceres e exames de legalidade para interpretação de normas jurídicas; * Elaborar projetos de lei, mensagens, decretos e razões de veto;
 
- Dirigir comissões de inquérito e sindicância;
+* Dirigir comissões de inquérito e sindicância;
 
- Realizar estudos jurídicos institucionais;
+* Realizar estudos jurídicos institucionais;
 
- Administrar, manter e atualizar a documentação legal da Administração Municipal;
+* Administrar, manter e atualizar a documentação legal da Administração Municipal;
 
- Supervisionar os serviços de proteção ao consumidor;
+* Supervisionar os serviços de proteção ao consumidor;
 
- Realizar atendimento direito aos cidadãos enquanto sujeitos de direito e deveres, promovendo sua orientação e proteção em termos institucionais, nos limites estabelecidos na legislação específica em vigor;  Promover ações de defesa do consumidor, assistência jurídica básica e de proteção contra as discriminações;  Promover a valorização da dignidade da pessoa humana e desenvolver os valores fundamentais da cidadania
+* Realizar atendimento direito aos cidadãos enquanto sujeitos de direito e deveres, promovendo sua orientação e proteção em termos institucionais, nos limites estabelecidos na legislação específica em vigor; * Promover ações de defesa do consumidor, assistência jurídica básica e de proteção contra as discriminações; * Promover a valorização da dignidade da pessoa humana e desenvolver os valores fundamentais da cidadania
 
 Legislação:
 
@@ -593,17 +593,17 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 05: SECRETARIA MUNICIPAL DE FINANÇAS
 
- Atribuições
+* Atribuições
 
- Formulação da política tributária;
+* Formulação da política tributária;
 
- Controlar e gerenciar a arrecadação orçamentária e extra-orçamentária e os pagamentos devidos pelo tesouro municipal;  Promover cobrança amigável e judicial da Dívida Ativa;
+* Controlar e gerenciar a arrecadação orçamentária e extra-orçamentária e os pagamentos devidos pelo tesouro municipal; * Promover cobrança amigável e judicial da Dívida Ativa;
 
- Coordenar a elaboração do Plano Plurianual, a Lei de Diretrizes Orçamentárias e dos Orçamentos Anuais;  Executar e acompanhar os orçamentos anuais, bem como realizar todos os retros (pág. 39 verso) demonstrativos contábeis;  Emitir e controlar documentos relativos às receitas mobiliárias e imobiliárias;
+* Coordenar a elaboração do Plano Plurianual, a Lei de Diretrizes Orçamentárias e dos Orçamentos Anuais; * Executar e acompanhar os orçamentos anuais, bem como realizar todos os retros (pág. 39 verso) demonstrativos contábeis; * Emitir e controlar documentos relativos às receitas mobiliárias e imobiliárias;
 
- Definir diretrizes para a captação de recursos junto a terceiros;
+* Definir diretrizes para a captação de recursos junto a terceiros;
 
- Manter contatos nos níveis municipal, estadual e federal em assuntos relacionados com sua área de atuação.
+* Manter contatos nos níveis municipal, estadual e federal em assuntos relacionados com sua área de atuação.
 
 Legislação
 
@@ -659,15 +659,15 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 06: SECRETARIA MUNICIPAL DE RECURSOS HUMANOS
 
- Atribuições
+* Atribuições
 
- Formular as políticas de recursos humanos;
+* Formular as políticas de recursos humanos;
 
- Promover e administrar políticas de benefícios;
+* Promover e administrar políticas de benefícios;
 
- Desenvolver e aprimorar a estrutura organizacional da Administração Direta e Indireta;
+* Desenvolver e aprimorar a estrutura organizacional da Administração Direta e Indireta;
 
- Estabelecer e implementar políticas de desenvolvimento gerencial e capacitação profissional de servidores municipais;  Aperfeiçoar as relações de trabalho e coordenar as relações sindicais.
+* Estabelecer e implementar políticas de desenvolvimento gerencial e capacitação profissional de servidores municipais; * Aperfeiçoar as relações de trabalho e coordenar as relações sindicais.
 
 Legislação
 
@@ -733,9 +733,9 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 07: SECRETARIA MUNICIPAL DE EDUCAÇÃO
 
- Atribuições
+* Atribuições
 
- Definir a Política Municipal de Educação, em consonância com as diretrizes estabelecidas na legislação municipal, estadual e federal pertinentes;  Assegurar o ensino público de qualidade e a democratização da educação infantil, do ensino fundamental e supletivo.
+* Definir a Política Municipal de Educação, em consonância com as diretrizes estabelecidas na legislação municipal, estadual e federal pertinentes; * Assegurar o ensino público de qualidade e a democratização da educação infantil, do ensino fundamental e supletivo.
 
 Legislação
 
@@ -797,9 +797,9 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 08: SECRETARIA MUNICIPAL DE SAÚDE
 
- Atribuições
+* Atribuições
 
- Definir e implementar, em conjunto com outras instâncias previstas em lei, a Política Municipal de Saúde (pág. 34 verso);  Planejar, coordenar e executar de forma centralizada ou descentralizada as ações ?????? saúde (pág. 34 verso), de acordo com as diretrizes do Sistema Único de Saúde;  Gerenciar e administrar o Fundo Municipal de Saúde.
+* Definir e implementar, em conjunto com outras instâncias previstas em lei, a Política Municipal de Saúde (pág. 34 verso); * Planejar, coordenar e executar de forma centralizada ou descentralizada as ações ?????? saúde (pág. 34 verso), de acordo com as diretrizes do Sistema Único de Saúde; * Gerenciar e administrar o Fundo Municipal de Saúde.
 
 Legislação
 
@@ -865,9 +865,9 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 09: SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL
 
- Atribuições
+* Atribuições
 
- Planejar, organizar e implementar a Política Municipal de Assistência Social, englobando as ações, atividades e projetos e tendo como diretrizes básicas o processo de descentralização e participação da área de assistência social;  Elaborar, anualmente, o plano Municipal de Assistência Social , com a respectiva programação e orçamentação das atividades e projetos nele inseridos;  Cumprir e fazer cumprir as disposições constantes da Lei Orgânica de Assistência Social – LOAS e do Estatuto da Criança e do Adolescente, no âmbito do Município;  Gerir o Fundo Municipal de Assistência Social, executando sua programação orçamentária e financeira, na forma da lei;  Buscar, junto a outras esferas de governo, os entendimentos e meios necessários à aplicação das políticas de assistência social no Município;  Dar suporte administrativo e facilitar aos conselhos municipais da área de assistência social o cumprimento de suas finalidades e atribuições;
+* Planejar, organizar e implementar a Política Municipal de Assistência Social, englobando as ações, atividades e projetos e tendo como diretrizes básicas o processo de descentralização e participação da área de assistência social; * Elaborar, anualmente, o plano Municipal de Assistência Social , com a respectiva programação e orçamentação das atividades e projetos nele inseridos; * Cumprir e fazer cumprir as disposições constantes da Lei Orgânica de Assistência Social – LOAS e do Estatuto da Criança e do Adolescente, no âmbito do Município; * Gerir o Fundo Municipal de Assistência Social, executando sua programação orçamentária e financeira, na forma da lei; * Buscar, junto a outras esferas de governo, os entendimentos e meios necessários à aplicação das políticas de assistência social no Município; * Dar suporte administrativo e facilitar aos conselhos municipais da área de assistência social o cumprimento de suas finalidades e atribuições;
 
 Legislação
 
@@ -915,19 +915,19 @@ TOTAL 19.300.260
 
 Órgão 10: SECRETARIA MUNICIPAL DE OBRAS, SERVIÇOS PÚBLICOS E PROJETOS
 
- Atribuições
+* Atribuições
 
- Atualizar e garantir o cumprimento do Código de Obras do Município;
+* Atualizar e garantir o cumprimento do Código de Obras do Município;
 
- Desenvolver e supervisionar a execução de projetos relativos a obras públicas municipais;
+* Desenvolver e supervisionar a execução de projetos relativos a obras públicas municipais;
 
- Acompanhar e fiscalizar obras particulares;
+* Acompanhar e fiscalizar obras particulares;
 
- Definir diretrizes para manutenção da cidade;
+* Definir diretrizes para manutenção da cidade;
 
- Realizar a construção e manutenção de parques, jardins, áreas verdes e afins;
+* Realizar a construção e manutenção de parques, jardins, áreas verdes e afins;
 
- Definir política de limpeza urbana, administrar a coleta e destinação final de resíduos não industriais;  Executar serviços de varrição das vias públicas e limpeza de bocas de lobo, canalizações com diâmetro superior a 0,60 m;  Dar apoio operacional a outros órgãos da Administração Municipal Direta e Indireta por meio dos serviços realizados em suas oficinas;  Administrar contratos de locação de máquinas e equipamentos pesados, de coleta e remoção de resíduos não industriais e outros relativos a sua área de atuação;  Gerenciar e supervisionar as Administrações Regionais e Sub-Prefeituras.
+* Definir política de limpeza urbana, administrar a coleta e destinação final de resíduos não industriais; * Executar serviços de varrição das vias públicas e limpeza de bocas de lobo, canalizações com diâmetro superior a 0,60 m; * Dar apoio operacional a outros órgãos da Administração Municipal Direta e Indireta por meio dos serviços realizados em suas oficinas; * Administrar contratos de locação de máquinas e equipamentos pesados, de coleta e remoção de resíduos não industriais e outros relativos a sua área de atuação; * Gerenciar e supervisionar as Administrações Regionais e Sub-Prefeituras.
 
 Legislação
 
@@ -1041,15 +1041,15 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 11: SECRETARIA MUNICIPAL DE CULTURA, ESPORTES E TURISMO
 
- Atribuições
+* Atribuições
 
- Definir e implementar políticas objetivando democratizar o acesso a bens culturais, esportivos e turísticos do município;  Estabelecer a política de preservação e valorização do Patrimônio Cultural;
+* Definir e implementar políticas objetivando democratizar o acesso a bens culturais, esportivos e turísticos do município; * Estabelecer a política de preservação e valorização do Patrimônio Cultural;
 
- Implementar e atualizar banco de dados relativos à área cultural do município;
+* Implementar e atualizar banco de dados relativos à área cultural do município;
 
- Planejar os controles de pessoal e de suprimentos;
+* Planejar os controles de pessoal e de suprimentos;
 
- Divulgar programas, projetos, estatísticas e indicadores culturais, turísticos e relativos a esportes, no âmbito do município;
+* Divulgar programas, projetos, estatísticas e indicadores culturais, turísticos e relativos a esportes, no âmbito do município;
 
 Legislação
 
@@ -1143,11 +1143,11 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 12: SECRETARIA MUNICIPAL DE TRANSPORTES
 
- Atribuições
+* Atribuições
 
- Planejar, gerenciar e operar o sistema de trânsito e transporte público do município (este compreendendo os subsistemas de transporte coletivo, transporte geral, viário e circulação), de forma direta ou por intermédio de entidades da Administração Municipal Indireta, objetivando melhorar a qualidade de vida da população;  Viabilizar a política municipal de trânsito e transportes, fixando prioridades, diretrizes, normas e padrões;  Controlar e fiscalizar os sistemas de trânsito e transporte público;
+* Planejar, gerenciar e operar o sistema de trânsito e transporte público do município (este compreendendo os subsistemas de transporte coletivo, transporte geral, viário e circulação), de forma direta ou por intermédio de entidades da Administração Municipal Indireta, objetivando melhorar a qualidade de vida da população; * Viabilizar a política municipal de trânsito e transportes, fixando prioridades, diretrizes, normas e padrões; * Controlar e fiscalizar os sistemas de trânsito e transporte público;
 
- Promover convênios e consórcios com instituições diversas, relativos às questões de trânsito e transporte.
+* Promover convênios e consórcios com instituições diversas, relativos às questões de trânsito e transporte.
 
 Legislação
 
@@ -1197,17 +1197,17 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 13: SECRETARIA MUNICIPAL DE PLANEJAMENTO. DESENVOLVIMENTO URBANO E MEIO AMBIENTE
 
- Atribuições
+* Atribuições
 
- Definir e implementar programas e projetos de desenvolvimento do município, abrangendo as áreas de desenvolvimento de meio ambiente, desenvolvimento físico-territorial e urbanístico;  Promover a integração metropolitana e fomento ao desenvolvimento econômico;
+* Definir e implementar programas e projetos de desenvolvimento do município, abrangendo as áreas de desenvolvimento de meio ambiente, desenvolvimento físico-territorial e urbanístico; * Promover a integração metropolitana e fomento ao desenvolvimento econômico;
 
- Estudar e propor áreas de proteção ambiental e de recomposição de vegetação ciliar no âmbito do Município;  Avaliar as políticas públicas com influência no Município, em especial quanto ao impacto ambiental;  Formular e propor um Código Ambiental Municipal;
+* Estudar e propor áreas de proteção ambiental e de recomposição de vegetação ciliar no âmbito do Município; * Avaliar as políticas públicas com influência no Município, em especial quanto ao impacto ambiental; * Formular e propor um Código Ambiental Municipal;
 
- Sugerir, no planejamento do uso do solo municipal, instrumentos de melhora da qualidade ambiental;  Promover a articulação e a integração dos diversos órgãos da administração nos três níveis de governo, no que concerne às ações de defesa do meio ambiente;  Promover estudos, normas e padrões de planejamento ambiental e urbano;
+* Sugerir, no planejamento do uso do solo municipal, instrumentos de melhora da qualidade ambiental; * Promover a articulação e a integração dos diversos órgãos da administração nos três níveis de governo, no que concerne às ações de defesa do meio ambiente; * Promover estudos, normas e padrões de planejamento ambiental e urbano;
 
- Desenvolver os planos locais de Gestão Urbana, conforme as diretrizes estabelecidas no Plano Diretor do Município;  Sistematizar as informações da Prefeitura Municipal na área de sua atuação;
+* Desenvolver os planos locais de Gestão Urbana, conforme as diretrizes estabelecidas no Plano Diretor do Município; * Sistematizar as informações da Prefeitura Municipal na área de sua atuação;
 
- Formular e propor alterações e normas quanto a Estudos de Impacto Ambiental – EIA, Relatórios de Impacto Ambiental – RIMA e Estudos de Impacto de Vizinhança – RIVE;  Estabelecer os termos de referência dos aspectos ambientais para os planos, programas e projetos de outras áreas da administração municipal.
+* Formular e propor alterações e normas quanto a Estudos de Impacto Ambiental – EIA, Relatórios de Impacto Ambiental – RIMA e Estudos de Impacto de Vizinhança – RIVE; * Estabelecer os termos de referência dos aspectos ambientais para os planos, programas e projetos de outras áreas da administração municipal.
 
 Legislação
 
@@ -1287,9 +1287,9 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 14: SECRETARIA MUNICIPAL DE COOPERAÇÃO INTERNACIONAL
 
- Atribuições
+* Atribuições
 
- Definir e implementar políticas de captação de recursos financeiros internacionais destinados a projetos de desenvolvimento econômico no município.  Formular e desenvolver projetos de cooperação internacional, que ampliem os investimentos diretos a serem realizados no município;  Fomentar o desenvolvimento econômico do município;
+* Definir e implementar políticas de captação de recursos financeiros internacionais destinados a projetos de desenvolvimento econômico no município. * Formular e desenvolver projetos de cooperação internacional, que ampliem os investimentos diretos a serem realizados no município; * Fomentar o desenvolvimento econômico do município;
 
 Legislação
 
@@ -1335,15 +1335,15 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 15: SECRETARIA MUNICIPAL DE HABITAÇÃO
 
- Atribuições
+* Atribuições
 
- Formular diretrizes da política municipal de habitação;
+* Formular diretrizes da política municipal de habitação;
 
- Promover a participação da iniciativa privada e de outras organizações para viabilizar programas conjuntos na área habitacional;  Estimular a constituição de cooperativas e similares, apoiar o desenvolvimento de tecnologia alternativas para habitação;  Desenvolver estudos e pesquisas quanto à realidade sócio-econômica e habitacional do município;  Desenvolver projetos residenciais, de loteamentos populares e de urbanização de favelas e ocupações;  Supervisionar o FUNDAP – Fundo de Apoio à População de Sub-Habitação Urbana;
+* Promover a participação da iniciativa privada e de outras organizações para viabilizar programas conjuntos na área habitacional; * Estimular a constituição de cooperativas e similares, apoiar o desenvolvimento de tecnologia alternativas para habitação; * Desenvolver estudos e pesquisas quanto à realidade sócio-econômica e habitacional do município; * Desenvolver projetos residenciais, de loteamentos populares e de urbanização de favelas e ocupações; * Supervisionar o FUNDAP – Fundo de Apoio à População de Sub-Habitação Urbana;
 
- Formular projetos e orçamentos captação de recursos voltados para programas habitacionais destinados à população de baixa renda;  Implementar projetos de regularização jurídica de áreas ocupadas;
+* Formular projetos e orçamentos captação de recursos voltados para programas habitacionais destinados à população de baixa renda; * Implementar projetos de regularização jurídica de áreas ocupadas;
 
- Monitorar áreas de risco para reassentamentos;
+* Monitorar áreas de risco para reassentamentos;
 
 Legislação
 
@@ -1389,11 +1389,11 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 16: SECRETARIA MUNICIPAL DE COOPERAÇÃO NOS ASSUNTOS DE SEGURANÇA PÚBLICA
 
- Atribuições
+* Atribuições
 
- Formular uma política de cooperação e integração na área de segurança pública, dentro do âmbito do município;
+* Formular uma política de cooperação e integração na área de segurança pública, dentro do âmbito do município;
 
- Fomentar a ação conjunta de todos os setores ligados aos assuntos de segurança pública, entre os quais o Poder Judiciário, Ministério Público, Polícias Civil e Militar, bem como junto a entidades governamentais e não governamentais, cujos trabalhos sejam relacionados diretamente com problemas sociais e, indiretamente, com a segurança pública.
+* Fomentar a ação conjunta de todos os setores ligados aos assuntos de segurança pública, entre os quais o Poder Judiciário, Ministério Público, Polícias Civil e Militar, bem como junto a entidades governamentais e não governamentais, cujos trabalhos sejam relacionados diretamente com problemas sociais e, indiretamente, com a segurança pública.
 
 Legislação
 
@@ -1441,9 +1441,9 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 17: ENCARGOS GERAIS DO MUNICÍPIO
 
- Atribuições
+* Atribuições
 
- Trata-se de um “órgão”criado apenas para fins orçamentários e financeiros, não sendo, na realidade, uma Secretaria do Município;  Foi criado com o fim de nele serem alocados os recursos destinados às despesas de responsabilidade geral da Prefeitura, que não possam ser enquadradas especificamente nas Secretarias, tais como o Serviço da Dívida, Contribuição para o PASEP, Requisitórios Judiciais. Etc.
+* Trata-se de um “órgão”criado apenas para fins orçamentários e financeiros, não sendo, na realidade, uma Secretaria do Município; * Foi criado com o fim de nele serem alocados os recursos destinados às despesas de responsabilidade geral da Prefeitura, que não possam ser enquadradas especificamente nas Secretarias, tais como o Serviço da Dívida, Contribuição para o PASEP, Requisitórios Judiciais. Etc.
 
 Legislação
 
@@ -1531,9 +1531,9 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 18: ENCARGOS DO SISTEMA DE PREVIDÊNCIA DOS SERVIDORES - SPS
 
- Atribuições
+* Atribuições
 
- Trata-se de um “órgão” criado para alocação das dotações correspondentes ao sistema de Previdência dos Servidores Municipais, com finalidade apenas orçamentária e financeira, não sendo, na realidade, uma Secretaria do Município;  O gerenciamento dessas dotações, bem como a ordenação e pagamento das respectivas despesas pertencem à Secretaria Municipal de Finanças e Recursos Humanos, conforme disposto na Lei nº 8.442, de 15 de agosto de 1.995.
+* Trata-se de um “órgão” criado para alocação das dotações correspondentes ao sistema de Previdência dos Servidores Municipais, com finalidade apenas orçamentária e financeira, não sendo, na realidade, uma Secretaria do Município; * O gerenciamento dessas dotações, bem como a ordenação e pagamento das respectivas despesas pertencem à Secretaria Municipal de Finanças e Recursos Humanos, conforme disposto na Lei nº 8.442, de 15 de agosto de 1.995.
 
 Legislação
 
@@ -1587,13 +1587,13 @@ CÓDIGO ESPECIFICAÇÃO ELEMENTO SUBCATEGORIA CATEGORIA 3.0.0.0 DESPESAS CORRENT
 
 Órgão 19: FUSSCAMP – GABINETE DA PRIMEIRA DAMA
 
- Atribuições
+* Atribuições
 
- Assessorar administrativamente a Primeira Dama nas atividades próprias do Gabinete;
+* Assessorar administrativamente a Primeira Dama nas atividades próprias do Gabinete;
 
- Assessorar o Gabinete no planejamento, controle e acompanhamento da execução orçamentária da Secretaria;  Elaborar estudo, pesquisas e projetos pertinentes ao campo funcional da Pasta;
+* Assessorar o Gabinete no planejamento, controle e acompanhamento da execução orçamentária da Secretaria; * Elaborar estudo, pesquisas e projetos pertinentes ao campo funcional da Pasta;
 
- Propor convênios com órgãos entidades de âmbito estadual e federal que atuem na área social. com a finalidade de obter assessoramento e suporte ao desenvolvimento dos projetos a serem desenvolvidos pela Pasta.
+* Propor convênios com órgãos entidades de âmbito estadual e federal que atuem na área social. com a finalidade de obter assessoramento e suporte ao desenvolvimento dos projetos a serem desenvolvidos pela Pasta.
 
 Legislação
 
@@ -1687,21 +1687,21 @@ BENEFÍCIOS PREVIDENCIÁRIOS A CONTA DO FCP 2402 26 32.487.360 PREVIDÊNCIA E AS
 
 ORÇAMENTOS DAS AUTARQUIAS E FUNDAÇÕES
 
- HOSPITAL MUNICIPAL DR. MÁRIO GATTI
+• HOSPITAL MUNICIPAL DR. MÁRIO GATTI
 
- SERVIÇOS TÉCNICOS GERAIS – SETEC
+• SERVIÇOS TÉCNICOS GERAIS – SETEC
 
- CAIXA DE ASSISTÊNCIA E PREVIDÊNCIA DOS SERVIDORES DA CÂMARA MUNICIPAL
+• CAIXA DE ASSISTÊNCIA E PREVIDÊNCIA DOS SERVIDORES DA CÂMARA MUNICIPAL
 
- FUNDAÇÃO MUNICIPAL PARA EDUCAÇÃO COMUNITÁRIA
+• FUNDAÇÃO MUNICIPAL PARA EDUCAÇÃO COMUNITÁRIA
 
- FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA
+• FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA
 
 CAIXA DE ASSISTÊNCIA E PREVIDÊNCIA DOS SERVIDORES DA CÂMARA MUNICIPAL
 
 Atribuições
 
- Assegurar a seus contribuintes, servidores da Câmara Municipal e seus dependentes a pensão vitalícia e a prestação de serviços que visem à proteção de sua saúde e ao seu bem estar.
+* Assegurar a seus contribuintes, servidores da Câmara Municipal e seus dependentes a pensão vitalícia e a prestação de serviços que visem à proteção de sua saúde e ao seu bem estar.
 
 Legislação
 
@@ -1709,7 +1709,7 @@ Resoluções: 313/65 ( Câmara Municipal de Campinas)
 
 Leis: 3266/65 e 8442/95.
 
- Promover o desenvolvimento de atividades educacionais básicas, seguindo orientação comunitária relativa a programas de alfabetização e educação básica de jovens e adultos e pré-escola e a implantação de cursos profissionalizantes, atendendo a situações emergenciais da Secretaria da Educação.
+* Promover o desenvolvimento de atividades educacionais básicas, seguindo orientação comunitária relativa a programas de alfabetização e educação básica de jovens e adultos e pré-escola e a implantação de cursos profissionalizantes, atendendo a situações emergenciais da Secretaria da Educação.
 
 Legislação
 
@@ -1721,7 +1721,7 @@ FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA
 
 Atribuições
 
- Administrar a reserva florestal desmembrada da Fazenda Santa Genebra, preservando a mata que a constitui, possibilitando a realização de estudos, pesquisas e outras atividades de caráter científico e cultural.
+* Administrar a reserva florestal desmembrada da Fazenda Santa Genebra, preservando a mata que a constitui, possibilitando a realização de estudos, pesquisas e outras atividades de caráter científico e cultural.
 
 Legislação
 
@@ -1791,7 +1791,7 @@ FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA
 
 Atribuições
 
- Administrar a reserva florestal desmembrada da Fazenda Santa Genebra, preservando a mata que a constitui, possibilitando a realização de estudos, pesquisas e outras atividades de caráter científico e cultural.
+* Administrar a reserva florestal desmembrada da Fazenda Santa Genebra, preservando a mata que a constitui, possibilitando a realização de estudos, pesquisas e outras atividades de caráter científico e cultural.
 
 Legislação
 
@@ -1841,7 +1841,7 @@ FUNDAÇÃO MUNICIPAL PARA EDUCAÇÃO COMUNITÁRIA – FUMEC
 
 Atribuições
 
- Promover o desenvolvimento de atividades educacionais básicas, seguindo orientação comunitária relativa a programas de alfabetização e educação básica de jovens e adultos e pré-escola e a implantação de cursos profissionalizantes, atendendo a situações emergenciais da Secretaria da Educação.
+* Promover o desenvolvimento de atividades educacionais básicas, seguindo orientação comunitária relativa a programas de alfabetização e educação básica de jovens e adultos e pré-escola e a implantação de cursos profissionalizantes, atendendo a situações emergenciais da Secretaria da Educação.
 
 Legislação
 
@@ -1889,7 +1889,7 @@ HOSPITAL MUNICIPAL DR. MÁRIO GATTI
 
 Atribuições
 
- Prestar serviços médico-cirúrgicos e pronto socorro à população de Campinas.
+* Prestar serviços médico-cirúrgicos e pronto socorro à população de Campinas.
 
 Legislação
 
@@ -1935,13 +1935,13 @@ SERVIÇOS TÉCNICOS GERAIS - SETEC
 
 Atribuições
 
- Administrar e fiscalizar, por delegação, a ocupação do solo em vias e logradouros públicos, autorizando o exercício do comércio através de instalações removíveis nas vias e logradouros públicos, bem como o comércio ambulante, fixando os respectivos locais;
+* Administrar e fiscalizar, por delegação, a ocupação do solo em vias e logradouros públicos, autorizando o exercício do comércio através de instalações removíveis nas vias e logradouros públicos, bem como o comércio ambulante, fixando os respectivos locais;
 
- Construir e dirigir entrepostos aduaneiros, armazéns gerais e terminal cerealistas, ressalvada a competência da CEASA Campinas;
+* Construir e dirigir entrepostos aduaneiros, armazéns gerais e terminal cerealistas, ressalvada a competência da CEASA Campinas;
 
- Construir e explorar estacionamentos de veículos e garagens, subterrâneas ou não;
+* Construir e explorar estacionamentos de veículos e garagens, subterrâneas ou não;
 
- Implantar e dirigir o serviço funerário municipal
+* Implantar e dirigir o serviço funerário municipal
 
 Legislação
 

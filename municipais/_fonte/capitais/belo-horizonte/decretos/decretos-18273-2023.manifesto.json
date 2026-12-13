@@ -1,0 +1,108 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Decreto",
+  "categoria": "decretos",
+  "numero": "18273",
+  "data": "2023-03-10",
+  "data_publicacao": null,
+  "titulo": "Decreto nº 18.273, de 10 de março de 2023",
+  "slug": "decretos-18273-2023",
+  "arquivo_sil": "dec18273.doc",
+  "ementa_sil": "Estabelece parâmetros urbanísticos e condições específicas para licenciamento de reassentamento e para regularização de empreendimentos de interesse social em Zonas Especiais de Interesse Social.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/decreto/18273/2023",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689eb84fe018a2d9b7cea0130",
+  "sil_id_doc_da_norma": "2c907f7689eb84fe018a2d9b7cea0130",
+  "sil_tipo_id": "2c907f7809dba21a0109df3553190007",
+  "arquivo": "municipais/MG/belo-horizonte/decretos/2023/decretos-18273-2023.md",
+  "sha256": "8ac567a800e1064e7c7c63100a3abac9424fff8fb2642d9bd9b7faf72c88aa9a",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/decretos-18273-2023.doc",
+  "sha256_fonte": "8060caf47adb2aea9722a72cab9fe79ac304e045421a20854edcaa08fa38beb6",
+  "sha256_corpo": "7ede572f79e77c97b55bb695b961c5098ef702cd3c3430f146594e05efb0d53c",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-10T16:27:04.636303",
+  "anexos": [
+    {
+      "nome": "dom09032023-gp1-Anexo Mapas.doc",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b1870d0010",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b1870d0010",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-anexo-mapas.doc",
+      "sha256_fonte": "f1b225c4128cf7aea85c328359d76c9dde4ed6feca68e1f7eaead1349b757978",
+      "bytes": 296448
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa01_02_Barreiro.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b1a74c0012",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b1a74c0012",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa01-02-barreiro.pdf",
+      "sha256_fonte": "c782574ec2fe0aca2502e29a4067b22ce86bfb66b76ac700abb1367b5413a5ab",
+      "bytes": 438748
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa03_04_Oeste.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b1c1430014",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b1c1430014",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa03-04-oeste.pdf",
+      "sha256_fonte": "5de1165403a793d9d4849f94c20971debe08ae2ed543a6fe2217d84461ae6119",
+      "bytes": 780467
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa05_CentroSul1.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b1dd280016",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b1dd280016",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa05-centrosul1.pdf",
+      "sha256_fonte": "0319cbf64717095f841f9e471425f1d447bd2f02e3afc9d7748a92e6d764340a",
+      "bytes": 504367
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa06_CentroSul 2.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b1f8870018",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b1f8870018",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa06-centrosul-2.pdf",
+      "sha256_fonte": "7a119bb34be857bb35355240b955b8b8164c3c0a8514719bc0abc7aa47ef0b96",
+      "bytes": 684784
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa07_08_Leste.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b213df001a",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b213df001a",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa07-08-leste.pdf",
+      "sha256_fonte": "04f921d9655951c0bfbb51dd004deb7dbc3f6b7c4c800a663e277db727a46673",
+      "bytes": 694275
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa09_10_11_12_Nordeste_Norte_VendaNova.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b23444001c",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b23444001c",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa09-10-11-12-nordeste-norte-vendanova.pdf",
+      "sha256_fonte": "b3020344eb5b246513f8605d73f9c5a754766ca585cdcc617842c2587b64778f",
+      "bytes": 705541
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa13_Norte.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b24c93001e",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b24c93001e",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa13-norte.pdf",
+      "sha256_fonte": "b52eac5e85b32a294c24dceb72a11b071845e8221c6bca6af1cf88cb4dd33e31",
+      "bytes": 431022
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa14_15_VendaNova.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b26f4b0020",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b26f4b0020",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa14-15-vendanova.pdf",
+      "sha256_fonte": "fef78a74fc9fc530fff298dd628195e85badc4489becf1d8dc0b51ec9fa9cc46",
+      "bytes": 676844
+    },
+    {
+      "nome": "dom09032023-gp1-Mapa16_17_Noroeste.pdf",
+      "sil_id_doc_da_norma": "2c907f7686cc2ab10186d7b292d10022",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7686cc2ab10186d7b292d10022",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/decretos/dom09032023-gp1-mapa16-17-noroeste.pdf",
+      "sha256_fonte": "046d774cdcafc818653c67a0fd7e0ca72bd25e0b7c570fe84d0609c8adf48ffb",
+      "bytes": 597327
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); data da epígrafe do texto, conferida com o número e o ano da ficha; anexos são binários da mesma norma."
+}

@@ -21,7 +21,7 @@ Ademais, a matéria em destaque é referente à organização e funcionamento do
 
 **Art. 65.** Compete privativamente ao Governador do Estado:
 
-VII - dispor sobre a organização e o funcionamento da administração do Estado na forma da lei; Ante o exposto, denota-se a inconstitucionalidade do mencionado dispositivo constante da propositura originária dessa Casa de Leis por afrontar a independência e harmonia dos Poderes, impondo- se a necessidade do veto parcial. Certo de ser honrado com a elevada compreensão de Vossas Excelências e, consequentemente com a pronta aprovação do mencionado veto parcial, antecipo sinceros agradecimentos pelo imprescindível apoio, subscrevendo-me com especial estima e consideração.
+VII - dispor sobre a organização e o funcionamento da administração do Estado na forma da lei; Ante o exposto, denota-se a inconstitucionalidade do mencionado dispositivo constante da propositura originária dessa Casa de Leis por afrontar a independência e harmonia dos Poderes, impondo-se a necessidade do veto parcial. Certo de ser honrado com a elevada compreensão de Vossas Excelências e, consequentemente com a pronta aprovação do mencionado veto parcial, antecipo sinceros agradecimentos pelo imprescindível apoio, subscrevendo-me com especial estima e consideração.
 
 LEIN. 4.105 , DE 28 DE JUNHO DE 2017. Dispõe sobre a isenção de taxa de inscrição de concurso público para os que trabalham nas eleições.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tapurah.mt.leg.br/norma/405"
 fonte_texto: "https://sapl.tapurah.mt.leg.br/media/sapl/public/normajuridica/2001/405/emenda_lei_organica_municipal_03.pdf"
 sha256_fonte: "eceab302f8eeb5f24a820f65cfcbfb8c693651ea58663644552122a70c373567"
-sha256_texto: "ec15988268092a75884c46b544d230deaf3b7ebd1f73b72d5dc8650eabcd13dd"
+sha256_texto: "39d232b663efdd7f959159519751ff5af2c0c0c75a1874a6285226c323d6cea7"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ O Sr. Orlei José Grasseli, Presidente da Câmara Municipal de Tapurah, Estado d
 
 **Art. 1º.** Acrescenta Parágrafo 3º ao Artigo 16 da Lei Orgânica Municipal. - Art. 16. Idem; - § 1º. Idem; - § 2º. Idem;
 
-**§ 3º.** Eventualmente poderão ser realizadas sessões fora do re- cinto destinado ao funcionamento da Câmara Municipal, para maior participação da socieda- de, desde que aprovado pelos Vereadores.
+**§ 3º.** Eventualmente poderão ser realizadas sessões fora do recinto destinado ao funcionamento da Câmara Municipal, para maior participação da sociedade, desde que aprovado pelos Vereadores.
 
 **Art. 2º.** Esta Emenda a Lei Orgânica entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Câmara Municipal de Tapurah, em 17 de abril de 2.001
 

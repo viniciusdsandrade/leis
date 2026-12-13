@@ -189,7 +189,7 @@ I – para o cargo de Assessor Técnico Agrário e Quadro Suplementar com forma�
 
 a) Nível I: nível superior, na especialidade de ingresso estabelecida em Edital;
 
-b) Nível II: O servidor de Nível I, que adquiriu, ou vier a adquirir, titulação de Pós- graduação em nível de Especialização, no âmbito da especialidade de ingresso;
+b) Nível II: O servidor de Nível I, que adquiriu, ou vier a adquirir, titulação de Pós-graduação em nível de Especialização, no âmbito da especialidade de ingresso;
 
 c) Nível III: O servidor de Nível I ou II, que adquiriu, ou vier a adquirir, titulação de Pós-graduação em nível de Mestrado, no âmbito da especialidade de ingresso; e
 

@@ -21,7 +21,7 @@ n. , outras providências. cuktura e
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundamento no disposto no artigo 2l da Constituição do Estado, na Lei nº 2.888 de 22 de julho de 1968 e na Resolução nº 90 de 2 de setembro de 1968 da Assembléia Legislativa do Estado, faz promul - gar a seguinte Lei Delegada:
 
-#### CAPÍTULO I FINALIDADE E COMPETÊNCIA Art. lº - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo- lhe :
+#### CAPÍTULO I FINALIDADE E COMPETÊNCIA Art. lº - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo-lhe :
 
 LEI-DELEGADA de o2 de janeiro de 19 69 xei n. 03 eorganiza a Secretaria da Agr cuktura e a outras providencias
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I FINALIDADE E COMPETENCIA
 
-**Art. 10** - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo- lhe:
+**Art. 10** - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo-lhe:
 
 o2 de janeiro de 19 69 ce
 
@@ -41,7 +41,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 **Art. 12** - A Secretaria da Agricultura tem por finalidade participar da for mulação e executar a política agrária, e de abastecimento do Estado, competindo- 1he :
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -49,9 +49,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -61,7 +61,7 @@ I - Órgãos de Administração Direta:
 
 I - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Coordenação de Pesquisa, Extensão Rural e Cooperativismo; 5 - Serviço de Execução de Programas e Projetos Agro-pecuários; 6 - Serviço de Classificação, Fiscalização, Exposição e Registros;
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção aninal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção aninal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -69,9 +69,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -79,7 +79,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fi- nalida
 
 I - Órgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Coordenação de Pesquisa, Extensão Rural e Cooperativismo; 5 - Serviço de Execução de Programas e Projetos Agro-pecuários; 6 - Serviço de Classificação, Fiscalização, Exposição e Registros;
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção aninal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção aninal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -87,9 +87,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -97,7 +97,7 @@ VI - exercer outras competências necessárias ao cumprimento de suas fi- nalida
 
 I - Órgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Coordenação de Pesquisa, Extensão Rural e Cooperativismo; 5 - Serviço de Execução de Programas e Projetos Agro-pecuários; 6 - Serviço de Classificação, Fiscalização, Exposição e Registros;
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -105,9 +105,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 
@@ -119,7 +119,7 @@ I - Órgãos de Administração Direta: 1 - Gabinete do Secretário; 2 - Assesso
 
 II - Entidades de Administração Indireta: 1 - Agro-Indústria do Piauí S/A (AGRINPISA); 2 - Frigorífico do Piauí S/A (FRIPISA).
 
-**Parágrafo único** - O assessoramento jurídico à Secretaria da Agricultu- ra será prestado pelo Departamento Jurídico do Estado, nos têrmos da legisla ção vigente.
+**Parágrafo único** - O assessoramento jurídico à Secretaria da Agricultura será prestado pelo Departamento Jurídico do Estado, nos têrmos da legisla ção vigente.
 
 #### CAPÍTULO III ESTRUTURA E COMPETENCIAS DOS ÓRGÃOS
 
@@ -163,7 +163,7 @@ IX - fiscalizar, controlar e acompanhar a execução dos planos programas e proj
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 5º** - Ao Serviço de Administração Geral compete exercer as ativida- des de Administração Geral nas áreas de pessoal, material, patrimônio e servi ços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposi- ções legais específicas.
+**Art. 5º** - Ao Serviço de Administração Geral compete exercer as atividades de Administração Geral nas áreas de pessoal, material, patrimônio e servi ços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Da Coordenação de Pesquisa, Extensão Rural e Cooperativismo
 
@@ -175,7 +175,7 @@ II - desenvolver complementarmente os trabalhos de pesquisa, ex-
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 5º** - Ao Serviço de Administração Geral compete exercer as ativida- des de Administração Geral nas áreas de pessoal, material, patrimônio e servi ços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposi- ções legais específicas.
+**Art. 5º** - Ao Serviço de Administração Geral compete exercer as atividades de Administração Geral nas áreas de pessoal, material, patrimônio e servi ços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Da Coordenação de Pesquisa, Extensão Rural e Cooperativismo
 
@@ -187,7 +187,7 @@ II - desenvolver complementarmente os trabalhos de pesquisa, ex-
 
 ##### Seção III Do Serviço de Administração Geral
 
-**Art. 5º** - Ao Serviço de Administração Geral compete exercer as ativida- des de Administração Geral nas áreas de pessoal, material, patrimônio e servi ços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposi- ções legais específicas.
+**Art. 5º** - Ao Serviço de Administração Geral compete exercer as atividades de Administração Geral nas áreas de pessoal, material, patrimônio e servi ços auxiliares necessários aos trabalhos da Secretaria, atendidas as disposições legais específicas.
 
 ##### Seção IV Da Coordenação de Pesquisa, Extensão Rural e Cooperativismo
 
@@ -213,13 +213,13 @@ I - a inspeção sanitária dos produtos destinados à alimenta ção humana e a
 
 II - a fiscalização sanitária em estabelecimentos atacadis - tas e varejistas que negociem com produtos de origem animal;
 
-III - a colaboração com o órgão próprio da Secretaria de Saú- de Pública, na fiscalização dos preceitos de higiene da alimentação;
+III - a colaboração com o órgão próprio da Secretaria de Saúde Pública, na fiscalização dos preceitos de higiene da alimentação;
 
 IV - promover e executar a realização de exposições, feiras e concursos agropecuários;
 
 V - proceder ao registro geneológico sistemático dos animais;
 
-VI - promover e incentivar a classificação dos produtos agro- pecuários;
+VI - promover e incentivar a classificação dos produtos agropecuários;
 
 VII - prover os centros produtores dos meios necessários para um adequado beneficiamento e classificação dos produtos agropecuários.
 
@@ -253,13 +253,13 @@ I - a inspeção sanitária dos produtos destinados à alimenta ção humana e a
 
 II - a fiscalização sanitária em estabelecimentos atacadis - tas e varejistas que negociem com produtos de origem animal;
 
-III - a colaboração com o órgão próprio da Secretaria de Saú- de Pública, na fiscalização dos preceitos de higiene da alimentação;
+III - a colaboração com o órgão próprio da Secretaria de Saúde Pública, na fiscalização dos preceitos de higiene da alimentação;
 
 IV - promover e executar a realização de exposições, feiras e concursos agropecuários;
 
 V - proceder ao registro geneológico sistemático dos animais;
 
-VI - promover e incentivar a classificação dos produtos agro- pecuários;
+VI - promover e incentivar a classificação dos produtos agropecuários;
 
 VII - prover os centros produtores dos meios necessários para um adequado beneficiamento e classificação dos produtos agropecuários.
 
@@ -293,13 +293,13 @@ I - a inspeção sanitária dos produtos destinados à alimenta ção humana e a
 
 II - a fiscalização sanitária em estabelecimentos atacadis - tas e varejistas que negociem com produtos de origem animal;
 
-III - a colaboração com o órgão próprio da Secretaria de Saú- de Pública, na fiscalização dos preceitos de higiene da alimentação;
+III - a colaboração com o órgão próprio da Secretaria de Saúde Pública, na fiscalização dos preceitos de higiene da alimentação;
 
 IV - promover e executar a realização de exposições, feiras e concursos agropecuários;
 
 V - proceder ao registro geneológico sistemático dos animais;
 
-VI - promover e incentivar a classificação dos produtos agro- pecuários;
+VI - promover e incentivar a classificação dos produtos agropecuários;
 
 VII - prover os centros produtores dos meios necessários para um adequado beneficiamento e classificação dos produtos agropecuários.
 
@@ -333,13 +333,13 @@ I - a inspeção sanitária dos produtos destinados à alimenta ção humana e a
 
 II - a fiscalização sanitária em estabelecimentos atacadis - tas e varejistas que negociem com produtos de origem animal;
 
-III - a colaboração com o órgão próprio da Secretaria de Saú- de Pública, na fiscalização dos preceitos de higiene da alimentação;
+III - a colaboração com o órgão próprio da Secretaria de Saúde Pública, na fiscalização dos preceitos de higiene da alimentação;
 
 IV - promover e executar a realização de exposições, feiras e concursos agropecuários;
 
 V - proceder ao registro geneológico sistemático dos animais;
 
-VI - promover e incentivar a classificação dos produtos agro- pecuários;
+VI - promover e incentivar a classificação dos produtos agropecuários;
 
 VII - prover os centros produtores dos meios necessários para um adequado beneficiamento e classificação dos produtos agropecuários.
 
@@ -395,7 +395,7 @@ Oficial de Gabinete 7 0
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à presente Lei, com os valôres e símbolos néle especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Agri- cultura não constantes do Anexo referido no artigo anterior.
+**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Agricultura não constantes do Anexo referido no artigo anterior.
 
 **Art. 15** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria de Agricultura.
 
@@ -405,13 +405,13 @@ Oficial de Gabinete 7 0
 
 Decreto do Poder Executivo.
 
-**Art. 17** - A presente lei entra em vigor na data de sua publicação, re- vogadas as disposições contrárias. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, O2 de janeiro 1969. Дій цій а вев chau Pre Поваль ві see Selada, numerada, sancionada e promulgada a presente Lei, na Secreta- ria de Estado do Govêrno, aos d o i s diasdo mês de janeiro do ano de mil no vecentos e sessenta e nove. Aurino Nunes Filho Secretário de Estado do Govêrno Ser
+**Art. 17** - A presente lei entra em vigor na data de sua publicação, revogadas as disposições contrárias. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, O2 de janeiro 1969. Дій цій а вев chau Pre Поваль ві see Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos d o i s diasdo mês de janeiro do ano de mil no vecentos e sessenta e nove. Aurino Nunes Filho Secretário de Estado do Govêrno Ser
 
 -4-
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à presente Lei, com os valöres e símbolos néle especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Agri- cultura não constantes do Anexo referido no artigo anterior.
+**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Agricultura não constantes do Anexo referido no artigo anterior.
 
 **Art. 15** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria de Agricultura.
 
@@ -421,13 +421,13 @@ Decreto do Poder Executivo.
 
 Decreto do Poder Executivo.
 
-**Art. 17** - A presente Lei entra em vigor na data de sua publicação, re- vogadas as disposições contrárias. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, O2 de janeiro 1969. e se seei Selada, numerada, sancionada e promulgada a presente Lei, na Secreta- ria de Estado do Govêrno, aos d o i s diasdo mês de janeiro do ano de mil no vecentos e sessenta e nove. Nunes Filho Aurino Secretário de Estado do Govêrno Se
+**Art. 17** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições contrárias. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, O2 de janeiro 1969. e se seei Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos d o i s diasdo mês de janeiro do ano de mil no vecentos e sessenta e nove. Nunes Filho Aurino Secretário de Estado do Govêrno Se
 
 -4-
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo presente Lei, con os valôres e símbolos nêle especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Agri- cultura não constantes do Anexo referido no artigo anterior.
+**Art. 14** - Ficam extintos os cargos em comissão da Secretaria de Agricultura não constantes do Anexo referido no artigo anterior.
 
 **Art. 15** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria de Agricultura.
 
@@ -437,7 +437,7 @@ Decreto do Poder Executivo.
 
 Decreto do Poder Executivo.
 
-**Art. 17** - A presente Lei entra em vigor na data de sua publicação, re- vogadas as disposições contrárias. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUI, em Teresina, OZ de janeiro de 1969. sem sp Selada, numerada, sancionada e promulgada a presente Lei, na Secreta- ria de Estado do Govêrno, aos d o i s diasdo mês de janeiro do ano de mil no vecentos e sessenta e nove. Muna Aurino Nunes Filho Secretário de Estado do Govêro
+**Art. 17** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições contrárias. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUI, em Teresina, OZ de janeiro de 1969. sem sp Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos d o i s diasdo mês de janeiro do ano de mil no vecentos e sessenta e nove. Muna Aurino Nunes Filho Secretário de Estado do Govêro
 
 LEI-DELEGADA de o2 de janeiro de 19 69 xei n. 03 eorganiza a Secretaria da Agr cuktura e a outras providencias
 
@@ -445,9 +445,9 @@ O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais, com fundam
 
 #### CAPÍTULO I FINALIDADE E COMPETENCIA
 
-**Art. 10** - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo- lhe :
+**Art. 10** - A Secretaria da Agricultura tem por finalidade participar da for aulação e executar a política agrária, e de abastecimento do Estado, competindo-lhe :
 
-I - superintender, orientar, estimular, promover o regular as ativia des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover o regular as ativia des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -457,7 +457,7 @@ IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
 V - desenvolver e coordenar as atividades de organização rural, de no- do especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades. CAPITULO II ESTRUTURA BÁSICA
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades. CAPITULO II ESTRUTURA BÁSICA
 
 **Art. 22** - A Secretaria da Agricultura tem a seguinté estrutura básica:
 
@@ -465,7 +465,7 @@ I - Órgãos de Administração Direta:
 
 I - Gabinete do Secretário; 2 - Assessoria de Programação e Orçamento (APO); 3 - Serviço de Administração Geral (SAG); 4 - Coordenação de Pesquisa, Extensão Rural e Cooperativismo; 5 - Serviço de Execução de Programas e Projetos Agro-pecuários; 6 - Serviço de Classificação, Fiscalização, Exposição e Registros;
 
-I - superintender, orientar, estimular, promover e regular as ativida- des agro-pecuárias, compreendendo a produção animal e vegetal e as obras de en- genharia rural;
+I - superintender, orientar, estimular, promover e regular as atividades agro-pecuárias, compreendendo a produção animal e vegetal e as obras de engenharia rural;
 
 II - equacionar e encaminhar a solução dos problemas da economia rural e da tecnologia agrícola;
 
@@ -473,9 +473,9 @@ III - promover e coordenar a ação governamental para aprimorar a combina ção
 
 IV - desenvolver e coordenar as atividades de abastecimento dos Centros Urbanos;
 
-V - desenvolver e coordenar as atividades de organização rural, de mo- do especial o cooperativismo;
+V - desenvolver e coordenar as atividades de organização rural, de modo especial o cooperativismo;
 
-VI - exercer outras competências necessárias ao cumprimento de suas fi- nalidades.
+VI - exercer outras competências necessárias ao cumprimento de suas finalidades.
 
 #### CAPÍTULO II ESTRUTURA BÁSICA
 

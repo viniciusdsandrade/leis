@@ -58,7 +58,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.693084/2020-14 / 205950251</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 2356986/20-1</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 009.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 009.601.610/0001-15</p>
   <p class="dou-paragraph" >My Sun - FPS 15</p>
   <p class="dou-paragraph" >25351.940479/2020-11 / 251160062</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 3086299/20-7</p>

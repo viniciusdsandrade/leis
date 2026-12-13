@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37534"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37534/37534_texto_integral.pdf"
 sha256_fonte: "56403e944d5847535ae1ae7649bbb44cd4c381460007e60faea981c6341a9fcb"
-sha256_texto: "5c568c9f394718a16276f1b6e18b3ce9c2a81e0fb52ea0a32d0acf2538d66f98"
+sha256_texto: "4e0c84c387d64575923a08dc743b9ec2bddf824c3cfcb6c41030415de65abdb5"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 1º** - O art. 1º da Lei no 5.118, de 14 de julho de 1981, passa a vigorar com a seguinte redação:
 
-“Art. 1º - Fica instituída a Fundação sob a denominação “FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA”, dotada de personalidade jurídica de direito público, autonomia administrativa e ﬁnanceira, integrante da administração descentralizada do Município de Campinas”. (NR)
+“Art. 1º - Fica instituída a Fundação sob a denominação “FUNDAÇÃO JOSÉ PEDRO DE OLIVEIRA”, dotada de personalidade jurídica de direito público, autonomia administrativa e financeira, integrante da administração descentralizada do Município de Campinas”. (NR)
 
 **Art. 2º** - O art. 9º da Lei no 5.118, de 14 de julho de 1981, passa a vigorar com a seguinte redação:
 
@@ -43,13 +43,13 @@ V - um representante da Secretaria Estadual Do Meio Ambiente;
 
 VI - um representante da Sociedade Protetora da Diversidade das Espécies - PROESP;
 
-VII - um representante de entidade sem ﬁns lucrativos, que inclua dentre as suas ﬁ nalidades institucionais a proteção ao meio ambiente e que esteja constituída há pelo menos 1 (um) ano, nos termos da lei civil, indicada mediante assembléia das entidades do mesmo segmento, previamente cadastradas através de Edital de Credenciamento publicado na imprensa oﬁcial;
+VII - um representante de entidade sem fins lucrativos, que inclua dentre as suas finalidades institucionais a proteção ao meio ambiente e que esteja constituída há pelo menos 1 (um) ano, nos termos da lei civil, indicada mediante assembléia das entidades do mesmo segmento, previamente cadastradas através de Edital de Credenciamento publicado na imprensa oficial;
 
 VIII - um representante da Universidade Estadual de Campinas - UNICAMP;
 
 IX - um representante da Pontifícia Universidade Católica de Campinas - PUCCAMP;
 
-X- dois representantes de Instituições de Pesquisa Cientíﬁca ou de Fomento à Pesquisa.
+X- dois representantes de Instituições de Pesquisa Científica ou de Fomento à Pesquisa.
 
 **§ 1º** - São membros natos do Conselho de Administração o Presidente da Fundação José Pedro de Oliveira, que o presidirá, e o representante da família do casal José Pedro de Oliveira e Jandyra Pamplona de Oliveira.
 
@@ -57,7 +57,7 @@ X- dois representantes de Instituições de Pesquisa Cientíﬁca ou de Fomento 
 
 **§ 3º** Em caso de ausência de servidores efetivos que tenham alcançado a estabilidade, o representante a que se refere o inciso IV poderá ser indicado dentre os servidores efetivos não estáveis integrantes do quadro da Fundação José Pedro de Oliveira.
 
-**§ 4º** - O Conselho de Administração se reunirá sempre mediante prévia convocação do Presidente da Fundação, por meio da imprensa oﬁcial, ou por maioria absoluta de seus membros, dando-se ciência inequívoca aos demais.
+**§ 4º** - O Conselho de Administração se reunirá sempre mediante prévia convocação do Presidente da Fundação, por meio da imprensa oficial, ou por maioria absoluta de seus membros, dando-se ciência inequívoca aos demais.
 
 **§ 5º** - Os membros a que se referem os incisos II a X serão indicados pelas entidades as quais representam e nomeados pelo Prefeito Municipal, para o período de 2 (dois) anos, exercendo suas funções até a designação de seus substitutos, permitida a recondução por até 2 (dois) períodos.
 

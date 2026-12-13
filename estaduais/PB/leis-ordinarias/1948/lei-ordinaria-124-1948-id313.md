@@ -37,6 +37,6 @@ Antonio Santiago - Pelo 2~ Secretario.
 
 VIS O Aux. Escr1 ~~10 "Classe D"
 
-PUBLIC.'DO NO DltRIO 01l'ICUL DE 18 De rmTEMBRO DI 1948. SBCIm'URU lU .4SSBVadULEGISL4UV.\i 18 de setem- bro de 1948.
+PUBLIC.'DO NO DltRIO 01l'ICUL DE 18 De rmTEMBRO DI 1948. SBCIm'URU lU .4SSBVadULEGISL4UV.\i 18 de setembro de 1948.
 
 J.I Sec'!'edrlo

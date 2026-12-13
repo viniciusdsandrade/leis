@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143385
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143385/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143385"
-sha256_texto: "29899d62b806f790e1fc4d495bd230bf53a36a8603b002eba8f2bc688622377e"
+sha256_texto: "17bc71564a9ef2cfbca2f85d51af66c88a34270b0ae11bd5a7beda0f97b5bd59"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 44, de 19 de março de 2025
@@ -142,7 +142,7 @@ Decreto nº 9.013, de 2017 (...)
 
 Regulamenta a Lei nº 1.283, de 18 de dezembro de 1950, e a Lei nº 7.889, de 23 de novembro de 1989, que dispõem sobre a inspeção industrial e sanitária de produtos de origem animal (RIISPOA - Regulamento de Inspeção Industrial e Sanitária de Produtos de Origem Animal)
 
-15. Essa mesma distinção é feita desde o Decreto nº 30.691, de 29 de março de 1952, revogado pelo Decreto nº 9.013, de 2017, que em seus arts. 642 a 644, evidenciava o entendimento de que o leite em pó é um produto resultante da desidratação total do leite fluido. 16. Assim, partindo-se dessa diferenciação já consolidada na legislação federal, reputa- se que a mesma inteligência/lógica redacional foi também utilizada quando da redação dada ao inciso XIII do art. 1º da Lei nº 10.925, de 2004. 17. Posto isto e considerando que conforme preceituado no art. 111 4 do Código Tributário Nacional, as disposições tributárias sobre benesses fiscais demandam interpretação literal, depreende-se que a alíquota zero prevista no inciso XIII do art. 1º da Lei nº 10.925, de 2002, se aplica apenas ao soro de leite fluido, o que não engloba o soro de leite em pó. 18. Salienta-se, por fim, que na Instrução Normativa MAPA nº 94, de 2020, legislação técnica referenciada pela consulente e que “Aprova o regulamento técnico que fixa os Padrões de Identidade e qualidade para o soro de leite e o soro de leite Ácido”, não há qualquer menção que busque ressignificar ou reconceituar o termo ‘fluido’, o qual sequer é por ela utilizado.
+15. Essa mesma distinção é feita desde o Decreto nº 30.691, de 29 de março de 1952, revogado pelo Decreto nº 9.013, de 2017, que em seus arts. 642 a 644, evidenciava o entendimento de que o leite em pó é um produto resultante da desidratação total do leite fluido. 16. Assim, partindo-se dessa diferenciação já consolidada na legislação federal, reputa-se que a mesma inteligência/lógica redacional foi também utilizada quando da redação dada ao inciso XIII do art. 1º da Lei nº 10.925, de 2004. 17. Posto isto e considerando que conforme preceituado no art. 111 4 do Código Tributário Nacional, as disposições tributárias sobre benesses fiscais demandam interpretação literal, depreende-se que a alíquota zero prevista no inciso XIII do art. 1º da Lei nº 10.925, de 2002, se aplica apenas ao soro de leite fluido, o que não engloba o soro de leite em pó. 18. Salienta-se, por fim, que na Instrução Normativa MAPA nº 94, de 2020, legislação técnica referenciada pela consulente e que “Aprova o regulamento técnico que fixa os Padrões de Identidade e qualidade para o soro de leite e o soro de leite Ácido”, não há qualquer menção que busque ressignificar ou reconceituar o termo ‘fluido’, o qual sequer é por ela utilizado.
 
 CONCLUSÃO
 

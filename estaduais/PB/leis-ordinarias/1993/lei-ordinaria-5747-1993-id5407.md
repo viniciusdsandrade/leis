@@ -21,15 +21,15 @@ Reajusta vencimentos dos servidores do Poder Judiciário.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Os vencimentos iniciais dos cargos efeti- vos do Poder Judiciário ficam reajustados em sessenta e hum virgu- la oito por cento (61,8%).
+Art. lO - Os vencimentos iniciais dos cargos efetivos do Poder Judiciário ficam reajustados em sessenta e hum virgula oito por cento (61,8%).
 
 lO - Adiciona-se à remuneração dos cargos mencio- § nados no caput deste artigo gratificação isonômica relativa níveis e cargos nos seguintes valores:
 
-I - Nível Superior, Cr$ 2.613.894,00 (dois milhÔes, seiscentos e treze mil, oitocentos e noventa e quatro cruzeiros), referente aos cargos: Assessor Judiciário Titular, Símbolo TJ-STJ- 101, Assessor Judiciário Adjunto, TJ-STJ-102, Administrador Judi- ciário, TJ-SAJ-201, e Escrivão, PJ-SFJ-101;
+I - Nível Superior, Cr$ 2.613.894,00 (dois milhÔes, seiscentos e treze mil, oitocentos e noventa e quatro cruzeiros), referente aos cargos: Assessor Judiciário Titular, Símbolo TJ-STJ- 101, Assessor Judiciário Adjunto, TJ-STJ-102, Administrador Judiciário, TJ-SAJ-201, e Escrivão, PJ-SFJ-101;
 
-II - Nível Médio Técnico, Cr$ 2.260.791,00 (dois mi- lhões, duzentos e sessenta mil, setecentos e noventa e hum cruzei- ros), referente aos cargos: Assessor Judiciário Assistente,TJ-STJ- 103, Administrador Judiciário Assistente, TJ-SAJ-202, e Oficial de Justiça, PJ-SFJ-102;
+II - Nível Médio Técnico, Cr$ 2.260.791,00 (dois milhões, duzentos e sessenta mil, setecentos e noventa e hum cruzeiros), referente aos cargos: Assessor Judiciário Assistente,TJ-STJ- 103, Administrador Judiciário Assistente, TJ-SAJ-202, e Oficial de Justiça, PJ-SFJ-102;
 
-III - Nível Médio, Cr$ 1.864.375,00 (hum milhão, oito- centos e sessenta e quatro mil, trezentos e setenta e cinco cru- zeiros), referente aos cargos: Assessor Judiciário Auxiliar, TJ- STJ-104, Administrador Judiciário Auxiliar, TJ-SAJ-203, e scre- vente, PJ-SFJ-103;
+III - Nível Médio, Cr$ 1.864.375,00 (hum milhão, oitocentos e sessenta e quatro mil, trezentos e setenta e cinco cruzeiros), referente aos cargos: Assessor Judiciário Auxiliar, TJ- STJ-104, Administrador Judiciário Auxiliar, TJ-SAJ-203, e scre- vente, PJ-SFJ-103;
 
 CAE/nvs
 
@@ -39,7 +39,7 @@ CIAL O D. OF! ,"f~O N T t$. UJJJCJl ~ ~.\. I / i9?!l\_'k , ·i -\_ ., ,
 
 -02-
 
-IV - Níve l Bási co, Cr$ 1.09 7.06 8,00 (hum mi- lhão , nove nta e sete mil e sesse nta e oito cruz eiro s), refe rent e aos carg os: Agen te de Serv iços Judi ciári os, TJ-S TJ-1 05, Agen te de Serv iços Judi ciári os, TJ-S AJ-2 04, e Ofic ial de Serv entia , PJ-S FJ- 104.
+IV - Níve l Bási co, Cr$ 1.09 7.06 8,00 (hum milhão , nove nta e sete mil e sesse nta e oito cruz eiro s), refe rent e aos carg os: Agen te de Serv iços Judi ciári os, TJ-S TJ-1 05, Agen te de Serv iços Judi ciári os, TJ-S AJ-2 04, e Ofic ial de Serv entia , PJ-S FJ- 104.
 
 § 2Q - A grat ifica ção de que trata o pará gra fo ante rior não serv irá como base de cálcu lo a nenhu m títul o, nem se esten de a serv idore s que não estej am em efeti vo exer cício , com lotaç ão deter mina da.
 
@@ -51,7 +51,7 @@ Art. 4Q - Fica o Pode r Exec utivo auto rizad o a abri r créd ito suple ment ar
 
 Art. SQ - Esta Lei entra em vigo r na data de sua publ icaçã o, retro agin do seus efei tos finan ceiro s a lQ de març o de 1993 .
 
-Art. 6Q - Revo gam- se as disp osiçõ es em con- trári o.
+Art. 6Q - Revo gam- se as disp osiçõ es em contrári o.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 09 de junho de 1993 ; lOSQ da Procl amaç ão da Repú - blica .
 

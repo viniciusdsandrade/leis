@@ -261,7 +261,7 @@ XV- Processos Investigativos (pesquisa, trabalhos teóricos e empíricos)
 
 **§ 1º** O curso de graduação em Psicologia terá carga horária total mínima de 4.000 (quatro mil) horas, integralização mínima em cinco anos, e deve ser oferecido em modalidade presencial, tendo em vista as características da profissão e a natureza do saber psicológico, que demandam como fundamental a vivência das relações interpessoais.
 
-**Art. 17º** O projeto do curso deverá prever procedimentos de auto- avaliação periódica, com participação de docentes e estudantes, dos quais deverão resultar informações necessárias para o aprimoramento do curso.
+**Art. 17º** O projeto do curso deverá prever procedimentos de auto-avaliação periódica, com participação de docentes e estudantes, dos quais deverão resultar informações necessárias para o aprimoramento do curso.
 
 **Art. 18º** As atividades acadêmicas devem fornecer elementos para a aquisição dos saberes e práticas necessários ao exercício profissional. Devem, de forma sistemática e gradual, aproximar o graduando do exercício profissional, em diferentes contextos de atuação, tanto específicos quanto naqueles em que se estabeleçam relações interprofissionais.
 

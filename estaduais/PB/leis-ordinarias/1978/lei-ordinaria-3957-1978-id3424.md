@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1978
 
-LEI N.° 3.957 , de 10 de janeiro "Reconhece de Utilidade Pública a Associação de Prote - ção e Assistência à Maternidade e à Infância, com sede na cida- de de Cajazeiras".
+LEI N.° 3.957 , de 10 de janeiro "Reconhece de Utilidade Pública a Associação de Prote - ção e Assistência à Maternidade e à Infância, com sede na cidade de Cajazeiras".
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

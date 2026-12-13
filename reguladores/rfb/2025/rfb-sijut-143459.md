@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143459
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143459/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143459"
-sha256_texto: "cbea2972a17e02ee4b7871e7033210f32db6f18f6b2f765fbe3f3e66c07d1383"
+sha256_texto: "4a156e742789cd763631c5428fb4f1b69008fba28f6910b298fe3206e5a49802"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF06 nº 6003, de 11 de março de 2025
@@ -38,7 +38,7 @@ CNPJ/CPF xxx
 
 Assunto: Imposto sobre a Renda de Pessoa Física - IRPF AUXÍLIO FINANCEIRO MENSAL A PESSOAS ATINGIDAS POR PLANO DE AÇÃO DE EMERGÊNCIA DE BARRAGEM DE MINERAÇÃO. NATUREZA SUBSTITUTIVA DE REMUNERAÇÃO. LUCROS CESSANTES. INCIDÊNCIA. Independentemente da denominação, é tributável a quantia recebida como
 
-auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de Plano de Ação de Emergência de Barragem de Mineração - PAEBM, por se tratar de substitutivo ou incremento de renda, não correspondendo a antecipação de indenização por danos materiais emergentes. Os valores pagos como auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de PAEBM, sujeitam- se à retenção na fonte, mediante aplicação da tabela progressiva mensal de retenção do imposto sobre a renda das pessoas físicas. SOLUÇÃO DE CONSULTA VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 29, DE 27 DE FEVEREIRO DE 2025. Dispositivos Legais: Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional - CTN, art. 43, Regulamento do Imposto sobre a Renda e Proventos de Qualquer Natureza (RIR/2018), aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018, arts. 35, 677 e 701.
+auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de Plano de Ação de Emergência de Barragem de Mineração - PAEBM, por se tratar de substitutivo ou incremento de renda, não correspondendo a antecipação de indenização por danos materiais emergentes. Os valores pagos como auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de PAEBM, sujeitam-se à retenção na fonte, mediante aplicação da tabela progressiva mensal de retenção do imposto sobre a renda das pessoas físicas. SOLUÇÃO DE CONSULTA VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 29, DE 27 DE FEVEREIRO DE 2025. Dispositivos Legais: Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional - CTN, art. 43, Regulamento do Imposto sobre a Renda e Proventos de Qualquer Natureza (RIR/2018), aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018, arts. 35, 677 e 701.
 
 RELATÓRIO
 
@@ -72,7 +72,7 @@ XIV - com o objetivo de obter a prestação de assessoria jurídica ou contábil
 
 12. Destaca-se que a Coordenação-Geral de Tributação (Cosit), por meio da Solução de Consulta Cosit nº 29, de 27 de fevereiro de 2025, cuja ementa foi publicada no Diário Oficial da União (DOU) de 7 de março de 2025, já se pronunciou sobre situação idêntica à exposta na presente consulta, nos seguintes termos:
 
-12. Delimitado o objeto cognoscível por meio do instrumento manejado, destaca- se que o conceito de renda e proventos de qualquer natureza para fins de incidência do Imposto sobre a Renda está definido na Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional (CTN), na literalidade de seu art. 43:
+12. Delimitado o objeto cognoscível por meio do instrumento manejado, destaca-se que o conceito de renda e proventos de qualquer natureza para fins de incidência do Imposto sobre a Renda está definido na Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional (CTN), na literalidade de seu art. 43:
 
 **Art. 43.** O imposto, de competência da União, sobre a renda e proventos de qualquer natureza tem como fato gerador a aquisição da disponibilidade econômica ou jurídica:
 
@@ -302,13 +302,13 @@ CONCLUSÃO
 
 a) Independentemente da denominação, é tributável a quantia recebida como auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de Plano de Ação de Emergência de Barragem de Mineração - PAEBM, por se tratar de substitutivo ou incremento de renda, não correspondendo a antecipação de indenização por danos materiais emergentes;
 
-b) os valores pagos como auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de PAEBM, sujeitam- se à retenção na fonte, mediante aplicação da tabela progressiva mensal de retenção do imposto sobre a renda das pessoas físicas. Encaminhe-se à Divisão de Tributação da SRRF06.
+b) os valores pagos como auxílio financeiro prestado por compromissária de acordo extrajudicial em decorrência de acionamento de PAEBM, sujeitam-se à retenção na fonte, mediante aplicação da tabela progressiva mensal de retenção do imposto sobre a renda das pessoas físicas. Encaminhe-se à Divisão de Tributação da SRRF06.
 
 Assinatura digital LUCAS GUSMÃO BARRETO Auditor-Fiscal da Receita Federal do Brasil
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 29, de 27 de fevereiro de 2025, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique- se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
+Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 29, de 27 de fevereiro de 2025, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique-se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
 
 Assinatura Digital HELDER GERALDO MIRANDA DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Chefe da Divisão de Tributação da SRRF06
 

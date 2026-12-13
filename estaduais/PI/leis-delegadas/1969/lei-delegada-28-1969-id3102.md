@@ -21,19 +21,19 @@ Lei n. de julno de 1969 Reorganiza a Secretaria de Sau de e dá outras providên
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
-**Art. 10** - A Secretaria de Saúde tem por finalidade participar da formula- ção e executar a política de saúde do govêrno, competindo-lhe:
+**Art. 10** - A Secretaria de Saúde tem por finalidade participar da formulação e executar a política de saúde do govêrno, competindo-lhe:
 
-I - superintender, orientar, promover, regular e controlar as ativi- dades destinadas à melhoria dos padrões de saúde da população;
+I - superintender, orientar, promover, regular e controlar as atividades destinadas à melhoria dos padrões de saúde da população;
 
 II - elaborar programas govérnamentais de saúde, integrando-os aos pla nos de desenvolvimento do Estado e da União;
 
-III - colaborar, em âmbito estadual, com os programas federais de saú- de ;
+III - colaborar, em âmbito estadual, com os programas federais de saúde ;
 
 IV - zelar pela aplicação de leis e normas federais de saúde;
 
-V - executar, direta e indiretamente, os programas estaduais de saú- de ;
+V - executar, direta e indiretamente, os programas estaduais de saúde ;
 
-VI - fixar normas e padrões para a promoção, proteção, defesa e recu- peração de saúde, zelando pelo cumprimento das mesmas;
+VI - fixar normas e padrões para a promoção, proteção, defesa e recuperação de saúde, zelando pelo cumprimento das mesmas;
 
 VII - participar da execução dos programas de saúde realizados sob forma de convênios com a colaboração de órgãos internacionais, objetivando tor ná-los compatíveis com o Plano Estadual de Saúde;
 
@@ -45,19 +45,19 @@ Lei n. 28 de 24 de julho de 1969 Reorganiza a Secretaria de Sau e dá outras pro
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
-**Art. 10** - A Secretaria de Saúde tem por finalidade participar da formula- ção e executar a política de saúde do govêrno, competindo-lhe:
+**Art. 10** - A Secretaria de Saúde tem por finalidade participar da formulação e executar a política de saúde do govêrno, competindo-lhe:
 
-I - superintender, orientar, promover, regular e controlar as ativi- dades destinadas à melhoria dos padrões de saúde da população;
+I - superintender, orientar, promover, regular e controlar as atividades destinadas à melhoria dos padrões de saúde da população;
 
 II - elaborar programas govérnamentais de saúde, integrando-os aos pla nos de desenvolvimento do Estado e da União;
 
-III - colaborar, em âmbito estadual, com os programas federais de saú- de ;
+III - colaborar, em âmbito estadual, com os programas federais de saúde ;
 
 IV - zelar pela aplicação de leis e normas federais de saúde;
 
-V - executar, direta e indiretamente, os programas estaduais de saú- de ;
+V - executar, direta e indiretamente, os programas estaduais de saúde ;
 
-VI - fixar normas e padrões para a promoção, proteção, defesa e recu- peração de saúde, zelando pelo cumprimento das mesmas;
+VI - fixar normas e padrões para a promoção, proteção, defesa e recuperação de saúde, zelando pelo cumprimento das mesmas;
 
 VII - participar da execução dos programas de saúde realizados sob a forma de convênios com a colaboração de órgãos internacionais, objetivando tor ná-los compatíveis com o Plano Estadual de Saúde;
 
@@ -81,7 +81,7 @@ II - Entidade de Administração Indireta: 1 - Instituto de Assistência Hospita
 
 III - Órgão Colegiado: 1 - Conselho Estadual de Saúde.
 
-**Parágrafo único** - O assessoramento jurídico à Secretaria de Saúde será prestado pelo Departamento Jurídico do Estado nos têrmos da legislação espe- cífica.
+**Parágrafo único** - O assessoramento jurídico à Secretaria de Saúde será prestado pelo Departamento Jurídico do Estado nos têrmos da legislação específica.
 
 #### CAPÍTULO III ESTRUTURA E COMPETÊNCIA DOS ÓRGÃOS
 
@@ -89,7 +89,7 @@ III - Órgão Colegiado: 1 - Conselho Estadual de Saúde.
 
 **Art. 30** - Ao Gabinete do Secretário, compete:
 
-I - prestar assistência ao titular da pasta em suas tarefas ad- ministrativas;
+I - prestar assistência ao titular da pasta em suas tarefas administrativas;
 
 II - coordenar a representação social e política do Secretário;
 
@@ -97,7 +97,7 @@ III - preparar e encaminhar o expediente do Secretário;
 
 IV - coordenar o fluxo de informações e as relações públicas do interêsse da Secretaria;
 
-V - coordenar as relações administrativas com os Poderes do Es- tado.
+V - coordenar as relações administrativas com os Poderes do Estado.
 
 -2- 5 - Serviço Técnico-Normativo; 6 - Órgãos Regionais de Saúde Pública.
 
@@ -105,7 +105,7 @@ II - Entidade de Administração Indireta: 1 - Instituto de Assistência Hospita
 
 III - Órgão Colegiado: 1 - Conselho Estadual de Saúde.
 
-**Parágrafo único** - O assessoramento Jurídico à Secretaria de Saúde será prestado pelo Departamento Jurídico do Estado nos têrmos da legislação espe- cífica.
+**Parágrafo único** - O assessoramento Jurídico à Secretaria de Saúde será prestado pelo Departamento Jurídico do Estado nos têrmos da legislação específica.
 
 #### CAPÍTULO III ESTRUTURA E COMPETÊNCIA DOS ÓRGÃOS
 
@@ -113,7 +113,7 @@ III - Órgão Colegiado: 1 - Conselho Estadual de Saúde.
 
 **Art. 30** - Ao Gabinete do Secretário, compete:
 
-I - prestar assistência ao titular da pasta em suas tarefas ad- ministrativas;
+I - prestar assistência ao titular da pasta em suas tarefas administrativas;
 
 II - coordenar a representação social e política do Secretário;
 
@@ -121,15 +121,15 @@ III - preparar e encaminhar o expediente do Secretário;
 
 IV - coordenar o fluxo de informações e as relações públicas do interésse da Secretaria;
 
-V - coordenar as relações administrativas com os Poderes do Es- tado.
+V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DA ASSESSORIA DE PROGRAMAÇÃO E ORÇAMENTO
 
-**Art. 40** - A Assessoria de Programação e Orçamento, compete a execução ' das atividades relativas a programação e orçamento, organização e estatísti- cas administrativas na área da Secretaria, atendendidas às disposições le- gais específicas.
+**Art. 40** - A Assessoria de Programação e Orçamento, compete a execução ' das atividades relativas a programação e orçamento, organização e estatísticas administrativas na área da Secretaria, atendendidas às disposições legais específicas.
 
-**Parágrafo único** - Além das competências previstas, à Assessoria de Pro- gramação e Orçamento compete a execução das seguintes atividades específicas:
+**Parágrafo único** - Além das competências previstas, à Assessoria de Programação e Orçamento compete a execução das seguintes atividades específicas:
 
-I - levantar, sistematizar e manipular estatísticas vitais e de saúde, assim como as de produção de serviços em colaboração com outros Ór- gãos e entidades;
+I - levantar, sistematizar e manipular estatísticas vitais e de saúde, assim como as de produção de serviços em colaboração com outros Órgãos e entidades;
 
 II - analisar e criticar os dados disponíveis, tendo em vista a necessidade da existencia de subsídios adequados à elaboração, avaliação e contabilização dos programas;
 
@@ -137,7 +137,7 @@ III - estudar a necessidade de assistência médica, geral e especi alizada;
 
 IV - estudar a necessidade de assistência odontológica, pertinen temente em seus aspectos preventivos;
 
-V - determinar as bases e os requisitos mínimos para a celebra- ção de acôrdos e convênios;
+V - determinar as bases e os requisitos mínimos para a celebração de acôrdos e convênios;
 
 VI - examinar, quanto ao aspecto técnico, os planos de aplicação dos recursos públicos confiados a entidades particulares e avaliar os seus resultados{vII - elaborar indicação de entidades aptas ao estabelecimento de convênios assim como daquelas aptas ao recebimento de auxílios;
 
@@ -149,13 +149,13 @@ X - fiscalizar a execução de convênios.
 
 ##### SEÇÃO III DO SERVIÇO DE ADMINISTRAÇÃO GERAL
 
-**Art. 52** - Ao Serviço de Administração Geral, compete exercer as ativida des de administração geral nas áreas de pessoal, material, patrimônio e ser- viços auxiliares na área da Secretaria, atendidas as disposições legais espe cíficas.
+**Art. 52** - Ao Serviço de Administração Geral, compete exercer as ativida des de administração geral nas áreas de pessoal, material, patrimônio e serviços auxiliares na área da Secretaria, atendidas as disposições legais espe cíficas.
 
 ##### SEÇÃO IV
 
 **Art. 10** - Ao Conselho Estadual de Saúde, compete:
 
-I - promover a coordenação em nível estadual, dos diversos pro- gramas de saúde em execução no Estado;
+I - promover a coordenação em nível estadual, dos diversos programas de saúde em execução no Estado;
 
 II - elaborar recomendações para a política estadual de saúde;
 
@@ -193,9 +193,9 @@ h) dois representantes da previdencia social, um dos quais inte grantes da previ
 
 **Art. 15** - Ficam extintas tôdas as funções gratificadas criadas em Leis e Decretos anteriores da Secretaria de Saúde.
 
-**Art. 16** - Ficam criadas na Secretaria de Saúde as Unidades Orçamentárias: Gabinete do Secretário, Assessoria de Programação e Orçamento (APO), Serviço de Administração Geral (SAG), Serviço de Fiscalização do Exercício Profissio- nal, Serviço Técnico Normativo,
+**Art. 16** - Ficam criadas na Secretaria de Saúde as Unidades Orçamentárias: Gabinete do Secretário, Assessoria de Programação e Orçamento (APO), Serviço de Administração Geral (SAG), Serviço de Fiscalização do Exercício Profissional, Serviço Técnico Normativo,
 
-**Parágrafo único** - As dotações e créditos orçamentários consignados à Se- cretaria de Saúde, no Orçamento do Estado, para o exercício de 1969 serão re- distribuídos para as Unidades Orçamentárias criadas neste artigo, pro Decreto do Poder Executivo.
+**Parágrafo único** - As dotações e créditos orçamentários consignados à Secretaria de Saúde, no Orçamento do Estado, para o exercício de 1969 serão redistribuídos para as Unidades Orçamentárias criadas neste artigo, pro Decreto do Poder Executivo.
 
 ANEXO ESTADO DO PIAUÍ SAÚDE SECRETARIA DE QUADRO DE CARGOS EM COMISSÃO SİMBOLO CARGOS QUANTIDADE VALOR Secretário de Estado
 

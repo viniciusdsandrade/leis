@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 2.928 , de 25 de agosto de 19 62 Autoriza o Governo do estado a abrir crédito espe- cial para conclusao de Grupo Escolar.
+LEI N.º 2.928 , de 25 de agosto de 19 62 Autoriza o Governo do estado a abrir crédito especial para conclusao de Grupo Escolar.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Chefe do Poder Executivo auto- rizado a abrir pela Secretaria da Viação e Obras Públicas, com vigência em dois (2) exercícios, o crédito especial de as .... 800.000,00 (oitocentos mil cruzeiros), para conclusão das obras do Grupo Escolar do Povoado de Cachoeirinha, Município de Ibi - ara.
+**Art. 12** - Fica o Chefe do Poder Executivo autorizado a abrir pela Secretaria da Viação e Obras Públicas, com vigência em dois (2) exercícios, o crédito especial de as .... 800.000,00 (oitocentos mil cruzeiros), para conclusão das obras do Grupo Escolar do Povoado de Cachoeirinha, Município de Ibi - ara.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Listado da Paraíba, em Joao Pessoa, 25 de Agosto de 1962; 748 da Proclamação da República.
 

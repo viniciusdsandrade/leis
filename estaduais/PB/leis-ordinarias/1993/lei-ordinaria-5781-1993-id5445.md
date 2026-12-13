@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º 5. 781 , de 13 de agosto de 19 93
 
-Reajusta vencimentos, soldos, referên- cias, proventos e pensões dos servido- res do Poder Executivo, e dá outras providências.
+Reajusta vencimentos, soldos, referências, proventos e pensões dos servidores do Poder Executivo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -29,11 +29,11 @@ Art. lo - Os níveis de vencimentos básicos, soldos e referências, dos servido
 
 Lei estende-se aos servidores do quadro especial, aos regidos pela CLT, e, em duas parcelas, aos pertencentes a autarquias, órgãos de regime especial e fundações.
 
-**Art. 40** - O disposto nesta Lei estende-se aos pro- ventos de aposentadoria e pensões de conformidade com os §§ 30 e 40 do art. 34 da Constituição do Estado, e na Lei Complementar no 39, de 26 de dezembro de 1985.
+**Art. 40** - O disposto nesta Lei estende-se aos proventos de aposentadoria e pensões de conformidade com os §§ 30 e 40 do art. 34 da Constituição do Estado, e na Lei Complementar no 39, de 26 de dezembro de 1985.
 
-**Art. 50** - A quota do salário família fica reajusta- da em duzentos por cento (200%).
+**Art. 50** - A quota do salário família fica reajustada em duzentos por cento (200%).
 
-**Art. 60** - As despesas decorrentes desta Lei corre- rão à conta de recursos orçamentários próprios do Poder Execut·
+**Art. 60** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários próprios do Poder Execut·
 
 CAE/nvs
 
@@ -43,9 +43,9 @@ CAE/nvs
 
 QG\_cu
 
--02- Parágr afo Onico - Fica o Poder Execut ivo autoriz ado a abrir crédito suplem entar no valor de Cr$ s.000.0 00.000 .000,00 (cinco trilhõe s de cruzeir os) para fazer fa- ce as despes as decorr entes desta Lei.
+-02- Parágr afo Onico - Fica o Poder Execut ivo autoriz ado a abrir crédito suplem entar no valor de Cr$ s.000.0 00.000 .000,00 (cinco trilhõe s de cruzeir os) para fazer face as despes as decorr entes desta Lei.
 
-**Art. 70** - A retribu ição dos cargos comis- sionado s classif icados nos símbol os SE-2, SE-3 e SE-4, ficam rea- justado s em 85% (oitent a e cinco por cento) .
+**Art. 70** - A retribu ição dos cargos comissionado s classif icados nos símbol os SE-2, SE-3 e SE-4, ficam reajustado s em 85% (oitent a e cinco por cento) .
 
 Art. ao - Esta Lei entra em vigor na data de sua publica ção, retroag indo seus efeito s a lo de julho de 1993.
 

@@ -626,19 +626,19 @@ ACESSÓRIOS DA BOMBA DE ASPIRAÇÃO PENUMBRA
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0504282255
 
-Sistema de Molas Penumbra 400
+Sistema de Molas Penumbra 400™
 
 25351.483415/2015-71 / 80102511552
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0504449257
 
-Sistema de Molas Ruby
+Sistema de Molas Ruby™
 
 25351.486965/2015-11 / 80102511557
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0504452258
 
-Sistema de Embolização POD
+Sistema de Embolização POD™
 
 25351.487824/2015-07 / 80102511566
 
@@ -674,7 +674,7 @@ KIT GRANDE IKB
 
 817 - MATERIAL - Cancelamento de registro ou notificação a pedido da empresa / 0497658259
 
-Sistema de simulação laser CT SIM+
+Sistema de simulação laser CT SIM+™
 
 25351.244013/2024-15 / 80102519254
 

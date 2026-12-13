@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-PUBLICADO NO LA LESTA LARA ESTADO DA PARAIBA / 10 Em ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI NO 1.679, DE 25 DE MARÇO DE 1957. Reconhece de utilidade pública e subvenciona a Con- ferencia de S. Vicente do Pal lo da vila de S. Sepastiao - do Umbuzeiro, municipio de . Monteiro.
+PUBLICADO NO LA LESTA LARA ESTADO DA PARAIBA / 10 Em ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI NO 1.679, DE 25 DE MARÇO DE 1957. Reconhece de utilidade pública e subvenciona a Conferencia de S. Vicente do Pal lo da vila de S. Sepastiao - do Umbuzeiro, municipio de . Monteiro.
 
 O Presidente da Assembléia fas saber que o Poder - Legislativo do Estado decreta e promulga a seguinte Lais
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 85
 
-LEI N.° 4.716 , de 25 de junho Prorroga o prazo previs to na Lei n° 4.585/84 para a Reor ganização Administrativa do Esta- do.
+LEI N.° 4.716 , de 25 de junho Prorroga o prazo previs to na Lei n° 4.585/84 para a Reor ganização Administrativa do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,6 +35,6 @@ FUBICADO NO D. GENIAL DESTA DATA 1m20/ 06 / 1985 SECRETARIA DO GOVERNO
 
 2. ESTADO DA PARAÍBA
 
-**Art. 5º** - Esta Lei entra em vigor na data de sua pu- blicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João junho de 1985; 979 da Proclamação da Repú - Pessoa, 25 de blica. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça Pedro Adelson Guedes dos Santos Secretario das Finanças Francisco de Assis Benevides Gadelha Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretário da Segurança Pública José Loureiro Lopes Secretário da Educação Hermano Augusto de Almeida Secretário dos Transportes e Obras José Tota Soares de Figueiredo Secretário da Saúde Carlos Alberto Pinto Mangueira Secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planej. e Coord. Geral José Lacerda Neto Secretário de Serviços Sociais
+**Art. 5º** - Esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João junho de 1985; 979 da Proclamação da Repú - Pessoa, 25 de blica. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça Pedro Adelson Guedes dos Santos Secretario das Finanças Francisco de Assis Benevides Gadelha Secretário da Agricultura e Abastecimento Pedro Belmont Filho Secretário da Segurança Pública José Loureiro Lopes Secretário da Educação Hermano Augusto de Almeida Secretário dos Transportes e Obras José Tota Soares de Figueiredo Secretário da Saúde Carlos Alberto Pinto Mangueira Secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planej. e Coord. Geral José Lacerda Neto Secretário de Serviços Sociais
 
 3 \_ ESTADO DA PARAÍBA Amir Gaudêncio de Queiroz Secretário da Indústria e do Comércio Patrício Leal de Melo Neto Secretário de Minas, Enérgia e Meio Ambiente Enivaldo Ribeiro Secretário de Saneamento e Habitação José Silvino Sobrinho Secretário de Recursos Hídricos Adailton Coelho Costa Secretario Chefe da Casa Civil Cel. PM José Geraldo Soares de Alencar Secretário Chefe da Casa Militar José Soares Madruga Sec. Extraordinário para Assuntos de Comunicação Luiz Carlos Rodrigues Teixeira Sec.Extraordinário para Coord. dos Escritórios nos Estados. Luiz Silvio Ramalho Secretario do Governo Luiz Augusto da Franca Crispim Secretário da Cultura, Esportes e Turismo

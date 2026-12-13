@@ -33,7 +33,7 @@ II – parcerias para a promoção de eventos ou campanhas sociais;
 
 III – VETADO;
 
-IV – outras iniciativas que contribuam para a melhoria da qualidade de vida e bem- estar das crianças e adolescentes atendidos.
+IV – outras iniciativas que contribuam para a melhoria da qualidade de vida e bem-estar das crianças e adolescentes atendidos.
 
 **Art. 3º** A concessão do Selo será regulamentada pelo Poder Público, o qual fará análise da documentação e comprovação das ações desenvolvidas pela empresa, bem como, estabelecerá os critérios para a concessão do Selo Empresa Amiga Salvando Vidas.
 

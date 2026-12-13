@@ -21,7 +21,7 @@ GOV:f:RNO DA P ARAíBA
 
 LEI N.º 5.143 , de 26 de maio de 19 89
 
-Acrescenta ao art. 4Q, da Lei nQ 5.125, de 27 de janeiro de 1989, os inci- sos IV, V e VI, e dá outras providências.
+Acrescenta ao art. 4Q, da Lei nQ 5.125, de 27 de janeiro de 1989, os incisos IV, V e VI, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,13 +29,13 @@ Art. lQ - Ficam acrescidos ao art. 4Q da Lei nQ 5.125, de 27 de janeiro de 1989,
 
 "Art. 4Q - . . ... . . . . .... . . . . ........ . ... ...... . .... . . .
 
-IV - os proprietários de veículos automotores de uso terrestre, em relação a 1 (um) dos utilizados no transporte indi- vidual de pessoas e classificados na categoria de aluguel (táxi), des de que permissionários dessa atividade;
+IV - os proprietários de veículos automotores de uso terrestre, em relação a 1 (um) dos utilizados no transporte individual de pessoas e classificados na categoria de aluguel (táxi), des de que permissionários dessa atividade;
 
 V - os proprietários autônomos de caminhões, em relação a 1 (um) dos utilizados no transporte rodoviário de carga,des de que permissionários dessa atividade;
 
-VI - os proprietários de transporte coletivo ur- bano tipo ônibus, desde que permissionários dessa atividade".
+VI - os proprietários de transporte coletivo urbano tipo ônibus, desde que permissionários dessa atividade".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 PUBUCADO NO D. OFICIAL {)! ,T,. \ DA TA
 

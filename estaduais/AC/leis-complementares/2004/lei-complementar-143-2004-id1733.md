@@ -159,169 +159,99 @@ baixado_em: 2026-10-13
 
 ## Anexo I — Tabela salarial – professor P2 / 30 horas
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| P2 | 1.200,00 | 1.320,00 | 1.440,00 | 1.560,00 | 1.680,00 | 1.800,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>P2</p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.320,00</p>       </td>       <td>         <p>1.440,00</p>       </td>       <td>         <p>1.560,00</p>       </td>       <td>         <p>1.680,00</p>       </td>       <td>         <p>1.800,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial - professor P2 / 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| P2 | 1.599,96 | 1.759,95 | 1.919,95 | 2.079,94 | 2.239,94 | 2.399,94 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>P2</p>       </td>       <td>         <p>1.599,96</p>       </td>       <td>         <p>1.759,95</p>       </td>       <td>         <p>1.919,95</p>       </td>       <td>         <p>2.079,94</p>       </td>       <td>         <p>2.239,94</p>       </td>       <td>         <p>2.399,94</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – especialista em educação / 30 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| P2 | 1.200,00 | 1.320,00 | 1.440,00 | 1.560,00 | 1.680,00 | 1.800,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>P2</p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.320,00</p>       </td>       <td>         <p>1.440,00</p>       </td>       <td>         <p>1.560,00</p>       </td>       <td>         <p>1.680,00</p>       </td>       <td>         <p>1.800,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial - especialista em educação / 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| P2 | 1.599,96 | 1.759,95 | 1.919,95 | 2.079,94 | 2.239,94 | 2.399,94 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>P2</p>       </td>       <td>         <p>1.599,96</p>       </td>       <td>         <p>1.759,95</p>       </td>       <td>         <p>1.919,95</p>       </td>       <td>         <p>2.079,94</p>       </td>       <td>         <p>2.239,94</p>       </td>       <td>         <p>2.399,94</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – professor PE-3 / 30 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| PE-3 | 900,00 | 990,00 | 1.080,00 | 1.170,00 | 1.260,00 | 1.350,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>PE-3</p>       </td>       <td>         <p>900,00</p>       </td>       <td>         <p>990,00</p>       </td>       <td>         <p>1.080,00</p>       </td>       <td>         <p>1.170,00</p>       </td>       <td>         <p>1.260,00</p>       </td>       <td>         <p>1.350,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial - professor PE-3 / 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| PE-3 | 1.200,00 | 1.320,00 | 1.440,00 | 1.560,00 | 1.680,00 | 1.800,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>PE-3</p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.320,00</p>       </td>       <td>         <p>1.440,00</p>       </td>       <td>         <p>1.560,00</p>       </td>       <td>         <p>1.680,00</p>       </td>       <td>         <p>1.800,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial - professor P1 / 25 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| P1 | 450,00 | 495,00 | 540,00 | 585,00 | 630,00 | 675,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>P1</p>       </td>       <td>         <p>450,00</p>       </td>       <td>         <p>495,00</p>       </td>       <td>         <p>540,00</p>       </td>       <td>         <p>585,00</p>       </td>       <td>         <p>630,00</p>       </td>       <td>         <p>675,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – professor P1 / 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| P1 | 720,00 | 792,00 | 864,00 | 936,00 | 1.008,00 | 1.080,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>P1</p>       </td>       <td>         <p>720,00</p>       </td>       <td>         <p>792,00</p>       </td>       <td>         <p>864,00</p>       </td>       <td>         <p>936,00</p>       </td>       <td>         <p>1.008,00</p>       </td>       <td>         <p>1.080,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial - professor do quadro suplementar / 30 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| PS1 | 300,00 | 330,00 | 360,00 | 390,00 | 420,00 | 450,00 |
-| PS2 | 330,00 | 363,00 | 396,00 | 429,00 | 462,00 | 495,00 |
-| PS3 | 750,00 | 825,00 | 900,00 | 975,00 | 1.050,00 | 1.125,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>PS1</p>       </td>       <td>         <p>300,00</p>       </td>       <td>         <p>330,00</p>       </td>       <td>         <p>360,00</p>       </td>       <td>         <p>390,00</p>       </td>       <td>         <p>420,00</p>       </td>       <td>         <p>450,00</p>       </td>     </tr>     <tr>       <td>         <p>PS2</p>       </td>       <td>         <p>330,00</p>       </td>       <td>         <p>363,00</p>       </td>       <td>         <p>396,00</p>       </td>       <td>         <p>429,00</p>       </td>       <td>         <p>462,00</p>       </td>       <td>         <p>495,00</p>       </td>     </tr>     <tr>       <td>         <p>PS3</p>       </td>       <td>         <p>750,00</p>       </td>       <td>         <p>825,00</p>       </td>       <td>         <p>900,00</p>       </td>       <td>         <p>975,00</p>       </td>       <td>         <p>1.050,00</p>       </td>       <td>         <p>1.125,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial - professor do quadro suplementar / 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| PS1 | 400,00 | 440,00 | 480,00 | 520,00 | 560,00 | 600,00 |
-| PS2 | 440,00 | 484,00 | 528,00 | 572,00 | 616,00 | 660,00 |
-| PS3 | 1.000,00 | 1.100,00 | 1.200,00 | 1.300,00 | 1.400,00 | 1.500,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>PS1</p>       </td>       <td>         <p>400,00</p>       </td>       <td>         <p>440,00</p>       </td>       <td>         <p>480,00</p>       </td>       <td>         <p>520,00</p>       </td>       <td>         <p>560,00</p>       </td>       <td>         <p>600,00</p>       </td>     </tr>     <tr>       <td>         <p>PS2</p>       </td>       <td>         <p>440,00</p>       </td>       <td>         <p>484,00</p>       </td>       <td>         <p>528,00</p>       </td>       <td>         <p>572,00</p>       </td>       <td>         <p>616,00</p>       </td>       <td>         <p>660,00</p>       </td>     </tr>     <tr>       <td>         <p>PS3</p>       </td>       <td>         <p>1.000,00</p>       </td>       <td>         <p>1.100,00</p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.300,00</p>       </td>       <td>         <p>1.400,00</p>       </td>       <td>         <p>1.500,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial de diretor P1 com um contrato**
 
-| ESCOLA TIPO B | 1.100,00 |
-| --- | --- |
-| ESCOLA TIPO C | 1.150,00 |
-| ESCOLA TIPO D | 1.400,00 |
+<table>   <tbody>     <tr>       <td>         <p>ESCOLA TIPO B</p>       </td>       <td>         <p>1.100,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO C</p>       </td>       <td>         <p>1.150,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO D</p>       </td>       <td>         <p>1.400,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial de diretor P1 com dois contratos**
 
-| ESCOLA TIPO B | 1.550,00 |
-| --- | --- |
-| ESCOLA TIPO C | 1.700,00 |
-| ESCOLA TIPO D | 1.850,00 |
+<table>   <tbody>     <tr>       <td>         <p>ESCOLA TIPO B</p>       </td>       <td>         <p>1.550,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO C</p>       </td>       <td>         <p>1.700,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO D</p>       </td>       <td>         <p>1.850,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial de diretor P2 com um contrato**
 
-| ESCOLA TIPO B | 2.300,00 |
-| --- | --- |
-| ESCOLA TIPO C | 2.450,00 |
-| ESCOLA TIPO D | 2.600,00 |
+<table>   <tbody>     <tr>       <td>         <p>ESCOLA TIPO B</p>       </td>       <td>         <p>2.300,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO C</p>       </td>       <td>         <p>2.450,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO D</p>       </td>       <td>         <p>2.600,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial de diretor P2 com dois contratos**
 
-| ESCOLA TIPO B | 3.550,00 |
-| --- | --- |
-| ESCOLA TIPO C | 3.700,00 |
-| ESCOLA TIPO D | 3.850,00 |
+<table>   <tbody>     <tr>       <td>         <p>ESCOLA TIPO B</p>       </td>       <td>         <p>3.550,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO C</p>       </td>       <td>         <p>3.700,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO D</p>       </td>       <td>         <p>3.850,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – apoio administrativo 25 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| nível I | 300,00 | 330,00 | 360,00 | 390,00 | 420,00 | 450,00 |
-| nível II | 400,00 | 440,00 | 480,00 | 520,00 | 560,00 | 600,00 |
-| nível III | 1.200,00 | 1.320,00 | 1.440,00 | 1.560,00 | 1.680,00 | 1.800,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>nível I</p>       </td>       <td>         <p>300,00</p>       </td>       <td>         <p>330,00</p>       </td>       <td>         <p>360,00</p>       </td>       <td>         <p>390,00</p>       </td>       <td>         <p>420,00</p>       </td>       <td>         <p>450,00</p>       </td>     </tr>     <tr>       <td>         <p>nível  II</p>       </td>       <td>         <p>400,00</p>       </td>       <td>         <p>440,00</p>       </td>       <td>         <p>480,00</p>       </td>       <td>         <p>520,00</p>       </td>       <td>         <p>560,00</p>       </td>       <td>         <p>600,00</p>       </td>     </tr>     <tr>       <td>         <p>nível III</p>       </td>       <td>         <p>1.200,00</p>       </td>       <td>         <p>1.320,00</p>       </td>       <td>         <p>1.440,00</p>       </td>       <td>         <p>1.560,00</p>       </td>       <td>         <p>1.680,00</p>       </td>       <td>         <p>1.800,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – apoio administrativo 36 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| nível I | 360,00 | 396,00 | 432,00 | 468,00 | 504,00 | 540,00 |
-| nível II | 475,20 | 522,72 | 470,24 | 617,76 | 665,28 | 712,80 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>nível I</p>       </td>       <td>         <p>360,00</p>       </td>       <td>         <p>396,00</p>       </td>       <td>         <p>432,00</p>       </td>       <td>         <p>468,00</p>       </td>       <td>         <p>504,00</p>       </td>       <td>         <p>540,00</p>       </td>     </tr>     <tr>       <td>         <p>nível  II</p>       </td>       <td>         <p>475,20</p>       </td>       <td>         <p>522,72</p>       </td>       <td>         <p>470,24</p>       </td>       <td>         <p>617,76</p>       </td>       <td>         <p>665,28</p>       </td>       <td>         <p>712,80</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – apoio administrativo 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| nível I | 480,00 | 528,00 | 576,00 | 624,00 | 672,00 | 720,00 |
-| nível II | 640,00 | 704,00 | 768,00 | 832,00 | 896,00 | 960,00 |
-| nível III | 1.599,96 | 1.759,95 | 1.919,95 | 2.079,94 | 2.239,94 | 2.399,94 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>nível I</p>       </td>       <td>         <p>480,00</p>       </td>       <td>         <p>528,00</p>       </td>       <td>         <p>576,00</p>       </td>       <td>         <p>624,00</p>       </td>       <td>         <p>672,00</p>       </td>       <td>         <p>720,00</p>       </td>     </tr>     <tr>       <td>         <p>nível  II</p>       </td>       <td>         <p>640,00</p>       </td>       <td>         <p>704,00</p>       </td>       <td>         <p>768,00</p>       </td>       <td>         <p>832,00</p>       </td>       <td>         <p>896,00</p>       </td>       <td>         <p>960,00</p>       </td>     </tr>     <tr>       <td>         <p>nível III</p>       </td>       <td>         <p>1.599,96</p>       </td>       <td>         <p>1.759,95</p>       </td>       <td>         <p>1.919,95</p>       </td>       <td>         <p>2.079,94</p>       </td>       <td>         <p>2.239,94</p>       </td>       <td>         <p>2.399,94</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela de gratificação do coordenador de ensino com um contrato / professor P2**
 
-| ESCOLA TIPO B | 600,00 |
-| --- | --- |
-| ESCOLA TIPO C | 700,00 |
-| ESCOLA TIPO D | 800,00 |
+<table>   <tbody>     <tr>       <td>         <p>ESCOLA TIPO B</p>       </td>       <td>         <p>600,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO C</p>       </td>       <td>         <p>700,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO D</p>       </td>       <td>         <p>800,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela de gratificação dos coordenadores de ensino com um contrato / professor P1**
 
-| ESCOLA TIPO B | 400,00 |
-| --- | --- |
-| ESCOLA TIPO C | 500,00 |
-| ESCOLA TIPO D | 600,00 |
+<table>   <tbody>     <tr>       <td>         <p>ESCOLA TIPO B</p>       </td>       <td>         <p>400,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO C</p>       </td>       <td>         <p>500,00</p>       </td>     </tr>     <tr>       <td>         <p>ESCOLA TIPO D</p>       </td>       <td>         <p>600,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – técnico administrativo educacional 25 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nível I | 450,00 | 495,00 | 540,00 | 585,00 | 630,00 | 675,00 |
-| Nível II | 570,00 | 627,00 | 684,00 | 741,00 | 798,00 | 855,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>Nível I</p>       </td>       <td>         <p>450,00</p>       </td>       <td>         <p>495,00</p>       </td>       <td>         <p>540,00</p>       </td>       <td>         <p>585,00</p>       </td>       <td>         <p>630,00</p>       </td>       <td>         <p>675,00</p>       </td>     </tr>     <tr>       <td>         <p>Nível II</p>       </td>       <td>         <p>570,00</p>       </td>       <td>         <p>627,00</p>       </td>       <td>         <p>684,00</p>       </td>       <td>         <p>741,00</p>       </td>       <td>         <p>798,00</p>       </td>       <td>         <p>855,00</p>       </td>     </tr>   </tbody> </table>
 
 **Tabela salarial – técnico administrativo educacional 40 horas**
 
-| Classes | A | B | C | D | E | F |
-| --- | --- | --- | --- | --- | --- | --- |
-| Nível I | 720,00 | 792,00 | 864,00 | 936,00 | 1.008,00 | 1.080,00 |
-| Nível II | 912,00 | 1.003,20 | 1.094,40 | 1.185,60 | 1.276,80 | 1.368,00 |
+<table>   <tbody>     <tr>       <td>         <p>Classes</p>       </td>       <td>         <p>A</p>       </td>       <td>         <p>B</p>       </td>       <td>         <p>C</p>       </td>       <td>         <p>D</p>       </td>       <td>         <p>E</p>       </td>       <td>         <p>F</p>       </td>     </tr>     <tr>       <td>         <p>Nível I</p>       </td>       <td>         <p>720,00</p>       </td>       <td>         <p>792,00</p>       </td>       <td>         <p>864,00</p>       </td>       <td>         <p>936,00</p>       </td>       <td>         <p>1.008,00</p>       </td>       <td>         <p>1.080,00</p>       </td>     </tr>     <tr>       <td>         <p>Nível II</p>       </td>       <td>         <p>912,00</p>       </td>       <td>         <p>1.003,20</p>       </td>       <td>         <p>1.094,40</p>       </td>       <td>         <p>1.185,60</p>       </td>       <td>         <p>1.276,80</p>       </td>       <td>         <p>1.368,00</p>       </td>     </tr>   </tbody> </table>
 
 ## Anexo II — Professores P1 e P2
 
-| **NÍVEIS:** São dois os níveis da carreira do professor: P1 e P2. | **PROVIMENTO NA CARREIRA:** No primeiro provimento na carreira regulamentada pela Lei Complementar n. 67, de 1999, foram unificados cargos existentes na Lei Complementar n.14, de 18 de novembro de 1987, levando-se em conta que exigiam, para seu provimento, os mesmos níveis de formação. |
-| --- | --- |
-| **Professor P1**: professor com formação de nível médio em magistério | **Professor P1:** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: PE 1 – formação de nível médio em magistério em três anos; e PE 2 – formação de nível médio em magistério em quatro anos. |
-| **Professor P2:** Professor com formação em licenciatura plena. **Obs**: a Lei Complementar n. 110, de 28 de junho de 2004, criou um adicional para os professores com licenciatura plena com especialização latu sensu, mestrado e doutorado. | **Professor P2:** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: a) PE5 – formação em licenciatura plena b) PE6 – formação em licenciatura plena e especialização l*atu sensu;* c) PE7 – formação em Licenciatura plena e mestrado; e d) PE8 – Formação em licenciatura plena e doutorado. |
+<table>   <tbody>     <tr>       <td>         <p><strong>NÍVEIS:</strong></p>         <p>São dois os níveis da carreira do professor: P1 e P2.</p>       </td>       <td>         <p><strong>PROVIMENTO NA CARREIRA:</strong></p>         <p>No primeiro provimento na carreira regulamentada pela Lei Complementar n. 67, de 1999, foram unificados cargos existentes na Lei Complementar n.14, de 18 de novembro de 1987, levando-se em conta que exigiam, para seu provimento, os mesmos níveis de formação.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Professor P1</strong>: professor com formação de nível médio em magistério</p>       </td>       <td>         <p><strong>Professor P1:</strong></p>         <p>Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) PE 1 – formação de nível médio em magistério em três anos; e</p>         <p>b) PE 2 – formação de nível médio em magistério em quatro anos.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Professor P2:</strong></p>         <p>Professor com formação em licenciatura plena.</p>         <p><strong>Obs</strong>: a Lei Complementar n. 110, de 28 de junho de 2004, criou um adicional para os professores com licenciatura plena com especialização latu sensu, mestrado e doutorado.</p>       </td>       <td>         <p><strong>Professor P2:</strong></p>         <p>Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) PE5 – formação em licenciatura plena</p>         <p>b) PE6 – formação em licenciatura plena e especialização l<em>atu sensu;</em></p>         <p>c) PE7 – formação em Licenciatura plena e mestrado; e</p>         <p>d) PE8 – Formação em licenciatura plena e doutorado.  </p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 **Professores – quadro em extinção**
 
-| **Cargos:** Pelo art. 30 da Lei Complementar n. 67, de 1999, constitui-se em quadro em extinção os professores com formação em licenciatura curta. A presente lei complementar constitui os professores do quadro suplementar como quadro em extinção. | **Provimento na carreira:** 1) Os professores de licenciatura curta foram enquadrados na nova carreira pela Lei Complementar n. 67, de 1999. 2) Os professores do quadro suplementar só foram enquadrados na carreira regulamentada pela Lei n. 67, de 1999, através da Lei Complementar n.110, de 28 de junho de 2002. |
-| --- | --- |
-| **Professor PE3:** Professor com formação em licenciatura curta. | **Professor PE3:** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: PE3 – professor com formação em licenciatura curta; e PE4 – Professor com formação em licenciatura curta e um ano a mais de curso. |
-| **Professor PS1:** Professor com ensino fundamental completo **Professor PS2:** Professor com ensino médio completo sem formação de magistério; e **Professor PS3:** Professor com curso superior completo sem formação em licenciatura. | **Professor PS1:** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: PS1– Professor com fundamental incompleto; e PS2 – Professor com ensino fundamental completo. **Professor PS2**: Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam o seguinte cargo: PS3 – Professor com formação de nível médio sem magistério. **Professor PS3** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam o seguinte cargo: PS4 – professor com formação superior sem licenciatura plena. |
-| **Especialista em Educação EE-1**: Especialista com formação em licenciatura curta; **Especialista em Educação EE-2:** Especialista com formação em licenciatura plena. | **Especialista em Educação EE-1:** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: EE1-Especialista em Educação com formação em licenciatura de curta duração; EE2- Especialista em Educação com formação em licenciatura curta e um ano de estudos adicionais. **Especialista em Educação EE-2:** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: Especialista em Educação com formação em licenciatura plena; e Especialista em Educação com formação. |
+<table>   <tbody>     <tr>       <td>         <p><strong>Cargos:</strong> Pelo art. 30 da Lei Complementar n. 67, de 1999, constitui-se em quadro em extinção os professores com formação em licenciatura curta. A presente lei complementar constitui os professores do quadro suplementar como quadro em extinção.</p>         <p><br></p>       </td>       <td>         <p><strong>Provimento na carreira:</strong></p>         <p>1) Os professores de licenciatura curta foram enquadrados na nova carreira pela Lei Complementar n. 67, de 1999.</p>         <p>2) Os professores do quadro suplementar só foram enquadrados na carreira regulamentada pela Lei n. 67, de 1999, através da Lei Complementar n.110, de 28 de junho de 2002.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Professor PE3:</strong></p>         <p>Professor com formação em licenciatura curta. </p>       </td>       <td>         <p><strong>Professor PE3:</strong> Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) PE3 – professor com formação em licenciatura curta; e</p>         <p>b) PE4 – Professor com formação em licenciatura curta e um ano a mais de curso.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Professor PS1</strong><strong>: </strong>Professor com ensino fundamental completo</p>         <p><strong>Professor PS2:</strong> Professor com ensino médio completo sem formação de magistério; e</p>         <p><strong>Professor PS3:</strong> Professor com curso superior completo sem formação em licenciatura.  </p>       </td>       <td>         <p><strong>Professor PS1:</strong> Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) PS1– Professor com fundamental incompleto; e</p>         <p>b) PS2 – Professor com ensino fundamental completo.</p>         <p><strong>Professor PS2</strong>: Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam o seguinte cargo:</p>         <p>a) PS3 – Professor com formação de nível médio sem magistério.     </p>         <p><strong>Professor PS3</strong> Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam o seguinte cargo:</p>         <p>a) PS4 – professor com formação superior sem licenciatura plena.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Especialista em Educação EE-1</strong>: Especialista com formação em licenciatura curta;</p>         <p><strong>Especialista em Educação EE-2:</strong> Especialista com formação em licenciatura plena. </p>         <p><br></p>       </td>       <td>         <p><strong>Especialista em Educação EE-1: </strong>Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) EE1-Especialista em Educação com formação em licenciatura de curta duração;</p>         <p>b) EE2- Especialista em Educação com formação em licenciatura curta e um ano de estudos adicionais.</p>         <p><strong>Especialista em Educação EE-2:</strong> Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) Especialista em Educação com formação em licenciatura plena; e</p>         <p>b) Especialista em Educação com formação.</p>       </td>     </tr>   </tbody> </table>
 
 **Apoio administrativo**
 
-| **NÍVEIS:** São três os níveis da carreira do apoio administrativo.. | **PROVIMENTO NA CARREIRA:** No primeiro provimento na carreira regulamentada pela Lei Complementar n. 67, de 1999, foram unificados cargos existentes na Lei Complementar n. 14, de 1987, levando-se em conta que exigiam, para seus provimentos, os mesmos níveis de formação. |
-| --- | --- |
-| **Apoio administrativo Nível I:** Ocupante de cargo para cujo preenchimento exige-se formação mínima de ensino fundamental. | **Apoio administrativo nível I** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: Grupo I – formação em ensino fundamental; e Grupo II - formação em ensino fundamental. |
-| **Apoio administrativo nível II** Ocupante de cargo para cujo preenchimento exige-se formação mínima de ensino médio. | **Apoio administrativo nível II** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam o Grupo III – formação de nível médio. |
-| **Apoio Administrativo nível III** Ocupante de cargo para cujo preenchimento exige-se formação mínima de ensino superior. | **Apoio administrativo nível III** Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos: Grupo IV – formação de nível superior em licenciatura curta ou curso de formação tecnológica; e Grupo V - formação de nível superior em licenciatura plena ou bacharelado. |
+<table>   <tbody>     <tr>       <td>         <p><strong>NÍVEIS:</strong></p>         <p>São três os níveis da carreira do apoio administrativo..</p>       </td>       <td>         <p><strong>PROVIMENTO NA CARREIRA:</strong></p>         <p>No primeiro provimento na carreira regulamentada pela Lei Complementar n. 67, de 1999, foram unificados cargos existentes na Lei Complementar n. 14, de 1987, levando-se em conta que exigiam, para seus provimentos, os mesmos níveis de formação.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Apoio administrativo Nível I:</strong></p>         <p>Ocupante de cargo para cujo preenchimento exige-se formação mínima de ensino fundamental.</p>       </td>       <td>         <p><strong>Apoio administrativo nível I</strong></p>         <p>Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>c) Grupo I – formação em ensino fundamental; e</p>         <p>d) Grupo II - formação em ensino fundamental.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Apoio administrativo nível II</strong></p>         <p>Ocupante de cargo para cujo preenchimento exige-se formação mínima de ensino médio.</p>       </td>       <td>         <p><strong>Apoio administrativo nível II</strong></p>         <p>Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam o Grupo III – formação de nível médio.</p>       </td>     </tr>     <tr>       <td>         <p><strong>Apoio Administrativo nível III</strong></p>         <p>Ocupante de cargo para cujo preenchimento exige-se formação mínima de ensino superior.</p>       </td>       <td>         <p><strong>Apoio administrativo nível III</strong></p>         <p>Constituído pelos profissionais que, pela Lei Complementar n. 14, de 1987, ocupavam os seguintes cargos:</p>         <p>a) Grupo IV – formação de nível superior em licenciatura curta ou curso de formação tecnológica; e</p>         <p>b) Grupo V - formação de nível superior em licenciatura plena ou bacharelado.</p>         <p><br></p>       </td>     </tr>   </tbody> </table>
 
 “(NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137786
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137786/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137786"
-sha256_texto: "6f835dd9907913827f26d9aa76f27dea6f0ccb1faf1d9981224a2b8ffb24bb7e"
+sha256_texto: "66333ab943108e21dac30acad190b86d624b5195f14e002f88948787f48d14e3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 112, de 2 de maio de 2024
@@ -82,7 +82,7 @@ Anexo II (Tarifas brasileiras que são diferentes da estabelecida na TEC) deve s
 
 19. O fato de a redução temporária e excepcional das alíquotas do imposto sobre a importação referenciadas no Anexo II da Resolução Gecex nº 272, de 2021, ter tido seu prazo prorrogado até o dia 31 de dezembro de 2023, por meio da Resolução Gecex nº 353, de 23 de maio de 2022, que entrou em vigor em 1º de junho de 2022, posterior, portanto, à data da entrada em vigor da Resolução Gecex nº 318, de 2022, em nada interfere na conclusão de que a alíquota a empregar é a constante do Anexo V da Resolução Gecex nº 272, de 2021. Convém repetir, uma última vez, que a precedência de aplicação das alíquotas do imposto sobre a importação constantes da Letec em relação às do Anexo II da Resolução Gecex nº 272, de 2021, se sobrepõe a qualquer discussão acerca da ordem cronológica de alterações ocorridas no Anexo II. A utilização das alíquotas listadas no Anexo II deverá ser observada somente na hipótese de o produto nele listado ser excluído da Letec, como já dito.
 
-20. Dessa forma, em relação aos fatos geradores ocorridos a partir de 1º de abril de 2022, data em que entrou em vigor a Resolução Gecex nº 318, de 2022, até o presente momento, aplicam- se aos produtos classificados nos códigos 2204.21.00 e 8712.00.10 da NCM as alíquotas de imposto sobre a importação previstas na Lista de Exceções à Tarifa Externa Comum (Letec) constantes do
+20. Dessa forma, em relação aos fatos geradores ocorridos a partir de 1º de abril de 2022, data em que entrou em vigor a Resolução Gecex nº 318, de 2022, até o presente momento, aplicam-se aos produtos classificados nos códigos 2204.21.00 e 8712.00.10 da NCM as alíquotas de imposto sobre a importação previstas na Lista de Exceções à Tarifa Externa Comum (Letec) constantes do
 
 Anexo V da Resolução Gecex nº 272, de 2021.
 

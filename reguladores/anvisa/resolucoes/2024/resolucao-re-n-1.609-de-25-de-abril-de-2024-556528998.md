@@ -30,7 +30,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.556750/2016-01 / 330100001</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 0062587242</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >GLUTAMAX 2%</p>
   <p class="dou-paragraph" >25351.050786/2017-08 / 346280045</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 0396007236</p>
@@ -91,7 +91,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.740128/2023-55 / 313050001</p>
   <p class="dou-paragraph" >30020 - REG. SANEANTES - Registro de produtos saneantes / 1214974236</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >PeroxyMax Ultra</p>
   <p class="dou-paragraph" >25351.742941/2023-60 / 346280060</p>
   <p class="dou-paragraph" >30020 - REG. SANEANTES - Registro de produtos saneantes / 1220870234</p>

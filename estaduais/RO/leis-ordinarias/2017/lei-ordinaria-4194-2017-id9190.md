@@ -21,9 +21,9 @@ LEI N° 4.194, DE 29 DE NOVEMBRO DE 2017. Dispõe sobre o Cadastro Estadual de P
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Esta Lei cria o Cadastro Estadual de Pedófilos no âmbito do Estado de Ron- dônia.
+**Art. 1°.** Esta Lei cria o Cadastro Estadual de Pedófilos no âmbito do Estado de Rondônia.
 
-**Parágrafo único.** Interpreta-se como pedófilo, para os fins desta Lei, aquele que te- nha contra sua pessoa decisão transitada em julgado em processo de apuração dos seguin- tes crimes:
+**Parágrafo único.** Interpreta-se como pedófilo, para os fins desta Lei, aquele que tenha contra sua pessoa decisão transitada em julgado em processo de apuração dos seguintes crimes:
 
 I - contra a dignidade sexual de crianças e adolescentes; e
 
@@ -31,7 +31,7 @@ II - crimes previstos na Lei Federal n° 8.069, de 13 de julho de 1990 - Estatut
 
 **Art. 2°.** Caberá a Secretaria de Estado da Segurança, Defesa e Cidadania -SESDEC, o cadastro e a responsabilidade de regulamentar a criação, a atualização, a divulgação e o acesso, observadas as determinações desta Lei.
 
-**Art. 3°.** Será constituído, no mínimo, o Cadastro Estadual de Pedófilos das seguin- tes informações:
+**Art. 3°.** Será constituído, no mínimo, o Cadastro Estadual de Pedófilos das seguintes informações:
 
 I - dados pessoais completos, fotos e características físicas;
 
@@ -45,15 +45,15 @@ V - endereço atualizado do cadastrado; e
 
 VI - histórico de crimes.
 
-**Art. 4°.** As pessoas indicadas pelos crimes enumerados no art. 1°, Parágrafo único, desta Lei, farão parte do Cadastro, a critério das autoridades públicas responsáveis, res- peitado o sigilo das investigações policiais.
+**Art. 4°.** As pessoas indicadas pelos crimes enumerados no art. 1°, Parágrafo único, desta Lei, farão parte do Cadastro, a critério das autoridades públicas responsáveis, respeitado o sigilo das investigações policiais.
 
 **Art. 5º.** O Cadastro poderá ser disponibilizado no sítio eletrônico da Secretaria de Estado da Segurança, Defesa e Cidadania -SESDEC, observado o seguinte:
 
-I - poderá ter acesso ao Cadastro qualquer cidadão, restrita a divulgação apenas rela- tiva à identificação e a foto dos cadastrados, observada a condição de ter tido a condena- ção transitada em julgado e até a reabilitação penal; e
+I - poderá ter acesso ao Cadastro qualquer cidadão, restrita a divulgação apenas relativa à identificação e a foto dos cadastrados, observada a condição de ter tido a condenação transitada em julgado e até a reabilitação penal; e
 
 II - poderão ter acesso ao Cadastro as Polícias Civil e Militar, Conselhos Tutelares, Membros do Ministério Público e do Poder Judiciário e as demais autoridades, a critério da Secretaria de Estado da Segurança, Defesa e Cidadania -SESDEC.
 
-**Parágrafo único.** Os servidores dos órgãos públicos indicados no inciso II deste arti- go terão acesso ao conteúdo integral do Cadastro.
+**Parágrafo único.** Os servidores dos órgãos públicos indicados no inciso II deste artigo terão acesso ao conteúdo integral do Cadastro.
 
 **Art. 6°.** Esta Lei será regulamentada pelo Poder Executivo para sua fiel execução.
 

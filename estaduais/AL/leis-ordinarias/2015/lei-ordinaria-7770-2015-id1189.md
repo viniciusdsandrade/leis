@@ -65,7 +65,7 @@ a) do período de depreciação, na forma da legislação de regência; ou
 
 b) de 24 (vinte e quatro) meses de uso, desde que se mostre economicamente inviável, inclusive por obsolescência;
 
-II – na saída do produto industrializado resultante da utilização da matéria- prima, da energia ou do gás natural (alíneas b e c do inciso V do caput deste artigo);
+II – na saída do produto industrializado resultante da utilização da matéria-prima, da energia ou do gás natural (alíneas b e c do inciso V do caput deste artigo);
 
 III – a qualquer momento em que for dado ao bem, à matéria-prima, à energia ou ao gás natural destinação diversa da efetiva utilização na atividade industrial, hipótese em que o ICMS diferido será acrescido de juros e atualização monetária, computados a partir da data em que a obrigação teria vencido, conforme previsto na legislação para os contribuintes em geral (alíneas a, b e c do inciso V do caput deste artigo).
 
@@ -137,7 +137,7 @@ c) 100% (cem por cento), a partir de 2017.
 
 I – será recolhido no momento da saída da referida mercadoria do estabelecimento remetente, independente do disposto no art. 6º;
 
-II – antecipado nos termos do inciso I e/ou diferido, será calculado deduzindo- se do montante obtido o crédito presumido previsto na Lei nº 6.445, de 31 de dezembro de 2003.
+II – antecipado nos termos do inciso I e/ou diferido, será calculado deduzindo-se do montante obtido o crédito presumido previsto na Lei nº 6.445, de 31 de dezembro de 2003.
 
 **Parágrafo único.** O Decreto previsto no caput limitará, total ou parcialmente, a dedução prevista no inciso II do caput deste artigo.” (AC)
 

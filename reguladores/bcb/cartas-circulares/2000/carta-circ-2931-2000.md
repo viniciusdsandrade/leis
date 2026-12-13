@@ -26,7 +26,7 @@ Tendo em vista o disposto no art. 1. da Lei n. 6.899, de 8 de abril de 1981, e n
 
 2. Eventuais saldos registrados no referido titulo devem ser reclassificados para o adequado subtitulo do titulo 4.1.5.50.00-7 DEPOSITOS JUDICIAIS COM REMUNERACAO.
 
-3. Esta Carta-Circular entra em vigor na data de sua publica- cao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 18 de agosto de 2000.
 

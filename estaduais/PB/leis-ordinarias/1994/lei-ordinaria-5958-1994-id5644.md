@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 m GOVERNO DA PARAÍBA
 
-LEI N.º 5.958 , de 12 de julho de 1994 Reconhece de utilidade PÚblica a Associa- ção de Assistência Social Betel Brasileiro -A/.\SBB e dá outras providências.
+LEI N.º 5.958 , de 12 de julho de 1994 Reconhece de utilidade PÚblica a Associação de Assistência Social Betel Brasileiro -A/.\SBB e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

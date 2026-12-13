@@ -21,13 +21,13 @@ GOVf:RNO DA PARAÍBA
 
 LEI N. 0 s. 224 , de 17 de janeiro de 19 90
 
-Reconhece de Utilidade Pública a Grande Lo- ja Maçônica do Estado da Paraíba.
+Reconhece de Utilidade Pública a Grande Loja Maçônica do Estado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública, a GRAN- DE LOJA MAÇÔNICA DA PARAÍBA, localizada a Rua Severino Massa Spinelli nQ 390 - Tarnbaú - João Pessoa-Pb.
+Art. lQ - Fica reconhecida de Utilidade Pública, a GRANDE LOJA MAÇÔNICA DA PARAÍBA, localizada a Rua Severino Massa Spinelli nQ 390 - Tarnbaú - João Pessoa-Pb.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 19901 102Q da Proclamação da República.
 

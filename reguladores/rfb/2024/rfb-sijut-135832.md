@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135832
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135832/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "135832"
-sha256_texto: "6ccf7cdfb70c86919736b5cb2c63bd55d06218bf75d6f8b453320330bef28a63"
+sha256_texto: "9c577ce05f9bcaec11422eb7460aaa767de2712eae0b073d7f0d52ae7de53d95"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 2, de 25 de janeiro de 2024
@@ -142,7 +142,7 @@ no Brasil, o que configura, nos termos do § 2º do art. 1º da Instrução Norm
 
 II - o imposto pago nos Estados Unidos da América pode ser compensado com o imposto devido no Brasil, observados os limites a que referem os arts. 14, § 3º, 15, § 6º e 16, § 1º da Instrução Normativa nº 73, de 1998;
 
-III - a reciprocidade de tratamento não se comunica aos tributos pagos aos estados- membros e municípios.
+III - a reciprocidade de tratamento não se comunica aos tributos pagos aos estados-membros e municípios.
 
 31. Assim, o consulente deve consultar a legislação tributária dos EUA sobre declaração, apuração e pagamento de imposto de renda e compensação de imposto pago no Brasil para o período em que permanecer como residente no referido país. 32. Com relação aos questionamentos “c” e “d”, as dúvidas da consulente referem-se a procedimentos de retificação e de eventual restituição. Vale lembrar que a consulta acerca da legislação tributária relativa aos tributos e contribuições administrados pela RFB, disciplinada na IN RFB nº 2.058, de 2021, tem por objetivo dar segurança jurídica à consulente que possui dúvidas quanto à aplicação de dispositivos legais a fato determinado. 33. Verifica-se que o consulente deixa de cumprir os requisitos de eficácia exigidos pela legislação, à medida em que não indica os dispositivos da legislação tributária que regulamentam os temas sobre os quais pairariam dúvidas de interpretação, não demonstra a existência de qualquer obscuridade no texto normativo que lhe implique incompreensão e efetua questionamentos genéricos, visando à chancela de sua conduta pela autoridade tributária, por meio da prestação de assessoria jurídica ou contábil-fiscal, função a que não se presta o instituto da consulta. Tudo isso remete à declaração de ineficácia da consulta nessa parte, conforme disposto no art. 27, incisos II, XI e XIV, da IN RFB nº 2.058, de 2021.
 

@@ -262,7 +262,7 @@ RESSONÂNCIA MAGNÉTICA
 
 CARDINAL HEALTH DO BRASIL LTDA. / 19.585.158/0001-07
 
-Bomba de alimentação enteral Kangaroo OMNI
+Bomba de alimentação enteral Kangaroo OMNI™
 
 25351.124861/2025-90 / 81356119018
 
@@ -542,7 +542,7 @@ Instrumentais Ballista
 
 ICU MEDICAL DO BRASIL PRODUTOS HOSPITALARES LTDA / 06.019.570/0001-00
 
-Dispositivo de Perda de Resistência Portex® com conector NRFit - Seringa de Plástico
+Dispositivo de Perda de Resistência Portex® com conector NRFit™ - Seringa de Plástico
 
 25351.568722/2023-11 / 80228990192
 
@@ -1036,7 +1036,7 @@ BROCAS E FRESAS DE PERFURAÇÃO ÓSSEA
 
 80256 - MATERIAL - Alteração de notificação - Implementação imediata / 1576003256
 
-INSTRUMENTAIS INFINITY
+INSTRUMENTAIS INFINITY™
 
 25351.770823/2021-80 / 80005430707
 

@@ -91,5 +91,3 @@ baixado_em: 2026-10-13
 | **MINISTÉRIO PÚBLICO** Procurador Geral da Justiça Promotor Público de 2ª Promotor Público de 1ª Promotor Substituto | 37.315 40.185 24.879 26.793 20.732 22.327 18.424 19.824 | 35% - - - | - 25% 25% 25% |
 | **CARGOS DE NATUREZA ESPECIAL** Secretário de Estado Assessor-Chefe Chefe do Gabinete Civil Chefe do Gabinete Militar | 37.315 40.185 37.315 40.185 37.315 40.185 37.315 40.185 | 35% 35% 35% 35% | - - - - |
 | **PROCURADORIA GERAL DO ESTADO** Procurador Geral do Estado | 37.315 40.185 | 35% | - |
-
-SEITE \\\*Arabisch 6

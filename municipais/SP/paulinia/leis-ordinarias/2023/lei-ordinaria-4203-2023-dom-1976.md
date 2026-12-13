@@ -14,7 +14,7 @@ data_publicacao: "2023-01-10"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/1266"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/e6716d14eb6afe7ec094d06036cbbd472023.pdf"
 sha256_fonte: "f63c8bf69193921e79fe399ea4c79c2ff30712ac6fab6d73493413a0a262b987"
-sha256_texto: "70f65abc11b15656f91b092d37f84b4b2c64afed06c5b614e3cff42e737b28c3"
+sha256_texto: "b855104ad074c1519ab245514e147cdc033c556021f47967cbde457f116f5db2"
 baixado_em: "2026-11-15"
 ---
 
@@ -28,7 +28,7 @@ DENOMINA PRAÇA MATEUS BISPO ALVES MACEDO UM LOGRADOURO DO MUNICÍPIO DE PAULÍN
 
 A Câmara Municipal APROVOU e eu, Prefeito do Município de Paulínia, SANCIONO e PROMULGO a seguinte Lei:
 
-**Artigo 1º** - Fica denominada “PRAÇA MATEUS BISPO ALVES MACEDO”, o Sis-tema de Lazer 03, lote SL3, quadra S/D, quarteirão 1188, com área de aproximadamente 6.389,37m², do loteamento Residencial São José, no bairro João Aranha, entre as Avenidas Ferrucio Ferramola e João Vieira e a Rua Antonio Argentin.
+**Artigo 1º** - Fica denominada “PRAÇA MATEUS BISPO ALVES MACEDO”, o Sistema de Lazer 03, lote SL3, quadra S/D, quarteirão 1188, com área de aproximadamente 6.389,37m², do loteamento Residencial São José, no bairro João Aranha, entre as Avenidas Ferrucio Ferramola e João Vieira e a Rua Antonio Argentin.
 
 **Artigo 2º** - As despesas com a execução da presente Lei correrão por conta de verba própria do orçamento vigente, suplementada se necessário.
 

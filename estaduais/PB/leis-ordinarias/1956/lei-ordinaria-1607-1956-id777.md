@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.607, de 20 de 1956 de novonbro Abre o crédito especial de dl all.500,00, pora firs que es- pecifica.
+LEI N. 1.607, de 20 de 1956 de novonbro Abre o crédito especial de dl all.500,00, pora firs que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Podor Terisletivo decreta e eu sereiono a servinte Lei:
 

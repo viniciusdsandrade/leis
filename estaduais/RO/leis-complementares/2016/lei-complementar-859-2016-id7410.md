@@ -61,13 +61,13 @@ VI - exercer as demais competências previstas no Regimento Interno.
 
 **Art. 3°.** Compete à Chefia de Gabinete da Presidência, além de outras definidas em resolução.
 
-I - a gerência e supervisão dos trabalhos de competência do Gabinete da Presidência e das assesso- rias que compõem a sua estrutura;
+I - a gerência e supervisão dos trabalhos de competência do Gabinete da Presidência e das assessorias que compõem a sua estrutura;
 
 II - prestar assistência e assessoramento direto ao Presidente nos assuntos de natureza administrati va, jurisdicional e de representação do Tribunal de Contas;
 
 **Parágrafo único.** Compete ao Chefe de Gabinete da Presidência, além de outras previstas em resolu ção:
 
-I - gerenciar e supervisionar os trabalhos de competência do Gabinete da Presidência e das assesso- rias que compõem a sua estrutura;
+I - gerenciar e supervisionar os trabalhos de competência do Gabinete da Presidência e das assessorias que compõem a sua estrutura;
 
 II - prestar assistência e assessoramento direto ao Presidente nos assuntos de natureza administrati va, jurisdicional e de representação do Tribunal de Contas.
 

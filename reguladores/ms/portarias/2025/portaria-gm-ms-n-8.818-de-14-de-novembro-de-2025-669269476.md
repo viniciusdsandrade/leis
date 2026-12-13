@@ -31,7 +31,7 @@ II - o conceito ampliado de saúde, entendido como potencialidade de vida e esta
 
 III - o respeito aos direitos humanos e à diversidade pessoal, inclusive quanto à orientação sexual, identidade de gênero, diversidade étnico-racial, geracional, cultural, religiosa e enfrentamento de todas as formas de discriminação e opressão; e
 
-IV - a equidade, por meio da oferta de ações diferenciadas conforme as necessidades, diversidades e especificidades individuais, no âmbito urbano e rural, com atenção especial aos povos originários e tradicionais de campos, ﬂorestas e águas.
+IV - a equidade, por meio da oferta de ações diferenciadas conforme as necessidades, diversidades e especificidades individuais, no âmbito urbano e rural, com atenção especial aos povos originários e tradicionais de campos, florestas e águas.
 
 **Art. 3º** São objetivos da Agenda Estratégica Mais Saúde Amazônia Brasil:
 

@@ -213,7 +213,7 @@ CNPJ/CPF: 58.129.021/0001-91
 
 Processo: 01400021838202553
 
-Cidade: SalinÃ³polis - PA;
+Cidade: Salinópolis - PA;
 
 Valor Aprovado: R$ 788.478,54
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecida de Utilidade Publica a AS SOCIAÇÃO COMUNITÁRIA DOS MORADORES DO CONJUNTO JOSE AMERICO - ASCOMJA, COm sede no Conjunto José Américo, desta Capital, e da outras providências.
 
-**Art. 2º** - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 13 de novembro de 1985; 970 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
+**Art. 2º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 13 de novembro de 1985; 970 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
 FURICADO NO D. OFICIAL DE TA DATA 14/ 11 / 1985 E: -RIA DO GOVERNO

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37860"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37860/37860_texto_integral.pdf"
 sha256_fonte: "189aa8678d68a9d64f744f3fb2f5618a7624009cbac8a92d025be7b4b7da1e06"
-sha256_texto: "089425e5c77841fa9200755725ada84a0e6e5ada757a2f59cd2596a8c25dcd9f"
+sha256_texto: "97a816e648db5d558e267f92b2d1d322c968e3cb76c044803638556815b6023e"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 2º** - Fica a área descrita no artigo 1º desta Lei Complementar destinada, exclusivamente, à construção e instalação de Escola Técnica Federal em Campinas.
 
-**§1º** - A donatária fi ca obrigada a dar a destinação prevista no caput deste artigo, no prazo máximo de 05 (cinco) anos, contados da formalização da transferência da área objeto desta Lei Complementar.
+**§1º** - A donatária fica obrigada a dar a destinação prevista no caput deste artigo, no prazo máximo de 05 (cinco) anos, contados da formalização da transferência da área objeto desta Lei Complementar.
 
 **§2º** - Expirado o prazo previsto no §1º deste artigo sem que haja a utilização da área pela donatária, ou se for desvirtuada a finalidade da doação, o bem doado reverterá ao patrimônio público municipal, independente de qualquer indenização.
 

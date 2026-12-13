@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 191/63 PROCESSO 178
 fonte: "https://sapl.campinas.sp.leg.br/norma/12913"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1963/12913/12913_texto_integral.pdf"
 sha256_fonte: "84fbcad1f83ea1282b6605310bd7bde84ff014a17a33aaa83c518e64f27c2898"
-sha256_texto: "6f14bd182c5b3f6929f857f006bb6c52416c386fa687c23e628d90ccd1858191"
+sha256_texto: "e82be4bf77955c4ba821d84e7d58b82f76b3a7cead146d455644b0df413c4ae6"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,17 +23,17 @@ MODIFICA A LEI N° 2811, DE 16 DE JANEIRO DE 1963 E DÁ OUTRAS PROVIDÊNCIAS.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei:
 
-Artigo 1°­ As referências dos cargos abaixo relacionados passam a ser as seguintes:
+Artigo 1°- As referências dos cargos abaixo relacionados passam a ser as seguintes:
 
 Diretor de Grupo Escolar.................................. Ref. 24
 
 Diretor de Parque Infantil.................................. Ref. 24
 
-Professor Encarregado de Núcleo de Ensino Ref. 24 Municipal........................................................... Professor.......................................................... Ref. 16 Professor ­ Curso Noturno................................ Ref. 11
+Professor Encarregado de Núcleo de Ensino Ref. 24 Municipal........................................................... Professor.......................................................... Ref. 16 Professor - Curso Noturno................................ Ref. 11
 
-Artigo 2°­ As despesas com a execução desta Lei correrão por conta da verba própria do orçamento vigente, suplementadas, se necessário.
+Artigo 2°- As despesas com a execução desta Lei correrão por conta da verba própria do orçamento vigente, suplementadas, se necessário.
 
-Artigo 3°­ Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+Artigo 3°- Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 30 de outubro de 1963.
 

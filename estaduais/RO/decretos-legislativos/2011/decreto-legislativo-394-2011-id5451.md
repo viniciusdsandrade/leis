@@ -21,9 +21,9 @@ DECRETO LEGISLATIVO N° 394, DE 31 DE AGOSTO DE 2011.
 
 Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor CEZAR JOÃO MIGLIORANZA.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § lOdo artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § lOdo artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor CEZAR JOÃO MIGLIORANZA, pelos relevantes serviços prestados ao Esta- do de Rondônia. / /
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor CEZAR JOÃO MIGLIORANZA, pelos relevantes serviços prestados ao Estado de Rondônia. / /
 
 **Art. 2°.** Este Decreto Legislativo entra em v' ão.
 

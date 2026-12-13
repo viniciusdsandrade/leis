@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.birigui.sp.leg.br/norma/7397"
 fonte_texto: "https://sapl.birigui.sp.leg.br/ta/1411/text"
 sha256_fonte: "b352e27ee16e635f05a37c091adeafdd308700a1358e8b0e98ace9856b8b60f3"
-sha256_texto: "884ef83feef5ed951e6a98cffc440eaa928ea2d8e436254d5d572b493027df26"
+sha256_texto: "203c277cf33ae3b17789e9d0eb58464777af99de548ef70c061747f9b1ed181f"
 capturado_em_fonte: "2026-10-27T18:17:30.929559-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -52,7 +52,7 @@ Publicada na Secretaria de Expediente e Comunicações Administrativas da Prefei
 
 **JUSTIFICATIVA:**
 
-Santos Biancheti (conhecido como Santo Mecânico), nasceu em 02 de Janeiro de 1934, no município de Braúna, Filho de Dezidério Biancheti ( Filho de Imigrantes Italianos ) e de Manoela Blanco Biancheti ( Filha de Imigrantes Espanhóis ).  
+Santos Biancheti (conhecido como Santo Mecânico), nasceu em 02 de Janeiro de 1934, no município de Braúna, Filho de Dezidério Biancheti ( Filho de Imigrantes Italianos ) e de Manoela Blanco Biancheti ( Filha de Imigrantes Espanhóis ).  
 Estudou até a quarta série do ensino fundamental no município de Braúna, onde morava com os pais e os irmãos em um sitio na localidade que pertencia a família, aos 12 anos começou a aprender o ofício de carpintaria, ainda em Braúna.  
 Quando estava com 14 anos, sua família mudou para o município de Birigui, em uma casa construída por seu pai, localizado na Rua Noroeste N°48, Vila Roberto próxima a linha férrea, antiga NOB. Onde seus pais moraram até o falecimento de ambos, Casa esta que pertence a família até os dias de hoje.  
 Ao mudar-se para Birigui, Passou a aprender o ofício de mecânico de automóveis, Profissão esta que desempenhou de forma reconhecida.  

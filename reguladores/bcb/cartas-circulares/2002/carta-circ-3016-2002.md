@@ -28,7 +28,7 @@ Tendo em vista o disposto no parágrafo único do art. 21 do regulamento anexo �
 
 4. Os endereços de e-mail, números de telefone e de fax referidos no item anterior deverão ser informados ao Deban por meio de correio eletrônico do Sistema de Informações Banco Central - Sisbacen, podendo ser alterados com antecedência mínima de 1 dia útil.
 
-5. Os participantes não poderão alegar desconhecimento de qualquer informação ou decisão comprovadamente repassada aos seus monitores, pelo Centro de Monitoramento, seja por meio de mensagem constante do Catálogo de Mensagens do Sistema de Pagamentos Brasilei- ro, seja por meio dos canais de comunicação definidos no item 3.
+5. Os participantes não poderão alegar desconhecimento de qualquer informação ou decisão comprovadamente repassada aos seus monitores, pelo Centro de Monitoramento, seja por meio de mensagem constante do Catálogo de Mensagens do Sistema de Pagamentos Brasileiro, seja por meio dos canais de comunicação definidos no item 3.
 
 6. As ordens e instruções emanadas do Centro de Monitoramento e por ele recebidas de participantes, por via telefônica, serão gravadas e, assim como as de fax, serão consideradas firmes e com validade para todos os fins.
 

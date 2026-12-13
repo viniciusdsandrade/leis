@@ -25,7 +25,7 @@ DECRETA:
 
 **Art. 1º** Fica criada a Escola de Saúde Pública do Estado do Amazonas – ESP/AM, unidade administrativa integrante da estrutura da Secretaria de Estado de Saúde – SESAM, a qual terá por finalidade promover a formação e o desenvolvimento de profissionais para atuação nas redes Estadual e Municipais do Sistema Único de Saúde – SUS, compreendendo, ainda, a educação, a pesquisa científica, a tecnologia, a inovação e a gestão da saúde pública.
 
-**Parágrafo único.** A escola de saúde de que trata o caput deste artigo enquadra- se como instituição científica, tecnológica e de inovação, nos termos da Lei Federal nº 10.973, de 2 de dezembro de 2004; Lei nº 13.243, de 11 de janeiro de 2016; e como Escola de Governo em Saúde,
+**Parágrafo único.** A escola de saúde de que trata o caput deste artigo enquadra-se como instituição científica, tecnológica e de inovação, nos termos da Lei Federal nº 10.973, de 2 de dezembro de 2004; Lei nº 13.243, de 11 de janeiro de 2016; e como Escola de Governo em Saúde,
 
 art. 27 da Lei nº 8.080/1990, nos termos do § 2º do art. 39, e dos incisos III e V do art. 200 da Constituição Federal.
 
@@ -175,7 +175,7 @@ os objetivos, metas, atividades, campo de prática, indicadores para monitoramen
 
 ANEXO I Criação de cargos comissionados na Secretaria de Estado de Saúde do Amazonas para a Escola de Saúde Pública do Amazonas – ESP/AM
 
-Cargo Equivalência Simbologia Quantitativo Diretor-Geral da ESP/AM Diretor de Hospital DSH 01 Diretor Administrativo-financeiro Chefe de Departamento AD1 01 Diretor de Ensino, Pesquisa e Pós- graduação Chefe de Departamento AD1 01 Diretor de Inovação na Saúde Chefe de Departamento AD1 01 Secretário Escolar Assessor III AD3 01 Assessor de Gabinete Assessor III AD3 01 Assessor Técnico-jurídico Assessor III AD3 01 Assessor de Comunicação Assessor III AD3 01 Total de cargos 08
+Cargo Equivalência Simbologia Quantitativo Diretor-Geral da ESP/AM Diretor de Hospital DSH 01 Diretor Administrativo-financeiro Chefe de Departamento AD1 01 Diretor de Ensino, Pesquisa e Pós-graduação Chefe de Departamento AD1 01 Diretor de Inovação na Saúde Chefe de Departamento AD1 01 Secretário Escolar Assessor III AD3 01 Assessor de Gabinete Assessor III AD3 01 Assessor Técnico-jurídico Assessor III AD3 01 Assessor de Comunicação Assessor III AD3 01 Total de cargos 08
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
@@ -195,7 +195,7 @@ ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 finanças, informática e serviços gerais, em consonância com as diretrizes da ESP/AM e SES/AM; substituir o diretor geral em seus impedimentos ou quando oficialmente solicitado:
 
-c) Diretor de Ensino, Pesquisa e Pós-graduação: supervisionar e desenvolver programas de ensino e pesquisa, abrangendo cursos técnicos, pós-técnicos, residências em saúde e pós- graduação; promover metodologias de ensino inovadoras e integradas ao desenvolvimento da pesquisa; avaliar e aprovar projetos de pesquisa, assegurando sua viabilidade e relevância científica; buscar parcerias e fontes de financiamento para projetos de pesquisa e formação; oferecer suporte aos coordenadores de projetos e programas, promovendo a qualidade acadêmica e a sua formação contínua:
+c) Diretor de Ensino, Pesquisa e Pós-graduação: supervisionar e desenvolver programas de ensino e pesquisa, abrangendo cursos técnicos, pós-técnicos, residências em saúde e pós-graduação; promover metodologias de ensino inovadoras e integradas ao desenvolvimento da pesquisa; avaliar e aprovar projetos de pesquisa, assegurando sua viabilidade e relevância científica; buscar parcerias e fontes de financiamento para projetos de pesquisa e formação; oferecer suporte aos coordenadores de projetos e programas, promovendo a qualidade acadêmica e a sua formação contínua:
 
 d) Diretor de Inovação na Saúde: liderar iniciativas de inovação na área da saúde, promovendo a pesquisa e o desenvolvimento de tecnologias e práticas inovadoras; estabelecer redes de colaboração com instituições de saúde, universidades e empresas para fomentar a inovação em saúde; acompanhar tendências e novas tecnologias na área da saúde, propondo sua implementação na ESP/AM; coordenar projetos e programas destinados à pesquisa e inovação em saúde, assegurando que atendam às necessidades da comunidade; promover e dirigir treinamentos e workshops para a equipe, incentivando a criatividade e a inovação;
 

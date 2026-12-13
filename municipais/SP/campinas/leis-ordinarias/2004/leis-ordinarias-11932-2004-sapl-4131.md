@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4131"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4131/4131_texto_integral.pdf"
 sha256_fonte: "0f41f10f3fcecf9e8f2d2ee3a08bdef08f3ce4103f30f3d6023288a70e4b4c84"
-sha256_texto: "ecce0be04e45ca36bf772d1f6fb801ffbb0fe08dec4495b99e2593d256261793"
+sha256_texto: "39d874f26d6ce32b197e4d816ec4c19fcbbae1cca231fd891fd32fe970a03075"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.932 DE 07 DE ABRIL DE 2004 DENOMINA PRAÇA “MARIA, DESATADORA DOS 
 
 A Câmara Municipal aprovou e eu Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça “Maria, Desatadora dos Nós”, a Praça 04 do Arruamento e Loteamento Jardim Santa Genebra nº 1 – Parte l, perimetrada pelas duas vias da Rua Estácio de Sá.
+**Art. 1º** - Fica denominada Praça “Maria, Desatadora dos Nós”, a Praça 04 do Arruamento e Loteamento Jardim Santa Genebra nº 1 – Parte l, perimetrada pelas duas vias da Rua Estácio de Sá.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 04/8/1144 Autoria: Vereador Campos Filho
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação. Campinas, 07 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot 04/8/1144 Autoria: Vereador Campos Filho

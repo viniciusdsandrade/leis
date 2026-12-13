@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/56128"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56128/lei_no_16.686-2025.pdf"
 sha256_fonte: "0bd66944fa2906344681e5df23263e2bb788a6231f8d77ba363281a30a9c08fe"
-sha256_texto: "50c7fa7ed6806c13a9f23dd89296888e965c43212994d912b31ca007cadf1a03"
+sha256_texto: "20fc35d7cc1e226ee443f1a478e4dd544f98f9a3d4636b30fe0024f4afffe380"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ Institui o Dia Municipal da Educação Legislativa.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 1º** Fica instituído no calendário ofi cial de eventos de Campinas o Dia Municipal da Educação Legislativa, a ser celebrado, anualmente, no dia 15 de maio.
+**Art. 1º** Fica instituído no calendário oficial de eventos de Campinas o Dia Municipal da Educação Legislativa, a ser celebrado, anualmente, no dia 15 de maio.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

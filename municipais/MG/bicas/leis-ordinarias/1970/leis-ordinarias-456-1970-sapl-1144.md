@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1144"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/507/text"
 sha256_fonte: "a2d74aa3959156390638e3beb8bf79e0336f1ac999dd0c542a17c7f846cdd4ed"
-sha256_texto: "dd001e67f80a0a6e5ac48ac563544bb928323673667273c41e15e12edbbae625"
+sha256_texto: "d4e6da2011a3a0ded2bd878ddd3cb2118e8fbdd411df5f5c65cf179d71af9b7b"
 capturado_em_fonte: "2026-10-27T17:25:03.828960-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -65,7 +65,7 @@ Revogadas as disposições em contrário a presente lei entra em vigor na data d
 Mando, portanto, a todas as autoridades o fiel cumprimento da presente Lei.
 
 
-Prefeitura Municipal de Bicas, 13 de abril 1970.    
+Prefeitura Municipal de Bicas, 13 de abril 1970.
   
 Gilson Lamha  
 Prefeito Municipal

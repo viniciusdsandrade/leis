@@ -176,7 +176,7 @@ IV — Cr$ 1.000,00 — Estampa ―B‖:
 
 — no anverso, em talho-doce: ―portrait‖ de José Maria da Silva Paranhos, Barão do Rio Branco, inspirado em fotos oficiais da época em que era Ministro de Estado (1902/12), divulgadas pelo Palácio do Itamaraty;
 
-— no reverso, em talho-doce: painel composto por trecho do mapa de levanta- mento planialtimétrico entre os marcos IX e XIV da fronteira entre as cabeceiras do Pepiry Guassu e Santo Antonio, limite entre Brasil e Argentina, levantado sobre o divisor de 1904, de autoria de Dionisio Evangelista de Castro Cerqueira, escala 1:10.000. O documento original encontra-se na Seção de Iconografia do Palácio do Itamaraty, Rio de Janeiro (RJ). Superposto ao mapa, detalhe superior de um taqueômetro, cujo original também se encontra no Itamaraty;
+— no reverso, em talho-doce: painel composto por trecho do mapa de levantamento planialtimétrico entre os marcos IX e XIV da fronteira entre as cabeceiras do Pepiry Guassu e Santo Antonio, limite entre Brasil e Argentina, levantado sobre o divisor de 1904, de autoria de Dionisio Evangelista de Castro Cerqueira, escala 1:10.000. O documento original encontra-se na Seção de Iconografia do Palácio do Itamaraty, Rio de Janeiro (RJ). Superposto ao mapa, detalhe superior de um taqueômetro, cujo original também se encontra no Itamaraty;
 
 V — Cr$ 5000,00:
 

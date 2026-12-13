@@ -67,7 +67,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.724988/2020-07 / 388490003</p>
   <p class="dou-paragraph" >335 - REG. SANEANTES - Cancelamento de Registro de Produto a Pedido / 0961437235</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >GLUTAMAX 2%</p>
   <p class="dou-paragraph" >25351.050786/2017-08 / 346280045</p>
   <p class="dou-paragraph" >330 - REG. SANEANTES - Modificação de Fórmula de Produto / 0401931234</p>
@@ -249,7 +249,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.372319/2016-61 / 343320004</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 0063698242</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >PRATICO X</p>
   <p class="dou-paragraph" >25351.477360/2014-61 / 346280032</p>
   <p class="dou-paragraph" >330 - REG. SANEANTES - Modificação de Fórmula de Produto / 1220618233</p>

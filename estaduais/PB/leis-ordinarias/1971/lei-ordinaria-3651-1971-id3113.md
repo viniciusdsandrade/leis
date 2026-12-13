@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.651 , de 08 de de 19 71 fevereiro Aprova o Estatuto do Pessoal da Polícia Militar do Estado e dá ou- tras providências.
+LEI N. 3.651 , de 08 de de 19 71 fevereiro Aprova o Estatuto do Pessoal da Polícia Militar do Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,13 +25,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### Capítulo I DISPOSIÇÕES PRELIMINARES
 
-**Art. 12** - Os direitos, prerrogativas, deveres e res- ponsabilidades do Pessoal da Polícia Militar do Estado da Paraíba são regidos de conformidade dom o presente Estatuto, nos têrmos da Constituição do Estado. componentes da Polícia Militar são par-
+**Art. 12** - Os direitos, prerrogativas, deveres e responsabilidades do Pessoal da Polícia Militar do Estado da Paraíba são regidos de conformidade dom o presente Estatuto, nos têrmos da Constituição do Estado. componentes da Polícia Militar são par-
 
 **Art. 28** - 0 te integrante da classe dos servidores públicos, regidos por estas normas especiais que a eles se referem como "Classe dos Militares", "militar ou "militares".
 
 **Art. 38** - Os militares podem ser da "ativa" outrefor mado".
 
-§ 1e - Militar da ativa é o que, ingressando na car- reira policial-militar, faz dela profissão, até ser reformado ou excluído.
+§ 1e - Militar da ativa é o que, ingressando na carreira policial-militar, faz dela profissão, até ser reformado ou excluído.
 
 PUBLICA Em20 / 02 / 17/1 cup.
 
@@ -43,11 +43,11 @@ PUBLICA Em20 / 02 / 17/1 cup.
 
 Art. 5ª - O ingresso na Polícia Militar depende de aprovação em exame psicotécnico e dar-se-á:
 
-I - no Quadro Ordinário de Oficiais de Polícia (Q0), no pôsto inicial da carreira, através de curso de Formação de Ofi ciais, no qual serão matriculados candidatos aprovados em exame de seleção, obedecido o Regulamento próprio;
+I - no Quadro Ordinário de Oficiais de Polícia (Q0), no pôsto inicial da carreira, através de curso de Formação de Oficiais, no qual serão matriculados candidatos aprovados em exame de seleção, obedecido o Regulamento próprio;
 
 II - no Quadro de Oficiais de Polícia-Saúde (QS), no pôsto inicial de carreira e mediante concurso público de títulos e de provas, de acôrdo com a legislação própria;
 
-III - no Quadro de Oficiais de Administração (QA) e de Oficiais Especialistas (Q), no pôsto inicial, subtenentes e primeiros sargentos que atendam aos requisitos fixados no Regula- mento próprio e os a seguir indicados:
+III - no Quadro de Oficiais de Administração (QA) e de Oficiais Especialistas (Q), no pôsto inicial, subtenentes e primeiros sargentos que atendam aos requisitos fixados no Regulamento próprio e os a seguir indicados:
 
 a) aprovação em exame de aptidão profissional;
 
@@ -55,7 +55,7 @@ b) curso de Primeiro Ciclo de Nível Médio completo;
 
 c) curso de Aperfeiçoamento de Sargento (CAS) Comb tente ou Especialista; e praças, de acôrdo con normas regu-
 
-IV - no quadro d lamentares próprias, satisfeitas, entre outras, as seguintes exi- gências:
+IV - no quadro d lamentares próprias, satisfeitas, entre outras, as seguintes exigências:
 
 a) ser brasileiro;
 
@@ -77,7 +77,7 @@ h) ser solteiro, exceto se especialista ou artí fice.
 
 **Art. 68** - O preenchimento dos quadros de cabo e terceiro sargento far-se-á mediante aprovação em Curso de Formação de Cabos (CFC) ou de Formação de Sargentos (CFS), e, o dos quadros das graduações seguintes, através de promoções, nos têrmos dêste Estatuto.
 
-**Art. 7°** - O preenchimento do quadro de Polícia- Especialistas (QE) far-se-á mediante aprovação nos cursos re- feridos no artigo anterior, além do curso ou exame da respecti va especialidade.
+**Art. 7°** - O preenchimento do quadro de Polícia- Especialistas (QE) far-se-á mediante aprovação nos cursos referidos no artigo anterior, além do curso ou exame da respecti va especialidade.
 
 **Art. 82** - para os fins desta Lei, são adotadas as seguintes definições:
 
@@ -89,17 +89,17 @@ II - encargo é a atribuição de serviço cometida a um militar;
 
 III - função ou exercício é a execução, dentro das normas regulamentares, das atribuições estipuladas para, os cargos e encargos;
 
-IV - entrada em exercício ou em função é o iní- cio de execução, pelo militar, das medidas necessárias ao de - sempenho de suas novas atribuições no local de atividade pró - pria, assumindo efetivamente as responsabilidades do cargo ou encargo;
+IV - entrada em exercício ou em função é o início de execução, pelo militar, das medidas necessárias ao de - sempenho de suas novas atribuições no local de atividade pró - pria, assumindo efetivamente as responsabilidades do cargo ou encargo;
 
 V - sede é a região compreendida dentro dos li mites geográficos do município ou distrito, em que se localiza uma arganização e onde o militar tem exercício;
 
 VI - organização é a denominação genérica dada ao Corpo, subunidade, destacamento, estabelecinento ou qualquer outra unidade tática, administrativa ou policial;
 
-VII - comandante é a denominação genérica dada ao elemento mais graduado ou mais antigo de cada guarnição, a- brangendo assim seu comandante, diretor, chefe ou outra deno- minação que tenha ou venha a ter;
+VII - comandante é a denominação genérica dada ao elemento mais graduado ou mais antigo de cada guarnição, abrangendo assim seu comandante, diretor, chefe ou outra denominação que tenha ou venha a ter;
 
-VIII - guarnição é a unidade ou conjunto de uni- dades, repartições e estabelecimentos militares existentes, per manente ou transitòriamente, em uma mesma localidade.
+VIII - guarnição é a unidade ou conjunto de unidades, repartições e estabelecimentos militares existentes, per manente ou transitòriamente, em uma mesma localidade.
 
-**Art. 98** - Nesta lei, a referência "militar" a- brange todos os postos e graduações da hierarquia policial-mi- litar, e quando o dispositávo se restringir a determinação"cir culo", "pôsto" ou"graduação", a êle fard referência especial.
+**Art. 98** - Nesta lei, a referência "militar" abrange todos os postos e graduações da hierarquia policial-mi- litar, e quando o dispositávo se restringir a determinação"cir culo", "pôsto" ou"graduação", a êle fard referência especial.
 
 - 5-
 
@@ -107,7 +107,7 @@ VIII - guarnição é a unidade ou conjunto de uni- dades, repartições e estab
 
 **Art. 10** - Hierarquia militar é a ordem e a subordina ção dos diversos postos e graduações que constituem a carreira militar.
 
-**§ 12** - Pôsto é o grau hierárquico dos oficiais, con- ferido por ato do Governador do Estado.
+**§ 12** - Pôsto é o grau hierárquico dos oficiais, conferido por ato do Governador do Estado.
 
 **§ 22** - Graduação é o grau hierárquico das praças, con ferido pelo Comandante Geral da Polícia Militar.
 
@@ -123,7 +123,7 @@ III - PRAÇAS DE POLICIA: Subtenente le Sargento 2ª Sargento 3e Sargento Cabo S
 
 - 6 -
 
-**Art. 12** - Aos postos e graduações de que trata o ar- tigo anterior será acrescida a designação "PM" (Polícia Militar)
+**Art. 12** - Aos postos e graduações de que trata o artigo anterior será acrescida a designação "PM" (Polícia Militar)
 
 **Art. 13** - A precedência hierárquica é regulada:
 
@@ -143,11 +143,11 @@ III - pela data de praça;
 
 IV - pela data de nascimento.
 
-**Parágrafo único** - Nos casos de nomeação coletiva me- diante concurso, de declaração de aspirante a oficial, de promo- ção a cabo, a terceiro e a primeiro sargento de polícia, prevale cerá, para efeito de antiguidade, a ordem de classificação obti- da no concurso ou curso.
+**Parágrafo único** - Nos casos de nomeação coletiva mediante concurso, de declaração de aspirante a oficial, de promoção a cabo, a terceiro e a primeiro sargento de polícia, prevale cerá, para efeito de antiguidade, a ordem de classificação obtida no concurso ou curso.
 
-**Art. 15** - Serão organizados anualmente "almanaques"da Polícia Militar, contendo a relação nominal de oficiais, aspiran tes e oficial e graduados da ativa, distribuidos pelos respecti- vos quadros, de acôrdo com a antiguidade dos postos e graduações.
+**Art. 15** - Serão organizados anualmente "almanaques"da Polícia Militar, contendo a relação nominal de oficiais, aspiran tes e oficial e graduados da ativa, distribuidos pelos respectivos quadros, de acôrdo com a antiguidade dos postos e graduações.
 
-**Parágrafo único** - Os quadros serão organizados na se- guinte conformidade:
+**Parágrafo único** - Os quadros serão organizados na seguinte conformidade:
 
 I - Oficiais de Polícia e Aspirantes a Oficial;
 
@@ -165,7 +165,7 @@ V - Praças de Polícia: Subtenentes e Sargentos de Polícia; a) Graduados de Po
 
 #### Capítulo III DA FUNÇÃO POLICIAL-MILITAR
 
-**Art. 16** - A função policial-militar é exercida por o- ficiais e praças da Polícia Militar, com a finalidade de preser- var, manter e restabelecer a ordem pública e segurança interna , através das várias ações policiais ou militares, em todo o terri torio do Estado.
+**Art. 16** - A função policial-militar é exercida por oficiais e praças da Polícia Militar, com a finalidade de preservar, manter e restabelecer a ordem pública e segurança interna , através das várias ações policiais ou militares, em todo o terri torio do Estado.
 
 **Art. 17** - A qualquer hora do dia ou da noite, na séde da Unidade ou onde o serviço o exigir, o policial-militar deve estar pronto para cumprir a missão que lhe fôr confiada pelos œus superiores hierárquicos ou impostos pelas leis e regulamentos.
 
@@ -179,7 +179,7 @@ II - quando declarado indígno do oficialato ou com §le incompatível, em face 
 
 III - quando demitido, nos têrmos da legislação vigente.
 
-**§ 18** - A deoleração de indignidade ou incompatibilida- de referida no ítem II dêste artigo proceder-se-á através de pro- cesso especial, iniciando-se pelo Conselho de Justificação, nos têrmos da legislação própria.
+**§ 18** - A deoleração de indignidade ou incompatibilidade referida no ítem II dêste artigo proceder-se-á através de processo especial, iniciando-se pelo Conselho de Justificação, nos têrmos da legislação própria.
 
 **§ 22** - O órgão competente, no caso do ítem II, poder á
 
@@ -189,19 +189,19 @@ III - quando demitido, nos têrmos da legislação vigente.
 
 **Art. 20** - O militar da ativa que aceitar cargo público permanente, estranho à sua carreira, será reformado com os direi tos e deveres definidos nesta lei.
 
-**Art. 21** - Enquanto perceber remuneração do cargo tem- porário, assim como de autarquia, emprêsa pública ou sociedade de economia mista, não tem direito o militar da ativa ao sôldo evan tagens do seu posto ou graduação, assegurada a opção.
+**Art. 21** - Enquanto perceber remuneração do cargo temporário, assim como de autarquia, emprêsa pública ou sociedade de economia mista, não tem direito o militar da ativa ao sôldo evan tagens do seu posto ou graduação, assegurada a opção.
 
-**Art. 22** - E vedada a utilização de componentes da Po- lícia Militar em órgãos civis, públicos ou privados, sob pena de responsabilidade de quem o permitir, ressalvadas as situações de finidas expressamente em lei.
+**Art. 22** - E vedada a utilização de componentes da Polícia Militar em órgãos civis, públicos ou privados, sob pena de responsabilidade de quem o permitir, ressalvadas as situações de finidas expressamente em lei.
 
-**Art. 23** - Os militares da ativa podem, no interêse da dignidade profissional, ser chamados a prestar contas sobre a o- rigem e natureza dos seus bens móveis, imóveis e semoventes.
+**Art. 23** - Os militares da ativa podem, no interêse da dignidade profissional, ser chamados a prestar contas sobre a origem e natureza dos seus bens móveis, imóveis e semoventes.
 
 **Art. 24** - Aos militares da ativa é vedado fazer parte de firmas comerciais, de emprêsas industriais de qualquer nature za ou nelas exercer função ou emprêgo remunerado.
 
-**§ 10** - Os militares da ativa podem exercer, diretamen te, a gestão de seus bens, desde que não infrinjam o dispostores te artigo § 2e - No intuito de desenvolver a prática profisio- nal e elevar o nível cuitural dos elementos da Corporação, é per mitido, no melo civil, aos militares titulados, o exercício do
+**§ 10** - Os militares da ativa podem exercer, diretamen te, a gestão de seus bens, desde que não infrinjam o dispostores te artigo § 2e - No intuito de desenvolver a prática profisional e elevar o nível cuitural dos elementos da Corporação, é per mitido, no melo civil, aos militares titulados, o exercício do
 
 - 9 - magistério ou de atividades técnico-profissionais, atendidas as restrições previstas em lei própria.
 
-**Art. 25** - Cabe aos militares a responsabilidade inte- gral das decisões que tomam ou dos atos que praticam, inclusive, na execução de missões por éles taxativamente determinadas.
+**Art. 25** - Cabe aos militares a responsabilidade integral das decisões que tomam ou dos atos que praticam, inclusive, na execução de missões por éles taxativamente determinadas.
 
 **Art. 26** - As patentes, com as vantagens, prerrogati - vas e deveres a elas inerentes, são garantidas em tôda a plenitu de, aos oficiais da ativa e reformados, ressalvado o disposto no artigo 18 déste Estatuto.
 
@@ -237,15 +237,15 @@ VIII - porte de arma, nos têrmos da legislação específica
 
 **§ 18** - Quando se der o caso previsto nêste artigo, a militar autoridade policial fará entrega do prêso à autoridade mais próxima, só podendo retê-lo na delegacia ou pôsto policial durante o tempo necessário à lavratura do flagrante.
 
-**§ 22** - A autoridade policial que maltratar ou con - sentir seja maltratado prêso militar, ou não lhe dispensar o tra- tamento devido ao seu pôsto ou graduação, será responsabilizada, por iniciativa da autoridade competente.
+**§ 22** - A autoridade policial que maltratar ou con - sentir seja maltratado prêso militar, ou não lhe dispensar o tratamento devido ao seu pôsto ou graduação, será responsabilizada, por iniciativa da autoridade competente.
 
 **Art. 31** - O militar, fardado ou em trajes civis, tem as prerrogativas e as obrigações correspondentes ao seu pôsto ou graduação. Art.. 32 - É proibido o uso de uniforme em manifesta ções de caráter político-partidário, exceto em serviço.
 
-**Art. 33** - Não é permitido sobrepor ao uniforme in- sígnias ou distintivos de qualquer natureza, não previstas no Re gulamento ou plano de uniforme.
+**Art. 33** - Não é permitido sobrepor ao uniforme insígnias ou distintivos de qualquer natureza, não previstas no Re gulamento ou plano de uniforme.
 
 **Art. 34** - E vedado o uso, individual ou por parte de organizaçoescivis, públicas ou privadas, de uniformes, emble - mas, insígnias, denominações ou distintivos que tenham semelhança com os adotados na Polícia Militar, ou que possam com éles ser confundidos.
 
-Parágrafo único/- São responsáveis pela infração das disposições dêste artigo os diretores ou chefes de reparti - ções, estabelecimentos de qualquer natureza, firmas ou empregado- res, emprêsas, institutos ou departamentos que os tenham adotado ou consentido.
+Parágrafo único/- São responsáveis pela infração das disposições dêste artigo os diretores ou chefes de reparti - ções, estabelecimentos de qualquer natureza, firmas ou empregadores, emprêsas, institutos ou departamentos que os tenham adotado ou consentido.
 
 **Art. 35** - O uso do uniforme, fora do País, só é per mitido aos militares que estiverem en missão oficial.
 
@@ -253,7 +253,7 @@ Parágrafo único/- São responsáveis pela infração das disposições dêste 
 
 #### Capítulo I DISPOSIÇÃO PRELIMINAR
 
-**Art. 36** - Ao militar da ativa cabe retribuição men sal constituida de sôldo e vantagens, e ao militar reformado ca- bem proventos, de acôrdo com os Capítulos seguintes.
+**Art. 36** - Ao militar da ativa cabe retribuição men sal constituida de sôldo e vantagens, e ao militar reformado cabem proventos, de acôrdo com os Capítulos seguintes.
 
 #### Capítulo II Do Sốldo
 
@@ -263,11 +263,11 @@ Parágrafo único/- São responsáveis pela infração das disposições dêste 
 
 **Parágrafo único** - A impenhorabilidade do sôldo não exclui providências disciplinares e administrativas, determinadas pelo Comandante, tendentes a conduzir o militar ao pagamento de dívida legalmente constituída ou pensão alimentar.
 
-**Art. 39** - 0 sôldo é devido a partir da data da pu- blicação, no Boletim da Corporação ou no Diário Oficial do Esta- do, conforme o caso:
+**Art. 39** - 0 sôldo é devido a partir da data da publicação, no Boletim da Corporação ou no Diário Oficial do Estado, conforme o caso:
 
 I - do decreto de promoção, para Oficial;
 
-II - do ato de declaraçao, para o Aspirante a Ofi- cial;
+II - do ato de declaraçao, para o Aspirante a Oficial;
 
 III - do ato de propoção, para as demeis Praças;
 
@@ -297,17 +297,17 @@ VI - da deserção.
 
 **Art. 41** - O direito ao sôldo fica suspenso quando o militar estiver:
 
-I - gozando licença para tratar de interêsse parti- cular;
+I - gozando licença para tratar de interêsse particular;
 
-II - em licença para exercer atividade ou função es- tranha à Polícia Militar, ou em efetivo exercício de cargo públi- co civil, temporário e não eletivo, ou, ainda, em autarquia, emprê sa pública ou sociedade de economia mista, respeitado o direito à opção;
+II - em licença para exercer atividade ou função estranha à Polícia Militar, ou em efetivo exercício de cargo público civil, temporário e não eletivo, ou, ainda, em autarquia, emprê sa pública ou sociedade de economia mista, respeitado o direito à opção;
 
 III - em licença para exercer atividade técnica de sua especialidade em organização vitil;
 
 IV - em estado de deserção ou de extravio.
 
-**Art. 42** - Durante seis meses após o extravio do mi litar, nos casos de calamidade pública, realização de serviço ou participação em manobra, o seu sôldo sero pago às pessoas que te- riam direito à sua pensão militar.
+**Art. 42** - Durante seis meses após o extravio do mi litar, nos casos de calamidade pública, realização de serviço ou participação em manobra, o seu sôldo sero pago às pessoas que teriam direito à sua pensão militar.
 
-**§ 12** - Se o militar não reaparecer até o decurso dos 6 (seis) meses de que trata êste artigo, seus dependentes ha- bilitar-se-ão, a título precário, à pensão a que o mesmo tiver di reito.
+**§ 12** - Se o militar não reaparecer até o decurso dos 6 (seis) meses de que trata êste artigo, seus dependentes habilitar-se-ão, a título precário, à pensão a que o mesmo tiver di reito.
 
 **§ 22** - no caso de habilitação à pensão, na forma do parágrafo anterior, e de reaparecimento do militar extraviado , aceitas as razões do seu afastamento, ser-lhe-á assegurado o di - reito ao sôldo integral do período em que esteve afastado, menos
 
@@ -317,9 +317,9 @@ IV - em estado de deserção ou de extravio.
 
 **Art. 43** - O militar no exercício do cargo, comissão ou função cujo desempenho seja privativo de pôsto ou Graduação superior ao seu, percebe o sôldo dêsse pôsto ou graduação.
 
-**§ 19** - Quando, na substituição prevista neste arti- go, o cargo, comissão ou função fôr atribuído a mais de um pósto ou graduação, ao substituto cabe o sóldo correspondente ao menor dêles.
+**§ 19** - Quando, na substituição prevista neste artigo, o cargo, comissão ou função fôr atribuído a mais de um pósto ou graduação, ao substituto cabe o sóldo correspondente ao menor dêles.
 
-§ 2ª - Para os efeitos do disposto neste artigo, pre valecem os postos e graduações, correspondentes aos cargos, comis- sões ou funções estabelecidos em lei, regulamento, regimento in- terno, quadro de organização e distribuição de efetivo ou lotação, nesta ordem•
+§ 2ª - Para os efeitos do disposto neste artigo, pre valecem os postos e graduações, correspondentes aos cargos, comissões ou funções estabelecidos em lei, regulamento, regimento interno, quadro de organização e distribuição de efetivo ou lotação, nesta ordem•
 
 **§ 32** - Quando o cargo, comissão ou função fôr atri buido, indistintamente, a 2 (dois) eu mais postos ou graduações e o militar possuir qualquer dêstes, nada perceberá, a título de substituição.
 
@@ -379,7 +379,7 @@ Capítulo começa e termina com o direito à percepção do sôldo, des de que c
 
 I - nos casos de suspensão de pagamento de sóldo;
 
-II - quando o militar estiver cumprindo pena res- tritiva de liberdade, igual ou menor a dois anos, imposta por sentença transitada em julgado;
+II - quando o militar estiver cumprindo pena restritiva de liberdade, igual ou menor a dois anos, imposta por sentença transitada em julgado;
 
 - 15 -
 
@@ -387,11 +387,11 @@ III - quando o militar estiver en gôzo de licença, superior a 3 (três) meses,
 
 IV - quando o militar fôr afastado das funções , por incompatibilidade funcional ou moral, nos casos previstos em lei;
 
-V - durante os períodos de afastamento injustifi cado do militar;
+V - durante os períodos de afastamento injustificado do militar;
 
-VI - quando o militar estiver respondendo a inqué rito ou processo, prêso ou detido, sem fazer serviço. § l! - Nos sasos previstos nêste artigo será as- segurado o SALÁRIO FAMILIA, proibida a acumulação com igual gra- tificação, percebida pelo militar de outra fonte pagadora, e per mitida a opção.
+VI - quando o militar estiver respondendo a inqué rito ou processo, prêso ou detido, sem fazer serviço. § l! - Nos sasos previstos nêste artigo será assegurado o SALÁRIO FAMILIA, proibida a acumulação com igual gratificação, percebida pelo militar de outra fonte pagadora, e per mitida a opção.
 
-**§ 2º** - O militar que fôr absolvido, por sentença passada em julgado, terá direito às vantagens que deixou de per- ceber no período em que esteve afastado do serviço, não lhe ca - bendo qualquer indenização nos casos de indulto, perdão ou livra mento condicional.
+**§ 2º** - O militar que fôr absolvido, por sentença passada em julgado, terá direito às vantagens que deixou de perceber no período em que esteve afastado do serviço, não lhe ca - bendo qualquer indenização nos casos de indulto, perdão ou livra mento condicional.
 
 § 3e - Aplica-se. ao militar extraviado, quanto às vantagens que estivesse percebendo à data do extravio, o mesmo critério fixado em relação ao sôldo.
 
@@ -409,23 +409,23 @@ VI - quando o militar estiver respondendo a inqué rito ou processo, prêso ou d
 
 **§ 1º** - Os soldados e cabos recebem o fardamento em espécie, sendo-lhes vedada a percepçao da gratificação em dinhei IO•
 
-**§ 22** - Os oficiais e as praças não indicadas no pa- rágrafo anterior recebem em dinheiro a gratificação.
+**§ 22** - Os oficiais e as praças não indicadas no parágrafo anterior recebem em dinheiro a gratificação.
 
 **§ 3º** - Para preservar a uniformidade de fardamento e a imagem da Corporação, o Comandante Geral pode determinar a entrega do fardamento em espécie, aos oficiais e praças de que trata o parágrafo anterior, e, nesta hipótese, não lhes serd paga a gratificação prevista nêste artigo.
 
 ##### Seção IV Etapa de Alimentação
 
-**Art. 53** - A etapa de alimentação é a gratificação devida de praças da ativa, para cobertura de despesas de alimen tação fora de quartel, correspondendo a 50% (cinquenta por can- to) do sôldo.
+**Art. 53** - A etapa de alimentação é a gratificação devida de praças da ativa, para cobertura de despesas de alimen tação fora de quartel, correspondendo a 50% (cinquenta por canto) do sôldo.
 
 ##### Seção V Gratificação de Aquartelamento
 
-**Art. 54** - A gratificação de aquartelamento é devi- da aos oficiais da atixa, pelos riscos inerentes ao comando e supervisão da função policial, correspondendo a 15% (quinze por cento) do sóldo, não podendo ser paga aos oficiais que exerçam o cargo de Delegado de Polícia ou outros cargos em comissão e funções gratificadas.
+**Art. 54** - A gratificação de aquartelamento é devida aos oficiais da atixa, pelos riscos inerentes ao comando e supervisão da função policial, correspondendo a 15% (quinze por cento) do sóldo, não podendo ser paga aos oficiais que exerçam o cargo de Delegado de Polícia ou outros cargos em comissão e funções gratificadas.
 
 - 17 -
 
 ##### Seção VI Gratificação de Risco de Saúde
 
-**Art. 55** - A gratificação de risco de saúde, corres- pondente a 15% (quinze por cento) do sôldo, é dávida ao mili - tarda ativa que integrar o quadro do Serviço de Saúde da Polí- cia Militar e possuir um ou mais dos seguintes cursos:
+**Art. 55** - A gratificação de risco de saúde, correspondente a 15% (quinze por cento) do sôldo, é dávida ao mili - tarda ativa que integrar o quadro do Serviço de Saúde da Polícia Militar e possuir um ou mais dos seguintes cursos:
 
 I - Atendente
 
@@ -439,7 +439,7 @@ V - Dentista.
 
 ##### Seção VII Gratificação de Serviço Especilaizado
 
-**Art. 56** - A gratificação de Serviço Especializado, correspondente a 10% (dez por cento) do sôldo, é devida a sar- gentos e subtenentes que integram o quadro de praças especia - listas da Polícia Militar e prestem' à Corporação serviços es- pecializados de alfaiate, barbeiro, bombeiro-hidráulico, car - pinteiro, cozinheiro, eletricista, encanador, ferreiro, fotó - grafo, identificador, lanterneiro, mecânico, motorista, músico, pedreiro, pintor, radiotelegrafista, radiotécnico, sapateiro , serralheiro e outros serviços assemelhados.
+**Art. 56** - A gratificação de Serviço Especializado, correspondente a 10% (dez por cento) do sôldo, é devida a sargentos e subtenentes que integram o quadro de praças especia - listas da Polícia Militar e prestem' à Corporação serviços especializados de alfaiate, barbeiro, bombeiro-hidráulico, car - pinteiro, cozinheiro, eletricista, encanador, ferreiro, fotó - grafo, identificador, lanterneiro, mecânico, motorista, músico, pedreiro, pintor, radiotelegrafista, radiotécnico, sapateiro , serralheiro e outros serviços assemelhados.
 
 ##### Seção VIII Salário Família
 
@@ -485,7 +485,7 @@ b) Curso de Aperfeiçoamento de Sargentos (CAS);
 
 - 19 - ou instrutor, os Cursos de Formação de Cabos (CFC), de Formação de Sargentos (CFS), de Aperfeiçoamento de Sargentos (CAS), de Forma - ção de Oficiaie (CFO), de Aperfeiçoamento de Oficiais (CAO) e Supe rior de Polícia (CSP), promovidos pela Corporação.
 
-**§ 12** - A gratificação de que trata êste artigo cor- responde a 1% (um por cento) do sồldo, para cada duas horas de au- las efetivamente ministradas, até o máximo de 50 (cinquenta) horas de aula por mês.
+**§ 12** - A gratificação de que trata êste artigo corresponde a 1% (um por cento) do sồldo, para cada duas horas de aulas efetivamente ministradas, até o máximo de 50 (cinquenta) horas de aula por mês.
 
 **§ 28** - Considera-se instrutor, para fins dêste arti go, o Diretor de Ensino da Polícia Militar (PM-3), cabendo-lhe a grafificação máxima aqui prevista.
 
@@ -493,7 +493,7 @@ b) Curso de Aperfeiçoamento de Sargentos (CAS);
 
 **Art. 60** - 0 militar da ativa tem direito a licença prêmio de 6 (seis) meses, por decênio de serviço efetivo, com os direitos e vantagens especificados em dispositivo próprio dêste Es tatuto, não lhe sendo assegurado sate direito quando, durante o de cênio:
 
-I - houver sido classificado no "mau" ou "insufici- ente\* comportamento;
+I - houver sido classificado no "mau" ou "insuficiente\* comportamento;
 
 II - gozar de licença para tratamento da própria saú de por prazo superior a 180 (cento e oitenta) dias, contínuos ou alternados;
 
@@ -509,9 +509,9 @@ V - houver sido condenado, pela Justiça Comum, qualquer pena restritiva da libe
 
 ##### Seção XII Gratificação de Função
 
-**Art. 61** - A gratificação de Função é devida ao militar da ativa pelo exercício de encargo de chefia, assessora- mento, secretariado e outros, previstos em lei ou regulamento a- provado pelo Chefe do Poder Executivo.
+**Art. 61** - A gratificação de Função é devida ao militar da ativa pelo exercício de encargo de chefia, assessoramento, secretariado e outros, previstos em lei ou regulamento aprovado pelo Chefe do Poder Executivo.
 
-**Parágrafo único** - O valor da gratificação de que se trata é fixado em lei e a classificação das funções é feita de acôrdo com a hierarquia, atribuições, responsabilidades e vo- lume de trabalho. ' Seção XIII Diárias
+**Parágrafo único** - O valor da gratificação de que se trata é fixado em lei e a classificação das funções é feita de acôrdo com a hierarquia, atribuições, responsabilidades e volume de trabalho. ' Seção XIII Diárias
 
 **Art. 62** - O militar da ativa faz jús a Diárias , para indenização de despesas de alimentação e pousada, quando se deslocar, tempordriamente, de sua séde, em serviço, por prazo não superior a 30 (trinta) dias, ou por tempo maior, quando não fôr devida ajuda de custo.
 
@@ -533,15 +533,15 @@ II - quando as despesas com alimentação e aloja - mento forem asseguradas pela
 
 ##### Seção XIV Ajuda de Custo
 
-**Art. 63** - A ajuda de custo destinar-se-i à indeni- zação de despesas de viagem, mudança e instalação, exceto as de transporte, sendo paga ao militar quando, por conveniência do serviço, fôr nomeado, designado, olassificado, trangferido, ma- triculado em escola, centro de instrução ou curso, mandado ser vir ou estagiar em nova comissão, e, ainda, quando deslocado com a organização militar que tenha sido transferida de séde.
+**Art. 63** - A ajuda de custo destinar-se-i à indenização de despesas de viagem, mudança e instalação, exceto as de transporte, sendo paga ao militar quando, por conveniência do serviço, fôr nomeado, designado, olassificado, trangferido, matriculado em escola, centro de instrução ou curso, mandado ser vir ou estagiar em nova comissão, e, ainda, quando deslocado com a organização militar que tenha sido transferida de séde.
 
 § 1e - A ajuda de custo será paga adiantadamente, salvo interêsse do militar em recebê-la no destino.
 
 **§ 22** - A ajuda de custo é devida sômente quando o militar fôr designado para comissão cuja desempenho importe na obrigação de mudança de domícilio, concomitantemente com o seu afadamento da séde da organização opde exercia suas atribuições, missões, tarefas ou atividades militares, obedecido o disposto néste artigo.
 
-**§ 3º** - A ajuda de custo sera calculada com base no sôldo, atribuindo-se 20% (vinte por cento) ao militar, 10% ( dez por cento) à espôsa e 5% (cinco por cento) a cada um dos de- mais dependentes.
+**§ 3º** - A ajuda de custo sera calculada com base no sôldo, atribuindo-se 20% (vinte por cento) ao militar, 10% ( dez por cento) à espôsa e 5% (cinco por cento) a cada um dos demais dependentes.
 
-§ 4% - Nos casos de deslocamentos para fora do Es- tado, com vistas a missões especiais, a ajuda de custo do militar
+§ 4% - Nos casos de deslocamentos para fora do Estado, com vistas a missões especiais, a ajuda de custo do militar
 
 - 22 - da ativa será arbitrada pelo Chefe do Poder Executivo, mediante pro posta do Comandante Geral.
 
@@ -555,15 +555,15 @@ III - que houver percebido diária em função de desloco mento para o qual plei
 
 § 6ª - o militar restituirá a ajuda de custo que hou ver recebido, nos casos e pelas formas abaixo:
 
-I - integralmente e de uma só vez, quando, a seu pe- dido, deixar de deslocar-se;
+I - integralmente e de uma só vez, quando, a seu pedido, deixar de deslocar-se;
 
 II - pela metade do valor recebido e de uma so vez, quando, até seis meses após ter seguido para nova comissão, desta fôr, a pedido, dispensado, licenciado ou exonerado;
 
-III - pela metade do valor, mediante desconto da dé- cima parte do sôldo, quando não seguir para a nova comissão por mo- tivo independente de sua vontade.
+III - pela metade do valor, mediante desconto da décima parte do sôldo, quando não seguir para a nova comissão por motivo independente de sua vontade.
 
 **§ 78** - O militar que estiver sujeito a desconto pa - ra restituição de ajuda de custo liquidará integralmente o valor de vido quando adquirir direito a nova ajuda de custo.
 
-**§ 88** - A ajuda de custo não será restituída pelo mi- litar ou seus herdeiros, quando:
+**§ 88** - A ajuda de custo não será restituída pelo militar ou seus herdeiros, quando:
 
 I - após ter seguido destino, for mandado regressar;
 
@@ -573,11 +573,11 @@ II - ocorrer o falecimento do militar, mesmo antes de seguir destino.
 
 ##### Seção IV Ajuda de Transporte
 
-**Art. 64** - Em qualquer deslocamento, além da ajuda de cus- to ou diária, conforme o caso, o Estado assegurará transporte a o militar e sua família, podendo, em substituição, assegurar-lhe aju- da em dinheiro correspondente ao valor das passagens de ônibus para o percurso• Parágrafo Unico - Nos casos previstos no $ 4ª do artigo ' anterior, a indenização de transporte será fixada quando do arbitra mento da ajuda de custo correspondente.
+**Art. 64** - Em qualquer deslocamento, além da ajuda de custo ou diária, conforme o caso, o Estado assegurará transporte a o militar e sua família, podendo, em substituição, assegurar-lhe ajuda em dinheiro correspondente ao valor das passagens de ônibus para o percurso• Parágrafo Unico - Nos casos previstos no $ 4ª do artigo ' anterior, a indenização de transporte será fixada quando do arbitra mento da ajuda de custo correspondente.
 
 ##### Seção XVI Auxilio para Diferença de Caixa
 
-**Art. 65** - Será concedido auxílio para diferença de caixa, equivalente a 5% (cinco por cento) do sôldo, ao militar da ativa ' responsável por pagamentos e recebimentos em moeda corrente, no de- sempenho de função permanente prevista em Regulamento aprovado pelo Governador do Estado•
+**Art. 65** - Será concedido auxílio para diferença de caixa, equivalente a 5% (cinco por cento) do sôldo, ao militar da ativa ' responsável por pagamentos e recebimentos em moeda corrente, no desempenho de função permanente prevista em Regulamento aprovado pelo Governador do Estado•
 
 ##### Seção XVII Auxílio Doença
 
@@ -587,7 +587,7 @@ II - ocorrer o falecimento do militar, mesmo antes de seguir destino.
 
 **Art. 67** - A família do militar da ativa terá direito, no caso de falecimento do militar, a receber auxilio funeral equivalen te a um sôldo. § le - O auxílio funeral aqui previsto deverá ser requeri
 
--24 - do dentro de 60 (sessenta) dias, após o falecimento do militar, sob pena de decadência do direito, e, a juízo do Comandante Geral, po - derá ser pago à pessoa que custeou as despesas de funeral do mili- tar falecido, mesmo que não pertença à sua família.
+-24 - do dentro de 60 (sessenta) dias, após o falecimento do militar, sob pena de decadência do direito, e, a juízo do Comandante Geral, po - derá ser pago à pessoa que custeou as despesas de funeral do militar falecido, mesmo que não pertença à sua família.
 
 § 2% - Se não houver despesas funerárias a indeni - zar ou na hifótese de saldo, o valor correspondente será rateado ¡ em partes iguais, entre os dependentes do militar.
 
@@ -601,7 +601,7 @@ II - gratificação por tempo de serviço;
 
 III - etapa de alimentação, no caso de praças;
 
-IV - gratificação de formação e treinamento, no caso de reforma compulsória ou de reforma a pedido, quando o militar ti- ver 35 (trinta e cinco) anos de efetivo serviço; — V - gratificação de representação ou função de car- go em Comissão ou função gratificada exercido consecutivamente duran te os últimos 5 (cinco) anos ou, altemadamente, durante 10 (dez) a nos• Parágrafo Unico - No caso da última hipótese do in- ciso V, quando mais de un cargo ou função tiver sido exercido, será computada a gratificação de maior valor, desde que lhe correspon da um exercício mínimo de 2 (dois) anos; fora dessa hipótese, computar se-d a gratificação de valor imediatamente inferior.
+IV - gratificação de formação e treinamento, no caso de reforma compulsória ou de reforma a pedido, quando o militar tiver 35 (trinta e cinco) anos de efetivo serviço; — V - gratificação de representação ou função de cargo em Comissão ou função gratificada exercido consecutivamente duran te os últimos 5 (cinco) anos ou, altemadamente, durante 10 (dez) a nos• Parágrafo Unico - No caso da última hipótese do inciso V, quando mais de un cargo ou função tiver sido exercido, será computada a gratificação de maior valor, desde que lhe correspon da um exercício mínimo de 2 (dois) anos; fora dessa hipótese, computar se-d a gratificação de valor imediatamente inferior.
 
 **Art. 69** - Os proventos serão devidos a partir da da ta da reforma:
 
@@ -611,9 +611,9 @@ a) quando o militar tiver 30 (trinta) anos de efeti
 
 - 25 - vo serviço.
 
-b) for declarado incapaz para o serviço militar por acidente no serviço, moléstia profissional, por doença adquirida em tempo de paz, com relação de causa e efeito às condições inerentes ao servi - so, e por tuberculose ativa, alienação mental ; neoplasia maligna, cegueira, lepra, paralisia ; cardiopatia grave, desde que qualquer delas tor- ne o militar total e permanentemente inválido pa ra qualquer trabalho.
+b) for declarado incapaz para o serviço militar por acidente no serviço, moléstia profissional, por doença adquirida em tempo de paz, com relação de causa e efeito às condições inerentes ao servi - so, e por tuberculose ativa, alienação mental ; neoplasia maligna, cegueira, lepra, paralisia ; cardiopatia grave, desde que qualquer delas torne o militar total e permanentemente inválido pa ra qualquer trabalho.
 
-II - proporcionalmente ao tempo de serviço, nos de- mais casos de reforma, correspondendo 1/30 (um trinta avos) dos pro ventos a cada ano de serviço, até o máximo de 30 (trinta). Parágrafo Unico - O militar reformado ou sua fami - lia, conforme o caso, terá direito, ao Salário Família e Auxílio Pu neral.
+II - proporcionalmente ao tempo de serviço, nos demais casos de reforma, correspondendo 1/30 (um trinta avos) dos pro ventos a cada ano de serviço, até o máximo de 30 (trinta). Parágrafo Unico - O militar reformado ou sua fami - lia, conforme o caso, terá direito, ao Salário Família e Auxílio Pu neral.
 
 ### Título III Das Férias, Dispensas de Serviço e Trânsito Capitulo 1 Das Férias
 
@@ -637,9 +637,9 @@ II - o militar só não gozará anualmente o período de férias quando ocorrer 
 
 III - o período de férias anuais poderá ser gozado onde interessar ao militar, dentro do País, mediante permissão do respectivo Comandante ou Chefe de Serviço e, no Exterior, mediante autorização do Governador do Estado;
 
-IV - o militar em férias anuais não perderá direito ao sôldo e vantagens que esteja percebendo ao iniciá-las, salvo se, durante o seu afastamento, cessar a situação que deu margem à mes- ma percepção.
+IV - o militar em férias anuais não perderá direito ao sôldo e vantagens que esteja percebendo ao iniciá-las, salvo se, durante o seu afastamento, cessar a situação que deu margem à mesma percepção.
 
-**Art. 74** - As férias escolares serao concedidas de conformidade com o Regulamento dos órgãos de ensino da Polícia Mi- litar.
+**Art. 74** - As férias escolares serao concedidas de conformidade com o Regulamento dos órgãos de ensino da Polícia Militar.
 
 **§ 10** - As férias escolares serão gozadas no exercí cio em que forem concedidas, não podendo ser acumiladas, em qual - quer hipótese, com as férias anuais. ' § 22 - Quando as férias escolares forem inferiores a 30 (trinta) dias, o militar terá direito a complementar, em fé - rias anuais, o número de dias do período.
 
@@ -657,7 +657,7 @@ II - ocorrer falecimento de pessoa da familia, assim considerados os pais, espô
 
 **Art. 78** - As dispensas de serviço não prejudicarão o direito às férias, podendo estas ser concedidas em prorrogação àque las, a juizo da autoridade competente. Capitulo III Do Prânsito e Instalação
 
-**Art. 79** - Os militares que tenham de afastar-se, em caráter definitivo, da guarnição em que serven, por motivo de trans- ferência de Unidade, classificação, adição ou comissão de caráter "' permanente, terão direito aos seguintes períodos de trânsito e ins - taleção :
+**Art. 79** - Os militares que tenham de afastar-se, em caráter definitivo, da guarnição em que serven, por motivo de transferência de Unidade, classificação, adição ou comissão de caráter "' permanente, terão direito aos seguintes períodos de trânsito e ins - taleção :
 
 I - oficial e aspirante a oficial, 10 (dez) dias;
 
@@ -683,17 +683,17 @@ II - para tratar de interêsse particular;
 
 Ill - por motivo de doença em pessoa da família.
 
-**Art. 81** - As licenças previstas nos incisos I e I11, por período inferior a 3 (três) meses, serão concedidas pelo Coman- dante Geral e as demais, até 24 (vinte e quatro) meses, pelo Gover- nador do Estado, que também concederá quaisquer prorrogações.
+**Art. 81** - As licenças previstas nos incisos I e I11, por período inferior a 3 (três) meses, serão concedidas pelo Comandante Geral e as demais, até 24 (vinte e quatro) meses, pelo Governador do Estado, que também concederá quaisquer prorrogações.
 
-**Art. 82** - A autoridade competente para conceder li- cença também poderá mandar cassá-la:
+**Art. 82** - A autoridade competente para conceder licença também poderá mandar cassá-la:
 
-I - nos casos dos ítens I e III do artigo 80, medi- ante inspeção de saúde ou parecer médico, e desde que cesse o moti- vo da concessão;
+I - nos casos dos ítens I e III do artigo 80, mediante inspeção de saúde ou parecer médico, e desde que cesse o motivo da concessão;
 
 II - no caso do item II do mesmo artigo, quando a e necessidades do serviço público assim o exigirem.
 
 **Parágrafo único** - Cassada a licença, terá o militar o prazo de 48 (quarenta e oito) horas para apresentar-se, se esti - ver no local onde o deva fazer; caso contrário, a autoridade que cas sou a licença arbitrará o prazo necessário.
 
-**Art. 83** - O militar pode desistir da licença em cu- jo gôzo se achar, dependendo do parecer da Junta Militar de Saúde, quando se tratar de licença para tratamento de saúde.
+**Art. 83** - O militar pode desistir da licença em cujo gôzo se achar, dependendo do parecer da Junta Militar de Saúde, quando se tratar de licença para tratamento de saúde.
 
 **Art. 84** - A licença pode ser prorrogada ex-oficio , ou mediante solicitação do militar, desde que o período de prorroga ção, somado ao da licença, não ultrapasse 24 (vinte e quatro) ho - ras.
 
@@ -707,9 +707,9 @@ II - no caso do item II do mesmo artigo, quando a e necessidades do serviço pú
 
 **Art. 86** - A licença para tratamento de saúde é con - pelo cedida "ex-ofício" ou a pedido, mediante inspeção de saúde, prazo indicado na respectiva ata.
 
-**Parágrafo único** - Se a natureza ou a gravidade da do ença, impossibilitar o militar de comparecer à Junta Militar de Saú- de, ser-lhe-á concedida licença mediante atestado de médico da Unida de, ou de profissionais idôneos, se se encontrar fora da séde.
+**Parágrafo único** - Se a natureza ou a gravidade da do ença, impossibilitar o militar de comparecer à Junta Militar de Saúde, ser-lhe-á concedida licença mediante atestado de médico da Unida de, ou de profissionais idôneos, se se encontrar fora da séde.
 
-**Art. 87** - A licença terá início na data em que o mi- litar fôr julgado doente pelò médico ou pela Junta Militar de Saúde, ressalvados os casos especiais previstos no Regulamento Geral da Cor poração.
+**Art. 87** - A licença terá início na data em que o militar fôr julgado doente pelò médico ou pela Junta Militar de Saúde, ressalvados os casos especiais previstos no Regulamento Geral da Cor poração.
 
 **Art. 88** - O militar, que, após 2 (dois) anos de 41 - cença continuada para tratamento de saúde, fôr julgado carecedor de nova licença será reformado ou excluído, nos têrmos dêste Estatuto , ainda que sua incapacidade não seja definitiva.
 
@@ -721,7 +721,7 @@ II - no caso do item II do mesmo artigo, quando a e necessidades do serviço pú
 
 **§ 12** - Cabe à autoridade que conceder a licença veri ficar sua necessidade, através de sindicância, e exercer fiscaliza - ção a respeito.
 
-§ 2ª - Provar-se-á a necessidade da licença mediante atestado do médico da Unidade, ou de profissionais idôneos, se o do- ente encontrar-se fora da localidade onde estiver sediado o militar•
+§ 2ª - Provar-se-á a necessidade da licença mediante atestado do médico da Unidade, ou de profissionais idôneos, se o doente encontrar-se fora da localidade onde estiver sediado o militar•
 
 **§ 3º** - A licença de que trata §ste artigo só será "' concedida quando não fôr possível ao militar movimentar-se para a lo calidade onde se encontre o doente, sem prejuízo do serviço.
 
@@ -731,7 +731,7 @@ II - no caso do item II do mesmo artigo, quando a e necessidades do serviço pú
 
 I - quando o afastamento não contrariar o interêsse do serviço;
 
-II - quando tenha, pelo menos, 5 (cinco) anos de ser- viço prestado à Polícia Militar.
+II - quando tenha, pelo menos, 5 (cinco) anos de serviço prestado à Polícia Militar.
 
 **Art. 91** - Só podera ser concedida nova licença depois de decorridos 5 (cinco) anos do término da anterior.
 
@@ -749,17 +749,17 @@ III - cumprimento de sentença passada em julgado, cuja pena seja maior de 1 (um
 
 IV - extravio;
 
-V - licença para exercer atividade técnica de sua es- pecialidade em organização civil;
+V - licença para exercer atividade técnica de sua especialidade em organização civil;
 
 VI - desempenho de comissões de caráter civil; VII. - cargo previsto no art. 19 dêste Estatuto;
 
-VIII - candidatura a cargo eletivo, quando táver 5 (cin- co) ou mais anos de serviço.
+VIII - candidatura a cargo eletivo, quando táver 5 (cinco) ou mais anos de serviço.
 
 **Art. 93** - Cessada a causa determinante da agregação , voltará o militar ao serviço ativo, no respectivo quadro, por ato do Comandante Geral.
 
 **Art. 94** - O nome do militar agregado continuará no al manaque, na classe e lugar até então ocupados, com a abreviatura "Ag" e com as anotações esclarecedoras de sua situação.
 
-**Parágrafo único** - O agregado não ocupará vaga no qua- dro ordinário, quando o seu afastamento fôr superior a 1 (um) ano.
+**Parágrafo único** - O agregado não ocupará vaga no quadro ordinário, quando o seu afastamento fôr superior a 1 (um) ano.
 
 **Art. 95** - Será agregado o oficial ou praça que figu - rar como excedente no respectivo quadro, por qualquer motivo. Parágrafo Unico - No caso dâste artigo, o militar e - xercerá as mesmas atribuições e terá os mesmos direitos do militar do quadro efetivo, salvo quando se tratar de promoção indevida, que se regera segundo as normas para promoções.
 
@@ -775,13 +775,13 @@ VIII - candidatura a cargo eletivo, quando táver 5 (cin- co) ou mais anos de se
 
 **Art. 98** - O militar que estiver aguardando reforma ' permanecerá no exercício de suas funções até a publicação do ato cor respondente.
 
-**Art. 99** - A reforma, compulsória ou voluntária, não isenta o militar da indenização de prejuízos causados à Fazenda Esta dual ou a terceiros, nem das pensões decorrentes de sentença judici- al•
+**Art. 99** - A reforma, compulsória ou voluntária, não isenta o militar da indenização de prejuízos causados à Fazenda Esta dual ou a terceiros, nem das pensões decorrentes de sentença judicial•
 
-**Art. 100** - A reforma interrompe tôda e qualquer li - cença, cassando-a automaticamente, e sera promovida sem nenhuma des- pesa para o oficial ou praça,
+**Art. 100** - A reforma interrompe tôda e qualquer li - cença, cassando-a automaticamente, e sera promovida sem nenhuma despesa para o oficial ou praça,
 
 **Art. 101** - Não será reformado, antes de transitar em julgado sentença absolutória ou declarada definitivamente a impunibi lidade, o militar que estiver indiciado em inquérito ou submetido a processo por crime contra o patrimônio particular ou público.
 
-**Parágrafo único** - Na hipótese prevista nêste Estatu- to para reforma, o militar, impedido por força do disposto nesta lei, sujeitar-ge-á às seguintes condições:
+**Parágrafo único** - Na hipótese prevista nêste Estatuto para reforma, o militar, impedido por força do disposto nesta lei, sujeitar-ge-á às seguintes condições:
 
 I - ficara agregado;
 
@@ -811,9 +811,9 @@ V - nos casos previstos nos artigos 104 a 106.
 
 I - por incapacidade fisica definitiva;
 
-II - por incapacidade física, declarada após 2 (dois) anos de afastamento do serviço ou de licença continuada para trata - mento de saúde, aínda que por moléstia curável, salvo quando a inca- pacidade for decorrente do serviço, caso em que êsse prazo será à e 3 (três) anos;
+II - por incapacidade física, declarada após 2 (dois) anos de afastamento do serviço ou de licença continuada para trata - mento de saúde, aínda que por moléstia curável, salvo quando a incapacidade for decorrente do serviço, caso em que êsse prazo será à e 3 (três) anos;
 
-III - quando se enquadrar nos casos de reforma compul- sória, por incapacidade moral ou profissional, previstos no Regula - mento Disciplinar da Corporação;
+III - quando se enquadrar nos casos de reforma compulsória, por incapacidade moral ou profissional, previstos no Regula - mento Disciplinar da Corporação;
 
 IV - nos casos previstos nos artigos 104 a 106.
 
@@ -843,11 +843,11 @@ III - se Praça, aos 55 (cinquenta e cinco) anos de ida -
 
 - 34 - đe •
 
-**Art. 106** - O militar julgado incapaz, definitivamen te, para o serviço militar, em exame médico a que se submeteu median te requerimento ou rex-ofício", será notificado para requerer refor- ma, se a ela tiver direito, nos 60 (sessenta) dias seguintes, sob pena de, não o fazendo, ser reformado compulabriamente.
+**Art. 106** - O militar julgado incapaz, definitivamen te, para o serviço militar, em exame médico a que se submeteu median te requerimento ou rex-ofício", será notificado para requerer reforma, se a ela tiver direito, nos 60 (sessenta) dias seguintes, sob pena de, não o fazendo, ser reformado compulabriamente.
 
-**Parágrafo único** - Durante o prazo previsto nêste ar- tigo, o militar será considerado afastado do serviço.
+**Parágrafo único** - Durante o prazo previsto nêste artigo, o militar será considerado afastado do serviço.
 
-**Art. 107** - O militar que, em inspeção de saúde, for declarado portador de moléstia ou lesão incompatível com o serviço ' policial-militar, mas curável mediante intervenção cirúrgica, e não quiser submeter-se a esta, sera julgado definitivamente incapaz excluído ou reformado, conforme o tempo de serviço. Paragrafé unico - O militar reformado de conformida- de com êste artigo não poderá valer-se, no futuro, dos serviços de ' saude para efeito de tratamento recusado, nem reverter à ativa, mes- mo quando operado com êxito. Capitulo III Da Exclusão da Praça
+**Art. 107** - O militar que, em inspeção de saúde, for declarado portador de moléstia ou lesão incompatível com o serviço ' policial-militar, mas curável mediante intervenção cirúrgica, e não quiser submeter-se a esta, sera julgado definitivamente incapaz excluído ou reformado, conforme o tempo de serviço. Paragrafé unico - O militar reformado de conformidade com êste artigo não poderá valer-se, no futuro, dos serviços de ' saude para efeito de tratamento recusado, nem reverter à ativa, mesmo quando operado com êxito. Capitulo III Da Exclusão da Praça
 
 **Art. 108** - A Praça será excluída do serviço ativo ' da Polícia Militar nos casos seguintes:
 
@@ -863,9 +863,9 @@ V - baixa do serviço, na forma da lei, "ex-ofício" ' ou a pedido.
 
 **Art. 109** - A exclusão "ex-ofício" é aplicável sòmen-
 
-- 35 - te no período de formação ou de incorporação por conveniência ou in- terêsse da Polícia Militar, ou para atender a circunstâncias espe - ciais•
+- 35 - te no período de formação ou de incorporação por conveniência ou interêsse da Polícia Militar, ou para atender a circunstâncias espe - ciais•
 
-**Parágrafo único** - Será também excluída do serviço a- tivo a Praça, com menos de 5 (cinco) anos de serviço, que se candida tar a cargo eletivo.
+**Parágrafo único** - Será também excluída do serviço ativo a Praça, com menos de 5 (cinco) anos de serviço, que se candida tar a cargo eletivo.
 
 **Art. 110** - A exclusão com baixa de serviço ativo, a pedido não será concedida durante a vigência de estado de guerra, de emergência ou de mobilização, nem quando a praça estiver respondendo a inquérito ou processo ou, ainda, cumprindo pena.
 
@@ -875,9 +875,9 @@ I - por conclusão do período de incorporação, engaja mento ou reengajamento;
 
 II - para posse em cargo público, quando a praça te - nha sido aprovada por concurso.
 
-**Parágrafo único** - Não será concedida a baixa do ser- viço previsto no item II dêste artigo, quando:
+**Parágrafo único** - Não será concedida a baixa do serviço previsto no item II dêste artigo, quando:
 
-I - encontrar-se a Unidade do requerente ou a Corpo- ração empenhada em prevenção, manutenção ou respabelecimento da or - dem;
+I - encontrar-se a Unidade do requerente ou a Corporação empenhada em prevenção, manutenção ou respabelecimento da or - dem;
 
 II - a baixa do serviço fôr requerida com o fim d e deimar a praça de cumprir nova missão ou movimentação acometida a si ou a sua Unidade.
 
@@ -893,7 +893,7 @@ II - a baixa do serviço fôr requerida com o fim d e deimar a praça de cumprir
 
 **Art. 114** - Os alunos do Curso de Formação de Ofici - ais e do Curso de Formação de Sargentos estão sujeitos aos casos de exclusão previstos nos Itens I e IV do artigo 108, dêste Estatuto e aos que forem previstos no Regulamento próprio.
 
-**§ 18** - Ao aluno do Curso de Formação de Oficiais que ingressou na Polícia Militar nessa condição, não se aplica o dispos- to nos artigos 109, 110, 111 e 112 dêste Estatuto.
+**§ 18** - Ao aluno do Curso de Formação de Oficiais que ingressou na Polícia Militar nessa condição, não se aplica o disposto nos artigos 109, 110, 111 e 112 dêste Estatuto.
 
 **§ 22** - O aluno do CPO poderá ser aproveitado na cate goria de praça de Polícia, desde que o cancelamento da matrícula não se dê em face do disposto no Item III do artigo 108 dêste Estatuto , ou por incapacidade moral ou inaptidão profissional, nos têrmos do Regulamento próprio.
 
@@ -907,7 +907,7 @@ III - estiver em diligência, campanha, ou outros ser viços que a impossibilite
 
 **Art. 116** - A praça reclamada como desertora de ou - tra Corporação/será excluída e posta à disposição da autoridade com petente.
 
-**Art. 117** - Serão excluidos da Polícia Militar aque les que nela Ingressarem com infração do disposto no artigo 52 dês- te fatatuto, os viciosos, os que já houverem cumprido sentença por crimes aviltantes, os que tiverem sido exonerados a bem do serviço público, os expulsos ou excluídos disciplinarmente de outras ( corporações, por mau comprotamento e que, iludindo as autoridades f da Corporação conseguiram ingressar em suas fileiras, sem prejuízo de ação disciplinar, administrativa ou penal contra os infra
+**Art. 117** - Serão excluidos da Polícia Militar aque les que nela Ingressarem com infração do disposto no artigo 52 dêste fatatuto, os viciosos, os que já houverem cumprido sentença por crimes aviltantes, os que tiverem sido exonerados a bem do serviço público, os expulsos ou excluídos disciplinarmente de outras ( corporações, por mau comprotamento e que, iludindo as autoridades f da Corporação conseguiram ingressar em suas fileiras, sem prejuízo de ação disciplinar, administrativa ou penal contra os infra
 
 - 37 - tores .
 
@@ -915,7 +915,7 @@ III - estiver em diligência, campanha, ou outros ser viços que a impossibilite
 
 #### Capítulo IV Da Reintegração e Readmissão
 
-**Art. 119** - Não será readmitida a praça excluída dis- ciplinarmente da Polícia Militar.
+**Art. 119** - Não será readmitida a praça excluída disciplinarmente da Polícia Militar.
 
 **§ 18** - Quando a exclusão do serviço ativo se der nas hipóteses previstas no Item V do artigo 108 dêste Estatuto, o Co - mandante Geral poderá deferir a readmissão, satisfeitas as se - guintes exigências:
 
@@ -933,7 +933,7 @@ III - não tenha ultrapassado de 5 (cinco) anos o tempo de permanência fora da 
 
 - 38-
 
-Art. 12l - Em qualquer hipótese de readmissão, o ofi cial ou praça deverá ser submetido a exame de aptidão profissional e só será readmitido se fôr aprovado.
+Art. 12l - Em qualquer hipótese de readmissão, o oficial ou praça deverá ser submetido a exame de aptidão profissional e só será readmitido se fôr aprovado.
 
 ### Título VI Do Tempo de Serviço
 
@@ -947,13 +947,13 @@ II - anos de serviço.
 
 **§ 20** - Essas expressões são definidas do seguinte modo :
 
-I - tempo de efetivo serviço: - espaço de tempo con- tado dia a dia, entre a data inicial da praça ou inclusão e a data da exclusão, transferência para a reserva ou reforma, deduzindo-se, na apuração, os períodos não computáveis e desprezados os acrésci- mos previstos na legislação vigente, exceto o tempo dobrado de ser viço em campanha, que é considerado efetivo serviço:
+I - tempo de efetivo serviço: - espaço de tempo contado dia a dia, entre a data inicial da praça ou inclusão e a data da exclusão, transferência para a reserva ou reforma, deduzindo-se, na apuração, os períodos não computáveis e desprezados os acréscimos previstos na legislação vigente, exceto o tempo dobrado de ser viço em campanha, que é considerado efetivo serviço:
 
-II - anos de serviço (computáveis para fins de inati- vidade e cálculo de tempo para efeito de incorporação de gratifica ções): soma de tempo de efetivo serviço e dos acréscimos legais.
+II - anos de serviço (computáveis para fins de inatividade e cálculo de tempo para efeito de incorporação de gratifica ções): soma de tempo de efetivo serviço e dos acréscimos legais.
 
 **§ 38** - O número de dias será convertido em anos, con gomo de trezentos e sessenta e cinco (365) siderados sempre ésses
 
-**§ 48** - Feita a conversão de que trata o parágrafo an terior, os dias restantes até cento e oitenta e dois (182) não se- rão computados, arredondando-se para um (1) ano, quando excederem êsse número.
+**§ 48** - Feita a conversão de que trata o parágrafo an terior, os dias restantes até cento e oitenta e dois (182) não serão computados, arredondando-se para um (1) ano, quando excederem êsse número.
 
 **Art. 123** - Serão considerados de efetivo serviço os dias em que o militar estiver afastado por motivo de:
 
@@ -971,15 +971,15 @@ V - tempo de serviço público federal, estadual e mu nicipal, comprovado median
 
 VI - licença por acidente em serviço ou moléstia pro fissional.
 
-**Art. 124** - Na contagem de tempo para efeito de ina- tividade, computar-se-á o de licença para tratamento de saúde e o de baixa hospitalar que não excedam de trinta (30) dias, no decur so de doze (12) meses.
+**Art. 124** - Na contagem de tempo para efeito de inatividade, computar-se-á o de licença para tratamento de saúde e o de baixa hospitalar que não excedam de trinta (30) dias, no decur so de doze (12) meses.
 
-**Art. 125** - Na contagem do tempo de serviço, para efeito de inatividade e quinquênios, computar-se-á, integralmente, o tempo de serviço público prestado à União, aos Estados, aos Mu- nicípios, às entidades autárquicas e paraestatais da União e dos Estados, bem como em outras repartições estaduais.
+**Art. 125** - Na contagem do tempo de serviço, para efeito de inatividade e quinquênios, computar-se-á, integralmente, o tempo de serviço público prestado à União, aos Estados, aos Municípios, às entidades autárquicas e paraestatais da União e dos Estados, bem como em outras repartições estaduais.
 
 **Art. 126** - Não se computará como tempo de serviço:
 
-I - o de licença para tratamento de saúde que exce- da de trinta (30) dias no decurgo de doze (12) meses;
+I - o de licença para tratamento de saúde que exceda de trinta (30) dias no decurgo de doze (12) meses;
 
-II - o de licença concedida por qualquer outro moti- vo; o da ausência do quartel por
+II - o de licença concedida por qualquer outro motivo; o da ausência do quartel por
 
 III - o de deserção e mais de quarenta e oito (48) horas;
 
@@ -995,9 +995,9 @@ V - o de prisão preventiva em processo de que resul te condenação, e o de cum
 
 **Art. 128** - A movimentação do pessoal tem por fim re gular a passagem dos oficiais e praças pelas diferentes funções policiais-militares, de modo a satisfazer às necessidades do ser- ço e distribuir equitativamente os ônus e vantagens déle decorren tes:
 
-I - proporcionando, a todos, o indispensável e per- feito conhecimento da tropa e do serviço policial-militar e com - pleto desenvolvimento do hábito de comandar e ser comandado e da capacidade de instruir e administrar;
+I - proporcionando, a todos, o indispensável e perfeito conhecimento da tropa e do serviço policial-militar e com - pleto desenvolvimento do hábito de comandar e ser comandado e da capacidade de instruir e administrar;
 
-II - assegurando a presença constante, nos Corpos de Tropa, Serviços e Estabelecimentos, de um quadro mínimo indispen- sável à menutenção de sua continuidade administrativa, da ativida de dos diferentes órgãos e da eficiência do serviço policial-mili tar.
+II - assegurando a presença constante, nos Corpos de Tropa, Serviços e Estabelecimentos, de um quadro mínimo indispensável à menutenção de sua continuidade administrativa, da ativida de dos diferentes órgãos e da eficiência do serviço policial-mili tar.
 
 **Art. 129** - Entende-se por movimentação:
 
@@ -1005,7 +1005,7 @@ I - classificação: - movimentação para o Corpo de Tropa, Estabelecimento ou 
 
 II - transferência: - movimentação do oficial ou pra ça, de um para outro Corpo de Tropa, Estabelecimento ou Serviço;
 
-III - nomeação: - movimentação do oficial para comis- são prevista nos quadros de efetivo ou nos regulamentos;
+III - nomeação: - movimentação do oficial para comissão prevista nos quadros de efetivo ou nos regulamentos;
 
 IV - designação: - movimentação do oficial ou praça, dentro de um Corpo de Tropa, Estabelecimento ou Serviço, de uma para outra Seção.
 
@@ -1039,23 +1039,23 @@ III - interêsse próprio.
 
 **Art. 132** - 0 oficial não permanecerá por mais de 3 (três) anos consecutivos afastado dos Corpos de Tropa ou Servi - ços da Polícia Militar.
 
-**Art. 133** - Atingido o prazo fixado no artigo ante- rior, deve o oficial ser movimentado para servir no Corpo de Tro pa, ou Serviço, durante o prazo mínimo de (1) ano.
+**Art. 133** - Atingido o prazo fixado no artigo anterior, deve o oficial ser movimentado para servir no Corpo de Tro pa, ou Serviço, durante o prazo mínimo de (1) ano.
 
-**Art. 134** - Nenhum oficial dos quadros técnicos ou dos Serviços de Saúde poderá servir em função estranha à sua es- pecialidade.
+**Art. 134** - Nenhum oficial dos quadros técnicos ou dos Serviços de Saúde poderá servir em função estranha à sua especialidade.
 
 - 42 -
 
 **Art. 135** - Não poderão servir adidos aos Corpos de Tropa, Estabelecimentos e Serviços, para efeito de arregimentação os oficiais agregados ou em comissão fora da Corporação.
 
-**Art. 136** - Ao oficial que, por qualquer circunstân- cia, não tenha ainda satisfeito as exigências de arregimentação , cabe solicitar a movimentação, na forma prevista no Item II do ar tigo 130 dêste Estatuto.
+**Art. 136** - Ao oficial que, por qualquer circunstância, não tenha ainda satisfeito as exigências de arregimentação , cabe solicitar a movimentação, na forma prevista no Item II do ar tigo 130 dêste Estatuto.
 
 **Parágrafo único** - Nenhuma reclamação poderá ser fei ta pelo oficial que, não tendo cumprido a obrigação imposta por éste artigo, venha a sofrer restrições em seu acesso hierárquico.
 
 #### Capítulo III DA MOVIMENTAÇÃO DE PRAÇAS
 
-**Art. 137** - A movimentação de praças tem por finali- dade :
+**Art. 137** - A movimentação de praças tem por finalidade :
 
-I - completar ou nivelar os efetivos dos Corpos de Tropa, Estabelecimentos, Serviços e Destacamentos; "' II - promover o desenvolvimento da instrução, através da matrícula em escolas e cursos de formação ou de aperfeiçoamen- to;
+I - completar ou nivelar os efetivos dos Corpos de Tropa, Estabelecimentos, Serviços e Destacamentos; "' II - promover o desenvolvimento da instrução, através da matrícula em escolas e cursos de formação ou de aperfeiçoamento;
 
 III - atender aos interêsses do serviço;
 
@@ -1073,15 +1073,15 @@ III - interêsse próprio. § le - A movimentação "por necessidade do serviço
 
 -49 -
 
-**§ 3º** - A movimentação "por interêsse próprio" só se rá efetuada mediante requerimento fundamentado do interessado, de vidamente informado e instruido pelo Comandante ou Chefe com to - dos os dados que o motivaram e quando não ocorrer prejuízo para o serviço e a disciplina. No caso de o motivo alegado ser o de sua saúde ou de pessoa de sua família, deverá o requerente ins- truir o pedido com atestado médico.
+**§ 3º** - A movimentação "por interêsse próprio" só se rá efetuada mediante requerimento fundamentado do interessado, de vidamente informado e instruido pelo Comandante ou Chefe com to - dos os dados que o motivaram e quando não ocorrer prejuízo para o serviço e a disciplina. No caso de o motivo alegado ser o de sua saúde ou de pessoa de sua família, deverá o requerente instruir o pedido com atestado médico.
 
-**Art. 139** - Nenhuma praça especialista ou artifice po derá ser designada para função estranha à sua especialidade, sal- vo necessidade absoluta de serviço, a critério do Comandante.
+**Art. 139** - Nenhuma praça especialista ou artifice po derá ser designada para função estranha à sua especialidade, salvo necessidade absoluta de serviço, a critério do Comandante.
 
 **Art. 140** - Compete ao Comandante do Corpo de Tropa ou Chefe de Serviço ou de Estabelecimento designar a função cor - respondente às graduações e especialidades da praça movimentada, de acôrdo com os regulamentos e quadros de efetivo.
 
 **Art. 141** - A praça promovida terá sua movimentação feita no mesmo boletim que publicar sua promoção.
 
-**Parágrafo único** - Se a praça fôr promovida e trans- ferida para outra Unidade, ficará adida à Unidade de origem, no exercício de função compatível com a nova graduação, até a data do desligamento.
+**Parágrafo único** - Se a praça fôr promovida e transferida para outra Unidade, ficará adida à Unidade de origem, no exercício de função compatível com a nova graduação, até a data do desligamento.
 
 **Art. 142** - A praça movimentada para outra Unidade será excluída do estado efetivo da Unidade de origem, no mesmo bo letim que publicar sua movimentação, passando à situação de adida, até o seu desligamento para o nóvo destino.
 
@@ -1103,17 +1103,17 @@ a) designação de oficiais;
 
 b) transferência de praças;
 
-III - pelos Comandantes de Corpos e Chefes de Servi- ços Autônomos: designação de praças nas respectivas Unidades.
+III - pelos Comandantes de Corpos e Chefes de Serviços Autônomos: designação de praças nas respectivas Unidades.
 
 ### Título VIII Das Promoções
 
 #### Capítulo I DAS PROMOÇÕES DE OFICIAIS
 
-**Art. 144** - O acesso aos diferentes postos da Polí- cia Militar, nos quadros de oficiais de Polícia e, no que fôr a- plicável, aos oficiais de Polícia-Saúde e Polícia-Especialista , obedecerá aos princípios estabelecidos neste Capítulo.
+**Art. 144** - O acesso aos diferentes postos da Polícia Militar, nos quadros de oficiais de Polícia e, no que fôr aplicável, aos oficiais de Polícia-Saúde e Polícia-Especialista , obedecerá aos princípios estabelecidos neste Capítulo.
 
 **Art. 145** - Excetuando a declaração de aspirante a oficial, o acesso na hierarquia militar será gradual e sucessivo.
 
-**Art. 146** - As promoções serão feitas por antiguida- de, por merecimento e por ato de bravura, observados os seguintes critérios:
+**Art. 146** - As promoções serão feitas por antiguidade, por merecimento e por ato de bravura, observados os seguintes critérios:
 
 I - ao pôsto de Coronel, pelo critério exclusivo de merecimento;
 
@@ -1131,7 +1131,7 @@ IV - ao pôsto de 22 Tenénte, de acôrdo com a ordem de classificação intelec
 
 **Art. 149** - Constituem requisitos indispensáveis pa ra cada promoção por merecimento ou antiguidade:
 
-I - Curso de Formação de Oficiais (CFO), para pro- moção a 18 Tenente e a Capitão; Curso de Aperfeiçoamento de Ofi ciais (CAO), para promoção a Major e Tenente-Coronel, e Curso Su perior da Polícia (CSP) para promoção a Coronel;
+I - Curso de Formação de Oficiais (CFO), para promoção a 18 Tenente e a Capitão; Curso de Aperfeiçoamento de Oficiais (CAO), para promoção a Major e Tenente-Coronel, e Curso Su perior da Polícia (CSP) para promoção a Coronel;
 
 II - idoneidade moral;
 
@@ -1141,7 +1141,7 @@ IV - interstício mínimo de 2 (dois) anos no pôsto, salvo nos casos de Aspiran
 
 V - no mínimo seis (6) meses de permanência em Cor po de Tropa ou Serviço da Corporação, Justiça Militar, Delegacia de Polícia ou qualquer outra atividade considerada de interêsse policial-militar, por decisão do Comandante Geral.
 
-**Art. 150** - Não é computado para promoção por anti- guidade ou merecimento ou qualquer outro efeito previsto neste
+**Art. 150** - Não é computado para promoção por antiguidade ou merecimento ou qualquer outro efeito previsto neste
 
 Capítulo ou no Regulamento de promoções de oficiais, o tempo:
 
@@ -1153,7 +1153,7 @@ III - de não prestação de serviço, por deserção;
 
 IV - de privação de exercício de função, nos casos previstos em lei ou regulamento.
 
-**Art. 151** - A promoção/por antiguidade cabe ao ofi- cial mais antigo de cada pôsto, no quadro respectivo, que satia- faça os requisitos legais.
+**Art. 151** - A promoção/por antiguidade cabe ao oficial mais antigo de cada pôsto, no quadro respectivo, que satia- faça os requisitos legais.
 
 **Art. 152** - Para promoção por merecimento deve o oficial satisfazer, ainda, os seguintes requisitos;
 
@@ -1163,17 +1163,17 @@ I - ter ótima conduta militar e civil;
 
 II - ter cultura profissional comprovada, nos têrmos da legislação específica;
 
-III - possuir capacidade de comando ou de administra- ção.
+III - possuir capacidade de comando ou de administração.
 
 **Art. 153** - A promoção por ato de bravura dispensa ou tras exigências legais, sendo facultada a partir da data do evento que a justificar.
 
 **Parágrafo único** - Em caso de falecimento, será o oficial promovido "post-mortem".
 
-**Art. 154** - O acesso ao primeiro pôsto, nos quadros de oficiais de polícia, será feito, únicanente, por promoção de Aspirante a Oficial, seguindo a ordem de classificação, no térmi- no de curso respectivo, satisfeitas as exigências constantes da legislação complementar.
+**Art. 154** - O acesso ao primeiro pôsto, nos quadros de oficiais de polícia, será feito, únicanente, por promoção de Aspirante a Oficial, seguindo a ordem de classificação, no término de curso respectivo, satisfeitas as exigências constantes da legislação complementar.
 
 **Parágrafo único** - A promoção de Aspirante a Segundo Tenente só se dará se o candidato satisfizer as condições gerais e tiver comprovada vocação para o oficialato, reconhecida pelos Comandantes sob cujas ordens serviu e aceita pela Comissão de Pro moção.
 
-**Art. 155** - O aluno classificado em primeiro lugar no Curso de Formação de Oficiais (CFO) será promovido, por mereci mento, na data em que fôr declarado Aspirante, ao pôsto de 2° Te- nente•
+**Art. 155** - O aluno classificado em primeiro lugar no Curso de Formação de Oficiais (CFO) será promovido, por mereci mento, na data em que fôr declarado Aspirante, ao pôsto de 2° Tenente•
 
 **Parágrafo único** - O disposto neste artigo benefícia, exclusivamente, o aspirante que houver conquistado a maior média entre todos os que concluiram o CFO no mesmo ano.
 
@@ -1183,13 +1183,13 @@ III - possuir capacidade de comando ou de administra- ção.
 
 - 47 -
 
-**Art. 158** - Os quadros de acesso são relações de ofi ciais e aspirantes a oficial que preencham as condições de promo- ção pelos critérios de antiguidade e merecimento.
+**Art. 158** - Os quadros de acesso são relações de oficiais e aspirantes a oficial que preencham as condições de promoção pelos critérios de antiguidade e merecimento.
 
 **§ 18** - Serão organizados, anualmente, por postos se parados, os quadros de acesso relativos às promoções até Coronel, inclusive.
 
-**§ 28** - No quadro de acesso por antiguidade, os ofi- ciais serão grupados segundo seus postos e, nos quadros a que per tençam, por ordem de antiguidade.
+**§ 28** - No quadro de acesso por antiguidade, os oficiais serão grupados segundo seus postos e, nos quadros a que per tençam, por ordem de antiguidade.
 
-**§ 38** - No quadro de acesso por merecimento, os ofi- ciais serão grupados segundo os respectivos postos e quadros, e relacionados na ordem decrescente de pontos apurados através das fichas de promoção, as quais deverão constar expressamente de pu- blicação em Boletim da Polícia Militar.
+**§ 38** - No quadro de acesso por merecimento, os oficiais serão grupados segundo os respectivos postos e quadros, e relacionados na ordem decrescente de pontos apurados através das fichas de promoção, as quais deverão constar expressamente de publicação em Boletim da Polícia Militar.
 
 **Art. 159** - A Comissão de Promoção incluirá:
 
@@ -1197,15 +1197,15 @@ I - no quadro de acesso por antiguidade, os ofici - ais em condições de promo�
 
 II - no quadro de acesso por merecimento relativo às promoções até Tenente-Coronel, inclusive, 3 (três) nomes para primeira vaga e mais 1 (um) nome para cada vaga subsequente;
 
-III - no quadro de acesso para Coronel o número de candidatos correspondente à metade do quadro de Tenente-Coronel , pelo critério exclusivo de merecimento, dentre os que satisfize - rem o dispôsto no artigo 149 e não estiverem enquadrados nas res- trições dêste Estatuto.
+III - no quadro de acesso para Coronel o número de candidatos correspondente à metade do quadro de Tenente-Coronel , pelo critério exclusivo de merecimento, dentre os que satisfize - rem o dispôsto no artigo 149 e não estiverem enquadrados nas restrições dêste Estatuto.
 
-**Parágrafo único** - quando o quadro de Tenente coro - nel compreender número ímpar de postos, será acrescida uma unida- de a esse número, para efeito de determinação da metade de que trata o inciso III.
+**Parágrafo único** - quando o quadro de Tenente coro - nel compreender número ímpar de postos, será acrescida uma unidade a esse número, para efeito de determinação da metade de que trata o inciso III.
 
 — 48 -
 
 **Art. 160** - As promoções por antiguidade e merecimen to só poderão ser concedidas a oficiais incluídos nos quadros de acesso •
 
-**§ 18** - A promoção ao pôsto de Coronel será da livre escolha do Governador do Estado, pelo critério exclusivo de mere- cimento, dentre os candidatos incluidos na proposta da Comissão de Promoções, pela forma do ítem III do artigo anterior.
+**§ 18** - A promoção ao pôsto de Coronel será da livre escolha do Governador do Estado, pelo critério exclusivo de merecimento, dentre os candidatos incluidos na proposta da Comissão de Promoções, pela forma do ítem III do artigo anterior.
 
 **§ 2º** - Os Tenentes-Coronéis, incluidos pela Comis - são de Promoções de Oficiais na forma do ítem III do artigo 159, serão relacionados em ordem alfabética.
 
@@ -1215,7 +1215,7 @@ Art. 16] - 0 oficial incluido no quadro de acesso não poderá dêle ser retirad
 
 **Art. 163** - A Comissão de Promoções de Oficiais(CPO) será constituida do Comandante Geral, dos membros do Estado Maior e do Chefe da Casa Militar.
 
-**§ 1º** - A presidência da Comissão de Promoções de Ofi ciais será exercida pelo Comandante Geral, que terá voto de quali dade.
+**§ 1º** - A presidência da Comissão de Promoções de Oficiais será exercida pelo Comandante Geral, que terá voto de quali dade.
 
 **§ 22** - Quando se tratar de julgamento de candidato do Serviço de Saúde, fará parte da Comissão o Chefe do Serviço de Saúde.
 
@@ -1229,7 +1229,7 @@ Art. 16] - 0 oficial incluido no quadro de acesso não poderá dêle ser retirad
 
 **§ 1º** - Das decisões finais da Comissão de Promo- çoes de Oficiais cabe recurso ao Governador do Estado.
 
-**§ 28** - Para defesa de direito, serão fornecidos, por certidão, pareceres, fichas, conceitos, dados lançados em quaisquer documentos emitidos pela CPO ou qualquer outra autori- dade referida neste Capítulo ou no Regulamento próprio.
+**§ 28** - Para defesa de direito, serão fornecidos, por certidão, pareceres, fichas, conceitos, dados lançados em quaisquer documentos emitidos pela CPO ou qualquer outra autoridade referida neste Capítulo ou no Regulamento próprio.
 
 **Art. 166** - Não concorrerá à promoção por merecimen to ou antiguidade, embora incluído no Quadro de Acesso, o oficial que estiver:
 
@@ -1239,21 +1239,21 @@ II - em deserção:
 
 III - submetido a Conselho de Justificação, salvo quando a pedido;
 
-IV - "sub-judice", denunciado, nos crimes dos gêne- ros seguintes:
+IV - "sub-judice", denunciado, nos crimes dos gêneros seguintes:
 
 a) contra a Segurança Nacional;
 
-b) comuns ou militares, contra os costumes, patri- mônio, administração púplica, Justiça e dolosos contra a vida;
+b) comuns ou militares, contra os costumes, patrimônio, administração púplica, Justiça e dolosos contra a vida;
 
 c) militares, em tempo de/guerra;
 
-d) militares, em tempo de paz, previstos nos Títu- los I e 11 da Primeira Parte do Livro II e Capi tulos II e III do Título III da Primeira Parte do Livro II do Código Penal Militar.
+d) militares, em tempo de paz, previstos nos Títulos I e 11 da Primeira Parte do Livro II e Capi tulos II e III do Título III da Primeira Parte do Livro II do Código Penal Militar.
 
 **§ 12** - Quando acusado de crime contra o patrimônio particular ou público, o oficial não concorrerá à promoção, se eg tiver indiciado em inquérito.
 
 § 2» - v oficial atlugiuo pelas restriçoes déste ar tigo, que fôr absolvido em última instancia ou deciarado sem cul pa, sera promurido, independentemente de vaga ou de data própria,
 
-- 5Q - a seu requerimento, sem direito, no entanto, è retroaçao do bene- fício, salvo se a promoçao obedecer ao critério de antiguidade.
+- 5Q - a seu requerimento, sem direito, no entanto, è retroaçao do benefício, salvo se a promoçao obedecer ao critério de antiguidade.
 
 **Art. 167** - O Poder ixecutivo baixará decreto regula - mentando o disposto neste Capítulo.
 
@@ -1261,17 +1261,17 @@ d) militares, em tempo de paz, previstos nos Títu- los I e 11 da Primeira Parte
 
 ##### Seção I Disposiçues Gerais
 
-**Art. 168** - O acesso de graduaçao ou de classe aus pra ças da Policia Militar, deiinido pelo termo "promoçao", será gra- dual e sucessivo, observado o disposto neste artigo.
+**Art. 168** - O acesso de graduaçao ou de classe aus pra ças da Policia Militar, deiinido pelo termo "promoçao", será gradual e sucessivo, observado o disposto neste artigo.
 
-§ 1e - Só poderao ser promovidos a Cavo as praças que tiverem concluído, com aproveitamento, o Curso de rormaçao de Ca- bos (CFC).
+§ 1e - Só poderao ser promovidos a Cavo as praças que tiverem concluído, com aproveitamento, o Curso de rormaçao de Cabos (CFC).
 
-**§ 22** - Só poderao ser promovidos a Terceiro e a Segun do Sargentos as praças que tiverem concluído, com aproveitamento, o Curso de rormaçao de Sargentos (CFS) e tiverem sido aprovados em Exame Psicotécnico. y 3\* - Só poderão ser promovidos a Primeiro Sargento e a Subtenente as praças que tiverem concluído, com aproveitamen- to, o vurso de rormaçao de Sargentos (Crs) e o turso de Aperfeiçu amento de sargentos (CAS).
+**§ 22** - Só poderao ser promovidos a Terceiro e a Segun do Sargentos as praças que tiverem concluído, com aproveitamento, o Curso de rormaçao de Sargentos (CFS) e tiverem sido aprovados em Exame Psicotécnico. y 3\* - Só poderão ser promovidos a Primeiro Sargento e a Subtenente as praças que tiverem concluído, com aproveitamento, o vurso de rormaçao de Sargentos (Crs) e o turso de Aperfeiçu amento de sargentos (CAS).
 
 **§ 4º** - As promuçoes de praças serao feitas mediante ato do comandante Geral, duas vezes por ano, em 2i de abri, e 10 de outubro, ou em qualquer época, por necessidade de serviço ou ato de bravura.
 
 § 5% - A praça poderá ser promovida "post-mortem", por ato de bravura.
 
-**Art. 169** - As promoçues de praças, por merecimento e • ambito da Corporação, tendo por + antiguidade, serao realm base as vagas existentes até as datas referidas no artigo anteri- or, aplicando-se-lhes o disposto no artigo 150 deste Estatuto.
+**Art. 169** - As promoçues de praças, por merecimento e • ambito da Corporação, tendo por + antiguidade, serao realm base as vagas existentes até as datas referidas no artigo anterior, aplicando-se-lhes o disposto no artigo 150 deste Estatuto.
 
 - 51-
 
@@ -1281,7 +1281,7 @@ d) militares, em tempo de paz, previstos nos Títu- los I e 11 da Primeira Parte
 
 ##### Seção III Das Restrições
 
-**Art. 171** - Não poderá ser promovida, por merecimen- to ou antiguidade, a praça que se encontrar numa das seguintes situações:
+**Art. 171** - Não poderá ser promovida, por merecimento ou antiguidade, a praça que se encontrar numa das seguintes situações:
 
 I - enquadrar-se em qualquer dos ítens do artigo 166 e no seu parágrafo 18, dêste Estatuto;
 
@@ -1299,13 +1299,13 @@ VI - não estiver, pelo menos, no bem comportamento.
 
 **Art. 172** - São os seguintes os períodos obrigatórios de interstício na graduação, para promoção por antiguidade ou merecimento, à graduação seguinte:
 
-I - um (1) ano na graduação de terceiros ou na gra- duação de segundo sargento, para promoção, respectivamente a segundo ou primeiro sargento;
+I - um (1) ano na graduação de terceiros ou na graduação de segundo sargento, para promoção, respectivamente a segundo ou primeiro sargento;
 
 II - dois (2) anos na graduação de primeiro sargen - to, para promoção a subtenente.
 
-**Art. 173** - O período de arregimentação, para quais- quer graduação, será de hum (1) ano, assim considerados os de
+**Art. 173** - O período de arregimentação, para quaisquer graduação, será de hum (1) ano, assim considerados os de
 
-- 58 - desempenho de função em Unidade, Serviços e outras organizações da Corporação, Justiça Militar ou qualquer outra atividade con- siderada de interêsse policial-militar, por decisão do Comandan te Geral.
+- 58 - desempenho de função em Unidade, Serviços e outras organizações da Corporação, Justiça Militar ou qualquer outra atividade considerada de interêsse policial-militar, por decisão do Comandan te Geral.
 
 **Art. 174** - Não será computado como tempo de in terstício ou arregimentação aquêle em que a praça encontrar-se nas seguintes situações:
 
@@ -1315,7 +1315,7 @@ II - enquadrada nas situações dos ítens I, II do artigo 166 dêste Estatuto.
 
 **Art. 175** - As promoções de praças obedecerão aos seguintes percentaais e critérios, satisfeitos os demais re quisitos: 1 - a Cabo ou Terceiro Sargento, pelo crité - rio exclusivo de merecimento intelectual estabelecido nos §§ 1° e 22 do artigo 168.
 
-II - a Segundo ou Primeiro Sargento, um têrço (1/3) das vagas por antiguidade e dois têrços (2/3) por mereci- mento, observado o disposto no artigo 168, §§ 22 e 3°; I11 - a Subtenente, 1/4 (um quarto) por antigui dade e 3/4 (três quartos) por merecimento, observado o disposto no § 38 do artigo 168.
+II - a Segundo ou Primeiro Sargento, um têrço (1/3) das vagas por antiguidade e dois têrços (2/3) por merecimento, observado o disposto no artigo 168, §§ 22 e 3°; I11 - a Subtenente, 1/4 (um quarto) por antigui dade e 3/4 (três quartos) por merecimento, observado o disposto no § 38 do artigo 168.
 
 ##### Seção V Da Promoção por Antiguidade
 
@@ -1331,7 +1331,7 @@ II - a Segundo ou Primeiro Sargento, um têrço (1/3) das vagas por antiguidade 
 
 **Art. 178** - A promoção por ato de bravura dispensa ou tras exigências legais, sendo facultada a partir da data de even to que a justifica.
 
-parágrafo único - Em caso de falecimento a praça se- ra promovida "post-mortem".
+parágrafo único - Em caso de falecimento a praça sera promovida "post-mortem".
 
 ##### Seção VIII De Comissão de Promoções de Praças
 
@@ -1343,13 +1343,13 @@ parágrafo único - Em caso de falecimento a praça se- ra promovida "post-morte
 
 **Art. 181** - O militar que fôr nomeado ou designado pa ra cargo, na Polícia Militar, que envolva responsabilidade espe cífica pela fiscalização e arrecadação de rendas, processamento
 
-- 54 - ou pagamento de despesas de qualquer espécie, guarda de bens e valôres, aquisição, guarda e distribuição de material, adminis- tração e fiscalização de obras deverá, obrigatòriamente, fazer declaração de bens e valôres que possua, assim como de seu côn- Juge, se casado fôr.
+- 54 - ou pagamento de despesas de qualquer espécie, guarda de bens e valôres, aquisição, guarda e distribuição de material, administração e fiscalização de obras deverá, obrigatòriamente, fazer declaração de bens e valôres que possua, assim como de seu côn- Juge, se casado fôr.
 
-**§ 18** - A declaração será registrada no Cartó - rio de Títulos e Documentos da comarca da Capital e será renova da, de dois em dois anos, fazendo-se as correspondentes averba- ções à margem do registro.
+**§ 18** - A declaração será registrada no Cartó - rio de Títulos e Documentos da comarca da Capital e será renova da, de dois em dois anos, fazendo-se as correspondentes averbações à margem do registro.
 
 **§ 22** - Nos casos de reforma ou dispensa do car Eo será exigida, prèviamente, nova declaração de bens.
 
-**Art.182** - Para entrar em exercício no cargo ou dêle ser dispensado, o militar deverá provar que fêz a declara- ção de bens, através de certidão, que será publicada no boletim do órgão em que servir.
+**Art.182** - Para entrar em exercício no cargo ou dêle ser dispensado, o militar deverá provar que fêz a declaração de bens, através de certidão, que será publicada no boletim do órgão em que servir.
 
 **Art. 183** - Os atuais ocupantes dos cargos refe ridos no artigo 181, dêste Estatuto terão o prazo de 60 (sessen ta) dias, contados da publicação desta lei, para fazer declara- çõesde bens, ficando, na falta de declaração, impedidos do exer cício do cargo, sem prejuízo das sanções disciplinares.
 
@@ -1365,7 +1365,7 @@ parágrafo único - Excetuam-se da proibição dêg te artigo os clubes dos ofic
 
 **Art. 187** - No caso de prática ou co-autoria de ato de lituoso, será aplicada à praça, na esfera administrativa, a medi da disciplinar cabível, se ocorrer, também, transgressão dismi - plinar ou grave prejuízo moral para a Corporação.
 
-**Art. 188** - para atender às despesas com a manutenção do rancho das Praças e do Oficial de Dia em serviço nos Quartéis e Unidades Isoladas da Polícia Militar, a Secretaria das Finan - çasl liberará, mensalmente, à conta da dotação orçamentária pró pria, em favor do Comando da Polícia Militar, quantia correspon- dente a 1/30 (um trinta avos) do nível PM-1, por homem/dia em serviço.
+**Art. 188** - para atender às despesas com a manutenção do rancho das Praças e do Oficial de Dia em serviço nos Quartéis e Unidades Isoladas da Polícia Militar, a Secretaria das Finan - çasl liberará, mensalmente, à conta da dotação orçamentária pró pria, em favor do Comando da Polícia Militar, quantia correspondente a 1/30 (um trinta avos) do nível PM-1, por homem/dia em serviço.
 
 **Art. 189** - A Polícia Militar fornecerá, gratuitamente, o fardamento e a espada que devam ser utilizados pelo Aspirante a Oficial, na solenidade de declaração.
 
@@ -1381,9 +1381,9 @@ parágrafo único - Excetuam-se da proibição dêg te artigo os clubes dos ofic
 
 - 58 -
 
-parágrafo único - O valor da gratificação instituída pela lei n° 1.118, de 27 de dezembro de 1954, integrará os proven- tos de reforma dos militares de que trata éste artigo.
+parágrafo único - O valor da gratificação instituída pela lei n° 1.118, de 27 de dezembro de 1954, integrará os proventos de reforma dos militares de que trata éste artigo.
 
-**Art. 193** - A atual gratificação adicional por tempo de serviço continuara a ser paga até que entre em vigor a gratifi- cação por quinquênio estabelecida pela lei n° 3.625, de 31 de agos to de 1970, para os funcionários civis do Estado, quando será auto maticamente substituída pela criada neste Estatuto, computado tempo de serviço anterior.
+**Art. 193** - A atual gratificação adicional por tempo de serviço continuara a ser paga até que entre em vigor a gratificação por quinquênio estabelecida pela lei n° 3.625, de 31 de agos to de 1970, para os funcionários civis do Estado, quando será auto maticamente substituída pela criada neste Estatuto, computado tempo de serviço anterior.
 
 **Art. 194** - Decorridos dois anos da vigência desta lei serão compulsdriamente reformados, com proventos integrais, inde - pendentemente do respectivo tempo de serviço, os oficiais do Qua - dro Ordinário (Q0) que não possuam os cursos exigidos para os seus postos, no inciso I, do artigo 149.
 

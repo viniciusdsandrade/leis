@@ -505,25 +505,25 @@ CATETER MULTIPOLAR PARA ABLACAO ENHANCR II
 
 MicroPort Scientific Vascular Brasil Ltda / 29.182.018/0001-33
 
-Cateter de Mapeamento Circular Easyloop
+Cateter de Mapeamento Circular Easyloop™
 
 25351.694962/2018-02 / 81667100009
 
 80222 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de método de esterilização ou reprocessamento e validade / 1728454206
 
-Cateter de Ablação com Irrigação 3D FireMagic
+Cateter de Ablação com Irrigação 3D FireMagic™
 
 25351.692608/2018-35 / 81667100000
 
 80222 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de método de esterilização ou reprocessamento e validade / 1728456202
 
-Cateter de Ablação Cardíaca por Radiofrequência FireMagic
+Cateter de Ablação Cardíaca por Radiofrequência FireMagic™
 
 25351.694968/2018-71 / 81667100013
 
 80222 - EQUIPAMENTO - Alteração de registro - Aprovação requerida - Alteração/inclusão de método de esterilização ou reprocessamento e validade / 1728458209
 
-Cateter Diagnóstico de Curva Fixa Easyfinder
+Cateter Diagnóstico de Curva Fixa Easyfinder™
 
 25351.694942/2018-23 / 81667100008
 

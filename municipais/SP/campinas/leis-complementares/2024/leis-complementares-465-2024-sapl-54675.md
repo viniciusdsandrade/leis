@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54675"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54675/lei_complementar_no_465-_22_-04-2024.pdf"
 sha256_fonte: "58960be646ac0d31a20d7d5d87ddb528195a790f5ad90697fcbf2cf221ee0ccf"
-sha256_texto: "3d50175f47d999054d8b8dd56398ba1f4a5a01d0750cf5b88e9aa418d460c71b"
+sha256_texto: "48ffe8435015d2e73105b05478e6f0ffb73866360ad0bd1e46e1fd058f184382"
 baixado_em: "2026-10-21"
 ---
 
@@ -117,7 +117,7 @@ manobra e circulação de veículos, caixa d’água, espaço para barriletes, c
 
 **§ 5º** Caso na aprovação da construção anterior à data de promulgação desta
 
-Lei Complementar não tenha sido cobrada a permeabilidade do solo, entende- se que a permeabilidade não é obrigatória para os casos de ampliação e de regularização de ampliação.
+Lei Complementar não tenha sido cobrada a permeabilidade do solo, entende-se que a permeabilidade não é obrigatória para os casos de ampliação e de regularização de ampliação.
 
 **§ 6º** Não se aplica o disposto nos §§ 4º e 5º se houver desdobro, anexação ou reloteamento de lotes ao lote em que a construção foi aprovada anteriormente e, caso o(s) lotes(s) anexados possuam aprovação anterior nos moldes do § 4º, a permeabilidade não será obrigatória.
 

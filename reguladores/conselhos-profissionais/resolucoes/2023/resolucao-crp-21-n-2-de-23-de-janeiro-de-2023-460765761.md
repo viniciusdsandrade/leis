@@ -21,7 +21,7 @@ Dispõe sobre criação do cargo comissionado de assessor técnico da Comissão 
 
 O CONSELHO REGIONAL DE PSICOLOGIA DA 21ª REGIÃO, com jurisdição no Estado do Piauí, no uso de suas atribuições legais e regimentais, conferidas pela, conforme atribuições previstas e asseguradas pela Lei nº 5.766/1971, Decreto 79.822/1977 e Resolução CFP Nº 034/2013 e;
 
-CONSIDERANDO o que dispõe o art. 37, II, da Constituição Federal de 1988, que o provimento de cargos ou empregos no âmbito da administração pública tão-somente poderá acontecer mediante o prévio concurso público, res- salvados os cargos de livre nomeação, ou provimento;
+CONSIDERANDO o que dispõe o art. 37, II, da Constituição Federal de 1988, que o provimento de cargos ou empregos no âmbito da administração pública tão-somente poderá acontecer mediante o prévio concurso público, ressalvados os cargos de livre nomeação, ou provimento;
 
 CONSIDERANDO que o Cargo em Comissão consiste em cargos que precisam ser ocupados por pessoas da confiança da autoridade que indica, ou seja, consiste no exercício de função de confiança, sendo, portanto, cargo de livre nomeação e exoneração;
 

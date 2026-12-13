@@ -19,13 +19,13 @@ RESOLUÇÃO CONAMA nº 33, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define estágios sucessionais das formações vegetais que ocorrem na região da Mata Atlântica do Estado do Rio Grande do Sul, visando viabilizar critérios, normas e procedimentos para o manejo, utilização racional e con- servação da vegetação natural.
+Define estágios sucessionais das formações vegetais que ocorrem na região da Mata Atlântica do Estado do Rio Grande do Sul, visando viabilizar critérios, normas e procedimentos para o manejo, utilização racional e conservação da vegetação natural.
 
-Biomas O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199254, e tendo em vista o disposto em seu Regimento Interno, e Considerando o disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993; Considerando o disposto na Resolução do CONAMA nº 10, de 1º de outubro de 1993; Considerando a necessidade de se definir os estágios sucessionais das formações ve- getais que ocorrem na região de Mata Atlântica do Rio Grande do Sul, visando viabilizar critérios, normas e procedimentos para o manejo, utilização racional e conservação de sua vegetação natural, resolve:
+Biomas O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199254, e tendo em vista o disposto em seu Regimento Interno, e Considerando o disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993; Considerando o disposto na Resolução do CONAMA nº 10, de 1º de outubro de 1993; Considerando a necessidade de se definir os estágios sucessionais das formações vegetais que ocorrem na região de Mata Atlântica do Rio Grande do Sul, visando viabilizar critérios, normas e procedimentos para o manejo, utilização racional e conservação de sua vegetação natural, resolve:
 
 **Art. 1o** Considera-se vegetação primária a vegetação de máxima expressão local com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
-**Art. 2o** Como vegetação secundária ou em regeneração, considera-se aquelas formações herbáceas, arbustivas ou arbóreas decorrentes de processos naturais de sucessão, após su- pressão total ou parcial da vegetação original por ações antrópicas ou causas naturais.
+**Art. 2o** Como vegetação secundária ou em regeneração, considera-se aquelas formações herbáceas, arbustivas ou arbóreas decorrentes de processos naturais de sucessão, após supressão total ou parcial da vegetação original por ações antrópicas ou causas naturais.
 
 **Parágrafo único.** Os estágios sucessionais de regeneração da vegetação secundária referida no artigo anterior, para efeito de normatização, referente ao manejo, utilização racional e conservação da biodiversidade que ocorre na Mata Atlântica, passam a ser assim definidos:
 
@@ -39,7 +39,7 @@ c) trepadeiras, se presentes, são geralmente herbáceas;
 
 d) serapilheira, quando existente, forma uma camada fina, pouco decomposta, contínua ou não;
 
-e) a diversidade biológica é variável, com poucas espécies arbóreas, podendo apre- sentar plântulas de espécies características de outros estágios; f ) ausência de subosque;
+e) a diversidade biológica é variável, com poucas espécies arbóreas, podendo apresentar plântulas de espécies características de outros estágios; f ) ausência de subosque;
 
 54 Lei revogada pela Lei nº 9.649, de 27 de maio de 1998
 
@@ -55,7 +55,7 @@ c) epífitas ocorrendo em maior número de indivíduos em relação ao estágio 
 
 d) trepadeiras, quando presentes, são geralmente lenhosas;
 
-e) serapilheira presente com espessura variável, conforme estação do ano e locali- zação; f ) diversidade biológica significativa;
+e) serapilheira presente com espessura variável, conforme estação do ano e localização; f ) diversidade biológica significativa;
 
 g) subosque presente;
 
@@ -69,19 +69,19 @@ b) espécies emergentes, ocorrendo com diferentes graus de intensidade;
 
 c) copas superiores, horizontalmente amplas, sobre os estratos arbustivos e herbá- ceos;
 
-d) epífitas presentes com grande número de espécies, grande abundância, especial- mente na Floresta Ombrófila;
+d) epífitas presentes com grande número de espécies, grande abundância, especialmente na Floresta Ombrófila;
 
 e) trepadeiras em geral, lenhosas; f ) serapilheira abundante;
 
 g) grande diversidade biológica;
 
-h) florestas neste estágio podem apresentar fisionomia semelhante a vegetação pri- mária;
+h) florestas neste estágio podem apresentar fisionomia semelhante a vegetação primária;
 
 i) subosque, em geral menos expressivo do que no estágio médio;
 
 j) a composição florística pode ser caracterizada pela presença de: Cecropia adenopus (embaúba); Hieronyma alchorneoides (licurana); Nectandra leu- cothyrsus (canela-branca); Schinus terebinthifolius (aroeira vermelha); Cupania vernalis (camboatá-vermelho); Ocotea puberula (canela-guaicá); Piptocarpha angustifolia (vassou- rão-branco); Parapiptadenia rigida (angico-vermelho); Patagonula americana (guajuvira); Matayba ealeagnoides (camboatá-branco); Enterolobium contortisiliquum (timbaúva).
 
-**Art. 3o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 3o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 HENRIQUE BRANDÃO CAVALCANTI - Presidente do Conselho ROBERTO SÉRGIO STUDART WIEMER - Secretário-Executivo Substituto
 

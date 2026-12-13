@@ -1,0 +1,36 @@
+{
+  "municipio": "Belo Horizonte",
+  "uf": "MG",
+  "codigo_ibge": "3106200",
+  "tipo": "Lei Ordinária",
+  "categoria": "leis-ordinarias",
+  "numero": "9679",
+  "data": "2008-12-30",
+  "data_publicacao": "2008-12-31",
+  "titulo": "Lei nº 9.679, de 30 de dezembro de 2008",
+  "slug": "leis-ordinarias-9679-2008",
+  "arquivo_sil": "lei9679.doc",
+  "ementa_sil": "Dispõe sobre a Operação Urbana da Assembléia Legislativa do Estado de Minas Gerais.",
+  "fonte": "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9679/2008",
+  "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761de31c85011eb62939751332",
+  "sil_id_doc_da_norma": "2c907f761de31c85011eb62939751332",
+  "sil_tipo_id": "2c907f78064b443701064b444c020008",
+  "arquivo": "municipais/MG/belo-horizonte/leis-ordinarias/2008/leis-ordinarias-9679-2008.md",
+  "sha256": "67c2bbfdd92214411f04f712b8ca6def21677ba5317d65ce982288138d91bd4a",
+  "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/leis-ordinarias-9679-2008.doc",
+  "sha256_fonte": "600c8a9162838acdc9573ae67f43802d55156e919cf2051ccd3862eca8bb2e09",
+  "sha256_corpo": "7e28570b275feea39743b206319fab659daaa04ca3e4934bbb72b9915428026c",
+  "ibge_sha256": "d9eec8439bc8c5dc2f7db6332a8e5569f5a3f637988e26aebc513412d4069d5c",
+  "verificado_em": "2026-12-07T09:28:18.076547",
+  "anexos": [
+    {
+      "nome": "lei9679 - Anexo I.pdf",
+      "sil_id_doc_da_norma": "2c907f761de31c85011eb62953e81334",
+      "fonte_texto": "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761de31c85011eb62953e81334",
+      "arquivo_fonte": "municipais/_fonte/capitais/belo-horizonte/leis-ordinarias/lei9679-anexo-i.pdf",
+      "sha256_fonte": "8f050123be047fa4ba062a1a0b8d24b22793877744d531cfebfa900fa1b30716",
+      "bytes": 11042
+    }
+  ],
+  "observacao": "Varredura nº a nº no SIL (listagem só por ano vazia); somente leis promulgadas; anexos são binários da mesma norma."
+}

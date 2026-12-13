@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1137, DE 10 DE DEZEMBRO DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- jeto de Lei que "Autoriza o Poder Executivo a Instituir o Sistema Seguro Agrícola do Estado de Rondônia e dá outras providênciasiằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, ros termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1137, DE 10 DE DEZEMBRO DE 2002. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a Instituir o Sistema Seguro Agrícola do Estado de Rondônia e dá outras providênciasiằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Natanael Silva, Presidente da Assembléia Legislativa, ros termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a Instituir o Sistema de Seguro Agrícola do Estado de Rondônia como instrumento de política agrícola fundamental no processo de desenvolvimento rural, com vista à promoção de tecnologias, culturas e época de plantio adequadas, cuidados com a recuperação, conservação e manejo dos solos e o planejamento da produção, de maneira a possibilitar segurança aos agricultores em sua atividade, e contribuir para a estabilidade econômica e social do Estado.
 
@@ -27,7 +27,7 @@ LEI N° 1137, DE 10 DE DEZEMBRO DE 2002. Matéria vetada pelo Governador do Esta
 
 **Art. 3°** O Sistema instituído por esta Lei terá a participação do Estado e dos agentes interessados em integra-lo.
 
-**Parágrafo único.** Consideram-se agentes, para os efeitos desta Lei, aqueles que exercem alguma ação dentro do Sistema Seguro Agrícola do Estado de Rondônia, assim entendidos os demais entes fede- rados, as Instituições Financeiras, as Companhias Seguradoras, as Sociedades Cooperativas, as Associações, as Entidades vinculadas ao setor agropecuário e outros que vierem a ser incluídos.
+**Parágrafo único.** Consideram-se agentes, para os efeitos desta Lei, aqueles que exercem alguma ação dentro do Sistema Seguro Agrícola do Estado de Rondônia, assim entendidos os demais entes federados, as Instituições Financeiras, as Companhias Seguradoras, as Sociedades Cooperativas, as Associações, as Entidades vinculadas ao setor agropecuário e outros que vierem a ser incluídos.
 
 **Art. 4°** O Sistema de Seguro Agrícola de Rondônia será regido por esta Lei e pelas demais normas legais pertinentes ao Sistema Nacional de Seguros Privados.
 
@@ -35,11 +35,11 @@ ASSEMBLÉIA LEGISLATIVA
 
 **Art. 5°** A coordenação do Sistema Seguro do Estado de Rondônia instituído por esta Lei ficará a cargo da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social que terá a finalidade de desenvolver ações para sua implementação podendo, para isso, celebrar convênios, ajustes ou acordos com órgãos ou entidades de direito público ou privado.
 
-**Art. 6°** O Sistema de Seguro Agrícola do Estado de Rondônia terá uma Secretaria Executiva, cujo titular será indicado pelo Secretário de Estado da Agricultura, Produção e do Desenvolvimento Econômi- co e Social.
+**Art. 6°** O Sistema de Seguro Agrícola do Estado de Rondônia terá uma Secretaria Executiva, cujo titular será indicado pelo Secretário de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social.
 
 **Parágrafo único.** A Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econô- • mico e Social dotará o Sistema de Seguro Agrícola do Estado de Rondônia dos recursos humanos e materiais necessários.
 
-**Art. 7°** O Sistema de Seguros Agrícolas para Rondônia, poderá ser operacionalizado por coopera- tivas, sociedades de economia mista, empresas públicas ou privadas autorizadas na forma da legislação em vigor.
+**Art. 7°** O Sistema de Seguros Agrícolas para Rondônia, poderá ser operacionalizado por cooperativas, sociedades de economia mista, empresas públicas ou privadas autorizadas na forma da legislação em vigor.
 
 **Art. 8°** Fica criado o Fundo Estadual de Seguro Agrícola - FESAG, cujos recursos se destinam a custear a operacionalização do Sistema de Seguro Agrícola para Rondônia, suportar ações, projetos e programas a estes vinculados, bem como a possíveis subsídios ao prêmio do Seguro Agrícola.
 
@@ -79,11 +79,11 @@ V - um representante da Federação dos Trabalhadores na Agricultura no Estado d
 
 VII - um representante da Associação Central das Associações Rurais de Rondônia - ACARAM.
 
-**§ 2º** Os órgãos e entidades que compõem o Conselho de Administração indicarão membros titula- res e respectivos suplentes, que os substituam em suas faltas e impedimentos.
+**§ 2º** Os órgãos e entidades que compõem o Conselho de Administração indicarão membros titulares e respectivos suplentes, que os substituam em suas faltas e impedimentos.
 
-**§ 3º** O Conselho de Administração será presidido pelo Secretário de Estado da Agricultura, Pro- dução e do Desenvolvimento Econômico e Social que tem o voto de qualidade, em caso de empate.
+**§ 3º** O Conselho de Administração será presidido pelo Secretário de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social que tem o voto de qualidade, em caso de empate.
 
-**Art. 11** Fica criado o Comitê Técnico do Sistema de Seguro Agrícola do Estado de Rondônia, com caráter consultivo ao Conselho de Administração, constituído por representantes das entidades que com- põem o Conselho de Administração e outros indicados por este.
+**Art. 11** Fica criado o Comitê Técnico do Sistema de Seguro Agrícola do Estado de Rondônia, com caráter consultivo ao Conselho de Administração, constituído por representantes das entidades que compõem o Conselho de Administração e outros indicados por este.
 
 **Parágrafo único.** As entidades que compõem o Comitê Técnico indicarão membros titulares e respectivos suplentes, que os substituam em suas faltas e impedimentos.
 

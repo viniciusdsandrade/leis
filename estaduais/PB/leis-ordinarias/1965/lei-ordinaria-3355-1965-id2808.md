@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 11** - Autoriza o Govêrno do Estado a conceder uma pensão mensal de Cr$ 10.000 (dez mil cruzeiros) a D$ Araújo de Carvalho e dos seus filhos menores: Maria da Concei - ção de Carvalho, José Antônio Araújo de Carvalho e Maria do So corro Teixeira de Carvalho, viúva e filhos menores do ex-servi- dor estadual Agostinho Teixeira de Carvalho.
 
-**Art. 29** - Pica, igualmente, o Chefe do Poder Exe- cutivo autorizado a abrir o crédito especial necessário, pela Secretaria competente, ao cumprimento da presente lei.
+**Art. 29** - Pica, igualmente, o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário, pela Secretaria competente, ao cumprimento da presente lei.
 
 Art. 3ª - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de julho de 1965; ano 778 da Proclamação da Repúbli ca• to dia 29/15
 

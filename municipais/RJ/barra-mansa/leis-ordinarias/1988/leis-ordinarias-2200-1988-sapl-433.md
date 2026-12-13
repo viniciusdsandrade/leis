@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/433"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/3152/text"
 sha256_fonte: "235ab17248d05861e22437d2c0a5d42a05b20c3b455bccde02aa004b392d2271"
-sha256_texto: "c8eaa32d9d540f54eb737c048221d195cfcb3e81fefe9794bc684aa90abce907"
+sha256_texto: "38a3218d845f6fbcc3d1515d4710b1f88b7dc43590e32f368c1ff5b38b539f23"
 capturado_em_fonte: "2026-10-27T18:55:47.293603-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Dá denominação oficial a Praca de Esportes.
 
 Art. 1º.
 
-A Praça de Esportes, situada na Rua Joaquim Maria da Silva, no bairro Jardim America, passa a denomi- nar-se" MÁRIO XAVIER ".
+A Praça de Esportes, situada na Rua Joaquim Maria da Silva, no bairro Jardim America, passa a denominar-se" MÁRIO XAVIER ".
 
 
 Art. 2º.

@@ -11,19 +11,21 @@ versao_texto: "texto integral anexado no SAPL municipal; 22.0.000058003-5"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/45238"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/45238/963_-_r0837_22.0.000058003-5_.docx"
 sha256_fonte: "615707d6f32448e342961f1ca66642a84f4cda6eb83accedb1b0bb066b1c827f"
-sha256_texto: "327c83d76d5a4aa98cd2584cce68bb3ef99cab4b6807304c1a8464638ed323f9"
+sha256_texto: "8e9a0366f4471d9bffa16b155bce8b4ec47481fece3c8a02d7fb0b978de20d61"
 baixado_em: "2026-10-28"
 ---
 
 # Lei Complementar municipal nº 963, de 07 de dezembro de 2022
 
-LEI COMPLEMENTAR Nº 963, DE 7 DE DEZEMBRO DE 2022.
+**LEI COMPLEMENTAR Nº 963, DE 7 DE DEZEMBRO DE 2022.**
 
-Altera os incs. I, II e IV do caput do art. 15 e o parágrafo único do art. 24, inclui §§ 2º e 3º no art. 24 e revoga a Tabela de Vencimentos constante no Anexo e o art. 17, todos da Lei Complementar nº 875, de 21 de janeiro de 2020 – que cria os cargos públicos de Agente Comunitário de Saúde (ACS) e Agente de Combate às Endemias (ACE) e dispõe sobre o processo seletivo público no âmbito do Executivo Municipal –; e altera os incs. I, II e III e revoga o inc. VII do caput do art. 5º da Lei Complementar nº 932, de 6 de janeiro de 2022, fixando o valor de referência para o cálculo das parcelas remuneratórias dos Agentes Comunitários de Saúde (ACS) e dos Agentes de Combate às Endemias (ACE), de responsabilidade do Município de Porto Alegre, adequando a legislação municipal aos parâmetros fixados pela União e dando outras providências.
+Altera os incs. I, II e IV do *caput* do art. 15 e o parágrafo único do art. 24, inclui §§ 2º e 3º no art. 24 e revoga a Tabela de Vencimentos constante no Anexo e o art. 17, todos da Lei Complementar nº 875, de 21 de janeiro de 2020 – **que cria os cargos públicos de Agente Comunitário de Saúde (ACS) e Agente de Combate às Endemias (ACE) e dispõe sobre o processo seletivo público no âmbito do Executivo Municipal –; e altera os incs.** I, II e III **e revoga o inc. VII do *caput* do art. 5º da Lei Complementar nº 932, de 6 de janeiro de 2022,** fixando o valor de referência para o cálculo das parcelas remuneratórias dos Agentes Comunitários de Saúde (ACS) e dos Agentes de Combate às Endemias (ACE), de responsabilidade do Município de Porto Alegre, adequando a legislação municipal aos parâmetros fixados pela União e dando outras providências.
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE
 
-**Art. 1º** Ficam alterados os incs. I, II e IV do caput do art. 15 da Lei Complementar nº 875, de 21 de janeiro de 2020, alterada pela Lei Complementar nº 932, de 6 de janeiro de 2022, conforme segue:
+Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+
+**Art. 1º** Ficam alterados os incs. I, II e IV do *caput* do art. 15 da Lei Complementar nº 875, de 21 de janeiro de 2020, alterada pela Lei Complementar nº 932, de 6 de janeiro de 2022, conforme segue:
 
 “Art. 15. ....................................................................................................................
 
@@ -37,7 +39,7 @@ IV – adicional noturno de 20% (vinte por cento), calculado sobre o valor de re
 
 .......................................................................................................................” (NR)
 
-**Art. 2º** No art. 24 da Lei Complementar nº 875, de 2020, alterada pela Lei Complementar nº 932, de 2022, fica alterado o caput, fica renomeado o parágrafo único para § 1º, alterando-se sua redação, e ficam incluídos §§ 2º e 3º, conforme segue:
+**Art. 2º** No art. 24 da Lei Complementar nº 875, de 2020, alterada pela Lei Complementar nº 932, de 2022, fica alterado o *caput*, fica renomeado o parágrafo único para § 1º, alterando-se sua redação, e ficam incluídos §§ 2º e 3º, conforme segue:
 
 “Art. 24. O vencimento do cargo e os respectivos reajustes, de responsabilidade da União, serão pagos ao ACS e ao ACE, mediante repasse da União.
 
@@ -47,7 +49,7 @@ IV – adicional noturno de 20% (vinte por cento), calculado sobre o valor de re
 
 **§ 3º** O disposto no § 2º deste artigo aplica-se também ao ACS e ao ACE regido pelo disposto na Lei Complementar nº 932, de 6 de janeiro de 2022.” (NR)
 
-**Art. 3º** Ficam alterados os incs. I, II e III do caput do art. 5º da Lei Complementar nº 932, de 2022:
+**Art. 3º** Ficam alterados os incs. I, II e III do *caput* do art. 5º da Lei Complementar nº 932, de 2022:
 
 “Art. 5º ..................................................................................................................
 
@@ -71,15 +73,19 @@ III – adicional noturno de 20% (vinte por cento), calculado sobre o valor de r
 
 **Art. 9º** Ficam revogados:
 
-I – o inc. VII do caput do art. 5º da Lei Complementar nº 932, de 6 de janeiro de 2022; e
+I – o inc. VII do *caput* do art. 5º da Lei Complementar nº 932, de 6 de janeiro de 2022; e
 
 II – a Tabela de Vencimentos constante no Anexo e o art. 17 da Lei Complementar nº 875, de 21 de janeiro de 2020.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 7 de dezembro de 2022.
 
-Sebastião Melo, Prefeito de Porto Alegre.
+Sebastião Melo,
+
+Prefeito de Porto Alegre.
 
 Registre-se e publique-se.
 
-Roberto Silva da Rocha, Procurador-Geral do Município.
+Roberto Silva da Rocha,
+
+Procurador-Geral do Município.
 

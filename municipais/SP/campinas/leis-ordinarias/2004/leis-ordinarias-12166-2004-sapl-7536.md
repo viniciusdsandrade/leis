@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/7536"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7536/7536_texto_integral.pdf"
 sha256_fonte: "3642b92b7a29cac516da40ddfd743935e16d5294c43bed222fdf588fbc5ee1b5"
-sha256_texto: "6a5c1410779d6263684259703f5e1480761030ed17e822bb649cb4db0286786b"
+sha256_texto: "a1fb8ebafdebbfce7786595a73ddc1154459bef55bcb87a1d7c745e95a6c7d50"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,9 +23,9 @@ LEI Nº. 12.166 DE 27 DE DEZEMBRO DE 2004 DENOMINA MARIA ÂNGELA DE FIGUEIREDO Q
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada MARIA ÂNGELA DE FIGUEIREDO QUEIROZ a Casa dos Conselhos de Campinas, sito à Rua Ferreira Penteado, nº. 1331, Centro, Campinas.
+**Art. 1º** - Fica denominada MARIA ÂNGELA DE FIGUEIREDO QUEIROZ a Casa dos Conselhos de Campinas, sito à Rua Ferreira Penteado, nº. 1331, Centro, Campinas.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
 Campinas, 27 de dezembro de 2004 IZALENE TIENE
 

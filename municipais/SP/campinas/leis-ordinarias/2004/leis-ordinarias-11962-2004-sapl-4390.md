@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/4390"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/4390/4390_texto_integral.pdf"
 sha256_fonte: "68a660508d37b6f7df64a09b1ccc3faef6025cafb928902ca670e8ca50dc054d"
-sha256_texto: "015f2a65ad04d3d818ebee533b2948a195211f0cf4fe72385531f500654d73dd"
+sha256_texto: "33b83bed7c1c246d072212d4ab014570a8245f3244dc76092e5a67bd50acd00b"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,6 +23,6 @@ LEI Nº. 11.962 DE 30 DE ABRIL DE 2004 DENOMINA PRAÇA MARIA LUIZA SILVEIRA PINT
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** ­ Fica denominada Praça Maria Luiza Silveira Pinto de Moura, a praça situada entre as Ruas Engenheiro Carlos Stevenson, Dr. Emílio Ribas e José Pires Neto localizada no bairro Cambuí.
+**Art. 1º** - Fica denominada Praça Maria Luiza Silveira Pinto de Moura, a praça situada entre as Ruas Engenheiro Carlos Stevenson, Dr. Emílio Ribas e José Pires Neto localizada no bairro Cambuí.
 
-**Art. 2º** ­ Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1623 Autoria: Vereador Carlos Francisco Signorelli
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 30 de abril de 2004 IZALENE TIENE Prefeita Municipal Prot. 04/8/1623 Autoria: Vereador Carlos Francisco Signorelli

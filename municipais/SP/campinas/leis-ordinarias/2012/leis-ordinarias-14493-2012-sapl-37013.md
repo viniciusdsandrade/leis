@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/37013"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37013/37013_texto_integral.pdf"
 sha256_fonte: "2110d8a369c9a15c0e7f29fed5502a529709d7052f39f45f7854482fc7c3d4e2"
-sha256_texto: "9ddef2fbf282d5c6c1d1120dbf5d19fdf6f7a6d6cf5a7f4c8b8041dddb4159d7"
+sha256_texto: "fc9e1dca26ed0361cce26cf45637979dbcc1efa61e87c396e90aad08dfe38d09"
 baixado_em: "2026-10-21"
 ---
 
@@ -21,11 +21,11 @@ LEI Nº 14.493 DE 13 DE NOVEMBRO DE 2012 INSTITUI A DESTINAÇÃO DA RESERVA E AD
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Fica instituída a destinação da reserva e adaptação de lugares para pessoas com deﬁ ciência física ou mobilidade reduzida ou obesa em teatros, sala de cinema, espaços de cultura, casas de espetáculos, shows artísticos e aﬁns, estabelecidos no Município de Campinas, de no mínimo 5% (cinco por cento) de seus lugares e/ou espaços, para uso exclusivo de pessoa com deﬁciência ou mobilidade reduzida e as obesas.
+**Art. 1º** Fica instituída a destinação da reserva e adaptação de lugares para pessoas com deficiência física ou mobilidade reduzida ou obesa em teatros, sala de cinema, espaços de cultura, casas de espetáculos, shows artísticos e afins, estabelecidos no Município de Campinas, de no mínimo 5% (cinco por cento) de seus lugares e/ou espaços, para uso exclusivo de pessoa com deficiência ou mobilidade reduzida e as obesas.
 
 **Art. 2º** Os assentos deverão estar situados em local de fácil acesso aos usuários deficientes ou com mobilidade reduzida, ou obesos, e deverão ter boa visibilidade.
 
-**Art. 3º** Os lugares reservados para o cumprimento ao disposto nesta Lei deverão ser identiﬁcados preferencialmente com o símbolo internacional de acessibilidade ou por avisos que os diferenciem dos assentos destinados ao público em geral.
+**Art. 3º** Os lugares reservados para o cumprimento ao disposto nesta Lei deverão ser identificados preferencialmente com o símbolo internacional de acessibilidade ou por avisos que os diferenciem dos assentos destinados ao público em geral.
 
 **Art. 4º** Os estabelecimentos alcançados pela presente Lei deverão, de igual forma, adaptar-se para o acesso e uso por usuários de cadeiras de rodas.
 
@@ -39,13 +39,13 @@ III - Elevadores com capacidade para transporte de pessoas usuárias de cadeiras
 
 IV - Portas cuja largura comporte a passagem de cadeiras de rodas;
 
-V - Aparelhos sanitários apropriados para o uso de pessoas com deﬁciência;
+V - Aparelhos sanitários apropriados para o uso de pessoas com deficiência;
 
 VI - Local que possa acomodar os frequentadores dependentes de cadeiras de rodas na sala de espera.
 
 **Art. 5º** Fica concedido o prazo de 1 (um) ano, contado da publicação desta Lei, para que os estabelecimentos dispostos no caput do artigo 1° realizem todas as adaptações necessárias exigidas na presente Lei.
 
-**Parágrafo único** Transcorrido o prazo previsto no caput, ﬁcarão os estabelecimentos que descumprirem esta Lei sujeitos às seguintes penalidades:
+**Parágrafo único** Transcorrido o prazo previsto no caput, ficarão os estabelecimentos que descumprirem esta Lei sujeitos às seguintes penalidades:
 
 I - Advertência na primeira autuação;
 

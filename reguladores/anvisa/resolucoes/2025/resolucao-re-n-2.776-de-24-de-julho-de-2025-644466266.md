@@ -357,7 +357,7 @@ MAGLUMI PTH Intacto (CLIA)
 
 8416 - IVD - Cancelamento de registro ou notificação a pedido da empresa / 0906585252
 
-MAGLUMI CA 242 (CLIA)
+MAGLUMI™ CA 242 (CLIA)
 
 25351.829938/2018-92 / 80102512218
 
@@ -375,7 +375,7 @@ Sistema de Laser Dermatológico
 
 80035 - EQUIPAMENTO - Cancelamento de registro ou notificação a pedido da empresa / 0924118253
 
-MAGLUMI CK-MB (CLIA)
+MAGLUMI™ CK-MB (CLIA)
 
 25351.829969/2018-43 / 80102512219
 

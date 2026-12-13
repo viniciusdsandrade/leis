@@ -131,7 +131,7 @@ V - as instituições privadas, com ou sem fins lucrativos, que manifestem inter
 
 ESTADO DA PARAÍUA
 
-**§ 2°** Participarão da Conferência, como delegados natos, os Conselheiros do CONSEA-PB, cabendo às Conferência sub- regionais e/ou municipais a indicação dos demais delegados.
+**§ 2°** Participarão da Conferência, como delegados natos, os Conselheiros do CONSEA-PB, cabendo às Conferência sub-regionais e/ou municipais a indicação dos demais delegados.
 
 **§ 3°** O CONSEA-PB será composto a partir dos scguintes critérios:
 

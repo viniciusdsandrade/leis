@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37121"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37121/37121_texto_integral.pdf"
 sha256_fonte: "6cb27ba4785cf76ddad3bf11c496070bdc82107bfecd2584e4daff2d8cdcc865"
-sha256_texto: "5b0220993bf13457be24529a08fb592c83857e330e083d574da6d7bcb80d9038"
+sha256_texto: "e9d29277b970b7da35495387a53b6892512fb427a40403ffdf1e172157911128"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito Municipal de Campinas, sanciono e pro
 935.
 824,00 (Três bilhões, setecentos e cinquenta milhões, novecentos e trinta e cinco mil e oitocentos e vinte e quatro reais).
 
-**Art. 2º** As Receitas, orçadas por Categorias Econômicas, serão realizadas com base no produto do que for arrecadado, na forma da legislação em vigor, de acordo com os quadros anexos a esta lei, observada a seguinte classiﬁcação:
+**Art. 2º** As Receitas, orçadas por Categorias Econômicas, serão realizadas com base no produto do que for arrecadado, na forma da legislação em vigor, de acordo com os quadros anexos a esta lei, observada a seguinte classificação:
 
 1. ADMINISTRAÇÃO DIRETA 1.1. RECEITAS CORRENTES.................................................................. 3.390.976.450,00 RECEITAS TRIBUTÁRIAS 1.
 282.
@@ -891,7 +891,7 @@ A Câmara Municipal aprovou e eu, Prefeito Municipal de Campinas, sanciono e pro
 935.
 824,00
 
-**Art. 3º** A Despesa Orçamentária da Administração Direta, ﬁxada em R$3.
+**Art. 3º** A Despesa Orçamentária da Administração Direta, fixada em R$3.
 158.
 549.
 804,00 (Três bilhões, cento e cinquenta e oito milhões, quinhentos e quarenta e nove mil e oitocentos e quatro reais), será realizada nos termos da Lei nº 14.
@@ -2571,11 +2571,11 @@ TOTAL DA ADMINISTRAÇÃO DIRETA ................................................
 386.
 020,00 TOTAL GERAL DA DESPESA ................................................................ 3.750.935.824,00
 
-**Art. 4º** Fica o chefe do Poder Executivo, respeitada as prescrições constitucionais e nos termos do Art. 7º da Lei Federal nº 4320/64, autorizado a abrir créditos adicionais suplementares até o limite de 10% (dez por cento) do total da despesa ﬁxado no art. 1º desta Lei, criando, se necessário, elementos de despesa dentro de cada ação.
+**Art. 4º** Fica o chefe do Poder Executivo, respeitada as prescrições constitucionais e nos termos do Art. 7º da Lei Federal nº 4320/64, autorizado a abrir créditos adicionais suplementares até o limite de 10% (dez por cento) do total da despesa fixado no art. 1º desta Lei, criando, se necessário, elementos de despesa dentro de cada ação.
 
-**§ 1º** O limite ﬁxado neste artigo não será onerado pelos créditos suplementares que promoverem transposição, remanejamento ou transferência de recursos no âmbito de uma mesma ação, no mesmo órgão, consoante o previsto no artigo 167, inciso VI, da Constituição Federal.
+**§ 1º** O limite fixado neste artigo não será onerado pelos créditos suplementares que promoverem transposição, remanejamento ou transferência de recursos no âmbito de uma mesma ação, no mesmo órgão, consoante o previsto no artigo 167, inciso VI, da Constituição Federal.
 
-**§ 2º** Excluem-se do limite ﬁxado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insuﬁciência nas dotações relativas a:
+**§ 2º** Excluem-se do limite fixado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insuficiência nas dotações relativas a:
 
 I – pessoal e encargos sociais, benefícios previdenciários, PASEP, auxílio alimentação e vale transporte aos servidores;
 
@@ -2589,19 +2589,19 @@ V – operações de crédito, com utilização já incluída nesta lei;
 
 VI – despesas de exercícios anteriores;
 
-VII – incorporação de saldos ﬁnanceiros, apurados em 31 de dezembro de 2012, e o excesso de arrecadação de recursos vinculados de Fundos Especiais e do FUNDEB, quando se conﬁgurar receita do exercício superior às previsões de despesas ﬁxadas nesta Lei.
+VII – incorporação de saldos financeiros, apurados em 31 de dezembro de 2012, e o excesso de arrecadação de recursos vinculados de Fundos Especiais e do FUNDEB, quando se configurar receita do exercício superior às previsões de despesas fixadas nesta Lei.
 
 **Art. 5º** As dotações para pagamento de pessoal e encargos sociais da administração direta, bem como referentes a servidores colocados à disposição de outros órgãos e entidades, serão movimentadas pelos setores competentes da Secretaria Municipal de Recursos Humanos.
 
 **Art. 6º** Fica a mesa da Câmara Municipal autorizada a solicitar do Executivo a abertura de créditos adicionais suplementares, para reforço de suas dotações, até o limite de 10% (dez por cento) do orçamento do Legislativo.
 
-**Parágrafo único** Excluem-se do limite ﬁxado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insuﬁciência nas dotações relativas a:
+**Parágrafo único** Excluem-se do limite fixado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insuficiência nas dotações relativas a:
 
 I – pessoal e encargos sociais, benefícios previdenciários, PASEP, auxílio alimentação e vale transporte aos servidores do Legislativo;
 
 II – pagamentos de requisitórios judiciais.
 
-**Art. 7º** A despesa do Orçamento de investimentos das empresas em que o Município, direta ou indiretamente, detém a maioria do capital social, com direito a voto, observada a programação anexa a esta Lei, é ﬁxada em R$ 183.
+**Art. 7º** A despesa do Orçamento de investimentos das empresas em que o Município, direta ou indiretamente, detém a maioria do capital social, com direito a voto, observada a programação anexa a esta Lei, é fixada em R$ 183.
 942.
 187,00 (Cento e oitenta e três milhões, novecentos e quarenta e dois mil e cento e oitenta e sete reais), obedecendo aos seguintes montantes:
 
@@ -2788,18 +2788,18 @@ A. .
 436.
 938,00 TOTAL ......................................................................................................... 183.942.187,00
 
-**Art. 8º** Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita, com a ﬁnalidade de manter o equilíbrio orçamentário-ﬁnanceiro do Município, observados os limites ﬁxados para Estados e Municípios em resolução do Senado Federal.
+**Art. 8º** Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário-financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
 
-**Art. 9º** Fica o Poder Executivo autorizado a contrair ﬁnanciamentos com agências nacionais e/ou internacionais oﬁ ciais de crédito para aplicações em investimentos ﬁxados nesta Lei, bem como oferecer as contra-garantias necessárias à obtenção de garantia do Tesouro Nacional para realização destes ﬁnanciamentos.
+**Art. 9º** Fica o Poder Executivo autorizado a contrair financiamentos com agências nacionais e/ou internacionais oficiais de crédito para aplicações em investimentos fixados nesta Lei, bem como oferecer as contra-garantias necessárias à obtenção de garantia do Tesouro Nacional para realização destes financiamentos.
 
-**Parágrafo único** Cada ﬁnanciamento a ser contraído deverá ser precedido de deliberação legislativa da Câmara Municipal, nos termos do art. 7º, IV, da Lei Orgânica.
+**Parágrafo único** Cada financiamento a ser contraído deverá ser precedido de deliberação legislativa da Câmara Municipal, nos termos do art. 7º, IV, da Lei Orgânica.
 
-**Art. 10** Fica o Poder Executivo autorizado a abrir novos créditos, sempre que se ﬁzer necessário, para cobrir despesas e/ou oferecimento de contrapartidas, vinculadas à captação de recursos externos, advindos de instituições nacionais e/ou internacionais oficiais de crédito, bem como de órgãos governamentais.
+**Art. 10** Fica o Poder Executivo autorizado a abrir novos créditos, sempre que se fizer necessário, para cobrir despesas e/ou oferecimento de contrapartidas, vinculadas à captação de recursos externos, advindos de instituições nacionais e/ou internacionais oficiais de crédito, bem como de órgãos governamentais.
 
-**Art. 11** A utilização das dotações com origem de recursos em convênios ou operações de crédito ﬁca condicionada à celebração dos instrumentos.
+**Art. 11** A utilização das dotações com origem de recursos em convênios ou operações de crédito fica condicionada à celebração dos instrumentos.
 
 **Art. 12** Para o efetivo cumprimento do art. 10 da Lei nº 14.
-347 de 24 de julho de 2012, que “dispõe sobre as diretrizes orçamentárias do município para o ano de 2013, e da outras providências” ﬁ ]ca o Poder Executivo, se necessário, mediante justiﬁcativa, autorizado a abrir créditos adicionais suplementares e especiais referentes a ações constantes do Plano Plurianual com recursos do tesouro e fontes externas não consignados nesta Lei.
+347 de 24 de julho de 2012, que “dispõe sobre as diretrizes orçamentárias do município para o ano de 2013, e da outras providências” fi ]ca o Poder Executivo, se necessário, mediante justificativa, autorizado a abrir créditos adicionais suplementares e especiais referentes a ações constantes do Plano Plurianual com recursos do tesouro e fontes externas não consignados nesta Lei.
 
 **Art. 13** Fica autorizada, se necessária, a adoção de parâmetros para a utilização de contingenciamento das dotações, de forma a compatibilizar as despesas à efetiva realização das receitas, para garantir as metas de resultado primário, conforme dispõe o art. 33 da Lei nº 14.
 347/12.

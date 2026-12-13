@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabodesantoagostinho.pe.leg.br/norma/2264"
 fonte_texto: "https://sapl.cabodesantoagostinho.pe.leg.br/ta/2189/text"
 sha256_fonte: "67a530aa23c938c55247c30ecede0b49196d709248d4b2ec4657587e74d1539b"
-sha256_texto: "bdfe65ddb7c53ace029e309e3bd4d8b13cd20f1b41a0463edc1f44dc986c10bd"
+sha256_texto: "7db29effc9cc0ac938ad2d05d6ec045522e3b46983daed236cf233b0d3eba6c0"
 capturado_em_fonte: "2026-10-27T21:52:31.340352-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 DENOMINA NOME DE ESCOLA NO DISTRITO DE PONTE DOS CARVALHOS.
 
 
-O Prefeito do Município do Cabo de Santo Agostinho faz saber que o Poder Legislativo decreta, e eu sanci­ono a seguinte lei:
+O Prefeito do Município do Cabo de Santo Agostinho faz saber que o Poder Legislativo decreta, e eu sanciono a seguinte lei:
 
 
 Art. 1º.
@@ -34,7 +34,7 @@ Passa a denominar-se ESCOLA MUNICIPAL JOSÉ CLARINDO, a Escola situada na comuni
 
 Art. 2º.
 
-Esta Lei entra em vigor na data de sua publica­ção, revogando-se as disposições em contrário.
+Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 
 Palácio Conde da Boa Vista, 20 de outubro de 1998.

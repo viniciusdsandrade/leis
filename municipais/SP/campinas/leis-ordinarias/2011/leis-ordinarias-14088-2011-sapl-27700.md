@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/27700"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27700/27700_texto_integral.pdf"
 sha256_fonte: "5d2f9f271984f604d53cbbde0002eb9e3d415968de1f10d9c037d10db18f17ae"
-sha256_texto: "9443f4e0b6adc62b8d986a69eef6dfc1ff5ebe963714db62ff097be0f3fe4d59"
+sha256_texto: "e84fdd370936659160d50885f4b984b4cae84ed3c0bbe865b2cceb3c059b55c4"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,17 +27,17 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 1°** - São tidos como estabelecimentos comerciais aqueles que vendem ou prestam serviços relacionados a programas informatizados, brinquedos, jogos ou “games” eletrônicos de qualquer natureza.
 
-**§ 2°** - Para efeitos desta Lei entende-se por crianças e adolescentes aquelas pessoas deﬁ nidas no art. 2° da Lei Federal n° 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente.
+**§ 2°** - Para efeitos desta Lei entende-se por crianças e adolescentes aquelas pessoas definidas no art. 2° da Lei Federal n° 8.069, de 13 de julho de 1990 - Estatuto da Criança e do Adolescente.
 
 **§ 3°** - A proibição de acesso contida nesta Lei refere-se a jogos eletrônicos de qualquer natureza em desconformidade com a respectiva faixa etária exibida no invólucro do jogo eletrônico, conforme determina a Portaria n° 899, de 03 de outubro de 2001, do Ministério da Justiça.
 
-**Art. 2°** - Nos estabelecimentos comerciais devem ser aﬁxados em locais visíveis placas ou cartaz com os seguintes dizeres:
+**Art. 2°** - Nos estabelecimentos comerciais devem ser afixados em locais visíveis placas ou cartaz com os seguintes dizeres:
 
 Lei Municipal n° 14.088, de 20 de junho de 2011. “É PROIBIDO O ACESSO DE CRIANÇA OU ADOLESCENTE A PROGRAMAS INFORMATIZADOS, BRINQUEDOS, JOGOS OU GAMES QUE INDUZAM OU ESTIMULEM A VIOLÊNCIA”.
 
 **Art. 3°** - A inobservância do disposto nesta Lei implicará aos infratores as seguintes penalidades:
 
-I - notiﬁcação;
+I - notificação;
 
 II - advertência;
 
@@ -45,7 +45,7 @@ III - multa de 400 (quatrocentas) UFIC’s - Unidade Fiscal do Município.
 
 IV - na reincidência, o dobro da multa imposta cominada com a cassação do alvará de funcionamento.
 
-**Art. 4°** - O Poder Executivo, através de seu órgão competente, ﬁscalizará o cumprimento desta Lei.
+**Art. 4°** - O Poder Executivo, através de seu órgão competente, fiscalizará o cumprimento desta Lei.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
 
